@@ -41,8 +41,8 @@ content/
    (see "Topics" below); check each with `npm run data:check -- topic <file>`. At N2 and N1 this includes `yojijukugo`.
 9. **Reading and listening.** Write passages and cloze texts for every reading format of the level and scripts for every
    listening format (the formats per level are in the coverage table); check with `data:check -- reading|cloze|listening`.
-10. **Mock exam.** The mock draws on everything above; from N4 on it also needs the `usage` (N4–N1) and `wordFormation` (N2)
-    item types, which have no generator yet (see `src/lib/mock.ts`). `npm run coverage` shows whether every item type
+10. **Mock exam.** The mock draws on everything above; from N4 on it also needs `usage` items (N4–N1, in the checkpoint
+    file) and at N2 `wordFormation` items (see "Word formation" below). `npm run coverage` shows whether every item type
     has questions.
 11. **Study path.** Write `content/path/n4.json`: stages of steps that go through every lesson, topic, reading and
     listening format, the guide, the mock and the checkpoint (see "Study path" below).
@@ -227,6 +227,37 @@ Check: `npm run data:check -- grammar content/grammar/<level>/lesson-NN.json`
   Every sentence contains the word (inflected forms are fine; the checker looks for its stem). The wrong sentences must be
   wrong because of the word itself — wrong meaning, wrong collocation, wrong situation or wrong grammar around it — and
   each would become correct with a different word, as in the real test. Never test the same word twice.
+
+### Word formation (語形成, N2): `content/word-formation/<level>.json`
+
+The JLPT N2 item where a prefix or suffix is left out of a word in a sentence: （　）{責任|せきにん}, {国際|こくさい}（　）.
+
+1. `npm run data:wordform -- n2` drafts items into `content/word-formation/n2-todo.json`. It takes kanji nouns of the level
+   and the easier levels as stems, finds common JMdict words made of an affix from `content/word-formation/affixes.json`
+   and the stem (無 + 責任 → 無責任), and picks three wrong affixes that make no word with the stem: from the same group
+   first, never an `open` affix (新〜, 〜中, 〜的 … combine with almost anything), never an `openWithVs` affix for a する noun
+   (未提出, 再検討, 編集者). `realWords` lists words missing from JMdict that must not become wrong options; `skipWords`
+   lists words not worth testing.
+2. A writer turns each draft into a finished item in `content/word-formation/n2.json` (an array): keep `id`, `word`,
+   `reading`, `affix`, `affixReading`, `position`, `stem`, `options`, `answer`; write `sentence`, `translation`, `explain`;
+   drop `note`. Leave out a draft whose wrong options a native speaker might accept, and report it (then add the word to
+   `realWords` and draft again).
+
+   ```json
+   {
+     "id": "n2-wf-001", "word": "無責任", "reading": "むせきにん", "affix": "無", "affixReading": "む",
+     "position": "prefix", "stem": "n3-v-0287", "options": ["不", "無", "未", "非"], "answer": 1,
+     "sentence": "{客|きゃく}の{前|まえ}で{部下|ぶか}のせいにするなんて、{無責任|むせきにん}だ。",
+     "translation": { "en": "…", "zhHant": "…" },
+     "explain": { "en": "what the affix adds, and why each other affix does not fit", "zhHant": "…" }
+   }
+   ```
+
+   The sentence contains the word exactly once, written as one furigana group `{word|reading}`; the app replaces it with
+   the blank and the stem. Write a natural N2-level sentence where the word is the obvious fit, and end it with 。, ？ or ！.
+3. `npm run data:check -- wordform content/word-formation/n2.json` checks the items, and checks the wrong options against
+   JMdict again. `data:merge` adds them to the level's checkpoint data, where the checkpoint (語形成 section) and the mock
+   exam use them.
 
 ## Conjugation reference
 

@@ -26,6 +26,7 @@ import {
   TAGS,
   TOPICS,
   type CheckpointData,
+  type WordFormation,
   type Cloze,
   type ConjReference,
   type GrammarFile,
@@ -139,8 +140,14 @@ if (existsSync(join(grammarDir, 'outline.json'))) {
 const cpFile = join(CONTENT, 'checkpoint', `${lv}.json`)
 if (existsSync(cpFile)) {
   const cp = readJson<CheckpointData>(cpFile)
+  // 語形成 items are written in their own file and travel with the checkpoint data.
+  const wfFile = join(CONTENT, 'word-formation', `${lv}.json`)
+  if (existsSync(wfFile)) cp.wordFormation = readJson<WordFormation[]>(wfFile)
   writeJson(join(DATA, 'checkpoint', `${lv}.json`), cp, false)
-  console.log(`checkpoint: ${cp.paraphrase.length} paraphrase items, ${cp.passages.length} passages, ${cp.usage?.length ?? 0} usage items`)
+  console.log(
+    `checkpoint: ${cp.paraphrase.length} paraphrase items, ${cp.passages.length} passages, ${cp.usage?.length ?? 0} usage items` +
+      (cp.wordFormation ? `, ${cp.wordFormation.length} word-formation items` : ''),
+  )
 } else {
   incomplete = true
   console.warn('checkpoint: content/checkpoint file not written yet')

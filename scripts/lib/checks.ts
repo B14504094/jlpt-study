@@ -31,6 +31,7 @@ import {
   type TopicIndex,
   type TopicLevel,
   type VocabItem,
+  type WordFormation,
 } from '../../src/data/schema.ts'
 import { pathStepKey } from '../../src/lib/path.ts'
 import { moras } from '../../src/lib/pitch.ts'
@@ -269,6 +270,55 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
     }
     out.push(...localizedProblems(`${u.id}.translation`, u.translation))
     out.push(...localizedProblems(`${u.id}.explain`, u.explain))
+  }
+  for (const w of data.wordFormation ?? []) {
+    if (seen.has(w.id)) out.push(`${w.id}: duplicate id`)
+    seen.add(w.id)
+  }
+  out.push(...wordFormationProblems(data.wordFormation ?? [], knownIds, words))
+  return out
+}
+
+/**
+ * 語形成 items: the word is the affix plus the stem (in writing and in kana), the answer
+ * option is the affix, and the sentence contains the word once as {word|reading}.
+ * `isWord` (JMdict, when the sources are present) checks that no wrong option makes a word.
+ */
+export function wordFormationProblems(
+  items: readonly WordFormation[],
+  knownIds: ReadonlySet<string>,
+  words?: ReadonlyMap<string, UsageWord>,
+  isWord?: (w: string) => boolean,
+): string[] {
+  const out: string[] = []
+  const ids = new Set<string>()
+  const tested = new Set<string>()
+  for (const w of items) {
+    if (ids.has(w.id)) out.push(`${w.id}: duplicate id`)
+    ids.add(w.id)
+    if (tested.has(w.word)) out.push(`${w.id}: ${w.word} is tested twice`)
+    tested.add(w.word)
+    if (!knownIds.has(w.stem)) out.push(`${w.id}: unknown stem ${w.stem}`)
+    const prefix = w.position === 'prefix'
+    const stem = words?.get(w.stem)
+    if (stem) {
+      const word = prefix ? w.affix + stem.word : stem.word + w.affix
+      const reading = prefix ? w.affixReading + stem.reading : stem.reading + w.affixReading
+      if (word !== w.word || reading !== w.reading) out.push(`${w.id}: ${w.word} (${w.reading}) is not ${w.affix} (${w.affixReading}) + ${stem.word} (${stem.reading})`)
+    }
+    if (w.options[w.answer] !== w.affix) out.push(`${w.id}: the answer option is not ${w.affix}`)
+    if (new Set(w.options).size !== 4) out.push(`${w.id}: options are not all different`)
+    if (isWord && stem) {
+      w.options.forEach((o, i) => {
+        if (i !== w.answer && isWord(prefix ? o + stem.word : stem.word + o)) out.push(`${w.id}: wrong option ${o} also makes a word`)
+      })
+    }
+    out.push(...markupProblems(`${w.id}.sentence`, w.sentence))
+    const group = `{${w.word}|${w.reading}}`
+    if (w.sentence.split(group).length !== 2) out.push(`${w.id}.sentence: write the word exactly once as ${group}`)
+    if (!/[。？！]$/.test(stripFurigana(w.sentence))) out.push(`${w.id}.sentence: end the sentence with 。, ？ or ！`)
+    out.push(...localizedProblems(`${w.id}.translation`, w.translation))
+    out.push(...localizedProblems(`${w.id}.explain`, w.explain))
   }
   return out
 }

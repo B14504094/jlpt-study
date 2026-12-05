@@ -3,7 +3,16 @@
  * the placement test. Pure functions: randomness comes from `rng`.
  */
 import { conjCheckpointQuestions } from './conjDrill.ts'
-import { BLANK, type CheckpointData, type GrammarPoint, type Level, type Paraphrase, type Usage, type VocabItem } from '../data/schema.ts'
+import {
+  BLANK,
+  type CheckpointData,
+  type GrammarPoint,
+  type Level,
+  type Paraphrase,
+  type Usage,
+  type VocabItem,
+  type WordFormation,
+} from '../data/schema.ts'
 import {
   KANJI_RE,
   hasKanji,
@@ -38,10 +47,11 @@ export interface LevelContent {
 
 export type SectionCounts = Record<Exclude<SectionId, 'reading'>, number> & { reading: number }
 
-/** Questions per section; `reading` is the number of passages. 37–38 questions in total. */
+/** Questions per section; `reading` is the number of passages. 37–40 questions in total (語形成 only at N2). */
 export const DEFAULT_COUNTS: SectionCounts = {
   kanjiReading: 6,
   kanjiWriting: 5,
+  wordFormation: 2,
   context: 6,
   paraphrase: 4,
   usage: 3,
@@ -295,6 +305,34 @@ export function usageQuestion(u: Usage, word: VocabItem | undefined, rng: Rng): 
   }
 }
 
+/**
+ * The sentence of a 語形成 item with the affix left out: {無責任|むせきにん} becomes （　）{責任|せきにん}.
+ */
+export function wordFormationPrompt(w: WordFormation): string {
+  const prefix = w.position === 'prefix'
+  const stem = prefix ? w.word.slice(w.affix.length) : w.word.slice(0, w.word.length - w.affix.length)
+  const stemReading = prefix ? w.reading.slice(w.affixReading.length) : w.reading.slice(0, w.reading.length - w.affixReading.length)
+  const stemMarkup = wordFurigana(stem, stemReading)
+  return w.sentence.replace(`{${w.word}|${w.reading}}`, prefix ? BLANK + stemMarkup : stemMarkup + BLANK)
+}
+
+/** 語形成: the learner picks the prefix or suffix that completes the word in the sentence. */
+export function wordFormationQuestion(w: WordFormation, rng: Rng): McQuestion {
+  const o = shuffledOptions(w.options, w.answer, rng)
+  return {
+    kind: 'mc',
+    qid: w.id,
+    variant: 'wordFormation',
+    section: 'wordFormation',
+    itemIds: [w.stem],
+    prompt: ja(wordFormationPrompt(w)),
+    options: o.options.map((x) => ja(x)),
+    answer: o.answer,
+    translation: w.translation,
+    explain: w.explain,
+  }
+}
+
 /** Build one checkpoint test from a level's content. */
 export function buildCheckpoint(content: LevelContent, rng: Rng, counts: SectionCounts = DEFAULT_COUNTS): ChoiceQuestion[] {
   const { vocab, grammar, checkpoint } = content
@@ -323,6 +361,8 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
   const kanjiPool = [...kanjiCounts(vocab).keys()]
   const homophones = homophoneKanji(vocab)
   take(kanjiWords, counts.kanjiWriting, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng))
+
+  for (const w of sample(checkpoint?.wordFormation ?? [], counts.wordFormation, rng)) out.push(wordFormationQuestion(w, rng))
 
   take(vocab, counts.context, (v) => contextQuestion(v, vocab, rng))
 

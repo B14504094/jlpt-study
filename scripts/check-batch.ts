@@ -9,6 +9,7 @@
  *   npm run data:check -- reading content/reading/n5/passages-01.json
  *   npm run data:check -- cloze content/reading/n5/cloze-01.json
  *   npm run data:check -- listening content/listening/n5/task-01.json
+ *   npm run data:check -- wordform content/word-formation/n2.json
  */
 import { basename, dirname, join, resolve, sep } from 'node:path'
 import { z } from 'zod'
@@ -24,8 +25,10 @@ import {
   listeningProblems,
   passageProblems,
   topicLevelProblems,
+  wordFormationProblems,
   zodProblems,
 } from './lib/checks.ts'
+import { jmdictByKanji, jmdictFile } from './lib/jmdict.ts'
 import {
   CheckpointDataSchema,
   ClozeSchema,
@@ -34,13 +37,14 @@ import {
   ListeningItemSchema,
   ReadingPassageSchema,
   TopicLevelSchema,
+  WordFormationSchema,
   type Level,
 } from '../src/data/schema.ts'
 import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 
 const [kind, fileArg] = process.argv.slice(2)
-const KINDS = ['vocab', 'grammar', 'checkpoint', 'topic', 'kanji', 'reading', 'cloze', 'listening']
+const KINDS = ['vocab', 'grammar', 'checkpoint', 'topic', 'kanji', 'reading', 'cloze', 'listening', 'wordform']
 if (!kind || !fileArg || !KINDS.includes(kind)) {
   console.error(`Usage: npm run data:check -- <${KINDS.join('|')}> <file>`)
   process.exit(1)
@@ -189,6 +193,29 @@ if (kind === 'vocab') {
           ? clozeProblems(ClozeSchema.parse(entry), level)
           : listeningProblems(ListeningItemSchema.parse(entry), level)
     problems.push(...found.map((p) => `${label}: ${p}`))
+  }
+} else if (kind === 'wordform') {
+  const r = z.array(WordFormationSchema).safeParse(raw)
+  if (!r.success) problems.push(...zodProblems(r.error))
+  else {
+    count = r.data.length
+    const level = basename(file, '.json').toUpperCase()
+    for (const w of r.data) if (!w.id.startsWith(`${level.toLowerCase()}-wf-`)) problems.push(`${w.id}: id does not match the file's level`)
+    const words = new Map<string, BaseWord>()
+    for (const l of LEVELS) {
+      const base = join(CONTENT, 'vocab', lower(l as Level), 'base.json')
+      if (existsSync(base)) for (const w of readJson<BaseWord[]>(base)) words.set(w.id, w)
+    }
+    // Wrong options are checked against JMdict and the words listed in affixes.json.
+    const jm = jmdictFile()
+    const affixes = readJson<{ realWords: string[] }>(join(CONTENT, 'word-formation', 'affixes.json'))
+    const real = new Set(affixes.realWords)
+    let isWord: ((w: string) => boolean) | undefined
+    if (jm) {
+      const byKanji = jmdictByKanji(jm)
+      isWord = (w) => byKanji.has(w) || real.has(w)
+    } else console.warn('raw/jmdict not found: wrong options are not checked against the dictionary')
+    problems.push(...wordFormationProblems(r.data, allKnownIds(), words, isWord))
   }
 } else {
   const r = CheckpointDataSchema.safeParse(raw)

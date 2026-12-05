@@ -27,6 +27,7 @@ export const loc = (text: Localized): Txt => ({ t: 'loc', text })
 export const SECTIONS = [
   'kanjiReading',
   'kanjiWriting',
+  'wordFormation',
   'context',
   'paraphrase',
   'usage',
@@ -50,6 +51,7 @@ export type McVariant =
   | 'paraphrase'
   /** 用法: which sentence uses the word correctly */
   | 'usage'
+  | 'wordFormation'
   | 'reading'
   | 'conj'
   | 'conjGroup'

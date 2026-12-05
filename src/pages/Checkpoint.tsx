@@ -118,7 +118,11 @@ function CheckpointBody({ data }: { data: LevelData }) {
   }
 
   const reading = data.checkpoint?.passages[0]?.questions.length ?? 0
-  const sections = SECTIONS.filter((id) => id !== 'usage' || (data.checkpoint?.usage?.length ?? 0) > 0)
+  const sections = SECTIONS.filter(
+    (id) =>
+      (id !== 'usage' || (data.checkpoint?.usage?.length ?? 0) > 0) &&
+      (id !== 'wordFormation' || (data.checkpoint?.wordFormation?.length ?? 0) > 0),
+  )
   const approx = sections.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
   return (
     <>

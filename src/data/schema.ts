@@ -166,12 +166,41 @@ export const UsageSchema = z.strictObject({
 })
 export type Usage = z.infer<typeof UsageSchema>
 
+/**
+ * 語形成 (N2): a sentence with the prefix or suffix of a word left out (（　）責任, 国際（　）);
+ * the learner picks the affix. Drafted by `npm run data:wordform`, which checks the wrong
+ * options against JMdict; the writer adds the sentence, translation and explanation.
+ */
+export const WordFormationSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-wf-\d{3}$/),
+  /** The whole word (無責任) and its reading. */
+  word: text,
+  reading: text,
+  /** The affix tested and its reading in this word. */
+  affix: text,
+  affixReading: text,
+  position: z.enum(['prefix', 'suffix']),
+  /** Vocabulary id of the stem (責任). */
+  stem: z.string().regex(/^n[1-5]-v-\d{4}$/),
+  /** Four affixes; the wrong ones make no word with the stem. */
+  options: z.array(text).length(4),
+  answer: z.number().int().min(0).max(3),
+  /** A sentence in furigana markup that contains the word once, as {word|reading}. */
+  sentence: text,
+  translation: LocalizedSchema,
+  /** What the affix adds, and why the other affixes do not fit. */
+  explain: LocalizedSchema,
+})
+export type WordFormation = z.infer<typeof WordFormationSchema>
+
 export const CheckpointDataSchema = z.strictObject({
   level: LevelSchema,
   paraphrase: z.array(ParaphraseSchema).min(6),
   passages: z.array(PassageSchema).min(2),
   /** 用法 items, from N4 on. */
   usage: z.array(UsageSchema).optional(),
+  /** 語形成 items (N2), merged in from `content/word-formation/<level>.json`. */
+  wordFormation: z.array(WordFormationSchema).optional(),
 })
 export type CheckpointData = z.infer<typeof CheckpointDataSchema>
 
@@ -258,6 +287,7 @@ export const ConjReferenceSchema = z.strictObject({
     kureru: LocalizedSchema,
     ii: LocalizedSchema,
     kanjiSuru: LocalizedSchema,
+    zuru: LocalizedSchema,
   }),
   irregular: z.strictObject({ intro: LocalizedSchema, suru: LocalizedSchema, kuru: LocalizedSchema, aru: LocalizedSchema }),
   honorific: z.strictObject({ intro: LocalizedSchema, verbs: z.array(ConjGlossedWordSchema).min(4) }),

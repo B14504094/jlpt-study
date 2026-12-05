@@ -28,6 +28,7 @@ import {
   kanjiWritingQuestion,
   paraphraseQuestion,
   usageQuestion,
+  wordFormationQuestion,
 } from './checkpoint.ts'
 import { grammarFillQuestion, grammarOrderQuestion } from './questions.ts'
 import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
@@ -121,6 +122,7 @@ export function mockSupply(content: MockContent, rng: Rng): Record<ItemType, num
   out.context = vocab.filter((v) => contextQuestion(v, vocab, rng)).length
   out.paraphrase = checkpoint?.paraphrase.length ?? 0
   out.usage = checkpoint?.usage?.length ?? 0
+  out.wordFormation = checkpoint?.wordFormation?.length ?? 0
   out.grammarForm = grammar.filter((p) => p.fill.length > 0).length
   out.sentenceOrder = grammar.filter((p) => p.order.length > 0).length
   for (const [t, format] of Object.entries(PASSAGE_FORMAT) as [ItemType, ReadingFormat | 'cloze'][]) {
@@ -197,7 +199,7 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
         return sample(checkpoint?.usage ?? [], n, rng).map((u) => usageQuestion(u, byId.get(u.word), rng))
       }
       case 'wordFormation':
-        return []
+        return sample(checkpoint?.wordFormation ?? [], n, rng).map((w) => wordFormationQuestion(w, rng))
       default: {
         const passage = PASSAGE_FORMAT[t]
         if (passage === 'cloze') return sample(reading?.cloze ?? [], n, rng).flatMap((c) => clozeQuestions(c, rng))
