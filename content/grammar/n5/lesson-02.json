@@ -1,0 +1,543 @@
+[
+  {
+    "id": "n5-g-007",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "この／その／あの／どの",
+    "formation": "この／その／あの／どの + N",
+    "meaning": {
+      "en": "this … / that … (near you) / that … over there / which …",
+      "zhHant": "這個…／那個…（靠近對方）／那個…（離雙方都遠）／哪個…"
+    },
+    "explanation": {
+      "en": "この, その, あの and どの must be followed by a noun: この本 is \"this book\". The distances are the same as for これ／それ／あれ: この for something near the speaker, その for something near the listener, あの for something far from both. どの plus a noun asks \"which …?\" when there are three or more to choose from.",
+      "zhHant": "「この／その／あの／どの」後面一定要接名詞，不能單獨使用，例如「この本」（這本書）。遠近的分法和「これ／それ／あれ」一樣：「この」指離說話者近的，「その」指離聽話者近的，「あの」指離雙方都遠的。「どの」加名詞用來問哪一個，是從三個以上的對象中選擇時的問法。"
+    },
+    "notes": {
+      "en": "English \"this\" works both alone and before a noun, but Japanese uses two different words: これは私のです (\"This is mine\") versus この本は私のです (\"This book is mine\"). So ✕ このは私のです and ✕ これ本 are both wrong, and no の goes in between (✕ このの本). あの人 is the everyday way to say \"that person\", \"he\" or \"she\"; あの方 is the polite version.",
+      "zhHant": "「これ」可以單獨使用，「この」卻一定要有名詞跟在後面，所以要說「これは私のです」或「この本は私のです」，不能說「このは私のです」。中文說這本書、那個人時要加量詞，日文則是直接接名詞，說「この本」「あの人」就可以了，中間也不能加「の」。指人時用「あの人」，更有禮貌的說法是「あの方」。"
+    },
+    "keys": ["この|その|あの|どの"],
+    "examples": [
+      {
+        "ja": "この本は私のです。",
+        "furigana": "この{本|ほん}は{私|わたし}のです。",
+        "en": "This book is mine.",
+        "zhHant": "這本書是我的。"
+      },
+      {
+        "ja": "そのかばんはいくらですか。",
+        "furigana": "そのかばんはいくらですか。",
+        "en": "How much is that bag?",
+        "zhHant": "那個包包多少錢？"
+      },
+      {
+        "ja": "あの人は山田さんです。",
+        "furigana": "あの{人|ひと}は{山田|やまだ}さんです。",
+        "en": "That person over there is Ms. Yamada.",
+        "zhHant": "那個人是山田小姐。"
+      },
+      {
+        "ja": "田中さんはどの人ですか。",
+        "furigana": "{田中|たなか}さんはどの{人|ひと}ですか。",
+        "en": "Which person is Mr. Tanaka?",
+        "zhHant": "田中先生是哪一位？"
+      }
+    ],
+    "similar": ["n5-g-006", "n5-g-008"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）時計は父のです。",
+        "furigana": "（　）{時計|とけい}は{父|ちち}のです。",
+        "options": ["それ", "その", "そこ", "そちら"],
+        "answer": 1,
+        "en": "That watch is my father's.",
+        "zhHant": "那支手錶是我爸爸的。"
+      },
+      {
+        "kind": "form",
+        "ja": "田中さんは（　）人ですか。",
+        "furigana": "{田中|たなか}さんは（　）{人|ひと}ですか。",
+        "options": ["どれ", "どこ", "だれ", "どの"],
+        "answer": 3,
+        "en": "Which person is Mr. Tanaka?",
+        "zhHant": "田中先生是哪一位？"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）は私のです。",
+        "furigana": "（　）は{私|わたし}のです。",
+        "options": ["この{傘|かさ}", "これ{傘|かさ}", "このの{傘|かさ}", "これは{傘|かさ}"],
+        "answer": 0,
+        "en": "This umbrella is mine.",
+        "zhHant": "這把雨傘是我的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["あの", "{人|ひと}は", "だれ", "です"],
+        "suffix": "か。",
+        "en": "Who is that person over there?",
+        "zhHant": "那個人是誰？"
+      },
+      {
+        "prefix": "",
+        "pieces": ["その", "{傘|かさ}は", "{私|わたし}の", "じゃ"],
+        "suffix": "ありません。",
+        "en": "That umbrella is not mine.",
+        "zhHant": "那把雨傘不是我的。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-008",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "ここ／そこ／あそこ／どこ",
+    "formation": "ここ／そこ／あそこ + は + N + です；N + は + ここ／そこ／あそこ／どこ + です",
+    "meaning": {
+      "en": "here / there (near you) / over there / where",
+      "zhHant": "這裡／那裡（靠近對方）／那裡（離雙方都遠）／哪裡"
+    },
+    "explanation": {
+      "en": "These are the place versions of これ／それ／あれ／どれ. ここ is where the speaker is, そこ is where the listener is, あそこ is a place away from both, and どこ asks \"where?\". They are nouns, so they can be the topic (ここは教室です, \"This is the classroom\") or come before です to say where something is (郵便局はあそこです, \"The post office is over there\").",
+      "zhHant": "這組詞是「これ／それ／あれ／どれ」的場所版。「ここ」指說話者所在的地方，「そこ」指聽話者所在的地方，「あそこ」指離雙方都遠的地方，「どこ」用來問哪裡。它們都是名詞，可以當主題，例如「ここは教室です」（這裡是教室）；也可以放在「です」前面說明位置，例如「郵便局はあそこです」（郵局在那邊）。"
+    },
+    "notes": {
+      "en": "The far form is あそこ, not ✕ あこ. English says \"This is the library\" about the place you are standing in, but Japanese uses ここ, not これ, for places: ここは図書館です. 〜はどこですか is the simplest way to ask where something is, and it means the same as the longer 〜はどこにありますか. こちら／そちら／あちら／どちら are politer versions, often used with customers.",
+      "zhHant": "離雙方都遠的地方是「あそこ」，不是「あこ」。問位置時說「〜はどこですか」就夠了，這裡的「です」已經包含中文「在」的意思，不必另外加動詞，意思和較長的「〜はどこにありますか」相同。指場所用「ここ」，指東西才用「これ」，兩者不要混用。「こちら／そちら／あちら／どちら」是更有禮貌的說法，對客人說話時常用。"
+    },
+    "keys": ["あそこ|ここ|そこ|どこ"],
+    "examples": [
+      {
+        "ja": "ここは教室です。",
+        "furigana": "ここは{教室|きょうしつ}です。",
+        "en": "This is the classroom.",
+        "zhHant": "這裡是教室。"
+      },
+      {
+        "ja": "トイレはどこですか。",
+        "furigana": "トイレはどこですか。",
+        "en": "Where is the toilet?",
+        "zhHant": "廁所在哪裡？"
+      },
+      {
+        "ja": "郵便局はあそこです。",
+        "furigana": "{郵便局|ゆうびんきょく}はあそこです。",
+        "en": "The post office is over there.",
+        "zhHant": "郵局在那邊。"
+      },
+      {
+        "ja": "そこは入口じゃありません。",
+        "furigana": "そこは{入口|いりぐち}じゃありません。",
+        "en": "That is not the entrance.",
+        "zhHant": "那裡不是入口。"
+      }
+    ],
+    "similar": ["n5-g-006", "n5-g-007", "n5-g-010"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「トイレは（　）ですか。」「あそこです。」",
+        "furigana": "「トイレは（　）ですか。」「あそこです。」",
+        "options": ["いつ", "どこ", "だれ", "{何|なん}"],
+        "answer": 1,
+        "en": "\"Where is the toilet?\" \"It is over there.\"",
+        "zhHant": "「廁所在哪裡？」「在那邊。」"
+      },
+      {
+        "kind": "form",
+        "ja": "「あそこは何ですか。」「（　）は銀行です。」",
+        "furigana": "「あそこは{何|なん}ですか。」「（　）は{銀行|ぎんこう}です。」",
+        "options": ["ここ", "そこ", "あそこ", "どこ"],
+        "answer": 2,
+        "en": "\"What is that place over there?\" \"That is a bank.\"",
+        "zhHant": "「那裡是什麼地方？」「那裡是銀行。」"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）は図書館じゃありません。",
+        "furigana": "（　）は{図書館|としょかん}じゃありません。",
+        "options": ["ここ", "この", "その", "あの"],
+        "answer": 0,
+        "en": "This is not the library.",
+        "zhHant": "這裡不是圖書館。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{田中|たなか}さん", "の{会社|かいしゃ}は", "どこ", "です"],
+        "suffix": "か。",
+        "en": "Where is Mr. Tanaka's company?",
+        "zhHant": "田中先生的公司在哪裡？"
+      },
+      {
+        "prefix": "",
+        "pieces": ["あそこは", "{日本語|にほんご}", "の{学校|がっこう}", "です"],
+        "suffix": "。",
+        "en": "That place over there is a Japanese language school.",
+        "zhHant": "那裡是日語學校。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-009",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "〜があります／〜がいます",
+    "formation": "（場所 + に）+ N + が + あります／います",
+    "meaning": { "en": "there is / there are; have", "zhHant": "有…" },
+    "explanation": {
+      "en": "Both verbs say that something exists, and the thing that exists is marked with が. Use あります for lifeless things and plants (本があります, \"There is a book\") and います for people and animals (学生がいます, \"There are students\"). To say where, put the place with に first: 教室に学生がいます, \"There are students in the classroom.\" The negatives are ありません and いません.",
+      "zhHant": "這兩個動詞都表示存在，相當於中文的「有」，存在的人或物用「が」標示。沒有生命的東西和植物用「あります」，例如「本があります」（有書）；人和動物用「います」，例如「学生がいます」（有學生）。要說明地點時，把「場所＋に」放在前面，例如「教室に学生がいます」（教室裡有學生）。否定形分別是「ありません」和「いません」。"
+    },
+    "notes": {
+      "en": "English \"there is\" covers everything, so check each time whether the thing can move by itself: ✕ 学生があります, ✕ 犬があります. Plants count as things (木があります). The place takes に, not で, and the thing takes が, not を. The same verbs also express having: 兄弟がいます \"I have brothers and sisters\", 時間があります \"I have time\". This pattern introduces something new to the listener; to say where an already known thing is, use 〜は〜にあります／います.",
+      "zhHant": "中文不管人或物都用「有」，日文卻要區分：會自己活動的人和動物用「います」，東西和植物用「あります」，所以「学生があります」「犬があります」都是錯的。地點要用「に」，不能用「で」；存在的人或物用「が」，不能用「を」。這個句型也可以表示擁有，例如「兄弟がいます」（有兄弟姊妹）、「時間があります」（有時間）。如果要說明已知的東西在哪裡，則改用「〜は〜にあります／います」。"
+    },
+    "keys": ["が(あり|い)ま(す|せん)"],
+    "examples": [
+      {
+        "ja": "机の上に本があります。",
+        "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}があります。",
+        "en": "There is a book on the desk.",
+        "zhHant": "桌上有書。"
+      },
+      {
+        "ja": "教室に学生がいます。",
+        "furigana": "{教室|きょうしつ}に{学生|がくせい}がいます。",
+        "en": "There are students in the classroom.",
+        "zhHant": "教室裡有學生。"
+      },
+      {
+        "ja": "この近くに銀行がありますか。",
+        "furigana": "この{近|ちか}くに{銀行|ぎんこう}がありますか。",
+        "en": "Is there a bank near here?",
+        "zhHant": "這附近有銀行嗎？"
+      },
+      {
+        "ja": "私は兄弟がいません。",
+        "furigana": "{私|わたし}は{兄弟|きょうだい}がいません。",
+        "en": "I have no brothers or sisters.",
+        "zhHant": "我沒有兄弟姊妹。"
+      }
+    ],
+    "similar": ["n5-g-010", "n5-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "公園に子供が（　）。",
+        "furigana": "{公園|こうえん}に{子供|こども}が（　）。",
+        "options": ["あります", "です", "います", "ます"],
+        "answer": 2,
+        "en": "There are children in the park.",
+        "zhHant": "公園裡有小孩。"
+      },
+      {
+        "kind": "form",
+        "ja": "かばんの中に財布が（　）。",
+        "furigana": "かばんの{中|なか}に{財布|さいふ}が（　）。",
+        "options": ["あります", "います", "です", "ます"],
+        "answer": 0,
+        "en": "There is a wallet in the bag.",
+        "zhHant": "包包裡有錢包。"
+      },
+      {
+        "kind": "particle",
+        "ja": "部屋（　）テレビがあります。",
+        "furigana": "{部屋|へや}（　）テレビがあります。",
+        "options": ["を", "で", "へ", "に"],
+        "answer": 3,
+        "en": "There is a TV in the room.",
+        "zhHant": "房間裡有電視。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}の",
+        "pieces": ["{近|ちか}く", "に{銀行|ぎんこう}", "が", "あります"],
+        "suffix": "か。",
+        "en": "Is there a bank near the station?",
+        "zhHant": "車站附近有銀行嗎？"
+      },
+      {
+        "prefix": "",
+        "pieces": ["あそこに", "{男|おとこ}の", "{人|ひと}", "がいます"],
+        "suffix": "。",
+        "en": "There is a man over there.",
+        "zhHant": "那邊有一個男人。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-010",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "〜は〜にあります／います",
+    "formation": "N + は + 場所 + に + あります／います",
+    "meaning": { "en": "N is in / at (a place)", "zhHant": "N 在（某個地方）" },
+    "explanation": {
+      "en": "Use this pattern to say where a particular thing or person is. The thing you are talking about becomes the topic with は, the place takes に, and the verb is あります for things or います for people and animals: 鍵はかばんの中にあります, \"The key is in the bag.\" To ask, put どこ in the place slot: エレベーターはどこにありますか.",
+      "zhHant": "這個句型用來說明某個特定的人或物在哪裡，相當於中文的「在」。要談的人或物用「は」提示為主題，地點後面加「に」，東西用「あります」，人和動物用「います」，例如「鍵はかばんの中にあります」（鑰匙在包包裡）。詢問位置時，把地點換成「どこ」，例如「エレベーターはどこにありますか」（電梯在哪裡？）。"
+    },
+    "notes": {
+      "en": "Compare the two existence patterns: 机の上に本があります (\"There is a book on the desk\") tells the listener about a book they did not know of, while 本は机の上にあります (\"The book is on the desk\") says where a book you are both already talking about is. You can shorten this pattern to 〜は場所です (トイレはあそこです), but do not blend the two into ✕ トイレはあそこにです. The place where something exists takes に; で is for the place where an action happens.",
+      "zhHant": "和「〜に〜があります」的差別，正好對應中文的「有」和「在」：告訴對方有一樣他還不知道的東西時，說「机の上に本があります」（桌上有書）；說明已經提到的東西在哪裡時，說「本は机の上にあります」（書在桌上）。這個句型可以縮短成「〜は場所です」，例如「トイレはあそこです」，但不能把兩種說法混在一起，說成「トイレはあそこにです」。另外，表示存在的地點用「に」，「で」則用在動作發生的地點。"
+    },
+    "keys": ["に(あり|い)ま(す|せん)", "は"],
+    "examples": [
+      {
+        "ja": "鍵はかばんの中にあります。",
+        "furigana": "{鍵|かぎ}はかばんの{中|なか}にあります。",
+        "en": "The key is in the bag.",
+        "zhHant": "鑰匙在包包裡。"
+      },
+      {
+        "ja": "田中さんは今、教室にいます。",
+        "furigana": "{田中|たなか}さんは{今|いま}、{教室|きょうしつ}にいます。",
+        "en": "Mr. Tanaka is in the classroom now.",
+        "zhHant": "田中先生現在在教室。"
+      },
+      {
+        "ja": "エレベーターはどこにありますか。",
+        "furigana": "エレベーターはどこにありますか。",
+        "en": "Where is the elevator?",
+        "zhHant": "電梯在哪裡？"
+      },
+      {
+        "ja": "母は今、家にいません。",
+        "furigana": "{母|はは}は{今|いま}、{家|いえ}にいません。",
+        "en": "My mother is not at home now.",
+        "zhHant": "我媽媽現在不在家。"
+      }
+    ],
+    "similar": ["n5-g-009", "n5-g-008", "n5-g-018"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "山田さんは今、図書館に（　）。",
+        "furigana": "{山田|やまだ}さんは{今|いま}、{図書館|としょかん}に（　）。",
+        "options": ["あります", "います", "です", "ます"],
+        "answer": 1,
+        "en": "Ms. Yamada is in the library now.",
+        "zhHant": "山田小姐現在在圖書館。"
+      },
+      {
+        "kind": "particle",
+        "ja": "犬は庭（　）います。",
+        "furigana": "{犬|いぬ}は{庭|にわ}（　）います。",
+        "options": ["で", "を", "に", "が"],
+        "answer": 2,
+        "en": "The dog is in the garden.",
+        "zhHant": "狗在院子裡。"
+      },
+      {
+        "kind": "form",
+        "ja": "トイレはあそこ（　）。",
+        "furigana": "トイレはあそこ（　）。",
+        "options": ["です", "にです", "にます", "がです"],
+        "answer": 0,
+        "en": "The toilet is over there.",
+        "zhHant": "廁所在那邊。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{銀行|ぎんこう}は", "{駅|えき}", "の{前|まえ}", "にあります"],
+        "suffix": "。",
+        "en": "The bank is in front of the station.",
+        "zhHant": "銀行在車站前面。"
+      },
+      {
+        "prefix": "",
+        "pieces": ["{犬|いぬ}は", "テーブル", "の{下|した}", "にいます"],
+        "suffix": "。",
+        "en": "The dog is under the table.",
+        "zhHant": "狗在桌子底下。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-011",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "〜と〜",
+    "formation": "N1 + と + N2（+ と + N3）",
+    "meaning": { "en": "A and B", "zhHant": "A 和 B" },
+    "explanation": {
+      "en": "と joins nouns into a complete list: 本とノート means \"a book and a notebook\", exactly these and nothing else. Put と after every noun except the last, then treat the whole group as one noun and add が, は, を or です after it. Three or more items work the same way: 卵と牛乳と野菜.",
+      "zhHant": "「と」用來把名詞一一列舉出來，表示全部就是這些，沒有別的，例如「本とノート」（書和筆記本）。除了最後一個名詞以外，每個名詞後面都要加「と」，整組再當成一個名詞，後面接「が」「は」「を」或「です」。三個以上也是同樣的接法，例如「卵と牛乳と野菜」（雞蛋、牛奶和蔬菜）。"
+    },
+    "notes": {
+      "en": "English \"and\" joins anything, but と joins nouns only: you cannot use it between adjectives, verbs or sentences (✕ 安いとおいしいです); those need the て-form or そして. English says \"A, B and C\" with a single \"and\", while Japanese repeats と: AとBとC. と means the list is complete; if you are only giving a few examples, use や instead.",
+      "zhHant": "「と」只能連接名詞。中文的「和」「而且」有時可以連接形容詞或句子，但日文這時要用「て」形或「そして」，不能說「安いとおいしいです」。列舉三個以上時，中文通常只在最後加一個「和」，日文則是每個名詞之間都要加「と」。另外，「と」表示全部列完了；如果只是舉出幾個例子，要用「や」。"
+    },
+    "keys": ["と"],
+    "examples": [
+      {
+        "ja": "机の上に本とノートがあります。",
+        "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}とノートがあります。",
+        "en": "There are a book and a notebook on the desk.",
+        "zhHant": "桌上有書和筆記本。"
+      },
+      {
+        "ja": "休みは土曜日と日曜日です。",
+        "furigana": "{休|やす}みは{土曜日|どようび}と{日曜日|にちようび}です。",
+        "en": "The days off are Saturday and Sunday.",
+        "zhHant": "休假日是星期六和星期日。"
+      },
+      {
+        "ja": "冷蔵庫に卵と牛乳と野菜があります。",
+        "furigana": "{冷蔵庫|れいぞうこ}に{卵|たまご}と{牛乳|ぎゅうにゅう}と{野菜|やさい}があります。",
+        "en": "There are eggs, milk and vegetables in the fridge.",
+        "zhHant": "冰箱裡有雞蛋、牛奶和蔬菜。"
+      },
+      {
+        "ja": "リンさんとキムさんは日本人じゃありません。",
+        "furigana": "リンさんとキムさんは{日本人|にほんじん}じゃありません。",
+        "en": "Ms. Lin and Mr. Kim are not Japanese.",
+        "zhHant": "林小姐和金先生不是日本人。"
+      }
+    ],
+    "similar": ["n5-g-012", "n5-g-020", "n5-g-066"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "かばんの中に本（　）ノートがあります。",
+        "furigana": "かばんの{中|なか}に{本|ほん}（　）ノートがあります。",
+        "options": ["を", "へ", "が", "と"],
+        "answer": 3,
+        "en": "There are a book and a notebook in the bag.",
+        "zhHant": "包包裡有書和筆記本。"
+      },
+      {
+        "kind": "form",
+        "ja": "朝ご飯はパン（　）です。",
+        "furigana": "{朝|あさ}ご{飯|はん}はパン（　）です。",
+        "options": [
+          "{卵|たまご}と{牛乳|ぎゅうにゅう}と",
+          "と{卵|たまご}と{牛乳|ぎゅうにゅう}",
+          "と{卵|たまご}{牛乳|ぎゅうにゅう}と",
+          "{卵|たまご}{牛乳|ぎゅうにゅう}"
+        ],
+        "answer": 1,
+        "en": "Breakfast is bread, eggs and milk.",
+        "zhHant": "早餐是麵包、雞蛋和牛奶。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{庭|にわ}に", "{犬|いぬ}", "と{猫|ねこ}", "がいます"],
+        "suffix": "。",
+        "en": "There are a dog and a cat in the garden.",
+        "zhHant": "院子裡有狗和貓。"
+      },
+      {
+        "prefix": "",
+        "pieces": ["リンさん", "とキムさん", "は", "{学生|がくせい}じゃ"],
+        "suffix": "ありません。",
+        "en": "Ms. Lin and Mr. Kim are not students.",
+        "zhHant": "林小姐和金先生不是學生。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-012",
+    "level": "N5",
+    "lesson": 2,
+    "pattern": "〜や〜など",
+    "formation": "N1 + や + N2（+ など）",
+    "meaning": { "en": "A, B and so on; things like A and B", "zhHant": "A、B 等等；A 和 B 之類的" },
+    "explanation": {
+      "en": "や also joins nouns, but it only picks out a couple of examples and implies that there are more: 本やノート is \"books, notebooks and things like that\". Adding など (\"and so on\") after the last noun makes this explicit; it is optional. Particles such as が, を and は come after など: 本やノートなどがあります.",
+      "zhHant": "「や」同樣用來列舉名詞，但只是從許多東西當中舉出幾個例子，暗示還有其他的，例如「本やノート」（書、筆記本之類的東西）。在最後一個名詞後面加上「など」，可以更清楚地表示還有別的，相當於中文的「等等」，不加也可以。「が」「を」「は」等助詞要接在「など」的後面，例如「本やノートなどがあります」。"
+    },
+    "notes": {
+      "en": "Compare: 机の上に本とペンがあります says a book and a pen are the only things there, while 本やペンがあります says they are just examples. English \"and\" does not make this difference, so decide each time whether your list is complete. Like と, や joins nouns only. など goes once, after the last item (✕ 本などやノート), and is often left out in casual speech.",
+      "zhHant": "「と」是全部列出，「や」只是舉例：「机の上に本とペンがあります」表示桌上只有書和筆，「本やペンがあります」則表示還有別的東西。中文兩種情況都說「和」，所以用日文時要先想清楚是不是全部列完了。「や」和「と」一樣只能連接名詞；「など」只在最後一個名詞後面加一次，口語中常常省略。"
+    },
+    "keys": ["や", "など"],
+    "examples": [
+      {
+        "ja": "かばんの中に本やノートなどがあります。",
+        "furigana": "かばんの{中|なか}に{本|ほん}やノートなどがあります。",
+        "en": "There are books, notebooks and so on in the bag.",
+        "zhHant": "包包裡有書、筆記本等等。"
+      },
+      {
+        "ja": "公園に犬や猫がいます。",
+        "furigana": "{公園|こうえん}に{犬|いぬ}や{猫|ねこ}がいます。",
+        "en": "There are dogs, cats and other animals in the park.",
+        "zhHant": "公園裡有狗、貓之類的動物。"
+      },
+      {
+        "ja": "朝ご飯はパンや卵などです。",
+        "furigana": "{朝|あさ}ご{飯|はん}はパンや{卵|たまご}などです。",
+        "en": "Breakfast is bread, eggs and things like that.",
+        "zhHant": "早餐是麵包、雞蛋之類的。"
+      },
+      {
+        "ja": "この店に野菜や果物がありますか。",
+        "furigana": "この{店|みせ}に{野菜|やさい}や{果物|くだもの}がありますか。",
+        "en": "Does this shop have vegetables, fruit and the like?",
+        "zhHant": "這家店有蔬菜、水果之類的東西嗎？"
+      }
+    ],
+    "similar": ["n5-g-011", "n5-g-052"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "机の上に本（　）ペンなどがあります。",
+        "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}（　）ペンなどがあります。",
+        "options": ["を", "や", "が", "へ"],
+        "answer": 1,
+        "en": "There are books, pens and so on on the desk.",
+        "zhHant": "桌上有書、筆等等。"
+      },
+      {
+        "kind": "particle",
+        "ja": "かばんの中に財布や鍵（　）があります。",
+        "furigana": "かばんの{中|なか}に{財布|さいふ}や{鍵|かぎ}（　）があります。",
+        "options": ["も", "を", "など", "や"],
+        "answer": 2,
+        "en": "There are a wallet, keys and so on in the bag.",
+        "zhHant": "包包裡有錢包、鑰匙等等。"
+      },
+      {
+        "kind": "form",
+        "ja": "デパートに（　）があります。",
+        "furigana": "デパートに（　）があります。",
+        "options": [
+          "{服|ふく}など{靴|くつ}や",
+          "など{服|ふく}や{靴|くつ}",
+          "{服|ふく}や{靴|くつ}やなど",
+          "{服|ふく}や{靴|くつ}など"
+        ],
+        "answer": 3,
+        "en": "The department store has clothes, shoes and so on.",
+        "zhHant": "百貨公司裡有衣服、鞋子等等。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{机|つくえ}の{上|うえ}に",
+        "pieces": ["{鉛筆|えんぴつ}や", "ノート", "など", "があります"],
+        "suffix": "。",
+        "en": "There are pencils, notebooks and so on on the desk.",
+        "zhHant": "桌上有鉛筆、筆記本等等。"
+      },
+      {
+        "prefix": "この{店|みせ}に",
+        "pieces": ["{肉|にく}や", "{魚|さかな}", "が", "あります"],
+        "suffix": "か。",
+        "en": "Does this shop have meat, fish and the like?",
+        "zhHant": "這家店有肉、魚之類的東西嗎？"
+      }
+    ]
+  }
+]

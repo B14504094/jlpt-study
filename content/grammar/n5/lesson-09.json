@@ -208,10 +208,10 @@
         "zhHant": "我沒搭過飛機。"
       },
       {
-        "ja": "その映画は前に見たことがあります。",
-        "furigana": "その{映画|えいが}は{前|まえ}に{見|み}たことがあります。",
-        "en": "I have seen that movie before.",
-        "zhHant": "那部電影我以前看過。"
+        "ja": "その映画は一度見たことがあります。",
+        "furigana": "その{映画|えいが}は{一度|いちど}{見|み}たことがあります。",
+        "en": "I have seen that movie once.",
+        "zhHant": "那部電影我看過一次。"
       }
     ],
     "similar": ["n5-g-014", "n5-g-055"],
@@ -476,7 +476,7 @@
         "zhHant": "出門前把窗戶關上了。"
       }
     ],
-    "similar": ["n5-g-053", "n5-g-043"],
+    "similar": ["n5-g-053"],
     "fill": [
       {
         "kind": "form",

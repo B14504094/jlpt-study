@@ -1,0 +1,533 @@
+[
+  {
+    "id": "n5-g-025",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "い形容詞（〜いです／〜くないです）",
+    "formation": "い形容詞（〜い）+ です／い形容詞（〜い → 〜くない）+ です",
+    "meaning": {
+      "en": "is … / is not … (i-adjectives, polite present)",
+      "zhHant": "很…／不…（「い」形容詞的現在式）"
+    },
+    "explanation": {
+      "en": "い-adjectives are adjectives whose dictionary form ends in い, such as おおきい (big), たかい (expensive, tall) and おいしい (tasty). For a polite statement, simply add です: たかいです. For the negative, change the final い to くない and add です (たかくないです); 〜くありません means the same and sounds a little more formal. いい (good) is irregular: its negative is よくないです.",
+      "zhHant": "字典形以「い」結尾的形容詞稱為「い」形容詞，例如「おおきい」（大）、「たかい」（貴、高）、「おいしい」（好吃）。禮貌的肯定句直接在後面加「です」，例如「たかいです」；否定句則把字尾的「い」改成「くない」再加「です」，變成「たかくないです」。也可以說「たかくありません」，意思相同，語氣稍微正式一些。「いい」（好）是例外，否定要說「よくないです」。"
+    },
+    "notes": {
+      "en": "です only adds politeness here; the negative is made inside the adjective itself, so ✕たかいじゃありません is wrong, and いい becomes よくないです, never ✕いくないです. In Chinese an adjective normally needs 很, but Japanese does not: たかいです is complete as it is, and とても is added only when you really mean 'very'. きれい and きらい look like い-adjectives but are な-adjectives.",
+      "zhHant": "中文說「這個很貴」習慣加「很」，日文只說「たかいです」就完整了，真的要強調「非常」時才加「とても」。否定不能照名詞的方式說成「たかいじゃありません」，一定要讓形容詞自己變化成「たかくないです」；「いい」的否定是「よくないです」，不是「いくないです」。另外，「きれい」「きらい」看起來像「い」形容詞，其實是「な」形容詞。"
+    },
+    "keys": ["くないです|くありません", "いです"],
+    "examples": [
+      {
+        "ja": "このパンはとてもおいしいです。",
+        "furigana": "このパンはとてもおいしいです。",
+        "en": "This bread is very tasty.",
+        "zhHant": "這個麵包非常好吃。"
+      },
+      {
+        "ja": "わたしの部屋は広くないです。",
+        "furigana": "わたしの{部屋|へや}は{広|ひろ}くないです。",
+        "en": "My room is not big.",
+        "zhHant": "我的房間不大。"
+      },
+      {
+        "ja": "日本語の勉強は楽しいですか。",
+        "furigana": "{日本語|にほんご}の{勉強|べんきょう}は{楽|たの}しいですか。",
+        "en": "Is studying Japanese fun?",
+        "zhHant": "學日文有趣嗎？"
+      },
+      {
+        "ja": "今日は天気がよくないです。",
+        "furigana": "{今日|きょう}は{天気|てんき}がよくないです。",
+        "en": "The weather is not good today.",
+        "zhHant": "今天天氣不好。"
+      }
+    ],
+    "similar": ["n5-g-026", "n5-g-027", "n5-g-028", "n5-g-002"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このかばんは（　）ないです。",
+        "furigana": "このかばんは（　）ないです。",
+        "options": ["{重|おも}い", "{重|おも}く", "{重|おも}くて", "{重|おも}じゃ"],
+        "answer": 1,
+        "en": "This bag is not heavy.",
+        "zhHant": "這個包包不重。"
+      },
+      {
+        "kind": "form",
+        "ja": "わたしは目が（　）です。",
+        "furigana": "わたしは{目|め}が（　）です。",
+        "options": ["よくない", "いくない", "いいくない", "いいない"],
+        "answer": 0,
+        "en": "My eyesight is not good.",
+        "zhHant": "我的視力不好。"
+      },
+      {
+        "kind": "form",
+        "ja": "この問題は（　）ありません。",
+        "furigana": "この{問題|もんだい}は（　）ありません。",
+        "options": ["{難|むずか}しいく", "{難|むずか}しい", "{難|むずか}しくて", "{難|むずか}しく"],
+        "answer": 3,
+        "en": "This question is not difficult.",
+        "zhHant": "這個問題不難。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "いいえ、",
+        "pieces": ["この", "カレーは", "{辛|から}く", "ない"],
+        "suffix": "です。",
+        "en": "No, this curry is not spicy.",
+        "zhHant": "不，這個咖哩不辣。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-026",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "な形容詞（〜です／〜じゃありません）",
+    "formation": "な形容詞 + です／な形容詞 + じゃありません（ではありません）",
+    "meaning": {
+      "en": "is … / is not … (na-adjectives, polite present)",
+      "zhHant": "很…／不…（「な」形容詞的現在式）"
+    },
+    "explanation": {
+      "en": "な-adjectives, such as しずか (quiet), げんき (well, energetic), ひま (free, not busy) and ゆうめい (famous), behave like nouns at the end of a sentence. Add です for a polite statement and じゃありません for the negative; ではありません is the more formal version used in writing and careful speech. The な in their name does not appear here: it is only used when the adjective comes directly before a noun.",
+      "zhHant": "「しずか」（安靜）、「げんき」（有精神、健康）、「ひま」（有空）、「ゆうめい」（有名）這類形容詞稱為「な」形容詞。放在句尾時，用法和名詞完全一樣：肯定加「です」，否定加「じゃありません」；「ではありません」比較正式，多用於書面或鄭重的場合。名稱裡的「な」只有在後面直接接名詞時才會出現，放在句尾時不需要。"
+    },
+    "notes": {
+      "en": "Never conjugate these like い-adjectives: ✕しずかくないです and ✕しずかなです are wrong. きれい (pretty, clean) and きらい (disliked) end in い but are な-adjectives, so say きれいじゃありません, not ✕きれくないです. In everyday conversation you will also hear the slightly more casual 〜じゃないです.",
+      "zhHant": "很多「な」形容詞是漢字詞（例如「有名」「便利」「元気」），意思和中文相近，很好記，但要注意句尾不能加「な」，「ゆうめいなです」是錯的。也不能套用「い」形容詞的變化說成「しずかくないです」。「きれい」「きらい」雖然字尾是「い」，卻是「な」形容詞，否定是「きれいじゃありません」，不是「きれくないです」。會話中也常聽到「〜じゃないです」，語氣比較隨意。"
+    },
+    "keys": ["(じゃ|では)ありません", "(静か|元気|きれい|有名|便利|暇|にぎやか)です"],
+    "examples": [
+      {
+        "ja": "この公園はとても静かです。",
+        "furigana": "この{公園|こうえん}はとても{静|しず}かです。",
+        "en": "This park is very quiet.",
+        "zhHant": "這座公園非常安靜。"
+      },
+      {
+        "ja": "お母さんは元気ですか。",
+        "furigana": "お{母|かあ}さんは{元気|げんき}ですか。",
+        "en": "Is your mother well?",
+        "zhHant": "你媽媽身體好嗎？"
+      },
+      {
+        "ja": "わたしの町は有名じゃありません。",
+        "furigana": "わたしの{町|まち}は{有名|ゆうめい}じゃありません。",
+        "en": "My town is not famous.",
+        "zhHant": "我住的城鎮並不有名。"
+      },
+      {
+        "ja": "この部屋はきれいではありません。",
+        "furigana": "この{部屋|へや}はきれいではありません。",
+        "en": "This room is not clean.",
+        "zhHant": "這個房間不乾淨。"
+      }
+    ],
+    "similar": ["n5-g-025", "n5-g-027", "n5-g-028", "n5-g-002"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町は（　）じゃありません。",
+        "furigana": "この{町|まち}は（　）じゃありません。",
+        "options": ["にぎやかな", "にぎやかく", "にぎやか", "にぎやかい"],
+        "answer": 2,
+        "en": "This town is not lively.",
+        "zhHant": "這個城鎮不熱鬧。"
+      },
+      {
+        "kind": "form",
+        "ja": "このハンカチは（　）。",
+        "furigana": "このハンカチは（　）。",
+        "options": ["きれいじゃありません", "きれくないです", "きれいくないです", "きれいなありません"],
+        "answer": 0,
+        "en": "This handkerchief is not clean.",
+        "zhHant": "這條手帕不乾淨。"
+      },
+      {
+        "kind": "form",
+        "ja": "この歌はとても（　）です。",
+        "furigana": "この{歌|うた}はとても（　）です。",
+        "options": ["{有名|ゆうめい}な", "{有名|ゆうめい}", "{有名|ゆうめい}く", "{有名|ゆうめい}の"],
+        "answer": 1,
+        "en": "This song is very famous.",
+        "zhHant": "這首歌非常有名。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["アパートは", "{便利|べんり}", "では", "ありません"],
+        "suffix": "。",
+        "en": "This apartment is not convenient.",
+        "zhHant": "這間公寓不方便。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-027",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "〜かったです／〜でした",
+    "formation": "い形容詞：〜い → 〜かったです／〜くなかったです　な形容詞：〜でした／〜じゃありませんでした",
+    "meaning": {
+      "en": "was … / was not … (past tense of adjectives)",
+      "zhHant": "當時很…／當時不…（形容詞的過去式）"
+    },
+    "explanation": {
+      "en": "Use these forms to describe how something was. い-adjectives change their own ending: replace the final い with かったです (たのしい → たのしかったです); the negative is 〜くなかったです (たのしくなかったです). な-adjectives work like nouns: です becomes でした (しずかでした), and the negative is じゃありませんでした (more formal: ではありませんでした). いい is irregular again: よかったです, よくなかったです.",
+      "zhHant": "描述過去的狀態或感想時使用。「い」形容詞要自己變化：把字尾的「い」換成「かったです」，例如「たのしい」→「たのしかったです」；否定是「〜くなかったです」，例如「たのしくなかったです」。「な」形容詞和名詞一樣，把「です」改成「でした」，例如「しずかでした」；否定是「じゃありませんでした」（較正式的說法是「ではありませんでした」）。「いい」比較特別，過去式是「よかったです」，否定是「よくなかったです」。"
+    },
+    "notes": {
+      "en": "The classic mistake is ✕たのしいでした: with い-adjectives the past tense goes inside the adjective and です stays as it is. The opposite mistake is giving a な-adjective かった (✕しずかかったです). Chinese adjectives have no tense and English only changes 'is' to 'was', so it is easy to forget the past form when you give your impression of something that is over, such as a trip, a film or a meal.",
+      "zhHant": "中文的形容詞沒有時態，「昨天很忙」和「今天很忙」說法一樣，所以很容易忘記改成過去式；談已經結束的旅行、電影、餐點的感想時，記得要用過去式。最常見的錯誤是「たのしいでした」：「い」形容詞的過去式要變在形容詞本身，「です」不變。相反地，「な」形容詞不能加「かった」，「しずかかったです」是錯的，要說「しずかでした」。"
+    },
+    "keys": ["くなかったです|かったです", "(じゃ|では)ありませんでした|でした"],
+    "examples": [
+      {
+        "ja": "きのうのパーティーは楽しかったですか。",
+        "furigana": "きのうのパーティーは{楽|たの}しかったですか。",
+        "en": "Was yesterday's party fun?",
+        "zhHant": "昨天的派對好玩嗎？"
+      },
+      {
+        "ja": "テストは難しくなかったです。",
+        "furigana": "テストは{難|むずか}しくなかったです。",
+        "en": "The test was not difficult.",
+        "zhHant": "考試不難。"
+      },
+      {
+        "ja": "先週はとても暇でした。",
+        "furigana": "{先週|せんしゅう}はとても{暇|ひま}でした。",
+        "en": "I had a lot of free time last week.",
+        "zhHant": "上個星期我很閒。"
+      },
+      {
+        "ja": "ホテルの部屋は静かじゃありませんでした。",
+        "furigana": "ホテルの{部屋|へや}は{静|しず}かじゃありませんでした。",
+        "en": "The hotel room was not quiet.",
+        "zhHant": "飯店的房間不安靜。"
+      }
+    ],
+    "similar": ["n5-g-025", "n5-g-026", "n5-g-014"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "きのうは天気が（　）です。",
+        "furigana": "きのうは{天気|てんき}が（　）です。",
+        "options": ["いかった", "よかった", "いいかった", "よいだった"],
+        "answer": 1,
+        "en": "The weather was good yesterday.",
+        "zhHant": "昨天天氣很好。"
+      },
+      {
+        "kind": "form",
+        "ja": "先週の旅行はとても（　）。",
+        "furigana": "{先週|せんしゅう}の{旅行|りょこう}はとても（　）。",
+        "options": ["{楽|たの}しいでした", "{楽|たの}しでした", "{楽|たの}しくでした", "{楽|たの}しかったです"],
+        "answer": 3,
+        "en": "Last week's trip was a lot of fun.",
+        "zhHant": "上個星期的旅行非常好玩。"
+      },
+      {
+        "kind": "form",
+        "ja": "きのう、弟は（　）じゃありませんでした。",
+        "furigana": "きのう、{弟|おとうと}は（　）じゃありませんでした。",
+        "options": ["{元気|げんき}な", "{元気|げんき}く", "{元気|げんき}", "{元気|げんき}かった"],
+        "answer": 2,
+        "en": "My younger brother was not feeling well yesterday.",
+        "zhHant": "昨天弟弟沒什麼精神。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "きのうの",
+        "pieces": ["{夜|よる}は", "{寒|さむ}く", "なかった", "です"],
+        "suffix": "。",
+        "en": "Last night was not cold.",
+        "zhHant": "昨天晚上不冷。"
+      },
+      {
+        "prefix": "",
+        "pieces": ["その", "{公園|こうえん}は", "きれい", "じゃありません"],
+        "suffix": "でした。",
+        "en": "That park was not clean.",
+        "zhHant": "那座公園不乾淨。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-028",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "い形容詞＋名詞／な形容詞＋な＋名詞",
+    "formation": "い形容詞（〜い）+ N／な形容詞 + な + N",
+    "meaning": {
+      "en": "adjective + noun (a new bag, a quiet room)",
+      "zhHant": "形容詞修飾名詞：…的＋名詞"
+    },
+    "explanation": {
+      "en": "An adjective placed directly before a noun describes that noun. い-adjectives are used just as they are: おいしいパン (tasty bread), あたらしいカメラ (a new camera). な-adjectives need な between the adjective and the noun: しずかなホテル (a quiet hotel), きれいなハンカチ (a clean handkerchief). The whole phrase then works like any noun, so it can be followed by は, が, を, です and so on.",
+      "zhHant": "形容詞放在名詞前面，可以直接修飾那個名詞。「い」形容詞保持原樣直接接名詞，例如「おいしいパン」（好吃的麵包）、「あたらしいカメラ」（新相機）；「な」形容詞則要在中間加上「な」，例如「しずかなホテル」（安靜的飯店）、「きれいなハンカチ」（乾淨的手帕）。修飾之後整體還是一個名詞，後面照樣可以接「は」「が」「を」「です」等。"
+    },
+    "notes": {
+      "en": "Chinese speakers often add の because of 的 (✕おいしいのパン, ✕きれいのハンカチ), but の joins two nouns, not an adjective and a noun. English speakers tend to drop な (✕しずかホテル) or add it to an い-adjective (✕おいしいなパン). きれい and ゆうめい are な-adjectives even though they end in い: きれいな, ゆうめいな.",
+      "zhHant": "受到中文「的」的影響，很容易多加一個「の」，說成「おいしいのパン」「きれいのハンカチ」，這是錯的：「の」用來連接兩個名詞，形容詞修飾名詞時，「い」形容詞直接接，「な」形容詞用「な」。反過來，也不要在「い」形容詞後面加「な」，「おいしいなパン」同樣是錯的。「きれい」「ゆうめい」字尾雖然是「い」，卻是「な」形容詞，要說「きれいな」「ゆうめいな」。"
+    },
+    "keys": ["(有名|静か|きれい|にぎやか)な", "新しい|冷たい"],
+    "examples": [
+      {
+        "ja": "新しいかばんを買いました。",
+        "furigana": "{新|あたら}しいかばんを{買|か}いました。",
+        "en": "I bought a new bag.",
+        "zhHant": "我買了新的包包。"
+      },
+      {
+        "ja": "京都は有名な町です。",
+        "furigana": "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
+        "en": "Kyoto is a famous city.",
+        "zhHant": "京都是很有名的城市。"
+      },
+      {
+        "ja": "この近くに静かな喫茶店はありますか。",
+        "furigana": "この{近|ちか}くに{静|しず}かな{喫茶店|きっさてん}はありますか。",
+        "en": "Is there a quiet café near here?",
+        "zhHant": "這附近有安靜的咖啡廳嗎？"
+      },
+      {
+        "ja": "毎朝、冷たい水を飲みます。",
+        "furigana": "{毎朝|まいあさ}、{冷|つめ}たい{水|みず}を{飲|の}みます。",
+        "en": "I drink cold water every morning.",
+        "zhHant": "我每天早上都喝冰水。"
+      }
+    ],
+    "similar": ["n5-g-005", "n5-g-025", "n5-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "きのう、（　）レストランで晩ご飯を食べました。",
+        "furigana": "きのう、（　）レストランで{晩|ばん}ご{飯|はん}を{食|た}べました。",
+        "options": ["{静|しず}かな", "{静|しず}か", "{静|しず}かの", "{静|しず}かい"],
+        "answer": 0,
+        "en": "Yesterday I had dinner at a quiet restaurant.",
+        "zhHant": "昨天我在一家安靜的餐廳吃了晚餐。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは（　）カメラです。",
+        "furigana": "これは（　）カメラです。",
+        "options": ["{高|たか}いな", "{高|たか}いの", "{高|たか}く", "{高|たか}い"],
+        "answer": 3,
+        "en": "This is an expensive camera.",
+        "zhHant": "這是很貴的相機。"
+      },
+      {
+        "kind": "form",
+        "ja": "公園に（　）花があります。",
+        "furigana": "{公園|こうえん}に（　）{花|はな}があります。",
+        "options": ["きれい", "きれいな", "きれいの", "きれく"],
+        "answer": 1,
+        "en": "There are pretty flowers in the park.",
+        "zhHant": "公園裡有漂亮的花。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "デパートで",
+        "pieces": ["{赤|あか}い", "{靴|くつ}", "を", "{買|か}い"],
+        "suffix": "ました。",
+        "en": "I bought red shoes at the department store.",
+        "zhHant": "我在百貨公司買了紅色的鞋子。"
+      },
+      {
+        "prefix": "ここは",
+        "pieces": ["とても", "にぎやか", "な", "{町|まち}"],
+        "suffix": "ですね。",
+        "en": "This is a very lively town, isn't it?",
+        "zhHant": "這裡是個很熱鬧的城市呢。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-029",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "〜が好きです／〜が上手です",
+    "formation": "N + が + 好き／きらい／上手／下手 + です",
+    "meaning": {
+      "en": "like / dislike …; be good / bad at …",
+      "zhHant": "喜歡／討厭…；擅長／不擅長…"
+    },
+    "explanation": {
+      "en": "好き (すき, liked), きらい (disliked), 上手 (じょうず, good at) and 下手 (へた, bad at) are な-adjectives in Japanese, not verbs. So the thing you like, or the skill someone is good at, is marked with が rather than を: ねこが好きです (I like cats), りょうりが上手です (… is good at cooking). The person is the topic and takes は. The negative follows the な-adjective rule: 好きじゃありません.",
+      "zhHant": "「好き（すき）」（喜歡）、「きらい」（討厭）、「上手（じょうず）」（擅長）、「下手（へた）」（不擅長）在日文裡是「な」形容詞，不是動詞，所以喜歡的對象或擅長的事情要用「が」標示，不用「を」。基本句型是「人は＋事物が＋好きです」，例如「わたしはねこが好きです」（我喜歡貓）、「あねはりょうりが上手です」（姊姊很會做菜）。否定和其他「な」形容詞一樣，說「好きじゃありません」。"
+    },
+    "notes": {
+      "en": "English 'like' and Chinese 喜歡 are verbs, so learners often say ✕ねこを好きです; the particle to use is が. 上手 is for praising other people: about yourself it sounds boastful, while 下手 is fine for yourself but rude about others. For 'like very much' use 大好き (だいすき). Liking or being good at doing something (verb + のが好き) comes in a later lesson.",
+      "zhHant": "中文的「喜歡」和英文的 like 都是動詞，所以很容易說成「ねこを好きです」，正確的助詞是「が」。「上手」是用來稱讚別人的，說自己「上手」聽起來像在自誇；相反地，「下手」可以說自己，拿來說別人就失禮了。「非常喜歡」可以說「大好き（だいすき）」。至於喜歡「做某件事」的說法（動詞加「の」），會在後面的課學到。"
+    },
+    "keys": ["が(大好き|好き|きらい|上手|下手)"],
+    "examples": [
+      {
+        "ja": "わたしは犬が好きです。",
+        "furigana": "わたしは{犬|いぬ}が{好|す}きです。",
+        "en": "I like dogs.",
+        "zhHant": "我喜歡狗。"
+      },
+      {
+        "ja": "山田さんは歌が上手です。",
+        "furigana": "{山田|やまだ}さんは{歌|うた}が{上手|じょうず}です。",
+        "en": "Ms. Yamada is good at singing.",
+        "zhHant": "山田小姐很會唱歌。"
+      },
+      {
+        "ja": "果物は何が好きですか。",
+        "furigana": "{果物|くだもの}は{何|なに}が{好|す}きですか。",
+        "en": "What fruit do you like?",
+        "zhHant": "你喜歡什麼水果？"
+      },
+      {
+        "ja": "わたしは料理が下手です。",
+        "furigana": "わたしは{料理|りょうり}が{下手|へた}です。",
+        "en": "I am bad at cooking.",
+        "zhHant": "我不太會做菜。"
+      }
+    ],
+    "similar": ["n5-g-023", "n5-g-030", "n5-g-026", "n5-g-056"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "リンさんは日本語（　）上手です。",
+        "furigana": "リンさんは{日本語|にほんご}（　）{上手|じょうず}です。",
+        "options": ["が", "を", "に", "で"],
+        "answer": 0,
+        "en": "Ms. Lin is good at Japanese.",
+        "zhHant": "林小姐的日文很好。"
+      },
+      {
+        "kind": "form",
+        "ja": "わたしは魚が（　）。",
+        "furigana": "わたしは{魚|さかな}が（　）。",
+        "options": ["{好|す}きくないです", "{好|す}きません", "{好|す}きないです", "{好|す}きじゃありません"],
+        "answer": 3,
+        "en": "I don't like fish.",
+        "zhHant": "我不喜歡魚。"
+      },
+      {
+        "kind": "particle",
+        "ja": "姉（　）ギターが上手です。",
+        "furigana": "{姉|あね}（　）ギターが{上手|じょうず}です。",
+        "options": ["を", "に", "は", "で"],
+        "answer": 2,
+        "en": "My older sister is good at the guitar.",
+        "zhHant": "我姊姊很會彈吉他。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "わたしは",
+        "pieces": ["{日本|にほん}", "の", "{歌|うた}が", "{好|す}き"],
+        "suffix": "です。",
+        "en": "I like Japanese songs.",
+        "zhHant": "我喜歡日本的歌。"
+      },
+      {
+        "prefix": "{弟|おとうと}は",
+        "pieces": ["{絵|え}が", "{上手|じょうず}", "じゃ", "ありません"],
+        "suffix": "。",
+        "en": "My younger brother is not good at drawing.",
+        "zhHant": "我弟弟不太會畫畫。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-030",
+    "level": "N5",
+    "lesson": 5,
+    "pattern": "〜は〜が〜",
+    "formation": "N1 + は + N2 + が + い形容詞／な形容詞 + です",
+    "meaning": {
+      "en": "as for N1, its N2 is … (describing a part or feature of the topic)",
+      "zhHant": "N1 的 N2 …（說明主題的某個部分或特徵）"
+    },
+    "explanation": {
+      "en": "This pattern first presents a topic with は and then describes one part or feature of it with が. いもうとはめがおおきいです is literally 'As for my little sister, the eyes are big', that is, 'My little sister has big eyes'. The が-noun is usually a body part, a feature, or something that belongs to the topic. It is the natural way to say things like 'I have a headache' (わたしはあたまがいたいです) or 'The bread is good at this shop' (このみせはパンがおいしいです).",
+      "zhHant": "先用「は」提出主題，再用「が」說明這個主題的某個部分或特徵。例如「いもうとはめがおおきいです」，直譯是「說到妹妹，眼睛很大」，也就是「妹妹的眼睛很大」。「が」前面的名詞通常是身體部位、特徵，或是屬於主題的東西。像「わたしはあたまがいたいです」（我頭很痛）、「このみせはパンがおいしいです」（這家店的麵包很好吃）都是這個句型。"
+    },
+    "notes": {
+      "en": "English needs 'have' or a possessive here ('I have a headache', 'her eyes are big'), so learners look for a verb or overuse の. いもうとのめはおおきいです is also correct, but it makes the eyes the topic, whereas いもうとはめがおおきいです describes your sister as a person. Keep the order: the whole takes は and the part takes が. 〜が好きです and 〜が上手です have the same は…が… shape.",
+      "zhHant": "中文說「我頭很痛」「東京人很多」，語順和這個句型幾乎一樣：整體用「は」，其中的部分用「が」，兩個助詞不要顛倒。「いもうとのめはおおきいです」文法上也正確，但主題變成了「眼睛」；想描述「妹妹這個人」的特徵時，用「いもうとはめがおおきいです」比較自然。「〜が好きです」「〜が上手です」也是同樣的「は…が…」結構。"
+    },
+    "keys": ["は.+?が"],
+    "examples": [
+      {
+        "ja": "わたしは頭が痛いです。",
+        "furigana": "わたしは{頭|あたま}が{痛|いた}いです。",
+        "en": "I have a headache.",
+        "zhHant": "我頭很痛。"
+      },
+      {
+        "ja": "妹は目が大きいです。",
+        "furigana": "{妹|いもうと}は{目|め}が{大|おお}きいです。",
+        "en": "My younger sister has big eyes.",
+        "zhHant": "我妹妹眼睛很大。"
+      },
+      {
+        "ja": "東京は人が多いです。",
+        "furigana": "{東京|とうきょう}は{人|ひと}が{多|おお}いです。",
+        "en": "Tokyo has a lot of people.",
+        "zhHant": "東京人很多。"
+      },
+      {
+        "ja": "この店は何がおいしいですか。",
+        "furigana": "この{店|みせ}は{何|なに}がおいしいですか。",
+        "en": "What is good at this restaurant?",
+        "zhHant": "這家店什麼好吃？"
+      }
+    ],
+    "similar": ["n5-g-001", "n5-g-023", "n5-g-029", "n5-g-005"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "わたしはおなか（　）痛いです。",
+        "furigana": "わたしはおなか（　）{痛|いた}いです。",
+        "options": ["を", "が", "に", "で"],
+        "answer": 1,
+        "en": "I have a stomachache.",
+        "zhHant": "我肚子痛。"
+      },
+      {
+        "kind": "particle",
+        "ja": "このホテル（　）部屋が広いです。",
+        "furigana": "このホテル（　）{部屋|へや}が{広|ひろ}いです。",
+        "options": ["を", "に", "は", "へ"],
+        "answer": 2,
+        "en": "This hotel has spacious rooms.",
+        "zhHant": "這家飯店的房間很寬敞。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この公園は花（　）きれいです。",
+        "furigana": "この{公園|こうえん}は{花|はな}（　）きれいです。",
+        "options": ["を", "に", "と", "が"],
+        "answer": 3,
+        "en": "The flowers in this park are beautiful.",
+        "zhHant": "這座公園的花很漂亮。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "わたしの{兄|あに}は",
+        "pieces": ["{背|せ}", "が", "{高|たか}く", "ない"],
+        "suffix": "です。",
+        "en": "My older brother is not tall.",
+        "zhHant": "我哥哥個子不高。"
+      }
+    ]
+  }
+]

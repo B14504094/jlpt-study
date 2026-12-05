@@ -1,0 +1,535 @@
+[
+  {
+    "id": "n5-g-001",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "〜は〜です",
+    "formation": "N1 + は + N2 + です",
+    "meaning": { "en": "N1 is N2", "zhHant": "N1 是 N2" },
+    "explanation": {
+      "en": "は (read \"wa\" when it is a particle) marks the topic, the person or thing you are talking about, and です ends the sentence politely, doing the job of \"am / is / are\". Put a noun in front of です to say what the topic is: 私は学生です means \"I am a student.\" です never changes with person or number, so the same form works for I, you, she and they.",
+      "zhHant": "「は」是提示主題的助詞（當助詞時讀作「わ」），用來點出這句話要談的人或事物；「です」放在句尾，表示禮貌的斷定，相當於中文的「是」。在「です」前面放一個名詞，就能說明主題是什麼，例如「私は学生です」（我是學生）。不管主題是我、你還是他們，「です」的形式都不會改變。"
+    },
+    "notes": {
+      "en": "です always comes last; never put it in the middle the way English uses \"is\" (✕ 私はです学生). English needs \"a / an\" and a subject in every sentence, but Japanese has no articles and usually drops a topic that is already clear: a plain 学生です is a natural answer, and starting every sentence with 私は sounds stiff. は only sets the topic; marking a subject as new information is the job of が, which comes in a later lesson.",
+      "zhHant": "中文的「是」夾在句子中間，但「です」一定放在句尾，不能說成「私はです学生」。中文有些句子不用「是」（例如：明天放假），日文的名詞句還是要用「です」結尾，說成「明日は休みです」。主題已經很清楚時通常會省略，每一句都用「私は」開頭反而不自然。另外，「は」只是提示主題；之後會學到的「が」則用來標示主語，兩者的作用不同。"
+    },
+    "keys": ["です", "は"],
+    "examples": [
+      {
+        "ja": "私は学生です。",
+        "furigana": "{私|わたし}は{学生|がくせい}です。",
+        "en": "I am a student.",
+        "zhHant": "我是學生。"
+      },
+      {
+        "ja": "リンさんは台湾人です。",
+        "furigana": "リンさんは{台湾人|たいわんじん}です。",
+        "en": "Ms. Lin is Taiwanese.",
+        "zhHant": "林小姐是台灣人。"
+      },
+      {
+        "ja": "父は医者です。",
+        "furigana": "{父|ちち}は{医者|いしゃ}です。",
+        "en": "My father is a doctor.",
+        "zhHant": "我爸爸是醫生。"
+      },
+      {
+        "ja": "明日は休みです。",
+        "furigana": "{明日|あした}は{休|やす}みです。",
+        "en": "Tomorrow is a day off.",
+        "zhHant": "明天放假。"
+      }
+    ],
+    "similar": ["n5-g-002", "n5-g-023"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "私（　）留学生です。",
+        "furigana": "{私|わたし}（　）{留学生|りゅうがくせい}です。",
+        "options": ["を", "は", "に", "へ"],
+        "answer": 1,
+        "en": "I am an international student.",
+        "zhHant": "我是留學生。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは辞書（　）。",
+        "furigana": "これは{辞書|じしょ}（　）。",
+        "options": ["あります", "ます", "です", "います"],
+        "answer": 2,
+        "en": "This is a dictionary.",
+        "zhHant": "這是字典。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["こちらは", "{山田|やまだ}", "さん", "です"],
+        "suffix": "。",
+        "en": "This is Ms. Yamada.",
+        "zhHant": "這位是山田小姐。"
+      },
+      {
+        "prefix": "",
+        "pieces": ["{今|いま}は", "{午後|ごご}", "3{時|じ}", "{半|はん}"],
+        "suffix": "です。",
+        "en": "It is 3:30 in the afternoon now.",
+        "zhHant": "現在是下午三點半。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-002",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "〜じゃありません／〜ではありません",
+    "formation": "N + じゃありません／ではありません",
+    "meaning": { "en": "is not; am not; are not", "zhHant": "不是…" },
+    "explanation": {
+      "en": "This is the negative of です. Swap です for じゃありません to say that the topic is not what the noun says: 私は学生じゃありません, \"I am not a student.\" ではありません means exactly the same but is more formal; じゃ is just the spoken, shortened form of では.",
+      "zhHant": "這是「です」的否定形。把句尾的「です」換成「じゃありません」，就表示不是，例如「私は学生じゃありません」（我不是學生）。「ではありません」的意思完全相同，只是比較正式；「じゃ」是「では」在口語中的縮約形。"
+    },
+    "notes": {
+      "en": "Use じゃありません when speaking and ではありません in writing or formal situations; the は in では is the particle, so read it \"wa\". Build the negative by replacing です, not by adding to it: ✕ 学生ですじゃありません, ✕ 学生ですません. Do not drop じゃ／では either (✕ 学生ありません). In everyday conversation you will also hear じゃないです, a slightly softer equivalent.",
+      "zhHant": "會話多用「じゃありません」，文章或正式場合用「ではありません」；「では」的「は」是助詞，要讀作「わ」。中文只要在「是」前面加上「不」就可以了，但日文不能直接在「です」上加否定，「学生ですません」「学生ですない」都是錯的。也不能漏掉「じゃ」或「では」，說成「学生ありません」。日常會話還常聽到「じゃないです」，意思相同，語氣稍微隨和一些。"
+    },
+    "keys": ["じゃありません", "ではありません"],
+    "examples": [
+      {
+        "ja": "私は学生じゃありません。",
+        "furigana": "{私|わたし}は{学生|がくせい}じゃありません。",
+        "en": "I am not a student.",
+        "zhHant": "我不是學生。"
+      },
+      {
+        "ja": "これは私の傘じゃありません。",
+        "furigana": "これは{私|わたし}の{傘|かさ}じゃありません。",
+        "en": "This is not my umbrella.",
+        "zhHant": "這不是我的雨傘。"
+      },
+      {
+        "ja": "明日は休みではありません。",
+        "furigana": "{明日|あした}は{休|やす}みではありません。",
+        "en": "Tomorrow is not a day off.",
+        "zhHant": "明天不放假。"
+      },
+      {
+        "ja": "いいえ、日本人じゃありません。",
+        "furigana": "いいえ、{日本人|にほんじん}じゃありません。",
+        "en": "No, I am not Japanese.",
+        "zhHant": "不，我不是日本人。"
+      }
+    ],
+    "similar": ["n5-g-001", "n5-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "田中さんは医者（　）。",
+        "furigana": "{田中|たなか}さんは{医者|いしゃ}（　）。",
+        "options": ["ですません", "じゃありません", "じゃないません", "ですない"],
+        "answer": 1,
+        "en": "Mr. Tanaka is not a doctor.",
+        "zhHant": "田中先生不是醫生。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は学生（　）ありません。",
+        "furigana": "{私|わたし}は{学生|がくせい}（　）ありません。",
+        "options": ["を", "へ", "じゃ", "と"],
+        "answer": 2,
+        "en": "I am not a student.",
+        "zhHant": "我不是學生。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは私のかばんでは（　）。",
+        "furigana": "これは{私|わたし}のかばんでは（　）。",
+        "options": ["ありません", "ないません", "いません", "ですません"],
+        "answer": 0,
+        "en": "This is not my bag.",
+        "zhHant": "這不是我的包包。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "これは",
+        "pieces": ["{私|わたし}の", "{傘|かさ}", "じゃ", "ありません"],
+        "suffix": "。",
+        "en": "This is not my umbrella.",
+        "zhHant": "這不是我的雨傘。"
+      },
+      {
+        "prefix": "{私|わたし}の",
+        "pieces": ["{父|ちち}は", "{医者|いしゃ}", "では", "ありません"],
+        "suffix": "。",
+        "en": "My father is not a doctor.",
+        "zhHant": "我爸爸不是醫生。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-003",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "〜か",
+    "formation": "文（〜です／〜ます）+ か",
+    "meaning": { "en": "question marker: is it …? / do you …?", "zhHant": "…嗎？（表示疑問）" },
+    "explanation": {
+      "en": "Add か to the end of a polite sentence to turn it into a question. Nothing else changes, and there is no word-order switch as in English: 学生です (\"I am a student\") simply becomes 学生ですか (\"Are you a student?\"). Questions with a question word such as 何 (what) end in か as well. Answer yes–no questions with はい (yes) or いいえ (no).",
+      "zhHant": "在禮貌體句子的句尾加上「か」，就成為疑問句，語順完全不必改變，例如「学生です」加上「か」變成「学生ですか」（是學生嗎？）。句子裡有「何」這類疑問詞時，句尾同樣要加「か」。回答是非問句時，肯定用「はい」，否定用「いいえ」。"
+    },
+    "notes": {
+      "en": "Say か with rising intonation. In standard writing a question ends with 。 rather than ？, because か already marks it as a question (？ is common in casual messages). Two questions in a row offer a choice: 水ですか、お茶ですか, \"Is it water or tea?\" Careful with そうですか: said with falling intonation it is not a question but \"Oh, I see.\"",
+      "zhHant": "「か」的語調要上揚；正式的寫法在句尾用句號，不用問號，因為「か」本身就表示疑問。中文有疑問詞時不能再加「嗎」，日文卻是有疑問詞也要加「か」，例如「これは何ですか」，不能省略。把兩個問句並列可以表示選擇，例如「水ですか、お茶ですか」（是水還是茶？）。另外，語調下降的「そうですか」不是發問，而是表示聽懂了對方的話，意思接近原來如此。"
+    },
+    "keys": ["ですか", "ますか"],
+    "examples": [
+      {
+        "ja": "田中さんは学生ですか。",
+        "furigana": "{田中|たなか}さんは{学生|がくせい}ですか。",
+        "en": "Is Mr. Tanaka a student?",
+        "zhHant": "田中先生是學生嗎？"
+      },
+      {
+        "ja": "これは何ですか。",
+        "furigana": "これは{何|なん}ですか。",
+        "en": "What is this?",
+        "zhHant": "這是什麼？"
+      },
+      {
+        "ja": "今、何時ですか。",
+        "furigana": "{今|いま}、{何時|なんじ}ですか。",
+        "en": "What time is it now?",
+        "zhHant": "現在幾點？"
+      },
+      {
+        "ja": "それは水ですか、お茶ですか。",
+        "furigana": "それは{水|みず}ですか、お{茶|ちゃ}ですか。",
+        "en": "Is that water or tea?",
+        "zhHant": "那是水還是茶？"
+      }
+    ],
+    "similar": ["n5-g-076", "n5-g-024"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "今、何時です（　）。",
+        "furigana": "{今|いま}、{何時|なんじ}です（　）。",
+        "options": ["は", "を", "か", "に"],
+        "answer": 2,
+        "en": "What time is it now?",
+        "zhHant": "現在幾點？"
+      },
+      {
+        "kind": "form",
+        "ja": "「これはあなたの傘ですか。」「（　）、そうです。」",
+        "furigana": "「これはあなたの{傘|かさ}ですか。」「（　）、そうです。」",
+        "options": ["いいえ", "どれ", "だれ", "はい"],
+        "answer": 3,
+        "en": "\"Is this your umbrella?\" \"Yes, it is.\"",
+        "zhHant": "「這是你的雨傘嗎？」「對，是的。」"
+      },
+      {
+        "kind": "particle",
+        "ja": "これは水です（　）、お茶ですか。",
+        "furigana": "これは{水|みず}です（　）、お{茶|ちゃ}ですか。",
+        "options": ["か", "は", "も", "を"],
+        "answer": 0,
+        "en": "Is this water or tea?",
+        "zhHant": "這是水還是茶？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、",
+        "pieces": ["{今|いま}", "{何|なん}", "{時|じ}", "です"],
+        "suffix": "か。",
+        "en": "Excuse me, what time is it now?",
+        "zhHant": "不好意思，請問現在幾點？"
+      },
+      {
+        "prefix": "",
+        "pieces": ["お", "{名前|なまえ}は", "{何|なん}", "です"],
+        "suffix": "か。",
+        "en": "What is your name?",
+        "zhHant": "請問您叫什麼名字？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-004",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "〜も",
+    "formation": "N + も",
+    "meaning": { "en": "also; too; (not) either", "zhHant": "也…" },
+    "explanation": {
+      "en": "も means \"also\" or \"too\". Attach it to a noun to say that what is true of something else is true of this noun as well: 私も学生です, \"I am a student too.\" も takes the place of は, が and を instead of being added to them. Repeating it, as in 父も母も, means \"both … and …\".",
+      "zhHant": "「も」相當於中文的「也」，接在名詞後面，表示前面提到的情況對這個名詞同樣成立，例如「私も学生です」（我也是學生）。用「も」的時候，原本的「は」「が」「を」要直接換成「も」，不能和它們疊在一起用。重複成「〜も〜も」時表示兩者都是，例如「父も母も先生です」（爸爸和媽媽都是老師）。"
+    },
+    "notes": {
+      "en": "English \"too\" goes at the end of the sentence, but も sits right after the word it adds, and that position decides the meaning: 私もコーヒーをのみます is \"I drink coffee too (as someone else does)\", while 私はコーヒーものみます is \"I drink coffee as well (as other things)\". Never stack the particles: ✕ 私はも, ✕ 私もは, ✕ コーヒーをも. In a negative sentence も corresponds to \"either\": 私も学生じゃありません, \"I am not a student either.\"",
+      "zhHant": "中文的「也」是副詞，放在主語和述語之間；「も」則是助詞，要緊接在名詞後面，並且取代「は」「が」「を」，所以「私はも学生です」「私もは学生です」都是錯的。「も」接在哪個詞後面，追加的就是那個詞：「私もコーヒーをのみます」是別人喝咖啡、我也喝，「私はコーヒーものみます」則是我除了別的飲料，咖啡也喝。否定句同樣用「も」，例如「私も学生じゃありません」（我也不是學生）。"
+    },
+    "keys": ["も"],
+    "examples": [
+      {
+        "ja": "私も学生です。",
+        "furigana": "{私|わたし}も{学生|がくせい}です。",
+        "en": "I am a student too.",
+        "zhHant": "我也是學生。"
+      },
+      {
+        "ja": "キムさんも留学生ですか。",
+        "furigana": "キムさんも{留学生|りゅうがくせい}ですか。",
+        "en": "Is Mr. Kim an international student too?",
+        "zhHant": "金先生也是留學生嗎？"
+      },
+      {
+        "ja": "これも100円です。",
+        "furigana": "これも100{円|えん}です。",
+        "en": "This one is 100 yen too.",
+        "zhHant": "這個也是一百日圓。"
+      },
+      {
+        "ja": "父も母も先生です。",
+        "furigana": "{父|ちち}も{母|はは}も{先生|せんせい}です。",
+        "en": "Both my father and my mother are teachers.",
+        "zhHant": "我爸爸和媽媽都是老師。"
+      }
+    ],
+    "similar": ["n5-g-001", "n5-g-077"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "私は学生です。田中さん（　）学生です。",
+        "furigana": "{私|わたし}は{学生|がくせい}です。{田中|たなか}さん（　）{学生|がくせい}です。",
+        "options": ["へ", "も", "を", "に"],
+        "answer": 1,
+        "en": "I am a student. Mr. Tanaka is a student too.",
+        "zhHant": "我是學生。田中先生也是學生。"
+      },
+      {
+        "kind": "particle",
+        "ja": "これは日本のお茶です。それ（　）日本のお茶です。",
+        "furigana": "これは{日本|にほん}のお{茶|ちゃ}です。それ（　）{日本|にほん}のお{茶|ちゃ}です。",
+        "options": ["はも", "もは", "も", "をも"],
+        "answer": 2,
+        "en": "This is Japanese tea. That is Japanese tea too.",
+        "zhHant": "這是日本的茶。那也是日本的茶。"
+      },
+      {
+        "kind": "particle",
+        "ja": "父（　）母も医者です。",
+        "furigana": "{父|ちち}（　）{母|はは}も{医者|いしゃ}です。",
+        "options": ["を", "に", "へ", "も"],
+        "answer": 3,
+        "en": "Both my father and my mother are doctors.",
+        "zhHant": "我爸爸和媽媽都是醫生。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}の",
+        "pieces": ["{妹|いもうと}も", "{学生|がくせい}", "じゃ", "ありません"],
+        "suffix": "。",
+        "en": "My younger sister is not a student either.",
+        "zhHant": "我妹妹也不是學生。"
+      },
+      {
+        "prefix": "",
+        "pieces": ["これも", "100", "{円|えん}", "です"],
+        "suffix": "か。",
+        "en": "Is this one 100 yen too?",
+        "zhHant": "這個也是一百日圓嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-005",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "〜の〜",
+    "formation": "N1 + の + N2",
+    "meaning": { "en": "N1's N2; N2 of N1", "zhHant": "N1 的 N2" },
+    "explanation": {
+      "en": "の links two nouns so that the first one tells you more about the second. It can show the owner (私の本, \"my book\"), where something comes from or belongs (日本のカメラ, \"a camera from Japan\"), or what kind of thing it is (日本語の先生, \"a teacher of Japanese\"). The main noun always comes last, which is often the reverse of English \"B of A\".",
+      "zhHant": "「の」用來連接兩個名詞，由前面的名詞說明後面的名詞，大致相當於中文的「的」。它可以表示所有者（「私の本」是我的書）、產地或所屬（「日本のカメラ」是日本的相機），也可以說明內容或種類（「日本語の先生」是日文老師）。整個詞組的重心永遠是後面的名詞。"
+    },
+    "notes": {
+      "en": "Think of の as a reversed \"of\": \"a teacher of Japanese\" is 日本語の先生, whereas 先生の日本語 would be \"the teacher's Japanese\". English often puts two nouns side by side (\"Japanese teacher\", \"car key\"), but Japanese needs の between them. If the second noun is obvious you can leave it out: これは私のです, \"This is mine.\" の only joins nouns; an adjective attaches to its noun directly, without の.",
+      "zhHant": "中文常把「的」省略（我媽媽、日文老師），但日文的名詞和名詞之間原則上要有「の」，要說「私の母」「日本語の先生」。相反地，「の」只用在名詞和名詞之間，形容詞修飾名詞時不能加：中文說大的包包，日文卻不能說「大きいのかばん」。順序也要注意，「先生の日本語」是老師說的日文，不是日文老師。後面的名詞很明顯時可以省略，例如「これは私のです」（這是我的）。"
+    },
+    "keys": ["の"],
+    "examples": [
+      {
+        "ja": "これは私の本です。",
+        "furigana": "これは{私|わたし}の{本|ほん}です。",
+        "en": "This is my book.",
+        "zhHant": "這是我的書。"
+      },
+      {
+        "ja": "田中さんは日本語の先生です。",
+        "furigana": "{田中|たなか}さんは{日本語|にほんご}の{先生|せんせい}です。",
+        "en": "Mr. Tanaka is a Japanese teacher.",
+        "zhHant": "田中先生是日文老師。"
+      },
+      {
+        "ja": "それはだれの鍵ですか。",
+        "furigana": "それはだれの{鍵|かぎ}ですか。",
+        "en": "Whose key is that?",
+        "zhHant": "那是誰的鑰匙？"
+      },
+      {
+        "ja": "あれは私のじゃありません。",
+        "furigana": "あれは{私|わたし}のじゃありません。",
+        "en": "That one over there is not mine.",
+        "zhHant": "那個不是我的。"
+      }
+    ],
+    "similar": ["n5-g-028", "n5-g-056"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "これは私（　）かばんです。",
+        "furigana": "これは{私|わたし}（　）かばんです。",
+        "options": ["は", "を", "の", "に"],
+        "answer": 2,
+        "en": "This is my bag.",
+        "zhHant": "這是我的包包。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんは（　）です。",
+        "furigana": "{山田|やまだ}さんは（　）です。",
+        "options": [
+          "{先生|せんせい}の{英語|えいご}",
+          "{英語|えいご}の{先生|せんせい}",
+          "{英語|えいご}{先生|せんせい}の",
+          "の{英語|えいご}{先生|せんせい}"
+        ],
+        "answer": 1,
+        "en": "Ms. Yamada is an English teacher.",
+        "zhHant": "山田小姐是英文老師。"
+      },
+      {
+        "kind": "particle",
+        "ja": "これは日本（　）時計です。",
+        "furigana": "これは{日本|にほん}（　）{時計|とけい}です。",
+        "options": ["の", "な", "い", "を"],
+        "answer": 0,
+        "en": "This is a Japanese watch.",
+        "zhHant": "這是日本的手錶。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["あれは", "だれ", "のかばん", "です"],
+        "suffix": "か。",
+        "en": "Whose bag is that over there?",
+        "zhHant": "那是誰的包包？"
+      },
+      {
+        "prefix": "{私|わたし}の",
+        "pieces": ["{母|はは}は", "{英語|えいご}", "の{先生|せんせい}", "です"],
+        "suffix": "。",
+        "en": "My mother is an English teacher.",
+        "zhHant": "我媽媽是英文老師。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-006",
+    "level": "N5",
+    "lesson": 1,
+    "pattern": "これ／それ／あれ／どれ",
+    "formation": "これ／それ／あれ + は + N + です；N + は + どれ + ですか",
+    "meaning": {
+      "en": "this one / that one (near you) / that one over there / which one",
+      "zhHant": "這個／那個（靠近對方）／那個（離雙方都遠）／哪一個"
+    },
+    "explanation": {
+      "en": "These words point at things and stand in for the noun itself. これ is something near the speaker, それ is something near the listener, and あれ is something far from both. どれ asks \"which one?\" when there are three or more things to choose from. They behave like nouns, so a particle or です can follow directly: これは辞書です, \"This is a dictionary.\"",
+      "zhHant": "這組詞用來指東西，本身就可以當名詞用。「これ」指離說話者近的東西，「それ」指離聽話者近的東西，「あれ」指離雙方都遠的東西；「どれ」是疑問詞，用來問三個以上的東西當中的哪一個。因為是名詞，後面可以直接接助詞或「です」，例如「これは辞書です」（這是字典）。"
+    },
+    "notes": {
+      "en": "English has only \"this\" and \"that\", so remember to split \"that\" in two: それ when the thing is near the person you are talking to, あれ when it is away from both of you. The words switch with the point of view: if someone holds something up and asks about これ, you answer with それ. They are basically for things; pointing at a person with これ sounds rude, so say この人 or こちら. Directly before a noun you need この／その／あの／どの instead (✕ これ本). As a subject どれ takes が, never は.",
+      "zhHant": "中文只分「這」和「那」兩層，日文卻分三層：靠近聽話者的是「それ」，離雙方都遠的才是「あれ」，不要把所有的那個都說成「あれ」。對話時要隨立場互換，對方拿著東西問「これ」，回答時就要說「それ」。這組詞基本上用來指事物，直接拿來指眼前的人很失禮；後面要接名詞時必須改用「この／その／あの／どの」，不能說「これ本」。「どれ」當主語時後面接「が」，不能接「は」。"
+    },
+    "keys": ["これ|それ|あれ|どれ"],
+    "examples": [
+      {
+        "ja": "これは日本語の辞書です。",
+        "furigana": "これは{日本語|にほんご}の{辞書|じしょ}です。",
+        "en": "This is a Japanese dictionary.",
+        "zhHant": "這是日文字典。"
+      },
+      {
+        "ja": "それは何ですか。",
+        "furigana": "それは{何|なん}ですか。",
+        "en": "What is that?",
+        "zhHant": "那是什麼？"
+      },
+      {
+        "ja": "あれは私の学校です。",
+        "furigana": "あれは{私|わたし}の{学校|がっこう}です。",
+        "en": "That over there is my school.",
+        "zhHant": "那是我的學校。"
+      },
+      {
+        "ja": "田中さんの傘はどれですか。",
+        "furigana": "{田中|たなか}さんの{傘|かさ}はどれですか。",
+        "en": "Which one is Mr. Tanaka's umbrella?",
+        "zhHant": "田中先生的雨傘是哪一把？"
+      }
+    ],
+    "similar": ["n5-g-007", "n5-g-008"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）は私の辞書です。",
+        "furigana": "（　）は{私|わたし}の{辞書|じしょ}です。",
+        "options": ["この", "これ", "その", "あの"],
+        "answer": 1,
+        "en": "This is my dictionary.",
+        "zhHant": "這是我的字典。"
+      },
+      {
+        "kind": "form",
+        "ja": "「あれは何ですか。」「（　）は病院です。」",
+        "furigana": "「あれは{何|なん}ですか。」「（　）は{病院|びょういん}です。」",
+        "options": ["これ", "それ", "あれ", "どれ"],
+        "answer": 2,
+        "en": "\"What is that over there?\" \"That is a hospital.\"",
+        "zhHant": "「那是什麼？」「那是醫院。」"
+      },
+      {
+        "kind": "form",
+        "ja": "「あなたのかばんは（　）ですか。」「あれです。」",
+        "furigana": "「あなたのかばんは（　）ですか。」「あれです。」",
+        "options": ["だれ", "いつ", "いくら", "どれ"],
+        "answer": 3,
+        "en": "\"Which one is your bag?\" \"It is that one over there.\"",
+        "zhHant": "「你的包包是哪一個？」「是那個。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あなたの",
+        "pieces": ["かばん", "は", "どれ", "です"],
+        "suffix": "か。",
+        "en": "Which one is your bag?",
+        "zhHant": "你的包包是哪一個？"
+      },
+      {
+        "prefix": "",
+        "pieces": ["あれは", "{田中|たなか}さん", "の{車|くるま}", "じゃ"],
+        "suffix": "ありません。",
+        "en": "That over there is not Mr. Tanaka's car.",
+        "zhHant": "那不是田中先生的車。"
+      }
+    ]
+  }
+]

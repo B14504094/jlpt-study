@@ -1,0 +1,547 @@
+[
+  {
+    "id": "n5-g-019",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜で（手段）",
+    "formation": "N（乗り物・道具・言語など）+ で + V",
+    "meaning": {
+      "en": "by / with / in (means, tool, transport, language)",
+      "zhHant": "用…、搭…（手段、工具、交通方式、語言）"
+    },
+    "explanation": {
+      "en": "で also marks the means used to do something: a vehicle (バスで行きます), a tool (はしで食べます), a language (日本語で話します) and so on. English uses by, with or in for these, but Japanese uses で for all of them. To ask how or by what means, use 何で.",
+      "zhHant": "「で」除了表示場所，還可以表示做某件事所用的手段，例如交通工具（「バスで行きます」）、工具（「はしで食べます」）、語言（「日本語で話します」）等。想問「用什麼、怎麼去」時，說「何で」。"
+    },
+    "notes": {
+      "en": "Chinese adds a verb (搭公車去, 用筷子吃), but in Japanese noun + で is enough: バスで行きます. Walking is not treated as a vehicle, so \"go on foot\" is 歩いて行きます rather than a noun + で, and \"with\" a person is と, not で. 何で read なんで often means \"why\", so say なにで when you mean \"by what means\". The place use of で looks identical; the noun tells you which one it is (公園で = at the park, バスで = by bus).",
+      "zhHant": "中文會說「搭公車去」「用筷子吃」，日語不必另外加動詞，「名詞＋で」就夠了：「バスで行きます」「はしで食べます」。走路不算交通工具，所以「走路去」不用「名詞＋で」，而是說「歩いて行きます」；「和某人一起」則要用「と」，不用「で」。「何で」唸成「なんで」時常被當成「為什麼」，問手段時唸「なにで」比較不會誤會。這個「で」和表示場所的「で」形式相同，要從前面的名詞判斷是場所還是手段。"
+    },
+    "keys": ["で"],
+    "examples": [
+      {
+        "ja": "毎日、電車で会社へ行きます。",
+        "furigana": "{毎日|まいにち}、{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。",
+        "en": "I go to work by train every day.",
+        "zhHant": "我每天搭電車去公司。"
+      },
+      {
+        "ja": "カレーはスプーンで食べます。",
+        "furigana": "カレーはスプーンで{食|た}べます。",
+        "en": "We eat curry with a spoon.",
+        "zhHant": "咖哩是用湯匙吃的。"
+      },
+      {
+        "ja": "学校へ何で行きますか。",
+        "furigana": "{学校|がっこう}へ{何|なに}で{行|い}きますか。",
+        "en": "How do you get to school?",
+        "zhHant": "你怎麼去學校？"
+      },
+      {
+        "ja": "日本語で手紙を書きました。",
+        "furigana": "{日本語|にほんご}で{手紙|てがみ}を{書|か}きました。",
+        "en": "I wrote a letter in Japanese.",
+        "zhHant": "我用日文寫了一封信。"
+      }
+    ],
+    "similar": ["n5-g-018", "n5-g-020"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "私は自転車（　）学校へ行きます。",
+        "furigana": "{私|わたし}は{自転車|じてんしゃ}（　）{学校|がっこう}へ{行|い}きます。",
+        "options": ["を", "で", "に", "が"],
+        "answer": 1,
+        "en": "I go to school by bicycle.",
+        "zhHant": "我騎腳踏車去學校。"
+      },
+      {
+        "kind": "particle",
+        "ja": "ナイフ（　）果物を切ります。",
+        "furigana": "ナイフ（　）{果物|くだもの}を{切|き}ります。",
+        "options": ["へ", "を", "に", "で"],
+        "answer": 3,
+        "en": "I cut fruit with a knife.",
+        "zhHant": "我用刀子切水果。"
+      },
+      {
+        "kind": "particle",
+        "ja": "毎朝、テレビ（　）ニュースを見ます。",
+        "furigana": "{毎朝|まいあさ}、テレビ（　）ニュースを{見|み}ます。",
+        "options": ["が", "に", "で", "へ"],
+        "answer": 2,
+        "en": "I watch the news on TV every morning.",
+        "zhHant": "我每天早上看電視上的新聞。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}は{毎朝|まいあさ}、",
+        "pieces": ["バス", "で{駅|えき}", "へ{行|い}き", "ます"],
+        "suffix": "。",
+        "en": "I go to the station by bus every morning.",
+        "zhHant": "我每天早上搭公車去車站。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-020",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜と（一緒に）",
+    "formation": "人のN + と（一緒に）+ V",
+    "meaning": {
+      "en": "with (a person); together with",
+      "zhHant": "和…（一起）、跟…"
+    },
+    "explanation": {
+      "en": "Put と after a person (or an animal) to show who you do something with: 友達と映画を見ます (I watch a movie with a friend). You can add 一緒に (together) after と to make \"together\" explicit; it is optional. To ask who with, use 誰と. If you do something alone, say 一人で, with no と.",
+      "zhHant": "「と」接在人（或動物）後面，表示一起做某件事的對象，例如「友達と映画を見ます」（和朋友看電影）。後面可以加上「一緒に」來強調「一起」，不加也可以。詢問時用「誰と」；如果是自己一個人做，則說「一人で」，不用「と」。"
+    },
+    "notes": {
+      "en": "This is the same と that joins nouns (パンと卵 = bread and eggs); here it links a person to the action instead of to another noun. English \"with\" also marks tools, but that is で, not と: ペンで書きます (write with a pen). 一緒に can also stand alone when the partner is obvious: 一緒に行きます (I'll go with you).",
+      "zhHant": "中文的「和朋友去」「跟朋友去」都說成「友達と行きます」。這個「と」和並列名詞的「と」（「パンと卵」）是同一個助詞，只是後面接的不是另一個名詞，而是動作。英文的 with 還可以表示工具，但日語的工具要用「で」（「ペンで書きます」），不能用「と」。對象很明顯的時候，也可以只說「一緒に」，例如「一緒に行きます」（我跟你一起去）。"
+    },
+    "keys": ["と一緒に", "と"],
+    "examples": [
+      {
+        "ja": "日曜日は家族と公園へ行きます。",
+        "furigana": "{日曜日|にちようび}は{家族|かぞく}と{公園|こうえん}へ{行|い}きます。",
+        "en": "On Sundays I go to the park with my family.",
+        "zhHant": "星期天我會和家人去公園。"
+      },
+      {
+        "ja": "誰と日本へ来ましたか。",
+        "furigana": "{誰|だれ}と{日本|にほん}へ{来|き}ましたか。",
+        "en": "Who did you come to Japan with?",
+        "zhHant": "你是和誰一起來日本的？"
+      },
+      {
+        "ja": "昨日、友達と一緒に宿題をしました。",
+        "furigana": "{昨日|きのう}、{友達|ともだち}と{一緒|いっしょ}に{宿題|しゅくだい}をしました。",
+        "en": "I did my homework together with a friend yesterday.",
+        "zhHant": "我昨天和朋友一起寫了作業。"
+      },
+      {
+        "ja": "毎朝、犬と散歩します。",
+        "furigana": "{毎朝|まいあさ}、{犬|いぬ}と{散歩|さんぽ}します。",
+        "en": "I take a walk with my dog every morning.",
+        "zhHant": "我每天早上和狗一起散步。"
+      }
+    ],
+    "similar": ["n5-g-011", "n5-g-019", "n5-g-022"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "昨日、母（　）デパートへ行きました。",
+        "furigana": "{昨日|きのう}、{母|はは}（　）デパートへ{行|い}きました。",
+        "options": ["を", "と", "で", "に"],
+        "answer": 1,
+        "en": "I went to the department store with my mother yesterday.",
+        "zhHant": "我昨天和媽媽去了百貨公司。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は友達（　）一緒に帰ります。",
+        "furigana": "{私|わたし}は{友達|ともだち}（　）{一緒|いっしょ}に{帰|かえ}ります。",
+        "options": ["に", "を", "へ", "と"],
+        "answer": 3,
+        "en": "I go home together with my friend.",
+        "zhHant": "我和朋友一起回家。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日、（　）と映画を見ますか。",
+        "furigana": "{明日|あした}、（　）と{映画|えいが}を{見|み}ますか。",
+        "options": ["{誰|だれ}", "どこ", "いつ", "{何時|なんじ}"],
+        "answer": 0,
+        "en": "Who are you going to see the movie with tomorrow?",
+        "zhHant": "你明天要和誰看電影？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{土曜日|どようび}に",
+        "pieces": ["{友達|ともだち}", "と{海|うみ}", "へ{行|い}き", "ました"],
+        "suffix": "。",
+        "en": "I went to the sea with a friend on Saturday.",
+        "zhHant": "星期六我和朋友去了海邊。"
+      },
+      {
+        "prefix": "{私|わたし}は{毎日|まいにち}、",
+        "pieces": ["{妹|いもうと}", "と{一緒|いっしょ}", "に{学校|がっこう}", "へ{行|い}きます"],
+        "suffix": "。",
+        "en": "I go to school together with my younger sister every day.",
+        "zhHant": "我每天和妹妹一起去學校。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-021",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜から〜まで",
+    "formation": "N（時間・場所）+ から、N（時間・場所）+ まで",
+    "meaning": {
+      "en": "from … to … / from … until …",
+      "zhHant": "從…到…"
+    },
+    "explanation": {
+      "en": "から marks the starting point and まで the end point, for both time and place: 九時から五時まで働きます (I work from nine to five), うちから駅まで歩きます (I walk from home to the station). Either one can be used alone, and both can be followed directly by です to state opening hours or a period: 銀行は三時までです.",
+      "zhHant": "「から」表示起點，「まで」表示終點，時間和地點都可以用：「九時から五時まで働きます」（從九點工作到五點）、「うちから駅まで歩きます」（從家裡走到車站）。兩者可以只用其中一個，也可以直接接「です」來說明營業時間或期間，例如「銀行は三時までです」。"
+    },
+    "notes": {
+      "en": "Chinese 從 and 到 stand before the word, but から and まで come after it: 九時から, not ✗から九時. に marks a single point in time (九時に始まります) and へ／に a destination, while から and まで mark the two ends of a span; do not add に after まで, because 〜までに means \"by (a deadline)\", a different pattern. The から that follows a whole sentence and means \"because\" is also a separate use.",
+      "zhHant": "中文的「從」「到」放在詞的前面，日語的「から」「まで」則接在後面：「九時から」「五時まで」，不能說成「から九時」。「に」表示單一的時間點（「九時に始まります」），「から」「まで」表示一段範圍的兩端，後面不要再加「に」，因為「までに」是「在…之前（期限）」的意思，是另一個句型。另外，接在句子後面表示原因的「から」也是不同的用法。"
+    },
+    "keys": ["から", "まで"],
+    "examples": [
+      {
+        "ja": "銀行は九時から三時までです。",
+        "furigana": "{銀行|ぎんこう}は{九時|くじ}から{三時|さんじ}までです。",
+        "en": "The bank is open from nine to three.",
+        "zhHant": "銀行從九點開到三點。"
+      },
+      {
+        "ja": "うちから学校までバスで行きます。",
+        "furigana": "うちから{学校|がっこう}までバスで{行|い}きます。",
+        "en": "I go from home to school by bus.",
+        "zhHant": "我從家裡搭公車到學校。"
+      },
+      {
+        "ja": "明日から夏休みです。",
+        "furigana": "{明日|あした}から{夏休|なつやす}みです。",
+        "en": "Summer vacation starts tomorrow.",
+        "zhHant": "明天開始放暑假。"
+      },
+      {
+        "ja": "デパートは何時までですか。",
+        "furigana": "デパートは{何時|なんじ}までですか。",
+        "en": "What time is the department store open until?",
+        "zhHant": "百貨公司開到幾點？"
+      }
+    ],
+    "similar": ["n5-g-016", "n5-g-017", "n5-g-061"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "授業は九時（　）十二時までです。",
+        "furigana": "{授業|じゅぎょう}は{九時|くじ}（　）{十二時|じゅうにじ}までです。",
+        "options": ["に", "から", "を", "へ"],
+        "answer": 1,
+        "en": "Class is from nine to twelve.",
+        "zhHant": "課從九點上到十二點。"
+      },
+      {
+        "kind": "particle",
+        "ja": "昨日は夜十時（　）勉強しました。",
+        "furigana": "{昨日|きのう}は{夜|よる}{十時|じゅうじ}（　）{勉強|べんきょう}しました。",
+        "options": ["へ", "を", "が", "まで"],
+        "answer": 3,
+        "en": "I studied until ten at night yesterday.",
+        "zhHant": "我昨天念書念到晚上十點。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は台湾（　）来ました。",
+        "furigana": "{私|わたし}は{台湾|たいわん}（　）{来|き}ました。",
+        "options": ["を", "で", "から", "の"],
+        "answer": 2,
+        "en": "I came from Taiwan.",
+        "zhHant": "我是從台灣來的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{郵便局|ゆうびんきょく}は",
+        "pieces": ["{九時|くじ}", "から{五時|ごじ}", "まで", "です"],
+        "suffix": "。",
+        "en": "The post office is open from nine to five.",
+        "zhHant": "郵局從九點開到五點。"
+      },
+      {
+        "prefix": "{私|わたし}は{毎日|まいにち}、",
+        "pieces": ["うち", "から{駅|えき}", "まで{歩|ある}き", "ます"],
+        "suffix": "。",
+        "en": "I walk from home to the station every day.",
+        "zhHant": "我每天從家裡走到車站。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-022",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜に（相手）",
+    "formation": "人のN + に + V（電話します・聞きます・書きます・教えます など）",
+    "meaning": {
+      "en": "to (a person); marks who receives the action",
+      "zhHant": "給…、向…（動作的對象）"
+    },
+    "explanation": {
+      "en": "に marks the person an action is directed at: the one who gets your call, letter, question or explanation. For example, 友達に電話します (I call a friend) and 先生に聞きます (I ask the teacher). If a thing is also involved, the thing takes を: 母に手紙を書きます (I write a letter to my mother). To ask who to, use 誰に.",
+      "zhHant": "「に」接在人的後面，表示動作的對象，也就是接電話、收信、被詢問、被教導的那個人，例如「友達に電話します」（打電話給朋友）、「先生に聞きます」（問老師）。句子裡如果還有「東西」，東西用「を」：「母に手紙を書きます」（寫信給媽媽）。詢問時用「誰に」。"
+    },
+    "notes": {
+      "en": "English often has no preposition here (call a friend, ask the teacher, meet a friend), so learners reach for を; in Japanese the person takes に: 友達に電話します, 先生に聞きます, 友達に会います. Chinese uses several words (給, 向, 跟) where Japanese uses just に. Compare と: 友達と話します is a two-way chat, while 友達に話します is telling the friend something.",
+      "zhHant": "中文會依動詞說「打電話給朋友」「向老師請教」「寫信給媽媽」，日語一律是「人＋に」。要特別注意「問老師」「見朋友」在中文裡人直接放在動詞後面，但日語要說「先生に聞きます」「友達に会います」，不能用「を」。和「と」比較：「友達と話します」是彼此交談，「友達に話します」則是把事情告訴朋友。"
+    },
+    "keys": ["に"],
+    "examples": [
+      {
+        "ja": "毎週、母に電話します。",
+        "furigana": "{毎週|まいしゅう}、{母|はは}に{電話|でんわ}します。",
+        "en": "I call my mother every week.",
+        "zhHant": "我每個星期都打電話給媽媽。"
+      },
+      {
+        "ja": "友達に手紙を書きました。",
+        "furigana": "{友達|ともだち}に{手紙|てがみ}を{書|か}きました。",
+        "en": "I wrote a letter to a friend.",
+        "zhHant": "我寫了一封信給朋友。"
+      },
+      {
+        "ja": "誰にその写真を見せましたか。",
+        "furigana": "{誰|だれ}にその{写真|しゃしん}を{見|み}せましたか。",
+        "en": "Who did you show that photo to?",
+        "zhHant": "你把那張照片給誰看了？"
+      },
+      {
+        "ja": "明日、先生に聞きます。",
+        "furigana": "{明日|あした}、{先生|せんせい}に{聞|き}きます。",
+        "en": "I'll ask the teacher tomorrow.",
+        "zhHant": "我明天去問老師。"
+      }
+    ],
+    "similar": ["n5-g-015", "n5-g-020", "n5-g-075"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "明日、田中さん（　）電話します。",
+        "furigana": "{明日|あした}、{田中|たなか}さん（　）{電話|でんわ}します。",
+        "options": ["を", "に", "で", "の"],
+        "answer": 1,
+        "en": "I'll call Mr. Tanaka tomorrow.",
+        "zhHant": "我明天會打電話給田中先生。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は先生（　）質問しました。",
+        "furigana": "{私|わたし}は{先生|せんせい}（　）{質問|しつもん}しました。",
+        "options": ["を", "で", "の", "に"],
+        "answer": 3,
+        "en": "I asked the teacher a question.",
+        "zhHant": "我問了老師一個問題。"
+      },
+      {
+        "kind": "particle",
+        "ja": "昨日、駅で先生（　）会いました。",
+        "furigana": "{昨日|きのう}、{駅|えき}で{先生|せんせい}（　）{会|あ}いました。",
+        "options": ["に", "を", "へ", "で"],
+        "answer": 0,
+        "en": "I met my teacher at the station yesterday.",
+        "zhHant": "我昨天在車站遇到了老師。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}、",
+        "pieces": ["{国|くに}", "の{母|はは}", "に{電話|でんわ}し", "ました"],
+        "suffix": "。",
+        "en": "I called my mother back home yesterday.",
+        "zhHant": "我昨天打了電話給老家的媽媽。"
+      },
+      {
+        "prefix": "{私|わたし}は",
+        "pieces": ["{妹|いもうと}", "に{英語|えいご}", "を{教|おし}え", "ます"],
+        "suffix": "。",
+        "en": "I teach my younger sister English.",
+        "zhHant": "我教妹妹英文。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-023",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜が",
+    "formation": "N + が + V／述語（疑問詞 + が、N + が + わかります・あります など）",
+    "meaning": {
+      "en": "(subject particle) marks who or what does or is something",
+      "zhHant": "（主語助詞）表示動作或狀態的主體"
+    },
+    "explanation": {
+      "en": "が marks the subject of a sentence. Use it (1) when the subject is new information, for example when you report something you have just noticed or answer a who/what question: 田中さんが来ました; (2) after a question word that is the subject (誰が, 何が, どれが, never は), and in the answer to it; (3) with certain verbs such as わかります and あります, where the thing understood or possessed takes が: 日本語がわかります.",
+      "zhHant": "「が」表示句子的主語，主要用在三種情況。(1) 主語是新資訊，例如描述剛發現的事，或回答「誰、什麼」的問題：「田中さんが来ました」。(2) 疑問詞當主語時用「が」，如「誰が」「何が」「どれが」，回答時也用「が」。(3) 和「わかります」「あります」等動詞搭配，表示懂的、擁有的對象：「日本語がわかります」。"
+    },
+    "notes": {
+      "en": "は presents a topic both speakers already have in mind, and the point of the sentence comes after it; が picks out the subject itself as the new or important part. Compare 田中さんは来ました (as for Tanaka, he came) with 田中さんが来ました (it is Tanaka who came). Typical mistakes are ✗誰は来ますか (a question word cannot be a topic) and ✗英語をわかります (correct: 英語がわかります). The が that joins two sentences and means \"but\" is a different use.",
+      "zhHant": "中文沒有助詞，「は」和「が」翻譯出來常常一樣，所以最容易混淆：「は」提出雙方都已經知道的主題，重點在後面的說明；「が」則把主語本身當作重點或新資訊。常見的錯誤有「誰は来ますか」（疑問詞不能當主題，要用「が」）和「英語をわかります」（「わかります」前面要用「が」）。至於連接兩個句子、表示「但是」的「が」，是另一種用法。"
+    },
+    "keys": ["が"],
+    "examples": [
+      {
+        "ja": "明日、誰が来ますか。",
+        "furigana": "{明日|あした}、{誰|だれ}が{来|き}ますか。",
+        "en": "Who is coming tomorrow?",
+        "zhHant": "明天誰會來？"
+      },
+      {
+        "ja": "田中さんがこの写真を撮りました。",
+        "furigana": "{田中|たなか}さんがこの{写真|しゃしん}を{撮|と}りました。",
+        "en": "Mr. Tanaka took this photo.",
+        "zhHant": "這張照片是田中先生拍的。"
+      },
+      {
+        "ja": "すみません、日本語がわかりません。",
+        "furigana": "すみません、{日本語|にほんご}がわかりません。",
+        "en": "Sorry, I don't understand Japanese.",
+        "zhHant": "不好意思，我不懂日文。"
+      },
+      {
+        "ja": "昨日の夜、雨が降りました。",
+        "furigana": "{昨日|きのう}の{夜|よる}、{雨|あめ}が{降|ふ}りました。",
+        "en": "It rained last night.",
+        "zhHant": "昨天晚上下雨了。"
+      }
+    ],
+    "similar": ["n5-g-001", "n5-g-009", "n5-g-015", "n5-g-030", "n5-g-063"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "どのバス（　）駅へ行きますか。",
+        "furigana": "どのバス（　）{駅|えき}へ{行|い}きますか。",
+        "options": ["は", "を", "に", "が"],
+        "answer": 3,
+        "en": "Which bus goes to the station?",
+        "zhHant": "哪一班公車會到車站？"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は漢字（　）わかりません。",
+        "furigana": "{私|わたし}は{漢字|かんじ}（　）わかりません。",
+        "options": ["が", "を", "に", "へ"],
+        "answer": 0,
+        "en": "I don't understand kanji.",
+        "zhHant": "我看不懂漢字。"
+      },
+      {
+        "kind": "particle",
+        "ja": "あ、先生（　）来ました。",
+        "furigana": "あ、{先生|せんせい}（　）{来|き}ました。",
+        "options": ["を", "に", "が", "の"],
+        "answer": 2,
+        "en": "Oh, the teacher is here.",
+        "zhHant": "啊，老師來了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、",
+        "pieces": ["どの", "{電車|でんしゃ}", "が{東京|とうきょう}", "へ{行|い}きます"],
+        "suffix": "か。",
+        "en": "Excuse me, which train goes to Tokyo?",
+        "zhHant": "不好意思，請問哪一班電車開往東京？"
+      },
+      {
+        "prefix": "{私|わたし}は",
+        "pieces": ["{日本語|にほんご}", "の{新聞|しんぶん}", "が", "わかりません"],
+        "suffix": "。",
+        "en": "I can't understand Japanese newspapers.",
+        "zhHant": "我看不懂日文報紙。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-024",
+    "level": "N5",
+    "lesson": 4,
+    "pattern": "〜ね／〜よ",
+    "formation": "文 + ね／文 + よ",
+    "meaning": {
+      "en": "ね: …, isn't it? / right? (seeking agreement); よ: …, you know (telling something new)",
+      "zhHant": "…吧、…呢（徵求同意）／…喔（告知對方不知道的事）"
+    },
+    "explanation": {
+      "en": "Both particles go at the very end of a sentence and show how the speaker thinks the information relates to the listener. ね is for something you expect the listener to know or feel too: it asks for agreement or confirmation (明日は休みですね, \"Tomorrow is a day off, isn't it?\"). よ is for something you think the listener does not know or has not noticed: it informs, reminds or warns (明日は休みですよ, \"Tomorrow is a day off, you know\").",
+      "zhHant": "兩者都放在句子的最後，表示說話者認為這個訊息和對方的關係。「ね」用在覺得對方也知道、也有同感的時候，用來徵求同意或確認：「明日は休みですね」（明天放假對吧）。「よ」用在覺得對方不知道或沒注意到的時候，用來告知、提醒或警告：「明日は休みですよ」（明天放假喔）。"
+    },
+    "notes": {
+      "en": "ね is close to Chinese 吧／呢 and よ to 喔／唷, but they cannot be swapped freely. Do not use ね for things only you can know (✗私は学生ですね when introducing yourself), and go easy on よ with teachers and superiors: said about something they obviously know, it sounds pushy. Unlike the question particle か, ね does not really ask; it expects agreement, as in the reply そうですね.",
+      "zhHant": "「ね」接近中文的「吧」「呢」，「よ」接近「喔」「唷」，但兩者不能隨意互換。只有自己才知道的事不能用「ね」（自我介紹時不說「私は学生ですね」）；對方明明知道的事卻用「よ」，聽起來像在說教，對老師、上司要少用。和疑問的「か」不同，「ね」並不是真的在發問，而是預期對方會回答「そうですね」表示同意。"
+    },
+    "keys": ["ね", "よ"],
+    "examples": [
+      {
+        "ja": "今日も雨ですね。",
+        "furigana": "{今日|きょう}も{雨|あめ}ですね。",
+        "en": "It's raining again today, isn't it?",
+        "zhHant": "今天也下雨呢。"
+      },
+      {
+        "ja": "このバスは駅へ行きませんよ。",
+        "furigana": "このバスは{駅|えき}へ{行|い}きませんよ。",
+        "en": "This bus doesn't go to the station, you know.",
+        "zhHant": "這班公車不到車站喔。"
+      },
+      {
+        "ja": "テストは明日ですね。",
+        "furigana": "テストは{明日|あした}ですね。",
+        "en": "The test is tomorrow, right?",
+        "zhHant": "考試是明天對吧？"
+      },
+      {
+        "ja": "あそこに交番がありますよ。",
+        "furigana": "あそこに{交番|こうばん}がありますよ。",
+        "en": "There's a police box over there, you know.",
+        "zhHant": "那邊有派出所喔。"
+      }
+    ],
+    "similar": ["n5-g-003", "n5-g-059"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "A「山田さんです（　）。」B「はい、山田です。」",
+        "furigana": "A「{山田|やまだ}さんです（　）。」B「はい、{山田|やまだ}です。」",
+        "options": ["よ", "を", "ね", "に"],
+        "answer": 2,
+        "en": "A: You're Mr. Yamada, aren't you? B: Yes, I'm Yamada.",
+        "zhHant": "A：您是山田先生吧？B：是的，我是山田。"
+      },
+      {
+        "kind": "particle",
+        "ja": "A「その店は今日、休みです（　）。」B「えっ、そうですか。」",
+        "furigana": "A「その{店|みせ}は{今日|きょう}、{休|やす}みです（　）。」B「えっ、そうですか。」",
+        "options": ["よ", "ね", "を", "に"],
+        "answer": 0,
+        "en": "A: That shop is closed today, you know. B: Oh, really?",
+        "zhHant": "A：那家店今天沒開喔。B：咦，是嗎？"
+      },
+      {
+        "kind": "particle",
+        "ja": "A「今日も雪ですね。」B「ええ、そうです（　）。」",
+        "furigana": "A「{今日|きょう}も{雪|ゆき}ですね。」B「ええ、そうです（　）。」",
+        "options": ["か", "ね", "を", "に"],
+        "answer": 1,
+        "en": "A: It's snowing again today, isn't it? B: Yes, it is, isn't it.",
+        "zhHant": "A：今天也下雪呢。B：是啊，真的呢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}の",
+        "pieces": ["テストは", "{九時|くじ}", "から", "ですね"],
+        "suffix": "。",
+        "en": "Tomorrow's test starts at nine, right?",
+        "zhHant": "明天的考試是九點開始對吧？"
+      },
+      {
+        "prefix": "{先生|せんせい}は{今|いま}、",
+        "pieces": ["{二階|にかい}", "の{教室|きょうしつ}", "にいます", "よ"],
+        "suffix": "。",
+        "en": "The teacher is in the classroom on the second floor now, you know.",
+        "zhHant": "老師現在在二樓的教室喔。"
+      }
+    ]
+  }
+]

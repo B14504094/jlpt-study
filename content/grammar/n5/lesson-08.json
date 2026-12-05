@@ -1,0 +1,526 @@
+[
+  {
+    "id": "n5-g-043",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜てから",
+    "formation": "Vて形 + から",
+    "meaning": {
+      "en": "after doing …; since doing …",
+      "zhHant": "…之後（才）…；自從…以後"
+    },
+    "explanation": {
+      "en": "て-form + から shows that the first action is completed before the second one starts: 宿題をしてから、遊びます ('I play after doing my homework'). The verb before から is always in the て-form; the tense is decided by the verb at the end of the sentence. It can also mark a starting point ('since …'), as in 日本に来てから ('since I came to Japan').",
+      "zhHant": "動詞「て」形加上「から」，表示前面的動作做完之後，才進行後面的動作：「宿題をしてから、遊びます」（寫完作業之後才玩）。「から」前面一定是「て」形，時態由句尾的動詞決定。另外也可以表示「自從…以後」，例如「日本に来てから」（自從來到日本以後）。"
+    },
+    "notes": {
+      "en": "Plain 〜て、〜 simply lists actions, while 〜てから stresses 'first A, and only then B'; it is normally used once in a sentence. Don't confuse it with から 'because', which follows a complete sentence: 食べますから and 食べたから mean 'because …', and only 食べてから means 'after eating'. 〜たあとで is close in meaning but just states the time order, and it follows the た-form.",
+      "zhHant": "單純的「〜て、〜」只是依序列出動作，「〜てから」則強調一定要先做完A才做B，一個句子通常只用一次。注意不要和表示原因的「から」混淆：受中文「吃了之後」的影響說成「食べたから」，意思會變成因為吃了；表示先後順序時前面一定是「て」形。意思相近的「〜たあとで」只是單純說明時間的先後，前面接「た」形。"
+    },
+    "keys": ["てから", "でから"],
+    "examples": [
+      {
+        "ja": "手を洗ってから、ご飯を食べます。",
+        "furigana": "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べます。",
+        "en": "I eat after washing my hands.",
+        "zhHant": "我洗完手之後才吃飯。"
+      },
+      {
+        "ja": "少し休んでから、出かけませんか。",
+        "furigana": "{少|すこ}し{休|やす}んでから、{出|で}かけませんか。",
+        "en": "Shall we go out after resting a little?",
+        "zhHant": "要不要休息一下再出門？"
+      },
+      {
+        "ja": "日本に来てから、毎日日本語を話しています。",
+        "furigana": "{日本|にほん}に{来|き}てから、{毎日|まいにち}{日本語|にほんご}を{話|はな}しています。",
+        "en": "Since coming to Japan, I have been speaking Japanese every day.",
+        "zhHant": "來日本之後，我每天都說日語。"
+      },
+      {
+        "ja": "仕事が終わってから、何をしますか。",
+        "furigana": "{仕事|しごと}が{終|お}わってから、{何|なに}をしますか。",
+        "en": "What will you do after work finishes?",
+        "zhHant": "下班之後你要做什麼？"
+      }
+    ],
+    "similar": ["n5-g-037", "n5-g-053", "n5-g-061"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "歯を（　）から、寝ます。",
+        "furigana": "{歯|は}を（　）から、{寝|ね}ます。",
+        "options": ["{磨|みが}きて", "{磨|みが}って", "{磨|みが}いて", "{磨|みが}いで"],
+        "answer": 2,
+        "en": "I go to bed after brushing my teeth.",
+        "zhHant": "我刷完牙之後才睡覺。"
+      },
+      {
+        "kind": "particle",
+        "ja": "晩ご飯を食べて（　）、お風呂に入ります。",
+        "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べて（　）、お{風呂|ふろ}に{入|はい}ります。",
+        "options": ["を", "へ", "が", "から"],
+        "answer": 3,
+        "en": "I take a bath after eating dinner.",
+        "zhHant": "我吃完晚餐之後才洗澡。"
+      },
+      {
+        "kind": "form",
+        "ja": "うちへ（　）から、宿題をします。",
+        "furigana": "うちへ（　）から、{宿題|しゅくだい}をします。",
+        "options": ["{帰|かえ}て", "{帰|かえ}って", "{帰|かえ}りて", "{帰|かえ}んで"],
+        "answer": 1,
+        "en": "I do my homework after I get home.",
+        "zhHant": "我回到家之後才寫作業。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{朝|あさ}ご{飯|はん}",
+        "pieces": ["を", "{食|た}べて", "から", "{新聞|しんぶん}"],
+        "suffix": "を{読|よ}みます。",
+        "en": "I read the newspaper after eating breakfast.",
+        "zhHant": "我吃完早餐之後才看報紙。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-044",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜ないでください",
+    "formation": "Vない形 + でください",
+    "meaning": {
+      "en": "please don't …",
+      "zhHant": "請不要…"
+    },
+    "explanation": {
+      "en": "ない-form + でください politely asks someone not to do something: ここで走らないでください ('Please don't run here'). To make the ない-form from the ます-form, Group 1 verbs change the い-row sound before ます to the あ-row and add ない (書きます → 書かない, 飲みます → 飲まない; note that い becomes わ: 買います → 買わない). Group 2 verbs replace ます with ない (食べます → 食べない), and the irregular verbs are します → しない and 来ます → 来ない (こない).",
+      "zhHant": "動詞「ない」形加上「でください」，用來禮貌地請對方不要做某件事：「ここで走らないでください」（請不要在這裡跑）。「ない」形的變法：第一類動詞把「ます」前面的「い」段音改成「あ」段音，再加「ない」（「書きます」→「書かない」、「飲みます」→「飲まない」；要注意「い」會變成「わ」：「買います」→「買わない」）。第二類動詞把「ます」換成「ない」（「食べます」→「食べない」）；第三類（不規則）動詞是「します」→「しない」、「来ます」→「来ない」，其中「来ない」唸作「こない」。"
+    },
+    "notes": {
+      "en": "It is the negative counterpart of 〜てください, but it is built on the ない-form, never on the て-form or ません: ✗ 撮ってないでください, ✗ 撮りませんでください, ✗ 撮らなくてください. Chinese 請不要／請別 stands before the verb, whereas in Japanese the negative request follows it. Being a request, it sounds softer than the rule-like 〜てはいけません and is the natural way to ask someone personally not to do something.",
+      "zhHant": "這是「〜てください」的否定說法，但要從「ない」形來變，不是從「て」形或「ません」：「撮ってないでください」「撮りませんでください」「撮らなくてください」都是錯的。中文的「請不要」「請別」放在動詞前面，日文則接在動詞的後面。它是請求的語氣，比像規定一樣的「〜てはいけません」柔和，當面請別人不要做某事時用這個比較自然。"
+    },
+    "keys": ["ないでください"],
+    "examples": [
+      {
+        "ja": "ここで写真を撮らないでください。",
+        "furigana": "ここで{写真|しゃしん}を{撮|と}らないでください。",
+        "en": "Please don't take photos here.",
+        "zhHant": "請不要在這裡拍照。"
+      },
+      {
+        "ja": "部屋の電気を消さないでください。",
+        "furigana": "{部屋|へや}の{電気|でんき}を{消|け}さないでください。",
+        "en": "Please don't turn off the light in the room.",
+        "zhHant": "請不要關掉房間的燈。"
+      },
+      {
+        "ja": "明日のテストを忘れないでください。",
+        "furigana": "{明日|あした}のテストを{忘|わす}れないでください。",
+        "en": "Please don't forget tomorrow's test.",
+        "zhHant": "請不要忘記明天的考試。"
+      },
+      {
+        "ja": "夜、洗濯をしないでください。",
+        "furigana": "{夜|よる}、{洗濯|せんたく}をしないでください。",
+        "en": "Please don't do laundry at night.",
+        "zhHant": "晚上請不要洗衣服。"
+      }
+    ],
+    "similar": ["n5-g-038", "n5-g-042", "n5-g-048"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ここに荷物を（　）ください。",
+        "furigana": "ここに{荷物|にもつ}を（　）ください。",
+        "options": ["{置|お}きないで", "{置|お}くないで", "{置|お}かないで", "{置|お}かなくて"],
+        "answer": 2,
+        "en": "Please don't put your luggage here.",
+        "zhHant": "請不要把行李放在這裡。"
+      },
+      {
+        "kind": "form",
+        "ja": "病院の中でたばこを（　）ください。",
+        "furigana": "{病院|びょういん}の{中|なか}でたばこを（　）ください。",
+        "options": ["{吸|す}あないで", "{吸|す}わないで", "{吸|す}いないで", "{吸|す}うないで"],
+        "answer": 1,
+        "en": "Please don't smoke inside the hospital.",
+        "zhHant": "請不要在醫院裡抽菸。"
+      },
+      {
+        "kind": "form",
+        "ja": "この辞書は使わない（　）。",
+        "furigana": "この{辞書|じしょ}は{使|つか}わない（　）。",
+        "options": ["てください", "をください", "にください", "でください"],
+        "answer": 3,
+        "en": "Please don't use this dictionary.",
+        "zhHant": "請不要用這本字典。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{白|しろ}い", "ボタン", "を{押|お}さ", "ないで"],
+        "suffix": "ください。",
+        "en": "Please don't press this white button.",
+        "zhHant": "請不要按這個白色的按鈕。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-045",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜なくてもいい",
+    "formation": "Vない形（〜ない → 〜なくて）+ も + いい（です）",
+    "meaning": {
+      "en": "don't have to …; need not …",
+      "zhHant": "不用…；不…也可以"
+    },
+    "explanation": {
+      "en": "Change the final い of the ない-form to くて and add もいいです to say that something is not necessary: 行かない → 行かなくてもいいです ('You don't have to go'). Literally it means 'even if you don't do it, it's fine'. Use it to free someone from an obligation, or add か to check whether something really has to be done.",
+      "zhHant": "把動詞「ない」形的「い」改成「くて」，再加上「もいいです」，表示沒有必要做某件事：「行かない」→「行かなくてもいいです」（不去也可以）。字面上的意思是「就算不做也沒關係」。可以用來告訴對方不必這麼做，句尾加「か」則是確認是不是一定得做。"
+    },
+    "notes": {
+      "en": "English 'don't have to' is not 'must not', and Chinese 不用 is not 不可以: 行かなくてもいい means there is no need to go, while 行ってはいけない means going is forbidden. It is the opposite of 〜なければならない and the negative partner of 〜てもいい. Build it from ない → なくて, not from the て-form: ✗ 行かないてもいい, ✗ 行ってなくてもいい.",
+      "zhHant": "要分清楚不用做和不可以做：不用去是「行かなくてもいい」，不可以去是「行ってはいけない」，意思完全不同。這個句型是「〜なければならない」（必須）的相反，也是「〜てもいい」的否定版。變化時是把「ない」改成「なくて」，不能說成「行かないてもいい」或「行ってなくてもいい」。"
+    },
+    "keys": ["なくてもいい"],
+    "examples": [
+      {
+        "ja": "明日は学校へ来なくてもいいです。",
+        "furigana": "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
+        "en": "You don't have to come to school tomorrow.",
+        "zhHant": "明天不用來學校。"
+      },
+      {
+        "ja": "ここでは靴を脱がなくてもいいです。",
+        "furigana": "ここでは{靴|くつ}を{脱|ぬ}がなくてもいいです。",
+        "en": "You don't have to take off your shoes here.",
+        "zhHant": "在這裡不用脫鞋子。"
+      },
+      {
+        "ja": "この漢字は覚えなくてもいいですか。",
+        "furigana": "この{漢字|かんじ}は{覚|おぼ}えなくてもいいですか。",
+        "en": "Is it all right if I don't memorize this kanji?",
+        "zhHant": "這個漢字不用背嗎？"
+      },
+      {
+        "ja": "今日は晩ご飯を作らなくてもいいです。",
+        "furigana": "{今日|きょう}は{晩|ばん}ご{飯|はん}を{作|つく}らなくてもいいです。",
+        "en": "You don't have to make dinner today.",
+        "zhHant": "今天不用做晚餐。"
+      }
+    ],
+    "similar": ["n5-g-041", "n5-g-046", "n5-g-042"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "日曜日は早く（　）もいいです。",
+        "furigana": "{日曜日|にちようび}は{早|はや}く（　）もいいです。",
+        "options": ["{起|お}きないて", "{起|お}きなくで", "{起|お}きらなくて", "{起|お}きなくて"],
+        "answer": 3,
+        "en": "You don't have to get up early on Sundays.",
+        "zhHant": "星期天不用早起。"
+      },
+      {
+        "kind": "form",
+        "ja": "この作文は今日（　）もいいです。",
+        "furigana": "この{作文|さくぶん}は{今日|きょう}（　）もいいです。",
+        "options": ["{出|だ}しなくて", "{出|だ}さなくて", "{出|だ}すなくて", "{出|だ}さないくて"],
+        "answer": 1,
+        "en": "You don't have to hand in this composition today.",
+        "zhHant": "這篇作文今天不交也可以。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日は薬を飲まなくても（　）。",
+        "furigana": "{今日|きょう}は{薬|くすり}を{飲|の}まなくても（　）。",
+        "options": ["いけません", "なりません", "いいです", "ください"],
+        "answer": 2,
+        "en": "You don't have to take the medicine today.",
+        "zhHant": "今天不吃藥也可以。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は",
+        "pieces": ["ネクタイ", "を", "しなくても", "いい"],
+        "suffix": "ですよ。",
+        "en": "You don't have to wear a tie today.",
+        "zhHant": "今天不用打領帶喔。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-046",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜なければならない",
+    "formation": "Vない形（〜ない → 〜なければ）+ ならない（なりません）",
+    "meaning": {
+      "en": "must …; have to …",
+      "zhHant": "必須…；一定要…"
+    },
+    "explanation": {
+      "en": "Replace the final い of the ない-form with ければ and add なりません to say that something is necessary or a duty: 行かない → 行かなければなりません ('I have to go'). It is a double negative, literally 'if I don't do it, it won't do', so the meaning is positive: 'must do'. 〜なくてはいけません has the same meaning and is common in conversation.",
+      "zhHant": "把動詞「ない」形的「い」換成「ければ」，再加上「なりません」，表示義務或必要：「行かない」→「行かなければなりません」（必須去）。這是雙重否定的說法，字面上是「不做的話就不行」，所以整句是肯定的「一定要做」。「〜なくてはいけません」意思相同，會話中很常用。"
+    },
+    "notes": {
+      "en": "Because it contains two negatives, learners often take it for 'must not' (that is 〜てはいけません) or drop one of the negatives: ✗ 行かなければなります. Chinese 必須／得 and English 'must' come before the verb, but this whole ending follows the verb. Its opposite is 〜なくてもいいです ('don't have to'); in casual speech it shortens to 〜なきゃ or 〜なくちゃ.",
+      "zhHant": "因為句子裡有兩個否定，很容易被誤解成不可以做；其實意思是非做不可，不可以做要用「〜てはいけません」。兩個否定缺一不可，像「行かなければなります」就是錯的。相反的意思（不用做）是「〜なくてもいいです」；口語常縮短成「〜なきゃ」「〜なくちゃ」。"
+    },
+    "keys": ["なければなりません", "なくてはいけません"],
+    "examples": [
+      {
+        "ja": "明日は6時に起きなければなりません。",
+        "furigana": "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
+        "en": "I have to get up at six tomorrow.",
+        "zhHant": "我明天必須六點起床。"
+      },
+      {
+        "ja": "毎日、薬を飲まなければなりません。",
+        "furigana": "{毎日|まいにち}、{薬|くすり}を{飲|の}まなければなりません。",
+        "en": "I have to take medicine every day.",
+        "zhHant": "我每天都必須吃藥。"
+      },
+      {
+        "ja": "今日、この本を返さなければなりませんか。",
+        "furigana": "{今日|きょう}、この{本|ほん}を{返|かえ}さなければなりませんか。",
+        "en": "Do I have to return this book today?",
+        "zhHant": "這本書今天一定要還嗎？"
+      },
+      {
+        "ja": "漢字をたくさん覚えなくてはいけません。",
+        "furigana": "{漢字|かんじ}をたくさん{覚|おぼ}えなくてはいけません。",
+        "en": "I have to memorize a lot of kanji.",
+        "zhHant": "我得背很多漢字。"
+      }
+    ],
+    "similar": ["n5-g-045", "n5-g-042"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "来月、国へ（　）なりません。",
+        "furigana": "{来月|らいげつ}、{国|くに}へ（　）なりません。",
+        "options": ["{帰|かえ}らなければ", "{帰|かえ}りなければ", "{帰|かえ}るなければ", "{帰|かえ}らないければ"],
+        "answer": 0,
+        "en": "I have to go back to my country next month.",
+        "zhHant": "我下個月必須回國。"
+      },
+      {
+        "kind": "form",
+        "ja": "学生は毎日宿題をしなければ（　）。",
+        "furigana": "{学生|がくせい}は{毎日|まいにち}{宿題|しゅくだい}をしなければ（　）。",
+        "options": ["なります", "ありません", "なりません", "ください"],
+        "answer": 2,
+        "en": "Students have to do homework every day.",
+        "zhHant": "學生每天都必須寫作業。"
+      },
+      {
+        "kind": "form",
+        "ja": "「明日も来なければなりませんか。」「いいえ、（　）。」",
+        "furigana": "「{明日|あした}も{来|こ}なければなりませんか。」「いいえ、（　）。」",
+        "options": ["{来|こ}なければなりません", "{来|き}てください", "{来|こ}なくてもいけません", "{来|こ}なくてもいいです"],
+        "answer": 3,
+        "en": "\"Do I have to come tomorrow too?\" \"No, you don't have to.\"",
+        "zhHant": "「明天也一定要來嗎？」「不，不來也沒關係。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日曜日|にちようび}も",
+        "pieces": ["{会社|かいしゃ}", "へ", "{行|い}かなければ", "なり"],
+        "suffix": "ません。",
+        "en": "I have to go to the office on Sunday too.",
+        "zhHant": "我星期天也必須去公司。"
+      },
+      {
+        "prefix": "{毎日|まいにち}",
+        "pieces": ["{漢字|かんじ}を", "{練習|れんしゅう}し", "なければ", "なり"],
+        "suffix": "ません。",
+        "en": "I have to practice kanji every day.",
+        "zhHant": "我每天都必須練習漢字。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-047",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜くて／〜で",
+    "formation": "い形容詞（〜い → 〜くて）／な形容詞 + で／N + で",
+    "meaning": {
+      "en": "… and … (linking adjectives and nouns)",
+      "zhHant": "又…又…；既…而且…（連接形容詞、名詞）"
+    },
+    "explanation": {
+      "en": "To put two or more descriptions into one sentence, change every adjective or noun except the last into its て-form. い-adjectives replace い with くて (安い → 安くて), while な-adjectives and nouns take で (静か → 静かで, 学生 → 学生で); いい is irregular and becomes よくて. Tense and politeness appear only at the end of the sentence: 安くておいしかったです ('It was cheap and tasty').",
+      "zhHant": "想把兩個以上的描述連成一句時，除了最後一個，前面的形容詞或名詞都要變成「て」形。「い」形容詞把「い」改成「くて」（「安い」→「安くて」），「な」形容詞和名詞則加「で」（「静か」→「静かで」、「学生」→「学生で」）；「いい」比較特別，要變成「よくて」。時態和禮貌程度只在句尾表示，例如「安くておいしかったです」（那時又便宜又好吃）。"
+    },
+    "notes": {
+      "en": "Adjectives cannot be joined with と (it links nouns only) or simply placed side by side: ✗ 安いとおいしいです, ✗ 安いおいしいです → ○ 安くておいしいです. Don't mix the endings either: ✗ 安いで, ✗ 静かくて. The linked descriptions should point in the same direction (both good or both bad); for a contrast such as 'cheap but not tasty' use が, and for linking verbs use the verb て-form.",
+      "zhHant": "中文可以直接把形容詞並列，但日文不能用「と」連接形容詞（「と」只能連接名詞），也不能直接排在一起：✗「安いとおいしいです」、✗「安いおいしいです」。詞尾也不能弄錯：「い」形容詞不加「で」（✗「安いで」），「な」形容詞不加「くて」（✗「静かくて」）。用這個句型連接的內容評價方向要一致；如果是便宜但是不好吃這種轉折，要改用「が」，連接動詞則用動詞的「て」形。"
+    },
+    "keys": ["くて", "で、"],
+    "examples": [
+      {
+        "ja": "このレストランは安くておいしいです。",
+        "furigana": "このレストランは{安|やす}くておいしいです。",
+        "en": "This restaurant is cheap and good.",
+        "zhHant": "這家餐廳又便宜又好吃。"
+      },
+      {
+        "ja": "この町は静かで、きれいです。",
+        "furigana": "この{町|まち}は{静|しず}かで、きれいです。",
+        "en": "This town is quiet and pretty.",
+        "zhHant": "這個城鎮又安靜又漂亮。"
+      },
+      {
+        "ja": "兄は大学生で、東京に住んでいます。",
+        "furigana": "{兄|あに}は{大学生|だいがくせい}で、{東京|とうきょう}に{住|す}んでいます。",
+        "en": "My older brother is a university student and lives in Tokyo.",
+        "zhHant": "我哥哥是大學生，住在東京。"
+      },
+      {
+        "ja": "昨日の映画は長くて、つまらなかったです。",
+        "furigana": "{昨日|きのう}の{映画|えいが}は{長|なが}くて、つまらなかったです。",
+        "en": "Yesterday's movie was long and boring.",
+        "zhHant": "昨天的電影又長又無聊。"
+      }
+    ],
+    "similar": ["n5-g-037", "n5-g-011", "n5-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この辞書は（　）便利です。",
+        "furigana": "この{辞書|じしょ}は（　）{便利|べんり}です。",
+        "options": ["{軽|かる}くて", "{軽|かる}いで", "{軽|かる}で", "{軽|かる}いくて"],
+        "answer": 0,
+        "en": "This dictionary is light and handy.",
+        "zhHant": "這本字典又輕又方便。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんは（　）おもしろいです。",
+        "furigana": "{山田|やまだ}さんは（　）おもしろいです。",
+        "options": ["{元気|げんき}くて", "{元気|げんき}と", "{元気|げんき}で", "{元気|げんき}な"],
+        "answer": 2,
+        "en": "Mr. Yamada is cheerful and funny.",
+        "zhHant": "山田先生很有活力，也很有趣。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日は天気が（　）、暖かいです。",
+        "furigana": "{今日|きょう}は{天気|てんき}が（　）、{暖|あたた}かいです。",
+        "options": ["いくて", "いいで", "よいで", "よくて"],
+        "answer": 3,
+        "en": "The weather is nice and warm today.",
+        "zhHant": "今天天氣很好，也很暖和。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{部屋|へや}", "は", "{広|ひろ}くて", "{明|あか}るい"],
+        "suffix": "です。",
+        "en": "This room is spacious and bright.",
+        "zhHant": "這個房間又寬敞又明亮。"
+      },
+      {
+        "prefix": "この",
+        "pieces": ["{公園|こうえん}は", "{静|しず}か", "で", "きれいな"],
+        "suffix": "{所|ところ}です。",
+        "en": "This park is a quiet and pretty place.",
+        "zhHant": "這座公園是個又安靜又漂亮的地方。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-048",
+    "level": "N5",
+    "lesson": 8,
+    "pattern": "〜ないで",
+    "formation": "Vない形 + で",
+    "meaning": {
+      "en": "without doing …; instead of doing …",
+      "zhHant": "沒…就…；不…而…"
+    },
+    "explanation": {
+      "en": "ない-form + で tells us that the main action happens in a state where something else has not been done: めがねをかけないで、本を読みます ('I read without wearing my glasses'). It can also mean 'instead of A, do B': 今日は出かけないで、うちで休みます ('Today I'll rest at home instead of going out'). The tense is shown by the verb at the end.",
+      "zhHant": "動詞「ない」形加上「で」，表示在沒有做A的狀態下做B：「めがねをかけないで、本を読みます」（不戴眼鏡看書）。也可以表示不做A，而選擇做B：「今日は出かけないで、うちで休みます」（今天不出門，在家休息）。時態由句尾的動詞決定。"
+    },
+    "notes": {
+      "en": "English needs the separate word 'without', but Japanese just puts the first verb into ない-form + で; don't use the past tense in the middle (✗ 食べませんでした、行きました). Another negative linking form, 〜なくて, mainly gives a reason, so for 'do B without doing A' use 〜ないで: ✗ 食べなくて行きました. This ないで attaches only to verbs, and it is the same form you see in 〜ないでください.",
+      "zhHant": "中文說沒吃就去、沒帶就出門，日文不是用過去式，也不是把兩句話直接接在一起，而是把前面的動詞變成「ない」形再加「で」。另一個否定的連接形式「〜なくて」主要用來表示原因，要表達沒做A就做B時必須用「〜ないで」（✗「食べなくて行きました」）。這個「ないで」只能接在動詞後面，和「〜ないでください」裡的「ないで」是同一個形式。"
+    },
+    "keys": ["ないで"],
+    "examples": [
+      {
+        "ja": "朝ご飯を食べないで、学校へ行きました。",
+        "furigana": "{朝|あさ}ご{飯|はん}を{食|た}べないで、{学校|がっこう}へ{行|い}きました。",
+        "en": "I went to school without eating breakfast.",
+        "zhHant": "我沒吃早餐就去學校了。"
+      },
+      {
+        "ja": "傘を持たないで出かけました。",
+        "furigana": "{傘|かさ}を{持|も}たないで{出|で}かけました。",
+        "en": "I went out without taking an umbrella.",
+        "zhHant": "我沒帶傘就出門了。"
+      },
+      {
+        "ja": "砂糖を入れないで、コーヒーを飲みます。",
+        "furigana": "{砂糖|さとう}を{入|い}れないで、コーヒーを{飲|の}みます。",
+        "en": "I drink coffee without adding sugar.",
+        "zhHant": "我喝咖啡不加糖。"
+      },
+      {
+        "ja": "今日は料理をしないで、レストランで食べましょう。",
+        "furigana": "{今日|きょう}は{料理|りょうり}をしないで、レストランで{食|た}べましょう。",
+        "en": "Let's not cook today and eat at a restaurant instead.",
+        "zhHant": "今天不要煮飯，去餐廳吃吧。"
+      }
+    ],
+    "similar": ["n5-g-044", "n5-g-037"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "昨日は（　）、朝まで勉強しました。",
+        "furigana": "{昨日|きのう}は（　）、{朝|あさ}まで{勉強|べんきょう}しました。",
+        "options": ["{寝|ね}らないで", "{寝|ね}ないで", "{寝|ね}ないに", "{寝|ね}ないて"],
+        "answer": 1,
+        "en": "Yesterday I studied until morning without sleeping.",
+        "zhHant": "我昨天沒睡覺，一直念書到早上。"
+      },
+      {
+        "kind": "particle",
+        "ja": "窓を閉めない（　）、寝ました。",
+        "furigana": "{窓|まど}を{閉|し}めない（　）、{寝|ね}ました。",
+        "options": ["て", "に", "を", "で"],
+        "answer": 3,
+        "en": "I went to bed without closing the window.",
+        "zhHant": "我沒關窗戶就睡了。"
+      },
+      {
+        "kind": "form",
+        "ja": "バスに（　）、駅まで歩きました。",
+        "furigana": "バスに（　）、{駅|えき}まで{歩|ある}きました。",
+        "options": ["{乗|の}らないで", "{乗|の}りないで", "{乗|の}ないで", "{乗|の}るないで"],
+        "answer": 0,
+        "en": "I walked to the station without taking the bus.",
+        "zhHant": "我沒搭公車，走路到車站。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{電気|でんき}",
+        "pieces": ["を", "{消|け}さないで", "{部屋|へや}", "を{出|で}"],
+        "suffix": "ました。",
+        "en": "I left the room without turning off the light.",
+        "zhHant": "我沒關燈就離開了房間。"
+      }
+    ]
+  }
+]
