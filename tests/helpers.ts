@@ -1,0 +1,31 @@
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import { z } from 'zod'
+import { CheckpointDataSchema, GrammarFileSchema, VocabItemSchema } from '../src/data/schema.ts'
+import type { LevelContent } from '../src/lib/checkpoint.ts'
+import { stripFurigana } from '../src/lib/furigana.ts'
+import type { McQuestion, Txt } from '../src/lib/types.ts'
+
+const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
+
+/** The published N5 data, so the generators are tested against real content. */
+export const n5: LevelContent = {
+  level: 'N5',
+  vocab: z.array(VocabItemSchema).parse(read('vocab/n5.json')),
+  grammar: GrammarFileSchema.parse(read('grammar/n5.json')).points,
+  checkpoint: CheckpointDataSchema.parse(read('checkpoint/n5.json')),
+}
+
+export const txt = (t: Txt): string => (t.t === 'ja' ? stripFurigana(t.furi) : `${t.text.en} / ${t.text.zhHant}`)
+
+export function mc(id: string, answer: number, extra: Partial<McQuestion> = {}): McQuestion {
+  return {
+    kind: 'mc',
+    qid: `q-${id}`,
+    variant: 'ja2m',
+    itemIds: [id],
+    options: ['a', 'b', 'c', 'd'].map((o) => ({ t: 'ja', furi: o })),
+    answer,
+    ...extra,
+  }
+}

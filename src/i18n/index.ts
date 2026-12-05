@@ -30,8 +30,12 @@ export function detectLang(languages: readonly string[]): Lang {
 
 export type T = (key: Key, vars?: Vars) => string
 
+/** Before the learner has chosen, the page behind the language picker follows the browser. */
+const browserLang: Lang =
+  typeof navigator === 'undefined' ? 'en' : detectLang(navigator.languages?.length ? navigator.languages : [navigator.language ?? 'en'])
+
 export function useLang(): Lang {
-  return useSettings((s) => s.lang) ?? 'en'
+  return useSettings((s) => s.lang) ?? browserLang
 }
 
 export function useT(): T {

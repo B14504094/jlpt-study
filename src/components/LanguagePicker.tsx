@@ -10,7 +10,7 @@ export function LanguagePicker() {
   const [both, setBoth] = useState(false)
   const t = (key: Parameters<typeof translate>[1]) => translate(lang, key)
 
-  const option = (value: Lang, label: string, sub: string) => (
+  const option = (value: Lang) => (
     <button
       type="button"
       role="radio"
@@ -24,8 +24,8 @@ export function LanguagePicker() {
       }`}
     >
       <span>
-        <span className="block text-lg font-semibold">{label}</span>
-        <span className="block text-sm text-slate-500 dark:text-slate-400">{sub}</span>
+        <span className="block text-lg font-semibold">{t(`lang.${value}`)}</span>
+        <span className="block text-sm text-slate-500 dark:text-slate-400">{t(`lang.${value}.sub`)}</span>
       </span>
       <span
         className={`h-5 w-5 rounded-full border-2 ${lang === value ? 'border-indigo-600 bg-indigo-600 ring-2 ring-inset ring-white dark:ring-slate-950' : 'border-slate-300 dark:border-slate-600'}`}
@@ -37,15 +37,15 @@ export function LanguagePicker() {
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-900/60 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="lang-title">
       <div lang={lang} className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl dark:bg-slate-950">
         <p className="text-sm font-semibold text-indigo-600 dark:text-indigo-400">
-          <span lang="ja">日本語</span> · JLPT N5–N1
+          <span lang="ja">{t('app.japanese')}</span> · {t('app.range')}
         </p>
         <h1 id="lang-title" className="mt-1 text-2xl font-bold">
           {t('welcome.title')}
         </h1>
         <p className="mt-1 text-slate-600 dark:text-slate-300">{t('welcome.subtitle')}</p>
         <div role="radiogroup" aria-labelledby="lang-title" className="mt-5 space-y-3">
-          {option('zh-Hant', '繁體中文', '以繁體中文解說')}
-          {option('en', 'English', 'Explanations in English')}
+          {option('zh-Hant')}
+          {option('en')}
         </div>
         <label className="mt-5 flex items-center justify-between gap-3">
           <span className="text-sm text-slate-700 dark:text-slate-200">{t('welcome.both')}</span>

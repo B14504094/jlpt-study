@@ -3926,14 +3926,12 @@
     "word": "この",
     "reading": "この",
     "pos": [
-      "num"
+      "adj-pn"
     ],
     "en": [
-      "nine",
-      "9"
+      "this (before a noun)"
     ],
-    "hint": "this",
-    "jmdictId": "1578150"
+    "hint": "this"
   },
   {
     "id": "n5-v-0263",
@@ -5307,17 +5305,18 @@
     "word": "そう",
     "reading": "そう",
     "pos": [
-      "v5",
-      "vi"
+      "adv",
+      "int"
     ],
     "en": [
-      "to be added"
+      "so",
+      "like that",
+      "that's right"
     ],
     "hint": "yes; appears, to be the case",
     "alt": [
       "そうです"
-    ],
-    "jmdictId": "1440810"
+    ]
   },
   {
     "id": "n5-v-0356",

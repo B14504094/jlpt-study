@@ -1,6 +1,15 @@
 {
   "app.name": "JLPT Study",
   "app.tagline": "Japanese from N5 to N1",
+  "app.japanese": "日本語",
+  "app.range": "JLPT N5–N1",
+
+  "lang.en": "English",
+  "lang.zh-Hant": "繁體中文",
+  "lang.en.sub": "Explanations in English",
+  "lang.zh-Hant.sub": "以繁體中文解說",
+  "lang.en.short": "EN",
+  "lang.zh-Hant.short": "中文",
 
   "nav.home": "Home",
   "nav.review": "Review",
@@ -9,6 +18,7 @@
   "nav.settings": "Settings",
   "nav.about": "About",
   "nav.switchLanguage": "Switch language",
+  "nav.main": "Main navigation",
 
   "common.loading": "Loading…",
   "common.back": "Back",
@@ -24,6 +34,8 @@
   "common.goHome": "Go to the home page",
   "common.words": "{n} words",
   "common.points": "{n} grammar points",
+  "common.error": "This could not be loaded. Check your connection and try again.",
+  "common.retry": "Try again",
 
   "welcome.title": "Choose your language",
   "welcome.subtitle": "Menus and explanations will use this language. You can change it at any time.",
@@ -62,6 +74,12 @@
   "lesson.practice": "Practice this lesson",
   "lesson.learned": "{n} of {m} learned",
   "lesson.alsoWritten": "Also written",
+  "lesson.prev": "Previous lesson",
+  "lesson.next": "Next lesson",
+  "home.badges": "Badges",
+  "settings.display": "Display",
+  "settings.levels": "Levels",
+  "about.version": "Content last updated: {date}",
 
   "pos.n": "noun",
   "pos.pn": "pronoun",

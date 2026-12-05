@@ -1,0 +1,164 @@
+import { useRef, useState, type ReactNode } from 'react'
+import { useLang, useT } from '../i18n/index.ts'
+import { buildExport, parseExport } from '../lib/backup.ts'
+import { speak, useJapaneseVoice } from '../lib/speech.ts'
+import { dayKey } from '../lib/srs.ts'
+import { pickProgress, useProgress } from '../store/progress.ts'
+import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
+import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
+import { SectionTitle } from './common.tsx'
+
+function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
+      <div className="min-w-0 flex-1 basis-48">
+        <div className="font-medium">{title}</div>
+        {desc && <div className="text-sm text-slate-500 dark:text-slate-400">{desc}</div>}
+      </div>
+      {children}
+    </div>
+  )
+}
+
+export function SettingsPage() {
+  const t = useT()
+  const lang = useLang()
+  const s = useSettings()
+  const voice = useJapaneseVoice()
+  const fileInput = useRef<HTMLInputElement>(null)
+  const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null)
+
+  const exportFile = () => {
+    const data = buildExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()))
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `jlpt-study-progress-${dayKey()}.json`
+    document.body.append(a)
+    a.click()
+    a.remove()
+    URL.revokeObjectURL(url)
+  }
+
+  const importFile = async (file: File) => {
+    const parsed = parseExport(await file.text())
+    if (!parsed) {
+      setMessage({ ok: false, text: t('settings.import.bad') })
+      return
+    }
+    if (!window.confirm(t('settings.import.confirm'))) return
+    useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
+    // Display preferences travel with the file; the language in use on this device stays.
+    if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
+    setMessage({ ok: true, text: t('settings.import.ok') })
+  }
+
+  return (
+    <div>
+      <PageHeader title={t('settings.title')} />
+
+      <SectionTitle>{t('settings.language')}</SectionTitle>
+      <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
+        <Row title={t('settings.language')} desc={t('settings.language.desc')}>
+          <Segmented<LangCode>
+            label={t('settings.language')}
+            value={lang}
+            onChange={(v) => s.set({ lang: v })}
+            options={[
+              { value: 'zh-Hant', label: t('lang.zh-Hant'), lang: 'zh-Hant' },
+              { value: 'en', label: t('lang.en'), lang: 'en' },
+            ]}
+          />
+        </Row>
+        <Row title={t('settings.showBoth')} desc={t('settings.showBoth.desc')}>
+          <Toggle checked={s.showBoth} onChange={(v) => s.set({ showBoth: v })} label={t('settings.showBoth')} />
+        </Row>
+      </Card>
+
+      <SectionTitle>{t('settings.display')}</SectionTitle>
+      <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
+        <Row title={t('settings.furigana')} desc={t('settings.furigana.desc')}>
+          <Segmented<FuriganaMode>
+            label={t('settings.furigana')}
+            value={s.furigana}
+            onChange={(v) => s.set({ furigana: v })}
+            options={[
+              { value: 'always', label: t('settings.furigana.always') },
+              { value: 'tap', label: t('settings.furigana.tap') },
+              { value: 'hidden', label: t('settings.furigana.hidden') },
+            ]}
+          />
+        </Row>
+        <Row title={t('settings.romaji')} desc={t('settings.romaji.desc')}>
+          <Toggle checked={s.romaji} onChange={(v) => s.set({ romaji: v })} label={t('settings.romaji')} />
+        </Row>
+        <Row title={t('settings.theme')}>
+          <Segmented<Theme>
+            label={t('settings.theme')}
+            value={s.theme}
+            onChange={(v) => s.set({ theme: v })}
+            options={[
+              { value: 'system', label: t('settings.theme.system') },
+              { value: 'light', label: t('settings.theme.light') },
+              { value: 'dark', label: t('settings.theme.dark') },
+            ]}
+          />
+        </Row>
+        <Row title={t('settings.speech')} desc={t(voice ? 'settings.speech.ok' : 'settings.speech.none')}>
+          {voice && (
+            <Button variant="secondary" onClick={() => speak('こんにちは。日本語の勉強を始めましょう。')}>
+              {t('settings.speech.test')}
+            </Button>
+          )}
+        </Row>
+      </Card>
+
+      <SectionTitle>{t('settings.levels')}</SectionTitle>
+      <Card className="py-1">
+        <Row title={t('settings.unlockAll')} desc={t('settings.unlockAll.desc')}>
+          <Toggle checked={s.unlockAll} onChange={(v) => s.set({ unlockAll: v })} label={t('settings.unlockAll')} />
+        </Row>
+      </Card>
+
+      <SectionTitle>{t('settings.data')}</SectionTitle>
+      <Card>
+        <p className="text-sm text-slate-600 dark:text-slate-300">{t('settings.data.desc')}</p>
+        <div className="mt-3 grid gap-2 sm:grid-cols-3">
+          <Button variant="secondary" onClick={exportFile} data-testid="export">
+            {t('settings.export')}
+          </Button>
+          <Button variant="secondary" onClick={() => fileInput.current?.click()}>
+            {t('settings.import')}
+          </Button>
+          <Button
+            variant="danger"
+            onClick={() => {
+              if (!window.confirm(t('settings.reset.confirm'))) return
+              useProgress.getState().reset()
+              setMessage({ ok: true, text: t('settings.reset.done') })
+            }}
+          >
+            {t('settings.reset')}
+          </Button>
+        </div>
+        <input
+          ref={fileInput}
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          data-testid="import-input"
+          onChange={(e) => {
+            const file = e.target.files?.[0]
+            e.target.value = ''
+            if (file) void importFile(file)
+          }}
+        />
+        {message && (
+          <p role="status" className={`mt-3 text-sm font-medium ${message.ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
+            {message.text}
+          </p>
+        )}
+      </Card>
+    </div>
+  )
+}

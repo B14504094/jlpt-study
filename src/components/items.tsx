@@ -1,13 +1,13 @@
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { useLang, useT, type Key } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
 import { meaningText } from '../lib/questions.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from './Ja.tsx'
-import { Loc } from './Loc.tsx'
+import { LangText, Loc } from './Loc.tsx'
 import { Chip, SpeakButton } from './ui.tsx'
 import { ChevronRight } from './icons.tsx'
 
@@ -71,10 +71,13 @@ export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; siz
 
 export function PosChips({ item }: { item: VocabItem }) {
   const t = useT()
+  const lang = useLang()
   return (
     <span className="flex flex-wrap gap-1">
       {item.pos.map((p) => (
-        <Chip key={p}>{t(`pos.${p}` as Key)}</Chip>
+        <Chip key={p}>
+          <LangText lang={lang}>{t(`pos.${p}` as Key)}</LangText>
+        </Chip>
       ))}
     </span>
   )
@@ -88,9 +91,11 @@ export function VocabCard({ item, showExample = true, id }: { item: VocabItem; s
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
-          <div lang="ja" className="text-sm text-slate-500 dark:text-slate-400">
-            {item.reading}
-          </div>
+          {item.reading !== item.word && (
+            <div lang="ja" className="text-sm text-slate-500 dark:text-slate-400">
+              {item.reading}
+            </div>
+          )}
         </div>
         <SpeakButton text={item.reading} />
       </div>

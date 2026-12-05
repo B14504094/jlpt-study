@@ -9,8 +9,9 @@ export function normalizeKana(input: string): string {
     .normalize('NFKC')
     .trim()
     .toLowerCase()
-    .replace(/[\s　〜~・。、.,!?！？'’]/g, '')
-  return toHiragana(cleaned, { convertLongVowelMark: false })
+    .replace(/[\s　〜~・。、.,!?！？’]/g, '')
+  // The apostrophe stays until after conversion: it separates ん from a vowel (kin'en → きんえん).
+  return toHiragana(cleaned, { convertLongVowelMark: false }).replace(/'/g, '')
 }
 
 /**

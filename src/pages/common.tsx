@@ -1,0 +1,66 @@
+import { useCallback, type ReactNode } from 'react'
+import { Link } from 'react-router'
+import type { AllData } from '../data/index.ts'
+import type { Level } from '../data/schema.ts'
+import { useT } from '../i18n/index.ts'
+import type { ItemLookup } from '../lib/questions.ts'
+import { isLearned, type Card as SrsCard } from '../lib/srs.ts'
+import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
+import { Button, Card, Spinner, btn } from '../components/ui.tsx'
+
+type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { status: 'error' }
+
+/** Spinner while lazy data loads, an error card if it fails, otherwise the page. */
+export function Loaded<T>({ state, children }: { state: Loadable<T>; children: (data: T) => ReactNode }) {
+  const t = useT()
+  if (state.status === 'loading') return <Spinner />
+  if (state.status === 'error') {
+    return (
+      <Card className="text-center">
+        <p className="py-4 text-slate-600 dark:text-slate-300">{t('common.error')}</p>
+        <Button variant="secondary" onClick={() => window.location.reload()}>
+          {t('common.retry')}
+        </Button>
+      </Card>
+    )
+  }
+  return <>{children(state.data)}</>
+}
+
+export function NotFound() {
+  const t = useT()
+  return (
+    <Card className="text-center">
+      <p className="py-6 text-slate-600 dark:text-slate-300">{t('common.notFound')}</p>
+      <Link to="/" className={btn('secondary')}>
+        {t('common.goHome')}
+      </Link>
+    </Card>
+  )
+}
+
+/** Soft locking: N5 is always open; other levels open by checkpoint, placement test or the setting. */
+export function useIsUnlocked(): (level: Level) => boolean {
+  const unlocked = useProgress((s) => s.unlocked)
+  const all = useSettings((s) => s.unlockAll)
+  return useCallback((level: Level) => all || level === 'N5' || unlocked.includes(level), [unlocked, all])
+}
+
+export function learnedCount(cards: Record<string, SrsCard>, ids: readonly string[]): number {
+  let n = 0
+  for (const id of ids) if (isLearned(cards[id])) n++
+  return n
+}
+
+export function lookupOf(all: AllData): ItemLookup {
+  return {
+    vocab: all.vocab,
+    grammar: all.grammar,
+    vocabPool: (item) => all.byLevel.get(item.level)?.vocab ?? [],
+  }
+}
+
+export function SectionTitle({ children }: { children: ReactNode }) {
+  return <h2 className="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{children}</h2>
+}

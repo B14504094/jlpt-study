@@ -42,7 +42,7 @@ export function Layout() {
 
   useEffect(() => {
     document.documentElement.lang = lang
-    document.title = `${t('app.name')} · N5–N1`
+    document.title = `${t('app.name')} · ${t('app.range')}`
   }, [lang, t])
 
   useEffect(() => {
@@ -75,7 +75,7 @@ export function Layout() {
             </span>
             <span>{t('app.name')}</span>
           </Link>
-          <nav className="ml-auto hidden items-center gap-1 sm:flex" aria-label="Main">
+          <nav className="ml-auto hidden items-center gap-1 sm:flex" aria-label={t('nav.main')}>
             {items.map((it) => (
               <NavLink
                 key={it.to}
@@ -112,7 +112,7 @@ export function Layout() {
             data-testid="lang-toggle"
             className="inline-flex h-10 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
           >
-            {lang === 'en' ? <span lang="zh-Hant">中文</span> : <span lang="en">EN</span>}
+            {lang === 'en' ? <span lang="zh-Hant">{t('lang.zh-Hant.short')}</span> : <span lang="en">{t('lang.en.short')}</span>}
           </button>
         </div>
       </header>
@@ -122,7 +122,7 @@ export function Layout() {
       </main>
 
       <nav
-        aria-label="Main"
+        aria-label={t('nav.main')}
         className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden dark:border-slate-800 dark:bg-slate-950/95"
       >
         <div className="mx-auto flex max-w-3xl">

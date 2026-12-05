@@ -1,0 +1,82 @@
+import type { ReactNode } from 'react'
+import { REPO_URL } from '../config.ts'
+import { availableLevels, manifest } from '../data/index.ts'
+import { useT } from '../i18n/index.ts'
+import { Card, PageHeader } from '../components/ui.tsx'
+import { SectionTitle } from './common.tsx'
+
+const LINKS = [
+  ['Open Anki JLPT Decks', 'https://github.com/jamsinclair/open-anki-jlpt-decks'],
+  ['JMdict (EDRDG)', 'https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project'],
+  ['EDRDG licence', 'https://www.edrdg.org/edrdg/licence.html'],
+  ['jmdict-simplified', 'https://github.com/scriptin/jmdict-simplified'],
+  ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
+] as const
+
+function Para({ children }: { children: ReactNode }) {
+  return <p className="leading-relaxed text-slate-700 dark:text-slate-200">{children}</p>
+}
+
+export function AboutPage() {
+  const t = useT()
+  const link = 'font-semibold text-indigo-600 underline underline-offset-2 dark:text-indigo-400'
+  return (
+    <div>
+      <PageHeader title={t('about.title')} back="/" />
+      <Para>{t('about.intro')}</Para>
+      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.status', { levels: availableLevels.join(', ') })}</p>
+      <p className="text-sm text-slate-600 dark:text-slate-300">{t('about.version', { date: manifest.generatedAt })}</p>
+
+      <SectionTitle>{t('about.lists.title')}</SectionTitle>
+      <Card className="space-y-2">
+        <Para>{t('about.lists.body')}</Para>
+        <Para>{t('about.order.body')}</Para>
+      </Card>
+
+      <SectionTitle>{t('about.sources.title')}</SectionTitle>
+      <Card className="space-y-2">
+        <Para>{t('about.sources.words')}</Para>
+        <Para>{t('about.sources.jmdict')}</Para>
+        <Para>{t('about.sources.jmdictVersion', { version: manifest.sources.jmdictVersion, date: manifest.sources.jmdictDate })}</Para>
+        <Para>{t('about.sources.original')}</Para>
+        <Para>{t('about.sources.fonts')}</Para>
+        <ul className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
+          {LINKS.map(([label, href]) => (
+            <li key={href}>
+              <a href={href} target="_blank" rel="noreferrer" className={link} lang="en">
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Card>
+
+      <SectionTitle>{t('about.licence.title')}</SectionTitle>
+      <Card>
+        <Para>{t('about.licence.body')}</Para>
+      </Card>
+
+      <SectionTitle>{t('about.privacy.title')}</SectionTitle>
+      <Card>
+        <Para>{t('about.privacy.body')}</Para>
+      </Card>
+
+      <SectionTitle>{t('about.offline.title')}</SectionTitle>
+      <Card>
+        <Para>{t('about.offline.body')}</Para>
+      </Card>
+
+      {REPO_URL && (
+        <>
+          <SectionTitle>{t('about.feedback.title')}</SectionTitle>
+          <Card className="space-y-2">
+            <Para>{t('about.feedback.body')}</Para>
+            <a href={REPO_URL} target="_blank" rel="noreferrer" className={link}>
+              {t('about.link.repo')}
+            </a>
+          </Card>
+        </>
+      )}
+    </div>
+  )
+}

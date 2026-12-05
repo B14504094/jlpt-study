@@ -1,0 +1,74 @@
+import { useMemo, useState } from 'react'
+import { Link } from 'react-router'
+import { useAllData, type AllData } from '../data/index.ts'
+import { useT } from '../i18n/index.ts'
+import { buildReviewSession } from '../lib/questions.ts'
+import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { dayNumber, dueIds } from '../lib/srs.ts'
+import type { Question } from '../lib/types.ts'
+import { useProgress } from '../store/progress.ts'
+import { Session } from '../components/Session.tsx'
+import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
+import { Loaded, lookupOf } from './common.tsx'
+
+export function ReviewPage() {
+  const t = useT()
+  const state = useAllData()
+  return (
+    <div>
+      <PageHeader title={t('review.title')} />
+      <Loaded state={state}>{(all) => <ReviewBody all={all} />}</Loaded>
+    </div>
+  )
+}
+
+function ReviewBody({ all }: { all: AllData }) {
+  const t = useT()
+  const cards = useProgress((s) => s.cards)
+  const due = useMemo(() => dueIds(cards, dayNumber()).filter((id) => all.vocab.has(id) || all.grammar.has(id)), [cards, all])
+  // The question list is frozen when a run starts; answering changes what is due.
+  const [run, setRun] = useState<{ seed: number; questions: Question[] } | null>(null)
+
+  if (run) {
+    return (
+      <Session
+        key={run.seed}
+        questions={run.questions}
+        vocab={all.vocab}
+        grammar={all.grammar}
+        mode="review"
+        exitTo="/"
+        onRestart={() => setRun(null)}
+      />
+    )
+  }
+  return (
+    <Card>
+      <p className="text-sm text-slate-600 dark:text-slate-300">{t('review.explain')}</p>
+      {due.length > 0 ? (
+        <>
+          <p className="mt-3 text-lg font-semibold" data-testid="review-count">
+            {t('review.intro', { n: due.length })}
+          </p>
+          <Button
+            className="mt-3 w-full"
+            data-testid="review-start"
+            onClick={() => {
+              const seed = randomSeed()
+              setRun({ seed, questions: buildReviewSession(due, lookupOf(all), mulberry32(seed)) })
+            }}
+          >
+            {t('review.start')}
+          </Button>
+        </>
+      ) : (
+        <>
+          <p className="mt-3 font-medium">{t('review.none')}</p>
+          <Link to="/" className={btn('secondary', 'mt-3')}>
+            {t('nav.home')}
+          </Link>
+        </>
+      )}
+    </Card>
+  )
+}
