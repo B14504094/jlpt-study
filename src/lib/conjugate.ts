@@ -92,8 +92,9 @@ export const FORM_JA: Record<ConjForm, string> = {
  * - `honorific`: いらっしゃる → いらっしゃいます / いらっしゃい (り becomes い)
  * - `kureru`: くれる → くれ (imperative)
  * - `ii`: いい → よかった, よくない … (conjugates from よい)
+ * - `kanjiSuru`: 愛する → 愛さない, 愛せる, 愛そう (from 愛す)
  */
-export type ConjException = 'iku' | 'tou' | 'aru' | 'honorific' | 'kureru' | 'ii'
+export type ConjException = 'iku' | 'tou' | 'aru' | 'honorific' | 'kureru' | 'ii' | 'kanjiSuru'
 
 export interface Written {
   /** Written form, with the kanji of the dictionary form. */
@@ -312,6 +313,15 @@ const KURU: Record<VerbForm, readonly [string, string]> = {
   causativePassive: ['こ', 'させられる'],
 }
 
+/** Forms of 愛する built from the older 愛す: [main, other correct forms…]. */
+const AISU: Partial<Record<VerbForm, readonly string[]>> = {
+  nai: ['さない'],
+  nakatta: ['さなかった'],
+  potential: ['せる'],
+  volitional: ['そう', 'しよう'],
+  imperative: ['せ', 'せよ'],
+}
+
 function irregular(p: Written, form: VerbForm): Conjugated | null {
   if (p.reading.endsWith('くる') && (p.word.endsWith('来る') || p.word.endsWith('くる'))) {
     const [ku, tail] = KURU[form]
@@ -324,6 +334,12 @@ function irregular(p: Written, form: VerbForm): Conjugated | null {
   // する itself, a する compound (勉強する), or a noun that takes する (勉強).
   const compound = p.word.endsWith('する') && p.reading.endsWith('する')
   const base: Written = compound ? cut(p, 2, '') : p
+  // One kanji + する (愛する, 達する): no できる potential, and 愛する takes some forms from 愛す.
+  if (compound && /^\p{Script=Han}$/u.test(base.word)) {
+    const aisu = p.reading === 'あいする' ? AISU[form] : undefined
+    if (aisu) return done(add(base, aisu[0]), aisu.slice(1).map((s) => add(base, s)), 'kanjiSuru')
+    if (form === 'potential') return null
+  }
   const main = add(base, SURU[form])
   return done(main, form === 'imperative' ? [add(base, 'せよ')] : [])
 }

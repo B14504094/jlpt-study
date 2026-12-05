@@ -257,6 +257,7 @@ export const ConjReferenceSchema = z.strictObject({
     honorific: LocalizedSchema,
     kureru: LocalizedSchema,
     ii: LocalizedSchema,
+    kanjiSuru: LocalizedSchema,
   }),
   irregular: z.strictObject({ intro: LocalizedSchema, suru: LocalizedSchema, kuru: LocalizedSchema, aru: LocalizedSchema }),
   honorific: z.strictObject({ intro: LocalizedSchema, verbs: z.array(ConjGlossedWordSchema).min(4) }),

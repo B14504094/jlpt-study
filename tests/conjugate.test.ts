@@ -217,6 +217,17 @@ describe('Group 3: する and 来る', () => {
   it('gives せよ as the written-style imperative of する', () => {
     expect(conjugate('する', 'する', 3, 'imperative')?.alt).toEqual([{ word: 'せよ', reading: 'せよ' }])
   })
+
+  it('愛する takes some forms from 愛す; one-kanji する verbs have no できる potential', () => {
+    expect(conjugate('愛する', 'あいする', 3, 'nai')).toMatchObject({ word: '愛さない', reading: 'あいさない', exception: 'kanjiSuru' })
+    expect(word('愛する', 'あいする', 3, 'potential')).toBe('愛せる')
+    expect(conjugate('愛する', 'あいする', 3, 'volitional')).toMatchObject({ word: '愛そう', alt: [{ word: '愛しよう', reading: 'あいしよう' }] })
+    expect(word('愛する', 'あいする', 3, 'masu')).toBe('愛します')
+    expect(conjugate('愛する', 'あいする', 3, 'masu')?.exception).toBeUndefined()
+    expect(conjugate('達する', 'たっする', 3, 'potential')).toBeNull()
+    expect(word('達する', 'たっする', 3, 'nai')).toBe('達しない')
+    expect(word('勉強する', 'べんきょうする', 3, 'potential')).toBe('勉強できる')
+  })
 })
 
 describe('て / た sound changes (Group 1)', () => {
