@@ -427,6 +427,25 @@ describe('な-adjectives', () => {
   })
 })
 
+describe('noun + だ', () => {
+  it('every form', () => {
+    expect(conjugateAll('学生', 'がくせい', 'noun').map((x) => [x.form, x.result.word, x.result.reading])).toEqual([
+      ['present', '学生だ', 'がくせいだ'],
+      ['past', '学生だった', 'がくせいだった'],
+      ['negative', '学生じゃない', 'がくせいじゃない'],
+      ['pastNegative', '学生じゃなかった', 'がくせいじゃなかった'],
+      ['te', '学生で', 'がくせいで'],
+    ])
+  })
+
+  it('accepts ではない and has no adverb form', () => {
+    expect(conjugate('雨', 'あめ', 'noun', 'negative')?.alt).toEqual([{ word: '雨ではない', reading: 'あめではない' }])
+    expect(conjugate('雨', 'あめ', 'noun', 'adverb')).toBeNull()
+    expect(conjugate('雨', 'あめ', 'noun', 'masu')).toBeNull()
+    expect(formsFor('noun')).toEqual(['present', 'past', 'negative', 'pastNegative', 'te'])
+  })
+})
+
 describe('forms that do not apply', () => {
   it('verbs have no adjective-only forms and adjectives no verb forms', () => {
     expect(conjugate('書く', 'かく', 1, 'adverb')).toBeNull()

@@ -1,13 +1,16 @@
 # Progress
 
-Last updated: 2026-12-05. **Phase 1 (N5) is live** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study), now with the **Verb conjugation (動詞變化) section**. Waiting for feedback on Phase 1 before starting N4.
+Last updated: 2026-12-05. **Phase 1 (N5) is live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, 17 core and expression topics, reading, listening, the JLPT guide, a timed mock exam and the study path. Next: Phase 2 (N4), with every module.
 
 ## Counts
 
-| Level | Words | Vocab lessons | Grammar points | Grammar lessons | Fill-in | ★ order | Paraphrase | Passages |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| N5 | 712 | 36 | 84 | 14 | 247 | 125 | 14 | 4 |
-| N4–N1 | 0 | – | 0 | – | – | – | – | – |
+`npm run coverage -- --md` prints the full table for every module and level; `content/levels.json` lists the levels
+that must have every module (`npm run coverage` fails otherwise, also in the deploy workflow).
+
+| Level | Kana | Kanji | Words | Grammar | Conjugation | Topics | Reading | Listening | Mock | Path |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| N5 | 234 | 79 (8 lessons) | 712 (36 lessons) | 84 (14 lessons) | 127 verbs · 87 adj. + noun + だ | 17 pages · 265 quiz | 9 passages + 2 cloze | 29 scripts | 14 item types | 88 steps |
+| N4–N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Done
 
@@ -25,18 +28,57 @@ Last updated: 2026-12-05. **Phase 1 (N5) is live** at https://b14504094.github.i
   - *Word page* `/word/<id>` (`src/pages/Word.tsx`): full conjugation table for any verb or adjective, linked from every word card ("All forms").
   - *Drill* `/conjugation/drill` (`src/pages/ConjDrill.tsx`, generators in `src/lib/conjDrill.ts`): the learner picks levels, verb forms, adjective forms, question types and length. Typed answers (kana via wanakana), multiple choice with typical learner mistakes as wrong options, and "Which group is this verb?". A wrong answer shows the rule. Accuracy per form is kept in `progress.conj`; each word-in-a-form has its own SRS card and Mistakes entry under the id `<vocab id>#<form>` (or `#group`), so Review and Mistakes practice bring it back.
   - *Checkpoints:* a "Conjugation" section — the N5 forms for N5 → N4, every form from N4 → N3 on (`checkpointVerbForms`).
-- **Quality gates.** `npm run validate` ✓, `npm test` ✓ (179 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (three mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
-- **Deploy workflow written:** `.github/workflows/deploy.yml` (validate, test, build, publish to GitHub Pages on push to `main`).
+- **Noun + だ** is a conjugation class of its own (`conjugate(word, reading, 'noun', form)`, five forms), with a table on the conjugation page.
+- **Modules beyond vocabulary and grammar** (authoring rules in `content/README.md`, "Modules beyond vocabulary and grammar"):
+  1. *Kana* `/kana`: 清音, 濁音, 半濁音, 拗音, 促音, 長音 and extended katakana in one chart per script, tap to hear a character and watch its KanjiVG stroke order; look-alike tips and a typing table. Drill `/kana/drill` (recognise, pick, type, listen; any groups and size) and a 40-question skip test `/kana/test` (90% marks kana done). Data: `src/lib/kanaChart.ts`, `src/lib/kanaDrill.ts`, notes in `content/foundations/kana.json`.
+  2. *Pronunciation* and 3. *Sentence basics*: topic pages (long vowels, っ, ん, devoiced vowels, pitch accent with 箸 / 橋 / 端 drawn by `PitchWord`; word order, は / が, です / ます, questions, negation, modifiers).
+  4. *Kanji*: `npm run data:kanji -- <level>` imports on / kun readings, meanings, stroke count and radical from KANJIDIC2 3.6.2; `npm run data:strokes` imports KanjiVG 20260714. `content/kanji/<level>/notes.json` adds the readings to learn, Chinese meanings, Taiwan forms, notes where Japanese differs from Chinese, compounds and false friends. Pages: kanji lessons, `/kanji/<id>` with animated stroke order. Drills: reading, meaning, choose the kanji, compounds (`src/lib/kanjiDrill.ts`); every kanji has an SRS card and Mistakes entry.
+  5. *Conjugation*: see above.
+  6–13. *Topics* `/topic/<id>?level=` with a drill per level `/topic/<id>/drill/<level>` (80% marks it done): particles, numbers and counters, こそあど, question words, conjunctions, ending particles, giving and receiving, transitive / intransitive, keigo, casual speech, onomatopoeia, idioms, proverbs, loanwords, confusables; 四字熟語 is tagged N2 / N1. Content: `content/topics/<topic>/<level>.json`, index `content/topics/index.json`.
+  14. *Reading* (`content/reading/<level>/`): every format of the level (N5: short, medium, information retrieval, text grammar), passages with glossary, questions, translations and explanations.
+  15. *Listening* (`content/listening/<level>/`): scripts read by the device's Japanese voice at 0.7 / 0.85 / 1×, transcript shown or hidden, spoken-only options hidden as in the test, and a note that TTS is not natural audio.
+  16. *JLPT guide* `/guide/<level>`: sections, timing, scoring scales and pass marks from jlpt.jp (cited, with archived copies), and every item type with a strategy. Content: `content/guide/guide.json`.
+  17. *Mock exam* `/mock/<level>`: timed section by section with the official minutes, questions per item type as in `guide.json`, a score report per scoring section with pass marks, a per-type table, weak items added to Mistakes.
+  18. *Study path* `/path/<level>` (`content/path/<level>.json`): stages through every lesson, topic, format, the guide, the mock and the checkpoint; the next step shows on Home and on the level page. Progress covers every module (`progress.done`, SRS cards for kanji and topic quizzes, scores for reading, listening and the mock); backups include it.
+  19. *Coverage* `npm run coverage` (`scripts/coverage.ts`).
+  - *Navigation:* a Learn tab (`/learn`) lists the path, foundations, conjugation, topics and exam skills; the level page has Vocabulary, Grammar, Kanji, Reading and Listening tabs.
+- **Credits** for KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0, © Ulrich Apel), the kanji level lists (Jonathan Waller, CC BY, via davidluzgouveia/kanji-data, MIT) and jlpt.jp are on the About page, in `LICENSE-DATA.md` and in `README.md`.
+- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (207 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
+- **Deploy workflow:** `.github/workflows/deploy.yml` (validate, coverage, test, build, publish to GitHub Pages on push to `main`).
 
 ## Next
 
-1. Act on the feedback for Phase 1.
-2. **Phases 2–5: N4, N3, N2, N1**, one level per phase. Follow "Workflow for one level" in `content/README.md`: import vocabulary, write zh-Hant batches, write the grammar outline and lessons, write the checkpoint file, merge, validate, test, commit, deploy, report counts.
-3. **With N4:** add the ids of the N4 grammar points to the `grammar` lists of the N4 forms (可能, 意向, ば, たら, 命令, 禁止, 受身, 使役, 使役受身) in `content/conjugation/reference.json`; until then those cards say the grammar arrives with the N4 lessons.
+**Phases 2–5: N4, N3, N2, N1**, one level per phase, each with **every module**. Follow "Workflow for one level" in
+`content/README.md`. A phase is done when the level is in `content/levels.json` and `npm run check` and `npm run e2e` pass;
+then commit, deploy and report the coverage table.
+
+Every phase includes:
+
+- [ ] Vocabulary: import, zh-Hant batches, lessons (`data:import`, `data:export`, `data:check -- vocab`).
+- [ ] Kanji: `data:kanji`, `data:strokes`, `notes.json` with notes on how Japanese differs from Chinese, compounds, false friends.
+- [ ] Grammar: outline, lessons, fill-in and ★ ordering exercises.
+- [ ] Conjugation: `verbGroup` / `adjType` for the new words (validated); new forms or exceptions in `conjugate()` with tests.
+- [ ] Topics at this level (see the list below), each with sections and a quiz.
+- [ ] Reading: every reading format of the level, plus text grammar (cloze).
+- [ ] Listening: every listening format of the level.
+- [ ] Guide: already written for all levels in `content/guide/guide.json`; re-check against jlpt.jp.
+- [ ] Mock: every item type of the level has questions (generators for new types in `src/lib/mock.ts`).
+- [ ] Study path `content/path/<level>.json`.
+- [ ] Checkpoint file `content/checkpoint/<level>.json`.
+- [ ] Add the level to `content/levels.json`; `npm run check`, `npm run e2e`, deploy, report.
+
+| Phase | Topics at this level | Reading formats | Listening formats | New mock item types |
+| --- | --- | --- | --- | --- |
+| 2 · N4 | particles, numbers, こそあど, question words, conjunctions, ending particles, giving and receiving, transitivity, keigo, casual, onomatopoeia, idioms, proverbs, loanwords, confusables (15) | short, medium, info, cloze | task, point, utterance, quick | `usage` (用法) |
+| 3 · N3 | particles, numbers, こそあど, conjunctions, ending particles, giving and receiving, transitivity, keigo, casual, onomatopoeia, idioms, proverbs, loanwords, confusables (14) | short, medium, long, info, cloze | task, point, summary, utterance, quick | — |
+| 4 · N2 | particles, conjunctions, keigo, casual, onomatopoeia, idioms, proverbs, **四字熟語**, loanwords, confusables (10) | short, medium, integrated, thematic, info, cloze | task, point, summary, quick, integrated | `wordFormation` (語形成) |
+| 5 · N1 | particles, conjunctions, keigo, onomatopoeia, idioms, proverbs, **四字熟語**, loanwords, confusables (9) | short, medium, long, integrated, thematic, info, cloze | task, point, summary, quick, integrated | — |
+
+Also with N4: add the ids of the N4 grammar points to the `grammar` lists of the N4 forms (可能, 意向, ば, たら, 命令, 禁止, 受身, 使役, 使役受身) in `content/conjugation/reference.json`; until then those cards say the grammar arrives with the N4 lessons.
 
 ## Deploying
 
-Every push to `main` runs `.github/workflows/deploy.yml` (validate, test, build, publish). Pages is set to "GitHub Actions" as its source. The GitHub CLI lives at `C:\Program Files\GitHub CLI\gh.exe` and is logged in; git has no credential helper configured for GitHub, so push with
+Every push to `main` runs `.github/workflows/deploy.yml` (validate, coverage, test, build, publish). Pages is set to "GitHub Actions" as its source. The GitHub CLI lives at `C:\Program Files\GitHub CLI\gh.exe` and is logged in; git has no credential helper configured for GitHub, so push with
 `git -c credential.helper= -c "credential.helper=!'/c/Program Files/GitHub CLI/gh.exe' auth git-credential" push` (or run `gh auth setup-git` once). Run `npm run check` before pushing, then `gh run watch` and open the live URL in a mobile viewport.
 
 ## Notes for whoever continues
@@ -47,4 +89,6 @@ Every push to `main` runs `.github/workflows/deploy.yml` (validate, test, build,
 - Kanji questions underline whole furigana groups, so a counter such as 〜人 can be asked inside `{三十人|さんじゅうにん}`.
 - Conjugation: a Group 3 entry that is a noun (勉強, `vs`) is conjugated as 勉強する. The engine has no rule yet for する-verbs written as one word with a special stem (愛する → 愛さない, and 〜ずる verbs such as 信ずる); none occur in N5, so add them to `irregular()` in `src/lib/conjugate.ts` when N3+ vocabulary brings them. The potential of できる, 分かる, 要る, 見える and 聞こえる is hidden (`NO_POTENTIAL`).
 - Progress ids containing `#` are conjugation cards; the home-page "learned" counts skip them.
+- Kanji-reading distractors: when a word has too few plausible wrong readings, the generator uses other readings of the same kanji in the level, then other one-kanji readings of the same length (`src/lib/checkpoint.ts`). Context questions skip words whose target is only part of a furigana group.
+- Listening uses the Web Speech API; with no Japanese voice the player says so and the transcript is the fallback. Kana drills are not tracked as SRS cards (the skip test marks kana done).
 - Possible later improvements: the main bundle includes zod (used for import validation) and the font CSS is large (~90 kB gzip); both are fine for now.

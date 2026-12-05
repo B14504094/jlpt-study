@@ -1,9 +1,14 @@
 # Licence of the study content
 
-Everything in `content/` and `src/data/` (vocabulary, grammar points, the
-conjugation reference, example sentences, translations, exercises and reading passages) is licensed under
-**Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**:
+Everything in `content/` and `src/data/` (vocabulary, kanji, grammar points,
+the conjugation reference, the topic pages, example sentences, translations,
+exercises, reading passages, listening scripts and the test guide) is licensed
+under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**:
 <https://creativecommons.org/licenses/by-sa/4.0/>
+
+The one exception is the stroke order data (`src/data/strokes/`), which is
+derived from KanjiVG and stays under **CC BY-SA 3.0**:
+<https://creativecommons.org/licenses/by-sa/3.0/>
 
 You may copy, redistribute and adapt it, including commercially, as long as
 you give credit, link to the licence, say what you changed, and share your
@@ -22,6 +27,33 @@ vocabulary files here are derived from it and are therefore shared under the
 same licence. The JMdict version used is recorded in
 `content/vocab/sources.json`.
 
+**KANJIDIC2.** Kanji readings (on and kun), English meanings, stroke counts
+and radicals come from the KANJIDIC2 file, via
+[jmdict-simplified](https://github.com/scriptin/jmdict-simplified). KANJIDIC2
+is the property of the EDRDG and is used in conformance with the Group's
+[licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0). The kanji
+files are derived from it and shared under the same licence. The version used
+is recorded in `content/kanji/sources.json`.
+
+**KanjiVG.** Stroke order of kana and kanji comes from
+[KanjiVG](https://kanjivg.tagaini.net/), © Ulrich Apel, licensed under
+[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The stroke
+path files in `src/data/strokes/` keep only the path data of each stroke, in
+writing order; they are shared under CC BY-SA 3.0. The release used is
+recorded in `content/kanji/sources.json`.
+
+**Kanji level lists.** Which kanji belong to which level follows the JLPT
+kanji lists compiled by Jonathan Waller at tanos.co.uk (Creative Commons BY),
+as included in the `jlpt_new` field of
+[davidluzgouveia/kanji-data](https://github.com/davidluzgouveia/kanji-data)
+(MIT licence). The lists are stored in `content/kanji/levels.json`.
+
+**The JLPT.** Facts about the test (sections, timing, scoring scales, pass
+marks and item types) are taken from the official site,
+[jlpt.jp](https://www.jlpt.jp/), and each fact links to the page it comes
+from. No test questions are reproduced; all practice and mock-test items were
+written for this project.
+
 **Word lists.** Which words belong to which level follows
 [Open Anki JLPT Decks](https://github.com/jamsinclair/open-anki-jlpt-decks)
 by Jamie Sinclair (MIT licence, © 2020 Jamie Sinclair), which are based on the
@@ -29,8 +61,9 @@ JLPT vocabulary lists compiled by Jonathan Waller at tanos.co.uk (Creative
 Commons BY).
 
 **Original material.** The Traditional Chinese meanings, all example sentences
-and their translations, the grammar explanations, the exercises and the
-reading passages were written for this project. They are not taken from
+and their translations, the grammar and topic explanations, the kanji notes,
+the exercises, the reading passages, the listening scripts and the test
+strategies were written for this project. They are not taken from
 textbooks or other websites.
 
 ## About the level lists

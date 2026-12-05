@@ -4,6 +4,7 @@ import vocab from '../src/data/vocab/n5.json' with { type: 'json' }
 import { VERB_FORMS, conjugate } from '../src/lib/conjugate.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
+import topics from '../src/data/topics.json' with { type: 'json' }
 
 /** Answer whatever question is on screen; returns false once the summary is showing. */
 async function answerOne(page: Page): Promise<boolean> {
@@ -236,6 +237,131 @@ test('the conjugation guide, a word table and the drill work on a phone', async 
   await expect(page.getByTestId('accuracy-te')).toContainText('9 / 10')
   await page.goto('./#/mistakes')
   await expect(page.getByTestId('mistakes-list')).toContainText('て形')
+
+  expect(errors).toEqual([])
+})
+
+test('the foundations, kanji, topics, exam skills, mock test and study path work on a phone', async ({ page }) => {
+  test.setTimeout(120_000)
+  const errors: string[] = []
+  page.on('pageerror', (e) => errors.push(String(e)))
+  page.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text())
+  })
+  page.on('dialog', (d) => d.accept())
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
+  })
+  const noOverflow = async () => expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
+
+  // Home suggests the next step of the study path; the Learn tab lists every module.
+  await page.goto('./')
+  await expect(page.getByTestId('next-step')).toBeVisible()
+  await page.getByRole('link', { name: en['nav.learn'], exact: true }).first().click()
+  await expect(page.getByTestId('path-N5')).toBeVisible()
+  for (const x of topics) await expect(page.getByTestId(`topic-link-${x.id}`)).toBeVisible()
+  await expect(page.getByTestId('conjugation-link')).toBeVisible()
+  await noOverflow()
+
+  // Kana: every chart group, a character opens with its stroke order, and the skip test starts.
+  await page.getByTestId('kana-link').click()
+  for (const g of ['seion', 'dakuon', 'handakuon', 'yoon', 'sokuon']) await expect(page.getByTestId(`kana-group-${g}`)).toBeVisible()
+  await page.getByTestId('kana-あ').click()
+  const detail = page.getByTestId('kana-detail')
+  await expect(detail.getByTestId('stroke-order')).toBeVisible()
+  expect(await detail.locator('path.stroke-draw').count()).toBe(3)
+  await page.keyboard.press('Escape')
+  await expect(detail).toBeHidden()
+  await noOverflow()
+  await page.getByTestId('kana-test').click()
+  await page.getByTestId('kana-test-start').click()
+  await expect(page.getByTestId('test').getByTestId('question')).toHaveAttribute('data-kind', 'mc')
+
+  // Pronunciation: pitch accent diagrams for 箸, 橋 and 端.
+  await page.goto('./#/topic/pronunciation')
+  await expect(page.getByTestId('pitch').first()).toBeVisible()
+  expect(await page.getByTestId('pitch').count()).toBeGreaterThanOrEqual(3)
+  await noOverflow()
+
+  // A core topic: reference page with furigana, then its drill to the end.
+  await page.goto('./#/learn')
+  await page.getByTestId('topic-link-particles').click()
+  await expect(page.getByTestId('topic-particles')).toBeVisible()
+  expect(await page.locator('[data-testid="topic-particles"] ruby rt').count()).toBeGreaterThan(20)
+  await noOverflow()
+  await page.getByTestId('topic-drill').click()
+  let answered = 0
+  for (; answered < 30; answered++) if (!(await answerOne(page))) break
+  expect(answered).toBeGreaterThanOrEqual(5)
+  await expect(page.getByTestId('session-summary')).toBeVisible()
+
+  // Kanji: the level tab, a lesson, a kanji page with animated stroke order, and kanji practice.
+  await page.goto('./#/level/N5?tab=kanji')
+  await page.getByTestId('lesson-1').click()
+  await page.locator('[data-testid^="kanji-n5-k-"]').first().click()
+  const kanji = page.getByTestId('kanji-detail')
+  await expect(kanji.getByTestId('stroke-order')).toBeVisible()
+  expect(await kanji.locator('path.stroke-draw').count()).toBeGreaterThan(0)
+  await expect(kanji.getByText(en['kanji.compounds'], { exact: true })).toBeVisible()
+  await noOverflow()
+  await page.goto('./#/practice/N5/kanji/1')
+  for (answered = 0; answered < 30; answered++) if (!(await answerOne(page))) break
+  expect(answered).toBeGreaterThanOrEqual(5)
+
+  // Reading: a short passage, all questions answered, checked and scored.
+  await page.goto('./#/level/N5?tab=reading')
+  await page.getByTestId('reading-short').click()
+  await page.locator('[data-testid^="entry-n5-"]').first().click()
+  await expect(page.getByTestId('passage')).toBeVisible()
+  const firsts = page.locator('[data-testid="option-0"]')
+  for (let i = 0; i < (await firsts.count()); i++) await firsts.nth(i).click()
+  await page.getByTestId('reading-check').click()
+  await expect(page.getByTestId('reading-score')).toBeVisible()
+  await noOverflow()
+
+  // Listening: the player, the TTS notice, an answer and its explanation.
+  await page.goto('./#/level/N5?tab=listening')
+  await page.getByTestId('listening-task').click()
+  await page.locator('[data-testid^="entry-n5-ls-"]').first().click()
+  const player = page.getByTestId('player')
+  await expect(player).toContainText(en['listen.ttsNote'])
+  await player.getByTestId('transcript-toggle').click()
+  await expect(player.getByTestId('transcript')).toBeVisible()
+  await page.getByTestId('option-0').click()
+  await expect(page.getByTestId('feedback')).toBeVisible()
+  await noOverflow()
+
+  // The test guide: sections with timing, scoring with pass marks, sources on jlpt.jp.
+  await page.goto('./#/guide/N5')
+  await expect(page.getByTestId('guide-sections')).toContainText('20')
+  await expect(page.getByTestId('guide-scoring')).toContainText('180')
+  expect(await page.getByTestId('guide-sources').locator('a[href*="jlpt.jp"]').count()).toBeGreaterThan(0)
+  await noOverflow()
+
+  // The mock test: timed, section by section, then a score report per section.
+  await page.goto('./#/mock/N5')
+  await expect(page.getByTestId('mock-plan')).toBeVisible()
+  await page.getByTestId('mock-start').click()
+  for (let section = 0; section < 5; section++) {
+    const test = page.getByTestId('test')
+    await expect(test.or(page.getByTestId('mock-result'))).toBeVisible()
+    if (await page.getByTestId('mock-result').isVisible()) break
+    await expect(test.getByLabel(en['checkpoint.timeLeft'])).toBeVisible()
+    await test.getByLabel(en['checkpoint.sections']).locator('button').last().click()
+    await page.getByTestId('finish').click()
+    const result = page.getByTestId('mock-result')
+    await expect(page.getByTestId('mock-continue').or(result)).toBeVisible()
+    if (await page.getByTestId('mock-continue').isVisible()) await page.getByTestId('mock-continue').click()
+  }
+  await expect(page.getByTestId('mock-result')).toBeVisible()
+  await expect(page.getByTestId('mock-section-languageReading')).toBeVisible()
+  await expect(page.getByTestId('mock-section-listening')).toBeVisible()
+
+  // The study path counts what was done above.
+  await page.goto('./#/path/N5')
+  await expect(page.getByTestId('path')).toBeVisible()
+  await expect(page.getByTestId('path-next')).toBeVisible()
+  await noOverflow()
 
   expect(errors).toEqual([])
 })

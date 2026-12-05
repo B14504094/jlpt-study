@@ -10,7 +10,12 @@ const LINKS = [
   ['JMdict (EDRDG)', 'https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project'],
   ['EDRDG licence', 'https://www.edrdg.org/edrdg/licence.html'],
   ['jmdict-simplified', 'https://github.com/scriptin/jmdict-simplified'],
+  ['KANJIDIC2 (EDRDG)', 'https://www.edrdg.org/wiki/index.php/KANJIDIC_Project'],
+  ['KanjiVG', 'https://kanjivg.tagaini.net/'],
+  ['kanji-data', 'https://github.com/davidluzgouveia/kanji-data'],
+  ['jlpt.jp', 'https://www.jlpt.jp/'],
   ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
+  ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'],
 ] as const
 
 function Para({ children }: { children: ReactNode }) {
@@ -38,6 +43,15 @@ export function AboutPage() {
         <Para>{t('about.sources.words')}</Para>
         <Para>{t('about.sources.jmdict')}</Para>
         <Para>{t('about.sources.jmdictVersion', { version: manifest.sources.jmdictVersion, date: manifest.sources.jmdictDate })}</Para>
+        {manifest.sources.kanjidicVersion && (
+          <>
+            <Para>{t('about.sources.kanjidic')}</Para>
+            <Para>{t('about.sources.kanjidicVersion', { version: manifest.sources.kanjidicVersion, date: manifest.sources.kanjidicDate ?? '' })}</Para>
+            <Para>{t('about.sources.kanjiLevels')}</Para>
+          </>
+        )}
+        {manifest.sources.kanjivgRelease && <Para>{t('about.sources.kanjivg', { release: manifest.sources.kanjivgRelease })}</Para>}
+        <Para>{t('about.sources.jlpt')}</Para>
         <Para>{t('about.sources.original')}</Para>
         <Para>{t('about.sources.fonts')}</Para>
         <ul className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
