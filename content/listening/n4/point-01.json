@@ -1,0 +1,216 @@
+[
+  {
+    "id": "n4-ls-010",
+    "format": "point",
+    "title": { "en": "Late this morning", "zhHant": "今天早上遲到" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はどうして{遅|おく}れましたか。",
+    "script": [
+      { "speaker": "F", "ja": "{山田|やまだ}さん、{今朝|けさ}は{遅|おそ}かったですね。{寝坊|ねぼう}したんですか。" },
+      { "speaker": "M", "ja": "いいえ、{今日|きょう}はいつもより{早|はや}く{起|お}きたんですよ。" },
+      { "speaker": "F", "ja": "じゃ、{電車|でんしゃ}が{遅|おく}れたんですか。" },
+      { "speaker": "M", "ja": "{電車|でんしゃ}はいつもどおりでした。{実|じつ}は、{駅|えき}に{着|つ}いてから、{財布|さいふ}を{家|いえ}に{忘|わす}れたことに{気|き}がついたんです。" },
+      { "speaker": "F", "ja": "それで、{家|いえ}まで{取|と}りに{帰|かえ}ったんですか。" },
+      { "speaker": "M", "ja": "ええ。{財布|さいふ}の{中|なか}に、{会社|かいしゃ}に{入|はい}るためのカードが{入|はい}っているので。" },
+      { "speaker": "F", "ja": "そうだったんですか。それは{大変|たいへん}でしたね。" },
+      { "speaker": "M", "ja": "ええ。{早|はや}く{起|お}きたのに、{二十分|にじゅっぷん}も{遅|おく}れてしまいました。" }
+    ],
+    "options": ["{寝坊|ねぼう}したから", "{電車|でんしゃ}が{遅|おく}れたから", "{財布|さいふ}を{取|と}りに{帰|かえ}ったから", "{会社|かいしゃ}のカードをなくしたから"],
+    "answer": 2,
+    "translation": {
+      "en": "At an office, a woman and a man are talking.\nWhy was the man late?\nWoman: Yamada-san, you were late this morning. Did you oversleep?\nMan: No, today I actually got up earlier than usual.\nWoman: Then was the train late?\nMan: The train was on time as usual. Actually, after I got to the station, I realized I had left my wallet at home.\nWoman: So you went all the way home to get it?\nMan: Yes. There's a card in my wallet that I need to get into the office.\nWoman: I see. That must have been tough.\nMan: Yes. Even though I got up early, I ended up twenty minutes late.",
+      "zhHant": "公司裡，女人和男人正在說話。\n男人為什麼遲到了？\n女：山田先生，你今天早上比較晚到呢。睡過頭了嗎？\n男：不是，我今天比平常還早起喔。\n女：那是電車誤點了嗎？\n男：電車跟平常一樣準時。其實是到了車站以後，才發現錢包忘在家裡了。\n女：所以你回家去拿了嗎？\n男：對。錢包裡有進公司要用的卡片。\n女：原來是這樣。那真是辛苦了。\n男：對啊。明明很早起床，結果還是遲到了20分鐘。"
+    },
+    "explain": {
+      "en": "He did not oversleep (he got up earlier than usual), and the train was on time (いつもどおり). He was late because he noticed at the station that he had left his wallet at home and went back for it ({取|と}りに{帰|かえ}った). The office card was in the wallet, but he did not lose it.",
+      "zhHant": "他沒有睡過頭（比平常還早起），電車也「いつもどおり」（跟平常一樣）。遲到是因為到車站才發現錢包忘在家，回家去拿（「{取|と}りに{帰|かえ}った」）。公司的卡片放在錢包裡，並沒有弄丟。"
+    }
+  },
+  {
+    "id": "n4-ls-011",
+    "format": "point",
+    "title": { "en": "Booking a table", "zhHant": "預約餐廳" },
+    "setup": "{男|おとこ}の{人|ひと}がレストランに{電話|でんわ}をかけています。",
+    "question": "{男|おとこ}の{人|ひと}は{何時|なんじ}に{何人|なんにん}で{予約|よやく}しましたか。",
+    "script": [
+      { "speaker": "F", "ja": "お{電話|でんわ}ありがとうございます。レストランさくらでございます。" },
+      { "speaker": "M", "ja": "{土曜日|どようび}の{夜|よる}に{予約|よやく}をしたいんですが。{七時|しちじ}から{四人|よにん}でお{願|ねが}いできますか。" },
+      { "speaker": "F", "ja": "{申|もう}し{訳|わけ}ございません。{七時|しちじ}はもういっぱいでございまして。{六時|ろくじ}か{八時半|はちじはん}でしたら、{空|あ}いております。" },
+      { "speaker": "M", "ja": "{八時半|はちじはん}だと、ちょっと{遅|おそ}いですね。じゃ、{六時|ろくじ}でお{願|ねが}いします。" },
+      { "speaker": "F", "ja": "かしこまりました。{四名|よんめい}{様|さま}でよろしいでしょうか。" },
+      { "speaker": "M", "ja": "あ、すみません。そういえば、{一人|ひとり}{来|こ}られなくなったんでした。{三人|さんにん}でお{願|ねが}いします。" },
+      { "speaker": "F", "ja": "かしこまりました。では、お{名前|なまえ}とお{電話|でんわ}{番号|ばんごう}をお{願|ねが}いいたします。" }
+    ],
+    "options": ["{六時|ろくじ}に{三人|さんにん}", "{六時|ろくじ}に{四人|よにん}", "{七時|しちじ}に{四人|よにん}", "{八時半|はちじはん}に{三人|さんにん}"],
+    "answer": 0,
+    "translation": {
+      "en": "A man is calling a restaurant.\nFor what time and for how many people did the man book?\nStaff: Thank you for calling. This is Restaurant Sakura.\nMan: I'd like to make a reservation for Saturday evening. Could I book for four people from 7 o'clock?\nStaff: I'm very sorry. 7 o'clock is already full. We have tables free at 6 or at 8:30.\nMan: 8:30 is a bit late. Then 6 o'clock, please.\nStaff: Certainly. Will that be for four people?\nMan: Oh, sorry. Now that I think of it, one person can't come anymore. For three, please.\nStaff: Certainly. Then may I have your name and phone number, please?",
+      "zhHant": "男人打電話到餐廳。\n男人預約了幾點、幾個人？\n店員：感謝您的來電，這裡是櫻花餐廳。\n男：我想預約星期六晚上。可以預約7點、4個人嗎？\n店員：非常抱歉，7點已經客滿了。6點或8點半的話還有位子。\n男：8點半有點晚呢。那就麻煩6點。\n店員：好的。請問是4位嗎？\n男：啊，不好意思。我想起來了，有一個人不能來了。麻煩改成3個人。\n店員：好的。那麼，請告訴我您的大名和電話號碼。"
+    },
+    "explain": {
+      "en": "He asks for 7 o'clock, but it is full, and 8:30 is too late for him, so he chooses 6 ({六時|ろくじ}でお{願|ねが}いします). He first says four people, then remembers that one cannot come and changes it to {三人|さんにん}. So the booking is for three people at 6.",
+      "zhHant": "他想訂7點，但已經客滿；8點半又太晚，所以選了6點（「{六時|ろくじ}でお{願|ねが}いします」）。人數一開始說4個人，後來想起有一個人不能來，改成「{三人|さんにん}」。所以是6點、3個人。"
+    }
+  },
+  {
+    "id": "n4-ls-012",
+    "format": "point",
+    "title": { "en": "Tickets for the zoo", "zhHant": "動物園的門票" },
+    "setup": "{家|いえ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はチケットを{何枚|なんまい}{買|か}いますか。",
+    "script": [
+      { "speaker": "F", "ja": "{日曜日|にちようび}の{動物園|どうぶつえん}のチケット、{今|いま}、インターネットで{買|か}っておくね。" },
+      { "speaker": "M", "ja": "ありがとう。{僕|ぼく}たち{二人|ふたり}と{子|こ}どもが{二人|ふたり}だから、{四枚|よんまい}だね。" },
+      { "speaker": "F", "ja": "あ、{待|ま}って。{小学校|しょうがっこう}に{入|はい}る{前|まえ}の{子|こ}どもは、チケットがいらないんだって。" },
+      { "speaker": "M", "ja": "じゃ、ゆうたはまだ{五歳|ごさい}だから、いらないね。{三枚|さんまい}か。" },
+      { "speaker": "F", "ja": "それから、おばあちゃんも{一緒|いっしょ}に{行|い}きたいって{言|い}ってたよ。" },
+      { "speaker": "M", "ja": "じゃ、おばあちゃんの{分|ぶん}も{買|か}わなきゃ。" },
+      { "speaker": "F", "ja": "ううん。{六十五歳|ろくじゅうごさい}{以上|いじょう}の{人|ひと}も、チケットなしで{入|はい}れるみたい。" },
+      { "speaker": "M", "ja": "へえ、それはいいね。" }
+    ],
+    "options": ["{二枚|にまい}", "{三枚|さんまい}", "{四枚|よんまい}", "{五枚|ごまい}"],
+    "answer": 1,
+    "translation": {
+      "en": "At home, a woman and a man are talking.\nHow many tickets will the woman buy?\nWoman: I'll buy the tickets for the zoo on Sunday online now.\nMan: Thanks. It's the two of us and two kids, so four tickets, right?\nWoman: Oh, wait. It says children who haven't started elementary school don't need a ticket.\nMan: Then Yuta's still five, so he doesn't need one. Three, then.\nWoman: And Grandma said she wants to come with us too.\nMan: Then we have to buy one for Grandma too.\nWoman: No. It looks like people aged 65 and over can get in without a ticket too.\nMan: Oh, really? That's great.",
+      "zhHant": "家裡，女人和男人正在說話。\n女人要買幾張門票？\n女：星期天動物園的門票，我現在先在網路上買好喔。\n男：謝謝。我們兩個加上兩個孩子，所以是4張吧。\n女：啊，等一下。上面說還沒上小學的孩子不需要門票。\n男：那雄太才5歲，不需要。那就是3張囉。\n女：還有，奶奶說她也想一起去。\n男：那也要買奶奶的。\n女：不用。65歲以上的人好像也不用門票就能進去。\n男：咦，是喔。那真不錯。"
+    },
+    "explain": {
+      "en": "They start with four (two adults and two children). Yuta is five and has not started elementary school, so he needs no ticket: three. Grandma is coming too, but people aged 65 and over get in free ({六十五歳|ろくじゅうごさい}{以上|いじょう}…チケットなしで{入|はい}れる), so it stays at three.",
+      "zhHant": "一開始算4張（兩個大人、兩個孩子）。雄太5歲還沒上小學，不需要門票，變成3張。奶奶也要去，但「{六十五歳|ろくじゅうごさい}{以上|いじょう}…チケットなしで{入|はい}れる」（65歲以上不用門票也能進去），所以還是3張。"
+    }
+  },
+  {
+    "id": "n4-ls-013",
+    "format": "point",
+    "title": { "en": "A new apartment", "zhHant": "新公寓" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はどうしてそのアパートを{借|か}りませんでしたか。",
+    "script": [
+      { "speaker": "M", "ja": "{鈴木|すずき}さん、{先週|せんしゅう}{見|み}に{行|い}ったアパートは、どうでしたか。" },
+      { "speaker": "F", "ja": "{駅|えき}から{近|ちか}くて、{部屋|へや}も{広|ひろ}くて、よかったですよ。" },
+      { "speaker": "M", "ja": "じゃ、そこに{決|き}めたんですか。" },
+      { "speaker": "F", "ja": "いいえ、{借|か}りないことにしました。" },
+      { "speaker": "M", "ja": "え、どうしてですか。{高|たか}かったんですか。" },
+      { "speaker": "F", "ja": "いいえ、{思|おも}っていたより{安|やす}かったんです。でも、{隣|となり}に{大|おお}きい{工場|こうじょう}があって、{夜|よる}{遅|おそ}くまで{音|おと}がするらしいんです。" },
+      { "speaker": "M", "ja": "それは{困|こま}りますね。" },
+      { "speaker": "F", "ja": "ええ。{私|わたし}は{夜|よる}、{家|いえ}で{勉強|べんきょう}することが{多|おお}いので、{静|しず}かなところがいいんです。" }
+    ],
+    "options": ["{駅|えき}から{遠|とお}いから", "{部屋|へや}が{狭|せま}いから", "{値段|ねだん}が{高|たか}いから", "うるさいから"],
+    "answer": 3,
+    "translation": {
+      "en": "At an office, a man and a woman are talking.\nWhy didn't the woman rent the apartment?\nMan: Suzuki-san, how was the apartment you went to see last week?\nWoman: It was close to the station, and the rooms were spacious. It was nice.\nMan: So you decided on it?\nWoman: No, I decided not to rent it.\nMan: Oh, why? Was it expensive?\nWoman: No, it was cheaper than I'd thought. But there's a big factory next door, and apparently there's noise until late at night.\nMan: That would be a problem.\nWoman: Yes. I often study at home in the evenings, so I want somewhere quiet.",
+      "zhHant": "公司裡，男人和女人正在說話。\n女人為什麼沒有租那間公寓？\n男：鈴木小姐，上週妳去看的公寓怎麼樣？\n女：離車站很近，房間也很大，很不錯喔。\n男：那妳決定租那裡了嗎？\n女：沒有，我決定不租了。\n男：咦，為什麼？很貴嗎？\n女：不會，比我想的還便宜。可是隔壁有一間大工廠，聽說到深夜都有聲音。\n男：那真傷腦筋。\n女：對啊。我晚上常常在家讀書，所以想住安靜的地方。"
+    },
+    "explain": {
+      "en": "The apartment is close to the station, the rooms are spacious, and it was cheaper than she expected, so those are not the reasons. The problem is the factory next door: {夜|よる}{遅|おそ}くまで{音|おと}がするらしい (apparently there is noise until late at night), and she needs quiet to study. In other words, it is too noisy.",
+      "zhHant": "公寓離車站近、房間大，價錢也比想像中便宜，所以都不是原因。問題在隔壁的工廠：「{夜|よる}{遅|おそ}くまで{音|おと}がするらしい」（聽說到深夜都有聲音），而她需要安靜的地方讀書。也就是說，太吵了。"
+    }
+  },
+  {
+    "id": "n4-ls-014",
+    "format": "point",
+    "title": { "en": "Where are my keys?", "zhHant": "鑰匙在哪裡？" },
+    "setup": "{家|いえ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}のかぎはどこにありましたか。",
+    "script": [
+      { "speaker": "M", "ja": "ねえ、{僕|ぼく}のかぎ、{知|し}らない？どこにもないんだ。" },
+      { "speaker": "F", "ja": "かばんの{中|なか}は{見|み}た？" },
+      { "speaker": "M", "ja": "{見|み}たよ。{机|つくえ}の{上|うえ}も、{引|ひ}き{出|だ}しの{中|なか}も{探|さが}したんだけど。" },
+      { "speaker": "F", "ja": "{昨日|きのう}{着|き}ていたコートのポケットは？" },
+      { "speaker": "M", "ja": "あ、そうか。……ううん、{入|はい}ってない。" },
+      { "speaker": "F", "ja": "{昨日|きのう}、{帰|かえ}ってきてすぐ、テレビを{見|み}てたよね。テレビの{近|ちか}くは？" },
+      { "speaker": "M", "ja": "うーん、ないなあ。" },
+      { "speaker": "F", "ja": "あ、これじゃない？ソファーの{下|した}に{落|お}ちてたよ。" },
+      { "speaker": "M", "ja": "あ、それだ！よかった。ありがとう。" }
+    ],
+    "options": ["ソファーの{下|した}", "かばんの{中|なか}", "{引|ひ}き{出|だ}しの{中|なか}", "コートのポケット"],
+    "answer": 0,
+    "translation": {
+      "en": "At home, a man and a woman are talking.\nWhere were the man's keys?\nMan: Hey, do you know where my keys are? I can't find them anywhere.\nWoman: Did you look in your bag?\nMan: Yes. I also searched on the desk and in the drawer.\nWoman: What about the pocket of the coat you wore yesterday?\nMan: Oh, right. ...No, they're not in there.\nWoman: Yesterday, as soon as you got home, you watched TV, didn't you? What about near the TV?\nMan: Hmm, not there either.\nWoman: Oh, aren't these them? They had fallen under the sofa.\nMan: Oh, that's them! What a relief. Thanks.",
+      "zhHant": "家裡，男人和女人正在說話。\n男人的鑰匙在哪裡？\n男：欸，妳知道我的鑰匙在哪嗎？到處都找不到。\n女：包包裡面看過了嗎？\n男：看過了。桌上和抽屜裡也都找過了。\n女：昨天穿的外套口袋呢？\n男：啊，對喔。……沒有，不在裡面。\n女：你昨天一回到家就在看電視吧。電視附近呢？\n男：嗯……沒有耶。\n女：啊，是不是這個？掉在沙發下面了。\n男：啊，就是它！太好了，謝謝。"
+    },
+    "explain": {
+      "en": "He has already searched his bag, the desk and the drawer, and the coat pocket is empty too (ううん、{入|はい}ってない). There is nothing near the TV either. Finally the woman finds them: ソファーの{下|した}に{落|お}ちてたよ (they had fallen under the sofa).",
+      "zhHant": "包包、桌上和抽屜他都找過了，外套口袋也是「ううん、{入|はい}ってない」（不在裡面），電視附近也沒有。最後女人找到了：「ソファーの{下|した}に{落|お}ちてたよ」（掉在沙發下面了）。"
+    }
+  },
+  {
+    "id": "n4-ls-015",
+    "format": "point",
+    "title": { "en": "An invitation to a concert", "zhHant": "音樂會的邀約" },
+    "setup": "{大学|だいがく}で{女|おんな}の{学生|がくせい}と{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}はどうしてコンサートに{行|い}けませんか。",
+    "script": [
+      { "speaker": "F", "ja": "{来週|らいしゅう}の{土曜日|どようび}、ピアノのコンサートがあるんだけど、{一緒|いっしょ}に{行|い}かない？" },
+      { "speaker": "M", "ja": "{行|い}きたいけど、{土曜日|どようび}はアルバイトがあるんだ。" },
+      { "speaker": "F", "ja": "そうなんだ。でも、コンサートは{夜|よる}{七時|しちじ}からだよ。" },
+      { "speaker": "M", "ja": "アルバイトは{五時|ごじ}までだから、{時間|じかん}は{大丈夫|だいじょうぶ}なんだけど……。" },
+      { "speaker": "F", "ja": "チケットのことなら、{心配|しんぱい}しないで。もう{二枚|にまい}{買|か}ってあるから。" },
+      { "speaker": "M", "ja": "ありがとう。でも、{実|じつ}はその{日|ひ}、{妹|いもうと}の{誕生日|たんじょうび}で、{家族|かぞく}で{食事|しょくじ}をすることになってるんだ。" },
+      { "speaker": "F", "ja": "そっか。それじゃ、{仕方|しかた}ないね。また{今度|こんど}ね。" }
+    ],
+    "options": ["アルバイトがあるから", "コンサートの{時間|じかん}が{遅|おそ}いから", "{家族|かぞく}と{食事|しょくじ}をするから", "チケットが{高|たか}いから"],
+    "answer": 2,
+    "translation": {
+      "en": "At a university, a female student and a male student are talking.\nWhy can't the male student go to the concert?\nWoman: There's a piano concert next Saturday. Do you want to go together?\nMan: I'd like to, but I have my part-time job on Saturday.\nWoman: I see. But the concert starts at 7 in the evening.\nMan: My job finishes at 5, so the time is fine, but...\nWoman: If it's about the tickets, don't worry. I've already bought two.\nMan: Thanks. But actually that day is my little sister's birthday, and we're having dinner as a family.\nWoman: Oh, okay. Then it can't be helped. Maybe next time.",
+      "zhHant": "大學裡，女學生和男學生正在說話。\n男學生為什麼不能去音樂會？\n女：下週六有一場鋼琴音樂會，要不要一起去？\n男：我想去，可是星期六要打工。\n女：這樣啊。不過音樂會是晚上7點開始喔。\n男：打工到5點，所以時間上是沒問題啦……\n女：如果是擔心票的話，不用擔心。我已經買好兩張了。\n男：謝謝。不過其實那天是我妹妹的生日，我們全家要一起吃飯。\n女：這樣啊。那就沒辦法了。下次吧。"
+    },
+    "explain": {
+      "en": "His job ends at 5 and the concert starts at 7, so neither the job nor the time is the problem, and the woman has already bought the tickets. The real reason is his sister's birthday: {家族|かぞく}で{食事|しょくじ}をすることになってるんだ (we're having a family dinner).",
+      "zhHant": "打工5點結束，音樂會7點開始，所以打工和時間都不是問題；票女學生也已經買好了。真正的原因是妹妹生日，「{家族|かぞく}で{食事|しょくじ}をすることになってるんだ」（已經說好要全家一起吃飯）。"
+    }
+  },
+  {
+    "id": "n4-ls-016",
+    "format": "point",
+    "title": { "en": "Summer vacation", "zhHant": "暑假" },
+    "setup": "{学校|がっこう}で{先生|せんせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}は{夏休|なつやす}みに{何|なに}をしましたか。",
+    "script": [
+      { "speaker": "M", "ja": "リンさん、{夏休|なつやす}みはどうでしたか。{北海道|ほっかいどう}へ{旅行|りょこう}に{行|い}くと{言|い}っていましたね。" },
+      { "speaker": "F", "ja": "はい、{行|い}く{予定|よてい}だったんですが、{台風|たいふう}で{飛行機|ひこうき}が{飛|と}ばなかったんです。" },
+      { "speaker": "M", "ja": "それは{残念|ざんねん}でしたね。じゃ、ずっと{家|いえ}にいたんですか。" },
+      { "speaker": "F", "ja": "いいえ。{友達|ともだち}と{近|ちか}くの{海|うみ}へ{泳|およ}ぎに{行|い}こうと{思|おも}ったんですが、{毎日|まいにち}{雨|あめ}ばかりで……。" },
+      { "speaker": "M", "ja": "そうですか。{今年|ことし}の{夏|なつ}は、{天気|てんき}が{悪|わる}かったですからね。" },
+      { "speaker": "F", "ja": "それで、{友達|ともだち}のお{父|とう}さんのレストランで、ずっとアルバイトをしていました。" },
+      { "speaker": "M", "ja": "そうですか。いい{経験|けいけん}になりましたね。" },
+      { "speaker": "F", "ja": "はい。{料理|りょうり}の{作|つく}り{方|かた}も{教|おし}えてもらいました。" }
+    ],
+    "options": ["{北海道|ほっかいどう}へ{旅行|りょこう}した", "{海|うみ}で{泳|およ}いだ", "レストランでアルバイトをした", "{家|いえ}で{勉強|べんきょう}した"],
+    "answer": 2,
+    "translation": {
+      "en": "At a school, a teacher and a female student are talking.\nWhat did the student do during the summer vacation?\nTeacher: Lin-san, how was your summer vacation? You said you were going on a trip to Hokkaido, didn't you?\nStudent: Yes, I was planning to go, but the plane didn't fly because of a typhoon.\nTeacher: That's a shame. So were you at home the whole time?\nStudent: No. I thought I'd go swimming in the sea nearby with friends, but it rained every day...\nTeacher: I see. The weather was bad this summer, wasn't it?\nStudent: So I worked part-time at my friend's father's restaurant the whole time.\nTeacher: I see. That must have been a good experience.\nStudent: Yes. They also taught me how to cook some dishes.",
+      "zhHant": "學校裡，老師和女學生正在說話。\n女學生暑假做了什麼？\n老師：林同學，暑假過得怎麼樣？妳說過要去北海道旅行吧。\n學生：是的，本來預定要去，可是因為颱風，飛機停飛了。\n老師：那真可惜。那妳一直待在家裡嗎？\n學生：沒有。我本來想和朋友去附近的海邊游泳，可是每天都在下雨……\n老師：這樣啊。今年夏天天氣很差嘛。\n學生：所以我一直在朋友爸爸的餐廳打工。\n老師：這樣啊。一定是很好的經驗吧。\n學生：是的。他們還教了我怎麼做菜。"
+    },
+    "explain": {
+      "en": "The Hokkaido trip was cancelled because the plane did not fly in the typhoon, and the beach plan failed because it rained every day ({雨|あめ}ばかり). She was not at home the whole time either. What she did was work part-time at her friend's father's restaurant: レストランで、ずっとアルバイトをしていました.",
+      "zhHant": "北海道旅行因為颱風飛機停飛而取消；去海邊的計畫也因為「{雨|あめ}ばかり」（老是下雨）而泡湯。她也沒有一直待在家。她做的是「レストランで、ずっとアルバイトをしていました」，也就是在朋友爸爸的餐廳打工。"
+    }
+  },
+  {
+    "id": "n4-ls-017",
+    "format": "point",
+    "title": { "en": "Breakfast at the hotel", "zhHant": "飯店的早餐" },
+    "setup": "ホテルで{女|おんな}の{人|ひと}とホテルの{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は{明日|あした}どこで{朝|あさ}ご{飯|はん}を{食|た}べますか。",
+    "script": [
+      { "speaker": "F", "ja": "すみません。{明日|あした}の{朝|あさ}ご{飯|はん}は、{何時|なんじ}からですか。" },
+      { "speaker": "M", "ja": "{七時|しちじ}から{九時|くじ}まででございます。" },
+      { "speaker": "F", "ja": "{場所|ばしょ}は{一階|いっかい}のレストランですか。" },
+      { "speaker": "M", "ja": "いつもはそうなんですが、{明日|あした}はレストランが{使|つか}えないんです。それで、{二階|にかい}の{会議室|かいぎしつ}にご{用意|ようい}いたします。" },
+      { "speaker": "F", "ja": "そうですか。{部屋|へや}で{食|た}べることはできますか。{朝|あさ}、ゆっくりしたいので。" },
+      { "speaker": "M", "ja": "{申|もう}し{訳|わけ}ございません。お{部屋|へや}にはお{持|も}ちできないことになっております。" },
+      { "speaker": "F", "ja": "わかりました。じゃ、{少|すこ}し{早|はや}く{起|お}きて{行|い}きます。" }
+    ],
+    "options": ["{一階|いっかい}のレストラン", "{二階|にかい}の{会議室|かいぎしつ}", "{自分|じぶん}の{部屋|へや}", "{近|ちか}くの{喫茶店|きっさてん}"],
+    "answer": 1,
+    "translation": {
+      "en": "At a hotel, a woman and a member of the hotel staff are talking.\nWhere will the woman eat breakfast tomorrow?\nWoman: Excuse me. What time does breakfast start tomorrow?\nStaff: It is from 7 to 9 o'clock.\nWoman: Is it in the restaurant on the first floor?\nStaff: Usually it is, but the restaurant can't be used tomorrow. So we will serve it in the meeting room on the second floor.\nWoman: I see. Can I eat in my room? I'd like to take it easy in the morning.\nStaff: I'm very sorry. We are not able to bring meals to the rooms.\nWoman: All right. Then I'll get up a little earlier and go.",
+      "zhHant": "飯店裡，女人和飯店人員正在說話。\n女人明天要在哪裡吃早餐？\n女：不好意思，明天的早餐幾點開始？\n飯店人員：從7點到9點。\n女：地點是一樓的餐廳嗎？\n飯店人員：平常是在那裡，不過明天餐廳不能使用。所以會在二樓的會議室為您準備。\n女：這樣啊。可以在房間吃嗎？早上想悠閒一點。\n飯店人員：非常抱歉，規定不能把餐點送到房間。\n女：知道了。那我早一點起床過去。"
+    },
+    "explain": {
+      "en": "Breakfast is usually in the first-floor restaurant, but tomorrow it cannot be used, so it will be served in the second-floor meeting room ({二階|にかい}の{会議室|かいぎしつ}にご{用意|ようい}いたします). She asks to eat in her room, but meals cannot be brought there. A coffee shop is never mentioned.",
+      "zhHant": "早餐平常在一樓餐廳，但明天不能使用，所以改在二樓會議室（「{二階|にかい}の{会議室|かいぎしつ}にご{用意|ようい}いたします」）。她問能不能在房間吃，但規定不能送到房間。對話中沒有提到咖啡廳。"
+    }
+  }
+]

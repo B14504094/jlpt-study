@@ -1,0 +1,647 @@
+{
+  "topic": "loanwords",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "katakana-spelling",
+      "title": { "en": "How katakana spells foreign sounds", "zhHant": "片假名怎麼拼寫外語的發音" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese syllables almost all end in a vowel, so a foreign word has to be reshaped to fit. Knowing the regular changes helps you guess a katakana word from English, and spell an English word in katakana. The table shows the main patterns.",
+            "zhHant": "日語的音節幾乎都以母音結尾，所以外語詞要經過改造才能放進日語。了解這些規律，就能從英文猜出片假名詞的意思，也能把英文詞拼成片假名。下表是主要的規則。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Rule", "zhHant": "規則" },
+            { "en": "English", "zhHant": "英語" },
+            { "en": "Katakana", "zhHant": "片假名" }
+          ],
+          "rows": [
+            [
+              {
+                "en": "An extra vowel after a final consonant: usually from the ウ column, but ト or ド after t and d",
+                "zhHant": "字尾的子音後面加母音：通常是「ウ」段，在 t、d 後面則用「ト」「ド」"
+              },
+              { "en": "desk, bed", "zhHant": "desk、bed" },
+              "デスク、ベッド"
+            ],
+            [
+              {
+                "en": "A long vowel ー for -er, -or and -ar at the end, and for long vowels such as ee and oo",
+                "zhHant": "字尾的 -er、-or、-ar，以及 ee、oo 等長母音，用長音「ー」"
+              },
+              { "en": "computer, elevator, cool", "zhHant": "computer、elevator、cool" },
+              "コンピューター、エレベーター、クール"
+            ],
+            [
+              {
+                "en": "A small ッ after a short vowel that comes before a final consonant",
+                "zhHant": "短母音後面接字尾子音時，常加促音「ッ」"
+              },
+              { "en": "bag, cup, net", "zhHant": "bag、cup、net" },
+              "バッグ、カップ、ネット"
+            ],
+            [
+              { "en": "L and R both become the ラ row", "zhHant": "L 和 R 都變成「ラ」行" },
+              { "en": "light, right, rice", "zhHant": "light、right、rice" },
+              "ライト、ライス"
+            ],
+            [
+              { "en": "V usually becomes the バ row (ヴ is also seen)", "zhHant": "V 通常變成「バ」行（也看得到「ヴ」）" },
+              { "en": "violin, video", "zhHant": "violin、video" },
+              "バイオリン、ビデオ"
+            ],
+            [
+              { "en": "TH becomes the サ or ザ row", "zhHant": "TH 變成「サ」行或「ザ」行" },
+              { "en": "thank you, smooth", "zhHant": "thank you、smooth" },
+              "サンキュー、スムーズ"
+            ],
+            [
+              { "en": "-tion becomes ション", "zhHant": "-tion 變成「ション」" },
+              { "en": "station, action", "zhHant": "station、action" },
+              "ステーション、アクション"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Newer words use small vowel kana to copy sounds the basic kana cannot: ティ and ディ for ti and di; ファ, フィ, フェ and フォ for fa, fi, fe and fo; and シェ, ジェ, チェ, ウィ, ウェ and ウォ. Older loanwords often keep a simpler spelling, so ticket is チケット, not ティケット. Spellings also vary a little: you will often see コンピュータ, without the final ー.",
+            "zhHant": "比較新的外來語會用小寫的母音假名，拼出基本假名拼不出的音：ti、di 寫成「ティ」「ディ」，fa、fi、fe、fo 寫成「ファ」「フィ」「フェ」「フォ」，另外還有「シェ」「ジェ」「チェ」「ウィ」「ウェ」「ウォ」。比較舊的外來語則常保留簡單的拼法，所以 ticket 是「チケット」，不是「ティケット」。拼法也會有些差異，例如常常看到沒有最後「ー」的「コンピュータ」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "パーティー", "meaning": { "en": "a party (ティ for ti)", "zhHant": "派對（用「ティ」拼 ti）" } },
+            { "ja": "カフェ", "meaning": { "en": "a café (フェ for fe)", "zhHant": "咖啡館（用「フェ」拼 fe）" } },
+            { "ja": "フォーク", "meaning": { "en": "a fork (フォ for fo)", "zhHant": "叉子（用「フォ」拼 fo）" } },
+            { "ja": "シェフ", "meaning": { "en": "a chef (シェ for she)", "zhHant": "主廚（用「シェ」拼 she）" } },
+            { "ja": "チェック", "meaning": { "en": "a check; checking (チェ for che)", "zhHant": "檢查、確認（用「チェ」拼 che）" } },
+            { "ja": "ウェイター", "meaning": { "en": "a waiter (ウェ for we)", "zhHant": "（男）服務生（用「ウェ」拼 we）" } }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-loanwords-01",
+          "ask": { "en": "How is the English word \"bed\" written in katakana?", "zhHant": "英語的 bed 用片假名怎麼寫？" },
+          "options": ["ベド", "ベット", "ベッド", "ベーッド"],
+          "answer": 2,
+          "explain": {
+            "en": "A short vowel before a final consonant usually gets a small ッ, and a final d becomes ド: ベッド. ベット, with ト, is a common mistake, and it sounds like \"bet\".",
+            "zhHant": "字尾子音前面的短母音通常加促音「ッ」，字尾的 d 變成「ド」：「ベッド」。寫成「ベット」是常見的錯誤，聽起來像 bet。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-02",
+          "ask": { "en": "Which is the right katakana for \"chef\"?", "zhHant": "英語的 chef 用片假名寫，哪一個正確？" },
+          "options": ["セフ", "シェフ", "チェフ", "シエフ"],
+          "answer": 1,
+          "explain": {
+            "en": "The sound she is written シェ, with a small ェ. With a full-size エ, シエ would be two beats, shi-e, and セ and チェ are different sounds.",
+            "zhHant": "she 這個音寫成「シェ」，「ェ」要用小寫。寫成大的「エ」，「シエ」就變成兩拍的 shi-e；「セ」和「チェ」則是不同的音。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-03",
+          "ask": { "en": "Why are \"light\" and \"right\" both written ライト?", "zhHant": "為什麼 light 和 right 都寫成「ライト」？" },
+          "options": [
+            { "en": "The two words mean the same thing.", "zhHant": "這兩個詞意思一樣。" },
+            { "en": "ラ is only used for words from French.", "zhHant": "「ラ」只用在來自法語的詞。" },
+            { "en": "Japanese has one sound where English has both L and R.", "zhHant": "英語的 L 和 R，日語只有一個對應的音。" },
+            { "en": "ライト is only ever used for \"light\".", "zhHant": "「ライト」只用來表示 light。" }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "The ラ row stands for both L and R, so the two English words look and sound the same in katakana. The context tells you which is meant: {部屋|へや}のライト is a light, while ライト in baseball is right field.",
+            "zhHant": "「ラ」行同時代表 L 和 R，所以這兩個英語單字寫成片假名後完全一樣，要靠上下文判斷：「{部屋|へや}のライト」是燈，棒球的「ライト」則是右外野。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "school-and-work",
+      "title": { "en": "School and work words with new meanings", "zhHant": "學校和工作中意思改變的詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These katakana words come from English, but in Japanese their meaning is narrower or different. You will hear them all the time at school and at work, so it pays to know exactly what they mean.",
+            "zhHant": "下面這些片假名詞來自英語，但在日語裡意思變窄了，或是完全不同。在學校和公司會一直聽到，所以最好弄清楚它們確切的意思。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "テキスト",
+              "meaning": { "en": "a textbook (for a class)", "zhHant": "課本、教材" },
+              "note": {
+                "en": "Not a text message, which is a メッセージ. {教科書|きょうかしょ} is the more formal word for a school textbook.",
+                "zhHant": "不是手機簡訊（那是「メッセージ」）。學校的課本比較正式的說法是「{教科書|きょうかしょ}」。"
+              }
+            },
+            {
+              "ja": "プリント",
+              "meaning": { "en": "a handout, a printed sheet given out in class", "zhHant": "（課堂上發的）講義、印刷的資料" },
+              "note": { "en": "As a verb, プリントする is to print.", "zhHant": "「プリントする」是『列印』的意思。" }
+            },
+            {
+              "ja": "レポート",
+              "meaning": { "en": "a written assignment, a term paper; a report", "zhHant": "（大學的）書面報告、作業；報告" },
+              "note": {
+                "en": "At university, レポートを{書|か}く is to write an assignment paper, not a news report.",
+                "zhHant": "在大學，「レポートを{書|か}く」是寫書面報告作業，不是新聞報導。"
+              }
+            },
+            {
+              "ja": "カンニング",
+              "meaning": { "en": "cheating in a test", "zhHant": "考試作弊" },
+              "note": {
+                "en": "From the English \"cunning\", but in Japanese it only means cheating in exams: カンニングする.",
+                "zhHant": "來自英語的 cunning（狡猾），但在日語裡只指考試作弊：「カンニングする」。"
+              }
+            },
+            {
+              "ja": "パート",
+              "meaning": { "en": "part-time work (usually by adults)", "zhHant": "兼職、計時工作（多指成人）" },
+              "note": {
+                "en": "Short for パートタイム. A student's part-time job is usually アルバイト; パート is common for adults, for example at a supermarket.",
+                "zhHant": "「パートタイム」的縮寫。學生打工通常說「アルバイト」，「パート」則多用在成人，例如在超市做計時工作。"
+              }
+            },
+            {
+              "ja": "サイン",
+              "meaning": { "en": "a signature; an autograph", "zhHant": "簽名；（名人的）簽名" },
+              "note": {
+                "en": "Usually not a road sign or a shop sign, which are {標識|ひょうしき} and {看板|かんばん}. ここにサインしてください: Please sign here.",
+                "zhHant": "通常不是指路標或招牌（那是「{標識|ひょうしき}」和「{看板|かんばん}」）。「ここにサインしてください」：請在這裡簽名。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{明日|あした}の{授業|じゅぎょう}にテキストを{忘|わす}れないでください。",
+              "en": "Don't forget your textbook for tomorrow's class.",
+              "zhHant": "明天上課請不要忘了帶課本。"
+            },
+            {
+              "ja": "{休|やす}んだ{日|ひ}のプリントを{友達|ともだち}にもらいました。",
+              "en": "A friend gave me the handouts from the day I was absent.",
+              "zhHant": "朋友給了我請假那天的講義。"
+            },
+            {
+              "ja": "{金曜日|きんようび}までにレポートを{出|だ}さなければなりません。",
+              "en": "I have to hand in my paper by Friday.",
+              "zhHant": "星期五之前一定要交報告。"
+            },
+            { "ja": "テストでカンニングをしてはいけません。", "en": "You must not cheat in tests.", "zhHant": "考試不可以作弊。" },
+            {
+              "ja": "{母|はは}は{近|ちか}くのスーパーでパートをしています。",
+              "en": "My mother works part-time at a nearby supermarket.",
+              "zhHant": "我媽媽在附近的超市做兼職。"
+            },
+            {
+              "ja": "{好|す}きな{歌手|かしゅ}にサインをもらいました。",
+              "en": "I got an autograph from my favourite singer.",
+              "zhHant": "我拿到了喜歡的歌手的簽名。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-loanwords-04",
+          "ask": {
+            "en": "A student says {先生|せんせい}、すみません。{今日|きょう}はテキストを{忘|わす}れてしまいました。 What did the student forget?",
+            "zhHant": "學生說「{先生|せんせい}、すみません。{今日|きょう}はテキストを{忘|わす}れてしまいました。」學生忘了什麼？"
+          },
+          "options": [
+            { "en": "A text message", "zhHant": "手機簡訊" },
+            { "en": "The textbook", "zhHant": "課本" },
+            { "en": "A pencil case", "zhHant": "鉛筆盒" },
+            { "en": "A dictionary", "zhHant": "字典" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "In Japanese, テキスト is the textbook for a class. A text message is a メッセージ.",
+            "zhHant": "日語的「テキスト」是上課用的課本。手機簡訊是「メッセージ」。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-05",
+          "ja": "{試験|しけん}のときに（　）をした{学生|がくせい}は、0{点|てん}になります。",
+          "options": ["プリント", "サイン", "パート", "カンニング"],
+          "answer": 3,
+          "translation": { "en": "Students who cheat in the exam will get zero.", "zhHant": "考試時作弊的學生，成績會變成零分。" },
+          "explain": {
+            "en": "カンニング is cheating in a test, which is why the student gets zero. プリント is a handout, サイン a signature and パート part-time work.",
+            "zhHant": "「カンニング」是考試作弊，所以才會得零分。「プリント」是講義，「サイン」是簽名，「パート」是兼職工作。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-06",
+          "ask": {
+            "en": "A friend says {母|はは}はパートで{働|はたら}いています。 What does her mother do?",
+            "zhHant": "朋友說「{母|はは}はパートで{働|はたら}いています。」她媽媽做什麼？"
+          },
+          "options": [
+            { "en": "She works part-time.", "zhHant": "她做兼職工作。" },
+            { "en": "She works in one part of a factory.", "zhHant": "她在工廠的某個部門工作。" },
+            { "en": "She plans parties.", "zhHant": "她負責籌辦派對。" },
+            { "en": "She works full-time.", "zhHant": "她是全職員工。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "パート is short for パートタイム, part-time work. It does not mean \"a part\" of something, and a party is a パーティー.",
+            "zhHant": "「パート」是「パートタイム」的縮寫，也就是兼職工作。它不是『部分』的意思，派對則是「パーティー」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "road-home-hotel",
+      "title": { "en": "On the road, at home and in a hotel", "zhHant": "路上、家裡和飯店裡的外來語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many words for cars, homes and hotels also took a new meaning in Japanese. Some are wasei-eigo, put together in Japan from English parts, like the ones you met at N5. If you use them in English, people will not understand you.",
+            "zhHant": "很多和汽車、住家、飯店有關的外來語，在日語裡也有了新的意思。有些是在日本用英語單字拼湊出來的「{和製英語|わせいえいご}」，就像 N5 學過的那些。在英語裡用這些詞，外國人會聽不懂。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ハンドル",
+              "meaning": { "en": "a steering wheel; handlebars", "zhHant": "方向盤；（腳踏車、機車的）把手" },
+              "note": { "en": "A door handle is a ドアノブ or a {取|と}っ{手|て}.", "zhHant": "門把是「ドアノブ」或「{取|と}っ{手|て}」。" }
+            },
+            {
+              "ja": "パンク",
+              "meaning": { "en": "a flat tyre, a puncture", "zhHant": "爆胎" },
+              "note": {
+                "en": "From \"puncture\": {自転車|じてんしゃ}がパンクした, my bike has a flat tyre. The same katakana is also used for punk music.",
+                "zhHant": "來自英語的 puncture：「{自転車|じてんしゃ}がパンクした」，腳踏車爆胎了。同樣的片假名也用來指龐克音樂。"
+              }
+            },
+            {
+              "ja": "ガソリンスタンド",
+              "meaning": { "en": "a petrol station, a gas station", "zhHant": "加油站" },
+              "note": { "en": "Made in Japan from \"gasoline\" + \"stand\".", "zhHant": "日本用 gasoline 和 stand 組合出來的詞。" }
+            },
+            {
+              "ja": "オートバイ",
+              "meaning": { "en": "a motorbike", "zhHant": "機車、摩托車" },
+              "note": {
+                "en": "Made in Japan from \"auto\" + \"bicycle\". It means the same as バイク but sounds a little more formal.",
+                "zhHant": "日本用 auto 和 bicycle 組合出來的詞。意思和「バイク」一樣，但稍微正式一點。"
+              }
+            },
+            {
+              "ja": "フロント",
+              "meaning": { "en": "the front desk, the reception of a hotel", "zhHant": "（飯店的）櫃台" },
+              "note": {
+                "en": "From \"front desk\". It is not the front door, which is the {入|い}り{口|ぐち} or {玄関|げんかん}.",
+                "zhHant": "來自 front desk。不是正門，正門是「{入|い}り{口|ぐち}」或「{玄関|げんかん}」。"
+              }
+            },
+            {
+              "ja": "レンジ",
+              "meaning": { "en": "a microwave oven", "zhHant": "微波爐" },
+              "note": {
+                "en": "Short for {電子|でんし}レンジ. Not a cooker; the gas burners you cook on are a コンロ.",
+                "zhHant": "「{電子|でんし}レンジ」的縮寫。不是爐子，煮東西用的瓦斯爐是「コンロ」。"
+              }
+            },
+            {
+              "ja": "トランプ",
+              "meaning": { "en": "playing cards", "zhHant": "撲克牌" },
+              "note": {
+                "en": "In English a trump is only the winning suit in a card game. A single card is a カード.",
+                "zhHant": "英語的 trump 只是指牌局裡的王牌。單張的牌叫「カード」。"
+              }
+            },
+            {
+              "ja": "スタイル",
+              "meaning": { "en": "a person's figure; style", "zhHant": "身材；風格" },
+              "note": {
+                "en": "スタイルがいい usually means having a nice figure, not dressing well.",
+                "zhHant": "「スタイルがいい」通常是說身材好，而不是穿著有品味。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{雨|あめ}の{日|ひ}は、ハンドルをしっかり{持|も}って{運転|うんてん}してください。",
+              "en": "On rainy days, keep a firm hold of the steering wheel as you drive.",
+              "zhHant": "雨天開車時，請緊握方向盤。"
+            },
+            {
+              "ja": "{学校|がっこう}へ{行|い}く{途中|とちゅう}で、{自転車|じてんしゃ}がパンクしてしまいました。",
+              "en": "My bike got a flat tyre on the way to school.",
+              "zhHant": "去學校的路上，腳踏車爆胎了。"
+            },
+            {
+              "ja": "ガソリンが{少|すく}ないので、ガソリンスタンドに{寄|よ}りましょう。",
+              "en": "We're low on petrol, so let's stop at a gas station.",
+              "zhHant": "油快沒了，我們去加油站加個油吧。"
+            },
+            {
+              "ja": "ホテルに{着|つ}いたら、まずフロントで{名前|なまえ}を{言|い}ってください。",
+              "en": "When you arrive at the hotel, first give your name at reception.",
+              "zhHant": "到了飯店，請先在櫃台報上姓名。"
+            },
+            {
+              "ja": "{冷|つめ}たくなったお{弁当|べんとう}をレンジで{温|あたた}めました。",
+              "en": "I heated up the cold boxed lunch in the microwave.",
+              "zhHant": "我用微波爐把冷掉的便當加熱了。"
+            },
+            {
+              "ja": "{夜|よる}は{家族|かぞく}みんなでトランプをして{遊|あそ}びました。",
+              "en": "In the evening the whole family played cards.",
+              "zhHant": "晚上全家人一起玩撲克牌。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-loanwords-07",
+          "ja": "{自転車|じてんしゃ}が（　）してしまったので、{歩|ある}いて{帰|かえ}りました。",
+          "options": ["ハンドル", "フロント", "パンク", "スタイル"],
+          "answer": 2,
+          "translation": { "en": "My bike got a flat tyre, so I walked home.", "zhHant": "腳踏車爆胎了，所以我走路回家。" },
+          "explain": {
+            "en": "パンクする is to get a flat tyre, which is why the speaker walked. ハンドル is the handlebars, フロント a hotel reception and スタイル a figure; none of them takes する here.",
+            "zhHant": "「パンクする」是爆胎，所以說話者才走路回家。「ハンドル」是把手，「フロント」是飯店櫃台，「スタイル」是身材，在這裡都不能接「する」。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-08",
+          "ask": { "en": "In a hotel, what is the フロント?", "zhHant": "在飯店裡，「フロント」是什麼？" },
+          "options": [
+            { "en": "The front door", "zhHant": "正門" },
+            { "en": "The reception desk", "zhHant": "櫃台" },
+            { "en": "The first floor", "zhHant": "一樓" },
+            { "en": "The restaurant", "zhHant": "餐廳" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "フロント comes from \"front desk\": it is where you check in and leave your key. The front door is the {入|い}り{口|ぐち} or {玄関|げんかん}.",
+            "zhHant": "「フロント」來自 front desk，是辦理入住、寄放鑰匙的地方。正門是「{入|い}り{口|ぐち}」或「{玄関|げんかん}」。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-09",
+          "ja": "{今夜|こんや}はみんなで（　）をしませんか。{七並|しちなら}べがしたいです。",
+          "options": ["トランプ", "レンジ", "ハンドル", "パンク"],
+          "answer": 0,
+          "translation": {
+            "en": "Shall we all play cards tonight? I'd like to play sevens.",
+            "zhHant": "今晚大家一起玩撲克牌好嗎？我想玩排七。"
+          },
+          "explain": {
+            "en": "トランプ means playing cards, and {七並|しちなら}べ is a card game. レンジ is a microwave, ハンドル a steering wheel and パンク a flat tyre.",
+            "zhHant": "「トランプ」是撲克牌，「{七並|しちなら}べ」是一種撲克牌遊戲。「レンジ」是微波爐，「ハンドル」是方向盤，「パンク」是爆胎。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "food-and-drink",
+      "title": { "en": "Food and drink", "zhHant": "食物和飲料" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Menus are full of katakana, and some dishes are not what an English speaker would expect. Ordering the wrong thing is not a disaster, but knowing these words saves you some surprises.",
+            "zhHant": "菜單上到處都是片假名，有些菜名和英語原本的意思不一樣。點錯菜雖然不是什麼大事，但先認識這些詞，就不會嚇一跳。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ハンバーグ",
+              "meaning": {
+                "en": "a hamburger steak: a patty of minced meat served on a plate, usually with rice",
+                "zhHant": "漢堡排（盛在盤子裡，通常配白飯）"
+              },
+              "note": { "en": "A hamburger in a bun is a ハンバーガー.", "zhHant": "夾在麵包裡的漢堡是「ハンバーガー」。" }
+            },
+            {
+              "ja": "アイス",
+              "meaning": { "en": "ice cream", "zhHant": "冰淇淋" },
+              "note": {
+                "en": "Short for アイスクリーム. Ice itself is {氷|こおり}, but アイスコーヒー is iced coffee.",
+                "zhHant": "「アイスクリーム」的縮寫。真正的冰塊是「{氷|こおり}」，不過「アイスコーヒー」是冰咖啡。"
+              }
+            },
+            {
+              "ja": "ソフトクリーム",
+              "meaning": { "en": "soft-serve ice cream", "zhHant": "霜淇淋" },
+              "note": { "en": "Made in Japan from \"soft\" + \"cream\".", "zhHant": "日本用 soft 和 cream 組合出來的詞。" }
+            },
+            {
+              "ja": "シュークリーム",
+              "meaning": { "en": "a cream puff", "zhHant": "泡芙" },
+              "note": {
+                "en": "From the French chou à la crème. Say \"shoe cream\" in English and people will think of shoe polish!",
+                "zhHant": "來自法語的 chou à la crème。照英語說成 shoe cream，聽起來像是鞋油！"
+              }
+            },
+            {
+              "ja": "バイキング",
+              "meaning": { "en": "an all-you-can-eat buffet", "zhHant": "吃到飽自助餐" },
+              "note": {
+                "en": "Literally \"Viking\"; English does not use the word this way. ビュッフェ is also common.",
+                "zhHant": "字面是『維京人』，英語沒有這種用法。也常說「ビュッフェ」。"
+              }
+            },
+            {
+              "ja": "モーニング",
+              "meaning": { "en": "a breakfast set at a café", "zhHant": "（咖啡店的）早餐套餐" },
+              "note": {
+                "en": "Short for モーニングサービス, which is also wasei-eigo: coffee with toast and often an egg, for a low price in the morning.",
+                "zhHant": "「モーニングサービス」的縮寫，這也是「{和製英語|わせいえいご}」：早上用便宜的價格提供咖啡加吐司，常常還附蛋。"
+              }
+            },
+            {
+              "ja": "フライドポテト",
+              "meaning": { "en": "French fries, chips", "zhHant": "薯條" },
+              "note": {
+                "en": "From \"fried\" + \"potato\". At a fast-food shop, ポテト alone usually means fries.",
+                "zhHant": "來自 fried 和 potato。在速食店，單說「ポテト」通常就是指薯條。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{昼|ひる}ご{飯|はん}はハンバーグとサラダにします。",
+              "en": "For lunch I'll have the hamburger steak and a salad.",
+              "zhHant": "午餐我要點漢堡排和沙拉。"
+            },
+            { "ja": "{暑|あつ}いので、アイスが{食|た}べたいです。", "en": "It's hot, so I want some ice cream.", "zhHant": "好熱，我想吃冰淇淋。" },
+            {
+              "ja": "ホテルの{朝|あさ}ご{飯|はん}はバイキングでした。",
+              "en": "Breakfast at the hotel was a buffet.",
+              "zhHant": "飯店的早餐是吃到飽自助餐。"
+            },
+            {
+              "ja": "この{喫茶店|きっさてん}のモーニングは、コーヒーにトーストと{卵|たまご}がついて500{円|えん}です。",
+              "en": "This café's breakfast set is coffee with toast and an egg for 500 yen.",
+              "zhHant": "這家咖啡店的早餐套餐是咖啡附吐司和蛋，五百日圓。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-loanwords-10",
+          "ask": { "en": "You order a ハンバーグ in a restaurant. What arrives?", "zhHant": "你在餐廳點了「ハンバーグ」，送來的會是什麼？" },
+          "options": [
+            { "en": "A hamburger in a bun", "zhHant": "夾在麵包裡的漢堡" },
+            { "en": "A ham sandwich", "zhHant": "火腿三明治" },
+            { "en": "A bowl of soup", "zhHant": "一碗湯" },
+            { "en": "A hamburger steak on a plate, often with rice", "zhHant": "盛在盤子裡的漢堡排，常配白飯" }
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "ハンバーグ is the meat patty on its own, eaten with a knife and fork or chopsticks. A hamburger in a bun is a ハンバーガー.",
+            "zhHant": "「ハンバーグ」是單獨的漢堡排，用刀叉或筷子吃。夾在麵包裡的漢堡是「ハンバーガー」。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-11",
+          "ja": "{暑|あつ}いですね。コンビニで（　）を{買|か}って{食|た}べましょう。",
+          "options": ["モーニング", "アイス", "レンジ", "フロント"],
+          "answer": 1,
+          "translation": {
+            "en": "It's hot, isn't it? Let's buy some ice cream at the convenience store.",
+            "zhHant": "好熱喔。我們去便利商店買冰淇淋來吃吧。"
+          },
+          "explain": {
+            "en": "アイス is ice cream, just right on a hot day. モーニング is a café breakfast set, not something you buy at a convenience store, and レンジ and フロント cannot be eaten.",
+            "zhHant": "「アイス」是冰淇淋，最適合熱天。「モーニング」是咖啡店的早餐套餐，不是在便利商店買的；「レンジ」和「フロント」都不能吃。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-12",
+          "ask": { "en": "Which word means an all-you-can-eat buffet?", "zhHant": "哪一個詞是『吃到飽自助餐』的意思？" },
+          "options": ["シュークリーム", "ソフトクリーム", "モーニング", "バイキング"],
+          "answer": 3,
+          "explain": {
+            "en": "バイキング (\"Viking\") is the Japanese word for a buffet. シュークリーム is a cream puff, ソフトクリーム soft-serve ice cream and モーニング a breakfast set.",
+            "zhHant": "「バイキング」（維京人）在日語裡是吃到飽自助餐。「シュークリーム」是泡芙，「ソフトクリーム」是霜淇淋，「モーニング」是早餐套餐。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "other-languages",
+      "title": { "en": "More words from other languages", "zhHant": "更多來自其他語言的外來語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met パン and アルバイト, which came from Portuguese and German. Here are more words that did not come from English. Their spelling and meaning often differ from the English word you might expect.",
+            "zhHant": "N5 學過來自葡萄牙語的「パン」和來自德語的「アルバイト」。下面是更多不是來自英語的外來語，拼法和意思常常和你想像的英語單字不一樣。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "From", "zhHant": "來源" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ガラス", { "en": "Dutch glas", "zhHant": "荷蘭語 glas" }, { "en": "glass (the material)", "zhHant": "玻璃（材料）" }],
+            [
+              "グラス",
+              { "en": "English glass", "zhHant": "英語 glass" },
+              { "en": "a drinking glass, especially for wine or beer", "zhHant": "玻璃杯（尤其是葡萄酒杯、啤酒杯）" }
+            ],
+            ["ビール", { "en": "Dutch bier", "zhHant": "荷蘭語 bier" }, { "en": "beer", "zhHant": "啤酒" }],
+            [
+              "ランドセル",
+              { "en": "Dutch ransel", "zhHant": "荷蘭語 ransel" },
+              { "en": "a stiff leather backpack for primary school children", "zhHant": "小學生背的硬皮書包" }
+            ],
+            ["アンケート", { "en": "French enquête", "zhHant": "法語 enquête" }, { "en": "a questionnaire, a survey", "zhHant": "問卷調查" }],
+            ["アレルギー", { "en": "German Allergie", "zhHant": "德語 Allergie" }, { "en": "an allergy", "zhHant": "過敏" }],
+            ["エネルギー", { "en": "German Energie", "zhHant": "德語 Energie" }, { "en": "energy", "zhHant": "能量、能源" }],
+            [
+              "カステラ",
+              { "en": "Portuguese, from the name of Castile in Spain", "zhHant": "葡萄牙語，源自西班牙的卡斯提亞地區" },
+              { "en": "a sponge cake from Nagasaki", "zhHant": "長崎蛋糕" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch the German words: アレルギー and エネルギー end in ギー, following the German pronunciation, so they sound nothing like the English \"allergy\" and \"energy\". Also note the pair ガラス and グラス: related Dutch and English words both came into Japanese, one for the material and one for a drinking glass.",
+            "zhHant": "注意德語來的詞：「アレルギー」「エネルギー」結尾是「ギー」，照的是德語的發音，所以聽起來和英語的 allergy、energy 完全不一樣。另外還有「ガラス」和「グラス」這一組：荷蘭語和英語裡相關的兩個詞都傳進了日語，一個指材料，一個指玻璃杯。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{窓|まど}のガラスが{割|わ}れてしまいました。", "en": "The window glass has broken.", "zhHant": "窗戶的玻璃破了。" },
+            {
+              "ja": "{小学生|しょうがくせい}はみんなランドセルを{背負|せお}って{学校|がっこう}へ{行|い}きます。",
+              "en": "Primary school children all go to school with a randoseru on their backs.",
+              "zhHant": "小學生都背著硬皮書包去上學。"
+            },
+            {
+              "ja": "{店|みせ}を{出|で}る{前|まえ}に、アンケートに{答|こた}えてください。",
+              "en": "Please fill in the questionnaire before you leave the shop.",
+              "zhHant": "離開店裡之前，請填寫問卷。"
+            },
+            { "ja": "{私|わたし}は{卵|たまご}のアレルギーがあります。", "en": "I'm allergic to eggs.", "zhHant": "我對蛋過敏。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-loanwords-13",
+          "ask": { "en": "Which word is glass the material, as in a window?", "zhHant": "哪一個詞是指玻璃這種材料，例如窗戶的玻璃？" },
+          "options": ["グラス", "ガラス", "ガス", "コップ"],
+          "answer": 1,
+          "explain": {
+            "en": "ガラス, from Dutch, is the material. グラス, from English, is a drinking glass, コップ is a plain glass for water, and ガス is gas.",
+            "zhHant": "來自荷蘭語的「ガラス」是材料。來自英語的「グラス」是玻璃杯，「コップ」是喝水的杯子，「ガス」是瓦斯。"
+          }
+        },
+        {
+          "id": "n4-q-loanwords-14",
+          "ja": "{新|あたら}しい{商品|しょうひん}について、（　）に{答|こた}えてください。",
+          "options": ["アレルギー", "ランドセル", "アンケート", "エネルギー"],
+          "answer": 2,
+          "translation": { "en": "Please answer the questionnaire about the new product.", "zhHant": "請填寫關於新商品的問卷。" },
+          "explain": {
+            "en": "アンケート, from French, is a questionnaire, so you answer it with {答|こた}える. アレルギー is an allergy, ランドセル a school backpack and エネルギー energy.",
+            "zhHant": "來自法語的「アンケート」是問卷，所以用「{答|こた}える」。「アレルギー」是過敏，「ランドセル」是小學生的書包，「エネルギー」是能量。"
+          }
+        }
+      ]
+    }
+  ]
+}

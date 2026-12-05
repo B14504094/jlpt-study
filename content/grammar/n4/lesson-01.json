@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-001",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "可能形（〜られる／〜える）",
+    "formation": "1類：う段→え段＋る（書く→書ける）／2類：〜る→〜られる（食べる→食べられる）／する→できる／来る→来られる（こられる）",
+    "meaning": {
+      "en": "can …; be able to …",
+      "zhHant": "能…；會…；可以…（能力或可能性）"
+    },
+    "explanation": {
+      "en": "The potential form says that someone is able to do something, or that something is possible in a given situation. Group 1 verbs change the last sound of the dictionary form from the う-row to the え-row and add る (書く → 書ける, 話す → 話せる, 買う → 買える); Group 2 verbs replace る with られる (食べる → 食べられる, 起きる → 起きられる); the irregular verbs become できる and 来られる (こられる). The new verb conjugates like a Group 2 verb (書けます, 書けない, 書けた), and it means the same as 〜ことができる but is shorter and far more common in conversation.",
+      "zhHant": "可能形表示某人有能力做某事，或在某種情況下可以做某事。第一類動詞把辭書形最後的「う」段音改成「え」段音再加「る」（「書く」→「書ける」、「話す」→「話せる」、「買う」→「買える」）；第二類動詞把「る」換成「られる」（「食べる」→「食べられる」、「起きる」→「起きられる」）；第三類動詞變成「できる」和「来られる」（唸作「こられる」）。變好的可能形本身就是第二類動詞，可以繼續變成「書けます」「書けない」「書けた」。意思和「〜ことができる」相同，但更簡短，在會話中也常用得多。"
+    },
+    "notes": {
+      "en": "The object usually switches from を to が: 日本語が話せます (を is sometimes heard, but が is the safe choice). In casual speech many people drop the ら of Group 2 verbs and 来る (見れる, 食べれる, 来れる); it is very common but counts as non-standard, so use られる in writing and on the test. Chinese 可以 also means permission, but asking for permission needs 〜てもいいですか, not the potential form; and for things that simply come into view or reach your ears, use 見える／聞こえる instead of 見られる／聞ける.",
+      "zhHant": "受詞的助詞通常由「を」改成「が」，例如「日本語が話せます」（有時也會聽到「を」，但用「が」最保險）。口語中很多人會把第二類動詞和「来る」的「ら」省掉，說成「見れる」「食べれる」「来れる」，這種說法很普遍，但不算標準，寫文章和考試時請用「られる」。中文的『可以』也有許可的意思，但請求許可要用「〜てもいいですか」，不能用可能形；景物自然映入眼簾、聲音自然傳進耳朵時，要用「見える／聞こえる」，而不是「見られる／聞ける」。"
+    },
+    "keys": ["られ(る|ます|ません|ない|た)", "[えけげせてねべめれ](る|ます|ません|ない|た)"],
+    "examples": [
+      {
+        "ja": "田中さんはギターが弾けます。",
+        "furigana": "{田中|たなか}さんはギターが{弾|ひ}けます。",
+        "en": "Ms. Tanaka can play the guitar.",
+        "zhHant": "田中小姐會彈吉他。"
+      },
+      {
+        "ja": "この店では、おいしい料理が安く食べられます。",
+        "furigana": "この{店|みせ}では、おいしい{料理|りょうり}が{安|やす}く{食|た}べられます。",
+        "en": "At this restaurant you can eat good food cheaply.",
+        "zhHant": "在這家店可以用便宜的價格吃到美味的料理。"
+      },
+      {
+        "ja": "すみません、明日のパーティーには行けません。",
+        "furigana": "すみません、{明日|あした}のパーティーには{行|い}けません。",
+        "en": "Sorry, I can't come to the party tomorrow.",
+        "zhHant": "不好意思，明天的派對我沒辦法去。"
+      },
+      {
+        "ja": "土曜日の午後、うちに来られますか。",
+        "furigana": "{土曜日|どようび}の{午後|ごご}、うちに{来|こ}られますか。",
+        "en": "Can you come to my place on Saturday afternoon?",
+        "zhHant": "星期六下午你能來我家嗎？"
+      }
+    ],
+    "similar": ["n5-g-055", "n4-g-002", "n4-g-003", "n4-g-050", "n4-g-096"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私は英語の歌も少し（　）。",
+        "furigana": "{私|わたし}は{英語|えいご}の{歌|うた}も{少|すこ}し（　）。",
+        "options": ["{歌|うた}いれます", "{歌|うた}られます", "{歌|うた}えます", "{歌|うた}けます"],
+        "answer": 2,
+        "en": "I can sing a few English songs, too.",
+        "zhHant": "我也會唱一點英文歌。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の朝、六時に（　）か。",
+        "furigana": "{明日|あした}の{朝|あさ}、{六時|ろくじ}に（　）か。",
+        "options": ["{起|お}きられます", "{起|お}きえます", "{起|お}きけます", "{起|お}きらます"],
+        "answer": 0,
+        "en": "Can you get up at six tomorrow morning?",
+        "zhHant": "你明天早上六點起得來嗎？"
+      },
+      {
+        "kind": "particle",
+        "ja": "田中さんは中国語（　）話せます。",
+        "furigana": "{田中|たなか}さんは{中国語|ちゅうごくご}（　）{話|はな}せます。",
+        "options": ["に", "へ", "や", "が"],
+        "answer": 3,
+        "en": "Mr. Tanaka can speak Chinese.",
+        "zhHant": "田中先生會說中文。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}は{辛|から}い",
+        "pieces": ["{料理|りょうり}", "が", "{食|た}べられ", "ない"],
+        "suffix": "んです。",
+        "en": "I can't eat spicy food.",
+        "zhHant": "我沒辦法吃辣的料理。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-002",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜が見える／〜が聞こえる",
+    "formation": "N + が + 見える／聞こえる",
+    "meaning": {
+      "en": "can be seen; can be heard (naturally, without trying)",
+      "zhHant": "看得見…；聽得見…（自然映入眼簾、傳進耳朵）"
+    },
+    "explanation": {
+      "en": "見える and 聞こえる are verbs in their own right, not potential forms. They describe something that comes into view or reaches your ears by itself, whether or not you are trying: 窓から海が見えます ('You can see the sea from the window'). What is seen or heard is marked with が, and the place you see or hear it from often takes から. Both are Group 2 verbs: 見えません, 聞こえました.",
+      "zhHant": "「見える」和「聞こえる」本身就是獨立的動詞，不是可能形。它們表示不管有沒有刻意去看、去聽，景物自然進入視線、聲音自然傳進耳朵，例如「窓から海が見えます」（從窗戶看得到海）。看到或聽到的東西用「が」表示，從哪裡看到、聽到常用「から」。兩個都是第二類動詞，可以變成「見えません」「聞こえました」等形式。"
+    },
+    "notes": {
+      "en": "Compare 見られる／聞ける, the real potential forms: they mean you are able to see or hear something because there is a chance or a means to do so (この映画は来週から映画館で見られます, あの店ではいい音楽が聞けます). English 'I can see the mountain' and Chinese 看得到 cover both ideas, so learners often say ✗ 山が見られます about scenery; when something is simply in view, use 見えます. Also avoid を: ✗ 富士山を見えます → ○ 富士山が見えます.",
+      "zhHant": "要和真正的可能形「見られる／聞ける」區分：可能形表示因為有機會或有條件，所以能看、能聽，例如「この映画は来週から映画館で見られます」「あの店ではいい音楽が聞けます」。中文的『看得到』兩種意思都能用，所以學習者常把看風景說成「山が見られます」；東西自然就在視線裡時，要用「見えます」。也不要用「を」：「富士山を見えます」是錯的，應該說「富士山が見えます」。"
+    },
+    "keys": ["見え", "聞こえ"],
+    "examples": [
+      {
+        "ja": "この部屋の窓から、きれいな海が見えます。",
+        "furigana": "この{部屋|へや}の{窓|まど}から、きれいな{海|うみ}が{見|み}えます。",
+        "en": "You can see the beautiful sea from the window of this room.",
+        "zhHant": "從這個房間的窗戶可以看到美麗的大海。"
+      },
+      {
+        "ja": "隣の部屋から、ピアノの音が聞こえます。",
+        "furigana": "{隣|となり}の{部屋|へや}から、ピアノの{音|おと}が{聞|き}こえます。",
+        "en": "I can hear a piano from the next room.",
+        "zhHant": "隔壁房間傳來鋼琴的聲音。"
+      },
+      {
+        "ja": "外が暗くて、道がよく見えません。",
+        "furigana": "{外|そと}が{暗|くら}くて、{道|みち}がよく{見|み}えません。",
+        "en": "It's dark outside, so I can't see the road well.",
+        "zhHant": "外面很暗，看不太清楚路。"
+      },
+      {
+        "ja": "すみません、私の声が聞こえますか。",
+        "furigana": "すみません、{私|わたし}の{声|こえ}が{聞|き}こえますか。",
+        "en": "Excuse me, can you hear me?",
+        "zhHant": "不好意思，聽得到我的聲音嗎？"
+      }
+    ],
+    "similar": ["n4-g-001", "n4-g-083", "n5-g-055"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "晴れた日には、ここから富士山（　）見えます。",
+        "furigana": "{晴|は}れた{日|ひ}には、ここから{富士山|ふじさん}（　）{見|み}えます。",
+        "options": ["を", "へ", "が", "や"],
+        "answer": 2,
+        "en": "On clear days you can see Mt. Fuji from here.",
+        "zhHant": "天氣晴朗的日子，從這裡看得到富士山。"
+      },
+      {
+        "kind": "form",
+        "ja": "外から、子どもたちの元気な声が（　）。",
+        "furigana": "{外|そと}から、{子|こ}どもたちの{元気|げんき}な{声|こえ}が（　）。",
+        "options": ["{見|み}えます", "{聞|き}こえます", "{聞|き}きます", "{見|み}られます"],
+        "answer": 1,
+        "en": "I can hear the lively voices of children from outside.",
+        "zhHant": "外面傳來孩子們充滿活力的聲音。"
+      },
+      {
+        "kind": "form",
+        "ja": "この映画は、来月から映画館で（　）。",
+        "furigana": "この{映画|えいが}は、{来月|らいげつ}から{映画館|えいがかん}で（　）。",
+        "options": ["{見|み}られます", "{見|み}えます", "{見|み}ります", "{見|み}けます"],
+        "answer": 0,
+        "en": "You'll be able to see this movie in theaters from next month.",
+        "zhHant": "這部電影下個月起可以在電影院看到。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{遠|とお}くから",
+        "pieces": ["{電車|でんしゃ}", "の", "{音|おと}が", "{聞|き}こえ"],
+        "suffix": "ます。",
+        "en": "I can hear the sound of a train in the distance.",
+        "zhHant": "遠處傳來電車的聲音。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-003",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜ようになる",
+    "formation": "V辞書形（可能形が多い）／Vない形 + ようになる",
+    "meaning": {
+      "en": "come to (be able to) …; start …ing (a change)",
+      "zhHant": "變得（能）…；開始…（表示變化）"
+    },
+    "explanation": {
+      "en": "〜ようになる describes a gradual change in ability, habit or situation: something that was not true before is true now. With a potential verb it means 'have become able to': 漢字が読めるようになりました ('I can read kanji now'). With an ordinary verb it means 'have started doing' as a habit: 毎朝走るようになりました ('I've started running every morning'). It usually appears as 〜ようになりました to report a change that has already happened.",
+      "zhHant": "「〜ようになる」表示能力、習慣或狀況慢慢地改變：以前不是這樣，現在變成這樣了。接可能形時表示『變得會…』，例如「漢字が読めるようになりました」（我現在看得懂漢字了）；接一般動詞時表示『開始養成某個習慣』，例如「毎朝走るようになりました」（我開始每天早上跑步了）。通常用過去式「〜ようになりました」來說明已經發生的變化。"
+    },
+    "notes": {
+      "en": "Nouns and adjectives change with 〜になる／〜くなる (上手になる, 寒くなる); ようになる is for verbs. Chinese speakers often turn 我會游泳了 into ✗ 泳げました, but the past potential only means 'managed to swim (that time)'; to say 'I can swim now', use 泳げるようになりました. For 'no longer', 〜なくなる is more common than 〜ないようになる: 最近、甘いものを食べなくなりました.",
+      "zhHant": "名詞和形容詞的變化用「〜になる／〜くなる」（「上手になる」「寒くなる」），動詞才用「ようになる」。中文說『我會游泳了』時，很多人直接說成「泳げました」，但這只表示當時那一次游得成；要表示現在學會了，應該說「泳げるようになりました」。表示『變得不再…』時，一般多用「〜なくなる」，例如「最近、甘いものを食べなくなりました」。"
+    },
+    "keys": ["ようにな(る|り|っ)"],
+    "examples": [
+      {
+        "ja": "毎日練習して、自転車に乗れるようになりました。",
+        "furigana": "{毎日|まいにち}{練習|れんしゅう}して、{自転車|じてんしゃ}に{乗|の}れるようになりました。",
+        "en": "I practised every day, and now I can ride a bicycle.",
+        "zhHant": "我每天練習，現在會騎腳踏車了。"
+      },
+      {
+        "ja": "子どもが生まれてから、早く家に帰るようになりました。",
+        "furigana": "{子|こ}どもが{生|う}まれてから、{早|はや}く{家|いえ}に{帰|かえ}るようになりました。",
+        "en": "Since our child was born, I've started going home early.",
+        "zhHant": "孩子出生以後，我變得會早點回家了。"
+      },
+      {
+        "ja": "最近、この店にも外国人のお客さんがよく来るようになりました。",
+        "furigana": "{最近|さいきん}、この{店|みせ}にも{外国人|がいこくじん}のお{客|きゃく}さんがよく{来|く}るようになりました。",
+        "en": "Lately, foreign customers have started coming to this shop often, too.",
+        "zhHant": "最近這家店也開始常有外國客人上門了。"
+      },
+      {
+        "ja": "もう箸が使えるようになりましたか。",
+        "furigana": "もう{箸|はし}が{使|つか}えるようになりましたか。",
+        "en": "Can you use chopsticks now?",
+        "zhHant": "你已經會用筷子了嗎？"
+      }
+    ],
+    "similar": ["n4-g-004", "n4-g-005", "n5-g-073", "n4-g-001"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "日本語の新聞が（　）ようになりました。",
+        "furigana": "{日本語|にほんご}の{新聞|しんぶん}が（　）ようになりました。",
+        "options": ["{読|よ}めます", "{読|よ}める", "{読|よ}めて", "{読|よ}めた"],
+        "answer": 1,
+        "en": "I can read Japanese newspapers now.",
+        "zhHant": "我現在看得懂日文報紙了。"
+      },
+      {
+        "kind": "form",
+        "ja": "最近、野菜をたくさん食べる（　）なりました。",
+        "furigana": "{最近|さいきん}、{野菜|やさい}をたくさん{食|た}べる（　）なりました。",
+        "options": ["ために", "ので", "ように", "より"],
+        "answer": 2,
+        "en": "Lately I've started eating a lot of vegetables.",
+        "zhHant": "最近我開始吃很多蔬菜了。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本に来てから、毎朝コーヒーを（　）ようになりました。",
+        "furigana": "{日本|にほん}に{来|き}てから、{毎朝|まいあさ}コーヒーを（　）ようになりました。",
+        "options": ["{飲|の}む", "{飲|の}んで", "{飲|の}みます", "{飲|の}んだ"],
+        "answer": 0,
+        "en": "Since coming to Japan, I've started drinking coffee every morning.",
+        "zhHant": "來日本以後，我開始每天早上喝咖啡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎日|まいにち}{練習|れんしゅう}して、",
+        "pieces": ["{日本|にほん}の", "{歌|うた}が", "{歌|うた}える", "ように"],
+        "suffix": "なりました。",
+        "en": "I practised every day and became able to sing Japanese songs.",
+        "zhHant": "我每天練習，現在會唱日文歌了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-004",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜ようにする",
+    "formation": "V辞書形／Vない形 + ようにする（ようにしている）",
+    "meaning": {
+      "en": "make an effort to …; make sure that …",
+      "zhHant": "盡量…；設法做到…；注意要…"
+    },
+    "explanation": {
+      "en": "〜ようにする means you consciously try to do something, or arrange things so that something happens or does not happen. 〜ようにしています describes an effort you keep up as a habit: 毎日野菜を食べるようにしています ('I make a point of eating vegetables every day'). With the negative, 〜ないようにする means 'take care not to': 遅れないようにします. As a request, 〜ようにしてください sounds softer than a direct order.",
+      "zhHant": "「〜ようにする」表示有意識地努力去做某件事，或設法讓某種情況發生或不發生。「〜ようにしています」表示平常一直在注意、持續保持的習慣，例如「毎日野菜を食べるようにしています」（我盡量每天吃蔬菜）。接否定形的「〜ないようにする」是『注意不要…』，例如「遅れないようにします」。用「〜ようにしてください」請別人做時，語氣比直接命令委婉。"
+    },
+    "notes": {
+      "en": "Don't mix it up with 〜ようになる: なる reports a change that has happened, while する shows your own will and effort. Compared with 〜ことにする, which reports a decision, ようにする stresses the care needed to keep doing it. Chinese 盡量 is often できるだけ in Japanese, and the two go well together: できるだけ歩くようにしています.",
+      "zhHant": "不要和「〜ようになる」混淆：「なる」是報告已經發生的變化，「する」則表示自己的意志和努力。「〜ことにする」是說明做了什麼決定，「ようにする」則強調為了持續做到而時時留意。中文的『盡量』在日文常說「できるだけ」，兩者可以一起用，例如「できるだけ歩くようにしています」。"
+    },
+    "keys": ["ようにし", "ようにする"],
+    "examples": [
+      {
+        "ja": "体のために、毎日野菜を食べるようにしています。",
+        "furigana": "{体|からだ}のために、{毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。",
+        "en": "For my health, I make a point of eating vegetables every day.",
+        "zhHant": "為了身體健康，我盡量每天吃蔬菜。"
+      },
+      {
+        "ja": "明日の会議には遅れないようにします。",
+        "furigana": "{明日|あした}の{会議|かいぎ}には{遅|おく}れないようにします。",
+        "en": "I'll make sure I'm not late for tomorrow's meeting.",
+        "zhHant": "明天的會議我會注意不要遲到。"
+      },
+      {
+        "ja": "寝る前には、コーヒーを飲まないようにしています。",
+        "furigana": "{寝|ね}る{前|まえ}には、コーヒーを{飲|の}まないようにしています。",
+        "en": "I try not to drink coffee before bed.",
+        "zhHant": "睡前我盡量不喝咖啡。"
+      },
+      {
+        "ja": "授業のあとは、すぐ復習するようにしてください。",
+        "furigana": "{授業|じゅぎょう}のあとは、すぐ{復習|ふくしゅう}するようにしてください。",
+        "en": "Please make a habit of reviewing right after class.",
+        "zhHant": "下課後請記得馬上複習。"
+      }
+    ],
+    "similar": ["n4-g-003", "n4-g-005", "n4-g-012"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎日、できるだけ歩く（　）しています。",
+        "furigana": "{毎日|まいにち}、できるだけ{歩|ある}く（　）しています。",
+        "options": ["ために", "ように", "ので", "より"],
+        "answer": 1,
+        "en": "I try to walk as much as possible every day.",
+        "zhHant": "我每天都盡量多走路。"
+      },
+      {
+        "kind": "form",
+        "ja": "夜は、甘いものを（　）ようにしています。",
+        "furigana": "{夜|よる}は、{甘|あま}いものを（　）ようにしています。",
+        "options": ["{食|た}べなくて", "{食|た}べません", "{食|た}べないで", "{食|た}べない"],
+        "answer": 3,
+        "en": "I try not to eat sweets at night.",
+        "zhHant": "晚上我盡量不吃甜食。"
+      },
+      {
+        "kind": "form",
+        "ja": "授業に遅れないように（　）ください。",
+        "furigana": "{授業|じゅぎょう}に{遅|おく}れないように（　）ください。",
+        "options": ["する", "して", "した", "し"],
+        "answer": 1,
+        "en": "Please make sure you're not late for class.",
+        "zhHant": "請注意上課不要遲到。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{体|からだ}のために、",
+        "pieces": ["エレベーター", "を", "{使|つか}わない", "ように"],
+        "suffix": "しています。",
+        "en": "For my health, I try not to use elevators.",
+        "zhHant": "為了身體，我盡量不搭電梯。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-005",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜ように（目的）",
+    "formation": "V辞書形（可能形・無意志動詞）／Vない形 + ように、〜",
+    "meaning": {
+      "en": "so that …; in order that …",
+      "zhHant": "為了能…；以便…；為了不要…"
+    },
+    "explanation": {
+      "en": "This ように states the goal of an action: the first clause is the situation you want to bring about, and the second clause is what you do for it: 後ろの人にも聞こえるように、大きい声で話します ('I speak loudly so that the people at the back can hear too'). Before ように come verbs you cannot directly control — potential forms (読める, できる), verbs such as 見える, 聞こえる, 治る and 忘れる — and negative forms (遅れない, 忘れない).",
+      "zhHant": "這個「ように」表示動作的目的：前半句是希望達成的狀態，後半句是為此採取的行動，例如「後ろの人にも聞こえるように、大きい声で話します」（為了讓後面的人也聽得到，我大聲說話）。「ように」前面通常是自己無法直接控制的動詞，例如可能形（「読める」「できる」）、「見える」「聞こえる」「治る」「忘れる」等，以及否定形（「遅れない」「忘れない」）。"
+    },
+    "notes": {
+      "en": "Choose between ように and ために by the verb in front: a deliberate action you do yourself takes ために (大学に入るために、勉強します), while a potential, non-volitional or negative verb takes ように (大学に入れるように、勉強します). Chinese 為了 and English 'in order to' cover both, which is why learners write ✗ 話せるために; with a negative verb, ように is the usual choice (忘れないように). The two clauses may also have different subjects: 子どもも読めるように、ひらがなで書きました.",
+      "zhHant": "「ように」和「ために」要看前面的動詞來選：自己能刻意去做的動作用「ために」（「大学に入るために、勉強します」），可能形、非意志動詞或否定形則用「ように」（「大学に入れるように、勉強します」）。中文的『為了』兩種情況都能用，所以學習者常寫出「話せるために」這種錯誤；前面是否定形時，一般也用「ように」，例如「忘れないように」。另外，「ように」前後兩句的主語可以不同，例如「子どもも読めるように、ひらがなで書きました」。"
+    },
+    "keys": ["ように"],
+    "examples": [
+      {
+        "ja": "後ろの人にも聞こえるように、大きい声で話してください。",
+        "furigana": "{後|うし}ろの{人|ひと}にも{聞|き}こえるように、{大|おお}きい{声|こえ}で{話|はな}してください。",
+        "en": "Please speak loudly so that the people at the back can hear you too.",
+        "zhHant": "請大聲說話，讓後面的人也聽得到。"
+      },
+      {
+        "ja": "風邪が早く治るように、今日は早く寝ます。",
+        "furigana": "{風邪|かぜ}が{早|はや}く{治|なお}るように、{今日|きょう}は{早|はや}く{寝|ね}ます。",
+        "en": "I'll go to bed early tonight so that my cold gets better soon.",
+        "zhHant": "為了讓感冒快點好，我今天要早點睡。"
+      },
+      {
+        "ja": "忘れないように、カレンダーに書きました。",
+        "furigana": "{忘|わす}れないように、カレンダーに{書|か}きました。",
+        "en": "I wrote it on the calendar so that I wouldn't forget.",
+        "zhHant": "為了不要忘記，我把它寫在月曆上了。"
+      },
+      {
+        "ja": "子どもも読めるように、名前をひらがなで書きました。",
+        "furigana": "{子|こ}どもも{読|よ}めるように、{名前|なまえ}をひらがなで{書|か}きました。",
+        "en": "I wrote the names in hiragana so that children can read them too.",
+        "zhHant": "為了讓小孩也看得懂，我用平假名寫了名字。"
+      }
+    ],
+    "similar": ["n4-g-006", "n4-g-004", "n4-g-100", "n4-g-101"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "早く日本語が話せる（　）、毎日練習しています。",
+        "furigana": "{早|はや}く{日本語|にほんご}が{話|はな}せる（　）、{毎日|まいにち}{練習|れんしゅう}しています。",
+        "options": ["ために", "ほうが", "ように", "ばかり"],
+        "answer": 2,
+        "en": "I practise every day so that I can speak Japanese soon.",
+        "zhHant": "為了能早點說日語，我每天都在練習。"
+      },
+      {
+        "kind": "form",
+        "ja": "電車に（　）ように、早く家を出ました。",
+        "furigana": "{電車|でんしゃ}に（　）ように、{早|はや}く{家|いえ}を{出|で}ました。",
+        "options": ["{遅|おく}れない", "{遅|おく}れません", "{遅|おく}れないで", "{遅|おく}れなくて"],
+        "answer": 0,
+        "en": "I left home early so that I wouldn't miss the train.",
+        "zhHant": "為了趕上電車，我很早就出門了。"
+      },
+      {
+        "kind": "form",
+        "ja": "みんなに（　）ように、大きい字で書きました。",
+        "furigana": "みんなに（　）ように、{大|おお}きい{字|じ}で{書|か}きました。",
+        "options": ["{見|み}えて", "{見|み}えます", "{見|み}えた", "{見|み}える"],
+        "answer": 3,
+        "en": "I wrote in big letters so that everyone could see.",
+        "zhHant": "為了讓大家都看得到，我寫了大大的字。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{後|うし}ろの{席|せき}の{人|ひと}",
+        "pieces": ["にも", "{聞|き}こえる", "ように", "{大|おお}きい"],
+        "suffix": "{声|こえ}で{話|はな}しました。",
+        "en": "I spoke loudly so that the people in the back seats could hear me too.",
+        "zhHant": "我大聲說話，讓後排座位的人也聽得到。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-006",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜ために（目的）",
+    "formation": "V辞書形 + ために／N + の + ために",
+    "meaning": {
+      "en": "in order to …; for (the sake of) …",
+      "zhHant": "為了…"
+    },
+    "explanation": {
+      "en": "ために states the purpose of a deliberate action: 留学するために、アルバイトをしています ('I'm working part-time in order to study abroad'). The verb before it is a dictionary-form verb for something you choose to do, and both clauses have the same subject. With a noun, use N の ために, which can mean a purpose or 'for the benefit of': 家族のために ('for my family'), 体のために ('for my health').",
+      "zhHant": "「ために」表示刻意採取的行動的目的，例如「留学するために、アルバイトをしています」（我為了去留學在打工）。前面接自己能決定去做的動詞辭書形，而且前後兩句的主語相同。接名詞時用「名詞＋のために」，可以表示目的，也可以表示『為了某人好』，例如「家族のために」（為了家人）、「体のために」（為了身體）。"
+    },
+    "notes": {
+      "en": "Use ために with verbs you do on purpose (行く, 買う, 勉強する); with potential forms, non-volitional verbs or negatives, ように is the right choice: ✗ 話せるために → ○ 話せるように. Chinese 為了 opens the clause, but ために closes it, after the verb. Don't put the ます-form in front of it (✗ 買いますために).",
+      "zhHant": "「ために」用在自己刻意去做的動作（「行く」「買う」「勉強する」）；可能形、非意志動詞或否定形要用「ように」，「話せるために」是錯的，應該說「話せるように」。中文的『為了』放在句子前面，日文的「ために」則放在目的那一句的最後、動詞後面。前面不能接「ます」形（✗「買いますために」）。"
+    },
+    "keys": ["ために"],
+    "examples": [
+      {
+        "ja": "留学するために、アルバイトをしています。",
+        "furigana": "{留学|りゅうがく}するために、アルバイトをしています。",
+        "en": "I'm working part-time in order to study abroad.",
+        "zhHant": "我為了去留學在打工。"
+      },
+      {
+        "ja": "子どものために、毎朝お弁当を作っています。",
+        "furigana": "{子|こ}どものために、{毎朝|まいあさ}お{弁当|べんとう}を{作|つく}っています。",
+        "en": "I make a packed lunch for my child every morning.",
+        "zhHant": "我每天早上為孩子做便當。"
+      },
+      {
+        "ja": "旅行の写真を撮るために、新しいカメラを買いました。",
+        "furigana": "{旅行|りょこう}の{写真|しゃしん}を{撮|と}るために、{新|あたら}しいカメラを{買|か}いました。",
+        "en": "I bought a new camera to take photos on my trip.",
+        "zhHant": "為了拍旅行的照片，我買了新相機。"
+      },
+      {
+        "ja": "何のために、日本語を勉強していますか。",
+        "furigana": "{何|なん}のために、{日本語|にほんご}を{勉強|べんきょう}していますか。",
+        "en": "What are you studying Japanese for?",
+        "zhHant": "你學日語是為了什麼？"
+      }
+    ],
+    "similar": ["n4-g-005", "n4-g-007", "n5-g-036"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "家族（　）ために、毎日がんばって働いています。",
+        "furigana": "{家族|かぞく}（　）ために、{毎日|まいにち}がんばって{働|はたら}いています。",
+        "options": ["に", "の", "が", "を"],
+        "answer": 1,
+        "en": "I work hard every day for my family.",
+        "zhHant": "我為了家人每天努力工作。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しいパソコンを（　）ために、アルバイトを始めました。",
+        "furigana": "{新|あたら}しいパソコンを（　）ために、アルバイトを{始|はじ}めました。",
+        "options": ["{買|か}おう", "{買|か}います", "{買|か}う", "{買|か}って"],
+        "answer": 2,
+        "en": "I started a part-time job to buy a new computer.",
+        "zhHant": "為了買新電腦，我開始打工了。"
+      },
+      {
+        "kind": "form",
+        "ja": "大学に（　）、毎晩遅くまで勉強しています。",
+        "furigana": "{大学|だいがく}に（　）、{毎晩|まいばん}{遅|おそ}くまで{勉強|べんきょう}しています。",
+        "options": ["{入|はい}れるために", "{入|はい}りために", "{入|はい}ってために", "{入|はい}るために"],
+        "answer": 3,
+        "en": "I study until late every night in order to get into university.",
+        "zhHant": "為了考上大學，我每天晚上都念書念到很晚。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}の{会社|かいしゃ}で",
+        "pieces": ["{働|はたら}く", "ために", "{日本語|にほんご}を", "{勉強|べんきょう}し"],
+        "suffix": "ています。",
+        "en": "I'm studying Japanese in order to work at a Japanese company.",
+        "zhHant": "我為了在日本的公司工作而學日語。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-007",
+    "level": "N4",
+    "lesson": 1,
+    "pattern": "〜のに（用途）",
+    "formation": "V辞書形 + のに + 使う・便利だ・いい・必要だ・かかる など",
+    "meaning": {
+      "en": "for (doing) …; to …",
+      "zhHant": "用來…；在…方面（表示用途）"
+    },
+    "explanation": {
+      "en": "V dictionary form + のに means 'for doing …' and is followed by a small set of words about use, convenience, need, time or cost: 使う, 便利だ, いい, 必要だ, 役に立つ, かかる. このナイフはパンを切るのに使います ('This knife is for cutting bread'). After a noun, に alone does the same job: 料理に使います, 旅行に便利です.",
+      "zhHant": "「動詞辭書形＋のに」表示『用來做…』，後面只接表示用途、方便、需要、時間或費用的詞，例如「使う」「便利だ」「いい」「必要だ」「役に立つ」「かかる」。例如「このナイフはパンを切るのに使います」（這把刀是用來切麵包的）。前面是名詞時只要加「に」就有同樣的作用，例如「料理に使います」「旅行に便利です」。"
+    },
+    "notes": {
+      "en": "Don't confuse it with the 'even though' のに, which carries surprise or complaint; this のに is always followed by a word of use or need. Unlike ために, it cannot be followed by an ordinary action: ✗ パンを切るのに、ナイフを買いました → ○ パンを切るために、ナイフを買いました. Chinese speakers tend to reach for ために to say 用來…, but before 使う, 便利だ or かかる, のに is the natural choice.",
+      "zhHant": "不要和表示『明明…卻…』的逆接「のに」搞混：逆接的「のに」帶有意外或不滿的語氣，而這裡的「のに」後面一定是表示用途或需要的詞。和「ために」不同，它後面不能接一般的動作：「パンを切るのに、ナイフを買いました」是錯的，要說「パンを切るために、ナイフを買いました」。中文說『用來…』時，學習者常會用「ために」，但後面是「使う」「便利だ」「かかる」時，用「のに」才自然。"
+    },
+    "keys": ["のに"],
+    "examples": [
+      {
+        "ja": "このナイフは、パンを切るのに使います。",
+        "furigana": "このナイフは、パンを{切|き}るのに{使|つか}います。",
+        "en": "This knife is for cutting bread.",
+        "zhHant": "這把刀是用來切麵包的。"
+      },
+      {
+        "ja": "この辞書は小さくて、旅行に持っていくのに便利です。",
+        "furigana": "この{辞書|じしょ}は{小|ちい}さくて、{旅行|りょこう}に{持|も}っていくのに{便利|べんり}です。",
+        "en": "This dictionary is small, so it's handy for taking on trips.",
+        "zhHant": "這本字典很小，帶去旅行很方便。"
+      },
+      {
+        "ja": "駅から会社まで行くのに、一時間かかります。",
+        "furigana": "{駅|えき}から{会社|かいしゃ}まで{行|い}くのに、{一時間|いちじかん}かかります。",
+        "en": "It takes an hour to get from the station to the office.",
+        "zhHant": "從車站到公司要花一個小時。"
+      },
+      {
+        "ja": "この料理を作るのに、何が必要ですか。",
+        "furigana": "この{料理|りょうり}を{作|つく}るのに、{何|なに}が{必要|ひつよう}ですか。",
+        "en": "What do you need to make this dish?",
+        "zhHant": "做這道菜需要什麼？"
+      }
+    ],
+    "similar": ["n4-g-006", "n4-g-066"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この箱は、おもちゃを（　）のに使っています。",
+        "furigana": "この{箱|はこ}は、おもちゃを（　）のに{使|つか}っています。",
+        "options": ["{入|い}れて", "{入|い}れる", "{入|い}れます", "{入|い}れ"],
+        "answer": 1,
+        "en": "I use this box for keeping toys in.",
+        "zhHant": "這個箱子是用來裝玩具的。"
+      },
+      {
+        "kind": "form",
+        "ja": "ここから空港まで（　）、どのぐらいかかりますか。",
+        "furigana": "ここから{空港|くうこう}まで（　）、どのぐらいかかりますか。",
+        "options": ["{行|い}くように", "{行|い}きのに", "{行|い}ったのに", "{行|い}くのに"],
+        "answer": 3,
+        "en": "How long does it take to get from here to the airport?",
+        "zhHant": "從這裡到機場要多久？"
+      },
+      {
+        "kind": "form",
+        "ja": "ケーキを作る（　）、卵が三つ必要です。",
+        "furigana": "ケーキを{作|つく}る（　）、{卵|たまご}が{三|みっ}つ{必要|ひつよう}です。",
+        "options": ["のに", "ように", "ことが", "ばかり"],
+        "answer": 0,
+        "en": "You need three eggs to make the cake.",
+        "zhHant": "做這個蛋糕需要三顆蛋。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{部屋|へや}は{広|ひろ}くて、",
+        "pieces": ["パーティー", "を", "する", "のに"],
+        "suffix": "ちょうどいいです。",
+        "en": "This room is spacious, so it's just right for having a party.",
+        "zhHant": "這個房間很寬敞，拿來開派對剛剛好。"
+      }
+    ]
+  }
+]

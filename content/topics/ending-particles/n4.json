@@ -1,0 +1,361 @@
+{
+  "topic": "ending-particles",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "kana-kashira",
+      "title": { "en": "かな and かしら: I wonder", "zhHant": "「かな」和「かしら」：不知道……呢" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "かな after a plain-form sentence means \"I wonder\": the speaker is thinking aloud and is not sure. {明日|あした}は{晴|は}れるかな \"I wonder if it'll be sunny tomorrow\". It is casual and often said to yourself, but a listener can answer it, so it also works as a soft question: これ、{田中|たなか}さんの{傘|かさ}かな？ After a noun or a な-adjective, だ drops: {雨|あめ}かな, not {雨|あめ}だかな.",
+            "zhHant": "「かな」接在普通體句子後面，表示『不知道……呢』：說話者一邊想一邊說，並不確定。「{明日|あした}は{晴|は}れるかな」是『不知道明天會不會放晴』。這是口語，常常是自言自語，但聽的人也可以回答，所以也能當作委婉的問句：「これ、{田中|たなか}さんの{傘|かさ}かな？」。名詞和「な」形容詞後面的「だ」要去掉：說「{雨|あめ}かな」，不說「{雨|あめ}だかな」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "かしら means the same, but it sounds feminine and a little old-fashioned; today you hear it mostly from older women and in dramas. In polite speech, use 〜でしょうか instead: {明日|あした}は{晴|は}れるでしょうか. With a negative, 〜ないかな expresses a wish: {早|はや}く{夏休|なつやす}みにならないかな \"I wish the summer holidays would hurry up and come\".",
+            "zhHant": "「かしら」意思相同，但聽起來偏女性、有點老派，現在多半在年長女性的話或戲劇裡聽到。禮貌的場合要改用「〜でしょうか」：「{明日|あした}は{晴|は}れるでしょうか」。接否定的「〜ないかな」則表示期盼：「{早|はや}く{夏休|なつやす}みにならないかな」是『真希望暑假快點來』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Ending", "zhHant": "語尾" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Feel", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["かな", "{間|ま}に{合|あ}うかな。", { "en": "I wonder; casual, used by everyone", "zhHant": "不知道……呢；口語，男女都用" }],
+            ["かしら", "{間|ま}に{合|あ}うかしら。", { "en": "I wonder; feminine, a little old-fashioned", "zhHant": "不知道……呢；偏女性，有點老派" }],
+            ["でしょうか", "{間|ま}に{合|あ}うでしょうか。", { "en": "I wonder, will it?; polite", "zhHant": "不知道……呢、會……嗎；禮貌" }],
+            ["〜ないかな", "{早|はや}く{来|こ}ないかな。", { "en": "I wish it would happen", "zhHant": "真希望……" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-ending-particles-01",
+          "ask": {
+            "en": "You look at the dark sky, not sure whether it will rain, and say this to yourself. Which fits?",
+            "zhHant": "你看著陰暗的天空，不確定會不會下雨，自言自語地說了這句話。空格要填哪一個？"
+          },
+          "ja": "{午後|ごご}から{雨|あめ}が{降|ふ}る（　）。",
+          "options": ["かな", "よ", "ね", "ぞ"],
+          "answer": 0,
+          "translation": { "en": "I wonder if it'll rain this afternoon.", "zhHant": "不知道下午會不會下雨。" },
+          "explain": {
+            "en": "かな shows that you are wondering and not sure. よ tells a listener something new, ね asks a listener to agree, and ぞ is a strong, masculine statement; none of them shows doubt.",
+            "zhHant": "「かな」表示自己在猜想、不確定。「よ」是告訴對方新的資訊，「ね」是要對方同意，「ぞ」是語氣強烈、偏男性的斷定；這三個都沒有不確定的意思。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-02",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "あの{人|ひと}、{新|あたら}しい{先生|せんせい}かな。",
+            "あの{人|ひと}、{新|あたら}しい{先生|せんせい}だかな。",
+            "あの{人|ひと}、{新|あたら}しい{先生|せんせい}なかな。"
+          ],
+          "answer": 0,
+          "translation": { "en": "I wonder if that person is the new teacher.", "zhHant": "不知道那個人是不是新來的老師。" },
+          "explain": {
+            "en": "After a noun, かな follows directly: {先生|せんせい}かな. だ drops before かな, and な is never added.",
+            "zhHant": "名詞後面直接接「かな」：「{先生|せんせい}かな」。「だ」在「かな」前面要去掉，也不會加「な」。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-03",
+          "ask": { "en": "What does this sentence express?", "zhHant": "這句話表達的是什麼？" },
+          "ja": "{早|はや}く{日曜日|にちようび}にならないかな。",
+          "options": [
+            { "en": "The speaker wishes Sunday would come soon.", "zhHant": "說話者希望星期天快點到來。" },
+            { "en": "The speaker doesn't want Sunday to come.", "zhHant": "說話者不希望星期天到來。" },
+            { "en": "The speaker is asking whether Sunday is a holiday.", "zhHant": "說話者在問星期天是不是假日。" },
+            { "en": "The speaker is sure Sunday won't come.", "zhHant": "說話者確定星期天不會來。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜ないかな looks negative, but it expresses a wish: \"I wish it would hurry up and be Sunday\".",
+            "zhHant": "「〜ないかな」看起來是否定，其實是表達期盼：『真希望星期天快點到』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-nda",
+      "title": { "en": "の and んだ: explaining", "zhHant": "「の」和「んだ」：說明原因或背景" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met の？ as a soft casual question. の also ends statements, to explain or give background: \"the thing is…\". {頭|あたま}が{痛|いた}いの / {頭|あたま}が{痛|いた}いんだ \"(The thing is,) I have a headache\". Both are casual versions of the polite 〜んです. Statement の sounds softer and is used more by women and children; んだ is used by everyone, especially men.",
+            "zhHant": "N5 學過「の？」是柔和的口語問句。「の」也可以放在陳述句的句尾，用來說明原因或背景，有『是這樣的……』的感覺：「{頭|あたま}が{痛|いた}いの」／「{頭|あたま}が{痛|いた}いんだ」（『我頭痛』）。兩者都是禮貌體「〜んです」的口語說法。陳述句的「の」聽起來比較柔和，女性和小孩用得比較多；「んだ」男女都用，男性尤其常用。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "They combine with よ and ね. のよ / んだよ explain something firmly to the listener: {明日|あした}は{休|やす}みなのよ. のね / んだね show that you have just understood the reason: そうか、{忙|いそが}しかったんだね \"Oh, so you were busy\". After a noun or a な-adjective, な comes before の: {休|やす}みなの, {好|す}きなんだ.",
+            "zhHant": "它們可以和「よ」「ね」組合。「のよ」／「んだよ」是向對方堅定地說明：「{明日|あした}は{休|やす}みなのよ」。「のね」／「んだね」表示剛剛明白了原因：「そうか、{忙|いそが}しかったんだね」（『原來你是在忙啊』）。名詞和「な」形容詞後面要先加「な」再接「の」：「{休|やす}みなの」「{好|す}きなんだ」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{熱|ねつ}があるんです。", "{熱|ねつ}があるの。／{熱|ねつ}があるんだ。", { "en": "(The thing is,) I have a fever.", "zhHant": "（是這樣的，）我發燒了。" }],
+            ["どこに{行|い}くんですか。", "どこに{行|い}くの？", { "en": "Where are you going?", "zhHant": "你要去哪裡？" }],
+            ["{明日|あした}は{休|やす}みなんですよ。", "{明日|あした}は{休|やす}みなのよ。／{明日|あした}は{休|やす}みなんだよ。", { "en": "Tomorrow's a day off, you see.", "zhHant": "明天放假喔。" }],
+            ["{忙|いそが}しかったんですね。", "{忙|いそが}しかったんだね。", { "en": "So you were busy.", "zhHant": "原來你在忙啊。" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "どうしたの？{元気|げんき}がないね。", "en": "What's wrong? You seem down.", "zhHant": "怎麼了？你看起來沒什麼精神。" },
+            { "speaker": "B", "ja": "{昨日|きのう}、{財布|さいふ}をなくしたんだ。", "en": "I lost my wallet yesterday.", "zhHant": "我昨天把錢包弄丟了。" },
+            { "speaker": "A", "ja": "そうなんだ。それは{大変|たいへん}だったね。", "en": "Oh no. That must have been awful.", "zhHant": "原來是這樣，那真是糟糕。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-ending-particles-04",
+          "ask": { "en": "Your friend asks why you aren't eating. Choose the natural casual reply.", "zhHant": "朋友問你為什麼不吃。選出自然的口語回答。" },
+          "ja": "どうして{食|た}べないの？",
+          "options": [
+            "おなかが{痛|いた}いんだ。",
+            "おなかが{痛|いた}いなんだ。",
+            "おなかが{痛|いた}いんだか。",
+            "おなかが{痛|いた}いんですか。"
+          ],
+          "answer": 0,
+          "translation": { "en": "Why aren't you eating?", "zhHant": "你為什麼不吃？" },
+          "explain": {
+            "en": "んだ gives the reason in casual speech. {痛|いた}い is an い-adjective, so no な comes before んだ; んだか is not a form, and んですか asks a question back.",
+            "zhHant": "「んだ」是口語中說明原因的說法。「{痛|いた}い」是「い」形容詞，前面不加「な」；「んだか」不是正確的形式；「んですか」則變成反問。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-05",
+          "ja": "{明日|あした}は{学校|がっこう}が{休|やす}み（　）よ。",
+          "options": ["なの", "の", "だの"],
+          "answer": 0,
+          "translation": { "en": "There's no school tomorrow, you know.", "zhHant": "明天學校放假喔。" },
+          "explain": {
+            "en": "{休|やす}み is a noun, so な comes before の: {休|やす}みなのよ. の directly after a noun means \"of\", and だの is not used here.",
+            "zhHant": "「{休|やす}み」是名詞，要先加「な」再接「の」：「{休|やす}みなのよ」。名詞後面直接加「の」是『的』的意思；「だの」在這裡不能用。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-06",
+          "ask": {
+            "en": "Your friend says {昨日|きのう}は{夜|よる}までアルバイトだったんだ. Now you understand why they didn't answer your message. Which reply fits?",
+            "zhHant": "朋友說：「{昨日|きのう}は{夜|よる}までアルバイトだったんだ。」你這才明白他為什麼沒回訊息。哪一個回答最合適？"
+          },
+          "options": [
+            "そうか、{忙|いそが}しかったんだね。",
+            "そうか、{忙|いそが}しかったんだよ。",
+            "そうか、{忙|いそが}しかったかな。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "んだね shows that you have just understood the reason. んだよ would explain to your friend something they told you themselves, and かな would mean you are still wondering.",
+            "zhHant": "「んだね」表示自己剛剛明白了原因。「んだよ」會變成把朋友自己說的事再解釋給他聽；「かな」則表示還在猜想。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "na-naa",
+      "title": { "en": "な and なあ: feelings, and the な of \"don't\"", "zhHant": "「な」和「なあ」：抒發感受，以及表示禁止的「な」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "な or なあ at the end of a plain-form sentence lets out a feeling, often said half to yourself: いいなあ \"Lucky you, I'm jealous\", きれいだなあ \"How beautiful\", {疲|つか}れたなあ \"Man, I'm tired\". It is like ね, but it does not ask the listener to agree; it just shows how you feel. In polite speech, use ですね instead.",
+            "zhHant": "「な」或「なあ」接在普通體句子後面，用來抒發感受，常常有一半是在自言自語：「いいなあ」（『真好、真羨慕』）、「きれいだなあ」（『好漂亮啊』）、「{疲|つか}れたなあ」（『好累喔』）。它和「ね」很像，但不是要對方同意，只是表達自己的感受。禮貌的場合改用「ですね」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Do not confuse it with the な of the N4 prohibitive form, which follows a dictionary-form verb and means \"Don't!\": {入|はい}るな \"Keep out!\", {忘|わす}れるな \"Don't forget!\" It is a rough order, seen on signs and heard in sports or from angry speakers. Compare よく{食|た}べるなあ \"You really eat a lot\" with {食|た}べるな！ \"Don't eat it!\" なあ is drawn out and soft; the prohibitive な is short and sharp.",
+            "zhHant": "不要和 N4 禁止形的「な」搞混。禁止形的「な」接在動詞辭書形後面，意思是『不准……』：「{入|はい}るな」（『禁止進入』）、「{忘|わす}れるな」（『別忘了』），是很粗魯的命令，常見於標誌、運動場上或生氣的時候。比較「よく{食|た}べるなあ」（『你真會吃耶』）和「{食|た}べるな！」（『不准吃！』）：「なあ」拉長而柔和，禁止的「な」短而強烈。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Kind", "zhHant": "種類" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["いい{天気|てんき}だなあ。", { "en": "feeling", "zhHant": "抒發感受" }, { "en": "What lovely weather.", "zhHant": "天氣真好啊。" }],
+            ["{日本語|にほんご}が{上手|じょうず}だなあ。", { "en": "feeling", "zhHant": "抒發感受" }, { "en": "Your Japanese is so good.", "zhHant": "你的日語真好啊。" }],
+            ["ここに{車|くるま}を{止|と}めるな。", { "en": "prohibition", "zhHant": "禁止" }, { "en": "Don't park here.", "zhHant": "不准在這裡停車。" }],
+            ["{危|あぶ}ないから、{触|さわ}るな。", { "en": "prohibition", "zhHant": "禁止" }, { "en": "It's dangerous. Don't touch it.", "zhHant": "很危險，不准碰。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-ending-particles-07",
+          "ask": { "en": "What does this sentence express?", "zhHant": "這句話表達的是什麼？" },
+          "ja": "{山|やま}の{上|うえ}から{見|み}る{町|まち}は、きれいだなあ。",
+          "options": [
+            { "en": "The speaker is moved by how beautiful the town looks.", "zhHant": "說話者很感動，覺得城市看起來好美。" },
+            { "en": "The speaker is telling someone not to look at the town.", "zhHant": "說話者叫別人不要看那座城市。" },
+            { "en": "The speaker is asking whether the town is beautiful.", "zhHant": "說話者在問那座城市漂不漂亮。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "The town looks so beautiful from the top of the mountain.", "zhHant": "從山上看下去的城市好美啊。" },
+          "explain": {
+            "en": "なあ after きれいだ lets out a feeling. The prohibitive な follows a verb, not an adjective, and nothing here asks a question.",
+            "zhHant": "接在「きれいだ」後面的「なあ」是在抒發感受。禁止的「な」接在動詞後面，不接形容詞；這句話也沒有疑問的意思。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-08",
+          "ask": { "en": "Which sentence means \"Don't open the window!\"?", "zhHant": "哪一句的意思是『不准開窗！』？" },
+          "options": [
+            "{窓|まど}を{開|あ}けるな！",
+            "{窓|まど}を{開|あ}けたなあ。",
+            "{窓|まど}を{開|あ}けようかな。",
+            "{窓|まど}を{開|あ}けないかな。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Dictionary form + な is the prohibitive form. {開|あ}けたなあ is a feeling about something already done, {開|あ}けようかな means \"Maybe I'll open it\", and {開|あ}けないかな is a wish that someone would open it.",
+            "zhHant": "辭書形＋「な」是禁止形。「{開|あ}けたなあ」是對已經發生的事的感受，「{開|あ}けようかな」是『要不要打開呢』，「{開|あ}けないかな」則是希望有人打開。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kke",
+      "title": { "en": "っけ: what was it again?", "zhHant": "「っけ」：……來著？" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "っけ is added when you are trying to remember something you once knew, or checking it with someone: \"what was it again?\" {会議|かいぎ}は{何時|なんじ}からだっけ？ \"What time does the meeting start again?\" It follows だ or the た-form: {明日|あした}だっけ, {言|い}ったっけ. It is casual; the polite version is 〜でしたっけ: お{名前|なまえ}は{何|なん}でしたっけ。",
+            "zhHant": "「っけ」用在想要回想以前知道的事，或向對方確認的時候，意思是『……來著？』：「{会議|かいぎ}は{何時|なんじ}からだっけ？」是『會議是幾點開始來著？』。前面接「だ」或「た」形：「{明日|あした}だっけ」「{言|い}ったっけ」。這是口語；禮貌的說法是「〜でしたっけ」：「お{名前|なまえ}は{何|なん}でしたっけ。」"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Because it shows that you once knew, it is a softer way to ask again than a plain question. It also appears when you look back on the past to yourself: {子供|こども}のころ、よくここで{遊|あそ}んだっけ \"I used to play here a lot as a kid, didn't I\".",
+            "zhHant": "因為它表示自己本來知道，所以比直接再問一次更委婉。自言自語回想往事時也會用：「{子供|こども}のころ、よくここで{遊|あそ}んだっけ」是『小時候常在這裡玩呢』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{宿題|しゅくだい}は{何|なん}ページまでだっけ？", "en": "Up to which page was the homework again?", "zhHant": "作業是寫到第幾頁來著？" },
+            { "ja": "あれ、{鍵|かぎ}をどこに{置|お}いたっけ。", "en": "Hmm, where did I put my keys?", "zhHant": "咦，我把鑰匙放到哪裡去了？" },
+            { "ja": "{試験|しけん}は{来週|らいしゅう}でしたっけ。", "en": "The exam is next week, isn't it? (polite)", "zhHant": "考試是下星期對吧？（禮貌）" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-ending-particles-09",
+          "ask": {
+            "en": "Your friend told you what time the party starts, but you have forgotten. What do you say?",
+            "zhHant": "朋友告訴過你派對幾點開始，但你忘了。你會怎麼說？"
+          },
+          "options": [
+            "パーティーは{何時|なんじ}からだっけ？",
+            "パーティーは{何時|なんじ}からだよ。",
+            "パーティーは{何時|なんじ}からっけ？"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "だっけ asks again about something you once knew. からだよ is a statement, and っけ needs だ before it after から: からだっけ.",
+            "zhHant": "「だっけ」是再次詢問以前知道的事。「からだよ」是陳述句；「から」後面要先加「だ」才能接「っけ」：「からだっけ」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "endings-style",
+      "title": { "en": "Choosing an ending: how it makes you sound", "zhHant": "選擇語尾：聽起來像什麼樣的人" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Endings carry a lot of the speaker's character. Some are used by everyone, some sound soft and feminine, and some sound strong and masculine. In real life many people mix them freely, while manga and dramas exaggerate them. As a learner, stick to the neutral ones, and use です and ます with でしょうか instead of かな when you speak politely.",
+            "zhHant": "語尾很能表現說話者的個性。有些男女都用，有些聽起來柔和、偏女性，有些則語氣強烈、偏男性。現實中很多人會自由混用，漫畫和戲劇則會誇張地表現。學習者最好先用中性的語尾；說話要有禮貌時，用「です」「ます」，並用「でしょうか」代替「かな」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Ending", "zhHant": "語尾" },
+            { "en": "Sounds", "zhHant": "語感" },
+            { "en": "Who uses it", "zhHant": "使用者" }
+          ],
+          "rows": [
+            ["ね、よ、よね", { "en": "neutral", "zhHant": "中性" }, { "en": "everyone", "zhHant": "所有人" }],
+            ["かな", { "en": "neutral; wondering", "zhHant": "中性；猜想" }, { "en": "everyone, casual", "zhHant": "所有人，口語" }],
+            ["っけ", { "en": "neutral; checking your memory", "zhHant": "中性；確認記憶" }, { "en": "everyone, casual", "zhHant": "所有人，口語" }],
+            ["の？", { "en": "soft question", "zhHant": "柔和的問句" }, { "en": "everyone, casual", "zhHant": "所有人，口語" }],
+            ["かしら", { "en": "feminine, a little old-fashioned", "zhHant": "偏女性，有點老派" }, { "en": "mostly older women, dramas", "zhHant": "多為年長女性、戲劇" }],
+            ["のよ", { "en": "soft, feminine", "zhHant": "柔和、偏女性" }, { "en": "mostly women", "zhHant": "多為女性" }],
+            ["ぞ、ぜ", { "en": "strong, masculine", "zhHant": "語氣強烈、偏男性" }, { "en": "men among friends, sports, manga", "zhHant": "男性朋友之間、運動場上、漫畫" }],
+            ["だな、よな", { "en": "masculine-sounding", "zhHant": "聽起來偏男性" }, { "en": "mostly men, casual", "zhHant": "多為男性，口語" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Endings also stack in a fixed order: よ comes before ね (よね), の comes before よ and ね (のよ, のね), and か comes before な (かな). The reverse orders, such as ねよ, are never used.",
+            "zhHant": "語尾疊在一起時順序是固定的：「よ」在「ね」前面（「よね」），「の」在「よ」「ね」前面（「のよ」「のね」），「か」在「な」前面（「かな」）。相反的順序，例如「ねよ」，是不會用的。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-ending-particles-10",
+          "ask": { "en": "You want to check that your friend also enjoyed the book. Which fits the blank?", "zhHant": "你想確認朋友是不是也覺得那本書好看。空格要填哪一個？" },
+          "ja": "この{本|ほん}、{面白|おもしろ}かった（　）？",
+          "options": ["よね", "ねよ", "なか"],
+          "answer": 0,
+          "translation": { "en": "This book was good, wasn't it?", "zhHant": "這本書很好看，對吧？" },
+          "explain": {
+            "en": "よね checks something you believe and invites agreement. The order is always よ then ね, so ねよ is wrong, and なか is not an ending.",
+            "zhHant": "「よね」用來確認自己的想法並徵求同意。順序一定是先「よ」後「ね」，所以「ねよ」是錯的；「なか」也不是語尾。"
+          }
+        },
+        {
+          "id": "n4-q-ending-particles-11",
+          "ask": {
+            "en": "You are talking with your teacher and wondering aloud whether the exam will be difficult. Which is the most appropriate?",
+            "zhHant": "你正在和老師說話，想說出自己擔心考試會不會很難。哪一句最適當？"
+          },
+          "options": [
+            "{試験|しけん}は{難|むずか}しいでしょうか。",
+            "{試験|しけん}は{難|むずか}しいかしら。",
+            "{試験|しけん}は{難|むずか}しいかな。",
+            "{試験|しけん}は{難|むずか}しいぞ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a teacher, the polite way to wonder is 〜でしょうか. かな is casual, かしら is casual and sounds feminine and old-fashioned, and ぞ is a rough statement, not wondering at all.",
+            "zhHant": "對老師說話時，禮貌的猜想說法是「〜でしょうか」。「かな」是口語；「かしら」是口語，又偏女性、有點老派；「ぞ」則是粗獷的斷定，完全沒有猜想的意思。"
+          }
+        }
+      ]
+    }
+  ]
+}

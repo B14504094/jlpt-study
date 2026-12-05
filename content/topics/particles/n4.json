@@ -1,0 +1,400 @@
+{
+  "topic": "particles",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "ni-de-more-verbs",
+      "title": { "en": "に or で: where the result of an action stays", "zhHant": "「に」還是「で」：動作的結果留在哪裡" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5, に marked where someone or something is, and で where an action happens. Many N4 verbs describe an action that leaves a person or thing at a place: sitting down, putting, parking, staying the night, arriving. With these verbs the place takes に, because it is where the result stays: いすに{座|すわ}る \"sit on a chair\", {机|つくえ}の{上|うえ}に{置|お}く \"put on the desk\".",
+            "zhHant": "N5 學過：「に」表示人或東西存在的地方，「で」表示動作發生的地方。N4 有很多動詞，動作完成後會讓人或東西留在某個地方，例如坐下、放置、停車、住宿、抵達。這些動詞的地點要用「に」，因為那是結果留下來的地方：「いすに{座|すわ}る」（坐在椅子上）、「{机|つくえ}の{上|うえ}に{置|お}く」（放在桌上）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A quick test: after the action, is someone or something left at that place? Then use に. If the place is only where the action goes on, use で. Compare {公園|こうえん}で{写真|しゃしん}を{撮|と}る (the photo is taken in the park) with {壁|かべ}に{写真|しゃしん}を{飾|かざ}る (the photo ends up on the wall). Writing works the same way: ボールペンで is the tool, ノートに is where the words stay.",
+            "zhHant": "判斷方法：動作結束後，人或東西會不會留在那個地方？會的話用「に」；如果那個地方只是動作進行的場所，就用「で」。比較「{公園|こうえん}で{写真|しゃしん}を{撮|と}る」（在公園拍照）和「{壁|かべ}に{写真|しゃしん}を{飾|かざ}る」（把照片掛在牆上）。寫字也一樣：「ボールペンで」是工具，「ノートに」是字留下來的地方。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "Place takes", "zhHant": "地點用" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{座|すわ}る", "に", "あそこのいすに{座|すわ}りましょう。", { "en": "Let's sit on that chair over there.", "zhHant": "我們坐那邊的椅子吧。" }],
+            ["{置|お}く", "に", "{鍵|かぎ}は{机|つくえ}の{上|うえ}に{置|お}きました。", { "en": "I put the key on the desk.", "zhHant": "鑰匙我放在桌上了。" }],
+            ["{止|と}める", "に", "{車|くるま}は{駐車場|ちゅうしゃじょう}に{止|と}めてください。", { "en": "Please park your car in the car park.", "zhHant": "車子請停在停車場。" }],
+            ["{泊|と}まる", "に", "{京都|きょうと}では{旅館|りょかん}に{泊|と}まりました。", { "en": "In Kyoto we stayed at a Japanese inn.", "zhHant": "在京都我們住在日式旅館。" }],
+            ["{着|つ}く", "に", "{飛行機|ひこうき}は{三時|さんじ}に{空港|くうこう}に{着|つ}きます。", { "en": "The plane arrives at the airport at three.", "zhHant": "飛機三點抵達機場。" }],
+            ["{勤|つと}める", "に", "{父|ちち}は{銀行|ぎんこう}に{勤|つと}めています。", { "en": "My father works for a bank.", "zhHant": "我爸爸在銀行任職。" }],
+            ["{働|はたら}く", "で", "{父|ちち}は{銀行|ぎんこう}で{働|はたら}いています。", { "en": "My father works at a bank.", "zhHant": "我爸爸在銀行工作。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{勤|つと}める and {働|はたら}く mean nearly the same, but {勤|つと}める (be employed by) takes に for the company, while {働|はたら}く (work, an action) takes で for the place.",
+            "zhHant": "「{勤|つと}める」和「{働|はたら}く」意思很接近，但「{勤|つと}める」（任職於）的公司要用「に」，「{働|はたら}く」（工作，是一種動作）的地點則用「で」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-01",
+          "ja": "{疲|つか}れましたね。あのいす（　）{座|すわ}りませんか。",
+          "options": ["に", "で", "を", "へ"],
+          "answer": 0,
+          "translation": { "en": "I'm tired, aren't you? Shall we sit on that chair?", "zhHant": "好累喔。要不要坐那張椅子？" },
+          "explain": {
+            "en": "Sitting down leaves you on the chair, so the place takes に. で would mark a place where an action just goes on, を a place you move through, and へ a direction.",
+            "zhHant": "坐下之後人會留在椅子上，所以地點用「に」。「で」表示動作進行的場所，「を」表示經過的地方，「へ」表示方向。"
+          }
+        },
+        {
+          "id": "n4-q-particles-02",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{兄|あに}は{銀行|ぎんこう}に{勤|つと}めています。",
+            "{兄|あに}は{銀行|ぎんこう}に{働|はたら}いています。",
+            "{鍵|かぎ}を{机|つくえ}の{上|うえ}で{置|お}きました。",
+            "{公園|こうえん}に{写真|しゃしん}を{撮|と}りました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{勤|つと}める takes に for the company. {働|はたら}く is an action and needs で, {置|お}く leaves the key on the desk and needs に, and taking photos just happens in the park, so it needs で.",
+            "zhHant": "「{勤|つと}める」的公司用「に」。「{働|はたら}く」是動作，要用「で」；「{置|お}く」會讓鑰匙留在桌上，要用「に」；拍照只是在公園裡進行的動作，要用「で」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "made-madeni",
+      "title": { "en": "まで and までに: until and by", "zhHant": "「まで」和「までに」：一直到、在……之前" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "まで, from N5, marks how far something continues: {五時|ごじ}まで{働|はたら}きます \"I work until five\" means you keep working the whole time up to five. までに marks a deadline: the action happens once, at some point before that time. {五時|ごじ}までに{帰|かえ}ります \"I'll be home by five\" means you get home at four, at half past four, or at five at the latest.",
+            "zhHant": "N5 學過的「まで」表示動作或狀態一直持續到某個時間點：「{五時|ごじ}まで{働|はたら}きます」是『工作到五點』，表示一直工作到五點為止。「までに」表示期限：動作只發生一次，在那個時間點之前完成就可以。「{五時|ごじ}までに{帰|かえ}ります」是『五點以前回家』，四點、四點半回來都行，最晚五點。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "So look at the verb. If it describes something that goes on (wait, sleep, study, be closed), use まで. If it is something done once (hand in, return, decide, arrive), use までに. Both can follow a verb in the dictionary form: {雨|あめ}がやむまで{待|ま}ちましょう \"Let's wait until the rain stops\".",
+            "zhHant": "所以要看動詞：持續的動作或狀態（等、睡、念書、休息）用「まで」；一次完成的動作（交、還、決定、抵達）用「までに」。兩者前面都可以接動詞辭書形：「{雨|あめ}がやむまで{待|ま}ちましょう」是『我們等到雨停吧』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "まで: goes on until", "zhHant": "「まで」：持續到" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "までに: done by", "zhHant": "「までに」：在期限前完成" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{十時|じゅうじ}まで{寝|ね}ていました。", { "en": "I slept until ten.", "zhHant": "我一直睡到十點。" }, "{十時|じゅうじ}までに{起|お}きてください。", { "en": "Please get up by ten.", "zhHant": "請在十點以前起床。" }],
+            ["{金曜日|きんようび}まで{休|やす}みます。", { "en": "I'm off until Friday.", "zhHant": "我休假到星期五。" }, "{金曜日|きんようび}までにレポートを{出|だ}してください。", { "en": "Please hand in the report by Friday.", "zhHant": "請在星期五以前交報告。" }],
+            ["{八時|はちじ}まで{図書館|としょかん}にいます。", { "en": "I'll be in the library until eight.", "zhHant": "我會待在圖書館到八點。" }, "{八時|はちじ}までに{本|ほん}を{返|かえ}します。", { "en": "I'll return the book by eight.", "zhHant": "我會在八點以前還書。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-03",
+          "ja": "この{本|ほん}は{来週|らいしゅう}の{月曜日|げつようび}（　）{返|かえ}してください。",
+          "options": ["までに", "まで", "しか", "ずつ"],
+          "answer": 0,
+          "translation": { "en": "Please return this book by next Monday.", "zhHant": "這本書請在下星期一以前歸還。" },
+          "explain": {
+            "en": "Returning a book happens once, so the deadline takes までに. まで would mean you keep returning it the whole time until Monday. しか needs a negative verb, and ずつ (each) does not go with a day.",
+            "zhHant": "還書是一次完成的動作，所以期限用「までに」。用「まで」的話，意思會變成一直還書還到星期一。「しか」後面要接否定，「ずつ」（各、每）也不能接在日期後面。"
+          }
+        },
+        {
+          "id": "n4-q-particles-04",
+          "ja": "{雨|あめ}がやむ（　）、この{喫茶店|きっさてん}で{待|ま}ちましょう。",
+          "options": ["まで", "までに", "ほど", "しか"],
+          "answer": 0,
+          "translation": { "en": "Let's wait in this café until the rain stops.", "zhHant": "我們在這家咖啡廳等到雨停吧。" },
+          "explain": {
+            "en": "Waiting goes on up to the moment the rain stops, so まで. までに sets a deadline for something done once, and ほど and しか make no sense after やむ here.",
+            "zhHant": "等待會一直持續到雨停為止，所以用「まで」。「までに」是一次完成的動作的期限；「ほど」和「しか」接在「やむ」後面都說不通。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shika-bakari",
+      "title": { "en": "Only: だけ, しか〜ない, ばかり", "zhHant": "『只』的說法：「だけ」「しか〜ない」「ばかり」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "しか also means \"only\", but it always goes with a negative verb, even though the meaning is not negative: {千円|せんえん}しかありません \"I only have 1,000 yen\". Compared with だけ, しか stresses that the amount is small or not enough. Like だけ, it replaces が and を; other particles stay in front of it: {日本語|にほんご}は{学校|がっこう}でしか{話|はな}しません \"I only speak Japanese at school\".",
+            "zhHant": "「しか」也是『只』的意思，但後面一定接否定，雖然意思並不是否定：「{千円|せんえん}しかありません」是『只有一千日圓』。和「だけ」相比，「しか」強調數量少、不夠。和「だけ」一樣，「しか」會取代「が」和「を」；其他助詞則留在它前面：「{日本語|にほんご}は{学校|がっこう}でしか{話|はな}しません」是『我只有在學校才說日語』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ばかり after a noun means \"nothing but\" or \"all the time\": someone does one thing too much, so it often sounds like a complaint. {弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいます \"My little brother reads nothing but comics\". After the て-form it works the same way: {遊|あそ}んでばかりいる \"do nothing but play\". Do not confuse it with たばかり (\"have just done\"), which follows the た-form and is about time.",
+            "zhHant": "「ばかり」接在名詞後面，表示『光是、老是』：某人一直做同一件事，做得太多，所以常帶有抱怨的語氣。「{弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいます」是『我弟弟光看漫畫』。接在「て」形後面也一樣：「{遊|あそ}んでばかりいる」是『一天到晚只會玩』。不要和接在「た」形後面、表示時間的「たばかり」（剛剛做完）搞混。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Feeling", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["{朝|あさ}はコーヒーだけ{飲|の}みました。", { "en": "In the morning I only had coffee.", "zhHant": "早上我只喝了咖啡。" }, { "en": "neutral: just a fact", "zhHant": "中性：只是陳述事實" }],
+            ["{朝|あさ}はコーヒーしか{飲|の}みませんでした。", { "en": "In the morning I had nothing but coffee.", "zhHant": "早上我只喝了咖啡而已。" }, { "en": "only that, and it was not much", "zhHant": "只有那樣，覺得很少" }],
+            ["{朝|あさ}はいつもコーヒーばかり{飲|の}んでいます。", { "en": "In the morning I always drink nothing but coffee.", "zhHant": "早上我總是光喝咖啡。" }, { "en": "too much of one thing", "zhHant": "同一樣東西太多" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-05",
+          "ja": "{財布|さいふ}に{五百円|ごひゃくえん}（　）ありません。",
+          "options": ["しか", "だけ", "ずつ", "まで"],
+          "answer": 0,
+          "translation": { "en": "I only have 500 yen in my wallet.", "zhHant": "我的錢包裡只有五百日圓。" },
+          "explain": {
+            "en": "The verb is negative (ありません) but the meaning is \"only\", so しか. だけ goes with an affirmative verb: {五百円|ごひゃくえん}だけあります. ずつ means \"each\", and まで makes no sense here.",
+            "zhHant": "動詞是否定形「ありません」，意思卻是『只有』，所以用「しか」。「だけ」要接肯定：「{五百円|ごひゃくえん}だけあります」。「ずつ」是『各、每』，「まで」在這裡說不通。"
+          }
+        },
+        {
+          "id": "n4-q-particles-06",
+          "ja": "{弟|おとうと}は{野菜|やさい}を{食|た}べないで、{肉|にく}（　）{食|た}べています。",
+          "options": ["ばかり", "しか", "ずつ", "ほど"],
+          "answer": 0,
+          "translation": { "en": "My little brother doesn't eat vegetables; he eats nothing but meat.", "zhHant": "我弟弟不吃蔬菜，光吃肉。" },
+          "explain": {
+            "en": "ばかり says he eats meat all the time, too much. しか would need a negative verb ({肉|にく}しか{食|た}べません), ずつ means \"each\", and ほど is for degree and comparison.",
+            "zhHant": "「ばかり」表示他一直吃肉、吃得太多。「しか」後面要接否定（「{肉|にく}しか{食|た}べません」），「ずつ」是『各、每』，「ほど」用於程度和比較。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amount-degree",
+      "title": { "en": "Amounts and degree: も, ずつ, ほど", "zhHant": "數量與程度：「も」「ずつ」「ほど」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "After a number, も does not mean \"also\". It stresses that the amount is large, more than you expected: {駅|えき}で{一時間|いちじかん}も{待|ま}ちました \"I waited at the station for a whole hour\". One + a counter + も with a negative verb means \"not even one\": {一度|いちど}も{行|い}ったことがありません \"I have never been there, not even once\".",
+            "zhHant": "接在數量後面的「も」不是『也』的意思，而是強調數量很多、超出預期：「{駅|えき}で{一時間|いちじかん}も{待|ま}ちました」是『在車站足足等了一個小時』。『一＋量詞＋「も」』接否定，表示『連一……都沒有』：「{一度|いちど}も{行|い}ったことがありません」是『一次都沒去過』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ずつ means \"each\" or \"at a time\": {一人|ひとり}{二|ふた}つずつ \"two for each person\", {少|すこ}しずつ \"little by little\". ほど has two uses. After a number it means \"about\", a little more formal than ぐらい: {十分|じゅっぷん}ほど{待|ま}ってください. In A は B ほど〜ない it means \"A is not as … as B\": {今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くないです.",
+            "zhHant": "「ずつ」表示『各、每次』：「{一人|ひとり}{二|ふた}つずつ」是『每人各兩個』，「{少|すこ}しずつ」是『一點一點地』。「ほど」有兩個用法：接在數量後面表示『大約』，比「ぐらい」稍微正式：「{十分|じゅっぷん}ほど{待|ま}ってください」。用在「AはBほど〜ない」裡，表示『A沒有B那麼……』：「{今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くないです」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨日|きのう}は{十時間|じゅうじかん}も{寝|ね}ました。", "en": "Yesterday I slept for a whole ten hours.", "zhHant": "昨天我足足睡了十個小時。" },
+            { "ja": "この{薬|くすり}は{朝|あさ}と{晩|ばん}に{一|ひと}つずつ{飲|の}んでください。", "en": "Take one of these in the morning and one in the evening.", "zhHant": "這個藥請早晚各吃一顆。" },
+            { "ja": "{駅|えき}まで{歩|ある}いて{十分|じゅっぷん}ほどです。", "en": "It's about a ten-minute walk to the station.", "zhHant": "走到車站大約十分鐘。" },
+            { "ja": "{今日|きょう}は{昨日|きのう}ほど{寒|さむ}くないです。", "en": "Today isn't as cold as yesterday.", "zhHant": "今天沒有昨天那麼冷。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-07",
+          "ask": { "en": "You are complaining that your friend kept you waiting a long time.", "zhHant": "你在抱怨朋友讓你等了很久。" },
+          "ja": "{駅|えき}で{一時間|いちじかん}（　）{待|ま}ったんですよ。",
+          "options": ["も", "だけ", "しか", "ずつ"],
+          "answer": 0,
+          "translation": { "en": "I waited at the station for a whole hour, you know.", "zhHant": "我在車站足足等了一個小時耶。" },
+          "explain": {
+            "en": "も after an amount stresses that it is a lot. だけ would make an hour sound short, しか needs a negative verb, and ずつ means \"each\".",
+            "zhHant": "接在數量後面的「も」強調數量很多。「だけ」會讓一個小時聽起來很短，「しか」後面要接否定，「ずつ」是『各、每』。"
+          }
+        },
+        {
+          "id": "n4-q-particles-08",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{私|わたし}の{町|まち}は{東京|とうきょう}ほど{人|ひと}が{多|おお}くないです。",
+          "options": [
+            { "en": "My town doesn't have as many people as Tokyo.", "zhHant": "我住的城市人沒有東京那麼多。" },
+            { "en": "My town has more people than Tokyo.", "zhHant": "我住的城市人比東京多。" },
+            { "en": "My town has about as many people as Tokyo.", "zhHant": "我住的城市人和東京差不多。" },
+            { "en": "Tokyo doesn't have as many people as my town.", "zhHant": "東京的人沒有我住的城市那麼多。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A は B ほど〜ない means \"A is not as … as B\". A is my town; B, the one before ほど, is Tokyo. So Tokyo has more people.",
+            "zhHant": "「AはBほど〜ない」是『A沒有B那麼……』。A是我住的城市，B（「ほど」前面的）是東京，所以東京的人比較多。"
+          }
+        },
+        {
+          "id": "n4-q-particles-09",
+          "ask": { "en": "Which sentence means \"I gave each child two sweets\"?", "zhHant": "哪一句的意思是『我給每個小孩各兩顆糖果』？" },
+          "options": [
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つずつあげました。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つもあげました。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つしかあげませんでした。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つほどあげました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ずつ shares the amount out: two for each child. も stresses that two is a lot, しか〜ない says two was not much, and ほど means \"about two\".",
+            "zhHant": "「ずつ」表示平均分配：每個小孩各兩顆。「も」強調兩顆很多，「しか〜ない」表示只有兩顆、很少，「ほど」是『大約兩顆』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "toka-demo",
+      "title": { "en": "Giving examples: とか and でも", "zhHant": "舉例：「とか」和「でも」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5, と gave a complete list and や gave a few examples. とか also gives examples, like や, but it belongs to conversation and is more flexible: it can follow verbs as well as nouns, and it often comes after the last item too: {休|やす}みの{日|ひ}は{掃除|そうじ}とか{洗濯|せんたく}とかをします \"On my days off I do things like cleaning and laundry\". In writing, use や instead.",
+            "zhHant": "N5 學過：「と」是完整列舉，「や」是舉出幾個例子。「とか」也是舉例，和「や」相似，但屬於口語，用法也比較靈活：除了名詞，也可以接在動詞後面，而且最後一項後面常常也加「とか」：「{休|やす}みの{日|ひ}は{掃除|そうじ}とか{洗濯|せんたく}とかをします」是『放假的時候會打掃、洗衣服之類的』。寫文章時要改用「や」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "でも after a noun gives one example to make a suggestion or an invitation sound light: お{茶|ちゃ}でも{飲|の}みませんか \"How about some tea or something?\" The speaker does not insist on tea; it is just one idea. This でも does not mean \"but\" or \"even\".",
+            "zhHant": "「でも」接在名詞後面，舉出一個例子，讓建議或邀約聽起來比較輕鬆：「お{茶|ちゃ}でも{飲|の}みませんか」是『要不要喝個茶什麼的？』。說話者並不堅持一定要喝茶，只是提出一個想法。這個「でも」不是『但是』，也不是『連……都』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "What it says", "zhHant": "意思" },
+            { "en": "Style", "zhHant": "語體" }
+          ],
+          "rows": [
+            ["と", "ペンとノートを{買|か}いました。", { "en": "a complete list: a pen and a notebook, nothing else", "zhHant": "完整列舉：只有筆和筆記本" }, { "en": "any style", "zhHant": "各種場合" }],
+            ["や", "ペンやノートを{買|か}いました。", { "en": "examples: pens, notebooks and so on", "zhHant": "舉例：筆、筆記本等等" }, { "en": "speech and writing", "zhHant": "口語、書面都可以" }],
+            ["とか", "ペンとかノートとか{買|か}ったよ。", { "en": "examples, said casually", "zhHant": "舉例，口語說法" }, { "en": "conversation", "zhHant": "口語" }],
+            ["でも", "{映画|えいが}でも{見|み}に{行|い}こうか。", { "en": "one light example in a suggestion", "zhHant": "在建議中輕輕舉一個例子" }, { "en": "conversation", "zhHant": "口語" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-10",
+          "ja": "{少|すこ}し{休|やす}みましょう。コーヒー（　）{飲|の}みませんか。",
+          "options": ["でも", "ずつ", "ばかり", "まで"],
+          "answer": 0,
+          "translation": { "en": "Let's take a little break. How about a coffee or something?", "zhHant": "我們休息一下吧。要不要喝個咖啡什麼的？" },
+          "explain": {
+            "en": "でも after a noun offers coffee as one light idea. ずつ means \"each\", ばかり \"nothing but\", and まで does not fit an invitation.",
+            "zhHant": "接在名詞後面的「でも」把咖啡當作一個輕鬆的提議。「ずつ」是『各、每』，「ばかり」是『光是』，「まで」放在邀約裡說不通。"
+          }
+        },
+        {
+          "id": "n4-q-particles-11",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{日曜日|にちようび}は、{掃除|そうじ}するとか{洗濯|せんたく}するとか、することがたくさんあるよ。",
+            "{日曜日|にちようび}は、{掃除|そうじ}するや{洗濯|せんたく}するや、することがたくさんあるよ。",
+            "{日曜日|にちようび}は、{掃除|そうじ}すると{洗濯|せんたく}すると、することがたくさんあるよ。"
+          ],
+          "answer": 0,
+          "translation": { "en": "On Sundays there's lots to do, like cleaning and doing the laundry.", "zhHant": "星期天要打掃、洗衣服什麼的，有很多事要做。" },
+          "explain": {
+            "en": "とか can follow verbs. や lists nouns only, and と after a verb means \"when\" or \"if\", which makes no sense here.",
+            "zhHant": "「とか」可以接在動詞後面。「や」只能列舉名詞；「と」接在動詞後面是『一……就』或『如果』的意思，在這裡說不通。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "about-according",
+      "title": { "en": "について, によると, によって", "zhHant": "「について」「によると」「によって」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some particles are made of に and a verb form, and work as one unit. Three are common at N4. について means \"about\": what you talk, think, write or ask about. によると means \"according to\" and names where information comes from; the sentence often ends in そうです (\"I hear\"). によって names the person who made or did something in a passive sentence: \"by\".",
+            "zhHant": "有些助詞是由「に」和動詞的形態組合而成，當作一個單位使用。N4 常見的有三個：「について」是『關於』，表示說、想、寫或問的內容；「によると」是『根據』，說明消息的來源，句尾常接「そうです」（聽說）；「によって」用在被動句裡，表示做出某件事的人，相當於『由』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["について", "{日本|にほん}の{歴史|れきし}について{調|しら}べています。", { "en": "I'm looking into Japanese history.", "zhHant": "我在查關於日本歷史的資料。" }],
+            ["についての", "これは{台湾|たいわん}の{料理|りょうり}についての{本|ほん}です。", { "en": "This is a book about Taiwanese food. (before a noun: についての)", "zhHant": "這是一本關於台灣料理的書。（接名詞時用「についての」）" }],
+            ["によると", "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}だそうです。", { "en": "According to the weather forecast, it will snow tomorrow.", "zhHant": "根據氣象預報，明天會下雪。" }],
+            ["によって", "この{家|いえ}は{祖父|そふ}によって{建|た}てられました。", { "en": "This house was built by my grandfather.", "zhHant": "這棟房子是我祖父蓋的。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "によって is mostly used for things that are made, found or built, such as books, buildings and inventions. In everyday passive sentences, such as being scolded or praised, the person takes に: {先生|せんせい}に{叱|しか}られました \"I was told off by the teacher\".",
+            "zhHant": "「によって」主要用在書、建築物、發明這類被做出來、被發現或被建造的東西。日常的被動句，例如被罵、被稱讚，做動作的人用「に」：「{先生|せんせい}に{叱|しか}られました」是『被老師罵了』。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-12",
+          "ja": "{天気予報|てんきよほう}（　）、{午後|ごご}から{雨|あめ}が{降|ふ}るそうです。",
+          "options": ["によると", "について", "によって"],
+          "answer": 0,
+          "translation": { "en": "According to the weather forecast, it will rain from the afternoon.", "zhHant": "根據氣象預報，下午開始會下雨。" },
+          "explain": {
+            "en": "The forecast is where the information comes from, and the sentence ends in そうです, so によると. について would make the forecast the subject of a talk, and によって marks who made something in a passive sentence.",
+            "zhHant": "氣象預報是消息的來源，句尾又是「そうです」，所以用「によると」。「について」會變成以氣象預報為談論的內容；「によって」是被動句中表示做出某物的人。"
+          }
+        },
+        {
+          "id": "n4-q-particles-13",
+          "ja": "{明日|あした}の{会議|かいぎ}では、{旅行|りょこう}の{計画|けいかく}（　）{話|はな}します。",
+          "options": ["について", "によると", "によって", "までに"],
+          "answer": 0,
+          "translation": { "en": "At tomorrow's meeting we'll talk about the travel plan.", "zhHant": "明天的會議要討論旅行的計畫。" },
+          "explain": {
+            "en": "The plan is what you will talk about, so について. によると names a source of information, によって the maker in a passive sentence, and までに a deadline.",
+            "zhHant": "旅行計畫是要談的內容，所以用「について」。「によると」表示消息來源，「によって」表示被動句中做出某物的人，「までに」表示期限。"
+          }
+        },
+        {
+          "id": "n4-q-particles-14",
+          "ja": "この{橋|はし}は{百年前|ひゃくねんまえ}に{町|まち}の{人|ひと}たち（　）{作|つく}られました。",
+          "options": ["によって", "について", "によると", "ずつ"],
+          "answer": 0,
+          "translation": { "en": "This bridge was built by the people of the town a hundred years ago.", "zhHant": "這座橋是一百年前由鎮上的人建造的。" },
+          "explain": {
+            "en": "The sentence is passive ({作|つく}られました) and talks about something that was built, so the makers take によって. について means \"about\", によると \"according to\", and ずつ \"each\".",
+            "zhHant": "這是被動句（「{作|つく}られました」），談的是被建造出來的東西，所以建造的人用「によって」。「について」是『關於』，「によると」是『根據』，「ずつ」是『各、每』。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "topic": "confusables",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "more-same-sound",
+      "title": { "en": "More words that sound the same", "zhHant": "更多同音異義詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met pairs such as {暑|あつ}い and {熱|あつ}い. N4 adds more words that share a sound but are written with different kanji. In speech the context tells them apart, so learn each with a typical phrase; in writing, choose the kanji by the meaning.",
+            "zhHant": "N5 學過「{暑|あつ}い」和「{熱|あつ}い」這樣的組合。N4 又多了一些讀音相同、漢字不同的詞。說話時靠上下文分辨，所以要連同常用的說法一起記；寫字時則要依照意思選漢字。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常用說法" }
+          ],
+          "rows": [
+            ["{暖|あたた}かい", { "en": "warm (air, weather, a room)", "zhHant": "暖和（空氣、天氣、房間）" }, "{暖|あたた}かい{部屋|へや}"],
+            [
+              "{温|あたた}かい",
+              { "en": "warm (to the touch, food, drinks, a person's heart)", "zhHant": "溫熱（摸得到的東西、食物、飲料、人心）" },
+              "{温|あたた}かいスープ"
+            ],
+            ["{治|なお}る", { "en": "to get better (an illness, an injury)", "zhHant": "（病、傷）痊癒" }, "{風邪|かぜ}が{治|なお}る"],
+            ["{直|なお}る", { "en": "to be fixed, to be repaired", "zhHant": "（東西）修好" }, "パソコンが{直|なお}る"],
+            ["{止|と}まる", { "en": "to stop", "zhHant": "停止、停下" }, "バスが{止|と}まる"],
+            ["{泊|と}まる", { "en": "to stay the night", "zhHant": "住宿、過夜" }, "ホテルに{泊|と}まる"],
+            ["{変|か}わる", { "en": "to change", "zhHant": "改變、變化" }, "{天気|てんき}が{変|か}わる"],
+            ["{代|か}わる", { "en": "to take someone's place", "zhHant": "代替、替換" }, "{電話|でんわ}を{代|か}わる"],
+            ["{引|ひ}く", { "en": "to pull; to draw (a line)", "zhHant": "拉；畫（線）" }, "ドアを{引|ひ}く"],
+            ["{弾|ひ}く", { "en": "to play (the piano, the guitar and similar instruments)", "zhHant": "彈奏（鋼琴、吉他等樂器）" }, "ピアノを{弾|ひ}く"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Some tips. {暖|あたた}かい is for air and weather, and {温|あたた}かい for things you touch, food and drink, and a warm heart: the same split as {暑|あつ}い and {熱|あつ}い. {治|なお}る is for the body and {直|なお}る for things; their transitive partners are {治|なお}す and {直|なお}す. A bus {止|と}まる at a stop, but you {泊|と}まる at a hotel for the night. {弾|ひ}く is only for playing instruments with strings or keys; catching a cold is written {風邪|かぜ}をひく or {風邪|かぜ}を{引|ひ}く.",
+            "zhHant": "幾個小訣竅。「{暖|あたた}かい」用在空氣和天氣，「{温|あたた}かい」用在摸得到的東西、食物、飲料，以及溫暖的人心，和「{暑|あつ}い」「{熱|あつ}い」的分法一樣。「{治|なお}る」用在身體，「{直|なお}る」用在東西，對應的他動詞是「{治|なお}す」和「{直|なお}す」。公車在站牌「{止|と}まる」，人在飯店過夜則是「{泊|と}まる」。「{弾|ひ}く」只用在彈奏有弦或有鍵盤的樂器；感冒則寫成「{風邪|かぜ}をひく」或「{風邪|かぜ}を{引|ひ}く」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{風邪|かぜ}はもう{治|なお}りましたか。", "en": "Has your cold got better?", "zhHant": "感冒好了嗎？" },
+            { "ja": "{壊|こわ}れたパソコンが{直|なお}りました。", "en": "My broken computer has been fixed.", "zhHant": "壞掉的電腦修好了。" },
+            {
+              "ja": "{次|つぎ}の{駅|えき}には{急行|きゅうこう}は{止|と}まりません。",
+              "en": "Express trains don't stop at the next station.",
+              "zhHant": "快車不停下一站。"
+            },
+            {
+              "ja": "{少々|しょうしょう}お{待|ま}ちください。{田中|たなか}に{代|か}わります。",
+              "en": "One moment, please. I'll put Tanaka on.",
+              "zhHant": "請稍等，我請田中來聽。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-01",
+          "ja": "{寒|さむ}い{日|ひ}は、（　）スープが{飲|の}みたいです。",
+          "options": ["{暖|あたた}かい", "{温|あたた}かい", "{暑|あつ}い", "{厚|あつ}い"],
+          "answer": 1,
+          "translation": { "en": "On cold days I want to have some warm soup.", "zhHant": "冷天就想喝熱湯。" },
+          "explain": {
+            "en": "Soup is something you eat and touch, so it is {温|あたた}かい. {暖|あたた}かい is for air and weather, {暑|あつ}い for hot weather, and {厚|あつ}い means thick.",
+            "zhHant": "湯是吃進嘴裡、摸得到的東西，所以用「{温|あたた}かい」。「{暖|あたた}かい」用在空氣和天氣，「{暑|あつ}い」是天氣熱，「{厚|あつ}い」是厚。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-02",
+          "ja": "{先週|せんしゅう}{壊|こわ}れた{時計|とけい}が、やっと（　）。",
+          "options": ["{治|なお}りました", "{泊|と}まりました", "{直|なお}りました", "{代|か}わりました"],
+          "answer": 2,
+          "translation": { "en": "The watch that broke last week has finally been fixed.", "zhHant": "上星期壞掉的手錶終於修好了。" },
+          "explain": {
+            "en": "A watch is a thing, so it {直|なお}る when it is repaired. {治|なお}る is for getting better from an illness or injury, {泊|と}まる is staying the night and {代|か}わる is taking someone's place.",
+            "zhHant": "手錶是東西，修好用「{直|なお}る」。「{治|なお}る」是病或傷痊癒，「{泊|と}まる」是過夜，「{代|か}わる」是代替。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-03",
+          "ja": "{京都|きょうと}{旅行|りょこう}では、{古|ふる}い{旅館|りょかん}に{二晩|ふたばん}（　）。",
+          "options": ["{止|と}まりました", "{泊|と}まりました", "{変|か}わりました", "{代|か}わりました"],
+          "answer": 1,
+          "translation": { "en": "On the trip to Kyoto, we stayed two nights at an old inn.", "zhHant": "去京都旅行時，我們在一家老旅館住了兩晚。" },
+          "explain": {
+            "en": "Spending the night somewhere is {泊|と}まる. {止|と}まる sounds the same but means to stop, which does not go with {二晩|ふたばん}.",
+            "zhHant": "在某處過夜是「{泊|と}まる」。「{止|と}まる」發音一樣，但意思是停下來，不能和「{二晩|ふたばん}」搭配。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanji-families",
+      "title": { "en": "Kanji built from the same parts", "zhHant": "由相同部件組成的漢字" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many N4 kanji share a part, so they look alike. The part that tells you the meaning is often on the left, while the shared part on the right often hints at the sound. When two kanji look alike, look at the left side first.",
+            "zhHant": "很多 N4 漢字有相同的部件，所以看起來很像。表示意思的部件常常在左邊，右邊相同的部件則常常和讀音有關。兩個漢字很像的時候，先看左邊。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Kanji", "zhHant": "漢字" },
+            { "en": "How to tell them apart", "zhHant": "怎麼分辨" }
+          ],
+          "rows": [
+            [
+              "{時間|じかん}／{持|も}つ／{待|ま}つ／{特|とく}に",
+              {
+                "en": "All four have {寺|てら} on the right. The left side gives the meaning: the sun ({日|ひ}) for time in {時|じ}, a hand ({扌|てへん}) for holding in {持|も}つ, the \"going\" radical ({彳|ぎょうにんべん}) for waiting in {待|ま}つ, and a cow ({牜|うしへん}) in {特|とく}.",
+                "zhHant": "四個字右邊都是「{寺|てら}」，左邊決定意思：「{時|じ}」是表示時間的日字旁「{日|ひ}」，「{持|も}つ」（拿）是提手旁「{扌|てへん}」，「{待|ま}つ」（等）是雙人旁「{彳|ぎょうにんべん}」，「{特|とく}」是牛字旁「{牜|うしへん}」。"
+              }
+            ],
+            [
+              "{体|からだ}／{休|やす}む",
+              {
+                "en": "Both are a person ({亻|にんべん}) next to something. {体|からだ} (body) has {本|ほん} and {休|やす}む (rest) has {木|き}: the only difference is the short line near the bottom of {本|ほん}.",
+                "zhHant": "兩個字都是人字旁「{亻|にんべん}」加上另一個部件。「{体|からだ}」（身體）右邊是「{本|ほん}」，「{休|やす}む」（休息）右邊是「{木|き}」，差別只在「{本|ほん}」下面那一短橫。「{体|からだ}」相當於中文正體字的『體』，要特別記住這個寫法。"
+              }
+            ],
+            [
+              "{動|うご}く／{働|はたら}く",
+              {
+                "en": "{働|はたら}く (work) is {動|うご}く (move) with a person ({亻|にんべん}) in front: a person who moves is working. This kanji was made in Japan and is not used in Chinese.",
+                "zhHant": "「{働|はたら}く」（工作）就是在「{動|うご}く」（動）的前面加上人字旁「{亻|にんべん}」：人在動，就是在工作。這個字是日本自創的漢字，中文不用。"
+              }
+            ],
+            [
+              "{冬|ふゆ}／{終|お}わる",
+              {
+                "en": "{終|お}わる (end) is {冬|ふゆ} (winter) with a thread ({糸|いとへん}) on the left. To remember it, think of winter as the end of the year.",
+                "zhHant": "「{終|お}わる」（結束）是在「{冬|ふゆ}」（冬天）左邊加上絞絲旁「{糸|いとへん}」。可以記成：冬天是一年的結束。"
+              }
+            ],
+            [
+              "{料理|りょうり}／{科学|かがく}",
+              {
+                "en": "Both have {斗|と} on the right. {料|りょう} has rice ({米|こめ}) on the left, which starts with two short strokes at the top; {科|か} has the grain plant ({禾|のぎへん}), which starts with a single slanting stroke.",
+                "zhHant": "兩個字右邊都是「{斗|と}」。「{料|りょう}」左邊是米字旁「{米|こめ}」，上面是兩個短筆畫；「{科|か}」左邊是禾字旁「{禾|のぎへん}」，上面只有一撇。"
+              }
+            ],
+            [
+              "{場所|ばしょ}／お{湯|ゆ}",
+              {
+                "en": "Both have the same right side. {場|ば} (place) has earth ({土|つちへん}) on the left, and {湯|ゆ} (hot water) has water ({氵|さんずい}).",
+                "zhHant": "兩個字右邊相同。「{場|ば}」（場所）左邊是土字旁「{土|つちへん}」，「{湯|ゆ}」（熱水）左邊是三點水「{氵|さんずい}」。"
+              }
+            ],
+            [
+              "{短|みじか}い／{知|し}る",
+              {
+                "en": "Both have an arrow ({矢|や}) on the left. {短|みじか}い (short) has {豆|まめ} (bean) on the right, and {知|し}る (know) has {口|くち} (mouth).",
+                "zhHant": "兩個字左邊都是「{矢|や}」（箭）。「{短|みじか}い」（短）右邊是「{豆|まめ}」，「{知|し}る」（知道）右邊是「{口|くち}」。"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-04",
+          "ask": { "en": "What is on the left side of {待|ま}つ (to wait)?", "zhHant": "「{待|ま}つ」（等待）的左邊是什麼部件？" },
+          "options": [
+            { "en": "{扌|てへん}, a hand", "zhHant": "提手旁「{扌|てへん}」" },
+            { "en": "{日|ひ}, the sun", "zhHant": "日字旁「{日|ひ}」" },
+            { "en": "{彳|ぎょうにんべん}, the \"going\" radical", "zhHant": "雙人旁「{彳|ぎょうにんべん}」" },
+            { "en": "{牜|うしへん}, a cow", "zhHant": "牛字旁「{牜|うしへん}」" }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "{待|ま}つ has {彳|ぎょうにんべん} on the left. A hand ({扌|てへん}) makes {持|も}つ (hold), the sun makes {時|じ} (time) and a cow makes {特|とく}.",
+            "zhHant": "「{待|ま}つ」左邊是雙人旁「{彳|ぎょうにんべん}」。提手旁「{扌|てへん}」是「{持|も}つ」（拿），日字旁是「{時|じ}」（時間），牛字旁是「{特|とく}」。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-05",
+          "ask": {
+            "en": "{働|はたら}く (to work) is {動|うご}く (to move) plus which part?",
+            "zhHant": "「{働|はたら}く」（工作）是「{動|うご}く」（動）再加上哪一個部件？"
+          },
+          "options": [
+            { "en": "{亻|にんべん}, a person", "zhHant": "人字旁「{亻|にんべん}」" },
+            { "en": "{氵|さんずい}, water", "zhHant": "三點水「{氵|さんずい}」" },
+            { "en": "{糸|いとへん}, a thread", "zhHant": "絞絲旁「{糸|いとへん}」" },
+            { "en": "{扌|てへん}, a hand", "zhHant": "提手旁「{扌|てへん}」" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A person ({亻|にんべん}) who moves ({動|うご}く) is working: {働|はたら}く. This kanji was made in Japan, so you will not find it in Chinese.",
+            "zhHant": "人「{亻|にんべん}」在動「{動|うご}く」，就是在工作：「{働|はたら}く」。這個字是日本自創的，中文裡沒有。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "meet-see-think",
+      "title": { "en": "More verbs with similar meanings", "zhHant": "更多意思相近的動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{会|あ}う is to meet a person: you come together and usually talk. If you only saw someone, perhaps from far away, use {見|み}る: {駅|えき}で{田中|たなか}さんを{見|み}ました. {会|あ}う takes に for the person, and {見|み}る takes を.",
+            "zhHant": "「{会|あ}う」是和人見面，通常會說話。如果只是看到某人，例如遠遠看見，就用「{見|み}る」：「{駅|えき}で{田中|たなか}さんを{見|み}ました」。「{会|あ}う」的對象用「に」，「{見|み}る」用「を」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{思|おも}う is a feeling, an opinion or a guess; {考|かんが}える is thinking something through, step by step. Give opinions with 〜と{思|おも}います, but use {考|かんが}える for a problem or a plan you have to work out. {寝|ね}る is going to bed or lying down, and {眠|ねむ}る is actually being asleep, so you can say {寝|ね}ましたが、{眠|ねむ}れませんでした. Finally, people and vehicles {着|つ}く (arrive), while {届|とど}く is for things such as letters and parcels reaching the person they were sent to.",
+            "zhHant": "「{思|おも}う」是感覺、意見或推測；「{考|かんが}える」是一步一步仔細思考。表達意見用「〜と{思|おも}います」，需要好好想的問題或計畫則用「{考|かんが}える」。「{寝|ね}る」是上床睡覺或躺下，「{眠|ねむ}る」是真正睡著，所以可以說「{寝|ね}ましたが、{眠|ねむ}れませんでした」。最後，人和交通工具抵達用「{着|つ}く」，信件、包裹等東西送到收件人手上則用「{届|とど}く」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常用說法" }
+          ],
+          "rows": [
+            ["{会|あ}う", { "en": "to meet (a person)", "zhHant": "見面" }, "{友達|ともだち}に{会|あ}う"],
+            ["{見|み}る", { "en": "to see, to look at", "zhHant": "看、看到" }, "{駅|えき}で{先生|せんせい}を{見|み}る"],
+            ["{思|おも}う", { "en": "to think, to feel (an opinion, a guess)", "zhHant": "覺得、認為（意見、推測）" }, "{明日|あした}は{晴|は}れると{思|おも}う"],
+            ["{考|かんが}える", { "en": "to think about, to consider", "zhHant": "思考、考慮" }, "{将来|しょうらい}のことを{考|かんが}える"],
+            ["{寝|ね}る", { "en": "to go to bed; to lie down", "zhHant": "上床睡覺；躺下" }, "11{時|じ}に{寝|ね}る"],
+            ["{眠|ねむ}る", { "en": "to sleep, to be asleep", "zhHant": "睡著" }, "ぐっすり{眠|ねむ}る"],
+            ["{着|つ}く", { "en": "to arrive (people, vehicles)", "zhHant": "抵達（人、交通工具）" }, "{駅|えき}に{着|つ}く"],
+            ["{届|とど}く", { "en": "to be delivered, to reach someone (things)", "zhHant": "送達（東西）" }, "{荷物|にもつ}が{届|とど}く"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{昨日|きのう}、{駅|えき}で{先生|せんせい}を{見|み}ましたが、{遠|とお}くて{話|はな}せませんでした。",
+              "en": "I saw my teacher at the station yesterday, but she was too far away to talk to.",
+              "zhHant": "昨天在車站看到老師，可是距離太遠，沒辦法說話。"
+            },
+            {
+              "ja": "{週末|しゅうまつ}、{久|ひさ}しぶりに{祖母|そぼ}に{会|あ}いました。",
+              "en": "At the weekend I saw my grandmother for the first time in a while.",
+              "zhHant": "週末我去見了好久不見的奶奶。"
+            },
+            {
+              "ja": "{将来|しょうらい}のことをよく{考|かんが}えてから、{大学|だいがく}を{選|えら}びます。",
+              "en": "I'll think carefully about my future before I choose a university.",
+              "zhHant": "我要好好想想將來，再選擇大學。"
+            },
+            { "ja": "{赤|あか}ちゃんがやっと{眠|ねむ}りました。", "en": "The baby has finally fallen asleep.", "zhHant": "小寶寶終於睡著了。" },
+            {
+              "ja": "{昨日|きのう}{出|だ}した{手紙|てがみ}は、もう{届|とど}きましたか。",
+              "en": "Has the letter I sent yesterday arrived yet?",
+              "zhHant": "昨天寄的信已經送到了嗎？"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-06",
+          "ja": "{昨日|きのう}、{久|ひさ}しぶりに{高校|こうこう}の{友達|ともだち}に（　）。{一緒|いっしょ}にお{茶|ちゃ}を{飲|の}みました。",
+          "options": ["{見|み}ました", "{会|あ}いました", "{見|み}せました", "{思|おも}いました"],
+          "answer": 1,
+          "translation": {
+            "en": "Yesterday I met a friend from high school for the first time in ages. We had tea together.",
+            "zhHant": "昨天我和好久不見的高中朋友見面，一起喝了茶。"
+          },
+          "explain": {
+            "en": "You met and talked, so it is {会|あ}う, which takes に for the person. {見|み}る would mean you only saw your friend, and it takes を, not に.",
+            "zhHant": "兩個人見了面、還一起喝茶，所以用「{会|あ}う」，對象用「に」。「{見|み}る」只是看到而已，而且要用「を」，不能用「に」。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-07",
+          "ja": "この{問題|もんだい}は{難|むずか}しいので、もう{少|すこ}し（　）から{答|こた}えます。",
+          "options": ["{思|おも}って", "{届|とど}いて", "{会|あ}って", "{考|かんが}えて"],
+          "answer": 3,
+          "translation": {
+            "en": "This question is difficult, so I'll think about it a bit more before I answer.",
+            "zhHant": "這個問題很難，我再想一下才回答。"
+          },
+          "explain": {
+            "en": "Working a problem out step by step is {考|かんが}える. {思|おも}う is for a feeling or an opinion, so it does not fit \"think a bit more before answering\". {届|とど}く and {会|あ}う make no sense here.",
+            "zhHant": "一步一步想出問題的答案是「{考|かんが}える」。「{思|おも}う」是感覺或意見，不適合『再想一下才回答』的情況。「{届|とど}く」和「{会|あ}う」在這裡意思不通。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-08",
+          "ja": "{昨夜|ゆうべ}は11{時|じ}に（　）が、{暑|あつ}くてなかなか{眠|ねむ}れませんでした。",
+          "options": ["{寝|ね}ました", "{眠|ねむ}りました", "{思|おも}いました", "{考|かんが}えました"],
+          "answer": 0,
+          "translation": {
+            "en": "Last night I went to bed at eleven, but it was so hot that I couldn't get to sleep.",
+            "zhHant": "昨晚十一點就上床了，可是太熱，一直睡不著。"
+          },
+          "explain": {
+            "en": "{寝|ね}る is going to bed, which you can do without falling asleep. {眠|ねむ}りました would mean you were asleep, which contradicts {眠|ねむ}れませんでした.",
+            "zhHant": "「{寝|ね}る」是上床睡覺，上了床不一定睡得著。「{眠|ねむ}りました」是已經睡著，和後面的「{眠|ねむ}れませんでした」矛盾。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-09",
+          "ask": { "en": "Which sentence is natural?", "zhHant": "哪一個句子是自然的？" },
+          "options": [
+            "{電車|でんしゃ}が{駅|えき}に{届|とど}きました。",
+            "{母|はは}が{空港|くうこう}に{届|とど}きました。",
+            "{注文|ちゅうもん}した{本|ほん}が{届|とど}きました。",
+            "{田中|たなか}さんが{手紙|てがみ}に{会|あ}いました。"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "{届|とど}く is for things that are delivered, such as a book you ordered. Trains and people {着|つ}く: {電車|でんしゃ}が{駅|えき}に{着|つ}く, {母|はは}が{空港|くうこう}に{着|つ}く. You can only {会|あ}う a person, not a letter.",
+            "zhHant": "「{届|とど}く」用在送達的東西，例如訂購的書。電車和人抵達要用「{着|つ}く」：「{電車|でんしゃ}が{駅|えき}に{着|つ}く」「{母|はは}が{空港|くうこう}に{着|つ}く」。「{会|あ}う」的對象只能是人，不能是信。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mieru-or-mirareru",
+      "title": {
+        "en": "{見|み}える or {見|み}られる, {聞|き}こえる or {聞|き}ける",
+        "zhHant": "「{見|み}える」還是「{見|み}られる」、「{聞|き}こえる」還是「{聞|き}ける」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{見|み}える and {聞|き}こえる mean that something reaches your eyes or ears by itself, whether you try or not. {見|み}られる and {聞|き}ける are the potential forms of {見|み}る and {聞|き}く: you are able to see or hear something because there is a chance or a way to do it. With all four, what you see or hear takes が.",
+            "zhHant": "「{見|み}える」「{聞|き}こえる」是東西自然進入眼睛或耳朵，不管你想不想看、想不想聽。「{見|み}られる」「{聞|き}ける」則是「{見|み}る」「{聞|き}く」的可能形，表示因為有機會或有方法，所以能看、能聽。這四個詞前面，看到或聽到的東西都用「が」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            ["{見|み}える", { "en": "to be visible; can be seen (naturally)", "zhHant": "看得見（自然映入眼簾）" }, "{窓|まど}から{山|やま}が{見|み}える"],
+            [
+              "{見|み}られる",
+              { "en": "can see, can watch (there is a chance or a way)", "zhHant": "能看到（有機會、有方法）" },
+              "{動物園|どうぶつえん}でパンダが{見|み}られる"
+            ],
+            [
+              "{聞|き}こえる",
+              { "en": "to be audible; can be heard (naturally)", "zhHant": "聽得見（聲音自然傳進耳朵）" },
+              "{隣|となり}の{部屋|へや}から{音|おと}が{聞|き}こえる"
+            ],
+            ["{聞|き}ける", { "en": "can listen to (there is a chance or a way)", "zhHant": "能聽到（有機會、有方法）" }, "ネットでラジオが{聞|き}ける"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Ask yourself what makes it possible. If it is simply your eyes and ears, or the view or sound itself, use {見|み}える or {聞|き}こえる. If a place, a time or a service gives you the chance, use {見|み}られる or {聞|き}ける.",
+            "zhHant": "想想看是什麼讓你看得到、聽得到。如果只是眼睛耳朵自然接收到，或是景色、聲音本身就在那裡，用「{見|み}える」「{聞|き}こえる」；如果是某個地點、時間或服務提供了機會，就用「{見|み}られる」「{聞|き}ける」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{天気|てんき}がいい{日|ひ}は、ここから{富士山|ふじさん}が{見|み}えます。",
+              "en": "On clear days you can see Mount Fuji from here.",
+              "zhHant": "天氣好的日子，從這裡看得到富士山。"
+            },
+            {
+              "ja": "{日本|にほん}でも、{台湾|たいわん}のドラマが{見|み}られますか。",
+              "en": "Can you watch Taiwanese dramas in Japan too?",
+              "zhHant": "在日本也看得到台灣的連續劇嗎？"
+            },
+            {
+              "ja": "すみません、よく{聞|き}こえません。もう{少|すこ}し{大|おお}きい{声|こえ}でお{願|ねが}いします。",
+              "en": "Sorry, I can't hear you well. Could you speak a little louder?",
+              "zhHant": "不好意思，聽不太清楚，請再大聲一點。"
+            },
+            {
+              "ja": "このラジオ{番組|ばんぐみ}は、インターネットでも{聞|き}けます。",
+              "en": "You can also listen to this radio programme online.",
+              "zhHant": "這個廣播節目在網路上也聽得到。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-10",
+          "ja": "{隣|となり}の{部屋|へや}から{子供|こども}の{泣|な}き{声|ごえ}が（　）。",
+          "options": ["{聞|き}けます", "{聞|き}きます", "{聞|き}こえます", "{聞|き}かせます"],
+          "answer": 2,
+          "translation": { "en": "I can hear a child crying in the next room.", "zhHant": "聽得到隔壁房間傳來小孩的哭聲。" },
+          "explain": {
+            "en": "The crying reaches your ears whether you want it to or not, so use {聞|き}こえる. {聞|き}ける means you are able to listen because there is a chance or a way, which does not fit a sound you did not choose to hear.",
+            "zhHant": "哭聲是自然傳進耳朵的，不管你想不想聽，所以用「{聞|き}こえる」。「{聞|き}ける」是因為有機會或方法而能聽，不適合用在自己並沒有選擇要聽的聲音。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-11",
+          "ja": "この{映画|えいが}は、{来月|らいげつ}から{日本|にほん}の{映画館|えいがかん}で（　）。",
+          "options": ["{見|み}えます", "{見|み}られます", "{見|み}せます", "{見|み}えません"],
+          "answer": 1,
+          "translation": {
+            "en": "You'll be able to see this film in Japanese cinemas from next month.",
+            "zhHant": "這部電影下個月起可以在日本的電影院看到。"
+          },
+          "explain": {
+            "en": "The cinemas give you the chance to see the film, so use the potential form {見|み}られる. {見|み}える is for something that comes into view by itself, such as a mountain seen from a window.",
+            "zhHant": "是電影院提供了看這部電影的機會，所以用可能形「{見|み}られる」。「{見|み}える」用在自然映入眼簾的東西，例如從窗戶看到的山。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-limits",
+      "title": {
+        "en": "まで or までに, {間|あいだ} or {間|あいだ}に, {中|ちゅう} or {中|じゅう}",
+        "zhHant": "「まで」和「までに」、「{間|あいだ}」和「{間|あいだ}に」、「{中|ちゅう}」和「{中|じゅう}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "まで marks the end of something that goes on until that time: you keep doing it up to then. までに marks a deadline: the action happens once, at some point before that time. {間|あいだ} and {間|あいだ}に split in the same way: {間|あいだ} is all through a period, and {間|あいだ}に is at some point within it.",
+            "zhHant": "「まで」表示持續的動作到那個時間為止：一直做到那時候。「までに」表示期限：動作在那個時間之前的某個時候完成一次。「{間|あいだ}」和「{間|あいだ}に」也是同樣的分法：「{間|あいだ}」是整段期間一直，「{間|あいだ}に」是在那段期間內的某個時候。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pattern", "zhHant": "句型" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["〜まで", { "en": "until (the action goes on up to then)", "zhHant": "到…為止（動作持續到那時）" }, "5{時|じ}までここで{待|ま}っています。"],
+            ["〜までに", { "en": "by (a deadline; done once before then)", "zhHant": "在…之前（期限，在那之前完成）" }, "5{時|じ}までに{帰|かえ}ります。"],
+            [
+              "〜{間|あいだ}",
+              { "en": "all through (a period)", "zhHant": "在…的整段期間" },
+              "{母|はは}が{寝|ね}ている{間|あいだ}、テレビを{見|み}ていました。"
+            ],
+            [
+              "〜{間|あいだ}に",
+              { "en": "at some point during (a period)", "zhHant": "在…期間內的某個時候" },
+              "{母|はは}が{寝|ね}ている{間|あいだ}に、{部屋|へや}を{掃除|そうじ}しました。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{中|ちゅう} and {中|じゅう} after a word are written the same but mean different things. Read ちゅう, it means \"in the middle of\" an activity, or \"within\" a period: the activity is going on now, or something will happen before the period ends. Read じゅう, it means \"all through\" a time or \"all over\" a place.",
+            "zhHant": "接在詞後面的「{中|ちゅう}」和「{中|じゅう}」寫法一樣，意思卻不同。讀「ちゅう」時，表示『正在做某件事』或『在某段期間內』：活動正在進行，或是事情會在那段期間結束前發生。讀「じゅう」時，表示『整段時間』或『整個地方』。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "{授業中|じゅぎょうちゅう}", "meaning": { "en": "during class, while a lesson is going on", "zhHant": "上課中" } },
+            { "ja": "{電話中|でんわちゅう}", "meaning": { "en": "on the phone (right now)", "zhHant": "正在講電話" } },
+            { "ja": "{午前中|ごぜんちゅう}", "meaning": { "en": "during the morning, some time before noon", "zhHant": "上午之內" } },
+            { "ja": "{今週中|こんしゅうちゅう}", "meaning": { "en": "some time this week, by the end of this week", "zhHant": "這個星期之內" } },
+            {
+              "ja": "{今日中|きょうじゅう}",
+              "meaning": { "en": "by the end of today", "zhHant": "今天之內" },
+              "note": {
+                "en": "An exception to remember: it means \"within\", but it is usually read じゅう.",
+                "zhHant": "要記住的例外：意思是『之內』，但通常讀「じゅう」。"
+              }
+            },
+            { "ja": "{一日中|いちにちじゅう}", "meaning": { "en": "all day long", "zhHant": "一整天" } },
+            { "ja": "{一年中|いちねんじゅう}", "meaning": { "en": "all year round", "zhHant": "一年到頭" } },
+            { "ja": "{世界中|せかいじゅう}", "meaning": { "en": "all over the world", "zhHant": "全世界" } },
+            { "ja": "{家中|いえじゅう}", "meaning": { "en": "all over the house", "zhHant": "整個家裡" } }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{毎日|まいにち}、{夜|よる}10{時|じ}までアルバイトをしています。",
+              "en": "I work at my part-time job until ten every night.",
+              "zhHant": "我每天打工到晚上十點。"
+            },
+            {
+              "ja": "この{本|ほん}は{来週|らいしゅう}の{月曜日|げつようび}までに{返|かえ}してください。",
+              "en": "Please return this book by next Monday.",
+              "zhHant": "這本書請在下星期一之前歸還。"
+            },
+            {
+              "ja": "{授業中|じゅぎょうちゅう}は、スマホを{使|つか}わないでください。",
+              "en": "Please don't use your phone during class.",
+              "zhHant": "上課時請不要使用手機。"
+            },
+            {
+              "ja": "{昨日|きのう}は{一日中|いちにちじゅう}{雨|あめ}が{降|ふ}っていました。",
+              "en": "Yesterday it rained all day long.",
+              "zhHant": "昨天下了一整天的雨。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-confusables-12",
+          "ja": "この{宿題|しゅくだい}は{金曜日|きんようび}の5{時|じ}（　）{出|だ}してください。",
+          "options": ["まで", "の{間|あいだ}", "までに", "{中|ちゅう}"],
+          "answer": 2,
+          "translation": { "en": "Please hand in this homework by five o'clock on Friday.", "zhHant": "這份作業請在星期五五點之前交。" },
+          "explain": {
+            "en": "Handing in homework happens once, before a deadline, so use までに. まで would mean you keep handing it in until five, and {間|あいだ} and {中|ちゅう} cannot follow a point in time such as 5{時|じ}.",
+            "zhHant": "交作業是在期限前做一次的動作，所以用「までに」。「まで」會變成一直交到五點為止；「{間|あいだ}」和「{中|ちゅう}」不能接在「5{時|じ}」這種時間點後面。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-13",
+          "ja": "{母|はは}が{買|か}い{物|もの}に{行|い}っている（　）、{部屋|へや}を{掃除|そうじ}しておきました。",
+          "options": ["{間|あいだ}", "まで", "{間|あいだ}に", "{中|じゅう}"],
+          "answer": 2,
+          "translation": {
+            "en": "While my mother was out shopping, I cleaned the room.",
+            "zhHant": "趁媽媽出去買東西的時候，我先把房間打掃好了。"
+          },
+          "explain": {
+            "en": "Cleaning the room was done and finished at some point while she was out, so use {間|あいだ}に. {間|あいだ} needs an action that lasts the whole time, such as テレビを{見|み}ていました, and まで and {中|じゅう} do not follow 〜ている here.",
+            "zhHant": "打掃是在媽媽出門期間的某個時候做完的，所以用「{間|あいだ}に」。「{間|あいだ}」後面要接持續整段時間的動作，例如「テレビを{見|み}ていました」；「まで」和「{中|じゅう}」在這裡不能接在「〜ている」後面。"
+          }
+        },
+        {
+          "id": "n4-q-confusables-14",
+          "ask": {
+            "en": "On the phone you hear {課長|かちょう}は{今|いま}、{会議中|かいぎちゅう}です。 What does this mean?",
+            "zhHant": "電話裡對方說「{課長|かちょう}は{今|いま}、{会議中|かいぎちゅう}です。」這是什麼意思？"
+          },
+          "options": [
+            { "en": "The section chief has meetings all day every day.", "zhHant": "課長每天整天都在開會。" },
+            { "en": "The section chief is in a meeting right now.", "zhHant": "課長現在正在開會。" },
+            { "en": "The meeting room is in the middle of the building.", "zhHant": "會議室在大樓的正中間。" },
+            { "en": "The section chief will be in a meeting later.", "zhHant": "課長等一下要開會。" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "Read ちゅう, {中|ちゅう} means an activity is going on now: {会議中|かいぎちゅう} is \"in a meeting\". Meetings all day would be {一日中|いちにちじゅう}{会議|かいぎ}, with じゅう.",
+            "zhHant": "讀「ちゅう」的「{中|ちゅう}」表示活動正在進行：「{会議中|かいぎちゅう}」是『正在開會』。整天都在開會要說「{一日中|いちにちじゅう}{会議|かいぎ}」，讀「じゅう」。"
+          }
+        }
+      ]
+    }
+  ]
+}

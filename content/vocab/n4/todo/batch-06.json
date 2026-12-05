@@ -1,0 +1,870 @@
+[
+  {
+    "id": "n4-v-0301",
+    "word": "おる",
+    "reading": "おる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to weave"
+    ],
+    "hint": "-- extra-modest expression for いる --"
+  },
+  {
+    "id": "n4-v-0302",
+    "word": "申す",
+    "reading": "もうす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to say",
+      "to be called"
+    ],
+    "hint": "-- extra-modest (humble) expression for 言う (いう) --"
+  },
+  {
+    "id": "n4-v-0303",
+    "word": "試験",
+    "reading": "しけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "examination",
+      "exam",
+      "test"
+    ],
+    "hint": "an exam"
+  },
+  {
+    "id": "n4-v-0304",
+    "word": "真面目",
+    "reading": "まじめ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "serious",
+      "earnest",
+      "sober"
+    ],
+    "hint": "diligent, serious"
+  },
+  {
+    "id": "n4-v-0305",
+    "word": "ご覧になる",
+    "reading": "ごらんになる",
+    "alt": [
+      "ごらんになる"
+    ],
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "en": [
+      "to see",
+      "to look",
+      "to watch"
+    ],
+    "hint": "-- honorific expression for みる --"
+  },
+  {
+    "id": "n4-v-0306",
+    "word": "店員",
+    "reading": "てんいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "employee (of a store)",
+      "shop assistant",
+      "clerk"
+    ],
+    "hint": "clerk; shop-employee"
+  },
+  {
+    "id": "n4-v-0307",
+    "word": "泊まる",
+    "reading": "とまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stay at (e.g. hotel)"
+    ],
+    "hint": "to stay (over night) (v.i.)"
+  },
+  {
+    "id": "n4-v-0308",
+    "word": "よろしい",
+    "reading": "よろしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "good",
+      "OK",
+      "all right"
+    ],
+    "hint": "(hon.) good, OK, all right"
+  },
+  {
+    "id": "n4-v-0309",
+    "word": "今夜",
+    "reading": "こんや",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this evening",
+      "tonight"
+    ],
+    "hint": "this evening, tonight"
+  },
+  {
+    "id": "n4-v-0310",
+    "word": "おつり",
+    "reading": "おつり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "change (for a purchase)"
+    ],
+    "hint": "change; balance of money returned to the purchaser"
+  },
+  {
+    "id": "n4-v-0311",
+    "word": "チェックする",
+    "reading": "チェックする",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "check (pattern)",
+      "plaid",
+      "check",
+      "inspection"
+    ],
+    "hint": "check"
+  },
+  {
+    "id": "n4-v-0312",
+    "word": "会話",
+    "reading": "かいわ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "conversation",
+      "talk",
+      "chat"
+    ],
+    "hint": "conversation"
+  },
+  {
+    "id": "n4-v-0313",
+    "word": "空気",
+    "reading": "くうき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "air",
+      "atmosphere"
+    ],
+    "hint": "air, atmosphere"
+  },
+  {
+    "id": "n4-v-0314",
+    "word": "交通",
+    "reading": "こうつう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "traffic",
+      "transportation"
+    ],
+    "hint": "traffic, transportation"
+  },
+  {
+    "id": "n4-v-0315",
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "word processor"
+    ],
+    "hint": "word processor"
+  },
+  {
+    "id": "n4-v-0316",
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to be delighted",
+      "to be glad",
+      "to be pleased"
+    ],
+    "hint": "to rejoice, to be delighted, to be glad"
+  },
+  {
+    "id": "n4-v-0317",
+    "word": "急行",
+    "reading": "きゅうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "express (train)"
+    ],
+    "hint": "express train or bus"
+  },
+  {
+    "id": "n4-v-0318",
+    "word": "みな",
+    "reading": "みな",
+    "alt": [
+      "皆"
+    ],
+    "pos": [
+      "n",
+      "pn",
+      "adv"
+    ],
+    "en": [
+      "everyone",
+      "everybody",
+      "all"
+    ],
+    "hint": "everyone"
+  },
+  {
+    "id": "n4-v-0319",
+    "word": "味",
+    "reading": "あじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flavor",
+      "flavour",
+      "taste"
+    ],
+    "hint": "flavor, taste"
+  },
+  {
+    "id": "n4-v-0320",
+    "word": "空港",
+    "reading": "くうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "airport"
+    ],
+    "hint": "airport"
+  },
+  {
+    "id": "n4-v-0321",
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glove",
+      "mitten",
+      "mitt"
+    ],
+    "hint": "glove(s)"
+  },
+  {
+    "id": "n4-v-0322",
+    "word": "校長",
+    "reading": "こうちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "principal",
+      "head teacher",
+      "headmaster"
+    ],
+    "hint": "principal, headmaster"
+  },
+  {
+    "id": "n4-v-0323",
+    "word": "ごちそう",
+    "reading": "ごちそう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "treat (esp. food and drink)",
+      "entertainment",
+      "treating someone (to a meal)",
+      "gorgeous dinner"
+    ],
+    "hint": "feast, treating (someone)"
+  },
+  {
+    "id": "n4-v-0324",
+    "word": "踊り",
+    "reading": "おどり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dancing",
+      "dance",
+      "Bon Festival dance",
+      "Lantern Festival dance"
+    ],
+    "hint": "dance"
+  },
+  {
+    "id": "n4-v-0325",
+    "word": "興味",
+    "reading": "きょうみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "interest (in something)",
+      "curiosity (about something)",
+      "zest (for)"
+    ],
+    "hint": "interest (in something)"
+  },
+  {
+    "id": "n4-v-0326",
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to move (house)",
+      "to change residence"
+    ],
+    "hint": "to move to a new place of residence"
+  },
+  {
+    "id": "n4-v-0327",
+    "word": "冷房",
+    "reading": "れいぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "air conditioning",
+      "air cooling"
+    ],
+    "hint": "cooling, air conditioning"
+  },
+  {
+    "id": "n4-v-0328",
+    "word": "都合",
+    "reading": "つごう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "circumstances",
+      "condition",
+      "convenience"
+    ],
+    "hint": "circumstances, convenience"
+  },
+  {
+    "id": "n4-v-0329",
+    "word": "遠慮",
+    "reading": "えんりょする",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "reserve",
+      "constraint",
+      "restraint"
+    ],
+    "hint": "restraint, reserve, hesitate"
+  },
+  {
+    "id": "n4-v-0330",
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to die",
+      "to pass away"
+    ],
+    "hint": "to pass away"
+  },
+  {
+    "id": "n4-v-0331",
+    "word": "科学",
+    "reading": "かがく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "science",
+      "to think about scientifically",
+      "to think in terms of science"
+    ],
+    "hint": "science"
+  },
+  {
+    "id": "n4-v-0332",
+    "word": "はっきり",
+    "reading": "はっきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "clearly",
+      "plainly",
+      "distinctly"
+    ],
+    "hint": "clearly, distinctly"
+  },
+  {
+    "id": "n4-v-0333",
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to lift up",
+      "to hold up",
+      "to raise"
+    ],
+    "hint": "-- humble expression for あげる --"
+  },
+  {
+    "id": "n4-v-0334",
+    "word": "気持ち",
+    "reading": "きもち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "hint": "feeling, sensation, mood"
+  },
+  {
+    "id": "n4-v-0335",
+    "word": "祖父",
+    "reading": "そふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grandfather"
+    ],
+    "hint": "grandfather"
+  },
+  {
+    "id": "n4-v-0336",
+    "word": "港",
+    "reading": "みなと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "harbour",
+      "harbor",
+      "port"
+    ],
+    "hint": "harbor, port"
+  },
+  {
+    "id": "n4-v-0337",
+    "word": "予約",
+    "reading": "よやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "reservation",
+      "appointment",
+      "booking"
+    ],
+    "hint": "reservation"
+  },
+  {
+    "id": "n4-v-0338",
+    "word": "すごい",
+    "reading": "すごい",
+    "alt": [
+      "凄い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "amazing (e.g. of strength)",
+      "great (e.g. of skills)",
+      "wonderful"
+    ],
+    "hint": "terrific, great"
+  },
+  {
+    "id": "n4-v-0339",
+    "word": "入学",
+    "reading": "にゅうがくする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "admission (to a school or university)",
+      "entrance",
+      "enrolment"
+    ],
+    "hint": "entry to school or university"
+  },
+  {
+    "id": "n4-v-0340",
+    "word": "片付ける",
+    "reading": "かたづける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to put in order",
+      "to tidy up",
+      "to clean up"
+    ],
+    "hint": "to (clean) tidy up (v.t.), to put away"
+  },
+  {
+    "id": "n4-v-0341",
+    "word": "写す",
+    "reading": "うつす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to copy",
+      "to duplicate",
+      "to reproduce",
+      "to take (a photo)"
+    ],
+    "hint": "to copy (v.t.); to photograph"
+  },
+  {
+    "id": "n4-v-0342",
+    "word": "パソコン",
+    "reading": "パソコン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "personal computer",
+      "PC"
+    ],
+    "hint": "(personal) computer"
+  },
+  {
+    "id": "n4-v-0343",
+    "word": "部長",
+    "reading": "ぶちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head (chief, director) of a section or department"
+    ],
+    "hint": "department (division) manager"
+  },
+  {
+    "id": "n4-v-0344",
+    "word": "火事",
+    "reading": "かじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fire",
+      "conflagration"
+    ],
+    "hint": "fire"
+  },
+  {
+    "id": "n4-v-0345",
+    "word": "足す",
+    "reading": "たす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to add (numbers)"
+    ],
+    "hint": "to add (numbers)"
+  },
+  {
+    "id": "n4-v-0346",
+    "word": "教会",
+    "reading": "きょうかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "church",
+      "congregation"
+    ],
+    "hint": "church"
+  },
+  {
+    "id": "n4-v-0347",
+    "word": "彼ら",
+    "reading": "かれら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "they",
+      "them"
+    ],
+    "hint": "they (usually male)"
+  },
+  {
+    "id": "n4-v-0348",
+    "word": "いっぱい",
+    "reading": "いっぱい",
+    "alt": [
+      "一杯"
+    ],
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "suf"
+    ],
+    "en": [
+      "full",
+      "filled (with)",
+      "brimming (with)"
+    ],
+    "hint": "full, to the utmost"
+  },
+  {
+    "id": "n4-v-0349",
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(United States of) America",
+      "United States",
+      "US",
+      "America (land mass)"
+    ],
+    "hint": "America, U.S.A."
+  },
+  {
+    "id": "n4-v-0350",
+    "word": "男性",
+    "reading": "だんせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "man",
+      "male"
+    ],
+    "hint": "man; male"
+  },
+  {
+    "id": "n4-v-0351",
+    "word": "理由",
+    "reading": "りゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reason",
+      "grounds",
+      "pretext"
+    ],
+    "hint": "reason"
+  },
+  {
+    "id": "n4-v-0352",
+    "word": "生産",
+    "reading": "せいさんする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "production",
+      "manufacture"
+    ],
+    "hint": "production; to produce"
+  },
+  {
+    "id": "n4-v-0353",
+    "word": "着物",
+    "reading": "きもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kimono",
+      "Japanese traditional clothing (esp. full-length)"
+    ],
+    "hint": "kimono; Japanese traditional dress"
+  },
+  {
+    "id": "n4-v-0354",
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "toy"
+    ],
+    "hint": "a toy"
+  },
+  {
+    "id": "n4-v-0355",
+    "word": "暮れる",
+    "reading": "くれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get dark",
+      "to grow dark",
+      "to end (of a day, year, season, etc.)",
+      "to come to an end"
+    ],
+    "hint": "to get dark, to come to an end"
+  },
+  {
+    "id": "n4-v-0356",
+    "word": "釣る",
+    "reading": "つる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to fish",
+      "to angle",
+      "to catch"
+    ],
+    "hint": "to fish"
+  },
+  {
+    "id": "n4-v-0357",
+    "word": "〜ちゃん",
+    "reading": "ちゃん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "suffix for familiar person"
+    ],
+    "hint": "suffix for familiar (female) person"
+  },
+  {
+    "id": "n4-v-0358",
+    "word": "打つ",
+    "reading": "うつ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hit",
+      "to strike",
+      "to knock"
+    ],
+    "hint": "to hit, to strike"
+  },
+  {
+    "id": "n4-v-0359",
+    "word": "あんな",
+    "reading": "あんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "that sort of",
+      "that kind of",
+      "like that"
+    ],
+    "hint": "such, like that"
+  },
+  {
+    "id": "n4-v-0360",
+    "word": "謝る",
+    "reading": "あやまる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to apologize (apologise)"
+    ],
+    "hint": "to apologize"
+  }
+]

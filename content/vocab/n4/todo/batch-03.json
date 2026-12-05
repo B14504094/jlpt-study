@@ -1,0 +1,875 @@
+[
+  {
+    "id": "n4-v-0121",
+    "word": "迎える",
+    "reading": "むかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to go out to meet",
+      "to receive",
+      "to welcome"
+    ],
+    "hint": "to welcome; to meet; to greet"
+  },
+  {
+    "id": "n4-v-0122",
+    "word": "触る",
+    "reading": "さわる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to touch",
+      "to feel",
+      "to handle"
+    ],
+    "hint": "to touch, to feel"
+  },
+  {
+    "id": "n4-v-0123",
+    "word": "建て",
+    "reading": "だて",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "indicates storeys, structures, or materials used in a building"
+    ],
+    "hint": "~ storied, separate housing"
+  },
+  {
+    "id": "n4-v-0124",
+    "word": "社長",
+    "reading": "しゃちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "company president",
+      "manager",
+      "director"
+    ],
+    "hint": "president of a company"
+  },
+  {
+    "id": "n4-v-0125",
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zoo",
+      "zoological gardens"
+    ],
+    "hint": "zoo"
+  },
+  {
+    "id": "n4-v-0126",
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to catch",
+      "to capture",
+      "to arrest"
+    ],
+    "hint": "to catch, to arrest"
+  },
+  {
+    "id": "n4-v-0127",
+    "word": "季節",
+    "reading": "きせつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "season",
+      "time of year"
+    ],
+    "hint": "season (in reference to weather)"
+  },
+  {
+    "id": "n4-v-0128",
+    "word": "寄る",
+    "reading": "よる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stop by (while on one's way to another place)",
+      "to drop by",
+      "to make a short visit"
+    ],
+    "hint": "to stop by"
+  },
+  {
+    "id": "n4-v-0129",
+    "word": "決まる",
+    "reading": "きまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be unchanging",
+      "to be the same (as always)",
+      "to be fixed"
+    ],
+    "hint": "to be set; fixed (v.i.)"
+  },
+  {
+    "id": "n4-v-0130",
+    "word": "開く",
+    "reading": "ひらく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold (meeting, party, etc.)",
+      "to give",
+      "to open"
+    ],
+    "hint": "to open; to hold (an event)"
+  },
+  {
+    "id": "n4-v-0131",
+    "word": "逃げる",
+    "reading": "にげる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to run away",
+      "to flee",
+      "to get away (e.g. from danger)"
+    ],
+    "hint": "to escape, to run away"
+  },
+  {
+    "id": "n4-v-0132",
+    "word": "だから",
+    "reading": "だから",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "therefore",
+      "accordingly"
+    ],
+    "hint": "so; therefore"
+  },
+  {
+    "id": "n4-v-0133",
+    "word": "残念",
+    "reading": "ざんねん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "regrettable",
+      "unfortunate",
+      "disappointing"
+    ],
+    "hint": "regret; regrettable"
+  },
+  {
+    "id": "n4-v-0134",
+    "word": "畳",
+    "reading": "たたみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tatami mat",
+      "Japanese straw floor coverings"
+    ],
+    "hint": "tatami mat (Japanese straw mat)"
+  },
+  {
+    "id": "n4-v-0135",
+    "word": "丁寧",
+    "reading": "ていねい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "polite",
+      "courteous",
+      "civil"
+    ],
+    "hint": "polite, courteous, careful"
+  },
+  {
+    "id": "n4-v-0136",
+    "word": "地理",
+    "reading": "ちり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "geography"
+    ],
+    "hint": "geography"
+  },
+  {
+    "id": "n4-v-0137",
+    "word": "さっき",
+    "reading": "さっき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "a short while ago",
+      "a moment ago",
+      "just now"
+    ],
+    "hint": "a little while ago"
+  },
+  {
+    "id": "n4-v-0138",
+    "word": "怖い",
+    "reading": "こわい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "scary",
+      "frightening",
+      "eerie"
+    ],
+    "hint": "scary, frightening"
+  },
+  {
+    "id": "n4-v-0139",
+    "word": "包む",
+    "reading": "つつむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wrap up",
+      "to pack",
+      "to bundle",
+      "to cover"
+    ],
+    "hint": "to wrap, to cover"
+  },
+  {
+    "id": "n4-v-0140",
+    "word": "なるべく",
+    "reading": "なるべく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as (much) as possible",
+      "as (much) as one can",
+      "wherever practicable"
+    ],
+    "hint": "if possible, as much as possible"
+  },
+  {
+    "id": "n4-v-0141",
+    "word": "無理",
+    "reading": "むり",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "unreasonable",
+      "unnatural",
+      "unjustifiable",
+      "impossible"
+    ],
+    "hint": "unreasonable, impossible"
+  },
+  {
+    "id": "n4-v-0142",
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sandwich"
+    ],
+    "hint": "sandwich"
+  },
+  {
+    "id": "n4-v-0143",
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "conference room",
+      "council room"
+    ],
+    "hint": "conference room"
+  },
+  {
+    "id": "n4-v-0144",
+    "word": "品物",
+    "reading": "しなもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "article",
+      "item",
+      "thing"
+    ],
+    "hint": "goods"
+  },
+  {
+    "id": "n4-v-0145",
+    "word": "人形",
+    "reading": "にんぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "doll",
+      "puppet",
+      "marionette"
+    ],
+    "hint": "doll, figure"
+  },
+  {
+    "id": "n4-v-0146",
+    "word": "利用",
+    "reading": "りよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "use",
+      "utilization",
+      "utilisation"
+    ],
+    "hint": "use, utilization"
+  },
+  {
+    "id": "n4-v-0147",
+    "word": "飾る",
+    "reading": "かざる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to decorate",
+      "to ornament",
+      "to adorn"
+    ],
+    "hint": "to decorate, to adorn"
+  },
+  {
+    "id": "n4-v-0148",
+    "word": "止める",
+    "reading": "とめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stop",
+      "to turn off",
+      "to stop (someone from doing something)",
+      "to dissuade"
+    ],
+    "hint": "to stop (something)"
+  },
+  {
+    "id": "n4-v-0149",
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "embarrassing",
+      "embarrassed",
+      "ashamed"
+    ],
+    "hint": "ashamed, embarrassed"
+  },
+  {
+    "id": "n4-v-0150",
+    "word": "用事",
+    "reading": "ようじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business",
+      "things to do",
+      "engagement"
+    ],
+    "hint": "business to take care of; tasks; errands"
+  },
+  {
+    "id": "n4-v-0151",
+    "word": "ビル",
+    "reading": "ビル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "multi-floor building",
+      "multi-storey building"
+    ],
+    "hint": "(abbr.) building"
+  },
+  {
+    "id": "n4-v-0152",
+    "word": "けんかする",
+    "reading": "けんかする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "quarrel",
+      "brawl",
+      "fight"
+    ],
+    "hint": "quarrel"
+  },
+  {
+    "id": "n4-v-0153",
+    "word": "頑張る",
+    "reading": "がんばる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to persevere",
+      "to persist",
+      "to keep at it"
+    ],
+    "hint": "to try one's best, to try hard, to persist"
+  },
+  {
+    "id": "n4-v-0154",
+    "word": "投げる",
+    "reading": "なげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to throw",
+      "to hurl",
+      "to fling",
+      "to give up"
+    ],
+    "hint": "to pitch, to cast away"
+  },
+  {
+    "id": "n4-v-0155",
+    "word": "故障",
+    "reading": "こしょうする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "fault",
+      "trouble",
+      "breakdown"
+    ],
+    "hint": "breakdown"
+  },
+  {
+    "id": "n4-v-0156",
+    "word": "力",
+    "reading": "ちから",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "force",
+      "strength",
+      "might",
+      "power"
+    ],
+    "hint": "strength, power"
+  },
+  {
+    "id": "n4-v-0157",
+    "word": "受ける",
+    "reading": "うける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to receive",
+      "to get",
+      "to undergo (e.g. surgery)",
+      "to take (a test)"
+    ],
+    "hint": "to take (an examination, interview, etc.); to receive"
+  },
+  {
+    "id": "n4-v-0158",
+    "word": "気分",
+    "reading": "きぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feeling",
+      "mood",
+      "frame of mind"
+    ],
+    "hint": "feeling, mood"
+  },
+  {
+    "id": "n4-v-0159",
+    "word": "間違える",
+    "reading": "まちがえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to make a mistake (in)",
+      "to commit an error",
+      "to get wrong"
+    ],
+    "hint": "to make a mistake"
+  },
+  {
+    "id": "n4-v-0160",
+    "word": "そんな",
+    "reading": "そんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "such",
+      "that sort of",
+      "that kind of"
+    ],
+    "hint": "such, like that, that sort of"
+  },
+  {
+    "id": "n4-v-0161",
+    "word": "星",
+    "reading": "ほし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "star (usu. excluding the Sun)",
+      "planet (usu. excluding Earth)",
+      "heavenly body",
+      "star (glyph, symbol, shape)"
+    ],
+    "hint": "star"
+  },
+  {
+    "id": "n4-v-0162",
+    "word": "場合",
+    "reading": "ばあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "case",
+      "occasion",
+      "situation"
+    ],
+    "hint": "case, situation"
+  },
+  {
+    "id": "n4-v-0163",
+    "word": "やっと",
+    "reading": "やっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at last",
+      "finally"
+    ],
+    "hint": "at last, finally"
+  },
+  {
+    "id": "n4-v-0164",
+    "word": "足りる",
+    "reading": "たりる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be sufficient",
+      "to be enough"
+    ],
+    "hint": "to be sufficient; to be enough"
+  },
+  {
+    "id": "n4-v-0165",
+    "word": "行う",
+    "reading": "おこなう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to perform",
+      "to do",
+      "to conduct oneself"
+    ],
+    "hint": "to carry out; to conduct (typically used in written language)"
+  },
+  {
+    "id": "n4-v-0166",
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grape",
+      "grapevine"
+    ],
+    "hint": "grapes"
+  },
+  {
+    "id": "n4-v-0167",
+    "word": "なくなる",
+    "reading": "なくなる",
+    "alt": [
+      "無くなる"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to disappear (e.g. pain)",
+      "to be lost (e.g. a dream, confidence)"
+    ],
+    "hint": "to disappear, to get lost"
+  },
+  {
+    "id": "n4-v-0168",
+    "word": "準備",
+    "reading": "じゅんびする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "preparation",
+      "arrangements",
+      "getting ready"
+    ],
+    "hint": "prepare"
+  },
+  {
+    "id": "n4-v-0169",
+    "word": "世界",
+    "reading": "せかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the world",
+      "society",
+      "the universe",
+      "sphere"
+    ],
+    "hint": "world"
+  },
+  {
+    "id": "n4-v-0170",
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "address (of a home, business, etc.)",
+      "residence",
+      "domicile"
+    ],
+    "hint": "address; place of residence"
+  },
+  {
+    "id": "n4-v-0171",
+    "word": "再来月",
+    "reading": "さらいげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "month after next"
+    ],
+    "hint": "the month after next"
+  },
+  {
+    "id": "n4-v-0172",
+    "word": "林",
+    "reading": "はやし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wood",
+      "woods",
+      "forest"
+    ],
+    "hint": "woods, forest"
+  },
+  {
+    "id": "n4-v-0173",
+    "word": "倍",
+    "reading": "ばい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "double",
+      "twice (as much)"
+    ],
+    "hint": "double"
+  },
+  {
+    "id": "n4-v-0174",
+    "word": "痩せる",
+    "reading": "やせる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become thin",
+      "to lose weight",
+      "to slim"
+    ],
+    "hint": "to lose weight"
+  },
+  {
+    "id": "n4-v-0175",
+    "word": "線",
+    "reading": "せん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "line (e.g. telephone line)",
+      "wire"
+    ],
+    "hint": "line, wire"
+  },
+  {
+    "id": "n4-v-0176",
+    "word": "戦争",
+    "reading": "せんそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "war"
+    ],
+    "hint": "war"
+  },
+  {
+    "id": "n4-v-0177",
+    "word": "決める",
+    "reading": "きめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to decide",
+      "to choose",
+      "to determine",
+      "to clinch (a victory)"
+    ],
+    "hint": "to decide (v.t.)"
+  },
+  {
+    "id": "n4-v-0178",
+    "word": "調べる",
+    "reading": "しらべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to examine",
+      "to look up",
+      "to investigate"
+    ],
+    "hint": "to check; to look up; to inquire; to search"
+  },
+  {
+    "id": "n4-v-0179",
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "sleeping in late",
+      "oversleeping"
+    ],
+    "hint": "sleeping in late"
+  },
+  {
+    "id": "n4-v-0180",
+    "word": "パパ",
+    "reading": "パパ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dad",
+      "daddy",
+      "papa"
+    ],
+    "hint": "papa, daddy"
+  }
+]

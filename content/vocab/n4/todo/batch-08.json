@@ -1,0 +1,864 @@
+[
+  {
+    "id": "n4-v-0421",
+    "word": "だいたい",
+    "reading": "だいたい",
+    "alt": [
+      "大体"
+    ],
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "generally",
+      "on the whole",
+      "mostly",
+      "general"
+    ],
+    "hint": "approximately; in most cases; in general; to begin with (same as もともと)"
+  },
+  {
+    "id": "n4-v-0422",
+    "word": "折れる",
+    "reading": "おれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to break",
+      "to be broken",
+      "to snap",
+      "to be folded"
+    ],
+    "hint": "to break, to be folded, to give in; to turn (a corner)"
+  },
+  {
+    "id": "n4-v-0423",
+    "word": "正しい",
+    "reading": "ただしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "right",
+      "correct"
+    ],
+    "hint": "correct"
+  },
+  {
+    "id": "n4-v-0424",
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "import",
+      "importation",
+      "introduction"
+    ],
+    "hint": "import"
+  },
+  {
+    "id": "n4-v-0425",
+    "word": "返事",
+    "reading": "へんじ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "reply",
+      "answer",
+      "response"
+    ],
+    "hint": "reply, answer"
+  },
+  {
+    "id": "n4-v-0426",
+    "word": "都",
+    "reading": "と",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Metropolis (of Tokyo)",
+      "(Tokyo) Metropolitan District",
+      "metropolitan prefecture"
+    ],
+    "hint": "metropolitan"
+  },
+  {
+    "id": "n4-v-0427",
+    "word": "産業",
+    "reading": "さんぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "industry"
+    ],
+    "hint": "industry"
+  },
+  {
+    "id": "n4-v-0428",
+    "word": "伝える",
+    "reading": "つたえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to convey",
+      "to report",
+      "to transmit"
+    ],
+    "hint": "to convey (a message); to tell, to report"
+  },
+  {
+    "id": "n4-v-0429",
+    "word": "お金持ち",
+    "reading": "かねもち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rich person",
+      "wealthy person"
+    ],
+    "hint": "rich person"
+  },
+  {
+    "id": "n4-v-0430",
+    "word": "説明",
+    "reading": "せつめい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "explanation",
+      "exposition",
+      "description"
+    ],
+    "hint": "explanation"
+  },
+  {
+    "id": "n4-v-0431",
+    "word": "島",
+    "reading": "しま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "island"
+    ],
+    "hint": "island"
+  },
+  {
+    "id": "n4-v-0432",
+    "word": "道具",
+    "reading": "どうぐ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tool",
+      "implement",
+      "instrument"
+    ],
+    "hint": "tool"
+  },
+  {
+    "id": "n4-v-0433",
+    "word": "滑る",
+    "reading": "すべる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to slide",
+      "to glide",
+      "to skate",
+      "to slip"
+    ],
+    "hint": "to slide, to slip"
+  },
+  {
+    "id": "n4-v-0434",
+    "word": "それほど",
+    "reading": "それほど",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "to that degree",
+      "to that extent",
+      "that much"
+    ],
+    "hint": "to that degree; extent"
+  },
+  {
+    "id": "n4-v-0435",
+    "word": "以上",
+    "reading": "いじょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "not less than ...",
+      "... and over",
+      "... and above",
+      "beyond (e.g. one's expectations)"
+    ],
+    "hint": "more than; this is all"
+  },
+  {
+    "id": "n4-v-0436",
+    "word": "〜まま",
+    "reading": "まま",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "as (it is)",
+      "remaining (in a state)",
+      "keeping (the same)"
+    ],
+    "hint": "as it is"
+  },
+  {
+    "id": "n4-v-0437",
+    "word": "特急",
+    "reading": "とっきゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "limited express (train for which a limited-express ticket is required)",
+      "limited express (train making a limited no. of stops)"
+    ],
+    "hint": "limited express (train faster than an express)"
+  },
+  {
+    "id": "n4-v-0438",
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "present",
+      "gift"
+    ],
+    "hint": "present, gift"
+  },
+  {
+    "id": "n4-v-0439",
+    "word": "妻",
+    "reading": "つま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wife"
+    ],
+    "hint": "wife (humble)"
+  },
+  {
+    "id": "n4-v-0440",
+    "word": "帰り",
+    "reading": "かえり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "return",
+      "coming back"
+    ],
+    "hint": "return, coming back"
+  },
+  {
+    "id": "n4-v-0441",
+    "word": "具合",
+    "reading": "ぐあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "condition",
+      "state",
+      "health",
+      "state (of health)"
+    ],
+    "hint": "condition, state, health"
+  },
+  {
+    "id": "n4-v-0442",
+    "word": "固い",
+    "reading": "かたい",
+    "alt": [
+      "硬い",
+      "堅い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "hard",
+      "solid",
+      "tough"
+    ],
+    "hint": "solid, hard, firm"
+  },
+  {
+    "id": "n4-v-0443",
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "parking lot",
+      "car park",
+      "carpark"
+    ],
+    "hint": "parking lot"
+  },
+  {
+    "id": "n4-v-0444",
+    "word": "スーツ",
+    "reading": "スーツ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suit (clothing)"
+    ],
+    "hint": "suit"
+  },
+  {
+    "id": "n4-v-0445",
+    "word": "危険",
+    "reading": "きけん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "danger",
+      "peril",
+      "hazard"
+    ],
+    "hint": "danger, risk, hazard"
+  },
+  {
+    "id": "n4-v-0446",
+    "word": "髪",
+    "reading": "かみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hair (on the head)"
+    ],
+    "hint": "hair"
+  },
+  {
+    "id": "n4-v-0447",
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weather forecast",
+      "weather report"
+    ],
+    "hint": "weather forecast"
+  },
+  {
+    "id": "n4-v-0448",
+    "word": "彼女",
+    "reading": "かのじょ",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "en": [
+      "she",
+      "her",
+      "girlfriend"
+    ],
+    "hint": "girlfriend; she"
+  },
+  {
+    "id": "n4-v-0449",
+    "word": "間",
+    "reading": "あいだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "space (between)",
+      "gap",
+      "interval"
+    ],
+    "hint": "space, interval"
+  },
+  {
+    "id": "n4-v-0450",
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "graduation",
+      "completion (of a course)"
+    ],
+    "hint": "graduation"
+  },
+  {
+    "id": "n4-v-0451",
+    "word": "それで",
+    "reading": "それで",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "therefore",
+      "and"
+    ],
+    "hint": "and (conj.), thereupon, because of that"
+  },
+  {
+    "id": "n4-v-0452",
+    "word": "枝",
+    "reading": "えだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "branch",
+      "bough",
+      "limb"
+    ],
+    "hint": "branch, twig"
+  },
+  {
+    "id": "n4-v-0453",
+    "word": "専門",
+    "reading": "せんもん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "speciality",
+      "specialty",
+      "special subject of study"
+    ],
+    "hint": "major; speciality"
+  },
+  {
+    "id": "n4-v-0454",
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "soon",
+      "before long",
+      "any time now",
+      "slowly"
+    ],
+    "hint": "gradually, soon"
+  },
+  {
+    "id": "n4-v-0455",
+    "word": "送る",
+    "reading": "おくる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to send",
+      "to dispatch",
+      "to forward"
+    ],
+    "hint": "to send, to dispatch"
+  },
+  {
+    "id": "n4-v-0456",
+    "word": "あげる",
+    "reading": "あげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to give"
+    ],
+    "hint": "to give"
+  },
+  {
+    "id": "n4-v-0457",
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to make noise",
+      "to make racket",
+      "to be noisy",
+      "to clamor"
+    ],
+    "hint": "to make noise, to clamor"
+  },
+  {
+    "id": "n4-v-0458",
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to ask",
+      "to enquire",
+      "to inquire"
+    ],
+    "hint": "to inquire (same as 質問する)"
+  },
+  {
+    "id": "n4-v-0459",
+    "word": "放送",
+    "reading": "ほうそうする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "broadcasting",
+      "broadcast",
+      "program"
+    ],
+    "hint": "broadcasting"
+  },
+  {
+    "id": "n4-v-0460",
+    "word": "政治",
+    "reading": "せいじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "politics",
+      "government"
+    ],
+    "hint": "politics"
+  },
+  {
+    "id": "n4-v-0461",
+    "word": "市民",
+    "reading": "しみん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "citizen (of a country)",
+      "citizenry",
+      "citizen (of a city)",
+      "resident"
+    ],
+    "hint": "citizen"
+  },
+  {
+    "id": "n4-v-0462",
+    "word": "ファックス",
+    "reading": "ファックス",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "fax",
+      "facsimile",
+      "fax machine"
+    ],
+    "hint": "fax"
+  },
+  {
+    "id": "n4-v-0463",
+    "word": "負ける",
+    "reading": "まける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to lose",
+      "to be defeated",
+      "to be beaten"
+    ],
+    "hint": "to lose (a game) (v.i.), to be defeated"
+  },
+  {
+    "id": "n4-v-0464",
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(finger) ring"
+    ],
+    "hint": "(finger) ring"
+  },
+  {
+    "id": "n4-v-0465",
+    "word": "田舎",
+    "reading": "いなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rural area",
+      "countryside",
+      "the sticks"
+    ],
+    "hint": "rural, countryside"
+  },
+  {
+    "id": "n4-v-0466",
+    "word": "見つける",
+    "reading": "みつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to find",
+      "to discover",
+      "to come across"
+    ],
+    "hint": "to discover, to find (v.t.)"
+  },
+  {
+    "id": "n4-v-0467",
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "senior high school student"
+    ],
+    "hint": "high school student"
+  },
+  {
+    "id": "n4-v-0468",
+    "word": "講義",
+    "reading": "こうぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "lecture"
+    ],
+    "hint": "a lecture"
+  },
+  {
+    "id": "n4-v-0469",
+    "word": "そんなに",
+    "reading": "そんなに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "so much",
+      "so",
+      "like that"
+    ],
+    "hint": "so much, like that"
+  },
+  {
+    "id": "n4-v-0470",
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "lunch break",
+      "noon recess",
+      "noon rest period"
+    ],
+    "hint": "lunch break, noon recess"
+  },
+  {
+    "id": "n4-v-0471",
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lost article",
+      "thing left behind"
+    ],
+    "hint": "lost article, something forgotten"
+  },
+  {
+    "id": "n4-v-0472",
+    "word": "下りる",
+    "reading": "おりる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to descend (e.g. a mountain)",
+      "to go down",
+      "to come down"
+    ],
+    "hint": "to get down, to go; come down"
+  },
+  {
+    "id": "n4-v-0473",
+    "word": "腕",
+    "reading": "うで",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "arm"
+    ],
+    "hint": "arm (in reference to body)"
+  },
+  {
+    "id": "n4-v-0474",
+    "word": "訳",
+    "reading": "わけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reason",
+      "cause",
+      "grounds",
+      "(good) sense"
+    ],
+    "hint": "reason; explanation"
+  },
+  {
+    "id": "n4-v-0475",
+    "word": "承知",
+    "reading": "しょうちする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "acceptance",
+      "consent",
+      "assent"
+    ],
+    "hint": "consent, acceptance"
+  },
+  {
+    "id": "n4-v-0476",
+    "word": "日記",
+    "reading": "にっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diary",
+      "journal"
+    ],
+    "hint": "diary, journal"
+  },
+  {
+    "id": "n4-v-0477",
+    "word": "高校",
+    "reading": "こうこう",
+    "alt": [
+      "高等学校"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "senior high school",
+      "high school"
+    ],
+    "hint": "high school; senior high school"
+  },
+  {
+    "id": "n4-v-0478",
+    "word": "似る",
+    "reading": "にる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to resemble",
+      "to look like",
+      "to be like"
+    ],
+    "hint": "to resemble, to be similar"
+  },
+  {
+    "id": "n4-v-0479",
+    "word": "〜おわる",
+    "reading": "おわる",
+    "pos": [
+      "v5",
+      "suf"
+    ],
+    "en": [
+      "to finish doing"
+    ],
+    "hint": "to finish doing ~"
+  },
+  {
+    "id": "n4-v-0480",
+    "word": "暖房",
+    "reading": "だんぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "(indoor) heating"
+    ],
+    "hint": "heating"
+  }
+]

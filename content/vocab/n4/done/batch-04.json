@@ -1,0 +1,787 @@
+[
+  {
+    "id": "n4-v-0181",
+    "zh": ["發光", "閃耀", "閃閃發亮"],
+    "ex": {
+      "ja": "空に星がたくさん光っています。",
+      "furigana": "{空|そら}に{星|ほし}がたくさん{光|ひか}っています。",
+      "target": "光って",
+      "en": "Lots of stars are shining in the sky.",
+      "zh": "天空中有很多星星在閃耀。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0182",
+    "zh": ["丈夫", "（自己的）先生"],
+    "ex": {
+      "ja": "夫は銀行で働いています。",
+      "furigana": "{夫|おっと}は{銀行|ぎんこう}で{働|はたら}いています。",
+      "target": "夫",
+      "en": "My husband works at a bank.",
+      "zh": "我先生在銀行上班。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0183",
+    "zh": ["雲"],
+    "ex": {
+      "ja": "今日は空に雲が一つもありません。",
+      "furigana": "{今日|きょう}は{空|そら}に{雲|くも}が{一|ひと}つもありません。",
+      "target": "雲",
+      "en": "There isn't a single cloud in the sky today.",
+      "zh": "今天天空中一朵雲也沒有。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0184",
+    "zh": ["坡", "斜坡", "坡道"],
+    "ex": {
+      "ja": "うちの前に急な坂があります。",
+      "furigana": "うちの{前|まえ}に{急|きゅう}な{坂|さか}があります。",
+      "target": "坂",
+      "en": "There is a steep slope in front of my house.",
+      "zh": "我家前面有一個很陡的坡。"
+    },
+    "tags": ["places"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0185",
+    "zh": ["機場"],
+    "ex": {
+      "ja": "飛行場まで父を迎えに行きました。",
+      "furigana": "{飛行場|ひこうじょう}まで{父|ちち}を{迎|むか}えに{行|い}きました。",
+      "target": "飛行場",
+      "en": "I went to the airport to pick up my father.",
+      "zh": "我去機場接爸爸。"
+    },
+    "tags": ["transport", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0186",
+    "zh": ["柔道"],
+    "ex": {
+      "ja": "弟は毎週、柔道を習っています。",
+      "furigana": "{弟|おとうと}は{毎週|まいしゅう}、{柔道|じゅうどう}を{習|なら}っています。",
+      "target": "柔道",
+      "en": "My little brother takes judo lessons every week.",
+      "zh": "我弟弟每週都在學柔道。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0187",
+    "zh": ["絕對（不）", "決（不）"],
+    "ex": {
+      "ja": "このことは決してだれにも話さないでください。",
+      "furigana": "このことは{決|けっ}してだれにも{話|はな}さないでください。",
+      "target": "決して",
+      "en": "Please never tell anyone about this.",
+      "zh": "這件事請絕對不要告訴任何人。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0188",
+    "zh": ["辦公室", "事務所"],
+    "ex": {
+      "ja": "事務所は三階にあります。",
+      "furigana": "{事務所|じむしょ}は{三階|さんがい}にあります。",
+      "target": "事務所",
+      "en": "The office is on the third floor.",
+      "zh": "辦公室在三樓。"
+    },
+    "tags": ["work", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0189",
+    "zh": ["聯絡", "聯繫"],
+    "ex": {
+      "ja": "駅に着いたら、連絡してください。",
+      "furigana": "{駅|えき}に{着|つ}いたら、{連絡|れんらく}してください。",
+      "target": "連絡して",
+      "en": "Please get in touch when you arrive at the station.",
+      "zh": "到車站之後請跟我聯絡。"
+    },
+    "tags": ["communication"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0190",
+    "zh": ["小學", "國小"],
+    "ex": {
+      "ja": "妹は来年、小学校に入ります。",
+      "furigana": "{妹|いもうと}は{来年|らいねん}、{小学校|しょうがっこう}に{入|はい}ります。",
+      "target": "小学校",
+      "en": "My little sister starts elementary school next year.",
+      "zh": "我妹妹明年要上小學。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0191",
+    "zh": ["客人", "顧客"],
+    "ex": {
+      "ja": "今日はお客さんが多くて、とても忙しかったです。",
+      "furigana": "{今日|きょう}はお{客|きゃく}さんが{多|おお}くて、とても{忙|いそが}しかったです。",
+      "target": "客",
+      "en": "We had a lot of customers today, so it was very busy.",
+      "zh": "今天客人很多，非常忙。"
+    },
+    "tags": ["people", "work"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0192",
+    "zh": ["從前", "以前", "過去"],
+    "ex": {
+      "ja": "昔、この町には大きな川がありました。",
+      "furigana": "{昔|むかし}、この{町|まち}には{大|おお}きな{川|かわ}がありました。",
+      "target": "昔",
+      "en": "Long ago, there was a big river in this town.",
+      "zh": "從前這個城鎮有一條大河。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0193",
+    "zh": ["美麗", "美好"],
+    "ex": {
+      "ja": "山の上から見た町はとても美しかったです。",
+      "furigana": "{山|やま}の{上|うえ}から{見|み}た{町|まち}はとても{美|うつく}しかったです。",
+      "target": "美しかった",
+      "en": "The town looked very beautiful from the top of the mountain.",
+      "zh": "從山頂上看到的城鎮非常美。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0194",
+    "zh": ["丟掉", "扔", "拋棄"],
+    "ex": {
+      "ja": "ごみはここに捨ててください。",
+      "furigana": "ごみはここに{捨|す}ててください。",
+      "target": "捨てて",
+      "en": "Please throw your trash away here.",
+      "zh": "垃圾請丟在這裡。"
+    },
+    "tags": ["daily", "home"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0195",
+    "zh": ["（尊敬語）做", "從事"],
+    "ex": {
+      "ja": "日曜日は何をなさいますか。",
+      "furigana": "{日曜日|にちようび}は{何|なに}をなさいますか。",
+      "target": "なさいます",
+      "en": "What will you be doing on Sunday?",
+      "zh": "您星期天要做什麼呢？"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0196",
+    "zh": ["事情", "事"],
+    "ex": {
+      "ja": "先生に聞きたいことがあります。",
+      "furigana": "{先生|せんせい}に{聞|き}きたいことがあります。",
+      "target": "こと",
+      "en": "There is something I want to ask my teacher.",
+      "zh": "我有事情想問老師。"
+    },
+    "tags": ["basic", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0197",
+    "zh": ["接連不斷地", "迅速地", "越來越"],
+    "ex": {
+      "ja": "雨がどんどん強くなってきました。",
+      "furigana": "{雨|あめ}がどんどん{強|つよ}くなってきました。",
+      "target": "どんどん",
+      "en": "The rain is getting heavier and heavier.",
+      "zh": "雨越下越大了。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0198",
+    "zh": ["比賽"],
+    "ex": {
+      "ja": "明日はテニスの試合があります。",
+      "furigana": "{明日|あした}はテニスの{試合|しあい}があります。",
+      "target": "試合",
+      "en": "I have a tennis match tomorrow.",
+      "zh": "明天有網球比賽。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0199",
+    "zh": ["適當", "合適", "隨便（口語）"],
+    "ex": {
+      "ja": "パーティーに着ていく適当な服がありません。",
+      "furigana": "パーティーに{着|き}ていく{適当|てきとう}な{服|ふく}がありません。",
+      "target": "適当な",
+      "en": "I don't have anything suitable to wear to the party.",
+      "zh": "我沒有適合穿去派對的衣服。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0200",
+    "zh": ["極好", "很棒", "了不起"],
+    "ex": {
+      "ja": "昨日のコンサートは本当に素晴らしかったです。",
+      "furigana": "{昨日|きのう}のコンサートは{本当|ほんとう}に{素晴|すば}らしかったです。",
+      "target": "素晴らしかった",
+      "en": "Yesterday's concert was really wonderful.",
+      "zh": "昨天的音樂會真的很棒。"
+    },
+    "tags": ["describing", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0201",
+    "zh": ["美術館"],
+    "ex": {
+      "ja": "日曜日に友達と美術館へ行きました。",
+      "furigana": "{日曜日|にちようび}に{友達|ともだち}と{美術館|びじゅつかん}へ{行|い}きました。",
+      "target": "美術館",
+      "en": "I went to the art museum with a friend on Sunday.",
+      "zh": "星期天我和朋友去了美術館。"
+    },
+    "tags": ["places", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0202",
+    "zh": ["文法", "語法"],
+    "ex": {
+      "ja": "日本語の文法は少し難しいです。",
+      "furigana": "{日本語|にほんご}の{文法|ぶんぽう}は{少|すこ}し{難|むずか}しいです。",
+      "target": "文法",
+      "en": "Japanese grammar is a little difficult.",
+      "zh": "日語文法有點難。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0203",
+    "zh": ["結束", "最後", "末尾"],
+    "ex": {
+      "ja": "今日の授業はこれで終わりです。",
+      "furigana": "{今日|きょう}の{授業|じゅぎょう}はこれで{終|お}わりです。",
+      "target": "終わり",
+      "en": "That's the end of today's class.",
+      "zh": "今天的課就到這裡結束。"
+    },
+    "tags": ["time", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0204",
+    "zh": ["牆壁", "牆"],
+    "ex": {
+      "ja": "壁に家族の写真を貼りました。",
+      "furigana": "{壁|かべ}に{家族|かぞく}の{写真|しゃしん}を{貼|は}りました。",
+      "target": "壁",
+      "en": "I put up a photo of my family on the wall.",
+      "zh": "我把家人的照片貼在牆上。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0205",
+    "zh": ["一次", "一回"],
+    "ex": {
+      "ja": "一度、富士山に登ってみたいです。",
+      "furigana": "{一度|いちど}、{富士山|ふじさん}に{登|のぼ}ってみたいです。",
+      "target": "一度",
+      "en": "I'd like to climb Mt. Fuji once.",
+      "zh": "我想爬一次富士山看看。"
+    },
+    "tags": ["time", "numbers"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0206",
+    "zh": ["道謝", "謝意", "謝禮"],
+    "ex": {
+      "ja": "手伝ってくれた友達にお礼を言いました。",
+      "furigana": "{手伝|てつだ}ってくれた{友達|ともだち}にお{礼|れい}を{言|い}いました。",
+      "target": "お礼",
+      "en": "I thanked the friend who helped me.",
+      "zh": "我向幫忙我的朋友道謝。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0207",
+    "zh": ["親切", "好心", "熱心助人"],
+    "ex": {
+      "ja": "駅の人がとても親切に道を教えてくれました。",
+      "furigana": "{駅|えき}の{人|ひと}がとても{親切|しんせつ}に{道|みち}を{教|おし}えてくれました。",
+      "target": "親切",
+      "en": "A station worker very kindly showed me the way.",
+      "zh": "車站的人很親切地告訴我怎麼走。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0208",
+    "zh": ["通知", "告知"],
+    "ex": {
+      "ja": "会議の時間が変わったら、すぐに知らせてください。",
+      "furigana": "{会議|かいぎ}の{時間|じかん}が{変|か}わったら、すぐに{知|し}らせてください。",
+      "target": "知らせて",
+      "en": "If the meeting time changes, please let me know right away.",
+      "zh": "如果會議時間有變動，請馬上通知我。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0209",
+    "zh": ["牙醫"],
+    "ex": {
+      "ja": "歯が痛いので、歯医者に行きます。",
+      "furigana": "{歯|は}が{痛|いた}いので、{歯医者|はいしゃ}に{行|い}きます。",
+      "target": "歯医者",
+      "en": "My tooth hurts, so I'm going to the dentist.",
+      "zh": "我牙齒痛，所以要去看牙醫。"
+    },
+    "tags": ["health", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0210",
+    "zh": ["熱心", "熱衷", "認真"],
+    "ex": {
+      "ja": "山田先生はとても熱心に教えてくれます。",
+      "furigana": "{山田|やまだ}{先生|せんせい}はとても{熱心|ねっしん}に{教|おし}えてくれます。",
+      "target": "熱心",
+      "en": "Mr. Yamada teaches us very enthusiastically.",
+      "zh": "山田老師非常熱心地教我們。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0211",
+    "zh": ["開始", "開始做…"],
+    "ex": {
+      "ja": "九時に会議を始めましょう。",
+      "furigana": "{九時|くじ}に{会議|かいぎ}を{始|はじ}めましょう。",
+      "target": "始めましょう",
+      "en": "Let's start the meeting at nine.",
+      "zh": "九點開始開會吧。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0212",
+    "zh": ["收到", "得到", "領取"],
+    "ex": {
+      "ja": "兄から古いカメラをもらいました。",
+      "furigana": "{兄|あに}から{古|ふる}いカメラをもらいました。",
+      "target": "もらいました",
+      "en": "I got an old camera from my older brother.",
+      "zh": "哥哥給了我一台舊相機。"
+    },
+    "tags": ["basic", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0213",
+    "zh": ["哭", "哭泣"],
+    "ex": {
+      "ja": "映画の最後で泣いてしまいました。",
+      "furigana": "{映画|えいが}の{最後|さいご}で{泣|な}いてしまいました。",
+      "target": "泣いて",
+      "en": "I ended up crying at the end of the movie.",
+      "zh": "看到電影最後我忍不住哭了。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0214",
+    "zh": ["痊癒", "（病）好了"],
+    "ex": {
+      "ja": "風邪はもう治りましたか。",
+      "furigana": "{風邪|かぜ}はもう{治|なお}りましたか。",
+      "target": "治りました",
+      "en": "Is your cold better now?",
+      "zh": "你的感冒已經好了嗎？"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0215",
+    "zh": ["發燒", "體溫", "熱度"],
+    "ex": {
+      "ja": "昨日から熱があって、学校を休みました。",
+      "furigana": "{昨日|きのう}から{熱|ねつ}があって、{学校|がっこう}を{休|やす}みました。",
+      "target": "熱",
+      "en": "I've had a fever since yesterday, so I stayed home from school.",
+      "zh": "我從昨天開始發燒，所以請假沒去學校。"
+    },
+    "tags": ["health"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0216",
+    "zh": ["祭典", "廟會", "節慶活動"],
+    "ex": {
+      "ja": "夏になると、町でお祭りがあります。",
+      "furigana": "{夏|なつ}になると、{町|まち}でお{祭|まつ}りがあります。",
+      "target": "お祭り",
+      "en": "Every summer there is a festival in town.",
+      "zh": "每到夏天，鎮上就會舉辦祭典。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0217",
+    "zh": ["自來水", "自來水管"],
+    "ex": {
+      "ja": "水道の水を飲んでも大丈夫ですか。",
+      "furigana": "{水道|すいどう}の{水|みず}を{飲|の}んでも{大丈夫|だいじょうぶ}ですか。",
+      "target": "水道",
+      "en": "Is it OK to drink the tap water?",
+      "zh": "可以喝自來水嗎？"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0218",
+    "zh": ["氣味", "味道", "香味"],
+    "ex": {
+      "ja": "台所からいい匂いがします。",
+      "furigana": "{台所|だいどころ}からいい{匂|にお}いがします。",
+      "target": "匂い",
+      "en": "Something smells good in the kitchen.",
+      "zh": "廚房飄來好香的味道。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0219",
+    "zh": ["鈴", "鈴聲", "電鈴"],
+    "ex": {
+      "ja": "ベルが鳴ったら、テストを始めてください。",
+      "furigana": "ベルが{鳴|な}ったら、テストを{始|はじ}めてください。",
+      "target": "ベル",
+      "en": "When the bell rings, please start the test.",
+      "zh": "鈴聲響了就請開始考試。"
+    },
+    "tags": ["daily", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0220",
+    "zh": ["嬰兒", "小寶寶"],
+    "ex": {
+      "ja": "隣の部屋で赤ん坊が寝ています。",
+      "furigana": "{隣|となり}の{部屋|へや}で{赤|あか}ん{坊|ぼう}が{寝|ね}ています。",
+      "target": "赤ん坊",
+      "en": "A baby is sleeping in the next room.",
+      "zh": "隔壁房間有小寶寶在睡覺。"
+    },
+    "tags": ["people", "family"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0221",
+    "zh": ["奇怪", "不對勁", "好笑"],
+    "ex": {
+      "ja": "このパソコンは昨日から少しおかしいです。",
+      "furigana": "このパソコンは{昨日|きのう}から{少|すこ}しおかしいです。",
+      "target": "おかしい",
+      "en": "This computer has been acting a little strange since yesterday.",
+      "zh": "這台電腦從昨天開始有點怪怪的。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0222",
+    "zh": ["事故", "意外"],
+    "ex": {
+      "ja": "事故で電車が遅れています。",
+      "furigana": "{事故|じこ}で{電車|でんしゃ}が{遅|おく}れています。",
+      "target": "事故",
+      "en": "The train is delayed because of an accident.",
+      "zh": "電車因為事故而誤點。"
+    },
+    "tags": ["transport", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0223",
+    "zh": ["奇怪", "古怪", "異常"],
+    "ex": {
+      "ja": "この牛乳は変な味がします。",
+      "furigana": "この{牛乳|ぎゅうにゅう}は{変|へん}な{味|あじ}がします。",
+      "target": "変な",
+      "en": "This milk tastes strange.",
+      "zh": "這牛奶味道怪怪的。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0224",
+    "zh": ["辭典", "詞典"],
+    "ex": {
+      "ja": "わからない言葉を辞典で調べました。",
+      "furigana": "わからない{言葉|ことば}を{辞典|じてん}で{調|しら}べました。",
+      "target": "辞典",
+      "en": "I looked up the words I didn't know in the dictionary.",
+      "zh": "我用辭典查了不懂的詞。"
+    },
+    "tags": ["school"],
+    "freq": 3,
+    "note": "The hint \"encyclopedia, reference book\" fits 事典 (also read じてん); 辞典 is a dictionary, as the imported en glosses say, and is authored that way."
+  },
+  {
+    "id": "n4-v-0225",
+    "zh": ["剩下", "留下", "殘留"],
+    "ex": {
+      "ja": "冷蔵庫にケーキが一つ残っています。",
+      "furigana": "{冷蔵庫|れいぞうこ}にケーキが{一|ひと}つ{残|のこ}っています。",
+      "target": "残って",
+      "en": "There's one piece of cake left in the fridge.",
+      "zh": "冰箱裡還剩一塊蛋糕。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0226",
+    "zh": ["立起", "豎起", "制定（計畫）"],
+    "ex": {
+      "ja": "傘はここに立ててください。",
+      "furigana": "{傘|かさ}はここに{立|た}ててください。",
+      "target": "立てて",
+      "en": "Please stand your umbrella here.",
+      "zh": "雨傘請立在這裡。"
+    },
+    "tags": ["daily"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0227",
+    "zh": ["（別人）給（我）", "為（我）做…"],
+    "ex": {
+      "ja": "姉が誕生日にかばんをくれました。",
+      "furigana": "{姉|あね}が{誕生日|たんじょうび}にかばんをくれました。",
+      "target": "くれました",
+      "en": "My older sister gave me a bag for my birthday.",
+      "zh": "姊姊在我生日時送了我一個包包。"
+    },
+    "tags": ["basic", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0228",
+    "zh": ["（接尾詞）…員", "…的成員"],
+    "ex": {
+      "ja": "父は会社員です。",
+      "furigana": "{父|ちち}は{会社|かいしゃ}{員|いん}です。",
+      "target": "員",
+      "en": "My father is an office worker.",
+      "zh": "我爸爸是上班族。"
+    },
+    "tags": ["work", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0229",
+    "zh": ["原因"],
+    "ex": {
+      "ja": "事故の原因はまだわかりません。",
+      "furigana": "{事故|じこ}の{原因|げんいん}はまだわかりません。",
+      "target": "原因",
+      "en": "The cause of the accident is still unknown.",
+      "zh": "事故的原因還不清楚。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0230",
+    "zh": ["吃驚", "驚訝", "嚇一跳"],
+    "ex": {
+      "ja": "そのニュースを聞いて、とても驚きました。",
+      "furigana": "そのニュースを{聞|き}いて、とても{驚|おどろ}きました。",
+      "target": "驚きました",
+      "en": "I was very surprised to hear that news.",
+      "zh": "聽到那個消息，我非常驚訝。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0231",
+    "zh": ["（謙讓語）收到、領受", "（謙讓語）吃、喝"],
+    "ex": {
+      "ja": "先生から本をいただきました。",
+      "furigana": "{先生|せんせい}から{本|ほん}をいただきました。",
+      "target": "いただきました",
+      "en": "I received a book from my teacher.",
+      "zh": "老師送了我一本書。"
+    },
+    "tags": ["basic", "communication"],
+    "freq": 1,
+    "en": ["to receive (humble)", "to eat; to drink (humble)"],
+    "note": "base.json has the reading 頂く: the reading should be いただく, and 頂く is the kanji spelling (an alt form). en replaced to show the humble senses given in the hint."
+  },
+  {
+    "id": "n4-v-0232",
+    "zh": ["祖母", "奶奶", "外婆"],
+    "ex": {
+      "ja": "祖母は今年80歳になりました。",
+      "furigana": "{祖母|そぼ}は{今年|ことし}80{歳|さい}になりました。",
+      "target": "祖母",
+      "en": "My grandmother turned 80 this year.",
+      "zh": "我奶奶今年八十歲了。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0233",
+    "zh": ["地方", "場所", "位置"],
+    "ex": {
+      "ja": "自転車を止める場所がありません。",
+      "furigana": "{自転車|じてんしゃ}を{止|と}める{場所|ばしょ}がありません。",
+      "target": "場所",
+      "en": "There's nowhere to park my bike.",
+      "zh": "沒有地方停腳踏車。"
+    },
+    "tags": ["places"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0234",
+    "zh": ["答案", "回答", "回覆"],
+    "ex": {
+      "ja": "答えがわかった人は手を上げてください。",
+      "furigana": "{答|こた}えがわかった{人|ひと}は{手|て}を{上|あ}げてください。",
+      "target": "答え",
+      "en": "If you know the answer, please raise your hand.",
+      "zh": "知道答案的人請舉手。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 1,
+    "note": "The list writes this noun 答 without okurigana; the usual modern spelling is 答え, which the example uses."
+  },
+  {
+    "id": "n4-v-0235",
+    "zh": ["當然", "不用說"],
+    "ex": {
+      "ja": "もちろん、私も行きます。",
+      "furigana": "もちろん、{私|わたし}も{行|い}きます。",
+      "target": "もちろん",
+      "en": "Of course I'm going too.",
+      "zh": "當然，我也要去。"
+    },
+    "tags": ["basic", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0236",
+    "zh": ["浸泡", "醃漬"],
+    "ex": {
+      "ja": "祖母は毎年、野菜を漬けています。",
+      "furigana": "{祖母|そぼ}は{毎年|まいとし}、{野菜|やさい}を{漬|つ}けています。",
+      "target": "漬けて",
+      "en": "My grandmother pickles vegetables every year.",
+      "zh": "我外婆每年都會醃漬蔬菜。"
+    },
+    "tags": ["food"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0237",
+    "zh": ["接待處", "櫃檯", "受理"],
+    "ex": {
+      "ja": "病院に着いたら、まず受付で名前を言ってください。",
+      "furigana": "{病院|びょういん}に{着|つ}いたら、まず{受付|うけつけ}で{名前|なまえ}を{言|い}ってください。",
+      "target": "受付",
+      "en": "When you get to the hospital, first give your name at reception.",
+      "zh": "到醫院後，請先在櫃檯報上姓名。"
+    },
+    "tags": ["places", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0238",
+    "zh": ["…之內", "…當中", "裡面"],
+    "ex": {
+      "ja": "この三つのうち、どれが一番好きですか。",
+      "furigana": "この{三|みっ}つのうち、どれが{一番|いちばん}{好|す}きですか。",
+      "target": "うち",
+      "en": "Of these three, which do you like best?",
+      "zh": "這三個當中，你最喜歡哪一個？"
+    },
+    "tags": ["position", "basic"],
+    "freq": 2,
+    "note": "In this sense (among, within) the word is usually written in kana, so the example uses うち."
+  },
+  {
+    "id": "n4-v-0239",
+    "zh": ["螢幕", "銀幕"],
+    "ex": {
+      "ja": "この映画館はスクリーンがとても大きいです。",
+      "furigana": "この{映画館|えいがかん}はスクリーンがとても{大|おお}きいです。",
+      "target": "スクリーン",
+      "en": "This movie theater has a very big screen.",
+      "zh": "這家電影院的銀幕非常大。"
+    },
+    "tags": ["technology", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n4-v-0240",
+    "zh": ["增加", "增多"],
+    "ex": {
+      "ja": "この町では外国人が増えてきました。",
+      "furigana": "この{町|まち}では{外国人|がいこくじん}が{増|ふ}えてきました。",
+      "target": "増えて",
+      "en": "The number of foreigners in this town has been growing.",
+      "zh": "這個城鎮的外國人越來越多了。"
+    },
+    "tags": ["numbers", "society"],
+    "freq": 2
+  }
+]

@@ -1,0 +1,350 @@
+{
+  "topic": "question-words",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "ka-words-more",
+      "title": { "en": "More か-words: いつか, どれか, どちらか, いくつか", "zhHant": "更多加「か」的說法：「いつか、どれか、どちらか、いくつか」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned {何|なに}か, だれか and どこか. Every question word works the same way: いつか \"some day, some time\", どれか \"any one of them\", どちらか \"one of the two\", いくつか \"a few, several\", and {何|なん} + counter + か \"a few\": {何人|なんにん}か \"a few people\", {何回|なんかい}か \"a few times\".",
+            "zhHant": "N5 學過「{何|なに}か」「だれか」「どこか」。其他疑問詞也是同樣的用法：「いつか」（總有一天、改天）、「どれか」（其中任何一個）、「どちらか」（兩個中的一個）、「いくつか」（幾個），以及「{何|なん}」＋量詞＋「か」（幾……）：「{何人|なんにん}か」（幾個人）、「{何回|なんかい}か」（幾次）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "が and を usually drop after these words, but other particles stay, after か: だれかに{聞|き}きます \"I'll ask someone\", どこかで{会|あ}いましたね \"We've met somewhere, haven't we?\" Compare the N5 も-words, where the particle comes before も: どこにも.",
+            "zhHant": "這些詞後面的「が」「を」通常省略，其他助詞則放在「か」的後面：「だれかに{聞|き}きます」（問問別人）、「どこかで{会|あ}いましたね」（我們在哪裡見過吧）。比較 N5 的「も」系列，助詞是放在「も」前面：「どこにも」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["いつか", { "en": "some day, some time", "zhHant": "總有一天、改天" }, "いつか{富士山|ふじさん}に{登|のぼ}りたいです。", { "en": "I want to climb Mount Fuji some day.", "zhHant": "總有一天我想去爬富士山。" }],
+            ["どれか", { "en": "any one (of three or more)", "zhHant": "（三個以上中的）任何一個" }, "この{中|なか}からどれか{一|ひと}つ{選|えら}んでください。", { "en": "Please choose any one of these.", "zhHant": "請從這裡面選一個。" }],
+            ["どちらか", { "en": "one of the two", "zhHant": "兩個中的一個" }, "{土曜日|どようび}か{日曜日|にちようび}のどちらかに{行|い}きます。", { "en": "I'll go on either Saturday or Sunday.", "zhHant": "我會在星期六或星期天其中一天去。" }],
+            ["いくつか", { "en": "a few, several", "zhHant": "幾個" }, "{質問|しつもん}がいくつかあります。", { "en": "I have a few questions.", "zhHant": "我有幾個問題。" }],
+            ["{何人|なんにん}か", { "en": "a few people", "zhHant": "幾個人" }, "{友達|ともだち}が{何人|なんにん}か{手伝|てつだ}いに{来|き}てくれました。", { "en": "A few friends came to help me.", "zhHant": "有幾個朋友來幫我。" }],
+            ["{何回|なんかい}か", { "en": "a few times", "zhHant": "幾次" }, "{京都|きょうと}には{何回|なんかい}か{行|い}ったことがあります。", { "en": "I've been to Kyoto a few times.", "zhHant": "我去過京都幾次。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-question-words-01",
+          "ask": { "en": "Which sentence means \"I want to go to Japan some day\"?", "zhHant": "哪一句的意思是『總有一天我想去日本』？" },
+          "options": [
+            "いつか{日本|にほん}に{行|い}きたいです。",
+            "いつも{日本|にほん}に{行|い}きたいです。",
+            "いつ{日本|にほん}に{行|い}きたいですか。",
+            "いつまで{日本|にほん}に{行|い}きたいです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "いつか is \"some day\". いつも means \"always\", いつ…ですか asks \"when\", and いつまで (until when) cannot be used without a question.",
+            "zhHant": "「いつか」是『總有一天』。「いつも」是『總是』，「いつ…ですか」是在問『什麼時候』，「いつまで」（到什麼時候）不用在疑問句以外。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-02",
+          "ja": "{赤|あか}と{青|あお}の（　）を{選|えら}んでください。",
+          "options": ["どちらか", "どれか", "だれか", "いくつか"],
+          "answer": 0,
+          "translation": { "en": "Please choose either red or blue.", "zhHant": "請在紅色和藍色中選一個。" },
+          "explain": {
+            "en": "There are two choices, so どちらか \"one of the two\". どれか is for three or more, だれか means \"someone\", and いくつか (several) makes no sense with only two colours.",
+            "zhHant": "選項只有兩個，所以用「どちらか」（兩個中的一個）。「どれか」用於三個以上，「だれか」是『某人』，「いくつか」（幾個）在只有兩種顏色時說不通。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "embedded-questions",
+      "title": { "en": "Questions inside a sentence: 〜か and 〜かどうか", "zhHant": "句子裡的疑問：「〜か」和「〜かどうか」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A question can sit inside a bigger sentence: \"Do you know where the station is?\" In Japanese, put the question in the plain form, end it with か, and follow it with a verb such as {知|し}っている, わかる, {教|おし}える or {聞|き}く: {駅|えき}がどこにあるか{知|し}っていますか. A noun or a な-adjective drops だ before か: {誕生日|たんじょうび}がいつか{教|おし}えてください.",
+            "zhHant": "問句可以放進一個更大的句子裡，例如『你知道車站在哪裡嗎？』。日語的做法是：把問句改成普通體，句尾加「か」，後面接「{知|し}っている」「わかる」「{教|おし}える」「{聞|き}く」等動詞：「{駅|えき}がどこにあるか{知|し}っていますか」。名詞和「な」形容詞後面的「だ」在「か」前面要去掉：「{誕生日|たんじょうび}がいつか{教|おし}えてください」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "When there is no question word and the question is yes or no, use かどうか \"whether or not\": {明日|あした}{来|く}るかどうか、まだわかりません \"I don't know yet whether he's coming tomorrow\". A question word and かどうか never appear together.",
+            "zhHant": "沒有疑問詞、問的是『是不是、會不會』時，用「かどうか」：「{明日|あした}{来|く}るかどうか、まだわかりません」是『還不知道他明天會不會來』。疑問詞和「かどうか」不會一起用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Direct question", "zhHant": "直接問句" },
+            { "en": "Inside a sentence", "zhHant": "放進句子裡" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{駅|えき}はどこにありますか。", "{駅|えき}がどこにあるか{知|し}っていますか。", { "en": "Do you know where the station is?", "zhHant": "你知道車站在哪裡嗎？" }],
+            ["{会議|かいぎ}は{何時|なんじ}からですか。", "{会議|かいぎ}が{何時|なんじ}からか{教|おし}えてください。", { "en": "Please tell me what time the meeting starts.", "zhHant": "請告訴我會議幾點開始。" }],
+            ["だれが{来|き}ますか。", "だれが{来|く}るかわかりません。", { "en": "I don't know who's coming.", "zhHant": "我不知道誰會來。" }],
+            ["{田中|たなか}さんは{来|き}ますか。", "{田中|たなか}さんが{来|く}るかどうか{聞|き}いてみます。", { "en": "I'll ask whether Tanaka-san is coming.", "zhHant": "我去問問看田中先生會不會來。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-question-words-03",
+          "ja": "{次|つぎ}のバスが{何時|なんじ}に{来|く}る（　）、{知|し}っていますか。",
+          "options": ["か", "かどうか", "が", "と"],
+          "answer": 0,
+          "translation": { "en": "Do you know what time the next bus comes?", "zhHant": "你知道下一班公車幾點來嗎？" },
+          "explain": {
+            "en": "The question inside the sentence has a question word ({何時|なんじ}), so it ends in か. かどうか is never used with a question word, and が and と cannot close a question.",
+            "zhHant": "句子裡的問句有疑問詞「{何時|なんじ}」，所以用「か」結尾。「かどうか」不和疑問詞一起用；「が」和「と」都不能用來結束問句。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-04",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{明日|あした}のパーティーに{行|い}けるかどうか、まだわかりません。",
+          "options": [
+            { "en": "I don't know yet whether I can go to tomorrow's party.", "zhHant": "我還不知道明天的派對能不能去。" },
+            { "en": "I can't go to tomorrow's party yet.", "zhHant": "我還不能去明天的派對。" },
+            { "en": "I don't know where tomorrow's party is.", "zhHant": "我不知道明天的派對在哪裡。" },
+            { "en": "I know I can go to tomorrow's party.", "zhHant": "我知道明天的派對我能去。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "かどうか means \"whether or not\", and まだわかりません \"I don't know yet\". There is no question word such as どこ, so it is not about where the party is.",
+            "zhHant": "「かどうか」是『是否』，「まだわかりません」是『還不知道』。句子裡沒有「どこ」這類疑問詞，所以不是在說派對的地點。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-any",
+      "title": { "en": "Question word + でも: any … at all", "zhHant": "疑問詞＋「でも」：任何……都" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A question word + でも means \"any … at all\", with an affirmative verb: いつでも \"any time\", だれでも \"anyone\", {何|なん}でも \"anything\", どこでも \"anywhere\", どれでも \"any of them\". {何|なん}でも is read なんでも. {何|なん}でも{食|た}べます \"I'll eat anything\" is the opposite of {何|なに}も{食|た}べません \"I don't eat anything\".",
+            "zhHant": "疑問詞＋「でも」表示『任何……都』，後面接肯定：「いつでも」（隨時）、「だれでも」（任何人）、「{何|なん}でも」（什麼都）、「どこでも」（哪裡都）、「どれでも」（哪一個都）。「{何|なん}でも」唸「なんでも」。「{何|なん}でも{食|た}べます」（什麼都吃）和「{何|なに}も{食|た}べません」（什麼都不吃）意思相反。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Some question words + も also go with an affirmative verb and mean \"all, every\": どれも \"every one of them\", どちらも \"both\", どこも \"everywhere\": どの{店|みせ}も{込|こ}んでいました \"Every shop was crowded\". だれも and {何|なに}も, on the other hand, are used only with a negative, as you learned at N5.",
+            "zhHant": "有些疑問詞＋「も」也可以接肯定，意思是『全部、每一個都』：「どれも」（每一個都）、「どちらも」（兩個都）、「どこも」（到處都）：「どの{店|みせ}も{込|こ}んでいました」是『每家店都很擠』。相對地，「だれも」和「{何|なに}も」只能接否定，這在 N5 已經學過。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["いつでも", { "en": "any time", "zhHant": "隨時" }, "いつでも{遊|あそ}びに{来|き}てください。", { "en": "Come and visit any time.", "zhHant": "隨時歡迎來玩。" }],
+            ["だれでも", { "en": "anyone", "zhHant": "任何人" }, "この{本|ほん}はだれでも{読|よ}めます。", { "en": "Anyone can read this book.", "zhHant": "這本書任何人都看得懂。" }],
+            ["{何|なん}でも", { "en": "anything", "zhHant": "什麼都" }, "{何|なん}でも{聞|き}いてください。", { "en": "Ask me anything.", "zhHant": "有什麼問題都可以問我。" }],
+            ["どこでも", { "en": "anywhere", "zhHant": "哪裡都" }, "このカードはどこでも{使|つか}えます。", { "en": "This card can be used anywhere.", "zhHant": "這張卡哪裡都能用。" }],
+            ["どれも", { "en": "every one of them", "zhHant": "每一個都" }, "どれもおいしそうですね。", { "en": "Every one of them looks delicious.", "zhHant": "每一個看起來都好好吃。" }],
+            ["どちらも", { "en": "both", "zhHant": "兩個都" }, "コーヒーも{紅茶|こうちゃ}も、どちらも{好|す}きです。", { "en": "I like both coffee and tea.", "zhHant": "咖啡和紅茶我兩個都喜歡。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-question-words-05",
+          "ja": "この{店|みせ}は{夜|よる}も{開|あ}いているので、（　）{買|か}い{物|もの}ができます。",
+          "options": ["いつでも", "いつか", "いつ", "いつまで"],
+          "answer": 0,
+          "translation": { "en": "This shop is open at night too, so you can shop any time.", "zhHant": "這家店晚上也有營業，所以隨時都可以買東西。" },
+          "explain": {
+            "en": "Because the shop is open at night as well, you can shop at any time: いつでも. いつか (some day) does not follow from the reason, and いつ and いつまで would need a question.",
+            "zhHant": "因為店晚上也開，所以什麼時候都可以買：「いつでも」。「いつか」（總有一天）和前面的理由接不起來；「いつ」和「いつまで」要用在問句裡。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-06",
+          "ask": { "en": "Which sentence means \"I'll eat anything\"?", "zhHant": "哪一句的意思是『我什麼都吃』？" },
+          "options": [
+            "{何|なん}でも{食|た}べます。",
+            "{何|なに}も{食|た}べません。",
+            "{何|なに}か{食|た}べます。",
+            "{何|なに}を{食|た}べますか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{何|なん}でも with an affirmative verb means \"anything at all\". {何|なに}も〜ません means \"nothing\", {何|なに}か \"something\", and {何|なに}を…か asks \"what\".",
+            "zhHant": "「{何|なん}でも」接肯定是『什麼都』。「{何|なに}も〜ません」是『什麼都不』，「{何|なに}か」是『某個東西』，「{何|なに}を…か」則是在問『什麼』。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-07",
+          "ja": "{全部|ぜんぶ}{食|た}べてみましたが、（　）おいしかったです。",
+          "options": ["どれも", "どれでも", "どれか", "どれ"],
+          "answer": 0,
+          "translation": { "en": "I tried them all, and every one of them was delicious.", "zhHant": "我全部都吃吃看了，每一個都很好吃。" },
+          "explain": {
+            "en": "You are describing all of them after trying them, so どれも \"every one\". どれでも means \"any one you like\" and does not describe a past fact, どれか is \"one of them\", and どれ alone asks \"which\".",
+            "zhHant": "吃過之後描述全部的情況，所以用「どれも」（每一個都）。「どれでも」是『任選一個都可以』，不用來描述過去的事實；「どれか」是『其中一個』；單獨的「どれ」則是問『哪一個』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "temo-no-matter",
+      "title": { "en": "Question word + ても: no matter what", "zhHant": "疑問詞＋「ても」：不管……都" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A question word + the て-form + も means \"no matter what, who, where…\": the result stays the same whatever happens. {何|なに}を{食|た}べても{太|ふと}りません \"No matter what I eat, I don't put on weight\". Other examples: だれが{来|き}ても, どこへ{行|い}っても, いつ{電話|でんわ}しても. With an い-adjective it becomes 〜くても: どんなに{高|たか}くても \"however expensive\".",
+            "zhHant": "疑問詞＋「て」形＋「も」表示『不管……都』：無論發生什麼，結果都一樣。「{何|なに}を{食|た}べても{太|ふと}りません」是『不管吃什麼都不會胖』。其他例子：「だれが{来|き}ても」「どこへ{行|い}っても」「いつ{電話|でんわ}しても」。「い」形容詞要變成「〜くても」：「どんなに{高|たか}くても」（再貴也……）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "いくら and どんなに + ても mean \"however much\": いくら{待|ま}っても、{彼|かれ}は{来|き}ませんでした \"However long I waited, he didn't come\". Here いくら does not ask a price. The second half is often a negative or something that did not go as hoped.",
+            "zhHant": "「いくら」和「どんなに」加上「〜ても」表示『再怎麼……也』：「いくら{待|ま}っても、{彼|かれ}は{来|き}ませんでした」是『不管我等了多久，他都沒來』。這裡的「いくら」不是問價錢。後半句常常是否定，或是不如預期的結果。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{何度|なんど}{読|よ}んでも、この{説明|せつめい}がわかりません。", "en": "No matter how many times I read it, I can't understand this explanation.", "zhHant": "不管看了幾次，我都看不懂這個說明。" },
+            { "ja": "だれに{聞|き}いても、{答|こた}えは{同|おな}じでした。", "en": "Whoever I asked, the answer was the same.", "zhHant": "不管問誰，答案都一樣。" },
+            { "ja": "いくら{練習|れんしゅう}しても、{上手|じょうず}になりません。", "en": "However much I practise, I don't get any better.", "zhHant": "不管再怎麼練習，都沒有進步。" },
+            { "ja": "どんなに{忙|いそが}しくても、{朝|あさ}ご{飯|はん}は{食|た}べます。", "en": "However busy I am, I eat breakfast.", "zhHant": "不管多忙，我都會吃早餐。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-question-words-08",
+          "ja": "いくら{電話|でんわ}を（　）、{田中|たなか}さんは{出|で}ませんでした。",
+          "options": ["かけても", "かけて", "かけたら", "かければ"],
+          "answer": 0,
+          "translation": { "en": "However many times I called, Tanaka-san didn't answer.", "zhHant": "不管我打了多少次電話，田中先生都沒有接。" },
+          "explain": {
+            "en": "いくら pairs with ても to mean \"however much\". The plain て-form, たら and ば cannot pair with いくら in a statement like this.",
+            "zhHant": "「いくら」要和「ても」搭配，表示『不管再怎麼……』。單純的「て」形、「たら」和「ば」都不能在這種敘述句裡和「いくら」搭配。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-09",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "どこへ{行|い}っても、{人|ひと}が{多|おお}かったです。",
+          "options": [
+            { "en": "Wherever we went, there were lots of people.", "zhHant": "不管去哪裡，人都很多。" },
+            { "en": "We didn't go anywhere because of the crowds.", "zhHant": "因為人太多，我們哪裡都沒去。" },
+            { "en": "Where did you go? Was it crowded?", "zhHant": "你去了哪裡？人多嗎？" },
+            { "en": "We went to one place that had lots of people.", "zhHant": "我們去了一個人很多的地方。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "どこへ + ても means \"no matter where\": every place was crowded. It is not a question, and it does not say that you stayed home or went to only one place.",
+            "zhHant": "「どこへ」＋「ても」是『不管去哪裡』：每個地方人都很多。這不是問句，也沒有說待在家裡或只去了一個地方。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "how-methods",
+      "title": { "en": "How and what to do: どうやって, どうすれば, なんで", "zhHant": "方法與對策：「どうやって」「どうすれば」「なんで」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "どうやって asks for a method: \"how, in what way\". {空港|くうこう}までどうやって{行|い}きますか \"How do you get to the airport?\" The answer explains the way, for example {電車|でんしゃ}で or バスに{乗|の}って. どう alone asks what something is like (N5: どうですか); to ask for a method, add やって. To ask for advice, \"what should I do?\", use the N4 conditionals: どうすればいいですか or どうしたらいいですか.",
+            "zhHant": "「どうやって」問方法，意思是『怎麼、用什麼方式』：「{空港|くうこう}までどうやって{行|い}きますか」是『到機場要怎麼去？』。回答時說明方法，例如「{電車|でんしゃ}で」或「バスに{乗|の}って」。單獨的「どう」是問事物怎麼樣（N5 的「どうですか」）；要問方法時要加「やって」。請教別人『該怎麼辦』時，用 N4 的條件形說「どうすればいいですか」或「どうしたらいいですか」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{何|なん}で can be read two ways, with different meanings. なんで is a casual \"why\", like どうして. なにで asks \"by what means\": {何|なに}で{来|き}ましたか \"How did you get here? (by bus? by train?)\". Because the written form is the same, careful speakers often say どうして for \"why\" and どうやって for \"how\".",
+            "zhHant": "「{何|なん}で」有兩種唸法，意思不同。「なんで」是口語的『為什麼』，和「どうして」一樣；「なにで」是問『用什麼方式』：「{何|なに}で{来|き}ましたか」是『你是怎麼來的？（搭公車？電車？）』。因為寫法相同，說話謹慎的人常用「どうして」問原因，用「どうやって」問方法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Question", "zhHant": "問句" },
+            { "en": "Asks about", "zhHant": "問的是" },
+            { "en": "Example answer", "zhHant": "回答例" }
+          ],
+          "rows": [
+            ["どうやって{行|い}きますか。", { "en": "a method", "zhHant": "方法" }, "バスに{乗|の}って{行|い}きます。"],
+            ["どうすればいいですか。", { "en": "advice: what to do", "zhHant": "建議：該怎麼辦" }, "{先生|せんせい}に{相談|そうだん}したらどうですか。"],
+            ["{何|なん}で{遅|おく}れたの？", { "en": "a reason (casual)", "zhHant": "原因（口語）" }, "{寝坊|ねぼう}しちゃったんだ。"],
+            ["{何|なに}で{来|き}ましたか。", { "en": "means of transport", "zhHant": "交通方式" }, "{自転車|じてんしゃ}で{来|き}ました。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-question-words-10",
+          "ask": {
+            "en": "Your friend answers {地下鉄|ちかてつ}に{乗|の}って、{二|ふた}つ{目|め}の{駅|えき}で{降|お}ります. What did you ask?",
+            "zhHant": "朋友回答：「{地下鉄|ちかてつ}に{乗|の}って、{二|ふた}つ{目|め}の{駅|えき}で{降|お}ります。」你問的是哪一句？"
+          },
+          "options": [
+            "{動物園|どうぶつえん}までどうやって{行|い}きますか。",
+            "{動物園|どうぶつえん}はどうですか。",
+            "どうして{動物園|どうぶつえん}に{行|い}きますか。",
+            "{動物園|どうぶつえん}にいつ{行|い}きますか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The answer explains a way of getting there, so the question was どうやって. どうですか asks what the zoo is like, どうして asks why, and いつ asks when.",
+            "zhHant": "回答說明的是怎麼去，所以問句用「どうやって」。「どうですか」是問動物園怎麼樣，「どうして」問原因，「いつ」問時間。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-11",
+          "ja": "{財布|さいふ}をなくしてしまいました。（　）いいですか。",
+          "options": ["どうすれば", "どうやって", "なぜ", "どんなに"],
+          "answer": 0,
+          "translation": { "en": "I've lost my wallet. What should I do?", "zhHant": "我把錢包弄丟了，該怎麼辦才好？" },
+          "explain": {
+            "en": "どうすればいいですか asks for advice. どうやって needs a verb after it, なぜ asks why, and どんなに goes with ても or an exclamation, not with a request for advice.",
+            "zhHant": "「どうすればいいですか」是在請教該怎麼辦。「どうやって」後面要接動詞，「なぜ」是問原因，「どんなに」要和「ても」或感嘆句一起用，不能用來請教對策。"
+          }
+        },
+        {
+          "id": "n4-q-question-words-12",
+          "ask": { "en": "What does {何|なん}で mean in this casual sentence?", "zhHant": "在這句口語裡，「{何|なん}で」是什麼意思？" },
+          "ja": "{何|なん}で{昨日|きのう}{来|こ}なかったの？",
+          "options": [
+            { "en": "why", "zhHant": "為什麼" },
+            { "en": "by what means", "zhHant": "用什麼方式" },
+            { "en": "what time", "zhHant": "幾點" },
+            { "en": "with whom", "zhHant": "和誰" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Why didn't you come yesterday?", "zhHant": "你昨天為什麼沒來？" },
+          "explain": {
+            "en": "Read なんで, it is a casual \"why\", and the answer would be a reason such as {熱|ねつ}があったんだ. \"By what means\" is {何|なに}で and does not fit \"didn't come\".",
+            "zhHant": "唸作「なんで」時是口語的『為什麼』，回答會是原因，例如「{熱|ねつ}があったんだ」。『用什麼方式』是「{何|なに}で」，和『沒來』接不起來。"
+          }
+        }
+      ]
+    }
+  ]
+}

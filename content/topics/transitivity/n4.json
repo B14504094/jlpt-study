@@ -1,0 +1,397 @@
+{
+  "topic": "transitivity",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "aru-eru-pairs",
+      "title": { "en": "More pairs with -aru and -eru", "zhHant": "更多 -aru 和 -eru 的動詞對" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met {始|はじ}まる／{始|はじ}める, {閉|し}まる／{閉|し}める and {止|と}まる／{止|と}める. Many N4 pairs follow the same pattern: the verb in -aru is intransitive and takes が, the verb in -eru is transitive and takes を. {見|み}つかる／{見|み}つける is the same pattern with -karu and -keru.",
+            "zhHant": "N5 學過「{始|はじ}まる／{始|はじ}める」「{閉|し}まる／{閉|し}める」「{止|と}まる／{止|と}める」。很多 N4 的動詞對也是同樣的模式：-aru 結尾的是自動詞，用「が」；-eru 結尾的是他動詞，用「を」。「{見|み}つかる／{見|み}つける」也是同一個模式，只是變成 -karu 和 -keru。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{決|き}まる", { "en": "be decided", "zhHant": "（事情）決定了" }, "{決|き}める", { "en": "decide", "zhHant": "決定" }],
+            ["{変|か}わる", { "en": "change", "zhHant": "（自己）改變" }, "{変|か}える", { "en": "change (something)", "zhHant": "改變（某物）" }],
+            ["{集|あつ}まる", { "en": "gather, come together", "zhHant": "聚集" }, "{集|あつ}める", { "en": "collect, gather (things, people)", "zhHant": "收集、召集" }],
+            ["{上|あ}がる", { "en": "go up, rise", "zhHant": "上升" }, "{上|あ}げる", { "en": "raise, lift", "zhHant": "提高、舉起" }],
+            ["{下|さ}がる", { "en": "go down, fall", "zhHant": "下降" }, "{下|さ}げる", { "en": "lower", "zhHant": "降低" }],
+            ["{見|み}つかる", { "en": "be found, turn up", "zhHant": "被找到" }, "{見|み}つける", { "en": "find", "zhHant": "找到" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{旅行|りょこう}の{日|ひ}が{決|き}まりました。", "en": "The date of the trip has been decided.", "zhHant": "旅行的日期決定了。" },
+            { "ja": "みんなで{旅行|りょこう}の{日|ひ}を{決|き}めました。", "en": "We decided the date of the trip together.", "zhHant": "大家一起決定了旅行的日期。" },
+            { "ja": "{駅|えき}の{前|まえ}に{人|ひと}がたくさん{集|あつ}まっています。", "en": "Lots of people have gathered in front of the station.", "zhHant": "車站前聚集了很多人。" },
+            { "ja": "{来月|らいげつ}から{電車|でんしゃ}の{値段|ねだん}が{上|あ}がります。", "en": "Train fares go up from next month.", "zhHant": "下個月起電車票價要漲了。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-transitivity-01",
+          "ja": "{会議|かいぎ}の{日|ひ}が（　）。",
+          "options": ["{決|き}まりました", "{決|き}めました", "{集|あつ}めました", "{変|か}えました"],
+          "answer": 0,
+          "translation": { "en": "The date of the meeting has been decided.", "zhHant": "會議的日期決定了。" },
+          "explain": {
+            "en": "The date is marked with が, so the verb must be intransitive: {決|き}まりました. {決|き}めました, {集|あつ}めました and {変|か}えました are transitive and need を: {日|ひ}を{決|き}めました.",
+            "zhHant": "日期用「が」表示，所以要用自動詞「{決|き}まりました」。「{決|き}めました」「{集|あつ}めました」「{変|か}えました」都是他動詞，要用「を」：「{日|ひ}を{決|き}めました」。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-02",
+          "ja": "{趣味|しゅみ}で{古|ふる}い{切手|きって}を（　）います。",
+          "options": ["{集|あつ}めて", "{集|あつ}まって", "{見|み}つかって", "{上|あ}がって"],
+          "answer": 0,
+          "translation": { "en": "I collect old stamps as a hobby.", "zhHant": "我的興趣是收集舊郵票。" },
+          "explain": {
+            "en": "You do something to the stamps, marked with を, so the transitive {集|あつ}める is needed. {集|あつ}まる, {見|み}つかる and {上|あ}がる are intransitive and cannot take an object with を.",
+            "zhHant": "是你對郵票（用「を」表示）做動作，所以要用他動詞「{集|あつ}める」。「{集|あつ}まる」「{見|み}つかる」「{上|あ}がる」都是自動詞，不能用「を」帶受詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "su-pairs",
+      "title": { "en": "Pairs where the transitive verb ends in す", "zhHant": "他動詞以「す」結尾的動詞對" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The N5 rule still holds: in a pair, the verb that ends in す is transitive. What changes is the shape of the intransitive partner. Learning the pairs in these small groups makes them easier to remember.",
+            "zhHant": "N5 的規則依然適用：一對動詞中，以「す」結尾的是他動詞。不同的是自動詞那一邊的形狀。把它們分成下面幾個小組來記，會比較容易。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pattern", "zhHant": "模式" },
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [{ "en": "-iru / -osu", "zhHant": "-iru／-osu" }, "{起|お}きる", "{起|お}こす", { "en": "get up / wake (someone) up", "zhHant": "起床／叫醒（某人）" }],
+            [{ "en": "-iru / -osu", "zhHant": "-iru／-osu" }, "{落|お}ちる", "{落|お}とす", { "en": "fall / drop (something)", "zhHant": "掉落／弄掉（某物）" }],
+            [{ "en": "-reru / -su", "zhHant": "-reru／-su" }, "{壊|こわ}れる", "{壊|こわ}す", { "en": "break / break (something)", "zhHant": "壞掉／弄壞" }],
+            [{ "en": "-reru / -su", "zhHant": "-reru／-su" }, "{汚|よご}れる", "{汚|よご}す", { "en": "get dirty / make dirty", "zhHant": "變髒／弄髒" }],
+            [{ "en": "-reru / -su", "zhHant": "-reru／-su" }, "{倒|たお}れる", "{倒|たお}す", { "en": "fall over / knock over", "zhHant": "倒下／弄倒" }],
+            [{ "en": "-ru / -su", "zhHant": "-ru／-su" }, "{直|なお}る", "{直|なお}す", { "en": "be fixed / fix", "zhHant": "修好了／修理" }],
+            [{ "en": "-ru / -su", "zhHant": "-ru／-su" }, "{残|のこ}る", "{残|のこ}す", { "en": "be left over / leave", "zhHant": "剩下／留下" }],
+            [{ "en": "-ru / -su", "zhHant": "-ru／-su" }, "{戻|もど}る", "{戻|もど}す", { "en": "go back / put back", "zhHant": "回到／放回" }],
+            [{ "en": "-u / -asu", "zhHant": "-u／-asu" }, "{動|うご}く", "{動|うご}かす", { "en": "move / move (something)", "zhHant": "動／移動（某物）" }],
+            [{ "en": "-u / -asu", "zhHant": "-u／-asu" }, "{沸|わ}く", "{沸|わ}かす", { "en": "boil / boil (water)", "zhHant": "（水）燒開／燒（水）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{直|なお}る／{直|なお}す has a twin with the same sound: {治|なお}る／{治|なお}す, used for illness and injuries. A broken bicycle is {直|なお}る, a cold is {治|なお}る.",
+            "zhHant": "「{直|なお}る／{直|なお}す」有一對同音的動詞「{治|なお}る／{治|なお}す」，用在疾病和傷。壞掉的腳踏車用「{直|なお}る」，感冒用「{治|なお}る」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{明日|あした}、{六時|ろくじ}に{起|お}こしてください。", "en": "Please wake me up at six tomorrow.", "zhHant": "明天請在六點叫我起床。" },
+            { "ja": "{階段|かいだん}で{財布|さいふ}を{落|お}としました。", "en": "I dropped my wallet on the stairs.", "zhHant": "我在樓梯上掉了錢包。" },
+            { "ja": "パソコンが{壊|こわ}れて、{動|うご}きません。", "en": "My computer has broken and won't work.", "zhHant": "電腦壞了，不會動。" },
+            { "ja": "{風邪|かぜ}がやっと{治|なお}りました。", "en": "My cold has finally gone.", "zhHant": "感冒終於好了。" },
+            { "ja": "お{茶|ちゃ}を{入|い}れますから、お{湯|ゆ}を{沸|わ}かしています。", "en": "I'm boiling some water to make tea.", "zhHant": "我要泡茶，所以正在燒開水。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-transitivity-03",
+          "ask": { "en": "Which verb is the transitive partner of {起|お}きる?", "zhHant": "「{起|お}きる」對應的他動詞是哪一個？" },
+          "options": ["{起|お}こす", "{倒|たお}す", "{落|お}とす", "{残|のこ}す"],
+          "answer": 0,
+          "explain": {
+            "en": "{起|お}きる／{起|お}こす follows the -iru / -osu pattern: {子供|こども}が{起|お}きる (the child gets up), {子供|こども}を{起|お}こす (wake the child up). {倒|たお}す, {落|お}とす and {残|のこ}す are partners of {倒|たお}れる, {落|お}ちる and {残|のこ}る.",
+            "zhHant": "「{起|お}きる／{起|お}こす」是 -iru／-osu 的模式：「{子供|こども}が{起|お}きる」（孩子起床），「{子供|こども}を{起|お}こす」（叫醒孩子）。「{倒|たお}す」「{落|お}とす」「{残|のこ}す」分別是「{倒|たお}れる」「{落|お}ちる」「{残|のこ}る」的他動詞。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-04",
+          "ja": "{台風|たいふう}で{公園|こうえん}の{木|き}が（　）。",
+          "options": ["{倒|たお}れました", "{倒|たお}しました", "{落|お}としました", "{壊|こわ}しました"],
+          "answer": 0,
+          "translation": { "en": "A tree in the park fell over in the typhoon.", "zhHant": "公園的樹被颱風吹倒了。" },
+          "explain": {
+            "en": "The tree is marked with が and nobody did it on purpose, so the intransitive {倒|たお}れました is right. {倒|たお}しました, {落|お}としました and {壊|こわ}しました are transitive: they need a person who acts and an object with を.",
+            "zhHant": "樹用「が」表示，也沒有人故意去做，所以用自動詞「{倒|たお}れました」。「{倒|たお}しました」「{落|お}としました」「{壊|こわ}しました」都是他動詞，需要有做動作的人和用「を」表示的受詞。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-05",
+          "ja": "あ、お{湯|ゆ}が（　）よ。",
+          "options": ["{沸|わ}きました", "{沸|わ}かしました", "{動|うご}かしました", "{戻|もど}しました"],
+          "answer": 0,
+          "translation": { "en": "Oh, the water has boiled.", "zhHant": "啊，水開了喔。" },
+          "explain": {
+            "en": "The water itself boils, and it is marked with が, so use the intransitive {沸|わ}きました. {沸|わ}かしました would need お{湯|ゆ}を: \"I boiled the water\". {動|うご}かしました and {戻|もど}しました are transitive too, and do not fit the meaning.",
+            "zhHant": "是水自己燒開，而且用「が」表示，所以用自動詞「{沸|わ}きました」。「{沸|わ}かしました」要說「お{湯|ゆ}を」，意思是『我把水燒開了』。「{動|うご}かしました」「{戻|もど}しました」也是他動詞，意思也不對。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eru-verbs",
+      "title": { "en": "-eru verbs: intransitive or transitive?", "zhHant": "-eru 結尾的動詞：自動詞還是他動詞？" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The -eru ending is the tricky one, because it can go either way. Verbs in -reru that have a partner are almost always intransitive: {壊|こわ}れる, {汚|よご}れる, {倒|たお}れる above, and {割|わ}れる and {折|お}れる below. The one exception you already know is {入|い}れる, which is transitive. {焼|や}ける belongs with them too: when the partner is a short -u verb such as {割|わ}る or {焼|や}く, the -eru verb is the intransitive one.",
+            "zhHant": "-eru 結尾最麻煩，因為兩種都有可能。有成對動詞的 -reru 動詞幾乎都是自動詞：上面的「{壊|こわ}れる」「{汚|よご}れる」「{倒|たお}れる」，以及下面的「{割|わ}れる」「{折|お}れる」。唯一已經學過的例外是他動詞「{入|い}れる」。「{焼|や}ける」也屬於這一類：如果另一個動詞是「{割|わ}る」「{焼|や}く」這種短的 -u 動詞，-eru 那一個就是自動詞。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "-eru is intransitive: things that break, snap or burn", "zhHant": "-eru 是自動詞：破掉、折斷、烤焦的東西" },
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{割|わ}れる", { "en": "(glass, a plate) breaks", "zhHant": "（玻璃、盤子）破掉" }, "{割|わ}る", { "en": "break (glass); crack (an egg)", "zhHant": "打破（玻璃）；打（蛋）" }],
+            ["{折|お}れる", { "en": "(a stick, a bone) snaps", "zhHant": "（棍子、骨頭）折斷" }, "{折|お}る", { "en": "snap; fold (paper)", "zhHant": "折斷；摺（紙）" }],
+            ["{焼|や}ける", { "en": "be grilled, be baked; burn", "zhHant": "烤好；燒起來" }, "{焼|や}く", { "en": "grill, bake", "zhHant": "烤、煎" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In another group it is the other way round: the -u verb is intransitive and the -eru verb is transitive. You know one pair from N5, {開|あ}く／{開|あ}ける. There is no sound rule here, so learn these as pairs.",
+            "zhHant": "另一組則正好相反：-u 動詞是自動詞，-eru 動詞是他動詞。N5 學過的「{開|あ}く／{開|あ}ける」就是這一類。這裡沒有發音上的規則，只能成對記住。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "-eru is transitive", "zhHant": "-eru 是他動詞" },
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{付|つ}く", { "en": "be attached, stick", "zhHant": "附著、沾上" }, "{付|つ}ける", { "en": "attach, put on", "zhHant": "裝上、縫上" }],
+            ["{届|とど}く", { "en": "arrive, be delivered", "zhHant": "送到、寄到" }, "{届|とど}ける", { "en": "deliver, take (to someone)", "zhHant": "送去、交給" }],
+            ["{続|つづ}く", { "en": "continue, go on", "zhHant": "持續" }, "{続|つづ}ける", { "en": "continue (doing something)", "zhHant": "繼續（做某事）" }],
+            ["{育|そだ}つ", { "en": "grow up", "zhHant": "成長" }, "{育|そだ}てる", { "en": "bring up, grow (plants)", "zhHant": "養育、栽培" }],
+            ["{建|た}つ", { "en": "be built", "zhHant": "蓋好、建成" }, "{建|た}てる", { "en": "build", "zhHant": "建造" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{落|お}としたコップが{割|わ}れました。", "en": "The glass I dropped broke.", "zhHant": "我掉下去的杯子破了。" },
+            { "ja": "{国|くに}の{母|はは}から{荷物|にもつ}が{届|とど}きました。", "en": "A parcel has arrived from my mother back home.", "zhHant": "家鄉的媽媽寄來的包裹到了。" },
+            { "ja": "{友|とも}だちの{家|いえ}に{忘|わす}れ{物|もの}を{届|とど}けました。", "en": "I took a thing my friend had left behind to their house.", "zhHant": "我把朋友忘記的東西送到他家。" },
+            { "ja": "{雨|あめ}が{三日|みっか}も{続|つづ}いています。", "en": "It has been raining for three whole days.", "zhHant": "雨已經連續下了三天。" },
+            { "ja": "{駅|えき}の{前|まえ}に{新|あたら}しいビルが{建|た}ちました。", "en": "A new building has gone up in front of the station.", "zhHant": "車站前蓋好了一棟新大樓。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-transitivity-06",
+          "ask": { "en": "Which of these verbs is intransitive?", "zhHant": "下面哪一個是自動詞？" },
+          "options": ["{割|わ}れる", "{届|とど}ける", "{育|そだ}てる", "{折|お}る"],
+          "answer": 0,
+          "explain": {
+            "en": "{割|わ}れる is a -reru verb with the short partner {割|わ}る, so it is intransitive: コップが{割|わ}れる. {届|とど}ける and {育|そだ}てる are the transitive partners of {届|とど}く and {育|そだ}つ, and {折|お}る is the transitive partner of {折|お}れる.",
+            "zhHant": "「{割|わ}れる」是 -reru 動詞，另一個是短的「{割|わ}る」，所以是自動詞：「コップが{割|わ}れる」。「{届|とど}ける」「{育|そだ}てる」是「{届|とど}く」「{育|そだ}つ」的他動詞，「{折|お}る」是「{折|お}れる」的他動詞。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-07",
+          "ja": "{国|くに}の{母|はは}から{荷物|にもつ}が（　）。",
+          "options": ["{届|とど}きました", "{届|とど}けました", "{続|つづ}けました", "{建|た}てました"],
+          "answer": 0,
+          "translation": { "en": "A parcel has arrived from my mother back home.", "zhHant": "家鄉的媽媽寄來的包裹到了。" },
+          "explain": {
+            "en": "The parcel, marked with が, arrives by itself, so the intransitive {届|とど}きました is right. In this pair -eru is the transitive verb: {届|とど}ける means \"take, deliver\" and needs を. {続|つづ}ける and {建|た}てる are transitive too.",
+            "zhHant": "包裹用「が」表示，是它自己送到，所以用自動詞「{届|とど}きました」。這一對裡 -eru 是他動詞：「{届|とど}ける」是『送去、交給』，要用「を」。「{続|つづ}ける」「{建|た}てる」也是他動詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-aru",
+      "title": { "en": "〜てある: left that way on purpose", "zhHant": "「〜てある」：特地弄好、維持原狀" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A transitive verb + てある describes a state that someone created on purpose and left that way, usually to get ready for something. The thing is marked with が (or は), and the person who did it is not mentioned. Compare it with an intransitive verb + ている from N5, which simply describes what you see.",
+            "zhHant": "他動詞加「てある」表示某人特地做了某件事，並讓它維持那個狀態，通常是為了做準備。東西用「が」（或「は」）表示，做這件事的人不提。可以和 N5 學過的自動詞加「ている」比較，後者只是描述眼前看到的狀態。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Intransitive + ている", "zhHant": "自動詞＋「ている」" },
+            { "en": "Transitive + てある", "zhHant": "他動詞＋「てある」" },
+            { "en": "What てある adds", "zhHant": "「てある」多了什麼意思" }
+          ],
+          "rows": [
+            ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けてあります。", { "en": "someone opened it on purpose, for example to let air in", "zhHant": "有人特地打開了，例如為了通風" }],
+            ["{電気|でんき}がついています。", "{電気|でんき}がつけてあります。", { "en": "someone left it on, for example for a person coming home late", "zhHant": "有人特地開著，例如為了晚回家的人" }],
+            ["{机|つくえ}がきれいに{並|なら}んでいます。", "{机|つくえ}がきれいに{並|なら}べてあります。", { "en": "someone arranged them, for example for a meeting", "zhHant": "有人特地排好了，例如為了開會" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "てある works with any transitive verb, even one without a partner: {黒板|こくばん}に{名前|なまえ}が{書|か}いてあります, \"a name is written on the board\". Keep it apart from transitive + ている, which describes someone doing the action: {窓|まど}を{開|あ}けています. And never use てある with an intransitive verb: {窓|まど}が{開|あ}いてあります is wrong.",
+            "zhHant": "「てある」可以接任何他動詞，沒有成對的動詞也可以：「{黒板|こくばん}に{名前|なまえ}が{書|か}いてあります」（黑板上寫著名字）。不要和他動詞加「ている」搞混，後者是某人正在做那個動作：「{窓|まど}を{開|あ}けています」。另外，自動詞絕對不能接「てある」：「{窓|まど}が{開|あ}いてあります」是錯的。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜ておく (do in advance) and 〜てある are two sides of the same preparation. First you act: {会議室|かいぎしつ}の{冷房|れいぼう}をつけておきました. Afterwards the result is there: {冷房|れいぼう}がつけてあります.",
+            "zhHant": "「〜ておく」（事先做好）和「〜てある」是同一個準備的兩面。先做動作：「{会議室|かいぎしつ}の{冷房|れいぼう}をつけておきました」。之後結果就在那裡：「{冷房|れいぼう}がつけてあります」。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{明日|あした}のパーティーの{準備|じゅんび}はどうですか。", "en": "How are the preparations for tomorrow's party going?", "zhHant": "明天派對的準備怎麼樣了？" },
+            { "speaker": "B", "ja": "{飲|の}み{物|もの}はもう{買|か}ってあります。テーブルも{並|なら}べてあります。", "en": "The drinks are already bought, and the tables are set out.", "zhHant": "飲料已經買好了，桌子也排好了。" },
+            { "speaker": "A", "ja": "ありがとうございます。{料理|りょうり}は？", "en": "Thank you. What about the food?", "zhHant": "謝謝。那菜呢？" },
+            { "speaker": "B", "ja": "{料理|りょうり}はまだです。{明日|あした}の{朝|あさ}、{作|つく}っておきます。", "en": "Not yet. I'll make it tomorrow morning, before the party.", "zhHant": "菜還沒做。明天早上我會先做好。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-transitivity-08",
+          "ask": { "en": "Which sentence tells you that someone opened the window on purpose and left it open?", "zhHant": "哪一句表示有人特地打開了窗戶，並讓它開著？" },
+          "options": ["{窓|まど}が{開|あ}けてあります。", "{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}きました。", "{窓|まど}が{開|あ}いてあります。"],
+          "answer": 0,
+          "explain": {
+            "en": "Transitive + てある shows a state someone created on purpose. {開|あ}いています only describes an open window, and {開|あ}きました reports that it opened. {開|あ}いてあります is wrong, because てある cannot follow an intransitive verb.",
+            "zhHant": "他動詞加「てある」表示有人特地造成的狀態。「{開|あ}いています」只描述窗戶開著，「{開|あ}きました」是說窗戶開了。「{開|あ}いてあります」是錯的，因為自動詞不能接「てある」。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-09",
+          "ask": { "en": "Which sentence is NOT correct?", "zhHant": "哪一句是錯的？" },
+          "options": ["{電気|でんき}がついてあります。", "{電気|でんき}がつけてあります。", "{電気|でんき}がついています。", "{電気|でんき}をつけています。"],
+          "answer": 0,
+          "explain": {
+            "en": "つく is intransitive, so it cannot take てある. The others are fine: つけてあります (someone has turned it on and left it on), ついています (the light is on) and をつけています (someone is turning it on).",
+            "zhHant": "「つく」是自動詞，不能接「てある」。其他三句都正確：「つけてあります」（有人開了燈並讓它開著）、「ついています」（燈亮著）、「をつけています」（有人正在開燈）。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-10",
+          "ja": "{飲|の}み{物|もの}はもう{冷蔵庫|れいぞうこ}に（　）あります。",
+          "options": ["{入|い}れて", "{入|はい}って", "{入|い}れる", "{入|はい}る"],
+          "answer": 0,
+          "translation": { "en": "The drinks have already been put in the fridge.", "zhHant": "飲料已經放進冰箱了。" },
+          "explain": {
+            "en": "てある needs the て-form of a transitive verb: {入|い}れてあります, someone put them in on purpose. {入|はい}る is intransitive, so {入|はい}ってあります is wrong (the state would be {入|はい}っています), and the dictionary form cannot come before ある here.",
+            "zhHant": "「てある」前面要用他動詞的「て形」：「{入|い}れてあります」，表示有人特地放進去了。「{入|はい}る」是自動詞，所以「{入|はい}ってあります」是錯的（狀態要說「{入|はい}っています」）；辭書形也不能放在這裡的「ある」前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "who-did-it",
+      "title": { "en": "Who did it? Choosing the verb when things go wrong", "zhHant": "是誰做的？出狀況時怎麼選動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "When something goes wrong, the choice of verb says something about responsibility. The intransitive verb only reports what happened: コップが{割|わ}れました, \"the glass broke\". The transitive verb says someone did it: コップを{割|わ}りました, \"I broke the glass\". If it was your fault, use the transitive verb, usually with 〜てしまいました, when you apologise. The intransitive verb can sound as if you are avoiding the blame.",
+            "zhHant": "出狀況的時候，選哪個動詞會透露出責任在誰。自動詞只是報告發生了什麼：「コップが{割|わ}れました」（杯子破了）。他動詞則表示有人做了這件事：「コップを{割|わ}りました」（我打破了杯子）。如果是自己的錯，道歉時要用他動詞，通常加上「〜てしまいました」。用自動詞聽起來可能像在推卸責任。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Intransitive verbs are also the natural way to say that something won't work, without blaming anyone: ドアが{開|あ}きません (the door won't open), パソコンが{動|うご}きません (the computer won't work). And when a lost thing turns up, Japanese usually says {財布|さいふ}が{見|み}つかりました rather than focusing on who found it.",
+            "zhHant": "要說某個東西不能用、又不想怪誰的時候，自動詞也是最自然的說法：「ドアが{開|あ}きません」（門打不開）、「パソコンが{動|うご}きません」（電腦不動了）。弄丟的東西找到時，日語通常說「{財布|さいふ}が{見|み}つかりました」，而不強調是誰找到的。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "あっ、すみません！コップを{割|わ}ってしまいました。", "en": "Oh, I'm so sorry! I've broken a glass.", "zhHant": "啊，對不起！我把杯子打破了。" },
+            { "speaker": "B", "ja": "{大丈夫|だいじょうぶ}ですか。けがはありませんか。", "en": "Are you all right? You're not hurt?", "zhHant": "你還好嗎？有沒有受傷？" },
+            { "speaker": "A", "ja": "はい、{大丈夫|だいじょうぶ}です。{本当|ほんとう}にすみません。", "en": "Yes, I'm fine. I'm really sorry.", "zhHant": "沒事，我很好。真的很抱歉。" },
+            { "speaker": "B", "ja": "いいですよ。{古|ふる}いコップですから。", "en": "Don't worry. It was an old glass.", "zhHant": "沒關係啦，那是個舊杯子。" }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "すみません、{借|か}りた{本|ほん}を{汚|よご}してしまいました。", "en": "I'm sorry, I got the book I borrowed dirty.", "zhHant": "對不起，我把借來的書弄髒了。" },
+            { "ja": "{強|つよ}い{風|かぜ}で{窓|まど}ガラスが{割|わ}れました。", "en": "A window broke in the strong wind.", "zhHant": "窗戶玻璃被強風吹破了。" },
+            { "ja": "このドア、{開|あ}かないんですが…。", "en": "This door won't open…", "zhHant": "這扇門打不開……" },
+            { "ja": "なくした{鍵|かぎ}が{見|み}つかりました。", "en": "The key I lost has turned up.", "zhHant": "弄丟的鑰匙找到了。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-transitivity-11",
+          "ask": { "en": "At a friend's house you broke a glass. Which sentence admits it was you?", "zhHant": "你在朋友家打破了杯子。哪一句承認是你做的？" },
+          "options": [
+            "すみません、コップを{割|わ}ってしまいました。",
+            "すみません、コップが{割|わ}れてしまいました。",
+            "すみません、コップが{割|わ}れてあります。",
+            "すみません、コップが{割|わ}りました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The transitive {割|わ}る with を says that you did it. コップが{割|わ}れてしまいました only reports that the glass broke. {割|わ}れてあります is wrong, because てある needs a transitive verb, and コップが{割|わ}りました makes the glass the one who broke something.",
+            "zhHant": "用「を」加他動詞「{割|わ}る」，表示是你做的。「コップが{割|わ}れてしまいました」只是報告杯子破了。「{割|わ}れてあります」是錯的，因為「てある」要接他動詞；「コップが{割|わ}りました」則變成杯子打破了東西。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-12",
+          "ask": { "en": "You press the switch, but your computer does nothing. What do you say?", "zhHant": "你按了開關，但電腦一點反應也沒有。你會怎麼說？" },
+          "options": ["パソコンが{動|うご}かないんです。", "パソコンを{動|うご}かないんです。", "パソコンが{動|うご}かさないんです。", "パソコンを{動|うご}いてください。"],
+          "answer": 0,
+          "explain": {
+            "en": "The computer itself won't work, so use the intransitive {動|うご}く with が. {動|うご}く cannot take を, {動|うご}かす needs を and a person who moves something, and {動|うご}いてください with を is not possible either.",
+            "zhHant": "是電腦自己不動，所以用「が」加自動詞「{動|うご}く」。「{動|うご}く」不能用「を」，「{動|うご}かす」要用「を」而且要有移動東西的人，「を{動|うご}いてください」也不成立。"
+          }
+        },
+        {
+          "id": "n4-q-transitivity-13",
+          "ja": "{昨日|きのう}なくした{財布|さいふ}が（　）。",
+          "options": ["{見|み}つかりました", "{見|み}つけました", "{落|お}としました", "{残|のこ}しました"],
+          "answer": 0,
+          "translation": { "en": "The wallet I lost yesterday has turned up.", "zhHant": "昨天弄丟的錢包找到了。" },
+          "explain": {
+            "en": "The wallet is marked with が, so the verb must be intransitive: {見|み}つかりました. {見|み}つけました, {落|お}としました and {残|のこ}しました are transitive and would need {財布|さいふ}を.",
+            "zhHant": "錢包用「が」表示，所以要用自動詞「{見|み}つかりました」。「{見|み}つけました」「{落|お}としました」「{残|のこ}しました」都是他動詞，要說「{財布|さいふ}を」。"
+          }
+        }
+      ]
+    }
+  ]
+}

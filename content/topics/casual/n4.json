@@ -1,0 +1,408 @@
+{
+  "topic": "casual",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "shortened-te",
+      "title": { "en": "〜てる, 〜とく, 〜ちゃう: shortened て-forms", "zhHant": "「〜てる」「〜とく」「〜ちゃう」：縮短的「て形」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In casual speech the て-form often melts into the verb that follows it. You know the full forms from N4 grammar: 〜ている, 〜ておく, 〜てしまう and 〜ていく. Between friends they are almost always shortened. When the て-form ends in で, the short forms start with d or j: {読|よ}んでる, {読|よ}んどく, {飲|の}んじゃう.",
+            "zhHant": "在口語中，「て形」常常和後面的動詞連在一起變短。完整的形式在 N4 文法裡學過：「〜ている」「〜ておく」「〜てしまう」「〜ていく」。朋友之間幾乎都說縮短的形式。「て形」以「で」結尾時，縮短的形式也跟著變成濁音：「{読|よ}んでる」「{読|よ}んどく」「{飲|の}んじゃう」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Full form", "zhHant": "完整形式" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜ている", "〜てる", "{今|いま}、{何|なに}してる？", { "en": "What are you doing now?", "zhHant": "你現在在做什麼？" }],
+            ["〜でいる", "〜でる", "{何|なに}{読|よ}んでる？", { "en": "What are you reading?", "zhHant": "你在看什麼書？" }],
+            ["〜ておく", "〜とく", "{飲|の}み{物|もの}、{買|か}っとくね。", { "en": "I'll buy the drinks (in advance).", "zhHant": "飲料我先買好喔。" }],
+            ["〜でおく", "〜どく", "{明日|あした}までに{読|よ}んどく。", { "en": "I'll have it read by tomorrow.", "zhHant": "我明天之前會先看完。" }],
+            ["〜てしまう", "〜ちゃう", "{全部|ぜんぶ}{食|た}べちゃった。", { "en": "I ate the whole lot.", "zhHant": "我全部吃光了。" }],
+            ["〜でしまう", "〜じゃう", "{弟|おとうと}のお{茶|ちゃ}、{飲|の}んじゃった。", { "en": "Oops, I drank my brother's tea.", "zhHant": "我不小心把弟弟的茶喝掉了。" }],
+            ["〜ていく", "〜てく", "{傘|かさ}、{持|も}ってく？", { "en": "Are you taking an umbrella?", "zhHant": "你要帶傘去嗎？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The short forms conjugate like ordinary verbs. 〜てる becomes 〜てた in the past and 〜てない in the negative: まだ{食|た}べてない, \"I haven't eaten yet\". 〜とく becomes 〜といた, and 〜ちゃう becomes 〜ちゃった. Keep them for friends and family: with a teacher, say the full forms.",
+            "zhHant": "縮短的形式也像一般動詞一樣變化。「〜てる」的過去是「〜てた」，否定是「〜てない」：「まだ{食|た}べてない」（我還沒吃）。「〜とく」變成「〜といた」，「〜ちゃう」變成「〜ちゃった」。這些只對朋友和家人說，對老師要用完整的形式。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "ねえ、{明日|あした}の{宿題|しゅくだい}、もうやった？", "en": "Hey, have you done tomorrow's homework yet?", "zhHant": "欸，明天要交的作業你寫了嗎？" },
+            { "speaker": "B", "ja": "ううん、まだやってない。{今|いま}からやっとく。", "en": "No, not yet. I'll get it done now.", "zhHant": "還沒，還沒寫。我現在先寫。" },
+            { "speaker": "A", "ja": "わたしはもう{終|お}わっちゃった。", "en": "I've already finished mine.", "zhHant": "我已經寫完了。" },
+            { "speaker": "B", "ja": "えっ、{早|はや}いね。", "en": "What? That was quick.", "zhHant": "咦，好快喔。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-casual-01",
+          "ask": { "en": "What is the casual form of {食|た}べてしまった?", "zhHant": "「{食|た}べてしまった」的口語形式是什麼？" },
+          "options": ["{食|た}べちゃった", "{食|た}べじゃった", "{食|た}べとった", "{食|た}べてった"],
+          "answer": 0,
+          "explain": {
+            "en": "〜てしまった shortens to 〜ちゃった. 〜じゃった is only for verbs whose て-form ends in で ({飲|の}んじゃった). {食|た}べとった is not standard, and {食|た}べてった is the short form of {食|た}べていった, \"ate and left\".",
+            "zhHant": "「〜てしまった」縮短成「〜ちゃった」。「〜じゃった」只用在「て形」以「で」結尾的動詞（「{飲|の}んじゃった」）。「{食|た}べとった」不是標準說法，「{食|た}べてった」是「{食|た}べていった」（吃完才走）的縮短形式。"
+          }
+        },
+        {
+          "id": "n4-q-casual-02",
+          "ask": { "en": "What is the casual form of {読|よ}んでおく?", "zhHant": "「{読|よ}んでおく」的口語形式是什麼？" },
+          "options": ["{読|よ}んどく", "{読|よ}んとく", "{読|よ}んでく", "{読|よ}んじゃう"],
+          "answer": 0,
+          "explain": {
+            "en": "〜でおく becomes 〜どく, keeping the d sound: {読|よ}んどく. {読|よ}んとく loses it, {読|よ}んでく is the short form of {読|よ}んでいく, and {読|よ}んじゃう is the short form of {読|よ}んでしまう.",
+            "zhHant": "「〜でおく」變成「〜どく」，保留濁音：「{読|よ}んどく」。「{読|よ}んとく」少了濁音，「{読|よ}んでく」是「{読|よ}んでいく」的縮短形式，「{読|よ}んじゃう」是「{読|よ}んでしまう」的縮短形式。"
+          }
+        },
+        {
+          "id": "n4-q-casual-03",
+          "ask": { "en": "A friend asks {今|いま}、{何|なに}してる？ Which full form is してる short for?", "zhHant": "朋友問：「{今|いま}、{何|なに}してる？」這裡的「してる」是哪一個完整形式的縮短？" },
+          "options": ["している", "しておく", "してしまう", "していく"],
+          "answer": 0,
+          "explain": {
+            "en": "〜てる is short for 〜ている, so the friend is asking what you are doing right now. しておく would be しとく, してしまう would be しちゃう, and していく would be してく.",
+            "zhHant": "「〜てる」是「〜ている」的縮短，所以朋友是在問你現在在做什麼。「しておく」會縮成「しとく」，「してしまう」會縮成「しちゃう」，「していく」會縮成「してく」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "must-mustnt",
+      "title": { "en": "〜なきゃ, 〜なくちゃ, 〜ちゃだめ: must and mustn't", "zhHant": "「〜なきゃ」「〜なくちゃ」「〜ちゃだめ」：必須與不可以" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The long patterns for \"must\" and \"must not\" have short spoken forms. 〜なければ becomes 〜なきゃ and 〜なくては becomes 〜なくちゃ, and the rest (いけない or ならない) is usually dropped. 〜てはいけない or 〜てはだめ becomes 〜ちゃだめ, or 〜じゃだめ after a て-form in で. \"May\" and \"don't have to\" lose their も: 〜ていい, 〜なくていい.",
+            "zhHant": "表示『必須』和『不可以』的長句型都有口語的縮短形式。「〜なければ」變成「〜なきゃ」，「〜なくては」變成「〜なくちゃ」，後面的「いけない」或「ならない」通常省略。「〜てはいけない」或「〜てはだめ」變成「〜ちゃだめ」，「て形」以「で」結尾時變成「〜じゃだめ」。『可以』和『不必』則省掉「も」：「〜ていい」「〜なくていい」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Full form", "zhHant": "完整形式" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{行|い}かなければなりません。", "{行|い}かなきゃ。", { "en": "I have to go.", "zhHant": "我得走了。" }],
+            ["{行|い}かなくてはいけません。", "{行|い}かなくちゃ。", { "en": "I have to go.", "zhHant": "我得走了。" }],
+            ["ここで{写真|しゃしん}を{撮|と}ってはいけません。", "ここで{写真|しゃしん}{撮|と}っちゃだめ。", { "en": "You mustn't take photos here.", "zhHant": "這裡不可以拍照。" }],
+            ["このお{茶|ちゃ}を{飲|の}んではいけません。", "このお{茶|ちゃ}、{飲|の}んじゃだめ。", { "en": "Don't drink this tea.", "zhHant": "這杯茶不可以喝。" }],
+            ["これを{使|つか}ってもいいですか。", "これ、{使|つか}っていい？", { "en": "Can I use this?", "zhHant": "這個可以用嗎？" }],
+            ["{宿題|しゅくだい}をしなくてもいいです。", "{宿題|しゅくだい}、しなくていい。", { "en": "You don't have to do the homework.", "zhHant": "作業不用寫。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Don't mix up ちゃう and ちゃ. {食|た}べちゃう (from 〜てしまう) means \"end up eating\", but {食|た}べちゃだめ (from 〜てはだめ) means \"you mustn't eat\".",
+            "zhHant": "不要把「ちゃう」和「ちゃ」搞混。「{食|た}べちゃう」（來自「〜てしまう」）是『吃掉』，「{食|た}べちゃだめ」（來自「〜てはだめ」）是『不可以吃』。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "あ、もう{九時|くじ}だ。{帰|かえ}らなきゃ。", "en": "Oh, it's nine already. I have to go home.", "zhHant": "啊，已經九點了。我得回家了。" },
+            { "speaker": "B", "ja": "えっ、もう{帰|かえ}っちゃうの？", "en": "What, you're leaving already?", "zhHant": "咦，你這麼快就要走了？" },
+            { "speaker": "A", "ja": "うん、{明日|あした}{早|はや}く{起|お}きなくちゃいけないから。", "en": "Yeah, I have to get up early tomorrow.", "zhHant": "嗯，因為明天得早起。" },
+            { "speaker": "B", "ja": "そっか。じゃあ、またね。", "en": "I see. See you, then.", "zhHant": "這樣啊。那再見囉。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-casual-04",
+          "ask": { "en": "What does this mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "もう{行|い}かなきゃ。",
+          "options": [
+            { "en": "I have to go now.", "zhHant": "我現在得走了。" },
+            { "en": "I don't have to go.", "zhHant": "我不用去。" },
+            { "en": "I mustn't go.", "zhHant": "我不可以去。" },
+            { "en": "I've already gone.", "zhHant": "我已經去過了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜なきゃ is short for 〜なければ(いけない), \"must\". \"Don't have to\" is {行|い}かなくていい, \"mustn't go\" is {行|い}っちゃだめ, and \"already gone\" is もう{行|い}った.",
+            "zhHant": "「〜なきゃ」是「〜なければ（いけない）」的縮短，意思是『必須』。『不用去』是「{行|い}かなくていい」，『不可以去』是「{行|い}っちゃだめ」，『已經去過』是「もう{行|い}った」。"
+          }
+        },
+        {
+          "id": "n4-q-casual-05",
+          "ask": { "en": "Which sentence means \"You mustn't eat this\"?", "zhHant": "哪一句是『這個不可以吃』的意思？" },
+          "options": ["これ、{食|た}べちゃだめ。", "これ、{食|た}べちゃった。", "これ、{食|た}べなきゃ。", "これ、{食|た}べといて。"],
+          "answer": 0,
+          "explain": {
+            "en": "〜ちゃだめ comes from 〜てはだめ, \"mustn't\". {食|た}べちゃった means \"I ate it (oops)\", {食|た}べなきゃ means \"I must eat it\", and {食|た}べといて asks someone to eat it in advance.",
+            "zhHant": "「〜ちゃだめ」來自「〜てはだめ」，意思是『不可以』。「{食|た}べちゃった」是『吃掉了』，「{食|た}べなきゃ」是『得吃』，「{食|た}べといて」是請對方先吃掉。"
+          }
+        },
+        {
+          "id": "n4-q-casual-06",
+          "ask": { "en": "Which is the casual version of {明日|あした}{早|はや}く{起|お}きなければなりません?", "zhHant": "「{明日|あした}{早|はや}く{起|お}きなければなりません」的口語說法是哪一個？" },
+          "options": ["{明日|あした}{早|はや}く{起|お}きなきゃ。", "{明日|あした}{早|はや}く{起|お}きちゃう。", "{明日|あした}{早|はや}く{起|お}きとく。", "{明日|あした}{早|はや}く{起|お}きなくていい。"],
+          "answer": 0,
+          "explain": {
+            "en": "〜なければなりません shortens to 〜なきゃ, and the rest is dropped. 〜ちゃう means \"end up doing\", 〜とく \"do in advance\", and 〜なくていい is the opposite: \"don't have to\".",
+            "zhHant": "「〜なければなりません」縮短成「〜なきゃ」，後面省略。「〜ちゃう」是『不小心做了』，「〜とく」是『事先做好』，「〜なくていい」則意思相反，是『不必』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tte",
+      "title": { "en": "って: quoting, hearsay and topics", "zhHant": "「って」：引用、傳聞和主題" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "って is one of the most useful casual words. It replaces と when you quote: 〜と{言|い}っていた becomes 〜って{言|い}ってた. At the end of a sentence it means \"I heard, they say\": {明日|あした}、{雨|あめ}だって. And after a noun at the start of a sentence it works like は, especially when you ask what something or someone is like: {田中|たなか}さんって、どんな{人|ひと}？",
+            "zhHant": "「って」是最好用的口語詞之一。引用時它代替「と」：「〜と{言|い}っていた」變成「〜って{言|い}ってた」。放在句尾時是『聽說』的意思：「{明日|あした}、{雨|あめ}だって」。放在句首的名詞後面時，作用和「は」一樣，特別是在問某事物或某人是怎麼樣的時候：「{田中|たなか}さんって、どんな{人|ひと}？」"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "Full form", "zhHant": "完整形式" },
+            { "en": "With って", "zhHant": "用「って」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [{ "en": "quoting", "zhHant": "引用" }, "{明日|あした}は{授業|じゅぎょう}がないと{言|い}っていました。", "{明日|あした}、{授業|じゅぎょう}ないって{言|い}ってた。", { "en": "They said there's no class tomorrow.", "zhHant": "他們說明天沒課。" }],
+            [{ "en": "hearsay", "zhHant": "傳聞" }, "{明日|あした}は{雨|あめ}が{降|ふ}るそうです。", "{明日|あした}、{雨|あめ}だって。", { "en": "I heard it's going to rain tomorrow.", "zhHant": "聽說明天會下雨。" }],
+            [{ "en": "topic", "zhHant": "主題" }, "{田中|たなか}さんはどんな{人|ひと}ですか。", "{田中|たなか}さんって、どんな{人|ひと}？", { "en": "What's Tanaka-san like?", "zhHant": "田中是個怎樣的人？" }],
+            [{ "en": "asking what a word means", "zhHant": "問詞語的意思" }, "「{花見|はなみ}」というのは{何|なん}ですか。", "「{花見|はなみ}」って{何|なに}？", { "en": "What's hanami?", "zhHant": "「{花見|はなみ}」是什麼？" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{山田|やまだ}さん、{来月|らいげつ}{結婚|けっこん}するんだって。", "en": "I heard Yamada-san is getting married next month.", "zhHant": "聽說山田下個月要結婚。" },
+            { "ja": "{先生|せんせい}が{明日|あした}テストするって{言|い}ってたよ。", "en": "The teacher said there'll be a test tomorrow.", "zhHant": "老師說明天要考試喔。" },
+            { "ja": "この{漢字|かんじ}、{何|なん}て{読|よ}むの？", "en": "How do you read this kanji?", "zhHant": "這個漢字怎麼唸？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-casual-07",
+          "ask": { "en": "What does って do in this question?", "zhHant": "這個問句裡的「って」有什麼作用？" },
+          "ja": "{田中|たなか}さんって、どんな{人|ひと}？",
+          "options": [
+            { "en": "It marks the topic, like は.", "zhHant": "表示主題，作用和「は」一樣。" },
+            { "en": "It means \"I heard\".", "zhHant": "表示『聽說』。" },
+            { "en": "It means \"and\".", "zhHant": "表示『和』。" },
+            { "en": "It means \"because\".", "zhHant": "表示『因為』。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "After a noun at the start of a sentence, って works like は and is very common when you ask what someone or something is like. \"I heard\" is って at the end of a sentence ({雨|あめ}だって).",
+            "zhHant": "放在句首的名詞後面時，「って」的作用和「は」一樣，常用在問某人或某事物是怎麼樣的時候。『聽說』的「って」是放在句尾（「{雨|あめ}だって」）。"
+          }
+        },
+        {
+          "id": "n4-q-casual-08",
+          "ask": { "en": "A friend says this. What does she mean?", "zhHant": "朋友這樣說。她的意思是什麼？" },
+          "ja": "{明日|あした}のテスト、なくなったんだって。",
+          "options": [
+            { "en": "She heard that tomorrow's test has been cancelled.", "zhHant": "她聽說明天的考試取消了。" },
+            { "en": "She wants tomorrow's test to be cancelled.", "zhHant": "她希望明天的考試取消。" },
+            { "en": "She is asking whether tomorrow's test has been cancelled.", "zhHant": "她在問明天的考試是不是取消了。" },
+            { "en": "She cancelled tomorrow's test.", "zhHant": "她取消了明天的考試。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "んだって at the end of a sentence passes on something you heard: \"apparently the test is off\". Wanting would need a form such as なくなってほしい, and the sentence ends in a statement, not a question.",
+            "zhHant": "句尾的「んだって」是轉述聽到的消息：『聽說考試取消了』。『希望』要用「なくなってほしい」之類的說法，而且這句是陳述句，不是問句。"
+          }
+        },
+        {
+          "id": "n4-q-casual-09",
+          "ask": {
+            "en": "Which is the casual version of {先生|せんせい}が{来週|らいしゅう}テストをすると{言|い}っていました?",
+            "zhHant": "「{先生|せんせい}が{来週|らいしゅう}テストをすると{言|い}っていました」的口語說法是哪一個？"
+          },
+          "options": [
+            "{先生|せんせい}が{来週|らいしゅう}テストするって{言|い}ってた。",
+            "{先生|せんせい}が{来週|らいしゅう}テストするって{言|い}っとく。",
+            "{先生|せんせい}が{来週|らいしゅう}テストするって{言|い}っちゃだめ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "と becomes って, and {言|い}っていました becomes {言|い}ってた (〜ていた → 〜てた). {言|い}っとく means \"I'll say it in advance\", and {言|い}っちゃだめ means \"you mustn't say\".",
+            "zhHant": "「と」變成「って」，「{言|い}っていました」變成「{言|い}ってた」（「〜ていた」→「〜てた」）。「{言|い}っとく」是『先說好』，「{言|い}っちゃだめ」是『不可以說』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "casual-tone",
+      "title": { "en": "Tone in casual questions: じゃない？, でしょ？, よね, かな", "zhHant": "口語問句的語調：「じゃない？」「でしょ？」「よね」「かな」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In casual speech the tone at the end often decides whether you are asking or telling. As at N5, a rising tone (written ？) turns a plain form into a question. Sometimes the same words even mean opposite things: {雨|あめ}じゃない。 with a falling tone means \"It isn't raining\", but {雨|あめ}じゃない？ with a rising tone means \"Isn't it raining? I think it is.\"",
+            "zhHant": "口語中，句尾的語調常常決定這句話是在問還是在說。和 N5 一樣，語調上揚（寫成「？」）就能把普通形變成問句。有時候同樣的字甚至會有相反的意思：語調下降的「{雨|あめ}じゃない。」是『沒有下雨』，語調上揚的「{雨|あめ}じゃない？」卻是『是不是在下雨？我覺得有』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Ending", "zhHant": "句尾" },
+            { "en": "Tone", "zhHant": "語調" },
+            { "en": "What it does", "zhHant": "作用" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["〜じゃない。", { "en": "falling", "zhHant": "下降" }, { "en": "says \"is not\"", "zhHant": "表示『不是』" }, "{今日|きょう}は{休|やす}みじゃない。"],
+            ["〜じゃない？", { "en": "rising", "zhHant": "上揚" }, { "en": "\"isn't it?\": you think it is", "zhHant": "『不是……嗎？』：你覺得是" }, "あれ、{田中|たなか}さんじゃない？"],
+            ["〜でしょ？", { "en": "rising", "zhHant": "上揚" }, { "en": "\"…, right?\": you expect a yes", "zhHant": "『……對吧？』：預期對方同意" }, "{明日|あした}、{来|く}るでしょ？"],
+            ["〜よね", { "en": "gently rising", "zhHant": "微微上揚" }, { "en": "checks something you think you know", "zhHant": "確認自己認為知道的事" }, "{会議|かいぎ}は{三時|さんじ}からだよね。"],
+            ["〜かな", { "en": "falling", "zhHant": "下降" }, { "en": "\"I wonder\": a soft question", "zhHant": "『不知道……呢』：委婉的疑問" }, "{明日|あした}、{晴|は}れるかな。"],
+            ["〜の？", { "en": "rising", "zhHant": "上揚" }, { "en": "asks for an explanation", "zhHant": "要求對方說明" }, "どうしたの？"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜でしょ is the casual form of でしょう. かな is a soft question you ask yourself or the listener, and both men and women use it; its old feminine partner かしら is rarely heard in conversation today.",
+            "zhHant": "「〜でしょ」是「でしょう」的口語形式。「かな」是問自己或問對方的委婉疑問，男女都會用；過去女性用的「かしら」，現在的對話中已經很少聽到了。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "あれ、あそこにいるの、{山田|やまだ}さんじゃない？", "en": "Hey, isn't that Yamada-san over there?", "zhHant": "咦，那邊那個人不是山田嗎？" },
+            { "speaker": "B", "ja": "ほんとだ。{山田|やまだ}さんだね。", "en": "You're right. It is Yamada-san.", "zhHant": "真的耶。是山田。" },
+            { "speaker": "A", "ja": "{今日|きょう}、{会社|かいしゃ}{休|やす}みかな。", "en": "I wonder if he's off work today.", "zhHant": "他今天公司放假嗎？" },
+            { "speaker": "B", "ja": "{日曜日|にちようび}だから、{休|やす}みでしょ。", "en": "It's Sunday, so he must be.", "zhHant": "今天星期天，當然放假吧。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-casual-10",
+          "ask": { "en": "Your friend says this with a rising tone. What does she mean?", "zhHant": "朋友用上揚的語調這樣說。她的意思是什麼？" },
+          "ja": "あれ、あの{人|ひと}、{田中|たなか}さんじゃない？",
+          "options": [
+            { "en": "I think that's Tanaka-san, isn't it?", "zhHant": "那個人是田中吧？" },
+            { "en": "That isn't Tanaka-san.", "zhHant": "那個人不是田中。" },
+            { "en": "Tanaka-san isn't here today.", "zhHant": "田中今天不在。" },
+            { "en": "Who is Tanaka-san?", "zhHant": "田中是誰？" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a rising tone, 〜じゃない？ means \"isn't it?\": the speaker thinks it is Tanaka-san and wants you to agree. With a falling tone, {田中|たなか}さんじゃない。 would mean \"that isn't Tanaka-san\".",
+            "zhHant": "語調上揚的「〜じゃない？」是『不是……嗎？』：說話者覺得那是田中，希望你同意。如果語調下降說「{田中|たなか}さんじゃない。」，意思才是『那不是田中』。"
+          }
+        },
+        {
+          "id": "n4-q-casual-11",
+          "ask": { "en": "You are wondering about tomorrow's weather. Which ending fits?", "zhHant": "你在想明天的天氣會怎樣。要用哪個句尾？" },
+          "ja": "{明日|あした}、{晴|は}れる（　）。",
+          "options": ["かな", "なきゃ", "ちゃった", "とく"],
+          "answer": 0,
+          "translation": { "en": "I wonder if it'll be sunny tomorrow.", "zhHant": "不知道明天會不會放晴。" },
+          "explain": {
+            "en": "かな after a plain form is \"I wonder\". なきゃ needs the ない-stem ({晴|は}れなきゃ), ちゃった and とく need the て-form, and none of them means \"I wonder\".",
+            "zhHant": "普通形後面加「かな」是『不知道……呢』。「なきゃ」要接「ない形」（「{晴|は}れなきゃ」），「ちゃった」和「とく」要接「て形」，而且都沒有『不知道』的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "casual-words",
+      "title": { "en": "Casual words: {僕|ぼく}, こっち, ほんと, わかんない", "zhHant": "口語詞彙：「{僕|ぼく}」「こっち」「ほんと」「わかんない」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some everyday words have casual versions too. Pronouns stand out most: among friends, many men say {僕|ぼく} (soft) or {俺|おれ} (rough, for close friends) instead of {私|わたし}, and many women say あたし. {私|わたし} is always fine, and it is what everyone uses in polite speech. Calling someone {君|きみ} or お{前|まえ} can sound rude, so use their name.",
+            "zhHant": "有些日常用語也有口語的說法。最明顯的是人稱代名詞：朋友之間，很多男性用「{僕|ぼく}」（溫和）或「{俺|おれ}」（粗獷，對很熟的朋友）代替「{私|わたし}」，很多女性則說「あたし」。「{私|わたし}」任何時候都可以用，禮貌的場合大家都用它。用「{君|きみ}」或「お{前|まえ}」稱呼別人可能很沒禮貌，直接叫對方的名字比較好。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Standard", "zhHant": "一般說法" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["こちら、そちら、あちら、どちら", "こっち、そっち、あっち、どっち", { "en": "this way, that way, over there, which way", "zhHant": "這邊、那邊、那裡、哪邊" }],
+            ["{本当|ほんとう}", "ほんと", { "en": "really, true", "zhHant": "真的" }],
+            ["やはり", "やっぱり", { "en": "as I thought, after all", "zhHant": "果然、還是" }],
+            ["わからない", "わかんない", { "en": "don't know, don't understand", "zhHant": "不知道、不懂" }],
+            ["つまらない", "つまんない", { "en": "boring", "zhHant": "無聊" }],
+            ["〜けれど", "〜けど", { "en": "but", "zhHant": "但是" }],
+            ["とても", "すごく", { "en": "very", "zhHant": "非常" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Notice the pattern in わかんない and つまんない: in fast speech, ら or る before な often becomes ん. Keep these words for friends and family. With teachers, customers and people you have just met, stay with the standard forms, and with the full forms of the contractions on this page.",
+            "zhHant": "注意「わかんない」和「つまんない」的規則：說得快的時候，「な」前面的「ら」或「る」常常變成「ん」。這些詞只對朋友和家人說。對老師、客人和剛認識的人，要用一般的說法，本頁的縮約形也要改回完整的形式。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "この{映画|えいが}、どうだった？", "en": "How was the film?", "zhHant": "這部電影怎麼樣？" },
+            { "speaker": "B", "ja": "うーん、ちょっとつまんなかった。{話|はなし}もよくわかんなかったし。", "en": "Hmm, it was a bit boring. And I didn't really follow the story.", "zhHant": "嗯……有點無聊。劇情也看不太懂。" },
+            { "speaker": "A", "ja": "やっぱり。{僕|ぼく}もそう{思|おも}った。", "en": "I knew it. I thought so too.", "zhHant": "果然。我也這麼覺得。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-casual-12",
+          "ask": { "en": "A friend asks {駅|えき}はどっち？ What does どっち mean?", "zhHant": "朋友問：「{駅|えき}はどっち？」「どっち」是什麼意思？" },
+          "options": [
+            { "en": "which way", "zhHant": "哪邊" },
+            { "en": "who", "zhHant": "誰" },
+            { "en": "when", "zhHant": "什麼時候" },
+            { "en": "how much", "zhHant": "多少錢" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "どっち is the casual form of どちら, \"which way\" or \"which one\". The friend is asking which way the station is. \"Who\" is だれ, \"when\" いつ and \"how much\" いくら.",
+            "zhHant": "「どっち」是「どちら」的口語形式，意思是『哪邊』或『哪一個』。朋友是在問車站在哪個方向。『誰』是「だれ」，『什麼時候』是「いつ」，『多少錢』是「いくら」。"
+          }
+        },
+        {
+          "id": "n4-q-casual-13",
+          "ask": { "en": "You forgot your homework. Which is the right thing to say to your teacher?", "zhHant": "你忘了帶作業。對老師該怎麼說才恰當？" },
+          "options": [
+            "すみません。{宿題|しゅくだい}を{家|いえ}に{忘|わす}れてしまいました。",
+            "ごめん。{宿題|しゅくだい}、{家|いえ}に{忘|わす}れちゃった。",
+            "あ、{宿題|しゅくだい}、やってない。",
+            "{宿題|しゅくだい}？わかんない。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a teacher, use です／ます and the full form 〜てしまいました. ごめん and 〜ちゃった are for friends, and the last two are plain forms with casual contractions, which sound rude to a teacher.",
+            "zhHant": "對老師要用「です／ます」和完整的「〜てしまいました」。「ごめん」和「〜ちゃった」是對朋友說的，後兩句是普通形加上口語縮約形，對老師說很沒禮貌。"
+          }
+        }
+      ]
+    }
+  ]
+}

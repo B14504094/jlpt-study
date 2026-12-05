@@ -1,0 +1,540 @@
+{
+  "topic": "numbers",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "man-to-oku",
+      "title": { "en": "Big numbers: from {万|まん} to {億|おく}", "zhHant": "大數字：從「{万|まん}」到「{億|おく}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you counted up to {九万|きゅうまん}. Bigger numbers keep going in groups of four digits, exactly as in Chinese: after {万|まん} come {十万|じゅうまん}, {百万|ひゃくまん} and {千万|せんまん}, and then a new unit, {億|おく} (100,000,000). The only thing that gets in the way is the comma: prices are written with a comma every three digits, but you read them in groups of four.",
+            "zhHant": "N5 學到「{九万|きゅうまん}」為止。更大的數字也和中文一樣，每四位數一組：「{万|まん}」之後是「{十万|じゅうまん}」「{百万|ひゃくまん}」「{千万|せんまん}」，再往上換成新的單位「{億|おく}」（一億）。唯一容易搞混的是逗號：價格每三位數加一個逗號，但讀的時候要以四位數為一組。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "From ten thousand to one billion", "zhHant": "從一萬到十億" },
+          "head": [
+            { "en": "Number", "zhHant": "數字" },
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Note", "zhHant": "注意" }
+          ],
+          "rows": [
+            ["10,000", "{一万|いちまん}", { "en": "always いち, as at N5", "zhHant": "和 N5 一樣，一定要說「いち」" }],
+            ["100,000", "{十万|じゅうまん}", "—"],
+            ["1,000,000", "{百万|ひゃくまん}", { "en": "no いち in front", "zhHant": "前面不加「いち」" }],
+            ["3,000,000", "{三百万|さんびゃくまん}", { "en": "the same sound change as {三百|さんびゃく}", "zhHant": "音變和「{三百|さんびゃく}」相同" }],
+            ["8,000,000", "{八百万|はっぴゃくまん}", { "en": "the same sound change as {八百|はっぴゃく}", "zhHant": "音變和「{八百|はっぴゃく}」相同" }],
+            ["10,000,000", "{一千万|いっせんまん}", { "en": "せんまん is also heard", "zhHant": "也可以說「せんまん」" }],
+            ["30,000,000", "{三千万|さんぜんまん}", { "en": "ぜん, as in {三千|さんぜん}", "zhHant": "和「{三千|さんぜん}」一樣讀「ぜん」" }],
+            ["100,000,000", "{一億|いちおく}", { "en": "always いち", "zhHant": "一定要說「いち」" }],
+            ["1,000,000,000", "{十億|じゅうおく}", "—"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To read a long number, cut it at {億|おく} and {万|まん}, read each group of four the way you learned at N5, and say the unit after it. 3,480,000 is 348｜0000: さんびゃくよんじゅうはち + まん. 12,500,000 is 1250｜0000: せんにひゃくごじゅうまん. A group that is all zeros is skipped, as at N5: 100,020,000 is いちおくにまん.",
+            "zhHant": "讀長數字時，先在「{億|おく}」和「{万|まん}」的位置切開，每一組照 N5 學過的方法讀，再加上單位。3,480,000 是 348｜0000，讀成「さんびゃくよんじゅうはち」加「まん」。12,500,000 是 1250｜0000，讀成「せんにひゃくごじゅうまん」。整組都是零就跳過，和 N5 一樣：100,020,000 讀成「いちおくにまん」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "この{車|くるま}は250{万|まん}{円|えん}でした。",
+              "en": "This car was 2.5 million yen.",
+              "zhHant": "這輛車是兩百五十萬日圓。",
+              "note": { "en": "250{万|まん} is にひゃくごじゅうまん.", "zhHant": "「250{万|まん}」讀作「にひゃくごじゅうまん」。" }
+            },
+            { "ja": "この{町|まち}には8{万|まん}{人|にん}ぐらい{住|す}んでいます。", "en": "About 80,000 people live in this town.", "zhHant": "這個城鎮大約住了八萬人。" },
+            { "ja": "{日本|にほん}の{人口|じんこう}は1{億|おく}{人|にん}より{多|おお}いです。", "en": "Japan has a population of more than 100 million.", "zhHant": "日本的人口超過一億。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-01",
+          "ask": { "en": "How do you read 3,500,000{円|えん}?", "zhHant": "「3,500,000{円|えん}」怎麼讀？" },
+          "options": ["さんびゃくごじゅうまんえん", "さんぜんごひゃくまんえん", "さんじゅうごまんえん", "さんびゃくごじゅうせんえん"],
+          "answer": 0,
+          "explain": {
+            "en": "Group the digits by four from the right: 350｜0000, so it is 350 + {万|まん}: さんびゃくごじゅうまん. さんぜんごひゃくまん is 35,000,000 and さんじゅうごまん is 350,000. さんびゃくごじゅうせん is not a Japanese number: after 9,999 you must switch to {万|まん}.",
+            "zhHant": "從右邊每四位數一組：350｜0000，所以是 350 加「{万|まん}」，讀成「さんびゃくごじゅうまん」。「さんぜんごひゃくまん」是 35,000,000，「さんじゅうごまん」是 350,000。「さんびゃくごじゅうせん」不是日語的數字，超過 9,999 就要改用「{万|まん}」。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-02",
+          "ask": { "en": "Which one is 10,000,000?", "zhHant": "哪一個是 10,000,000？" },
+          "options": ["{一千万|いっせんまん}", "{百万|ひゃくまん}", "{一億|いちおく}", "{十万|じゅうまん}"],
+          "answer": 0,
+          "explain": {
+            "en": "10,000,000 is 1000｜0000, a thousand {万|まん}: {一千万|いっせんまん}. {百万|ひゃくまん} is 1,000,000, {十万|じゅうまん} is 100,000, and {一億|いちおく} is ten times bigger: 100,000,000.",
+            "zhHant": "10,000,000 是 1000｜0000，也就是一千個「{万|まん}」：「{一千万|いっせんまん}」。「{百万|ひゃくまん}」是 1,000,000，「{十万|じゅうまん}」是 100,000，「{一億|いちおく}」還要再大十倍，是 100,000,000。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "more-counters",
+      "title": {
+        "en": "More counters: 〜{軒|けん}, 〜{足|そく}, 〜{着|ちゃく}, 〜{頭|とう}, 〜{点|てん}",
+        "zhHant": "更多量詞：「〜{軒|けん}」「〜{足|そく}」「〜{着|ちゃく}」「〜{頭|とう}」「〜{点|てん}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 adds a few more counters. 〜{軒|けん} counts houses and shops, 〜{足|そく} pairs of shoes and socks, 〜{着|ちゃく} suits, coats and dresses, 〜{頭|とう} large animals such as cows and horses, and 〜{点|てん} points and marks. For shirts keep using 〜{枚|まい}, and for cats and dogs 〜{匹|ひき}.",
+            "zhHant": "N4 再多學幾個量詞。「〜{軒|けん}」數房子和店家，「〜{足|そく}」數鞋子、襪子（一雙），「〜{着|ちゃく}」數西裝、外套、洋裝，「〜{頭|とう}」數牛、馬等大型動物，「〜{点|てん}」數分數、得分。襯衫還是用「〜{枚|まい}」，貓狗還是用「〜{匹|ひき}」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜{軒|けん} and 〜{足|そく} change like the k and s counters from N5: 1, 8 and 10 take a small っ, and before k, 6 becomes ろっ as well. They also share the extra change you saw in 〜{階|かい}: after 3 and {何|なん} the first sound becomes voiced, so three houses is さんげん and three pairs is さんぞく.",
+            "zhHant": "「〜{軒|けん}」和「〜{足|そく}」的變化和 N5 學過的 k、s 開頭量詞一樣：1、8、10 加促音「っ」，在 k 前面 6 也變成「ろっ」。另外它們還有一個和「〜{階|かい}」相同的變化：在 3 和「{何|なん}」後面變成濁音，所以三間是「さんげん」，三雙是「さんぞく」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Number", "zhHant": "數字" },
+            { "en": "〜{軒|けん} (houses, shops)", "zhHant": "「〜{軒|けん}」（房子、店）" },
+            { "en": "〜{足|そく} (pairs of shoes, socks)", "zhHant": "「〜{足|そく}」（鞋、襪）" }
+          ],
+          "rows": [
+            ["1", "{一軒|いっけん}", "{一足|いっそく}"],
+            ["2", "{二軒|にけん}", "{二足|にそく}"],
+            ["3", "{三軒|さんげん}", "{三足|さんぞく}"],
+            ["4", "{四軒|よんけん}", "{四足|よんそく}"],
+            ["5", "{五軒|ごけん}", "{五足|ごそく}"],
+            ["6", "{六軒|ろっけん}", "{六足|ろくそく}"],
+            ["7", "{七軒|ななけん}", "{七足|ななそく}"],
+            ["8", "{八軒|はっけん}", "{八足|はっそく}"],
+            ["9", "{九軒|きゅうけん}", "{九足|きゅうそく}"],
+            ["10", "{十軒|じゅっけん}", "{十足|じゅっそく}"],
+            [{ "en": "how many?", "zhHant": "多少？" }, "{何軒|なんげん}", "{何足|なんぞく}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜{着|ちゃく}, 〜{頭|とう} and 〜{点|てん} begin with ch and t. They follow the s rule: 1, 8 and 10 take a small っ (いっちゃく, はっとう, じゅってん), 6 stays ろく, and nothing changes after 3.",
+            "zhHant": "「〜{着|ちゃく}」「〜{頭|とう}」「〜{点|てん}」以 ch 和 t 開頭，規則和 s 開頭的量詞相同：1、8、10 加促音「っ」（「いっちゃく」「はっとう」「じゅってん」），6 維持「ろく」，3 後面不變。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Number", "zhHant": "數字" },
+            { "en": "〜{着|ちゃく} (suits, coats)", "zhHant": "「〜{着|ちゃく}」（西裝、外套）" },
+            { "en": "〜{頭|とう} (large animals)", "zhHant": "「〜{頭|とう}」（大型動物）" },
+            { "en": "〜{点|てん} (points)", "zhHant": "「〜{点|てん}」（分數）" }
+          ],
+          "rows": [
+            ["1", "{一着|いっちゃく}", "{一頭|いっとう}", "{一点|いってん}"],
+            ["2", "{二着|にちゃく}", "{二頭|にとう}", "{二点|にてん}"],
+            ["3", "{三着|さんちゃく}", "{三頭|さんとう}", "{三点|さんてん}"],
+            ["4", "{四着|よんちゃく}", "{四頭|よんとう}", "{四点|よんてん}"],
+            ["5", "{五着|ごちゃく}", "{五頭|ごとう}", "{五点|ごてん}"],
+            ["6", "{六着|ろくちゃく}", "{六頭|ろくとう}", "{六点|ろくてん}"],
+            ["7", "{七着|ななちゃく}", "{七頭|ななとう}", "{七点|ななてん}"],
+            ["8", "{八着|はっちゃく}", "{八頭|はっとう}", "{八点|はってん}"],
+            ["9", "{九着|きゅうちゃく}", "{九頭|きゅうとう}", "{九点|きゅうてん}"],
+            ["10", "{十着|じゅっちゃく}", "{十頭|じゅっとう}", "{十点|じゅってん}"],
+            [{ "en": "how many?", "zhHant": "多少？" }, "{何着|なんちゃく}", "{何頭|なんとう}", "{何点|なんてん}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Which k and s counters become voiced after 3? There is no rule, so learn the short list: 〜{階|かい} (さんがい), 〜{軒|けん} (さんげん) and 〜{足|そく} (さんぞく). Most others stay as they are: さんこ, さんかい (times), さんさつ, さんさい, さんちゃく. As at N5, 8 and 10 also have the readings はち and じっ (はちけん, じっそく), but the forms in the tables are the ones most people say.",
+            "zhHant": "哪些 k、s 開頭的量詞在 3 後面會變濁音？沒有規則可循，只要記住這幾個：「〜{階|かい}」（「さんがい」）、「〜{軒|けん}」（「さんげん」）、「〜{足|そく}」（「さんぞく」）。其他大多不變：「さんこ」「さんかい」（次數）「さんさつ」「さんさい」「さんちゃく」。和 N5 一樣，8 和 10 也有「はち」「じっ」的讀法（「はちけん」「じっそく」），不過表中的讀法是大多數人的說法。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "この{通|とお}りにはパン{屋|や}が{三軒|さんげん}あります。", "en": "There are three bakeries on this street.", "zhHant": "這條街上有三家麵包店。" },
+            { "ja": "{新|あたら}しい{靴|くつ}を{二足|にそく}{買|か}いました。", "en": "I bought two new pairs of shoes.", "zhHant": "我買了兩雙新鞋。" },
+            { "ja": "{仕事|しごと}で{着|き}るスーツを{一着|いっちゃく}{買|か}いました。", "en": "I bought a suit to wear for work.", "zhHant": "我買了一套上班穿的西裝。" },
+            { "ja": "{祖父|そふ}の{家|いえ}には{牛|うし}が{六頭|ろくとう}います。", "en": "There are six cows at my grandfather's place.", "zhHant": "爺爺家養了六頭牛。" },
+            {
+              "ja": "{昨日|きのう}の{試験|しけん}は85{点|てん}でした。",
+              "en": "I got 85 points in yesterday's exam.",
+              "zhHant": "昨天的考試我考了八十五分。",
+              "note": { "en": "85{点|てん} is はちじゅうごてん.", "zhHant": "「85{点|てん}」讀作「はちじゅうごてん」。" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-03",
+          "ask": { "en": "How do you say \"three houses\"?", "zhHant": "『三間房子』的量詞怎麼說？" },
+          "options": ["さんげん", "さんけん", "さんがい", "さんぜん"],
+          "answer": 0,
+          "explain": {
+            "en": "〜{軒|けん} is one of the few k counters that become voiced after 3: さんげん. さんけん is a common mistake, さんがい is the third floor, and さんぜん is 3,000.",
+            "zhHant": "「〜{軒|けん}」是少數在 3 後面變濁音的 k 開頭量詞，讀「さんげん」。「さんけん」是常見的錯誤，「さんがい」是三樓，「さんぜん」是三千。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-04",
+          "ja": "{仕事|しごと}で{着|き}るスーツを（　）{買|か}いました。",
+          "options": ["{一着|いっちゃく}", "{一足|いっそく}", "{一頭|いっとう}", "{一軒|いっけん}"],
+          "answer": 0,
+          "translation": { "en": "I bought a suit to wear for work.", "zhHant": "我買了一套上班穿的西裝。" },
+          "explain": {
+            "en": "Suits, coats and dresses are counted with 〜{着|ちゃく}. 〜{足|そく} is for pairs of shoes and socks, 〜{頭|とう} for large animals, and 〜{軒|けん} for houses and shops.",
+            "zhHant": "西裝、外套、洋裝用「〜{着|ちゃく}」來數。「〜{足|そく}」是鞋襪，「〜{頭|とう}」是大型動物，「〜{軒|けん}」是房子和店家。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-05",
+          "ask": {
+            "en": "There are six cows on a farm. How do you say \"six\" with 〜{頭|とう}?",
+            "zhHant": "農場裡有六頭牛。「〜{頭|とう}」的『六頭』怎麼說？"
+          },
+          "options": ["ろくとう", "ろっとう", "ろくどう", "むっとう"],
+          "answer": 0,
+          "explain": {
+            "en": "〜{頭|とう} begins with t and follows the s rule: 6 stays ろく, so it is ろくとう. Only 1, 8 and 10 take a small っ (いっとう, はっとう, じゅっとう), and t never becomes d after a number.",
+            "zhHant": "「〜{頭|とう}」以 t 開頭，規則和 s 開頭的量詞相同：6 維持「ろく」，所以是「ろくとう」。只有 1、8、10 加促音（「いっとう」「はっとう」「じゅっとう」），而且 t 在數字後面不會變成 d。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "decimals-fractions",
+      "title": { "en": "Decimals, fractions and 〜{倍|ばい}", "zhHant": "小數、分數和「〜{倍|ばい}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The decimal point is read {点|てん}, and the digits after it are read one by one: 3.14 is さんてんいちよん. The number before {点|てん} changes just as it does with 〜{点|てん} for points: 1.5 is いってんご, 8.2 is はってんに, 10.5 is じゅってんご. Zero before the point is usually れい: 0.5 is れいてんご (ゼロてんご is also heard).",
+            "zhHant": "小數點讀作「{点|てん}」，小數點後面的數字一個一個讀：3.14 讀成「さんてんいちよん」。「{点|てん}」前面的數字和量詞「〜{点|てん}」一樣會變音：1.5 是「いってんご」，8.2 是「はってんに」，10.5 是「じゅってんご」。小數點前的零通常讀「れい」：0.5 是「れいてんご」（也有人說「ゼロてんご」）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Fractions put the bottom number first, then {分|ぶん}の, then the top number: 1/3 is {三分|さんぶん}の{一|いち}, \"of three parts, one\". Half is {半分|はんぶん}. For \"times as much\", add {倍|ばい}: {二倍|にばい} is twice, {三倍|さんばい} three times, and {倍|ばい} alone also means \"double\". {倍|ばい} never changes its sound.",
+            "zhHant": "分數先說分母，再說「{分|ぶん}の」，最後說分子：1/3 是「{三分|さんぶん}の{一|いち}」，也就是『三份之中的一份』，順序和中文的『三分之一』相同。一半是「{半分|はんぶん}」。表示『幾倍』時加「{倍|ばい}」：「{二倍|にばい}」是兩倍，「{三倍|さんばい}」是三倍，單說「{倍|ばい}」也有『加倍』的意思。「{倍|ばい}」的發音不會改變。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Written", "zhHant": "寫法" },
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["0.5", "れいてんご", { "en": "zero point five", "zhHant": "零點五" }],
+            ["1.5", "いってんご", { "en": "one point five", "zhHant": "一點五" }],
+            ["3.14", "さんてんいちよん", { "en": "three point one four", "zhHant": "三點一四" }],
+            ["36.5", "さんじゅうろくてんご", { "en": "thirty-six point five", "zhHant": "三十六點五" }],
+            ["1/2", "{二分|にぶん}の{一|いち}", { "en": "a half (also {半分|はんぶん})", "zhHant": "二分之一（也說「{半分|はんぶん}」）" }],
+            ["3/4", "{四分|よんぶん}の{三|さん}", { "en": "three quarters", "zhHant": "四分之三" }],
+            ["×2", "{二倍|にばい}", { "en": "twice, double", "zhHant": "兩倍" }],
+            ["×10", "{十倍|じゅうばい}", { "en": "ten times", "zhHant": "十倍" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{熱|ねつ}が38.5{度|ど}あります。",
+              "en": "I have a temperature of 38.5.",
+              "zhHant": "我發燒到三十八點五度。",
+              "note": { "en": "38.5{度|ど} is さんじゅうはちてんごど.", "zhHant": "「38.5{度|ど}」讀作「さんじゅうはちてんごど」。" }
+            },
+            { "ja": "クラスの3{分|ぶん}の1が{留学生|りゅうがくせい}です。", "en": "A third of the class are international students.", "zhHant": "班上有三分之一是留學生。" },
+            { "ja": "{兄|あに}は{私|わたし}の2{倍|ばい}ぐらい{食|た}べます。", "en": "My older brother eats about twice as much as I do.", "zhHant": "哥哥吃的量大約是我的兩倍。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-06",
+          "ask": { "en": "How do you say 1.5?", "zhHant": "1.5 怎麼說？" },
+          "options": ["いってんご", "いちてんご", "いってんいつ", "いちぶんのご"],
+          "answer": 0,
+          "explain": {
+            "en": "Before {点|てん}, 1 becomes いっ, as with 〜{点|てん} for points: いってん. After the point each digit is read with the ordinary numbers, so 5 is ご, not いつ. いちぶんのご would be a fraction, and an impossible one.",
+            "zhHant": "在「{点|てん}」前面，1 變成「いっ」，和量詞「〜{点|てん}」一樣：「いってん」。小數點後面的數字用一般的數字讀法，所以 5 是「ご」，不是「いつ」。「いちぶんのご」是分數的說法，而且不成立。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-07",
+          "ask": { "en": "How much of the cake did they eat?", "zhHant": "蛋糕吃了多少？" },
+          "ja": "ケーキの3{分|ぶん}の1を{食|た}べました。",
+          "options": [
+            { "en": "a third of it", "zhHant": "三分之一" },
+            { "en": "three pieces of it", "zhHant": "三塊" },
+            { "en": "three quarters of it", "zhHant": "四分之三" },
+            { "en": "half of it", "zhHant": "一半" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "3{分|ぶん}の1 puts the bottom number first: \"of three parts, one\", a third. Three quarters would be 4{分|ぶん}の3, and half is {半分|はんぶん}.",
+            "zhHant": "「3{分|ぶん}の1」先說分母：『三份之中的一份』，也就是三分之一。四分之三是「4{分|ぶん}の3」，一半是「{半分|はんぶん}」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ordinal-me",
+      "title": { "en": "〜{目|め}: the first, the second, the third", "zhHant": "「〜{目|め}」：第一、第二、第三" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Add {目|め} to a number and counter to say where something comes in order: {二|ふた}つ{目|め} is \"the second one\", {三回|さんかい}{目|め} \"the third time\", {二日|ふつか}{目|め} \"the second day\". The counter keeps its usual reading, sound changes and all. It works like \"No.\" or \"-th\" in English, but the counter tells you what is being counted.",
+            "zhHant": "在『數字＋量詞』後面加「{目|め}」，就表示順序：「{二|ふた}つ{目|め}」是『第二個』，「{三回|さんかい}{目|め}」是『第三次』，「{二日|ふつか}{目|め}」是『第二天』。量詞照原來的讀法，音變也一樣。意思和中文的『第……』相同，只是用量詞表示在數什麼。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Counter", "zhHant": "量詞" },
+            { "en": "With 〜{目|め}", "zhHant": "加上「〜{目|め}」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜つ", "{一|ひと}つ{目|め}、{二|ふた}つ{目|め}", { "en": "the first one, the second one", "zhHant": "第一個、第二個" }],
+            ["〜{人|にん}", "{一人|ひとり}{目|め}、{三人|さんにん}{目|め}", { "en": "the first person, the third person", "zhHant": "第一個人、第三個人" }],
+            ["〜{回|かい}", "{一回|いっかい}{目|め}、{二回|にかい}{目|め}", { "en": "the first time, the second time", "zhHant": "第一次、第二次" }],
+            ["〜{日|にち}", "{一日|いちにち}{目|め}、{三日|みっか}{目|め}", { "en": "day one, day three", "zhHant": "第一天、第三天" }],
+            ["〜{年|ねん}", "{一年|いちねん}{目|め}、{二年|にねん}{目|め}", { "en": "the first year, the second year", "zhHant": "第一年、第二年" }],
+            ["〜{杯|はい}", "{一杯|いっぱい}{目|め}、{二杯|にはい}{目|め}", { "en": "the first cup, the second cup", "zhHant": "第一杯、第二杯" }],
+            ["〜{番|ばん}", "{一番|いちばん}{目|め}、{二番|にばん}{目|め}", { "en": "first, second (in a row or a list)", "zhHant": "第一、第二（排列的順序）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two things to watch. Day one is {一日|いちにち}{目|め}, never ついたち. And {一番|いちばん} on its own means \"most, number one\" (N5: {一番|いちばん}{好|す}きです), while {一番|いちばん}{目|め} only means \"first in order\". For \"the second tallest\", use {二番|にばん}{目|め}に: {二番|にばん}{目|め}に{高|たか}い.",
+            "zhHant": "有兩點要注意。『第一天』是「{一日|いちにち}{目|め}」，不能說「ついたち」。另外，「{一番|いちばん}」單獨用時是『最……、第一名』的意思（N5 的「{一番|いちばん}{好|す}きです」），「{一番|いちばん}{目|め}」則只表示排列順序的第一個。『第二高』要說「{二番|にばん}{目|め}に{高|たか}い」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{二|ふた}つ{目|め}の{駅|えき}で{降|お}りてください。", "en": "Please get off at the second station.", "zhHant": "請在第二站下車。" },
+            { "ja": "{日本|にほん}に{来|き}たのは{三回|さんかい}{目|め}です。", "en": "This is my third time in Japan.", "zhHant": "這是我第三次來日本。" },
+            { "ja": "{旅行|りょこう}の{二日|ふつか}{目|め}は{雨|あめ}でした。", "en": "It rained on the second day of the trip.", "zhHant": "旅行的第二天下雨了。" },
+            { "ja": "{写真|しゃしん}の{右|みぎ}から{三番|さんばん}{目|め}が{兄|あに}です。", "en": "Third from the right in the photo is my older brother.", "zhHant": "照片中從右邊數來第三個是我哥哥。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-08",
+          "ja": "{写真|しゃしん}の{左|ひだり}から（　）の{人|ひと}が{田中|たなか}さんです。",
+          "options": ["{三番|さんばん}{目|め}", "{三番|さんばん}", "{三回|さんかい}{目|め}", "{三|みっ}つずつ"],
+          "answer": 0,
+          "translation": { "en": "The third person from the left in the photo is Tanaka-san.", "zhHant": "照片中從左邊數來第三個人是田中先生。" },
+          "explain": {
+            "en": "A position in a row is 〜{番|ばん}{目|め}. {三番|さんばん} alone is a number, like a seat or a player's number, not a position counted from the left. {三回|さんかい}{目|め} is \"the third time\", and ずつ means \"each\".",
+            "zhHant": "排在第幾個要用「〜{番|ばん}{目|め}」。只說「{三番|さんばん}」是號碼（例如座位號碼），不是從左邊數來的位置。「{三回|さんかい}{目|め}」是『第三次』，「ずつ」是『各……』。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-09",
+          "ask": {
+            "en": "Asked {日本|にほん}は{初|はじ}めてですか, someone answers like this. What do they mean?",
+            "zhHant": "被問到「{日本|にほん}は{初|はじ}めてですか」時，對方這樣回答。意思是什麼？"
+          },
+          "ja": "いいえ、{二回|にかい}{目|め}です。",
+          "options": [
+            { "en": "No, this is my second time.", "zhHant": "不是，這是第二次。" },
+            { "en": "No, I have been here twice before.", "zhHant": "不是，我之前來過兩次。" },
+            { "en": "No, I'm staying for two months.", "zhHant": "不是，我要待兩個月。" },
+            { "en": "No, I came two years ago.", "zhHant": "不是，我兩年前來過。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{二回|にかい}{目|め} is \"the second time\", so this visit is the second one. If they had been twice before, this visit would be the {三回|さんかい}{目|め}. Months and years would need 〜か{月|げつ} or 〜{年|ねん}.",
+            "zhHant": "「{二回|にかい}{目|め}」是『第二次』，所以這次是第二次來。如果之前來過兩次，這次就是「{三回|さんかい}{目|め}」。月份和年要用「〜か{月|げつ}」或「〜{年|ねん}」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zutsu-oki",
+      "title": { "en": "〜ずつ and 〜おきに: each, and at intervals", "zhHant": "「〜ずつ」和「〜おきに」：各、每隔" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "ずつ goes after a number and counter (or after {少|すこ}し) and means the same amount for each person or each time: {一人|ひとり}{二|ふた}つずつ is \"two for each person\", and {毎日|まいにち}10ページずつ is \"ten pages every day\". {一|ひと}つずつ is \"one at a time\", and {少|すこ}しずつ is \"little by little\".",
+            "zhHant": "「ずつ」接在『數字＋量詞』（或「{少|すこ}し」）後面，表示每個人或每一次的數量都一樣：「{一人|ひとり}{二|ふた}つずつ」是『每人各兩個』，「{毎日|まいにち}10ページずつ」是『每天各十頁』。「{一|ひと}つずつ」是『一個一個地』，「{少|すこ}しずつ」是『一點一點地』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "みんなにお{菓子|かし}を{二|ふた}つずつあげました。", "en": "I gave everyone two sweets each.", "zhHant": "我給了大家每人兩個點心。" },
+            { "ja": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つずつ{覚|おぼ}えています。", "en": "I'm learning five kanji a day.", "zhHant": "我每天記五個漢字。" },
+            { "ja": "{日本語|にほんご}が{少|すこ}しずつ{上手|じょうず}になってきました。", "en": "My Japanese is gradually getting better.", "zhHant": "我的日語一點一點地進步了。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "おきに means \"with a gap of\". With days, weeks and things in a row, the gap is skipped: {一日|いちにち}おきに is \"every other day\" (one day on, one day off), and {一|ひと}つおきに is \"every other one\". With minutes, hours and distances it simply means \"every\": 10{分|ぷん}おきに is \"every ten minutes\".",
+            "zhHant": "「おきに」是『每隔……』的意思。用在日、週或排成一列的東西時，表示中間空一個：「{一日|いちにち}おきに」是『隔一天』（一天有、一天沒有），「{一|ひと}つおきに」是『隔一個』。用在分鐘、小時或距離時，就是單純的『每……』：「10{分|ぷん}おきに」是『每十分鐘』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{一日|いちにち}おきに", { "en": "every other day (Mon, Wed, Fri …)", "zhHant": "隔一天（一、三、五……）" }],
+            ["{一週間|いっしゅうかん}おきに", { "en": "every other week", "zhHant": "隔一週" }],
+            ["{一|ひと}つおきに", { "en": "every other one (seats, lines)", "zhHant": "隔一個（座位、行）" }],
+            ["10{分|ぷん}おきに", { "en": "every ten minutes", "zhHant": "每十分鐘" }],
+            ["2{時間|じかん}おきに", { "en": "every two hours", "zhHant": "每兩小時" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "バスは15{分|ふん}おきに{来|き}ます。", "en": "The bus comes every fifteen minutes.", "zhHant": "公車每十五分鐘來一班。" },
+            { "ja": "{一日|いちにち}おきにプールで{泳|およ}いでいます。", "en": "I swim in the pool every other day.", "zhHant": "我每隔一天去游泳池游泳。" },
+            { "ja": "{席|せき}は{一|ひと}つおきに{座|すわ}ってください。", "en": "Please leave an empty seat between you.", "zhHant": "請隔一個位子坐。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-10",
+          "ja": "クッキーが6{枚|まい}あります。3{人|にん}で2{枚|まい}（　）{食|た}べましょう。",
+          "options": ["ずつ", "おきに", "{目|め}", "しか"],
+          "answer": 0,
+          "translation": { "en": "There are six cookies. Let's have two each, the three of us.", "zhHant": "有六片餅乾。我們三個人每人吃兩片吧。" },
+          "explain": {
+            "en": "ずつ gives the same amount to each person. 2{枚|まい}おきに would mean skipping cookies, 2{枚|まい}{目|め} is \"the second one\", and しか needs a negative verb (2{枚|まい}しか{食|た}べません).",
+            "zhHant": "「ずつ」表示每個人分到一樣的數量。「2{枚|まい}おきに」是『每隔兩片』，「2{枚|まい}{目|め}」是『第二片』，「しか」後面要接否定（「2{枚|まい}しか{食|た}べません」）。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-11",
+          "ask": { "en": "What does this mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{一日|いちにち}おきに{部屋|へや}を{掃除|そうじ}します。",
+          "options": [
+            { "en": "I clean my room every other day.", "zhHant": "我每隔一天打掃房間。" },
+            { "en": "I clean my room once a day.", "zhHant": "我每天打掃一次房間。" },
+            { "en": "I spend a whole day cleaning my room.", "zhHant": "我花一整天打掃房間。" },
+            { "en": "I clean my room only one day a week.", "zhHant": "我一週只打掃一天房間。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With days, おきに leaves a gap of that length: one day on, one day off, so \"every other day\". \"Once a day\" is 1{日|にち}に1{回|かい}, and \"a whole day\" is {一日|いちにち}じゅう.",
+            "zhHant": "用在日子上時，「おきに」表示中間空那麼長的時間：一天打掃、一天不打掃，也就是『隔一天』。『一天一次』是「1{日|にち}に1{回|かい}」，『一整天』是「{一日|いちにち}じゅう」。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-12",
+          "ja": "{電車|でんしゃ}は5{分|ふん}（　）{来|き}ますから、{急|いそ}がなくても{大丈夫|だいじょうぶ}です。",
+          "options": ["おきに", "ずつ", "{目|め}", "{前|まえ}"],
+          "answer": 0,
+          "translation": { "en": "Trains come every five minutes, so you don't need to hurry.", "zhHant": "電車每五分鐘來一班，所以不用急。" },
+          "explain": {
+            "en": "With minutes, おきに means \"every\": 5{分|ふん}おきに, every five minutes. ずつ is for amounts shared out, 5{分|ふん}{目|め} would be \"the fifth minute\", and 5{分|ふん}{前|まえ} is \"five minutes ago\", which does not fit with {来|き}ます.",
+            "zhHant": "用在分鐘時，「おきに」就是『每……』：「5{分|ふん}おきに」是每五分鐘。「ずつ」用在分配數量，「5{分|ふん}{目|め}」是『第五分鐘』，「5{分|ふん}{前|まえ}」是『五分鐘前』，都不能和「{来|き}ます」搭配。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spans-limits",
+      "title": { "en": "Time spans, before and after, and limits", "zhHant": "期間、之前之後與範圍" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned lengths of time; N4 adds a few words around them. 〜{間|かん} after a length of time makes it clearly a duration: {三日間|みっかかん} is \"for three days\", while {三日|みっか} alone can also be the 3rd. 〜{前|まえ} and 〜{後|ご} turn a length of time into \"ago\" and \"later\": {三日前|みっかまえ}, {二年後|にねんご}. And {再来|さらい}〜 means \"the … after next\".",
+            "zhHant": "N5 學了表示期間的說法，N4 再加上幾個相關的字。在一段時間後面加「〜{間|かん}」，就清楚表示期間：「{三日間|みっかかん}」是『三天之間』，只說「{三日|みっか}」的話也可能是『三號』。在一段時間後面加「〜{前|まえ}」和「〜{後|ご}」，就變成『……前』和『……後』：「{三日前|みっかまえ}」「{二年後|にねんご}」。「{再来|さらい}〜」則是『下下……』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{三日間|みっかかん}", { "en": "for three days", "zhHant": "三天（期間）" }],
+            ["{二年間|にねんかん}", { "en": "for two years", "zhHant": "兩年（期間）" }],
+            ["{十分前|じゅっぷんまえ}", { "en": "ten minutes ago, ten minutes before", "zhHant": "十分鐘前" }],
+            ["{一年前|いちねんまえ}", { "en": "a year ago", "zhHant": "一年前" }],
+            ["{一時間後|いちじかんご}", { "en": "an hour later, in an hour", "zhHant": "一小時後" }],
+            ["{三日後|みっかご}", { "en": "three days later", "zhHant": "三天後" }],
+            ["{再来週|さらいしゅう}、{再来月|さらいげつ}、{再来年|さらいねん}", { "en": "the week, month, year after next", "zhHant": "下下週、下下個月、後年" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "For limits, Japanese uses the same words as Chinese, with the same meaning: {以上|いじょう} \"or more\", {以下|いか} \"or less\" and {以内|いない} \"within\". {以上|いじょう} and {以下|いか} include the number itself: 18{歳|さい}{以上|いじょう} includes people who are 18.",
+            "zhHant": "表示範圍時，日語用的字和中文一樣，意思也相同：「{以上|いじょう}」、「{以下|いか}」、「{以内|いない}」。「{以上|いじょう}」和「{以下|いか}」都包含該數字本身：「18{歳|さい}{以上|いじょう}」包括十八歲的人。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Finally, \"about\": use ごろ after a point in time (3{時|じ}ごろ, about three o'clock) and ぐらい after an amount or a length of time (3{時間|じかん}ぐらい, about three hours). In speech you will also hear ぐらい after a point in time, but ごろ after a length of time is always wrong.",
+            "zhHant": "最後是『大約』：時間點後面用「ごろ」（「3{時|じ}ごろ」，三點左右），數量或期間後面用「ぐらい」（「3{時間|じかん}ぐらい」，三小時左右）。口語中時間點後面也常聽到「ぐらい」，但期間後面用「ごろ」一定是錯的。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{三日間|みっかかん}、{京都|きょうと}を{旅行|りょこう}しました。", "en": "I travelled around Kyoto for three days.", "zhHant": "我在京都旅行了三天。" },
+            { "ja": "{十年前|じゅうねんまえ}にこの{町|まち}へ{引|ひ}っ{越|こ}してきました。", "en": "I moved to this town ten years ago.", "zhHant": "我十年前搬到這個城鎮。" },
+            { "ja": "レポートは{一週間|いっしゅうかん}{以内|いない}に{出|だ}してください。", "en": "Please hand in the report within a week.", "zhHant": "報告請在一週內交。" },
+            { "ja": "この{映画|えいが}は18{歳|さい}{以上|いじょう}の{人|ひと}しか{見|み}られません。", "en": "Only people aged 18 and over can see this film.", "zhHant": "這部電影只有十八歲以上的人才能看。" },
+            { "ja": "{会議|かいぎ}は2{時|じ}ごろ{始|はじ}まって、1{時間|じかん}ぐらいかかります。", "en": "The meeting starts at about two and takes about an hour.", "zhHant": "會議大約兩點開始，要開一個小時左右。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-numbers-13",
+          "ja": "{駅|えき}まで{歩|ある}いて20{分|ぷん}（　）かかります。",
+          "options": ["ぐらい", "ごろ", "おきに", "{目|め}"],
+          "answer": 0,
+          "translation": { "en": "It takes about twenty minutes to walk to the station.", "zhHant": "走到車站大約要二十分鐘。" },
+          "explain": {
+            "en": "20{分|ぷん} here is a length of time, so \"about\" is ぐらい. ごろ only goes after a point in time (2{時|じ}ごろ). 20{分|ぷん}おきに is \"every twenty minutes\" and 20{分|ぷん}{目|め} is \"the twentieth minute\"; neither fits with かかります.",
+            "zhHant": "這裡的「20{分|ぷん}」是一段時間，所以『大約』要用「ぐらい」。「ごろ」只能接在時間點後面（「2{時|じ}ごろ」）。「20{分|ぷん}おきに」是『每二十分鐘』，「20{分|ぷん}{目|め}」是『第二十分鐘』，都不能和「かかります」搭配。"
+          }
+        },
+        {
+          "id": "n4-q-numbers-14",
+          "ask": { "en": "Does a six-year-old have to pay?", "zhHant": "六歲的孩子要付錢嗎？" },
+          "ja": "6{歳|さい}{以下|いか}の{子供|こども}はお{金|かね}がいりません。",
+          "options": [
+            { "en": "No. {以下|いか} includes six, so six-year-olds are free.", "zhHant": "不用。「{以下|いか}」包含六歲，所以六歲的孩子免費。" },
+            { "en": "Yes. Only children under six are free.", "zhHant": "要。只有未滿六歲的孩子免費。" },
+            { "en": "Yes. Only children over six are free.", "zhHant": "要。只有超過六歲的孩子免費。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "As in Chinese, {以下|いか} includes the number itself: 6{歳|さい}{以下|いか} means six or younger. \"Over six\" would be the opposite direction, {以上|いじょう}.",
+            "zhHant": "和中文一樣，「{以下|いか}」包含該數字本身：「6{歳|さい}{以下|いか}」是六歲和六歲以下。『超過六歲』的方向正好相反，要用「{以上|いじょう}」。"
+          }
+        }
+      ]
+    }
+  ]
+}

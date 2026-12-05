@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-008",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "意向形（〜よう／〜おう）",
+    "formation": "1類：う段→お段＋う（行く→行こう）／2類：〜る→〜よう（食べる→食べよう）／する→しよう／来る→来よう（こよう）",
+    "meaning": {
+      "en": "let's …; I think I'll … (plain volitional)",
+      "zhHant": "…吧；我來…吧（普通體的意向形）"
+    },
+    "explanation": {
+      "en": "The volitional form is the plain-style version of 〜ましょう. Said to friends, it means 'let's …' (一緒に帰ろう), and said to yourself, it means 'I think I'll …' (そろそろ寝よう). Group 1 verbs change the last sound from the う-row to the お-row and add う (行く → 行こう, 待つ → 待とう, 飲む → 飲もう); Group 2 verbs replace る with よう (食べる → 食べよう, 見る → 見よう); the irregular verbs become しよう and 来よう (こよう). Adding か turns it into an offer or a suggestion: 手伝おうか ('Shall I help?').",
+      "zhHant": "意向形是「〜ましょう」的普通體說法。對朋友說時表示『一起…吧』（「一緒に帰ろう」），自言自語時表示『我來…吧／我要…了』（「そろそろ寝よう」）。第一類動詞把最後的「う」段音改成「お」段音再加「う」（「行く」→「行こう」、「待つ」→「待とう」、「飲む」→「飲もう」）；第二類動詞把「る」換成「よう」（「食べる」→「食べよう」、「見る」→「見よう」）；第三類動詞是「しよう」和「来よう」（唸作「こよう」）。句尾加「か」可以表示主動幫忙或提議，例如「手伝おうか」（要我幫忙嗎？）。"
+    },
+    "notes": {
+      "en": "It is casual, so use it with friends and family; with anyone else, 〜ましょう is the polite equivalent. The final う lengthens the vowel before it, so 行こう is said 'ikō', and 帰ろう ('let's go home') must not be confused with 帰る. Chinese 吧 is also used for guesses (他會來吧), but the volitional only expresses your own will or an invitation; for a guess use だろう／でしょう. Verbs you cannot control, such as わかる or ある, have no natural volitional.",
+      "zhHant": "意向形是普通體，只對朋友或家人使用；對其他人要用禮貌的「〜ましょう」。最後的「う」表示前面的母音拉長，「行こう」的「こう」要唸成長音，也不要把「帰ろう」（回去吧）和「帰る」搞混。中文的『吧』也可以表示推測（他會來吧），但意向形只表示自己的意志或邀約，推測要用「だろう／でしょう」。另外，「わかる」「ある」這類不能自己控制的動詞沒有自然的意向形。"
+    },
+    "keys": ["よう", "[おこごそとのぼもろ]う"],
+    "examples": [
+      {
+        "ja": "疲れたね。ちょっと休もう。",
+        "furigana": "{疲|つか}れたね。ちょっと{休|やす}もう。",
+        "en": "I'm tired, aren't you? Let's take a short break.",
+        "zhHant": "好累喔，我們休息一下吧。"
+      },
+      {
+        "ja": "明日は早いから、今日はもう寝よう。",
+        "furigana": "{明日|あした}は{早|はや}いから、{今日|きょう}はもう{寝|ね}よう。",
+        "en": "I have to get up early tomorrow, so I think I'll go to bed now.",
+        "zhHant": "明天要早起，今天就早點睡吧。"
+      },
+      {
+        "ja": "重いね。一つ持とうか。",
+        "furigana": "{重|おも}いね。{一|ひと}つ{持|も}とうか。",
+        "en": "Those are heavy, aren't they? Shall I take one?",
+        "zhHant": "很重吧？我幫你拿一個吧？"
+      },
+      {
+        "ja": "今日は天気がいいから、みんなでテニスをしよう。",
+        "furigana": "{今日|きょう}は{天気|てんき}がいいから、みんなでテニスをしよう。",
+        "en": "The weather's nice today, so let's all play tennis.",
+        "zhHant": "今天天氣很好，大家一起打網球吧。"
+      }
+    ],
+    "similar": ["n5-g-032", "n5-g-033", "n4-g-009"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "時間がないから、タクシーで（　）。",
+        "furigana": "{時間|じかん}がないから、タクシーで（　）。",
+        "options": ["{行|い}きよう", "{行|い}こう", "{行|い}けよう", "{行|い}くう"],
+        "answer": 1,
+        "en": "We don't have time, so let's go by taxi.",
+        "zhHant": "沒時間了，我們搭計程車去吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "おなかがすいたね。何か（　）。",
+        "furigana": "おなかがすいたね。{何|なに}か（　）。",
+        "options": ["{食|た}べろう", "{食|た}べおう", "{食|た}べこう", "{食|た}べよう"],
+        "answer": 3,
+        "en": "I'm hungry. Let's eat something.",
+        "zhHant": "肚子好餓喔，我們吃點東西吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日、一緒に図書館で宿題を（　）。",
+        "furigana": "{明日|あした}、{一緒|いっしょ}に{図書館|としょかん}で{宿題|しゅくだい}を（　）。",
+        "options": ["すろう", "しおう", "しよう", "せよう"],
+        "answer": 2,
+        "en": "Let's do our homework together at the library tomorrow.",
+        "zhHant": "明天一起在圖書館寫作業吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{暑|あつ}いから、",
+        "pieces": ["{冷|つめ}たい", "お{茶|ちゃ}", "を", "{飲|の}もう"],
+        "suffix": "か。",
+        "en": "It's hot, so shall we have some cold tea?",
+        "zhHant": "好熱喔，我們來喝點冰茶吧？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-009",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜（よ）うと思う",
+    "formation": "V意向形 + と思う（と思っている）",
+    "meaning": {
+      "en": "I think I'll …; I'm planning to …",
+      "zhHant": "我想要…；我打算…"
+    },
+    "explanation": {
+      "en": "Volitional form + と思います tells someone what you have in mind to do: 夏休みは国へ帰ろうと思います ('I'm thinking of going back home for the summer holidays'). と思います sounds like an intention you are stating now, while と思っています shows one you have had for some time. For another person's plans, use と思っています: 兄は車を買おうと思っています.",
+      "zhHant": "「意向形＋と思います」用來告訴別人自己心裡打算做的事，例如「夏休みは国へ帰ろうと思います」（暑假我打算回國）。「と思います」聽起來是現在說出的打算，「と思っています」則表示這個打算已經持續一段時間了。說別人的打算時要用「と思っています」，例如「兄は車を買おうと思っています」。"
+    },
+    "notes": {
+      "en": "Don't confuse it with the dictionary form + と思う, which is a guess: 行くと思います means 'I think (someone) will go', while 行こうと思います means 'I intend to go'. Compared with つもりです, 〜うと思う sounds softer and less fixed, which makes it a good way to tell a teacher or boss about your plans. To ask about someone else's plans, use 〜うと思っていますか: 夏休みは何をしようと思っていますか.",
+      "zhHant": "要和「辭書形＋と思う」分清楚：那是推測，「行くと思います」是『我想（某人）會去』，「行こうと思います」才是『我打算去』。和「つもりです」相比，「〜うと思う」語氣較委婉、還不算定案，向老師或上司報告自己的打算時很好用。詢問別人的打算時，用「〜うと思っていますか」，例如「夏休みは何をしようと思っていますか」。"
+    },
+    "keys": ["(よ|[おこごそとのぼもろ])うと思[いうっ]"],
+    "examples": [
+      {
+        "ja": "夏休みは、国へ帰ろうと思います。",
+        "furigana": "{夏休|なつやす}みは、{国|くに}へ{帰|かえ}ろうと{思|おも}います。",
+        "en": "I'm thinking of going back to my home country for the summer holidays.",
+        "zhHant": "暑假我打算回國。"
+      },
+      {
+        "ja": "来年、日本の大学で勉強しようと思っています。",
+        "furigana": "{来年|らいねん}、{日本|にほん}の{大学|だいがく}で{勉強|べんきょう}しようと{思|おも}っています。",
+        "en": "I'm planning to study at a Japanese university next year.",
+        "zhHant": "我打算明年在日本的大學念書。"
+      },
+      {
+        "ja": "姉は、来月から料理を習おうと思っています。",
+        "furigana": "{姉|あね}は、{来月|らいげつ}から{料理|りょうり}を{習|なら}おうと{思|おも}っています。",
+        "en": "My older sister is planning to take cooking lessons from next month.",
+        "zhHant": "我姊姊打算從下個月開始學做菜。"
+      },
+      {
+        "ja": "日曜日は何をしようと思っていますか。",
+        "furigana": "{日曜日|にちようび}は{何|なに}をしようと{思|おも}っていますか。",
+        "en": "What are you planning to do on Sunday?",
+        "zhHant": "你星期日打算做什麼？"
+      }
+    ],
+    "similar": ["n4-g-008", "n5-g-060", "n5-g-057", "n4-g-011"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "新しいパソコンを（　）と思っています。",
+        "furigana": "{新|あたら}しいパソコンを（　）と{思|おも}っています。",
+        "options": ["{買|か}おう", "{買|か}いよう", "{買|か}いましょう", "{買|か}えよう"],
+        "answer": 0,
+        "en": "I'm planning to buy a new computer.",
+        "zhHant": "我打算買一台新電腦。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日から、毎朝公園を（　）と思います。",
+        "furigana": "{明日|あした}から、{毎朝|まいあさ}{公園|こうえん}を（　）と{思|おも}います。",
+        "options": ["{走|はし}るよう", "{走|はし}りよう", "{走|はし}ろう", "{走|はし}よう"],
+        "answer": 2,
+        "en": "I think I'll run in the park every morning, starting tomorrow.",
+        "zhHant": "我打算從明天開始每天早上去公園跑步。"
+      },
+      {
+        "kind": "form",
+        "ja": "冬休みは、北海道へ（　）思っています。",
+        "furigana": "{冬休|ふゆやす}みは、{北海道|ほっかいどう}へ（　）{思|おも}っています。",
+        "options": ["{行|い}こうに", "{行|い}こうを", "{行|い}こうが", "{行|い}こうと"],
+        "answer": 3,
+        "en": "I'm planning to go to Hokkaido for the winter holidays.",
+        "zhHant": "寒假我打算去北海道。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今度|こんど}の{休|やす}みに、",
+        "pieces": ["{京都|きょうと}", "へ", "{行|い}こう", "と"],
+        "suffix": "{思|おも}っています。",
+        "en": "I'm planning to go to Kyoto on my next days off.",
+        "zhHant": "下次放假我打算去京都。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-010",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜（よ）うとする",
+    "formation": "V意向形 + とする（〜うとしたとき／〜うとしない）",
+    "meaning": {
+      "en": "try to …; be about to …",
+      "zhHant": "想要…（努力嘗試）；正要…的時候"
+    },
+    "explanation": {
+      "en": "Volitional form + とする has two uses. With effort, it means 'try to' do something, often without success: 思い出そうとしましたが、思い出せませんでした ('I tried to remember, but I couldn't'). In 〜うとしたとき or 〜うとしたら, it means 'just as I was about to': 家を出ようとしたとき、電話が鳴りました. It can also describe something on the point of happening: ドアが閉まろうとしたとき ('just as the door was closing').",
+      "zhHant": "「意向形＋とする」有兩種用法。一是表示努力嘗試做某事，常帶有沒有成功的意思，例如「思い出そうとしましたが、思い出せませんでした」（我努力想回想，卻想不起來）。二是用「〜うとしたとき」或「〜うとしたら」表示『正要…的時候』，例如「家を出ようとしたとき、電話が鳴りました」（我正要出門時，電話響了）。主語不是人時，也可以表示某件事即將發生，例如「ドアが閉まろうとしたとき」（門正要關上的時候）。"
+    },
+    "notes": {
+      "en": "Compare 〜てみる (lesson 5): 〜うとする is about the attempt or the moment before the action, so it often leads to failure, while 〜てみる means you actually did it to see what happens. English 'try to' and Chinese 試著／想要 cover both, so ask yourself whether the action really took place; if it did, use 〜てみる. The negative 〜うとしない describes someone who refuses to do something: 弟は野菜を食べようとしない.",
+      "zhHant": "要和第五課的「〜てみる」分清楚：「〜うとする」著重在嘗試的努力或動作即將開始的那一刻，所以常常接沒有成功的結果；「〜てみる」則表示實際做了，看看結果如何。中文的『試著』『想要』兩種情況都能用，可以先想想動作到底有沒有做：有做就用「〜てみる」。否定的「〜うとしない」表示某人怎麼樣都不肯做，例如「弟は野菜を食べようとしない」（弟弟就是不肯吃蔬菜）。"
+    },
+    "keys": ["(よ|[おこごそとのぼもろ])うと(する|し)"],
+    "examples": [
+      {
+        "ja": "家を出ようとしたとき、電話が鳴りました。",
+        "furigana": "{家|いえ}を{出|で}ようとしたとき、{電話|でんわ}が{鳴|な}りました。",
+        "en": "Just as I was about to leave the house, the phone rang.",
+        "zhHant": "我正要出門的時候，電話響了。"
+      },
+      {
+        "ja": "名前を思い出そうとしましたが、思い出せませんでした。",
+        "furigana": "{名前|なまえ}を{思|おも}い{出|だ}そうとしましたが、{思|おも}い{出|だ}せませんでした。",
+        "en": "I tried to remember the name, but I couldn't.",
+        "zhHant": "我努力想回想起那個名字，卻怎麼也想不起來。"
+      },
+      {
+        "ja": "赤ちゃんが一人で立とうとしています。",
+        "furigana": "{赤|あか}ちゃんが{一人|ひとり}で{立|た}とうとしています。",
+        "en": "The baby is trying to stand up on its own.",
+        "zhHant": "小寶寶正努力想自己站起來。"
+      },
+      {
+        "ja": "弟は野菜を全然食べようとしません。",
+        "furigana": "{弟|おとうと}は{野菜|やさい}を{全然|ぜんぜん}{食|た}べようとしません。",
+        "en": "My little brother just won't eat any vegetables.",
+        "zhHant": "我弟弟完全不肯吃蔬菜。"
+      }
+    ],
+    "similar": ["n4-g-008", "n4-g-009", "n4-g-029", "n4-g-058"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ベッドに入って（　）としたとき、外で大きな音がしました。",
+        "furigana": "ベッドに{入|はい}って（　）としたとき、{外|そと}で{大|おお}きな{音|おと}がしました。",
+        "options": ["{寝|ね}ろう", "{寝|ね}よう", "{寝|ね}て", "{寝|ね}ます"],
+        "answer": 1,
+        "en": "Just as I got into bed and was about to fall asleep, there was a loud noise outside.",
+        "zhHant": "我上床正要睡覺的時候，外面傳來很大的聲音。"
+      },
+      {
+        "kind": "form",
+        "ja": "ドアを開けようと（　）が、開きませんでした。",
+        "furigana": "ドアを{開|あ}けようと（　）が、{開|あ}きませんでした。",
+        "options": ["なりました", "ありました", "しました", "いました"],
+        "answer": 2,
+        "en": "I tried to open the door, but it wouldn't open.",
+        "zhHant": "我試著要開門，但是打不開。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもは、なかなか薬を（　）としません。",
+        "furigana": "{子|こ}どもは、なかなか{薬|くすり}を（　）としません。",
+        "options": ["{飲|の}んで", "{飲|の}み", "{飲|の}む", "{飲|の}もう"],
+        "answer": 3,
+        "en": "The child just won't take the medicine.",
+        "zhHant": "孩子怎麼都不肯吃藥。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "お{風呂|ふろ}に",
+        "pieces": ["{入|はい}ろう", "と", "した", "とき"],
+        "suffix": "、{友|とも}だちが{遊|あそ}びに{来|き}ました。",
+        "en": "Just as I was about to take a bath, a friend came over.",
+        "zhHant": "我正要洗澡的時候，朋友來找我玩。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-011",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜予定だ",
+    "formation": "V辞書形／Vない形 + 予定だ／N + の + 予定だ",
+    "meaning": {
+      "en": "be scheduled to …; plan to …",
+      "zhHant": "預定…；計畫…"
+    },
+    "explanation": {
+      "en": "予定 means 'schedule' or 'plan'. V dictionary form + 予定です says that something has been arranged, not just wished for: 会議は午後三時に始まる予定です ('The meeting is scheduled to start at 3 p.m.'). With a noun, use の: 来週は旅行の予定です. It is common at work and in announcements, and it works for your own plans as well as for other people and events.",
+      "zhHant": "「予定」是『預定、行程』的意思。「動詞辭書形＋予定です」表示某件事已經排定，不只是心裡想想而已，例如「会議は午後三時に始まる予定です」（會議預定下午三點開始）。接名詞時要加「の」，例如「来週は旅行の予定です」。常用在工作場合和公告裡，可以說自己的計畫，也可以說別人或活動的安排。"
+    },
+    "notes": {
+      "en": "つもり is a personal intention, while 予定 is something arranged with others or put on a calendar, so for events, trains and buildings only 予定 works: ✗ 電車は十時に着くつもりです → ○ 着く予定です. The negative is usually 〜ない予定です. Chinese 預定 is a close match, but remember that 予定 is also an everyday noun: 週末は予定があります ('I have plans this weekend').",
+      "zhHant": "「つもり」是個人的打算，「予定」則是和別人約好或已經寫進行程表的安排，所以說活動、電車或建築物時只能用「予定」：「電車は十時に着くつもりです」是錯的，要說「着く予定です」。否定一般說「〜ない予定です」。中文的『預定』意思很接近，但「予定」也是很常用的名詞，例如「週末は予定があります」（週末我有事）。"
+    },
+    "keys": ["予定"],
+    "examples": [
+      {
+        "ja": "会議は午後三時に始まる予定です。",
+        "furigana": "{会議|かいぎ}は{午後|ごご}{三時|さんじ}に{始|はじ}まる{予定|よてい}です。",
+        "en": "The meeting is scheduled to start at 3 p.m.",
+        "zhHant": "會議預定下午三點開始。"
+      },
+      {
+        "ja": "来月、大阪へ引っ越す予定です。",
+        "furigana": "{来月|らいげつ}、{大阪|おおさか}へ{引|ひ}っ{越|こ}す{予定|よてい}です。",
+        "en": "I'm going to move to Osaka next month.",
+        "zhHant": "我預定下個月搬到大阪。"
+      },
+      {
+        "ja": "今年の冬休みは、国へ帰らない予定です。",
+        "furigana": "{今年|ことし}の{冬休|ふゆやす}みは、{国|くに}へ{帰|かえ}らない{予定|よてい}です。",
+        "en": "I'm not planning to go back home this winter break.",
+        "zhHant": "今年寒假我預定不回國。"
+      },
+      {
+        "ja": "田中さんは、いつ日本に来る予定ですか。",
+        "furigana": "{田中|たなか}さんは、いつ{日本|にほん}に{来|く}る{予定|よてい}ですか。",
+        "en": "When is Mr. Tanaka due to come to Japan?",
+        "zhHant": "田中先生預定什麼時候來日本？"
+      }
+    ],
+    "similar": ["n5-g-060", "n4-g-009", "n4-g-013"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "来週は、友だちと旅行（　）予定です。",
+        "furigana": "{来週|らいしゅう}は、{友|とも}だちと{旅行|りょこう}（　）{予定|よてい}です。",
+        "options": ["を", "の", "に", "が"],
+        "answer": 1,
+        "en": "Next week I'm going on a trip with a friend.",
+        "zhHant": "下星期我預定和朋友去旅行。"
+      },
+      {
+        "kind": "form",
+        "ja": "飛行機は、九時に（　）予定です。",
+        "furigana": "{飛行機|ひこうき}は、{九時|くじ}に（　）{予定|よてい}です。",
+        "options": ["{着|つ}きます", "{着|つ}いて", "{着|つ}こう", "{着|つ}く"],
+        "answer": 3,
+        "en": "The plane is scheduled to arrive at nine.",
+        "zhHant": "飛機預定九點抵達。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい駅は、来年の春にできる（　）です。",
+        "furigana": "{新|あたら}しい{駅|えき}は、{来年|らいねん}の{春|はる}にできる（　）です。",
+        "options": ["つもり", "まま", "{予定|よてい}", "ながら"],
+        "answer": 2,
+        "en": "The new station is scheduled to be completed next spring.",
+        "zhHant": "新車站預定明年春天完工。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}は{来年|らいねん}の{春|はる}",
+        "pieces": ["に", "{大学|だいがく}を", "{卒業|そつぎょう}する", "{予定|よてい}"],
+        "suffix": "です。",
+        "en": "My older brother is due to graduate from university next spring.",
+        "zhHant": "我哥哥預定明年春天大學畢業。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-012",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜ことにする",
+    "formation": "V辞書形／Vない形 + ことにする（ことにした／ことにしている）",
+    "meaning": {
+      "en": "decide to …",
+      "zhHant": "決定…"
+    },
+    "explanation": {
+      "en": "〜ことにする means the speaker decides, by their own choice, to do or not to do something. It is most often in the past, 〜ことにしました, to report a decision: 来年、日本へ留学することにしました ('I've decided to study in Japan next year'). 〜ことにしています describes a personal rule you made and keep to: 毎朝三十分歩くことにしています.",
+      "zhHant": "「〜ことにする」表示說話者依自己的意志決定做或不做某件事，最常用過去式「〜ことにしました」報告已經做出的決定，例如「来年、日本へ留学することにしました」（我決定明年去日本留學）。「〜ことにしています」則表示自己定下並一直遵守的規矩，例如「毎朝三十分歩くことにしています」（我規定自己每天早上走路三十分鐘）。"
+    },
+    "notes": {
+      "en": "Contrast 〜ことになる: ことにする is a decision you made yourself, ことになる one made by others or by circumstances. With nouns, N にする expresses the same kind of choice (コーヒーにします). Don't drop こと or use the ます-form before it: ✗ 留学するにしました, ✗ 留学しますことにしました.",
+      "zhHant": "要和「〜ことになる」區分：「ことにする」是自己做的決定，「ことになる」是由別人或情勢決定的結果。名詞則用「名詞＋にする」表示選定（「コーヒーにします」）。「こと」不能省略，前面也不能接「ます」形：「留学するにしました」「留学しますことにしました」都是錯的。"
+    },
+    "keys": ["ことにし"],
+    "examples": [
+      {
+        "ja": "来年、日本へ留学することにしました。",
+        "furigana": "{来年|らいねん}、{日本|にほん}へ{留学|りゅうがく}することにしました。",
+        "en": "I've decided to study in Japan next year.",
+        "zhHant": "我決定明年去日本留學。"
+      },
+      {
+        "ja": "体のために、毎朝三十分歩くことにしています。",
+        "furigana": "{体|からだ}のために、{毎朝|まいあさ}{三十分|さんじゅっぷん}{歩|ある}くことにしています。",
+        "en": "For my health, I make it a rule to walk for thirty minutes every morning.",
+        "zhHant": "為了身體健康，我規定自己每天早上走路三十分鐘。"
+      },
+      {
+        "ja": "雨なので、今日は出かけないことにしました。",
+        "furigana": "{雨|あめ}なので、{今日|きょう}は{出|で}かけないことにしました。",
+        "en": "It's raining, so I've decided not to go out today.",
+        "zhHant": "因為下雨，我決定今天不出門了。"
+      },
+      {
+        "ja": "夏休みはどこへ行くことにしましたか。",
+        "furigana": "{夏休|なつやす}みはどこへ{行|い}くことにしましたか。",
+        "en": "Where have you decided to go for the summer holidays?",
+        "zhHant": "暑假你決定去哪裡了？"
+      }
+    ],
+    "similar": ["n4-g-013", "n5-g-084", "n4-g-004"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "お金がないので、新しい車は（　）ことにしました。",
+        "furigana": "お{金|かね}がないので、{新|あたら}しい{車|くるま}は（　）ことにしました。",
+        "options": ["{買|か}わなくて", "{買|か}わない", "{買|か}いません", "{買|か}わないで"],
+        "answer": 1,
+        "en": "I don't have the money, so I've decided not to buy a new car.",
+        "zhHant": "因為沒錢，我決定不買新車了。"
+      },
+      {
+        "kind": "form",
+        "ja": "よく考えて、会社をやめる（　）にしました。",
+        "furigana": "よく{考|かんが}えて、{会社|かいしゃ}をやめる（　）にしました。",
+        "options": ["の", "ため", "こと", "もの"],
+        "answer": 2,
+        "en": "After thinking it over carefully, I decided to quit my job.",
+        "zhHant": "我仔細考慮之後，決定辭掉工作。"
+      },
+      {
+        "kind": "form",
+        "ja": "いろいろ考えましたが、旅行には行かないことに（　）。",
+        "furigana": "いろいろ{考|かんが}えましたが、{旅行|りょこう}には{行|い}かないことに（　）。",
+        "options": ["しました", "ありました", "いました", "でした"],
+        "answer": 0,
+        "en": "I thought about it a lot, and I've decided not to go on the trip.",
+        "zhHant": "我想了很多，最後決定不去旅行了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{体|からだ}に{悪|わる}いので、",
+        "pieces": ["お{酒|さけ}を", "{飲|の}まない", "こと", "に"],
+        "suffix": "しました。",
+        "en": "It's bad for my health, so I've decided not to drink alcohol.",
+        "zhHant": "因為對身體不好，我決定不喝酒了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-013",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜ことになる",
+    "formation": "V辞書形／Vない形 + ことになる（ことになった／ことになっている）",
+    "meaning": {
+      "en": "it has been decided that …; it turns out that …",
+      "zhHant": "（被）決定…；結果變成…"
+    },
+    "explanation": {
+      "en": "〜ことになる reports a decision or outcome that was not made by the speaker alone, but by a company, by other people or by circumstances: 来月から大阪で働くことになりました ('It's been decided that I'll work in Osaka from next month'). People also use it for their own decisions to sound modest, for example when announcing a wedding or a move. 〜ことになっています describes a rule or arrangement already in place: この部屋では、靴を脱ぐことになっています.",
+      "zhHant": "「〜ことになる」表示某個決定或結果不是由說話者一個人決定的，而是由公司、別人或情勢所決定，例如「来月から大阪で働くことになりました」（我下個月起要到大阪工作了）。即使是自己做的決定，日本人也常用這個說法來顯得謙虛，例如宣布結婚或搬家的時候。「〜ことになっています」則表示已經定好的規定或安排，例如「この部屋では、靴を脱ぐことになっています」（這個房間規定要脫鞋）。"
+    },
+    "notes": {
+      "en": "Choose by who decided: a transfer ordered by your company is 〜ことになりました, a plan you chose yourself is 〜ことにしました (though ことになりました is also used for your own decisions to sound modest). English 'I'm going to …' and Chinese 我要… do not show this difference, so think about where the decision came from. For stating a rule, 〜ことになっています sounds more neutral and softer than 〜なければなりません.",
+      "zhHant": "可以看決定是誰做的來選：公司下令調職是「〜ことになりました」，自己選擇的計畫是「〜ことにしました」；不過為了顯得謙虛，自己決定的事也常說「ことになりました」。中文的『我要…』看不出這個差別，所以要想想決定是從哪裡來的。說明規定時用「〜ことになっています」，比「〜なければなりません」聽起來客觀、柔和。"
+    },
+    "keys": ["ことにな"],
+    "examples": [
+      {
+        "ja": "来月から、大阪で働くことになりました。",
+        "furigana": "{来月|らいげつ}から、{大阪|おおさか}で{働|はたら}くことになりました。",
+        "en": "It's been decided that I'll work in Osaka from next month.",
+        "zhHant": "我下個月起要到大阪工作了。"
+      },
+      {
+        "ja": "六月に結婚することになりました。",
+        "furigana": "{六月|ろくがつ}に{結婚|けっこん}することになりました。",
+        "en": "We're getting married in June.",
+        "zhHant": "我們六月要結婚了。"
+      },
+      {
+        "ja": "この学校では、教室で日本語だけを話すことになっています。",
+        "furigana": "この{学校|がっこう}では、{教室|きょうしつ}で{日本語|にほんご}だけを{話|はな}すことになっています。",
+        "en": "At this school, the rule is that you speak only Japanese in the classroom.",
+        "zhHant": "這所學校規定在教室裡只能說日語。"
+      },
+      {
+        "ja": "台風が来るので、明日の試合はしないことになりました。",
+        "furigana": "{台風|たいふう}が{来|く}るので、{明日|あした}の{試合|しあい}はしないことになりました。",
+        "en": "A typhoon is coming, so it's been decided that tomorrow's match won't be held.",
+        "zhHant": "因為颱風要來，明天的比賽決定取消了。"
+      }
+    ],
+    "similar": ["n4-g-012", "n4-g-011", "n5-g-073"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "来月から、北海道の工場で（　）ことになりました。",
+        "furigana": "{来月|らいげつ}から、{北海道|ほっかいどう}の{工場|こうじょう}で（　）ことになりました。",
+        "options": ["{働|はたら}いて", "{働|はたら}きます", "{働|はたら}く", "{働|はたら}け"],
+        "answer": 2,
+        "en": "It's been decided that I'll work at a factory in Hokkaido from next month.",
+        "zhHant": "我下個月起要到北海道的工廠工作了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この公園では、犬を連れて入らないこと（　）なっています。",
+        "furigana": "この{公園|こうえん}では、{犬|いぬ}を{連|つ}れて{入|はい}らないこと（　）なっています。",
+        "options": ["を", "に", "が", "で"],
+        "answer": 1,
+        "en": "In this park, the rule is that you don't bring dogs in.",
+        "zhHant": "這座公園規定不能帶狗進入。"
+      },
+      {
+        "kind": "form",
+        "ja": "父の仕事で、家族でアメリカに住む（　）になりました。",
+        "furigana": "{父|ちち}の{仕事|しごと}で、{家族|かぞく}でアメリカに{住|す}む（　）になりました。",
+        "options": ["の", "もの", "ため", "こと"],
+        "answer": 3,
+        "en": "Because of my father's job, our family is going to live in America.",
+        "zhHant": "因為爸爸工作的關係，我們全家要搬去美國住了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{来週|らいしゅう}の",
+        "pieces": ["{会議|かいぎ}", "で", "{私|わたし}が", "{話|はな}す"],
+        "suffix": "ことになりました。",
+        "en": "It's been decided that I'll speak at next week's meeting.",
+        "zhHant": "下星期的會議決定由我來發言。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-014",
+    "level": "N4",
+    "lesson": 2,
+    "pattern": "〜ことがある（時々）",
+    "formation": "V辞書形／Vない形 + ことがある",
+    "meaning": {
+      "en": "sometimes …; there are times when …",
+      "zhHant": "有時候會…；偶爾會…"
+    },
+    "explanation": {
+      "en": "Dictionary form (or ない-form) + ことがあります says that something happens now and then, though not usually: 忙しいときは、朝ご飯を食べないことがあります ('When I'm busy, I sometimes skip breakfast'). It often comes with ときどき, たまに or よく. With も, こともあります adds the feeling 'that happens too'.",
+      "zhHant": "動詞辭書形或「ない」形加上「ことがあります」，表示某件事偶爾會發生，但不是平常的情況，例如「忙しいときは、朝ご飯を食べないことがあります」（忙的時候，我有時候不吃早餐）。常和「ときどき」「たまに」「よく」一起使用。說成「こともあります」則帶有『也會有這種情況』的語感。"
+    },
+    "notes": {
+      "en": "The verb form decides the meaning: dictionary form + ことがある is 'sometimes', while た-form + ことがある (N5) is 'have done before'. So 日本へ行くことがあります means 'I sometimes go to Japan', but 日本へ行ったことがあります means 'I have been to Japan'. Chinese puts 有時候 at the front of the sentence, but in Japanese the meaning sits in ことがある at the end, so don't try to translate it with ときどき alone.",
+      "zhHant": "動詞的形態決定意思：「辭書形＋ことがある」是『有時候會…』，「た形＋ことがある」（N5）則是『曾經做過…』。所以「日本へ行くことがあります」是我有時候會去日本，「日本へ行ったことがあります」是我去過日本。中文把『有時候』放在句子前面，日文的意思則是靠句尾的「ことがある」表達，不要只用「ときどき」來翻。"
+    },
+    "keys": ["ことが(ある|あり)", "こともあ"],
+    "examples": [
+      {
+        "ja": "忙しいときは、朝ご飯を食べないことがあります。",
+        "furigana": "{忙|いそが}しいときは、{朝|あさ}ご{飯|はん}を{食|た}べないことがあります。",
+        "en": "When I'm busy, I sometimes skip breakfast.",
+        "zhHant": "忙的時候，我有時候不吃早餐。"
+      },
+      {
+        "ja": "この道は、夕方とても込むことがあります。",
+        "furigana": "この{道|みち}は、{夕方|ゆうがた}とても{込|こ}むことがあります。",
+        "en": "This road sometimes gets very crowded in the evening.",
+        "zhHant": "這條路傍晚有時候會非常塞。"
+      },
+      {
+        "ja": "父は、たまに夕飯を作ることがあります。",
+        "furigana": "{父|ちち}は、たまに{夕飯|ゆうはん}を{作|つく}ることがあります。",
+        "en": "My father cooks dinner once in a while.",
+        "zhHant": "我爸爸偶爾會做晚餐。"
+      },
+      {
+        "ja": "仕事で、夜遅くまで働くことがありますか。",
+        "furigana": "{仕事|しごと}で、{夜|よる}{遅|おそ}くまで{働|はたら}くことがありますか。",
+        "en": "Do you ever have to work late into the night?",
+        "zhHant": "你工作上有時候會忙到很晚嗎？"
+      }
+    ],
+    "similar": ["n5-g-051", "n4-g-080"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "日曜日は、昼まで（　）ことがあります。",
+        "furigana": "{日曜日|にちようび}は、{昼|ひる}まで（　）ことがあります。",
+        "options": ["{寝|ね}る", "{寝|ね}て", "{寝|ね}ます", "{寝|ね}よう"],
+        "answer": 0,
+        "en": "On Sundays I sometimes sleep until noon.",
+        "zhHant": "星期日我有時候會睡到中午。"
+      },
+      {
+        "kind": "particle",
+        "ja": "たまに、会社を休むこと（　）あります。",
+        "furigana": "たまに、{会社|かいしゃ}を{休|やす}むこと（　）あります。",
+        "options": ["を", "で", "に", "が"],
+        "answer": 3,
+        "en": "Once in a while I take a day off work.",
+        "zhHant": "我偶爾會向公司請假。"
+      },
+      {
+        "kind": "form",
+        "ja": "疲れているときは、お風呂に（　）こともあります。",
+        "furigana": "{疲|つか}れているときは、お{風呂|ふろ}に（　）こともあります。",
+        "options": ["{入|はい}らなくて", "{入|はい}らない", "{入|はい}りません", "{入|はい}らないで"],
+        "answer": 1,
+        "en": "When I'm tired, I sometimes skip my bath.",
+        "zhHant": "累的時候，我有時候也會不洗澡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雪|ゆき}の{日|ひ}は、",
+        "pieces": ["バス", "が", "{来|こ}ない", "ことが"],
+        "suffix": "あります。",
+        "en": "On snowy days, the bus sometimes doesn't come.",
+        "zhHant": "下雪的日子，公車有時候不會來。"
+      }
+    ]
+  }
+]

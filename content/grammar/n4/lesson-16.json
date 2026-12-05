@@ -1,0 +1,400 @@
+[
+  {
+    "id": "n4-g-107",
+    "level": "N4",
+    "lesson": 16,
+    "pattern": "〜場合は",
+    "formation": "V普通形／い形容詞／な形容詞 + な／N + の + 場合（は）",
+    "meaning": {
+      "en": "in case of …; if …",
+      "zhHant": "…的時候；如果…的話；…的情況下"
+    },
+    "explanation": {
+      "en": "場合 (ばあい) means 'case' or 'situation', and 〜場合は sets up a situation that may arise, followed by what to do or what will happen: 雨の場合は、試合は来週になります ('If it rains, the game moves to next week'). Because 場合 is a noun, it is joined like one: plain-form verbs (遅れる場合, 忘れた場合), い-adjectives (寒い場合), な-adjectives + な (無理な場合) and nouns + の (雨の場合). It sounds a little formal and is very common in notices, instructions and polite explanations.",
+      "zhHant": "「場合」（唸作「ばあい」）是『情況』的意思，「〜場合は」先提出一種可能發生的情況，後面再說明該怎麼做或會怎麼樣，例如「雨の場合は、試合は来週になります」（如果下雨，比賽改到下星期）。因為「場合」是名詞，接法和修飾名詞一樣：動詞用普通形（「遅れる場合」「忘れた場合」），「い」形容詞直接接（「寒い場合」），「な」形容詞加「な」（「無理な場合」），名詞加「の」（「雨の場合」）。語氣稍微正式，常見於公告、說明書和禮貌的說明。"
+    },
+    "notes": {
+      "en": "Use it for situations that may or may not happen, especially problems and exceptions, not for things that are sure to happen or for a single past event: ✗ 夏になった場合は、海へ行きます → 夏になったら. In everyday conversation 〜たら or 〜とき sound more natural, while 場合 sounds like a rule or a set procedure. Don't forget の after a noun (✗ 雨場合) or な after a な-adjective (無理な場合).",
+      "zhHant": "用於可能發生也可能不發生的情況，特別是出問題或例外的時候；一定會發生的事或過去發生過一次的事不用「場合」（✗「夏になった場合は、海へ行きます」→「夏になったら」）。日常會話中用「〜たら」「〜とき」比較自然，「場合」聽起來像規定或固定的處理方式。名詞後面別忘了「の」（✗「雨場合」），「な」形容詞要加「な」（「無理な場合」）。另外，中文的『場合』多指場面、場所，日文的「場合」則是『情況』的意思。"
+    },
+    "keys": ["場合"],
+    "examples": [
+      {
+        "ja": "会議に遅れる場合は、必ず連絡してください。",
+        "furigana": "{会議|かいぎ}に{遅|おく}れる{場合|ばあい}は、{必|かなら}ず{連絡|れんらく}してください。",
+        "en": "If you are going to be late for the meeting, be sure to let us know.",
+        "zhHant": "如果開會會遲到，請務必聯絡。"
+      },
+      {
+        "ja": "地震が起きた場合は、エレベーターを使わないでください。",
+        "furigana": "{地震|じしん}が{起|お}きた{場合|ばあい}は、エレベーターを{使|つか}わないでください。",
+        "en": "If an earthquake happens, please don't use the elevator.",
+        "zhHant": "發生地震時，請不要搭電梯。"
+      },
+      {
+        "ja": "気分が悪くなった場合は、すぐに言ってください。",
+        "furigana": "{気分|きぶん}が{悪|わる}くなった{場合|ばあい}は、すぐに{言|い}ってください。",
+        "en": "If you start to feel unwell, tell us right away.",
+        "zhHant": "如果覺得不舒服，請馬上說。"
+      },
+      {
+        "ja": "切符をなくした場合は、どうすればいいですか。",
+        "furigana": "{切符|きっぷ}をなくした{場合|ばあい}は、どうすればいいですか。",
+        "en": "What should I do if I lose my ticket?",
+        "zhHant": "如果把車票弄丟了，該怎麼辦？"
+      }
+    ],
+    "similar": ["n4-g-017", "n4-g-064", "n5-g-065", "n4-g-019"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "雨（　）場合は、花見は来週にします。",
+        "furigana": "{雨|あめ}（　）{場合|ばあい}は、{花見|はなみ}は{来週|らいしゅう}にします。",
+        "options": ["な", "が", "で", "の"],
+        "answer": 3,
+        "en": "If it rains, we'll do the cherry-blossom viewing next week.",
+        "zhHant": "如果下雨，賞花就改到下星期。"
+      },
+      {
+        "kind": "form",
+        "ja": "授業を（　）場合は、先生に言ってください。",
+        "furigana": "{授業|じゅぎょう}を（　）{場合|ばあい}は、{先生|せんせい}に{言|い}ってください。",
+        "options": ["{休|やす}みます", "{休|やす}んで", "{休|やす}み", "{休|やす}む"],
+        "answer": 3,
+        "en": "If you are going to miss class, please tell the teacher.",
+        "zhHant": "如果要請假不上課，請跟老師說。"
+      },
+      {
+        "kind": "form",
+        "ja": "パーティーに来るのが（　）場合は、連絡してください。",
+        "furigana": "パーティーに{来|く}るのが（　）{場合|ばあい}は、{連絡|れんらく}してください。",
+        "options": ["{無理|むり}の", "{無理|むり}な", "{無理|むり}だ", "{無理|むり}"],
+        "answer": 1,
+        "en": "If you can't make it to the party, please let us know.",
+        "zhHant": "如果沒辦法來參加派對，請跟我們聯絡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{道|みち}が",
+        "pieces": ["わからない", "{場合|ばあい}は", "{近|ちか}くの", "{交番|こうばん}で"],
+        "suffix": "{聞|き}いてください。",
+        "en": "If you don't know the way, ask at a nearby police box.",
+        "zhHant": "如果不知道路，請到附近的派出所問。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-108",
+    "level": "N4",
+    "lesson": 16,
+    "pattern": "〜ような／〜みたいな（例え）",
+    "formation": "N + の + ような + N／N + みたいな + N（動詞・形容詞の前では 〜のように／〜みたいに）",
+    "meaning": {
+      "en": "like …; such as …",
+      "zhHant": "像…一樣的；像…這樣的（比喻、舉例）"
+    },
+    "explanation": {
+      "en": "N のような N describes something by comparing it to something else: 夢のような話 ('a story like a dream'). It is also used to give an example of a type: 東京のような大きい町 ('a big city like Tokyo'). みたいな means the same but is casual and attaches straight to the noun, without の: 夢みたいな話. When a verb or adjective follows instead of a noun, the forms become のように and みたいに: 子供みたいに泣く.",
+      "zhHant": "「名詞＋のような＋名詞」用另一樣東西來比喻、形容，例如「夢のような話」（像夢一樣的事）；也可以用來舉出某一類事物的例子，例如「東京のような大きい町」（像東京這樣的大城市）。「みたいな」意思相同，但比較口語，而且直接接在名詞後面，不加「の」：「夢みたいな話」。後面接的不是名詞而是動詞或形容詞時，要改成「のように」「みたいに」，例如「子供みたいに泣く」。"
+    },
+    "notes": {
+      "en": "The commonest slip is the の: のような, but みたいな (✗ 夢のみたいな, ✗ 夢ような). Don't confuse it with the guessing 〜ようだ／〜みたいだ ('it seems'), or with 〜らしい: 子供みたいな人 is an adult who acts like a child, while 子供らしい子 is a child who behaves the way children typically do. English 'like' and Chinese 像 come before the noun, but Japanese puts ような after it: 'a person like my father' is 父のような人.",
+      "zhHant": "最常見的錯誤是「の」：「のような」要加「の」，「みたいな」不加（✗「夢のみたいな」、✗「夢ような」）。不要和表示推測的「〜ようだ」「〜みたいだ」（好像…）搞混，也要和「〜らしい」分清楚：「子供みたいな人」是像小孩一樣的大人，「子供らしい子」則是很有小孩樣子的孩子。中文的『像』放在名詞前面，日文的「ような」卻放在名詞後面：『像爸爸那樣的人』是「父のような人」。"
+    },
+    "keys": ["ような", "みたいな"],
+    "examples": [
+      {
+        "ja": "冬なのに、今日は春みたいな暖かい日ですね。",
+        "furigana": "{冬|ふゆ}なのに、{今日|きょう}は{春|はる}みたいな{暖|あたた}かい{日|ひ}ですね。",
+        "en": "It's winter, but today is a warm day, just like spring.",
+        "zhHant": "明明是冬天，今天卻像春天一樣溫暖呢。"
+      },
+      {
+        "ja": "着物や神社のような日本の文化に興味があります。",
+        "furigana": "{着物|きもの}や{神社|じんじゃ}のような{日本|にほん}の{文化|ぶんか}に{興味|きょうみ}があります。",
+        "en": "I'm interested in Japanese culture, such as kimono and shrines.",
+        "zhHant": "我對和服、神社這類日本文化很有興趣。"
+      },
+      {
+        "ja": "私も山田先生のような先生になりたいです。",
+        "furigana": "{私|わたし}も{山田|やまだ}{先生|せんせい}のような{先生|せんせい}になりたいです。",
+        "en": "I want to become a teacher like Ms. Yamada too.",
+        "zhHant": "我也想成為像山田老師那樣的老師。"
+      },
+      {
+        "ja": "そんな子供みたいなことを言わないでください。",
+        "furigana": "そんな{子供|こども}みたいなことを{言|い}わないでください。",
+        "en": "Please don't say such childish things.",
+        "zhHant": "請不要說那種像小孩子一樣的話。"
+      }
+    ],
+    "similar": ["n4-g-046", "n4-g-047", "n4-g-109", "n4-g-071"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ここは病院ですが、ホテル（　）きれいな建物です。",
+        "furigana": "ここは{病院|びょういん}ですが、ホテル（　）きれいな{建物|たてもの}です。",
+        "options": ["のみたいな", "みたいの", "ような", "みたいな"],
+        "answer": 3,
+        "en": "This is a hospital, but it's a beautiful building, like a hotel.",
+        "zhHant": "這裡是醫院，卻是像飯店一樣漂亮的建築。"
+      },
+      {
+        "kind": "form",
+        "ja": "京都や奈良（　）古い町が好きです。",
+        "furigana": "{京都|きょうと}や{奈良|なら}（　）{古|ふる}い{町|まち}が{好|す}きです。",
+        "options": ["ような", "のようだ", "のような", "のみたいな"],
+        "answer": 2,
+        "en": "I like old towns such as Kyoto and Nara.",
+        "zhHant": "我喜歡像京都、奈良這樣的古老城市。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}、",
+        "pieces": ["{夢|ゆめ}", "みたいな", "{話|はなし}を", "{聞|き}き"],
+        "suffix": "ました。",
+        "en": "Yesterday I heard some news that sounded too good to be true.",
+        "zhHant": "昨天聽到一件好得像做夢一樣的事。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-109",
+    "level": "N4",
+    "lesson": 16,
+    "pattern": "〜らしい（典型）",
+    "formation": "N + らしい（い形容詞と同じ活用：〜らしく、〜らしくない）",
+    "meaning": {
+      "en": "typical of …; like a true …; -like",
+      "zhHant": "有…的樣子；像個…；很有…的風格"
+    },
+    "explanation": {
+      "en": "N + らしい says that something has the qualities you expect of that noun: 春らしい天気 ('real spring weather'), 子供らしい ('childlike, as a child should be'), 学生らしい服 ('clothes suitable for a student'). It inflects like an い-adjective, so it becomes らしく before a verb and らしくない in the negative: 林さんらしくない ('not like Hayashi at all'). After a person's name it means 'just like him or her' and can praise or tease.",
+      "zhHant": "「名詞＋らしい」表示具有那個名詞應有的典型特質，例如「春らしい天気」（很有春天感覺的天氣）、「子供らしい」（很有小孩的樣子）、「学生らしい服」（適合學生身分的衣服）。它的變化和「い」形容詞一樣，接動詞時變成「らしく」，否定是「らしくない」，例如「林さんらしくない」（一點都不像林先生）。接在人名後面，就是『果然很像他的作風』，可以用來稱讚，也可以開玩笑。"
+    },
+    "notes": {
+      "en": "Context tells it apart from the guessing らしい ('it seems'): 雨らしい means 'it seems it will rain', but 春らしい means 'spring-like'. This らしい attaches straight to a noun and describes something that really is that noun: 子供らしい子 is a child acting the way children do, while 子供みたいな大人 is an adult who only resembles a child. Chinese 像個… and English '-like' cover both ideas, so first ask whether the thing really is what the noun says.",
+      "zhHant": "要靠上下文和表示推測的「らしい」（好像…）區分：「雨らしい」是『好像會下雨』，「春らしい」則是『很有春天的感覺』。表示典型的「らしい」直接接名詞，描述的是本身就是那樣東西的人或物：「子供らしい子」是很有孩子樣的孩子，「子供みたいな大人」則是像小孩一樣的大人。中文的『像個…』兩種意思都能用，所以要先想一想：對象本身是不是那個名詞？是就用「らしい」，不是就用「みたい」或「のような」。"
+    },
+    "keys": ["らしい", "らしく"],
+    "examples": [
+      {
+        "ja": "今日は暖かくて、春らしい天気ですね。",
+        "furigana": "{今日|きょう}は{暖|あたた}かくて、{春|はる}らしい{天気|てんき}ですね。",
+        "en": "It's warm today, real spring weather.",
+        "zhHant": "今天很暖和，很有春天的感覺呢。"
+      },
+      {
+        "ja": "京都で、日本らしいお土産を買いました。",
+        "furigana": "{京都|きょうと}で、{日本|にほん}らしいお{土産|みやげ}を{買|か}いました。",
+        "en": "In Kyoto I bought a very Japanese souvenir.",
+        "zhHant": "我在京都買了很有日本特色的伴手禮。"
+      },
+      {
+        "ja": "この絵は明るい色が多くて、林さんらしいですね。",
+        "furigana": "この{絵|え}は{明|あか}るい{色|いろ}が{多|おお}くて、{林|はやし}さんらしいですね。",
+        "en": "This picture has lots of bright colours. It's so like Hayashi.",
+        "zhHant": "這幅畫用了很多明亮的顏色，很有林先生的風格呢。"
+      },
+      {
+        "ja": "子供は子供らしく、外で元気に遊んだほうがいいです。",
+        "furigana": "{子供|こども}は{子供|こども}らしく、{外|そと}で{元気|げんき}に{遊|あそ}んだほうがいいです。",
+        "en": "Kids should be kids and play outside full of energy.",
+        "zhHant": "小孩就該像個小孩，在外面盡情地玩比較好。"
+      }
+    ],
+    "similar": ["n4-g-045", "n4-g-108", "n4-g-047"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "風が涼しくなって、（　）なりましたね。",
+        "furigana": "{風|かぜ}が{涼|すず}しくなって、（　）なりましたね。",
+        "options": ["{秋|あき}らしく", "{秋|あき}らしい", "{秋|あき}らしくて", "{秋|あき}のらしく"],
+        "answer": 0,
+        "en": "The wind has turned cool. It really feels like autumn now.",
+        "zhHant": "風變涼了，終於有秋天的感覺了呢。"
+      },
+      {
+        "kind": "form",
+        "ja": "いつも明るい山田さんが、今日は元気がありません。山田さん（　）ですね。",
+        "furigana": "いつも{明|あか}るい{山田|やまだ}さんが、{今日|きょう}は{元気|げんき}がありません。{山田|やまだ}さん（　）ですね。",
+        "options": ["らしいない", "らしくではない", "のらしくない", "らしくない"],
+        "answer": 3,
+        "en": "Ms. Yamada, who's always cheerful, has no energy today. That's not like her.",
+        "zhHant": "總是很開朗的山田小姐今天沒什麼精神，真不像她。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "もっと",
+        "pieces": ["{学生|がくせい}", "らしい", "{服|ふく}を", "{着|き}"],
+        "suffix": "なさい。",
+        "en": "Wear clothes that are more suitable for a student.",
+        "zhHant": "穿得更像個學生一點。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-110",
+    "level": "N4",
+    "lesson": 16,
+    "pattern": "〜が（前置き）",
+    "formation": "丁寧形（〜ですが／〜ますが／〜んですが）、+ 質問・依頼",
+    "meaning": {
+      "en": "(introductory が) leading into a question or request",
+      "zhHant": "（開場白）不好意思…；是這樣的…；請問…"
+    },
+    "explanation": {
+      "en": "This が has no meaning of 'but'. It closes a short opening remark so that the question or request that follows does not come too suddenly: 失礼ですが, すみませんが, or 〜んですが to explain your situation first (駅へ行きたいんですが、…). The opening often names the topic (来週の旅行のことですが、…). It is polite and very common when you approach a stranger, a shop clerk or a superior.",
+      "zhHant": "這個「が」沒有『但是』的意思，而是用來結束一段簡短的開場白，讓後面的問題或請求不會來得太突然，例如「失礼ですが」「すみませんが」，或是先用「〜んですが」說明自己的情況（「駅へ行きたいんですが、…」）。開場白也常先告訴對方要談的話題（「来週の旅行のことですが、…」）。語氣有禮貌，向陌生人、店員或上司搭話時非常常用。"
+    },
+    "notes": {
+      "en": "Don't translate it as 'but' or 但是; 'Excuse me, …' or 'I'd like to …, and …' is closer. Often the request itself is left unsaid and the listener fills it in: just ちょっとお願いがあるんですが… is enough to ask for help. 〜んですが sounds much more natural here than 行きたいですが, because ん presents your situation as background; with friends the casual version is 〜んだけど.",
+      "zhHant": "不要翻成『但是』，比較接近中文的『不好意思，…』『我想…，請問…』。很多時候請求本身不說出口，留給對方體會，例如只說「ちょっとお願いがあるんですが…」，對方就知道你需要幫忙。這裡用「〜んですが」比「行きたいですが」自然得多，因為「ん」有說明背景的作用；和朋友說話時則用口語的「〜んだけど」。"
+    },
+    "keys": ["が(?=、)"],
+    "examples": [
+      {
+        "ja": "失礼ですが、お名前は何とおっしゃいますか。",
+        "furigana": "{失礼|しつれい}ですが、お{名前|なまえ}は{何|なん}とおっしゃいますか。",
+        "en": "Excuse me, may I ask your name?",
+        "zhHant": "不好意思，請問您怎麼稱呼？"
+      },
+      {
+        "ja": "駅へ行きたいんですが、この道でいいですか。",
+        "furigana": "{駅|えき}へ{行|い}きたいんですが、この{道|みち}でいいですか。",
+        "en": "I'm trying to get to the station. Is this the right way?",
+        "zhHant": "我想去車站，請問走這條路對嗎？"
+      },
+      {
+        "ja": "来週の旅行のことですが、ホテルはもう予約しましたか。",
+        "furigana": "{来週|らいしゅう}の{旅行|りょこう}のことですが、ホテルはもう{予約|よやく}しましたか。",
+        "en": "About next week's trip: have you booked the hotel yet?",
+        "zhHant": "關於下星期的旅行，飯店已經訂好了嗎？"
+      },
+      {
+        "ja": "先生、ちょっとお願いがあるんですが、今よろしいですか。",
+        "furigana": "{先生|せんせい}、ちょっとお{願|ねが}いがあるんですが、{今|いま}よろしいですか。",
+        "en": "Excuse me, sir, I have a small favour to ask. Is now a good time?",
+        "zhHant": "老師，我有點事想拜託您，現在方便嗎？"
+      }
+    ],
+    "similar": ["n5-g-063", "n5-g-064", "n5-g-083"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "失礼です（　）、田中さんでいらっしゃいますか。",
+        "furigana": "{失礼|しつれい}です（　）、{田中|たなか}さんでいらっしゃいますか。",
+        "options": ["を", "に", "が", "や"],
+        "answer": 2,
+        "en": "Excuse me, but are you Mr. Tanaka?",
+        "zhHant": "不好意思，請問您是田中先生嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "この荷物を台湾に送りたい（　）、いくらかかりますか。",
+        "furigana": "この{荷物|にもつ}を{台湾|たいわん}に{送|おく}りたい（　）、いくらかかりますか。",
+        "options": ["んですが", "んですに", "んですを", "んですで"],
+        "answer": 0,
+        "en": "I'd like to send this package to Taiwan. How much will it cost?",
+        "zhHant": "我想把這個包裹寄到台灣，請問要多少錢？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、",
+        "pieces": ["この", "{本|ほん}を", "{借|か}りたい", "んですが"],
+        "suffix": "、どうすればいいですか。",
+        "en": "Excuse me, I'd like to borrow this book. What should I do?",
+        "zhHant": "不好意思，我想借這本書，請問該怎麼辦理？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-111",
+    "level": "N4",
+    "lesson": 16,
+    "pattern": "〜てよかった",
+    "formation": "Vて形 + よかった（です）／Vない形 → 〜なくてよかった／い形容詞 〜くて／な形容詞・N + で + よかった",
+    "meaning": {
+      "en": "I'm glad that …; it's a good thing that …",
+      "zhHant": "還好…；幸好…；…真是太好了"
+    },
+    "explanation": {
+      "en": "て-form + よかった expresses relief or happiness about something that has happened: 日本に来てよかったです ('I'm glad I came to Japan'). For something that luckily did not happen, use 〜なくてよかった: 雨が降らなくてよかった ('Good thing it didn't rain'). Adjectives and nouns work too (家族が元気でよかった). Said to someone else, 〜てよかったですね shares their joy: 'I'm glad for you.'",
+      "zhHant": "「て」形加上「よかった」，表示對已經發生的事感到慶幸或高興，例如「日本に来てよかったです」（來日本真是太好了）。幸好沒發生的事用「〜なくてよかった」，例如「雨が降らなくてよかった」（還好沒下雨）。形容詞和名詞也可以用（「家族が元気でよかった」）。對別人說「〜てよかったですね」，則是替對方感到高興。"
+    },
+    "notes": {
+      "en": "Don't confuse it with 〜ばよかった, which is regret about something you did not do: 行ってよかった 'I'm glad I went' vs 行けばよかった 'I should have gone'. Keep よかった in the past: 来ていいです means 'you may come', not 'I'm glad you came'. Chinese often puts 太好了 at the end as a separate comment, and English says 'I'm glad (that) …' first; in Japanese the reason comes first in the て-form, followed directly by よかった.",
+      "zhHant": "不要和「〜ばよかった」搞混，那是後悔沒做某事：「行ってよかった」是『還好有去』，「行けばよかった」是『早知道就去』。「よかった」要用過去式：「来ていいです」是『可以來』的意思，不是『你來了真好』。中文常把『太好了』另外放在句尾當作評語，日文則是把原因變成「て」形放在前面，後面直接接「よかった」。"
+    },
+    "keys": ["てよかった", "でよかった"],
+    "examples": [
+      {
+        "ja": "日本語を勉強してよかったです。日本の友達がたくさんできました。",
+        "furigana": "{日本語|にほんご}を{勉強|べんきょう}してよかったです。{日本|にほん}の{友達|ともだち}がたくさんできました。",
+        "en": "I'm glad I studied Japanese. I've made lots of Japanese friends.",
+        "zhHant": "學日文真是太好了，交到了很多日本朋友。"
+      },
+      {
+        "ja": "傘を持ってきてよかった。雨が降ってきたよ。",
+        "furigana": "{傘|かさ}を{持|も}ってきてよかった。{雨|あめ}が{降|ふ}ってきたよ。",
+        "en": "Good thing I brought an umbrella. It's started to rain.",
+        "zhHant": "還好有帶傘來，開始下雨了。"
+      },
+      {
+        "ja": "大きなけがじゃなくてよかったですね。",
+        "furigana": "{大|おお}きなけがじゃなくてよかったですね。",
+        "en": "I'm so glad it wasn't a serious injury.",
+        "zhHant": "還好不是嚴重的傷。"
+      },
+      {
+        "ja": "電車に間に合ってよかったですね。",
+        "furigana": "{電車|でんしゃ}に{間|ま}に{合|あ}ってよかったですね。",
+        "en": "I'm glad you made the train.",
+        "zhHant": "還好你趕上電車了。"
+      }
+    ],
+    "similar": ["n4-g-025", "n5-g-041", "n4-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この本、本当におもしろかった。（　）よかった。",
+        "furigana": "この{本|ほん}、{本当|ほんとう}におもしろかった。（　）よかった。",
+        "options": ["{買|か}う", "{買|か}い", "{買|か}って", "{買|か}った"],
+        "answer": 2,
+        "en": "This book was really interesting. I'm glad I bought it.",
+        "zhHant": "這本書真的很有趣，還好有買。"
+      },
+      {
+        "kind": "form",
+        "ja": "旅行の日に雨が（　）よかったです。",
+        "furigana": "{旅行|りょこう}の{日|ひ}に{雨|あめ}が（　）よかったです。",
+        "options": ["{降|ふ}らない", "{降|ふ}りません", "{降|ふ}らなかった", "{降|ふ}らなくて"],
+        "answer": 3,
+        "en": "I'm glad it didn't rain on the day of the trip.",
+        "zhHant": "還好旅行那天沒下雨。"
+      },
+      {
+        "kind": "form",
+        "ja": "家族がみんな元気（　）よかったです。",
+        "furigana": "{家族|かぞく}がみんな{元気|げんき}（　）よかったです。",
+        "options": ["で", "に", "な", "だ"],
+        "answer": 0,
+        "en": "I'm glad everyone in my family is well.",
+        "zhHant": "還好家人都很健康。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あのとき、{先生|せんせい}に",
+        "pieces": ["{相談|そうだん}", "して", "よかった", "と{思|おも}って"],
+        "suffix": "います。",
+        "en": "I think it was a good thing I talked it over with my teacher back then.",
+        "zhHant": "我覺得那時候找老師商量真是太好了。"
+      }
+    ]
+  }
+]

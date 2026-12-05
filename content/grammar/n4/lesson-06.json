@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-036",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜てあげる",
+    "formation": "人 + に + Vて形 + あげる／人 + の + N + を + Vて形 + あげる",
+    "meaning": {
+      "en": "do something for someone (as a favour)",
+      "zhHant": "為別人做…；幫別人…"
+    },
+    "explanation": {
+      "en": "て-form + あげる means doing something as a favour for someone else. The one doing the favour is you, someone on your side or a third person, and the person who benefits is marked with に: 妹に本を読んであげました. When the favour is done to someone's belongings, use の instead: おばあさんの荷物を持ってあげました. Toward superiors there is the humble 〜てさしあげる, and toward animals and plants 〜てやる.",
+      "zhHant": "動詞「て」形加上「あげる」，表示為別人做某件事、給別人好處。做這件事的是自己、自己這邊的人或第三者，受惠的人用「に」標示，例如「妹に本を読んであげました」（我唸書給妹妹聽）。如果幫忙的對象是對方的東西，就用「の」，例如「おばあさんの荷物を持ってあげました」（我幫老奶奶提行李）。對長輩有謙讓的「〜てさしあげる」，對動植物則用「〜てやる」。"
+    },
+    "notes": {
+      "en": "Because あげる presents your action as a favour, saying 〜てあげます to the person themselves — especially a superior — can sound patronising; to offer help, say 〜ましょうか (持ちましょうか). Chinese 幫 goes with anything, but in Japanese the particle depends on the verb: when you help with someone's things, use の (✗ おばあさんに荷物を持ってあげた). Describing a favour to a third party is fine: 母に料理を作ってあげました.",
+      "zhHant": "「あげる」會把自己的動作說成是給對方的恩惠，所以直接對本人（特別是長輩）說「〜てあげます」聽起來有施恩的味道；想主動幫忙時要說「〜ましょうか」（例如「持ちましょうか」）。中文的『幫』什麼都能用，日文卻要看動詞決定助詞：幫忙處理對方的東西時要用「の」，不能說「おばあさんに荷物を持ってあげた」。向第三者描述自己為別人做的事則沒有問題，例如「母に料理を作ってあげました」。"
+    },
+    "keys": ["てあげ", "であげ"],
+    "examples": [
+      {
+        "ja": "寝る前に、妹に本を読んであげました。",
+        "furigana": "{寝|ね}る{前|まえ}に、{妹|いもうと}に{本|ほん}を{読|よ}んであげました。",
+        "en": "Before bed, I read a book to my little sister.",
+        "zhHant": "睡前我唸書給妹妹聽。"
+      },
+      {
+        "ja": "駅でおばあさんの荷物を持ってあげました。",
+        "furigana": "{駅|えき}でおばあさんの{荷物|にもつ}を{持|も}ってあげました。",
+        "en": "At the station, I carried an old lady's bags for her.",
+        "zhHant": "我在車站幫一位老奶奶提行李。"
+      },
+      {
+        "ja": "友達が引っ越すので、手伝ってあげるつもりです。",
+        "furigana": "{友達|ともだち}が{引|ひ}っ{越|こ}すので、{手伝|てつだ}ってあげるつもりです。",
+        "en": "My friend is moving, so I'm planning to help out.",
+        "zhHant": "朋友要搬家，我打算去幫忙。"
+      },
+      {
+        "ja": "弟に何を作ってあげたんですか。",
+        "furigana": "{弟|おとうと}に{何|なに}を{作|つく}ってあげたんですか。",
+        "en": "What did you make for your little brother?",
+        "zhHant": "你做了什麼給弟弟？"
+      }
+    ],
+    "similar": ["n4-g-037", "n4-g-038", "n4-g-040", "n5-g-075"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "おばあさん（　）道を教えてあげました。",
+        "furigana": "おばあさん（　）{道|みち}を{教|おし}えてあげました。",
+        "options": ["を", "で", "に", "から"],
+        "answer": 2,
+        "en": "I showed an old lady the way.",
+        "zhHant": "我幫一位老奶奶指路。"
+      },
+      {
+        "kind": "form",
+        "ja": "弟の自転車が壊れたので、私が（　）あげました。",
+        "furigana": "{弟|おとうと}の{自転車|じてんしゃ}が{壊|こわ}れたので、{私|わたし}が（　）あげました。",
+        "options": ["{直|なお}して", "{直|なお}り", "{直|なお}って", "{直|なお}す"],
+        "answer": 0,
+        "en": "My little brother's bike broke, so I fixed it for him.",
+        "zhHant": "弟弟的腳踏車壞了，所以我幫他修好了。"
+      },
+      {
+        "kind": "form",
+        "ja": "私は妹にケーキを作って（　）。",
+        "furigana": "{私|わたし}は{妹|いもうと}にケーキを{作|つく}って（　）。",
+        "options": ["くれました", "あげました", "くださいました", "くれませんでした"],
+        "answer": 1,
+        "en": "I made a cake for my little sister.",
+        "zhHant": "我做了蛋糕給妹妹。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本語|にほんご}がわからない",
+        "pieces": ["{留学生|りゅうがくせい}に", "{駅|えき}までの", "{道|みち}を", "{教|おし}えて"],
+        "suffix": "あげました。",
+        "en": "I showed an exchange student who didn't understand Japanese the way to the station.",
+        "zhHant": "我告訴一位不懂日語的留學生怎麼去車站。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-037",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜てくれる",
+    "formation": "人 + が + Vて形 + くれる（くれます）",
+    "meaning": {
+      "en": "someone does something for me / us",
+      "zhHant": "（別人）為我（們）做…；幫我…"
+    },
+    "explanation": {
+      "en": "て-form + くれる means that someone else does something kind for the speaker or the speaker's group (family, classmates, coworkers): 友達が引っ越しを手伝ってくれました ('My friends helped me move'). The doer takes が (or は), and 私に is usually left out because it is obvious. It carries a feeling of thanks. As a question, 〜てくれない？／〜てくれませんか is a request.",
+      "zhHant": "動詞「て」形加上「くれる」，表示別人為說話者或說話者這一方（家人、同學、同事）做了某件事，例如「友達が引っ越しを手伝ってくれました」（朋友來幫我搬家）。做動作的人用「が」或「は」標示，接受者「私に」通常省略。這個句型帶有感謝的心情。用疑問句「〜てくれない？／〜てくれませんか」就是請對方幫忙。"
+    },
+    "notes": {
+      "en": "Japanese adds くれる where English and Chinese simply state the fact: 母が作りました is neutral, but 母が作ってくれました shows you are grateful, and leaving it out can sound cold. くれる always points toward me, so it cannot describe your own favours to others (✗ 私が友達に教えてくれました → ○ 教えてあげました). 〜てもらう describes the same event with me as the subject: 友達が手伝ってくれた ＝ 友達に手伝ってもらった.",
+      "zhHant": "英文和中文只要陳述事實，日文卻常加上「くれる」：「母が作りました」只是中性的敘述，「母が作ってくれました」才表示感謝，不加有時會顯得冷淡。「くれる」的方向一定是朝向我，自己為別人做的事不能用（✗「私が友達に教えてくれました」→ ○「教えてあげました」）。「〜てもらう」是以我為主語描述同一件事：「友達が手伝ってくれた」＝「友達に手伝ってもらった」。"
+    },
+    "keys": ["てくれ", "でくれ"],
+    "examples": [
+      {
+        "ja": "雨が降っていたので、父が駅まで車で迎えに来てくれました。",
+        "furigana": "{雨|あめ}が{降|ふ}っていたので、{父|ちち}が{駅|えき}まで{車|くるま}で{迎|むか}えに{来|き}てくれました。",
+        "en": "It was raining, so my dad came to pick me up at the station by car.",
+        "zhHant": "因為在下雨，爸爸開車到車站來接我。"
+      },
+      {
+        "ja": "友達が引っ越しを手伝ってくれました。",
+        "furigana": "{友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれました。",
+        "en": "My friends helped me move.",
+        "zhHant": "朋友來幫我搬家。"
+      },
+      {
+        "ja": "隣の人が、ペンを貸してくれました。",
+        "furigana": "{隣|となり}の{人|ひと}が、ペンを{貸|か}してくれました。",
+        "en": "The person next to me lent me a pen.",
+        "zhHant": "旁邊的人借了我一支筆。"
+      },
+      {
+        "ja": "ちょっと塩を取ってくれない？",
+        "furigana": "ちょっと{塩|しお}を{取|と}ってくれない？",
+        "en": "Could you pass me the salt?",
+        "zhHant": "可以幫我拿一下鹽嗎？"
+      }
+    ],
+    "similar": ["n4-g-036", "n4-g-038", "n4-g-039"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "友達が私におもしろい本を貸して（　）。",
+        "furigana": "{友達|ともだち}が{私|わたし}におもしろい{本|ほん}を{貸|か}して（　）。",
+        "options": ["あげました", "くれました", "さしあげました", "やりました"],
+        "answer": 1,
+        "en": "My friend lent me an interesting book.",
+        "zhHant": "朋友借了我一本有趣的書。"
+      },
+      {
+        "kind": "particle",
+        "ja": "母（　）お弁当を作ってくれました。",
+        "furigana": "{母|はは}（　）お{弁当|べんとう}を{作|つく}ってくれました。",
+        "options": ["を", "で", "が", "から"],
+        "answer": 2,
+        "en": "My mom made me a boxed lunch.",
+        "zhHant": "媽媽幫我做了便當。"
+      },
+      {
+        "kind": "form",
+        "ja": "道がわからなかったとき、知らない人が（　）くれました。",
+        "furigana": "{道|みち}がわからなかったとき、{知|し}らない{人|ひと}が（　）くれました。",
+        "options": ["{案内|あんない}し", "{案内|あんない}する", "{案内|あんない}した", "{案内|あんない}して"],
+        "answer": 3,
+        "en": "When I didn't know the way, a stranger took me there.",
+        "zhHant": "我不知道路的時候，一個陌生人帶我過去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{風邪|かぜ}で{寝|ね}ていたとき、{友達|ともだち}が",
+        "pieces": ["{薬|くすり}を", "{買|か}って", "きて", "くれ"],
+        "suffix": "ました。",
+        "en": "When I was in bed with a cold, my friend went and bought medicine for me.",
+        "zhHant": "我感冒躺在床上時，朋友幫我買了藥來。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-038",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜てもらう",
+    "formation": "人 + に + Vて形 + もらう（もらいます）",
+    "meaning": {
+      "en": "have someone do …; get someone to do … (for me)",
+      "zhHant": "請（別人）幫我…；得到別人為我做…"
+    },
+    "explanation": {
+      "en": "て-form + もらう describes a favour from the receiver's side: the receiver (often 私, usually left out) is the subject, and the person who does the action is marked with に: 友達にカメラの使い方を教えてもらいました ('My friend showed me how to use the camera'). It often implies that you asked for the favour. With the potential form it becomes a polite request: 〜てもらえませんか ('Could you …?').",
+      "zhHant": "動詞「て」形加上「もらう」，是從接受者的角度描述受到的幫助：接受者（多半是「私」，通常省略）是主語，做動作的人用「に」標示，例如「友達にカメラの使い方を教えてもらいました」（朋友教了我相機的用法）。常暗示是自己拜託對方的。用可能形「〜てもらえませんか」（能不能幫我…？）就成了禮貌的請託。"
+    },
+    "notes": {
+      "en": "The trap is the particle: the doer takes に, not が (✗ 友達が教えてもらいました would mean the friend was the one who got taught). English 'have someone do' can sound bossy, but 〜てもらう is about receiving a kindness; Chinese speakers can think of 請…幫我. Compared with 〜てくれる, it puts more weight on your own request: 先生に説明してもらった suggests you asked, while 先生が説明してくれた suggests the teacher offered.",
+      "zhHant": "最容易錯的是助詞：做動作的人要用「に」，不能用「が」（「友達が教えてもらいました」會變成朋友是受教的一方）。英文的 have someone do 有時帶有命令的感覺，「〜てもらう」卻是接受對方的好意，可以想成中文的『請…幫我』。和「〜てくれる」比較，「〜てもらう」較強調是自己拜託的：「先生に説明してもらった」暗示是我請老師說明，「先生が説明してくれた」則比較像老師主動說明。"
+    },
+    "keys": ["てもら", "でもら"],
+    "examples": [
+      {
+        "ja": "友達にカメラの使い方を教えてもらいました。",
+        "furigana": "{友達|ともだち}にカメラの{使|つか}い{方|かた}を{教|おし}えてもらいました。",
+        "en": "I had my friend show me how to use the camera.",
+        "zhHant": "朋友教了我相機的用法。"
+      },
+      {
+        "ja": "床屋で髪を短く切ってもらいました。",
+        "furigana": "{床屋|とこや}で{髪|かみ}を{短|みじか}く{切|き}ってもらいました。",
+        "en": "I had my hair cut short at the barber's.",
+        "zhHant": "我在理髮店把頭髮剪短了。"
+      },
+      {
+        "ja": "わからないところは、先輩に説明してもらいましょう。",
+        "furigana": "わからないところは、{先輩|せんぱい}に{説明|せつめい}してもらいましょう。",
+        "en": "Let's ask one of the older students to explain the parts we don't understand.",
+        "zhHant": "不懂的地方，就請學長姊說明吧。"
+      },
+      {
+        "ja": "すみません、この荷物をちょっと持ってもらえませんか。",
+        "furigana": "すみません、この{荷物|にもつ}をちょっと{持|も}ってもらえませんか。",
+        "en": "Excuse me, could you hold this bag for a moment?",
+        "zhHant": "不好意思，可以幫我拿一下這個行李嗎？"
+      }
+    ],
+    "similar": ["n4-g-037", "n4-g-039", "n5-g-075"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "私は姉（　）宿題を手伝ってもらいました。",
+        "furigana": "{私|わたし}は{姉|あね}（　）{宿題|しゅくだい}を{手伝|てつだ}ってもらいました。",
+        "options": ["が", "に", "を", "で"],
+        "answer": 1,
+        "en": "I had my older sister help me with my homework.",
+        "zhHant": "姊姊幫我做了功課。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本人の友達に、作文を（　）もらいました。",
+        "furigana": "{日本人|にほんじん}の{友達|ともだち}に、{作文|さくぶん}を（　）もらいました。",
+        "options": ["{直|なお}って", "{直|なお}し", "{直|なお}して", "{直|なお}す"],
+        "answer": 2,
+        "en": "I had a Japanese friend correct my essay.",
+        "zhHant": "我請日本朋友幫我修改作文。"
+      },
+      {
+        "kind": "form",
+        "ja": "私は田中さんに車で駅まで送って（　）。",
+        "furigana": "{私|わたし}は{田中|たなか}さんに{車|くるま}で{駅|えき}まで{送|おく}って（　）。",
+        "options": ["もらいました", "くれました", "くださいました", "あげてくれました"],
+        "answer": 0,
+        "en": "Mr. Tanaka gave me a ride to the station.",
+        "zhHant": "田中先生開車送我到車站。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{旅行|りょこう}の{写真|しゃしん}は、",
+        "pieces": ["{近|ちか}くに", "いた", "{人|ひと}に", "{撮|と}って"],
+        "suffix": "もらいました。",
+        "en": "We asked someone who happened to be nearby to take our travel photos.",
+        "zhHant": "旅行的照片是請附近的人幫忙拍的。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-039",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜ていただけませんか／〜てくださいませんか",
+    "formation": "Vて形 + いただけませんか／Vて形 + くださいませんか",
+    "meaning": {
+      "en": "could you please …? (very polite request)",
+      "zhHant": "能不能請您…？；可以麻煩您…嗎？"
+    },
+    "explanation": {
+      "en": "These are very polite ways to ask a favour, used with teachers, bosses, customers and strangers. 〜ていただけませんか comes from いただく (humble 'receive') in the potential negative — literally 'Can't I receive your doing …?'. 〜てくださいませんか comes from くださる (honorific 'give'): 'Won't you kindly do … for me?'. Both are softer than 〜てください; the positive versions 〜ていただけますか／〜てくださいますか are also polite, but a little more direct.",
+      "zhHant": "這兩個是非常有禮貌的請託說法，用於老師、上司、客人或陌生人。「〜ていただけませんか」來自謙讓語「いただく」（領受）的可能形否定，字面意思是『我能不能領受您為我做…？』；「〜てくださいませんか」來自尊敬語「くださる」（給），意思是『您能不能為我做…？』。兩者都比「〜てください」委婉；肯定的「〜ていただけますか／〜てくださいますか」也很禮貌，但稍微直接一點。"
+    },
+    "notes": {
+      "en": "In Japanese a negative question leaves the listener room to say no, so it sounds softer than a positive one; roughly, from casual to most polite: 〜て → 〜てください → 〜てくれませんか → 〜てもらえませんか → 〜てくださいませんか／〜ていただけませんか. A common slip is ✗ 〜ていただきませんか: you need the potential いただけ. The ます-form of くださる is irregular — くださいます — so ✗ くださりませんか is wrong.",
+      "zhHant": "日文的否定疑問句給對方留下拒絕的空間，所以比肯定問句委婉；從隨便到最禮貌大致是：「〜て」→「〜てください」→「〜てくれませんか」→「〜てもらえませんか」→「〜てくださいませんか／〜ていただけませんか」。常見錯誤是說成「〜ていただきませんか」，這裡一定要用可能形「いただけ」。「くださる」的「ます」形是不規則的「くださいます」，所以不能說「くださりませんか」。"
+    },
+    "keys": ["ていただけ", "でいただけ", "てくださいませ", "でくださいませ"],
+    "examples": [
+      {
+        "ja": "すみませんが、もう少しゆっくり話していただけませんか。",
+        "furigana": "すみませんが、もう{少|すこ}しゆっくり{話|はな}していただけませんか。",
+        "en": "Excuse me, could you please speak a little more slowly?",
+        "zhHant": "不好意思，能不能請您說慢一點？"
+      },
+      {
+        "ja": "先生、この作文を見ていただけませんか。",
+        "furigana": "{先生|せんせい}、この{作文|さくぶん}を{見|み}ていただけませんか。",
+        "en": "Could you please look over this essay for me, Professor?",
+        "zhHant": "老師，可以請您看一下這篇作文嗎？"
+      },
+      {
+        "ja": "駅までの道を教えてくださいませんか。",
+        "furigana": "{駅|えき}までの{道|みち}を{教|おし}えてくださいませんか。",
+        "en": "Would you kindly tell me the way to the station?",
+        "zhHant": "可以請您告訴我去車站的路嗎？"
+      },
+      {
+        "ja": "すみません、写真を一枚撮っていただけますか。",
+        "furigana": "すみません、{写真|しゃしん}を{一枚|いちまい}{撮|と}っていただけますか。",
+        "en": "Excuse me, could you take a photo of us?",
+        "zhHant": "不好意思，可以請您幫我們拍一張照片嗎？"
+      }
+    ],
+    "similar": ["n4-g-038", "n4-g-040", "n4-g-042", "n5-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、この漢字の読み方を（　）いただけませんか。",
+        "furigana": "すみません、この{漢字|かんじ}の{読|よ}み{方|かた}を（　）いただけませんか。",
+        "options": ["{教|おし}え", "{教|おし}えて", "{教|おし}える", "{教|おし}えた"],
+        "answer": 1,
+        "en": "Excuse me, could you please tell me how to read this kanji?",
+        "zhHant": "不好意思，可以請您告訴我這個漢字怎麼唸嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "先生、もう一度説明して（　）。",
+        "furigana": "{先生|せんせい}、もう{一度|いちど}{説明|せつめい}して（　）。",
+        "options": ["いただきませんか", "くださいませか", "いただけるませんか", "いただけませんか"],
+        "answer": 3,
+        "en": "Professor, could you please explain it once more?",
+        "zhHant": "老師，能不能請您再說明一次？"
+      },
+      {
+        "kind": "form",
+        "ja": "すみません、ちょっと窓を開けて（　）。",
+        "furigana": "すみません、ちょっと{窓|まど}を{開|あ}けて（　）。",
+        "options": ["くださいませんか", "くださりませんか", "くださらないませんか", "くださるませんか"],
+        "answer": 0,
+        "en": "Excuse me, would you mind opening the window a little?",
+        "zhHant": "不好意思，可以麻煩您把窗戶打開一下嗎？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみませんが、",
+        "pieces": ["この", "{荷物|にもつ}を", "{運|はこ}んで", "いただけ"],
+        "suffix": "ませんか。",
+        "en": "Excuse me, could you please carry this luggage for me?",
+        "zhHant": "不好意思，能不能請您幫我搬這個行李？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-040",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "くださる／いただく／さしあげる／やる",
+    "formation": "目上の人 + が（私に）+ くださる／私 + が + 目上の人 + に + いただく・さしあげる／動植物・目下 + に + やる（Vて形 + くださる・いただく などとも使う）",
+    "meaning": {
+      "en": "honorific and humble verbs of giving and receiving",
+      "zhHant": "授受動詞的敬語：（長輩）給我、（從長輩那裡）領受、呈給（長輩）、給（動植物、晚輩）"
+    },
+    "explanation": {
+      "en": "Each giving or receiving verb has a version that shows respect. くださる replaces くれる when a superior gives something to you (先生が辞書をくださいました); いただく replaces もらう when you receive from a superior (先生にいただきました); さしあげる replaces あげる when you give to a superior (先生に花をさしあげました). やる is the plain counterpart of あげる used for animals and plants (花に水をやる) and, casually, for younger family members. All of them also follow the て-form: 送っていただきました, 教えてくださいました.",
+      "zhHant": "每個授受動詞都有表示敬意的說法：長輩或上司給我東西時，用「くださる」代替「くれる」（「先生が辞書をくださいました」）；我從長輩那裡得到東西時，用「いただく」代替「もらう」（「先生にいただきました」）；我給長輩東西時，用「さしあげる」代替「あげる」（「先生に花をさしあげました」）。「やる」則是比較隨便的說法，用於動植物（「花に水をやる」），口語中也用於弟妹等晚輩。這些動詞也都可以接在「て」形後面，例如「送っていただきました」「教えてくださいました」。"
+    },
+    "notes": {
+      "en": "First decide the direction (who gives to whom: あげる／くれる／もらう), then choose the polite version; Chinese uses the same 給 whatever the status, so this two-step check helps. くださる is irregular: くださいます, くださいました (✗ くださります). さしあげる is formal and, said straight to the person, can sound pushy, so it is mostly used when telling others about it; やる to people sounds rough, and many people now say あげる even to pets.",
+      "zhHant": "先決定方向（誰給誰：「あげる／くれる／もらう」），再選擇敬語的版本；中文不管身分都說『給』，所以這兩個步驟很有幫助。「くださる」的變化不規則：「くださいます」「くださいました」（✗「くださります」）。「さしあげる」很正式，當面對長輩說可能顯得強迫，多半用在向別人敘述的時候；對人用「やる」聽起來粗魯，現在也有很多人對寵物說「あげる」。"
+    },
+    "keys": ["くださ", "いただ", "さしあげ", "やりま", "やる", "やった"],
+    "examples": [
+      {
+        "ja": "先生が辞書をくださいました。",
+        "furigana": "{先生|せんせい}が{辞書|じしょ}をくださいました。",
+        "en": "My teacher gave me a dictionary.",
+        "zhHant": "老師送了我一本字典。"
+      },
+      {
+        "ja": "部長に駅まで車で送っていただきました。",
+        "furigana": "{部長|ぶちょう}に{駅|えき}まで{車|くるま}で{送|おく}っていただきました。",
+        "en": "My manager kindly drove me to the station.",
+        "zhHant": "部長開車送我到車站。"
+      },
+      {
+        "ja": "先生の誕生日に、クラスのみんなで花をさしあげました。",
+        "furigana": "{先生|せんせい}の{誕生日|たんじょうび}に、クラスのみんなで{花|はな}をさしあげました。",
+        "en": "On our teacher's birthday, the whole class gave her flowers.",
+        "zhHant": "老師生日那天，全班一起送花給老師。"
+      },
+      {
+        "ja": "毎朝、庭の花に水をやります。",
+        "furigana": "{毎朝|まいあさ}、{庭|にわ}の{花|はな}に{水|みず}をやります。",
+        "en": "I water the flowers in the garden every morning.",
+        "zhHant": "我每天早上幫院子裡的花澆水。"
+      }
+    ],
+    "similar": ["n5-g-075", "n4-g-036", "n4-g-037", "n4-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "先生が私に本を（　）。",
+        "furigana": "{先生|せんせい}が{私|わたし}に{本|ほん}を（　）。",
+        "options": ["いただきました", "くださいました", "さしあげました", "やりました"],
+        "answer": 1,
+        "en": "My teacher gave me a book.",
+        "zhHant": "老師給了我一本書。"
+      },
+      {
+        "kind": "form",
+        "ja": "私は社長にお土産を（　）。",
+        "furigana": "{私|わたし}は{社長|しゃちょう}にお{土産|みやげ}を（　）。",
+        "options": ["くださいました", "くれました", "いただきました", "くださりました"],
+        "answer": 2,
+        "en": "I received a souvenir from the company president.",
+        "zhHant": "我收到了社長送的伴手禮。"
+      },
+      {
+        "kind": "form",
+        "ja": "卒業式の日、私は先生に手紙を（　）。",
+        "furigana": "{卒業式|そつぎょうしき}の{日|ひ}、{私|わたし}は{先生|せんせい}に{手紙|てがみ}を（　）。",
+        "options": ["くださいました", "くれました", "やってくれました", "さしあげました"],
+        "answer": 3,
+        "en": "On graduation day, I gave my teacher a letter.",
+        "zhHant": "畢業典禮那天，我寫了一封信送給老師。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{先生|せんせい}に",
+        "pieces": ["{教|おし}えて", "いただいた", "{歌|うた}を", "{今|いま}でも"],
+        "suffix": "よく{歌|うた}います。",
+        "en": "I still often sing the song my teacher taught me.",
+        "zhHant": "老師教我的歌，我到現在還常常唱。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-041",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜てほしい",
+    "formation": "人 + に + Vて形 + ほしい／Vない形 + で + ほしい",
+    "meaning": {
+      "en": "want someone to do …",
+      "zhHant": "希望（別人）…；想要某人…"
+    },
+    "explanation": {
+      "en": "て-form + ほしい expresses a wish that someone else would do something, and that person is marked with に: 子どもには優しい人になってほしいです. If you wish someone would not do something, use 〜ないでほしい. It also works for events, with が: 早く春が来てほしい ('I wish spring would come soon'). ほしい is an い-adjective, so it changes like one: ほしくない, ほしかった.",
+      "zhHant": "動詞「て」形加上「ほしい」，表示希望別人做某件事，對方用「に」標示，例如「子どもには優しい人になってほしいです」（希望孩子成為善良的人）。希望對方不要做時，用「〜ないでほしい」。也可以用在事情上，這時用「が」：「早く春が来てほしい」（真希望春天快點來）。「ほしい」是「い」形容詞，變化方式相同：「ほしくない」「ほしかった」。"
+    },
+    "notes": {
+      "en": "〜たい is only for your own actions; for other people use 〜てほしい: ✗ 友達に来たい → ○ 友達に来てほしい. Saying 〜てほしいです straight to a superior sounds like a demand, so ask with 〜ていただけませんか instead. Like ほしい and たい, it states the speaker's own wish; to report someone else's wish, add と言っています.",
+      "zhHant": "「〜たい」只能用於自己的動作，希望別人做時要用「〜てほしい」：✗「友達に来たい」→ ○「友達に来てほしい」。直接對長輩說「〜てほしいです」聽起來像在要求，請改用「〜ていただけませんか」來拜託。和「ほしい」「たい」一樣，這是說話者自己的願望；說第三者的願望時要加「と言っています」等說法。"
+    },
+    "keys": ["てほし", "でほし"],
+    "examples": [
+      {
+        "ja": "子どもには、元気で優しい人になってほしいです。",
+        "furigana": "{子|こ}どもには、{元気|げんき}で{優|やさ}しい{人|ひと}になってほしいです。",
+        "en": "I want my children to grow up healthy and kind.",
+        "zhHant": "我希望孩子成為健康又善良的人。"
+      },
+      {
+        "ja": "早く春が来てほしいですね。",
+        "furigana": "{早|はや}く{春|はる}が{来|き}てほしいですね。",
+        "en": "I wish spring would hurry up and come.",
+        "zhHant": "真希望春天快點來。"
+      },
+      {
+        "ja": "夜遅くに電話しないでほしいです。",
+        "furigana": "{夜|よる}{遅|おそ}くに{電話|でんわ}しないでほしいです。",
+        "en": "I'd rather you didn't call late at night.",
+        "zhHant": "希望你不要在深夜打電話來。"
+      },
+      {
+        "ja": "何か手伝ってほしいことがありますか。",
+        "furigana": "{何|なに}か{手伝|てつだ}ってほしいことがありますか。",
+        "en": "Is there anything you'd like me to help with?",
+        "zhHant": "有什麼需要我幫忙的嗎？"
+      }
+    ],
+    "similar": ["n5-g-034", "n5-g-035", "n4-g-039"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "私は弟（　）部屋を片付けてほしいです。",
+        "furigana": "{私|わたし}は{弟|おとうと}（　）{部屋|へや}を{片付|かたづ}けてほしいです。",
+        "options": ["を", "に", "で", "から"],
+        "answer": 1,
+        "en": "I want my little brother to tidy up his room.",
+        "zhHant": "我希望弟弟把房間整理好。"
+      },
+      {
+        "kind": "form",
+        "ja": "今度の日曜日のパーティーに、父にも（　）ほしいです。",
+        "furigana": "{今度|こんど}の{日曜日|にちようび}のパーティーに、{父|ちち}にも（　）ほしいです。",
+        "options": ["{来|く}る", "{来|こ}い", "{来|き}て", "{来|き}"],
+        "answer": 2,
+        "en": "I want my dad to come to the party this Sunday too.",
+        "zhHant": "我希望爸爸也來參加這個星期天的派對。"
+      },
+      {
+        "kind": "form",
+        "ja": "このことは、だれにも（　）ほしいです。",
+        "furigana": "このことは、だれにも（　）ほしいです。",
+        "options": ["{言|い}わないで", "{言|い}わなくて", "{言|い}わない", "{言|い}わず"],
+        "answer": 0,
+        "en": "I'd like you not to tell anyone about this.",
+        "zhHant": "這件事希望你不要告訴任何人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}は{大事|だいじ}な{試合|しあい}なので、",
+        "pieces": ["{雨|あめ}が", "{降|ふ}らないで", "ほしい", "と"],
+        "suffix": "{思|おも}います。",
+        "en": "Tomorrow is an important match, so I hope it doesn't rain.",
+        "zhHant": "明天有重要的比賽，所以希望不要下雨。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-042",
+    "level": "N4",
+    "lesson": 6,
+    "pattern": "〜させてください",
+    "formation": "V使役形のて形 + ください（帰る→帰らせて、考える→考えさせて、する→させて、来る→来させて）",
+    "meaning": {
+      "en": "please let me …",
+      "zhHant": "請讓我…"
+    },
+    "explanation": {
+      "en": "The causative て-form + ください asks someone to let you do something: 私にやらせてください ('Please let me do it'). Group 1 verbs take the ない-stem + せて (帰る → 帰らせて, 休む → 休ませて), Group 2 verbs drop る and add させて (考える → 考えさせて), and する → させて, 来る → 来させて (こさせて). The causative itself comes in Lesson 8, so for now learn this as a set phrase; for even more politeness, say 〜させていただけませんか.",
+      "zhHant": "使役形的「て」形加上「ください」，是請對方允許自己做某件事，例如「私にやらせてください」（請讓我來做）。變法是：第一類動詞用「ない」形去掉「ない」再加「せて」（「帰る」→「帰らせて」、「休む」→「休ませて」）；第二類動詞去掉「る」加「させて」（「考える」→「考えさせて」）；「する」→「させて」、「来る」→「来させて」（唸作「こさせて」）。使役形會在第8課學到，這裡先當成固定說法記住；想更客氣時可以說「〜させていただけませんか」。"
+    },
+    "notes": {
+      "en": "Compared with 〜てもいいですか, 〜させてください sounds more eager: you are asking to be allowed, often when volunteering or asking a boss for time off. Common mistakes are building it on the ます-stem (✗ 帰りさせてください) and adding an extra さ to Group 1 verbs (✗ 休まさせてください). Be careful with 見る: 見せてください means 'please show me', while 見させてください means 'please let me look'.",
+      "zhHant": "和「〜てもいいですか」比起來，「〜させてください」更積極地表達想做的意願，常用於自告奮勇或向上司請假。常見錯誤是接在「ます」形後面（✗「帰りさせてください」），或在第一類動詞多加一個「さ」（✗「休まさせてください」）。「見る」要特別小心：「見せてください」是『請給我看』，「見させてください」是『請讓我看』。"
+    },
+    "keys": ["せてください", "せていただ"],
+    "examples": [
+      {
+        "ja": "気分が悪いので、今日は早く帰らせてください。",
+        "furigana": "{気分|きぶん}が{悪|わる}いので、{今日|きょう}は{早|はや}く{帰|かえ}らせてください。",
+        "en": "I'm not feeling well, so please let me go home early today.",
+        "zhHant": "我身體不舒服，今天請讓我早點回去。"
+      },
+      {
+        "ja": "その仕事、ぜひ私にやらせてください。",
+        "furigana": "その{仕事|しごと}、ぜひ{私|わたし}にやらせてください。",
+        "en": "Please let me do that job — I'd really like to.",
+        "zhHant": "那份工作請務必讓我來做。"
+      },
+      {
+        "ja": "少し考えさせてください。",
+        "furigana": "{少|すこ}し{考|かんが}えさせてください。",
+        "en": "Please let me think about it for a while.",
+        "zhHant": "請讓我考慮一下。"
+      },
+      {
+        "ja": "この写真、一枚コピーさせていただけませんか。",
+        "furigana": "この{写真|しゃしん}、{一枚|いちまい}コピーさせていただけませんか。",
+        "en": "Would you let me make a copy of this photo?",
+        "zhHant": "這張照片可以讓我影印一張嗎？"
+      }
+    ],
+    "similar": ["n5-g-041", "n4-g-039", "n4-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "その荷物、私に（　）ください。",
+        "furigana": "その{荷物|にもつ}、{私|わたし}に（　）ください。",
+        "options": ["{持|も}ちさせて", "{持|も}たせて", "{持|も}つ", "{持|も}たさせて"],
+        "answer": 1,
+        "en": "Please let me carry that bag.",
+        "zhHant": "那個行李請讓我來拿。"
+      },
+      {
+        "kind": "form",
+        "ja": "今度の旅行の場所は、私に（　）ください。",
+        "furigana": "{今度|こんど}の{旅行|りょこう}の{場所|ばしょ}は、{私|わたし}に（　）ください。",
+        "options": ["{決|き}めさせて", "{決|き}めせて", "{決|き}まらせて", "{決|き}めらせて"],
+        "answer": 0,
+        "en": "Please let me decide where we go on our next trip.",
+        "zhHant": "下次旅行的地點請讓我來決定。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の会議で、私に説明（　）ください。",
+        "furigana": "{明日|あした}の{会議|かいぎ}で、{私|わたし}に{説明|せつめい}（　）ください。",
+        "options": ["しせて", "されて", "せて", "させて"],
+        "answer": 3,
+        "en": "Please let me give the explanation at tomorrow's meeting.",
+        "zhHant": "明天的會議請讓我來說明。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{具合|ぐあい}が{悪|わる}いので、{明日|あした}は",
+        "pieces": ["{会社|かいしゃ}を", "{休|やす}ませて", "いただけ", "ません"],
+        "suffix": "か。",
+        "en": "I'm not feeling well — could you let me take tomorrow off work?",
+        "zhHant": "我身體不舒服，明天可以讓我請假嗎？"
+      }
+    ]
+  }
+]

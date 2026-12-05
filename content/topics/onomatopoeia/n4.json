@@ -1,0 +1,750 @@
+{
+  "topic": "onomatopoeia",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "word-shapes",
+      "title": { "en": "Four shapes and how they attach", "zhHant": "四種詞形和接續方式" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met the two commonest shapes. In fact there are four that you will see again and again, and the shape of a word is a good clue to how it fits into a sentence. The table shows each shape with its usual patterns. These are tendencies, not strict rules, so always learn a new word together with a typical phrase.",
+            "zhHant": "N5 已經學過最常見的兩種詞形。其實常見的詞形有四種，從詞的形狀大致就能看出它在句子裡怎麼用。下表列出每種詞形和常見的接續方式。不過這只是大致的傾向，不是絕對的規則，所以學新詞時最好連同常用的說法一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Shape", "zhHant": "詞形" },
+            { "en": "Examples", "zhHant": "例子" },
+            { "en": "Usual patterns", "zhHant": "常見的接續方式" }
+          ],
+          "rows": [
+            [
+              { "en": "a two-beat sound said twice", "zhHant": "兩拍的音重複一次" },
+              "いらいら、ぶらぶら、へとへと",
+              {
+                "en": "before a verb, or + する: ぶらぶら{歩|ある}く, いらいらする. Words for a state take だ: へとへとだ.",
+                "zhHant": "放在動詞前面，或接「する」：「ぶらぶら{歩|ある}く」「いらいらする」。表示狀態的詞接「だ」：「へとへとだ」。"
+              }
+            ],
+            [
+              { "en": "っ in the middle, り at the end", "zhHant": "中間有「っ」、最後是「り」" },
+              "がっかり、すっきり、ぴったり",
+              {
+                "en": "+ する, or before a verb (と is optional). A few, such as ぴったり, also take だ.",
+                "zhHant": "接「する」，或放在動詞前面（「と」可加可不加）。少數詞如「ぴったり」也可以接「だ」。"
+              }
+            ],
+            [
+              { "en": "ends in っと", "zhHant": "最後是「っと」" },
+              "ほっと、そっと、じっと",
+              {
+                "en": "と is already part of the word: ほっとする, そっと{閉|し}める. Never add a second と.",
+                "zhHant": "「と」本來就是詞的一部分：「ほっとする」「そっと{閉|し}める」。不要再加一個「と」。"
+              }
+            ],
+            [
+              { "en": "ん in the middle, り at the end", "zhHant": "中間有「ん」、最後是「り」" },
+              "のんびり、ぼんやり",
+              {
+                "en": "usually + する: のんびりする. They describe a calm, slow or hazy state.",
+                "zhHant": "通常接「する」：「のんびりする」。描寫的多半是悠閒、緩慢或模糊的狀態。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Before a noun, words that take する usually change to した: すっきりした{部屋|へや} (a neat, uncluttered room), のんびりした{人|ひと} (an easygoing person). Words that take だ use の before a noun and に before なる: ぼろぼろの{靴|くつ} (worn-out shoes), へとへとになる (to get exhausted).",
+            "zhHant": "修飾名詞時，接「する」的詞通常改成「した」：「すっきりした{部屋|へや}」（清爽整齊的房間）、「のんびりした{人|ひと}」（個性悠哉的人）。接「だ」的詞修飾名詞時用「の」，接「なる」時用「に」：「ぼろぼろの{靴|くつ}」（破破爛爛的鞋子）、「へとへとになる」（累得筋疲力盡）。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{赤|あか}ちゃんが{寝|ね}ていますから、ドアをそっと{閉|し}めてください。",
+              "en": "The baby is asleep, so please close the door gently.",
+              "zhHant": "小寶寶在睡覺，請輕輕地把門關上。"
+            },
+            {
+              "ja": "{猫|ねこ}が{窓|まど}の{外|そと}をじっと{見|み}ています。",
+              "en": "The cat is staring out of the window without moving.",
+              "zhHant": "貓一動也不動地盯著窗外看。"
+            },
+            {
+              "ja": "{部屋|へや}を{片付|かたづ}けたら、すっきりしました。",
+              "en": "I tidied my room, and now it feels so much better.",
+              "zhHant": "把房間整理好之後，感覺清爽多了。"
+            },
+            {
+              "ja": "{一日中|いちにちじゅう}{歩|ある}いて、へとへとになりました。",
+              "en": "I walked all day, and I'm worn out.",
+              "zhHant": "走了一整天，累得筋疲力盡。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-onomatopoeia-01",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
+          "options": [
+            "{試験|しけん}が{終|お}わって、ほっとをしました。",
+            "{試験|しけん}が{終|お}わって、ほっとにしました。",
+            "{試験|しけん}が{終|お}わって、ほっとしました。",
+            "{試験|しけん}が{終|お}わって、ほっとがしました。"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "ほっと already ends in と, and する follows it directly: ほっとする. No particle can come between them.",
+            "zhHant": "「ほっと」最後已經有「と」，後面直接接「する」：「ほっとする」。中間不能加任何助詞。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-02",
+          "ja": "この{靴|くつ}はサイズが（　）です。",
+          "options": ["ぴったりと", "ぴったり", "ぴったりして", "ぴったりに"],
+          "answer": 1,
+          "translation": { "en": "These shoes are just the right size.", "zhHant": "這雙鞋子的尺寸剛剛好。" },
+          "explain": {
+            "en": "ぴったり can describe a state, so it comes straight before です, like a noun. と and に turn it into an adverb, and して needs a verb such as います after it, so none of them fits before です.",
+            "zhHant": "「ぴったり」可以表示狀態，像名詞一樣直接接「です」。加「と」或「に」就變成副詞，「して」後面則要接「います」等動詞，所以都不能直接放在「です」前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "more-feelings",
+      "title": { "en": "More feelings", "zhHant": "更多表達心情的詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned どきどき, わくわく and いらいら. The six words below fill in more of the picture. All of them can take する, and they are very often in the past tense, because you usually describe how something made you feel: びっくりしました, ほっとしました.",
+            "zhHant": "N5 學過「どきどき」「わくわく」「いらいら」。下面六個詞可以表達更多種心情。這些詞都可以接「する」，而且常用過去式，因為通常是在描述某件事讓自己有什麼感覺：「びっくりしました」「ほっとしました」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "びっくり",
+              "meaning": { "en": "surprised, startled", "zhHant": "嚇一跳、吃驚" },
+              "note": {
+                "en": "The cause takes に: {大|おお}きい{音|おと}にびっくりする.",
+                "zhHant": "讓人吃驚的原因用「に」表示：「{大|おお}きい{音|おと}にびっくりする」。"
+              }
+            },
+            {
+              "ja": "がっかり",
+              "meaning": { "en": "disappointed (things turned out worse than you hoped)", "zhHant": "失望、沮喪（結果不如預期）" },
+              "note": {
+                "en": "The cause often comes first in the て form: {負|ま}けてがっかりした.",
+                "zhHant": "前面常用「て」形說明原因：「{負|ま}けてがっかりした」。"
+              }
+            },
+            {
+              "ja": "ほっと",
+              "meaning": { "en": "relieved (a worry has gone away)", "zhHant": "鬆了一口氣、放心" },
+              "note": {
+                "en": "It pictures the breath you let out when a worry ends. Usually ほっとする.",
+                "zhHant": "描寫擔心的事結束時吐出一口氣的樣子。通常說「ほっとする」。"
+              }
+            },
+            {
+              "ja": "すっきり",
+              "meaning": { "en": "refreshed; clear and neat; feeling much better", "zhHant": "神清氣爽；清爽整齊；心裡舒坦" },
+              "note": {
+                "en": "For a clear head after a good sleep, a tidy room, or a light, clean taste.",
+                "zhHant": "可以形容睡飽後頭腦清醒、房間整齊清爽，也可以形容味道清爽。"
+              }
+            },
+            {
+              "ja": "のんびり",
+              "meaning": { "en": "relaxed, unhurried, taking it easy", "zhHant": "悠閒、從容不迫" },
+              "note": {
+                "en": "Close to ゆっくりする. のんびりした{人|ひと} is an easygoing person.",
+                "zhHant": "和「ゆっくりする」意思相近。「のんびりした{人|ひと}」是個性悠哉的人。"
+              }
+            },
+            {
+              "ja": "うっかり",
+              "meaning": { "en": "carelessly, without thinking", "zhHant": "一不小心、不留神" },
+              "note": {
+                "en": "For small mistakes: うっかり{忘|わす}れる. うっかりする is to be careless for a moment.",
+                "zhHant": "用在小小的疏忽：「うっかり{忘|わす}れる」。「うっかりする」是一時不注意。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{後|うし}ろから{名前|なまえ}を{呼|よ}ばれて、びっくりしました。",
+              "en": "Someone called my name from behind, and it made me jump.",
+              "zhHant": "有人從後面叫我的名字，嚇了我一跳。"
+            },
+            {
+              "ja": "{楽|たの}しみにしていたコンサートが{中止|ちゅうし}になって、がっかりしました。",
+              "en": "The concert I had been looking forward to was cancelled. I was so disappointed.",
+              "zhHant": "一直很期待的演唱會取消了，好失望。"
+            },
+            { "ja": "{熱|ねつ}が{下|さ}がって、ほっとしました。", "en": "My fever has gone down, and I'm relieved.", "zhHant": "燒退了，我鬆了一口氣。" },
+            {
+              "ja": "{朝|あさ}シャワーを{浴|あ}びたら、すっきりしました。",
+              "en": "I had a shower in the morning and felt refreshed.",
+              "zhHant": "早上沖了個澡，整個人神清氣爽。"
+            },
+            {
+              "ja": "{休|やす}みの{日|ひ}は、{家|いえ}でのんびりします。",
+              "en": "On my days off I take it easy at home.",
+              "zhHant": "放假的日子，我都在家悠閒地休息。"
+            },
+            {
+              "ja": "うっかり{宿題|しゅくだい}を{家|いえ}に{忘|わす}れてきました。",
+              "en": "I carelessly left my homework at home.",
+              "zhHant": "我一不小心把作業忘在家裡了。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Do not mix up びっくり and どきどき. びっくり is the single moment of surprise; どきどき is the fast heartbeat that goes on before or after it. You can say びっくりして、どきどきしました: I got a shock, and my heart was pounding.",
+            "zhHant": "不要把「びっくり」和「どきどき」搞混。「びっくり」是吃驚的那一瞬間，「どきどき」是在那之前或之後持續的心跳加速。可以說「びっくりして、どきどきしました」：嚇了一跳，心臟怦怦跳。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-onomatopoeia-03",
+          "ja": "{試合|しあい}に{負|ま}けて、みんな（　）しています。",
+          "options": ["ほっと", "すっきり", "のんびり", "がっかり"],
+          "answer": 3,
+          "translation": { "en": "We lost the match, and everyone is disappointed.", "zhHant": "比賽輸了，大家都很失望。" },
+          "explain": {
+            "en": "がっかりする is the feeling when things turn out worse than you hoped. ほっと is relief, すっきり is feeling refreshed and のんびり is relaxing, so none of them fits a lost match.",
+            "zhHant": "「がっかりする」是結果不如預期時的失望。「ほっと」是鬆一口氣，「すっきり」是神清氣爽，「のんびり」是悠閒，都不適合用在輸了比賽的情況。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-04",
+          "ja": "なくした{財布|さいふ}が{見|み}つかって、（　）しました。",
+          "options": ["がっかり", "ほっと", "うっかり", "いらいら"],
+          "answer": 1,
+          "translation": { "en": "I found the wallet I had lost, and I was relieved.", "zhHant": "弄丟的錢包找到了，我鬆了一口氣。" },
+          "explain": {
+            "en": "When a worry goes away, you ほっとする. がっかり is disappointment and いらいら is irritation. うっかり is about making a careless mistake, which does not match finding your wallet.",
+            "zhHant": "擔心的事解決了，就用「ほっとする」。「がっかり」是失望，「いらいら」是煩躁。「うっかり」是不小心犯錯，和找到錢包的情況不符。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-05",
+          "ask": {
+            "en": "うっかり{傘|かさ}を{電車|でんしゃ}に{忘|わす}れました。 How did it happen?",
+            "zhHant": "「うっかり{傘|かさ}を{電車|でんしゃ}に{忘|わす}れました。」這是怎麼發生的？"
+          },
+          "options": [
+            { "en": "The speaker was not paying attention.", "zhHant": "說話者一時不注意。" },
+            { "en": "The speaker left it there on purpose.", "zhHant": "說話者故意留在那裡。" },
+            { "en": "The speaker was angry.", "zhHant": "說話者在生氣。" },
+            { "en": "Someone took the umbrella.", "zhHant": "有人拿走了傘。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "うっかり means doing something without thinking, so this was a careless mistake. Doing it on purpose would be わざと.",
+            "zhHant": "「うっかり」是沒注意、不小心，所以這是一時疏忽。故意的話要用「わざと」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather-words",
+      "title": { "en": "Weather", "zhHant": "天氣" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned ざあざあ for pouring rain. Japanese has a word for almost every kind of weather, and you will hear them in weather forecasts and in small talk. Rain words go with {降|ふ}る and wind words with {吹|ふ}く, while words for warmth and damp usually take する.",
+            "zhHant": "N5 學過形容大雨的「ざあざあ」。日語幾乎每一種天氣都有專用的詞，天氣預報和閒聊時常常聽到。形容雨的詞和「{降|ふ}る」搭配，形容風的詞和「{吹|ふ}く」搭配，形容溫暖或潮濕的詞則通常接「する」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ぽつぽつ",
+              "meaning": { "en": "(rain) beginning to fall in single drops", "zhHant": "（雨）開始一滴一滴地落下" },
+              "note": {
+                "en": "Usually with {降|ふ}ってくる or {降|ふ}り{出|だ}す: the rain is just starting.",
+                "zhHant": "常和「{降|ふ}ってくる」「{降|ふ}り{出|だ}す」一起用，表示雨剛開始下。"
+              }
+            },
+            {
+              "ja": "しとしと",
+              "meaning": { "en": "(rain) falling softly and steadily", "zhHant": "（雨）靜靜地、綿綿不斷地下" },
+              "note": { "en": "Quiet, gentle rain that goes on for a long time.", "zhHant": "安靜的細雨下個不停。" }
+            },
+            {
+              "ja": "ぽかぽか",
+              "meaning": { "en": "pleasantly warm (sunshine, a room, your body)", "zhHant": "暖洋洋（陽光、房間、身體）" },
+              "note": {
+                "en": "A happy word, for spring sunshine or how you feel after a hot bath: ぽかぽかした{日|ひ}.",
+                "zhHant": "給人愉快的感覺，用在春天的陽光或泡完熱水澡之後：「ぽかぽかした{日|ひ}」。"
+              }
+            },
+            {
+              "ja": "じめじめ",
+              "meaning": { "en": "damp, unpleasantly humid", "zhHant": "潮濕、濕答答" },
+              "note": {
+                "en": "For the rainy season ({梅雨|つゆ}) and rooms that never dry out.",
+                "zhHant": "用在梅雨季（「{梅雨|つゆ}」）和一直不乾的房間。"
+              }
+            },
+            {
+              "ja": "むしむし",
+              "meaning": { "en": "hot and humid, muggy", "zhHant": "悶熱" },
+              "note": {
+                "en": "For a summer day when the air feels heavy: {今日|きょう}はむしむししますね.",
+                "zhHant": "用在空氣又熱又悶的夏天：「{今日|きょう}はむしむししますね」。"
+              }
+            },
+            {
+              "ja": "びゅうびゅう",
+              "meaning": { "en": "(wind) howling, blowing hard", "zhHant": "（風）呼呼地吹" },
+              "note": {
+                "en": "{風|かぜ}がびゅうびゅう{吹|ふ}く. Typical of a typhoon ({台風|たいふう}).",
+                "zhHant": "「{風|かぜ}がびゅうびゅう{吹|ふ}く」。颱風（「{台風|たいふう}」）來時常聽到。"
+              }
+            },
+            {
+              "ja": "ごろごろ",
+              "meaning": { "en": "rumbling (thunder)", "zhHant": "轟隆隆（打雷聲）" },
+              "note": {
+                "en": "{雷|かみなり}がごろごろ{鳴|な}る. The same word also means lazing around: {家|いえ}でごろごろする.",
+                "zhHant": "「{雷|かみなり}がごろごろ{鳴|な}る」。同一個詞也可以表示懶洋洋地躺著：「{家|いえ}でごろごろする」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{雨|あめ}がぽつぽつ{降|ふ}ってきました。{急|いそ}いで{帰|かえ}りましょう。",
+              "en": "It's starting to spit with rain. Let's hurry home.",
+              "zhHant": "開始滴滴答答下起雨了，我們趕快回家吧。"
+            },
+            {
+              "ja": "{朝|あさ}から{雨|あめ}がしとしと{降|ふ}っています。",
+              "en": "A soft rain has been falling since this morning.",
+              "zhHant": "從早上開始就一直下著綿綿細雨。"
+            },
+            {
+              "ja": "{今日|きょう}はぽかぽかして、{気持|きも}ちがいいですね。",
+              "en": "It's lovely and warm today, isn't it?",
+              "zhHant": "今天暖洋洋的，好舒服喔。"
+            },
+            {
+              "ja": "{梅雨|つゆ}の{間|あいだ}は、{部屋|へや}がじめじめしています。",
+              "en": "During the rainy season, the rooms are damp.",
+              "zhHant": "梅雨季期間，房間裡總是濕答答的。"
+            },
+            {
+              "ja": "{台風|たいふう}で、{一晩中|ひとばんじゅう}{風|かぜ}がびゅうびゅう{吹|ふ}いていました。",
+              "en": "Because of the typhoon, the wind howled all night.",
+              "zhHant": "因為颱風，風呼呼地吹了一整晚。"
+            },
+            {
+              "ja": "{遠|とお}くで{雷|かみなり}がごろごろ{鳴|な}っています。",
+              "en": "Thunder is rumbling in the distance.",
+              "zhHant": "遠處傳來轟隆隆的雷聲。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "むしむし and じめじめ both describe humid weather. むしむし is about heat: a sticky summer day. じめじめ is about damp: clothes that will not dry, mould, a room that gets no sun. So a cool, rainy day can be じめじめ but not むしむし.",
+            "zhHant": "「むしむし」和「じめじめ」都可以形容潮濕的天氣。「むしむし」重點在『熱』，是又熱又黏的夏天；「じめじめ」重點在『濕』，例如衣服晾不乾、發霉、照不到太陽的房間。所以涼涼的雨天可以說「じめじめ」，但不能說「むしむし」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-onomatopoeia-06",
+          "ja": "{雨|あめ}が（　）{降|ふ}ってきました。{傘|かさ}を{持|も}って{行|い}きましょう。",
+          "options": ["ぽかぽか", "むしむし", "ぽつぽつ", "ぐっすり"],
+          "answer": 2,
+          "translation": { "en": "It has started to rain a little. Let's take umbrellas.", "zhHant": "開始下起小雨了，我們帶傘去吧。" },
+          "explain": {
+            "en": "ぽつぽつ is rain starting to fall in drops, and it goes with {降|ふ}る. ぽかぽか is warm sunshine, むしむし is muggy heat and ぐっすり is deep sleep.",
+            "zhHant": "「ぽつぽつ」是雨開始一滴一滴落下，和「{降|ふ}る」搭配。「ぽかぽか」是暖洋洋的陽光，「むしむし」是悶熱，「ぐっすり」是睡得很熟。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-07",
+          "ja": "{今日|きょう}は（　）して{暖|あたた}かいですね。",
+          "options": ["ぽかぽか", "じめじめ", "びゅうびゅう", "ごろごろ"],
+          "answer": 0,
+          "translation": { "en": "It's nice and warm today, isn't it?", "zhHant": "今天暖洋洋的，很暖和呢。" },
+          "explain": {
+            "en": "ぽかぽか is pleasant warmth, so it fits {暖|あたた}かい. じめじめ is unpleasant damp, びゅうびゅう is a strong wind (it goes with {吹|ふ}く) and ごろごろ is thunder.",
+            "zhHant": "「ぽかぽか」是舒服的溫暖，和「{暖|あたた}かい」很搭。「じめじめ」是令人不舒服的潮濕，「びゅうびゅう」是強風（和「{吹|ふ}く」搭配），「ごろごろ」是打雷聲。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-08",
+          "ask": { "en": "Which word is the sound of thunder?", "zhHant": "哪一個詞是打雷的聲音？" },
+          "options": ["びゅうびゅう", "しとしと", "ぽかぽか", "ごろごろ"],
+          "answer": 3,
+          "explain": {
+            "en": "Thunder rumbles: {雷|かみなり}がごろごろ{鳴|な}る. びゅうびゅう is wind, しとしと is soft rain and ぽかぽか is warm sunshine.",
+            "zhHant": "打雷是「{雷|かみなり}がごろごろ{鳴|な}る」。「びゅうびゅう」是風聲，「しとしと」是綿綿細雨，「ぽかぽか」是暖洋洋的陽光。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eating-words",
+      "title": { "en": "Eating and how food feels", "zhHant": "吃東西和食物的口感" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Talk about food is full of these words. Some describe how people eat, and others describe texture: how food feels in your mouth. Texture matters a lot when Japanese people praise food; someone tasting a dish on TV will very often say a texture word before おいしい.",
+            "zhHant": "談論食物時，這類詞用得特別多。有些描寫吃的樣子，有些描寫口感，也就是食物在嘴裡的感覺。日本人稱讚食物時很重視口感，電視節目裡試吃的人常常先說一個形容口感的詞，再說「おいしい」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "もぐもぐ",
+              "meaning": { "en": "chewing with your mouth closed", "zhHant": "閉著嘴嚼東西" },
+              "note": { "en": "Often said about children and small animals.", "zhHant": "常用來形容小孩子或小動物吃東西的樣子。" }
+            },
+            {
+              "ja": "ぱくぱく",
+              "meaning": { "en": "eating in big, hungry mouthfuls", "zhHant": "大口大口地吃" },
+              "note": { "en": "Shows a good appetite.", "zhHant": "表示胃口很好。" }
+            },
+            {
+              "ja": "ふうふう",
+              "meaning": { "en": "blowing on hot food to cool it", "zhHant": "（對熱食）呼呼地吹涼" },
+              "note": { "en": "Usually ふうふうして{食|た}べる.", "zhHant": "常說「ふうふうして{食|た}べる」。" }
+            },
+            {
+              "ja": "つるつる",
+              "meaning": { "en": "slurping noodles down smoothly; smooth and slippery", "zhHant": "（麵條）滑溜溜地吸進嘴裡；光滑、滑溜" },
+              "note": {
+                "en": "うどんをつるつる{食|た}べる. On an icy road: {道|みち}がつるつるです.",
+                "zhHant": "「うどんをつるつる{食|た}べる」。結冰的路面也說「{道|みち}がつるつるです」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "さくさく",
+              "meaning": { "en": "light and crisp", "zhHant": "酥脆" },
+              "note": { "en": "For tempura, biscuits and pie crust.", "zhHant": "用在天婦羅、餅乾、派皮等。" }
+            },
+            {
+              "ja": "もちもち",
+              "meaning": { "en": "soft, springy and chewy", "zhHant": "軟Q有彈性" },
+              "note": {
+                "en": "A compliment for rice cakes, bread and noodles: もちもちしたパン.",
+                "zhHant": "用來稱讚年糕、麵包、麵條：「もちもちしたパン」。"
+              }
+            },
+            {
+              "ja": "あつあつ",
+              "meaning": { "en": "piping hot", "zhHant": "熱騰騰" },
+              "note": {
+                "en": "Written {熱々|あつあつ}. Usually with の or です: あつあつのラーメン.",
+                "zhHant": "漢字寫成「{熱々|あつあつ}」。通常接「の」或「です」：「あつあつのラーメン」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{子供|こども}たちがおいしそうにぱくぱく{食|た}べています。",
+              "en": "The children are tucking in happily.",
+              "zhHant": "孩子們吃得津津有味，一口接一口。"
+            },
+            {
+              "ja": "{赤|あか}ちゃんがパンをもぐもぐ{食|た}べています。",
+              "en": "The baby is munching on some bread.",
+              "zhHant": "小寶寶嘴巴一動一動地吃著麵包。"
+            },
+            {
+              "ja": "スープが{熱|あつ}かったので、ふうふうして{飲|の}みました。",
+              "en": "The soup was hot, so I blew on it before drinking it.",
+              "zhHant": "湯很燙，所以我呼呼地吹涼了才喝。"
+            },
+            {
+              "ja": "この{天|てん}ぷらはさくさくしていて、おいしいです。",
+              "en": "This tempura is light and crispy, and it's delicious.",
+              "zhHant": "這個天婦羅很酥脆，非常好吃。"
+            },
+            {
+              "ja": "この{店|みせ}のパンはもちもちしていて、{人気|にんき}があります。",
+              "en": "The bread at this shop is soft and chewy, and it's very popular.",
+              "zhHant": "這家店的麵包軟Q有彈性，很受歡迎。"
+            },
+            {
+              "ja": "{寒|さむ}い{日|ひ}は、あつあつのうどんが{食|た}べたくなります。",
+              "en": "On cold days I start wanting some piping hot udon.",
+              "zhHant": "冷天就會想吃熱騰騰的烏龍麵。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Texture words are easier to remember if you link them to words you already use. さくさく is the light crispness of good fried food, and もちもち is the springy, chewy feel that Taiwanese people love in noodles and tapioca pearls.",
+            "zhHant": "把這些詞和熟悉的說法連在一起就容易記了：「さくさく」接近『酥脆』，「もちもち」就是台灣人最愛的『Q彈』口感，像麵條或珍珠那樣。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-onomatopoeia-09",
+          "ja": "ラーメンが{熱|あつ}いので、（　）してから{食|た}べます。",
+          "options": ["ふうふう", "もぐもぐ", "さくさく", "ぱくぱく"],
+          "answer": 0,
+          "translation": { "en": "The ramen is hot, so I'll blow on it before eating.", "zhHant": "拉麵很燙，所以我要先吹涼再吃。" },
+          "explain": {
+            "en": "ふうふうする is blowing on hot food to cool it. もぐもぐ and ぱくぱく describe the eating itself, so they cannot be a step done before you eat, and さくさく is a crisp texture.",
+            "zhHant": "「ふうふうする」是把熱食吹涼。「もぐもぐ」「ぱくぱく」描寫的是吃的動作本身，不能當成吃之前先做的事；「さくさく」是酥脆的口感。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-10",
+          "ja": "この{天|てん}ぷらは（　）していて、おいしいです。",
+          "options": ["つるつる", "さくさく", "ふうふう", "びゅうびゅう"],
+          "answer": 1,
+          "translation": { "en": "This tempura is light and crispy, and it tastes great.", "zhHant": "這個天婦羅很酥脆，非常好吃。" },
+          "explain": {
+            "en": "Good tempura is light and crisp: さくさく. つるつる is for smooth noodles or slippery surfaces, ふうふう is blowing on hot food and びゅうびゅう is wind.",
+            "zhHant": "好吃的天婦羅是酥脆的「さくさく」。「つるつる」用在滑溜的麵條或光滑的表面，「ふうふう」是把熱食吹涼，「びゅうびゅう」是風聲。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-11",
+          "ask": { "en": "このパンはもちもちしています。 What is the bread like?", "zhHant": "「このパンはもちもちしています。」這個麵包是什麼樣子？" },
+          "options": [
+            { "en": "Hard and dry", "zhHant": "又硬又乾" },
+            { "en": "Burnt", "zhHant": "烤焦了" },
+            { "en": "Soft and chewy", "zhHant": "軟Q有彈性" },
+            { "en": "Cold", "zhHant": "冷掉了" }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "もちもち is the soft, springy texture of rice cakes ({餅|もち}), and it is a compliment.",
+            "zhHant": "「もちもち」是像年糕（「{餅|もち}」）一樣軟Q有彈性的口感，是稱讚的說法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "body-and-states",
+      "title": { "en": "Moving, the body and the state of things", "zhHant": "動作、身體狀況和事物的狀態" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The first group describes how people move and how the body feels. ぶらぶら and うろうろ both mean walking around with no fixed direction, but ぶらぶら is relaxed and pleasant, while うろうろ suggests that you are lost, worried or up to something.",
+            "zhHant": "第一組詞描寫人的動作和身體的感覺。「ぶらぶら」和「うろうろ」都是沒有固定方向地走來走去，但「ぶらぶら」是輕鬆愉快的閒逛，「うろうろ」則給人迷路、不安或形跡可疑的感覺。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ぶらぶら",
+              "meaning": { "en": "strolling around with no particular plan", "zhHant": "閒逛、隨便走走" },
+              "note": { "en": "{町|まち}をぶらぶらする: to stroll around town.", "zhHant": "「{町|まち}をぶらぶらする」：在街上閒逛。" }
+            },
+            {
+              "ja": "うろうろ",
+              "meaning": {
+                "en": "wandering about (lost, restless or looking for something)",
+                "zhHant": "徘徊、走來走去（迷路、坐立不安或在找東西）"
+              }
+            },
+            {
+              "ja": "ばたばた",
+              "meaning": { "en": "rushing around, very busy", "zhHant": "忙得團團轉、手忙腳亂" },
+              "note": {
+                "en": "{朝|あさ}はいつもばたばたしています: mornings are always a rush.",
+                "zhHant": "「{朝|あさ}はいつもばたばたしています」：早上總是手忙腳亂。"
+              }
+            },
+            {
+              "ja": "ふらふら",
+              "meaning": { "en": "dizzy, unsteady on your feet", "zhHant": "頭昏眼花、腳步不穩" },
+              "note": { "en": "From fever, hunger or tiredness.", "zhHant": "可能是因為發燒、肚子餓或太累。" }
+            },
+            {
+              "ja": "へとへと",
+              "meaning": { "en": "completely exhausted", "zhHant": "筋疲力盡" },
+              "note": { "en": "Takes だ or になる, not する: へとへとです.", "zhHant": "接「だ」或「になる」，不接「する」：「へとへとです」。" }
+            },
+            {
+              "ja": "ずきずき",
+              "meaning": { "en": "a throbbing pain", "zhHant": "一陣一陣地抽痛" },
+              "note": {
+                "en": "{頭|あたま}がずきずきする, {歯|は}がずきずき{痛|いた}む.",
+                "zhHant": "「{頭|あたま}がずきずきする」「{歯|は}がずきずき{痛|いた}む」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The second group describes the state of things. These words take だ, and の before a noun.",
+            "zhHant": "第二組詞描寫事物的狀態。這些詞接「だ」，修飾名詞時加「の」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ぴったり",
+              "meaning": { "en": "fitting exactly; just right; exactly", "zhHant": "剛剛好、完全吻合；正好" },
+              "note": {
+                "en": "サイズがぴったりだ. With a time: 3{時|じ}ぴったり, exactly three o'clock.",
+                "zhHant": "「サイズがぴったりだ」。用在時間上：「3{時|じ}ぴったり」是三點整。"
+              }
+            },
+            {
+              "ja": "ぎりぎり",
+              "meaning": { "en": "only just; at the very last moment", "zhHant": "勉強、差一點就來不及" },
+              "note": {
+                "en": "ぎりぎり{間|ま}に{合|あ}う: to make it just in time.",
+                "zhHant": "「ぎりぎり{間|ま}に{合|あ}う」：勉強趕上。"
+              }
+            },
+            {
+              "ja": "がらがら",
+              "meaning": { "en": "almost empty (a train, a shop, a car park)", "zhHant": "空蕩蕩（電車、店裡、停車場）" },
+              "note": {
+                "en": "The opposite of {込|こ}んでいる. A hoarse voice is also がらがら: {声|こえ}ががらがらだ.",
+                "zhHant": "和「{込|こ}んでいる」相反。聲音沙啞也說「がらがら」：「{声|こえ}ががらがらだ」。"
+              }
+            },
+            {
+              "ja": "ぼろぼろ",
+              "meaning": { "en": "worn out, falling to pieces", "zhHant": "破破爛爛" },
+              "note": {
+                "en": "ぼろぼろの{靴|くつ}, ぼろぼろの{辞書|じしょ}.",
+                "zhHant": "「ぼろぼろの{靴|くつ}」「ぼろぼろの{辞書|じしょ}」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{日曜日|にちようび}は、{駅|えき}の{近|ちか}くをぶらぶらしました。",
+              "en": "On Sunday I strolled around near the station.",
+              "zhHant": "星期天我在車站附近閒逛。"
+            },
+            {
+              "ja": "{道|みち}が{分|わ}からなくて、{駅|えき}の{中|なか}を30{分|ぷん}もうろうろしました。",
+              "en": "I didn't know the way, and I wandered around inside the station for a whole thirty minutes.",
+              "zhHant": "我不知道路，在車站裡繞來繞去，整整繞了三十分鐘。"
+            },
+            {
+              "ja": "{熱|ねつ}があって、{朝|あさ}からふらふらします。",
+              "en": "I have a fever, and I've felt dizzy since this morning.",
+              "zhHant": "我發燒了，從早上開始就頭昏眼花的。"
+            },
+            {
+              "ja": "{昨日|きのう}から{歯|は}がずきずき{痛|いた}みます。",
+              "en": "My tooth has been throbbing since yesterday.",
+              "zhHant": "從昨天開始牙齒就一陣一陣地抽痛。"
+            },
+            {
+              "ja": "{寝坊|ねぼう}しましたが、ぎりぎり{授業|じゅぎょう}に{間|ま}に{合|あ}いました。",
+              "en": "I overslept, but I only just made it to class.",
+              "zhHant": "我睡過頭了，不過勉強趕上了上課。"
+            },
+            {
+              "ja": "{平日|へいじつ}の{昼間|ひるま}は、{電車|でんしゃ}ががらがらです。",
+              "en": "In the middle of the day on weekdays, the trains are almost empty.",
+              "zhHant": "平日的白天，電車上空蕩蕩的。"
+            },
+            {
+              "ja": "この{靴|くつ}はもうぼろぼろです。{新|あたら}しいのを{買|か}います。",
+              "en": "These shoes are falling apart. I'm going to buy new ones.",
+              "zhHant": "這雙鞋已經破破爛爛的了，我要買新的。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-onomatopoeia-12",
+          "ja": "{朝|あさ}から{頭|あたま}が（　）します。{薬|くすり}を{飲|の}みます。",
+          "options": ["ぶらぶら", "ぴったり", "ぽかぽか", "ずきずき"],
+          "answer": 3,
+          "translation": {
+            "en": "My head has been throbbing since this morning. I'll take some medicine.",
+            "zhHant": "從早上開始頭就一陣一陣地抽痛，我要吃藥。"
+          },
+          "explain": {
+            "en": "ずきずきする is a throbbing pain, which is why the speaker takes medicine. ぶらぶら is strolling, ぴったり is a perfect fit and ぽかぽか is pleasant warmth.",
+            "zhHant": "「ずきずきする」是一陣一陣地抽痛，所以說話者要吃藥。「ぶらぶら」是閒逛，「ぴったり」是剛剛好，「ぽかぽか」是暖洋洋。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-13",
+          "ja": "{道|みち}が{分|わ}からなくて、{駅|えき}の{前|まえ}を（　）しました。",
+          "options": ["うろうろ", "がらがら", "もぐもぐ", "すっきり"],
+          "answer": 0,
+          "translation": {
+            "en": "I didn't know the way, so I wandered around in front of the station.",
+            "zhHant": "我不知道路，在車站前面走來走去。"
+          },
+          "explain": {
+            "en": "うろうろする is walking around with no clear direction, for example when you are lost. がらがら describes an empty place, もぐもぐ is chewing and すっきり is feeling refreshed.",
+            "zhHant": "「うろうろする」是沒有方向地走來走去，例如迷路的時候。「がらがら」形容地方空蕩蕩，「もぐもぐ」是嚼東西，「すっきり」是神清氣爽。"
+          }
+        },
+        {
+          "id": "n4-q-onomatopoeia-14",
+          "ask": {
+            "en": "{日曜日|にちようび}の{朝|あさ}の{電車|でんしゃ}はがらがらでした。 What was the train like?",
+            "zhHant": "「{日曜日|にちようび}の{朝|あさ}の{電車|でんしゃ}はがらがらでした。」電車的情況怎麼樣？"
+          },
+          "options": [
+            { "en": "Very crowded", "zhHant": "非常擁擠" },
+            { "en": "Almost empty", "zhHant": "幾乎沒有人" },
+            { "en": "Late", "zhHant": "誤點了" },
+            { "en": "Very cold", "zhHant": "非常冷" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "がらがら describes a place with almost nobody in it. A very crowded train is {込|こ}んでいる, or ぎゅうぎゅう as a manner word.",
+            "zhHant": "「がらがら」形容地方幾乎沒有人。很擠的電車說「{込|こ}んでいる」，用擬態語則是「ぎゅうぎゅう」。"
+          }
+        }
+      ]
+    }
+  ]
+}

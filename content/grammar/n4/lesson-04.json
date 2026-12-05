@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-022",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "〜たほうがいい／〜ないほうがいい",
+    "formation": "Vた形 + ほうがいい（です）／Vない形 + ほうがいい（です）",
+    "meaning": {
+      "en": "had better …; you should … / had better not …",
+      "zhHant": "最好…／最好不要…"
+    },
+    "explanation": {
+      "en": "Use ほうがいい to give advice: the た-form + ほうがいいです means 'you'd better do …', and the ない-form + ほうがいいです means 'you'd better not …'. Even though 寝た looks like a past form, here it is about now or the future. Advice often ends in よ or is softened with と思います, and with か it asks for advice: 〜たほうがいいですか ('Should I …?').",
+      "zhHant": "「ほうがいい」用來給建議：動詞「た」形加「ほうがいいです」是『最好做…』，「ない」形加「ほうがいいです」是『最好不要…』。雖然「寝た」看起來是過去式，在這裡說的卻是現在或未來的事。給建議時句尾常加「よ」，或用「と思います」緩和語氣；加上「か」就變成徵求意見：「〜たほうがいいですか」（我是不是最好…？）。"
+    },
+    "notes": {
+      "en": "This is fairly strong advice, so saying it straight to a superior can sound pushy; add と思います or use the softer 〜たらどうですか. The negative uses the plain ない-form, never the past: ✗ 行かなかったほうがいい → ○ 行かないほうがいい. Chinese 最好 is a close match, but remember that ほう is the same 'side' as in 〜より〜のほうが: you are picking the better of two choices (doing it or not doing it).",
+      "zhHant": "這是相當明確的建議，直接對長輩或上司說可能顯得強勢，可以加「と思います」，或改用語氣較軟的「〜たらどうですか」。否定要用「ない」形，不能用過去式：✗「行かなかったほうがいい」→ ○「行かないほうがいい」。中文的『最好』很接近，不過「ほう」和「〜より〜のほうが」的「ほう」相同，意思是在『做』與『不做』之間選比較好的一邊。"
+    },
+    "keys": ["たほうがいい", "だほうがいい", "ないほうがいい"],
+    "examples": [
+      {
+        "ja": "熱がありますから、今日は早く寝たほうがいいですよ。",
+        "furigana": "{熱|ねつ}がありますから、{今日|きょう}は{早|はや}く{寝|ね}たほうがいいですよ。",
+        "en": "You have a fever, so you'd better go to bed early today.",
+        "zhHant": "你發燒了，今天最好早點睡喔。"
+      },
+      {
+        "ja": "夜は一人でこの道を歩かないほうがいいですよ。",
+        "furigana": "{夜|よる}は{一人|ひとり}でこの{道|みち}を{歩|ある}かないほうがいいですよ。",
+        "en": "You'd better not walk along this road alone at night.",
+        "zhHant": "晚上最好不要一個人走這條路喔。"
+      },
+      {
+        "ja": "試験の前に、もう一度復習したほうがいいと思います。",
+        "furigana": "{試験|しけん}の{前|まえ}に、もう{一度|いちど}{復習|ふくしゅう}したほうがいいと{思|おも}います。",
+        "en": "I think you should review once more before the exam.",
+        "zhHant": "我覺得考試前最好再複習一次。"
+      },
+      {
+        "ja": "今日は傘を持っていったほうがいいですか。",
+        "furigana": "{今日|きょう}は{傘|かさ}を{持|も}っていったほうがいいですか。",
+        "en": "Should I take an umbrella today?",
+        "zhHant": "今天是不是最好帶傘出門？"
+      }
+    ],
+    "similar": ["n4-g-023", "n4-g-024", "n5-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "具合が悪いんですか。今日は早く（　）ほうがいいですよ。",
+        "furigana": "{具合|ぐあい}が{悪|わる}いんですか。{今日|きょう}は{早|はや}く（　）ほうがいいですよ。",
+        "options": ["{帰|かえ}って", "{帰|かえ}ります", "{帰|かえ}った", "{帰|かえ}らなかった"],
+        "answer": 2,
+        "en": "Aren't you feeling well? You'd better go home early today.",
+        "zhHant": "你身體不舒服嗎？今天最好早點回家喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "夜遅くコーヒーを（　）ほうがいいですよ。眠れなくなりますから。",
+        "furigana": "{夜|よる}{遅|おそ}くコーヒーを（　）ほうがいいですよ。{眠|ねむ}れなくなりますから。",
+        "options": ["{飲|の}まなかった", "{飲|の}まない", "{飲|の}みません", "{飲|の}まないで"],
+        "answer": 1,
+        "en": "You'd better not drink coffee late at night. You won't be able to sleep.",
+        "zhHant": "最好不要在深夜喝咖啡喔，會睡不著。"
+      },
+      {
+        "kind": "particle",
+        "ja": "風邪のときは、温かいものを食べたほう（　）いいですよ。",
+        "furigana": "{風邪|かぜ}のときは、{温|あたた}かいものを{食|た}べたほう（　）いいですよ。",
+        "options": ["が", "を", "に", "で"],
+        "answer": 0,
+        "en": "When you have a cold, it's best to eat something warm.",
+        "zhHant": "感冒的時候，最好吃點溫熱的東西喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{危|あぶ}ないですから、この",
+        "pieces": ["{川|かわ}で", "{泳|およ}が", "ない", "ほうが"],
+        "suffix": "いいですよ。",
+        "en": "It's dangerous, so you'd better not swim in this river.",
+        "zhHant": "很危險，最好不要在這條河裡游泳喔。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-023",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "〜たらどうですか",
+    "formation": "Vた形 + らどうですか（らどう？／らいかがですか）",
+    "meaning": {
+      "en": "why don't you …?; how about …ing?",
+      "zhHant": "…怎麼樣？；要不要…？（提出建議）"
+    },
+    "explanation": {
+      "en": "〜たらどうですか suggests an action to the listener; literally it asks 'how would it be if you did …?'. Make the た-form and add らどうですか: 休んだらどうですか ('Why don't you take a rest?'). It is typically used when someone has a problem and you offer an idea. Among friends it shortens to 〜たらどう？ or just 〜たら？, and 〜たらいかがですか is the more polite version.",
+      "zhHant": "「〜たらどうですか」是向對方提出建議，字面意思是『如果你做…，怎麼樣？』。把動詞變成「た」形再加「らどうですか」，例如「休んだらどうですか」（要不要休息一下？）。常用在對方遇到問題、你提供一個辦法的時候。朋友之間可以縮短成「〜たらどう？」或只說「〜たら？」；「〜たらいかがですか」則更有禮貌。"
+    },
+    "notes": {
+      "en": "It suggests something for the listener to do alone; it is not an invitation to do something together, so for 'shall we …?' use 〜ませんか or 〜ましょう. It sounds lighter than 〜たほうがいい, which says what is right, but it can still sound a little like giving instructions to a superior, so use 〜たらいかがですか there. To suggest a thing rather than an action, use a noun: コーヒーはどうですか, not ✗ コーヒーたらどうですか.",
+      "zhHant": "這是建議對方自己去做，不是邀請對方一起做；要說『我們一起…吧』請用「〜ませんか」或「〜ましょう」。它比斷定『這樣才對』的「〜たほうがいい」輕鬆，但對長輩說仍可能有點像在指導對方，這時改用「〜たらいかがですか」。如果建議的是東西而不是動作，就用名詞：「コーヒーはどうですか」，不能說「コーヒーたらどうですか」。"
+    },
+    "keys": ["たらどう", "だらどう", "たらいかが", "だらいかが"],
+    "examples": [
+      {
+        "ja": "疲れた顔をしていますね。少し休んだらどうですか。",
+        "furigana": "{疲|つか}れた{顔|かお}をしていますね。{少|すこ}し{休|やす}んだらどうですか。",
+        "en": "You look tired. Why don't you rest for a bit?",
+        "zhHant": "你看起來很累，要不要休息一下？"
+      },
+      {
+        "ja": "わからないときは、先生に聞いたらどうですか。",
+        "furigana": "わからないときは、{先生|せんせい}に{聞|き}いたらどうですか。",
+        "en": "When you don't understand something, why not ask the teacher?",
+        "zhHant": "不懂的時候，去問老師怎麼樣？"
+      },
+      {
+        "ja": "「頭が痛いなあ。」「じゃあ、薬を飲んだらどう？」",
+        "furigana": "「{頭|あたま}が{痛|いた}いなあ。」「じゃあ、{薬|くすり}を{飲|の}んだらどう？」",
+        "en": "\"My head hurts.\" \"Then why don't you take some medicine?\"",
+        "zhHant": "「頭好痛喔。」「那吃個藥怎麼樣？」"
+      },
+      {
+        "ja": "部屋が暗いですね。電気をつけたらいかがですか。",
+        "furigana": "{部屋|へや}が{暗|くら}いですね。{電気|でんき}をつけたらいかがですか。",
+        "en": "It's dark in here. Why don't you turn on the light?",
+        "zhHant": "房間好暗喔，要不要開燈呢？"
+      }
+    ],
+    "similar": ["n4-g-022", "n4-g-024", "n5-g-031"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「最近よく眠れないんです。」「寝る前に、温かい牛乳を（　）らどうですか。」",
+        "furigana": "「{最近|さいきん}よく{眠|ねむ}れないんです。」「{寝|ね}る{前|まえ}に、{温|あたた}かい{牛乳|ぎゅうにゅう}を（　）らどうですか。」",
+        "options": ["{飲|の}む", "{飲|の}みた", "{飲|の}んだ", "{飲|の}んで"],
+        "answer": 2,
+        "en": "\"I haven't been sleeping well lately.\" \"Why don't you drink some warm milk before bed?\"",
+        "zhHant": "「我最近常常睡不好。」「睡前喝杯熱牛奶怎麼樣？」"
+      },
+      {
+        "kind": "form",
+        "ja": "「京都で安い旅館を探しているんです。」「京都に住んでいる友達に（　）どうですか。」",
+        "furigana": "「{京都|きょうと}で{安|やす}い{旅館|りょかん}を{探|さが}しているんです。」「{京都|きょうと}に{住|す}んでいる{友達|ともだち}に（　）どうですか。」",
+        "options": ["{聞|き}いて", "{聞|き}いたら", "{聞|き}いた", "{聞|き}かない"],
+        "answer": 1,
+        "en": "\"I'm looking for a cheap inn in Kyoto.\" \"Why don't you ask your friend who lives there?\"",
+        "zhHant": "「我在找京都便宜的旅館。」「問問住在京都的朋友怎麼樣？」"
+      },
+      {
+        "kind": "form",
+        "ja": "この料理、ちょっと味が薄いですね。塩を少し入れたら（　）。",
+        "furigana": "この{料理|りょうり}、ちょっと{味|あじ}が{薄|うす}いですね。{塩|しお}を{少|すこ}し{入|い}れたら（　）。",
+        "options": ["どうですか", "どうしましたか", "どこですか", "なんですか"],
+        "answer": 0,
+        "en": "This dish tastes a little bland. Why don't you add a bit of salt?",
+        "zhHant": "這道菜味道有點淡耶，加點鹽怎麼樣？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{寒|さむ}いなら、",
+        "pieces": ["{窓|まど}", "を", "{閉|し}めたら", "どう"],
+        "suffix": "ですか。",
+        "en": "If you're cold, why don't you close the window?",
+        "zhHant": "如果會冷，要不要把窗戶關起來？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-024",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "〜ばいい／〜たらいい",
+    "formation": "V条件形（〜ば）+ いい／Vた形 + ら + いい",
+    "meaning": {
+      "en": "should …; all you have to do is …",
+      "zhHant": "…就好了；只要…就行；該怎麼…才好"
+    },
+    "explanation": {
+      "en": "〜ばいい and 〜たらいい mean 'it will be fine if you …', so they are used to ask for and give instructions or advice. With a question word they ask what to do: どうすればいいですか／どうしたらいいですか ('What should I do?'), どこに出せばいいですか ('Where should I hand it in?'). In the answer, 〜ばいいです or 〜たらいいです tells the listener that this one step is all that is needed. The two are almost interchangeable; たら sounds a little more conversational.",
+      "zhHant": "「〜ばいい」和「〜たらいい」的意思是『只要…就好』，用來詢問或告訴對方該怎麼做。搭配疑問詞就是詢問做法，例如「どうすればいいですか／どうしたらいいですか」（該怎麼辦才好？）、「どこに出せばいいですか」（要交到哪裡？）。回答時說「〜ばいいです」或「〜たらいいです」，表示只要做這件事就可以了。兩者幾乎可以互換，「たら」比較口語。"
+    },
+    "notes": {
+      "en": "Compare 〜たほうがいい: ほうがいい recommends one choice over another, while ばいい／たらいい simply says what will do the job. To ask 'What should I do?' Chinese speakers often translate 怎麼辦 as ✗ どうしますか, but that asks about someone's plans; ask for advice with どうすればいいですか. Mind the ば-form: Group 1 verbs change the final u-sound to e + ば (行く → 行けば), Group 2 verbs drop る and add れば (見る → 見れば), and する → すれば, 来る → 来れば.",
+      "zhHant": "和「〜たほうがいい」比較：「ほうがいい」是在幾個選擇中推薦一個，「ばいい／たらいい」只是說明怎麼做就能解決。中文的『怎麼辦？』如果直接翻成「どうしますか」，意思會變成問對方打算怎麼做；請教別人時要說「どうすればいいですか」。也要注意「ば」形的變法：第一類動詞把詞尾的「う」段音改成「え」段音再加「ば」（「行く」→「行けば」），第二類動詞去掉「る」加「れば」（「見る」→「見れば」），「する」→「すれば」、「来る」→「来れば」。"
+    },
+    "keys": ["ばいい", "たらいい", "だらいい"],
+    "examples": [
+      {
+        "ja": "すみません、図書館へはどう行けばいいですか。",
+        "furigana": "すみません、{図書館|としょかん}へはどう{行|い}けばいいですか。",
+        "en": "Excuse me, how do I get to the library?",
+        "zhHant": "不好意思，請問圖書館要怎麼去？"
+      },
+      {
+        "ja": "この紙に名前を書けばいいですか。",
+        "furigana": "この{紙|かみ}に{名前|なまえ}を{書|か}けばいいですか。",
+        "en": "Do I just write my name on this sheet?",
+        "zhHant": "只要在這張紙上寫名字就可以了嗎？"
+      },
+      {
+        "ja": "困ったときは、いつでも私に電話したらいいですよ。",
+        "furigana": "{困|こま}ったときは、いつでも{私|わたし}に{電話|でんわ}したらいいですよ。",
+        "en": "Whenever you're in trouble, just give me a call.",
+        "zhHant": "有困難的時候，隨時打電話給我就好。"
+      },
+      {
+        "ja": "母の誕生日に、何をあげたらいいでしょうか。",
+        "furigana": "{母|はは}の{誕生日|たんじょうび}に、{何|なに}をあげたらいいでしょうか。",
+        "en": "What should I give my mother for her birthday?",
+        "zhHant": "媽媽生日時，我該送她什麼才好呢？"
+      }
+    ],
+    "similar": ["n4-g-022", "n4-g-023", "n4-g-016", "n4-g-017"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「この漢字の読み方がわかりません。」「辞書で（　）いいですよ。」",
+        "furigana": "「この{漢字|かんじ}の{読|よ}み{方|かた}がわかりません。」「{辞書|じしょ}で（　）いいですよ。」",
+        "options": ["{調|しら}べる", "{調|しら}べます", "{調|しら}べない", "{調|しら}べれば"],
+        "answer": 3,
+        "en": "\"I don't know how to read this kanji.\" \"You can just look it up in the dictionary.\"",
+        "zhHant": "「我不知道這個漢字怎麼唸。」「查字典就可以了。」"
+      },
+      {
+        "kind": "form",
+        "ja": "このレポートはどこに（　）いいですか。",
+        "furigana": "このレポートはどこに（　）いいですか。",
+        "options": ["{出|だ}すば", "{出|だ}せば", "{出|だ}しば", "{出|だ}さば"],
+        "answer": 1,
+        "en": "Where should I hand in this report?",
+        "zhHant": "這份報告要交到哪裡呢？"
+      },
+      {
+        "kind": "form",
+        "ja": "お金が足りないんです。どう（　）いいでしょうか。",
+        "furigana": "お{金|かね}が{足|た}りないんです。どう（　）いいでしょうか。",
+        "options": ["したら", "する", "しない", "した"],
+        "answer": 0,
+        "en": "I don't have enough money. What should I do?",
+        "zhHant": "我的錢不夠，該怎麼辦才好呢？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大阪|おおさか}へ{行|い}きたいんですが、",
+        "pieces": ["どの", "{電車|でんしゃ}に", "{乗|の}れば", "いい"],
+        "suffix": "ですか。",
+        "en": "I want to go to Osaka. Which train should I take?",
+        "zhHant": "我想去大阪，請問該搭哪一班電車？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-025",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "〜ばよかった",
+    "formation": "V条件形（〜ば）+ よかった（Vない形 → 〜なければ + よかった）",
+    "meaning": {
+      "en": "I should have …; I wish I had … (regret)",
+      "zhHant": "要是…就好了；早知道就…（後悔）"
+    },
+    "explanation": {
+      "en": "〜ばよかった looks back at the past with regret: もっと勉強すればよかった ('I should have studied more'). For something you wish you had not done, use the negative ば-form: 〜なければよかった ('I shouldn't have …'). 〜たらよかった means the same. In polite speech add です (〜ばよかったです); talking to yourself you just say 〜ばよかった, often with なあ.",
+      "zhHant": "「〜ばよかった」用來回顧過去並表示後悔：「もっと勉強すればよかった」（要是多讀點書就好了）。後悔做了某件事時，用否定的「ば」形：「〜なければよかった」（早知道就不要…）。「〜たらよかった」意思相同。禮貌的說法加「です」（「〜ばよかったです」），自言自語時直接說「〜ばよかった」，常加「なあ」。"
+    },
+    "notes": {
+      "en": "The verb before ばよかった is the opposite of what really happened: 行けばよかった means you did not go. The ば stays even though the meaning is past (✗ 行ったばよかった). Don't mix it up with 〜てよかった ('I'm glad I did'), which expresses the opposite feeling. Said about someone else, 〜ばよかったのに sounds like criticism ('you should have …'), so use it with care.",
+      "zhHant": "「ばよかった」前面的動作和事實相反：「行けばよかった」表示其實沒有去。雖然說的是過去，前面仍然用「ば」形，不能說「行ったばよかった」。不要和「〜てよかった」（幸好做了）搞混，兩者的心情正好相反。用在別人身上說「〜ばよかったのに」時，帶有責備的意思（你早該…），要小心使用。"
+    },
+    "keys": ["ばよかった", "たらよかった", "だらよかった"],
+    "examples": [
+      {
+        "ja": "もっと早く家を出ればよかったです。",
+        "furigana": "もっと{早|はや}く{家|いえ}を{出|で}ればよかったです。",
+        "en": "I should have left home earlier.",
+        "zhHant": "要是早一點出門就好了。"
+      },
+      {
+        "ja": "あんなにたくさん食べなければよかった。",
+        "furigana": "あんなにたくさん{食|た}べなければよかった。",
+        "en": "I shouldn't have eaten so much.",
+        "zhHant": "早知道就不要吃那麼多。"
+      },
+      {
+        "ja": "雨だ。傘を持ってくればよかった。",
+        "furigana": "{雨|あめ}だ。{傘|かさ}を{持|も}ってくればよかった。",
+        "en": "It's raining. I should have brought an umbrella.",
+        "zhHant": "下雨了，早知道就帶傘來。"
+      },
+      {
+        "ja": "「パーティー、楽しかったですよ。」「そうですか。私も行けばよかったです。」",
+        "furigana": "「パーティー、{楽|たの}しかったですよ。」「そうですか。{私|わたし}も{行|い}けばよかったです。」",
+        "en": "\"The party was fun.\" \"Really? I wish I had gone too.\"",
+        "zhHant": "「派對很好玩喔。」「是喔，早知道我也去了。」"
+      }
+    ],
+    "similar": ["n4-g-024", "n4-g-016", "n4-g-111"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試験の前に、もっと（　）よかったです。",
+        "furigana": "{試験|しけん}の{前|まえ}に、もっと（　）よかったです。",
+        "options": ["{勉強|べんきょう}した", "{勉強|べんきょう}しれば", "{勉強|べんきょう}すれば", "{勉強|べんきょう}する"],
+        "answer": 2,
+        "en": "I should have studied more before the exam.",
+        "zhHant": "考試前要是多讀點書就好了。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日の夜、お酒を（　）よかった。今朝は頭が痛い。",
+        "furigana": "{昨日|きのう}の{夜|よる}、お{酒|さけ}を（　）よかった。{今朝|けさ}は{頭|あたま}が{痛|いた}い。",
+        "options": ["{飲|の}まないば", "{飲|の}まなければ", "{飲|の}みなければ", "{飲|の}まなかったば"],
+        "answer": 1,
+        "en": "I shouldn't have drunk last night. My head hurts this morning.",
+        "zhHant": "早知道昨晚就不要喝酒，今天早上頭好痛。"
+      },
+      {
+        "kind": "form",
+        "ja": "「この本、昨日までもっと安かったんですよ。」「えっ、昨日（　）よかった。」",
+        "furigana": "「この{本|ほん}、{昨日|きのう}までもっと{安|やす}かったんですよ。」「えっ、{昨日|きのう}（　）よかった。」",
+        "options": ["{買|か}うば", "{買|か}いば", "{買|か}わば", "{買|か}えば"],
+        "answer": 3,
+        "en": "\"This book was cheaper until yesterday.\" \"What? I should have bought it yesterday.\"",
+        "zhHant": "「這本書到昨天為止都還比較便宜喔。」「什麼？早知道昨天就買了。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}、",
+        "pieces": ["あんな", "{映画|えいが}", "を", "{見|み}なければ"],
+        "suffix": "よかった。",
+        "en": "I wish I hadn't watched that movie yesterday.",
+        "zhHant": "早知道昨天就不要看那種電影。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-026",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "〜なさい",
+    "formation": "Vます形（ますを取る）+ なさい",
+    "meaning": {
+      "en": "do …! (an instruction from a parent or teacher)",
+      "zhHant": "（長輩對晚輩）…！；要…（指示、命令）"
+    },
+    "explanation": {
+      "en": "Replace ます with なさい to tell someone firmly to do something: 寝ます → 寝なさい ('Go to bed'). It is the voice of authority — parents to children, teachers to pupils — and it is also used in written instructions such as exam questions: 正しい答えを選びなさい ('Choose the correct answer'). It is firm but not rude.",
+      "zhHant": "把「ます」換成「なさい」，就是明確要求對方做某件事：「寝ます」→「寝なさい」（去睡覺）。這是有權威的一方說的話，例如父母對孩子、老師對學生；考題等書面指示也常用，例如「正しい答えを選びなさい」（請選出正確答案）。語氣堅定但不粗魯。"
+    },
+    "notes": {
+      "en": "Never use it to superiors, and adults rarely say it to other adults; to ask an equal or a superior, use 〜てください or 〜ていただけませんか. It attaches to the ます-stem only (✗ 寝るなさい) and has no negative form — to forbid something, a parent says 〜てはいけません or 〜ないで. Everyday greetings such as おやすみなさい and おかえりなさい come from this form.",
+      "zhHant": "絕對不要對長輩或上司使用，大人之間也很少說；請同輩或長輩做事要用「〜てください」或「〜ていただけませんか」。「なさい」只能接在「ます」形後面（✗「寝るなさい」），而且沒有否定形，父母要禁止孩子時會說「〜てはいけません」或「〜ないで」。常見的問候語「おやすみなさい」「おかえりなさい」也是由這個形式來的。"
+    },
+    "keys": ["なさい"],
+    "examples": [
+      {
+        "ja": "もう九時ですよ。早く寝なさい。",
+        "furigana": "もう{九時|くじ}ですよ。{早|はや}く{寝|ね}なさい。",
+        "en": "It's already nine o'clock. Go to bed now.",
+        "zhHant": "已經九點了，快去睡覺。"
+      },
+      {
+        "ja": "次の文章を読んで、質問に答えなさい。",
+        "furigana": "{次|つぎ}の{文章|ぶんしょう}を{読|よ}んで、{質問|しつもん}に{答|こた}えなさい。",
+        "en": "Read the following passage and answer the questions.",
+        "zhHant": "請閱讀下面的文章，並回答問題。"
+      },
+      {
+        "ja": "遊ぶ前に、宿題をしなさい。",
+        "furigana": "{遊|あそ}ぶ{前|まえ}に、{宿題|しゅくだい}をしなさい。",
+        "en": "Do your homework before you play.",
+        "zhHant": "玩之前先寫功課。"
+      },
+      {
+        "ja": "もうテレビを消して、お風呂に入りなさい。",
+        "furigana": "もうテレビを{消|け}して、お{風呂|ふろ}に{入|はい}りなさい。",
+        "en": "Turn off the TV now and get in the bath.",
+        "zhHant": "好了，把電視關掉，快去洗澡。"
+      }
+    ],
+    "similar": ["n4-g-027", "n4-g-028", "n5-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "早く（　）なさい。学校に遅れますよ。",
+        "furigana": "{早|はや}く（　）なさい。{学校|がっこう}に{遅|おく}れますよ。",
+        "options": ["{起|お}きる", "{起|お}きない", "{起|お}きた", "{起|お}き"],
+        "answer": 3,
+        "en": "Get up now. You'll be late for school.",
+        "zhHant": "快起床！上學要遲到了。"
+      },
+      {
+        "kind": "form",
+        "ja": "先生の話をよく（　）なさい。",
+        "furigana": "{先生|せんせい}の{話|はなし}をよく（　）なさい。",
+        "options": ["{聞|き}く", "{聞|き}き", "{聞|き}け", "{聞|き}かない"],
+        "answer": 1,
+        "en": "Listen carefully to what your teacher says.",
+        "zhHant": "要好好聽老師說話。"
+      },
+      {
+        "kind": "form",
+        "ja": "正しい答えを一つ（　）。",
+        "furigana": "{正|ただ}しい{答|こた}えを{一|ひと}つ（　）。",
+        "options": ["{選|えら}びなさい", "{選|えら}ぶなさい", "{選|えら}ばなさい", "{選|えら}べなさい"],
+        "answer": 0,
+        "en": "Choose one correct answer.",
+        "zhHant": "請選出一個正確答案。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{暗|くら}くなる",
+        "pieces": ["{前|まえ}に", "うち", "へ", "{帰|かえ}り"],
+        "suffix": "なさい。",
+        "en": "Come home before it gets dark.",
+        "zhHant": "天黑之前要回家。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-027",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "命令形",
+    "formation": "五段動詞：う段 → え段（書く→書け、待つ→待て）／一段動詞：〜る → 〜ろ（食べる→食べろ）／する→しろ、来る→来い（こい）",
+    "meaning": {
+      "en": "imperative: do …! (a blunt order)",
+      "zhHant": "命令形：給我…！；…！（強硬的命令）"
+    },
+    "explanation": {
+      "en": "The imperative form gives a blunt, direct order. Group 1 verbs change the final u-sound to the e-sound (書く → 書け, 待つ → 待て, 頑張る → 頑張れ); Group 2 verbs change る to ろ (食べる → 食べろ, 逃げる → 逃げろ); the irregular verbs are する → しろ and 来る → 来い (こい). You hear it in emergencies, when cheering at sports (頑張れ！), on road signs (止まれ), from coaches, and between close male friends.",
+      "zhHant": "命令形是直接而強硬的命令。第一類動詞把詞尾的「う」段音改成「え」段音（「書く」→「書け」、「待つ」→「待て」、「頑張る」→「頑張れ」）；第二類動詞把「る」改成「ろ」（「食べる」→「食べろ」、「逃げる」→「逃げろ」）；不規則動詞是「する」→「しろ」、「来る」→「来い」（唸作「こい」）。常出現在緊急狀況、運動比賽加油（「頑張れ！」）、交通標誌（「止まれ」）、教練的口令，以及男性好友之間。"
+    },
+    "notes": {
+      "en": "In English 'Sit down!' is just a plain instruction, but the Japanese imperative sounds rough and even angry, so learners mainly need to recognise it and should say 〜てください (or, as a parent, 〜なさい) themselves. Watch out for Group 1 verbs ending in る: 帰る → 帰れ, not ✗ 帰ろ (帰ろう is the volitional 'let's go home'). くれる is irregular: its imperative is くれ, as in ちょっと待ってくれ.",
+      "zhHant": "英文的祈使句（例如『坐下！』）只是普通的指示，日文的命令形卻聽起來粗魯，甚至像在生氣，所以學習者主要是聽得懂就好，自己說話時請用「〜てください」（父母對孩子則用「〜なさい」）。注意以「る」結尾的第一類動詞：「帰る」→「帰れ」，不是「帰ろ」（「帰ろう」是意向形『回家吧』）。「くれる」是例外，命令形是「くれ」，例如「ちょっと待ってくれ」。"
+    },
+    "keys": ["[一-龯]+[ぁ-ん]?[えけげせてねべめれろ](?=[！。」])", "来い"],
+    "examples": [
+      {
+        "ja": "頑張れ！あと少しだ！",
+        "furigana": "{頑張|がんば}れ！あと{少|すこ}しだ！",
+        "en": "Come on! Just a little more!",
+        "zhHant": "加油！只差一點了！"
+      },
+      {
+        "ja": "危ない！早く逃げろ！",
+        "furigana": "{危|あぶ}ない！{早|はや}く{逃|に}げろ！",
+        "en": "Look out! Run, quick!",
+        "zhHant": "危險！快逃！"
+      },
+      {
+        "ja": "父は「早く来い」と言いました。",
+        "furigana": "{父|ちち}は「{早|はや}く{来|こ}い」と{言|い}いました。",
+        "en": "My father said, \"Come here, quick!\"",
+        "zhHant": "爸爸說：「快過來！」"
+      },
+      {
+        "ja": "おい、待て。財布を忘れているよ。",
+        "furigana": "おい、{待|ま}て。{財布|さいふ}を{忘|わす}れているよ。",
+        "en": "Hey, wait! You're forgetting your wallet.",
+        "zhHant": "喂，等一下！你忘了錢包。"
+      }
+    ],
+    "similar": ["n4-g-026", "n4-g-028", "n4-g-008"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "危ない！そこで（　）！",
+        "furigana": "{危|あぶ}ない！そこで（　）！",
+        "options": ["{止|と}まりろ", "{止|と}まれ", "{止|と}まら", "{止|と}まるろ"],
+        "answer": 1,
+        "en": "Look out! Stop right there!",
+        "zhHant": "危險！在那裡停下來！"
+      },
+      {
+        "kind": "form",
+        "ja": "火事だ！早く外に（　）！",
+        "furigana": "{火事|かじ}だ！{早|はや}く{外|そと}に（　）！",
+        "options": ["{出|で}ろ", "{出|で}れ", "{出|で}け", "{出|で}るろ"],
+        "answer": 0,
+        "en": "Fire! Get outside, quick!",
+        "zhHant": "失火了！快到外面去！"
+      },
+      {
+        "kind": "form",
+        "ja": "うるさい！静かに（　）！",
+        "furigana": "うるさい！{静|しず}かに（　）！",
+        "options": ["せろ", "すれ", "しろ", "しれ"],
+        "answer": 2,
+        "en": "You're too noisy! Be quiet!",
+        "zhHant": "吵死了！安靜一點！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{弟|おとうと}に「",
+        "pieces": ["{自分|じぶん}の", "{部屋|へや}", "を", "{片付|かたづ}けろ"],
+        "suffix": "」と{言|い}いました。",
+        "en": "My father told my little brother, \"Clean up your room!\"",
+        "zhHant": "爸爸對弟弟說：「把你自己的房間整理好！」"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-028",
+    "level": "N4",
+    "lesson": 4,
+    "pattern": "禁止形（〜な）",
+    "formation": "V辞書形 + な（する→するな、来る→来るな）",
+    "meaning": {
+      "en": "don't …! (a blunt prohibition)",
+      "zhHant": "不准…！；別…！（強硬的禁止）"
+    },
+    "explanation": {
+      "en": "Adding な to the dictionary form makes a blunt prohibition: 触る → 触るな ('Don't touch!'). It works the same way for every verb, including する → するな and 来る → 来るな (くるな). Like the imperative, it is used in emergencies, on warning signs, by coaches and between close friends, and it often appears when quoting what someone shouted.",
+      "zhHant": "在動詞辭書形後面加上「な」，就是強硬的禁止：「触る」→「触るな」（不准碰！）。所有動詞的變法都一樣，「する」→「するな」、「来る」→「来るな」（唸作「くるな」）。和命令形一樣，常用在緊急狀況、警告標示、教練的指示和好友之間，也常出現在引用別人喊的話裡。"
+    },
+    "notes": {
+      "en": "It is as rough as the imperative; in polite speech say 〜ないでください. な follows the plain dictionary form only — not the ます-form or the ない-form (✗ 触りますな, ✗ 触らないな). Don't confuse it with 〜なさい (an order to do something) or with the sentence-final な(あ) that expresses feeling, as in いいなあ ('I'm so jealous'); the prohibitive な always comes straight after a verb and is said short and sharp.",
+      "zhHant": "語氣和命令形一樣粗魯，禮貌的說法是「〜ないでください」。「な」只能接在辭書形後面，不能接「ます」形或「ない」形（✗「触りますな」、✗「触らないな」）。不要和要求對方做某事的「〜なさい」搞混，也不要和表達感嘆的句尾「な（あ）」混淆，例如「いいなあ」（真羨慕）；表示禁止的「な」一定緊接在動詞後面，而且說得短促有力。"
+    },
+    "keys": ["[うくぐすつぬぶむる]な(?=[！。」])"],
+    "examples": [
+      {
+        "ja": "危ないから、窓から手を出すな。",
+        "furigana": "{危|あぶ}ないから、{窓|まど}から{手|て}を{出|だ}すな。",
+        "en": "It's dangerous, so don't stick your hand out of the window.",
+        "zhHant": "很危險，手不要伸出窗外！"
+      },
+      {
+        "ja": "試合の前に、先輩が「負けるな」と言いました。",
+        "furigana": "{試合|しあい}の{前|まえ}に、{先輩|せんぱい}が「{負|ま}けるな」と{言|い}いました。",
+        "en": "Before the match, my senior said, \"Don't lose!\"",
+        "zhHant": "比賽前，學長對我說：「不准輸！」"
+      },
+      {
+        "ja": "このことは、だれにも言うな。",
+        "furigana": "このことは、だれにも{言|い}うな。",
+        "en": "Don't tell anyone about this.",
+        "zhHant": "這件事不准跟任何人說。"
+      },
+      {
+        "ja": "もう泣くな。大丈夫だから。",
+        "furigana": "もう{泣|な}くな。{大丈夫|だいじょうぶ}だから。",
+        "en": "Stop crying. It's going to be OK.",
+        "zhHant": "別再哭了，沒事的。"
+      }
+    ],
+    "similar": ["n4-g-027", "n5-g-044", "n5-g-042"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "危ないから、その犬に（　）な。",
+        "furigana": "{危|あぶ}ないから、その{犬|いぬ}に（　）な。",
+        "options": ["{触|さわ}ら", "{触|さわ}る", "{触|さわ}ろ", "{触|さわ}れ"],
+        "answer": 1,
+        "en": "It's dangerous, so don't touch that dog.",
+        "zhHant": "很危險，不准摸那隻狗！"
+      },
+      {
+        "kind": "form",
+        "ja": "テストのとき、となりの人の答えを（　）な。",
+        "furigana": "テストのとき、となりの{人|ひと}の{答|こた}えを（　）な。",
+        "options": ["{見|み}ろ", "{見|み}よ", "{見|み}る", "{見|み}れ"],
+        "answer": 2,
+        "en": "During the test, don't look at the answers of the person next to you.",
+        "zhHant": "考試時不准看旁邊同學的答案。"
+      },
+      {
+        "kind": "form",
+        "ja": "電車の中で（　）な。",
+        "furigana": "{電車|でんしゃ}の{中|なか}で（　）な。",
+        "options": ["{騒|さわ}ぐ", "{騒|さわ}げ", "{騒|さわ}が", "{騒|さわ}ご"],
+        "answer": 0,
+        "en": "Don't make a racket on the train.",
+        "zhHant": "不准在電車上吵鬧！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{危|あぶ}ないから、",
+        "pieces": ["{高|たか}い", "{木|き}", "に", "{登|のぼ}るな"],
+        "suffix": "。",
+        "en": "It's dangerous, so don't climb tall trees.",
+        "zhHant": "很危險，不准爬高高的樹！"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "n4-ls-018",
+    "format": "utterance",
+    "title": { "en": "Leaving a message", "zhHant": "請人轉達" },
+    "setup": "{会社|かいしゃ}に{電話|でんわ}をかけましたが、{田中|たなか}さんはいませんでした。{田中|たなか}さんから、あとで{電話|でんわ}がほしいです。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "では、また{明日|あした}お{電話|でんわ}します。",
+      "お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか。",
+      "{田中|たなか}さんに{電話|でんわ}をかけてみてください。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "You called a company, but Tanaka-san was not there. You want Tanaka-san to call you later. What do you say?\n1. Then I'll call again tomorrow.\n2. When he comes back, could you tell him to please call me?\n3. Please try calling Tanaka-san.",
+      "zhHant": "你打電話到一家公司，但田中先生不在。你希望田中先生之後打電話給你。這時候要說什麼？\n1. 那我明天再打來。\n2. 等他回來，可以請您轉告他打電話給我嗎？\n3. 請你打電話給田中先生看看。"
+    },
+    "explain": {
+      "en": "You want Tanaka-san to call you, so you ask the person on the phone to pass on a message: お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか. Option 1 means you will call again yourself, and option 3 asks the person you are talking to to call Tanaka-san. Neither gets you a call from Tanaka-san.",
+      "zhHant": "你希望田中先生打給你，所以要請接電話的人轉告：「お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか」。選項1是自己明天再打過去；選項3是請接電話的人打給田中先生。兩個都不會讓田中先生打電話給你。"
+    }
+  },
+  {
+    "id": "n4-ls-019",
+    "format": "utterance",
+    "title": { "en": "Trying something on", "zhHant": "試穿衣服" },
+    "setup": "{店|みせ}でセーターを{見|み}ています。{買|か}う{前|まえ}に、{着|き}てみたいです。{店|みせ}の{人|ひと}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "これ、{着|き}てみてもいいですか。",
+      "これ、{着|き}てみたらどうですか。",
+      "これ、{着|き}てくださいませんか。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "You are looking at a sweater in a shop. You want to try it on before you buy it. What do you say to the shop assistant?\n1. May I try this on?\n2. Why don't you try this on?\n3. Would you put this on for me?",
+      "zhHant": "你在店裡看毛衣，買之前想先試穿。這時候要對店員說什麼？\n1. 這件可以試穿嗎？\n2. 你要不要穿穿看這件？\n3. 可以請你穿上這件嗎？"
+    },
+    "explain": {
+      "en": "〜てみてもいいですか asks permission to try something: {着|き}てみてもいいですか (may I try it on?). {着|き}てみたらどうですか is advice for the other person to try it, and {着|き}てくださいませんか asks the shop assistant to wear it.",
+      "zhHant": "「〜てみてもいいですか」是徵求同意，想試試看某件事：「{着|き}てみてもいいですか」（可以試穿嗎）。「{着|き}てみたらどうですか」是建議對方試穿；「{着|き}てくださいませんか」是請店員自己穿上。"
+    }
+  },
+  {
+    "id": "n4-ls-020",
+    "format": "utterance",
+    "title": { "en": "Arriving late", "zhHant": "晚到了" },
+    "setup": "{会社|かいしゃ}の{先輩|せんぱい}と{駅|えき}で{会|あ}う{約束|やくそく}をしました。でも、{二十分|にじゅっぷん}{遅|おく}れて{着|つ}きました。{先輩|せんぱい}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "お{待|ま}ちください。",
+      "お{待|ま}ちしていました。",
+      "お{待|ま}たせしました。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "You arranged to meet a senior colleague at the station. But you arrived twenty minutes late. What do you say to your colleague?\n1. Please wait.\n2. I've been waiting for you.\n3. Sorry to have kept you waiting.",
+      "zhHant": "你和公司的前輩約好在車站見面，但你晚了20分鐘才到。這時候要對前輩說什麼？\n1. 請稍等。\n2. 我一直在等您。\n3. 讓您久等了。"
+    },
+    "explain": {
+      "en": "When you arrive after someone has been waiting for you, you say お{待|ま}たせしました (sorry to have kept you waiting). お{待|ま}ちください asks someone to wait, and お{待|ま}ちしていました is what the person who has been waiting says.",
+      "zhHant": "讓對方等了以後才抵達時，要說「お{待|ま}たせしました」（讓您久等了）。「お{待|ま}ちください」是請對方等；「お{待|ま}ちしていました」是一直在等的那個人說的話。"
+    }
+  },
+  {
+    "id": "n4-ls-021",
+    "format": "utterance",
+    "title": { "en": "Offering to help", "zhHant": "主動幫忙" },
+    "setup": "{先生|せんせい}が{重|おも}そうな{荷物|にもつ}を{持|も}っています。{手伝|てつだ}いたいです。{先生|せんせい}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "お{持|も}ちになりますか。",
+      "お{持|も}ちしましょうか。",
+      "{持|も}っていただけませんか。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "Your teacher is carrying some luggage that looks heavy. You want to help. What do you say to your teacher?\n1. Will you carry it?\n2. Shall I carry it for you?\n3. Could you carry it for me?",
+      "zhHant": "老師拿著看起來很重的行李。你想幫忙。這時候要對老師說什麼？\n1. 您要拿嗎？\n2. 我來幫您拿吧？\n3. 可以請您幫我拿嗎？"
+    },
+    "explain": {
+      "en": "お〜する is humble language for something you do for a superior, so お{持|も}ちしましょうか politely offers to carry it. お{持|も}ちになりますか is honorific language about the teacher's own action (will you carry it?), and {持|も}っていただけませんか asks the teacher to carry something for you.",
+      "zhHant": "「お〜する」是為長輩做事時用的謙讓語，「お{持|も}ちしましょうか」是禮貌地表示要幫忙拿。「お{持|も}ちになりますか」是用尊敬語問老師自己要不要拿；「{持|も}っていただけませんか」則是請老師幫你拿。"
+    }
+  },
+  {
+    "id": "n4-ls-022",
+    "format": "utterance",
+    "title": { "en": "Asking to leave early", "zhHant": "想提早下班" },
+    "setup": "{会社|かいしゃ}で{頭|あたま}が{痛|いた}くなったので、{早|はや}く{帰|かえ}りたいです。{課長|かちょう}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "すみません、{今日|きょう}は{早|はや}く{帰|かえ}ってもらえませんか。",
+      "{課長|かちょう}、{今日|きょう}は{早|はや}く{帰|かえ}ったほうがいいですよ。",
+      "すみません、{今日|きょう}は{早|はや}く{帰|かえ}らせていただけませんか。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "You got a headache at work, so you want to go home early. What do you say to your section manager?\n1. Excuse me, could you go home early today?\n2. You'd better go home early today.\n3. Excuse me, could you let me go home early today?",
+      "zhHant": "你在公司頭痛了起來，想早點回家。這時候要對課長說什麼？\n1. 不好意思，今天可以請您早點回去嗎？\n2. 課長，您今天最好早點回去喔。\n3. 不好意思，今天可以讓我早點回去嗎？"
+    },
+    "explain": {
+      "en": "〜させていただけませんか politely asks for permission to do something yourself: {帰|かえ}らせていただけませんか (could you let me go home?). {帰|かえ}ってもらえませんか asks the manager to go home, and {帰|かえ}ったほうがいいですよ is advice to the manager.",
+      "zhHant": "「〜させていただけませんか」是禮貌地請求讓自己做某件事：「{帰|かえ}らせていただけませんか」（可以讓我回去嗎）。「{帰|かえ}ってもらえませんか」是請課長回去；「{帰|かえ}ったほうがいいですよ」是給課長的建議。"
+    }
+  },
+  {
+    "id": "n4-ls-023",
+    "format": "utterance",
+    "title": { "en": "A colleague who is unwell", "zhHant": "身體不舒服的同事" },
+    "setup": "{会社|かいしゃ}の{人|ひと}が、かぜをひいて、{早|はや}く{帰|かえ}ります。その{人|ひと}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "お{大事|だいじ}に。",
+      "お{元気|げんき}で。",
+      "お{邪魔|じゃま}しました。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "A colleague has caught a cold and is going home early. What do you say to that person?\n1. Take care of yourself. (said to someone who is ill)\n2. All the best. (said when you won't meet for a long time)\n3. Thank you for having me. (said when leaving someone's home)",
+      "zhHant": "公司的同事感冒了，要提早回家。這時候要對他說什麼？\n1. 請多保重身體。\n2. 祝你一切順利。（很久不會見面時說的話）\n3. 打擾了。（離開別人家時說的話）"
+    },
+    "explain": {
+      "en": "お{大事|だいじ}に is what you say to someone who is ill or hurt. お{元気|げんき}で is a goodbye to someone you will not see for a long time, and お{邪魔|じゃま}しました is said by a guest leaving someone's home.",
+      "zhHant": "對生病或受傷的人要說「お{大事|だいじ}に」（請保重身體）。「お{元気|げんき}で」是和很久不會再見的人道別；「お{邪魔|じゃま}しました」是客人離開別人家時說的話。"
+    }
+  }
+]

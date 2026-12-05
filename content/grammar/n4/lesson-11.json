@@ -1,0 +1,540 @@
+[
+  {
+    "id": "n4-g-072",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "疑問詞＋〜か",
+    "formation": "疑問詞 … 普通形 + か（N・な形容詞は「だ」なしで接続）+ わかる／知る／教える など",
+    "meaning": { "en": "(know / tell / ask) what, where, when …: an embedded question", "zhHant": "（知道／告訴／問）什麼、哪裡、什麼時候…（間接疑問）" },
+    "explanation": {
+      "en": "To put a question with a question word inside a longer sentence, say the question in plain form and add か: 何時に始まるか, だれが来るか, どこにあるか. Then follow it with a verb such as わかる, 知る, 覚える, 教える, 聞く, 調べる or 決める. With nouns and な-adjectives, drop だ before か: 何曜日か, どんな人か.",
+      "zhHant": "想把含有疑問詞的問題放進一個較長的句子裡時，把問題改成普通形，再加上「か」，例如「何時に始まるか」「だれが来るか」「どこにあるか」。後面接「わかる」「知る」「覚える」「教える」「聞く」「調べる」「決める」等動詞。名詞和「な」形容詞要拿掉「だ」再接「か」，例如「何曜日か」「どんな人か」。"
+    },
+    "notes": {
+      "en": "The question inside must be in plain form (✗ どこに住んでいますか知りません → どこに住んでいるか知りません). English changes the word order ('where he lives'), but Japanese keeps the order and just adds か. Chinese can drop a question into a sentence as it is, so learners often forget the か (✗ 何を買った覚えていません → 何を買ったか覚えていません); for a yes/no question with no question word, use かどうか.",
+      "zhHant": "放進句子裡的問題要用普通形：「どこに住んでいますか知りません」是錯的，要說「どこに住んでいるか知りません」。中文可以直接把問句放進句子裡（我不知道他住哪裡），所以很多人會漏掉「か」：「何を買った覚えていません」是錯的，要說「何を買ったか覚えていません」。如果是沒有疑問詞的是非問題，就要用「かどうか」。"
+    },
+    "keys": ["(何|だれ|どこ|いつ|どう|どんな|どれ|どの|いくら|いくつ)[^、。]*?か"],
+    "examples": [
+      {
+        "ja": "会議が何時に始まるか、知っていますか。",
+        "furigana": "{会議|かいぎ}が{何時|なんじ}に{始|はじ}まるか、{知|し}っていますか。",
+        "en": "Do you know what time the meeting starts?",
+        "zhHant": "你知道會議幾點開始嗎？"
+      },
+      {
+        "ja": "どのバスに乗ればいいか、わかりません。",
+        "furigana": "どのバスに{乗|の}ればいいか、わかりません。",
+        "en": "I don't know which bus I should take.",
+        "zhHant": "我不知道該搭哪一班公車。"
+      },
+      {
+        "ja": "誕生日に何がほしいか、教えてください。",
+        "furigana": "{誕生日|たんじょうび}に{何|なに}がほしいか、{教|おし}えてください。",
+        "en": "Please tell me what you want for your birthday.",
+        "zhHant": "請告訴我你生日想要什麼。"
+      },
+      {
+        "ja": "昨日どこに財布を置いたか、全然覚えていません。",
+        "furigana": "{昨日|きのう}どこに{財布|さいふ}を{置|お}いたか、{全然|ぜんぜん}{覚|おぼ}えていません。",
+        "en": "I have no memory at all of where I put my wallet yesterday.",
+        "zhHant": "我完全不記得昨天把錢包放在哪裡了。"
+      }
+    ],
+    "similar": ["n4-g-073", "n5-g-076", "n5-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "パーティーにだれが（　）か、まだわかりません。",
+        "furigana": "パーティーにだれが（　）か、まだわかりません。",
+        "options": ["{来|き}ます", "{来|く}る", "{来|き}て", "{来|こ}よう"],
+        "answer": 1,
+        "en": "We don't know yet who's coming to the party.",
+        "zhHant": "還不知道誰會來參加派對。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この漢字はどう読む（　）、先生に聞きました。",
+        "furigana": "この{漢字|かんじ}はどう{読|よ}む（　）、{先生|せんせい}に{聞|き}きました。",
+        "options": ["を", "が", "に", "か"],
+        "answer": 3,
+        "en": "I asked the teacher how to read this kanji.",
+        "zhHant": "我問了老師這個漢字怎麼唸。"
+      },
+      {
+        "kind": "form",
+        "ja": "駅まで（　）かかるか、調べてみます。",
+        "furigana": "{駅|えき}まで（　）かかるか、{調|しら}べてみます。",
+        "options": ["どのくらい", "どれ", "どなた", "どちらの"],
+        "answer": 0,
+        "en": "I'll check how long it takes to get to the station.",
+        "zhHant": "我查查看到車站要多久。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{妹|いもうと}の{誕生日|たんじょうび}に",
+        "pieces": ["{何|なに}を", "あげたら", "いい", "か"],
+        "suffix": "わかりません。",
+        "en": "I don't know what I should give my little sister for her birthday.",
+        "zhHant": "我不知道妹妹生日該送她什麼。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-073",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜かどうか",
+    "formation": "普通形 + かどうか（N・な形容詞は「だ」なしで接続）",
+    "meaning": { "en": "whether (or not)", "zhHant": "是否…；會不會…、是不是…" },
+    "explanation": {
+      "en": "かどうか turns a yes/no question into part of a sentence: 明日晴れるかどうか means 'whether it will be sunny tomorrow'. Put it after the plain form, and drop だ after nouns and な-adjectives (本当かどうか, 便利かどうか). It is usually followed by わかる, 知る, 聞く, 調べる, 決める, 覚える or 〜てみる.",
+      "zhHant": "「かどうか」把一個是非問題變成句子的一部分，例如「明日晴れるかどうか」（明天會不會放晴）。前面接普通形，名詞和「な」形容詞要拿掉「だ」，例如「本当かどうか」「便利かどうか」。後面常接「わかる」「知る」「聞く」「調べる」「決める」「覚える」或「〜てみる」。"
+    },
+    "notes": {
+      "en": "Never combine it with a question word: ✗ 何を買うかどうか → 何を買うか. English uses 'if' here too, but this is not the conditional 'if', so don't reach for たら or ば ('I don't know if he'll come' is 来るかどうかわかりません). Chinese simply embeds 會不會／是不是, but Japanese needs かどうか at the end of the clause; in casual speech you may also hear 行くか行かないか.",
+      "zhHant": "有疑問詞時不能用「かどうか」：「何を買うかどうか」是錯的，要說「何を買うか」。中文用『會不會』『是不是』這種正反問句就能直接放進句子裡，日文則要在子句最後加上「かどうか」；口語中也常說成「行くか行かないか」。另外，英文的 if 在這裡不是條件，所以不要用「たら」「ば」，『不知道他會不會來』要說「来るかどうかわかりません」。"
+    },
+    "keys": ["かどうか"],
+    "examples": [
+      {
+        "ja": "明日のパーティーに行けるかどうか、まだわかりません。",
+        "furigana": "{明日|あした}のパーティーに{行|い}けるかどうか、まだわかりません。",
+        "en": "I don't know yet whether I can go to tomorrow's party.",
+        "zhHant": "我還不知道能不能去明天的派對。"
+      },
+      {
+        "ja": "この店がおいしいかどうか、友だちに聞いてみました。",
+        "furigana": "この{店|みせ}がおいしいかどうか、{友|とも}だちに{聞|き}いてみました。",
+        "en": "I asked a friend whether this restaurant is any good.",
+        "zhHant": "我問了朋友這家店好不好吃。"
+      },
+      {
+        "ja": "その話が本当かどうか、知っていますか。",
+        "furigana": "その{話|はなし}が{本当|ほんとう}かどうか、{知|し}っていますか。",
+        "en": "Do you know whether that story is true?",
+        "zhHant": "你知道那件事是不是真的嗎？"
+      },
+      {
+        "ja": "出かける前に窓を閉めたかどうか、覚えていません。",
+        "furigana": "{出|で}かける{前|まえ}に{窓|まど}を{閉|し}めたかどうか、{覚|おぼ}えていません。",
+        "en": "I don't remember whether I closed the window before I went out.",
+        "zhHant": "我不記得出門前有沒有關窗。"
+      }
+    ],
+    "similar": ["n4-g-072", "n5-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この服が私に（　）かどうか、着てみます。",
+        "furigana": "この{服|ふく}が{私|わたし}に（　）かどうか、{着|き}てみます。",
+        "options": ["{合|あ}います", "{合|あ}う", "{合|あ}って", "{合|あ}わ"],
+        "answer": 1,
+        "en": "I'll try these clothes on to see whether they suit me.",
+        "zhHant": "我試穿看看這件衣服適不適合我。"
+      },
+      {
+        "kind": "form",
+        "ja": "その答えが（　）かどうか、先生に聞いてください。",
+        "furigana": "その{答|こた}えが（　）かどうか、{先生|せんせい}に{聞|き}いてください。",
+        "options": ["{正|ただ}しく", "{正|ただ}しいだ", "{正|ただ}しくて", "{正|ただ}しい"],
+        "answer": 3,
+        "en": "Please ask the teacher whether that answer is correct.",
+        "zhHant": "請問問老師那個答案對不對。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日雨が降る（　）、天気予報を見てください。",
+        "furigana": "{明日|あした}{雨|あめ}が{降|ふ}る（　）、{天気予報|てんきよほう}を{見|み}てください。",
+        "options": ["かどうか", "だろう", "のに", "かもしれない"],
+        "answer": 0,
+        "en": "Please check the weather forecast to see whether it will rain tomorrow.",
+        "zhHant": "請看一下天氣預報，看明天會不會下雨。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}で",
+        "pieces": ["{写真|しゃしん}を", "{撮|と}って", "も", "いいかどうか"],
+        "suffix": "{聞|き}いてみましょう。",
+        "en": "Let's ask whether we're allowed to take photos in this shop.",
+        "zhHant": "我們問問看這家店可不可以拍照吧。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-074",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜という〜",
+    "formation": "N（名前）+ という + N",
+    "meaning": { "en": "called …; named …", "zhHant": "叫做…的…；名叫…的…" },
+    "explanation": {
+      "en": "N1 という N2 introduces a name the listener may not know: 「みどり」という店 means 'a shop called Midori'. N1 is the name, and N2 is the kind of thing it is (人, 店, 町, 本, 料理, 花). To ask what something is called, say 何という N ですか.",
+      "zhHant": "「N1 という N2」用來介紹對方可能不知道的名稱，例如「みどりという店」（一家名叫「みどり」的店）。N1 是名稱，N2 是它所屬的種類，例如「人」「店」「町」「本」「料理」「花」。想問某樣東西叫什麼名字時，可以說「何という N ですか」。"
+    },
+    "notes": {
+      "en": "Use it when the name is new to the listener; for well-known people and places just say the name. Watch the order: the name comes first and the category last, the reverse of English 'a shop called Midori' but the same as Chinese 『叫做…的店』; in casual speech という often becomes っていう (田中っていう人). Don't confuse it with と言う 'say' (先生が明日休むと言いました).",
+      "zhHant": "名稱是對方第一次聽到時才用；大家都知道的人或地方直接說名字就好。語序是名稱在前、種類在後，和中文的『叫做…的店』一樣，但和英文的 a shop called … 相反；口語中「という」常說成「っていう」（「田中っていう人」）。另外，它和表示『說』的「と言う」（「先生が明日休むと言いました」）不同。"
+    },
+    "keys": ["という", "っていう"],
+    "examples": [
+      {
+        "ja": "駅の前に「みどり」という喫茶店があります。",
+        "furigana": "{駅|えき}の{前|まえ}に「みどり」という{喫茶店|きっさてん}があります。",
+        "en": "There's a café called Midori in front of the station.",
+        "zhHant": "車站前有一家叫做『綠』的咖啡廳。"
+      },
+      {
+        "ja": "昨日、田中さんという人から電話がありました。",
+        "furigana": "{昨日|きのう}、{田中|たなか}さんという{人|ひと}から{電話|でんわ}がありました。",
+        "en": "Yesterday I got a phone call from someone called Tanaka.",
+        "zhHant": "昨天有一位叫田中的人打電話來。"
+      },
+      {
+        "ja": "これは何という料理ですか。",
+        "furigana": "これは{何|なん}という{料理|りょうり}ですか。",
+        "en": "What is this dish called?",
+        "zhHant": "這道菜叫什麼名字？"
+      },
+      {
+        "ja": "私は森川という小さな町で生まれました。",
+        "furigana": "{私|わたし}は{森川|もりかわ}という{小|ちい}さな{町|まち}で{生|う}まれました。",
+        "en": "I was born in a small town called Morikawa.",
+        "zhHant": "我出生在一個叫做森川的小鎮。"
+      }
+    ],
+    "similar": ["n4-g-075", "n5-g-058"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "これは「おでん」（　）冬の料理です。",
+        "furigana": "これは「おでん」（　）{冬|ふゆ}の{料理|りょうり}です。",
+        "options": ["と", "を", "という", "に"],
+        "answer": 2,
+        "en": "This is a winter dish called oden.",
+        "zhHant": "這是一道叫做關東煮的冬季料理。"
+      },
+      {
+        "kind": "form",
+        "ja": "あの花は（　）という名前ですか。",
+        "furigana": "あの{花|はな}は（　）という{名前|なまえ}ですか。",
+        "options": ["{何|なん}", "どこ", "だれ", "いつ"],
+        "answer": 0,
+        "en": "What is that flower called?",
+        "zhHant": "那種花叫什麼名字？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今朝|けさ}、",
+        "pieces": ["{山本|やまもと}さん", "という", "{人|ひと}", "から"],
+        "suffix": "{手紙|てがみ}が{届|とど}きました。",
+        "en": "This morning a letter arrived from someone called Yamamoto.",
+        "zhHant": "今天早上收到一位叫山本的人寄來的信。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-075",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜ということ",
+    "formation": "普通形 + ということ（N・な形容詞の「だ」は省略してもよい）",
+    "meaning": { "en": "the fact that …; it means that …", "zhHant": "…這件事；意思是…" },
+    "explanation": {
+      "en": "ということ wraps a whole statement into a noun, 'the fact that …', so that it can be heard, known, told or forgotten: 田中さんが結婚するということを聞きました. It is also the standard way to explain what a word, sign or remark means: 「禁煙」は、たばこを吸ってはいけないということです. The part before it is in plain form.",
+      "zhHant": "「ということ」把一整句話包裝成名詞，表示『…這件事』，讓它可以當作聽到、知道、告訴、忘記的對象，例如「田中さんが結婚するということを聞きました」。它也是說明某個詞、標示或某句話『意思是…』的標準說法：「『禁煙』は、たばこを吸ってはいけないということです」。前面接普通形。"
+    },
+    "notes": {
+      "en": "こと alone can also turn a clause into a noun, but ということ is preferred when the content is a piece of news, information or a message, and for explaining meaning. After a noun or な-adjective, だ may be kept or dropped (休みだということ／休みということ), but never use な here (✗ 休みなということ). In English it often matches 'that …' or 'it means …'.",
+      "zhHant": "單用「こと」也能把句子變成名詞，但內容是消息、資訊或傳話時，或是在說明意思時，多半用「ということ」。名詞和「な」形容詞後面的「だ」可以保留也可以省略（「休みだということ」「休みということ」），但不能加「な」（「休みなということ」是錯的）。翻成中文時，常常是『…這件事』或『意思是…』。"
+    },
+    "keys": ["ということ"],
+    "examples": [
+      {
+        "ja": "田中さんが来月結婚するということを、さっき聞きました。",
+        "furigana": "{田中|たなか}さんが{来月|らいげつ}{結婚|けっこん}するということを、さっき{聞|き}きました。",
+        "en": "I just heard that Tanaka-san is getting married next month.",
+        "zhHant": "我剛剛才聽說田中下個月要結婚了。"
+      },
+      {
+        "ja": "「禁煙」は、ここでたばこを吸ってはいけないということです。",
+        "furigana": "「{禁煙|きんえん}」は、ここでたばこを{吸|す}ってはいけないということです。",
+        "en": "The sign 'kin'en' means you mustn't smoke here.",
+        "zhHant": "『禁菸』的意思是這裡不可以抽菸。"
+      },
+      {
+        "ja": "店が今日休みだということを、知らなかったんですか。",
+        "furigana": "{店|みせ}が{今日|きょう}{休|やす}みだということを、{知|し}らなかったんですか。",
+        "en": "You didn't know that the shop is closed today?",
+        "zhHant": "你不知道那家店今天公休嗎？"
+      },
+      {
+        "ja": "一番大切なのは、毎日続けるということです。",
+        "furigana": "{一番|いちばん}{大切|たいせつ}なのは、{毎日|まいにち}{続|つづ}けるということです。",
+        "en": "The most important thing is to keep at it every day.",
+        "zhHant": "最重要的是每天持續下去。"
+      }
+    ],
+    "similar": ["n4-g-074", "n4-g-080", "n4-g-076"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日の授業は休み（　）ということを、みんなに伝えてください。",
+        "furigana": "{明日|あした}の{授業|じゅぎょう}は{休|やす}み（　）ということを、みんなに{伝|つた}えてください。",
+        "options": ["な", "の", "だ", "で"],
+        "answer": 2,
+        "en": "Please tell everyone that there's no class tomorrow.",
+        "zhHant": "請告訴大家明天停課。"
+      },
+      {
+        "kind": "form",
+        "ja": "「満席」は、空いている席がない（　）です。",
+        "furigana": "「{満席|まんせき}」は、{空|あ}いている{席|せき}がない（　）です。",
+        "options": ["ということ", "という{人|ひと}", "と{言|い}って", "という{店|みせ}"],
+        "answer": 0,
+        "en": "'Manseki' means there are no free seats.",
+        "zhHant": "『客滿』的意思是沒有空位。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}が{会社|かいしゃ}を",
+        "pieces": ["やめた", "という", "ことを", "{母|はは}は"],
+        "suffix": "まだ{知|し}りません。",
+        "en": "My mother doesn't know yet that my brother quit his job.",
+        "zhHant": "媽媽還不知道哥哥辭職的事。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-076",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜と言っていた／〜って",
+    "formation": "普通形 + と言っていた（と言っていました）／普通形 + って（会話）",
+    "meaning": { "en": "(someone) said that …; … they say", "zhHant": "（某人）說…；聽說…" },
+    "explanation": {
+      "en": "To pass on what someone told you, put their words in plain form and add と言っていました: 山田さんは、明日来られないと言っていました. と言っていました focuses on the message you are relaying, which is why it is preferred over と言いました when you pass on news or a message to a third person. In casual speech, って replaces と or even the whole と言っていた: 山田さん、明日来られないって。",
+      "zhHant": "轉述別人說過的話時，把內容改成普通形，再加上「と言っていました」，例如「山田さんは、明日来られないと言っていました」。「と言っていました」的重點在於轉達的內容，所以把消息或口信傳給第三個人時，通常用它而不用「と言いました」。在輕鬆的對話中，「って」可以代替「と」，甚至代替整個「と言っていた」：「山田さん、明日来られないって。」"
+    },
+    "notes": {
+      "en": "って is casual: use it with friends and family, not with superiors or in writing. At the end of a sentence it means 'they say / I heard' (雨だって), and with a rising tone it asks 'Did they say …?' (来ないって？). Chinese 『他說…』 puts the verb first, but Japanese puts the speaker at the start with は and the verb last: 田中さんは…と言っていました.",
+      "zhHant": "「って」是口語，對朋友、家人可以用，對上司或寫文章時不要用。放在句尾表示『聽說…』『他說…』（「雨だって」），語調上揚則是在確認『他說…嗎？』（「来ないって？」）。中文說『他說…』，動詞在前面；日文則是先用「は」帶出說話的人，最後才說「…と言っていました」。"
+    },
+    "keys": ["と言ってい(まし)?た", "って言って", "って(?=[。？！])"],
+    "examples": [
+      {
+        "ja": "山田さんは、明日の会議に出られないと言っていました。",
+        "furigana": "{山田|やまだ}さんは、{明日|あした}の{会議|かいぎ}に{出|で}られないと{言|い}っていました。",
+        "en": "Yamada-san said he can't come to tomorrow's meeting.",
+        "zhHant": "山田說他沒辦法出席明天的會議。"
+      },
+      {
+        "ja": "林さん、今日は来られないって。",
+        "furigana": "{林|はやし}さん、{今日|きょう}は{来|こ}られないって。",
+        "en": "Hayashi says she can't come today.",
+        "zhHant": "林說她今天沒辦法來。"
+      },
+      {
+        "ja": "天気予報で、明日は雪だって言ってたよ。",
+        "furigana": "{天気予報|てんきよほう}で、{明日|あした}は{雪|ゆき}だって{言|い}ってたよ。",
+        "en": "The weather forecast said it's going to snow tomorrow.",
+        "zhHant": "天氣預報說明天會下雪喔。"
+      },
+      {
+        "ja": "田中さんは何と言っていましたか。",
+        "furigana": "{田中|たなか}さんは{何|なん}と{言|い}っていましたか。",
+        "en": "What did Tanaka-san say?",
+        "zhHant": "田中說了什麼？"
+      }
+    ],
+    "similar": ["n5-g-058", "n4-g-044", "n4-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "部長は、午後から会社に（　）と言っていました。",
+        "furigana": "{部長|ぶちょう}は、{午後|ごご}から{会社|かいしゃ}に（　）と{言|い}っていました。",
+        "options": ["{戻|もど}って", "{戻|もど}る", "{戻|もど}り", "{戻|もど}るの"],
+        "answer": 1,
+        "en": "The department manager said he'd be back at the office in the afternoon.",
+        "zhHant": "部長說他下午會回公司。"
+      },
+      {
+        "kind": "particle",
+        "ja": "ねえ、聞いた？田中さん、来月結婚する（　）。",
+        "furigana": "ねえ、{聞|き}いた？{田中|たなか}さん、{来月|らいげつ}{結婚|けっこん}する（　）。",
+        "options": ["が", "を", "って", "に"],
+        "answer": 2,
+        "en": "Hey, did you hear? Tanaka-san is getting married next month, apparently.",
+        "zhHant": "欸，你聽說了嗎？聽說田中下個月要結婚。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{鈴木|すずき}さんは{日曜日|にちようび}は",
+        "pieces": ["{用事|ようじ}が", "ある", "と", "{言|い}って"],
+        "suffix": "いました。",
+        "en": "Suzuki-san said she has something to do on Sunday.",
+        "zhHant": "鈴木說她星期天有事。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-077",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜によると",
+    "formation": "N + によると、〜そうだ／〜らしい／〜ということだ",
+    "meaning": { "en": "according to …", "zhHant": "根據…；據…說" },
+    "explanation": {
+      "en": "N によると names where a piece of information comes from: 天気予報によると (according to the weather forecast), ニュースによると, 先生の話によると. The sentence normally ends with a hearsay expression — 〜そうです, 〜らしいです or 〜ということです — to show that the information is not your own.",
+      "zhHant": "「N によると」用來說明消息的來源，例如「天気予報によると」（根據天氣預報）、「ニュースによると」、「先生の話によると」。句尾通常要配合表示傳聞的說法，例如「〜そうです」「〜らしいです」「〜ということです」，表示這不是自己的看法。"
+    },
+    "notes": {
+      "en": "Do not end the sentence as if it were your own statement or opinion: ✗ ニュースによると、雨が降ります／降ると思います → 降るそうです. によると is only for outside sources, so ✗ 私によると; to give your own view, say 私は〜と思います. によれば means the same and sounds slightly more formal, and don't confuse either with によって, which marks who did something in a passive sentence.",
+      "zhHant": "句尾不能說得像是自己的斷定或意見：「ニュースによると、雨が降ります／降ると思います」是錯的，要說「降るそうです」。中文的『根據…』後面可以直接接一般的陳述，日文則一定要加上表示傳聞的句尾。「によると」只用於外部的消息來源，不能說「私によると」，表達自己的看法要用「私は〜と思います」；「によれば」意思相同，稍微正式一點，也不要和被動句中表示動作者的「によって」搞混。"
+    },
+    "keys": ["によると"],
+    "examples": [
+      {
+        "ja": "天気予報によると、明日は雪が降るそうです。",
+        "furigana": "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
+        "en": "According to the weather forecast, it's going to snow tomorrow.",
+        "zhHant": "根據天氣預報，明天會下雪。"
+      },
+      {
+        "ja": "友だちの話によると、あの店のケーキはとてもおいしいそうです。",
+        "furigana": "{友|とも}だちの{話|はなし}によると、あの{店|みせ}のケーキはとてもおいしいそうです。",
+        "en": "According to my friend, the cakes at that shop are really good.",
+        "zhHant": "聽朋友說，那家店的蛋糕非常好吃。"
+      },
+      {
+        "ja": "ニュースによると、昨日の地震でけがをした人はいないそうです。",
+        "furigana": "ニュースによると、{昨日|きのう}の{地震|じしん}でけがをした{人|ひと}はいないそうです。",
+        "en": "According to the news, nobody was hurt in yesterday's earthquake.",
+        "zhHant": "根據新聞報導，昨天的地震沒有人受傷。"
+      },
+      {
+        "ja": "母の手紙によると、田舎はもう寒くなったらしいです。",
+        "furigana": "{母|はは}の{手紙|てがみ}によると、{田舎|いなか}はもう{寒|さむ}くなったらしいです。",
+        "en": "According to my mother's letter, it has already turned cold back home in the countryside.",
+        "zhHant": "根據媽媽的信，鄉下好像已經變冷了。"
+      }
+    ],
+    "similar": ["n4-g-044", "n4-g-045", "n4-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "天気予報によると、午後から雨が（　）。",
+        "furigana": "{天気予報|てんきよほう}によると、{午後|ごご}から{雨|あめ}が（　）。",
+        "options": ["{降|ふ}りましょう", "{降|ふ}ってください", "{降|ふ}るそうです", "{降|ふ}りたいです"],
+        "answer": 2,
+        "en": "According to the weather forecast, it's going to rain from the afternoon.",
+        "zhHant": "根據天氣預報，下午開始會下雨。"
+      },
+      {
+        "kind": "particle",
+        "ja": "ニュース（　）よると、電車が止まっているそうです。",
+        "furigana": "ニュース（　）よると、{電車|でんしゃ}が{止|と}まっているそうです。",
+        "options": ["に", "で", "を", "が"],
+        "answer": 0,
+        "en": "According to the news, the trains have stopped.",
+        "zhHant": "根據新聞報導，電車停駛了。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）によると、あの映画はとても面白いそうです。",
+        "furigana": "（　）によると、あの{映画|えいが}はとても{面白|おもしろ}いそうです。",
+        "options": ["{私|わたし}", "{姉|あね}の{話|はなし}", "{面白|おもしろ}い", "{見|み}たい"],
+        "answer": 1,
+        "en": "According to my older sister, that movie is really interesting.",
+        "zhHant": "聽姊姊說，那部電影非常好看。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今朝|けさ}の",
+        "pieces": ["ニュース", "に", "よると", "{今年|ことし}の"],
+        "suffix": "{夏|なつ}はとても{暑|あつ}くなるそうです。",
+        "en": "According to this morning's news, this summer is going to be very hot.",
+        "zhHant": "根據今天早上的新聞，今年夏天會非常熱。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-078",
+    "level": "N4",
+    "lesson": 11,
+    "pattern": "〜について",
+    "formation": "N + について／N + についての + N",
+    "meaning": { "en": "about; concerning", "zhHant": "關於…；有關…" },
+    "explanation": {
+      "en": "N について marks the topic that you talk, ask, think, write or learn about: 日本の歴史について話します. Common verbs after it are 話す, 聞く, 調べる, 考える, 書く, 説明する and 知っている. To put it in front of a noun, add の: 日本の歴史についての本 (a book about Japanese history).",
+      "zhHant": "「N について」表示談論、詢問、思考、書寫或學習的主題，例如「日本の歴史について話します」。後面常接「話す」「聞く」「調べる」「考える」「書く」「説明する」「知っている」等動詞。要放在名詞前面修飾名詞時，要加「の」，例如「日本の歴史についての本」（關於日本歷史的書）。"
+    },
+    "notes": {
+      "en": "English 'about' can also mean 'approximately', but について never does: 'about three hours' is 三時間ぐらい. Before a noun you need の (✗ 歴史について本 → 歴史についての本). Chinese 關於 usually opens the sentence; Japanese can also start with 〜について(は), but the noun always comes before について.",
+      "zhHant": "英文的 about 也有『大約』的意思，但「について」沒有，『大約三個小時』要說「三時間ぐらい」。放在名詞前面時一定要加「の」：「歴史について本」是錯的，要說「歴史についての本」。中文的『關於』常放在句首，日文也可以用「〜について（は）」放在句首，但名詞一定要放在「について」前面。"
+    },
+    "keys": ["について"],
+    "examples": [
+      {
+        "ja": "明日の授業では、日本の歴史について話します。",
+        "furigana": "{明日|あした}の{授業|じゅぎょう}では、{日本|にほん}の{歴史|れきし}について{話|はな}します。",
+        "en": "In tomorrow's class, I'll talk about Japanese history.",
+        "zhHant": "明天的課要談日本的歷史。"
+      },
+      {
+        "ja": "この問題について、どう思いますか。",
+        "furigana": "この{問題|もんだい}について、どう{思|おも}いますか。",
+        "en": "What do you think about this problem?",
+        "zhHant": "關於這個問題，你怎麼看？"
+      },
+      {
+        "ja": "私の国の料理についてレポートを書きました。",
+        "furigana": "{私|わたし}の{国|くに}の{料理|りょうり}についてレポートを{書|か}きました。",
+        "en": "I wrote a report about the food of my country.",
+        "zhHant": "我寫了一篇關於我們國家料理的報告。"
+      },
+      {
+        "ja": "この町の歴史についての本は、図書館にありませんでした。",
+        "furigana": "この{町|まち}の{歴史|れきし}についての{本|ほん}は、{図書館|としょかん}にありませんでした。",
+        "en": "The library didn't have any books about the history of this town.",
+        "zhHant": "圖書館裡沒有關於這個小鎮歷史的書。"
+      }
+    ],
+    "similar": ["n4-g-077", "n4-g-074", "n5-g-080"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "新しい計画（　）ついて、部長に説明しました。",
+        "furigana": "{新|あたら}しい{計画|けいかく}（　）ついて、{部長|ぶちょう}に{説明|せつめい}しました。",
+        "options": ["を", "で", "と", "に"],
+        "answer": 3,
+        "en": "I explained the new plan to the department manager.",
+        "zhHant": "我向部長說明了新的計畫。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは日本の着物（　）本です。",
+        "furigana": "これは{日本|にほん}の{着物|きもの}（　）{本|ほん}です。",
+        "options": ["について", "についての", "についてな", "についてに"],
+        "answer": 1,
+        "en": "This is a book about Japanese kimono.",
+        "zhHant": "這是一本關於日本和服的書。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{夏休|なつやす}みの{旅行|りょこう}",
+        "pieces": ["について", "{友|とも}だち", "と", "{相談|そうだん}し"],
+        "suffix": "ました。",
+        "en": "I talked over our summer vacation trip with my friend.",
+        "zhHant": "我和朋友商量了暑假旅行的事。"
+      }
+    ]
+  }
+]

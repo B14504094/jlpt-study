@@ -1,0 +1,579 @@
+[
+  {
+    "id": "n4-g-029",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜てみる",
+    "formation": "Vて形 + みる（みます）",
+    "meaning": {
+      "en": "try doing … (to see what it is like)",
+      "zhHant": "…看看；試著…"
+    },
+    "explanation": {
+      "en": "て-form + みる means doing something to find out what it is like or what will happen: 食べてみる ('try eating it and see'). みる changes like the Group 2 verb 見る: 〜てみます, 〜てみました, 〜てみたい ('want to try'), 〜てみてください ('please try'), 〜てみませんか ('shall we try?'). It is usually written in hiragana because it no longer means 'look'.",
+      "zhHant": "動詞「て」形加上「みる」，表示試著做某件事，看看結果或感覺如何，例如「食べてみる」（吃吃看）。「みる」的變化和第二類動詞「見る」相同：「〜てみます」「〜てみました」「〜てみたい」（想試試看）、「〜てみてください」（請試試看）、「〜てみませんか」（要不要試試看？）。因為已經沒有『看』的意思，通常寫成平假名。"
+    },
+    "notes": {
+      "en": "English 'try' can also mean 'attempt something hard', but 〜てみる means you actually do it to see how it goes; for an attempt that may not succeed, use 〜（よ）うとする. Chinese …看看 is a close match (吃吃看 = 食べてみる), but みる must follow the て-form, never the ます-stem: ✗ 食べみる.",
+      "zhHant": "英文的 try 也可以指『努力嘗試做困難的事』，「〜てみる」卻是實際做了，看看結果如何；要表示嘗試做但不一定成功，用「〜（よ）うとする」。中文的『…看看』很接近（吃吃看＝「食べてみる」），但「みる」一定要接在「て」形後面，不能接「ます」形，不能說「食べみる」。"
+    },
+    "keys": ["てみ", "でみ"],
+    "examples": [
+      {
+        "ja": "このケーキ、おいしいですよ。一つ食べてみてください。",
+        "furigana": "このケーキ、おいしいですよ。{一|ひと}つ{食|た}べてみてください。",
+        "en": "This cake is delicious. Try one.",
+        "zhHant": "這個蛋糕很好吃喔，吃一個看看吧。"
+      },
+      {
+        "ja": "日本の着物を一度着てみたいです。",
+        "furigana": "{日本|にほん}の{着物|きもの}を{一度|いちど}{着|き}てみたいです。",
+        "en": "I'd like to try wearing a Japanese kimono once.",
+        "zhHant": "我想穿一次日本的和服看看。"
+      },
+      {
+        "ja": "わからない言葉を辞書で調べてみましたが、まだよくわかりません。",
+        "furigana": "わからない{言葉|ことば}を{辞書|じしょ}で{調|しら}べてみましたが、まだよくわかりません。",
+        "en": "I looked up the word I didn't know in the dictionary, but I still don't really get it.",
+        "zhHant": "我用字典查了不懂的詞，但還是不太明白。"
+      },
+      {
+        "ja": "駅の前の新しいレストランに行ってみませんか。",
+        "furigana": "{駅|えき}の{前|まえ}の{新|あたら}しいレストランに{行|い}ってみませんか。",
+        "en": "Shall we try the new restaurant in front of the station?",
+        "zhHant": "要不要去車站前那家新餐廳看看？"
+      }
+    ],
+    "similar": ["n4-g-010", "n5-g-034"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この靴、（　）みてもいいですか。",
+        "furigana": "この{靴|くつ}、（　）みてもいいですか。",
+        "options": ["はき", "はいて", "はく", "はいた"],
+        "answer": 1,
+        "en": "May I try these shoes on?",
+        "zhHant": "這雙鞋可以試穿看看嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "このお茶はおいしいですよ。一度（　）みてください。",
+        "furigana": "このお{茶|ちゃ}はおいしいですよ。{一度|いちど}（　）みてください。",
+        "options": ["{飲|の}みて", "{飲|の}って", "{飲|の}んで", "{飲|の}む"],
+        "answer": 2,
+        "en": "This tea is good. Give it a try.",
+        "zhHant": "這個茶很好喝喔，請喝喝看。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本へ行ったら、お祭りを見て（　）です。",
+        "furigana": "{日本|にほん}へ{行|い}ったら、お{祭|まつ}りを{見|み}て（　）です。",
+        "options": ["みる", "みて", "みた", "みたい"],
+        "answer": 3,
+        "en": "When I go to Japan, I'd like to see a festival.",
+        "zhHant": "去日本的話，我想去看看祭典。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{家|いえ}の{近|ちか}くに",
+        "pieces": ["{新|あたら}しい", "パン{屋|や}が", "できたので", "{行|い}って"],
+        "suffix": "みました。",
+        "en": "A new bakery opened near my house, so I went to check it out.",
+        "zhHant": "我家附近開了一家新的麵包店，所以我去看了看。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-030",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜ておく",
+    "formation": "Vて形 + おく（口語：〜とく／〜どく）",
+    "meaning": {
+      "en": "do … in advance; leave … as it is",
+      "zhHant": "事先…好；先…起來；讓…保持著"
+    },
+    "explanation": {
+      "en": "て-form + おく has two main uses. It shows that something is done in advance, to be ready for later: 友達が来る前に、部屋を掃除しておきます. It also means leaving something in a certain state on purpose: 窓を開けておいてください ('Please leave the window open'). In casual speech ておく becomes とく and でおく becomes どく: 買っとく, 読んどく.",
+      "zhHant": "動詞「て」形加上「おく」主要有兩個用法：一是為了之後的需要而事先做好準備，例如「友達が来る前に、部屋を掃除しておきます」（朋友來之前先把房間打掃好）；二是刻意讓某個狀態維持下去，例如「窓を開けておいてください」（請讓窗戶開著）。口語中「ておく」常說成「とく」，「でおく」說成「どく」，例如「買っとく」「読んどく」。"
+    },
+    "notes": {
+      "en": "Chinese 先…好 and English 'in advance' are often left unsaid, but in Japanese 〜ておく is what tells the listener it is preparation: 予約しました is just 'I booked', while 予約しておきました is 'I've booked it, so we're all set'. Compare 〜てある: 〜ておく is the action you do for later (and can be a future plan), while 〜てある describes the state that is there now. The て-form of おく is おいて, like 書く → 書いて: ✗ 開けておきて.",
+      "zhHant": "中文的『先…好』不一定說出來，但日文要用「〜ておく」才能表示是事前準備：「予約しました」只是『訂了』，「予約しておきました」是『已經先訂好了』。和「〜てある」比較：「〜ておく」是為了之後而做的動作（也可以說未來的打算），「〜てある」描述的是現在已經存在的狀態。「おく」的「て」形是「おいて」（和「書く」→「書いて」相同），不能說「開けておきて」。"
+    },
+    "keys": ["てお[かきくけい]", "でお[かきくけい]", "っと[くい]", "んど[くい]"],
+    "examples": [
+      {
+        "ja": "友達が来る前に、部屋を掃除しておきます。",
+        "furigana": "{友達|ともだち}が{来|く}る{前|まえ}に、{部屋|へや}を{掃除|そうじ}しておきます。",
+        "en": "I'll clean my room before my friend comes.",
+        "zhHant": "朋友來之前，我會先把房間打掃好。"
+      },
+      {
+        "ja": "明日の会議の前に、何を準備しておけばいいですか。",
+        "furigana": "{明日|あした}の{会議|かいぎ}の{前|まえ}に、{何|なに}を{準備|じゅんび}しておけばいいですか。",
+        "en": "What should I get ready before tomorrow's meeting?",
+        "zhHant": "明天開會前，我該先準備什麼？"
+      },
+      {
+        "ja": "暑いですから、窓を開けておいてください。",
+        "furigana": "{暑|あつ}いですから、{窓|まど}を{開|あ}けておいてください。",
+        "en": "It's hot, so please leave the window open.",
+        "zhHant": "很熱，請讓窗戶開著。"
+      },
+      {
+        "ja": "「パーティーの飲み物、どうする？」「私が買っとくよ。」",
+        "furigana": "「パーティーの{飲|の}み{物|もの}、どうする？」「{私|わたし}が{買|か}っとくよ。」",
+        "en": "\"What should we do about drinks for the party?\" \"I'll get them.\"",
+        "zhHant": "「派對的飲料怎麼辦？」「我先去買好。」"
+      }
+    ],
+    "similar": ["n4-g-031", "n4-g-032", "n5-g-040"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "お客さんが来るので、飲み物を冷蔵庫に（　）おきます。",
+        "furigana": "お{客|きゃく}さんが{来|く}るので、{飲|の}み{物|もの}を{冷蔵庫|れいぞうこ}に（　）おきます。",
+        "options": ["{入|い}れる", "{入|い}れ", "{入|い}れた", "{入|い}れて"],
+        "answer": 3,
+        "en": "Guests are coming, so I'll put the drinks in the fridge.",
+        "zhHant": "因為有客人要來，我先把飲料放進冰箱。"
+      },
+      {
+        "kind": "form",
+        "ja": "寒いので、ドアを閉めて（　）ください。",
+        "furigana": "{寒|さむ}いので、ドアを{閉|し}めて（　）ください。",
+        "options": ["おきて", "おいて", "おくて", "おけて"],
+        "answer": 1,
+        "en": "It's cold, so please keep the door closed.",
+        "zhHant": "很冷，請讓門關著。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日までに、この本を読ん（　）よ。",
+        "furigana": "{明日|あした}までに、この{本|ほん}を{読|よ}ん（　）よ。",
+        "options": ["とく", "だく", "どく", "どっく"],
+        "answer": 2,
+        "en": "I'll have this book read by tomorrow.",
+        "zhHant": "明天之前，我會先把這本書看完。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}は{早|はや}く{出|で}かけるので、",
+        "pieces": ["{荷物|にもつ}を", "{準備|じゅんび}して", "おく", "つもり"],
+        "suffix": "です。",
+        "en": "I'm leaving early tomorrow, so I plan to get my bags ready in advance.",
+        "zhHant": "明天要早點出門，所以我打算先把行李準備好。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-031",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜てある",
+    "formation": "Vて形（他動詞）+ ある（あります）",
+    "meaning": {
+      "en": "has been done (and stays that way)",
+      "zhHant": "（有人刻意）…著；已經…好了"
+    },
+    "explanation": {
+      "en": "A transitive verb in the て-form + ある describes the state left behind by someone's deliberate action: 窓が開けてあります ('The window has been opened' — someone opened it and it is still open). The thing usually takes が (or は), and the person who did it is not mentioned. It is typical for things that have been written, put somewhere or prepared: ドアに名前が書いてあります.",
+      "zhHant": "他動詞的「て」形加上「ある」，描述某人刻意做了某個動作之後留下的狀態，例如「窓が開けてあります」（窗戶被打開了，現在還開著）。被處理的東西通常用「が」或「は」標示，做動作的人不說出來。常用來說明寫好、放好、準備好的東西，例如「ドアに名前が書いてあります」（門上寫著名字）。"
+    },
+    "notes": {
+      "en": "Compare three similar sentences: 窓が開いています only describes the state (intransitive verb + ている, no person implied); 窓が開けてあります says someone opened it on purpose; 窓を開けておきます is my own action, done in advance. Only transitive verbs work: ✗ 窓が開いてあります. When the point is that a preparation has been done, you will also hear を (ホテルを予約してあります).",
+      "zhHant": "比較三個相近的句子：「窓が開いています」只描述狀態（自動詞＋「ている」，不提到人）；「窓が開けてあります」表示有人刻意打開；「窓を開けておきます」則是我事先要做的動作。只能用他動詞，不能說「窓が開いてあります」。強調準備工作已經完成時，也會聽到用「を」的說法，例如「ホテルを予約してあります」。"
+    },
+    "keys": ["てあ[りるっ]", "であ[りるっ]"],
+    "examples": [
+      {
+        "ja": "ドアに「今日は休みです」と書いてあります。",
+        "furigana": "ドアに「{今日|きょう}は{休|やす}みです」と{書|か}いてあります。",
+        "en": "The sign on the door says \"Closed today.\"",
+        "zhHant": "門上寫著「今天公休」。"
+      },
+      {
+        "ja": "冷蔵庫にケーキが入れてありますから、食べてください。",
+        "furigana": "{冷蔵庫|れいぞうこ}にケーキが{入|い}れてありますから、{食|た}べてください。",
+        "en": "There's some cake in the fridge for you, so please have some.",
+        "zhHant": "冰箱裡放了蛋糕，請吃吧。"
+      },
+      {
+        "ja": "会議の準備はもうしてありますか。",
+        "furigana": "{会議|かいぎ}の{準備|じゅんび}はもうしてありますか。",
+        "en": "Have the preparations for the meeting already been made?",
+        "zhHant": "會議的準備已經做好了嗎？"
+      },
+      {
+        "ja": "机の上に花が飾ってあります。",
+        "furigana": "{机|つくえ}の{上|うえ}に{花|はな}が{飾|かざ}ってあります。",
+        "en": "Some flowers have been put on the desk.",
+        "zhHant": "桌上擺著花。"
+      }
+    ],
+    "similar": ["n4-g-030", "n5-g-040"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "テーブルの上に、お皿が（　）あります。",
+        "furigana": "テーブルの{上|うえ}に、お{皿|さら}が（　）あります。",
+        "options": ["{置|お}き", "{置|お}く", "{置|お}いて", "{置|お}いた"],
+        "answer": 2,
+        "en": "Plates have been set out on the table.",
+        "zhHant": "桌上已經擺好了盤子。"
+      },
+      {
+        "kind": "form",
+        "ja": "部屋の電気が（　）あります。",
+        "furigana": "{部屋|へや}の{電気|でんき}が（　）あります。",
+        "options": ["つけて", "ついて", "つく", "つけ"],
+        "answer": 0,
+        "en": "The light in the room has been left on.",
+        "zhHant": "房間的燈開著。"
+      },
+      {
+        "kind": "form",
+        "ja": "このパンはもう（　）ありますから、すぐ食べられます。",
+        "furigana": "このパンはもう（　）ありますから、すぐ{食|た}べられます。",
+        "options": ["{切|き}れて", "{切|き}り", "{切|き}る", "{切|き}って"],
+        "answer": 3,
+        "en": "This bread has already been sliced, so you can eat it right away.",
+        "zhHant": "這個麵包已經切好了，馬上就可以吃。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{紙|かみ}に",
+        "pieces": ["{会議|かいぎ}の", "{場所|ばしょ}", "が", "{書|か}いて"],
+        "suffix": "あります。",
+        "en": "The place of the meeting is written on this paper.",
+        "zhHant": "這張紙上寫著開會的地點。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-032",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜てしまう",
+    "formation": "Vて形 + しまう（しまいます）",
+    "meaning": {
+      "en": "do … completely; end up doing … (with regret)",
+      "zhHant": "…完了；（不小心）…了"
+    },
+    "explanation": {
+      "en": "て-form + しまう has two meanings. It can stress that an action is done completely: この本は一日で読んでしまいました ('I read the whole book in one day'). More often it shows that something happened that you regret or did not intend: 傘を忘れてしまいました ('I went and left my umbrella behind'). しまう is a Group 1 verb: しまいます, しまった, しまって.",
+      "zhHant": "動詞「て」形加上「しまう」有兩個意思：一是強調動作全部完成，例如「この本は一日で読んでしまいました」（這本書我一天就看完了）；二是更常見的用法，表示發生了令人遺憾或不是故意的事，例如「傘を忘れてしまいました」（我把傘忘了）。「しまう」是第一類動詞：「しまいます」「しまった」「しまって」。"
+    },
+    "notes": {
+      "en": "English has no single word for it ('ended up', 'accidentally', 'all'), and Chinese often uses 了, 掉 or 不小心 — but don't add しまう to every past action: 映画を見ました is neutral, while 見てしまいました suggests regret or that you watched it all. The feeling depends on context: 宿題をしてしまいましょう ('Let's get the homework done') has no regret at all. Among friends it contracts to 〜ちゃう／〜じゃう.",
+      "zhHant": "英文沒有完全對應的詞，中文常用『…了』『…掉』『不小心』；但不要每個過去的動作都加「しまう」：「映画を見ました」是中性的敘述，「見てしまいました」就帶有後悔或全部看完的意思。意思要看上下文決定，例如「宿題をしてしまいましょう」（我們把作業做完吧）就完全沒有後悔的意思。朋友之間常縮成「〜ちゃう／〜じゃう」。"
+    },
+    "keys": ["てしま", "でしま"],
+    "examples": [
+      {
+        "ja": "電車の中に傘を忘れてしまいました。",
+        "furigana": "{電車|でんしゃ}の{中|なか}に{傘|かさ}を{忘|わす}れてしまいました。",
+        "en": "I left my umbrella on the train.",
+        "zhHant": "我把傘忘在電車上了。"
+      },
+      {
+        "ja": "この本はおもしろかったので、一日で読んでしまいました。",
+        "furigana": "この{本|ほん}はおもしろかったので、{一日|いちにち}で{読|よ}んでしまいました。",
+        "en": "This book was so interesting that I read it all in one day.",
+        "zhHant": "這本書很有趣，我一天就看完了。"
+      },
+      {
+        "ja": "寝坊して、授業に遅れてしまいました。",
+        "furigana": "{寝坊|ねぼう}して、{授業|じゅぎょう}に{遅|おく}れてしまいました。",
+        "en": "I overslept and ended up being late for class.",
+        "zhHant": "我睡過頭，上課遲到了。"
+      },
+      {
+        "ja": "宿題は晩ご飯の前にしてしまいましょう。",
+        "furigana": "{宿題|しゅくだい}は{晩|ばん}ご{飯|はん}の{前|まえ}にしてしまいましょう。",
+        "en": "Let's get the homework done before dinner.",
+        "zhHant": "我們在晚餐前把作業寫完吧。"
+      }
+    ],
+    "similar": ["n4-g-033", "n4-g-030", "n4-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "大切な時計を（　）しまいました。",
+        "furigana": "{大切|たいせつ}な{時計|とけい}を（　）しまいました。",
+        "options": ["{壊|こわ}し", "{壊|こわ}して", "{壊|こわ}す", "{壊|こわ}れて"],
+        "answer": 1,
+        "en": "I broke my precious watch.",
+        "zhHant": "我把很珍惜的手錶弄壞了。"
+      },
+      {
+        "kind": "form",
+        "ja": "旅行で、お金を全部（　）しまいました。",
+        "furigana": "{旅行|りょこう}で、お{金|かね}を{全部|ぜんぶ}（　）しまいました。",
+        "options": ["{使|つか}いて", "{使|つか}んで", "{使|つか}って", "{使|つか}う"],
+        "answer": 2,
+        "en": "I ended up spending all my money on the trip.",
+        "zhHant": "我旅行時把錢全花光了。"
+      },
+      {
+        "kind": "form",
+        "ja": "あっ、バスが行って（　）。",
+        "furigana": "あっ、バスが{行|い}って（　）。",
+        "options": ["しまいた", "しまうた", "しまんだ", "しまった"],
+        "answer": 3,
+        "en": "Oh no, the bus has gone!",
+        "zhHant": "啊，公車開走了！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{友達|ともだち}に",
+        "pieces": ["{借|か}りた", "{本|ほん}を", "なくして", "しまい"],
+        "suffix": "ました。",
+        "en": "I lost the book I borrowed from my friend.",
+        "zhHant": "我把跟朋友借的書弄丟了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-033",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜ちゃう／〜じゃう",
+    "formation": "〜てしまう → 〜ちゃう／〜でしまう → 〜じゃう（〜ちゃった・〜じゃった）",
+    "meaning": {
+      "en": "(casual) end up …; … completely",
+      "zhHant": "（口語）…完了；不小心…了"
+    },
+    "explanation": {
+      "en": "In casual conversation てしまう shrinks to ちゃう, and でしまう to じゃう: 忘れてしまった → 忘れちゃった, 飲んでしまった → 飲んじゃった. The meanings are the same as 〜てしまう — finishing something completely, or something regrettable happening. ちゃう changes like a Group 1 verb ending in う: 〜ちゃう, 〜ちゃった, 〜ちゃって, 〜ちゃおう.",
+      "zhHant": "在輕鬆的對話中，「てしまう」常縮成「ちゃう」，「でしまう」縮成「じゃう」：「忘れてしまった」→「忘れちゃった」、「飲んでしまった」→「飲んじゃった」。意思和「〜てしまう」完全一樣，可以表示全部做完，也可以表示發生了遺憾的事。「ちゃう」的變化和以「う」結尾的第一類動詞相同：「〜ちゃう」「〜ちゃった」「〜ちゃって」「〜ちゃおう」。"
+    },
+    "notes": {
+      "en": "Use it only with friends and family; with teachers, at work or in writing say 〜てしまいました. The voicing follows the て-form: verbs whose て-form ends in で take じゃう (読んで → 読んじゃう, 遊んで → 遊んじゃう), all others take ちゃう. Don't confuse it with ちゃ／じゃ, the short form of ては／では in 〜ちゃだめ ('you mustn't').",
+      "zhHant": "只能對朋友或家人使用；對老師、在職場或寫文章時要說「〜てしまいました」。清音或濁音由「て」形決定：「て」形以「で」結尾的動詞用「じゃう」（「読んで」→「読んじゃう」、「遊んで」→「遊んじゃう」），其他都用「ちゃう」。不要和「〜ちゃだめ」（不可以…）裡的「ちゃ／じゃ」搞混，那是「ては／では」的縮略。"
+    },
+    "keys": ["[ちじ]ゃ[うっいお]"],
+    "examples": [
+      {
+        "ja": "あ、宿題を家に忘れちゃった。",
+        "furigana": "あ、{宿題|しゅくだい}を{家|いえ}に{忘|わす}れちゃった。",
+        "en": "Oh, I left my homework at home.",
+        "zhHant": "啊，我把作業忘在家裡了。"
+      },
+      {
+        "ja": "弟が私のケーキを食べちゃった。",
+        "furigana": "{弟|おとうと}が{私|わたし}のケーキを{食|た}べちゃった。",
+        "en": "My little brother ate my cake!",
+        "zhHant": "弟弟把我的蛋糕吃掉了。"
+      },
+      {
+        "ja": "この本、もう全部読んじゃったの？",
+        "furigana": "この{本|ほん}、もう{全部|ぜんぶ}{読|よ}んじゃったの？",
+        "en": "Have you already read this whole book?",
+        "zhHant": "這本書你已經全部看完了？"
+      },
+      {
+        "ja": "昨日、お酒をたくさん飲んじゃって、今日は頭が痛い。",
+        "furigana": "{昨日|きのう}、お{酒|さけ}をたくさん{飲|の}んじゃって、{今日|きょう}は{頭|あたま}が{痛|いた}い。",
+        "en": "I drank too much yesterday, and now my head hurts.",
+        "zhHant": "昨天不小心喝太多酒，今天頭好痛。"
+      }
+    ],
+    "similar": ["n4-g-032", "n4-g-105"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ごめん、借りた傘を（　）。",
+        "furigana": "ごめん、{借|か}りた{傘|かさ}を（　）。",
+        "options": ["なくしじゃった", "なくしてちゃった", "なくしちゃった", "なくしちゃいた"],
+        "answer": 2,
+        "en": "Sorry, I lost the umbrella I borrowed.",
+        "zhHant": "抱歉，我把借來的傘弄丟了。"
+      },
+      {
+        "kind": "form",
+        "ja": "疲れたから、今日は学校を（　）。",
+        "furigana": "{疲|つか}れたから、{今日|きょう}は{学校|がっこう}を（　）。",
+        "options": ["{休|やす}んちゃった", "{休|やす}んじゃった", "{休|やす}みちゃった", "{休|やす}んでちゃった"],
+        "answer": 1,
+        "en": "I was tired, so I skipped school today.",
+        "zhHant": "因為太累了，今天就沒去上學。"
+      },
+      {
+        "kind": "form",
+        "ja": "急がないと、電車が（　）よ。",
+        "furigana": "{急|いそ}がないと、{電車|でんしゃ}が（　）よ。",
+        "options": ["{行|い}っちゃう", "{行|い}いちゃう", "{行|い}きちゃう", "{行|い}っじゃう"],
+        "answer": 0,
+        "en": "If we don't hurry, the train will leave without us!",
+        "zhHant": "不快一點的話，電車就要開走了！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{冷蔵庫|れいぞうこ}に",
+        "pieces": ["あった", "{妹|いもうと}の", "お{菓子|かし}を", "{食|た}べちゃった"],
+        "suffix": "。",
+        "en": "I ate my sister's sweets that were in the fridge.",
+        "zhHant": "我把冰箱裡妹妹的點心吃掉了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-034",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜ていく／〜てくる（変化）",
+    "formation": "Vて形 + くる（〜てきた）／Vて形 + いく（〜ていく）",
+    "meaning": {
+      "en": "(a change) has been happening up to now / will go on from now",
+      "zhHant": "（變化）…起來了／…下去；越來越…"
+    },
+    "explanation": {
+      "en": "With verbs of change, 〜てくる describes a change that has been developing up to now or has just started to show: だんだん寒くなってきました ('It has been getting colder'), 雨が降ってきました ('It has started to rain'). 〜ていく describes a change or an activity that will continue from now into the future: 人口は増えていくでしょう ('The population will keep growing'). Picture time flowing toward you (くる) or away from you into the future (いく).",
+      "zhHant": "和表示變化的動詞一起用時，「〜てくる」描述一直發展到現在的變化，或是剛開始出現的變化，例如「だんだん寒くなってきました」（天氣漸漸變冷了）、「雨が降ってきました」（開始下雨了）。「〜ていく」則描述從現在開始往未來持續的變化或動作，例如「人口は増えていくでしょう」（人口應該會繼續增加）。可以想像時間朝自己流過來（「くる」）或從自己這裡流向未來（「いく」）。"
+    },
+    "notes": {
+      "en": "Chinese 起來 and 下去 are good matches: 冷起來了 = 寒くなってきました, 繼續…下去 = 〜ていきます. Nobody actually moves here, so いく and くる are normally written in hiragana. 〜ています only reports how things are now, while 〜てきました shows the gradual change that led up to now, so it goes well with time words such as だんだん and 最近.",
+      "zhHant": "中文的『…起來』和『…下去』很接近：『冷起來了』＝「寒くなってきました」，『繼續…下去』＝「〜ていきます」。這裡並沒有實際移動，所以「いく」「くる」通常寫成平假名。「〜ています」只是說明現在的情況，「〜てきました」才能表現到現在為止逐漸變化的過程，所以常和「だんだん」「最近」等詞一起用。"
+    },
+    "keys": ["てき[たまて]", "てい[くきけっ]", "んでき[たまて]", "んでい[くきけっ]"],
+    "examples": [
+      {
+        "ja": "だんだん寒くなってきましたね。",
+        "furigana": "だんだん{寒|さむ}くなってきましたね。",
+        "en": "It's been getting colder, hasn't it?",
+        "zhHant": "天氣漸漸變冷了呢。"
+      },
+      {
+        "ja": "あ、雨が降ってきました。",
+        "furigana": "あ、{雨|あめ}が{降|ふ}ってきました。",
+        "en": "Oh, it's started to rain.",
+        "zhHant": "啊，開始下雨了。"
+      },
+      {
+        "ja": "これから、この町の人口はもっと増えていくでしょう。",
+        "furigana": "これから、この{町|まち}の{人口|じんこう}はもっと{増|ふ}えていくでしょう。",
+        "en": "From now on, this town's population will probably keep growing.",
+        "zhHant": "今後這個城鎮的人口應該會越來越多吧。"
+      },
+      {
+        "ja": "卒業してからも、日本語の勉強を続けていくつもりです。",
+        "furigana": "{卒業|そつぎょう}してからも、{日本語|にほんご}の{勉強|べんきょう}を{続|つづ}けていくつもりです。",
+        "en": "Even after I graduate, I plan to keep on studying Japanese.",
+        "zhHant": "畢業以後，我也打算繼續學日語。"
+      }
+    ],
+    "similar": ["n4-g-035", "n4-g-003", "n5-g-073"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "日本に来て一年、日本語がだんだん（　）きました。",
+        "furigana": "{日本|にほん}に{来|き}て{一年|いちねん}、{日本語|にほんご}がだんだん（　）きました。",
+        "options": ["わかり", "わかる", "わかった", "わかって"],
+        "answer": 3,
+        "en": "It's been a year since I came to Japan, and I've gradually come to understand Japanese.",
+        "zhHant": "來日本一年了，我漸漸聽得懂日語了。"
+      },
+      {
+        "kind": "form",
+        "ja": "これからは、もっと暑くなって（　）でしょう。",
+        "furigana": "これからは、もっと{暑|あつ}くなって（　）でしょう。",
+        "options": ["きた", "いった", "いく", "きました"],
+        "answer": 2,
+        "en": "From now on, it will probably get hotter and hotter.",
+        "zhHant": "今後天氣應該會越來越熱吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{最近|さいきん}、",
+        "pieces": ["{日本|にほん}に", "{来|く}る", "{外国人|がいこくじん}が", "{増|ふ}えて"],
+        "suffix": "きました。",
+        "en": "Recently, more and more foreigners have been coming to Japan.",
+        "zhHant": "最近來日本的外國人越來越多了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-035",
+    "level": "N4",
+    "lesson": 5,
+    "pattern": "〜てくる（行って戻る）",
+    "formation": "Vて形 + くる（きます）",
+    "meaning": {
+      "en": "go and do …, then come back",
+      "zhHant": "去…（再回來）；…一下就回來"
+    },
+    "explanation": {
+      "en": "て-form + くる can describe going somewhere, doing something there and coming back: ちょっと飲み物を買ってきます ('I'll just go and buy a drink'). In the past it reports an errand already done: 図書館で本を借りてきました. It can also mean doing something before coming here: 朝ご飯を食べてきました ('I ate breakfast before I came'). The everyday greeting 行ってきます ('I'm off — see you later') is this pattern.",
+      "zhHant": "動詞「て」形加上「くる」，可以表示去某處做某件事後再回來，例如「ちょっと飲み物を買ってきます」（我去買個飲料就回來）。用過去式則是報告已經辦完的事：「図書館で本を借りてきました」（我去圖書館借了書回來）。也可以表示來這裡之前先做了某事：「朝ご飯を食べてきました」（我吃過早餐才來的）。出門時說的「行ってきます」就是這個句型。"
+    },
+    "notes": {
+      "en": "English 'I'll go and buy …' and Chinese 我去買… say nothing about coming back, so learners tend to use 買いに行きます, which sounds like a planned outing; for a quick errand after which you will be right back, 〜てきます is the natural choice. Don't confuse it with the change meaning of 〜てくる (寒くなってきました), where nobody moves. くる changes as usual: きます, きました, きて, こない.",
+      "zhHant": "英文的 I'll go and buy 和中文的『我去買』都沒有說到回來，所以學習者常說「買いに行きます」，但這聽起來像是特地出門；如果只是去一下馬上回來，用「〜てきます」最自然。不要和表示變化的「〜てくる」（「寒くなってきました」）搞混，那裡沒有實際移動。「くる」照一般方式變化：「きます」「きました」「きて」「こない」。"
+    },
+    "keys": ["てき[またて]", "んでき[またて]", "てくる"],
+    "examples": [
+      {
+        "ja": "ちょっと飲み物を買ってきます。",
+        "furigana": "ちょっと{飲|の}み{物|もの}を{買|か}ってきます。",
+        "en": "I'll just go and buy a drink.",
+        "zhHant": "我去買個飲料就回來。"
+      },
+      {
+        "ja": "すみません、トイレに行ってきてもいいですか。",
+        "furigana": "すみません、トイレに{行|い}ってきてもいいですか。",
+        "en": "Excuse me, may I go to the restroom?",
+        "zhHant": "不好意思，我可以去一下洗手間嗎？"
+      },
+      {
+        "ja": "図書館で本を借りてきました。",
+        "furigana": "{図書館|としょかん}で{本|ほん}を{借|か}りてきました。",
+        "en": "I went and borrowed a book from the library.",
+        "zhHant": "我去圖書館借了書回來。"
+      },
+      {
+        "ja": "朝ご飯は家で食べてきましたから、大丈夫です。",
+        "furigana": "{朝|あさ}ご{飯|はん}は{家|いえ}で{食|た}べてきましたから、{大丈夫|だいじょうぶ}です。",
+        "en": "I ate breakfast at home before coming, so I'm fine.",
+        "zhHant": "我在家吃過早餐才來的，所以不用了。"
+      }
+    ],
+    "similar": ["n4-g-034", "n5-g-036"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ちょっとこの手紙を（　）きます。すぐ戻ります。",
+        "furigana": "ちょっとこの{手紙|てがみ}を（　）きます。すぐ{戻|もど}ります。",
+        "options": ["{出|だ}し", "{出|だ}す", "{出|だ}して", "{出|だ}した"],
+        "answer": 2,
+        "en": "I'll just go and mail this letter. I'll be right back.",
+        "zhHant": "我去寄一下這封信，馬上回來。"
+      },
+      {
+        "kind": "form",
+        "ja": "あ、傘を忘れました。すぐ（　）。",
+        "furigana": "あ、{傘|かさ}を{忘|わす}れました。すぐ（　）。",
+        "options": ["{取|と}ってきます", "{取|と}りてきます", "{取|と}るきます", "{取|と}ってきります"],
+        "answer": 0,
+        "en": "Oh, I forgot my umbrella. I'll go back and get it right away.",
+        "zhHant": "啊，我忘了帶傘，馬上回去拿。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昼|ひる}ご{飯|はん}の",
+        "pieces": ["パンを", "{買|か}って", "くる", "から"],
+        "suffix": "、ここで{待|ま}っていてください。",
+        "en": "I'll go and buy some bread for lunch, so please wait here.",
+        "zhHant": "我去買午餐的麵包，請在這裡等我。"
+      }
+    ]
+  }
+]

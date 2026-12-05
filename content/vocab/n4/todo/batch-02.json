@@ -1,0 +1,871 @@
+[
+  {
+    "id": "n4-v-0061",
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "very hard",
+      "with utmost effort",
+      "as hard as one can"
+    ],
+    "hint": "very hard (as in \"to work hard\"), with utmost effort"
+  },
+  {
+    "id": "n4-v-0062",
+    "word": "今度",
+    "reading": "こんど",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this time",
+      "now",
+      "next time",
+      "another time"
+    ],
+    "hint": "now, this time, near future, one of these days, next time"
+  },
+  {
+    "id": "n4-v-0063",
+    "word": "機会",
+    "reading": "きかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chance",
+      "opportunity",
+      "occasion"
+    ],
+    "hint": "chance, opportunity"
+  },
+  {
+    "id": "n4-v-0064",
+    "word": "建てる",
+    "reading": "たてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to build",
+      "to construct"
+    ],
+    "hint": "to build"
+  },
+  {
+    "id": "n4-v-0065",
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "complex",
+      "complicated",
+      "intricate"
+    ],
+    "hint": "complexity, complication"
+  },
+  {
+    "id": "n4-v-0066",
+    "word": "彼",
+    "reading": "かれ",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "en": [
+      "he",
+      "him",
+      "boyfriend"
+    ],
+    "hint": "he, boyfriend"
+  },
+  {
+    "id": "n4-v-0067",
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to come",
+      "to go",
+      "to be (somewhere)"
+    ],
+    "hint": "-- honorific expression for いく, くる, and いる --"
+  },
+  {
+    "id": "n4-v-0068",
+    "word": "布団",
+    "reading": "ふとん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "futon",
+      "Japanese bedding consisting of a mattress and a duvet"
+    ],
+    "hint": "futon"
+  },
+  {
+    "id": "n4-v-0069",
+    "word": "大事",
+    "reading": "だいじ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "important",
+      "serious",
+      "crucial",
+      "serious matter"
+    ],
+    "hint": "important, valuable, serious matter"
+  },
+  {
+    "id": "n4-v-0070",
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "present",
+      "gift"
+    ],
+    "hint": "a gift; a present"
+  },
+  {
+    "id": "n4-v-0071",
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thief",
+      "burglar",
+      "robber"
+    ],
+    "hint": "thief; burglar"
+  },
+  {
+    "id": "n4-v-0072",
+    "word": "〜製",
+    "reading": "せい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "make",
+      "manufacture",
+      "-made"
+    ],
+    "hint": "made in ~"
+  },
+  {
+    "id": "n4-v-0073",
+    "word": "注意",
+    "reading": "ちゅうい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "attention",
+      "notice",
+      "heed",
+      "care"
+    ],
+    "hint": "caution, attention"
+  },
+  {
+    "id": "n4-v-0074",
+    "word": "台風",
+    "reading": "たいふう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "typhoon",
+      "hurricane"
+    ],
+    "hint": "typhoon"
+  },
+  {
+    "id": "n4-v-0075",
+    "word": "日",
+    "reading": "ひ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sun",
+      "sunshine",
+      "sunlight"
+    ],
+    "hint": "sun, sunshine, day"
+  },
+  {
+    "id": "n4-v-0076",
+    "word": "〜軒",
+    "reading": "けん",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for buildings (esp. houses)"
+    ],
+    "hint": "counter for houses"
+  },
+  {
+    "id": "n4-v-0077",
+    "word": "通る",
+    "reading": "とおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go by",
+      "to go past",
+      "to go along"
+    ],
+    "hint": "to pass (by), to go through"
+  },
+  {
+    "id": "n4-v-0078",
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to pass through",
+      "to pass by",
+      "to go beyond"
+    ],
+    "hint": "to exceed, to go beyond"
+  },
+  {
+    "id": "n4-v-0079",
+    "word": "レポート",
+    "reading": "レポート",
+    "alt": [
+      "リポート"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "report",
+      "paper"
+    ],
+    "hint": "report"
+  },
+  {
+    "id": "n4-v-0080",
+    "word": "葉",
+    "reading": "は",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "leaf",
+      "blade (of grass)",
+      "(pine) needle"
+    ],
+    "hint": "leaf"
+  },
+  {
+    "id": "n4-v-0081",
+    "word": "必要",
+    "reading": "ひつよう",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "necessary",
+      "needed",
+      "essential"
+    ],
+    "hint": "necessary"
+  },
+  {
+    "id": "n4-v-0082",
+    "word": "課長",
+    "reading": "かちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "section manager",
+      "section chief"
+    ],
+    "hint": "section manager"
+  },
+  {
+    "id": "n4-v-0083",
+    "word": "地震",
+    "reading": "じしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "earthquake"
+    ],
+    "hint": "earthquake"
+  },
+  {
+    "id": "n4-v-0084",
+    "word": "すると",
+    "reading": "すると",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "(and) then",
+      "and",
+      "thereupon",
+      "in that case"
+    ],
+    "hint": "and, then"
+  },
+  {
+    "id": "n4-v-0085",
+    "word": "やめる",
+    "reading": "やめる",
+    "alt": [
+      "止める"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stop (an activity)",
+      "to cease",
+      "to discontinue"
+    ],
+    "hint": "to end, to stop"
+  },
+  {
+    "id": "n4-v-0086",
+    "word": "ガラス",
+    "reading": "ガラス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glass",
+      "pane"
+    ],
+    "hint": "glass, pane"
+  },
+  {
+    "id": "n4-v-0087",
+    "word": "〜学部",
+    "reading": "がくぶ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "faculty (of a university)",
+      "school",
+      "college"
+    ],
+    "hint": "department of a university"
+  },
+  {
+    "id": "n4-v-0088",
+    "word": "厳しい",
+    "reading": "きびしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "severe",
+      "strict",
+      "rigid",
+      "hard (to do)"
+    ],
+    "hint": "hard; rigorous; strict"
+  },
+  {
+    "id": "n4-v-0089",
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "escalator"
+    ],
+    "hint": "escalator"
+  },
+  {
+    "id": "n4-v-0090",
+    "word": "人口",
+    "reading": "じんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "population"
+    ],
+    "hint": "population"
+  },
+  {
+    "id": "n4-v-0091",
+    "word": "絹",
+    "reading": "きぬ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "silk"
+    ],
+    "hint": "silk"
+  },
+  {
+    "id": "n4-v-0092",
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) at all",
+      "(not) a bit",
+      "(not) in the least"
+    ],
+    "hint": "not at all (neg. verb)"
+  },
+  {
+    "id": "n4-v-0093",
+    "word": "深い",
+    "reading": "ふかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "profound (e.g. meaning)",
+      "deep (e.g. thought)",
+      "heavy (e.g. silence)"
+    ],
+    "hint": "deep, profound"
+  },
+  {
+    "id": "n4-v-0094",
+    "word": "壊れる",
+    "reading": "こわれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be broken",
+      "to break",
+      "to fall apart",
+      "to fall through (of a plan, deal, etc.)"
+    ],
+    "hint": "to be broken, to break"
+  },
+  {
+    "id": "n4-v-0095",
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to shake",
+      "to sway",
+      "to rock"
+    ],
+    "hint": "to shake, to sway"
+  },
+  {
+    "id": "n4-v-0096",
+    "word": "落る",
+    "reading": "おちる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to fall",
+      "to drop",
+      "to come down",
+      "to decrease (of popularity, quality, speed, sales, etc.)"
+    ],
+    "hint": "to fall, to drop"
+  },
+  {
+    "id": "n4-v-0097",
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "pos": [
+      "adj-no",
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "as much as one can",
+      "as much as possible",
+      "if at all possible"
+    ],
+    "hint": "if at all possible, as much as possible"
+  },
+  {
+    "id": "n4-v-0098",
+    "word": "悲しい",
+    "reading": "かなしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sad",
+      "miserable",
+      "unhappy"
+    ],
+    "hint": "sad, sorrowful"
+  },
+  {
+    "id": "n4-v-0099",
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "junior high school",
+      "middle school",
+      "lower secondary school"
+    ],
+    "hint": "junior high school pupil"
+  },
+  {
+    "id": "n4-v-0100",
+    "word": "ガス",
+    "reading": "ガス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gas (as a fuel)",
+      "gas (state of matter)"
+    ],
+    "hint": "gas"
+  },
+  {
+    "id": "n4-v-0101",
+    "word": "祈る",
+    "reading": "いのる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pray",
+      "to say a prayer",
+      "to say grace",
+      "to wish"
+    ],
+    "hint": "to pray; to wish"
+  },
+  {
+    "id": "n4-v-0102",
+    "word": "盛ん",
+    "reading": "さかん",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "prosperous",
+      "flourishing",
+      "thriving"
+    ],
+    "hint": "prosperous, active, thriving"
+  },
+  {
+    "id": "n4-v-0103",
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "part-time job",
+      "side job"
+    ],
+    "hint": "part-time job"
+  },
+  {
+    "id": "n4-v-0104",
+    "word": "起こす",
+    "reading": "おこす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wake",
+      "to wake up",
+      "to waken"
+    ],
+    "hint": "to wake (someone) up"
+  },
+  {
+    "id": "n4-v-0105",
+    "word": "いたす",
+    "reading": "いたす",
+    "alt": [
+      "致す"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to do"
+    ],
+    "hint": "-- extra-modest expression for する --"
+  },
+  {
+    "id": "n4-v-0106",
+    "word": "噛む",
+    "reading": "かむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to bite",
+      "to chew",
+      "to gnaw"
+    ],
+    "hint": "to bite, to chew"
+  },
+  {
+    "id": "n4-v-0107",
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "baby",
+      "infant"
+    ],
+    "hint": "baby, infant"
+  },
+  {
+    "id": "n4-v-0108",
+    "word": "浅い",
+    "reading": "あさい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "shallow",
+      "superficial"
+    ],
+    "hint": "shallow, superficial"
+  },
+  {
+    "id": "n4-v-0109",
+    "word": "嘘",
+    "reading": "うそ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "lie",
+      "fib",
+      "falsehood"
+    ],
+    "hint": "lie"
+  },
+  {
+    "id": "n4-v-0110",
+    "word": "小説",
+    "reading": "しょうせつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "novel",
+      "story",
+      "(work of) fiction"
+    ],
+    "hint": "novel"
+  },
+  {
+    "id": "n4-v-0111",
+    "word": "親",
+    "reading": "おや",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "parent",
+      "parents",
+      "mother and father",
+      "key"
+    ],
+    "hint": "a parent"
+  },
+  {
+    "id": "n4-v-0112",
+    "word": "それに",
+    "reading": "それに",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "besides",
+      "in addition",
+      "also"
+    ],
+    "hint": "moreover; besides"
+  },
+  {
+    "id": "n4-v-0113",
+    "word": "西洋",
+    "reading": "せいよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the West",
+      "the Occident",
+      "Western countries"
+    ],
+    "hint": "the West, Western countries"
+  },
+  {
+    "id": "n4-v-0114",
+    "word": "思う",
+    "reading": "おもう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to think",
+      "to consider",
+      "to believe",
+      "to think (of doing)"
+    ],
+    "hint": "to think, to feel"
+  },
+  {
+    "id": "n4-v-0115",
+    "word": "パート",
+    "reading": "パート",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "part-time (work)"
+    ],
+    "hint": "part time (esp. female part time employees)"
+  },
+  {
+    "id": "n4-v-0116",
+    "word": "時代",
+    "reading": "じだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "period",
+      "epoch",
+      "era"
+    ],
+    "hint": "age, period, epoch, era"
+  },
+  {
+    "id": "n4-v-0117",
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to say",
+      "to tell",
+      "to state"
+    ],
+    "hint": "(humble)to say, to tell"
+  },
+  {
+    "id": "n4-v-0118",
+    "word": "〜式",
+    "reading": "しき",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "way",
+      "style",
+      "fashion"
+    ],
+    "hint": "~ ceremony; ~ style"
+  },
+  {
+    "id": "n4-v-0119",
+    "word": "出席",
+    "reading": "しゅっせきする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "attendance",
+      "presence",
+      "appearance"
+    ],
+    "hint": "attendance"
+  },
+  {
+    "id": "n4-v-0120",
+    "word": "〜家",
+    "reading": "か",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "-ist",
+      "-er"
+    ],
+    "hint": "person who is specialized in ~"
+  }
+]

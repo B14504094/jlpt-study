@@ -1,0 +1,864 @@
+[
+  {
+    "id": "n4-v-0361",
+    "word": "昼間",
+    "reading": "ひるま",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "daytime",
+      "during the day",
+      "time from sunrise until sunset"
+    ],
+    "hint": "daytime, during the day"
+  },
+  {
+    "id": "n4-v-0362",
+    "word": "教育",
+    "reading": "きょういく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "education",
+      "schooling",
+      "training",
+      "culture"
+    ],
+    "hint": "education"
+  },
+  {
+    "id": "n4-v-0363",
+    "word": "女性",
+    "reading": "じょせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "woman",
+      "female"
+    ],
+    "hint": "woman"
+  },
+  {
+    "id": "n4-v-0364",
+    "word": "米",
+    "reading": "こめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(husked grains of) rice"
+    ],
+    "hint": "uncooked rice"
+  },
+  {
+    "id": "n4-v-0365",
+    "word": "邪魔",
+    "reading": "じゃま",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "en": [
+      "hindrance",
+      "obstacle",
+      "nuisance"
+    ],
+    "hint": "hindrance, intrusion"
+  },
+  {
+    "id": "n4-v-0366",
+    "word": "国際",
+    "reading": "こくさい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "international"
+    ],
+    "hint": "international"
+  },
+  {
+    "id": "n4-v-0367",
+    "word": "隅",
+    "reading": "すみ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "corner",
+      "nook",
+      "recess"
+    ],
+    "hint": "corner"
+  },
+  {
+    "id": "n4-v-0368",
+    "word": "伺う",
+    "reading": "うかがう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to call on someone",
+      "to call at a place",
+      "to pay a visit"
+    ],
+    "hint": "humble form of 行く (いく), 聞く (きく) and 来る (くる)"
+  },
+  {
+    "id": "n4-v-0369",
+    "word": "再来週",
+    "reading": "さらいしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "week after next"
+    ],
+    "hint": "the week after next"
+  },
+  {
+    "id": "n4-v-0370",
+    "word": "夢",
+    "reading": "ゆめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dream",
+      "hope"
+    ],
+    "hint": "a dream"
+  },
+  {
+    "id": "n4-v-0371",
+    "word": "喉",
+    "reading": "のど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "throat"
+    ],
+    "hint": "throat"
+  },
+  {
+    "id": "n4-v-0372",
+    "word": "最近",
+    "reading": "さいきん",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "recently",
+      "lately",
+      "these days"
+    ],
+    "hint": "recently, nowadays, in recent years, most recent, latest"
+  },
+  {
+    "id": "n4-v-0373",
+    "word": "周り",
+    "reading": "まわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "surroundings",
+      "neighbourhood",
+      "neighborhood",
+      "people surrounding oneself"
+    ],
+    "hint": "surroundings"
+  },
+  {
+    "id": "n4-v-0374",
+    "word": "歴史",
+    "reading": "れきし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "history"
+    ],
+    "hint": "history"
+  },
+  {
+    "id": "n4-v-0375",
+    "word": "不便",
+    "reading": "ふべん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "inconvenience",
+      "inexpediency",
+      "unhandiness"
+    ],
+    "hint": "inconvenience"
+  },
+  {
+    "id": "n4-v-0376",
+    "word": "血",
+    "reading": "ち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blood",
+      "ancestry"
+    ],
+    "hint": "blood"
+  },
+  {
+    "id": "n4-v-0377",
+    "word": "〜続ける",
+    "reading": "つづける",
+    "pos": [
+      "v1",
+      "vt",
+      "aux"
+    ],
+    "en": [
+      "to continue",
+      "to keep up",
+      "to keep on",
+      "to continue ..."
+    ],
+    "hint": "to continue doing ~; to continue, to keep up"
+  },
+  {
+    "id": "n4-v-0378",
+    "word": "毛",
+    "reading": "け",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hair",
+      "fur",
+      "wool"
+    ],
+    "hint": "hair, fur"
+  },
+  {
+    "id": "n4-v-0379",
+    "word": "ひどい",
+    "reading": "ひどい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "very bad",
+      "terrible",
+      "awful"
+    ],
+    "hint": "terrible, awful, unfair, cruel"
+  },
+  {
+    "id": "n4-v-0380",
+    "word": "例えば",
+    "reading": "たとえば",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "for example",
+      "for instance",
+      "e.g.",
+      "supposing"
+    ],
+    "hint": "for example, e.g."
+  },
+  {
+    "id": "n4-v-0381",
+    "word": "なかなか",
+    "reading": "なかなか",
+    "alt": [
+      "中々"
+    ],
+    "pos": [
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "very",
+      "considerably",
+      "easily"
+    ],
+    "hint": "very, considerably, quite"
+  },
+  {
+    "id": "n4-v-0382",
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "alt": [
+      "随分"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "extremely",
+      "surprisingly"
+    ],
+    "hint": "extremely"
+  },
+  {
+    "id": "n4-v-0383",
+    "word": "〜やすい",
+    "reading": "やすい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "easy to ..."
+    ],
+    "hint": "easy to do ~"
+  },
+  {
+    "id": "n4-v-0384",
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "closet (built into the wall, usu. with sliding doors)",
+      "(built-in) wardrobe"
+    ],
+    "hint": "closet"
+  },
+  {
+    "id": "n4-v-0385",
+    "word": "電灯",
+    "reading": "でんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "electric light"
+    ],
+    "hint": "electric light"
+  },
+  {
+    "id": "n4-v-0386",
+    "word": "しかる",
+    "reading": "しかる",
+    "alt": [
+      "叱る"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to scold",
+      "to chide",
+      "to rebuke"
+    ],
+    "hint": "to scold"
+  },
+  {
+    "id": "n4-v-0387",
+    "word": "サンダル",
+    "reading": "サンダル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sandal"
+    ],
+    "hint": "sandal"
+  },
+  {
+    "id": "n4-v-0388",
+    "word": "びっくりする",
+    "reading": "びっくりする",
+    "pos": [
+      "vs",
+      "vi",
+      "adv"
+    ],
+    "en": [
+      "to be surprised",
+      "to be amazed",
+      "to be frightened"
+    ],
+    "hint": "to be surprised"
+  },
+  {
+    "id": "n4-v-0389",
+    "word": "うまい",
+    "reading": "うまい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "skillful",
+      "skilful",
+      "skilled",
+      "delicious"
+    ],
+    "hint": "delicious; skillful; fortunate"
+  },
+  {
+    "id": "n4-v-0390",
+    "word": "変える",
+    "reading": "かえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to change",
+      "to alter",
+      "to transform"
+    ],
+    "hint": "to change, to alter, to vary"
+  },
+  {
+    "id": "n4-v-0391",
+    "word": "講堂",
+    "reading": "こうどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "auditorium",
+      "lecture hall"
+    ],
+    "hint": "auditorium"
+  },
+  {
+    "id": "n4-v-0392",
+    "word": "子",
+    "reading": "こ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "child",
+      "kid",
+      "teenager",
+      "(one's) child"
+    ],
+    "hint": "child"
+  },
+  {
+    "id": "n4-v-0393",
+    "word": "沸かす",
+    "reading": "わかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to boil",
+      "to heat (a liquid)",
+      "to prepare (a bath, hot drink)"
+    ],
+    "hint": "to boil"
+  },
+  {
+    "id": "n4-v-0394",
+    "word": "レジ",
+    "reading": "レジ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(cash) register"
+    ],
+    "hint": "register"
+  },
+  {
+    "id": "n4-v-0395",
+    "word": "しばらく",
+    "reading": "しばらく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "for a while",
+      "for some time"
+    ],
+    "hint": "little while"
+  },
+  {
+    "id": "n4-v-0396",
+    "word": "特に",
+    "reading": "とくに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "particularly",
+      "especially",
+      "in particular"
+    ],
+    "hint": "particularly"
+  },
+  {
+    "id": "n4-v-0397",
+    "word": "空く",
+    "reading": "あく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to open (e.g. doors)",
+      "to open (e.g. business, etc.)"
+    ],
+    "hint": "to open, to become empty (vacant)"
+  },
+  {
+    "id": "n4-v-0398",
+    "word": "計画",
+    "reading": "けいかくする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "plan",
+      "project",
+      "schedule"
+    ],
+    "hint": "plan, project, schedule"
+  },
+  {
+    "id": "n4-v-0399",
+    "word": "通り",
+    "reading": "とおり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "street",
+      "road",
+      "avenue"
+    ],
+    "hint": "~ Street, ~ Avenue"
+  },
+  {
+    "id": "n4-v-0400",
+    "word": "下着",
+    "reading": "したぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "underwear",
+      "undergarment",
+      "underclothes"
+    ],
+    "hint": "underwear"
+  },
+  {
+    "id": "n4-v-0401",
+    "word": "経済",
+    "reading": "けいざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "economy",
+      "economics"
+    ],
+    "hint": "economics, finance, economy"
+  },
+  {
+    "id": "n4-v-0402",
+    "word": "こう",
+    "reading": "こう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "in this way",
+      "like this",
+      "so"
+    ],
+    "hint": "like this, this way"
+  },
+  {
+    "id": "n4-v-0403",
+    "word": "是非",
+    "reading": "ぜひ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "certainly",
+      "without fail"
+    ],
+    "hint": "certainly, by all means; without fail"
+  },
+  {
+    "id": "n4-v-0404",
+    "word": "裏",
+    "reading": "うら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opposite side",
+      "bottom",
+      "other side"
+    ],
+    "hint": "reverse side, back"
+  },
+  {
+    "id": "n4-v-0405",
+    "word": "ため",
+    "reading": "ため",
+    "alt": [
+      "為"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "good",
+      "advantage",
+      "benefit"
+    ],
+    "hint": "good, advantage, in order to"
+  },
+  {
+    "id": "n4-v-0406",
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "en": [
+      "to be"
+    ],
+    "hint": "(hon.) to be"
+  },
+  {
+    "id": "n4-v-0407",
+    "word": "変わる",
+    "reading": "かわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to change",
+      "to be transformed",
+      "to be altered"
+    ],
+    "hint": "to change (v.i.), to be transformed, to vary"
+  },
+  {
+    "id": "n4-v-0408",
+    "word": "以外",
+    "reading": "いがい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "excluding",
+      "except (for)",
+      "apart from"
+    ],
+    "hint": "other than, with the exception of, excepting"
+  },
+  {
+    "id": "n4-v-0409",
+    "word": "済む",
+    "reading": "すむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to finish",
+      "to end",
+      "to be completed"
+    ],
+    "hint": "to finish, to end"
+  },
+  {
+    "id": "n4-v-0410",
+    "word": "ハンバーグ",
+    "reading": "ハンバーグ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Hamburg steak",
+      "hamburger steak"
+    ],
+    "hint": "hamburger steak"
+  },
+  {
+    "id": "n4-v-0411",
+    "word": "市",
+    "reading": "し",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "city"
+    ],
+    "hint": "city"
+  },
+  {
+    "id": "n4-v-0412",
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "drawer"
+    ],
+    "hint": "drawer"
+  },
+  {
+    "id": "n4-v-0413",
+    "word": "遊び",
+    "reading": "あそび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "play",
+      "playing",
+      "game",
+      "play (in a mechanism, e.g. a steering wheel)"
+    ],
+    "hint": "play"
+  },
+  {
+    "id": "n4-v-0414",
+    "word": "支度",
+    "reading": "したくする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "preparation",
+      "arrangements"
+    ],
+    "hint": "preparation"
+  },
+  {
+    "id": "n4-v-0415",
+    "word": "見える",
+    "reading": "みえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be seen",
+      "to be visible",
+      "to be in sight"
+    ],
+    "hint": "to be visible; -- polite verb meaning 来る (くる) --"
+  },
+  {
+    "id": "n4-v-0416",
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "enough",
+      "sufficient",
+      "plenty"
+    ],
+    "hint": "enough"
+  },
+  {
+    "id": "n4-v-0417",
+    "word": "音",
+    "reading": "おと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sound",
+      "noise",
+      "(musical) note"
+    ],
+    "hint": "sound, note"
+  },
+  {
+    "id": "n4-v-0418",
+    "word": "きっと",
+    "reading": "きっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "surely",
+      "undoubtedly",
+      "almost certainly"
+    ],
+    "hint": "surely, definitely, undoubtedly, certainly"
+  },
+  {
+    "id": "n4-v-0419",
+    "word": "まず",
+    "reading": "まず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "first (of all)",
+      "firstly",
+      "to begin with"
+    ],
+    "hint": "first (of all), to start with"
+  },
+  {
+    "id": "n4-v-0420",
+    "word": "遠く",
+    "reading": "とおく",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "far away",
+      "distant place",
+      "a (great) distance"
+    ],
+    "hint": "far away, distant"
+  }
+]

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "n4-cz-001",
+    "title": { "en": "What I learned at my part-time job (a student's composition)", "zhHant": "我從打工學到的事（學生的作文）" },
+    "text": [
+      "{私|わたし}は{去年|きょねん}の4{月|がつ}から、{駅|えき}の{前|まえ}のコンビニでアルバイトをしています。{日本語|にほんご}の{勉強|べんきょう}の（１）{始|はじ}めましたが、{最初|さいしょ}はとても{大変|たいへん}でした。お{客|きゃく}さんの{話|はな}し{方|かた}が{速|はや}くて、{何|なに}を{言|い}っているのか、よく（２）からです。",
+      "ある{日|ひ}、{私|わたし}はお{客|きゃく}さんに{頼|たの}まれたものとちがうものを{渡|わた}して（３）。お{客|きゃく}さんはとても{怒|おこ}っていました。（４）、{店長|てんちょう}は{私|わたし}をしからないで、「わからないときは、もう{一度|いちど}{聞|き}けばいいんだよ」と{言|い}ってくれました。",
+      "それからは、わからないことがあったら、すぐにもう{一度|いちど}{聞|き}く（５）しています。{今|いま}では、お{客|きゃく}さんと{少|すこ}し{話|はな}せるようになって、{毎日|まいにち}の{仕事|しごと}が{楽|たの}しくなりました。"
+    ],
+    "translation": {
+      "en": "Since April last year, I have been working part-time at a convenience store in front of the station. I started it for my Japanese studies, but at first it was very hard. That's because the customers spoke fast, and I often didn't understand what they were saying.\nOne day, I gave a customer something different from what they had asked for. The customer was very angry. But the manager didn't scold me. Instead, the manager said, \"When you don't understand, you can just ask again.\"\nSince then, whenever there is something I don't understand, I make a point of asking again right away. Now I can talk a little with customers, and my work every day has become fun.",
+      "zhHant": "我從去年四月開始，在車站前面的便利商店打工。我是為了學日文才開始的，可是一開始非常辛苦。因為客人說話很快，我常常聽不太懂他們在說什麼。\n有一天，我拿給客人的東西和他要的不一樣。客人非常生氣。可是，店長沒有罵我，還對我說：「聽不懂的時候，再問一次就好了。」\n從那以後，只要有不懂的地方，我都會盡量馬上再問一次。現在，我已經可以和客人聊一點天，每天的工作也變得很開心了。"
+    },
+    "blanks": [
+      {
+        "options": ["ように", "ために", "のに", "ながら"],
+        "answer": 1,
+        "explain": {
+          "en": "A noun + の + ために gives a purpose: {日本語|にほんご}の{勉強|べんきょう}のために (for my Japanese studies). After a noun + の, ように means \"like\" ({勉強|べんきょう}のように = like studying), which makes no sense here, and のに and ながら cannot follow の.",
+          "zhHant": "名詞＋「の」＋「ために」表示目的：「{日本語|にほんご}の{勉強|べんきょう}のために」（為了學日文）。名詞＋「の」後面接「ように」是『像…一樣』的意思（「{勉強|べんきょう}のように」），在這裡意思不通；「のに」和「ながら」都不能接在「の」後面。"
+        }
+      },
+      {
+        "options": ["わかった", "わからなかった", "わかっていた", "わかれば"],
+        "answer": 1,
+        "explain": {
+          "en": "The sentence explains why the job was hard at first, so it must say that the writer did not understand, in the past: よくわからなかったからです. わかった and わかっていた say the opposite (understood), and the conditional わかれば cannot come before からです.",
+          "zhHant": "這句話說明一開始很辛苦的原因，所以要用過去的否定：「よくわからなかったからです」（常常聽不懂）。「わかった」和「わかっていた」意思相反（聽懂了），條件形「わかれば」不能接「からです」。"
+        }
+      },
+      {
+        "options": ["おきました", "みました", "しまいました", "ありました"],
+        "answer": 2,
+        "explain": {
+          "en": "〜てしまいました shows that something went wrong by mistake and the speaker regrets it: {渡|わた}してしまいました. 〜ておきました means doing something in advance, 〜てみました means trying something on purpose, and 〜てありました describes a state someone has prepared; none of them fits a mistake that made the customer angry.",
+          "zhHant": "「〜てしまいました」表示不小心做錯了、覺得後悔：「{渡|わた}してしまいました」。「〜ておきました」是事先做好，「〜てみました」是刻意試試看，「〜てありました」是描述有人準備好的狀態，都不符合惹客人生氣的失誤。"
+        }
+      },
+      {
+        "options": ["それで", "それに", "でも", "たとえば"],
+        "answer": 2,
+        "explain": {
+          "en": "The customer was very angry, yet the manager did not scold the writer: the second sentence goes against what you would expect, so でも (but). それで (so) would make the manager's kindness a result of the customer's anger, それに adds a similar point, and たとえば introduces an example.",
+          "zhHant": "客人非常生氣，可是店長沒有罵作者，後一句和一般預想的相反，所以用「でも」（可是）。「それで」（所以）會變成店長不罵人是因為客人生氣，「それに」是追加類似的事情，「たとえば」是舉例，都不合。"
+        }
+      },
+      {
+        "options": ["ように", "ために", "そうに", "までに"],
+        "answer": 0,
+        "explain": {
+          "en": "〜ようにしています means \"I make a point of doing\" something as a habit: もう{一度|いちど}{聞|き}くようにしています. ために gives a purpose and cannot go straight into しています, そうに follows a verb stem ({降|ふ}りそうに), and までに marks a deadline.",
+          "zhHant": "「〜ようにしています」表示平常盡量、刻意這麼做：「もう{一度|いちど}{聞|き}くようにしています」。「ために」表示目的，不能直接接「しています」；「そうに」要接動詞的「ます」形語幹（「{降|ふ}りそうに」）；「までに」表示期限。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4-cz-002",
+    "title": { "en": "An e-mail to a friend before moving", "zhHant": "搬家前寫給朋友的電子郵件" },
+    "text": [
+      "さくらさん",
+      "お{元気|げんき}ですか。{実|じつ}は、{来月|らいげつ}{大阪|おおさか}に{引|ひ}っ{越|こ}す（１）になりました。{会社|かいしゃ}から、{大阪|おおさか}の{事務所|じむしょ}で{働|はたら}いてほしいと{言|い}われたんです。{大阪|おおさか}には{一度|いちど}も{行|い}ったことがないので、{少|すこ}し{心配|しんぱい}です。（２）、{向|む}こうには{知|し}っている{人|ひと}が{一人|ひとり}もいません。",
+      "{引|ひ}っ{越|こ}す{前|まえ}に、{一度|いちど}{会|あ}いませんか。さくらさんの{都合|つごう}が（３）、{来週|らいしゅう}の{土曜日|どようび}はどうですか。{駅|えき}の{近|ちか}くに{新|あたら}しいイタリア{料理|りょうり}の{店|みせ}ができたそうなので、そこへ{行|い}ってみたいです。",
+      "それから、{前|まえ}にさくらさんに（４）{本|ほん}を、まだ{返|かえ}していませんでしたね。{本当|ほんとう}にすみません。{会|あ}うときに{持|も}って{行|い}きます。{今|いま}、{部屋|へや}の{荷物|にもつ}を{箱|はこ}に{入|い}れている（５）ですが、{本|ほん}が{多|おお}くて、なかなか{終|お}わりません。",
+      "{大阪|おおさか}に{来|く}ることがあったら、ぜひ{連絡|れんらく}してくださいね。",
+      "ジョン"
+    ],
+    "translation": {
+      "en": "Sakura,\nHow are you? Actually, I'm going to move to Osaka next month. My company told me they want me to work at their Osaka office. I've never been to Osaka even once, so I'm a little worried. What's more, I don't know a single person there.\nShall we meet once before I move? If it suits you, how about next Saturday? I heard a new Italian restaurant has opened near the station, so I'd like to try it.\nAlso, I still haven't given back the book I borrowed from you a while ago, have I? I'm really sorry. I'll bring it when we meet. Right now I'm in the middle of packing the things in my room into boxes, but I have so many books that it's taking forever.\nIf you ever come to Osaka, be sure to get in touch.\nJohn",
+      "zhHant": "櫻：\n你好嗎？其實，我下個月要搬到大阪了。公司說希望我去大阪的辦事處工作。我一次也沒去過大阪，所以有點擔心。而且，在那邊我一個認識的人都沒有。\n搬家以前，要不要見一次面？如果你方便的話，下星期六怎麼樣？聽說車站附近開了一家新的義大利餐廳，我想去那裡吃吃看。\n還有，我以前跟你借的書，到現在還沒還你吧。真的很抱歉。見面的時候我會帶過去。我現在正在把房間裡的東西裝進箱子，可是書太多了，怎麼收都收不完。\n如果你有機會來大阪，一定要跟我聯絡喔。\n約翰"
+    },
+    "blanks": [
+      {
+        "options": ["こと", "よう", "ため", "はず"],
+        "answer": 0,
+        "explain": {
+          "en": "〜ことになりました says that something has been decided, often by someone else: {引|ひ}っ{越|こ}すことになりました. The next sentence confirms that the decision came from the company. 〜ようになりました describes a gradual change in ability or habit, and ためになりました and はずになりました do not work here.",
+          "zhHant": "「〜ことになりました」表示事情已經決定了，常常是別人決定的：「{引|ひ}っ{越|こ}すことになりました」。下一句也說明是公司的決定。「〜ようになりました」表示能力或習慣慢慢改變，「ためになりました」和「はずになりました」在這裡都不能用。"
+        }
+      },
+      {
+        "options": ["でも", "だから", "それに", "それでは"],
+        "answer": 2,
+        "explain": {
+          "en": "John has never been to Osaka, and on top of that he doesn't know anyone there: the second sentence adds another reason to worry, so それに (what's more). でも would show contrast, だから would make the second sentence a result of the first, and それでは means \"well then\".",
+          "zhHant": "約翰沒去過大阪，而且在那邊一個認識的人都沒有，後一句是再追加一個擔心的理由，所以用「それに」（而且）。「でも」表示相反，「だから」會變成後一句是前一句的結果，「それでは」是『那麼』，都不合。"
+        }
+      },
+      {
+        "options": ["よければ", "よくても", "よかったのに", "よさそうで"],
+        "answer": 0,
+        "explain": {
+          "en": "〜ば makes a condition: {都合|つごう}がよければ means \"if it suits you\", a polite way to suggest a day. よくても means \"even if it suits you\", よかったのに expresses regret about the past, and よさそうで (\"it looks good, and …\") cannot lead into a suggestion.",
+          "zhHant": "「〜ば」表示條件：「{都合|つごう}がよければ」是『如果你方便的話』，是有禮貌地提議日期的說法。「よくても」是『就算方便也…』，「よかったのに」表示對過去的遺憾，「よさそうで」（看起來不錯，而且…）不能接提議。"
+        }
+      },
+      {
+        "options": ["{借|か}りた", "{貸|か}した", "{借|か}りる", "{貸|か}す"],
+        "answer": 0,
+        "explain": {
+          "en": "John still has the book and is going to give it back ({返|かえ}していません, {持|も}って{行|い}きます), so he borrowed it from Sakura: さくらさんに{借|か}りた{本|ほん}. With {貸|か}した, John would be the lender and would not need to return it. {前|まえ}に shows it happened in the past, so the dictionary forms {借|か}りる and {貸|か}す do not fit.",
+          "zhHant": "約翰還沒還書，打算見面時帶去（「{返|かえ}していません」、「{持|も}って{行|い}きます」），所以是他向櫻借的書：「さくらさんに{借|か}りた{本|ほん}」。如果是「{貸|か}した」，借出書的人就是約翰，他不需要還。「{前|まえ}に」表示是以前的事，所以辭書形「{借|か}りる」和「{貸|か}す」都不合。"
+        }
+      },
+      {
+        "options": ["ところ", "ばかり", "はず", "まま"],
+        "answer": 0,
+        "explain": {
+          "en": "〜ているところです means \"I am in the middle of doing it right now\": {箱|はこ}に{入|い}れているところです. ばかり and まま cannot follow 〜ている like this, and はず is for things you expect but cannot see for yourself, not for what you are doing now.",
+          "zhHant": "「〜ているところです」表示現在正在做某件事：「{箱|はこ}に{入|い}れているところです」。「ばかり」和「まま」不能這樣接在「〜ている」後面；「はず」用在推測自己看不到的事情，不能用來說自己現在正在做的事。"
+        }
+      }
+    ]
+  }
+]

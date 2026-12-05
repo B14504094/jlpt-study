@@ -1,0 +1,641 @@
+{
+  "topic": "proverbs",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "shared-with-chinese",
+      "title": { "en": "Sayings Chinese has too", "zhHant": "中文也有的諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many Japanese proverbs came from Chinese classics, so a Taiwanese learner often knows the idea already. In Japanese, though, they are read with Japanese readings, and the wording may be a little different. Learn the Japanese form exactly; reading the Chinese saying aloud in Japanese does not work.",
+            "zhHant": "很多日本諺語源自中國古籍，所以台灣學習者常常一看就懂意思。不過日語是用日語的讀法來唸，說法也可能和中文稍有不同。要把日語的形式記清楚，直接把中文成語用日語唸出來是行不通的。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{良薬|りょうやく}は{口|くち}に{苦|にが}し",
+              "meaning": {
+                "en": "Literally \"good medicine is bitter in the mouth\". Advice that is good for you is often hard to hear.",
+                "zhHant": "字面是『好藥吃起來是苦的』。對自己有益的忠告，往往不好聽。"
+              },
+              "note": {
+                "en": "The same idea as the Chinese saying about good medicine and honest advice. {苦|にが}し is the old form of {苦|にが}い.",
+                "zhHant": "和中文的『良藥苦口，忠言逆耳』同義。「{苦|にが}し」是「{苦|にが}い」的古老說法。"
+              }
+            },
+            {
+              "ja": "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず",
+              "meaning": {
+                "en": "Literally \"spilt water does not go back onto the tray\". What is done cannot be undone, especially a broken relationship or a careless word.",
+                "zhHant": "字面是『潑出去的水回不到盤子上』。做過的事無法挽回，常指破裂的關係或說錯的話。"
+              },
+              "note": {
+                "en": "It comes from the same old Chinese story as the Chinese saying about spilt water. {盆|ぼん} is a tray, and ず is an old negative, like ない. English has \"It's no use crying over spilt milk\".",
+                "zhHant": "和中文的『覆水難收』出自同一個典故。「{盆|ぼん}」是托盤，「ず」是古老的否定，相當於「ない」。"
+              }
+            },
+            {
+              "ja": "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず",
+              "meaning": {
+                "en": "Literally \"a frog in a well does not know the great sea\". Someone who has only seen a small world and thinks it is everything.",
+                "zhHant": "字面是『井裡的青蛙不知道大海』。比喻見識狹小，以為自己看到的就是全世界。"
+              },
+              "note": {
+                "en": "The same picture as the Chinese idiom of the frog at the bottom of a well. {蛙|かわず} is an old reading of {蛙|かえる}. People often say just the first half: {井|い}の{中|なか}の{蛙|かわず}.",
+                "zhHant": "和中文的『井底之蛙』是同樣的比喻。「{蛙|かわず}」是「{蛙|かえる}」的古老讀法。常常只說前半句：「{井|い}の{中|なか}の{蛙|かわず}」。"
+              }
+            },
+            {
+              "ja": "{備|そな}えあれば{憂|うれ}いなし",
+              "meaning": { "en": "If you are prepared, you have nothing to worry about.", "zhHant": "事先做好準備，就不必擔心。" },
+              "note": {
+                "en": "The same idea as the Chinese saying about being prepared. {備|そな}え is preparation, {憂|うれ}い is worry, and なし is an old way of saying ない. Often heard about earthquakes and emergency kits.",
+                "zhHant": "和中文的『有備無患』同義。「{備|そな}え」是準備，「{憂|うれ}い」是擔憂，「なし」是「ない」的古老說法。常用在地震、防災包等話題。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{先生|せんせい}の{注意|ちゅうい}は{厳|きび}しいですが、{良薬|りょうやく}は{口|くち}に{苦|にが}しです。",
+              "en": "The teacher's criticism is harsh, but good advice is often hard to hear.",
+              "zhHant": "老師的提醒很嚴厲，不過良藥苦口嘛。"
+            },
+            {
+              "ja": "{一度|いちど}{言|い}ってしまった{言葉|ことば}は{戻|もど}りません。{覆水|ふくすい}{盆|ぼん}に{返|かえ}らずです。",
+              "en": "Words once spoken can't be taken back. What's done is done.",
+              "zhHant": "話一說出口就收不回來了，覆水難收啊。"
+            },
+            {
+              "ja": "{自分|じぶん}の{町|まち}しか{知|し}らないと、{井|い}の{中|なか}の{蛙|かわず}になってしまいますよ。",
+              "en": "If you only know your own town, you'll end up like a frog in a well.",
+              "zhHant": "如果只知道自己住的城鎮，就會變成井底之蛙喔。"
+            },
+            {
+              "ja": "{地震|じしん}のために、{水|みず}と{食料|しょくりょう}を{用意|ようい}しておきましょう。{備|そな}えあれば{憂|うれ}いなしです。",
+              "en": "Let's keep water and food ready in case of an earthquake. If you're prepared, there's nothing to worry about.",
+              "zhHant": "為了防範地震，先把水和食物準備好吧。有備無患。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-proverbs-01",
+          "ask": {
+            "en": "Which proverb means \"What is done cannot be undone\"?",
+            "zhHant": "哪一句諺語和中文的『覆水難收』意思相同？"
+          },
+          "options": [
+            "{備|そな}えあれば{憂|うれ}いなし",
+            "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず",
+            "{良薬|りょうやく}は{口|くち}に{苦|にが}し",
+            "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず: spilt water cannot go back onto the tray. The others are about being prepared, about advice that is hard to hear, and about someone who knows only a small world.",
+            "zhHant": "「{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず」：潑出去的水回不到盤子上。其他三句分別是有備無患、良藥苦口，以及見識狹小的井底之蛙。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-02",
+          "ja": "{井|い}の{中|なか}の（　）{大海|たいかい}を{知|し}らず",
+          "options": ["{猫|ねこ}", "{蛙|かわず}", "{魚|さかな}", "{鳥|とり}"],
+          "answer": 1,
+          "translation": { "en": "A frog in a well does not know the great sea.", "zhHant": "井底之蛙，不知大海。" },
+          "explain": {
+            "en": "The animal is a frog, just as in the Chinese idiom, and here it has the old reading {蛙|かわず}. A proverb is fixed, so no other animal can take its place.",
+            "zhHant": "和中文成語一樣，這裡的動物是青蛙，而且用古老的讀法「{蛙|かわず}」。諺語的說法是固定的，不能換成別的動物。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-03",
+          "ask": {
+            "en": "A friend says your essay has a lot of mistakes. It hurts to hear, but she is right and it will help you. Which proverb fits?",
+            "zhHant": "朋友說你的作文錯誤很多。雖然聽了難過，但她說得對，對你也有幫助。哪一句諺語最適合？"
+          },
+          "options": [
+            "{備|そな}えあれば{憂|うれ}いなし",
+            "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず",
+            "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず",
+            "{良薬|りょうやく}は{口|くち}に{苦|にが}し"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "{良薬|りょうやく}は{口|くち}に{苦|にが}し: good advice, like good medicine, can be unpleasant. Nothing here is about preparing, about something that cannot be undone, or about a narrow view of the world.",
+            "zhHant": "「{良薬|りょうやく}は{口|くち}に{苦|にが}し」：好的忠告就像好藥一樣，可能不好受。這個情況和事先準備、無法挽回或見識狹小都無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "learning-sayings",
+      "title": { "en": "Learning and asking", "zhHant": "學習與發問" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These four sayings are useful for anyone learning a language. Two of them have old grammar: the よ in {慣|な}れよ is an old command ending, and the ぬ in {聞|き}かぬ is the old negative you met in {知|し}らぬが{仏|ほとけ}.",
+            "zhHant": "下面四句諺語對學語言的人特別有用。其中兩句有古老的文法：「{慣|な}れよ」的「よ」是古老的命令形語尾，「{聞|き}かぬ」的「ぬ」就是在「{知|し}らぬが{仏|ほとけ}」裡學過的古老否定。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{習|なら}うより{慣|な}れよ",
+              "meaning": {
+                "en": "Literally \"get used to it rather than being taught\". You learn a skill best by doing it again and again, not only by listening to explanations.",
+                "zhHant": "字面是『與其讓人教，不如自己去習慣』。技能要靠反覆實際去做才學得會，不能只聽說明。"
+              },
+              "note": {
+                "en": "Said about languages, sports, cooking and machines. English has \"Practice makes perfect\".",
+                "zhHant": "常用在語言、運動、做菜、操作機器等。中文有『熟能生巧』。"
+              }
+            },
+            {
+              "ja": "{聞|き}くは{一時|いっとき}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}",
+              "meaning": {
+                "en": "Asking makes you feel embarrassed for a moment; not asking leaves you not knowing, and embarrassed, all your life.",
+                "zhHant": "問人只會丟臉一下子，不問卻會丟臉一輩子。"
+              },
+              "note": {
+                "en": "Encourages people to ask when they do not understand. {一時|いっとき} means a short while, and {聞|き}かぬ is the old form of {聞|き}かない.",
+                "zhHant": "鼓勵人不懂就問。「{一時|いっとき}」是短暫的時間，「{聞|き}かぬ」是「{聞|き}かない」的古老說法。"
+              }
+            },
+            {
+              "ja": "{失敗|しっぱい}は{成功|せいこう}のもと",
+              "meaning": {
+                "en": "Failure is where success comes from. You learn from your mistakes, and they lead you to success.",
+                "zhHant": "失敗是成功的根源。從錯誤中學習，最後就能成功。"
+              },
+              "note": {
+                "en": "Very close to the Chinese saying that failure is the mother of success, and Japanese also says {失敗|しっぱい}は{成功|せいこう}の{母|はは}. もと means origin or source.",
+                "zhHant": "和中文的『失敗為成功之母』幾乎一樣，日語也有「{失敗|しっぱい}は{成功|せいこう}の{母|はは}」的說法。「もと」是根源的意思。"
+              }
+            },
+            {
+              "ja": "{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}",
+              "meaning": {
+                "en": "Literally \"if three people get together, they have the wisdom of Monju\". Ordinary people can find a good idea if they think about it together.",
+                "zhHant": "字面是『三個人聚在一起，就有文殊菩薩的智慧』。平凡的人一起想，也能想出好主意。"
+              },
+              "note": {
+                "en": "{文殊|もんじゅ} is Manjushri, the Buddhist figure of wisdom. Chinese has a similar saying about three cobblers and the wise Zhuge Liang.",
+                "zhHant": "「{文殊|もんじゅ}」是代表智慧的文殊菩薩。中文有類似的『三個臭皮匠，勝過一個諸葛亮』。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{教科書|きょうかしょ}を{読|よ}むだけでは{上手|じょうず}になりません。どんどん{話|はな}しましょう。{習|なら}うより{慣|な}れよです。",
+              "en": "Just reading the textbook won't make you good at it. Speak as much as you can. Practice makes perfect.",
+              "zhHant": "光讀課本是不會進步的。多開口說吧，熟能生巧。"
+            },
+            {
+              "ja": "{分|わ}からないときは{先生|せんせい}に{聞|き}きましょう。{聞|き}くは{一時|いっとき}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}ですよ。",
+              "en": "When you don't understand, ask the teacher. Asking is only embarrassing for a moment.",
+              "zhHant": "不懂的時候就問老師吧。問人只丟臉一下子，不問可是丟臉一輩子喔。"
+            },
+            {
+              "ja": "{試験|しけん}に{落|お}ちましたが、{失敗|しっぱい}は{成功|せいこう}のもとです。また{頑張|がんば}ります。",
+              "en": "I failed the exam, but failure is how you learn. I'll try again.",
+              "zhHant": "考試沒考過，不過失敗為成功之母，我會再加油的。"
+            },
+            {
+              "ja": "{一人|ひとり}で{考|かんが}えないで、みんなで{相談|そうだん}しましょう。{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}です。",
+              "en": "Don't think it over alone; let's all talk about it. Three heads are better than one.",
+              "zhHant": "不要一個人想，大家一起商量吧。三個臭皮匠，勝過一個諸葛亮。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-proverbs-04",
+          "ask": {
+            "en": "A classmate is too shy to ask the teacher a question. Which proverb could you say to encourage her?",
+            "zhHant": "同學不好意思問老師問題。你可以用哪一句諺語鼓勵她？"
+          },
+          "options": [
+            "{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}",
+            "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず",
+            "{聞|き}くは{一時|いっとき}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}",
+            "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "This saying tells you that the embarrassment of asking soon passes, while not knowing stays with you. {三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ} is about thinking together in a group, not about asking a teacher.",
+            "zhHant": "這句諺語告訴你，問問題的尷尬很快就過去，不懂卻會一直跟著你。「{三人|さんにん}{寄|よ}れば{文殊|もんじゅ}の{知恵|ちえ}」是說大家一起想辦法，和問老師無關。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-05",
+          "ask": { "en": "What does {習|なら}うより{慣|な}れよ advise?", "zhHant": "「{習|なら}うより{慣|な}れよ」給人什麼建議？" },
+          "options": [
+            { "en": "Learn by doing it again and again, not only by being taught.", "zhHant": "與其只聽人教，不如反覆實際去做。" },
+            { "en": "Always find a good teacher before you start.", "zhHant": "開始之前一定要先找到好老師。" },
+            { "en": "Do not try anything new.", "zhHant": "不要嘗試新的事物。" },
+            { "en": "Ask other people when you do not understand.", "zhHant": "不懂的時候要問別人。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{慣|な}れよ is an old command, \"get used to it\": practice teaches you more than explanations do. Asking when you do not understand is the message of a different saying, {聞|き}くは{一時|いっとき}の{恥|はじ}….",
+            "zhHant": "「{慣|な}れよ」是古老的命令形，意思是『去習慣它』：實際練習比聽說明學得更多。不懂就問是另一句諺語「{聞|き}くは{一時|いっとき}の{恥|はじ}…」的意思。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-06",
+          "ja": "{失敗|しっぱい}は{成功|せいこう}の（　）",
+          "options": ["みち", "あと", "もと", "まえ"],
+          "answer": 2,
+          "translation": { "en": "Failure is the source of success.", "zhHant": "失敗為成功之母。" },
+          "explain": {
+            "en": "The saying uses もと, \"origin, source\". There is also a version with {母|はは}, like the Chinese saying, but みち, あと and まえ are not used.",
+            "zhHant": "這句諺語用「もと」，意思是『根源』。也有像中文一樣用「{母|はは}」的說法，但不用「みち」「あと」「まえ」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "animal-sayings",
+      "title": { "en": "Animals that teach a lesson", "zhHant": "動物帶來的教訓" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Animals appear in many proverbs. The first two below are about wasting something on someone who cannot appreciate it or will not listen. The third praises people who do not show off, and the last one has two meanings that are both used today.",
+            "zhHant": "很多諺語裡都有動物。下面前兩句是說把東西浪費在不懂得珍惜或不肯聽的人身上；第三句稱讚不愛炫耀的人；最後一句有兩種意思，現在都有人用。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{猫|ねこ}に{小判|こばん}",
+              "meaning": {
+                "en": "Literally \"gold coins to a cat\". Something valuable is wasted on someone who does not know its worth.",
+                "zhHant": "字面是『給貓金幣』。把貴重的東西給不懂它價值的人，等於白費。"
+              },
+              "note": {
+                "en": "A {小判|こばん} was an old gold coin. {豚|ぶた}に{真珠|しんじゅ} (\"pearls to a pig\") means the same; English has \"pearls before swine\".",
+                "zhHant": "「{小判|こばん}」是古代的金幣。「{豚|ぶた}に{真珠|しんじゅ}」（給豬珍珠）意思相同。"
+              }
+            },
+            {
+              "ja": "{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}",
+              "meaning": {
+                "en": "Literally \"Buddhist prayers into a horse's ear\". Advice is wasted because the listener does not listen at all.",
+                "zhHant": "字面是『對著馬耳朵唸佛』。忠告完全聽不進去，說了也是白說。"
+              },
+              "note": {
+                "en": "Close to the Chinese idiom about playing music to a cow. English has \"in one ear and out the other\".",
+                "zhHant": "和中文的『對牛彈琴』『馬耳東風』意思相近。"
+              }
+            },
+            {
+              "ja": "{能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}す",
+              "meaning": {
+                "en": "Literally \"a skilled hawk hides its claws\". Truly able people do not show off their talent.",
+                "zhHant": "字面是『有本事的老鷹會把爪子藏起來』。真正有能力的人不會炫耀自己的才能。"
+              },
+              "note": {
+                "en": "{能|のう} means skill or talent. Often said with admiration about a quiet person who turns out to be very good at something.",
+                "zhHant": "「{能|のう}」是才能的意思。常在發現安靜的人原來很厲害時，帶著佩服說這句話。中文有『真人不露相』。"
+              }
+            },
+            {
+              "ja": "{犬|いぬ}も{歩|ある}けば{棒|ぼう}に{当|あ}たる",
+              "meaning": {
+                "en": "Literally \"even a dog, if it walks around, runs into a stick\". If you go out and do things, something will happen to you: originally bad luck, but today often good luck.",
+                "zhHant": "字面是『狗出去走走，也會碰到棒子』。只要出門、採取行動，就會遇到一些事：原本指倒楣的事，現在也常指好運。"
+              },
+              "note": {
+                "en": "Originally a warning: the dog gets hit with a stick. Many people now use it to mean that chances come to those who get out and try, so check the context.",
+                "zhHant": "原本是一種警告：狗會挨棍子打。現在很多人用它表示『主動出去，機會就會來』，所以要看上下文判斷。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{料理|りょうり}をしない{私|わたし}に{高|たか}い{包丁|ほうちょう}をくれても、{猫|ねこ}に{小判|こばん}です。",
+              "en": "Giving an expensive kitchen knife to me, when I never cook, is a waste.",
+              "zhHant": "送很貴的菜刀給不做菜的我，根本是浪費。"
+            },
+            {
+              "ja": "{弟|おとうと}に{何度|なんど}「{勉強|べんきょう}しなさい」と{言|い}っても、{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}です。",
+              "en": "However many times I tell my little brother to study, it goes in one ear and out the other.",
+              "zhHant": "不管叫弟弟用功讀書多少次，他都當耳邊風。"
+            },
+            {
+              "ja": "{静|しず}かな{山田|やまだ}さんがピアノがとても{上手|じょうず}で、びっくりしました。{能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}すですね。",
+              "en": "Quiet Ms Yamada turned out to be a wonderful pianist. I was amazed. She never showed off about it!",
+              "zhHant": "文靜的山田小姐原來鋼琴彈得那麼好，嚇了我一跳。真是真人不露相呢。"
+            },
+            {
+              "ja": "{散歩|さんぽ}に{出|で}かけたら、{昔|むかし}の{友達|ともだち}に{会|あ}いました。{犬|いぬ}も{歩|ある}けば{棒|ぼう}に{当|あ}たるですね。",
+              "en": "I went out for a walk and ran into an old friend. Go out, and things happen!",
+              "zhHant": "出門散步，結果遇到了老朋友。果然出去走走就會碰到好事呢。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-proverbs-07",
+          "ask": {
+            "en": "Your brother never listens to your advice, however often you give it. Which proverb fits?",
+            "zhHant": "不管你給弟弟多少次建議，他都聽不進去。哪一句諺語最適合？"
+          },
+          "options": [
+            "{能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}す",
+            "{犬|いぬ}も{歩|ある}けば{棒|ぼう}に{当|あ}たる",
+            "{失敗|しっぱい}は{成功|せいこう}のもと",
+            "{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "{馬|うま}の{耳|みみ}に{念仏|ねんぶつ} is advice that the listener does not take in at all. The hawk is about hiding your talent, the dog about things happening when you go out, and {失敗|しっぱい}は{成功|せいこう}のもと about learning from failure.",
+            "zhHant": "「{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}」是忠告完全聽不進去。老鷹那句是不炫耀才能，狗那句是出門就會碰到事情，「{失敗|しっぱい}は{成功|せいこう}のもと」是從失敗中學習。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-08",
+          "ja": "{料理|りょうり}をしない{人|ひと}に{高|たか}い{包丁|ほうちょう}をあげても、{猫|ねこ}に（　）です。",
+          "options": ["{小判|こばん}", "{念仏|ねんぶつ}", "{真珠|しんじゅ}", "{棒|ぼう}"],
+          "answer": 0,
+          "translation": {
+            "en": "Giving an expensive kitchen knife to someone who never cooks is a waste.",
+            "zhHant": "送很貴的菜刀給不做菜的人，根本是浪費。"
+          },
+          "explain": {
+            "en": "The saying is {猫|ねこ}に{小判|こばん}, gold coins to a cat. Pearls go to a pig in the other version ({豚|ぶた}に{真珠|しんじゅ}), so {猫|ねこ}に{真珠|しんじゅ} is not a proverb. {念仏|ねんぶつ} goes with the horse, and {棒|ぼう} with the dog.",
+            "zhHant": "這句諺語是「{猫|ねこ}に{小判|こばん}」，給貓金幣。珍珠是給豬的（「{豚|ぶた}に{真珠|しんじゅ}」），所以沒有「{猫|ねこ}に{真珠|しんじゅ}」的說法。「{念仏|ねんぶつ}」配的是馬，「{棒|ぼう}」配的是狗。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-09",
+          "ask": {
+            "en": "A quiet classmate turns out to be the best player on the team, but she never talks about it. Which proverb fits?",
+            "zhHant": "一個安靜的同學原來是隊上最厲害的選手，但她從來不提。哪一句諺語最適合？"
+          },
+          "options": [
+            "{猫|ねこ}に{小判|こばん}",
+            "{能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}す",
+            "{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}",
+            "{井|い}の{中|なか}の{蛙|かわず}{大海|たいかい}を{知|し}らず"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "A skilled hawk hides its claws: truly able people do not show off. The cat and the horse are about something wasted, and the frog is someone who knows only a small world.",
+            "zhHant": "有本事的老鷹會藏起爪子：真正有能力的人不會炫耀。貓和馬那兩句是說白費，青蛙那句是見識狹小。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people-sayings",
+      "title": { "en": "Getting along with people", "zhHant": "與人相處" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These four sayings are about friends, relationships and fitting in. The first one is good advice for anyone living abroad.",
+            "zhHant": "下面四句諺語和朋友、人際關係以及融入環境有關。第一句對住在國外的人來說是很好的建議。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え",
+              "meaning": {
+                "en": "Literally \"when you enter a village, follow the village\". When you live in a new place, follow its customs.",
+                "zhHant": "字面是『進到一個村子，就要依從那個村子』。到了新的地方，就要遵守當地的習慣。"
+              },
+              "note": {
+                "en": "The same idea as the Chinese idiom about following local customs; English has \"When in Rome, do as the Romans do\". {入|い}って is an old reading of {入|はい}って, and {従|したが}え is the command form of {従|したが}う (to follow).",
+                "zhHant": "和中文的『入境隨俗』同義。「{入|い}って」是「{入|はい}って」的古老讀法，「{従|したが}え」是「{従|したが}う」（遵從）的命令形。"
+              }
+            },
+            {
+              "ja": "{親|した}しき{仲|なか}にも{礼儀|れいぎ}あり",
+              "meaning": { "en": "Even between close friends, there should be good manners.", "zhHant": "再親近的關係，也要有禮貌。" },
+              "note": {
+                "en": "Said when someone becomes too casual, for example by borrowing things without asking. {親|した}しき is the old form of {親|した}しい, and あり of ある.",
+                "zhHant": "常用在有人太隨便的時候，例如沒問一聲就借東西。「{親|した}しき」是「{親|した}しい」的古老說法，「あり」是「ある」。"
+              }
+            },
+            {
+              "ja": "{類|るい}は{友|とも}を{呼|よ}ぶ",
+              "meaning": {
+                "en": "Literally \"a kind calls its friends\". People with similar tastes or characters come together.",
+                "zhHant": "字面是『同類會呼喚朋友』。興趣或個性相似的人會聚在一起。"
+              },
+              "note": {
+                "en": "Close to the Chinese saying that things of a kind gather together. English has \"Birds of a feather flock together\".",
+                "zhHant": "和中文的『物以類聚』意思相近。"
+              }
+            },
+            {
+              "ja": "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる",
+              "meaning": {
+                "en": "Literally \"after the rain falls, the ground hardens\". After a quarrel or some trouble, things become more stable than before.",
+                "zhHant": "字面是『下過雨，地面反而變得更結實』。經歷爭吵或風波之後，關係反而比以前更穩固。"
+              },
+              "note": {
+                "en": "Often said after friends or a couple make up. {地|じ} here means the ground. Chinese has a similar saying about becoming friends only after a fight.",
+                "zhHant": "常用在朋友或情侶和好之後。這裡的「{地|じ}」是地面的意思。中文有類似的『不打不相識』。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{日本|にほん}では、{家|いえ}に{入|はい}るときに{靴|くつ}を{脱|ぬ}ぎます。{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}えですね。",
+              "en": "In Japan you take your shoes off when you go into a house. When in Rome, do as the Romans do.",
+              "zhHant": "在日本，進屋時要脫鞋。真是入境隨俗啊。"
+            },
+            {
+              "ja": "{友達|ともだち}の{物|もの}を{使|つか}うときも、{一言|ひとこと}{聞|き}きましょう。{親|した}しき{仲|なか}にも{礼儀|れいぎ}ありです。",
+              "en": "Even when you use a friend's things, ask first. Good manners matter even between friends.",
+              "zhHant": "用朋友的東西時，也要先問一聲。再好的朋友也要有禮貌。"
+            },
+            {
+              "ja": "{私|わたし}の{友達|ともだち}は、みんな{漫画|まんが}が{大好|だいす}きです。{類|るい}は{友|とも}を{呼|よ}ぶですね。",
+              "en": "All my friends love manga. Birds of a feather!",
+              "zhHant": "我的朋友都超愛漫畫。真是物以類聚呢。"
+            },
+            {
+              "ja": "{大|おお}げんかをしましたが、{前|まえ}より{仲|なか}がよくなりました。{雨|あめ}{降|ふ}って{地|じ}{固|かた}まるです。",
+              "en": "We had a big fight, but now we get on better than before. After the rain, the ground is firmer.",
+              "zhHant": "我們大吵了一架，結果感情反而比以前更好。真是不打不相識。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-proverbs-10",
+          "ask": {
+            "en": "Which proverb is closest to \"When in Rome, do as the Romans do\"?",
+            "zhHant": "哪一句諺語和中文的『入境隨俗』意思最接近？"
+          },
+          "options": [
+            "{類|るい}は{友|とも}を{呼|よ}ぶ",
+            "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え",
+            "{親|した}しき{仲|なか}にも{礼儀|れいぎ}あり",
+            "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え: in a new place, follow the local ways. The others are about similar people coming together, manners between friends, and things getting better after trouble.",
+            "zhHant": "「{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え」：到了新地方就依照當地的做法。其他三句分別是物以類聚、朋友之間也要有禮貌，以及風波過後關係更穩固。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-11",
+          "ask": {
+            "en": "Two friends had a big argument, and now they are closer than ever. Which proverb fits?",
+            "zhHant": "兩個朋友大吵了一架，現在感情比以前更好。哪一句諺語最適合？"
+          },
+          "options": [
+            "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず",
+            "{類|るい}は{友|とも}を{呼|よ}ぶ",
+            "{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}",
+            "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "After the rain the ground hardens: trouble can leave a relationship stronger. {覆水|ふくすい}{盆|ぼん}に{返|かえ}らず says almost the opposite, that some damage cannot be repaired.",
+            "zhHant": "下過雨地面更結實：風波過後，關係反而更穩固。「{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず」的意思幾乎相反，是說有些傷害無法挽回。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-12",
+          "ja": "{親|した}しき{仲|なか}にも（　）あり",
+          "options": ["{友|とも}", "{礼儀|れいぎ}", "{憂|うれ}い", "{恥|はじ}"],
+          "answer": 1,
+          "translation": { "en": "Even between close friends, there should be good manners.", "zhHant": "再親近的關係，也要有禮貌。" },
+          "explain": {
+            "en": "The saying is about manners, {礼儀|れいぎ}: being close is no excuse for being rude. {憂|うれ}い belongs to {備|そな}えあれば{憂|うれ}いなし, and {恥|はじ} to {聞|き}くは{一時|いっとき}の{恥|はじ}….",
+            "zhHant": "這句諺語講的是禮貌「{礼儀|れいぎ}」：關係再好，也不能失禮。「{憂|うれ}い」出自「{備|そな}えあれば{憂|うれ}いなし」，「{恥|はじ}」出自「{聞|き}くは{一時|いっとき}の{恥|はじ}…」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "old-forms-in-use",
+      "title": { "en": "Old forms, and proverbs in conversation", "zhHant": "古老的語形，以及在對話中使用諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "As at N5, these proverbs keep forms from older Japanese. You only need to understand them, not use them in your own sentences. Keep each proverb exactly as it is: {返|かえ}らない or {慣|な}れなさい would break the saying.",
+            "zhHant": "和 N5 一樣，這些諺語保留了古老日語的語形。只要看得懂就好，不需要用在自己的句子裡。諺語一定要照原樣說，改成「{返|かえ}らない」或「{慣|な}れなさい」就不是諺語了。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Form in the proverb", "zhHant": "諺語裡的形式" },
+            { "en": "Everyday equivalent", "zhHant": "現代的說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Proverb", "zhHant": "諺語" }
+          ],
+          "rows": [
+            ["{苦|にが}し", "{苦|にが}い", { "en": "is bitter", "zhHant": "苦" }, "{良薬|りょうやく}は{口|くち}に{苦|にが}し"],
+            ["{返|かえ}らず", "{返|かえ}らない", { "en": "does not return", "zhHant": "回不來" }, "{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず"],
+            ["なし", "ない", { "en": "there is no", "zhHant": "沒有" }, "{備|そな}えあれば{憂|うれ}いなし"],
+            ["{慣|な}れよ", "{慣|な}れなさい", { "en": "get used to it (a command)", "zhHant": "要習慣（命令）" }, "{習|なら}うより{慣|な}れよ"],
+            ["{聞|き}かぬ", "{聞|き}かない", { "en": "not ask", "zhHant": "不問" }, "{聞|き}くは{一時|いっとき}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}"],
+            ["{親|した}しき", "{親|した}しい", { "en": "close, intimate", "zhHant": "親近的" }, "{親|した}しき{仲|なか}にも{礼儀|れいぎ}あり"],
+            ["あり", "ある", { "en": "there is", "zhHant": "有" }, "{親|した}しき{仲|なか}にも{礼儀|れいぎ}あり"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To bring a proverb into conversation, put ですね, と{言|い}いますね or と{言|い}いますから after it, or start with よく{言|い}うでしょう. When everyone knows a saying, you can say just the first half: {井|い}の{中|なか}の{蛙|かわず}.",
+            "zhHant": "在對話中使用諺語時，可以在後面加「ですね」「と{言|い}いますね」「と{言|い}いますから」，或是先說「よく{言|い}うでしょう」。大家都熟悉的諺語，也可以只說前半句：「{井|い}の{中|なか}の{蛙|かわず}」。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "陳",
+              "ja": "{日本|にほん}に{来|き}てから、{毎日|まいにち}{日本語|にほんご}で{話|はな}すようにしています。",
+              "en": "Since coming to Japan, I've been making a point of speaking Japanese every day.",
+              "zhHant": "來日本以後，我每天都盡量用日語說話。"
+            },
+            {
+              "speaker": "田中",
+              "ja": "いいですね。{習|なら}うより{慣|な}れよと{言|い}いますから。",
+              "en": "That's great. Practice makes perfect, as they say.",
+              "zhHant": "很好啊。俗話說熟能生巧嘛。"
+            },
+            {
+              "speaker": "陳",
+              "ja": "でも、{分|わ}からない{言葉|ことば}を{聞|き}くのが{恥|は}ずかしいんです。",
+              "en": "But I feel embarrassed asking about words I don't know.",
+              "zhHant": "可是我不好意思問不懂的詞。"
+            },
+            {
+              "speaker": "田中",
+              "ja": "{聞|き}くは{一時|いっとき}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}ですよ。どんどん{聞|き}いてください。",
+              "en": "Asking is only embarrassing for a moment. Ask as much as you like.",
+              "zhHant": "問人只丟臉一下子，不問可是丟臉一輩子喔。儘管問吧。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-proverbs-13",
+          "ask": {
+            "en": "What is the everyday form of {返|かえ}らず in {覆水|ふくすい}{盆|ぼん}に{返|かえ}らず?",
+            "zhHant": "「{覆水|ふくすい}{盆|ぼん}に{返|かえ}らず」的「{返|かえ}らず」，現代的說法是什麼？"
+          },
+          "options": ["{返|かえ}ります", "{返|かえ}れ", "{返|かえ}れば", "{返|かえ}らない"],
+          "answer": 3,
+          "explain": {
+            "en": "ず is an old negative ending, so {返|かえ}らず means {返|かえ}らない, \"does not return\". {返|かえ}れ is a command and {返|かえ}れば means \"if it returns\".",
+            "zhHant": "「ず」是古老的否定語尾，所以「{返|かえ}らず」就是「{返|かえ}らない」（回不來）。「{返|かえ}れ」是命令形，「{返|かえ}れば」是『如果回來的話』。"
+          }
+        },
+        {
+          "id": "n4-q-proverbs-14",
+          "ask": { "en": "Which is the proverb in its correct form?", "zhHant": "哪一個是諺語正確的形式？" },
+          "options": [
+            "{親|した}しい{仲|なか}にも{礼儀|れいぎ}がある",
+            "{親|した}しき{仲|なか}にも{礼儀|れいぎ}あり",
+            "{親|した}しき{仲|なか}にも{礼儀|れいぎ}ある",
+            "{親|した}しい{仲|なか}にも{礼儀|れいぎ}あり"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "The saying keeps both old forms: {親|した}しき and あり. A modern version such as {親|した}しい{仲|なか}にも{礼儀|れいぎ}がある is easy to understand, but it is no longer the proverb.",
+            "zhHant": "這句諺語保留了「{親|した}しき」和「あり」兩個古老形式。改成「{親|した}しい{仲|なか}にも{礼儀|れいぎ}がある」雖然聽得懂，但已經不是諺語了。"
+          }
+        }
+      ]
+    }
+  ]
+}

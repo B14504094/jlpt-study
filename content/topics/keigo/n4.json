@@ -1,0 +1,386 @@
+{
+  "topic": "keigo",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "sonkeigo-verbs",
+      "title": { "en": "{尊敬語|そんけいご}: special verbs that raise the other person", "zhHant": "「{尊敬語|そんけいご}」：抬高對方的特殊動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{尊敬語|そんけいご} raises the person who does the action. Use it for the actions of teachers, bosses, customers and older people you do not know well, and never for your own actions. The most common verbs have a special {尊敬語|そんけいご} word, and these are best learned as vocabulary.",
+            "zhHant": "「{尊敬語|そんけいご}」用來抬高做動作的人。用在老師、上司、客人和不太熟的長輩的動作上，絕對不能用在自己的動作上。最常用的動詞都有特別的「{尊敬語|そんけいご}」說法，最好當作單字記下來。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Plain verb", "zhHant": "一般動詞" },
+            { "en": "{尊敬語|そんけいご}", "zhHant": "「{尊敬語|そんけいご}」" },
+            { "en": "ます form", "zhHant": "「ます形」" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["いる、{行|い}く、{来|く}る", "いらっしゃる", "いらっしゃいます", "{先生|せんせい}は{研究室|けんきゅうしつ}にいらっしゃいます。"],
+            ["{言|い}う", "おっしゃる", "おっしゃいます", "{先生|せんせい}がそうおっしゃいました。"],
+            ["する", "なさる", "なさいます", "お{飲|の}み{物|もの}は{何|なに}になさいますか。"],
+            ["{食|た}べる、{飲|の}む", "{召|め}し{上|あ}がる", "{召|め}し{上|あ}がります", "どうぞ{召|め}し{上|あ}がってください。"],
+            ["{見|み}る", "ご{覧|らん}になる", "ご{覧|らん}になります", "この{写真|しゃしん}をご{覧|らん}になりましたか。"],
+            ["{知|し}っている", "ご{存|ぞん}じだ", "ご{存|ぞん}じです", "{田中|たなか}さんをご{存|ぞん}じですか。"],
+            ["くれる", "くださる", "くださいます", "{先生|せんせい}が{本|ほん}をくださいました。"],
+            ["{寝|ね}る", "お{休|やす}みになる", "お{休|やす}みになります", "{昨夜|ゆうべ}はよくお{休|やす}みになりましたか。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Notice the ます forms. いらっしゃる, おっしゃる, なさる and くださる drop る and take い, not り: いらっしゃいます, not いらっしゃります. Some of their command forms are phrases you already know: いらっしゃいませ, ください, and the なさい of {早|はや}く{寝|ね}なさい.",
+            "zhHant": "注意它們的「ます形」。「いらっしゃる」「おっしゃる」「なさる」「くださる」去掉「る」之後接「い」，不是「り」：「いらっしゃいます」，不是「いらっしゃります」。它們的命令形有些就是大家已經學過的說法：「いらっしゃいませ」、「ください」，還有「{早|はや}く{寝|ね}なさい」的「なさい」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-keigo-01",
+          "ask": { "en": "What is the {尊敬語|そんけいご} of {食|た}べる?", "zhHant": "「{食|た}べる」的「{尊敬語|そんけいご}」是什麼？" },
+          "options": ["{召|め}し{上|あ}がる", "いただく", "{拝見|はいけん}する", "{申|もう}す"],
+          "answer": 0,
+          "explain": {
+            "en": "{召|め}し{上|あ}がる raises the person who eats or drinks. いただく is the humble word for your own eating, {拝見|はいけん}する is the humble \"see\", and {申|もう}す the humble \"say\".",
+            "zhHant": "「{召|め}し{上|あ}がる」用來抬高吃喝的人。「いただく」是自己吃東西時的謙讓說法，「{拝見|はいけん}する」是謙讓的『看』，「{申|もう}す」是謙讓的『說』。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-02",
+          "ja": "{先生|せんせい}が「{明日|あした}はテストです」と（　）。",
+          "options": ["おっしゃいました", "{申|もう}しました", "{申|もう}し{上|あ}げました", "いたしました"],
+          "answer": 0,
+          "translation": { "en": "The teacher said, \"There's a test tomorrow.\"", "zhHant": "老師說：「明天要考試。」" },
+          "explain": {
+            "en": "The teacher is the one speaking, so use the {尊敬語|そんけいご} おっしゃいました. {申|もう}しました and {申|もう}し{上|あ}げました are humble words for your own speaking, and would lower the teacher. いたしました is the humble \"did\".",
+            "zhHant": "說話的是老師，所以用「{尊敬語|そんけいご}」的「おっしゃいました」。「{申|もう}しました」和「{申|もう}し{上|あ}げました」是自己說話時的謙讓說法，用在老師身上會降低老師的地位。「いたしました」是謙讓的『做了』。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-03",
+          "ja": "{先生|せんせい}、{明日|あした}のパーティーには{何時|なんじ}ごろ（　）か。",
+          "options": ["いらっしゃいます", "いらっしゃります", "まいります", "おります"],
+          "answer": 0,
+          "translation": { "en": "Sensei, what time will you be coming to the party tomorrow?", "zhHant": "老師，您明天大約幾點會來派對呢？" },
+          "explain": {
+            "en": "The teacher is coming, so use いらっしゃる, whose ます form is いらっしゃいます with い. いらっしゃります is a common mistake. まいります and おります are humble words for your own coming and being, so they cannot describe the teacher.",
+            "zhHant": "要來的是老師，所以用「いらっしゃる」，它的「ます形」是用「い」的「いらっしゃいます」。「いらっしゃります」是常見的錯誤。「まいります」和「おります」是自己來、自己在的謙讓說法，不能用在老師身上。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kenjougo-verbs",
+      "title": { "en": "{謙譲語|けんじょうご}: special verbs that lower yourself", "zhHant": "「{謙譲語|けんじょうご}」：降低自己的特殊動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{謙譲語|けんじょうご} works the other way round: you lower your own actions, or those of your family, to show respect to the person you are talking to or about. It is for your side only. Using it for a teacher's action would lower the teacher, which is rude.",
+            "zhHant": "「{謙譲語|けんじょうご}」的方向正好相反：降低自己（或家人）的動作，來表示對聽話者或話題人物的尊敬。只能用在自己這邊。如果用在老師的動作上，就等於降低了老師的地位，很失禮。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Plain verb", "zhHant": "一般動詞" },
+            { "en": "{謙譲語|けんじょうご}", "zhHant": "「{謙譲語|けんじょうご}」" },
+            { "en": "ます form", "zhHant": "「ます形」" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["いる", "おる", "おります", "{午後|ごご}は{家|いえ}におります。"],
+            ["{行|い}く、{来|く}る", "まいる", "まいります", "{明日|あした}、{九時|くじ}にまいります。"],
+            ["{言|い}う", "{申|もう}す、{申|もう}し{上|あ}げる", "{申|もう}します", "{陳|ちん}と{申|もう}します。"],
+            ["する", "いたす", "いたします", "よろしくお{願|ねが}いいたします。"],
+            ["{食|た}べる、{飲|の}む、もらう", "いただく", "いただきます", "お{菓子|かし}をいただきました。"],
+            ["{見|み}る", "{拝見|はいけん}する", "{拝見|はいけん}します", "お{手紙|てがみ}を{拝見|はいけん}しました。"],
+            ["{聞|き}く、{訪|たず}ねる", "{伺|うかが}う", "{伺|うかが}います", "{明日|あした}、お{宅|たく}に{伺|うかが}ってもよろしいですか。"],
+            ["あげる", "さしあげる", "さしあげます", "{先生|せんせい}にお{土産|みやげ}をさしあげました。"],
+            ["{知|し}っている", "{存|ぞん}じておる", "{存|ぞん}じております", "はい、よく{存|ぞん}じております。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{申|もう}す is for saying your name and passing on simple messages; {申|もう}し{上|あ}げる is for words addressed to someone important, as in お{礼|れい}を{申|もう}し{上|あ}げます (I would like to thank you). Notice the pairs: ご{存|ぞん}じですか asks politely if the other person knows, and {存|ぞん}じております answers humbly.",
+            "zhHant": "「{申|もう}す」用在報上自己的名字或轉達簡單的話；「{申|もう}し{上|あ}げる」用在對重要的人說的話，例如「お{礼|れい}を{申|もう}し{上|あ}げます」（向您致謝）。注意成對的說法：「ご{存|ぞん}じですか」是有禮貌地問對方知不知道，「{存|ぞん}じております」是謙虛地回答。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-keigo-04",
+          "ja": "はじめまして。{陳|ちん}と（　）。どうぞよろしくお{願|ねが}いします。",
+          "options": ["{申|もう}します", "おっしゃいます", "いらっしゃいます", "なさいます"],
+          "answer": 0,
+          "translation": { "en": "How do you do? My name is Chen. Nice to meet you.", "zhHant": "初次見面，我姓陳。請多指教。" },
+          "explain": {
+            "en": "Giving your own name is your action, so use the humble {申|もう}します. おっしゃいます, いらっしゃいます and なさいます are {尊敬語|そんけいご}: you would be raising yourself.",
+            "zhHant": "報上自己的名字是自己的動作，所以用謙讓的「{申|もう}します」。「おっしゃいます」「いらっしゃいます」「なさいます」都是「{尊敬語|そんけいご}」，等於在抬高自己。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-05",
+          "ask": { "en": "Which is the {謙譲語|けんじょうご} of {見|み}る?", "zhHant": "「{見|み}る」的「{謙譲語|けんじょうご}」是哪一個？" },
+          "options": ["{拝見|はいけん}する", "ご{覧|らん}になる", "{召|め}し{上|あ}がる", "ご{存|ぞん}じだ"],
+          "answer": 0,
+          "explain": {
+            "en": "{拝見|はいけん}する is for your own looking: お{手紙|てがみ}を{拝見|はいけん}しました. ご{覧|らん}になる is the {尊敬語|そんけいご} \"see\", {召|め}し{上|あ}がる the {尊敬語|そんけいご} \"eat\", and ご{存|ぞん}じだ the {尊敬語|そんけいご} \"know\".",
+            "zhHant": "「{拝見|はいけん}する」用在自己看：「お{手紙|てがみ}を{拝見|はいけん}しました」。「ご{覧|らん}になる」是「{尊敬語|そんけいご}」的『看』，「{召|め}し{上|あ}がる」是『吃』，「ご{存|ぞん}じだ」是『知道』。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-06",
+          "ask": {
+            "en": "A guest asks you {午後|ごご}はご{自宅|じたく}にいらっしゃいますか. You will be at home. Which answer is right?",
+            "zhHant": "客人問你：「{午後|ごご}はご{自宅|じたく}にいらっしゃいますか。」你下午會在家。哪一個回答正確？"
+          },
+          "options": ["はい、{家|いえ}におります。", "はい、{家|いえ}にいらっしゃいます。", "はい、{家|いえ}にまいります。", "はい、{家|いえ}におっしゃいます。"],
+          "answer": 0,
+          "explain": {
+            "en": "You are talking about yourself being at home, so use the humble おります. いらっしゃいます would raise yourself, まいります means \"come, go\" rather than \"be\", and おっしゃいます means \"say\".",
+            "zhHant": "你在說自己會在家，所以用謙讓的「おります」。「いらっしゃいます」等於抬高自己，「まいります」是『來、去』而不是『在』，「おっしゃいます」是『說』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "o-ni-naru",
+      "title": { "en": "お〜になる, お〜する and お〜ください", "zhHant": "「お〜になる」「お〜する」和「お〜ください」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Verbs without a special word use a pattern built on the ます-stem, the part before ます: {待|ま}ちます → {待|ま}ち. For {尊敬語|そんけいご}, put お in front and になる after: お{待|ま}ちになる. For {謙譲語|けんじょうご}, put お in front and する after: お{待|ま}ちする. For a polite request, use お〜ください: お{待|ま}ちください.",
+            "zhHant": "沒有特殊說法的動詞，就用「ます形」去掉「ます」的部分來套句型：「{待|ま}ちます」→「{待|ま}ち」。「{尊敬語|そんけいご}」是在前面加「お」、後面加「になる」：「お{待|ま}ちになる」。「{謙譲語|けんじょうご}」是在前面加「お」、後面加「する」：「お{待|ま}ちする」。有禮貌地請求時用「お〜ください」：「お{待|ま}ちください」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "{尊敬語|そんけいご}: お〜になる", "zhHant": "「{尊敬語|そんけいご}」：「お〜になる」" },
+            { "en": "{謙譲語|けんじょうご}: お〜する", "zhHant": "「{謙譲語|けんじょうご}」：「お〜する」" },
+            { "en": "Request: お〜ください", "zhHant": "請求：「お〜ください」" }
+          ],
+          "rows": [
+            ["{待|ま}つ", "お{待|ま}ちになる", "お{待|ま}ちする", "お{待|ま}ちください"],
+            ["{持|も}つ", "お{持|も}ちになる", "お{持|も}ちする", "お{持|も}ちください"],
+            ["{送|おく}る", "お{送|おく}りになる", "お{送|おく}りする", "お{送|おく}りください"],
+            ["{使|つか}う", "お{使|つか}いになる", "—", "お{使|つか}いください"],
+            ["{入|はい}る", "お{入|はい}りになる", "—", "お{入|はい}りください"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "お〜する is for something you do for or towards the other person, such as carrying their bag or sending them something. Verbs that you just do yourself, like {使|つか}う or {入|はい}る, do not take it. With する verbs made from Chinese-reading words, use ご instead of お: ご{連絡|れんらく}する, ご{案内|あんない}する, ご{利用|りよう}ください. For even more politeness, いたす can replace する: ご{案内|あんない}いたします.",
+            "zhHant": "「お〜する」用在為對方做、或對對方做的事，例如幫對方拿包包、寄東西給對方。像「{使|つか}う」「{入|はい}る」這種只是自己做的動作，就不能用。由漢語詞構成的「する」動詞，要把「お」換成「ご」：「ご{連絡|れんらく}する」「ご{案内|あんない}する」「ご{利用|りよう}ください」。想要更禮貌，可以把「する」換成「いたす」：「ご{案内|あんない}いたします」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two traps. First, verbs with a special word do not use the pattern: say ご{覧|らん}になる, never お{見|み}になる. Second, there is a lighter {尊敬語|そんけいご} that looks exactly like the passive: {来|こ}られる, {書|か}かれる, {帰|かえ}られる. You will hear it at work and on the news: {社長|しゃちょう}は{何時|なんじ}に{来|こ}られますか.",
+            "zhHant": "有兩個陷阱。第一，有特殊說法的動詞不能套句型：要說「ご{覧|らん}になる」，絕對不能說「お{見|み}になる」。第二，還有一種比較輕的「{尊敬語|そんけいご}」，形式和被動形完全一樣：「{来|こ}られる」「{書|か}かれる」「{帰|かえ}られる」。在職場和新聞中常聽到：「{社長|しゃちょう}は{何時|なんじ}に{来|こ}られますか」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{部長|ぶちょう}はもうお{帰|かえ}りになりました。", "en": "The department manager has already gone home.", "zhHant": "部長已經回去了。" },
+            { "ja": "{重|おも}そうですね。お{持|も}ちしましょうか。", "en": "That looks heavy. Shall I carry it for you?", "zhHant": "看起來很重呢。我來幫您拿吧？" },
+            { "ja": "こちらで{少々|しょうしょう}お{待|ま}ちください。", "en": "Please wait here a moment.", "zhHant": "請在這裡稍候。" },
+            { "ja": "{会議室|かいぎしつ}へご{案内|あんない}します。", "en": "I'll show you to the meeting room.", "zhHant": "我帶您到會議室。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-keigo-07",
+          "ja": "{社長|しゃちょう}はもうお（　）になりました。",
+          "options": ["{帰|かえ}り", "{帰|かえ}る", "{帰|かえ}って", "{帰|かえ}ら"],
+          "answer": 0,
+          "translation": { "en": "The president has already gone home.", "zhHant": "社長已經回去了。" },
+          "explain": {
+            "en": "お〜になる is built on the ます-stem: {帰|かえ}ります → {帰|かえ}り → お{帰|かえ}りになる. The dictionary form, the て-form and the ない-stem cannot go between お and になる.",
+            "zhHant": "「お〜になる」要用「ます形」去掉「ます」的部分：「{帰|かえ}ります」→「{帰|かえ}り」→「お{帰|かえ}りになる」。辭書形、「て形」和「ない形」的語幹都不能放在「お」和「になる」中間。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-08",
+          "ask": { "en": "A customer's bag looks heavy, and you offer to carry it. What do you say?", "zhHant": "客人的包包看起來很重，你想幫忙拿。該怎麼說？" },
+          "options": ["お{持|も}ちしましょうか。", "お{持|も}ちになりましょうか。", "お{持|も}ちください。", "{持|も}ってあげましょうか。"],
+          "answer": 0,
+          "explain": {
+            "en": "Carrying the bag is your action, done for the customer, so the humble お〜する fits: お{持|も}ちしましょうか. お〜になる would raise yourself, お{持|も}ちください asks the customer to hold something, and 〜てあげましょうか sounds as if you are doing them a favour.",
+            "zhHant": "拿包包是你為客人做的動作，所以用謙讓的「お〜する」：「お{持|も}ちしましょうか」。「お〜になる」等於抬高自己，「お{持|も}ちください」是請客人拿著，「〜てあげましょうか」聽起來像在施恩。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-09",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{先生|せんせい}、この{本|ほん}をご{覧|らん}になりましたか。",
+            "{先生|せんせい}、この{本|ほん}をお{見|み}になりましたか。",
+            "{先生|せんせい}、この{本|ほん}を{拝見|はいけん}しましたか。",
+            "{先生|せんせい}、この{本|ほん}をお{見|み}しましたか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{見|み}る has a special {尊敬語|そんけいご} word, ご{覧|らん}になる, so the pattern お{見|み}になる is not used. {拝見|はいけん}する is humble and would lower the teacher, and お{見|み}する is not a real form either.",
+            "zhHant": "「{見|み}る」有特殊的「{尊敬語|そんけいご}」「ご{覧|らん}になる」，所以不能套句型說「お{見|み}になる」。「{拝見|はいけん}する」是謙讓語，會降低老師的地位；「お{見|み}する」也不是正確的說法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gozaimasu",
+      "title": { "en": "ございます and でございます", "zhHant": "「ございます」和「でございます」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "ございます is a very polite あります, and でございます a very polite です. Shop and hotel staff use them with customers, and you hear them in announcements. They are polite towards the listener, so they describe things, not people. For a person, staff use the {尊敬語|そんけいご} でいらっしゃいます instead: {林|はやし}{様|さま}でいらっしゃいますか.",
+            "zhHant": "「ございます」是非常禮貌的「あります」，「でございます」是非常禮貌的「です」。商店和飯店的員工對客人說話時會用，廣播裡也常聽到。它們是對聽話者表示禮貌，所以用來描述東西，而不是人。描述人的時候，員工會改用「{尊敬語|そんけいご}」的「でいらっしゃいます」：「{林|はやし}{様|さま}でいらっしゃいますか」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Everyday polite", "zhHant": "一般禮貌" },
+            { "en": "Very polite (staff to customers)", "zhHant": "非常禮貌（店員對客人）" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["トイレはあちらにあります。", "お{手洗|てあら}いはあちらにございます。", { "en": "The toilets are over there.", "zhHant": "洗手間在那邊。" }],
+            ["{白|しろ}いのもあります。", "{白|しろ}いのもございます。", { "en": "We have white ones too.", "zhHant": "也有白色的。" }],
+            ["こちらは{新|あたら}しい{品物|しなもの}です。", "こちらは{新|あたら}しい{品物|しなもの}でございます。", { "en": "This is a new item.", "zhHant": "這是新商品。" }],
+            ["これでいいですか。", "こちらでよろしいでしょうか。", { "en": "Is this all right?", "zhHant": "這樣可以嗎？" }],
+            ["コーヒーはどうですか。", "コーヒーはいかがでしょうか。", { "en": "Would you like some coffee?", "zhHant": "要不要來杯咖啡？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Notice でしょうか in the last two rows: in place of ですか it makes a question softer and more polite. And you have been saying ございます since your first week: it is the ございます in ありがとうございます and おはようございます.",
+            "zhHant": "注意最後兩行的「でしょうか」：用它代替「ですか」，問句會更委婉、更有禮貌。其實大家從學日語的第一週就在說「ございます」了：「ありがとうございます」和「おはようございます」裡的就是它。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-keigo-10",
+          "ask": {
+            "en": "A shop assistant tells you {靴|くつ}の{売|う}り{場|ば}は3{階|がい}にございます。 Which everyday word does ございます replace here?",
+            "zhHant": "店員對你說：「{靴|くつ}の{売|う}り{場|ば}は3{階|がい}にございます。」這裡的「ございます」相當於哪一個一般說法？"
+          },
+          "options": ["あります", "います", "です", "ください"],
+          "answer": 0,
+          "explain": {
+            "en": "〜にございます is a very polite 〜にあります: \"the shoe department is on the third floor\". でございます would replace です, and people are not described with ございます.",
+            "zhHant": "「〜にございます」是非常禮貌的「〜にあります」：『鞋子賣場在三樓』。「でございます」才是代替「です」，而描述人的時候不用「ございます」。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-11",
+          "ja": "{店員|てんいん}：こちらが{今年|ことし}の{新|あたら}しい{品物|しなもの}（　）。",
+          "options": ["でございます", "にございます", "でいらっしゃいます", "でおります"],
+          "answer": 0,
+          "translation": { "en": "Shop assistant: This is this year's new item.", "zhHant": "店員：這是今年的新商品。" },
+          "explain": {
+            "en": "\"X is Y\" with a thing is です, and its very polite form is でございます. にございます means \"is located at\", でいらっしゃいます is only for people, and でおります is not a real form.",
+            "zhHant": "描述東西『X 是 Y』用「です」，非常禮貌的說法是「でございます」。「にございます」是『在某處』，「でいらっしゃいます」只能用在人身上，「でおります」不是正確的說法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keigo-at-work",
+      "title": { "en": "Keigo at the shop and at the office", "zhHant": "在商店和公司使用敬語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Here is how the pieces fit together. Staff use {尊敬語|そんけいご} for what the customer does (なさる, ご{覧|らん}になる), {謙譲語|けんじょうご} for what they do themselves (お〜する, いたす, おります), and ございます for things.",
+            "zhHant": "來看看這些說法怎麼組合在一起。店員對客人的動作用「{尊敬語|そんけいご}」（「なさる」「ご{覧|らん}になる」），對自己的動作用「{謙譲語|けんじょうご}」（「お〜する」「いたす」「おります」），描述東西則用「ございます」。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "店員", "ja": "いらっしゃいませ。どうぞご{覧|らん}ください。", "en": "Welcome. Please have a look around.", "zhHant": "歡迎光臨。請慢慢看。" },
+            { "speaker": "客", "ja": "すみません、このシャツの{白|しろ}いのはありますか。", "en": "Excuse me, do you have this shirt in white?", "zhHant": "不好意思，這件襯衫有白色的嗎？" },
+            { "speaker": "店員", "ja": "はい、ございます。{少々|しょうしょう}お{待|ま}ちください。", "en": "Yes, we do. One moment, please.", "zhHant": "有的。請稍候。" },
+            { "speaker": "店員", "ja": "お{待|ま}たせいたしました。こちらでございます。", "en": "Thank you for waiting. Here it is.", "zhHant": "讓您久等了。就是這件。" },
+            { "speaker": "客", "ja": "じゃ、これをお{願|ねが}いします。プレゼントなんですが。", "en": "I'll take this, then. It's a present.", "zhHant": "那就麻煩給我這件。是要送人的。" },
+            { "speaker": "店員", "ja": "かしこまりました。では、お{包|つつ}みします。", "en": "Certainly. I'll gift-wrap it for you, then.", "zhHant": "好的。那我幫您包裝。" }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "受付", "ja": "いらっしゃいませ。どちら{様|さま}でしょうか。", "en": "Good afternoon. May I have your name?", "zhHant": "您好。請問您是哪位？" },
+            { "speaker": "客", "ja": "{林|はやし}と{申|もう}します。{三時|さんじ}に{山田|やまだ}{様|さま}とお{約束|やくそく}をしているのですが。", "en": "My name is Hayashi. I have an appointment with Mr Yamada at three.", "zhHant": "敝姓林。我和山田先生約了三點見面。" },
+            { "speaker": "受付", "ja": "{林|はやし}{様|さま}でいらっしゃいますね。お{待|ま}ちしておりました。{会議室|かいぎしつ}へご{案内|あんない}いたします。", "en": "Mr Hayashi, of course. We've been expecting you. I'll show you to the meeting room.", "zhHant": "是林先生吧。我們恭候多時了。我帶您到會議室。" },
+            { "speaker": "受付", "ja": "こちらで{少々|しょうしょう}お{待|ま}ちください。{山田|やまだ}はすぐにまいります。", "en": "Please wait here a moment. Mr Yamada will be with you shortly.", "zhHant": "請在這裡稍候。山田馬上就來。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Did you notice that the receptionist said {山田|やまだ}はすぐにまいります, without さん and with {謙譲語|けんじょうご}? When you speak to someone from outside, people from your own company count as your side. You will learn this properly at N3.",
+            "zhHant": "有沒有注意到櫃台人員說的是「{山田|やまだ}はすぐにまいります」，沒有加「さん」，還用了「{謙譲語|けんじょうご}」？對外面的人說話時，自己公司的人算是自己這邊的人。這一點到 N3 會詳細學。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Common mistakes", "zhHant": "常見的錯誤" },
+          "head": [
+            { "en": "Wrong", "zhHant": "錯誤" },
+            { "en": "Right", "zhHant": "正確" },
+            { "en": "Why", "zhHant": "原因" }
+          ],
+          "rows": [
+            ["{先生|せんせい}がまいりました。", "{先生|せんせい}がいらっしゃいました。", { "en": "まいる is humble: it lowers the teacher.", "zhHant": "「まいる」是謙讓語，會降低老師的地位。" }],
+            ["どうぞ、いただいてください。", "どうぞ、{召|め}し{上|あ}がってください。", { "en": "いただく is only for your own eating.", "zhHant": "「いただく」只能用在自己吃。" }],
+            ["わたしは{明日|あした}、{家|いえ}にいらっしゃいます。", "わたしは{明日|あした}、{家|いえ}におります。", { "en": "Never raise yourself with {尊敬語|そんけいご}.", "zhHant": "絕對不能用「{尊敬語|そんけいご}」抬高自己。" }],
+            ["お{見|み}になりますか。", "ご{覧|らん}になりますか。", { "en": "Verbs with a special word do not use お〜になる.", "zhHant": "有特殊說法的動詞不套「お〜になる」。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-keigo-12",
+          "ask": { "en": "You offer a guest some cake. What do you say?", "zhHant": "你請客人吃蛋糕。該怎麼說？" },
+          "options": ["どうぞ、{召|め}し{上|あ}がってください。", "どうぞ、いただいてください。", "どうぞ、{拝見|はいけん}してください。", "どうぞ、{申|もう}してください。"],
+          "answer": 0,
+          "explain": {
+            "en": "The guest is the one eating, so use the {尊敬語|そんけいご} {召|め}し{上|あ}がる. いただく is humble and only for your own eating. {拝見|はいけん}する (see) and {申|もう}す (say) are humble too, and do not mean \"eat\".",
+            "zhHant": "吃的人是客人，所以用「{尊敬語|そんけいご}」的「{召|め}し{上|あ}がる」。「いただく」是謙讓語，只能用在自己吃。「{拝見|はいけん}する」（看）和「{申|もう}す」（說）也是謙讓語，而且意思不是『吃』。"
+          }
+        },
+        {
+          "id": "n4-q-keigo-13",
+          "ask": {
+            "en": "A customer asks この{本|ほん}、ちょっと{見|み}てもいいですか。 How does the shop assistant answer?",
+            "zhHant": "客人問：「この{本|ほん}、ちょっと{見|み}てもいいですか。」店員該怎麼回答？"
+          },
+          "options": ["はい、どうぞご{覧|らん}ください。", "はい、どうぞ{拝見|はいけん}してください。", "はい、どうぞお{見|み}しください。", "はい、どうぞ{見|み}ていただきます。"],
+          "answer": 0,
+          "explain": {
+            "en": "The customer is the one looking, so the assistant uses the {尊敬語|そんけいご} request ご{覧|らん}ください. {拝見|はいけん}してください would ask the customer to look humbly, お{見|み}しください is not a real form, and {見|み}ていただきます is not a request.",
+            "zhHant": "看的人是客人，所以店員用「{尊敬語|そんけいご}」的請求「ご{覧|らん}ください」。「{拝見|はいけん}してください」等於要客人用謙讓的方式看，「お{見|み}しください」不是正確的說法，「{見|み}ていただきます」也不是請求。"
+          }
+        }
+      ]
+    }
+  ]
+}

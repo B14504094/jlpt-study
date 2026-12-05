@@ -1,0 +1,861 @@
+[
+  {
+    "id": "n4-v-0481",
+    "word": "留守",
+    "reading": "るす",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "absence",
+      "being away from home"
+    ],
+    "hint": "absence; not at home"
+  },
+  {
+    "id": "n4-v-0482",
+    "word": "割合",
+    "reading": "わりあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rate",
+      "ratio",
+      "percentage"
+    ],
+    "hint": "rate, ratio, percentage"
+  },
+  {
+    "id": "n4-v-0483",
+    "word": "寺",
+    "reading": "てら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "temple (Buddhist)"
+    ],
+    "hint": "Buddhist temple"
+  },
+  {
+    "id": "n4-v-0484",
+    "word": "慣れる",
+    "reading": "なれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get used to",
+      "to grow accustomed to",
+      "to become familiar with"
+    ],
+    "hint": "to grow accustomed to"
+  },
+  {
+    "id": "n4-v-0485",
+    "word": "普通",
+    "reading": "ふつう",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "normal",
+      "ordinary",
+      "regular"
+    ],
+    "hint": "common; usual"
+  },
+  {
+    "id": "n4-v-0486",
+    "word": "手伝う",
+    "reading": "てつだう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to help",
+      "to assist",
+      "to aid"
+    ],
+    "hint": "to help"
+  },
+  {
+    "id": "n4-v-0487",
+    "word": "なるほど",
+    "reading": "なるほど",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "I see",
+      "that's right!",
+      "indeed"
+    ],
+    "hint": "I see; I now understand"
+  },
+  {
+    "id": "n4-v-0488",
+    "word": "くださる",
+    "reading": "くださる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to give",
+      "to confer",
+      "to bestow"
+    ],
+    "hint": "(hon.) to give, to confer"
+  },
+  {
+    "id": "n4-v-0489",
+    "word": "息子",
+    "reading": "むすこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "son"
+    ],
+    "hint": "(humble) son"
+  },
+  {
+    "id": "n4-v-0490",
+    "word": "お子さん",
+    "reading": "おこさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "child"
+    ],
+    "hint": "(someone else's) child (polite)"
+  },
+  {
+    "id": "n4-v-0491",
+    "word": "会場",
+    "reading": "かいじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "assembly hall",
+      "meeting place",
+      "venue"
+    ],
+    "hint": "venue, meeting place"
+  },
+  {
+    "id": "n4-v-0492",
+    "word": "笑う",
+    "reading": "わらう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to laugh",
+      "to smile"
+    ],
+    "hint": "to laugh, to smile"
+  },
+  {
+    "id": "n4-v-0493",
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to carry",
+      "to transport",
+      "to move"
+    ],
+    "hint": "to transport, to carry"
+  },
+  {
+    "id": "n4-v-0494",
+    "word": "文学",
+    "reading": "ぶんがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "literature"
+    ],
+    "hint": "literature"
+  },
+  {
+    "id": "n4-v-0495",
+    "word": "光",
+    "reading": "ひかり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "light"
+    ],
+    "hint": "light"
+  },
+  {
+    "id": "n4-v-0496",
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "visit (to someone affected by illness or misfortune)",
+      "call",
+      "inquiry (about someone's health)"
+    ],
+    "hint": "calling on someone who is ill, visit"
+  },
+  {
+    "id": "n4-v-0497",
+    "word": "席",
+    "reading": "せき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seat"
+    ],
+    "hint": "a seat"
+  },
+  {
+    "id": "n4-v-0498",
+    "word": "〜様",
+    "reading": "さま",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "Mrs",
+      "Miss"
+    ],
+    "hint": "Mr., Mrs., Ms."
+  },
+  {
+    "id": "n4-v-0499",
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knowing",
+      "being aware (of)",
+      "(an) acquaintance"
+    ],
+    "hint": "knowing, acquaintance"
+  },
+  {
+    "id": "n4-v-0500",
+    "word": "下る",
+    "reading": "さがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to come down",
+      "to go down",
+      "to fall"
+    ],
+    "hint": "to descend, to drop, to fall"
+  },
+  {
+    "id": "n4-v-0501",
+    "word": "字",
+    "reading": "じ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "character (esp. kanji)",
+      "letter",
+      "written text"
+    ],
+    "hint": "letter; character"
+  },
+  {
+    "id": "n4-v-0502",
+    "word": "アジア",
+    "reading": "アジア",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Asia"
+    ],
+    "hint": "Asia"
+  },
+  {
+    "id": "n4-v-0503",
+    "word": "褒める",
+    "reading": "ほめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to praise",
+      "to commend",
+      "to compliment"
+    ],
+    "hint": "to praise; to say nice things"
+  },
+  {
+    "id": "n4-v-0504",
+    "word": "空く",
+    "reading": "すく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become less crowded",
+      "to thin out",
+      "to get empty"
+    ],
+    "hint": "to be empty (in reference to people), to be less crowded"
+  },
+  {
+    "id": "n4-v-0505",
+    "word": "あ",
+    "reading": "あ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "ah",
+      "oh"
+    ],
+    "hint": "Ah"
+  },
+  {
+    "id": "n4-v-0506",
+    "word": "最も",
+    "reading": "もっとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "most",
+      "extremely"
+    ],
+    "hint": "most"
+  },
+  {
+    "id": "n4-v-0507",
+    "word": "合う",
+    "reading": "あう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to fit",
+      "to match",
+      "to suit"
+    ],
+    "hint": "to fit, to match"
+  },
+  {
+    "id": "n4-v-0508",
+    "word": "〜代",
+    "reading": "だい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "generation",
+      "age",
+      "(school) year"
+    ],
+    "hint": "~ age; period"
+  },
+  {
+    "id": "n4-v-0509",
+    "word": "最後",
+    "reading": "さいご",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "end",
+      "conclusion",
+      "last",
+      "final"
+    ],
+    "hint": "last, end"
+  },
+  {
+    "id": "n4-v-0510",
+    "word": "値段",
+    "reading": "ねだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "price",
+      "cost"
+    ],
+    "hint": "price"
+  },
+  {
+    "id": "n4-v-0511",
+    "word": "退院",
+    "reading": "たいいんする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "leaving hospital",
+      "discharge from hospital"
+    ],
+    "hint": "leaving hospital"
+  },
+  {
+    "id": "n4-v-0512",
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "exhibition"
+    ],
+    "hint": "exhibition"
+  },
+  {
+    "id": "n4-v-0513",
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "exp"
+    ],
+    "en": [
+      "a long time (since the last time)",
+      "first in a long time",
+      "it's been a long time",
+      "long time no see"
+    ],
+    "hint": "it has been a long time; for the first time in a long time"
+  },
+  {
+    "id": "n4-v-0514",
+    "word": "カーテン",
+    "reading": "カーテン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "curtain",
+      "curtains"
+    ],
+    "hint": "curtain"
+  },
+  {
+    "id": "n4-v-0515",
+    "word": "汽車",
+    "reading": "きしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "steam locomotive",
+      "steam train"
+    ],
+    "hint": "train (steam)"
+  },
+  {
+    "id": "n4-v-0516",
+    "word": "遅れる",
+    "reading": "おくれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be late",
+      "to be delayed",
+      "to fall behind schedule"
+    ],
+    "hint": "to (be) become late"
+  },
+  {
+    "id": "n4-v-0517",
+    "word": "見つかる",
+    "reading": "みつかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be found",
+      "to be discovered"
+    ],
+    "hint": "to be found (v.i.), to be discovered"
+  },
+  {
+    "id": "n4-v-0518",
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to eat",
+      "to drink"
+    ],
+    "hint": "-- honorific form of 食べる (たべる) and 飲む (のむ) --"
+  },
+  {
+    "id": "n4-v-0519",
+    "word": "太る",
+    "reading": "ふとる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to put on weight",
+      "to gain weight",
+      "to grow fat"
+    ],
+    "hint": "to gain weight"
+  },
+  {
+    "id": "n4-v-0520",
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "injection",
+      "jab",
+      "shot"
+    ],
+    "hint": "injection"
+  },
+  {
+    "id": "n4-v-0521",
+    "word": "様",
+    "reading": "よう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "way to ...",
+      "method of ...ing"
+    ],
+    "hint": "way, manner, kind"
+  },
+  {
+    "id": "n4-v-0522",
+    "word": "〜おき",
+    "reading": "おき",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "every ...",
+      "every other ...",
+      "at intervals of ..."
+    ],
+    "hint": "after every ~"
+  },
+  {
+    "id": "n4-v-0523",
+    "word": "最初",
+    "reading": "さいしょ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "beginning",
+      "outset",
+      "first"
+    ],
+    "hint": "beginning, first"
+  },
+  {
+    "id": "n4-v-0524",
+    "word": "ご〜",
+    "reading": "ご",
+    "alt": [
+      "御〜"
+    ],
+    "pos": [
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "honorific/polite/humble prefix",
+      "honorific suffix"
+    ],
+    "hint": "honorable ~"
+  },
+  {
+    "id": "n4-v-0525",
+    "word": "安心",
+    "reading": "あんしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na"
+    ],
+    "en": [
+      "peace of mind",
+      "relief",
+      "(sense of) security"
+    ],
+    "hint": "peace of mind, relief"
+  },
+  {
+    "id": "n4-v-0526",
+    "word": "直る",
+    "reading": "なおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get mended",
+      "to be repaired",
+      "to be fixed"
+    ],
+    "hint": "to be fixed"
+  },
+  {
+    "id": "n4-v-0527",
+    "word": "集める",
+    "reading": "あつめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to gather",
+      "to collect",
+      "to assemble"
+    ],
+    "hint": "to collect, to gather (v.t.), to assemble"
+  },
+  {
+    "id": "n4-v-0528",
+    "word": "直す",
+    "reading": "なおす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to repair",
+      "to mend",
+      "to fix"
+    ],
+    "hint": "to correct (v.t.); to fix"
+  },
+  {
+    "id": "n4-v-0529",
+    "word": "続く",
+    "reading": "つづく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to continue (without a break)",
+      "to be unbroken"
+    ],
+    "hint": "to be continued"
+  },
+  {
+    "id": "n4-v-0530",
+    "word": "先輩",
+    "reading": "せんぱい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "senior (at school, work, etc.)",
+      "superior",
+      "elder"
+    ],
+    "hint": "senior members of a group"
+  },
+  {
+    "id": "n4-v-0531",
+    "word": "約束",
+    "reading": "やくそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "promise",
+      "agreement",
+      "arrangement"
+    ],
+    "hint": "arrangement, appointment, promise"
+  },
+  {
+    "id": "n4-v-0532",
+    "word": "世話",
+    "reading": "せわする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "care",
+      "looking after",
+      "help"
+    ],
+    "hint": "looking after; to look after"
+  },
+  {
+    "id": "n4-v-0533",
+    "word": "近所",
+    "reading": "きんじょ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "neighbourhood",
+      "neighborhood",
+      "vicinity"
+    ],
+    "hint": "neighborhood"
+  },
+  {
+    "id": "n4-v-0534",
+    "word": "将来",
+    "reading": "しょうらい",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "future",
+      "(future) prospects"
+    ],
+    "hint": "(in the) future; prospects"
+  },
+  {
+    "id": "n4-v-0535",
+    "word": "億",
+    "reading": "おく",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "hundred million",
+      "100,000,000",
+      "10^8"
+    ],
+    "hint": "hundred million"
+  },
+  {
+    "id": "n4-v-0536",
+    "word": "数学",
+    "reading": "すうがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mathematics"
+    ],
+    "hint": "mathematics"
+  },
+  {
+    "id": "n4-v-0537",
+    "word": "文化",
+    "reading": "ぶんか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "culture",
+      "civilization",
+      "civilisation"
+    ],
+    "hint": "culture"
+  },
+  {
+    "id": "n4-v-0538",
+    "word": "払う",
+    "reading": "はらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pay (e.g. money, bill)",
+      "to pay (e.g. attention)",
+      "to show (e.g. respect, concern)"
+    ],
+    "hint": "to pay"
+  },
+  {
+    "id": "n4-v-0539",
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(social) custom",
+      "practice",
+      "convention"
+    ],
+    "hint": "custom (in reference to culture)"
+  },
+  {
+    "id": "n4-v-0540",
+    "word": "焼ける",
+    "reading": "やける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be roasted",
+      "to be thoroughly cooked"
+    ],
+    "hint": "to burn, to be roasted"
+  }
+]

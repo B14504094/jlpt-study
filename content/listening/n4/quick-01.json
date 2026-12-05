@@ -1,0 +1,146 @@
+[
+  {
+    "id": "n4-ls-024",
+    "format": "quick",
+    "title": { "en": "Leaving first", "zhHant": "先下班" },
+    "script": [{ "speaker": "M", "ja": "お{先|さき}に{失礼|しつれい}します。" }],
+    "options": ["お{先|さき}にどうぞ。", "お{疲|つか}れさまでした。", "{失礼|しつれい}しました。"],
+    "answer": 1,
+    "translation": {
+      "en": "Man: I'll be going now. (Excuse me for leaving before you.)\n1. Please, go ahead.\n2. Thanks for your hard work. See you.\n3. Sorry to have bothered you.",
+      "zhHant": "男：我先告辭了。\n1. 您先請。\n2. 辛苦了。\n3. 打擾了。"
+    },
+    "explain": {
+      "en": "When a colleague leaves first with お{先|さき}に{失礼|しつれい}します, the usual reply is お{疲|つか}れさまでした. お{先|さき}にどうぞ ('after you') is said when you let someone go first, for example through a door, and {失礼|しつれい}しました is said when you leave a room or apologize. Both reuse words from the line, but neither fits.",
+      "zhHant": "同事說「お{先|さき}に{失礼|しつれい}します」先下班時，一般回答「お{疲|つか}れさまでした」（辛苦了）。「お{先|さき}にどうぞ」是讓別人先走，例如讓人先進門時說的；「{失礼|しつれい}しました」是離開房間或道歉時說的。兩個都用了相同的字，但都不適合這個場合。"
+    }
+  },
+  {
+    "id": "n4-ls-025",
+    "format": "quick",
+    "title": { "en": "Some cake", "zhHant": "請吃蛋糕" },
+    "script": [{ "speaker": "F", "ja": "よかったら、このケーキ、{召|め}し{上|あ}がってください。" }],
+    "options": ["ありがとうございます。いただきます。", "ありがとうございます。{召|め}し{上|あ}がります。", "いいえ、どういたしまして。"],
+    "answer": 0,
+    "translation": {
+      "en": "Woman: If you'd like, please have some of this cake.\n1. Thank you. I'll have some.\n2. Thank you. I will dine. (an honorific verb used about yourself)\n3. Oh no, you're welcome.",
+      "zhHant": "女：不嫌棄的話，請吃這個蛋糕。\n1. 謝謝，那我就不客氣了。\n2. 謝謝，我要享用了。（把尊敬語用在自己身上）\n3. 不會，不客氣。"
+    },
+    "explain": {
+      "en": "{召|め}し{上|あ}がる is the honorific word for eating, used only for the other person's action. For your own eating you use the humble いただきます, so option 1 is right, and option 2 sounds as if you were raising yourself up. どういたしまして answers a thank-you, but nobody thanked you.",
+      "zhHant": "「{召|め}し{上|あ}がる」是『吃』的尊敬語，只能用在對方的動作。自己吃的時候用謙讓語「いただきます」，所以選項1正確；選項2等於是用尊敬語抬高自己。「どういたしまして」是回答別人道謝的，但對方並沒有道謝。"
+    }
+  },
+  {
+    "id": "n4-ls-026",
+    "format": "quick",
+    "title": { "en": "Sorry about yesterday", "zhHant": "昨天的事，對不起" },
+    "script": [{ "speaker": "M", "ja": "{昨日|きのう}は{待|ま}たせちゃって、ごめんね。" }],
+    "options": ["うん、どういたしまして。", "ううん、{待|ま}たせてごめんね。", "ううん、{気|き}にしないで。"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: Sorry I kept you waiting yesterday.\n1. Yeah, you're welcome.\n2. No, sorry I kept you waiting.\n3. No worries, don't think about it.",
+      "zhHant": "男：昨天讓妳等，對不起喔。\n1. 嗯，不客氣。\n2. 不會，讓你等了，對不起喔。\n3. 不會啦，別放在心上。"
+    },
+    "explain": {
+      "en": "To an apology you usually answer ううん、{気|き}にしないで (don't worry about it). Option 2 apologizes for keeping him waiting, but he was the one who was late, and どういたしまして is a reply to thanks, not to an apology.",
+      "zhHant": "回應道歉時，常說「ううん、{気|き}にしないで」（別放在心上）。選項2是在為『讓對方等』道歉，但遲到的是對方；「どういたしまして」是回答道謝的話，不是回答道歉的。"
+    }
+  },
+  {
+    "id": "n4-ls-027",
+    "format": "quick",
+    "title": { "en": "Tomorrow's party", "zhHant": "明天的派對" },
+    "script": [{ "speaker": "F", "ja": "{明日|あした}のパーティー、{来|こ}られそう？" }],
+    "options": ["うん、{行|い}けると{思|おも}う。", "うん、{来|こ}られそうだね。", "うん、すごく{楽|たの}しかったよ。"],
+    "answer": 0,
+    "translation": {
+      "en": "Woman: Do you think you'll be able to come to the party tomorrow?\n1. Yeah, I think I can go.\n2. Yeah, it looks like they can come.\n3. Yeah, it was really fun.",
+      "zhHant": "女：明天的派對，你應該能來吧？\n1. 嗯，我想我可以去。\n2. 嗯，看起來他們能來呢。\n3. 嗯，超好玩的。"
+    },
+    "explain": {
+      "en": "The question asks whether you will be able to come, so you answer about yourself, from your own side: {行|い}けると{思|おも}う (I think I can go). {来|こ}られそうだね comments on someone else coming, as if the question were not about you, and {楽|たの}しかった talks about a party that is already over.",
+      "zhHant": "對方問你能不能來，所以要從自己的角度回答：「{行|い}けると{思|おも}う」（我想我可以去）。「{来|こ}られそうだね」像是在評論別人能不能來，沒有回答自己的情況；「{楽|たの}しかった」說的是已經結束的派對。"
+    }
+  },
+  {
+    "id": "n4-ls-028",
+    "format": "quick",
+    "title": { "en": "After the exam", "zhHant": "考完試" },
+    "script": [{ "speaker": "M", "ja": "{昨日|きのう}の{試験|しけん}、どうだった？" }],
+    "options": ["{来週|らいしゅう}の{月曜日|げつようび}だよ。", "うん、{頑張|がんば}ってね。", "{思|おも}っていたより{簡単|かんたん}だったよ。"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: How was yesterday's exam?\n1. It's next Monday.\n2. Yeah, good luck.\n3. It was easier than I'd thought.",
+      "zhHant": "男：昨天的考試考得怎麼樣？\n1. 是下週一喔。\n2. 嗯，加油喔。\n3. 比我想的還簡單。"
+    },
+    "explain": {
+      "en": "どうだった？ asks how something went, so you give your impression: {思|おも}っていたより{簡単|かんたん}だった. Option 1 answers 'when is it?', which makes no sense for yesterday's exam, and {頑張|がんば}ってね is said to someone before a test, not to the person asking.",
+      "zhHant": "「どうだった？」問的是結果或感想，所以回答「{思|おも}っていたより{簡単|かんたん}だった」（比想像中簡單）。選項1回答的是『什麼時候考』，但考試是昨天；「{頑張|がんば}ってね」是考試前對要考試的人說的，不是回答問話的人。"
+    }
+  },
+  {
+    "id": "n4-ls-029",
+    "format": "quick",
+    "title": { "en": "Did you read my email?", "zhHant": "看過郵件了嗎？" },
+    "script": [{ "speaker": "F", "ja": "{部長|ぶちょう}、{昨日|きのう}お{送|おく}りしたメール、ご{覧|らん}になりましたか。" }],
+    "options": ["はい、ご{覧|らん}になりました。", "ああ、さっき{読|よ}んだよ。ありがとう。", "はい、お{送|おく}りしました。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman (to her department manager): Have you looked at the email I sent you yesterday?\n1. Yes, I have looked at it. (an honorific verb used about yourself)\n2. Ah, I read it a little while ago. Thanks.\n3. Yes, I sent it.",
+      "zhHant": "女：部長，昨天寄給您的郵件，您看過了嗎？\n1. 是的，我看過了。（把尊敬語用在自己身上）\n2. 啊，剛才看過了。謝謝。\n3. 是的，我寄了。"
+    },
+    "explain": {
+      "en": "You answer as the manager, who can reply to a staff member in plain style: ああ、さっき{読|よ}んだよ. ご{覧|らん}になる is honorific, so you never use it for your own action, and お{送|おく}りしました answers 'did you send it?', which is the wrong question about the wrong person.",
+      "zhHant": "回答的人是部長，對部下用普通體回答即可：「ああ、さっき{読|よ}んだよ」。「ご{覧|らん}になる」是尊敬語，不能用在自己的動作上；「お{送|おく}りしました」回答的是『你寄了嗎』，問題和做動作的人都不對。"
+    }
+  },
+  {
+    "id": "n4-ls-030",
+    "format": "quick",
+    "title": { "en": "A heavy box", "zhHant": "很重的箱子" },
+    "script": [{ "speaker": "M", "ja": "ごめん、この{箱|はこ}、{運|はこ}ぶの{手伝|てつだ}ってくれない？" }],
+    "options": ["うん、{手伝|てつだ}ってくれてありがとう。", "いいよ。じゃ、{運|はこ}んでくれる？", "いいよ。どこに{運|はこ}べばいい？"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: Sorry, could you help me carry this box?\n1. Sure, thanks for helping me.\n2. Sure. Then will you carry it?\n3. Sure. Where should I take it?",
+      "zhHant": "男：不好意思，可以幫我搬這個箱子嗎？\n1. 嗯，謝謝你幫我。\n2. 好啊。那你可以搬嗎？\n3. 好啊。要搬到哪裡？"
+    },
+    "explain": {
+      "en": "〜てくれない？ is a casual request, and いいよ。どこに{運|はこ}べばいい？ agrees and asks where to take it. {手伝|てつだ}ってくれてありがとう is what the man would say after you help him, and {運|はこ}んでくれる？ hands the job back to him.",
+      "zhHant": "「〜てくれない？」是口語的請託，「いいよ。どこに{運|はこ}べばいい？」是答應並詢問要搬到哪裡。「{手伝|てつだ}ってくれてありがとう」是對方在你幫忙之後才會說的話；「{運|はこ}んでくれる？」則是把工作丟回給對方。"
+    }
+  },
+  {
+    "id": "n4-ls-031",
+    "format": "quick",
+    "title": { "en": "Ready to order?", "zhHant": "要點餐了嗎？" },
+    "script": [{ "speaker": "M", "ja": "ご{注文|ちゅうもん}はお{決|き}まりですか。" }],
+    "options": ["すみません、もう{少|すこ}し{待|ま}ってください。", "はい、お{決|き}まりです。", "はい、いらっしゃいませ。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: Are you ready to order?\n1. Sorry, could you wait a little longer?\n2. Yes, I've decided. (an honorific form used about yourself)\n3. Yes, welcome.",
+      "zhHant": "男：請問決定好要點什麼了嗎？\n1. 不好意思，請再等一下。\n2. 是的，我決定好了。（把尊敬語用在自己身上）\n3. 是的，歡迎光臨。"
+    },
+    "explain": {
+      "en": "Restaurant staff ask ご{注文|ちゅうもん}はお{決|き}まりですか with the honorific お〜です. If you are not ready, you say すみません、もう{少|すこ}し{待|ま}ってください. お{決|き}まりです repeats the staff's honorific about yourself, and いらっしゃいませ is a greeting that only staff say to customers.",
+      "zhHant": "店員用尊敬的「お〜です」問「ご{注文|ちゅうもん}はお{決|き}まりですか」。還沒決定的話，就說「すみません、もう{少|すこ}し{待|ま}ってください」。「お{決|き}まりです」是把店員的尊敬語用在自己身上；「いらっしゃいませ」是店員招呼客人時說的。"
+    }
+  },
+  {
+    "id": "n4-ls-032",
+    "format": "quick",
+    "title": { "en": "Taking a photo for someone", "zhHant": "幫忙拍照" },
+    "script": [{ "speaker": "F", "ja": "すみません、{写真|しゃしん}を{撮|と}っていただけませんか。" }],
+    "options": ["ええ、{撮|と}っていただきます。", "ええ、いいですよ。このボタンを{押|お}せばいいですか。", "ええ、{撮|と}ってもらいました。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: Excuse me, could you take a photo for us?\n1. Sure, I'll have you take it.\n2. Sure, no problem. Do I just press this button?\n3. Yes, I had someone take one.",
+      "zhHant": "女：不好意思，可以請您幫我們拍照嗎？\n1. 好，我請您拍。\n2. 好啊，沒問題。按這個按鈕就可以了嗎？\n3. 對，我請別人拍了。"
+    },
+    "explain": {
+      "en": "〜ていただけませんか is a polite request, so you agree and ask how: このボタンを{押|お}せばいいですか. {撮|と}っていただきます means 'I will have you take it', the wrong direction, and {撮|と}ってもらいました talks about a photo someone already took for you.",
+      "zhHant": "「〜ていただけませんか」是禮貌的請託，所以答應並詢問操作方式：「このボタンを{押|お}せばいいですか」。「{撮|と}っていただきます」意思是『我要請您拍』，方向弄反了；「{撮|と}ってもらいました」說的是已經請別人幫自己拍過了。"
+    }
+  }
+]

@@ -1,0 +1,358 @@
+{
+  "topic": "kosoado",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "konna-sonna",
+      "title": { "en": "こんな, そんな, あんな, どんな: this kind of", "zhHant": "「こんな、そんな、あんな、どんな」：這樣的、那樣的" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "こんな, そんな, あんな and どんな mean \"this kind of\", \"that kind of\" and \"what kind of\", and always come before a noun: こんな{本|ほん}, そんな{話|はなし}. They follow the same こ, そ, あ rules as この and その. こういう, そういう, ああいう and どういう mean the same and are just as common; they sound a little more neutral.",
+            "zhHant": "「こんな、そんな、あんな、どんな」是『這樣的、那樣的、什麼樣的』，後面一定接名詞：「こんな{本|ほん}」「そんな{話|はなし}」。它們和「この」「その」一樣，遵守「こ、そ、あ」的規則。「こういう、そういう、ああいう、どういう」意思相同，也一樣常用，語感稍微中性一點。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "こんな, そんな and あんな often carry a feeling: surprise, praise or criticism. あんな{人|ひと} can sound like a complaint (\"someone like that\"). そんなことない (casual) or そんなことはありません (polite) is the standard way to turn down a compliment modestly: \"Oh, that's not true\".",
+            "zhHant": "「こんな、そんな、あんな」常常帶有說話者的情緒，例如驚訝、讚美或批評。「あんな{人|ひと}」可能聽起來像在抱怨（『那種人』）。「そんなことない」（口語）或「そんなことはありません」（禮貌）是被稱讚時謙虛否認的固定說法，意思是『哪裡，沒有啦』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Points at", "zhHant": "指的是" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["こんな", { "en": "something near me, or that I'm showing", "zhHant": "我身邊或我正在展示的" }, "こんな{色|いろ}のシャツがほしいです。", { "en": "I want a shirt in this kind of colour.", "zhHant": "我想要這種顏色的襯衫。" }],
+            ["そんな", { "en": "what you said or have", "zhHant": "對方說的或對方身邊的" }, "そんな{話|はなし}は{聞|き}いたことがありません。", { "en": "I've never heard anything like that.", "zhHant": "我從來沒聽過那種事。" }],
+            ["あんな", { "en": "something over there, or that we both know", "zhHant": "遠處的或雙方都知道的" }, "あんな{大|おお}きい{家|いえ}に{住|す}みたいです。", { "en": "I'd like to live in a big house like that.", "zhHant": "我想住那樣的大房子。" }],
+            ["どんな", { "en": "question: what kind of", "zhHant": "疑問：什麼樣的" }, "どんな{音楽|おんがく}をよく{聞|き}きますか。", { "en": "What kind of music do you often listen to?", "zhHant": "你常聽什麼樣的音樂？" }],
+            ["こういう", { "en": "this kind of (more neutral)", "zhHant": "這樣的（較中性）" }, "こういう{問題|もんだい}は{難|むずか}しいです。", { "en": "Problems like this are hard.", "zhHant": "這種問題很難。" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "リンさんは{日本語|にほんご}が{本当|ほんとう}に{上手|じょうず}ですね。", "en": "Lin-san, your Japanese is really good.", "zhHant": "林小姐的日語真的很好呢。" },
+            { "speaker": "B", "ja": "いいえ、そんなことはありません。まだまだです。", "en": "Oh no, not at all. I still have a long way to go.", "zhHant": "哪裡，沒有啦。我還差得遠呢。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-kosoado-01",
+          "ask": { "en": "Someone praises your cooking. Choose the modest reply.", "zhHant": "有人稱讚你做的菜。選出謙虛的回答。" },
+          "ja": "この{料理|りょうり}、とてもおいしいですね。",
+          "options": [
+            "いいえ、そんなことはありません。",
+            "いいえ、こんなことはありません。",
+            "いいえ、あんなことはありません。",
+            "いいえ、どんなことはありません。"
+          ],
+          "answer": 0,
+          "translation": { "en": "This dish is really delicious.", "zhHant": "這道菜真好吃。" },
+          "explain": {
+            "en": "You are answering what the other person just said, so it is そんな: そんなことはありません is the set phrase. こんな and あんな do not point at the listener's words, and どんな is a question word.",
+            "zhHant": "你是在回應對方剛說的話，所以用「そんな」：「そんなことはありません」是固定說法。「こんな」和「あんな」不是指對方的話，「どんな」則是疑問詞。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-02",
+          "ask": { "en": "You show a shop assistant a photo on your phone.", "zhHant": "你把手機裡的照片拿給店員看。" },
+          "ja": "すみません、（　）{形|かたち}の{靴|くつ}はありますか。",
+          "options": ["こんな", "そんな", "あんな", "どんな"],
+          "answer": 0,
+          "translation": { "en": "Excuse me, do you have shoes shaped like this?", "zhHant": "不好意思，有這種形狀的鞋子嗎？" },
+          "explain": {
+            "en": "The photo is in your hand and you are showing it, so こんな. そんな would be something near the shop assistant, あんな something over there, and どんな cannot be followed by は in a question.",
+            "zhHant": "照片在自己手上，而且正在給對方看，所以用「こんな」。「そんな」指店員身邊的東西，「あんな」指遠處的東西；「どんな」在問句裡後面不能接「は」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kou-sou-aa",
+      "title": { "en": "こう, そう, ああ, どう: in this way", "zhHant": "「こう、そう、ああ、どう」：這樣、那樣、怎樣" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "こう, そう, ああ and どう describe a way of doing something: \"like this\", \"like that\", \"how\". こう is for something you are about to show or say, そう for what the listener just said or did, ああ for something you can both see or both know, and どう asks how. They come before verbs: こう{書|か}きます \"You write it like this\", そう{思|おも}います \"I think so\".",
+            "zhHant": "「こう、そう、ああ、どう」表示做事的方式：『這樣』『那樣』『怎樣』。「こう」指接下來要示範或要說的方式，「そう」指對方剛說或剛做的，「ああ」指雙方都看得到或都知道的，「どう」則用來問方式。它們放在動詞前面：「こう{書|か}きます」（這樣寫）、「そう{思|おも}います」（我也這麼想）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "With やって they describe a method: こうやって{作|つく}ります \"This is how you make it\", どうやって{行|い}きますか \"How do you get there?\" When you accept a suggestion, say そうします \"I'll do that\"; when you propose a way of doing something, say こうしましょう \"Let's do it like this\".",
+            "zhHant": "加上「やって」可以表示方法：「こうやって{作|つく}ります」（這樣做）、「どうやって{行|い}きますか」（怎麼去？）。接受別人的建議時說「そうします」（就這麼辦）；提出做法時說「こうしましょう」（就這樣做吧）。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "この{漢字|かんじ}はこう{書|か}きます。", "en": "You write this kanji like this.", "zhHant": "這個漢字要這樣寫。" },
+            { "ja": "{私|わたし}もそう{思|おも}います。", "en": "I think so too.", "zhHant": "我也這麼認為。" },
+            { "ja": "{駅|えき}までどうやって{行|い}けばいいですか。", "en": "How should I get to the station?", "zhHant": "到車站要怎麼去才好？" }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{雨|あめ}が{強|つよ}いから、タクシーで{行|い}ったほうがいいですよ。", "en": "The rain is heavy, so you'd better go by taxi.", "zhHant": "雨很大，搭計程車去比較好喔。" },
+            { "speaker": "B", "ja": "そうですね。じゃ、そうします。", "en": "You're right. I'll do that, then.", "zhHant": "也對。那我就這麼辦。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-kosoado-03",
+          "ask": { "en": "You are folding paper and showing a friend how to do it as you speak.", "zhHant": "你一邊摺紙，一邊示範給朋友看。" },
+          "ja": "まず、{紙|かみ}を（　）{折|お}ってください。",
+          "options": ["こう", "そう", "ああ", "どう"],
+          "answer": 0,
+          "translation": { "en": "First, fold the paper like this.", "zhHant": "首先，請把紙這樣摺。" },
+          "explain": {
+            "en": "You are showing the way yourself, right now, so こう \"like this\". そう would point at what your friend did, ああ at something over there or known to both of you, and どう asks how.",
+            "zhHant": "你正在親自示範，所以用「こう」（這樣）。「そう」指朋友做的方式，「ああ」指遠處或雙方都知道的方式，「どう」則是問『怎樣』。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-04",
+          "ask": {
+            "en": "Your friend says {道|みち}が{込|こ}むから、{早|はや}く{出|で}たほうがいいよ. You agree to follow the advice.",
+            "zhHant": "朋友說：「{道|みち}が{込|こ}むから、{早|はや}く{出|で}たほうがいいよ。」你同意照他的建議做。"
+          },
+          "ja": "うん、（　）するよ。",
+          "options": ["そう", "こう", "ああ", "どう"],
+          "answer": 0,
+          "translation": { "en": "OK, I'll do that.", "zhHant": "嗯，我就這麼做。" },
+          "explain": {
+            "en": "You are taking up what your friend just said, so そう: そうする \"I'll do that\". こう would introduce a way you are about to show, ああ points at something you both know or see, and どう asks a question.",
+            "zhHant": "你是在承接朋友剛說的話，所以用「そう」：「そうする」（就這麼做）。「こう」是要帶出自己接下來示範的方式，「ああ」指雙方都知道或看到的事，「どう」則是疑問詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "context-so",
+      "title": { "en": "Pointing back in a text: その, それ, そこ, そう", "zhHant": "在文章中指前面的內容：「その、それ、そこ、そう」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In writing and in longer explanations, こそあど words often point not at things you can see but at something already said. The usual choice here is そ: その, それ, そこ and そう point back to something just mentioned. {先週|せんしゅう}、{新|あたら}しいレストランに{行|い}きました。その{店|みせ}は{駅|えき}の{近|ちか}くにあります. In the reading test, when a question asks what それ refers to, look at the sentence just before it first.",
+            "zhHant": "在文章或較長的說明中，「こそあど」常常不是指看得到的東西，而是指前面已經提過的內容。這時一般用「そ」系列：「その」「それ」「そこ」「そう」指剛剛提到的事物：「{先週|せんしゅう}、{新|あたら}しいレストランに{行|い}きました。その{店|みせ}は{駅|えき}の{近|ちか}くにあります」。閱讀測驗問「それ」指的是什麼時，先看它前面的那一句。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "こ can point back too, when the writer feels close to the thing or it is the main topic: これは{私|わたし}が{子供|こども}のころの{話|はなし}です \"This is a story from when I was a child\". こ can also point forward, to what comes next: {先生|せんせい}はこう{言|い}いました, followed by the teacher's words. あ is not used for something just mentioned in a text; as you saw at N5, it needs a memory shared by speaker and listener.",
+            "zhHant": "「こ」系列也可以指前面的內容，表示作者覺得那件事很切身，或那是文章的主題：「これは{私|わたし}が{子供|こども}のころの{話|はなし}です」是『這是我小時候的故事』。「こ」還可以指後面要說的內容：「{先生|せんせい}はこう{言|い}いました」，後面接著說出老師的話。「あ」系列不能用來指文章裡剛提到的事物；N5 學過，它需要說話雙方共同的記憶。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{駅|えき}の{前|まえ}に{小|ちい}さいパン{屋|や}があります。そこで{毎朝|まいあさ}パンを{買|か}います。",
+              "en": "There's a small bakery in front of the station. I buy bread there every morning.",
+              "zhHant": "車站前面有一家小麵包店，我每天早上都在那裡買麵包。",
+              "note": { "en": "そこ = the bakery", "zhHant": "「そこ」＝麵包店" }
+            },
+            {
+              "ja": "{兄|あに}に{時計|とけい}をもらいました。それを{今|いま}も{使|つか}っています。",
+              "en": "My older brother gave me a watch. I still use it now.",
+              "zhHant": "哥哥送了我一支手錶，我現在還在用。",
+              "note": { "en": "それ = the watch", "zhHant": "「それ」＝手錶" }
+            },
+            {
+              "ja": "{日本|にほん}では{家|いえ}に{入|はい}る{前|まえ}に{靴|くつ}を{脱|ぬ}ぎます。そうしないと、{部屋|へや}が{汚|よご}れるからです。",
+              "en": "In Japan you take your shoes off before going into a house. If you didn't, the rooms would get dirty.",
+              "zhHant": "在日本，進屋子之前要脫鞋。不這樣做的話，房間會變髒。",
+              "note": { "en": "そう = taking your shoes off", "zhHant": "「そう」＝脫鞋" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-kosoado-05",
+          "ask": { "en": "In this text, what does それ refer to?", "zhHant": "在這段文字裡，「それ」指的是什麼？" },
+          "ja": "{誕生日|たんじょうび}に{母|はは}から{青|あお}いセーターをもらいました。{毎日|まいにち}それを{着|き}て{学校|がっこう}に{行|い}きます。",
+          "options": [
+            { "en": "the blue sweater", "zhHant": "藍色的毛衣" },
+            { "en": "my birthday", "zhHant": "我的生日" },
+            { "en": "my mother", "zhHant": "媽媽" },
+            { "en": "school", "zhHant": "學校" }
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "For my birthday my mother gave me a blue sweater. I wear it to school every day.",
+            "zhHant": "生日時媽媽送了我一件藍色的毛衣，我每天都穿著它去學校。"
+          },
+          "explain": {
+            "en": "それ points back to something just mentioned, and the thing you wear ({着|き}て) is the sweater. A birthday and a mother cannot be worn, and school comes after それ, not before.",
+            "zhHant": "「それ」指前面剛提到的事物，而可以穿（「{着|き}て」）的是毛衣。生日和媽媽都不能穿；學校則是出現在「それ」後面，不是前面提過的東西。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-06",
+          "ask": { "en": "This is from a short essay. Which word fits the blank?", "zhHant": "這是一篇短文的一部分。空格要填哪一個？" },
+          "ja": "{昨日|きのう}、{駅|えき}の{近|ちか}くで{古|ふる}い{喫茶店|きっさてん}を{見|み}つけました。（　）{店|みせ}のコーヒーはとてもおいしかったです。",
+          "options": ["その", "あの", "どの", "こんな"],
+          "answer": 0,
+          "translation": { "en": "Yesterday I found an old café near the station. The coffee there was very good.", "zhHant": "昨天我在車站附近發現了一家老咖啡廳，那家店的咖啡非常好喝。" },
+          "explain": {
+            "en": "The café was mentioned in the sentence just before, so the writer points back with その. あの needs a memory the reader shares, どの is a question word, and こんな (this kind of) does not point back to one particular shop.",
+            "zhHant": "咖啡廳在前一句剛提過，所以作者用「その」指回去。「あの」需要讀者也有共同的記憶，「どの」是疑問詞，「こんな」（這樣的）則不是指那一家特定的店。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-07",
+          "ask": { "en": "This is from a short essay. Which word fits the blank?", "zhHant": "這是一篇短文的一部分。空格要填哪一個？" },
+          "ja": "{駅|えき}の{前|まえ}に{新|あたら}しい{図書館|としょかん}ができました。{日曜日|にちようび}はいつも（　）で{勉強|べんきょう}しています。",
+          "options": ["そこ", "あそこ", "どこ", "ここ"],
+          "answer": 0,
+          "translation": { "en": "A new library has opened in front of the station. On Sundays I always study there.", "zhHant": "車站前面蓋了一座新的圖書館，星期天我都在那裡念書。" },
+          "explain": {
+            "en": "そこ points back to the library just mentioned. あそこ needs a place the reader can see or already knows, どこ is a question word, and ここ would mean the place where the writer is now.",
+            "zhHant": "「そこ」指前面剛提到的圖書館。「あそこ」需要是讀者看得到或本來就知道的地方，「どこ」是疑問詞，「ここ」則是指作者現在所在的地方。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sonnani-degree",
+      "title": { "en": "こんなに, そんなに, あんなに and それほど: degree", "zhHant": "「こんなに、そんなに、あんなに」和「それほど」：程度" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Add に to こんな, そんな, あんな and どんな and you get words of degree: こんなに \"this much, so\", そんなに \"that much\", あんなに \"so much (as we saw or know)\". They go before adjectives and verbs: こんなにおいしいケーキは{初|はじ}めてです \"I've never had such a delicious cake\".",
+            "zhHant": "「こんな、そんな、あんな、どんな」加上「に」，就變成表示程度的詞：「こんなに」（這麼）、「そんなに」（那麼）、「あんなに」（那麼，指雙方看到或知道的）。放在形容詞或動詞前面：「こんなにおいしいケーキは{初|はじ}めてです」是『第一次吃到這麼好吃的蛋糕』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "そんなに and それほど with a negative mean \"not that much, not very\": このかばんはそんなに{高|たか}くないです \"This bag isn't that expensive\". それほど is a little more formal. It is a very common soft way to say no: {辛|から}いですか。—いいえ、それほど{辛|から}くないです。",
+            "zhHant": "「そんなに」和「それほど」接否定，表示『沒有那麼……、不太……』：「このかばんはそんなに{高|たか}くないです」是『這個包包沒有那麼貴』。「それほど」稍微正式一點。這是很常見的委婉否定說法：「{辛|から}いですか。」「いいえ、それほど{辛|から}くないです。」"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "どうしてそんなに{急|いそ}いでいるんですか。", "en": "Why are you in such a hurry?", "zhHant": "你為什麼那麼急？" },
+            { "ja": "あんなに{練習|れんしゅう}したのに、{試合|しあい}に{負|ま}けてしまいました。", "en": "We practised so hard, and still we lost the match.", "zhHant": "我們那麼努力練習，結果比賽還是輸了。" },
+            { "ja": "{今日|きょう}はそれほど{寒|さむ}くないですね。", "en": "It's not that cold today, is it?", "zhHant": "今天沒有那麼冷呢。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-kosoado-08",
+          "ask": { "en": "Your friend asks how the exam was. What does this reply mean?", "zhHant": "朋友問你考試考得怎麼樣。這個回答是什麼意思？" },
+          "ja": "いいえ、そんなに{難|むずか}しくなかったですよ。",
+          "options": [
+            { "en": "No, it wasn't that difficult.", "zhHant": "不，沒有那麼難喔。" },
+            { "en": "No, it was very difficult.", "zhHant": "不，非常難喔。" },
+            { "en": "No, I don't know whether it was difficult.", "zhHant": "不，我不知道難不難。" },
+            { "en": "No, I didn't take the exam.", "zhHant": "不，我沒有去考試。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そんなに with a negative means \"not that much\": the exam was not very difficult. It does not mean the exam was hard, and the reply says nothing about not knowing or not taking it.",
+            "zhHant": "「そんなに」接否定表示『沒有那麼……』：考試沒有很難。並不是說考試很難；回答裡也沒有不知道或沒去考的意思。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-09",
+          "ask": { "en": "You come home and find a huge pile of homework on your own desk.", "zhHant": "你回到家，發現自己的書桌上有一大疊作業。" },
+          "ja": "え、（　）たくさん{宿題|しゅくだい}があるの？",
+          "options": ["こんなに", "どんなに", "それほど", "あんな"],
+          "answer": 0,
+          "translation": { "en": "What, I've got this much homework?", "zhHant": "咦，我有這麼多作業喔？" },
+          "explain": {
+            "en": "The pile is right in front of you, so こんなに \"this much\". どんなに is used in questions or with ても, それほど goes with a negative, and あんな needs a noun right after it.",
+            "zhHant": "作業就在自己眼前，所以用「こんなに」（這麼多）。「どんなに」用在問句或和「ても」一起用，「それほど」要接否定，「あんな」後面則要直接接名詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "time-kosoado",
+      "title": { "en": "こそあど in time words: この{間|あいだ}, この{頃|ごろ}, これから", "zhHant": "表示時間的「こそあど」：「この{間|あいだ}、この{頃|ごろ}、これから」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Several time words are built from こそあど. この{間|あいだ} means \"the other day\" (a few days or weeks ago), この{頃|ごろ} \"these days, lately\", これから \"from now on, after this\", and それから \"after that, since then\". その{時|とき} is \"at that moment\" in a story, and あの{頃|ころ} is \"back then\", a time the speaker remembers well.",
+            "zhHant": "有幾個時間詞是由「こそあど」組成的：「この{間|あいだ}」是『前幾天』（幾天或幾個星期前），「この{頃|ごろ}」是『最近、這陣子』，「これから」是『從現在起、接下來』，「それから」是『之後、從那之後』。「その{時|とき}」是故事中的『那時候』，「あの{頃|ころ}」則是『當年』，指說話者記憶深刻的一段時間。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["この{間|あいだ}", { "en": "the other day", "zhHant": "前幾天" }, "この{間|あいだ}、{駅|えき}で{先生|せんせい}に{会|あ}いました。", { "en": "The other day I ran into my teacher at the station.", "zhHant": "前幾天我在車站遇到了老師。" }],
+            ["この{頃|ごろ}", { "en": "these days, lately", "zhHant": "最近、這陣子" }, "この{頃|ごろ}、{朝|あさ}{早|はや}く{起|お}きるようになりました。", { "en": "Lately I've started getting up early.", "zhHant": "最近我開始早起了。" }],
+            ["これから", { "en": "from now on; after this", "zhHant": "從現在起；接下來" }, "これから{毎日|まいにち}{運動|うんどう}するつもりです。", { "en": "From now on I plan to exercise every day.", "zhHant": "從現在起我打算每天運動。" }],
+            ["それから", { "en": "after that; since then", "zhHant": "之後；從那之後" }, "{三年前|さんねんまえ}に{日本|にほん}に{来|き}ました。それから、ずっと{東京|とうきょう}に{住|す}んでいます。", { "en": "I came to Japan three years ago. Since then I've lived in Tokyo.", "zhHant": "我三年前來到日本，從那之後一直住在東京。" }],
+            ["その{時|とき}", { "en": "at that moment", "zhHant": "那時候" }, "{家|いえ}を{出|で}ました。その{時|とき}、{雨|あめ}が{降|ふ}り{出|だ}しました。", { "en": "I left home. Just then, it started to rain.", "zhHant": "我出了門，就在那時候開始下雨了。" }],
+            ["あの{頃|ころ}", { "en": "back then", "zhHant": "當年、那個時候" }, "{学生|がくせい}の{時|とき}は{楽|たの}しかったです。あの{頃|ころ}に{戻|もど}りたいです。", { "en": "My student days were fun. I'd like to go back to those days.", "zhHant": "學生時代很快樂，真想回到那個時候。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Do not mix up この{間|あいだ} and この{頃|ごろ}. この{間|あいだ} is one point in the recent past and goes with a past-tense verb; この{頃|ごろ} is a stretch of time up to now and usually goes with 〜ています, 〜ようになりました or a description of how things are now.",
+            "zhHant": "注意「この{間|あいだ}」和「この{頃|ごろ}」的差別：「この{間|あいだ}」是最近過去的某一個時間點，後面接過去式；「この{頃|ごろ}」是到現在為止的一段時間，後面通常接「〜ています」「〜ようになりました」或描述現在的情況。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-kosoado-10",
+          "ja": "（　）、デパートで{高校|こうこう}の{友達|ともだち}に{会|あ}いました。",
+          "options": ["この{間|あいだ}", "この{頃|ごろ}", "これから"],
+          "answer": 0,
+          "translation": { "en": "The other day I ran into a friend from high school at the department store.", "zhHant": "前幾天我在百貨公司遇到了高中同學。" },
+          "explain": {
+            "en": "One meeting in the recent past, with a past-tense verb, takes この{間|あいだ}. この{頃|ごろ} is a stretch of time up to now, and これから is about the future, which does not fit {会|あ}いました.",
+            "zhHant": "最近過去發生的一次見面，後面又是過去式，所以用「この{間|あいだ}」。「この{頃|ごろ}」是到現在為止的一段時間；「これから」說的是未來，和「{会|あ}いました」不相配。"
+          }
+        },
+        {
+          "id": "n4-q-kosoado-11",
+          "ask": { "en": "What does この{頃|ごろ} mean in this sentence?", "zhHant": "這句話裡的「この{頃|ごろ}」是什麼意思？" },
+          "ja": "この{頃|ごろ}、{野菜|やさい}が{高|たか}くなりましたね。",
+          "options": [
+            { "en": "these days, lately", "zhHant": "最近、這陣子" },
+            { "en": "the other day", "zhHant": "前幾天" },
+            { "en": "from now on", "zhHant": "從現在起" },
+            { "en": "at that moment", "zhHant": "那時候" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Vegetables have got expensive lately, haven't they?", "zhHant": "最近蔬菜變貴了呢。" },
+          "explain": {
+            "en": "この{頃|ごろ} is a stretch of time up to now: \"these days\". \"The other day\" is この{間|あいだ}, \"from now on\" is これから, and \"at that moment\" is その{時|とき}.",
+            "zhHant": "「この{頃|ごろ}」是到現在為止的一段時間：『最近』。『前幾天』是「この{間|あいだ}」，『從現在起』是「これから」，『那時候』是「その{時|とき}」。"
+          }
+        }
+      ]
+    }
+  ]
+}

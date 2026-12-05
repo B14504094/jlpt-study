@@ -8,7 +8,8 @@
     "kanjivgRelease": "20260714"
   },
   "done": [
-    "N5"
+    "N5",
+    "N4"
   ],
   "levels": [
     {
@@ -106,17 +107,88 @@
     },
     {
       "level": "N4",
-      "vocab": 0,
-      "vocabLessons": 0,
-      "grammar": 0,
-      "grammarLessons": 0,
-      "checkpoint": false,
-      "kanji": 0,
-      "kanjiLessons": 0,
-      "reading": {},
-      "listening": {},
-      "topics": {},
-      "path": 0
+      "vocab": 659,
+      "vocabLessons": 33,
+      "grammar": 111,
+      "grammarLessons": 16,
+      "checkpoint": true,
+      "kanji": 166,
+      "kanjiLessons": 17,
+      "reading": {
+        "short": 5,
+        "medium": 3,
+        "info": 2,
+        "cloze": 2
+      },
+      "listening": {
+        "task": 9,
+        "point": 8,
+        "utterance": 6,
+        "quick": 9
+      },
+      "topics": {
+        "particles": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "numbers": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "kosoado": {
+          "sections": 5,
+          "quiz": 11
+        },
+        "question-words": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "conjunctions": {
+          "sections": 6,
+          "quiz": 12
+        },
+        "ending-particles": {
+          "sections": 5,
+          "quiz": 11
+        },
+        "giving-receiving": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "transitivity": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "keigo": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "casual": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "onomatopoeia": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "idioms": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "proverbs": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "loanwords": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "confusables": {
+          "sections": 5,
+          "quiz": 14
+        }
+      },
+      "path": 93
     },
     {
       "level": "N3",

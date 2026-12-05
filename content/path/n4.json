@@ -1,0 +1,607 @@
+{
+  "level": "N4",
+  "stages": [
+    {
+      "id": "start",
+      "title": {
+        "en": "Getting started with N4",
+        "zhHant": "N4 入門準備"
+      },
+      "about": {
+        "en": "See what the N4 test looks like and review the conjugation forms before the first lessons.",
+        "zhHant": "先了解 N4 考試的樣子，並在第一課之前複習動詞變化。"
+      },
+      "steps": [
+        {
+          "kind": "guide"
+        },
+        {
+          "kind": "conjugation"
+        }
+      ]
+    },
+    {
+      "id": "lesson-1",
+      "title": {
+        "en": "Ability and purpose",
+        "zhHant": "能力與目的"
+      },
+      "about": {
+        "en": "Grammar lesson 1 with the words and kanji that go with it.",
+        "zhHant": "文法第 1 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 1
+        },
+        {
+          "kind": "grammar",
+          "lesson": 1
+        },
+        {
+          "kind": "kanji",
+          "lesson": 1
+        },
+        {
+          "kind": "vocab",
+          "lesson": 2
+        },
+        {
+          "kind": "topic",
+          "topic": "particles"
+        }
+      ]
+    },
+    {
+      "id": "lesson-2",
+      "title": {
+        "en": "Intentions and decisions",
+        "zhHant": "意圖與決定"
+      },
+      "about": {
+        "en": "Grammar lesson 2 with the words and kanji that go with it.",
+        "zhHant": "文法第 2 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 3
+        },
+        {
+          "kind": "grammar",
+          "lesson": 2
+        },
+        {
+          "kind": "kanji",
+          "lesson": 2
+        },
+        {
+          "kind": "vocab",
+          "lesson": 4
+        },
+        {
+          "kind": "topic",
+          "topic": "numbers"
+        }
+      ]
+    },
+    {
+      "id": "lesson-3",
+      "title": {
+        "en": "Conditions",
+        "zhHant": "條件句"
+      },
+      "about": {
+        "en": "Grammar lesson 3 with the words and kanji that go with it.",
+        "zhHant": "文法第 3 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 5
+        },
+        {
+          "kind": "grammar",
+          "lesson": 3
+        },
+        {
+          "kind": "kanji",
+          "lesson": 3
+        },
+        {
+          "kind": "vocab",
+          "lesson": 6
+        },
+        {
+          "kind": "topic",
+          "topic": "kosoado"
+        }
+      ]
+    },
+    {
+      "id": "lesson-4",
+      "title": {
+        "en": "Advice, orders and prohibition",
+        "zhHant": "建議、命令與禁止"
+      },
+      "about": {
+        "en": "Grammar lesson 4 with the words and kanji that go with it.",
+        "zhHant": "文法第 4 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 7
+        },
+        {
+          "kind": "grammar",
+          "lesson": 4
+        },
+        {
+          "kind": "kanji",
+          "lesson": 4
+        },
+        {
+          "kind": "vocab",
+          "lesson": 8
+        },
+        {
+          "kind": "topic",
+          "topic": "question-words"
+        }
+      ]
+    },
+    {
+      "id": "lesson-5",
+      "title": {
+        "en": "Actions with て-form helpers",
+        "zhHant": "「て」形補助動詞"
+      },
+      "about": {
+        "en": "Grammar lesson 5 with the words and kanji that go with it.",
+        "zhHant": "文法第 5 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 9
+        },
+        {
+          "kind": "grammar",
+          "lesson": 5
+        },
+        {
+          "kind": "kanji",
+          "lesson": 5
+        },
+        {
+          "kind": "vocab",
+          "lesson": 10
+        },
+        {
+          "kind": "topic",
+          "topic": "conjunctions"
+        }
+      ]
+    },
+    {
+      "id": "lesson-6",
+      "title": {
+        "en": "Giving and receiving actions",
+        "zhHant": "授受動作"
+      },
+      "about": {
+        "en": "Grammar lesson 6 with the words and kanji that go with it.",
+        "zhHant": "文法第 6 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 11
+        },
+        {
+          "kind": "grammar",
+          "lesson": 6
+        },
+        {
+          "kind": "kanji",
+          "lesson": 6
+        },
+        {
+          "kind": "vocab",
+          "lesson": 12
+        },
+        {
+          "kind": "topic",
+          "topic": "giving-receiving"
+        }
+      ]
+    },
+    {
+      "id": "lesson-7",
+      "title": {
+        "en": "Guessing and hearsay",
+        "zhHant": "推測與傳聞"
+      },
+      "about": {
+        "en": "Grammar lesson 7 with the words and kanji that go with it.",
+        "zhHant": "文法第 7 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 13
+        },
+        {
+          "kind": "grammar",
+          "lesson": 7
+        },
+        {
+          "kind": "kanji",
+          "lesson": 7
+        },
+        {
+          "kind": "vocab",
+          "lesson": 14
+        },
+        {
+          "kind": "topic",
+          "topic": "ending-particles"
+        }
+      ]
+    },
+    {
+      "id": "lesson-8",
+      "title": {
+        "en": "Passive and causative",
+        "zhHant": "被動與使役"
+      },
+      "about": {
+        "en": "Grammar lesson 8 with the words and kanji that go with it.",
+        "zhHant": "文法第 8 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 15
+        },
+        {
+          "kind": "grammar",
+          "lesson": 8
+        },
+        {
+          "kind": "kanji",
+          "lesson": 8
+        },
+        {
+          "kind": "vocab",
+          "lesson": 16
+        },
+        {
+          "kind": "reading",
+          "format": "short"
+        }
+      ]
+    },
+    {
+      "id": "lesson-9",
+      "title": {
+        "en": "Time and sequence",
+        "zhHant": "時間與先後"
+      },
+      "about": {
+        "en": "Grammar lesson 9 with the words and kanji that go with it.",
+        "zhHant": "文法第 9 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 17
+        },
+        {
+          "kind": "grammar",
+          "lesson": 9
+        },
+        {
+          "kind": "kanji",
+          "lesson": 9
+        },
+        {
+          "kind": "vocab",
+          "lesson": 18
+        },
+        {
+          "kind": "topic",
+          "topic": "transitivity"
+        },
+        {
+          "kind": "reading",
+          "format": "medium"
+        }
+      ]
+    },
+    {
+      "id": "lesson-10",
+      "title": {
+        "en": "Reasons and contrast",
+        "zhHant": "理由與轉折"
+      },
+      "about": {
+        "en": "Grammar lesson 10 with the words and kanji that go with it.",
+        "zhHant": "文法第 10 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 19
+        },
+        {
+          "kind": "grammar",
+          "lesson": 10
+        },
+        {
+          "kind": "kanji",
+          "lesson": 10
+        },
+        {
+          "kind": "vocab",
+          "lesson": 20
+        },
+        {
+          "kind": "topic",
+          "topic": "proverbs"
+        },
+        {
+          "kind": "reading",
+          "format": "info"
+        }
+      ]
+    },
+    {
+      "id": "lesson-11",
+      "title": {
+        "en": "Embedded questions and quoting",
+        "zhHant": "間接疑問與引用"
+      },
+      "about": {
+        "en": "Grammar lesson 11 with the words and kanji that go with it.",
+        "zhHant": "文法第 11 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 21
+        },
+        {
+          "kind": "grammar",
+          "lesson": 11
+        },
+        {
+          "kind": "kanji",
+          "lesson": 11
+        },
+        {
+          "kind": "vocab",
+          "lesson": 22
+        },
+        {
+          "kind": "topic",
+          "topic": "loanwords"
+        },
+        {
+          "kind": "reading",
+          "format": "cloze"
+        }
+      ]
+    },
+    {
+      "id": "lesson-12",
+      "title": {
+        "en": "Turning words into nouns",
+        "zhHant": "名詞化與狀態"
+      },
+      "about": {
+        "en": "Grammar lesson 12 with the words and kanji that go with it.",
+        "zhHant": "文法第 12 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 23
+        },
+        {
+          "kind": "grammar",
+          "lesson": 12
+        },
+        {
+          "kind": "kanji",
+          "lesson": 12
+        },
+        {
+          "kind": "vocab",
+          "lesson": 24
+        },
+        {
+          "kind": "topic",
+          "topic": "onomatopoeia"
+        }
+      ]
+    },
+    {
+      "id": "lesson-13",
+      "title": {
+        "en": "Amount and degree",
+        "zhHant": "數量與程度"
+      },
+      "about": {
+        "en": "Grammar lesson 13 with the words and kanji that go with it.",
+        "zhHant": "文法第 13 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 25
+        },
+        {
+          "kind": "grammar",
+          "lesson": 13
+        },
+        {
+          "kind": "kanji",
+          "lesson": 13
+        },
+        {
+          "kind": "vocab",
+          "lesson": 26
+        },
+        {
+          "kind": "topic",
+          "topic": "idioms"
+        },
+        {
+          "kind": "listening",
+          "format": "task"
+        }
+      ]
+    },
+    {
+      "id": "lesson-14",
+      "title": {
+        "en": "Keigo",
+        "zhHant": "敬語"
+      },
+      "about": {
+        "en": "Grammar lesson 14 with the words and kanji that go with it.",
+        "zhHant": "文法第 14 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 27
+        },
+        {
+          "kind": "grammar",
+          "lesson": 14
+        },
+        {
+          "kind": "kanji",
+          "lesson": 14
+        },
+        {
+          "kind": "vocab",
+          "lesson": 28
+        },
+        {
+          "kind": "topic",
+          "topic": "keigo"
+        },
+        {
+          "kind": "listening",
+          "format": "point"
+        }
+      ]
+    },
+    {
+      "id": "lesson-15",
+      "title": {
+        "en": "Wishes, requests and casual speech",
+        "zhHant": "願望、請託與口語"
+      },
+      "about": {
+        "en": "Grammar lesson 15 with the words and kanji that go with it.",
+        "zhHant": "文法第 15 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 29
+        },
+        {
+          "kind": "grammar",
+          "lesson": 15
+        },
+        {
+          "kind": "kanji",
+          "lesson": 15
+        },
+        {
+          "kind": "vocab",
+          "lesson": 30
+        },
+        {
+          "kind": "topic",
+          "topic": "casual"
+        },
+        {
+          "kind": "listening",
+          "format": "utterance"
+        }
+      ]
+    },
+    {
+      "id": "lesson-16",
+      "title": {
+        "en": "Situations and comparisons",
+        "zhHant": "情況與比喻"
+      },
+      "about": {
+        "en": "Grammar lesson 16 with the words and kanji that go with it.",
+        "zhHant": "文法第 16 課，以及搭配的單字與漢字。"
+      },
+      "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 31
+        },
+        {
+          "kind": "vocab",
+          "lesson": 32
+        },
+        {
+          "kind": "grammar",
+          "lesson": 16
+        },
+        {
+          "kind": "kanji",
+          "lesson": 16
+        },
+        {
+          "kind": "kanji",
+          "lesson": 17
+        },
+        {
+          "kind": "vocab",
+          "lesson": 33
+        },
+        {
+          "kind": "topic",
+          "topic": "confusables"
+        },
+        {
+          "kind": "listening",
+          "format": "quick"
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "title": {
+        "en": "Exam practice",
+        "zhHant": "模擬考與總複習"
+      },
+      "about": {
+        "en": "Take the timed N4 mock exam, review what you missed, then pass the checkpoint to finish N4.",
+        "zhHant": "完成限時的 N4 模擬考並複習錯題，再通過檢定測驗，完成 N4。"
+      },
+      "steps": [
+        {
+          "kind": "mock"
+        },
+        {
+          "kind": "checkpoint"
+        }
+      ]
+    }
+  ]
+}

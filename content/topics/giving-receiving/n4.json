@@ -1,0 +1,404 @@
+{
+  "topic": "giving-receiving",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "te-ageru",
+      "title": { "en": "〜てあげる: doing something for someone", "zhHant": "「〜てあげる」：為別人做某事" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Put あげる after the て-form of a verb and you are no longer giving a thing but an action: you do something for someone. The direction rules are exactly the same as at N5. 〜てあげる goes from you to others, or from one person to another, and the person doing the favour is the subject.",
+            "zhHant": "在動詞的「て形」後面加上「あげる」，給出去的就不是東西，而是一個動作：為別人做某件事。方向的規則和 N5 完全一樣。「〜てあげる」用在從自己到別人，或從一個人到另一個人的情況，主語是做這件事的人。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The person who benefits keeps the particle the verb normally takes. Verbs such as {教|おし}える, {貸|か}す and {読|よ}む already use に for the person: {弟|おとうと}に{本|ほん}を{読|よ}んであげる. {送|おく}る (\"take someone somewhere\") takes the person with を: {友|とも}だちを{駅|えき}まで{送|おく}ってあげる. When you do something to someone's thing, use の: {妹|いもうと}の{宿題|しゅくだい}を{見|み}てあげる.",
+            "zhHant": "受惠的人要用原本動詞搭配的助詞。「{教|おし}える」「{貸|か}す」「{読|よ}む」等動詞本來就用「に」表示對象：「{弟|おとうと}に{本|ほん}を{読|よ}んであげる」。「{送|おく}る」（送某人到某處）用「を」表示人：「{友|とも}だちを{駅|えき}まで{送|おく}ってあげる」。如果是對某人的東西做事，就用「の」：「{妹|いもうと}の{宿題|しゅくだい}を{見|み}てあげる」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{妹|いもうと}に{英語|えいご}を{教|おし}えてあげました。", "en": "I taught my younger sister some English.", "zhHant": "我教了妹妹英文。" },
+            { "ja": "{友|とも}だちを{駅|えき}まで{車|くるま}で{送|おく}ってあげました。", "en": "I drove my friend to the station.", "zhHant": "我開車送朋友到車站。" },
+            { "ja": "{山田|やまだ}さんは{木村|きむら}さんに{傘|かさ}を{貸|か}してあげました。", "en": "Yamada-san lent Kimura-san an umbrella.", "zhHant": "山田先生借了一把傘給木村先生。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Be careful: 〜てあげる can sound as if you are doing someone a big favour. Never say it to someone above you, such as a teacher or a customer: {先生|せんせい}、{手伝|てつだ}ってあげましょうか sounds rude. Offer with 〜ましょうか, or better with お〜します, which you will meet on the Keigo page: お{手伝|てつだ}いしましょうか.",
+            "zhHant": "要注意：「〜てあげる」聽起來像是在施恩給對方。對老師、客人等地位比自己高的人絕對不要說：「{先生|せんせい}、{手伝|てつだ}ってあげましょうか」很沒禮貌。要用「〜ましょうか」，或更好的是用『敬語』頁會學到的「お〜します」：「お{手伝|てつだ}いしましょうか」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-giving-receiving-01",
+          "ask": { "en": "You read a picture book to your little brother. Which fits the blank?", "zhHant": "你唸了繪本給弟弟聽。空格要填什麼？" },
+          "ja": "わたしは{弟|おとうと}に{本|ほん}を{読|よ}んで（　）。",
+          "options": ["あげました", "くれました", "もらいました", "くださいました"],
+          "answer": 0,
+          "translation": { "en": "I read a book to my little brother.", "zhHant": "我唸書給弟弟聽。" },
+          "explain": {
+            "en": "You do the favour for someone else, so the verb is あげました. くれる and くださる are for favours coming to you. With もらいました the sentence would mean your brother read to you.",
+            "zhHant": "是你為別人做事，所以用「あげました」。「くれる」「くださる」用在別人為你做事的時候。用「もらいました」的話，意思會變成弟弟唸給你聽。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-02",
+          "ask": { "en": "Your teacher is carrying a pile of books. Which offer is polite?", "zhHant": "老師抱著一大疊書。哪一句是有禮貌的提議？" },
+          "options": ["お{手伝|てつだ}いしましょうか。", "{手伝|てつだ}ってあげましょうか。", "{手伝|てつだ}ってくれましょうか。", "{手伝|てつだ}ってもらいましょうか。"],
+          "answer": 0,
+          "explain": {
+            "en": "お{手伝|てつだ}いしましょうか is a humble offer and suits a teacher. 〜てあげましょうか sounds as if you are doing them a favour. 〜てくれましょうか is not a real form, and 〜てもらいましょうか means \"shall we get someone to help?\"",
+            "zhHant": "「お{手伝|てつだ}いしましょうか」是謙虛的提議，適合對老師說。「〜てあげましょうか」聽起來像在施恩。「〜てくれましょうか」不是正確的說法，「〜てもらいましょうか」是『要不要請別人幫忙』的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-kureru",
+      "title": { "en": "〜てくれる: someone does something for me", "zhHant": "「〜てくれる」：別人為我做某事" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "〜てくれる is for a favour that comes to you, or to someone on your side such as your family. The person who helps is the subject, marked with が or は. It also shows that you are grateful. {友|とも}だちが{傘|かさ}を{貸|か}しました is only a fact; {友|とも}だちが{傘|かさ}を{貸|か}してくれました tells the listener that your friend helped you and you are thankful.",
+            "zhHant": "「〜てくれる」用在別人為自己，或為家人等自己這邊的人做事的時候。幫忙的人是主語，用「が」或「は」表示。這個說法同時表達了感謝。「{友|とも}だちが{傘|かさ}を{貸|か}しました」只是陳述事實；「{友|とも}だちが{傘|かさ}を{貸|か}してくれました」則讓對方知道朋友幫了你，而你很感激。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "When someone does something for you, Japanese speakers almost always add くれる. Leaving it out, as in {友|とも}だちがわたしに{写真|しゃしん}を{見|み}せました, sounds cold and a little strange.",
+            "zhHant": "別人為自己做事時，日本人幾乎一定會加上「くれる」。如果不加，例如說「{友|とも}だちがわたしに{写真|しゃしん}を{見|み}せました」，聽起來很冷淡，也有點奇怪。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sounds cold or odd", "zhHant": "聽起來冷淡或奇怪" },
+            { "en": "Natural", "zhHant": "自然" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{友|とも}だちがわたしに{写真|しゃしん}を{見|み}せました。", "{友|とも}だちが{写真|しゃしん}を{見|み}せてくれました。", { "en": "My friend showed me some photos.", "zhHant": "朋友給我看了照片。" }],
+            ["{兄|あに}がわたしに{数学|すうがく}を{教|おし}えました。", "{兄|あに}が{数学|すうがく}を{教|おし}えてくれました。", { "en": "My older brother taught me maths.", "zhHant": "哥哥教了我數學。" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{友|とも}だちが{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれました。", "en": "My friends helped me move house.", "zhHant": "朋友幫我搬了家。" },
+            { "ja": "{母|はは}が{駅|えき}まで{迎|むか}えに{来|き}てくれました。", "en": "My mother came to the station to pick me up.", "zhHant": "媽媽到車站來接我。" },
+            {
+              "ja": "{隣|となり}の{人|ひと}が{弟|おとうと}に{道|みち}を{教|おし}えてくれました。",
+              "en": "Our neighbour showed my younger brother the way.",
+              "zhHant": "鄰居告訴了我弟弟怎麼走。",
+              "note": { "en": "Your brother is on your side, so くれる is used.", "zhHant": "弟弟是自己這邊的人，所以用「くれる」。" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-giving-receiving-03",
+          "ja": "{財布|さいふ}を{忘|わす}れたとき、{友|とも}だちがお{金|かね}を{貸|か}して（　）。",
+          "options": ["くれました", "あげました", "もらいました", "やりました"],
+          "answer": 0,
+          "translation": { "en": "When I forgot my wallet, my friend lent me some money.", "zhHant": "我忘了帶錢包時，朋友借了錢給我。" },
+          "explain": {
+            "en": "The friend helped you, so the verb is くれました. あげました and やりました would send the favour to someone else, and もらいました needs you as the subject: {友|とも}だちに{貸|か}してもらいました.",
+            "zhHant": "朋友幫了你，所以用「くれました」。「あげました」「やりました」表示幫的是別人，「もらいました」則要以你為主語：「{友|とも}だちに{貸|か}してもらいました」。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-04",
+          "ask": { "en": "Which sentence shows that the speaker is grateful?", "zhHant": "哪一句表現出說話者的感謝？" },
+          "options": [
+            "{兄|あに}が{自転車|じてんしゃ}を{直|なお}してくれました。",
+            "{兄|あに}が{自転車|じてんしゃ}を{直|なお}しました。",
+            "{兄|あに}が{自転車|じてんしゃ}を{直|なお}してあげました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜てくれました says the brother fixed it for you, and that you are thankful. {直|なお}しました is only a fact, and {直|なお}してあげました means he fixed it for someone else.",
+            "zhHant": "「〜てくれました」表示哥哥是為你修的，也表達了感謝。「{直|なお}しました」只是陳述事實，「{直|なお}してあげました」則是哥哥為別人修的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-morau",
+      "title": { "en": "〜てもらう: getting someone to do something", "zhHant": "「〜てもらう」：請別人為自己做某事" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "〜てもらう tells the same kind of favour from the receiver's side. The person who benefits is the subject, and the person who does the action is marked with に. It often suggests that you asked for the favour, and it is also how you talk about having something done by a professional: {床屋|とこや}で{髪|かみ}を{切|き}ってもらいました.",
+            "zhHant": "「〜てもらう」是從受惠的人的角度來說同一類的幫忙。受惠的人是主語，做動作的人用「に」表示。這個說法常常暗示是自己拜託對方的，也用來表示請專業的人做事：「{床屋|とこや}で{髪|かみ}を{切|き}ってもらいました」。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "One favour, two ways of telling it", "zhHant": "同一個幫忙，兩種說法" },
+          "head": [
+            { "en": "〜てくれる (the helper is the subject)", "zhHant": "「〜てくれる」（幫忙的人是主語）" },
+            { "en": "〜てもらう (I am the subject)", "zhHant": "「〜てもらう」（我是主語）" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{田中|たなか}さんが{写真|しゃしん}を{撮|と}ってくれました。", "{田中|たなか}さんに{写真|しゃしん}を{撮|と}ってもらいました。", { "en": "Tanaka-san took a photo for me.", "zhHant": "田中先生幫我拍了照。" }],
+            ["{父|ちち}が{車|くるま}を{貸|か}してくれました。", "{父|ちち}に{車|くるま}を{貸|か}してもらいました。", { "en": "My father lent me his car.", "zhHant": "爸爸把車借給了我。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch the particle on the helper: が with くれる, に with もらう. Mixing them up changes who did what.",
+            "zhHant": "注意幫忙的人後面的助詞：「くれる」用「が」，「もらう」用「に」。搞混了，誰做了什麼就會跟著改變。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{先輩|せんぱい}に{日本語|にほんご}の{作文|さくぶん}を{見|み}てもらいました。", "en": "I had an older student check my Japanese essay.", "zhHant": "我請學長幫我看了日文作文。" },
+            { "ja": "{床屋|とこや}で{髪|かみ}を{短|みじか}く{切|き}ってもらいました。", "en": "I had my hair cut short at the barber's.", "zhHant": "我在理髮店把頭髮剪短了。" },
+            { "ja": "{友|とも}だちに{駅|えき}まで{迎|むか}えに{来|き}てもらいました。", "en": "I got my friend to come and pick me up at the station.", "zhHant": "我請朋友到車站來接我。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-giving-receiving-05",
+          "ja": "わたしは{田中|たなか}さん（　）{写真|しゃしん}を{撮|と}ってもらいました。",
+          "options": ["に", "が", "を", "で"],
+          "answer": 0,
+          "translation": { "en": "I had Tanaka-san take a photo for me.", "zhHant": "我請田中先生幫我拍了照。" },
+          "explain": {
+            "en": "With 〜てもらう the person who does the action takes に. が goes with 〜てくれる ({田中|たなか}さんが{撮|と}ってくれました), and を would make Tanaka-san the thing being photographed, with no one doing the favour.",
+            "zhHant": "「〜てもらう」句中做動作的人用「に」表示。「が」要和「〜てくれる」搭配（「{田中|たなか}さんが{撮|と}ってくれました」）；用「を」的話，田中先生就變成被拍的對象，也沒有人幫忙了。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-06",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{母|はは}に{髪|かみ}を{切|き}ってもらいました。",
+          "options": [
+            { "en": "My mother cut my hair for me.", "zhHant": "媽媽幫我剪了頭髮。" },
+            { "en": "I cut my mother's hair.", "zhHant": "我幫媽媽剪了頭髮。" },
+            { "en": "My mother had her hair cut.", "zhHant": "媽媽去剪了頭髮。" },
+            { "en": "I had my hair cut as a present for my mother.", "zhHant": "我為了媽媽去剪了頭髮。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The speaker is the subject of もらいました, and に marks the person who did the cutting, so the mother cut the speaker's hair. To say you cut her hair, you would use {母|はは}の{髪|かみ}を{切|き}ってあげました.",
+            "zhHant": "說話者是「もらいました」的主語，「に」表示剪頭髮的人，所以是媽媽幫說話者剪了頭髮。如果是你幫媽媽剪，要說「{母|はは}の{髪|かみ}を{切|き}ってあげました」。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-07",
+          "ask": { "en": "Which sentence describes the same event?", "zhHant": "哪一句說的是同一件事？" },
+          "ja": "{兄|あに}が{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてくれました。",
+          "options": [
+            "わたしは{兄|あに}に{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてもらいました。",
+            "わたしは{兄|あに}に{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてあげました。",
+            "{兄|あに}はわたしに{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The brother helped you. From your side that is わたしは{兄|あに}に〜てもらいました. In the other two sentences you are the one who helps your brother.",
+            "zhHant": "是哥哥教你。從你的角度說，就是「わたしは{兄|あに}に〜てもらいました」。另外兩句都變成你教哥哥。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polite-verbs",
+      "title": { "en": "さしあげる, いただく, くださる and やる", "zhHant": "「さしあげる」「いただく」「くださる」和「やる」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Each of the three verbs has a polite partner for giving and receiving with people above you, such as teachers, bosses and customers. あげる also has a plain partner, やる. The direction rules do not change; only the politeness does.",
+            "zhHant": "三個動詞各有一個比較禮貌的說法，用在和老師、上司、客人等地位比自己高的人之間的給與收。「あげる」還有一個比較隨便的說法「やる」。方向的規則不變，只是禮貌程度不同。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Basic verb", "zhHant": "基本動詞" },
+            { "en": "Partner", "zhHant": "對應的說法" },
+            { "en": "When", "zhHant": "使用時機" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["あげる", "さしあげる", { "en": "you give to someone above you (humble)", "zhHant": "自己給地位高的人（謙讓）" }, "{先生|せんせい}にお{土産|みやげ}をさしあげました。"],
+            ["もらう", "いただく", { "en": "you receive from someone above you (humble)", "zhHant": "自己從地位高的人那裡得到（謙讓）" }, "{先生|せんせい}に{辞書|じしょ}をいただきました。"],
+            ["くれる", "くださる", { "en": "someone above you gives to you (respectful)", "zhHant": "地位高的人給自己（尊敬）" }, "{先生|せんせい}が{辞書|じしょ}をくださいました。"],
+            ["あげる", "やる", { "en": "to animals and plants; plain, casual", "zhHant": "給動物、植物；比較隨便" }, "{花|はな}に{水|みず}をやりました。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "くださる has an irregular ます form: くださいます, not くださります. The polite request ください, which you already know, comes from the same verb.",
+            "zhHant": "「くださる」的「ます形」不規則，是「くださいます」，不是「くださります」。大家早就學過的「ください」，也是從這個動詞來的。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "All four also follow a て-form for favours: 〜てさしあげる, 〜ていただく, 〜てくださる, 〜てやる. {先生|せんせい}に{作文|さくぶん}を{直|なお}していただきました and {先生|せんせい}が{作文|さくぶん}を{直|なお}してくださいました describe the same event. Like 〜てあげる, 〜てさしあげる should not be said to the person you are helping.",
+            "zhHant": "這四個動詞也都能接在「て形」後面表示幫忙：「〜てさしあげる」「〜ていただく」「〜てくださる」「〜てやる」。「{先生|せんせい}に{作文|さくぶん}を{直|なお}していただきました」和「{先生|せんせい}が{作文|さくぶん}を{直|なお}してくださいました」說的是同一件事。和「〜てあげる」一樣，「〜てさしあげる」不要當面對受幫助的人說。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Today many people use あげる for pets and plants too ({犬|いぬ}にご{飯|はん}をあげる), and やる sounds plain. Use やる for animals and plants, and perhaps with your own younger brothers and sisters; 〜てやる can sound rough.",
+            "zhHant": "現在很多人對寵物和植物也用「あげる」（「{犬|いぬ}にご{飯|はん}をあげる」），「やる」聽起來比較隨便。「やる」用在動物、植物，頂多用在自己的弟弟妹妹；「〜てやる」可能聽起來很粗魯。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{先生|せんせい}が{駅|えき}までの{道|みち}を{教|おし}えてくださいました。", "en": "My teacher kindly showed me the way to the station.", "zhHant": "老師告訴了我去車站的路。" },
+            { "ja": "{社長|しゃちょう}にお{祝|いわ}いの{手紙|てがみ}をいただきました。", "en": "I received a letter of congratulations from the company president.", "zhHant": "我收到了社長寄來的祝賀信。" },
+            { "ja": "{毎朝|まいあさ}、{庭|にわ}の{花|はな}に{水|みず}をやります。", "en": "I water the flowers in the garden every morning.", "zhHant": "我每天早上幫院子裡的花澆水。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-giving-receiving-08",
+          "ja": "{先生|せんせい}が{作文|さくぶん}を{直|なお}して（　）。",
+          "options": ["くださいました", "いただきました", "さしあげました", "やりました"],
+          "answer": 0,
+          "translation": { "en": "My teacher corrected my essay for me.", "zhHant": "老師幫我修改了作文。" },
+          "explain": {
+            "en": "The teacher (marked with が) does a favour for you, so the respectful くださいました fits. いただきました needs you as the subject and the teacher with に. さしあげました and やりました would send the favour away from the teacher to someone else, and lower the teacher.",
+            "zhHant": "老師（用「が」表示）為你做事，所以用尊敬的「くださいました」。「いただきました」要以你為主語，老師用「に」表示。「さしあげました」和「やりました」表示老師為別人做事，而且把老師的地位降低了。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-09",
+          "ask": { "en": "Your teacher gave you a dictionary. Which fits the blank?", "zhHant": "老師給了你一本字典。空格要填什麼？" },
+          "ja": "{先生|せんせい}に{辞書|じしょ}を（　）。",
+          "options": ["いただきました", "くださいました", "さしあげました", "くれました"],
+          "answer": 0,
+          "explain": {
+            "en": "You are the receiver and the teacher, marked with に, is the giver, so the humble いただきました fits. くださいました and くれました need the teacher with が. さしあげました would mean you gave the teacher a dictionary.",
+            "zhHant": "你是收的人，用「に」表示的老師是給的人，所以用謙讓的「いただきました」。「くださいました」和「くれました」要用「が」表示老師。「さしあげました」的意思是你送字典給老師。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-10",
+          "ja": "うちの{犬|いぬ}に{毎朝|まいあさ}ご{飯|はん}を（　）。",
+          "options": ["やります", "くださいます", "いただきます", "くれます"],
+          "answer": 0,
+          "translation": { "en": "I feed our dog every morning.", "zhHant": "我每天早上餵我家的狗。" },
+          "explain": {
+            "en": "Food goes from you to your dog, so the verb is やります (あげます is also common). くださる and くれる are for things coming to you, and いただく would mean you receive food from the dog.",
+            "zhHant": "食物是從你給狗，所以用「やります」（也常說「あげます」）。「くださる」「くれる」用在東西往自己這邊來的時候，「いただく」則變成你從狗那裡得到食物。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-11",
+          "ask": { "en": "What is the ます form of くださる?", "zhHant": "「くださる」的「ます形」是什麼？" },
+          "options": ["くださいます", "くださります", "くだすります", "くださえます"],
+          "answer": 0,
+          "explain": {
+            "en": "くださる is one of a few polite verbs whose ます form has い instead of り: くださいます, like いらっしゃいます. くださります is a common mistake; the other two are not real forms.",
+            "zhHant": "「くださる」是少數幾個「ます形」用「い」而不是「り」的敬語動詞：「くださいます」，和「いらっしゃいます」一樣。「くださります」是常見的錯誤，另外兩個不是正確的形式。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "choosing-asking",
+      "title": { "en": "Choosing the verb, and asking for a favour", "zhHant": "選擇動詞，以及請別人幫忙" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Two questions decide the verb: which way does the favour go, and how polite do you need to be? Put the answers together with this table.",
+            "zhHant": "決定用哪個動詞，要問兩個問題：幫忙往哪個方向？需要多禮貌？把答案對照下表就知道了。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Direction", "zhHant": "方向" },
+            { "en": "Friends, family, people below you", "zhHant": "朋友、家人、晚輩" },
+            { "en": "People above you", "zhHant": "長輩、上司、客人" }
+          ],
+          "rows": [
+            [{ "en": "I help others; one person helps another", "zhHant": "我幫別人；某人幫另一個人" }, "〜てあげる", { "en": "〜てさしあげる (to the person's face, use お〜します)", "zhHant": "「〜てさしあげる」（當面說時用「お〜します」）" }],
+            [{ "en": "Someone helps me (the helper is the subject)", "zhHant": "別人幫我（幫忙的人是主語）" }, "〜てくれる", "〜てくださる"],
+            [{ "en": "I get help from someone (I am the subject)", "zhHant": "我得到別人的幫忙（我是主語）" }, "〜てもらう", "〜ていただく"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To ask someone to do something for you, turn くれる or もらう into a question. もらえませんか and いただけませんか use the potential form: \"could I get you to …?\" The table goes from casual to very polite.",
+            "zhHant": "請別人為自己做事時，把「くれる」或「もらう」改成問句。「もらえませんか」和「いただけませんか」用的是可能形，意思是『能不能請你……』。下表從隨便排到非常禮貌。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Request", "zhHant": "請求" },
+            { "en": "Politeness", "zhHant": "禮貌程度" },
+            { "en": "Say it to", "zhHant": "對象" }
+          ],
+          "rows": [
+            ["ちょっと{見|み}てくれる？", { "en": "casual", "zhHant": "隨便" }, { "en": "friends, family", "zhHant": "朋友、家人" }],
+            ["ちょっと{見|み}てくれませんか。", { "en": "polite", "zhHant": "禮貌" }, { "en": "classmates, people you know", "zhHant": "同學、認識的人" }],
+            ["ちょっと{見|み}てもらえませんか。", { "en": "polite, a little softer", "zhHant": "禮貌，語氣稍微委婉" }, { "en": "classmates, people you know", "zhHant": "同學、認識的人" }],
+            ["ちょっと{見|み}てくださいませんか。", { "en": "very polite", "zhHant": "非常禮貌" }, { "en": "teachers, bosses", "zhHant": "老師、上司" }],
+            ["ちょっと{見|み}ていただけませんか。", { "en": "very polite", "zhHant": "非常禮貌" }, { "en": "teachers, bosses, customers", "zhHant": "老師、上司、客人" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "学生", "ja": "{先生|せんせい}、すみません。ちょっとよろしいですか。", "en": "Excuse me, sensei. Do you have a moment?", "zhHant": "老師，不好意思。現在方便嗎？" },
+            { "speaker": "先生", "ja": "はい、どうぞ。", "en": "Yes, go ahead.", "zhHant": "可以，請說。" },
+            { "speaker": "学生", "ja": "{日本語|にほんご}で{作文|さくぶん}を{書|か}いたんですが、{見|み}ていただけませんか。", "en": "I wrote an essay in Japanese. Could you possibly look at it?", "zhHant": "我用日文寫了一篇作文，能不能請您幫我看一下？" },
+            { "speaker": "先生", "ja": "いいですよ。{明日|あした}までに{読|よ}んでおきますね。", "en": "Sure. I'll read it by tomorrow.", "zhHant": "好啊。我明天之前會先看完。" },
+            { "speaker": "学生", "ja": "ありがとうございます。よろしくお{願|ねが}いします。", "en": "Thank you very much. I appreciate it.", "zhHant": "謝謝老師，麻煩您了。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-giving-receiving-12",
+          "ask": { "en": "You want your boss to check your report. Which request is appropriate?", "zhHant": "你想請上司看一下你的報告。哪一個請求恰當？" },
+          "options": ["レポートを{見|み}ていただけませんか。", "レポートを{見|み}てくれる？", "レポートを{見|み}てあげませんか。", "レポートを{見|み}てもらいますか。"],
+          "answer": 0,
+          "explain": {
+            "en": "〜ていただけませんか is a very polite request and suits a boss. 〜てくれる？ is for friends. 〜てあげませんか asks the boss to do a favour for someone else, and 〜てもらいますか asks whether the boss will get someone to look at it.",
+            "zhHant": "「〜ていただけませんか」是非常禮貌的請求，適合對上司說。「〜てくれる？」是對朋友說的。「〜てあげませんか」是請上司為別人做事，「〜てもらいますか」則是問上司要不要請別人看。"
+          }
+        },
+        {
+          "id": "n4-q-giving-receiving-13",
+          "ask": { "en": "Which one is a casual request to a friend?", "zhHant": "哪一句是對朋友提出的隨便的請求？" },
+          "options": ["ちょっと{手伝|てつだ}ってくれる？", "ちょっと{手伝|てつだ}ってあげる？", "ちょっと{手伝|てつだ}っていただけませんか。", "ちょっと{手伝|てつだ}ってもらった？"],
+          "answer": 0,
+          "explain": {
+            "en": "〜てくれる？ with a rising tone is the casual way to ask for help. 〜てあげる？ offers your help instead of asking for it, 〜ていただけませんか is far too formal for a friend, and 〜てもらった？ asks whether someone got help.",
+            "zhHant": "語調上揚的「〜てくれる？」是隨便地請人幫忙。「〜てあげる？」是自己提議要幫忙，不是請求；「〜ていただけませんか」對朋友來說太正式；「〜てもらった？」是在問對方有沒有得到別人的幫忙。"
+          }
+        }
+      ]
+    }
+  ]
+}

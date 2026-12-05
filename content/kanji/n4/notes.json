@@ -1,0 +1,950 @@
+{
+  "kanji": [
+    {
+      "char": "私", "on": ["シ"], "kun": ["わたし", "わたくし"], "en": ["I", "me", "private"], "zh": ["我", "私人的"],
+      "note": {
+        "en": "{私|わたし} is the everyday word for 'I'; {私|わたくし} is the more formal version. In Chinese the character means 'private' or 'selfish', a sense Japanese keeps only in compounds such as {私立|しりつ} (private, as in a private school).",
+        "zhHant": "「{私|わたし}」是日常的『我』，「{私|わたくし}」更正式。中文的『私』是私人、自私的意思，日文只在「{私立|しりつ}」（私立）等複合詞裡保留這個意思。"
+      }
+    },
+    { "char": "自", "on": ["ジ"], "kun": [], "en": ["oneself"], "zh": ["自己", "自"] },
+    {
+      "char": "家", "on": ["カ"], "kun": ["いえ", "うち"], "en": ["house", "home", "family", "expert"], "zh": ["家", "房子", "家庭", "專家"],
+      "note": {
+        "en": "{家|いえ} is a house as a building; {家|うち} also means 'my home, my family': {家|うち}に{帰|かえ}ります. After a field, 〜{家|か} names a specialist, as in {音楽家|おんがくか} (musician).",
+        "zhHant": "「{家|いえ}」指房子本身；「{家|うち}」也表示『我家、我們家』，如「{家|うち}に{帰|かえ}ります」。接在領域後面的「〜{家|か}」表示專家，如「{音楽家|おんがくか}」（音樂家）。"
+      }
+    },
+    {
+      "char": "族", "on": ["ゾク"], "kun": [], "en": ["family", "tribe"], "zh": ["家族", "民族"],
+      "note": {
+        "en": "{家族|かぞく} is the everyday word for your family, the people you live with; in Chinese the same characters sound like a whole clan.",
+        "zhHant": "「{家族|かぞく}」就是日常說的『家人』，指一起生活的家庭成員；中文的『家族』則給人整個宗族的感覺。"
+      }
+    },
+    {
+      "char": "親", "on": ["シン"], "kun": ["おや"], "en": ["parent", "relative", "intimacy"], "zh": ["父母", "親人", "親近"],
+      "note": {
+        "en": "On its own {親|おや} means a parent or parents; both parents together are {両親|りょうしん}. {親切|しんせつ} means kind and helpful toward others.",
+        "zhHant": "「{親|おや}」單獨用是『父母、雙親之一』，父母兩人合稱「{両親|りょうしん}」。「{親切|しんせつ}」是待人好、樂於幫忙。"
+      }
+    },
+    {
+      "char": "兄", "on": ["キョウ"], "kun": ["あに"], "en": ["elder brother", "big brother"], "zh": ["哥哥", "兄"],
+      "note": {
+        "en": "Say {兄|あに} for your own elder brother when talking to others; for someone else's brother, or when calling your own, say お{兄|にい}さん. In {兄弟|きょうだい} (siblings) it is read きょう.",
+        "zhHant": "對外人提到自己的哥哥說「{兄|あに}」；說別人的哥哥，或叫自己的哥哥時用「お{兄|にい}さん」。「{兄弟|きょうだい}」（兄弟姊妹）裡讀「きょう」。"
+      }
+    },
+    { "char": "弟", "on": ["ダイ"], "kun": ["おとうと"], "en": ["younger brother"], "zh": ["弟弟"] },
+    {
+      "char": "姉", "on": ["シ"], "kun": ["あね"], "en": ["elder sister"], "zh": ["姊姊"], "tw": "姊",
+      "note": {
+        "en": "The right-hand side differs: Japanese writes {市|いち} ('market') there, while the Taiwan standard form uses a similar-looking but different part. Say {姉|あね} for your own elder sister and お{姉|ねえ}さん for someone else's, or when calling your own.",
+        "zhHant": "日文「{姉|あね}」右邊是『市』，台灣標準字體寫作『姊』，右邊是另一個相似的部件。對外人提到自己的姊姊說「{姉|あね}」；說別人的姊姊，或叫自己的姊姊時用「お{姉|ねえ}さん」。"
+      }
+    },
+    { "char": "妹", "on": ["マイ"], "kun": ["いもうと"], "en": ["younger sister"], "zh": ["妹妹"] },
+    {
+      "char": "主", "on": ["シュ"], "kun": ["おも"], "en": ["master", "chief", "main thing", "principal"], "zh": ["主人", "主要"],
+      "note": {
+        "en": "ご{主人|しゅじん} usually means someone's husband, not 'master' or 'host' as in Chinese. As an adjective, {主|おも}な means 'main': {主|おも}な{理由|りゆう} (the main reason).",
+        "zhHant": "「ご{主人|しゅじん}」通常是指別人的丈夫，不是中文的主人或東道主。「{主|おも}な」是『主要的』，如「{主|おも}な{理由|りゆう}」。"
+      }
+    },
+
+    {
+      "char": "体", "on": ["タイ"], "kun": ["からだ"], "en": ["body"], "zh": ["身體"], "tw": "體",
+      "note": {
+        "en": "Japanese uses the short form, 'person' plus {本|ほん}, which is also the Simplified Chinese form; the Taiwan form combines 'bone' with a complex right-hand part. {体|からだ} is the everyday word for the body: お{体|からだ}に{気|き}をつけて (take care of yourself).",
+        "zhHant": "日文「{体|からだ}」是『人』加『本』的簡化字（和簡體字相同），台灣寫作『骨』字旁的『體』。「{体|からだ}」是日常說的身體，如「お{体|からだ}に{気|き}をつけて」（請保重身體）。"
+      }
+    },
+    { "char": "口", "on": ["コウ"], "kun": ["くち"], "en": ["mouth"], "zh": ["嘴", "口"] },
+    {
+      "char": "目", "on": ["モク"], "kun": ["め", "-め"], "en": ["eye"], "zh": ["眼睛", "目光"],
+      "note": {
+        "en": "{目|め} is the everyday word for 'eye' (Chinese keeps this character for written style). After a number, 〜{目|め} makes an ordinal: {二|ふた}つ{目|め}の{駅|えき} = the second station.",
+        "zhHant": "「{目|め}」是日常說的『眼睛』（中文的『目』多用於書面）。接在數量後面的「〜{目|め}」表示第幾個：「{二|ふた}つ{目|め}の{駅|えき}」是第二站。"
+      }
+    },
+    {
+      "char": "手", "on": ["シュ"], "kun": ["て"], "en": ["hand"], "zh": ["手"],
+      "note": {
+        "en": "{手|て} is 'hand', but many words with it are false friends: {手紙|てがみ} is a letter and {切手|きって} a stamp. After a noun, {手|しゅ} can mean the person who does something: {運転手|うんてんしゅ} (driver).",
+        "zhHant": "「{手|て}」是手，但不少含「{手|て}」的詞是假朋友：「{手紙|てがみ}」是信，「{切手|きって}」是郵票。接在名詞後的「{手|しゅ}」表示做這件事的人，如「{運転手|うんてんしゅ}」（司機）。"
+      }
+    },
+    {
+      "char": "足", "on": ["ソク"], "kun": ["あし", "た.りる", "た.す"], "en": ["leg", "foot", "be sufficient"], "zh": ["腳", "腿", "足夠"],
+      "note": {
+        "en": "{足|あし} covers both the foot and the whole leg, where Chinese uses two different words. As a verb it means 'enough' or 'add': {足|た}りる = to be enough, {足|た}す = to add.",
+        "zhHant": "「{足|あし}」包含腳和整條腿，中文則分成『腳』和『腿』。當動詞時，「{足|た}りる」是足夠，「{足|た}す」是加上、相加。"
+      }
+    },
+    { "char": "力", "on": ["リョク"], "kun": ["ちから"], "en": ["power", "strength"], "zh": ["力量", "力氣"] },
+    { "char": "心", "on": ["シン"], "kun": ["こころ"], "en": ["heart", "mind", "spirit"], "zh": ["心", "內心", "精神"] },
+    { "char": "病", "on": ["ビョウ"], "kun": [], "en": ["ill", "sick"], "zh": ["病", "生病"] },
+    {
+      "char": "医", "on": ["イ"], "kun": [], "en": ["doctor", "medicine"], "zh": ["醫生", "醫學"], "tw": "醫",
+      "note": {
+        "en": "Japanese keeps only the outer frame with 'arrow' inside, the same as Simplified Chinese; the Taiwan form adds one part on the right and another underneath. A doctor is {医者|いしゃ}, and a dentist {歯医者|はいしゃ}.",
+        "zhHant": "日文「{医|い}」只保留『匸』裡面一個『矢』（和簡體字相同），台灣的『醫』右邊還有『殳』，下面有『酉』。醫生是「{医者|いしゃ}」，牙醫是「{歯医者|はいしゃ}」。"
+      }
+    },
+    { "char": "者", "on": ["シャ"], "kun": ["もの"], "en": ["person", "someone"], "zh": ["人", "者"] },
+
+    {
+      "char": "飲", "on": ["イン"], "kun": ["の.む"], "en": ["drink", "take"], "zh": ["喝", "飲"],
+      "note": {
+        "en": "{飲|の}む is used for medicine too: {薬|くすり}を{飲|の}む = to take medicine, where Chinese says you 'eat' it. {飲|の}み{物|もの} means a drink.",
+        "zhHant": "吃藥在日文也用「{飲|の}む」：「{薬|くすり}を{飲|の}む」。「{飲|の}み{物|もの}」是飲料。"
+      }
+    },
+    { "char": "飯", "on": ["ハン"], "kun": [], "en": ["meal", "boiled rice"], "zh": ["飯", "米飯", "一餐"] },
+    { "char": "肉", "on": ["ニク"], "kun": [], "en": ["meat"], "zh": ["肉"] },
+    { "char": "茶", "on": ["チャ", "サ"], "kun": [], "en": ["tea"], "zh": ["茶"] },
+    {
+      "char": "料", "on": ["リョウ"], "kun": [], "en": ["fee", "materials"], "zh": ["材料", "費用"],
+      "note": {
+        "en": "{料理|りょうり} means cooking or a dish: {料理|りょうり}をします = I cook. In Chinese the word is used for a country's cuisine or in the sense 'handle, manage'. {食料品|しょくりょうひん} means groceries.",
+        "zhHant": "「{料理|りょうり}」是做菜或菜餚：「{料理|りょうり}をします」是『做菜』。中文的『料理』多指某國菜色，或當『處理』用。「{食料品|しょくりょうひん}」是食品、雜貨。"
+      }
+    },
+    {
+      "char": "理", "on": ["リ"], "kun": [], "en": ["reason", "logic", "arrangement"], "zh": ["道理", "理由", "條理"],
+      "note": {
+        "en": "{無理|むり} means 'impossible' or 'too much': {無理|むり}をしないでください = don't push yourself too hard. It is far more common, and milder, than the Chinese word for 'unreasonable'.",
+        "zhHant": "「{無理|むり}」是『辦不到、太勉強』：「{無理|むり}をしないでください」是『別太勉強自己』。比中文『無理取鬧』的『無理』常用得多，語氣也輕。"
+      }
+    },
+    {
+      "char": "味", "on": ["ミ"], "kun": ["あじ"], "en": ["flavor", "taste"], "zh": ["味道", "滋味"],
+      "note": {
+        "en": "{味|あじ} is a taste or flavour. {意味|いみ} means 'meaning', {趣味|しゅみ} 'hobby' and {興味|きょうみ} 'interest'.",
+        "zhHant": "「{味|あじ}」是味道。「{意味|いみ}」是『意思』，「{趣味|しゅみ}」是『嗜好』，「{興味|きょうみ}」是『興趣』。"
+      }
+    },
+    { "char": "牛", "on": ["ギュウ"], "kun": ["うし"], "en": ["cow"], "zh": ["牛"] },
+    { "char": "魚", "on": ["ギョ"], "kun": ["さかな"], "en": ["fish"], "zh": ["魚"] },
+    { "char": "品", "on": ["ヒン"], "kun": ["しな"], "en": ["goods", "article"], "zh": ["物品", "商品"] },
+
+    {
+      "char": "朝", "on": ["チョウ"], "kun": ["あさ"], "en": ["morning"], "zh": ["早上", "早晨"],
+      "note": {
+        "en": "{朝|あさ} is the everyday word for morning: {朝|あさ}ご{飯|はん} (breakfast). In Chinese the character more often means 'facing' or 'dynasty'. {今朝|けさ} (this morning) has a special reading.",
+        "zhHant": "「{朝|あさ}」是日常說的早上：「{朝|あさ}ご{飯|はん}」是早餐。中文的『朝』較常表示『朝向』或『朝代』。「{今朝|けさ}」（今天早上）讀音特殊。"
+      }
+    },
+    {
+      "char": "昼", "on": ["チュウ"], "kun": ["ひる"], "en": ["daytime", "noon"], "zh": ["白天", "中午"], "tw": "晝",
+      "note": {
+        "en": "The top differs: Japanese has a simple part (the one in {尺|しゃく}, an old unit of length), while the Taiwan form has the 'brush' part also seen in the Taiwan form of 'picture'. {昼|ひる} is noon or daytime, and {昼|ひる}ご{飯|はん} is lunch.",
+        "zhHant": "上半部不同：日文「{昼|ひる}」上面是『尺』，台灣的『晝』上面是『聿』（和『畫』相同）。「{昼|ひる}」是中午或白天，「{昼|ひる}ご{飯|はん}」是午餐。"
+      }
+    },
+    { "char": "夕", "on": [], "kun": ["ゆう"], "en": ["evening"], "zh": ["傍晚", "黃昏"] },
+    { "char": "夜", "on": ["ヤ"], "kun": ["よる"], "en": ["night", "evening"], "zh": ["夜晚", "晚上"] },
+    { "char": "春", "on": ["シュン"], "kun": ["はる"], "en": ["spring (season)"], "zh": ["春天"] },
+    { "char": "夏", "on": ["カ"], "kun": ["なつ"], "en": ["summer"], "zh": ["夏天"] },
+    { "char": "秋", "on": ["シュウ"], "kun": ["あき"], "en": ["autumn"], "zh": ["秋天"] },
+    { "char": "冬", "on": ["トウ"], "kun": ["ふゆ"], "en": ["winter"], "zh": ["冬天"] },
+    { "char": "週", "on": ["シュウ"], "kun": [], "en": ["week"], "zh": ["週", "星期"] },
+    {
+      "char": "曜", "on": ["ヨウ"], "kun": [], "en": ["weekday"], "zh": ["星期"],
+      "note": {
+        "en": "Used in the names of the days. Japanese names them after the sun, the moon and the five elements instead of numbering them: {日曜日|にちようび} (Sunday), {月曜日|げつようび} (Monday) … {土曜日|どようび} (Saturday).",
+        "zhHant": "用在星期的名稱裡。日文不用數字，而以日、月和五行命名：「{日曜日|にちようび}」（星期日）、「{月曜日|げつようび}」（星期一）……「{土曜日|どようび}」（星期六）。"
+      }
+    },
+
+    {
+      "char": "赤", "on": ["セキ"], "kun": ["あか", "あか.い"], "en": ["red"], "zh": ["紅色", "紅"],
+      "note": {
+        "en": "{赤|あか}い is the everyday word for red; Chinese uses this character mainly in written words. A baby is {赤|あか}ちゃん, literally 'little red one'.",
+        "zhHant": "「{赤|あか}い」是日常說的『紅色的』；中文的『赤』多用在書面語。嬰兒叫「{赤|あか}ちゃん」，字面上是『紅通通的小傢伙』。"
+      }
+    },
+    {
+      "char": "青", "on": ["セイ"], "kun": ["あお", "あお.い"], "en": ["blue", "green"], "zh": ["藍色", "青", "綠色"],
+      "note": {
+        "en": "{青|あお}い normally means blue, but the word also covers some greens, such as a green traffic light ({青信号|あおしんごう}) and fresh green leaves.",
+        "zhHant": "「{青|あお}い」通常是藍色，但也包括一些綠色，例如綠燈叫「{青信号|あおしんごう}」，新綠的葉子也可說「{青|あお}い」。"
+      }
+    },
+    {
+      "char": "黒", "on": ["コク"], "kun": ["くろ", "くろ.い"], "en": ["black"], "zh": ["黑", "黑色"], "tw": "黑",
+      "note": {
+        "en": "Inside the box at the top, Japanese writes a cross (as in {里|さと}), while the Taiwan form has two small dots there; the rest is the same.",
+        "zhHant": "日文「{黒|くろ}」上方框內是十字（像『里』），台灣的『黑』框內是兩個小點，其他部分相同。"
+      }
+    },
+    {
+      "char": "色", "on": ["ショク", "シキ"], "kun": ["いろ"], "en": ["color"], "zh": ["顏色", "色彩"],
+      "note": {
+        "en": "{色|いろ} is the everyday word for colour. {色々|いろいろ} means 'various, all kinds of', not 'colourful'. In {景色|けしき} (scenery) it is read しき.",
+        "zhHant": "「{色|いろ}」是日常說的顏色。「{色々|いろいろ}」是『各式各樣』，不是『五顏六色』。「{景色|けしき}」（風景）裡讀「しき」。"
+      }
+    },
+    { "char": "花", "on": ["カ"], "kun": ["はな"], "en": ["flower"], "zh": ["花"] },
+    {
+      "char": "風", "on": ["フウ", "フ"], "kun": ["かぜ"], "en": ["wind", "style"], "zh": ["風", "風格"],
+      "note": {
+        "en": "{風|かぜ} is the wind; a cold, the illness, is also かぜ but is written {風邪|かぜ}. お{風呂|ふろ} is a bath, and a typhoon is {台風|たいふう}.",
+        "zhHant": "「{風|かぜ}」是風；感冒也唸「かぜ」，寫作「{風邪|かぜ}」。「お{風呂|ふろ}」是浴缸、洗澡，颱風是「{台風|たいふう}」。"
+      }
+    },
+    {
+      "char": "空", "on": ["クウ"], "kun": ["そら", "あ.く", "す.く"], "en": ["sky", "empty", "vacant"], "zh": ["天空", "空的"],
+      "note": {
+        "en": "{空|そら} is the sky. As a verb it has two readings: {空|あ}く = to become free ({席|せき}が{空|あ}いています = the seat is free), and {空|す}く = to become less crowded or empty: {電車|でんしゃ}が{空|す}いています (the train isn't crowded), お{腹|なか}が{空|す}きました (I'm hungry).",
+        "zhHant": "「{空|そら}」是天空。當動詞有兩種讀法：「{空|あ}く」是空出來（「{席|せき}が{空|あ}いています」是座位空著）；「{空|す}く」是變空、不擁擠：「{電車|でんしゃ}が{空|す}いています」（電車人不多）、「お{腹|なか}が{空|す}きました」（肚子餓了）。"
+      }
+    },
+    { "char": "海", "on": ["カイ"], "kun": ["うみ"], "en": ["sea", "ocean"], "zh": ["海", "海洋"] },
+    { "char": "犬", "on": ["ケン"], "kun": ["いぬ"], "en": ["dog"], "zh": ["狗", "犬"] },
+    {
+      "char": "鳥", "on": ["チョウ"], "kun": ["とり"], "en": ["bird", "chicken"], "zh": ["鳥", "雞"],
+      "note": {
+        "en": "{鳥|とり} is a bird, and also chicken as food: {焼|や}き{鳥|とり} is grilled chicken on skewers. A {小鳥|ことり} is a small bird.",
+        "zhHant": "「{鳥|とり}」是鳥，當食物時也指雞肉：「{焼|や}き{鳥|とり}」是烤雞肉串。「{小鳥|ことり}」是小鳥。"
+      }
+    },
+
+    { "char": "新", "on": ["シン"], "kun": ["あたら.しい"], "en": ["new"], "zh": ["新", "新的"] },
+    {
+      "char": "古", "on": ["コ"], "kun": ["ふる.い"], "en": ["old"], "zh": ["舊", "古老"],
+      "note": {
+        "en": "{古|ふる}い is the everyday word for 'old' when talking about things: {古|ふる}い{車|くるま} (an old car). Chinese uses a different character for that and keeps this one for 'ancient'. It is not used for elderly people.",
+        "zhHant": "「{古|ふる}い」是日常說的『舊』：「{古|ふる}い{車|くるま}」是舊車。中文的『古』偏向『古老』。形容人年紀大不用「{古|ふる}い」。"
+      }
+    },
+    {
+      "char": "多", "on": ["タ"], "kun": ["おお.い"], "en": ["many", "much"], "zh": ["多"],
+      "note": {
+        "en": "{多|おお}い usually comes at the end of a sentence: {人|ひと}が{多|おお}いです (there are many people). Before a noun, say たくさんの{人|ひと} instead. {多分|たぶん} means 'probably'.",
+        "zhHant": "「{多|おお}い」通常放在句尾：「{人|ひと}が{多|おお}いです」（人很多）。要放在名詞前時說「たくさんの{人|ひと}」。「{多分|たぶん}」是『大概、可能』。"
+      }
+    },
+    { "char": "少", "on": ["ショウ"], "kun": ["すく.ない", "すこ.し"], "en": ["few", "little"], "zh": ["少", "一點點"] },
+    {
+      "char": "広", "on": ["コウ"], "kun": ["ひろ.い"], "en": ["wide", "broad", "spacious"], "zh": ["寬廣", "寬敞"], "tw": "廣",
+      "note": {
+        "en": "Under the roof Japanese writes a simple ム, while the Taiwan form has the character for 'yellow' there. {広|ひろ}い describes a large area: {広|ひろ}い{部屋|へや} (a spacious room).",
+        "zhHant": "日文「{広|ひろ}い」的『广』裡面是「ム」，台灣的『廣』裡面是『黃』。「{広|ひろ}い」形容面積大，如「{広|ひろ}い{部屋|へや}」（寬敞的房間）。"
+      }
+    },
+    { "char": "近", "on": ["キン"], "kun": ["ちか.い"], "en": ["near"], "zh": ["近", "附近"] },
+    { "char": "重", "on": ["ジュウ"], "kun": ["おも.い"], "en": ["heavy", "important"], "zh": ["重", "重要"] },
+    {
+      "char": "早", "on": ["ソウ"], "kun": ["はや.い"], "en": ["early", "fast"], "zh": ["早", "快"],
+      "note": {
+        "en": "{早|はや}い means early: {朝|あさ}{早|はや}く{起|お}きます. For speed, the same word はやい is usually written {速|はや}い.",
+        "zhHant": "「{早|はや}い」是『早』：「{朝|あさ}{早|はや}く{起|お}きます」。表示速度快時，同一個詞「はやい」通常寫作「{速|はや}い」。"
+      }
+    },
+    {
+      "char": "安", "on": ["アン"], "kun": ["やす.い"], "en": ["cheap", "relax", "peaceful"], "zh": ["便宜", "安心", "安全"],
+      "note": {
+        "en": "{安|やす}い means cheap: この{店|みせ}は{安|やす}いです. In Chinese the character never means 'cheap'. The 'peace, safety' sense lives on in {安心|あんしん} (relief) and {安全|あんぜん} (safe).",
+        "zhHant": "「{安|やす}い」是『便宜』：「この{店|みせ}は{安|やす}いです」。中文的『安』沒有便宜的意思。『平安』的意思保留在「{安心|あんしん}」（放心）和「{安全|あんぜん}」（安全）裡。"
+      }
+    },
+    {
+      "char": "悪", "on": ["アク"], "kun": ["わる.い"], "en": ["bad", "evil", "wrong"], "zh": ["壞", "不好", "惡"], "tw": "惡",
+      "note": {
+        "en": "Japanese uses a simplified top part (the one in {亜|あ}); the Taiwan form keeps the full version. {悪|わる}い is the everyday word for 'bad', much milder than the Chinese 'evil': {天気|てんき}が{悪|わる}い (the weather is bad).",
+        "zhHant": "日文「{悪|わる}い」上半部是簡化的『亜』，台灣的『惡』上面是『亞』。「{悪|わる}い」是日常說的『不好、壞』，比中文的『惡』輕得多：「{天気|てんき}が{悪|わる}い」是天氣不好。"
+      }
+    },
+
+    {
+      "char": "町", "on": ["チョウ"], "kun": ["まち"], "en": ["town", "block", "street"], "zh": ["城鎮", "街區"],
+      "note": {
+        "en": "In Chinese this character is rare, but in Japanese {町|まち} is the everyday word for a town or a part of a city. In addresses, 〜{町|ちょう} names a district.",
+        "zhHant": "這個字在中文很少用，日文「{町|まち}」卻是日常說的城鎮、市區。地址裡的「〜{町|ちょう}」是區域名稱。"
+      }
+    },
+    {
+      "char": "道", "on": ["ドウ"], "kun": ["みち"], "en": ["road-way", "street", "course"], "zh": ["道路", "路"],
+      "note": {
+        "en": "{道|みち} is a road or the way to somewhere. {水道|すいどう} is the water supply, and {道具|どうぐ} means a tool, not a stage prop.",
+        "zhHant": "「{道|みち}」是路，也指去某處的路線。「{水道|すいどう}」是自來水，「{道具|どうぐ}」是工具，不是舞台道具。"
+      }
+    },
+    {
+      "char": "駅", "on": ["エキ"], "kun": [], "en": ["station"], "zh": ["車站", "站"], "tw": "驛",
+      "note": {
+        "en": "The right-hand side is simplified to {尺|しゃく}. In Chinese the full character means an old post-horse station, and a train station is written with a different character; in Japanese {駅|えき} is any train or subway station.",
+        "zhHant": "日文「{駅|えき}」右邊簡化成『尺』，台灣寫作『驛』。中文的『驛』是古代的驛站，火車站用『站』；日文「{駅|えき}」就是一般的火車站、捷運站。"
+      }
+    },
+    { "char": "店", "on": ["テン"], "kun": ["みせ"], "en": ["store", "shop"], "zh": ["店", "商店"] },
+    {
+      "char": "屋", "on": ["オク"], "kun": ["や"], "en": ["roof", "house", "shop", "dealer"], "zh": ["房屋", "屋頂", "店"],
+      "note": {
+        "en": "After a product, 〜{屋|や} means a shop or the person who runs it: {八百屋|やおや} (greengrocer), {床屋|とこや} (barber). {部屋|へや} is a room, not a house, and {屋上|おくじょう} is a rooftop.",
+        "zhHant": "接在商品後面的「〜{屋|や}」表示店或店家：「{八百屋|やおや}」是蔬果店，「{床屋|とこや}」是理髮店。「{部屋|へや}」是房間，不是房屋；「{屋上|おくじょう}」是頂樓的屋頂平台。"
+      }
+    },
+    { "char": "館", "on": ["カン"], "kun": [], "en": ["building", "large building"], "zh": ["館", "大型建築"] },
+    { "char": "室", "on": ["シツ"], "kun": [], "en": ["room"], "zh": ["房間", "室"] },
+    { "char": "堂", "on": ["ドウ"], "kun": [], "en": ["hall", "public chamber"], "zh": ["廳堂", "大廳"] },
+    { "char": "院", "on": ["イン"], "kun": [], "en": ["institution"], "zh": ["院", "機構"] },
+    {
+      "char": "図", "on": ["ズ", "ト"], "kun": [], "en": ["map", "drawing"], "zh": ["圖", "地圖", "圖畫"], "tw": "圖",
+      "note": {
+        "en": "Inside the box Japanese writes a few simple strokes; the Taiwan form has a more complex part there. It has two readings: ず in {地図|ちず} (map) and と in {図書館|としょかん} (library).",
+        "zhHant": "日文「{図|ず}」框內是簡單的幾筆，台灣的『圖』框內是『啚』。讀音有兩種：「{地図|ちず}」（地圖）讀「ず」，「{図書館|としょかん}」（圖書館）讀「と」。"
+      }
+    },
+
+    {
+      "char": "歩", "on": ["ホ"], "kun": ["ある.く"], "en": ["walk"], "zh": ["走路", "步"], "tw": "步",
+      "note": {
+        "en": "The lower part differs by one dot: Japanese writes it like the character in {少|すく}ない ('few'), while the Taiwan form leaves out the dot on the right. {歩|ある}く means 'to walk' (to run is {走|はし}る), and a walk for pleasure is {散歩|さんぽ}.",
+        "zhHant": "下半部差一點：日文「{歩|ほ}」下面寫成『少』，台灣的『步』下面沒有右邊那一點。「{歩|ある}く」是走路（跑步是「{走|はし}る」），散步是「{散歩|さんぽ}」。"
+      }
+    },
+    {
+      "char": "走", "on": ["ソウ"], "kun": ["はし.る"], "en": ["run"], "zh": ["跑"],
+      "note": {
+        "en": "{走|はし}る means 'to run', the old Chinese meaning of the character; to walk is {歩|ある}く.",
+        "zhHant": "「{走|はし}る」是『跑』，保留了古漢語的意思；走路要說「{歩|ある}く」。"
+      }
+    },
+    {
+      "char": "起", "on": ["キ"], "kun": ["お.きる", "お.こす", "お.こる"], "en": ["wake up", "get up", "rouse"], "zh": ["起床", "起來", "發生"],
+      "note": {
+        "en": "{起|お}きる = to get up or wake up; {起|お}こす = to wake someone up; {起|お}こる = to happen: {事故|じこ}が{起|お}こりました (an accident happened).",
+        "zhHant": "「{起|お}きる」是起床、醒來；「{起|お}こす」是叫醒別人；「{起|お}こる」是發生：「{事故|じこ}が{起|お}こりました」（發生了事故）。"
+      }
+    },
+    {
+      "char": "帰", "on": ["キ"], "kun": ["かえ.る"], "en": ["homecoming", "arrive at"], "zh": ["回去", "回家", "歸"], "tw": "歸",
+      "note": {
+        "en": "Japanese simplifies the left side to two strokes; the Taiwan form has a fuller left side. {帰|かえ}る means to go home or go back where you belong: {国|くに}に{帰|かえ}ります. Returning a thing is {返|かえ}す.",
+        "zhHant": "日文「{帰|かえ}る」左邊簡化成兩筆，台灣的『歸』左邊是較複雜的部件。「{帰|かえ}る」是回家、回到原來的地方：「{国|くに}に{帰|かえ}ります」。歸還東西則用「{返|かえ}す」。"
+      }
+    },
+    {
+      "char": "通", "on": ["ツウ"], "kun": ["とお.る", "とお.り", "かよ.う"], "en": ["pass through", "commute", "avenue", "traffic"], "zh": ["通過", "往來", "交通"],
+      "note": {
+        "en": "{通|とお}る means to pass through, {通|とお}り is a street, and {通|かよ}う means to go somewhere regularly: {学校|がっこう}に{通|かよ}う (to go to school). {普通|ふつう} means 'normal, usual'.",
+        "zhHant": "「{通|とお}る」是通過，「{通|とお}り」是街道，「{通|かよ}う」是固定往返某處：「{学校|がっこう}に{通|かよ}う」（上學）。「{普通|ふつう}」是『普通、一般』。"
+      }
+    },
+    {
+      "char": "運", "on": ["ウン"], "kun": ["はこ.ぶ"], "en": ["carry", "luck", "transport"], "zh": ["運送", "搬運", "運氣"],
+      "note": {
+        "en": "{運|はこ}ぶ means to carry. {運転|うんてん} is driving a vehicle: {車|くるま}を{運転|うんてん}する; in Chinese the word suggests a machine running. {運動|うんどう} is exercise or sport.",
+        "zhHant": "「{運|はこ}ぶ」是搬運。「{運転|うんてん}」是開車、駕駛，如「{車|くるま}を{運転|うんてん}する」；中文的『運轉』則指機器運作。「{運動|うんどう}」是運動。"
+      }
+    },
+    {
+      "char": "転", "on": ["テン"], "kun": [], "en": ["revolve", "turn around", "change"], "zh": ["轉", "轉動"], "tw": "轉",
+      "note": {
+        "en": "Japanese uses a simplified right-hand side ({云|うん}); the Taiwan form has a more complex part there. It appears in {自転車|じてんしゃ} (bicycle) and {運転|うんてん} (driving).",
+        "zhHant": "日文「{転|てん}」右邊簡化成『云』，台灣的『轉』右邊是『專』。出現在「{自転車|じてんしゃ}」（腳踏車）和「{運転|うんてん}」（開車）裡。"
+      }
+    },
+    {
+      "char": "止", "on": ["シ"], "kun": ["と.まる", "と.める", "や.む"], "en": ["stop", "halt"], "zh": ["停", "停止"],
+      "note": {
+        "en": "{止|と}まる and {止|と}める are the everyday verbs for 'stop', where Chinese uses a different word: {車|くるま}を{止|と}める = to stop or park a car. {雨|あめ}が{止|や}む means the rain stops.",
+        "zhHant": "「{止|と}まる」「{止|と}める」是日常說的『停』：「{車|くるま}を{止|と}める」是停車。「{雨|あめ}が{止|や}む」是雨停了。"
+      }
+    },
+    {
+      "char": "急", "on": ["キュウ"], "kun": ["いそ.ぐ"], "en": ["hurry", "sudden", "emergency"], "zh": ["急", "趕", "突然"],
+      "note": {
+        "en": "{急|いそ}ぐ means to hurry. {急|きゅう}に means 'suddenly', and {急行|きゅうこう} is an express train. It does not mean 'anxious, worried' as it can in Chinese.",
+        "zhHant": "「{急|いそ}ぐ」是趕快、趕時間。「{急|きゅう}に」是『突然』，「{急行|きゅうこう}」是快車。沒有中文『著急、焦急』的意思。"
+      }
+    },
+    {
+      "char": "送", "on": ["ソウ"], "kun": ["おく.る"], "en": ["send", "escort"], "zh": ["寄", "送", "送行"],
+      "note": {
+        "en": "{送|おく}る means to send (a letter or an email) or to take someone somewhere: {駅|えき}まで{送|おく}ります (I'll take you to the station). To give someone a present, use あげる. {放送|ほうそう} is broadcasting.",
+        "zhHant": "「{送|おく}る」是寄送，或送人到某處：「{駅|えき}まで{送|おく}ります」（我送你到車站）。送禮物給人要用「あげる」。「{放送|ほうそう}」是廣播、播放。"
+      }
+    },
+
+    {
+      "char": "仕", "on": ["シ"], "kun": [], "en": ["doing", "serve", "attend"], "zh": ["做", "服侍"],
+      "note": {
+        "en": "Mostly seen in {仕事|しごと} (work, job) and {仕方|しかた} (way of doing): {仕方|しかた}がない = it can't be helped. In Chinese it means 'to hold office'.",
+        "zhHant": "主要出現在「{仕事|しごと}」（工作）和「{仕方|しかた}」（做法）裡：「{仕方|しかた}がない」是『沒辦法』。中文的『仕』是做官的意思。"
+      }
+    },
+    {
+      "char": "事", "on": ["ジ"], "kun": ["こと"], "en": ["matter", "thing", "business"], "zh": ["事情", "事"],
+      "note": {
+        "en": "{事|こと} is an abstract thing or matter; a physical thing is {物|もの}. {大事|だいじ} means important or precious, not 'a major event', and {火事|かじ} is a fire in a building.",
+        "zhHant": "「{事|こと}」是抽象的事情，具體的東西是「{物|もの}」。「{大事|だいじ}」是『重要、珍貴』，不是『大事件』；「{火事|かじ}」是火災。"
+      }
+    },
+    {
+      "char": "会", "on": ["カイ"], "kun": ["あ.う"], "en": ["meet", "meeting", "party", "association"], "zh": ["見面", "會", "聚會"], "tw": "會",
+      "note": {
+        "en": "Japanese uses a short form, the same as Simplified Chinese: 'person' on top of a few simple strokes. {会|あ}う means to meet someone: {友達|ともだち}に{会|あ}う. {会社|かいしゃ} is a company, and 〜{会|かい} a meeting or party.",
+        "zhHant": "日文「{会|かい}」是簡化字（和簡體字相同），台灣寫作『會』。「{会|あ}う」是和人見面：「{友達|ともだち}に{会|あ}う」。「{会社|かいしゃ}」是公司，「〜{会|かい}」是會、聚會。"
+      }
+    },
+    {
+      "char": "社", "on": ["シャ"], "kun": [], "en": ["company", "firm", "shrine"], "zh": ["公司", "社", "神社"],
+      "note": {
+        "en": "In Japanese it often stands for 'company': {会社|かいしゃ} (company), {社長|しゃちょう} (company president), {新聞社|しんぶんしゃ} (newspaper company). {神社|じんじゃ} is a Shinto shrine.",
+        "zhHant": "日文的「{社|しゃ}」常指公司：「{会社|かいしゃ}」（公司）、「{社長|しゃちょう}」（總經理、社長）、「{新聞社|しんぶんしゃ}」（報社）。「{神社|じんじゃ}」是神社。"
+      }
+    },
+    { "char": "員", "on": ["イン"], "kun": [], "en": ["employee", "member"], "zh": ["人員", "成員"] },
+    {
+      "char": "業", "on": ["ギョウ"], "kun": [], "en": ["business", "vocation"], "zh": ["行業", "產業", "學業"],
+      "note": {
+        "en": "{授業|じゅぎょう} is a class or lesson at school, and {卒業|そつぎょう} is graduation. {工業|こうぎょう} (industry) is used as in Chinese.",
+        "zhHant": "「{授業|じゅぎょう}」是上課、課堂，「{卒業|そつぎょう}」是畢業。「{工業|こうぎょう}」和中文一樣是工業。"
+      }
+    },
+    {
+      "char": "工", "on": ["コウ"], "kun": [], "en": ["craft", "construction"], "zh": ["工藝", "工程", "工"],
+      "note": {
+        "en": "Japanese uses it in {工場|こうじょう} (factory) and {工業|こうぎょう} (industry), but not for 'work' or 'a job': that is {仕事|しごと}, and a part-time job is アルバイト.",
+        "zhHant": "日文用在「{工場|こうじょう}」（工廠）、「{工業|こうぎょう}」（工業）等詞，但不表示中文『工作、打工』的意思：工作是「{仕事|しごと}」，打工是「アルバイト」。"
+      }
+    },
+    {
+      "char": "作", "on": ["サク"], "kun": ["つく.る"], "en": ["make", "production", "build"], "zh": ["做", "製作", "創作"],
+      "note": {
+        "en": "{作|つく}る means to make or build something, including cooking: {晩|ばん}ご{飯|はん}を{作|つく}る. It does not mean 'to do' (that is する). {作文|さくぶん} is a composition.",
+        "zhHant": "「{作|つく}る」是製作、做出東西，做菜也用它：「{晩|ばん}ご{飯|はん}を{作|つく}る」。『做事』的『做』是「する」。「{作文|さくぶん}」是作文。"
+      }
+    },
+    {
+      "char": "用", "on": ["ヨウ"], "kun": [], "en": ["use", "business", "utilize"], "zh": ["用", "事情", "用途"],
+      "note": {
+        "en": "On its own, {用|よう} means something you have to do: {用|よう}があるので{先|さき}に{帰|かえ}ります (I have something to do, so I'll leave first). {用事|ようじ} is an errand, and {用意|ようい} means preparation.",
+        "zhHant": "「{用|よう}」單獨用是『要辦的事』：「{用|よう}があるので{先|さき}に{帰|かえ}ります」（我有事先走了）。「{用事|ようじ}」是待辦的事，「{用意|ようい}」是準備。"
+      }
+    },
+    { "char": "銀", "on": ["ギン"], "kun": [], "en": ["silver"], "zh": ["銀", "銀色"] },
+
+    { "char": "買", "on": ["バイ"], "kun": ["か.う"], "en": ["buy"], "zh": ["買"] },
+    {
+      "char": "売", "on": ["バイ"], "kun": ["う.る"], "en": ["sell"], "zh": ["賣"], "tw": "賣",
+      "note": {
+        "en": "Japanese keeps the top of the Taiwan form and replaces the rest with a simple lower part. {売|う}る (sell) and {買|か}う (buy) look different in Japanese, but both have the on-reading バイ. {売|う}り{場|ば} is a sales floor or counter.",
+        "zhHant": "日文「{売|う}る」保留『賣』上面的『士』，下面簡化成『冖』和『儿』。「{売|う}る」（賣）和「{買|か}う」（買）在日文字形差很多，音讀都是「バイ」。「{売|う}り{場|ば}」是賣場、櫃位。"
+      }
+    },
+    {
+      "char": "貸", "on": ["タイ"], "kun": ["か.す"], "en": ["lend"], "zh": ["借出", "出租"],
+      "note": {
+        "en": "{貸|か}す means to lend: {友達|ともだち}に{本|ほん}を{貸|か}す. Chinese uses one verb for both lending and borrowing, but Japanese keeps them apart: to borrow is {借|か}りる.",
+        "zhHant": "「{貸|か}す」是借出去：「{友達|ともだち}に{本|ほん}を{貸|か}す」（借書給朋友）。中文的『借』兩個方向都能用，日文卻分開：向人借是「{借|か}りる」。"
+      }
+    },
+    {
+      "char": "借", "on": ["シャク"], "kun": ["か.りる"], "en": ["borrow", "rent"], "zh": ["向人借", "租用"],
+      "note": {
+        "en": "{借|か}りる only means to borrow: {友達|ともだち}に{本|ほん}を{借|か}りる (to borrow a book from a friend). To lend is {貸|か}す.",
+        "zhHant": "「{借|か}りる」只表示向人借：「{友達|ともだち}に{本|ほん}を{借|か}りる」（跟朋友借書）。借給別人是「{貸|か}す」。"
+      }
+    },
+    {
+      "char": "物", "on": ["ブツ", "モツ"], "kun": ["もの"], "en": ["thing", "object"], "zh": ["東西", "物品"],
+      "note": {
+        "en": "{物|もの} is a concrete thing. After a verb stem it forms everyday nouns: {食|た}べ{物|もの} (food), {飲|の}み{物|もの} (drink), {乗|の}り{物|もの} (vehicle). It is read ぶつ in {動物|どうぶつ} and もつ in {荷物|にもつ} (luggage).",
+        "zhHant": "「{物|もの}」是具體的東西。接在動詞後面組成常用名詞：「{食|た}べ{物|もの}」（食物）、「{飲|の}み{物|もの}」（飲料）、「{乗|の}り{物|もの}」（交通工具）。「{動物|どうぶつ}」讀「ぶつ」，「{荷物|にもつ}」（行李）讀「もつ」。"
+      }
+    },
+    {
+      "char": "持", "on": ["ジ"], "kun": ["も.つ"], "en": ["hold", "have"], "zh": ["拿", "帶", "擁有"],
+      "note": {
+        "en": "{持|も}つ means to hold or carry, and also to own: {車|くるま}を{持|も}っています (I have a car). {気持|きも}ち is a feeling, and お{金持|かねも}ち a rich person.",
+        "zhHant": "「{持|も}つ」是拿著、帶著，也表示擁有：「{車|くるま}を{持|も}っています」（我有車）。「{気持|きも}ち」是心情、感覺，「お{金持|かねも}ち」是有錢人。"
+      }
+    },
+    { "char": "使", "on": ["シ"], "kun": ["つか.う"], "en": ["use", "messenger", "envoy"], "zh": ["使用", "用", "使者"] },
+    {
+      "char": "切", "on": ["セツ"], "kun": ["き.る", "き.れる"], "en": ["cut", "cutoff", "be sharp"], "zh": ["切", "剪", "斷"],
+      "note": {
+        "en": "{切|き}る means to cut, and also to switch off or hang up: {電話|でんわ}を{切|き}る. {切|き}れる means to be cut or to run out. In {大切|たいせつ} (precious, important) and {親切|しんせつ} (kind) it has nothing to do with cutting.",
+        "zhHant": "「{切|き}る」是切、剪，也表示掛斷、關掉：「{電話|でんわ}を{切|き}る」（掛電話）。「{切|き}れる」是斷掉、用完。「{大切|たいせつ}」（重要、珍貴）和「{親切|しんせつ}」（親切）裡的「{切|せつ}」和切東西無關。"
+      }
+    },
+    { "char": "紙", "on": ["シ"], "kun": ["かみ"], "en": ["paper"], "zh": ["紙"] },
+    {
+      "char": "計", "on": ["ケイ"], "kun": [], "en": ["measure", "plan"], "zh": ["計算", "計畫", "測量"],
+      "note": {
+        "en": "{時計|とけい} (clock, watch) has a special reading that you learn as a whole. {計画|けいかく} means a plan.",
+        "zhHant": "「{時計|とけい}」（時鐘、手錶）讀音特殊，要整個記。「{計画|けいかく}」是計畫。"
+      }
+    },
+
+    {
+      "char": "開", "on": ["カイ"], "kun": ["あ.く", "あ.ける", "ひら.く"], "en": ["open"], "zh": ["開", "打開"],
+      "note": {
+        "en": "{開|あ}ける (to open something) and {開|あ}く (to come open) are the everyday pair; {開|ひら}く also means to hold an event. Unlike Chinese, it is not used for switching on a light (つける) or driving a car ({運転|うんてん}する).",
+        "zhHant": "「{開|あ}ける」（打開）和「{開|あ}く」（開了、開著）是日常的一對；「{開|ひら}く」也可表示舉辦活動。和中文不同，開燈要說「つける」，開車要說「{運転|うんてん}する」。"
+      }
+    },
+    {
+      "char": "立", "on": ["リツ"], "kun": ["た.つ", "た.てる"], "en": ["stand up", "rise", "set up"], "zh": ["站", "立", "豎立"],
+      "note": {
+        "en": "{立|た}つ is the everyday verb for 'stand', where Chinese uses a different word; {立|た}てる means to stand something up. {役|やく}に{立|た}つ means 'to be useful'.",
+        "zhHant": "「{立|た}つ」是日常說的『站』；「{立|た}てる」是把東西立起來。「{役|やく}に{立|た}つ」是『有用、派得上用場』。"
+      }
+    },
+    {
+      "char": "住", "on": ["ジュウ"], "kun": ["す.む"], "en": ["live", "reside", "dwell"], "zh": ["住", "居住"],
+      "note": {
+        "en": "To say where you live, use the ている form: {東京|とうきょう}に{住|す}んでいます. {住所|じゅうしょ} is an address.",
+        "zhHant": "說自己住在哪裡要用「ている」形：「{東京|とうきょう}に{住|す}んでいます」。「{住所|じゅうしょ}」是地址。"
+      }
+    },
+    {
+      "char": "着", "on": ["チャク"], "kun": ["き.る", "つ.く"], "en": ["wear", "arrive", "don"], "zh": ["穿", "到達"], "tw": "著",
+      "note": {
+        "en": "In Taiwan the standard form is the character also used for 'write, author', which covers 'wear' and 'arrive' as well. Japanese splits the two: this form for wearing and arriving, the other for writing, as in {著者|ちょしゃ} (author). {着|き}る means to put on clothes for the upper body, and {着|つ}く means to arrive.",
+        "zhHant": "台灣標準字體寫作『著』（穿著、著陸），日文則分成兩個字：「{着|ちゃく}」表示穿、到達，「{著|ちょ}」用於著作，如「{著者|ちょしゃ}」（作者）。「{着|き}る」是穿上半身的衣服，「{着|つ}く」是到達。"
+      }
+    },
+    {
+      "char": "待", "on": ["タイ"], "kun": ["ま.つ"], "en": ["wait"], "zh": ["等", "等待"],
+      "note": {
+        "en": "{待|ま}つ is the everyday verb for 'wait', where Chinese uses a different word: ちょっと{待|ま}ってください. {招待|しょうたい} means an invitation.",
+        "zhHant": "「{待|ま}つ」是日常說的『等』：「ちょっと{待|ま}ってください」（請等一下）。「{招待|しょうたい}」是『邀請』。"
+      }
+    },
+    { "char": "始", "on": ["シ"], "kun": ["はじ.める", "はじ.まる"], "en": ["begin", "commence"], "zh": ["開始"] },
+    { "char": "終", "on": ["シュウ"], "kun": ["お.わる"], "en": ["end", "finish"], "zh": ["結束", "終了"] },
+    { "char": "集", "on": ["シュウ"], "kun": ["あつ.まる", "あつ.める"], "en": ["gather", "meet"], "zh": ["聚集", "收集"] },
+    {
+      "char": "言", "on": ["ゲン"], "kun": ["い.う", "こと"], "en": ["say", "word"], "zh": ["說", "話語"],
+      "note": {
+        "en": "{言|い}う is the everyday verb for 'say'. {言葉|ことば} means a word or a language.",
+        "zhHant": "「{言|い}う」是日常說的『說』。「{言葉|ことば}」是詞語、語言。"
+      }
+    },
+    { "char": "動", "on": ["ドウ"], "kun": ["うご.く"], "en": ["move", "motion"], "zh": ["動", "移動"] },
+
+    {
+      "char": "勉", "on": ["ベン"], "kun": [], "en": ["exertion", "endeavour", "strive"], "zh": ["努力", "勉勵"],
+      "note": {
+        "en": "Almost always seen in {勉強|べんきょう} (study). In Chinese the same two characters mean 'reluctantly, to force yourself'.",
+        "zhHant": "幾乎只出現在「{勉強|べんきょう}」（念書、學習）裡。中文的『勉強』卻是不情願、硬撐的意思。"
+      }
+    },
+    { "char": "強", "on": ["キョウ"], "kun": ["つよ.い"], "en": ["strong"], "zh": ["強", "強壯"] },
+    {
+      "char": "教", "on": ["キョウ"], "kun": ["おし.える"], "en": ["teach", "faith"], "zh": ["教", "教導", "宗教"],
+      "note": {
+        "en": "{教|おし}える means to teach, and also simply to tell: {電話番号|でんわばんごう}を{教|おし}えてください (please tell me your phone number). {教会|きょうかい} is a church.",
+        "zhHant": "「{教|おし}える」是教，也是單純的『告訴』：「{電話番号|でんわばんごう}を{教|おし}えてください」（請告訴我你的電話號碼）。「{教会|きょうかい}」是教堂。"
+      }
+    },
+    {
+      "char": "習", "on": ["シュウ"], "kun": ["なら.う"], "en": ["learn"], "zh": ["學習", "練習"],
+      "note": {
+        "en": "{習|なら}う means to learn from a teacher: ピアノを{習|なら}う. {練習|れんしゅう} is practice, {予習|よしゅう} preparing for a class, and {復習|ふくしゅう} reviewing after it.",
+        "zhHant": "「{習|なら}う」是跟老師學：「ピアノを{習|なら}う」。「{練習|れんしゅう}」是練習，「{予習|よしゅう}」是預習，「{復習|ふくしゅう}」是複習。"
+      }
+    },
+    { "char": "字", "on": ["ジ"], "kun": [], "en": ["character", "letter"], "zh": ["字", "文字"] },
+    { "char": "漢", "on": ["カン"], "kun": [], "en": ["China", "Sino-"], "zh": ["漢", "中國的"] },
+    {
+      "char": "文", "on": ["ブン", "モン"], "kun": [], "en": ["sentence", "literature", "style"], "zh": ["句子", "文章", "文學"],
+      "note": {
+        "en": "On its own {文|ぶん} means a sentence: この{文|ぶん}を{読|よ}んでください. Names of languages end in 〜{語|ご}, not {文|ぶん}: {英語|えいご} (English). {文法|ぶんぽう} is grammar and {文化|ぶんか} culture.",
+        "zhHant": "「{文|ぶん}」單獨用是『句子』：「この{文|ぶん}を{読|よ}んでください」。語言名稱用「〜{語|ご}」，不用「{文|ぶん}」：英文是「{英語|えいご}」。「{文法|ぶんぽう}」是文法，「{文化|ぶんか}」是文化。"
+      }
+    },
+    { "char": "英", "on": ["エイ"], "kun": [], "en": ["English", "England"], "zh": ["英文", "英國"] },
+    { "char": "研", "on": ["ケン"], "kun": [], "en": ["study of", "polish"], "zh": ["研究", "研磨"] },
+    { "char": "究", "on": ["キュウ"], "kun": [], "en": ["research", "study"], "zh": ["研究", "探究"] },
+
+    {
+      "char": "問", "on": ["モン"], "kun": [], "en": ["question", "problem", "ask"], "zh": ["問題", "問"],
+      "note": {
+        "en": "In everyday Japanese 'to ask' is {聞|き}く, not a verb written with this character. It appears in {問題|もんだい} (problem, question on a test) and {質問|しつもん} (question).",
+        "zhHant": "日常日文的『問』要說「{聞|き}く」，不用這個字。它主要出現在「{問題|もんだい}」（問題、考題）和「{質問|しつもん}」（提問）裡。"
+      }
+    },
+    { "char": "題", "on": ["ダイ"], "kun": [], "en": ["topic", "subject"], "zh": ["題目", "主題"] },
+    { "char": "質", "on": ["シツ"], "kun": [], "en": ["quality", "substance"], "zh": ["品質", "性質"] },
+    { "char": "答", "on": ["トウ"], "kun": ["こた.える", "こた.え"], "en": ["answer", "solution"], "zh": ["回答", "答案"] },
+    {
+      "char": "試", "on": ["シ"], "kun": [], "en": ["test", "try", "attempt"], "zh": ["考試", "嘗試"],
+      "note": {
+        "en": "{試験|しけん} is an exam, and {試合|しあい} is a match or game in sports.",
+        "zhHant": "「{試験|しけん}」是考試，「{試合|しあい}」是比賽。"
+      }
+    },
+    {
+      "char": "験", "on": ["ケン"], "kun": [], "en": ["testing", "verification", "effect"], "zh": ["測驗", "驗證", "經驗"], "tw": "驗",
+      "note": {
+        "en": "The right-hand side is simplified: the Taiwan form has two 'mouths' there, the Japanese form only one. It appears in {試験|しけん} (exam) and {経験|けいけん} (experience).",
+        "zhHant": "右半邊簡化了：台灣的『驗』右邊有兩個『口』，日文「{験|けん}」只有一個。出現在「{試験|しけん}」（考試）和「{経験|けいけん}」（經驗）裡。"
+      }
+    },
+    {
+      "char": "思", "on": ["シ"], "kun": ["おも.う"], "en": ["think"], "zh": ["想", "認為", "思考"],
+      "note": {
+        "en": "{思|おも}う gives an opinion or a feeling: {明日|あした}は{雨|あめ}だと{思|おも}います (I think it'll rain tomorrow). It does not mean 'want to' or 'miss someone', as the Chinese word for 'think' can; 'want to' is 〜たい.",
+        "zhHant": "「{思|おも}う」用來表達意見或感覺：「{明日|あした}は{雨|あめ}だと{思|おも}います」（我想明天會下雨）。它沒有中文『想』的『想要』『想念』的意思，『想要做』要用「〜たい」。"
+      }
+    },
+    {
+      "char": "考", "on": ["コウ"], "kun": ["かんが.える"], "en": ["consider", "think over"], "zh": ["思考", "考慮"],
+      "note": {
+        "en": "{考|かんが}える means to think something over or consider it. It never means 'to take an exam': that is {試験|しけん}を{受|う}ける.",
+        "zhHant": "「{考|かんが}える」是思考、考慮，沒有『考試』的意思；考試要說「{試験|しけん}を{受|う}ける」。"
+      }
+    },
+    {
+      "char": "知", "on": ["チ"], "kun": ["し.る", "し.らせる"], "en": ["know", "wisdom"], "zh": ["知道", "知識"],
+      "note": {
+        "en": "'I know' is {知|し}っています, but 'I don't know' is {知|し}りません, not {知|し}っていません. {知|し}らせる means to let someone know.",
+        "zhHant": "『我知道』是「{知|し}っています」，『我不知道』卻是「{知|し}りません」，不說「{知|し}っていません」。「{知|し}らせる」是通知。"
+      }
+    },
+    {
+      "char": "意", "on": ["イ"], "kun": [], "en": ["idea", "mind", "thought"], "zh": ["意思", "心意", "想法"],
+      "note": {
+        "en": "{意見|いけん} is an opinion and {注意|ちゅうい} means care or a warning. {用意|ようい} means preparation, not 'intention' as in Chinese.",
+        "zhHant": "「{意見|いけん}」是意見、看法，「{注意|ちゅうい}」是注意、提醒。「{用意|ようい}」是準備，不是中文『用意』的意圖。"
+      }
+    },
+
+    {
+      "char": "音", "on": ["オン"], "kun": ["おと"], "en": ["sound", "noise"], "zh": ["聲音", "音"],
+      "note": {
+        "en": "{音|おと} is a sound made by things: {雨|あめ}の{音|おと} (the sound of rain). A human or animal voice is {声|こえ}, where Chinese can use one word for both.",
+        "zhHant": "「{音|おと}」是物體發出的聲音：「{雨|あめ}の{音|おと}」（雨聲）。人或動物的聲音是「{声|こえ}」，中文則都可以說『聲音』。"
+      }
+    },
+    {
+      "char": "楽", "on": ["ガク", "ラク"], "kun": ["たの.しい", "たの.しむ"], "en": ["music", "comfort", "ease"], "zh": ["快樂", "音樂", "輕鬆"], "tw": "樂",
+      "note": {
+        "en": "Japanese replaces the two 'thread' shapes beside {白|しろ} with short strokes. It has three uses: {楽|たの}しい (fun), {音楽|おんがく} (music) and {楽|らく} (easy, comfortable): {楽|らく}な{仕事|しごと} is an easy job.",
+        "zhHant": "日文「{楽|らく}」把『白』兩旁的『幺』簡化成短筆畫，台灣寫作『樂』。用法有三種：「{楽|たの}しい」（快樂、好玩）、「{音楽|おんがく}」（音樂）、「{楽|らく}」（輕鬆）：「{楽|らく}な{仕事|しごと}」是輕鬆的工作。"
+      }
+    },
+    { "char": "歌", "on": ["カ"], "kun": ["うた", "うた.う"], "en": ["song", "sing"], "zh": ["歌", "唱歌"] },
+    { "char": "映", "on": ["エイ"], "kun": [], "en": ["reflect", "projection"], "zh": ["映照", "放映"] },
+    {
+      "char": "画", "on": ["ガ", "カク"], "kun": [], "en": ["picture", "brush-stroke"], "zh": ["畫", "圖畫", "筆畫"], "tw": "畫",
+      "note": {
+        "en": "Japanese uses a short form, the same as Simplified Chinese, with {田|た} in an open box; the Taiwan form has the 'brush' part on top. It is read が in {映画|えいが} (film) and {漫画|まんが} (comics), and かく in {計画|けいかく} (plan).",
+        "zhHant": "日文「{画|が}」是簡化字（和簡體字相同），台灣寫作上面有『聿』的『畫』。「{映画|えいが}」（電影）和「{漫画|まんが}」（漫畫）讀「が」，「{計画|けいかく}」（計畫）讀「かく」。"
+      }
+    },
+    {
+      "char": "写", "on": ["シャ"], "kun": ["うつ.す"], "en": ["copy", "be photographed", "describe"], "zh": ["抄寫", "拍照", "描寫"], "tw": "寫",
+      "note": {
+        "en": "Japanese uses a short form, the same as Simplified Chinese: a flat cover with a simple shape below. {写|うつ}す means to copy (notes, for example) or to take a photo, and {写真|しゃしん} is a photo. To write is {書|か}く.",
+        "zhHant": "日文「{写|しゃ}」是簡化字（和簡體字相同），上面是『冖』，台灣寫作上面有『宀』的『寫』。「{写|うつ}す」是抄寫、拍攝，「{写真|しゃしん}」是照片。『寫字』的『寫』在日文是「{書|か}く」。"
+      }
+    },
+    {
+      "char": "真", "on": ["シン"], "kun": ["ま"], "en": ["true", "reality"], "zh": ["真", "真實"],
+      "note": {
+        "en": "As a prefix, {真|ま} means 'right, exactly': {真|ま}ん{中|なか} (right in the middle). {真面目|まじめ} means serious or hard-working, not 'true face' as in Chinese.",
+        "zhHant": "當字首的「{真|ま}」表示『正、純』：「{真|ま}ん{中|なか}」是正中央。「{真面目|まじめ}」是認真、正經，不是中文的『真面目』。"
+      }
+    },
+    {
+      "char": "旅", "on": ["リョ"], "kun": ["たび"], "en": ["trip", "travel"], "zh": ["旅行", "旅遊"],
+      "note": {
+        "en": "{旅行|りょこう} is a trip, and a {旅館|りょかん} is a traditional Japanese inn with tatami rooms.",
+        "zhHant": "「{旅行|りょこう}」是旅行；「{旅館|りょかん}」是鋪榻榻米的日式旅館。"
+      }
+    },
+    { "char": "服", "on": ["フク"], "kun": [], "en": ["clothing"], "zh": ["衣服"] },
+    {
+      "char": "洋", "on": ["ヨウ"], "kun": [], "en": ["Western style", "ocean", "foreign"], "zh": ["海洋", "西洋", "西式"],
+      "note": {
+        "en": "In Japanese it often means 'Western': {洋服|ようふく} (clothes, originally Western-style clothes), {西洋|せいよう} (the West).",
+        "zhHant": "日文的「{洋|よう}」常表示『西式』：「{洋服|ようふく}」（衣服，原指西式服裝）、「{西洋|せいよう}」（西方）。"
+      }
+    },
+
+    {
+      "char": "地", "on": ["チ", "ジ"], "kun": [], "en": ["ground", "earth"], "zh": ["土地", "地面", "地方"],
+      "note": {
+        "en": "It is read ち in {地図|ちず} (map) and {地下鉄|ちかてつ} (subway), and じ in {地震|じしん} (earthquake).",
+        "zhHant": "「{地図|ちず}」（地圖）、「{地下鉄|ちかてつ}」（地下鐵）讀「ち」，「{地震|じしん}」（地震）讀「じ」。"
+      }
+    },
+    {
+      "char": "世", "on": ["セ", "セイ"], "kun": [], "en": ["world", "society", "generation"], "zh": ["世界", "社會", "世代"],
+      "note": {
+        "en": "{世界|せかい} is the world. {世話|せわ} means looking after someone: お{世話|せわ}になりました is a set phrase for 'thank you for all your help'.",
+        "zhHant": "「{世界|せかい}」是世界。「{世話|せわ}」是照顧，「お{世話|せわ}になりました」是固定說法，意思是『承蒙照顧了』。"
+      }
+    },
+    { "char": "界", "on": ["カイ"], "kun": [], "en": ["world", "boundary"], "zh": ["界", "範圍"] },
+    { "char": "京", "on": ["キョウ"], "kun": [], "en": ["capital"], "zh": ["首都", "京城"] },
+    {
+      "char": "場", "on": ["ジョウ"], "kun": ["ば"], "en": ["place", "location"], "zh": ["場所", "地方"],
+      "note": {
+        "en": "{場所|ばしょ} is the everyday word for a place. {場合|ばあい} means 'case, situation': {雨|あめ}の{場合|ばあい} (if it rains). In other words it is often read じょう: {会場|かいじょう} (venue), {工場|こうじょう} (factory).",
+        "zhHant": "「{場所|ばしょ}」是日常說的『地方』。「{場合|ばあい}」是『情況、…的時候』：「{雨|あめ}の{場合|ばあい}」（下雨的話）。在其他詞裡常讀「じょう」：「{会場|かいじょう}」（會場）、「{工場|こうじょう}」（工廠）。"
+      }
+    },
+    { "char": "公", "on": ["コウ"], "kun": [], "en": ["public", "official"], "zh": ["公共", "公家"] },
+    {
+      "char": "建", "on": ["ケン"], "kun": ["た.てる"], "en": ["build"], "zh": ["建造", "建築"],
+      "note": {
+        "en": "{建|た}てる (to build) sounds the same as {立|た}てる (to stand something up). {建物|たてもの} is a building.",
+        "zhHant": "「{建|た}てる」（建造）和「{立|た}てる」（立起來）同音。「{建物|たてもの}」是建築物。"
+      }
+    },
+    {
+      "char": "台", "on": ["ダイ", "タイ"], "kun": [], "en": ["a stand", "pedestal", "counter for machines and vehicles"], "zh": ["臺子", "平臺", "機器車輛的量詞"], "tw": "臺",
+      "note": {
+        "en": "Japanese writes only this short form; in Taiwan the standard form is a longer character, although the short one is common in everyday writing. After a number it counts machines and vehicles: {車|くるま}が{二台|にだい}あります. {台所|だいどころ} is a kitchen, and {台風|たいふう} a typhoon.",
+        "zhHant": "日文只用「{台|だい}」；台灣的標準字體是『臺』，日常也常寫『台』。接在數字後面是機器、車輛的量詞：「{車|くるま}が{二台|にだい}あります」。「{台所|だいどころ}」是廚房，「{台風|たいふう}」是颱風。"
+      }
+    },
+    {
+      "char": "田", "on": ["デン"], "kun": ["た"], "en": ["rice field", "rice paddy"], "zh": ["田", "稻田"],
+      "note": {
+        "en": "In Japanese {田|た} is a wet rice paddy; a dry field for vegetables is {畑|はたけ}. {田舎|いなか} (the countryside, your home town) has a special reading.",
+        "zhHant": "日文的「{田|た}」專指種稻的水田，旱田另外寫作「{畑|はたけ}」。「{田舎|いなか}」（鄉下、老家）讀音特殊。"
+      }
+    },
+    {
+      "char": "野", "on": ["ヤ"], "kun": ["の"], "en": ["field", "plains", "rustic"], "zh": ["原野", "田野", "野生"],
+      "note": {
+        "en": "In {野菜|やさい} (vegetables) and {野球|やきゅう} (baseball) it does not suggest 'wild' as it does in Chinese.",
+        "zhHant": "「{野菜|やさい}」（蔬菜）和「{野球|やきゅう}」（棒球）裡的「{野|や}」沒有中文『野生』的意思。"
+      }
+    },
+
+    {
+      "char": "明", "on": ["メイ"], "kun": ["あか.るい"], "en": ["bright", "light"], "zh": ["明亮", "明白"],
+      "note": {
+        "en": "{明|あか}るい means bright, and also cheerful when said of a person. {明日|あした} (tomorrow) has a special reading; in formal speech it is あす. {説明|せつめい} is an explanation.",
+        "zhHant": "「{明|あか}るい」是明亮，形容人時是開朗。「{明日|あした}」（明天）讀音特殊，正式場合也讀「あす」。「{説明|せつめい}」是說明。"
+      }
+    },
+    {
+      "char": "去", "on": ["キョ"], "kun": [], "en": ["past", "leave", "gone"], "zh": ["過去", "離開"],
+      "note": {
+        "en": "This character never means 'to go' in Japanese; to go is {行|い}く. You will mostly meet it in {去年|きょねん} (last year).",
+        "zhHant": "日文的「{去|きょ}」沒有中文『去』的意思，去是「{行|い}く」。常見於「{去年|きょねん}」（去年）。"
+      }
+    },
+    {
+      "char": "代", "on": ["ダイ"], "kun": ["か.わる", "か.わり"], "en": ["substitute", "period", "generation", "fee"], "zh": ["代替", "時代", "費用"],
+      "note": {
+        "en": "{時代|じだい} is an era. After a noun, 〜{代|だい} can be a charge: {電気代|でんきだい} (electricity bill); after a number it is a decade of life: 20{代|だい} (in your twenties). {代|か}わりに means 'instead'.",
+        "zhHant": "「{時代|じだい}」是時代。接在名詞後的「〜{代|だい}」可表示費用：「{電気代|でんきだい}」（電費）；接在數字後表示年齡層：「20{代|だい}」（二十幾歲）。「{代|か}わりに」是『代替、取而代之』。"
+      }
+    },
+    {
+      "char": "度", "on": ["ド"], "kun": [], "en": ["degrees", "time", "occurrence", "counter for occurrences"], "zh": ["度", "次", "溫度"],
+      "note": {
+        "en": "After a number it counts times: {一度|いちど} (once), and also degrees: 30{度|ど}. {今度|こんど} means 'next time' or 'this time', not 'now'.",
+        "zhHant": "接在數字後可表示次數：「{一度|いちど}」（一次），也表示度數：「30{度|ど}」。「{今度|こんど}」是『下次』或『這次』，不是『現在』。"
+      }
+    },
+    {
+      "char": "発", "on": ["ハツ"], "kun": [], "en": ["departure", "emit", "publish"], "zh": ["出發", "發出", "發表"], "tw": "發",
+      "note": {
+        "en": "Japanese keeps the top of the Taiwan form but replaces the lower part ('bow' and a 'weapon' shape) with a simple shape. {出発|しゅっぱつ} (departure) and {発音|はつおん} (pronunciation) mean the same as in Chinese.",
+        "zhHant": "日文「{発|はつ}」保留上面的『癶』，下面的『弓』和『殳』簡化成簡單的形狀，台灣寫作『發』。「{出発|しゅっぱつ}」（出發）、「{発音|はつおん}」（發音）和中文意思相同。"
+      }
+    },
+    {
+      "char": "元", "on": ["ゲン"], "kun": ["もと"], "en": ["origin", "beginning", "former time"], "zh": ["原本", "根源", "起初"],
+      "note": {
+        "en": "{元気|げんき} means healthy and lively. {元|もと} means 'origin, former': {元|もと}の{場所|ばしょ} (the original place). Prices in Japan are in {円|えん}; {元|げん} comes up only for China's currency.",
+        "zhHant": "「{元気|げんき}」是有精神、健康。「{元|もと}」是『原本、原來』：「{元|もと}の{場所|ばしょ}」（原來的地方）。日本的錢是「{円|えん}」，「{元|げん}」只用在中國的貨幣。"
+      }
+    },
+    { "char": "死", "on": ["シ"], "kun": ["し.ぬ"], "en": ["die", "death"], "zh": ["死", "死亡"] },
+    {
+      "char": "注", "on": ["チュウ"], "kun": [], "en": ["pour", "concentrate on", "notes"], "zh": ["注入", "注意", "註解"],
+      "note": {
+        "en": "{注意|ちゅうい} means care or attention, and also a warning: {先生|せんせい}に{注意|ちゅうい}されました (the teacher told me off). {注射|ちゅうしゃ} is an injection.",
+        "zhHant": "「{注意|ちゅうい}」是注意，也表示提醒、警告：「{先生|せんせい}に{注意|ちゅうい}されました」（被老師糾正了）。「{注射|ちゅうしゃ}」是打針。"
+      }
+    },
+    {
+      "char": "有", "on": ["ユウ"], "kun": [], "en": ["have", "possess", "exist"], "zh": ["有", "擁有"],
+      "note": {
+        "en": "In Japanese, 'there is' and 'to have' are ある and いる, normally written in kana, so you will mostly meet this character in {有名|ゆうめい} (famous).",
+        "zhHant": "日文的『有』說「ある」「いる」，通常寫假名，所以這個字主要出現在「{有名|ゆうめい}」（有名）裡。"
+      }
+    },
+    {
+      "char": "方", "on": ["ホウ"], "kun": ["かた", "-かた", "-がた"], "en": ["direction", "person", "alternative"], "zh": ["方向", "方法", "位（對人的敬稱）"],
+      "note": {
+        "en": "{方|かた} is a polite word for 'person': あの{方|かた} (that person). After a verb stem, 〜{方|かた} means 'way of doing': {読|よ}み{方|かた} (how to read). In comparisons {方|ほう} means 'side': こちらの{方|ほう}が{安|やす}い (this one is cheaper).",
+        "zhHant": "「{方|かた}」是『人』的禮貌說法：「あの{方|かた}」（那位）。接在動詞後的「〜{方|かた}」是『…的方法』：「{読|よ}み{方|かた}」（讀法）。比較時的「{方|ほう}」表示『這一邊』：「こちらの{方|ほう}が{安|やす}い」（這個比較便宜）。"
+      }
+    },
+
+    {
+      "char": "同", "on": ["ドウ"], "kun": ["おな.じ"], "en": ["same", "equal"], "zh": ["相同", "一樣"],
+      "note": {
+        "en": "{同|おな}じ goes straight before a noun, with no の or な: {同|おな}じ{本|ほん} (the same book).",
+        "zhHant": "「{同|おな}じ」直接放在名詞前，不加「の」或「な」：「{同|おな}じ{本|ほん}」（同一本書）。"
+      }
+    },
+    {
+      "char": "別", "on": ["ベツ"], "kun": ["わか.れる"], "en": ["separate", "another", "specially"], "zh": ["另外", "別的", "分別"],
+      "note": {
+        "en": "{別|べつ}の means 'another, different': {別|べつ}の{日|ひ} (another day), and {別|わか}れる means to part from someone. It never means 'don't' as it does in Chinese.",
+        "zhHant": "「{別|べつ}の」是『別的、另外的』：「{別|べつ}の{日|ひ}」（改天）；「{別|わか}れる」是分開、分手。沒有中文『別（不要）』的意思。"
+      }
+    },
+    { "char": "特", "on": ["トク"], "kun": [], "en": ["special"], "zh": ["特別", "特殊"] },
+    {
+      "char": "正", "on": ["セイ", "ショウ"], "kun": ["ただ.しい"], "en": ["correct", "righteous", "justice"], "zh": ["正確", "正"],
+      "note": {
+        "en": "{正|ただ}しい means correct. {正月|しょうがつ} is the New Year holiday at the start of January; Japan does not celebrate the lunar New Year as Taiwan does.",
+        "zhHant": "「{正|ただ}しい」是正確。「{正月|しょうがつ}」是一月初的新年假期；日本不過農曆年，和台灣的春節不同。"
+      }
+    },
+    {
+      "char": "不", "on": ["フ", "ブ"], "kun": [], "en": ["negative", "non-", "bad"], "zh": ["不", "非"],
+      "note": {
+        "en": "It is only a prefix in compound words, such as {不便|ふべん} (inconvenient). It never stands alone to mean 'not': Japanese negation comes at the end, as in 〜ません or 〜ない.",
+        "zhHant": "只當複合詞的字首，如「{不便|ふべん}」（不方便）。不能單獨表示『不』，日文的否定放在句尾，如「〜ません」「〜ない」。"
+      }
+    },
+    {
+      "char": "以", "on": ["イ"], "kun": [], "en": ["compared with", "by means of"], "zh": ["以", "以上", "以下"],
+      "note": {
+        "en": "{以上|いじょう} and {以下|いか} include the number itself: 18{歳|さい}{以上|いじょう} means 18 or older. {以外|いがい} means 'except', and {以上|いじょう}です at the end of a talk means 'That's all.'",
+        "zhHant": "「{以上|いじょう}」「{以下|いか}」都包含該數字：「18{歳|さい}{以上|いじょう}」是十八歲（含）以上。「{以外|いがい}」是『除了…以外』，報告結尾的「{以上|いじょう}です」是『以上，報告完畢』。"
+      }
+    }
+  ],
+  "falseFriends": [
+    {
+      "ja": "{湯|ゆ}",
+      "meaning": { "en": "hot water", "zhHant": "熱水" },
+      "note": {
+        "en": "In Chinese the character means 'soup'. In Japanese お{湯|ゆ} is hot water, for tea or a bath; soup is スープ or {味噌汁|みそしる}.",
+        "zhHant": "中文的『湯』是湯品；日文「お{湯|ゆ}」是熱水，泡茶、洗澡的熱水都是。湯品要說「スープ」或「{味噌汁|みそしる}」。"
+      }
+    },
+    {
+      "ja": "{娘|むすめ}",
+      "meaning": { "en": "daughter; young woman", "zhHant": "女兒、年輕女孩" },
+      "note": {
+        "en": "In Chinese the character suggests 'mother' or a young lady. In Japanese {娘|むすめ} is your own daughter; for someone else's, say お{嬢|じょう}さん or {娘|むすめ}さん.",
+        "zhHant": "中文的『娘』讓人想到母親或姑娘；日文「{娘|むすめ}」是自己的女兒，稱別人的女兒用「お{嬢|じょう}さん」或「{娘|むすめ}さん」。"
+      }
+    },
+    {
+      "ja": "{謝|あやま}る",
+      "meaning": { "en": "to apologize", "zhHant": "道歉" },
+      "note": {
+        "en": "To a Chinese reader the character suggests 'thank you', but {謝|あやま}る means to say sorry; to thank someone is お{礼|れい}を{言|い}う. Hook: Chinese also uses this character in a formal word for 'apologize'.",
+        "zhHant": "中文的『謝』讓人想到『謝謝』，日文「{謝|あやま}る」卻是道歉；道謝要說「お{礼|れい}を{言|い}う」。可以用中文的『謝罪』來記。"
+      }
+    },
+    {
+      "ja": "{約束|やくそく}",
+      "meaning": { "en": "promise; appointment", "zhHant": "約定、承諾" },
+      "note": {
+        "en": "In Chinese these characters mean 'to restrain, to keep under control'. In Japanese {約束|やくそく} is a promise or an appointment: {約束|やくそく}を{守|まも}る = to keep a promise.",
+        "zhHant": "中文的『約束』是限制、管束；日文「{約束|やくそく}」是約定、承諾，「{約束|やくそく}を{守|まも}る」是遵守約定。"
+      }
+    },
+    {
+      "ja": "{用意|ようい}",
+      "meaning": { "en": "preparation", "zhHant": "準備" },
+      "note": {
+        "en": "In Chinese these characters mean 'intention, purpose'. In Japanese {用意|ようい} means getting ready: {晩|ばん}ご{飯|はん}の{用意|ようい}ができました = dinner is ready.",
+        "zhHant": "中文的『用意』是用心、意圖；日文「{用意|ようい}」是準備：「{晩|ばん}ご{飯|はん}の{用意|ようい}ができました」（晚餐準備好了）。"
+      }
+    },
+    {
+      "ja": "{真面目|まじめ}",
+      "meaning": { "en": "serious, diligent", "zhHant": "認真、正經" },
+      "note": {
+        "en": "In Chinese these characters mean someone's 'true face' or real nature. In Japanese {真面目|まじめ} describes a serious, hard-working person.",
+        "zhHant": "中文的『真面目』是真實面貌，如『廬山真面目』；日文「{真面目|まじめ}」形容人認真、正經。"
+      }
+    },
+    {
+      "ja": "{趣味|しゅみ}",
+      "meaning": { "en": "hobby", "zhHant": "嗜好、興趣" },
+      "note": {
+        "en": "In Chinese these characters mean 'fun, appeal'. In Japanese {趣味|しゅみ} is a hobby: {趣味|しゅみ}は{何|なん}ですか = what are your hobbies?",
+        "zhHant": "中文的『趣味』是樂趣、有意思；日文「{趣味|しゅみ}」是嗜好：「{趣味|しゅみ}は{何|なん}ですか」（你的興趣是什麼？）。"
+      }
+    },
+    {
+      "ja": "{汽車|きしゃ}",
+      "meaning": { "en": "steam train", "zhHant": "蒸汽火車" },
+      "note": {
+        "en": "In Chinese these characters mean 'car'. In Japanese {汽車|きしゃ} is an old-style steam train; a car is {車|くるま} or {自動車|じどうしゃ}.",
+        "zhHant": "中文的『汽車』是轎車；日文「{汽車|きしゃ}」是舊式的蒸汽火車，汽車要說「{車|くるま}」或「{自動車|じどうしゃ}」。"
+      }
+    },
+    {
+      "ja": "{邪魔|じゃま}",
+      "meaning": { "en": "hindrance, being in the way", "zhHant": "妨礙、打擾" },
+      "note": {
+        "en": "In Chinese these characters mean an evil demon. In Japanese {邪魔|じゃま} means being in the way; お{邪魔|じゃま}します is the polite thing to say when you enter someone's home.",
+        "zhHant": "中文的『邪魔』是妖魔；日文「{邪魔|じゃま}」是礙事、打擾，到別人家時要說「お{邪魔|じゃま}します」（打擾了）。"
+      }
+    },
+    {
+      "ja": "{是非|ぜひ}",
+      "meaning": { "en": "by all means, definitely", "zhHant": "務必、一定" },
+      "note": {
+        "en": "In Chinese these characters mean 'right and wrong', or gossip. In Japanese ぜひ adds a warm 'by all means': {是非|ぜひ}{来|き}てください = please do come.",
+        "zhHant": "中文的『是非』是對錯或閒話；日文「{是非|ぜひ}」是『務必、一定』：「{是非|ぜひ}{来|き}てください」（請一定要來）。"
+      }
+    },
+    {
+      "ja": "ご{主人|しゅじん}",
+      "meaning": { "en": "(someone's) husband", "zhHant": "（別人的）丈夫" },
+      "note": {
+        "en": "In Chinese these characters mean a master, owner or host. In Japanese ご{主人|しゅじん} is a polite word for someone else's husband.",
+        "zhHant": "中文的『主人』是主人、東道主；日文「ご{主人|しゅじん}」是對別人丈夫的尊稱。"
+      }
+    },
+    {
+      "ja": "{道具|どうぐ}",
+      "meaning": { "en": "tool, utensil", "zhHant": "工具、用具" },
+      "note": {
+        "en": "In Chinese these characters mean stage props. In Japanese {道具|どうぐ} is any tool or utensil, from a hammer to kitchen tools.",
+        "zhHant": "中文的『道具』是舞台或拍戲用的道具；日文「{道具|どうぐ}」泛指工具、用具，從鐵鎚到廚房用具都是。"
+      }
+    },
+    {
+      "ja": "{首|くび}",
+      "meaning": { "en": "neck", "zhHant": "脖子" },
+      "note": {
+        "en": "In Chinese the character means 'head'. In Japanese {首|くび} is the neck: {首|くび}が{痛|いた}い = my neck hurts. The head is {頭|あたま}.",
+        "zhHant": "中文的『首』是頭；日文「{首|くび}」是脖子，「{首|くび}が{痛|いた}い」是脖子痛。頭是「{頭|あたま}」。"
+      }
+    },
+    {
+      "ja": "{留守|るす}",
+      "meaning": { "en": "being out, not at home", "zhHant": "不在家、外出" },
+      "note": {
+        "en": "In Chinese these characters mean 'to stay behind and look after things'. In Japanese {留守|るす} means someone is out: {父|ちち}は{今|いま}{留守|るす}です = my father isn't home now.",
+        "zhHant": "中文的『留守』是留下來看守；日文「{留守|るす}」是不在家：「{父|ちち}は{今|いま}{留守|るす}です」（家父現在不在家）。"
+      }
+    },
+    {
+      "ja": "{遠慮|えんりょ}",
+      "meaning": { "en": "holding back, reserve", "zhHant": "客氣、顧慮" },
+      "note": {
+        "en": "In Chinese these characters mean 'long-term thinking, foresight'. In Japanese {遠慮|えんりょ} is holding back out of politeness: {遠慮|えんりょ}しないでください = don't be shy, help yourself.",
+        "zhHant": "中文的『遠慮』是深遠的考慮；日文「{遠慮|えんりょ}」是客氣、有所顧忌：「{遠慮|えんりょ}しないでください」（請別客氣）。"
+      }
+    }
+  ]
+}

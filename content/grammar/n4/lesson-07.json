@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-043",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜そうだ（様態）",
+    "formation": "Vます形（ますを取る）／い形容詞（いを取る）／な形容詞 + そうだ（いい → よさそう、ない → なさそう）",
+    "meaning": {
+      "en": "looks …; seems about to …",
+      "zhHant": "看起來…；好像快要…了"
+    },
+    "explanation": {
+      "en": "Attach そうです to the ます-stem of a verb or to the stem of an adjective to describe how something looks to you right now, before you know for sure: このケーキはおいしそうです ('This cake looks delicious'). い-adjectives drop い (高い → 高そう), な-adjectives add nothing (元気 → 元気そう), and two forms are irregular: いい → よさそう and ない → なさそう (おもしろくなさそう). With a verb it means something looks as if it is about to happen: 雨が降りそうです ('It looks like it's going to rain'). It works like a な-adjective: そうな before a noun (重そうなかばん) and そうに before a verb (楽しそうに話す).",
+      "zhHant": "動詞「ます」形去掉「ます」，或形容詞的語幹，加上「そうです」，表示說話者看到眼前的樣子而產生的直覺印象，例如「このケーキはおいしそうです」（這個蛋糕看起來很好吃）。「い」形容詞去掉「い」（「高い」→「高そう」），「な」形容詞直接接（「元気」→「元気そう」）；特別注意「いい」→「よさそう」、「ない」→「なさそう」（「おもしろくなさそう」）。接動詞時表示某件事眼看就要發生：「雨が降りそうです」（看樣子快下雨了）。它的用法像「な」形容詞：修飾名詞用「そうな」（「重そうなかばん」），修飾動詞用「そうに」（「楽しそうに話す」）。"
+    },
+    "notes": {
+      "en": "Don't use it for what is obvious at a glance, such as colours: for a red apple say 赤いです, not ✗ 赤そうです. It never attaches to nouns (✗ 学生そうです; say 学生のようです or 学生らしいです). Above all, keep it apart from hearsay そうだ: this one attaches to the stem and means 'looks' (降りそう, おいしそう), while hearsay attaches to the plain form and means 'I hear' (降るそう, おいしいそう).",
+      "zhHant": "一眼就看得出來的事，例如顏色，不用這個「そう」：紅色的蘋果直接說「赤いです」，不說「赤そうです」。名詞後面不能接這個「そう」（✗「学生そうです」），要說「学生のようです」或「学生らしいです」。最容易搞混的是表示傳聞的「そうだ」：這個「そう」接在語幹後面，意思是『看起來』（「降りそう」「おいしそう」）；傳聞的「そうだ」接在普通形後面，意思是『聽說』（「降るそう」「おいしいそう」）。中文的『看起來』和『聽說』用字完全不同，日文卻只差在接續，一定要看清楚。"
+    },
+    "keys": ["そう(です|だ|な|に)"],
+    "examples": [
+      {
+        "ja": "このケーキ、とてもおいしそうですね。",
+        "furigana": "このケーキ、とてもおいしそうですね。",
+        "en": "This cake looks really delicious.",
+        "zhHant": "這個蛋糕看起來好好吃喔。"
+      },
+      {
+        "ja": "空が暗くなってきました。雨が降りそうです。",
+        "furigana": "{空|そら}が{暗|くら}くなってきました。{雨|あめ}が{降|ふ}りそうです。",
+        "en": "The sky has grown dark. It looks like it's going to rain.",
+        "zhHant": "天空暗下來了，看樣子快要下雨了。"
+      },
+      {
+        "ja": "子どもたちが公園で楽しそうに遊んでいます。",
+        "furigana": "{子|こ}どもたちが{公園|こうえん}で{楽|たの}しそうに{遊|あそ}んでいます。",
+        "en": "The children are happily playing in the park.",
+        "zhHant": "孩子們在公園裡開心地玩著。"
+      },
+      {
+        "ja": "この映画はあまりおもしろくなさそうですね。",
+        "furigana": "この{映画|えいが}はあまりおもしろくなさそうですね。",
+        "en": "This movie doesn't look very interesting.",
+        "zhHant": "這部電影看起來不太有趣。"
+      }
+    ],
+    "similar": ["n4-g-044", "n4-g-046", "n4-g-047", "n4-g-045"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この料理は赤くて（　）そうですね。",
+        "furigana": "この{料理|りょうり}は{赤|あか}くて（　）そうですね。",
+        "options": ["{辛|から}く", "{辛|から}", "{辛|から}くて", "{辛|から}さ"],
+        "answer": 1,
+        "en": "This dish is red and looks spicy.",
+        "zhHant": "這道菜紅紅的，看起來很辣。"
+      },
+      {
+        "kind": "form",
+        "ja": "それは（　）かばんですね。手伝いましょうか。",
+        "furigana": "それは（　）かばんですね。{手伝|てつだ}いましょうか。",
+        "options": ["{重|おも}そう", "{重|おも}いそうな", "{重|おも}そうに", "{重|おも}そうな"],
+        "answer": 3,
+        "en": "That bag looks heavy. Shall I help you?",
+        "zhHant": "那個包包看起來好重，要我幫忙嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "この店は（　）そうですね。入ってみましょう。",
+        "furigana": "この{店|みせ}は（　）そうですね。{入|はい}ってみましょう。",
+        "options": ["いさ", "よく", "よさ", "よくて"],
+        "answer": 2,
+        "en": "This shop looks nice. Let's go in and have a look.",
+        "zhHant": "這家店看起來不錯，我們進去看看吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は",
+        "pieces": ["{雨|あめ}が", "{降|ふ}り", "そうな", "{天気|てんき}"],
+        "suffix": "ですね。",
+        "en": "The weather today looks like rain, doesn't it?",
+        "zhHant": "今天的天氣看起來好像會下雨呢。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-044",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜そうだ（伝聞）",
+    "formation": "普通形 + そうだ（な形容詞・N は「だ」を付ける：有名だそうだ、医者だそうだ）",
+    "meaning": {
+      "en": "I hear that …; they say that …",
+      "zhHant": "聽說…；據說…"
+    },
+    "explanation": {
+      "en": "Put そうです after the plain form of a verb or adjective to pass on information you heard or read somewhere: 山田さんは来月結婚するそうです ('I hear Mr. Yamada is getting married next month'). Nouns and な-adjectives need だ: 医者だそうです, 有名だそうです. The source is often given first with によると or 〜の話では: 天気予報によると、明日は雪だそうです.",
+      "zhHant": "在動詞或形容詞的普通形後面加上「そうです」，表示轉述從別人那裡聽到或在哪裡看到的消息，例如「山田さんは来月結婚するそうです」（聽說山田先生下個月要結婚）。名詞和「な」形容詞要先加「だ」：「医者だそうです」「有名だそうです」。消息來源常用「〜によると」或「〜の話では」放在句首：「天気予報によると、明日は雪だそうです」。"
+    },
+    "notes": {
+      "en": "The そう part never changes: there is no ✗ そうでした or ✗ そうじゃありません, and no そうな／そうに; put the past or the negative in the plain form before it (来なかったそうです). Compare appearance そう: 降るそうです 'I hear it will rain' vs 降りそうです 'it looks like rain'; おいしいそうです 'I hear it's good' vs おいしそうです 'it looks good'. Chinese speakers put 聽說 at the start, but in Japanese the news comes first in plain form and そうです goes at the end (✗ 行きますそうです).",
+      "zhHant": "「そう」本身不變化，沒有「そうでした」「そうじゃありません」，也不能變成「そうな」「そうに」；過去或否定要放在前面的普通形裡（「来なかったそうです」）。請和表示樣態的「そう」比較：「降るそうです」是『聽說會下雨』，「降りそうです」是『看起來快下雨了』；「おいしいそうです」是『聽說好吃』，「おいしそうです」是『看起來好吃』。中文的『聽說』放在句首，日文則是先用普通形說出內容，最後才加「そうです」，不能說「行きますそうです」。"
+    },
+    "keys": ["そうです", "そうだ"],
+    "examples": [
+      {
+        "ja": "天気予報によると、明日は雪が降るそうです。",
+        "furigana": "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
+        "en": "According to the weather forecast, it's going to snow tomorrow.",
+        "zhHant": "根據氣象預報，明天會下雪。"
+      },
+      {
+        "ja": "鈴木さんは今日のパーティーに来ないそうです。",
+        "furigana": "{鈴木|すずき}さんは{今日|きょう}のパーティーに{来|こ}ないそうです。",
+        "en": "I hear Ms. Suzuki isn't coming to today's party.",
+        "zhHant": "聽說鈴木小姐不來今天的派對。"
+      },
+      {
+        "ja": "駅の前の新しいレストランは、安くておいしいそうですよ。",
+        "furigana": "{駅|えき}の{前|まえ}の{新|あたら}しいレストランは、{安|やす}くておいしいそうですよ。",
+        "en": "I hear the new restaurant in front of the station is cheap and good.",
+        "zhHant": "聽說車站前面那家新餐廳又便宜又好吃喔。"
+      },
+      {
+        "ja": "田中さんのお父さんは医者だそうです。",
+        "furigana": "{田中|たなか}さんのお{父|とう}さんは{医者|いしゃ}だそうです。",
+        "en": "I hear Mr. Tanaka's father is a doctor.",
+        "zhHant": "聽說田中先生的爸爸是醫生。"
+      }
+    ],
+    "similar": ["n4-g-043", "n4-g-045", "n4-g-076", "n4-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ニュースによると、昨日大阪で大きい地震が（　）そうです。",
+        "furigana": "ニュースによると、{昨日|きのう}{大阪|おおさか}で{大|おお}きい{地震|じしん}が（　）そうです。",
+        "options": ["あり", "あった", "あって", "ありそう"],
+        "answer": 1,
+        "en": "According to the news, there was a big earthquake in Osaka yesterday.",
+        "zhHant": "根據新聞報導，昨天大阪發生了大地震。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんの奥さんはピアノの先生（　）そうです。",
+        "furigana": "{山田|やまだ}さんの{奥|おく}さんはピアノの{先生|せんせい}（　）そうです。",
+        "options": ["な", "の", "で", "だ"],
+        "answer": 3,
+        "en": "I hear Mr. Yamada's wife is a piano teacher.",
+        "zhHant": "聽說山田先生的太太是鋼琴老師。"
+      },
+      {
+        "kind": "form",
+        "ja": "友達の話では、あの映画はとても（　）そうです。",
+        "furigana": "{友達|ともだち}の{話|はなし}では、あの{映画|えいが}はとても（　）そうです。",
+        "options": ["おもしろく", "おもしろい", "おもしろくて", "おもしろかっ"],
+        "answer": 1,
+        "en": "According to my friend, that movie is really interesting.",
+        "zhHant": "聽朋友說，那部電影非常有趣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{天気予報|てんきよほう}に",
+        "pieces": ["よると", "{明日|あした}は", "{寒|さむ}く", "なる"],
+        "suffix": "そうです。",
+        "en": "According to the weather forecast, it will get cold tomorrow.",
+        "zhHant": "根據氣象預報，明天會變冷。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-045",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜らしい（推量）",
+    "formation": "普通形 + らしい（な形容詞・N は「だ」を付けない：簡単らしい、休みらしい）",
+    "meaning": {
+      "en": "it seems that …; apparently (from what one heard or saw)",
+      "zhHant": "好像…；似乎…（根據聽來或看到的消息）"
+    },
+    "explanation": {
+      "en": "Put らしいです after a plain form to say that something seems to be true, based on information from outside: something you heard, read or noticed around you. 山田さんは会社をやめるらしいです ('Apparently Mr. Yamada is quitting his job'). Nouns and な-adjectives attach directly, without だ: 休みらしい, 簡単らしい. Use らしい in casual speech and らしいです in polite speech; past or negative goes in the plain form before it (やめたらしい).",
+      "zhHant": "在普通形後面加上「らしいです」，表示根據外來的資訊（聽到的、讀到的，或周遭的跡象）推測某件事好像是真的：「山田さんは会社をやめるらしいです」（山田先生好像要辭職了）。名詞和「な」形容詞直接接，不加「だ」：「休みらしい」「簡単らしい」。口語說「らしい」，禮貌的說法是「らしいです」；過去或否定放在前面的普通形裡（「やめたらしい」）。"
+    },
+    "notes": {
+      "en": "らしい keeps some distance: the speaker passes on what they gathered without taking full responsibility, so it is common in gossip and second-hand news. Compared with hearsay そうだ, which simply reports what you were told, らしい adds 'and it seems so to me'; compared with ようだ, your own judgement from what you observe, らしい leans on outside information. Don't confuse it with N + らしい 'typical of' (男らしい 'manly'), which comes in lesson 16.",
+      "zhHant": "「らしい」帶有一點距離感，說話者只是轉述自己得到的消息，不負完全的責任，所以常用在八卦或間接聽來的消息。和傳聞的「そうだ」相比，「そうだ」只是單純轉述聽到的內容，「らしい」則加上『我也覺得好像是這樣』的推測；和「ようだ」相比，「ようだ」是根據自己觀察做出的判斷，「らしい」比較依賴外來的資訊。另外不要和表示『典型的、有…的樣子』的「名詞＋らしい」（「男らしい」）混淆，那個用法在第16課學。"
+    },
+    "keys": ["らしい"],
+    "examples": [
+      {
+        "ja": "山田さんは来月、会社をやめるらしいです。",
+        "furigana": "{山田|やまだ}さんは{来月|らいげつ}、{会社|かいしゃ}をやめるらしいです。",
+        "en": "Apparently Mr. Yamada is quitting his company next month.",
+        "zhHant": "山田先生下個月好像要辭職。"
+      },
+      {
+        "ja": "あの店のラーメンは、とてもおいしいらしいですよ。",
+        "furigana": "あの{店|みせ}のラーメンは、とてもおいしいらしいですよ。",
+        "en": "Apparently the ramen at that shop is really good.",
+        "zhHant": "那家店的拉麵好像非常好吃喔。"
+      },
+      {
+        "ja": "あの二人は兄弟らしいです。顔がよく似ていますね。",
+        "furigana": "あの{二人|ふたり}は{兄弟|きょうだい}らしいです。{顔|かお}がよく{似|に}ていますね。",
+        "en": "Those two seem to be brothers. Their faces look really alike.",
+        "zhHant": "那兩個人好像是兄弟，長得真像。"
+      },
+      {
+        "ja": "みんなの話では、今度の試験は簡単らしいです。",
+        "furigana": "みんなの{話|はなし}では、{今度|こんど}の{試験|しけん}は{簡単|かんたん}らしいです。",
+        "en": "From what everyone says, the next exam seems to be easy.",
+        "zhHant": "聽大家說，這次的考試好像很簡單。"
+      }
+    ],
+    "similar": ["n4-g-044", "n4-g-046", "n4-g-047", "n4-g-109"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "田中さんは来週、国へ（　）らしいです。",
+        "furigana": "{田中|たなか}さんは{来週|らいしゅう}、{国|くに}へ（　）らしいです。",
+        "options": ["{帰|かえ}り", "{帰|かえ}る", "{帰|かえ}って", "{帰|かえ}れ"],
+        "answer": 1,
+        "en": "Apparently Mr. Tanaka is going back to his country next week.",
+        "zhHant": "田中先生下星期好像要回國。"
+      },
+      {
+        "kind": "form",
+        "ja": "この町は昔、とても（　）らしいです。",
+        "furigana": "この{町|まち}は{昔|むかし}、とても（　）らしいです。",
+        "options": ["{静|しず}かな", "{静|しず}かに", "{静|しず}かだった", "{静|しず}かで"],
+        "answer": 2,
+        "en": "Apparently this town used to be very quiet.",
+        "zhHant": "這個小鎮以前好像非常安靜。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい先生は、あまり（　）らしいです。",
+        "furigana": "{新|あたら}しい{先生|せんせい}は、あまり（　）らしいです。",
+        "options": ["{厳|きび}しくない", "{厳|きび}しくなく", "{厳|きび}しさ", "{厳|きび}しくなくて"],
+        "answer": 0,
+        "en": "Apparently the new teacher isn't very strict.",
+        "zhHant": "新來的老師好像不太嚴格。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}の{前|まえ}に",
+        "pieces": ["{新|あたら}しい", "{店|みせ}が", "できる", "らしい"],
+        "suffix": "ですよ。",
+        "en": "Apparently a new shop is opening in front of the station.",
+        "zhHant": "車站前面好像要開一家新的店喔。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-046",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜ようだ",
+    "formation": "普通形 + ようだ（な形容詞 + な、N + の：静かなようだ、休みのようだ）",
+    "meaning": {
+      "en": "it appears that …; it seems (the speaker's own judgement)",
+      "zhHant": "好像…；似乎…（說話者自己的判斷）"
+    },
+    "explanation": {
+      "en": "Put ようです after a plain form to give your own conclusion, drawn from what you see, hear, feel or know: 電気が消えていますね。誰もいないようです ('The lights are off. It seems nobody is in'). な-adjectives keep な (静かなようです) and nouns take の (休みのようです). It sounds careful and a little formal, so it suits polite speech, announcements and writing; casual conversation prefers みたいだ.",
+      "zhHant": "在普通形後面加上「ようです」，表示說話者根據自己看到、聽到、感覺到或知道的事情所做的判斷：「電気が消えていますね。誰もいないようです」（燈關著，好像沒有人在）。「な」形容詞要留「な」（「静かなようです」），名詞要加「の」（「休みのようです」）。語氣謹慎、稍微正式，適合禮貌的對話、廣播和文章；朋友之間的口語多用「みたいだ」。"
+    },
+    "notes": {
+      "en": "ようだ rests on your own observation or feeling: ちょっとかぜをひいたようです works because you feel it in your own body, which らしい cannot express. Appearance そうだ is a quick impression of how something looks (降りそう 'looks like it will rain'), while ようだ is a conclusion from evidence (降ったようです 'it seems to have rained', e.g. because the road is wet). Chinese 好像 covers all of these, so think about where your information comes from; ようだ can also mean 'like, as if' (夢のようです), which comes in lesson 16.",
+      "zhHant": "「ようだ」根據的是自己的觀察或感覺，像「ちょっとかぜをひいたようです」是自己身體感覺到的，這時不能用「らしい」。樣態的「そうだ」是看到外表的直覺印象（「降りそう」：看起來快下雨），「ようだ」則是根據跡象做出的推論（「降ったようです」：例如看到地面濕了，判斷好像下過雨）。中文的『好像』可以涵蓋這幾種說法，所以要想一想自己的資訊從哪裡來；「ようだ」還有『像…一樣』的比喻用法（「夢のようです」），會在第16課學到。"
+    },
+    "keys": ["よう(です|だ)"],
+    "examples": [
+      {
+        "ja": "電気が消えていますね。誰もいないようです。",
+        "furigana": "{電気|でんき}が{消|き}えていますね。{誰|だれ}もいないようです。",
+        "en": "The lights are off. It seems nobody is home.",
+        "zhHant": "燈關著，好像沒有人在家。"
+      },
+      {
+        "ja": "ちょっと風邪をひいたようです。のどが痛いです。",
+        "furigana": "ちょっと{風邪|かぜ}をひいたようです。のどが{痛|いた}いです。",
+        "en": "I think I've caught a bit of a cold. My throat hurts.",
+        "zhHant": "我好像有點感冒了，喉嚨好痛。"
+      },
+      {
+        "ja": "道が込んでいますね。事故があったようです。",
+        "furigana": "{道|みち}が{込|こ}んでいますね。{事故|じこ}があったようです。",
+        "en": "The road is jammed. It looks like there's been an accident.",
+        "zhHant": "路上好塞，好像發生了車禍。"
+      },
+      {
+        "ja": "あの店は今日は休みのようですね。",
+        "furigana": "あの{店|みせ}は{今日|きょう}は{休|やす}みのようですね。",
+        "en": "That shop seems to be closed today.",
+        "zhHant": "那家店今天好像沒有營業。"
+      }
+    ],
+    "similar": ["n4-g-045", "n4-g-047", "n4-g-043", "n4-g-108"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "隣の部屋はとても（　）ようです。誰もいないのでしょうか。",
+        "furigana": "{隣|となり}の{部屋|へや}はとても（　）ようです。{誰|だれ}もいないのでしょうか。",
+        "options": ["{静|しず}かだ", "{静|しず}か", "{静|しず}かな", "{静|しず}かの"],
+        "answer": 2,
+        "en": "The room next door seems very quiet. Maybe nobody is there?",
+        "zhHant": "隔壁房間好像很安靜，是不是沒有人在呢？"
+      },
+      {
+        "kind": "particle",
+        "ja": "あの人はこの学校の先生（　）ようです。",
+        "furigana": "あの{人|ひと}はこの{学校|がっこう}の{先生|せんせい}（　）ようです。",
+        "options": ["に", "の", "と", "で"],
+        "answer": 1,
+        "en": "That person seems to be a teacher at this school.",
+        "zhHant": "那個人好像是這所學校的老師。"
+      },
+      {
+        "kind": "form",
+        "ja": "顔が赤いですね。熱が（　）ようですね。",
+        "furigana": "{顔|かお}が{赤|あか}いですね。{熱|ねつ}が（　）ようですね。",
+        "options": ["あり", "あって", "あれ", "ある"],
+        "answer": 3,
+        "en": "Your face is red. You seem to have a fever.",
+        "zhHant": "你的臉好紅，好像發燒了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}の{図書館|としょかん}は",
+        "pieces": ["いつもより", "{静|しず}か", "な", "よう"],
+        "suffix": "です。",
+        "en": "The library seems quieter than usual today.",
+        "zhHant": "今天的圖書館好像比平常安靜。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-047",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜みたいだ",
+    "formation": "普通形 + みたいだ（な形容詞・N は「だ」を付けない：静かみたいだ、休みみたいだ）",
+    "meaning": {
+      "en": "seems like …; looks like … (casual ようだ)",
+      "zhHant": "好像…；看來…（「ようだ」的口語說法）"
+    },
+    "explanation": {
+      "en": "みたいだ means the same as ようだ, a judgement from what you see, hear or feel, but it is casual and very common in conversation: このパソコン、壊れているみたい ('This computer seems to be broken'). It follows the plain form, and nouns and な-adjectives attach directly, with no な or の: 留守みたい, 好きみたい. In polite conversation say みたいです; with friends, みたい or みたいだね.",
+      "zhHant": "「みたいだ」的意思和「ようだ」一樣，表示根據看到、聽到或感覺到的事所做的判斷，但比較口語，日常對話非常常用：「このパソコン、壊れているみたい」（這台電腦好像壞了）。接在普通形後面，名詞和「な」形容詞直接接，不加「な」或「の」：「留守みたい」「好きみたい」。禮貌一點說「みたいです」，跟朋友說「みたい」或「みたいだね」就可以。"
+    },
+    "notes": {
+      "en": "The connection is where it differs from ようだ: 休みのようだ but 休みみたいだ (✗ 休みのみたい), 静かなようだ but 静かみたいだ (✗ 静かなみたい). Because it is conversational, switch to ようだ in reports, emails to customers and other formal writing. Like ようだ, N + みたいだ can also mean 'like N' (子どもみたいだ 'childish'), so context tells you whether it is a guess or a comparison.",
+      "zhHant": "和「ようだ」最大的差別在接續：「休みのようだ」但「休みみたいだ」（✗「休みのみたい」）；「静かなようだ」但「静かみたいだ」（✗「静かなみたい」）。因為是口語，寫報告、給客人的郵件等正式文章時要改用「ようだ」。和「ようだ」一樣，「名詞＋みたいだ」也可以表示『像…一樣』（「子どもみたいだ」：像小孩子一樣），是推測還是比喻要看上下文判斷。"
+    },
+    "keys": ["みたい"],
+    "examples": [
+      {
+        "ja": "このパソコン、ちょっと壊れているみたいです。",
+        "furigana": "このパソコン、ちょっと{壊|こわ}れているみたいです。",
+        "en": "This computer seems to be a little broken.",
+        "zhHant": "這台電腦好像有點壞掉了。"
+      },
+      {
+        "ja": "田中さんは今日、休みみたいですね。",
+        "furigana": "{田中|たなか}さんは{今日|きょう}、{休|やす}みみたいですね。",
+        "en": "Mr. Tanaka seems to be off today.",
+        "zhHant": "田中先生今天好像請假。"
+      },
+      {
+        "ja": "弟は漫画が大好きみたいです。毎日読んでいます。",
+        "furigana": "{弟|おとうと}は{漫画|まんが}が{大好|だいす}きみたいです。{毎日|まいにち}{読|よ}んでいます。",
+        "en": "My little brother seems to love manga. He reads it every day.",
+        "zhHant": "弟弟好像非常喜歡漫畫，每天都在看。"
+      },
+      {
+        "ja": "あれ、雨がやんだみたいだよ。",
+        "furigana": "あれ、{雨|あめ}がやんだみたいだよ。",
+        "en": "Oh, looks like the rain has stopped.",
+        "zhHant": "咦，雨好像停了耶。"
+      }
+    ],
+    "similar": ["n4-g-046", "n4-g-045", "n4-g-108"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "山田さんの家に電話しましたが、（　）みたいです。",
+        "furigana": "{山田|やまだ}さんの{家|いえ}に{電話|でんわ}しましたが、（　）みたいです。",
+        "options": ["{留守|るす}の", "{留守|るす}", "{留守|るす}な", "{留守|るす}だ"],
+        "answer": 1,
+        "en": "I called the Yamadas' house, but they seem to be out.",
+        "zhHant": "我打電話到山田家，可是他們好像不在家。"
+      },
+      {
+        "kind": "form",
+        "ja": "この問題は子どもには少し（　）みたいです。",
+        "furigana": "この{問題|もんだい}は{子|こ}どもには{少|すこ}し（　）みたいです。",
+        "options": ["{難|むずか}しく", "{難|むずか}しくて", "{難|むずか}しい", "{難|むずか}しさ"],
+        "answer": 2,
+        "en": "This problem seems a bit difficult for children.",
+        "zhHant": "這個問題對小孩子來說好像有點難。"
+      },
+      {
+        "kind": "form",
+        "ja": "鈴木さんは甘いものが（　）みたいです。いつもケーキを食べています。",
+        "furigana": "{鈴木|すずき}さんは{甘|あま}いものが（　）みたいです。いつもケーキを{食|た}べています。",
+        "options": ["{好|す}きな", "{好|す}きの", "{好|す}きで", "{好|す}き"],
+        "answer": 3,
+        "en": "Ms. Suzuki seems to like sweet things. She's always eating cake.",
+        "zhHant": "鈴木小姐好像喜歡甜食，總是在吃蛋糕。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}は",
+        "pieces": ["{辛|から}い", "{料理|りょうり}", "が", "{嫌|きら}い"],
+        "suffix": "みたいです。",
+        "en": "My older brother seems to dislike spicy food.",
+        "zhHant": "哥哥好像不喜歡辣的菜。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-048",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜かもしれない",
+    "formation": "普通形 + かもしれない（な形容詞・N は「だ」を付けない：暇かもしれない、雨かもしれない）",
+    "meaning": {
+      "en": "might …; may …; perhaps",
+      "zhHant": "也許…；說不定…；可能…"
+    },
+    "explanation": {
+      "en": "Put かもしれません after a plain form to say that something is possible, although you are not sure: 明日は雨かもしれません ('It might rain tomorrow'). Nouns and な-adjectives attach directly, without だ. The casual form is かもしれない, and in very casual speech it is often cut to かも. It is a weaker guess than でしょう, roughly 'maybe, perhaps 50 percent or less'.",
+      "zhHant": "在普通形後面加上「かもしれません」，表示有這個可能，但說話者並不確定：「明日は雨かもしれません」（明天也許會下雨）。名詞和「な」形容詞直接接，不加「だ」。普通體是「かもしれない」，非常隨便的口語常縮短成「かも」。推測的把握比「でしょう」低，大約是『一半或更低』的可能性。"
+    },
+    "notes": {
+      "en": "Two common slips are putting だ before it (✗ 雨だかもしれません) and using the ます-form (✗ 来ますかもしれません). Chinese 可能 can also mean 'able to', but かもしれない is only about possibility; ability is 〜ことができる or the potential form. On a scale of certainty: はずだ (fairly sure, from reasoning) > でしょう (probably) > かもしれない (maybe).",
+      "zhHant": "常見錯誤有兩個：前面加「だ」（✗「雨だかもしれません」），以及接「ます」形（✗「来ますかもしれません」）。中文的『可能』也有『能夠』的意思，但「かもしれない」只表示可能性；表示能力要用「〜ことができる」或可能形。把握程度由高到低大約是：「はずだ」（根據推理，相當有把握）＞「でしょう」（大概）＞「かもしれない」（說不定）。"
+    },
+    "keys": ["かもしれ"],
+    "examples": [
+      {
+        "ja": "傘を持っていったほうがいいですよ。夕方から雨かもしれません。",
+        "furigana": "{傘|かさ}を{持|も}っていったほうがいいですよ。{夕方|ゆうがた}から{雨|あめ}かもしれません。",
+        "en": "You'd better take an umbrella. It might rain from this evening.",
+        "zhHant": "你最好帶把傘喔，傍晚開始說不定會下雨。"
+      },
+      {
+        "ja": "この時間は道が込んでいるかもしれません。早く出ましょう。",
+        "furigana": "この{時間|じかん}は{道|みち}が{込|こ}んでいるかもしれません。{早|はや}く{出|で}ましょう。",
+        "en": "The roads might be busy at this time. Let's leave early.",
+        "zhHant": "這個時間路上可能會塞車，我們早點出門吧。"
+      },
+      {
+        "ja": "田中さんは今日の会議に来ないかもしれません。",
+        "furigana": "{田中|たなか}さんは{今日|きょう}の{会議|かいぎ}に{来|こ}ないかもしれません。",
+        "en": "Mr. Tanaka might not come to today's meeting.",
+        "zhHant": "田中先生今天說不定不會來開會。"
+      },
+      {
+        "ja": "このシャツは弟には少し大きいかもしれません。",
+        "furigana": "このシャツは{弟|おとうと}には{少|すこ}し{大|おお}きいかもしれません。",
+        "en": "This shirt might be a little big for my brother.",
+        "zhHant": "這件襯衫對我弟弟來說可能有點大。"
+      }
+    ],
+    "similar": ["n4-g-049", "n5-g-059", "n4-g-046"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日の午後なら（　）かもしれません。",
+        "furigana": "{明日|あした}の{午後|ごご}なら（　）かもしれません。",
+        "options": ["{暇|ひま}だ", "{暇|ひま}な", "{暇|ひま}", "{暇|ひま}に"],
+        "answer": 2,
+        "en": "I might be free tomorrow afternoon.",
+        "zhHant": "明天下午的話，我也許有空。"
+      },
+      {
+        "kind": "form",
+        "ja": "かぎがない。電車の中に（　）かもしれない。",
+        "furigana": "かぎがない。{電車|でんしゃ}の{中|なか}に（　）かもしれない。",
+        "options": ["{忘|わす}れた", "{忘|わす}れて", "{忘|わす}れます", "{忘|わす}れ"],
+        "answer": 0,
+        "en": "My key is gone. I might have left it on the train.",
+        "zhHant": "鑰匙不見了，說不定是忘在電車上了。"
+      },
+      {
+        "kind": "form",
+        "ja": "この店は日曜日は人が（　）かもしれません。",
+        "furigana": "この{店|みせ}は{日曜日|にちようび}は{人|ひと}が（　）かもしれません。",
+        "options": ["{多|おお}く", "{多|おお}い", "{多|おお}くて", "{多|おお}いだ"],
+        "answer": 1,
+        "en": "This shop might be crowded on Sundays.",
+        "zhHant": "這家店星期天可能人很多。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{午後|ごご}から",
+        "pieces": ["{強|つよ}い", "{風|かぜ}が", "{吹|ふ}く", "かも"],
+        "suffix": "しれません。",
+        "en": "There might be strong winds from the afternoon.",
+        "zhHant": "下午開始說不定會颳強風。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-049",
+    "level": "N4",
+    "lesson": 7,
+    "pattern": "〜はずだ／〜はずがない",
+    "formation": "普通形 + はずだ／はずがない（な形容詞 + な、N + の：好きなはずだ、休みのはずだ）",
+    "meaning": {
+      "en": "should be; is expected to (from reasoning) / cannot be; there's no way",
+      "zhHant": "應該…（根據推理）／不可能…；不會…"
+    },
+    "explanation": {
+      "en": "はずです says you are fairly sure something is true because facts or reasoning point to it: 田中さんは九時の電車に乗ったので、もう着いているはずです ('Mr. Tanaka took the nine o'clock train, so he should be there by now'). はずがありません (casual はずがない) says you are sure it cannot be true. It follows the plain form; な-adjectives take な and nouns take の (好きなはず, 休みのはず). After a past form it means 'I'm sure that happened': かばんに入れたはずです ('I'm sure I put it in my bag').",
+      "zhHant": "「はずです」表示根據事實或推理，說話者相當確定某件事應該是這樣：「田中さんは九時の電車に乗ったので、もう着いているはずです」（田中先生搭了九點的電車，現在應該已經到了）。「はずがありません」（普通體「はずがない」）表示說話者確信那件事不可能。接在普通形後面，「な」形容詞要加「な」，名詞要加「の」（「好きなはず」「休みのはず」）。接過去式時表示『我確定做過』：「かばんに入れたはずです」（我記得明明放進包包裡了）。"
+    },
+    "notes": {
+      "en": "はず is about expectation, not duty or advice: 'you should go' is 行ったほうがいい, never ✗ 行くはずです. Chinese 應該 means both 'ought to' and 'is probably', but はず covers only the second. はずがない is much stronger than 〜ないはずだ: 来ないはずです 'as far as I know, he isn't coming' vs 来るはずがありません 'there's no way he'll come'.",
+      "zhHant": "「はず」是對事情的預期，不是義務或建議：『你應該去一趟』要說「行ったほうがいい」，不能說「行くはずです」。中文的『應該』同時有『理應如此（義務）』和『大概是這樣（推測）』兩種意思，「はず」只有後者。「はずがない」比「〜ないはずだ」強得多：「来ないはずです」是『照理說他不會來』，「来るはずがありません」是『他絕對不可能來』。"
+    },
+    "keys": ["はず"],
+    "examples": [
+      {
+        "ja": "田中さんは九時の電車に乗ったので、もう会社に着いているはずです。",
+        "furigana": "{田中|たなか}さんは{九時|くじ}の{電車|でんしゃ}に{乗|の}ったので、もう{会社|かいしゃ}に{着|つ}いているはずです。",
+        "en": "Mr. Tanaka took the nine o'clock train, so he should be at the office by now.",
+        "zhHant": "田中先生搭了九點的電車，現在應該已經到公司了。"
+      },
+      {
+        "ja": "今日は日曜日だから、銀行は休みのはずです。",
+        "furigana": "{今日|きょう}は{日曜日|にちようび}だから、{銀行|ぎんこう}は{休|やす}みのはずです。",
+        "en": "It's Sunday today, so the bank should be closed.",
+        "zhHant": "今天是星期天，銀行應該沒有營業。"
+      },
+      {
+        "ja": "財布はかばんに入れたはずですが、ありませんね。",
+        "furigana": "{財布|さいふ}はかばんに{入|い}れたはずですが、ありませんね。",
+        "en": "I'm sure I put my wallet in my bag, but it isn't there.",
+        "zhHant": "我明明把錢包放進包包裡了，可是找不到。"
+      },
+      {
+        "ja": "あのまじめな田中さんが、うそをつくはずがありません。",
+        "furigana": "あのまじめな{田中|たなか}さんが、うそをつくはずがありません。",
+        "en": "There's no way serious Mr. Tanaka would tell a lie.",
+        "zhHant": "那麼認真的田中先生，不可能說謊。"
+      }
+    ],
+    "similar": ["n4-g-048", "n5-g-059", "n4-g-011"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "田中さんは昨日から旅行に行っているので、今日は（　）はずです。",
+        "furigana": "{田中|たなか}さんは{昨日|きのう}から{旅行|りょこう}に{行|い}っているので、{今日|きょう}は（　）はずです。",
+        "options": ["{留守|るす}な", "{留守|るす}", "{留守|るす}だ", "{留守|るす}の"],
+        "answer": 3,
+        "en": "Mr. Tanaka has been away on a trip since yesterday, so he should be out today.",
+        "zhHant": "田中先生從昨天就去旅行了，所以今天應該不在家。"
+      },
+      {
+        "kind": "form",
+        "ja": "あんなに練習したんですから、試合に負ける（　）。",
+        "furigana": "あんなに{練習|れんしゅう}したんですから、{試合|しあい}に{負|ま}ける（　）。",
+        "options": ["はずです", "はずがありません", "かもしれません", "そうです"],
+        "answer": 1,
+        "en": "We practiced so hard, so there's no way we'll lose the match.",
+        "zhHant": "我們練習得那麼認真，比賽不可能會輸。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんは甘いものが大好きだから、このケーキも（　）はずです。",
+        "furigana": "{山田|やまだ}さんは{甘|あま}いものが{大好|だいす}きだから、このケーキも（　）はずです。",
+        "options": ["{好|す}きな", "{好|す}きの", "{好|す}きだ", "{好|す}き"],
+        "answer": 0,
+        "en": "Ms. Yamada loves sweets, so she should like this cake too.",
+        "zhHant": "山田小姐非常喜歡甜食，所以應該也會喜歡這個蛋糕。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{地図|ちず}によると、この{辺|へん}に",
+        "pieces": ["{古|ふる}い", "お{寺|てら}が", "ある", "はず"],
+        "suffix": "です。",
+        "en": "According to the map, there should be an old temple around here.",
+        "zhHant": "根據地圖，這附近應該有一座古老的寺廟。"
+      }
+    ]
+  }
+]

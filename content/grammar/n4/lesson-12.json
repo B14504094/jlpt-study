@@ -1,0 +1,540 @@
+[
+  {
+    "id": "n4-g-079",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜の（名詞化）",
+    "formation": "V普通形／い形容詞 + の／な形容詞 + な + の",
+    "meaning": { "en": "the act of …; …ing (turns a clause into a noun)", "zhHant": "（把句子名詞化）做…這件事" },
+    "explanation": {
+      "en": "Putting の after a plain-form verb or an adjective turns the whole clause into a noun, so particles such as が, を and は can follow it: 歩くのが好きです, 鍵をかけるのを忘れました, 一人で行くのは危ないです. You met 〜のが好き at N5; the same の works with many other verbs and adjectives. It is especially common with verbs of perception (見る, 見える, 聞こえる) to describe an action you see or hear as it happens.",
+      "zhHant": "在普通形的動詞或形容詞後面加「の」，可以把整個子句變成名詞，後面就能接「が」「を」「は」等助詞，例如「歩くのが好きです」「鍵をかけるのを忘れました」「一人で行くのは危ないです」。N5 學過的「〜のが好き」就是這個用法，同樣的「の」也能和許多其他動詞、形容詞搭配。描述親眼看到或親耳聽到正在發生的動作時，特別常和「見る」「見える」「聞こえる」等感官動詞一起用。"
+    },
+    "notes": {
+      "en": "Chinese and English can use a verb directly as a subject or object ('Swimming is fun'), but Japanese needs の or こと: ✗ 泳ぐは楽しい → 泳ぐのは楽しい. With perception verbs and with 手伝う, 待つ and 止める, only の is possible (✗ 歌っていることが聞こえる), while right before です and in set patterns like ことができる only こと is used. A polite form never comes before の (✗ 行きますのは).",
+      "zhHant": "中文可以直接把動詞當主語或受詞（游泳很好玩），日文則一定要加「の」或「こと」：「泳ぐは楽しい」是錯的，要說「泳ぐのは楽しい」。和感官動詞或「手伝う」「待つ」「止める」一起用時只能用「の」（「歌っていることが聞こえる」是錯的）；緊接在「です」前面，以及「ことができる」等固定句型中，則只能用「こと」。「の」前面不能用禮貌形（「行きますのは」是錯的）。"
+    },
+    "keys": ["の(が|を|は)"],
+    "examples": [
+      {
+        "ja": "子どもたちが公園で遊んでいるのが見えます。",
+        "furigana": "{子|こ}どもたちが{公園|こうえん}で{遊|あそ}んでいるのが{見|み}えます。",
+        "en": "I can see the children playing in the park.",
+        "zhHant": "我看得到孩子們在公園裡玩。"
+      },
+      {
+        "ja": "出かけるとき、窓を閉めるのを忘れました。",
+        "furigana": "{出|で}かけるとき、{窓|まど}を{閉|し}めるのを{忘|わす}れました。",
+        "en": "I forgot to close the window when I went out.",
+        "zhHant": "出門的時候，我忘了關窗戶。"
+      },
+      {
+        "ja": "夜、一人でこの道を歩くのは危ないです。",
+        "furigana": "{夜|よる}、{一人|ひとり}でこの{道|みち}を{歩|ある}くのは{危|あぶ}ないです。",
+        "en": "Walking along this street alone at night is dangerous.",
+        "zhHant": "晚上一個人走這條路很危險。"
+      },
+      {
+        "ja": "引っ越しの荷物を運ぶのを手伝ってくれませんか。",
+        "furigana": "{引|ひ}っ{越|こ}しの{荷物|にもつ}を{運|はこ}ぶのを{手伝|てつだ}ってくれませんか。",
+        "en": "Could you help me carry my things for the move?",
+        "zhHant": "可以幫我搬搬家的行李嗎？"
+      }
+    ],
+    "similar": ["n4-g-080", "n5-g-056", "n4-g-070"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "隣の部屋で赤ちゃんが（　）のが聞こえます。",
+        "furigana": "{隣|となり}の{部屋|へや}で{赤|あか}ちゃんが（　）のが{聞|き}こえます。",
+        "options": ["{泣|な}いています", "{泣|な}いている", "{泣|な}いて", "{泣|な}き"],
+        "answer": 1,
+        "en": "I can hear a baby crying in the next room.",
+        "zhHant": "我聽到隔壁房間有嬰兒在哭。"
+      },
+      {
+        "kind": "particle",
+        "ja": "日本語で手紙を書く（　）は、まだ難しいです。",
+        "furigana": "{日本語|にほんご}で{手紙|てがみ}を{書|か}く（　）は、まだ{難|むずか}しいです。",
+        "options": ["を", "が", "の", "で"],
+        "answer": 2,
+        "en": "Writing letters in Japanese is still hard for me.",
+        "zhHant": "用日文寫信對我來說還是很難。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{田中|たなか}さんが",
+        "pieces": ["ピアノを", "{弾|ひ}いている", "のを", "{見|み}た"],
+        "suffix": "ことがありますか。",
+        "en": "Have you ever seen Tanaka-san playing the piano?",
+        "zhHant": "你看過田中彈鋼琴嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-080",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜こと（名詞化）",
+    "formation": "V普通形 + こと／い形容詞 + こと／な形容詞 + な + こと",
+    "meaning": { "en": "doing …; the fact of … (turns a clause into a noun)", "zhHant": "做…（這件事）；…的事" },
+    "explanation": {
+      "en": "こと after a plain-form verb also turns a clause into a noun: 毎日運動することは大切です. Compared with の, it sounds a little more formal and abstract, and it is the one to use when the sentence ends in です — talking about hobbies, dreams, jobs and rules (私の趣味は映画を見ることです). こと is also built into set patterns such as ことができる, ことがある and ことにする.",
+      "zhHant": "在普通形動詞後面加「こと」，也可以把子句變成名詞，例如「毎日運動することは大切です」。和「の」相比，「こと」比較正式、抽象；句尾是「です」的句子，例如談興趣、夢想、工作或規定時，要用「こと」（「私の趣味は映画を見ることです」）。「ことができる」「ことがある」「ことにする」等固定句型裡用的也是「こと」。"
+    },
+    "notes": {
+      "en": "Use こと, not の, right before です／だ (✗ 趣味は泳ぐのです) and in the set patterns; use の, not こと, with perception verbs (見る, 聞こえる) and with 手伝う, 待つ. Elsewhere — before 好き, 難しい, 大切 and so on — both work, with こと sounding a little more formal. Chinese often needs no extra word to use an action as a noun, so learners drop こと: ✗ 趣味は本を読むです.",
+      "zhHant": "在「です／だ」前面和固定句型裡要用「こと」，不能用「の」（「趣味は泳ぐのです」是錯的）；和感官動詞（「見る」「聞こえる」）或「手伝う」「待つ」一起用時，則要用「の」。其他情況（例如「好き」「難しい」「大切」前面）兩個都可以，「こと」聽起來比較正式。中文常常不需要任何字就能把動作當名詞用（我的興趣是看書），所以容易漏掉「こと」，說成「趣味は本を読むです」。"
+    },
+    "keys": ["こと"],
+    "examples": [
+      {
+        "ja": "私の趣味は、古い映画を見ることです。",
+        "furigana": "{私|わたし}の{趣味|しゅみ}は、{古|ふる}い{映画|えいが}を{見|み}ることです。",
+        "en": "My hobby is watching old movies.",
+        "zhHant": "我的興趣是看老電影。"
+      },
+      {
+        "ja": "毎日少しずつ練習することが大切です。",
+        "furigana": "{毎日|まいにち}{少|すこ}しずつ{練習|れんしゅう}することが{大切|たいせつ}です。",
+        "en": "It's important to practise a little every day.",
+        "zhHant": "每天練習一點點是很重要的。"
+      },
+      {
+        "ja": "外国で生活することは、楽しいけれど大変です。",
+        "furigana": "{外国|がいこく}で{生活|せいかつ}することは、{楽|たの}しいけれど{大変|たいへん}です。",
+        "en": "Living abroad is fun, but it's hard.",
+        "zhHant": "在國外生活很開心，但也很辛苦。"
+      },
+      {
+        "ja": "人の前で歌うことは、あまり好きじゃありません。",
+        "furigana": "{人|ひと}の{前|まえ}で{歌|うた}うことは、あまり{好|す}きじゃありません。",
+        "en": "I don't really like singing in front of people.",
+        "zhHant": "我不太喜歡在別人面前唱歌。"
+      }
+    ],
+    "similar": ["n4-g-079", "n5-g-055", "n4-g-075", "n4-g-012"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私の仕事は、お客さんの荷物を部屋まで運ぶ（　）です。",
+        "furigana": "{私|わたし}の{仕事|しごと}は、お{客|きゃく}さんの{荷物|にもつ}を{部屋|へや}まで{運|はこ}ぶ（　）です。",
+        "options": ["ため", "ところ", "こと", "つもり"],
+        "answer": 2,
+        "en": "My job is to carry guests' luggage to their rooms.",
+        "zhHant": "我的工作是把客人的行李搬到房間。"
+      },
+      {
+        "kind": "form",
+        "ja": "車の運転が（　）ことは、とても便利です。",
+        "furigana": "{車|くるま}の{運転|うんてん}が（　）ことは、とても{便利|べんり}です。",
+        "options": ["できます", "できて", "できない", "できる"],
+        "answer": 3,
+        "en": "Being able to drive a car is very convenient.",
+        "zhHant": "會開車是很方便的事。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}の",
+        "pieces": ["{夢|ゆめ}は", "{自分|じぶん}の", "{店|みせ}を", "{持|も}つ"],
+        "suffix": "ことです。",
+        "en": "My dream is to have my own shop.",
+        "zhHant": "我的夢想是擁有自己的店。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-081",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜さ",
+    "formation": "い形容詞（〜い → 〜さ）／な形容詞 + さ（いい → よさ）",
+    "meaning": { "en": "-ness; degree of … (adjective → noun)", "zhHant": "（形容詞名詞化）…度、…的程度" },
+    "explanation": {
+      "en": "Replace the final い of an い-adjective with さ, or add さ to a な-adjective, and you get a noun for the degree or amount of that quality: 高い → 高さ (height), 長い → 長さ (length), 重い → 重さ (weight), 暑い → 暑さ (the heat), 大切 → 大切さ (importance). It is used for measurements (この川の深さ) and for qualities you notice or feel (日本の夏の暑さ). Note that いい becomes よさ.",
+      "zhHant": "把「い」形容詞最後的「い」換成「さ」，或在「な」形容詞後面加「さ」，就變成表示該性質程度或數量的名詞：「高い」→「高さ」（高度）、「長い」→「長さ」（長度）、「重い」→「重さ」（重量）、「暑い」→「暑さ」（炎熱）、「大切」→「大切さ」（重要性）。可以用來談測量出來的數值（「この川の深さ」），也可以談感受到的性質（「日本の夏の暑さ」）。注意「いい」要變成「よさ」。"
+    },
+    "notes": {
+      "en": "さ is a neutral measure, like English '-ness' or '-th' (length, depth), so it suits sizes and amounts; to ask how big or how long, add どのぐらいですか. Don't confuse it with the adverb form: 高く飛ぶ is 'fly high', but 山の高さ is 'the height of the mountain'. いい becomes よさ, never ✗ いいさ.",
+      "zhHant": "「さ」是中性的程度名詞，就像中文『高度』『長度』裡的『度』，很適合談大小、數量；想問有多高、多長時，在後面加「どのぐらいですか」。不要和副詞形混淆：「高く飛ぶ」是『飛得高』，「山の高さ」才是『山的高度』。「いい」要變成「よさ」，不能說「いいさ」。"
+    },
+    "keys": ["(深|高|暑|大切|長|重|広|大き|よ)さ"],
+    "examples": [
+      {
+        "ja": "この川の深さは、どのぐらいですか。",
+        "furigana": "この{川|かわ}の{深|ふか}さは、どのぐらいですか。",
+        "en": "How deep is this river?",
+        "zhHant": "這條河有多深？"
+      },
+      {
+        "ja": "富士山の高さは3776メートルです。",
+        "furigana": "{富士山|ふじさん}の{高|たか}さは3776メートルです。",
+        "en": "Mt Fuji is 3,776 metres high.",
+        "zhHant": "富士山的高度是三千七百七十六公尺。"
+      },
+      {
+        "ja": "日本の夏の暑さには、まだ慣れません。",
+        "furigana": "{日本|にほん}の{夏|なつ}の{暑|あつ}さには、まだ{慣|な}れません。",
+        "en": "I still haven't got used to the heat of Japanese summers.",
+        "zhHant": "我還是不習慣日本夏天的炎熱。"
+      },
+      {
+        "ja": "一人で生活してみて、家族の大切さがわかりました。",
+        "furigana": "{一人|ひとり}で{生活|せいかつ}してみて、{家族|かぞく}の{大切|たいせつ}さがわかりました。",
+        "en": "Living on my own made me realise how important family is.",
+        "zhHant": "自己一個人生活之後，我才明白家人有多重要。"
+      }
+    ],
+    "similar": ["n5-g-025", "n4-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このかばんの（　）は5キロです。",
+        "furigana": "このかばんの（　）は5キロです。",
+        "options": ["{重|おも}い", "{重|おも}く", "{重|おも}さ", "{重|おも}くて"],
+        "answer": 2,
+        "en": "This bag weighs 5 kilos.",
+        "zhHant": "這個包包重五公斤。"
+      },
+      {
+        "kind": "form",
+        "ja": "この店の（　）は、値段が安いことです。",
+        "furigana": "この{店|みせ}の（　）は、{値段|ねだん}が{安|やす}いことです。",
+        "options": ["よさ", "いいさ", "いさ", "よいさ"],
+        "answer": 0,
+        "en": "What's good about this shop is that it's cheap.",
+        "zhHant": "這家店的優點是價格便宜。"
+      },
+      {
+        "kind": "form",
+        "ja": "この部屋の（　）はどのぐらいですか。",
+        "furigana": "この{部屋|へや}の（　）はどのぐらいですか。",
+        "options": ["{広|ひろ}く", "{広|ひろ}いの", "{広|ひろ}いさ", "{広|ひろ}さ"],
+        "answer": 3,
+        "en": "How big is this room?",
+        "zhHant": "這個房間有多大？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{橋|はし}の", "{長|なが}さを", "{知|し}って", "います"],
+        "suffix": "か。",
+        "en": "Do you know how long this bridge is?",
+        "zhHant": "你知道這座橋有多長嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-082",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜く／〜にする",
+    "formation": "い形容詞（〜い → 〜く）+ する／な形容詞・N + に + する",
+    "meaning": { "en": "make (something) …; turn (something) into …", "zhHant": "把…弄得…；使…變成…" },
+    "explanation": {
+      "en": "Adjective + する means that someone deliberately changes something into that state: 部屋を明るくする (make the room brighter), 音を小さくする (turn the sound down), 静かにする (be quiet). い-adjectives change い to く, and な-adjectives and nouns add に (きれいにする, 子どもの部屋にする). The thing being changed is marked with を.",
+      "zhHant": "形容詞加「する」表示有人刻意把某樣東西改變成那個狀態，例如「部屋を明るくする」（把房間弄亮）、「音を小さくする」（把聲音調小）、「静かにする」（保持安靜）。「い」形容詞把「い」改成「く」，「な」形容詞和名詞則加「に」（「きれいにする」「子どもの部屋にする」）。被改變的東西用「を」表示。"
+    },
+    "notes": {
+      "en": "Compare 〜くなる／〜になる: する means someone makes the change (部屋を暖かくしました), なる means it changes by itself (部屋が暖かくなりました). きれい is a な-adjective, so ✗ きれいくする → きれいにする. This is also different from the N5 にする 'decide on' (コーヒーにします), where only a noun comes before に.",
+      "zhHant": "和「〜くなる／〜になる」比較：「する」表示有人讓它改變（「部屋を暖かくしました」），「なる」表示自然變成那樣（「部屋が暖かくなりました」）。「きれい」是「な」形容詞，「きれいくする」是錯的，要說「きれいにする」；中文說『把房間弄乾淨』，日文用「部屋をきれいにする」就夠了，不需要另外找動詞。另外，它和 N5 學過、表示『決定要…』的「にする」（「コーヒーにします」）不同。"
+    },
+    "keys": ["くし|くす", "にし|にす"],
+    "examples": [
+      {
+        "ja": "暑いので、冷房を強くしてもいいですか。",
+        "furigana": "{暑|あつ}いので、{冷房|れいぼう}を{強|つよ}くしてもいいですか。",
+        "en": "It's hot — may I turn the air conditioning up?",
+        "zhHant": "好熱，我可以把冷氣開強一點嗎？"
+      },
+      {
+        "ja": "赤ちゃんが寝ているので、静かにしてください。",
+        "furigana": "{赤|あか}ちゃんが{寝|ね}ているので、{静|しず}かにしてください。",
+        "en": "The baby is sleeping, so please be quiet.",
+        "zhHant": "小嬰兒在睡覺，請保持安靜。"
+      },
+      {
+        "ja": "夏になったので、髪を短くしました。",
+        "furigana": "{夏|なつ}になったので、{髪|かみ}を{短|みじか}くしました。",
+        "en": "Summer's here, so I had my hair cut short.",
+        "zhHant": "夏天到了，所以我把頭髮剪短了。"
+      },
+      {
+        "ja": "この部屋を子どもの部屋にしようと思っています。",
+        "furigana": "この{部屋|へや}を{子|こ}どもの{部屋|へや}にしようと{思|おも}っています。",
+        "en": "I'm thinking of turning this room into the children's room.",
+        "zhHant": "我打算把這個房間改成兒童房。"
+      }
+    ],
+    "similar": ["n5-g-073", "n5-g-084", "n4-g-004"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "字が小さくて読めないので、もう少し（　）してください。",
+        "furigana": "{字|じ}が{小|ちい}さくて{読|よ}めないので、もう{少|すこ}し（　）してください。",
+        "options": ["{大|おお}きい", "{大|おお}きく", "{大|おお}きに", "{大|おお}きくて"],
+        "answer": 1,
+        "en": "The letters are too small to read, so please make them a bit bigger.",
+        "zhHant": "字太小看不清楚，請再放大一點。"
+      },
+      {
+        "kind": "form",
+        "ja": "図書館の中では、（　）しなければなりません。",
+        "furigana": "{図書館|としょかん}の{中|なか}では、（　）しなければなりません。",
+        "options": ["{静|しず}かく", "{静|しず}かな", "{静|しず}かで", "{静|しず}かに"],
+        "answer": 3,
+        "en": "You have to be quiet inside the library.",
+        "zhHant": "在圖書館裡必須保持安靜。"
+      },
+      {
+        "kind": "particle",
+        "ja": "窓を開けて、部屋の空気をきれい（　）しました。",
+        "furigana": "{窓|まど}を{開|あ}けて、{部屋|へや}の{空気|くうき}をきれい（　）しました。",
+        "options": ["に", "く", "で", "が"],
+        "answer": 0,
+        "en": "I opened the window and freshened up the air in the room.",
+        "zhHant": "我打開窗戶，讓房間的空氣變清新。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{部屋|へや}が{暗|くら}いので、",
+        "pieces": ["カーテンを", "{開|あ}けて", "{明|あか}るく", "し"],
+        "suffix": "ましょう。",
+        "en": "The room is dark, so let's open the curtains and brighten it up.",
+        "zhHant": "房間很暗，我們把窗簾拉開，讓它亮一點吧。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-083",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜がする",
+    "formation": "N（におい・味・音・声・気 など）+ が + する",
+    "meaning": { "en": "there is a (smell / taste / sound / feeling); smells / tastes / sounds …", "zhHant": "有…的味道／聲音；感覺…" },
+    "explanation": {
+      "en": "がする describes something you sense: におい (smell), 味 (taste), 音 (sound), 声 (voice) and 気 (a feeling). The thing sensed takes が and the verb is する: いいにおいがします, 変な音がしました. To say what kind of smell or taste, put a modifier before the noun (カレーのにおい, 甘い味). 〜気がする means 'I have a feeling that …' and follows a plain form, often with ような.",
+      "zhHant": "「がする」用來描述感官感受到的東西：「におい」（氣味）、「味」（味道）、「音」（聲音）、「声」（人聲），還有「気」（感覺）。感受到的東西用「が」表示，動詞用「する」，例如「いいにおいがします」「変な音がしました」。要說明是什麼樣的氣味或味道時，在名詞前面加修飾語（「カレーのにおい」「甘い味」）。「〜気がする」表示『總覺得…』，前面接普通形，常和「ような」一起用。"
+    },
+    "notes": {
+      "en": "English 'smell' and 'taste' are verbs, and Chinese says 有…的味道, so learners say ✗ においがあります or ✗ 音をしました; the Japanese pattern is fixed as N が する. It only works with things perceived by the senses, not with appearance (✗ 赤い色がする). 音が聞こえる is also correct, but がする focuses on the fact that a sound is there rather than on your hearing it.",
+      "zhHant": "英文的 smell、taste 是動詞，中文則說『有…的味道』，所以學習者常說成「においがあります」或「音をしました」；日文固定要說「N が する」。它只用於感官感受到的東西，不能用於外觀（「赤い色がする」是錯的）。「音が聞こえる」也是正確的說法，但「がする」的重點在於『有聲音』這件事，而不是自己聽到。"
+    },
+    "keys": ["がする", "がし"],
+    "examples": [
+      {
+        "ja": "台所から、カレーのいいにおいがします。",
+        "furigana": "{台所|だいどころ}から、カレーのいいにおいがします。",
+        "en": "There's a lovely smell of curry coming from the kitchen.",
+        "zhHant": "廚房飄來咖哩的香味。"
+      },
+      {
+        "ja": "今日は何かいいことがありそうな気がします。",
+        "furigana": "{今日|きょう}は{何|なに}かいいことがありそうな{気|き}がします。",
+        "en": "I have a feeling something good is going to happen today.",
+        "zhHant": "我總覺得今天好像會有好事發生。"
+      },
+      {
+        "ja": "このお茶は、少し甘い味がしますね。",
+        "furigana": "このお{茶|ちゃ}は、{少|すこ}し{甘|あま}い{味|あじ}がしますね。",
+        "en": "This tea tastes a little sweet, doesn't it?",
+        "zhHant": "這杯茶喝起來有點甜呢。"
+      },
+      {
+        "ja": "何か変なにおいがしませんか。",
+        "furigana": "{何|なに}か{変|へん}なにおいがしませんか。",
+        "en": "Don't you smell something strange?",
+        "zhHant": "你有沒有聞到什麼奇怪的味道？"
+      }
+    ],
+    "similar": ["n4-g-002", "n4-g-046"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "外で大きな音（　）しました。",
+        "furigana": "{外|そと}で{大|おお}きな{音|おと}（　）しました。",
+        "options": ["を", "が", "に", "で"],
+        "answer": 1,
+        "en": "There was a loud noise outside.",
+        "zhHant": "外面傳來很大的聲音。"
+      },
+      {
+        "kind": "form",
+        "ja": "このスープは、ちょっと変な（　）がします。",
+        "furigana": "このスープは、ちょっと{変|へん}な（　）がします。",
+        "options": ["{色|いろ}", "{形|かたち}", "{声|こえ}", "{味|あじ}"],
+        "answer": 3,
+        "en": "This soup tastes a bit strange.",
+        "zhHant": "這碗湯的味道有點怪。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{歌|うた}を{聞|き}くと、",
+        "pieces": ["{子|こ}どもの", "ころに", "{戻|もど}った", "ような"],
+        "suffix": "{気|き}がします。",
+        "en": "When I hear this song, I feel as if I've gone back to my childhood.",
+        "zhHant": "聽到這首歌，我就覺得好像回到了小時候。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-084",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜まま",
+    "formation": "Vた形 + まま／Vない形 + まま／N + の + まま／この・その + まま",
+    "meaning": { "en": "as it is; (leaving …) unchanged; with … still …", "zhHant": "就那樣…；保持…的狀態" },
+    "explanation": {
+      "en": "まま says that a state stays as it is while something else happens. It most often follows the た-form: 電気をつけたまま寝る means 'sleep with the light still on', and 靴をはいたまま入る means 'go in with your shoes on'. It can also follow a ない-form (何も言わないまま) or a noun with の (昔のまま), and このまま／そのまま mean 'as it is'.",
+      "zhHant": "「まま」表示某個狀態維持不變，同時發生了另一件事。最常接在「た」形後面：「電気をつけたまま寝る」（開著燈睡覺）、「靴をはいたまま入る」（穿著鞋子進去）。也可以接「ない」形（「何も言わないまま」）或「名詞＋の」（「昔のまま」），「このまま／そのまま」則表示『就這樣』『照原樣』。"
+    },
+    "notes": {
+      "en": "まま often hints that the situation is unusual or that something should have been changed (leaving the window open, sleeping with glasses on). Use the た-form, not the dictionary form, for a state that results from an action: ✗ めがねをかけるまま → かけたまま. Don't confuse it with 〜ながら, which joins two actions happening at once; まま keeps a state unchanged, much like Chinese 『…著』 or English 'with … on'.",
+      "zhHant": "「まま」常常暗示這個狀態不太尋常，或本來應該改變卻沒有改變（例如開著窗出門、戴著眼鏡睡著）。表示動作造成的狀態時要用「た」形，不能用辭書形：「めがねをかけるまま」是錯的，要說「かけたまま」。它和同時做兩個動作的「〜ながら」不同，「まま」是讓某個狀態保持不變，意思很接近中文的『…著』（開著燈、穿著鞋）。"
+    },
+    "keys": ["まま"],
+    "examples": [
+      {
+        "ja": "昨日はテレビをつけたまま寝てしまいました。",
+        "furigana": "{昨日|きのう}はテレビをつけたまま{寝|ね}てしまいました。",
+        "en": "Last night I fell asleep with the TV still on.",
+        "zhHant": "昨天我開著電視就睡著了。"
+      },
+      {
+        "ja": "この部屋には、靴をはいたまま入らないでください。",
+        "furigana": "この{部屋|へや}には、{靴|くつ}をはいたまま{入|はい}らないでください。",
+        "en": "Please don't come into this room with your shoes on.",
+        "zhHant": "請不要穿著鞋子進這個房間。"
+      },
+      {
+        "ja": "窓を開けたまま出かけてしまったかもしれません。",
+        "furigana": "{窓|まど}を{開|あ}けたまま{出|で}かけてしまったかもしれません。",
+        "en": "I might have gone out and left the window open.",
+        "zhHant": "我可能開著窗戶就出門了。"
+      },
+      {
+        "ja": "この町は、昔のままですか。",
+        "furigana": "この{町|まち}は、{昔|むかし}のままですか。",
+        "en": "Is this town still the same as it used to be?",
+        "zhHant": "這個小鎮還是和以前一樣嗎？"
+      }
+    ],
+    "similar": ["n5-g-048", "n4-g-057", "n4-g-085"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "帽子を（　）まま、教室に入ってはいけません。",
+        "furigana": "{帽子|ぼうし}を（　）まま、{教室|きょうしつ}に{入|はい}ってはいけません。",
+        "options": ["かぶる", "かぶって", "かぶった", "かぶり"],
+        "answer": 2,
+        "en": "You mustn't come into the classroom with your hat on.",
+        "zhHant": "不可以戴著帽子進教室。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この町は、十年前（　）ままです。",
+        "furigana": "この{町|まち}は、{十年前|じゅうねんまえ}（　）ままです。",
+        "options": ["の", "な", "に", "と"],
+        "answer": 0,
+        "en": "This town is just the same as it was ten years ago.",
+        "zhHant": "這個小鎮和十年前一模一樣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は",
+        "pieces": ["めがねを", "かけた", "まま", "{寝|ね}て"],
+        "suffix": "しまいました。",
+        "en": "My father fell asleep with his glasses still on.",
+        "zhHant": "爸爸戴著眼鏡就睡著了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-085",
+    "level": "N4",
+    "lesson": 12,
+    "pattern": "〜ずに",
+    "formation": "Vない形（〜ない → 〜ずに）（する → せずに）",
+    "meaning": { "en": "without doing (written style of 〜ないで)", "zhHant": "沒有…就…；不…而…" },
+    "explanation": {
+      "en": "ずに means the same as the N5 〜ないで 'without doing A, (do B)', but it sounds a little more formal and is common in writing: 朝ご飯を食べずに出かけました. To make it, take the ない-form, remove ない and add ずに: 食べない → 食べずに, 行かない → 行かずに. The one exception is する, which becomes せずに (勉強せずに).",
+      "zhHant": "「ずに」和 N5 學過的「〜ないで」意思一樣，表示『沒有做A就做B』，但語氣比較正式，常用在書面語中，例如「朝ご飯を食べずに出かけました」。變法是把「ない」形去掉「ない」再加「ずに」：「食べない」→「食べずに」、「行かない」→「行かずに」。唯一的例外是「する」，要變成「せずに」（「勉強せずに」）。"
+    },
+    "notes": {
+      "en": "ずに replaces ないで only in the 'without doing' sense, so it cannot make a request: ✗ 書かずにください → 書かないでください. The classic slip is ✗ しずに; the correct form is せずに. Also keep it apart from 〜なくて, which gives a reason (お金がなくて、困った).",
+      "zhHant": "「ずに」只能代替表示『沒有…就…』的「ないで」，不能用來請求：「書かずにください」是錯的，要說「書かないでください」。最常見的錯誤是說成「しずに」，正確是「せずに」。另外，它和表示原因的「〜なくて」（「お金がなくて、困った」）也不同。"
+    },
+    "keys": ["ずに"],
+    "examples": [
+      {
+        "ja": "今朝は朝ご飯を食べずに家を出ました。",
+        "furigana": "{今朝|けさ}は{朝|あさ}ご{飯|はん}を{食|た}べずに{家|いえ}を{出|で}ました。",
+        "en": "This morning I left home without eating breakfast.",
+        "zhHant": "我今天早上沒吃早餐就出門了。"
+      },
+      {
+        "ja": "辞書を使わずに、この本が読めますか。",
+        "furigana": "{辞書|じしょ}を{使|つか}わずに、この{本|ほん}が{読|よ}めますか。",
+        "en": "Can you read this book without using a dictionary?",
+        "zhHant": "你不查字典就看得懂這本書嗎？"
+      },
+      {
+        "ja": "彼は何も言わずに帰ってしまいました。",
+        "furigana": "{彼|かれ}は{何|なに}も{言|い}わずに{帰|かえ}ってしまいました。",
+        "en": "He went home without saying a word.",
+        "zhHant": "他什麼都沒說就回去了。"
+      },
+      {
+        "ja": "昨日は宿題をせずに寝てしまいました。",
+        "furigana": "{昨日|きのう}は{宿題|しゅくだい}をせずに{寝|ね}てしまいました。",
+        "en": "Last night I went to bed without doing my homework.",
+        "zhHant": "昨天我沒寫作業就睡著了。"
+      }
+    ],
+    "similar": ["n5-g-048", "n4-g-068", "n4-g-084"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "雨が降っていたのに、傘を（　）ずに出かけました。",
+        "furigana": "{雨|あめ}が{降|ふ}っていたのに、{傘|かさ}を（　）ずに{出|で}かけました。",
+        "options": ["{持|も}ち", "{持|も}つ", "{持|も}た", "{持|も}って"],
+        "answer": 2,
+        "en": "It was raining, but I went out without an umbrella.",
+        "zhHant": "明明在下雨，我卻沒帶傘就出門了。"
+      },
+      {
+        "kind": "form",
+        "ja": "連絡（　）ずに、会社を休んではいけません。",
+        "furigana": "{連絡|れんらく}（　）ずに、{会社|かいしゃ}を{休|やす}んではいけません。",
+        "options": ["せ", "し", "さ", "する"],
+        "answer": 0,
+        "en": "You mustn't take a day off work without letting anyone know.",
+        "zhHant": "不可以沒有聯絡就不去上班。"
+      },
+      {
+        "kind": "form",
+        "ja": "ここに名前を書か（　）ください。",
+        "furigana": "ここに{名前|なまえ}を{書|か}か（　）ください。",
+        "options": ["ずに", "なくて", "ないと", "ないで"],
+        "answer": 3,
+        "en": "Please don't write your name here.",
+        "zhHant": "請不要在這裡寫名字。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}はだれにも",
+        "pieces": ["{相談|そうだん}", "せずに", "{会社|かいしゃ}を", "やめて"],
+        "suffix": "しまいました。",
+        "en": "My brother quit his job without talking it over with anyone.",
+        "zhHant": "哥哥沒跟任何人商量就把工作辭了。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "n4-g-057",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜ながら",
+    "formation": "Vます形（ますを取る）+ ながら",
+    "meaning": {
+      "en": "while doing (two actions at once)",
+      "zhHant": "一邊…一邊…"
+    },
+    "explanation": {
+      "en": "ながら attached to the ます-stem says that one person does two things at the same time: 音楽を聞きながら勉強します ('I study while listening to music'). The ながら action is the background one; the main action comes last and carries the tense and politeness. It can also describe two activities carried on over the same period: アルバイトをしながら大学に通っています ('I go to university while working part-time').",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「ながら」，表示同一個人同時做兩件事：「音楽を聞きながら勉強します」（一邊聽音樂一邊讀書）。接「ながら」的是次要、伴隨的動作，主要的動作放在句尾，時態和禮貌程度也由句尾決定。也可以表示在同一段時期裡同時進行兩件事：「アルバイトをしながら大学に通っています」（一邊打工一邊上大學）。"
+    },
+    "notes": {
+      "en": "Both actions must be done by the same person; for 'while my mother was cooking, I …' use 〜間 (母が料理をしている間に…). Chinese 一邊A一邊B treats both verbs equally, but in Japanese the main action is the last one: 歩きながら食べる focuses on eating, 食べながら歩く on walking. The verb before ながら must be an action that lasts, not a one-moment one (✗ 着きながら).",
+      "zhHant": "兩個動作必須是同一個人做的；如果是『媽媽在做菜的時候，我…』，要用「〜間」（「母が料理をしている間に…」）。中文『一邊A一邊B』兩個動詞地位相同，日文則是句尾的動作才是重點：「歩きながら食べる」重點是吃，「食べながら歩く」重點是走。「ながら」前面要用可以持續的動作，不能用瞬間完成的動作（✗「着きながら」）。"
+    },
+    "keys": ["ながら"],
+    "examples": [
+      {
+        "ja": "毎朝、ニュースを見ながら朝ご飯を食べます。",
+        "furigana": "{毎朝|まいあさ}、ニュースを{見|み}ながら{朝|あさ}ご{飯|はん}を{食|た}べます。",
+        "en": "Every morning I eat breakfast while watching the news.",
+        "zhHant": "我每天早上一邊看新聞一邊吃早餐。"
+      },
+      {
+        "ja": "弟は音楽を聞きながら宿題をしています。",
+        "furigana": "{弟|おとうと}は{音楽|おんがく}を{聞|き}きながら{宿題|しゅくだい}をしています。",
+        "en": "My little brother is doing his homework while listening to music.",
+        "zhHant": "弟弟一邊聽音樂一邊寫作業。"
+      },
+      {
+        "ja": "歩きながら電話をしないでください。",
+        "furigana": "{歩|ある}きながら{電話|でんわ}をしないでください。",
+        "en": "Please don't talk on the phone while walking.",
+        "zhHant": "請不要邊走路邊講電話。"
+      },
+      {
+        "ja": "兄はアルバイトをしながら大学に通っています。",
+        "furigana": "{兄|あに}はアルバイトをしながら{大学|だいがく}に{通|かよ}っています。",
+        "en": "My older brother goes to university while working part-time.",
+        "zhHant": "哥哥一邊打工一邊上大學。"
+      }
+    ],
+    "similar": ["n4-g-061", "n5-g-039", "n5-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "父はいつもコーヒーを（　）ながら新聞を読みます。",
+        "furigana": "{父|ちち}はいつもコーヒーを（　）ながら{新聞|しんぶん}を{読|よ}みます。",
+        "options": ["{飲|の}む", "{飲|の}んで", "{飲|の}み", "{飲|の}んだ"],
+        "answer": 2,
+        "en": "My father always reads the newspaper while drinking coffee.",
+        "zhHant": "爸爸總是一邊喝咖啡一邊看報紙。"
+      },
+      {
+        "kind": "form",
+        "ja": "姉は働き（　）、夜は大学で勉強しています。",
+        "furigana": "{姉|あね}は{働|はたら}き（　）、{夜|よる}は{大学|だいがく}で{勉強|べんきょう}しています。",
+        "options": ["ながら", "まで", "あいだ", "ところ"],
+        "answer": 0,
+        "en": "My older sister works, and at night she studies at university.",
+        "zhHant": "姊姊一邊工作，晚上一邊在大學念書。"
+      },
+      {
+        "kind": "form",
+        "ja": "歌を（　）ながら、お皿を洗いました。",
+        "furigana": "{歌|うた}を（　）ながら、お{皿|さら}を{洗|あら}いました。",
+        "options": ["{歌|うた}って", "{歌|うた}う", "{歌|うた}わ", "{歌|うた}い"],
+        "answer": 3,
+        "en": "I washed the dishes while singing.",
+        "zhHant": "我一邊唱歌一邊洗碗。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{毎晩|まいばん}、{好|す}きな",
+        "pieces": ["お{酒|さけ}を", "{飲|の}み", "ながら", "テレビ"],
+        "suffix": "を{見|み}ています。",
+        "en": "Every night my father watches TV while drinking his favorite drink.",
+        "zhHant": "爸爸每天晚上都一邊喝他喜歡的酒，一邊看電視。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-058",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜ところだ",
+    "formation": "V辞書形 + ところだ（直前）／Vている + ところだ（最中）／Vた形 + ところだ（直後）",
+    "meaning": {
+      "en": "be about to / be in the middle of / have just done",
+      "zhHant": "正要…／正在…／剛…完"
+    },
+    "explanation": {
+      "en": "ところ here means a point in an action. Dictionary form + ところです: you are just about to do it (これから出かけるところです). 〜ている + ところです: you are right in the middle of it (今、晩ご飯を作っているところです). た-form + ところです: you have just this moment finished it (今、駅に着いたところです). It is used to explain your situation at that moment, for example on the phone, and ところでした means 'I was just about to …' (今、電話するところでした).",
+      "zhHant": "這裡的「ところ」指的是動作進行中的某個時間點。「辞書形＋ところです」表示正要做（「これから出かけるところです」）；「〜ている＋ところです」表示正在做（「今、晩ご飯を作っているところです」）；「た形＋ところです」表示剛剛做完（「今、駅に着いたところです」）。常用來說明自己此刻的狀況，例如講電話的時候；「ところでした」則表示『那時正要…』（「今、電話するところでした」）。"
+    },
+    "notes": {
+      "en": "Because it points to an exact moment, it goes with words like 今, ちょうど, これから and さっき, not with longer periods: 'I got married last month' is 先月結婚したばかりです, not ✗ 先月結婚したところです. For 'I'm about to leave' use the dictionary form (出かけるところ); 出かけたところ means 'I've just left'. Don't confuse this ところ with ところ meaning 'place' (静かなところ).",
+      "zhHant": "因為指的是精確的時間點，所以常和「今」「ちょうど」「これから」「さっき」一起用，不能用在較長的時間：『上個月剛結婚』要說「先月結婚したばかりです」，不說「先月結婚したところです」。『正要出門』要用辭書形「出かけるところ」，用「出かけたところ」就變成『剛出門』了。另外不要和表示『地方』的「ところ」（「静かなところ」）搞混。"
+    },
+    "keys": ["ところ"],
+    "examples": [
+      {
+        "ja": "これから晩ご飯を食べるところです。一緒にどうですか。",
+        "furigana": "これから{晩|ばん}ご{飯|はん}を{食|た}べるところです。{一緒|いっしょ}にどうですか。",
+        "en": "I'm just about to have dinner. Would you like to join me?",
+        "zhHant": "我正要吃晚餐，要不要一起吃？"
+      },
+      {
+        "ja": "母は今、台所で料理を作っているところです。",
+        "furigana": "{母|はは}は{今|いま}、{台所|だいどころ}で{料理|りょうり}を{作|つく}っているところです。",
+        "en": "My mother is cooking in the kitchen right now.",
+        "zhHant": "媽媽現在正在廚房做菜。"
+      },
+      {
+        "ja": "今、駅に着いたところです。すぐそちらへ行きます。",
+        "furigana": "{今|いま}、{駅|えき}に{着|つ}いたところです。すぐそちらへ{行|い}きます。",
+        "en": "I've just arrived at the station. I'll come over right away.",
+        "zhHant": "我剛到車站，馬上過去。"
+      },
+      {
+        "ja": "あ、田中さん。ちょうど今、電話するところでした。",
+        "furigana": "あ、{田中|たなか}さん。ちょうど{今|いま}、{電話|でんわ}するところでした。",
+        "en": "Oh, Mr. Tanaka. I was just about to call you.",
+        "zhHant": "啊，田中先生，我正要打電話給你呢。"
+      }
+    ],
+    "similar": ["n4-g-059", "n5-g-039", "n5-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「もうお風呂に入りましたか。」「いいえ、これから（　）ところです。」",
+        "furigana": "「もうお{風呂|ふろ}に{入|はい}りましたか。」「いいえ、これから（　）ところです。」",
+        "options": ["{入|はい}った", "{入|はい}る", "{入|はい}っている", "{入|はい}り"],
+        "answer": 1,
+        "en": "\"Have you had your bath yet?\" \"No, I'm just about to.\"",
+        "zhHant": "「你洗過澡了嗎？」「還沒，我正要去洗。」"
+      },
+      {
+        "kind": "form",
+        "ja": "さっき空港に（　）ところです。",
+        "furigana": "さっき{空港|くうこう}に（　）ところです。",
+        "options": ["{着|つ}く", "{着|つ}いている", "{着|つ}き", "{着|つ}いた"],
+        "answer": 3,
+        "en": "I arrived at the airport a moment ago.",
+        "zhHant": "我剛剛才到機場。"
+      },
+      {
+        "kind": "form",
+        "ja": "「田中さんはいますか。」「今、帰った（　）です。」",
+        "furigana": "「{田中|たなか}さんはいますか。」「{今|いま}、{帰|かえ}った（　）です。」",
+        "options": ["ところ", "こと", "もの", "とき"],
+        "answer": 0,
+        "en": "\"Is Mr. Tanaka here?\" \"He's just gone home.\"",
+        "zhHant": "「田中先生在嗎？」「他剛剛回去了。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今|いま}、{明日|あした}の",
+        "pieces": ["{会議|かいぎ}の", "{準備|じゅんび}を", "して", "いる"],
+        "suffix": "ところです。",
+        "en": "I'm in the middle of preparing for tomorrow's meeting.",
+        "zhHant": "我現在正在準備明天的會議。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-059",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜たばかり",
+    "formation": "Vた形 + ばかりだ／Vた形 + ばかりの + N",
+    "meaning": {
+      "en": "have just done (it feels recent)",
+      "zhHant": "剛…不久；才剛…"
+    },
+    "explanation": {
+      "en": "た-form + ばかりです says that something happened only a short time ago, in the speaker's feeling: 先月日本に来たばかりです ('I only came to Japan last month'). The real time can be minutes or months, as long as it feels recent to the speaker. It often explains a situation (来たばかりなので、まだよくわかりません) and appears before a noun as ばかりの (買ったばかりの靴).",
+      "zhHant": "「た形＋ばかりです」表示在說話者的感覺上，事情發生還沒多久：「先月日本に来たばかりです」（我上個月才剛來日本）。實際經過的時間可以是幾分鐘，也可以是幾個月，只要說話者覺得是最近就行。常用來說明某種狀況（「来たばかりなので、まだよくわかりません」），修飾名詞時用「ばかりの」（「買ったばかりの靴」）。"
+    },
+    "notes": {
+      "en": "Compare 〜たところ: たところ marks the moment right after an action (今、着いたところです), while たばかり is about how recent it feels, so it also works with longer periods (先月結婚したばかりです; ✗ 先月結婚したところです). Don't confuse it with ばかり 'nothing but' after a noun or て-form (ゲームばかりしている), which comes in lesson 13. English 'just' and Chinese 剛 cover both たところ and たばかり, so check the time word: with 先週, 先月 or 去年, use たばかり.",
+      "zhHant": "請和「〜たところ」比較：「たところ」指動作剛結束的那個時間點（「今、着いたところです」），「たばかり」則是說話者覺得時間還很近，所以也能用在比較長的時間（「先月結婚したばかりです」，不說「先月結婚したところです」）。不要和接在名詞或「て」形後面、表示『淨是、光是』的「ばかり」（「ゲームばかりしている」）搞混，那個用法在第13課學。中文的『剛』兩種情況都能用，所以要看時間詞：有「先週」「先月」「去年」時，用「たばかり」。"
+    },
+    "keys": ["たばかり", "だばかり"],
+    "examples": [
+      {
+        "ja": "先月日本に来たばかりなので、まだ日本語が上手じゃありません。",
+        "furigana": "{先月|せんげつ}{日本|にほん}に{来|き}たばかりなので、まだ{日本語|にほんご}が{上手|じょうず}じゃありません。",
+        "en": "I only came to Japan last month, so my Japanese isn't good yet.",
+        "zhHant": "我上個月才剛來日本，所以日語還不太好。"
+      },
+      {
+        "ja": "この靴は昨日買ったばかりです。",
+        "furigana": "この{靴|くつ}は{昨日|きのう}{買|か}ったばかりです。",
+        "en": "I bought these shoes just yesterday.",
+        "zhHant": "這雙鞋是昨天才買的。"
+      },
+      {
+        "ja": "さっき食べたばかりなのに、もうおなかがすきました。",
+        "furigana": "さっき{食|た}べたばかりなのに、もうおなかがすきました。",
+        "en": "I only just ate, but I'm already hungry.",
+        "zhHant": "剛剛才吃過，肚子就已經餓了。"
+      },
+      {
+        "ja": "生まれたばかりの赤ちゃんは、とても小さいですね。",
+        "furigana": "{生|う}まれたばかりの{赤|あか}ちゃんは、とても{小|ちい}さいですね。",
+        "en": "Newborn babies are so tiny, aren't they?",
+        "zhHant": "剛出生的嬰兒好小喔。"
+      }
+    ],
+    "similar": ["n4-g-058", "n4-g-087", "n5-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この本は友達に（　）ばかりなので、まだ読んでいません。",
+        "furigana": "この{本|ほん}は{友達|ともだち}に（　）ばかりなので、まだ{読|よ}んでいません。",
+        "options": ["{借|か}りる", "{借|か}りて", "{借|か}りた", "{借|か}り"],
+        "answer": 2,
+        "en": "I just borrowed this book from a friend, so I haven't read it yet.",
+        "zhHant": "這本書是剛跟朋友借的，所以還沒看。"
+      },
+      {
+        "kind": "form",
+        "ja": "先週引っ越した（　）なので、まだ近所の店がよくわかりません。",
+        "furigana": "{先週|せんしゅう}{引|ひ}っ{越|こ}した（　）なので、まだ{近所|きんじょ}の{店|みせ}がよくわかりません。",
+        "options": ["ところ", "ばかり", "こと", "ため"],
+        "answer": 1,
+        "en": "I only moved last week, so I don't know the local shops well yet.",
+        "zhHant": "我上星期才剛搬家，所以對附近的店還不太熟。"
+      },
+      {
+        "kind": "particle",
+        "ja": "これは先月買ったばかり（　）パソコンです。",
+        "furigana": "これは{先月|せんげつ}{買|か}ったばかり（　）パソコンです。",
+        "options": ["な", "に", "の", "を"],
+        "answer": 2,
+        "en": "This is a computer I bought just last month.",
+        "zhHant": "這是上個月才剛買的電腦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}に",
+        "pieces": ["{来|き}た", "ばかり", "の", "ころ"],
+        "suffix": "は、{毎日|まいにち}{大変|たいへん}でした。",
+        "en": "When I had just come to Japan, every day was tough.",
+        "zhHant": "剛來日本的時候，每天都很辛苦。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-060",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜までに",
+    "formation": "N（時間）／V辞書形 + までに",
+    "meaning": {
+      "en": "by (a deadline)",
+      "zhHant": "在…之前（期限）"
+    },
+    "explanation": {
+      "en": "までに marks a deadline: the action must happen at some point before that time: 金曜日までにレポートを出してください ('Please hand in the report by Friday'). It follows time nouns and verbs in the dictionary form (みんなが来るまでに 'by the time everyone comes'). The verb after it is a one-time action that gets completed, such as 出す, 返す, 帰る or 終わる.",
+      "zhHant": "「までに」表示期限，動作要在那個時間之前的某個時候完成：「金曜日までにレポートを出してください」（請在星期五之前交報告）。前面接時間名詞或動詞辭書形（「みんなが来るまでに」：在大家來之前）。後面的動詞是一次就完成的動作，例如「出す」「返す」「帰る」「終わる」。"
+    },
+    "notes": {
+      "en": "まで without に means 'until' and goes with an action or state that continues up to that point: 5時まで働きます 'I work until five' vs 5時までに帰ります 'I'll be home by five'. English speakers mix them because 'until' and 'by' feel close; Chinese 到…為止 matches まで and 在…之前 matches までに. To ask about a deadline, say いつまでに…?",
+      "zhHant": "不加「に」的「まで」是『到…為止』，後面接一直持續到那個時間的動作或狀態：「5時まで働きます」（工作到五點），「5時までに帰ります」（五點之前回家）。中文的『到…為止』對應「まで」，『在…之前』對應「までに」，可以用這個方法分辨。問期限時說「いつまでに…？」。"
+    },
+    "keys": ["までに"],
+    "examples": [
+      {
+        "ja": "このレポートは金曜日までに出してください。",
+        "furigana": "このレポートは{金曜日|きんようび}までに{出|だ}してください。",
+        "en": "Please hand in this report by Friday.",
+        "zhHant": "這份報告請在星期五之前交。"
+      },
+      {
+        "ja": "今日は八時までに家に帰らなければなりません。",
+        "furigana": "{今日|きょう}は{八時|はちじ}までに{家|いえ}に{帰|かえ}らなければなりません。",
+        "en": "I have to be home by eight today.",
+        "zhHant": "我今天八點以前必須回到家。"
+      },
+      {
+        "ja": "みんなが来るまでに、部屋を片付けておきます。",
+        "furigana": "みんなが{来|く}るまでに、{部屋|へや}を{片付|かたづ}けておきます。",
+        "en": "I'll tidy up the room before everyone arrives.",
+        "zhHant": "我會在大家來之前先把房間整理好。"
+      },
+      {
+        "ja": "この本はいつまでに返せばいいですか。",
+        "furigana": "この{本|ほん}はいつまでに{返|かえ}せばいいですか。",
+        "en": "By when should I return this book?",
+        "zhHant": "這本書要在什麼時候之前還呢？"
+      }
+    ],
+    "similar": ["n5-g-021", "n5-g-054", "n4-g-061"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "来週の水曜日（　）宿題を出してください。",
+        "furigana": "{来週|らいしゅう}の{水曜日|すいようび}（　）{宿題|しゅくだい}を{出|だ}してください。",
+        "options": ["まで", "までに", "ので", "しか"],
+        "answer": 1,
+        "en": "Please hand in your homework by next Wednesday.",
+        "zhHant": "請在下星期三之前交作業。"
+      },
+      {
+        "kind": "particle",
+        "ja": "毎日、夜十時（　）勉強しています。",
+        "furigana": "{毎日|まいにち}、{夜|よる}{十時|じゅうじ}（　）{勉強|べんきょう}しています。",
+        "options": ["までに", "しか", "へ", "まで"],
+        "answer": 3,
+        "en": "Every day I study until ten at night.",
+        "zhHant": "我每天都讀書讀到晚上十點。"
+      },
+      {
+        "kind": "form",
+        "ja": "電車が（　）までに、駅に着かなければなりません。",
+        "furigana": "{電車|でんしゃ}が（　）までに、{駅|えき}に{着|つ}かなければなりません。",
+        "options": ["{出|で}た", "{出|で}る", "{出|で}て", "{出|で}ます"],
+        "answer": 1,
+        "en": "I have to get to the station before the train leaves.",
+        "zhHant": "我必須在電車開走之前到車站。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{六時|ろくじ}",
+        "pieces": ["までに", "{駅|えき}の", "{前|まえ}に", "{来|き}て"],
+        "suffix": "ください。",
+        "en": "Please come to the front of the station by six.",
+        "zhHant": "請在六點之前到車站前面。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-061",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜間／〜間に",
+    "formation": "Vている・V辞書形／い形容詞／な形容詞 + な／N + の + 間（は）・間に",
+    "meaning": {
+      "en": "during the whole time … / at some point while …",
+      "zhHant": "在…的期間一直…／在…的期間（做了某事）"
+    },
+    "explanation": {
+      "en": "間 (あいだ) marks a stretch of time. 〜間 (often 〜間は or 〜間、) means something goes on for the whole period: 夏休みの間、ずっと国に帰っていました ('I was back home for the whole summer vacation'). 〜間に means something happens once, at some point within the period: 母が寝ている間に、ケーキを作りました ('I made a cake while my mother was asleep'). Verbs before 間 are usually in the 〜ている form, nouns take の and な-adjectives take な.",
+      "zhHant": "「間」（唸作「あいだ」）表示一段時間。「〜間」（常說成「〜間は」「〜間、」）表示在整段期間裡一直持續某個狀態或動作：「夏休みの間、ずっと国に帰っていました」（整個暑假都回國了）。「〜間に」表示在那段期間中的某個時候發生了一次某件事：「母が寝ている間に、ケーキを作りました」（趁媽媽睡覺的時候做了蛋糕）。動詞多用「〜ている」形，名詞加「の」，「な」形容詞加「な」。"
+    },
+    "notes": {
+      "en": "Check the main verb: a continuing action or state (〜ていました, ずっと…) goes with 間, a one-time action (〜ました) with 間に. Unlike ながら, 間 can have two different subjects (子どもが寝ている間に、私は洗濯をしました). Chinese 在…的時候 and English 'while' cover both, so remember the に.",
+      "zhHant": "看句尾的動詞來決定：持續的動作或狀態（「〜ていました」「ずっと…」）用「間」，一次完成的動作（「〜ました」）用「間に」。和「ながら」不同，「間」前後的主語可以不同（「子どもが寝ている間に、私は洗濯をしました」）。中文的『在…的時候』兩種都能用，所以要特別注意有沒有「に」。"
+    },
+    "keys": ["間に", "間は", "間、"],
+    "examples": [
+      {
+        "ja": "夏休みの間、ずっと国に帰っていました。",
+        "furigana": "{夏休|なつやす}みの{間|あいだ}、ずっと{国|くに}に{帰|かえ}っていました。",
+        "en": "I was back in my home country for the whole summer vacation.",
+        "zhHant": "整個暑假我都回國了。"
+      },
+      {
+        "ja": "母が寝ている間に、部屋を片付けました。",
+        "furigana": "{母|はは}が{寝|ね}ている{間|あいだ}に、{部屋|へや}を{片付|かたづ}けました。",
+        "en": "I tidied the room while my mother was asleep.",
+        "zhHant": "我趁媽媽睡覺的時候整理了房間。"
+      },
+      {
+        "ja": "留守の間に、誰か来ましたか。",
+        "furigana": "{留守|るす}の{間|あいだ}に、{誰|だれ}か{来|き}ましたか。",
+        "en": "Did anyone come while I was out?",
+        "zhHant": "我不在家的時候，有人來過嗎？"
+      },
+      {
+        "ja": "電車に乗っている間は、いつも本を読んでいます。",
+        "furigana": "{電車|でんしゃ}に{乗|の}っている{間|あいだ}は、いつも{本|ほん}を{読|よ}んでいます。",
+        "en": "I always read a book while I'm on the train.",
+        "zhHant": "搭電車的時候，我總是在看書。"
+      }
+    ],
+    "similar": ["n4-g-057", "n4-g-060", "n5-g-065"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "子どもが寝ている（　）、洗濯をしました。",
+        "furigana": "{子|こ}どもが{寝|ね}ている（　）、{洗濯|せんたく}をしました。",
+        "options": ["ながら", "{間|あいだ}に", "までに", "ばかり"],
+        "answer": 1,
+        "en": "I did the laundry while my child was sleeping.",
+        "zhHant": "我趁孩子睡覺的時候洗了衣服。"
+      },
+      {
+        "kind": "form",
+        "ja": "冬休みの（　）、ずっとアルバイトをしていました。",
+        "furigana": "{冬休|ふゆやす}みの（　）、ずっとアルバイトをしていました。",
+        "options": ["{間|あいだ}に", "までに", "{間|あいだ}", "ながら"],
+        "answer": 2,
+        "en": "I worked part-time throughout the winter vacation.",
+        "zhHant": "整個寒假我都在打工。"
+      },
+      {
+        "kind": "particle",
+        "ja": "会議（　）間は、電話に出られません。",
+        "furigana": "{会議|かいぎ}（　）{間|あいだ}は、{電話|でんわ}に{出|で}られません。",
+        "options": ["な", "の", "に", "で"],
+        "answer": 1,
+        "en": "I can't answer the phone during the meeting.",
+        "zhHant": "開會期間我沒辦法接電話。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}に",
+        "pieces": ["いる", "{間|あいだ}に", "{富士山|ふじさん}に", "{登|のぼ}って"],
+        "suffix": "みたいです。",
+        "en": "I'd like to climb Mt. Fuji while I'm in Japan.",
+        "zhHant": "我想趁在日本的時候爬一次富士山。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-062",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜はじめる／〜おわる／〜つづける",
+    "formation": "Vます形（ますを取る）+ 始める／終わる／続ける",
+    "meaning": {
+      "en": "start / finish / continue doing",
+      "zhHant": "開始…／…完／繼續…"
+    },
+    "explanation": {
+      "en": "Attach 始める (はじめる), 終わる (おわる) or 続ける (つづける) to the ます-stem to show the stage of an action: 読み始める 'start reading', 読み終わる 'finish reading', 読み続ける 'keep reading'. The new verb conjugates like its last part: 書き始めました, 食べ終わったら, 降り続けています. Use them with actions that take some time.",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「始める」（「はじめる」）、「終わる」（「おわる」）或「続ける」（「つづける」），表示動作進行到哪個階段：「読み始める」（開始讀）、「読み終わる」（讀完）、「読み続ける」（繼續讀）。組合後的動詞照最後一個動詞變化：「書き始めました」「食べ終わったら」「降り続けています」。用在需要一段時間的動作上。"
+    },
+    "notes": {
+      "en": "Chinese 開始 comes before the verb, but in Japanese 始める follows the stem: 雨が降り始めました (✗ 降る始めました, ✗ 降って始めました). 終わる means completing something that has an end, like reading a book or eating a meal; to quit a habit use やめる (たばこをやめる), and for rain stopping say 雨がやむ, not ✗ 降り終わる. On their own, 始める and 始まる are different verbs: 仕事を始める (transitive) vs 授業が始まる (intransitive).",
+      "zhHant": "中文的『開始』放在動詞前面（開始下雨），日文的「始める」則接在「ます」形語幹後面：「雨が降り始めました」（✗「降る始めました」、✗「降って始めました」）。「終わる」表示把有終點的事做完，例如看完一本書、吃完一餐；戒掉習慣要用「やめる」（「たばこをやめる」），雨停了要說「雨がやむ」，不說「降り終わる」。單獨使用時，他動詞「始める」和自動詞「始まる」不同：「仕事を始める」、「授業が始まる」。"
+    },
+    "keys": ["始め", "終わ", "続け"],
+    "examples": [
+      {
+        "ja": "三年前に日本語を勉強し始めました。",
+        "furigana": "{三年前|さんねんまえ}に{日本語|にほんご}を{勉強|べんきょう}し{始|はじ}めました。",
+        "en": "I started studying Japanese three years ago.",
+        "zhHant": "我三年前開始學日語。"
+      },
+      {
+        "ja": "その本はもう読み終わりましたか。",
+        "furigana": "その{本|ほん}はもう{読|よ}み{終|お}わりましたか。",
+        "en": "Have you finished reading that book yet?",
+        "zhHant": "那本書你已經看完了嗎？"
+      },
+      {
+        "ja": "昨日の夜から、ずっと雨が降り続けています。",
+        "furigana": "{昨日|きのう}の{夜|よる}から、ずっと{雨|あめ}が{降|ふ}り{続|つづ}けています。",
+        "en": "It has been raining nonstop since last night.",
+        "zhHant": "從昨天晚上開始，雨就一直下個不停。"
+      },
+      {
+        "ja": "この町に住み始めてから、もう十年になります。",
+        "furigana": "この{町|まち}に{住|す}み{始|はじ}めてから、もう{十年|じゅうねん}になります。",
+        "en": "It's been ten years since I started living in this town.",
+        "zhHant": "我住在這個小鎮已經十年了。"
+      }
+    ],
+    "similar": ["n4-g-063", "n5-g-070", "n4-g-032"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "六時に晩ご飯を（　）始めました。",
+        "furigana": "{六時|ろくじ}に{晩|ばん}ご{飯|はん}を（　）{始|はじ}めました。",
+        "options": ["{作|つく}る", "{作|つく}って", "{作|つく}った", "{作|つく}り"],
+        "answer": 3,
+        "en": "I started making dinner at six.",
+        "zhHant": "我六點開始做晚餐。"
+      },
+      {
+        "kind": "form",
+        "ja": "この本はおもしろくて、一日で読み（　）。",
+        "furigana": "この{本|ほん}はおもしろくて、{一日|いちにち}で{読|よ}み（　）。",
+        "options": ["{続|つづ}けました", "{終|お}わりました", "{始|はじ}めました", "{出|だ}しました"],
+        "answer": 1,
+        "en": "This book was so interesting that I finished it in one day.",
+        "zhHant": "這本書很有趣，我一天就看完了。"
+      },
+      {
+        "kind": "form",
+        "ja": "医者に止められましたが、父はたばこを（　）います。",
+        "furigana": "{医者|いしゃ}に{止|と}められましたが、{父|ちち}はたばこを（　）います。",
+        "options": ["{吸|す}って{続|つづ}けて", "{吸|す}う{続|つづ}けて", "{吸|す}い{続|つづ}けて", "{吸|す}い{続|つづ}いて"],
+        "answer": 2,
+        "en": "The doctor told him to stop, but my father keeps on smoking.",
+        "zhHant": "雖然醫生叫他戒菸，爸爸還是一直在抽菸。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}が",
+        "pieces": ["{降|ふ}り", "{始|はじ}めた", "ので", "{急|いそ}いで"],
+        "suffix": "{帰|かえ}りました。",
+        "en": "It started to rain, so I hurried home.",
+        "zhHant": "開始下雨了，所以我趕快回家。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-063",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜出す",
+    "formation": "Vます形（ますを取る）+ 出す",
+    "meaning": {
+      "en": "suddenly start doing; burst out …",
+      "zhHant": "突然…起來；開始…"
+    },
+    "explanation": {
+      "en": "出す (だす) after the ます-stem means that an action or event starts suddenly or unexpectedly: 急に雨が降り出しました ('It suddenly started to rain'), 赤ちゃんが泣き出しました ('The baby burst out crying'). It conjugates like the Group 1 verb 出す (降り出した, 笑い出して) and is common with verbs such as 降る, 泣く, 笑う, 怒る, 走る and 歌う.",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「出す」（唸作「だす」），表示動作或現象突然、出乎意料地開始：「急に雨が降り出しました」（突然下起雨來了）、「赤ちゃんが泣き出しました」（嬰兒突然哭了起來）。照第Ⅰ類動詞「出す」變化（「降り出した」「笑い出して」），常和「降る」「泣く」「笑う」「怒る」「走る」「歌う」等動詞一起用。"
+    },
+    "notes": {
+      "en": "〜始める is neutral and fine for planned starts, but 出す stresses suddenness and surprise, so it doesn't suit your own deliberate decisions: ✗ 来月からピアノを習い出します → 習い始めます. It is also unnatural in requests and invitations (✗ 読み出してください). Chinese …起來 (哭起來, 笑起來) is a close match.",
+      "zhHant": "「〜始める」語氣中性，也能用在計畫好的開始；「出す」則強調突然、意外，所以不能用在自己刻意決定要做的事：✗「来月からピアノを習い出します」→「習い始めます」。也不用在請求或邀約（✗「読み出してください」）。中文的『…起來』（哭起來、笑起來）和它很接近。"
+    },
+    "keys": ["出し", "出す"],
+    "examples": [
+      {
+        "ja": "急に雨が降り出しました。",
+        "furigana": "{急|きゅう}に{雨|あめ}が{降|ふ}り{出|だ}しました。",
+        "en": "It suddenly started to rain.",
+        "zhHant": "突然下起雨來了。"
+      },
+      {
+        "ja": "その話を聞いて、みんな笑い出しました。",
+        "furigana": "その{話|はなし}を{聞|き}いて、みんな{笑|わら}い{出|だ}しました。",
+        "en": "Hearing that story, everyone burst out laughing.",
+        "zhHant": "聽了那件事，大家都笑了起來。"
+      },
+      {
+        "ja": "父は急に怒り出して、部屋を出ていきました。",
+        "furigana": "{父|ちち}は{急|きゅう}に{怒|おこ}り{出|だ}して、{部屋|へや}を{出|で}ていきました。",
+        "en": "My father suddenly got angry and walked out of the room.",
+        "zhHant": "爸爸突然生起氣來，走出了房間。"
+      },
+      {
+        "ja": "どうして急に歌い出したんですか。",
+        "furigana": "どうして{急|きゅう}に{歌|うた}い{出|だ}したんですか。",
+        "en": "Why did you suddenly start singing?",
+        "zhHant": "你為什麼突然唱起歌來？"
+      }
+    ],
+    "similar": ["n4-g-062"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "空が急に暗くなって、雨が（　）出しました。",
+        "furigana": "{空|そら}が{急|きゅう}に{暗|くら}くなって、{雨|あめ}が（　）{出|だ}しました。",
+        "options": ["{降|ふ}り", "{降|ふ}る", "{降|ふ}って", "{降|ふ}った"],
+        "answer": 0,
+        "en": "The sky suddenly got dark and it started to rain.",
+        "zhHant": "天空突然暗了下來，開始下起雨來。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもはお母さんの顔を見ると、急に（　）。",
+        "furigana": "{子|こ}どもはお{母|かあ}さんの{顔|かお}を{見|み}ると、{急|きゅう}に（　）。",
+        "options": ["{泣|な}いて{出|だ}しました", "{泣|な}く{出|だ}しました", "{泣|な}き{出|だ}しました", "{泣|な}き{出|で}ました"],
+        "answer": 2,
+        "en": "As soon as the child saw its mother's face, it burst out crying.",
+        "zhHant": "孩子一看到媽媽的臉，就突然哭了起來。"
+      },
+      {
+        "kind": "form",
+        "ja": "来月から、ピアノを（　）つもりです。",
+        "furigana": "{来月|らいげつ}から、ピアノを（　）つもりです。",
+        "options": ["{習|なら}い{出|だ}す", "{習|なら}い{続|つづ}けた", "{習|なら}い{終|お}わる", "{習|なら}い{始|はじ}める"],
+        "answer": 3,
+        "en": "I plan to start learning the piano next month.",
+        "zhHant": "我打算從下個月開始學鋼琴。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "ベルが{鳴|な}ると、",
+        "pieces": ["{教室|きょうしつ}に", "いた", "{子|こ}どもたちが", "{騒|さわ}ぎ"],
+        "suffix": "{出|だ}しました。",
+        "en": "When the bell rang, the children in the classroom suddenly got noisy.",
+        "zhHant": "鈴聲一響，教室裡的孩子們就吵鬧了起來。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-064",
+    "level": "N4",
+    "lesson": 9,
+    "pattern": "〜とき（辞書形・た形）",
+    "formation": "V辞書形 + とき（その動作の前）／Vた形 + とき（その動作の後）",
+    "meaning": {
+      "en": "when …: the tense before とき shows which happens first",
+      "zhHant": "…的時候：「とき」前面的時態表示動作的先後"
+    },
+    "explanation": {
+      "en": "Before とき, the verb's tense shows order, not past or present. Dictionary form + とき: the main action happens before the とき action is completed (日本へ行くとき、空港でお土産を買いました = I bought souvenirs at the airport on my way to Japan). た-form + とき: the main action happens after the とき action is completed (日本へ行ったとき、着物を買いました = I bought a kimono in Japan, after getting there). The tense of the whole sentence is shown only by the last verb.",
+      "zhHant": "「とき」前面動詞的時態，表示的不是過去或現在，而是動作的先後順序。「辞書形＋とき」：主要動作發生在「とき」的動作完成之前（「日本へ行くとき、空港でお土産を買いました」＝去日本的途中，在機場買了伴手禮）。「た形＋とき」：主要動作發生在「とき」的動作完成之後（「日本へ行ったとき、着物を買いました」＝到了日本以後買了和服）。整句的時態只看最後一個動詞。"
+    },
+    "notes": {
+      "en": "This is a classic trap for English and Chinese speakers, who read 行くとき as 'present' and 行ったとき as 'past'. Everyday pairs make it clear: 寝るとき「おやすみなさい」と言います (before going to bed) but 家に帰ったとき「ただいま」と言います (after getting home); 食べるとき「いただきます」, 食べたとき「ごちそうさま」. With states such as いる, ある and adjectives (子どものとき, 暇なとき) there is no order to show, so simply use the meaning you want.",
+      "zhHant": "這是英語和中文母語者最容易犯的錯，常把「行くとき」當成現在式、「行ったとき」當成過去式。用日常生活的例子比較好記：睡覺前說「おやすみなさい」，所以是「寝るとき」；回到家才說「ただいま」，所以是「家に帰ったとき」；吃飯前說「いただきます」用「食べるとき」，吃完說「ごちそうさま」用「食べたとき」。「いる」「ある」或形容詞等表示狀態的詞（「子どものとき」「暇なとき」）沒有先後的問題，照意思使用即可。"
+    },
+    "keys": ["[うくぐすつぬぶむる]とき", "[ただ]とき"],
+    "examples": [
+      {
+        "ja": "日本へ行くとき、空港でお土産を買いました。",
+        "furigana": "{日本|にほん}へ{行|い}くとき、{空港|くうこう}でお{土産|みやげ}を{買|か}いました。",
+        "en": "On my way to Japan, I bought souvenirs at the airport.",
+        "zhHant": "去日本的時候，我在機場買了伴手禮。"
+      },
+      {
+        "ja": "日本へ行ったとき、きれいな着物を買いました。",
+        "furigana": "{日本|にほん}へ{行|い}ったとき、きれいな{着物|きもの}を{買|か}いました。",
+        "en": "When I went to Japan, I bought a beautiful kimono there.",
+        "zhHant": "我去日本的時候，在那裡買了一件漂亮的和服。"
+      },
+      {
+        "ja": "出かけるとき、かぎをかけましたか。",
+        "furigana": "{出|で}かけるとき、かぎをかけましたか。",
+        "en": "Did you lock the door when you left?",
+        "zhHant": "你出門的時候有鎖門嗎？"
+      },
+      {
+        "ja": "うちに帰ったとき、「ただいま」と言います。",
+        "furigana": "うちに{帰|かえ}ったとき、「ただいま」と{言|い}います。",
+        "en": "When you get home, you say \"Tadaima\" (I'm home).",
+        "zhHant": "回到家的時候要說「我回來了」。"
+      }
+    ],
+    "similar": ["n5-g-065", "n4-g-017", "n4-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎晩、（　）とき、家族に「おやすみなさい」と言います。",
+        "furigana": "{毎晩|まいばん}、（　）とき、{家族|かぞく}に「おやすみなさい」と{言|い}います。",
+        "options": ["{寝|ね}た", "{寝|ね}る", "{寝|ね}て", "{寝|ね}ます"],
+        "answer": 1,
+        "en": "Every night, when I go to bed, I say \"Good night\" to my family.",
+        "zhHant": "每天晚上睡覺前，我都會跟家人說「晚安」。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本に（　）とき、空港まで友達が迎えに来てくれました。",
+        "furigana": "{日本|にほん}に（　）とき、{空港|くうこう}まで{友達|ともだち}が{迎|むか}えに{来|き}てくれました。",
+        "options": ["{来|く}る", "{来|き}て", "{来|き}ます", "{来|き}た"],
+        "answer": 3,
+        "en": "When I arrived in Japan, a friend came to the airport to pick me up.",
+        "zhHant": "我來日本的時候，朋友到機場來接我。"
+      },
+      {
+        "kind": "form",
+        "ja": "ご飯を（　）とき、「ごちそうさまでした」と言います。",
+        "furigana": "ご{飯|はん}を（　）とき、「ごちそうさまでした」と{言|い}います。",
+        "options": ["{食|た}べた", "{食|た}べる", "{食|た}べて", "{食|た}べ"],
+        "answer": 0,
+        "en": "When you have finished eating, you say \"Gochisousama deshita\" (thank you for the meal).",
+        "zhHant": "吃完飯的時候要說「謝謝招待」。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}へ",
+        "pieces": ["{来|く}る", "とき", "{飛行機|ひこうき}の", "{中|なか}で"],
+        "suffix": "この{本|ほん}を{読|よ}みました。",
+        "en": "On my way to Japan, I read this book on the plane.",
+        "zhHant": "來日本的時候，我在飛機上看了這本書。"
+      }
+    ]
+  }
+]

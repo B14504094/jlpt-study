@@ -1,0 +1,848 @@
+[
+  {
+    "id": "n4-v-0181",
+    "word": "光る",
+    "reading": "ひかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to shine",
+      "to glitter",
+      "to be bright"
+    ],
+    "hint": "to shine, to glitter"
+  },
+  {
+    "id": "n4-v-0182",
+    "word": "夫",
+    "reading": "おっと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "husband"
+    ],
+    "hint": "husband"
+  },
+  {
+    "id": "n4-v-0183",
+    "word": "雲",
+    "reading": "くも",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cloud"
+    ],
+    "hint": "cloud"
+  },
+  {
+    "id": "n4-v-0184",
+    "word": "坂",
+    "reading": "さか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slope",
+      "incline",
+      "hill"
+    ],
+    "hint": "slope, hill"
+  },
+  {
+    "id": "n4-v-0185",
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "airfield",
+      "airport",
+      "aerodrome"
+    ],
+    "hint": "airport"
+  },
+  {
+    "id": "n4-v-0186",
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "judo"
+    ],
+    "hint": "judo"
+  },
+  {
+    "id": "n4-v-0187",
+    "word": "決して",
+    "reading": "けっして",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) ever",
+      "(not) by any means",
+      "(not) in the least"
+    ],
+    "hint": "never"
+  },
+  {
+    "id": "n4-v-0188",
+    "word": "事務所",
+    "reading": "じむしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "office"
+    ],
+    "hint": "office"
+  },
+  {
+    "id": "n4-v-0189",
+    "word": "連絡",
+    "reading": "れんらく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "contacting",
+      "(making) contact",
+      "getting in touch"
+    ],
+    "hint": "communication, contact, connection"
+  },
+  {
+    "id": "n4-v-0190",
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "primary school",
+      "elementary school",
+      "grade school"
+    ],
+    "hint": "elementary school"
+  },
+  {
+    "id": "n4-v-0191",
+    "word": "客",
+    "reading": "きゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "guest",
+      "visitor",
+      "customer",
+      "client"
+    ],
+    "hint": "guest, customer"
+  },
+  {
+    "id": "n4-v-0192",
+    "word": "昔",
+    "reading": "むかし",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "the old days",
+      "the past",
+      "former times"
+    ],
+    "hint": "old days; past"
+  },
+  {
+    "id": "n4-v-0193",
+    "word": "美しい",
+    "reading": "うつくしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "beautiful",
+      "pretty",
+      "lovely"
+    ],
+    "hint": "beautiful, lovely"
+  },
+  {
+    "id": "n4-v-0194",
+    "word": "捨てる",
+    "reading": "すてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to throw away",
+      "to cast away",
+      "to dump"
+    ],
+    "hint": "throw away (trash), dump, discard"
+  },
+  {
+    "id": "n4-v-0195",
+    "word": "なさる",
+    "reading": "なさる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to do"
+    ],
+    "hint": "-- honorific expression for する --"
+  },
+  {
+    "id": "n4-v-0196",
+    "word": "こと",
+    "reading": "こと",
+    "alt": [
+      "事"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thing",
+      "matter"
+    ],
+    "hint": "thing(s), matter(s), fact"
+  },
+  {
+    "id": "n4-v-0197",
+    "word": "どんどん",
+    "reading": "どんどん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "rapidly",
+      "quickly",
+      "steadily"
+    ],
+    "hint": "quickly and steadily; at a rapid pace"
+  },
+  {
+    "id": "n4-v-0198",
+    "word": "試合",
+    "reading": "しあい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "match",
+      "game",
+      "bout"
+    ],
+    "hint": "match, game, competition"
+  },
+  {
+    "id": "n4-v-0199",
+    "word": "適当",
+    "reading": "てきとう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "suitable",
+      "proper",
+      "appropriate"
+    ],
+    "hint": "fitness, suitability"
+  },
+  {
+    "id": "n4-v-0200",
+    "word": "素晴らしい",
+    "reading": "すばらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "wonderful",
+      "splendid",
+      "magnificent"
+    ],
+    "hint": "wonderful; terrific"
+  },
+  {
+    "id": "n4-v-0201",
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "art museum",
+      "art gallery"
+    ],
+    "hint": "art gallery, art museum"
+  },
+  {
+    "id": "n4-v-0202",
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grammar"
+    ],
+    "hint": "grammar"
+  },
+  {
+    "id": "n4-v-0203",
+    "word": "終わり",
+    "reading": "おわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "end",
+      "ending",
+      "close",
+      "end of (one's) life"
+    ],
+    "hint": "end"
+  },
+  {
+    "id": "n4-v-0204",
+    "word": "壁",
+    "reading": "かべ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wall",
+      "partition"
+    ],
+    "hint": "wall"
+  },
+  {
+    "id": "n4-v-0205",
+    "word": "一度",
+    "reading": "いちど",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "once",
+      "one time",
+      "on one occasion"
+    ],
+    "hint": "once, one time"
+  },
+  {
+    "id": "n4-v-0206",
+    "word": "お礼",
+    "reading": "おれい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thanks",
+      "gratitude",
+      "bow"
+    ],
+    "hint": "expression of gratitude; thanking; gift of appreciation; bow"
+  },
+  {
+    "id": "n4-v-0207",
+    "word": "親切",
+    "reading": "しんせつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "kind",
+      "gentle",
+      "considerate"
+    ],
+    "hint": "kindness"
+  },
+  {
+    "id": "n4-v-0208",
+    "word": "知らせる",
+    "reading": "しらせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to notify",
+      "to advise",
+      "to inform"
+    ],
+    "hint": "to notify"
+  },
+  {
+    "id": "n4-v-0209",
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dentist"
+    ],
+    "hint": "dentist"
+  },
+  {
+    "id": "n4-v-0210",
+    "word": "熱心",
+    "reading": "ねっしん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "zealous",
+      "enthusiastic",
+      "ardent"
+    ],
+    "hint": "enthusiasm"
+  },
+  {
+    "id": "n4-v-0211",
+    "word": "始める",
+    "reading": "はじめる",
+    "pos": [
+      "v1",
+      "vt",
+      "aux"
+    ],
+    "en": [
+      "to start",
+      "to begin",
+      "to commence",
+      "to start ..."
+    ],
+    "hint": "to start, to begin; to start doing ~"
+  },
+  {
+    "id": "n4-v-0212",
+    "word": "もらう",
+    "reading": "もらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to receive",
+      "to take",
+      "to accept"
+    ],
+    "hint": "to receive"
+  },
+  {
+    "id": "n4-v-0213",
+    "word": "泣く",
+    "reading": "なく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to cry",
+      "to shed tears",
+      "to weep"
+    ],
+    "hint": "to cry"
+  },
+  {
+    "id": "n4-v-0214",
+    "word": "治る",
+    "reading": "なおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get better",
+      "to get well",
+      "to recover (from an illness)"
+    ],
+    "hint": "to get better; to recover from illness (v.i.)"
+  },
+  {
+    "id": "n4-v-0215",
+    "word": "熱",
+    "reading": "ねつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fever",
+      "temperature"
+    ],
+    "hint": "fever, temperature"
+  },
+  {
+    "id": "n4-v-0216",
+    "word": "お祭り",
+    "reading": "おまつり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "festival",
+      "feast",
+      "carnival"
+    ],
+    "hint": "festival"
+  },
+  {
+    "id": "n4-v-0217",
+    "word": "水道",
+    "reading": "すいどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "water supply",
+      "water service",
+      "waterworks"
+    ],
+    "hint": "water service, water line"
+  },
+  {
+    "id": "n4-v-0218",
+    "word": "匂い",
+    "reading": "におい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "smell",
+      "scent",
+      "odour"
+    ],
+    "hint": "odor, smell"
+  },
+  {
+    "id": "n4-v-0219",
+    "word": "ベル",
+    "reading": "ベル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bell"
+    ],
+    "hint": "bell"
+  },
+  {
+    "id": "n4-v-0220",
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "baby",
+      "infant"
+    ],
+    "hint": "baby"
+  },
+  {
+    "id": "n4-v-0221",
+    "word": "おかしい",
+    "reading": "おかしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "strange",
+      "odd",
+      "funny"
+    ],
+    "hint": "strange; odd; funny"
+  },
+  {
+    "id": "n4-v-0222",
+    "word": "事故",
+    "reading": "じこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "accident",
+      "incident",
+      "trouble"
+    ],
+    "hint": "accident"
+  },
+  {
+    "id": "n4-v-0223",
+    "word": "変",
+    "reading": "へん",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "strange",
+      "odd",
+      "peculiar"
+    ],
+    "hint": "strange, odd"
+  },
+  {
+    "id": "n4-v-0224",
+    "word": "辞典",
+    "reading": "じてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dictionary",
+      "lexicon"
+    ],
+    "hint": "encyclopedia, reference book"
+  },
+  {
+    "id": "n4-v-0225",
+    "word": "残る",
+    "reading": "のこる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to remain",
+      "to be left",
+      "to stay"
+    ],
+    "hint": "to remain (v.i.), to be left"
+  },
+  {
+    "id": "n4-v-0226",
+    "word": "立てる",
+    "reading": "たてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stand (something) up",
+      "to put upright",
+      "to set up"
+    ],
+    "hint": "to stand (something) up, to erect (something)"
+  },
+  {
+    "id": "n4-v-0227",
+    "word": "くれる",
+    "reading": "くれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to give",
+      "to let (one) have"
+    ],
+    "hint": "to give, to do for"
+  },
+  {
+    "id": "n4-v-0228",
+    "word": "〜員",
+    "reading": "いん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "member"
+    ],
+    "hint": "member of ~"
+  },
+  {
+    "id": "n4-v-0229",
+    "word": "原因",
+    "reading": "げんいん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "cause",
+      "origin",
+      "source"
+    ],
+    "hint": "cause, origin, source"
+  },
+  {
+    "id": "n4-v-0230",
+    "word": "驚く",
+    "reading": "おどろく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be surprised",
+      "to be taken aback",
+      "to be amazed"
+    ],
+    "hint": "to be surprised, to be astonished"
+  },
+  {
+    "id": "n4-v-0231",
+    "word": "いただく",
+    "reading": "頂く",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to receive",
+      "to get",
+      "to accept"
+    ],
+    "hint": "-- extra-modest expression for たべる and のむ; humble expression for もらう --"
+  },
+  {
+    "id": "n4-v-0232",
+    "word": "祖母",
+    "reading": "そぼ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grandmother"
+    ],
+    "hint": "grandmother"
+  },
+  {
+    "id": "n4-v-0233",
+    "word": "場所",
+    "reading": "ばしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "place",
+      "location",
+      "spot"
+    ],
+    "hint": "place, location"
+  },
+  {
+    "id": "n4-v-0234",
+    "word": "答",
+    "reading": "こたえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "answer",
+      "reply",
+      "response"
+    ],
+    "hint": "answer, response"
+  },
+  {
+    "id": "n4-v-0235",
+    "word": "もちろん",
+    "reading": "もちろん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "of course",
+      "certainly",
+      "naturally"
+    ],
+    "hint": "certainly, of course"
+  },
+  {
+    "id": "n4-v-0236",
+    "word": "漬ける",
+    "reading": "つける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to soak (in)",
+      "to steep",
+      "to dip",
+      "to pickle"
+    ],
+    "hint": "to soak, to moisten, to pickle"
+  },
+  {
+    "id": "n4-v-0237",
+    "word": "受付",
+    "reading": "うけつけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reception (desk)",
+      "information desk",
+      "receptionist"
+    ],
+    "hint": "reception(ist) desk"
+  },
+  {
+    "id": "n4-v-0238",
+    "word": "内",
+    "reading": "うち",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "inside",
+      "within"
+    ],
+    "hint": "within, inside"
+  },
+  {
+    "id": "n4-v-0239",
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "screen"
+    ],
+    "hint": "screen"
+  },
+  {
+    "id": "n4-v-0240",
+    "word": "増える",
+    "reading": "ふえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to increase",
+      "to multiply"
+    ],
+    "hint": "to increase, to multiply"
+  }
+]

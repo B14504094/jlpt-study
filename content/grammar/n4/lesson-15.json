@@ -1,0 +1,579 @@
+[
+  {
+    "id": "n4-g-100",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜ように（願い）",
+    "formation": "Vます／Vません + ように。（普通形 + ように + 祈る）",
+    "meaning": {
+      "en": "I hope …; may …",
+      "zhHant": "希望…；但願…；祈求…"
+    },
+    "explanation": {
+      "en": "Put ように after the polite ます-form, or after ません for a negative wish, and end the sentence there to make a wish or a small prayer: 明日、晴れますように ('I hope it's sunny tomorrow'). It is for things you cannot control yourself, such as the weather, health, results or other people's happiness, and you will see it on shrine wish boards, birthday cards and New Year messages. To tell someone that you are hoping for them, use plain form + ように + 祈っています: 元気になるように祈っています ('I'm praying that you get well').",
+      "zhHant": "在「ます」形後面加「ように」，否定的願望則在「ません」後面加「ように」，句子就停在這裡，表示許願或祈求，例如「明日、晴れますように」（希望明天是晴天）。用於天氣、健康、考試結果、別人的幸福這類自己無法控制的事，常出現在神社的許願牌、生日卡片和新年賀詞上。如果要告訴對方自己在為他祈禱，就用普通形加「ように祈っています」，例如「元気になるように祈っています」。"
+    },
+    "notes": {
+      "en": "It is a wish sent to the sky, not a request to the listener, so it is not used for your own plans (✗ 明日、映画を見ますように → 見たいです), and to ask someone directly you need 〜てください or 〜てほしい. Chinese 希望 and English 'hope' cover all of these, so learners tend to overuse it. Don't mix it up with the purpose ように (聞こえるように、大きい声で話す) or the reported request 〜ように言う: in both of those the sentence goes on, while the wish ように usually ends it.",
+      "zhHant": "這是向上天許願的說法，不是對聽話者提出請求，所以不能用來說自己打算做的事（✗「明日、映画を見ますように」→「見たいです」）；直接拜託對方要改用「〜てください」或「〜てほしい」。中文的『希望』用途很廣，學習者容易什麼都用「ように」。另外，表示目的的「ように」（「聞こえるように、大きい声で話す」）和轉述請託的「〜ように言う」後面都還有句子，而許願的「ように」通常直接結束句子。"
+    },
+    "keys": ["ますように", "ませんように", "ように祈"],
+    "examples": [
+      {
+        "ja": "日曜日のお花見の日、雨が降りませんように。",
+        "furigana": "{日曜日|にちようび}のお{花見|はなみ}の{日|ひ}、{雨|あめ}が{降|ふ}りませんように。",
+        "en": "I hope it doesn't rain on Sunday, the day we go cherry-blossom viewing.",
+        "zhHant": "希望星期日去賞花那天不要下雨。"
+      },
+      {
+        "ja": "新しいクラスでいい友達ができますように。",
+        "furigana": "{新|あたら}しいクラスでいい{友達|ともだち}ができますように。",
+        "en": "I hope I make good friends in my new class.",
+        "zhHant": "希望在新的班上能交到好朋友。"
+      },
+      {
+        "ja": "来年は行きたい大学に入れますように。",
+        "furigana": "{来年|らいねん}は{行|い}きたい{大学|だいがく}に{入|はい}れますように。",
+        "en": "I hope I can get into the university I want next year.",
+        "zhHant": "希望明年能進想念的大學。"
+      },
+      {
+        "ja": "林さんの病気が早く治るように祈っています。",
+        "furigana": "{林|はやし}さんの{病気|びょうき}が{早|はや}く{治|なお}るように{祈|いの}っています。",
+        "en": "I'm praying that Mr. Hayashi gets well soon.",
+        "zhHant": "我祈禱林先生的病早日康復。"
+      }
+    ],
+    "similar": ["n4-g-005", "n4-g-101", "n4-g-041", "n5-g-034"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "母の風邪が早く（　）ように。",
+        "furigana": "{母|はは}の{風邪|かぜ}が{早|はや}く（　）ように。",
+        "options": ["{治|なお}って", "{治|なお}ります", "{治|なお}った", "{治|なお}り"],
+        "answer": 1,
+        "en": "I hope my mother's cold gets better soon.",
+        "zhHant": "希望媽媽的感冒快點好。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の試合の日は、雨が（　）ように。",
+        "furigana": "{明日|あした}の{試合|しあい}の{日|ひ}は、{雨|あめ}が（　）ように。",
+        "options": ["{降|ふ}らないで", "{降|ふ}りませんで", "{降|ふ}りません", "{降|ふ}らなくて"],
+        "answer": 2,
+        "en": "I hope it doesn't rain on the day of tomorrow's game.",
+        "zhHant": "希望明天比賽那天不要下雨。"
+      },
+      {
+        "kind": "form",
+        "ja": "家族みんなが元気で（　）ますように。",
+        "furigana": "{家族|かぞく}みんなが{元気|げんき}で（　）ますように。",
+        "options": ["いる", "いて", "い", "いた"],
+        "answer": 2,
+        "en": "I hope everyone in my family stays well.",
+        "zhHant": "希望全家人都健健康康的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{新|あたら}しい{会社|かいしゃ}で",
+        "pieces": ["{優|やさ}しい", "{先輩|せんぱい}に", "{会|あ}えます", "ように"],
+        "suffix": "。",
+        "en": "I hope I meet kind senior colleagues at my new company.",
+        "zhHant": "希望在新公司能遇到親切的前輩。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-101",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜ように言う／頼む",
+    "formation": "（人に）V辞書形／Vない形 + ように + 言う・頼む・伝える・注意する",
+    "meaning": {
+      "en": "tell / ask someone to …",
+      "zhHant": "叫（某人）…；請（某人）…；交代…"
+    },
+    "explanation": {
+      "en": "To report what someone told or asked another person to do, put ように after the dictionary form (or the ない-form for 'not to') and follow it with a verb such as 言う, 頼む, 伝える or 注意する. The person who receives the instruction is marked with に: 先生は学生に、毎日漢字を書くように言いました ('The teacher told the students to write kanji every day'). It gives the content of the order or request without quoting the exact words, and with the passive, 〜ように言われる, you can say what you were told to do.",
+      "zhHant": "要轉述某人叫別人做什麼、拜託別人做什麼時，在動詞辭書形（要對方不要做時用「ない」形）後面加「ように」，再接「言う」「頼む」「伝える」「注意する」等動詞。接受指示的人用「に」表示：「先生は学生に、毎日漢字を書くように言いました」（老師叫學生每天寫漢字）。這種說法只轉述命令或請託的內容，不是原封不動地引用對方的話；用被動形「〜ように言われる」，就能表示自己被交代做某事。"
+    },
+    "notes": {
+      "en": "Use the dictionary or ない-form, never the ます-form: ✗ 来ますように言いました (〜ますように is a wish). The person you tell takes に, not を. A direct quote puts the speaker's actual words in 「」 before と言いました; 〜ように言う is the reported version, so the same message can be given either way. Chinese 叫／請 and English 'tell / ask someone to' come before the action, but in Japanese the action comes first and 言う or 頼む comes last.",
+      "zhHant": "前面要用辭書形或「ない」形，不能用「ます」形（✗「来ますように言いました」，「〜ますように」是許願的說法）。說話的對象用「に」，不能用「を」。直接引用時，是把對方的原話放進引號再加「と言いました」；「〜ように言う」則是轉述內容，兩種說法可以互換。中文的『叫…做』『請…做』先說『叫』『請』再說動作，日文則是先說動作，最後才是「言う」「頼む」。"
+    },
+    "keys": ["ように(言|頼|伝|注意)"],
+    "examples": [
+      {
+        "ja": "先生は学生たちに、毎日漢字を練習するように言いました。",
+        "furigana": "{先生|せんせい}は{学生|がくせい}たちに、{毎日|まいにち}{漢字|かんじ}を{練習|れんしゅう}するように{言|い}いました。",
+        "en": "The teacher told the students to practise kanji every day.",
+        "zhHant": "老師叫學生們每天練習漢字。"
+      },
+      {
+        "ja": "医者に、お酒を飲まないように言われました。",
+        "furigana": "{医者|いしゃ}に、お{酒|さけ}を{飲|の}まないように{言|い}われました。",
+        "en": "The doctor told me not to drink alcohol.",
+        "zhHant": "醫生叫我不要喝酒。"
+      },
+      {
+        "ja": "兄に、旅行の写真を送るように頼みました。",
+        "furigana": "{兄|あに}に、{旅行|りょこう}の{写真|しゃしん}を{送|おく}るように{頼|たの}みました。",
+        "en": "I asked my older brother to send me the photos from the trip.",
+        "zhHant": "我拜託哥哥把旅行的照片寄給我。"
+      },
+      {
+        "ja": "部長に何をするように言われたんですか。",
+        "furigana": "{部長|ぶちょう}に{何|なに}をするように{言|い}われたんですか。",
+        "en": "What did the department manager tell you to do?",
+        "zhHant": "部長交代你做什麼？"
+      }
+    ],
+    "similar": ["n4-g-100", "n4-g-005", "n4-g-076", "n4-g-041"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "先生は私たちに、大きい声で（　）ように言いました。",
+        "furigana": "{先生|せんせい}は{私|わたし}たちに、{大|おお}きい{声|こえ}で（　）ように{言|い}いました。",
+        "options": ["{話|はな}し", "{話|はな}して", "{話|はな}す", "{話|はな}そう"],
+        "answer": 2,
+        "en": "The teacher told us to speak in a loud voice.",
+        "zhHant": "老師叫我們大聲說話。"
+      },
+      {
+        "kind": "particle",
+        "ja": "部長は私（　）、明日までにレポートを書くように言いました。",
+        "furigana": "{部長|ぶちょう}は{私|わたし}（　）、{明日|あした}までにレポートを{書|か}くように{言|い}いました。",
+        "options": ["を", "で", "の", "に"],
+        "answer": 3,
+        "en": "The manager told me to write the report by tomorrow.",
+        "zhHant": "部長叫我明天之前寫好報告。"
+      },
+      {
+        "kind": "form",
+        "ja": "母に、夜遅くまでテレビを（　）ように言われました。",
+        "furigana": "{母|はは}に、{夜|よる}{遅|おそ}くまでテレビを（　）ように{言|い}われました。",
+        "options": ["{見|み}ない", "{見|み}ません", "{見|み}ないで", "{見|み}なくて"],
+        "answer": 0,
+        "en": "My mother told me not to watch TV until late at night.",
+        "zhHant": "媽媽叫我晚上不要看電視看到太晚。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{母|はは}に",
+        "pieces": ["{部屋|へや}を", "{片付|かたづ}ける", "ように", "{言|い}われ"],
+        "suffix": "ました。",
+        "en": "My mother told me to tidy up my room.",
+        "zhHant": "媽媽叫我整理房間。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-102",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜かな／〜かしら",
+    "formation": "普通形 + かな／かしら（N・な形容詞 は だ を付けない：雨かな、静かかな）",
+    "meaning": {
+      "en": "I wonder …",
+      "zhHant": "…呢？；不知道…；會不會…（自言自語）"
+    },
+    "explanation": {
+      "en": "Put かな after the plain form to show that you are wondering about something, often half to yourself: 明日は晴れるかな ('I wonder if it'll be sunny tomorrow'). Nouns and な-adjectives drop だ (雨かな, 静かかな). かしら means the same but sounds feminine and a little old-fashioned; today both men and women mostly say かな. Said to a friend, it also works as a soft question: この店、まだ開いてるかな？",
+      "zhHant": "在普通形後面加「かな」，表示心裡在猜想、納悶，很多時候是半自言自語：「明日は晴れるかな」（明天會不會放晴呢）。名詞和「な」形容詞要去掉「だ」，說「雨かな」「静かかな」。「かしら」意思相同，但聽起來比較女性化，也有點老派；現在不分男女，大多說「かな」。對朋友說時，也可以當作語氣柔和的問句，例如「この店、まだ開いてるかな？」。"
+    },
+    "notes": {
+      "en": "It is casual: with people you speak politely to, use 〜でしょうか (明日は晴れるでしょうか). Don't put だ before it (✗ 雨だかな), and in everyday speech don't attach it to the ます-form. 〜ないかな often expresses a wish: バス、早く来ないかな means 'I wish the bus would hurry up'. Inside a longer sentence, an embedded question takes plain か, not かな (何時に来るかわからない).",
+      "zhHant": "這是口語說法，對需要用禮貌體說話的人要改用「〜でしょうか」（「明日は晴れるでしょうか」）。前面不加「だ」（✗「雨だかな」），日常會話中也不接「ます」形。「〜ないかな」常表示盼望，例如「バス、早く来ないかな」是『公車怎麼還不來，真希望快點來』的意思。如果是放在長句子裡的間接疑問，要用「か」而不是「かな」（「何時に来るかわからない」）。"
+    },
+    "keys": ["かな(?=[。？、])", "かしら"],
+    "examples": [
+      {
+        "ja": "明日の試合、晴れるかな。",
+        "furigana": "{明日|あした}の{試合|しあい}、{晴|は}れるかな。",
+        "en": "I wonder if it'll be sunny for tomorrow's game.",
+        "zhHant": "明天的比賽，不知道會不會放晴呢。"
+      },
+      {
+        "ja": "林さん、もう家に着いたかな。",
+        "furigana": "{林|はやし}さん、もう{家|いえ}に{着|つ}いたかな。",
+        "en": "I wonder if Hayashi has got home yet.",
+        "zhHant": "不知道林先生到家了沒。"
+      },
+      {
+        "ja": "あの方はどなたかしら。",
+        "furigana": "あの{方|かた}はどなたかしら。",
+        "en": "I wonder who that person is.",
+        "zhHant": "那一位是誰呢？"
+      },
+      {
+        "ja": "バス、早く来ないかな。",
+        "furigana": "バス、{早|はや}く{来|こ}ないかな。",
+        "en": "I wish the bus would hurry up and come.",
+        "zhHant": "公車怎麼還不來，真希望快點來。"
+      }
+    ],
+    "similar": ["n4-g-072", "n5-g-059", "n4-g-048", "n5-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "空が暗いね。明日は雨（　）。",
+        "furigana": "{空|そら}が{暗|くら}いね。{明日|あした}は{雨|あめ}（　）。",
+        "options": ["だかな", "かな", "なかな", "のかな"],
+        "answer": 1,
+        "en": "The sky is dark. I wonder if it'll rain tomorrow.",
+        "zhHant": "天空好暗喔。明天會不會下雨呢？"
+      },
+      {
+        "kind": "form",
+        "ja": "このプレゼント、母は（　）かな。",
+        "furigana": "このプレゼント、{母|はは}は（　）かな。",
+        "options": ["{喜|よろこ}んで", "{喜|よろこ}び", "{喜|よろこ}べ", "{喜|よろこ}ぶ"],
+        "answer": 3,
+        "en": "I wonder if my mom will like this present.",
+        "zhHant": "這個禮物，不知道媽媽會不會喜歡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}まで",
+        "pieces": ["{歩|ある}いて", "{何分|なんぷん}", "ぐらい", "かかる"],
+        "suffix": "かな。",
+        "en": "I wonder how many minutes it takes to walk to the station.",
+        "zhHant": "不知道走路到車站要幾分鐘呢。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-103",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜なくちゃ／〜なきゃ",
+    "formation": "Vない形（〜ない → 〜なくちゃ／〜なきゃ）（+ いけない）",
+    "meaning": {
+      "en": "have to; must (casual)",
+      "zhHant": "得…；必須…（口語）"
+    },
+    "explanation": {
+      "en": "These are the spoken short forms of 'must': なくちゃ comes from 〜なくては (いけない) and なきゃ from 〜なければ (ならない). Take the ない-form, drop ない and add なくちゃ or なきゃ: 行かない → 行かなくちゃ／行かなきゃ. The final いけない is often left out, so the sentence can simply end there; people say it to themselves when they remember a task, or to family and friends.",
+      "zhHant": "這兩個是「必須」的口語縮約形：「なくちゃ」來自「〜なくては（いけない）」，「なきゃ」來自「〜なければ（ならない）」。把動詞變成「ない」形，再把「ない」換成「なくちゃ」或「なきゃ」：「行かない」→「行かなくちゃ」「行かなきゃ」。後面的「いけない」常常省略，句子直接在這裡結束；多半是想起該做的事時自言自語，或是對家人、朋友說。"
+    },
+    "notes": {
+      "en": "Only for casual speech; at work or with teachers say 〜なければなりません or 〜なくてはいけません. Build it from the ない-form, not the ます-stem: ✗ 行きなきゃ → 行かなきゃ; する → しなきゃ, 来る → 来なきゃ (こなきゃ). Don't confuse it with ちゃ (= ては), which forbids: 食べなくちゃ 'I have to eat' but 食べちゃだめ 'you mustn't eat'.",
+      "zhHant": "只用於輕鬆的口語；在公司或對老師要說「〜なければなりません」「〜なくてはいけません」。要從「ない」形變化，不是從「ます」形（✗「行きなきゃ」→「行かなきゃ」；「する」→「しなきゃ」，「来る」→「来なきゃ」，唸作「こなきゃ」）。也不要和表示禁止的「ちゃ」（＝「ては」）搞混：「食べなくちゃ」是『得吃』，「食べちゃだめ」是『不准吃』，意思正好相反。"
+    },
+    "keys": ["なくちゃ", "なきゃ"],
+    "examples": [
+      {
+        "ja": "もう8時だ。早く起きなくちゃ。",
+        "furigana": "もう8{時|じ}だ。{早|はや}く{起|お}きなくちゃ。",
+        "en": "It's already eight. I have to get up.",
+        "zhHant": "已經八點了，得趕快起床。"
+      },
+      {
+        "ja": "明日はテストだから、今夜は勉強しなきゃ。",
+        "furigana": "{明日|あした}はテストだから、{今夜|こんや}は{勉強|べんきょう}しなきゃ。",
+        "en": "There's a test tomorrow, so I have to study tonight.",
+        "zhHant": "明天要考試，今晚得念書才行。"
+      },
+      {
+        "ja": "あ、帰りに牛乳を買わなきゃ。",
+        "furigana": "あ、{帰|かえ}りに{牛乳|ぎゅうにゅう}を{買|か}わなきゃ。",
+        "en": "Oh, I have to buy milk on the way home.",
+        "zhHant": "啊，回家路上得買牛奶。"
+      },
+      {
+        "ja": "このレポート、金曜日までに出さなくちゃいけないの？",
+        "furigana": "このレポート、{金曜日|きんようび}までに{出|だ}さなくちゃいけないの？",
+        "en": "Do we have to hand in this report by Friday?",
+        "zhHant": "這份報告得在星期五之前交嗎？"
+      }
+    ],
+    "similar": ["n5-g-046", "n4-g-105", "n5-g-045", "n4-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日は朝が早いから、もう（　）。",
+        "furigana": "{明日|あした}は{朝|あさ}が{早|はや}いから、もう（　）。",
+        "options": ["{寝|ね}るなきゃ", "{寝|ね}なきゃ", "{寝|ね}きゃ", "{寝|ね}なくちゃう"],
+        "answer": 1,
+        "en": "I have to get up early tomorrow, so I need to go to bed now.",
+        "zhHant": "明天要早起，現在得去睡了。"
+      },
+      {
+        "kind": "form",
+        "ja": "あ、もうこんな時間。早く家に（　）。",
+        "furigana": "あ、もうこんな{時間|じかん}。{早|はや}く{家|いえ}に（　）。",
+        "options": ["{帰|かえ}りなくちゃ", "{帰|かえ}るなくちゃ", "{帰|かえ}らなちゃ", "{帰|かえ}らなくちゃ"],
+        "answer": 3,
+        "en": "Oh, look at the time. I have to hurry home.",
+        "zhHant": "啊，已經這麼晚了，得快點回家。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}の{会議|かいぎ}までに、この",
+        "pieces": ["レポートを", "{読|よ}ま", "なくちゃ", "いけ"],
+        "suffix": "ない。",
+        "en": "I have to read this report before tomorrow's meeting.",
+        "zhHant": "明天開會之前，得把這份報告看完。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-104",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜てもかまわない",
+    "formation": "Vて形 + も + かまわない（かまいません）／い形容詞 〜くても／な形容詞・N + でも + かまわない",
+    "meaning": {
+      "en": "it doesn't matter if …; I don't mind if …; may",
+      "zhHant": "…也沒關係；…也無妨；可以…"
+    },
+    "explanation": {
+      "en": "て-form + もかまいません says that something is acceptable and causes no problem; literally 'even if you do it, I don't mind'. It works with verbs (使ってもかまいません), い-adjectives (狭くても) and な-adjectives or nouns (日本語でも). Adding か makes a polite request for permission, and a typical yes is ええ、かまいませんよ. With 〜なくても it means 'you don't have to': 来なくてもかまいません.",
+      "zhHant": "「て」形加上「もかまいません」，表示這樣做也不會造成問題，字面意思是『就算這樣做，我也不在意』。動詞（「使ってもかまいません」）、「い」形容詞（「狭くても」）、「な」形容詞和名詞（「日本語でも」）都可以用。句尾加「か」就是禮貌地徵求同意，答應時常說「ええ、かまいませんよ」。換成「〜なくても」則表示不必做，例如「来なくてもかまいません」。"
+    },
+    "notes": {
+      "en": "It is close to 〜てもいい but a little more formal, with the feeling 'that causes me no trouble', so it suits shops, offices and written rules; among friends people simply say 〜ていいよ. Watch the connections: 狭くても, not ✗ 狭いでも; 英語でも, not ✗ 英語ても. For 'you mustn't', switch to 〜てはいけません; there is no ✗ 〜てはかまいません.",
+      "zhHant": "意思和「〜てもいい」很接近，但稍微正式一點，帶有『這樣做對我不會造成困擾』的語感，適合在商店、公司或書面規定中使用；朋友之間通常只說「〜ていいよ」。要注意接續：「狭くても」不能說成「狭いでも」，「英語でも」不能說成「英語ても」。表示禁止要改用「〜てはいけません」，沒有「〜てはかまいません」這種說法。"
+    },
+    "keys": ["もかま(わ|い)"],
+    "examples": [
+      {
+        "ja": "すみません、このペンを使ってもかまいませんか。",
+        "furigana": "すみません、このペンを{使|つか}ってもかまいませんか。",
+        "en": "Excuse me, would it be all right if I used this pen?",
+        "zhHant": "不好意思，我可以用這支筆嗎？"
+      },
+      {
+        "ja": "部屋は少し狭くてもかまいません。駅から近いほうがいいです。",
+        "furigana": "{部屋|へや}は{少|すこ}し{狭|せま}くてもかまいません。{駅|えき}から{近|ちか}いほうがいいです。",
+        "en": "I don't mind if the room is a little small. I'd rather it be close to the station.",
+        "zhHant": "房間小一點也沒關係，離車站近比較好。"
+      },
+      {
+        "ja": "答えは日本語でも英語でもかまいません。",
+        "furigana": "{答|こた}えは{日本語|にほんご}でも{英語|えいご}でもかまいません。",
+        "en": "You may answer in either Japanese or English.",
+        "zhHant": "回答用日文或英文都可以。"
+      },
+      {
+        "ja": "忙しかったら、パーティーに来なくてもかまいませんよ。",
+        "furigana": "{忙|いそが}しかったら、パーティーに{来|こ}なくてもかまいませんよ。",
+        "en": "If you're busy, you don't have to come to the party.",
+        "zhHant": "如果很忙，不來參加派對也沒關係喔。"
+      }
+    ],
+    "similar": ["n5-g-041", "n5-g-045", "n5-g-042", "n4-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、この席に（　）もかまいませんか。",
+        "furigana": "すみません、この{席|せき}に（　）もかまいませんか。",
+        "options": ["{座|すわ}る", "{座|すわ}って", "{座|すわ}り", "{座|すわ}った"],
+        "answer": 1,
+        "en": "Excuse me, would it be all right if I sat in this seat?",
+        "zhHant": "不好意思，我可以坐這個位子嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "ホテルの部屋は少し（　）もかまいません。",
+        "furigana": "ホテルの{部屋|へや}は{少|すこ}し（　）もかまいません。",
+        "options": ["{古|ふる}いで", "{古|ふる}くで", "{古|ふる}いて", "{古|ふる}くて"],
+        "answer": 3,
+        "en": "I don't mind if the hotel room is a bit old.",
+        "zhHant": "飯店的房間舊一點也沒關係。"
+      },
+      {
+        "kind": "form",
+        "ja": "名前は、ひらがな（　）かまいません。",
+        "furigana": "{名前|なまえ}は、ひらがな（　）かまいません。",
+        "options": ["でも", "ても", "にも", "とも"],
+        "answer": 0,
+        "en": "You may write your name in hiragana.",
+        "zhHant": "名字用平假名寫也可以。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{熱|ねつ}がなければ、",
+        "pieces": ["お{風呂|ふろ}に", "{入|はい}って", "も", "かまい"],
+        "suffix": "ませんよ。",
+        "en": "If you don't have a fever, it's fine to take a bath.",
+        "zhHant": "如果沒有發燒，洗澡也沒關係喔。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-105",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "〜ちゃだめ／〜てはだめ",
+    "formation": "Vて形 + は + だめ（だ・です）／口語：〜ては → 〜ちゃ、〜では → 〜じゃ",
+    "meaning": {
+      "en": "must not; you can't (casual)",
+      "zhHant": "不可以…；不准…（口語）"
+    },
+    "explanation": {
+      "en": "て-form + はだめ forbids an action. It means the same as 〜てはいけない but is more direct and conversational: ここで泳いではだめです. In everyday speech ては shrinks to ちゃ and では to じゃ: 見ては → 見ちゃ, 飲んでは → 飲んじゃ. Parents use it with children and friends with each other, often adding よ: 触っちゃだめだよ ('Don't touch it!'). As a question, 〜ちゃだめ？ means 'Can't I …?'",
+      "zhHant": "「て」形加上「はだめ」表示禁止，意思和「〜てはいけない」一樣，但語氣更直接、更口語，例如「ここで泳いではだめです」。日常會話中「ては」會縮成「ちゃ」，「では」縮成「じゃ」：「見ては」→「見ちゃ」，「飲んでは」→「飲んじゃ」。常用在父母對小孩或朋友之間，句尾常加「よ」，例如「触っちゃだめだよ」（不可以摸喔）。用問句「〜ちゃだめ？」則是在問『不能…嗎？』。"
+    },
+    "notes": {
+      "en": "It is too blunt for superiors or customers; with them use 〜ないでください. The contraction is made from the て-form: 飲んでは → 飲んじゃ (✗ 飲んちゃ), 書いては → 書いちゃ (✗ 書きちゃ). Keep three look-alikes apart: 食べちゃだめ 'mustn't eat', 食べなくちゃ 'must eat' and 食べちゃった 'ended up eating' (from 〜てしまう).",
+      "zhHant": "語氣直接，不適合對上司或客人說，這時要改用「〜ないでください」。縮約要從「て」形變化：「飲んでは」→「飲んじゃ」（✗「飲んちゃ」），「書いては」→「書いちゃ」（✗「書きちゃ」）。三個長得很像的說法要分清楚：「食べちゃだめ」是『不准吃』，「食べなくちゃ」是『得吃』，「食べちゃった」是『（不小心）吃掉了』，來自「〜てしまう」。"
+    },
+    "keys": ["(ちゃ|じゃ|ては|では)だめ"],
+    "examples": [
+      {
+        "ja": "危ないから、この川で泳いじゃだめだよ。",
+        "furigana": "{危|あぶ}ないから、この{川|かわ}で{泳|およ}いじゃだめだよ。",
+        "en": "It's dangerous, so you mustn't swim in this river.",
+        "zhHant": "很危險，不可以在這條河游泳喔。"
+      },
+      {
+        "ja": "授業中に寝ちゃだめ。",
+        "furigana": "{授業|じゅぎょう}{中|ちゅう}に{寝|ね}ちゃだめ。",
+        "en": "No sleeping in class.",
+        "zhHant": "上課時不可以睡覺。"
+      },
+      {
+        "ja": "このボタンは押してはだめです。",
+        "furigana": "このボタンは{押|お}してはだめです。",
+        "en": "You must not press this button.",
+        "zhHant": "這個按鈕不可以按。"
+      },
+      {
+        "ja": "お母さん、このケーキ、食べちゃだめ？",
+        "furigana": "お{母|かあ}さん、このケーキ、{食|た}べちゃだめ？",
+        "en": "Mom, can't I eat this cake?",
+        "zhHant": "媽，這個蛋糕不能吃嗎？"
+      }
+    ],
+    "similar": ["n5-g-042", "n4-g-103", "n4-g-028", "n4-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "寝る前にお菓子を（　）だめよ。",
+        "furigana": "{寝|ね}る{前|まえ}にお{菓子|かし}を（　）だめよ。",
+        "options": ["{食|た}べじゃ", "{食|た}べちゃ", "{食|た}べるちゃ", "{食|た}べちゃう"],
+        "answer": 1,
+        "en": "You mustn't eat sweets before bed.",
+        "zhHant": "睡覺前不可以吃零食喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "ここでたばこを（　）だめです。",
+        "furigana": "ここでたばこを（　）だめです。",
+        "options": ["{吸|す}っては", "{吸|す}うは", "{吸|す}いでは", "{吸|す}んでは"],
+        "answer": 0,
+        "en": "You must not smoke here.",
+        "zhHant": "這裡不可以抽菸。"
+      },
+      {
+        "kind": "form",
+        "ja": "まだ子供だから、お酒を（　）だめだよ。",
+        "furigana": "まだ{子供|こども}だから、お{酒|さけ}を（　）だめだよ。",
+        "options": ["{飲|の}んちゃ", "{飲|の}みちゃ", "{飲|の}んじゃ", "{飲|の}むじゃ"],
+        "answer": 2,
+        "en": "You're still a kid, so you mustn't drink alcohol.",
+        "zhHant": "你還是小孩，不可以喝酒喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{危|あぶ}ないから、",
+        "pieces": ["この", "{窓|まど}を", "{開|あ}けちゃ", "だめ"],
+        "suffix": "だよ。",
+        "en": "It's dangerous, so don't open this window.",
+        "zhHant": "很危險，不可以開這扇窗戶喔。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-106",
+    "level": "N4",
+    "lesson": 15,
+    "pattern": "疑問詞＋でも",
+    "formation": "疑問詞（いつ・どこ・何・だれ・どれ・どちら）+ でも（助詞が要るとき：だれにでも、どこへでも）",
+    "meaning": {
+      "en": "any … at all: anytime, anywhere, anything, anyone",
+      "zhHant": "任何…都；隨時、哪裡都、什麼都、誰都"
+    },
+    "explanation": {
+      "en": "A question word + でも means 'any … at all' and includes every possibility: いつでも (any time), どこでも (anywhere), 何でも (anything, read なんでも), だれでも (anyone), どれでも (any of them). It goes with affirmative statements, typically about what is possible, allowed or liked: いつでも来てください. When a particle such as に or へ is needed, it goes between the question word and でも: だれにでも, どこへでも.",
+      "zhHant": "疑問詞加上「でも」表示『任何…都』，包含所有的可能：「いつでも」（隨時）、「どこでも」（哪裡都）、「何でも」（什麼都，唸作「なんでも」）、「だれでも」（誰都）、「どれでも」（哪個都）。後面接肯定的句子，常用來說可能、允許或喜好，例如「いつでも来てください」。需要「に」「へ」等助詞時，助詞要放在疑問詞和「でも」中間，說成「だれにでも」「どこへでも」。"
+    },
+    "notes": {
+      "en": "Chinese 什麼都 and 誰都 work with both yes and no, but Japanese splits them: 何でも食べます 'I eat anything' vs 何も食べません 'I don't eat anything'. So ✗ 何も食べます and ✗ だれでも来ませんでした (for 'nobody came') are wrong. Also keep it apart from question word + か (何か = something) and question word + ても (何をしても = no matter what I do).",
+      "zhHant": "中文的『什麼都』『誰都』可以接肯定也可以接否定，日文卻分成兩種：肯定用「でも」，「何でも食べます」是『什麼都吃』；否定用「も」，「何も食べません」是『什麼都不吃』。所以「何も食べます」是錯的，要表達『誰都沒來』也不能說「だれでも来ませんでした」。另外，也不要和「疑問詞＋か」（「何か」＝某個東西）或「疑問詞＋ても」（「何をしても」＝不管做什麼）混淆。"
+    },
+    "keys": ["(いつ|どこ|何|だれ|どれ|どちら)(に|へ)?でも"],
+    "examples": [
+      {
+        "ja": "わからないことがあったら、いつでも聞いてください。",
+        "furigana": "わからないことがあったら、いつでも{聞|き}いてください。",
+        "en": "If there's anything you don't understand, ask me any time.",
+        "zhHant": "如果有不懂的地方，隨時都可以問我。"
+      },
+      {
+        "ja": "弟は嫌いな食べ物がないので、何でも食べます。",
+        "furigana": "{弟|おとうと}は{嫌|きら}いな{食|た}べ{物|もの}がないので、{何|なん}でも{食|た}べます。",
+        "en": "My younger brother doesn't dislike any food, so he eats anything.",
+        "zhHant": "我弟弟沒有討厭的食物，所以什麼都吃。"
+      },
+      {
+        "ja": "この公園は、だれでも自由に使えます。",
+        "furigana": "この{公園|こうえん}は、だれでも{自由|じゆう}に{使|つか}えます。",
+        "en": "Anyone can use this park freely.",
+        "zhHant": "這座公園任何人都可以自由使用。"
+      },
+      {
+        "ja": "「どれがいいですか。」「どれでもいいですよ。」",
+        "furigana": "「どれがいいですか。」「どれでもいいですよ。」",
+        "en": "\"Which one would you like?\" \"Any of them is fine.\"",
+        "zhHant": "「你要哪一個？」「哪個都可以喔。」"
+      }
+    ],
+    "similar": ["n5-g-077", "n4-g-021", "n4-g-092"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この店は（　）100円です。",
+        "furigana": "この{店|みせ}は（　）100{円|えん}です。",
+        "options": ["{何|なん}でも", "{何|なに}も", "{何|なに}か", "{何|なに}を"],
+        "answer": 0,
+        "en": "Everything in this shop is 100 yen.",
+        "zhHant": "這家店的東西全部都是一百日圓。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日は朝から晩まで家にいますから、（　）来てください。",
+        "furigana": "{明日|あした}は{朝|あさ}から{晩|ばん}まで{家|いえ}にいますから、（　）{来|き}てください。",
+        "options": ["いつに", "いつまで", "いつが", "いつでも"],
+        "answer": 3,
+        "en": "I'll be home from morning till night tomorrow, so come any time.",
+        "zhHant": "我明天從早到晚都在家，隨時都可以來。"
+      },
+      {
+        "kind": "particle",
+        "ja": "田中さんはだれ（　）でも親切です。",
+        "furigana": "{田中|たなか}さんはだれ（　）でも{親切|しんせつ}です。",
+        "options": ["を", "に", "が", "の"],
+        "answer": 1,
+        "en": "Ms. Tanaka is kind to everyone.",
+        "zhHant": "田中小姐對誰都很親切。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}の{前|まえ}の",
+        "pieces": ["スーパーに", "{行|い}けば", "{何|なん}", "でも"],
+        "suffix": "{買|か}えます。",
+        "en": "If you go to the supermarket in front of the station, you can buy anything.",
+        "zhHant": "去車站前的超市，什麼都買得到。"
+      }
+    ]
+  }
+]

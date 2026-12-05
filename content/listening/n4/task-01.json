@@ -1,0 +1,243 @@
+[
+  {
+    "id": "n4-ls-001",
+    "format": "task",
+    "title": { "en": "Getting ready for a meeting", "zhHant": "準備開會" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "M", "ja": "{林|はやし}さん、{明日|あした}の{会議|かいぎ}のことで、ちょっとお{願|ねが}いしてもいいかな。" },
+      { "speaker": "F", "ja": "はい、{何|なん}でしょうか。" },
+      { "speaker": "M", "ja": "{会議室|かいぎしつ}はもう{予約|よやく}してあるから、それは{大丈夫|だいじょうぶ}。このプリントを{十枚|じゅうまい}コピーしてほしいんだ。" },
+      { "speaker": "F", "ja": "わかりました。すぐコピーしてきます。" },
+      { "speaker": "M", "ja": "あ、{待|ま}って。まだ{直|なお}すところがあるんだ。お{昼|ひる}までに{直|なお}しておくから、コピーはそのあとでお{願|ねが}い。" },
+      { "speaker": "F", "ja": "はい。じゃ、{今|いま}は{何|なに}をしましょうか。" },
+      { "speaker": "M", "ja": "{部長|ぶちょう}に、{会議|かいぎ}が{三時|さんじ}からになったって、メールで{知|し}らせてくれる？" },
+      { "speaker": "F", "ja": "わかりました。すぐ{送|おく}ります。お{茶|ちゃ}の{用意|ようい}はどうしましょうか。" },
+      { "speaker": "M", "ja": "それは{明日|あした}の{朝|あさ}でいいよ。" }
+    ],
+    "options": ["{会議室|かいぎしつ}を{予約|よやく}する", "プリントをコピーする", "お{茶|ちゃ}を{用意|ようい}する", "{部長|ぶちょう}にメールを{送|おく}る"],
+    "answer": 3,
+    "translation": {
+      "en": "At an office, a man and a woman are talking.\nWhat will the woman do first?\nMan: Hayashi-san, can I ask you a favor about tomorrow's meeting?\nWoman: Yes, what is it?\nMan: The meeting room is already booked, so that's fine. I'd like you to make 10 copies of this handout.\nWoman: Certainly. I'll go and copy it right away.\nMan: Oh, wait. There are still some parts I need to fix. I'll fix them by lunchtime, so please do the copies after that.\nWoman: Okay. Then what shall I do now?\nMan: Could you let the department manager know by email that the meeting is now from 3 o'clock?\nWoman: Certainly. I'll send it right away. What shall I do about preparing tea?\nMan: That can wait until tomorrow morning.",
+      "zhHant": "公司裡，男人和女人正在說話。\n女人接下來首先要做什麼？\n男：林小姐，明天開會的事，可以拜託妳一下嗎？\n女：好的，什麼事呢？\n男：會議室已經預約好了，那個沒問題。我想請妳把這份講義影印10張。\n女：知道了，我馬上去印。\n男：啊，等一下。還有地方要修改。我中午前會改好，影印等那之後再麻煩妳。\n女：好的。那現在要做什麼呢？\n男：可以幫我寄電子郵件通知部長，會議改成3點開始嗎？\n女：知道了，我馬上寄。準備茶的事要怎麼辦呢？\n男：那個明天早上再弄就好。"
+    },
+    "explain": {
+      "en": "The copying has to wait: the handout still needs fixing, and the man will finish it by lunchtime, so he says コピーはそのあとで (do the copies after that). The meeting room is already booked ({予約|よやく}してある), and the tea can wait until tomorrow morning. What she does now is email the manager: {部長|ぶちょう}に…メールで{知|し}らせてくれる？",
+      "zhHant": "影印要等一下：講義還要修改，男人中午前才會改好，所以說「コピーはそのあとで」（影印之後再做）。會議室「{予約|よやく}してある」（已經預約好了），準備茶則是明天早上再做就好。所以她現在要做的是寄電子郵件給部長，也就是「{部長|ぶちょう}に…メールで{知|し}らせてくれる？」。"
+    }
+  },
+  {
+    "id": "n4-ls-002",
+    "format": "task",
+    "title": { "en": "Handing in a report", "zhHant": "交報告" },
+    "setup": "{大学|だいがく}で{男|おとこ}の{学生|がくせい}と{先生|せんせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}はレポートをどうしますか。",
+    "script": [
+      { "speaker": "M", "ja": "{先生|せんせい}、すみません。レポートのことなんですが。" },
+      { "speaker": "F", "ja": "ああ、{金曜日|きんようび}までに{出|だ}すレポートですね。" },
+      { "speaker": "M", "ja": "はい。もうできたので、{今日|きょう}お{渡|わた}ししてもいいですか。" },
+      { "speaker": "F", "ja": "ごめんなさい。{今日|きょう}はこれから{会議|かいぎ}で、{研究室|けんきゅうしつ}に{戻|もど}らないんです。メールで{送|おく}ってもらえますか。" },
+      { "speaker": "M", "ja": "それが、パソコンが{壊|こわ}れてしまって、{手|て}で{書|か}いたんです。" },
+      { "speaker": "F", "ja": "そうですか。じゃ、{一階|いっかい}の{事務所|じむしょ}の{受付|うけつけ}に{出|だ}しておいてください。あとで{私|わたし}が{取|と}りに{行|い}きますから。" },
+      { "speaker": "M", "ja": "わかりました。じゃ、これから{持|も}っていきます。" }
+    ],
+    "options": ["{先生|せんせい}に{渡|わた}す", "{事務所|じむしょ}の{受付|うけつけ}に{出|だ}す", "メールで{送|おく}る", "{研究室|けんきゅうしつ}に{持|も}っていく"],
+    "answer": 1,
+    "translation": {
+      "en": "At a university, a male student and a teacher are talking.\nWhat will the student do with his report?\nStudent: Excuse me, Professor. It's about the report.\nTeacher: Ah, the report due by Friday.\nStudent: Yes. It's finished, so may I give it to you today?\nTeacher: I'm sorry. I have a meeting now, and I won't be back in my office today. Could you send it by email?\nStudent: The thing is, my computer broke, so I wrote it by hand.\nTeacher: I see. Then please hand it in at the reception of the office on the first floor. I'll go and pick it up later.\nStudent: All right. I'll take it there now.",
+      "zhHant": "大學裡，男學生和老師正在說話。\n男學生要怎麼處理報告？\n學生：老師，不好意思，是關於報告的事。\n老師：啊，星期五之前要交的報告吧。\n學生：是的。我已經寫好了，今天可以交給您嗎？\n老師：抱歉，我今天等一下要開會，不會回研究室。可以用電子郵件寄給我嗎？\n學生：其實我的電腦壞掉了，所以是用手寫的。\n老師：這樣啊。那請交到一樓辦公室的櫃檯。我等一下會去拿。\n學生：知道了。那我現在就拿過去。"
+    },
+    "explain": {
+      "en": "He wants to hand it to the teacher today, but she has a meeting and won't go back to her office ({研究室|けんきゅうしつ}), so taking it there is no good either. Email doesn't work, because his computer broke and the report is handwritten. So she tells him to leave it at the office reception: {事務所|じむしょ}の{受付|うけつけ}に{出|だ}しておいてください.",
+      "zhHant": "學生想今天直接交給老師，但老師要開會，不會回「{研究室|けんきゅうしつ}」，所以拿去研究室也不行。用電子郵件寄也不行，因為他的電腦壞了，報告是手寫的。所以老師說「{事務所|じむしょ}の{受付|うけつけ}に{出|だ}しておいてください」（請交到辦公室櫃檯）。"
+    }
+  },
+  {
+    "id": "n4-ls-003",
+    "format": "task",
+    "title": { "en": "A birthday present", "zhHant": "生日禮物" },
+    "setup": "デパートで{女|おんな}の{人|ひと}と{店員|てんいん}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は{何|なに}を{買|か}いますか。",
+    "script": [
+      { "speaker": "F", "ja": "すみません。{母|はは}の{誕生日|たんじょうび}のプレゼントを{探|さが}しているんですが。" },
+      { "speaker": "M", "ja": "いらっしゃいませ。こちらのハンカチはいかがでしょうか。{色|いろ}がたくさんございます。" },
+      { "speaker": "F", "ja": "きれいですね。でも、ハンカチは{去年|きょねん}あげたんです。" },
+      { "speaker": "M", "ja": "では、こちらの{手袋|てぶくろ}はいかがですか。これから{寒|さむ}くなりますので。" },
+      { "speaker": "F", "ja": "うーん、{母|はは}は{手|て}が{小|ちい}さいので、{合|あ}うかどうかわからないんです。" },
+      { "speaker": "M", "ja": "そうですか。でしたら、こちらの{傘|かさ}はいかがでしょう。とても{軽|かる}いですよ。" },
+      { "speaker": "F", "ja": "{本当|ほんとう}、{軽|かる}いですね。{母|はは}はいつもかばんに{傘|かさ}を{入|い}れているので、{軽|かる}いのは{喜|よろこ}ぶと{思|おも}います。これをください。" },
+      { "speaker": "M", "ja": "ありがとうございます。プレゼント{用|よう}にお{包|つつ}みしましょうか。" }
+    ],
+    "options": ["{傘|かさ}", "{手袋|てぶくろ}", "ハンカチ", "{財布|さいふ}"],
+    "answer": 0,
+    "translation": {
+      "en": "At a department store, a woman and a shop assistant are talking.\nWhat will the woman buy?\nWoman: Excuse me. I'm looking for a birthday present for my mother.\nAssistant: Welcome. How about this handkerchief? We have it in many colors.\nWoman: It's pretty. But I gave her a handkerchief last year.\nAssistant: Then how about these gloves? It's going to get colder from now on.\nWoman: Hmm, my mother has small hands, so I don't know if they would fit.\nAssistant: I see. In that case, how about this umbrella? It's very light.\nWoman: It really is light. My mother always keeps an umbrella in her bag, so I think she'll be happy with a light one. I'll take this.\nAssistant: Thank you very much. Shall I wrap it as a present?",
+      "zhHant": "百貨公司裡，女人和店員正在說話。\n女人要買什麼？\n女：不好意思，我在找要送媽媽的生日禮物。\n店員：歡迎光臨。這條手帕您覺得怎麼樣？有很多顏色。\n女：很漂亮。不過手帕去年送過了。\n店員：那麼，這雙手套怎麼樣？接下來天氣會變冷。\n女：嗯……我媽媽的手很小，不知道合不合。\n店員：這樣啊。那麼，這把傘怎麼樣？非常輕喔。\n女：真的很輕呢。我媽媽總是在包包裡放一把傘，輕的她一定會很高興。請給我這個。\n店員：謝謝您。要幫您包裝成禮物嗎？"
+    },
+    "explain": {
+      "en": "She gave a handkerchief last year, and she is not sure the gloves would fit her mother's small hands ({合|あ}うかどうかわからない). The umbrella is light, and her mother always carries one in her bag, so she says これをください (I'll take this). A wallet is never offered.",
+      "zhHant": "手帕去年已經送過了；手套則因為媽媽的手很小，「{合|あ}うかどうかわからない」（不知道合不合）。傘很輕，媽媽又總是在包包裡放一把傘，所以她說「これをください」（請給我這個）。對話中沒有提到錢包。"
+    }
+  },
+  {
+    "id": "n4-ls-004",
+    "format": "task",
+    "title": { "en": "Arriving at an inn", "zhHant": "抵達旅館" },
+    "setup": "{旅館|りょかん}で{男|おとこ}の{人|ひと}と{旅館|りょかん}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "いらっしゃいませ。お{部屋|へや}は{二階|にかい}でございます。お{食事|しょくじ}は{七時|しちじ}からです。" },
+      { "speaker": "M", "ja": "ありがとうございます。まだ{五時|ごじ}ですね。{先|さき}にお{風呂|ふろ}に{入|はい}ってもいいですか。" },
+      { "speaker": "F", "ja": "{申|もう}し{訳|わけ}ございません。{今|いま}、お{風呂|ふろ}を{掃除|そうじ}しておりまして、{六時|ろくじ}からになります。" },
+      { "speaker": "M", "ja": "そうですか。じゃ、それまで、ちょっと{近|ちか}くを{散歩|さんぽ}してこようかな。" },
+      { "speaker": "F", "ja": "あ、お{客様|きゃくさま}、{外|そと}は{先|さき}ほど{雨|あめ}が{降|ふ}り{出|だ}しましたよ。" },
+      { "speaker": "M", "ja": "え、{雨|あめ}ですか。じゃ、{散歩|さんぽ}はやめて、お{風呂|ふろ}の{時間|じかん}まで{部屋|へや}で{休|やす}みます。" },
+      { "speaker": "F", "ja": "かしこまりました。では、お{部屋|へや}にご{案内|あんない}いたします。" }
+    ],
+    "options": ["お{風呂|ふろ}に{入|はい}る", "{散歩|さんぽ}に{行|い}く", "{部屋|へや}で{休|やす}む", "{食事|しょくじ}をする"],
+    "answer": 2,
+    "translation": {
+      "en": "At a Japanese inn, a man and a member of the staff are talking.\nWhat will the man do first?\nStaff: Welcome. Your room is on the second floor. Dinner is from 7 o'clock.\nMan: Thank you. It's still only 5 o'clock. May I take a bath first?\nStaff: I'm very sorry. We are cleaning the bath right now, so it will be open from 6 o'clock.\nMan: I see. Then maybe I'll go for a little walk nearby until then.\nStaff: Oh, sir, it started raining outside a little while ago.\nMan: Oh, it's raining? Then I won't go for a walk. I'll rest in my room until the bath opens.\nStaff: Certainly. Let me show you to your room.",
+      "zhHant": "日式旅館裡，男人和服務人員正在說話。\n男人接下來首先要做什麼？\n服務人員：歡迎光臨。您的房間在二樓。晚餐7點開始。\n男：謝謝。現在才5點呢。可以先去泡澡嗎？\n服務人員：非常抱歉。浴池現在正在打掃，6點才開放。\n男：這樣啊。那在那之前，我去附近散散步好了。\n服務人員：啊，客人，外面剛才開始下雨了喔。\n男：咦，下雨了啊。那就不散步了，在房間休息到可以泡澡的時間。\n服務人員：好的。那我帶您到房間。"
+    },
+    "explain": {
+      "en": "It is only 5 o'clock: dinner is at 7, and the bath opens at 6 because it is being cleaned. He thinks about a walk, but it has started to rain, so he says {散歩|さんぽ}はやめて…{部屋|へや}で{休|やす}みます (I'll skip the walk and rest in my room). The bath and dinner come later.",
+      "zhHant": "現在才5點：晚餐7點，浴池因為在打掃要6點才開。他本來想去散步，但外面開始下雨了，所以說「{散歩|さんぽ}はやめて…{部屋|へや}で{休|やす}みます」（不散步了，在房間休息）。泡澡和吃飯都是之後的事。"
+    }
+  },
+  {
+    "id": "n4-ls-005",
+    "format": "task",
+    "title": { "en": "Getting there from the station", "zhHant": "從車站過去" },
+    "setup": "{電話|でんわ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はこのあとどうやって{男|おとこ}の{人|ひと}の{家|いえ}へ{行|い}きますか。",
+    "script": [
+      { "speaker": "M", "ja": "もしもし、{今|いま}どこ？" },
+      { "speaker": "F", "ja": "{今|いま}、{駅|えき}に{着|つ}いたところ。ここからどうやって{行|い}けばいい？" },
+      { "speaker": "M", "ja": "{歩|ある}いて{十五分|じゅうごふん}ぐらいだけど、{道|みち}がちょっと{複雑|ふくざつ}なんだ。{迎|むか}えに{行|い}こうか。" },
+      { "speaker": "F", "ja": "ううん、{悪|わる}いから、いいよ。タクシーに{乗|の}ろうかな。" },
+      { "speaker": "M", "ja": "{駅|えき}の{前|まえ}は、この{時間|じかん}、タクシーがなかなか{来|こ}ないよ。それより、{三番|さんばん}のバスに{乗|の}れば、うちのすぐ{前|まえ}で{降|お}りられるよ。" },
+      { "speaker": "F", "ja": "そうなんだ。バスはすぐ{来|く}る？" },
+      { "speaker": "M", "ja": "うん、{五分|ごふん}おきに{来|く}るから、すぐ{乗|の}れると{思|おも}う。" },
+      { "speaker": "F", "ja": "わかった。じゃ、そうする。{着|つ}いたら{電話|でんわ}するね。" }
+    ],
+    "options": ["タクシーに{乗|の}る", "バスに{乗|の}る", "{歩|ある}いて{行|い}く", "{迎|むか}えに{来|き}てもらう"],
+    "answer": 1,
+    "translation": {
+      "en": "A man and a woman are talking on the phone.\nHow will the woman get to the man's house?\nMan: Hello, where are you now?\nWoman: I've just arrived at the station. How do I get to your place from here?\nMan: It's about fifteen minutes on foot, but the way is a bit complicated. Shall I come and pick you up?\nWoman: No, that's too much trouble for you, it's fine. Maybe I'll take a taxi.\nMan: At this time of day, taxis hardly ever come to the front of the station. Instead, if you take the number 3 bus, you can get off right in front of my place.\nWoman: Oh, really. Does the bus come soon?\nMan: Yes, it comes every five minutes, so I think you can get on soon.\nWoman: Got it. I'll do that, then. I'll call you when I arrive.",
+      "zhHant": "男人和女人正在講電話。\n女人接下來要怎麼去男人家？\n男：喂，妳現在在哪裡？\n女：我剛到車站。從這裡要怎麼過去？\n男：走路大概15分鐘，不過路有點複雜。要不要我去接妳？\n女：不用了，太麻煩你了。我搭計程車好了。\n男：這個時間，車站前面計程車很難等到喔。不如搭3號公車，就可以在我家正前面下車。\n女：原來如此。公車很快就會來嗎？\n男：嗯，每5分鐘一班，應該馬上就能搭到。\n女：知道了，那就這樣。到了再打電話給你。"
+    },
+    "explain": {
+      "en": "She turns down being picked up (ううん、{悪|わる}いから、いいよ), and the man says taxis rarely come at this hour. He suggests the number 3 bus, which stops right in front of his home, and she answers じゃ、そうする (I'll do that). Walking takes fifteen minutes on a confusing route, and nobody chooses it.",
+      "zhHant": "她用「ううん、{悪|わる}いから、いいよ」婉拒對方來接；男人又說這個時間計程車很難等。他建議搭3號公車，可以在他家正前面下車，她回答「じゃ、そうする」（那就這樣）。走路要15分鐘而且路很複雜，沒有人選這個方法。"
+    }
+  },
+  {
+    "id": "n4-ls-006",
+    "format": "task",
+    "title": { "en": "Before going out", "zhHant": "出門之前" },
+    "setup": "{家|いえ}でお{父|とう}さんと{娘|むすめ}が{話|はな}しています。",
+    "question": "{娘|むすめ}はこのあと{何|なに}をしますか。",
+    "script": [
+      { "speaker": "M", "ja": "ゆみ、{出|で}かける{前|まえ}に、ちょっと{手伝|てつだ}ってくれないか。" },
+      { "speaker": "F", "ja": "いいけど、{急|いそ}いでるから、{早|はや}くね。" },
+      { "speaker": "M", "ja": "{台所|だいどころ}のお{皿|さら}を{洗|あら}っておいてほしいんだ。" },
+      { "speaker": "F", "ja": "お{皿|さら}なら、さっき{私|わたし}が{全部|ぜんぶ}{洗|あら}ったよ。" },
+      { "speaker": "M", "ja": "そうか、ありがとう。じゃ、ごみを{出|だ}してくれる？" },
+      { "speaker": "F", "ja": "ごみは、{朝|あさ}、お{母|かあ}さんがもう{出|だ}したよ。" },
+      { "speaker": "M", "ja": "そうか。じゃあ、{二階|にかい}の{窓|まど}があいたままなんだ。{雨|あめ}が{降|ふ}るらしいから、{閉|し}めてきてくれる？" },
+      { "speaker": "F", "ja": "わかった。すぐ{閉|し}めてくる。" }
+    ],
+    "options": ["{皿|さら}を{洗|あら}う", "ごみを{出|だ}す", "{窓|まど}を{閉|し}める", "{傘|かさ}を{持|も}っていく"],
+    "answer": 2,
+    "translation": {
+      "en": "At home, a father and his daughter are talking.\nWhat will the daughter do now?\nFather: Yumi, could you help me a little before you go out?\nDaughter: Okay, but I'm in a hurry, so make it quick.\nFather: I'd like you to wash the dishes in the kitchen.\nDaughter: If it's the dishes, I washed them all a little while ago.\nFather: Oh, thanks. Then will you take out the garbage?\nDaughter: Mom already took the garbage out this morning.\nFather: I see. Well then, the window upstairs has been left open. It's supposed to rain, so could you go and close it?\nDaughter: Okay. I'll go and close it right now.",
+      "zhHant": "家裡，爸爸和女兒正在說話。\n女兒接下來要做什麼？\n爸爸：由美，出門前可以幫我一下嗎？\n女兒：可以啊，不過我在趕時間，快一點喔。\n爸爸：我想請妳把廚房的盤子洗一洗。\n女兒：盤子的話，我剛才全部洗好了。\n爸爸：這樣啊，謝謝。那可以幫我倒垃圾嗎？\n女兒：垃圾媽媽早上已經拿出去了。\n爸爸：這樣啊。那，二樓的窗戶一直開著。好像會下雨，可以去把它關上嗎？\n女兒：知道了，我馬上去關。"
+    },
+    "explain": {
+      "en": "The father asks for three things, but the dishes are already washed (さっき{私|わたし}が{全部|ぜんぶ}{洗|あら}った), and the garbage went out this morning. The window upstairs is still open and rain is expected, so she says すぐ{閉|し}めてくる (I'll go and close it now). Rain is mentioned, but nobody talks about taking an umbrella.",
+      "zhHant": "爸爸拜託了三件事，但盤子「さっき{私|わたし}が{全部|ぜんぶ}{洗|あら}った」（剛才全部洗好了），垃圾早上也已經拿出去了。二樓的窗戶還開著，又好像會下雨，所以她說「すぐ{閉|し}めてくる」（我馬上去關）。對話雖然提到下雨，但沒有人說要帶傘。"
+    }
+  },
+  {
+    "id": "n4-ls-007",
+    "format": "task",
+    "title": { "en": "At the hospital reception", "zhHant": "在醫院櫃檯" },
+    "setup": "{病院|びょういん}の{受付|うけつけ}で{男|おとこ}の{人|ひと}と{受付|うけつけ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "こんにちは。{今日|きょう}はどうなさいましたか。" },
+      { "speaker": "M", "ja": "{昨日|きのう}から、のどが{痛|いた}くて、{熱|ねつ}もあるんです。" },
+      { "speaker": "F", "ja": "そうですか。こちらは{初|はじ}めてですか。" },
+      { "speaker": "M", "ja": "はい、{初|はじ}めてです。" },
+      { "speaker": "F", "ja": "では、この{紙|かみ}に、お{名前|なまえ}とご{住所|じゅうしょ}を{書|か}いてください。" },
+      { "speaker": "M", "ja": "はい。" },
+      { "speaker": "F", "ja": "あ、すみません。{書|か}く{前|まえ}に、あちらで{熱|ねつ}を{測|はか}ってきていただけますか。" },
+      { "speaker": "M", "ja": "わかりました。{紙|かみ}は、{書|か}いたらここに{持|も}ってくればいいですか。" },
+      { "speaker": "F", "ja": "はい。そのあとは、お{名前|なまえ}を{呼|よ}ぶまで、いすに{座|すわ}ってお{待|ま}ちください。" }
+    ],
+    "options": ["{熱|ねつ}を{測|はか}る", "{紙|かみ}に{名前|なまえ}と{住所|じゅうしょ}を{書|か}く", "いすに{座|すわ}って{待|ま}つ", "{薬|くすり}をもらう"],
+    "answer": 0,
+    "translation": {
+      "en": "At the reception of a hospital, a man and the receptionist are talking.\nWhat will the man do first?\nReceptionist: Hello. What seems to be the problem today?\nMan: Since yesterday my throat has been sore, and I have a fever too.\nReceptionist: I see. Is this your first visit here?\nMan: Yes, it is.\nReceptionist: Then please write your name and address on this form.\nMan: Okay.\nReceptionist: Oh, sorry. Before you write it, could you go over there and take your temperature?\nMan: Sure. Should I bring the form here when I've filled it in?\nReceptionist: Yes. After that, please sit down and wait until we call your name.",
+      "zhHant": "醫院的櫃檯，男人和櫃檯人員正在說話。\n男人接下來首先要做什麼？\n櫃檯人員：您好。今天哪裡不舒服呢？\n男：從昨天開始喉嚨痛，也有發燒。\n櫃檯人員：這樣啊。您是第一次來這裡嗎？\n男：是的，第一次。\n櫃檯人員：那麼，請在這張紙上寫您的名字和地址。\n男：好的。\n櫃檯人員：啊，不好意思。寫之前，可以先去那邊量一下體溫嗎？\n男：知道了。紙寫好以後，拿來這裡就可以了嗎？\n櫃檯人員：是的。之後請坐在椅子上，等我們叫您的名字。"
+    },
+    "explain": {
+      "en": "The receptionist first asks him to fill in the form, then corrects herself: {書|か}く{前|まえ}に…{熱|ねつ}を{測|はか}ってきていただけますか (before writing, could you take your temperature?). So taking his temperature comes first, then the form, then waiting on a chair. Medicine is not mentioned.",
+      "zhHant": "櫃檯人員先請他填表，接著又改口說「{書|か}く{前|まえ}に…{熱|ねつ}を{測|はか}ってきていただけますか」（寫之前，可以先去量體溫嗎）。所以順序是先量體溫，再填表，最後坐在椅子上等。對話中沒有提到拿藥。"
+    }
+  },
+  {
+    "id": "n4-ls-008",
+    "format": "task",
+    "title": { "en": "Homework for next week", "zhHant": "下週的作業" },
+    "setup": "{日本語|にほんご}{学校|がっこう}で{先生|せんせい}と{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}は{来週|らいしゅう}までに{何|なに}をしなければなりませんか。",
+    "script": [
+      { "speaker": "F", "ja": "{来週|らいしゅう}の{授業|じゅぎょう}では、みなさんに{自分|じぶん}の{国|くに}の{料理|りょうり}を{紹介|しょうかい}してもらいます。" },
+      { "speaker": "M", "ja": "{先生|せんせい}、{作文|さくぶん}を{書|か}いてくるんですか。" },
+      { "speaker": "F", "ja": "いいえ、{書|か}かなくてもいいです。{三分|さんぷん}ぐらい{話|はな}せるように、{練習|れんしゅう}してきてください。" },
+      { "speaker": "M", "ja": "{料理|りょうり}の{写真|しゃしん}を{持|も}ってきたほうがいいですか。" },
+      { "speaker": "F", "ja": "あったらいいですね。でも、なくてもかまいませんよ。" },
+      { "speaker": "M", "ja": "{話|はな}すとき、メモを{見|み}てもいいですか。" },
+      { "speaker": "F", "ja": "それはだめです。{何|なに}も{見|み}ないで{話|はな}せるように、よく{練習|れんしゅう}してきてくださいね。" }
+    ],
+    "options": ["{作文|さくぶん}を{書|か}く", "{話|はな}す{練習|れんしゅう}をする", "{料理|りょうり}の{写真|しゃしん}を{用意|ようい}する", "メモを{作|つく}る"],
+    "answer": 1,
+    "translation": {
+      "en": "At a Japanese language school, a teacher and a male student are talking.\nWhat does the student have to do by next week?\nTeacher: In next week's class, I'll have each of you introduce a dish from your own country.\nStudent: Teacher, should we write an essay and bring it?\nTeacher: No, you don't need to write anything. Please practice so that you can talk for about three minutes.\nStudent: Should we bring photos of the food?\nTeacher: It would be nice if you have some. But it's fine if you don't.\nStudent: When we talk, may we look at notes?\nTeacher: No, you may not. Please practice well so that you can talk without looking at anything.",
+      "zhHant": "日語學校裡，老師和男學生正在說話。\n男學生下週之前必須做什麼？\n老師：下週的課，要請大家介紹自己國家的料理。\n學生：老師，要寫作文帶來嗎？\n老師：不用，不寫也可以。請練習到能說3分鐘左右。\n學生：最好帶料理的照片來嗎？\n老師：有的話很好。不過沒有也沒關係喔。\n學生：說的時候，可以看筆記嗎？\n老師：那不行。請好好練習，讓自己什麼都不看也能說。"
+    },
+    "explain": {
+      "en": "The essay is not needed ({書|か}かなくてもいいです), and photos are optional (なくてもかまいません). Notes are not allowed while speaking, so there is no point in making them. The one thing the teacher asks for is {練習|れんしゅう}してきてください: practice talking for about three minutes.",
+      "zhHant": "作文「{書|か}かなくてもいいです」（不寫也可以）；照片「なくてもかまいません」（沒有也沒關係）；說的時候不能看筆記，所以也不需要準備筆記。老師唯一要求的是「{練習|れんしゅう}してきてください」，也就是練習說3分鐘左右。"
+    }
+  },
+  {
+    "id": "n4-ls-009",
+    "format": "task",
+    "title": { "en": "Visiting a friend in hospital", "zhHant": "去醫院探病" },
+    "setup": "{大学|だいがく}で{男|おとこ}の{学生|がくせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}はお{見舞|みま}いに{何|なに}を{持|も}っていきますか。",
+    "script": [
+      { "speaker": "M", "ja": "{明日|あした}、{山下|やました}くんのお{見舞|みま}いに{行|い}くんだけど、{何|なに}を{持|も}っていったらいいかな。" },
+      { "speaker": "F", "ja": "お{花|はな}はどう？" },
+      { "speaker": "M", "ja": "あの{病院|びょういん}は、{花|はな}を{持|も}っていってはいけないんだって。" },
+      { "speaker": "F", "ja": "そうなんだ。じゃ、{果物|くだもの}は？" },
+      { "speaker": "M", "ja": "{果物|くだもの}は、お{母|かあ}さんが{毎日|まいにち}たくさん{持|も}ってくるって{言|い}ってた。" },
+      { "speaker": "F", "ja": "じゃ、{漫画|まんが}はどう？{入院|にゅういん}していると、{暇|ひま}でしょう。" },
+      { "speaker": "M", "ja": "いいね。{山下|やました}くん、{漫画|まんが}が{大好|だいす}きだから、{喜|よろこ}ぶと{思|おも}う。そうするよ。" }
+    ],
+    "options": ["{花|はな}", "{果物|くだもの}", "お{菓子|かし}", "{漫画|まんが}"],
+    "answer": 3,
+    "translation": {
+      "en": "At a university, a male student and a female student are talking.\nWhat will the male student take when he visits his friend in hospital?\nMan: I'm going to visit Yamashita-kun in hospital tomorrow. What should I take?\nWoman: How about flowers?\nMan: I heard you're not allowed to take flowers into that hospital.\nWoman: Really? Then how about fruit?\nMan: He said his mom brings lots of fruit every day.\nWoman: Then how about manga? Being in hospital must be boring.\nMan: Good idea. Yamashita-kun loves manga, so I think he'll be happy. I'll do that.",
+      "zhHant": "大學裡，男學生和女學生正在說話。\n男學生要帶什麼去探病？\n男：我明天要去探望山下，該帶什麼去好呢？\n女：花怎麼樣？\n男：聽說那家醫院不能帶花進去。\n女：這樣啊。那水果呢？\n男：水果的話，他說他媽媽每天都會帶很多過去。\n女：那漫畫怎麼樣？住院的時候很無聊吧。\n男：好耶。山下超愛漫畫的，我想他會很高興。就這麼辦。"
+    },
+    "explain": {
+      "en": "Flowers are not allowed at that hospital ({持|も}っていってはいけないんだって), and his mother already brings plenty of fruit every day. When the woman suggests manga, he agrees because Yamashita-kun loves it: そうするよ (I'll do that). Sweets are never mentioned.",
+      "zhHant": "那家醫院「{持|も}っていってはいけないんだって」（聽說不能帶花去），水果則是他媽媽每天都會帶很多。女學生提議帶漫畫，因為山下很喜歡漫畫，男學生回答「そうするよ」（就這麼辦）。對話中沒有提到點心。"
+    }
+  }
+]

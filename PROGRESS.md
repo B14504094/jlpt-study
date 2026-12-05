@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-05. **Phase 1 (N5) is live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, 17 core and expression topics, reading, listening, the JLPT guide, a timed mock exam and the study path. Next: Phase 2 (N4), with every module.
+Last updated: 2026-12-05. **Phases 1 and 2 (N5, N4) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items) and the study path. Next: Phase 3 (N3), being written now.
 
 ## Counts
 
@@ -10,7 +10,8 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 | Level | Kana | Kanji | Words | Grammar | Conjugation | Topics | Reading | Listening | Mock | Path |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | N5 | 234 | 79 (8 lessons) | 712 (36 lessons) | 84 (14 lessons) | 127 verbs · 87 adj. + noun + だ | 17 pages · 265 quiz | 9 passages + 2 cloze | 29 scripts | 14 item types | 88 steps |
-| N4–N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| N4 | – | 166 (17 lessons) | 659 (33 lessons) | 111 (16 lessons) | 244 verbs · 60 adj. | 15 pages · 196 quiz | 10 passages + 2 cloze | 32 scripts | 15 item types (+ 用法) | 93 steps |
+| N3–N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Done
 
@@ -43,10 +44,16 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
   19. *Coverage* `npm run coverage` (`scripts/coverage.ts`).
   - *Navigation:* a Learn tab (`/learn`) lists the path, foundations, conjugation, topics and exam skills; the level page has Vocabulary, Grammar, Kanji, Reading and Listening tabs.
 - **Credits** for KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0, © Ulrich Apel), the kanji level lists (Jonathan Waller, CC BY, via davidluzgouveia/kanji-data, MIT) and jlpt.jp are on the About page, in `LICENSE-DATA.md` and in `README.md`.
-- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (207 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
+- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (211 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
 - **Deploy workflow:** `.github/workflows/deploy.yml` (validate, coverage, test, build, publish to GitHub Pages on push to `main`).
 
 ## Next
+
+**Phase 2 (N4) done (2026-12-05).** Every module, 用法 (usage) items in the checkpoint and the mock (`UsageSchema`, `usageQuestion`; `data:check` verifies each option contains the word), `npm run data:path -- <level>` drafts the study path (N4's topic order then adjusted by hand), the N4 grammar ids are linked from the N4 forms in `content/conjugation/reference.json`, and a test checks that every finished level supplies its whole mock.
+
+**In progress: Phase 3 (N3).**
+- All levels imported: N3 2123 words / 367 kanji, N2 1770 / 367, N1 2694 / 1232 (`content/vocab/<level>/base.json` + `todo/`, `content/kanji/<level>/base.json`, strokes). The importer drops a stray する from noun readings (but not from verbs ending in る such as 擦る) and supports `"affix": false` overrides.
+- N3 grammar outline written (116 points, 17 lessons). Vocabulary batches 01–16 and grammar lessons 1–17 are being written; then batches 17–36, kanji notes, 14 topics, reading (short, medium, long, info, cloze), listening (task, point, summary, utterance, quick) and the checkpoint with 用法 items. Check each file with `npm run data:check` before merging.
 
 **Phases 2–5: N4, N3, N2, N1**, one level per phase, each with **every module**. Follow "Workflow for one level" in
 `content/README.md`. A phase is done when the level is in `content/levels.json` and `npm run check` and `npm run e2e` pass;
@@ -74,7 +81,7 @@ Every phase includes:
 | 4 · N2 | particles, conjunctions, keigo, casual, onomatopoeia, idioms, proverbs, **四字熟語**, loanwords, confusables (10) | short, medium, integrated, thematic, info, cloze | task, point, summary, quick, integrated | `wordFormation` (語形成) |
 | 5 · N1 | particles, conjunctions, keigo, onomatopoeia, idioms, proverbs, **四字熟語**, loanwords, confusables (9) | short, medium, long, integrated, thematic, info, cloze | task, point, summary, quick, integrated | — |
 
-Also with N4: add the ids of the N4 grammar points to the `grammar` lists of the N4 forms (可能, 意向, ば, たら, 命令, 禁止, 受身, 使役, 使役受身) in `content/conjugation/reference.json`; until then those cards say the grammar arrives with the N4 lessons.
+Phase 2 (N4) is done: all of the above, and the N4 forms (可能, 意向, ば, たら, 命令, 禁止, 受身, 使役, 使役受身) in `content/conjugation/reference.json` link to their N4 grammar points.
 
 ## Deploying
 

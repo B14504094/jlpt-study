@@ -1,0 +1,10451 @@
+[
+  {
+    "id": "n4-v-0001",
+    "word": "踏む",
+    "reading": "ふむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to step on",
+      "to tread on",
+      "to trample on"
+    ],
+    "hint": "to step on, to tread on",
+    "jmdictId": "1450270"
+  },
+  {
+    "id": "n4-v-0002",
+    "word": "〜区",
+    "reading": "く",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ward",
+      "borough",
+      "city (in Tokyo)"
+    ],
+    "hint": "~ district, ~ ward, ~ borough",
+    "jmdictId": "1244080"
+  },
+  {
+    "id": "n4-v-0003",
+    "word": "すっと",
+    "reading": "すっと",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "straight",
+      "quickly",
+      "directly"
+    ],
+    "hint": "straight, quickly",
+    "jmdictId": "1006140"
+  },
+  {
+    "id": "n4-v-0004",
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to steal",
+      "to plagiarize",
+      "to steal (a technique, idea, etc.)"
+    ],
+    "hint": "to steal; to rob",
+    "jmdictId": "1448440"
+  },
+  {
+    "id": "n4-v-0005",
+    "word": "たいてい",
+    "reading": "たいてい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "adjType": "na",
+    "en": [
+      "mostly",
+      "ordinarily",
+      "usually"
+    ],
+    "hint": "generally, usually",
+    "alt": [
+      "大抵"
+    ],
+    "jmdictId": "1414580"
+  },
+  {
+    "id": "n4-v-0006",
+    "word": "とうとう",
+    "reading": "とうとう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "finally",
+      "at last",
+      "in the end"
+    ],
+    "hint": "finally, at last",
+    "jmdictId": "1449890"
+  },
+  {
+    "id": "n4-v-0007",
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gasoline",
+      "petrol"
+    ],
+    "hint": "gasoline, petrol",
+    "jmdictId": "1040250"
+  },
+  {
+    "id": "n4-v-0008",
+    "word": "鳴る",
+    "reading": "なる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to sound",
+      "to ring",
+      "to resound"
+    ],
+    "hint": "to sound, to ring (v.i.)",
+    "jmdictId": "1532910"
+  },
+  {
+    "id": "n4-v-0009",
+    "word": "しっかり",
+    "reading": "しっかり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "tightly (holding on)",
+      "firmly",
+      "securely"
+    ],
+    "hint": "firmly, steady",
+    "jmdictId": "1594400"
+  },
+  {
+    "id": "n4-v-0010",
+    "word": "生きる",
+    "reading": "いきる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to live",
+      "to exist",
+      "to devote one's life (to)",
+      "to live (for)"
+    ],
+    "hint": "to live",
+    "jmdictId": "1378520"
+  },
+  {
+    "id": "n4-v-0011",
+    "word": "苦い",
+    "reading": "にがい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "bitter (taste)",
+      "sour (expression, look)",
+      "bitter"
+    ],
+    "hint": "bitter",
+    "jmdictId": "1244310"
+  },
+  {
+    "id": "n4-v-0012",
+    "word": "沸く",
+    "reading": "わく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to grow hot (e.g. water)",
+      "to boil"
+    ],
+    "hint": "to boil, to grow hot",
+    "jmdictId": "1606680"
+  },
+  {
+    "id": "n4-v-0013",
+    "word": "意見",
+    "reading": "いけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opinion",
+      "view",
+      "comment"
+    ],
+    "hint": "opinion, view, idea",
+    "jmdictId": "1156530"
+  },
+  {
+    "id": "n4-v-0014",
+    "word": "やはり",
+    "reading": "やはり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as expected",
+      "sure enough",
+      "just as one thought"
+    ],
+    "hint": "as I thought, absolutely",
+    "alt": [
+      "やっぱり"
+    ],
+    "jmdictId": "2772770"
+  },
+  {
+    "id": "n4-v-0015",
+    "word": "漫画",
+    "reading": "まんが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cartoon",
+      "comic",
+      "comic strip"
+    ],
+    "hint": "comic (book), cartoon",
+    "jmdictId": "1526920"
+  },
+  {
+    "id": "n4-v-0016",
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stereo (sound)",
+      "stereo (player, set)"
+    ],
+    "hint": "stereo",
+    "jmdictId": "1070650"
+  },
+  {
+    "id": "n4-v-0017",
+    "word": "医学",
+    "reading": "いがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "medicine",
+      "medical science"
+    ],
+    "hint": "medical science",
+    "jmdictId": "1159810"
+  },
+  {
+    "id": "n4-v-0018",
+    "word": "テキスト",
+    "reading": "テキスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "text"
+    ],
+    "hint": "text; text book",
+    "jmdictId": "1079290"
+  },
+  {
+    "id": "n4-v-0019",
+    "word": "月",
+    "reading": "つき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "month",
+      "Moon",
+      "(a) moon",
+      "natural satellite"
+    ],
+    "hint": "month; moon",
+    "jmdictId": "1255430"
+  },
+  {
+    "id": "n4-v-0020",
+    "word": "折る",
+    "reading": "おる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to break",
+      "to fracture",
+      "to break off"
+    ],
+    "hint": "to snap, to break; to bend",
+    "jmdictId": "1385910"
+  },
+  {
+    "id": "n4-v-0021",
+    "word": "〜会",
+    "reading": "かい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "meeting",
+      "assembly",
+      "party"
+    ],
+    "hint": "~ meeting",
+    "jmdictId": "1198170"
+  },
+  {
+    "id": "n4-v-0022",
+    "word": "うかがう",
+    "reading": "うかがう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to ask",
+      "to inquire"
+    ],
+    "hint": "to ask",
+    "jmdictId": "1305700"
+  },
+  {
+    "id": "n4-v-0023",
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be heard",
+      "to be audible",
+      "to reach one's ears"
+    ],
+    "hint": "to be heard, to be audible",
+    "jmdictId": "1591150"
+  },
+  {
+    "id": "n4-v-0024",
+    "word": "僕",
+    "reading": "ぼく",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "I",
+      "me"
+    ],
+    "hint": "I (used by men towards those of equal or lower status)",
+    "jmdictId": "1521400"
+  },
+  {
+    "id": "n4-v-0025",
+    "word": "必ず",
+    "reading": "かならず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "always",
+      "without exception",
+      "necessarily"
+    ],
+    "hint": "surely, certainly",
+    "jmdictId": "1487400"
+  },
+  {
+    "id": "n4-v-0026",
+    "word": "壊す",
+    "reading": "こわす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to break",
+      "to destroy",
+      "to demolish",
+      "to break (a bill, etc.)"
+    ],
+    "hint": "to break, to break down",
+    "jmdictId": "1199890"
+  },
+  {
+    "id": "n4-v-0027",
+    "word": "怒る",
+    "reading": "おこる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to get angry",
+      "to get mad",
+      "to lose one's temper"
+    ],
+    "hint": "to get angry; to scold angrily",
+    "jmdictId": "1445690"
+  },
+  {
+    "id": "n4-v-0028",
+    "word": "床屋",
+    "reading": "とこや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "barbershop",
+      "barber shop",
+      "barber"
+    ],
+    "hint": "barber's (shop)",
+    "jmdictId": "1349410"
+  },
+  {
+    "id": "n4-v-0029",
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "motorcycle",
+      "motorbike"
+    ],
+    "hint": "motorcycle (lit: auto-bi(ke))",
+    "jmdictId": "1032030"
+  },
+  {
+    "id": "n4-v-0030",
+    "word": "運動",
+    "reading": "うんどう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "exercise",
+      "physical training",
+      "workout"
+    ],
+    "hint": "exercise",
+    "jmdictId": "1172910"
+  },
+  {
+    "id": "n4-v-0031",
+    "word": "止む",
+    "reading": "やむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to cease",
+      "to stop",
+      "to be over"
+    ],
+    "hint": "to cease, to stop",
+    "jmdictId": "1310640"
+  },
+  {
+    "id": "n4-v-0032",
+    "word": "もし",
+    "reading": "もし",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "if",
+      "in case",
+      "supposing"
+    ],
+    "hint": "if",
+    "jmdictId": "1012500"
+  },
+  {
+    "id": "n4-v-0033",
+    "word": "表",
+    "reading": "おもて",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "surface",
+      "front (of a building, etc.)",
+      "obverse side (i.e. \"head\") of a coin"
+    ],
+    "hint": "surface; front; outside",
+    "jmdictId": "1489340"
+  },
+  {
+    "id": "n4-v-0034",
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "university student",
+      "college student"
+    ],
+    "hint": "college student, university student",
+    "jmdictId": "1413260"
+  },
+  {
+    "id": "n4-v-0035",
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "driver",
+      "chauffeur"
+    ],
+    "hint": "driver (by occupation)",
+    "jmdictId": "1172870"
+  },
+  {
+    "id": "n4-v-0036",
+    "word": "予習",
+    "reading": "よしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "preparation for a lesson"
+    ],
+    "hint": "preparation of lessons (for class)",
+    "jmdictId": "1543070"
+  },
+  {
+    "id": "n4-v-0037",
+    "word": "心配",
+    "reading": "しんぱい",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "worry",
+      "concern",
+      "anxiety"
+    ],
+    "hint": "worry, concern",
+    "jmdictId": "1360930"
+  },
+  {
+    "id": "n4-v-0038",
+    "word": "別",
+    "reading": "べつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "adjType": "na",
+    "en": [
+      "distinction",
+      "difference",
+      "discrimination",
+      "separate"
+    ],
+    "hint": "distinction, different",
+    "jmdictId": "1509430"
+  },
+  {
+    "id": "n4-v-0039",
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "extremely",
+      "exceedingly"
+    ],
+    "hint": "extremely; very",
+    "jmdictId": "1484930"
+  },
+  {
+    "id": "n4-v-0040",
+    "word": "お宅",
+    "reading": "おたく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "your house",
+      "your home",
+      "your family"
+    ],
+    "hint": "(someone else's) house; home -- polite word for 家 (いえ) --",
+    "jmdictId": "1002400"
+  },
+  {
+    "id": "n4-v-0041",
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "soft",
+      "tender",
+      "supple"
+    ],
+    "hint": "soft (in reference to texture), tender",
+    "jmdictId": "1605630"
+  },
+  {
+    "id": "n4-v-0042",
+    "word": "拾う",
+    "reading": "ひろう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to find (and pick up; something someone has dropped)"
+    ],
+    "hint": "to pick up (something), to find",
+    "jmdictId": "1332570"
+  },
+  {
+    "id": "n4-v-0043",
+    "word": "〜ございます",
+    "reading": "ございます",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "to be",
+      "to exist"
+    ],
+    "hint": "to be (polite), to exist",
+    "jmdictId": "1612690"
+  },
+  {
+    "id": "n4-v-0044",
+    "word": "気",
+    "reading": "き",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spirit",
+      "mind",
+      "heart",
+      "mood"
+    ],
+    "hint": "spirit, mood",
+    "jmdictId": "1221520"
+  },
+  {
+    "id": "n4-v-0045",
+    "word": "比べる",
+    "reading": "くらべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to compare",
+      "to make a comparison (between)"
+    ],
+    "hint": "to compare",
+    "jmdictId": "1483540"
+  },
+  {
+    "id": "n4-v-0046",
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "almost",
+      "nearly",
+      "mostly"
+    ],
+    "hint": "mostly, almost",
+    "jmdictId": "1522050"
+  },
+  {
+    "id": "n4-v-0047",
+    "word": "つもり",
+    "reading": "つもり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "intention",
+      "plan",
+      "purpose"
+    ],
+    "hint": "intention, plan",
+    "jmdictId": "1382980"
+  },
+  {
+    "id": "n4-v-0048",
+    "word": "郊外",
+    "reading": "こうがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suburb",
+      "residential area on the outskirt of a city",
+      "commuter belt"
+    ],
+    "hint": "suburb, outskirts",
+    "jmdictId": "1282490"
+  },
+  {
+    "id": "n4-v-0049",
+    "word": "だめ",
+    "reading": "だめ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "no good",
+      "not serving its purpose",
+      "useless"
+    ],
+    "hint": "useless, no good, hopeless",
+    "jmdictId": "1409110"
+  },
+  {
+    "id": "n4-v-0050",
+    "word": "売り場",
+    "reading": "うりば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "selling area",
+      "counter",
+      "section"
+    ],
+    "hint": "place where things are sold",
+    "jmdictId": "1588550"
+  },
+  {
+    "id": "n4-v-0051",
+    "word": "正月",
+    "reading": "しょうがつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "New Year (esp. first three days)"
+    ],
+    "hint": "New Year, New Year's Day",
+    "jmdictId": "1377030"
+  },
+  {
+    "id": "n4-v-0052",
+    "word": "規則",
+    "reading": "きそく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rule",
+      "regulation"
+    ],
+    "hint": "rule, regulation",
+    "jmdictId": "1223021"
+  },
+  {
+    "id": "n4-v-0053",
+    "word": "うん",
+    "reading": "うん",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "yes",
+      "yeah",
+      "uh huh"
+    ],
+    "hint": "yes (informal), all right (ok)",
+    "jmdictId": "1001090"
+  },
+  {
+    "id": "n4-v-0054",
+    "word": "発音",
+    "reading": "はつおん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "pronunciation"
+    ],
+    "hint": "pronunciation",
+    "jmdictId": "1477170"
+  },
+  {
+    "id": "n4-v-0055",
+    "word": "焼く",
+    "reading": "やく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to roast",
+      "to broil",
+      "to grill"
+    ],
+    "hint": "to bake, to grill",
+    "jmdictId": "1350600"
+  },
+  {
+    "id": "n4-v-0056",
+    "word": "屋上",
+    "reading": "おくじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rooftop"
+    ],
+    "hint": "rooftop",
+    "jmdictId": "1182710"
+  },
+  {
+    "id": "n4-v-0057",
+    "word": "失礼",
+    "reading": "しつれい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na",
+      "exp"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "discourtesy",
+      "impoliteness",
+      "excuse me",
+      "goodbye"
+    ],
+    "hint": "discourtesy, impoliteness; Excuse me",
+    "jmdictId": "1320230"
+  },
+  {
+    "id": "n4-v-0058",
+    "word": "ごみ",
+    "reading": "ごみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rubbish",
+      "trash",
+      "garbage"
+    ],
+    "hint": "trash, garbage",
+    "jmdictId": "1369900"
+  },
+  {
+    "id": "n4-v-0059",
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Africa"
+    ],
+    "hint": "Africa",
+    "jmdictId": "1929050"
+  },
+  {
+    "id": "n4-v-0060",
+    "word": "点",
+    "reading": "てん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mark (in an exam, etc.)",
+      "grade",
+      "score"
+    ],
+    "hint": "mark, score, grade; point, dot",
+    "jmdictId": "1441390"
+  },
+  {
+    "id": "n4-v-0061",
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "adjType": "na",
+    "en": [
+      "very hard",
+      "with utmost effort",
+      "as hard as one can"
+    ],
+    "hint": "very hard (as in \"to work hard\"), with utmost effort",
+    "jmdictId": "1164010"
+  },
+  {
+    "id": "n4-v-0062",
+    "word": "今度",
+    "reading": "こんど",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this time",
+      "now",
+      "next time",
+      "another time"
+    ],
+    "hint": "now, this time, near future, one of these days, next time",
+    "jmdictId": "1289370"
+  },
+  {
+    "id": "n4-v-0063",
+    "word": "機会",
+    "reading": "きかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chance",
+      "opportunity",
+      "occasion"
+    ],
+    "hint": "chance, opportunity",
+    "jmdictId": "1220800"
+  },
+  {
+    "id": "n4-v-0064",
+    "word": "建てる",
+    "reading": "たてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to build",
+      "to construct"
+    ],
+    "hint": "to build",
+    "jmdictId": "1257330"
+  },
+  {
+    "id": "n4-v-0065",
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "complex",
+      "complicated",
+      "intricate"
+    ],
+    "hint": "complexity, complication",
+    "jmdictId": "1501350"
+  },
+  {
+    "id": "n4-v-0066",
+    "word": "彼",
+    "reading": "かれ",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "en": [
+      "he",
+      "him",
+      "boyfriend"
+    ],
+    "hint": "he, boyfriend",
+    "jmdictId": "1483070"
+  },
+  {
+    "id": "n4-v-0067",
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to come",
+      "to go",
+      "to be (somewhere)"
+    ],
+    "hint": "-- honorific expression for いく, くる, and いる --",
+    "jmdictId": "1000940"
+  },
+  {
+    "id": "n4-v-0068",
+    "word": "布団",
+    "reading": "ふとん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "futon",
+      "Japanese bedding consisting of a mattress and a duvet"
+    ],
+    "hint": "futon",
+    "jmdictId": "1496890"
+  },
+  {
+    "id": "n4-v-0069",
+    "word": "大事",
+    "reading": "だいじ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "important",
+      "serious",
+      "crucial",
+      "serious matter"
+    ],
+    "hint": "important, valuable, serious matter",
+    "jmdictId": "1413940"
+  },
+  {
+    "id": "n4-v-0070",
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "present",
+      "gift"
+    ],
+    "hint": "a gift; a present",
+    "jmdictId": "1589030"
+  },
+  {
+    "id": "n4-v-0071",
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thief",
+      "burglar",
+      "robber"
+    ],
+    "hint": "thief; burglar",
+    "jmdictId": "1599340"
+  },
+  {
+    "id": "n4-v-0072",
+    "word": "〜製",
+    "reading": "せい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "make",
+      "manufacture",
+      "-made"
+    ],
+    "hint": "made in ~",
+    "jmdictId": "1380580"
+  },
+  {
+    "id": "n4-v-0073",
+    "word": "注意",
+    "reading": "ちゅうい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "attention",
+      "notice",
+      "heed",
+      "care"
+    ],
+    "hint": "caution, attention",
+    "jmdictId": "1426530"
+  },
+  {
+    "id": "n4-v-0074",
+    "word": "台風",
+    "reading": "たいふう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "typhoon",
+      "hurricane"
+    ],
+    "hint": "typhoon",
+    "jmdictId": "1596780"
+  },
+  {
+    "id": "n4-v-0075",
+    "word": "日",
+    "reading": "ひ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sun",
+      "sunshine",
+      "sunlight"
+    ],
+    "hint": "sun, sunshine, day",
+    "jmdictId": "1463770"
+  },
+  {
+    "id": "n4-v-0076",
+    "word": "〜軒",
+    "reading": "けん",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for buildings (esp. houses)"
+    ],
+    "hint": "counter for houses",
+    "jmdictId": "2078590"
+  },
+  {
+    "id": "n4-v-0077",
+    "word": "通る",
+    "reading": "とおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to go by",
+      "to go past",
+      "to go along"
+    ],
+    "hint": "to pass (by), to go through",
+    "jmdictId": "1433030"
+  },
+  {
+    "id": "n4-v-0078",
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to pass through",
+      "to pass by",
+      "to go beyond"
+    ],
+    "hint": "to exceed, to go beyond",
+    "jmdictId": "1195970"
+  },
+  {
+    "id": "n4-v-0079",
+    "word": "レポート",
+    "reading": "レポート",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "report",
+      "paper"
+    ],
+    "hint": "report",
+    "alt": [
+      "リポート"
+    ],
+    "jmdictId": "1145990"
+  },
+  {
+    "id": "n4-v-0080",
+    "word": "葉",
+    "reading": "は",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "leaf",
+      "blade (of grass)",
+      "(pine) needle"
+    ],
+    "hint": "leaf",
+    "jmdictId": "1546550"
+  },
+  {
+    "id": "n4-v-0081",
+    "word": "必要",
+    "reading": "ひつよう",
+    "pos": [
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "necessary",
+      "needed",
+      "essential"
+    ],
+    "hint": "necessary",
+    "jmdictId": "1487660"
+  },
+  {
+    "id": "n4-v-0082",
+    "word": "課長",
+    "reading": "かちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "section manager",
+      "section chief"
+    ],
+    "hint": "section manager",
+    "jmdictId": "1195840"
+  },
+  {
+    "id": "n4-v-0083",
+    "word": "地震",
+    "reading": "じしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "earthquake"
+    ],
+    "hint": "earthquake",
+    "jmdictId": "1421210"
+  },
+  {
+    "id": "n4-v-0084",
+    "word": "すると",
+    "reading": "すると",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "(and) then",
+      "and",
+      "thereupon",
+      "in that case"
+    ],
+    "hint": "and, then",
+    "jmdictId": "1006280"
+  },
+  {
+    "id": "n4-v-0085",
+    "word": "やめる",
+    "reading": "やめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to stop (an activity)",
+      "to cease",
+      "to discontinue"
+    ],
+    "hint": "to end, to stop",
+    "alt": [
+      "止める"
+    ],
+    "jmdictId": "1310680"
+  },
+  {
+    "id": "n4-v-0086",
+    "word": "ガラス",
+    "reading": "ガラス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glass",
+      "pane"
+    ],
+    "hint": "glass, pane",
+    "jmdictId": "1040380"
+  },
+  {
+    "id": "n4-v-0087",
+    "word": "〜学部",
+    "reading": "がくぶ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "faculty (of a university)",
+      "school",
+      "college"
+    ],
+    "hint": "department of a university",
+    "jmdictId": "1207080"
+  },
+  {
+    "id": "n4-v-0088",
+    "word": "厳しい",
+    "reading": "きびしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "severe",
+      "strict",
+      "rigid",
+      "hard (to do)"
+    ],
+    "hint": "hard; rigorous; strict",
+    "jmdictId": "1262530"
+  },
+  {
+    "id": "n4-v-0089",
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "escalator"
+    ],
+    "hint": "escalator",
+    "jmdictId": "1028580"
+  },
+  {
+    "id": "n4-v-0090",
+    "word": "人口",
+    "reading": "じんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "population"
+    ],
+    "hint": "population",
+    "jmdictId": "1367300"
+  },
+  {
+    "id": "n4-v-0091",
+    "word": "絹",
+    "reading": "きぬ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "silk"
+    ],
+    "hint": "silk",
+    "jmdictId": "1258710"
+  },
+  {
+    "id": "n4-v-0092",
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) at all",
+      "(not) a bit",
+      "(not) in the least"
+    ],
+    "hint": "not at all (neg. verb)",
+    "jmdictId": "1007560"
+  },
+  {
+    "id": "n4-v-0093",
+    "word": "深い",
+    "reading": "ふかい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "profound (e.g. meaning)",
+      "deep (e.g. thought)",
+      "heavy (e.g. silence)"
+    ],
+    "hint": "deep, profound",
+    "jmdictId": "1362640"
+  },
+  {
+    "id": "n4-v-0094",
+    "word": "壊れる",
+    "reading": "こわれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be broken",
+      "to break",
+      "to fall apart",
+      "to fall through (of a plan, deal, etc.)"
+    ],
+    "hint": "to be broken, to break",
+    "jmdictId": "1199900"
+  },
+  {
+    "id": "n4-v-0095",
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to shake",
+      "to sway",
+      "to rock"
+    ],
+    "hint": "to shake, to sway",
+    "jmdictId": "1545710"
+  },
+  {
+    "id": "n4-v-0096",
+    "word": "落ちる",
+    "reading": "おちる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to fall",
+      "to drop",
+      "to come down",
+      "to decrease (of popularity, quality, speed, sales, etc.)"
+    ],
+    "hint": "to fall, to drop",
+    "alt": [
+      "落る"
+    ],
+    "jmdictId": "1548550"
+  },
+  {
+    "id": "n4-v-0097",
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "pos": [
+      "adj-no",
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "as much as one can",
+      "as much as possible",
+      "if at all possible"
+    ],
+    "hint": "if at all possible, as much as possible",
+    "jmdictId": "1340460"
+  },
+  {
+    "id": "n4-v-0098",
+    "word": "悲しい",
+    "reading": "かなしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "sad",
+      "miserable",
+      "unhappy"
+    ],
+    "hint": "sad, sorrowful",
+    "jmdictId": "1483190"
+  },
+  {
+    "id": "n4-v-0099",
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "junior high school",
+      "middle school",
+      "lower secondary school"
+    ],
+    "hint": "junior high school pupil",
+    "jmdictId": "1423650"
+  },
+  {
+    "id": "n4-v-0100",
+    "word": "ガス",
+    "reading": "ガス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gas (as a fuel)",
+      "gas (state of matter)"
+    ],
+    "hint": "gas",
+    "jmdictId": "1040060"
+  },
+  {
+    "id": "n4-v-0101",
+    "word": "祈る",
+    "reading": "いのる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to pray",
+      "to say a prayer",
+      "to say grace",
+      "to wish"
+    ],
+    "hint": "to pray; to wish",
+    "jmdictId": "1222770"
+  },
+  {
+    "id": "n4-v-0102",
+    "word": "盛ん",
+    "reading": "さかん",
+    "pos": [
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "prosperous",
+      "flourishing",
+      "thriving"
+    ],
+    "hint": "prosperous, active, thriving",
+    "jmdictId": "1379750"
+  },
+  {
+    "id": "n4-v-0103",
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "part-time job",
+      "side job"
+    ],
+    "hint": "part-time job",
+    "jmdictId": "1019420"
+  },
+  {
+    "id": "n4-v-0104",
+    "word": "起こす",
+    "reading": "おこす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to wake",
+      "to wake up",
+      "to waken"
+    ],
+    "hint": "to wake (someone) up",
+    "jmdictId": "1223660"
+  },
+  {
+    "id": "n4-v-0105",
+    "word": "いたす",
+    "reading": "いたす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to do"
+    ],
+    "hint": "-- extra-modest expression for する --",
+    "alt": [
+      "致す"
+    ],
+    "jmdictId": "1421900"
+  },
+  {
+    "id": "n4-v-0106",
+    "word": "噛む",
+    "reading": "かむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to bite",
+      "to chew",
+      "to gnaw"
+    ],
+    "hint": "to bite, to chew",
+    "jmdictId": "1209240"
+  },
+  {
+    "id": "n4-v-0107",
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "baby",
+      "infant"
+    ],
+    "hint": "baby, infant",
+    "jmdictId": "1383260"
+  },
+  {
+    "id": "n4-v-0108",
+    "word": "浅い",
+    "reading": "あさい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "shallow",
+      "superficial"
+    ],
+    "hint": "shallow, superficial",
+    "jmdictId": "1390800"
+  },
+  {
+    "id": "n4-v-0109",
+    "word": "嘘",
+    "reading": "うそ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "lie",
+      "fib",
+      "falsehood"
+    ],
+    "hint": "lie",
+    "jmdictId": "1172400"
+  },
+  {
+    "id": "n4-v-0110",
+    "word": "小説",
+    "reading": "しょうせつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "novel",
+      "story",
+      "(work of) fiction"
+    ],
+    "hint": "novel",
+    "jmdictId": "1348430"
+  },
+  {
+    "id": "n4-v-0111",
+    "word": "親",
+    "reading": "おや",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "parent",
+      "parents",
+      "mother and father",
+      "key"
+    ],
+    "hint": "a parent",
+    "jmdictId": "1365040"
+  },
+  {
+    "id": "n4-v-0112",
+    "word": "それに",
+    "reading": "それに",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "besides",
+      "in addition",
+      "also"
+    ],
+    "hint": "moreover; besides",
+    "jmdictId": "1007040"
+  },
+  {
+    "id": "n4-v-0113",
+    "word": "西洋",
+    "reading": "せいよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the West",
+      "the Occident",
+      "Western countries"
+    ],
+    "hint": "the West, Western countries",
+    "jmdictId": "1381100"
+  },
+  {
+    "id": "n4-v-0114",
+    "word": "思う",
+    "reading": "おもう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to think",
+      "to consider",
+      "to believe",
+      "to think (of doing)"
+    ],
+    "hint": "to think, to feel",
+    "jmdictId": "1589350"
+  },
+  {
+    "id": "n4-v-0115",
+    "word": "パート",
+    "reading": "パート",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "part-time (work)"
+    ],
+    "hint": "part time (esp. female part time employees)",
+    "jmdictId": "1100810"
+  },
+  {
+    "id": "n4-v-0116",
+    "word": "時代",
+    "reading": "じだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "period",
+      "epoch",
+      "era"
+    ],
+    "hint": "age, period, epoch, era",
+    "jmdictId": "1316300"
+  },
+  {
+    "id": "n4-v-0117",
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to say",
+      "to tell",
+      "to state"
+    ],
+    "hint": "(humble)to say, to tell",
+    "jmdictId": "1362950"
+  },
+  {
+    "id": "n4-v-0118",
+    "word": "〜式",
+    "reading": "しき",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "way",
+      "style",
+      "fashion"
+    ],
+    "hint": "~ ceremony; ~ style",
+    "jmdictId": "1319060"
+  },
+  {
+    "id": "n4-v-0119",
+    "word": "出席",
+    "reading": "しゅっせき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "attendance",
+      "presence",
+      "appearance"
+    ],
+    "hint": "attendance",
+    "jmdictId": "1339460"
+  },
+  {
+    "id": "n4-v-0120",
+    "word": "〜家",
+    "reading": "か",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "-ist",
+      "-er"
+    ],
+    "hint": "person who is specialized in ~",
+    "jmdictId": "2220280"
+  },
+  {
+    "id": "n4-v-0121",
+    "word": "迎える",
+    "reading": "むかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to go out to meet",
+      "to receive",
+      "to welcome"
+    ],
+    "hint": "to welcome; to meet; to greet",
+    "jmdictId": "1253190"
+  },
+  {
+    "id": "n4-v-0122",
+    "word": "触る",
+    "reading": "さわる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to touch",
+      "to feel",
+      "to handle"
+    ],
+    "hint": "to touch, to feel",
+    "jmdictId": "1357980"
+  },
+  {
+    "id": "n4-v-0123",
+    "word": "建て",
+    "reading": "だて",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "indicates storeys, structures, or materials used in a building"
+    ],
+    "hint": "~ storied, separate housing",
+    "jmdictId": "2609780"
+  },
+  {
+    "id": "n4-v-0124",
+    "word": "社長",
+    "reading": "しゃちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "company president",
+      "manager",
+      "director"
+    ],
+    "hint": "president of a company",
+    "jmdictId": "1322920"
+  },
+  {
+    "id": "n4-v-0125",
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zoo",
+      "zoological gardens"
+    ],
+    "hint": "zoo",
+    "jmdictId": "1451490"
+  },
+  {
+    "id": "n4-v-0126",
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to catch",
+      "to capture",
+      "to arrest"
+    ],
+    "hint": "to catch, to arrest",
+    "jmdictId": "1597780"
+  },
+  {
+    "id": "n4-v-0127",
+    "word": "季節",
+    "reading": "きせつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "season",
+      "time of year"
+    ],
+    "hint": "season (in reference to weather)",
+    "jmdictId": "1222840"
+  },
+  {
+    "id": "n4-v-0128",
+    "word": "寄る",
+    "reading": "よる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to stop by (while on one's way to another place)",
+      "to drop by",
+      "to make a short visit"
+    ],
+    "hint": "to stop by",
+    "jmdictId": "1219680"
+  },
+  {
+    "id": "n4-v-0129",
+    "word": "決まる",
+    "reading": "きまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be unchanging",
+      "to be the same (as always)",
+      "to be fixed"
+    ],
+    "hint": "to be set; fixed (v.i.)",
+    "jmdictId": "1591420"
+  },
+  {
+    "id": "n4-v-0130",
+    "word": "開く",
+    "reading": "ひらく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to hold (meeting, party, etc.)",
+      "to give",
+      "to open"
+    ],
+    "hint": "to open; to hold (an event)",
+    "jmdictId": "1202440"
+  },
+  {
+    "id": "n4-v-0131",
+    "word": "逃げる",
+    "reading": "にげる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to run away",
+      "to flee",
+      "to get away (e.g. from danger)"
+    ],
+    "hint": "to escape, to run away",
+    "jmdictId": "1450330"
+  },
+  {
+    "id": "n4-v-0132",
+    "word": "だから",
+    "reading": "だから",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "therefore",
+      "accordingly"
+    ],
+    "hint": "so; therefore",
+    "jmdictId": "1007310"
+  },
+  {
+    "id": "n4-v-0133",
+    "word": "残念",
+    "reading": "ざんねん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "regrettable",
+      "unfortunate",
+      "disappointing"
+    ],
+    "hint": "regret; regrettable",
+    "jmdictId": "1304680"
+  },
+  {
+    "id": "n4-v-0134",
+    "word": "畳",
+    "reading": "たたみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tatami mat",
+      "Japanese straw floor coverings"
+    ],
+    "hint": "tatami mat (Japanese straw mat)",
+    "jmdictId": "1356750"
+  },
+  {
+    "id": "n4-v-0135",
+    "word": "丁寧",
+    "reading": "ていねい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "polite",
+      "courteous",
+      "civil"
+    ],
+    "hint": "polite, courteous, careful",
+    "jmdictId": "1427360"
+  },
+  {
+    "id": "n4-v-0136",
+    "word": "地理",
+    "reading": "ちり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "geography"
+    ],
+    "hint": "geography",
+    "jmdictId": "1421540"
+  },
+  {
+    "id": "n4-v-0137",
+    "word": "さっき",
+    "reading": "さっき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "a short while ago",
+      "a moment ago",
+      "just now"
+    ],
+    "hint": "a little while ago",
+    "jmdictId": "1005180"
+  },
+  {
+    "id": "n4-v-0138",
+    "word": "怖い",
+    "reading": "こわい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "scary",
+      "frightening",
+      "eerie"
+    ],
+    "hint": "scary, frightening",
+    "jmdictId": "1593480"
+  },
+  {
+    "id": "n4-v-0139",
+    "word": "包む",
+    "reading": "つつむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to wrap up",
+      "to pack",
+      "to bundle",
+      "to cover"
+    ],
+    "hint": "to wrap, to cover",
+    "jmdictId": "1584060"
+  },
+  {
+    "id": "n4-v-0140",
+    "word": "なるべく",
+    "reading": "なるべく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as (much) as possible",
+      "as (much) as one can",
+      "wherever practicable"
+    ],
+    "hint": "if possible, as much as possible",
+    "jmdictId": "1375620"
+  },
+  {
+    "id": "n4-v-0141",
+    "word": "無理",
+    "reading": "むり",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "unreasonable",
+      "unnatural",
+      "unjustifiable",
+      "impossible"
+    ],
+    "hint": "unreasonable, impossible",
+    "jmdictId": "1530970"
+  },
+  {
+    "id": "n4-v-0142",
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sandwich"
+    ],
+    "hint": "sandwich",
+    "jmdictId": "1058580"
+  },
+  {
+    "id": "n4-v-0143",
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "conference room",
+      "council room"
+    ],
+    "hint": "conference room",
+    "jmdictId": "1198380"
+  },
+  {
+    "id": "n4-v-0144",
+    "word": "品物",
+    "reading": "しなもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "article",
+      "item",
+      "thing"
+    ],
+    "hint": "goods",
+    "jmdictId": "1490670"
+  },
+  {
+    "id": "n4-v-0145",
+    "word": "人形",
+    "reading": "にんぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "doll",
+      "puppet",
+      "marionette"
+    ],
+    "hint": "doll, figure",
+    "jmdictId": "1367120"
+  },
+  {
+    "id": "n4-v-0146",
+    "word": "利用",
+    "reading": "りよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "use",
+      "utilization",
+      "utilisation"
+    ],
+    "hint": "use, utilization",
+    "jmdictId": "1549660"
+  },
+  {
+    "id": "n4-v-0147",
+    "word": "飾る",
+    "reading": "かざる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to decorate",
+      "to ornament",
+      "to adorn"
+    ],
+    "hint": "to decorate, to adorn",
+    "jmdictId": "1357210"
+  },
+  {
+    "id": "n4-v-0148",
+    "word": "止める",
+    "reading": "とめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to stop",
+      "to turn off",
+      "to stop (someone from doing something)",
+      "to dissuade"
+    ],
+    "hint": "to stop (something)",
+    "jmdictId": "1310670"
+  },
+  {
+    "id": "n4-v-0149",
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "embarrassing",
+      "embarrassed",
+      "ashamed"
+    ],
+    "hint": "ashamed, embarrassed",
+    "jmdictId": "1421630"
+  },
+  {
+    "id": "n4-v-0150",
+    "word": "用事",
+    "reading": "ようじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business",
+      "things to do",
+      "engagement"
+    ],
+    "hint": "business to take care of; tasks; errands",
+    "jmdictId": "1546300"
+  },
+  {
+    "id": "n4-v-0151",
+    "word": "ビル",
+    "reading": "ビル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "multi-floor building",
+      "multi-storey building"
+    ],
+    "hint": "(abbr.) building",
+    "jmdictId": "1106010"
+  },
+  {
+    "id": "n4-v-0152",
+    "word": "けんかする",
+    "reading": "けんかする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "quarrel",
+      "brawl",
+      "fight"
+    ],
+    "hint": "quarrel",
+    "jmdictId": "1257040"
+  },
+  {
+    "id": "n4-v-0153",
+    "word": "頑張る",
+    "reading": "がんばる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to persevere",
+      "to persist",
+      "to keep at it"
+    ],
+    "hint": "to try one's best, to try hard, to persist",
+    "jmdictId": "1217700"
+  },
+  {
+    "id": "n4-v-0154",
+    "word": "投げる",
+    "reading": "なげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to throw",
+      "to hurl",
+      "to fling",
+      "to give up"
+    ],
+    "hint": "to pitch, to cast away",
+    "jmdictId": "1447000"
+  },
+  {
+    "id": "n4-v-0155",
+    "word": "故障",
+    "reading": "こしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "fault",
+      "trouble",
+      "breakdown"
+    ],
+    "hint": "breakdown",
+    "jmdictId": "1267180"
+  },
+  {
+    "id": "n4-v-0156",
+    "word": "力",
+    "reading": "ちから",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "force",
+      "strength",
+      "might",
+      "power"
+    ],
+    "hint": "strength, power",
+    "jmdictId": "1554820"
+  },
+  {
+    "id": "n4-v-0157",
+    "word": "受ける",
+    "reading": "うける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to receive",
+      "to get",
+      "to undergo (e.g. surgery)",
+      "to take (a test)"
+    ],
+    "hint": "to take (an examination, interview, etc.); to receive",
+    "jmdictId": "1329590"
+  },
+  {
+    "id": "n4-v-0158",
+    "word": "気分",
+    "reading": "きぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feeling",
+      "mood",
+      "frame of mind"
+    ],
+    "hint": "feeling, mood",
+    "jmdictId": "1222590"
+  },
+  {
+    "id": "n4-v-0159",
+    "word": "間違える",
+    "reading": "まちがえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to make a mistake (in)",
+      "to commit an error",
+      "to get wrong"
+    ],
+    "hint": "to make a mistake",
+    "jmdictId": "1215330"
+  },
+  {
+    "id": "n4-v-0160",
+    "word": "そんな",
+    "reading": "そんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "such",
+      "that sort of",
+      "that kind of"
+    ],
+    "hint": "such, like that, that sort of",
+    "jmdictId": "1007130"
+  },
+  {
+    "id": "n4-v-0161",
+    "word": "星",
+    "reading": "ほし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "star (usu. excluding the Sun)",
+      "planet (usu. excluding Earth)",
+      "heavenly body",
+      "star (glyph, symbol, shape)"
+    ],
+    "hint": "star",
+    "jmdictId": "1376310"
+  },
+  {
+    "id": "n4-v-0162",
+    "word": "場合",
+    "reading": "ばあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "case",
+      "occasion",
+      "situation"
+    ],
+    "hint": "case, situation",
+    "jmdictId": "1355810"
+  },
+  {
+    "id": "n4-v-0163",
+    "word": "やっと",
+    "reading": "やっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at last",
+      "finally"
+    ],
+    "hint": "at last, finally",
+    "jmdictId": "1012800"
+  },
+  {
+    "id": "n4-v-0164",
+    "word": "足りる",
+    "reading": "たりる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be sufficient",
+      "to be enough"
+    ],
+    "hint": "to be sufficient; to be enough",
+    "jmdictId": "1404740"
+  },
+  {
+    "id": "n4-v-0165",
+    "word": "行う",
+    "reading": "おこなう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to perform",
+      "to do",
+      "to conduct oneself"
+    ],
+    "hint": "to carry out; to conduct (typically used in written language)",
+    "jmdictId": "1589060"
+  },
+  {
+    "id": "n4-v-0166",
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grape",
+      "grapevine"
+    ],
+    "hint": "grapes",
+    "jmdictId": "1499230"
+  },
+  {
+    "id": "n4-v-0167",
+    "word": "なくなる",
+    "reading": "なくなる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to disappear (e.g. pain)",
+      "to be lost (e.g. a dream, confidence)"
+    ],
+    "hint": "to disappear, to get lost",
+    "alt": [
+      "無くなる"
+    ],
+    "jmdictId": "1529550"
+  },
+  {
+    "id": "n4-v-0168",
+    "word": "準備",
+    "reading": "じゅんび",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "preparation",
+      "arrangements",
+      "getting ready"
+    ],
+    "hint": "prepare",
+    "jmdictId": "1341670"
+  },
+  {
+    "id": "n4-v-0169",
+    "word": "世界",
+    "reading": "せかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the world",
+      "society",
+      "the universe",
+      "sphere"
+    ],
+    "hint": "world",
+    "jmdictId": "1373860"
+  },
+  {
+    "id": "n4-v-0170",
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "address (of a home, business, etc.)",
+      "residence",
+      "domicile"
+    ],
+    "hint": "address; place of residence",
+    "jmdictId": "1334080"
+  },
+  {
+    "id": "n4-v-0171",
+    "word": "再来月",
+    "reading": "さらいげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "month after next"
+    ],
+    "hint": "the month after next",
+    "jmdictId": "1293640"
+  },
+  {
+    "id": "n4-v-0172",
+    "word": "林",
+    "reading": "はやし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wood",
+      "woods",
+      "forest"
+    ],
+    "hint": "woods, forest",
+    "jmdictId": "1555440"
+  },
+  {
+    "id": "n4-v-0173",
+    "word": "倍",
+    "reading": "ばい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "double",
+      "twice (as much)"
+    ],
+    "hint": "double",
+    "jmdictId": "1473230"
+  },
+  {
+    "id": "n4-v-0174",
+    "word": "痩せる",
+    "reading": "やせる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to become thin",
+      "to lose weight",
+      "to slim"
+    ],
+    "hint": "to lose weight",
+    "jmdictId": "1605510"
+  },
+  {
+    "id": "n4-v-0175",
+    "word": "線",
+    "reading": "せん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "line (e.g. telephone line)",
+      "wire"
+    ],
+    "hint": "line, wire",
+    "jmdictId": "1391780"
+  },
+  {
+    "id": "n4-v-0176",
+    "word": "戦争",
+    "reading": "せんそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "war"
+    ],
+    "hint": "war",
+    "jmdictId": "1390360"
+  },
+  {
+    "id": "n4-v-0177",
+    "word": "決める",
+    "reading": "きめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to decide",
+      "to choose",
+      "to determine",
+      "to clinch (a victory)"
+    ],
+    "hint": "to decide (v.t.)",
+    "jmdictId": "1254180"
+  },
+  {
+    "id": "n4-v-0178",
+    "word": "調べる",
+    "reading": "しらべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to examine",
+      "to look up",
+      "to investigate"
+    ],
+    "hint": "to check; to look up; to inquire; to search",
+    "jmdictId": "1429060"
+  },
+  {
+    "id": "n4-v-0179",
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na",
+      "adj-no"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "sleeping in late",
+      "oversleeping"
+    ],
+    "hint": "sleeping in late",
+    "jmdictId": "1360320"
+  },
+  {
+    "id": "n4-v-0180",
+    "word": "パパ",
+    "reading": "パパ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dad",
+      "daddy",
+      "papa"
+    ],
+    "hint": "papa, daddy",
+    "jmdictId": "1102140"
+  },
+  {
+    "id": "n4-v-0181",
+    "word": "光る",
+    "reading": "ひかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to shine",
+      "to glitter",
+      "to be bright"
+    ],
+    "hint": "to shine, to glitter",
+    "jmdictId": "1272820"
+  },
+  {
+    "id": "n4-v-0182",
+    "word": "夫",
+    "reading": "おっと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "husband"
+    ],
+    "hint": "husband",
+    "jmdictId": "1496480"
+  },
+  {
+    "id": "n4-v-0183",
+    "word": "雲",
+    "reading": "くも",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cloud"
+    ],
+    "hint": "cloud",
+    "jmdictId": "1173100"
+  },
+  {
+    "id": "n4-v-0184",
+    "word": "坂",
+    "reading": "さか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slope",
+      "incline",
+      "hill"
+    ],
+    "hint": "slope, hill",
+    "jmdictId": "1297110"
+  },
+  {
+    "id": "n4-v-0185",
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "airfield",
+      "airport",
+      "aerodrome"
+    ],
+    "hint": "airport",
+    "jmdictId": "1485520"
+  },
+  {
+    "id": "n4-v-0186",
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "judo"
+    ],
+    "hint": "judo",
+    "jmdictId": "1335440"
+  },
+  {
+    "id": "n4-v-0187",
+    "word": "決して",
+    "reading": "けっして",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) ever",
+      "(not) by any means",
+      "(not) in the least"
+    ],
+    "hint": "never",
+    "jmdictId": "1254130"
+  },
+  {
+    "id": "n4-v-0188",
+    "word": "事務所",
+    "reading": "じむしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "office"
+    ],
+    "hint": "office",
+    "jmdictId": "1314400"
+  },
+  {
+    "id": "n4-v-0189",
+    "word": "連絡",
+    "reading": "れんらく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "contacting",
+      "(making) contact",
+      "getting in touch"
+    ],
+    "hint": "communication, contact, connection",
+    "jmdictId": "1559900"
+  },
+  {
+    "id": "n4-v-0190",
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "primary school",
+      "elementary school",
+      "grade school"
+    ],
+    "hint": "elementary school",
+    "jmdictId": "1347870"
+  },
+  {
+    "id": "n4-v-0191",
+    "word": "客",
+    "reading": "きゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "guest",
+      "visitor",
+      "customer",
+      "client"
+    ],
+    "hint": "guest, customer",
+    "jmdictId": "1226630"
+  },
+  {
+    "id": "n4-v-0192",
+    "word": "昔",
+    "reading": "むかし",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "the old days",
+      "the past",
+      "former times"
+    ],
+    "hint": "old days; past",
+    "jmdictId": "1382370"
+  },
+  {
+    "id": "n4-v-0193",
+    "word": "美しい",
+    "reading": "うつくしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "beautiful",
+      "pretty",
+      "lovely"
+    ],
+    "hint": "beautiful, lovely",
+    "jmdictId": "1486360"
+  },
+  {
+    "id": "n4-v-0194",
+    "word": "捨てる",
+    "reading": "すてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to throw away",
+      "to cast away",
+      "to dump"
+    ],
+    "hint": "throw away (trash), dump, discard",
+    "jmdictId": "1322320"
+  },
+  {
+    "id": "n4-v-0195",
+    "word": "なさる",
+    "reading": "なさる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to do"
+    ],
+    "hint": "-- honorific expression for する --",
+    "jmdictId": "1157090"
+  },
+  {
+    "id": "n4-v-0196",
+    "word": "こと",
+    "reading": "こと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thing",
+      "matter"
+    ],
+    "hint": "thing(s), matter(s), fact",
+    "alt": [
+      "事"
+    ],
+    "jmdictId": "1313580"
+  },
+  {
+    "id": "n4-v-0197",
+    "word": "どんどん",
+    "reading": "どんどん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "rapidly",
+      "quickly",
+      "steadily"
+    ],
+    "hint": "quickly and steadily; at a rapid pace",
+    "jmdictId": "1009320"
+  },
+  {
+    "id": "n4-v-0198",
+    "word": "試合",
+    "reading": "しあい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "match",
+      "game",
+      "bout"
+    ],
+    "hint": "match, game, competition",
+    "jmdictId": "1312420"
+  },
+  {
+    "id": "n4-v-0199",
+    "word": "適当",
+    "reading": "てきとう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "suitable",
+      "proper",
+      "appropriate"
+    ],
+    "hint": "fitness, suitability",
+    "jmdictId": "1437450"
+  },
+  {
+    "id": "n4-v-0200",
+    "word": "素晴らしい",
+    "reading": "すばらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "wonderful",
+      "splendid",
+      "magnificent"
+    ],
+    "hint": "wonderful; terrific",
+    "jmdictId": "1397300"
+  },
+  {
+    "id": "n4-v-0201",
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "art museum",
+      "art gallery"
+    ],
+    "hint": "art gallery, art museum",
+    "jmdictId": "1486460"
+  },
+  {
+    "id": "n4-v-0202",
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grammar"
+    ],
+    "hint": "grammar",
+    "jmdictId": "1505600"
+  },
+  {
+    "id": "n4-v-0203",
+    "word": "終わり",
+    "reading": "おわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "end",
+      "ending",
+      "close",
+      "end of (one's) life"
+    ],
+    "hint": "end",
+    "jmdictId": "1589590"
+  },
+  {
+    "id": "n4-v-0204",
+    "word": "壁",
+    "reading": "かべ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wall",
+      "partition"
+    ],
+    "hint": "wall",
+    "jmdictId": "1509290"
+  },
+  {
+    "id": "n4-v-0205",
+    "word": "一度",
+    "reading": "いちど",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "once",
+      "one time",
+      "on one occasion"
+    ],
+    "hint": "once, one time",
+    "jmdictId": "1576250"
+  },
+  {
+    "id": "n4-v-0206",
+    "word": "お礼",
+    "reading": "おれい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thanks",
+      "gratitude",
+      "bow"
+    ],
+    "hint": "expression of gratitude; thanking; gift of appreciation; bow",
+    "jmdictId": "1270810"
+  },
+  {
+    "id": "n4-v-0207",
+    "word": "親切",
+    "reading": "しんせつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "kind",
+      "gentle",
+      "considerate"
+    ],
+    "hint": "kindness",
+    "jmdictId": "1365250"
+  },
+  {
+    "id": "n4-v-0208",
+    "word": "知らせる",
+    "reading": "しらせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to notify",
+      "to advise",
+      "to inform"
+    ],
+    "hint": "to notify",
+    "jmdictId": "1420410"
+  },
+  {
+    "id": "n4-v-0209",
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dentist"
+    ],
+    "hint": "dentist",
+    "jmdictId": "1313080"
+  },
+  {
+    "id": "n4-v-0210",
+    "word": "熱心",
+    "reading": "ねっしん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "zealous",
+      "enthusiastic",
+      "ardent"
+    ],
+    "hint": "enthusiasm",
+    "jmdictId": "1467910"
+  },
+  {
+    "id": "n4-v-0211",
+    "word": "始める",
+    "reading": "はじめる",
+    "pos": [
+      "v1",
+      "vt",
+      "aux"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to start",
+      "to begin",
+      "to commence",
+      "to start ..."
+    ],
+    "hint": "to start, to begin; to start doing ~",
+    "jmdictId": "1307550"
+  },
+  {
+    "id": "n4-v-0212",
+    "word": "もらう",
+    "reading": "もらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to receive",
+      "to take",
+      "to accept"
+    ],
+    "hint": "to receive",
+    "jmdictId": "1535910"
+  },
+  {
+    "id": "n4-v-0213",
+    "word": "泣く",
+    "reading": "なく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to cry",
+      "to shed tears",
+      "to weep"
+    ],
+    "hint": "to cry",
+    "jmdictId": "1229840"
+  },
+  {
+    "id": "n4-v-0214",
+    "word": "治る",
+    "reading": "なおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to get better",
+      "to get well",
+      "to recover (from an illness)"
+    ],
+    "hint": "to get better; to recover from illness (v.i.)",
+    "jmdictId": "1599400"
+  },
+  {
+    "id": "n4-v-0215",
+    "word": "熱",
+    "reading": "ねつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fever",
+      "temperature"
+    ],
+    "hint": "fever, temperature",
+    "jmdictId": "1467710"
+  },
+  {
+    "id": "n4-v-0216",
+    "word": "お祭り",
+    "reading": "おまつり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "festival",
+      "feast",
+      "carnival"
+    ],
+    "hint": "festival",
+    "jmdictId": "1604135"
+  },
+  {
+    "id": "n4-v-0217",
+    "word": "水道",
+    "reading": "すいどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "water supply",
+      "water service",
+      "waterworks"
+    ],
+    "hint": "water service, water line",
+    "jmdictId": "1371920"
+  },
+  {
+    "id": "n4-v-0218",
+    "word": "匂い",
+    "reading": "におい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "smell",
+      "scent",
+      "odour"
+    ],
+    "hint": "odor, smell",
+    "jmdictId": "1599760"
+  },
+  {
+    "id": "n4-v-0219",
+    "word": "ベル",
+    "reading": "ベル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bell"
+    ],
+    "hint": "bell",
+    "jmdictId": "1120010"
+  },
+  {
+    "id": "n4-v-0220",
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "baby",
+      "infant"
+    ],
+    "hint": "baby",
+    "jmdictId": "1383310"
+  },
+  {
+    "id": "n4-v-0221",
+    "word": "おかしい",
+    "reading": "おかしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "strange",
+      "odd",
+      "funny"
+    ],
+    "hint": "strange; odd; funny",
+    "jmdictId": "1190860"
+  },
+  {
+    "id": "n4-v-0222",
+    "word": "事故",
+    "reading": "じこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "accident",
+      "incident",
+      "trouble"
+    ],
+    "hint": "accident",
+    "jmdictId": "1313850"
+  },
+  {
+    "id": "n4-v-0223",
+    "word": "変",
+    "reading": "へん",
+    "pos": [
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "strange",
+      "odd",
+      "peculiar"
+    ],
+    "hint": "strange, odd",
+    "jmdictId": "1510640"
+  },
+  {
+    "id": "n4-v-0224",
+    "word": "辞典",
+    "reading": "じてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dictionary",
+      "lexicon"
+    ],
+    "hint": "encyclopedia, reference book",
+    "jmdictId": "1595270"
+  },
+  {
+    "id": "n4-v-0225",
+    "word": "残る",
+    "reading": "のこる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to remain",
+      "to be left",
+      "to stay"
+    ],
+    "hint": "to remain (v.i.), to be left",
+    "jmdictId": "1304510"
+  },
+  {
+    "id": "n4-v-0226",
+    "word": "立てる",
+    "reading": "たてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to stand (something) up",
+      "to put upright",
+      "to set up"
+    ],
+    "hint": "to stand (something) up, to erect (something)",
+    "jmdictId": "1551530"
+  },
+  {
+    "id": "n4-v-0227",
+    "word": "くれる",
+    "reading": "くれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to give",
+      "to let (one) have"
+    ],
+    "hint": "to give, to do for",
+    "jmdictId": "1269130"
+  },
+  {
+    "id": "n4-v-0228",
+    "word": "〜員",
+    "reading": "いん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "member"
+    ],
+    "hint": "member of ~",
+    "jmdictId": "1168610"
+  },
+  {
+    "id": "n4-v-0229",
+    "word": "原因",
+    "reading": "げんいん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "cause",
+      "origin",
+      "source"
+    ],
+    "hint": "cause, origin, source",
+    "jmdictId": "1261190"
+  },
+  {
+    "id": "n4-v-0230",
+    "word": "驚く",
+    "reading": "おどろく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be surprised",
+      "to be taken aback",
+      "to be amazed"
+    ],
+    "hint": "to be surprised, to be astonished",
+    "jmdictId": "1238680"
+  },
+  {
+    "id": "n4-v-0231",
+    "word": "いただく",
+    "reading": "いただく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to receive",
+      "to get",
+      "to accept"
+    ],
+    "hint": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+    "alt": [
+      "頂く"
+    ],
+    "jmdictId": "1587290"
+  },
+  {
+    "id": "n4-v-0232",
+    "word": "祖母",
+    "reading": "そぼ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grandmother"
+    ],
+    "hint": "grandmother",
+    "jmdictId": "1396860"
+  },
+  {
+    "id": "n4-v-0233",
+    "word": "場所",
+    "reading": "ばしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "place",
+      "location",
+      "spot"
+    ],
+    "hint": "place, location",
+    "jmdictId": "1355850"
+  },
+  {
+    "id": "n4-v-0234",
+    "word": "答え",
+    "reading": "こたえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "answer",
+      "reply",
+      "response"
+    ],
+    "hint": "answer, response",
+    "alt": [
+      "答"
+    ],
+    "jmdictId": "1449530"
+  },
+  {
+    "id": "n4-v-0235",
+    "word": "もちろん",
+    "reading": "もちろん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "of course",
+      "certainly",
+      "naturally"
+    ],
+    "hint": "certainly, of course",
+    "jmdictId": "1535780"
+  },
+  {
+    "id": "n4-v-0236",
+    "word": "漬ける",
+    "reading": "つける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to soak (in)",
+      "to steep",
+      "to dip",
+      "to pickle"
+    ],
+    "hint": "to soak, to moisten, to pickle",
+    "jmdictId": "1433680"
+  },
+  {
+    "id": "n4-v-0237",
+    "word": "受付",
+    "reading": "うけつけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reception (desk)",
+      "information desk",
+      "receptionist"
+    ],
+    "hint": "reception(ist) desk",
+    "jmdictId": "1588060"
+  },
+  {
+    "id": "n4-v-0238",
+    "word": "内",
+    "reading": "うち",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "inside",
+      "within"
+    ],
+    "hint": "within, inside",
+    "jmdictId": "1457730"
+  },
+  {
+    "id": "n4-v-0239",
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "screen"
+    ],
+    "hint": "screen",
+    "jmdictId": "1068550"
+  },
+  {
+    "id": "n4-v-0240",
+    "word": "増える",
+    "reading": "ふえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to increase",
+      "to multiply"
+    ],
+    "hint": "to increase, to multiply",
+    "jmdictId": "1602440"
+  },
+  {
+    "id": "n4-v-0241",
+    "word": "または",
+    "reading": "または",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "or",
+      "either ... or ..."
+    ],
+    "hint": "or, otherwise",
+    "jmdictId": "1524990"
+  },
+  {
+    "id": "n4-v-0242",
+    "word": "けがする",
+    "reading": "けがする",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "injury",
+      "wound"
+    ],
+    "hint": "injury (to animate object), hurt",
+    "jmdictId": "1200220"
+  },
+  {
+    "id": "n4-v-0243",
+    "word": "以下",
+    "reading": "いか",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "below (a standard, level, etc.)",
+      "under",
+      "beneath"
+    ],
+    "hint": "less than, below",
+    "jmdictId": "1155060"
+  },
+  {
+    "id": "n4-v-0244",
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to choose",
+      "to select",
+      "to pick (out)"
+    ],
+    "hint": "to choose; to select",
+    "jmdictId": "1588730"
+  },
+  {
+    "id": "n4-v-0245",
+    "word": "〜ばかり",
+    "reading": "ばかり",
+    "pos": [
+      "prt"
+    ],
+    "en": [
+      "only",
+      "merely",
+      "nothing but",
+      "just (finished, etc.)"
+    ],
+    "hint": "just did ~, only",
+    "jmdictId": "1010240"
+  },
+  {
+    "id": "n4-v-0246",
+    "word": "心",
+    "reading": "こころ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mind",
+      "heart",
+      "spirit"
+    ],
+    "hint": "heart, mind",
+    "jmdictId": "1360480"
+  },
+  {
+    "id": "n4-v-0247",
+    "word": "〜だす",
+    "reading": "だす",
+    "pos": [
+      "v5",
+      "suf"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to begin ...",
+      "to start to ...",
+      "to burst into ..."
+    ],
+    "hint": "to start doing ~",
+    "jmdictId": "1338180"
+  },
+  {
+    "id": "n4-v-0248",
+    "word": "サラダ",
+    "reading": "サラダ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "salad"
+    ],
+    "hint": "salad",
+    "jmdictId": "1057850"
+  },
+  {
+    "id": "n4-v-0249",
+    "word": "届ける",
+    "reading": "とどける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to deliver",
+      "to forward",
+      "to send"
+    ],
+    "hint": "to deliver (v.t.)",
+    "jmdictId": "1457210"
+  },
+  {
+    "id": "n4-v-0250",
+    "word": "挨拶",
+    "reading": "あいさつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "greeting",
+      "greetings",
+      "salutation"
+    ],
+    "hint": "greet(ing)",
+    "jmdictId": "1151120"
+  },
+  {
+    "id": "n4-v-0251",
+    "word": "景色",
+    "reading": "けしき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scenery",
+      "scene",
+      "landscape"
+    ],
+    "hint": "scenery, landscape",
+    "jmdictId": "1250870"
+  },
+  {
+    "id": "n4-v-0252",
+    "word": "確か",
+    "reading": "たしか",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "If I'm not mistaken",
+      "If I remember correctly",
+      "If I remember rightly"
+    ],
+    "hint": "if I remember correctly; certain, definite",
+    "jmdictId": "1596930"
+  },
+  {
+    "id": "n4-v-0253",
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "steak"
+    ],
+    "hint": "steak",
+    "jmdictId": "1070280"
+  },
+  {
+    "id": "n4-v-0254",
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "foodstuff",
+      "groceries"
+    ],
+    "hint": "foodstuff, groceries",
+    "jmdictId": "1358680"
+  },
+  {
+    "id": "n4-v-0255",
+    "word": "森",
+    "reading": "もり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "forest"
+    ],
+    "hint": "forest",
+    "jmdictId": "1362490"
+  },
+  {
+    "id": "n4-v-0256",
+    "word": "以内",
+    "reading": "いない",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "within",
+      "inside of",
+      "less than"
+    ],
+    "hint": "within, less (no more) than",
+    "jmdictId": "1155180"
+  },
+  {
+    "id": "n4-v-0257",
+    "word": "予定",
+    "reading": "よてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "plans",
+      "arrangement",
+      "schedule"
+    ],
+    "hint": "plans, arrangement, schedule",
+    "jmdictId": "1543240"
+  },
+  {
+    "id": "n4-v-0258",
+    "word": "オーバー",
+    "reading": "オーバー",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "exceeding",
+      "going over",
+      "going beyond"
+    ],
+    "hint": "overcoat; over, exceeding, exaggeration",
+    "jmdictId": "1032390"
+  },
+  {
+    "id": "n4-v-0259",
+    "word": "乾く",
+    "reading": "かわく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to get dry"
+    ],
+    "hint": "to get dry",
+    "jmdictId": "1209650"
+  },
+  {
+    "id": "n4-v-0260",
+    "word": "石",
+    "reading": "いし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stone",
+      "rock",
+      "pebble",
+      "jewel"
+    ],
+    "hint": "stone",
+    "jmdictId": "1382440"
+  },
+  {
+    "id": "n4-v-0261",
+    "word": "思い出す",
+    "reading": "おもいだす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to recall",
+      "to remember",
+      "to recollect"
+    ],
+    "hint": "to recall, to remember",
+    "jmdictId": "1309260"
+  },
+  {
+    "id": "n4-v-0262",
+    "word": "踊る",
+    "reading": "おどる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to dance (orig. a hopping dance)",
+      "to be manipulated",
+      "to dance to someone's tune"
+    ],
+    "hint": "to dance",
+    "jmdictId": "1538440"
+  },
+  {
+    "id": "n4-v-0263",
+    "word": "細かい",
+    "reading": "こまかい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "fine",
+      "minute"
+    ],
+    "hint": "small; fine, minute",
+    "jmdictId": "1295530"
+  },
+  {
+    "id": "n4-v-0264",
+    "word": "塗る",
+    "reading": "ぬる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to paint",
+      "to spread",
+      "to plaster"
+    ],
+    "hint": "to paint, to plaster",
+    "jmdictId": "1444270"
+  },
+  {
+    "id": "n4-v-0265",
+    "word": "ご主人",
+    "reading": "ごしゅじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "your husband",
+      "her husband"
+    ],
+    "hint": "(your, her) husband",
+    "jmdictId": "1270390"
+  },
+  {
+    "id": "n4-v-0266",
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "rare",
+      "uncommon",
+      "unusual"
+    ],
+    "hint": "unusual, rare",
+    "jmdictId": "1431850"
+  },
+  {
+    "id": "n4-v-0267",
+    "word": "用",
+    "reading": "よう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business",
+      "task",
+      "errand"
+    ],
+    "hint": "errand, task, business (to take care of)",
+    "jmdictId": "1546200"
+  },
+  {
+    "id": "n4-v-0268",
+    "word": "公務員",
+    "reading": "こうむいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "public employee",
+      "government employee",
+      "public-sector worker"
+    ],
+    "hint": "government worker, public servant",
+    "jmdictId": "1274820"
+  },
+  {
+    "id": "n4-v-0269",
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(another's) daughter"
+    ],
+    "hint": "(someone's) daughter (polite)",
+    "jmdictId": "1002170"
+  },
+  {
+    "id": "n4-v-0270",
+    "word": "用意",
+    "reading": "ようい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "preparation",
+      "arrangements",
+      "provision"
+    ],
+    "hint": "preparation",
+    "jmdictId": "1546220"
+  },
+  {
+    "id": "n4-v-0271",
+    "word": "探す",
+    "reading": "さがす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to search for",
+      "to look for",
+      "to hunt for"
+    ],
+    "hint": "to search, to seek, to look for",
+    "jmdictId": "1593670"
+  },
+  {
+    "id": "n4-v-0272",
+    "word": "形",
+    "reading": "かたち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(physical) form",
+      "shape",
+      "figure"
+    ],
+    "hint": "shape",
+    "jmdictId": "1250220"
+  },
+  {
+    "id": "n4-v-0273",
+    "word": "運転",
+    "reading": "うんてん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "driving (a vehicle)"
+    ],
+    "hint": "driving",
+    "jmdictId": "1172830"
+  },
+  {
+    "id": "n4-v-0274",
+    "word": "すっかり",
+    "reading": "すっかり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "all",
+      "completely",
+      "totally"
+    ],
+    "hint": "all, completely",
+    "jmdictId": "1006110"
+  },
+  {
+    "id": "n4-v-0275",
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "announcer",
+      "presenter",
+      "broadcaster"
+    ],
+    "hint": "announcer",
+    "jmdictId": "1017330"
+  },
+  {
+    "id": "n4-v-0276",
+    "word": "お土産",
+    "reading": "おみやげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "local specialty or souvenir bought as a gift while traveling (travelling)"
+    ],
+    "hint": "souvenir",
+    "jmdictId": "1002500"
+  },
+  {
+    "id": "n4-v-0277",
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eraser",
+      "rubber"
+    ],
+    "hint": "eraser",
+    "jmdictId": "1350080"
+  },
+  {
+    "id": "n4-v-0278",
+    "word": "旅館",
+    "reading": "りょかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ryokan",
+      "traditional Japanese inn"
+    ],
+    "hint": "a Japanese inn",
+    "jmdictId": "1553130"
+  },
+  {
+    "id": "n4-v-0279",
+    "word": "海岸",
+    "reading": "かいがん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seashore",
+      "coast",
+      "seaside"
+    ],
+    "hint": "coast, seashore",
+    "jmdictId": "1201280"
+  },
+  {
+    "id": "n4-v-0280",
+    "word": "寂しい",
+    "reading": "さびしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "lonely (e.g. person, feeling)",
+      "lonesome",
+      "forlorn"
+    ],
+    "hint": "lonely, lonesome",
+    "jmdictId": "1579720"
+  },
+  {
+    "id": "n4-v-0281",
+    "word": "火",
+    "reading": "ひ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fire",
+      "flame",
+      "blaze"
+    ],
+    "hint": "fire",
+    "jmdictId": "1193610"
+  },
+  {
+    "id": "n4-v-0282",
+    "word": "育てる",
+    "reading": "そだてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to raise",
+      "to rear",
+      "to bring up"
+    ],
+    "hint": "to raise (v.t.); to bring up",
+    "jmdictId": "1160570"
+  },
+  {
+    "id": "n4-v-0283",
+    "word": "味噌",
+    "reading": "みそ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "miso",
+      "fermented condiment usu. made from soybeans",
+      "innards (from crabs, shrimps, etc.) resembling miso"
+    ],
+    "hint": "miso, bean paste",
+    "jmdictId": "1527040"
+  },
+  {
+    "id": "n4-v-0284",
+    "word": "お祝い",
+    "reading": "おいわい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "congratulation",
+      "congratulations",
+      "celebration"
+    ],
+    "hint": "congratulation, celebration",
+    "jmdictId": "1612770"
+  },
+  {
+    "id": "n4-v-0285",
+    "word": "乗り物",
+    "reading": "のりもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "vehicle",
+      "conveyance",
+      "(means of) transport"
+    ],
+    "hint": "vehicle",
+    "jmdictId": "1600530"
+  },
+  {
+    "id": "n4-v-0286",
+    "word": "案内",
+    "reading": "あんない",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "guidance",
+      "leading (the way)",
+      "showing around",
+      "information"
+    ],
+    "hint": "information, guidance",
+    "jmdictId": "1154860"
+  },
+  {
+    "id": "n4-v-0287",
+    "word": "通う",
+    "reading": "かよう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to go to and from (a place)",
+      "to go back and forth between",
+      "to run between (e.g. bus, train, etc.)"
+    ],
+    "hint": "to go back and forth; to commute",
+    "jmdictId": "1432850"
+  },
+  {
+    "id": "n4-v-0288",
+    "word": "連れる",
+    "reading": "つれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to take (someone) with one",
+      "to bring along",
+      "to go with"
+    ],
+    "hint": "to lead, to take (a person)",
+    "jmdictId": "1559290"
+  },
+  {
+    "id": "n4-v-0289",
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "technique",
+      "skill"
+    ],
+    "hint": "technique, technology, skill",
+    "jmdictId": "1225130"
+  },
+  {
+    "id": "n4-v-0290",
+    "word": "小鳥",
+    "reading": "ことり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "small bird",
+      "little bird"
+    ],
+    "hint": "small bird",
+    "jmdictId": "1348530"
+  },
+  {
+    "id": "n4-v-0291",
+    "word": "下宿",
+    "reading": "げしゅく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "boarding house",
+      "lodging house",
+      "lodgings"
+    ],
+    "hint": "lodging, boarding house",
+    "jmdictId": "1185290"
+  },
+  {
+    "id": "n4-v-0292",
+    "word": "ジャム",
+    "reading": "ジャム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "jam"
+    ],
+    "hint": "jam",
+    "jmdictId": "1065680"
+  },
+  {
+    "id": "n4-v-0293",
+    "word": "招待",
+    "reading": "しょうたい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "invitation"
+    ],
+    "hint": "invitation",
+    "jmdictId": "1349610"
+  },
+  {
+    "id": "n4-v-0294",
+    "word": "鏡",
+    "reading": "かがみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mirror",
+      "looking-glass",
+      "mirror-shaped mochi"
+    ],
+    "hint": "mirror",
+    "jmdictId": "1238550"
+  },
+  {
+    "id": "n4-v-0295",
+    "word": "はず",
+    "reading": "はず",
+    "pos": [
+      "aux"
+    ],
+    "en": [
+      "should (be)",
+      "bound (to be)",
+      "expected (to be)"
+    ],
+    "hint": "it should be so",
+    "jmdictId": "1476430"
+  },
+  {
+    "id": "n4-v-0296",
+    "word": "法律",
+    "reading": "ほうりつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "law",
+      "legislation",
+      "act"
+    ],
+    "hint": "law",
+    "jmdictId": "1517480"
+  },
+  {
+    "id": "n4-v-0297",
+    "word": "進む",
+    "reading": "すすむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to advance (spatially)",
+      "to go forward",
+      "to move forward",
+      "to precede"
+    ],
+    "hint": "to advance, to proceed",
+    "jmdictId": "1365980"
+  },
+  {
+    "id": "n4-v-0298",
+    "word": "楽しむ",
+    "reading": "たのしむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to enjoy",
+      "to take pleasure in",
+      "to have a good time"
+    ],
+    "hint": "to enjoy",
+    "jmdictId": "1207270"
+  },
+  {
+    "id": "n4-v-0299",
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "(foreign) trade",
+      "(international) commerce",
+      "importing and exporting"
+    ],
+    "hint": "trade",
+    "jmdictId": "1520120"
+  },
+  {
+    "id": "n4-v-0300",
+    "word": "反対",
+    "reading": "はんたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na",
+      "adj-no"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "opposition",
+      "resistance",
+      "antagonism"
+    ],
+    "hint": "oppose, opposition, resistance",
+    "jmdictId": "1480670"
+  },
+  {
+    "id": "n4-v-0301",
+    "word": "おる",
+    "reading": "おる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to weave"
+    ],
+    "hint": "-- extra-modest expression for いる --",
+    "jmdictId": "1357420"
+  },
+  {
+    "id": "n4-v-0302",
+    "word": "申す",
+    "reading": "もうす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to say",
+      "to be called"
+    ],
+    "hint": "-- extra-modest (humble) expression for 言う (いう) --",
+    "jmdictId": "1363090"
+  },
+  {
+    "id": "n4-v-0303",
+    "word": "試験",
+    "reading": "しけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "examination",
+      "exam",
+      "test"
+    ],
+    "hint": "an exam",
+    "jmdictId": "1312350"
+  },
+  {
+    "id": "n4-v-0304",
+    "word": "真面目",
+    "reading": "まじめ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "serious",
+      "earnest",
+      "sober"
+    ],
+    "hint": "diligent, serious",
+    "jmdictId": "1364360"
+  },
+  {
+    "id": "n4-v-0305",
+    "word": "ご覧になる",
+    "reading": "ごらんになる",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to see",
+      "to look",
+      "to watch"
+    ],
+    "hint": "-- honorific expression for みる --",
+    "alt": [
+      "ごらんになる"
+    ],
+    "jmdictId": "2217040"
+  },
+  {
+    "id": "n4-v-0306",
+    "word": "店員",
+    "reading": "てんいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "employee (of a store)",
+      "shop assistant",
+      "clerk"
+    ],
+    "hint": "clerk; shop-employee",
+    "jmdictId": "1440670"
+  },
+  {
+    "id": "n4-v-0307",
+    "word": "泊まる",
+    "reading": "とまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to stay at (e.g. hotel)"
+    ],
+    "hint": "to stay (over night) (v.i.)",
+    "jmdictId": "1474850"
+  },
+  {
+    "id": "n4-v-0308",
+    "word": "よろしい",
+    "reading": "よろしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "good",
+      "OK",
+      "all right"
+    ],
+    "hint": "(hon.) good, OK, all right",
+    "jmdictId": "1224880"
+  },
+  {
+    "id": "n4-v-0309",
+    "word": "今夜",
+    "reading": "こんや",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this evening",
+      "tonight"
+    ],
+    "hint": "this evening, tonight",
+    "jmdictId": "1289520"
+  },
+  {
+    "id": "n4-v-0310",
+    "word": "おつり",
+    "reading": "おつり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "change (for a purchase)"
+    ],
+    "hint": "change; balance of money returned to the purchaser",
+    "jmdictId": "1270550"
+  },
+  {
+    "id": "n4-v-0311",
+    "word": "チェックする",
+    "reading": "チェックする",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "check (pattern)",
+      "plaid",
+      "check",
+      "inspection"
+    ],
+    "hint": "check",
+    "jmdictId": "1077550"
+  },
+  {
+    "id": "n4-v-0312",
+    "word": "会話",
+    "reading": "かいわ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "conversation",
+      "talk",
+      "chat"
+    ],
+    "hint": "conversation",
+    "jmdictId": "1198880"
+  },
+  {
+    "id": "n4-v-0313",
+    "word": "空気",
+    "reading": "くうき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "air",
+      "atmosphere"
+    ],
+    "hint": "air, atmosphere",
+    "jmdictId": "1245470"
+  },
+  {
+    "id": "n4-v-0314",
+    "word": "交通",
+    "reading": "こうつう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "traffic",
+      "transportation"
+    ],
+    "hint": "traffic, transportation",
+    "jmdictId": "1272280"
+  },
+  {
+    "id": "n4-v-0315",
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "word processor"
+    ],
+    "hint": "word processor",
+    "jmdictId": "1148520"
+  },
+  {
+    "id": "n4-v-0316",
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be delighted",
+      "to be glad",
+      "to be pleased"
+    ],
+    "hint": "to rejoice, to be delighted, to be glad",
+    "jmdictId": "1218760"
+  },
+  {
+    "id": "n4-v-0317",
+    "word": "急行",
+    "reading": "きゅうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "express (train)"
+    ],
+    "hint": "express train or bus",
+    "jmdictId": "1228690"
+  },
+  {
+    "id": "n4-v-0318",
+    "word": "みな",
+    "reading": "みな",
+    "pos": [
+      "n",
+      "pn",
+      "adv"
+    ],
+    "en": [
+      "everyone",
+      "everybody",
+      "all"
+    ],
+    "hint": "everyone",
+    "alt": [
+      "皆"
+    ],
+    "jmdictId": "1202150"
+  },
+  {
+    "id": "n4-v-0319",
+    "word": "味",
+    "reading": "あじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flavor",
+      "flavour",
+      "taste"
+    ],
+    "hint": "flavor, taste",
+    "jmdictId": "1526960"
+  },
+  {
+    "id": "n4-v-0320",
+    "word": "空港",
+    "reading": "くうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "airport"
+    ],
+    "hint": "airport",
+    "jmdictId": "1245570"
+  },
+  {
+    "id": "n4-v-0321",
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glove",
+      "mitten",
+      "mitt"
+    ],
+    "hint": "glove(s)",
+    "jmdictId": "1328090"
+  },
+  {
+    "id": "n4-v-0322",
+    "word": "校長",
+    "reading": "こうちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "principal",
+      "head teacher",
+      "headmaster"
+    ],
+    "hint": "principal, headmaster",
+    "jmdictId": "1279590"
+  },
+  {
+    "id": "n4-v-0323",
+    "word": "ごちそう",
+    "reading": "ごちそう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "treat (esp. food and drink)",
+      "entertainment",
+      "treating someone (to a meal)",
+      "gorgeous dinner"
+    ],
+    "hint": "feast, treating (someone)",
+    "jmdictId": "1593590"
+  },
+  {
+    "id": "n4-v-0324",
+    "word": "踊り",
+    "reading": "おどり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dancing",
+      "dance",
+      "Bon Festival dance",
+      "Lantern Festival dance"
+    ],
+    "hint": "dance",
+    "jmdictId": "1546880"
+  },
+  {
+    "id": "n4-v-0325",
+    "word": "興味",
+    "reading": "きょうみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "interest (in something)",
+      "curiosity (about something)",
+      "zest (for)"
+    ],
+    "hint": "interest (in something)",
+    "jmdictId": "1238410"
+  },
+  {
+    "id": "n4-v-0326",
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to move (house)",
+      "to change residence"
+    ],
+    "hint": "to move to a new place of residence",
+    "jmdictId": "1169340"
+  },
+  {
+    "id": "n4-v-0327",
+    "word": "冷房",
+    "reading": "れいぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "air conditioning",
+      "air cooling"
+    ],
+    "hint": "cooling, air conditioning",
+    "jmdictId": "1557290"
+  },
+  {
+    "id": "n4-v-0328",
+    "word": "都合",
+    "reading": "つごう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "circumstances",
+      "condition",
+      "convenience"
+    ],
+    "hint": "circumstances, convenience",
+    "jmdictId": "1444980"
+  },
+  {
+    "id": "n4-v-0329",
+    "word": "遠慮",
+    "reading": "えんりょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "reserve",
+      "constraint",
+      "restraint"
+    ],
+    "hint": "restraint, reserve, hesitate",
+    "jmdictId": "1178450"
+  },
+  {
+    "id": "n4-v-0330",
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to die",
+      "to pass away"
+    ],
+    "hint": "to pass away",
+    "jmdictId": "1518540"
+  },
+  {
+    "id": "n4-v-0331",
+    "word": "科学",
+    "reading": "かがく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "science",
+      "to think about scientifically",
+      "to think in terms of science"
+    ],
+    "hint": "science",
+    "jmdictId": "1192700"
+  },
+  {
+    "id": "n4-v-0332",
+    "word": "はっきり",
+    "reading": "はっきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "clearly",
+      "plainly",
+      "distinctly"
+    ],
+    "hint": "clearly, distinctly",
+    "jmdictId": "1010150"
+  },
+  {
+    "id": "n4-v-0333",
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to lift up",
+      "to hold up",
+      "to raise"
+    ],
+    "hint": "-- humble expression for あげる --",
+    "jmdictId": "1291270"
+  },
+  {
+    "id": "n4-v-0334",
+    "word": "気持ち",
+    "reading": "きもち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "hint": "feeling, sensation, mood",
+    "jmdictId": "1591430"
+  },
+  {
+    "id": "n4-v-0335",
+    "word": "祖父",
+    "reading": "そふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grandfather"
+    ],
+    "hint": "grandfather",
+    "jmdictId": "1396840"
+  },
+  {
+    "id": "n4-v-0336",
+    "word": "港",
+    "reading": "みなと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "harbour",
+      "harbor",
+      "port"
+    ],
+    "hint": "harbor, port",
+    "jmdictId": "1279990"
+  },
+  {
+    "id": "n4-v-0337",
+    "word": "予約",
+    "reading": "よやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "reservation",
+      "appointment",
+      "booking"
+    ],
+    "hint": "reservation",
+    "jmdictId": "1543750"
+  },
+  {
+    "id": "n4-v-0338",
+    "word": "すごい",
+    "reading": "すごい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "amazing (e.g. of strength)",
+      "great (e.g. of skills)",
+      "wonderful"
+    ],
+    "hint": "terrific, great",
+    "alt": [
+      "凄い"
+    ],
+    "jmdictId": "1374550"
+  },
+  {
+    "id": "n4-v-0339",
+    "word": "入学",
+    "reading": "にゅうがく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "admission (to a school or university)",
+      "entrance",
+      "enrolment"
+    ],
+    "hint": "entry to school or university",
+    "jmdictId": "1465850"
+  },
+  {
+    "id": "n4-v-0340",
+    "word": "片付ける",
+    "reading": "かたづける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to put in order",
+      "to tidy up",
+      "to clean up"
+    ],
+    "hint": "to (clean) tidy up (v.t.), to put away",
+    "jmdictId": "1511790"
+  },
+  {
+    "id": "n4-v-0341",
+    "word": "写す",
+    "reading": "うつす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to copy",
+      "to duplicate",
+      "to reproduce",
+      "to take (a photo)"
+    ],
+    "hint": "to copy (v.t.); to photograph",
+    "jmdictId": "1588320"
+  },
+  {
+    "id": "n4-v-0342",
+    "word": "パソコン",
+    "reading": "パソコン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "personal computer",
+      "PC"
+    ],
+    "hint": "(personal) computer",
+    "jmdictId": "1101570"
+  },
+  {
+    "id": "n4-v-0343",
+    "word": "部長",
+    "reading": "ぶちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head (chief, director) of a section or department"
+    ],
+    "hint": "department (division) manager",
+    "jmdictId": "1499460"
+  },
+  {
+    "id": "n4-v-0344",
+    "word": "火事",
+    "reading": "かじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fire",
+      "conflagration"
+    ],
+    "hint": "fire",
+    "jmdictId": "1193950"
+  },
+  {
+    "id": "n4-v-0345",
+    "word": "足す",
+    "reading": "たす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to add (numbers)"
+    ],
+    "hint": "to add (numbers)",
+    "jmdictId": "1404700"
+  },
+  {
+    "id": "n4-v-0346",
+    "word": "教会",
+    "reading": "きょうかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "church",
+      "congregation"
+    ],
+    "hint": "church",
+    "jmdictId": "1237030"
+  },
+  {
+    "id": "n4-v-0347",
+    "word": "彼ら",
+    "reading": "かれら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "they",
+      "them"
+    ],
+    "hint": "they (usually male)",
+    "jmdictId": "1483090"
+  },
+  {
+    "id": "n4-v-0348",
+    "word": "いっぱい",
+    "reading": "いっぱい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "suf"
+    ],
+    "adjType": "na",
+    "en": [
+      "full",
+      "filled (with)",
+      "brimming (with)"
+    ],
+    "hint": "full, to the utmost",
+    "alt": [
+      "一杯"
+    ],
+    "jmdictId": "1165670"
+  },
+  {
+    "id": "n4-v-0349",
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(United States of) America",
+      "United States",
+      "US",
+      "America (land mass)"
+    ],
+    "hint": "America, U.S.A.",
+    "jmdictId": "1149830"
+  },
+  {
+    "id": "n4-v-0350",
+    "word": "男性",
+    "reading": "だんせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "man",
+      "male"
+    ],
+    "hint": "man; male",
+    "jmdictId": "1420160"
+  },
+  {
+    "id": "n4-v-0351",
+    "word": "理由",
+    "reading": "りゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reason",
+      "grounds",
+      "pretext"
+    ],
+    "hint": "reason",
+    "jmdictId": "1550140"
+  },
+  {
+    "id": "n4-v-0352",
+    "word": "生産",
+    "reading": "せいさん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "production",
+      "manufacture"
+    ],
+    "hint": "production; to produce",
+    "jmdictId": "1378990"
+  },
+  {
+    "id": "n4-v-0353",
+    "word": "着物",
+    "reading": "きもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kimono",
+      "Japanese traditional clothing (esp. full-length)"
+    ],
+    "hint": "kimono; Japanese traditional dress",
+    "jmdictId": "1423240"
+  },
+  {
+    "id": "n4-v-0354",
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "toy"
+    ],
+    "hint": "a toy",
+    "jmdictId": "1217070"
+  },
+  {
+    "id": "n4-v-0355",
+    "word": "暮れる",
+    "reading": "くれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to get dark",
+      "to grow dark",
+      "to end (of a day, year, season, etc.)",
+      "to come to an end"
+    ],
+    "hint": "to get dark, to come to an end",
+    "jmdictId": "1514960"
+  },
+  {
+    "id": "n4-v-0356",
+    "word": "釣る",
+    "reading": "つる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to fish",
+      "to angle",
+      "to catch"
+    ],
+    "hint": "to fish",
+    "jmdictId": "1434120"
+  },
+  {
+    "id": "n4-v-0357",
+    "word": "〜ちゃん",
+    "reading": "ちゃん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "suffix for familiar person"
+    ],
+    "hint": "suffix for familiar (female) person",
+    "jmdictId": "1007660"
+  },
+  {
+    "id": "n4-v-0358",
+    "word": "打つ",
+    "reading": "うつ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to hit",
+      "to strike",
+      "to knock"
+    ],
+    "hint": "to hit, to strike",
+    "jmdictId": "1408810"
+  },
+  {
+    "id": "n4-v-0359",
+    "word": "あんな",
+    "reading": "あんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "that sort of",
+      "that kind of",
+      "like that"
+    ],
+    "hint": "such, like that",
+    "jmdictId": "1000590"
+  },
+  {
+    "id": "n4-v-0360",
+    "word": "謝る",
+    "reading": "あやまる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to apologize (apologise)"
+    ],
+    "hint": "to apologize",
+    "jmdictId": "1323010"
+  },
+  {
+    "id": "n4-v-0361",
+    "word": "昼間",
+    "reading": "ひるま",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "daytime",
+      "during the day",
+      "time from sunrise until sunset"
+    ],
+    "hint": "daytime, during the day",
+    "jmdictId": "1581710"
+  },
+  {
+    "id": "n4-v-0362",
+    "word": "教育",
+    "reading": "きょういく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "education",
+      "schooling",
+      "training",
+      "culture"
+    ],
+    "hint": "education",
+    "jmdictId": "1236950"
+  },
+  {
+    "id": "n4-v-0363",
+    "word": "女性",
+    "reading": "じょせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "woman",
+      "female"
+    ],
+    "hint": "woman",
+    "jmdictId": "1345250"
+  },
+  {
+    "id": "n4-v-0364",
+    "word": "米",
+    "reading": "こめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(husked grains of) rice"
+    ],
+    "hint": "uncooked rice",
+    "jmdictId": "1508750"
+  },
+  {
+    "id": "n4-v-0365",
+    "word": "邪魔",
+    "reading": "じゃま",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "hindrance",
+      "obstacle",
+      "nuisance"
+    ],
+    "hint": "hindrance, intrusion",
+    "jmdictId": "1323500"
+  },
+  {
+    "id": "n4-v-0366",
+    "word": "国際",
+    "reading": "こくさい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "international"
+    ],
+    "hint": "international",
+    "jmdictId": "1286400"
+  },
+  {
+    "id": "n4-v-0367",
+    "word": "隅",
+    "reading": "すみ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "corner",
+      "nook",
+      "recess"
+    ],
+    "hint": "corner",
+    "jmdictId": "1246440"
+  },
+  {
+    "id": "n4-v-0368",
+    "word": "伺う",
+    "reading": "うかがう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to call on someone",
+      "to call at a place",
+      "to pay a visit"
+    ],
+    "hint": "humble form of 行く (いく), 聞く (きく) and 来る (くる)",
+    "jmdictId": "1305700"
+  },
+  {
+    "id": "n4-v-0369",
+    "word": "再来週",
+    "reading": "さらいしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "week after next"
+    ],
+    "hint": "the week after next",
+    "jmdictId": "1293650"
+  },
+  {
+    "id": "n4-v-0370",
+    "word": "夢",
+    "reading": "ゆめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dream",
+      "hope"
+    ],
+    "hint": "a dream",
+    "jmdictId": "1529410"
+  },
+  {
+    "id": "n4-v-0371",
+    "word": "喉",
+    "reading": "のど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "throat"
+    ],
+    "hint": "throat",
+    "jmdictId": "1600280"
+  },
+  {
+    "id": "n4-v-0372",
+    "word": "最近",
+    "reading": "さいきん",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "recently",
+      "lately",
+      "these days"
+    ],
+    "hint": "recently, nowadays, in recent years, most recent, latest",
+    "jmdictId": "1293780"
+  },
+  {
+    "id": "n4-v-0373",
+    "word": "周り",
+    "reading": "まわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "surroundings",
+      "neighbourhood",
+      "neighborhood",
+      "people surrounding oneself"
+    ],
+    "hint": "surroundings",
+    "jmdictId": "1604290"
+  },
+  {
+    "id": "n4-v-0374",
+    "word": "歴史",
+    "reading": "れきし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "history"
+    ],
+    "hint": "history",
+    "jmdictId": "1558050"
+  },
+  {
+    "id": "n4-v-0375",
+    "word": "不便",
+    "reading": "ふべん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "inconvenience",
+      "inexpediency",
+      "unhandiness"
+    ],
+    "hint": "inconvenience",
+    "jmdictId": "1494860"
+  },
+  {
+    "id": "n4-v-0376",
+    "word": "血",
+    "reading": "ち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blood",
+      "ancestry"
+    ],
+    "hint": "blood",
+    "jmdictId": "1255060"
+  },
+  {
+    "id": "n4-v-0377",
+    "word": "〜続ける",
+    "reading": "つづける",
+    "pos": [
+      "v1",
+      "vt",
+      "aux"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to continue",
+      "to keep up",
+      "to keep on",
+      "to continue ..."
+    ],
+    "hint": "to continue doing ~; to continue, to keep up",
+    "jmdictId": "1405800"
+  },
+  {
+    "id": "n4-v-0378",
+    "word": "毛",
+    "reading": "け",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hair",
+      "fur",
+      "wool"
+    ],
+    "hint": "hair, fur",
+    "jmdictId": "1533820"
+  },
+  {
+    "id": "n4-v-0379",
+    "word": "ひどい",
+    "reading": "ひどい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "very bad",
+      "terrible",
+      "awful"
+    ],
+    "hint": "terrible, awful, unfair, cruel",
+    "jmdictId": "1602060"
+  },
+  {
+    "id": "n4-v-0380",
+    "word": "例えば",
+    "reading": "たとえば",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "for example",
+      "for instance",
+      "e.g.",
+      "supposing"
+    ],
+    "hint": "for example, e.g.",
+    "jmdictId": "1556370"
+  },
+  {
+    "id": "n4-v-0381",
+    "word": "なかなか",
+    "reading": "なかなか",
+    "pos": [
+      "adj-na",
+      "adv"
+    ],
+    "adjType": "na",
+    "en": [
+      "very",
+      "considerably",
+      "easily"
+    ],
+    "hint": "very, considerably, quite",
+    "alt": [
+      "中々"
+    ],
+    "jmdictId": "1599420"
+  },
+  {
+    "id": "n4-v-0382",
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "extremely",
+      "surprisingly"
+    ],
+    "hint": "extremely",
+    "alt": [
+      "随分"
+    ],
+    "jmdictId": "1372800"
+  },
+  {
+    "id": "n4-v-0383",
+    "word": "〜やすい",
+    "reading": "やすい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "adjType": "i",
+    "en": [
+      "easy to ..."
+    ],
+    "hint": "easy to do ~",
+    "jmdictId": "1156990"
+  },
+  {
+    "id": "n4-v-0384",
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "closet (built into the wall, usu. with sliding doors)",
+      "(built-in) wardrobe"
+    ],
+    "hint": "closet",
+    "jmdictId": "1589110"
+  },
+  {
+    "id": "n4-v-0385",
+    "word": "電灯",
+    "reading": "でんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "electric light"
+    ],
+    "hint": "electric light",
+    "jmdictId": "1443660"
+  },
+  {
+    "id": "n4-v-0386",
+    "word": "しかる",
+    "reading": "しかる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to scold",
+      "to chide",
+      "to rebuke"
+    ],
+    "hint": "to scold",
+    "alt": [
+      "叱る"
+    ],
+    "jmdictId": "1319580"
+  },
+  {
+    "id": "n4-v-0387",
+    "word": "サンダル",
+    "reading": "サンダル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sandal"
+    ],
+    "hint": "sandal",
+    "jmdictId": "1058480"
+  },
+  {
+    "id": "n4-v-0388",
+    "word": "びっくりする",
+    "reading": "びっくりする",
+    "pos": [
+      "vs",
+      "vi",
+      "adv"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "to be surprised",
+      "to be amazed",
+      "to be frightened"
+    ],
+    "hint": "to be surprised",
+    "jmdictId": "1226360"
+  },
+  {
+    "id": "n4-v-0389",
+    "word": "うまい",
+    "reading": "うまい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "skillful",
+      "skilful",
+      "skilled",
+      "delicious"
+    ],
+    "hint": "delicious; skillful; fortunate",
+    "jmdictId": "1310460"
+  },
+  {
+    "id": "n4-v-0390",
+    "word": "変える",
+    "reading": "かえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to change",
+      "to alter",
+      "to transform"
+    ],
+    "hint": "to change, to alter, to vary",
+    "jmdictId": "1510650"
+  },
+  {
+    "id": "n4-v-0391",
+    "word": "講堂",
+    "reading": "こうどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "auditorium",
+      "lecture hall"
+    ],
+    "hint": "auditorium",
+    "jmdictId": "1282340"
+  },
+  {
+    "id": "n4-v-0392",
+    "word": "子",
+    "reading": "こ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "child",
+      "kid",
+      "teenager",
+      "(one's) child"
+    ],
+    "hint": "child",
+    "jmdictId": "1307770"
+  },
+  {
+    "id": "n4-v-0393",
+    "word": "沸かす",
+    "reading": "わかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to boil",
+      "to heat (a liquid)",
+      "to prepare (a bath, hot drink)"
+    ],
+    "hint": "to boil",
+    "jmdictId": "1501660"
+  },
+  {
+    "id": "n4-v-0394",
+    "word": "レジ",
+    "reading": "レジ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(cash) register"
+    ],
+    "hint": "register",
+    "jmdictId": "1145130"
+  },
+  {
+    "id": "n4-v-0395",
+    "word": "しばらく",
+    "reading": "しばらく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "for a while",
+      "for some time"
+    ],
+    "hint": "little while",
+    "jmdictId": "1304420"
+  },
+  {
+    "id": "n4-v-0396",
+    "word": "特に",
+    "reading": "とくに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "particularly",
+      "especially",
+      "in particular"
+    ],
+    "hint": "particularly",
+    "jmdictId": "1454670"
+  },
+  {
+    "id": "n4-v-0397",
+    "word": "空く",
+    "reading": "あく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to open (e.g. doors)",
+      "to open (e.g. business, etc.)"
+    ],
+    "hint": "to open, to become empty (vacant)",
+    "jmdictId": "1586270"
+  },
+  {
+    "id": "n4-v-0398",
+    "word": "計画",
+    "reading": "けいかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "plan",
+      "project",
+      "schedule"
+    ],
+    "hint": "plan, project, schedule",
+    "jmdictId": "1252090"
+  },
+  {
+    "id": "n4-v-0399",
+    "word": "通り",
+    "reading": "とおり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "street",
+      "road",
+      "avenue"
+    ],
+    "hint": "~ Street, ~ Avenue",
+    "jmdictId": "1432920"
+  },
+  {
+    "id": "n4-v-0400",
+    "word": "下着",
+    "reading": "したぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "underwear",
+      "undergarment",
+      "underclothes"
+    ],
+    "hint": "underwear",
+    "jmdictId": "1185930"
+  },
+  {
+    "id": "n4-v-0401",
+    "word": "経済",
+    "reading": "けいざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "economy",
+      "economics"
+    ],
+    "hint": "economics, finance, economy",
+    "jmdictId": "1251320"
+  },
+  {
+    "id": "n4-v-0402",
+    "word": "こう",
+    "reading": "こう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "in this way",
+      "like this",
+      "so"
+    ],
+    "hint": "like this, this way",
+    "jmdictId": "1004310"
+  },
+  {
+    "id": "n4-v-0403",
+    "word": "是非",
+    "reading": "ぜひ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "certainly",
+      "without fail"
+    ],
+    "hint": "certainly, by all means; without fail",
+    "jmdictId": "1374530"
+  },
+  {
+    "id": "n4-v-0404",
+    "word": "裏",
+    "reading": "うら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opposite side",
+      "bottom",
+      "other side"
+    ],
+    "hint": "reverse side, back",
+    "jmdictId": "1550190"
+  },
+  {
+    "id": "n4-v-0405",
+    "word": "ため",
+    "reading": "ため",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "good",
+      "advantage",
+      "benefit"
+    ],
+    "hint": "good, advantage, in order to",
+    "alt": [
+      "為"
+    ],
+    "jmdictId": "1157080"
+  },
+  {
+    "id": "n4-v-0406",
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be"
+    ],
+    "hint": "(hon.) to be",
+    "jmdictId": "1001180"
+  },
+  {
+    "id": "n4-v-0407",
+    "word": "変わる",
+    "reading": "かわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to change",
+      "to be transformed",
+      "to be altered"
+    ],
+    "hint": "to change (v.i.), to be transformed, to vary",
+    "jmdictId": "1510790"
+  },
+  {
+    "id": "n4-v-0408",
+    "word": "以外",
+    "reading": "いがい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "excluding",
+      "except (for)",
+      "apart from"
+    ],
+    "hint": "other than, with the exception of, excepting",
+    "jmdictId": "1155090"
+  },
+  {
+    "id": "n4-v-0409",
+    "word": "済む",
+    "reading": "すむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to finish",
+      "to end",
+      "to be completed"
+    ],
+    "hint": "to finish, to end",
+    "jmdictId": "1295070"
+  },
+  {
+    "id": "n4-v-0410",
+    "word": "ハンバーグ",
+    "reading": "ハンバーグ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Hamburg steak",
+      "hamburger steak"
+    ],
+    "hint": "hamburger steak",
+    "jmdictId": "1096870"
+  },
+  {
+    "id": "n4-v-0411",
+    "word": "市",
+    "reading": "し",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "city"
+    ],
+    "hint": "city",
+    "jmdictId": "1308090"
+  },
+  {
+    "id": "n4-v-0412",
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "drawer"
+    ],
+    "hint": "drawer",
+    "jmdictId": "1601650"
+  },
+  {
+    "id": "n4-v-0413",
+    "word": "遊び",
+    "reading": "あそび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "play",
+      "playing",
+      "game",
+      "play (in a mechanism, e.g. a steering wheel)"
+    ],
+    "hint": "play",
+    "jmdictId": "1542070"
+  },
+  {
+    "id": "n4-v-0414",
+    "word": "支度",
+    "reading": "したく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "preparation",
+      "arrangements"
+    ],
+    "hint": "preparation",
+    "jmdictId": "1310260"
+  },
+  {
+    "id": "n4-v-0415",
+    "word": "見える",
+    "reading": "みえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be seen",
+      "to be visible",
+      "to be in sight"
+    ],
+    "hint": "to be visible; -- polite verb meaning 来る (くる) --",
+    "jmdictId": "1259140"
+  },
+  {
+    "id": "n4-v-0416",
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "pos": [
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "enough",
+      "sufficient",
+      "plenty"
+    ],
+    "hint": "enough",
+    "jmdictId": "1335080"
+  },
+  {
+    "id": "n4-v-0417",
+    "word": "音",
+    "reading": "おと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sound",
+      "noise",
+      "(musical) note"
+    ],
+    "hint": "sound, note",
+    "jmdictId": "1576900"
+  },
+  {
+    "id": "n4-v-0418",
+    "word": "きっと",
+    "reading": "きっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "surely",
+      "undoubtedly",
+      "almost certainly"
+    ],
+    "hint": "surely, definitely, undoubtedly, certainly",
+    "jmdictId": "1003430"
+  },
+  {
+    "id": "n4-v-0419",
+    "word": "まず",
+    "reading": "まず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "first (of all)",
+      "firstly",
+      "to begin with"
+    ],
+    "hint": "first (of all), to start with",
+    "jmdictId": "1387240"
+  },
+  {
+    "id": "n4-v-0420",
+    "word": "遠く",
+    "reading": "とおく",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "far away",
+      "distant place",
+      "a (great) distance"
+    ],
+    "hint": "far away, distant",
+    "jmdictId": "1177820"
+  },
+  {
+    "id": "n4-v-0421",
+    "word": "だいたい",
+    "reading": "だいたい",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "generally",
+      "on the whole",
+      "mostly",
+      "general"
+    ],
+    "hint": "approximately; in most cases; in general; to begin with (same as もともと)",
+    "alt": [
+      "大体"
+    ],
+    "jmdictId": "1414470"
+  },
+  {
+    "id": "n4-v-0422",
+    "word": "折れる",
+    "reading": "おれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to break",
+      "to be broken",
+      "to snap",
+      "to be folded"
+    ],
+    "hint": "to break, to be folded, to give in; to turn (a corner)",
+    "jmdictId": "1385920"
+  },
+  {
+    "id": "n4-v-0423",
+    "word": "正しい",
+    "reading": "ただしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "right",
+      "correct"
+    ],
+    "hint": "correct",
+    "jmdictId": "1376600"
+  },
+  {
+    "id": "n4-v-0424",
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "import",
+      "importation",
+      "introduction"
+    ],
+    "hint": "import",
+    "jmdictId": "1538870"
+  },
+  {
+    "id": "n4-v-0425",
+    "word": "返事",
+    "reading": "へんじ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "reply",
+      "answer",
+      "response"
+    ],
+    "hint": "reply, answer",
+    "jmdictId": "1512220"
+  },
+  {
+    "id": "n4-v-0426",
+    "word": "都",
+    "reading": "と",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Metropolis (of Tokyo)",
+      "(Tokyo) Metropolitan District",
+      "metropolitan prefecture"
+    ],
+    "hint": "metropolitan",
+    "jmdictId": "1621470"
+  },
+  {
+    "id": "n4-v-0427",
+    "word": "産業",
+    "reading": "さんぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "industry"
+    ],
+    "hint": "industry",
+    "jmdictId": "1303770"
+  },
+  {
+    "id": "n4-v-0428",
+    "word": "伝える",
+    "reading": "つたえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to convey",
+      "to report",
+      "to transmit"
+    ],
+    "hint": "to convey (a message); to tell, to report",
+    "jmdictId": "1441870"
+  },
+  {
+    "id": "n4-v-0429",
+    "word": "お金持ち",
+    "reading": "おかねもち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rich person",
+      "wealthy person"
+    ],
+    "hint": "rich person",
+    "jmdictId": "2429350"
+  },
+  {
+    "id": "n4-v-0430",
+    "word": "説明",
+    "reading": "せつめい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "explanation",
+      "exposition",
+      "description"
+    ],
+    "hint": "explanation",
+    "jmdictId": "1386460"
+  },
+  {
+    "id": "n4-v-0431",
+    "word": "島",
+    "reading": "しま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "island"
+    ],
+    "hint": "island",
+    "jmdictId": "1446760"
+  },
+  {
+    "id": "n4-v-0432",
+    "word": "道具",
+    "reading": "どうぐ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tool",
+      "implement",
+      "instrument"
+    ],
+    "hint": "tool",
+    "jmdictId": "1454180"
+  },
+  {
+    "id": "n4-v-0433",
+    "word": "滑る",
+    "reading": "すべる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to slide",
+      "to glide",
+      "to skate",
+      "to slip"
+    ],
+    "hint": "to slide, to slip",
+    "jmdictId": "1208640"
+  },
+  {
+    "id": "n4-v-0434",
+    "word": "それほど",
+    "reading": "それほど",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "to that degree",
+      "to that extent",
+      "that much"
+    ],
+    "hint": "to that degree; extent",
+    "jmdictId": "1007060"
+  },
+  {
+    "id": "n4-v-0435",
+    "word": "以上",
+    "reading": "いじょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "not less than ...",
+      "... and over",
+      "... and above",
+      "beyond (e.g. one's expectations)"
+    ],
+    "hint": "more than; this is all",
+    "jmdictId": "1155120"
+  },
+  {
+    "id": "n4-v-0436",
+    "word": "〜まま",
+    "reading": "まま",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "as (it is)",
+      "remaining (in a state)",
+      "keeping (the same)"
+    ],
+    "hint": "as it is",
+    "jmdictId": "1585410"
+  },
+  {
+    "id": "n4-v-0437",
+    "word": "特急",
+    "reading": "とっきゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "limited express (train for which a limited-express ticket is required)",
+      "limited express (train making a limited no. of stops)"
+    ],
+    "hint": "limited express (train faster than an express)",
+    "jmdictId": "1454750"
+  },
+  {
+    "id": "n4-v-0438",
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "present",
+      "gift"
+    ],
+    "hint": "present, gift",
+    "jmdictId": "1116840"
+  },
+  {
+    "id": "n4-v-0439",
+    "word": "妻",
+    "reading": "つま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wife"
+    ],
+    "hint": "wife (humble)",
+    "jmdictId": "1294330"
+  },
+  {
+    "id": "n4-v-0440",
+    "word": "帰り",
+    "reading": "かえり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "return",
+      "coming back"
+    ],
+    "hint": "return, coming back",
+    "jmdictId": "1221250"
+  },
+  {
+    "id": "n4-v-0441",
+    "word": "具合",
+    "reading": "ぐあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "condition",
+      "state",
+      "health",
+      "state (of health)"
+    ],
+    "hint": "condition, state, health",
+    "jmdictId": "1592500"
+  },
+  {
+    "id": "n4-v-0442",
+    "word": "固い",
+    "reading": "かたい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "hard",
+      "solid",
+      "tough"
+    ],
+    "hint": "solid, hard, firm",
+    "alt": [
+      "硬い",
+      "堅い"
+    ],
+    "jmdictId": "1257110"
+  },
+  {
+    "id": "n4-v-0443",
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "parking lot",
+      "car park",
+      "carpark"
+    ],
+    "hint": "parking lot",
+    "jmdictId": "1426920"
+  },
+  {
+    "id": "n4-v-0444",
+    "word": "スーツ",
+    "reading": "スーツ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suit (clothing)"
+    ],
+    "hint": "suit",
+    "jmdictId": "1066680"
+  },
+  {
+    "id": "n4-v-0445",
+    "word": "危険",
+    "reading": "きけん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "danger",
+      "peril",
+      "hazard"
+    ],
+    "hint": "danger, risk, hazard",
+    "jmdictId": "1218560"
+  },
+  {
+    "id": "n4-v-0446",
+    "word": "髪",
+    "reading": "かみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hair (on the head)"
+    ],
+    "hint": "hair",
+    "jmdictId": "1477950"
+  },
+  {
+    "id": "n4-v-0447",
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weather forecast",
+      "weather report"
+    ],
+    "hint": "weather forecast",
+    "jmdictId": "1438770"
+  },
+  {
+    "id": "n4-v-0448",
+    "word": "彼女",
+    "reading": "かのじょ",
+    "pos": [
+      "n",
+      "pn"
+    ],
+    "en": [
+      "she",
+      "her",
+      "girlfriend"
+    ],
+    "hint": "girlfriend; she",
+    "jmdictId": "1483150"
+  },
+  {
+    "id": "n4-v-0449",
+    "word": "間",
+    "reading": "あいだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "space (between)",
+      "gap",
+      "interval"
+    ],
+    "hint": "space, interval",
+    "jmdictId": "1215230"
+  },
+  {
+    "id": "n4-v-0450",
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "graduation",
+      "completion (of a course)"
+    ],
+    "hint": "graduation",
+    "jmdictId": "1405890"
+  },
+  {
+    "id": "n4-v-0451",
+    "word": "それで",
+    "reading": "それで",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "therefore",
+      "and"
+    ],
+    "hint": "and (conj.), thereupon, because of that",
+    "jmdictId": "1007000"
+  },
+  {
+    "id": "n4-v-0452",
+    "word": "枝",
+    "reading": "えだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "branch",
+      "bough",
+      "limb"
+    ],
+    "hint": "branch, twig",
+    "jmdictId": "1310530"
+  },
+  {
+    "id": "n4-v-0453",
+    "word": "専門",
+    "reading": "せんもん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "speciality",
+      "specialty",
+      "special subject of study"
+    ],
+    "hint": "major; speciality",
+    "jmdictId": "1389880"
+  },
+  {
+    "id": "n4-v-0454",
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "soon",
+      "before long",
+      "any time now",
+      "slowly"
+    ],
+    "hint": "gradually, soon",
+    "jmdictId": "1345605"
+  },
+  {
+    "id": "n4-v-0455",
+    "word": "送る",
+    "reading": "おくる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to send",
+      "to dispatch",
+      "to forward"
+    ],
+    "hint": "to send, to dispatch",
+    "jmdictId": "1402730"
+  },
+  {
+    "id": "n4-v-0456",
+    "word": "あげる",
+    "reading": "あげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to give"
+    ],
+    "hint": "to give",
+    "jmdictId": "1352320"
+  },
+  {
+    "id": "n4-v-0457",
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to make noise",
+      "to make racket",
+      "to be noisy",
+      "to clamor"
+    ],
+    "hint": "to make noise, to clamor",
+    "jmdictId": "1403040"
+  },
+  {
+    "id": "n4-v-0458",
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to ask",
+      "to enquire",
+      "to inquire"
+    ],
+    "hint": "to inquire (same as 質問する)",
+    "jmdictId": "1369940"
+  },
+  {
+    "id": "n4-v-0459",
+    "word": "放送",
+    "reading": "ほうそう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "broadcasting",
+      "broadcast",
+      "program"
+    ],
+    "hint": "broadcasting",
+    "jmdictId": "1516750"
+  },
+  {
+    "id": "n4-v-0460",
+    "word": "政治",
+    "reading": "せいじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "politics",
+      "government"
+    ],
+    "hint": "politics",
+    "jmdictId": "1375970"
+  },
+  {
+    "id": "n4-v-0461",
+    "word": "市民",
+    "reading": "しみん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "citizen (of a country)",
+      "citizenry",
+      "citizen (of a city)",
+      "resident"
+    ],
+    "hint": "citizen",
+    "jmdictId": "1308690"
+  },
+  {
+    "id": "n4-v-0462",
+    "word": "ファックス",
+    "reading": "ファックス",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "fax",
+      "facsimile",
+      "fax machine"
+    ],
+    "hint": "fax",
+    "jmdictId": "1108180"
+  },
+  {
+    "id": "n4-v-0463",
+    "word": "負ける",
+    "reading": "まける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to lose",
+      "to be defeated",
+      "to be beaten"
+    ],
+    "hint": "to lose (a game) (v.i.), to be defeated",
+    "jmdictId": "1497980"
+  },
+  {
+    "id": "n4-v-0464",
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(finger) ring"
+    ],
+    "hint": "(finger) ring",
+    "jmdictId": "1310050"
+  },
+  {
+    "id": "n4-v-0465",
+    "word": "田舎",
+    "reading": "いなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rural area",
+      "countryside",
+      "the sticks"
+    ],
+    "hint": "rural, countryside",
+    "jmdictId": "1442750"
+  },
+  {
+    "id": "n4-v-0466",
+    "word": "見つける",
+    "reading": "みつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to find",
+      "to discover",
+      "to come across"
+    ],
+    "hint": "to discover, to find (v.t.)",
+    "jmdictId": "1604570"
+  },
+  {
+    "id": "n4-v-0467",
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "senior high school student"
+    ],
+    "hint": "high school student",
+    "jmdictId": "1283510"
+  },
+  {
+    "id": "n4-v-0468",
+    "word": "講義",
+    "reading": "こうぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "lecture"
+    ],
+    "hint": "a lecture",
+    "jmdictId": "1282260"
+  },
+  {
+    "id": "n4-v-0469",
+    "word": "そんなに",
+    "reading": "そんなに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "so much",
+      "so",
+      "like that"
+    ],
+    "hint": "so much, like that",
+    "jmdictId": "2008740"
+  },
+  {
+    "id": "n4-v-0470",
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "lunch break",
+      "noon recess",
+      "noon rest period"
+    ],
+    "hint": "lunch break, noon recess",
+    "jmdictId": "1426290"
+  },
+  {
+    "id": "n4-v-0471",
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lost article",
+      "thing left behind"
+    ],
+    "hint": "lost article, something forgotten",
+    "jmdictId": "1519230"
+  },
+  {
+    "id": "n4-v-0472",
+    "word": "下りる",
+    "reading": "おりる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to descend (e.g. a mountain)",
+      "to go down",
+      "to come down"
+    ],
+    "hint": "to get down, to go; come down",
+    "jmdictId": "1589500"
+  },
+  {
+    "id": "n4-v-0473",
+    "word": "腕",
+    "reading": "うで",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "arm"
+    ],
+    "hint": "arm (in reference to body)",
+    "jmdictId": "1562850"
+  },
+  {
+    "id": "n4-v-0474",
+    "word": "訳",
+    "reading": "わけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reason",
+      "cause",
+      "grounds",
+      "(good) sense"
+    ],
+    "hint": "reason; explanation",
+    "jmdictId": "1538330"
+  },
+  {
+    "id": "n4-v-0475",
+    "word": "承知",
+    "reading": "しょうち",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "acceptance",
+      "consent",
+      "assent"
+    ],
+    "hint": "consent, acceptance",
+    "jmdictId": "1349480"
+  },
+  {
+    "id": "n4-v-0476",
+    "word": "日記",
+    "reading": "にっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diary",
+      "journal"
+    ],
+    "hint": "diary, journal",
+    "jmdictId": "1463930"
+  },
+  {
+    "id": "n4-v-0477",
+    "word": "高校",
+    "reading": "こうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "senior high school",
+      "high school"
+    ],
+    "hint": "high school; senior high school",
+    "alt": [
+      "高等学校"
+    ],
+    "jmdictId": "1283500"
+  },
+  {
+    "id": "n4-v-0478",
+    "word": "似る",
+    "reading": "にる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to resemble",
+      "to look like",
+      "to be like"
+    ],
+    "hint": "to resemble, to be similar",
+    "jmdictId": "1314600"
+  },
+  {
+    "id": "n4-v-0479",
+    "word": "〜おわる",
+    "reading": "おわる",
+    "pos": [
+      "v5",
+      "suf"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to finish doing"
+    ],
+    "hint": "to finish doing ~",
+    "alt": [
+      "〜終わる"
+    ],
+    "jmdictId": "1589600"
+  },
+  {
+    "id": "n4-v-0480",
+    "word": "暖房",
+    "reading": "だんぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "(indoor) heating"
+    ],
+    "hint": "heating",
+    "jmdictId": "1419860"
+  },
+  {
+    "id": "n4-v-0481",
+    "word": "留守",
+    "reading": "るす",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "absence",
+      "being away from home"
+    ],
+    "hint": "absence; not at home",
+    "jmdictId": "1552760"
+  },
+  {
+    "id": "n4-v-0482",
+    "word": "割合",
+    "reading": "わりあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rate",
+      "ratio",
+      "percentage"
+    ],
+    "hint": "rate, ratio, percentage",
+    "jmdictId": "1606810"
+  },
+  {
+    "id": "n4-v-0483",
+    "word": "寺",
+    "reading": "てら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "temple (Buddhist)"
+    ],
+    "hint": "Buddhist temple",
+    "jmdictId": "1315240"
+  },
+  {
+    "id": "n4-v-0484",
+    "word": "慣れる",
+    "reading": "なれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to get used to",
+      "to grow accustomed to",
+      "to become familiar with"
+    ],
+    "hint": "to grow accustomed to",
+    "jmdictId": "1212670"
+  },
+  {
+    "id": "n4-v-0485",
+    "word": "普通",
+    "reading": "ふつう",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "adjType": "na",
+    "en": [
+      "normal",
+      "ordinary",
+      "regular"
+    ],
+    "hint": "common; usual",
+    "jmdictId": "1497190"
+  },
+  {
+    "id": "n4-v-0486",
+    "word": "手伝う",
+    "reading": "てつだう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to help",
+      "to assist",
+      "to aid"
+    ],
+    "hint": "to help",
+    "jmdictId": "1328190"
+  },
+  {
+    "id": "n4-v-0487",
+    "word": "なるほど",
+    "reading": "なるほど",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "I see",
+      "that's right!",
+      "indeed"
+    ],
+    "hint": "I see; I now understand",
+    "jmdictId": "1375820"
+  },
+  {
+    "id": "n4-v-0488",
+    "word": "くださる",
+    "reading": "くださる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to give",
+      "to confer",
+      "to bestow"
+    ],
+    "hint": "(hon.) to give, to confer",
+    "jmdictId": "1184280"
+  },
+  {
+    "id": "n4-v-0489",
+    "word": "息子",
+    "reading": "むすこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "son"
+    ],
+    "hint": "(humble) son",
+    "jmdictId": "1404390"
+  },
+  {
+    "id": "n4-v-0490",
+    "word": "お子さん",
+    "reading": "おこさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "child"
+    ],
+    "hint": "(someone else's) child (polite)",
+    "jmdictId": "1002000"
+  },
+  {
+    "id": "n4-v-0491",
+    "word": "会場",
+    "reading": "かいじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "assembly hall",
+      "meeting place",
+      "venue"
+    ],
+    "hint": "venue, meeting place",
+    "jmdictId": "1198660"
+  },
+  {
+    "id": "n4-v-0492",
+    "word": "笑う",
+    "reading": "わらう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to laugh",
+      "to smile"
+    ],
+    "hint": "to laugh, to smile",
+    "jmdictId": "1351360"
+  },
+  {
+    "id": "n4-v-0493",
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to carry",
+      "to transport",
+      "to move"
+    ],
+    "hint": "to transport, to carry",
+    "jmdictId": "1172660"
+  },
+  {
+    "id": "n4-v-0494",
+    "word": "文学",
+    "reading": "ぶんがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "literature"
+    ],
+    "hint": "literature",
+    "jmdictId": "1505190"
+  },
+  {
+    "id": "n4-v-0495",
+    "word": "光",
+    "reading": "ひかり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "light"
+    ],
+    "hint": "light",
+    "jmdictId": "1272780"
+  },
+  {
+    "id": "n4-v-0496",
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "visit (to someone affected by illness or misfortune)",
+      "call",
+      "inquiry (about someone's health)"
+    ],
+    "hint": "calling on someone who is ill, visit",
+    "jmdictId": "1001870"
+  },
+  {
+    "id": "n4-v-0497",
+    "word": "席",
+    "reading": "せき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seat"
+    ],
+    "hint": "a seat",
+    "jmdictId": "1382250"
+  },
+  {
+    "id": "n4-v-0498",
+    "word": "〜様",
+    "reading": "さま",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "Mrs",
+      "Miss"
+    ],
+    "hint": "Mr., Mrs., Ms.",
+    "jmdictId": "1545790"
+  },
+  {
+    "id": "n4-v-0499",
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knowing",
+      "being aware (of)",
+      "(an) acquaintance"
+    ],
+    "hint": "knowing, acquaintance",
+    "jmdictId": "1593570"
+  },
+  {
+    "id": "n4-v-0500",
+    "word": "下がる",
+    "reading": "さがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to come down",
+      "to go down",
+      "to fall"
+    ],
+    "hint": "to descend, to drop, to fall",
+    "jmdictId": "1184160"
+  },
+  {
+    "id": "n4-v-0501",
+    "word": "字",
+    "reading": "じ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "character (esp. kanji)",
+      "letter",
+      "written text"
+    ],
+    "hint": "letter; character",
+    "jmdictId": "1315130"
+  },
+  {
+    "id": "n4-v-0502",
+    "word": "アジア",
+    "reading": "アジア",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Asia"
+    ],
+    "hint": "Asia",
+    "jmdictId": "1015840"
+  },
+  {
+    "id": "n4-v-0503",
+    "word": "褒める",
+    "reading": "ほめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to praise",
+      "to commend",
+      "to compliment"
+    ],
+    "hint": "to praise; to say nice things",
+    "jmdictId": "1603550"
+  },
+  {
+    "id": "n4-v-0504",
+    "word": "空く",
+    "reading": "すく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to become less crowded",
+      "to thin out",
+      "to get empty"
+    ],
+    "hint": "to be empty (in reference to people), to be less crowded",
+    "jmdictId": "1586265"
+  },
+  {
+    "id": "n4-v-0505",
+    "word": "あ",
+    "reading": "あ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "ah",
+      "oh"
+    ],
+    "hint": "Ah",
+    "jmdictId": "2394370"
+  },
+  {
+    "id": "n4-v-0506",
+    "word": "最も",
+    "reading": "もっとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "most",
+      "extremely"
+    ],
+    "hint": "most",
+    "jmdictId": "1293700"
+  },
+  {
+    "id": "n4-v-0507",
+    "word": "合う",
+    "reading": "あう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to fit",
+      "to match",
+      "to suit"
+    ],
+    "hint": "to fit, to match",
+    "jmdictId": "1284430"
+  },
+  {
+    "id": "n4-v-0508",
+    "word": "〜代",
+    "reading": "だい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "generation",
+      "age",
+      "(school) year"
+    ],
+    "hint": "~ age; period",
+    "jmdictId": "1982860"
+  },
+  {
+    "id": "n4-v-0509",
+    "word": "最後",
+    "reading": "さいご",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "end",
+      "conclusion",
+      "last",
+      "final"
+    ],
+    "hint": "last, end",
+    "jmdictId": "1293810"
+  },
+  {
+    "id": "n4-v-0510",
+    "word": "値段",
+    "reading": "ねだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "price",
+      "cost"
+    ],
+    "hint": "price",
+    "jmdictId": "1600160"
+  },
+  {
+    "id": "n4-v-0511",
+    "word": "退院",
+    "reading": "たいいん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "leaving hospital",
+      "discharge from hospital"
+    ],
+    "hint": "leaving hospital",
+    "jmdictId": "1411300"
+  },
+  {
+    "id": "n4-v-0512",
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "exhibition"
+    ],
+    "hint": "exhibition",
+    "jmdictId": "1440660"
+  },
+  {
+    "id": "n4-v-0513",
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "exp"
+    ],
+    "adjType": "na",
+    "en": [
+      "a long time (since the last time)",
+      "first in a long time",
+      "it's been a long time",
+      "long time no see"
+    ],
+    "hint": "it has been a long time; for the first time in a long time",
+    "jmdictId": "1227370"
+  },
+  {
+    "id": "n4-v-0514",
+    "word": "カーテン",
+    "reading": "カーテン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "curtain",
+      "curtains"
+    ],
+    "hint": "curtain",
+    "jmdictId": "1036290"
+  },
+  {
+    "id": "n4-v-0515",
+    "word": "汽車",
+    "reading": "きしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "steam locomotive",
+      "steam train"
+    ],
+    "hint": "train (steam)",
+    "jmdictId": "1222700"
+  },
+  {
+    "id": "n4-v-0516",
+    "word": "遅れる",
+    "reading": "おくれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be late",
+      "to be delayed",
+      "to fall behind schedule"
+    ],
+    "hint": "to (be) become late",
+    "jmdictId": "1589040"
+  },
+  {
+    "id": "n4-v-0517",
+    "word": "見つかる",
+    "reading": "みつかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be found",
+      "to be discovered"
+    ],
+    "hint": "to be found (v.i.), to be discovered",
+    "jmdictId": "1604550"
+  },
+  {
+    "id": "n4-v-0518",
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to eat",
+      "to drink"
+    ],
+    "hint": "-- honorific form of 食べる (たべる) and 飲む (のむ) --",
+    "jmdictId": "1346370"
+  },
+  {
+    "id": "n4-v-0519",
+    "word": "太る",
+    "reading": "ふとる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to put on weight",
+      "to gain weight",
+      "to grow fat"
+    ],
+    "hint": "to gain weight",
+    "jmdictId": "1408220"
+  },
+  {
+    "id": "n4-v-0520",
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "injection",
+      "jab",
+      "shot"
+    ],
+    "hint": "injection",
+    "jmdictId": "1426590"
+  },
+  {
+    "id": "n4-v-0521",
+    "word": "様",
+    "reading": "よう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "way to ...",
+      "method of ...ing"
+    ],
+    "hint": "way, manner, kind",
+    "jmdictId": "1605840"
+  },
+  {
+    "id": "n4-v-0522",
+    "word": "〜おき",
+    "reading": "おき",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "every ...",
+      "every other ...",
+      "at intervals of ..."
+    ],
+    "hint": "after every ~",
+    "jmdictId": "2854117"
+  },
+  {
+    "id": "n4-v-0523",
+    "word": "最初",
+    "reading": "さいしょ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "beginning",
+      "outset",
+      "first"
+    ],
+    "hint": "beginning, first",
+    "jmdictId": "1293990"
+  },
+  {
+    "id": "n4-v-0524",
+    "word": "ご〜",
+    "reading": "ご",
+    "pos": [
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "honorific/polite/humble prefix",
+      "honorific suffix"
+    ],
+    "hint": "honorable ~",
+    "alt": [
+      "御〜"
+    ],
+    "jmdictId": "1270190"
+  },
+  {
+    "id": "n4-v-0525",
+    "word": "安心",
+    "reading": "あんしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na"
+    ],
+    "verbGroup": 3,
+    "adjType": "na",
+    "en": [
+      "peace of mind",
+      "relief",
+      "(sense of) security"
+    ],
+    "hint": "peace of mind, relief",
+    "jmdictId": "1153890"
+  },
+  {
+    "id": "n4-v-0526",
+    "word": "直る",
+    "reading": "なおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to get mended",
+      "to be repaired",
+      "to be fixed"
+    ],
+    "hint": "to be fixed",
+    "jmdictId": "2846390"
+  },
+  {
+    "id": "n4-v-0527",
+    "word": "集める",
+    "reading": "あつめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to gather",
+      "to collect",
+      "to assemble"
+    ],
+    "hint": "to collect, to gather (v.t.), to assemble",
+    "jmdictId": "1333560"
+  },
+  {
+    "id": "n4-v-0528",
+    "word": "直す",
+    "reading": "なおす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to repair",
+      "to mend",
+      "to fix"
+    ],
+    "hint": "to correct (v.t.); to fix",
+    "jmdictId": "1599390"
+  },
+  {
+    "id": "n4-v-0529",
+    "word": "続く",
+    "reading": "つづく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to continue (without a break)",
+      "to be unbroken"
+    ],
+    "hint": "to be continued",
+    "jmdictId": "1405790"
+  },
+  {
+    "id": "n4-v-0530",
+    "word": "先輩",
+    "reading": "せんぱい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "senior (at school, work, etc.)",
+      "superior",
+      "elder"
+    ],
+    "hint": "senior members of a group",
+    "jmdictId": "1388410"
+  },
+  {
+    "id": "n4-v-0531",
+    "word": "約束",
+    "reading": "やくそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "promise",
+      "agreement",
+      "arrangement"
+    ],
+    "hint": "arrangement, appointment, promise",
+    "jmdictId": "1538130"
+  },
+  {
+    "id": "n4-v-0532",
+    "word": "世話",
+    "reading": "せわ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "care",
+      "looking after",
+      "help"
+    ],
+    "hint": "looking after; to look after",
+    "jmdictId": "1374300"
+  },
+  {
+    "id": "n4-v-0533",
+    "word": "近所",
+    "reading": "きんじょ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "neighbourhood",
+      "neighborhood",
+      "vicinity"
+    ],
+    "hint": "neighborhood",
+    "jmdictId": "1242350"
+  },
+  {
+    "id": "n4-v-0534",
+    "word": "将来",
+    "reading": "しょうらい",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "future",
+      "(future) prospects"
+    ],
+    "hint": "(in the) future; prospects",
+    "jmdictId": "1347710"
+  },
+  {
+    "id": "n4-v-0535",
+    "word": "億",
+    "reading": "おく",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "hundred million",
+      "100,000,000",
+      "10^8"
+    ],
+    "hint": "hundred million",
+    "jmdictId": "1182620"
+  },
+  {
+    "id": "n4-v-0536",
+    "word": "数学",
+    "reading": "すうがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mathematics"
+    ],
+    "hint": "mathematics",
+    "jmdictId": "1372980"
+  },
+  {
+    "id": "n4-v-0537",
+    "word": "文化",
+    "reading": "ぶんか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "culture",
+      "civilization",
+      "civilisation"
+    ],
+    "hint": "culture",
+    "jmdictId": "1505120"
+  },
+  {
+    "id": "n4-v-0538",
+    "word": "払う",
+    "reading": "はらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to pay (e.g. money, bill)",
+      "to pay (e.g. attention)",
+      "to show (e.g. respect, concern)"
+    ],
+    "hint": "to pay",
+    "jmdictId": "1501620"
+  },
+  {
+    "id": "n4-v-0539",
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(social) custom",
+      "practice",
+      "convention"
+    ],
+    "hint": "custom (in reference to culture)",
+    "jmdictId": "1333090"
+  },
+  {
+    "id": "n4-v-0540",
+    "word": "焼ける",
+    "reading": "やける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to be roasted",
+      "to be thoroughly cooked"
+    ],
+    "hint": "to burn, to be roasted",
+    "jmdictId": "1350610"
+  },
+  {
+    "id": "n4-v-0541",
+    "word": "君",
+    "reading": "きみ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "you",
+      "buddy",
+      "pal"
+    ],
+    "hint": "you (informal for men)",
+    "jmdictId": "1247250"
+  },
+  {
+    "id": "n4-v-0542",
+    "word": "冷える",
+    "reading": "ひえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to grow cold",
+      "to get chilly",
+      "to cool down"
+    ],
+    "hint": "to grow cold, to cool down",
+    "jmdictId": "1556630"
+  },
+  {
+    "id": "n4-v-0543",
+    "word": "つく",
+    "reading": "つく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be lit (of a lamp, burner, etc.)",
+      "to catch fire",
+      "to ignite",
+      "to be turned on (of a light, appliance, etc.)"
+    ],
+    "hint": "to be started, to be switched on",
+    "alt": [
+      "点く"
+    ],
+    "jmdictId": "1441400"
+  },
+  {
+    "id": "n4-v-0544",
+    "word": "この間",
+    "reading": "このあいだ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "the other day",
+      "lately",
+      "recently"
+    ],
+    "hint": "the other day, recently",
+    "jmdictId": "1004690"
+  },
+  {
+    "id": "n4-v-0545",
+    "word": "格好",
+    "reading": "かっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shape",
+      "form",
+      "figure"
+    ],
+    "hint": "appearance, manner, shape, form, posture",
+    "jmdictId": "1590480"
+  },
+  {
+    "id": "n4-v-0546",
+    "word": "かまう",
+    "reading": "かまう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to mind",
+      "to care about",
+      "to be concerned about"
+    ],
+    "hint": "to mind, to care about, to be concerned about",
+    "jmdictId": "1279680"
+  },
+  {
+    "id": "n4-v-0547",
+    "word": "落とす",
+    "reading": "おとす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to drop",
+      "to lose",
+      "to let fall"
+    ],
+    "hint": "to drop, to lose",
+    "alt": [
+      "落す"
+    ],
+    "jmdictId": "1589260"
+  },
+  {
+    "id": "n4-v-0548",
+    "word": "明日",
+    "reading": "あす",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "tomorrow"
+    ],
+    "hint": "tomorrow",
+    "jmdictId": "1584660"
+  },
+  {
+    "id": "n4-v-0549",
+    "word": "出発",
+    "reading": "しゅっぱつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "departure",
+      "leaving",
+      "setting off"
+    ],
+    "hint": "departure",
+    "jmdictId": "1340000"
+  },
+  {
+    "id": "n4-v-0550",
+    "word": "拝見",
+    "reading": "はいけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "seeing",
+      "looking at"
+    ],
+    "hint": "(humble) (polite) seeing, look at",
+    "jmdictId": "1472270"
+  },
+  {
+    "id": "n4-v-0551",
+    "word": "割れる",
+    "reading": "われる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to break",
+      "to be smashed"
+    ],
+    "hint": "to break",
+    "jmdictId": "1208020"
+  },
+  {
+    "id": "n4-v-0552",
+    "word": "背中",
+    "reading": "せなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "back (of the body)"
+    ],
+    "hint": "back (of body)",
+    "jmdictId": "1472800"
+  },
+  {
+    "id": "n4-v-0553",
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "newspaper company"
+    ],
+    "hint": "newspaper company",
+    "jmdictId": "1362400"
+  },
+  {
+    "id": "n4-v-0554",
+    "word": "いじめる",
+    "reading": "いじめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to ill-treat",
+      "to bully",
+      "to torment"
+    ],
+    "hint": "to bully, to torment",
+    "jmdictId": "1195140"
+  },
+  {
+    "id": "n4-v-0555",
+    "word": "回る",
+    "reading": "まわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to go around",
+      "to turn",
+      "to revolve",
+      "to make the rounds"
+    ],
+    "hint": "to go around, to revolve",
+    "jmdictId": "1604300"
+  },
+  {
+    "id": "n4-v-0556",
+    "word": "〜君",
+    "reading": "くん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "master",
+      "boy"
+    ],
+    "hint": "Mr. (junior) ~, master ~",
+    "jmdictId": "1247260"
+  },
+  {
+    "id": "n4-v-0557",
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to say",
+      "to speak",
+      "to tell"
+    ],
+    "hint": "-- honorific expression for いう --",
+    "jmdictId": "1238840"
+  },
+  {
+    "id": "n4-v-0558",
+    "word": "眠い",
+    "reading": "ねむい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "sleepy",
+      "drowsy",
+      "somnolent"
+    ],
+    "hint": "sleepy, drowsy",
+    "jmdictId": "1529330"
+  },
+  {
+    "id": "n4-v-0559",
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to get wet"
+    ],
+    "hint": "to get wet",
+    "jmdictId": "1467620"
+  },
+  {
+    "id": "n4-v-0560",
+    "word": "倒れる",
+    "reading": "たおれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to fall (over, down)",
+      "to collapse",
+      "to take a fall",
+      "to be confined to bed (with an illness)"
+    ],
+    "hint": "to collapse, to break down",
+    "jmdictId": "1445790"
+  },
+  {
+    "id": "n4-v-0561",
+    "word": "スーパー",
+    "reading": "スーパー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "supermarket"
+    ],
+    "hint": "supermarket",
+    "jmdictId": "1066710"
+  },
+  {
+    "id": "n4-v-0562",
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "accessory (fashion)",
+      "jewelry",
+      "accessory (audio, car, camera, etc.)"
+    ],
+    "hint": "accessory",
+    "jmdictId": "1015220"
+  },
+  {
+    "id": "n4-v-0563",
+    "word": "考える",
+    "reading": "かんがえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to think (about, of)",
+      "to think over",
+      "to ponder"
+    ],
+    "hint": "to think (about); to consider",
+    "jmdictId": "1281020"
+  },
+  {
+    "id": "n4-v-0564",
+    "word": "向かう",
+    "reading": "むかう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to go towards",
+      "to head towards"
+    ],
+    "hint": "to face, to go towards",
+    "jmdictId": "1604800"
+  },
+  {
+    "id": "n4-v-0565",
+    "word": "自由",
+    "reading": "じゆう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "freedom",
+      "liberty"
+    ],
+    "hint": "freedom",
+    "jmdictId": "1318720"
+  },
+  {
+    "id": "n4-v-0566",
+    "word": "仕方",
+    "reading": "しかた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "way",
+      "method",
+      "means"
+    ],
+    "hint": "way (of doing something)",
+    "jmdictId": "1594110"
+  },
+  {
+    "id": "n4-v-0567",
+    "word": "首",
+    "reading": "くび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "neck"
+    ],
+    "hint": "neck",
+    "jmdictId": "1592270"
+  },
+  {
+    "id": "n4-v-0568",
+    "word": "ほど",
+    "reading": "ほど",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "extent",
+      "degree",
+      "measure"
+    ],
+    "hint": "degree, extent",
+    "alt": [
+      "程"
+    ],
+    "jmdictId": "1436510"
+  },
+  {
+    "id": "n4-v-0569",
+    "word": "代わり",
+    "reading": "かわり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "substitute",
+      "replacement",
+      "substituting"
+    ],
+    "hint": "substitute, replacement",
+    "jmdictId": "1590770"
+  },
+  {
+    "id": "n4-v-0570",
+    "word": "失敗",
+    "reading": "しっぱい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "failure",
+      "mistake",
+      "blunder"
+    ],
+    "hint": "failure, mistake",
+    "jmdictId": "1320140"
+  },
+  {
+    "id": "n4-v-0571",
+    "word": "工業",
+    "reading": "こうぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(manufacturing) industry"
+    ],
+    "hint": "(manufacturing) industry",
+    "jmdictId": "1278040"
+  },
+  {
+    "id": "n4-v-0572",
+    "word": "移る",
+    "reading": "うつる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to move (to another place or state)",
+      "to change (e.g. of state, affiliation, scenery, etc.)",
+      "to be transferred",
+      "to move (e.g. of one's focus)"
+    ],
+    "hint": "to move (from a house); to transfer (from a department); to shift",
+    "jmdictId": "1158210"
+  },
+  {
+    "id": "n4-v-0573",
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suitcase"
+    ],
+    "hint": "suitcase",
+    "jmdictId": "1066690"
+  },
+  {
+    "id": "n4-v-0574",
+    "word": "ひげ",
+    "reading": "ひげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moustache",
+      "mustache",
+      "beard"
+    ],
+    "hint": "beard",
+    "jmdictId": "1601810"
+  },
+  {
+    "id": "n4-v-0575",
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "professor's office"
+    ],
+    "hint": "the professor's office; laboratory",
+    "jmdictId": "1258570"
+  },
+  {
+    "id": "n4-v-0576",
+    "word": "工場",
+    "reading": "こうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "factory",
+      "plant",
+      "mill"
+    ],
+    "hint": "factory",
+    "jmdictId": "1578700"
+  },
+  {
+    "id": "n4-v-0577",
+    "word": "紹介",
+    "reading": "しょうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "introduction",
+      "presentation",
+      "referral"
+    ],
+    "hint": "an introduction",
+    "jmdictId": "1351430"
+  },
+  {
+    "id": "n4-v-0578",
+    "word": "けれど",
+    "reading": "けれど",
+    "pos": [
+      "prt",
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "although"
+    ],
+    "hint": "but, although",
+    "alt": [
+      "けれども"
+    ],
+    "jmdictId": "2853889"
+  },
+  {
+    "id": "n4-v-0579",
+    "word": "舟",
+    "reading": "ふね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ship",
+      "boat",
+      "watercraft"
+    ],
+    "hint": "ship, boat",
+    "jmdictId": "1602800"
+  },
+  {
+    "id": "n4-v-0580",
+    "word": "動く",
+    "reading": "うごく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to move",
+      "to stir",
+      "to shift",
+      "to make a move"
+    ],
+    "hint": "to move",
+    "jmdictId": "1451210"
+  },
+  {
+    "id": "n4-v-0581",
+    "word": "コンサート",
+    "reading": "コンサート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "concert"
+    ],
+    "hint": "concert",
+    "jmdictId": "1051970"
+  },
+  {
+    "id": "n4-v-0582",
+    "word": "虫",
+    "reading": "むし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "insect",
+      "bug",
+      "cricket"
+    ],
+    "hint": "insect",
+    "jmdictId": "1426680"
+  },
+  {
+    "id": "n4-v-0583",
+    "word": "優しい",
+    "reading": "やさしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "tender",
+      "kind",
+      "gentle"
+    ],
+    "hint": "kind (person), gentle (person), easy (problem)",
+    "jmdictId": "1539040"
+  },
+  {
+    "id": "n4-v-0584",
+    "word": "コンピュータ",
+    "reading": "コンピュータ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "computer"
+    ],
+    "hint": "computer",
+    "alt": [
+      "コンピューター"
+    ],
+    "jmdictId": "1053350"
+  },
+  {
+    "id": "n4-v-0585",
+    "word": "植える",
+    "reading": "うえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to plant",
+      "to grow",
+      "to raise"
+    ],
+    "hint": "to plant",
+    "jmdictId": "1357250"
+  },
+  {
+    "id": "n4-v-0586",
+    "word": "両方",
+    "reading": "りょうほう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "both",
+      "both sides",
+      "both parties"
+    ],
+    "hint": "both sides, both parties",
+    "jmdictId": "1554010"
+  },
+  {
+    "id": "n4-v-0587",
+    "word": "汚れる",
+    "reading": "よごれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to get dirty",
+      "to become dirty"
+    ],
+    "hint": "to become dirty",
+    "jmdictId": "1179005"
+  },
+  {
+    "id": "n4-v-0588",
+    "word": "水泳",
+    "reading": "すいえい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "swimming"
+    ],
+    "hint": "swimming",
+    "jmdictId": "1371320"
+  },
+  {
+    "id": "n4-v-0589",
+    "word": "経験",
+    "reading": "けいけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "experience"
+    ],
+    "hint": "experience",
+    "jmdictId": "1251270"
+  },
+  {
+    "id": "n4-v-0590",
+    "word": "勝つ",
+    "reading": "かつ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to win",
+      "to gain victory"
+    ],
+    "hint": "to win",
+    "jmdictId": "1346150"
+  },
+  {
+    "id": "n4-v-0591",
+    "word": "砂",
+    "reading": "すな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sand",
+      "grit",
+      "fine gravel"
+    ],
+    "hint": "sand",
+    "jmdictId": "1291500"
+  },
+  {
+    "id": "n4-v-0592",
+    "word": "警察",
+    "reading": "けいさつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "police station"
+    ],
+    "hint": "police; police station",
+    "jmdictId": "1252390"
+  },
+  {
+    "id": "n4-v-0593",
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to exchange",
+      "to swap",
+      "to barter",
+      "to replace"
+    ],
+    "hint": "to exchange, to replace",
+    "jmdictId": "1326830"
+  },
+  {
+    "id": "n4-v-0594",
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to hurry",
+      "to rush",
+      "to hasten"
+    ],
+    "hint": "to hurry, to be in a hurry, to rush",
+    "jmdictId": "1228650"
+  },
+  {
+    "id": "n4-v-0595",
+    "word": "簡単",
+    "reading": "かんたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "simple",
+      "easy",
+      "uncomplicated"
+    ],
+    "hint": "simple",
+    "jmdictId": "1214330"
+  },
+  {
+    "id": "n4-v-0596",
+    "word": "まいる",
+    "reading": "まいる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to go",
+      "to come"
+    ],
+    "hint": "humble expression for 行く and 来る",
+    "alt": [
+      "参る"
+    ],
+    "jmdictId": "1302070"
+  },
+  {
+    "id": "n4-v-0597",
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) at all",
+      "(not) in the slightest",
+      "wholly",
+      "entirely"
+    ],
+    "hint": "not at all; wholly, entirely",
+    "jmdictId": "1395620"
+  },
+  {
+    "id": "n4-v-0598",
+    "word": "特別",
+    "reading": "とくべつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "adjType": "na",
+    "en": [
+      "special",
+      "particular",
+      "extraordinary"
+    ],
+    "hint": "special",
+    "jmdictId": "1455280"
+  },
+  {
+    "id": "n4-v-0599",
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "review (of learned material)",
+      "revision"
+    ],
+    "hint": "review (of lessons), revision",
+    "jmdictId": "1500800"
+  },
+  {
+    "id": "n4-v-0600",
+    "word": "間に合う",
+    "reading": "まにあう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be in time (for)"
+    ],
+    "hint": "to be in time for",
+    "jmdictId": "1215260"
+  },
+  {
+    "id": "n4-v-0601",
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be helpful",
+      "to be useful"
+    ],
+    "hint": "to be helpful, to be useful",
+    "jmdictId": "1537980"
+  },
+  {
+    "id": "n4-v-0602",
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "soon",
+      "shortly",
+      "before long"
+    ],
+    "hint": "very soon; in a few moments; days",
+    "jmdictId": "2015610"
+  },
+  {
+    "id": "n4-v-0603",
+    "word": "真ん中",
+    "reading": "まんなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "middle",
+      "centre",
+      "center"
+    ],
+    "hint": "middle, center",
+    "alt": [
+      "真中"
+    ],
+    "jmdictId": "1604350"
+  },
+  {
+    "id": "n4-v-0604",
+    "word": "戻る",
+    "reading": "もどる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to return",
+      "to go back",
+      "to go back to a previous state",
+      "to return to normal"
+    ],
+    "hint": "to return (v.i.); to come back",
+    "jmdictId": "1535880"
+  },
+  {
+    "id": "n4-v-0605",
+    "word": "研究",
+    "reading": "けんきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "research",
+      "study",
+      "investigation"
+    ],
+    "hint": "study, research, investigation",
+    "jmdictId": "1258520"
+  },
+  {
+    "id": "n4-v-0606",
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cake"
+    ],
+    "hint": "cake",
+    "jmdictId": "1047860"
+  },
+  {
+    "id": "n4-v-0607",
+    "word": "草",
+    "reading": "くさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grass",
+      "weed",
+      "herb"
+    ],
+    "hint": "grass",
+    "jmdictId": "1401910"
+  },
+  {
+    "id": "n4-v-0608",
+    "word": "込む",
+    "reading": "こむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to be crowded",
+      "to be packed",
+      "to be congested"
+    ],
+    "hint": "to be crowded",
+    "jmdictId": "1593410"
+  },
+  {
+    "id": "n4-v-0609",
+    "word": "この頃",
+    "reading": "このごろ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "these days",
+      "nowadays",
+      "now"
+    ],
+    "hint": "these days, nowadays",
+    "jmdictId": "1004710"
+  },
+  {
+    "id": "n4-v-0610",
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to visit",
+      "to call on",
+      "to pay a visit to"
+    ],
+    "hint": "to visit",
+    "jmdictId": "1518070"
+  },
+  {
+    "id": "n4-v-0611",
+    "word": "下げる",
+    "reading": "さげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to hang",
+      "to suspend",
+      "to wear (e.g. decoration)",
+      "to lower"
+    ],
+    "hint": "to lower (v.t.); to hang",
+    "jmdictId": "1184170"
+  },
+  {
+    "id": "n4-v-0612",
+    "word": "花見",
+    "reading": "はなみ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "cherry blossom viewing",
+      "flower viewing"
+    ],
+    "hint": "cherry-blossom viewing",
+    "jmdictId": "1194660"
+  },
+  {
+    "id": "n4-v-0613",
+    "word": "途中",
+    "reading": "とちゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "on the way",
+      "en route",
+      "in the middle of",
+      "midway"
+    ],
+    "hint": "on the way, midway",
+    "jmdictId": "1582200"
+  },
+  {
+    "id": "n4-v-0614",
+    "word": "入院",
+    "reading": "にゅういん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "hospitalization",
+      "hospitalisation"
+    ],
+    "hint": "hospitalization",
+    "jmdictId": "1465720"
+  },
+  {
+    "id": "n4-v-0615",
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to transfer (trains)",
+      "to change (bus, train)"
+    ],
+    "hint": "to transfer (trains), to change (bus, train, etc.)",
+    "jmdictId": "1600470"
+  },
+  {
+    "id": "n4-v-0616",
+    "word": "別れる",
+    "reading": "わかれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "verbGroup": 2,
+    "en": [
+      "to part (usu. of people)",
+      "to part from",
+      "to part with",
+      "to separate (of a couple)"
+    ],
+    "hint": "to part from, to separate",
+    "jmdictId": "1606590"
+  },
+  {
+    "id": "n4-v-0617",
+    "word": "〜町",
+    "reading": "ちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "town",
+      "block",
+      "neighbourhood"
+    ],
+    "hint": "the town of ~",
+    "jmdictId": "2853569"
+  },
+  {
+    "id": "n4-v-0618",
+    "word": "安全",
+    "reading": "あんぜん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "safety",
+      "security"
+    ],
+    "hint": "safety, security",
+    "jmdictId": "1153930"
+  },
+  {
+    "id": "n4-v-0619",
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(female) nurse"
+    ],
+    "hint": "(female) nurse",
+    "jmdictId": "1213870"
+  },
+  {
+    "id": "n4-v-0620",
+    "word": "見物",
+    "reading": "けんぶつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "sightseeing",
+      "watching",
+      "viewing"
+    ],
+    "hint": "sightseeing",
+    "jmdictId": "1260000"
+  },
+  {
+    "id": "n4-v-0621",
+    "word": "相談",
+    "reading": "そうだん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "consultation",
+      "discussion",
+      "discussing"
+    ],
+    "hint": "consultation",
+    "jmdictId": "1401210"
+  },
+  {
+    "id": "n4-v-0622",
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gas station",
+      "petrol station",
+      "filling station"
+    ],
+    "hint": "gas station, service station",
+    "jmdictId": "1040260"
+  },
+  {
+    "id": "n4-v-0623",
+    "word": "テニス",
+    "reading": "テニス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tennis"
+    ],
+    "hint": "tennis",
+    "jmdictId": "1080000"
+  },
+  {
+    "id": "n4-v-0624",
+    "word": "眠る",
+    "reading": "ねむる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to sleep",
+      "to die",
+      "to rest (in peace)"
+    ],
+    "hint": "to sleep",
+    "jmdictId": "1529390"
+  },
+  {
+    "id": "n4-v-0625",
+    "word": "上がる",
+    "reading": "あがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to rise",
+      "to go up",
+      "to come up"
+    ],
+    "hint": "to rise, to go up",
+    "jmdictId": "1352290"
+  },
+  {
+    "id": "n4-v-0626",
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "translation"
+    ],
+    "hint": "translation",
+    "jmdictId": "1523400"
+  },
+  {
+    "id": "n4-v-0627",
+    "word": "食事",
+    "reading": "しょくじ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "meal (e.g. lunch, dinner)"
+    ],
+    "hint": "meal",
+    "jmdictId": "1358490"
+  },
+  {
+    "id": "n4-v-0628",
+    "word": "おかげ",
+    "reading": "おかげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grace (of God)",
+      "benevolence (of Buddha)",
+      "blessing"
+    ],
+    "hint": "thanks or owing to",
+    "alt": [
+      "お陰"
+    ],
+    "jmdictId": "1001640"
+  },
+  {
+    "id": "n4-v-0629",
+    "word": "娘",
+    "reading": "むすめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "daughter"
+    ],
+    "hint": "daughter (humble)",
+    "jmdictId": "1531190"
+  },
+  {
+    "id": "n4-v-0630",
+    "word": "湯",
+    "reading": "ゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hot water"
+    ],
+    "hint": "hot water",
+    "jmdictId": "1448580"
+  },
+  {
+    "id": "n4-v-0631",
+    "word": "競争",
+    "reading": "きょうそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "competition",
+      "contest",
+      "rivalry"
+    ],
+    "hint": "competition, contest",
+    "jmdictId": "1234140"
+  },
+  {
+    "id": "n4-v-0632",
+    "word": "会議",
+    "reading": "かいぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "meeting",
+      "conference",
+      "session"
+    ],
+    "hint": "business meeting; conference",
+    "jmdictId": "1198360"
+  },
+  {
+    "id": "n4-v-0633",
+    "word": "湖",
+    "reading": "みずうみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lake"
+    ],
+    "hint": "lake",
+    "jmdictId": "1267280"
+  },
+  {
+    "id": "n4-v-0634",
+    "word": "集まる",
+    "reading": "あつまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "verbGroup": 1,
+    "en": [
+      "to gather",
+      "to collect",
+      "to assemble"
+    ],
+    "hint": "to gather (v.i.), to collect",
+    "jmdictId": "1333550"
+  },
+  {
+    "id": "n4-v-0635",
+    "word": "〜にくい",
+    "reading": "にくい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "adjType": "i",
+    "en": [
+      "difficult to ...",
+      "hard to ..."
+    ],
+    "hint": "difficult to do ~",
+    "jmdictId": "2772730"
+  },
+  {
+    "id": "n4-v-0636",
+    "word": "生活",
+    "reading": "せいかつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "life",
+      "living"
+    ],
+    "hint": "living, life; to live",
+    "jmdictId": "1378860"
+  },
+  {
+    "id": "n4-v-0637",
+    "word": "糸",
+    "reading": "いと",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "thread",
+      "yarn",
+      "string"
+    ],
+    "hint": "thread",
+    "jmdictId": "1311450"
+  },
+  {
+    "id": "n4-v-0638",
+    "word": "関係",
+    "reading": "かんけい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "relation",
+      "relationship",
+      "connection"
+    ],
+    "hint": "relation(ship), connection",
+    "jmdictId": "1215810"
+  },
+  {
+    "id": "n4-v-0639",
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "piano (instrument)"
+    ],
+    "hint": "piano",
+    "jmdictId": "1106400"
+  },
+  {
+    "id": "n4-v-0640",
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "program (e.g. TV)",
+      "programme"
+    ],
+    "hint": "broadcast program",
+    "jmdictId": "1482340"
+  },
+  {
+    "id": "n4-v-0641",
+    "word": "急",
+    "reading": "きゅう",
+    "pos": [
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "sudden",
+      "abrupt",
+      "unexpected",
+      "urgent"
+    ],
+    "hint": "urgent, sudden; steep",
+    "jmdictId": "1228560"
+  },
+  {
+    "id": "n4-v-0642",
+    "word": "棚",
+    "reading": "たな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shelf",
+      "ledge",
+      "rack"
+    ],
+    "hint": "shelves, rack",
+    "jmdictId": "1416700"
+  },
+  {
+    "id": "n4-v-0643",
+    "word": "木綿",
+    "reading": "もめん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cotton (material)"
+    ],
+    "hint": "cotton",
+    "jmdictId": "1534870"
+  },
+  {
+    "id": "n4-v-0644",
+    "word": "輸出",
+    "reading": "ゆしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "verbGroup": 3,
+    "en": [
+      "export",
+      "exportation"
+    ],
+    "hint": "export",
+    "jmdictId": "1538820"
+  },
+  {
+    "id": "n4-v-0645",
+    "word": "タイプ",
+    "reading": "タイプ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "type",
+      "kind",
+      "sort"
+    ],
+    "hint": "type, style",
+    "jmdictId": "1075940"
+  },
+  {
+    "id": "n4-v-0646",
+    "word": "すり",
+    "reading": "すり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pickpocket"
+    ],
+    "hint": "pickpocket",
+    "jmdictId": "1567450"
+  },
+  {
+    "id": "n4-v-0647",
+    "word": "嬉しい",
+    "reading": "うれしい",
+    "pos": [
+      "adj-i"
+    ],
+    "adjType": "i",
+    "en": [
+      "happy",
+      "glad",
+      "pleased"
+    ],
+    "hint": "to be happy; to be glad",
+    "jmdictId": "1219510"
+  },
+  {
+    "id": "n4-v-0648",
+    "word": "アルコール",
+    "reading": "アルコール",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "alcohol",
+      "alcoholic drink"
+    ],
+    "hint": "alcohol",
+    "jmdictId": "1019280"
+  },
+  {
+    "id": "n4-v-0649",
+    "word": "ソフト",
+    "reading": "ソフト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soft hat",
+      "felt hat"
+    ],
+    "hint": "soft; soft hat; software",
+    "jmdictId": "1075500"
+  },
+  {
+    "id": "n4-v-0650",
+    "word": "神社",
+    "reading": "じんじゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Shinto shrine"
+    ],
+    "hint": "Shinto shrine",
+    "jmdictId": "1364670"
+  },
+  {
+    "id": "n4-v-0651",
+    "word": "だいぶ",
+    "reading": "だいぶ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "considerably",
+      "greatly",
+      "a lot"
+    ],
+    "hint": "fairly well, to a large extent, considerably, pretty much",
+    "alt": [
+      "大分"
+    ],
+    "jmdictId": "1414920"
+  },
+  {
+    "id": "n4-v-0652",
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "adjType": "na",
+    "en": [
+      "enjoyment",
+      "pleasure",
+      "amusement"
+    ],
+    "hint": "pleasure, joy",
+    "jmdictId": "1207250"
+  },
+  {
+    "id": "n4-v-0653",
+    "word": "趣味",
+    "reading": "しゅみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hobby",
+      "pastime"
+    ],
+    "hint": "hobby; pastime",
+    "jmdictId": "1329000"
+  },
+  {
+    "id": "n4-v-0654",
+    "word": "電報",
+    "reading": "でんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "telegram"
+    ],
+    "hint": "telegram",
+    "jmdictId": "1443760"
+  },
+  {
+    "id": "n4-v-0655",
+    "word": "家内",
+    "reading": "かない",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(my) wife"
+    ],
+    "hint": "(one's own) wife",
+    "jmdictId": "1192420"
+  },
+  {
+    "id": "n4-v-0656",
+    "word": "指",
+    "reading": "ゆび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "finger",
+      "toe",
+      "digit"
+    ],
+    "hint": "finger",
+    "jmdictId": "1309650"
+  },
+  {
+    "id": "n4-v-0657",
+    "word": "これから",
+    "reading": "これから",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "from now on",
+      "after this",
+      "in the future"
+    ],
+    "hint": "from now on, after this",
+    "jmdictId": "1004790"
+  },
+  {
+    "id": "n4-v-0658",
+    "word": "たまに",
+    "reading": "たまに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "occasionally",
+      "once in a while",
+      "now and then"
+    ],
+    "hint": "occasionally",
+    "jmdictId": "1634500"
+  },
+  {
+    "id": "n4-v-0659",
+    "word": "社会",
+    "reading": "しゃかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "society",
+      "public",
+      "community"
+    ],
+    "hint": "society",
+    "jmdictId": "1322700"
+  }
+]

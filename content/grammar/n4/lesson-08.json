@@ -1,0 +1,597 @@
+[
+  {
+    "id": "n4-g-050",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "受身形（〜られる）",
+    "formation": "N1 は N2（人）に + V受身形　V受身形：Vない形（ないを取る）+ れる／られる（書く → 書かれる、食べる → 食べられる、する → される、来る → 来られる）",
+    "meaning": {
+      "en": "be …-ed (passive)",
+      "zhHant": "被…（被動）"
+    },
+    "explanation": {
+      "en": "The passive makes the person or thing that receives an action the subject, and marks the doer with に: 先生が私をほめました → 私は先生にほめられました ('I was praised by my teacher'). Group 1 verbs change the final kana to the あ-row and add れる (書く → 書かれる, 言う → 言われる); Group 2 verbs replace る with られる (見る → 見られる); する → される and 来る → 来られる. The result conjugates like a Group 2 verb (ほめられます, ほめられた), and when the doer is unknown or unimportant it is simply left out: 会議は三階で開かれます.",
+      "zhHant": "被動句把承受動作的人或東西當作主語，做動作的人用「に」表示：「先生が私をほめました」→「私は先生にほめられました」（我被老師稱讚了）。第Ⅰ類動詞把語尾改成「あ」段再加「れる」（「書く」→「書かれる」、「言う」→「言われる」）；第Ⅱ類動詞把「る」換成「られる」（「見る」→「見られる」）；「する」→「される」、「来る」→「来られる」。變成被動形之後按照第Ⅱ類動詞變化（「ほめられます」「ほめられた」）；做動作的人不清楚或不重要時可以省略：「会議は三階で開かれます」。"
+    },
+    "notes": {
+      "en": "Japanese uses the passive more than English when something is done to you, so 'My teacher praised me' is more naturally 先生にほめられました. Chinese 被 often sounds negative, but this direct passive is neutral and works for good things too (ほめられる 'be praised', 招待される 'be invited'). The Group 2 passive looks exactly like the potential (見られる 'be seen' or 'can see'), so the particles and context decide which one it is.",
+      "zhHant": "日文比中文更常用被動句描述別人對自己做的事，例如『老師稱讚了我』，日文通常說「先生にほめられました」。中文的『被』常帶有負面的感覺，但日文這種直接被動是中性的，好事也能用（「ほめられる」『被稱讚』、「招待される」『受邀』）。另外，第Ⅱ類動詞的被動形和可能形長得一樣（「見られる」可以是『被看到』，也可以是『看得到』），要靠助詞和上下文判斷。"
+    },
+    "keys": ["られ(ます|ました|ません|る|た|て)", "[かがさたなばまわ]れ(ます|ました|ません|る|た|て)"],
+    "examples": [
+      {
+        "ja": "子どものころ、よく母にしかられました。",
+        "furigana": "{子|こ}どものころ、よく{母|はは}にしかられました。",
+        "en": "When I was a child, I was often scolded by my mother.",
+        "zhHant": "我小時候常常被媽媽罵。"
+      },
+      {
+        "ja": "先生に作文を褒められて、とてもうれしかったです。",
+        "furigana": "{先生|せんせい}に{作文|さくぶん}を{褒|ほ}められて、とてもうれしかったです。",
+        "en": "My teacher praised my essay, and I was really happy.",
+        "zhHant": "我的作文被老師稱讚，覺得非常高興。"
+      },
+      {
+        "ja": "来週の会議は三階の会議室で開かれます。",
+        "furigana": "{来週|らいしゅう}の{会議|かいぎ}は{三階|さんがい}の{会議室|かいぎしつ}で{開|ひら}かれます。",
+        "en": "Next week's meeting will be held in the meeting room on the third floor.",
+        "zhHant": "下星期的會議將在三樓的會議室舉行。"
+      },
+      {
+        "ja": "田中さんも山田さんの結婚式に招待されましたか。",
+        "furigana": "{田中|たなか}さんも{山田|やまだ}さんの{結婚式|けっこんしき}に{招待|しょうたい}されましたか。",
+        "en": "Were you invited to Ms. Yamada's wedding too, Mr. Tanaka?",
+        "zhHant": "田中先生也受邀參加山田小姐的婚禮了嗎？"
+      }
+    ],
+    "similar": ["n4-g-051", "n4-g-052", "n4-g-096", "n4-g-001"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "母に「早く寝なさい」と（　）。",
+        "furigana": "{母|はは}に「{早|はや}く{寝|ね}なさい」と（　）。",
+        "options": ["{言|い}いれました", "{言|い}われました", "{言|い}かれました", "{言|い}られました"],
+        "answer": 1,
+        "en": "My mother told me, \"Go to bed early.\"",
+        "zhHant": "媽媽叫我「早點睡覺」。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は先生（　）名前を呼ばれました。",
+        "furigana": "{私|わたし}は{先生|せんせい}（　）{名前|なまえ}を{呼|よ}ばれました。",
+        "options": ["を", "が", "に", "で"],
+        "answer": 2,
+        "en": "My name was called by the teacher.",
+        "zhHant": "老師叫了我的名字。"
+      },
+      {
+        "kind": "form",
+        "ja": "この歌は世界中で（　）います。",
+        "furigana": "この{歌|うた}は{世界中|せかいじゅう}で（　）います。",
+        "options": ["{歌|うた}われて", "{歌|うた}って", "{歌|うた}わせて", "{歌|うた}えて"],
+        "answer": 0,
+        "en": "This song is sung all over the world.",
+        "zhHant": "這首歌在全世界都有人唱。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}は{先生|せんせい}に",
+        "pieces": ["{日本語|にほんご}の", "{発音|はつおん}を", "{褒|ほ}め", "られ"],
+        "suffix": "ました。",
+        "en": "My teacher praised my Japanese pronunciation.",
+        "zhHant": "我的日語發音被老師稱讚了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-051",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "迷惑の受身",
+    "formation": "N1（困る人）は N2 に（N3 を）+ V受身形（自動詞も使う：雨に降られる、赤ちゃんに泣かれる）",
+    "meaning": {
+      "en": "suffering passive: someone's action causes me trouble",
+      "zhHant": "受害被動：因別人的行為而感到困擾"
+    },
+    "explanation": {
+      "en": "Japanese can use the passive to say that someone's action affected you badly, even with verbs that have no object: 雨に降られました ('I got caught in the rain'), 赤ちゃんに泣かれて眠れませんでした ('The baby cried and I couldn't sleep'). The person who suffers is the subject (often an unstated 私), the one who causes the trouble takes に, and anything of yours that is affected keeps を: 弟にケーキを食べられました ('My brother ate my cake on me'). The passive itself carries the feeling 'and it was a nuisance'.",
+      "zhHant": "日文可以用被動形表示『因為別人的行為而受到困擾』，連沒有受詞的自動詞也能這樣用：「雨に降られました」（被雨淋了）、「赤ちゃんに泣かれて眠れませんでした」（嬰兒一直哭，害我睡不著）。受害的人是主語（常常是省略掉的「私」），造成困擾的人用「に」，被影響到的自己的東西保留「を」：「弟にケーキを食べられました」（我的蛋糕被弟弟吃掉了）。被動形本身就帶有『真是困擾』的語氣。"
+    },
+    "notes": {
+      "en": "English has almost no equivalent ('got rained on' is close), so English speakers tend to say 弟が私のケーキを食べました, which states the fact but not your annoyance. Chinese 被 can be adversative too, but Chinese cannot say 'I was rained by the rain' or 'I was cried by the baby', so intransitive verbs such as 降る, 泣く, 来る and 騒ぐ need extra practice. When someone does something nice for you, use 〜てもらう or 〜てくれる instead: 友達に傘を貸してもらいました, not ✗ 貸されました.",
+      "zhHant": "中文雖然也有表示受害的『被』，但不能說『我被雨下了』或『我被嬰兒哭了』，所以「降る」「泣く」「来る」「騒ぐ」這類自動詞的受害被動要特別練習。英語母語者常說成「弟が私のケーキを食べました」，這只是陳述事實，聽不出自己的不滿。如果別人為你做了好事，要用「〜てもらう」或「〜てくれる」：「友達に傘を貸してもらいました」，不說「貸されました」。"
+    },
+    "keys": ["られ(ます|ました|ません|る|た|て)", "[かがさたなばまわ]れ(ます|ました|ません|る|た|て)"],
+    "examples": [
+      {
+        "ja": "駅から家へ歩いているとき、雨に降られました。",
+        "furigana": "{駅|えき}から{家|いえ}へ{歩|ある}いているとき、{雨|あめ}に{降|ふ}られました。",
+        "en": "I got caught in the rain while walking home from the station.",
+        "zhHant": "從車站走回家的時候被雨淋了。"
+      },
+      {
+        "ja": "電車の中で財布を盗まれました。",
+        "furigana": "{電車|でんしゃ}の{中|なか}で{財布|さいふ}を{盗|ぬす}まれました。",
+        "en": "My wallet was stolen on the train.",
+        "zhHant": "我在電車上錢包被偷了。"
+      },
+      {
+        "ja": "夜、赤ちゃんに泣かれて、あまり眠れませんでした。",
+        "furigana": "{夜|よる}、{赤|あか}ちゃんに{泣|な}かれて、あまり{眠|ねむ}れませんでした。",
+        "en": "The baby cried at night, and I couldn't sleep much.",
+        "zhHant": "晚上嬰兒一直哭，害我沒怎麼睡。"
+      },
+      {
+        "ja": "弟に私のケーキを食べられてしまいました。",
+        "furigana": "{弟|おとうと}に{私|わたし}のケーキを{食|た}べられてしまいました。",
+        "en": "My little brother ate my cake (and I'm upset about it).",
+        "zhHant": "我的蛋糕被弟弟吃掉了。"
+      }
+    ],
+    "similar": ["n4-g-050", "n4-g-038", "n4-g-037", "n4-g-032"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "出かける前に友達に（　）、約束の時間に遅れてしまいました。",
+        "furigana": "{出|で}かける{前|まえ}に{友達|ともだち}に（　）、{約束|やくそく}の{時間|じかん}に{遅|おく}れてしまいました。",
+        "options": ["きて", "くられて", "こられて", "きられて"],
+        "answer": 2,
+        "en": "A friend dropped in just before I went out, and I ended up late for my appointment.",
+        "zhHant": "正要出門的時候朋友來了，結果我約會遲到了。"
+      },
+      {
+        "kind": "form",
+        "ja": "夜遅くまで隣の人に（　）、困りました。",
+        "furigana": "{夜|よる}{遅|おそ}くまで{隣|となり}の{人|ひと}に（　）、{困|こま}りました。",
+        "options": ["{騒|さわ}がれて", "{騒|さわ}いで", "{騒|さわ}げて", "{騒|さわ}ぎれて"],
+        "answer": 0,
+        "en": "The neighbors made noise until late at night, and it really bothered me.",
+        "zhHant": "隔壁的人吵到很晚，讓我很困擾。"
+      },
+      {
+        "kind": "particle",
+        "ja": "雨（　）降られて、服がぬれてしまいました。",
+        "furigana": "{雨|あめ}（　）{降|ふ}られて、{服|ふく}がぬれてしまいました。",
+        "options": ["が", "を", "で", "に"],
+        "answer": 3,
+        "en": "I got rained on and my clothes got wet.",
+        "zhHant": "我被雨淋到，衣服都濕了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{電車|でんしゃ}で{隣|となり}に",
+        "pieces": ["{座|すわ}った", "{人|ひと}に", "{足|あし}を", "{踏|ふ}まれ"],
+        "suffix": "ました。",
+        "en": "On the train, the person sitting next to me stepped on my foot.",
+        "zhHant": "在電車上，我的腳被坐在旁邊的人踩到了。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-052",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "〜によって〜られる",
+    "formation": "N1 は N2（作った人・決めた人など）によって + V受身形",
+    "meaning": {
+      "en": "(made / written / built …) by",
+      "zhHant": "由…（創作、建造、決定等）"
+    },
+    "explanation": {
+      "en": "In a passive sentence whose subject is something created, discovered or decided, such as a building, a book, a rule or an invention, the doer is marked with によって instead of に: この学校の規則は生徒たちによって決められました ('This school's rules were decided by the students'). It sounds factual and a little formal, and is common in history, news and explanations, with verbs such as 書く, 建てる, 作る and 決める.",
+      "zhHant": "被動句的主語如果是被創造、發現或決定出來的東西，例如建築、書、規定或發明，做這件事的人要用「によって」，而不用「に」：「この学校の規則は生徒たちによって決められました」（這所學校的校規是由學生們決定的）。語氣客觀、稍微正式，常出現在歷史、新聞和說明文中，常搭配「書く」「建てる」「作る」「決める」等動詞。"
+    },
+    "notes": {
+      "en": "With verbs of creating, に sounds wrong (✗ この寺は有名な人に建てられました), so use によって. On the other hand, everyday actions done to people take に: 先生にほめられました, not the stiff 先生によってほめられました. English 'by' covers both, so English speakers tend to overuse によって, while Chinese 由 matches it quite well; later you will also meet によって meaning 'depending on' (人によって違う), which is a different use.",
+      "zhHant": "表示創作的動詞（「書く」「建てる」「作る」等）在被動句中不能用「に」表示作者（✗「この寺は有名な人に建てられました」），要用「によって」。反過來說，對人做的日常動作要用「に」：說「先生にほめられました」，說成「先生によってほめられました」會很生硬。英語的 by 兩種情況都能用，所以英語母語者容易濫用「によって」；中文的『由…』和它很接近。以後還會學到表示『依…而不同』的「によって」（「人によって違う」），那是另一種用法。"
+    },
+    "keys": ["によって"],
+    "examples": [
+      {
+        "ja": "この橋は三十年前に、町の人たちによって作られました。",
+        "furigana": "この{橋|はし}は{三十年前|さんじゅうねんまえ}に、{町|まち}の{人|ひと}たちによって{作|つく}られました。",
+        "en": "This bridge was built thirty years ago by the people of the town.",
+        "zhHant": "這座橋是三十年前由鎮上的居民建造的。"
+      },
+      {
+        "ja": "この小説は、百年以上前にイギリス人によって書かれました。",
+        "furigana": "この{小説|しょうせつ}は、{百年|ひゃくねん}{以上|いじょう}{前|まえ}にイギリス{人|じん}によって{書|か}かれました。",
+        "en": "This novel was written more than a hundred years ago by an English author.",
+        "zhHant": "這本小說是一百多年前由一位英國人寫的。"
+      },
+      {
+        "ja": "来月のお祭りは、市によって準備されています。",
+        "furigana": "{来月|らいげつ}のお{祭|まつ}りは、{市|し}によって{準備|じゅんび}されています。",
+        "en": "Next month's festival is being organized by the city.",
+        "zhHant": "下個月的祭典是由市政府籌備的。"
+      },
+      {
+        "ja": "この絵はだれによってかかれたんですか。",
+        "furigana": "この{絵|え}はだれによってかかれたんですか。",
+        "en": "Who was this picture painted by?",
+        "zhHant": "這幅畫是誰畫的？"
+      }
+    ],
+    "similar": ["n4-g-050", "n4-g-077", "n4-g-078"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "この寺は四百年前に、ある有名な人（　）建てられました。",
+        "furigana": "この{寺|てら}は{四百年前|よんひゃくねんまえ}に、ある{有名|ゆうめい}な{人|ひと}（　）{建|た}てられました。",
+        "options": ["について", "によると", "にとって", "によって"],
+        "answer": 3,
+        "en": "This temple was built four hundred years ago by a famous person.",
+        "zhHant": "這座寺廟是四百年前由一位有名的人建造的。"
+      },
+      {
+        "kind": "form",
+        "ja": "この道具は日本人によって（　）。",
+        "furigana": "この{道具|どうぐ}は{日本人|にほんじん}によって（　）。",
+        "options": ["{作|つく}りました", "{作|つく}らせました", "{作|つく}られました", "{作|つく}れました"],
+        "answer": 2,
+        "en": "This tool was made by a Japanese person.",
+        "zhHant": "這個工具是由日本人做出來的。"
+      },
+      {
+        "kind": "form",
+        "ja": "この町の地図は、高校生たちによって（　）。",
+        "furigana": "この{町|まち}の{地図|ちず}は、{高校生|こうこうせい}たちによって（　）。",
+        "options": ["{書|か}かれました", "{書|か}きました", "{書|か}けました", "{書|か}かせました"],
+        "answer": 0,
+        "en": "This map of the town was drawn by high school students.",
+        "zhHant": "這張小鎮地圖是由高中生們畫的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{学校|がっこう}の{規則|きそく}は",
+        "pieces": ["{生徒|せいと}", "たち", "によって", "{決|き}められ"],
+        "suffix": "ました。",
+        "en": "This school's rules were decided by the students.",
+        "zhHant": "這所學校的校規是由學生們決定的。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-053",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "使役形（〜させる）",
+    "formation": "N1 は N2 に N3 を + V使役形／N1 は N2 を + V使役形（目的語のない動詞）　V使役形：Vない形（ないを取る）+ せる／させる（書く → 書かせる、食べる → 食べさせる、する → させる、来る → 来させる）",
+    "meaning": {
+      "en": "make / let someone do",
+      "zhHant": "讓…做；叫…做（使役）"
+    },
+    "explanation": {
+      "en": "The causative says that someone makes or lets another person do something. Group 1 verbs change the final kana to the あ-row and add せる (書く → 書かせる, 言う → 言わせる); Group 2 verbs replace る with させる (食べる → 食べさせる); する → させる and 来る → 来させる. The person made to act takes に when the verb already has an object (弟に牛乳を飲ませる), and usually を when it doesn't (子どもを公園で遊ばせる). Whether it means 'make' or 'let' depends on the situation.",
+      "zhHant": "使役形表示讓別人或叫別人做某件事。第Ⅰ類動詞把語尾改成「あ」段再加「せる」（「書く」→「書かせる」、「言う」→「言わせる」）；第Ⅱ類動詞把「る」換成「させる」（「食べる」→「食べさせる」）；「する」→「させる」、「来る」→「来させる」。被叫去做事的人，如果動詞已經有受詞，用「に」（「弟に牛乳を飲ませる」）；動詞沒有受詞時，通常用「を」（「子どもを公園で遊ばせる」）。是『強迫』還是『允許』，要看情境判斷。"
+    },
+    "notes": {
+      "en": "Because it implies power over the other person, don't use it about superiors (✗ 先生に説明させました); ask them with 〜ていただけませんか instead, and to ask permission for yourself use 〜させてください. Chinese 讓／叫 work much the same way, but remember the particle: に for verbs with an object, を for verbs without one. Compare 〜てもらう, which asks for a favour rather than using authority.",
+      "zhHant": "使役帶有『上對下』的意味，所以不能用在長輩或上司身上（✗「先生に説明させました」），請對方做事時要用「〜ていただけませんか」；想請對方允許自己做某事，則用「〜させてください」。中文的『讓、叫』用法很相似，但要注意助詞：動詞有受詞時用「に」，沒有受詞時用「を」。另外請和「〜てもらう」比較：「〜てもらう」是拜託別人幫忙，不是用權威命令。"
+    },
+    "keys": ["させ", "[かがさたなばまわら]せ(ます|ました|ません|る|た|て)"],
+    "examples": [
+      {
+        "ja": "母は毎朝、弟に牛乳を飲ませます。",
+        "furigana": "{母|はは}は{毎朝|まいあさ}、{弟|おとうと}に{牛乳|ぎゅうにゅう}を{飲|の}ませます。",
+        "en": "Every morning my mother makes my little brother drink milk.",
+        "zhHant": "媽媽每天早上都讓弟弟喝牛奶。"
+      },
+      {
+        "ja": "天気がよかったので、子どもを公園で遊ばせました。",
+        "furigana": "{天気|てんき}がよかったので、{子|こ}どもを{公園|こうえん}で{遊|あそ}ばせました。",
+        "en": "The weather was nice, so I let the kids play in the park.",
+        "zhHant": "因為天氣很好，所以我讓孩子在公園玩。"
+      },
+      {
+        "ja": "お子さんにピアノを習わせていますか。",
+        "furigana": "お{子|こ}さんにピアノを{習|なら}わせていますか。",
+        "en": "Do you have your child take piano lessons?",
+        "zhHant": "您有讓孩子學鋼琴嗎？"
+      },
+      {
+        "ja": "父は私を一人で外国へ行かせてくれました。",
+        "furigana": "{父|ちち}は{私|わたし}を{一人|ひとり}で{外国|がいこく}へ{行|い}かせてくれました。",
+        "en": "My father let me go abroad on my own.",
+        "zhHant": "爸爸讓我一個人去國外。"
+      }
+    ],
+    "similar": ["n4-g-054", "n4-g-042", "n4-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "先生は学生に作文を（　）。",
+        "furigana": "{先生|せんせい}は{学生|がくせい}に{作文|さくぶん}を（　）。",
+        "options": ["{書|か}きさせました", "{書|か}かせました", "{書|か}けさせました", "{書|か}こせました"],
+        "answer": 1,
+        "en": "The teacher had the students write an essay.",
+        "zhHant": "老師叫學生寫作文。"
+      },
+      {
+        "kind": "particle",
+        "ja": "父は妹（　）買い物に行かせました。",
+        "furigana": "{父|ちち}は{妹|いもうと}（　）{買|か}い{物|もの}に{行|い}かせました。",
+        "options": ["が", "と", "を", "で"],
+        "answer": 2,
+        "en": "My father sent my younger sister to do the shopping.",
+        "zhHant": "爸爸叫妹妹去買東西。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日、息子に荷物を取りに（　）。",
+        "furigana": "{明日|あした}、{息子|むすこ}に{荷物|にもつ}を{取|と}りに（　）。",
+        "options": ["きさせます", "くさせます", "こらせます", "こさせます"],
+        "answer": 3,
+        "en": "Tomorrow I'll have my son come and pick up the luggage.",
+        "zhHant": "明天我會叫兒子來拿行李。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{母|はは}は{弟|おとうと}に",
+        "pieces": ["{嫌|きら}いな", "{野菜|やさい}を", "{食|た}べ", "させ"],
+        "suffix": "ました。",
+        "en": "My mother made my little brother eat the vegetables he dislikes.",
+        "zhHant": "媽媽叫弟弟吃他討厭的蔬菜。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-054",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "使役受身形（〜させられる）",
+    "formation": "N1 は N2 に + V使役受身形：書く → 書かされる（書かせられる）、食べる → 食べさせられる、する → させられる、来る → 来させられる",
+    "meaning": {
+      "en": "be made to do (against one's will)",
+      "zhHant": "被迫…；被叫去做…"
+    },
+    "explanation": {
+      "en": "The causative-passive combines the two forms: the subject is made to do something they did not want to do, and the person who made them takes に: 子どものころ、母に野菜を食べさせられました ('As a child, I was made to eat vegetables by my mother'). Group 2 verbs replace る with させられる; する → させられる and 来る → 来させられる. Group 1 verbs take the あ-row + せられる, but the short form あ-row + される is far more common (書かされる, 待たされる, 飲まされる); verbs ending in す keep the long form (話させられる).",
+      "zhHant": "使役被動是使役形和被動形的結合，表示主語被別人逼著去做自己不想做的事，逼他的人用「に」：「子どものころ、母に野菜を食べさせられました」（小時候被媽媽逼著吃蔬菜）。第Ⅱ類動詞把「る」換成「させられる」；「する」→「させられる」、「来る」→「来させられる」。第Ⅰ類動詞是「あ」段加「せられる」，但更常用縮短的「あ」段加「される」（「書かされる」「待たされる」「飲まされる」）；不過以「す」結尾的動詞只用長的形式（「話させられる」）。"
+    },
+    "notes": {
+      "en": "It almost always sounds like a complaint, which makes it perfect for 一時間も待たされました ('I was kept waiting a whole hour'). Keep the three forms apart by asking who the subject is: 先生は私に歌わせました (the teacher made me sing: causative), 私は先生に歌わされました (I was made to sing by the teacher: causative-passive), 私は先生に褒められました (I was praised: passive). English 'be made to' is close, but Japanese uses this form much more freely for small everyday annoyances.",
+      "zhHant": "使役被動幾乎都帶有抱怨的語氣，像「一時間も待たされました」（害我足足等了一個小時）就是典型用法。分辨三種形式時，先看主語是誰：「先生は私に歌わせました」（老師叫我唱歌：使役）、「私は先生に歌わされました」（我被老師逼著唱歌：使役被動）、「私は先生に褒められました」（我被老師稱讚：被動）。中文的『被迫、被叫去』意思相近，但日文連日常生活中的小小不滿也常用這個形式。"
+    },
+    "keys": ["させられ", "[かがたなばまわら]され"],
+    "examples": [
+      {
+        "ja": "子どものころ、毎日ピアノを練習させられました。",
+        "furigana": "{子|こ}どものころ、{毎日|まいにち}ピアノを{練習|れんしゅう}させられました。",
+        "en": "When I was a child, I was made to practice the piano every day.",
+        "zhHant": "我小時候每天都被逼著練鋼琴。"
+      },
+      {
+        "ja": "駅で友達に一時間も待たされました。",
+        "furigana": "{駅|えき}で{友達|ともだち}に{一時間|いちじかん}も{待|ま}たされました。",
+        "en": "My friend kept me waiting at the station for a whole hour.",
+        "zhHant": "我在車站足足等了朋友一個小時。"
+      },
+      {
+        "ja": "パーティーで先輩にお酒をたくさん飲まされました。",
+        "furigana": "パーティーで{先輩|せんぱい}にお{酒|さけ}をたくさん{飲|の}まされました。",
+        "en": "At the party, one of my seniors made me drink a lot.",
+        "zhHant": "在派對上被前輩灌了很多酒。"
+      },
+      {
+        "ja": "子どものとき、嫌いな野菜を食べさせられましたか。",
+        "furigana": "{子|こ}どものとき、{嫌|きら}いな{野菜|やさい}を{食|た}べさせられましたか。",
+        "en": "When you were a child, were you made to eat vegetables you didn't like?",
+        "zhHant": "你小時候有被逼著吃討厭的蔬菜嗎？"
+      }
+    ],
+    "similar": ["n4-g-053", "n4-g-050", "n4-g-051"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "部長に一人で会議室を（　）。",
+        "furigana": "{部長|ぶちょう}に{一人|ひとり}で{会議室|かいぎしつ}を（　）。",
+        "options": ["{片付|かたづ}けさせられました", "{片付|かたづ}けさせれました", "{片付|かたづ}けられさせました", "{片付|かたづ}けさられました"],
+        "answer": 0,
+        "en": "My department head made me tidy up the meeting room on my own.",
+        "zhHant": "部長叫我一個人整理會議室。"
+      },
+      {
+        "kind": "form",
+        "ja": "先生にみんなの前で歌を（　）。",
+        "furigana": "{先生|せんせい}にみんなの{前|まえ}で{歌|うた}を（　）。",
+        "options": ["{歌|うた}いされました", "{歌|うた}えされました", "{歌|うた}わされました", "{歌|うた}ってされました"],
+        "answer": 2,
+        "en": "The teacher made me sing a song in front of everyone.",
+        "zhHant": "老師叫我在大家面前唱歌。"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は先生（　）本を大きい声で読まされました。",
+        "furigana": "{私|わたし}は{先生|せんせい}（　）{本|ほん}を{大|おお}きい{声|こえ}で{読|よ}まされました。",
+        "options": ["を", "に", "が", "で"],
+        "answer": 1,
+        "en": "The teacher made me read the book aloud.",
+        "zhHant": "老師要我大聲唸書。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}は{課長|かちょう}に",
+        "pieces": ["{夜|よる}", "{遅|おそ}くまで", "{働|はたら}か", "された"],
+        "suffix": "んです。",
+        "en": "Yesterday my section chief made me work until late at night.",
+        "zhHant": "昨天被課長逼著工作到很晚。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-055",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "〜がる／〜たがる",
+    "formation": "い形容詞（いを取る）／な形容詞 + がる；Vます形（ますを取る）+ たがる（ふつう「〜がっている」「〜たがっている」）",
+    "meaning": {
+      "en": "(someone else) shows signs of feeling …; (someone else) wants to …",
+      "zhHant": "（別人）顯得…、覺得…；（別人）想要…"
+    },
+    "explanation": {
+      "en": "Feeling words such as うれしい, 怖い, 寂しい, ほしい and 〜たい describe your own feelings, because you can't see inside someone else. For other people, add がる, which describes the feeling as it shows in their behaviour: 弟は犬を怖がっています ('My brother is afraid of dogs'). Attach it to the stem of an い-adjective (怖い → 怖がる, ほしい → ほしがる), to a な-adjective (いや → いやがる), or to 〜たい (行きたい → 行きたがる). It is usually used in the 〜ている form, and the object is marked with を.",
+      "zhHant": "「うれしい」「怖い」「寂しい」「ほしい」「〜たい」等表示感覺、願望的詞，原則上只用來說自己的感受，因為別人心裡怎麼想是看不到的。說別人時要加上「がる」，表示從他的言行舉止看得出這種感覺：「弟は犬を怖がっています」（弟弟怕狗）。「い」形容詞去掉「い」再加（「怖い」→「怖がる」、「ほしい」→「ほしがる」），「な」形容詞直接加（「いや」→「いやがる」），「〜たい」變成「〜たがる」（「行きたい」→「行きたがる」）。通常用「〜ている」的形式，對象用「を」表示。"
+    },
+    "notes": {
+      "en": "Saying ✗ 妹は新しいかばんがほしいです sounds as if you can read her mind; say ほしがっています, or use 〜そうです／〜ようです. Watch the particle change: 犬が怖い → 犬を怖がる, 水が飲みたい → 水を飲みたがる. 〜たがる can sound childish or a little critical, so it is used mainly for family, friends, children and animals, not about your boss to their face.",
+      "zhHant": "直接說「妹は新しいかばんがほしいです」，聽起來像是你能看穿她的心思，要說「ほしがっています」，或用「〜そうです」「〜ようです」。要注意助詞的變化：「犬が怖い」→「犬を怖がる」、「水が飲みたい」→「水を飲みたがる」。「〜たがる」有時聽起來孩子氣或帶點批評，所以多用在家人、朋友、小孩或動物身上，不要當面這樣說上司。中文說『他想要…』很自然，但日文說別人的願望時一定要換成這種說法。"
+    },
+    "keys": ["がって", "がり", "がる"],
+    "examples": [
+      {
+        "ja": "弟は暗い部屋を怖がっています。",
+        "furigana": "{弟|おとうと}は{暗|くら}い{部屋|へや}を{怖|こわ}がっています。",
+        "en": "My little brother is afraid of dark rooms.",
+        "zhHant": "弟弟很怕暗暗的房間。"
+      },
+      {
+        "ja": "妹は新しいパソコンをほしがっています。",
+        "furigana": "{妹|いもうと}は{新|あたら}しいパソコンをほしがっています。",
+        "en": "My younger sister wants a new computer.",
+        "zhHant": "妹妹很想要一台新電腦。"
+      },
+      {
+        "ja": "子どもたちは外で遊びたがっています。",
+        "furigana": "{子|こ}どもたちは{外|そと}で{遊|あそ}びたがっています。",
+        "en": "The children want to play outside.",
+        "zhHant": "孩子們很想到外面玩。"
+      },
+      {
+        "ja": "父は病院へ行きたがりません。",
+        "furigana": "{父|ちち}は{病院|びょういん}へ{行|い}きたがりません。",
+        "en": "My father doesn't want to go to the hospital.",
+        "zhHant": "爸爸不想去醫院。"
+      }
+    ],
+    "similar": ["n5-g-034", "n5-g-035", "n4-g-041", "n4-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "妹は大きい犬を（　）います。",
+        "furigana": "{妹|いもうと}は{大|おお}きい{犬|いぬ}を（　）います。",
+        "options": ["{怖|こわ}くて", "{怖|こわ}いがって", "{怖|こわ}がって", "{怖|こわ}そうに"],
+        "answer": 2,
+        "en": "My younger sister is scared of big dogs.",
+        "zhHant": "妹妹很怕大狗。"
+      },
+      {
+        "kind": "particle",
+        "ja": "弟は新しいゲーム（　）ほしがっています。",
+        "furigana": "{弟|おとうと}は{新|あたら}しいゲーム（　）ほしがっています。",
+        "options": ["が", "を", "に", "で"],
+        "answer": 1,
+        "en": "My little brother wants a new game.",
+        "zhHant": "弟弟很想要新的遊戲。"
+      },
+      {
+        "kind": "form",
+        "ja": "田中さんは日本の会社で（　）います。",
+        "furigana": "{田中|たなか}さんは{日本|にほん}の{会社|かいしゃ}で（　）います。",
+        "options": ["{働|はたら}きたくて", "{働|はたら}きたいがって", "{働|はたら}いたがって", "{働|はたら}きたがって"],
+        "answer": 3,
+        "en": "Mr. Tanaka wants to work at a Japanese company.",
+        "zhHant": "田中先生很想在日本的公司工作。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{子|こ}どもは",
+        "pieces": ["{苦|にが}い", "{薬|くすり}を", "{飲|の}み", "たがり"],
+        "suffix": "ません。",
+        "en": "Children don't like to take bitter medicine.",
+        "zhHant": "小孩子都不想吃苦苦的藥。"
+      }
+    ]
+  },
+  {
+    "id": "n4-g-056",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "〜やすい／〜にくい",
+    "formation": "Vます形（ますを取る）+ やすい／にくい",
+    "meaning": {
+      "en": "easy to …; tends to … / hard to …",
+      "zhHant": "容易…、好…／不容易…、難…"
+    },
+    "explanation": {
+      "en": "Add やすい to the ます-stem to say something is easy to do or happens easily, and にくい to say it is hard to do: このペンは書きやすいです ('This pen is easy to write with'), 先生の字は小さくて読みにくいです ('The teacher's handwriting is small and hard to read'). The result is an い-adjective, so it conjugates and modifies nouns like one: 書きやすくない, 読みにくかった, わかりやすい説明. やすい can also mean that something tends to happen: 冬はかぜをひきやすいです ('It's easy to catch a cold in winter').",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「やすい」表示容易做或容易發生，加上「にくい」表示不容易做：「このペンは書きやすいです」（這支筆很好寫）、「先生の字は小さくて読みにくいです」（老師的字很小，不好讀）。加上之後變成「い」形容詞，可以照「い」形容詞變化，也可以修飾名詞：「書きやすくない」「読みにくかった」「わかりやすい説明」。「やすい」也能表示容易發生某種情況：「冬はかぜをひきやすいです」（冬天容易感冒）。"
+    },
+    "notes": {
+      "en": "The subject is the thing, not the person: この本は読みやすいです, not ✗ 私は読みやすいです. Don't confuse 〜やすい with the adjective 安い 'cheap', which sounds the same. Chinese speakers: 好吃 and 好看 mean 'tasty' and 'nice-looking', while 食べやすい and 見やすい mean 'easy to eat' and 'easy to see'; and にくい describes how hard something is by nature (読みにくい字), whereas 'I can't read it' is 読めません.",
+      "zhHant": "主語是東西，不是人：說「この本は読みやすいです」，不說「私は読みやすいです」。不要和意思是『便宜』的「安い」搞混，兩者發音相同。中文的『好吃、好看』是『美味、漂亮』的意思，但「食べやすい」「見やすい」是『容易吃、容易看清楚』，意思不同。另外，「にくい」是說東西本身不好做（「読みにくい字」），如果是自己看不懂，要說「読めません」。"
+    },
+    "keys": ["やす(い|く|かっ)", "にく(い|く|かっ)"],
+    "examples": [
+      {
+        "ja": "この辞書は説明がわかりやすいです。",
+        "furigana": "この{辞書|じしょ}は{説明|せつめい}がわかりやすいです。",
+        "en": "This dictionary's explanations are easy to understand.",
+        "zhHant": "這本字典的解釋很容易懂。"
+      },
+      {
+        "ja": "この靴は軽くて歩きやすいです。",
+        "furigana": "この{靴|くつ}は{軽|かる}くて{歩|ある}きやすいです。",
+        "en": "These shoes are light and easy to walk in.",
+        "zhHant": "這雙鞋很輕，穿起來很好走。"
+      },
+      {
+        "ja": "この薬は苦くて飲みにくいです。",
+        "furigana": "この{薬|くすり}は{苦|にが}くて{飲|の}みにくいです。",
+        "en": "This medicine is bitter and hard to swallow.",
+        "zhHant": "這個藥很苦，很難吞下去。"
+      },
+      {
+        "ja": "新しいパソコンは使いやすいですか。",
+        "furigana": "{新|あたら}しいパソコンは{使|つか}いやすいですか。",
+        "en": "Is the new computer easy to use?",
+        "zhHant": "新電腦好用嗎？"
+      }
+    ],
+    "similar": ["n5-g-070", "n4-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この肉は固くて（　）にくいです。",
+        "furigana": "この{肉|にく}は{固|かた}くて（　）にくいです。",
+        "options": ["{食|た}べる", "{食|た}べ", "{食|た}べて", "{食|た}べた"],
+        "answer": 1,
+        "en": "This meat is tough and hard to eat.",
+        "zhHant": "這塊肉很硬，很難咬。"
+      },
+      {
+        "kind": "form",
+        "ja": "このかばんは軽くて丈夫なので、とても（　）。",
+        "furigana": "このかばんは{軽|かる}くて{丈夫|じょうぶ}なので、とても（　）。",
+        "options": ["{使|つか}いにくいです", "{使|つか}うやすいです", "{使|つか}ってやすいです", "{使|つか}いやすいです"],
+        "answer": 3,
+        "en": "This bag is light and sturdy, so it's very easy to use.",
+        "zhHant": "這個包包又輕又耐用，所以非常好用。"
+      },
+      {
+        "kind": "form",
+        "ja": "白い服は汚れ（　）ので、気をつけています。",
+        "furigana": "{白|しろ}い{服|ふく}は{汚|よご}れ（　）ので、{気|き}をつけています。",
+        "options": ["やすい", "にくい", "すぎ", "たい"],
+        "answer": 0,
+        "en": "White clothes get dirty easily, so I'm careful with them.",
+        "zhHant": "白色的衣服很容易髒，所以我都很小心。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{町|まち}は",
+        "pieces": ["{駅|えき}が", "{近|ちか}くて", "{住|す}み", "やすい"],
+        "suffix": "です。",
+        "en": "This town is close to the station and easy to live in.",
+        "zhHant": "這個小鎮離車站很近，住起來很方便。"
+      }
+    ]
+  }
+]

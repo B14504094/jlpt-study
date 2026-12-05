@@ -1,0 +1,863 @@
+[
+  {
+    "id": "n4-v-0001",
+    "word": "踏む",
+    "reading": "ふむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to step on",
+      "to tread on",
+      "to trample on"
+    ],
+    "hint": "to step on, to tread on"
+  },
+  {
+    "id": "n4-v-0002",
+    "word": "〜区",
+    "reading": "く",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ward",
+      "borough",
+      "city (in Tokyo)"
+    ],
+    "hint": "~ district, ~ ward, ~ borough"
+  },
+  {
+    "id": "n4-v-0003",
+    "word": "すっと",
+    "reading": "すっと",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "straight",
+      "quickly",
+      "directly"
+    ],
+    "hint": "straight, quickly"
+  },
+  {
+    "id": "n4-v-0004",
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to steal",
+      "to plagiarize",
+      "to steal (a technique, idea, etc.)"
+    ],
+    "hint": "to steal; to rob"
+  },
+  {
+    "id": "n4-v-0005",
+    "word": "たいてい",
+    "reading": "たいてい",
+    "alt": [
+      "大抵"
+    ],
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "mostly",
+      "ordinarily",
+      "usually"
+    ],
+    "hint": "generally, usually"
+  },
+  {
+    "id": "n4-v-0006",
+    "word": "とうとう",
+    "reading": "とうとう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "finally",
+      "at last",
+      "in the end"
+    ],
+    "hint": "finally, at last"
+  },
+  {
+    "id": "n4-v-0007",
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gasoline",
+      "petrol"
+    ],
+    "hint": "gasoline, petrol"
+  },
+  {
+    "id": "n4-v-0008",
+    "word": "鳴る",
+    "reading": "なる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to sound",
+      "to ring",
+      "to resound"
+    ],
+    "hint": "to sound, to ring (v.i.)"
+  },
+  {
+    "id": "n4-v-0009",
+    "word": "しっかり",
+    "reading": "しっかり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "tightly (holding on)",
+      "firmly",
+      "securely"
+    ],
+    "hint": "firmly, steady"
+  },
+  {
+    "id": "n4-v-0010",
+    "word": "生きる",
+    "reading": "いきる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to live",
+      "to exist",
+      "to devote one's life (to)",
+      "to live (for)"
+    ],
+    "hint": "to live"
+  },
+  {
+    "id": "n4-v-0011",
+    "word": "苦い",
+    "reading": "にがい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "bitter (taste)",
+      "sour (expression, look)",
+      "bitter"
+    ],
+    "hint": "bitter"
+  },
+  {
+    "id": "n4-v-0012",
+    "word": "沸く",
+    "reading": "わく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to grow hot (e.g. water)",
+      "to boil"
+    ],
+    "hint": "to boil, to grow hot"
+  },
+  {
+    "id": "n4-v-0013",
+    "word": "意見",
+    "reading": "いけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opinion",
+      "view",
+      "comment"
+    ],
+    "hint": "opinion, view, idea"
+  },
+  {
+    "id": "n4-v-0014",
+    "word": "やはり",
+    "reading": "やはり",
+    "alt": [
+      "やっぱり"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as expected",
+      "sure enough",
+      "just as one thought"
+    ],
+    "hint": "as I thought, absolutely"
+  },
+  {
+    "id": "n4-v-0015",
+    "word": "漫画",
+    "reading": "まんが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cartoon",
+      "comic",
+      "comic strip"
+    ],
+    "hint": "comic (book), cartoon"
+  },
+  {
+    "id": "n4-v-0016",
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stereo (sound)",
+      "stereo (player, set)"
+    ],
+    "hint": "stereo"
+  },
+  {
+    "id": "n4-v-0017",
+    "word": "医学",
+    "reading": "いがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "medicine",
+      "medical science"
+    ],
+    "hint": "medical science"
+  },
+  {
+    "id": "n4-v-0018",
+    "word": "テキスト",
+    "reading": "テキスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "text"
+    ],
+    "hint": "text; text book"
+  },
+  {
+    "id": "n4-v-0019",
+    "word": "〜月",
+    "reading": "つき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "month",
+      "Moon",
+      "(a) moon",
+      "natural satellite"
+    ],
+    "hint": "month; moon"
+  },
+  {
+    "id": "n4-v-0020",
+    "word": "折る",
+    "reading": "おる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to break",
+      "to fracture",
+      "to break off"
+    ],
+    "hint": "to snap, to break; to bend"
+  },
+  {
+    "id": "n4-v-0021",
+    "word": "〜会",
+    "reading": "かい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "meeting",
+      "assembly",
+      "party"
+    ],
+    "hint": "~ meeting"
+  },
+  {
+    "id": "n4-v-0022",
+    "word": "うかがう",
+    "reading": "うかがう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to ask",
+      "to inquire"
+    ],
+    "hint": "to ask"
+  },
+  {
+    "id": "n4-v-0023",
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be heard",
+      "to be audible",
+      "to reach one's ears"
+    ],
+    "hint": "to be heard, to be audible"
+  },
+  {
+    "id": "n4-v-0024",
+    "word": "僕",
+    "reading": "ぼく",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "I",
+      "me"
+    ],
+    "hint": "I (used by men towards those of equal or lower status)"
+  },
+  {
+    "id": "n4-v-0025",
+    "word": "必ず",
+    "reading": "かならず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "always",
+      "without exception",
+      "necessarily"
+    ],
+    "hint": "surely, certainly"
+  },
+  {
+    "id": "n4-v-0026",
+    "word": "壊す",
+    "reading": "こわす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to break",
+      "to destroy",
+      "to demolish",
+      "to break (a bill, etc.)"
+    ],
+    "hint": "to break, to break down"
+  },
+  {
+    "id": "n4-v-0027",
+    "word": "怒る",
+    "reading": "おこる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get angry",
+      "to get mad",
+      "to lose one's temper"
+    ],
+    "hint": "to get angry; to scold angrily"
+  },
+  {
+    "id": "n4-v-0028",
+    "word": "床屋",
+    "reading": "とこや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "barbershop",
+      "barber shop",
+      "barber"
+    ],
+    "hint": "barber's (shop)"
+  },
+  {
+    "id": "n4-v-0029",
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "motorcycle",
+      "motorbike"
+    ],
+    "hint": "motorcycle (lit: auto-bi(ke))"
+  },
+  {
+    "id": "n4-v-0030",
+    "word": "運動",
+    "reading": "うんどうする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "exercise",
+      "physical training",
+      "workout"
+    ],
+    "hint": "exercise"
+  },
+  {
+    "id": "n4-v-0031",
+    "word": "止む",
+    "reading": "やむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to cease",
+      "to stop",
+      "to be over"
+    ],
+    "hint": "to cease, to stop"
+  },
+  {
+    "id": "n4-v-0032",
+    "word": "もし",
+    "reading": "もし",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "if",
+      "in case",
+      "supposing"
+    ],
+    "hint": "if"
+  },
+  {
+    "id": "n4-v-0033",
+    "word": "表",
+    "reading": "おもて",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "surface",
+      "front (of a building, etc.)",
+      "obverse side (i.e. \"head\") of a coin"
+    ],
+    "hint": "surface; front; outside"
+  },
+  {
+    "id": "n4-v-0034",
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "university student",
+      "college student"
+    ],
+    "hint": "college student, university student"
+  },
+  {
+    "id": "n4-v-0035",
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "driver",
+      "chauffeur"
+    ],
+    "hint": "driver (by occupation)"
+  },
+  {
+    "id": "n4-v-0036",
+    "word": "予習",
+    "reading": "よしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "preparation for a lesson"
+    ],
+    "hint": "preparation of lessons (for class)"
+  },
+  {
+    "id": "n4-v-0037",
+    "word": "心配",
+    "reading": "しんぱいする",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "en": [
+      "worry",
+      "concern",
+      "anxiety"
+    ],
+    "hint": "worry, concern"
+  },
+  {
+    "id": "n4-v-0038",
+    "word": "別",
+    "reading": "べつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "distinction",
+      "difference",
+      "discrimination",
+      "separate"
+    ],
+    "hint": "distinction, different"
+  },
+  {
+    "id": "n4-v-0039",
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "extremely",
+      "exceedingly"
+    ],
+    "hint": "extremely; very"
+  },
+  {
+    "id": "n4-v-0040",
+    "word": "お宅",
+    "reading": "おたく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "your house",
+      "your home",
+      "your family"
+    ],
+    "hint": "(someone else's) house; home -- polite word for 家 (いえ) --"
+  },
+  {
+    "id": "n4-v-0041",
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "soft",
+      "tender",
+      "supple"
+    ],
+    "hint": "soft (in reference to texture), tender"
+  },
+  {
+    "id": "n4-v-0042",
+    "word": "拾う",
+    "reading": "ひろう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to find (and pick up; something someone has dropped)"
+    ],
+    "hint": "to pick up (something), to find"
+  },
+  {
+    "id": "n4-v-0043",
+    "word": "〜ございます",
+    "reading": "ございます",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "to be",
+      "to exist"
+    ],
+    "hint": "to be (polite), to exist"
+  },
+  {
+    "id": "n4-v-0044",
+    "word": "気",
+    "reading": "き",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spirit",
+      "mind",
+      "heart",
+      "mood"
+    ],
+    "hint": "spirit, mood"
+  },
+  {
+    "id": "n4-v-0045",
+    "word": "比べる",
+    "reading": "くらべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to compare",
+      "to make a comparison (between)"
+    ],
+    "hint": "to compare"
+  },
+  {
+    "id": "n4-v-0046",
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "almost",
+      "nearly",
+      "mostly"
+    ],
+    "hint": "mostly, almost"
+  },
+  {
+    "id": "n4-v-0047",
+    "word": "つもり",
+    "reading": "つもり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "intention",
+      "plan",
+      "purpose"
+    ],
+    "hint": "intention, plan"
+  },
+  {
+    "id": "n4-v-0048",
+    "word": "郊外",
+    "reading": "こうがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suburb",
+      "residential area on the outskirt of a city",
+      "commuter belt"
+    ],
+    "hint": "suburb, outskirts"
+  },
+  {
+    "id": "n4-v-0049",
+    "word": "だめ",
+    "reading": "だめ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "no good",
+      "not serving its purpose",
+      "useless"
+    ],
+    "hint": "useless, no good, hopeless"
+  },
+  {
+    "id": "n4-v-0050",
+    "word": "売り場",
+    "reading": "うりば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "selling area",
+      "counter",
+      "section"
+    ],
+    "hint": "place where things are sold"
+  },
+  {
+    "id": "n4-v-0051",
+    "word": "正月",
+    "reading": "しょうがつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "New Year (esp. first three days)"
+    ],
+    "hint": "New Year, New Year's Day"
+  },
+  {
+    "id": "n4-v-0052",
+    "word": "規則",
+    "reading": "きそく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rule",
+      "regulation"
+    ],
+    "hint": "rule, regulation"
+  },
+  {
+    "id": "n4-v-0053",
+    "word": "うん",
+    "reading": "うん",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "yes",
+      "yeah",
+      "uh huh"
+    ],
+    "hint": "yes (informal), all right (ok)"
+  },
+  {
+    "id": "n4-v-0054",
+    "word": "発音",
+    "reading": "はつおん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "pronunciation"
+    ],
+    "hint": "pronunciation"
+  },
+  {
+    "id": "n4-v-0055",
+    "word": "焼く",
+    "reading": "やく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to roast",
+      "to broil",
+      "to grill"
+    ],
+    "hint": "to bake, to grill"
+  },
+  {
+    "id": "n4-v-0056",
+    "word": "屋上",
+    "reading": "おくじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rooftop"
+    ],
+    "hint": "rooftop"
+  },
+  {
+    "id": "n4-v-0057",
+    "word": "失礼",
+    "reading": "しつれい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na",
+      "exp"
+    ],
+    "en": [
+      "discourtesy",
+      "impoliteness",
+      "excuse me",
+      "goodbye"
+    ],
+    "hint": "discourtesy, impoliteness; Excuse me"
+  },
+  {
+    "id": "n4-v-0058",
+    "word": "ごみ",
+    "reading": "ごみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rubbish",
+      "trash",
+      "garbage"
+    ],
+    "hint": "trash, garbage"
+  },
+  {
+    "id": "n4-v-0059",
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Africa"
+    ],
+    "hint": "Africa"
+  },
+  {
+    "id": "n4-v-0060",
+    "word": "点",
+    "reading": "てん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mark (in an exam, etc.)",
+      "grade",
+      "score"
+    ],
+    "hint": "mark, score, grade; point, dot"
+  }
+]

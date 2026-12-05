@@ -1,0 +1,874 @@
+[
+  {
+    "id": "n4-v-0541",
+    "word": "君",
+    "reading": "きみ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "you",
+      "buddy",
+      "pal"
+    ],
+    "hint": "you (informal for men)"
+  },
+  {
+    "id": "n4-v-0542",
+    "word": "冷える",
+    "reading": "ひえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to grow cold",
+      "to get chilly",
+      "to cool down"
+    ],
+    "hint": "to grow cold, to cool down"
+  },
+  {
+    "id": "n4-v-0543",
+    "word": "つく",
+    "reading": "つく",
+    "alt": [
+      "点く"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be lit (of a lamp, burner, etc.)",
+      "to catch fire",
+      "to ignite",
+      "to be turned on (of a light, appliance, etc.)"
+    ],
+    "hint": "to be started, to be switched on"
+  },
+  {
+    "id": "n4-v-0544",
+    "word": "この間",
+    "reading": "このあいだ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "the other day",
+      "lately",
+      "recently"
+    ],
+    "hint": "the other day, recently"
+  },
+  {
+    "id": "n4-v-0545",
+    "word": "格好",
+    "reading": "かっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shape",
+      "form",
+      "figure"
+    ],
+    "hint": "appearance, manner, shape, form, posture"
+  },
+  {
+    "id": "n4-v-0546",
+    "word": "かまう",
+    "reading": "かまう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to mind",
+      "to care about",
+      "to be concerned about"
+    ],
+    "hint": "to mind, to care about, to be concerned about"
+  },
+  {
+    "id": "n4-v-0547",
+    "word": "落す",
+    "reading": "おとす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to drop",
+      "to lose",
+      "to let fall"
+    ],
+    "hint": "to drop, to lose"
+  },
+  {
+    "id": "n4-v-0548",
+    "word": "明日",
+    "reading": "あす",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "tomorrow"
+    ],
+    "hint": "tomorrow"
+  },
+  {
+    "id": "n4-v-0549",
+    "word": "出発",
+    "reading": "しゅっぱつする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "departure",
+      "leaving",
+      "setting off"
+    ],
+    "hint": "departure"
+  },
+  {
+    "id": "n4-v-0550",
+    "word": "拝見",
+    "reading": "はいけんする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "seeing",
+      "looking at"
+    ],
+    "hint": "(humble) (polite) seeing, look at"
+  },
+  {
+    "id": "n4-v-0551",
+    "word": "割れる",
+    "reading": "われる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to break",
+      "to be smashed"
+    ],
+    "hint": "to break"
+  },
+  {
+    "id": "n4-v-0552",
+    "word": "背中",
+    "reading": "せなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "back (of the body)"
+    ],
+    "hint": "back (of body)"
+  },
+  {
+    "id": "n4-v-0553",
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "newspaper company"
+    ],
+    "hint": "newspaper company"
+  },
+  {
+    "id": "n4-v-0554",
+    "word": "いじめる",
+    "reading": "いじめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to ill-treat",
+      "to bully",
+      "to torment"
+    ],
+    "hint": "to bully, to torment"
+  },
+  {
+    "id": "n4-v-0555",
+    "word": "回る",
+    "reading": "まわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go around",
+      "to turn",
+      "to revolve",
+      "to make the rounds"
+    ],
+    "hint": "to go around, to revolve"
+  },
+  {
+    "id": "n4-v-0556",
+    "word": "〜君",
+    "reading": "くん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "master",
+      "boy"
+    ],
+    "hint": "Mr. (junior) ~, master ~"
+  },
+  {
+    "id": "n4-v-0557",
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to say",
+      "to speak",
+      "to tell"
+    ],
+    "hint": "-- honorific expression for いう --"
+  },
+  {
+    "id": "n4-v-0558",
+    "word": "眠い",
+    "reading": "ねむい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sleepy",
+      "drowsy",
+      "somnolent"
+    ],
+    "hint": "sleepy, drowsy"
+  },
+  {
+    "id": "n4-v-0559",
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get wet"
+    ],
+    "hint": "to get wet"
+  },
+  {
+    "id": "n4-v-0560",
+    "word": "倒れる",
+    "reading": "たおれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to fall (over, down)",
+      "to collapse",
+      "to take a fall",
+      "to be confined to bed (with an illness)"
+    ],
+    "hint": "to collapse, to break down"
+  },
+  {
+    "id": "n4-v-0561",
+    "word": "スーパー",
+    "reading": "スーパー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "supermarket"
+    ],
+    "hint": "supermarket"
+  },
+  {
+    "id": "n4-v-0562",
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "accessory (fashion)",
+      "jewelry",
+      "accessory (audio, car, camera, etc.)"
+    ],
+    "hint": "accessory"
+  },
+  {
+    "id": "n4-v-0563",
+    "word": "考える",
+    "reading": "かんがえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to think (about, of)",
+      "to think over",
+      "to ponder"
+    ],
+    "hint": "to think (about); to consider"
+  },
+  {
+    "id": "n4-v-0564",
+    "word": "向かう",
+    "reading": "むかう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go towards",
+      "to head towards"
+    ],
+    "hint": "to face, to go towards"
+  },
+  {
+    "id": "n4-v-0565",
+    "word": "自由",
+    "reading": "じゆう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "freedom",
+      "liberty"
+    ],
+    "hint": "freedom"
+  },
+  {
+    "id": "n4-v-0566",
+    "word": "仕方",
+    "reading": "しかた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "way",
+      "method",
+      "means"
+    ],
+    "hint": "way (of doing something)"
+  },
+  {
+    "id": "n4-v-0567",
+    "word": "首",
+    "reading": "くび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "neck"
+    ],
+    "hint": "neck"
+  },
+  {
+    "id": "n4-v-0568",
+    "word": "ほど",
+    "reading": "ほど",
+    "alt": [
+      "程"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "extent",
+      "degree",
+      "measure"
+    ],
+    "hint": "degree, extent"
+  },
+  {
+    "id": "n4-v-0569",
+    "word": "代わり",
+    "reading": "かわり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "substitute",
+      "replacement",
+      "substituting"
+    ],
+    "hint": "substitute, replacement"
+  },
+  {
+    "id": "n4-v-0570",
+    "word": "失敗",
+    "reading": "しっぱい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "failure",
+      "mistake",
+      "blunder"
+    ],
+    "hint": "failure, mistake"
+  },
+  {
+    "id": "n4-v-0571",
+    "word": "工業",
+    "reading": "こうぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(manufacturing) industry"
+    ],
+    "hint": "(manufacturing) industry"
+  },
+  {
+    "id": "n4-v-0572",
+    "word": "移る",
+    "reading": "うつる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to move (to another place or state)",
+      "to change (e.g. of state, affiliation, scenery, etc.)",
+      "to be transferred",
+      "to move (e.g. of one's focus)"
+    ],
+    "hint": "to move (from a house); to transfer (from a department); to shift"
+  },
+  {
+    "id": "n4-v-0573",
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "suitcase"
+    ],
+    "hint": "suitcase"
+  },
+  {
+    "id": "n4-v-0574",
+    "word": "ひげ",
+    "reading": "ひげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moustache",
+      "mustache",
+      "beard"
+    ],
+    "hint": "beard"
+  },
+  {
+    "id": "n4-v-0575",
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "professor's office"
+    ],
+    "hint": "the professor's office; laboratory"
+  },
+  {
+    "id": "n4-v-0576",
+    "word": "工場",
+    "reading": "こうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "factory",
+      "plant",
+      "mill"
+    ],
+    "hint": "factory"
+  },
+  {
+    "id": "n4-v-0577",
+    "word": "紹介",
+    "reading": "しょうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "introduction",
+      "presentation",
+      "referral"
+    ],
+    "hint": "an introduction"
+  },
+  {
+    "id": "n4-v-0578",
+    "word": "けれど",
+    "reading": "けれど",
+    "alt": [
+      "けれども"
+    ],
+    "pos": [
+      "prt",
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "although"
+    ],
+    "hint": "but, although"
+  },
+  {
+    "id": "n4-v-0579",
+    "word": "舟",
+    "reading": "ふね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ship",
+      "boat",
+      "watercraft"
+    ],
+    "hint": "ship, boat"
+  },
+  {
+    "id": "n4-v-0580",
+    "word": "動く",
+    "reading": "うごく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to move",
+      "to stir",
+      "to shift",
+      "to make a move"
+    ],
+    "hint": "to move"
+  },
+  {
+    "id": "n4-v-0581",
+    "word": "コンサート",
+    "reading": "コンサート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "concert"
+    ],
+    "hint": "concert"
+  },
+  {
+    "id": "n4-v-0582",
+    "word": "虫",
+    "reading": "むし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "insect",
+      "bug",
+      "cricket"
+    ],
+    "hint": "insect"
+  },
+  {
+    "id": "n4-v-0583",
+    "word": "優しい",
+    "reading": "やさしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "tender",
+      "kind",
+      "gentle"
+    ],
+    "hint": "kind (person), gentle (person), easy (problem)"
+  },
+  {
+    "id": "n4-v-0584",
+    "word": "コンピュータ",
+    "reading": "コンピュータ",
+    "alt": [
+      "コンピューター"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "computer"
+    ],
+    "hint": "computer"
+  },
+  {
+    "id": "n4-v-0585",
+    "word": "植える",
+    "reading": "うえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to plant",
+      "to grow",
+      "to raise"
+    ],
+    "hint": "to plant"
+  },
+  {
+    "id": "n4-v-0586",
+    "word": "両方",
+    "reading": "りょうほう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "both",
+      "both sides",
+      "both parties"
+    ],
+    "hint": "both sides, both parties"
+  },
+  {
+    "id": "n4-v-0587",
+    "word": "汚れる",
+    "reading": "よごれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get dirty",
+      "to become dirty"
+    ],
+    "hint": "to become dirty"
+  },
+  {
+    "id": "n4-v-0588",
+    "word": "水泳",
+    "reading": "すいえい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "swimming"
+    ],
+    "hint": "swimming"
+  },
+  {
+    "id": "n4-v-0589",
+    "word": "経験",
+    "reading": "けいけんする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "experience"
+    ],
+    "hint": "experience"
+  },
+  {
+    "id": "n4-v-0590",
+    "word": "勝つ",
+    "reading": "かつ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to win",
+      "to gain victory"
+    ],
+    "hint": "to win"
+  },
+  {
+    "id": "n4-v-0591",
+    "word": "砂",
+    "reading": "すな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sand",
+      "grit",
+      "fine gravel"
+    ],
+    "hint": "sand"
+  },
+  {
+    "id": "n4-v-0592",
+    "word": "警察",
+    "reading": "けいさつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "police station"
+    ],
+    "hint": "police; police station"
+  },
+  {
+    "id": "n4-v-0593",
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to exchange",
+      "to swap",
+      "to barter",
+      "to replace"
+    ],
+    "hint": "to exchange, to replace"
+  },
+  {
+    "id": "n4-v-0594",
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to hurry",
+      "to rush",
+      "to hasten"
+    ],
+    "hint": "to hurry, to be in a hurry, to rush"
+  },
+  {
+    "id": "n4-v-0595",
+    "word": "簡単",
+    "reading": "かんたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "simple",
+      "easy",
+      "uncomplicated"
+    ],
+    "hint": "simple"
+  },
+  {
+    "id": "n4-v-0596",
+    "word": "まいる",
+    "reading": "まいる",
+    "alt": [
+      "参る"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go",
+      "to come"
+    ],
+    "hint": "humble expression for 行く and 来る"
+  },
+  {
+    "id": "n4-v-0597",
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) at all",
+      "(not) in the slightest",
+      "wholly",
+      "entirely"
+    ],
+    "hint": "not at all; wholly, entirely"
+  },
+  {
+    "id": "n4-v-0598",
+    "word": "特別",
+    "reading": "とくべつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "special",
+      "particular",
+      "extraordinary"
+    ],
+    "hint": "special"
+  },
+  {
+    "id": "n4-v-0599",
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "review (of learned material)",
+      "revision"
+    ],
+    "hint": "review (of lessons), revision"
+  },
+  {
+    "id": "n4-v-0600",
+    "word": "間に合う",
+    "reading": "まにあう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be in time (for)"
+    ],
+    "hint": "to be in time for"
+  }
+]

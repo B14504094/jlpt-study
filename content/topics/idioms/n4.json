@@ -1,0 +1,653 @@
+{
+  "topic": "idioms",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "more-ki-phrases",
+      "title": { "en": "More phrases with {気|き}", "zhHant": "更多含有「{気|き}」的說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned {気|き}をつける. {気|き}, a person's mind or attention, appears in many more set phrases, and changing the particle or the verb changes the meaning completely. These five are among the most common in everyday Japanese.",
+            "zhHant": "N5 學過「{気|き}をつける」。「{気|き}」指人的心思或注意力，還出現在很多固定說法裡；只要換一個助詞或動詞，意思就完全不同。下面五個是日常生活中最常用的。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Phrase", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            ["{気|き}がつく", { "en": "to notice, to realize", "zhHant": "注意到、發覺" }, "{間違|まちが}いに{気|き}がつく"],
+            ["{気|き}にする", { "en": "to worry about, to mind", "zhHant": "在意、介意" }, "{値段|ねだん}を{気|き}にする"],
+            [
+              "{気|き}になる",
+              { "en": "to be on your mind; to want to know about", "zhHant": "放在心上、很在意；很好奇" },
+              "{天気|てんき}が{気|き}になる"
+            ],
+            ["{気|き}に{入|い}る", { "en": "to like, to take a liking to", "zhHant": "喜歡、中意" }, "この{店|みせ}が{気|き}に{入|い}る"],
+            [
+              "{気分|きぶん}が{悪|わる}い",
+              { "en": "to feel sick; to feel unpleasant", "zhHant": "身體不舒服；心情不好" },
+              "バスの{中|なか}で{気分|きぶん}が{悪|わる}くなる"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch the particles. What you notice takes に: {忘|わす}れ{物|もの}に{気|き}がつく. What you worry about takes を with {気|き}にする, which is something you do, but が with {気|き}になる, where the thing itself catches your attention. What you like takes が with {気|き}に{入|い}る, usually in the past or the ている form: {気|き}に{入|い}りました, {気|き}に{入|い}っています. When someone apologizes, {気|き}にしないでください (\"Don't worry about it\") is a kind reply.",
+            "zhHant": "要注意助詞。注意到的事物用「に」：「{忘|わす}れ{物|もの}に{気|き}がつく」。在意的事物，用「{気|き}にする」時接「を」，這是自己主動在意；用「{気|き}になる」時接「が」，是那件事自然引起你的注意。喜歡的東西用「が」接「{気|き}に{入|い}る」，而且通常用過去式或「ている」形：「{気|き}に{入|い}りました」「{気|き}に{入|い}っています」。別人道歉時，可以體貼地回一句「{気|き}にしないでください」（別在意）。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{家|いえ}を{出|で}てから、{財布|さいふ}がないことに{気|き}がつきました。",
+              "en": "After I left home, I realized my wallet was missing.",
+              "zhHant": "出門之後，我才發現錢包不見了。"
+            },
+            {
+              "ja": "{小|ちい}さい{間違|まちが}いは{気|き}にしないでください。",
+              "en": "Please don't worry about small mistakes.",
+              "zhHant": "小錯誤請不要在意。"
+            },
+            {
+              "ja": "{昨日|きのう}の{試験|しけん}の{結果|けっか}が{気|き}になって、{眠|ねむ}れません。",
+              "en": "I keep thinking about the results of yesterday's exam, and I can't sleep.",
+              "zhHant": "我一直很在意昨天考試的結果，睡不著覺。"
+            },
+            {
+              "ja": "{誕生日|たんじょうび}にもらった{時計|とけい}がとても{気|き}に{入|い}っています。",
+              "en": "I really love the watch I got for my birthday.",
+              "zhHant": "我非常喜歡生日收到的手錶。"
+            },
+            {
+              "ja": "バスに{乗|の}ると、すぐ{気分|きぶん}が{悪|わる}くなります。",
+              "en": "I start to feel sick as soon as I get on a bus.",
+              "zhHant": "我一坐公車就會不舒服。"
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "すみません、{遅|おく}れてしまいました。", "en": "Sorry, I'm late.", "zhHant": "對不起，我遲到了。" },
+            {
+              "speaker": "B",
+              "ja": "{気|き}にしないでください。{私|わたし}も{今|いま}{来|き}たところです。",
+              "en": "Don't worry about it. I've only just got here myself.",
+              "zhHant": "別在意，我也是剛到。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-idioms-01",
+          "ja": "{電車|でんしゃ}を{降|お}りてから、{傘|かさ}を{忘|わす}れたことに（　）。",
+          "options": ["{気|き}にしました", "{気|き}がつきました", "{気|き}に{入|い}りました", "{気|き}をつけました"],
+          "answer": 1,
+          "translation": {
+            "en": "After I got off the train, I realized I had left my umbrella behind.",
+            "zhHant": "下了電車之後，我才發現把傘忘在車上了。"
+          },
+          "explain": {
+            "en": "Noticing something is {気|き}がつく, and what you notice takes に. {気|き}にする is to worry about something and takes を; {気|き}に{入|い}る is to like something; {気|き}をつける is to be careful.",
+            "zhHant": "『發覺』是「{気|き}がつく」，發覺的事物用「に」。「{気|き}にする」是在意，要接「を」；「{気|き}に{入|い}る」是喜歡；「{気|き}をつける」是小心。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-02",
+          "ask": {
+            "en": "A friend says sorry for spilling some coffee. Fill in your kind reply.",
+            "zhHant": "朋友不小心把咖啡打翻了，向你道歉。請完成你體貼的回答。"
+          },
+          "ja": "{大丈夫|だいじょうぶ}ですよ。（　）ください。",
+          "options": ["{気|き}になって", "{気|き}がついて", "{気|き}にしないで", "{気|き}に{入|い}って"],
+          "answer": 2,
+          "translation": { "en": "It's fine. Please don't worry about it.", "zhHant": "沒關係，請別在意。" },
+          "explain": {
+            "en": "{気|き}にしないでください means \"please don't worry about it\" and is the usual kind reply to an apology. The other three make no sense with ください here.",
+            "zhHant": "「{気|き}にしないでください」是『請別在意』，是回應別人道歉時常用的體貼說法。其他三個接「ください」在這裡意思都說不通。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-03",
+          "ask": {
+            "en": "{新|あたら}しい{部屋|へや}がとても{気|き}に{入|い}りました。 How does the speaker feel about the new room?",
+            "zhHant": "「{新|あたら}しい{部屋|へや}がとても{気|き}に{入|い}りました。」說話者覺得新房間怎麼樣？"
+          },
+          "options": [
+            { "en": "Likes it very much", "zhHant": "非常喜歡" },
+            { "en": "Is worried about it", "zhHant": "很擔心" },
+            { "en": "Did not notice it", "zhHant": "沒有注意到" },
+            { "en": "Wants to move out", "zhHant": "想搬出去" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{気|き}に{入|い}る is to like something, and the past {気|き}に{入|い}りました simply means \"I like it\". Worrying would be {気|き}になる or {気|き}にする.",
+            "zhHant": "「{気|き}に{入|い}る」是喜歡，過去式「{気|き}に{入|い}りました」就是『我很喜歡』的意思。擔心的話要用「{気|き}になる」或「{気|き}にする」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "body-idioms",
+      "title": { "en": "Idioms with parts of the body", "zhHant": "和身體部位有關的慣用句" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many Japanese idioms use a part of the body. The words are easy, but the meaning cannot be worked out from them, so learn each phrase as a whole. A few look like Chinese expressions but mean something different, so do not translate them word for word.",
+            "zhHant": "日語有很多用到身體部位的慣用句。單字本身很簡單，但意思沒辦法從字面推出來，所以要整句記下來。有幾個看起來像中文的說法，意思卻不一樣，不要逐字翻譯。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{顔|かお}が{広|ひろ}い",
+              "meaning": { "en": "to know a lot of people", "zhHant": "人脈很廣、認識很多人" },
+              "note": {
+                "en": "Literally \"the face is wide\": a lot of people know your face.",
+                "zhHant": "字面是『臉很寬』，也就是很多人認得你的臉。"
+              }
+            },
+            {
+              "ja": "{口|くち}に{合|あ}う",
+              "meaning": { "en": "to suit your taste (food)", "zhHant": "合口味" },
+              "note": {
+                "en": "Literally \"it fits the mouth\". A host may ask お{口|くち}に{合|あ}いますか (\"Do you like it?\").",
+                "zhHant": "中文說『合胃口』，日語說『合嘴巴』。招待客人時常問「お{口|くち}に{合|あ}いますか」（合您的口味嗎？）。"
+              }
+            },
+            {
+              "ja": "{鼻|はな}が{高|たか}い",
+              "meaning": { "en": "to be proud (of yourself or of someone close to you)", "zhHant": "引以為傲、得意" },
+              "note": {
+                "en": "Literally \"the nose is high\". Often about a family member's success. It can also simply describe a nose with a high bridge, so the context decides.",
+                "zhHant": "字面是『鼻子很高』，常用在家人有好表現的時候。這句話也可以單純形容鼻子很挺，要看上下文判斷。"
+              }
+            },
+            {
+              "ja": "{腹|はら}が{立|た}つ",
+              "meaning": { "en": "to get angry", "zhHant": "生氣、火大" },
+              "note": {
+                "en": "Literally \"the belly stands up\". It describes the angry feeling inside you, while {怒|おこ}る often means showing it, for example by shouting.",
+                "zhHant": "字面是『肚子站起來』。描寫的是心裡的怒氣，「{怒|おこ}る」則常指表現出來，例如罵人。"
+              }
+            },
+            {
+              "ja": "{目|め}が{覚|さ}める",
+              "meaning": { "en": "to wake up", "zhHant": "醒來" },
+              "note": {
+                "en": "Literally \"the eyes become awake\". {起|お}きる usually means getting up; {目|め}が{覚|さ}める is only the moment you wake.",
+                "zhHant": "字面是『眼睛醒過來』。「{起|お}きる」通常指起床，「{目|め}が{覚|さ}める」只是醒來的那一刻。"
+              }
+            },
+            {
+              "ja": "{耳|みみ}が{痛|いた}い",
+              "meaning": { "en": "to hurt to hear, because it is true about you", "zhHant": "（忠告）刺耳、聽了心虛" },
+              "note": {
+                "en": "Literally \"the ears hurt\". Said when someone points out your own weak spot. It can also mean an earache.",
+                "zhHant": "字面是『耳朵痛』。別人說中自己的缺點時用。也可以單純指耳朵痛。"
+              }
+            },
+            {
+              "ja": "{目|め}がない",
+              "meaning": { "en": "to love something and be unable to resist it", "zhHant": "非常喜歡、毫無抵抗力" },
+              "note": {
+                "en": "Literally \"to have no eyes\". The thing you love takes に: {甘|あま}いものに{目|め}がない.",
+                "zhHant": "字面是『沒有眼睛』。喜歡的東西用「に」：「{甘|あま}いものに{目|め}がない」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{田中|たなか}さんは{顔|かお}が{広|ひろ}いので、いろいろな{人|ひと}を{紹介|しょうかい}してくれます。",
+              "en": "Mr Tanaka knows a lot of people, so he introduces me to all sorts of people.",
+              "zhHant": "田中先生人脈很廣，常常介紹各式各樣的人給我認識。"
+            },
+            { "ja": "{日本|にほん}の{料理|りょうり}はお{口|くち}に{合|あ}いますか。", "en": "Do you like Japanese food?", "zhHant": "日本料理合您的口味嗎？" },
+            {
+              "ja": "{息子|むすこ}が{有名|ゆうめい}な{大学|だいがく}に{入|はい}って、{私|わたし}も{鼻|はな}が{高|たか}いです。",
+              "en": "My son got into a famous university, and I'm very proud.",
+              "zhHant": "兒子考上了有名的大學，我也覺得很驕傲。"
+            },
+            {
+              "ja": "{友達|ともだち}が{約束|やくそく}を{忘|わす}れていて、{腹|はら}が{立|た}ちました。",
+              "en": "My friend had forgotten our plans, and it made me angry.",
+              "zhHant": "朋友把我們的約定忘了，讓我很火大。"
+            },
+            {
+              "ja": "{今朝|けさ}は5{時|じ}に{目|め}が{覚|さ}めてしまいました。",
+              "en": "This morning I woke up at five.",
+              "zhHant": "今天早上五點就醒了。"
+            },
+            {
+              "ja": "{早|はや}く{宿題|しゅくだい}をしなさいという{母|はは}の{言葉|ことば}は、{耳|みみ}が{痛|いた}いです。",
+              "en": "When Mum tells me to hurry up and do my homework, it hits home.",
+              "zhHant": "媽媽叫我快去寫作業，這句話讓我聽了很心虛。"
+            },
+            {
+              "ja": "{兄|あに}は{甘|あま}いものに{目|め}がありません。",
+              "en": "My older brother can't resist sweets.",
+              "zhHant": "我哥哥對甜食毫無抵抗力。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-idioms-04",
+          "ja": "{田中|たなか}さんは（　）ので、{困|こま}ったときはいつも{誰|だれ}かを{紹介|しょうかい}してくれます。",
+          "options": ["{鼻|はな}が{高|たか}い", "{耳|みみ}が{痛|いた}い", "{顔|かお}が{広|ひろ}い", "{目|め}がない"],
+          "answer": 2,
+          "translation": {
+            "en": "Mr Tanaka knows a lot of people, so whenever I'm in trouble he introduces me to someone.",
+            "zhHant": "田中先生人脈很廣，我遇到困難時，他總是會介紹人給我。"
+          },
+          "explain": {
+            "en": "{顔|かお}が{広|ひろ}い means knowing a lot of people, which is why he can always introduce someone. {鼻|はな}が{高|たか}い is being proud, {耳|みみ}が{痛|いた}い is hearing an uncomfortable truth, and {目|め}がない needs 〜に and means loving something.",
+            "zhHant": "「{顔|かお}が{広|ひろ}い」是人脈很廣，所以他總是能介紹人。「{鼻|はな}が{高|たか}い」是引以為傲，「{耳|みみ}が{痛|いた}い」是聽了心虛，「{目|め}がない」要接「〜に」，意思是非常喜歡某樣東西。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-05",
+          "ask": { "en": "You serve a Japanese guest some Taiwanese food. What do you say?", "zhHant": "你請日本客人吃台灣菜，這時要說什麼？" },
+          "options": [
+            "お{口|くち}が{広|ひろ}いといいのですが。",
+            "お{口|くち}に{合|あ}うといいのですが。",
+            "お{顔|かお}に{合|あ}うといいのですが。",
+            "お{目|め}がないといいのですが。"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "{口|くち}に{合|あ}う means \"to suit someone's taste\", and お{口|くち}に{合|あ}うといいのですが is a polite \"I hope you like it\". The other options mix up the body parts and mean nothing.",
+            "zhHant": "「{口|くち}に{合|あ}う」是『合口味』，「お{口|くち}に{合|あ}うといいのですが」是客氣地說『希望合您的口味』。其他選項把身體部位用錯了，意思不通。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-06",
+          "ja": "{妹|いもうと}は{甘|あま}いものに（　）ので、ケーキを{見|み}るとすぐ{買|か}ってしまいます。",
+          "options": ["{顔|かお}が{広|ひろ}い", "{耳|みみ}が{痛|いた}い", "{腹|はら}が{立|た}つ", "{目|め}がない"],
+          "answer": 3,
+          "translation": {
+            "en": "My younger sister can't resist sweets, so whenever she sees cake she buys it straight away.",
+            "zhHant": "我妹妹對甜食毫無抵抗力，一看到蛋糕就忍不住買下來。"
+          },
+          "explain": {
+            "en": "〜に{目|め}がない is to love something so much that you cannot resist it. The other phrases do not take 〜に in this way, and none of them explains buying cake.",
+            "zhHant": "「〜に{目|め}がない」是喜歡到無法抗拒。其他說法不能這樣接「〜に」，也無法說明為什麼一看到蛋糕就買。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-idioms",
+      "title": { "en": "Idioms with {手|て}", "zhHant": "含有「{手|て}」的慣用句" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{手|て}, the hand, often stands for work, help, or a person who can do a job. You can see it in {手伝|てつだ}う (to help), and even in {上手|じょうず} and {下手|へた}. The phrases below are common at work, at school and at home.",
+            "zhHant": "「{手|て}」（手）常常代表工作、幫忙，或是能做事的人。從「{手伝|てつだ}う」（幫忙），甚至「{上手|じょうず}」「{下手|へた}」都看得到它。下面這些說法在公司、學校和家裡都很常用。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{手|て}が{空|あ}く",
+              "meaning": { "en": "to be free for a while, to have nothing to do at the moment", "zhHant": "有空、手邊沒事" },
+              "note": {
+                "en": "Literally \"the hands become empty\". {手|て}が{空|あ}いたら、{手伝|てつだ}ってください: When you're free, please help me.",
+                "zhHant": "字面是『手空出來』。「{手|て}が{空|あ}いたら、{手伝|てつだ}ってください」：有空的話請來幫忙。"
+              }
+            },
+            {
+              "ja": "{手|て}が{足|た}りない",
+              "meaning": { "en": "to be short-handed, not to have enough people", "zhHant": "人手不足" },
+              "note": { "en": "Literally \"the hands are not enough\". Common in shops and restaurants.", "zhHant": "字面是『手不夠』。商店和餐廳常用。" }
+            },
+            {
+              "ja": "{手|て}を{貸|か}す",
+              "meaning": { "en": "to lend a hand, to help", "zhHant": "幫一把、幫忙" },
+              "note": {
+                "en": "Usually for quick, physical help: ちょっと{手|て}を{貸|か}してください.",
+                "zhHant": "多半用在臨時、需要出力的小忙：「ちょっと{手|て}を{貸|か}してください」。"
+              }
+            },
+            {
+              "ja": "{手|て}に{入|はい}る",
+              "meaning": { "en": "to come into your hands, to be obtained", "zhHant": "到手、弄到" },
+              "note": {
+                "en": "Often for things that are hard to get. The transitive {手|て}に{入|い}れる means \"to get hold of\". Mind the readings: {入|はい}る but {入|い}れる.",
+                "zhHant": "常用在不容易得到的東西。他動詞「{手|て}に{入|い}れる」是『弄到手』。注意讀音：「{入|はい}る」但「{入|い}れる」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{手|て}が{空|あ}いたら、この{荷物|にもつ}を{運|はこ}ぶのを{手伝|てつだ}ってくれませんか。",
+              "en": "When you have a moment, could you help me carry this luggage?",
+              "zhHant": "你有空的話，可以幫我搬這些行李嗎？"
+            },
+            {
+              "ja": "{年末|ねんまつ}は{店|みせ}が{忙|いそが}しくて、{手|て}が{足|た}りません。",
+              "en": "At the end of the year the shop gets busy, and we're short-handed.",
+              "zhHant": "年底店裡很忙，人手不足。"
+            },
+            {
+              "ja": "すみません、ちょっと{手|て}を{貸|か}してください。",
+              "en": "Excuse me, could you give me a hand?",
+              "zhHant": "不好意思，請幫我一下。"
+            },
+            {
+              "ja": "{人気|にんき}のコンサートのチケットが、やっと{手|て}に{入|はい}りました。",
+              "en": "I finally got hold of tickets for the popular concert.",
+              "zhHant": "熱門演唱會的票終於到手了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-idioms-07",
+          "ja": "{店|みせ}が{忙|いそが}しくて{手|て}が（　）ので、{手伝|てつだ}ってくれませんか。",
+          "options": ["{空|あ}いた", "{足|た}りない", "{広|ひろ}い", "{入|はい}った"],
+          "answer": 1,
+          "translation": {
+            "en": "The shop is so busy that we're short-handed. Could you help us?",
+            "zhHant": "店裡很忙，人手不足，可以來幫忙嗎？"
+          },
+          "explain": {
+            "en": "{手|て}が{足|た}りない means there are not enough people for the work, which is why the speaker asks for help. {手|て}が{空|あ}いた means being free, the opposite of busy, and the other two are not idioms with {手|て}.",
+            "zhHant": "「{手|て}が{足|た}りない」是做事的人不夠，所以說話者才請人幫忙。「{手|て}が{空|あ}いた」是有空，和忙碌相反；另外兩個不是含有「{手|て}」的慣用句。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-08",
+          "ask": {
+            "en": "A colleague says {今|いま}、{手|て}が{空|あ}いています。 What does she mean?",
+            "zhHant": "同事說「{今|いま}、{手|て}が{空|あ}いています。」她的意思是什麼？"
+          },
+          "options": [
+            { "en": "She is very busy.", "zhHant": "她非常忙。" },
+            { "en": "She has hurt her hand.", "zhHant": "她的手受傷了。" },
+            { "en": "She has lost her bag.", "zhHant": "她的包包不見了。" },
+            { "en": "She is free right now.", "zhHant": "她現在有空。" }
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "{手|て}が{空|あ}く means having nothing to do for the moment, so she can help. Very busy would be {忙|いそが}しい, or {手|て}が{足|た}りない for a whole team.",
+            "zhHant": "「{手|て}が{空|あ}く」是手邊暫時沒事，可以幫忙。很忙要說「{忙|いそが}しい」，整個團隊人手不夠則說「{手|て}が{足|た}りない」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "noun-verb-pairs",
+      "title": { "en": "More nouns that need a particular verb", "zhHant": "更多名詞和動詞的固定搭配" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you learned that the verb for an everyday action is often not the one you would guess. Here are more pairs you will need at N4. The literal meanings show why translating from Chinese or English leads you astray.",
+            "zhHant": "N5 學過日常動作的動詞常常和想像的不一樣。下面是 N4 會用到的更多組合。從字面意思就看得出，直接從中文或英文翻譯為什麼會出錯。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Literally", "zhHant": "字面意思" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{夢|ゆめ}を{見|み}る", { "en": "see a dream", "zhHant": "『看』夢" }, { "en": "to have a dream (Chinese \"does\" a dream)", "zhHant": "做夢" }],
+            ["{試験|しけん}を{受|う}ける", { "en": "receive an exam", "zhHant": "『接受』考試" }, { "en": "to take an exam", "zhHant": "參加考試、應考" }],
+            ["{電話|でんわ}に{出|で}る", { "en": "go out to the phone", "zhHant": "『出到』電話那裡" }, { "en": "to answer the phone", "zhHant": "接電話" }],
+            ["{授業|じゅぎょう}に{出|で}る", { "en": "go out to a class", "zhHant": "『出到』課堂" }, { "en": "to attend a class", "zhHant": "去上課、出席" }],
+            ["{約束|やくそく}を{守|まも}る", { "en": "protect a promise", "zhHant": "『保護』約定" }, { "en": "to keep a promise", "zhHant": "遵守約定" }],
+            ["{約束|やくそく}を{破|やぶ}る", { "en": "tear a promise", "zhHant": "『撕破』約定" }, { "en": "to break a promise", "zhHant": "違背約定、爽約" }],
+            [
+              "{迷惑|めいわく}をかける",
+              { "en": "hang trouble on someone", "zhHant": "把麻煩『掛』到別人身上" },
+              { "en": "to cause someone trouble", "zhHant": "給人添麻煩" }
+            ],
+            [
+              "{声|こえ}をかける",
+              { "en": "hang your voice on someone", "zhHant": "把聲音『掛』到別人身上" },
+              { "en": "to speak to someone, to call out to them", "zhHant": "向人搭話、打招呼" }
+            ],
+            ["お{湯|ゆ}を{沸|わ}かす", { "en": "make hot water boil", "zhHant": "讓熱水『沸騰』" }, { "en": "to boil water", "zhHant": "燒開水" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Notice the particles: you go out \"to\" the phone and \"to\" a class, with に. {迷惑|めいわく}をかける is very common in apologies: ご{迷惑|めいわく}をおかけしました (\"I'm sorry for the trouble I caused\").",
+            "zhHant": "注意助詞：接電話、去上課都用「に」。「{迷惑|めいわく}をかける」常用在道歉：「ご{迷惑|めいわく}をおかけしました」（給您添麻煩了）。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨夜|ゆうべ}、{怖|こわ}い{夢|ゆめ}を{見|み}ました。", "en": "I had a scary dream last night.", "zhHant": "我昨晚做了一個可怕的夢。" },
+            {
+              "ja": "{来月|らいげつ}、{日本語|にほんご}の{試験|しけん}を{受|う}けます。",
+              "en": "I'm taking a Japanese exam next month.",
+              "zhHant": "我下個月要參加日語考試。"
+            },
+            {
+              "ja": "{何度|なんど}も{電話|でんわ}しましたが、{誰|だれ}も{出|で}ませんでした。",
+              "en": "I called many times, but nobody answered.",
+              "zhHant": "我打了好幾次電話，都沒有人接。"
+            },
+            {
+              "ja": "{一度|いちど}した{約束|やくそく}は、{必|かなら}ず{守|まも}ります。",
+              "en": "Once I make a promise, I always keep it.",
+              "zhHant": "答應過的事，我一定會遵守。"
+            },
+            {
+              "ja": "{駅|えき}で{知|し}らない{人|ひと}に{声|こえ}をかけられました。",
+              "en": "A stranger spoke to me at the station.",
+              "zhHant": "在車站有陌生人跟我搭話。"
+            },
+            {
+              "ja": "お{湯|ゆ}を{沸|わ}かして、お{茶|ちゃ}をいれましょう。",
+              "en": "Let's boil some water and make tea.",
+              "zhHant": "我們燒開水來泡茶吧。",
+              "note": { "en": "お{茶|ちゃ}をいれる (\"make tea\") is another fixed pair.", "zhHant": "「お{茶|ちゃ}をいれる」（泡茶）也是固定搭配。" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-idioms-09",
+          "ja": "{昨夜|ゆうべ}、とても{楽|たの}しい{夢|ゆめ}を（　）。",
+          "options": ["しました", "{作|つく}りました", "{見|み}ました", "{聞|き}きました"],
+          "answer": 2,
+          "translation": { "en": "Last night I had a really happy dream.", "zhHant": "我昨晚做了一個很開心的夢。" },
+          "explain": {
+            "en": "In Japanese you \"see\" a dream: {夢|ゆめ}を{見|み}る. The Chinese \"do a dream\" might suggest する, but {夢|ゆめ}をする is not Japanese.",
+            "zhHant": "日語的『做夢』是『看夢』：「{夢|ゆめ}を{見|み}る」。照中文直譯成「する」是錯的，日語沒有「{夢|ゆめ}をする」的說法。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-10",
+          "ja": "すみません、{電話|でんわ}（　）{出|で}てくれませんか。",
+          "options": ["を", "に", "で", "が"],
+          "answer": 1,
+          "translation": { "en": "Excuse me, could you answer the phone?", "zhHant": "不好意思，可以幫我接一下電話嗎？" },
+          "explain": {
+            "en": "Answering the phone is {電話|でんわ}に{出|で}る, with に, literally \"go out to the phone\". {授業|じゅぎょう}に{出|で}る (attend a class) works the same way.",
+            "zhHant": "『接電話』是「{電話|でんわ}に{出|で}る」，用「に」，字面是『出到電話那裡』。「{授業|じゅぎょう}に{出|で}る」（去上課）也是一樣的用法。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-11",
+          "ja": "{来年|らいねん}の3{月|がつ}に、{大学|だいがく}の{入学|にゅうがく}{試験|しけん}を（　）つもりです。",
+          "options": ["{取|と}る", "{入|はい}る", "{見|み}る", "{受|う}ける"],
+          "answer": 3,
+          "translation": { "en": "I plan to take a university entrance exam next March.", "zhHant": "我打算明年三月參加大學入學考試。" },
+          "explain": {
+            "en": "Taking an exam is {試験|しけん}を{受|う}ける, literally \"receive an exam\". {取|と}る comes from the English \"take\" and does not work here, and {入|はい}る is for entering the university itself.",
+            "zhHant": "『參加考試』是「{試験|しけん}を{受|う}ける」，字面是『接受考試』。從英文的 take 翻成「{取|と}る」是錯的；「{入|はい}る」是進入大學本身。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "set-expressions",
+      "title": { "en": "Set phrases for everyday moments", "zhHant": "日常場合的固定說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some polite phrases are always said the same way, at the same moment. Most have no exact English or Chinese equivalent, so learn the situation together with the words. (お{待|ま}たせしました and {失礼|しつれい}します are on the Keigo page.)",
+            "zhHant": "有些客套話總是在固定的場合、用固定的說法。大部分在中文或英文裡沒有完全對應的說法，所以要連同使用的場合一起記。（「お{待|ま}たせしました」和「{失礼|しつれい}します」請看『敬語』頁面。）"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "お{大事|だいじ}に",
+              "meaning": { "en": "Take care of yourself; get well soon", "zhHant": "請保重（身體）" },
+              "note": {
+                "en": "Said to someone who is ill or hurt, as you part. Doctors and pharmacists say it too.",
+                "zhHant": "對生病或受傷的人道別時說。醫生和藥師也常說。"
+              }
+            },
+            {
+              "ja": "お{疲|つか}れさまです",
+              "meaning": { "en": "a greeting between people who work or study together", "zhHant": "辛苦了（同事、同學之間的招呼）" },
+              "note": {
+                "en": "It thanks people for their effort. When the work is over, say お{疲|つか}れさまでした.",
+                "zhHant": "用來慰勞對方的辛勞。工作結束時說「お{疲|つか}れさまでした」。"
+              }
+            },
+            {
+              "ja": "お{先|さき}に{失礼|しつれい}します",
+              "meaning": { "en": "Excuse me for leaving before you", "zhHant": "我先走了（先告辭了）" },
+              "note": {
+                "en": "Said when you leave work or a club while others stay. The usual reply is お{疲|つか}れさまでした.",
+                "zhHant": "比別人先離開公司或社團時說。對方通常回「お{疲|つか}れさまでした」。"
+              }
+            },
+            {
+              "ja": "お{邪魔|じゃま}します",
+              "meaning": { "en": "said as you go into someone's home", "zhHant": "打擾了（進別人家時說）" },
+              "note": {
+                "en": "Literally \"I will disturb you\". As you leave, say お{邪魔|じゃま}しました.",
+                "zhHant": "字面是『我要打擾了』。離開時說「お{邪魔|じゃま}しました」。"
+              }
+            },
+            {
+              "ja": "お{世話|せわ}になりました",
+              "meaning": { "en": "Thank you for everything you have done for me", "zhHant": "承蒙關照了" },
+              "note": {
+                "en": "Said when you leave a job, a school or a host family. お{世話|せわ}になっています is a greeting in business emails and phone calls.",
+                "zhHant": "離開公司、學校或寄宿家庭時說。「お{世話|せわ}になっています」則是商務郵件和電話裡的問候語。"
+              }
+            },
+            {
+              "ja": "おかげさまで",
+              "meaning": { "en": "Thanks to you (I'm fine)", "zhHant": "託您的福" },
+              "note": {
+                "en": "The usual reply to お{元気|げんき}ですか or to congratulations, even if the other person did nothing in particular.",
+                "zhHant": "回答「お{元気|げんき}ですか」或別人的祝賀時常用，就算對方其實沒幫上什麼忙也這樣說。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "林",
+              "ja": "{課長|かちょう}、お{先|さき}に{失礼|しつれい}します。",
+              "en": "I'll be going now, if you'll excuse me.",
+              "zhHant": "課長，我先走了。"
+            },
+            {
+              "speaker": "課長",
+              "ja": "お{疲|つか}れさまでした。{風邪|かぜ}はもう{大丈夫|だいじょうぶ}ですか。",
+              "en": "Thanks for your work today. Is your cold better now?",
+              "zhHant": "辛苦了。感冒已經好了嗎？"
+            },
+            {
+              "speaker": "林",
+              "ja": "はい、おかげさまで、だいぶよくなりました。",
+              "en": "Yes, thank you, it's much better.",
+              "zhHant": "是的，託您的福，好多了。"
+            },
+            {
+              "speaker": "課長",
+              "ja": "それはよかった。じゃ、お{大事|だいじ}に。",
+              "en": "Good to hear. Well, take care of yourself.",
+              "zhHant": "那就好。那麼，請多保重。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-idioms-12",
+          "ask": {
+            "en": "A classmate has a cold and is going home early. What do you say as they leave?",
+            "zhHant": "同學感冒了，要提早回家。他離開時你要說什麼？"
+          },
+          "options": ["お{邪魔|じゃま}します。", "おかげさまで。", "お{大事|だいじ}に。", "お{世話|せわ}になりました。"],
+          "answer": 2,
+          "explain": {
+            "en": "お{大事|だいじ}に is what you say to someone who is ill. お{邪魔|じゃま}します is for entering a home, おかげさまで answers a question about your own health, and お{世話|せわ}になりました thanks people when you leave a place for good.",
+            "zhHant": "對生病的人要說「お{大事|だいじ}に」。「お{邪魔|じゃま}します」是進別人家時說的，「おかげさまで」是回答別人關心自己的近況，「お{世話|せわ}になりました」是要離開某個地方時感謝對方的照顧。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-13",
+          "ask": {
+            "en": "You arrive at a friend's flat, and your friend says どうぞ、{入|はい}ってください。 What do you say as you go in?",
+            "zhHant": "你到朋友家，朋友說「どうぞ、{入|はい}ってください。」你進門時要說什麼？"
+          },
+          "options": ["お{疲|つか}れさまでした。", "お{邪魔|じゃま}します。", "お{大事|だいじ}に。", "お{先|さき}に{失礼|しつれい}します。"],
+          "answer": 1,
+          "explain": {
+            "en": "お{邪魔|じゃま}します (\"I will disturb you\") is said as you enter someone's home. お{先|さき}に{失礼|しつれい}します is for leaving before others, お{疲|つか}れさまでした is said at the end of work, and お{大事|だいじ}に is for someone who is ill.",
+            "zhHant": "進別人家時說「お{邪魔|じゃま}します」（打擾了）。「お{先|さき}に{失礼|しつれい}します」是比別人先離開時說的，「お{疲|つか}れさまでした」是工作結束時說的，「お{大事|だいじ}に」是對生病的人說的。"
+          }
+        },
+        {
+          "id": "n4-q-idioms-14",
+          "ask": {
+            "en": "Someone you have not seen for a while asks お{元気|げんき}ですか。 Fill in the polite answer.",
+            "zhHant": "好久不見的人問你「お{元気|げんき}ですか。」請完成禮貌的回答。"
+          },
+          "ja": "はい、（　）{元気|げんき}です。",
+          "options": ["おかげさまで", "お{大事|だいじ}に", "お{邪魔|じゃま}して", "お{先|さき}に"],
+          "answer": 0,
+          "translation": { "en": "Yes, I'm well, thank you.", "zhHant": "是的，託您的福，我很好。" },
+          "explain": {
+            "en": "おかげさまで (\"thanks to you\") is the standard polite start to an answer about your health or your news. The other phrases belong to other situations and do not fit before {元気|げんき}です.",
+            "zhHant": "「おかげさまで」（託您的福）是回答自己近況時標準的客氣開頭。其他說法都是用在別的場合，不能放在「{元気|げんき}です」前面。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+[
+  {
+    "id": "n4-v-0601",
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "en": [
+      "to be helpful",
+      "to be useful"
+    ],
+    "hint": "to be helpful, to be useful"
+  },
+  {
+    "id": "n4-v-0602",
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "soon",
+      "shortly",
+      "before long"
+    ],
+    "hint": "very soon; in a few moments; days"
+  },
+  {
+    "id": "n4-v-0603",
+    "word": "真中",
+    "reading": "まんなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "middle",
+      "centre",
+      "center"
+    ],
+    "hint": "middle, center"
+  },
+  {
+    "id": "n4-v-0604",
+    "word": "戻る",
+    "reading": "もどる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to return",
+      "to go back",
+      "to go back to a previous state",
+      "to return to normal"
+    ],
+    "hint": "to return (v.i.); to come back"
+  },
+  {
+    "id": "n4-v-0605",
+    "word": "研究",
+    "reading": "けんきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "research",
+      "study",
+      "investigation"
+    ],
+    "hint": "study, research, investigation"
+  },
+  {
+    "id": "n4-v-0606",
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cake"
+    ],
+    "hint": "cake"
+  },
+  {
+    "id": "n4-v-0607",
+    "word": "草",
+    "reading": "くさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grass",
+      "weed",
+      "herb"
+    ],
+    "hint": "grass"
+  },
+  {
+    "id": "n4-v-0608",
+    "word": "込む",
+    "reading": "こむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be crowded",
+      "to be packed",
+      "to be congested"
+    ],
+    "hint": "to be crowded"
+  },
+  {
+    "id": "n4-v-0609",
+    "word": "この頃",
+    "reading": "このごろ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "these days",
+      "nowadays",
+      "now"
+    ],
+    "hint": "these days, nowadays"
+  },
+  {
+    "id": "n4-v-0610",
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to visit",
+      "to call on",
+      "to pay a visit to"
+    ],
+    "hint": "to visit"
+  },
+  {
+    "id": "n4-v-0611",
+    "word": "下げる",
+    "reading": "さげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to hang",
+      "to suspend",
+      "to wear (e.g. decoration)",
+      "to lower"
+    ],
+    "hint": "to lower (v.t.); to hang"
+  },
+  {
+    "id": "n4-v-0612",
+    "word": "花見",
+    "reading": "はなみ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "cherry blossom viewing",
+      "flower viewing"
+    ],
+    "hint": "cherry-blossom viewing"
+  },
+  {
+    "id": "n4-v-0613",
+    "word": "途中",
+    "reading": "とちゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "on the way",
+      "en route",
+      "in the middle of",
+      "midway"
+    ],
+    "hint": "on the way, midway"
+  },
+  {
+    "id": "n4-v-0614",
+    "word": "入院",
+    "reading": "にゅういんする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "hospitalization",
+      "hospitalisation"
+    ],
+    "hint": "hospitalization"
+  },
+  {
+    "id": "n4-v-0615",
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to transfer (trains)",
+      "to change (bus, train)"
+    ],
+    "hint": "to transfer (trains), to change (bus, train, etc.)"
+  },
+  {
+    "id": "n4-v-0616",
+    "word": "別れる",
+    "reading": "わかれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to part (usu. of people)",
+      "to part from",
+      "to part with",
+      "to separate (of a couple)"
+    ],
+    "hint": "to part from, to separate"
+  },
+  {
+    "id": "n4-v-0617",
+    "word": "〜町",
+    "reading": "ちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "town",
+      "block",
+      "neighbourhood"
+    ],
+    "hint": "the town of ~"
+  },
+  {
+    "id": "n4-v-0618",
+    "word": "安全",
+    "reading": "あんぜん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "safety",
+      "security"
+    ],
+    "hint": "safety, security"
+  },
+  {
+    "id": "n4-v-0619",
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(female) nurse"
+    ],
+    "hint": "(female) nurse"
+  },
+  {
+    "id": "n4-v-0620",
+    "word": "見物",
+    "reading": "けんぶつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sightseeing",
+      "watching",
+      "viewing"
+    ],
+    "hint": "sightseeing"
+  },
+  {
+    "id": "n4-v-0621",
+    "word": "相談",
+    "reading": "そうだんする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "consultation",
+      "discussion",
+      "discussing"
+    ],
+    "hint": "consultation"
+  },
+  {
+    "id": "n4-v-0622",
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gas station",
+      "petrol station",
+      "filling station"
+    ],
+    "hint": "gas station, service station"
+  },
+  {
+    "id": "n4-v-0623",
+    "word": "テニス",
+    "reading": "テニス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tennis"
+    ],
+    "hint": "tennis"
+  },
+  {
+    "id": "n4-v-0624",
+    "word": "眠る",
+    "reading": "ねむる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to sleep",
+      "to die",
+      "to rest (in peace)"
+    ],
+    "hint": "to sleep"
+  },
+  {
+    "id": "n4-v-0625",
+    "word": "上がる",
+    "reading": "あがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to rise",
+      "to go up",
+      "to come up"
+    ],
+    "hint": "to rise, to go up"
+  },
+  {
+    "id": "n4-v-0626",
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "translation"
+    ],
+    "hint": "translation"
+  },
+  {
+    "id": "n4-v-0627",
+    "word": "食事",
+    "reading": "しょくじする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "meal (e.g. lunch, dinner)"
+    ],
+    "hint": "meal"
+  },
+  {
+    "id": "n4-v-0628",
+    "word": "おかげ",
+    "reading": "おかげ",
+    "alt": [
+      "お陰"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grace (of God)",
+      "benevolence (of Buddha)",
+      "blessing"
+    ],
+    "hint": "thanks or owing to"
+  },
+  {
+    "id": "n4-v-0629",
+    "word": "娘",
+    "reading": "むすめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "daughter"
+    ],
+    "hint": "daughter (humble)"
+  },
+  {
+    "id": "n4-v-0630",
+    "word": "湯",
+    "reading": "ゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hot water"
+    ],
+    "hint": "hot water"
+  },
+  {
+    "id": "n4-v-0631",
+    "word": "競争",
+    "reading": "きょうそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "competition",
+      "contest",
+      "rivalry"
+    ],
+    "hint": "competition, contest"
+  },
+  {
+    "id": "n4-v-0632",
+    "word": "会議",
+    "reading": "かいぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "meeting",
+      "conference",
+      "session"
+    ],
+    "hint": "business meeting; conference"
+  },
+  {
+    "id": "n4-v-0633",
+    "word": "湖",
+    "reading": "みずうみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lake"
+    ],
+    "hint": "lake"
+  },
+  {
+    "id": "n4-v-0634",
+    "word": "集まる",
+    "reading": "あつまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to gather",
+      "to collect",
+      "to assemble"
+    ],
+    "hint": "to gather (v.i.), to collect"
+  },
+  {
+    "id": "n4-v-0635",
+    "word": "〜にくい",
+    "reading": "にくい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "difficult to ...",
+      "hard to ..."
+    ],
+    "hint": "difficult to do ~"
+  },
+  {
+    "id": "n4-v-0636",
+    "word": "生活",
+    "reading": "せいかつする",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "life",
+      "living"
+    ],
+    "hint": "living, life; to live"
+  },
+  {
+    "id": "n4-v-0637",
+    "word": "糸",
+    "reading": "いと",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "thread",
+      "yarn",
+      "string"
+    ],
+    "hint": "thread"
+  },
+  {
+    "id": "n4-v-0638",
+    "word": "関係",
+    "reading": "かんけい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "relation",
+      "relationship",
+      "connection"
+    ],
+    "hint": "relation(ship), connection"
+  },
+  {
+    "id": "n4-v-0639",
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "piano (instrument)"
+    ],
+    "hint": "piano"
+  },
+  {
+    "id": "n4-v-0640",
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "program (e.g. TV)",
+      "programme"
+    ],
+    "hint": "broadcast program"
+  },
+  {
+    "id": "n4-v-0641",
+    "word": "急",
+    "reading": "きゅう",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "sudden",
+      "abrupt",
+      "unexpected",
+      "urgent"
+    ],
+    "hint": "urgent, sudden; steep"
+  },
+  {
+    "id": "n4-v-0642",
+    "word": "棚",
+    "reading": "たな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shelf",
+      "ledge",
+      "rack"
+    ],
+    "hint": "shelves, rack"
+  },
+  {
+    "id": "n4-v-0643",
+    "word": "木綿",
+    "reading": "もめん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cotton (material)"
+    ],
+    "hint": "cotton"
+  },
+  {
+    "id": "n4-v-0644",
+    "word": "輸出",
+    "reading": "ゆしゅつする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "export",
+      "exportation"
+    ],
+    "hint": "export"
+  },
+  {
+    "id": "n4-v-0645",
+    "word": "タイプ",
+    "reading": "タイプ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "type",
+      "kind",
+      "sort"
+    ],
+    "hint": "type, style"
+  },
+  {
+    "id": "n4-v-0646",
+    "word": "すり",
+    "reading": "すり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pickpocket"
+    ],
+    "hint": "pickpocket"
+  },
+  {
+    "id": "n4-v-0647",
+    "word": "嬉しい",
+    "reading": "うれしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "happy",
+      "glad",
+      "pleased"
+    ],
+    "hint": "to be happy; to be glad"
+  },
+  {
+    "id": "n4-v-0648",
+    "word": "アルコール",
+    "reading": "アルコール",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "alcohol",
+      "alcoholic drink"
+    ],
+    "hint": "alcohol"
+  },
+  {
+    "id": "n4-v-0649",
+    "word": "ソフト",
+    "reading": "ソフト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soft hat",
+      "felt hat"
+    ],
+    "hint": "soft; soft hat; software"
+  },
+  {
+    "id": "n4-v-0650",
+    "word": "神社",
+    "reading": "じんじゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Shinto shrine"
+    ],
+    "hint": "Shinto shrine"
+  },
+  {
+    "id": "n4-v-0651",
+    "word": "だいぶ",
+    "reading": "だいぶ",
+    "alt": [
+      "大分"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "considerably",
+      "greatly",
+      "a lot"
+    ],
+    "hint": "fairly well, to a large extent, considerably, pretty much"
+  },
+  {
+    "id": "n4-v-0652",
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "enjoyment",
+      "pleasure",
+      "amusement"
+    ],
+    "hint": "pleasure, joy"
+  },
+  {
+    "id": "n4-v-0653",
+    "word": "趣味",
+    "reading": "しゅみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hobby",
+      "pastime"
+    ],
+    "hint": "hobby; pastime"
+  },
+  {
+    "id": "n4-v-0654",
+    "word": "電報",
+    "reading": "でんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "telegram"
+    ],
+    "hint": "telegram"
+  },
+  {
+    "id": "n4-v-0655",
+    "word": "家内",
+    "reading": "かない",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(my) wife"
+    ],
+    "hint": "(one's own) wife"
+  },
+  {
+    "id": "n4-v-0656",
+    "word": "指",
+    "reading": "ゆび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "finger",
+      "toe",
+      "digit"
+    ],
+    "hint": "finger"
+  },
+  {
+    "id": "n4-v-0657",
+    "word": "これから",
+    "reading": "これから",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "from now on",
+      "after this",
+      "in the future"
+    ],
+    "hint": "from now on, after this"
+  },
+  {
+    "id": "n4-v-0658",
+    "word": "たまに",
+    "reading": "たまに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "occasionally",
+      "once in a while",
+      "now and then"
+    ],
+    "hint": "occasionally"
+  },
+  {
+    "id": "n4-v-0659",
+    "word": "社会",
+    "reading": "しゃかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "society",
+      "public",
+      "community"
+    ],
+    "hint": "society"
+  }
+]
