@@ -1,93 +1,6 @@
 [
   {
     "id": "n1-v-2521",
-    "word": "避ける",
-    "reading": "よける",
-    "pos": [
-      "v1",
-      "vi",
-      "vt"
-    ],
-    "en": [
-      "to avoid (physical contact with)",
-      "to ward off",
-      "to avert"
-    ],
-    "hint": "to avoid (physical contact with; to ward off, to avert"
-  },
-  {
-    "id": "n1-v-2522",
-    "word": "予言",
-    "reading": "よげん",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "prediction",
-      "prophecy",
-      "prognostication"
-    ],
-    "hint": "prediction, promise, prognostication"
-  },
-  {
-    "id": "n1-v-2523",
-    "word": "横綱",
-    "reading": "よこづな",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "yokozuna (highest rank in sumo)",
-      "grand champion"
-    ],
-    "hint": "sumo grand champion"
-  },
-  {
-    "id": "n1-v-2524",
-    "word": "汚れ",
-    "reading": "よごれ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "dirt",
-      "filth",
-      "stain"
-    ],
-    "hint": "dirt, filth"
-  },
-  {
-    "id": "n1-v-2525",
-    "word": "よし",
-    "reading": "よし",
-    "pos": [
-      "int"
-    ],
-    "en": [
-      "alright",
-      "all right",
-      "right on"
-    ],
-    "hint": "all right!"
-  },
-  {
-    "id": "n1-v-2526",
-    "word": "良し",
-    "reading": "よし",
-    "pos": [
-      "exp"
-    ],
-    "en": [
-      "good",
-      "excellent",
-      "fine"
-    ],
-    "hint": "all right!"
-  },
-  {
-    "id": "n1-v-2527",
     "word": "善し悪し",
     "reading": "よしあし",
     "pos": [
@@ -101,7 +14,7 @@
     "hint": "good or bad, merits or demerits, quality"
   },
   {
-    "id": "n1-v-2528",
+    "id": "n1-v-2522",
     "word": "余所見",
     "reading": "よそみ",
     "pos": [
@@ -116,7 +29,7 @@
     "hint": "looking away, looking aside"
   },
   {
-    "id": "n1-v-2529",
+    "id": "n1-v-2523",
     "word": "余地",
     "reading": "よち",
     "pos": [
@@ -130,7 +43,7 @@
     "hint": "place, room, margin"
   },
   {
-    "id": "n1-v-2530",
+    "id": "n1-v-2524",
     "word": "よって",
     "reading": "よって",
     "pos": [
@@ -144,7 +57,7 @@
     "hint": "therefore, consequently"
   },
   {
-    "id": "n1-v-2531",
+    "id": "n1-v-2525",
     "word": "与党",
     "reading": "よとう",
     "pos": [
@@ -158,7 +71,7 @@
     "hint": "government party, (ruling) party in power, government"
   },
   {
-    "id": "n1-v-2532",
+    "id": "n1-v-2526",
     "word": "呼び止める",
     "reading": "よびとめる",
     "pos": [
@@ -173,7 +86,7 @@
     "hint": "to flag down"
   },
   {
-    "id": "n1-v-2533",
+    "id": "n1-v-2527",
     "word": "夜更し",
     "reading": "よふかし",
     "pos": [
@@ -189,7 +102,7 @@
     "hint": "staying up late, keeping late hours"
   },
   {
-    "id": "n1-v-2534",
+    "id": "n1-v-2528",
     "word": "夜更け",
     "reading": "よふけ",
     "pos": [
@@ -202,7 +115,7 @@
     "hint": "late at night"
   },
   {
-    "id": "n1-v-2535",
+    "id": "n1-v-2529",
     "word": "よほど",
     "reading": "よほど",
     "alt": [
@@ -221,7 +134,7 @@
     "hint": "very, much, to a large extent, quite"
   },
   {
-    "id": "n1-v-2536",
+    "id": "n1-v-2530",
     "word": "読み上げる",
     "reading": "よみあげる",
     "pos": [
@@ -236,7 +149,7 @@
     "hint": "to read out loud (and clearly), to call a roll"
   },
   {
-    "id": "n1-v-2537",
+    "id": "n1-v-2531",
     "word": "〜寄り",
     "reading": "より",
     "pos": [
@@ -249,7 +162,7 @@
     "hint": "near to ~ (e.g., North by East)"
   },
   {
-    "id": "n1-v-2538",
+    "id": "n1-v-2532",
     "word": "寄り掛かる",
     "reading": "よりかかる",
     "pos": [
@@ -264,7 +177,7 @@
     "hint": "to lean against, to recline on, to lean on, to rely on"
   },
   {
-    "id": "n1-v-2539",
+    "id": "n1-v-2533",
     "word": "世論",
     "reading": "よろん",
     "pos": [
@@ -278,7 +191,7 @@
     "hint": "public opinion"
   },
   {
-    "id": "n1-v-2540",
+    "id": "n1-v-2534",
     "word": "弱る",
     "reading": "よわる",
     "pos": [
@@ -293,7 +206,7 @@
     "hint": "to weaken, to be troubled, to be emaciated"
   },
   {
-    "id": "n1-v-2541",
+    "id": "n1-v-2535",
     "word": "来場",
     "reading": "らいじょう",
     "pos": [
@@ -307,7 +220,7 @@
     "hint": "attendance"
   },
   {
-    "id": "n1-v-2542",
+    "id": "n1-v-2536",
     "word": "ライス",
     "reading": "ライス",
     "pos": [
@@ -319,7 +232,7 @@
     "hint": "rice"
   },
   {
-    "id": "n1-v-2543",
+    "id": "n1-v-2537",
     "word": "酪農",
     "reading": "らくのう",
     "pos": [
@@ -331,7 +244,7 @@
     "hint": "dairy farming"
   },
   {
-    "id": "n1-v-2544",
+    "id": "n1-v-2538",
     "word": "落下",
     "reading": "らっか",
     "pos": [
@@ -347,7 +260,7 @@
     "hint": "fall, drop, come down"
   },
   {
-    "id": "n1-v-2545",
+    "id": "n1-v-2539",
     "word": "楽観",
     "reading": "らっかん",
     "pos": [
@@ -362,7 +275,7 @@
     "hint": "optimism"
   },
   {
-    "id": "n1-v-2546",
+    "id": "n1-v-2540",
     "word": "ランプ",
     "reading": "ランプ",
     "pos": [
@@ -375,7 +288,7 @@
     "hint": "lamp; ramp"
   },
   {
-    "id": "n1-v-2547",
+    "id": "n1-v-2541",
     "word": "濫用",
     "reading": "らんよう",
     "pos": [
@@ -391,7 +304,7 @@
     "hint": "abuse, misuse, using to excess"
   },
   {
-    "id": "n1-v-2548",
+    "id": "n1-v-2542",
     "word": "リード",
     "reading": "リード",
     "pos": [
@@ -408,7 +321,7 @@
     "hint": "lead; reed"
   },
   {
-    "id": "n1-v-2549",
+    "id": "n1-v-2543",
     "word": "理屈",
     "reading": "りくつ",
     "pos": [
@@ -422,7 +335,7 @@
     "hint": "theory, reason"
   },
   {
-    "id": "n1-v-2550",
+    "id": "n1-v-2544",
     "word": "利子",
     "reading": "りし",
     "pos": [
@@ -434,7 +347,7 @@
     "hint": "interest (bank)"
   },
   {
-    "id": "n1-v-2551",
+    "id": "n1-v-2545",
     "word": "利潤",
     "reading": "りじゅん",
     "pos": [
@@ -447,7 +360,7 @@
     "hint": "profit, returns"
   },
   {
-    "id": "n1-v-2552",
+    "id": "n1-v-2546",
     "word": "理性",
     "reading": "りせい",
     "pos": [
@@ -461,7 +374,7 @@
     "hint": "reason, sense"
   },
   {
-    "id": "n1-v-2553",
+    "id": "n1-v-2547",
     "word": "利息",
     "reading": "りそく",
     "pos": [
@@ -473,7 +386,7 @@
     "hint": "interest (bank)"
   },
   {
-    "id": "n1-v-2554",
+    "id": "n1-v-2548",
     "word": "立体",
     "reading": "りったい",
     "pos": [
@@ -487,7 +400,7 @@
     "hint": "solid body"
   },
   {
-    "id": "n1-v-2555",
+    "id": "n1-v-2549",
     "word": "立方",
     "reading": "りっぽう",
     "pos": [
@@ -500,7 +413,7 @@
     "hint": "cube"
   },
   {
-    "id": "n1-v-2556",
+    "id": "n1-v-2550",
     "word": "立法",
     "reading": "りっぽう",
     "pos": [
@@ -516,7 +429,7 @@
     "hint": "legislation, lawmaking"
   },
   {
-    "id": "n1-v-2557",
+    "id": "n1-v-2551",
     "word": "利点",
     "reading": "りてん",
     "pos": [
@@ -530,7 +443,7 @@
     "hint": "advantage, point in favor"
   },
   {
-    "id": "n1-v-2558",
+    "id": "n1-v-2552",
     "word": "略奪",
     "reading": "りゃくだつ",
     "pos": [
@@ -546,7 +459,7 @@
     "hint": "pillage, looting, robbery"
   },
   {
-    "id": "n1-v-2559",
+    "id": "n1-v-2553",
     "word": "略語",
     "reading": "りゃくご",
     "pos": [
@@ -559,7 +472,7 @@
     "hint": "abbreviation, acronym"
   },
   {
-    "id": "n1-v-2560",
+    "id": "n1-v-2554",
     "word": "流通",
     "reading": "りゅうつう",
     "pos": [
@@ -574,7 +487,7 @@
     "hint": "circulation of money or goods, distribution"
   },
   {
-    "id": "n1-v-2561",
+    "id": "n1-v-2555",
     "word": "領域",
     "reading": "りょういき",
     "pos": [
@@ -589,7 +502,7 @@
     "hint": "area, territory, region"
   },
   {
-    "id": "n1-v-2562",
+    "id": "n1-v-2556",
     "word": "了解",
     "reading": "りょうかい",
     "pos": [
@@ -605,7 +518,7 @@
     "hint": "comprehension, consent, understanding"
   },
   {
-    "id": "n1-v-2563",
+    "id": "n1-v-2557",
     "word": "領海",
     "reading": "りょうかい",
     "pos": [
@@ -617,7 +530,7 @@
     "hint": "territorial waters"
   },
   {
-    "id": "n1-v-2564",
+    "id": "n1-v-2558",
     "word": "両極",
     "reading": "りょうきょく",
     "pos": [
@@ -629,7 +542,7 @@
     "hint": "both extremities, north and south poles"
   },
   {
-    "id": "n1-v-2565",
+    "id": "n1-v-2559",
     "word": "良好",
     "reading": "りょうこう",
     "pos": [
@@ -644,7 +557,7 @@
     "hint": "favorable, satisfactory"
   },
   {
-    "id": "n1-v-2566",
+    "id": "n1-v-2560",
     "word": "良識",
     "reading": "りょうしき",
     "pos": [
@@ -656,7 +569,7 @@
     "hint": "good sense"
   },
   {
-    "id": "n1-v-2567",
+    "id": "n1-v-2561",
     "word": "良質",
     "reading": "りょうしつ",
     "pos": [
@@ -672,7 +585,7 @@
     "hint": "good quality, superior quality"
   },
   {
-    "id": "n1-v-2568",
+    "id": "n1-v-2562",
     "word": "了承",
     "reading": "りょうしょう",
     "pos": [
@@ -688,7 +601,7 @@
     "hint": "acknowledgment, understanding"
   },
   {
-    "id": "n1-v-2569",
+    "id": "n1-v-2563",
     "word": "良心",
     "reading": "りょうしん",
     "pos": [
@@ -700,7 +613,7 @@
     "hint": "conscience"
   },
   {
-    "id": "n1-v-2570",
+    "id": "n1-v-2564",
     "word": "領地",
     "reading": "りょうち",
     "pos": [
@@ -715,7 +628,7 @@
     "hint": "territory"
   },
   {
-    "id": "n1-v-2571",
+    "id": "n1-v-2565",
     "word": "領土",
     "reading": "りょうど",
     "pos": [
@@ -729,7 +642,7 @@
     "hint": "territory, possession"
   },
   {
-    "id": "n1-v-2572",
+    "id": "n1-v-2566",
     "word": "両立",
     "reading": "りょうりつ",
     "pos": [
@@ -745,7 +658,7 @@
     "hint": "compatibility, coexistence, standing together"
   },
   {
-    "id": "n1-v-2573",
+    "id": "n1-v-2567",
     "word": "旅客",
     "reading": "りょかく",
     "pos": [
@@ -757,7 +670,7 @@
     "hint": "passenger"
   },
   {
-    "id": "n1-v-2574",
+    "id": "n1-v-2568",
     "word": "旅券",
     "reading": "りょけん",
     "pos": [
@@ -769,7 +682,7 @@
     "hint": "passport"
   },
   {
-    "id": "n1-v-2575",
+    "id": "n1-v-2569",
     "word": "履歴",
     "reading": "りれき",
     "pos": [
@@ -783,7 +696,7 @@
     "hint": "personal history, background, log"
   },
   {
-    "id": "n1-v-2576",
+    "id": "n1-v-2570",
     "word": "理論",
     "reading": "りろん",
     "pos": [
@@ -795,7 +708,7 @@
     "hint": "theory"
   },
   {
-    "id": "n1-v-2577",
+    "id": "n1-v-2571",
     "word": "林業",
     "reading": "りんぎょう",
     "pos": [
@@ -807,7 +720,7 @@
     "hint": "forestry"
   },
   {
-    "id": "n1-v-2578",
+    "id": "n1-v-2572",
     "word": "類",
     "reading": "るい",
     "pos": [
@@ -822,7 +735,7 @@
     "hint": "kind, class, family"
   },
   {
-    "id": "n1-v-2579",
+    "id": "n1-v-2573",
     "word": "類推",
     "reading": "るいすい",
     "pos": [
@@ -836,7 +749,7 @@
     "hint": "analogy"
   },
   {
-    "id": "n1-v-2580",
+    "id": "n1-v-2574",
     "word": "類似",
     "reading": "るいじ",
     "pos": [
@@ -851,5 +764,91 @@
       "likeness"
     ],
     "hint": "analogous"
+  },
+  {
+    "id": "n1-v-2575",
+    "word": "ルーズ",
+    "reading": "ルーズ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "loose-fitting",
+      "relaxed-fit",
+      "baggy"
+    ],
+    "hint": "loose"
+  },
+  {
+    "id": "n1-v-2576",
+    "word": "冷酷",
+    "reading": "れいこく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cruelty",
+      "coldheartedness",
+      "relentless"
+    ],
+    "hint": "cruelty, coldheartedness, ruthless"
+  },
+  {
+    "id": "n1-v-2577",
+    "word": "冷蔵",
+    "reading": "れいぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cold storage",
+      "refrigeration"
+    ],
+    "hint": "refrigeration"
+  },
+  {
+    "id": "n1-v-2578",
+    "word": "冷淡",
+    "reading": "れいたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cool",
+      "indifferent",
+      "apathetic"
+    ],
+    "hint": "coolness, indifference"
+  },
+  {
+    "id": "n1-v-2579",
+    "word": "レース",
+    "reading": "レース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "race"
+    ],
+    "hint": "race; lace"
+  },
+  {
+    "id": "n1-v-2580",
+    "word": "レギュラー",
+    "reading": "レギュラー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "regular",
+      "standard",
+      "regular player (on a team)",
+      "regular guest (on a TV show)"
+    ],
+    "hint": "regular"
   }
 ]

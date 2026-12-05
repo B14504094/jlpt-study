@@ -813,6 +813,9 @@
     "id": "n1-v-0897",
     "word": "肝心",
     "reading": "かんじん",
+    "alt": [
+      "肝腎"
+    ],
     "pos": [
       "n",
       "adj-na",
@@ -827,22 +830,6 @@
   },
   {
     "id": "n1-v-0898",
-    "word": "肝腎",
-    "reading": "かんじん",
-    "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "essential",
-      "important",
-      "crucial"
-    ],
-    "hint": "essential, fundamental, crucial"
-  },
-  {
-    "id": "n1-v-0899",
     "word": "関税",
     "reading": "かんぜい",
     "pos": [
@@ -856,7 +843,7 @@
     "hint": "customs, duty, tariff"
   },
   {
-    "id": "n1-v-0900",
+    "id": "n1-v-0899",
     "word": "岩石",
     "reading": "がんせき",
     "pos": [
@@ -866,5 +853,21 @@
       "rock"
     ],
     "hint": "rock"
+  },
+  {
+    "id": "n1-v-0900",
+    "word": "感染",
+    "reading": "かんせん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "infection",
+      "contagion",
+      "becoming infected"
+    ],
+    "hint": "infection, contagion"
   }
 ]

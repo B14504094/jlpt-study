@@ -1,441 +1,6 @@
 [
   {
     "id": "n2-v-1501",
-    "word": "へそ",
-    "reading": "へそ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "navel",
-      "belly button"
-    ],
-    "hint": "navel, belly-button"
-  },
-  {
-    "id": "n2-v-1502",
-    "word": "隔てる",
-    "reading": "へだてる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to separate (by distance, time, etc.)",
-      "to isolate",
-      "to partition"
-    ],
-    "hint": "to be shut out"
-  },
-  {
-    "id": "n2-v-1503",
-    "word": "別荘",
-    "reading": "べっそう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "holiday house",
-      "vacation home",
-      "villa"
-    ],
-    "hint": "villa; vacation home; summer cottage"
-  },
-  {
-    "id": "n2-v-1504",
-    "word": "別々",
-    "reading": "べつべつ",
-    "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "separate",
-      "respective",
-      "different"
-    ],
-    "hint": "separately, individually"
-  },
-  {
-    "id": "n2-v-1505",
-    "word": "ベテラン",
-    "reading": "ベテラン",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "veteran (in a particular field)",
-      "person with a lot of experience",
-      "old hand"
-    ],
-    "hint": "veteran"
-  },
-  {
-    "id": "n2-v-1506",
-    "word": "ヘリコプター",
-    "reading": "ヘリコプター",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "helicopter"
-    ],
-    "hint": "helicopter"
-  },
-  {
-    "id": "n2-v-1507",
-    "word": "編集",
-    "reading": "へんしゅう",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "editing (a book, article, etc.)",
-      "compilation",
-      "cutting (e.g. a video)"
-    ],
-    "hint": "editing, compilation, editorial (e.g., committee)"
-  },
-  {
-    "id": "n2-v-1508",
-    "word": "便所",
-    "reading": "べんじょ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "toilet",
-      "lavatory",
-      "water closet"
-    ],
-    "hint": "toilet, lavatory"
-  },
-  {
-    "id": "n2-v-1509",
-    "word": "ペンチ",
-    "reading": "ペンチ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "cutting pliers",
-      "lineman's pliers",
-      "combination pliers"
-    ],
-    "hint": "pliers (lit: pinchers)"
-  },
-  {
-    "id": "n2-v-1510",
-    "word": "ボーナス",
-    "reading": "ボーナス",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "bonus payment (to an employee)",
-      "bonus (e.g. points)",
-      "extra"
-    ],
-    "hint": "bonus"
-  },
-  {
-    "id": "n2-v-1511",
-    "word": "防〜",
-    "reading": "ぼう",
-    "pos": [
-      "n",
-      "pref"
-    ],
-    "en": [
-      "certain",
-      "one"
-    ],
-    "hint": "~ prevention"
-  },
-  {
-    "id": "n2-v-1512",
-    "word": "望遠鏡",
-    "reading": "ぼうえんきょう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "telescope"
-    ],
-    "hint": "telescope"
-  },
-  {
-    "id": "n2-v-1513",
-    "word": "方角",
-    "reading": "ほうがく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "direction",
-      "way"
-    ],
-    "hint": "direction, way"
-  },
-  {
-    "id": "n2-v-1514",
-    "word": "ほうき",
-    "reading": "ほうき",
-    "alt": [
-      "箒"
-    ],
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "broom"
-    ],
-    "hint": "broom"
-  },
-  {
-    "id": "n2-v-1515",
-    "word": "方言",
-    "reading": "ほうげん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "dialect",
-      "provincialism"
-    ],
-    "hint": "dialect"
-  },
-  {
-    "id": "n2-v-1516",
-    "word": "坊さん",
-    "reading": "ぼうさん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "Buddhist priest",
-      "monk"
-    ],
-    "hint": "Buddhist priest, monk"
-  },
-  {
-    "id": "n2-v-1517",
-    "word": "防止",
-    "reading": "ぼうし",
-    "pos": [
-      "n",
-      "vs",
-      "vt",
-      "suf"
-    ],
-    "en": [
-      "prevention",
-      "check"
-    ],
-    "hint": "prevention, check"
-  },
-  {
-    "id": "n2-v-1518",
-    "word": "方針",
-    "reading": "ほうしん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "policy",
-      "course",
-      "plan (of action)"
-    ],
-    "hint": "objective, plan, policy"
-  },
-  {
-    "id": "n2-v-1519",
-    "word": "法則",
-    "reading": "ほうそく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "law",
-      "rule"
-    ],
-    "hint": "law, rule"
-  },
-  {
-    "id": "n2-v-1520",
-    "word": "包帯",
-    "reading": "ほうたい",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "bandage",
-      "dressing"
-    ],
-    "hint": "bandage"
-  },
-  {
-    "id": "n2-v-1521",
-    "word": "膨大",
-    "reading": "ぼうだい",
-    "pos": [
-      "adj-na"
-    ],
-    "en": [
-      "huge",
-      "vast",
-      "enormous"
-    ],
-    "hint": "enormous, extensive"
-  },
-  {
-    "id": "n2-v-1522",
-    "word": "包丁",
-    "reading": "ほうちょう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "kitchen knife"
-    ],
-    "hint": "kitchen knife, carving knife"
-  },
-  {
-    "id": "n2-v-1523",
-    "word": "方程式",
-    "reading": "ほうていしき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "equation",
-      "formula"
-    ],
-    "hint": "equation"
-  },
-  {
-    "id": "n2-v-1524",
-    "word": "防犯",
-    "reading": "ぼうはん",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "prevention of crime"
-    ],
-    "hint": "prevention of crime"
-  },
-  {
-    "id": "n2-v-1525",
-    "word": "方面",
-    "reading": "ほうめん",
-    "pos": [
-      "n",
-      "suf"
-    ],
-    "en": [
-      "direction",
-      "district",
-      "area"
-    ],
-    "hint": "direction; area"
-  },
-  {
-    "id": "n2-v-1526",
-    "word": "坊や",
-    "reading": "ぼうや",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "boy",
-      "son",
-      "child"
-    ],
-    "hint": "boy"
-  },
-  {
-    "id": "n2-v-1527",
-    "word": "放る",
-    "reading": "ほうる",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to throw",
-      "to fling",
-      "to hurl"
-    ],
-    "hint": "to let go"
-  },
-  {
-    "id": "n2-v-1528",
-    "word": "朗らか",
-    "reading": "ほがらか",
-    "pos": [
-      "adj-na"
-    ],
-    "en": [
-      "cheerful",
-      "merry",
-      "sunny",
-      "bright (sky, day, etc.)"
-    ],
-    "hint": "bright, cheerful, melodious; cheerful, merry bright (sky, day, etc.), fine, clear"
-  },
-  {
-    "id": "n2-v-1529",
-    "word": "牧場",
-    "reading": "ぼくじょう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "farm (livestock)",
-      "stock farm",
-      "ranch",
-      "pasture"
-    ],
-    "hint": "farm (livestock); pasture land"
-  },
-  {
-    "id": "n2-v-1530",
-    "word": "牧畜",
-    "reading": "ぼくちく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "stock-farming",
-      "livestock farming",
-      "cattle breeding"
-    ],
-    "hint": "stock-farming"
-  },
-  {
-    "id": "n2-v-1531",
-    "word": "保健",
-    "reading": "ほけん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "preservation of health",
-      "hygiene",
-      "sanitation"
-    ],
-    "hint": "health preservation, hygiene, sanitation"
-  },
-  {
-    "id": "n2-v-1532",
     "word": "募集",
     "reading": "ぼしゅう",
     "pos": [
@@ -451,7 +16,7 @@
     "hint": "recruitment"
   },
   {
-    "id": "n2-v-1533",
+    "id": "n2-v-1502",
     "word": "干す",
     "reading": "ほす",
     "pos": [
@@ -467,7 +32,7 @@
     "hint": "to air, to dry, to drink up"
   },
   {
-    "id": "n2-v-1534",
+    "id": "n2-v-1503",
     "word": "ポスター",
     "reading": "ポスター",
     "pos": [
@@ -479,7 +44,7 @@
     "hint": "poster"
   },
   {
-    "id": "n2-v-1535",
+    "id": "n2-v-1504",
     "word": "北極",
     "reading": "ほっきょく",
     "pos": [
@@ -491,7 +56,7 @@
     "hint": "North Pole"
   },
   {
-    "id": "n2-v-1536",
+    "id": "n2-v-1505",
     "word": "坊っちゃん",
     "reading": "ぼっちゃん",
     "pos": [
@@ -505,7 +70,7 @@
     "hint": "son (of others)"
   },
   {
-    "id": "n2-v-1537",
+    "id": "n2-v-1506",
     "word": "ほどく",
     "reading": "ほどく",
     "alt": [
@@ -523,7 +88,7 @@
     "hint": "to unfasten"
   },
   {
-    "id": "n2-v-1538",
+    "id": "n2-v-1507",
     "word": "掘る",
     "reading": "ほる",
     "pos": [
@@ -538,7 +103,7 @@
     "hint": "to dig, to excavate"
   },
   {
-    "id": "n2-v-1539",
+    "id": "n2-v-1508",
     "word": "彫る",
     "reading": "ほる",
     "pos": [
@@ -553,7 +118,7 @@
     "hint": "to carve, to chisel"
   },
   {
-    "id": "n2-v-1540",
+    "id": "n2-v-1509",
     "word": "ぼろ",
     "reading": "ぼろ",
     "pos": [
@@ -567,7 +132,7 @@
     "hint": "rag, tattered clothes"
   },
   {
-    "id": "n2-v-1541",
+    "id": "n2-v-1510",
     "word": "盆",
     "reading": "ぼん",
     "pos": [
@@ -581,7 +146,7 @@
     "hint": "Festival of the Dead; tray"
   },
   {
-    "id": "n2-v-1542",
+    "id": "n2-v-1511",
     "word": "盆地",
     "reading": "ぼんち",
     "pos": [
@@ -593,7 +158,7 @@
     "hint": "basin (e.g., between mountains)"
   },
   {
-    "id": "n2-v-1543",
+    "id": "n2-v-1512",
     "word": "ほんの〜",
     "reading": "ほんの",
     "pos": [
@@ -607,7 +172,7 @@
     "hint": "mere, just"
   },
   {
-    "id": "n2-v-1544",
+    "id": "n2-v-1513",
     "word": "本部",
     "reading": "ほんぶ",
     "pos": [
@@ -621,7 +186,7 @@
     "hint": "headquarters"
   },
   {
-    "id": "n2-v-1545",
+    "id": "n2-v-1514",
     "word": "本来",
     "reading": "ほんらい",
     "pos": [
@@ -637,7 +202,7 @@
     "hint": "essentially, naturally, by nature"
   },
   {
-    "id": "n2-v-1546",
+    "id": "n2-v-1515",
     "word": "まあまあ",
     "reading": "まあまあ",
     "pos": [
@@ -653,7 +218,7 @@
     "hint": "okay; so-so; decent"
   },
   {
-    "id": "n2-v-1547",
+    "id": "n2-v-1516",
     "word": "毎〜",
     "reading": "まい",
     "pos": [
@@ -666,7 +231,7 @@
     "hint": "every ~"
   },
   {
-    "id": "n2-v-1548",
+    "id": "n2-v-1517",
     "word": "枚数",
     "reading": "まいすう",
     "pos": [
@@ -678,7 +243,7 @@
     "hint": "the number of flat things"
   },
   {
-    "id": "n2-v-1549",
+    "id": "n2-v-1518",
     "word": "毎度",
     "reading": "まいど",
     "pos": [
@@ -693,7 +258,7 @@
     "hint": "each time, common service-sector greeting"
   },
   {
-    "id": "n2-v-1550",
+    "id": "n2-v-1519",
     "word": "枕",
     "reading": "まくら",
     "pos": [
@@ -707,7 +272,7 @@
     "hint": "pillow"
   },
   {
-    "id": "n2-v-1551",
+    "id": "n2-v-1520",
     "word": "曲げる",
     "reading": "まげる",
     "pos": [
@@ -722,7 +287,7 @@
     "hint": "to bend, to crook, to lean"
   },
   {
-    "id": "n2-v-1552",
+    "id": "n2-v-1521",
     "word": "まごまご",
     "reading": "まごまご",
     "pos": [
@@ -737,7 +302,7 @@
     "hint": "confused, be at a loss"
   },
   {
-    "id": "n2-v-1553",
+    "id": "n2-v-1522",
     "word": "摩擦",
     "reading": "まさつ",
     "pos": [
@@ -754,37 +319,7 @@
     "hint": "friction; rubbing; chafe"
   },
   {
-    "id": "n2-v-1554",
-    "word": "まざる",
-    "reading": "まざる",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to be mixed",
-      "to be blended with",
-      "to associate with"
-    ],
-    "hint": "to be mixed, to be blended with, to associate with"
-  },
-  {
-    "id": "n2-v-1555",
-    "word": "まじる",
-    "reading": "まじる",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to be mixed",
-      "to be blended with",
-      "to be combined"
-    ],
-    "hint": "to be mixed, to be blended with, to associate with"
-  },
-  {
-    "id": "n2-v-1556",
+    "id": "n2-v-1523",
     "word": "マスク",
     "reading": "マスク",
     "pos": [
@@ -796,22 +331,7 @@
     "hint": "mask"
   },
   {
-    "id": "n2-v-1557",
-    "word": "まぜる",
-    "reading": "まぜる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to mix",
-      "to stir",
-      "to blend"
-    ],
-    "hint": "to mix, to stir"
-  },
-  {
-    "id": "n2-v-1558",
+    "id": "n2-v-1524",
     "word": "またぐ",
     "reading": "またぐ",
     "alt": [
@@ -829,7 +349,7 @@
     "hint": "to straddle; to step over/across, to stride over/across, to cross to stretch over, to span, to bridge, to saddle, to straddle"
   },
   {
-    "id": "n2-v-1559",
+    "id": "n2-v-1525",
     "word": "待合室",
     "reading": "まちあいしつ",
     "pos": [
@@ -841,7 +361,7 @@
     "hint": "waiting room"
   },
   {
-    "id": "n2-v-1560",
+    "id": "n2-v-1526",
     "word": "待ち合わせる",
     "reading": "まちあわせる",
     "pos": [
@@ -855,5 +375,481 @@
       "to arrange to meet"
     ],
     "hint": "to rendezvous, to meet at a prearranged place and time"
+  },
+  {
+    "id": "n2-v-1527",
+    "word": "街角",
+    "reading": "まちかど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "street corner"
+    ],
+    "hint": "street corner"
+  },
+  {
+    "id": "n2-v-1528",
+    "word": "真っ暗",
+    "reading": "まっくら",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "pitch-dark",
+      "pitch-black",
+      "completely dark"
+    ],
+    "hint": "total darkness"
+  },
+  {
+    "id": "n2-v-1529",
+    "word": "真っ黒",
+    "reading": "まっくろ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "pitch-black",
+      "jet-black",
+      "black"
+    ],
+    "hint": "pitch black"
+  },
+  {
+    "id": "n2-v-1530",
+    "word": "真っ青",
+    "reading": "まっさお",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "deep blue",
+      "bright blue",
+      "ghastly pale",
+      "pallid"
+    ],
+    "hint": "deep blue, ghastly pale"
+  },
+  {
+    "id": "n2-v-1531",
+    "word": "真っ先",
+    "reading": "まっさき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the head",
+      "the foremost",
+      "beginning"
+    ],
+    "hint": "foremost, beginning"
+  },
+  {
+    "id": "n2-v-1532",
+    "word": "真っ白",
+    "reading": "まっしろ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "pure white"
+    ],
+    "hint": "pure white"
+  },
+  {
+    "id": "n2-v-1533",
+    "word": "祭る",
+    "reading": "まつる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to deify",
+      "to enshrine"
+    ],
+    "hint": "to deify, to enshrine"
+  },
+  {
+    "id": "n2-v-1534",
+    "word": "窓口",
+    "reading": "まどぐち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "counter",
+      "window",
+      "teller window"
+    ],
+    "hint": "(ticket) window"
+  },
+  {
+    "id": "n2-v-1535",
+    "word": "真似る",
+    "reading": "まねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to mimic",
+      "to imitate"
+    ],
+    "hint": "to mimic, to imitate"
+  },
+  {
+    "id": "n2-v-1536",
+    "word": "まぶた",
+    "reading": "まぶた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eyelid"
+    ],
+    "hint": "eyelids"
+  },
+  {
+    "id": "n2-v-1537",
+    "word": "マフラー",
+    "reading": "マフラー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(thick) scarf",
+      "muffler"
+    ],
+    "hint": "a winter scarf"
+  },
+  {
+    "id": "n2-v-1538",
+    "word": "まもなく",
+    "reading": "まもなく",
+    "alt": [
+      "間も無く",
+      "間もなく"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "soon",
+      "shortly",
+      "before long"
+    ],
+    "hint": "soon, in a short time; soon, shortly, before long, in a short time, in a little while"
+  },
+  {
+    "id": "n2-v-1539",
+    "word": "マラソン",
+    "reading": "マラソン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "marathon"
+    ],
+    "hint": "marathon"
+  },
+  {
+    "id": "n2-v-1540",
+    "word": "まれ",
+    "reading": "まれ",
+    "alt": [
+      "稀"
+    ],
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "rare",
+      "seldom"
+    ],
+    "hint": "rare, seldom"
+  },
+  {
+    "id": "n2-v-1541",
+    "word": "回り道",
+    "reading": "まわりみち",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "detour",
+      "circuitous route",
+      "diversion"
+    ],
+    "hint": "detour"
+  },
+  {
+    "id": "n2-v-1542",
+    "word": "満員",
+    "reading": "まんいん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "full house",
+      "no vacancy",
+      "sold out"
+    ],
+    "hint": "full house, no vacancy, sold out"
+  },
+  {
+    "id": "n2-v-1543",
+    "word": "マンション",
+    "reading": "マンション",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "condominium (usu. mid or high-rise)",
+      "apartment building",
+      "apartment house"
+    ],
+    "hint": "multistory apartment house, condominium"
+  },
+  {
+    "id": "n2-v-1544",
+    "word": "満点",
+    "reading": "まんてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "perfect score",
+      "full marks"
+    ],
+    "hint": "perfect score"
+  },
+  {
+    "id": "n2-v-1545",
+    "word": "未〜",
+    "reading": "み",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "not yet",
+      "un-"
+    ],
+    "hint": "not yet ~"
+  },
+  {
+    "id": "n2-v-1546",
+    "word": "見上げる",
+    "reading": "みあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to look up to",
+      "to admire",
+      "to respect"
+    ],
+    "hint": "to look up at, to admire"
+  },
+  {
+    "id": "n2-v-1547",
+    "word": "見送る",
+    "reading": "みおくる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to see (someone) off",
+      "to escort"
+    ],
+    "hint": "to see off; to escort; to let pass"
+  },
+  {
+    "id": "n2-v-1548",
+    "word": "見下ろす",
+    "reading": "みおろす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to overlook",
+      "to command a view of",
+      "to look down on"
+    ],
+    "hint": "to overlook, to look down on something"
+  },
+  {
+    "id": "n2-v-1549",
+    "word": "見掛け",
+    "reading": "みかけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "outward appearance"
+    ],
+    "hint": "outward appearance"
+  },
+  {
+    "id": "n2-v-1550",
+    "word": "三日月",
+    "reading": "みかづき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crescent moon",
+      "young moon"
+    ],
+    "hint": "crescent moon"
+  },
+  {
+    "id": "n2-v-1551",
+    "word": "岬",
+    "reading": "みさき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cape (on coast)"
+    ],
+    "hint": "cape (on coast)"
+  },
+  {
+    "id": "n2-v-1552",
+    "word": "惨め",
+    "reading": "みじめ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "miserable",
+      "wretched",
+      "unhappy"
+    ],
+    "hint": "sad, pitiful, wretched"
+  },
+  {
+    "id": "n2-v-1553",
+    "word": "ミシン",
+    "reading": "ミシン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sewing machine"
+    ],
+    "hint": "sewing machine"
+  },
+  {
+    "id": "n2-v-1554",
+    "word": "自ら",
+    "reading": "みずから",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "oneself",
+      "for oneself",
+      "personally"
+    ],
+    "hint": "for one's self, personally"
+  },
+  {
+    "id": "n2-v-1555",
+    "word": "水着",
+    "reading": "みずぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bathing suit",
+      "swimsuit",
+      "swimmers"
+    ],
+    "hint": "bathing suit (woman's)"
+  },
+  {
+    "id": "n2-v-1556",
+    "word": "店屋",
+    "reading": "みせや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "store",
+      "shop"
+    ],
+    "hint": "store, shop"
+  },
+  {
+    "id": "n2-v-1557",
+    "word": "見出し",
+    "reading": "みだし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "heading",
+      "headline",
+      "title",
+      "index"
+    ],
+    "hint": "heading, index"
+  },
+  {
+    "id": "n2-v-1558",
+    "word": "道順",
+    "reading": "みちじゅん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "route",
+      "way",
+      "course"
+    ],
+    "hint": "itinerary, route"
+  },
+  {
+    "id": "n2-v-1559",
+    "word": "みっともない",
+    "reading": "みっともない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "shameful",
+      "disgraceful",
+      "unsightly"
+    ],
+    "hint": "shameful, indecent"
+  },
+  {
+    "id": "n2-v-1560",
+    "word": "見詰める",
+    "reading": "みつめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stare (at)",
+      "to gaze (at)",
+      "to look hard (at)"
+    ],
+    "hint": "to stare at, to gaze at"
   }
 ]

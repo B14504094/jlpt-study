@@ -1,237 +1,6 @@
 [
   {
     "id": "n2-v-1021",
-    "word": "大木",
-    "reading": "たいぼく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "large tree"
-    ],
-    "hint": "large tree"
-  },
-  {
-    "id": "n2-v-1022",
-    "word": "代名詞",
-    "reading": "だいめいし",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "pronoun"
-    ],
-    "hint": "pronoun"
-  },
-  {
-    "id": "n2-v-1023",
-    "word": "ダイヤグラム",
-    "reading": "ダイヤグラム",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "diagram"
-    ],
-    "hint": "diagram"
-  },
-  {
-    "id": "n2-v-1024",
-    "word": "ダイヤモンド",
-    "reading": "ダイヤモンド",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "diamond"
-    ],
-    "hint": "diamond"
-  },
-  {
-    "id": "n2-v-1025",
-    "word": "ダイヤル",
-    "reading": "ダイヤル",
-    "pos": [
-      "n",
-      "vs"
-    ],
-    "en": [
-      "dial (e.g. telephone, radio, clock, gauge)"
-    ],
-    "hint": "dial"
-  },
-  {
-    "id": "n2-v-1026",
-    "word": "対立",
-    "reading": "たいりつ",
-    "pos": [
-      "n",
-      "vs",
-      "vi",
-      "adj-no"
-    ],
-    "en": [
-      "confrontation",
-      "opposition",
-      "antagonism"
-    ],
-    "hint": "confrontation, opposition, antagonism"
-  },
-  {
-    "id": "n2-v-1027",
-    "word": "田植え",
-    "reading": "たうえ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "rice planting"
-    ],
-    "hint": "rice planting"
-  },
-  {
-    "id": "n2-v-1028",
-    "word": "絶えず",
-    "reading": "たえず",
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "constantly",
-      "always",
-      "continually"
-    ],
-    "hint": "constantly"
-  },
-  {
-    "id": "n2-v-1029",
-    "word": "楕円",
-    "reading": "だえん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "ellipse",
-      "oval"
-    ],
-    "hint": "ellipse"
-  },
-  {
-    "id": "n2-v-1030",
-    "word": "耕す",
-    "reading": "たがやす",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to till",
-      "to plow",
-      "to plough"
-    ],
-    "hint": "to till, to plow, to cultivate"
-  },
-  {
-    "id": "n2-v-1031",
-    "word": "滝",
-    "reading": "たき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "waterfall"
-    ],
-    "hint": "waterfall"
-  },
-  {
-    "id": "n2-v-1032",
-    "word": "蓄える",
-    "reading": "たくわえる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to store",
-      "to save up",
-      "to stock up on"
-    ],
-    "hint": "to save, to store, to lay in stock"
-  },
-  {
-    "id": "n2-v-1033",
-    "word": "竹",
-    "reading": "たけ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "bamboo (any grass of subfamily Bambusoideae)"
-    ],
-    "hint": "bamboo"
-  },
-  {
-    "id": "n2-v-1034",
-    "word": "ただいま",
-    "reading": "ただいま",
-    "pos": [
-      "int"
-    ],
-    "en": [
-      "I'm home!",
-      "I'm back!",
-      "it's me!"
-    ],
-    "hint": "Here I am, I'm home!"
-  },
-  {
-    "id": "n2-v-1035",
-    "word": "ただし",
-    "reading": "ただし",
-    "alt": [
-      "但し"
-    ],
-    "pos": [
-      "conj"
-    ],
-    "en": [
-      "but",
-      "however",
-      "provided that"
-    ],
-    "hint": "but, however, provided that"
-  },
-  {
-    "id": "n2-v-1036",
-    "word": "立ち止まる",
-    "reading": "たちどまる",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to stop (in one's tracks)",
-      "to come to a stop",
-      "to halt"
-    ],
-    "hint": "to stop, to halt, to stand still"
-  },
-  {
-    "id": "n2-v-1037",
-    "word": "たちまち",
-    "reading": "たちまち",
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "suddenly",
-      "all of a sudden",
-      "all at once"
-    ],
-    "hint": "instantly, suddenly, all at once"
-  },
-  {
-    "id": "n2-v-1038",
     "word": "脱線",
     "reading": "だっせん",
     "pos": [
@@ -247,7 +16,7 @@
     "hint": "derailment, digression"
   },
   {
-    "id": "n2-v-1039",
+    "id": "n2-v-1022",
     "word": "妥当",
     "reading": "だとう",
     "pos": [
@@ -264,7 +33,7 @@
     "hint": "proper, appropriate"
   },
   {
-    "id": "n2-v-1040",
+    "id": "n2-v-1023",
     "word": "例える",
     "reading": "たとえる",
     "pos": [
@@ -279,7 +48,7 @@
     "hint": "to compare, to liken"
   },
   {
-    "id": "n2-v-1041",
+    "id": "n2-v-1024",
     "word": "頼もしい",
     "reading": "たのもしい",
     "pos": [
@@ -294,7 +63,7 @@
     "hint": "reliable, promising"
   },
   {
-    "id": "n2-v-1042",
+    "id": "n2-v-1025",
     "word": "ダブル",
     "reading": "ダブル",
     "pos": [
@@ -309,7 +78,7 @@
     "hint": "double"
   },
   {
-    "id": "n2-v-1043",
+    "id": "n2-v-1026",
     "word": "ダム",
     "reading": "ダム",
     "pos": [
@@ -321,7 +90,7 @@
     "hint": "dam"
   },
   {
-    "id": "n2-v-1044",
+    "id": "n2-v-1027",
     "word": "溜息",
     "reading": "ためいき",
     "pos": [
@@ -333,7 +102,7 @@
     "hint": "a sigh"
   },
   {
-    "id": "n2-v-1045",
+    "id": "n2-v-1028",
     "word": "ためらう",
     "reading": "ためらう",
     "pos": [
@@ -349,7 +118,7 @@
     "hint": "to be hesitant"
   },
   {
-    "id": "n2-v-1046",
+    "id": "n2-v-1029",
     "word": "だらしない",
     "reading": "だらしない",
     "pos": [
@@ -363,7 +132,7 @@
     "hint": "slovenly, loose, a slut"
   },
   {
-    "id": "n2-v-1047",
+    "id": "n2-v-1030",
     "word": "足る",
     "reading": "たる",
     "pos": [
@@ -377,7 +146,7 @@
     "hint": "to be sufficient, to be enough"
   },
   {
-    "id": "n2-v-1048",
+    "id": "n2-v-1031",
     "word": "短〜",
     "reading": "たん",
     "pos": [
@@ -390,7 +159,7 @@
     "hint": "short ~"
   },
   {
-    "id": "n2-v-1049",
+    "id": "n2-v-1032",
     "word": "段階",
     "reading": "だんかい",
     "pos": [
@@ -404,7 +173,7 @@
     "hint": "gradation, grade, stage"
   },
   {
-    "id": "n2-v-1050",
+    "id": "n2-v-1033",
     "word": "短期",
     "reading": "たんき",
     "pos": [
@@ -417,7 +186,7 @@
     "hint": "short term"
   },
   {
-    "id": "n2-v-1051",
+    "id": "n2-v-1034",
     "word": "炭鉱",
     "reading": "たんこう",
     "pos": [
@@ -431,7 +200,7 @@
     "hint": "coal mine, coal pit"
   },
   {
-    "id": "n2-v-1052",
+    "id": "n2-v-1035",
     "word": "短所",
     "reading": "たんしょ",
     "pos": [
@@ -445,7 +214,7 @@
     "hint": "defect, weak point; disadvantage"
   },
   {
-    "id": "n2-v-1053",
+    "id": "n2-v-1036",
     "word": "たんす",
     "reading": "たんす",
     "pos": [
@@ -459,7 +228,7 @@
     "hint": "chest of drawers"
   },
   {
-    "id": "n2-v-1054",
+    "id": "n2-v-1037",
     "word": "淡水",
     "reading": "たんすい",
     "pos": [
@@ -472,7 +241,7 @@
     "hint": "fresh water"
   },
   {
-    "id": "n2-v-1055",
+    "id": "n2-v-1038",
     "word": "断水",
     "reading": "だんすい",
     "pos": [
@@ -488,7 +257,7 @@
     "hint": "water outage"
   },
   {
-    "id": "n2-v-1056",
+    "id": "n2-v-1039",
     "word": "単数",
     "reading": "たんすう",
     "pos": [
@@ -502,7 +271,7 @@
     "hint": "singular (number)"
   },
   {
-    "id": "n2-v-1057",
+    "id": "n2-v-1040",
     "word": "団地",
     "reading": "だんち",
     "pos": [
@@ -515,7 +284,7 @@
     "hint": "housing complex"
   },
   {
-    "id": "n2-v-1058",
+    "id": "n2-v-1041",
     "word": "断定",
     "reading": "だんてい",
     "pos": [
@@ -531,7 +300,7 @@
     "hint": "conclusion, decision"
   },
   {
-    "id": "n2-v-1059",
+    "id": "n2-v-1042",
     "word": "短編",
     "reading": "たんぺん",
     "pos": [
@@ -545,7 +314,7 @@
     "hint": "short (e.g., story, film)"
   },
   {
-    "id": "n2-v-1060",
+    "id": "n2-v-1043",
     "word": "田ぼ",
     "reading": "たんぼ",
     "pos": [
@@ -559,7 +328,7 @@
     "hint": "paddy field, farm"
   },
   {
-    "id": "n2-v-1061",
+    "id": "n2-v-1044",
     "word": "誓う",
     "reading": "ちかう",
     "pos": [
@@ -574,7 +343,7 @@
     "hint": "to swear, to vow"
   },
   {
-    "id": "n2-v-1062",
+    "id": "n2-v-1045",
     "word": "地下水",
     "reading": "ちかすい",
     "pos": [
@@ -587,7 +356,7 @@
     "hint": "underground water"
   },
   {
-    "id": "n2-v-1063",
+    "id": "n2-v-1046",
     "word": "近々",
     "reading": "ちかぢか",
     "pos": [
@@ -601,7 +370,7 @@
     "hint": "soon, before long"
   },
   {
-    "id": "n2-v-1064",
+    "id": "n2-v-1047",
     "word": "近付ける",
     "reading": "ちかづける",
     "pos": [
@@ -617,7 +386,7 @@
     "hint": "to bring near, to put close, to let come near"
   },
   {
-    "id": "n2-v-1065",
+    "id": "n2-v-1048",
     "word": "近寄る",
     "reading": "ちかよる",
     "pos": [
@@ -631,7 +400,7 @@
     "hint": "to approach, to draw near"
   },
   {
-    "id": "n2-v-1066",
+    "id": "n2-v-1049",
     "word": "力強い",
     "reading": "ちからづよい",
     "pos": [
@@ -645,7 +414,7 @@
     "hint": "powerful, strong, vigorous"
   },
   {
-    "id": "n2-v-1067",
+    "id": "n2-v-1050",
     "word": "ちぎる",
     "reading": "ちぎる",
     "pos": [
@@ -660,7 +429,7 @@
     "hint": "to cut up fine, to pick (fruit)"
   },
   {
-    "id": "n2-v-1068",
+    "id": "n2-v-1051",
     "word": "地質",
     "reading": "ちしつ",
     "pos": [
@@ -672,7 +441,7 @@
     "hint": "geological features"
   },
   {
-    "id": "n2-v-1069",
+    "id": "n2-v-1052",
     "word": "知人",
     "reading": "ちじん",
     "pos": [
@@ -685,7 +454,7 @@
     "hint": "friend, acquaintance"
   },
   {
-    "id": "n2-v-1070",
+    "id": "n2-v-1053",
     "word": "地帯",
     "reading": "ちたい",
     "pos": [
@@ -699,7 +468,7 @@
     "hint": "area, zone"
   },
   {
-    "id": "n2-v-1071",
+    "id": "n2-v-1054",
     "word": "縮む",
     "reading": "ちぢむ",
     "pos": [
@@ -714,7 +483,7 @@
     "hint": "to shrink, to be contracted"
   },
   {
-    "id": "n2-v-1072",
+    "id": "n2-v-1055",
     "word": "縮める",
     "reading": "ちぢめる",
     "pos": [
@@ -729,7 +498,7 @@
     "hint": "to shorten, to reduce, to shrink"
   },
   {
-    "id": "n2-v-1073",
+    "id": "n2-v-1056",
     "word": "縮れる",
     "reading": "ちぢれる",
     "pos": [
@@ -744,7 +513,7 @@
     "hint": "to be wavy, to be curled"
   },
   {
-    "id": "n2-v-1074",
+    "id": "n2-v-1057",
     "word": "チップ",
     "reading": "チップ",
     "pos": [
@@ -757,7 +526,7 @@
     "hint": "gratuity, tip; chip"
   },
   {
-    "id": "n2-v-1075",
+    "id": "n2-v-1058",
     "word": "地点",
     "reading": "ちてん",
     "pos": [
@@ -771,7 +540,7 @@
     "hint": "site, point on a map"
   },
   {
-    "id": "n2-v-1076",
+    "id": "n2-v-1059",
     "word": "地名",
     "reading": "ちめい",
     "pos": [
@@ -784,7 +553,7 @@
     "hint": "place name"
   },
   {
-    "id": "n2-v-1077",
+    "id": "n2-v-1060",
     "word": "茶色い",
     "reading": "ちゃいろい",
     "pos": [
@@ -797,7 +566,7 @@
     "hint": "brown"
   },
   {
-    "id": "n2-v-1078",
+    "id": "n2-v-1061",
     "word": "着々",
     "reading": "ちゃくちゃく",
     "pos": [
@@ -809,7 +578,7 @@
     "hint": "steadily"
   },
   {
-    "id": "n2-v-1079",
+    "id": "n2-v-1062",
     "word": "中間",
     "reading": "ちゅうかん",
     "pos": [
@@ -823,7 +592,7 @@
     "hint": "middle, midway, interim"
   },
   {
-    "id": "n2-v-1080",
+    "id": "n2-v-1063",
     "word": "中旬",
     "reading": "ちゅうじゅん",
     "pos": [
@@ -834,5 +603,249 @@
       "11th to 20th day of a month"
     ],
     "hint": "second third of a month"
+  },
+  {
+    "id": "n2-v-1064",
+    "word": "抽象",
+    "reading": "ちゅうしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "abstraction"
+    ],
+    "hint": "abstract"
+  },
+  {
+    "id": "n2-v-1065",
+    "word": "中世",
+    "reading": "ちゅうせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Middle Ages (in Japan esp. the Kamakura and Muromachi periods)",
+      "medieval times",
+      "mediaeval times"
+    ],
+    "hint": "Middle Ages, medieval times"
+  },
+  {
+    "id": "n2-v-1066",
+    "word": "中性",
+    "reading": "ちゅうせい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "sexlessness",
+      "androgyny",
+      "androgyne"
+    ],
+    "hint": "neuter gender, neutral"
+  },
+  {
+    "id": "n2-v-1067",
+    "word": "中途",
+    "reading": "ちゅうと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "halfway",
+      "midway",
+      "partway"
+    ],
+    "hint": "in the middle, half-way"
+  },
+  {
+    "id": "n2-v-1068",
+    "word": "中年",
+    "reading": "ちゅうねん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "middle-age",
+      "middle age",
+      "midlife"
+    ],
+    "hint": "middle-aged"
+  },
+  {
+    "id": "n2-v-1069",
+    "word": "チョーク",
+    "reading": "チョーク",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chalk"
+    ],
+    "hint": "chalk"
+  },
+  {
+    "id": "n2-v-1070",
+    "word": "超過",
+    "reading": "ちょうか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "excess",
+      "surplus",
+      "exceeding (a limit, estimate, etc.)"
+    ],
+    "hint": "excess, being more than"
+  },
+  {
+    "id": "n2-v-1071",
+    "word": "彫刻",
+    "reading": "ちょうこく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "carving",
+      "engraving",
+      "sculpture"
+    ],
+    "hint": "carving, engraving, sculpture"
+  },
+  {
+    "id": "n2-v-1072",
+    "word": "長所",
+    "reading": "ちょうしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "strong point",
+      "merit",
+      "virtue"
+    ],
+    "hint": "strong point, merit; advantage"
+  },
+  {
+    "id": "n2-v-1073",
+    "word": "長女",
+    "reading": "ちょうじょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eldest daughter",
+      "first-born daughter"
+    ],
+    "hint": "eldest daughter"
+  },
+  {
+    "id": "n2-v-1074",
+    "word": "調整",
+    "reading": "ちょうせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "adjustment",
+      "regulation",
+      "coordination"
+    ],
+    "hint": "regulation, adjustment, tuning"
+  },
+  {
+    "id": "n2-v-1075",
+    "word": "調節",
+    "reading": "ちょうせつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "regulation",
+      "adjustment",
+      "control"
+    ],
+    "hint": "regulation, adjustment, control"
+  },
+  {
+    "id": "n2-v-1076",
+    "word": "長短",
+    "reading": "ちょうたん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(relative) length"
+    ],
+    "hint": "length, long and short, +-"
+  },
+  {
+    "id": "n2-v-1077",
+    "word": "頂点",
+    "reading": "ちょうてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "top (e.g. of a mountain)",
+      "summit",
+      "peak",
+      "top (of a profession, field, etc.)"
+    ],
+    "hint": "top, summit"
+  },
+  {
+    "id": "n2-v-1078",
+    "word": "長男",
+    "reading": "ちょうなん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eldest son (may be the only son)",
+      "first-born son"
+    ],
+    "hint": "eldest son"
+  },
+  {
+    "id": "n2-v-1079",
+    "word": "長方形",
+    "reading": "ちょうほうけい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "rectangle",
+      "oblong"
+    ],
+    "hint": "rectangle, oblong"
+  },
+  {
+    "id": "n2-v-1080",
+    "word": "調味料",
+    "reading": "ちょうみりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seasoning",
+      "flavoring",
+      "flavouring"
+    ],
+    "hint": "condiment, seasoning"
   }
 ]

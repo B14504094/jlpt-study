@@ -1,317 +1,6 @@
 [
   {
     "id": "n2-v-1261",
-    "word": "何とも",
-    "reading": "なんとも",
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "really",
-      "very",
-      "extremely"
-    ],
-    "hint": "really, very, extremely, terribly, awfully (not) anything, (not) at all, (not) a bit"
-  },
-  {
-    "id": "n2-v-1262",
-    "word": "ナンバー",
-    "reading": "ナンバー",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "number",
-      "number plate",
-      "license plate"
-    ],
-    "hint": "number"
-  },
-  {
-    "id": "n2-v-1263",
-    "word": "南米",
-    "reading": "なんべい",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "South America"
-    ],
-    "hint": "South America"
-  },
-  {
-    "id": "n2-v-1264",
-    "word": "南北",
-    "reading": "なんぼく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "north and south",
-      "north to south",
-      "South Korea and North Korea"
-    ],
-    "hint": "south and north"
-  },
-  {
-    "id": "n2-v-1265",
-    "word": "匂う",
-    "reading": "におう",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to be fragrant",
-      "to smell (good)"
-    ],
-    "hint": "to be fragrant, to smell"
-  },
-  {
-    "id": "n2-v-1266",
-    "word": "逃がす",
-    "reading": "にがす",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to set free",
-      "to let go",
-      "to release"
-    ],
-    "hint": "to let loose, to set free, to let escape"
-  },
-  {
-    "id": "n2-v-1267",
-    "word": "憎い",
-    "reading": "にくい",
-    "pos": [
-      "adj-i"
-    ],
-    "en": [
-      "hateful",
-      "detestable",
-      "abominable"
-    ],
-    "hint": "hateful, abominable, detestable"
-  },
-  {
-    "id": "n2-v-1268",
-    "word": "憎む",
-    "reading": "にくむ",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to hate",
-      "to detest"
-    ],
-    "hint": "to hate, to detest"
-  },
-  {
-    "id": "n2-v-1269",
-    "word": "憎らしい",
-    "reading": "にくらしい",
-    "pos": [
-      "adj-i"
-    ],
-    "en": [
-      "odious",
-      "hateful",
-      "detestable"
-    ],
-    "hint": "odious, hateful"
-  },
-  {
-    "id": "n2-v-1270",
-    "word": "にこにこ",
-    "reading": "にこにこ",
-    "pos": [
-      "vs",
-      "adv"
-    ],
-    "en": [
-      "with a friendly grin",
-      "smilingly"
-    ],
-    "hint": "smile sweetly, smiley"
-  },
-  {
-    "id": "n2-v-1271",
-    "word": "濁る",
-    "reading": "にごる",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to become muddy",
-      "to become cloudy",
-      "to become turbid"
-    ],
-    "hint": "to become muddy, to get cloudy"
-  },
-  {
-    "id": "n2-v-1272",
-    "word": "虹",
-    "reading": "にじ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "rainbow"
-    ],
-    "hint": "rainbow"
-  },
-  {
-    "id": "n2-v-1273",
-    "word": "日時",
-    "reading": "にちじ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "date and time (of a meeting, departure, etc.)"
-    ],
-    "hint": "date and time"
-  },
-  {
-    "id": "n2-v-1274",
-    "word": "日用品",
-    "reading": "にちようひん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "daily necessities",
-      "everyday item"
-    ],
-    "hint": "daily necessities"
-  },
-  {
-    "id": "n2-v-1275",
-    "word": "日課",
-    "reading": "にっか",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "daily routine",
-      "daily work",
-      "daily lesson"
-    ],
-    "hint": "daily work, daily routine"
-  },
-  {
-    "id": "n2-v-1276",
-    "word": "日程",
-    "reading": "にってい",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "schedule",
-      "program",
-      "programme"
-    ],
-    "hint": "schedule"
-  },
-  {
-    "id": "n2-v-1277",
-    "word": "鈍い",
-    "reading": "にぶい",
-    "pos": [
-      "adj-i"
-    ],
-    "en": [
-      "dull (e.g. a knife)",
-      "blunt",
-      "thickheaded",
-      "obtuse"
-    ],
-    "hint": "dull (e.g., a knife), thickheaded, slow (opposite of fast), stupid"
-  },
-  {
-    "id": "n2-v-1278",
-    "word": "入社",
-    "reading": "にゅうしゃ",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "joining a company",
-      "getting a job with a company",
-      "starting work at a company"
-    ],
-    "hint": "entry to a company"
-  },
-  {
-    "id": "n2-v-1279",
-    "word": "女房",
-    "reading": "にょうぼう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "wife (esp. one's own wife)"
-    ],
-    "hint": "wife"
-  },
-  {
-    "id": "n2-v-1280",
-    "word": "にらむ",
-    "reading": "にらむ",
-    "alt": [
-      "睨む"
-    ],
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to keep an eye on someone (e.g. a suspicious or untrustworthy person)",
-      "to watch"
-    ],
-    "hint": "to glare at, to stare; to keep an eye on"
-  },
-  {
-    "id": "n2-v-1281",
-    "word": "にわか",
-    "reading": "にわか",
-    "alt": [
-      "俄"
-    ],
-    "pos": [
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "sudden",
-      "abrupt",
-      "unexpected"
-    ],
-    "hint": "sudden, abrupt, unexpected"
-  },
-  {
-    "id": "n2-v-1282",
-    "word": "縫う",
-    "reading": "ぬう",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to sew",
-      "to stitch"
-    ],
-    "hint": "to sew"
-  },
-  {
-    "id": "n2-v-1283",
     "word": "ねじ",
     "reading": "ねじ",
     "pos": [
@@ -323,7 +12,7 @@
     "hint": "(a) screw"
   },
   {
-    "id": "n2-v-1284",
+    "id": "n2-v-1262",
     "word": "ねじる",
     "reading": "ねじる",
     "alt": [
@@ -341,7 +30,7 @@
     "hint": "to twist"
   },
   {
-    "id": "n2-v-1285",
+    "id": "n2-v-1263",
     "word": "ネックレス",
     "reading": "ネックレス",
     "pos": [
@@ -353,7 +42,7 @@
     "hint": "necklace"
   },
   {
-    "id": "n2-v-1286",
+    "id": "n2-v-1264",
     "word": "熱する",
     "reading": "ねっする",
     "pos": [
@@ -368,7 +57,7 @@
     "hint": "to heat"
   },
   {
-    "id": "n2-v-1287",
+    "id": "n2-v-1265",
     "word": "寝間着",
     "reading": "ねまき",
     "pos": [
@@ -382,7 +71,7 @@
     "hint": "sleep-wear, pajamas"
   },
   {
-    "id": "n2-v-1288",
+    "id": "n2-v-1266",
     "word": "寝巻",
     "reading": "ねまき",
     "pos": [
@@ -396,7 +85,7 @@
     "hint": "sleep-wear, pajamas"
   },
   {
-    "id": "n2-v-1289",
+    "id": "n2-v-1267",
     "word": "狙い",
     "reading": "ねらい",
     "pos": [
@@ -410,7 +99,7 @@
     "hint": "aim"
   },
   {
-    "id": "n2-v-1290",
+    "id": "n2-v-1268",
     "word": "狙う",
     "reading": "ねらう",
     "pos": [
@@ -425,7 +114,7 @@
     "hint": "to aim at"
   },
   {
-    "id": "n2-v-1291",
+    "id": "n2-v-1269",
     "word": "年度",
     "reading": "ねんど",
     "pos": [
@@ -439,7 +128,7 @@
     "hint": "year, fiscal year"
   },
   {
-    "id": "n2-v-1292",
+    "id": "n2-v-1270",
     "word": "農産物",
     "reading": "のうさんぶつ",
     "pos": [
@@ -451,7 +140,7 @@
     "hint": "agricultural produce"
   },
   {
-    "id": "n2-v-1293",
+    "id": "n2-v-1271",
     "word": "農村",
     "reading": "のうそん",
     "pos": [
@@ -464,7 +153,7 @@
     "hint": "agricultural community"
   },
   {
-    "id": "n2-v-1294",
+    "id": "n2-v-1272",
     "word": "濃度",
     "reading": "のうど",
     "pos": [
@@ -477,7 +166,7 @@
     "hint": "concentration, density"
   },
   {
-    "id": "n2-v-1295",
+    "id": "n2-v-1273",
     "word": "農薬",
     "reading": "のうやく",
     "pos": [
@@ -491,7 +180,7 @@
     "hint": "agricultural chemicals"
   },
   {
-    "id": "n2-v-1296",
+    "id": "n2-v-1274",
     "word": "能率",
     "reading": "のうりつ",
     "pos": [
@@ -503,7 +192,7 @@
     "hint": "efficiency"
   },
   {
-    "id": "n2-v-1297",
+    "id": "n2-v-1275",
     "word": "のこぎり",
     "reading": "のこぎり",
     "pos": [
@@ -515,7 +204,7 @@
     "hint": "saw"
   },
   {
-    "id": "n2-v-1298",
+    "id": "n2-v-1276",
     "word": "残らず",
     "reading": "のこらず",
     "pos": [
@@ -529,7 +218,7 @@
     "hint": "completely, without exception"
   },
   {
-    "id": "n2-v-1299",
+    "id": "n2-v-1277",
     "word": "上り",
     "reading": "のぼり",
     "pos": [
@@ -542,7 +231,7 @@
     "hint": "up-train (going to Tokyo), ascent"
   },
   {
-    "id": "n2-v-1300",
+    "id": "n2-v-1278",
     "word": "糊",
     "reading": "のり",
     "pos": [
@@ -555,25 +244,12 @@
     "hint": "glue, paste, starch"
   },
   {
-    "id": "n2-v-1301",
-    "word": "乗換",
-    "reading": "のりかえ",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "transfer (trains, buses, etc.)",
-      "change",
-      "connection"
-    ],
-    "hint": "a transfer (e.g., trains, buses)"
-  },
-  {
-    "id": "n2-v-1302",
+    "id": "n2-v-1279",
     "word": "乗り換え",
     "reading": "のりかえ",
+    "alt": [
+      "乗換"
+    ],
     "pos": [
       "n",
       "vs",
@@ -584,10 +260,10 @@
       "change",
       "connection"
     ],
-    "hint": "(n) transfer (trains, buses, etc.)"
+    "hint": "a transfer (e.g., trains, buses); (n) transfer (trains, buses, etc.)"
   },
   {
-    "id": "n2-v-1303",
+    "id": "n2-v-1280",
     "word": "乗り越し",
     "reading": "のりこし",
     "pos": [
@@ -599,7 +275,7 @@
     "hint": "riding past (one's station)"
   },
   {
-    "id": "n2-v-1304",
+    "id": "n2-v-1281",
     "word": "のろい",
     "reading": "のろい",
     "alt": [
@@ -617,7 +293,7 @@
     "hint": "dull (e.g., a knife), slow (opposite of fast), stupid"
   },
   {
-    "id": "n2-v-1305",
+    "id": "n2-v-1282",
     "word": "のろのろ",
     "reading": "のろのろ",
     "pos": [
@@ -631,7 +307,7 @@
     "hint": "slowly, sluggishly"
   },
   {
-    "id": "n2-v-1306",
+    "id": "n2-v-1283",
     "word": "のんき",
     "reading": "のんき",
     "alt": [
@@ -649,7 +325,7 @@
     "hint": "carefree, optimistic, careless"
   },
   {
-    "id": "n2-v-1307",
+    "id": "n2-v-1284",
     "word": "灰色",
     "reading": "はいいろ",
     "pos": [
@@ -664,7 +340,7 @@
     "hint": "grey, ashen"
   },
   {
-    "id": "n2-v-1308",
+    "id": "n2-v-1285",
     "word": "俳句",
     "reading": "はいく",
     "pos": [
@@ -677,7 +353,7 @@
     "hint": "haiku poetry"
   },
   {
-    "id": "n2-v-1309",
+    "id": "n2-v-1286",
     "word": "売店",
     "reading": "ばいてん",
     "pos": [
@@ -691,7 +367,7 @@
     "hint": "shop, stand"
   },
   {
-    "id": "n2-v-1310",
+    "id": "n2-v-1287",
     "word": "バイバイ",
     "reading": "バイバイ",
     "pos": [
@@ -704,7 +380,7 @@
     "hint": "bye bye"
   },
   {
-    "id": "n2-v-1311",
+    "id": "n2-v-1288",
     "word": "売買",
     "reading": "ばいばい",
     "pos": [
@@ -720,7 +396,7 @@
     "hint": "trade, buying and selling"
   },
   {
-    "id": "n2-v-1312",
+    "id": "n2-v-1289",
     "word": "這う",
     "reading": "はう",
     "pos": [
@@ -735,7 +411,7 @@
     "hint": "to creep, to crawl"
   },
   {
-    "id": "n2-v-1313",
+    "id": "n2-v-1290",
     "word": "はがす",
     "reading": "はがす",
     "alt": [
@@ -754,7 +430,7 @@
     "hint": "to tear off, to peel off, to rip off; to tear off, to peel off, to rip off, to strip off, to skin, to flay, to disrobe, to deprive of, to detach, to disconnect"
   },
   {
-    "id": "n2-v-1314",
+    "id": "n2-v-1291",
     "word": "ばからしい",
     "reading": "ばからしい",
     "pos": [
@@ -768,7 +444,7 @@
     "hint": "absurd"
   },
   {
-    "id": "n2-v-1315",
+    "id": "n2-v-1292",
     "word": "秤",
     "reading": "はかり",
     "pos": [
@@ -781,7 +457,7 @@
     "hint": "scales, weighing machine"
   },
   {
-    "id": "n2-v-1316",
+    "id": "n2-v-1293",
     "word": "吐き気",
     "reading": "はきけ",
     "pos": [
@@ -795,7 +471,7 @@
     "hint": "nausea, sickness in the stomach"
   },
   {
-    "id": "n2-v-1317",
+    "id": "n2-v-1294",
     "word": "はきはき",
     "reading": "はきはき",
     "pos": [
@@ -810,7 +486,7 @@
     "hint": "clearly"
   },
   {
-    "id": "n2-v-1318",
+    "id": "n2-v-1295",
     "word": "歯車",
     "reading": "はぐるま",
     "pos": [
@@ -825,7 +501,7 @@
     "hint": "gear, cog-wheel"
   },
   {
-    "id": "n2-v-1319",
+    "id": "n2-v-1296",
     "word": "バケツ",
     "reading": "バケツ",
     "pos": [
@@ -838,7 +514,7 @@
     "hint": "bucket, pail"
   },
   {
-    "id": "n2-v-1320",
+    "id": "n2-v-1297",
     "word": "挟まる",
     "reading": "はさまる",
     "pos": [
@@ -850,5 +526,335 @@
       "to be caught in"
     ],
     "hint": "to get between, to be caught in"
+  },
+  {
+    "id": "n2-v-1298",
+    "word": "挟む",
+    "reading": "はさむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold between (e.g. one's fingers, chopsticks)",
+      "to grip (from both sides)",
+      "to put between",
+      "to sandwich between"
+    ],
+    "hint": "to pinch; to hold between; to insert"
+  },
+  {
+    "id": "n2-v-1299",
+    "word": "はしご",
+    "reading": "はしご",
+    "alt": [
+      "梯子"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ladder",
+      "stairs"
+    ],
+    "hint": "ladder, stairs"
+  },
+  {
+    "id": "n2-v-1300",
+    "word": "始めに",
+    "reading": "はじめに",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "first",
+      "firstly",
+      "first of all"
+    ],
+    "hint": "to begin with, first of all"
+  },
+  {
+    "id": "n2-v-1301",
+    "word": "初めに",
+    "reading": "はじめに",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "first",
+      "firstly",
+      "first of all"
+    ],
+    "hint": "to begin with, first of all"
+  },
+  {
+    "id": "n2-v-1302",
+    "word": "はじめまして",
+    "reading": "はじめまして",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "nice to meet you",
+      "I'm glad to make your acquaintance",
+      "how do you do?"
+    ],
+    "hint": "How do you do, I am glad to meet you"
+  },
+  {
+    "id": "n2-v-1303",
+    "word": "斜",
+    "reading": "はす",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "diagonal"
+    ],
+    "hint": "diagonal"
+  },
+  {
+    "id": "n2-v-1304",
+    "word": "パターン",
+    "reading": "パターン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pattern",
+      "behavioural pattern",
+      "behavioral pattern"
+    ],
+    "hint": "pattern"
+  },
+  {
+    "id": "n2-v-1305",
+    "word": "肌着",
+    "reading": "はだぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "underwear",
+      "underclothes",
+      "lingerie"
+    ],
+    "hint": "underwear"
+  },
+  {
+    "id": "n2-v-1306",
+    "word": "果たして",
+    "reading": "はたして",
+    "alt": [
+      "果して"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as was expected",
+      "just as one thought",
+      "sure enough"
+    ],
+    "hint": "as was expected, really; as was expected, just as one thought, sure enough"
+  },
+  {
+    "id": "n2-v-1307",
+    "word": "鉢",
+    "reading": "はち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bowl",
+      "pot",
+      "basin"
+    ],
+    "hint": "a bowl, a pot"
+  },
+  {
+    "id": "n2-v-1308",
+    "word": "×",
+    "reading": "ばつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "x (mark)",
+      "cross"
+    ],
+    "hint": "cross"
+  },
+  {
+    "id": "n2-v-1309",
+    "word": "発揮",
+    "reading": "はっき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "show (of power, ability, etc.)",
+      "exhibition",
+      "demonstration"
+    ],
+    "hint": "exhibition, demonstration, display"
+  },
+  {
+    "id": "n2-v-1310",
+    "word": "バック",
+    "reading": "バック",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "back",
+      "rear"
+    ],
+    "hint": "back"
+  },
+  {
+    "id": "n2-v-1311",
+    "word": "発想",
+    "reading": "はっそう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "way of thinking",
+      "approach"
+    ],
+    "hint": "idea; way of thinking (same as 考え方 (かんがえかた))"
+  },
+  {
+    "id": "n2-v-1312",
+    "word": "発電",
+    "reading": "はつでん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "generation of electricity",
+      "power generation"
+    ],
+    "hint": "generation (e.g., power)"
+  },
+  {
+    "id": "n2-v-1313",
+    "word": "発売",
+    "reading": "はつばい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sale",
+      "offering for sale",
+      "putting on sale"
+    ],
+    "hint": "sale"
+  },
+  {
+    "id": "n2-v-1314",
+    "word": "話し合い",
+    "reading": "はなしあい",
+    "alt": [
+      "話合い"
+    ],
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "discussion",
+      "talk",
+      "tête-à-tête"
+    ],
+    "hint": "discussion, talk; discussion, talk, conference"
+  },
+  {
+    "id": "n2-v-1315",
+    "word": "話し掛ける",
+    "reading": "はなしかける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to address (someone)",
+      "to accost a person",
+      "to talk (to someone)"
+    ],
+    "hint": "to accost a person, to talk (to someone)"
+  },
+  {
+    "id": "n2-v-1316",
+    "word": "話中",
+    "reading": "はなしちゅう",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "busy (phone)"
+    ],
+    "hint": "while talking, the line is busy"
+  },
+  {
+    "id": "n2-v-1317",
+    "word": "甚だしい",
+    "reading": "はなはだしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "extreme",
+      "excessive",
+      "terrible"
+    ],
+    "hint": "extreme, excessive, terrible"
+  },
+  {
+    "id": "n2-v-1318",
+    "word": "花火",
+    "reading": "はなび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fireworks"
+    ],
+    "hint": "fireworks"
+  },
+  {
+    "id": "n2-v-1319",
+    "word": "花嫁",
+    "reading": "はなよめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bride"
+    ],
+    "hint": "bride"
+  },
+  {
+    "id": "n2-v-1320",
+    "word": "ばね",
+    "reading": "ばね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spring (device)",
+      "spring (in one's legs)",
+      "bounce"
+    ],
+    "hint": "spring (e.g., coil, leaf)"
   }
 ]

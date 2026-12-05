@@ -1,300 +1,6 @@
 [
   {
     "id": "n2-v-1141",
-    "word": "低下",
-    "reading": "ていか",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "fall",
-      "decline",
-      "lowering"
-    ],
-    "hint": "fall, decline"
-  },
-  {
-    "id": "n2-v-1142",
-    "word": "定期券",
-    "reading": "ていきけん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "commuter pass",
-      "season ticket"
-    ],
-    "hint": "commuter pass, season ticket"
-  },
-  {
-    "id": "n2-v-1143",
-    "word": "定休日",
-    "reading": "ていきゅうび",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "regular holiday",
-      "fixed day off",
-      "regular closing day"
-    ],
-    "hint": "regular holiday"
-  },
-  {
-    "id": "n2-v-1144",
-    "word": "停止",
-    "reading": "ていし",
-    "pos": [
-      "n",
-      "vs",
-      "vi",
-      "vt"
-    ],
-    "en": [
-      "ceasing (movement, activity, etc.)",
-      "suspension (of operations)",
-      "interruption (e.g. of electricity supply)"
-    ],
-    "hint": "suspension, interruption, stoppage"
-  },
-  {
-    "id": "n2-v-1145",
-    "word": "停車",
-    "reading": "ていしゃ",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "stopping (of a train, car, etc.)",
-      "stop"
-    ],
-    "hint": "stopping (e.g., train)"
-  },
-  {
-    "id": "n2-v-1146",
-    "word": "出入り",
-    "reading": "でいり",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "going in and out",
-      "entering and exiting"
-    ],
-    "hint": "in and out, coming and going"
-  },
-  {
-    "id": "n2-v-1147",
-    "word": "出入口",
-    "reading": "でいりぐち",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "exit and entrance"
-    ],
-    "hint": "exit and entrance"
-  },
-  {
-    "id": "n2-v-1148",
-    "word": "出入り口",
-    "reading": "でいりぐち",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "exit and entrance"
-    ],
-    "hint": "exit and entrance"
-  },
-  {
-    "id": "n2-v-1149",
-    "word": "手入れ",
-    "reading": "ていれ",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "care",
-      "looking after",
-      "repair"
-    ],
-    "hint": "repairs, maintenance"
-  },
-  {
-    "id": "n2-v-1150",
-    "word": "出来上がり",
-    "reading": "できあがり",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "completion",
-      "finish"
-    ],
-    "hint": "be finished, ready"
-  },
-  {
-    "id": "n2-v-1151",
-    "word": "出来上がる",
-    "reading": "できあがる",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to be completed",
-      "to be finished",
-      "to be ready (e.g. to serve or eat)"
-    ],
-    "hint": "to be finished, to be ready"
-  },
-  {
-    "id": "n2-v-1152",
-    "word": "的確",
-    "reading": "てきかく",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "accurate",
-      "precise",
-      "exact"
-    ],
-    "hint": "precise, accurate"
-  },
-  {
-    "id": "n2-v-1153",
-    "word": "適確",
-    "reading": "てきかく",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "accurate",
-      "precise",
-      "exact"
-    ],
-    "hint": "precise, accurate"
-  },
-  {
-    "id": "n2-v-1154",
-    "word": "手首",
-    "reading": "てくび",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "wrist"
-    ],
-    "hint": "wrist"
-  },
-  {
-    "id": "n2-v-1155",
-    "word": "凸凹",
-    "reading": "でこぼこ",
-    "pos": [
-      "n",
-      "vs",
-      "vi",
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "unevenness",
-      "roughness",
-      "ruggedness"
-    ],
-    "hint": "unevenness, roughness, ruggedness"
-  },
-  {
-    "id": "n2-v-1156",
-    "word": "手頃",
-    "reading": "てごろ",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "handy",
-      "convenient",
-      "suitable",
-      "reasonable"
-    ],
-    "hint": "moderate, handy"
-  },
-  {
-    "id": "n2-v-1157",
-    "word": "手ごろ",
-    "reading": "てごろ",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "handy",
-      "convenient",
-      "suitable",
-      "reasonable"
-    ],
-    "hint": "handy, convenient suitable, reasoanble, moderate"
-  },
-  {
-    "id": "n2-v-1158",
-    "word": "弟子",
-    "reading": "でし",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "pupil",
-      "disciple",
-      "adherent"
-    ],
-    "hint": "pupil, disciple, apprentice"
-  },
-  {
-    "id": "n2-v-1159",
-    "word": "でたらめ",
-    "reading": "でたらめ",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "nonsense",
-      "irresponsible remark",
-      "codswallop"
-    ],
-    "hint": "irresponsible utterance, nonsense; random"
-  },
-  {
-    "id": "n2-v-1160",
-    "word": "手帳",
-    "reading": "てちょう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "notebook",
-      "memo pad",
-      "(pocket) diary"
-    ],
-    "hint": "notebook"
-  },
-  {
-    "id": "n2-v-1161",
     "word": "鉄橋",
     "reading": "てっきょう",
     "pos": [
@@ -307,7 +13,7 @@
     "hint": "iron bridge"
   },
   {
-    "id": "n2-v-1162",
+    "id": "n2-v-1142",
     "word": "手続き",
     "reading": "てつづき",
     "pos": [
@@ -321,7 +27,7 @@
     "hint": "procedure, (legal) process, formalities"
   },
   {
-    "id": "n2-v-1163",
+    "id": "n2-v-1143",
     "word": "鉄砲",
     "reading": "てっぽう",
     "pos": [
@@ -334,7 +40,7 @@
     "hint": "gun"
   },
   {
-    "id": "n2-v-1164",
+    "id": "n2-v-1144",
     "word": "テニスコート",
     "reading": "テニスコート",
     "pos": [
@@ -346,7 +52,7 @@
     "hint": "tennis court"
   },
   {
-    "id": "n2-v-1165",
+    "id": "n2-v-1145",
     "word": "手拭い",
     "reading": "てぬぐい",
     "pos": [
@@ -359,7 +65,7 @@
     "hint": "(hand) towel"
   },
   {
-    "id": "n2-v-1166",
+    "id": "n2-v-1146",
     "word": "手前",
     "reading": "てまえ",
     "pos": [
@@ -372,7 +78,7 @@
     "hint": "before, this side"
   },
   {
-    "id": "n2-v-1167",
+    "id": "n2-v-1147",
     "word": "出迎え",
     "reading": "でむかえ",
     "pos": [
@@ -386,7 +92,7 @@
     "hint": "meeting, reception"
   },
   {
-    "id": "n2-v-1168",
+    "id": "n2-v-1148",
     "word": "出迎える",
     "reading": "でむかえる",
     "pos": [
@@ -400,7 +106,7 @@
     "hint": "to meet, to greet"
   },
   {
-    "id": "n2-v-1169",
+    "id": "n2-v-1149",
     "word": "照らす",
     "reading": "てらす",
     "pos": [
@@ -414,7 +120,7 @@
     "hint": "to shine on, to illuminate"
   },
   {
-    "id": "n2-v-1170",
+    "id": "n2-v-1150",
     "word": "照る",
     "reading": "てる",
     "pos": [
@@ -427,7 +133,7 @@
     "hint": "to shine"
   },
   {
-    "id": "n2-v-1171",
+    "id": "n2-v-1151",
     "word": "展開",
     "reading": "てんかい",
     "pos": [
@@ -444,7 +150,7 @@
     "hint": "develop, expansion (opposite of compression)"
   },
   {
-    "id": "n2-v-1172",
+    "id": "n2-v-1152",
     "word": "伝記",
     "reading": "でんき",
     "pos": [
@@ -458,7 +164,7 @@
     "hint": "biography, life story"
   },
   {
-    "id": "n2-v-1173",
+    "id": "n2-v-1153",
     "word": "電球",
     "reading": "でんきゅう",
     "pos": [
@@ -470,7 +176,7 @@
     "hint": "light bulb"
   },
   {
-    "id": "n2-v-1174",
+    "id": "n2-v-1154",
     "word": "点数",
     "reading": "てんすう",
     "pos": [
@@ -484,7 +190,7 @@
     "hint": "marks, points, score"
   },
   {
-    "id": "n2-v-1175",
+    "id": "n2-v-1155",
     "word": "伝染",
     "reading": "でんせん",
     "pos": [
@@ -499,7 +205,7 @@
     "hint": "contagion"
   },
   {
-    "id": "n2-v-1176",
+    "id": "n2-v-1156",
     "word": "電池",
     "reading": "でんち",
     "pos": [
@@ -512,7 +218,7 @@
     "hint": "battery"
   },
   {
-    "id": "n2-v-1177",
+    "id": "n2-v-1157",
     "word": "電柱",
     "reading": "でんちゅう",
     "pos": [
@@ -526,7 +232,7 @@
     "hint": "telephone pole, telegraph pole, light pole"
   },
   {
-    "id": "n2-v-1178",
+    "id": "n2-v-1158",
     "word": "点々",
     "reading": "てんてん",
     "pos": [
@@ -540,7 +246,7 @@
     "hint": "here and there, little by little"
   },
   {
-    "id": "n2-v-1179",
+    "id": "n2-v-1159",
     "word": "転々",
     "reading": "てんてん",
     "pos": [
@@ -555,7 +261,7 @@
     "hint": "from one to another"
   },
   {
-    "id": "n2-v-1180",
+    "id": "n2-v-1160",
     "word": "天皇",
     "reading": "てんのう",
     "pos": [
@@ -567,7 +273,7 @@
     "hint": "Emperor of Japan"
   },
   {
-    "id": "n2-v-1181",
+    "id": "n2-v-1161",
     "word": "電波",
     "reading": "でんぱ",
     "pos": [
@@ -581,7 +287,7 @@
     "hint": "electro-magnetic wave"
   },
   {
-    "id": "n2-v-1182",
+    "id": "n2-v-1162",
     "word": "テンポ",
     "reading": "テンポ",
     "pos": [
@@ -593,7 +299,7 @@
     "hint": "tempo"
   },
   {
-    "id": "n2-v-1183",
+    "id": "n2-v-1163",
     "word": "電流",
     "reading": "でんりゅう",
     "pos": [
@@ -605,7 +311,7 @@
     "hint": "electric current"
   },
   {
-    "id": "n2-v-1184",
+    "id": "n2-v-1164",
     "word": "電力",
     "reading": "でんりょく",
     "pos": [
@@ -617,7 +323,7 @@
     "hint": "electric power"
   },
   {
-    "id": "n2-v-1185",
+    "id": "n2-v-1165",
     "word": "問い合わせ",
     "reading": "といあわせ",
     "pos": [
@@ -631,7 +337,7 @@
     "hint": "inquiry"
   },
   {
-    "id": "n2-v-1186",
+    "id": "n2-v-1166",
     "word": "銅",
     "reading": "どう",
     "pos": [
@@ -643,7 +349,7 @@
     "hint": "copper"
   },
   {
-    "id": "n2-v-1187",
+    "id": "n2-v-1167",
     "word": "同〜",
     "reading": "どう",
     "pos": [
@@ -656,7 +362,7 @@
     "hint": "same ~"
   },
   {
-    "id": "n2-v-1188",
+    "id": "n2-v-1168",
     "word": "どういたしまして",
     "reading": "どういたしまして",
     "pos": [
@@ -670,7 +376,7 @@
     "hint": "you are welcome, don't mention it"
   },
   {
-    "id": "n2-v-1189",
+    "id": "n2-v-1169",
     "word": "統一",
     "reading": "とういつ",
     "pos": [
@@ -686,7 +392,7 @@
     "hint": "unity, consolidation, uniformity"
   },
   {
-    "id": "n2-v-1190",
+    "id": "n2-v-1170",
     "word": "同格",
     "reading": "どうかく",
     "pos": [
@@ -701,7 +407,7 @@
     "hint": "the same rank, equality, apposition"
   },
   {
-    "id": "n2-v-1191",
+    "id": "n2-v-1171",
     "word": "峠",
     "reading": "とうげ",
     "pos": [
@@ -716,7 +422,7 @@
     "hint": "ridge, (mountain) pass, difficult part"
   },
   {
-    "id": "n2-v-1192",
+    "id": "n2-v-1172",
     "word": "統計",
     "reading": "とうけい",
     "pos": [
@@ -730,7 +436,7 @@
     "hint": "statistics"
   },
   {
-    "id": "n2-v-1193",
+    "id": "n2-v-1173",
     "word": "動作",
     "reading": "どうさ",
     "pos": [
@@ -744,7 +450,7 @@
     "hint": "action, movements, motions"
   },
   {
-    "id": "n2-v-1194",
+    "id": "n2-v-1174",
     "word": "東西",
     "reading": "とうざい",
     "pos": [
@@ -759,7 +465,7 @@
     "hint": "East and West, whole country"
   },
   {
-    "id": "n2-v-1195",
+    "id": "n2-v-1175",
     "word": "当日",
     "reading": "とうじつ",
     "pos": [
@@ -774,7 +480,7 @@
     "hint": "appointed day, very day"
   },
   {
-    "id": "n2-v-1196",
+    "id": "n2-v-1176",
     "word": "投書",
     "reading": "とうしょ",
     "pos": [
@@ -789,7 +495,7 @@
     "hint": "letter to the editor, letter from a reader, contribution"
   },
   {
-    "id": "n2-v-1197",
+    "id": "n2-v-1177",
     "word": "登場",
     "reading": "とうじょう",
     "pos": [
@@ -804,7 +510,7 @@
     "hint": "entry (on stage)"
   },
   {
-    "id": "n2-v-1198",
+    "id": "n2-v-1178",
     "word": "どうせ",
     "reading": "どうせ",
     "pos": [
@@ -818,7 +524,7 @@
     "hint": "anyhow, in any case, at any rate"
   },
   {
-    "id": "n2-v-1199",
+    "id": "n2-v-1179",
     "word": "灯台",
     "reading": "とうだい",
     "pos": [
@@ -830,7 +536,7 @@
     "hint": "lighthouse"
   },
   {
-    "id": "n2-v-1200",
+    "id": "n2-v-1180",
     "word": "盗難",
     "reading": "とうなん",
     "pos": [
@@ -841,5 +547,296 @@
       "robbery"
     ],
     "hint": "theft, robbery"
+  },
+  {
+    "id": "n2-v-1181",
+    "word": "当番",
+    "reading": "とうばん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "being on duty",
+      "person on duty",
+      "one's turn"
+    ],
+    "hint": "being on duty"
+  },
+  {
+    "id": "n2-v-1182",
+    "word": "等分",
+    "reading": "とうぶん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "division into equal parts",
+      "equal parts"
+    ],
+    "hint": "division into equal parts"
+  },
+  {
+    "id": "n2-v-1183",
+    "word": "透明",
+    "reading": "とうめい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "transparent",
+      "clear"
+    ],
+    "hint": "transparency, cleanness"
+  },
+  {
+    "id": "n2-v-1184",
+    "word": "灯油",
+    "reading": "とうゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kerosene",
+      "paraffin",
+      "lamp oil"
+    ],
+    "hint": "lamp oil, kerosene"
+  },
+  {
+    "id": "n2-v-1185",
+    "word": "童話",
+    "reading": "どうわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "children's story",
+      "fairy tale"
+    ],
+    "hint": "fairy tale"
+  },
+  {
+    "id": "n2-v-1186",
+    "word": "通り掛かる",
+    "reading": "とおりかかる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to happen to pass by"
+    ],
+    "hint": "to happen to pass by"
+  },
+  {
+    "id": "n2-v-1187",
+    "word": "溶かす",
+    "reading": "とかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to melt",
+      "to liquefy",
+      "to thaw",
+      "to dissolve (in a liquid)"
+    ],
+    "hint": "to melt, to dissolve"
+  },
+  {
+    "id": "n2-v-1188",
+    "word": "尖る",
+    "reading": "とがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to taper to a point",
+      "to become pointed",
+      "to become sharp"
+    ],
+    "hint": "to taper to a point, to become sharp"
+  },
+  {
+    "id": "n2-v-1189",
+    "word": "どきどき",
+    "reading": "どきどき",
+    "pos": [
+      "vs"
+    ],
+    "en": [
+      "to beat fast (of one's heart)",
+      "to throb",
+      "to pound"
+    ],
+    "hint": "throb, beat (fast)"
+  },
+  {
+    "id": "n2-v-1190",
+    "word": "特殊",
+    "reading": "とくしゅ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "special",
+      "particular",
+      "peculiar"
+    ],
+    "hint": "special, unique"
+  },
+  {
+    "id": "n2-v-1191",
+    "word": "特色",
+    "reading": "とくしょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "characteristic",
+      "(distinctive) feature",
+      "peculiarity"
+    ],
+    "hint": "characteristic, feature"
+  },
+  {
+    "id": "n2-v-1192",
+    "word": "特定",
+    "reading": "とくてい",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "specific",
+      "particular",
+      "designated"
+    ],
+    "hint": "specific, special, particular"
+  },
+  {
+    "id": "n2-v-1193",
+    "word": "特売",
+    "reading": "とくばい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "special sale",
+      "bargain sale"
+    ],
+    "hint": "special sale"
+  },
+  {
+    "id": "n2-v-1194",
+    "word": "溶け込む",
+    "reading": "とけこむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to melt into",
+      "to dissolve into",
+      "to merge into"
+    ],
+    "hint": "to melt into; to become a part of"
+  },
+  {
+    "id": "n2-v-1195",
+    "word": "退ける",
+    "reading": "どける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to put something out of the way",
+      "to move (something, someone) aside"
+    ],
+    "hint": "to dislodge, to put something out of the way"
+  },
+  {
+    "id": "n2-v-1196",
+    "word": "床の間",
+    "reading": "とこのま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tokonoma",
+      "alcove where art or flowers are displayed"
+    ],
+    "hint": "alcove"
+  },
+  {
+    "id": "n2-v-1197",
+    "word": "ところどころ",
+    "reading": "ところどころ",
+    "alt": [
+      "所々"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "here and there",
+      "in places"
+    ],
+    "hint": "here and there, some parts (of something)"
+  },
+  {
+    "id": "n2-v-1198",
+    "word": "都心",
+    "reading": "としん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "city centre (esp. of Tokyo)",
+      "heart of a city",
+      "downtown area"
+    ],
+    "hint": "heart (of city)"
+  },
+  {
+    "id": "n2-v-1199",
+    "word": "戸棚",
+    "reading": "とだな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cupboard",
+      "locker",
+      "closet"
+    ],
+    "hint": "cupboard, cabinet"
+  },
+  {
+    "id": "n2-v-1200",
+    "word": "とっくに",
+    "reading": "とっくに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "long ago",
+      "a long time ago",
+      "already"
+    ],
+    "hint": "long ago, already, a long time ago"
   }
 ]

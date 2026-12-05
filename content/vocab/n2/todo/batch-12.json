@@ -1,181 +1,6 @@
 [
   {
     "id": "n2-v-0661",
-    "word": "索引",
-    "reading": "さくいん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "index (in a book)"
-    ],
-    "hint": "index, indices"
-  },
-  {
-    "id": "n2-v-0662",
-    "word": "作者",
-    "reading": "さくしゃ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "creator (of a work)",
-      "author",
-      "writer"
-    ],
-    "hint": "author, artist"
-  },
-  {
-    "id": "n2-v-0663",
-    "word": "削除",
-    "reading": "さくじょ",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "deletion",
-      "elimination",
-      "erasure"
-    ],
-    "hint": "elimination, deletion"
-  },
-  {
-    "id": "n2-v-0664",
-    "word": "作成",
-    "reading": "さくせい",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "making (a report, plan, contract, etc.)",
-      "drawing up",
-      "writing out"
-    ],
-    "hint": "creation, preparation, to make"
-  },
-  {
-    "id": "n2-v-0665",
-    "word": "作製",
-    "reading": "さくせい",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "manufacture",
-      "production"
-    ],
-    "hint": "manufacture, production"
-  },
-  {
-    "id": "n2-v-0666",
-    "word": "探る",
-    "reading": "さぐる",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to feel around for",
-      "to fumble for",
-      "to grope for"
-    ],
-    "hint": "to search, to look for, investigate"
-  },
-  {
-    "id": "n2-v-0667",
-    "word": "ささやく",
-    "reading": "ささやく",
-    "alt": [
-      "囁く"
-    ],
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "en": [
-      "to whisper",
-      "to murmur"
-    ],
-    "hint": "to whisper, to murmur"
-  },
-  {
-    "id": "n2-v-0668",
-    "word": "さじ",
-    "reading": "さじ",
-    "alt": [
-      "匙"
-    ],
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "spoon"
-    ],
-    "hint": "spoon"
-  },
-  {
-    "id": "n2-v-0669",
-    "word": "座敷",
-    "reading": "ざしき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "tatami room",
-      "tatami mat room",
-      "formal Japanese room"
-    ],
-    "hint": "tatami room"
-  },
-  {
-    "id": "n2-v-0670",
-    "word": "差し支え",
-    "reading": "さしつかえ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "hindrance",
-      "impediment"
-    ],
-    "hint": "hindrance, impediment"
-  },
-  {
-    "id": "n2-v-0671",
-    "word": "差し引き",
-    "reading": "さしひき",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "deduction",
-      "subtraction",
-      "balance"
-    ],
-    "hint": "deduction, balance"
-  },
-  {
-    "id": "n2-v-0672",
-    "word": "刺身",
-    "reading": "さしみ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "sashimi (raw sliced fish, shellfish or crustaceans)"
-    ],
-    "hint": "sliced raw fish"
-  },
-  {
-    "id": "n2-v-0673",
     "word": "さすが",
     "reading": "さすが",
     "alt": [
@@ -193,7 +18,7 @@
     "hint": "indeed, truly, as one would expect"
   },
   {
-    "id": "n2-v-0674",
+    "id": "n2-v-0662",
     "word": "撮影",
     "reading": "さつえい",
     "pos": [
@@ -209,7 +34,7 @@
     "hint": "photographing"
   },
   {
-    "id": "n2-v-0675",
+    "id": "n2-v-0663",
     "word": "雑音",
     "reading": "ざつおん",
     "pos": [
@@ -223,7 +48,7 @@
     "hint": "noise (jarring, grating)"
   },
   {
-    "id": "n2-v-0676",
+    "id": "n2-v-0664",
     "word": "さっさと",
     "reading": "さっさと",
     "pos": [
@@ -237,7 +62,7 @@
     "hint": "quickly"
   },
   {
-    "id": "n2-v-0677",
+    "id": "n2-v-0665",
     "word": "早速",
     "reading": "さっそく",
     "pos": [
@@ -251,7 +76,7 @@
     "hint": "at once, immediately, promptly"
   },
   {
-    "id": "n2-v-0678",
+    "id": "n2-v-0666",
     "word": "錆",
     "reading": "さび",
     "pos": [
@@ -263,7 +88,7 @@
     "hint": "rust (color)"
   },
   {
-    "id": "n2-v-0679",
+    "id": "n2-v-0667",
     "word": "錆びる",
     "reading": "さびる",
     "pos": [
@@ -277,7 +102,7 @@
     "hint": "to rust, to become rusty"
   },
   {
-    "id": "n2-v-0680",
+    "id": "n2-v-0668",
     "word": "座布団",
     "reading": "ざぶとん",
     "pos": [
@@ -289,7 +114,7 @@
     "hint": "cushion (Japanese)"
   },
   {
-    "id": "n2-v-0681",
+    "id": "n2-v-0669",
     "word": "妨げる",
     "reading": "さまたげる",
     "pos": [
@@ -304,7 +129,7 @@
     "hint": "to disturb, to prevent"
   },
   {
-    "id": "n2-v-0682",
+    "id": "n2-v-0670",
     "word": "さようなら",
     "reading": "さようなら",
     "pos": [
@@ -318,7 +143,7 @@
     "hint": "good-bye"
   },
   {
-    "id": "n2-v-0683",
+    "id": "n2-v-0671",
     "word": "サラリーマン",
     "reading": "サラリーマン",
     "pos": [
@@ -332,7 +157,7 @@
     "hint": "salaryman; company employee"
   },
   {
-    "id": "n2-v-0684",
+    "id": "n2-v-0672",
     "word": "騒がしい",
     "reading": "さわがしい",
     "pos": [
@@ -345,7 +170,7 @@
     "hint": "noisy"
   },
   {
-    "id": "n2-v-0685",
+    "id": "n2-v-0673",
     "word": "さわやか",
     "reading": "さわやか",
     "pos": [
@@ -359,7 +184,7 @@
     "hint": "fresh, refreshing"
   },
   {
-    "id": "n2-v-0686",
+    "id": "n2-v-0674",
     "word": "三角",
     "reading": "さんかく",
     "pos": [
@@ -372,7 +197,7 @@
     "hint": "triangle, triangular"
   },
   {
-    "id": "n2-v-0687",
+    "id": "n2-v-0675",
     "word": "算数",
     "reading": "さんすう",
     "pos": [
@@ -384,7 +209,7 @@
     "hint": "arithmetic"
   },
   {
-    "id": "n2-v-0688",
+    "id": "n2-v-0676",
     "word": "産地",
     "reading": "さんち",
     "pos": [
@@ -398,7 +223,7 @@
     "hint": "producing area"
   },
   {
-    "id": "n2-v-0689",
+    "id": "n2-v-0677",
     "word": "サンプル",
     "reading": "サンプル",
     "pos": [
@@ -412,7 +237,7 @@
     "hint": "sample"
   },
   {
-    "id": "n2-v-0690",
+    "id": "n2-v-0678",
     "word": "山林",
     "reading": "さんりん",
     "pos": [
@@ -427,7 +252,7 @@
     "hint": "mountain forest"
   },
   {
-    "id": "n2-v-0691",
+    "id": "n2-v-0679",
     "word": "シーズン",
     "reading": "シーズン",
     "pos": [
@@ -440,7 +265,7 @@
     "hint": "season (sporting)"
   },
   {
-    "id": "n2-v-0692",
+    "id": "n2-v-0680",
     "word": "シーツ",
     "reading": "シーツ",
     "pos": [
@@ -453,7 +278,7 @@
     "hint": "sheet"
   },
   {
-    "id": "n2-v-0693",
+    "id": "n2-v-0681",
     "word": "仕上がる",
     "reading": "しあがる",
     "pos": [
@@ -468,7 +293,7 @@
     "hint": "to be finished"
   },
   {
-    "id": "n2-v-0694",
+    "id": "n2-v-0682",
     "word": "明明後日",
     "reading": "しあさって",
     "pos": [
@@ -482,7 +307,7 @@
     "hint": "two days after tomorrow"
   },
   {
-    "id": "n2-v-0695",
+    "id": "n2-v-0683",
     "word": "寺院",
     "reading": "じいん",
     "pos": [
@@ -494,7 +319,7 @@
     "hint": "temple"
   },
   {
-    "id": "n2-v-0696",
+    "id": "n2-v-0684",
     "word": "しいんと",
     "reading": "しいんと",
     "pos": [
@@ -508,7 +333,7 @@
     "hint": "silent (as the grave), (deathly) quiet"
   },
   {
-    "id": "n2-v-0697",
+    "id": "n2-v-0685",
     "word": "自衛",
     "reading": "じえい",
     "pos": [
@@ -525,7 +350,7 @@
     "hint": "self-defense"
   },
   {
-    "id": "n2-v-0698",
+    "id": "n2-v-0686",
     "word": "塩辛",
     "reading": "しおから",
     "pos": [
@@ -537,7 +362,7 @@
     "hint": "salty (taste)"
   },
   {
-    "id": "n2-v-0699",
+    "id": "n2-v-0687",
     "word": "塩辛い",
     "reading": "しおからい",
     "pos": [
@@ -550,7 +375,7 @@
     "hint": "salty (taste)"
   },
   {
-    "id": "n2-v-0700",
+    "id": "n2-v-0688",
     "word": "司会",
     "reading": "しかい",
     "pos": [
@@ -564,7 +389,7 @@
     "hint": "host, chairperson"
   },
   {
-    "id": "n2-v-0701",
+    "id": "n2-v-0689",
     "word": "四角い",
     "reading": "しかくい",
     "pos": [
@@ -577,7 +402,7 @@
     "hint": "square"
   },
   {
-    "id": "n2-v-0702",
+    "id": "n2-v-0690",
     "word": "仕方がない",
     "reading": "しかたがない",
     "pos": [
@@ -592,7 +417,7 @@
     "hint": "it can't be helped, it's inevitable"
   },
   {
-    "id": "n2-v-0703",
+    "id": "n2-v-0691",
     "word": "時間割",
     "reading": "じかんわり",
     "pos": [
@@ -605,7 +430,7 @@
     "hint": "timetable, schedule"
   },
   {
-    "id": "n2-v-0704",
+    "id": "n2-v-0692",
     "word": "敷地",
     "reading": "しきち",
     "pos": [
@@ -619,7 +444,7 @@
     "hint": "site"
   },
   {
-    "id": "n2-v-0705",
+    "id": "n2-v-0693",
     "word": "敷く",
     "reading": "しく",
     "pos": [
@@ -633,7 +458,7 @@
     "hint": "to spread out, to lay out"
   },
   {
-    "id": "n2-v-0706",
+    "id": "n2-v-0694",
     "word": "茂る",
     "reading": "しげる",
     "pos": [
@@ -648,7 +473,7 @@
     "hint": "to grow thick"
   },
   {
-    "id": "n2-v-0707",
+    "id": "n2-v-0695",
     "word": "持参",
     "reading": "じさん",
     "pos": [
@@ -664,7 +489,7 @@
     "hint": "bringing, taking, carrying"
   },
   {
-    "id": "n2-v-0708",
+    "id": "n2-v-0696",
     "word": "磁石",
     "reading": "じしゃく",
     "pos": [
@@ -677,7 +502,7 @@
     "hint": "magnet"
   },
   {
-    "id": "n2-v-0709",
+    "id": "n2-v-0697",
     "word": "四捨五入",
     "reading": "ししゃごにゅう",
     "pos": [
@@ -694,7 +519,7 @@
     "hint": "rounding up (fractions)"
   },
   {
-    "id": "n2-v-0710",
+    "id": "n2-v-0698",
     "word": "始終",
     "reading": "しじゅう",
     "pos": [
@@ -709,7 +534,7 @@
     "hint": "continuously, always, constantly"
   },
   {
-    "id": "n2-v-0711",
+    "id": "n2-v-0699",
     "word": "自習",
     "reading": "じしゅう",
     "pos": [
@@ -724,7 +549,7 @@
     "hint": "self-study"
   },
   {
-    "id": "n2-v-0712",
+    "id": "n2-v-0700",
     "word": "静まる",
     "reading": "しずまる",
     "pos": [
@@ -740,7 +565,7 @@
     "hint": "to quieten down, to calm down"
   },
   {
-    "id": "n2-v-0713",
+    "id": "n2-v-0701",
     "word": "姿勢",
     "reading": "しせい",
     "pos": [
@@ -755,7 +580,7 @@
     "hint": "attitude; posture"
   },
   {
-    "id": "n2-v-0714",
+    "id": "n2-v-0702",
     "word": "自然科学",
     "reading": "しぜんかがく",
     "pos": [
@@ -767,7 +592,7 @@
     "hint": "natural science"
   },
   {
-    "id": "n2-v-0715",
+    "id": "n2-v-0703",
     "word": "時速",
     "reading": "じそく",
     "pos": [
@@ -779,7 +604,7 @@
     "hint": "speed (per hour)"
   },
   {
-    "id": "n2-v-0716",
+    "id": "n2-v-0704",
     "word": "子孫",
     "reading": "しそん",
     "pos": [
@@ -793,7 +618,7 @@
     "hint": "descendant, offspring"
   },
   {
-    "id": "n2-v-0717",
+    "id": "n2-v-0705",
     "word": "死体",
     "reading": "したい",
     "pos": [
@@ -807,7 +632,7 @@
     "hint": "corpse"
   },
   {
-    "id": "n2-v-0718",
+    "id": "n2-v-0706",
     "word": "下書き",
     "reading": "したがき",
     "pos": [
@@ -821,7 +646,7 @@
     "hint": "rough copy, draft"
   },
   {
-    "id": "n2-v-0719",
+    "id": "n2-v-0707",
     "word": "自宅",
     "reading": "じたく",
     "pos": [
@@ -834,7 +659,7 @@
     "hint": "one's own home (same as 自分の家 (じぶんのいえ))"
   },
   {
-    "id": "n2-v-0720",
+    "id": "n2-v-0708",
     "word": "下町",
     "reading": "したまち",
     "pos": [
@@ -844,5 +669,177 @@
       "low-lying part of a city (usu. containing shops, factories, etc.)"
     ],
     "hint": "old parts of town"
+  },
+  {
+    "id": "n2-v-0709",
+    "word": "自治",
+    "reading": "じち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "self-government",
+      "autonomy"
+    ],
+    "hint": "self-government, autonomy"
+  },
+  {
+    "id": "n2-v-0710",
+    "word": "実感",
+    "reading": "じっかん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "real feeling",
+      "actual feeling",
+      "to actually feel",
+      "to have a real feeling (that ...)"
+    ],
+    "hint": "feelings, realization"
+  },
+  {
+    "id": "n2-v-0711",
+    "word": "湿気",
+    "reading": "しっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moisture",
+      "humidity",
+      "dampness"
+    ],
+    "hint": "moisture, humidity, dampness"
+  },
+  {
+    "id": "n2-v-0712",
+    "word": "しつこい",
+    "reading": "しつこい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "insistent",
+      "obstinate",
+      "persistent"
+    ],
+    "hint": "insistent, obstinate"
+  },
+  {
+    "id": "n2-v-0713",
+    "word": "実習",
+    "reading": "じっしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "practice (in the field)",
+      "training (esp. practical and hands-on)",
+      "practical exercise"
+    ],
+    "hint": "practice, training"
+  },
+  {
+    "id": "n2-v-0714",
+    "word": "実績",
+    "reading": "じっせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "achievements",
+      "actual results",
+      "accomplishments"
+    ],
+    "hint": "achievements, actual results"
+  },
+  {
+    "id": "n2-v-0715",
+    "word": "執筆",
+    "reading": "しっぴつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "writing",
+      "authoring"
+    ],
+    "hint": "writing"
+  },
+  {
+    "id": "n2-v-0716",
+    "word": "実物",
+    "reading": "じつぶつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "real thing",
+      "original",
+      "actual"
+    ],
+    "hint": "an actual thing"
+  },
+  {
+    "id": "n2-v-0717",
+    "word": "しっぽ",
+    "reading": "しっぽ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tail (of an animal)"
+    ],
+    "hint": "tail (animal)"
+  },
+  {
+    "id": "n2-v-0718",
+    "word": "実用",
+    "reading": "じつよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "practical use",
+      "utility"
+    ],
+    "hint": "practical use, utility"
+  },
+  {
+    "id": "n2-v-0719",
+    "word": "実例",
+    "reading": "じつれい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "example",
+      "illustration",
+      "precedent"
+    ],
+    "hint": "example, instance"
+  },
+  {
+    "id": "n2-v-0720",
+    "word": "しつれいしました",
+    "reading": "しつれいしました",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "my apologies",
+      "I'm sorry",
+      "excuse me"
+    ],
+    "hint": "Excuse me., I'm sorry."
   }
 ]

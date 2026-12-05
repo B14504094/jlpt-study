@@ -1,496 +1,6 @@
 [
   {
     "id": "n2-v-1561",
-    "word": "街角",
-    "reading": "まちかど",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "street corner"
-    ],
-    "hint": "street corner"
-  },
-  {
-    "id": "n2-v-1562",
-    "word": "真っ暗",
-    "reading": "まっくら",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "pitch-dark",
-      "pitch-black",
-      "completely dark"
-    ],
-    "hint": "total darkness"
-  },
-  {
-    "id": "n2-v-1563",
-    "word": "真っ黒",
-    "reading": "まっくろ",
-    "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "pitch-black",
-      "jet-black",
-      "black"
-    ],
-    "hint": "pitch black"
-  },
-  {
-    "id": "n2-v-1564",
-    "word": "真っ青",
-    "reading": "まっさお",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "deep blue",
-      "bright blue",
-      "ghastly pale",
-      "pallid"
-    ],
-    "hint": "deep blue, ghastly pale"
-  },
-  {
-    "id": "n2-v-1565",
-    "word": "真っ先",
-    "reading": "まっさき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "the head",
-      "the foremost",
-      "beginning"
-    ],
-    "hint": "foremost, beginning"
-  },
-  {
-    "id": "n2-v-1566",
-    "word": "真っ白",
-    "reading": "まっしろ",
-    "pos": [
-      "n",
-      "adj-na",
-      "adj-no"
-    ],
-    "en": [
-      "pure white"
-    ],
-    "hint": "pure white"
-  },
-  {
-    "id": "n2-v-1567",
-    "word": "祭る",
-    "reading": "まつる",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to deify",
-      "to enshrine"
-    ],
-    "hint": "to deify, to enshrine"
-  },
-  {
-    "id": "n2-v-1568",
-    "word": "窓口",
-    "reading": "まどぐち",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "counter",
-      "window",
-      "teller window"
-    ],
-    "hint": "(ticket) window"
-  },
-  {
-    "id": "n2-v-1569",
-    "word": "真似る",
-    "reading": "まねる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to mimic",
-      "to imitate"
-    ],
-    "hint": "to mimic, to imitate"
-  },
-  {
-    "id": "n2-v-1570",
-    "word": "まぶた",
-    "reading": "まぶた",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "eyelid"
-    ],
-    "hint": "eyelids"
-  },
-  {
-    "id": "n2-v-1571",
-    "word": "マフラー",
-    "reading": "マフラー",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "(thick) scarf",
-      "muffler"
-    ],
-    "hint": "a winter scarf"
-  },
-  {
-    "id": "n2-v-1572",
-    "word": "まもなく",
-    "reading": "まもなく",
-    "alt": [
-      "間も無く",
-      "間もなく"
-    ],
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "soon",
-      "shortly",
-      "before long"
-    ],
-    "hint": "soon, in a short time; soon, shortly, before long, in a short time, in a little while"
-  },
-  {
-    "id": "n2-v-1573",
-    "word": "マラソン",
-    "reading": "マラソン",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "marathon"
-    ],
-    "hint": "marathon"
-  },
-  {
-    "id": "n2-v-1574",
-    "word": "まれ",
-    "reading": "まれ",
-    "alt": [
-      "稀"
-    ],
-    "pos": [
-      "adj-na"
-    ],
-    "en": [
-      "rare",
-      "seldom"
-    ],
-    "hint": "rare, seldom"
-  },
-  {
-    "id": "n2-v-1575",
-    "word": "回り道",
-    "reading": "まわりみち",
-    "pos": [
-      "n",
-      "vs"
-    ],
-    "en": [
-      "detour",
-      "circuitous route",
-      "diversion"
-    ],
-    "hint": "detour"
-  },
-  {
-    "id": "n2-v-1576",
-    "word": "満員",
-    "reading": "まんいん",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "full house",
-      "no vacancy",
-      "sold out"
-    ],
-    "hint": "full house, no vacancy, sold out"
-  },
-  {
-    "id": "n2-v-1577",
-    "word": "マンション",
-    "reading": "マンション",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "condominium (usu. mid or high-rise)",
-      "apartment building",
-      "apartment house"
-    ],
-    "hint": "multistory apartment house, condominium"
-  },
-  {
-    "id": "n2-v-1578",
-    "word": "満点",
-    "reading": "まんてん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "perfect score",
-      "full marks"
-    ],
-    "hint": "perfect score"
-  },
-  {
-    "id": "n2-v-1579",
-    "word": "未〜",
-    "reading": "み",
-    "pos": [
-      "pref"
-    ],
-    "en": [
-      "not yet",
-      "un-"
-    ],
-    "hint": "not yet ~"
-  },
-  {
-    "id": "n2-v-1580",
-    "word": "見上げる",
-    "reading": "みあげる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to look up to",
-      "to admire",
-      "to respect"
-    ],
-    "hint": "to look up at, to admire"
-  },
-  {
-    "id": "n2-v-1581",
-    "word": "見送る",
-    "reading": "みおくる",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to see (someone) off",
-      "to escort"
-    ],
-    "hint": "to see off; to escort; to let pass"
-  },
-  {
-    "id": "n2-v-1582",
-    "word": "見下ろす",
-    "reading": "みおろす",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "en": [
-      "to overlook",
-      "to command a view of",
-      "to look down on"
-    ],
-    "hint": "to overlook, to look down on something"
-  },
-  {
-    "id": "n2-v-1583",
-    "word": "見掛け",
-    "reading": "みかけ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "outward appearance"
-    ],
-    "hint": "outward appearance"
-  },
-  {
-    "id": "n2-v-1584",
-    "word": "三日月",
-    "reading": "みかづき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "crescent moon",
-      "young moon"
-    ],
-    "hint": "crescent moon"
-  },
-  {
-    "id": "n2-v-1585",
-    "word": "岬",
-    "reading": "みさき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "cape (on coast)"
-    ],
-    "hint": "cape (on coast)"
-  },
-  {
-    "id": "n2-v-1586",
-    "word": "みじめ",
-    "reading": "みじめ",
-    "pos": [
-      "adj-na"
-    ],
-    "en": [
-      "miserable",
-      "wretched",
-      "unhappy"
-    ],
-    "hint": "sad, pitiful, wretched"
-  },
-  {
-    "id": "n2-v-1587",
-    "word": "惨め",
-    "reading": "みじめ",
-    "pos": [
-      "adj-na"
-    ],
-    "en": [
-      "miserable",
-      "wretched",
-      "unhappy"
-    ],
-    "hint": "miserable, wretched, unhappy, sad, pitiable"
-  },
-  {
-    "id": "n2-v-1588",
-    "word": "ミシン",
-    "reading": "ミシン",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "sewing machine"
-    ],
-    "hint": "sewing machine"
-  },
-  {
-    "id": "n2-v-1589",
-    "word": "自ら",
-    "reading": "みずから",
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "oneself",
-      "for oneself",
-      "personally"
-    ],
-    "hint": "for one's self, personally"
-  },
-  {
-    "id": "n2-v-1590",
-    "word": "水着",
-    "reading": "みずぎ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "bathing suit",
-      "swimsuit",
-      "swimmers"
-    ],
-    "hint": "bathing suit (woman's)"
-  },
-  {
-    "id": "n2-v-1591",
-    "word": "店屋",
-    "reading": "みせや",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "store",
-      "shop"
-    ],
-    "hint": "store, shop"
-  },
-  {
-    "id": "n2-v-1592",
-    "word": "見出し",
-    "reading": "みだし",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "heading",
-      "headline",
-      "title",
-      "index"
-    ],
-    "hint": "heading, index"
-  },
-  {
-    "id": "n2-v-1593",
-    "word": "道順",
-    "reading": "みちじゅん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "route",
-      "way",
-      "course"
-    ],
-    "hint": "itinerary, route"
-  },
-  {
-    "id": "n2-v-1594",
-    "word": "みっともない",
-    "reading": "みっともない",
-    "pos": [
-      "adj-i"
-    ],
-    "en": [
-      "shameful",
-      "disgraceful",
-      "unsightly"
-    ],
-    "hint": "shameful, indecent"
-  },
-  {
-    "id": "n2-v-1595",
-    "word": "見詰める",
-    "reading": "みつめる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "en": [
-      "to stare (at)",
-      "to gaze (at)",
-      "to look hard (at)"
-    ],
-    "hint": "to stare at, to gaze at"
-  },
-  {
-    "id": "n2-v-1596",
     "word": "見直す",
     "reading": "みなおす",
     "pos": [
@@ -503,7 +13,7 @@
     "hint": "to look over again, to review"
   },
   {
-    "id": "n2-v-1597",
+    "id": "n2-v-1562",
     "word": "見慣れる",
     "reading": "みなれる",
     "pos": [
@@ -518,7 +28,7 @@
     "hint": "to become used to seeing, to be familiar with"
   },
   {
-    "id": "n2-v-1598",
+    "id": "n2-v-1563",
     "word": "醜い",
     "reading": "みにくい",
     "pos": [
@@ -532,7 +42,7 @@
     "hint": "ugly"
   },
   {
-    "id": "n2-v-1599",
+    "id": "n2-v-1564",
     "word": "実る",
     "reading": "みのる",
     "pos": [
@@ -546,7 +56,7 @@
     "hint": "to bear fruit, to ripen"
   },
   {
-    "id": "n2-v-1600",
+    "id": "n2-v-1565",
     "word": "身分",
     "reading": "みぶん",
     "pos": [
@@ -560,7 +70,7 @@
     "hint": "position, status"
   },
   {
-    "id": "n2-v-1601",
+    "id": "n2-v-1566",
     "word": "見本",
     "reading": "みほん",
     "pos": [
@@ -575,7 +85,7 @@
     "hint": "sample"
   },
   {
-    "id": "n2-v-1602",
+    "id": "n2-v-1567",
     "word": "見舞う",
     "reading": "みまう",
     "pos": [
@@ -590,7 +100,7 @@
     "hint": "to ask after (health), to visit"
   },
   {
-    "id": "n2-v-1603",
+    "id": "n2-v-1568",
     "word": "未満",
     "reading": "みまん",
     "pos": [
@@ -606,7 +116,7 @@
     "hint": "less than, insufficient"
   },
   {
-    "id": "n2-v-1604",
+    "id": "n2-v-1569",
     "word": "名字",
     "reading": "みょうじ",
     "pos": [
@@ -620,7 +130,7 @@
     "hint": "surname, family name"
   },
   {
-    "id": "n2-v-1605",
+    "id": "n2-v-1570",
     "word": "ミリ",
     "reading": "ミリ",
     "pos": [
@@ -633,7 +143,7 @@
     "hint": "milli-"
   },
   {
-    "id": "n2-v-1606",
+    "id": "n2-v-1571",
     "word": "民間",
     "reading": "みんかん",
     "pos": [
@@ -648,7 +158,7 @@
     "hint": "private, civilian"
   },
   {
-    "id": "n2-v-1607",
+    "id": "n2-v-1572",
     "word": "民主〜",
     "reading": "みんしゅ",
     "pos": [
@@ -660,7 +170,7 @@
     "hint": "democratic"
   },
   {
-    "id": "n2-v-1608",
+    "id": "n2-v-1573",
     "word": "民謡",
     "reading": "みんよう",
     "pos": [
@@ -673,7 +183,7 @@
     "hint": "folk song, popular song"
   },
   {
-    "id": "n2-v-1609",
+    "id": "n2-v-1574",
     "word": "無限",
     "reading": "むげん",
     "pos": [
@@ -687,7 +197,7 @@
     "hint": "infinite"
   },
   {
-    "id": "n2-v-1610",
+    "id": "n2-v-1575",
     "word": "無地",
     "reading": "むじ",
     "pos": [
@@ -702,7 +212,7 @@
     "hint": "plain"
   },
   {
-    "id": "n2-v-1611",
+    "id": "n2-v-1576",
     "word": "矛盾",
     "reading": "むじゅん",
     "pos": [
@@ -717,7 +227,7 @@
     "hint": "contradiction, inconsistency"
   },
   {
-    "id": "n2-v-1612",
+    "id": "n2-v-1577",
     "word": "無数",
     "reading": "むすう",
     "pos": [
@@ -733,7 +243,7 @@
     "hint": "countless number, infinite number"
   },
   {
-    "id": "n2-v-1613",
+    "id": "n2-v-1578",
     "word": "紫",
     "reading": "むらさき",
     "pos": [
@@ -747,7 +257,7 @@
     "hint": "purple color, violet"
   },
   {
-    "id": "n2-v-1614",
+    "id": "n2-v-1579",
     "word": "群れ",
     "reading": "むれ",
     "pos": [
@@ -761,7 +271,7 @@
     "hint": "crowd, flock, herd"
   },
   {
-    "id": "n2-v-1615",
+    "id": "n2-v-1580",
     "word": "姪",
     "reading": "めい",
     "pos": [
@@ -773,7 +283,7 @@
     "hint": "niece"
   },
   {
-    "id": "n2-v-1616",
+    "id": "n2-v-1581",
     "word": "名作",
     "reading": "めいさく",
     "pos": [
@@ -786,7 +296,7 @@
     "hint": "masterpiece"
   },
   {
-    "id": "n2-v-1617",
+    "id": "n2-v-1582",
     "word": "名所",
     "reading": "めいしょ",
     "pos": [
@@ -800,7 +310,7 @@
     "hint": "famous place"
   },
   {
-    "id": "n2-v-1618",
+    "id": "n2-v-1583",
     "word": "迷信",
     "reading": "めいしん",
     "pos": [
@@ -813,7 +323,7 @@
     "hint": "superstition"
   },
   {
-    "id": "n2-v-1619",
+    "id": "n2-v-1584",
     "word": "命ずる",
     "reading": "めいずる",
     "pos": [
@@ -827,7 +337,7 @@
     "hint": "to command, to appoint"
   },
   {
-    "id": "n2-v-1620",
+    "id": "n2-v-1585",
     "word": "名物",
     "reading": "めいぶつ",
     "pos": [
@@ -839,5 +349,509 @@
       "speciality"
     ],
     "hint": "famous product, special product, speciality"
+  },
+  {
+    "id": "n2-v-1586",
+    "word": "めいめい",
+    "reading": "めいめい",
+    "alt": [
+      "銘々"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "each",
+      "individual"
+    ],
+    "hint": "each, individual"
+  },
+  {
+    "id": "n2-v-1587",
+    "word": "恵まれる",
+    "reading": "めぐまれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be blessed with",
+      "to be rich in",
+      "to abound in"
+    ],
+    "hint": "to be blessed with, to be rich in"
+  },
+  {
+    "id": "n2-v-1588",
+    "word": "巡る",
+    "reading": "めぐる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go around",
+      "to make a circle around"
+    ],
+    "hint": "to go around"
+  },
+  {
+    "id": "n2-v-1589",
+    "word": "目指す",
+    "reading": "めざす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to aim at (for, to do, to become)",
+      "to try for",
+      "to have an eye on"
+    ],
+    "hint": "to aim at, to have an eye on"
+  },
+  {
+    "id": "n2-v-1590",
+    "word": "目覚し",
+    "reading": "めざまし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "alarm clock"
+    ],
+    "hint": "alarm-clock"
+  },
+  {
+    "id": "n2-v-1591",
+    "word": "目下",
+    "reading": "めした",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "subordinate",
+      "subordinates",
+      "inferior"
+    ],
+    "hint": "at present, now"
+  },
+  {
+    "id": "n2-v-1592",
+    "word": "目印",
+    "reading": "めじるし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mark (for quick identification or recognition)",
+      "sign"
+    ],
+    "hint": "mark, sign, landmark"
+  },
+  {
+    "id": "n2-v-1593",
+    "word": "目立つ",
+    "reading": "めだつ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be conspicuous",
+      "to stand out"
+    ],
+    "hint": "to be conspicuous, to stand out"
+  },
+  {
+    "id": "n2-v-1594",
+    "word": "めちゃくちゃ",
+    "reading": "めちゃくちゃ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "absurd",
+      "unreasonable",
+      "nonsensical"
+    ],
+    "hint": "absurd, messed up, wrecked"
+  },
+  {
+    "id": "n2-v-1595",
+    "word": "めっきり",
+    "reading": "めっきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "remarkably",
+      "noticeably",
+      "visibly"
+    ],
+    "hint": "remarkably"
+  },
+  {
+    "id": "n2-v-1596",
+    "word": "めでたい",
+    "reading": "めでたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "happy",
+      "auspicious",
+      "propitious"
+    ],
+    "hint": "happy, propitious, joyous"
+  },
+  {
+    "id": "n2-v-1597",
+    "word": "メニュー",
+    "reading": "メニュー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "menu"
+    ],
+    "hint": "menu"
+  },
+  {
+    "id": "n2-v-1598",
+    "word": "めまい",
+    "reading": "めまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dizziness",
+      "giddiness",
+      "vertigo"
+    ],
+    "hint": "dizziness, giddiness"
+  },
+  {
+    "id": "n2-v-1599",
+    "word": "目安",
+    "reading": "めやす",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "criterion",
+      "standard",
+      "yardstick"
+    ],
+    "hint": "criterion, aim"
+  },
+  {
+    "id": "n2-v-1600",
+    "word": "免税",
+    "reading": "めんぜい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "tax exemption",
+      "duty exemption"
+    ],
+    "hint": "tax exemption"
+  },
+  {
+    "id": "n2-v-1601",
+    "word": "面積",
+    "reading": "めんせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "area (measurement)",
+      "square measure",
+      "size (of land)"
+    ],
+    "hint": "area"
+  },
+  {
+    "id": "n2-v-1602",
+    "word": "めんどうくさい",
+    "reading": "めんどうくさい",
+    "alt": [
+      "面倒臭い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "bothersome",
+      "tiresome",
+      "bother to do"
+    ],
+    "hint": "bother to do, tiresome"
+  },
+  {
+    "id": "n2-v-1603",
+    "word": "モーター",
+    "reading": "モーター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "motor",
+      "engine"
+    ],
+    "hint": "motor"
+  },
+  {
+    "id": "n2-v-1604",
+    "word": "儲かる",
+    "reading": "もうかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be profitable",
+      "to yield a profit"
+    ],
+    "hint": "to be profitable, to yield a profit"
+  },
+  {
+    "id": "n2-v-1605",
+    "word": "儲ける",
+    "reading": "もうける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to have (bear, beget) a child"
+    ],
+    "hint": "to earn, to have (bear, beget) a child"
+  },
+  {
+    "id": "n2-v-1606",
+    "word": "申し訳ない",
+    "reading": "もうしわけない",
+    "pos": [
+      "adj-i",
+      "exp"
+    ],
+    "en": [
+      "I'm sorry",
+      "(it's) inexcusable",
+      "I feel regretful"
+    ],
+    "hint": "inexcusable, I am sorry"
+  },
+  {
+    "id": "n2-v-1607",
+    "word": "木材",
+    "reading": "もくざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lumber",
+      "timber",
+      "wood"
+    ],
+    "hint": "lumber, timber, wood"
+  },
+  {
+    "id": "n2-v-1608",
+    "word": "目次",
+    "reading": "もくじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "table of contents",
+      "contents"
+    ],
+    "hint": "table of contents"
+  },
+  {
+    "id": "n2-v-1609",
+    "word": "潜る",
+    "reading": "もぐる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to dive (into or under water)",
+      "to hide oneself (esp. from the government)",
+      "to conceal oneself"
+    ],
+    "hint": "to dive, to pass through; to evade, to hide"
+  },
+  {
+    "id": "n2-v-1610",
+    "word": "もしかしたら",
+    "reading": "もしかしたら",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "perhaps",
+      "maybe",
+      "perchance"
+    ],
+    "hint": "perhaps, maybe, by some chance"
+  },
+  {
+    "id": "n2-v-1611",
+    "word": "もたれる",
+    "reading": "もたれる",
+    "alt": [
+      "凭れる"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to lean against",
+      "to lean on",
+      "to recline on"
+    ],
+    "hint": "to lean against, to lean on; to lean against, to lean on, to recline on"
+  },
+  {
+    "id": "n2-v-1612",
+    "word": "モダン",
+    "reading": "モダン",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "modern"
+    ],
+    "hint": "modern"
+  },
+  {
+    "id": "n2-v-1613",
+    "word": "餅",
+    "reading": "もち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mochi",
+      "small rice cake made from glutinous rice"
+    ],
+    "hint": "sticky rice cake"
+  },
+  {
+    "id": "n2-v-1614",
+    "word": "モデル",
+    "reading": "モデル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "model (profession)",
+      "fashion model"
+    ],
+    "hint": "a fashion model"
+  },
+  {
+    "id": "n2-v-1615",
+    "word": "もともと",
+    "reading": "もともと",
+    "alt": [
+      "元々"
+    ],
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "originally",
+      "from the start",
+      "from the beginning"
+    ],
+    "hint": "originally, by nature, from the start"
+  },
+  {
+    "id": "n2-v-1616",
+    "word": "物置",
+    "reading": "ものおき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "storage room",
+      "storeroom",
+      "lumber room"
+    ],
+    "hint": "storage room"
+  },
+  {
+    "id": "n2-v-1617",
+    "word": "物語る",
+    "reading": "ものがたる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tell of",
+      "to show",
+      "to indicate"
+    ],
+    "hint": "to tell, to indicate"
+  },
+  {
+    "id": "n2-v-1618",
+    "word": "物差し",
+    "reading": "ものさし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ruler",
+      "measure",
+      "measuring stick"
+    ],
+    "hint": "ruler, measure"
+  },
+  {
+    "id": "n2-v-1619",
+    "word": "ものすごい",
+    "reading": "ものすごい",
+    "alt": [
+      "物凄い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "terrific",
+      "staggering",
+      "tremendous"
+    ],
+    "hint": "earth-shattering, staggering, to a very great extent"
+  },
+  {
+    "id": "n2-v-1620",
+    "word": "モノレール",
+    "reading": "モノレール",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "monorail"
+    ],
+    "hint": "monorail"
   }
 ]

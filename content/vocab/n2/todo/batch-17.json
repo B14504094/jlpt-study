@@ -1,232 +1,6 @@
 [
   {
     "id": "n2-v-0961",
-    "word": "全般",
-    "reading": "ぜんぱん",
-    "pos": [
-      "n",
-      "suf"
-    ],
-    "en": [
-      "as a whole",
-      "in general",
-      "at large"
-    ],
-    "hint": "(the) whole, general"
-  },
-  {
-    "id": "n2-v-0962",
-    "word": "扇風機",
-    "reading": "せんぷうき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "electric fan"
-    ],
-    "hint": "electric fan"
-  },
-  {
-    "id": "n2-v-0963",
-    "word": "洗面",
-    "reading": "せんめん",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "washing one's face"
-    ],
-    "hint": "wash up (one's face), have a wash"
-  },
-  {
-    "id": "n2-v-0964",
-    "word": "全力",
-    "reading": "ぜんりょく",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "all one's power (strength, energy, efforts)",
-      "one's utmost"
-    ],
-    "hint": "all one's power, whole energy"
-  },
-  {
-    "id": "n2-v-0965",
-    "word": "線路",
-    "reading": "せんろ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "railway track",
-      "railway line",
-      "railroad"
-    ],
-    "hint": "line, track, roadbed"
-  },
-  {
-    "id": "n2-v-0966",
-    "word": "総〜",
-    "reading": "そう",
-    "pos": [
-      "pref"
-    ],
-    "en": [
-      "whole",
-      "total",
-      "gross"
-    ],
-    "hint": "gross, general, entire"
-  },
-  {
-    "id": "n2-v-0967",
-    "word": "相違",
-    "reading": "そうい",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "difference",
-      "discrepancy",
-      "variation"
-    ],
-    "hint": "difference, discrepancy, variation"
-  },
-  {
-    "id": "n2-v-0968",
-    "word": "そういえば",
-    "reading": "そういえば",
-    "pos": [
-      "exp"
-    ],
-    "en": [
-      "now that you mention it",
-      "come to think of it",
-      "that reminds me"
-    ],
-    "hint": "which reminds me .."
-  },
-  {
-    "id": "n2-v-0969",
-    "word": "雑巾",
-    "reading": "ぞうきん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "house-cloth",
-      "dust cloth"
-    ],
-    "hint": "house-cloth, dust cloth"
-  },
-  {
-    "id": "n2-v-0970",
-    "word": "増減",
-    "reading": "ぞうげん",
-    "pos": [
-      "n",
-      "vs",
-      "vi",
-      "vt"
-    ],
-    "en": [
-      "increase and decrease",
-      "fluctuation"
-    ],
-    "hint": "increase and decrease, fluctuation"
-  },
-  {
-    "id": "n2-v-0971",
-    "word": "倉庫",
-    "reading": "そうこ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "storehouse",
-      "warehouse",
-      "godown"
-    ],
-    "hint": "storehouse, warehouse"
-  },
-  {
-    "id": "n2-v-0972",
-    "word": "相互",
-    "reading": "そうご",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "mutual",
-      "reciprocal"
-    ],
-    "hint": "mutual, reciprocal"
-  },
-  {
-    "id": "n2-v-0973",
-    "word": "創作",
-    "reading": "そうさく",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "creation",
-      "production",
-      "creative work (novel, film, etc.)"
-    ],
-    "hint": "production, creation, work"
-  },
-  {
-    "id": "n2-v-0974",
-    "word": "葬式",
-    "reading": "そうしき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "funeral"
-    ],
-    "hint": "funeral"
-  },
-  {
-    "id": "n2-v-0975",
-    "word": "造船",
-    "reading": "ぞうせん",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "shipbuilding"
-    ],
-    "hint": "shipbuilding"
-  },
-  {
-    "id": "n2-v-0976",
-    "word": "騒々しい",
-    "reading": "そうぞうしい",
-    "pos": [
-      "adj-i"
-    ],
-    "en": [
-      "noisy",
-      "loud",
-      "boisterous"
-    ],
-    "hint": "noisy, boisterous"
-  },
-  {
-    "id": "n2-v-0977",
     "word": "増大",
     "reading": "ぞうだい",
     "pos": [
@@ -242,7 +16,7 @@
     "hint": "increase, growth"
   },
   {
-    "id": "n2-v-0978",
+    "id": "n2-v-0962",
     "word": "そうっと",
     "reading": "そうっと",
     "pos": [
@@ -256,7 +30,7 @@
     "hint": "softly, cautiously, gently"
   },
   {
-    "id": "n2-v-0979",
+    "id": "n2-v-0963",
     "word": "送別",
     "reading": "そうべつ",
     "pos": [
@@ -272,7 +46,7 @@
     "hint": "farewell, send-off"
   },
   {
-    "id": "n2-v-0980",
+    "id": "n2-v-0964",
     "word": "草履",
     "reading": "ぞうり",
     "pos": [
@@ -285,7 +59,7 @@
     "hint": "Japanese sandals (footwear)"
   },
   {
-    "id": "n2-v-0981",
+    "id": "n2-v-0965",
     "word": "総理大臣",
     "reading": "そうりだいじん",
     "pos": [
@@ -298,7 +72,7 @@
     "hint": "Prime Minister"
   },
   {
-    "id": "n2-v-0982",
+    "id": "n2-v-0966",
     "word": "送料",
     "reading": "そうりょう",
     "pos": [
@@ -312,7 +86,7 @@
     "hint": "postage, carriage"
   },
   {
-    "id": "n2-v-0983",
+    "id": "n2-v-0967",
     "word": "属する",
     "reading": "ぞくする",
     "pos": [
@@ -327,7 +101,7 @@
     "hint": "to belong to, to come under"
   },
   {
-    "id": "n2-v-0984",
+    "id": "n2-v-0968",
     "word": "続々",
     "reading": "ぞくぞく",
     "pos": [
@@ -340,7 +114,7 @@
     "hint": "successively, one after another"
   },
   {
-    "id": "n2-v-0985",
+    "id": "n2-v-0969",
     "word": "速達",
     "reading": "そくたつ",
     "pos": [
@@ -355,7 +129,7 @@
     "hint": "express, special delivery"
   },
   {
-    "id": "n2-v-0986",
+    "id": "n2-v-0970",
     "word": "測定",
     "reading": "そくてい",
     "pos": [
@@ -369,7 +143,7 @@
     "hint": "measurement"
   },
   {
-    "id": "n2-v-0987",
+    "id": "n2-v-0971",
     "word": "測量",
     "reading": "そくりょう",
     "pos": [
@@ -384,7 +158,7 @@
     "hint": "measurement, surveying"
   },
   {
-    "id": "n2-v-0988",
+    "id": "n2-v-0972",
     "word": "速力",
     "reading": "そくりょく",
     "pos": [
@@ -396,7 +170,7 @@
     "hint": "speed"
   },
   {
-    "id": "n2-v-0989",
+    "id": "n2-v-0973",
     "word": "素質",
     "reading": "そしつ",
     "pos": [
@@ -410,7 +184,7 @@
     "hint": "talent, capability"
   },
   {
-    "id": "n2-v-0990",
+    "id": "n2-v-0974",
     "word": "祖先",
     "reading": "そせん",
     "pos": [
@@ -422,7 +196,7 @@
     "hint": "ancestor(s)"
   },
   {
-    "id": "n2-v-0991",
+    "id": "n2-v-0975",
     "word": "そそっかしい",
     "reading": "そそっかしい",
     "pos": [
@@ -436,24 +210,12 @@
     "hint": "careless, thoughtless"
   },
   {
-    "id": "n2-v-0992",
-    "word": "卒直",
-    "reading": "そっちょく",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "frank",
-      "candid",
-      "straightforward"
-    ],
-    "hint": "frank, candid, honest"
-  },
-  {
-    "id": "n2-v-0993",
+    "id": "n2-v-0976",
     "word": "率直",
     "reading": "そっちょく",
+    "alt": [
+      "卒直"
+    ],
     "pos": [
       "n",
       "adj-na"
@@ -463,10 +225,10 @@
       "candid",
       "straightforward"
     ],
-    "hint": "frank, candid, straightforward, openhearted, direct, outspoken"
+    "hint": "frank, candid, honest; frank, candid, straightforward, openhearted, direct, outspoken"
   },
   {
-    "id": "n2-v-0994",
+    "id": "n2-v-0977",
     "word": "そのころ",
     "reading": "そのころ",
     "pos": [
@@ -482,7 +244,7 @@
     "hint": "in those days, at that time, then"
   },
   {
-    "id": "n2-v-0995",
+    "id": "n2-v-0978",
     "word": "そのため",
     "reading": "そのため",
     "pos": [
@@ -495,7 +257,7 @@
     "hint": "hence, for that reason"
   },
   {
-    "id": "n2-v-0996",
+    "id": "n2-v-0979",
     "word": "その他",
     "reading": "そのほか",
     "pos": [
@@ -512,7 +274,7 @@
     "hint": "besides"
   },
   {
-    "id": "n2-v-0997",
+    "id": "n2-v-0980",
     "word": "剃る",
     "reading": "そる",
     "pos": [
@@ -525,7 +287,7 @@
     "hint": "to shave"
   },
   {
-    "id": "n2-v-0998",
+    "id": "n2-v-0981",
     "word": "それなのに",
     "reading": "それなのに",
     "pos": [
@@ -539,7 +301,7 @@
     "hint": "though, although"
   },
   {
-    "id": "n2-v-0999",
+    "id": "n2-v-0982",
     "word": "それなら",
     "reading": "それなら",
     "pos": [
@@ -553,7 +315,7 @@
     "hint": "If that's the case..., If so..., That being the case..."
   },
   {
-    "id": "n2-v-1000",
+    "id": "n2-v-0983",
     "word": "それはいけませんね",
     "reading": "それはいけませんね",
     "pos": [
@@ -566,7 +328,7 @@
     "hint": "that's not good"
   },
   {
-    "id": "n2-v-1001",
+    "id": "n2-v-0984",
     "word": "それる",
     "reading": "それる",
     "alt": [
@@ -584,7 +346,7 @@
     "hint": "to stray (turn) from subject, to go astray"
   },
   {
-    "id": "n2-v-1002",
+    "id": "n2-v-0985",
     "word": "そろばん",
     "reading": "そろばん",
     "alt": [
@@ -600,7 +362,7 @@
     "hint": "abacus"
   },
   {
-    "id": "n2-v-1003",
+    "id": "n2-v-0986",
     "word": "存じる",
     "reading": "ぞんじる",
     "pos": [
@@ -615,7 +377,7 @@
     "hint": "(humble) to know"
   },
   {
-    "id": "n2-v-1004",
+    "id": "n2-v-0987",
     "word": "存ずる",
     "reading": "ぞんずる",
     "pos": [
@@ -629,7 +391,7 @@
     "hint": "(humble) to know"
   },
   {
-    "id": "n2-v-1005",
+    "id": "n2-v-0988",
     "word": "損得",
     "reading": "そんとく",
     "pos": [
@@ -642,7 +404,7 @@
     "hint": "loss and gain, advantage and disadvantage"
   },
   {
-    "id": "n2-v-1006",
+    "id": "n2-v-0989",
     "word": "第〜",
     "reading": "だい",
     "pos": [
@@ -654,7 +416,7 @@
     "hint": "~th"
   },
   {
-    "id": "n2-v-1007",
+    "id": "n2-v-0990",
     "word": "タイア",
     "reading": "タイア",
     "pos": [
@@ -667,7 +429,7 @@
     "hint": "tire, tyre"
   },
   {
-    "id": "n2-v-1008",
+    "id": "n2-v-0991",
     "word": "だいいち",
     "reading": "だいいち",
     "pos": [
@@ -682,7 +444,7 @@
     "hint": "first, foremost,&nbsp;&nbsp;#1"
   },
   {
-    "id": "n2-v-1009",
+    "id": "n2-v-0992",
     "word": "大学院",
     "reading": "だいがくいん",
     "pos": [
@@ -694,7 +456,7 @@
     "hint": "graduate school"
   },
   {
-    "id": "n2-v-1010",
+    "id": "n2-v-0993",
     "word": "大工",
     "reading": "だいく",
     "pos": [
@@ -706,7 +468,7 @@
     "hint": "carpenter"
   },
   {
-    "id": "n2-v-1011",
+    "id": "n2-v-0994",
     "word": "体系",
     "reading": "たいけい",
     "pos": [
@@ -721,7 +483,7 @@
     "hint": "system, organization"
   },
   {
-    "id": "n2-v-1012",
+    "id": "n2-v-0995",
     "word": "太鼓",
     "reading": "たいこ",
     "pos": [
@@ -733,7 +495,7 @@
     "hint": "drum, tambourine"
   },
   {
-    "id": "n2-v-1013",
+    "id": "n2-v-0996",
     "word": "対策",
     "reading": "たいさく",
     "pos": [
@@ -747,7 +509,7 @@
     "hint": "counter-plan, counter-measure"
   },
   {
-    "id": "n2-v-1014",
+    "id": "n2-v-0997",
     "word": "大して",
     "reading": "たいして",
     "pos": [
@@ -761,7 +523,7 @@
     "hint": "(not so) much, (not) very"
   },
   {
-    "id": "n2-v-1015",
+    "id": "n2-v-0998",
     "word": "大小",
     "reading": "だいしょう",
     "pos": [
@@ -777,7 +539,7 @@
     "hint": "size"
   },
   {
-    "id": "n2-v-1016",
+    "id": "n2-v-0999",
     "word": "体制",
     "reading": "たいせい",
     "pos": [
@@ -791,7 +553,7 @@
     "hint": "order, system, structure"
   },
   {
-    "id": "n2-v-1017",
+    "id": "n2-v-1000",
     "word": "体積",
     "reading": "たいせき",
     "pos": [
@@ -804,7 +566,7 @@
     "hint": "capacity, volume"
   },
   {
-    "id": "n2-v-1018",
+    "id": "n2-v-1001",
     "word": "たいそう",
     "reading": "たいそう",
     "alt": [
@@ -821,7 +583,7 @@
     "hint": "very much, greatly"
   },
   {
-    "id": "n2-v-1019",
+    "id": "n2-v-1002",
     "word": "体操",
     "reading": "たいそう",
     "pos": [
@@ -836,7 +598,7 @@
     "hint": "gymnastics, physical exercises, calisthenics"
   },
   {
-    "id": "n2-v-1020",
+    "id": "n2-v-1003",
     "word": "だいぶん",
     "reading": "だいぶん",
     "alt": [
@@ -851,5 +613,236 @@
       "a lot"
     ],
     "hint": "considerably, greatly, a lot"
+  },
+  {
+    "id": "n2-v-1004",
+    "word": "大木",
+    "reading": "たいぼく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "large tree"
+    ],
+    "hint": "large tree"
+  },
+  {
+    "id": "n2-v-1005",
+    "word": "代名詞",
+    "reading": "だいめいし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pronoun"
+    ],
+    "hint": "pronoun"
+  },
+  {
+    "id": "n2-v-1006",
+    "word": "ダイヤグラム",
+    "reading": "ダイヤグラム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diagram"
+    ],
+    "hint": "diagram"
+  },
+  {
+    "id": "n2-v-1007",
+    "word": "ダイヤモンド",
+    "reading": "ダイヤモンド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diamond"
+    ],
+    "hint": "diamond"
+  },
+  {
+    "id": "n2-v-1008",
+    "word": "ダイヤル",
+    "reading": "ダイヤル",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "dial (e.g. telephone, radio, clock, gauge)"
+    ],
+    "hint": "dial"
+  },
+  {
+    "id": "n2-v-1009",
+    "word": "対立",
+    "reading": "たいりつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "confrontation",
+      "opposition",
+      "antagonism"
+    ],
+    "hint": "confrontation, opposition, antagonism"
+  },
+  {
+    "id": "n2-v-1010",
+    "word": "田植え",
+    "reading": "たうえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rice planting"
+    ],
+    "hint": "rice planting"
+  },
+  {
+    "id": "n2-v-1011",
+    "word": "絶えず",
+    "reading": "たえず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "constantly",
+      "always",
+      "continually"
+    ],
+    "hint": "constantly"
+  },
+  {
+    "id": "n2-v-1012",
+    "word": "楕円",
+    "reading": "だえん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ellipse",
+      "oval"
+    ],
+    "hint": "ellipse"
+  },
+  {
+    "id": "n2-v-1013",
+    "word": "耕す",
+    "reading": "たがやす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to till",
+      "to plow",
+      "to plough"
+    ],
+    "hint": "to till, to plow, to cultivate"
+  },
+  {
+    "id": "n2-v-1014",
+    "word": "滝",
+    "reading": "たき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waterfall"
+    ],
+    "hint": "waterfall"
+  },
+  {
+    "id": "n2-v-1015",
+    "word": "蓄える",
+    "reading": "たくわえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to store",
+      "to save up",
+      "to stock up on"
+    ],
+    "hint": "to save, to store, to lay in stock"
+  },
+  {
+    "id": "n2-v-1016",
+    "word": "竹",
+    "reading": "たけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bamboo (any grass of subfamily Bambusoideae)"
+    ],
+    "hint": "bamboo"
+  },
+  {
+    "id": "n2-v-1017",
+    "word": "ただいま",
+    "reading": "ただいま",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "I'm home!",
+      "I'm back!",
+      "it's me!"
+    ],
+    "hint": "Here I am, I'm home!"
+  },
+  {
+    "id": "n2-v-1018",
+    "word": "ただし",
+    "reading": "ただし",
+    "alt": [
+      "但し"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "provided that"
+    ],
+    "hint": "but, however, provided that"
+  },
+  {
+    "id": "n2-v-1019",
+    "word": "立ち止まる",
+    "reading": "たちどまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stop (in one's tracks)",
+      "to come to a stop",
+      "to halt"
+    ],
+    "hint": "to stop, to halt, to stand still"
+  },
+  {
+    "id": "n2-v-1020",
+    "word": "たちまち",
+    "reading": "たちまち",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "suddenly",
+      "all of a sudden",
+      "all at once"
+    ],
+    "hint": "instantly, suddenly, all at once"
   }
 ]

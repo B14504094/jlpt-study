@@ -1133,7 +1133,7 @@
   },
   {
     "id": "n3-v-0073",
-    "word": "支払",
+    "word": "支払い",
     "reading": "しはらい",
     "pos": [
       "n"
@@ -1142,7 +1142,10 @@
       "payment"
     ],
     "hint": "payment",
-    "jmdictId": "1594480"
+    "jmdictId": "1594480",
+    "alt": [
+      "支払"
+    ]
   },
   {
     "id": "n3-v-0074",
@@ -2824,7 +2827,7 @@
   },
   {
     "id": "n3-v-0181",
-    "word": "知合い",
+    "word": "知り合い",
     "reading": "しりあい",
     "pos": [
       "n"
@@ -2833,7 +2836,10 @@
       "acquaintance"
     ],
     "hint": "acquaintance",
-    "jmdictId": "1595070"
+    "jmdictId": "1595070",
+    "alt": [
+      "知合い"
+    ]
   },
   {
     "id": "n3-v-0182",
@@ -3475,7 +3481,7 @@
   },
   {
     "id": "n3-v-0223",
-    "word": "すくなくとも",
+    "word": "少なくとも",
     "reading": "すくなくとも",
     "pos": [
       "adv"
@@ -3804,22 +3810,6 @@
     "jmdictId": "1295040"
   },
   {
-    "id": "n3-v-0244",
-    "word": "角",
-    "reading": "すみ",
-    "pos": [
-      "n",
-      "suf"
-    ],
-    "en": [
-      "corner",
-      "nook",
-      "recess"
-    ],
-    "hint": "corner",
-    "jmdictId": "1246440"
-  },
-  {
     "id": "n3-v-0245",
     "word": "墨",
     "reading": "すみ",
@@ -3854,22 +3844,6 @@
   {
     "id": "n3-v-0247",
     "word": "澄む",
-    "reading": "すむ",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "verbGroup": 1,
-    "en": [
-      "to become clear (water, air, etc.)",
-      "to become transparent"
-    ],
-    "hint": "to clear (e.g., weather), to become transparent",
-    "jmdictId": "1373680"
-  },
-  {
-    "id": "n3-v-0248",
-    "word": "清む",
     "reading": "すむ",
     "pos": [
       "v5",
@@ -7873,7 +7847,7 @@
   },
   {
     "id": "n3-v-0499",
-    "word": "押える",
+    "word": "押さえる",
     "reading": "おさえる",
     "pos": [
       "v1",
@@ -7886,7 +7860,10 @@
       "to press down"
     ],
     "hint": "to stop, to restrain, to press down",
-    "jmdictId": "1589080"
+    "jmdictId": "1589080",
+    "alt": [
+      "押える"
+    ]
   },
   {
     "id": "n3-v-0500",
@@ -8286,7 +8263,7 @@
   },
   {
     "id": "n3-v-0524",
-    "word": "お目に掛かる",
+    "word": "お目にかかる",
     "reading": "おめにかかる",
     "pos": [
       "v5",
@@ -8297,7 +8274,10 @@
       "to meet (someone of higher status)"
     ],
     "hint": "meet ~, see ~",
-    "jmdictId": "1535140"
+    "jmdictId": "1535140",
+    "alt": [
+      "お目に掛かる"
+    ]
   },
   {
     "id": "n3-v-0525",
@@ -8927,16 +8907,16 @@
   {
     "id": "n3-v-0564",
     "word": "反る",
-    "reading": "かえる",
+    "reading": "そる",
     "pos": [
       "v5",
       "vi"
     ],
     "verbGroup": 1,
     "en": [
-      "to return",
-      "to come back",
-      "to go back"
+      "to warp",
+      "to curve",
+      "to bend backwards"
     ],
     "hint": "to warp, to be warped, to curve",
     "jmdictId": "1512150"
@@ -21069,24 +21049,6 @@
     "jmdictId": "1244960"
   },
   {
-    "id": "n3-v-1326",
-    "word": "具える",
-    "reading": "そなえる",
-    "pos": [
-      "v1",
-      "vt"
-    ],
-    "verbGroup": 2,
-    "en": [
-      "to possess (all that is needed)",
-      "to be endowed with",
-      "to be equipped with",
-      "to be born with"
-    ],
-    "hint": "to be furnished with",
-    "jmdictId": "1244960"
-  },
-  {
     "id": "n3-v-1327",
     "word": "そのうえ",
     "reading": "そのうえ",
@@ -22026,21 +21988,6 @@
     ],
     "hint": "however",
     "jmdictId": "1007370"
-  },
-  {
-    "id": "n3-v-1387",
-    "word": "たしか",
-    "reading": "たしか",
-    "pos": [
-      "adv"
-    ],
-    "en": [
-      "If I'm not mistaken",
-      "If I remember correctly",
-      "If I remember rightly"
-    ],
-    "hint": "certain, sure, if I remember correctly",
-    "jmdictId": "1596930"
   },
   {
     "id": "n3-v-1388",
@@ -25996,21 +25943,6 @@
     "jmdictId": "1599430"
   },
   {
-    "id": "n3-v-1636",
-    "word": "中味",
-    "reading": "なかみ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "contents",
-      "interior",
-      "filling"
-    ],
-    "hint": "contents, interior, filling",
-    "jmdictId": "1599430"
-  },
-  {
     "id": "n3-v-1637",
     "word": "眺め",
     "reading": "ながめ",
@@ -26316,22 +26248,6 @@
     ],
     "hint": "to ring, to sound",
     "jmdictId": "1532880"
-  },
-  {
-    "id": "n3-v-1656",
-    "word": "馴れる",
-    "reading": "なれる",
-    "pos": [
-      "v1",
-      "vi"
-    ],
-    "verbGroup": 2,
-    "en": [
-      "to become tame",
-      "to become domesticated"
-    ],
-    "hint": "to become domesticated, to become tame",
-    "jmdictId": "1212670"
   },
   {
     "id": "n3-v-1657",
@@ -30847,20 +30763,6 @@
     "jmdictId": "1522060"
   },
   {
-    "id": "n3-v-1940",
-    "word": "濠",
-    "reading": "ほり",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "moat",
-      "fosse"
-    ],
-    "hint": "moat",
-    "jmdictId": "1522060"
-  },
-  {
     "id": "n3-v-1941",
     "word": "本当",
     "reading": "ほんと",
@@ -33026,23 +32928,6 @@
       "to train (e.g. one's ear)"
     ],
     "hint": "to accustom",
-    "jmdictId": "1212650"
-  },
-  {
-    "id": "n3-v-2076",
-    "word": "馴らす",
-    "reading": "ならす",
-    "pos": [
-      "v5",
-      "vt"
-    ],
-    "verbGroup": 1,
-    "en": [
-      "to tame",
-      "to domesticate",
-      "to train (an animal)"
-    ],
-    "hint": "to domesticate, to tame",
     "jmdictId": "1212650"
   },
   {

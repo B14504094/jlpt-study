@@ -1,146 +1,6 @@
 [
   {
     "id": "n2-v-0421",
-    "word": "寒帯",
-    "reading": "かんたい",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "frigid zone"
-    ],
-    "hint": "frigid zone"
-  },
-  {
-    "id": "n2-v-0422",
-    "word": "勘違い",
-    "reading": "かんちがい",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "misunderstanding",
-      "mistaken idea",
-      "wrong guess"
-    ],
-    "hint": "misunderstanding, wrong guess"
-  },
-  {
-    "id": "n2-v-0423",
-    "word": "官庁",
-    "reading": "かんちょう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "government office",
-      "government agency",
-      "authorities"
-    ],
-    "hint": "government office, authorities"
-  },
-  {
-    "id": "n2-v-0424",
-    "word": "缶詰",
-    "reading": "かんづめ",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "canned food",
-      "tinned food"
-    ],
-    "hint": "canning, canned goods,"
-  },
-  {
-    "id": "n2-v-0425",
-    "word": "乾電池",
-    "reading": "かんでんち",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "dry cell battery"
-    ],
-    "hint": "dry cell, battery"
-  },
-  {
-    "id": "n2-v-0426",
-    "word": "関東",
-    "reading": "かんとう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "Kantō (region comprising Tokyo and surrounding prefectures)"
-    ],
-    "hint": "eastern half of Japan, including Tokyo"
-  },
-  {
-    "id": "n2-v-0427",
-    "word": "観念",
-    "reading": "かんねん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "idea",
-      "notion",
-      "concept"
-    ],
-    "hint": "idea, notion; sense"
-  },
-  {
-    "id": "n2-v-0428",
-    "word": "乾杯",
-    "reading": "かんぱい",
-    "pos": [
-      "n",
-      "vs",
-      "vi",
-      "int"
-    ],
-    "en": [
-      "cheers",
-      "bottoms-up",
-      "prosit",
-      "toast"
-    ],
-    "hint": "Cheers! (a toast)"
-  },
-  {
-    "id": "n2-v-0429",
-    "word": "看板",
-    "reading": "かんばん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "signboard",
-      "sign",
-      "billboard"
-    ],
-    "hint": "sign, signboard"
-  },
-  {
-    "id": "n2-v-0430",
-    "word": "看病",
-    "reading": "かんびょう",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "nursing (a patient)"
-    ],
-    "hint": "nursing (a patient)"
-  },
-  {
-    "id": "n2-v-0431",
     "word": "冠",
     "reading": "かんむり",
     "pos": [
@@ -154,7 +14,7 @@
     "hint": "crown, wreath"
   },
   {
-    "id": "n2-v-0432",
+    "id": "n2-v-0422",
     "word": "漢和",
     "reading": "かんわ",
     "pos": [
@@ -167,7 +27,7 @@
     "hint": "Chinese Character-Japanese (e.g., dictionary)"
   },
   {
-    "id": "n2-v-0433",
+    "id": "n2-v-0423",
     "word": "気圧",
     "reading": "きあつ",
     "pos": [
@@ -180,7 +40,7 @@
     "hint": "atmospheric pressure"
   },
   {
-    "id": "n2-v-0434",
+    "id": "n2-v-0424",
     "word": "着替え",
     "reading": "きがえ",
     "pos": [
@@ -195,7 +55,7 @@
     "hint": "changing clothes, change of clothes"
   },
   {
-    "id": "n2-v-0435",
+    "id": "n2-v-0425",
     "word": "着替える",
     "reading": "きがえる",
     "pos": [
@@ -209,7 +69,7 @@
     "hint": "to change (one's) clothes"
   },
   {
-    "id": "n2-v-0436",
+    "id": "n2-v-0426",
     "word": "機関車",
     "reading": "きかんしゃ",
     "pos": [
@@ -222,7 +82,7 @@
     "hint": "locomotive, engine"
   },
   {
-    "id": "n2-v-0437",
+    "id": "n2-v-0427",
     "word": "飢饉",
     "reading": "ききん",
     "pos": [
@@ -235,7 +95,7 @@
     "hint": "famine"
   },
   {
-    "id": "n2-v-0438",
+    "id": "n2-v-0428",
     "word": "器具",
     "reading": "きぐ",
     "pos": [
@@ -249,7 +109,7 @@
     "hint": "instrument"
   },
   {
-    "id": "n2-v-0439",
+    "id": "n2-v-0429",
     "word": "記号",
     "reading": "きごう",
     "pos": [
@@ -263,7 +123,7 @@
     "hint": "symbol, code"
   },
   {
-    "id": "n2-v-0440",
+    "id": "n2-v-0430",
     "word": "刻む",
     "reading": "きざむ",
     "pos": [
@@ -278,7 +138,7 @@
     "hint": "to mince, to carve, to engrave"
   },
   {
-    "id": "n2-v-0441",
+    "id": "n2-v-0431",
     "word": "儀式",
     "reading": "ぎしき",
     "pos": [
@@ -292,7 +152,7 @@
     "hint": "ceremony, rite, ritual"
   },
   {
-    "id": "n2-v-0442",
+    "id": "n2-v-0432",
     "word": "基準",
     "reading": "きじゅん",
     "pos": [
@@ -306,7 +166,7 @@
     "hint": "standard, basis, criteria"
   },
   {
-    "id": "n2-v-0443",
+    "id": "n2-v-0433",
     "word": "規準",
     "reading": "きじゅん",
     "pos": [
@@ -320,7 +180,7 @@
     "hint": "standard, basis, criteria"
   },
   {
-    "id": "n2-v-0444",
+    "id": "n2-v-0434",
     "word": "起床",
     "reading": "きしょう",
     "pos": [
@@ -336,7 +196,7 @@
     "hint": "rising, getting out of bed"
   },
   {
-    "id": "n2-v-0445",
+    "id": "n2-v-0435",
     "word": "着せる",
     "reading": "きせる",
     "pos": [
@@ -351,7 +211,7 @@
     "hint": "to put on clothes"
   },
   {
-    "id": "n2-v-0446",
+    "id": "n2-v-0436",
     "word": "基礎",
     "reading": "きそ",
     "pos": [
@@ -365,7 +225,7 @@
     "hint": "foundation, basis"
   },
   {
-    "id": "n2-v-0447",
+    "id": "n2-v-0437",
     "word": "基地",
     "reading": "きち",
     "pos": [
@@ -377,7 +237,7 @@
     "hint": "base"
   },
   {
-    "id": "n2-v-0448",
+    "id": "n2-v-0438",
     "word": "きっかけ",
     "reading": "きっかけ",
     "alt": [
@@ -394,7 +254,7 @@
     "hint": "prompt, trigger, cue; chance, start, cue, excuse, motive, impetus, occassion"
   },
   {
-    "id": "n2-v-0449",
+    "id": "n2-v-0439",
     "word": "ぎっしり",
     "reading": "ぎっしり",
     "pos": [
@@ -408,7 +268,7 @@
     "hint": "tightly, fully"
   },
   {
-    "id": "n2-v-0450",
+    "id": "n2-v-0440",
     "word": "基盤",
     "reading": "きばん",
     "pos": [
@@ -422,7 +282,7 @@
     "hint": "foundation, basis"
   },
   {
-    "id": "n2-v-0451",
+    "id": "n2-v-0441",
     "word": "客席",
     "reading": "きゃくせき",
     "pos": [
@@ -435,7 +295,7 @@
     "hint": "guest seating"
   },
   {
-    "id": "n2-v-0452",
+    "id": "n2-v-0442",
     "word": "客間",
     "reading": "きゃくま",
     "pos": [
@@ -449,7 +309,7 @@
     "hint": "parlor, guest room"
   },
   {
-    "id": "n2-v-0453",
+    "id": "n2-v-0443",
     "word": "ギャング",
     "reading": "ギャング",
     "pos": [
@@ -461,7 +321,7 @@
     "hint": "gang"
   },
   {
-    "id": "n2-v-0454",
+    "id": "n2-v-0444",
     "word": "キャンパス",
     "reading": "キャンパス",
     "pos": [
@@ -473,7 +333,7 @@
     "hint": "campus"
   },
   {
-    "id": "n2-v-0455",
+    "id": "n2-v-0445",
     "word": "休業",
     "reading": "きゅうぎょう",
     "pos": [
@@ -489,7 +349,7 @@
     "hint": "closure, shutdown, holiday"
   },
   {
-    "id": "n2-v-0456",
+    "id": "n2-v-0446",
     "word": "休講",
     "reading": "きゅうこう",
     "pos": [
@@ -503,7 +363,7 @@
     "hint": "lecture canceled"
   },
   {
-    "id": "n2-v-0457",
+    "id": "n2-v-0447",
     "word": "給与",
     "reading": "きゅうよ",
     "pos": [
@@ -517,7 +377,7 @@
     "hint": "salary"
   },
   {
-    "id": "n2-v-0458",
+    "id": "n2-v-0448",
     "word": "休養",
     "reading": "きゅうよう",
     "pos": [
@@ -533,7 +393,7 @@
     "hint": "rest, break, recreation"
   },
   {
-    "id": "n2-v-0459",
+    "id": "n2-v-0449",
     "word": "清い",
     "reading": "きよい",
     "pos": [
@@ -548,7 +408,7 @@
     "hint": "clear, pure, noble"
   },
   {
-    "id": "n2-v-0460",
+    "id": "n2-v-0450",
     "word": "強化",
     "reading": "きょうか",
     "pos": [
@@ -564,7 +424,7 @@
     "hint": "strengthen, intensify, reinforce"
   },
   {
-    "id": "n2-v-0461",
+    "id": "n2-v-0451",
     "word": "境界",
     "reading": "きょうかい",
     "pos": [
@@ -578,7 +438,7 @@
     "hint": "boundary"
   },
   {
-    "id": "n2-v-0462",
+    "id": "n2-v-0452",
     "word": "共産〜",
     "reading": "きょうさん",
     "pos": [
@@ -590,7 +450,7 @@
     "hint": "communist ~"
   },
   {
-    "id": "n2-v-0463",
+    "id": "n2-v-0453",
     "word": "行事",
     "reading": "ぎょうじ",
     "pos": [
@@ -603,7 +463,7 @@
     "hint": "event, function"
   },
   {
-    "id": "n2-v-0464",
+    "id": "n2-v-0454",
     "word": "恐縮",
     "reading": "きょうしゅく",
     "pos": [
@@ -618,7 +478,7 @@
     "hint": "sorry to trouble"
   },
   {
-    "id": "n2-v-0465",
+    "id": "n2-v-0455",
     "word": "教養",
     "reading": "きょうよう",
     "pos": [
@@ -632,7 +492,7 @@
     "hint": "culture, education, sophistication"
   },
   {
-    "id": "n2-v-0466",
+    "id": "n2-v-0456",
     "word": "行列",
     "reading": "ぎょうれつ",
     "pos": [
@@ -647,7 +507,7 @@
     "hint": "line, procession; matrix (math)"
   },
   {
-    "id": "n2-v-0467",
+    "id": "n2-v-0457",
     "word": "漁業",
     "reading": "ぎょぎょう",
     "pos": [
@@ -660,7 +520,7 @@
     "hint": "fishing (industry)"
   },
   {
-    "id": "n2-v-0468",
+    "id": "n2-v-0458",
     "word": "曲線",
     "reading": "きょくせん",
     "pos": [
@@ -672,7 +532,7 @@
     "hint": "curve"
   },
   {
-    "id": "n2-v-0469",
+    "id": "n2-v-0459",
     "word": "規律",
     "reading": "きりつ",
     "pos": [
@@ -686,7 +546,7 @@
     "hint": "order, rules, law"
   },
   {
-    "id": "n2-v-0470",
+    "id": "n2-v-0460",
     "word": "斬る",
     "reading": "きる",
     "pos": [
@@ -701,7 +561,7 @@
     "hint": "to behead, to murder"
   },
   {
-    "id": "n2-v-0471",
+    "id": "n2-v-0461",
     "word": "気を付ける",
     "reading": "きをつける",
     "pos": [
@@ -716,7 +576,7 @@
     "hint": "to be careful, to pay attention, to take care"
   },
   {
-    "id": "n2-v-0472",
+    "id": "n2-v-0462",
     "word": "琴",
     "reading": "きん",
     "pos": [
@@ -729,7 +589,7 @@
     "hint": "13-string Japanese zither"
   },
   {
-    "id": "n2-v-0473",
+    "id": "n2-v-0463",
     "word": "金魚",
     "reading": "きんぎょ",
     "pos": [
@@ -741,7 +601,7 @@
     "hint": "goldfish"
   },
   {
-    "id": "n2-v-0474",
+    "id": "n2-v-0464",
     "word": "クーラー",
     "reading": "クーラー",
     "pos": [
@@ -753,7 +613,7 @@
     "hint": "air conditioner"
   },
   {
-    "id": "n2-v-0475",
+    "id": "n2-v-0465",
     "word": "区域",
     "reading": "くいき",
     "pos": [
@@ -767,7 +627,7 @@
     "hint": "zone, district, area"
   },
   {
-    "id": "n2-v-0476",
+    "id": "n2-v-0466",
     "word": "空〜",
     "reading": "くう",
     "pos": [
@@ -780,7 +640,7 @@
     "hint": "empty ~"
   },
   {
-    "id": "n2-v-0477",
+    "id": "n2-v-0467",
     "word": "偶数",
     "reading": "ぐうすう",
     "pos": [
@@ -793,7 +653,7 @@
     "hint": "even number"
   },
   {
-    "id": "n2-v-0478",
+    "id": "n2-v-0468",
     "word": "空想",
     "reading": "くうそう",
     "pos": [
@@ -810,7 +670,7 @@
     "hint": "daydream, fantasy"
   },
   {
-    "id": "n2-v-0479",
+    "id": "n2-v-0469",
     "word": "空中",
     "reading": "くうちゅう",
     "pos": [
@@ -824,7 +684,7 @@
     "hint": "sky, air"
   },
   {
-    "id": "n2-v-0480",
+    "id": "n2-v-0470",
     "word": "釘",
     "reading": "くぎ",
     "pos": [
@@ -836,5 +696,151 @@
       "tack"
     ],
     "hint": "nail"
+  },
+  {
+    "id": "n2-v-0471",
+    "word": "区切る",
+    "reading": "くぎる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to punctuate",
+      "to mark off (with a comma)"
+    ],
+    "hint": "to punctuate, to cut off, to mark off"
+  },
+  {
+    "id": "n2-v-0472",
+    "word": "櫛",
+    "reading": "くし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "comb"
+    ],
+    "hint": "comb"
+  },
+  {
+    "id": "n2-v-0473",
+    "word": "くしゃみ",
+    "reading": "くしゃみ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "sneeze",
+      "sneezing"
+    ],
+    "hint": "sneeze"
+  },
+  {
+    "id": "n2-v-0474",
+    "word": "苦情",
+    "reading": "くじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "complaint",
+      "troubles",
+      "objection"
+    ],
+    "hint": "complaint, grievance, grumble"
+  },
+  {
+    "id": "n2-v-0475",
+    "word": "苦心",
+    "reading": "くしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "pains",
+      "hard work",
+      "effort"
+    ],
+    "hint": "pain, trouble"
+  },
+  {
+    "id": "n2-v-0476",
+    "word": "くず",
+    "reading": "くず",
+    "alt": [
+      "屑"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waste",
+      "scrap",
+      "garbage"
+    ],
+    "hint": "waste, scrap"
+  },
+  {
+    "id": "n2-v-0477",
+    "word": "崩す",
+    "reading": "くずす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to break (a bill)",
+      "to change",
+      "to make change"
+    ],
+    "hint": "to destroy, to make change (money)"
+  },
+  {
+    "id": "n2-v-0478",
+    "word": "薬指",
+    "reading": "くすりゆび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ring finger",
+      "third finger",
+      "fourth finger (esp. in piano-playing)"
+    ],
+    "hint": "ring finger"
+  },
+  {
+    "id": "n2-v-0479",
+    "word": "崩れる",
+    "reading": "くずれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to collapse",
+      "to crumble"
+    ],
+    "hint": "to collapse, to crumble"
+  },
+  {
+    "id": "n2-v-0480",
+    "word": "砕く",
+    "reading": "くだく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to break (into pieces)",
+      "to smash",
+      "to crush"
+    ],
+    "hint": "to break, to smash"
   }
 ]

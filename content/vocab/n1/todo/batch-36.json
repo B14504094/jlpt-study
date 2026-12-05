@@ -1,83 +1,6 @@
 [
   {
     "id": "n1-v-2101",
-    "word": "部門",
-    "reading": "ぶもん",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "division (of a larger group)",
-      "branch",
-      "field"
-    ],
-    "hint": "class, group, category, department, field, branch"
-  },
-  {
-    "id": "n1-v-2102",
-    "word": "扶養",
-    "reading": "ふよう",
-    "pos": [
-      "n",
-      "vs",
-      "vt"
-    ],
-    "en": [
-      "support (e.g. of one's dependents)",
-      "maintenance"
-    ],
-    "hint": "support, maintenance"
-  },
-  {
-    "id": "n1-v-2103",
-    "word": "ふらふら",
-    "reading": "ふらふら",
-    "pos": [
-      "vs",
-      "adj-na",
-      "adv"
-    ],
-    "en": [
-      "unsteadily (e.g. on one's feet)",
-      "shakily",
-      "staggering"
-    ],
-    "hint": "unsteady on one's feet, totter, dizzy"
-  },
-  {
-    "id": "n1-v-2104",
-    "word": "ぶらぶら",
-    "reading": "ぶらぶら",
-    "pos": [
-      "vs",
-      "adv"
-    ],
-    "en": [
-      "idly",
-      "lazily",
-      "leisurely"
-    ],
-    "hint": "dangle heavily, sway to and fro, stroll idly"
-  },
-  {
-    "id": "n1-v-2105",
-    "word": "振り返る",
-    "reading": "ふりかえる",
-    "pos": [
-      "v5",
-      "vi",
-      "vt"
-    ],
-    "en": [
-      "to turn one's head",
-      "to look over one's shoulder",
-      "to turn around"
-    ],
-    "hint": "to turn head, to turn around, to look back"
-  },
-  {
-    "id": "n1-v-2106",
     "word": "振り出し",
     "reading": "ふりだし",
     "pos": [
@@ -91,7 +14,7 @@
     "hint": "outset, starting point, drawing or issuing (draft)"
   },
   {
-    "id": "n1-v-2107",
+    "id": "n1-v-2102",
     "word": "不良",
     "reading": "ふりょう",
     "pos": [
@@ -107,7 +30,7 @@
     "hint": "badness, delinquent, failure"
   },
   {
-    "id": "n1-v-2108",
+    "id": "n1-v-2103",
     "word": "浮力",
     "reading": "ふりょく",
     "pos": [
@@ -120,7 +43,7 @@
     "hint": "buoyancy"
   },
   {
-    "id": "n1-v-2109",
+    "id": "n1-v-2104",
     "word": "武力",
     "reading": "ぶりょく",
     "pos": [
@@ -134,7 +57,7 @@
     "hint": "armed might, military power, the sword, force"
   },
   {
-    "id": "n1-v-2110",
+    "id": "n1-v-2105",
     "word": "ブル",
     "reading": "ブル",
     "pos": [
@@ -146,7 +69,7 @@
     "hint": "bull"
   },
   {
-    "id": "n1-v-2111",
+    "id": "n1-v-2106",
     "word": "震わせる",
     "reading": "ふるわせる",
     "pos": [
@@ -161,7 +84,7 @@
     "hint": "to be shaking, to be trembling"
   },
   {
-    "id": "n1-v-2112",
+    "id": "n1-v-2107",
     "word": "無礼",
     "reading": "ぶれい",
     "pos": [
@@ -176,7 +99,7 @@
     "hint": "impolite, rude"
   },
   {
-    "id": "n1-v-2113",
+    "id": "n1-v-2108",
     "word": "付録",
     "reading": "ふろく",
     "pos": [
@@ -190,7 +113,7 @@
     "hint": "appendix, supplement"
   },
   {
-    "id": "n1-v-2114",
+    "id": "n1-v-2109",
     "word": "フロント",
     "reading": "フロント",
     "pos": [
@@ -204,7 +127,7 @@
     "hint": "front"
   },
   {
-    "id": "n1-v-2115",
+    "id": "n1-v-2110",
     "word": "憤慨",
     "reading": "ふんがい",
     "pos": [
@@ -220,7 +143,7 @@
     "hint": "indignation, resentment"
   },
   {
-    "id": "n1-v-2116",
+    "id": "n1-v-2111",
     "word": "文化財",
     "reading": "ぶんかざい",
     "pos": [
@@ -233,7 +156,7 @@
     "hint": "cultural assets, cultural property"
   },
   {
-    "id": "n1-v-2117",
+    "id": "n1-v-2112",
     "word": "分業",
     "reading": "ぶんぎょう",
     "pos": [
@@ -250,7 +173,7 @@
     "hint": "division of labor, specialization, assembly-line production"
   },
   {
-    "id": "n1-v-2118",
+    "id": "n1-v-2113",
     "word": "文語",
     "reading": "ぶんご",
     "pos": [
@@ -263,7 +186,7 @@
     "hint": "written language, literary language"
   },
   {
-    "id": "n1-v-2119",
+    "id": "n1-v-2114",
     "word": "分散",
     "reading": "ぶんさん",
     "pos": [
@@ -280,7 +203,7 @@
     "hint": "dispersion, decentralization, variance (statistics)"
   },
   {
-    "id": "n1-v-2120",
+    "id": "n1-v-2115",
     "word": "分子",
     "reading": "ぶんし",
     "pos": [
@@ -292,7 +215,7 @@
     "hint": "numerator, molecule"
   },
   {
-    "id": "n1-v-2121",
+    "id": "n1-v-2116",
     "word": "紛失",
     "reading": "ふんしつ",
     "pos": [
@@ -308,7 +231,7 @@
     "hint": "losing something"
   },
   {
-    "id": "n1-v-2122",
+    "id": "n1-v-2117",
     "word": "噴出",
     "reading": "ふんしゅつ",
     "pos": [
@@ -325,7 +248,7 @@
     "hint": "spewing, gushing, spouting"
   },
   {
-    "id": "n1-v-2123",
+    "id": "n1-v-2118",
     "word": "文書",
     "reading": "ぶんしょ",
     "pos": [
@@ -339,7 +262,7 @@
     "hint": "document, writing"
   },
   {
-    "id": "n1-v-2124",
+    "id": "n1-v-2119",
     "word": "紛争",
     "reading": "ふんそう",
     "pos": [
@@ -355,7 +278,7 @@
     "hint": "dispute, trouble, strife"
   },
   {
-    "id": "n1-v-2125",
+    "id": "n1-v-2120",
     "word": "ふんだん",
     "reading": "ふんだん",
     "pos": [
@@ -369,7 +292,7 @@
     "hint": "plentiful, abundant, lavish"
   },
   {
-    "id": "n1-v-2126",
+    "id": "n1-v-2121",
     "word": "分担",
     "reading": "ぶんたん",
     "pos": [
@@ -386,7 +309,7 @@
     "hint": "apportionment, sharing"
   },
   {
-    "id": "n1-v-2127",
+    "id": "n1-v-2122",
     "word": "奮闘",
     "reading": "ふんとう",
     "pos": [
@@ -402,7 +325,7 @@
     "hint": "hard struggle, strenuous effort"
   },
   {
-    "id": "n1-v-2128",
+    "id": "n1-v-2123",
     "word": "分配",
     "reading": "ぶんぱい",
     "pos": [
@@ -418,7 +341,7 @@
     "hint": "division, sharing"
   },
   {
-    "id": "n1-v-2129",
+    "id": "n1-v-2124",
     "word": "分母",
     "reading": "ぶんぼ",
     "pos": [
@@ -430,7 +353,7 @@
     "hint": "denominator"
   },
   {
-    "id": "n1-v-2130",
+    "id": "n1-v-2125",
     "word": "粉末",
     "reading": "ふんまつ",
     "pos": [
@@ -443,7 +366,7 @@
     "hint": "fine powder"
   },
   {
-    "id": "n1-v-2131",
+    "id": "n1-v-2126",
     "word": "分離",
     "reading": "ぶんり",
     "pos": [
@@ -460,7 +383,7 @@
     "hint": "separation, detachment, segregation"
   },
   {
-    "id": "n1-v-2132",
+    "id": "n1-v-2127",
     "word": "分裂",
     "reading": "ぶんれつ",
     "pos": [
@@ -476,7 +399,7 @@
     "hint": "split, division, break up"
   },
   {
-    "id": "n1-v-2133",
+    "id": "n1-v-2128",
     "word": "ペア",
     "reading": "ペア",
     "pos": [
@@ -490,7 +413,7 @@
     "hint": "pair, pear"
   },
   {
-    "id": "n1-v-2134",
+    "id": "n1-v-2129",
     "word": "兵器",
     "reading": "へいき",
     "pos": [
@@ -504,7 +427,7 @@
     "hint": "arms, weapons, ordinance"
   },
   {
-    "id": "n1-v-2135",
+    "id": "n1-v-2130",
     "word": "閉口",
     "reading": "へいこう",
     "pos": [
@@ -521,7 +444,7 @@
     "hint": "shut mouth"
   },
   {
-    "id": "n1-v-2136",
+    "id": "n1-v-2131",
     "word": "閉鎖",
     "reading": "へいさ",
     "pos": [
@@ -536,7 +459,7 @@
     "hint": "closing, closure, shutdown"
   },
   {
-    "id": "n1-v-2137",
+    "id": "n1-v-2132",
     "word": "兵士",
     "reading": "へいし",
     "pos": [
@@ -548,7 +471,7 @@
     "hint": "soldier"
   },
   {
-    "id": "n1-v-2138",
+    "id": "n1-v-2133",
     "word": "平常",
     "reading": "へいじょう",
     "pos": [
@@ -563,7 +486,7 @@
     "hint": "normal, usual"
   },
   {
-    "id": "n1-v-2139",
+    "id": "n1-v-2134",
     "word": "平方",
     "reading": "へいほう",
     "pos": [
@@ -575,7 +498,7 @@
     "hint": "square (e.g., meter, square)"
   },
   {
-    "id": "n1-v-2140",
+    "id": "n1-v-2135",
     "word": "並列",
     "reading": "へいれつ",
     "pos": [
@@ -588,7 +511,7 @@
     "hint": "arrangement, parallel, abreast"
   },
   {
-    "id": "n1-v-2141",
+    "id": "n1-v-2136",
     "word": "ベース",
     "reading": "ベース",
     "pos": [
@@ -603,7 +526,7 @@
     "hint": "base, bass"
   },
   {
-    "id": "n1-v-2142",
+    "id": "n1-v-2137",
     "word": "辟易",
     "reading": "へきえき",
     "pos": [
@@ -619,7 +542,7 @@
     "hint": "wince, shrink back, succumbing to, being frightened"
   },
   {
-    "id": "n1-v-2143",
+    "id": "n1-v-2138",
     "word": "ぺこぺこ",
     "reading": "ぺこぺこ",
     "pos": [
@@ -633,7 +556,7 @@
     "hint": "fawn, be very hungry"
   },
   {
-    "id": "n1-v-2144",
+    "id": "n1-v-2139",
     "word": "ベスト",
     "reading": "ベスト",
     "pos": [
@@ -647,7 +570,7 @@
     "hint": "best; vest"
   },
   {
-    "id": "n1-v-2145",
+    "id": "n1-v-2140",
     "word": "ベストセラー",
     "reading": "ベストセラー",
     "pos": [
@@ -659,7 +582,7 @@
     "hint": "best-seller"
   },
   {
-    "id": "n1-v-2146",
+    "id": "n1-v-2141",
     "word": "隔たる",
     "reading": "へだたる",
     "pos": [
@@ -672,7 +595,7 @@
     "hint": "to be distant"
   },
   {
-    "id": "n1-v-2147",
+    "id": "n1-v-2142",
     "word": "へり",
     "reading": "へり",
     "alt": [
@@ -689,7 +612,7 @@
     "hint": "edge"
   },
   {
-    "id": "n1-v-2148",
+    "id": "n1-v-2143",
     "word": "へりくだる",
     "reading": "へりくだる",
     "pos": [
@@ -703,7 +626,7 @@
     "hint": "to deprecate oneself and praise the listener"
   },
   {
-    "id": "n1-v-2149",
+    "id": "n1-v-2144",
     "word": "弁解",
     "reading": "べんかい",
     "pos": [
@@ -719,7 +642,7 @@
     "hint": "explanation, justification, excuse"
   },
   {
-    "id": "n1-v-2150",
+    "id": "n1-v-2145",
     "word": "変革",
     "reading": "へんかく",
     "pos": [
@@ -736,7 +659,7 @@
     "hint": "change, reform(the) Reformation"
   },
   {
-    "id": "n1-v-2151",
+    "id": "n1-v-2146",
     "word": "返還",
     "reading": "へんかん",
     "pos": [
@@ -751,7 +674,7 @@
     "hint": "return, restoration"
   },
   {
-    "id": "n1-v-2152",
+    "id": "n1-v-2147",
     "word": "便宜",
     "reading": "べんぎ",
     "pos": [
@@ -765,7 +688,7 @@
     "hint": "convenience, accommodation"
   },
   {
-    "id": "n1-v-2153",
+    "id": "n1-v-2148",
     "word": "偏見",
     "reading": "へんけん",
     "pos": [
@@ -779,7 +702,7 @@
     "hint": "prejudice, narrow view"
   },
   {
-    "id": "n1-v-2154",
+    "id": "n1-v-2149",
     "word": "弁護",
     "reading": "べんご",
     "pos": [
@@ -795,7 +718,7 @@
     "hint": "defense, pleading, advocacy"
   },
   {
-    "id": "n1-v-2155",
+    "id": "n1-v-2150",
     "word": "返済",
     "reading": "へんさい",
     "pos": [
@@ -811,7 +734,7 @@
     "hint": "repayment"
   },
   {
-    "id": "n1-v-2156",
+    "id": "n1-v-2151",
     "word": "弁償",
     "reading": "べんしょう",
     "pos": [
@@ -827,7 +750,7 @@
     "hint": "compensation, reparation, reimbursement"
   },
   {
-    "id": "n1-v-2157",
+    "id": "n1-v-2152",
     "word": "変遷",
     "reading": "へんせん",
     "pos": [
@@ -843,7 +766,7 @@
     "hint": "change, transition, vicissitudes"
   },
   {
-    "id": "n1-v-2158",
+    "id": "n1-v-2153",
     "word": "返答",
     "reading": "へんとう",
     "pos": [
@@ -859,7 +782,7 @@
     "hint": "reply"
   },
   {
-    "id": "n1-v-2159",
+    "id": "n1-v-2154",
     "word": "変動",
     "reading": "へんどう",
     "pos": [
@@ -874,7 +797,7 @@
     "hint": "change, fluctuation"
   },
   {
-    "id": "n1-v-2160",
+    "id": "n1-v-2155",
     "word": "弁論",
     "reading": "べんろん",
     "pos": [
@@ -889,5 +812,77 @@
       "argument"
     ],
     "hint": "discussion, debate, argument"
+  },
+  {
+    "id": "n1-v-2156",
+    "word": "穂",
+    "reading": "ほ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ear (of a cereal plant)",
+      "head",
+      "spike"
+    ],
+    "hint": "ear (of plant), head (of plant)"
+  },
+  {
+    "id": "n1-v-2157",
+    "word": "保育",
+    "reading": "ほいく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "nurturing",
+      "rearing",
+      "childcare"
+    ],
+    "hint": "nursing, nurturing, rearing"
+  },
+  {
+    "id": "n1-v-2158",
+    "word": "ボイコット",
+    "reading": "ボイコット",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "boycott"
+    ],
+    "hint": "boycott"
+  },
+  {
+    "id": "n1-v-2159",
+    "word": "ポイント",
+    "reading": "ポイント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "point (of a story, argument, etc.)",
+      "key point",
+      "important part",
+      "point"
+    ],
+    "hint": "point"
+  },
+  {
+    "id": "n1-v-2160",
+    "word": "法案",
+    "reading": "ほうあん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bill (law)",
+      "measure"
+    ],
+    "hint": "bill (law)"
   }
 ]

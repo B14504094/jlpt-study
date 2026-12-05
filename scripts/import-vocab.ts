@@ -146,11 +146,46 @@ const overrides: Record<string, Override> = existsSync(overridesFile) ? readJson
 
 const bare = (w: string) => w.replace(WAVE, '')
 
-// Words already used by easier levels are not repeated.
+// Words already used by easier levels are not repeated, nor are other spellings of them.
 const taken = new Set<string>()
+const takenByEntry = new Map<string, BaseWord[]>()
 for (const other of LEVELS.slice(0, LEVELS.indexOf(level))) {
   const f = join(CONTENT, 'vocab', lower(other as Level), 'base.json')
-  if (existsSync(f)) for (const w of readJson<BaseWord[]>(f)) taken.add(`${bare(w.word)}|${w.reading}`)
+  if (!existsSync(f)) continue
+  for (const w of readJson<BaseWord[]>(f)) {
+    taken.add(`${bare(w.word)}|${w.reading}`)
+    if (w.jmdictId) takenByEntry.set(`${w.jmdictId}|${w.reading}`, [...(takenByEntry.get(`${w.jmdictId}|${w.reading}`) ?? []), w])
+  }
+}
+
+/** Rare, outdated, irregular or search-only spellings in JMdict. */
+const RARE_FORM = new Set(['rK', 'oK', 'iK', 'sK'])
+/** The kanji of a spelling, in order: 売り上げ → 売上. */
+const skeleton = (w: string) => [...bare(w)].filter((c) => hasKanji(c)).join('')
+const isRareForm = (e: JmWord, w: string) => e.kanji.find((k) => k.text === bare(w))?.tags.some((t) => RARE_FORM.has(t)) ?? false
+/**
+ * Two rows that are the same JMdict entry with the same reading are one word in two spellings
+ * (売上 / 売り上げ, 編み物 / あみもの, 馴れる / 慣れる) — unless they use different, ordinary kanji
+ * (温かい / 暖かい, 計る / 測る), which the test treats as separate words. Affixes stay apart.
+ */
+function sameWord(a: Pick<BaseWord, 'word' | 'reading' | 'jmdictId'>, b: Pick<BaseWord, 'word' | 'reading' | 'jmdictId'>): boolean {
+  if (!a.jmdictId || a.jmdictId !== b.jmdictId || a.reading !== b.reading) return false
+  if (/[～〜~]/.test(a.word) || /[～〜~]/.test(b.word)) return false
+  if (!hasKanji(bare(a.word)) || !hasKanji(bare(b.word))) return true
+  // Same kanji, or some of them written in kana (手ごろ / 手頃, 日にち / 日日).
+  const [short, long] = [skeleton(a.word), skeleton(b.word)].sort((x, y) => x.length - y.length)
+  let at = 0
+  for (const c of long) if (c === short[at]) at++
+  if (at === short.length && short[0] === long[0]) return true
+  const e = byId.get(a.jmdictId)
+  return !!e && (isRareForm(e, a.word) || isRareForm(e, b.word))
+}
+/** Lower is the better headword: JMdict's order of spellings, kana when the word is usually written in kana. */
+function formRank(e: JmWord | undefined, w: string): number {
+  if (!e) return 0
+  const i = e.kanji.findIndex((k) => k.text === bare(w))
+  if (i < 0) return e.sense[0]?.misc.includes('uk') ? -1 : 50
+  return i + (e.kanji[i].tags.some((t) => RARE_FORM.has(t)) ? 100 : 0)
 }
 
 const outFile = join(CONTENT, 'vocab', lv, 'base.json')
@@ -299,6 +334,28 @@ for (const row of rows) {
   const id2 = `${word}|${reading}`
   if (taken.has(id2)) {
     report.crossLevel.push(id2)
+    continue
+  }
+  const entryKey = picked ? `${picked.entry.id}|${reading}` : undefined
+  const candidate = { word: affix ? `〜${word}` : word, reading, jmdictId: picked?.entry.id }
+  const easier = entryKey ? (takenByEntry.get(entryKey) ?? []).find((w) => sameWord(w, candidate)) : undefined
+  if (easier) {
+    report.crossLevel.push(`${id2} (another spelling of ${easier.id} ${easier.word})`)
+    continue
+  }
+  const variantOf = entryKey && !ov.word ? result.find((w) => w.jmdictId === picked!.entry.id && sameWord(w, candidate)) : undefined
+  if (variantOf && !seen.get(id2)) {
+    const better = formRank(picked!.entry, word) < formRank(picked!.entry, variantOf.word)
+    const forms = [...new Set([variantOf.word, ...(variantOf.alt ?? []), word, ...alt])]
+    if (better) {
+      seen.set(id2, variantOf)
+      variantOf.word = word
+    }
+    variantOf.alt = forms.filter((f) => f !== variantOf.word && hasKanji(f))
+    if (variantOf.alt.length === 0) delete variantOf.alt
+    for (const g of en) if (variantOf.en.length < 4 && !variantOf.en.includes(g)) variantOf.en.push(g)
+    if (!variantOf.hint.includes(hint)) variantOf.hint = `${variantOf.hint}; ${hint}`
+    report.merged.push(`${key} → ${variantOf.id} (another spelling)`)
     continue
   }
   const dup = seen.get(id2)
