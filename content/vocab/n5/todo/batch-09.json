@@ -1,0 +1,828 @@
+[
+  {
+    "id": "n5-v-0481",
+    "word": "夏",
+    "reading": "なつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "summer"
+    ],
+    "hint": "summer"
+  },
+  {
+    "id": "n5-v-0482",
+    "word": "夏休み",
+    "reading": "なつやすみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "summer vacation",
+      "summer holiday"
+    ],
+    "hint": "summer vacation"
+  },
+  {
+    "id": "n5-v-0483",
+    "word": "〜など",
+    "reading": "など",
+    "pos": [
+      "prt"
+    ],
+    "en": [
+      "et cetera",
+      "etc.",
+      "and the like"
+    ],
+    "hint": "et cetera"
+  },
+  {
+    "id": "n5-v-0484",
+    "word": "七つ",
+    "reading": "ななつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "seven",
+      "seven years of age"
+    ],
+    "hint": "seven things"
+  },
+  {
+    "id": "n5-v-0485",
+    "word": "何",
+    "reading": "なん",
+    "pos": [
+      "pn",
+      "pref"
+    ],
+    "en": [
+      "what",
+      "how many",
+      "many",
+      "a lot of"
+    ],
+    "hint": "what; what sort of ~"
+  },
+  {
+    "id": "n5-v-0486",
+    "word": "七日",
+    "reading": "なのか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "7th day of the month",
+      "seven days"
+    ],
+    "hint": "seven days; seventh day (of the month)"
+  },
+  {
+    "id": "n5-v-0487",
+    "word": "名前",
+    "reading": "なまえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "name",
+      "given name",
+      "first name"
+    ],
+    "hint": "name"
+  },
+  {
+    "id": "n5-v-0488",
+    "word": "習う",
+    "reading": "ならう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take lessons in",
+      "to be taught",
+      "to learn (from a teacher)"
+    ],
+    "hint": "to learn"
+  },
+  {
+    "id": "n5-v-0489",
+    "word": "並ぶ",
+    "reading": "ならぶ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to line up",
+      "to stand in a line"
+    ],
+    "hint": "to line up, to stand in a line (v.i.)"
+  },
+  {
+    "id": "n5-v-0490",
+    "word": "並べる",
+    "reading": "ならべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to line up",
+      "to set up",
+      "to arrange in a line"
+    ],
+    "hint": "to put (things) side by side; to line up"
+  },
+  {
+    "id": "n5-v-0491",
+    "word": "なる",
+    "reading": "なる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become",
+      "to get",
+      "to grow"
+    ],
+    "hint": "to become"
+  },
+  {
+    "id": "n5-v-0492",
+    "word": "二",
+    "reading": "に",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "two",
+      "2"
+    ],
+    "hint": "two"
+  },
+  {
+    "id": "n5-v-0493",
+    "word": "にぎやか",
+    "reading": "にぎやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "bustling",
+      "busy",
+      "crowded"
+    ],
+    "hint": "bustling, busy"
+  },
+  {
+    "id": "n5-v-0494",
+    "word": "肉",
+    "reading": "にく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "meat"
+    ],
+    "hint": "meat"
+  },
+  {
+    "id": "n5-v-0495",
+    "word": "西",
+    "reading": "にし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "west"
+    ],
+    "hint": "west"
+  },
+  {
+    "id": "n5-v-0496",
+    "word": "〜日",
+    "reading": "にち",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "nth day (of the month)"
+    ],
+    "hint": "~ day of the month, for ~ days"
+  },
+  {
+    "id": "n5-v-0497",
+    "word": "日曜日",
+    "reading": "にちようび",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "Sunday"
+    ],
+    "hint": "Sunday"
+  },
+  {
+    "id": "n5-v-0498",
+    "word": "荷物",
+    "reading": "にもつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "luggage",
+      "baggage",
+      "package"
+    ],
+    "hint": "luggage; baggage"
+  },
+  {
+    "id": "n5-v-0499",
+    "word": "ニュース",
+    "reading": "ニュース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "news"
+    ],
+    "hint": "news"
+  },
+  {
+    "id": "n5-v-0500",
+    "word": "庭",
+    "reading": "にわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "garden",
+      "yard",
+      "courtyard"
+    ],
+    "hint": "garden"
+  },
+  {
+    "id": "n5-v-0501",
+    "word": "〜人",
+    "reading": "にん",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for people"
+    ],
+    "hint": "counter for people"
+  },
+  {
+    "id": "n5-v-0502",
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take off (clothes, shoes, etc.)",
+      "to undress"
+    ],
+    "hint": "to take off (clothes)"
+  },
+  {
+    "id": "n5-v-0503",
+    "word": "ぬるい",
+    "reading": "ぬるい",
+    "alt": [
+      "温い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "lukewarm",
+      "tepid"
+    ],
+    "hint": "lukewarm"
+  },
+  {
+    "id": "n5-v-0504",
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tie",
+      "necktie"
+    ],
+    "hint": "tie, necktie"
+  },
+  {
+    "id": "n5-v-0505",
+    "word": "猫",
+    "reading": "ねこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cat (esp. the domestic cat, Felis catus)",
+      "feline"
+    ],
+    "hint": "cat"
+  },
+  {
+    "id": "n5-v-0506",
+    "word": "寝る",
+    "reading": "ねる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to go to bed",
+      "to lie in bed"
+    ],
+    "hint": "to sleep; to go to sleep; to go to bed"
+  },
+  {
+    "id": "n5-v-0507",
+    "word": "〜年",
+    "reading": "ねん",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for years (e.g. of an era), grades (e.g. school)"
+    ],
+    "hint": "~ years"
+  },
+  {
+    "id": "n5-v-0508",
+    "word": "ノート",
+    "reading": "ノート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "notebook",
+      "copy-book",
+      "exercise book",
+      "laptop (computer)"
+    ],
+    "hint": "notebook"
+  },
+  {
+    "id": "n5-v-0509",
+    "word": "登る",
+    "reading": "のぼる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to ascend",
+      "to go up",
+      "to climb"
+    ],
+    "hint": "to climb"
+  },
+  {
+    "id": "n5-v-0510",
+    "word": "飲み物",
+    "reading": "のみもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "drink",
+      "beverage"
+    ],
+    "hint": "drink, beverage"
+  },
+  {
+    "id": "n5-v-0511",
+    "word": "飲む",
+    "reading": "のむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to drink",
+      "to swallow",
+      "to take (medicine)"
+    ],
+    "hint": "to drink"
+  },
+  {
+    "id": "n5-v-0512",
+    "word": "乗る",
+    "reading": "のる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get on (train, plane, bus, ship, etc.)",
+      "to get in",
+      "to board"
+    ],
+    "hint": "to get on, to ride in, to board"
+  },
+  {
+    "id": "n5-v-0513",
+    "word": "歯",
+    "reading": "は",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tooth",
+      "teeth",
+      "tooth (of a comb, saw, etc.)",
+      "cog"
+    ],
+    "hint": "tooth"
+  },
+  {
+    "id": "n5-v-0514",
+    "word": "パーティー",
+    "reading": "パーティー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "party (social gathering)"
+    ],
+    "hint": "a party"
+  },
+  {
+    "id": "n5-v-0515",
+    "word": "はい",
+    "reading": "はい",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "yes",
+      "that is correct"
+    ],
+    "hint": "yes"
+  },
+  {
+    "id": "n5-v-0516",
+    "word": "〜杯",
+    "reading": "はい",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for cupfuls, bowlfuls, spoonfuls, etc."
+    ],
+    "hint": "counter for cupfuls"
+  },
+  {
+    "id": "n5-v-0517",
+    "word": "灰皿",
+    "reading": "はいざら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ashtray"
+    ],
+    "hint": "ashtray"
+  },
+  {
+    "id": "n5-v-0518",
+    "word": "入る",
+    "reading": "はいる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to enter",
+      "to come in",
+      "to go in",
+      "to join (a club, company, etc.)"
+    ],
+    "hint": "to enter, to contain, to hold"
+  },
+  {
+    "id": "n5-v-0519",
+    "word": "はがき",
+    "reading": "はがき",
+    "alt": [
+      "葉書"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "postcard"
+    ],
+    "hint": "postcard"
+  },
+  {
+    "id": "n5-v-0520",
+    "word": "はく",
+    "reading": "はく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to put on (lower-body clothing, e.g. pants, skirt, footwear)",
+      "to wear"
+    ],
+    "hint": "to put on (items below your waist)"
+  },
+  {
+    "id": "n5-v-0521",
+    "word": "箱",
+    "reading": "はこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "box",
+      "case",
+      "chest"
+    ],
+    "hint": "box"
+  },
+  {
+    "id": "n5-v-0522",
+    "word": "橋",
+    "reading": "はし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bridge"
+    ],
+    "hint": "bridge"
+  },
+  {
+    "id": "n5-v-0523",
+    "word": "箸",
+    "reading": "はし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chopsticks"
+    ],
+    "hint": "chopsticks"
+  },
+  {
+    "id": "n5-v-0524",
+    "word": "始まる",
+    "reading": "はじまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to begin",
+      "to start",
+      "to commence",
+      "to happen (again)"
+    ],
+    "hint": "(something) begins"
+  },
+  {
+    "id": "n5-v-0525",
+    "word": "初め",
+    "reading": "はじめ",
+    "alt": [
+      "始め"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "beginning",
+      "start",
+      "outset"
+    ],
+    "hint": "beginning, start"
+  },
+  {
+    "id": "n5-v-0526",
+    "word": "初めて",
+    "reading": "はじめて",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "for the first time",
+      "first time",
+      "(one's) first"
+    ],
+    "hint": "for the first time"
+  },
+  {
+    "id": "n5-v-0527",
+    "word": "走る",
+    "reading": "はしる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to run",
+      "to run (of a vehicle)",
+      "to drive"
+    ],
+    "hint": "to run"
+  },
+  {
+    "id": "n5-v-0528",
+    "word": "バス",
+    "reading": "バス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bus"
+    ],
+    "hint": "bus; bath; bass"
+  },
+  {
+    "id": "n5-v-0529",
+    "word": "バター",
+    "reading": "バター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "butter"
+    ],
+    "hint": "butter"
+  },
+  {
+    "id": "n5-v-0530",
+    "word": "二十歳",
+    "reading": "はたち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "20 years old"
+    ],
+    "hint": "20 years old"
+  },
+  {
+    "id": "n5-v-0531",
+    "word": "働く",
+    "reading": "はたらく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to work",
+      "to labor",
+      "to labour",
+      "to function"
+    ],
+    "hint": "to work"
+  },
+  {
+    "id": "n5-v-0532",
+    "word": "八",
+    "reading": "はち",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "eight",
+      "8"
+    ],
+    "hint": "eight"
+  },
+  {
+    "id": "n5-v-0533",
+    "word": "二十日",
+    "reading": "はつか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "20th day of the month"
+    ],
+    "hint": "twenty days, twentieth (day of the month)"
+  },
+  {
+    "id": "n5-v-0534",
+    "word": "花",
+    "reading": "はな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flower",
+      "blossom",
+      "bloom"
+    ],
+    "hint": "flower"
+  },
+  {
+    "id": "n5-v-0535",
+    "word": "鼻",
+    "reading": "はな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nose"
+    ],
+    "hint": "nose"
+  },
+  {
+    "id": "n5-v-0536",
+    "word": "話",
+    "reading": "はなし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "talk",
+      "speech",
+      "chat"
+    ],
+    "hint": "talk (chat), story"
+  },
+  {
+    "id": "n5-v-0537",
+    "word": "話す",
+    "reading": "はなす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to talk",
+      "to speak",
+      "to converse",
+      "to speak (a language)"
+    ],
+    "hint": "to speak"
+  },
+  {
+    "id": "n5-v-0538",
+    "word": "母",
+    "reading": "はは",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mother"
+    ],
+    "hint": "(my) mother"
+  },
+  {
+    "id": "n5-v-0539",
+    "word": "早い",
+    "reading": "はやい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "early",
+      "soon",
+      "earlier than usual",
+      "premature"
+    ],
+    "hint": "early"
+  },
+  {
+    "id": "n5-v-0540",
+    "word": "速い",
+    "reading": "はやい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "fast",
+      "quick",
+      "rapid",
+      "easy"
+    ],
+    "hint": "fast, quick"
+  }
+]

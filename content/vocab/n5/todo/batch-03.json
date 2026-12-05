@@ -1,0 +1,830 @@
+[
+  {
+    "id": "n5-v-0121",
+    "word": "おととし",
+    "reading": "おととし",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "year before last"
+    ],
+    "hint": "year before last"
+  },
+  {
+    "id": "n5-v-0122",
+    "word": "大人",
+    "reading": "おとな",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "adult",
+      "grown-up"
+    ],
+    "hint": "adult"
+  },
+  {
+    "id": "n5-v-0123",
+    "word": "お腹",
+    "reading": "おなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "belly",
+      "abdomen",
+      "stomach"
+    ],
+    "hint": "stomach"
+  },
+  {
+    "id": "n5-v-0124",
+    "word": "同じ",
+    "reading": "おなじ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "same",
+      "identical",
+      "equal"
+    ],
+    "hint": "same, identical"
+  },
+  {
+    "id": "n5-v-0125",
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "older brother",
+      "elder brother"
+    ],
+    "hint": "(someone else's) older brother (formal)"
+  },
+  {
+    "id": "n5-v-0126",
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "older sister",
+      "elder sister"
+    ],
+    "hint": "older sister (formal)"
+  },
+  {
+    "id": "n5-v-0127",
+    "word": "おばさん",
+    "reading": "おばさん",
+    "alt": [
+      "伯母さん",
+      "叔母さん"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aunt"
+    ],
+    "hint": "aunt"
+  },
+  {
+    "id": "n5-v-0128",
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "old woman",
+      "female senior citizen"
+    ],
+    "hint": "grandmother, female senior-citizen"
+  },
+  {
+    "id": "n5-v-0129",
+    "word": "お風呂",
+    "reading": "おふろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bath"
+    ],
+    "hint": "a bath"
+  },
+  {
+    "id": "n5-v-0130",
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bento",
+      "Japanese box lunch"
+    ],
+    "hint": "a boxed lunch"
+  },
+  {
+    "id": "n5-v-0131",
+    "word": "覚える",
+    "reading": "おぼえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to memorize",
+      "to memorise",
+      "to commit to memory"
+    ],
+    "hint": "to learn, to commit to memory, to remember, to memorize"
+  },
+  {
+    "id": "n5-v-0132",
+    "word": "おまわりさん",
+    "reading": "おまわりさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "police officer"
+    ],
+    "hint": "policeman (friendly term)"
+  },
+  {
+    "id": "n5-v-0133",
+    "word": "重い",
+    "reading": "おもい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "heavy",
+      "weighty",
+      "heavy (feeling)",
+      "depressed"
+    ],
+    "hint": "heavy; serious"
+  },
+  {
+    "id": "n5-v-0134",
+    "word": "面白い",
+    "reading": "おもしろい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "interesting",
+      "fascinating",
+      "intriguing",
+      "amusing"
+    ],
+    "hint": "interesting, amusing"
+  },
+  {
+    "id": "n5-v-0135",
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to swim"
+    ],
+    "hint": "to swim"
+  },
+  {
+    "id": "n5-v-0136",
+    "word": "降りる",
+    "reading": "おりる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to alight (e.g. from bus)",
+      "to get off",
+      "to disembark"
+    ],
+    "hint": "to get off"
+  },
+  {
+    "id": "n5-v-0137",
+    "word": "終る",
+    "reading": "おわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to end",
+      "to come to an end",
+      "to finish"
+    ],
+    "hint": "to finish, to close"
+  },
+  {
+    "id": "n5-v-0138",
+    "word": "音楽",
+    "reading": "おんがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "music"
+    ],
+    "hint": "Music"
+  },
+  {
+    "id": "n5-v-0139",
+    "word": "女",
+    "reading": "おんな",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "woman",
+      "female",
+      "female lover",
+      "girlfriend"
+    ],
+    "hint": "woman, female"
+  },
+  {
+    "id": "n5-v-0140",
+    "word": "女の子",
+    "reading": "おんなのこ",
+    "pos": [
+      "n",
+      "exp"
+    ],
+    "en": [
+      "girl",
+      "daughter",
+      "baby girl"
+    ],
+    "hint": "girl"
+  },
+  {
+    "id": "n5-v-0141",
+    "word": "〜回",
+    "reading": "かい",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for occurrences"
+    ],
+    "hint": "counter for occurrences (~ times)"
+  },
+  {
+    "id": "n5-v-0142",
+    "word": "〜階",
+    "reading": "かい",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for storeys and floors of a building"
+    ],
+    "hint": "counter for stories (floors) of a building"
+  },
+  {
+    "id": "n5-v-0143",
+    "word": "外国",
+    "reading": "がいこく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "foreign country"
+    ],
+    "hint": "foreign country; abroad"
+  },
+  {
+    "id": "n5-v-0144",
+    "word": "外国人",
+    "reading": "がいこくじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "foreigner",
+      "foreign citizen",
+      "foreign national"
+    ],
+    "hint": "foreigner"
+  },
+  {
+    "id": "n5-v-0145",
+    "word": "会社",
+    "reading": "かいしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "company",
+      "corporation",
+      "firm"
+    ],
+    "hint": "company, corporation"
+  },
+  {
+    "id": "n5-v-0146",
+    "word": "階段",
+    "reading": "かいだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stairs",
+      "stairway",
+      "staircase"
+    ],
+    "hint": "stairs"
+  },
+  {
+    "id": "n5-v-0147",
+    "word": "買い物",
+    "reading": "かいもの",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "shopping",
+      "purchased goods"
+    ],
+    "hint": "shopping"
+  },
+  {
+    "id": "n5-v-0148",
+    "word": "買う",
+    "reading": "かう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to buy",
+      "to purchase"
+    ],
+    "hint": "to buy"
+  },
+  {
+    "id": "n5-v-0149",
+    "word": "返す",
+    "reading": "かえす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to return (something)",
+      "to restore",
+      "to put back"
+    ],
+    "hint": "to return something"
+  },
+  {
+    "id": "n5-v-0150",
+    "word": "帰る",
+    "reading": "かえる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to return",
+      "to come home",
+      "to go home"
+    ],
+    "hint": "to go back, to go home, to return"
+  },
+  {
+    "id": "n5-v-0151",
+    "word": "顔",
+    "reading": "かお",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "face",
+      "visage",
+      "looks",
+      "honor"
+    ],
+    "hint": "face (body part)"
+  },
+  {
+    "id": "n5-v-0152",
+    "word": "かかる",
+    "reading": "かかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to take (a resource, e.g. time or money)"
+    ],
+    "hint": "it takes (amount of time, money) (v.i.)"
+  },
+  {
+    "id": "n5-v-0153",
+    "word": "鍵",
+    "reading": "かぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "key",
+      "lock"
+    ],
+    "hint": "a lock; a key"
+  },
+  {
+    "id": "n5-v-0154",
+    "word": "書く",
+    "reading": "かく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to write",
+      "to compose",
+      "to pen"
+    ],
+    "hint": "to write"
+  },
+  {
+    "id": "n5-v-0155",
+    "word": "学生",
+    "reading": "がくせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "student (esp. a university student)"
+    ],
+    "hint": "student"
+  },
+  {
+    "id": "n5-v-0156",
+    "word": "〜か月",
+    "reading": "かげつ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for months"
+    ],
+    "hint": "(number of) months"
+  },
+  {
+    "id": "n5-v-0157",
+    "word": "かける",
+    "reading": "かける",
+    "alt": [
+      "掛ける"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to hang up (e.g. a coat, a picture on the wall)",
+      "to let hang",
+      "to suspend (from)",
+      "to put on (glasses, etc.)"
+    ],
+    "hint": "to put on (e.g., glasses); to hang (e.g., on a wall); to dial/call (e.g., phone); to sit down"
+  },
+  {
+    "id": "n5-v-0158",
+    "word": "傘",
+    "reading": "かさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "umbrella",
+      "parasol"
+    ],
+    "hint": "umbrella, parasol"
+  },
+  {
+    "id": "n5-v-0159",
+    "word": "貸す",
+    "reading": "かす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lend",
+      "to loan"
+    ],
+    "hint": "to lend"
+  },
+  {
+    "id": "n5-v-0160",
+    "word": "風",
+    "reading": "かぜ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wind",
+      "breeze",
+      "draught"
+    ],
+    "hint": "wind, breeze"
+  },
+  {
+    "id": "n5-v-0161",
+    "word": "風邪",
+    "reading": "かぜ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(common) cold",
+      "influenza",
+      "flu"
+    ],
+    "hint": "cold, flu"
+  },
+  {
+    "id": "n5-v-0162",
+    "word": "方",
+    "reading": "かた",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "direction",
+      "way",
+      "method of",
+      "manner of"
+    ],
+    "hint": "-- honorific form for 人 (ひと) --; way of doing"
+  },
+  {
+    "id": "n5-v-0163",
+    "word": "家族",
+    "reading": "かぞく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "family"
+    ],
+    "hint": "family, members of a family"
+  },
+  {
+    "id": "n5-v-0164",
+    "word": "カタカナ",
+    "reading": "カタカナ",
+    "alt": [
+      "片仮名"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "katakana",
+      "angular Japanese syllabary used primarily for loanwords"
+    ],
+    "hint": "katakana"
+  },
+  {
+    "id": "n5-v-0165",
+    "word": "〜月",
+    "reading": "がつ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "month (of the year)"
+    ],
+    "hint": "month of year"
+  },
+  {
+    "id": "n5-v-0166",
+    "word": "学校",
+    "reading": "がっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "school"
+    ],
+    "hint": "a school"
+  },
+  {
+    "id": "n5-v-0167",
+    "word": "カップ",
+    "reading": "カップ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cup (drinking vessel, measure, brassiere, prize, etc.)"
+    ],
+    "hint": "cup"
+  },
+  {
+    "id": "n5-v-0168",
+    "word": "家庭",
+    "reading": "かてい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "home",
+      "household",
+      "family"
+    ],
+    "hint": "home; family"
+  },
+  {
+    "id": "n5-v-0169",
+    "word": "角",
+    "reading": "かど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "corner",
+      "edge",
+      "(street) corner",
+      "turning"
+    ],
+    "hint": "corner (e.g., desk, pavement)"
+  },
+  {
+    "id": "n5-v-0170",
+    "word": "かばん",
+    "reading": "かばん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bag",
+      "satchel",
+      "briefcase"
+    ],
+    "hint": "bag, basket"
+  },
+  {
+    "id": "n5-v-0171",
+    "word": "花瓶",
+    "reading": "かびん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(flower) vase"
+    ],
+    "hint": "(flower) vase"
+  },
+  {
+    "id": "n5-v-0172",
+    "word": "かぶる",
+    "reading": "かぶる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to put on (one's head)",
+      "to wear",
+      "to have on"
+    ],
+    "hint": "to wear, to put on (e.g., a hat on the head)"
+  },
+  {
+    "id": "n5-v-0173",
+    "word": "紙",
+    "reading": "かみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "paper"
+    ],
+    "hint": "paper"
+  },
+  {
+    "id": "n5-v-0174",
+    "word": "カメラ",
+    "reading": "カメラ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "camera"
+    ],
+    "hint": "camera"
+  },
+  {
+    "id": "n5-v-0175",
+    "word": "火曜日",
+    "reading": "かようび",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "Tuesday"
+    ],
+    "hint": "Tuesday"
+  },
+  {
+    "id": "n5-v-0176",
+    "word": "辛い",
+    "reading": "からい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "spicy",
+      "hot"
+    ],
+    "hint": "hot and spicy; salty"
+  },
+  {
+    "id": "n5-v-0177",
+    "word": "体",
+    "reading": "からだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "body",
+      "health",
+      "constitution"
+    ],
+    "hint": "body; health"
+  },
+  {
+    "id": "n5-v-0178",
+    "word": "借りる",
+    "reading": "かりる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to borrow"
+    ],
+    "hint": "to borrow, to owe"
+  },
+  {
+    "id": "n5-v-0179",
+    "word": "〜がる",
+    "reading": "がる",
+    "pos": [
+      "v5",
+      "suf"
+    ],
+    "en": [
+      "to show signs of being",
+      "to feel",
+      "to think"
+    ],
+    "hint": "feel"
+  },
+  {
+    "id": "n5-v-0180",
+    "word": "軽い",
+    "reading": "かるい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "non-serious",
+      "minor",
+      "unimportant"
+    ],
+    "hint": "light, non-serious, minor"
+  }
+]

@@ -1,0 +1,69 @@
+/** Export / import of a learner's progress as a JSON file. */
+import { z } from 'zod'
+import { LEVELS } from '../data/schema.ts'
+import type { ProgressState } from '../store/progress.ts'
+import type { SettingsState } from '../store/settings.ts'
+
+const levelSchema = z.enum(LEVELS)
+const cardSchema = z.object({
+  ef: z.number().min(1).max(5),
+  iv: z.number().min(0),
+  reps: z.number().int().min(0),
+  due: z.number().int(),
+  lapses: z.number().int().min(0),
+})
+
+export const ExportSchema = z.object({
+  app: z.literal('jlpt-study'),
+  version: z.literal(1),
+  exportedAt: z.string(),
+  settings: z
+    .object({
+      lang: z.enum(['en', 'zh-Hant']).nullable(),
+      showBoth: z.boolean(),
+      furigana: z.enum(['always', 'hidden', 'tap']),
+      romaji: z.boolean(),
+      theme: z.enum(['system', 'light', 'dark']),
+      unlockAll: z.boolean(),
+      timer: z.boolean(),
+    })
+    .partial()
+    .optional(),
+  progress: z.object({
+    cards: z.record(z.string(), cardSchema),
+    mistakes: z.record(z.string(), z.object({ n: z.number().int().min(1), at: z.number() })),
+    days: z.record(z.string().regex(/^\d{4}-\d{2}-\d{2}$/), z.number().int().min(0)),
+    checkpoints: z.partialRecord(
+      levelSchema,
+      z.object({ best: z.number().min(0).max(100), passed: z.boolean(), attempts: z.number().int().min(0), at: z.number() }),
+    ),
+    unlocked: z.array(levelSchema),
+  }),
+})
+export type ExportFile = z.infer<typeof ExportSchema>
+
+export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date()): ExportFile {
+  return {
+    app: 'jlpt-study',
+    version: 1,
+    exportedAt: now.toISOString(),
+    settings: { ...settings },
+    progress: {
+      cards: progress.cards,
+      mistakes: progress.mistakes,
+      days: progress.days,
+      checkpoints: progress.checkpoints,
+      unlocked: progress.unlocked,
+    },
+  }
+}
+
+/** Parse an export file. Returns undefined when the text is not a valid export. */
+export function parseExport(textIn: string): ExportFile | undefined {
+  try {
+    const r = ExportSchema.safeParse(JSON.parse(textIn))
+    return r.success ? r.data : undefined
+  } catch {
+    return undefined
+  }
+}

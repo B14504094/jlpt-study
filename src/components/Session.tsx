@@ -1,0 +1,243 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router'
+import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import { useT } from '../i18n/index.ts'
+import { checkReading } from '../lib/kana.ts'
+import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
+import type { Question } from '../lib/types.ts'
+import { useProgress } from '../store/progress.ts'
+import { Ja } from './Ja.tsx'
+import { Loc } from './Loc.tsx'
+import { CheckIcon, CrossIcon } from './icons.tsx'
+import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
+import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence } from './questions.tsx'
+import { Button, Card, ProgressBar, btn } from './ui.tsx'
+
+export interface SessionProps {
+  questions: Question[]
+  vocab: ReadonlyMap<string, VocabItem>
+  grammar: ReadonlyMap<string, GrammarPoint>
+  /** In a mistakes session a correct answer removes the item from the mistakes list. */
+  mode: 'practice' | 'review' | 'mistakes'
+  exitTo: string
+  onRestart: () => void
+}
+
+interface Result {
+  correct: boolean
+  missedIds: string[]
+}
+
+/** Runs a practice session: one question at a time with feedback, then a summary. */
+export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: SessionProps) {
+  const t = useT()
+  const answer = useProgress((s) => s.answer)
+  const [index, setIndex] = useState(0)
+  const [selected, setSelected] = useState<number | null>(null)
+  const [typed, setTyped] = useState('')
+  const [feedback, setFeedback] = useState<boolean | null>(null)
+  const [results, setResults] = useState<Result[]>([])
+  const feedbackRef = useRef<HTMLDivElement>(null)
+  const clearMistake = mode === 'mistakes'
+
+  const q = questions[index]
+  const done = index >= questions.length
+
+  const next = useCallback(() => {
+    setSelected(null)
+    setTyped('')
+    setFeedback(null)
+    setIndex((i) => i + 1)
+    window.scrollTo(0, 0)
+  }, [])
+
+  const record = (itemIds: string[], correct: boolean) => {
+    answer(itemIds, gradeFromAnswer(correct), { clearMistake })
+    setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
+    setFeedback(correct)
+  }
+
+  useEffect(() => {
+    if (feedback === null) return
+    feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    const listener = (e: KeyboardEvent) => {
+      if (e.key === 'Enter') {
+        e.preventDefault()
+        next()
+      }
+    }
+    // Wait a tick so the Enter that submitted a typed answer does not also skip the feedback.
+    const id = setTimeout(() => window.addEventListener('keydown', listener), 150)
+    return () => {
+      clearTimeout(id)
+      window.removeEventListener('keydown', listener)
+    }
+  }, [feedback, next])
+
+  if (questions.length === 0) {
+    return (
+      <Card className="text-center">
+        <p className="py-6 text-slate-600 dark:text-slate-300">{t('practice.empty')}</p>
+        <Link to={exitTo} className={btn('secondary')}>
+          {t('common.back')}
+        </Link>
+      </Card>
+    )
+  }
+
+  if (done) {
+    const correct = results.filter((r) => r.correct).length
+    const missed = [...new Set(results.flatMap((r) => r.missedIds))]
+    return (
+      <div data-testid="session-summary">
+        <Card className="text-center">
+          <h2 className="text-2xl font-bold">{t('practice.summary.title')}</h2>
+          <p className="mt-2 text-4xl font-bold text-indigo-600 dark:text-indigo-400">
+            {Math.round((correct / results.length) * 100)}%
+          </p>
+          <p className="mt-1 text-slate-600 dark:text-slate-300">
+            {t('practice.summary.score', { correct, total: results.length })}
+          </p>
+          {missed.length === 0 && <p className="mt-2 font-semibold text-emerald-600 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
+          <div className="mt-5 grid gap-2 sm:grid-cols-2">
+            <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
+            <Link to={exitTo} className={btn('secondary')}>
+              {t('practice.summary.done')}
+            </Link>
+          </div>
+        </Card>
+        {missed.length > 0 && (
+          <section className="mt-6">
+            <h3 className="mb-2 text-lg font-bold">{t('practice.summary.missed')}</h3>
+            <div className="grid gap-2.5">
+              {missed.map((id) => {
+                const v = vocab.get(id)
+                const g = grammar.get(id)
+                return v ? <VocabCard key={id} item={v} /> : g ? <GrammarRow key={id} point={g} /> : null
+              })}
+            </div>
+          </section>
+        )}
+      </div>
+    )
+  }
+
+  const firstId = q.itemIds[0]
+  const v = vocab.get(firstId)
+  const g = grammar.get(firstId)
+  const sentence = q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : undefined
+
+  return (
+    <div>
+      <div className="mb-5 flex items-center gap-3">
+        <ProgressBar value={index} max={questions.length} />
+        <span className="shrink-0 text-sm tabular-nums text-slate-500 dark:text-slate-400">
+          {t('practice.progress', { a: index + 1, b: questions.length })}
+        </span>
+        <Link to={exitTo} className="shrink-0 text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+          {t('practice.quit')}
+        </Link>
+      </div>
+
+      <div key={q.qid} data-testid="question" data-kind={q.kind}>
+        {q.kind === 'mc' && (
+          <McView
+            q={q}
+            selected={selected}
+            revealed={feedback !== null}
+            onSelect={(i) => {
+              setSelected(i)
+              record(q.itemIds, i === q.answer)
+            }}
+          />
+        )}
+        {q.kind === 'order' && (
+          <OrderView
+            q={q}
+            selected={selected}
+            revealed={feedback !== null}
+            onSelect={(i) => {
+              setSelected(i)
+              record(q.itemIds, i === q.answer)
+            }}
+          />
+        )}
+        {q.kind === 'type' && (
+          <TypeView
+            q={q}
+            item={v}
+            revealed={feedback !== null}
+            onSubmit={(input) => {
+              setTyped(input)
+              record(q.itemIds, checkReading(input, q.reading, [q.word]))
+            }}
+          />
+        )}
+        {q.kind === 'flash' && (
+          <FlashView
+            vocab={v}
+            grammar={g}
+            onGrade={(grade: Grade) => {
+              answer(q.itemIds, grade, { clearMistake })
+              setResults((r) => [...r, { correct: grade >= 3, missedIds: grade >= 3 ? [] : q.itemIds }])
+              next()
+            }}
+          />
+        )}
+        {q.kind === 'match' && (
+          <MatchView
+            q={q}
+            onDone={(missed) => {
+              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake })
+              setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
+              next()
+            }}
+          />
+        )}
+      </div>
+
+      {feedback !== null && (
+        <div ref={feedbackRef} className="mt-5 scroll-mb-28" data-testid="feedback" data-correct={feedback}>
+          <div
+            className={`rounded-2xl p-4 ${
+              feedback
+                ? 'bg-emerald-50 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-100'
+                : 'bg-rose-50 text-rose-900 dark:bg-rose-950 dark:text-rose-100'
+            }`}
+          >
+            <p className="flex items-center gap-2 text-lg font-bold">
+              {feedback ? <CheckIcon /> : <CrossIcon />}
+              {t(feedback ? 'practice.correct' : 'practice.wrong')}
+            </p>
+            {q.kind === 'type' && (
+              <p className="mt-1">
+                {!feedback && typed && (
+                  <span lang="ja" className="mr-3 line-through opacity-70">
+                    {typed}
+                  </span>
+                )}
+                {t('practice.answer')}:{' '}
+                <span lang="ja" className="text-xl font-semibold">
+                  {q.reading}
+                </span>
+              </p>
+            )}
+            {sentence && (
+              <div className="mt-2">
+                <p className="text-xs font-semibold uppercase tracking-wide opacity-70">{t('practice.fullSentence')}</p>
+                <Ja text={sentence} block className="text-lg leading-loose" />
+              </div>
+            )}
+            {(q.kind === 'mc' || q.kind === 'order') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
+            {q.kind === 'mc' && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
+            <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus>
+              {index + 1 < questions.length ? t('common.next') : t('common.continue')}
+            </Button>
+            <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">{t('practice.kbd')}</p>
+          </div>
+          <div className="mt-3">{v ? <VocabCard item={v} /> : g ? <GrammarBrief point={g} /> : null}</div>
+        </div>
+      )}
+    </div>
+  )
+}

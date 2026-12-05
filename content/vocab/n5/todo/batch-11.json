@@ -1,0 +1,837 @@
+[
+  {
+    "id": "n5-v-0601",
+    "word": "ほしい",
+    "reading": "ほしい",
+    "alt": [
+      "欲しい"
+    ],
+    "pos": [
+      "adj-i",
+      "aux"
+    ],
+    "en": [
+      "I want (you, them, etc.) to (do)"
+    ],
+    "hint": "to want, in need of"
+  },
+  {
+    "id": "n5-v-0602",
+    "word": "ポスト",
+    "reading": "ポスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "post",
+      "position"
+    ],
+    "hint": "mailbox; post, position"
+  },
+  {
+    "id": "n5-v-0603",
+    "word": "細い",
+    "reading": "ほそい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "thin",
+      "slender",
+      "fine"
+    ],
+    "hint": "thin, slender, fine"
+  },
+  {
+    "id": "n5-v-0604",
+    "word": "ボタン",
+    "reading": "ボタン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "button (clothing)",
+      "push-button",
+      "button"
+    ],
+    "hint": "button"
+  },
+  {
+    "id": "n5-v-0605",
+    "word": "ホテル",
+    "reading": "ホテル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hotel"
+    ],
+    "hint": "hotel"
+  },
+  {
+    "id": "n5-v-0606",
+    "word": "本",
+    "reading": "ほん",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "book",
+      "volume",
+      "script",
+      "counter for long, thin objects (sticks, tubes, strings, bottles, pillars, rivers, rail lines, etc.)"
+    ],
+    "hint": "book; counter for long cylindrical things"
+  },
+  {
+    "id": "n5-v-0607",
+    "word": "本棚",
+    "reading": "ほんだな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bookshelves",
+      "bookshelf",
+      "bookcase"
+    ],
+    "hint": "bookshelf"
+  },
+  {
+    "id": "n5-v-0608",
+    "word": "本当",
+    "reading": "ほんとう",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "genuine",
+      "authentic",
+      "real"
+    ],
+    "hint": "real, true"
+  },
+  {
+    "id": "n5-v-0609",
+    "word": "〜枚",
+    "reading": "まい",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for thin, flat objects (e.g. sheets of paper, plates, coins)"
+    ],
+    "hint": "counter for flat things"
+  },
+  {
+    "id": "n5-v-0610",
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every morning"
+    ],
+    "hint": "every morning"
+  },
+  {
+    "id": "n5-v-0611",
+    "word": "毎月",
+    "reading": "まいげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every month",
+      "each month",
+      "monthly"
+    ],
+    "hint": "every month, monthly"
+  },
+  {
+    "id": "n5-v-0612",
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every week"
+    ],
+    "hint": "every week"
+  },
+  {
+    "id": "n5-v-0613",
+    "word": "毎日",
+    "reading": "まいにち",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every day",
+      "daily"
+    ],
+    "hint": "every day"
+  },
+  {
+    "id": "n5-v-0614",
+    "word": "毎年",
+    "reading": "まいねん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every year",
+      "yearly",
+      "annually"
+    ],
+    "hint": "every year, yearly, annually"
+  },
+  {
+    "id": "n5-v-0615",
+    "word": "毎晩",
+    "reading": "まいばん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "every night"
+    ],
+    "hint": "every night"
+  },
+  {
+    "id": "n5-v-0616",
+    "word": "前",
+    "reading": "まえ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "in front (of)",
+      "before (e.g. a building)",
+      "portion",
+      "helping"
+    ],
+    "hint": "before, in front; in front of ~"
+  },
+  {
+    "id": "n5-v-0617",
+    "word": "曲る",
+    "reading": "まがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to bend",
+      "to curve",
+      "to warp",
+      "to turn"
+    ],
+    "hint": "to turn, to bend"
+  },
+  {
+    "id": "n5-v-0618",
+    "word": "まずい",
+    "reading": "まずい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "bad(-tasting)",
+      "unpalatable",
+      "unsavoury"
+    ],
+    "hint": "terrible (in reference to food), unappetizing, unpleasant (taste)"
+  },
+  {
+    "id": "n5-v-0619",
+    "word": "また",
+    "reading": "また",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "and",
+      "in addition",
+      "besides"
+    ],
+    "hint": "and; furthermore"
+  },
+  {
+    "id": "n5-v-0620",
+    "word": "まだ",
+    "reading": "まだ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "still",
+      "as yet",
+      "only"
+    ],
+    "hint": "yet, still, besides"
+  },
+  {
+    "id": "n5-v-0621",
+    "word": "町",
+    "reading": "まち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "town",
+      "block",
+      "neighbourhood"
+    ],
+    "hint": "town; city"
+  },
+  {
+    "id": "n5-v-0622",
+    "word": "待つ",
+    "reading": "まつ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to wait"
+    ],
+    "hint": "to wait"
+  },
+  {
+    "id": "n5-v-0623",
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "straight (ahead)",
+      "direct",
+      "upright"
+    ],
+    "hint": "straight (ahead), direct"
+  },
+  {
+    "id": "n5-v-0624",
+    "word": "マッチ",
+    "reading": "マッチ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "match (for lighting a fire)"
+    ],
+    "hint": "match"
+  },
+  {
+    "id": "n5-v-0625",
+    "word": "窓",
+    "reading": "まど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "window"
+    ],
+    "hint": "window"
+  },
+  {
+    "id": "n5-v-0626",
+    "word": "丸い",
+    "reading": "まるい",
+    "alt": [
+      "円い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "round",
+      "circular",
+      "spherical"
+    ],
+    "hint": "round, circular"
+  },
+  {
+    "id": "n5-v-0627",
+    "word": "万",
+    "reading": "まん",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "10,000",
+      "ten thousand"
+    ],
+    "hint": "ten thousand"
+  },
+  {
+    "id": "n5-v-0628",
+    "word": "万年筆",
+    "reading": "まんねんひつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fountain pen"
+    ],
+    "hint": "fountain pen"
+  },
+  {
+    "id": "n5-v-0629",
+    "word": "磨く",
+    "reading": "みがく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to polish",
+      "to shine",
+      "to burnish"
+    ],
+    "hint": "to brush (teeth); to polish"
+  },
+  {
+    "id": "n5-v-0630",
+    "word": "右",
+    "reading": "みぎ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "right",
+      "right-hand side"
+    ],
+    "hint": "right hand side"
+  },
+  {
+    "id": "n5-v-0631",
+    "word": "短い",
+    "reading": "みじかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "short"
+    ],
+    "hint": "short (length)"
+  },
+  {
+    "id": "n5-v-0632",
+    "word": "水",
+    "reading": "みず",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "water (esp. cool or cold)"
+    ],
+    "hint": "water"
+  },
+  {
+    "id": "n5-v-0633",
+    "word": "店",
+    "reading": "みせ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "store",
+      "shop",
+      "establishment"
+    ],
+    "hint": "store, shop"
+  },
+  {
+    "id": "n5-v-0634",
+    "word": "見せる",
+    "reading": "みせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to show",
+      "to display"
+    ],
+    "hint": "to show, to display"
+  },
+  {
+    "id": "n5-v-0635",
+    "word": "道",
+    "reading": "みち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "road",
+      "path",
+      "street"
+    ],
+    "hint": "road, street; way, directions"
+  },
+  {
+    "id": "n5-v-0636",
+    "word": "三日",
+    "reading": "みっか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "3rd day of the month",
+      "three days"
+    ],
+    "hint": "three days, third day of the month"
+  },
+  {
+    "id": "n5-v-0637",
+    "word": "三つ",
+    "reading": "みっつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "three",
+      "three years of age"
+    ],
+    "hint": "three things"
+  },
+  {
+    "id": "n5-v-0638",
+    "word": "緑",
+    "reading": "みどり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "green"
+    ],
+    "hint": "green"
+  },
+  {
+    "id": "n5-v-0639",
+    "word": "皆さん",
+    "reading": "みなさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "all",
+      "everyone",
+      "everybody"
+    ],
+    "hint": "all of you, everyone"
+  },
+  {
+    "id": "n5-v-0640",
+    "word": "南",
+    "reading": "みなみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "south"
+    ],
+    "hint": "South"
+  },
+  {
+    "id": "n5-v-0641",
+    "word": "耳",
+    "reading": "みみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ear",
+      "ear (for music, etc.)"
+    ],
+    "hint": "ear"
+  },
+  {
+    "id": "n5-v-0642",
+    "word": "見る",
+    "reading": "みる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to see",
+      "to look",
+      "to watch"
+    ],
+    "hint": "to see, to look"
+  },
+  {
+    "id": "n5-v-0643",
+    "word": "みんな",
+    "reading": "みんな",
+    "pos": [
+      "n",
+      "pn",
+      "adv"
+    ],
+    "en": [
+      "everyone",
+      "everybody",
+      "all"
+    ],
+    "hint": "all, everyone, everybody"
+  },
+  {
+    "id": "n5-v-0644",
+    "word": "六日",
+    "reading": "むいか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "6th day of the month",
+      "six days"
+    ],
+    "hint": "six days; sixth day of month"
+  },
+  {
+    "id": "n5-v-0645",
+    "word": "向こう",
+    "reading": "むこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "over there",
+      "ahead",
+      "beyond"
+    ],
+    "hint": "beyond, over there"
+  },
+  {
+    "id": "n5-v-0646",
+    "word": "難しい",
+    "reading": "むずかしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "difficult",
+      "hard",
+      "troublesome"
+    ],
+    "hint": "difficult"
+  },
+  {
+    "id": "n5-v-0647",
+    "word": "六つ",
+    "reading": "むっつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "six",
+      "six years of age"
+    ],
+    "hint": "six things"
+  },
+  {
+    "id": "n5-v-0648",
+    "word": "村",
+    "reading": "むら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "village"
+    ],
+    "hint": "village"
+  },
+  {
+    "id": "n5-v-0649",
+    "word": "目",
+    "reading": "め",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eye",
+      "eyeball",
+      "discrimination",
+      "discernment"
+    ],
+    "hint": "eye(s)"
+  },
+  {
+    "id": "n5-v-0650",
+    "word": "メートル",
+    "reading": "メートル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "metre (unit of length)",
+      "meter",
+      "gauge"
+    ],
+    "hint": "meter"
+  },
+  {
+    "id": "n5-v-0651",
+    "word": "めがね",
+    "reading": "めがね",
+    "alt": [
+      "眼鏡"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glasses",
+      "eyeglasses",
+      "spectacles"
+    ],
+    "hint": "eye glasses"
+  },
+  {
+    "id": "n5-v-0652",
+    "word": "もう",
+    "reading": "もう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "already",
+      "yet",
+      "by now",
+      "further"
+    ],
+    "hint": "already; again; more"
+  },
+  {
+    "id": "n5-v-0653",
+    "word": "木曜日",
+    "reading": "もくようび",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "Thursday"
+    ],
+    "hint": "Thursday"
+  },
+  {
+    "id": "n5-v-0654",
+    "word": "もしもし",
+    "reading": "もしもし",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "hello (e.g. on phone)"
+    ],
+    "hint": "Hello? (used on the phone)"
+  },
+  {
+    "id": "n5-v-0655",
+    "word": "持つ",
+    "reading": "もつ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold (in one's hand)",
+      "to take",
+      "to carry"
+    ],
+    "hint": "to hold, to carry; to possess"
+  },
+  {
+    "id": "n5-v-0656",
+    "word": "もっと",
+    "reading": "もっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(some) more",
+      "even more",
+      "longer"
+    ],
+    "hint": "more"
+  },
+  {
+    "id": "n5-v-0657",
+    "word": "物",
+    "reading": "もの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thing",
+      "object",
+      "article"
+    ],
+    "hint": "thing (concrete object)"
+  },
+  {
+    "id": "n5-v-0658",
+    "word": "門",
+    "reading": "もん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gate"
+    ],
+    "hint": "gate"
+  },
+  {
+    "id": "n5-v-0659",
+    "word": "問題",
+    "reading": "もんだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "question (e.g. on a test)",
+      "problem",
+      "problem (e.g. societal, political)",
+      "question"
+    ],
+    "hint": "a problem"
+  },
+  {
+    "id": "n5-v-0660",
+    "word": "〜屋",
+    "reading": "や",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "shop",
+      "store",
+      "restaurant"
+    ],
+    "hint": "~ shop"
+  }
+]

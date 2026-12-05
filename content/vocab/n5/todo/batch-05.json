@@ -1,0 +1,822 @@
+[
+  {
+    "id": "n5-v-0241",
+    "word": "五",
+    "reading": "ご",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "five",
+      "5"
+    ],
+    "hint": "five"
+  },
+  {
+    "id": "n5-v-0242",
+    "word": "〜語",
+    "reading": "ご",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "word",
+      "term",
+      "language"
+    ],
+    "hint": "word, language"
+  },
+  {
+    "id": "n5-v-0243",
+    "word": "公園",
+    "reading": "こうえん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(public) park"
+    ],
+    "hint": "a park"
+  },
+  {
+    "id": "n5-v-0244",
+    "word": "交差点",
+    "reading": "こうさてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crossing",
+      "intersection"
+    ],
+    "hint": "intersection"
+  },
+  {
+    "id": "n5-v-0245",
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "black tea"
+    ],
+    "hint": "black tea"
+  },
+  {
+    "id": "n5-v-0246",
+    "word": "交番",
+    "reading": "こうばん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "police box",
+      "koban",
+      "small neighborhood police station"
+    ],
+    "hint": "police box"
+  },
+  {
+    "id": "n5-v-0247",
+    "word": "声",
+    "reading": "こえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "voice",
+      "opinion (as expressed in words)"
+    ],
+    "hint": "voice"
+  },
+  {
+    "id": "n5-v-0248",
+    "word": "コート",
+    "reading": "コート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "court (e.g. tennis, basketball, volleyball)"
+    ],
+    "hint": "coat; court (e.g., tennis)"
+  },
+  {
+    "id": "n5-v-0249",
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "coffee"
+    ],
+    "hint": "coffee"
+  },
+  {
+    "id": "n5-v-0250",
+    "word": "ここ",
+    "reading": "ここ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "here",
+      "this place"
+    ],
+    "hint": "here, this place"
+  },
+  {
+    "id": "n5-v-0251",
+    "word": "午後",
+    "reading": "ごご",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "afternoon",
+      "p.m."
+    ],
+    "hint": "afternoon, P.M."
+  },
+  {
+    "id": "n5-v-0252",
+    "word": "九日",
+    "reading": "ここのか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "9th day of the month",
+      "nine days"
+    ],
+    "hint": "nine days; ninth day of the month"
+  },
+  {
+    "id": "n5-v-0253",
+    "word": "九つ",
+    "reading": "ここのつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "nine",
+      "nine years of age"
+    ],
+    "hint": "nine things"
+  },
+  {
+    "id": "n5-v-0254",
+    "word": "午前",
+    "reading": "ごぜん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "morning",
+      "a.m."
+    ],
+    "hint": "morning, A.M."
+  },
+  {
+    "id": "n5-v-0255",
+    "word": "答える",
+    "reading": "こたえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to answer",
+      "to reply"
+    ],
+    "hint": "to answer, to reply"
+  },
+  {
+    "id": "n5-v-0256",
+    "word": "こちら",
+    "reading": "こちら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "this way",
+      "this direction",
+      "this person"
+    ],
+    "hint": "this person (polite); this way (polite)"
+  },
+  {
+    "id": "n5-v-0257",
+    "word": "こっち",
+    "reading": "こっち",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "this way",
+      "this direction"
+    ],
+    "hint": "this person; this direction; this side"
+  },
+  {
+    "id": "n5-v-0258",
+    "word": "コップ",
+    "reading": "コップ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glass (drinking vessel)",
+      "tumbler"
+    ],
+    "hint": "a tumbler; a glass"
+  },
+  {
+    "id": "n5-v-0259",
+    "word": "今年",
+    "reading": "ことし",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this year"
+    ],
+    "hint": "this year"
+  },
+  {
+    "id": "n5-v-0260",
+    "word": "言葉",
+    "reading": "ことば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "word",
+      "phrase",
+      "expression"
+    ],
+    "hint": "language; word(s); expression(s)"
+  },
+  {
+    "id": "n5-v-0261",
+    "word": "子供",
+    "reading": "こども",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "child",
+      "children"
+    ],
+    "hint": "child(ren)"
+  },
+  {
+    "id": "n5-v-0262",
+    "word": "この",
+    "reading": "この",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "nine",
+      "9"
+    ],
+    "hint": "this"
+  },
+  {
+    "id": "n5-v-0263",
+    "word": "ご飯",
+    "reading": "ごはん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cooked rice"
+    ],
+    "hint": "rice (cooked); meal"
+  },
+  {
+    "id": "n5-v-0264",
+    "word": "コピーする",
+    "reading": "コピーする",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "copy",
+      "reproduction",
+      "photocopy"
+    ],
+    "hint": "to copy"
+  },
+  {
+    "id": "n5-v-0265",
+    "word": "困る",
+    "reading": "こまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be troubled",
+      "to have difficulty",
+      "to be in a fix"
+    ],
+    "hint": "to be bothered, to have difficulty"
+  },
+  {
+    "id": "n5-v-0266",
+    "word": "これ",
+    "reading": "これ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "this",
+      "this one"
+    ],
+    "hint": "this one"
+  },
+  {
+    "id": "n5-v-0267",
+    "word": "〜ころ",
+    "reading": "ころ",
+    "alt": [
+      "〜ごろ"
+    ],
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "(approximate) time",
+      "around",
+      "about"
+    ],
+    "hint": "about, toward, approximately (time)"
+  },
+  {
+    "id": "n5-v-0268",
+    "word": "今月",
+    "reading": "こんげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this month"
+    ],
+    "hint": "this month"
+  },
+  {
+    "id": "n5-v-0269",
+    "word": "今週",
+    "reading": "こんしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "this week"
+    ],
+    "hint": "this week"
+  },
+  {
+    "id": "n5-v-0270",
+    "word": "こんな",
+    "reading": "こんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "this sort of",
+      "this kind of",
+      "like this"
+    ],
+    "hint": "such, like this"
+  },
+  {
+    "id": "n5-v-0271",
+    "word": "今晩",
+    "reading": "こんばん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "tonight",
+      "this evening"
+    ],
+    "hint": "tonight, this evening"
+  },
+  {
+    "id": "n5-v-0272",
+    "word": "さあ",
+    "reading": "さあ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "come (on)",
+      "come now",
+      "come along"
+    ],
+    "hint": "come now, well"
+  },
+  {
+    "id": "n5-v-0273",
+    "word": "〜歳",
+    "reading": "さい",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "... years old",
+      "age (of) ..."
+    ],
+    "hint": "~ years old"
+  },
+  {
+    "id": "n5-v-0274",
+    "word": "財布",
+    "reading": "さいふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wallet",
+      "purse",
+      "coin purse"
+    ],
+    "hint": "wallet"
+  },
+  {
+    "id": "n5-v-0275",
+    "word": "魚",
+    "reading": "さかな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fish"
+    ],
+    "hint": "fish"
+  },
+  {
+    "id": "n5-v-0276",
+    "word": "先",
+    "reading": "さき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "previous",
+      "prior",
+      "former"
+    ],
+    "hint": "future; recent, previous"
+  },
+  {
+    "id": "n5-v-0277",
+    "word": "咲く",
+    "reading": "さく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to bloom",
+      "to flower",
+      "to blossom"
+    ],
+    "hint": "to bloom"
+  },
+  {
+    "id": "n5-v-0278",
+    "word": "作文",
+    "reading": "さくぶん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "writing (an essay, prose, etc.)",
+      "composition"
+    ],
+    "hint": "essay; composition"
+  },
+  {
+    "id": "n5-v-0279",
+    "word": "差す",
+    "reading": "さす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold up (an umbrella, etc.)",
+      "to put up",
+      "to raise"
+    ],
+    "hint": "to raise (stretch out) hands, to raise (e.g., umbrella)"
+  },
+  {
+    "id": "n5-v-0280",
+    "word": "〜冊",
+    "reading": "さつ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for books"
+    ],
+    "hint": "counter for books"
+  },
+  {
+    "id": "n5-v-0281",
+    "word": "雑誌",
+    "reading": "ざっし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "magazine",
+      "journal",
+      "periodical"
+    ],
+    "hint": "magazine, journal"
+  },
+  {
+    "id": "n5-v-0282",
+    "word": "砂糖",
+    "reading": "さとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sugar"
+    ],
+    "hint": "sugar"
+  },
+  {
+    "id": "n5-v-0283",
+    "word": "寒い",
+    "reading": "さむい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "cold (e.g. weather)"
+    ],
+    "hint": "cold (in reference to weather)"
+  },
+  {
+    "id": "n5-v-0284",
+    "word": "さ来年",
+    "reading": "さらいねん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "year after next"
+    ],
+    "hint": "year after next"
+  },
+  {
+    "id": "n5-v-0285",
+    "word": "〜さん",
+    "reading": "さん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "Mrs",
+      "Miss"
+    ],
+    "hint": "Mr. ~, Ms. ~"
+  },
+  {
+    "id": "n5-v-0286",
+    "word": "三",
+    "reading": "さん",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "three",
+      "3"
+    ],
+    "hint": "three"
+  },
+  {
+    "id": "n5-v-0287",
+    "word": "散歩",
+    "reading": "さんぽ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "walk",
+      "stroll"
+    ],
+    "hint": "walk, stroll"
+  },
+  {
+    "id": "n5-v-0288",
+    "word": "四",
+    "reading": "し",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "four",
+      "4"
+    ],
+    "hint": "four"
+  },
+  {
+    "id": "n5-v-0289",
+    "word": "〜時",
+    "reading": "じ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "hour",
+      "o'clock"
+    ],
+    "hint": "~ o'clock (time)"
+  },
+  {
+    "id": "n5-v-0290",
+    "word": "塩",
+    "reading": "しお",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "salt",
+      "common salt",
+      "table salt"
+    ],
+    "hint": "salt"
+  },
+  {
+    "id": "n5-v-0291",
+    "word": "しかし",
+    "reading": "しかし",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "however",
+      "but"
+    ],
+    "hint": "however; but"
+  },
+  {
+    "id": "n5-v-0292",
+    "word": "時間",
+    "reading": "じかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "time",
+      "hour"
+    ],
+    "hint": "time; ~ hours"
+  },
+  {
+    "id": "n5-v-0293",
+    "word": "仕事",
+    "reading": "しごと",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "work",
+      "job",
+      "labor"
+    ],
+    "hint": "work, job, occupation, employment"
+  },
+  {
+    "id": "n5-v-0294",
+    "word": "辞書",
+    "reading": "じしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dictionary",
+      "lexicon"
+    ],
+    "hint": "dictionary"
+  },
+  {
+    "id": "n5-v-0295",
+    "word": "静か",
+    "reading": "しずか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "quiet",
+      "silent",
+      "calm",
+      "peaceful"
+    ],
+    "hint": "quiet, calm"
+  },
+  {
+    "id": "n5-v-0296",
+    "word": "下",
+    "reading": "した",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "below",
+      "down",
+      "under"
+    ],
+    "hint": "under, below, beneath"
+  },
+  {
+    "id": "n5-v-0297",
+    "word": "七",
+    "reading": "しち",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "seven"
+    ],
+    "hint": "seven"
+  },
+  {
+    "id": "n5-v-0298",
+    "word": "質問",
+    "reading": "しつもん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "question",
+      "inquiry",
+      "enquiry"
+    ],
+    "hint": "question, inquiry"
+  },
+  {
+    "id": "n5-v-0299",
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bicycle",
+      "bike"
+    ],
+    "hint": "bicycle"
+  },
+  {
+    "id": "n5-v-0300",
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "car",
+      "automobile",
+      "motorcar"
+    ],
+    "hint": "automobile"
+  }
+]

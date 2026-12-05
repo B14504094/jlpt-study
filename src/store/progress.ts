@@ -1,0 +1,101 @@
+import { create } from 'zustand'
+import { persist } from 'zustand/middleware'
+import { LEVELS, type Level } from '../data/schema.ts'
+import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
+
+export interface CheckpointRecord {
+  best: number
+  passed: boolean
+  attempts: number
+  at: number
+}
+
+export interface ProgressState {
+  /** Spaced-repetition state per vocabulary / grammar id. */
+  cards: Record<string, Card>
+  /** Mistakes review list: id → how often it was missed and when. */
+  mistakes: Record<string, { n: number; at: number }>
+  /** Answers given per local day (`YYYY-MM-DD`), for the streak. */
+  days: Record<string, number>
+  checkpoints: Partial<Record<Level, CheckpointRecord>>
+  /** Levels opened by passing a checkpoint or by the placement test (N5 is always open). */
+  unlocked: Level[]
+}
+
+export const EMPTY_PROGRESS: ProgressState = {
+  cards: {},
+  mistakes: {},
+  days: {},
+  checkpoints: {},
+  unlocked: ['N5'],
+}
+
+interface ProgressActions {
+  /** Record one answer for each item: updates SRS, the streak and the mistakes list. */
+  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean }) => void
+  addMistakes: (itemIds: string[]) => void
+  removeMistake: (id: string) => void
+  clearMistakes: () => void
+  recordCheckpoint: (level: Level, percent: number, passed: boolean) => void
+  unlock: (levels: Level[]) => void
+  replace: (state: ProgressState) => void
+  reset: () => void
+}
+
+export const PROGRESS_KEY = 'jlpt.progress.v1'
+
+export const useProgress = create<ProgressState & ProgressActions>()(
+  persist(
+    (set) => ({
+      ...EMPTY_PROGRESS,
+      answer: (itemIds, grade, opts) =>
+        set((s) => {
+          const today = dayNumber()
+          const key = dayKey()
+          const cards = { ...s.cards }
+          const mistakes = { ...s.mistakes }
+          for (const id of itemIds) {
+            cards[id] = review(cards[id], grade, today)
+            if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now() }
+            else if (opts?.clearMistake) delete mistakes[id]
+          }
+          return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 } }
+        }),
+      addMistakes: (itemIds) =>
+        set((s) => {
+          const mistakes = { ...s.mistakes }
+          for (const id of itemIds) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now() }
+          return { mistakes }
+        }),
+      removeMistake: (id) =>
+        set((s) => {
+          const mistakes = { ...s.mistakes }
+          delete mistakes[id]
+          return { mistakes }
+        }),
+      clearMistakes: () => set({ mistakes: {} }),
+      recordCheckpoint: (level, percent, passed) =>
+        set((s) => {
+          const prev = s.checkpoints[level]
+          const record: CheckpointRecord = {
+            best: Math.max(prev?.best ?? 0, percent),
+            passed: (prev?.passed ?? false) || passed,
+            attempts: (prev?.attempts ?? 0) + 1,
+            at: Date.now(),
+          }
+          const next = LEVELS[LEVELS.indexOf(level) + 1]
+          const unlocked = passed && next && !s.unlocked.includes(next) ? [...s.unlocked, next] : s.unlocked
+          return { checkpoints: { ...s.checkpoints, [level]: record }, unlocked }
+        }),
+      unlock: (levels) => set((s) => ({ unlocked: [...new Set([...s.unlocked, ...levels])] })),
+      replace: (state) => set({ ...state }),
+      reset: () => set({ ...EMPTY_PROGRESS }),
+    }),
+    { name: PROGRESS_KEY, version: 1 },
+  ),
+)
+
+export function pickProgress(s: ProgressState): ProgressState {
+  const { cards, mistakes, days, checkpoints, unlocked } = s
+  return { cards, mistakes, days, checkpoints, unlocked }
+}

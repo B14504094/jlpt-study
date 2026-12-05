@@ -1,0 +1,835 @@
+[
+  {
+    "id": "n5-v-0301",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to die",
+      "to pass away"
+    ],
+    "hint": "to die"
+  },
+  {
+    "id": "n5-v-0302",
+    "word": "字引",
+    "reading": "じびき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dictionary"
+    ],
+    "hint": "dictionary"
+  },
+  {
+    "id": "n5-v-0303",
+    "word": "自分",
+    "reading": "じぶん",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "myself",
+      "yourself",
+      "oneself"
+    ],
+    "hint": "myself, oneself"
+  },
+  {
+    "id": "n5-v-0304",
+    "word": "閉まる",
+    "reading": "しまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be shut",
+      "to close",
+      "to be closed"
+    ],
+    "hint": "to close, to be closed"
+  },
+  {
+    "id": "n5-v-0305",
+    "word": "閉める",
+    "reading": "しめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to close",
+      "to shut"
+    ],
+    "hint": "to close, to shut"
+  },
+  {
+    "id": "n5-v-0306",
+    "word": "締める",
+    "reading": "しめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to tie",
+      "to fasten",
+      "to tighten"
+    ],
+    "hint": "to tie, to fasten, to tighten"
+  },
+  {
+    "id": "n5-v-0307",
+    "word": "じゃ",
+    "reading": "じゃ",
+    "alt": [
+      "じゃあ"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "then",
+      "well",
+      "so"
+    ],
+    "hint": "well, well then"
+  },
+  {
+    "id": "n5-v-0308",
+    "word": "写真",
+    "reading": "しゃしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "photograph",
+      "photo",
+      "picture"
+    ],
+    "hint": "a picture; a photograph"
+  },
+  {
+    "id": "n5-v-0309",
+    "word": "シャツ",
+    "reading": "シャツ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shirt (undergarment)",
+      "undershirt",
+      "singlet",
+      "shirt (outerwear; usu. with collar and buttons)"
+    ],
+    "hint": "shirt"
+  },
+  {
+    "id": "n5-v-0310",
+    "word": "シャワー",
+    "reading": "シャワー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shower"
+    ],
+    "hint": "shower"
+  },
+  {
+    "id": "n5-v-0311",
+    "word": "十",
+    "reading": "じゅう",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "ten",
+      "10"
+    ],
+    "hint": "ten"
+  },
+  {
+    "id": "n5-v-0312",
+    "word": "〜中",
+    "reading": "じゅう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "(all) through (e.g. the night)",
+      "throughout (e.g. the year)",
+      "all ... long",
+      "within (e.g. the week)"
+    ],
+    "hint": "during, while"
+  },
+  {
+    "id": "n5-v-0313",
+    "word": "〜週間",
+    "reading": "しゅうかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "week"
+    ],
+    "hint": "~ weeks"
+  },
+  {
+    "id": "n5-v-0314",
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "lesson",
+      "class",
+      "teaching"
+    ],
+    "hint": "a class (of school)"
+  },
+  {
+    "id": "n5-v-0315",
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "homework",
+      "assignment"
+    ],
+    "hint": "homework"
+  },
+  {
+    "id": "n5-v-0316",
+    "word": "上手",
+    "reading": "じょうず",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "skillful",
+      "skilled",
+      "proficient"
+    ],
+    "hint": "be good at, skillful"
+  },
+  {
+    "id": "n5-v-0317",
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "healthy",
+      "robust",
+      "strong"
+    ],
+    "hint": "strong, solid, durable"
+  },
+  {
+    "id": "n5-v-0318",
+    "word": "醤油",
+    "reading": "しょうゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soy sauce",
+      "soya sauce",
+      "shoyu"
+    ],
+    "hint": "soy sauce"
+  },
+  {
+    "id": "n5-v-0319",
+    "word": "食堂",
+    "reading": "しょくどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dining room",
+      "dining hall",
+      "cafeteria"
+    ],
+    "hint": "cafeteria, dining hall"
+  },
+  {
+    "id": "n5-v-0320",
+    "word": "知る",
+    "reading": "しる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to know",
+      "to be aware (of)",
+      "to be conscious (of)",
+      "to understand"
+    ],
+    "hint": "to know, to understand"
+  },
+  {
+    "id": "n5-v-0321",
+    "word": "白",
+    "reading": "しろ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "white"
+    ],
+    "hint": "white"
+  },
+  {
+    "id": "n5-v-0322",
+    "word": "白い",
+    "reading": "しろい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "white"
+    ],
+    "hint": "white"
+  },
+  {
+    "id": "n5-v-0323",
+    "word": "〜人",
+    "reading": "じん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "man",
+      "person",
+      "people"
+    ],
+    "hint": "counter for people"
+  },
+  {
+    "id": "n5-v-0324",
+    "word": "新聞",
+    "reading": "しんぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "newspaper"
+    ],
+    "hint": "newspaper"
+  },
+  {
+    "id": "n5-v-0325",
+    "word": "水曜日",
+    "reading": "すいようび",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "Wednesday"
+    ],
+    "hint": "Wednesday"
+  },
+  {
+    "id": "n5-v-0326",
+    "word": "吸う",
+    "reading": "すう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to breathe in",
+      "to inhale",
+      "to smoke (a cigarette, etc.)",
+      "to suck"
+    ],
+    "hint": "to breathe in, to suck"
+  },
+  {
+    "id": "n5-v-0327",
+    "word": "スカート",
+    "reading": "スカート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "skirt",
+      "skirt (protective or decorative covering below a vehicle)"
+    ],
+    "hint": "skirt"
+  },
+  {
+    "id": "n5-v-0328",
+    "word": "好き",
+    "reading": "すき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "liking (romantically)",
+      "being in love with",
+      "beloved"
+    ],
+    "hint": "liking, fondness, love"
+  },
+  {
+    "id": "n5-v-0329",
+    "word": "〜すぎ",
+    "reading": "すぎ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "too (much)",
+      "over- (e.g. eating)"
+    ],
+    "hint": "past; to exceed, ~ too much"
+  },
+  {
+    "id": "n5-v-0330",
+    "word": "少ない",
+    "reading": "すくない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "few",
+      "little",
+      "small (amount)"
+    ],
+    "hint": "a little; a few"
+  },
+  {
+    "id": "n5-v-0331",
+    "word": "すぐに",
+    "reading": "すぐに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "immediately",
+      "right away",
+      "at once"
+    ],
+    "hint": "immediately, soon"
+  },
+  {
+    "id": "n5-v-0332",
+    "word": "少し",
+    "reading": "すこし",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "a little",
+      "a bit",
+      "a small amount"
+    ],
+    "hint": "little, few"
+  },
+  {
+    "id": "n5-v-0333",
+    "word": "涼しい",
+    "reading": "すずしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "cool",
+      "refreshing"
+    ],
+    "hint": "cool, refreshing (in reference to weather)"
+  },
+  {
+    "id": "n5-v-0334",
+    "word": "〜ずつ",
+    "reading": "ずつ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "at a time",
+      "piecemeal"
+    ],
+    "hint": "at a time"
+  },
+  {
+    "id": "n5-v-0335",
+    "word": "ストーブ",
+    "reading": "ストーブ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(room) heater",
+      "stove"
+    ],
+    "hint": "heater (lit: stove)"
+  },
+  {
+    "id": "n5-v-0336",
+    "word": "スプーン",
+    "reading": "スプーン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spoon"
+    ],
+    "hint": "spoon"
+  },
+  {
+    "id": "n5-v-0337",
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sport",
+      "sports"
+    ],
+    "hint": "sport(s)"
+  },
+  {
+    "id": "n5-v-0338",
+    "word": "ズボン",
+    "reading": "ズボン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "trousers",
+      "pants"
+    ],
+    "hint": "trousers"
+  },
+  {
+    "id": "n5-v-0339",
+    "word": "住む",
+    "reading": "すむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to live (of humans)",
+      "to reside",
+      "to inhabit"
+    ],
+    "hint": "to reside, to live in"
+  },
+  {
+    "id": "n5-v-0340",
+    "word": "する",
+    "reading": "する",
+    "pos": [
+      "vs"
+    ],
+    "en": [
+      "to do",
+      "to carry out",
+      "to perform",
+      "to wear (clothes, a facial expression, etc.)"
+    ],
+    "hint": "to do, to try; to wear small items (e.g., necktie, watch, etc.)"
+  },
+  {
+    "id": "n5-v-0341",
+    "word": "座る",
+    "reading": "すわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to sit (down)",
+      "to have a seat",
+      "to be seated"
+    ],
+    "hint": "to sit"
+  },
+  {
+    "id": "n5-v-0342",
+    "word": "背",
+    "reading": "せい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "height",
+      "stature"
+    ],
+    "hint": "(one's) height, stature"
+  },
+  {
+    "id": "n5-v-0343",
+    "word": "生徒",
+    "reading": "せいと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pupil",
+      "student",
+      "schoolchild"
+    ],
+    "hint": "student; pupil"
+  },
+  {
+    "id": "n5-v-0344",
+    "word": "セーター",
+    "reading": "セーター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sweater",
+      "jumper"
+    ],
+    "hint": "sweater"
+  },
+  {
+    "id": "n5-v-0345",
+    "word": "石鹸",
+    "reading": "せっけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soap"
+    ],
+    "hint": "soap"
+  },
+  {
+    "id": "n5-v-0346",
+    "word": "背広",
+    "reading": "せびろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business suit"
+    ],
+    "hint": "men's suit"
+  },
+  {
+    "id": "n5-v-0347",
+    "word": "狭い",
+    "reading": "せまい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "narrow",
+      "confined",
+      "small",
+      "limited"
+    ],
+    "hint": "narrow; not spacious"
+  },
+  {
+    "id": "n5-v-0348",
+    "word": "ゼロ",
+    "reading": "ゼロ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zero",
+      "0",
+      "nought"
+    ],
+    "hint": "zero"
+  },
+  {
+    "id": "n5-v-0349",
+    "word": "千",
+    "reading": "せん",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "thousand",
+      "1,000"
+    ],
+    "hint": "thousand"
+  },
+  {
+    "id": "n5-v-0350",
+    "word": "先月",
+    "reading": "せんげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "last month"
+    ],
+    "hint": "last month"
+  },
+  {
+    "id": "n5-v-0351",
+    "word": "先週",
+    "reading": "せんしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "last week",
+      "the week before"
+    ],
+    "hint": "last week"
+  },
+  {
+    "id": "n5-v-0352",
+    "word": "先生",
+    "reading": "せんせい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "sensei"
+    ],
+    "hint": "teacher, professor; master; doctor"
+  },
+  {
+    "id": "n5-v-0353",
+    "word": "洗濯",
+    "reading": "せんたく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "washing",
+      "laundry"
+    ],
+    "hint": "washing, laundry"
+  },
+  {
+    "id": "n5-v-0354",
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "all",
+      "entire",
+      "whole"
+    ],
+    "hint": "all, entire, whole"
+  },
+  {
+    "id": "n5-v-0355",
+    "word": "そう",
+    "reading": "そう",
+    "alt": [
+      "そうです"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be added"
+    ],
+    "hint": "yes; appears, to be the case"
+  },
+  {
+    "id": "n5-v-0356",
+    "word": "掃除",
+    "reading": "そうじ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cleaning",
+      "sweeping",
+      "dusting"
+    ],
+    "hint": "cleaning, sweeping"
+  },
+  {
+    "id": "n5-v-0357",
+    "word": "そうして",
+    "reading": "そうして",
+    "alt": [
+      "そして"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "and",
+      "like that"
+    ],
+    "hint": "and, like that"
+  },
+  {
+    "id": "n5-v-0358",
+    "word": "そこ",
+    "reading": "そこ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "there (place relatively near listener)",
+      "there (place just mentioned)",
+      "that place"
+    ],
+    "hint": "that place, there; bottom, sole"
+  },
+  {
+    "id": "n5-v-0359",
+    "word": "そちら",
+    "reading": "そちら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "there"
+    ],
+    "hint": "over there"
+  },
+  {
+    "id": "n5-v-0360",
+    "word": "そっち",
+    "reading": "そっち",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "there"
+    ],
+    "hint": "over there"
+  }
+]

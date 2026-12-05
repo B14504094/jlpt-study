@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans TC Variable',
+    'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --font-ja: 'Noto Sans JP Variable', 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic',
+    Meiryo, sans-serif;
+  --font-zh: 'Noto Sans TC Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+}
+
+/* Japanese always uses Japanese glyph forms; Chinese always uses Traditional forms. */
+:lang(ja) {
+  font-family: var(--font-ja);
+}
+:lang(zh-Hant) {
+  font-family: var(--font-zh);
+}
+:lang(en) {
+  font-family: var(--font-sans);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  min-height: 100dvh;
+}
+
+ruby {
+  ruby-align: center;
+}
+rt {
+  font-size: 0.55em;
+  font-weight: 400;
+  line-height: 1.1;
+  user-select: none;
+  @apply text-slate-500 dark:text-slate-400;
+}
+.furi-concealed rt {
+  visibility: hidden;
+}
+
+.ja-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+  @apply decoration-indigo-600 dark:decoration-indigo-400;
+}
+.ja-highlight {
+  @apply rounded bg-amber-100 px-0.5 text-amber-950 dark:bg-amber-400/20 dark:text-amber-100;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

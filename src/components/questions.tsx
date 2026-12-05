@@ -1,0 +1,500 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { bind, unbind } from 'wanakana'
+import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import { useT, type Key } from '../i18n/index.ts'
+import { stripFurigana } from '../lib/furigana.ts'
+import { mulberry32, shuffle } from '../lib/rng.ts'
+import { speak } from '../lib/speech.ts'
+import type { Grade } from '../lib/srs.ts'
+import type { MatchQuestion, McQuestion, OrderQuestion, TypeQuestion } from '../lib/types.ts'
+import { Ja } from './Ja.tsx'
+import { Loc, TxtView } from './Loc.tsx'
+import { ExampleLine, WordHead, targetMark } from './items.tsx'
+import { meaningText } from '../lib/questions.ts'
+import { Button, SpeakButton } from './ui.tsx'
+
+/** Number keys 1–4 (and numpad) call `onKey(index)`. */
+function useNumberKeys(enabled: boolean, count: number, onKey: (index: number) => void) {
+  const handler = useRef(onKey)
+  handler.current = onKey
+  useEffect(() => {
+    if (!enabled) return
+    const listener = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+      const target = e.target as HTMLElement | null
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) return
+      const n = Number(e.key)
+      if (Number.isInteger(n) && n >= 1 && n <= count) {
+        e.preventDefault()
+        handler.current(n - 1)
+      }
+    }
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
+  }, [enabled, count])
+}
+
+function optionClass(state: 'idle' | 'selected' | 'correct' | 'wrong' | 'dim'): string {
+  const base =
+    'flex w-full min-h-14 items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500'
+  switch (state) {
+    case 'selected':
+      return `${base} border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950`
+    case 'correct':
+      return `${base} border-emerald-500 bg-emerald-50 dark:border-emerald-500 dark:bg-emerald-950`
+    case 'wrong':
+      return `${base} border-rose-500 bg-rose-50 dark:border-rose-500 dark:bg-rose-950`
+    case 'dim':
+      return `${base} border-slate-200 bg-white opacity-60 dark:border-slate-800 dark:bg-slate-900`
+    default:
+      return `${base} border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-indigo-600`
+  }
+}
+
+function NumberBadge({ n }: { n: number }) {
+  return (
+    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-slate-100 text-sm font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+      {n}
+    </span>
+  )
+}
+
+export function Instruction({ children }: { children: string }) {
+  return <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">{children}</p>
+}
+
+interface ChoiceProps {
+  /** Index chosen by the learner, if any. */
+  selected: number | null
+  /** Show which option is right (practice feedback or test review). */
+  revealed: boolean
+  onSelect: (index: number) => void
+  /** In a test the choice can be changed until the test is handed in. */
+  locked?: boolean
+}
+
+function stateFor(i: number, answer: number, { selected, revealed }: ChoiceProps) {
+  if (!revealed) return selected === i ? 'selected' : 'idle'
+  if (i === answer) return 'correct'
+  if (i === selected) return 'wrong'
+  return 'dim'
+}
+
+export function McView({ q, ...choice }: { q: McQuestion } & ChoiceProps) {
+  const t = useT()
+  const { revealed, onSelect, locked } = choice
+  useNumberKeys(!revealed && !locked, q.options.length, onSelect)
+  useEffect(() => {
+    if (q.audio) speak(q.audio)
+  }, [q.qid, q.audio])
+
+  const bigPrompt = q.variant === 'ja2m' || q.variant === 'pattern'
+  return (
+    <div>
+      <Instruction>{t(`q.${q.variant}` as Key)}</Instruction>
+      {q.passage && (
+        <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+          <Loc text={q.passage.title} block className="mb-2 text-sm font-semibold text-slate-500 dark:text-slate-400" />
+          {q.passage.paragraphs.map((p, i) => (
+            <Ja key={i} text={p} block className="mb-2 text-lg leading-loose last:mb-0" />
+          ))}
+          {revealed && (
+            <details className="mt-3 text-sm text-slate-600 dark:text-slate-300">
+              <summary className="cursor-pointer font-semibold">{t('q.showTranslation')}</summary>
+              <Loc text={q.passage.translation} block className="mt-2 leading-relaxed" />
+            </details>
+          )}
+        </div>
+      )}
+      {q.audio && (
+        <div className="mb-5 flex justify-center">
+          <SpeakButton text={q.audio} size="lg" />
+        </div>
+      )}
+      {q.prompt && (
+        <div className={`mb-5 ${bigPrompt ? 'text-center' : ''}`}>
+          <TxtView
+            value={q.prompt}
+            className={
+              q.prompt.t === 'ja'
+                ? bigPrompt
+                  ? 'text-4xl font-semibold leading-loose'
+                  : 'text-xl leading-loose sm:text-2xl sm:leading-loose'
+                : 'text-2xl font-semibold'
+            }
+          />
+        </div>
+      )}
+      <div className="grid gap-2.5">
+        {q.options.map((o, i) => (
+          <button
+            key={i}
+            type="button"
+            disabled={revealed || locked}
+            aria-pressed={choice.selected === i}
+            data-testid={`option-${i}`}
+            data-correct={revealed ? i === q.answer : undefined}
+            onClick={() => onSelect(i)}
+            className={optionClass(stateFor(i, q.answer, choice))}
+          >
+            <NumberBadge n={i + 1} />
+            <TxtView value={o} className={o.t === 'ja' ? 'text-xl leading-loose' : 'text-base'} tappable={false} />
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export function OrderView({ q, ...choice }: { q: OrderQuestion } & ChoiceProps) {
+  const t = useT()
+  const { revealed, onSelect, locked } = choice
+  useNumberKeys(!revealed && !locked, 4, onSelect)
+  const slot = (i: number) => {
+    const star = i === q.starSlot
+    if (revealed) {
+      return (
+        <span
+          key={i}
+          className={`mx-0.5 inline-block rounded-lg px-1.5 ${star ? 'bg-amber-100 ring-2 ring-amber-400 dark:bg-amber-400/20' : 'bg-slate-100 dark:bg-slate-800'}`}
+        >
+          <Ja text={q.pieces[q.correct[i]]} />
+          {star && <sup className="ml-0.5 text-amber-600 dark:text-amber-300">★</sup>}
+        </span>
+      )
+    }
+    return (
+      <span
+        key={i}
+        className={`mx-0.5 inline-flex h-9 min-w-12 items-center justify-center rounded-lg border-b-2 align-middle ${
+          star ? 'border-amber-500 bg-amber-50 text-amber-600 dark:bg-amber-400/10 dark:text-amber-300' : 'border-slate-400 bg-slate-100 dark:bg-slate-800'
+        }`}
+      >
+        {star ? '★' : '　'}
+      </span>
+    )
+  }
+  return (
+    <div>
+      <Instruction>{t('q.order')}</Instruction>
+      <div lang="ja" className="mb-2 text-xl leading-[2.8] sm:text-2xl sm:leading-[2.8]">
+        {q.prefix && <Ja text={q.prefix} />}
+        {[0, 1, 2, 3].map(slot)}
+        {q.suffix && <Ja text={q.suffix} />}
+      </div>
+      {!revealed && <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">{t('q.order.hint')}</p>}
+      <div className="grid gap-2.5 sm:grid-cols-2">
+        {q.pieces.map((p, i) => (
+          <button
+            key={i}
+            type="button"
+            disabled={revealed || locked}
+            aria-pressed={choice.selected === i}
+            data-testid={`option-${i}`}
+            data-correct={revealed ? i === q.answer : undefined}
+            onClick={() => onSelect(i)}
+            className={optionClass(stateFor(i, q.answer, choice))}
+          >
+            <NumberBadge n={i + 1} />
+            <Ja text={p} className="text-xl leading-loose" tappable={false} />
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export function TypeView({
+  q,
+  item,
+  revealed,
+  onSubmit,
+}: {
+  q: TypeQuestion
+  item: VocabItem | undefined
+  revealed: boolean
+  onSubmit: (input: string) => void
+}) {
+  const t = useT()
+  const input = useRef<HTMLInputElement>(null)
+  useEffect(() => {
+    const el = input.current
+    if (!el) return
+    el.value = ''
+    bind(el, { IMEMode: 'toHiragana' })
+    el.focus()
+    return () => {
+      try {
+        unbind(el)
+      } catch {
+        // already unbound
+      }
+    }
+  }, [q.qid])
+  return (
+    <form
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!revealed && input.current?.value.trim()) onSubmit(input.current.value)
+      }}
+    >
+      <Instruction>{t('q.type')}</Instruction>
+      <div className="mb-2 text-center">
+        <Ja text={q.word} furigana="never" className="text-5xl font-semibold leading-loose" />
+        {item && <Loc text={meaningText(item)} block className="text-slate-600 dark:text-slate-300" />}
+      </div>
+      <input
+        ref={input}
+        lang="ja"
+        type="text"
+        inputMode="text"
+        autoComplete="off"
+        autoCapitalize="off"
+        autoCorrect="off"
+        spellCheck={false}
+        enterKeyHint="done"
+        readOnly={revealed}
+        data-testid="reading-input"
+        aria-label={t('q.type')}
+        placeholder={t('q.type.placeholder')}
+        className="mt-3 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 py-3 text-center text-2xl outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
+      />
+      <p className="mt-2 text-center text-sm text-slate-500 dark:text-slate-400">{t('q.type.hint')}</p>
+      {!revealed && (
+        <Button type="submit" className="mt-4 w-full">
+          {t('practice.check')}
+        </Button>
+      )}
+    </form>
+  )
+}
+
+export function FlashView({
+  vocab,
+  grammar,
+  onGrade,
+}: {
+  vocab?: VocabItem
+  grammar?: GrammarPoint
+  onGrade: (grade: Grade) => void
+}) {
+  const t = useT()
+  const [flipped, setFlipped] = useState(false)
+  const grades: { grade: Grade; key: Key; cls: string }[] = [
+    { grade: 1, key: 'practice.grade.again', cls: 'border-rose-300 text-rose-700 dark:border-rose-500/50 dark:text-rose-300' },
+    { grade: 3, key: 'practice.grade.hard', cls: 'border-amber-300 text-amber-700 dark:border-amber-500/50 dark:text-amber-300' },
+    { grade: 4, key: 'practice.grade.good', cls: 'border-emerald-300 text-emerald-700 dark:border-emerald-500/50 dark:text-emerald-300' },
+    { grade: 5, key: 'practice.grade.easy', cls: 'border-sky-300 text-sky-700 dark:border-sky-500/50 dark:text-sky-300' },
+  ]
+  useNumberKeys(flipped, 4, (i) => onGrade(grades[i].grade))
+  useEffect(() => {
+    if (flipped) return
+    const listener = (e: KeyboardEvent) => {
+      if (e.key === ' ' || e.key === 'Enter') {
+        e.preventDefault()
+        setFlipped(true)
+      }
+    }
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
+  }, [flipped])
+
+  return (
+    <div>
+      <Instruction>{t('q.flash')}</Instruction>
+      <div className="rounded-3xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
+        {vocab && (
+          <>
+            <WordHead item={vocab} size="lg" furigana={flipped ? undefined : 'never'} />
+            {flipped && (
+              <div className="mt-2">
+                <div className="flex items-center justify-center gap-1">
+                  <span lang="ja" className="text-lg text-slate-600 dark:text-slate-300">
+                    {vocab.reading}
+                  </span>
+                  <SpeakButton text={vocab.reading} />
+                </div>
+                <Loc text={meaningText(vocab)} block className="mt-1 text-xl font-semibold" />
+                <ExampleLine
+                  className="mt-4 border-t border-slate-100 pt-3 text-left dark:border-slate-800"
+                  furigana={vocab.example.furigana}
+                  translation={{ en: vocab.example.en, zhHant: vocab.example.zhHant }}
+                  mark={targetMark(vocab.example.ja, vocab.example.target)}
+                />
+              </div>
+            )}
+          </>
+        )}
+        {grammar && (
+          <>
+            <div lang="ja" className="text-3xl font-semibold leading-loose">
+              {grammar.pattern}
+            </div>
+            {flipped && (
+              <div className="mt-2">
+                <Loc text={grammar.meaning} block className="text-xl font-semibold" />
+                <p lang="ja" className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                  {grammar.formation}
+                </p>
+                <ExampleLine
+                  className="mt-4 border-t border-slate-100 pt-3 text-left dark:border-slate-800"
+                  furigana={grammar.examples[0].furigana}
+                  translation={{ en: grammar.examples[0].en, zhHant: grammar.examples[0].zhHant }}
+                />
+              </div>
+            )}
+          </>
+        )}
+      </div>
+      {!flipped ? (
+        <Button className="mt-4 w-full" onClick={() => setFlipped(true)} data-testid="flash-flip">
+          {t('practice.flip')}
+        </Button>
+      ) : (
+        <div className="mt-4 grid grid-cols-4 gap-2">
+          {grades.map((g, i) => (
+            <button
+              key={g.grade}
+              type="button"
+              data-testid={`grade-${g.grade}`}
+              onClick={() => onGrade(g.grade)}
+              className={`min-h-14 rounded-2xl border-2 bg-white px-1 text-sm font-semibold dark:bg-slate-900 ${g.cls}`}
+            >
+              <span className="block text-xs opacity-60">{i + 1}</span>
+              {t(g.key)}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
+export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: string[]) => void }) {
+  const t = useT()
+  const order = useMemo(() => {
+    const rng = mulberry32(q.pairs.length * 7919 + q.qid.length * 104729 + q.pairs[0].itemId.charCodeAt(q.pairs[0].itemId.length - 1))
+    return { left: shuffle(q.pairs, rng), right: shuffle(q.pairs, rng) }
+  }, [q])
+  const [left, setLeft] = useState<string | null>(null)
+  const [right, setRight] = useState<string | null>(null)
+  const [matched, setMatched] = useState<string[]>([])
+  const [missed, setMissed] = useState<string[]>([])
+  const [wrongPair, setWrongPair] = useState<[string, string] | null>(null)
+  const [seconds, setSeconds] = useState(q.seconds)
+  const [over, setOver] = useState<'done' | 'timeout' | null>(null)
+
+  useEffect(() => {
+    if (over) return
+    if (seconds <= 0) {
+      setOver('timeout')
+      return
+    }
+    const id = setTimeout(() => setSeconds((s) => s - 1), 1000)
+    return () => clearTimeout(id)
+  }, [seconds, over])
+
+  useEffect(() => {
+    if (left === null || right === null) return
+    if (left === right) {
+      const next = [...matched, left]
+      setMatched(next)
+      if (next.length === q.pairs.length) setOver('done')
+      setLeft(null)
+      setRight(null)
+      return
+    }
+    setMissed((m) => [...new Set([...m, left, right])])
+    setWrongPair([left, right])
+    const id = setTimeout(() => {
+      setWrongPair(null)
+      setLeft(null)
+      setRight(null)
+    }, 600)
+    return () => clearTimeout(id)
+  }, [left, right]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  const unmatched = q.pairs.map((p) => p.itemId).filter((id) => !matched.includes(id))
+  const allMissed = [...new Set([...missed, ...(over === 'timeout' ? unmatched : [])])]
+
+  const cell = (side: 'left' | 'right', id: string) => {
+    const isMatched = matched.includes(id)
+    const isSelected = (side === 'left' ? left : right) === id
+    const isWrong = wrongPair !== null && wrongPair[side === 'left' ? 0 : 1] === id
+    let cls = 'border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900'
+    if (isMatched) cls = 'border-emerald-300 bg-emerald-50 opacity-50 dark:border-emerald-700 dark:bg-emerald-950'
+    else if (isWrong) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950'
+    else if (isSelected) cls = 'border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950'
+    return `flex min-h-16 w-full items-center justify-center rounded-2xl border-2 px-2 py-2 text-center transition-colors ${cls}`
+  }
+
+  return (
+    <div>
+      <div className="mb-3 flex items-center justify-between">
+        <Instruction>{t('q.match')}</Instruction>
+        <span
+          className={`rounded-full px-3 py-1 text-sm font-semibold tabular-nums ${seconds <= 10 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-200'}`}
+        >
+          {t('practice.match.left', { n: seconds })}
+        </span>
+      </div>
+      <div className="grid grid-cols-2 gap-2.5" data-testid="match-grid">
+        <div className="grid gap-2.5">
+          {order.left.map((p) => (
+            <button
+              key={p.itemId}
+              type="button"
+              data-testid={`match-left-${p.itemId}`}
+              disabled={matched.includes(p.itemId) || over !== null || wrongPair !== null}
+              onClick={() => setLeft(p.itemId)}
+              className={cell('left', p.itemId)}
+            >
+              <TxtView value={p.left} className="text-xl leading-loose" tappable={false} />
+            </button>
+          ))}
+        </div>
+        <div className="grid gap-2.5">
+          {order.right.map((p) => (
+            <button
+              key={p.itemId}
+              type="button"
+              data-testid={`match-right-${p.itemId}`}
+              disabled={matched.includes(p.itemId) || over !== null || wrongPair !== null}
+              onClick={() => setRight(p.itemId)}
+              className={cell('right', p.itemId)}
+            >
+              <TxtView value={p.right} className="text-sm" />
+            </button>
+          ))}
+        </div>
+      </div>
+      {over && (
+        <div className="mt-4 rounded-2xl bg-slate-100 p-4 text-center dark:bg-slate-800">
+          <p className="text-lg font-semibold">{t(over === 'done' ? 'practice.match.done' : 'practice.match.timeout')}</p>
+          {allMissed.length > 0 && (
+            <p className="text-sm text-slate-600 dark:text-slate-300">{t('practice.match.missed', { n: allMissed.length })}</p>
+          )}
+          <Button className="mt-3 w-full" onClick={() => onDone(allMissed)} data-testid="next">
+            {t('common.continue')}
+          </Button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+/** The complete sentence of a fill-in or ordering question, for feedback. */
+export function completedSentence(q: McQuestion | OrderQuestion): string | undefined {
+  if (q.kind === 'order') return q.prefix + q.correct.map((i) => q.pieces[i]).join('') + q.suffix
+  if ((q.variant === 'fill' || q.variant === 'particle' || q.variant === 'context') && q.prompt?.t === 'ja') {
+    const answer = q.options[q.answer]
+    if (answer.t === 'ja') return q.prompt.furi.replace('（　）', answer.furi)
+  }
+  return undefined
+}
+
+export function plainOption(q: McQuestion | OrderQuestion, index: number): string {
+  if (q.kind === 'order') return stripFurigana(q.pieces[index])
+  const o = q.options[index]
+  return o.t === 'ja' ? stripFurigana(o.furi) : o.text.en
+}

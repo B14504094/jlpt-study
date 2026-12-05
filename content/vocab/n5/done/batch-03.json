@@ -1,0 +1,787 @@
+[
+  {
+    "id": "n5-v-0121",
+    "zh": ["前年"],
+    "ex": {
+      "ja": "おととし、初めて日本へ来ました。",
+      "furigana": "おととし、{初|はじ}めて{日本|にほん}へ{来|き}ました。",
+      "target": "おととし",
+      "en": "I came to Japan for the first time the year before last.",
+      "zh": "我前年第一次來日本。"
+    },
+    "tags": ["time"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0122",
+    "zh": ["大人", "成人"],
+    "ex": {
+      "ja": "大人は千円、子どもは五百円です。",
+      "furigana": "{大人|おとな}は{千円|せんえん}、{子|こ}どもは{五百円|ごひゃくえん}です。",
+      "target": "大人",
+      "en": "It's 1,000 yen for adults and 500 yen for children.",
+      "zh": "大人一千日圓，小孩五百日圓。"
+    },
+    "tags": ["people"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0123",
+    "zh": ["肚子"],
+    "ex": {
+      "ja": "たくさん食べて、お腹がいっぱいになりました。",
+      "furigana": "たくさん{食|た}べて、お{腹|なか}がいっぱいになりました。",
+      "target": "お腹",
+      "en": "I ate a lot, and now I'm full.",
+      "zh": "我吃了很多，肚子好飽。"
+    },
+    "tags": ["body"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0124",
+    "zh": ["相同", "一樣"],
+    "ex": {
+      "ja": "私の誕生日は母と同じ日です。",
+      "furigana": "{私|わたし}の{誕生日|たんじょうび}は{母|はは}と{同|おな}じ{日|ひ}です。",
+      "target": "同じ",
+      "en": "My birthday is on the same day as my mother's.",
+      "zh": "我的生日和媽媽是同一天。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0125",
+    "zh": ["哥哥", "令兄"],
+    "ex": {
+      "ja": "田中さんのお兄さんは医者です。",
+      "furigana": "{田中|たなか}さんのお{兄|にい}さんは{医者|いしゃ}です。",
+      "target": "お兄さん",
+      "en": "Mr. Tanaka's older brother is a doctor.",
+      "zh": "田中先生的哥哥是醫生。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0126",
+    "zh": ["姊姊", "令姊"],
+    "ex": {
+      "ja": "お姉さんはどこに住んでいますか。",
+      "furigana": "お{姉|ねえ}さんはどこに{住|す}んでいますか。",
+      "target": "お姉さん",
+      "en": "Where does your older sister live?",
+      "zh": "你姊姊住在哪裡？"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0127",
+    "zh": ["阿姨", "姑姑", "伯母"],
+    "ex": {
+      "ja": "夏休みにおばさんの家へ遊びに行きます。",
+      "furigana": "{夏休|なつやす}みにおばさんの{家|いえ}へ{遊|あそ}びに{行|い}きます。",
+      "target": "おばさん",
+      "en": "I'm going to visit my aunt's house during summer vacation.",
+      "zh": "暑假我要去阿姨家玩。"
+    },
+    "tags": ["family", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0128",
+    "zh": ["奶奶", "外婆", "老婆婆"],
+    "en": ["grandmother", "old woman"],
+    "ex": {
+      "ja": "おばあさんと一緒に公園を散歩しました。",
+      "furigana": "おばあさんと{一緒|いっしょ}に{公園|こうえん}を{散歩|さんぽ}しました。",
+      "target": "おばあさん",
+      "en": "I took a walk in the park with my grandmother.",
+      "zh": "我和奶奶一起在公園散步。"
+    },
+    "tags": ["family", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0129",
+    "zh": ["洗澡", "浴室", "浴缸"],
+    "ex": {
+      "ja": "毎晩、寝る前にお風呂に入ります。",
+      "furigana": "{毎晩|まいばん}、{寝|ね}る{前|まえ}にお{風呂|ふろ}に{入|はい}ります。",
+      "target": "お風呂",
+      "en": "I take a bath every night before going to bed.",
+      "zh": "我每天晚上睡前都會洗澡。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0130",
+    "zh": ["便當"],
+    "ex": {
+      "ja": "今日のお弁当は自分で作りました。",
+      "furigana": "{今日|きょう}のお{弁当|べんとう}は{自分|じぶん}で{作|つく}りました。",
+      "target": "お弁当",
+      "en": "I made today's lunch box myself.",
+      "zh": "今天的便當是我自己做的。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0131",
+    "zh": ["記住", "背", "學會"],
+    "ex": {
+      "ja": "友達の電話番号を覚えました。",
+      "furigana": "{友達|ともだち}の{電話番号|でんわばんごう}を{覚|おぼ}えました。",
+      "target": "覚えました",
+      "en": "I memorized my friend's phone number.",
+      "zh": "我記住了朋友的電話號碼。"
+    },
+    "tags": ["school", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0132",
+    "zh": ["警察", "警察先生"],
+    "ex": {
+      "ja": "交番の前におまわりさんが立っています。",
+      "furigana": "{交番|こうばん}の{前|まえ}におまわりさんが{立|た}っています。",
+      "target": "おまわりさん",
+      "en": "A police officer is standing in front of the police box.",
+      "zh": "派出所前面站著一位警察。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0133",
+    "zh": ["重", "沉重", "嚴重"],
+    "ex": {
+      "ja": "荷物が重いですから、タクシーで行きましょう。",
+      "furigana": "{荷物|にもつ}が{重|おも}いですから、タクシーで{行|い}きましょう。",
+      "target": "重い",
+      "en": "The luggage is heavy, so let's go by taxi.",
+      "zh": "行李很重，我們搭計程車去吧。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0134",
+    "zh": ["有趣", "好笑"],
+    "ex": {
+      "ja": "この本は面白くて、一日で読みました。",
+      "furigana": "この{本|ほん}は{面白|おもしろ}くて、{一日|いちにち}で{読|よ}みました。",
+      "target": "面白くて",
+      "en": "This book was so interesting that I read it in one day.",
+      "zh": "這本書很有趣，我一天就看完了。"
+    },
+    "tags": ["describing", "feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0135",
+    "zh": ["游泳"],
+    "ex": {
+      "ja": "子どもたちがプールで泳いでいます。",
+      "furigana": "{子|こ}どもたちがプールで{泳|およ}いでいます。",
+      "target": "泳いでいます",
+      "en": "The children are swimming in the pool.",
+      "zh": "孩子們正在游泳池游泳。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0136",
+    "zh": ["下（車）", "下來"],
+    "ex": {
+      "ja": "次の駅で電車を降ります。",
+      "furigana": "{次|つぎ}の{駅|えき}で{電車|でんしゃ}を{降|お}ります。",
+      "target": "降ります",
+      "en": "I'm getting off the train at the next station.",
+      "zh": "我要在下一站下車。"
+    },
+    "tags": ["transport"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0137",
+    "zh": ["結束", "完畢"],
+    "ex": {
+      "ja": "この仕事が終わってから、休みましょう。",
+      "furigana": "この{仕事|しごと}が{終|お}わってから、{休|やす}みましょう。",
+      "target": "終わって",
+      "en": "Let's take a break after this work is finished.",
+      "zh": "這個工作做完之後，我們休息一下吧。"
+    },
+    "tags": ["daily", "time"],
+    "freq": 1,
+    "note": "base.json spells the word 終る; the standard modern spelling is 終わる, which the example uses."
+  },
+  {
+    "id": "n5-v-0138",
+    "zh": ["音樂"],
+    "ex": {
+      "ja": "休みの日は、家で静かな音楽を聞きます。",
+      "furigana": "{休|やす}みの{日|ひ}は、{家|いえ}で{静|しず}かな{音楽|おんがく}を{聞|き}きます。",
+      "target": "音楽",
+      "en": "On my days off, I listen to quiet music at home.",
+      "zh": "放假的日子，我會在家聽輕柔的音樂。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0139",
+    "zh": ["女人", "女性"],
+    "ex": {
+      "ja": "あの背が高い女の人は、兄の奥さんです。",
+      "furigana": "あの{背|せ}が{高|たか}い{女|おんな}の{人|ひと}は、{兄|あに}の{奥|おく}さんです。",
+      "target": "女",
+      "en": "That tall woman is my older brother's wife.",
+      "zh": "那位個子很高的女士是我哥哥的太太。"
+    },
+    "tags": ["people"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0140",
+    "zh": ["女孩", "女孩子"],
+    "ex": {
+      "ja": "先月、姉に女の子が生まれました。",
+      "furigana": "{先月|せんげつ}、{姉|あね}に{女|おんな}の{子|こ}が{生|う}まれました。",
+      "target": "女の子",
+      "en": "My older sister had a baby girl last month.",
+      "zh": "上個月姊姊生了一個女兒。"
+    },
+    "tags": ["people"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0141",
+    "zh": ["（計算次數的量詞）次、回"],
+    "ex": {
+      "ja": "この映画はもう三回見ました。",
+      "furigana": "この{映画|えいが}はもう{三|さん}{回|かい}{見|み}ました。",
+      "target": "回",
+      "en": "I've already seen this movie three times.",
+      "zh": "這部電影我已經看過三次了。"
+    },
+    "tags": ["basic", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0142",
+    "zh": ["（計算樓層的量詞）樓、層"],
+    "ex": {
+      "ja": "私の部屋はこのアパートの五階です。",
+      "furigana": "{私|わたし}の{部屋|へや}はこのアパートの{五|ご}{階|かい}です。",
+      "target": "階",
+      "en": "My room is on the fifth floor of this apartment building.",
+      "zh": "我的房間在這棟公寓的五樓。"
+    },
+    "tags": ["basic", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0143",
+    "zh": ["外國", "國外"],
+    "ex": {
+      "ja": "来年、外国の大学で勉強したいです。",
+      "furigana": "{来年|らいねん}、{外国|がいこく}の{大学|だいがく}で{勉強|べんきょう}したいです。",
+      "target": "外国",
+      "en": "Next year I want to study at a university abroad.",
+      "zh": "明年我想去國外的大學唸書。"
+    },
+    "tags": ["travel", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0144",
+    "zh": ["外國人"],
+    "ex": {
+      "ja": "この町には外国人がたくさん住んでいます。",
+      "furigana": "この{町|まち}には{外国人|がいこくじん}がたくさん{住|す}んでいます。",
+      "target": "外国人",
+      "en": "A lot of foreigners live in this town.",
+      "zh": "這個城鎮住著很多外國人。"
+    },
+    "tags": ["people", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0145",
+    "zh": ["公司"],
+    "ex": {
+      "ja": "うちの会社は土曜日も休みじゃありません。",
+      "furigana": "うちの{会社|かいしゃ}は{土曜日|どようび}も{休|やす}みじゃありません。",
+      "target": "会社",
+      "en": "My company isn't closed on Saturdays either.",
+      "zh": "我們公司星期六也不放假。"
+    },
+    "tags": ["work", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0146",
+    "zh": ["樓梯", "階梯"],
+    "ex": {
+      "ja": "この建物の階段はとても狭いです。",
+      "furigana": "この{建物|たてもの}の{階段|かいだん}はとても{狭|せま}いです。",
+      "target": "階段",
+      "en": "The stairs in this building are very narrow.",
+      "zh": "這棟建築物的樓梯很窄。"
+    },
+    "tags": ["home", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0147",
+    "zh": ["購物", "買東西"],
+    "ex": {
+      "ja": "母は今、スーパーで買い物をしています。",
+      "furigana": "{母|はは}は{今|いま}、スーパーで{買|か}い{物|もの}をしています。",
+      "target": "買い物",
+      "en": "My mother is shopping at the supermarket right now.",
+      "zh": "媽媽現在正在超市買東西。"
+    },
+    "tags": ["shopping", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0148",
+    "zh": ["買", "購買"],
+    "ex": {
+      "ja": "駅の前の店でパンを買いました。",
+      "furigana": "{駅|えき}の{前|まえ}の{店|みせ}でパンを{買|か}いました。",
+      "target": "買いました",
+      "en": "I bought some bread at the shop in front of the station.",
+      "zh": "我在車站前面的店買了麵包。"
+    },
+    "tags": ["shopping"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0149",
+    "zh": ["歸還", "還"],
+    "ex": {
+      "ja": "来週、友達にお金を返します。",
+      "furigana": "{来週|らいしゅう}、{友達|ともだち}にお{金|かね}を{返|かえ}します。",
+      "target": "返します",
+      "en": "I'll pay my friend back next week.",
+      "zh": "我下星期要把錢還給朋友。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0150",
+    "zh": ["回家", "回去"],
+    "ex": {
+      "ja": "今日は早くうちへ帰りたいです。",
+      "furigana": "{今日|きょう}は{早|はや}くうちへ{帰|かえ}りたいです。",
+      "target": "帰りたい",
+      "en": "I want to go home early today.",
+      "zh": "我今天想早點回家。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0151",
+    "zh": ["臉"],
+    "ex": {
+      "ja": "朝起きて、すぐ顔を洗います。",
+      "furigana": "{朝|あさ}{起|お}きて、すぐ{顔|かお}を{洗|あら}います。",
+      "target": "顔",
+      "en": "I wash my face right after I get up in the morning.",
+      "zh": "我早上起床後會馬上洗臉。"
+    },
+    "tags": ["body"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0152",
+    "zh": ["花費（時間、金錢）", "需要"],
+    "ex": {
+      "ja": "宿題に二時間かかりました。",
+      "furigana": "{宿題|しゅくだい}に{二時間|にじかん}かかりました。",
+      "target": "かかりました",
+      "en": "My homework took two hours.",
+      "zh": "寫作業花了我兩個小時。"
+    },
+    "tags": ["time", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0153",
+    "zh": ["鑰匙", "鎖"],
+    "ex": {
+      "ja": "部屋の鍵を机の上に置きました。",
+      "furigana": "{部屋|へや}の{鍵|かぎ}を{机|つくえ}の{上|うえ}に{置|お}きました。",
+      "target": "鍵",
+      "en": "I put the room key on the desk.",
+      "zh": "我把房間的鑰匙放在書桌上了。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0154",
+    "zh": ["寫"],
+    "ex": {
+      "ja": "ボールペンで名前を書いてください。",
+      "furigana": "ボールペンで{名前|なまえ}を{書|か}いてください。",
+      "target": "書いて",
+      "en": "Please write your name with a ballpoint pen.",
+      "zh": "請用原子筆寫名字。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0155",
+    "zh": ["學生"],
+    "ex": {
+      "ja": "この大学には学生が一万人います。",
+      "furigana": "この{大学|だいがく}には{学生|がくせい}が{一万人|いちまんにん}います。",
+      "target": "学生",
+      "en": "This university has ten thousand students.",
+      "zh": "這所大學有一萬名學生。"
+    },
+    "tags": ["school", "people"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0156",
+    "zh": ["（計算月數的量詞）個月"],
+    "ex": {
+      "ja": "東京に三か月住んでいました。",
+      "furigana": "{東京|とうきょう}に{三|さん}か{月|げつ}{住|す}んでいました。",
+      "target": "か月",
+      "en": "I lived in Tokyo for three months.",
+      "zh": "我在東京住過三個月。"
+    },
+    "tags": ["basic", "time", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0157",
+    "zh": ["戴（眼鏡）", "掛", "打（電話）"],
+    "en": ["to put on (glasses)", "to hang (on a wall)", "to make (a phone call)"],
+    "ex": {
+      "ja": "父は新聞を読む時、めがねをかけます。",
+      "furigana": "{父|ちち}は{新聞|しんぶん}を{読|よ}む{時|とき}、めがねをかけます。",
+      "target": "かけます",
+      "en": "My father puts on glasses when he reads the newspaper.",
+      "zh": "爸爸看報紙的時候會戴眼鏡。"
+    },
+    "tags": ["daily", "clothing"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0158",
+    "zh": ["雨傘", "傘"],
+    "ex": {
+      "ja": "電車の中に傘を忘れました。",
+      "furigana": "{電車|でんしゃ}の{中|なか}に{傘|かさ}を{忘|わす}れました。",
+      "target": "傘",
+      "en": "I left my umbrella on the train.",
+      "zh": "我把雨傘忘在電車上了。"
+    },
+    "tags": ["daily", "weather"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0159",
+    "zh": ["借給", "借出"],
+    "ex": {
+      "ja": "妹に自転車を貸しました。",
+      "furigana": "{妹|いもうと}に{自転車|じてんしゃ}を{貸|か}しました。",
+      "target": "貸しました",
+      "en": "I lent my bicycle to my younger sister.",
+      "zh": "我把腳踏車借給妹妹了。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0160",
+    "zh": ["風"],
+    "ex": {
+      "ja": "窓から涼しい風が入ります。",
+      "furigana": "{窓|まど}から{涼|すず}しい{風|かぜ}が{入|はい}ります。",
+      "target": "風",
+      "en": "A cool breeze comes in through the window.",
+      "zh": "涼爽的風從窗戶吹進來。"
+    },
+    "tags": ["weather", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0161",
+    "zh": ["感冒"],
+    "ex": {
+      "ja": "風邪をひいて、頭が痛いです。",
+      "furigana": "{風邪|かぜ}をひいて、{頭|あたま}が{痛|いた}いです。",
+      "target": "風邪",
+      "en": "I caught a cold and have a headache.",
+      "zh": "我感冒了，頭很痛。"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0162",
+    "zh": ["（對人的敬稱）位", "方法、做法"],
+    "en": ["person (polite)", "way of doing"],
+    "ex": {
+      "ja": "あの方は山田さんのお母さんです。",
+      "furigana": "あの{方|かた}は{山田|やまだ}さんのお{母|かあ}さんです。",
+      "target": "方",
+      "en": "That lady is Mr. Yamada's mother.",
+      "zh": "那位是山田先生的母親。"
+    },
+    "tags": ["people", "basic"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0163",
+    "zh": ["家人", "一家人"],
+    "ex": {
+      "ja": "日曜日は家族みんなで晩ご飯を食べます。",
+      "furigana": "{日曜日|にちようび}は{家族|かぞく}みんなで{晩|ばん}ご{飯|はん}を{食|た}べます。",
+      "target": "家族",
+      "en": "On Sundays my whole family has dinner together.",
+      "zh": "星期天我們全家人會一起吃晚餐。"
+    },
+    "tags": ["family"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0164",
+    "zh": ["片假名"],
+    "ex": {
+      "ja": "カタカナはひらがなより難しいです。",
+      "furigana": "カタカナはひらがなより{難|むずか}しいです。",
+      "target": "カタカナ",
+      "en": "Katakana is harder than hiragana.",
+      "zh": "片假名比平假名難。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0165",
+    "zh": ["（表示月份）月"],
+    "ex": {
+      "ja": "日本の学校は四月に始まります。",
+      "furigana": "{日本|にほん}の{学校|がっこう}は{四|し}{月|がつ}に{始|はじ}まります。",
+      "target": "月",
+      "en": "Schools in Japan start in April.",
+      "zh": "日本的學校在四月開學。"
+    },
+    "tags": ["basic", "time"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0166",
+    "zh": ["學校"],
+    "ex": {
+      "ja": "学校の後ろに大きい公園があります。",
+      "furigana": "{学校|がっこう}の{後|うし}ろに{大|おお}きい{公園|こうえん}があります。",
+      "target": "学校",
+      "en": "There is a big park behind the school.",
+      "zh": "學校後面有一座很大的公園。"
+    },
+    "tags": ["school", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0167",
+    "zh": ["杯子", "茶杯"],
+    "ex": {
+      "ja": "白いカップに紅茶を入れました。",
+      "furigana": "{白|しろ}いカップに{紅茶|こうちゃ}を{入|い}れました。",
+      "target": "カップ",
+      "en": "I poured tea into a white cup.",
+      "zh": "我把紅茶倒進白色的杯子裡。"
+    },
+    "tags": ["home", "food"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0168",
+    "zh": ["家庭"],
+    "ex": {
+      "ja": "結婚して、楽しい家庭を作りたいです。",
+      "furigana": "{結婚|けっこん}して、{楽|たの}しい{家庭|かてい}を{作|つく}りたいです。",
+      "target": "家庭",
+      "en": "I want to get married and build a happy home.",
+      "zh": "我想結婚，建立一個快樂的家庭。"
+    },
+    "tags": ["family", "home"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0169",
+    "zh": ["轉角", "角"],
+    "ex": {
+      "ja": "郵便局はあの角にあります。",
+      "furigana": "{郵便局|ゆうびんきょく}はあの{角|かど}にあります。",
+      "target": "角",
+      "en": "The post office is on that corner.",
+      "zh": "郵局就在那個轉角。"
+    },
+    "tags": ["position", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0170",
+    "zh": ["包包", "提包", "書包"],
+    "ex": {
+      "ja": "かばんが古くなりましたから、新しいのが欲しいです。",
+      "furigana": "かばんが{古|ふる}くなりましたから、{新|あたら}しいのが{欲|ほ}しいです。",
+      "target": "かばん",
+      "en": "My bag has gotten old, so I want a new one.",
+      "zh": "我的包包舊了，想要一個新的。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0171",
+    "zh": ["花瓶"],
+    "ex": {
+      "ja": "本棚の上に小さい花瓶があります。",
+      "furigana": "{本棚|ほんだな}の{上|うえ}に{小|ちい}さい{花瓶|かびん}があります。",
+      "target": "花瓶",
+      "en": "There is a small vase on top of the bookshelf.",
+      "zh": "書架上有一個小花瓶。"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0172",
+    "zh": ["戴（帽子等）"],
+    "ex": {
+      "ja": "あの赤い帽子をかぶっている人は誰ですか。",
+      "furigana": "あの{赤|あか}い{帽子|ぼうし}をかぶっている{人|ひと}は{誰|だれ}ですか。",
+      "target": "かぶっている",
+      "en": "Who is that person wearing the red hat?",
+      "zh": "那個戴著紅色帽子的人是誰？"
+    },
+    "tags": ["clothing"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0173",
+    "zh": ["紙"],
+    "ex": {
+      "ja": "大きい紙に地図をかきました。",
+      "furigana": "{大|おお}きい{紙|かみ}に{地図|ちず}をかきました。",
+      "target": "紙",
+      "en": "I drew a map on a big sheet of paper.",
+      "zh": "我在一張大紙上畫了地圖。"
+    },
+    "tags": ["school", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0174",
+    "zh": ["相機", "照相機"],
+    "ex": {
+      "ja": "兄のカメラで写真を撮りました。",
+      "furigana": "{兄|あに}のカメラで{写真|しゃしん}を{撮|と}りました。",
+      "target": "カメラ",
+      "en": "I took photos with my older brother's camera.",
+      "zh": "我用哥哥的相機拍了照片。"
+    },
+    "tags": ["technology", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0175",
+    "zh": ["星期二"],
+    "ex": {
+      "ja": "火曜日の午後は英語の授業があります。",
+      "furigana": "{火曜日|かようび}の{午後|ごご}は{英語|えいご}の{授業|じゅぎょう}があります。",
+      "target": "火曜日",
+      "en": "I have English class on Tuesday afternoons.",
+      "zh": "星期二下午有英文課。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n5-v-0176",
+    "zh": ["辣", "鹹"],
+    "ex": {
+      "ja": "私は辛い料理があまり好きじゃありません。",
+      "furigana": "{私|わたし}は{辛|から}い{料理|りょうり}があまり{好|す}きじゃありません。",
+      "target": "辛い",
+      "en": "I don't like spicy food very much.",
+      "zh": "我不太喜歡吃辣的菜。"
+    },
+    "tags": ["food", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0177",
+    "zh": ["身體", "健康"],
+    "ex": {
+      "ja": "たばこは体に悪いですよ。",
+      "furigana": "たばこは{体|からだ}に{悪|わる}いですよ。",
+      "target": "体",
+      "en": "Smoking is bad for your body, you know.",
+      "zh": "抽菸對身體不好喔。"
+    },
+    "tags": ["body", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0178",
+    "zh": ["借（入）", "借用"],
+    "ex": {
+      "ja": "図書館で日本語の本を三冊借りました。",
+      "furigana": "{図書館|としょかん}で{日本語|にほんご}の{本|ほん}を{三冊|さんさつ}{借|か}りました。",
+      "target": "借りました",
+      "en": "I borrowed three Japanese books from the library.",
+      "zh": "我在圖書館借了三本日文書。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n5-v-0179",
+    "zh": ["（接在形容詞後，表示他人的感覺或願望）覺得…、想要…"],
+    "ex": {
+      "ja": "弟は大きい犬を欲しがっています。",
+      "furigana": "{弟|おとうと}は{大|おお}きい{犬|いぬ}を{欲|ほ}しがっています。",
+      "target": "がっています",
+      "en": "My little brother wants a big dog.",
+      "zh": "弟弟很想要一隻大狗。"
+    },
+    "tags": ["basic", "feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n5-v-0180",
+    "zh": ["輕", "輕微"],
+    "en": ["light (not heavy)", "minor", "not serious"],
+    "ex": {
+      "ja": "このかばんは軽くて丈夫です。",
+      "furigana": "このかばんは{軽|かる}くて{丈夫|じょうぶ}です。",
+      "target": "軽くて",
+      "en": "This bag is light and sturdy.",
+      "zh": "這個包包又輕又耐用。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  }
+]

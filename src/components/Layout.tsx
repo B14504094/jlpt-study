@@ -1,0 +1,153 @@
+import { useEffect, type ReactNode } from 'react'
+import { Link, NavLink, Outlet, useLocation } from 'react-router'
+import { useLang, useT, type Key } from '../i18n/index.ts'
+import { dayNumber, dueIds } from '../lib/srs.ts'
+import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
+import { HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
+import { LanguagePicker } from './LanguagePicker.tsx'
+
+function useApplyTheme() {
+  const theme = useSettings((s) => s.theme)
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const apply = () => {
+      const dark = theme === 'dark' || (theme === 'system' && media.matches)
+      document.documentElement.classList.toggle('dark', dark)
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#020617' : '#4338ca')
+    }
+    apply()
+    media.addEventListener('change', apply)
+    return () => media.removeEventListener('change', apply)
+  }, [theme])
+}
+
+interface NavItem {
+  to: string
+  key: Key
+  icon: ReactNode
+  badge?: number
+  end?: boolean
+}
+
+export function Layout() {
+  useApplyTheme()
+  const t = useT()
+  const lang = useLang()
+  const chosen = useSettings((s) => s.lang)
+  const setSettings = useSettings((s) => s.set)
+  const cards = useProgress((s) => s.cards)
+  const mistakes = useProgress((s) => s.mistakes)
+  const location = useLocation()
+
+  useEffect(() => {
+    document.documentElement.lang = lang
+    document.title = `${t('app.name')} · N5–N1`
+  }, [lang, t])
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [location.pathname])
+
+  const due = dueIds(cards, dayNumber()).length
+  const items: NavItem[] = [
+    { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
+    { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
+    { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: Object.keys(mistakes).length },
+    { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
+    { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
+  ]
+
+  const badge = (n?: number) =>
+    n ? (
+      <span className="absolute -right-2.5 -top-1.5 min-w-4.5 rounded-full bg-rose-500 px-1 text-center text-[10px] font-bold leading-4.5 text-white">
+        {n > 99 ? '99+' : n}
+      </span>
+    ) : null
+
+  return (
+    <div lang={lang} className="mx-auto flex min-h-dvh max-w-3xl flex-col">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+        <div className="flex h-14 items-center gap-2 px-4">
+          <Link to="/" className="flex items-center gap-2 font-bold">
+            <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-base text-white">
+              あ
+            </span>
+            <span>{t('app.name')}</span>
+          </Link>
+          <nav className="ml-auto hidden items-center gap-1 sm:flex" aria-label="Main">
+            {items.map((it) => (
+              <NavLink
+                key={it.to}
+                to={it.to}
+                end={it.end}
+                className={({ isActive }) =>
+                  `rounded-lg px-3 py-2 text-sm font-medium ${
+                    isActive
+                      ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+                      : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+                  }`
+                }
+              >
+                <span className="relative">
+                  {t(it.key)}
+                  {badge(it.badge)}
+                </span>
+              </NavLink>
+            ))}
+          </nav>
+          <Link
+            to="/about"
+            aria-label={t('nav.about')}
+            title={t('nav.about')}
+            className="ml-auto inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-300 dark:hover:bg-slate-800"
+          >
+            <InfoIcon />
+          </Link>
+          <button
+            type="button"
+            onClick={() => setSettings({ lang: lang === 'en' ? 'zh-Hant' : 'en' })}
+            aria-label={t('nav.switchLanguage')}
+            title={t('nav.switchLanguage')}
+            data-testid="lang-toggle"
+            className="inline-flex h-10 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            {lang === 'en' ? <span lang="zh-Hant">中文</span> : <span lang="en">EN</span>}
+          </button>
+        </div>
+      </header>
+
+      <main className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
+        <Outlet />
+      </main>
+
+      <nav
+        aria-label="Main"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden dark:border-slate-800 dark:bg-slate-950/95"
+      >
+        <div className="mx-auto flex max-w-3xl">
+          {items.map((it) => (
+            <NavLink
+              key={it.to}
+              to={it.to}
+              end={it.end}
+              className={({ isActive }) =>
+                `flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
+                  isActive ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-500 dark:text-slate-400'
+                }`
+              }
+            >
+              <span className="relative text-lg">
+                {it.icon}
+                {badge(it.badge)}
+              </span>
+              {t(it.key)}
+            </NavLink>
+          ))}
+        </div>
+      </nav>
+
+      {chosen === null && <LanguagePicker />}
+    </div>
+  )
+}

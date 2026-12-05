@@ -1,0 +1,841 @@
+[
+  {
+    "id": "n5-v-0421",
+    "word": "手",
+    "reading": "て",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hand",
+      "arm",
+      "worker"
+    ],
+    "hint": "hand"
+  },
+  {
+    "id": "n5-v-0422",
+    "word": "テープ",
+    "reading": "テープ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tape"
+    ],
+    "hint": "tape"
+  },
+  {
+    "id": "n5-v-0423",
+    "word": "テープレコーダー",
+    "reading": "テープレコーダー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tape recorder"
+    ],
+    "hint": "tape recorder"
+  },
+  {
+    "id": "n5-v-0424",
+    "word": "テーブル",
+    "reading": "テーブル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "table",
+      "stand",
+      "table (of figures, data, etc.)",
+      "chart"
+    ],
+    "hint": "table"
+  },
+  {
+    "id": "n5-v-0425",
+    "word": "出かける",
+    "reading": "でかける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to go out (e.g. on an excursion or outing)",
+      "to leave",
+      "to depart"
+    ],
+    "hint": "to go out; to depart"
+  },
+  {
+    "id": "n5-v-0426",
+    "word": "手紙",
+    "reading": "てがみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "letter",
+      "note"
+    ],
+    "hint": "letter"
+  },
+  {
+    "id": "n5-v-0427",
+    "word": "できる",
+    "reading": "できる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be able to do",
+      "to be possible",
+      "to be permitted (to do)"
+    ],
+    "hint": "to be able to (to accomplish)"
+  },
+  {
+    "id": "n5-v-0428",
+    "word": "出口",
+    "reading": "でぐち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "exit",
+      "way out"
+    ],
+    "hint": "an exit"
+  },
+  {
+    "id": "n5-v-0429",
+    "word": "テスト",
+    "reading": "テスト",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "test (of ability, knowledge, etc.)",
+      "exam",
+      "examination",
+      "test (of performance, quality, etc.)"
+    ],
+    "hint": "test"
+  },
+  {
+    "id": "n5-v-0430",
+    "word": "では",
+    "reading": "では",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "then",
+      "well",
+      "so"
+    ],
+    "hint": "then, well, so"
+  },
+  {
+    "id": "n5-v-0431",
+    "word": "デパート",
+    "reading": "デパート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "department store"
+    ],
+    "hint": "(abbr.) department store"
+  },
+  {
+    "id": "n5-v-0432",
+    "word": "でも",
+    "reading": "でも",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "though"
+    ],
+    "hint": "but, however"
+  },
+  {
+    "id": "n5-v-0433",
+    "word": "出る",
+    "reading": "でる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to leave",
+      "to exit",
+      "to go out",
+      "to leave (on a journey)"
+    ],
+    "hint": "to appear, to leave"
+  },
+  {
+    "id": "n5-v-0434",
+    "word": "テレビ",
+    "reading": "テレビ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "television",
+      "TV"
+    ],
+    "hint": "television, TV"
+  },
+  {
+    "id": "n5-v-0435",
+    "word": "天気",
+    "reading": "てんき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weather",
+      "fair weather",
+      "fine weather"
+    ],
+    "hint": "weather"
+  },
+  {
+    "id": "n5-v-0436",
+    "word": "電気",
+    "reading": "でんき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(electric) light"
+    ],
+    "hint": "electricity, (electric) light"
+  },
+  {
+    "id": "n5-v-0437",
+    "word": "電車",
+    "reading": "でんしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "train",
+      "electric train"
+    ],
+    "hint": "electric train"
+  },
+  {
+    "id": "n5-v-0438",
+    "word": "電話",
+    "reading": "でんわ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "telephone call",
+      "phone call",
+      "telephone (device)",
+      "phone"
+    ],
+    "hint": "a telephone"
+  },
+  {
+    "id": "n5-v-0439",
+    "word": "戸",
+    "reading": "と",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "door (esp. Japanese-style)"
+    ],
+    "hint": "door (Japanese style)"
+  },
+  {
+    "id": "n5-v-0440",
+    "word": "〜度",
+    "reading": "ど",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for occurrences"
+    ],
+    "hint": "counter for occurrences; ~ degree; ~ point"
+  },
+  {
+    "id": "n5-v-0441",
+    "word": "ドア",
+    "reading": "ドア",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "door"
+    ],
+    "hint": "door (Western style)"
+  },
+  {
+    "id": "n5-v-0442",
+    "word": "トイレ",
+    "reading": "トイレ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "toilet",
+      "restroom",
+      "bathroom"
+    ],
+    "hint": "bathroom; toilet"
+  },
+  {
+    "id": "n5-v-0443",
+    "word": "どう",
+    "reading": "どう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "how",
+      "in what way",
+      "how about"
+    ],
+    "hint": "how, in what way"
+  },
+  {
+    "id": "n5-v-0444",
+    "word": "どうして",
+    "reading": "どうして",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "why",
+      "for what reason",
+      "for what purpose"
+    ],
+    "hint": "why, for what reason"
+  },
+  {
+    "id": "n5-v-0445",
+    "word": "どうぞ",
+    "reading": "どうぞ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by all means",
+      "certainly",
+      "of course"
+    ],
+    "hint": "please, kindly, by all means"
+  },
+  {
+    "id": "n5-v-0446",
+    "word": "動物",
+    "reading": "どうぶつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "animal",
+      "living creature",
+      "beast",
+      "animal other than humans (esp. mammals)"
+    ],
+    "hint": "animal"
+  },
+  {
+    "id": "n5-v-0447",
+    "word": "どうも",
+    "reading": "どうも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "in spite of oneself",
+      "try as one might",
+      "no matter how hard one may try (to, not to)"
+    ],
+    "hint": "Thank you; somehow; no matter how hard one may try"
+  },
+  {
+    "id": "n5-v-0448",
+    "word": "十",
+    "reading": "とお",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "ten",
+      "10",
+      "ten years of age"
+    ],
+    "hint": "ten (~)"
+  },
+  {
+    "id": "n5-v-0449",
+    "word": "遠い",
+    "reading": "とおい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "far",
+      "distant",
+      "far away"
+    ],
+    "hint": "far (away), distant"
+  },
+  {
+    "id": "n5-v-0450",
+    "word": "十日",
+    "reading": "とおか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "10th day of the month",
+      "ten days"
+    ],
+    "hint": "ten days; tenth day of the month"
+  },
+  {
+    "id": "n5-v-0451",
+    "word": "〜時",
+    "reading": "とき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "time",
+      "hour",
+      "moment",
+      "the times"
+    ],
+    "hint": "at the time of ~"
+  },
+  {
+    "id": "n5-v-0452",
+    "word": "時々",
+    "reading": "ときどき",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "sometimes",
+      "occasionally",
+      "at times"
+    ],
+    "hint": "sometimes"
+  },
+  {
+    "id": "n5-v-0453",
+    "word": "時計",
+    "reading": "とけい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "clock",
+      "watch",
+      "timepiece"
+    ],
+    "hint": "a watch; a clock"
+  },
+  {
+    "id": "n5-v-0454",
+    "word": "どこ",
+    "reading": "どこ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "where",
+      "what place"
+    ],
+    "hint": "where, what place"
+  },
+  {
+    "id": "n5-v-0455",
+    "word": "所",
+    "reading": "ところ",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "place",
+      "spot",
+      "scene"
+    ],
+    "hint": "place"
+  },
+  {
+    "id": "n5-v-0456",
+    "word": "年",
+    "reading": "とし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "age",
+      "years"
+    ],
+    "hint": "year, age"
+  },
+  {
+    "id": "n5-v-0457",
+    "word": "図書館",
+    "reading": "としょかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "library"
+    ],
+    "hint": "library"
+  },
+  {
+    "id": "n5-v-0458",
+    "word": "どちら",
+    "reading": "どちら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "which way",
+      "which direction",
+      "where"
+    ],
+    "hint": "which (one) (way); where (polite)"
+  },
+  {
+    "id": "n5-v-0459",
+    "word": "どっち",
+    "reading": "どっち",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "which way",
+      "which direction",
+      "where"
+    ],
+    "hint": "which one, which way"
+  },
+  {
+    "id": "n5-v-0460",
+    "word": "とても",
+    "reading": "とても",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "awfully",
+      "exceedingly"
+    ],
+    "hint": "very (much), greatly, exceedingly"
+  },
+  {
+    "id": "n5-v-0461",
+    "word": "どなた",
+    "reading": "どなた",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "who"
+    ],
+    "hint": "who"
+  },
+  {
+    "id": "n5-v-0462",
+    "word": "隣",
+    "reading": "となり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "house next door",
+      "neighbouring house",
+      "next-door neighbour"
+    ],
+    "hint": "next to, next door to"
+  },
+  {
+    "id": "n5-v-0463",
+    "word": "どの",
+    "reading": "どの",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "which",
+      "what (way)"
+    ],
+    "hint": "which"
+  },
+  {
+    "id": "n5-v-0464",
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to fly",
+      "to soar",
+      "to jump",
+      "to leap"
+    ],
+    "hint": "to fly, to hop"
+  },
+  {
+    "id": "n5-v-0465",
+    "word": "止まる",
+    "reading": "とまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stop (doing, working, being supplied)",
+      "to come to a halt",
+      "to cease"
+    ],
+    "hint": "to come to a halt"
+  },
+  {
+    "id": "n5-v-0466",
+    "word": "友達",
+    "reading": "ともだち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friend",
+      "companion"
+    ],
+    "hint": "friend"
+  },
+  {
+    "id": "n5-v-0467",
+    "word": "土曜日",
+    "reading": "どようび",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "Saturday"
+    ],
+    "hint": "Saturday"
+  },
+  {
+    "id": "n5-v-0468",
+    "word": "鳥",
+    "reading": "とり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bird meat (esp. chicken meat)",
+      "fowl",
+      "poultry"
+    ],
+    "hint": "chicken (lit., bird)"
+  },
+  {
+    "id": "n5-v-0469",
+    "word": "鶏肉",
+    "reading": "とりにく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chicken meat"
+    ],
+    "hint": "chicken meat"
+  },
+  {
+    "id": "n5-v-0470",
+    "word": "取る",
+    "reading": "とる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to get",
+      "to obtain",
+      "to acquire",
+      "to remove"
+    ],
+    "hint": "to take (a class); to get (a grade)"
+  },
+  {
+    "id": "n5-v-0471",
+    "word": "撮る",
+    "reading": "とる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take (a photograph)",
+      "to record (audio or video)",
+      "to film"
+    ],
+    "hint": "to take (a photo), to make (a film)"
+  },
+  {
+    "id": "n5-v-0472",
+    "word": "どれ",
+    "reading": "どれ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "which (of three or more)"
+    ],
+    "hint": "which one"
+  },
+  {
+    "id": "n5-v-0473",
+    "word": "どんな",
+    "reading": "どんな",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "what kind of",
+      "what sort of",
+      "what",
+      "no matter what (kind of)"
+    ],
+    "hint": "what, what kind of"
+  },
+  {
+    "id": "n5-v-0474",
+    "word": "ない",
+    "reading": "ない",
+    "pos": [
+      "adj-i",
+      "aux"
+    ],
+    "en": [
+      "nonexistent",
+      "not being (there)",
+      "to not be",
+      "to have not"
+    ],
+    "hint": "there isn't, doesn't have"
+  },
+  {
+    "id": "n5-v-0475",
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knife"
+    ],
+    "hint": "knife"
+  },
+  {
+    "id": "n5-v-0476",
+    "word": "中",
+    "reading": "なか",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "inside",
+      "interior",
+      "among",
+      "within"
+    ],
+    "hint": "inside, middle, among"
+  },
+  {
+    "id": "n5-v-0477",
+    "word": "長い",
+    "reading": "ながい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "long (distance, length)",
+      "long (time)",
+      "protracted"
+    ],
+    "hint": "long, lengthy"
+  },
+  {
+    "id": "n5-v-0478",
+    "word": "鳴く",
+    "reading": "なく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to make sound (of an animal)",
+      "to call",
+      "to cry"
+    ],
+    "hint": "to make sound (animal)"
+  },
+  {
+    "id": "n5-v-0479",
+    "word": "なくす",
+    "reading": "なくす",
+    "alt": [
+      "無くす"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lose (something)"
+    ],
+    "hint": "to lose something"
+  },
+  {
+    "id": "n5-v-0480",
+    "word": "なぜ",
+    "reading": "なぜ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "why",
+      "how",
+      "for what reason"
+    ],
+    "hint": "why (same as どうして)"
+  }
+]

@@ -1,0 +1,865 @@
+[
+  {
+    "id": "n5-v-0001",
+    "word": "ああ",
+    "reading": "ああ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "ah!",
+      "oh!",
+      "alas!"
+    ],
+    "hint": "Ah!, Oh!"
+  },
+  {
+    "id": "n5-v-0002",
+    "word": "会う",
+    "reading": "あう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to meet",
+      "to encounter",
+      "to see"
+    ],
+    "hint": "to meet, to see"
+  },
+  {
+    "id": "n5-v-0003",
+    "word": "青",
+    "reading": "あお",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "blue",
+      "azure"
+    ],
+    "hint": "blue"
+  },
+  {
+    "id": "n5-v-0004",
+    "word": "青い",
+    "reading": "あおい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "blue",
+      "azure"
+    ],
+    "hint": "blue"
+  },
+  {
+    "id": "n5-v-0005",
+    "word": "赤",
+    "reading": "あか",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "red",
+      "crimson",
+      "scarlet",
+      "red-containing colour (e.g. brown, pink, orange)"
+    ],
+    "hint": "red"
+  },
+  {
+    "id": "n5-v-0006",
+    "word": "赤い",
+    "reading": "あかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "red",
+      "crimson",
+      "scarlet",
+      "Red"
+    ],
+    "hint": "red"
+  },
+  {
+    "id": "n5-v-0007",
+    "word": "明るい",
+    "reading": "あかるい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "cheerful",
+      "bright",
+      "spirited"
+    ],
+    "hint": "bright (in reference to personality or weather); cheerful"
+  },
+  {
+    "id": "n5-v-0008",
+    "word": "秋",
+    "reading": "あき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "autumn",
+      "fall"
+    ],
+    "hint": "fall (season)"
+  },
+  {
+    "id": "n5-v-0009",
+    "word": "開く",
+    "reading": "あく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to open (e.g. doors)",
+      "to open (e.g. business, etc.)"
+    ],
+    "hint": "to open, to become open"
+  },
+  {
+    "id": "n5-v-0010",
+    "word": "開ける",
+    "reading": "あける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to open (a door, etc.)",
+      "to unwrap (e.g. parcel, package)",
+      "to unlock",
+      "to open (for business, etc.)"
+    ],
+    "hint": "to open (v.t.)"
+  },
+  {
+    "id": "n5-v-0011",
+    "word": "上げる",
+    "reading": "あげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to raise (one's gaze)",
+      "to lift up (one's face)",
+      "to look up"
+    ],
+    "hint": "to raise, to lift"
+  },
+  {
+    "id": "n5-v-0012",
+    "word": "朝",
+    "reading": "あさ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "morning"
+    ],
+    "hint": "morning"
+  },
+  {
+    "id": "n5-v-0013",
+    "word": "朝ご飯",
+    "reading": "あさごはん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "breakfast"
+    ],
+    "hint": "breakfast"
+  },
+  {
+    "id": "n5-v-0014",
+    "word": "明後日",
+    "reading": "あさって",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "day after tomorrow"
+    ],
+    "hint": "day after tomorrow"
+  },
+  {
+    "id": "n5-v-0015",
+    "word": "足",
+    "reading": "あし",
+    "alt": [
+      "脚"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "foot",
+      "paw",
+      "arm (of an octopus, squid, etc.)",
+      "leg"
+    ],
+    "hint": "foot; leg"
+  },
+  {
+    "id": "n5-v-0016",
+    "word": "明日",
+    "reading": "あした",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "tomorrow"
+    ],
+    "hint": "tomorrow"
+  },
+  {
+    "id": "n5-v-0017",
+    "word": "あそこ",
+    "reading": "あそこ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "there",
+      "over there",
+      "that place"
+    ],
+    "hint": "there, over there, that place"
+  },
+  {
+    "id": "n5-v-0018",
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to play (games, sports)",
+      "to enjoy oneself",
+      "to have a good time",
+      "to meet up (with friends)"
+    ],
+    "hint": "to play; to spend time pleasantly; to hang out"
+  },
+  {
+    "id": "n5-v-0019",
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "warm",
+      "mild",
+      "(pleasantly) hot",
+      "warm (of a colour)"
+    ],
+    "hint": "warm"
+  },
+  {
+    "id": "n5-v-0020",
+    "word": "頭",
+    "reading": "あたま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head",
+      "hair (on one's head)"
+    ],
+    "hint": "head"
+  },
+  {
+    "id": "n5-v-0021",
+    "word": "新しい",
+    "reading": "あたらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "new",
+      "novel",
+      "fresh"
+    ],
+    "hint": "new"
+  },
+  {
+    "id": "n5-v-0022",
+    "word": "あちら",
+    "reading": "あちら",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "that way",
+      "that direction",
+      "over there"
+    ],
+    "hint": "this way (polite)"
+  },
+  {
+    "id": "n5-v-0023",
+    "word": "暑い",
+    "reading": "あつい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "hot",
+      "warm",
+      "sultry"
+    ],
+    "hint": "hot (in reference to weather), warm"
+  },
+  {
+    "id": "n5-v-0024",
+    "word": "熱い",
+    "reading": "あつい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "hot (to the touch)",
+      "passionate (feelings, etc.)",
+      "ardent"
+    ],
+    "hint": "hot (objects)"
+  },
+  {
+    "id": "n5-v-0025",
+    "word": "厚い",
+    "reading": "あつい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "thick",
+      "deep",
+      "heavy",
+      "kind"
+    ],
+    "hint": "kind, warm(hearted), thick, deep"
+  },
+  {
+    "id": "n5-v-0026",
+    "word": "あっち",
+    "reading": "あっち",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "that way",
+      "that direction",
+      "over there",
+      "there"
+    ],
+    "hint": "over there"
+  },
+  {
+    "id": "n5-v-0027",
+    "word": "後",
+    "reading": "あと",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "after",
+      "later",
+      "remainder",
+      "the rest"
+    ],
+    "hint": "afterwards (later); in the future; the rest; since then"
+  },
+  {
+    "id": "n5-v-0028",
+    "word": "あなた",
+    "reading": "あなた",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "you"
+    ],
+    "hint": "you"
+  },
+  {
+    "id": "n5-v-0029",
+    "word": "兄",
+    "reading": "あに",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "older brother",
+      "elder brother"
+    ],
+    "hint": "(my) older brother (humble)"
+  },
+  {
+    "id": "n5-v-0030",
+    "word": "姉",
+    "reading": "あね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "older sister",
+      "elder sister"
+    ],
+    "hint": "(my) older sister (humble)"
+  },
+  {
+    "id": "n5-v-0031",
+    "word": "アパート",
+    "reading": "アパート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "apartment building",
+      "apartment block",
+      "apartment house",
+      "apartment"
+    ],
+    "hint": "apartment (abbr.)"
+  },
+  {
+    "id": "n5-v-0032",
+    "word": "あの",
+    "reading": "あの",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "say",
+      "well",
+      "um"
+    ],
+    "hint": "that over there; like that, that way; um..."
+  },
+  {
+    "id": "n5-v-0033",
+    "word": "浴びる",
+    "reading": "あびる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to dash over oneself (e.g. water)",
+      "to take (e.g. shower)",
+      "to bask in (e.g. the sun)"
+    ],
+    "hint": "to bathe, to shower"
+  },
+  {
+    "id": "n5-v-0034",
+    "word": "危ない",
+    "reading": "あぶない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "dangerous",
+      "risky",
+      "hazardous",
+      "in danger"
+    ],
+    "hint": "dangerous, critical"
+  },
+  {
+    "id": "n5-v-0035",
+    "word": "甘い",
+    "reading": "あまい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sweet-tasting",
+      "sweet",
+      "sugary",
+      "fragrant (smelling)"
+    ],
+    "hint": "generous, sweet"
+  },
+  {
+    "id": "n5-v-0036",
+    "word": "あまり",
+    "reading": "あまり",
+    "alt": [
+      "余り"
+    ],
+    "pos": [
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "(not) very",
+      "(not) much",
+      "not very good",
+      "so-so"
+    ],
+    "hint": "not very; surplus"
+  },
+  {
+    "id": "n5-v-0037",
+    "word": "雨",
+    "reading": "あめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rain"
+    ],
+    "hint": "rain"
+  },
+  {
+    "id": "n5-v-0038",
+    "word": "飴",
+    "reading": "あめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(hard) candy",
+      "toffee"
+    ],
+    "hint": "(hard) candy"
+  },
+  {
+    "id": "n5-v-0039",
+    "word": "洗う",
+    "reading": "あらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wash",
+      "to cleanse",
+      "to rinse",
+      "to lave (e.g. shore)"
+    ],
+    "hint": "to wash"
+  },
+  {
+    "id": "n5-v-0040",
+    "word": "ある",
+    "reading": "ある",
+    "alt": [
+      "在る",
+      "有る"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be",
+      "to exist",
+      "to live",
+      "to have"
+    ],
+    "hint": "to be, to have"
+  },
+  {
+    "id": "n5-v-0041",
+    "word": "歩く",
+    "reading": "あるく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to walk"
+    ],
+    "hint": "to walk"
+  },
+  {
+    "id": "n5-v-0042",
+    "word": "あれ",
+    "reading": "あれ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "that place (over there)"
+    ],
+    "hint": "that one (over there)"
+  },
+  {
+    "id": "n5-v-0043",
+    "word": "いい",
+    "reading": "いい",
+    "alt": [
+      "よい"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "good",
+      "excellent",
+      "fine"
+    ],
+    "hint": "good"
+  },
+  {
+    "id": "n5-v-0044",
+    "word": "いいえ",
+    "reading": "いいえ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "you're welcome",
+      "not at all",
+      "don't mention it"
+    ],
+    "hint": "no, not at all"
+  },
+  {
+    "id": "n5-v-0045",
+    "word": "言う",
+    "reading": "いう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to say",
+      "to utter",
+      "to declare"
+    ],
+    "hint": "to say"
+  },
+  {
+    "id": "n5-v-0046",
+    "word": "家",
+    "reading": "いえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "house",
+      "residence",
+      "dwelling"
+    ],
+    "hint": "house, home"
+  },
+  {
+    "id": "n5-v-0047",
+    "word": "いかが",
+    "reading": "いかが",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "how",
+      "in what way",
+      "how about"
+    ],
+    "hint": "how, in what way"
+  },
+  {
+    "id": "n5-v-0048",
+    "word": "行く",
+    "reading": "いく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go",
+      "to move (towards)",
+      "to head (towards)",
+      "to go (well, badly, etc.)"
+    ],
+    "hint": "to go"
+  },
+  {
+    "id": "n5-v-0049",
+    "word": "いくつ",
+    "reading": "いくつ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "how many",
+      "how old"
+    ],
+    "hint": "how many, how old"
+  },
+  {
+    "id": "n5-v-0050",
+    "word": "いくら",
+    "reading": "いくら",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "how much",
+      "however (much)",
+      "no matter how"
+    ],
+    "hint": "how much, how many"
+  },
+  {
+    "id": "n5-v-0051",
+    "word": "池",
+    "reading": "いけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pond"
+    ],
+    "hint": "pond"
+  },
+  {
+    "id": "n5-v-0052",
+    "word": "医者",
+    "reading": "いしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "doctor",
+      "physician"
+    ],
+    "hint": "doctor; physician"
+  },
+  {
+    "id": "n5-v-0053",
+    "word": "椅子",
+    "reading": "いす",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chair",
+      "seat",
+      "stool"
+    ],
+    "hint": "chair"
+  },
+  {
+    "id": "n5-v-0054",
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "busy",
+      "occupied",
+      "hectic"
+    ],
+    "hint": "busy (people, days)"
+  },
+  {
+    "id": "n5-v-0055",
+    "word": "痛い",
+    "reading": "いたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "painful",
+      "sore"
+    ],
+    "hint": "hurt; painful; sore"
+  },
+  {
+    "id": "n5-v-0056",
+    "word": "一",
+    "reading": "いち",
+    "pos": [
+      "num",
+      "pref"
+    ],
+    "en": [
+      "one",
+      "1"
+    ],
+    "hint": "one"
+  },
+  {
+    "id": "n5-v-0057",
+    "word": "一日",
+    "reading": "いちにち",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "one day",
+      "all day (long)",
+      "the whole day"
+    ],
+    "hint": "one day (duration)"
+  },
+  {
+    "id": "n5-v-0058",
+    "word": "一番",
+    "reading": "いちばん",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "number one",
+      "first",
+      "first place",
+      "best"
+    ],
+    "hint": "best (most), first, number one"
+  },
+  {
+    "id": "n5-v-0059",
+    "word": "いつ",
+    "reading": "いつ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "when",
+      "at what time",
+      "how soon"
+    ],
+    "hint": "when"
+  },
+  {
+    "id": "n5-v-0060",
+    "word": "五日",
+    "reading": "いつか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "5th day of the month",
+      "five days"
+    ],
+    "hint": "five days; fifth day of the month"
+  }
+]

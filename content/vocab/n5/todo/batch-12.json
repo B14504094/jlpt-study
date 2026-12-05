@@ -1,0 +1,731 @@
+[
+  {
+    "id": "n5-v-0661",
+    "word": "八百屋",
+    "reading": "やおや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "greengrocer",
+      "fruit and vegetable shop"
+    ],
+    "hint": "greengrocer"
+  },
+  {
+    "id": "n5-v-0662",
+    "word": "野菜",
+    "reading": "やさい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "vegetable"
+    ],
+    "hint": "vegetable"
+  },
+  {
+    "id": "n5-v-0663",
+    "word": "やさしい",
+    "reading": "やさしい",
+    "alt": [
+      "易しい"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "easy",
+      "plain",
+      "simple"
+    ],
+    "hint": "easy, plain, simple"
+  },
+  {
+    "id": "n5-v-0664",
+    "word": "安い",
+    "reading": "やすい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "cheap",
+      "inexpensive"
+    ],
+    "hint": "inexpensive; cheap (things)"
+  },
+  {
+    "id": "n5-v-0665",
+    "word": "休み",
+    "reading": "やすみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "vacation",
+      "holiday",
+      "absence"
+    ],
+    "hint": "holiday; day off; absence"
+  },
+  {
+    "id": "n5-v-0666",
+    "word": "休む",
+    "reading": "やすむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to rest",
+      "to have a break"
+    ],
+    "hint": "to rest, to have a break, to get time off"
+  },
+  {
+    "id": "n5-v-0667",
+    "word": "八つ",
+    "reading": "やっつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "eight",
+      "eight years of age"
+    ],
+    "hint": "eight things"
+  },
+  {
+    "id": "n5-v-0668",
+    "word": "山",
+    "reading": "やま",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "mountain",
+      "hill",
+      "(mountain) forest"
+    ],
+    "hint": "mountain"
+  },
+  {
+    "id": "n5-v-0669",
+    "word": "やる",
+    "reading": "やる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to do",
+      "to undertake",
+      "to perform",
+      "to give (esp. to someone of equal or lower status)"
+    ],
+    "hint": "to do; to give (to pets, parents, siblings, etc.)"
+  },
+  {
+    "id": "n5-v-0670",
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "early evening (usu. from 3pm to 6pm)",
+      "dusk"
+    ],
+    "hint": "late afternoon (typically just before dinner time), evening"
+  },
+  {
+    "id": "n5-v-0671",
+    "word": "夕飯",
+    "reading": "ゆうはん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "evening meal",
+      "dinner",
+      "supper"
+    ],
+    "hint": "dinner, supper, evening meal"
+  },
+  {
+    "id": "n5-v-0672",
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "post office"
+    ],
+    "hint": "post office"
+  },
+  {
+    "id": "n5-v-0673",
+    "word": "昨夜",
+    "reading": "ゆうべ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "last night",
+      "yesterday evening"
+    ],
+    "hint": "last night"
+  },
+  {
+    "id": "n5-v-0674",
+    "word": "有名",
+    "reading": "ゆうめい",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "famous",
+      "well-known"
+    ],
+    "hint": "famous"
+  },
+  {
+    "id": "n5-v-0675",
+    "word": "雪",
+    "reading": "ゆき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "snow",
+      "snowfall"
+    ],
+    "hint": "snow"
+  },
+  {
+    "id": "n5-v-0676",
+    "word": "ゆっくりと",
+    "reading": "ゆっくりと",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "slowly",
+      "unhurriedly",
+      "without haste"
+    ],
+    "hint": "slowly, at ease"
+  },
+  {
+    "id": "n5-v-0677",
+    "word": "八日",
+    "reading": "ようか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "8th day of the month",
+      "eight days"
+    ],
+    "hint": "eight days; eighth day of the month"
+  },
+  {
+    "id": "n5-v-0678",
+    "word": "洋服",
+    "reading": "ようふく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Western-style clothes (cf. traditional Japanese clothes)"
+    ],
+    "hint": "Western-style clothes"
+  },
+  {
+    "id": "n5-v-0679",
+    "word": "よく",
+    "reading": "よく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "nicely",
+      "properly",
+      "well",
+      "frequently"
+    ],
+    "hint": "frequently, often (much); well, skillfully"
+  },
+  {
+    "id": "n5-v-0680",
+    "word": "横",
+    "reading": "よこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "side-to-side (as opposed to front-to-back)",
+      "width",
+      "breadth"
+    ],
+    "hint": "beside; side; width"
+  },
+  {
+    "id": "n5-v-0681",
+    "word": "四日",
+    "reading": "よっか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "4th day of the month",
+      "four days"
+    ],
+    "hint": "four days; fourth day of the month"
+  },
+  {
+    "id": "n5-v-0682",
+    "word": "四つ",
+    "reading": "よっつ",
+    "pos": [
+      "n",
+      "num"
+    ],
+    "en": [
+      "four",
+      "4",
+      "four years of age"
+    ],
+    "hint": "four things"
+  },
+  {
+    "id": "n5-v-0683",
+    "word": "呼ぶ",
+    "reading": "よぶ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to call out (to)",
+      "to call",
+      "to invoke",
+      "to invite"
+    ],
+    "hint": "to call (one's name); to invite"
+  },
+  {
+    "id": "n5-v-0684",
+    "word": "読む",
+    "reading": "よむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to read",
+      "to predict",
+      "to guess"
+    ],
+    "hint": "to read"
+  },
+  {
+    "id": "n5-v-0685",
+    "word": "夜",
+    "reading": "よる",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "night",
+      "evening"
+    ],
+    "hint": "evening, night"
+  },
+  {
+    "id": "n5-v-0686",
+    "word": "弱い",
+    "reading": "よわい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "weak",
+      "frail",
+      "delicate",
+      "weak (at)"
+    ],
+    "hint": "weak"
+  },
+  {
+    "id": "n5-v-0687",
+    "word": "来月",
+    "reading": "らいげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "next month"
+    ],
+    "hint": "next month"
+  },
+  {
+    "id": "n5-v-0688",
+    "word": "来週",
+    "reading": "らいしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "next week"
+    ],
+    "hint": "next week"
+  },
+  {
+    "id": "n5-v-0689",
+    "word": "来年",
+    "reading": "らいねん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "next year"
+    ],
+    "hint": "next year"
+  },
+  {
+    "id": "n5-v-0690",
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "radio"
+    ],
+    "hint": "radio"
+  },
+  {
+    "id": "n5-v-0691",
+    "word": "ラジカセ",
+    "reading": "ラジカセ",
+    "alt": [
+      "ラジオカセット"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "radio-cassette player",
+      "boombox"
+    ],
+    "hint": "radio cassette player"
+  },
+  {
+    "id": "n5-v-0692",
+    "word": "りっぱ",
+    "reading": "りっぱ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "splendid",
+      "fine",
+      "handsome"
+    ],
+    "hint": "splendid, fine"
+  },
+  {
+    "id": "n5-v-0693",
+    "word": "留学生",
+    "reading": "りゅうがくせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "overseas student",
+      "exchange student"
+    ],
+    "hint": "international student"
+  },
+  {
+    "id": "n5-v-0694",
+    "word": "両親",
+    "reading": "りょうしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "parents",
+      "both parents"
+    ],
+    "hint": "parents (lit., both parents)"
+  },
+  {
+    "id": "n5-v-0695",
+    "word": "料理",
+    "reading": "りょうり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cooking",
+      "cookery",
+      "cuisine"
+    ],
+    "hint": "cooking; cuisine"
+  },
+  {
+    "id": "n5-v-0696",
+    "word": "旅行",
+    "reading": "りょこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "travel",
+      "trip",
+      "journey"
+    ],
+    "hint": "travel, trip"
+  },
+  {
+    "id": "n5-v-0697",
+    "word": "零",
+    "reading": "れい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zero",
+      "nought"
+    ],
+    "hint": "zero, nought"
+  },
+  {
+    "id": "n5-v-0698",
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "refrigerator",
+      "fridge"
+    ],
+    "hint": "refrigerator"
+  },
+  {
+    "id": "n5-v-0699",
+    "word": "レコード",
+    "reading": "レコード",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(phonograph) record",
+      "record (esp. in sports)"
+    ],
+    "hint": "record"
+  },
+  {
+    "id": "n5-v-0700",
+    "word": "レストラン",
+    "reading": "レストラン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "restaurant (esp. Western-style)"
+    ],
+    "hint": "restaurant"
+  },
+  {
+    "id": "n5-v-0701",
+    "word": "練習",
+    "reading": "れんしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "practice",
+      "training",
+      "drill"
+    ],
+    "hint": "(to) practice"
+  },
+  {
+    "id": "n5-v-0702",
+    "word": "廊下",
+    "reading": "ろうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "corridor",
+      "hallway",
+      "passageway"
+    ],
+    "hint": "corridor"
+  },
+  {
+    "id": "n5-v-0703",
+    "word": "六",
+    "reading": "ろく",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "six",
+      "6"
+    ],
+    "hint": "six"
+  },
+  {
+    "id": "n5-v-0704",
+    "word": "ワイシャツ",
+    "reading": "ワイシャツ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(formal) shirt",
+      "dress shirt",
+      "business shirt"
+    ],
+    "hint": "shirt (lit: white shirt), business shirt"
+  },
+  {
+    "id": "n5-v-0705",
+    "word": "若い",
+    "reading": "わかい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "young",
+      "youthful"
+    ],
+    "hint": "young"
+  },
+  {
+    "id": "n5-v-0706",
+    "word": "わかる",
+    "reading": "わかる",
+    "alt": [
+      "分かる"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to understand",
+      "to comprehend",
+      "to grasp"
+    ],
+    "hint": "to understand"
+  },
+  {
+    "id": "n5-v-0707",
+    "word": "忘れる",
+    "reading": "わすれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to forget",
+      "to leave carelessly",
+      "to be forgetful of"
+    ],
+    "hint": "to forget"
+  },
+  {
+    "id": "n5-v-0708",
+    "word": "私",
+    "reading": "わたし",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "I",
+      "me"
+    ],
+    "hint": "I, myself"
+  },
+  {
+    "id": "n5-v-0709",
+    "word": "私",
+    "reading": "わたくし",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "personal (affairs, etc.)",
+      "private"
+    ],
+    "hint": "I (formal), myself, private affairs"
+  },
+  {
+    "id": "n5-v-0710",
+    "word": "渡す",
+    "reading": "わたす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hand over",
+      "to hand in",
+      "to pass"
+    ],
+    "hint": "to hand (something) over (v.t.); to get across"
+  },
+  {
+    "id": "n5-v-0711",
+    "word": "渡る",
+    "reading": "わたる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to cross over",
+      "to go across"
+    ],
+    "hint": "to cross over, to go across"
+  },
+  {
+    "id": "n5-v-0712",
+    "word": "悪い",
+    "reading": "わるい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "bad",
+      "poor",
+      "undesirable",
+      "poor (quality)"
+    ],
+    "hint": "bad, sinful; inferior"
+  }
+]
