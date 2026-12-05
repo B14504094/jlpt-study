@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-123",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜とされる／〜とされている",
+    "formation": "普通形 + とされる／とされている（N・な形容詞は「だ」が付かないことが多い）",
+    "meaning": {
+      "en": "is regarded as; is considered (to be); is said to",
+      "zhHant": "被認為…；一般認為…；據說…"
+    },
+    "explanation": {
+      "en": "〜とされる presents a view that is widely accepted, officially recognised or handed down, not the writer's own opinion: この寺は八世紀に建てられたとされている ('This temple is said to have been built in the eighth century'). Nouns and な-adjectives usually attach without だ (原因とされる, 安全とされる). It belongs to formal writing such as news, textbooks and reports, and とされてきた means 'has long been regarded as'.",
+      "zhHant": "「〜とされる」表示一般公認、官方認定或自古相傳的看法，而不是作者自己的意見：「この寺は八世紀に建てられたとされている」（據說這座寺廟建於八世紀）。名詞和「な」形容詞通常不加「だ」直接接（「原因とされる」「安全とされる」）。屬於正式的書面語，常見於新聞、教科書和報告；「とされてきた」是『長久以來一直被認為…』。"
+    },
+    "notes": {
+      "en": "と言われている ('people say') is softer and fine in conversation; とされている sounds more official, as if experts or tradition stand behind the view. Compare 〜とみられる, which is an estimate about one specific event, such as a cause or a number. Chinese 被認為 or 一般認為 is a good match; it is not the passive of a real action, just a report of a view.",
+      "zhHant": "「と言われている」（大家都說）語氣較輕，口語也能用；「とされている」聽起來較官方，好像有專家或傳統做後盾。請和「〜とみられる」比較，後者是對某件具體事情（原因、數字等）的推測。中文的『被認為』『一般認為』很接近；它並不是某個實際動作的被動，只是轉述一種看法。"
+    },
+    "keys": ["とされ"],
+    "examples": [
+      {
+        "ja": "この寺の庭は、日本で最も美しい庭の一つとされている。",
+        "furigana": "この{寺|てら}の{庭|にわ}は、{日本|にほん}で{最|もっと}も{美|うつく}しい{庭|にわ}の{一|ひと}つとされている。",
+        "en": "This temple's garden is regarded as one of the most beautiful gardens in Japan.",
+        "zhHant": "這座寺廟的庭園被認為是日本最美的庭園之一。"
+      },
+      {
+        "ja": "睡眠不足は、さまざまな病気の原因になるとされています。",
+        "furigana": "{睡眠|すいみん}{不足|ぶそく}は、さまざまな{病気|びょうき}の{原因|げんいん}になるとされています。",
+        "en": "Lack of sleep is considered to be a cause of various illnesses.",
+        "zhHant": "一般認為睡眠不足會引起各種疾病。"
+      },
+      {
+        "ja": "この地域で大きな地震が起きる可能性は、低いとされてきた。",
+        "furigana": "この{地域|ちいき}で{大|おお}きな{地震|じしん}が{起|お}きる{可能性|かのうせい}は、{低|ひく}いとされてきた。",
+        "en": "The chance of a major earthquake in this area has long been considered low.",
+        "zhHant": "長久以來，這個地區發生大地震的可能性一直被認為很低。"
+      },
+      {
+        "ja": "なぜ、緑茶は体にいいとされているのでしょうか。",
+        "furigana": "なぜ、{緑茶|りょくちゃ}は{体|からだ}にいいとされているのでしょうか。",
+        "en": "Why is green tea said to be good for you?",
+        "zhHant": "為什麼綠茶被認為對身體很好呢？"
+      }
+    ],
+    "similar": ["n2-g-124", "n3-g-105", "n4-g-044", "n4-g-050"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "長い間、この病気は治らない（　）きたが、最近新しい薬が作られた。",
+        "furigana": "{長|なが}い{間|あいだ}、この{病気|びょうき}は{治|なお}らない（　）きたが、{最近|さいきん}{新|あたら}しい{薬|くすり}が{作|つく}られた。",
+        "options": ["とされて", "とともに", "とすれば", "としても"],
+        "answer": 0,
+        "en": "For a long time this disease was regarded as incurable, but recently a new drug has been made.",
+        "zhHant": "長久以來，這種疾病一直被認為無法治癒，但最近研發出了新藥。"
+      },
+      {
+        "kind": "form",
+        "ja": "一般に、朝ご飯を抜くのは体に（　）とされている。",
+        "furigana": "{一般|いっぱん}に、{朝|あさ}ご{飯|はん}を{抜|ぬ}くのは{体|からだ}に（　）とされている。",
+        "options": ["よくなく", "よくなさ", "よくなくて", "よくない"],
+        "answer": 3,
+        "en": "It is generally considered bad for you to skip breakfast.",
+        "zhHant": "一般認為不吃早餐對身體不好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昔|むかし}から、この{山|やま}は",
+        "pieces": ["{神様|かみさま}が", "{住|す}む", "{場所|ばしょ}", "と"],
+        "suffix": "されてきた。",
+        "en": "Since ancient times, this mountain has been regarded as a place where the gods live.",
+        "zhHant": "自古以來，這座山一直被視為神明居住的地方。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-124",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜とみられる／〜と思われる",
+    "formation": "普通形 + とみられる／と思われる（N・な形容詞は「だ」が付かないことが多い）",
+    "meaning": {
+      "en": "is believed to; is thought to (an estimate, news style)",
+      "zhHant": "據推測…；研判…；應該是…"
+    },
+    "explanation": {
+      "en": "In news reports, 〜とみられる gives an estimate or judgement based on the evidence so far, without saying who made it: 火事の原因は、たばこの火とみられている ('The fire is believed to have been caused by a cigarette'). It is used for causes, numbers, suspects and forecasts, often with もの: 事故は午後三時ごろ起きたものとみられる. 〜と思われる is the impersonal form of と思う; in essays and reports it puts forward the writer's own view modestly: この方法には問題があると思われる ('It would seem that this method has problems').",
+      "zhHant": "在新聞報導中，「〜とみられる」表示根據目前的證據所做的推測或判斷，而且不說是誰判斷的：「火事の原因は、たばこの火とみられている」（火災原因推測是菸蒂）。常用於原因、數字、嫌犯和預測，也常加上「もの」：「事故は午後三時ごろ起きたものとみられる」。「〜と思われる」是「と思う」的非人稱說法，在論文、報告中用來委婉地提出作者自己的看法：「この方法には問題があると思われる」（這個方法似乎有問題）。"
+    },
+    "notes": {
+      "en": "と思う puts 'I' in the sentence; と思われる removes the person and sounds objective, so it suits writing but would sound stiff about your lunch plans. とみられる is about one specific case and may later turn out wrong, while 〜とされる reports a view that is generally accepted. Careful: 思われる can also be the honorific of 思う (社長はどう思われますか), which is a different use. In this sense みられる is usually written in hiragana.",
+      "zhHant": "「と思う」句中有『我』；「と思われる」把人隱去，聽起來客觀，適合書面，用來說午餐想吃什麼就太生硬了。「とみられる」針對某一個具體案例，事後可能被推翻；「〜とされる」則是轉述一般公認的看法。注意：「思われる」也可能是「思う」的尊敬語（「社長はどう思われますか」），那是不同的用法。這個意思的「みられる」通常寫成平假名。"
+    },
+    "keys": ["とみられ", "と思われ"],
+    "examples": [
+      {
+        "ja": "警察によると、火事の原因はたばこの火とみられています。",
+        "furigana": "{警察|けいさつ}によると、{火事|かじ}の{原因|げんいん}はたばこの{火|ひ}とみられています。",
+        "en": "According to the police, the fire is believed to have been caused by a cigarette.",
+        "zhHant": "根據警方的說法，火災原因推測是香菸的火。"
+      },
+      {
+        "ja": "今年の夏は、去年より暑くなるとみられる。",
+        "furigana": "{今年|ことし}の{夏|なつ}は、{去年|きょねん}より{暑|あつ}くなるとみられる。",
+        "en": "This summer is expected to be hotter than last year.",
+        "zhHant": "預計今年夏天會比去年更熱。"
+      },
+      {
+        "ja": "この計画には、まだいくつかの問題が残っていると思われる。",
+        "furigana": "この{計画|けいかく}には、まだいくつかの{問題|もんだい}が{残|のこ}っていると{思|おも}われる。",
+        "en": "It would seem that this plan still has several problems.",
+        "zhHant": "這個計畫似乎還存在一些問題。"
+      },
+      {
+        "ja": "会場には、約五万人が集まったとみられています。",
+        "furigana": "{会場|かいじょう}には、{約|やく}{五万人|ごまんにん}が{集|あつ}まったとみられています。",
+        "en": "An estimated 50,000 people gathered at the venue.",
+        "zhHant": "據估計，會場聚集了大約五萬人。"
+      }
+    ],
+    "similar": ["n2-g-123", "n5-g-057", "n4-g-046", "n3-g-105"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風の影響で、被害はさらに（　）とみられている。",
+        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{被害|ひがい}はさらに（　）とみられている。",
+        "options": ["{広|ひろ}がって", "{広|ひろ}がり", "{広|ひろ}がる", "{広|ひろ}がれ"],
+        "answer": 2,
+        "en": "Because of the typhoon, the damage is expected to spread further.",
+        "zhHant": "受颱風影響，預計災情將進一步擴大。"
+      },
+      {
+        "kind": "particle",
+        "ja": "事故の原因は、運転手の不注意（　）みられている。",
+        "furigana": "{事故|じこ}の{原因|げんいん}は、{運転手|うんてんしゅ}の{不注意|ふちゅうい}（　）みられている。",
+        "options": ["や", "と", "を", "で"],
+        "answer": 1,
+        "en": "The accident is believed to have been caused by the driver's carelessness.",
+        "zhHant": "事故原因推測是司機的疏忽。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{警察|けいさつ}によると、{犯人|はんにん}は",
+        "pieces": ["{車|くるま}で", "{逃|に}げた", "もの", "と"],
+        "suffix": "みられている。",
+        "en": "According to the police, the culprit is believed to have fled by car.",
+        "zhHant": "根據警方的說法，研判犯人是開車逃走的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-125",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜かのようだ／〜かのように",
+    "formation": "普通形（N・な形容詞は「である」が多い）+ かのようだ／かのように + V・形容詞／かのような + N",
+    "meaning": {
+      "en": "as if; as though (but it is not really so)",
+      "zhHant": "彷彿…；好像…似的（實際上並非如此）"
+    },
+    "explanation": {
+      "en": "〜かのようだ compares a situation to something that is not actually true, to describe it vividly: 彼は何も知らないかのような顔をしていた ('He looked as if he knew nothing' – but he did). It often comes with まるで. Like ようだ, it becomes かのように before a verb or adjective and かのような before a noun, and nouns and な-adjectives usually take である (夢であるかのよう).",
+      "zhHant": "「〜かのようだ」把眼前的情況比喻成實際上並不是那樣的事，使描寫更生動：「彼は何も知らないかのような顔をしていた」（他一副什麼都不知道的樣子——其實他知道）。常和「まるで」一起用。和「ようだ」一樣，接動詞、形容詞時用「かのように」，接名詞時用「かのような」；名詞和「な」形容詞通常加「である」（「夢であるかのよう」）。"
+    },
+    "notes": {
+      "en": "It always describes something contrary to fact, so it is not for real inference: for 'it looks like rain' say 雨が降りそうだ, not 雨が降るかのようだ. Compared with N4 〜ような and 〜みたいな, it sounds more literary and is common in novels, essays and commentary; in conversation みたいに is more usual. Chinese 彷彿 or 好像…似的 fits well.",
+      "zhHant": "它描述的一定是與事實不符的情況，不能用於真正的推測：『好像要下雨了』要說「雨が降りそうだ」，不說「雨が降るかのようだ」。和N4的「〜ような」「〜みたいな」相比，聽起來較文學，常見於小說、隨筆和評論；日常對話多用「みたいに」。中文的『彷彿』『好像…似的』很貼切。"
+    },
+    "keys": ["かのよう"],
+    "examples": [
+      {
+        "ja": "彼は、まるで何も知らないかのような顔をしていた。",
+        "furigana": "{彼|かれ}は、まるで{何|なに}も{知|し}らないかのような{顔|かお}をしていた。",
+        "en": "He wore a look as if he knew nothing at all.",
+        "zhHant": "他一臉彷彿什麼都不知道的樣子。"
+      },
+      {
+        "ja": "まだ三月なのに、まるで夏が来たかのような暑さだった。",
+        "furigana": "まだ{三月|さんがつ}なのに、まるで{夏|なつ}が{来|き}たかのような{暑|あつ}さだった。",
+        "en": "It was only March, but it was as hot as if summer had already arrived.",
+        "zhHant": "明明才三月，卻熱得彷彿夏天已經來了。"
+      },
+      {
+        "ja": "あの子は、さっき泣いていたのが嘘であるかのように、元気に遊んでいる。",
+        "furigana": "あの{子|こ}は、さっき{泣|な}いていたのが{嘘|うそ}であるかのように、{元気|げんき}に{遊|あそ}んでいる。",
+        "en": "That child is playing happily, as if the crying a moment ago had never happened.",
+        "zhHant": "那孩子彷彿剛才哭的事是假的一樣，正開心地玩著。"
+      },
+      {
+        "ja": "部長は自分が考えたかのように話していましたが、あれは田中さんのアイデアですよね。",
+        "furigana": "{部長|ぶちょう}は{自分|じぶん}が{考|かんが}えたかのように{話|はな}していましたが、あれは{田中|たなか}さんのアイデアですよね。",
+        "en": "The manager talked as if he'd come up with it himself, but that was Tanaka's idea, wasn't it?",
+        "zhHant": "部長講得好像是他自己想出來的一樣，但那其實是田中的點子吧？"
+      }
+    ],
+    "similar": ["n4-g-108", "n4-g-046", "n4-g-047", "n3-g-109"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "事故の後も、彼は何もなかった（　）、いつもどおり働いていた。",
+        "furigana": "{事故|じこ}の{後|あと}も、{彼|かれ}は{何|なに}もなかった（　）、いつもどおり{働|はたら}いていた。",
+        "options": ["かのように", "かのような", "かのようだ", "かのようの"],
+        "answer": 0,
+        "en": "Even after the accident, he went on working as usual, as if nothing had happened.",
+        "zhHant": "即使發生了事故，他也像什麼事都沒發生似的，照常工作。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼はその話を初めて（　）かのように驚いてみせた。",
+        "furigana": "{彼|かれ}はその{話|はなし}を{初|はじ}めて（　）かのように{驚|おどろ}いてみせた。",
+        "options": ["{聞|き}いて", "{聞|き}き", "{聞|き}いた", "{聞|き}け"],
+        "answer": 2,
+        "en": "He made a show of being surprised, as if he were hearing the story for the first time.",
+        "zhHant": "他裝出一副彷彿第一次聽到這件事的樣子，表現得很驚訝。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{隣|となり}の{部屋|へや}は、",
+        "pieces": ["{誰|だれ}も", "{住|す}んで", "いないかの", "ように"],
+        "suffix": "{静|しず}かだった。",
+        "en": "The room next door was so quiet it was as if no one lived there.",
+        "zhHant": "隔壁房間安靜得彷彿沒有人住似的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-126",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜において／〜における",
+    "formation": "N + において（は／も）／N + における + N",
+    "meaning": {
+      "en": "in; at; in the field of (formal)",
+      "zhHant": "在…；於…；在…方面（正式）"
+    },
+    "explanation": {
+      "en": "において is a formal way of saying で for the place, time, field or situation in which something happens: 式は本社のホールにおいて行われる ('The ceremony will be held in the head office hall'), 医療の分野において ('in the medical field'). To describe a noun, use における: 現代社会における問題 ('problems in modern society'). It is used in official documents, news, academic writing and speeches.",
+      "zhHant": "「において」是「で」的正式說法，表示事情發生的場所、時間、領域或情況：「式は本社のホールにおいて行われる」（典禮將在總公司的大廳舉行）、「医療の分野において」（在醫療領域）。要修飾名詞時用「における」：「現代社会における問題」（現代社會中的問題）。用於公文、新聞、學術文章和演講。"
+    },
+    "notes": {
+      "en": "It is far too stiff for everyday talk (✗ 家においてご飯を食べる → 家で). It replaces the で of where an event takes place, not the に of where something exists (✗ 机の上においてペンがある). Don't confuse it with について ('about'): 教育について is 'about education', 教育において 'in education'. にて is even more limited to notices, but it can also show a means.",
+      "zhHant": "日常對話用起來太生硬了（✗「家においてご飯を食べる」→「家で」）。它取代的是表示活動場所的「で」，而不是表示存在位置的「に」（✗「机の上においてペンがある」）。不要和「について」（關於）搞混：「教育について」是『關於教育』，「教育において」是『在教育方面』。「にて」更侷限於公告等場合，但還能表示手段。"
+    },
+    "keys": ["において", "における"],
+    "examples": [
+      {
+        "ja": "入社式は、本社ビル三階のホールにおいて行われます。",
+        "furigana": "{入社式|にゅうしゃしき}は、{本社|ほんしゃ}ビル{三階|さんがい}のホールにおいて{行|おこな}われます。",
+        "en": "The welcome ceremony for new employees will be held in the hall on the third floor of the head office building.",
+        "zhHant": "新進員工的歡迎典禮將在總公司大樓三樓的大廳舉行。"
+      },
+      {
+        "ja": "この研究は、医療の分野において高く評価されている。",
+        "furigana": "この{研究|けんきゅう}は、{医療|いりょう}の{分野|ぶんや}において{高|たか}く{評価|ひょうか}されている。",
+        "en": "This research is highly regarded in the medical field.",
+        "zhHant": "這項研究在醫療領域獲得很高的評價。"
+      },
+      {
+        "ja": "現代社会における若い人たちの役割について考えてみたい。",
+        "furigana": "{現代|げんだい}{社会|しゃかい}における{若|わか}い{人|ひと}たちの{役割|やくわり}について{考|かんが}えてみたい。",
+        "en": "I'd like to think about the role of young people in modern society.",
+        "zhHant": "我想思考一下年輕人在現代社會中的角色。"
+      },
+      {
+        "ja": "仕事において、あなたが一番大切にしていることは何ですか。",
+        "furigana": "{仕事|しごと}において、あなたが{一番|いちばん}{大切|たいせつ}にしていることは{何|なん}ですか。",
+        "en": "What do you value most in your work?",
+        "zhHant": "在工作上，你最重視的是什麼？"
+      }
+    ],
+    "similar": ["n2-g-127", "n5-g-018", "n3-g-043", "n2-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "国際会議は、来月京都の国際会館（　）開かれる予定です。",
+        "furigana": "{国際|こくさい}{会議|かいぎ}は、{来月|らいげつ}{京都|きょうと}の{国際|こくさい}{会館|かいかん}（　）{開|ひら}かれる{予定|よてい}です。",
+        "options": ["について", "に{対|たい}して", "にとって", "において"],
+        "answer": 3,
+        "en": "The international conference is scheduled to be held at the international conference hall in Kyoto next month.",
+        "zhHant": "國際會議預定下個月在京都的國際會館舉行。"
+      },
+      {
+        "kind": "form",
+        "ja": "国際化が進む現代（　）、外国語を学ぶ意味はますます大きくなっている。",
+        "furigana": "{国際化|こくさいか}が{進|すす}む{現代|げんだい}（　）、{外国語|がいこくご}を{学|まな}ぶ{意味|いみ}はますます{大|おお}きくなっている。",
+        "options": ["をめぐって", "にかけては", "において", "によって"],
+        "answer": 2,
+        "en": "In today's increasingly globalised world, learning foreign languages means more and more.",
+        "zhHant": "在國際化不斷發展的現代，學習外語的意義越來越重大。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{教育|きょういく}に",
+        "pieces": ["おいて", "{最|もっと}も", "{大切|たいせつ}な", "ことは"],
+        "suffix": "{何|なん}でしょうか。",
+        "en": "What is the most important thing in education?",
+        "zhHant": "在教育上，最重要的是什麼呢？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-127",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜にて",
+    "formation": "N + にて",
+    "meaning": {
+      "en": "at; in; by; with (formal, in notices and letters)",
+      "zhHant": "在…；以…；於…（書面、公告）"
+    },
+    "explanation": {
+      "en": "にて is a written, very formal version of で, found in notices, announcements and business letters. It marks a place (受付は一階にて行っております), a means (結果はメールにてお知らせします, 'We will inform you of the results by email') or the point at which something ends: これにて本日の会議を終わります ('With this, today's meeting is closed').",
+      "zhHant": "「にて」是「で」的書面語，非常正式，常見於公告、廣播和商業書信。可以表示場所（「受付は一階にて行っております」）、手段（「結果はメールにてお知らせします」：結果將以電子郵件通知）或結束的時間點：「これにて本日の会議を終わります」（今天的會議到此結束）。"
+    },
+    "notes": {
+      "en": "You will see it on signs and websites and hear it in announcements, but never use it in casual speech. Unlike において, which is only for where or when something happens, にて can also show a means (電話にて, 書面にて). Don't confuse it with につき, which gives a reason or means 'per'. Chinese 於… or 以… in formal notices is a close match.",
+      "zhHant": "在告示、網站上常會看到，廣播中也常聽到，但日常對話絕對不用。「において」只能表示事情發生的場所或時間，「にて」還能表示手段（「電話にて」「書面にて」）。不要和「につき」搞混，那是表示理由或『每…』。中文公告裡的『於…』『以…』很接近。"
+    },
+    "keys": ["にて"],
+    "examples": [
+      {
+        "ja": "結果は、後日メールにてお知らせいたします。",
+        "furigana": "{結果|けっか}は、{後日|ごじつ}メールにてお{知|し}らせいたします。",
+        "en": "We will notify you of the results by email at a later date.",
+        "zhHant": "結果將於日後以電子郵件通知您。"
+      },
+      {
+        "ja": "これにて、本日の説明会を終了いたします。",
+        "furigana": "これにて、{本日|ほんじつ}の{説明会|せつめいかい}を{終了|しゅうりょう}いたします。",
+        "en": "This concludes today's information session.",
+        "zhHant": "今天的說明會到此結束。"
+      },
+      {
+        "ja": "受付は、一階の正面入口にて行っております。",
+        "furigana": "{受付|うけつけ}は、{一階|いっかい}の{正面|しょうめん}{入口|いりぐち}にて{行|おこな}っております。",
+        "en": "Reception is at the main entrance on the first floor.",
+        "zhHant": "報到處設在一樓正門入口。"
+      },
+      {
+        "ja": "詳しい内容については、当社のホームページにてご確認ください。",
+        "furigana": "{詳|くわ}しい{内容|ないよう}については、{当社|とうしゃ}のホームページにてご{確認|かくにん}ください。",
+        "en": "For details, please check our company website.",
+        "zhHant": "詳細內容請至本公司官網確認。"
+      }
+    ],
+    "similar": ["n2-g-126", "n2-g-073", "n5-g-018", "n5-g-019"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "お問い合わせは、メールまたはお電話（　）お願いいたします。",
+        "furigana": "お{問|と}い{合|あ}わせは、メールまたはお{電話|でんわ}（　）お{願|ねが}いいたします。",
+        "options": ["について", "にとって", "にて", "につき"],
+        "answer": 2,
+        "en": "Please send any inquiries by email or telephone.",
+        "zhHant": "如有疑問，請以電子郵件或電話洽詢。"
+      },
+      {
+        "kind": "form",
+        "ja": "お忘れ物は、駅の事務室（　）お預かりしております。",
+        "furigana": "お{忘|わす}れ{物|もの}は、{駅|えき}の{事務室|じむしつ}（　）お{預|あず}かりしております。",
+        "options": ["に{対|たい}して", "にて", "にとって", "に{関|かん}して"],
+        "answer": 1,
+        "en": "Lost items are being kept at the station office.",
+        "zhHant": "遺失物品由車站辦公室代為保管。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{結果|けっか}は、{後日|ごじつ}",
+        "pieces": ["{当社|とうしゃ}の", "ホームページ", "にて", "お{知|し}らせ"],
+        "suffix": "いたします。",
+        "en": "We will announce the results on our website at a later date.",
+        "zhHant": "結果將於日後在本公司官網公布。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-128",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜につき",
+    "formation": "N + につき",
+    "meaning": {
+      "en": "due to; because of (notices); per",
+      "zhHant": "因…（公告）；每…"
+    },
+    "explanation": {
+      "en": "につき has two uses. In notices and formal announcements it gives the reason for a situation, often after a noun ending in 中: 工事中につき、通行止め ('Road closed due to construction'), 本日は定休日につき、お休みです ('Closed today: regular holiday'). It also means 'per': 一人につき三枚まで ('up to three per person'), 一時間につき三百円 ('300 yen per hour').",
+      "zhHant": "「につき」有兩種用法。在告示、正式通知中表示理由，常接在以「中」結尾的名詞後面：「工事中につき、通行止め」（施工中，禁止通行）、「本日は定休日につき、お休みです」（本日公休）。另一種是『每…』：「一人につき三枚まで」（每人限三張）、「一時間につき三百円」（每小時三百日圓）。"
+    },
+    "notes": {
+      "en": "The 'reason' use is the language of signs, notices and formal letters, not conversation (in speech, say 工事中だから). Don't confuse it with について ('about'): 料金について is 'about the fee', 一時間につき 'per hour'. The 'per' use is also heard in speech, and あたり is a close alternative (一人あたり). Chinese notices say 因… or 施工中 for the first use and 每… for the second.",
+      "zhHant": "表示理由的用法是告示、公告和正式書信的語言，不用於對話（口語說「工事中だから」）。不要和「について」（關於）搞混：「料金について」是『關於費用』，「一時間につき」是『每小時』。『每…』的用法在口語中也聽得到，「あたり」（「一人あたり」）意思相近。中文告示第一種用法寫『因…』『施工中』，第二種用法則是『每…』。"
+    },
+    "keys": ["につき"],
+    "examples": [
+      {
+        "ja": "工事中につき、この先は通行できません。",
+        "furigana": "{工事中|こうじちゅう}につき、この{先|さき}は{通行|つうこう}できません。",
+        "en": "Road closed ahead due to construction.",
+        "zhHant": "前方施工中，禁止通行。"
+      },
+      {
+        "ja": "本日は定休日につき、お休みさせていただきます。",
+        "furigana": "{本日|ほんじつ}は{定休日|ていきゅうび}につき、お{休|やす}みさせていただきます。",
+        "en": "We are closed today, as it is our regular holiday.",
+        "zhHant": "本日為公休日，暫停營業。"
+      },
+      {
+        "ja": "駐車料金は、一時間につき三百円です。",
+        "furigana": "{駐車|ちゅうしゃ}{料金|りょうきん}は、{一時間|いちじかん}につき{三百円|さんびゃくえん}です。",
+        "en": "Parking costs 300 yen per hour.",
+        "zhHant": "停車費每小時三百日圓。"
+      },
+      {
+        "ja": "こちらの商品は、お一人様につき二個までとさせていただきます。",
+        "furigana": "こちらの{商品|しょうひん}は、お{一人|ひとり}{様|さま}につき{二個|にこ}までとさせていただきます。",
+        "en": "This item is limited to two per customer.",
+        "zhHant": "此商品每人限購兩個。"
+      }
+    ],
+    "similar": ["n4-g-078", "n3-g-022", "n2-g-127", "n4-g-089"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "店内工事中（　）、しばらくの間休業いたします。",
+        "furigana": "{店内|てんない}{工事中|こうじちゅう}（　）、しばらくの{間|あいだ}{休業|きゅうぎょう}いたします。",
+        "options": ["にとって", "につき", "について", "に{対|たい}して"],
+        "answer": 1,
+        "en": "We will be closed for a while due to work in the store.",
+        "zhHant": "因店內施工，將暫停營業一段時間。"
+      },
+      {
+        "kind": "form",
+        "ja": "参加費は、一人（　）千円です。",
+        "furigana": "{参加費|さんかひ}は、{一人|ひとり}（　）{千円|せんえん}です。",
+        "options": ["によって", "にとって", "について", "につき"],
+        "answer": 3,
+        "en": "The participation fee is 1,000 yen per person.",
+        "zhHant": "參加費每人一千日圓。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{本日|ほんじつ}の{花火|はなび}{大会|たいかい}は、",
+        "pieces": ["{台風|たいふう}", "{接近|せっきん}", "につき", "{中止|ちゅうし}"],
+        "suffix": "といたします。",
+        "en": "Today's fireworks display is cancelled due to the approaching typhoon.",
+        "zhHant": "今天的煙火大會因颱風接近而取消。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-129",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜に至るまで",
+    "formation": "N + に至るまで（〜から〜に至るまで）",
+    "meaning": {
+      "en": "(all the way) down to; even; from … right through to …",
+      "zhHant": "（從…）到…（為止）；甚至連…都"
+    },
+    "explanation": {
+      "en": "に至るまで (至る = 'reach') stresses that a range reaches all the way to an extreme or unexpected point. It is usually paired with から: 食料品から家具に至るまで ('everything from groceries to furniture'), 子どもからお年寄りに至るまで ('from children to the elderly'). With a time word it means 'up to (now)': 今日に至るまで ('to this day'). It is formal and mostly written.",
+      "zhHant": "「に至るまで」（「至る」是『到達』）強調範圍一直延伸到極端或意想不到的地方，通常和「から」搭配：「食料品から家具に至るまで」（從食品到家具都…）、「子どもからお年寄りに至るまで」（從小孩到老人）。接時間詞時表示『直到（現在）』：「今日に至るまで」（直到今天）。語氣正式，多用於書面。"
+    },
+    "notes": {
+      "en": "Plain まで just marks an end point; に至るまで adds 'even that far', so the last item should be the surprising or extreme one (言葉遣いに至るまで注意された, 'even my choice of words was corrected'). Compare N2 〜にわたって, which says something spreads over a whole period or area, and 〜をはじめ, which names a leading example. Chinese 大到…小到… or 從…到…都… is a good match.",
+      "zhHant": "單純的「まで」只標示終點；「に至るまで」帶有『連這個都…』的意思，所以最後一項應該是令人意外或極端的事物（「言葉遣いに至るまで注意された」：連措辭都被糾正）。請和N2的「〜にわたって」比較，那是表示遍及某段時間或範圍；「〜をはじめ」則是舉出代表性的例子。中文的『大到…小到…』或『從…到…都…』很貼切。"
+    },
+    "keys": ["に至るまで"],
+    "examples": [
+      {
+        "ja": "この店では、食料品から家具に至るまで、生活に必要な物は何でも手に入る。",
+        "furigana": "この{店|みせ}では、{食料品|しょくりょうひん}から{家具|かぐ}に{至|いた}るまで、{生活|せいかつ}に{必要|ひつよう}な{物|もの}は{何|なん}でも{手|て}に{入|はい}る。",
+        "en": "At this store you can get anything you need for daily life, from groceries right through to furniture.",
+        "zhHant": "在這家店，從食品到家具，生活上需要的東西應有盡有。"
+      },
+      {
+        "ja": "新しい上司は、書類の書き方から言葉遣いに至るまで、細かく注意する。",
+        "furigana": "{新|あたら}しい{上司|じょうし}は、{書類|しょるい}の{書|か}き{方|かた}から{言葉遣|ことばづか}いに{至|いた}るまで、{細|こま}かく{注意|ちゅうい}する。",
+        "en": "My new boss corrects every little thing, from how I write documents down to the way I speak.",
+        "zhHant": "新上司從文件的寫法到說話的措辭，什麼都要細細挑剔。"
+      },
+      {
+        "ja": "この祭りは、子どもからお年寄りに至るまで、町中の人々に愛されている。",
+        "furigana": "この{祭|まつ}りは、{子|こ}どもからお{年寄|としよ}りに{至|いた}るまで、{町中|まちじゅう}の{人々|ひとびと}に{愛|あい}されている。",
+        "en": "This festival is loved by everyone in town, from children to the elderly.",
+        "zhHant": "這個祭典從小孩到老人，深受全鎮居民的喜愛。"
+      },
+      {
+        "ja": "事故の本当の原因は、現在に至るまで分かっていない。",
+        "furigana": "{事故|じこ}の{本当|ほんとう}の{原因|げんいん}は、{現在|げんざい}に{至|いた}るまで{分|わ}かっていない。",
+        "en": "The true cause of the accident is still unknown to this day.",
+        "zhHant": "事故的真正原因直到現在仍然不明。"
+      }
+    ],
+    "similar": ["n2-g-015", "n2-g-016", "n5-g-021", "n2-g-028"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "その作家は、小説から料理の本（　）、さまざまな本を書いている。",
+        "furigana": "その{作家|さっか}は、{小説|しょうせつ}から{料理|りょうり}の{本|ほん}（　）、さまざまな{本|ほん}を{書|か}いている。",
+        "options": ["に{至|いた}るまで", "に{限|かぎ}って", "に{際|さい}して", "に{先立|さきだ}って"],
+        "answer": 0,
+        "en": "That writer has written all kinds of books, from novels right through to cookbooks.",
+        "zhHant": "那位作家從小說到食譜，寫過各式各樣的書。"
+      },
+      {
+        "kind": "form",
+        "ja": "その事件の犯人は、今日に（　）まで見つかっていない。",
+        "furigana": "その{事件|じけん}の{犯人|はんにん}は、{今日|こんにち}に（　）まで{見|み}つかっていない。",
+        "options": ["{至|いた}り", "{至|いた}って", "{至|いた}る", "{至|いた}った"],
+        "answer": 2,
+        "en": "The culprit in that case has not been found to this day.",
+        "zhHant": "那起案件的犯人至今仍未落網。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{学校|がっこう}では、{服装|ふくそう}から",
+        "pieces": ["{髪|かみ}の", "{長|なが}さ", "に", "{至|いた}るまで"],
+        "suffix": "{細|こま}かく{決|き}められている。",
+        "en": "At this school, everything from clothing down to hair length is laid down in detail.",
+        "zhHant": "這所學校從服裝到頭髮長度，都有詳細的規定。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-130",
+    "level": "N2",
+    "lesson": 17,
+    "pattern": "〜ものとする",
+    "formation": "V辞書形／Vない形／Vた形 + ものとする",
+    "meaning": {
+      "en": "shall; is to be; shall be treated as (rules, contracts)",
+      "zhHant": "應…；須…；視為…（規章、合約）"
+    },
+    "explanation": {
+      "en": "ものとする is the wording of rules, regulations and contracts. After the dictionary or ない-form it lays down what shall (not) be done: 会費は毎月末日までに支払うものとする ('Membership fees shall be paid by the last day of each month'). After the た-form it states how a case will be treated: 期限までに連絡がない場合は、欠席したものとする ('Anyone who has not contacted us by the deadline will be treated as absent'). Notices to the public use the polite ものとします.",
+      "zhHant": "「ものとする」是規則、章程和合約的用語。接辭書形或「ない」形，規定應該（不）做的事：「会費は毎月末日までに支払うものとする」（會費應於每月最後一天前繳納）。接「た」形則規定某種情況如何處理：「期限までに連絡がない場合は、欠席したものとする」（期限前未聯絡者，視為缺席）。對一般大眾的通知用禮貌的「ものとします」。"
+    },
+    "notes": {
+      "en": "This is legal and administrative language; never use it in conversation. N3 〜ことになっている describes an existing rule from the outside ('the rule is that …'), whereas ものとする is the text of the rule itself. Don't confuse it with the N3 ものだ of 'that's how one should behave', which is a general moral statement. In Chinese contracts it corresponds to 應, 須 or 視為.",
+      "zhHant": "這是法律、行政上的用語，對話中絕對不用。N3的「〜ことになっている」是從外部描述既有的規定（『規定是…』），「ものとする」則是規定條文本身的寫法。不要和N3表示『理應如此』的「ものだ」搞混，那是一般性的道理。在中文合約裡相當於『應』『須』『視為』。"
+    },
+    "keys": ["ものと(する|します|し)"],
+    "examples": [
+      {
+        "ja": "会費は、毎月末日までに支払うものとする。",
+        "furigana": "{会費|かいひ}は、{毎月|まいつき}{末日|まつじつ}までに{支払|しはら}うものとする。",
+        "en": "Membership fees shall be paid by the last day of each month.",
+        "zhHant": "會費應於每月最後一天前繳納。"
+      },
+      {
+        "ja": "参加者は、集合時間までに受付を済ませるものとします。",
+        "furigana": "{参加者|さんかしゃ}は、{集合|しゅうごう}{時間|じかん}までに{受付|うけつけ}を{済|す}ませるものとします。",
+        "en": "Participants are to complete registration by the meeting time.",
+        "zhHant": "參加者須於集合時間前完成報到。"
+      },
+      {
+        "ja": "会員は、住所を変更した場合、すぐに事務局に届け出るものとする。",
+        "furigana": "{会員|かいいん}は、{住所|じゅうしょ}を{変更|へんこう}した{場合|ばあい}、すぐに{事務局|じむきょく}に{届|とど}け{出|で}るものとする。",
+        "en": "Members who change their address shall notify the office promptly.",
+        "zhHant": "會員變更地址時，應立即向事務局申報。"
+      },
+      {
+        "ja": "図書館で借りた本は、二週間以内に返すものとする。",
+        "furigana": "{図書館|としょかん}で{借|か}りた{本|ほん}は、{二週間|にしゅうかん}{以内|いない}に{返|かえ}すものとする。",
+        "en": "Books borrowed from the library shall be returned within two weeks.",
+        "zhHant": "向圖書館借閱的書籍，應於兩週內歸還。"
+      }
+    ],
+    "similar": ["n3-g-071", "n3-g-074", "n2-g-123", "n3-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "本規則は、四月一日から（　）ものとする。",
+        "furigana": "{本|ほん}{規則|きそく}は、{四月|しがつ}{一日|ついたち}から（　）ものとする。",
+        "options": ["{適用|てきよう}しよう", "{適用|てきよう}し", "{適用|てきよう}して", "{適用|てきよう}する"],
+        "answer": 3,
+        "en": "These rules shall apply from April 1.",
+        "zhHant": "本規則自四月一日起適用。"
+      },
+      {
+        "kind": "form",
+        "ja": "会議室を使用した者は、使用後に机と椅子を元の位置に（　）。",
+        "furigana": "{会議室|かいぎしつ}を{使用|しよう}した{者|もの}は、{使用|しよう}{後|ご}に{机|つくえ}と{椅子|いす}を{元|もと}の{位置|いち}に（　）。",
+        "options": ["{戻|もど}すものか", "{戻|もど}すものとする", "{戻|もど}すものなら", "{戻|もど}すものの"],
+        "answer": 1,
+        "en": "Anyone who uses the meeting room shall return the desks and chairs to their original positions afterward.",
+        "zhHant": "使用會議室者，使用後應將桌椅歸回原位。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{期限|きげん}までに{連絡|れんらく}がない{場合|ばあい}は、",
+        "pieces": ["{欠席|けっせき}", "した", "もの", "と"],
+        "suffix": "する。",
+        "en": "If no contact is received by the deadline, the person shall be treated as absent.",
+        "zhHant": "期限前未聯絡者，視為缺席。"
+      }
+    ]
+  }
+]

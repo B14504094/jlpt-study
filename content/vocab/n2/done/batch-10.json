@@ -1,0 +1,822 @@
+[
+  {
+    "id": "n2-v-0541",
+    "zh": ["顯微鏡"],
+    "ex": {
+      "ja": "顕微鏡で見ると、水の中に小さな生き物がたくさんいます。",
+      "furigana": "{顕微鏡|けんびきょう}で{見|み}ると、{水|みず}の{中|なか}に{小|ちい}さな{生|い}き{物|もの}がたくさんいます。",
+      "target": "顕微鏡",
+      "en": "Under a microscope, you can see lots of tiny creatures in the water.",
+      "zh": "用顯微鏡一看，就會發現水裡有許多微小的生物。"
+    },
+    "tags": ["school", "technology"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0542",
+    "zh": ["拚命", "竭盡全力"],
+    "ex": {
+      "ja": "選手たちは、ゴールまで懸命に走り続けました。",
+      "furigana": "{選手|せんしゅ}たちは、ゴールまで{懸命|けんめい}に{走|はし}り{続|つづ}けました。",
+      "target": "懸命に",
+      "en": "The runners kept running with all their might until they reached the finish.",
+      "zh": "選手們拚盡全力，一路跑到了終點。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Mostly used as 懸命に (with all one's might), a slightly formal word common in news; in conversation 一生懸命 is more usual."
+  },
+  {
+    "id": "n2-v-0543",
+    "zh": ["原理", "基本原則"],
+    "ex": {
+      "ja": "飛行機が空を飛ぶ原理を、子どもにもわかるように説明しました。",
+      "furigana": "{飛行機|ひこうき}が{空|そら}を{飛|と}ぶ{原理|げんり}を、{子|こ}どもにもわかるように{説明|せつめい}しました。",
+      "target": "原理",
+      "en": "I explained the principle of how airplanes fly in a way even children could understand.",
+      "zh": "我用連小孩都聽得懂的方式，說明了飛機在空中飛行的原理。"
+    },
+    "tags": ["abstract", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0544",
+    "zh": ["原料"],
+    "ex": {
+      "ja": "日本酒の主な原料は、米と水です。",
+      "furigana": "{日本酒|にほんしゅ}の{主|おも}な{原料|げんりょう}は、{米|こめ}と{水|みず}です。",
+      "target": "原料",
+      "en": "The main raw materials of sake are rice and water.",
+      "zh": "日本酒的主要原料是米和水。"
+    },
+    "tags": ["work", "food"],
+    "freq": 2,
+    "note": "原料 is a raw material that is changed into something else (rice → sake, oil → plastic); 材料 keeps its shape in the product (wood for a desk, ingredients for a dish)."
+  },
+  {
+    "id": "n2-v-0545",
+    "zh": ["（接頭）小…", "稍微、少許"],
+    "ex": {
+      "ja": "図書館なので、小声で話してください。",
+      "furigana": "{図書館|としょかん}なので、{小声|こごえ}で{話|はな}してください。",
+      "target": "小",
+      "en": "We're in a library, so please speak in a low voice.",
+      "zh": "這裡是圖書館，請小聲說話。"
+    },
+    "tags": ["basic", "describing"],
+    "freq": 2,
+    "note": "Read こ before native words: 小声, 小雨, 小皿, 小銭. With Sino-Japanese words it is usually しょう (小規模). It can also mean \"a little, about\": 小一時間 (nearly an hour)."
+  },
+  {
+    "id": "n2-v-0546",
+    "zh": ["路線、跑道", "課程", "套餐"],
+    "ex": {
+      "ja": "週末は、初心者向けのハイキングコースを歩きました。",
+      "furigana": "{週末|しゅうまつ}は、{初心者|しょしんしゃ}{向|む}けのハイキングコースを{歩|ある}きました。",
+      "target": "コース",
+      "en": "On the weekend, I walked a hiking trail for beginners.",
+      "zh": "週末我走了一條適合新手的健行路線。"
+    },
+    "tags": ["hobbies", "travel"],
+    "freq": 1,
+    "note": "Also a course of study (初級コース) and a set meal served in courses (コース料理)."
+  },
+  {
+    "id": "n2-v-0547",
+    "zh": ["合唱", "合唱團"],
+    "ex": {
+      "ja": "母は毎週、地域のコーラスグループで歌っています。",
+      "furigana": "{母|はは}は{毎週|まいしゅう}、{地域|ちいき}のコーラスグループで{歌|うた}っています。",
+      "target": "コーラス",
+      "en": "My mother sings in a local choir every week.",
+      "zh": "我媽媽每週都在社區的合唱團唱歌。"
+    },
+    "tags": ["hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0548",
+    "zh": ["懷念", "思念", "眷戀"],
+    "ex": {
+      "ja": "一人暮らしを始めてから、母の料理が恋しくなりました。",
+      "furigana": "{一人|ひとり}{暮|ぐ}らしを{始|はじ}めてから、{母|はは}の{料理|りょうり}が{恋|こい}しくなりました。",
+      "target": "恋しく",
+      "en": "Since I started living on my own, I've come to miss my mother's cooking.",
+      "zh": "開始一個人住之後，我開始懷念媽媽做的菜。"
+    },
+    "tags": ["feelings"],
+    "freq": 2,
+    "note": "Not only romantic: it is used for missing a place, food or season (ふるさとが恋しい, 寒い日はこたつが恋しい). The thing missed takes が."
+  },
+  {
+    "id": "n2-v-0549",
+    "zh": ["（接頭）高…", "程度高的"],
+    "ex": {
+      "ja": "高カロリーな食べ物ばかり食べていると、体に悪いですよ。",
+      "furigana": "{高|こう}カロリーな{食|た}べ{物|もの}ばかり{食|た}べていると、{体|からだ}に{悪|わる}いですよ。",
+      "target": "高",
+      "en": "If you eat nothing but high-calorie food, it's bad for your health.",
+      "zh": "老是吃高熱量的食物，對身體不好喔。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Attached to nouns: 高性能 (high performance), 高収入 (high income), 高気圧 (high pressure). The opposite is 低〜 (低カロリー)."
+  },
+  {
+    "id": "n2-v-0550",
+    "zh": ["工廠作業員", "工人"],
+    "ex": {
+      "ja": "父は若いころ、自動車工場の工員として働いていました。",
+      "furigana": "{父|ちち}は{若|わか}いころ、{自動車|じどうしゃ}{工場|こうじょう}の{工員|こういん}として{働|はたら}いていました。",
+      "target": "工員",
+      "en": "When he was young, my father worked as a worker in a car factory.",
+      "zh": "我爸爸年輕時在汽車工廠當作業員。"
+    },
+    "tags": ["work", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0551",
+    "zh": ["強行", "硬來", "強勢"],
+    "ex": {
+      "ja": "店員に強引に勧められて、高いコートを買ってしまった。",
+      "furigana": "{店員|てんいん}に{強引|ごういん}に{勧|すす}められて、{高|たか}いコートを{買|か}ってしまった。",
+      "target": "強引に",
+      "en": "The salesclerk was so pushy that I ended up buying an expensive coat.",
+      "zh": "被店員硬是推銷，結果買了一件很貴的大衣。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "強引に = forcibly, without regard for others' wishes; 強引な人 is a pushy person."
+  },
+  {
+    "id": "n2-v-0552",
+    "zh": ["公害", "環境污染"],
+    "ex": {
+      "ja": "昔、この地域では工場の煙による公害が深刻でした。",
+      "furigana": "{昔|むかし}、この{地域|ちいき}では{工場|こうじょう}の{煙|けむり}による{公害|こうがい}が{深刻|しんこく}でした。",
+      "target": "公害",
+      "en": "In the past, pollution from factory smoke was a serious problem in this area.",
+      "zh": "以前這個地區因工廠排煙造成的公害非常嚴重。"
+    },
+    "tags": ["society", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0553",
+    "zh": ["高級", "上等"],
+    "ex": {
+      "ja": "記念日に、ちょっと高級なレストランで食事をしました。",
+      "furigana": "{記念日|きねんび}に、ちょっと{高級|こうきゅう}なレストランで{食事|しょくじ}をしました。",
+      "target": "高級な",
+      "en": "On our anniversary, we ate at a rather upscale restaurant.",
+      "zh": "紀念日那天，我們去了一家有點高級的餐廳吃飯。"
+    },
+    "tags": ["describing", "shopping"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0554",
+    "zh": ["公共"],
+    "ex": {
+      "ja": "公共の場では、周りの人に迷惑をかけないようにしましょう。",
+      "furigana": "{公共|こうきょう}の{場|ば}では、{周|まわ}りの{人|ひと}に{迷惑|めいわく}をかけないようにしましょう。",
+      "target": "公共",
+      "en": "In public places, let's try not to bother the people around us.",
+      "zh": "在公共場所，要注意別給周圍的人添麻煩。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0555",
+    "zh": ["工藝", "手工藝"],
+    "ex": {
+      "ja": "旅行先で、地元の伝統工芸のお皿を買いました。",
+      "furigana": "{旅行先|りょこうさき}で、{地元|じもと}の{伝統|でんとう}{工芸|こうげい}のお{皿|さら}を{買|か}いました。",
+      "target": "工芸",
+      "en": "On my trip, I bought a plate made with a traditional local craft.",
+      "zh": "我在旅行的地方買了當地傳統工藝的盤子。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0556",
+    "zh": ["孝順", "盡孝"],
+    "ex": {
+      "ja": "初めての給料で両親を温泉に連れて行き、親孝行ができました。",
+      "furigana": "{初|はじ}めての{給料|きゅうりょう}で{両親|りょうしん}を{温泉|おんせん}に{連|つ}れて{行|い}き、{親|おや}{孝行|こうこう}ができました。",
+      "target": "孝行",
+      "en": "With my first paycheck I took my parents to a hot spring, and finally did something nice for them.",
+      "zh": "我用第一份薪水帶爸媽去泡溫泉，總算盡了一點孝心。"
+    },
+    "tags": ["family"],
+    "freq": 2,
+    "note": "Usually in 親孝行 (being good to one's parents, 親孝行する); the opposite is 親不孝."
+  },
+  {
+    "id": "n2-v-0557",
+    "zh": ["交叉", "交錯"],
+    "ex": {
+      "ja": "この道は、少し先で線路と交差しています。",
+      "furigana": "この{道|みち}は、{少|すこ}し{先|さき}で{線路|せんろ}と{交差|こうさ}しています。",
+      "target": "交差して",
+      "en": "This road crosses the railway tracks a little farther ahead.",
+      "zh": "這條路在前面不遠處和鐵軌交叉。"
+    },
+    "tags": ["transport", "position"],
+    "freq": 2,
+    "note": "The place where roads cross is 交差点 (intersection)."
+  },
+  {
+    "id": "n2-v-0558",
+    "zh": ["講師", "講者"],
+    "ex": {
+      "ja": "来月のセミナーには、外部から講師を招く予定です。",
+      "furigana": "{来月|らいげつ}のセミナーには、{外部|がいぶ}から{講師|こうし}を{招|まね}く{予定|よてい}です。",
+      "target": "講師",
+      "en": "We plan to invite an outside speaker for next month's seminar.",
+      "zh": "下個月的研討會預計從外部邀請講師。"
+    },
+    "tags": ["school", "work"],
+    "freq": 2,
+    "note": "Anyone who teaches a class or gives a talk (料理教室の講師), and also a university lecturer below associate professor; 非常勤講師 is a part-time lecturer."
+  },
+  {
+    "id": "n2-v-0559",
+    "zh": ["工程", "施工"],
+    "ex": {
+      "ja": "駅前の道路は、来月まで工事中です。",
+      "furigana": "{駅前|えきまえ}の{道路|どうろ}は、{来月|らいげつ}まで{工事|こうじ}{中|ちゅう}です。",
+      "target": "工事",
+      "en": "The road in front of the station is under construction until next month.",
+      "zh": "車站前的道路施工到下個月。"
+    },
+    "tags": ["society", "transport"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0560",
+    "zh": ["正式、官方", "（數學）公式"],
+    "ex": {
+      "ja": "新製品の発売日は、会社の公式サイトで発表されます。",
+      "furigana": "{新製品|しんせいひん}の{発売日|はつばいび}は、{会社|かいしゃ}の{公式|こうしき}サイトで{発表|はっぴょう}されます。",
+      "target": "公式",
+      "en": "The release date of the new product will be announced on the company's official website.",
+      "zh": "新產品的上市日期會在公司的官方網站上公布。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1,
+    "note": "Besides a math formula, 公式 very often means \"official\": 公式サイト (official website), 公式発表 (official announcement), 公式戦 (official match). In Chinese this sense is usually 官方 or 正式."
+  },
+  {
+    "id": "n2-v-0561",
+    "zh": ["藉口", "託辭"],
+    "ex": {
+      "ja": "彼は体調が悪いことを口実に、飲み会を断った。",
+      "furigana": "{彼|かれ}は{体調|たいちょう}が{悪|わる}いことを{口実|こうじつ}に、{飲|の}み{会|かい}を{断|ことわ}った。",
+      "target": "口実",
+      "en": "He used feeling unwell as an excuse to turn down the drinking party.",
+      "zh": "他以身體不舒服為藉口，推掉了聚餐。"
+    },
+    "tags": ["communication"],
+    "freq": 2,
+    "note": "False friend: Chinese 口實 is something that gives others grounds to criticize you; Japanese 口実 is a pretext, a made-up reason (〜を口実にする). For an excuse after a mistake, 言い訳 is used."
+  },
+  {
+    "id": "n2-v-0562",
+    "zh": ["就這樣", "如此一來"],
+    "ex": {
+      "ja": "二人はその後も連絡を取り続け、こうして長い友情が始まった。",
+      "furigana": "{二人|ふたり}はその{後|ご}も{連絡|れんらく}を{取|と}り{続|つづ}け、こうして{長|なが}い{友情|ゆうじょう}が{始|はじ}まった。",
+      "target": "こうして",
+      "en": "The two kept in touch after that, and that is how a long friendship began.",
+      "zh": "兩人之後也一直保持聯絡，就這樣展開了一段長久的友誼。"
+    },
+    "tags": ["basic"],
+    "freq": 2,
+    "note": "Sums up what came before (\"and so, in this way\"); it can also simply mean \"doing it like this\" (こうして持つと楽です)."
+  },
+  {
+    "id": "n2-v-0563",
+    "zh": ["公眾", "大眾"],
+    "ex": {
+      "ja": "最近は、公衆電話を見かけることが少なくなった。",
+      "furigana": "{最近|さいきん}は、{公衆|こうしゅう}{電話|でんわ}を{見|み}かけることが{少|すく}なくなった。",
+      "target": "公衆",
+      "en": "These days you rarely see public phones anymore.",
+      "zh": "最近已經很少看到公共電話了。"
+    },
+    "tags": ["society"],
+    "freq": 2,
+    "note": "Mostly in compounds: 公衆電話 (public phone), 公衆トイレ (public restroom), 公衆の面前で (in front of everyone)."
+  },
+  {
+    "id": "n2-v-0564",
+    "zh": ["香水"],
+    "ex": {
+      "ja": "面接の日は、香水をつけすぎないように気をつけましょう。",
+      "furigana": "{面接|めんせつ}の{日|ひ}は、{香水|こうすい}をつけすぎないように{気|き}をつけましょう。",
+      "target": "香水",
+      "en": "On the day of an interview, be careful not to wear too much perfume.",
+      "zh": "面試當天，要注意別擦太多香水。"
+    },
+    "tags": ["clothing", "daily"],
+    "freq": 2,
+    "note": "You 香水をつける (wear/put on perfume)."
+  },
+  {
+    "id": "n2-v-0565",
+    "zh": ["功績", "功勞", "貢獻"],
+    "ex": {
+      "ja": "彼は医学の発展に大きな功績を残しました。",
+      "furigana": "{彼|かれ}は{医学|いがく}の{発展|はってん}に{大|おお}きな{功績|こうせき}を{残|のこ}しました。",
+      "target": "功績",
+      "en": "He made great contributions to the progress of medicine.",
+      "zh": "他對醫學的發展留下了偉大的功績。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0566",
+    "zh": ["光線"],
+    "ex": {
+      "ja": "夏の強い光線から目を守るために、サングラスをかけています。",
+      "furigana": "{夏|なつ}の{強|つよ}い{光線|こうせん}から{目|め}を{守|まも}るために、サングラスをかけています。",
+      "target": "光線",
+      "en": "I wear sunglasses to protect my eyes from the strong summer light.",
+      "zh": "為了保護眼睛不受夏天強烈光線傷害，我會戴太陽眼鏡。"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0567",
+    "zh": ["高層"],
+    "ex": {
+      "ja": "駅の周りには、高層マンションが次々に建っています。",
+      "furigana": "{駅|えき}の{周|まわ}りには、{高層|こうそう}マンションが{次々|つぎつぎ}に{建|た}っています。",
+      "target": "高層",
+      "en": "High-rise apartment buildings are going up one after another around the station.",
+      "zh": "車站周邊一棟接一棟地蓋起了高樓大廈。"
+    },
+    "tags": ["places"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0568",
+    "zh": ["構造", "結構"],
+    "ex": {
+      "ja": "この建物は、地震に強い構造になっています。",
+      "furigana": "この{建物|たてもの}は、{地震|じしん}に{強|つよ}い{構造|こうぞう}になっています。",
+      "target": "構造",
+      "en": "This building has a structure that can withstand earthquakes.",
+      "zh": "這棟建築採用了耐震的結構。"
+    },
+    "tags": ["abstract", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0569",
+    "zh": ["輪流", "輪替", "換班"],
+    "ex": {
+      "ja": "二人で交替で運転したので、長い旅もあまり疲れませんでした。",
+      "furigana": "{二人|ふたり}で{交替|こうたい}で{運転|うんてん}したので、{長|なが}い{旅|たび}もあまり{疲|つか}れませんでした。",
+      "target": "交替",
+      "en": "The two of us took turns driving, so even the long trip wasn't very tiring.",
+      "zh": "我們兩個人輪流開車，所以長途旅行也不太累。"
+    },
+    "tags": ["work"],
+    "freq": 2,
+    "note": "Same word as 交代. The spelling 交替 is preferred for regular turns and shifts (交替で, 三交替制); 交代 is the more general spelling."
+  },
+  {
+    "id": "n2-v-0570",
+    "zh": ["替換、換人", "輪流", "交接"],
+    "ex": {
+      "ja": "後半に入って、監督は選手を二人交代させました。",
+      "furigana": "{後半|こうはん}に{入|はい}って、{監督|かんとく}は{選手|せんしゅ}を{二人|ふたり}{交代|こうたい}させました。",
+      "target": "交代させました",
+      "en": "In the second half, the coach made two substitutions.",
+      "zh": "進入下半場後，教練換下了兩名選手。"
+    },
+    "tags": ["work", "hobbies"],
+    "freq": 1,
+    "note": "The usual spelling for substitutions and handovers: 選手交代, 世代交代 (generational change), 運転を交代する. 交替 is used for rotating shifts."
+  },
+  {
+    "id": "n2-v-0571",
+    "zh": ["耕地", "農地"],
+    "ex": {
+      "ja": "人口が減って、使われなくなった耕地が増えています。",
+      "furigana": "{人口|じんこう}が{減|へ}って、{使|つか}われなくなった{耕地|こうち}が{増|ふ}えています。",
+      "target": "耕地",
+      "en": "As the population shrinks, more and more farmland is going unused.",
+      "zh": "隨著人口減少，荒廢不用的耕地越來越多。"
+    },
+    "tags": ["nature", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0572",
+    "zh": ["交通工具", "大眾運輸"],
+    "ex": {
+      "ja": "当日は駐車場がありませんので、公共交通機関をご利用ください。",
+      "furigana": "{当日|とうじつ}は{駐車場|ちゅうしゃじょう}がありませんので、{公共|こうきょう}{交通|こうつう}{機関|きかん}をご{利用|りよう}ください。",
+      "target": "交通機関",
+      "en": "There is no parking on the day, so please use public transportation.",
+      "zh": "當天沒有停車場，請搭乘大眾運輸工具。"
+    },
+    "tags": ["transport"],
+    "freq": 1,
+    "note": "機関 here is not a government office (Chinese 機關): 交通機関 means trains, buses, planes and other means of transport. 公共交通機関 = public transportation."
+  },
+  {
+    "id": "n2-v-0573",
+    "zh": ["學校操場", "校園空地"],
+    "ex": {
+      "ja": "昼休みになると、子どもたちは校庭に出てサッカーをします。",
+      "furigana": "{昼休|ひるやす}みになると、{子|こ}どもたちは{校庭|こうてい}に{出|で}てサッカーをします。",
+      "target": "校庭",
+      "en": "At lunch break, the children go out into the schoolyard and play soccer.",
+      "zh": "一到午休，孩子們就跑到操場上踢足球。"
+    },
+    "tags": ["school"],
+    "freq": 2,
+    "note": "The school's outdoor grounds (often the playing field); it is narrower than Chinese 校園."
+  },
+  {
+    "id": "n2-v-0574",
+    "zh": ["肯定", "承認"],
+    "ex": {
+      "ja": "社長はその噂を肯定も否定もしなかった。",
+      "furigana": "{社長|しゃちょう}はその{噂|うわさ}を{肯定|こうてい}も{否定|ひてい}もしなかった。",
+      "target": "肯定",
+      "en": "The company president neither confirmed nor denied the rumor.",
+      "zh": "社長對那個傳聞既不肯定也不否認。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 2,
+    "note": "Only \"to affirm, say yes to\" (opposite 否定). Chinese 肯定 as an adverb (\"surely\") is not 肯定 in Japanese: use きっと or 必ず."
+  },
+  {
+    "id": "n2-v-0575",
+    "zh": ["高度", "（程度）高超、先進"],
+    "ex": {
+      "ja": "飛行機は現在、高度一万メートルを飛んでいます。",
+      "furigana": "{飛行機|ひこうき}は{現在|げんざい}、{高度|こうど}{一万|いちまん}メートルを{飛|と}んでいます。",
+      "target": "高度",
+      "en": "The plane is currently flying at an altitude of 10,000 meters.",
+      "zh": "飛機目前在一萬公尺的高度飛行。"
+    },
+    "tags": ["technology", "describing"],
+    "freq": 2,
+    "note": "As a な-adjective it means advanced or sophisticated: 高度な技術 (advanced technology), 高度な知識."
+  },
+  {
+    "id": "n2-v-0576",
+    "zh": ["高等", "高級"],
+    "ex": {
+      "ja": "高等教育を受ける人の割合は、年々増えています。",
+      "furigana": "{高等|こうとう}{教育|きょういく}を{受|う}ける{人|ひと}の{割合|わりあい}は、{年々|ねんねん}{増|ふ}えています。",
+      "target": "高等",
+      "en": "The proportion of people receiving higher education is increasing every year.",
+      "zh": "接受高等教育的人的比例逐年增加。"
+    },
+    "tags": ["school", "describing"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0577",
+    "zh": ["聯合", "共同（舉辦）"],
+    "ex": {
+      "ja": "今年の運動会は、近くの二つの小学校が合同で行います。",
+      "furigana": "{今年|ことし}の{運動会|うんどうかい}は、{近|ちか}くの{二|ふた}つの{小学校|しょうがっこう}が{合同|ごうどう}で{行|おこな}います。",
+      "target": "合同",
+      "en": "This year, two nearby elementary schools are holding their sports day together.",
+      "zh": "今年的運動會由附近兩所小學聯合舉辦。"
+    },
+    "tags": ["society", "school"],
+    "freq": 2,
+    "note": "False friend: Chinese 合同 is a contract (Japanese 契約). Japanese 合同 means joint or combined: 合同練習 (joint practice), 合同で行う."
+  },
+  {
+    "id": "n2-v-0578",
+    "zh": ["高中", "高級中學"],
+    "ex": {
+      "ja": "日本の高等学校は、普通三年間です。",
+      "furigana": "{日本|にほん}の{高等|こうとう}{学校|がっこう}は、{普通|ふつう}{三年間|さんねんかん}です。",
+      "target": "高等学校",
+      "en": "In Japan, high school usually lasts three years.",
+      "zh": "日本的高中一般是三年。"
+    },
+    "tags": ["school"],
+    "freq": 2,
+    "note": "The official full name; in everyday speech it is 高校."
+  },
+  {
+    "id": "n2-v-0579",
+    "zh": ["公布", "公開發表"],
+    "ex": {
+      "ja": "政府は、新しい調査の結果を来週公表する予定です。",
+      "furigana": "{政府|せいふ}は、{新|あたら}しい{調査|ちょうさ}の{結果|けっか}を{来週|らいしゅう}{公表|こうひょう}する{予定|よてい}です。",
+      "target": "公表する",
+      "en": "The government plans to make the results of the new survey public next week.",
+      "zh": "政府預計下週公布新調查的結果。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0580",
+    "zh": ["礦物"],
+    "ex": {
+      "ja": "この博物館には、世界中の珍しい鉱物が展示されています。",
+      "furigana": "この{博物館|はくぶつかん}には、{世界|せかい}{中|じゅう}の{珍|めずら}しい{鉱物|こうぶつ}が{展示|てんじ}されています。",
+      "target": "鉱物",
+      "en": "This museum displays rare minerals from all over the world.",
+      "zh": "這間博物館展示了來自世界各地的珍奇礦物。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0581",
+    "zh": ["公務", "公事"],
+    "ex": {
+      "ja": "市長は公務のため、今日のイベントには参加できません。",
+      "furigana": "{市長|しちょう}は{公務|こうむ}のため、{今日|きょう}のイベントには{参加|さんか}できません。",
+      "target": "公務",
+      "en": "The mayor cannot attend today's event because of official duties.",
+      "zh": "市長因公務在身，無法參加今天的活動。"
+    },
+    "tags": ["work", "society"],
+    "freq": 3,
+    "note": "A civil servant is 公務員."
+  },
+  {
+    "id": "n2-v-0582",
+    "zh": ["項目", "條目", "欄位"],
+    "ex": {
+      "ja": "申込書の必要な項目に、すべて記入してください。",
+      "furigana": "{申込書|もうしこみしょ}の{必要|ひつよう}な{項目|こうもく}に、すべて{記入|きにゅう}してください。",
+      "target": "項目",
+      "en": "Please fill in all the required fields on the application form.",
+      "zh": "請在申請書上所有必填的欄位填寫資料。"
+    },
+    "tags": ["work"],
+    "freq": 1,
+    "note": "An item in a list or form; a project is プロジェクト or 事業, not 項目."
+  },
+  {
+    "id": "n2-v-0583",
+    "zh": ["（秋天）樹葉轉紅", "紅葉"],
+    "ex": {
+      "ja": "十一月になると、山の木々が紅葉し始めます。",
+      "furigana": "{十一月|じゅういちがつ}になると、{山|やま}の{木々|きぎ}が{紅葉|こうよう}し{始|はじ}めます。",
+      "target": "紅葉し",
+      "en": "In November, the trees on the mountains start to turn red and yellow.",
+      "zh": "一到十一月，山上的樹木就開始轉紅。"
+    },
+    "tags": ["nature"],
+    "freq": 2,
+    "note": "Read こうよう for the autumn change of color (紅葉する) and for autumn leaves in general. The same characters read もみじ mean red autumn leaves or a maple tree."
+  },
+  {
+    "id": "n2-v-0584",
+    "zh": ["合理", "合乎邏輯"],
+    "ex": {
+      "ja": "無駄な会議を減らして、仕事を合理的に進めたい。",
+      "furigana": "{無駄|むだ}な{会議|かいぎ}を{減|へ}らして、{仕事|しごと}を{合理|ごうり}{的|てき}に{進|すす}めたい。",
+      "target": "合理",
+      "en": "I want to cut out pointless meetings and work more efficiently.",
+      "zh": "我想減少不必要的會議，讓工作更有效率地進行。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Almost always 合理的 (rational, efficient) or 合理化 (streamlining). 合理的 leans toward \"efficient, logical\"; for a reasonable price, Japanese says 手ごろな値段, not 合理的."
+  },
+  {
+    "id": "n2-v-0585",
+    "zh": ["交流", "（電）交流電"],
+    "ex": {
+      "ja": "市役所で、留学生と地域の人々の交流会が開かれました。",
+      "furigana": "{市役所|しやくしょ}で、{留学生|りゅうがくせい}と{地域|ちいき}の{人々|ひとびと}の{交流|こうりゅう}{会|かい}が{開|ひら}かれました。",
+      "target": "交流",
+      "en": "A get-together for international students and local residents was held at city hall.",
+      "zh": "市公所舉辦了一場留學生與當地居民的交流會。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0586",
+    "zh": ["匯流", "會合", "（車流）匯入"],
+    "ex": {
+      "ja": "仕事が終わり次第、駅前のお店でみんなと合流します。",
+      "furigana": "{仕事|しごと}が{終|お}わり{次第|しだい}、{駅前|えきまえ}のお{店|みせ}でみんなと{合流|ごうりゅう}します。",
+      "target": "合流します",
+      "en": "As soon as I finish work, I'll join everyone at the restaurant by the station.",
+      "zh": "我工作一結束，就去車站前的店跟大家會合。"
+    },
+    "tags": ["travel", "transport"],
+    "freq": 2,
+    "note": "Used for rivers flowing together, cars merging (合流地点), and people joining a group that is already there (後で合流する)."
+  },
+  {
+    "id": "n2-v-0587",
+    "zh": ["效力", "效果"],
+    "ex": {
+      "ja": "このクーポンは、期限を過ぎると効力を失います。",
+      "furigana": "このクーポンは、{期限|きげん}を{過|す}ぎると{効力|こうりょく}を{失|うしな}います。",
+      "target": "効力",
+      "en": "This coupon becomes invalid after the expiration date.",
+      "zh": "這張優惠券過了期限就會失效。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 3,
+    "note": "Often of rules and documents: 効力を持つ／失う (take effect / become void). For medicine 効果 or 効き目 is more common."
+  },
+  {
+    "id": "n2-v-0588",
+    "zh": ["燒焦", "烤焦"],
+    "ex": {
+      "ja": "電話に出ている間に、魚を焦がしてしまった。",
+      "furigana": "{電話|でんわ}に{出|で}ている{間|あいだ}に、{魚|さかな}を{焦|こ}がしてしまった。",
+      "target": "焦がして",
+      "en": "I burned the fish while I was on the phone.",
+      "zh": "我接電話的時候，把魚烤焦了。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 2,
+    "note": "Transitive: someone burns something (〜を焦がす). The intransitive partner is 焦げる."
+  },
+  {
+    "id": "n2-v-0589",
+    "zh": ["國王"],
+    "ex": {
+      "ja": "その国の国王が、来月日本を訪問します。",
+      "furigana": "その{国|くに}の{国王|こくおう}が、{来月|らいげつ}{日本|にほん}を{訪問|ほうもん}します。",
+      "target": "国王",
+      "en": "That country's king will visit Japan next month.",
+      "zh": "那個國家的國王下個月將訪問日本。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0590",
+    "zh": ["國立"],
+    "ex": {
+      "ja": "兄は国立大学の大学院で研究を続けています。",
+      "furigana": "{兄|あに}は{国立|こくりつ}{大学|だいがく}の{大学院|だいがくいん}で{研究|けんきゅう}を{続|つづ}けています。",
+      "target": "国立",
+      "en": "My older brother is continuing his research in graduate school at a national university.",
+      "zh": "我哥哥在國立大學的研究所繼續做研究。"
+    },
+    "tags": ["society", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0591",
+    "zh": ["辛苦了", "辛苦你了"],
+    "ex": {
+      "ja": "遅くまでご苦労様でした。気をつけて帰ってください。",
+      "furigana": "{遅|おそ}くまでご{苦労|くろう}{様|さま}でした。{気|き}をつけて{帰|かえ}ってください。",
+      "target": "ご苦労様",
+      "en": "Thanks for working so late. Get home safely.",
+      "zh": "忙到這麼晚辛苦了，回家路上小心。"
+    },
+    "tags": ["greetings", "work"],
+    "freq": 2,
+    "note": "Said by a superior to someone below them, or to people doing a service such as delivery staff. To a boss or a colleague, say お疲れ様です instead."
+  },
+  {
+    "id": "n2-v-0592",
+    "zh": ["燒焦", "烤焦"],
+    "ex": {
+      "ja": "火が強すぎて、ハンバーグの外側が焦げてしまった。",
+      "furigana": "{火|ひ}が{強|つよ}すぎて、ハンバーグの{外側|そとがわ}が{焦|こ}げてしまった。",
+      "target": "焦げて",
+      "en": "The heat was too high, so the outside of the hamburger steak got burned.",
+      "zh": "火開得太大，漢堡排的外層燒焦了。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 2,
+    "note": "Intransitive: the food burns (〜が焦げる). The transitive partner is 焦がす."
+  },
+  {
+    "id": "n2-v-0593",
+    "zh": ["凍僵", "冷得發抖"],
+    "ex": {
+      "ja": "外でバスを三十分も待って、凍えそうでした。",
+      "furigana": "{外|そと}でバスを{三十分|さんじゅっぷん}も{待|ま}って、{凍|こご}えそうでした。",
+      "target": "凍えそう",
+      "en": "I waited outside for the bus for thirty whole minutes and was nearly frozen.",
+      "zh": "我在外面等公車等了三十分鐘，差點凍僵。"
+    },
+    "tags": ["weather", "health"],
+    "freq": 2,
+    "note": "Used of people and their hands or bodies going numb with cold; for water or roads freezing, use 凍る."
+  },
+  {
+    "id": "n2-v-0594",
+    "zh": ["線索", "頭緒", "印象"],
+    "ex": {
+      "ja": "このかばんの持ち主に、心当たりはありませんか。",
+      "furigana": "このかばんの{持|も}ち{主|ぬし}に、{心|こころ}{当|あ}たりはありませんか。",
+      "target": "心当たり",
+      "en": "Do you have any idea whose bag this is?",
+      "zh": "你知道這個包包可能是誰的嗎？"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 2,
+    "note": "Usually 心当たりがある／ない: having (or not having) some idea who, where or why."
+  },
+  {
+    "id": "n2-v-0595",
+    "zh": ["懂得", "熟知", "理解"],
+    "ex": {
+      "ja": "彼女はベテランなので、客への対応の仕方をよく心得ている。",
+      "furigana": "{彼女|かのじょ}はベテランなので、{客|きゃく}への{対応|たいおう}の{仕方|しかた}をよく{心|こころ}{得|え}ている。",
+      "target": "心得ている",
+      "en": "She's a veteran, so she knows exactly how to deal with customers.",
+      "zh": "她是老手，非常懂得如何應對客人。"
+    },
+    "tags": ["work"],
+    "freq": 3,
+    "note": "Usually 心得ている (to know well, to know how). The noun 心得 means the knowledge or rules one should keep in mind (社会人の心得)."
+  },
+  {
+    "id": "n2-v-0596",
+    "zh": ["凳子", "座位", "長凳"],
+    "ex": {
+      "ja": "玄関に小さな腰掛けを置いて、靴を履くときに使っています。",
+      "furigana": "{玄関|げんかん}に{小|ちい}さな{腰|こし}{掛|か}けを{置|お}いて、{靴|くつ}を{履|は}くときに{使|つか}っています。",
+      "target": "腰掛け",
+      "en": "We keep a small stool in the entryway and use it when putting on our shoes.",
+      "zh": "我們在玄關放了一張小凳子，穿鞋時會用到。"
+    },
+    "tags": ["home"],
+    "freq": 3,
+    "note": "Also used figuratively for a job held only temporarily, with no plan to stay (腰掛けの仕事)."
+  },
+  {
+    "id": "n2-v-0597",
+    "zh": ["坐下", "坐（在椅子等上）"],
+    "ex": {
+      "ja": "疲れたので、駅のベンチに腰掛けて少し休んだ。",
+      "furigana": "{疲|つか}れたので、{駅|えき}のベンチに{腰|こし}{掛|か}けて{少|すこ}し{休|やす}んだ。",
+      "target": "腰掛けて",
+      "en": "I was tired, so I sat down on a bench at the station and rested for a bit.",
+      "zh": "我累了，就在車站的長椅上坐下來休息了一會兒。"
+    },
+    "tags": ["daily"],
+    "freq": 2,
+    "note": "Sitting on a chair, bench or edge (ベッドに腰掛ける), not on the floor; 座る covers both."
+  },
+  {
+    "id": "n2-v-0598",
+    "zh": ["五十音"],
+    "ex": {
+      "ja": "参加者の名前は、五十音順に並べてあります。",
+      "furigana": "{参加者|さんかしゃ}の{名前|なまえ}は、{五十音|ごじゅうおん}{順|じゅん}に{並|なら}べてあります。",
+      "target": "五十音",
+      "en": "The participants' names are listed in Japanese syllabary order.",
+      "zh": "參加者的名字是按照五十音順序排列的。"
+    },
+    "tags": ["communication", "culture"],
+    "freq": 2,
+    "note": "五十音順 (あいうえお order) is the Japanese equivalent of alphabetical order, used in dictionaries and name lists."
+  },
+  {
+    "id": "n2-v-0599",
+    "zh": ["做", "製作", "準備"],
+    "ex": {
+      "ja": "祖母は、孫たちのためにたくさんのおかずをこしらえてくれた。",
+      "furigana": "{祖母|そぼ}は、{孫|まご}たちのためにたくさんのおかずをこしらえてくれた。",
+      "target": "こしらえて",
+      "en": "My grandmother made lots of dishes for her grandchildren.",
+      "zh": "奶奶為孫子們做了好多道菜。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "A homely, slightly old-fashioned word for 作る. It can also mean to raise money (お金をこしらえる) or make up an excuse (言い訳をこしらえる)."
+  },
+  {
+    "id": "n2-v-0600",
+    "zh": ["擦", "揉", "摩擦"],
+    "ex": {
+      "ja": "目がかゆくても、手で擦らないほうがいいですよ。",
+      "furigana": "{目|め}がかゆくても、{手|て}で{擦|こす}らないほうがいいですよ。",
+      "target": "擦らない",
+      "en": "Even if your eyes itch, it's better not to rub them with your hands.",
+      "zh": "就算眼睛癢，也最好不要用手揉喔。"
+    },
+    "tags": ["daily", "body"],
+    "freq": 2,
+    "note": "Rubbing back and forth (目をこする, 汚れをこする); often written in kana. The same kanji read する means to strike or scrape (マッチを擦る)."
+  }
+]

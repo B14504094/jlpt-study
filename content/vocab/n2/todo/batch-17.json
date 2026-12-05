@@ -417,8 +417,8 @@
   },
   {
     "id": "n2-v-0990",
-    "word": "タイア",
-    "reading": "タイア",
+    "word": "タイヤ",
+    "reading": "タイヤ",
     "pos": [
       "n"
     ],
@@ -426,11 +426,14 @@
       "tire",
       "tyre"
     ],
-    "hint": "tire, tyre"
+    "hint": "tire, tyre",
+    "alt": [
+      "タイア"
+    ]
   },
   {
     "id": "n2-v-0991",
-    "word": "だいいち",
+    "word": "第一",
     "reading": "だいいち",
     "pos": [
       "n",
@@ -441,7 +444,10 @@
       "foremost",
       "number one"
     ],
-    "hint": "first, foremost,&nbsp;&nbsp;#1"
+    "hint": "first, foremost,&nbsp;&nbsp;#1",
+    "alt": [
+      "だいいち"
+    ]
   },
   {
     "id": "n2-v-0992",

@@ -702,20 +702,6 @@
     "hint": "feelings, realization"
   },
   {
-    "id": "n2-v-0711",
-    "word": "湿気",
-    "reading": "しっき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "moisture",
-      "humidity",
-      "dampness"
-    ],
-    "hint": "moisture, humidity, dampness"
-  },
-  {
     "id": "n2-v-0712",
     "word": "しつこい",
     "reading": "しつこい",
@@ -830,7 +816,7 @@
   },
   {
     "id": "n2-v-0720",
-    "word": "しつれいしました",
+    "word": "失礼しました",
     "reading": "しつれいしました",
     "pos": [
       "exp"
@@ -840,6 +826,9 @@
       "I'm sorry",
       "excuse me"
     ],
-    "hint": "Excuse me., I'm sorry."
+    "hint": "Excuse me., I'm sorry.",
+    "alt": [
+      "しつれいしました"
+    ]
   }
 ]

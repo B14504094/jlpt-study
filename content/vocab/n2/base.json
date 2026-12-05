@@ -9963,7 +9963,7 @@
   },
   {
     "id": "n2-v-0643",
-    "word": "逆様",
+    "word": "逆さま",
     "reading": "さかさま",
     "pos": [
       "n",
@@ -9977,7 +9977,10 @@
       "reversed"
     ],
     "hint": "reverse, upside down",
-    "jmdictId": "1593650"
+    "jmdictId": "1593650",
+    "alt": [
+      "逆様"
+    ]
   },
   {
     "id": "n2-v-0644",
@@ -11028,21 +11031,6 @@
     "jmdictId": "1320920"
   },
   {
-    "id": "n2-v-0711",
-    "word": "湿気",
-    "reading": "しっき",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "moisture",
-      "humidity",
-      "dampness"
-    ],
-    "hint": "moisture, humidity, dampness",
-    "jmdictId": "1320410"
-  },
-  {
     "id": "n2-v-0712",
     "word": "しつこい",
     "reading": "しつこい",
@@ -11168,7 +11156,7 @@
   },
   {
     "id": "n2-v-0720",
-    "word": "しつれいしました",
+    "word": "失礼しました",
     "reading": "しつれいしました",
     "pos": [
       "exp"
@@ -11179,7 +11167,10 @@
       "excuse me"
     ],
     "hint": "Excuse me., I'm sorry.",
-    "jmdictId": "1320240"
+    "jmdictId": "1320240",
+    "alt": [
+      "しつれいしました"
+    ]
   },
   {
     "id": "n2-v-0721",
@@ -12595,7 +12586,8 @@
     "word": "勝負",
     "reading": "しょうぶ",
     "pos": [
-      "n"
+      "n",
+      "vs"
     ],
     "en": [
       "victory or defeat"
@@ -12944,7 +12936,7 @@
   },
   {
     "id": "n2-v-0835",
-    "word": "〜しわ",
+    "word": "しわ",
     "reading": "しわ",
     "pos": [
       "n"
@@ -15318,8 +15310,8 @@
   },
   {
     "id": "n2-v-0990",
-    "word": "タイア",
-    "reading": "タイア",
+    "word": "タイヤ",
+    "reading": "タイヤ",
     "pos": [
       "n"
     ],
@@ -15328,11 +15320,14 @@
       "tyre"
     ],
     "hint": "tire, tyre",
-    "jmdictId": "1076120"
+    "jmdictId": "1076120",
+    "alt": [
+      "タイア"
+    ]
   },
   {
     "id": "n2-v-0991",
-    "word": "だいいち",
+    "word": "第一",
     "reading": "だいいち",
     "pos": [
       "n",
@@ -15344,7 +15339,10 @@
       "number one"
     ],
     "hint": "first, foremost,&nbsp;&nbsp;#1",
-    "jmdictId": "1415270"
+    "jmdictId": "1415270",
+    "alt": [
+      "だいいち"
+    ]
   },
   {
     "id": "n2-v-0992",
@@ -15886,7 +15884,7 @@
   },
   {
     "id": "n2-v-1027",
-    "word": "溜息",
+    "word": "ため息",
     "reading": "ためいき",
     "pos": [
       "n"
@@ -15895,7 +15893,10 @@
       "sigh"
     ],
     "hint": "a sigh",
-    "jmdictId": "1597190"
+    "jmdictId": "1597190",
+    "alt": [
+      "溜息"
+    ]
   },
   {
     "id": "n2-v-1028",
@@ -16131,7 +16132,7 @@
   },
   {
     "id": "n2-v-1043",
-    "word": "田ぼ",
+    "word": "田んぼ",
     "reading": "たんぼ",
     "pos": [
       "n"
@@ -16142,7 +16143,10 @@
       "paddy field"
     ],
     "hint": "paddy field, farm",
-    "jmdictId": "1442840"
+    "jmdictId": "1442840",
+    "alt": [
+      "田ぼ"
+    ]
   },
   {
     "id": "n2-v-1044",
@@ -16192,7 +16196,7 @@
   },
   {
     "id": "n2-v-1047",
-    "word": "近付ける",
+    "word": "近づける",
     "reading": "ちかづける",
     "pos": [
       "v1",
@@ -16206,7 +16210,10 @@
       "to associate with"
     ],
     "hint": "to bring near, to put close, to let come near",
-    "jmdictId": "1242520"
+    "jmdictId": "1242520",
+    "alt": [
+      "近付ける"
+    ]
   },
   {
     "id": "n2-v-1048",

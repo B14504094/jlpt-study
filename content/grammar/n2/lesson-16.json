@@ -1,0 +1,543 @@
+[
+  {
+    "id": "n2-g-116",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜たいものだ／〜てほしいものだ",
+    "formation": "Vます形（ますを取る）+ たいものだ／Vて形・Vないで + ほしいものだ",
+    "meaning": {
+      "en": "(I) really wish; I would very much like to …",
+      "zhHant": "真希望…；真想…"
+    },
+    "explanation": {
+      "en": "Adding ものだ to a wish (〜たい, 〜てほしい) turns it into a deep, heartfelt longing rather than a passing want: いつかは自分の店を持ちたいものだ ('I really hope to have a shop of my own someday'). 〜たいものだ is about what you yourself long to do; 〜てほしいものだ (or 〜ないでほしいものだ) is a wish about other people or about how things should be: 若い人たちには、もっと選挙に関心を持ってほしいものだ ('I really wish young people would take more interest in elections'). In polite speech it becomes 〜たいものです.",
+      "zhHant": "在願望「〜たい」「〜てほしい」後面加上「ものだ」，表示不是一時的想要，而是發自內心、長久以來的期盼：「いつかは自分の店を持ちたいものだ」（真希望總有一天能有自己的店）。「〜たいものだ」是自己想做的事；「〜てほしいものだ」（或「〜ないでほしいものだ」）則是對別人或社會的期望：「若い人たちには、もっと選挙に関心を持ってほしいものだ」（真希望年輕人能多關心選舉）。禮貌的說法是「〜たいものです」。"
+    },
+    "notes": {
+      "en": "It sounds a little formal and reflective, typical of essays, speeches and older speakers, and it is not for an immediate, concrete want (✗ のどが渇いたから、水が飲みたいものだ → 水が飲みたい). Don't confuse it with the N3 ものだ of nostalgia: 行きたいものだ is a wish, 行ったものだ a memory ('I used to go'). N3 〜といい and 〜ないかな express similar hopes but sound lighter and more casual. Chinese 真希望… is a good match.",
+      "zhHant": "語氣稍微正式、帶有感慨，常見於隨筆、演講或年長者的話，不用於眼前具體的需求（✗「のどが渇いたから、水が飲みたいものだ」→「水が飲みたい」）。不要和N3表示回憶的「ものだ」搞混：「行きたいものだ」是願望，「行ったものだ」是回憶（以前常去）。N3的「〜といい」「〜ないかな」也表示期盼，但語氣較輕、較口語。中文的『真希望…』很貼切。"
+    },
+    "keys": ["たいもの", "ほしいもの"],
+    "examples": [
+      {
+        "ja": "今の会社で経験を積んで、いつかは自分の店を持ちたいものです。",
+        "furigana": "{今|いま}の{会社|かいしゃ}で{経験|けいけん}を{積|つ}んで、いつかは{自分|じぶん}の{店|みせ}を{持|も}ちたいものです。",
+        "en": "I want to build up experience at my current company and, someday, have a shop of my own.",
+        "zhHant": "我想在現在的公司累積經驗，真希望總有一天能擁有自己的店。"
+      },
+      {
+        "ja": "若い人たちには、もっと選挙に関心を持ってほしいものだ。",
+        "furigana": "{若|わか}い{人|ひと}たちには、もっと{選挙|せんきょ}に{関心|かんしん}を{持|も}ってほしいものだ。",
+        "en": "I really wish young people would take more interest in elections.",
+        "zhHant": "真希望年輕人能多關心選舉。"
+      },
+      {
+        "ja": "せっかく海外で働くのだから、その国の言葉も少しは話せるようになりたいものだ。",
+        "furigana": "せっかく{海外|かいがい}で{働|はたら}くのだから、その{国|くに}の{言葉|ことば}も{少|すこ}しは{話|はな}せるようになりたいものだ。",
+        "en": "Since I've got the chance to work abroad, I'd really like to learn to speak at least some of the local language.",
+        "zhHant": "難得到國外工作，真希望至少能學會說一點當地的語言。"
+      },
+      {
+        "ja": "このような悲しい事故は、二度と起きないでほしいものです。",
+        "furigana": "このような{悲|かな}しい{事故|じこ}は、{二度|にど}と{起|お}きないでほしいものです。",
+        "en": "I truly hope a tragic accident like this never happens again.",
+        "zhHant": "真希望這樣令人難過的事故不要再發生了。"
+      }
+    ],
+    "similar": ["n5-g-034", "n4-g-041", "n3-g-082", "n3-g-114", "n3-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "物価がこれだけ上がっているのだから、給料も少しは（　）ものだ。",
+        "furigana": "{物価|ぶっか}がこれだけ{上|あ}がっているのだから、{給料|きゅうりょう}も{少|すこ}しは（　）ものだ。",
+        "options": ["{上|あ}がりたい", "{上|あ}がってほしい", "{上|あ}がろう", "{上|あ}がって"],
+        "answer": 1,
+        "en": "Prices have gone up this much, so I really wish my salary would go up a little too.",
+        "zhHant": "物價都漲了這麼多，真希望薪水也能漲一點。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい部長には、もう少し私たちの気持ちも（　）ものだ。",
+        "furigana": "{新|あたら}しい{部長|ぶちょう}には、もう{少|すこ}し{私|わたし}たちの{気持|きも}ちも（　）ものだ。",
+        "options": ["{考|かんが}えよう", "{考|かんが}えた", "{考|かんが}えたい", "{考|かんが}えてほしい"],
+        "answer": 3,
+        "en": "I really wish the new manager would think a little more about how we feel.",
+        "zhHant": "真希望新來的部長能多體諒一下我們的心情。"
+      },
+      {
+        "kind": "form",
+        "ja": "せっかく京都に来たのだから、有名なお寺を一つでも多く（　）ものだ。",
+        "furigana": "せっかく{京都|きょうと}に{来|き}たのだから、{有名|ゆうめい}なお{寺|てら}を{一|ひと}つでも{多|おお}く（　）ものだ。",
+        "options": ["{見|み}ておいた", "{見|み}ておこう", "{見|み}ておきたい", "{見|み}ておいて"],
+        "answer": 2,
+        "en": "Since we've come all the way to Kyoto, I'd love to see as many famous temples as we can.",
+        "zhHant": "難得來到京都，真想盡量多看幾座有名的寺廟。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{年|とし}をとっても、{新|あたら}しいことに{挑戦|ちょうせん}する",
+        "pieces": ["{気持|きも}ちは", "{持|も}ち{続|つづ}け", "たい", "もの"],
+        "suffix": "です。",
+        "en": "Even as I get older, I'd like to keep my eagerness to try new things.",
+        "zhHant": "就算上了年紀，也希望能一直保有挑戰新事物的心情。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-117",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜ないものか／〜ないものだろうか",
+    "formation": "Vない形（可能形が多い）+ ものか／ものだろうか／ものでしょうか",
+    "meaning": {
+      "en": "isn't there some way to …?; if only … could somehow …",
+      "zhHant": "難道沒有辦法…嗎；能不能想辦法…呢"
+    },
+    "explanation": {
+      "en": "This pattern voices a strong wish for something that seems hard to bring about, phrased as a question to yourself: 何とかならないものか ('Isn't there something that can be done?'). It usually follows the negative of a potential verb (もう少し安く買えないものか) or of くれる / いただける, and often comes with 何とか or もう少し. ものだろうか and ものでしょうか are softer, and 〜ていただけないものでしょうか makes a very polite request: 締め切りを延ばしていただけないものでしょうか ('Would there be any way you could extend the deadline?').",
+      "zhHant": "這個句型把『很想實現，卻似乎很難辦到』的強烈願望，用自問的方式說出來：「何とかならないものか」（難道就沒有辦法嗎）。前面多接可能動詞或「くれる」「いただける」的否定形（「もう少し安く買えないものか」），常和「何とか」「もう少し」一起用。「ものだろうか」「ものでしょうか」語氣比較委婉；「〜ていただけないものでしょうか」則是非常客氣的請求：「締め切りを延ばしていただけないものでしょうか」（能不能請您延後截止日期呢）。"
+    },
+    "notes": {
+      "en": "Don't mix it up with N2 〜ものか ('no way!'): 行くものか means 'I'll never go', while 行けないものか means 'isn't there a way I could go?'. The ない makes all the difference. It is not a real yes-no question, so no answer is expected unless it is a request. It is fairly formal; in casual talk people say 何とかならないかな. Chinese 有沒有什麼辦法能…呢 is a close match.",
+      "zhHant": "不要和N2表示『絕不…』的「〜ものか」搞混：「行くものか」是『我才不去』，「行けないものか」是『有沒有辦法能去呢』，差別就在「ない」。這不是真的在問是非，除非是請求，否則不期待對方回答。語氣偏正式，輕鬆的對話裡多說「何とかならないかな」。中文的『有沒有什麼辦法能…呢』很接近。"
+    },
+    "keys": ["ないもの(だろうか|でしょうか|か)"],
+    "examples": [
+      {
+        "ja": "毎朝の満員電車には本当に疲れる。何とかならないものだろうか。",
+        "furigana": "{毎朝|まいあさ}の{満員|まんいん}{電車|でんしゃ}には{本当|ほんとう}に{疲|つか}れる。{何|なん}とかならないものだろうか。",
+        "en": "The packed trains every morning really wear me out. Isn't there something that can be done about them?",
+        "zhHant": "每天早上的爆滿電車真的讓人很累。難道就沒有什麼辦法嗎？"
+      },
+      {
+        "ja": "検査の結果を、もう少し早く教えていただけないものでしょうか。",
+        "furigana": "{検査|けんさ}の{結果|けっか}を、もう{少|すこ}し{早|はや}く{教|おし}えていただけないものでしょうか。",
+        "en": "Would there be any way you could let me know the test results a little sooner?",
+        "zhHant": "檢查結果能不能請您早一點告訴我呢？"
+      },
+      {
+        "ja": "何とかしてこの店を続けられないものかと、家族で何度も話し合った。",
+        "furigana": "{何|なん}とかしてこの{店|みせ}を{続|つづ}けられないものかと、{家族|かぞく}で{何度|なんど}も{話|はな}し{合|あ}った。",
+        "en": "Our family talked it over again and again, trying to find some way to keep the shop going.",
+        "zhHant": "全家人討論了好幾次，看能不能想辦法把這家店繼續開下去。"
+      },
+      {
+        "ja": "働きながら安心して子どもを育てられる方法はないものかと、多くの親が悩んでいる。",
+        "furigana": "{働|はたら}きながら{安心|あんしん}して{子|こ}どもを{育|そだ}てられる{方法|ほうほう}はないものかと、{多|おお}くの{親|おや}が{悩|なや}んでいる。",
+        "en": "Many parents are struggling to find some way to raise their children with peace of mind while still working.",
+        "zhHant": "許多父母都在苦惱，有沒有什麼辦法能一邊工作一邊安心地養育孩子。"
+      }
+    ],
+    "similar": ["n2-g-100", "n2-g-116", "n3-g-114", "n3-g-080"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "急いでいるのに、車が全然進まない。この渋滞、何とか（　）ものか。",
+        "furigana": "{急|いそ}いでいるのに、{車|くるま}が{全然|ぜんぜん}{進|すす}まない。この{渋滞|じゅうたい}、{何|なん}とか（　）ものか。",
+        "options": ["ならない", "ならず", "ならなく", "ならないで"],
+        "answer": 0,
+        "en": "I'm in a hurry, but the cars aren't moving at all. Isn't there some way out of this traffic jam?",
+        "zhHant": "我在趕時間，車子卻完全不動。這塞車難道就沒辦法解決嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "この古い建物を何とか（　）と、住民たちが署名を集めている。",
+        "furigana": "この{古|ふる}い{建物|たてもの}を{何|なん}とか（　）と、{住民|じゅうみん}たちが{署名|しょめい}を{集|あつ}めている。",
+        "options": ["{残|のこ}せないことか", "{残|のこ}せるものか", "{残|のこ}せないものか", "{残|のこ}せることか"],
+        "answer": 2,
+        "en": "Hoping there is some way to save this old building, the residents are collecting signatures.",
+        "zhHant": "居民們希望能想辦法保留這棟老建築，正在發起連署。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{何|なん}とかして{今月中|こんげつちゅう}に",
+        "pieces": ["この{仕事|しごと}を", "{終|お}わらせ", "られない", "もの"],
+        "suffix": "だろうか。",
+        "en": "Isn't there some way I can get this job finished within the month?",
+        "zhHant": "有沒有什麼辦法能在這個月內把這份工作做完呢？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-118",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜ようではないか／〜ようじゃないか",
+    "formation": "V意向形（〜う／〜よう）+ ではないか／じゃないか（丁寧：ではありませんか）",
+    "meaning": {
+      "en": "let us …; let's all … (a rallying call)",
+      "zhHant": "讓我們…吧；大家一起…吧"
+    },
+    "explanation": {
+      "en": "Attached to the volitional form, ではないか turns 'let's' into a strong call for a group to act together: 未来のために、今できることから始めようではないか ('For the sake of the future, let us start with what we can do now'). It is typical of speeches, editorials and declarations, and ではありませんか is the polite version for an audience. じゃないか is the spoken form; in phrases like やってやろうじゃないか it shows someone defiantly accepting a challenge.",
+      "zhHant": "在動詞意向形後面加上「ではないか」，把『…吧』變成強烈號召大家一起行動：「未来のために、今できることから始めようではないか」（為了未來，讓我們從現在能做的事開始吧）。常見於演講、社論和宣言，對聽眾說時用禮貌的「ではありませんか」。「じゃないか」是口語形；像「やってやろうじゃないか」這種說法，表示不服輸地接受挑戰。"
+    },
+    "notes": {
+      "en": "It is much stronger and more formal than 〜ましょう: it rallies a group from a leading position, so it sounds theatrical as an everyday invitation (to ask a colleague to lunch, say 一緒に行きませんか) and is not used toward superiors. Don't confuse it with N3 〜じゃないか after the plain form (遅いじゃないか, 'you're late!'), which confirms or reproaches; here the verb is always in the volitional form. Chinese 讓我們一起…吧, as said in a speech, is a good match.",
+      "zhHant": "比「〜ましょう」強烈、正式得多，是站在帶頭的立場號召一群人，所以當作日常邀約會顯得很誇張（約同事吃午餐要說「一緒に行きませんか」），也不對上司使用。不要和N3接在普通形後面、表示確認或責備的「〜じゃないか」（「遅いじゃないか」：你遲到了吧）搞混；這裡的動詞一定是意向形。中文演講裡的『讓我們一起…吧』很接近。"
+    },
+    "keys": ["[おこごそとのぼもろよ]う(では|じゃ)(ない|ありません)か"],
+    "examples": [
+      {
+        "ja": "社員一人ひとりの力で、この会社をもう一度元気にしようではないか。",
+        "furigana": "{社員|しゃいん}{一人|ひとり}ひとりの{力|ちから}で、この{会社|かいしゃ}をもう{一度|いちど}{元気|げんき}にしようではないか。",
+        "en": "With the strength of each and every employee, let us bring this company back to life.",
+        "zhHant": "讓我們靠每一位員工的力量，讓這家公司重新恢復活力吧。"
+      },
+      {
+        "ja": "皆さん、この町の伝統ある祭りを、未来の子どもたちに伝えていこうではありませんか。",
+        "furigana": "{皆|みな}さん、この{町|まち}の{伝統|でんとう}ある{祭|まつ}りを、{未来|みらい}の{子|こ}どもたちに{伝|つた}えていこうではありませんか。",
+        "en": "Everyone, let us pass this town's long-standing festival on to the children of the future.",
+        "zhHant": "各位，讓我們把這個小鎮富有傳統的祭典，傳承給未來的孩子們吧。"
+      },
+      {
+        "ja": "そこまで言われたら、黙っていられない。よし、やってやろうじゃないか。",
+        "furigana": "そこまで{言|い}われたら、{黙|だま}っていられない。よし、やってやろうじゃないか。",
+        "en": "If they're going to say that much, I can't just keep quiet. All right, I'll show them!",
+        "zhHant": "被說到這個地步，我可不能再沉默了。好，那就做給你們看吧！"
+      },
+      {
+        "ja": "せっかくみんな集まったんだから、今夜は思い切り楽しもうじゃないか。",
+        "furigana": "せっかくみんな{集|あつ}まったんだから、{今夜|こんや}は{思|おも}い{切|き}り{楽|たの}しもうじゃないか。",
+        "en": "Since we've all managed to get together, let's really enjoy ourselves tonight!",
+        "zhHant": "難得大家都聚在一起，今晚就盡情地玩吧！"
+      }
+    ],
+    "similar": ["n5-g-032", "n4-g-008", "n3-g-069", "n2-g-119"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町をもっと住みやすくするために、みんなで力を（　）ではないか。",
+        "furigana": "この{町|まち}をもっと{住|す}みやすくするために、みんなで{力|ちから}を（　）ではないか。",
+        "options": ["{合|あ}わせて", "{合|あ}わせれば", "{合|あ}わせよう", "{合|あ}わせず"],
+        "answer": 2,
+        "en": "Let's all join forces to make this town an even better place to live.",
+        "zhHant": "為了讓這個小鎮更適合居住，讓我們大家同心協力吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の試合は相手が強いが、最後まであきらめずに（　）。",
+        "furigana": "{明日|あした}の{試合|しあい}は{相手|あいて}が{強|つよ}いが、{最後|さいご}まであきらめずに（　）。",
+        "options": ["{戦|たたか}ったじゃないか", "{戦|たたか}おうものなら", "{戦|たたか}ったものの", "{戦|たたか}おうじゃないか"],
+        "answer": 3,
+        "en": "Our opponents in tomorrow's game are strong, but let's fight to the very end without giving up!",
+        "zhHant": "明天比賽的對手很強，但讓我們堅持到最後、絕不放棄吧！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{環境|かんきょう}を{守|まも}るために、",
+        "pieces": ["{自分|じぶん}に", "できる", "ことから", "{始|はじ}めよう"],
+        "suffix": "ではないか。",
+        "en": "To protect the environment, let us start with what we ourselves can do.",
+        "zhHant": "為了保護環境，讓我們從自己做得到的事開始吧。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-119",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜てはどうか",
+    "formation": "Vて形 + はどうか／はどうですか／はどうでしょうか／はいかがですか",
+    "meaning": {
+      "en": "how about …?; why not …? (suggestion)",
+      "zhHant": "…如何；不妨…看看"
+    },
+    "explanation": {
+      "en": "〜てはどうか suggests an action or puts forward a plan for someone else to consider: 一度専門家に相談してみてはどうですか ('Why not talk to an expert?'). In meetings and polite speech it appears as 〜てはどうでしょうか or, more politely, 〜てはいかがですか; in editorials and reports the plain 〜てはどうか or 〜てはどうだろうか makes a proposal. It often follows 〜てみる: 〜てみてはどうか.",
+      "zhHant": "「〜てはどうか」用來建議對方採取某個行動，或提出方案讓人考慮：「一度専門家に相談してみてはどうですか」（要不要找專家商量看看？）。開會或禮貌的場合說「〜てはどうでしょうか」，更客氣的是「〜てはいかがですか」；社論、報告中則用普通體的「〜てはどうか」「〜てはどうだろうか」提出主張。常接在「〜てみる」後面，成為「〜てみてはどうか」。"
+    },
+    "notes": {
+      "en": "N4 〜たらどうですか is conversational and, with the wrong tone, can sound pushy or irritated (早く寝たらどう?); 〜てはどうか is calmer and more formal, which suits meetings and written proposals. It is advice for others, not 'let's' about yourself (use 〜ましょうか or 〜ようではないか for that). In casual speech ては shortens to ちゃ: 聞いてみちゃどう? Chinese 不妨… or …如何 is a good match.",
+      "zhHant": "N4的「〜たらどうですか」較口語，語氣不對時聽起來會有點強迫或不耐煩（「早く寝たらどう？」）；「〜てはどうか」則較冷靜、正式，適合開會和書面提案。這是給別人的建議，不是邀大家一起做（那要用「〜ましょうか」或「〜ようではないか」）。口語中「ては」會縮成「ちゃ」：「聞いてみちゃどう？」。中文的『不妨…』『…如何』很接近。"
+    },
+    "keys": ["[てで]は(どう|いかが)"],
+    "examples": [
+      {
+        "ja": "一人で悩まないで、一度専門家に相談してみてはどうですか。",
+        "furigana": "{一人|ひとり}で{悩|なや}まないで、{一度|いちど}{専門家|せんもんか}に{相談|そうだん}してみてはどうですか。",
+        "en": "Instead of worrying about it on your own, why not consult an expert?",
+        "zhHant": "別一個人煩惱了，要不要找專家商量看看？"
+      },
+      {
+        "ja": "新しい商品のアイデアは、若い社員にも意見を聞いてみてはどうでしょうか。",
+        "furigana": "{新|あたら}しい{商品|しょうひん}のアイデアは、{若|わか}い{社員|しゃいん}にも{意見|いけん}を{聞|き}いてみてはどうでしょうか。",
+        "en": "For new product ideas, how about asking the younger staff for their opinions too?",
+        "zhHant": "關於新產品的點子，不妨也聽聽年輕員工的意見如何？"
+      },
+      {
+        "ja": "お疲れのようですから、少し休まれてはいかがですか。",
+        "furigana": "お{疲|つか}れのようですから、{少|すこ}し{休|やす}まれてはいかがですか。",
+        "en": "You seem tired. Why don't you rest for a while?",
+        "zhHant": "您好像累了，要不要稍微休息一下？"
+      },
+      {
+        "ja": "駅前に自転車を止める場所が足りないなら、近くの空き地を利用してはどうだろうか。",
+        "furigana": "{駅前|えきまえ}に{自転車|じてんしゃ}を{止|と}める{場所|ばしょ}が{足|た}りないなら、{近|ちか}くの{空|あ}き{地|ち}を{利用|りよう}してはどうだろうか。",
+        "en": "If there isn't enough space to park bicycles in front of the station, why not use the vacant lot nearby?",
+        "zhHant": "如果車站前停腳踏車的地方不夠，何不利用附近的空地呢？"
+      }
+    ],
+    "similar": ["n4-g-023", "n3-g-081", "n4-g-022", "n2-g-118"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "そんなに迷っているなら、一度実際に店に行って（　）はどうですか。",
+        "furigana": "そんなに{迷|まよ}っているなら、{一度|いちど}{実際|じっさい}に{店|みせ}に{行|い}って（　）はどうですか。",
+        "options": ["みる", "みた", "みよう", "みて"],
+        "answer": 3,
+        "en": "If you're that unsure, why not actually go to the store once and see?",
+        "zhHant": "既然這麼猶豫，不妨實際去店裡看看如何？"
+      },
+      {
+        "kind": "particle",
+        "ja": "会議が長すぎるので、資料は前の日までに配って（　）どうでしょうか。",
+        "furigana": "{会議|かいぎ}が{長|なが}すぎるので、{資料|しりょう}は{前|まえ}の{日|ひ}までに{配|くば}って（　）どうでしょうか。",
+        "options": ["を", "が", "は", "に"],
+        "answer": 2,
+        "en": "Our meetings run too long, so how about handing out the materials by the day before?",
+        "zhHant": "會議開得太久了，不妨在前一天就把資料發下去如何？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{健康|けんこう}のために、{通勤|つうきん}のときに{一駅|ひとえき}",
+        "pieces": ["{前|まえ}で", "{降|お}りて", "{歩|ある}いてみて", "は"],
+        "suffix": "どうですか。",
+        "en": "For your health, why not get off one station early on your commute and walk the rest?",
+        "zhHant": "為了健康，通勤時不妨提早一站下車走走看如何？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-120",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜てでも",
+    "formation": "Vて形 + でも",
+    "meaning": {
+      "en": "even if it means (doing …); even at the cost of",
+      "zhHant": "就算要…也（要）…；即使…也在所不惜"
+    },
+    "explanation": {
+      "en": "〜てでも shows strong determination: to get what you want, you are ready to take a step you normally wouldn't: 借金をしてでも、この家を買いたい ('I want this house, even if I have to borrow money'). The first half is a drastic or unwelcome means, and the second half is a strong wish or resolve such as 〜たい, 〜つもりだ, 〜なければならない or 〜べきだ.",
+      "zhHant": "「〜てでも」表示強烈的決心：為了達成目的，願意採取平常不會做的手段：「借金をしてでも、この家を買いたい」（就算要借錢，也想買這棟房子）。前半句是極端或不情願的手段，後半句是「〜たい」「〜つもりだ」「〜なければならない」「〜べきだ」等強烈的願望或決心。"
+    },
+    "notes": {
+      "en": "Compare N4 〜ても: 雨が降っても行く says a condition won't stop you, while 仕事を休んででも行く names a sacrifice you will deliberately make. So the verb before でも is an action you choose, not something that just happens (✗ 雨が降ってでも行く). It is neutral in register and common in conversation. Chinese 就算要…也要… and English 'even if I have to …' are close.",
+      "zhHant": "請和N4的「〜ても」比較：「雨が降っても行く」是說不管什麼條件都要去，「仕事を休んででも行く」則是說出自己甘願付出的代價。因此「でも」前面是自己選擇做的動作，不是自然發生的事（✗「雨が降ってでも行く」）。語氣中性，日常對話很常用。中文的『就算要…也要…』很接近。"
+    },
+    "keys": ["[てで]でも"],
+    "examples": [
+      {
+        "ja": "借金をしてでも、子どもには大学まで行かせたいと思っています。",
+        "furigana": "{借金|しゃっきん}をしてでも、{子|こ}どもには{大学|だいがく}まで{行|い}かせたいと{思|おも}っています。",
+        "en": "I want to send my children all the way through university, even if I have to borrow money.",
+        "zhHant": "就算要借錢，我也想讓孩子念到大學。"
+      },
+      {
+        "ja": "この試合だけは、仕事を休んででも見に行くつもりだ。",
+        "furigana": "この{試合|しあい}だけは、{仕事|しごと}を{休|やす}んででも{見|み}に{行|い}くつもりだ。",
+        "en": "This is one game I'm going to see, even if I have to take time off work.",
+        "zhHant": "只有這場比賽，就算要請假我也要去看。"
+      },
+      {
+        "ja": "どんな手を使ってでも、締め切りまでに完成させなければならない。",
+        "furigana": "どんな{手|て}を{使|つか}ってでも、{締|し}め{切|き}りまでに{完成|かんせい}させなければならない。",
+        "en": "Whatever it takes, we have to get this finished by the deadline.",
+        "zhHant": "不管用什麼手段，都必須在截止日前完成。"
+      },
+      {
+        "ja": "並んででも食べたいほど、あの店のラーメンはおいしいんですか。",
+        "furigana": "{並|なら}んででも{食|た}べたいほど、あの{店|みせ}のラーメンはおいしいんですか。",
+        "en": "Is that shop's ramen really so good that you'd wait in line for it?",
+        "zhHant": "那家店的拉麵真的好吃到就算排隊也想吃嗎？"
+      }
+    ],
+    "similar": ["n4-g-020", "n3-g-017", "n2-g-121"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "自分の店を持つためなら、車を（　）でもお金を作るつもりだ。",
+        "furigana": "{自分|じぶん}の{店|みせ}を{持|も}つためなら、{車|くるま}を（　）でもお{金|かね}を{作|つく}るつもりだ。",
+        "options": ["{売|う}る", "{売|う}った", "{売|う}って", "{売|う}れば"],
+        "answer": 2,
+        "en": "If it's for opening my own shop, I'll raise the money even if I have to sell my car.",
+        "zhHant": "如果是為了開自己的店，就算要賣掉車子，我也要把錢湊出來。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼は熱があるのに、「薬を（　）でも行く」と言って会社に出かけた。",
+        "furigana": "{彼|かれ}は{熱|ねつ}があるのに、「{薬|くすり}を（　）でも{行|い}く」と{言|い}って{会社|かいしゃ}に{出|で}かけた。",
+        "options": ["{飲|の}んで", "{飲|の}む", "{飲|の}めば", "{飲|の}んだ"],
+        "answer": 0,
+        "en": "Even though he had a fever, he said, 'I'll go even if I have to take medicine,' and left for work.",
+        "zhHant": "他明明發燒了，卻說『就算要吃藥也要去』，就出門去公司了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}のパンは、{朝早|あさはや}く",
+        "pieces": ["{起|お}きて", "でも", "{買|か}い", "に{行|い}く"],
+        "suffix": "{価値|かち}があります。",
+        "en": "The bread at this bakery is worth getting up early to go and buy.",
+        "zhHant": "這家店的麵包，就算要早起也值得去買。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-121",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜くらいなら",
+    "formation": "V辞書形 + くらいなら／ぐらいなら",
+    "meaning": {
+      "en": "rather than … (I'd rather …); if it comes to …, it would be better to …",
+      "zhHant": "與其…還不如…；要…的話，倒不如…"
+    },
+    "explanation": {
+      "en": "〜くらいなら names something you find so unacceptable that any other choice looks better, and the second half gives that better choice, often with 〜ほうがいい, 〜ほうがましだ or a firm decision: あんな人に頭を下げるくらいなら、自分で何とかする ('Rather than bow to someone like that, I'll handle it myself'). ぐらいなら means the same.",
+      "zhHant": "「〜くらいなら」前面是說話者極不能接受的事，認為選其他做法都比這個好；後半句說出比較好的選擇，常接「〜ほうがいい」「〜ほうがましだ」或堅決的決定：「あんな人に頭を下げるくらいなら、自分で何とかする」（要我向那種人低頭，倒不如自己想辦法）。說「ぐらいなら」也一樣。"
+    },
+    "notes": {
+      "en": "The rejected option comes first, just as in Chinese 與其…不如…, which is the reverse of English 'I'd rather B than A'. Unlike the neutral 〜よりむしろ, くらいなら carries strong dislike or contempt for the first option, so it is emotional and mostly spoken. The verb before it is in the dictionary form, not the た-form (✗ 頼んだくらいなら).",
+      "zhHant": "被否定的選項放在前面，和中文的『與其…不如…』一樣，和英文 'I'd rather B than A' 的順序相反。和中性的「〜よりむしろ」不同，「くらいなら」帶有對前者強烈的厭惡或輕視，情緒色彩濃，多用於口語。前面的動詞用辭書形，不用「た」形（✗「頼んだくらいなら」）。"
+    },
+    "keys": ["[くぐ]らいなら"],
+    "examples": [
+      {
+        "ja": "毎日片道一時間半もかけて通うくらいなら、会社の近くに引っ越したほうがいい。",
+        "furigana": "{毎日|まいにち}{片道|かたみち}{一時間半|いちじかんはん}もかけて{通|かよ}うくらいなら、{会社|かいしゃ}の{近|ちか}くに{引|ひ}っ{越|こ}したほうがいい。",
+        "en": "Rather than spend an hour and a half each way commuting every day, you'd be better off moving closer to the office.",
+        "zhHant": "與其每天單程花一個半小時通勤，還不如搬到公司附近。"
+      },
+      {
+        "ja": "途中でやめるくらいなら、最初からやるなんて言わないでください。",
+        "furigana": "{途中|とちゅう}でやめるくらいなら、{最初|さいしょ}からやるなんて{言|い}わないでください。",
+        "en": "If you're going to quit halfway, then don't say you'll do it in the first place.",
+        "zhHant": "與其做到一半就放棄，不如一開始就別說要做。"
+      },
+      {
+        "ja": "あの人に頭を下げるぐらいなら、自分で何とかするよ。",
+        "furigana": "あの{人|ひと}に{頭|あたま}を{下|さ}げるぐらいなら、{自分|じぶん}で{何|なん}とかするよ。",
+        "en": "I'd rather sort it out myself than bow my head to that guy.",
+        "zhHant": "要我向那個人低頭，我寧可自己想辦法。"
+      },
+      {
+        "ja": "後で後悔するくらいなら、今のうちに正直な気持ちを伝えたらどうですか。",
+        "furigana": "{後|あと}で{後悔|こうかい}するくらいなら、{今|いま}のうちに{正直|しょうじき}な{気持|きも}ちを{伝|つた}えたらどうですか。",
+        "en": "Rather than regret it later, why not tell them how you honestly feel while you still can?",
+        "zhHant": "與其以後後悔，何不趁現在把真心話說出來呢？"
+      }
+    ],
+    "similar": ["n2-g-136", "n3-g-058", "n2-g-120", "n5-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "こんなにまずい料理に三千円も（　）くらいなら、家で作ったほうがましだ。",
+        "furigana": "こんなにまずい{料理|りょうり}に{三千円|さんぜんえん}も（　）くらいなら、{家|いえ}で{作|つく}ったほうがましだ。",
+        "options": ["{払|はら}う", "{払|はら}った", "{払|はら}って", "{払|はら}わない"],
+        "answer": 0,
+        "en": "Rather than pay 3,000 yen for food this bad, I'd be better off cooking at home.",
+        "zhHant": "與其花三千日圓吃這麼難吃的菜，還不如在家自己煮。"
+      },
+      {
+        "kind": "form",
+        "ja": "嘘をついて人をだます（　）、正直に話して怒られたほうがいい。",
+        "furigana": "{嘘|うそ}をついて{人|ひと}をだます（　）、{正直|しょうじき}に{話|はな}して{怒|おこ}られたほうがいい。",
+        "options": ["からには", "ばかりか", "くらいなら", "ついでに"],
+        "answer": 2,
+        "en": "Rather than lie and deceive people, it's better to tell the truth and get scolded.",
+        "zhHant": "與其說謊騙人，還不如老實說出來被罵。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{失敗|しっぱい}を{恐|おそ}れて",
+        "pieces": ["{何|なに}も", "しない", "くらいなら", "{挑戦|ちょうせん}して"],
+        "suffix": "{失敗|しっぱい}したほうがいい。",
+        "en": "It's better to try and fail than to do nothing out of fear of failure.",
+        "zhHant": "與其因為怕失敗而什麼都不做，還不如挑戰之後再失敗。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-122",
+    "level": "N2",
+    "lesson": 16,
+    "pattern": "〜つもりで",
+    "formation": "V辞書形／Vた形 + つもりで／N + の + つもりで",
+    "meaning": {
+      "en": "with the intention of …; treating it as …; as if …",
+      "zhHant": "抱著…的打算；當作…；就當…"
+    },
+    "explanation": {
+      "en": "つもりで describes the mindset you do something with. After the dictionary form it is an intention: 一日も早く仕事を覚えるつもりで ('determined to learn the job as fast as possible'). After the た-form it means acting as if something had happened: 旅行に行ったつもりで、そのお金を貯金した ('I saved the money, pretending I'd been on the trip'). After a noun with の it means 'as': 本番のつもりで練習する ('rehearse as if it were the real thing'), 冗談のつもりで言った ('I meant it as a joke').",
+      "zhHant": "「つもりで」說明做某件事時抱著什麼心態。接辭書形表示打算：「一日も早く仕事を覚えるつもりで」（抱著要盡快學會工作的決心）。接「た」形表示『就當作…已經發生了』：「旅行に行ったつもりで、そのお金を貯金した」（就當作去旅行過了，把那筆錢存了起來）。接「名詞＋の」表示『當作…』：「本番のつもりで練習する」（當作正式上場來練習）、「冗談のつもりで言った」（我本來是當玩笑說的）。"
+    },
+    "notes": {
+      "en": "Compare N3 〜たつもり: 全部覚えたつもりだった means you believed you had done something but hadn't, whereas 〜たつもりで + action means you knowingly act as if it had happened. 冗談のつもりで言ったのに… is a very common way to say 'I didn't mean it that way', and どういうつもりで…? ('What did you mean by …?') sounds accusing. Neutral register, used in speech and writing; Chinese 就當作… or 抱著…的心態 fits.",
+      "zhHant": "請和N3的「〜たつもり」比較：「全部覚えたつもりだった」是自以為做了其實沒做；「〜たつもりで＋動作」則是明知沒有發生，故意當作已經發生來行動。「冗談のつもりで言ったのに…」是說『我不是那個意思』的常見說法，「どういうつもりで…？」（你到底是什麼意思…？）則帶有質問的語氣。語氣中性，口語、書面都能用；中文的『就當作…』『抱著…的心態』很接近。"
+    },
+    "keys": ["つもりで(?!す)"],
+    "examples": [
+      {
+        "ja": "旅行に行ったつもりで、そのお金を貯金することにしました。",
+        "furigana": "{旅行|りょこう}に{行|い}ったつもりで、そのお{金|かね}を{貯金|ちょきん}することにしました。",
+        "en": "I decided to put that money in savings, pretending I'd gone on the trip.",
+        "zhHant": "我決定就當作已經去旅行過了，把那筆錢存起來。"
+      },
+      {
+        "ja": "どういうつもりで、会議であんなことを言ったんですか。",
+        "furigana": "どういうつもりで、{会議|かいぎ}であんなことを{言|い}ったんですか。",
+        "en": "What did you mean by saying something like that in the meeting?",
+        "zhHant": "你到底是什麼意思，在會議上說那種話？"
+      },
+      {
+        "ja": "入社したばかりの頃は、一日も早く仕事を覚えるつもりで、毎晩遅くまで勉強していた。",
+        "furigana": "{入社|にゅうしゃ}したばかりの{頃|ころ}は、{一日|いちにち}も{早|はや}く{仕事|しごと}を{覚|おぼ}えるつもりで、{毎晩|まいばん}{遅|おそ}くまで{勉強|べんきょう}していた。",
+        "en": "When I had just joined the company, I studied late every night, determined to learn the job as quickly as possible.",
+        "zhHant": "剛進公司的時候，我抱著要盡快學會工作的決心，每天晚上都念書念到很晚。"
+      },
+      {
+        "ja": "遠慮しないで、自分の家にいるつもりでゆっくりしてくださいね。",
+        "furigana": "{遠慮|えんりょ}しないで、{自分|じぶん}の{家|いえ}にいるつもりでゆっくりしてくださいね。",
+        "en": "Don't hold back; make yourself at home and relax.",
+        "zhHant": "別客氣，就當作在自己家裡一樣，好好放鬆吧。"
+      }
+    ],
+    "similar": ["n3-g-110", "n5-g-060", "n3-g-109"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日の発表の練習は、（　）つもりでやってください。",
+        "furigana": "{明日|あした}の{発表|はっぴょう}の{練習|れんしゅう}は、（　）つもりでやってください。",
+        "options": ["{本番|ほんばん}な", "{本番|ほんばん}だ", "{本番|ほんばん}", "{本番|ほんばん}の"],
+        "answer": 3,
+        "en": "Please do the rehearsal for tomorrow's presentation as if it were the real thing.",
+        "zhHant": "明天簡報的練習，請當作正式上場來做。"
+      },
+      {
+        "kind": "form",
+        "ja": "外食した（　）、その分のお金を毎回貯金箱に入れている。",
+        "furigana": "{外食|がいしょく}した（　）、その{分|ぶん}のお{金|かね}を{毎回|まいかい}{貯金箱|ちょきんばこ}に{入|い}れている。",
+        "options": ["ばかりに", "とたんに", "つもりで", "うちに"],
+        "answer": 2,
+        "en": "Each time, I pretend I've eaten out and put that amount of money in my piggy bank.",
+        "zhHant": "我每次都當作自己去外面吃過了，把那筆錢放進存錢筒。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は",
+        "pieces": ["{冗談|じょうだん}の", "つもりで", "{言|い}った", "らしい"],
+        "suffix": "が、{部長|ぶちょう}はかなり{怒|おこ}っていた。",
+        "en": "Apparently he meant it as a joke, but the manager was pretty angry.",
+        "zhHant": "他好像只是當玩笑說的，但部長相當生氣。"
+      }
+    ]
+  }
+]

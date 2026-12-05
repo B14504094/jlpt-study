@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-131",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜あげく（に）",
+    "formation": "Vた形 + あげく（に）／N + の + あげく（に）",
+    "meaning": {
+      "en": "after (a long, troublesome process), in the end … (a bad result)",
+      "zhHant": "…到最後（結果卻）…；折騰了半天，最後…"
+    },
+    "explanation": {
+      "en": "あげく says that after a long, tiring or troublesome process, things ended in a bad or disappointing way: さんざん迷ったあげく、結局何も買わなかった ('After agonising for ages, I ended up buying nothing'). It follows the た-form of a verb or a noun with の (けんかのあげく), and often comes with さんざん, 長い間, 何度も or いろいろ. あげくの果てに ('and on top of all that') is a stronger set phrase.",
+      "zhHant": "「あげく」表示經過一段漫長、累人或麻煩的過程後，最後落得不好或令人失望的結果：「さんざん迷ったあげく、結局何も買わなかった」（猶豫了老半天，結果什麼都沒買）。前面接動詞「た」形或「名詞＋の」（「けんかのあげく」），常和「さんざん」「長い間」「何度も」「いろいろ」一起用。「あげくの果てに」（到最後甚至還…）是語氣更強的固定說法。"
+    },
+    "notes": {
+      "en": "The result is usually negative and the speaker sounds fed up, so it doesn't suit happy outcomes (✗ 努力したあげく、合格した → 努力した末に、合格した). Compare 〜末（に）: 末 is neutral or positive and more formal, while あげく is emotional and common in speech. N3 〜たところ simply reports what turned out. Chinese 折騰了半天，結果… captures the feeling well.",
+      "zhHant": "結果通常是負面的，帶有說話者受夠了的語氣，所以不適合用在好的結果上（✗「努力したあげく、合格した」→「努力した末に、合格した」）。請和「〜末（に）」比較：「末」中性或正面、比較正式；「あげく」帶有情緒，口語中也常用。N3的「〜たところ」只是單純敘述結果。中文的『折騰了半天，結果…』很能表達這種感覺。"
+    },
+    "keys": ["あげく"],
+    "examples": [
+      {
+        "ja": "さんざん迷ったあげく、結局何も買わずに店を出た。",
+        "furigana": "さんざん{迷|まよ}ったあげく、{結局|けっきょく}{何|なに}も{買|か}わずに{店|みせ}を{出|で}た。",
+        "en": "After agonising for ages, I ended up leaving the shop without buying anything.",
+        "zhHant": "猶豫了老半天，結果什麼都沒買就離開了店裡。"
+      },
+      {
+        "ja": "一時間も待たされたあげくに、今日は診察できないと言われた。",
+        "furigana": "{一時間|いちじかん}も{待|ま}たされたあげくに、{今日|きょう}は{診察|しんさつ}できないと{言|い}われた。",
+        "en": "After being kept waiting a whole hour, I was told they couldn't see me today.",
+        "zhHant": "被迫等了整整一個小時，最後卻被告知今天無法看診。"
+      },
+      {
+        "ja": "ひどいけんかのあげく、二人はとうとう別れてしまった。",
+        "furigana": "ひどいけんかのあげく、{二人|ふたり}はとうとう{別|わか}れてしまった。",
+        "en": "After a terrible fight, the two of them finally broke up.",
+        "zhHant": "大吵一架之後，兩個人終於還是分手了。"
+      },
+      {
+        "ja": "何度も書き直したあげく、結局最初の案に戻ったんですか。",
+        "furigana": "{何度|なんど}も{書|か}き{直|なお}したあげく、{結局|けっきょく}{最初|さいしょ}の{案|あん}に{戻|もど}ったんですか。",
+        "en": "After rewriting it so many times, you ended up going back to the first draft?",
+        "zhHant": "改寫了那麼多次，結果又回到最初的方案了嗎？"
+      }
+    ],
+    "similar": ["n2-g-132", "n3-g-013", "n4-g-032", "n2-g-134"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あちこちの店を（　）あげく、結局最初の店で買った。",
+        "furigana": "あちこちの{店|みせ}を（　）あげく、{結局|けっきょく}{最初|さいしょ}の{店|みせ}で{買|か}った。",
+        "options": ["{見|み}て{回|まわ}る", "{見|み}て{回|まわ}ろう", "{見|み}て{回|まわ}った", "{見|み}て{回|まわ}って"],
+        "answer": 2,
+        "en": "After going around shop after shop, I ended up buying it at the first one.",
+        "zhHant": "逛了一家又一家，結果還是在第一家買了。"
+      },
+      {
+        "kind": "form",
+        "ja": "さんざん悩んだ（　）、彼女は留学をあきらめた。",
+        "furigana": "さんざん{悩|なや}んだ（　）、{彼女|かのじょ}は{留学|りゅうがく}をあきらめた。",
+        "options": ["とたん", "あげく", "うちに", "ついでに"],
+        "answer": 1,
+        "en": "After agonising over it for a long time, she gave up on studying abroad.",
+        "zhHant": "苦惱了好久，最後她放棄了留學。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{部長|ぶちょう}は{会議|かいぎ}で{一時間|いちじかん}も",
+        "pieces": ["{話|はな}した", "あげく", "{結論|けつろん}を", "{出|だ}さず"],
+        "suffix": "に{帰|かえ}ってしまった。",
+        "en": "The manager talked for a whole hour in the meeting and then went home without reaching any conclusion.",
+        "zhHant": "部長在會議上講了整整一個小時，最後卻沒做出結論就回去了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-132",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜末（に）",
+    "formation": "Vた形 + 末（に）／N + の + 末（に）（末＝すえ）",
+    "meaning": {
+      "en": "after (much …), finally; as the outcome of",
+      "zhHant": "經過…之後（終於）…；…的結果"
+    },
+    "explanation": {
+      "en": "末（に） (read すえ, 'end') presents the final outcome reached after a long period of effort, thought or struggle: 家族と何度も話し合った末に、手術を受けることにした ('After talking it over many times with my family, I decided to have the operation'). It follows the た-form or a noun with の (三年間の研究の末), and 〜末の + noun is also common (悩んだ末の結論). It is formal and frequent in news and writing.",
+      "zhHant": "「末（に）」（唸作「すえ」，意思是『最後』）表示經過長時間的努力、思考或奮鬥後，最終得到的結果：「家族と何度も話し合った末に、手術を受けることにした」（和家人討論了好幾次之後，決定接受手術）。前面接「た」形或「名詞＋の」（「三年間の研究の末」），也常用「〜末の＋名詞」（「悩んだ末の結論」）。語氣正式，常見於新聞和書面。"
+    },
+    "notes": {
+      "en": "Unlike あげく, which complains about a bad ending, 末 is neutral or positive and stresses the effort behind the result, so it suits success stories. Don't confuse it with 週末 or 月末, where 末 is read まつ. Compare N3 〜たところ, which reports a result found by chance. English 'after much …, finally' and Chinese 經過…終於… are close.",
+      "zhHant": "「あげく」是在抱怨不好的結果，「末」則中性或正面，強調結果背後付出的努力，適合用在成功的故事上。不要和「週末」「月末」搞混，那裡的「末」唸「まつ」。請和N3的「〜たところ」（偶然得知的結果）比較。中文的『經過…終於…』很接近。"
+    },
+    "keys": ["[ただの]末"],
+    "examples": [
+      {
+        "ja": "家族と何度も話し合った末に、父は手術を受けることにした。",
+        "furigana": "{家族|かぞく}と{何度|なんど}も{話|はな}し{合|あ}った{末|すえ}に、{父|ちち}は{手術|しゅじゅつ}を{受|う}けることにした。",
+        "en": "After talking it over with the family many times, my father decided to have the operation.",
+        "zhHant": "和家人討論了好幾次之後，父親決定接受手術。"
+      },
+      {
+        "ja": "三年間の研究の末、ついに新しい薬が完成した。",
+        "furigana": "{三年間|さんねんかん}の{研究|けんきゅう}の{末|すえ}、ついに{新|あたら}しい{薬|くすり}が{完成|かんせい}した。",
+        "en": "After three years of research, the new drug was finally completed.",
+        "zhHant": "經過三年的研究，新藥終於完成了。"
+      },
+      {
+        "ja": "長い間悩んだ末に出した結論ですから、後悔はしていません。",
+        "furigana": "{長|なが}い{間|あいだ}{悩|なや}んだ{末|すえ}に{出|だ}した{結論|けつろん}ですから、{後悔|こうかい}はしていません。",
+        "en": "It's a conclusion I reached after agonising for a long time, so I have no regrets.",
+        "zhHant": "這是我苦惱了很久之後做出的結論，所以並不後悔。"
+      },
+      {
+        "ja": "激しい試合の末、日本チームが二対一で勝った。",
+        "furigana": "{激|はげ}しい{試合|しあい}の{末|すえ}、{日本|にほん}チームが{二対一|にたいいち}で{勝|か}った。",
+        "en": "After a fierce match, the Japanese team won 2–1.",
+        "zhHant": "經過一場激烈的比賽，日本隊以二比一獲勝。"
+      }
+    ],
+    "similar": ["n2-g-131", "n3-g-013", "n2-g-134"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "長い（　）末、やっと新しい商品が完成した。",
+        "furigana": "{長|なが}い（　）{末|すえ}、やっと{新|あたら}しい{商品|しょうひん}が{完成|かんせい}した。",
+        "options": ["{研究|けんきゅう}な", "{研究|けんきゅう}だ", "{研究|けんきゅう}", "{研究|けんきゅう}の"],
+        "answer": 3,
+        "en": "After long research, the new product was finally completed.",
+        "zhHant": "經過長期的研究，新產品終於完成了。"
+      },
+      {
+        "kind": "form",
+        "ja": "いろいろ考えた（　）、会社を辞めて留学することに決めた。",
+        "furigana": "いろいろ{考|かんが}えた（　）、{会社|かいしゃ}を{辞|や}めて{留学|りゅうがく}することに{決|き}めた。",
+        "options": ["{末|すえ}に", "とたん", "ついでに", "うちに"],
+        "answer": 0,
+        "en": "After thinking it over carefully, I decided to quit my job and study abroad.",
+        "zhHant": "經過多方考慮，我決定辭職去留學。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{社長|しゃちょう}は{長|なが}い{間|あいだ}{悩|なや}んだ",
+        "pieces": ["{末|すえ}に", "{工場|こうじょう}を", "{閉|し}める", "ことに"],
+        "suffix": "した。",
+        "en": "After agonising for a long time, the company president decided to close the factory.",
+        "zhHant": "社長苦惱了很久，最後決定關閉工廠。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-133",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜きり／〜っきり",
+    "formation": "Vた形 + きり（〜ない）／N・数量 + きり／っきり（これ・それ・あれ + きり）",
+    "meaning": {
+      "en": "(1) since …, (not) since then; (2) only, just",
+      "zhHant": "（1）…之後就（再也沒…）；（2）只有…；僅…"
+    },
+    "explanation": {
+      "en": "きり has two main uses. After the た-form and followed by a negative, it says the expected next step never came: 兄は朝出かけたきり、まだ帰ってこない ('My brother went out this morning and still hasn't come back'). After a noun or number it means 'only, no more than': 二人きりで話したい ('I want to talk just the two of us'), 一度きりの人生 ('the only life you get'). それきり and あれきり mean 'since then', and っきり is the more emphatic spoken form (二人っきり).",
+      "zhHant": "「きり」主要有兩種用法。接在「た」形後面、後接否定時，表示之後該發生的事一直沒發生：「兄は朝出かけたきり、まだ帰ってこない」（哥哥早上出門後，到現在都還沒回來）。接在名詞或數量詞後面表示『只有、僅僅』：「二人きりで話したい」（想兩個人單獨談談）、「一度きりの人生」（只有一次的人生）。「それきり」「あれきり」是『從那之後』，「っきり」是語氣更強的口語說法（「二人っきり」）。"
+    },
+    "notes": {
+      "en": "In the 'since then' use, the second half must be a negative or an unchanged state (✗ 出かけたきり、すぐ帰ってきた). Compared with だけ, きり stresses that nothing more follows and often sounds lonely or final. Compare N3 〜っぱなし, which is about leaving something in a state (つけっぱなし). はっきり and すっきり are separate words, not this pattern. Chinese 自從…就再也沒… and 只有…而已 match the two uses.",
+      "zhHant": "表示『之後就沒有…』時，後半句必須是否定或沒有改變的狀態（✗「出かけたきり、すぐ帰ってきた」）。和「だけ」相比，「きり」強調之後再也沒有其他，常帶有寂寞或一去不返的感覺。請和N3的「〜っぱなし」（「つけっぱなし」：一直開著不管）比較。「はっきり」「すっきり」是另外的詞，不是這個句型。中文的『自從…就再也沒…』和『只有…而已』分別對應兩種用法。"
+    },
+    "keys": ["っきり", "きり"],
+    "examples": [
+      {
+        "ja": "兄は朝早く出かけたきり、夜になってもまだ帰ってこない。",
+        "furigana": "{兄|あに}は{朝早|あさはや}く{出|で}かけたきり、{夜|よる}になってもまだ{帰|かえ}ってこない。",
+        "en": "My older brother went out early this morning and still hasn't come back, even though it's night now.",
+        "zhHant": "哥哥一大早出門後，到了晚上都還沒回來。"
+      },
+      {
+        "ja": "久しぶりに、母と二人っきりで温泉旅行に出かけました。",
+        "furigana": "{久|ひさ}しぶりに、{母|はは}と{二人|ふたり}っきりで{温泉|おんせん}{旅行|りょこう}に{出|で}かけました。",
+        "en": "For the first time in a long while, my mother and I went on a hot-spring trip, just the two of us.",
+        "zhHant": "隔了好久，我和媽媽兩個人單獨去泡溫泉旅行。"
+      },
+      {
+        "ja": "一度きりの人生だから、やりたいことは全部やってみたい。",
+        "furigana": "{一度|いちど}きりの{人生|じんせい}だから、やりたいことは{全部|ぜんぶ}やってみたい。",
+        "en": "You only live once, so I want to try everything I want to do.",
+        "zhHant": "人生只有一次，所以想做的事我都想嘗試看看。"
+      },
+      {
+        "ja": "あの本、去年買ったきりで、まだ一度も開いていないんじゃない？",
+        "furigana": "あの{本|ほん}、{去年|きょねん}{買|か}ったきりで、まだ{一度|いちど}も{開|ひら}いていないんじゃない？",
+        "en": "Didn't you buy that book last year and never even open it?",
+        "zhHant": "那本書你去年買了之後，就一次都沒翻開過吧？"
+      }
+    ],
+    "similar": ["n3-g-088", "n4-g-084", "n5-g-072", "n2-g-134"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "父は一年前に入院した（　）、まだ家に戻っていない。",
+        "furigana": "{父|ちち}は{一年前|いちねんまえ}に{入院|にゅういん}した（　）、まだ{家|いえ}に{戻|もど}っていない。",
+        "options": ["きり", "とたん", "ばかり", "うちに"],
+        "answer": 0,
+        "en": "My father went into hospital a year ago and still hasn't come home.",
+        "zhHant": "父親一年前住院之後，到現在都還沒回家。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼女とは、高校を卒業した時に（　）きり、一度も会っていない。",
+        "furigana": "{彼女|かのじょ}とは、{高校|こうこう}を{卒業|そつぎょう}した{時|とき}に（　）きり、{一度|いちど}も{会|あ}っていない。",
+        "options": ["{会|あ}う", "{会|あ}って", "{会|あ}った", "{会|あ}おう"],
+        "answer": 2,
+        "en": "I last saw her when we graduated from high school and haven't seen her once since.",
+        "zhHant": "我和她從高中畢業時見過之後，就再也沒見過面。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{弟|おとうと}は{朝|あさ}から{自分|じぶん}の{部屋|へや}に",
+        "pieces": ["{入|はい}った", "きり", "{出|で}て", "こない"],
+        "suffix": "んです。",
+        "en": "My younger brother went into his room this morning and hasn't come out since.",
+        "zhHant": "弟弟從早上進了自己的房間之後，就一直沒出來。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-134",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜ずじまい",
+    "formation": "Vない形（ないを取る）+ ずじまい（だ／になる／で）（する → せずじまい）",
+    "meaning": {
+      "en": "ended up never (doing); never got to",
+      "zhHant": "到最後還是沒…；終究沒能…"
+    },
+    "explanation": {
+      "en": "ずじまい says that something you meant or wanted to do never happened, and now the chance has passed: 京都に三年も住んでいたのに、結局有名なお寺には行かずじまいだった ('I lived in Kyoto for three years but never got around to visiting the famous temples'). Attach ず to the ない-stem (行かず, 言えず); する becomes せずじまい. It is usually in the past, often with 結局, and carries a feeling of regret.",
+      "zhHant": "「ずじまい」表示原本打算或想做的事一直沒做成，而且機會已經過去了：「京都に三年も住んでいたのに、結局有名なお寺には行かずじまいだった」（在京都住了三年，結果有名的寺廟還是沒去成）。動詞「ない」形去掉「ない」加「ず」（「行かず」「言えず」），「する」變成「せずじまい」。通常用過去式，常和「結局」一起用，帶有遺憾的感覺。"
+    },
+    "notes": {
+      "en": "〜なかった just reports that something didn't happen; ずじまい adds that you had meant to and now it's too late. N4 〜ないまま describes a state that simply continues. Don't say しずじまい: the ず-form of する is せず. It is used in both speech and writing; English 'never got around to …' and Chinese 終究沒… are close.",
+      "zhHant": "「〜なかった」只是陳述沒發生；「ずじまい」則多了『本來想做，現在已經來不及了』的意思。N4的「〜ないまま」是描述持續著、沒有改變的狀態。不要說「しずじまい」，「する」的「ず」形是「せず」。口語、書面都能用；中文的『終究沒…』『到最後都沒…』很接近。"
+    },
+    "keys": ["ずじまい"],
+    "examples": [
+      {
+        "ja": "京都に三年も住んでいたのに、結局有名なお寺には行かずじまいだった。",
+        "furigana": "{京都|きょうと}に{三年|さんねん}も{住|す}んでいたのに、{結局|けっきょく}{有名|ゆうめい}なお{寺|てら}には{行|い}かずじまいだった。",
+        "en": "I lived in Kyoto for three whole years, but in the end I never got around to visiting the famous temples.",
+        "zhHant": "在京都住了整整三年，結果有名的寺廟還是沒去成。"
+      },
+      {
+        "ja": "旅行中は忙しくて、持っていった本も結局読まずじまいだった。",
+        "furigana": "{旅行中|りょこうちゅう}は{忙|いそが}しくて、{持|も}っていった{本|ほん}も{結局|けっきょく}{読|よ}まずじまいだった。",
+        "en": "I was so busy during the trip that I never even read the book I'd taken along.",
+        "zhHant": "旅行期間太忙了，結果帶去的書也一直沒看。"
+      },
+      {
+        "ja": "彼女に気持ちを伝えようと思っていたが、言えずじまいで卒業してしまった。",
+        "furigana": "{彼女|かのじょ}に{気持|きも}ちを{伝|つた}えようと{思|おも}っていたが、{言|い}えずじまいで{卒業|そつぎょう}してしまった。",
+        "en": "I'd meant to tell her how I felt, but I graduated without ever managing to say it.",
+        "zhHant": "本來想向她表白，結果到畢業都沒能說出口。"
+      },
+      {
+        "ja": "結局、あの人の名前は聞かずじまいだったんですか。",
+        "furigana": "{結局|けっきょく}、あの{人|ひと}の{名前|なまえ}は{聞|き}かずじまいだったんですか。",
+        "en": "So you never got around to asking that person's name?",
+        "zhHant": "結果你到最後都沒問那個人的名字嗎？"
+      }
+    ],
+    "similar": ["n2-g-131", "n4-g-085", "n4-g-084", "n2-g-133"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "せっかく沖縄まで行ったのに、雨で一度も海で（　）じまいだった。",
+        "furigana": "せっかく{沖縄|おきなわ}まで{行|い}ったのに、{雨|あめ}で{一度|いちど}も{海|うみ}で（　）じまいだった。",
+        "options": ["{泳|およ}がない", "{泳|およ}いで", "{泳|およ}がず", "{泳|およ}ぎ"],
+        "answer": 2,
+        "en": "I went all the way to Okinawa, but because of the rain I never got to swim in the sea even once.",
+        "zhHant": "難得去了沖繩，卻因為下雨一次都沒能下海游泳。"
+      },
+      {
+        "kind": "form",
+        "ja": "忙しくて、旅行の準備を何も（　）じまいで出発の日になってしまった。",
+        "furigana": "{忙|いそが}しくて、{旅行|りょこう}の{準備|じゅんび}を{何|なに}も（　）じまいで{出発|しゅっぱつ}の{日|ひ}になってしまった。",
+        "options": ["しず", "さず", "せず", "しない"],
+        "answer": 2,
+        "en": "I was so busy that the day of departure came before I'd done any preparation for the trip.",
+        "zhHant": "因為太忙，什麼旅行準備都沒做，就到了出發的日子。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "お{世話|せわ}になった{先生|せんせい}に、{結局|けっきょく}",
+        "pieces": ["お{礼|れい}を", "{言|い}え", "ず", "じまい"],
+        "suffix": "だった。",
+        "en": "In the end, I never managed to thank the teacher who had done so much for me.",
+        "zhHant": "到最後，還是沒能向照顧過我的老師道謝。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-135",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜というより",
+    "formation": "普通形 + というより（も）（N・な形容詞は「だ」が付かないことが多い）",
+    "meaning": {
+      "en": "rather than (saying) …; more … than …",
+      "zhHant": "與其說…（不如說…）"
+    },
+    "explanation": {
+      "en": "〜というより corrects or refines a description: the first word is not quite accurate, and what follows describes the thing better: 今日は涼しいというより寒い ('Today it's not so much cool as cold'). It is often followed by むしろ: 彼女は先生というより、むしろ友達のような存在だ ('She is less a teacher than a friend'). Nouns and な-adjectives usually come without だ.",
+      "zhHant": "「〜というより」用來修正或調整描述：前面的說法不太準確，後面的說法更貼切：「今日は涼しいというより寒い」（今天與其說涼爽，不如說是冷）。後面常接「むしろ」：「彼女は先生というより、むしろ友達のような存在だ」（她與其說是老師，不如說更像朋友）。名詞和「な」形容詞前面通常不加「だ」。"
+    },
+    "notes": {
+      "en": "It compares two ways of describing one thing; to compare two different choices or actions, use 〜よりむしろ. The word order is the reverse of English 'more B than A' but matches Chinese 與其說A，不如說B exactly. In casual speech っていうより or っていうか is common. It is used in both speech and writing.",
+      "zhHant": "它比較的是描述同一件事的兩種說法；要比較兩個不同的選擇或做法，用「〜よりむしろ」。語序和英文 'more B than A' 相反，卻和中文的『與其說A，不如說B』完全一致。輕鬆的口語常說「っていうより」或「っていうか」。口語、書面都能用。"
+    },
+    "keys": ["というより", "っていうより"],
+    "examples": [
+      {
+        "ja": "今日は涼しいというより、少し寒いくらいですね。",
+        "furigana": "{今日|きょう}は{涼|すず}しいというより、{少|すこ}し{寒|さむ}いくらいですね。",
+        "en": "Today it's not so much cool as a bit cold, isn't it?",
+        "zhHant": "今天與其說涼爽，不如說有點冷呢。"
+      },
+      {
+        "ja": "この本は、小説というより作者の日記に近い。",
+        "furigana": "この{本|ほん}は、{小説|しょうせつ}というより{作者|さくしゃ}の{日記|にっき}に{近|ちか}い。",
+        "en": "This book is closer to the author's diary than to a novel.",
+        "zhHant": "這本書與其說是小說，不如說更接近作者的日記。"
+      },
+      {
+        "ja": "彼は怒っているというより、悲しんでいるように見えた。",
+        "furigana": "{彼|かれ}は{怒|おこ}っているというより、{悲|かな}しんでいるように{見|み}えた。",
+        "en": "He looked more sad than angry.",
+        "zhHant": "他看起來與其說是生氣，不如說是難過。"
+      },
+      {
+        "ja": "あの店の料理は、辛いというより、むしろ痛いと思いませんか。",
+        "furigana": "あの{店|みせ}の{料理|りょうり}は、{辛|から}いというより、むしろ{痛|いた}いと{思|おも}いませんか。",
+        "en": "Don't you think the food at that restaurant is more painful than spicy?",
+        "zhHant": "你不覺得那家店的菜與其說是辣，不如說是痛嗎？"
+      }
+    ],
+    "similar": ["n2-g-136", "n3-g-051", "n2-g-042", "n5-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あの店は、レストラン（　）、近所の人が集まる場所になっている。",
+        "furigana": "あの{店|みせ}は、レストラン（　）、{近所|きんじょ}の{人|ひと}が{集|あつ}まる{場所|ばしょ}になっている。",
+        "options": ["というと", "としたら", "について", "というより"],
+        "answer": 3,
+        "en": "That place is less a restaurant than a spot where the neighbours gather.",
+        "zhHant": "那家店與其說是餐廳，不如說已經成了街坊鄰居聚會的地方。"
+      },
+      {
+        "kind": "form",
+        "ja": "この仕事は、難しい（　）めんどうなんです。",
+        "furigana": "この{仕事|しごと}は、{難|むずか}しい（　）めんどうなんです。",
+        "options": ["からには", "ついでに", "とたんに", "というより"],
+        "answer": 3,
+        "en": "This job isn't so much difficult as it is tedious.",
+        "zhHant": "這份工作與其說難，不如說是麻煩。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{山田|やまだ}さんは{上司|じょうし}",
+        "pieces": ["というより", "{何|なん}でも", "{相談|そうだん}できる", "{先輩|せんぱい}の"],
+        "suffix": "ような{存在|そんざい}です。",
+        "en": "Mr. Yamada is less a boss than a senior colleague I can talk to about anything.",
+        "zhHant": "山田先生與其說是上司，不如說像個什麼都能商量的前輩。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-136",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜よりむしろ",
+    "formation": "N／V辞書形 + より（も）むしろ",
+    "meaning": {
+      "en": "rather (than); B rather than A; if anything",
+      "zhHant": "與其…不如…；比起…，倒不如說…；反而"
+    },
+    "explanation": {
+      "en": "〜よりむしろ compares two options and says the second is more fitting, often against what people would expect: この問題の原因は、機械よりむしろ人のミスにある ('The cause of this problem lies in human error rather than the machines'). It follows a noun or a dictionary-form verb, and よりもむしろ is also common. むしろ can also start a new sentence to mean 'if anything, …' or 'on the contrary, …'.",
+      "zhHant": "「〜よりむしろ」比較兩個選項，表示後者比較貼切，而且常常和一般人的預期相反：「この問題の原因は、機械よりむしろ人のミスにある」（這個問題的原因與其說在機器，不如說在人為疏失）。前面接名詞或動詞辭書形，也常說「よりもむしろ」。「むしろ」也可以放在句首，表示『倒不如說…』『反而…』。"
+    },
+    "notes": {
+      "en": "むしろ signals 'contrary to what you might think', so it is used when the second choice is surprising, not for simple preferences like 'tea rather than coffee' (for that, AよりBのほうが is enough). Compare 〜くらいなら, which rejects the first option with strong dislike, and 〜というより, which picks a better word for one thing. It is neutral to slightly formal and common in essays and opinions.",
+      "zhHant": "「むしろ」帶有『和你想的相反』的語氣，所以用在第二個選項令人意外時，而不是『比起咖啡更想喝茶』這種單純的偏好（那用「AよりBのほうが」就夠了）。請和「〜くらいなら」比較，那是帶強烈厭惡地否定前者；「〜というより」則是為同一件事選擇更貼切的說法。語氣中性或稍正式，常見於隨筆和評論。"
+    },
+    "keys": ["より(も)?むしろ"],
+    "examples": [
+      {
+        "ja": "この問題の原因は、機械よりむしろ人のミスにあると思う。",
+        "furigana": "この{問題|もんだい}の{原因|げんいん}は、{機械|きかい}よりむしろ{人|ひと}のミスにあると{思|おも}う。",
+        "en": "I think the cause of this problem lies in human error rather than in the machines.",
+        "zhHant": "我認為這個問題的原因與其說在機器，不如說在人為疏失。"
+      },
+      {
+        "ja": "疲れているときは、ただ寝るよりむしろ軽く運動したほうが元気になるそうだ。",
+        "furigana": "{疲|つか}れているときは、ただ{寝|ね}るよりむしろ{軽|かる}く{運動|うんどう}したほうが{元気|げんき}になるそうだ。",
+        "en": "Apparently, when you're tired, light exercise will refresh you more than simply sleeping.",
+        "zhHant": "聽說累的時候，與其只是睡覺，不如稍微運動一下反而更有精神。"
+      },
+      {
+        "ja": "この町の魅力は、観光地よりもむしろ、人々の普段の暮らしにある。",
+        "furigana": "この{町|まち}の{魅力|みりょく}は、{観光地|かんこうち}よりもむしろ、{人々|ひとびと}の{普段|ふだん}の{暮|く}らしにある。",
+        "en": "This town's charm lies not so much in its tourist spots as in the everyday lives of its people.",
+        "zhHant": "這個小鎮的魅力，與其說在觀光景點，不如說在人們平常的生活中。"
+      },
+      {
+        "ja": "若い人たちは、車を買うよりむしろ、旅行や経験にお金を使いたいと考えているようだ。",
+        "furigana": "{若|わか}い{人|ひと}たちは、{車|くるま}を{買|か}うよりむしろ、{旅行|りょこう}や{経験|けいけん}にお{金|かね}を{使|つか}いたいと{考|かんが}えているようだ。",
+        "en": "Young people seem to want to spend their money on travel and experiences rather than on buying a car.",
+        "zhHant": "年輕人似乎比較想把錢花在旅行和體驗上，而不是買車。"
+      }
+    ],
+    "similar": ["n2-g-135", "n2-g-121", "n5-g-067", "n4-g-088"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "言葉を覚えるには、教科書を読む（　）、その国の人と話すほうが早い。",
+        "furigana": "{言葉|ことば}を{覚|おぼ}えるには、{教科書|きょうかしょ}を{読|よ}む（　）、その{国|くに}の{人|ひと}と{話|はな}すほうが{早|はや}い。",
+        "options": ["よりむしろ", "からには", "ばかりか", "わりに"],
+        "answer": 0,
+        "en": "To learn a language, talking with people from that country is faster than reading textbooks.",
+        "zhHant": "要學會一種語言，與其讀教科書，不如和當地人交談來得快。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この映画は、子ども（　）むしろ大人に見てほしい。",
+        "furigana": "この{映画|えいが}は、{子|こ}ども（　）むしろ{大人|おとな}に{見|み}てほしい。",
+        "options": ["から", "ほど", "より", "まで"],
+        "answer": 2,
+        "en": "I'd like adults, rather than children, to see this film.",
+        "zhHant": "這部電影與其給小孩看，我更希望大人來看。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}の{成功|せいこう}は、",
+        "pieces": ["{才能|さいのう}", "より", "むしろ", "{努力|どりょく}の"],
+        "suffix": "{結果|けっか}だと{言|い}える。",
+        "en": "His success can be said to be the result of hard work rather than talent.",
+        "zhHant": "他的成功，與其說是靠天分，不如說是努力的結果。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-137",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜やら〜やら",
+    "formation": "N／V辞書形／い形容詞 + やら、N／V辞書形／い形容詞 + やら",
+    "meaning": {
+      "en": "what with … and …; … and … (among other things)",
+      "zhHant": "又是…又是…；…啦…啦"
+    },
+    "explanation": {
+      "en": "〜やら〜やら lists a couple of examples out of many, suggesting there was a lot going on, usually more than one could comfortably handle: 引っ越しの準備やら仕事やらで、最近ほとんど寝ていない ('What with preparing for the move and work, I've hardly slept lately'). It often ends in で plus the result (忙しい, 大変だ). With adjectives of feeling it describes mixed emotions: うれしいやら恥ずかしいやら ('glad and embarrassed at the same time').",
+      "zhHant": "「〜やら〜やら」從許多事情中舉出兩三個例子，暗示事情很多、應付不來：「引っ越しの準備やら仕事やらで、最近ほとんど寝ていない」（又是準備搬家又是工作，最近幾乎沒睡）。後面常接「で」再說出結果（「忙しい」「大変だ」）。接表示情感的形容詞時，表示百感交集：「うれしいやら恥ずかしいやら」（又高興又難為情）。"
+    },
+    "notes": {
+      "en": "N4 〜とか〜とか and N5 〜や〜など simply list examples, while やら〜やら suggests chaos, trouble or mixed feelings, so it sounds odd for a calm list (✗ 冷蔵庫には牛乳やら卵やらがある, unless the fridge is overflowing). It is used in both speech and writing. Chinese 又是…又是… captures the hectic feeling well.",
+      "zhHant": "N4的「〜とか〜とか」和N5的「〜や〜など」只是單純舉例；「やら〜やら」則暗示忙亂、麻煩或百感交集，所以用在平淡的列舉上會很奇怪（✗「冷蔵庫には牛乳やら卵やらがある」，除非冰箱塞爆了）。口語、書面都能用。中文的『又是…又是…』很能表達那種忙亂的感覺。"
+    },
+    "keys": ["やら"],
+    "examples": [
+      {
+        "ja": "引っ越しの準備やら仕事やらで、最近ほとんど寝ていない。",
+        "furigana": "{引|ひ}っ{越|こ}しの{準備|じゅんび}やら{仕事|しごと}やらで、{最近|さいきん}ほとんど{寝|ね}ていない。",
+        "en": "What with getting ready to move and work, I've hardly slept lately.",
+        "zhHant": "又是準備搬家又是工作，最近幾乎都沒睡。"
+      },
+      {
+        "ja": "結婚式でスピーチを頼まれて、うれしいやら恥ずかしいやら、複雑な気持ちだった。",
+        "furigana": "{結婚式|けっこんしき}でスピーチを{頼|たの}まれて、うれしいやら{恥|は}ずかしいやら、{複雑|ふくざつ}な{気持|きも}ちだった。",
+        "en": "When I was asked to give a speech at the wedding, I felt glad and embarrassed at the same time.",
+        "zhHant": "被邀請在婚禮上致詞，又高興又難為情，心情很複雜。"
+      },
+      {
+        "ja": "台風の日は、電車は止まるやら停電するやらで、本当に大変でしたね。",
+        "furigana": "{台風|たいふう}の{日|ひ}は、{電車|でんしゃ}は{止|と}まるやら{停電|ていでん}するやらで、{本当|ほんとう}に{大変|たいへん}でしたね。",
+        "en": "On the day of the typhoon, what with the trains stopping and the power going out, it was really rough, wasn't it?",
+        "zhHant": "颱風那天，又是電車停駛又是停電，真是辛苦呢。"
+      },
+      {
+        "ja": "旅行中は財布をなくすやら道に迷うやらで、ひどい目にあった。",
+        "furigana": "{旅行中|りょこうちゅう}は{財布|さいふ}をなくすやら{道|みち}に{迷|まよ}うやらで、ひどい{目|め}にあった。",
+        "en": "What with losing my wallet and getting lost, I had a terrible time on the trip.",
+        "zhHant": "旅行時又是弄丟錢包又是迷路，真是倒楣透了。"
+      }
+    ],
+    "similar": ["n4-g-071", "n5-g-012", "n4-g-065"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試験やら（　）やらで、今月は本当に忙しい。",
+        "furigana": "{試験|しけん}やら（　）やらで、{今月|こんげつ}は{本当|ほんとう}に{忙|いそが}しい。",
+        "options": ["レポートの", "レポートだ", "レポートに", "レポート"],
+        "answer": 3,
+        "en": "What with exams and reports, I'm really busy this month.",
+        "zhHant": "又是考試又是報告，這個月真的很忙。"
+      },
+      {
+        "kind": "form",
+        "ja": "久しぶりに昔の友達に会えて、（　）やら懐かしいやらで、胸がいっぱいになった。",
+        "furigana": "{久|ひさ}しぶりに{昔|むかし}の{友達|ともだち}に{会|あ}えて、（　）やら{懐|なつ}かしいやらで、{胸|むね}がいっぱいになった。",
+        "options": ["うれしく", "うれしくて", "うれしい", "うれしさ"],
+        "answer": 2,
+        "en": "Seeing my old friends again after so long, I felt so happy and nostalgic that my heart was full.",
+        "zhHant": "隔了好久終於見到老朋友，又高興又懷念，內心百感交集。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{初|はじ}めての{一人|ひとり}{暮|ぐ}らしは、{料理|りょうり}",
+        "pieces": ["やら", "{洗濯|せんたく}", "やらで", "{毎日|まいにち}"],
+        "suffix": "{忙|いそが}しい。",
+        "en": "Living alone for the first time, what with cooking and laundry, I'm busy every day.",
+        "zhHant": "第一次一個人住，又是做飯又是洗衣服，每天都很忙。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-138",
+    "level": "N2",
+    "lesson": 18,
+    "pattern": "〜にひきかえ",
+    "formation": "N + にひきかえ／普通形 + の + にひきかえ（な形容詞・N：〜なのにひきかえ）",
+    "meaning": {
+      "en": "in (sharp) contrast to; unlike",
+      "zhHant": "與…相反；和…相比，…卻…"
+    },
+    "explanation": {
+      "en": "〜にひきかえ sets two opposite people, things or situations side by side, usually with the speaker's judgement: one is praised and the other criticised: まじめな兄にひきかえ、弟は遊んでばかりいる ('Unlike his serious older brother, the younger one does nothing but play'). It follows a noun, or a clause with の: 去年は雨ばかりだったのにひきかえ、今年は晴れの日が続いている.",
+      "zhHant": "「〜にひきかえ」把兩個相反的人、事物或狀況放在一起對比，通常帶有說話者的評價：一方被稱讚，另一方被批評：「まじめな兄にひきかえ、弟は遊んでばかりいる」（和認真的哥哥相反，弟弟整天只顧著玩）。前面接名詞，或接句子再加「の」：「去年は雨ばかりだったのにひきかえ、今年は晴れの日が続いている」。"
+    },
+    "notes": {
+      "en": "N3 〜に対して and 〜に比べて compare objectively; にひきかえ is subjective, and the second half is usually the side the speaker finds disappointing (or, less often, much better). For a neutral comparison of facts, such as population figures, use 〜に比べて instead. It is somewhat formal and common in writing, but also appears in emotional speech. Chinese 和…相反 or 相較於…卻… is close.",
+      "zhHant": "N3的「〜に対して」「〜に比べて」是客觀比較；「にひきかえ」是主觀的，後半句通常是說話者覺得失望（偶爾是好很多）的一方。像人口數字這類中性的事實比較，要改用「〜に比べて」。語氣稍正式，常見於書面，也會出現在帶情緒的口語中。中文的『和…相反』『相較於…卻…』很接近。"
+    },
+    "keys": ["にひきかえ"],
+    "examples": [
+      {
+        "ja": "まじめな兄にひきかえ、弟は毎日遊んでばかりいる。",
+        "furigana": "まじめな{兄|あに}にひきかえ、{弟|おとうと}は{毎日|まいにち}{遊|あそ}んでばかりいる。",
+        "en": "Unlike his serious older brother, the younger brother does nothing but play every day.",
+        "zhHant": "和認真的哥哥相反，弟弟每天只顧著玩。"
+      },
+      {
+        "ja": "去年の夏は雨ばかりだったのにひきかえ、今年は晴れの日が続いている。",
+        "furigana": "{去年|きょねん}の{夏|なつ}は{雨|あめ}ばかりだったのにひきかえ、{今年|ことし}は{晴|は}れの{日|ひ}が{続|つづ}いている。",
+        "en": "In contrast to last summer, when it rained all the time, this year we've had one sunny day after another.",
+        "zhHant": "和去年夏天一直下雨相反，今年持續都是晴天。"
+      },
+      {
+        "ja": "にぎやかだった昔にひきかえ、今の商店街は人も少なく、寂しくなった。",
+        "furigana": "にぎやかだった{昔|むかし}にひきかえ、{今|いま}の{商店街|しょうてんがい}は{人|ひと}も{少|すく}なく、{寂|さび}しくなった。",
+        "en": "Compared with the lively old days, the shopping street now has few people and has become a lonely place.",
+        "zhHant": "和從前的熱鬧相比，現在的商店街人潮稀少，變得冷清了。"
+      },
+      {
+        "ja": "よく働く新入社員にひきかえ、ベテランの人たちはどうしてあんなにやる気がないんでしょうか。",
+        "furigana": "よく{働|はたら}く{新入|しんにゅう}{社員|しゃいん}にひきかえ、ベテランの{人|ひと}たちはどうしてあんなにやる{気|き}がないんでしょうか。",
+        "en": "Unlike the hard-working new employees, why are the veterans so unmotivated?",
+        "zhHant": "和認真工作的新進員工相比，為什麼資深的人卻那麼沒幹勁呢？"
+      }
+    ],
+    "similar": ["n3-g-044", "n3-g-047", "n3-g-039", "n2-g-135"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明るくておしゃべりな姉（　）、妹はおとなしくて人前で話すのが苦手だ。",
+        "furigana": "{明|あか}るくておしゃべりな{姉|あね}（　）、{妹|いもうと}はおとなしくて{人前|ひとまえ}で{話|はな}すのが{苦手|にがて}だ。",
+        "options": ["にひきかえ", "にとって", "について", "によって"],
+        "answer": 0,
+        "en": "Unlike her cheerful, talkative older sister, the younger sister is quiet and not good at speaking in front of people.",
+        "zhHant": "和開朗健談的姊姊相反，妹妹很文靜，不擅長在人前說話。"
+      },
+      {
+        "kind": "particle",
+        "ja": "去年は売り上げが大きく伸びた（　）にひきかえ、今年はかなり減っている。",
+        "furigana": "{去年|きょねん}は{売|う}り{上|あ}げが{大|おお}きく{伸|の}びた（　）にひきかえ、{今年|ことし}はかなり{減|へ}っている。",
+        "options": ["が", "を", "で", "の"],
+        "answer": 3,
+        "en": "In contrast to last year, when sales grew a lot, this year they have dropped considerably.",
+        "zhHant": "和去年銷售額大幅成長相反，今年下滑了不少。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{便利|べんり}な{都会|とかい}の{生活|せいかつ}",
+        "pieces": ["に", "ひきかえ", "{田舎|いなか}は", "{車|くるま}が"],
+        "suffix": "ないと{生活|せいかつ}できない。",
+        "en": "Unlike convenient city life, in the countryside you can't get by without a car.",
+        "zhHant": "和便利的都市生活相反，在鄉下沒有車就無法生活。"
+      }
+    ]
+  }
+]

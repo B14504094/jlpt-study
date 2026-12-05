@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "n2-v-0841",
+    "zh": [
+      "相信",
+      "信奉",
+      "信任"
+    ],
+    "ex": {
+      "ja": "周りに反対されても、彼は自分の信ずる道を進んだ。",
+      "furigana": "{周|まわ}りに{反対|はんたい}されても、{彼|かれ}は{自分|じぶん}の{信|しん}ずる{道|みち}を{進|すす}んだ。",
+      "target": "信ずる",
+      "en": "Even though the people around him were against it, he followed the path he believed in.",
+      "zh": "即使周圍的人反對，他仍然走自己相信的道路。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 3,
+    "note": "Formal, written variant of 信じる, which is far more common. It conjugates like 信じる (信じない, 信じて), not as a plain 一段 verb: base.json gives pos v1 / verbGroup 2, but JMdict class is vz (ずる verb)."
+  },
+  {
+    "id": "n2-v-0842",
+    "zh": [
+      "申請"
+    ],
+    "ex": {
+      "ja": "ビザを申請するときは、パスポートと写真が必要です。",
+      "furigana": "ビザを{申請|しんせい}するときは、パスポートと{写真|しゃしん}が{必要|ひつよう}です。",
+      "target": "申請する",
+      "en": "When you apply for a visa, you need your passport and a photo.",
+      "zh": "申請簽證時需要護照和照片。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 1,
+    "note": "For official applications to an office or authority (ビザ, 補助金, 休暇); applying for a job or a course is 応募 or 申し込む."
+  },
+  {
+    "id": "n2-v-0843",
+    "zh": [
+      "人造",
+      "人工"
+    ],
+    "ex": {
+      "ja": "この湖は自然のものではなく、ダムを造ってできた人造湖だ。",
+      "furigana": "この{湖|みずうみ}は{自然|しぜん}のものではなく、ダムを{造|つく}ってできた{人造湖|じんぞうこ}だ。",
+      "target": "人造",
+      "en": "This lake isn't natural; it's a man-made lake created by building a dam.",
+      "zh": "這座湖不是天然的，而是建造水壩後形成的人工湖。"
+    },
+    "tags": [
+      "technology",
+      "nature"
+    ],
+    "freq": 3,
+    "note": "Used in compounds such as 人造湖 and 人造皮革; 人工 (じんこう) is the more general word (人工知能 = AI)."
+  },
+  {
+    "id": "n2-v-0844",
+    "zh": [
+      "床",
+      "臥鋪"
+    ],
+    "ex": {
+      "ja": "寝台列車に乗って、ゆっくり旅をしてみたい。",
+      "furigana": "{寝台|しんだい}{列車|れっしゃ}に{乗|の}って、ゆっくり{旅|たび}をしてみたい。",
+      "target": "寝台",
+      "en": "I'd like to take a sleeper train and travel at a relaxed pace.",
+      "zh": "我想搭臥鋪列車，悠閒地旅行看看。"
+    },
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "freq": 3,
+    "note": "Mostly met in 寝台列車 / 寝台車 (sleeper train); an ordinary bed is ベッド."
+  },
+  {
+    "id": "n2-v-0845",
+    "zh": [
+      "診斷"
+    ],
+    "ex": {
+      "ja": "医者に風邪だと診断されたので、薬を飲んで寝ている。",
+      "furigana": "{医者|いしゃ}に{風邪|かぜ}だと{診断|しんだん}されたので、{薬|くすり}を{飲|の}んで{寝|ね}ている。",
+      "target": "診断された",
+      "en": "The doctor said it's a cold, so I'm taking medicine and staying in bed.",
+      "zh": "醫生診斷是感冒，所以我吃了藥在床上休息。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 1,
+    "note": "健康診断 = a regular health check-up; 診断書 = a doctor's certificate."
+  },
+  {
+    "id": "n2-v-0846",
+    "zh": [
+      "入侵",
+      "闖入"
+    ],
+    "ex": {
+      "ja": "夜中に何者かが事務所に侵入し、パソコンが盗まれた。",
+      "furigana": "{夜中|よなか}に{何者|なにもの}かが{事務所|じむしょ}に{侵入|しんにゅう}し、パソコンが{盗|ぬす}まれた。",
+      "target": "侵入し",
+      "en": "Someone broke into the office during the night, and computers were stolen.",
+      "zh": "半夜有人闖入辦公室，偷走了電腦。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2,
+    "note": "Also for viruses and water (ウイルスの侵入). An army invading a country is usually 侵略 or 侵攻."
+  },
+  {
+    "id": "n2-v-0847",
+    "zh": [
+      "人文科學"
+    ],
+    "ex": {
+      "ja": "文学や歴史、哲学などは人文科学に含まれる。",
+      "furigana": "{文学|ぶんがく}や{歴史|れきし}、{哲学|てつがく}などは{人文|じんぶん}{科学|かがく}に{含|ふく}まれる。",
+      "target": "人文科学",
+      "en": "Literature, history, philosophy and so on belong to the humanities.",
+      "zh": "文學、歷史、哲學等都屬於人文科學。"
+    },
+    "tags": [
+      "school",
+      "culture"
+    ],
+    "freq": 3,
+    "note": "The humanities, as opposed to 社会科学 (social sciences) and 自然科学 (natural sciences)."
+  },
+  {
+    "id": "n2-v-0848",
+    "zh": [
+      "人命"
+    ],
+    "ex": {
+      "ja": "人命にかかわる事故を防ぐため、工場の安全対策を見直した。",
+      "furigana": "{人命|じんめい}にかかわる{事故|じこ}を{防|ふせ}ぐため、{工場|こうじょう}の{安全|あんぜん}{対策|たいさく}を{見直|みなお}した。",
+      "target": "人命",
+      "en": "To prevent accidents that could cost lives, the factory reviewed its safety measures.",
+      "zh": "為了防止危及人命的事故，工廠重新檢討了安全措施。"
+    },
+    "tags": [
+      "society",
+      "health"
+    ],
+    "freq": 2,
+    "note": "Formal, common in the news: 人命救助 (saving lives), 人命にかかわる (life-threatening)."
+  },
+  {
+    "id": "n2-v-0849",
+    "zh": [
+      "深夜",
+      "半夜"
+    ],
+    "ex": {
+      "ja": "深夜まで残業する日が続き、すっかり疲れてしまった。",
+      "furigana": "{深夜|しんや}まで{残業|ざんぎょう}する{日|ひ}が{続|つづ}き、すっかり{疲|つか}れてしまった。",
+      "target": "深夜",
+      "en": "After working overtime late into the night day after day, I'm completely worn out.",
+      "zh": "連續好幾天加班到深夜，我已經累壞了。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0850",
+    "zh": [
+      "森林"
+    ],
+    "ex": {
+      "ja": "日本は国土の約三分の二を森林が占めている。",
+      "furigana": "{日本|にほん}は{国土|こくど}の{約|やく}{三分|さんぶん}の{二|に}を{森林|しんりん}が{占|し}めている。",
+      "target": "森林",
+      "en": "About two thirds of Japan's land is covered by forest.",
+      "zh": "日本約有三分之二的國土被森林覆蓋。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0851",
+    "zh": [
+      "親戚"
+    ],
+    "ex": {
+      "ja": "お正月には、親類が集まってにぎやかに過ごす。",
+      "furigana": "お{正月|しょうがつ}には、{親類|しんるい}が{集|あつ}まってにぎやかに{過|す}ごす。",
+      "target": "親類",
+      "en": "At New Year, our relatives get together and have a lively time.",
+      "zh": "過年時，親戚們會聚在一起熱熱鬧鬧地度過。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 2,
+    "note": "Same meaning as 親戚 (しんせき), which is more common in conversation."
+  },
+  {
+    "id": "n2-v-0852",
+    "zh": [
+      "航向",
+      "（前進的）方向、方針"
+    ],
+    "ex": {
+      "ja": "台風を避けるため、船は針路を南に変えた。",
+      "furigana": "{台風|たいふう}を{避|さ}けるため、{船|ふね}は{針路|しんろ}を{南|みなみ}に{変|か}えた。",
+      "target": "針路",
+      "en": "The ship changed course to the south to avoid the typhoon.",
+      "zh": "為了避開颱風，船隻將航向改為往南。"
+    },
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "freq": 3,
+    "note": "The course of a ship or plane (literally 'compass-needle path'). Same sound as 進路 (しんろ), one's path after school or in a career (卒業後の進路)."
+  },
+  {
+    "id": "n2-v-0853",
+    "zh": [
+      "神話"
+    ],
+    "ex": {
+      "ja": "この地方には、山の神についての古い神話が伝わっている。",
+      "furigana": "この{地方|ちほう}には、{山|やま}の{神|かみ}についての{古|ふる}い{神話|しんわ}が{伝|つた}わっている。",
+      "target": "神話",
+      "en": "An old myth about the mountain god has been handed down in this region.",
+      "zh": "這個地區流傳著一個關於山神的古老神話。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3,
+    "note": "Also a widely held belief that isn't true: 安全神話 (the myth that something is perfectly safe)."
+  },
+  {
+    "id": "n2-v-0854",
+    "zh": [
+      "水產"
+    ],
+    "ex": {
+      "ja": "この町は昔から水産業が盛んで、新鮮な魚が安く買える。",
+      "furigana": "この{町|まち}は{昔|むかし}から{水産業|すいさんぎょう}が{盛|さか}んで、{新鮮|しんせん}な{魚|さかな}が{安|やす}く{買|か}える。",
+      "target": "水産",
+      "en": "Fishing has long thrived in this town, so you can buy fresh fish cheaply.",
+      "zh": "這個小鎮自古水產業就很興盛，可以便宜買到新鮮的魚。"
+    },
+    "tags": [
+      "work",
+      "food"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0855",
+    "zh": [
+      "做飯、烹飪",
+      "廚房工作"
+    ],
+    "ex": {
+      "ja": "キャンプ場には炊事場があるので、自分たちで料理ができる。",
+      "furigana": "キャンプ{場|じょう}には{炊事場|すいじば}があるので、{自分|じぶん}たちで{料理|りょうり}ができる。",
+      "target": "炊事",
+      "en": "The campsite has a cooking area, so we can cook for ourselves.",
+      "zh": "露營區有炊事區，可以自己煮飯。"
+    },
+    "tags": [
+      "home",
+      "food"
+    ],
+    "freq": 3,
+    "note": "Housework phrase: 炊事・洗濯・掃除 (cooking, laundry and cleaning)."
+  },
+  {
+    "id": "n2-v-0856",
+    "zh": [
+      "水蒸氣"
+    ],
+    "ex": {
+      "ja": "空気中の水蒸気が冷やされて、雲ができる。",
+      "furigana": "{空気|くうき}{中|ちゅう}の{水蒸気|すいじょうき}が{冷|ひ}やされて、{雲|くも}ができる。",
+      "target": "水蒸気",
+      "en": "Clouds form when water vapor in the air is cooled.",
+      "zh": "空氣中的水蒸氣冷卻後就會形成雲。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0857",
+    "zh": [
+      "氫",
+      "氫氣"
+    ],
+    "ex": {
+      "ja": "水素を燃料にして走る車が、少しずつ増えている。",
+      "furigana": "{水素|すいそ}を{燃料|ねんりょう}にして{走|はし}る{車|くるま}が、{少|すこ}しずつ{増|ふ}えている。",
+      "target": "水素",
+      "en": "Cars that run on hydrogen are gradually becoming more common.",
+      "zh": "以氫為燃料的汽車正逐漸增加。"
+    },
+    "tags": [
+      "nature",
+      "technology"
+    ],
+    "freq": 3,
+    "note": "Japanese names elements differently from Chinese: 水素 = 氫 (hydrogen), 酸素 = 氧 (oxygen), 炭素 = 碳 (carbon)."
+  },
+  {
+    "id": "n2-v-0858",
+    "zh": [
+      "垂直"
+    ],
+    "ex": {
+      "ja": "ロケットは垂直に上昇して、すぐに見えなくなった。",
+      "furigana": "ロケットは{垂直|すいちょく}に{上昇|じょうしょう}して、すぐに{見|み}えなくなった。",
+      "target": "垂直",
+      "en": "The rocket rose straight up and was soon out of sight.",
+      "zh": "火箭垂直上升，很快就看不見了。"
+    },
+    "tags": [
+      "describing",
+      "position"
+    ],
+    "freq": 3,
+    "note": "Opposite 水平 (horizontal)."
+  },
+  {
+    "id": "n2-v-0859",
+    "zh": [
+      "推定",
+      "估計"
+    ],
+    "ex": {
+      "ja": "警察は、火事の原因はたばこの火だと推定している。",
+      "furigana": "{警察|けいさつ}は、{火事|かじ}の{原因|げんいん}はたばこの{火|ひ}だと{推定|すいてい}している。",
+      "target": "推定して",
+      "en": "The police believe the fire was caused by a cigarette.",
+      "zh": "警方推定火災的原因是香菸的火。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Common in news: 推定年齢 (estimated age), 推定〜人 (an estimated … people)."
+  },
+  {
+    "id": "n2-v-0860",
+    "zh": [
+      "水滴",
+      "水珠"
+    ],
+    "ex": {
+      "ja": "冷たいグラスの外側に、水滴がたくさんついている。",
+      "furigana": "{冷|つめ}たいグラスの{外側|そとがわ}に、{水滴|すいてき}がたくさんついている。",
+      "target": "水滴",
+      "en": "Lots of water droplets have formed on the outside of the cold glass.",
+      "zh": "冰涼的玻璃杯外側沾滿了水珠。"
+    },
+    "tags": [
+      "nature",
+      "daily"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0861",
+    "zh": [
+      "水壺",
+      "保溫瓶"
+    ],
+    "ex": {
+      "ja": "遠足の日は、お弁当と水筒を忘れずに持ってきてください。",
+      "furigana": "{遠足|えんそく}の{日|ひ}は、お{弁当|べんとう}と{水筒|すいとう}を{忘|わす}れずに{持|も}ってきてください。",
+      "target": "水筒",
+      "en": "On the day of the school outing, don't forget to bring a packed lunch and a water bottle.",
+      "zh": "遠足那天，請記得帶便當和水壺來。"
+    },
+    "tags": [
+      "daily",
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0862",
+    "zh": [
+      "隨筆",
+      "散文"
+    ],
+    "ex": {
+      "ja": "その作家は、日常の小さな出来事を書いた随筆で知られている。",
+      "furigana": "その{作家|さっか}は、{日常|にちじょう}の{小|ちい}さな{出来事|できごと}を{書|か}いた{随筆|ずいひつ}で{知|し}られている。",
+      "target": "随筆",
+      "en": "That writer is known for essays about small everyday events.",
+      "zh": "那位作家以描寫日常小事的隨筆聞名。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3,
+    "note": "エッセイ is the common modern word."
+  },
+  {
+    "id": "n2-v-0863",
+    "zh": [
+      "水分"
+    ],
+    "ex": {
+      "ja": "暑い日は、こまめに水分をとるようにしてください。",
+      "furigana": "{暑|あつ}い{日|ひ}は、こまめに{水分|すいぶん}をとるようにしてください。",
+      "target": "水分",
+      "en": "On hot days, make sure you drink something regularly.",
+      "zh": "天氣熱的時候，請記得經常補充水分。"
+    },
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "freq": 1,
+    "note": "水分をとる = to drink fluids, stay hydrated."
+  },
+  {
+    "id": "n2-v-0864",
+    "zh": [
+      "水平"
+    ],
+    "ex": {
+      "ja": "棚を取り付けるときは、水平になっているかよく確かめてください。",
+      "furigana": "{棚|たな}を{取|と}り{付|つ}けるときは、{水平|すいへい}になっているかよく{確|たし}かめてください。",
+      "target": "水平",
+      "en": "When you put up a shelf, check carefully that it's level.",
+      "zh": "安裝架子時，請仔細確認是否水平。"
+    },
+    "tags": [
+      "describing",
+      "position"
+    ],
+    "freq": 2,
+    "note": "Only 'horizontal, level'. Chinese 水平 also means a standard or level (生活水平); in Japanese that is 水準 (すいじゅん) or レベル."
+  },
+  {
+    "id": "n2-v-0865",
+    "zh": [
+      "水平線",
+      "（海上的）地平線"
+    ],
+    "ex": {
+      "ja": "水平線の向こうに、真っ赤な太陽が沈んでいった。",
+      "furigana": "{水平線|すいへいせん}の{向|む}こうに、{真|ま}っ{赤|か}な{太陽|たいよう}が{沈|しず}んでいった。",
+      "target": "水平線",
+      "en": "The bright red sun sank below the horizon.",
+      "zh": "火紅的太陽沉入了遠方的海平線。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3,
+    "note": "The horizon over the sea; over land it is 地平線 (ちへいせん)."
+  },
+  {
+    "id": "n2-v-0866",
+    "zh": [
+      "水面"
+    ],
+    "ex": {
+      "ja": "風がやむと、湖の水面に山がきれいに映った。",
+      "furigana": "{風|かぜ}がやむと、{湖|みずうみ}の{水面|すいめん}に{山|やま}がきれいに{映|うつ}った。",
+      "target": "水面",
+      "en": "When the wind died down, the mountains were beautifully reflected on the surface of the lake.",
+      "zh": "風一停，山的倒影就清楚地映在湖面上。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0867",
+    "zh": [
+      "星期三",
+      "週三"
+    ],
+    "ex": {
+      "ja": "来週の水曜は、午後から会議が入っている。",
+      "furigana": "{来週|らいしゅう}の{水曜|すいよう}は、{午後|ごご}から{会議|かいぎ}が{入|はい}っている。",
+      "target": "水曜",
+      "en": "Next Wednesday I have a meeting in the afternoon.",
+      "zh": "下週三下午有一場會議。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2,
+    "note": "Short form of 水曜日 (N5), common in speech and on schedules (月曜, 火曜 …)."
+  },
+  {
+    "id": "n2-v-0868",
+    "zh": [
+      "厚臉皮",
+      "不要臉"
+    ],
+    "ex": {
+      "ja": "列に割り込んでくるなんて、図々しい人だ。",
+      "furigana": "{列|れつ}に{割|わ}り{込|こ}んでくるなんて、{図々|ずうずう}しい{人|ひと}だ。",
+      "target": "図々しい",
+      "en": "Cutting in line like that! What nerve that person has.",
+      "zh": "竟然插隊，真是個厚臉皮的人。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Also written ずうずうしい. 厚かましい is close in meaning."
+  },
+  {
+    "id": "n2-v-0869",
+    "zh": [
+      "一直",
+      "始終",
+      "（距離、程度）遠遠地"
+    ],
+    "ex": {
+      "ja": "子どものころから、ずうっとこの町に住んでいます。",
+      "furigana": "{子|こ}どものころから、ずうっとこの{町|まち}に{住|す}んでいます。",
+      "target": "ずうっと",
+      "en": "I've lived in this town ever since I was a child.",
+      "zh": "我從小就一直住在這個城鎮。"
+    },
+    "tags": [
+      "time",
+      "describing"
+    ],
+    "freq": 3,
+    "note": "Drawn-out, emphatic form of ずっと, used in speech for a very long time or distance."
+  },
+  {
+    "id": "n2-v-0870",
+    "zh": [
+      "最小的孩子",
+      "老幺"
+    ],
+    "ex": {
+      "ja": "私は三人兄弟の末っ子で、小さいころはよく甘やかされた。",
+      "furigana": "{私|わたし}は{三人|さんにん}{兄弟|きょうだい}の{末|すえ}っ{子|こ}で、{小|ちい}さいころはよく{甘|あま}やかされた。",
+      "target": "末っ子",
+      "en": "I'm the youngest of three, so I was often spoiled as a child.",
+      "zh": "我在三個兄弟姊妹中排行最小，小時候常常被寵。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 2,
+    "note": "The eldest child is 長男 / 長女; an only child is 一人っ子."
+  },
+  {
+    "id": "n2-v-0871",
+    "zh": [
+      "絲巾",
+      "（薄）圍巾"
+    ],
+    "ex": {
+      "ja": "母の誕生日に、春らしい色のスカーフを贈った。",
+      "furigana": "{母|はは}の{誕生日|たんじょうび}に、{春|はる}らしい{色|いろ}のスカーフを{贈|おく}った。",
+      "target": "スカーフ",
+      "en": "For my mother's birthday, I gave her a scarf in a springlike colour.",
+      "zh": "媽媽生日時，我送了她一條有春天氣息的絲巾。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 3,
+    "note": "A thin scarf, often silk; a thick winter scarf is マフラー."
+  },
+  {
+    "id": "n2-v-0872",
+    "zh": [
+      "圖鑑"
+    ],
+    "ex": {
+      "ja": "息子は昆虫の図鑑を見るのが大好きだ。",
+      "furigana": "{息子|むすこ}は{昆虫|こんちゅう}の{図鑑|ずかん}を{見|み}るのが{大好|だいす}きだ。",
+      "target": "図鑑",
+      "en": "My son loves looking at his illustrated book of insects.",
+      "zh": "我兒子最喜歡看昆蟲圖鑑。"
+    },
+    "tags": [
+      "school",
+      "hobbies"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0873",
+    "zh": [
+      "空隙",
+      "可乘之機",
+      "疏忽、破綻"
+    ],
+    "ex": {
+      "ja": "店員が目を離した隙に、男は商品を持って逃げた。",
+      "furigana": "{店員|てんいん}が{目|め}を{離|はな}した{隙|すき}に、{男|おとこ}は{商品|しょうひん}を{持|も}って{逃|に}げた。",
+      "target": "隙",
+      "en": "The moment the clerk looked away, the man ran off with the goods.",
+      "zh": "趁店員一不注意，那名男子就拿著商品逃走了。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Phrases: 〜隙に (while someone isn't looking), 隙がない (no openings; flawless), 隙を見せる (to let one's guard down). Same sound as 好き."
+  },
+  {
+    "id": "n2-v-0874",
+    "zh": [
+      "日本柳杉",
+      "杉樹"
+    ],
+    "ex": {
+      "ja": "春になると、杉の花粉で目がかゆくなる人が多い。",
+      "furigana": "{春|はる}になると、{杉|すぎ}の{花粉|かふん}で{目|め}がかゆくなる{人|ひと}が{多|おお}い。",
+      "target": "杉",
+      "en": "In spring, many people get itchy eyes from cedar pollen.",
+      "zh": "一到春天，很多人會因為杉樹花粉而眼睛發癢。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3,
+    "note": "Japanese cedar, the main cause of spring hay fever (花粉症) in Japan."
+  },
+  {
+    "id": "n2-v-0875",
+    "zh": [
+      "好惡",
+      "挑食"
+    ],
+    "ex": {
+      "ja": "娘は好き嫌いが多くて、野菜をほとんど食べない。",
+      "furigana": "{娘|むすめ}は{好|す}き{嫌|きら}いが{多|おお}くて、{野菜|やさい}をほとんど{食|た}べない。",
+      "target": "好き嫌い",
+      "en": "My daughter is a picky eater and hardly eats any vegetables.",
+      "zh": "我女兒很挑食，幾乎不吃蔬菜。"
+    },
+    "tags": [
+      "food",
+      "feelings"
+    ],
+    "freq": 1,
+    "note": "好き嫌いが多い / 好き嫌いをする usually means being a picky eater."
+  },
+  {
+    "id": "n2-v-0876",
+    "zh": [
+      "各有所好",
+      "因人而異"
+    ],
+    "ex": {
+      "ja": "どの色を選ぶかは好き好きだから、自由に決めていいよ。",
+      "furigana": "どの{色|いろ}を{選|えら}ぶかは{好|す}き{好|ず}きだから、{自由|じゆう}に{決|き}めていいよ。",
+      "target": "好き好き",
+      "en": "Which colour you choose is a matter of taste, so feel free to decide.",
+      "zh": "選什麼顏色是個人喜好，你可以自由決定喔。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 3,
+    "note": "Read すきずき. Close to 人それぞれ (everyone is different)."
+  },
+  {
+    "id": "n2-v-0877",
+    "zh": [
+      "透明",
+      "清澈",
+      "（聲音）清亮"
+    ],
+    "ex": {
+      "ja": "この川の水は透き通っていて、底の石まではっきり見える。",
+      "furigana": "この{川|かわ}の{水|みず}は{透|す}き{通|とお}っていて、{底|そこ}の{石|いし}まではっきり{見|み}える。",
+      "target": "透き通って",
+      "en": "The water in this river is so clear you can see the stones on the bottom.",
+      "zh": "這條河的水清澈透明，連河底的石頭都看得一清二楚。"
+    },
+    "tags": [
+      "nature",
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also for a clear voice: 透き通った声."
+  },
+  {
+    "id": "n2-v-0878",
+    "zh": [
+      "縫隙",
+      "空隙"
+    ],
+    "ex": {
+      "ja": "窓の隙間から冷たい風が入ってくる。",
+      "furigana": "{窓|まど}の{隙間|すきま}から{冷|つめ}たい{風|かぜ}が{入|はい}ってくる。",
+      "target": "隙間",
+      "en": "A cold draft is coming in through the gap in the window.",
+      "zh": "冷風從窗戶的縫隙吹了進來。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1,
+    "note": "Also for time: 隙間時間 (spare moments between tasks)."
+  },
+  {
+    "id": "n2-v-0879",
+    "zh": [
+      "學校",
+      "補習班、才藝班"
+    ],
+    "ex": {
+      "ja": "仕事のあと、週に二回英会話スクールに通っている。",
+      "furigana": "{仕事|しごと}のあと、{週|しゅう}に{二回|にかい}{英会話|えいかいわ}スクールに{通|かよ}っている。",
+      "target": "スクール",
+      "en": "After work, I go to an English conversation school twice a week.",
+      "zh": "下班後我每週去上兩次英語會話補習班。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3,
+    "note": "Mostly for private lessons and classes (英会話スクール, スイミングスクール); a regular school is 学校."
+  },
+  {
+    "id": "n2-v-0880",
+    "zh": [
+      "圖形"
+    ],
+    "ex": {
+      "ja": "算数の授業で、いろいろな図形の面積を求める練習をした。",
+      "furigana": "{算数|さんすう}の{授業|じゅぎょう}で、いろいろな{図形|ずけい}の{面積|めんせき}を{求|もと}める{練習|れんしゅう}をした。",
+      "target": "図形",
+      "en": "In math class, we practiced finding the area of various shapes.",
+      "zh": "數學課上，我們練習計算各種圖形的面積。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0881",
+    "zh": [
+      "鈴鐺"
+    ],
+    "ex": {
+      "ja": "猫の首に鈴をつけたら、どこにいるかすぐ分かるようになった。",
+      "furigana": "{猫|ねこ}の{首|くび}に{鈴|すず}をつけたら、どこにいるかすぐ{分|わ}かるようになった。",
+      "target": "鈴",
+      "en": "Since we put a bell on our cat's neck, we can always tell where it is.",
+      "zh": "在貓的脖子上掛了鈴鐺之後，馬上就知道牠在哪裡了。"
+    },
+    "tags": [
+      "daily",
+      "animals"
+    ],
+    "freq": 3,
+    "note": "A small, usually round bell; a doorbell or school bell is ベル or チャイム."
+  },
+  {
+    "id": "n2-v-0882",
+    "zh": [
+      "乘涼",
+      "納涼"
+    ],
+    "ex": {
+      "ja": "夕方、川のそばのベンチで涼んでから家に帰った。",
+      "furigana": "{夕方|ゆうがた}、{川|かわ}のそばのベンチで{涼|すず}んでから{家|いえ}に{帰|かえ}った。",
+      "target": "涼んで",
+      "en": "In the evening, I cooled off on a bench by the river before heading home.",
+      "zh": "傍晚我在河邊的長椅上乘涼之後才回家。"
+    },
+    "tags": [
+      "daily",
+      "weather"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0883",
+    "zh": [
+      "開始",
+      "起點、起跑"
+    ],
+    "ex": {
+      "ja": "新しいサービスは、来月一日からスタートする。",
+      "furigana": "{新|あたら}しいサービスは、{来月|らいげつ}{一日|ついたち}からスタートする。",
+      "target": "スタート",
+      "en": "The new service starts on the first of next month.",
+      "zh": "新服務將從下個月一號開始。"
+    },
+    "tags": [
+      "time",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0884",
+    "zh": [
+      "空中小姐",
+      "空服員"
+    ],
+    "ex": {
+      "ja": "姉は子どものころからスチュワーデスに憧れていた。",
+      "furigana": "{姉|あね}は{子|こ}どものころからスチュワーデスに{憧|あこが}れていた。",
+      "target": "スチュワーデス",
+      "en": "My older sister had dreamed of becoming a flight attendant since she was a child.",
+      "zh": "姊姊從小就嚮往當空姐。"
+    },
+    "tags": [
+      "work",
+      "travel",
+      "people"
+    ],
+    "freq": 3,
+    "note": "An older word; today 客室乗務員 or キャビンアテンダント (CA) is used."
+  },
+  {
+    "id": "n2-v-0885",
+    "zh": [
+      "舒暢、痛快",
+      "整潔、俐落",
+      "清楚、清晰"
+    ],
+    "ex": {
+      "ja": "いらない物を全部捨てたら、部屋がすっきりした。",
+      "furigana": "いらない{物|もの}を{全部|ぜんぶ}{捨|す}てたら、{部屋|へや}がすっきりした。",
+      "target": "すっきり",
+      "en": "After I threw out everything I didn't need, my room looked so neat.",
+      "zh": "把不需要的東西全部丟掉後，房間變得清爽多了。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 1,
+    "en": [
+      "refreshed, feeling better",
+      "neat, tidy, uncluttered",
+      "clear (head, explanation)"
+    ],
+    "note": "Also for feeling refreshed: よく寝て頭がすっきりした, 言いたいことを言ってすっきりした. The imported glosses 'shapely; refinedly' miss the most common senses."
+  },
+  {
+    "id": "n2-v-0886",
+    "zh": [
+      "舞台",
+      "表演",
+      "階段"
+    ],
+    "ex": {
+      "ja": "人気バンドがステージに登場すると、会場は大きな拍手に包まれた。",
+      "furigana": "{人気|にんき}バンドがステージに{登場|とうじょう}すると、{会場|かいじょう}は{大|おお}きな{拍手|はくしゅ}に{包|つつ}まれた。",
+      "target": "ステージ",
+      "en": "When the popular band came on stage, the hall was filled with applause.",
+      "zh": "當紅樂團一登上舞台，全場就響起熱烈的掌聲。"
+    },
+    "tags": [
+      "hobbies",
+      "culture"
+    ],
+    "freq": 2,
+    "note": "Also a level or stage in a game or process (次のステージに進む)."
+  },
+  {
+    "id": "n2-v-0887",
+    "zh": [
+      "絲襪",
+      "褲襪"
+    ],
+    "ex": {
+      "ja": "ストッキングが破れてしまったので、コンビニで新しいのを買った。",
+      "furigana": "ストッキングが{破|やぶ}れてしまったので、コンビニで{新|あたら}しいのを{買|か}った。",
+      "target": "ストッキング",
+      "en": "My stockings got torn, so I bought a new pair at a convenience store.",
+      "zh": "絲襪破了，所以我在便利商店買了一雙新的。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0888",
+    "zh": [
+      "停止",
+      "中止"
+    ],
+    "ex": {
+      "ja": "大雪の影響で、電車が一時ストップした。",
+      "furigana": "{大雪|おおゆき}の{影響|えいきょう}で、{電車|でんしゃ}が{一時|いちじ}ストップした。",
+      "target": "ストップ",
+      "en": "Trains were temporarily halted because of the heavy snow.",
+      "zh": "受大雪影響，電車一度停駛。"
+    },
+    "tags": [
+      "transport",
+      "basic"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0889",
+    "zh": [
+      "坦率、老實",
+      "聽話、順從",
+      "純樸"
+    ],
+    "ex": {
+      "ja": "自分が悪いと思ったら、素直に謝ったほうがいい。",
+      "furigana": "{自分|じぶん}が{悪|わる}いと{思|おも}ったら、{素直|すなお}に{謝|あやま}ったほうがいい。",
+      "target": "素直に",
+      "en": "If you think you were in the wrong, it's better to just apologize.",
+      "zh": "如果覺得是自己不對，最好坦率地道歉。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 1,
+    "note": "A positive word for being open and not stubborn: accepting advice, admitting mistakes or showing feelings honestly (素直に喜ぶ, 素直な子)."
+  },
+  {
+    "id": "n2-v-0890",
+    "zh": [
+      "頭腦",
+      "智力"
+    ],
+    "ex": {
+      "ja": "彼は優れた頭脳を持ち、二十代で会社を立ち上げた。",
+      "furigana": "{彼|かれ}は{優|すぐ}れた{頭脳|ずのう}を{持|も}ち、{二十代|にじゅうだい}で{会社|かいしゃ}を{立|た}ち{上|あ}げた。",
+      "target": "頭脳",
+      "en": "He has a brilliant mind and started his own company in his twenties.",
+      "zh": "他頭腦出眾，二十多歲就創立了公司。"
+    },
+    "tags": [
+      "body",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Mostly figurative: brains, intellect (頭脳労働 = brain work, 頭脳流出 = brain drain)."
+  },
+  {
+    "id": "n2-v-0891",
+    "zh": [
+      "喇叭",
+      "揚聲器"
+    ],
+    "ex": {
+      "ja": "スマホの音楽を、部屋のスピーカーで流している。",
+      "furigana": "スマホの{音楽|おんがく}を、{部屋|へや}のスピーカーで{流|なが}している。",
+      "target": "スピーカー",
+      "en": "I'm playing music from my phone through the speaker in my room.",
+      "zh": "我用房間的喇叭播放手機裡的音樂。"
+    },
+    "tags": [
+      "technology"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0892",
+    "zh": [
+      "圖表"
+    ],
+    "ex": {
+      "ja": "調査の結果を図表にまとめると、ずっと分かりやすくなる。",
+      "furigana": "{調査|ちょうさ}の{結果|けっか}を{図表|ずひょう}にまとめると、ずっと{分|わ}かりやすくなる。",
+      "target": "図表",
+      "en": "Putting the survey results into charts makes them much easier to understand.",
+      "zh": "把調查結果整理成圖表，就會清楚得多。"
+    },
+    "tags": [
+      "work",
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0893",
+    "zh": [
+      "苗條",
+      "時髦、俐落",
+      "（舉止）瀟灑"
+    ],
+    "ex": {
+      "ja": "彼は背が高くてスマートなので、何を着てもよく似合う。",
+      "furigana": "{彼|かれ}は{背|せ}が{高|たか}くてスマートなので、{何|なに}を{着|き}てもよく{似合|にあ}う。",
+      "target": "スマート",
+      "en": "He's tall and slim, so he looks good in anything.",
+      "zh": "他個子高又苗條，穿什麼都很好看。"
+    },
+    "tags": [
+      "describing",
+      "body"
+    ],
+    "freq": 2,
+    "en": [
+      "slim, slender",
+      "stylish, smart (clothing)",
+      "polished, elegant (manner)"
+    ],
+    "note": "In Japanese スマート mostly means slim or stylish; it rarely means 'clever' as in English, except in loanwords like スマートフォン."
+  },
+  {
+    "id": "n2-v-0894",
+    "zh": [
+      "住處",
+      "住所、住宅"
+    ],
+    "ex": {
+      "ja": "「お住まいはどちらですか」と聞かれて、駅の近くだと答えた。",
+      "furigana": "「お{住|す}まいはどちらですか」と{聞|き}かれて、{駅|えき}の{近|ちか}くだと{答|こた}えた。",
+      "target": "住まい",
+      "en": "When I was asked, \"Where do you live?\", I said near the station.",
+      "zh": "被問到「您住在哪裡？」時，我回答說住在車站附近。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1,
+    "note": "お住まいはどちらですか is the polite way to ask where someone lives."
+  },
+  {
+    "id": "n2-v-0895",
+    "zh": [
+      "對不起",
+      "過意不去"
+    ],
+    "ex": {
+      "ja": "「待たせてすまない」と言って、彼は席に着いた。",
+      "furigana": "「{待|ま}たせてすまない」と{言|い}って、{彼|かれ}は{席|せき}に{着|つ}いた。",
+      "target": "すまない",
+      "en": "\"Sorry to keep you waiting,\" he said, and sat down.",
+      "zh": "他說了聲「抱歉，讓你久等了」，便坐了下來。"
+    },
+    "tags": [
+      "communication",
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Plain form of すみません, used mostly by men to friends or juniors; すまん is even more casual."
+  },
+  {
+    "id": "n2-v-0896",
+    "zh": [
+      "相撲"
+    ],
+    "ex": {
+      "ja": "東京に来た友人を、相撲を見に連れて行った。",
+      "furigana": "{東京|とうきょう}に{来|き}た{友人|ゆうじん}を、{相撲|すもう}を{見|み}に{連|つ}れて{行|い}った。",
+      "target": "相撲",
+      "en": "I took a friend who was visiting Tokyo to see sumo.",
+      "zh": "我帶來東京玩的朋友去看相撲。"
+    },
+    "tags": [
+      "culture",
+      "hobbies"
+    ],
+    "freq": 2,
+    "note": "Special reading すもう. A wrestler is 力士 (りきし) or, informally, お相撲さん."
+  },
+  {
+    "id": "n2-v-0897",
+    "zh": [
+      "投影片",
+      "幻燈片"
+    ],
+    "ex": {
+      "ja": "発表では、スライドを使って調査の結果を説明した。",
+      "furigana": "{発表|はっぴょう}では、スライドを{使|つか}って{調査|ちょうさ}の{結果|けっか}を{説明|せつめい}した。",
+      "target": "スライド",
+      "en": "In my presentation, I used slides to explain the results of the survey.",
+      "zh": "報告時，我用投影片說明了調查結果。"
+    },
+    "tags": [
+      "work",
+      "technology"
+    ],
+    "freq": 2,
+    "note": "As a する verb it means to slide or to shift: 時間をスライドする (to move a time slot)."
+  },
+  {
+    "id": "n2-v-0898",
+    "zh": [
+      "挪開、稍微移動",
+      "錯開（時間）",
+      "延後、提前"
+    ],
+    "ex": {
+      "ja": "混雑を避けるために、出勤の時間を一時間ずらした。",
+      "furigana": "{混雑|こんざつ}を{避|さ}けるために、{出勤|しゅっきん}の{時間|じかん}を{一時間|いちじかん}ずらした。",
+      "target": "ずらした",
+      "en": "To avoid the crowds, I shifted my commuting time by an hour.",
+      "zh": "為了避開人潮，我把上班時間錯開了一個小時。"
+    },
+    "tags": [
+      "time",
+      "daily"
+    ],
+    "freq": 1,
+    "en": [
+      "to shift, to move slightly",
+      "to reschedule (earlier or later)",
+      "to stagger (times)"
+    ],
+    "note": "Shifting a little in place or time, either earlier or later: 机を少しずらす, 予定を一日ずらす. 延期する only means to postpone. The imported glosses miss the physical sense."
+  },
+  {
+    "id": "n2-v-0899",
+    "zh": [
+      "成排地",
+      "一字排開"
+    ],
+    "ex": {
+      "ja": "店の棚には、世界中のワインがずらりと並んでいる。",
+      "furigana": "{店|みせ}の{棚|たな}には、{世界中|せかいじゅう}のワインがずらりと{並|なら}んでいる。",
+      "target": "ずらり",
+      "en": "Wines from all over the world are lined up on the shop's shelves.",
+      "zh": "店裡的架子上，一字排開地陳列著來自世界各地的葡萄酒。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 3,
+    "note": "Usually ずらりと並ぶ; ずらっと is a more casual form."
+  },
+  {
+    "id": "n2-v-0900",
+    "zh": [
+      "拖鞋",
+      "室內拖鞋"
+    ],
+    "ex": {
+      "ja": "玄関でスリッパに履き替えてから、部屋に上がってください。",
+      "furigana": "{玄関|げんかん}でスリッパに{履|は}き{替|か}えてから、{部屋|へや}に{上|あ}がってください。",
+      "target": "スリッパ",
+      "en": "Please change into slippers at the entrance before coming inside.",
+      "zh": "請在玄關換上拖鞋再進房間。"
+    },
+    "tags": [
+      "home",
+      "clothing"
+    ],
+    "freq": 2,
+    "note": "Indoor slippers; open sandals for outside are サンダル."
+  }
+]
