@@ -9,17 +9,48 @@
 import { basename, join } from 'node:path'
 import { z } from 'zod'
 import { CONTENT, DATA, existsSync, listJson, readJson } from './lib/paths.ts'
-import { checkpointProblems, conjReferenceProblems, grammarPointProblems, vocabItemProblems, zodProblems } from './lib/checks.ts'
+import {
+  checkpointProblems,
+  clozeProblems,
+  conjReferenceProblems,
+  grammarPointProblems,
+  guideProblems,
+  kanaNotesProblems,
+  kanjiFileProblems,
+  listeningProblems,
+  passageProblems,
+  pathProblems,
+  topicIndexProblems,
+  topicLevelProblems,
+  vocabItemProblems,
+  zodProblems,
+} from './lib/checks.ts'
+import { computeManifest, sameCounts } from './lib/manifest.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   CheckpointDataSchema,
   ConjReferenceSchema,
   GrammarFileSchema,
+  GuideSchema,
+  KanaNotesSchema,
+  KanjiFileSchema,
   LEVELS,
+  ListeningFileSchema,
   ManifestSchema,
+  PathFileSchema,
+  ReadingFileSchema,
+  StrokeFileSchema,
+  TOPICS,
+  TopicFileSchema,
+  TopicIndexSchema,
   VocabItemSchema,
   type CheckpointData,
   type GrammarFile,
+  type KanjiFile,
+  type Level,
+  type ListeningFile,
+  type ReadingFile,
+  type TopicFile,
   type VocabItem,
 } from '../src/data/schema.ts'
 
@@ -114,6 +145,144 @@ else {
   }
 }
 
+// ---------- kanji ----------
+const kanjiFiles = new Map<string, KanjiFile>()
+const allVocab = new Map([...vocab.values()].flat().map((v) => [v.id, v]))
+for (const file of listJson(join(DATA, 'kanji'))) {
+  const name = `kanji/${basename(file)}`
+  const level = basename(file, '.json').toUpperCase()
+  const r = KanjiFileSchema.safeParse(readJson(file))
+  if (!r.success) {
+    add(name, '', zodProblems(r.error))
+    continue
+  }
+  if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+  const strokesFile = join(DATA, 'strokes', basename(file))
+  const strokes = existsSync(strokesFile) ? StrokeFileSchema.parse(readJson(strokesFile)) : undefined
+  add(name, '', kanjiFileProblems(r.data, allVocab, strokes))
+  for (const k of r.data.kanji) {
+    if (ids.has(k.id)) add(name, k.id, ['duplicate id'])
+    ids.add(k.id)
+  }
+  kanjiFiles.set(level, r.data)
+}
+if (!existsSync(join(DATA, 'strokes', 'kana.json'))) problems.push('strokes/kana.json is missing (run npm run data:strokes)')
+
+// ---------- reading and listening ----------
+const readingFiles = new Map<string, ReadingFile>()
+for (const file of listJson(join(DATA, 'reading'))) {
+  const name = `reading/${basename(file)}`
+  const level = basename(file, '.json').toUpperCase() as Level
+  const r = ReadingFileSchema.safeParse(readJson(file))
+  if (!r.success) {
+    add(name, '', zodProblems(r.error))
+    continue
+  }
+  if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+  for (const p of [...r.data.passages, ...r.data.cloze]) {
+    if (ids.has(p.id)) add(name, p.id, ['duplicate id'])
+    ids.add(p.id)
+  }
+  for (const p of r.data.passages) add(name, p.id, passageProblems(p, level))
+  for (const c of r.data.cloze) add(name, c.id, clozeProblems(c, level))
+  readingFiles.set(level, r.data)
+}
+const listeningFiles = new Map<string, ListeningFile>()
+for (const file of listJson(join(DATA, 'listening'))) {
+  const name = `listening/${basename(file)}`
+  const level = basename(file, '.json').toUpperCase() as Level
+  const r = ListeningFileSchema.safeParse(readJson(file))
+  if (!r.success) {
+    add(name, '', zodProblems(r.error))
+    continue
+  }
+  if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+  for (const it of r.data.items) {
+    if (ids.has(it.id)) add(name, it.id, ['duplicate id'])
+    ids.add(it.id)
+    add(name, it.id, listeningProblems(it, level))
+  }
+  listeningFiles.set(level, r.data)
+}
+
+// ---------- topics ----------
+const topicFiles = new Map<string, TopicFile>()
+const topicIndexFile = join(DATA, 'topics.json')
+if (!existsSync(topicIndexFile)) problems.push('topics.json is missing (run npm run data:merge)')
+else {
+  const r = TopicIndexSchema.safeParse(readJson(topicIndexFile))
+  if (!r.success) add('topics.json', '', zodProblems(r.error))
+  else add('topics.json', '', topicIndexProblems(r.data, TOPICS))
+  if (JSON.stringify(readJson(topicIndexFile)) !== JSON.stringify(readJson(join(CONTENT, 'topics', 'index.json')))) {
+    problems.push('topics.json is stale (run npm run data:merge)')
+  }
+}
+for (const file of listJson(join(DATA, 'topics'))) {
+  const name = `topics/${basename(file)}`
+  const raw = readJson<TopicFile>(file)
+  const r = TopicFileSchema.safeParse(raw)
+  if (!r.success) {
+    add(name, '', zodProblems(r.error))
+    continue
+  }
+  if (r.data.id !== basename(file, '.json')) problems.push(`${name}: id ${r.data.id} does not match the file name`)
+  const sectionIds = new Set<string>()
+  for (const l of r.data.levels) {
+    add(name, l.level, topicLevelProblems({ topic: r.data.id, level: l.level, sections: l.sections }))
+    for (const sec of l.sections) {
+      if (sectionIds.has(sec.id)) add(name, l.level, [`section id ${sec.id} is used at two levels`])
+      sectionIds.add(sec.id)
+      for (const q of sec.quiz) {
+        if (ids.has(q.id)) add(name, q.id, ['duplicate id'])
+        ids.add(q.id)
+      }
+    }
+    const source = join(CONTENT, 'topics', r.data.id, `${l.level.toLowerCase()}.json`)
+    if (!existsSync(source) || JSON.stringify(readJson<{ sections: unknown }>(source).sections) !== JSON.stringify(raw.levels.find((x) => x.level === l.level)?.sections)) {
+      problems.push(`${name}: ${l.level} is stale (run npm run data:merge)`)
+    }
+  }
+  topicFiles.set(r.data.id, r.data)
+}
+
+// ---------- guide and kana ----------
+for (const [built, source, schema, check] of [
+  ['guide.json', join(CONTENT, 'guide', 'guide.json'), GuideSchema, guideProblems],
+  ['kana.json', join(CONTENT, 'foundations', 'kana.json'), KanaNotesSchema, kanaNotesProblems],
+] as const) {
+  const file = join(DATA, built)
+  if (!existsSync(file)) {
+    problems.push(`${built} is missing (run npm run data:merge)`)
+    continue
+  }
+  const r = schema.safeParse(readJson(file))
+  if (!r.success) add(built, '', zodProblems(r.error))
+  else add(built, '', (check as (v: unknown) => string[])(r.data))
+  if (existsSync(source) && JSON.stringify(readJson(source)) !== JSON.stringify(readJson(file))) problems.push(`${built} is stale (run npm run data:merge)`)
+}
+
+// ---------- study path ----------
+for (const file of listJson(join(DATA, 'path'))) {
+  const name = `path/${basename(file)}`
+  const level = basename(file, '.json').toUpperCase() as Level
+  const r = PathFileSchema.safeParse(readJson(file))
+  if (!r.success) {
+    add(name, '', zodProblems(r.error))
+    continue
+  }
+  if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+  const reading = readingFiles.get(level)
+  add(name, '', pathProblems(r.data, {
+    vocabLessons: (vocab.get(level) ?? []).reduce((m, v) => Math.max(m, v.lesson), 0),
+    grammarLessons: grammar.get(level)?.lessons.length ?? 0,
+    kanjiLessons: kanjiFiles.get(level)?.kanji.reduce((m, k) => Math.max(m, k.lesson), 0) ?? 0,
+    topics: TOPICS.filter((t) => topicFiles.get(t)?.levels.some((l) => l.level === level)),
+    reading: [...new Set(reading?.passages.map((p) => p.format) ?? []), ...(reading?.cloze.length ? ['cloze'] : [])],
+    listening: [...new Set(listeningFiles.get(level)?.items.map((i) => i.format) ?? [])],
+    kana: level === 'N5',
+  }))
+}
+
 // The imported word lists must carry the verb group / adjective type too, and agree with the built data.
 for (const level of LEVELS) {
   const lv = level.toLowerCase()
@@ -135,15 +304,7 @@ if (!existsSync(manifestFile)) problems.push('manifest.json is missing (run npm 
 else {
   const r = ManifestSchema.safeParse(readJson(manifestFile))
   if (!r.success) add('manifest.json', '', zodProblems(r.error))
-  else {
-    for (const m of r.data.levels) {
-      const v = vocab.get(m.level)?.length ?? 0
-      const g = grammar.get(m.level)?.points.length ?? 0
-      if (m.vocab !== v || m.grammar !== g || m.checkpoint !== checkpoints.has(m.level)) {
-        problems.push(`manifest.json: ${m.level} counts are stale (run npm run data:merge)`)
-      }
-    }
-  }
+  else if (!sameCounts(r.data, computeManifest())) problems.push('manifest.json: counts are stale (run npm run data:merge)')
 }
 
 // ---------- report ----------
@@ -162,6 +323,10 @@ const rows = LEVELS.map((level) => {
     '★ order': g?.points.reduce((n, p) => n + p.order.length, 0) ?? 0,
     paraphrase: c?.paraphrase.length ?? 0,
     passages: c?.passages.length ?? 0,
+    kanji: kanjiFiles.get(level)?.kanji.length ?? 0,
+    topics: [...topicFiles.values()].filter((t) => t.levels.some((l) => l.level === level)).length,
+    reading: (readingFiles.get(level)?.passages.length ?? 0) + (readingFiles.get(level)?.cloze.length ?? 0),
+    listening: listeningFiles.get(level)?.items.length ?? 0,
   }
 })
 console.table(rows)

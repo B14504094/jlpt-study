@@ -6,23 +6,42 @@
  * content/vocab/<level>/{base.json,done/*.json}      → src/data/vocab/<level>.json
  * content/grammar/<level>/{outline,lessons,lesson-*} → src/data/grammar/<level>.json
  * content/checkpoint/<level>.json                    → src/data/checkpoint/<level>.json
- * and refreshes src/data/manifest.json for all levels.
+ * content/kanji/<level>/{base,notes}.json            → src/data/kanji/<level>.json
+ * content/reading/<level>/{passages,cloze}-*.json    → src/data/reading/<level>.json
+ * content/listening/<level>/*.json                   → src/data/listening/<level>.json
+ * content/path/<level>.json                          → src/data/path/<level>.json
+ * and, for all levels: content/topics → src/data/topics/<topic>.json + topics.json,
+ * content/guide/guide.json → src/data/guide.json, content/foundations/kana.json →
+ * src/data/kana.json, and src/data/manifest.json.
  */
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
-import type { AuthoredVocab } from './lib/checks.ts'
+import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
+import { computeManifest } from './lib/manifest.ts'
+import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 import {
   LEVELS,
   TAGS,
+  TOPICS,
   type CheckpointData,
+  type Cloze,
   type ConjReference,
   type GrammarFile,
   type GrammarPoint,
+  type Kanji,
+  type KanjiFile,
   type Level,
+  type ListeningFile,
+  type ListeningItem,
   type Localized,
-  type Manifest,
+  type PathFile,
+  type ReadingFile,
+  type ReadingPassage,
+  type TopicFile,
+  type TopicIndex,
+  type TopicLevel,
   type VocabItem,
 } from '../src/data/schema.ts'
 
@@ -30,6 +49,9 @@ const level = parseLevel(process.argv[2])
 const allowPartial = process.argv.includes('--allow-partial')
 const lv = lower(level)
 const LESSON_SIZE = 20
+const KANJI_LESSON_SIZE = 10
+/** Words of the level shown under each kanji. */
+const MAX_COMPOUNDS = 6
 let incomplete = false
 
 function writeLines(file: string, items: unknown[]): void {
@@ -124,6 +146,132 @@ if (existsSync(cpFile)) {
   console.warn('checkpoint: content/checkpoint file not written yet')
 }
 
+// ---------- kanji ----------
+const kanjiDir = join(CONTENT, 'kanji', lv)
+if (existsSync(join(kanjiDir, 'base.json'))) {
+  const base = new Map(readJson<BaseKanji[]>(join(kanjiDir, 'base.json')).map((b) => [b.char, b]))
+  const notesFile = join(kanjiDir, 'notes.json')
+  if (!existsSync(notesFile)) {
+    incomplete = true
+    console.warn('kanji: notes.json not written yet')
+  } else {
+    const notes = readJson<KanjiNotes>(notesFile)
+    const vf = join(DATA, 'vocab', `${lv}.json`)
+    const words = existsSync(vf) ? readJson<VocabItem[]>(vf) : []
+    const lessonCount = Math.max(1, Math.round(notes.kanji.length / KANJI_LESSON_SIZE))
+    const kanji: Kanji[] = notes.kanji.map((n, i) => {
+      const b = base.get(n.char)
+      if (!b) throw new Error(`kanji ${n.char} is in notes.json but not in base.json`)
+      const k: Kanji = {
+        id: b.id,
+        level,
+        lesson: Math.min(Math.floor(i / KANJI_LESSON_SIZE) + 1, lessonCount),
+        char: n.char,
+        on: n.on,
+        kun: n.kun,
+        meanings: { en: n.en, zhHant: n.zh },
+        strokes: b.strokes,
+        radical: b.radical,
+        compounds: words.filter((w) => w.word.includes(n.char)).slice(0, MAX_COMPOUNDS).map((w) => w.id),
+      }
+      if (n.tw) k.tw = n.tw
+      if (n.note) k.note = n.note
+      return k
+    })
+    const missing = [...base.keys()].filter((c) => !notes.kanji.some((n) => n.char === c))
+    if (missing.length) {
+      incomplete = true
+      console.warn(`kanji: ${missing.length} of ${base.size} kanji have no notes yet`)
+    }
+    const file: KanjiFile = { level, kanji, falseFriends: notes.falseFriends }
+    mkdirSync(join(DATA, 'kanji'), { recursive: true })
+    writeFileSync(
+      join(DATA, 'kanji', `${lv}.json`),
+      `{"level":${JSON.stringify(level)},\n"kanji":[\n` +
+        kanji.map((k) => JSON.stringify(k)).join(',\n') +
+        `\n],\n"falseFriends":${JSON.stringify(file.falseFriends)}}\n`,
+      'utf8',
+    )
+    console.log(`kanji: ${kanji.length} kanji in ${lessonCount} lessons, ${file.falseFriends.length} false friends`)
+  }
+} else {
+  incomplete = true
+  console.warn(`kanji: content/kanji/${lv}/base.json missing (run npm run data:kanji -- ${lv})`)
+}
+
+/** All entries of the JSON-array files in a folder, sorted by id. */
+function collect<T extends { id: string }>(dir: string, match: RegExp): T[] {
+  return listJson(dir)
+    .filter((f) => match.test(f))
+    .flatMap((f) => readJson<T[]>(f))
+    .sort((a, b) => a.id.localeCompare(b.id))
+}
+
+// ---------- reading ----------
+const readingDir = join(CONTENT, 'reading', lv)
+const passages = collect<ReadingPassage>(readingDir, /passages-\d+\.json$/)
+const cloze = collect<Cloze>(readingDir, /cloze-\d+\.json$/)
+if (passages.length) {
+  const file: ReadingFile = { level, passages, cloze }
+  writeJson(join(DATA, 'reading', `${lv}.json`), file, false)
+  console.log(`reading: ${passages.length} passages, ${cloze.length} text-grammar passages`)
+} else {
+  incomplete = true
+  console.warn('reading: no passages written yet')
+}
+
+// ---------- listening ----------
+const listening = collect<ListeningItem>(join(CONTENT, 'listening', lv), /\.json$/)
+if (listening.length) {
+  const file: ListeningFile = { level, items: listening }
+  writeJson(join(DATA, 'listening', `${lv}.json`), file, false)
+  console.log(`listening: ${listening.length} items`)
+} else {
+  incomplete = true
+  console.warn('listening: no items written yet')
+}
+
+// ---------- study path ----------
+const pathFile = join(CONTENT, 'path', `${lv}.json`)
+if (existsSync(pathFile)) {
+  const path = readJson<PathFile>(pathFile)
+  writeJson(join(DATA, 'path', `${lv}.json`), path, false)
+  console.log(`path: ${path.stages.length} stages, ${path.stages.reduce((n, s) => n + s.steps.length, 0)} steps`)
+} else {
+  incomplete = true
+  console.warn('path: content/path file not written yet')
+}
+
+// ---------- topics (all levels) ----------
+const topicIndex = readJson<TopicIndex>(join(CONTENT, 'topics', 'index.json'))
+writeJson(join(DATA, 'topics.json'), topicIndex)
+for (const id of TOPICS) {
+  const levels = LEVELS.flatMap((l) => {
+    const f = join(CONTENT, 'topics', id, `${lower(l as Level)}.json`)
+    return existsSync(f) ? [{ level: l as Level, sections: readJson<TopicLevel>(f).sections }] : []
+  })
+  const out = join(DATA, 'topics', `${id}.json`)
+  if (levels.length) writeJson(out, { id, levels } satisfies TopicFile, false)
+  const entry = topicIndex.find((t) => t.id === id)
+  if (entry?.levels.includes(level) && !levels.some((l) => l.level === level)) {
+    incomplete = true
+    console.warn(`topics: ${id} has no ${level} page yet`)
+  }
+}
+console.log(`topics: ${TOPICS.filter((t) => existsSync(join(CONTENT, 'topics', t, `${lv}.json`))).length} pages at ${level}`)
+
+// ---------- guide and kana (shared by all levels) ----------
+for (const [from, to] of [
+  [join(CONTENT, 'guide', 'guide.json'), join(DATA, 'guide.json')],
+  [join(CONTENT, 'foundations', 'kana.json'), join(DATA, 'kana.json')],
+]) {
+  if (existsSync(from)) writeJson(to, readJson(from), false)
+  else {
+    incomplete = true
+    console.warn(`${from} not written yet`)
+  }
+}
+
 // ---------- conjugation reference (shared by all levels) ----------
 const conjFile = join(CONTENT, 'conjugation', 'reference.json')
 if (existsSync(conjFile)) {
@@ -133,27 +281,7 @@ if (existsSync(conjFile)) {
 }
 
 // ---------- manifest ----------
-const sources = readJson<{ jmdictVersion: string; jmdictDate: string }>(join(CONTENT, 'vocab', 'sources.json'))
-const manifest: Manifest = {
-  generatedAt: new Date().toISOString().slice(0, 10),
-  sources,
-  levels: LEVELS.map((l) => {
-    const code = lower(l as Level)
-    const vf = join(DATA, 'vocab', `${code}.json`)
-    const gf = join(DATA, 'grammar', `${code}.json`)
-    const vocab = existsSync(vf) ? readJson<VocabItem[]>(vf) : []
-    const grammar = existsSync(gf) ? readJson<GrammarFile>(gf) : undefined
-    return {
-      level: l,
-      vocab: vocab.length,
-      vocabLessons: vocab.reduce((m, v) => Math.max(m, v.lesson), 0),
-      grammar: grammar?.points.length ?? 0,
-      grammarLessons: grammar?.lessons.length ?? 0,
-      checkpoint: existsSync(join(DATA, 'checkpoint', `${code}.json`)),
-    }
-  }),
-}
-writeJson(join(DATA, 'manifest.json'), manifest)
+writeJson(join(DATA, 'manifest.json'), computeManifest())
 
 if (incomplete && !allowPartial) {
   console.error('\nLevel is incomplete. Finish the content, or pass --allow-partial to build what exists.')

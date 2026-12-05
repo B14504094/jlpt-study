@@ -34,7 +34,20 @@ content/
    `npm run data:check -- grammar content/grammar/n4/lesson-NN.json`.
 5. Write `content/checkpoint/n4.json`; check with `npm run data:check -- checkpoint content/checkpoint/n4.json`.
 6. Add the new grammar points that use a conjugated form to that form's `grammar` list in `content/conjugation/reference.json` (see "Conjugation reference" below).
-7. `npm run data:merge -- n4` builds `src/data/…`. Then `npm run validate && npm test && npm run build`.
+7. **Kanji.** `npm run data:kanji -- n4` writes `content/kanji/n4/base.json` from KANJIDIC2; `npm run data:strokes` writes the
+   stroke files for every level that has a base file. Write `content/kanji/n4/notes.json` (see "Kanji" below); check with
+   `npm run data:check -- kanji content/kanji/n4/notes.json`.
+8. **Topics.** For every topic whose `levels` in `content/topics/index.json` include N4, write `content/topics/<topic>/n4.json`
+   (see "Topics" below); check each with `npm run data:check -- topic <file>`. At N2 and N1 this includes `yojijukugo`.
+9. **Reading and listening.** Write passages and cloze texts for every reading format of the level and scripts for every
+   listening format (the formats per level are in the coverage table); check with `data:check -- reading|cloze|listening`.
+10. **Mock exam.** The mock draws on everything above; from N4 on it also needs the `usage` (N4–N1) and `wordFormation` (N2)
+    item types, which have no generator yet (see `src/lib/mock.ts`). `npm run coverage` shows whether every item type
+    has questions.
+11. **Study path.** Write `content/path/n4.json`: stages of steps that go through every lesson, topic, reading and
+    listening format, the guide, the mock and the checkpoint (see "Study path" below).
+12. `npm run data:merge -- n4` builds `src/data/…`. Add `"N4"` to `content/levels.json`, then run `npm run check`
+    (validate, coverage, test, build) and `npm run e2e`.
 
 ## Rules for all text
 
@@ -206,3 +219,195 @@ Check: `npm run data:check -- grammar content/grammar/<level>/lesson-NN.json`
 - `forms`: one entry per verb form, in teaching order, with `use`, a rule for each group (`rules.g1` / `g2` / `g3`), a Group 1 and a Group 2 example verb, and `grammar`: the ids of grammar points that use the form. The level a form is taught at is fixed in code (`VERB_FORM_LEVEL`).
 - Japanese inside the prose carries furigana markup on every kanji ({書|か}く) and, in Chinese text, sits inside 「 」. Quote Chinese glosses with 『 』, not 「 」.
 - `npm run validate` checks the file against the engine: the forms are complete and in order, every example verb conjugates, each look-alike verb really is a Group 1 verb that looks like Group 2, the て / た table agrees with the engine, every grammar id exists, and both languages carry the same furigana.
+
+# Modules beyond vocabulary and grammar
+
+Every level also has kanji, topic pages with drills, reading, listening, a JLPT guide, a mock exam and a study path.
+`npm run coverage` prints the count of every module per level and fails when a level listed in `content/levels.json`
+has an empty one.
+
+```
+content/
+  levels.json                    { "done": ["N5", …] } — levels that must pass `npm run coverage`
+  topics/index.json              the 18 topics: title, summary and the levels each one is taught at
+  topics/<topic>/<level>.json    one topic at one level: sections (explanation blocks) and quiz questions
+  kanji/levels.json              which kanji belong to which level (community list; written by data:kanji)
+  kanji/<level>/base.json        imported from KANJIDIC2 (ids are frozen, never edit by hand)
+  kanji/<level>/notes.json       readings to learn, meanings, Taiwan forms, notes, false friends
+  reading/<level>/passages-NN.json   reading passages with questions
+  reading/<level>/cloze-NN.json      text-grammar passages (文章の文法)
+  listening/<level>/<name>.json  listening scripts
+  guide/guide.json               JLPT facts (from jlpt.jp) and strategies, all levels
+  path/<level>.json              the study path
+  foundations/kana.json          notes for the kana charts
+```
+
+**One field for Japanese.** In all of these files a Japanese sentence is written once, in furigana markup, in a field
+called `ja` (or `q`, `options`, `text`…): `{学校|がっこう}に{行|い}きます。` There is no separate plain-text field.
+Every kanji needs its reading; kana, digits and punctuation stay outside the braces.
+
+**Quoting inside explanations.** Explanations (`text`, `explain`, `note`, `ask`, `meaning`…) are `{ "en": …, "zhHant": … }`.
+- Japanese inside English text is written directly: `Use は for the topic: {私|わたし}は…`. Kanji always carry furigana markup.
+- Japanese inside Chinese text goes in 「」: `用「は」表示主題：「{私|わたし}は…」`. Kana outside 「」 is an error (write 「て」形, not て形).
+- A Chinese word in quotation marks uses 『』, never 「」: `意思是『郵票』`.
+- Chinese is Taiwan Traditional Chinese with Taiwan wording (影片, 軟體, 計程車, 腳踏車; 捷運 for a metro), never Simplified
+  characters and never Japanese-only forms (気 → 氣, 国 → 國) outside 「」.
+
+**Write for the level.** Sentences use the vocabulary and grammar of the level (for N5: `src/data/vocab/n5.json`,
+`content/grammar/n5/outline.json`); a harder word is fine when the page is about that word. Everything is original:
+nothing is copied or adapted from textbooks, JLPT past papers or other sites.
+
+## Topics (`content/topics/<topic>/<level>.json`)
+
+A complete example: `content/topics/pronunciation/n5.json`. Schema: `TopicLevelSchema` in `src/data/schema.ts`.
+
+```jsonc
+{
+  "topic": "particles",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "wa-ga",                       // lower-case slug, unique within the topic across all levels
+      "title": { "en": "は and が", "zhHant": "「は」和「が」" },
+      "blocks": [ … ],                     // the explanation, in reading order
+      "quiz": [ … ]                        // questions about this section
+    }
+  ]
+}
+```
+
+Blocks (use whichever fit; a section normally has a short `text`, then a `table` or `examples`, sometimes a closing `text`):
+
+| `type` | Fields | For |
+| --- | --- | --- |
+| `text` | `text` | one paragraph of explanation; keep it to 2–5 sentences |
+| `examples` | `items[]`: `ja`, `en`, `zhHant`, optional `note` | example sentences |
+| `table` | optional `caption`, `head[]` (both languages), `rows[][]` | comparisons, charts of forms; a cell that is a string is Japanese (markup), a cell that is `{en, zhHant}` is explanation; every row has as many cells as `head` |
+| `terms` | `items[]`: `ja`, `meaning`, optional `note` | lists of words or expressions |
+| `dialogue` | `lines[]`: `speaker` (A, B, 店員…), `ja`, `en`, `zhHant` | short conversations |
+| `pitch` | `items[]`: `word`, `reading` (kana), `accent` (0 = flat, n = falls after beat n), `meaning` | pitch-accent diagrams |
+
+Quiz questions:
+
+```jsonc
+{
+  "id": "n5-q-particles-01",               // <level>-q-<topic>-NN, numbered through the whole file
+  "ask": { "en": "…", "zhHant": "…" },     // optional instruction or question in the learner's language
+  "ja": "{私|わたし}（　）{学生|がくせい}です。",  // optional Japanese sentence; at most one blank （　）
+  "options": ["は", "を", "に", "で"],       // 2–4 choices: all strings (Japanese) or all { en, zhHant }
+  "answer": 0,                             // index of the right choice (the app shuffles the order)
+  "translation": { "en": "I am a student.", "zhHant": "我是學生。" },   // optional, of the complete sentence
+  "explain": { "en": "…", "zhHant": "…" }  // why the answer is right and why the tempting wrong ones are wrong
+}
+```
+
+- At least 8 questions per topic and level; aim for 10–14, spread over the sections.
+- Exactly one option may be correct. Check every wrong option: if it could also be right in some reading, change it.
+- With no `ask`, the learner sees "Choose the right answer"; a sentence with a blank needs no `ask`.
+- Vary the question types: fill the blank, choose the natural reply, choose the meaning, spot the correct sentence.
+
+Check: `npm run data:check -- topic content/topics/particles/n5.json`.
+
+## Kanji (`content/kanji/<level>/notes.json`)
+
+`npm run data:kanji -- n4` writes `base.json` from KANJIDIC2 (needs `raw/kanjidic2/kanjidic2-en-<version>.json` from the
+jmdict-simplified releases). `notes.json` then chooses what a learner at this level should learn:
+
+```jsonc
+{
+  "kanji": [                       // every kanji of base.json exactly once, in teaching order (10 per lesson)
+    {
+      "char": "気",
+      "on": ["キ"],                // readings to learn at this level, copied exactly from base.json
+      "kun": [],
+      "en": ["spirit", "air"],     // 1–4 of the English meanings in base.json
+      "zh": ["氣", "精神"],         // 1–4 meanings in Taiwan Traditional Chinese
+      "tw": "氣",                  // required when the Taiwan form of the character differs
+      "note": { "en": "…", "zhHant": "…" }   // required with "tw"; otherwise only when the meaning differs from Chinese
+    }
+  ],
+  "falseFriends": [                // words of this level whose characters mean something else in Chinese
+    { "ja": "{手紙|てがみ}", "meaning": { "en": "letter", "zhHant": "信" }, "note": { "en": "…", "zhHant": "…" } }
+  ]
+}
+```
+
+Order the kanji so that each lesson of ten has a theme where possible (numbers, time, people, directions, nature, actions…).
+Check: `npm run data:check -- kanji content/kanji/n5/notes.json`. Stroke order comes from KanjiVG: `npm run data:strokes`.
+
+## Reading (`content/reading/<level>/passages-NN.json`, `cloze-NN.json`)
+
+Each file is a JSON array. Formats and lengths follow the official test description; the checker enforces the formats a
+level has and a length between 60 % and 150 % of the official figure.
+
+| Level | Formats (approximate characters) |
+| --- | --- |
+| N5 | `short` 80 · `medium` 250 · `info` 250 |
+| N4 | `short` 100–200 · `medium` 450 · `info` 400 |
+| N3 | `short` 150–200 · `medium` 350 · `long` 550 · `info` 600 |
+| N2 | `short` 200 · `medium` 500 · `integrated` 600 in two texts · `thematic` 900 · `info` 700 |
+| N1 | `short` 200 · `medium` 500 · `long` 1000 · `integrated` 600 · `thematic` 1000 · `info` 700 |
+
+```jsonc
+{
+  "id": "n5-rd-001",
+  "format": "short",
+  "title": { "en": "A note to a classmate", "zhHant": "給同學的便條" },
+  "text": ["…paragraph in furigana markup…"],
+  // "textB": […]                      integrated only: the second text
+  // "notice": { "title": "…", "lines": ["…"], "table": { "head": ["…"], "rows": [["…"]] } }   info only
+  "translation": { "en": "…", "zhHant": "…" },
+  "glossary": [{ "ja": "{宿題|しゅくだい}", "meaning": { "en": "homework", "zhHant": "作業" } }],   // 2+ words, written as in the text
+  "questions": [
+    { "q": "…", "options": ["…", "…", "…", "…"], "answer": 0, "explain": { "en": "…", "zhHant": "…" } }
+  ]
+}
+```
+
+Short passages have one question, medium two, long three or four, information retrieval one or two. Questions follow the
+test's style (what the writer will do, why, what 「それ」 refers to, which option matches the notice). Wrong options must
+be wrong because of something in the text. Text grammar (`cloze-NN.json`): `text` contains numbered blanks （１）（２）…
+(full-width digits), `blanks[i]` has four `options`, `answer` and `explain` for blank i+1; four or five blanks.
+
+Check: `npm run data:check -- reading content/reading/n5/passages-01.json`, `npm run data:check -- cloze …`.
+
+## Listening (`content/listening/<level>/<name>.json`)
+
+Each file is a JSON array of scripts, read aloud by the device's Japanese voice.
+
+| `format` | Test item | Shape |
+| --- | --- | --- |
+| `task` | 課題理解 | `setup`, `question`, `script` (2+ lines), 4 printed options: what will the person do next? |
+| `point` | ポイント理解 | same shape: a detail (when, why, which, how many) |
+| `summary` | 概要理解 (N3–N1) | same shape; the options are only heard |
+| `utterance` | 発話表現 (N5–N3) | `setup` only (situation + 「何と言いますか。」), empty `script`, 3 spoken options |
+| `quick` | 即時応答 | no `setup` / `question`; `script` is the one line to answer; 3 spoken replies |
+| `integrated` | 統合理解 (N2, N1) | like `task`, with a long conversation |
+
+```jsonc
+{
+  "id": "n5-ls-001",
+  "format": "task",
+  "title": { "en": "At the bakery", "zhHant": "在麵包店" },
+  "setup": "パン{屋|や}で{女|おんな}の{人|ひと}と{店|みせ}の{人|ひと}が{話|はな}しています。",
+  "question": "{女|おんな}の{人|ひと}は{何|なに}を{買|か}いますか。",
+  "script": [{ "speaker": "F", "ja": "…" }, { "speaker": "M", "ja": "…" }],   // M, F, M2, F2
+  "options": ["…", "…", "…", "…"],
+  "answer": 2,
+  "translation": { "en": "line by line, separated by \n", "zhHant": "…" },
+  "explain": { "en": "…", "zhHant": "…" }
+}
+```
+
+Write for the ear: short sentences, natural spoken Japanese of the level, the answer never stated in the first line, and
+at least one option that is mentioned but then rejected or changed. Check: `npm run data:check -- listening <file>`.
+
+## Study path (`content/path/<level>.json`)
+
+`{ "level": "N4", "stages": [{ "id", "title", "about", "steps": [...] }] }`. A step is one of
+`{ "kind": "kana" }`, `{ "kind": "topic", "topic": "particles" }`, `{ "kind": "vocab" | "grammar" | "kanji", "lesson": 3 }`,
+`{ "kind": "conjugation" }`, `{ "kind": "reading", "format": "short" }` (or `cloze`), `{ "kind": "listening", "format": "task" }`,
+`{ "kind": "guide" }`, `{ "kind": "mock" }` and `{ "kind": "checkpoint" }`. Interleave words, grammar and kanji with the
+topics that use them; put reading and listening after the lessons they need, and the mock and checkpoint last. Validation
+checks that every lesson, topic and format of the level appears exactly once, that nothing else appears,
+and that the checkpoint is the last step.

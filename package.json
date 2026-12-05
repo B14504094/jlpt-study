@@ -11,14 +11,17 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate.ts",
-    "check": "npm run validate && npm test && npm run build",
+    "coverage": "tsx scripts/coverage.ts",
+    "check": "npm run validate && npm run coverage && npm test && npm run build",
     "e2e": "playwright test",
     "data:import": "tsx scripts/import-vocab.ts",
     "data:export": "tsx scripts/export-batches.ts",
     "data:check": "tsx scripts/check-batch.ts",
     "data:class": "tsx scripts/set-word-class.ts",
     "data:merge": "tsx scripts/merge.ts",
-    "icons": "tsx scripts/make-icons.ts"
+    "icons": "tsx scripts/make-icons.ts",
+    "data:kanji": "tsx scripts/import-kanji.ts",
+    "data:strokes": "tsx scripts/import-strokes.ts"
   },
   "dependencies": {
     "@fontsource-variable/noto-sans-jp": "^5.3.1",

@@ -158,21 +158,6 @@ export const CheckpointDataSchema = z.strictObject({
 })
 export type CheckpointData = z.infer<typeof CheckpointDataSchema>
 
-export const ManifestSchema = z.strictObject({
-  generatedAt: z.string(),
-  sources: z.strictObject({ jmdictVersion: z.string(), jmdictDate: z.string() }),
-  levels: z.array(
-    z.strictObject({
-      level: LevelSchema,
-      vocab: z.number().int(),
-      vocabLessons: z.number().int(),
-      grammar: z.number().int(),
-      grammarLessons: z.number().int(),
-      checkpoint: z.boolean(),
-    }),
-  ),
-})
-export type Manifest = z.infer<typeof ManifestSchema>
 
 // ---------- conjugation reference ----------
 
@@ -277,3 +262,451 @@ export const ConjReferenceSchema = z.strictObject({
   }),
 })
 export type ConjReference = z.infer<typeof ConjReferenceSchema>
+
+// =====================================================================
+// Modules beyond vocabulary and grammar. In all of them Japanese text is
+// written in furigana markup ({学校|がっこう}に{行|い}きます。): one field,
+// every kanji with its reading.
+// =====================================================================
+
+/** A Japanese sentence (furigana markup) with its translations. */
+export const JaLineSchema = z.strictObject({ ja: text, en: text, zhHant: text })
+export type JaLine = z.infer<typeof JaLineSchema>
+
+// ---------- topics: reference pages with a drill ----------
+
+export const TOPICS = [
+  'pronunciation',
+  'sentence-basics',
+  'particles',
+  'numbers',
+  'kosoado',
+  'question-words',
+  'conjunctions',
+  'ending-particles',
+  'giving-receiving',
+  'transitivity',
+  'keigo',
+  'casual',
+  'onomatopoeia',
+  'idioms',
+  'proverbs',
+  'yojijukugo',
+  'loanwords',
+  'confusables',
+] as const
+export type TopicId = (typeof TOPICS)[number]
+export const TopicIdSchema = z.enum(TOPICS)
+
+/** A table cell: a string is Japanese (furigana markup), an object is text in both languages. */
+const cell = z.union([text, LocalizedSchema])
+
+export const TopicBlockSchema = z.discriminatedUnion('type', [
+  /** A paragraph of explanation. */
+  z.strictObject({ type: z.literal('text'), text: LocalizedSchema }),
+  /** Example sentences. */
+  z.strictObject({
+    type: z.literal('examples'),
+    items: z.array(JaLineSchema.extend({ note: LocalizedSchema.optional() })).min(1),
+  }),
+  z.strictObject({
+    type: z.literal('table'),
+    caption: LocalizedSchema.optional(),
+    head: z.array(LocalizedSchema).min(2),
+    rows: z.array(z.array(cell).min(2)).min(1),
+  }),
+  /** A list of words or expressions with their meaning. */
+  z.strictObject({
+    type: z.literal('terms'),
+    items: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema, note: LocalizedSchema.optional() })).min(1),
+  }),
+  z.strictObject({
+    type: z.literal('dialogue'),
+    lines: z.array(JaLineSchema.extend({ speaker: text })).min(2),
+  }),
+  /** Pitch accent: `accent` is the mora after which the pitch falls (0 = it never falls). */
+  z.strictObject({
+    type: z.literal('pitch'),
+    items: z
+      .array(z.strictObject({ word: text, reading: text, accent: z.number().int().min(0), meaning: LocalizedSchema }))
+      .min(1),
+  }),
+])
+export type TopicBlock = z.infer<typeof TopicBlockSchema>
+
+export const TopicQuizSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-q-[a-z-]+-\d{2}$/),
+  /** The question in the learner's language. At least one of `ask` and `ja` is needed. */
+  ask: LocalizedSchema.optional(),
+  /** A Japanese sentence; it may contain one blank （　）. */
+  ja: text.optional(),
+  /** Two to four choices: all Japanese (strings) or all in both languages (objects). */
+  options: z.union([z.array(text).min(2).max(4), z.array(LocalizedSchema).min(2).max(4)]),
+  answer: z.number().int().min(0).max(3),
+  /** Translation of the complete Japanese sentence. */
+  translation: LocalizedSchema.optional(),
+  explain: LocalizedSchema,
+})
+export type TopicQuiz = z.infer<typeof TopicQuizSchema>
+
+export const TopicSectionSchema = z.strictObject({
+  /** Unique within the topic (all levels). */
+  id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+  title: LocalizedSchema,
+  blocks: z.array(TopicBlockSchema).min(1),
+  quiz: z.array(TopicQuizSchema),
+})
+export type TopicSection = z.infer<typeof TopicSectionSchema>
+
+/** content/topics/<topic>/<level>.json */
+export const TopicLevelSchema = z.strictObject({
+  topic: TopicIdSchema,
+  level: LevelSchema,
+  sections: z.array(TopicSectionSchema).min(1),
+})
+export type TopicLevel = z.infer<typeof TopicLevelSchema>
+
+/** src/data/topics/<topic>.json: every level of one topic. */
+export const TopicFileSchema = z.strictObject({
+  id: TopicIdSchema,
+  levels: z.array(z.strictObject({ level: LevelSchema, sections: z.array(TopicSectionSchema).min(1) })).min(1),
+})
+export type TopicFile = z.infer<typeof TopicFileSchema>
+
+export const TOPIC_GROUPS = ['foundations', 'core', 'expressions'] as const
+export type TopicGroup = (typeof TOPIC_GROUPS)[number]
+
+/** content/topics/index.json: titles and the levels at which each topic is taught. */
+export const TopicIndexSchema = z
+  .array(
+    z.strictObject({
+      id: TopicIdSchema,
+      group: z.enum(TOPIC_GROUPS),
+      /** Number of the module in the project brief (2–13). */
+      module: z.number().int().min(1).max(19),
+      ja: text,
+      title: LocalizedSchema,
+      summary: LocalizedSchema,
+      /** Levels at which the topic must have content. */
+      levels: z.array(LevelSchema).min(1),
+    }),
+  )
+  .length(TOPICS.length)
+export type TopicIndex = z.infer<typeof TopicIndexSchema>
+
+// ---------- kanji ----------
+
+const vocabId = z.string().regex(/^n[1-5]-v-\d{4}$/)
+
+export const KanjiSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-k-\d{3,4}$/),
+  level: LevelSchema,
+  lesson: z.number().int().positive(),
+  char: z.string().min(1).max(2),
+  /** On readings in katakana, kun readings in hiragana (`.` before okurigana, `-` for affixes), as in KANJIDIC2. */
+  on: z.array(text),
+  kun: z.array(text),
+  meanings: z.strictObject({ en: z.array(text).min(1), zhHant: z.array(text).min(1) }),
+  strokes: z.number().int().positive(),
+  radical: z.strictObject({ char: text, number: z.number().int().min(1).max(214) }),
+  /** The form used in Taiwan when it differs from the Japanese one (気 → 氣). */
+  tw: text.optional(),
+  /** How the form or the meaning differs from Chinese. */
+  note: LocalizedSchema.optional(),
+  /** Words of this level that contain the kanji. */
+  compounds: z.array(vocabId),
+})
+export type Kanji = z.infer<typeof KanjiSchema>
+
+/** A word written with the same characters as a Chinese word but meaning something else. */
+export const FalseFriendSchema = z.strictObject({
+  /** The word in furigana markup. */
+  ja: text,
+  /** What it means in Japanese. */
+  meaning: LocalizedSchema,
+  /** What the same characters mean in Chinese, and how to remember the difference. */
+  note: LocalizedSchema,
+})
+export type FalseFriend = z.infer<typeof FalseFriendSchema>
+
+export const KanjiFileSchema = z.strictObject({
+  level: LevelSchema,
+  kanji: z.array(KanjiSchema).min(1),
+  falseFriends: z.array(FalseFriendSchema),
+})
+export type KanjiFile = z.infer<typeof KanjiFileSchema>
+
+/** Stroke paths (KanjiVG, 109 × 109 units) per character, in writing order. */
+export const StrokeFileSchema = z.record(z.string(), z.array(text).min(1))
+export type StrokeFile = z.infer<typeof StrokeFileSchema>
+
+// ---------- reading ----------
+
+/** Reading formats of the JLPT; which ones a level has is listed in `READING_FORMATS_BY_LEVEL`. */
+export const READING_FORMATS = ['short', 'medium', 'long', 'integrated', 'thematic', 'info'] as const
+export type ReadingFormat = (typeof READING_FORMATS)[number]
+
+const choiceQuestion = z.strictObject({
+  q: text,
+  options: z.array(text).length(4),
+  answer: z.number().int().min(0).max(3),
+  explain: LocalizedSchema,
+})
+
+export const ReadingPassageSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-rd-\d{3}$/),
+  format: z.enum(READING_FORMATS),
+  title: LocalizedSchema,
+  /** Paragraphs. For information retrieval this is the short lead-in before the notice (may be empty). */
+  text: z.array(text),
+  /** Integrated comprehension: the second text. */
+  textB: z.array(text).optional(),
+  /** Information retrieval: the notice, timetable or price list to search. */
+  notice: z
+    .strictObject({
+      title: text,
+      lines: z.array(text),
+      table: z.strictObject({ head: z.array(text).min(2), rows: z.array(z.array(text).min(2)).min(1) }).optional(),
+    })
+    .optional(),
+  translation: LocalizedSchema,
+  glossary: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(2),
+  questions: z.array(choiceQuestion).min(1),
+})
+export type ReadingPassage = z.infer<typeof ReadingPassageSchema>
+
+/** Text grammar (文章の文法): a passage with numbered blanks （１）（２）… */
+export const ClozeSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-cz-\d{3}$/),
+  title: LocalizedSchema,
+  text: z.array(text).min(1),
+  translation: LocalizedSchema,
+  blanks: z
+    .array(z.strictObject({ options: z.array(text).length(4), answer: z.number().int().min(0).max(3), explain: LocalizedSchema }))
+    .min(3),
+})
+export type Cloze = z.infer<typeof ClozeSchema>
+
+export const ReadingFileSchema = z.strictObject({
+  level: LevelSchema,
+  passages: z.array(ReadingPassageSchema).min(1),
+  cloze: z.array(ClozeSchema),
+})
+export type ReadingFile = z.infer<typeof ReadingFileSchema>
+
+// ---------- listening ----------
+
+export const LISTENING_FORMATS = ['task', 'point', 'summary', 'utterance', 'quick', 'integrated'] as const
+export type ListeningFormat = (typeof LISTENING_FORMATS)[number]
+
+/** N = narrator, M / F = man / woman, M2 / F2 = a second man / woman. */
+export const SPEAKERS = ['N', 'M', 'F', 'M2', 'F2'] as const
+export type Speaker = (typeof SPEAKERS)[number]
+
+export const ListeningItemSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-ls-\d{3}$/),
+  format: z.enum(LISTENING_FORMATS),
+  title: LocalizedSchema,
+  /** Read by the narrator first: the situation (and for 発話表現 the question 何と言いますか). */
+  setup: text.optional(),
+  /** The question, read before and after the conversation. */
+  question: text.optional(),
+  script: z.array(z.strictObject({ speaker: z.enum(SPEAKERS), ja: text })),
+  /** Printed on the page for task / point / integrated; only heard for the other formats. */
+  options: z.array(text).min(3).max(4),
+  answer: z.number().int().min(0).max(3),
+  /** Translation of everything that is spoken, lines separated by a line break. */
+  translation: LocalizedSchema,
+  explain: LocalizedSchema,
+})
+export type ListeningItem = z.infer<typeof ListeningItemSchema>
+
+export const ListeningFileSchema = z.strictObject({ level: LevelSchema, items: z.array(ListeningItemSchema).min(1) })
+export type ListeningFile = z.infer<typeof ListeningFileSchema>
+
+// ---------- JLPT guide ----------
+
+export const TEST_SECTIONS = ['vocab', 'grammarReading', 'languageReading', 'listening'] as const
+export type TestSection = (typeof TEST_SECTIONS)[number]
+export const SCORING_SECTIONS = ['language', 'reading', 'languageReading', 'listening'] as const
+
+/** Types of test items, in the order of the official "Composition of test items" table. */
+export const ITEM_TYPES = [
+  'kanjiReading',
+  'orthography',
+  'wordFormation',
+  'context',
+  'paraphrase',
+  'usage',
+  'grammarForm',
+  'sentenceOrder',
+  'textGrammar',
+  'readShort',
+  'readMedium',
+  'readLong',
+  'readIntegrated',
+  'readThematic',
+  'readInfo',
+  'listenTask',
+  'listenPoint',
+  'listenSummary',
+  'listenUtterance',
+  'listenQuick',
+  'listenIntegrated',
+] as const
+export type ItemType = (typeof ITEM_TYPES)[number]
+
+export const GuideSchema = z.strictObject({
+  /** Where the facts come from and when they were read. */
+  source: z.strictObject({
+    retrieved: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    note: LocalizedSchema,
+    pages: z.array(z.strictObject({ title: text, url: z.string().url(), snapshot: z.string().url().optional() })).min(1),
+  }),
+  levels: z
+    .array(
+      z.strictObject({
+        level: LevelSchema,
+        /** Test sections with their time in minutes, in test order. */
+        sections: z.array(z.strictObject({ id: z.enum(TEST_SECTIONS), minutes: z.number().int().positive() })).min(2),
+        /** Scoring sections with the range of scores and the sectional pass mark. */
+        scoring: z
+          .array(z.strictObject({ id: z.enum(SCORING_SECTIONS), max: z.number().int().positive(), pass: z.number().int().positive() }))
+          .min(2),
+        total: z.strictObject({ max: z.number().int().positive(), pass: z.number().int().positive() }),
+        /** Number of questions per item type in this site's mock exam (not an official figure). */
+        mock: z.partialRecord(z.enum(ITEM_TYPES), z.number().int().positive()),
+      }),
+    )
+    .length(LEVELS.length),
+  itemTypes: z
+    .array(
+      z.strictObject({
+        id: z.enum(ITEM_TYPES),
+        section: z.enum(['vocab', 'grammar', 'reading', 'listening']),
+        ja: text,
+        name: LocalizedSchema,
+        /** Levels whose test has this type of item (official table). */
+        levels: z.array(LevelSchema).min(1),
+        what: LocalizedSchema,
+        /** Official approximate length of the text in characters, per level. */
+        length: z.partialRecord(LevelSchema, text).optional(),
+        strategy: z.array(LocalizedSchema).min(2),
+      }),
+    )
+    .length(ITEM_TYPES.length),
+  general: z.array(z.strictObject({ title: LocalizedSchema, body: LocalizedSchema })).min(3),
+})
+export type Guide = z.infer<typeof GuideSchema>
+
+// ---------- study path ----------
+
+export const PathStepSchema = z.discriminatedUnion('kind', [
+  z.strictObject({ kind: z.literal('kana') }),
+  z.strictObject({ kind: z.literal('topic'), topic: TopicIdSchema }),
+  z.strictObject({ kind: z.literal('vocab'), lesson: z.number().int().positive() }),
+  z.strictObject({ kind: z.literal('grammar'), lesson: z.number().int().positive() }),
+  z.strictObject({ kind: z.literal('kanji'), lesson: z.number().int().positive() }),
+  z.strictObject({ kind: z.literal('conjugation') }),
+  z.strictObject({ kind: z.literal('reading'), format: z.enum([...READING_FORMATS, 'cloze']) }),
+  z.strictObject({ kind: z.literal('listening'), format: z.enum(LISTENING_FORMATS) }),
+  z.strictObject({ kind: z.literal('guide') }),
+  z.strictObject({ kind: z.literal('mock') }),
+  z.strictObject({ kind: z.literal('checkpoint') }),
+])
+export type PathStep = z.infer<typeof PathStepSchema>
+
+export const PathFileSchema = z.strictObject({
+  level: LevelSchema,
+  stages: z
+    .array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), title: LocalizedSchema, about: LocalizedSchema, steps: z.array(PathStepSchema).min(1) }))
+    .min(1),
+})
+export type PathFile = z.infer<typeof PathFileSchema>
+
+/** Reading and listening formats each level's test has (official "Composition of test items" table). */
+export const READING_FORMATS_BY_LEVEL: Record<Level, readonly ReadingFormat[]> = {
+  N5: ['short', 'medium', 'info'],
+  N4: ['short', 'medium', 'info'],
+  N3: ['short', 'medium', 'long', 'info'],
+  N2: ['short', 'medium', 'integrated', 'thematic', 'info'],
+  N1: ['short', 'medium', 'long', 'integrated', 'thematic', 'info'],
+}
+export const LISTENING_FORMATS_BY_LEVEL: Record<Level, readonly ListeningFormat[]> = {
+  N5: ['task', 'point', 'utterance', 'quick'],
+  N4: ['task', 'point', 'utterance', 'quick'],
+  N3: ['task', 'point', 'summary', 'utterance', 'quick'],
+  N2: ['task', 'point', 'summary', 'quick', 'integrated'],
+  N1: ['task', 'point', 'summary', 'quick', 'integrated'],
+}
+/** Listening formats whose choices are only heard, never printed. */
+export const SPOKEN_OPTIONS: readonly ListeningFormat[] = ['summary', 'utterance', 'quick']
+
+// ---------- kana ----------
+
+export const KANA_GROUPS = ['seion', 'dakuon', 'handakuon', 'yoon', 'sokuon', 'choon', 'extended'] as const
+export type KanaGroup = (typeof KANA_GROUPS)[number]
+
+/** content/foundations/kana.json → src/data/kana.json: the text around the kana charts (the charts are built in code). */
+export const KanaNotesSchema = z.strictObject({
+  intro: LocalizedSchema,
+  groups: z
+    .array(
+      z.strictObject({
+        id: z.enum(KANA_GROUPS),
+        /** Japanese name of the group (清音, 濁音…) in furigana markup. */
+        ja: text,
+        title: LocalizedSchema,
+        about: LocalizedSchema,
+        /** Words that show the group, in furigana markup. */
+        examples: z.array(JaLineSchema).min(2),
+      }),
+    )
+    .length(KANA_GROUPS.length),
+  /** Kana that are easy to confuse, with a tip to tell them apart. */
+  lookAlike: z.array(z.strictObject({ chars: z.array(text).min(2), tip: LocalizedSchema })).min(4),
+  /** How to type kana with a romaji keyboard. */
+  typing: z.array(z.strictObject({ keys: text, kana: text, note: LocalizedSchema })).min(4),
+})
+export type KanaNotes = z.infer<typeof KanaNotesSchema>
+
+// ---------- manifest ----------
+
+const count = z.number().int().min(0)
+export const MANIFEST_READING = [...READING_FORMATS, 'cloze'] as const
+export type ManifestReading = (typeof MANIFEST_READING)[number]
+
+/** content/levels.json: the level phases that are finished. Every module of such a level must have content. */
+export const LevelsFileSchema = z.strictObject({ done: z.array(LevelSchema) })
+
+export const ManifestSchema = z.strictObject({
+  generatedAt: z.string(),
+  sources: z.strictObject({
+    jmdictVersion: z.string(),
+    jmdictDate: z.string(),
+    kanjidicVersion: z.string().optional(),
+    kanjidicDate: z.string().optional(),
+    kanjivgRelease: z.string().optional(),
+  }),
+  /** Finished level phases (content/levels.json). */
+  done: z.array(LevelSchema),
+  levels: z.array(
+    z.strictObject({
+      level: LevelSchema,
+      vocab: count,
+      vocabLessons: count,
+      grammar: count,
+      grammarLessons: count,
+      checkpoint: z.boolean(),
+      kanji: count,
+      kanjiLessons: count,
+      /** Passages per reading format, plus text-grammar (cloze) passages. */
+      reading: z.partialRecord(z.enum(MANIFEST_READING), count),
+      listening: z.partialRecord(z.enum(LISTENING_FORMATS), count),
+      topics: z.partialRecord(TopicIdSchema, z.strictObject({ sections: count, quiz: count })),
+      /** Steps on the study path. */
+      path: count,
+    }),
+  ),
+})
+export type Manifest = z.infer<typeof ManifestSchema>

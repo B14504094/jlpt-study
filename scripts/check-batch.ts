@@ -4,23 +4,45 @@
  *   npm run data:check -- vocab content/vocab/n5/done/batch-01.json
  *   npm run data:check -- grammar content/grammar/n5/lesson-01.json
  *   npm run data:check -- checkpoint content/checkpoint/n5.json
+ *   npm run data:check -- topic content/topics/particles/n5.json
+ *   npm run data:check -- kanji content/kanji/n5/notes.json
+ *   npm run data:check -- reading content/reading/n5/passages-01.json
+ *   npm run data:check -- cloze content/reading/n5/cloze-01.json
+ *   npm run data:check -- listening content/listening/n5/task-01.json
  */
-import { basename, dirname, join, resolve } from 'node:path'
+import { basename, dirname, join, resolve, sep } from 'node:path'
 import { z } from 'zod'
 import { CONTENT, existsSync, listJson, lower, readJson } from './lib/paths.ts'
 import {
   AuthoredVocabSchema,
+  KanjiNotesSchema,
   authoredVocabProblems,
   checkpointProblems,
+  clozeProblems,
   grammarPointProblems,
+  kanjiNotesProblems,
+  listeningProblems,
+  passageProblems,
+  topicLevelProblems,
   zodProblems,
 } from './lib/checks.ts'
-import { CheckpointDataSchema, GrammarPointSchema, LEVELS, type Level } from '../src/data/schema.ts'
+import {
+  CheckpointDataSchema,
+  ClozeSchema,
+  GrammarPointSchema,
+  LEVELS,
+  ListeningItemSchema,
+  ReadingPassageSchema,
+  TopicLevelSchema,
+  type Level,
+} from '../src/data/schema.ts'
+import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 
 const [kind, fileArg] = process.argv.slice(2)
-if (!kind || !fileArg || !['vocab', 'grammar', 'checkpoint'].includes(kind)) {
-  console.error('Usage: npm run data:check -- <vocab|grammar|checkpoint> <file>')
+const KINDS = ['vocab', 'grammar', 'checkpoint', 'topic', 'kanji', 'reading', 'cloze', 'listening']
+if (!kind || !fileArg || !KINDS.includes(kind)) {
+  console.error(`Usage: npm run data:check -- <${KINDS.join('|')}> <file>`)
   process.exit(1)
 }
 const file = resolve(fileArg)
@@ -114,6 +136,60 @@ if (kind === 'vocab') {
     problems.push(...grammarPointProblems(r.data, known).map((p) => `${label}: ${p}`))
   }
   for (const p of expected) if (!seen.has(p.id)) problems.push(`${p.id} (${p.pattern}): missing`)
+} else if (kind === 'topic') {
+  const r = TopicLevelSchema.safeParse(raw)
+  if (!r.success) problems.push(...zodProblems(r.error))
+  else {
+    count = r.data.sections.reduce((n, s) => n + s.quiz.length, 0)
+    const expected = `${r.data.topic}/${lower(r.data.level)}.json`
+    if (!file.split(sep).join('/').endsWith(expected)) problems.push(`file should be content/topics/${expected}`)
+    problems.push(...topicLevelProblems(r.data))
+    // Section and quiz ids are unique across all levels of the topic.
+    for (const other of listJson(dirname(file))) {
+      if (resolve(other) === file) continue
+      const o = TopicLevelSchema.safeParse(readJson(other))
+      if (!o.success) continue
+      const sections = new Set(o.data.sections.map((s) => s.id))
+      for (const s of r.data.sections) if (sections.has(s.id)) problems.push(`section ${s.id}: id already used in ${basename(other)}`)
+    }
+  }
+} else if (kind === 'kanji') {
+  const r = KanjiNotesSchema.safeParse(raw)
+  if (!r.success) problems.push(...zodProblems(r.error))
+  else {
+    count = r.data.kanji.length
+    problems.push(...kanjiNotesProblems(r.data, readJson<BaseKanji[]>(join(dirname(file), 'base.json'))))
+  }
+} else if (kind === 'reading' || kind === 'cloze' || kind === 'listening') {
+  // Files are arrays of entries; the level is the folder name, ids are unique within the level.
+  const level = basename(dirname(file)).toUpperCase() as Level
+  if (!LEVELS.includes(level)) problems.push('the file must be in a level folder (…/n5/…)')
+  const others = new Set<string>()
+  for (const f of listJson(dirname(file))) {
+    if (resolve(f) !== file) for (const e of readJson<{ id: string }[]>(f)) others.add(e.id)
+  }
+  const parsed = z.array(z.unknown()).safeParse(raw)
+  if (!parsed.success) problems.push('file must be a JSON array')
+  const seen = new Set<string>()
+  for (const [i, entry] of (parsed.data ?? []).entries()) {
+    const label = (entry as { id?: string })?.id ?? `#${i}`
+    const schema = kind === 'reading' ? ReadingPassageSchema : kind === 'cloze' ? ClozeSchema : ListeningItemSchema
+    const r = schema.safeParse(entry)
+    if (!r.success) {
+      problems.push(...zodProblems(r.error).map((p) => `${label}: ${p}`))
+      continue
+    }
+    count++
+    if (seen.has(r.data.id) || others.has(r.data.id)) problems.push(`${label}: duplicate id`)
+    seen.add(r.data.id)
+    const found =
+      kind === 'reading'
+        ? passageProblems(ReadingPassageSchema.parse(entry), level)
+        : kind === 'cloze'
+          ? clozeProblems(ClozeSchema.parse(entry), level)
+          : listeningProblems(ListeningItemSchema.parse(entry), level)
+    problems.push(...found.map((p) => `${label}: ${p}`))
+  }
 } else {
   const r = CheckpointDataSchema.safeParse(raw)
   if (!r.success) problems.push(...zodProblems(r.error))

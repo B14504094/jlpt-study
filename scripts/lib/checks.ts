@@ -2,21 +2,45 @@
  * Content checks shared by `data:check` (one authored batch) and `validate`
  * (everything under src/data). Each function returns a list of problems.
  */
+import { toKana } from 'wanakana'
 import { z } from 'zod'
 import {
   BLANK,
+  FalseFriendSchema,
+  ITEM_TYPES,
+  KANA_GROUPS,
+  LISTENING_FORMATS_BY_LEVEL,
+  LocalizedSchema,
+  READING_FORMATS_BY_LEVEL,
   TAGS,
   type CheckpointData,
+  type Cloze,
   type ConjReference,
   type GrammarPoint,
+  type Guide,
+  type ItemType,
+  type KanaNotes,
+  type KanjiFile,
+  type Level,
+  type ListeningItem,
   type Localized,
+  type PathFile,
   type Pos,
+  type ReadingFormat,
+  type ReadingPassage,
+  type TopicIndex,
+  type TopicLevel,
   type VocabItem,
 } from '../../src/data/schema.ts'
+import { pathStepKey } from '../../src/lib/path.ts'
+import { moras } from '../../src/lib/pitch.ts'
+import { clozeMark } from '../../src/lib/reading.ts'
+import { ITEM_SKILL } from '../../src/lib/mock.ts'
+import type { BaseKanji } from '../import-kanji.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
 import { wordClassProblems } from '../../src/lib/wordClass.ts'
-import { hasBareKana, nonTraditionalChars } from './hanzi.ts'
+import { NOT_TRADITIONAL, hasBareKana, nonTraditionalChars } from './hanzi.ts'
 
 const text = z.string().min(1).refine((s) => s.trim() === s, { message: 'leading/trailing space' })
 
@@ -212,7 +236,7 @@ const RUBY_GROUP = /\{([^{}|]+)\|([^{}|]+)\}/g
 const TERM_KANJI = /[形名詞]/g
 
 /** Japanese quoted in the explanations must carry furigana on every kanji. */
-function proseProblems(label: string, loc: Localized): string[] {
+function proseProblems(label: string, loc: Localized, sameQuotes = true): string[] {
   const out = localizedProblems(label, { en: loc.en.replace(RUBY_GROUP, '$1'), zhHant: loc.zhHant.replace(RUBY_GROUP, '$1') })
   for (const [lang, value] of [['en', loc.en], ['zhHant', loc.zhHant]] as const) {
     for (const m of value.matchAll(RUBY_GROUP)) {
@@ -223,7 +247,7 @@ function proseProblems(label: string, loc: Localized): string[] {
     if (/[{}|]/.test(bare)) out.push(`${label}.${lang}: malformed furigana braces`)
     const japanese = lang === 'en' ? bare : (bare.match(/「[^」]*」/g) ?? []).join('').replace(TERM_KANJI, '')
     if (hasKanji(japanese)) out.push(`${label}.${lang}: kanji without furigana in quoted Japanese`)
-    if (lang === 'zhHant') {
+    if (lang === 'zhHant' && sameQuotes) {
       const en = [...loc.en.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
       const zh = [...value.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
       if (en.join() !== zh.join()) out.push(`${label}: the English and Chinese texts quote different Japanese words`)
@@ -310,5 +334,426 @@ export function conjReferenceProblems(ref: ConjReference, knownIds: ReadonlySet<
   for (const f of ref.adjectives.forms) checkGrammar(`adjectives.forms.${f.form}.grammar`, f.grammar)
   conjugates('adjectives.types.i.example', ref.adjectives.types.i.example, 'i')
   conjugates('adjectives.types.na.example', ref.adjectives.types.na.example, 'na')
+  return out
+}
+
+// =====================================================================
+// Modules beyond vocabulary and grammar
+// =====================================================================
+
+/** Problems in one piece of Japanese written in furigana markup. */
+export function jaProblems(label: string, markup: string): string[] {
+  return markupProblems(label, markup)
+}
+
+function plainLength(parts: readonly string[]): number {
+  return [...stripFurigana(parts.join('')).replace(/[\s　]/g, '')].length
+}
+
+function distinct(label: string, options: readonly string[]): string[] {
+  return new Set(options.map(stripFurigana)).size === options.length ? [] : [`${label}: options are not all different`]
+}
+
+function lineProblems(label: string, line: { ja: string; en: string; zhHant: string }): string[] {
+  return [...jaProblems(`${label}.ja`, line.ja), ...zhProblems(`${label}.zhHant`, line.zhHant, true)]
+}
+
+// ---------- topics ----------
+
+/** A topic needs at least this many quiz questions at each level it is taught. */
+export const MIN_TOPIC_QUIZ = 8
+
+export function topicLevelProblems(file: TopicLevel): string[] {
+  const out: string[] = []
+  const prefix = `${file.level.toLowerCase()}-q-${file.topic}-`
+  const sections = new Set<string>()
+  const quizIds = new Set<string>()
+  const prose = (label: string, loc: Localized) => out.push(...proseProblems(label, loc, false))
+  for (const s of file.sections) {
+    const at = `section ${s.id}`
+    if (sections.has(s.id)) out.push(`${at}: duplicate section id`)
+    sections.add(s.id)
+    prose(`${at}.title`, s.title)
+    s.blocks.forEach((b, i) => {
+      const label = `${at}.blocks[${i}] (${b.type})`
+      if (b.type === 'text') prose(label, b.text)
+      else if (b.type === 'examples') {
+        b.items.forEach((ex, j) => {
+          out.push(...lineProblems(`${label}[${j}]`, ex))
+          if (ex.note) prose(`${label}[${j}].note`, ex.note)
+        })
+      } else if (b.type === 'table') {
+        if (b.caption) prose(`${label}.caption`, b.caption)
+        b.head.forEach((h, j) => prose(`${label}.head[${j}]`, h))
+        b.rows.forEach((row, j) => {
+          if (row.length !== b.head.length) out.push(`${label}.rows[${j}]: has ${row.length} cells, the head has ${b.head.length}`)
+          row.forEach((c, k) => {
+            if (typeof c === 'string') out.push(...jaProblems(`${label}.rows[${j}][${k}]`, c))
+            else prose(`${label}.rows[${j}][${k}]`, c)
+          })
+        })
+      } else if (b.type === 'terms') {
+        b.items.forEach((it, j) => {
+          out.push(...jaProblems(`${label}[${j}].ja`, it.ja))
+          prose(`${label}[${j}].meaning`, it.meaning)
+          if (it.note) prose(`${label}[${j}].note`, it.note)
+        })
+      } else if (b.type === 'dialogue') {
+        b.lines.forEach((l, j) => out.push(...lineProblems(`${label}[${j}]`, l)))
+      } else {
+        b.items.forEach((it, j) => {
+          if (!/^[぀-ゟ゠-ヿ]+$/.test(it.reading)) out.push(`${label}[${j}]: reading must be kana`)
+          else if (it.accent > moras(it.reading).length) out.push(`${label}[${j}]: accent ${it.accent} is past the end of ${it.reading}`)
+          prose(`${label}[${j}].meaning`, it.meaning)
+        })
+      }
+    })
+    for (const q of s.quiz) {
+      const label = `quiz ${q.id}`
+      if (!q.id.startsWith(prefix)) out.push(`${label}: id must start with ${prefix}`)
+      if (quizIds.has(q.id)) out.push(`${label}: duplicate id`)
+      quizIds.add(q.id)
+      if (!q.ask && !q.ja) out.push(`${label}: needs "ask" or "ja"`)
+      if (q.ask) prose(`${label}.ask`, q.ask)
+      if (q.ja) {
+        out.push(...jaProblems(`${label}.ja`, q.ja))
+        if (q.ja.split(BLANK).length > 2) out.push(`${label}.ja: more than one ${BLANK}`)
+      }
+      if (q.answer >= q.options.length) out.push(`${label}: answer is not one of the options`)
+      const japanese = q.options.filter((o): o is string => typeof o === 'string')
+      if (japanese.length) {
+        japanese.forEach((o, j) => out.push(...jaProblems(`${label}.options[${j}]`, o)))
+        out.push(...distinct(label, japanese))
+      } else {
+        const locs = q.options as Localized[]
+        locs.forEach((o, j) => prose(`${label}.options[${j}]`, o))
+        if (new Set(locs.map((o) => o.en)).size !== locs.length || new Set(locs.map((o) => o.zhHant)).size !== locs.length) {
+          out.push(`${label}: options are not all different`)
+        }
+      }
+      if (q.translation) out.push(...localizedProblems(`${label}.translation`, q.translation))
+      prose(`${label}.explain`, q.explain)
+    }
+  }
+  if (quizIds.size < MIN_TOPIC_QUIZ) out.push(`needs at least ${MIN_TOPIC_QUIZ} quiz questions (has ${quizIds.size})`)
+  return out
+}
+
+// ---------- kanji ----------
+
+/** content/kanji/<level>/notes.json: what is written by hand for each kanji. */
+export const KanjiNotesSchema = z.strictObject({
+  /** In teaching order (ten kanji per lesson). */
+  kanji: z
+    .array(
+      z.strictObject({
+        char: text,
+        /** The readings worth learning at this level, chosen from base.json. */
+        on: z.array(text),
+        kun: z.array(text),
+        /** One to four of the English meanings in base.json. */
+        en: z.array(text).min(1).max(4),
+        zh: z.array(text).min(1).max(4),
+        tw: text.optional(),
+        note: LocalizedSchema.optional(),
+      }),
+    )
+    .min(1),
+  falseFriends: z.array(FalseFriendSchema),
+})
+export type KanjiNotes = z.infer<typeof KanjiNotesSchema>
+
+export function kanjiNotesProblems(notes: KanjiNotes, base: readonly BaseKanji[]): string[] {
+  const out: string[] = []
+  const byChar = new Map(base.map((b) => [b.char, b]))
+  const seen = new Set<string>()
+  for (const k of notes.kanji) {
+    const label = `kanji ${k.char}`
+    const b = byChar.get(k.char)
+    if (!b) {
+      out.push(`${label}: not in base.json`)
+      continue
+    }
+    if (seen.has(k.char)) out.push(`${label}: listed twice`)
+    seen.add(k.char)
+    for (const r of k.on) if (!b.on.includes(r)) out.push(`${label}: on reading ${r} is not in base.json (${b.on.join(' ')})`)
+    for (const r of k.kun) if (!b.kun.includes(r)) out.push(`${label}: kun reading ${r} is not in base.json (${b.kun.join(' ')})`)
+    if (k.on.length + k.kun.length === 0) out.push(`${label}: needs at least one reading`)
+    const en = b.en.map((m) => m.toLowerCase())
+    for (const m of k.en) if (!en.includes(m.toLowerCase())) out.push(`${label}: English meaning "${m}" is not in base.json (${b.en.join('; ')})`)
+    k.zh.forEach((m, i) => out.push(...zhProblems(`${label}.zh[${i}]`, m, false)))
+    const japaneseForm = NOT_TRADITIONAL.has(k.char)
+    if (japaneseForm && !k.tw) out.push(`${label}: the Taiwan form differs, add "tw"`)
+    if (k.tw) {
+      if ([...k.tw].length !== 1 || k.tw === k.char) out.push(`${label}: "tw" must be one character different from ${k.char}`)
+      else if (NOT_TRADITIONAL.has(k.tw)) out.push(`${label}: "tw" ${k.tw} is not a Traditional Chinese character`)
+      if (!k.note) out.push(`${label}: explain the difference from ${k.tw} in "note"`)
+    }
+    if (k.note) out.push(...proseProblems(`${label}.note`, k.note, false))
+  }
+  for (const b of base) if (!seen.has(b.char)) out.push(`kanji ${b.char}: missing`)
+  notes.falseFriends.forEach((f, i) => {
+    out.push(...jaProblems(`falseFriends[${i}].ja`, f.ja))
+    out.push(...proseProblems(`falseFriends[${i}].meaning`, f.meaning, false))
+    out.push(...proseProblems(`falseFriends[${i}].note`, f.note, false))
+  })
+  return out
+}
+
+export function kanjiFileProblems(
+  file: KanjiFile,
+  vocab: ReadonlyMap<string, VocabItem>,
+  strokes: Readonly<Record<string, string[]>> | undefined,
+): string[] {
+  const out: string[] = []
+  const lv = file.level.toLowerCase()
+  const ids = new Set<string>()
+  const chars = new Set<string>()
+  for (const k of file.kanji) {
+    const label = `${k.id} ${k.char}`
+    if (!k.id.startsWith(lv) || k.level !== file.level) out.push(`${label}: id / level do not match the file`)
+    if (ids.has(k.id) || chars.has(k.char)) out.push(`${label}: duplicate`)
+    ids.add(k.id)
+    chars.add(k.char)
+    if (k.on.length + k.kun.length === 0) out.push(`${label}: no readings`)
+    k.meanings.zhHant.forEach((m, i) => out.push(...zhProblems(`${label}.meanings.zhHant[${i}]`, m, false)))
+    if (k.note) out.push(...proseProblems(`${label}.note`, k.note, false))
+    for (const id of k.compounds) {
+      const v = vocab.get(id)
+      if (!v) out.push(`${label}: unknown word ${id}`)
+      else if (!v.word.includes(k.char)) out.push(`${label}: ${v.word} does not contain the kanji`)
+    }
+    const paths = strokes?.[k.char]
+    if (!paths) out.push(`${label}: no stroke-order data (run npm run data:strokes)`)
+    else if (paths.length !== k.strokes) out.push(`${label}: ${paths.length} stroke paths but stroke count ${k.strokes}`)
+  }
+  const lessons = [...new Set(file.kanji.map((k) => k.lesson))].sort((a, b) => a - b)
+  if (lessons.some((l, i) => l !== i + 1)) out.push('lesson numbers are not 1..n')
+  file.falseFriends.forEach((f, i) => {
+    out.push(...jaProblems(`falseFriends[${i}].ja`, f.ja))
+    out.push(...proseProblems(`falseFriends[${i}].meaning`, f.meaning, false))
+    out.push(...proseProblems(`falseFriends[${i}].note`, f.note, false))
+  })
+  return out
+}
+
+// ---------- reading ----------
+
+/** Approximate length in characters the official test description gives for each format. */
+export const READING_LENGTH: Record<Level, Partial<Record<ReadingFormat, number>>> = {
+  N5: { short: 80, medium: 250, info: 250 },
+  N4: { short: 150, medium: 450, info: 400 },
+  N3: { short: 175, medium: 350, long: 550, info: 600 },
+  N2: { short: 200, medium: 500, integrated: 600, thematic: 900, info: 700 },
+  N1: { short: 200, medium: 500, long: 1000, integrated: 600, thematic: 1000, info: 700 },
+}
+
+function questionProblems(label: string, q: { q?: string; options: string[]; explain: Localized }): string[] {
+  const out: string[] = []
+  if (q.q !== undefined) out.push(...jaProblems(`${label}.q`, q.q))
+  q.options.forEach((o, i) => out.push(...jaProblems(`${label}.options[${i}]`, o)))
+  out.push(...distinct(label, q.options))
+  out.push(...proseProblems(`${label}.explain`, q.explain, false))
+  return out
+}
+
+export function passageProblems(p: ReadingPassage, level: Level): string[] {
+  const out: string[] = []
+  if (!p.id.startsWith(level.toLowerCase())) out.push('id does not match the level')
+  if (!READING_FORMATS_BY_LEVEL[level].includes(p.format)) out.push(`the ${level} test has no "${p.format}" reading`)
+  out.push(...localizedProblems('title', p.title), ...localizedProblems('translation', p.translation))
+  p.text.forEach((t, i) => out.push(...jaProblems(`text[${i}]`, t)))
+  p.textB?.forEach((t, i) => out.push(...jaProblems(`textB[${i}]`, t)))
+  if ((p.format === 'integrated') !== (p.textB !== undefined)) out.push('"textB" is for integrated comprehension, and required there')
+  if ((p.format === 'info') !== (p.notice !== undefined)) out.push('"notice" is for information retrieval, and required there')
+  if (p.format !== 'info' && p.text.length === 0) out.push('text is empty')
+  const material = [...p.text, ...(p.textB ?? [])]
+  if (p.notice) {
+    out.push(...jaProblems('notice.title', p.notice.title))
+    p.notice.lines.forEach((t, i) => out.push(...jaProblems(`notice.lines[${i}]`, t)))
+    const table = p.notice.table
+    if (table) {
+      table.head.forEach((t, i) => out.push(...jaProblems(`notice.table.head[${i}]`, t)))
+      table.rows.forEach((row, i) => {
+        if (row.length !== table.head.length) out.push(`notice.table.rows[${i}]: has ${row.length} cells, the head has ${table.head.length}`)
+        row.forEach((t, j) => out.push(...jaProblems(`notice.table.rows[${i}][${j}]`, t)))
+      })
+    }
+    if (p.notice.lines.length === 0 && !table) out.push('notice has no lines and no table')
+    material.push(p.notice.title, ...p.notice.lines, ...(table ? [...table.head, ...table.rows.flat()] : []))
+  }
+  const target = READING_LENGTH[level][p.format]
+  const length = plainLength(material)
+  if (target && (length < target * 0.6 || length > target * 1.5)) {
+    out.push(`the text is ${length} characters; the test uses about ${target} (allowed ${Math.ceil(target * 0.6)}–${Math.floor(target * 1.5)})`)
+  }
+  p.glossary.forEach((g, i) => {
+    out.push(...jaProblems(`glossary[${i}].ja`, g.ja))
+    out.push(...localizedProblems(`glossary[${i}].meaning`, g.meaning))
+    if (!stripFurigana(material.join('') + p.questions.map((q) => q.q + q.options.join('')).join('')).includes(stripFurigana(g.ja))) {
+      out.push(`glossary[${i}]: ${stripFurigana(g.ja)} is not in the text as written (use the form that appears)`)
+    }
+  })
+  p.questions.forEach((q, i) => out.push(...questionProblems(`questions[${i}]`, q)))
+  return out
+}
+
+export function clozeProblems(c: Cloze, level: Level): string[] {
+  const out: string[] = []
+  if (!c.id.startsWith(level.toLowerCase())) out.push('id does not match the level')
+  out.push(...localizedProblems('title', c.title), ...localizedProblems('translation', c.translation))
+  c.text.forEach((t, i) => out.push(...jaProblems(`text[${i}]`, t)))
+  const whole = stripFurigana(c.text.join(''))
+  c.blanks.forEach((b, i) => {
+    const count = whole.split(clozeMark(i + 1)).length - 1
+    if (count !== 1) out.push(`the text must contain ${clozeMark(i + 1)} exactly once (found ${count})`)
+    out.push(...questionProblems(`blanks[${i}]`, b))
+  })
+  if (whole.includes(clozeMark(c.blanks.length + 1))) out.push(`the text has more blanks than "blanks" has answers`)
+  return out
+}
+
+// ---------- listening ----------
+
+export function listeningProblems(it: ListeningItem, level: Level): string[] {
+  const out: string[] = []
+  if (!it.id.startsWith(level.toLowerCase())) out.push('id does not match the level')
+  if (!LISTENING_FORMATS_BY_LEVEL[level].includes(it.format)) out.push(`the ${level} test has no "${it.format}" listening`)
+  out.push(...localizedProblems('title', it.title), ...localizedProblems('translation', it.translation))
+  out.push(...proseProblems('explain', it.explain, false))
+  if (it.setup) out.push(...jaProblems('setup', it.setup))
+  if (it.question) out.push(...jaProblems('question', it.question))
+  it.script.forEach((l, i) => out.push(...jaProblems(`script[${i}]`, l.ja)))
+  it.options.forEach((o, i) => out.push(...jaProblems(`options[${i}]`, o)))
+  out.push(...distinct('options', it.options))
+  if (it.answer >= it.options.length) out.push('answer is not one of the options')
+  const want = (cond: boolean, message: string) => {
+    if (!cond) out.push(`${it.format}: ${message}`)
+  }
+  if (it.format === 'quick') {
+    want(!it.setup && !it.question, 'no setup or question, only the one line that is answered')
+    want(it.script.length === 1, 'script is exactly one line')
+    want(it.options.length === 3, 'three spoken replies')
+  } else if (it.format === 'utterance') {
+    want(!!it.setup && !it.question, 'setup describes the situation and ends with the question; no separate "question"')
+    want(it.script.length === 0, 'script is empty (the choices are what is said)')
+    want(it.options.length === 3, 'three spoken choices')
+  } else {
+    want(!!it.setup && !!it.question, 'needs setup and question')
+    want(it.script.length >= 2, 'script needs at least two lines')
+    want(it.options.length === 4, 'four choices')
+    want(it.script.every((l) => l.speaker !== 'N'), 'the narrator does not speak inside the conversation')
+  }
+  return out
+}
+
+// ---------- JLPT guide ----------
+
+export function guideProblems(guide: Guide): string[] {
+  const out: string[] = []
+  eachLocalized(guide, '', (label, loc) => out.push(...proseProblems(label, loc, false)))
+  if (guide.levels.map((l) => l.level).join() !== 'N5,N4,N3,N2,N1') out.push('levels: list N5, N4, N3, N2, N1 in that order')
+  if (guide.itemTypes.map((t) => t.id).join() !== ITEM_TYPES.join()) out.push('itemTypes: list every type once, in the official order')
+  for (const t of guide.itemTypes) {
+    out.push(...jaProblems(`itemTypes.${t.id}.ja`, t.ja))
+    if (t.section !== ITEM_SKILL[t.id]) out.push(`itemTypes.${t.id}: section should be ${ITEM_SKILL[t.id]}`)
+  }
+  for (const l of guide.levels) {
+    const max = l.scoring.reduce((n, s) => n + s.max, 0)
+    if (max !== l.total.max) out.push(`${l.level}: scoring sections add up to ${max}, not ${l.total.max}`)
+    for (const id of Object.keys(l.mock) as ItemType[]) {
+      if (!guide.itemTypes.find((t) => t.id === id)?.levels.includes(l.level)) out.push(`${l.level}.mock: the ${l.level} test has no ${id} items`)
+    }
+  }
+  return out
+}
+
+// ---------- study path ----------
+
+export interface PathNeeds {
+  vocabLessons: number
+  grammarLessons: number
+  kanjiLessons: number
+  topics: readonly string[]
+  reading: readonly string[]
+  listening: readonly string[]
+  kana: boolean
+}
+
+/** Every lesson and module of the level must be on the path exactly once. */
+export function pathProblems(path: PathFile, needs: PathNeeds): string[] {
+  const out: string[] = []
+  const keys = path.stages.flatMap((s) => s.steps.map(pathStepKey))
+  const count = (key: string) => keys.filter((k) => k === key).length
+  const expect = (key: string) => {
+    if (count(key) !== 1) out.push(`step ${key}: appears ${count(key)} times, expected once`)
+  }
+  for (let i = 1; i <= needs.vocabLessons; i++) expect(`vocab:${i}`)
+  for (let i = 1; i <= needs.grammarLessons; i++) expect(`grammar:${i}`)
+  for (let i = 1; i <= needs.kanjiLessons; i++) expect(`kanji:${i}`)
+  for (const t of needs.topics) expect(`topic:${t}`)
+  for (const f of needs.reading) expect(`reading:${f}`)
+  for (const f of needs.listening) expect(`listening:${f}`)
+  if (needs.kana) expect('kana')
+  for (const k of ['conjugation', 'guide', 'mock', 'checkpoint']) expect(k)
+  const known = new Set([
+    ...Array.from({ length: needs.vocabLessons }, (_, i) => `vocab:${i + 1}`),
+    ...Array.from({ length: needs.grammarLessons }, (_, i) => `grammar:${i + 1}`),
+    ...Array.from({ length: needs.kanjiLessons }, (_, i) => `kanji:${i + 1}`),
+    ...needs.topics.map((t) => `topic:${t}`),
+    ...needs.reading.map((f) => `reading:${f}`),
+    ...needs.listening.map((f) => `listening:${f}`),
+    ...(needs.kana ? ['kana'] : []),
+    'conjugation',
+    'guide',
+    'mock',
+    'checkpoint',
+  ])
+  for (const k of new Set(keys)) if (!known.has(k)) out.push(`step ${k}: nothing like that exists at ${path.level}`)
+  if (keys[keys.length - 1] !== 'checkpoint') out.push('the checkpoint must be the last step')
+  if (new Set(path.stages.map((s) => s.id)).size !== path.stages.length) out.push('duplicate stage id')
+  for (const s of path.stages) {
+    out.push(...localizedProblems(`stage ${s.id}.title`, s.title), ...proseProblems(`stage ${s.id}.about`, s.about, false))
+  }
+  return out
+}
+
+// ---------- topic index ----------
+
+export function topicIndexProblems(index: TopicIndex, topics: readonly string[]): string[] {
+  const out: string[] = []
+  if (index.map((t) => t.id).join() !== topics.join()) out.push('list every topic once, in the order of TOPICS')
+  for (const t of index) {
+    out.push(...jaProblems(`${t.id}.ja`, t.ja))
+    out.push(...proseProblems(`${t.id}.title`, t.title, false))
+    out.push(...proseProblems(`${t.id}.summary`, t.summary, false))
+  }
+  return out
+}
+
+// ---------- kana ----------
+
+const KANA_ONLY = /^[ぁ-ゟ゠-ヿ]+$/
+
+export function kanaNotesProblems(notes: KanaNotes): string[] {
+  const out: string[] = []
+  eachLocalized(notes, '', (label, loc) => {
+    // Example glosses are plain translations; everything else is prose.
+    if (/examples\[\d+\]$/.test(label)) out.push(...zhProblems(`${label}.zhHant`, loc.zhHant, false))
+    else out.push(...proseProblems(label, loc, false))
+  })
+  if (notes.groups.map((g) => g.id).join() !== KANA_GROUPS.join()) out.push('groups: list every group once, in chart order')
+  for (const g of notes.groups) {
+    out.push(...jaProblems(`groups.${g.id}.ja`, g.ja))
+    g.examples.forEach((e, i) => out.push(...jaProblems(`groups.${g.id}.examples[${i}].ja`, e.ja)))
+  }
+  notes.lookAlike.forEach((l, i) => {
+    for (const c of l.chars) if (!KANA_ONLY.test(c)) out.push(`lookAlike[${i}]: ${c} is not kana`)
+  })
+  notes.typing.forEach((t, i) => {
+    if (!/^[a-z-]+$/.test(t.keys)) out.push(`typing[${i}].keys: write the keys in lower-case romaji`)
+    if (!KANA_ONLY.test(t.kana)) out.push(`typing[${i}].kana: not kana`)
+    else if (toKana(t.keys, { IMEMode: true }) !== t.kana) out.push(`typing[${i}]: typing ${t.keys} gives ${toKana(t.keys, { IMEMode: true })}, not ${t.kana}`)
+  })
   return out
 }
