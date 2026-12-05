@@ -1,0 +1,786 @@
+[
+  {
+    "id": "n3-v-0061",
+    "zh": ["其實", "老實說", "說真的"],
+    "ex": {
+      "ja": "実は、来月から大阪に引っ越すことになりました。",
+      "furigana": "{実|じつ}は、{来月|らいげつ}から{大阪|おおさか}に{引|ひ}っ{越|こ}すことになりました。",
+      "target": "実は",
+      "en": "Actually, I'm going to be moving to Osaka next month.",
+      "zh": "其實，我下個月要搬去大阪了。"
+    },
+    "tags": ["communication"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0062",
+    "zh": ["失望", "灰心", "絕望"],
+    "ex": {
+      "ja": "試合の結果に、ファンはとても失望しました。",
+      "furigana": "{試合|しあい}の{結果|けっか}に、ファンはとても{失望|しつぼう}しました。",
+      "target": "失望しました",
+      "en": "The fans were very disappointed with the result of the match.",
+      "zh": "球迷們對比賽結果非常失望。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0063",
+    "zh": ["實力", "真本事"],
+    "ex": {
+      "ja": "本番で実力を出せるように、毎日練習しています。",
+      "furigana": "{本番|ほんばん}で{実力|じつりょく}を{出|だ}せるように、{毎日|まいにち}{練習|れんしゅう}しています。",
+      "target": "実力",
+      "en": "I practice every day so I can show what I can really do when it counts.",
+      "zh": "為了在正式上場時發揮實力，我每天都在練習。"
+    },
+    "tags": ["abstract", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0064",
+    "zh": ["分店", "分公司", "分行"],
+    "ex": {
+      "ja": "来年の春から、福岡の支店で働くことになりました。",
+      "furigana": "{来年|らいねん}の{春|はる}から、{福岡|ふくおか}の{支店|してん}で{働|はたら}くことになりました。",
+      "target": "支店",
+      "en": "From next spring, I'll be working at the Fukuoka branch.",
+      "zh": "我從明年春天開始要到福岡分公司工作。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0065",
+    "zh": ["指導", "教導", "輔導"],
+    "ex": {
+      "ja": "先生の指導のおかげで、試験に合格できました。",
+      "furigana": "{先生|せんせい}の{指導|しどう}のおかげで、{試験|しけん}に{合格|ごうかく}できました。",
+      "target": "指導",
+      "en": "Thanks to my teacher's guidance, I passed the exam.",
+      "zh": "多虧老師的指導，我才能通過考試。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0066",
+    "zh": ["自動"],
+    "ex": {
+      "ja": "このドアは自動で開きますから、押さなくてもいいです。",
+      "furigana": "このドアは{自動|じどう}で{開|あ}きますから、{押|お}さなくてもいいです。",
+      "target": "自動",
+      "en": "This door opens automatically, so you don't need to push it.",
+      "zh": "這扇門會自動打開，所以不用推。"
+    },
+    "tags": ["technology"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0067",
+    "zh": ["兒童", "（小學的）學童"],
+    "ex": {
+      "ja": "この公園には、近くの小学校の児童がよく遊びに来ます。",
+      "furigana": "この{公園|こうえん}には、{近|ちか}くの{小学校|しょうがっこう}の{児童|じどう}がよく{遊|あそ}びに{来|き}ます。",
+      "target": "児童",
+      "en": "Children from the nearby elementary school often come to play in this park.",
+      "zh": "附近小學的學童常常來這座公園玩。"
+    },
+    "tags": ["people", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0068",
+    "zh": ["物品", "商品", "東西"],
+    "ex": {
+      "ja": "人気の品なので、すぐに売り切れてしまいました。",
+      "furigana": "{人気|にんき}の{品|しな}なので、すぐに{売|う}り{切|き}れてしまいました。",
+      "target": "品",
+      "en": "It's a popular item, so it sold out right away.",
+      "zh": "因為是熱門商品，很快就賣光了。"
+    },
+    "tags": ["shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0069",
+    "zh": ["統治", "支配", "控制"],
+    "ex": {
+      "ja": "その国は長い間、外国に支配されていました。",
+      "furigana": "その{国|くに}は{長|なが}い{間|あいだ}、{外国|がいこく}に{支配|しはい}されていました。",
+      "target": "支配",
+      "en": "That country was ruled by a foreign power for a long time.",
+      "zh": "那個國家長期受到外國統治。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0070",
+    "zh": ["戲劇", "演戲", "做戲"],
+    "ex": {
+      "ja": "週末に友達と芝居を見に行きました。",
+      "furigana": "{週末|しゅうまつ}に{友達|ともだち}と{芝居|しばい}を{見|み}に{行|い}きました。",
+      "target": "芝居",
+      "en": "I went to see a play with a friend on the weekend.",
+      "zh": "週末我和朋友去看了一齣戲。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0071",
+    "zh": ["常常", "屢次", "再三"],
+    "ex": {
+      "ja": "この地方では、冬にしばしば大雪が降ります。",
+      "furigana": "この{地方|ちほう}では、{冬|ふゆ}にしばしば{大雪|おおゆき}が{降|ふ}ります。",
+      "target": "しばしば",
+      "en": "In this region, heavy snow often falls in winter.",
+      "zh": "這個地區冬天常常下大雪。"
+    },
+    "tags": ["describing", "time"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0072",
+    "zh": ["草坪", "草地"],
+    "ex": {
+      "ja": "公園の芝生の上でお弁当を食べました。",
+      "furigana": "{公園|こうえん}の{芝生|しばふ}の{上|うえ}でお{弁当|べんとう}を{食|た}べました。",
+      "target": "芝生",
+      "en": "We ate our packed lunches on the grass in the park.",
+      "zh": "我們在公園的草坪上吃便當。"
+    },
+    "tags": ["nature", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0073",
+    "zh": ["付款", "支付"],
+    "ex": {
+      "ja": "お支払いは、現金とカードのどちらになさいますか。",
+      "furigana": "お{支払|しはら}いは、{現金|げんきん}とカードのどちらになさいますか。",
+      "target": "支払い",
+      "en": "Will you be paying by cash or by card?",
+      "zh": "請問您要用現金還是刷卡付款？"
+    },
+    "tags": ["shopping"],
+    "freq": 2,
+    "note": "The list spells it 支払; the usual spelling is 支払い, which the example uses."
+  },
+  {
+    "id": "n3-v-0074",
+    "zh": ["支付", "付款", "繳納"],
+    "ex": {
+      "ja": "家賃は毎月二十五日までに支払ってください。",
+      "furigana": "{家賃|やちん}は{毎月|まいつき}{二十五日|にじゅうごにち}までに{支払|しはら}ってください。",
+      "target": "支払って",
+      "en": "Please pay the rent by the 25th of each month.",
+      "zh": "房租請在每個月二十五號之前繳交。"
+    },
+    "tags": ["shopping", "home"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0075",
+    "zh": ["死亡"],
+    "ex": {
+      "ja": "その事故で三人が死亡しました。",
+      "furigana": "その{事故|じこ}で{三人|さんにん}が{死亡|しぼう}しました。",
+      "target": "死亡しました",
+      "en": "Three people died in that accident.",
+      "zh": "那起事故造成三人死亡。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0076",
+    "zh": ["資本", "資金", "本錢"],
+    "ex": {
+      "ja": "新しい店を始めるには、ある程度の資本が必要です。",
+      "furigana": "{新|あたら}しい{店|みせ}を{始|はじ}めるには、ある{程度|ていど}の{資本|しほん}が{必要|ひつよう}です。",
+      "target": "資本",
+      "en": "To open a new shop, you need a certain amount of capital.",
+      "zh": "要開一家新店，需要一定程度的資本。"
+    },
+    "tags": ["work", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0077",
+    "zh": ["姊妹"],
+    "ex": {
+      "ja": "あの二人は姉妹なので、顔がよく似ています。",
+      "furigana": "あの{二人|ふたり}は{姉妹|しまい}なので、{顔|かお}がよく{似|に}ています。",
+      "target": "姉妹",
+      "en": "Those two are sisters, so they look a lot alike.",
+      "zh": "那兩個人是姊妹，所以長得很像。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0078",
+    "zh": ["糟了", "完了", "糟糕"],
+    "ex": {
+      "ja": "しまった、傘を電車に忘れてきた！",
+      "furigana": "しまった、{傘|かさ}を{電車|でんしゃ}に{忘|わす}れてきた！",
+      "target": "しまった",
+      "en": "Oh no, I left my umbrella on the train!",
+      "zh": "糟了，我把傘忘在電車上了！"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0079",
+    "zh": ["自誇", "驕傲", "引以為傲"],
+    "ex": {
+      "ja": "この店の自慢は、手作りのケーキです。",
+      "furigana": "この{店|みせ}の{自慢|じまん}は、{手作|てづく}りのケーキです。",
+      "target": "自慢",
+      "en": "This shop's pride and joy is its homemade cake.",
+      "zh": "這家店最引以為傲的是手工蛋糕。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0080",
+    "zh": ["樸素", "不起眼", "低調"],
+    "ex": {
+      "ja": "面接には、地味な色のスーツを着ていきます。",
+      "furigana": "{面接|めんせつ}には、{地味|じみ}な{色|いろ}のスーツを{着|き}ていきます。",
+      "target": "地味な",
+      "en": "I'll wear a suit in a plain, quiet color to the interview.",
+      "zh": "我會穿素色的西裝去面試。"
+    },
+    "tags": ["describing", "clothing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0081",
+    "zh": ["出示", "表示", "顯示"],
+    "ex": {
+      "ja": "このグラフは、人口の変化を示しています。",
+      "furigana": "このグラフは、{人口|じんこう}の{変化|へんか}を{示|しめ}しています。",
+      "target": "示して",
+      "en": "This graph shows the change in population.",
+      "zh": "這張圖表顯示了人口的變化。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0082",
+    "zh": ["佔", "佔據", "佔有"],
+    "ex": {
+      "ja": "この町では、お年寄りが人口の半分近くを占めています。",
+      "furigana": "この{町|まち}では、お{年寄|としよ}りが{人口|じんこう}の{半分|はんぶん}{近|ちか}くを{占|し}めています。",
+      "target": "占めて",
+      "en": "In this town, elderly people make up almost half of the population.",
+      "zh": "在這個城鎮，老年人佔了將近一半的人口。"
+    },
+    "tags": ["numbers", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0083",
+    "zh": ["潮濕", "受潮", "濕潤"],
+    "ex": {
+      "ja": "雨のせいで、洗濯物がまだ少し湿っています。",
+      "furigana": "{雨|あめ}のせいで、{洗濯物|せんたくもの}がまだ{少|すこ}し{湿|しめ}っています。",
+      "target": "湿って",
+      "en": "Because of the rain, the laundry is still a little damp.",
+      "zh": "因為下雨，洗好的衣服還有點濕。"
+    },
+    "tags": ["weather", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0084",
+    "zh": ["下部", "（詩句等的）下半", "下游"],
+    "ex": {
+      "ja": "百人一首のかるたでは、上の句を聞いて下の句の札を取ります。",
+      "furigana": "{百人一首|ひゃくにんいっしゅ}のかるたでは、{上|かみ}の{句|く}を{聞|き}いて{下|しも}の{句|く}の{札|ふだ}を{取|と}ります。",
+      "target": "下",
+      "en": "In Hyakunin Isshu karuta, you listen to the first half of a poem and grab the card with its second half.",
+      "zh": "玩百人一首紙牌時，要聽上半句，再搶寫著下半句的紙牌。"
+    },
+    "tags": ["culture", "position"],
+    "freq": 3,
+    "en": ["lower part", "latter half (e.g. of a poem)", "lower reaches (of a river)"],
+    "note": "The list hint 'under, below, beneath' is the sense of 下 read した; read しも it means the lower part, the latter half (下の句) or downstream (川下). Standalone しも is rare, so the example uses 下の句."
+  },
+  {
+    "id": "n3-v-0085",
+    "zh": ["霜"],
+    "ex": {
+      "ja": "今朝は寒くて、畑に霜が降りていました。",
+      "furigana": "{今朝|けさ}は{寒|さむ}くて、{畑|はたけ}に{霜|しも}が{降|お}りていました。",
+      "target": "霜",
+      "en": "It was cold this morning, and there was frost on the fields.",
+      "zh": "今天早上很冷，田裡結了霜。"
+    },
+    "tags": ["weather", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0086",
+    "zh": ["借款", "欠債", "負債"],
+    "ex": {
+      "ja": "車を買うために借金をしました。",
+      "furigana": "{車|くるま}を{買|か}うために{借金|しゃっきん}をしました。",
+      "target": "借金",
+      "en": "I borrowed money to buy a car.",
+      "zh": "我為了買車借了錢。"
+    },
+    "tags": ["shopping", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0087",
+    "zh": ["說話", "聊天", "喋喋不休"],
+    "ex": {
+      "ja": "授業中に友達としゃべっていて、先生に注意されました。",
+      "furigana": "{授業中|じゅぎょうちゅう}に{友達|ともだち}としゃべっていて、{先生|せんせい}に{注意|ちゅうい}されました。",
+      "target": "しゃべって",
+      "en": "I got told off by the teacher for chatting with my friend in class.",
+      "zh": "我上課時和朋友聊天，被老師警告了。"
+    },
+    "tags": ["communication", "school"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0088",
+    "zh": ["週", "星期"],
+    "ex": {
+      "ja": "週に三回、ジムに通っています。",
+      "furigana": "{週|しゅう}に{三回|さんかい}、ジムに{通|かよ}っています。",
+      "target": "週",
+      "en": "I go to the gym three times a week.",
+      "zh": "我每週去健身房三次。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0089",
+    "zh": ["州", "省"],
+    "ex": {
+      "ja": "アメリカには五十の州があります。",
+      "furigana": "アメリカには{五十|ごじゅう}の{州|しゅう}があります。",
+      "target": "州",
+      "en": "There are fifty states in the United States.",
+      "zh": "美國有五十個州。"
+    },
+    "tags": ["places", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0090",
+    "zh": ["槍", "槍枝"],
+    "ex": {
+      "ja": "日本では、一般の人が銃を持つことは禁止されています。",
+      "furigana": "{日本|にほん}では、{一般|いっぱん}の{人|ひと}が{銃|じゅう}を{持|も}つことは{禁止|きんし}されています。",
+      "target": "銃",
+      "en": "In Japan, ordinary people are not allowed to own guns.",
+      "zh": "在日本，一般人禁止持有槍枝。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0091",
+    "zh": ["周圍", "四周", "周遭（的人）"],
+    "ex": {
+      "ja": "周囲の人に迷惑をかけないようにしましょう。",
+      "furigana": "{周囲|しゅうい}の{人|ひと}に{迷惑|めいわく}をかけないようにしましょう。",
+      "target": "周囲",
+      "en": "Let's try not to bother the people around us.",
+      "zh": "我們要注意不要給周圍的人添麻煩。"
+    },
+    "tags": ["position", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0092",
+    "zh": ["收穫", "收成"],
+    "ex": {
+      "ja": "秋になると、田んぼで米の収穫が始まります。",
+      "furigana": "{秋|あき}になると、{田|た}んぼで{米|こめ}の{収穫|しゅうかく}が{始|はじ}まります。",
+      "target": "収穫",
+      "en": "When autumn comes, the rice harvest begins in the paddies.",
+      "zh": "一到秋天，稻田就開始收割稻米。"
+    },
+    "tags": ["nature", "food"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0093",
+    "zh": ["宗教"],
+    "ex": {
+      "ja": "宗教によって、食べてはいけない物が違います。",
+      "furigana": "{宗教|しゅうきょう}によって、{食|た}べてはいけない{物|もの}が{違|ちが}います。",
+      "target": "宗教",
+      "en": "What you're not allowed to eat differs from religion to religion.",
+      "zh": "不同的宗教，禁止食用的東西也不一樣。"
+    },
+    "tags": ["culture", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0094",
+    "zh": ["重視", "注重"],
+    "ex": {
+      "ja": "この会社は、経験よりもやる気を重視しています。",
+      "furigana": "この{会社|かいしゃ}は、{経験|けいけん}よりもやる{気|き}を{重視|じゅうし}しています。",
+      "target": "重視して",
+      "en": "This company values motivation more than experience.",
+      "zh": "這家公司比起經驗更重視幹勁。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0095",
+    "zh": ["就業", "找到工作", "就職"],
+    "ex": {
+      "ja": "大学を卒業したら、東京で就職したいです。",
+      "furigana": "{大学|だいがく}を{卒業|そつぎょう}したら、{東京|とうきょう}で{就職|しゅうしょく}したいです。",
+      "target": "就職したい",
+      "en": "After I graduate from university, I want to get a job in Tokyo.",
+      "zh": "大學畢業後，我想在東京就業。"
+    },
+    "tags": ["work"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0096",
+    "zh": ["果汁", "（甜的）飲料"],
+    "ex": {
+      "ja": "のどが渇いたので、自動販売機でジュースを買いました。",
+      "furigana": "のどが{渇|かわ}いたので、{自動販売機|じどうはんばいき}でジュースを{買|か}いました。",
+      "target": "ジュース",
+      "en": "I was thirsty, so I bought a juice from a vending machine.",
+      "zh": "我口渴了，所以在自動販賣機買了果汁。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0097",
+    "zh": ["修正", "修改", "更正"],
+    "ex": {
+      "ja": "上司に言われて、資料の数字を修正しました。",
+      "furigana": "{上司|じょうし}に{言|い}われて、{資料|しりょう}の{数字|すうじ}を{修正|しゅうせい}しました。",
+      "target": "修正しました",
+      "en": "My boss pointed it out, so I corrected the figures in the document.",
+      "zh": "主管提醒我之後，我修正了資料裡的數字。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0098",
+    "zh": ["病危", "傷勢嚴重"],
+    "ex": {
+      "ja": "事故にあった男性は、今も重体だそうです。",
+      "furigana": "{事故|じこ}にあった{男性|だんせい}は、{今|いま}も{重体|じゅうたい}だそうです。",
+      "target": "重体",
+      "en": "I hear the man who was in the accident is still in critical condition.",
+      "zh": "聽說那位發生事故的男性現在仍然傷勢危急。"
+    },
+    "tags": ["health", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0099",
+    "zh": ["塞車", "交通堵塞", "壅塞"],
+    "ex": {
+      "ja": "連休なので、高速道路がひどく渋滞しています。",
+      "furigana": "{連休|れんきゅう}なので、{高速道路|こうそくどうろ}がひどく{渋滞|じゅうたい}しています。",
+      "target": "渋滞して",
+      "en": "It's a long weekend, so the expressway is terribly jammed.",
+      "zh": "因為是連假，高速公路塞車塞得很嚴重。"
+    },
+    "tags": ["transport"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0100",
+    "zh": ["重大", "嚴重", "重要"],
+    "ex": {
+      "ja": "小さなミスが、重大な事故につながることもあります。",
+      "furigana": "{小|ちい}さなミスが、{重大|じゅうだい}な{事故|じこ}につながることもあります。",
+      "target": "重大な",
+      "en": "A small mistake can sometimes lead to a serious accident.",
+      "zh": "小小的失誤有時也會導致重大事故。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0101",
+    "zh": ["住宅", "住房"],
+    "ex": {
+      "ja": "駅の近くに新しい住宅がたくさん建ちました。",
+      "furigana": "{駅|えき}の{近|ちか}くに{新|あたら}しい{住宅|じゅうたく}がたくさん{建|た}ちました。",
+      "target": "住宅",
+      "en": "Lots of new houses have been built near the station.",
+      "zh": "車站附近蓋了很多新住宅。"
+    },
+    "tags": ["home", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0102",
+    "zh": ["團體", "群體", "集團"],
+    "ex": {
+      "ja": "この地域の小学生は、毎朝集団で登校します。",
+      "furigana": "この{地域|ちいき}の{小学生|しょうがくせい}は、{毎朝|まいあさ}{集団|しゅうだん}で{登校|とうこう}します。",
+      "target": "集団",
+      "en": "Elementary school children in this area walk to school in groups every morning.",
+      "zh": "這一區的小學生每天早上都成群結隊一起上學。"
+    },
+    "tags": ["society", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0103",
+    "zh": ["集中", "專心"],
+    "ex": {
+      "ja": "周りがうるさくて、勉強に集中できません。",
+      "furigana": "{周|まわ}りがうるさくて、{勉強|べんきょう}に{集中|しゅうちゅう}できません。",
+      "target": "集中",
+      "en": "It's so noisy around me that I can't concentrate on studying.",
+      "zh": "周圍太吵了，我沒辦法專心讀書。"
+    },
+    "tags": ["school", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0104",
+    "zh": ["收入", "所得"],
+    "ex": {
+      "ja": "転職して、収入が前より増えました。",
+      "furigana": "{転職|てんしょく}して、{収入|しゅうにゅう}が{前|まえ}より{増|ふ}えました。",
+      "target": "収入",
+      "en": "Since I changed jobs, my income has gone up.",
+      "zh": "換工作之後，收入比以前增加了。"
+    },
+    "tags": ["work", "numbers"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0105",
+    "zh": ["居民", "住戶"],
+    "ex": {
+      "ja": "新しい道路の計画に、住民の多くが反対しています。",
+      "furigana": "{新|あたら}しい{道路|どうろ}の{計画|けいかく}に、{住民|じゅうみん}の{多|おお}くが{反対|はんたい}しています。",
+      "target": "住民",
+      "en": "Many residents are against the plan for the new road.",
+      "zh": "許多居民反對新道路的計畫。"
+    },
+    "tags": ["society", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0106",
+    "zh": ["重要", "要緊"],
+    "ex": {
+      "ja": "この書類はとても重要なので、なくさないでください。",
+      "furigana": "この{書類|しょるい}はとても{重要|じゅうよう}なので、なくさないでください。",
+      "target": "重要",
+      "en": "This document is very important, so please don't lose it.",
+      "zh": "這份文件非常重要，請不要弄丟。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0107",
+    "zh": ["修理", "修繕"],
+    "ex": {
+      "ja": "壊れたパソコンを修理に出しました。",
+      "furigana": "{壊|こわ}れたパソコンを{修理|しゅうり}に{出|だ}しました。",
+      "target": "修理",
+      "en": "I sent my broken computer in for repair.",
+      "zh": "我把壞掉的電腦送修了。"
+    },
+    "tags": ["daily", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0108",
+    "zh": ["主義", "原則", "主張"],
+    "ex": {
+      "ja": "父は、借金はしない主義です。",
+      "furigana": "{父|ちち}は、{借金|しゃっきん}はしない{主義|しゅぎ}です。",
+      "target": "主義",
+      "en": "My father makes it a rule never to borrow money.",
+      "zh": "我爸爸的原則是絕不借錢。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0109",
+    "zh": ["住宿", "投宿"],
+    "ex": {
+      "ja": "このホテルの宿泊料金には、朝食が含まれています。",
+      "furigana": "このホテルの{宿泊|しゅくはく}{料金|りょうきん}には、{朝食|ちょうしょく}が{含|ふく}まれています。",
+      "target": "宿泊",
+      "en": "Breakfast is included in this hotel's room rate.",
+      "zh": "這家飯店的住宿費用包含早餐。"
+    },
+    "tags": ["travel"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0110",
+    "zh": ["手術", "開刀"],
+    "ex": {
+      "ja": "祖父は来週、目の手術を受けます。",
+      "furigana": "{祖父|そふ}は{来週|らいしゅう}、{目|め}の{手術|しゅじゅつ}を{受|う}けます。",
+      "target": "手術",
+      "en": "My grandfather is having eye surgery next week.",
+      "zh": "我祖父下週要動眼睛的手術。"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0111",
+    "zh": ["首相", "總理"],
+    "ex": {
+      "ja": "首相は記者会見で新しい政策を発表しました。",
+      "furigana": "{首相|しゅしょう}は{記者|きしゃ}{会見|かいけん}で{新|あたら}しい{政策|せいさく}を{発表|はっぴょう}しました。",
+      "target": "首相",
+      "en": "The prime minister announced a new policy at a press conference.",
+      "zh": "首相在記者會上宣布了新政策。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0112",
+    "zh": ["手段", "方法", "辦法"],
+    "ex": {
+      "ja": "この島へ行く交通手段は、船しかありません。",
+      "furigana": "この{島|しま}へ{行|い}く{交通|こうつう}{手段|しゅだん}は、{船|ふね}しかありません。",
+      "target": "手段",
+      "en": "The only way to get to this island is by boat.",
+      "zh": "前往這座島的交通方式只有搭船。"
+    },
+    "tags": ["abstract", "transport"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0113",
+    "zh": ["主張", "堅持"],
+    "ex": {
+      "ja": "彼は最後まで自分の意見を主張しました。",
+      "furigana": "{彼|かれ}は{最後|さいご}まで{自分|じぶん}の{意見|いけん}を{主張|しゅちょう}しました。",
+      "target": "主張しました",
+      "en": "He stood by his own opinion to the very end.",
+      "zh": "他堅持自己的意見到最後。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0114",
+    "zh": ["出場", "參賽"],
+    "ex": {
+      "ja": "私たちのチームは、全国大会に出場することが決まりました。",
+      "furigana": "{私|わたし}たちのチームは、{全国|ぜんこく}{大会|たいかい}に{出場|しゅつじょう}することが{決|き}まりました。",
+      "target": "出場する",
+      "en": "It's been decided that our team will compete in the national tournament.",
+      "zh": "我們隊確定要參加全國大賽了。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0115",
+    "zh": ["出身", "出生地", "畢業於"],
+    "ex": {
+      "ja": "私は北海道の出身なので、寒さには強いです。",
+      "furigana": "{私|わたし}は{北海道|ほっかいどう}の{出身|しゅっしん}なので、{寒|さむ}さには{強|つよ}いです。",
+      "target": "出身",
+      "en": "I'm from Hokkaido, so I can handle the cold.",
+      "zh": "我是北海道人，所以很耐寒。"
+    },
+    "tags": ["people", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0116",
+    "zh": ["出版"],
+    "ex": {
+      "ja": "先生が書いた本が、来月出版されます。",
+      "furigana": "{先生|せんせい}が{書|か}いた{本|ほん}が、{来月|らいげつ}{出版|しゅっぱん}されます。",
+      "target": "出版されます",
+      "en": "The book my teacher wrote will be published next month.",
+      "zh": "老師寫的書下個月將會出版。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0117",
+    "zh": ["首都"],
+    "ex": {
+      "ja": "オーストラリアの首都はシドニーではありません。",
+      "furigana": "オーストラリアの{首都|しゅと}はシドニーではありません。",
+      "target": "首都",
+      "en": "The capital of Australia is not Sydney.",
+      "zh": "澳洲的首都不是雪梨。"
+    },
+    "tags": ["places"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0118",
+    "zh": ["家庭主婦"],
+    "ex": {
+      "ja": "母は主婦ですが、週に二回パートで働いています。",
+      "furigana": "{母|はは}は{主婦|しゅふ}ですが、{週|しゅう}に{二回|にかい}パートで{働|はたら}いています。",
+      "target": "主婦",
+      "en": "My mother is a homemaker, but she also works part-time twice a week.",
+      "zh": "我媽媽是家庭主婦，不過每週也會去打工兩次。"
+    },
+    "tags": ["people", "family"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0119",
+    "zh": ["主要"],
+    "ex": {
+      "ja": "主要な都市には、新幹線の駅があります。",
+      "furigana": "{主要|しゅよう}な{都市|とし}には、{新幹線|しんかんせん}の{駅|えき}があります。",
+      "target": "主要な",
+      "en": "All the major cities have Shinkansen stations.",
+      "zh": "主要城市都有新幹線車站。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0120",
+    "zh": ["需求"],
+    "ex": {
+      "ja": "夏はエアコンの需要が高くなります。",
+      "furigana": "{夏|なつ}はエアコンの{需要|じゅよう}が{高|たか}くなります。",
+      "target": "需要",
+      "en": "Demand for air conditioners goes up in summer.",
+      "zh": "夏天冷氣的需求會增加。"
+    },
+    "tags": ["society", "shopping"],
+    "freq": 3,
+    "note": "False friend: Chinese 需要 means 'need'; the Japanese word is economic demand (需求)."
+  }
+]

@@ -1,0 +1,363 @@
+{
+  "topic": "kosoado",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "so-a-conversation",
+      "title": { "en": "その or あの? Pointing back in a conversation", "zhHant": "「その」還是「あの」？會話中的指示" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N5 gave a simple test: あの is \"that one we both know\", その is \"that one you just told me about\". In longer conversations one more rule matters. When you bring up something the listener does not know, you refer back to it with そ, even though you know it well yourself: {昨日|きのう}、{高校|こうこう}の{時|とき}の{先生|せんせい}に{会|あ}ったんだ。その{先生|せんせい}、もう{七十歳|ななじゅっさい}なんだよ \"Yesterday I ran into my old high-school teacher. That teacher is already seventy\". あの here would sound as if the listener ought to know the teacher.",
+            "zhHant": "N5 學過一個簡單的判斷法：「あの」是『我們都知道的那個』，「その」是『你剛才說的那個』。在較長的對話中，還有一條規則很重要：提起對方不知道的人或事時，後面再提到要用「そ」，即使說話者自己很熟悉也一樣：「{昨日|きのう}、{高校|こうこう}の{時|とき}の{先生|せんせい}に{会|あ}ったんだ。その{先生|せんせい}、もう{七十歳|ななじゅっさい}なんだよ」（我昨天遇到高中時的老師，那位老師已經七十歲了）。這裡用「あの」的話，聽起來好像對方應該認識那位老師。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "あ is used only when both people know the thing from their own experience, so it often brings back a shared memory: ほら、あの{店|みせ}、{覚|おぼ}えてる？ When the word won't come, あれ can stand in for it, and the listener guesses from what you both know: ちょっと、あれ{取|と}って。—はさみ？ \"Pass me that thing. — The scissors?\". こ in conversation points at something you yourself are bringing up and feel close to, often what you are about to say: これは{秘密|ひみつ}なんだけど… \"This is a secret, but…\".",
+            "zhHant": "「あ」只用在雙方都親身知道的事物上，所以常用來喚起共同的回憶：「ほら、あの{店|みせ}、{覚|おぼ}えてる？」（你看，那家店你還記得嗎？）。一時想不起名稱時，可以用「あれ」代替，對方會根據兩人共同的認知去猜：「ちょっと、あれ{取|と}って。—はさみ？」（幫我拿一下那個。—剪刀嗎？）。會話中的「こ」指的是說話者自己提起、覺得親近的事物，常常是接下來要說的話：「これは{秘密|ひみつ}なんだけど…」（這是秘密喔……）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Situation", "zhHant": "情況" },
+            { "en": "Word", "zhHant": "用詞" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [{ "en": "You know it; the listener doesn't", "zhHant": "自己知道，對方不知道" }, "そ", "{友達|ともだち}に{猫|ねこ}をもらったんです。その{猫|ねこ}がとてもかわいくて。"],
+            [{ "en": "The listener has just mentioned it", "zhHant": "對方剛才提到" }, "そ", "そのカフェ、{何時|なんじ}までやってるの？"],
+            [{ "en": "You both know it from experience", "zhHant": "雙方都親身知道" }, "あ", "{去年|きょねん}{泊|と}まったあの{旅館|りょかん}、また{行|い}きたいね。"],
+            [{ "en": "What you are about to say", "zhHant": "自己接下來要說的話" }, "こ", "これは{秘密|ひみつ}なんだけど、{来月|らいげつ}{引|ひ}っ{越|こ}すんだ。"]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{先週|せんしゅう}、{大学|だいがく}の{時|とき}の{友達|ともだち}の{結婚式|けっこんしき}に{行|い}ったんです。", "en": "Last week I went to the wedding of a friend from university.", "zhHant": "上週我去參加了大學時代朋友的婚禮。" },
+            { "speaker": "B", "ja": "そうですか。その{方|かた}とは{今|いま}もよく{会|あ}うんですか。", "en": "Really? Do you still see that friend often?", "zhHant": "這樣啊。你現在還常和那位朋友見面嗎？" },
+            { "speaker": "A", "ja": "ええ。{山田|やまだ}さんも{去年|きょねん}のパーティーで{会|あ}いましたよ。{背|せ}の{高|たか}い…。", "en": "Yes. You met her too, at last year's party. The tall…", "zhHant": "是啊。山田小姐你在去年的派對上也見過她喔，個子高高的……" },
+            { "speaker": "B", "ja": "ああ、あの{人|ひと}ですか！", "en": "Oh, her!", "zhHant": "啊，原來是那個人啊！" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In the dialogue, B first knows the friend only from A's story, so B says その{方|かた}. Once B realises they have met, the friend becomes someone they both know, and B switches to あの{人|ひと}.",
+            "zhHant": "在對話中，B 一開始只是聽 A 說起這位朋友，所以說「その{方|かた}」。等 B 想起來自己也見過，這位朋友就成了雙方都認識的人，於是改說「あの{人|ひと}」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-kosoado-01",
+          "ask": { "en": "You are telling a new colleague about your family. Which word fits the blank?", "zhHant": "你在向新同事介紹自己的家人。空格該填哪個詞？" },
+          "ja": "{私|わたし}には{弟|おとうと}がいます。（　）{弟|おとうと}は{今|いま}、{大阪|おおさか}で{働|はたら}いています。",
+          "options": ["その", "あの", "どの"],
+          "answer": 0,
+          "translation": { "en": "I have a younger brother. He works in Osaka now.", "zhHant": "我有一個弟弟。他現在在大阪工作。" },
+          "explain": {
+            "en": "The colleague has never met your brother; you have only just mentioned him, so you point back with その. あの would assume the colleague knows him too, and どの asks \"which one\".",
+            "zhHant": "同事沒見過你弟弟，你只是剛提到他，所以用「その」指回去。用「あの」等於認定同事也認識他；「どの」則是問『哪一個』。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-02",
+          "ask": { "en": "Last month you and a friend went to a café together. Today, at school, you suggest going again. Which is natural?", "zhHant": "上個月你和朋友一起去了一家咖啡廳。今天在學校，你提議再去一次。哪一句自然？" },
+          "options": [
+            "あのカフェ、また{行|い}かない？",
+            "そのカフェ、また{行|い}かない？",
+            "このカフェ、また{行|い}かない？"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You both know the café from your own visit, so あの. その would mean a café the friend has just mentioned, and この would mean a café you are in or looking at right now.",
+            "zhHant": "那家咖啡廳是兩人一起去過、都知道的，所以用「あの」。「その」是對方剛才提到的咖啡廳，「この」是現在所在或眼前看到的咖啡廳。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-03",
+          "ask": { "en": "While cooking, your mother says this without pointing at anything. What is あれ?", "zhHant": "媽媽一邊做菜，一邊沒有指著任何東西說了這句話。「あれ」指的是什麼？" },
+          "ja": "ちょっと、あれ{取|と}って。",
+          "options": [
+            { "en": "Something you both know, which she can't name right now", "zhHant": "雙方都知道、但她一時說不出名稱的東西" },
+            { "en": "Something you have just mentioned", "zhHant": "你剛才提到的東西" },
+            { "en": "Something she is holding in her hand", "zhHant": "她手上拿著的東西" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Hey, pass me that thing.", "zhHant": "欸，幫我拿一下那個。" },
+          "explain": {
+            "en": "With no pointing, あれ stands in for a word that won't come, and she expects you to guess it from what you both know. Something you just mentioned would be それ, and something in her own hand would be これ.",
+            "zhHant": "沒有用手指的時候，「あれ」是代替一時想不起來的詞，她期待你根據兩人共同的認知猜出來。你剛才提到的東西要用「それ」，她自己手上的東西要用「これ」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "souiu-sonna",
+      "title": { "en": "そういう or そんな? Kinds, with and without a feeling", "zhHant": "「そういう」還是「そんな」？有沒有帶情緒" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 said こういう, そういう, ああいう and どういう mean the same as こんな, そんな, あんな and どんな. In practice the tone differs. The 〜いう words simply sort something into a type: \"of that kind\". The 〜んな words often add the speaker's feeling, especially surprise or criticism. そういう{意見|いけん}もありますね \"There's that kind of opinion too\" is neutral and polite; そんな{意見|いけん}はおかしい \"An opinion like that is ridiculous\" is critical.",
+            "zhHant": "N4 說過「こういう」「そういう」「ああいう」「どういう」和「こんな」「そんな」「あんな」「どんな」意思一樣。實際上語氣有差別。「〜いう」系列只是單純歸類：『那一類的』。「〜んな」系列常常帶有說話者的情緒，尤其是驚訝或批評。「そういう{意見|いけん}もありますね」（也有那樣的意見呢）中性又客氣；「そんな{意見|いけん}はおかしい」（那種意見太奇怪了）則是批評。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Several set phrases are built on the 〜いう words. ああいう{人|ひと} \"someone like that\" usually points at a person both speakers have seen or know, and the context decides whether it admires or criticises.",
+            "zhHant": "有幾個固定說法是用「〜いう」系列組成的。「ああいう{人|ひと}」（那樣的人）通常指雙方都見過或認識的人，是佩服還是批評要看上下文。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Phrase", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["そういうわけで", { "en": "for that reason, so", "zhHant": "因為這樣、所以" }, "{父|ちち}が{入院|にゅういん}しました。そういうわけで、{来週|らいしゅう}は{休|やす}ませてください。", { "en": "My father has gone into hospital. So please let me take next week off.", "zhHant": "我父親住院了，所以下週請讓我請假。" }],
+            ["そういうこと", { "en": "so that's it", "zhHant": "原來是這樣" }, "ああ、そういうことだったんですね。", { "en": "Oh, so that's what it was.", "zhHant": "啊，原來是這麼一回事啊。" }],
+            ["どういうこと", { "en": "what do you mean?", "zhHant": "什麼意思？怎麼回事？" }, "え、{中止|ちゅうし}って、どういうこと？", { "en": "What? Cancelled? What do you mean?", "zhHant": "咦，取消是怎麼回事？" }],
+            ["こういう{時|とき}", { "en": "at times like this", "zhHant": "在這種時候" }, "こういう{時|とき}こそ、{落|お}ち{着|つ}いて{行動|こうどう}しましょう。", { "en": "It's at times like this that we should act calmly.", "zhHant": "正是這種時候，更要冷靜行動。" }],
+            ["ああいう{人|ひと}", { "en": "someone like that", "zhHant": "那樣的人" }, "{私|わたし}も{将来|しょうらい}、ああいう{人|ひと}になりたい。", { "en": "I want to become someone like that one day.", "zhHant": "我將來也想成為那樣的人。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-kosoado-04",
+          "ask": { "en": "Your friend explains an idea to you. Which reply criticises it?", "zhHant": "朋友向你說明一個想法。哪一句回應是在批評？" },
+          "options": [
+            "そんな{考|かんが}え{方|かた}はおかしいよ。",
+            "そういう{考|かんが}え{方|かた}もあるね。",
+            "どういう{考|かんが}え{方|かた}？"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そんな often carries the speaker's feeling, here criticism together with おかしい. そういう simply sorts the idea into a type and accepts it as one possible view, and どういう asks what kind of idea it is.",
+            "zhHant": "「そんな」常帶有說話者的情緒，這裡配上「おかしい」就是批評。「そういう」只是把想法歸類，承認那也是一種看法；「どういう」則是問那是什麼樣的想法。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-05",
+          "ja": "{父|ちち}が{急|きゅう}に{入院|にゅういん}しました。（　）、{明日|あした}の{会議|かいぎ}は{欠席|けっせき}させてください。",
+          "options": ["そういうわけで", "ああいうわけで", "どういうわけで"],
+          "answer": 0,
+          "translation": { "en": "My father suddenly went into hospital. So please excuse me from tomorrow's meeting.", "zhHant": "我父親突然住院了，所以明天的會議請讓我缺席。" },
+          "explain": {
+            "en": "そういうわけで points back at the reason just given, \"for that reason\". あ is not used for something you have just said, and どういうわけで asks \"for what reason?\", so it cannot introduce the request.",
+            "zhHant": "「そういうわけで」指回剛才說的理由，意思是『因為這樣』。剛說過的事不用「あ」；「どういうわけで」是問『為什麼』，不能用來帶出請求。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sore-replies",
+      "title": { "en": "それなら, そういえば, それにしても: replies built on そ", "zhHant": "「それなら」「そういえば」「それにしても」：用「そ」接話" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "そ points back at what was just said, so several words for replying in conversation are built on it. それなら (\"in that case\") takes what the other person said as a condition and makes a suggestion or draws a conclusion: {雨|あめ}？それなら、{家|いえ}で{映画|えいが}でも{見|み}よう. In casual speech, なら on its own, じゃあ or そしたら often do the same job. Other words built on そ, such as そのうえ, そのため, そこで and それなのに, are on the Conjunctions page.",
+            "zhHant": "「そ」指的是剛才說的話，所以會話中有好幾個接話用的詞是由它組成的。「それなら」（既然這樣）把對方說的話當作條件，提出建議或下結論：「{雨|あめ}？それなら、{家|いえ}で{映画|えいが}でも{見|み}よう」（下雨？那我們就在家看電影吧）。口語中常用單獨的「なら」、「じゃあ」或「そしたら」表達同樣的意思。其他由「そ」組成的詞，如「そのうえ」「そのため」「そこで」「それなのに」，請見『接續詞』那一頁。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "そういえば (\"that reminds me, now that you mention it\") brings up something the conversation has just reminded you of: そういえば、{田中|たなか}さんは{元気|げんき}？ それにしても (\"even so, still\") accepts what was said and then comes back to something surprising: {安|やす}かったのはわかるけど、それにしても{買|か}いすぎだよ \"I know it was cheap, but even so, you bought way too much\". It also starts a remark about how striking something is: それにしても{暑|あつ}いね \"It really is hot, though\".",
+            "zhHant": "「そういえば」（說到這個、這麼說來）提起對話讓自己想起的事：「そういえば、{田中|たなか}さんは{元気|げんき}？」（這麼說來，田中還好嗎？）。「それにしても」（即使如此、話說回來）先接受對方的話，再回到令人驚訝的地方：「{安|やす}かったのはわかるけど、それにしても{買|か}いすぎだよ」（我知道很便宜，但就算這樣也買太多了吧）。它也可以用來開頭，感嘆某件事的程度：「それにしても{暑|あつ}いね」（話說回來，還真熱啊）。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{週末|しゅうまつ}は{雨|あめ}らしいよ。", "en": "Looks like it's going to rain this weekend.", "zhHant": "聽說週末會下雨喔。" },
+            { "speaker": "B", "ja": "それなら、{美術館|びじゅつかん}に{行|い}かない？", "en": "In that case, how about going to an art museum?", "zhHant": "既然這樣，要不要去美術館？" },
+            { "speaker": "A", "ja": "いいね。そういえば、{駅|えき}の{近|ちか}くに{新|あたら}しい{美術館|びじゅつかん}ができたよね。", "en": "Good idea. That reminds me, a new art museum has opened near the station, hasn't it?", "zhHant": "好啊。說到這個，車站附近新開了一間美術館對吧。" },
+            { "speaker": "B", "ja": "うん。それにしても、{最近|さいきん}は{雨|あめ}ばかりだね。", "en": "Yeah. It's been nothing but rain lately, though.", "zhHant": "嗯。話說回來，最近老是下雨耶。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-kosoado-06",
+          "ja": "A：{明日|あした}は{朝|あさ}から{会議|かいぎ}なんです。B：（　）、{相談|そうだん}は{午後|ごご}にしましょうか。",
+          "options": ["それなら", "そういえば", "それにしても", "それでも"],
+          "answer": 0,
+          "translation": { "en": "A: I have meetings from the morning tomorrow. B: In that case, shall we have our talk in the afternoon?", "zhHant": "A：我明天從早上就要開會。B：既然這樣，我們下午再談吧？" },
+          "explain": {
+            "en": "B takes A's situation as a condition and makes a suggestion, which is what それなら does. そういえば brings up something you have just been reminded of, それにしても comes back to something surprising, and それでも (\"even so\") would go against A's situation.",
+            "zhHant": "B 把 A 的情況當作條件提出建議，這正是「それなら」的用法。「そういえば」是提起剛想起的事，「それにしても」是回到令人驚訝的地方，「それでも」（即使如此）則和 A 的情況唱反調。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-07",
+          "ask": { "en": "You are chatting with a friend about a film, and you suddenly remember a book you borrowed from them. What do you say?", "zhHant": "你和朋友在聊電影，突然想起向對方借的書。你會怎麼說？" },
+          "options": [
+            "そういえば、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。",
+            "それなら、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。",
+            "それにしても、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そういえば brings up something the conversation has made you remember. それなら needs something the friend said to act as a condition, and それにしても would come back to something surprising about the film.",
+            "zhHant": "「そういえば」用來提起對話讓你想起的事。「それなら」需要以朋友說的話作為條件；「それにしても」則是回到電影中令人驚訝的地方。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kosoado-phrases",
+      "title": { "en": "Set phrases: そのうち, このまま, それぞれ, あちこち", "zhHant": "固定說法：「そのうち」「このまま」「それぞれ」「あちこち」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many everyday words are frozen こそあど phrases. The こそあど meaning is still there if you look for it (そのうち is \"within that (time)\", このまま \"as it is now\"), but it is easiest to learn them as words in their own right.",
+            "zhHant": "很多日常用語是固定下來的「こそあど」說法。仔細看還找得到「こそあど」原本的意思（「そのうち」是『在那段時間之內』，「このまま」是『保持現在這樣』），不過把它們當作獨立的詞來記最容易。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "そのうち", "meaning": { "en": "before long, one of these days", "zhHant": "不久、過些時候" }, "note": { "en": "Vague about when; そのうち{行|い}きます can also be a polite way of putting something off.", "zhHant": "時間很模糊；「そのうち{行|い}きます」也可能是委婉的推託。" } },
+            { "ja": "そのまま", "meaning": { "en": "as it is, without changing anything", "zhHant": "就那樣、保持原狀" } },
+            { "ja": "このまま", "meaning": { "en": "like this; if things go on like this", "zhHant": "就這樣；照這樣下去" } },
+            { "ja": "それぞれ", "meaning": { "en": "each, each one's own", "zhHant": "各自、分別" } },
+            { "ja": "あちこち", "meaning": { "en": "here and there, all over", "zhHant": "到處" } },
+            { "ja": "あれこれ", "meaning": { "en": "this and that, all sorts of things", "zhHant": "這個那個、種種" } },
+            { "ja": "こちらこそ", "meaning": { "en": "it is I who should say so (in reply to thanks or an apology)", "zhHant": "我才要謝謝你、我才不好意思（回應道謝或道歉）" } },
+            { "ja": "そこまで", "meaning": { "en": "that far, to that extent", "zhHant": "到那種程度" } }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{荷物|にもつ}はそのままにしておいてください。", "en": "Please leave the luggage as it is.", "zhHant": "行李請保持原樣放著就好。" },
+            { "ja": "このままでは、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}いません。", "en": "At this rate, we won't make it by the time we agreed.", "zhHant": "照這樣下去，會趕不上約好的時間。" },
+            { "ja": "{学生|がくせい}たちはそれぞれ{自分|じぶん}の{意見|いけん}を{発表|はっぴょう}しました。", "en": "The students each presented their own opinion.", "zhHant": "學生們各自發表了自己的意見。" },
+            { "ja": "{鍵|かぎ}が{見|み}つからなくて、{家|いえ}の{中|なか}をあちこち{探|さが}しました。", "en": "I couldn't find my key, so I searched all over the house.", "zhHant": "鑰匙找不到，我在家裡到處找。" },
+            { "ja": "{旅行|りょこう}の{前|まえ}に、{何|なに}を{持|も}っていくかあれこれ{考|かんが}えました。", "en": "Before the trip, I thought about all sorts of things to take.", "zhHant": "旅行前，我想了很多要帶什麼東西。" },
+            { "ja": "いつもありがとうございます。—いえ、こちらこそ。", "en": "Thank you, as always. — Not at all, thank you.", "zhHant": "一直以來謝謝您。—哪裡，我才要謝謝您。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-kosoado-08",
+          "ja": "{電車|でんしゃ}が{全然|ぜんぜん}{来|こ}ない。（　）だと、{会議|かいぎ}に{遅|おく}れてしまう。",
+          "options": ["このまま", "そのうち", "それぞれ", "あちこち"],
+          "answer": 0,
+          "translation": { "en": "The train just isn't coming. If this goes on, I'll be late for the meeting.", "zhHant": "電車一直不來。照這樣下去，開會會遲到。" },
+          "explain": {
+            "en": "このまま + だと means \"if things stay as they are now\". そのうち (before long), それぞれ (each) and あちこち (all over) cannot take だと to describe the present situation.",
+            "zhHant": "「このまま」加「だと」是『如果一直維持現狀』。「そのうち」（不久）、「それぞれ」（各自）、「あちこち」（到處）都不能接「だと」來描述目前的情況。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-09",
+          "ask": { "en": "A business partner says いつもお{世話|せわ}になっております. Which reply is natural?", "zhHant": "合作廠商說「いつもお{世話|せわ}になっております」。哪一句回應自然？" },
+          "options": [
+            "いえ、こちらこそ。",
+            "いえ、そちらこそ。",
+            "いえ、あちらこそ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "こちらこそ means \"it is we who are grateful\", the standard reply to thanks or polite greetings like this. そちらこそ throws the words back at the other person, which sounds like a retort, and あちらこそ would point at a third party.",
+            "zhHant": "「こちらこそ」是『我們才要感謝』，是回應這類道謝或客套問候的標準說法。「そちらこそ」是把話丟回給對方，聽起來像在頂嘴；「あちらこそ」則是指第三方。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-10",
+          "ask": { "en": "What does そのうち mean here?", "zhHant": "這句的「そのうち」是什麼意思？" },
+          "ja": "{雨|あめ}はそのうち{止|や}むと{思|おも}いますよ。",
+          "options": [
+            { "en": "before long", "zhHant": "不久" },
+            { "en": "right now", "zhHant": "現在馬上" },
+            { "en": "at that time in the past", "zhHant": "過去的那個時候" }
+          ],
+          "answer": 0,
+          "translation": { "en": "I think the rain will stop before long.", "zhHant": "我想雨不久就會停了。" },
+          "explain": {
+            "en": "そのうち points at an unspecified time in the near future: \"before long, sooner or later\". \"Right now\" would be {今|いま}すぐ, and \"at that time in the past\" would be その{時|とき} or あの{頃|ころ}.",
+            "zhHant": "「そのうち」指不久的將來、沒有明確的時間：『過些時候、遲早』。『現在馬上』是「{今|いま}すぐ」，『過去的那個時候』是「その{時|とき}」或「あの{頃|ころ}」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "summing-up-texts",
+      "title": { "en": "Summing up in texts: このように, こうして, その{結果|けっか}, これら", "zhHant": "文章中的總結：「このように」「こうして」「その{結果|けっか}」「これら」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you saw そ and こ pointing back at something just mentioned in a text. N3 reading passages also use こそあど words to point back at a whole paragraph. このように (\"in this way, as we have seen\") introduces the writer's summary or conclusion, usually near the end. こうして (\"and so, in this way\") closes a story or a process and gives the result it led to: こうして、{二人|ふたり}は{結婚|けっこん}した \"And so the two of them got married\".",
+            "zhHant": "N4 學過文章中用「そ」和「こ」指回剛提過的內容。N3 的閱讀文章還會用「こそあど」詞指回一整段內容。「このように」（像這樣、如上所述）帶出作者的總結或結論，通常出現在接近結尾的地方。「こうして」（就這樣）為故事或過程收尾，帶出最後的結果：「こうして、{二人|ふたり}は{結婚|けっこん}した」（就這樣，兩人結婚了）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "その{結果|けっか} (\"as a result\") introduces the outcome of an action or a survey, typical of reports. これら and それら are written plurals, \"these\" and \"those\"; in conversation people say この or こういう instead. When a question asks what このように or これら refers to, the answer usually covers several items or sentences before it, not just the last word.",
+            "zhHant": "「その{結果|けっか}」（結果）帶出某個行動或調查的結果，是報告中常見的說法。「これら」和「それら」是書面語的複數：『這些』『那些』；口語則用「この」或「こういう」。題目問「このように」或「これら」指什麼時，答案通常包含前面好幾項或好幾句，而不只是最後一個詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Points back at", "zhHant": "指的是" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["このように", { "en": "the whole explanation before it; leads to a summary", "zhHant": "前面整段說明；帶出總結" }, "このように、{運動|うんどう}には{良|よ}い{点|てん}がたくさんある。", { "en": "As we have seen, exercise has many good points.", "zhHant": "如上所述，運動有很多好處。" }],
+            ["こうして", { "en": "the steps of a story or process; leads to the result", "zhHant": "故事或過程的經過；帶出結果" }, "こうして、{小|ちい}さな{店|みせ}は{町|まち}で{一番|いちばん}{有名|ゆうめい}な{店|みせ}になった。", { "en": "And so the little shop became the most famous one in town.", "zhHant": "就這樣，那家小店成了鎮上最有名的店。" }],
+            ["その{結果|けっか}", { "en": "an action or a survey; leads to its outcome", "zhHant": "行動或調查；帶出結果" }, "{毎日|まいにち}{歩|ある}くようにした。その{結果|けっか}、{体重|たいじゅう}が3キロ{減|へ}った。", { "en": "I started walking every day. As a result, I lost three kilos.", "zhHant": "我開始每天走路，結果體重減了三公斤。" }],
+            ["これら／それら", { "en": "several things just listed (written plural)", "zhHant": "剛列舉的幾樣東西（書面複數）" }, "{電気|でんき}、ガス、{水道|すいどう}。これらがなければ、{生活|せいかつ}できない。", { "en": "Electricity, gas, water: without these, we couldn't live.", "zhHant": "電、瓦斯、自來水，少了這些就無法生活。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-kosoado-11",
+          "ja": "{朝|あさ}ご{飯|はん}を{食|た}べると、{頭|あたま}がよく{働|はたら}く。{体|からだ}も{温|あたた}まる。{気分|きぶん}も{良|よ}くなる。（　）、{朝|あさ}ご{飯|はん}には{良|よ}いことがたくさんある。",
+          "options": ["このように", "こうして", "それなら", "そういえば"],
+          "answer": 0,
+          "translation": { "en": "Eating breakfast makes your brain work well. It warms your body. It puts you in a good mood. In this way, breakfast has many benefits.", "zhHant": "吃早餐能讓頭腦靈活，身體也會暖和起來，心情也會變好。像這樣，早餐有很多好處。" },
+          "explain": {
+            "en": "The last sentence sums up the three points before it, which is what このように introduces. こうして needs the steps of a story or process leading to a result, and それなら and そういえば belong to conversation, as replies to what someone has just said.",
+            "zhHant": "最後一句總結了前面的三點，這正是「このように」的用法。「こうして」需要一連串的經過來帶出結果；「それなら」和「そういえば」是會話用語，用來回應對方剛說的話。"
+          }
+        },
+        {
+          "id": "n3-q-kosoado-12",
+          "ask": { "en": "In this passage, what does これら refer to?", "zhHant": "這段文章中的「これら」指的是什麼？" },
+          "ja": "{日本|にほん}には、{寿司|すし}、{天|てん}ぷら、ラーメンなど、{有名|ゆうめい}な{料理|りょうり}がたくさんある。これらは{外国|がいこく}でも{人気|にんき}がある。",
+          "options": [
+            { "en": "Famous dishes such as sushi, tempura and ramen", "zhHant": "壽司、天婦羅、拉麵等有名的料理" },
+            { "en": "Foreign countries", "zhHant": "外國" },
+            { "en": "Japan", "zhHant": "日本" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Japan has many famous dishes, such as sushi, tempura and ramen. These are popular abroad too.", "zhHant": "日本有很多有名的料理，例如壽司、天婦羅、拉麵等。這些在國外也很受歡迎。" },
+          "explain": {
+            "en": "これら is a written plural, so it points back at several things: the famous dishes listed just before it. Japan is one place, not a list, and foreign countries appear only after これら.",
+            "zhHant": "「これら」是書面語的複數，指的是前面列舉的幾樣東西，也就是那些有名的料理。日本只是一個地方，不是一串東西；外國則是出現在「これら」之後。"
+          }
+        }
+      ]
+    }
+  ]
+}

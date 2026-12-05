@@ -1,0 +1,113 @@
+[
+  {
+    "id": "n3-cz-001",
+    "title": { "en": "My grandmother's recipe notebook (a student's essay)", "zhHant": "奶奶的食譜筆記本（學生的作文）" },
+    "text": [
+      "{去年|きょねん}の{冬|ふゆ}、{祖母|そぼ}の{家|いえ}の{片付|かたづ}けを{手伝|てつだ}っていた{時|とき}、{古|ふる}いノートを{一冊|いっさつ}{見|み}つけた。{開|ひら}いてみると、{祖母|そぼ}が{若|わか}いころから{作|つく}ってきた{料理|りょうり}の{作|つく}り{方|かた}が、{細|こま}かい{字|じ}でたくさん{書|か}いてあった。（１）、どのページにも「{少|すこ}し{甘|あま}すぎた」「{次|つぎ}は{塩|しお}を{減|へ}らすこと」など、{作|つく}ったあとで{気|き}づいたことがメモしてあった。",
+      "{祖母|そぼ}の{料理|りょうり}は、いつ{食|た}べてもおいしい。だから{私|わたし}は、{祖母|そぼ}は{料理|りょうり}が{得意|とくい}で、{何|なん}でも{簡単|かんたん}に{作|つく}れる{人|ひと}なのだと{思|おも}っていた。（２）、このノートを{読|よ}んで、その{考|かんが}えは{変|か}わった。{祖母|そぼ}も、{最初|さいしょ}から{料理|りょうり}が{上手|じょうず}だった（３）。{失敗|しっぱい}する（４）メモを{残|のこ}し、{少|すこ}しずつ{味|あじ}を{直|なお}してきたのだ。",
+      "その{日|ひ}、{私|わたし}は{祖母|そぼ}に{頼|たの}んで、ノートを{貸|か}してもらった。（５）、{私|わたし}も{週|しゅう}に{一度|いちど}は{料理|りょうり}をするようになった。まだ{失敗|しっぱい}ばかりだが、{作|つく}ったあとは{必|かなら}ず、{気|き}づいたことをノートに{書|か}くようにしている。いつか{祖母|そぼ}のように、{家族|かぞく}に「おいしい」と{言|い}ってもらえる{料理|りょうり}を{作|つく}りたい。"
+    ],
+    "translation": {
+      "en": "Last winter, while I was helping to tidy up my grandmother's house, I found an old notebook. When I opened it, I saw the recipes for the dishes my grandmother had been cooking since she was young, written in small handwriting, page after page. What's more, every page had notes on things she had noticed after cooking, such as \"A little too sweet\" and \"Use less salt next time.\"\nMy grandmother's cooking is always delicious. So I had always thought that she was good at cooking and could make anything easily. However, reading this notebook changed my mind. My grandmother wasn't good at cooking from the start either. Every time she failed, she left a note, and little by little she improved the taste.\nThat day, I asked my grandmother to lend me the notebook. Since then, I have started cooking at least once a week too. I still keep failing, but after cooking I always make a point of writing down what I noticed in a notebook. Someday, like my grandmother, I want to make food that my family will call delicious.",
+      "zhHant": "去年冬天，我在幫忙整理奶奶家的時候，發現了一本舊筆記本。打開一看，裡面用很小的字寫了許多奶奶從年輕時一直做到現在的料理的做法。而且，每一頁都記著「有點太甜了」、「下次鹽要少放一點」等等，做完菜以後發現的事情。\n奶奶做的菜，什麼時候吃都很好吃。所以我一直以為，奶奶本來就很擅長做菜，什麼都能輕鬆做出來。可是，讀了這本筆記本以後，我的想法改變了。奶奶也不是一開始就很會做菜的。她每次失敗都會留下筆記，一點一點地把味道調整好。\n那天，我拜託奶奶把筆記本借給我。從那以後，我也開始每個星期至少做一次菜。雖然還是常常失敗，但是做完菜以後，我一定會把發現的事情寫在筆記本上。總有一天，我想像奶奶一樣，做出讓家人說「好吃」的菜。"
+    },
+    "blanks": [
+      {
+        "options": ["ところが", "つまり", "しかも", "たとえば"],
+        "answer": 2,
+        "explain": {
+          "en": "The writer first says the notebook was full of recipes, then adds a second, even more interesting point: every page also had notes on what to change. しかも (what's more) adds a further point in the same direction. ところが needs a contrast, つまり says the same thing again in other words, and たとえば would introduce an example of the recipes, but the notes are a new point, not an example.",
+          "zhHant": "作者先說筆記本裡寫了很多料理的做法，接著再補充一個更有意思的地方：每一頁還寫著要改進的筆記。「しかも」（而且）用來追加同方向的內容。「ところが」要用在前後相反的時候，「つまり」是換句話說，「たとえば」是舉例；但是這些筆記是新的內容，不是料理做法的例子。"
+        }
+      },
+      {
+        "options": ["ところが", "そのため", "それに", "たとえば"],
+        "answer": 0,
+        "explain": {
+          "en": "The writer believed the grandmother could cook anything easily, but the notebook changed that belief: what follows goes against what the writer expected, so ところが (however). そのため would make the change of mind a result of the writer's belief, それに adds a similar point, and たとえば introduces an example.",
+          "zhHant": "作者原本以為奶奶什麼菜都能輕鬆做出來，可是筆記本改變了這個想法，後面的內容和作者原本的想法相反，所以用「ところが」（可是）。「そのため」會變成想法改變是因為原本的想法，「それに」是追加類似的事情，「たとえば」是舉例，都不合。"
+        }
+      },
+      {
+        "options": ["に{違|ちが}いない", "はずだ", "ものだ", "わけではない"],
+        "answer": 3,
+        "explain": {
+          "en": "〜わけではない denies something people might assume: {最初|さいしょ}から{料理|りょうり}が{上手|じょうず}だったわけではない (she wasn't good at cooking from the start). The next sentence proves it: she failed and improved little by little. に{違|ちが}いない (\"she must have been\") and はずだ (\"she should have been\") say the opposite, and 〜たものだ looks back fondly on how things used to be, which does not fit a sentence that corrects the writer's belief.",
+          "zhHant": "「〜わけではない」用來否定別人可能會有的想法：「{最初|さいしょ}から{料理|りょうり}が{上手|じょうず}だったわけではない」（並不是一開始就很會做菜）。下一句就是證明：奶奶失敗過，一點一點地改進。「に{違|ちが}いない」（一定是）和「はずだ」（應該是）意思正好相反；「〜たものだ」是懷念過去的說法，不適合用在修正作者想法的句子裡。"
+        }
+      },
+      {
+        "options": ["うちに", "たびに", "とたんに", "{最中|さいちゅう}に"],
+        "answer": 1,
+        "explain": {
+          "en": "たびに means \"every time\": {失敗|しっぱい}するたびにメモを{残|のこ}し (each time she failed, she left a note), which matches the notes on every page. うちに describes a change that happens while something goes on, not something done each time; とたんに needs the た-form ({失敗|しっぱい}したとたんに) and means \"the moment\"; and {最中|さいちゅう}に follows a noun + の or 〜ている and means \"right in the middle of\".",
+          "zhHant": "「たびに」是『每次』的意思：「{失敗|しっぱい}するたびにメモを{残|のこ}し」（每次失敗都留下筆記），和每一頁都有筆記的內容相符。「うちに」表示在某段時間裡發生了變化，不是每次都做的事；「とたんに」要接「た」形（「{失敗|しっぱい}したとたんに」），意思是『一…就』；「{最中|さいちゅう}に」要接名詞＋「の」或「〜ている」，意思是『正在…的時候』。"
+        }
+      },
+      {
+        "options": ["それなのに", "それとも", "それ{以来|いらい}", "それでも"],
+        "answer": 2,
+        "explain": {
+          "en": "それ{以来|いらい} means \"ever since then\" and goes with a new habit that continues to now: {料理|りょうり}をするようになった. Here それ is the day the writer borrowed the notebook. それなのに and それでも show contrast, but borrowing the notebook and starting to cook do not clash at all, and それとも offers a choice (\"or\"), usually in a question.",
+          "zhHant": "「それ{以来|いらい}」是『從那以後』的意思，後面接持續到現在的新習慣：「{料理|りょうり}をするようになった」。這裡的「それ」指作者借到筆記本的那一天。「それなのに」和「それでも」表示轉折，但是借筆記本和開始做菜並不衝突；「それとも」是『還是』，用在問句中讓人選擇。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n3-cz-002",
+    "title": { "en": "Leave room in your travel plans (a newspaper column)", "zhHant": "旅行計畫要留白（報紙專欄）" },
+    "text": [
+      "{旅行|りょこう}に{出|で}かける{前|まえ}に、{細|こま}かい{予定|よてい}を{立|た}てる{人|ひと}は{多|おお}い。{何時|なんじ}の{電車|でんしゃ}に{乗|の}って、どこで{昼|ひる}ご{飯|はん}を{食|た}べ、{何時|なんじ}にホテルに{着|つ}くか。インターネットを{使|つか}えば、{店|みせ}の{場所|ばしょ}も{料理|りょうり}の{写真|しゃしん}も、すぐに{調|しら}べられる。",
+      "（１）、{予定|よてい}を{細|こま}かく{決|き}めれば{決|き}める（２）、{旅行|りょこう}は{楽|たの}しくなるのだろうか。{私|わたし}はそうは{思|おも}わない。{予定|よてい}どおりに{進|すす}めることばかり{考|かんが}えていると、{電車|でんしゃ}が{少|すこ}し{遅|おく}れただけで、いらいらしてしまう。それに、{写真|しゃしん}で{見|み}たものを{確|たし}かめに{行|い}くだけの{旅|たび}になってしまうこともある。",
+      "{以前|いぜん}、ある{小|ちい}さな{町|まち}で{道|みち}に{迷|まよ}ったことがある。{困|こま}っていると、{近|ちか}くの{店|みせ}のおばあさんが{声|こえ}をかけてくれて、{町|まち}の{人|ひと}しか{知|し}らない{食堂|しょくどう}を{教|おし}えてくれた。その{店|みせ}で{食|た}べた{魚|さかな}の{味|あじ}は、{今|いま}でも{忘|わす}れられない。（３）{出会|であ}いは、{細|こま}かい{予定|よてい}からは{生|う}まれないだろう。",
+      "（４）、{予定|よてい}がまったくいらないわけではない。ホテルや{帰|かえ}りの{電車|でんしゃ}は、{先|さき}に{決|き}めておいたほうが{安心|あんしん}だ。{大切|たいせつ}なのは、すべてを{決|き}めてしまわないことである。{旅|たび}は、{予定|よてい}どおりにいかない（５）おもしろいのだ。{予定|よてい}は{全部|ぜんぶ}{埋|う}めずに{少|すこ}し{空|あ}けておき、その{時間|じかん}はその{日|ひ}の{気分|きぶん}に{任|まか}せてみてはどうだろうか。"
+    ],
+    "translation": {
+      "en": "Many people make detailed plans before setting off on a trip: which train to take at what time, where to have lunch, what time to arrive at the hotel. With the internet, you can look up where a restaurant is and see photos of its food in no time.\nWell then, does a trip become more fun the more carefully you plan it? I don't think so. If all you think about is sticking to the plan, you get irritated when the train is just a little late. What's more, the trip can turn into nothing more than going to check things you have already seen in photos.\nOnce, I got lost in a small town. While I was standing there not knowing what to do, an old woman from a nearby shop spoke to me and told me about a little restaurant that only the locals know. I still can't forget the taste of the fish I ate there. Encounters like this would never come out of a detailed plan.\nOf course, that does not mean plans are completely unnecessary. You will feel safer if you book the hotel and the train home in advance. What matters is not deciding everything. Trips are fun precisely because things don't go according to plan. Why not leave some gaps in your plan instead of filling it completely, and let your mood on the day decide what to do with that time?",
+      "zhHant": "出門旅行以前，很多人會訂出詳細的行程：搭幾點的電車、在哪裡吃午餐、幾點到飯店。只要用網路，店家的位置和料理的照片都能馬上查到。\n那麼，行程定得越詳細，旅行就會越好玩嗎？我不這麼認為。如果滿腦子只想著要照行程走，電車只要晚一點點就會煩躁起來。而且，旅行也可能變成只是去確認照片上看過的東西而已。\n以前，我曾經在一個小鎮迷路。正在不知所措的時候，附近一家店的老奶奶跟我搭話，告訴我一家只有當地人才知道的小餐館。在那家店吃到的魚的味道，我到現在都忘不了。這樣的相遇，應該不會從詳細的行程中產生吧。\n當然，這並不是說完全不需要行程。飯店和回程的電車，先決定好會比較安心。重要的是不要把所有事情都決定好。旅行正是因為不會照著行程走，才有趣。行程不要全部排滿，留一點空檔，把那段時間交給當天的心情，你覺得怎麼樣？"
+    },
+    "blanks": [
+      {
+        "options": ["だから", "では", "たとえば", "つまり"],
+        "answer": 1,
+        "explain": {
+          "en": "After describing how people plan every detail, the writer raises a question about it: では (well then) leads into a new question based on what came before. だから would present the question as a result of the first paragraph, つまり would restate the first paragraph in other words, and たとえば would introduce an example.",
+          "zhHant": "作者先描述很多人會訂詳細的行程，接著根據前面的內容提出問題，所以用「では」（那麼）。「だから」會變成這個問題是第一段的結果，「つまり」是把第一段換句話說，「たとえば」是舉例，都不合。"
+        }
+      },
+      {
+        "options": ["だけ", "まで", "ばかり", "ほど"],
+        "answer": 3,
+        "explain": {
+          "en": "〜ば〜ほど means \"the more …, the more …\": {決|き}めれば{決|き}めるほど、{旅行|りょこう}は{楽|たの}しくなる (the more you plan, the more fun the trip becomes). The same verb repeated after 〜ば is the sign of this pattern, and だけ, まで and ばかり cannot complete it.",
+          "zhHant": "「〜ば〜ほど」是『越…越…』的意思：「{決|き}めれば{決|き}めるほど、{旅行|りょこう}は{楽|たの}しくなる」（行程定得越詳細，旅行就越好玩）。「〜ば」後面重複同一個動詞，就是這個句型的特徵；「だけ」、「まで」、「ばかり」都不能這樣用。"
+        }
+      },
+      {
+        "options": ["こうした", "どうした", "こんなに", "そうして"],
+        "answer": 0,
+        "explain": {
+          "en": "こうした (this kind of) points back to the meeting with the old woman and the little restaurant just described: こうした{出会|であ}い. どうした asks \"what happened?\", こんなに is an adverb (\"this much\") and cannot come straight before a noun like {出会|であ}い, and そうして means \"and then\".",
+          "zhHant": "「こうした」（這樣的）指前面剛說過的事情：遇到老奶奶、知道那家小餐館，所以是「こうした{出会|であ}い」。「どうした」是問『怎麼了』，「こんなに」是副詞（這麼），不能直接放在「{出会|であ}い」這樣的名詞前面，「そうして」是『然後』。"
+        }
+      },
+      {
+        "options": ["ところで", "すると", "もちろん", "だから"],
+        "answer": 2,
+        "explain": {
+          "en": "After arguing against detailed plans, the writer admits the other side before going back to the main point: plans are not completely unnecessary. もちろん (of course) introduces a point the writer accepts. ところで changes the subject, すると shows what happened next, and だから would make the sentence a result of the story about getting lost, which does not follow.",
+          "zhHant": "作者反對訂太詳細的行程，但在回到主要論點前，先承認另一面：行程並不是完全不需要。「もちろん」（當然）用來帶出作者也認同的事情。「ところで」是轉換話題，「すると」表示接下來發生的事，「だから」會變成這句話是迷路經驗的結果，前後不通。"
+        }
+      },
+      {
+        "options": ["からといって", "からこそ", "くせに", "わりに"],
+        "answer": 1,
+        "explain": {
+          "en": "〜からこそ stresses that this reason in particular is the cause: trips are fun precisely because things don't go to plan, which is the writer's whole argument. からといって needs a negative ending (\"just because … doesn't mean …\"), くせに criticizes someone, and わりに (\"considering\") would mean trips are fun in spite of not going to plan, the opposite of the writer's point.",
+          "zhHant": "「〜からこそ」強調正是這個原因：旅行正是因為不會照著行程走才有趣，這就是作者整篇文章的主張。「からといって」後面要接否定（『雖說…但也不是…』），「くせに」帶有責備的語氣，「わりに」（以…來說）會變成旅行雖然沒照行程走卻還算有趣，和作者的主張相反。"
+        }
+      }
+    ]
+  }
+]

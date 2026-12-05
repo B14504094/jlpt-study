@@ -1,0 +1,552 @@
+[
+  {
+    "id": "n3-g-071",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜ことになっている",
+    "formation": "V辞書形／Vない形 + ことになっている（丁寧：ことになっています／ことになっております）",
+    "meaning": {
+      "en": "it is the rule that …; is supposed to; is scheduled to",
+      "zhHant": "按規定…；照理要…；已經安排好…"
+    },
+    "explanation": {
+      "en": "ことになっている describes a rule, custom or arrangement that was decided by someone else, such as a company, school or group, and is in force now: この会社では、休むときは朝九時までに連絡することになっています ('At this company, you're supposed to call in by nine if you take a day off'). It also describes plans that have already been fixed: 来月から大阪の支店で働くことになっている. For something that is not allowed, put the negative or 〜てはいけない before it.",
+      "zhHant": "「ことになっている」表示由他人（公司、學校、團體等）決定、現在仍然有效的規定、習慣或安排：「この会社では、休むときは朝九時までに連絡することになっています」（這家公司規定，請假要在早上九點前聯絡）。也可以表示已經確定的安排：「来月から大阪の支店で働くことになっている」（下個月起我會到大阪分店上班）。表示不准做什麼時，前面用否定形或「〜てはいけない」。"
+    },
+    "notes": {
+      "en": "Keep three forms apart: 〜ことになった (N4) reports that a decision was made, 〜ことになっている says the decision now stands as a rule or plan, and 〜ことにしている (next point) is a rule you made for yourself. It sounds more objective and softer than 〜なければならない, so it is common in workplace explanations and notices; shops say ことになっております. Like English 'be supposed to', it can hint that reality is different: 〜ことになっているのに、だれも守らない.",
+      "zhHant": "三個句型要分清楚：「〜ことになった」（N4）是報告『已經決定了』，「〜ことになっている」是那個決定現在成了規定或既定安排，「〜ことにしている」（下一個句型）則是自己給自己定的規矩。它比「〜なければならない」客觀、委婉，所以常用在職場說明或公告中，店家會說「ことになっております」。和英文的 be supposed to 一樣，有時也暗示實際上並非如此：「〜ことになっているのに、だれも守らない」（明明有規定，卻沒人遵守）。"
+    },
+    "keys": ["ことになって"],
+    "examples": [
+      {
+        "ja": "この会社では、休むときは前の日までに連絡することになっています。",
+        "furigana": "この{会社|かいしゃ}では、{休|やす}むときは{前|まえ}の{日|ひ}までに{連絡|れんらく}することになっています。",
+        "en": "At this company, if you want to take a day off, you're supposed to tell them by the day before.",
+        "zhHant": "這家公司規定，請假必須在前一天以前聯絡。"
+      },
+      {
+        "ja": "すみません、会議室を使うときは、だれに言うことになっていますか。",
+        "furigana": "すみません、{会議室|かいぎしつ}を{使|つか}うときは、だれに{言|い}うことになっていますか。",
+        "en": "Excuse me, who are we supposed to tell when we use the meeting room?",
+        "zhHant": "不好意思，請問要用會議室的時候，規定要跟誰說？"
+      },
+      {
+        "ja": "この寮では、部屋で料理をしてはいけないことになっている。",
+        "furigana": "この{寮|りょう}では、{部屋|へや}で{料理|りょうり}をしてはいけないことになっている。",
+        "en": "In this dorm, you're not allowed to cook in your room.",
+        "zhHant": "這間宿舍規定不可以在房間裡煮東西。"
+      },
+      {
+        "ja": "来週の金曜日に、部長と一緒に大阪の会社へ行くことになっています。",
+        "furigana": "{来週|らいしゅう}の{金曜日|きんようび}に、{部長|ぶちょう}と{一緒|いっしょ}に{大阪|おおさか}の{会社|かいしゃ}へ{行|い}くことになっています。",
+        "en": "Next Friday I'm scheduled to visit a company in Osaka with my manager.",
+        "zhHant": "下星期五，我已經安排好要和部長一起去大阪的公司。"
+      }
+    ],
+    "similar": ["n4-g-013", "n3-g-072", "n3-g-074", "n5-g-046"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "会議は、来週の月曜日に（　）ことになっています。",
+        "furigana": "{会議|かいぎ}は、{来週|らいしゅう}の{月曜日|げつようび}に（　）ことになっています。",
+        "options": ["{行|おこな}って", "{行|おこな}い", "{行|おこな}おう", "{行|おこな}う"],
+        "answer": 3,
+        "en": "The meeting is scheduled to be held next Monday.",
+        "zhHant": "會議預定在下星期一舉行。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この店では、ペットは中に入れないこと（　）なっています。",
+        "furigana": "この{店|みせ}では、ペットは{中|なか}に{入|い}れないこと（　）なっています。",
+        "options": ["が", "を", "に", "で"],
+        "answer": 2,
+        "en": "In this shop, pets are not allowed inside.",
+        "zhHant": "這家店規定寵物不能帶進店裡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "このアパートでは、ごみは",
+        "pieces": ["{決|き}められた", "{日|ひ}に", "{出|だ}す", "こと"],
+        "suffix": "になっています。",
+        "en": "In this apartment building, rubbish has to be put out on the set days.",
+        "zhHant": "這棟公寓規定垃圾要在指定的日子拿出去丟。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-072",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜ことにしている",
+    "formation": "V辞書形／Vない形 + ことにしている（ことにしています）",
+    "meaning": {
+      "en": "make it a rule to; make a point of (a personal habit)",
+      "zhHant": "（自己決定）固定都會…；堅持…；習慣…"
+    },
+    "explanation": {
+      "en": "ことにしている describes a habit or personal rule that you decided on yourself and keep to: 健康のために、毎朝三十分歩くことにしています ('For my health, I make a point of walking thirty minutes every morning'). It comes from ことにする 'decide to' (N4), with ている showing that the decision is still in effect. Use the negative for things you make a point of not doing: 夜はコーヒーを飲まないことにしている.",
+      "zhHant": "「ことにしている」表示自己決定、並持續遵守的習慣或規矩：「健康のために、毎朝三十分歩くことにしています」（為了健康，我固定每天早上走路三十分鐘）。它來自「ことにする」（N4，決定做…），加上「ている」表示這個決定一直有效。要說刻意不做的事，就用否定形：「夜はコーヒーを飲まないことにしている」（我晚上固定不喝咖啡）。"
+    },
+    "notes": {
+      "en": "The rule comes from you, not from others: compare 規則で…ことになっている, a rule set by others. ことにした (N4) is the one-time decision; ことにしている is the habit that came out of it. It is for deliberate choices, not for things that happen naturally: ✗ 毎朝六時に目が覚めることにしている. English 'make it a rule to' and Chinese 固定 or 習慣 both fit, but the Japanese stresses that you chose it.",
+      "zhHant": "規矩是自己定的，不是別人定的：請和「規則で…ことになっている」（別人定的規定）比較。「ことにした」（N4）是一次性的決定，「ことにしている」則是決定之後養成的習慣。只能用在刻意的選擇，不能用在自然而然發生的事：✗「毎朝六時に目が覚めることにしている」。中文的『固定』『習慣』都能用來翻譯，但日文強調那是自己選擇的。"
+    },
+    "keys": ["ことにして"],
+    "examples": [
+      {
+        "ja": "私は、知らない番号からの電話には出ないことにしている。",
+        "furigana": "{私|わたし}は、{知|し}らない{番号|ばんごう}からの{電話|でんわ}には{出|で}ないことにしている。",
+        "en": "I make a point of not answering calls from numbers I don't know.",
+        "zhHant": "我固定不接陌生號碼打來的電話。"
+      },
+      {
+        "ja": "わからない言葉があったら、すぐ辞書で調べることにしています。",
+        "furigana": "わからない{言葉|ことば}があったら、すぐ{辞書|じしょ}で{調|しら}べることにしています。",
+        "en": "Whenever I come across a word I don't know, I make a point of looking it up in the dictionary right away.",
+        "zhHant": "遇到不懂的詞，我都會馬上查字典。"
+      },
+      {
+        "ja": "一か月に一冊は、日本語の本を読むことにしています。",
+        "furigana": "{一|いっ}か{月|げつ}に{一冊|いっさつ}は、{日本語|にほんご}の{本|ほん}を{読|よ}むことにしています。",
+        "en": "I make it a rule to read at least one Japanese book a month.",
+        "zhHant": "我規定自己每個月至少讀一本日文書。"
+      },
+      {
+        "ja": "「毎朝、何時に起きていますか。」「仕事の日も休みの日も、六時に起きることにしています。」",
+        "furigana": "「{毎朝|まいあさ}、{何時|なんじ}に{起|お}きていますか。」「{仕事|しごと}の{日|ひ}も{休|やす}みの{日|ひ}も、{六時|ろくじ}に{起|お}きることにしています。」",
+        "en": "\"What time do you get up in the morning?\" \"I make a point of getting up at six, on workdays and days off alike.\"",
+        "zhHant": "「你每天早上幾點起床？」「不管上班日還是假日，我都固定六點起床。」"
+      }
+    ],
+    "similar": ["n4-g-012", "n3-g-071", "n4-g-004"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "だれかに言われたわけではありませんが、私は毎晩日記を（　）ことにしています。",
+        "furigana": "だれかに{言|い}われたわけではありませんが、{私|わたし}は{毎晩|まいばん}{日記|にっき}を（　）ことにしています。",
+        "options": ["{書|か}いて", "{書|か}こう", "{書|か}く", "{書|か}き"],
+        "answer": 2,
+        "en": "Nobody told me to, but I make a point of writing in my diary every night.",
+        "zhHant": "雖然不是誰叫我這麼做的，但我固定每天晚上寫日記。"
+      },
+      {
+        "kind": "form",
+        "ja": "私は去年から、自分で決めて、毎日エレベーターを使わずに階段を上る（　）。",
+        "furigana": "{私|わたし}は{去年|きょねん}から、{自分|じぶん}で{決|き}めて、{毎日|まいにち}エレベーターを{使|つか}わずに{階段|かいだん}を{上|のぼ}る（　）。",
+        "options": ["ことにしています", "ことになっています", "ことがあります", "ことにしましょう"],
+        "answer": 0,
+        "en": "Since last year I've made it my own rule to take the stairs every day instead of the lift.",
+        "zhHant": "我從去年開始自己規定，每天都不搭電梯，走樓梯上去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}は{毎朝|まいあさ}、{健康|けんこう}のために",
+        "pieces": ["{一駅|ひとえき}{前|まえ}", "で", "{降|お}りて", "{歩|ある}く"],
+        "suffix": "ことにしています。",
+        "en": "Every morning, for my health, I make a point of getting off one stop early and walking.",
+        "zhHant": "為了健康，我每天早上都固定提早一站下車走路。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-073",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜とおり（に）／〜どおり（に）",
+    "formation": "V辞書形／Vた形 + とおり（に）；N + の + とおり（に）；N + どおり（に）；〜とおりの／どおりの + N",
+    "meaning": {
+      "en": "as; just as; exactly the way …",
+      "zhHant": "按照…；照著…；正如…"
+    },
+    "explanation": {
+      "en": "とおり means 'in exactly the same way as': you do something following instructions, a plan or what someone said, or something turns out as expected: 先生が言ったとおりに書いてください ('Please write it exactly as the teacher said'). After a verb or Nの it is とおり; attached directly to a noun it becomes どおり (予定どおり, 思いどおり). Before a noun use とおりの or どおりの (思ったとおりの結果, 'the result I expected').",
+      "zhHant": "「とおり」表示『和…完全一樣』：照著指示、計畫或別人說的話去做，或事情的結果正如預料：「先生が言ったとおりに書いてください」（請照老師說的寫）。接在動詞或「Nの」後面時說「とおり」；直接接在名詞後面要變成濁音「どおり」（「予定どおり」「思いどおり」）。修飾名詞時用「とおりの」或「どおりの」（「思ったとおりの結果」：和預想一樣的結果）。"
+    },
+    "notes": {
+      "en": "Mind the sound: 予定どおり and 時間どおり (not ✗ 予定とおり), but 予定のとおり. When you follow something already said or seen, the verb before とおり is usually past (言ったとおり, 聞いたとおり). 〜ように 'like' is only a rough likeness, while とおり means exactly the same. Don't confuse it with 通り 'street'. It is neutral and very common at work: 予定どおり進んでいます.",
+      "zhHant": "注意發音：「予定どおり」「時間どおり」（不說「予定とおり」），但「予定のとおり」。照著已經說過或看過的內容做時，「とおり」前的動詞通常用過去式（「言ったとおり」「聞いたとおり」）。「ように」只是大概相似，「とおり」則是完全一樣、完全照著做。不要和表示『街道』的「通り」搞混。語氣中性，在職場上非常常用：「予定どおり進んでいます」（按照預定進行中）。"
+    },
+    "keys": ["とおり", "どおり"],
+    "examples": [
+      {
+        "ja": "さっき説明したとおりに、もう一度やってみてください。",
+        "furigana": "さっき{説明|せつめい}したとおりに、もう{一度|いちど}やってみてください。",
+        "en": "Please try it once more, exactly the way I explained a moment ago.",
+        "zhHant": "請照我剛才說明的再做一次。"
+      },
+      {
+        "ja": "会議は予定どおり、三時から始まります。",
+        "furigana": "{会議|かいぎ}は{予定|よてい}どおり、{三時|さんじ}から{始|はじ}まります。",
+        "en": "The meeting will start at three, as planned.",
+        "zhHant": "會議按照預定，從三點開始。"
+      },
+      {
+        "ja": "この地図のとおりに行けば、駅に着きますか。",
+        "furigana": "この{地図|ちず}のとおりに{行|い}けば、{駅|えき}に{着|つ}きますか。",
+        "en": "If I follow this map, will I get to the station?",
+        "zhHant": "照這張地圖走的話，就能到車站嗎？"
+      },
+      {
+        "ja": "「試験、どうだった？」「思ったとおり、すごく難しかったよ。」",
+        "furigana": "「{試験|しけん}、どうだった？」「{思|おも}ったとおり、すごく{難|むずか}しかったよ。」",
+        "en": "\"How was the exam?\" \"Just as I expected, it was really hard.\"",
+        "zhHant": "「考試考得怎麼樣？」「跟我想的一樣，超難的。」"
+      }
+    ],
+    "similar": ["n4-g-108", "n3-g-099", "n3-g-102"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "電車は時間（　）に駅に着いた。",
+        "furigana": "{電車|でんしゃ}は{時間|じかん}（　）に{駅|えき}に{着|つ}いた。",
+        "options": ["とおり", "ほど", "どおり", "ごろ"],
+        "answer": 2,
+        "en": "The train arrived at the station on time.",
+        "zhHant": "電車準時到站了。"
+      },
+      {
+        "kind": "form",
+        "ja": "先輩に（　）とおりに、書類を作りました。",
+        "furigana": "{先輩|せんぱい}に（　）とおりに、{書類|しょるい}を{作|つく}りました。",
+        "options": ["{教|おし}えてもらおう", "{教|おし}えてもらって", "{教|おし}えてもらった", "{教|おし}えてもらい"],
+        "answer": 2,
+        "en": "I made the document exactly the way my senior colleague showed me.",
+        "zhHant": "我照著前輩教我的方法做了文件。"
+      },
+      {
+        "kind": "particle",
+        "ja": "料理の本（　）とおりに作ったのに、おいしくできなかった。",
+        "furigana": "{料理|りょうり}の{本|ほん}（　）とおりに{作|つく}ったのに、おいしくできなかった。",
+        "options": ["が", "に", "を", "の"],
+        "answer": 3,
+        "en": "I made it exactly as the cookbook said, but it didn't turn out well.",
+        "zhHant": "明明照著食譜做，卻做得不好吃。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{料理|りょうり}に{慣|な}れないうちは、",
+        "pieces": ["{本|ほん}に", "{書|か}いて", "ある", "とおりに"],
+        "suffix": "{作|つく}るのがいちばんです。",
+        "en": "Until you get used to cooking, it's best to make things exactly as the book says.",
+        "zhHant": "還不習慣做菜的時候，最好照著書上寫的做。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-074",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜こと（指示）",
+    "formation": "V辞書形／Vない形 + こと。（文末）",
+    "meaning": {
+      "en": "do / do not … (written instructions and rules)",
+      "zhHant": "須…；應…；不得…（書面指示）"
+    },
+    "explanation": {
+      "en": "Ending a sentence with こと turns it into a firm instruction or rule. It is typical of written notices, school handouts, exam instructions and memos: レポートは金曜日までに提出すること ('Reports must be handed in by Friday'). Use the negative 〜ないこと for 'do not'. The sentence usually has no subject, because it applies to everyone who reads it.",
+      "zhHant": "在句尾用「こと」，就成了明確的指示或規定，常見於書面的公告、學校的講義、考試注意事項和公司的通知：「レポートは金曜日までに提出すること」（報告須於星期五前繳交）。要說『不得…』就用否定形「〜ないこと」。句子通常沒有主語，因為是對所有看到的人說的。"
+    },
+    "notes": {
+      "en": "It is written style and comes from someone with authority, such as a school or a boss; spoken aloud it sounds like a teacher giving orders, and it is never used toward superiors. Don't add です or だ: 提出することです would sound like advice or a definition. Compare 〜ことだ (lesson 5, advice to one person) and 〜ことになっている (describing a rule from the outside).",
+      "zhHant": "這是書面語，由學校、上司等有權威的一方發出；用在口語中聽起來像老師在下命令，絕對不能對上司使用。不要加「です」或「だ」：說「提出することです」就變成建議或定義了。請和「〜ことだ」（第5課，給某個人的建議）及「〜ことになっている」（從旁說明規定）比較。"
+    },
+    "keys": ["ないこと(?=[。」])", "こと(?=[。」])"],
+    "examples": [
+      {
+        "ja": "レポートは、来週の金曜日までに事務所に提出すること。",
+        "furigana": "レポートは、{来週|らいしゅう}の{金曜日|きんようび}までに{事務所|じむしょ}に{提出|ていしゅつ}すること。",
+        "en": "Reports must be handed in to the office by next Friday.",
+        "zhHant": "報告須於下星期五前交到辦公室。"
+      },
+      {
+        "ja": "試験中は、携帯電話をかばんの中に入れておくこと。",
+        "furigana": "{試験中|しけんちゅう}は、{携帯電話|けいたいでんわ}をかばんの{中|なか}に{入|い}れておくこと。",
+        "en": "During the exam, keep your mobile phone in your bag.",
+        "zhHant": "考試期間，手機須放在包包裡。"
+      },
+      {
+        "ja": "図書館の中では、大きな声で話さないこと。",
+        "furigana": "{図書館|としょかん}の{中|なか}では、{大|おお}きな{声|こえ}で{話|はな}さないこと。",
+        "en": "Do not talk loudly inside the library.",
+        "zhHant": "圖書館內不得大聲說話。"
+      },
+      {
+        "ja": "明日は八時までに学校の前に集まること。遅れないように。",
+        "furigana": "{明日|あした}は{八時|はちじ}までに{学校|がっこう}の{前|まえ}に{集|あつ}まること。{遅|おく}れないように。",
+        "en": "Tomorrow, gather in front of the school by eight. Don't be late.",
+        "zhHant": "明天八點前要到學校前面集合，不要遲到。"
+      }
+    ],
+    "similar": ["n3-g-035", "n3-g-071", "n4-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "【注意】ここに自転車を（　）こと。",
+        "furigana": "【{注意|ちゅうい}】ここに{自転車|じてんしゃ}を（　）こと。",
+        "options": ["{止|と}めなくて", "{止|と}めないで", "{止|と}めない", "{止|と}めなかった"],
+        "answer": 2,
+        "en": "[Notice] Do not park bicycles here.",
+        "zhHant": "【注意】此處禁止停放腳踏車。"
+      },
+      {
+        "kind": "form",
+        "ja": "教室を使ったあとは、必ず電気を（　）。",
+        "furigana": "{教室|きょうしつ}を{使|つか}ったあとは、{必|かなら}ず{電気|でんき}を（　）。",
+        "options": ["{消|け}したこと", "{消|け}してこと", "{消|け}すこと", "{消|け}しこと"],
+        "answer": 2,
+        "en": "After using the classroom, always turn off the lights.",
+        "zhHant": "使用教室後，務必關燈。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{試験|しけん}の{間|あいだ}は、",
+        "pieces": ["{隣|となり}の", "{人|ひと}と", "{話|はな}さない", "こと"],
+        "suffix": "。",
+        "en": "During the exam, do not talk to the person next to you.",
+        "zhHant": "考試期間，不得與鄰座的人交談。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-075",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜ずに済む／〜ないで済む",
+    "formation": "Vない形（〜ない → 〜ずに）+ 済む（する → せずに済む）／Vない形 + で済む",
+    "meaning": {
+      "en": "get by without having to; be spared from …",
+      "zhHant": "不用…就解決了；省得…；免於…"
+    },
+    "explanation": {
+      "en": "〜ずに済む says that something you expected to have to do, usually something troublesome or costly, turned out to be unnecessary: 友達が手伝ってくれたので、徹夜せずに済んだ ('A friend helped me, so I didn't have to stay up all night'). 済む means 'to be settled', so the idea is 'the matter was settled without …'. ないで済む means the same and is a little more conversational. It is often in the past (済んだ) or with ば／たら for an outcome you hope for.",
+      "zhHant": "「〜ずに済む」表示原本以為非做不可的事（通常是麻煩或花錢的事），結果不用做也解決了：「友達が手伝ってくれたので、徹夜せずに済んだ」（朋友幫了我，所以不用熬夜了）。「済む」是『事情了結』的意思，整句就是『不必…事情就解決了』。「ないで済む」意思相同，稍微口語一點。常用過去式「済んだ」，或和「ば／たら」一起表示期望的結果。"
+    },
+    "notes": {
+      "en": "With する the form is せずに済む (✗ しずに). The pattern carries relief, so it differs from 〜なくてもいい, which simply says something is not necessary, usually before the fact. Related: N + で済む means 'get off with only …' (軽いけがで済んだ, 'I got away with a minor injury'). ずに is a little more written; ないで is common in speech.",
+      "zhHant": "「する」要變成「せずに済む」（✗「しずに」）。這個句型帶有『鬆了一口氣』的感覺，和「〜なくてもいい」不同：「なくてもいい」只是表示不必做，多半是事前說的。相關用法「N＋で済む」表示『只…就了事』（「軽いけがで済んだ」：只受了點輕傷）。「ずに」稍微書面一點，「ないで」則常用在口語。"
+    },
+    "keys": ["ずに済", "ないで済"],
+    "examples": [
+      {
+        "ja": "駅まで走ったので、遅刻せずに済みました。",
+        "furigana": "{駅|えき}まで{走|はし}ったので、{遅刻|ちこく}せずに{済|す}みました。",
+        "en": "I ran to the station, so I managed not to be late.",
+        "zhHant": "我一路跑到車站，所以沒有遲到。"
+      },
+      {
+        "ja": "先輩が手伝ってくれたおかげで、土曜日に会社へ行かないで済んだ。",
+        "furigana": "{先輩|せんぱい}が{手伝|てつだ}ってくれたおかげで、{土曜日|どようび}に{会社|かいしゃ}へ{行|い}かないで{済|す}んだ。",
+        "en": "Thanks to my senior colleague's help, I didn't have to go into the office on Saturday.",
+        "zhHant": "多虧前輩幫忙，我星期六不用去公司了。"
+      },
+      {
+        "ja": "会社の近くに引っ越したので、毎朝込んだ電車に乗らずに済むようになりました。",
+        "furigana": "{会社|かいしゃ}の{近|ちか}くに{引|ひ}っ{越|こ}したので、{毎朝|まいあさ}{込|こ}んだ{電車|でんしゃ}に{乗|の}らずに{済|す}むようになりました。",
+        "en": "I moved near my office, so now I don't have to ride crowded trains every morning.",
+        "zhHant": "我搬到公司附近，所以現在每天早上不用再搭擁擠的電車了。"
+      },
+      {
+        "ja": "今から予約すれば、店の前で並ばずに済みますか。",
+        "furigana": "{今|いま}から{予約|よやく}すれば、{店|みせ}の{前|まえ}で{並|なら}ばずに{済|す}みますか。",
+        "en": "If I make a reservation now, will I be able to skip waiting in line outside the restaurant?",
+        "zhHant": "如果現在預約，就不用在店門口排隊了嗎？"
+      }
+    ],
+    "similar": ["n4-g-085", "n5-g-045", "n3-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "傘を持っていたので、雨に（　）済みました。",
+        "furigana": "{傘|かさ}を{持|も}っていたので、{雨|あめ}に（　）{済|す}みました。",
+        "options": ["ぬれなく", "ぬれずに", "ぬれずで", "ぬれないに"],
+        "answer": 1,
+        "en": "I had an umbrella with me, so I didn't get wet in the rain.",
+        "zhHant": "因為帶了傘，所以沒被雨淋濕。"
+      },
+      {
+        "kind": "form",
+        "ja": "簡単な手術だったので、入院（　）済みました。",
+        "furigana": "{簡単|かんたん}な{手術|しゅじゅつ}だったので、{入院|にゅういん}（　）{済|す}みました。",
+        "options": ["しずに", "さずに", "せずに", "すずに"],
+        "answer": 2,
+        "en": "It was a simple operation, so I didn't have to stay in hospital.",
+        "zhHant": "因為是簡單的手術，所以不用住院。"
+      },
+      {
+        "kind": "form",
+        "ja": "友達が車で送ってくれたので、タクシー代を（　）ずに済んだ。",
+        "furigana": "{友達|ともだち}が{車|くるま}で{送|おく}ってくれたので、タクシー{代|だい}を（　）ずに{済|す}んだ。",
+        "options": ["{払|はら}い", "{払|はら}わ", "{払|はら}っ", "{払|はら}う"],
+        "answer": 1,
+        "en": "A friend drove me home, so I didn't have to pay for a taxi.",
+        "zhHant": "朋友開車送我，所以省了計程車錢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{近|ちか}くのコンビニで{払|はら}えるので、わざわざ",
+        "pieces": ["{銀行|ぎんこう}", "まで", "{行|い}か", "ずに"],
+        "suffix": "{済|す}みます。",
+        "en": "You can pay at a nearby convenience store, so you don't have to go all the way to the bank.",
+        "zhHant": "可以在附近的便利商店付款，就不必特地跑到銀行了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-076",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜ようとしない",
+    "formation": "V意向形 + としない（としません／としなかった）",
+    "meaning": {
+      "en": "won't (even try to); refuses to",
+      "zhHant": "不肯…；根本不打算…"
+    },
+    "explanation": {
+      "en": "〜ようとしない says that someone shows no will to do something, even though they should or others want them to: 夫は医者に言われても、お酒をやめようとしない ('Even though the doctor told him to, my husband won't give up drinking'). It is the negative of 〜（よ）うとする 'try to' (N4), so literally it means 'doesn't even try to'. The past ようとしなかった describes a refusal at one point in time.",
+      "zhHant": "「〜ようとしない」表示某人明明應該做、別人也希望他做，卻完全沒有要做的意思：「夫は医者に言われても、お酒をやめようとしない」（醫生都說了，我先生還是不肯戒酒）。這是「〜（よ）うとする」（N4，試圖…）的否定，字面意思是『連試都不試』。過去式「ようとしなかった」表示當時不肯做。"
+    },
+    "notes": {
+      "en": "It is used about other people, with a feeling of frustration or criticism; for your own unwillingness say 〜たくない or 〜つもりはない. Don't confuse it with ability: できない means 'can't', ようとしない means 'won't'. English 'won't' and Chinese 不肯 are close matches. It is neutral in register and common in both conversation and narration.",
+      "zhHant": "用在別人身上，帶有不滿或責備的語氣；說自己不想做要用「〜たくない」或「〜つもりはない」。不要和能力搞混：「できない」是做不到，「ようとしない」是不肯做。中文的『不肯』、英文的 won't 意思都很接近。語體中性，會話和敘述文中都很常見。"
+    },
+    "keys": ["ようとし(な|ま)", "[おこごそとのぼもろ]うとし(な|ま)"],
+    "examples": [
+      {
+        "ja": "弟は何度注意しても、部屋を片付けようとしない。",
+        "furigana": "{弟|おとうと}は{何度|なんど}{注意|ちゅうい}しても、{部屋|へや}を{片付|かたづ}けようとしない。",
+        "en": "No matter how many times I tell him off, my little brother won't tidy his room.",
+        "zhHant": "不管提醒弟弟多少次，他就是不肯整理房間。"
+      },
+      {
+        "ja": "彼は自分が間違えたのに、謝ろうとしなかった。",
+        "furigana": "{彼|かれ}は{自分|じぶん}が{間違|まちが}えたのに、{謝|あやま}ろうとしなかった。",
+        "en": "He was the one who made the mistake, but he wouldn't apologise.",
+        "zhHant": "明明是他自己弄錯的，他卻不肯道歉。"
+      },
+      {
+        "ja": "どうして山田さんは、会議で意見を言おうとしないんでしょうか。",
+        "furigana": "どうして{山田|やまだ}さんは、{会議|かいぎ}で{意見|いけん}を{言|い}おうとしないんでしょうか。",
+        "en": "Why do you think Ms Yamada never gives her opinion in meetings?",
+        "zhHant": "為什麼山田小姐在會議上都不肯發表意見呢？"
+      },
+      {
+        "ja": "うちの猫は、病院に行く日になると、箱から出ようとしません。",
+        "furigana": "うちの{猫|ねこ}は、{病院|びょういん}に{行|い}く{日|ひ}になると、{箱|はこ}から{出|で}ようとしません。",
+        "en": "Whenever it's a vet day, our cat refuses to come out of her box.",
+        "zhHant": "我們家的貓每到要去看醫生的那天，就躲在箱子裡不肯出來。"
+      }
+    ],
+    "similar": ["n4-g-010", "n3-g-032", "n5-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "息子はゲームに夢中で、宿題を（　）としない。",
+        "furigana": "{息子|むすこ}はゲームに{夢中|むちゅう}で、{宿題|しゅくだい}を（　）としない。",
+        "options": ["して", "しよう", "する", "しない"],
+        "answer": 1,
+        "en": "My son is so absorbed in his game that he won't even start his homework.",
+        "zhHant": "兒子沉迷於電動，根本不肯寫作業。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもはこわがって、なかなか水に（　）。",
+        "furigana": "{子|こ}どもはこわがって、なかなか{水|みず}に（　）。",
+        "options": ["{入|はい}ろうとしない", "{入|はい}ろうとない", "{入|はい}るとしない", "{入|はい}ろうとしなく"],
+        "answer": 0,
+        "en": "The child is scared and just won't get into the water.",
+        "zhHant": "孩子很害怕，怎麼樣都不肯下水。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{妹|いもうと}は{好|す}き{嫌|きら}いが{多|おお}くて、",
+        "pieces": ["{野菜|やさい}を", "{食|た}べ", "よう", "と"],
+        "suffix": "しません。",
+        "en": "My little sister is a picky eater and won't eat vegetables.",
+        "zhHant": "妹妹很挑食，不肯吃青菜。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-077",
+    "level": "N3",
+    "lesson": 11,
+    "pattern": "〜代わりに",
+    "formation": "N + の + 代わりに；V普通形 + 代わりに；い形容詞 + 代わりに；な形容詞 + な + 代わりに",
+    "meaning": {
+      "en": "instead of; in place of / in exchange for; but on the other hand",
+      "zhHant": "代替…；不…而…／作為交換；相對地"
+    },
+    "explanation": {
+      "en": "代わりに has three uses. (1) Substitution: one person or thing replaces another (部長の代わりに、私が会議に出ます, 'I'll attend the meeting in place of the manager'). (2) Exchange: something is done in return (引っ越しを手伝う代わりに、晩ご飯をごちそうしてもらう). (3) Trade-off: a good point comes with a bad one, or the other way round (この部屋は駅から遠い代わりに、家賃が安い). Nouns take の; verbs and adjectives connect in the form they use before a noun.",
+      "zhHant": "「代わりに」有三種用法。（1）代替：用某人或某物取代另一個（「部長の代わりに、私が会議に出ます」：我代替部長出席會議）。（2）交換：做某事作為回報（「引っ越しを手伝う代わりに、晩ご飯をごちそうしてもらう」：我幫忙搬家，對方請我吃晚餐作為交換）。（3）有得有失：有好處的同時也有壞處，或反過來（「この部屋は駅から遠い代わりに、家賃が安い」：這間房子離車站遠，相對地房租便宜）。名詞要加「の」，動詞和形容詞用修飾名詞的形式接續。"
+    },
+    "notes": {
+      "en": "Write 代わり, not 変わり (変わる means 'to change'). Chinese 代替 matches only use (1); for (2) and (3) think of 作為交換 and 相對地. 代わりに can also stand alone at the start of a sentence, meaning 'instead'. For 'on behalf of' in formal speech, 〜にかわって (lesson 15) is used, and for two contrasting sides of one thing, compare 〜反面 (lesson 6).",
+      "zhHant": "要寫「代わり」，不是「変わり」（「変わる」是『改變』）。中文的『代替』只對應用法（1），用法（2）和（3）要想成『作為交換』和『相對地』。「代わりに」也可以單獨放在句首，表示『取而代之』。正式場合表示『代表…』時用「〜にかわって」（第15課）；說明同一件事的兩面時，可和「〜反面」（第6課）比較。"
+    },
+    "keys": ["代わりに", "代わり"],
+    "examples": [
+      {
+        "ja": "急に熱が出た山田さんの代わりに、私が発表をすることになりました。",
+        "furigana": "{急|きゅう}に{熱|ねつ}が{出|で}た{山田|やまだ}さんの{代|か}わりに、{私|わたし}が{発表|はっぴょう}をすることになりました。",
+        "en": "Ms Yamada suddenly came down with a fever, so I'm going to give the presentation in her place.",
+        "zhHant": "山田小姐突然發燒，所以改由我代替她上台報告。"
+      },
+      {
+        "ja": "バターの代わりに油を使っても大丈夫ですか。",
+        "furigana": "バターの{代|か}わりに{油|あぶら}を{使|つか}っても{大丈夫|だいじょうぶ}ですか。",
+        "en": "Is it all right to use oil instead of butter?",
+        "zhHant": "可以用油代替奶油嗎？"
+      },
+      {
+        "ja": "友達に日本語を教える代わりに、ギターを教えてもらっています。",
+        "furigana": "{友達|ともだち}に{日本語|にほんご}を{教|おし}える{代|か}わりに、ギターを{教|おし}えてもらっています。",
+        "en": "I teach my friend Japanese, and in exchange she teaches me guitar.",
+        "zhHant": "我教朋友日文，作為交換，朋友教我彈吉他。"
+      },
+      {
+        "ja": "この仕事は給料がいい代わりに、休みが少ないです。",
+        "furigana": "この{仕事|しごと}は{給料|きゅうりょう}がいい{代|か}わりに、{休|やす}みが{少|すく}ないです。",
+        "en": "This job pays well, but on the other hand you get few days off.",
+        "zhHant": "這份工作薪水不錯，相對地假很少。"
+      }
+    ],
+    "similar": ["n3-g-104", "n3-g-040", "n3-g-039"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "仕事が忙しい兄（　）代わりに、私が空港へ祖母を迎えに行きました。",
+        "furigana": "{仕事|しごと}が{忙|いそが}しい{兄|あに}（　）{代|か}わりに、{私|わたし}が{空港|くうこう}へ{祖母|そぼ}を{迎|むか}えに{行|い}きました。",
+        "options": ["が", "に", "の", "を"],
+        "answer": 2,
+        "en": "My brother was busy with work, so I went to the airport to pick up our grandmother instead of him.",
+        "zhHant": "哥哥工作很忙，所以由我代替他去機場接奶奶。"
+      },
+      {
+        "kind": "form",
+        "ja": "宿題を手伝って（　）代わりに、今度ご飯をごちそうするよ。",
+        "furigana": "{宿題|しゅくだい}を{手伝|てつだ}って（　）{代|か}わりに、{今度|こんど}ご{飯|はん}をごちそうするよ。",
+        "options": ["もらって", "もらう", "もらい", "もらおう"],
+        "answer": 1,
+        "en": "If you help me with my homework, I'll treat you to a meal next time in return.",
+        "zhHant": "你幫我寫作業，下次我請你吃飯當作回報。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は{雨|あめ}だったので、{公園|こうえん}に{行|い}く",
+        "pieces": ["{代|か}わりに", "{家|いえ}", "で", "{映画|えいが}"],
+        "suffix": "を{見|み}ました。",
+        "en": "It rained today, so instead of going to the park we watched a movie at home.",
+        "zhHant": "今天下雨，所以我們沒去公園，改在家裡看電影。"
+      }
+    ]
+  }
+]

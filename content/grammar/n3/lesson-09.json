@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-057",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜ほど（程度）",
+    "formation": "V普通形／い形容詞／な形容詞な／N + ほど（だ）",
+    "meaning": {
+      "en": "to the extent that; so … that",
+      "zhHant": "到…的程度；…得…"
+    },
+    "explanation": {
+      "en": "ほど shows how great a degree is by giving a concrete picture of it: 立っていられないほど疲れた ('so tired I couldn't stay on my feet'). The picture comes first and the quality comes after it, or the sentence can end with ほどだ (足が動かないほどだった). Set phrases such as 死ぬほど, 驚くほど and 信じられないほど are very common.",
+      "zhHant": "「ほど」用一個具體的情況來說明程度有多高：「立っていられないほど疲れた」（累到站不住）。表示程度的情況放前面，形容的性質放後面；也可以用「ほどだ」結尾（「足が動かないほどだった」）。「死ぬほど」「驚くほど」「信じられないほど」這類固定說法很常見。"
+    },
+    "notes": {
+      "en": "Chinese puts the degree after the adjective (累得站不住), but Japanese puts it in front: 立っていられないほど疲れた. ほど is close to くらい but slightly more formal and shows only a high degree; for a low point such as 'at least say hello', use くらい (挨拶くらいしなさい), never ほど. Don't confuse it with N4 AはBほど〜ない ('not as … as') or with 〜ば〜ほど ('the more …').",
+      "zhHant": "中文把程度放在形容詞後面（累得站不住），日文則放在前面：「立っていられないほど疲れた」。「ほど」和「くらい」很像，但稍微正式，而且只能表示程度高；要表示『至少…』這種程度低的情況，要用「くらい」（「挨拶くらいしなさい」），不能用「ほど」。也不要和N4的「AはBほど〜ない」（A沒有B那麼…）或「〜ば〜ほど」（越…越…）混淆。"
+    },
+    "keys": ["ほど"],
+    "examples": [
+      {
+        "ja": "昨日は、立っていられないほど疲れていました。",
+        "furigana": "{昨日|きのう}は、{立|た}っていられないほど{疲|つか}れていました。",
+        "en": "Yesterday I was so tired I could hardly stay on my feet.",
+        "zhHant": "昨天我累到幾乎站不住。"
+      },
+      {
+        "ja": "今朝の電車は、息ができないほど混んでいました。",
+        "furigana": "{今朝|けさ}の{電車|でんしゃ}は、{息|いき}ができないほど{混|こ}んでいました。",
+        "en": "This morning's train was so crowded I could barely breathe.",
+        "zhHant": "今天早上的電車擠到幾乎沒辦法呼吸。"
+      },
+      {
+        "ja": "試験の結果は、自分でも驚くほどよかったです。",
+        "furigana": "{試験|しけん}の{結果|けっか}は、{自分|じぶん}でも{驚|おどろ}くほどよかったです。",
+        "en": "My exam results were so good that even I was surprised.",
+        "zhHant": "考試結果好到連我自己都嚇一跳。"
+      },
+      {
+        "ja": "声が出なくなるほど、カラオケで歌ったんですか。",
+        "furigana": "{声|こえ}が{出|で}なくなるほど、カラオケで{歌|うた}ったんですか。",
+        "en": "Did you sing so much at karaoke that you lost your voice?",
+        "zhHant": "你在KTV唱到聲音都啞了嗎？"
+      }
+    ],
+    "similar": ["n3-g-058", "n4-g-088", "n3-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "映画がおもしろくて、おなかが（　）ほど笑いました。",
+        "furigana": "{映画|えいが}がおもしろくて、おなかが（　）ほど{笑|わら}いました。",
+        "options": ["{痛|いた}くて", "{痛|いた}くなる", "{痛|いた}く", "{痛|いた}ければ"],
+        "answer": 1,
+        "en": "The movie was so funny that I laughed until my stomach hurt.",
+        "zhHant": "電影太好笑了，我笑到肚子痛。"
+      },
+      {
+        "kind": "form",
+        "ja": "この辞書は、重くて持ち歩けない（　）です。",
+        "furigana": "この{辞書|じしょ}は、{重|おも}くて{持|も}ち{歩|ある}けない（　）です。",
+        "options": ["まで", "ばかり", "ほど", "しか"],
+        "answer": 2,
+        "en": "This dictionary is so heavy that I can't carry it around.",
+        "zhHant": "這本字典重到沒辦法隨身帶著走。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は{朝|あさ}から、",
+        "pieces": ["{何|なに}も", "{考|かんが}えられない", "ほど", "{忙|いそが}しかった"],
+        "suffix": "です。",
+        "en": "Since this morning I've been so busy I couldn't think about anything.",
+        "zhHant": "今天從早上開始就忙到什麼都沒辦法思考。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-058",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜くらい／〜ぐらい（程度）",
+    "formation": "V普通形／い形容詞／な形容詞な／N + くらい（ぐらい）",
+    "meaning": {
+      "en": "so … that; to the degree of; at least (a small thing)",
+      "zhHant": "到…的程度；至少…；…這點小事"
+    },
+    "explanation": {
+      "en": "Like ほど, くらい／ぐらい gives a picture of a degree: 目が覚めるくらい大きな地震 ('an earthquake big enough to wake me up'). It can also point to a minimum, something small or easy that should at least be done: 遅れるなら、電話くらいしてください ('If you're going to be late, at least call'). くらい and ぐらい are interchangeable, and the pattern is more conversational than ほど.",
+      "zhHant": "和「ほど」一樣，「くらい／ぐらい」可以用具體的情況說明程度：「目が覚めるくらい大きな地震」（大到把我震醒的地震）。也可以表示最低限度，也就是『至少這點小事應該做到』：「遅れるなら、電話くらいしてください」（要遲到的話，至少打個電話）。「くらい」和「ぐらい」可以互換，比「ほど」更口語。"
+    },
+    "notes": {
+      "en": "The 'at least' use is the one learners miss: 自分の部屋ぐらい自分で片付けなさい means 'tidy your own room yourself, at the very least', and ほど cannot replace it. English uses 'at least' or 'even' here and Chinese 至少 or 連…都, so the Japanese sentence has no separate word for that; くらい carries it. You already know ぐらい for approximate amounts (三十分ぐらい); here it describes a degree or a minimum instead.",
+      "zhHant": "『至少』的用法最容易被忽略：「自分の部屋ぐらい自分で片付けなさい」是『至少自己的房間要自己整理』，這個用法不能換成「ほど」。中文要用『至少』或『連…都』來表達，日文則只靠「くらい」。之前學過的「ぐらい」表示大約的數量（「三十分ぐらい」），這裡則是表示程度或最低限度。"
+    },
+    "keys": ["くらい", "ぐらい"],
+    "examples": [
+      {
+        "ja": "昨日の地震は、目が覚めるくらい大きかったです。",
+        "furigana": "{昨日|きのう}の{地震|じしん}は、{目|め}が{覚|さ}めるくらい{大|おお}きかったです。",
+        "en": "Yesterday's earthquake was big enough to wake me up.",
+        "zhHant": "昨天的地震大到把我震醒了。"
+      },
+      {
+        "ja": "遅れるなら、電話くらいしてください。",
+        "furigana": "{遅|おく}れるなら、{電話|でんわ}くらいしてください。",
+        "en": "If you're going to be late, at least give me a call.",
+        "zhHant": "要遲到的話，至少打個電話來。"
+      },
+      {
+        "ja": "疲れていて、ご飯を食べるのも面倒なくらいです。",
+        "furigana": "{疲|つか}れていて、ご{飯|はん}を{食|た}べるのも{面倒|めんどう}なくらいです。",
+        "en": "I'm so tired that even eating feels like too much trouble.",
+        "zhHant": "我累到連吃飯都嫌麻煩。"
+      },
+      {
+        "ja": "自分の部屋ぐらい、自分で片付けられないの？",
+        "furigana": "{自分|じぶん}の{部屋|へや}ぐらい、{自分|じぶん}で{片付|かたづ}けられないの？",
+        "en": "Can't you at least tidy your own room yourself?",
+        "zhHant": "至少自己的房間，不能自己整理嗎？"
+      }
+    ],
+    "similar": ["n3-g-057", "n5-g-080", "n3-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "忙しくても、メールの返事（　）すぐできるでしょう。",
+        "furigana": "{忙|いそが}しくても、メールの{返事|へんじ}（　）すぐできるでしょう。",
+        "options": ["ほど", "くらい", "しか", "ばかり"],
+        "answer": 1,
+        "en": "Even if you're busy, you can at least reply to an email right away, can't you?",
+        "zhHant": "就算再忙，至少回個郵件馬上就能做到吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "びっくりして、声も（　）くらいでした。",
+        "furigana": "びっくりして、{声|こえ}も（　）くらいでした。",
+        "options": ["{出|で}ない", "{出|で}なくて", "{出|で}なく", "{出|で}ず"],
+        "answer": 0,
+        "en": "I was so startled I couldn't even make a sound.",
+        "zhHant": "我嚇到連聲音都發不出來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{遅|おく}れるなら、",
+        "pieces": ["{連絡|れんらく}", "ぐらい", "して", "くれれば"],
+        "suffix": "よかったのに。",
+        "en": "If you were going to be late, you could at least have let me know.",
+        "zhHant": "要遲到的話，至少聯絡我一下就好了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-059",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜ほど〜はない",
+    "formation": "N + ほど + い形容詞／な形容詞な + N + はない（人なら「はいない」）；普通形 + ことほど + 〜ことはない",
+    "meaning": {
+      "en": "there is nothing as … as; nothing beats",
+      "zhHant": "沒有比…更…的了；…最…"
+    },
+    "explanation": {
+      "en": "A ほど〜Nはない says that nothing (or nobody) is as … as A, which makes A the best or the most: 母のカレーほどおいしいものはない ('Nothing tastes as good as my mother's curry'). For people use いない: 田中さんほど親切な人はいない. A clause with こと can be the standard too: 好きなことを仕事にできることほど幸せなことはない.",
+      "zhHant": "「AほどNはない」表示沒有任何東西（或人）比得上A，也就是A最…：「母のカレーほどおいしいものはない」（沒有比媽媽做的咖哩更好吃的東西了）。說人的時候用「いない」：「田中さんほど親切な人はいない」。也可以用加上「こと」的句子當比較的基準：「好きなことを仕事にできることほど幸せなことはない」。"
+    },
+    "notes": {
+      "en": "The ending is negative but the meaning is a strong positive, so don't read it as 'is not as …'. Compare N4 AはBほど〜ない: 東京は大阪ほど暑くない means Tokyo is less hot, while 東京ほど暑い町はない means Tokyo is the hottest. It states the speaker's strong personal feeling; for objective facts or data 一番 is more natural, and in casual speech くらい can replace ほど.",
+      "zhHant": "句尾是否定，意思卻是強烈的肯定，不要理解成『沒有那麼…』。和N4的「AはBほど〜ない」比較：「東京は大阪ほど暑くない」是東京比較不熱，「東京ほど暑い町はない」則是東京最熱。這個句型表達說話者強烈的個人感受；說客觀事實或數據時，用「一番」比較自然。輕鬆的口語裡也可以用「くらい」代替「ほど」。"
+    },
+    "keys": ["ほど"],
+    "examples": [
+      {
+        "ja": "母が作るカレーほどおいしいものはありません。",
+        "furigana": "{母|はは}が{作|つく}るカレーほどおいしいものはありません。",
+        "en": "Nothing tastes as good as the curry my mother makes.",
+        "zhHant": "沒有比媽媽做的咖哩更好吃的東西了。"
+      },
+      {
+        "ja": "田中さんほど親切な人はいないと思います。",
+        "furigana": "{田中|たなか}さんほど{親切|しんせつ}な{人|ひと}はいないと{思|おも}います。",
+        "en": "I don't think there's anyone as kind as Mr. Tanaka.",
+        "zhHant": "我覺得沒有人比田中先生更親切了。"
+      },
+      {
+        "ja": "今年の夏ほど暑い夏はなかったですね。",
+        "furigana": "{今年|ことし}の{夏|なつ}ほど{暑|あつ}い{夏|なつ}はなかったですね。",
+        "en": "There's never been a summer as hot as this one, has there?",
+        "zhHant": "從來沒有像今年這麼熱的夏天吧。"
+      },
+      {
+        "ja": "好きなことを仕事にできることほど、幸せなことはありません。",
+        "furigana": "{好|す}きなことを{仕事|しごと}にできることほど、{幸|しあわ}せなことはありません。",
+        "en": "There's nothing happier than being able to make a living from what you love.",
+        "zhHant": "沒有比能把喜歡的事當成工作更幸福的了。"
+      }
+    ],
+    "similar": ["n4-g-088", "n5-g-069", "n3-g-057"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "家族と一緒に過ごす時間（　）大切なものはありません。",
+        "furigana": "{家族|かぞく}と{一緒|いっしょ}に{過|す}ごす{時間|じかん}（　）{大切|たいせつ}なものはありません。",
+        "options": ["だけ", "しか", "ほど", "ばかり"],
+        "answer": 2,
+        "en": "Nothing is as precious as the time you spend with your family.",
+        "zhHant": "沒有比和家人一起度過的時間更珍貴的東西了。"
+      },
+      {
+        "kind": "form",
+        "ja": "スポーツのあとに飲む冷たい水ほどおいしいものは（　）。",
+        "furigana": "スポーツのあとに{飲|の}む{冷|つめ}たい{水|みず}ほどおいしいものは（　）。",
+        "options": ["あります", "ありました", "ありません", "あるでしょう"],
+        "answer": 2,
+        "en": "Nothing tastes as good as cold water after sports.",
+        "zhHant": "沒有比運動後喝的冰水更好喝的東西了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一日|いちにち}{働|はたら}いた{後|あと}の",
+        "pieces": ["お{風呂|ふろ}", "ほど", "{気持|きも}ちのいい", "もの"],
+        "suffix": "はありません。",
+        "en": "Nothing feels as good as a bath after a full day's work.",
+        "zhHant": "沒有比工作一整天後泡澡更舒服的事了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-060",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜さえ",
+    "formation": "N + さえ（「が」「を」は「さえ」に変わる。ほかの助詞は「にさえ」「でさえ」のように前に残す）",
+    "meaning": {
+      "en": "even (an extreme example)",
+      "zhHant": "連…都；甚至…"
+    },
+    "explanation": {
+      "en": "さえ picks out an extreme example and implies that everything else is true as well: 忙しくて、昼ご飯を食べる時間さえなかった ('I was so busy I didn't even have time for lunch'). It often comes with a negative or an expression of difficulty. が and を are replaced by さえ, other particles stay in front (親にさえ言っていない), and でさえ often marks a person: 先生でさえわからない.",
+      "zhHant": "「さえ」舉出一個極端的例子，暗示其他的當然也是如此：「忙しくて、昼ご飯を食べる時間さえなかった」（忙到連吃午餐的時間都沒有）。常和否定或表示困難的說法一起用。「が」「を」要換成「さえ」，其他助詞則留在前面（「親にさえ言っていない」）；說人時常用「でさえ」：「先生でさえわからない」。"
+    },
+    "notes": {
+      "en": "Chinese 連…都 needs two words, but Japanese needs only さえ after the noun: 名前さえ知らない ('I don't even know the name'). Compared with も (名前も知らない) or でも, さえ is stronger and a little more formal; to add an extreme on top of something, まで is common in speech (雨だけでなく、風まで強くなった). Don't confuse it with さえ〜ば ('if only, as long as') from lesson 3.",
+      "zhHant": "中文說『連…都…』，日文只要在名詞後面加「さえ」就好：「名前さえ知らない」（連名字都不知道）。和「も」（「名前も知らない」）或「でも」相比，「さえ」語氣更強，也稍微正式；口語中要表示『連…也加上來了』，常用「まで」（「雨だけでなく、風まで強くなった」）。不要和第3課的「さえ〜ば」（只要…就…）混淆。"
+    },
+    "keys": ["でさえ", "にさえ", "さえ"],
+    "examples": [
+      {
+        "ja": "忙しくて、昼ご飯を食べる時間さえありませんでした。",
+        "furigana": "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}さえありませんでした。",
+        "en": "I was so busy I didn't even have time to eat lunch.",
+        "zhHant": "忙到連吃午餐的時間都沒有。"
+      },
+      {
+        "ja": "この問題は難しすぎて、先生でさえすぐには答えられませんでした。",
+        "furigana": "この{問題|もんだい}は{難|むずか}しすぎて、{先生|せんせい}でさえすぐには{答|こた}えられませんでした。",
+        "en": "This question was so hard that even the teacher couldn't answer it right away.",
+        "zhHant": "這個問題太難了，連老師都沒辦法馬上回答。"
+      },
+      {
+        "ja": "彼は親にさえ相談しないで、会社を辞めてしまったそうです。",
+        "furigana": "{彼|かれ}は{親|おや}にさえ{相談|そうだん}しないで、{会社|かいしゃ}を{辞|や}めてしまったそうです。",
+        "en": "I hear he quit his job without even talking it over with his parents.",
+        "zhHant": "聽說他連父母都沒商量，就把工作辭了。"
+      },
+      {
+        "ja": "こんな簡単な漢字さえ読めないの？",
+        "furigana": "こんな{簡単|かんたん}な{漢字|かんじ}さえ{読|よ}めないの？",
+        "en": "You can't even read a kanji this simple?",
+        "zhHant": "連這麼簡單的漢字都不會唸嗎？"
+      }
+    ],
+    "similar": ["n3-g-018", "n3-g-061", "n3-g-058"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "風邪がひどくて、水（　）飲めませんでした。",
+        "furigana": "{風邪|かぜ}がひどくて、{水|みず}（　）{飲|の}めませんでした。",
+        "options": ["こそ", "ほど", "さえ", "ばかり"],
+        "answer": 2,
+        "en": "My cold was so bad that I couldn't even drink water.",
+        "zhHant": "感冒很嚴重，連水都喝不下。"
+      },
+      {
+        "kind": "particle",
+        "ja": "このことは、家族（　）話していません。",
+        "furigana": "このことは、{家族|かぞく}（　）{話|はな}していません。",
+        "options": ["さえに", "にさえ", "さえを", "をさえ"],
+        "answer": 1,
+        "en": "I haven't told anyone about this, not even my family.",
+        "zhHant": "這件事我連家人都沒說。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{入社|にゅうしゃ}したばかりの{頃|ころ}は、",
+        "pieces": ["{電話|でんわ}の", "{取|と}り{方|かた}", "さえ", "わかり"],
+        "suffix": "ませんでした。",
+        "en": "When I had just joined the company, I didn't even know how to answer the phone.",
+        "zhHant": "剛進公司的時候，我連怎麼接電話都不知道。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-061",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜こそ",
+    "formation": "N + こそ（「は」「が」「を」は「こそ」に変わる）",
+    "meaning": {
+      "en": "precisely; this (one) for sure; it is … that",
+      "zhHant": "正是…；…才是；這次一定…"
+    },
+    "explanation": {
+      "en": "こそ strongly highlights one item as the one that really matters and sets it apart from all others: 今年こそ合格したい ('This year, for sure, I want to pass'). It replaces は, が and を. It appears in set phrases such as こちらこそ ('it's I who should …'), 今度こそ and 今年こそ, and in からこそ ('precisely because'), which you met in lesson 4.",
+      "zhHant": "「こそ」強烈強調某一項才是真正重要的，把它和其他的區分開來：「今年こそ合格したい」（今年一定要考上）。「こそ」取代「は」「が」「を」。常見於「こちらこそ」（我才要…）、「今度こそ」「今年こそ」等固定說法，以及第4課學過的「からこそ」（正因為…）。"
+    },
+    "notes": {
+      "en": "こそ is positive, determined emphasis, not 'even': for 'not even', use さえ (名前さえ知らない 'I don't even know the name'), a meaning こそ cannot give. Reply こちらこそ when someone thanks you or apologises, to say the feeling is mutual. It is strong, so using it in every sentence sounds dramatic; it suits speeches, resolutions and polite set phrases.",
+      "zhHant": "「こそ」是正面、帶有決心的強調，不是『連…都』：要說『連…都不』，要用「さえ」（「名前さえ知らない」：連名字都不知道），「こそ」沒有這個意思。別人向你道謝或道歉時，可以回答「こちらこそ」，表示彼此彼此。它的語氣很強，每句都用會顯得誇張，適合用在演講、立下決心和禮貌的固定說法。"
+    },
+    "keys": ["こそ"],
+    "examples": [
+      {
+        "ja": "「いつもありがとうございます。」「いいえ、こちらこそお世話になっています。」",
+        "furigana": "「いつもありがとうございます。」「いいえ、こちらこそお{世話|せわ}になっています。」",
+        "en": "\"Thank you as always.\" \"Not at all. I'm the one who should be thanking you.\"",
+        "zhHant": "「一直以來謝謝您。」「哪裡，我才是受您照顧了。」"
+      },
+      {
+        "ja": "去年は失敗したので、今年こそ試験に合格したいです。",
+        "furigana": "{去年|きょねん}は{失敗|しっぱい}したので、{今年|ことし}こそ{試験|しけん}に{合格|ごうかく}したいです。",
+        "en": "I failed last year, so this year I'm determined to pass the exam.",
+        "zhHant": "去年沒考上，所以今年一定要考上。"
+      },
+      {
+        "ja": "毎日少しずつ続けることこそ、一番大切だと思います。",
+        "furigana": "{毎日|まいにち}{少|すこ}しずつ{続|つづ}けることこそ、{一番|いちばん}{大切|たいせつ}だと{思|おも}います。",
+        "en": "I think keeping at it a little every day is exactly what matters most.",
+        "zhHant": "我認為每天持續一點一點地做，才是最重要的。"
+      },
+      {
+        "ja": "今度こそ、本当にたばこをやめるんですか。",
+        "furigana": "{今度|こんど}こそ、{本当|ほんとう}にたばこをやめるんですか。",
+        "en": "Are you really going to quit smoking this time?",
+        "zhHant": "這次你真的要戒菸嗎？"
+      }
+    ],
+    "similar": ["n3-g-026", "n3-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "前回は負けてしまったので、今度（　）絶対に勝ちたいです。",
+        "furigana": "{前回|ぜんかい}は{負|ま}けてしまったので、{今度|こんど}（　）{絶対|ぜったい}に{勝|か}ちたいです。",
+        "options": ["さえ", "こそ", "ほど", "なんか"],
+        "answer": 1,
+        "en": "I lost last time, so this time I absolutely want to win.",
+        "zhHant": "上次輸了，所以這次一定要贏。"
+      },
+      {
+        "kind": "form",
+        "ja": "「どうぞよろしくお願いします。」「こちら（　）、よろしくお願いします。」",
+        "furigana": "「どうぞよろしくお{願|ねが}いします。」「こちら（　）、よろしくお{願|ねが}いします。」",
+        "options": ["さえ", "ほど", "なんか", "こそ"],
+        "answer": 3,
+        "en": "\"I look forward to working with you.\" \"Likewise, I look forward to working with you.\"",
+        "zhHant": "「請多多指教。」「我才要請你多多指教。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今度|こんど}",
+        "pieces": ["こそ", "{本当|ほんとう}の", "{気持|きも}ちを", "{伝|つた}え"],
+        "suffix": "たいです。",
+        "en": "This time, for sure, I want to say how I really feel.",
+        "zhHant": "這次我一定要說出真正的心意。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-062",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜ばかりでなく／〜だけでなく",
+    "formation": "N／普通形（な形容詞は「な」）+ ばかりでなく／だけでなく（、〜も）",
+    "meaning": {
+      "en": "not only … but also",
+      "zhHant": "不只…也…；不僅…而且…"
+    },
+    "explanation": {
+      "en": "A だけでなく B も says that B is true as well as A: この店は安いだけでなく、料理もおいしい. The second half usually contains も (or まで, さえ). ばかりでなく means the same but is more formal and written, and in conversation people say だけじゃなく(て).",
+      "zhHant": "「AだけでなくBも」表示不只A，B也是如此：「この店は安いだけでなく、料理もおいしい」。後半句通常有「も」（或「まで」「さえ」）。「ばかりでなく」意思相同，但比較正式、偏書面；口語則說「だけじゃなく（て）」。"
+    },
+    "notes": {
+      "en": "Mind the form in front: nouns attach directly (英語だけでなく, ✗ 英語のだけでなく), and な-adjectives keep な (便利なだけでなく). Compared with はもちろん, which marks A as the obvious case, and に加えて, which simply adds in a formal style, だけでなく is the most neutral. Chinese 不只…也… matches it closely, so just remember to put も on the second item.",
+      "zhHant": "注意前面的形式：名詞直接接（「英語だけでなく」，不說「英語のだけでなく」），「な」形容詞要保留「な」（「便利なだけでなく」）。和「はもちろん」（A是理所當然的）以及「に加えて」（正式地追加）相比，「だけでなく」語氣最中性。中文的『不只…也…』和它很接近，記得在後面的項目加上「も」。"
+    },
+    "keys": ["ばかりでなく", "だけでなく", "だけじゃなく"],
+    "examples": [
+      {
+        "ja": "この店は値段が安いだけでなく、料理もおいしいです。",
+        "furigana": "この{店|みせ}は{値段|ねだん}が{安|やす}いだけでなく、{料理|りょうり}もおいしいです。",
+        "en": "This restaurant isn't just cheap; the food is good too.",
+        "zhHant": "這家店不只價格便宜，菜也很好吃。"
+      },
+      {
+        "ja": "最近は、若い人ばかりでなく、お年寄りもスマートフォンをよく使っています。",
+        "furigana": "{最近|さいきん}は、{若|わか}い{人|ひと}ばかりでなく、お{年寄|としよ}りもスマートフォンをよく{使|つか}っています。",
+        "en": "These days, not only young people but older people too use smartphones a lot.",
+        "zhHant": "最近不只年輕人，連老人家也常用智慧型手機。"
+      },
+      {
+        "ja": "彼女は歌が上手なだけでなく、ピアノも弾けます。",
+        "furigana": "{彼女|かのじょ}は{歌|うた}が{上手|じょうず}なだけでなく、ピアノも{弾|ひ}けます。",
+        "en": "She not only sings well but can play the piano too.",
+        "zhHant": "她不只歌唱得好，還會彈鋼琴。"
+      },
+      {
+        "ja": "このアプリは、日本語だけでなく英語でも使えますか。",
+        "furigana": "このアプリは、{日本語|にほんご}だけでなく{英語|えいご}でも{使|つか}えますか。",
+        "en": "Can this app be used in English as well as Japanese?",
+        "zhHant": "這個應用程式除了日文，也能用英文嗎？"
+      }
+    ],
+    "similar": ["n3-g-049", "n3-g-048", "n5-g-072", "n4-g-087"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この部屋は広い（　）、駅からも近いです。",
+        "furigana": "この{部屋|へや}は{広|ひろ}い（　）、{駅|えき}からも{近|ちか}いです。",
+        "options": ["として", "について", "だけでなく", "にとって"],
+        "answer": 2,
+        "en": "This room is not only spacious but also close to the station.",
+        "zhHant": "這個房間不只寬敞，離車站也很近。"
+      },
+      {
+        "kind": "form",
+        "ja": "田中さんは英語が上手（　）だけでなく、中国語も話せます。",
+        "furigana": "{田中|たなか}さんは{英語|えいご}が{上手|じょうず}（　）だけでなく、{中国語|ちゅうごくご}も{話|はな}せます。",
+        "options": ["の", "な", "だ", "で"],
+        "answer": 1,
+        "en": "Ms. Tanaka is not only good at English but can speak Chinese too.",
+        "zhHant": "田中小姐不只英文好，也會說中文。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "このお{寺|てら}は、{日本人|にほんじん}",
+        "pieces": ["ばかり", "でなく", "{外国|がいこく}からの", "{観光客|かんこうきゃく}"],
+        "suffix": "にも{人気|にんき}があります。",
+        "en": "This temple is popular not only with Japanese people but also with tourists from abroad.",
+        "zhHant": "這座寺廟不只受日本人歡迎，也很受外國觀光客喜愛。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-063",
+    "level": "N3",
+    "lesson": 9,
+    "pattern": "〜しかない",
+    "formation": "V辞書形 + しかない（しかありません）",
+    "meaning": {
+      "en": "have no choice but to; the only thing to do is",
+      "zhHant": "只好…；只能…"
+    },
+    "explanation": {
+      "en": "Dictionary form + しかない says that there is no other option left: 終電に乗り遅れたので、タクシーで帰るしかない ('I missed the last train, so I'll have to take a taxi home'). Depending on the situation it sounds resigned or determined. The polite form is しかありません, and the past is しかなかった.",
+      "zhHant": "「動詞辭書形＋しかない」表示已經沒有其他選擇：「終電に乗り遅れたので、タクシーで帰るしかない」（沒趕上末班車，只好搭計程車回家）。依情況不同，可以帶有無奈或下定決心的語氣。禮貌形是「しかありません」，過去式是「しかなかった」。"
+    },
+    "notes": {
+      "en": "Use the dictionary form, not the ない-form: ✗ 待たないしかない → 待つしかない. Compare N4 しか〜ない: 千円しかない ('I only have 1,000 yen') puts しか after an amount, while here しかない follows a verb and means 'nothing to do but …'. Unlike なければならない, which comes from a rule or duty, しかない is used because the other options have run out; Chinese 只好 is a close match.",
+      "zhHant": "要用辭書形，不能用「ない」形：不說「待たないしかない」，要說「待つしかない」。和N4的「しか〜ない」比較：「千円しかない」（只有一千日圓）的「しか」接在數量後面；這裡的「しかない」接在動詞後面，表示『除了這麼做沒有別的辦法』。「なければならない」是因為規定或義務而必須做，「しかない」則是因為其他選擇都沒了；中文的『只好』和它很接近。"
+    },
+    "keys": ["しかない", "しかなかった", "しかありません"],
+    "examples": [
+      {
+        "ja": "終電に乗り遅れたので、タクシーで帰るしかありません。",
+        "furigana": "{終電|しゅうでん}に{乗|の}り{遅|おく}れたので、タクシーで{帰|かえ}るしかありません。",
+        "en": "I missed the last train, so I have no choice but to take a taxi home.",
+        "zhHant": "沒趕上末班電車，只好搭計程車回家。"
+      },
+      {
+        "ja": "誰も手伝ってくれないなら、一人でやるしかないですね。",
+        "furigana": "{誰|だれ}も{手伝|てつだ}ってくれないなら、{一人|ひとり}でやるしかないですね。",
+        "en": "If nobody's going to help, I'll just have to do it by myself.",
+        "zhHant": "如果沒有人要幫忙，那只好自己一個人做了。"
+      },
+      {
+        "ja": "パソコンが壊れてしまったので、新しいのを買うしかなかったんです。",
+        "furigana": "パソコンが{壊|こわ}れてしまったので、{新|あたら}しいのを{買|か}うしかなかったんです。",
+        "en": "My computer broke, so I had no choice but to buy a new one.",
+        "zhHant": "電腦壞了，所以只好買一台新的。"
+      },
+      {
+        "ja": "ほかに方法はないんですか。本当にあきらめるしかないんですか。",
+        "furigana": "ほかに{方法|ほうほう}はないんですか。{本当|ほんとう}にあきらめるしかないんですか。",
+        "en": "Isn't there any other way? Do we really have to give up?",
+        "zhHant": "沒有其他辦法了嗎？真的只能放棄了嗎？"
+      }
+    ],
+    "similar": ["n4-g-086", "n5-g-046"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風で電車が止まってしまったので、今日は家で（　）しかありません。",
+        "furigana": "{台風|たいふう}で{電車|でんしゃ}が{止|と}まってしまったので、{今日|きょう}は{家|いえ}で（　）しかありません。",
+        "options": ["{待|ま}って", "{待|ま}つ", "{待|ま}た", "{待|ま}ち"],
+        "answer": 1,
+        "en": "The trains have stopped because of the typhoon, so all I can do today is wait at home.",
+        "zhHant": "因為颱風電車停駛了，今天只好在家等。"
+      },
+      {
+        "kind": "form",
+        "ja": "お金が足りないので、今年の旅行は（　）しかない。",
+        "furigana": "お{金|かね}が{足|た}りないので、{今年|ことし}の{旅行|りょこう}は（　）しかない。",
+        "options": ["あきらめない", "あきらめた", "あきらめて", "あきらめる"],
+        "answer": 3,
+        "en": "I don't have enough money, so I'll have to give up on this year's trip.",
+        "zhHant": "錢不夠，今年的旅行只好放棄了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}までに{終|お}わらせるには、{今夜|こんや}",
+        "pieces": ["{寝|ね}ないで", "やる", "しか", "ない"],
+        "suffix": "ですね。",
+        "en": "To finish it by tomorrow, I'll have to stay up all night and do it.",
+        "zhHant": "要在明天之前完成，今晚只能不睡覺拼了。"
+      }
+    ]
+  }
+]

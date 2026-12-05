@@ -1,0 +1,194 @@
+[
+  {
+    "id": "n3-ls-028",
+    "format": "quick",
+    "title": { "en": "If only I'd left earlier", "zhHant": "早點出門就好了" },
+    "script": [{ "speaker": "F", "ja": "あーあ、もう{少|すこ}し{早|はや}く{家|いえ}を{出|で}ればよかった。" }],
+    "options": ["うん、{早|はや}く{出|で}られてよかったね。", "しかたないよ。{次|つぎ}から{気|き}をつければいいよ。", "そうだね。{何時|なんじ}に{出|で}ればいい？"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: Oh no, I should have left home a little earlier.\n1. Yeah, good thing you could leave early.\n2. It can't be helped. Just be careful from next time.\n3. Right. What time should we leave?",
+      "zhHant": "女：唉，要是早一點出門就好了。\n1. 嗯，還好妳能早點出門。\n2. 沒辦法啦。下次開始注意就好了。\n3. 對啊。那幾點出門比較好？"
+    },
+    "explain": {
+      "en": "〜ばよかった expresses regret about the past: she did not leave early enough and now wishes she had. So you comfort her: しかたないよ (it can't be helped). Option 1 understands the opposite, that she did leave early, and option 3 treats the line as a plan for later, but the chance to leave earlier is already gone.",
+      "zhHant": "「〜ばよかった」表示對過去的後悔：她沒有早點出門，現在覺得要是早點出門就好了。所以要安慰她：「しかたないよ」（沒辦法啦）。選項1理解成她有早點出門，意思正好相反；選項3把這句話當成之後的計畫，但已經來不及早點出門了。"
+    }
+  },
+  {
+    "id": "n3-ls-029",
+    "format": "quick",
+    "title": { "en": "Sorry to ask", "zhHant": "不好意思，麻煩你" },
+    "script": [{ "speaker": "M", "ja": "{悪|わる}いけど、この{荷物|にもつ}、{二階|にかい}まで{運|はこ}んでもらえる？" }],
+    "options": ["はい、いいですよ。これ{全部|ぜんぶ}ですか。", "はい、{運|はこ}んでもらえますよ。", "いえ、{悪|わる}くないですよ。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: Sorry to ask, but could you carry these things up to the second floor?\n1. Sure, no problem. Is this all of it?\n2. Yes, you can get someone to carry them.\n3. No, it's not bad.",
+      "zhHant": "男：不好意思，可以幫我把這些東西搬到二樓嗎？\n1. 好啊，沒問題。是全部這些嗎？\n2. 可以，你可以請人搬喔。\n3. 不會，並不壞喔。"
+    },
+    "explain": {
+      "en": "{悪|わる}いけど is a set phrase meaning 'sorry to ask, but…', and 〜てもらえる？ asks you to do something for him. So you agree and ask a natural follow-up question. Option 3 answers {悪|わる}い as if it meant 'bad', and option 2 repeats もらえる, which would mean that he is the one who can get someone to carry them.",
+      "zhHant": "「{悪|わる}いけど」是固定說法，意思是『不好意思，麻煩你…』；「〜てもらえる？」是請你幫他做事。所以答應並自然地追問一句就對了。選項3把「{悪|わる}い」當成『壞、不好』來回答；選項2重複了「もらえる」，變成是他可以請別人搬，而不是你答應幫忙。"
+    }
+  },
+  {
+    "id": "n3-ls-030",
+    "format": "quick",
+    "title": { "en": "No need to rush", "zhHant": "不用急" },
+    "script": [{ "speaker": "M", "ja": "そんなに{急|いそ}ぐことはないよ。{映画|えいが}は{七時|しちじ}からだから。" }],
+    "options": ["うん、{急|いそ}いだことはないよ。", "えっ、もう{始|はじ}まっちゃったの？", "そう？じゃ、ゆっくり{行|い}こうか。"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: There's no need to hurry like that. The film starts at seven.\n1. Yeah, I've never hurried.\n2. What? Has it already started?\n3. Really? Then let's take our time getting there.",
+      "zhHant": "男：不用那麼急啦，電影七點才開始。\n1. 嗯，我從來沒急過。\n2. 咦，已經開始了嗎？\n3. 是嗎？那我們慢慢走吧。"
+    },
+    "explain": {
+      "en": "〜ことはない means 'there's no need to': there is plenty of time, so you can relax: ゆっくり{行|い}こうか. Option 1 confuses it with 〜たことはない (have never done), and option 2 takes it the wrong way, as if they were already late.",
+      "zhHant": "「〜ことはない」意思是『不必…』：時間還很充裕，所以回答「ゆっくり{行|い}こうか」（慢慢走吧）。選項1把它和「〜たことはない」（從來沒有…過）搞混了；選項2理解錯了，好像已經遲到了。"
+    }
+  },
+  {
+    "id": "n3-ls-031",
+    "format": "quick",
+    "title": { "en": "Early today?", "zhHant": "今天真早？" },
+    "script": [{ "speaker": "F", "ja": "{今日|きょう}はずいぶん{早|はや}いね。もう{十時|じゅうじ}だけど。" }],
+    "options": ["うん、{今日|きょう}は{早起|はやお}きしたんだ。", "ごめん、{寝坊|ねぼう}しちゃって。", "そう？じゃ、もう{少|すこ}しゆっくりしようかな。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: You're very early today. It's already ten, though.\n1. Yeah, I got up early today.\n2. Sorry, I overslept.\n3. Really? Then maybe I'll take it easy a bit longer.",
+      "zhHant": "女：你今天還真早啊。都已經十點了。\n1. 嗯，我今天很早起。\n2. 對不起，我睡過頭了。\n3. 是嗎？那我再悠閒一下好了。"
+    },
+    "explain": {
+      "en": "This is sarcasm: もう{十時|じゅうじ}だけど (it's already ten) shows that she really means 'you're very late'. So the right reply is an apology. Options 1 and 3 take ずいぶん{早|はや}いね at face value, as if you had really come early.",
+      "zhHant": "這是反話：從「もう{十時|じゅうじ}だけど」（都已經十點了）可以知道，她真正的意思是『你也太晚了』。所以要道歉。選項1和3都把「ずいぶん{早|はや}いね」當真，以為自己真的來得很早。"
+    }
+  },
+  {
+    "id": "n3-ls-032",
+    "format": "quick",
+    "title": { "en": "What time was it again?", "zhHant": "是幾點來著？" },
+    "script": [{ "speaker": "M", "ja": "あれ、{今日|きょう}の{会議|かいぎ}って{何時|なんじ}からだっけ？" }],
+    "options": ["{二時|にじ}からだったと{思|おも}うよ。", "{一時間|いちじかん}ぐらいかかったよ。", "{大|おお}きいほうの{会議室|かいぎしつ}でやるんだって。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: Huh, what time does today's meeting start again?\n1. I think it was from two.\n2. It took about an hour.\n3. I heard it's in the big meeting room.",
+      "zhHant": "男：咦，今天的會議是幾點開始來著？\n1. 我記得是兩點開始喔。\n2. 大概花了一個小時喔。\n3. 聽說是在大的那間會議室開。"
+    },
+    "explain": {
+      "en": "〜っけ is used to check something you have forgotten: he is asking what time the meeting starts. Option 2 says how long a meeting took, in the past, and option 3 says where it is held, not when.",
+      "zhHant": "「〜っけ」用來確認自己忘記的事：他在問會議幾點開始。選項2說的是開了多久，而且是過去的事；選項3回答的是地點，不是時間。"
+    }
+  },
+  {
+    "id": "n3-ls-033",
+    "format": "quick",
+    "title": { "en": "A small gift", "zhHant": "一點小心意" },
+    "script": [{ "speaker": "F", "ja": "これ、つまらないものですが、どうぞ。" }],
+    "options": ["いえいえ、つまらないものですが。", "そうですか。じゃ、けっこうです。", "ありがとうございます。{遠慮|えんりょ}なくいただきます。"],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: This is nothing special (literally 'a boring thing'), but please take it.\n1. Oh no, it's nothing special.\n2. I see. Then no, thank you.\n3. Thank you. I'll gladly accept it.",
+      "zhHant": "女：這是一點小東西，不成敬意，請收下。\n1. 哪裡哪裡，這只是一點小東西。\n2. 這樣啊。那我就不用了。\n3. 謝謝您，那我就不客氣收下了。"
+    },
+    "explain": {
+      "en": "つまらないものですが is a humble set phrase used when giving a present; it does not really mean the present is boring. You simply thank the person and accept it. Option 2 takes the phrase literally and turns the present down, and option 1 repeats the giver's line, which only the person giving the present says.",
+      "zhHant": "「つまらないものですが」是送禮時謙虛的固定說法，並不是真的說禮物很無聊。只要道謝收下就好。選項2把這句話當真，拒絕了禮物；選項1重複送禮者的話，這句只有送禮的人才會說。"
+    }
+  },
+  {
+    "id": "n3-ls-034",
+    "format": "quick",
+    "title": { "en": "Your order has arrived", "zhHant": "訂的書到了" },
+    "script": [{ "speaker": "F", "ja": "ご{注文|ちゅうもん}の{本|ほん}が{届|とど}きましたので、ご{都合|つごう}のいいときにお{越|こ}しください。" }],
+    "options": ["わかりました。{明日|あした}の{午後|ごご}、{取|と}りに{伺|うかが}います。", "わかりました。{明日|あした}の{午後|ごご}、{届|とど}けてください。", "わかりました。では、{明日|あした}の{午後|ごご}お{越|こ}しください。"],
+    "answer": 0,
+    "translation": {
+      "en": "Woman: The book you ordered has arrived, so please come by whenever it's convenient for you.\n1. All right. I'll come and pick it up tomorrow afternoon.\n2. All right. Please deliver it tomorrow afternoon.\n3. All right. Then please come tomorrow afternoon.",
+      "zhHant": "女：您訂購的書已經到了，請在您方便的時候過來一趟。\n1. 好的，我明天下午過去拿。\n2. 好的，請明天下午送過來。\n3. 好的，那請您明天下午過來。"
+    },
+    "explain": {
+      "en": "お{越|こ}しください is an honorific way of saying 'please come'. The shop is asking you to come to the store, so you say when you will go: {取|と}りに{伺|うかが}います ({伺|うかが}う is the humble verb for going to someone's place). Option 2 asks the shop to deliver the book, which they did not offer, and option 3 repeats お{越|こ}しください, as if you were the shop.",
+      "zhHant": "「お{越|こ}しください」是『請來』的尊敬說法。店家是請你到店裡，所以要回答什麼時候過去：「{取|と}りに{伺|うかが}います」（「{伺|うかが}う」是『去拜訪』的謙讓語）。選項2是請店家送書過來，但對方並沒有這樣說；選項3重複「お{越|こ}しください」，好像自己是店家一樣。"
+    }
+  },
+  {
+    "id": "n3-ls-035",
+    "format": "quick",
+    "title": { "en": "Not as good as expected", "zhHant": "不如預期" },
+    "script": [{ "speaker": "M", "ja": "あの{店|みせ}のラーメン、{思|おも}ってたほどじゃなかったね。" }],
+    "options": ["えっ、まだ{食|た}べてないの？", "うん、ちょっと{期待|きたい}しすぎたかな。", "うん、{思|おも}ってたよりずっとおいしかったね。"],
+    "answer": 1,
+    "translation": {
+      "en": "Man: That shop's ramen wasn't as good as I'd expected, was it?\n1. What? You haven't had it yet?\n2. Yeah, maybe we expected too much.\n3. Yeah, it was much better than I'd thought.",
+      "zhHant": "男：那家店的拉麵，沒有想像中那麼好吃耶。\n1. 咦，你還沒吃過喔？\n2. 嗯，可能我們期待太高了吧。\n3. 嗯，比想像中好吃多了。"
+    },
+    "explain": {
+      "en": "〜ほどじゃなかった means 'was not as … as': the ramen was not as good as he had expected. So you agree that you expected too much. Option 3 means the opposite (〜よりずっとおいしかった), and option 1 misses that he has already eaten there (なかった is past).",
+      "zhHant": "「〜ほどじゃなかった」意思是『沒有…那麼…』：拉麵沒有原本想的那麼好吃。所以回答「{期待|きたい}しすぎたかな」（可能期待太高了），表示同意。選項3的「〜よりずっとおいしかった」意思正好相反；選項1沒聽出他已經吃過了（「なかった」是過去式）。"
+    }
+  },
+  {
+    "id": "n3-ls-036",
+    "format": "quick",
+    "title": { "en": "Someone's seat", "zhHant": "別人的座位" },
+    "script": [{ "speaker": "F", "ja": "あの、すみません。そこ、わたしの{席|せき}だと{思|おも}うんですが。" }],
+    "options": ["はい、わたしもそう{思|おも}います。", "ええ、いい{席|せき}ですよね。", "あっ、すみません。{間違|まちが}えました。"],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: Um, excuse me. I think that's my seat...\n1. Yes, I think so too.\n2. Yes, it's a nice seat, isn't it?\n3. Oh, I'm sorry. I made a mistake.",
+      "zhHant": "女：那個，不好意思。那裡好像是我的位子……\n1. 是的，我也這麼覺得。\n2. 對啊，這個位子很不錯吧。\n3. 啊，對不起，我弄錯了。"
+    },
+    "explain": {
+      "en": "Ending with 〜と{思|おも}うんですが is a soft, indirect way of asking you to move: she is politely telling you that you are sitting in her seat. So you apologize. Option 1 just agrees with her as if she were giving an opinion, and option 2 treats the line as small talk; neither gives her the seat back.",
+      "zhHant": "用「〜と{思|おも}うんですが」結尾，是委婉地請對方讓開：她客氣地告訴你，你坐了她的位子。所以要道歉。選項1把它當成意見，只是附和；選項2當成閒聊。兩個都沒有把位子還給她。"
+    }
+  },
+  {
+    "id": "n3-ls-037",
+    "format": "quick",
+    "title": { "en": "Caught in the rain", "zhHant": "淋到雨" },
+    "script": [{ "speaker": "M", "ja": "だから、{傘|かさ}を{持|も}っていけばよかったのに。" }],
+    "options": ["うん、{朝|あさ}は{晴|は}れてたから、{大丈夫|だいじょうぶ}だと{思|おも}ったんだ。", "うん、{持|も}っていってよかったよ。", "じゃ、わたしの{傘|かさ}を{貸|か}してあげるよ。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: See, you should have taken an umbrella.\n1. Yeah, it was sunny in the morning, so I thought I'd be fine.\n2. Yeah, I'm glad I took it.\n3. Then I'll lend you my umbrella.",
+      "zhHant": "男：我就說嘛，帶傘出門就好了啊。\n1. 嗯，早上是晴天，我以為不會有事。\n2. 嗯，還好我有帶。\n3. 那我借你我的傘吧。"
+    },
+    "explain": {
+      "en": "〜ばよかったのに is said about someone else's past action, with a little blame: you did not take an umbrella and got wet. A natural reply explains why you didn't: the morning was sunny. Option 2 understands the opposite, that you did take one, and option 3 offers him an umbrella, which is something he might say, not the person who got wet.",
+      "zhHant": "「〜ばよかったのに」是針對別人過去的行為，帶點責備的語氣：你沒帶傘，結果淋濕了。自然的回答是說明沒帶的原因：早上是晴天。選項2理解成有帶傘，意思相反；選項3要借傘給對方，這應該是男人會說的話，不是淋濕的人說的。"
+    }
+  },
+  {
+    "id": "n3-ls-038",
+    "format": "quick",
+    "title": { "en": "Back at work", "zhHant": "回來上班" },
+    "script": [{ "speaker": "F", "ja": "{先週|せんしゅう}は{急|きゅう}に{休|やす}んでしまって、ご{迷惑|めいわく}をおかけしました。" }],
+    "options": ["いえいえ、こちらこそ、ご{迷惑|めいわく}をおかけしました。", "いえいえ。もう{体|からだ}は{大丈夫|だいじょうぶ}なんですか。", "はい、ゆっくり{休|やす}んできてくださいね。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: I'm sorry for the trouble I caused by suddenly taking time off last week.\n1. Not at all. I'm the one who caused you trouble.\n2. Not at all. Are you feeling all right now?\n3. Sure, go and have a good rest.",
+      "zhHant": "女：上禮拜突然請假，給大家添麻煩了。\n1. 哪裡哪裡，我才給妳添麻煩了。\n2. 哪裡哪裡，身體已經沒事了嗎？\n3. 好，好好去休息吧。"
+    },
+    "explain": {
+      "en": "She is back after being away and apologizes with ご{迷惑|めいわく}をおかけしました. A kind reply says it was no trouble and asks how she is. Option 1 copies her apology with こちらこそ, but you did nothing that caused trouble, and option 3 is said to someone who is about to take time off, while her time off is already over ({休|やす}んでしまって is about last week).",
+      "zhHant": "她請假回來，用「ご{迷惑|めいわく}をおかけしました」道歉。體貼的回答是表示沒關係，並關心她的身體。選項1用「こちらこそ」跟著道歉，但你並沒有給她添麻煩；選項3是對即將請假的人說的話，但她的假已經結束了（「{休|やす}んでしまって」說的是上禮拜的事）。"
+    }
+  },
+  {
+    "id": "n3-ls-039",
+    "format": "quick",
+    "title": { "en": "Not that I don't want to", "zhHant": "不是不想去" },
+    "script": [{ "speaker": "M", "ja": "{行|い}きたくないわけじゃないんだけど、その{日|ひ}はバイトがあって。" }],
+    "options": ["そんなに{行|い}きたくないなら、{無理|むり}しなくていいよ。", "えっ、{行|い}きたいの？じゃ、{一緒|いっしょ}に{行|い}こうよ。", "そっか、{残念|ざんねん}。じゃ、また{今度|こんど}ね。"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: It's not that I don't want to go, but I've got my part-time job that day.\n1. If you don't want to go that much, you don't have to force yourself.\n2. What, you want to go? Then let's go together!\n3. I see, that's a shame. Next time, then.",
+      "zhHant": "男：我不是不想去，只是那天要打工。\n1. 既然你那麼不想去，就不用勉強啦。\n2. 咦，你想去喔？那我們一起去嘛！\n3. 這樣啊，好可惜。那下次吧。"
+    },
+    "explain": {
+      "en": "〜わけじゃない means 'it's not that…': he would like to go, but he can't because of his part-time job. So you accept that and suggest another time. Option 1 hears only {行|い}きたくない and thinks he doesn't want to go, and option 2 hears that he wants to go but ignores the part-time job that stops him.",
+      "zhHant": "「〜わけじゃない」意思是『並不是…』：他其實想去，只是因為打工不能去。所以接受他的理由，約下次就好。選項1只聽到「{行|い}きたくない」，以為他不想去；選項2聽出他想去，卻忽略了他要打工不能去。"
+    }
+  }
+]

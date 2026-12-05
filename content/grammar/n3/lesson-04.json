@@ -1,0 +1,570 @@
+[
+  {
+    "id": "n3-g-022",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜ため（に）（原因）",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + の + ため（に）",
+    "meaning": {
+      "en": "because of; due to (formal)",
+      "zhHant": "因為…；由於…（正式）"
+    },
+    "explanation": {
+      "en": "ため（に） after a clause or a noun gives the cause of what happened, in a calm, objective tone: 大雨のため、試合は中止になりました ('Due to the heavy rain, the game was cancelled'). Verbs and い-adjectives use the plain form, な-adjectives take な and nouns take の (事故のため, 不便なため). It is typical of news, announcements, notices and business writing, where ため on its own followed by a comma is especially common.",
+      "zhHant": "「ため（に）」接在句子或名詞後面，客觀、冷靜地說明事情發生的原因：「大雨のため、試合は中止になりました」（由於大雨，比賽取消了）。動詞和「い」形容詞用普通形，「な」形容詞加「な」，名詞加「の」（「事故のため」「不便なため」）。常見於新聞、廣播、公告和商業文件，公告裡特別常用不加「に」、直接接逗號的「ため、」。"
+    },
+    "notes": {
+      "en": "This is the same ため（に） you met for purpose in N4, so let the meaning decide: 合格するために勉強する is a goal ('in order to pass'), while 雪のために電車が遅れた is a cause ('because of the snow'). A cause is usually an event noun, a state, or a past or negative verb, and the second half reports a fact. Chinese uses two different words (為了 / 因為), so check which one fits; in a chat with friends ため sounds stiff, so use から or ので there.",
+      "zhHant": "這和 N4 學過表示目的的「ため（に）」是同一個詞，要看意思分辨：「合格するために勉強する」是目的（為了考上而讀書），「雪のために電車が遅れた」是原因（因為下雪電車誤點）。表示原因時，前面多半是事件名詞、狀態，或過去式、否定形的動詞，後半句陳述已經發生的事實。中文分成『為了』和『因為』兩個詞，所以要確認是哪一種；和朋友聊天時用「ため」太生硬，一般用「から」或「ので」。"
+    },
+    "keys": ["ために|ため"],
+    "examples": [
+      {
+        "ja": "大雨のため、今日の試合は中止になりました。",
+        "furigana": "{大雨|おおあめ}のため、{今日|きょう}の{試合|しあい}は{中止|ちゅうし}になりました。",
+        "en": "Due to the heavy rain, today's game was cancelled.",
+        "zhHant": "由於下大雨，今天的比賽取消了。"
+      },
+      {
+        "ja": "朝、電車が止まったため、会議に三十分遅れてしまいました。",
+        "furigana": "{朝|あさ}、{電車|でんしゃ}が{止|と}まったため、{会議|かいぎ}に{三十分|さんじゅっぷん}{遅|おく}れてしまいました。",
+        "en": "The trains stopped this morning, so I was thirty minutes late for the meeting.",
+        "zhHant": "早上電車停駛，所以我開會遲到了三十分鐘。"
+      },
+      {
+        "ja": "工事のため、来週の月曜日から金曜日まで、この道は通れません。",
+        "furigana": "{工事|こうじ}のため、{来週|らいしゅう}の{月曜日|げつようび}から{金曜日|きんようび}まで、この{道|みち}は{通|とお}れません。",
+        "en": "Due to construction work, this road will be closed from Monday to Friday next week.",
+        "zhHant": "因為施工，這條路從下星期一到星期五禁止通行。"
+      },
+      {
+        "ja": "雨が少なかったため、今年は野菜の値段が上がっています。",
+        "furigana": "{雨|あめ}が{少|すく}なかったため、{今年|ことし}は{野菜|やさい}の{値段|ねだん}が{上|あ}がっています。",
+        "en": "Because there was little rain, vegetable prices have gone up this year.",
+        "zhHant": "由於雨量太少，今年蔬菜的價格上漲了。"
+      }
+    ],
+    "similar": ["n4-g-006", "n5-g-062", "n4-g-069", "n3-g-023", "n3-g-024"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）ため、明日の授業は休みになります。",
+        "furigana": "（　）ため、{明日|あした}の{授業|じゅぎょう}は{休|やす}みになります。",
+        "options": ["{台風|たいふう}だ", "{台風|たいふう}の", "{台風|たいふう}に", "{台風|たいふう}で"],
+        "answer": 1,
+        "en": "Because of the typhoon, there will be no classes tomorrow.",
+        "zhHant": "因為颱風，明天停課。"
+      },
+      {
+        "kind": "form",
+        "ja": "この機械は使い方が（　）ため、子どもには少し難しいです。",
+        "furigana": "この{機械|きかい}は{使|つか}い{方|かた}が（　）ため、{子|こ}どもには{少|すこ}し{難|むずか}しいです。",
+        "options": ["{複雑|ふくざつ}だ", "{複雑|ふくざつ}の", "{複雑|ふくざつ}な", "{複雑|ふくざつ}で"],
+        "answer": 2,
+        "en": "This machine is complicated to use, so it's a little difficult for children.",
+        "zhHant": "這台機器的用法很複雜，對小孩來說有點難。"
+      },
+      {
+        "kind": "form",
+        "ja": "道が（　）ため、このあたりでは事故がよく起きます。",
+        "furigana": "{道|みち}が（　）ため、このあたりでは{事故|じこ}がよく{起|お}きます。",
+        "options": ["{狭|せま}くて", "{狭|せま}い", "{狭|せま}く", "{狭|せま}さ"],
+        "answer": 1,
+        "en": "Because the roads are narrow, accidents often happen around here.",
+        "zhHant": "因為道路很窄，這一帶常發生車禍。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{電車|でんしゃ}が", "{遅|おく}れて", "いる", "ため"],
+        "suffix": "、{会議|かいぎ}は{十時|じゅうじ}から{始|はじ}めます。",
+        "en": "Because the trains are running late, the meeting will start at ten.",
+        "zhHant": "因為電車誤點，會議改成十點開始。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-023",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜おかげで",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + の + おかげで（おかげだ）",
+    "meaning": {
+      "en": "thanks to (a good result)",
+      "zhHant": "多虧…；託…的福"
+    },
+    "explanation": {
+      "en": "おかげで names the person or thing that brought about a good result, with a feeling of gratitude: 先生のおかげで、合格できました ('Thanks to my teacher, I passed'). It connects like ため: plain form, な-adjective + な, noun + の. It can also close a sentence as 〜おかげです, and the set phrase おかげさまで ('thanks to you') is the polite reply when someone asks how you or your family are doing.",
+      "zhHant": "「おかげで」表示帶來好結果的人或事物，含有感謝的心情：「先生のおかげで、合格できました」（多虧老師，我才考上了）。接續和「ため」一樣：普通形、「な」形容詞加「な」、名詞加「の」。也可以放在句尾說成「〜おかげです」。固定說法「おかげさまで」（託您的福）則是別人問候自己或家人近況時的禮貌回答。"
+    },
+    "notes": {
+      "en": "Use おかげで only for good results; for a bad result use せいで. Saying おかげで about something bad (君のおかげで遅刻したよ) sounds sarcastic, like English 'thanks a lot'. It is fine in speech and writing and polite enough at work; to state a cause with no feeling at all, ため or から is more neutral. Chinese 多虧 and 託…的福 are a close match.",
+      "zhHant": "「おかげで」只用在好的結果，壞的結果要用「せいで」。把「おかげで」用在壞事上（「君のおかげで遅刻したよ」），聽起來是在挖苦對方，就像中文說『真是託你的福喔』。口語、書面都能用，在職場上也夠禮貌；如果只想說明原因、不帶感情，用「ため」或「から」比較中性。中文的『多虧』『託…的福』意思很接近。"
+    },
+    "keys": ["おかげです|おかげで|おかげ"],
+    "examples": [
+      {
+        "ja": "先生が丁寧に教えてくださったおかげで、試験に合格できました。",
+        "furigana": "{先生|せんせい}が{丁寧|ていねい}に{教|おし}えてくださったおかげで、{試験|しけん}に{合格|ごうかく}できました。",
+        "en": "Thanks to my teacher explaining things so carefully, I was able to pass the exam.",
+        "zhHant": "多虧老師細心地教我，我才通過了考試。"
+      },
+      {
+        "ja": "この薬のおかげで、熱がすぐに下がりました。",
+        "furigana": "この{薬|くすり}のおかげで、{熱|ねつ}がすぐに{下|さ}がりました。",
+        "en": "Thanks to this medicine, my fever went down right away.",
+        "zhHant": "多虧這個藥，我很快就退燒了。"
+      },
+      {
+        "ja": "会社が駅から近いおかげで、毎朝ゆっくり寝られます。",
+        "furigana": "{会社|かいしゃ}が{駅|えき}から{近|ちか}いおかげで、{毎朝|まいあさ}ゆっくり{寝|ね}られます。",
+        "en": "Because my office is close to the station, I can sleep in every morning.",
+        "zhHant": "公司離車站很近，所以我每天早上都可以慢慢睡。"
+      },
+      {
+        "ja": "この計画が成功したのは、皆さんのおかげです。",
+        "furigana": "この{計画|けいかく}が{成功|せいこう}したのは、{皆|みな}さんのおかげです。",
+        "en": "This plan succeeded thanks to all of you.",
+        "zhHant": "這個計畫能成功，都是多虧了大家。"
+      }
+    ],
+    "similar": ["n3-g-024", "n3-g-022", "n5-g-061"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "友達が車で駅まで送ってくれた（　）、電車に間に合いました。",
+        "furigana": "{友達|ともだち}が{車|くるま}で{駅|えき}まで{送|おく}ってくれた（　）、{電車|でんしゃ}に{間|ま}に{合|あ}いました。",
+        "options": ["せいで", "おかげで", "くせに", "わりに"],
+        "answer": 1,
+        "en": "Thanks to my friend driving me to the station, I made the train.",
+        "zhHant": "多虧朋友開車送我到車站，我才趕上了電車。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）おかげで、仕事がずいぶん楽になりました。",
+        "furigana": "（　）おかげで、{仕事|しごと}がずいぶん{楽|らく}になりました。",
+        "options": ["{新|あたら}しいパソコンだ", "{新|あたら}しいパソコンに", "{新|あたら}しいパソコンで", "{新|あたら}しいパソコンの"],
+        "answer": 3,
+        "en": "Thanks to the new computer, my work has become much easier.",
+        "zhHant": "多虧了新電腦，工作輕鬆多了。"
+      },
+      {
+        "kind": "form",
+        "ja": "「お母さんの具合はどうですか。」「（　）、もうすっかりよくなりました。」",
+        "furigana": "「お{母|かあ}さんの{具合|ぐあい}はどうですか。」「（　）、もうすっかりよくなりました。」",
+        "options": ["せいで", "おかげさまで", "そのために", "くせに"],
+        "answer": 1,
+        "en": "\"How is your mother feeling?\" \"She's completely better now, thank you.\"",
+        "zhHant": "「令堂身體還好嗎？」「託您的福，已經完全好了。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎日|まいにち}",
+        "pieces": ["{練習|れんしゅう}を", "{続|つづ}けた", "おかげ", "で"],
+        "suffix": "、{試合|しあい}に{勝|か}つことができました。",
+        "en": "Thanks to practicing every day, we were able to win the game.",
+        "zhHant": "多虧每天持續練習，我們才贏得了比賽。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-024",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜せいで／〜せいか",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + の + せいで／せいか／せいだ",
+    "meaning": {
+      "en": "because of (a bad result); perhaps because",
+      "zhHant": "都怪…；因為…（壞結果）／也許是因為…"
+    },
+    "explanation": {
+      "en": "せい puts the blame for a bad result on a cause: 寝坊したせいで、バスに間に合わなかった ('Because I overslept, I missed the bus'). It connects like おかげ and can end a sentence as 〜せいだ／〜せいです ('it's because of …'). With か, せいか shows that you are not sure: 年のせいか、最近疲れやすい ('Maybe it's my age, but I get tired easily these days').",
+      "zhHant": "「せい」表示把壞結果的責任歸到某個原因上：「寝坊したせいで、バスに間に合わなかった」（因為睡過頭，沒趕上公車）。接續和「おかげ」相同，也可以放在句尾說成「〜せいだ／〜せいです」（都是因為…）。加上「か」變成「せいか」，表示說話者不太確定：「年のせいか、最近疲れやすい」（也許是年紀的關係，最近很容易累）。"
+    },
+    "notes": {
+      "en": "せいで is the opposite of おかげで: good result → おかげで, bad result → せいで. Because it blames, 〜さんのせいで said to someone's face is harsh, while 私のせいです is how you take the blame yourself. せいか is milder and is often used for vague causes of how you feel, such as the weather or tiredness; 気のせい is a set phrase meaning 'just your imagination'. Chinese 都怪／害 fits せいで and 可能是因為 fits せいか; both are common in speech and writing.",
+      "zhHant": "「せいで」和「おかげで」相反：好結果用「おかげで」，壞結果用「せいで」。因為帶有責怪的意思，當面對人說「〜さんのせいで」很不客氣，「私のせいです」則是自己承擔責任的說法。「せいか」語氣較緩和，常用來說明天氣、疲勞等讓自己狀況變差的模糊原因；「気のせい」是固定說法，意思是『是你多心了』。中文的『都怪』『害』接近「せいで」，『可能是因為』接近「せいか」，兩者在口語和書面都很常用。"
+    },
+    "keys": ["せいです|せいで|せいか|せいだ"],
+    "examples": [
+      {
+        "ja": "寝坊したせいで、いつものバスに間に合いませんでした。",
+        "furigana": "{寝坊|ねぼう}したせいで、いつものバスに{間|ま}に{合|あ}いませんでした。",
+        "en": "Because I overslept, I missed my usual bus.",
+        "zhHant": "因為睡過頭，沒趕上平常搭的那班公車。"
+      },
+      {
+        "ja": "隣の部屋がうるさいせいで、昨日はほとんど眠れませんでした。",
+        "furigana": "{隣|となり}の{部屋|へや}がうるさいせいで、{昨日|きのう}はほとんど{眠|ねむ}れませんでした。",
+        "en": "The room next door was so noisy that I could hardly sleep last night.",
+        "zhHant": "都怪隔壁房間太吵，我昨天幾乎沒睡。"
+      },
+      {
+        "ja": "暑さのせいか、最近あまり食欲がありません。",
+        "furigana": "{暑|あつ}さのせいか、{最近|さいきん}あまり{食欲|しょくよく}がありません。",
+        "en": "Maybe it's the heat, but I haven't had much of an appetite lately.",
+        "zhHant": "可能是因為天氣熱，最近沒什麼食慾。"
+      },
+      {
+        "ja": "計画が失敗したのは私のせいです。本当にすみませんでした。",
+        "furigana": "{計画|けいかく}が{失敗|しっぱい}したのは{私|わたし}のせいです。{本当|ほんとう}にすみませんでした。",
+        "en": "It's my fault the plan failed. I'm truly sorry.",
+        "zhHant": "計畫失敗都是我的錯，真的很抱歉。"
+      }
+    ],
+    "similar": ["n3-g-023", "n3-g-022", "n4-g-069"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あまり（　）せいで、試験に落ちてしまいました。",
+        "furigana": "あまり（　）せいで、{試験|しけん}に{落|お}ちてしまいました。",
+        "options": ["{勉強|べんきょう}しません", "{勉強|べんきょう}しなかった", "{勉強|べんきょう}しないで", "{勉強|べんきょう}しなくて"],
+        "answer": 1,
+        "en": "Because I didn't study much, I failed the exam.",
+        "zhHant": "都怪我沒怎麼念書，考試沒考過。"
+      },
+      {
+        "kind": "form",
+        "ja": "弟が私のパソコンを壊した（　）、レポートが出せませんでした。",
+        "furigana": "{弟|おとうと}が{私|わたし}のパソコンを{壊|こわ}した（　）、レポートが{出|だ}せませんでした。",
+        "options": ["くせに", "ついでに", "せいで", "とおりに"],
+        "answer": 2,
+        "en": "Because my little brother broke my computer, I couldn't hand in my report.",
+        "zhHant": "都怪弟弟弄壞了我的電腦，害我交不出報告。"
+      },
+      {
+        "kind": "form",
+        "ja": "疲れている（　）、今日は少し頭が痛いです。",
+        "furigana": "{疲|つか}れている（　）、{今日|きょう}は{少|すこ}し{頭|あたま}が{痛|いた}いです。",
+        "options": ["せいか", "くせに", "ついでに", "ように"],
+        "answer": 0,
+        "en": "Maybe because I'm tired, I have a slight headache today.",
+        "zhHant": "可能是因為累了，今天頭有點痛。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}は",
+        "pieces": ["{夜|よる}{遅|おそ}く", "まで", "{起|お}きていた", "せいか"],
+        "suffix": "、{今日|きょう}は{一日中|いちにちじゅう}{眠|ねむ}いです。",
+        "en": "Maybe because I stayed up late last night, I've been sleepy all day today.",
+        "zhHant": "可能是昨天熬夜到很晚的關係，今天一整天都很睏。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-025",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜によって／〜による（原因・手段・場合）",
+    "formation": "N + によって／N + による + N",
+    "meaning": {
+      "en": "due to; by means of; depending on",
+      "zhHant": "由於…；透過…；依…而（不同）"
+    },
+    "explanation": {
+      "en": "によって links a noun to the rest of the sentence in three ways. Cause: 台風によって多くの家が被害を受けた ('Many houses were damaged by the typhoon'). Means: 話し合いによって問題を解決する ('solve the problem through discussion'). And with verbs such as 違う, 変わる or 異なる, 'depending on': 国によって習慣が違う ('Customs differ from country to country'). Before a noun it becomes による: 地震による被害 ('damage caused by the earthquake').",
+      "zhHant": "「によって」把名詞和後面的句子連起來，有三種用法。原因：「台風によって多くの家が被害を受けた」（因為颱風，很多房子受損）。手段：「話し合いによって問題を解決する」（透過討論解決問題）。和「違う」「変わる」「異なる」等動詞一起用時，表示『依…而不同』：「国によって習慣が違う」（每個國家的習慣不同）。修飾名詞時變成「による」：「地震による被害」（地震造成的災害）。"
+    },
+    "notes": {
+      "en": "The cause and means uses sound like news or official writing; in conversation people say 台風で or 話し合って. The 'depending on' use is common in speech too (人によって違う, 'it depends on the person'), and it always needs a word of difference after it. Don't confuse it with によると ('according to', N4: 天気予報によると…) or with the によって of the passive (N4: この寺は〜によって建てられた). Chinese 由於, 透過 and 因…而異 cover the three uses.",
+      "zhHant": "表示原因和手段時，聽起來像新聞或正式文件，日常對話一般說「台風で」「話し合って」。表示『依…而不同』的用法在口語中也很常見（「人によって違う」：因人而異），後面一定要接表示差異的詞。不要和表示『根據…』的「によると」（N4：「天気予報によると…」），或被動句裡的「によって」（N4：「この寺は〜によって建てられた」）搞混。中文的『由於』『透過』『因…而異』分別對應這三種用法。"
+    },
+    "keys": ["によって|による"],
+    "examples": [
+      {
+        "ja": "台風によって、多くの家が被害を受けました。",
+        "furigana": "{台風|たいふう}によって、{多|おお}くの{家|いえ}が{被害|ひがい}を{受|う}けました。",
+        "en": "Many houses were damaged by the typhoon.",
+        "zhHant": "由於颱風，許多房屋受損。"
+      },
+      {
+        "ja": "このアルバイトは、曜日によって働く時間が違うんですか。",
+        "furigana": "このアルバイトは、{曜日|ようび}によって{働|はたら}く{時間|じかん}が{違|ちが}うんですか。",
+        "en": "Do the working hours of this part-time job change depending on the day of the week?",
+        "zhHant": "這份打工的上班時間會依星期幾而不同嗎？"
+      },
+      {
+        "ja": "この問題は、話し合いによって解決したいと思います。",
+        "furigana": "この{問題|もんだい}は、{話|はな}し{合|あ}いによって{解決|かいけつ}したいと{思|おも}います。",
+        "en": "I'd like to solve this problem through discussion.",
+        "zhHant": "這個問題我希望透過討論來解決。"
+      },
+      {
+        "ja": "大雪による電車の遅れは、夜まで続くそうです。",
+        "furigana": "{大雪|おおゆき}による{電車|でんしゃ}の{遅|おく}れは、{夜|よる}まで{続|つづ}くそうです。",
+        "en": "I hear the train delays caused by the heavy snow will continue until tonight.",
+        "zhHant": "聽說大雪造成的電車誤點會一直持續到晚上。"
+      }
+    ],
+    "similar": ["n4-g-052", "n4-g-077", "n3-g-022", "n4-g-069"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風（　）被害は、思ったより大きかったです。",
+        "furigana": "{台風|たいふう}（　）{被害|ひがい}は、{思|おも}ったより{大|おお}きかったです。",
+        "options": ["によると", "による", "にとって", "について"],
+        "answer": 1,
+        "en": "The damage caused by the typhoon was bigger than expected.",
+        "zhHant": "颱風造成的災害比想像中還大。"
+      },
+      {
+        "kind": "form",
+        "ja": "人（　）、好きな季節は違います。",
+        "furigana": "{人|ひと}（　）、{好|す}きな{季節|きせつ}は{違|ちが}います。",
+        "options": ["によると", "のおかげで", "によって", "のくせに"],
+        "answer": 2,
+        "en": "Which season people like best differs from person to person.",
+        "zhHant": "每個人喜歡的季節都不一樣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{地震|じしん}", "による", "{被害|ひがい}の", "{様子|ようす}"],
+        "suffix": "がニュースで{伝|つた}えられています。",
+        "en": "The news is reporting on the damage caused by the earthquake.",
+        "zhHant": "新聞正在報導地震造成的災情。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-026",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜からこそ",
+    "formation": "V普通形／い形容詞普通形 + からこそ／な形容詞・N + だからこそ",
+    "meaning": {
+      "en": "precisely because",
+      "zhHant": "正因為…（才…）"
+    },
+    "explanation": {
+      "en": "からこそ is から with the emphatic こそ added: it insists that this, and nothing else, is the real reason: あなたが大切だからこそ、厳しいことを言うんです ('It's precisely because you matter to me that I'm being strict'). It is often followed by 〜のだ／〜んです. Nouns and な-adjectives need だ before it: 家族だからこそ, 好きだからこそ.",
+      "zhHant": "「からこそ」是在「から」後面加上表示強調的「こそ」，強調這才是真正的理由：「あなたが大切だからこそ、厳しいことを言うんです」（正因為你對我很重要，我才說重話）。後面常接「〜のだ／〜んです」。名詞和「な」形容詞要先加「だ」：「家族だからこそ」「好きだからこそ」。"
+    },
+    "notes": {
+      "en": "A plain から just gives a reason; からこそ argues that the reason is the one that matters, often one the listener would not expect, and it usually leads to a positive or meaningful point rather than a complaint. こそ cannot be added to ので (✗ のでこそ). Keep the だ: 友達からこそ would mean 'precisely from a friend'. Chinese 正因為…才… is a near-perfect match; it is used in speech and writing and sounds a little emphatic.",
+      "zhHant": "單用「から」只是說明理由；「からこそ」則強調這個理由才是關鍵，而且往往是對方意想不到的理由，多用來帶出正面或有意義的結論，不太用來抱怨。「ので」不能加「こそ」（✗「のでこそ」）。「だ」不能省略：「友達からこそ」會變成『正是從朋友那裡』的意思。中文的『正因為…才…』幾乎完全對應；口語、書面都能用，語氣稍微強烈。"
+    },
+    "keys": ["からこそ"],
+    "examples": [
+      {
+        "ja": "あなたのことが大切だからこそ、厳しいことを言うんです。",
+        "furigana": "あなたのことが{大切|たいせつ}だからこそ、{厳|きび}しいことを{言|い}うんです。",
+        "en": "It's precisely because I care about you that I'm saying harsh things.",
+        "zhHant": "正因為我很在乎你，才會對你說重話。"
+      },
+      {
+        "ja": "失敗したからこそ、学べたこともたくさんあります。",
+        "furigana": "{失敗|しっぱい}したからこそ、{学|まな}べたこともたくさんあります。",
+        "en": "There's a lot I was able to learn precisely because I failed.",
+        "zhHant": "正因為失敗過，我才學到了很多東西。"
+      },
+      {
+        "ja": "忙しい時期だからこそ、ちゃんと休みを取ってくださいね。",
+        "furigana": "{忙|いそが}しい{時期|じき}だからこそ、ちゃんと{休|やす}みを{取|と}ってくださいね。",
+        "en": "It's exactly because this is a busy period that you should take proper breaks.",
+        "zhHant": "正因為是忙碌的時期，更要好好休息喔。"
+      },
+      {
+        "ja": "「どうしてそんなに練習するんですか。」「下手だからこそ、人より練習しなければならないんです。」",
+        "furigana": "「どうしてそんなに{練習|れんしゅう}するんですか。」「{下手|へた}だからこそ、{人|ひと}より{練習|れんしゅう}しなければならないんです。」",
+        "en": "\"Why do you practice so much?\" \"Precisely because I'm bad at it, I have to practice more than others.\"",
+        "zhHant": "「你為什麼那麼拚命練習？」「正因為我不擅長，才必須比別人多練習。」"
+      }
+    ],
+    "similar": ["n5-g-061", "n3-g-027", "n3-g-061"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "家族だ（　）、言いにくいこともあります。",
+        "furigana": "{家族|かぞく}だ（　）、{言|い}いにくいこともあります。",
+        "options": ["おかげで", "せいで", "からこそ", "くせに"],
+        "answer": 2,
+        "en": "Precisely because we're family, there are things that are hard to say.",
+        "zhHant": "正因為是家人，有些話反而說不出口。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）からこそ、この仕事を十年も続けてこられたんです。",
+        "furigana": "（　）からこそ、この{仕事|しごと}を{十年|じゅうねん}も{続|つづ}けてこられたんです。",
+        "options": ["{好|す}きな", "{好|す}き", "{好|す}きだ", "{好|す}きで"],
+        "answer": 2,
+        "en": "It's precisely because I love it that I've been able to keep doing this job for ten years.",
+        "zhHant": "正因為喜歡，我才能把這份工作做了十年。"
+      },
+      {
+        "kind": "form",
+        "ja": "簡単じゃない（　）、成功したときの喜びが大きいんです。",
+        "furigana": "{簡単|かんたん}じゃない（　）、{成功|せいこう}したときの{喜|よろこ}びが{大|おお}きいんです。",
+        "options": ["からこそ", "のでこそ", "せいで", "とたんに"],
+        "answer": 0,
+        "en": "It's precisely because it isn't easy that the joy of succeeding is so great.",
+        "zhHant": "正因為不簡單，成功時的喜悅才會那麼大。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一人|ひとり}では{無理|むり}でも、",
+        "pieces": ["みんなで", "{協力|きょうりょく}する", "から", "こそ"],
+        "suffix": "できることがあります。",
+        "en": "Even if it's impossible alone, there are things we can do precisely because we work together.",
+        "zhHant": "就算一個人做不到，正因為大家同心協力，才有辦法完成某些事。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-027",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜からといって",
+    "formation": "V普通形／い形容詞普通形 + からといって／な形容詞・N + だからといって",
+    "meaning": {
+      "en": "just because … (does not mean)",
+      "zhHant": "雖說…（也不一定）；不能因為…就…"
+    },
+    "explanation": {
+      "en": "からといって takes a reason and rejects the conclusion people would normally draw from it: 日本人だからといって、漢字が全部書けるわけではない ('Just because someone is Japanese doesn't mean they can write every kanji'). The second half is almost always negative: 〜わけではない, 〜てはいけない, 〜ないでください or a plain negative. In casual speech it shortens to からって.",
+      "zhHant": "「からといって」先提出一個理由，再否定一般人會從這個理由推出的結論：「日本人だからといって、漢字が全部書けるわけではない」（雖說是日本人，也不見得每個漢字都會寫）。後半句幾乎都是否定的說法，例如「〜わけではない」「〜てはいけない」「〜ないでください」或一般的否定形。口語中常縮短成「からって」。"
+    },
+    "notes": {
+      "en": "It is the opposite of からこそ: からこそ says 'this reason really matters', からといって says 'this reason is not enough'. Because the second half denies something, an affirmative conclusion such as ✗ 高いからといって、おいしいはずだ does not work. Chinese 不能因為…就… is the closest match, and English 'just because … doesn't mean …' works the same way. Nouns and な-adjectives need だ (学生だからといって).",
+      "zhHant": "它和「からこそ」正好相反：「からこそ」強調『這個理由很重要』，「からといって」則表示『光憑這個理由還不夠』。因為後半句要否定，所以不能接肯定的結論，例如 ✗「高いからといって、おいしいはずだ」。中文的『不能因為…就…』最接近，英文的『just because … doesn't mean …』也是同樣的結構。名詞和「な」形容詞要加「だ」（「学生だからといって」）。"
+    },
+    "keys": ["からといって|からって"],
+    "examples": [
+      {
+        "ja": "日本人だからといって、漢字が全部書けるわけではありません。",
+        "furigana": "{日本人|にほんじん}だからといって、{漢字|かんじ}が{全部|ぜんぶ}{書|か}けるわけではありません。",
+        "en": "Just because someone is Japanese doesn't mean they can write every kanji.",
+        "zhHant": "雖說是日本人，也不見得每個漢字都會寫。"
+      },
+      {
+        "ja": "忙しいからといって、朝ご飯を食べないのは体によくないですよ。",
+        "furigana": "{忙|いそが}しいからといって、{朝|あさ}ご{飯|はん}を{食|た}べないのは{体|からだ}によくないですよ。",
+        "en": "Being busy is no reason to skip breakfast; it's bad for your health.",
+        "zhHant": "不能因為忙就不吃早餐，這樣對身體不好喔。"
+      },
+      {
+        "ja": "一度失敗したからといって、あきらめないでください。",
+        "furigana": "{一度|いちど}{失敗|しっぱい}したからといって、あきらめないでください。",
+        "en": "Don't give up just because you failed once.",
+        "zhHant": "不要因為失敗一次就放棄。"
+      },
+      {
+        "ja": "安いからって、そんなにたくさん買うの？",
+        "furigana": "{安|やす}いからって、そんなにたくさん{買|か}うの？",
+        "en": "Are you really buying that many just because they're cheap?",
+        "zhHant": "就因為便宜，你要買那麼多喔？"
+      }
+    ],
+    "similar": ["n3-g-026", "n3-g-030", "n4-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）からといって、何をしても許されるわけではありません。",
+        "furigana": "（　）からといって、{何|なに}をしても{許|ゆる}されるわけではありません。",
+        "options": ["{子|こ}どもの", "{子|こ}ども", "{子|こ}どもな", "{子|こ}どもだ"],
+        "answer": 3,
+        "en": "Just because you're a child doesn't mean you'll be forgiven for anything you do.",
+        "zhHant": "就算是小孩子，也不是做什麼都可以被原諒的。"
+      },
+      {
+        "kind": "form",
+        "ja": "テストで一度悪い点を取ったからといって、（　）。",
+        "furigana": "テストで{一度|いちど}{悪|わる}い{点|てん}を{取|と}ったからといって、（　）。",
+        "options": ["{頭|あたま}が{悪|わる}いわけではありません", "{頭|あたま}が{悪|わる}いのです", "{頭|あたま}が{悪|わる}いに{違|ちが}いありません", "{頭|あたま}が{悪|わる}いはずです"],
+        "answer": 0,
+        "en": "Getting a bad score on a test once doesn't mean you're not smart.",
+        "zhHant": "不能因為一次考試考不好，就說你頭腦不好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{暑|あつ}い",
+        "pieces": ["からと", "いって", "{冷|つめ}たい", "もの"],
+        "suffix": "ばかり{飲|の}んではいけません。",
+        "en": "Just because it's hot doesn't mean you should drink nothing but cold drinks.",
+        "zhHant": "不能因為天氣熱，就一直喝冰的東西。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-028",
+    "level": "N3",
+    "lesson": 4,
+    "pattern": "〜をきっかけに",
+    "formation": "N + をきっかけに（して）／V普通形 + の + をきっかけに",
+    "meaning": {
+      "en": "taking … as the occasion; triggered by",
+      "zhHant": "以…為契機；因為…而開始"
+    },
+    "explanation": {
+      "en": "きっかけ is the event that sets something new in motion. Nをきっかけに(して) says that this event became the starting point of a new action, habit or change: 入学をきっかけに、一人で暮らし始めた ('Starting university was when I began living alone'). After a verb add の: 日本のドラマを見たのをきっかけに…. The same idea can be put as Nがきっかけで.",
+      "zhHant": "「きっかけ」指的是讓新的事情開始的那個事件。「Nをきっかけに（して）」表示以這件事為起點，開始了新的行動、習慣或變化：「入学をきっかけに、一人で暮らし始めた」（以上大學為契機，開始一個人住）。接動詞時要加「の」：「日本のドラマを見たのをきっかけに…」。也可以說成「Nがきっかけで」。"
+    },
+    "notes": {
+      "en": "The second half is a beginning or a change (started, decided, became), usually positive or neutral; it is not used for a simple cause and its direct result: ✗ 雨をきっかけに試合が中止になった → 雨のため. Note the particles: をきっかけに, but がきっかけで. Chinese 契機 sounds formal, but きっかけ is an everyday word used freely in speech and writing; English 'that's what got me into …' is a natural equivalent.",
+      "zhHant": "後半句是新的開始或變化（開始做、決定、變成），多半是正面或中性的事；單純的原因和直接結果不能用：✗「雨をきっかけに試合が中止になった」→「雨のため」。注意助詞：「をきっかけに」，但「がきっかけで」。中文的『契機』聽起來很正式，日文的「きっかけ」卻是日常用語，口語、書面都常用，意思接近『因為…才開始…』。"
+    },
+    "keys": ["をきっかけに", "がきっかけで"],
+    "examples": [
+      {
+        "ja": "大学入学をきっかけに、一人暮らしを始めました。",
+        "furigana": "{大学|だいがく}{入学|にゅうがく}をきっかけに、{一人|ひとり}{暮|ぐ}らしを{始|はじ}めました。",
+        "en": "Starting university was when I began living on my own.",
+        "zhHant": "我趁著上大學，開始一個人生活。"
+      },
+      {
+        "ja": "先輩の一言がきっかけで、留学することに決めました。",
+        "furigana": "{先輩|せんぱい}の{一言|ひとこと}がきっかけで、{留学|りゅうがく}することに{決|き}めました。",
+        "en": "A single remark from an older student at my school is what made me decide to study abroad.",
+        "zhHant": "學長的一句話，讓我決定去留學。"
+      },
+      {
+        "ja": "日本のドラマを見たのをきっかけに、日本語の勉強を始めました。",
+        "furigana": "{日本|にほん}のドラマを{見|み}たのをきっかけに、{日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めました。",
+        "en": "Watching Japanese dramas is what got me started studying Japanese.",
+        "zhHant": "我是因為看了日劇，才開始學日語的。"
+      },
+      {
+        "ja": "何をきっかけに、この仕事を選んだんですか。",
+        "furigana": "{何|なに}をきっかけに、この{仕事|しごと}を{選|えら}んだんですか。",
+        "en": "What made you choose this job?",
+        "zhHant": "你是因為什麼契機選擇這份工作的？"
+      }
+    ],
+    "similar": ["n3-g-022", "n3-g-006", "n3-g-023"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "就職（　）きっかけに、東京へ引っ越しました。",
+        "furigana": "{就職|しゅうしょく}（　）きっかけに、{東京|とうきょう}へ{引|ひ}っ{越|こ}しました。",
+        "options": ["で", "を", "へ", "から"],
+        "answer": 1,
+        "en": "When I got a job, I took the chance to move to Tokyo.",
+        "zhHant": "趁著找到工作，我搬到了東京。"
+      },
+      {
+        "kind": "form",
+        "ja": "友達に誘われたのを（　）、テニスを始めました。",
+        "furigana": "{友達|ともだち}に{誘|さそ}われたのを（　）、テニスを{始|はじ}めました。",
+        "options": ["せいで", "おかげで", "きっかけに", "ために"],
+        "answer": 2,
+        "en": "A friend invited me, and that's how I started playing tennis.",
+        "zhHant": "因為朋友邀我，我就開始打網球了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{子|こ}どもが{生|う}まれた",
+        "pieces": ["のを", "きっかけに", "{広|ひろ}い", "{部屋|へや}に"],
+        "suffix": "{引|ひ}っ{越|こ}しました。",
+        "en": "When our child was born, we moved to a bigger place.",
+        "zhHant": "孩子出生後，我們就搬到了比較大的房子。"
+      }
+    ]
+  }
+]

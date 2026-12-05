@@ -1,0 +1,460 @@
+{
+  "topic": "numbers",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "approximations",
+      "title": { "en": "About, nearly, just over: {約|やく}, およそ, {前後|ぜんご}, {近|ちか}く, {余|あま}り", "zhHant": "大約、將近、多一點：「{約|やく}」「およそ」「{前後|ぜんご}」「{近|ちか}く」「{余|あま}り」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 gave you ぐらい and ごろ for \"about\", and ほど after a number. News, reports and notices use several more words, and where they go matters. {約|やく} and およそ come before the number: {約|やく}3{時間|じかん}, およそ500{人|にん}. 〜{前後|ぜんご}, 〜{近|ちか}く and 〜{余|あま}り come after it, like ぐらい.",
+            "zhHant": "N4 學過表示『大約』的「ぐらい」「ごろ」，以及接在數字後面的「ほど」。新聞、報告和公告還會用好幾個別的詞，而且位置很重要。「{約|やく}」和「およそ」放在數字前面：「{約|やく}3{時間|じかん}」「およそ500{人|にん}」。「〜{前後|ぜんご}」「〜{近|ちか}く」「〜{余|あま}り」則和「ぐらい」一樣放在數字後面。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "They also point to different sides of the number. {約|やく}, およそ and 〜{前後|ぜんご} can be a little more or a little less. 〜{近|ちか}く is \"nearly\": a little under the number, not quite reaching it. 〜{余|あま}り is \"just over\". ばかり after a number also means \"about\", but sounds a little old-fashioned: {一週間|いっしゅうかん}ばかり.",
+            "zhHant": "它們指的範圍也不同。「{約|やく}」「およそ」「〜{前後|ぜんご}」可能多一點也可能少一點。「〜{近|ちか}く」是『將近』：比那個數字少一點，還沒達到。「〜{余|あま}り」是『多一點、餘』。接在數字後面的「ばかり」也是『大約』，但聽起來有點老派：「{一週間|いっしゅうかん}ばかり」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Position", "zhHant": "位置" },
+            { "en": "Range", "zhHant": "範圍" },
+            { "en": "Example", "zhHant": "例子" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{約|やく}", { "en": "before", "zhHant": "前面" }, { "en": "a little more or less", "zhHant": "多一點或少一點" }, "{約|やく}3{時間|じかん}", { "en": "about 3 hours", "zhHant": "大約三小時" }],
+            ["およそ", { "en": "before", "zhHant": "前面" }, { "en": "a little more or less; formal", "zhHant": "多一點或少一點；正式" }, "およそ500{人|にん}", { "en": "roughly 500 people", "zhHant": "大約五百人" }],
+            ["〜{前後|ぜんご}", { "en": "after", "zhHant": "後面" }, { "en": "either side", "zhHant": "上下、左右" }, "30{歳|さい}{前後|ぜんご}", { "en": "around 30 years old", "zhHant": "三十歲左右" }],
+            ["〜{近|ちか}く", { "en": "after", "zhHant": "後面" }, { "en": "just under", "zhHant": "比該數字少一點" }, "1{万|まん}{人|にん}{近|ちか}く", { "en": "nearly 10,000 people", "zhHant": "將近一萬人" }],
+            ["〜{余|あま}り", { "en": "after", "zhHant": "後面" }, { "en": "just over", "zhHant": "比該數字多一點" }, "100{人|にん}{余|あま}り", { "en": "a little over 100 people", "zhHant": "一百多人" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To say \"a few\", put {数|すう} before a counter: {数人|すうにん} \"a few people\", {数日|すうじつ} \"a few days\". {十数人|じゅうすうにん} is \"ten-odd people\", somewhere between eleven and nineteen, and {何十人|なんじゅうにん} or {何百人|なんびゃくにん} means \"dozens\" or \"hundreds\" of people, stressing that the number is large.",
+            "zhHant": "要說『幾個』，在量詞前面加「{数|すう}」：「{数人|すうにん}」（幾個人）、「{数日|すうじつ}」（幾天）。「{十数人|じゅうすうにん}」是『十幾個人』，大約十一到十九人；「{何十人|なんじゅうにん}」「{何百人|なんびゃくにん}」則是『好幾十人』『好幾百人』，強調數量很多。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{会場|かいじょう}には{約|やく}2,000{人|にん}が{集|あつ}まりました。", "en": "About 2,000 people gathered at the venue.", "zhHant": "會場聚集了大約兩千人。" },
+            { "ja": "{駅|えき}から{歩|ある}いて10{分|ぷん}{前後|ぜんご}です。", "en": "It's around ten minutes' walk from the station.", "zhHant": "從車站走路大約十分鐘左右。" },
+            { "ja": "この{町|まち}に{住|す}んで、もう20{年|ねん}{近|ちか}くになります。", "en": "I've lived in this town for nearly twenty years now.", "zhHant": "我住在這個城鎮已經將近二十年了。" },
+            { "ja": "{事故|じこ}で、{電車|でんしゃ}が1{時間|じかん}{余|あま}り{止|と}まりました。", "en": "Because of an accident, the trains stopped for just over an hour.", "zhHant": "因為事故，電車停駛了一個多小時。" },
+            { "ja": "{数日|すうじつ}{前|まえ}から、{少|すこ}し{熱|ねつ}があります。", "en": "I've had a slight fever for the past few days.", "zhHant": "從幾天前開始就有點發燒。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-01",
+          "ask": { "en": "About how many people came?", "zhHant": "大約來了多少人？" },
+          "ja": "パーティーには{百人|ひゃくにん}{近|ちか}くの{人|ひと}が{来|き}ました。",
+          "options": [
+            { "en": "about 96", "zhHant": "大約九十六人" },
+            { "en": "about 104", "zhHant": "大約一百零四人" },
+            { "en": "about 150", "zhHant": "大約一百五十人" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Nearly a hundred people came to the party.", "zhHant": "將近一百人來參加了派對。" },
+          "explain": {
+            "en": "〜{近|ちか}く means \"nearly\": a little under the number, so just short of 100. A little over 100 would be {百人|ひゃくにん}{余|あま}り, and 150 is far from 100.",
+            "zhHant": "「〜{近|ちか}く」是『將近』，比那個數字少一點，所以是差一點到一百人。一百多人要說「{百人|ひゃくにん}{余|あま}り」，一百五十人則和一百差太多了。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-02",
+          "ja": "{会議|かいぎ}には（　）50{人|にん}が{参加|さんか}しました。",
+          "options": ["{約|やく}", "{前後|ぜんご}", "{余|あま}り", "{近|ちか}く"],
+          "answer": 0,
+          "translation": { "en": "About 50 people took part in the meeting.", "zhHant": "大約五十人參加了會議。" },
+          "explain": {
+            "en": "The blank comes before the number, and of these words only {約|やく} goes there. {前後|ぜんご}, {余|あま}り and {近|ちか}く all follow the number: 50{人|にん}{前後|ぜんご}, 50{人|にん}{余|あま}り, 50{人|にん}{近|ちか}く.",
+            "zhHant": "空格在數字前面，這幾個詞裡只有「{約|やく}」放在數字前。「{前後|ぜんご}」「{余|あま}り」「{近|ちか}く」都要放在數字後面：「50{人|にん}{前後|ぜんご}」「50{人|にん}{余|あま}り」「50{人|にん}{近|ちか}く」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "percent-wari",
+      "title": { "en": "Percent and 〜{割|わり}", "zhHant": "百分比與「〜{割|わり}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Percentages are パーセント, written ％: 30％ is さんじゅっパーセント. Japanese also has its own unit, 〜{割|わり}, which is one tenth: {一割|いちわり} is 10％, {三割|さんわり} is 30％. It is common in conversation, in the news and in sports. You may also meet 〜{分|ぶ} for one hundredth in the same system: {三割五分|さんわりごぶ} is 35％, mostly in baseball averages.",
+            "zhHant": "百分比是「パーセント」，寫作 ％：30％ 讀作「さんじゅっパーセント」。日語還有自己的單位「〜{割|わり}」，表示十分之一：「{一割|いちわり}」是 10％，「{三割|さんわり}」是 30％，在會話、新聞和體育報導中都很常見。同一個系統裡還有表示百分之一的「〜{分|ぶ}」：「{三割五分|さんわりごぶ}」是 35％，主要用在棒球的打擊率。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Sale signs use 〜{割引|わりびき}, \"… off\": {二割引|にわりびき} is 20％ off, so you pay 80％ of the price. Don't confuse it with {二割|にわり}, which is 20％ of something. {半額|はんがく} means half price. Statistics also use words for proportions: {半数|はんすう} \"half (of a group)\", {大半|たいはん} \"most, the greater part\" and ほとんど \"almost all\".",
+            "zhHant": "特價標示用「〜{割引|わりびき}」：「{二割引|にわりびき}」是打八折（減 20％），也就是付原價的 80％。不要和「{二割|にわり}」搞混，那是『某個東西的 20％』。「{半額|はんがく}」是半價。統計資料也常用表示比例的詞：「{半数|はんすう}」（一半的人數）、「{大半|たいはん}」（大部分）、「ほとんど」（幾乎全部）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["{一割|いちわり}", { "en": "10％", "zhHant": "10％" }, "クラスの{一割|いちわり}が{留学生|りゅうがくせい}です。", { "en": "10％ of the class are international students.", "zhHant": "班上有一成是留學生。" }],
+            ["{七割|ななわり}", { "en": "70％", "zhHant": "70％" }, "{町|まち}の{七割|ななわり}が{森|もり}です。", { "en": "70％ of the town is forest.", "zhHant": "鎮上有七成是森林。" }],
+            ["{二割引|にわりびき}", { "en": "20％ off", "zhHant": "打八折" }, "{今日|きょう}はすべての{商品|しょうひん}が{二割引|にわりびき}です。", { "en": "Everything is 20％ off today.", "zhHant": "今天所有商品都打八折。" }],
+            ["{半額|はんがく}", { "en": "half price", "zhHant": "半價" }, "{夜|よる}{八時|はちじ}を{過|す}ぎると、お{弁当|べんとう}が{半額|はんがく}になります。", { "en": "After 8 p.m., the boxed lunches become half price.", "zhHant": "晚上八點過後，便當就半價。" }],
+            ["{半数|はんすう}", { "en": "half (of a group)", "zhHant": "半數" }, "{参加者|さんかしゃ}の{半数|はんすう}が{女性|じょせい}でした。", { "en": "Half of the participants were women.", "zhHant": "參加者有一半是女性。" }],
+            ["{大半|たいはん}", { "en": "most, the greater part", "zhHant": "大半、大部分" }, "{学生|がくせい}の{大半|たいはん}が{電車|でんしゃ}で{通学|つうがく}しています。", { "en": "Most of the students commute by train.", "zhHant": "大部分的學生都搭電車上學。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-03",
+          "ask": { "en": "A shirt costs 3,000 yen, and the sign says {二割引|にわりびき}. How much do you pay?", "zhHant": "一件襯衫 3,000 日圓，標示寫著「{二割引|にわりびき}」。你要付多少錢？" },
+          "options": ["2,400{円|えん}", "600{円|えん}", "2,800{円|えん}"],
+          "answer": 0,
+          "explain": {
+            "en": "{二割引|にわりびき} takes 20％ off: 3,000 × 0.2 = 600 yen off, so you pay 2,400 yen. 600 yen is only the discount, and 2,800 yen would be a discount of about 7％.",
+            "zhHant": "「{二割引|にわりびき}」是減去 20％：3,000 × 0.2 = 600 日圓，所以要付 2,400 日圓。600 日圓只是折扣的金額，2,800 日圓則大約只打了 7％ 的折扣。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-04",
+          "ask": { "en": "What percentage answered that they were satisfied?", "zhHant": "回答『滿意』的人佔多少百分比？" },
+          "ja": "アンケートに{答|こた}えた{人|ひと}の{七割|ななわり}が「{満足|まんぞく}している」と{答|こた}えました。",
+          "options": [
+            { "en": "70％", "zhHant": "70％" },
+            { "en": "7％", "zhHant": "7％" },
+            { "en": "17％", "zhHant": "17％" }
+          ],
+          "answer": 0,
+          "translation": { "en": "70％ of the people who answered the survey said they were satisfied.", "zhHant": "填寫問卷的人當中有七成回答『滿意』。" },
+          "explain": {
+            "en": "One {割|わり} is a tenth, so {七割|ななわり} is 70％. 7％ would be 7パーセント, and 17％ has nothing to do with {七割|ななわり}.",
+            "zhHant": "一「{割|わり}」是十分之一，所以「{七割|ななわり}」是 70％。7％ 要說「7パーセント」，17％ 則和「{七割|ななわり}」毫無關係。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bai-change",
+      "title": { "en": "Times as much: how numbers rise and fall", "zhHant": "倍數：數字的增加與減少" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 introduced 〜{倍|ばい}, \"times\". In N3 texts it usually describes a change: 〜{倍|ばい}に{増|ふ}える \"increase to … times\", and in the other direction 〜{分|ぶん}の1に{減|へ}る \"fall to one …th\". も after the number stresses that it is a lot: 10{年|ねん}で3{倍|ばい}にも{増|ふ}えた \"It tripled in ten years — that's a lot\".",
+            "zhHant": "N4 學過「〜{倍|ばい}」。在 N3 的文章裡，它通常用來描述變化：「〜{倍|ばい}に{増|ふ}える」（增加到……倍），反方向是「〜{分|ぶん}の1に{減|へ}る」（減少到……分之一）。在數字後面加「も」，強調數量很多：「10{年|ねん}で3{倍|ばい}にも{増|ふ}えた」（十年內竟然增加到三倍）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch the particle with {増|ふ}える, {減|へ}る, {上|あ}がる and {下|さ}がる. With に, the number is the new total: 100{人|にん}から150{人|にん}に{増|ふ}えた \"rose from 100 to 150\". With no particle, the number is the size of the change: 50{人|にん}{増|ふ}えた \"rose by 50\". Formal texts use the nouns {増加|ぞうか} and {減少|げんしょう}: {人口|じんこう}が{減少|げんしょう}している \"The population is falling\".",
+            "zhHant": "「{増|ふ}える」「{減|へ}る」「{上|あ}がる」「{下|さ}がる」前面的助詞要注意。用「に」時，數字是變化後的總數：「100{人|にん}から150{人|にん}に{増|ふ}えた」（從一百人增加到一百五十人）。不加助詞時，數字是變化的幅度：「50{人|にん}{増|ふ}えた」（增加了五十人）。正式的文章用名詞「{増加|ぞうか}」和「{減少|げんしょう}」：「{人口|じんこう}が{減少|げんしょう}している」（人口正在減少）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["2{倍|ばい}に{増|ふ}える", { "en": "to double", "zhHant": "增加到兩倍" }],
+            ["3{分|ぶん}の1に{減|へ}る", { "en": "to fall to a third", "zhHant": "減少到三分之一" }],
+            ["20％{増|ふ}える", { "en": "to rise by 20％", "zhHant": "增加 20％" }],
+            ["20％に{増|ふ}える", { "en": "to rise to 20％", "zhHant": "增加到 20％" }],
+            ["100{円|えん}{上|あ}がる", { "en": "to go up by 100 yen", "zhHant": "漲了一百日圓" }],
+            ["{増加|ぞうか}する／{減少|げんしょう}する", { "en": "to increase / to decrease (formal)", "zhHant": "增加／減少（正式）" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "この{町|まち}の{人口|じんこう}は、30{年|ねん}で{半分|はんぶん}に{減|へ}りました。", "en": "This town's population has halved in thirty years.", "zhHant": "這個城鎮的人口在三十年內減少了一半。" },
+            { "ja": "{外国|がいこく}からの{観光客|かんこうきゃく}は、{去年|きょねん}の2{倍|ばい}に{増|ふ}えました。", "en": "Visitors from abroad have doubled compared with last year.", "zhHant": "來自國外的觀光客增加到去年的兩倍。" },
+            { "ja": "{電気代|でんきだい}が{先月|せんげつ}より2,000{円|えん}{上|あ}がりました。", "en": "The electricity bill went up by 2,000 yen from last month.", "zhHant": "電費比上個月漲了兩千日圓。" },
+            { "ja": "{交通事故|こうつうじこ}は{少|すこ}しずつ{減少|げんしょう}しています。", "en": "Traffic accidents are slowly decreasing.", "zhHant": "交通事故正逐漸減少。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-05",
+          "ask": { "en": "Which sentence says the club went from 40 members to 60?", "zhHant": "哪一句是說社團從四十人變成六十人？" },
+          "options": [
+            "メンバーが40{人|にん}から60{人|にん}に{増|ふ}えた。",
+            "メンバーが60{人|にん}{増|ふ}えた。",
+            "メンバーが40{人|にん}{増|ふ}えて、60{人|にん}になった。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "から … に gives the old and the new totals: 40 to 60. 60{人|にん}{増|ふ}えた, with no particle, means it rose by 60, and 40{人|にん}{増|ふ}えて60{人|にん}になった means it rose by 40 to reach 60, so it started at 20.",
+            "zhHant": "「から…に」表示原本和變化後的總數：從四十變成六十。「60{人|にん}{増|ふ}えた」沒有助詞，表示增加了六十人；「40{人|にん}{増|ふ}えて60{人|にん}になった」是增加四十人後變成六十人，所以原本是二十人。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-06",
+          "ja": "{図書館|としょかん}の{利用者|りようしゃ}が、{去年|きょねん}の3{倍|ばい}（　）{増|ふ}えた。",
+          "options": ["に", "を", "で", "が"],
+          "answer": 0,
+          "translation": { "en": "The number of library users has tripled compared with last year.", "zhHant": "圖書館的使用者增加到去年的三倍。" },
+          "explain": {
+            "en": "〜{倍|ばい}に{増|ふ}える gives the new total as a multiple, so に. を, で and が cannot mark the result of {増|ふ}える; the subject that increases is already {利用者|りようしゃ}が.",
+            "zhHant": "「〜{倍|ばい}に{増|ふ}える」用倍數表示變化後的總數，所以用「に」。「を」「で」「が」都不能表示「{増|ふ}える」的結果；增加的主語已經是「{利用者|りようしゃ}が」了。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "limits-miman",
+      "title": { "en": "Limits: {以上|いじょう}, {以下|いか}, {未満|みまん}, を{超|こ}える", "zhHant": "界限：「{以上|いじょう}」「{以下|いか}」「{未満|みまん}」「を{超|こ}える」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 taught {以上|いじょう} \"… or more\" and {以下|いか} \"… or less\", which include the number itself, just as in Chinese. Japanese adds {未満|みまん} \"under, less than\", which does not include it: 18{歳|さい}{未満|みまん} means 17 and younger. You see it on rules, tickets and price lists.",
+            "zhHant": "N4 學過「{以上|いじょう}」和「{以下|いか}」，和中文一樣都包含那個數字本身。日語還有「{未満|みまん}」（未滿），不包含那個數字：「18{歳|さい}{未満|みまん}」是十七歲以下。規則、票券和價目表上常看到。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "For \"more than\" without the number itself, use 〜を{超|こ}える, \"to go over\": 1,000{人|にん}を{超|こ}える{人|ひと} \"more than 1,000 people\". Headlines shorten it to the suffix 〜{超|ちょう}: 1{万|まん}{人|にん}{超|ちょう}. {以上|いじょう} on its own also closes a list, a report or a speech, \"that's all\": {説明|せつめい}は{以上|いじょう}です. And {思|おも}った{以上|いじょう}に means \"more than I expected\".",
+            "zhHant": "要表示不包含該數字的『超過』，用「〜を{超|こ}える」：「1,000{人|にん}を{超|こ}える{人|ひと}」（超過一千人）。新聞標題常縮短成接尾詞「〜{超|ちょう}」：「1{万|まん}{人|にん}{超|ちょう}」。單獨的「{以上|いじょう}」也可以用在列表、報告或演講的最後，表示『以上，就是這些』：「{説明|せつめい}は{以上|いじょう}です」。「{思|おも}った{以上|いじょう}に」則是『比想像中更……』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Includes the number?", "zhHant": "包含該數字嗎？" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["18{歳|さい}{以上|いじょう}", { "en": "yes", "zhHant": "包含" }, { "en": "18 and over", "zhHant": "十八歲以上" }],
+            ["6{歳|さい}{以下|いか}", { "en": "yes", "zhHant": "包含" }, { "en": "6 and under", "zhHant": "六歲以下" }],
+            ["18{歳|さい}{未満|みまん}", { "en": "no", "zhHant": "不包含" }, { "en": "under 18 (17 and younger)", "zhHant": "未滿十八歲（十七歲以下）" }],
+            ["30{度|ど}を{超|こ}える", { "en": "no", "zhHant": "不包含" }, { "en": "over 30 degrees", "zhHant": "超過三十度" }],
+            ["1{万|まん}{人|にん}{超|ちょう}", { "en": "no", "zhHant": "不包含" }, { "en": "over 10,000 people (headlines)", "zhHant": "超過一萬人（新聞標題）" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "20{歳|さい}{未満|みまん}の{人|ひと}は、お{酒|さけ}を{飲|の}んではいけません。", "en": "People under 20 must not drink alcohol.", "zhHant": "未滿二十歲的人不可以喝酒。" },
+            { "ja": "{今日|きょう}は{気温|きおん}が35{度|ど}を{超|こ}えました。", "en": "Today the temperature went over 35 degrees.", "zhHant": "今天氣溫超過了三十五度。" },
+            { "ja": "{試験|しけん}は{思|おも}った{以上|いじょう}に{難|むずか}しかったです。", "en": "The exam was harder than I expected.", "zhHant": "考試比我想像的還難。" },
+            { "ja": "{報告|ほうこく}は{以上|いじょう}です。{何|なに}か{質問|しつもん}はありますか。", "en": "That's all for my report. Are there any questions?", "zhHant": "我的報告就到這裡。有什麼問題嗎？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-07",
+          "ask": { "en": "A sign at a museum says this. Who gets in free?", "zhHant": "博物館的告示寫著這句話。誰可以免費入場？" },
+          "ja": "12{歳|さい}{未満|みまん}は{無料|むりょう}です。",
+          "options": [
+            { "en": "Children aged 11 and under", "zhHant": "十一歲以下的兒童" },
+            { "en": "Children aged 12 and under", "zhHant": "十二歲以下的兒童" },
+            { "en": "People aged 12 and over", "zhHant": "十二歲以上的人" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Admission is free for children under 12.", "zhHant": "未滿十二歲免費。" },
+          "explain": {
+            "en": "{未満|みまん} does not include the number, so 12-year-olds pay and only children up to 11 are free. \"12 and under\" would be 12{歳|さい}{以下|いか}, and \"12 and over\" 12{歳|さい}{以上|いじょう}.",
+            "zhHant": "「{未満|みまん}」不包含該數字，所以十二歲要付費，只有十一歲以下免費。『十二歲以下』要說「12{歳|さい}{以下|いか}」，『十二歲以上』則是「12{歳|さい}{以上|いじょう}」。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-08",
+          "ask": { "en": "At the end of a presentation, the speaker says this. What does {以上|いじょう}です mean here?", "zhHant": "發表結束時，講者說了這句話。這裡的「{以上|いじょう}です」是什麼意思？" },
+          "ja": "{説明|せつめい}は{以上|いじょう}です。",
+          "options": [
+            { "en": "That's all; the explanation is finished.", "zhHant": "說明到此結束。" },
+            { "en": "There is more to explain.", "zhHant": "還有更多要說明。" },
+            { "en": "The explanation was the minimum.", "zhHant": "說明是最低限度的。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "That's all for my explanation.", "zhHant": "我的說明到此結束。" },
+          "explain": {
+            "en": "{以上|いじょう}です on its own closes a list, a report or a speech: \"that's all\". It does not promise more, and it says nothing about a minimum.",
+            "zhHant": "單獨的「{以上|いじょう}です」用在列表、報告或演講的最後，意思是『以上，就是這些』。它不表示還有更多，也和『最低限度』無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "buri-dai-rank",
+      "title": { "en": "〜ぶり, 〜{代|だい}, {第|だい}〜 and 〜{位|い}", "zhHant": "「〜ぶり」「〜{代|だい}」「{第|だい}〜」「〜{位|い}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "〜ぶり after a length of time means \"for the first time in that long\": 5{年|ねん}ぶりに{国|くに}に{帰|かえ}った \"I went back to my country for the first time in five years\". {久|ひさ}しぶり is the everyday word built on it. The grammar point 〜ぶり (N3 lesson 14) also covers its other meaning, \"the way someone does something\".",
+            "zhHant": "接在一段時間後面的「〜ぶり」表示『隔了這麼久才再……』：「5{年|ねん}ぶりに{国|くに}に{帰|かえ}った」（隔了五年才回國）。日常用語「{久|ひさ}しぶり」就是由它來的。N3 文法第 14 課的「〜ぶり」也說明了它的另一個意思：『……的樣子』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜{代|だい} after a round number groups ages into decades: 20{代|だい} \"in one's twenties\", 10{代|だい} \"in one's teens\". Years take 〜{年代|ねんだい} instead: 1990{年代|ねんだい} \"the 1990s\". After a noun, 〜{代|だい} means a charge: {電気代|でんきだい} \"the electricity bill\", {食事代|しょくじだい} \"the cost of meals\".",
+            "zhHant": "「〜{代|だい}」接在整數後面，把年齡按每十歲分組：「20{代|だい}」（二十幾歲）、「10{代|だい}」（十幾歲）。年份則用「〜{年代|ねんだい}」：「1990{年代|ねんだい}」（1990 年代）。接在名詞後面的「〜{代|だい}」是費用：「{電気代|でんきだい}」（電費）、「{食事代|しょくじだい}」（餐費）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{第|だい}〜 before a number makes an ordinal in formal names and titles: {第|だい}1{回|かい} \"the first (meeting, contest…)\", {第|だい}2{課|か} \"Lesson 2\". 〜{位|い} gives a place in a ranking: 1{位|い} \"first place\". In everyday speech, the N4 word 〜{番目|ばんめ} is used for a position in a row or a list.",
+            "zhHant": "數字前面加「{第|だい}〜」表示順序，用在正式的名稱和標題：「{第|だい}1{回|かい}」（第一屆、第一次）、「{第|だい}2{課|か}」（第二課）。「〜{位|い}」表示排名：「1{位|い}」（第一名）。日常口語中，排隊或清單中的位置則用 N4 學過的「〜{番目|ばんめ}」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            ["3{年|ねん}ぶり", { "en": "for the first time in three years", "zhHant": "隔了三年" }, "この{町|まち}で3{年|ねん}ぶりに{雪|ゆき}が{降|ふ}った。", { "en": "It snowed in this town for the first time in three years.", "zhHant": "這個城鎮隔了三年又下雪了。" }],
+            ["30{代|だい}", { "en": "in one's thirties", "zhHant": "三十幾歲" }, "{兄|あに}は30{代|だい}です。", { "en": "My older brother is in his thirties.", "zhHant": "我哥哥三十幾歲。" }],
+            ["1980{年代|ねんだい}", { "en": "the 1980s", "zhHant": "1980 年代" }, "1980{年代|ねんだい}の{音楽|おんがく}が{好|す}きです。", { "en": "I like music from the 1980s.", "zhHant": "我喜歡 1980 年代的音樂。" }],
+            ["{電話代|でんわだい}", { "en": "phone bill", "zhHant": "電話費" }, "{今月|こんげつ}は{電話代|でんわだい}が{高|たか}かった。", { "en": "My phone bill was high this month.", "zhHant": "這個月的電話費很貴。" }],
+            ["{第|だい}1{回|かい}", { "en": "the first (event)", "zhHant": "第一屆" }, "{第|だい}1{回|かい}の{大会|たいかい}は{東京|とうきょう}で{行|おこな}われた。", { "en": "The first tournament was held in Tokyo.", "zhHant": "第一屆大會在東京舉行。" }],
+            ["2{位|い}", { "en": "second place", "zhHant": "第二名" }, "{弟|おとうと}はマラソン{大会|たいかい}で2{位|い}になった。", { "en": "My younger brother came second in the marathon.", "zhHant": "我弟弟在馬拉松比賽中得了第二名。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-09",
+          "ja": "{大学|だいがく}を{卒業|そつぎょう}してから、10{年|ねん}（　）に{友達|ともだち}に{会|あ}いました。",
+          "options": ["ぶり", "{代|だい}", "{位|い}", "{倍|ばい}"],
+          "answer": 0,
+          "translation": { "en": "I met my friend for the first time in ten years since we graduated from university.", "zhHant": "大學畢業後，隔了十年才又見到朋友。" },
+          "explain": {
+            "en": "〜ぶりに after a length of time means \"for the first time in that long\". {代|だい} groups ages into decades, {位|い} is a place in a ranking, and {倍|ばい} means \"times as much\"; none of them makes sense after 10{年|ねん} here.",
+            "zhHant": "接在一段時間後面的「〜ぶりに」表示『隔了這麼久才再……』。「{代|だい}」是把年齡分組，「{位|い}」是排名，「{倍|ばい}」是倍數，接在這裡的「10{年|ねん}」後面都說不通。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-10",
+          "ask": { "en": "Someone is 34 years old. Which describes their age?", "zhHant": "某人三十四歲。哪一個說法描述他的年齡？" },
+          "options": ["30{代|だい}", "30{年代|ねんだい}", "3{代|だい}"],
+          "answer": 0,
+          "explain": {
+            "en": "Ages in decades take 〜{代|だい} after the round number: 30{代|だい} covers 30 to 39. 〜{年代|ねんだい} is for years (1930{年代|ねんだい}), and 3{代|だい} would mean \"three generations\", not an age.",
+            "zhHant": "年齡以十歲為單位時，在整數後面加「〜{代|だい}」：「30{代|だい}」是三十到三十九歲。「〜{年代|ねんだい}」用於年份（「1930{年代|ねんだい}」），「3{代|だい}」則是『三代』，不是年齡。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-11",
+          "ja": "{毎月|まいつき}の{電気|でんき}（　）は、{約|やく}5,000{円|えん}です。",
+          "options": ["{代|だい}", "{位|い}", "{割|わり}", "ぶり"],
+          "answer": 0,
+          "translation": { "en": "My monthly electricity bill is about 5,000 yen.", "zhHant": "每個月的電費大約五千日圓。" },
+          "explain": {
+            "en": "After a noun, 〜{代|だい} means a charge: {電気代|でんきだい} is the electricity bill. {位|い} is a place in a ranking, {割|わり} a tenth, and ぶり follows a length of time.",
+            "zhHant": "接在名詞後面的「〜{代|だい}」表示費用：「{電気代|でんきだい}」是電費。「{位|い}」是排名，「{割|わり}」是十分之一，「ぶり」要接在一段時間後面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-statistics",
+      "title": { "en": "Numbers in the news and in statistics", "zhHant": "新聞與統計中的數字" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "News reports and statistics pack many numbers into a few lines, always with the same set of words. Big numbers mix digits and kanji: 1{億|おく}2,000{万|まん}{人|にん}. Proportions are often given as \"one in …\": 3{人|にん}に1{人|にん} \"one in three people\". Comparisons use より or the N3 grammar point 〜に{比|くら}べて: {去年|きょねん}に{比|くら}べて{増|ふ}えた \"rose compared with last year\".",
+            "zhHant": "新聞報導和統計資料在短短幾行裡塞進很多數字，用的總是同一組詞。大數字常混合阿拉伯數字和漢字：「1{億|おく}2,000{万|まん}{人|にん}」。比例常用『幾人中有一人』的說法：「3{人|にん}に1{人|にん}」（每三人中有一人）。比較時用「より」或 N3 文法的「〜に{比|くら}べて」：「{去年|きょねん}に{比|くら}べて{増|ふ}えた」（和去年相比增加了）。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "{平均|へいきん}", "meaning": { "en": "average", "zhHant": "平均" } },
+            { "ja": "{合計|ごうけい}", "meaning": { "en": "total", "zhHant": "合計" } },
+            { "ja": "{最高気温|さいこうきおん}／{最低気温|さいていきおん}", "meaning": { "en": "the day's highest / lowest temperature", "zhHant": "最高氣溫／最低氣溫" } },
+            { "ja": "〜{件|けん}", "meaning": { "en": "counter for cases, incidents and items of business", "zhHant": "計算案件、事件、事項的量詞" }, "note": { "en": "{事故|じこ}が3{件|けん} \"three accidents\", {相談|そうだん}が1{件|けん} \"one enquiry\"", "zhHant": "「{事故|じこ}が3{件|けん}」（三起事故）、「{相談|そうだん}が1{件|けん}」（一件諮詢）" } },
+            { "ja": "〜{名|めい}", "meaning": { "en": "formal counter for people", "zhHant": "計算人數的正式量詞" }, "note": { "en": "Used in the news, on forms and by shop staff: {何名|なんめい}{様|さま}ですか \"How many people?\"", "zhHant": "用在新聞、表格和店員的用語中：「{何名|なんめい}{様|さま}ですか」（請問幾位？）" } },
+            { "ja": "〜{人|にん}に1{人|にん}", "meaning": { "en": "one in … people", "zhHant": "每……人中有一人" } }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨日|きのう}の{東京|とうきょう}の{最高気温|さいこうきおん}は36{度|ど}で、{今年|ことし}{一番|いちばん}の{暑|あつ}さになりました。", "en": "Yesterday's high in Tokyo was 36 degrees, the hottest day of the year so far.", "zhHant": "東京昨天的最高氣溫是三十六度，是今年最熱的一天。" },
+            { "ja": "{今年|ことし}、{市内|しない}で{起|お}きた{交通事故|こうつうじこ}は{合計|ごうけい}120{件|けん}でした。", "en": "This year there were 120 traffic accidents in the city in total.", "zhHant": "今年市內發生的交通事故合計一百二十起。" },
+            { "ja": "この{会社|かいしゃ}の{社員|しゃいん}の{平均|へいきん}{年齢|ねんれい}は35{歳|さい}です。", "en": "The average age of this company's employees is 35.", "zhHant": "這家公司員工的平均年齡是三十五歲。" },
+            { "ja": "この{町|まち}では、3{人|にん}に1{人|にん}が65{歳|さい}{以上|いじょう}です。", "en": "In this town, one in three people is 65 or older.", "zhHant": "在這個城鎮，每三人就有一人是六十五歲以上。" },
+            { "ja": "{会場|かいじょう}には{約|やく}300{名|めい}が{集|あつ}まりました。", "en": "About 300 people gathered at the venue.", "zhHant": "會場聚集了大約三百人。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-numbers-12",
+          "ask": { "en": "What percentage of the town's people are from abroad?", "zhHant": "這個城鎮有百分之多少的人來自國外？" },
+          "ja": "この{町|まち}では、5{人|にん}に1{人|にん}が{外国人|がいこくじん}です。",
+          "options": [
+            { "en": "20％", "zhHant": "20％" },
+            { "en": "5％", "zhHant": "5％" },
+            { "en": "50％", "zhHant": "50％" }
+          ],
+          "answer": 0,
+          "translation": { "en": "In this town, one in five people is a foreign national.", "zhHant": "在這個城鎮，每五人就有一人是外國人。" },
+          "explain": {
+            "en": "5{人|にん}に1{人|にん} is one person out of every five, which is 20％. 5％ would be 20{人|にん}に1{人|にん}, and 50％ would be 2{人|にん}に1{人|にん}.",
+            "zhHant": "「5{人|にん}に1{人|にん}」是每五人中有一人，也就是 20％。5％ 是「20{人|にん}に1{人|にん}」，50％ 則是「2{人|にん}に1{人|にん}」。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-13",
+          "ja": "{昨日|きのう}、{市内|しない}で{火事|かじ}が3（　）ありました。",
+          "options": ["{件|けん}", "{名|めい}", "{位|い}", "{割|わり}"],
+          "answer": 0,
+          "translation": { "en": "Yesterday there were three fires in the city.", "zhHant": "昨天市內發生了三起火災。" },
+          "explain": {
+            "en": "Incidents such as fires and accidents are counted with 〜{件|けん}. 〜{名|めい} counts people, 〜{位|い} is a place in a ranking, and 〜{割|わり} is a tenth.",
+            "zhHant": "火災、事故等事件用「〜{件|けん}」來數。「〜{名|めい}」是數人，「〜{位|い}」是排名，「〜{割|わり}」是十分之一。"
+          }
+        },
+        {
+          "id": "n3-q-numbers-14",
+          "ask": { "en": "You phone a restaurant to book a table, and the staff member asks this. What are they asking?", "zhHant": "你打電話到餐廳訂位，店員這樣問。他在問什麼？" },
+          "ja": "{何名|なんめい}{様|さま}でしょうか。",
+          "options": [
+            { "en": "How many people are in your party?", "zhHant": "請問有幾位？" },
+            { "en": "What is your name?", "zhHant": "請問您貴姓？" },
+            { "en": "What time will you come?", "zhHant": "請問您幾點來？" }
+          ],
+          "answer": 0,
+          "translation": { "en": "How many people will there be?", "zhHant": "請問有幾位？" },
+          "explain": {
+            "en": "Here {名|めい} is the formal counter for people, so {何名|なんめい}{様|さま} asks how many guests. To ask your name, staff say お{名前|なまえ}は…, and to ask the time, {何時|なんじ}に….",
+            "zhHant": "這裡的「{名|めい}」是計算人數的正式量詞，所以「{何名|なんめい}{様|さま}」是問有幾位客人。問名字時店員會說「お{名前|なまえ}は…」，問時間則說「{何時|なんじ}に…」。"
+          }
+        }
+      ]
+    }
+  ]
+}

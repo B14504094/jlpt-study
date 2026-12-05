@@ -1,0 +1,128 @@
+[
+  {
+    "id": "n3-ls-022",
+    "format": "utterance",
+    "title": { "en": "Asking a senior to check", "zhHant": "請前輩幫忙看" },
+    "setup": "{会社|かいしゃ}で{書類|しょるい}を{作|つく}りました。おかしいところがないか、{先輩|せんぱい}に{確認|かくにん}してほしいです。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "お{忙|いそが}しいところすみません。この{書類|しょるい}、{見|み}ていただけないでしょうか。",
+      "お{忙|いそが}しいところすみません。この{書類|しょるい}、{見|み}せていただけないでしょうか。",
+      "お{忙|いそが}しいところすみません。この{書類|しょるい}、もうご{覧|らん}になりましたか。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "You made a document at work. You want your senior colleague to check that there is nothing wrong with it. What do you say?\n1. Sorry to bother you when you're busy. Could you take a look at this document?\n2. Sorry to bother you when you're busy. Could you let me see this document?\n3. Sorry to bother you when you're busy. Have you already seen this document?",
+      "zhHant": "你在公司做好了一份文件，希望前輩幫你確認有沒有奇怪的地方。這時候要說什麼？\n1. 百忙之中不好意思，可以請您幫我看一下這份文件嗎？\n2. 百忙之中不好意思，可以讓我看一下這份文件嗎？\n3. 百忙之中不好意思，這份文件您已經看過了嗎？"
+    },
+    "explain": {
+      "en": "〜ていただけないでしょうか is a very polite way to ask someone to do something for you, so {見|み}ていただけないでしょうか asks your senior to look at the document. {見|み}せていただけないでしょうか sounds almost the same but means 'could you show it to me?', as if the document were your senior's. ご{覧|らん}になりましたか only asks whether they have already seen it.",
+      "zhHant": "「〜ていただけないでしょうか」是非常客氣地請對方為自己做某事，所以「{見|み}ていただけないでしょうか」是請前輩看文件。「{見|み}せていただけないでしょうか」聽起來很像，但意思是『可以給我看嗎』，好像文件是前輩的一樣。「ご{覧|らん}になりましたか」只是問對方是否已經看過。"
+    }
+  },
+  {
+    "id": "n3-ls-023",
+    "format": "utterance",
+    "title": { "en": "Turning down an invitation", "zhHant": "婉拒邀約" },
+    "setup": "{課長|かちょう}に、{週末|しゅうまつ}の{食事|しょくじ}に{誘|さそ}われました。でも、その{日|ひ}は{用事|ようじ}があって{行|い}けません。{課長|かちょう}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "お{誘|さそ}いありがとうございます。ぜひご{一緒|いっしょ}させてください。",
+      "その{日|ひ}は{用事|ようじ}があるから、{行|い}けないよ。",
+      "お{誘|さそ}いありがとうございます。ただ、その{日|ひ}はちょっと{用事|ようじ}がありまして。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Your section manager has invited you to dinner this weekend. But you have something to do that day and can't go. What do you say to your manager?\n1. Thank you for inviting me. I'd love to join you.\n2. I've got something on that day, so I can't go.\n3. Thank you for inviting me. It's just that I have something to do that day...",
+      "zhHant": "課長邀你週末一起吃飯，但那天你有事不能去。這時候要對課長說什麼？\n1. 謝謝您的邀請，請務必讓我一起去。\n2. 那天我有事，所以不能去啦。\n3. 謝謝您的邀請。只是那天剛好有點事……"
+    },
+    "explain": {
+      "en": "A polite refusal thanks the person first and then gives the reason without finishing the sentence: ただ、その{日|ひ}はちょっと{用事|ようじ}がありまして. Leaving 'so I can't go' unsaid sounds softer. Option 1 accepts the invitation, and option 2 does refuse, but 〜から、{行|い}けないよ is casual speech you would only use with a friend, not with your manager.",
+      "zhHant": "禮貌的拒絕會先道謝，再說出理由，但不把話說完：「ただ、その{日|ひ}はちょっと{用事|ようじ}がありまして」。不直接說『所以不能去』，聽起來比較委婉。選項1是接受邀請；選項2雖然是拒絕，但「〜から、{行|い}けないよ」是對朋友說的口語，不能對課長這樣說。"
+    }
+  },
+  {
+    "id": "n3-ls-024",
+    "format": "utterance",
+    "title": { "en": "Late for a meeting", "zhHant": "見面遲到" },
+    "setup": "ほかの{会社|かいしゃ}の{人|ひと}と{会|あ}う{約束|やくそく}がありましたが、{電車|でんしゃ}が{止|と}まって、{遅|おく}れて{着|つ}きました。{相手|あいて}の{人|ひと}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "{大変|たいへん}{申|もう}し{訳|わけ}ございません。{遅|おく}れてしまうかもしれません。",
+      "{大変|たいへん}お{待|ま}たせいたしました。{遅|おそ}くなって{申|もう}し{訳|わけ}ございません。",
+      "どうぞお{気|き}になさらないでください。わたしも{今|いま}{来|き}たところです。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "You had an appointment with someone from another company, but the train stopped and you arrived late. What do you say to that person?\n1. I'm terribly sorry. I may be late.\n2. I'm terribly sorry to have kept you waiting. I apologize for being late.\n3. Please don't worry about it. I've only just arrived myself.",
+      "zhHant": "你和別家公司的人約好見面，但電車停駛，你晚到了。這時候要對對方說什麼？\n1. 非常抱歉，我可能會遲到。\n2. 讓您久等了，這麼晚才到，非常抱歉。\n3. 請不要放在心上，我也是剛到而已。"
+    },
+    "explain": {
+      "en": "You have already arrived, so you apologize for the waiting that has already happened: お{待|ま}たせいたしました and {遅|おそ}くなって{申|もう}し{訳|わけ}ございません. Option 1 is what you would say on the phone before you arrive (〜かもしれません is about what may happen), and option 3 is what the person who was waiting says to put you at ease.",
+      "zhHant": "你已經到了，所以要為已經讓對方等待道歉：「お{待|ま}たせいたしました」「{遅|おそ}くなって{申|もう}し{訳|わけ}ございません」。選項1是還沒到的時候打電話說的（「〜かもしれません」說的是之後可能發生的事）；選項3是等人的那一方為了讓對方安心而說的話。"
+    }
+  },
+  {
+    "id": "n3-ls-025",
+    "format": "utterance",
+    "title": { "en": "Asking for a day off", "zhHant": "請假" },
+    "setup": "アルバイトをしている{店|みせ}で、{来週|らいしゅう}の{土曜日|どようび}に{休|やす}みたいです。{店長|てんちょう}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "すみません、{来週|らいしゅう}の{土曜日|どようび}、{休|やす}ませていただけないでしょうか。",
+      "すみません、{来週|らいしゅう}の{土曜日|どようび}は、お{休|やす}みになりますか。",
+      "すみません、{来週|らいしゅう}の{土曜日|どようび}、{休|やす}まなければなりませんか。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "You want to take next Saturday off from the shop where you work part-time. What do you say to the manager?\n1. Excuse me, could you let me take next Saturday off?\n2. Excuse me, will you be taking next Saturday off?\n3. Excuse me, do I have to take next Saturday off?",
+      "zhHant": "你想跟打工的店請下週六的假。這時候要對店長說什麼？\n1. 不好意思，下週六可以讓我請假嗎？\n2. 不好意思，請問您下週六休息嗎？\n3. 不好意思，下週六我一定要休息嗎？"
+    },
+    "explain": {
+      "en": "〜させていただけないでしょうか politely asks for permission to do something yourself, so {休|やす}ませていただけないでしょうか asks to be allowed to take the day off. お{休|やす}みになりますか is honorific language about the manager's own day off, and {休|やす}まなければなりませんか asks whether you are required to be off, which is not what you want to say.",
+      "zhHant": "「〜させていただけないでしょうか」是禮貌地請求讓自己做某事，「{休|やす}ませていただけないでしょうか」就是請店長讓你休假。「お{休|やす}みになりますか」是用尊敬語問店長自己要不要休息；「{休|やす}まなければなりませんか」是問自己是不是非休不可，跟你想說的意思不一樣。"
+    }
+  },
+  {
+    "id": "n3-ls-026",
+    "format": "utterance",
+    "title": { "en": "A busy colleague", "zhHant": "忙碌的同事" },
+    "setup": "{同僚|どうりょう}が{仕事|しごと}をたくさん{抱|かか}えて、{忙|いそが}しそうです。{自分|じぶん}の{仕事|しごと}は{終|お}わったので、{手伝|てつだ}いたいです。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "{大変|たいへん}そうですね。わたしの{仕事|しごと}も{手伝|てつだ}ってもらえませんか。",
+      "{大変|たいへん}そうですね。よかったら、{何|なに}か{手伝|てつだ}いましょうか。",
+      "{大変|たいへん}そうですね。{早|はや}く{終|お}わるといいですね。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "A colleague has a lot of work and looks busy. Your own work is finished, so you want to help. What do you say?\n1. That looks tough. Could you help me with my work too?\n2. That looks tough. If you like, shall I help with something?\n3. That looks tough. I hope you finish soon.",
+      "zhHant": "同事手上有很多工作，看起來很忙。你自己的工作已經做完了，想幫忙。這時候要說什麼？\n1. 看起來好辛苦喔。可以也幫我做我的工作嗎？\n2. 看起來好辛苦喔。不嫌棄的話，我來幫點忙吧？\n3. 看起來好辛苦喔。希望你能早點做完。"
+    },
+    "explain": {
+      "en": "〜ましょうか offers to do something for the other person: {何|なに}か{手伝|てつだ}いましょうか (shall I help with something?). Option 1 does the opposite and asks the busy colleague to help you, and option 3 is kind (〜といいですね means 'I hope'), but it does not offer any help.",
+      "zhHant": "「〜ましょうか」是主動提出要為對方做某事：「{何|なに}か{手伝|てつだ}いましょうか」（我來幫點忙吧）。選項1正好相反，是請忙碌的同事幫你；選項3雖然很體貼（「〜といいですね」是『希望…』），但並沒有說要幫忙。"
+    }
+  },
+  {
+    "id": "n3-ls-027",
+    "format": "utterance",
+    "title": { "en": "Good news from a friend", "zhHant": "朋友的好消息" },
+    "setup": "{友達|ともだち}が、ずっと{行|い}きたかった{大学|だいがく}に{合格|ごうかく}しました。{友達|ともだち}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": [
+      "{合格|ごうかく}するといいね。{毎日|まいにち}がんばってるもんね。",
+      "{残念|ざんねん}だったね。でも、{毎日|まいにち}がんばってたもんね。",
+      "{合格|ごうかく}おめでとう。{毎日|まいにち}がんばってたもんね。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Your friend got into the university they had always wanted to go to. What do you say to your friend?\n1. I hope you pass. You've been working hard every day, after all.\n2. That's too bad. But you worked hard every day.\n3. Congratulations on passing! You worked hard every day, after all.",
+      "zhHant": "朋友考上了一直很想讀的大學。這時候要對朋友說什麼？\n1. 希望你考上。畢竟你每天都很努力嘛。\n2. 真可惜。不過你每天都很努力呢。\n3. 恭喜你考上！畢竟你每天都那麼努力嘛。"
+    },
+    "explain": {
+      "en": "Your friend has already passed, so you congratulate them: {合格|ごうかく}おめでとう. 〜するといいね in option 1 ('I hope you pass') is said before the results come out, and {残念|ざんねん}だったね comforts someone who did not pass. All three end with もんね, which gives a reason in casual speech ('after all, you…').",
+      "zhHant": "朋友已經考上了，所以要說「{合格|ごうかく}おめでとう」（恭喜考上）。選項1的「〜するといいね」（希望你考上）是放榜前說的；「{残念|ざんねん}だったね」是安慰沒考上的人。三個選項最後的「もんね」都是口語中說明理由的說法（『畢竟你…嘛』）。"
+    }
+  }
+]

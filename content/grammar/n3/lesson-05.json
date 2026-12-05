@@ -1,0 +1,543 @@
+[
+  {
+    "id": "n3-g-029",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜わけだ",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + な・である + わけだ",
+    "meaning": {
+      "en": "that's why; no wonder; so it means",
+      "zhHant": "難怪…；也就是說…"
+    },
+    "explanation": {
+      "en": "わけだ presents a conclusion that follows naturally from the facts. When you learn a reason, it means 'no wonder' or 'so that's why': 窓が開いていたのか。寒いわけだ ('The window was open? No wonder it's cold'). It also restates something or works out what it comes to: 毎日二時間なら、一週間で十四時間勉強するわけだ ('so that makes fourteen hours a week'). It often comes with だから, それで or つまり.",
+      "zhHant": "「わけだ」表示從事實自然得出的結論。得知原因時，意思是『難怪…』『原來如此』：「窓が開いていたのか。寒いわけだ」（原來窗戶開著，難怪這麼冷）。也可以用來換句話說，或推算出結果：「毎日二時間なら、一週間で十四時間勉強するわけだ」（每天兩小時的話，一週就是讀十四小時）。常和「だから」「それで」「つまり」一起用。"
+    },
+    "notes": {
+      "en": "Compare はずだ (N4): はずだ is what you expect before you check, わけだ is the conclusion you reach once you know the reason. Chinese 難怪／怪不得 fits the first use and 也就是說 the second. Mind the connection: nouns take な or である (休みなわけだ), not だ (✗ 休みだわけだ). It is used in speech and writing; わけです is the polite form.",
+      "zhHant": "請和 N4 的「はずだ」比較：「はずだ」是確認之前的預期，「わけだ」則是知道原因之後得到的結論。中文的『難怪』『怪不得』對應第一種用法，『也就是說』對應第二種用法。注意接續：名詞要加「な」或「である」（「休みなわけだ」），不能加「だ」（✗「休みだわけだ」）。口語、書面都能用，禮貌形是「わけです」。"
+    },
+    "keys": ["わけ"],
+    "examples": [
+      {
+        "ja": "「田中さん、十年もアメリカに住んでいたそうですよ。」「それで英語が上手なわけですね。」",
+        "furigana": "「{田中|たなか}さん、{十年|じゅうねん}もアメリカに{住|す}んでいたそうですよ。」「それで{英語|えいご}が{上手|じょうず}なわけですね。」",
+        "en": "\"I hear Mr. Tanaka lived in America for ten years.\" \"So that's why his English is so good.\"",
+        "zhHant": "「聽說田中先生在美國住了十年。」「難怪他英文那麼好。」"
+      },
+      {
+        "ja": "窓が開いていたんですね。寒いわけです。",
+        "furigana": "{窓|まど}が{開|あ}いていたんですね。{寒|さむ}いわけです。",
+        "en": "So the window was open. No wonder it's cold.",
+        "zhHant": "原來窗戶開著啊，難怪這麼冷。"
+      },
+      {
+        "ja": "毎日二時間ずつ練習すれば、一週間で十四時間練習するわけです。",
+        "furigana": "{毎日|まいにち}{二時間|にじかん}ずつ{練習|れんしゅう}すれば、{一週間|いっしゅうかん}で{十四時間|じゅうよじかん}{練習|れんしゅう}するわけです。",
+        "en": "If you practice two hours every day, that comes to fourteen hours a week.",
+        "zhHant": "每天練習兩小時的話，一週就等於練習了十四個小時。"
+      },
+      {
+        "ja": "つまり、来月から給料が下がるわけですか。",
+        "furigana": "つまり、{来月|らいげつ}から{給料|きゅうりょう}が{下|さ}がるわけですか。",
+        "en": "So what you're saying is, my pay is going down from next month?",
+        "zhHant": "也就是說，從下個月開始薪水要減少了嗎？"
+      }
+    ],
+    "similar": ["n4-g-049", "n3-g-030", "n3-g-031"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「昨日は三時間しか寝ていないんです。」「だから眠そうな（　）ですね。」",
+        "furigana": "「{昨日|きのう}は{三時間|さんじかん}しか{寝|ね}ていないんです。」「だから{眠|ねむ}そうな（　）ですね。」",
+        "options": ["こと", "わけ", "ところ", "ため"],
+        "answer": 1,
+        "en": "\"I only slept three hours last night.\" \"So that's why you look sleepy.\"",
+        "zhHant": "「我昨天只睡了三個小時。」「難怪你看起來很睏。」"
+      },
+      {
+        "kind": "form",
+        "ja": "一時間千円のアルバイトを毎日五時間しているので、一日に五千円（　）。",
+        "furigana": "{一時間|いちじかん}{千円|せんえん}のアルバイトを{毎日|まいにち}{五時間|ごじかん}しているので、{一日|いちにち}に{五千円|ごせんえん}（　）。",
+        "options": ["もらえるわけです", "もらえるわけではありません", "もらえるわけがありません", "もらえるわけにはいきません"],
+        "answer": 0,
+        "en": "I work five hours a day at a part-time job that pays 1,000 yen an hour, so that means I get 5,000 yen a day.",
+        "zhHant": "我每天做五個小時時薪一千日圓的打工，也就是說一天可以賺五千日圓。"
+      },
+      {
+        "kind": "form",
+        "ja": "電車がすいていますね。ああ、学校が夏休み（　）わけですね。",
+        "furigana": "{電車|でんしゃ}がすいていますね。ああ、{学校|がっこう}が{夏休|なつやす}み（　）わけですね。",
+        "options": ["だ", "な", "で", "に"],
+        "answer": 1,
+        "en": "The train is pretty empty. Oh, that's because schools are on summer vacation.",
+        "zhHant": "電車好空喔。啊，原來是學校在放暑假。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{家|いえ}から{会社|かいしゃ}まで{二時間|にじかん}もかかるなら、",
+        "pieces": ["{早|はや}く", "{出|で}かけ", "なければならない", "わけ"],
+        "suffix": "ですね。",
+        "en": "If it takes two hours from home to the office, that means you have to leave early.",
+        "zhHant": "從家裡到公司要花兩個小時的話，也就是說必須很早出門呢。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-030",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜わけではない",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + な・という + わけではない",
+    "meaning": {
+      "en": "it doesn't mean that; not necessarily; it's not that",
+      "zhHant": "並不是…；並非…；不一定…"
+    },
+    "explanation": {
+      "en": "わけではない denies a conclusion the listener might draw, without denying everything: 肉が嫌いなわけではありません ('It's not that I dislike meat'). With words such as いつも, 全部 or 誰でも it makes a partial negative: 高い店がいつもおいしいわけではない ('Expensive restaurants aren't always good'). In conversation it becomes わけじゃない.",
+      "zhHant": "「わけではない」用來否定對方可能推出的結論，但不是全盤否定：「肉が嫌いなわけではありません」（我並不是討厭吃肉）。和「いつも」「全部」「誰でも」等詞一起用時，表示部分否定：「高い店がいつもおいしいわけではない」（貴的店不一定都好吃）。口語中說成「わけじゃない」。"
+    },
+    "notes": {
+      "en": "It is softer than a plain negative and is often used to explain yourself politely: 行きたくない is blunt, while 行きたくないわけではないんですが… ('It's not that I don't want to go, but …') leaves room for a reason. Don't mix it up with わけがない ('there's no way'), which is a strong, complete denial. Chinese 並不是… and English 'it's not that …' match it closely; Chinese speakers often just use ない, which can sound too direct.",
+      "zhHant": "它比單純的否定委婉，常用來客氣地說明自己的情況：「行きたくない」很直接，「行きたくないわけではないんですが…」（我並不是不想去，只是…）則保留了說明理由的空間。不要和表示『不可能』、全面否定的「わけがない」混淆。中文的『並不是…』、英文的『it's not that …』都很接近；中文母語者常直接用「ない」，有時會顯得太直接。"
+    },
+    "keys": ["わけでは(ない|ありません)|わけじゃない"],
+    "examples": [
+      {
+        "ja": "肉が嫌いなわけではありませんが、今日は野菜が食べたい気分です。",
+        "furigana": "{肉|にく}が{嫌|きら}いなわけではありませんが、{今日|きょう}は{野菜|やさい}が{食|た}べたい{気分|きぶん}です。",
+        "en": "It's not that I dislike meat, but today I feel like eating vegetables.",
+        "zhHant": "我並不是討厭吃肉，只是今天想吃蔬菜。"
+      },
+      {
+        "ja": "値段が高い店が、いつもおいしいわけではありません。",
+        "furigana": "{値段|ねだん}が{高|たか}い{店|みせ}が、いつもおいしいわけではありません。",
+        "en": "Expensive restaurants aren't always good.",
+        "zhHant": "價格貴的店並不一定都好吃。"
+      },
+      {
+        "ja": "行きたくないわけじゃないけど、今週はちょっと忙しいんだ。",
+        "furigana": "{行|い}きたくないわけじゃないけど、{今週|こんしゅう}はちょっと{忙|いそが}しいんだ。",
+        "en": "It's not that I don't want to go, but I'm a bit busy this week.",
+        "zhHant": "我不是不想去，只是這星期有點忙。"
+      },
+      {
+        "ja": "会社を辞めたいわけではないんです。少し休みたいだけです。",
+        "furigana": "{会社|かいしゃ}を{辞|や}めたいわけではないんです。{少|すこ}し{休|やす}みたいだけです。",
+        "en": "It's not that I want to quit the company. I just want to take a short break.",
+        "zhHant": "我並不是想辭職，只是想稍微休息一下而已。"
+      }
+    ],
+    "similar": ["n3-g-031", "n3-g-034", "n3-g-027"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎日お弁当を作っていますが、料理が（　）わけではありません。外で食べるとお金がかかるからです。",
+        "furigana": "{毎日|まいにち}お{弁当|べんとう}を{作|つく}っていますが、{料理|りょうり}が（　）わけではありません。{外|そと}で{食|た}べるとお{金|かね}がかかるからです。",
+        "options": ["{好|す}きだ", "{好|す}きの", "{好|す}きな", "{好|す}き"],
+        "answer": 2,
+        "en": "I make my own lunch every day, but it's not that I like cooking. It's because eating out costs money.",
+        "zhHant": "我每天都自己做便當，但並不是因為喜歡做菜，而是因為在外面吃很花錢。"
+      },
+      {
+        "kind": "form",
+        "ja": "この本は難しいですが、全然（　）。少しはわかります。",
+        "furigana": "この{本|ほん}は{難|むずか}しいですが、{全然|ぜんぜん}（　）。{少|すこ}しはわかります。",
+        "options": ["わからないわけではありません", "わかるわけです", "わからないわけにはいきません", "わかるわけがありません"],
+        "answer": 0,
+        "en": "This book is difficult, but it's not that I can't understand it at all. I understand some of it.",
+        "zhHant": "這本書雖然很難，但也不是完全看不懂，多少看得懂一些。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{料理|りょうり}は",
+        "pieces": ["{苦手|にがて}", "な", "わけでは", "ない"],
+        "suffix": "んですが、{最近|さいきん}は{忙|いそが}しくて{作|つく}れません。",
+        "en": "It's not that I'm bad at cooking, but I've been too busy to cook lately.",
+        "zhHant": "我並不是不會做菜，只是最近太忙沒辦法做。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-031",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜わけがない",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + な・の + わけがない",
+    "meaning": {
+      "en": "there's no way that; cannot possibly",
+      "zhHant": "不可能…；哪有可能…"
+    },
+    "explanation": {
+      "en": "わけがない is a strong denial based on what the speaker knows: あんなに練習したんだから、負けるわけがない ('After all that practice, there's no way we'll lose'). It expresses the speaker's firm, often emotional judgment. The polite form is わけがありません, and in casual speech が is often dropped: わけない.",
+      "zhHant": "「わけがない」根據說話者所知道的情況，強烈地否定某件事的可能性：「あんなに練習したんだから、負けるわけがない」（練習了那麼多，不可能會輸）。表達的是說話者堅定、常帶感情的判斷。禮貌形是「わけがありません」，口語中常省略「が」，說成「わけない」。"
+    },
+    "notes": {
+      "en": "It is very close to はずがない (N4); はずがない sounds calmer and more logical, わけがない more emotional and conversational. Don't confuse it with わけではない, which denies only part of an idea: 嫌いなわけではない 'it's not that I dislike it' vs 嫌いなわけがない 'there's no way I'd dislike it'. Chinese 不可能／怎麼可能 fits well; because it is so strong, take care when using it to reject someone else's opinion.",
+      "zhHant": "它和 N4 的「はずがない」非常接近；「はずがない」聽起來比較冷靜、有邏輯，「わけがない」則比較帶感情、口語。不要和只否定一部分的「わけではない」混淆：「嫌いなわけではない」是『並不是討厭』，「嫌いなわけがない」是『不可能討厭』。中文的『不可能』『怎麼可能』很貼切；因為語氣很強，用來否定別人的意見時要小心。"
+    },
+    "keys": ["わけが(ない|ありません)", "わけない"],
+    "examples": [
+      {
+        "ja": "あの店はいつも人がいっぱいだから、まずいわけがありません。",
+        "furigana": "あの{店|みせ}はいつも{人|ひと}がいっぱいだから、まずいわけがありません。",
+        "en": "That restaurant is always packed, so there's no way the food is bad.",
+        "zhHant": "那家店總是擠滿了人，不可能難吃。"
+      },
+      {
+        "ja": "こんなに難しい問題、一時間で解けるわけがないよ。",
+        "furigana": "こんなに{難|むずか}しい{問題|もんだい}、{一時間|いちじかん}で{解|と}けるわけがないよ。",
+        "en": "There's no way anyone can solve a problem this hard in an hour.",
+        "zhHant": "這麼難的題目，不可能一個小時就解出來啦。"
+      },
+      {
+        "ja": "毎日あんなに練習しているんだから、田中さんが負けるわけがありません。",
+        "furigana": "{毎日|まいにち}あんなに{練習|れんしゅう}しているんだから、{田中|たなか}さんが{負|ま}けるわけがありません。",
+        "en": "Ms. Tanaka practices that hard every day, so there's no way she'll lose.",
+        "zhHant": "田中小姐每天那麼努力練習，不可能會輸的。"
+      },
+      {
+        "ja": "まだ五歳の子どもに、こんな重い荷物が持てるわけないでしょう。",
+        "furigana": "まだ{五歳|ごさい}の{子|こ}どもに、こんな{重|おも}い{荷物|にもつ}が{持|も}てるわけないでしょう。",
+        "en": "How could a five-year-old possibly carry such heavy bags?",
+        "zhHant": "才五歲的孩子，怎麼可能拿得動這麼重的行李？"
+      }
+    ],
+    "similar": ["n4-g-049", "n3-g-030", "n3-g-064"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "日曜日だから、銀行が（　）わけがないよ。",
+        "furigana": "{日曜日|にちようび}だから、{銀行|ぎんこう}が（　）わけがないよ。",
+        "options": ["{開|あ}いていて", "{開|あ}いている", "{開|あ}き", "{開|あ}いています"],
+        "answer": 1,
+        "en": "It's Sunday, so there's no way the bank is open.",
+        "zhHant": "今天是星期天，銀行不可能有開啦。"
+      },
+      {
+        "kind": "form",
+        "ja": "このレストランは予約しないと入れないから、今から行っても（　）。",
+        "furigana": "このレストランは{予約|よやく}しないと{入|はい}れないから、{今|いま}から{行|い}っても（　）。",
+        "options": ["{入|はい}れるわけだ", "{入|はい}れないわけではない", "{入|はい}れるわけがない", "{入|はい}れないことはない"],
+        "answer": 2,
+        "en": "You can't get into this restaurant without a reservation, so there's no way we'll get in if we go now.",
+        "zhHant": "這家餐廳不預約就進不去，所以現在去也不可能進得去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あんなに{遠|とお}い{所|ところ}まで{一日|いちにち}で",
+        "pieces": ["{歩|ある}いて", "{行|い}ける", "わけが", "ない"],
+        "suffix": "でしょう。",
+        "en": "There's no way you could walk all the way to a place that far in one day.",
+        "zhHant": "那麼遠的地方，怎麼可能一天就走得到？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-032",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜わけにはいかない",
+    "formation": "V辞書形 + わけにはいかない／Vない形 + ないわけにはいかない",
+    "meaning": {
+      "en": "cannot (for social or moral reasons); (with ない) have to",
+      "zhHant": "（基於情理、責任）不能…；（接「ない」形）不得不…"
+    },
+    "explanation": {
+      "en": "わけにはいかない means that you could do something, but duty, common sense or your relationships won't allow it: 明日は大事な会議があるから、休むわけにはいかない ('There's an important meeting tomorrow, so I can't take the day off'). After the ない-form it means you have no choice but to do it: 先輩に誘われたら、行かないわけにはいかない ('If a senior invites me, I can't not go'). The polite form is わけにはいきません.",
+      "zhHant": "「わけにはいかない」表示實際上做得到，但因為責任、常理或人際關係而不能做：「明日は大事な会議があるから、休むわけにはいかない」（明天有重要的會議，所以不能請假）。接在「ない」形後面，表示不做不行、不得不做：「先輩に誘われたら、行かないわけにはいかない」（前輩邀約的話，總不能不去）。禮貌形是「わけにはいきません」。"
+    },
+    "notes": {
+      "en": "Compare the negative potential: 行けない means you are unable (no time, no money), while 行くわけにはいかない means you could, but it wouldn't be right. So it is not used for physical inability (✗ 足が痛くて走るわけにはいかない → 走れない). Chinese 總不能… and 不能不… / 不得不… are good matches, and English 'I can't very well …' has the same feeling. It is used in speech and writing.",
+      "zhHant": "請和可能形的否定比較：「行けない」是能力上或條件上做不到（沒時間、沒錢），「行くわけにはいかない」則是做得到，但這樣做不應該。所以不能用在身體上的做不到（✗「足が痛くて走るわけにはいかない」→「走れない」）。中文的『總不能…』『不能不…』『不得不…』都很接近。口語、書面都能用。"
+    },
+    "keys": ["わけにはいかない|わけにはいきません"],
+    "examples": [
+      {
+        "ja": "明日は大事な会議があるので、熱があっても休むわけにはいきません。",
+        "furigana": "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるので、{熱|ねつ}があっても{休|やす}むわけにはいきません。",
+        "en": "There's an important meeting tomorrow, so I can't take the day off even if I have a fever.",
+        "zhHant": "明天有重要的會議，就算發燒也不能請假。"
+      },
+      {
+        "ja": "お客さんとの約束だから、遅れるわけにはいかない。",
+        "furigana": "お{客|きゃく}さんとの{約束|やくそく}だから、{遅|おく}れるわけにはいかない。",
+        "en": "It's an appointment with a client, so I can't be late.",
+        "zhHant": "這是和客戶的約，總不能遲到。"
+      },
+      {
+        "ja": "まだ仕事が残っているのに、先に帰るわけにはいきませんよ。",
+        "furigana": "まだ{仕事|しごと}が{残|のこ}っているのに、{先|さき}に{帰|かえ}るわけにはいきませんよ。",
+        "en": "There's still work left, so I can't very well go home before everyone else.",
+        "zhHant": "工作都還沒做完，總不能先回家吧。"
+      },
+      {
+        "ja": "友達の結婚式なので、行かないわけにはいきません。",
+        "furigana": "{友達|ともだち}の{結婚式|けっこんしき}なので、{行|い}かないわけにはいきません。",
+        "en": "It's my friend's wedding, so I can't not go.",
+        "zhHant": "這是朋友的婚禮，不能不去。"
+      }
+    ],
+    "similar": ["n4-g-001", "n5-g-046", "n3-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "これは会社の大切な書類なので、ほかの人に（　）わけにはいきません。",
+        "furigana": "これは{会社|かいしゃ}の{大切|たいせつ}な{書類|しょるい}なので、ほかの{人|ひと}に（　）わけにはいきません。",
+        "options": ["{見|み}せて", "{見|み}せ", "{見|み}せよう", "{見|み}せる"],
+        "answer": 3,
+        "en": "These are important company documents, so I can't show them to anyone else.",
+        "zhHant": "這是公司的重要文件，所以不能給別人看。"
+      },
+      {
+        "kind": "form",
+        "ja": "まだ熱がありますが、今日は大事な試験なので、（　）。",
+        "furigana": "まだ{熱|ねつ}がありますが、{今日|きょう}は{大事|だいじ}な{試験|しけん}なので、（　）。",
+        "options": ["{休|やす}むわけです", "{休|やす}むわけにはいきません", "{休|やす}まないわけにはいきません", "{休|やす}んだほうがいいです"],
+        "answer": 1,
+        "en": "I still have a fever, but today is an important exam, so I can't stay home.",
+        "zhHant": "雖然還在發燒，但今天是重要的考試，總不能請假。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{部長|ぶちょう}に{頼|たの}まれた{仕事|しごと}なので、",
+        "pieces": ["{途中|とちゅう}で", "やめる", "わけには", "いき"],
+        "suffix": "ません。",
+        "en": "It's a job my manager asked me to do, so I can't give up halfway.",
+        "zhHant": "這是部長交代的工作，總不能做到一半就放棄。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-033",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜ことはない",
+    "formation": "V辞書形 + ことはない",
+    "meaning": {
+      "en": "there's no need to; you don't have to",
+      "zhHant": "不必…；用不著…"
+    },
+    "explanation": {
+      "en": "ことはない after the dictionary form tells someone that an action is unnecessary, usually to reassure or advise them: 小さなミスだから、そんなに心配することはないよ ('It's a small mistake, so there's no need to worry so much'). The polite form is ことはありません, and the past ことはなかった means 'you didn't need to': 来ることはなかったのに ('You really didn't have to come').",
+      "zhHant": "「ことはない」接在動詞辭書形後面，告訴對方沒有必要那樣做，多半是為了安慰或給建議：「小さなミスだから、そんなに心配することはないよ」（只是小錯，用不著那麼擔心）。禮貌形是「ことはありません」；過去式「ことはなかった」表示『當時其實不必…』：「来ることはなかったのに」（其實你不必來的）。"
+    },
+    "notes": {
+      "en": "It is close to なくてもいい (N5) but stronger and more personal: it carries the speaker's own judgment, so for plain rules なくてもいい is more natural. Watch the verb form: 行くことはない 'there's no need to go' vs 行ったことはない 'I have never been'. Chinese 不必／用不著 is a good match; it is mainly spoken, with ことはありません for polite speech.",
+      "zhHant": "它和 N5 的「なくてもいい」接近，但語氣更強，帶有說話者個人的判斷，所以單純說明規定時用「なくてもいい」比較自然。注意動詞的形：「行くことはない」是『不必去』，「行ったことはない」是『沒去過』。中文的『不必』『用不著』很接近；主要用於口語，客氣的場合說「ことはありません」。"
+    },
+    "keys": ["ことは(ない|なかった|ありません)"],
+    "examples": [
+      {
+        "ja": "小さなミスだから、そんなに心配することはないよ。",
+        "furigana": "{小|ちい}さなミスだから、そんなに{心配|しんぱい}することはないよ。",
+        "en": "It's only a small mistake, so there's no need to worry so much.",
+        "zhHant": "只是個小錯誤，用不著那麼擔心啦。"
+      },
+      {
+        "ja": "駅から歩いて五分なので、タクシーに乗ることはありませんよ。",
+        "furigana": "{駅|えき}から{歩|ある}いて{五分|ごふん}なので、タクシーに{乗|の}ることはありませんよ。",
+        "en": "It's only a five-minute walk from the station, so there's no need to take a taxi.",
+        "zhHant": "從車站走路只要五分鐘，不必搭計程車喔。"
+      },
+      {
+        "ja": "メールで聞けばよかったのに、会社まで来ることはなかったんですよ。",
+        "furigana": "メールで{聞|き}けばよかったのに、{会社|かいしゃ}まで{来|く}ることはなかったんですよ。",
+        "en": "You could have just asked by email; you didn't need to come all the way to the office.",
+        "zhHant": "用電子郵件問就好了，其實不必特地跑來公司的。"
+      },
+      {
+        "ja": "嫌なら、無理に参加することはありません。",
+        "furigana": "{嫌|いや}なら、{無理|むり}に{参加|さんか}することはありません。",
+        "en": "If you don't want to, there's no need to force yourself to take part.",
+        "zhHant": "如果不想的話，不必勉強參加。"
+      }
+    ],
+    "similar": ["n5-g-045", "n5-g-051", "n3-g-034"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "まだ時間はたくさんあるから、今そんなに（　）ことはないよ。ゆっくり準備して。",
+        "furigana": "まだ{時間|じかん}はたくさんあるから、{今|いま}そんなに（　）ことはないよ。ゆっくり{準備|じゅんび}して。",
+        "options": ["{急|いそ}ぐ", "{急|いそ}いだ", "{急|いそ}いで", "{急|いそ}ぎ"],
+        "answer": 0,
+        "en": "There's still plenty of time, so there's no need to rush now. Take your time getting ready.",
+        "zhHant": "時間還很多，現在用不著那麼趕，慢慢準備吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼は約束を守る人だから、心配する（　）よ。",
+        "furigana": "{彼|かれ}は{約束|やくそく}を{守|まも}る{人|ひと}だから、{心配|しんぱい}する（　）よ。",
+        "options": ["ことだ", "わけだ", "ことはない", "ことにする"],
+        "answer": 2,
+        "en": "He's someone who keeps his promises, so there's no need to worry.",
+        "zhHant": "他是個守信用的人，不必擔心啦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{悪|わる}いのは{田中|たなか}さんなんだから、",
+        "pieces": ["{君|きみ}が", "{謝|あやま}る", "ことは", "ない"],
+        "suffix": "よ。",
+        "en": "It's Tanaka who's at fault, so there's no need for you to apologize.",
+        "zhHant": "錯的是田中，你用不著道歉啦。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-034",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜ないことはない",
+    "formation": "Vない形／い形容詞〜くない／な形容詞・N〜じゃない（ではない）+ ことはない",
+    "meaning": {
+      "en": "it's not that … not; can, if necessary",
+      "zhHant": "也不是不…；並非不…"
+    },
+    "explanation": {
+      "en": "The double negative 〜ないことはない makes a weak, reluctant positive: 辛い料理は食べられないことはない ('It's not that I can't eat spicy food', i.e. I can, but I'm not keen). It admits that something is possible or true while hinting at a limit or a 'but', so it is often followed by けど or が. The polite form is ないことはありません.",
+      "zhHant": "「〜ないことはない」用雙重否定表示消極、有所保留的肯定：「辛い料理は食べられないことはない」（也不是不能吃辣，意思是能吃，但不太喜歡）。它承認某件事做得到或是事實，同時暗示有限度或『不過…』，所以後面常接「けど」或「が」。禮貌形是「ないことはありません」。"
+    },
+    "notes": {
+      "en": "It is much weaker than a plain positive: できます sounds confident, できないことはないです sounds like 'I could, if I really had to'. Compare わけではない, which denies a conclusion ('it's not that …'), and ことはない without ない, which means 'there's no need to'. Chinese 也不是不… is an exact match; it is mostly spoken.",
+      "zhHant": "它比單純的肯定弱得多：「できます」很有把握，「できないことはないです」聽起來像『真的要做的話也做得到』。請和否定某個結論的「わけではない」，以及前面沒有「ない」、表示『不必』的「ことはない」比較。中文的『也不是不…』完全對應；主要用於口語。"
+    },
+    "keys": ["ないことは(ない|ありません)", "ないこともない"],
+    "examples": [
+      {
+        "ja": "辛い料理は苦手ですが、食べられないことはありません。",
+        "furigana": "{辛|から}い{料理|りょうり}は{苦手|にがて}ですが、{食|た}べられないことはありません。",
+        "en": "I'm not good with spicy food, but it's not that I can't eat it.",
+        "zhHant": "我不太敢吃辣，但也不是不能吃。"
+      },
+      {
+        "ja": "「明日までにできますか。」「急げば、できないことはないです。」",
+        "furigana": "「{明日|あした}までにできますか。」「{急|いそ}げば、できないことはないです。」",
+        "en": "\"Can you get it done by tomorrow?\" \"If I hurry, I suppose I could.\"",
+        "zhHant": "「明天之前做得完嗎？」「趕一點的話，也不是做不到。」"
+      },
+      {
+        "ja": "駅から歩けないことはないですが、バスに乗ったほうが楽ですよ。",
+        "furigana": "{駅|えき}から{歩|ある}けないことはないですが、バスに{乗|の}ったほうが{楽|らく}ですよ。",
+        "en": "You could walk from the station, but taking the bus is easier.",
+        "zhHant": "從車站也不是走不到，不過搭公車比較輕鬆喔。"
+      },
+      {
+        "ja": "この映画、おもしろくないことはないけど、ちょっと長すぎるね。",
+        "furigana": "この{映画|えいが}、おもしろくないことはないけど、ちょっと{長|なが}すぎるね。",
+        "en": "It's not that this movie isn't interesting, but it's a bit too long.",
+        "zhHant": "這部電影也不是不好看，只是有點太長了。"
+      }
+    ],
+    "similar": ["n3-g-030", "n3-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この漢字、（　）ことはないけど、書くのは難しいです。",
+        "furigana": "この{漢字|かんじ}、（　）ことはないけど、{書|か}くのは{難|むずか}しいです。",
+        "options": ["{読|よ}めなくて", "{読|よ}めない", "{読|よ}めず", "{読|よ}めません"],
+        "answer": 1,
+        "en": "It's not that I can't read this kanji, but writing it is hard.",
+        "zhHant": "這個漢字也不是不會唸，只是很難寫。"
+      },
+      {
+        "kind": "form",
+        "ja": "「来週の土曜日、引っ越しを手伝ってくれない？」「（　）けど、日曜日のほうがいいな。」",
+        "furigana": "「{来週|らいしゅう}の{土曜日|どようび}、{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれない？」「（　）けど、{日曜日|にちようび}のほうがいいな。」",
+        "options": ["{手伝|てつだ}えるわけがない", "{手伝|てつだ}うことはない", "{手伝|てつだ}えないことはない", "{手伝|てつだ}うわけだ"],
+        "answer": 2,
+        "en": "\"Can you help me move next Saturday?\" \"I could, but Sunday would be better for me.\"",
+        "zhHant": "「下星期六可以來幫我搬家嗎？」「也不是不行，不過星期天比較好。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本語|にほんご}の{新聞|しんぶん}は",
+        "pieces": ["{辞書|じしょ}を", "{使|つか}えば", "{読|よ}めない", "ことは"],
+        "suffix": "ありません。",
+        "en": "If I use a dictionary, it's not that I can't read Japanese newspapers.",
+        "zhHant": "日文報紙只要查字典，也不是看不懂。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-035",
+    "level": "N3",
+    "lesson": 5,
+    "pattern": "〜ことだ（忠告）",
+    "formation": "V辞書形／Vない形 + ことだ",
+    "meaning": {
+      "en": "you should; the best thing is to (advice)",
+      "zhHant": "最好…；就該…（忠告）"
+    },
+    "explanation": {
+      "en": "ことだ after the dictionary form or the ない-form gives firm advice: what the listener should, or should not, do to get a result: 上手になりたければ、毎日練習することだ ('If you want to get good, practice every day'). It is often paired with a condition such as 〜たければ or 〜なら. The polite form is ことです.",
+      "zhHant": "「ことだ」接在動詞辭書形或「ない」形後面，表示明確的忠告，告訴對方為了達到目的應該怎麼做或不該怎麼做：「上手になりたければ、毎日練習することだ」（想進步的話，就要每天練習）。常和「〜たければ」「〜なら」等條件一起用。禮貌形是「ことです」。"
+    },
+    "notes": {
+      "en": "It sounds like advice from someone with more experience, so don't use it to your boss or teacher. Compare 〜たほうがいい (N4), a softer suggestion anyone can make, and べきだ (moral duty). Don't confuse it with ことにする ('decide to') or with the こと that ends written rules (lesson 11). Chinese 最好… / 就該… is close; you hear it from seniors and read it in advice columns.",
+      "zhHant": "聽起來像是比較有經驗的人給的忠告，所以不要對上司或老師使用。請和語氣較溫和、誰都能用的 N4「〜たほうがいい」，以及表示道德義務的「べきだ」比較。也不要和「ことにする」（決定做…）或第11課寫在規定裡的「こと」搞混。中文的『最好…』『就該…』很接近；常聽長輩或前輩這樣說，也常見於報章雜誌的建議專欄。"
+    },
+    "keys": ["ことだ|ことです"],
+    "examples": [
+      {
+        "ja": "日本語が上手になりたければ、毎日少しでも話すことだ。",
+        "furigana": "{日本語|にほんご}が{上手|じょうず}になりたければ、{毎日|まいにち}{少|すこ}しでも{話|はな}すことだ。",
+        "en": "If you want to get good at Japanese, speak it every day, even just a little.",
+        "zhHant": "想把日語學好的話，每天就算一點點也要開口說。"
+      },
+      {
+        "ja": "風邪のときは、温かくしてよく寝ることです。",
+        "furigana": "{風邪|かぜ}のときは、{温|あたた}かくしてよく{寝|ね}ることです。",
+        "en": "When you have a cold, the best thing is to keep warm and get plenty of sleep.",
+        "zhHant": "感冒的時候，最好注意保暖、好好睡覺。"
+      },
+      {
+        "ja": "面接の前は、その会社についてよく調べておくことです。",
+        "furigana": "{面接|めんせつ}の{前|まえ}は、その{会社|かいしゃ}についてよく{調|しら}べておくことです。",
+        "en": "Before an interview, the best thing is to research the company thoroughly.",
+        "zhHant": "面試之前，最好先把那家公司研究清楚。"
+      },
+      {
+        "ja": "疲れているときは、無理をしないことだよ。",
+        "furigana": "{疲|つか}れているときは、{無理|むり}をしないことだよ。",
+        "en": "When you're tired, the best thing is not to push yourself.",
+        "zhHant": "累的時候，最好不要勉強自己喔。"
+      }
+    ],
+    "similar": ["n4-g-022", "n3-g-066", "n3-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試験に合格したいなら、過去の問題をたくさん（　）ことです。",
+        "furigana": "{試験|しけん}に{合格|ごうかく}したいなら、{過去|かこ}の{問題|もんだい}をたくさん（　）ことです。",
+        "options": ["{解|と}いた", "{解|と}いて", "{解|と}く", "{解|と}け"],
+        "answer": 2,
+        "en": "If you want to pass the exam, the best thing is to work through lots of past questions.",
+        "zhHant": "想通過考試的話，最好多做考古題。"
+      },
+      {
+        "kind": "form",
+        "ja": "ミスをしたら、隠さないで、すぐ上司に（　）よ。",
+        "furigana": "ミスをしたら、{隠|かく}さないで、すぐ{上司|じょうし}に（　）よ。",
+        "options": ["{言|い}うことだ", "{言|い}ったことだ", "{言|い}わないことだ", "{言|い}うことはない"],
+        "answer": 0,
+        "en": "If you make a mistake, don't hide it; tell your boss right away.",
+        "zhHant": "犯了錯就不要隱瞞，最好馬上告訴上司。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{健康|けんこう}のためには、",
+        "pieces": ["{甘|あま}い", "ものを", "{食|た}べすぎない", "ことです"],
+        "suffix": "よ。",
+        "en": "For your health, the best thing is not to eat too many sweet things.",
+        "zhHant": "為了健康，最好不要吃太多甜食喔。"
+      }
+    ]
+  }
+]

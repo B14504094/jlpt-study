@@ -1,0 +1,561 @@
+[
+  {
+    "id": "n3-g-105",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜ということだ（伝聞）",
+    "formation": "普通形 + ということだ（ということです）",
+    "meaning": {
+      "en": "I hear that …; it is said that …",
+      "zhHant": "聽說…；據說…"
+    },
+    "explanation": {
+      "en": "Attach ということだ to a plain-form clause to pass on information you got from someone else, from the news, a notice and so on: 天気予報によると、明日は雪が降るということです ('According to the forecast, it will snow tomorrow'). The source is often given first with によると or 〜の話では. It sounds objective and fairly formal, so it is common in news reports, announcements and messages passed on at work.",
+      "zhHant": "「ということだ」接在普通形的句子後面，轉述從別人、新聞或通知等得到的消息：「天気予報によると、明日は雪が降るということです」（根據氣象預報，明天會下雪）。消息來源常用「によると」或「〜の話では」放在句子前面。語氣客觀、比較正式，常用在新聞報導、廣播通知和職場上轉達訊息。"
+    },
+    "notes": {
+      "en": "Compared with the N4 hearsay 〜そうだ, ということだ sounds more objective and a little more formal; with friends people simply say 〜って. The same words can also draw a conclusion, 'that means …' (つまり、明日は休みだということですね), so look at the context: hearsay usually comes with a source such as によると. It reports what others said, never your own opinion.",
+      "zhHant": "和N4學過表示傳聞的「〜そうだ」相比，「ということだ」更客觀、稍微正式；和朋友說話時一般用「〜って」。同樣的說法也可以表示『也就是說…』的結論（「つまり、明日は休みだということですね」），要看上下文分辨：表示傳聞時，通常會有「によると」之類的消息來源。它轉述的是別人說的話，不能用來表達自己的意見。"
+    },
+    "keys": ["ということ"],
+    "examples": [
+      {
+        "ja": "天気予報によると、明日は雪が降るということです。",
+        "furigana": "{天気予報|てんきよほう}によると、{明日|あした}は{雪|ゆき}が{降|ふ}るということです。",
+        "en": "According to the weather forecast, it's going to snow tomorrow.",
+        "zhHant": "根據氣象預報，明天會下雪。"
+      },
+      {
+        "ja": "部長から電話があって、会議に少し遅れるということです。",
+        "furigana": "{部長|ぶちょう}から{電話|でんわ}があって、{会議|かいぎ}に{少|すこ}し{遅|おく}れるということです。",
+        "en": "The department manager called. He says he'll be a little late for the meeting.",
+        "zhHant": "部長打電話來，說他開會會晚一點到。"
+      },
+      {
+        "ja": "新聞によると、駅前に大きなデパートができるということです。",
+        "furigana": "{新聞|しんぶん}によると、{駅前|えきまえ}に{大|おお}きなデパートができるということです。",
+        "en": "According to the newspaper, a big department store is going to open in front of the station.",
+        "zhHant": "根據報紙的報導，車站前要開一家大型百貨公司。"
+      },
+      {
+        "ja": "山田さんは来月会社を辞めるということですが、本当ですか。",
+        "furigana": "{山田|やまだ}さんは{来月|らいげつ}{会社|かいしゃ}を{辞|や}めるということですが、{本当|ほんとう}ですか。",
+        "en": "I hear Mr. Yamada is leaving the company next month. Is that true?",
+        "zhHant": "聽說山田先生下個月要離職，是真的嗎？"
+      }
+    ],
+    "similar": ["n4-g-044", "n4-g-077", "n3-g-106", "n3-g-107"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "課長の話では、新しいルールは来月から始まる（　）。",
+        "furigana": "{課長|かちょう}の{話|はなし}では、{新|あたら}しいルールは{来月|らいげつ}から{始|はじ}まる（　）。",
+        "options": ["つもりです", "がちです", "ということです", "ところです"],
+        "answer": 2,
+        "en": "According to the section chief, the new rules start next month.",
+        "zhHant": "據課長說，新規定從下個月開始實施。"
+      },
+      {
+        "kind": "form",
+        "ja": "先生の話では、明日の授業は中止（　）ということです。",
+        "furigana": "{先生|せんせい}の{話|はなし}では、{明日|あした}の{授業|じゅぎょう}は{中止|ちゅうし}（　）ということです。",
+        "options": ["な", "の", "だ", "に"],
+        "answer": 2,
+        "en": "According to the teacher, tomorrow's class is cancelled.",
+        "zhHant": "據老師說，明天的課取消了。"
+      },
+      {
+        "kind": "form",
+        "ja": "ニュースによると、台風は今夜、東京に（　）ということです。",
+        "furigana": "ニュースによると、{台風|たいふう}は{今夜|こんや}、{東京|とうきょう}に（　）ということです。",
+        "options": ["{来|き}て", "{来|く}る", "{来|こ}よう", "{来|き}"],
+        "answer": 1,
+        "en": "According to the news, the typhoon will reach Tokyo tonight.",
+        "zhHant": "根據新聞報導，颱風今晚會到東京。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}の{放送|ほうそう}によると、{電車|でんしゃ}は",
+        "pieces": ["{事故|じこ}の", "ため", "{遅|おく}れて", "いる"],
+        "suffix": "ということです。",
+        "en": "According to the station announcement, the trains are delayed because of an accident.",
+        "zhHant": "根據車站的廣播，電車因為事故而誤點。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-106",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜とのことだ",
+    "formation": "普通形 + とのことだ（とのことです）",
+    "meaning": {
+      "en": "I was told that …; (they) say that … (formal)",
+      "zhHant": "據說…；（對方）表示…（正式）"
+    },
+    "explanation": {
+      "en": "とのことだ passes on a message or a piece of information that came from a specific person. It is the formal, written-style cousin of ということだ, typical of emails, business phone calls and messages relayed at work: 田中さんから連絡があり、少し遅れるとのことです ('Mr. Tanaka got in touch: he'll be a little late'). After a noun or a な-adjective the だ is often left out (明日は休みとのことです).",
+      "zhHant": "「とのことだ」用來轉達從某個特定的人那裡得到的訊息或消息。它是「ということだ」比較正式、書面的說法，常見於電子郵件、商務電話和職場上的留言轉達：「田中さんから連絡があり、少し遅れるとのことです」（田中先生聯絡說會晚一點到）。接在名詞或「な」形容詞後面時，常省略「だ」（「明日は休みとのことです」）。"
+    },
+    "notes": {
+      "en": "とのことだ is only hearsay (unlike ということだ it never means 'that means …'), and it is too stiff for chatting with friends, where 〜って is used. It is the standard way to relay a message to a superior or a customer: 部長、山田さんから、明日は休むとのことです. In letters it also picks up what the other person told you: お元気とのこと、安心しました ('I'm relieved to hear you are well').",
+      "zhHant": "「とのことだ」只表示傳聞，不像「ということだ」還能表示『也就是說』的結論；它語氣生硬，不適合和朋友聊天，朋友之間用「〜って」就好。向上司或客人轉達留言時，這是標準的說法：「部長、山田さんから、明日は休むとのことです」。在書信中也可以用來承接對方告訴自己的事：「お元気とのこと、安心しました」（得知您一切安好，我就放心了）。"
+    },
+    "keys": ["とのこと"],
+    "examples": [
+      {
+        "ja": "今朝、田中さんからお電話があり、午後三時ごろいらっしゃるとのことです。",
+        "furigana": "{今朝|けさ}、{田中|たなか}さんからお{電話|でんわ}があり、{午後|ごご}{三時|さんじ}ごろいらっしゃるとのことです。",
+        "en": "Mr. Tanaka called this morning. He says he'll come by around 3 p.m.",
+        "zhHant": "今天早上田中先生來電，說他下午三點左右會過來。"
+      },
+      {
+        "ja": "部長は今日、風邪で休むとのことです。",
+        "furigana": "{部長|ぶちょう}は{今日|きょう}、{風邪|かぜ}で{休|やす}むとのことです。",
+        "en": "The department manager says he's taking today off because of a cold.",
+        "zhHant": "部長說他今天感冒，要請假。"
+      },
+      {
+        "ja": "佐藤さんは少し遅れるとのことですが、先に始めましょうか。",
+        "furigana": "{佐藤|さとう}さんは{少|すこ}し{遅|おく}れるとのことですが、{先|さき}に{始|はじ}めましょうか。",
+        "en": "Ms. Sato says she'll be a little late. Shall we start without her?",
+        "zhHant": "佐藤小姐說她會晚一點到，我們要不要先開始？"
+      },
+      {
+        "ja": "ご家族の皆さんもお元気とのこと、安心いたしました。",
+        "furigana": "ご{家族|かぞく}の{皆|みな}さんもお{元気|げんき}とのこと、{安心|あんしん}いたしました。",
+        "en": "I was relieved to hear that your whole family is well.",
+        "zhHant": "得知您的家人也都很好，我就放心了。"
+      }
+    ],
+    "similar": ["n3-g-105", "n3-g-107", "n4-g-044", "n4-g-076"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "お客様から連絡があり、少し遅れる（　）ことです。",
+        "furigana": "お{客様|きゃくさま}から{連絡|れんらく}があり、{少|すこ}し{遅|おく}れる（　）ことです。",
+        "options": ["とも", "での", "との", "にの"],
+        "answer": 2,
+        "en": "A customer got in touch to say they'll be a little late.",
+        "zhHant": "客人聯絡說會晚一點到。"
+      },
+      {
+        "kind": "form",
+        "ja": "課長は今日、用事があるので早く（　）とのことです。",
+        "furigana": "{課長|かちょう}は{今日|きょう}、{用事|ようじ}があるので{早|はや}く（　）とのことです。",
+        "options": ["{帰|かえ}って", "{帰|かえ}り", "{帰|かえ}ら", "{帰|かえ}る"],
+        "answer": 3,
+        "en": "The section chief says he has an errand today, so he'll leave early.",
+        "zhHant": "課長說他今天有事，會早點回去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{先生|せんせい}からメールがあり、{明日|あした}の",
+        "pieces": ["{授業|じゅぎょう}は", "{教室|きょうしつ}が", "{変|か}わる", "との"],
+        "suffix": "ことです。",
+        "en": "The teacher emailed to say that tomorrow's class will be in a different classroom.",
+        "zhHant": "老師寄信來說，明天的課要換教室。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-107",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜とか（伝聞）",
+    "formation": "普通形 + とか（文末）／普通形 + とかで、…",
+    "meaning": {
+      "en": "I heard (something like) …; apparently …",
+      "zhHant": "聽說好像…；說是…"
+    },
+    "explanation": {
+      "en": "とか at the end of a plain-form sentence passes on something you heard while keeping it vague, a bit like adding '… or something': 山田さん、来月結婚するとか ('I heard Yamada's getting married next month or something'). It shows that you are not sure of the details or don't want to sound too definite. In the middle of a sentence, 〜とかで、… gives a reason you only heard about: 風邪をひいたとかで、休んでいます ('He's off, something about a cold').",
+      "zhHant": "「とか」放在普通形句子的句尾，轉述聽來的消息，但語氣模糊，像是加上一句『好像是這樣』：「山田さん、来月結婚するとか」（聽說山田下個月好像要結婚）。表示細節不太確定，或不想說得太肯定。放在句中說成「〜とかで、…」，表示聽說的理由：「風邪をひいたとかで、休んでいます」（說是感冒了，所以請假）。"
+    },
+    "notes": {
+      "en": "Don't confuse it with the N4 listing とか (〜とか〜とか, 'things like … and …'): hearsay とか follows a whole clause. It is light and chatty, used with friends and colleagues, and because it sounds unsure it is wrong for passing on important information at work, where とのことです or ということです are used. Nouns and な-adjectives take だ before it (休みだとか).",
+      "zhHant": "不要和N4學過、用來列舉的「〜とか〜とか」（…啦、…啦）混淆：表示傳聞的「とか」接在完整的句子後面。它語氣輕鬆，常用在和朋友、同事聊天時；因為聽起來不確定，所以不適合在工作上轉達重要的事，那時要用「とのことです」或「ということです」。名詞和「な」形容詞後面要加「だ」（「休みだとか」）。"
+    },
+    "keys": ["とか"],
+    "examples": [
+      {
+        "ja": "お隣の娘さん、東京の大学に合格したとか。",
+        "furigana": "お{隣|となり}の{娘|むすめ}さん、{東京|とうきょう}の{大学|だいがく}に{合格|ごうかく}したとか。",
+        "en": "Apparently the neighbors' daughter got into a university in Tokyo.",
+        "zhHant": "聽說隔壁家的女兒考上東京的大學了。"
+      },
+      {
+        "ja": "今年の夏は去年よりもっと暑くなるとか。",
+        "furigana": "{今年|ことし}の{夏|なつ}は{去年|きょねん}よりもっと{暑|あつ}くなるとか。",
+        "en": "They're saying this summer will be even hotter than last year.",
+        "zhHant": "聽說今年夏天會比去年更熱。"
+      },
+      {
+        "ja": "田中さんは風邪をひいたとかで、今日は休んでいます。",
+        "furigana": "{田中|たなか}さんは{風邪|かぜ}をひいたとかで、{今日|きょう}は{休|やす}んでいます。",
+        "en": "Mr. Tanaka is off today, something about having caught a cold.",
+        "zhHant": "田中先生說是感冒了，今天請假。"
+      },
+      {
+        "ja": "駅前に新しいラーメン屋ができたとか。もう行きましたか。",
+        "furigana": "{駅前|えきまえ}に{新|あたら}しいラーメン{屋|や}ができたとか。もう{行|い}きましたか。",
+        "en": "I heard a new ramen place opened in front of the station. Have you been yet?",
+        "zhHant": "聽說車站前開了一家新的拉麵店，你去過了嗎？"
+      }
+    ],
+    "similar": ["n4-g-071", "n3-g-105", "n3-g-106", "n4-g-076"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "課長は急な用事（　）、今日は早く帰りました。",
+        "furigana": "{課長|かちょう}は{急|きゅう}な{用事|ようじ}（　）、{今日|きょう}は{早|はや}く{帰|かえ}りました。",
+        "options": ["なとかで", "だとかに", "だとかで", "のとかで"],
+        "answer": 2,
+        "en": "The section chief went home early today, something about an urgent errand.",
+        "zhHant": "課長說是有急事，今天提早回去了。"
+      },
+      {
+        "kind": "form",
+        "ja": "佐藤さん、来月会社を辞めて国に帰る（　）。",
+        "furigana": "{佐藤|さとう}さん、{来月|らいげつ}{会社|かいしゃ}を{辞|や}めて{国|くに}に{帰|かえ}る（　）。",
+        "options": ["ほど", "ながら", "とか", "さえ"],
+        "answer": 2,
+        "en": "I heard Ms. Sato is quitting next month and going back to her country.",
+        "zhHant": "聽說佐藤小姐下個月要辭職回國。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{鈴木|すずき}さんは{家族|かぞく}が",
+        "pieces": ["{病気|びょうき}に", "なった", "とか", "で"],
+        "suffix": "、{今週|こんしゅう}は{休|やす}んでいます。",
+        "en": "Ms. Suzuki is off this week. Apparently someone in her family got sick.",
+        "zhHant": "鈴木小姐說是家人生病了，這星期請假。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-108",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜ような気がする",
+    "formation": "V・い形容詞 普通形／な形容詞 + な／N + の + ような気がする",
+    "meaning": {
+      "en": "I have a feeling that …; it feels like …",
+      "zhHant": "總覺得…；好像…"
+    },
+    "explanation": {
+      "en": "ような気がする describes a vague feeling or impression that you can't really prove: どこかで会ったような気がします ('I feel like I've met you somewhere'). Because it softens what you say, it is also used to give an opinion or point out a problem gently: この説明は少しわかりにくいような気がします. It is everyday spoken Japanese, and with します it fits polite talk at work; 〜気がする without ような means much the same, only slightly more directly.",
+      "zhHant": "「ような気がする」表示一種說不出確切根據的模糊感覺或印象：「どこかで会ったような気がします」（總覺得在哪裡見過你）。因為能讓語氣變得委婉，也常用來客氣地表達意見或指出問題：「この説明は少しわかりにくいような気がします」。這是日常口語，說成「します」也適合在職場上客氣地使用；不加「ような」說成「〜気がする」，意思差不多，只是稍微直接一點。"
+    },
+    "notes": {
+      "en": "It states only the speaker's own vague impression, so it is softer than と思う and less certain than N4 〜ようだ, which is a judgement based on evidence. Japanese speakers use it to sound less direct when disagreeing or pointing out a mistake, where English or Chinese would simply say 'I think'. Don't mix it up with 気になる ('be on one's mind, bother') or 気がつく ('notice').",
+      "zhHant": "它只表示說話者自己模糊的印象，所以比「と思う」委婉，也比N4學過、根據證據下判斷的「〜ようだ」更不確定。日本人在表達不同意見或指出錯誤時，常用它來避免說得太直接，而中文通常只說『我覺得』。不要和「気になる」（在意、掛心）或「気がつく」（注意到、發覺）混淆。"
+    },
+    "keys": ["ような気"],
+    "examples": [
+      {
+        "ja": "この道は前にも通ったような気がします。",
+        "furigana": "この{道|みち}は{前|まえ}にも{通|とお}ったような{気|き}がします。",
+        "en": "I feel like I've come along this road before.",
+        "zhHant": "總覺得這條路以前好像走過。"
+      },
+      {
+        "ja": "最近、日本語が少し上手になったような気がします。",
+        "furigana": "{最近|さいきん}、{日本語|にほんご}が{少|すこ}し{上手|じょうず}になったような{気|き}がします。",
+        "en": "I feel like my Japanese has gotten a little better lately.",
+        "zhHant": "最近覺得自己的日語好像進步了一點。"
+      },
+      {
+        "ja": "すみません、この書類の数字、少し違うような気がするんですが。",
+        "furigana": "すみません、この{書類|しょるい}の{数字|すうじ}、{少|すこ}し{違|ちが}うような{気|き}がするんですが。",
+        "en": "Excuse me, I have a feeling some of the figures in this document are a bit off.",
+        "zhHant": "不好意思，我覺得這份文件的數字好像有點不對。"
+      },
+      {
+        "ja": "誰かに見られているような気がしませんか。",
+        "furigana": "{誰|だれ}かに{見|み}られているような{気|き}がしませんか。",
+        "en": "Don't you feel like someone is watching us?",
+        "zhHant": "你不覺得好像有人在看我們嗎？"
+      }
+    ],
+    "similar": ["n4-g-046", "n4-g-047", "n4-g-083", "n5-g-057"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "初めて来た町なのに、前にも来た（　）気がします。",
+        "furigana": "{初|はじ}めて{来|き}た{町|まち}なのに、{前|まえ}にも{来|き}た（　）{気|き}がします。",
+        "options": ["ように", "そうな", "ような", "ための"],
+        "answer": 2,
+        "en": "It's my first time in this town, but I feel as if I've been here before.",
+        "zhHant": "明明是第一次來這個小鎮，卻覺得好像以前來過。"
+      },
+      {
+        "kind": "particle",
+        "ja": "昨日のことは、全部夢（　）ような気がします。",
+        "furigana": "{昨日|きのう}のことは、{全部|ぜんぶ}{夢|ゆめ}（　）ような{気|き}がします。",
+        "options": ["な", "の", "だ", "に"],
+        "answer": 1,
+        "en": "Everything that happened yesterday feels like a dream.",
+        "zhHant": "昨天的事總覺得全都像一場夢。"
+      },
+      {
+        "kind": "form",
+        "ja": "熱はないけど、風邪をひいた（　）。",
+        "furigana": "{熱|ねつ}はないけど、{風邪|かぜ}をひいた（　）。",
+        "options": ["ような{気|き}にする", "ように{気|き}がする", "ような{気|き}をする", "ような{気|き}がする"],
+        "answer": 3,
+        "en": "I don't have a fever, but I feel like I've caught a cold.",
+        "zhHant": "雖然沒發燒，但總覺得好像感冒了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{最近|さいきん}、{仕事|しごと}が{忙|いそが}しくて、",
+        "pieces": ["{少|すこ}し", "{痩|や}せた", "ような", "{気|き}が"],
+        "suffix": "します。",
+        "en": "Work has been busy lately, and I feel like I've lost a little weight.",
+        "zhHant": "最近工作很忙，總覺得好像瘦了一點。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-109",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜ふりをする",
+    "formation": "V・い形容詞 普通形／な形容詞 + な／N + の + ふりをする",
+    "meaning": {
+      "en": "pretend to …; act as if …",
+      "zhHant": "假裝…；裝作…"
+    },
+    "explanation": {
+      "en": "ふりをする means acting as if something were true when it isn't: 知らないふりをする ('pretend not to know'), 寝たふりをする ('pretend to be asleep'). It follows a plain-form verb or い-adjective, a な-adjective with な, or a noun with の (学生のふり). It is used in both speech and writing, typically for small everyday lies, and 〜ふりをして links it to the next action.",
+      "zhHant": "「ふりをする」表示明明不是那樣，卻裝作是那樣：「知らないふりをする」（假裝不知道）、「寝たふりをする」（裝睡）。前面接動詞或「い」形容詞的普通形、「な」形容詞加「な」、名詞加「の」（「学生のふり」）。口語和書面語都常用，多半用在日常生活中的小謊，用「〜ふりをして」可以接下一個動作。"
+    },
+    "notes": {
+      "en": "For 'pretend to be asleep' Japanese says 寝たふり (た-form), because you act out the state after falling asleep; for pretending to be in the middle of something use 〜ているふり (聞いているふり 'pretend to be listening'). ふりをする is a show put on for other people, whereas 〜たつもり (the next point) happens in your own head. In casual speech the を is often dropped (見ないふりする).",
+      "zhHant": "『裝睡』日文說「寝たふり」（用「た」形），因為是演出已經睡著的狀態；假裝正在做某事則用「〜ているふり」（「聞いているふり」：假裝在聽）。「ふりをする」是做給別人看的，下一個句型「〜たつもり」則是自己心裡的認定。口語中常省略「を」（「見ないふりする」）。"
+    },
+    "keys": ["ふり"],
+    "examples": [
+      {
+        "ja": "弟は母に呼ばれても、聞こえないふりをしています。",
+        "furigana": "{弟|おとうと}は{母|はは}に{呼|よ}ばれても、{聞|き}こえないふりをしています。",
+        "en": "Even when Mom calls him, my little brother pretends not to hear.",
+        "zhHant": "媽媽叫弟弟，他也假裝沒聽到。"
+      },
+      {
+        "ja": "会議中、本当はわからないのに、わかったふりをしてしまいました。",
+        "furigana": "{会議|かいぎ}{中|ちゅう}、{本当|ほんとう}はわからないのに、わかったふりをしてしまいました。",
+        "en": "During the meeting I pretended to understand, even though I actually didn't.",
+        "zhHant": "開會的時候，我其實聽不懂，卻裝作聽懂了。"
+      },
+      {
+        "ja": "彼は寂しいのに、大丈夫なふりをしています。",
+        "furigana": "{彼|かれ}は{寂|さび}しいのに、{大丈夫|だいじょうぶ}なふりをしています。",
+        "en": "He's lonely, but he acts as if he's fine.",
+        "zhHant": "他明明很寂寞，卻裝作沒事。"
+      },
+      {
+        "ja": "知らないふりをしないで、本当のことを話してください。",
+        "furigana": "{知|し}らないふりをしないで、{本当|ほんとう}のことを{話|はな}してください。",
+        "en": "Stop pretending you don't know, and tell me the truth.",
+        "zhHant": "不要裝作不知道，請說實話。"
+      }
+    ],
+    "similar": ["n3-g-110", "n3-g-108", "n3-g-092"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "誰とも話したくなかったので、電車の中で（　）ふりをしました。",
+        "furigana": "{誰|だれ}とも{話|はな}したくなかったので、{電車|でんしゃ}の{中|なか}で（　）ふりをしました。",
+        "options": ["{寝|ね}よう", "{寝|ね}て", "{寝|ね}た", "{寝|ね}れば"],
+        "answer": 2,
+        "en": "I didn't want to talk to anyone, so I pretended to be asleep on the train.",
+        "zhHant": "我不想跟任何人說話，所以在電車上裝睡。"
+      },
+      {
+        "kind": "particle",
+        "ja": "兄はお客さん（　）ふりをして、友達の店に入っていきました。",
+        "furigana": "{兄|あに}はお{客|きゃく}さん（　）ふりをして、{友達|ともだち}の{店|みせ}に{入|はい}っていきました。",
+        "options": ["な", "が", "に", "の"],
+        "answer": 3,
+        "en": "My older brother walked into his friend's shop pretending to be a customer.",
+        "zhHant": "哥哥裝成客人，走進了朋友的店。"
+      },
+      {
+        "kind": "form",
+        "ja": "本当は全部知っていましたが、何も知らない（　）をしました。",
+        "furigana": "{本当|ほんとう}は{全部|ぜんぶ}{知|し}っていましたが、{何|なに}も{知|し}らない（　）をしました。",
+        "options": ["はず", "ふり", "わけ", "つもり"],
+        "answer": 1,
+        "en": "I actually knew everything, but I pretended not to know anything.",
+        "zhHant": "其實我全都知道，卻裝作什麼都不知道。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{先生|せんせい}に{質問|しつもん}されないように、",
+        "pieces": ["{教科書|きょうかしょ}を", "{読|よ}んで", "いる", "ふり"],
+        "suffix": "をしました。",
+        "en": "So that the teacher wouldn't call on me, I pretended to be reading the textbook.",
+        "zhHant": "為了不被老師問問題，我假裝在看課本。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-110",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜たつもり",
+    "formation": "Vた形 + つもりだ／Vた形 + つもりで、…",
+    "meaning": {
+      "en": "be sure one has done; (do …) as if one had done",
+      "zhHant": "自以為已經…；就當作已經…"
+    },
+    "explanation": {
+      "en": "た-form + つもりだ says that you believe you did something, although the facts may show otherwise: ちゃんと鍵をかけたつもりでした ('I was sure I had locked it'), 丁寧に説明したつもりです ('I believe I explained it carefully'). 〜たつもりで、… means doing something while imagining that something else has happened: 旅行に行ったつもりで、そのお金を貯金する ('save the money, telling yourself you went on the trip'). It is ordinary Japanese for both speech and writing, often heard when someone explains a mistake.",
+      "zhHant": "「た形＋つもりだ」表示自己認為已經做了某事，但事實可能並非如此：「ちゃんと鍵をかけたつもりでした」（我以為自己有鎖門）、「丁寧に説明したつもりです」（我自認為說明得很仔細了）。「〜たつもりで、…」則表示把沒發生的事當作已經發生，再去做另一件事：「旅行に行ったつもりで、そのお金を貯金する」（就當作已經去旅行了，把那筆錢存起來）。口語和書面語都常用，特別是在解釋自己為什麼出錯的時候。"
+    },
+    "notes": {
+      "en": "Don't mix it up with N5 dictionary form + つもり ('intend to'): 送るつもりです = I plan to send it, 送ったつもりです = I believe I've sent it. たつもり often admits that the belief was wrong (〜たつもりだったのに…) or defends yourself politely (丁寧に説明したつもりですが…). Unlike ふりをする, which is a show for others, たつもり happens in your own mind.",
+      "zhHant": "不要和N5學過的「辭書形＋つもり」（打算…）混淆：「送るつもりです」是『打算寄』，「送ったつもりです」是『我以為已經寄了』。「たつもり」常用來承認自己想錯了（「〜たつもりだったのに…」），或委婉地替自己辯解（「丁寧に説明したつもりですが…」）。「ふりをする」是做給別人看的，「たつもり」則是自己心裡的認定。"
+    },
+    "keys": ["たつもり", "だつもり"],
+    "examples": [
+      {
+        "ja": "鍵をかけたつもりでしたが、帰ったら開いていました。",
+        "furigana": "{鍵|かぎ}をかけたつもりでしたが、{帰|かえ}ったら{開|あ}いていました。",
+        "en": "I was sure I'd locked the door, but when I got home it was open.",
+        "zhHant": "我以為自己有鎖門，回家一看門卻是開著的。"
+      },
+      {
+        "ja": "自分では丁寧に説明したつもりですが、わかりにくかったですか。",
+        "furigana": "{自分|じぶん}では{丁寧|ていねい}に{説明|せつめい}したつもりですが、わかりにくかったですか。",
+        "en": "I thought I explained it carefully. Was it hard to follow?",
+        "zhHant": "我自認為說明得很仔細了，是不是很難懂呢？"
+      },
+      {
+        "ja": "旅行に行ったつもりで、そのお金を貯金することにしました。",
+        "furigana": "{旅行|りょこう}に{行|い}ったつもりで、そのお{金|かね}を{貯金|ちょきん}することにしました。",
+        "en": "Telling myself I'd already been on the trip, I decided to save that money instead.",
+        "zhHant": "我決定就當作已經去旅行了，把那筆錢存起來。"
+      },
+      {
+        "ja": "全部覚えたつもりだったのに、テストでは半分しか書けませんでした。",
+        "furigana": "{全部|ぜんぶ}{覚|おぼ}えたつもりだったのに、テストでは{半分|はんぶん}しか{書|か}けませんでした。",
+        "en": "I thought I'd memorized it all, but on the test I could only write half.",
+        "zhHant": "我以為全都背起來了，考試時卻只寫得出一半。"
+      }
+    ],
+    "similar": ["n5-g-060", "n3-g-109", "n3-g-108"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "メールはさっき（　）つもりですが、もう一度確認してみます。",
+        "furigana": "メールはさっき（　）つもりですが、もう{一度|いちど}{確認|かくにん}してみます。",
+        "options": ["{送|おく}る", "{送|おく}って", "{送|おく}った", "{送|おく}ろう"],
+        "answer": 2,
+        "en": "I believe I sent the email a little while ago, but I'll check once more.",
+        "zhHant": "我記得剛才已經把郵件寄出去了，不過我再確認一次。"
+      },
+      {
+        "kind": "form",
+        "ja": "授業の内容は全部わかった（　）でいましたが、問題を解いてみたら、全然できませんでした。",
+        "furigana": "{授業|じゅぎょう}の{内容|ないよう}は{全部|ぜんぶ}わかった（　）でいましたが、{問題|もんだい}を{解|と}いてみたら、{全然|ぜんぜん}できませんでした。",
+        "options": ["はず", "ばかり", "つもり", "ところ"],
+        "answer": 2,
+        "en": "I thought I'd understood everything in class, but when I tried the problems, I couldn't do them at all.",
+        "zhHant": "我以為課堂的內容全都懂了，結果一做題目，完全不會。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{自分|じぶん}では",
+        "pieces": ["{上手|じょうず}に", "{話|はな}せた", "つもり", "だった"],
+        "suffix": "のに、{面接|めんせつ}に{落|お}ちてしまいました。",
+        "en": "I thought I'd spoken well, but I failed the interview.",
+        "zhHant": "我自認為講得很好，面試卻沒有通過。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-111",
+    "level": "N3",
+    "lesson": 16,
+    "pattern": "〜ように（前置き）",
+    "formation": "V辞書形・Vた形 + ように、…／N + の + ように、…",
+    "meaning": {
+      "en": "as (you know / I said / you can see) …",
+      "zhHant": "正如…；如同…所…"
+    },
+    "explanation": {
+      "en": "This ように opens a sentence by pointing to something the listener already knows, has heard or can see, before the main statement: 皆さんもご存じのように ('as you all know'), さっき説明したように ('as I explained earlier'), この図を見てわかるように ('as you can see from this chart'). It is common in meetings, presentations, speeches and reports, and is followed by a comma.",
+      "zhHant": "這個「ように」放在句子前半，先點出對方已經知道、聽過或看得到的事，再接主要的內容：「皆さんもご存じのように」（正如各位所知）、「さっき説明したように」（如同剛才說明的）、「この図を見てわかるように」（從這張圖就可以看出）。常用在會議、簡報、演講和報告中，後面通常加逗號。"
+    },
+    "notes": {
+      "en": "It usually goes with verbs of telling and knowing (言う, 説明する, 知る, 見る) and is different from the N4 purpose ように (聞こえるように話す) and the wish ように (合格しますように). 〜とおり (言ったとおり) is close but stresses that things match exactly, while ように simply introduces the point. Use the た-form for something already said (言ったように) and the dictionary form for something still to come (次に説明するように).",
+      "zhHant": "常和「言う」「説明する」「知る」「見る」等表示說明、知道的動詞一起用，要和N4學過表示目的的「ように」（「聞こえるように話す」）以及表示願望的「ように」（「合格しますように」）區分。「〜とおり」（「言ったとおり」）意思相近，但強調『完全一致』，「ように」只是帶出話題。已經說過的事用「た」形（「言ったように」），接下來才要說的事用辭書形（「次に説明するように」）。"
+    },
+    "keys": ["ように"],
+    "examples": [
+      {
+        "ja": "皆さんもご存じのように、来月から新しい制度が始まります。",
+        "furigana": "{皆|みな}さんもご{存|ぞん}じのように、{来月|らいげつ}から{新|あたら}しい{制度|せいど}が{始|はじ}まります。",
+        "en": "As you all know, the new system starts next month.",
+        "zhHant": "正如各位所知，新制度下個月開始實施。"
+      },
+      {
+        "ja": "最初に説明したように、この部屋では食事ができません。",
+        "furigana": "{最初|さいしょ}に{説明|せつめい}したように、この{部屋|へや}では{食事|しょくじ}ができません。",
+        "en": "As I explained at the start, you can't eat in this room.",
+        "zhHant": "如同一開始說明的，這個房間不能用餐。"
+      },
+      {
+        "ja": "この図を見てわかるように、町の人口は毎年減っています。",
+        "furigana": "この{図|ず}を{見|み}てわかるように、{町|まち}の{人口|じんこう}は{毎年|まいとし}{減|へ}っています。",
+        "en": "As you can see from this chart, the town's population is getting smaller every year.",
+        "zhHant": "從這張圖可以看出，鎮上的人口每年都在減少。"
+      },
+      {
+        "ja": "前にも言ったように、明日は集まる時間に遅れないでください。",
+        "furigana": "{前|まえ}にも{言|い}ったように、{明日|あした}は{集|あつ}まる{時間|じかん}に{遅|おく}れないでください。",
+        "en": "As I've said before, please don't be late for the meeting time tomorrow.",
+        "zhHant": "我之前也說過了，明天集合請不要遲到。"
+      }
+    ],
+    "similar": ["n3-g-073", "n4-g-005", "n4-g-100"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "メールでお知らせした（　）、来週の会議は三階の会議室で行います。",
+        "furigana": "メールでお{知|し}らせした（　）、{来週|らいしゅう}の{会議|かいぎ}は{三階|さんがい}の{会議室|かいぎしつ}で{行|おこな}います。",
+        "options": ["までに", "ように", "ながら", "たびに"],
+        "answer": 1,
+        "en": "As we let you know by email, next week's meeting will be held in the meeting room on the third floor.",
+        "zhHant": "如同郵件中通知的，下週的會議在三樓的會議室舉行。"
+      },
+      {
+        "kind": "form",
+        "ja": "次のページで（　）ように、この機械は三つの部分からできています。",
+        "furigana": "{次|つぎ}のページで（　）ように、この{機械|きかい}は{三|みっ}つの{部分|ぶぶん}からできています。",
+        "options": ["{説明|せつめい}して", "{説明|せつめい}し", "{説明|せつめい}しろ", "{説明|せつめい}する"],
+        "answer": 3,
+        "en": "As we will explain on the next page, this machine is made up of three parts.",
+        "zhHant": "如同下一頁將會說明的，這台機器由三個部分組成。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{先週|せんしゅう}の{会議|かいぎ}で",
+        "pieces": ["{部長|ぶちょう}が", "{話|はな}して", "いた", "ように"],
+        "suffix": "、{来月|らいげつ}から{新|あたら}しいルールが{始|はじ}まります。",
+        "en": "As the department manager said at last week's meeting, new rules will start next month.",
+        "zhHant": "正如部長在上週的會議中說的，下個月開始實施新規定。"
+      }
+    ]
+  }
+]

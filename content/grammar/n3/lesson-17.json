@@ -1,0 +1,391 @@
+[
+  {
+    "id": "n3-g-112",
+    "level": "N3",
+    "lesson": 17,
+    "pattern": "〜てたまらない",
+    "formation": "い形容詞（〜くて）／な形容詞（〜で）／Vて形（〜たくて など）+ たまらない",
+    "meaning": {
+      "en": "unbearably …; dying to …",
+      "zhHant": "…得受不了；…得不得了"
+    },
+    "explanation": {
+      "en": "てたまらない says that a feeling or a bodily sensation is so strong you can hardly bear it: 歯が痛くてたまらない ('my tooth hurts unbearably'), 会いたくてたまらない ('I'm dying to see them'). It follows the て-form of い-adjectives, な-adjectives (心配でたまらない) and some verbs, most often 〜たい turned into 〜たくて. It is mainly spoken; the polite form is 〜てたまりません.",
+      "zhHant": "「てたまらない」表示感覺或身體的感受強烈到幾乎無法忍受：「歯が痛くてたまらない」（牙齒痛得受不了）、「会いたくてたまらない」（想見得不得了）。前面接「い」形容詞、「な」形容詞（「心配でたまらない」）或部分動詞的「て」形，最常見的是把「〜たい」變成「〜たくて」。主要用於口語，禮貌形是「〜てたまりません」。"
+    },
+    "notes": {
+      "en": "It is for your own feelings and sensations (or a question to the listener); for someone else add ようだ or らしい (弟は寂しくてたまらないようだ). It can't describe plain facts: 'this room is very big' is とても広い, not ✗ 広くてたまらない. Compared with 〜て仕方がない it sounds more emotional and urgent, close to English 'I can't stand it' or 'I'm dying to'.",
+      "zhHant": "只能用在說話者自己的感情或感覺上（或用疑問句問對方）；說第三人稱時要加「ようだ」「らしい」（「弟は寂しくてたまらないようだ」）。不能用來描述客觀事實，『這個房間非常大』要說「とても広い」，不說「広くてたまらない」。和「〜て仕方がない」相比，語氣更情緒化、更迫切，接近中文的『…得受不了』『…得要命』。"
+    },
+    "keys": ["[てで]たま[らり]"],
+    "examples": [
+      {
+        "ja": "冷房が壊れて、部屋が暑くてたまりません。",
+        "furigana": "{冷房|れいぼう}が{壊|こわ}れて、{部屋|へや}が{暑|あつ}くてたまりません。",
+        "en": "The air conditioning broke, and the room is unbearably hot.",
+        "zhHant": "冷氣壞了，房間熱得受不了。"
+      },
+      {
+        "ja": "国の家族に会いたくてたまりません。",
+        "furigana": "{国|くに}の{家族|かぞく}に{会|あ}いたくてたまりません。",
+        "en": "I'm dying to see my family back home.",
+        "zhHant": "我好想見到家鄉的家人。"
+      },
+      {
+        "ja": "明日の面接のことが心配でたまらないんです。",
+        "furigana": "{明日|あした}の{面接|めんせつ}のことが{心配|しんぱい}でたまらないんです。",
+        "en": "I'm terribly worried about tomorrow's interview.",
+        "zhHant": "我非常擔心明天的面試。"
+      },
+      {
+        "ja": "昨日からのどが痛くてたまらないんですが、何かいい薬はありませんか。",
+        "furigana": "{昨日|きのう}からのどが{痛|いた}くてたまらないんですが、{何|なに}かいい{薬|くすり}はありませんか。",
+        "en": "My throat has been killing me since yesterday. Do you have any good medicine?",
+        "zhHant": "我從昨天開始喉嚨就痛得受不了，有沒有什麼好的藥？"
+      }
+    ],
+    "similar": ["n3-g-113", "n3-g-115", "n4-g-055"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "一人で暮らし始めたころは、家族に会い（　）たまりませんでした。",
+        "furigana": "{一人|ひとり}で{暮|く}らし{始|はじ}めたころは、{家族|かぞく}に{会|あ}い（　）たまりませんでした。",
+        "options": ["たい", "たくて", "たかった", "たくない"],
+        "answer": 1,
+        "en": "When I first started living on my own, I missed my family terribly.",
+        "zhHant": "剛開始一個人生活的時候，我非常想念家人。"
+      },
+      {
+        "kind": "form",
+        "ja": "試験の結果が心配（　）たまりません。",
+        "furigana": "{試験|しけん}の{結果|けっか}が{心配|しんぱい}（　）たまりません。",
+        "options": ["な", "に", "で", "くて"],
+        "answer": 2,
+        "en": "I'm terribly worried about my exam results.",
+        "zhHant": "我非常擔心考試的結果。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{朝|あさ}から{何|なに}も{食|た}べていないので、",
+        "pieces": ["おなかが", "すいて", "たまり", "ません"],
+        "suffix": "。",
+        "en": "I haven't eaten anything since this morning, so I'm starving.",
+        "zhHant": "我從早上到現在什麼都沒吃，餓得受不了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-113",
+    "level": "N3",
+    "lesson": 17,
+    "pattern": "〜て仕方がない／〜てしょうがない",
+    "formation": "い形容詞（〜くて）／な形容詞（〜で）／Vて形 + 仕方がない・しょうがない",
+    "meaning": {
+      "en": "extremely …; can't help feeling …",
+      "zhHant": "…得不得了；非常…"
+    },
+    "explanation": {
+      "en": "て仕方がない, and the more casual てしょうがない, says that a feeling or state is so strong you can't control it: 眠くて仕方がない ('I'm so sleepy I can't help it'), 試験の結果が気になってしょうがない ('I can't stop thinking about the exam results'). It follows the て-form of adjectives and of verbs of feeling or bodily states such as 気になる or 腹が立つ. 仕方がない is a bit more formal than しょうがない, and the が is often dropped (仕方ない).",
+      "zhHant": "「て仕方がない」（比較口語的說法是「てしょうがない」）表示某種感覺或狀態強烈到自己無法控制：「眠くて仕方がない」（睏得不得了）、「試験の結果が気になってしょうがない」（一直很在意考試結果）。前面接形容詞的「て」形，或「気になる」「腹が立つ」等表示感情、身體狀態的動詞的「て」形。「仕方がない」比「しょうがない」稍微正式，「が」也常省略，說成「仕方ない」。"
+    },
+    "notes": {
+      "en": "Like てたまらない it describes your own feelings, but it sounds calmer and suits a feeling that keeps coming back (気になって仕方がない) more than sharp pain. On its own, 仕方がない／しょうがない means 'it can't be helped' (雨だから、しょうがない), so check for the て before it. With friends しょうがない is the usual form; in writing or polite speech use 仕方がありません.",
+      "zhHant": "和「てたまらない」一樣是說自己的感覺，但語氣比較平穩，比起劇烈的疼痛，更適合表示一再出現、揮之不去的感覺（「気になって仕方がない」）。單獨使用的「仕方がない」「しょうがない」是『沒辦法、只好如此』的意思（「雨だから、しょうがない」），所以要注意前面有沒有「て」。和朋友說話時多用「しょうがない」，書面或禮貌的場合則用「仕方がありません」。"
+    },
+    "keys": ["[てで](仕方|しょうが)"],
+    "examples": [
+      {
+        "ja": "昨日あまり寝ていないので、眠くて仕方がありません。",
+        "furigana": "{昨日|きのう}あまり{寝|ね}ていないので、{眠|ねむ}くて{仕方|しかた}がありません。",
+        "en": "I didn't get much sleep last night, so I'm terribly sleepy.",
+        "zhHant": "我昨天沒怎麼睡，現在睏得不得了。"
+      },
+      {
+        "ja": "彼女から返事が来なくて、気になって仕方がないんです。",
+        "furigana": "{彼女|かのじょ}から{返事|へんじ}が{来|こ}なくて、{気|き}になって{仕方|しかた}がないんです。",
+        "en": "She hasn't replied, and I can't stop worrying about it.",
+        "zhHant": "她一直沒有回覆，我在意得不得了。"
+      },
+      {
+        "ja": "この映画、何回見てもおかしくてしょうがない。",
+        "furigana": "この{映画|えいが}、{何回|なんかい}{見|み}てもおかしくてしょうがない。",
+        "en": "No matter how many times I watch this movie, I can't stop laughing.",
+        "zhHant": "這部電影不管看幾次，都好笑得不得了。"
+      },
+      {
+        "ja": "会社に行くのがそんなに嫌で仕方がないなら、ほかの仕事を探したらどうですか。",
+        "furigana": "{会社|かいしゃ}に{行|い}くのがそんなに{嫌|いや}で{仕方|しかた}がないなら、ほかの{仕事|しごと}を{探|さが}したらどうですか。",
+        "en": "If you hate going to work that much, why not look for another job?",
+        "zhHant": "如果你那麼討厭去公司，要不要找別的工作？"
+      }
+    ],
+    "similar": ["n3-g-112", "n3-g-115", "n3-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "隣の部屋のテレビの音がうるさ（　）仕方がありません。",
+        "furigana": "{隣|となり}の{部屋|へや}のテレビの{音|おと}がうるさ（　）{仕方|しかた}がありません。",
+        "options": ["い", "かった", "くて", "さ"],
+        "answer": 2,
+        "en": "The TV in the next room is so loud I can hardly stand it.",
+        "zhHant": "隔壁房間的電視聲吵得不得了。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日から旅行なので、楽しみ（　）しょうがない。",
+        "furigana": "{明日|あした}から{旅行|りょこう}なので、{楽|たの}しみ（　）しょうがない。",
+        "options": ["で", "に", "な", "くて"],
+        "answer": 0,
+        "en": "I'm going on a trip tomorrow, and I can't wait.",
+        "zhHant": "明天就要去旅行了，我期待得不得了。"
+      },
+      {
+        "kind": "form",
+        "ja": "さっきから、彼の言ったことが気に（　）仕方がない。",
+        "furigana": "さっきから、{彼|かれ}の{言|い}ったことが{気|き}に（　）{仕方|しかた}がない。",
+        "options": ["なる", "なり", "なって", "なった"],
+        "answer": 2,
+        "en": "What he said has been bothering me ever since.",
+        "zhHant": "從剛才開始，我就一直很在意他說的話。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{子|こ}どもが{熱|ねつ}を{出|だ}して、",
+        "pieces": ["{仕事|しごと}{中|ちゅう}も", "{心配|しんぱい}で", "{仕方|しかた}が", "ありませんでした"],
+        "suffix": "。",
+        "en": "My child had a fever, and I was terribly worried even while I was at work.",
+        "zhHant": "孩子發燒了，我連上班的時候都擔心得不得了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-114",
+    "level": "N3",
+    "lesson": 17,
+    "pattern": "〜ないかな（願望）",
+    "formation": "Vない形 + かな（かなあ）",
+    "meaning": {
+      "en": "I wish …; I hope … (soon)",
+      "zhHant": "真希望…；要是…就好了"
+    },
+    "explanation": {
+      "en": "Vない + かな, often stretched to かなあ, is a wish said half to yourself: you hope that something you can't control will happen: 早く夏休みにならないかな ('I wish summer vacation would hurry up and come'). Despite the ない, the meaning is positive: you want it to happen. It is casual speech, and said about other people's actions it works as a gentle hint (誰か手伝ってくれないかな 'I wish someone would give me a hand').",
+      "zhHant": "「Vない形＋かな」（常拉長成「かなあ」）是半自言自語的願望，表示希望自己無法控制的事情發生：「早く夏休みにならないかな」（真希望暑假快點到）。雖然用了「ない」，意思卻是肯定的：希望那件事發生。這是口語，用在別人的行為上時，就成了委婉的暗示（「誰か手伝ってくれないかな」：真希望有人來幫我一下）。"
+    },
+    "notes": {
+      "en": "Don't read the ない as a negative: 雨がやまないかな means 'I wish the rain would stop'. After a positive verb, the N4 かな is just wondering: 明日晴れるかな = 'I wonder if it'll be sunny tomorrow', but 明日晴れないかなあ = 'I really hope it'll be sunny tomorrow'. It is for things outside your control (for your own plans use 〜たい), and in polite speech you can add と思っています (〜ないかなと思っています).",
+      "zhHant": "不要把「ない」理解成否定：「雨がやまないかな」是『真希望雨快點停』。N4學過的「かな」接在肯定形後面，只是『不知道…呢』：「明日晴れるかな」是『明天會不會放晴呢』，「明日晴れないかなあ」則是『真希望明天放晴』。它用在自己無法控制的事情上（自己想做的事用「〜たい」），在禮貌的場合可以說「〜ないかなと思っています」。"
+    },
+    "keys": ["ないかな"],
+    "examples": [
+      {
+        "ja": "早く金曜日にならないかなあ。",
+        "furigana": "{早|はや}く{金曜日|きんようび}にならないかなあ。",
+        "en": "I wish Friday would hurry up and come.",
+        "zhHant": "真希望星期五快點到。"
+      },
+      {
+        "ja": "バス、なかなか来ないね。早く来ないかな。",
+        "furigana": "バス、なかなか{来|こ}ないね。{早|はや}く{来|こ}ないかな。",
+        "en": "The bus just isn't coming, is it? I wish it would hurry up.",
+        "zhHant": "公車一直不來耶，真希望它快點來。"
+      },
+      {
+        "ja": "誰かこの仕事を手伝ってくれないかなあ。",
+        "furigana": "{誰|だれ}かこの{仕事|しごと}を{手伝|てつだ}ってくれないかなあ。",
+        "en": "I wish someone would help me with this work.",
+        "zhHant": "真希望有人來幫我做這份工作。"
+      },
+      {
+        "ja": "来年は給料が上がらないかなと思っています。",
+        "furigana": "{来年|らいねん}は{給料|きゅうりょう}が{上|あ}がらないかなと{思|おも}っています。",
+        "en": "I'm hoping my salary will go up next year.",
+        "zhHant": "我一直希望明年能加薪。"
+      }
+    ],
+    "similar": ["n4-g-102", "n3-g-082", "n3-g-081", "n4-g-100"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "雨が早く（　）ないかなあ。",
+        "furigana": "{雨|あめ}が{早|はや}く（　）ないかなあ。",
+        "options": ["やみ", "やま", "やむ", "やめ"],
+        "answer": 1,
+        "en": "I wish the rain would stop soon.",
+        "zhHant": "真希望雨快點停。"
+      },
+      {
+        "kind": "form",
+        "ja": "仕事が多すぎる。誰か手伝ってくれ（　）。",
+        "furigana": "{仕事|しごと}が{多|おお}すぎる。{誰|だれ}か{手伝|てつだ}ってくれ（　）。",
+        "options": ["なさい", "ないかな", "ようにする", "ばかりだ"],
+        "answer": 1,
+        "en": "I have way too much work. I wish someone would help me.",
+        "zhHant": "工作太多了，真希望有人來幫我。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎日|まいにち}{寒|さむ}いなあ。{早|はや}く",
+        "pieces": ["{春|はる}に", "なら", "ない", "かなあ"],
+        "suffix": "。",
+        "en": "It's cold every day. I wish spring would hurry up and come.",
+        "zhHant": "每天都好冷喔，真希望春天快點來。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-115",
+    "level": "N3",
+    "lesson": 17,
+    "pattern": "〜ずにはいられない",
+    "formation": "Vない形（ないを取る）+ ずにはいられない（する → せずにはいられない）",
+    "meaning": {
+      "en": "can't help doing; can't stop oneself from doing",
+      "zhHant": "忍不住…；不由得…"
+    },
+    "explanation": {
+      "en": "ずにはいられない says you can't stop yourself from doing something because a feeling or the situation is too strong: 笑わずにはいられない ('I can't help laughing'). ず is a written-style ない, so drop ない from the ない-form and add ず (言わない → 言わず); する becomes せず. It sounds a little formal and is common in writing, speeches and when describing strong reactions; in speech the は is often dropped (ずにいられない).",
+      "zhHant": "「ずにはいられない」表示因為感情或情況太強烈，自己克制不住，忍不住去做某事：「笑わずにはいられない」（忍不住笑出來）。「ず」是書面語的「ない」，所以把「ない」形的「ない」去掉再加「ず」（「言わない」→「言わず」），「する」則變成「せず」。語氣稍微正式，常用在文章、演講或描述強烈反應時；口語中常省略「は」，說成「ずにいられない」。"
+    },
+    "notes": {
+      "en": "The double negative ('can't not do') means a strong positive: 'I just have to …'. てたまらない and て仕方がない describe a feeling (寂しくてたまらない), while ずにはいられない describes an action you can't hold back (泣かずにはいられない). A frequent mistake is ✗ しずには: the form is せずには; also don't confuse it with N4 〜ずに 'without doing'.",
+      "zhHant": "這是雙重否定（『不能不做』），表示強烈的肯定：『忍不住非…不可』。「てたまらない」「て仕方がない」說的是感覺（「寂しくてたまらない」），「ずにはいられない」說的是克制不住的動作（「泣かずにはいられない」）。常見的錯誤是說成「しずには」，正確是「せずには」；也不要和N4學過、表示『不…而…』的「〜ずに」混淆。"
+    },
+    "keys": ["ずに(は)?いられ"],
+    "examples": [
+      {
+        "ja": "この写真を見ると、子どものころを思い出さずにはいられません。",
+        "furigana": "この{写真|しゃしん}を{見|み}ると、{子|こ}どものころを{思|おも}い{出|だ}さずにはいられません。",
+        "en": "Whenever I look at this photo, I can't help remembering my childhood.",
+        "zhHant": "每次看到這張照片，我都忍不住想起小時候。"
+      },
+      {
+        "ja": "困っている人を見ると、声をかけずにはいられません。",
+        "furigana": "{困|こま}っている{人|ひと}を{見|み}ると、{声|こえ}をかけずにはいられません。",
+        "en": "When I see someone in trouble, I can't help speaking to them.",
+        "zhHant": "看到有困難的人，我就忍不住上前問一下。"
+      },
+      {
+        "ja": "あんなにひどいことを言われたら、誰だって怒らずにはいられないでしょう。",
+        "furigana": "あんなにひどいことを{言|い}われたら、{誰|だれ}だって{怒|おこ}らずにはいられないでしょう。",
+        "en": "If someone said something that awful to you, anyone would get angry, wouldn't they?",
+        "zhHant": "被說了那麼過分的話，任誰都會忍不住生氣吧。"
+      },
+      {
+        "ja": "一人で海外へ行く娘のことを、心配せずにはいられません。",
+        "furigana": "{一人|ひとり}で{海外|かいがい}へ{行|い}く{娘|むすめ}のことを、{心配|しんぱい}せずにはいられません。",
+        "en": "I can't help worrying about my daughter going abroad on her own.",
+        "zhHant": "女兒要一個人出國，我忍不住替她擔心。"
+      }
+    ],
+    "similar": ["n3-g-112", "n3-g-113", "n4-g-085"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼の話がとてもおかしくて、（　）ずにはいられませんでした。",
+        "furigana": "{彼|かれ}の{話|はなし}がとてもおかしくて、（　）ずにはいられませんでした。",
+        "options": ["{笑|わら}い", "{笑|わら}う", "{笑|わら}わ", "{笑|わら}って"],
+        "answer": 2,
+        "en": "His story was so funny that I couldn't help laughing.",
+        "zhHant": "他說的事太好笑了，我忍不住笑了出來。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼の努力を見ていると、応援（　）ずにはいられない。",
+        "furigana": "{彼|かれ}の{努力|どりょく}を{見|み}ていると、{応援|おうえん}（　）ずにはいられない。",
+        "options": ["し", "せ", "さ", "す"],
+        "answer": 1,
+        "en": "Seeing how hard he works, I can't help cheering him on.",
+        "zhHant": "看到他那麼努力，我就忍不住想為他加油。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼女|かのじょ}の{悲|かな}しい{話|はなし}を{聞|き}いて、",
+        "pieces": ["{私|わたし}も", "{泣|な}か", "ずには", "いられません"],
+        "suffix": "でした。",
+        "en": "Hearing her sad story, I couldn't help crying too.",
+        "zhHant": "聽了她悲傷的故事，我也忍不住哭了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-116",
+    "level": "N3",
+    "lesson": 17,
+    "pattern": "〜ばよかったのに",
+    "formation": "Vば形（条件形）+ よかったのに／Vなければ + よかったのに",
+    "meaning": {
+      "en": "you should have …; it would have been better if …",
+      "zhHant": "（你）要是…就好了；早點…就好了嘛"
+    },
+    "explanation": {
+      "en": "ばよかったのに looks back at something that didn't happen and says it would have been better if it had, usually about someone else's choice: もっと早く言えばよかったのに ('You should have told me sooner'). It carries regret mixed with sympathy or mild blame. The negative 〜なければよかったのに means 'you shouldn't have …'. It is conversational, and 〜たらよかったのに means the same.",
+      "zhHant": "「ばよかったのに」回顧沒有發生的事，表示『當初那樣做就好了』，通常是針對別人的選擇：「もっと早く言えばよかったのに」（你早點說就好了嘛）。帶有遺憾，同時也有同情或輕微責備的語氣。否定的「〜なければよかったのに」是『當初不要…就好了』。這是口語，也可以說成「〜たらよかったのに」，意思相同。"
+    },
+    "notes": {
+      "en": "The N4 point 〜ばよかった (without のに) is usually your own regret (もっと勉強すればよかった 'I should have studied more'); adding のに turns it toward others and adds a complaint or pity, so it can sound rude to a superior. Compare 〜ばいいのに, which is about now or the future ('why don't you …'), while ばよかったのに is about a past that can no longer be changed.",
+      "zhHant": "N4學過的「〜ばよかった」（不加「のに」）通常是說自己的後悔（「もっと勉強すればよかった」：早知道多念一點書）；加上「のに」後多半是針對別人，帶有抱怨或惋惜的語氣，對上司說可能會顯得沒禮貌。和「〜ばいいのに」相比，「ばいいのに」說的是現在或將來（『你何不…』），「ばよかったのに」說的是已經無法改變的過去。"
+    },
+    "keys": ["ばよかったのに"],
+    "examples": [
+      {
+        "ja": "そんなに大変だったなら、もっと早く言えばよかったのに。",
+        "furigana": "そんなに{大変|たいへん}だったなら、もっと{早|はや}く{言|い}えばよかったのに。",
+        "en": "If it was that hard, you should have said so sooner.",
+        "zhHant": "那麼辛苦的話，早點說就好了嘛。"
+      },
+      {
+        "ja": "昨日のパーティー、すごく楽しかったよ。山田さんも来ればよかったのに。",
+        "furigana": "{昨日|きのう}のパーティー、すごく{楽|たの}しかったよ。{山田|やまだ}さんも{来|く}ればよかったのに。",
+        "en": "Yesterday's party was so much fun. You should have come too, Yamada.",
+        "zhHant": "昨天的派對超好玩的，山田你也來就好了。"
+      },
+      {
+        "ja": "傘を持っていけばよかったのに、どうして持っていかなかったんですか。",
+        "furigana": "{傘|かさ}を{持|も}っていけばよかったのに、どうして{持|も}っていかなかったんですか。",
+        "en": "You should have taken an umbrella. Why didn't you?",
+        "zhHant": "帶把傘去就好了嘛，你為什麼沒帶呢？"
+      },
+      {
+        "ja": "おなかが痛いの？あんなにたくさん食べなければよかったのに。",
+        "furigana": "おなかが{痛|いた}いの？あんなにたくさん{食|た}べなければよかったのに。",
+        "en": "Your stomach hurts? You shouldn't have eaten so much.",
+        "zhHant": "肚子痛嗎？不要吃那麼多就好了嘛。"
+      }
+    ],
+    "similar": ["n4-g-025", "n3-g-081", "n4-g-066"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試験に間に合わなかったの？もっと早く家を（　）よかったのに。",
+        "furigana": "{試験|しけん}に{間|ま}に{合|あ}わなかったの？もっと{早|はや}く{家|いえ}を（　）よかったのに。",
+        "options": ["{出|で}た", "{出|で}る", "{出|で}れば", "{出|で}よう"],
+        "answer": 2,
+        "en": "You didn't make it to the exam in time? You should have left home earlier.",
+        "zhHant": "你沒趕上考試嗎？早點出門就好了嘛。"
+      },
+      {
+        "kind": "form",
+        "ja": "そんなに眠いなら、昨日あんなに遅くまでゲームを（　）よかったのに。",
+        "furigana": "そんなに{眠|ねむ}いなら、{昨日|きのう}あんなに{遅|おそ}くまでゲームを（　）よかったのに。",
+        "options": ["すれば", "しないから", "しなければ", "しようと"],
+        "answer": 2,
+        "en": "If you're that sleepy, you shouldn't have played games so late last night.",
+        "zhHant": "那麼睏的話，昨天不要打電動打到那麼晚就好了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{道|みち}に{迷|まよ}ったなら、",
+        "pieces": ["{誰|だれ}かに", "{聞|き}け", "ば", "よかった"],
+        "suffix": "のに。",
+        "en": "If you got lost, you should have asked someone.",
+        "zhHant": "如果迷路了，問一下別人就好了嘛。"
+      }
+    ]
+  }
+]

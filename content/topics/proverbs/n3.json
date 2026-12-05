@@ -1,0 +1,731 @@
+{
+  "topic": "proverbs",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "same-picture",
+      "title": { "en": "The same picture as in Chinese", "zhHant": "和中文用同樣比喻的諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you met sayings that Chinese has too, such as {良薬|りょうやく}は{口|くち}に{苦|にが}し. Here are four more where Japanese and Chinese use the same picture. The last one ends in ごとし, an old word for のようだ that you will still see in written Japanese.",
+            "zhHant": "N4 學過中文也有的諺語，例如「{良薬|りょうやく}は{口|くち}に{苦|にが}し」。下面再介紹四句日語和中文用同樣比喻的諺語。最後一句的結尾是「ごとし」，這是「のようだ」的古老說法，在書面日語裡還看得到。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{鉄|てつ}は{熱|あつ}いうちに{打|う}て",
+              "meaning": {
+                "en": "Literally \"strike iron while it is hot\". Act while the chance or the enthusiasm is there; also, train people while they are young.",
+                "zhHant": "字面是『鐵要趁熱打』。要趁機會還在、幹勁還在的時候行動；也指教育人要趁年輕。"
+              },
+              "note": {
+                "en": "The same picture as the Chinese saying about striking iron while it is hot, and the English one too. {打|う}て is the command form of {打|う}つ.",
+                "zhHant": "和中文的『打鐵趁熱』比喻相同。「{打|う}て」是「{打|う}つ」的命令形。"
+              }
+            },
+            {
+              "ja": "{口|くち}は{災|わざわ}いの{元|もと}",
+              "meaning": {
+                "en": "Literally \"the mouth is the source of disaster\". Careless words bring trouble.",
+                "zhHant": "字面是『嘴巴是災禍的根源』。說話不小心會惹禍上身。"
+              },
+              "note": {
+                "en": "The same idea as the Chinese saying that trouble comes out of the mouth. {災|わざわ}い means disaster or trouble.",
+                "zhHant": "和中文的『禍從口出』意思相同。「{災|わざわ}い」是災禍、麻煩的意思。"
+              }
+            },
+            {
+              "ja": "{朱|しゅ}に{交|まじ}われば{赤|あか}くなる",
+              "meaning": {
+                "en": "Literally \"if you mix with red paint, you turn red\". People become like the company they keep.",
+                "zhHant": "字面是『和朱紅色混在一起就會變紅』。人會受到身邊朋友的影響。"
+              },
+              "note": {
+                "en": "From the same old Chinese saying about red and black ink. It is usually a warning about bad company.",
+                "zhHant": "和中文的『近朱者赤，近墨者黑』出自同一句古語。通常用來提醒別交到壞朋友。"
+              }
+            },
+            {
+              "ja": "{光陰|こういん}{矢|や}のごとし",
+              "meaning": {
+                "en": "Literally \"time is like an arrow\". Time flies.",
+                "zhHant": "字面是『光陰就像箭一樣』。時間過得飛快。"
+              },
+              "note": {
+                "en": "The same as the Chinese saying about time and arrows. ごとし means のようだ. It sounds formal and suits speeches and writing.",
+                "zhHant": "和中文的『光陰似箭』相同。「ごとし」就是「のようだ」。語氣正式，適合用在致詞或文章裡。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "やる{気|き}があるうちに{始|はじ}めましょう。{鉄|てつ}は{熱|あつ}いうちに{打|う}てですよ。",
+              "en": "Let's start while you're keen. Strike while the iron is hot.",
+              "zhHant": "趁還有幹勁的時候開始吧。打鐵要趁熱喔。"
+            },
+            {
+              "ja": "{怒|おこ}って{言|い}った{一言|ひとこと}で、{友達|ともだち}とけんかになりました。{口|くち}は{災|わざわ}いの{元|もと}ですね。",
+              "en": "One thing I said in anger started a fight with my friend. Careless words really do bring trouble.",
+              "zhHant": "生氣時說的一句話，讓我和朋友吵了起來。真是禍從口出啊。"
+            },
+            {
+              "ja": "{朱|しゅ}に{交|まじ}われば{赤|あか}くなると{言|い}いますから、{友達|ともだち}は{選|えら}んだほうがいいですよ。",
+              "en": "They say you become like the company you keep, so you should choose your friends carefully.",
+              "zhHant": "俗話說近朱者赤，近墨者黑，所以交朋友要慎選喔。"
+            },
+            {
+              "ja": "{入学|にゅうがく}したのがついこの{間|あいだ}のようです。{光陰|こういん}{矢|や}のごとしですね。",
+              "en": "It feels as if I started school only the other day. Time really flies.",
+              "zhHant": "入學好像才是不久前的事，真是光陰似箭啊。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-01",
+          "ask": {
+            "en": "Which proverb means that careless words bring trouble?",
+            "zhHant": "哪一句諺語和中文的『禍從口出』意思相同？"
+          },
+          "options": [
+            "{鉄|てつ}は{熱|あつ}いうちに{打|う}て",
+            "{朱|しゅ}に{交|まじ}われば{赤|あか}くなる",
+            "{口|くち}は{災|わざわ}いの{元|もと}",
+            "{光陰|こういん}{矢|や}のごとし"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "{口|くち}は{災|わざわ}いの{元|もと}: the mouth is where trouble starts. The others are about acting while the time is right, about the influence of the people around you, and about time passing quickly.",
+            "zhHant": "「{口|くち}は{災|わざわ}いの{元|もと}」：嘴巴是災禍的根源。其他三句分別是打鐵趁熱、近朱者赤，以及光陰似箭。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-02",
+          "ask": {
+            "en": "Your friend has just come back from a concert and wants to learn the guitar. He says he will start next year. Which proverb would you say to him?",
+            "zhHant": "朋友剛聽完演唱會回來，很想學吉他，卻說要明年再開始。你會對他說哪一句諺語？"
+          },
+          "options": [
+            "{光陰|こういん}{矢|や}のごとし",
+            "{鉄|てつ}は{熱|あつ}いうちに{打|う}て",
+            "{口|くち}は{災|わざわ}いの{元|もと}",
+            "{朱|しゅ}に{交|まじ}われば{赤|あか}くなる"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "He is keen now, so he should start now: {鉄|てつ}は{熱|あつ}いうちに{打|う}て. {光陰|こういん}{矢|や}のごとし only says that time passes quickly, and the other two are about careless words and bad company.",
+            "zhHant": "他現在正有幹勁，應該馬上開始：「{鉄|てつ}は{熱|あつ}いうちに{打|う}て」。「{光陰|こういん}{矢|や}のごとし」只是說時間過得快，另外兩句則是關於說話不小心和交友的影響。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "different-picture",
+      "title": { "en": "Same idea, different picture", "zhHant": "意思相同，比喻不同" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many other proverbs share their meaning with a Chinese saying but use a completely different picture. Linking the two helps you remember the meaning, but you still have to learn the Japanese words exactly, because a proverb is a fixed phrase.",
+            "zhHant": "還有很多諺語和中文的說法意思相同，用的比喻卻完全不一樣。把兩者連起來比較容易記住意思，但日語的說法還是要一字不差地記下來，因為諺語是固定的說法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Proverb", "zhHant": "諺語" },
+            { "en": "The picture and what it means", "zhHant": "比喻和意思" },
+            { "en": "Chinese saying with the same idea", "zhHant": "意思相同的中文說法" }
+          ],
+          "rows": [
+            [
+              "{泣|な}きっ{面|つら}に{蜂|はち}",
+              {
+                "en": "a bee stings a face that is already crying: one piece of bad luck after another",
+                "zhHant": "蜜蜂又螫了正在哭的臉：倒楣的事接二連三"
+              },
+              { "en": "adding frost to snow", "zhHant": "『雪上加霜』、『禍不單行』" }
+            ],
+            [
+              "{焼|や}け{石|いし}に{水|みず}",
+              {
+                "en": "water on a red-hot stone: far too little help to make any difference",
+                "zhHant": "把水灑在燒燙的石頭上：幫助太少，完全不起作用"
+              },
+              { "en": "a cup of water on a burning cart of firewood", "zhHant": "『杯水車薪』" }
+            ],
+            [
+              "{喉元|のどもと}{過|す}ぎれば{熱|あつ}さを{忘|わす}れる",
+              {
+                "en": "once hot food has gone down your throat, you forget how hot it was: people soon forget hard times and their lessons",
+                "zhHant": "燙的東西一吞下喉嚨就忘了有多燙：苦難一過，人就忘了當時的教訓"
+              },
+              { "en": "forgetting the pain once the wound has healed", "zhHant": "『好了傷疤忘了疼』" }
+            ],
+            [
+              "{出|で}る{杭|くい}は{打|う}たれる",
+              {
+                "en": "the post that sticks out gets hammered down: people who stand out get criticised",
+                "zhHant": "突出來的木樁會被敲下去：太出風頭的人會遭到打壓"
+              },
+              { "en": "the bird that puts its head out gets shot", "zhHant": "『槍打出頭鳥』" }
+            ],
+            [
+              "{寝耳|ねみみ}に{水|みず}",
+              {
+                "en": "water poured into the ear of someone asleep: a complete, shocking surprise",
+                "zhHant": "水灌進睡著的人的耳朵：完全沒料到、令人震驚的消息"
+              },
+              { "en": "thunder from a clear sky", "zhHant": "『晴天霹靂』" }
+            ],
+            [
+              "{棚|たな}からぼたもち",
+              {
+                "en": "a rice cake falls off the shelf: good luck that comes without any effort",
+                "zhHant": "年糕從架子上掉下來：不勞而獲的好運"
+              },
+              { "en": "a gift falling from the sky", "zhHant": "『天上掉下來的禮物』" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In conversation {棚|たな}からぼたもち is often shortened to {棚|たな}ぼた. Japanese also has {青天|せいてん}の{霹靂|へきれき}, the same words as the Chinese saying about thunder, but it is formal; in everyday talk {寝耳|ねみみ}に{水|みず} is more common.",
+            "zhHant": "口語裡「{棚|たな}からぼたもち」常縮短成「{棚|たな}ぼた」。日語也有「{青天|せいてん}の{霹靂|へきれき}」，和中文的『晴天霹靂』用字相同，但比較正式；日常對話裡比較常說「{寝耳|ねみみ}に{水|みず}」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{財布|さいふ}をなくした{日|ひ}に、{雨|あめ}にも{降|ふ}られました。{泣|な}きっ{面|つら}に{蜂|はち}です。",
+              "en": "On the day I lost my wallet, I got caught in the rain too. When it rains, it pours.",
+              "zhHant": "弄丟錢包的那天，又被雨淋濕了。真是雪上加霜。"
+            },
+            {
+              "ja": "{試験|しけん}は{明日|あした}なので、{今夜|こんや}だけ{勉強|べんきょう}しても{焼|や}け{石|いし}に{水|みず}です。",
+              "en": "The exam is tomorrow, so studying just tonight won't make any difference.",
+              "zhHant": "考試就在明天，只念今天一個晚上也是杯水車薪。"
+            },
+            {
+              "ja": "{出|で}る{杭|くい}は{打|う}たれると{言|い}いますが、{自分|じぶん}の{意見|いけん}ははっきり{言|い}いたいです。",
+              "en": "They say people who stand out get criticised, but I want to say what I think.",
+              "zhHant": "雖然說槍打出頭鳥，但我還是想清楚說出自己的意見。"
+            },
+            {
+              "ja": "{会社|かいしゃ}がなくなるという{知|し}らせは、{寝耳|ねみみ}に{水|みず}でした。",
+              "en": "The news that the company was closing came as a complete shock.",
+              "zhHant": "公司要倒閉的消息，對我來說簡直是晴天霹靂。"
+            },
+            {
+              "ja": "{買|か}い{物|もの}の{帰|かえ}りに{引|ひ}いたくじで、{旅行|りょこう}が{当|あ}たりました。{棚|たな}からぼたもちです。",
+              "en": "I won a trip in a lottery draw on my way home from shopping. What a windfall!",
+              "zhHant": "買完東西回家時抽了獎，結果抽中了旅行。真是天上掉下來的禮物。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-03",
+          "ask": {
+            "en": "You lost your job, and in the same week your bicycle was stolen. Which proverb fits?",
+            "zhHant": "你丟了工作，同一個星期腳踏車又被偷了。哪一句諺語最適合？"
+          },
+          "options": [
+            "{棚|たな}からぼたもち",
+            "{焼|や}け{石|いし}に{水|みず}",
+            "{鉄|てつ}は{熱|あつ}いうちに{打|う}て",
+            "{泣|な}きっ{面|つら}に{蜂|はち}"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "One misfortune on top of another is {泣|な}きっ{面|つら}に{蜂|はち}. {棚|たな}からぼたもち is unexpected good luck, {焼|や}け{石|いし}に{水|みず} is help that is too small, and {鉄|てつ}は{熱|あつ}いうちに{打|う}て is about acting at the right time.",
+            "zhHant": "倒楣的事接二連三，是「{泣|な}きっ{面|つら}に{蜂|はち}」。「{棚|たな}からぼたもち」是意外的好運，「{焼|や}け{石|いし}に{水|みず}」是幫助太少，「{鉄|てつ}は{熱|あつ}いうちに{打|う}て」是要把握時機。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-04",
+          "ja": "{借|か}りたお{金|かね}が100{万円|まんえん}もあるので、1{万円|まんえん}{返|かえ}しても（　）です。",
+          "options": [
+            "{寝耳|ねみみ}に{水|みず}",
+            "{焼|や}け{石|いし}に{水|みず}",
+            "{棚|たな}からぼたもち",
+            "{口|くち}は{災|わざわ}いの{元|もと}"
+          ],
+          "answer": 1,
+          "translation": {
+            "en": "I've borrowed a million yen, so paying back ten thousand makes no real difference.",
+            "zhHant": "我借了足足一百萬日圓，還一萬日圓也只是杯水車薪。"
+          },
+          "explain": {
+            "en": "Ten thousand yen against a million is far too little: {焼|や}け{石|いし}に{水|みず}. {寝耳|ねみみ}に{水|みず} also has {水|みず} but means a shocking surprise. {棚|たな}からぼたもち is a windfall and {口|くち}は{災|わざわ}いの{元|もと} is about careless words.",
+            "zhHant": "一百萬只還一萬，實在太少：「{焼|や}け{石|いし}に{水|みず}」。「{寝耳|ねみみ}に{水|みず}」雖然也有「{水|みず}」，意思卻是令人震驚的意外。「{棚|たな}からぼたもち」是天上掉下來的好運，「{口|くち}は{災|わざわ}いの{元|もと}」是禍從口出。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-05",
+          "ask": {
+            "en": "{部長|ぶちょう}が{会社|かいしゃ}を{辞|や}めるという{話|はなし}は、{寝耳|ねみみ}に{水|みず}でした。 How did the speaker feel about the news?",
+            "zhHant": "「{部長|ぶちょう}が{会社|かいしゃ}を{辞|や}めるという{話|はなし}は、{寝耳|ねみみ}に{水|みず}でした。」說話者對這個消息有什麼感覺？"
+          },
+          "options": [
+            { "en": "It was a complete shock.", "zhHant": "完全沒料到，非常震驚。" },
+            { "en": "He had expected it for a long time.", "zhHant": "早就料到了。" },
+            { "en": "He was relieved.", "zhHant": "鬆了一口氣。" },
+            { "en": "He did not care at all.", "zhHant": "一點也不在乎。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{寝耳|ねみみ}に{水|みず} pictures someone asleep who suddenly gets water in the ear: news that comes as a total surprise. It is the opposite of something you expected.",
+            "zhHant": "「{寝耳|ねみみ}に{水|みず}」描寫睡夢中的人耳朵突然被灌水，比喻完全意想不到的消息，和早就料到正好相反。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sayings-that-disagree",
+      "title": { "en": "Sayings that disagree", "zhHant": "互相矛盾的諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Proverbs give advice, and advice does not always agree. At N5 you learned {急|いそ}がば{回|まわ}れ: when you are in a hurry, take the safe way. {善|ぜん}は{急|いそ}げ seems to say the opposite. People simply choose the saying that supports what they want to say, so it helps to know both sides.",
+            "zhHant": "諺語是一種忠告，而忠告不一定互相一致。N5 學過「{急|いそ}がば{回|まわ}れ」：越急越要走穩妥的路。「{善|ぜん}は{急|いそ}げ」聽起來卻正好相反。人們會挑選支持自己想法的那一句來說，所以兩邊都知道會很有用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Saying", "zhHant": "諺語" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "The other side", "zhHant": "另一方的說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "{善|ぜん}は{急|いそ}げ",
+              { "en": "if something is good, do it at once", "zhHant": "好事要趕快做" },
+              "{急|いそ}がば{回|まわ}れ",
+              { "en": "when you are in a hurry, take the safe way round (N5)", "zhHant": "欲速則不達，越急越要走穩妥的路（N5）" }
+            ],
+            [
+              "{二度|にど}あることは{三度|さんど}ある",
+              { "en": "what has happened twice will happen a third time (usually bad things)", "zhHant": "發生過兩次的事，還會發生第三次（多指壞事）" },
+              "{三度目|さんどめ}の{正直|しょうじき}",
+              { "en": "the third try will be the one that works", "zhHant": "第三次一定會成功" }
+            ],
+            [
+              "{石橋|いしばし}を{叩|たた}いて{渡|わた}る",
+              {
+                "en": "tap even a stone bridge before you cross it: be extremely careful",
+                "zhHant": "連石橋都要先敲一敲才過：非常謹慎小心"
+              },
+              "{案|あん}ずるより{産|う}むが{易|やす}し",
+              {
+                "en": "doing something is easier than worrying about it",
+                "zhHant": "實際去做，比事前擔心要容易得多"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two old words appear here. {案|あん}ずる means to worry, and {易|やす}し is the old form of {易|やさ}しい; the saying first referred to giving birth, which is often easier than the mother fears. {石橋|いしばし}を{叩|たた}いて{渡|わた}る is close to a saying Taiwanese people use about careful sailing.",
+            "zhHant": "這裡出現了兩個古老的詞。「{案|あん}ずる」是擔心，「{易|やす}し」是「{易|やさ}しい」的古老說法；這句話原本是說生孩子往往比母親擔心的容易。「{石橋|いしばし}を{叩|たた}いて{渡|わた}る」和台灣人常說的『小心駛得萬年船』意思相近。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "また{試験|しけん}に{落|お}ちちゃった。{二度|にど}あることは{三度|さんど}あるって{言|い}うし、もう{無理|むり}かな。",
+              "en": "I failed the exam again. They say what happens twice happens three times, so maybe it's hopeless.",
+              "zhHant": "我考試又沒過了。人家說發生兩次的事還會有第三次，大概不可能了吧。"
+            },
+            {
+              "speaker": "B",
+              "ja": "そんなことないよ。{三度目|さんどめ}の{正直|しょうじき}って{言|い}うでしょう。もう{一回|いっかい}{頑張|がんば}ろうよ。",
+              "en": "Of course not. They also say the third time's the charm. Let's give it one more go.",
+              "zhHant": "才不會呢。不是也有人說第三次一定會成功嗎？再努力一次吧。"
+            },
+            {
+              "speaker": "A",
+              "ja": "そうだね。じゃ、{善|ぜん}は{急|いそ}げで、{今日|きょう}から{勉強|べんきょう}を{始|はじ}めるよ。",
+              "en": "You're right. Well, no time like the present: I'll start studying today.",
+              "zhHant": "說得也是。那好事不宜遲，我今天就開始念書。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-06",
+          "ja": "{二回|にかい}{失敗|しっぱい}したけど、（　）って{言|い}うでしょう。{次|つぎ}はきっとうまくいくよ。",
+          "options": [
+            "{二度|にど}あることは{三度|さんど}ある",
+            "{石橋|いしばし}を{叩|たた}いて{渡|わた}る",
+            "{三度目|さんどめ}の{正直|しょうじき}",
+            "{泣|な}きっ{面|つら}に{蜂|はち}"
+          ],
+          "answer": 2,
+          "translation": {
+            "en": "You failed twice, but they say the third time's the charm. I'm sure it'll go well next time.",
+            "zhHant": "雖然失敗了兩次，但不是說第三次一定會成功嗎？下次一定會順利的。"
+          },
+          "explain": {
+            "en": "The speaker is cheering a friend up, so the saying must promise success on the third try: {三度目|さんどめ}の{正直|しょうじき}. {二度|にど}あることは{三度|さんど}ある predicts a third failure, and {泣|な}きっ{面|つら}に{蜂|はち} is more bad luck. {石橋|いしばし}を{叩|たた}いて{渡|わた}る is about being careful.",
+            "zhHant": "說話者是在鼓勵朋友，所以要選表示第三次會成功的「{三度目|さんどめ}の{正直|しょうじき}」。「{二度|にど}あることは{三度|さんど}ある」是預言還會失敗第三次，「{泣|な}きっ{面|つら}に{蜂|はち}」是倒楣事接二連三，「{石橋|いしばし}を{叩|たた}いて{渡|わた}る」則是說要小心謹慎。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-07",
+          "ask": {
+            "en": "Which proverb gives the opposite advice to {急|いそ}がば{回|まわ}れ?",
+            "zhHant": "哪一句諺語給的建議和「{急|いそ}がば{回|まわ}れ」相反？"
+          },
+          "options": [
+            "{石橋|いしばし}を{叩|たた}いて{渡|わた}る",
+            "{善|ぜん}は{急|いそ}げ",
+            "{光陰|こういん}{矢|や}のごとし",
+            "{朱|しゅ}に{交|まじ}われば{赤|あか}くなる"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "{急|いそ}がば{回|まわ}れ says take your time and go the safe way; {善|ぜん}は{急|いそ}げ says do good things right away. {石橋|いしばし}を{叩|たた}いて{渡|わた}る is on the same side as {急|いそ}がば{回|まわ}れ, and the other two are not about speed or care.",
+            "zhHant": "「{急|いそ}がば{回|まわ}れ」是說不要急、走穩妥的路；「{善|ぜん}は{急|いそ}げ」則是說好事要馬上做。「{石橋|いしばし}を{叩|たた}いて{渡|わた}る」和「{急|いそ}がば{回|まわ}れ」立場相同，另外兩句則和快慢、謹慎無關。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-08",
+          "ask": {
+            "en": "Before a short trip, your brother checks the weather three times, packs medicine for every illness and leaves for the airport five hours early. Which proverb describes him?",
+            "zhHant": "只是一趟短程旅行，哥哥出發前卻查了三次天氣，把各種藥都帶齊，還提早五個小時出門去機場。哪一句諺語可以形容他？"
+          },
+          "options": [
+            "{案|あん}ずるより{産|う}むが{易|やす}し",
+            "{善|ぜん}は{急|いそ}げ",
+            "{石橋|いしばし}を{叩|たた}いて{渡|わた}る",
+            "{棚|たな}からぼたもち"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "Checking everything again and again is {石橋|いしばし}を{叩|たた}いて{渡|わた}る. {案|あん}ずるより{産|う}むが{易|やす}し is what you would say to make him worry less, {善|ぜん}は{急|いそ}げ is about doing good things quickly, and {棚|たな}からぼたもち is a windfall.",
+            "zhHant": "什麼都一再確認，就是「{石橋|いしばし}を{叩|たた}いて{渡|わた}る」。「{案|あん}ずるより{産|う}むが{易|やす}し」是勸他別太擔心時說的話，「{善|ぜん}は{急|いそ}げ」是好事要趕快做，「{棚|たな}からぼたもち」是天上掉下來的好運。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "talent-and-character",
+      "title": { "en": "Family, character and talent", "zhHant": "家庭、個性與才能" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These sayings are about what people are like and how they grow up. One of them uses an old pattern, こそ … なれ: こそ stresses the word before it, and なれ is an old form of だ that goes with こそ.",
+            "zhHant": "下面這些諺語談的是人的個性和成長。其中一句用了古老的句型「こそ……なれ」：「こそ」強調前面的詞，「なれ」是和「こそ」搭配的「だ」的古老形式。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{蛙|かえる}の{子|こ}は{蛙|かえる}",
+              "meaning": {
+                "en": "Literally \"a frog's child is a frog\". Children take after their parents.",
+                "zhHant": "字面是『青蛙的孩子還是青蛙』。孩子會像父母。"
+              },
+              "note": {
+                "en": "Today it is often said when a child has the same talent or job as a parent. Here {蛙|かえる} has its modern reading. Close to the Chinese saying about like father, like son.",
+                "zhHant": "現在常用在孩子和父母有同樣的才能或職業時。這裡的「{蛙|かえる}」用現代的讀法。和中文的『有其父必有其子』意思相近。"
+              }
+            },
+            {
+              "ja": "{三|み}つ{子|ご}の{魂|たましい}{百|ひゃく}まで",
+              "meaning": {
+                "en": "Literally \"the soul of a three-year-old lasts until a hundred\". The character you have as a small child stays with you all your life.",
+                "zhHant": "字面是『三歲孩子的靈魂會維持到一百歲』。小時候的個性一輩子都不會變。"
+              },
+              "note": {
+                "en": "{三|み}つ{子|ご} here means a three-year-old, not triplets. The Chinese saying about seeing the old person in a child of three has the same idea.",
+                "zhHant": "這裡的「{三|み}つ{子|ご}」是三歲的孩子，不是三胞胎。和中文的『三歲看大，七歲看老』意思相同。"
+              }
+            },
+            {
+              "ja": "{好|す}きこそものの{上手|じょうず}なれ",
+              "meaning": {
+                "en": "You become good at the things you love.",
+                "zhHant": "喜歡的事，自然就會做得好。"
+              },
+              "note": {
+                "en": "Because you enjoy it, you keep doing it and get better. Close to the Chinese saying that interest is the best teacher.",
+                "zhHant": "因為喜歡，就會持續去做，自然越來越進步。和中文說的『興趣是最好的老師』意思相近。"
+              }
+            },
+            {
+              "ja": "{人|ひと}の{噂|うわさ}も{七十五日|しちじゅうごにち}",
+              "meaning": {
+                "en": "Literally \"even people's gossip lasts only seventy-five days\". Rumours soon die down.",
+                "zhHant": "字面是『別人的閒話也只會持續七十五天』。流言很快就會平息。"
+              },
+              "note": {
+                "en": "Used to comfort someone who is being talked about.",
+                "zhHant": "常用來安慰被人說閒話的人。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{私|わたし}も{父|ちち}と{同|おな}じ{教師|きょうし}になりました。{蛙|かえる}の{子|こ}は{蛙|かえる}です。",
+              "en": "I became a teacher, just like my father. Like father, like son.",
+              "zhHant": "我也和爸爸一樣當了老師。真是有其父必有其子。"
+            },
+            {
+              "ja": "{弟|おとうと}は{小|ちい}さいころから{片付|かたづ}けが{苦手|にがて}で、{今|いま}も{部屋|へや}が{汚|きたな}いです。{三|み}つ{子|ご}の{魂|たましい}{百|ひゃく}までですね。",
+              "en": "My brother has been bad at tidying up since he was little, and his room is still a mess. People never really change.",
+              "zhHant": "弟弟從小就不會收拾，到現在房間還是很亂。真是三歲看老啊。"
+            },
+            {
+              "ja": "{姉|あね}はゲームが{大好|だいす}きで、{今|いま}はゲームを{作|つく}る{仕事|しごと}をしています。{好|す}きこそものの{上手|じょうず}なれです。",
+              "en": "My sister loves games, and now her job is making them. You get good at what you love.",
+              "zhHant": "姊姊非常喜歡電玩，現在的工作就是製作遊戲。興趣果然是最好的老師。"
+            },
+            {
+              "ja": "{今|いま}は{色々|いろいろ}{言|い}われていても、{人|ひと}の{噂|うわさ}も{七十五日|しちじゅうごにち}ですよ。{気|き}にしないで。",
+              "en": "People may be talking about you now, but gossip soon dies down. Don't let it bother you.",
+              "zhHant": "就算現在被說了很多閒話，流言很快就會過去的，別放在心上。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-09",
+          "ask": {
+            "en": "Your friend is upset because people at work are gossiping about her. Which proverb would comfort her?",
+            "zhHant": "朋友因為公司的人在說她閒話而很難過。哪一句諺語可以安慰她？"
+          },
+          "options": [
+            "{蛙|かえる}の{子|こ}は{蛙|かえる}",
+            "{焼|や}け{石|いし}に{水|みず}",
+            "{善|ぜん}は{急|いそ}げ",
+            "{人|ひと}の{噂|うわさ}も{七十五日|しちじゅうごにち}"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "{人|ひと}の{噂|うわさ}も{七十五日|しちじゅうごにち} tells her the gossip will soon stop. {蛙|かえる}の{子|こ}は{蛙|かえる} is about children taking after parents, {焼|や}け{石|いし}に{水|みず} is help that is too small, and {善|ぜん}は{急|いそ}げ is about acting quickly.",
+            "zhHant": "「{人|ひと}の{噂|うわさ}も{七十五日|しちじゅうごにち}」告訴她閒話很快就會平息。「{蛙|かえる}の{子|こ}は{蛙|かえる}」是孩子像父母，「{焼|や}け{石|いし}に{水|みず}」是幫助太少，「{善|ぜん}は{急|いそ}げ」是好事要趕快做。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-10",
+          "ask": {
+            "en": "What does {好|す}きこそものの{上手|じょうず}なれ mean?",
+            "zhHant": "「{好|す}きこそものの{上手|じょうず}なれ」是什麼意思？"
+          },
+          "options": [
+            { "en": "If you are good at something, people will like you.", "zhHant": "擅長某件事，就會受人喜歡。" },
+            { "en": "You become good at the things you love.", "zhHant": "喜歡的事，自然就會做得好。" },
+            { "en": "Skilful people do not show off.", "zhHant": "有本事的人不會炫耀。" },
+            { "en": "You should only do what you are already good at.", "zhHant": "只應該做自己已經擅長的事。" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "こそ stresses {好|す}き: it is loving something that makes you {上手|じょうず}. The first option turns it round. Not showing off is {能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}す from N4.",
+            "zhHant": "「こそ」強調「{好|す}き」：正是因為喜歡，才會變得「{上手|じょうず}」。第一個選項把因果倒過來了。不炫耀是 N4 學過的「{能|のう}ある{鷹|たか}は{爪|つめ}を{隠|かく}す」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "easy-to-misread",
+      "title": { "en": "Sayings that are easy to misread", "zhHant": "容易誤解的諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some sayings are misunderstood even by Japanese people, because their old words look like modern ones. Read the notes carefully: the real meaning is often almost the opposite of the first guess.",
+            "zhHant": "有些諺語連日本人都常常誤解，因為裡面的古老詞彙看起來很像現代的詞。請仔細看說明：真正的意思往往和第一印象幾乎相反。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{情|なさ}けは{人|ひと}のためならず",
+              "meaning": {
+                "en": "Kindness is not only for the other person: it comes back to you in the end.",
+                "zhHant": "對人好不只是為了對方，最後好處會回到自己身上。"
+              },
+              "note": {
+                "en": "ならず is old for ではない. Many people wrongly take it to mean that kindness spoils people. The idea is close to the Chinese saying that good deeds are repaid.",
+                "zhHant": "「ならず」是「ではない」的古老說法。很多人誤以為意思是『對人太好會害了對方』。意思和中文的『善有善報』相近。"
+              }
+            },
+            {
+              "ja": "{灯台|とうだい}{下|もと}{暗|くら}し",
+              "meaning": {
+                "en": "Literally \"it is dark at the foot of the lamp\". Things right next to you are the hardest to notice.",
+                "zhHant": "字面是『燈台底下最暗』。近在眼前的東西反而最不容易發現。"
+              },
+              "note": {
+                "en": "{灯台|とうだい} usually means a lighthouse today, but here it is an old oil-lamp stand. Chinese has the same image of darkness under the lamp.",
+                "zhHant": "「{灯台|とうだい}」現在通常指燈塔，但這裡指的是古時候的油燈架。中文也有『燈下黑』這個相同的比喻。"
+              }
+            },
+            {
+              "ja": "{住|す}めば{都|みやこ}",
+              "meaning": {
+                "en": "Literally \"if you live there, it is the capital\". Any place feels like the best place once you get used to living there.",
+                "zhHant": "字面是『住久了就是京城』。不管什麼地方，住習慣了就覺得是最好的地方。"
+              },
+              "note": {
+                "en": "It does not mean that living in the capital is best. {都|みやこ} is an old word for the capital, here the best place to live.",
+                "zhHant": "意思不是『住在首都最好』。「{都|みやこ}」是首都的古老說法，在這裡代表最理想的居住地。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{情|なさ}けは{人|ひと}のためならずと{言|い}いますから、{困|こま}っている{人|ひと}がいたら{助|たす}けましょう。",
+              "en": "They say kindness comes back to you, so let's help people who are in trouble.",
+              "zhHant": "俗話說善有善報，所以看到有困難的人就幫一把吧。"
+            },
+            {
+              "ja": "{眼鏡|めがね}をずっと{探|さが}していたら、{頭|あたま}の{上|うえ}にありました。{灯台|とうだい}{下|もと}{暗|くら}しです。",
+              "en": "I spent ages looking for my glasses, and they were on my head. The nearest things are the hardest to see.",
+              "zhHant": "我一直在找眼鏡，結果就在自己頭上。真是燈下黑。"
+            },
+            {
+              "ja": "{最初|さいしょ}は{田舎|いなか}の{生活|せいかつ}が{不便|ふべん}でしたが、{住|す}めば{都|みやこ}で、{今|いま}はとても{気|き}に{入|い}っています。",
+              "en": "At first country life was inconvenient, but you get used to anywhere, and now I really like it.",
+              "zhHant": "一開始覺得鄉下生活很不方便，但住久了就習慣了，現在非常喜歡。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-11",
+          "ask": {
+            "en": "What does {情|なさ}けは{人|ひと}のためならず really mean?",
+            "zhHant": "「{情|なさ}けは{人|ひと}のためならず」真正的意思是什麼？"
+          },
+          "options": [
+            { "en": "Kindness spoils people, so do not help them too much.", "zhHant": "對人太好會害了對方，所以不要幫太多。" },
+            { "en": "Be kind only to people close to you.", "zhHant": "只對身邊親近的人好。" },
+            { "en": "Being kind to others comes back to you in the end.", "zhHant": "對別人好，最後好處會回到自己身上。" },
+            { "en": "Kind people are often taken advantage of.", "zhHant": "好心的人常常被利用。" }
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "ならず means ではない: kindness is not (only) for the other person, because it comes back to you. The first option is the common misreading.",
+            "zhHant": "「ならず」就是「ではない」：對人好不只是為了對方，因為好處最後會回到自己身上。第一個選項正是常見的誤解。"
+          }
+        },
+        {
+          "id": "n3-q-proverbs-12",
+          "ask": {
+            "en": "You searched the whole house for your keys, and they were in your own coat pocket. Which proverb fits?",
+            "zhHant": "你找遍了整間房子找鑰匙，結果就在自己的外套口袋裡。哪一句諺語最適合？"
+          },
+          "options": [
+            "{住|す}めば{都|みやこ}",
+            "{灯台|とうだい}{下|もと}{暗|くら}し",
+            "{寝耳|ねみみ}に{水|みず}",
+            "{案|あん}ずるより{産|う}むが{易|やす}し"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "Something very close to you was the hardest to find: {灯台|とうだい}{下|もと}{暗|くら}し. {住|す}めば{都|みやこ} is about getting used to a place, {寝耳|ねみみ}に{水|みず} is shocking news, and {案|あん}ずるより{産|う}むが{易|やす}し is about worrying too much.",
+            "zhHant": "近在身邊的東西反而最難找到：「{灯台|とうだい}{下|もと}{暗|くら}し」。「{住|す}めば{都|みやこ}」是住久就習慣，「{寝耳|ねみみ}に{水|みず}」是令人震驚的消息，「{案|あん}ずるより{産|う}むが{易|やす}し」是不用過度擔心。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "quoting-proverbs",
+      "title": { "en": "How to bring a proverb into what you say", "zhHant": "怎麼在話裡引用諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A proverb is rarely said on its own. People usually wrap it in a quoting pattern, which also softens it, so that it sounds like shared wisdom rather than a lecture. Here are four patterns you will meet at N3.",
+            "zhHant": "諺語很少單獨說出口，通常會包在引用的句型裡。這樣語氣也比較柔和，聽起來像是大家都知道的道理，而不是在說教。下面是 N3 常見的四種句型。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pattern", "zhHant": "句型" },
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "〜と{言|い}いますが",
+              { "en": "as the saying goes, but …: often before an exception", "zhHant": "雖然俗話說……：後面常接例外的情況" },
+              "{急|いそ}がば{回|まわ}れと{言|い}いますが、{今日|きょう}は{本当|ほんとう}に{時間|じかん}がありません。"
+            ],
+            [
+              "〜と{言|い}うように",
+              { "en": "just as the saying goes", "zhHant": "正如俗話所說" },
+              "{失敗|しっぱい}は{成功|せいこう}のもとと{言|い}うように、{失敗|しっぱい}から{学|まな}ぶことは{多|おお}いです。"
+            ],
+            [
+              "〜って{言|い}うでしょう",
+              { "en": "casual: you know what they say", "zhHant": "口語：不是有句話說……嗎" },
+              "{二度|にど}あることは{三度|さんど}あるって{言|い}うでしょう。{気|き}をつけてね。"
+            ],
+            [
+              "まさに〜ですね",
+              { "en": "this is exactly what the saying means", "zhHant": "這正是……啊" },
+              "{財布|さいふ}も{携帯|けいたい}もなくすなんて、まさに{泣|な}きっ{面|つら}に{蜂|はち}ですね。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Be careful with sayings that judge people, such as {蛙|かえる}の{子|こ}は{蛙|かえる} or {猫|ねこ}に{小判|こばん} from N4. About yourself they are modest and friendly, but said about someone older than you, or about their family, they can sound rude.",
+            "zhHant": "評論別人的諺語要小心使用，例如「{蛙|かえる}の{子|こ}は{蛙|かえる}」或 N4 學過的「{猫|ねこ}に{小判|こばん}」。用在自己身上顯得謙虛親切，但用來說長輩或對方的家人，就可能顯得失禮。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-proverbs-13",
+          "ja": "{雨|あめ}{降|ふ}って{地|じ}{固|かた}まる（　）、けんかの{後|あと}で{前|まえ}より{仲|なか}がよくなりました。",
+          "options": ["と{言|い}うのに", "と{言|い}ったら", "と{言|い}うように", "と{言|い}わずに"],
+          "answer": 2,
+          "translation": {
+            "en": "Just as the saying goes, after the rain the ground gets firmer: after our quarrel we got on better than before.",
+            "zhHant": "正如俗話說的雨後地更堅，吵架之後我們的感情反而比以前更好了。"
+          },
+          "explain": {
+            "en": "What happened matches the proverb, so you need と{言|い}うように, just as the saying goes. と{言|い}うのに would mean even though they say so, which contradicts the story. と{言|い}ったら (if you say) and と{言|い}わずに (without saying) do not introduce a proverb.",
+            "zhHant": "發生的事和諺語說的一樣，所以要用「と{言|い}うように」（正如俗話所說）。「と{言|い}うのに」是『雖然大家這麼說卻……』，和事情的發展矛盾。「と{言|い}ったら」（如果說）和「と{言|い}わずに」（不說）都不是用來引用諺語的。"
+          }
+        }
+      ]
+    }
+  ]
+}

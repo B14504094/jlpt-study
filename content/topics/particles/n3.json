@@ -1,0 +1,453 @@
+{
+  "topic": "particles",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "compound-particles",
+      "title": { "en": "Compound particles: one family", "zhHant": "複合助詞：同一個家族" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you met について, によると and によって: a particle and a verb form that work together as one unit. N3 adds a whole family of these compound particles. They do the job of a particle, linking a noun to the rest of the sentence, but their meaning is clearer than に or を alone. Most of them sound a little formal, so they are everywhere in notices, news and reading texts. Each one has its own grammar point in N3 lessons 4, 7 and 15; this page puts them side by side.",
+            "zhHant": "N4 學過「について」「によると」「によって」：由助詞加上動詞形式組成、當作一個單位使用的說法。N3 會學到這一整個『複合助詞』家族。它們和助詞一樣，負責把名詞連到句子的其他部分，但意思比單用「に」或「を」更明確。大部分帶點正式感，所以在公告、新聞和閱讀文章中隨處可見。每一個在 N3 文法第 4、7、15 課都有自己的文法項目；這一頁把它們放在一起比較。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Before a noun, most of them change shape: the て-form gives way to a form that can describe a noun, such as 〜する or 〜の. {環境|かんきょう}に{関|かん}する{本|ほん} \"a book about the environment\", {子供|こども}にとっての{幸|しあわ}せ \"happiness as a child sees it\". The table gives both forms.",
+            "zhHant": "放在名詞前面時，大多會改變形式：「て」形換成能修飾名詞的形式，例如「〜する」或「〜の」：「{環境|かんきょう}に{関|かん}する{本|ほん}」（有關環境的書）、「{子供|こども}にとっての{幸|しあわ}せ」（對孩子來說的幸福）。下表列出兩種形式。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Compound particle", "zhHant": "複合助詞" },
+            { "en": "Before a noun", "zhHant": "接名詞時" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Style", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["について", "についての", { "en": "about (what you talk or think about)", "zhHant": "關於（談論、思考的內容）" }, { "en": "everyday", "zhHant": "日常" }],
+            ["に{関|かん}して", "に{関|かん}する", { "en": "about, concerning", "zhHant": "有關、關於" }, { "en": "formal, written", "zhHant": "正式、書面" }],
+            ["に{対|たい}して", "に{対|たい}する", { "en": "toward, to (the target of an action or attitude); in contrast to", "zhHant": "對（動作、態度的對象）；相對於" }, { "en": "neutral", "zhHant": "中性" }],
+            ["にとって", "にとっての", { "en": "for, to (from someone's point of view)", "zhHant": "對……來說（站在某人的立場）" }, { "en": "neutral", "zhHant": "中性" }],
+            ["として", "としての", { "en": "as (a role or status)", "zhHant": "作為（身分、角色）" }, { "en": "neutral", "zhHant": "中性" }],
+            ["によって／により", "による", { "en": "because of; by means of; depending on", "zhHant": "由於；透過；依……而不同" }, { "en": "により is formal", "zhHant": "「により」較正式" }],
+            ["を{通|とお}して", "を{通|とお}した", { "en": "through, via; throughout (a period)", "zhHant": "透過、經由；在整個期間" }, { "en": "neutral", "zhHant": "中性" }],
+            ["を{中心|ちゅうしん}に", "を{中心|ちゅうしん}とした", { "en": "centring on, mainly in", "zhHant": "以……為中心、主要在" }, { "en": "formal", "zhHant": "正式" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "この{件|けん}に{関|かん}して、{何|なに}か{質問|しつもん}はありますか。", "en": "Are there any questions about this matter?", "zhHant": "關於這件事，有什麼問題嗎？" },
+            { "ja": "{台風|たいふう}により、{電車|でんしゃ}が{止|と}まっています。", "en": "Trains are stopped because of the typhoon.", "zhHant": "由於颱風，電車停駛中。", "note": { "en": "により is the written form of によって, typical of news and announcements.", "zhHant": "「により」是「によって」的書面說法，常見於新聞和廣播。" } },
+            { "ja": "{友達|ともだち}を{通|とお}して{今|いま}の{彼女|かのじょ}と{知|し}り{合|あ}いました。", "en": "I met my girlfriend through a friend.", "zhHant": "我是透過朋友認識現在的女朋友的。" },
+            { "ja": "{九州|きゅうしゅう}を{中心|ちゅうしん}に、{強|つよ}い{雨|あめ}が{降|ふ}っています。", "en": "Heavy rain is falling, mainly in Kyushu.", "zhHant": "以九州為中心，正下著大雨。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two more members are common in N3 reading. から〜にかけて marks a stretch of time or an area with soft edges: {今夜|こんや}から{明日|あした}の{朝|あさ}にかけて \"from tonight into tomorrow morning\". から〜まで gives an exact start and end; にかけて only says that something happens somewhere across that range, so weather forecasts love it. をはじめ names the leading example of a group, and the rest of the sentence is about the whole group: {社長|しゃちょう}をはじめ、{社員|しゃいん}みんなが… \"everyone in the company, starting with the president, …\".",
+            "zhHant": "另外兩個也常出現在 N3 的閱讀中。「から〜にかけて」表示一段界線不明確的時間或範圍：「{今夜|こんや}から{明日|あした}の{朝|あさ}にかけて」（從今晚到明天早上這段期間）。「から〜まで」表示明確的起點和終點；「にかけて」只表示事情發生在這個範圍內的某處，所以天氣預報特別愛用。「をはじめ」舉出一群之中最具代表性的例子，句子後半說的是整個群體：「{社長|しゃちょう}をはじめ、{社員|しゃいん}みんなが…」（以社長為首，全體員工都……）。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{今夜|こんや}から{明日|あした}の{朝|あさ}にかけて、{雪|ゆき}が{降|ふ}るでしょう。", "en": "Snow is expected from tonight into tomorrow morning.", "zhHant": "從今晚到明天早上可能會下雪。" },
+            { "ja": "この{花|はな}は{三月|さんがつ}から{四月|しがつ}にかけて{咲|さ}きます。", "en": "This flower blooms between March and April.", "zhHant": "這種花在三月到四月之間開。" },
+            { "ja": "{京都|きょうと}には、{金閣寺|きんかくじ}をはじめ、{有名|ゆうめい}なお{寺|てら}がたくさんあります。", "en": "Kyoto has many famous temples, Kinkakuji first among them.", "zhHant": "京都有以金閣寺為首的許多有名寺廟。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-01",
+          "ja": "{金曜日|きんようび}から{日曜日|にちようび}（　）、{北海道|ほっかいどう}では{雪|ゆき}が{降|ふ}るでしょう。",
+          "options": ["にかけて", "について", "に{対|たい}して", "として"],
+          "answer": 0,
+          "translation": { "en": "Snow is expected in Hokkaido from Friday to Sunday.", "zhHant": "星期五到星期日，北海道可能會下雪。" },
+          "explain": {
+            "en": "から〜にかけて marks a stretch of time across which something happens, the typical wording of a weather forecast. について (about), に{対|たい}して (toward) and として (as) cannot close a time range that starts with から.",
+            "zhHant": "「から〜にかけて」表示事情發生在一段時間之內，是天氣預報的典型說法。「について」（關於）、「に{対|たい}して」（對）、「として」（作為）都不能和「から」搭配表示時間範圍。"
+          }
+        },
+        {
+          "id": "n3-q-particles-02",
+          "ja": "これは{日本|にほん}の{歴史|れきし}（　）{本|ほん}です。",
+          "options": ["に{関|かん}する", "に{関|かん}して", "に{対|たい}して", "にとって"],
+          "answer": 0,
+          "translation": { "en": "This is a book about Japanese history.", "zhHant": "這是一本有關日本歷史的書。" },
+          "explain": {
+            "en": "Right before a noun, the compound particle needs its noun-describing form: に{関|かん}する{本|ほん}. The て-forms に{関|かん}して, に{対|たい}して and にとって cannot describe a noun directly, and the meaning \"toward\" or \"from the point of view of\" does not fit a book's subject anyway.",
+            "zhHant": "直接接在名詞前面時，要用修飾名詞的形式：「に{関|かん}する{本|ほん}」。「に{関|かん}して」「に{対|たい}して」「にとって」這些「て」形不能直接修飾名詞，而且『對』或『對……來說』的意思也不適合用來說明書的內容。"
+          }
+        },
+        {
+          "id": "n3-q-particles-03",
+          "ask": { "en": "Which sentence uses をはじめ correctly?", "zhHant": "哪一句的「をはじめ」用得正確？" },
+          "options": [
+            "このスーパーは、{野菜|やさい}をはじめ、{肉|にく}も{魚|さかな}も{安|やす}いです。",
+            "この{店|みせ}は{朝|あさ}{九時|くじ}をはじめ、{夜|よる}{八時|はちじ}まで{開|あ}いています。",
+            "{私|わたし}をはじめ、{一人|ひとり}で{旅行|りょこう}に{行|い}きました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "をはじめ picks out the leading example of a group, and the sentence then talks about the whole group: vegetables, meat and fish are all cheap. It is not a starting time (for that, use から: {九時|くじ}から), and it cannot introduce a group when the speaker went alone.",
+            "zhHant": "「をはじめ」舉出一群之中的代表，後面說的是整個群體：蔬菜、肉、魚都便宜。它不能表示開始的時間（那要用「から」：「{九時|くじ}から」），而說話者是一個人去的，也就沒有『群體』可言。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "choosing-compound",
+      "title": { "en": "Which one? について, に{対|たい}して, にとって, として", "zhHant": "該用哪一個？「について」「に{対|たい}して」「にとって」「として」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Chinese speakers often mix these four up, because a single Chinese word can translate three of them. Ask what the noun does in the sentence. If it is the subject matter you talk, write or think about, use について. If it is the person an action or an attitude is aimed at, use に{対|たい}して. If it is the person from whose point of view something is judged easy, important or hard, use にとって. If it is a role or a status, use として.",
+            "zhHant": "中文的『對』可以翻成其中三個，所以這四個常被搞混。先想想名詞在句子裡的角色：如果是談論、書寫、思考的內容，用「について」；如果是動作或態度針對的對象，用「に{対|たい}して」；如果是判斷某事容易、重要或困難時所站的立場，用「にとって」；如果是身分或角色，用「として」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A quick check: にとって is followed by a judgement (words such as {大切|たいせつ}, {難|むずか}しい, {必要|ひつよう}), never by something the person does. に{対|たい}して is followed by an action or an attitude toward someone ({親切|しんせつ}だ, {厳|きび}しい, {文句|もんく}を{言|い}う). に{対|たい}して can also set two sides against each other: {兄|あに}が{静|しず}かなのに{対|たい}して、{弟|おとうと}はよく{話|はな}す \"While my older brother is quiet, my younger brother talks a lot\".",
+            "zhHant": "簡單的判斷法：「にとって」後面接的是評價（「{大切|たいせつ}」「{難|むずか}しい」「{必要|ひつよう}」等），不會接那個人做的動作。「に{対|たい}して」後面接的是對某人的動作或態度（「{親切|しんせつ}だ」「{厳|きび}しい」「{文句|もんく}を{言|い}う」）。「に{対|たい}して」也可以把兩方拿來對比：「{兄|あに}が{静|しず}かなのに{対|たい}して、{弟|おとうと}はよく{話|はな}す」（哥哥很安靜，相對地弟弟很愛說話）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "The noun is", "zhHant": "名詞的角色" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["について", { "en": "the subject matter", "zhHant": "談論的內容" }, "{日本|にほん}の{会社|かいしゃ}について{調|しら}べています。", { "en": "I'm researching Japanese companies.", "zhHant": "我正在調查日本的公司。" }],
+            ["に{対|たい}して", { "en": "the target of an action or attitude", "zhHant": "動作、態度的對象" }, "{部長|ぶちょう}は{誰|だれ}に{対|たい}しても{丁寧|ていねい}です。", { "en": "The department head is polite to everyone.", "zhHant": "部長對誰都很有禮貌。" }],
+            ["にとって", { "en": "the point of view a judgement comes from", "zhHant": "評價所站的立場" }, "{留学生|りゅうがくせい}にとって、{漢字|かんじ}を{覚|おぼ}えるのは{大変|たいへん}です。", { "en": "For international students, learning kanji is hard work.", "zhHant": "對留學生來說，記漢字很辛苦。" }],
+            ["として", { "en": "a role or status", "zhHant": "身分、角色" }, "{姉|あね}はボランティアとして{働|はたら}いています。", { "en": "My older sister works as a volunteer.", "zhHant": "我姊姊以志工的身分在工作。" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{親|おや}について{作文|さくぶん}を{書|か}きました。", "en": "I wrote an essay about my parents.", "zhHant": "我寫了一篇關於父母的作文。", "note": { "en": "Parents are the subject matter.", "zhHant": "父母是寫作的內容。" } },
+            { "ja": "{親|おや}に{対|たい}して{文句|もんく}ばかり{言|い}ってはいけません。", "en": "You shouldn't keep complaining to your parents.", "zhHant": "不可以老是對父母抱怨。", "note": { "en": "Parents are the target of the complaints.", "zhHant": "父母是抱怨的對象。" } },
+            { "ja": "{親|おや}にとって、{子供|こども}の{健康|けんこう}が{一番|いちばん}{大切|たいせつ}です。", "en": "For parents, their children's health matters most.", "zhHant": "對父母來說，孩子的健康最重要。", "note": { "en": "The judgement \"matters most\" is made from the parents' point of view.", "zhHant": "『最重要』是站在父母的立場所做的判斷。" } },
+            { "ja": "{親|おや}として、{子供|こども}の{将来|しょうらい}が{心配|しんぱい}です。", "en": "As a parent, I worry about my child's future.", "zhHant": "身為父母，我擔心孩子的將來。", "note": { "en": "Parent is the speaker's role.", "zhHant": "父母是說話者的身分。" } }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-04",
+          "ja": "{田中|たなか}さんは、どんなお{客|きゃく}さん（　）も{親切|しんせつ}です。",
+          "options": ["に{対|たい}して", "にとって", "について", "として"],
+          "answer": 0,
+          "translation": { "en": "Tanaka-san is kind to every customer.", "zhHant": "田中先生對任何客人都很親切。" },
+          "explain": {
+            "en": "Being kind is an attitude aimed at the customers, so に{対|たい}して. にとって would make the customers the ones who judge, as if Tanaka-san were kind from their point of view; について (about) and として (as a customer) make no sense with {親切|しんせつ}です.",
+            "zhHant": "親切是針對客人的態度，所以用「に{対|たい}して」。用「にとって」的話，變成站在客人的立場做判斷；「について」（關於）和「として」（作為客人）接「{親切|しんせつ}です」都說不通。"
+          }
+        },
+        {
+          "id": "n3-q-particles-05",
+          "ja": "{毎日|まいにち}{使|つか}うスマホは、{私|わたし}（　）なくてはならないものです。",
+          "options": ["にとって", "に{対|たい}して", "によって", "について"],
+          "answer": 0,
+          "translation": { "en": "My smartphone, which I use every day, is something I can't do without.", "zhHant": "每天用的手機對我來說是不可或缺的東西。" },
+          "explain": {
+            "en": "\"Something I can't do without\" is a judgement made from my point of view, so にとって. に{対|たい}して needs an action or attitude aimed at me, によって would mean \"because of me\" or \"depending on me\", and について would make me the subject matter.",
+            "zhHant": "『不可或缺』是站在我的立場所做的判斷，所以用「にとって」。「に{対|たい}して」後面要接針對我的動作或態度；「によって」是『由於我』或『依我而不同』；「について」則是把我當成談論的內容。"
+          }
+        },
+        {
+          "id": "n3-q-particles-06",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{父|ちち}は{医者|いしゃ}として{三十年|さんじゅうねん}{働|はたら}きました。",
+            "{子供|こども}として、この{本|ほん}は{難|むずか}しすぎます。",
+            "{日本|にほん}の{経済|けいざい}として{調|しら}べています。",
+            "{兄|あに}は{私|わたし}にとってよく{怒|おこ}ります。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Doctor is the role in which my father worked, so として fits. \"Too hard for a child\" is a judgement from a child's point of view and needs にとって; the economy is the subject matter of the research and needs について; and getting angry is an action aimed at me, which needs に{対|たい}して.",
+            "zhHant": "醫生是爸爸工作的身分，所以用「として」。『對孩子來說太難』是站在孩子立場的評價，要用「にとって」；經濟是調查的內容，要用「について」；生氣是針對我的動作，要用「に{対|たい}して」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nado-nanka-nante",
+      "title": { "en": "など, なんか, なんて: examples with an attitude", "zhHant": "「など」「なんか」「なんて」：帶著態度舉例" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5, など closed a list of examples: ペンやノートなど. At N3 the same family is often used with one single example, and then it shows the speaker's attitude. It can be modest about yourself ({私|わたし}など \"someone like me\"), soft when you offer something (お{茶|ちゃ}などいかがですか), or dismissive about something you dislike. など is the polite and written form; なんか and なんて belong to conversation. The details are in N3 lesson 8; here is how to choose.",
+            "zhHant": "N5 學過「など」放在列舉的最後：「ペンやノートなど」。到了 N3，這一家人常常只舉一個例子，這時就帶有說話者的態度：可以謙虛地說自己（「{私|わたし}など」：像我這種人），可以委婉地提議（「お{茶|ちゃ}などいかがですか」），也可以輕視自己討厭的東西。「など」是禮貌、書面的說法；「なんか」和「なんて」是口語。詳細說明在 N3 文法第 8 課；這裡整理怎麼選擇。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "なんか is the spoken form of など, and with a negative it says you want nothing to do with something: {宿題|しゅくだい}なんかやりたくない \"I don't want to do homework or anything like that\". なんて is stronger, and it can follow a whole clause in the plain form, which なんか cannot: {一人|ひとり}で{山|やま}に{登|のぼ}るなんて{危|あぶ}ない \"Climbing a mountain alone? That's dangerous\". After a clause it shows surprise, disbelief or criticism.",
+            "zhHant": "「なんか」是「など」的口語形，後面接否定時表示不想和那件事扯上關係：「{宿題|しゅくだい}なんかやりたくない」（作業什麼的我才不想寫）。「なんて」語氣更強，而且可以接在普通形的整個子句後面，「なんか」不行：「{一人|ひとり}で{山|やま}に{登|のぼ}るなんて{危|あぶ}ない」（一個人去爬山？太危險了）。接在子句後面時，表示驚訝、難以置信或批評。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Attitude", "zhHant": "態度" }
+          ],
+          "rows": [
+            ["{私|わたし}などまだまだです。", { "en": "Someone like me still has a long way to go.", "zhHant": "像我這樣的還差得遠呢。" }, { "en": "modest; polite", "zhHant": "謙虛；禮貌" }],
+            ["お{茶|ちゃ}などいかがですか。", { "en": "Would you like some tea, perhaps?", "zhHant": "要不要喝點茶呢？" }, { "en": "soft offer; polite", "zhHant": "委婉提議；禮貌" }],
+            ["{私|わたし}なんか、{全然|ぜんぜん}{上手|じょうず}じゃないよ。", { "en": "Me? I'm not good at all.", "zhHant": "我哪有，一點都不厲害啦。" }, { "en": "modest; casual", "zhHant": "謙虛；口語" }],
+            ["{雨|あめ}なんか{降|ふ}らなければいいのに。", { "en": "I wish it wouldn't rain.", "zhHant": "要是不下雨就好了。" }, { "en": "dislike; casual", "zhHant": "討厭；口語" }],
+            ["{虫|むし}なんて{大嫌|だいきら}い！", { "en": "I hate bugs!", "zhHant": "我最討厭蟲子了！" }, { "en": "strong dislike; casual", "zhHant": "強烈厭惡；口語" }],
+            ["このケーキが{百円|ひゃくえん}だなんて、{信|しん}じられない。", { "en": "This cake is only 100 yen? I can't believe it.", "zhHant": "這個蛋糕竟然只要一百日圓，真不敢相信。" }, { "en": "surprise; casual", "zhHant": "驚訝；口語" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Be careful about other people's things. {先生|せんせい}の{意見|いけん}なんか{聞|き}きたくない is openly rude. And do not use なんか or なんて for someone else's achievement you want to praise: say {一人|ひとり}で{行|い}くなんてすごい only when you really are surprised.",
+            "zhHant": "用在別人的事情上要小心。「{先生|せんせい}の{意見|いけん}なんか{聞|き}きたくない」是明顯的不禮貌。稱讚別人的成就時，也只有在真的很驚訝時才說「{一人|ひとり}で{行|い}くなんてすごい」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-07",
+          "ask": { "en": "What does the speaker express?", "zhHant": "說話者表達了什麼？" },
+          "ja": "{一人|ひとり}で{外国|がいこく}に{住|す}むなんて、すごいね。",
+          "options": [
+            { "en": "Surprise and admiration that the listener lives abroad alone", "zhHant": "對方一個人住在國外，讓說話者驚訝又佩服" },
+            { "en": "A modest remark about the speaker's own life abroad", "zhHant": "謙虛地說自己在國外的生活" },
+            { "en": "One example among several ways of living abroad", "zhHant": "列舉在國外生活的幾種方式之一" }
+          ],
+          "answer": 0,
+          "translation": { "en": "You live abroad on your own? That's amazing.", "zhHant": "一個人住在國外，好厲害喔。" },
+          "explain": {
+            "en": "なんて after a plain-form clause shows that the speaker finds the fact surprising; with すごい it becomes admiration. It is not modest, because it is about the listener, and it does not list examples here.",
+            "zhHant": "「なんて」接在普通形子句後面，表示說話者覺得這件事很驚人；和「すごい」一起就成了佩服。說的是對方的事，所以不是謙虛；這裡也沒有在列舉例子。"
+          }
+        },
+        {
+          "id": "n3-q-particles-08",
+          "ja": "{雨|あめ}の{日|ひ}に{出|で}かける（　）、{面倒|めんどう}だよ。",
+          "options": ["なんて", "なんか", "しか", "ほど"],
+          "answer": 0,
+          "translation": { "en": "Going out on a rainy day? What a pain.", "zhHant": "下雨天出門，好麻煩喔。" },
+          "explain": {
+            "en": "The blank follows a whole clause in the plain form ({出|で}かける), and only なんて can follow a clause like this. なんか goes after a noun ({雨|あめ}なんか), しか needs a negative verb, and ほど would need a main clause that shows a degree.",
+            "zhHant": "空格前面是普通形的整個子句（「{出|で}かける」），只有「なんて」能接在這種子句後面。「なんか」要接名詞（「{雨|あめ}なんか」），「しか」後面要接否定，「ほど」則需要表示程度的主要子句。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kurai-hodo-degree",
+      "title": { "en": "くらい and ほど: how much", "zhHant": "「くらい」和「ほど」：表示程度" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "You know くらい and ほど after a number (\"about\") and ほど in A は B ほど〜ない (N4). At N3 both also follow a verb, an adjective or a noun to show how far something goes, by comparing it with an extreme example: {泣|な}きたいくらい{嬉|うれ}しい \"so happy I could cry\". Here they can usually swap: {死|し}ぬほど{疲|つか}れた and {死|し}ぬくらい{疲|つか}れた both mean \"dead tired\". ほど sounds a little more formal; くらい is more conversational. These are N3 grammar points in lesson 9.",
+            "zhHant": "你已經學過接在數字後面的「くらい」「ほど」（大約），以及 N4 的「A は B ほど〜ない」。到了 N3，兩者還可以接在動詞、形容詞或名詞後面，用一個極端的例子來比喻程度：「{泣|な}きたいくらい{嬉|うれ}しい」（高興得想哭）。這種用法通常可以互換：「{死|し}ぬほど{疲|つか}れた」和「{死|し}ぬくらい{疲|つか}れた」都是『累得要死』。「ほど」稍微正式一點，「くらい」比較口語。它們是 N3 文法第 9 課的項目。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "They part ways in a few places. Only くらい can point at something small, \"at least this much\": {電話|でんわ}くらいしてよ \"At least give me a call\", これくらい{自分|じぶん}でできる \"I can do something this simple myself\". Only ほど works in 〜ば〜ほど \"the more …, the more …\". In 〜ほど〜はない \"nothing is as … as\", ほど is the standard choice, though くらい is also heard.",
+            "zhHant": "兩者在幾個地方不能互換。只有「くらい」能指『小事、至少這點』：「{電話|でんわ}くらいしてよ」（至少打個電話嘛）、「これくらい{自分|じぶん}でできる」（這點小事我自己做得到）。只有「ほど」能用在「〜ば〜ほど」（越……越……）。「〜ほど〜はない」（沒有比……更……）一般用「ほど」，不過也聽得到「くらい」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "くらい／ぐらい", "zhHant": "「くらい／ぐらい」" },
+            { "en": "ほど", "zhHant": "「ほど」" }
+          ],
+          "rows": [
+            [{ "en": "degree, with an extreme example", "zhHant": "用極端的例子表示程度" }, "{倒|たお}れるくらい{走|はし}った。", "{倒|たお}れるほど{走|はし}った。"],
+            [{ "en": "at least (something small)", "zhHant": "至少（小事）" }, "{挨拶|あいさつ}くらいしなさい。", "✗"],
+            [{ "en": "the more …, the more …", "zhHant": "越……越……" }, "✗", "{練習|れんしゅう}すればするほど{上手|じょうず}になる。"],
+            [{ "en": "nothing is as … as", "zhHant": "沒有比……更……" }, { "en": "also heard", "zhHant": "也有人用" }, "{家族|かぞく}ほど{大切|たいせつ}なものはない。"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨日|きのう}は{歩|ある}けないくらい{疲|つか}れました。", "en": "Yesterday I was so tired I could hardly walk.", "zhHant": "昨天累到走不動。" },
+            { "ja": "この{問題|もんだい}は、{子供|こども}でもわかるほど{簡単|かんたん}です。", "en": "This problem is so easy that even a child could understand it.", "zhHant": "這個問題簡單到連小孩都懂。" },
+            { "ja": "{忙|いそが}しくても、{朝|あさ}ご{飯|はん}くらい{食|た}べたほうがいいですよ。", "en": "Even if you're busy, you should at least eat breakfast.", "zhHant": "就算再忙，至少也要吃個早餐比較好喔。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-09",
+          "ja": "{忙|いそが}しいのはわかるけど、メール（　）{返|かえ}してほしい。",
+          "options": ["くらい", "ほど", "ばかり", "しか"],
+          "answer": 0,
+          "translation": { "en": "I know you're busy, but I'd like you to at least answer my emails.", "zhHant": "我知道你很忙，但至少回個郵件嘛。" },
+          "explain": {
+            "en": "Answering an email is presented as a small thing, \"at least this much\", and only くらい has that use. ほど cannot mean \"at least\", ばかり would mean \"nothing but emails\", and しか needs a negative verb.",
+            "zhHant": "回郵件被說成是『至少這點小事』，只有「くらい」有這種用法。「ほど」沒有『至少』的意思，「ばかり」會變成『光是郵件』，「しか」後面要接否定。"
+          }
+        },
+        {
+          "id": "n3-q-particles-10",
+          "ja": "{駅|えき}から{遠|とお}ければ{遠|とお}い（　）、{家賃|やちん}は{安|やす}くなります。",
+          "options": ["ほど", "くらい", "しか", "まで"],
+          "answer": 0,
+          "translation": { "en": "The farther from the station, the cheaper the rent.", "zhHant": "離車站越遠，房租就越便宜。" },
+          "explain": {
+            "en": "〜ば〜ほど means \"the more …, the more …\", and this pattern works only with ほど. くらい cannot replace it here, しか needs a negative, and まで (until) does not follow 〜ば〜.",
+            "zhHant": "「〜ば〜ほど」是『越……越……』，這個句型只能用「ほど」。「くらい」在這裡不能代替，「しか」要接否定，「まで」（到……為止）也不能接在「〜ば〜」的後面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yara-list",
+      "title": { "en": "やら: a jumble of things", "zhHant": "「やら」：一大堆事情湊在一起" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "や (N5) and とか (N4) give examples. 〜やら〜やら does too, but it suggests that a lot of things came at once, often more than the speaker could handle: {引|ひ}っ{越|こ}しの{前|まえ}は、{掃除|そうじ}やら{片付|かたづ}けやらで{大変|たいへん}でした \"Before the move, what with the cleaning and the tidying up, it was hard work\". It also lists feelings that come together: {嬉|うれ}しいやら{恥|は}ずかしいやら \"happy and embarrassed at the same time\".",
+            "zhHant": "「や」（N5）和「とか」（N4）都是舉例。「〜やら〜やら」也是舉例，但帶有『很多事情一起來、多到應付不來』的感覺：「{引|ひ}っ{越|こ}しの{前|まえ}は、{掃除|そうじ}やら{片付|かたづ}けやらで{大変|たいへん}でした」（搬家前又是打掃又是整理，忙死了）。它也能列出同時湧上來的情緒：「{嬉|うれ}しいやら{恥|は}ずかしいやら」（又高興又難為情）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "So やら is not for a calm, neutral list; for that, use や in writing and とか in speech. A sentence with やら usually goes on to say how hard, busy or confusing it all was, often with 〜で: {掃除|そうじ}やら{洗濯|せんたく}やらで….",
+            "zhHant": "所以「やら」不用在平靜、中性的列舉；那種情況書面用「や」，口語用「とか」。用「やら」的句子後面通常會說有多辛苦、多忙、多混亂，常接「〜で」：「{掃除|そうじ}やら{洗濯|せんたく}やらで…」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Feel", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["や", "{机|つくえ}の{上|うえ}に{本|ほん}やノートがあります。", { "en": "neutral examples; speech and writing", "zhHant": "中性的舉例；口語、書面都可" }],
+            ["とか", "{週末|しゅうまつ}は{掃除|そうじ}とか{洗濯|せんたく}とかをするよ。", { "en": "examples, said casually", "zhHant": "口語的舉例" }],
+            ["やら", "{週末|しゅうまつ}は{掃除|そうじ}やら{洗濯|せんたく}やらで{休|やす}めなかった。", { "en": "many things at once, too much", "zhHant": "很多事一起來，多到吃不消" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{試験|しけん}の{前|まえ}は、レポートやら{発表|はっぴょう}やらで、{寝|ね}る{時間|じかん}もありません。", "en": "Before the exams, what with reports and presentations, I don't even have time to sleep.", "zhHant": "考試前又是報告又是發表，連睡覺的時間都沒有。" },
+            { "ja": "みんなの{前|まえ}で{褒|ほ}められて、{嬉|うれ}しいやら{恥|は}ずかしいやら、{複雑|ふくざつ}な{気持|きも}ちでした。", "en": "I was praised in front of everyone, and felt happy and embarrassed at once.", "zhHant": "在大家面前被稱讚，又高興又難為情，心情很複雜。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-11",
+          "ask": { "en": "Which sentence uses やら naturally?", "zhHant": "哪一句的「やら」用得自然？" },
+          "options": [
+            "{年末|ねんまつ}は{大掃除|おおそうじ}やら{買|か}い{物|もの}やらで、{毎日|まいにち}{忙|いそが}しいです。",
+            "{私|わたし}の{趣味|しゅみ}は{読書|どくしょ}やら{音楽|おんがく}やらです。",
+            "{机|つくえ}の{上|うえ}に{鉛筆|えんぴつ}やら{消|け}しゴムやらがきちんと{並|なら}んでいます。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "やら suits a pile of things that keep you busy: the big cleaning and the shopping at the end of the year. A calm list of hobbies needs や or とか, and a neat row of pencils and erasers is the opposite of the jumble that やら suggests.",
+            "zhHant": "「やら」適合用在讓人忙不過來的一堆事情：年底又是大掃除又是採買。平靜地列舉興趣要用「や」或「とか」；鉛筆和橡皮擦整齊地排好，正好和「やら」給人的雜亂感相反。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wa-ga-clauses",
+      "title": { "en": "は and が inside a clause", "zhHant": "子句裡的「は」和「が」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you chose between は and が in short sentences. Longer sentences add one rule: inside a clause that describes a noun, or that ends in とき, たら, ば or と (\"if, when\"), the subject of that clause takes が, not は. は marks the topic of the whole sentence and reaches all the way to the last verb, so it does not fit inside a small clause: {母|はは}が{作|つく}った{料理|りょうり} \"the food my mother made\", {雨|あめ}が{降|ふ}ったら \"if it rains\".",
+            "zhHant": "N5 學過在短句中選「は」或「が」。長句子還有一條規則：在修飾名詞的子句裡，或是以「とき」「たら」「ば」「と」（如果、……的時候）結尾的子句裡，主語要用「が」，不用「は」。「は」標示的是整個句子的主題，效力一直延伸到最後的動詞，所以放不進小子句裡：「{母|はは}が{作|つく}った{料理|りょうり}」（媽媽做的菜）、「{雨|あめ}が{降|ふ}ったら」（如果下雨的話）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "That is why the particle tells you who does what. In {私|わたし}は{兄|あに}が{帰|かえ}ってきたとき、{寝|ね}ていました, the speaker was asleep: {私|わたし}は reaches {寝|ね}ていました, and {兄|あに}が belongs only to the とき clause. In a clause that describes a noun, が can also become の: {母|はは}の{作|つく}った{料理|りょうり}.",
+            "zhHant": "因此，看助詞就知道誰做了什麼。「{私|わたし}は{兄|あに}が{帰|かえ}ってきたとき、{寝|ね}ていました」是說話者在睡覺：「{私|わたし}は」一直延伸到「{寝|ね}ていました」，而「{兄|あに}が」只屬於「とき」子句。在修飾名詞的子句裡，「が」也可以換成「の」：「{母|はは}の{作|つく}った{料理|りょうり}」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "✗ Not natural", "zhHant": "✗ 不自然" },
+            { "en": "✓ Natural", "zhHant": "✓ 自然" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["これは{私|わたし}は{撮|と}った{写真|しゃしん}です。", "これは{私|わたし}が{撮|と}った{写真|しゃしん}です。", { "en": "This is a photo I took.", "zhHant": "這是我拍的照片。" }],
+            ["{雨|あめ}は{降|ふ}ったら、{行|い}きません。", "{雨|あめ}が{降|ふ}ったら、{行|い}きません。", { "en": "If it rains, I won't go.", "zhHant": "如果下雨，我就不去。" }],
+            ["{友達|ともだち}は{来|く}るとき、{教|おし}えてね。", "{友達|ともだち}が{来|く}るとき、{教|おし}えてね。", { "en": "Let me know when your friend is coming.", "zhHant": "你朋友要來的時候告訴我喔。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Clauses that end in から (\"because\"), けど or が (\"but\") and し are looser: each half can have its own は, often to contrast two people or things: {兄|あに}は{行|い}くけど、{私|わたし}は{行|い}かない \"My brother is going, but I'm not\".",
+            "zhHant": "以「から」（因為）、「けど」或「が」（但是）、「し」結尾的子句結合得比較鬆，前後兩半可以各有自己的「は」，常用來對比兩個人或兩件事：「{兄|あに}は{行|い}くけど、{私|わたし}は{行|い}かない」（哥哥要去，但我不去）。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-particles-12",
+          "ja": "これは{祖母|そぼ}（　）{若|わか}いころに{着|き}ていた{着物|きもの}です。",
+          "options": ["が", "は", "を", "で"],
+          "answer": 0,
+          "translation": { "en": "This is the kimono my grandmother wore when she was young.", "zhHant": "這是我奶奶年輕時穿的和服。" },
+          "explain": {
+            "en": "{祖母|そぼ}…{着|き}ていた describes {着物|きもの}, so its subject takes が (の would also work). は cannot sit inside a clause that describes a noun, を would make the grandmother the thing worn, and で is not used for the person who wears something.",
+            "zhHant": "「{祖母|そぼ}…{着|き}ていた」修飾「{着物|きもの}」，所以子句的主語用「が」（用「の」也可以）。「は」不能放在修飾名詞的子句裡；用「を」的話奶奶變成被穿的東西；「で」也不能表示穿衣服的人。"
+          }
+        },
+        {
+          "id": "n3-q-particles-13",
+          "ask": { "en": "Who was watching TV?", "zhHant": "誰在看電視？" },
+          "ja": "{私|わたし}は{弟|おとうと}が{帰|かえ}ってきたとき、テレビを{見|み}ていました。",
+          "options": [
+            { "en": "The speaker", "zhHant": "說話者" },
+            { "en": "The speaker's younger brother", "zhHant": "說話者的弟弟" },
+            { "en": "Both of them, together", "zhHant": "兩個人一起" }
+          ],
+          "answer": 0,
+          "translation": { "en": "I was watching TV when my younger brother came home.", "zhHant": "弟弟回家的時候，我正在看電視。" },
+          "explain": {
+            "en": "{私|わたし}は is the topic of the whole sentence and reaches the last verb, {見|み}ていました. {弟|おとうと}が belongs only to the clause {弟|おとうと}が{帰|かえ}ってきたとき: the brother is the one who came home.",
+            "zhHant": "「{私|わたし}は」是整個句子的主題，一直延伸到最後的「{見|み}ていました」。「{弟|おとうと}が」只屬於「{弟|おとうと}が{帰|かえ}ってきたとき」這個子句：弟弟是回家的人。"
+          }
+        }
+      ]
+    }
+  ]
+}

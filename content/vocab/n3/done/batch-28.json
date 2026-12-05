@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "n3-v-1621",
+    "zh": [
+      "洋裝",
+      "禮服"
+    ],
+    "ex": {
+      "ja": "友達の結婚式に、青いドレスを着て行きました。",
+      "furigana": "{友達|ともだち}の{結婚式|けっこんしき}に、{青|あお}いドレスを{着|き}て{行|い}きました。",
+      "target": "ドレス",
+      "en": "I wore a blue dress to my friend's wedding.",
+      "zh": "我穿著藍色洋裝去參加朋友的婚禮。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1622",
+    "zh": [
+      "脫落、掉下",
+      "（痛、疲勞）消除",
+      "能取得、能拿到"
+    ],
+    "ex": {
+      "ja": "コートのボタンが一つ取れてしまいました。",
+      "furigana": "コートのボタンが{一|ひと}つ{取|と}れてしまいました。",
+      "target": "取れて",
+      "en": "One of the buttons on my coat came off.",
+      "zh": "外套掉了一顆釦子。"
+    },
+    "tags": [
+      "daily",
+      "clothing"
+    ],
+    "freq": 2,
+    "en": [
+      "to come off, to come loose",
+      "to go away (of pain, tiredness, a stain)",
+      "to be obtainable, to be caught"
+    ],
+    "note": "List glosses start with 'to go away (of a fever...)'; the hint sense 'to come off' is missing."
+  },
+  {
+    "id": "n3-v-1623",
+    "zh": [
+      "泥",
+      "泥巴"
+    ],
+    "ex": {
+      "ja": "雨の中でサッカーをして、服が泥だらけになりました。",
+      "furigana": "{雨|あめ}の{中|なか}でサッカーをして、{服|ふく}が{泥|どろ}だらけになりました。",
+      "target": "泥",
+      "en": "We played soccer in the rain, and our clothes got covered in mud.",
+      "zh": "在雨中踢足球，衣服沾滿了泥巴。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1624",
+    "zh": [
+      "噸",
+      "公噸"
+    ],
+    "ex": {
+      "ja": "この橋は、10トン以上の車は通れません。",
+      "furigana": "この{橋|はし}は、10トン{以上|いじょう}の{車|くるま}は{通|とお}れません。",
+      "target": "トン",
+      "en": "Vehicles weighing ten tons or more can't cross this bridge.",
+      "zh": "十噸以上的車輛不能通過這座橋。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 3,
+    "note": "List hint 'ton (1000 lbs.)' is wrong: a metric ton (トン) is 1000 kg."
+  },
+  {
+    "id": "n3-v-1625",
+    "zh": [
+      "哪裡的話、不敢當",
+      "毫無道理、荒唐",
+      "意想不到的"
+    ],
+    "ex": {
+      "ja": "お礼なんてとんでもないです。こちらこそ、ありがとうございました。",
+      "furigana": "お{礼|れい}なんてとんでもないです。こちらこそ、ありがとうございました。",
+      "target": "とんでもない",
+      "en": "Oh, there's no need to thank me. I should be the one thanking you.",
+      "zh": "哪裡需要道謝，我才要謝謝你呢。"
+    },
+    "tags": [
+      "communication",
+      "feelings"
+    ],
+    "freq": 2,
+    "en": [
+      "not at all, don't mention it (reply to thanks)",
+      "outrageous, absurd",
+      "unexpected, terrible"
+    ],
+    "note": "List gives only the interjection sense and pos 'int'; it is also an i-adjective (とんでもない話 'an outrageous story')."
+  },
+  {
+    "id": "n3-v-1626",
+    "zh": [
+      "多麼",
+      "無論怎麼…也"
+    ],
+    "ex": {
+      "ja": "どんなに忙しくても、朝ご飯は必ず食べます。",
+      "furigana": "どんなに{忙|いそが}しくても、{朝|あさ}ご{飯|はん}は{必|かなら}ず{食|た}べます。",
+      "target": "どんなに",
+      "en": "No matter how busy I am, I always eat breakfast.",
+      "zh": "不管多忙，我一定會吃早餐。"
+    },
+    "tags": [
+      "describing",
+      "basic"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1627",
+    "zh": [
+      "隧道"
+    ],
+    "ex": {
+      "ja": "この山の下には、長さ5キロのトンネルがあります。",
+      "furigana": "この{山|やま}の{下|した}には、{長|なが}さ5キロのトンネルがあります。",
+      "target": "トンネル",
+      "en": "There's a five-kilometer tunnel under this mountain.",
+      "zh": "這座山底下有一條長五公里的隧道。"
+    },
+    "tags": [
+      "transport",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1628",
+    "zh": [
+      "名字、名稱",
+      "名聲"
+    ],
+    "ex": {
+      "ja": "その画家は、若いころから世界に名を知られていました。",
+      "furigana": "その{画家|がか}は、{若|わか}いころから{世界|せかい}に{名|な}を{知|し}られていました。",
+      "target": "名",
+      "en": "That painter was known around the world from a young age.",
+      "zh": "那位畫家年輕時就已經聞名世界。"
+    },
+    "tags": [
+      "abstract",
+      "people"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1629",
+    "zh": [
+      "內容"
+    ],
+    "ex": {
+      "ja": "会議の内容を、メールでみんなに知らせました。",
+      "furigana": "{会議|かいぎ}の{内容|ないよう}を、メールでみんなに{知|し}らせました。",
+      "target": "内容",
+      "en": "I emailed everyone about what was discussed at the meeting.",
+      "zh": "我用電子郵件把會議內容通知大家。"
+    },
+    "tags": [
+      "abstract",
+      "communication"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1630",
+    "zh": [
+      "仍然、還",
+      "更加",
+      "此外、另外"
+    ],
+    "ex": {
+      "ja": "雨はやみましたが、風はなお強く吹いています。",
+      "furigana": "{雨|あめ}はやみましたが、{風|かぜ}はなお{強|つよ}く{吹|ふ}いています。",
+      "target": "なお",
+      "en": "The rain has stopped, but the wind is still blowing hard.",
+      "zh": "雨停了，但風依然颳得很強。"
+    },
+    "tags": [
+      "basic",
+      "describing"
+    ],
+    "freq": 2,
+    "en": [
+      "still, yet",
+      "even more",
+      "in addition, furthermore"
+    ],
+    "note": "List glosses miss the very common notice use 'in addition, furthermore' (なお、…)."
+  },
+  {
+    "id": "n3-v-1631",
+    "zh": [
+      "交情",
+      "關係"
+    ],
+    "ex": {
+      "ja": "弟と私は、子どものころからとても仲がいいです。",
+      "furigana": "{弟|おとうと}と{私|わたし}は、{子|こ}どものころからとても{仲|なか}がいいです。",
+      "target": "仲",
+      "en": "My younger brother and I have been very close since we were kids.",
+      "zh": "我和弟弟從小感情就很好。"
+    },
+    "tags": [
+      "people",
+      "family"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1632",
+    "zh": [
+      "使流動、沖走",
+      "流（淚、汗）",
+      "播放（音樂等）"
+    ],
+    "ex": {
+      "ja": "映画の最後のシーンで、みんな涙を流していました。",
+      "furigana": "{映画|えいが}の{最後|さいご}のシーンで、みんな{涙|なみだ}を{流|なが}していました。",
+      "target": "流して",
+      "en": "Everyone was in tears during the last scene of the movie.",
+      "zh": "電影最後一幕，大家都流下了眼淚。"
+    },
+    "tags": [
+      "daily",
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1633",
+    "zh": [
+      "中間、中旬",
+      "一半",
+      "半途"
+    ],
+    "ex": {
+      "ja": "来月の半ばに、大阪へ出張します。",
+      "furigana": "{来月|らいげつ}の{半|なか}ばに、{大阪|おおさか}へ{出張|しゅっちょう}します。",
+      "target": "半ば",
+      "en": "I'm going to Osaka on business in the middle of next month.",
+      "zh": "下個月中旬我要去大阪出差。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1634",
+    "zh": [
+      "夥伴",
+      "同伴",
+      "同類"
+    ],
+    "ex": {
+      "ja": "部活の仲間と、夏休みに海へ行きました。",
+      "furigana": "{部活|ぶかつ}の{仲間|なかま}と、{夏休|なつやす}みに{海|うみ}へ{行|い}きました。",
+      "target": "仲間",
+      "en": "Over summer vacation, I went to the beach with my club friends.",
+      "zh": "暑假我和社團的夥伴去了海邊。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1635",
+    "zh": [
+      "內容物",
+      "內容、實質"
+    ],
+    "ex": {
+      "ja": "届いた箱を開けて、中身を確認しました。",
+      "furigana": "{届|とど}いた{箱|はこ}を{開|あ}けて、{中身|なかみ}を{確認|かくにん}しました。",
+      "target": "中身",
+      "en": "I opened the box that had arrived and checked what was inside.",
+      "zh": "我打開寄來的箱子，確認了裡面的東西。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1637",
+    "zh": [
+      "景色",
+      "眺望",
+      "風景"
+    ],
+    "ex": {
+      "ja": "このホテルの部屋は、海の眺めがすばらしいです。",
+      "furigana": "このホテルの{部屋|へや}は、{海|うみ}の{眺|なが}めがすばらしいです。",
+      "target": "眺め",
+      "en": "The rooms in this hotel have a wonderful view of the sea.",
+      "zh": "這間飯店的房間，海景非常棒。"
+    },
+    "tags": [
+      "nature",
+      "travel"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1638",
+    "zh": [
+      "眺望",
+      "凝視",
+      "遠望"
+    ],
+    "ex": {
+      "ja": "窓から、ぼんやり外の景色を眺めていました。",
+      "furigana": "{窓|まど}から、ぼんやり{外|そと}の{景色|けしき}を{眺|なが}めていました。",
+      "target": "眺めて",
+      "en": "I was gazing absent-mindedly at the scenery out of the window.",
+      "zh": "我從窗戶茫然地望著外面的景色。"
+    },
+    "tags": [
+      "daily",
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1639",
+    "zh": [
+      "水流",
+      "流動",
+      "趨勢、潮流"
+    ],
+    "ex": {
+      "ja": "この川は流れが速いので、泳がないでください。",
+      "furigana": "この{川|かわ}は{流|なが}れが{速|はや}いので、{泳|およ}がないでください。",
+      "target": "流れ",
+      "en": "The current in this river is fast, so please don't swim.",
+      "zh": "這條河水流很急，請不要游泳。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1640",
+    "zh": [
+      "流動",
+      "沖走",
+      "（時間）流逝；（音樂）播放"
+    ],
+    "ex": {
+      "ja": "店の中には、静かな音楽が流れていました。",
+      "furigana": "{店|みせ}の{中|なか}には、{静|しず}かな{音楽|おんがく}が{流|なが}れていました。",
+      "target": "流れて",
+      "en": "Quiet music was playing in the shop.",
+      "zh": "店裡播放著輕柔的音樂。"
+    },
+    "tags": [
+      "nature",
+      "daily"
+    ],
+    "freq": 2,
+    "en": [
+      "to flow, to run (of liquid)",
+      "to be washed away",
+      "to pass (of time)",
+      "to be played (of music)"
+    ],
+    "note": "List glosses start with 'to be washed away' and miss the basic sense 'to flow'."
+  },
+  {
+    "id": "n3-v-1641",
+    "zh": [
+      "失去（親人）",
+      "喪（親）"
+    ],
+    "ex": {
+      "ja": "彼は子どものころに、父親を病気で亡くしました。",
+      "furigana": "{彼|かれ}は{子|こ}どものころに、{父親|ちちおや}を{病気|びょうき}で{亡|な}くしました。",
+      "target": "亡くしました",
+      "en": "He lost his father to illness when he was a child.",
+      "zh": "他小時候父親就因病過世了。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1642",
+    "zh": [
+      "毆打",
+      "揍",
+      "打"
+    ],
+    "ex": {
+      "ja": "けんかで友達を殴ってしまい、とても後悔しています。",
+      "furigana": "けんかで{友達|ともだち}を{殴|なぐ}ってしまい、とても{後悔|こうかい}しています。",
+      "target": "殴って",
+      "en": "I hit my friend in a fight, and I really regret it.",
+      "zh": "我在吵架時打了朋友，現在非常後悔。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1643",
+    "zh": [
+      "沒有",
+      "無"
+    ],
+    "ex": {
+      "ja": "朝ご飯なしで出かけたので、お昼前にお腹がすきました。",
+      "furigana": "{朝|あさ}ご{飯|はん}なしで{出|で}かけたので、お{昼|ひる}{前|まえ}にお{腹|なか}がすきました。",
+      "target": "なし",
+      "en": "I went out without breakfast, so I got hungry before lunch.",
+      "zh": "我沒吃早餐就出門，所以中午前就餓了。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1644",
+    "zh": [
+      "因為",
+      "原因是"
+    ],
+    "ex": {
+      "ja": "私は夏が好きではありません。なぜなら、暑さに弱いからです。",
+      "furigana": "{私|わたし}は{夏|なつ}が{好|す}きではありません。なぜなら、{暑|あつ}さに{弱|よわ}いからです。",
+      "target": "なぜなら",
+      "en": "I don't like summer. That's because I can't take the heat.",
+      "zh": "我不喜歡夏天，因為我很怕熱。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1645",
+    "zh": [
+      "謎",
+      "謎團",
+      "謎語"
+    ],
+    "ex": {
+      "ja": "彼がなぜ急に会社を辞めたのかは、今も謎です。",
+      "furigana": "{彼|かれ}がなぜ{急|きゅう}に{会社|かいしゃ}を{辞|や}めたのかは、{今|いま}も{謎|なぞ}です。",
+      "target": "謎",
+      "en": "Why he suddenly quit the company is still a mystery.",
+      "zh": "他為什麼突然辭職，至今仍是個謎。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1646",
+    "zh": [
+      "理解、認同",
+      "接受",
+      "信服"
+    ],
+    "ex": {
+      "ja": "先生の説明を聞いて、やっと納得しました。",
+      "furigana": "{先生|せんせい}の{説明|せつめい}を{聞|き}いて、やっと{納得|なっとく}しました。",
+      "target": "納得しました",
+      "en": "After hearing the teacher's explanation, it finally made sense to me.",
+      "zh": "聽了老師的說明，我終於理解了。"
+    },
+    "tags": [
+      "feelings",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1647",
+    "zh": [
+      "什麼",
+      "某些、某個東西"
+    ],
+    "ex": {
+      "ja": "喉が渇いたので、何か冷たいものを飲みたいです。",
+      "furigana": "{喉|のど}が{渇|かわ}いたので、{何|なに}か{冷|つめ}たいものを{飲|の}みたいです。",
+      "target": "何か",
+      "en": "I'm thirsty, so I'd like something cold to drink.",
+      "zh": "我口渴了，想喝點冰涼的東西。"
+    },
+    "tags": [
+      "basic",
+      "question"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1648",
+    "zh": [
+      "什麼也（沒有）",
+      "全都（不）"
+    ],
+    "ex": {
+      "ja": "朝から忙しくて、まだなにも食べていません。",
+      "furigana": "{朝|あさ}から{忙|いそが}しくて、まだなにも{食|た}べていません。",
+      "target": "なにも",
+      "en": "I've been busy since morning and haven't eaten anything yet.",
+      "zh": "從早上就一直很忙，到現在什麼都還沒吃。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1649",
+    "zh": [
+      "鍋子",
+      "火鍋"
+    ],
+    "ex": {
+      "ja": "寒い日は、家族で鍋を囲むのが楽しみです。",
+      "furigana": "{寒|さむ}い{日|ひ}は、{家族|かぞく}で{鍋|なべ}を{囲|かこ}むのが{楽|たの}しみです。",
+      "target": "鍋",
+      "en": "On cold days, I look forward to sitting around a hot pot with my family.",
+      "zh": "冷天裡，和家人圍著火鍋吃飯是我的樂趣。"
+    },
+    "tags": [
+      "food",
+      "home"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1650",
+    "zh": [
+      "生的",
+      "新鮮的",
+      "現場的、直接的"
+    ],
+    "ex": {
+      "ja": "日本では、魚を生で食べることがよくあります。",
+      "furigana": "{日本|にほん}では、{魚|さかな}を{生|なま}で{食|た}べることがよくあります。",
+      "target": "生",
+      "en": "In Japan, people often eat fish raw.",
+      "zh": "在日本，常常會生吃魚。"
+    },
+    "tags": [
+      "food",
+      "describing"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1651",
+    "zh": [
+      "偷懶",
+      "怠惰",
+      "懈怠"
+    ],
+    "ex": {
+      "ja": "練習を怠けていたら、試合で負けてしまいました。",
+      "furigana": "{練習|れんしゅう}を{怠|なま}けていたら、{試合|しあい}で{負|ま}けてしまいました。",
+      "target": "怠けて",
+      "en": "I slacked off on practice, and we ended up losing the match.",
+      "zh": "我練習偷懶，結果比賽輸了。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1652",
+    "zh": [
+      "波浪",
+      "浪",
+      "波動"
+    ],
+    "ex": {
+      "ja": "今日は波が高いので、海に入らないでください。",
+      "furigana": "{今日|きょう}は{波|なみ}が{高|たか}いので、{海|うみ}に{入|はい}らないでください。",
+      "target": "波",
+      "en": "The waves are high today, so please stay out of the sea.",
+      "zh": "今天浪很大，請不要下海。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1653",
+    "zh": [
+      "眼淚",
+      "淚水"
+    ],
+    "ex": {
+      "ja": "卒業式で、先生の話を聞いて涙が出ました。",
+      "furigana": "{卒業式|そつぎょうしき}で、{先生|せんせい}の{話|はなし}を{聞|き}いて{涙|なみだ}が{出|で}ました。",
+      "target": "涙",
+      "en": "At the graduation ceremony, my teacher's speech brought tears to my eyes.",
+      "zh": "畢業典禮上，聽了老師的話我流下了眼淚。"
+    },
+    "tags": [
+      "body",
+      "feelings"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1654",
+    "zh": [
+      "煩惱",
+      "苦惱"
+    ],
+    "ex": {
+      "ja": "将来どんな仕事をするか、ずっと悩んでいます。",
+      "furigana": "{将来|しょうらい}どんな{仕事|しごと}をするか、ずっと{悩|なや}んでいます。",
+      "target": "悩んで",
+      "en": "I've been agonizing over what kind of job to do in the future.",
+      "zh": "我一直在煩惱將來要做什麼工作。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1655",
+    "zh": [
+      "使…響、鳴（響）",
+      "按（喇叭、門鈴）"
+    ],
+    "ex": {
+      "ja": "玄関のチャイムを鳴らしましたが、だれも出てきませんでした。",
+      "furigana": "{玄関|げんかん}のチャイムを{鳴|な}らしましたが、だれも{出|で}てきませんでした。",
+      "target": "鳴らしました",
+      "en": "I rang the doorbell, but nobody came out.",
+      "zh": "我按了門鈴，但沒有人出來。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1657",
+    "zh": [
+      "繩子",
+      "繩索"
+    ],
+    "ex": {
+      "ja": "子どもたちが、校庭で縄跳びをしています。",
+      "furigana": "{子|こ}どもたちが、{校庭|こうてい}で{縄|なわ}{跳|と}びをしています。",
+      "target": "縄",
+      "en": "The children are jumping rope in the schoolyard.",
+      "zh": "孩子們在校園裡跳繩。"
+    },
+    "tags": [
+      "daily",
+      "hobbies"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1658",
+    "zh": [
+      "為什麼",
+      "為何"
+    ],
+    "ex": {
+      "ja": "なんで昨日、電話に出てくれなかったの？",
+      "furigana": "なんで{昨日|きのう}、{電話|でんわ}に{出|で}てくれなかったの？",
+      "target": "なんで",
+      "en": "Why didn't you answer the phone yesterday?",
+      "zh": "你昨天為什麼不接電話？"
+    },
+    "tags": [
+      "question"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1659",
+    "zh": [
+      "什麼都",
+      "無論什麼",
+      "據說"
+    ],
+    "ex": {
+      "ja": "困ったことがあったら、なんでも相談してください。",
+      "furigana": "{困|こま}ったことがあったら、なんでも{相談|そうだん}してください。",
+      "target": "なんでも",
+      "en": "If anything is bothering you, feel free to talk to me about it.",
+      "zh": "有什麼困擾的話，什麼都可以找我商量。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1660",
+    "zh": [
+      "想辦法、設法",
+      "總算、好不容易",
+      "某某（含糊說法）"
+    ],
+    "ex": {
+      "ja": "仕事が多かったが、なんとか今日中に終わらせることができた。",
+      "furigana": "{仕事|しごと}が{多|おお}かったが、なんとか{今日中|きょうじゅう}に{終|お}わらせることができた。",
+      "target": "なんとか",
+      "en": "I had a lot of work, but I somehow managed to finish it today.",
+      "zh": "雖然工作很多，但總算在今天之內完成了。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1661",
+    "zh": [
+      "適合",
+      "相配"
+    ],
+    "ex": {
+      "ja": "その帽子、とてもよく似合っていますね。",
+      "furigana": "その{帽子|ぼうし}、とてもよく{似合|にあ}っていますね。",
+      "target": "似合って",
+      "en": "That hat really suits you.",
+      "zh": "那頂帽子很適合你耶。"
+    },
+    "tags": [
+      "clothing",
+      "describing"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1662",
+    "zh": [
+      "煮熟",
+      "煮好"
+    ],
+    "ex": {
+      "ja": "じゃがいもが柔らかく煮えたら、火を止めてください。",
+      "furigana": "じゃがいもが{柔|やわ}らかく{煮|に}えたら、{火|ひ}を{止|と}めてください。",
+      "target": "煮えたら",
+      "en": "Once the potatoes are cooked soft, turn off the heat.",
+      "zh": "馬鈴薯煮軟之後，請把火關掉。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1663",
+    "zh": [
+      "不擅長",
+      "（對…）棘手、怕"
+    ],
+    "ex": {
+      "ja": "私は人前で話すのが苦手です。",
+      "furigana": "{私|わたし}は{人前|ひとまえ}で{話|はな}すのが{苦手|にがて}です。",
+      "target": "苦手",
+      "en": "I'm not good at speaking in front of people.",
+      "zh": "我不擅長在別人面前說話。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1664",
+    "zh": [
+      "握、抓住",
+      "掌握",
+      "捏（壽司、飯糰）"
+    ],
+    "ex": {
+      "ja": "母が朝早く起きて、おにぎりを握ってくれました。",
+      "furigana": "{母|はは}が{朝|あさ}{早|はや}く{起|お}きて、おにぎりを{握|にぎ}ってくれました。",
+      "target": "握って",
+      "en": "My mom got up early and made rice balls for me.",
+      "zh": "媽媽一大早起來幫我捏了飯糰。"
+    },
+    "tags": [
+      "food",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1665",
+    "zh": [
+      "日常",
+      "平常"
+    ],
+    "ex": {
+      "ja": "日常の小さな幸せを大切にしたいです。",
+      "furigana": "{日常|にちじょう}の{小|ちい}さな{幸|しあわ}せを{大切|たいせつ}にしたいです。",
+      "target": "日常",
+      "en": "I want to cherish the small joys of everyday life.",
+      "zh": "我想珍惜日常生活中小小的幸福。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1666",
+    "zh": [
+      "日光",
+      "陽光"
+    ],
+    "ex": {
+      "ja": "この植物は、日光によく当てて育ててください。",
+      "furigana": "この{植物|しょくぶつ}は、{日光|にっこう}によく{当|あ}てて{育|そだ}ててください。",
+      "target": "日光",
+      "en": "Grow this plant somewhere it gets plenty of sunlight.",
+      "zh": "這種植物請放在陽光充足的地方培育。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1667",
+    "zh": [
+      "白天",
+      "白晝"
+    ],
+    "ex": {
+      "ja": "日中は暖かいですが、朝と夜はまだ寒いです。",
+      "furigana": "{日中|にっちゅう}は{暖|あたた}かいですが、{朝|あさ}と{夜|よる}はまだ{寒|さむ}いです。",
+      "target": "日中",
+      "en": "It's warm during the day, but mornings and nights are still cold.",
+      "zh": "白天雖然暖和，但早晚還是很冷。"
+    },
+    "tags": [
+      "time",
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1668",
+    "zh": [
+      "微笑",
+      "嫣然一笑"
+    ],
+    "ex": {
+      "ja": "道を教えてあげると、おばあさんはにっこり笑いました。",
+      "furigana": "{道|みち}を{教|おし}えてあげると、おばあさんはにっこり{笑|わら}いました。",
+      "target": "にっこり",
+      "en": "When I showed her the way, the old woman gave me a warm smile.",
+      "zh": "我幫老奶奶指路後，她露出了微笑。"
+    },
+    "tags": [
+      "feelings",
+      "describing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1670",
+    "zh": [
+      "日本"
+    ],
+    "ex": {
+      "ja": "日本の夏は、蒸し暑い日が多いです。",
+      "furigana": "{日本|にほん}の{夏|なつ}は、{蒸|む}し{暑|あつ}い{日|ひ}が{多|おお}いです。",
+      "target": "日本",
+      "en": "Summers in Japan have lots of hot, humid days.",
+      "zh": "日本的夏天有很多悶熱的日子。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1671",
+    "zh": [
+      "入場",
+      "進場"
+    ],
+    "ex": {
+      "ja": "小学生以下の子どもは、入場が無料です。",
+      "furigana": "{小学生|しょうがくせい}{以下|いか}の{子|こ}どもは、{入場|にゅうじょう}が{無料|むりょう}です。",
+      "target": "入場",
+      "en": "Admission is free for children of elementary school age and younger.",
+      "zh": "小學生以下的孩童免費入場。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1672",
+    "zh": [
+      "煮",
+      "燉",
+      "熬"
+    ],
+    "ex": {
+      "ja": "大根と肉を、しょうゆと砂糖で一時間煮ました。",
+      "furigana": "{大根|だいこん}と{肉|にく}を、しょうゆと{砂糖|さとう}で{一時間|いちじかん}{煮|に}ました。",
+      "target": "煮ました",
+      "en": "I simmered the daikon and meat in soy sauce and sugar for an hour.",
+      "zh": "我把白蘿蔔和肉用醬油和糖燉了一個小時。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1673",
+    "zh": [
+      "受歡迎",
+      "人氣"
+    ],
+    "ex": {
+      "ja": "この店のケーキは、若い女性にとても人気があります。",
+      "furigana": "この{店|みせ}のケーキは、{若|わか}い{女性|じょせい}にとても{人気|にんき}があります。",
+      "target": "人気",
+      "en": "This shop's cakes are very popular with young women.",
+      "zh": "這家店的蛋糕很受年輕女性歡迎。"
+    },
+    "tags": [
+      "society",
+      "describing"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1674",
+    "zh": [
+      "人類",
+      "人",
+      "為人"
+    ],
+    "ex": {
+      "ja": "人間は、一人では生きていけません。",
+      "furigana": "{人間|にんげん}は、{一人|ひとり}では{生|い}きていけません。",
+      "target": "人間",
+      "en": "Human beings can't live on their own.",
+      "zh": "人沒辦法獨自一個人活下去。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1675",
+    "zh": [
+      "拔出、抽出",
+      "省略、去掉",
+      "超越"
+    ],
+    "ex": {
+      "ja": "庭の草を抜くのに、半日かかりました。",
+      "furigana": "{庭|にわ}の{草|くさ}を{抜|ぬ}くのに、{半日|はんにち}かかりました。",
+      "target": "抜く",
+      "en": "Pulling up the weeds in the garden took half a day.",
+      "zh": "拔院子裡的雜草花了半天時間。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1676",
+    "zh": [
+      "脫落、掉",
+      "漏掉",
+      "穿過"
+    ],
+    "ex": {
+      "ja": "最近、髪の毛がよく抜けるので心配です。",
+      "furigana": "{最近|さいきん}、{髪|かみ}の{毛|け}がよく{抜|ぬ}けるので{心配|しんぱい}です。",
+      "target": "抜ける",
+      "en": "My hair has been falling out a lot lately, and I'm worried.",
+      "zh": "最近頭髮很容易掉，讓我很擔心。"
+    },
+    "tags": [
+      "body",
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1677",
+    "zh": [
+      "布",
+      "布料"
+    ],
+    "ex": {
+      "ja": "祖母は、余った布で小さなかばんを作ってくれました。",
+      "furigana": "{祖母|そぼ}は、{余|あま}った{布|ぬの}で{小|ちい}さなかばんを{作|つく}ってくれました。",
+      "target": "布",
+      "en": "My grandmother made me a little bag out of leftover fabric.",
+      "zh": "奶奶用剩下的布幫我做了一個小包包。"
+    },
+    "tags": [
+      "clothing",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1678",
+    "zh": [
+      "弄濕",
+      "沾濕"
+    ],
+    "ex": {
+      "ja": "タオルを水で濡らして、おでこに当てました。",
+      "furigana": "タオルを{水|みず}で{濡|ぬ}らして、おでこに{当|あ}てました。",
+      "target": "濡らして",
+      "en": "I wet a towel and put it on my forehead.",
+      "zh": "我把毛巾用水弄濕，敷在額頭上。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1679",
+    "zh": [
+      "根",
+      "根源",
+      "本性"
+    ],
+    "ex": {
+      "ja": "この木は、根が地面の深くまで伸びています。",
+      "furigana": "この{木|き}は、{根|ね}が{地面|じめん}の{深|ふか}くまで{伸|の}びています。",
+      "target": "根",
+      "en": "This tree's roots reach deep into the ground.",
+      "zh": "這棵樹的根一直延伸到地底深處。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1680",
+    "zh": [
+      "價格",
+      "價錢"
+    ],
+    "ex": {
+      "ja": "雨が続いて、野菜の値が上がっています。",
+      "furigana": "{雨|あめ}が{続|つづ}いて、{野菜|やさい}の{値|ね}が{上|あ}がっています。",
+      "target": "値",
+      "en": "Because of the continuing rain, vegetable prices are going up.",
+      "zh": "因為連日下雨，蔬菜價格正在上漲。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  }
+]

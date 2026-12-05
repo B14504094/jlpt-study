@@ -1,0 +1,543 @@
+[
+  {
+    "id": "n3-g-064",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜に違いない",
+    "formation": "V／い形容詞 普通形 + に違いない；な形容詞語幹／N + に違いない（丁寧：に違いありません）",
+    "meaning": {
+      "en": "must be; there is no doubt that …",
+      "zhHant": "一定是…；肯定…"
+    },
+    "explanation": {
+      "en": "に違いない states a conclusion the speaker is strongly convinced of, usually drawn from some clue: 電気がついているから、まだ会社にいるに違いない ('The lights are on, so he must still be at the office'). Attach it to the plain form of verbs and い-adjectives; な-adjectives and nouns connect directly, without だ (部長に違いない). The polite form is に違いありません.",
+      "zhHant": "「に違いない」表示說話者根據某些線索，對自己的推論深信不疑，例如「電気がついているから、まだ会社にいるに違いない」（燈還亮著，他一定還在公司）。接在動詞和「い」形容詞的普通形後面；「な」形容詞和名詞直接接，不加「だ」（「部長に違いない」）。禮貌形是「に違いありません」。"
+    },
+    "notes": {
+      "en": "This 'must' is a guess, not a duty: 'you must go' is 行かなければならない. はずだ reasons from facts or knowledge ('it should be …'), に違いない expresses the speaker's own strong conviction, and 〜に決まっている sounds even more certain and emotional. に違いない is a little formal and bookish; in everyday talk people more often say きっと〜と思う.",
+      "zhHant": "這裡的『一定』是推測，不是義務；『你一定要去』要說「行かなければならない」。中文的『一定』兩種意思都有，日文要分開。「はずだ」是根據事實或知識推出『照理應該是…』，「に違いない」是說話者本身強烈的確信，「に決まっている」的語氣則更肯定、更主觀。「に違いない」稍微偏書面、正式，日常會話中較常說「きっと〜と思う」。"
+    },
+    "keys": ["に違い(ない|ありません)"],
+    "examples": [
+      {
+        "ja": "事務所の電気がついているから、田中さんはまだ仕事をしているに違いない。",
+        "furigana": "{事務所|じむしょ}の{電気|でんき}がついているから、{田中|たなか}さんはまだ{仕事|しごと}をしているに{違|ちが}いない。",
+        "en": "The office lights are on, so Tanaka must still be working.",
+        "zhHant": "辦公室的燈還亮著，田中一定還在工作。"
+      },
+      {
+        "ja": "いつも人が並んでいるから、あの店のラーメンはおいしいに違いない。",
+        "furigana": "いつも{人|ひと}が{並|なら}んでいるから、あの{店|みせ}のラーメンはおいしいに{違|ちが}いない。",
+        "en": "There's always a line, so the ramen at that shop must be good.",
+        "zhHant": "那家店總是有人排隊，拉麵一定很好吃。"
+      },
+      {
+        "ja": "警察は、犯人は窓から入ったに違いないと考えています。",
+        "furigana": "{警察|けいさつ}は、{犯人|はんにん}は{窓|まど}から{入|はい}ったに{違|ちが}いないと{考|かんが}えています。",
+        "en": "The police believe the culprit must have got in through the window.",
+        "zhHant": "警方認為犯人一定是從窗戶進來的。"
+      },
+      {
+        "ja": "みんながあいさつしていますから、あの人が新しい部長に違いありません。",
+        "furigana": "みんながあいさつしていますから、あの{人|ひと}が{新|あたら}しい{部長|ぶちょう}に{違|ちが}いありません。",
+        "en": "Everyone is greeting him, so that man must be the new department manager.",
+        "zhHant": "大家都在跟他打招呼，那個人一定就是新來的部長。"
+      }
+    ],
+    "similar": ["n3-g-065", "n4-g-049", "n4-g-048"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あんなに練習したのだから、田中さんのチームは試合に（　）に違いない。",
+        "furigana": "あんなに{練習|れんしゅう}したのだから、{田中|たなか}さんのチームは{試合|しあい}に（　）に{違|ちが}いない。",
+        "options": ["{勝|か}って", "{勝|か}ちます", "{勝|か}つ", "{勝|か}とう"],
+        "answer": 2,
+        "en": "They practised so hard that Tanaka's team is sure to win the match.",
+        "zhHant": "練習得那麼認真，田中的隊伍一定會贏得比賽。"
+      },
+      {
+        "kind": "particle",
+        "ja": "みんなが「先生」と呼んでいるから、あの人はこの学校の先生（　）違いない。",
+        "furigana": "みんなが「{先生|せんせい}」と{呼|よ}んでいるから、あの{人|ひと}はこの{学校|がっこう}の{先生|せんせい}（　）{違|ちが}いない。",
+        "options": ["が", "に", "を", "で"],
+        "answer": 1,
+        "en": "Everyone calls her \"sensei\", so she must be a teacher at this school.",
+        "zhHant": "大家都叫她『老師』，她一定是這所學校的老師。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{財布|さいふ}がありません。さっきの{店|みせ}に",
+        "pieces": ["{忘|わす}れて", "きた", "に", "{違|ちが}い"],
+        "suffix": "ありません。",
+        "en": "My wallet is gone. I must have left it at the shop I was just in.",
+        "zhHant": "錢包不見了，一定是忘在剛才那家店了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-065",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜に決まっている",
+    "formation": "V／い形容詞 普通形 + に決まっている；な形容詞語幹／N + に決まっている（会話：〜に決まってる）",
+    "meaning": {
+      "en": "it's obvious that …; surely; of course",
+      "zhHant": "肯定…；一定是…；當然…"
+    },
+    "explanation": {
+      "en": "に決まっている says the speaker finds something so obvious that there is no room for doubt: あの二人、付き合っているに決まっている ('Those two are obviously going out'). It connects like に違いない: the plain form of verbs and い-adjectives, and な-adjectives and nouns without だ. In conversation it is usually shortened to 〜に決まってる.",
+      "zhHant": "「に決まっている」表示說話者認為事情明顯到不用懷疑，例如「あの二人、付き合っているに決まっている」（那兩個人肯定在交往）。接續和「に違いない」一樣：接動詞和「い」形容詞的普通形，「な」形容詞和名詞不加「だ」直接接。在會話中通常縮短成「〜に決まってる」。"
+    },
+    "notes": {
+      "en": "It is more subjective and emotional than に違いない: the speaker often has little evidence and simply feels sure, so it can sound pushy, and it does not belong in formal writing or in replies to superiors. It often comes with そんなの or だって in arguments. Don't confuse it with the verb 決まる 'be decided': 会議は月曜日に決まった means 'the meeting was set for Monday'.",
+      "zhHant": "語氣比「に違いない」更主觀、更情緒化：說話者往往沒有什麼根據，只是自己覺得肯定是這樣，所以聽起來比較強勢，不用在正式文章裡，也不適合用來回答上司。吵架或爭論時常和「そんなの」「だって」一起出現。不要和動詞「決まる」（決定）搞混：「会議は月曜日に決まった」是『會議定在星期一』的意思。"
+    },
+    "keys": ["に決まって"],
+    "examples": [
+      {
+        "ja": "一週間で日本語が話せるようになるなんて、うそに決まっています。",
+        "furigana": "{一週間|いっしゅうかん}で{日本語|にほんご}が{話|はな}せるようになるなんて、うそに{決|き}まっています。",
+        "en": "Speaking Japanese after just one week? That's obviously not true.",
+        "zhHant": "一個星期就能學會說日語？那肯定是騙人的。"
+      },
+      {
+        "ja": "「今から行っても間に合うかな。」「無理に決まってるよ。映画はもう始まってるんだから。」",
+        "furigana": "「{今|いま}から{行|い}っても{間|ま}に{合|あ}うかな。」「{無理|むり}に{決|き}まってるよ。{映画|えいが}はもう{始|はじ}まってるんだから。」",
+        "en": "\"Will we make it if we go now?\" \"No way. The movie has already started.\"",
+        "zhHant": "「現在去還來得及嗎？」「當然來不及啊，電影都已經開始了。」"
+      },
+      {
+        "ja": "毎晩遅くまで働いていたら、体を壊すに決まっています。",
+        "furigana": "{毎晩|まいばん}{遅|おそ}くまで{働|はたら}いていたら、{体|からだ}を{壊|こわ}すに{決|き}まっています。",
+        "en": "If you work late every night, you're bound to ruin your health.",
+        "zhHant": "每天晚上都工作到那麼晚，身體一定會搞壞的。"
+      },
+      {
+        "ja": "「どっちのケーキにする？」「そんなの、チョコレートに決まってるでしょう。」",
+        "furigana": "「どっちのケーキにする？」「そんなの、チョコレートに{決|き}まってるでしょう。」",
+        "en": "\"Which cake are you having?\" \"Chocolate, obviously.\"",
+        "zhHant": "「你要哪一個蛋糕？」「那還用說，當然是巧克力的啊。」"
+      }
+    ],
+    "similar": ["n3-g-064", "n4-g-049", "n3-g-031"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎日ゲームばかりしていたら、成績が（　）に決まっている。",
+        "furigana": "{毎日|まいにち}ゲームばかりしていたら、{成績|せいせき}が（　）に{決|き}まっている。",
+        "options": ["{下|さ}がる", "{下|さ}がって", "{下|さ}がり", "{下|さ}がろう"],
+        "answer": 0,
+        "en": "If you do nothing but play games every day, your grades are bound to drop.",
+        "zhHant": "每天只顧著打電動，成績一定會退步。"
+      },
+      {
+        "kind": "form",
+        "ja": "そんなに高いレストランなら、料理もおいしい（　）。",
+        "furigana": "そんなに{高|たか}いレストランなら、{料理|りょうり}もおいしい（　）。",
+        "options": ["べきだ", "ようとしない", "に{決|き}まっている", "ずに{済|す}む"],
+        "answer": 2,
+        "en": "If the restaurant is that expensive, of course the food is good too.",
+        "zhHant": "那麼貴的餐廳，菜當然也好吃。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{初|はじ}めての{発表|はっぴょう}なら、",
+        "pieces": ["だれ", "でも", "{緊張|きんちょう}する", "に"],
+        "suffix": "{決|き}まっています。",
+        "en": "Anyone gets nervous at their first presentation. That's only natural.",
+        "zhHant": "第一次上台報告，任誰都一定會緊張的。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-066",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜べきだ／〜べきではない",
+    "formation": "V辞書形 + べきだ／べきではない（する → するべき・すべき）；V辞書形 + べき + N",
+    "meaning": {
+      "en": "should; ought to / should not",
+      "zhHant": "應該…／不應該…"
+    },
+    "explanation": {
+      "en": "べきだ gives the speaker's opinion about what is right, based on duty, morals or common sense: 約束は守るべきだ ('Promises should be kept'). It follows the dictionary form; with する both するべき and すべき are used. The negative is べきではない, and before a noun it is べき + N (読むべき本, 'a book you ought to read'). べきだった means 'should have', with regret or criticism.",
+      "zhHant": "「べきだ」表示說話者根據義務、道德或常理，認為『應該這樣做才對』，例如「約束は守るべきだ」（約定就應該遵守）。接在動詞辭書形後面；「する」可以說「するべき」或「すべき」。否定是「べきではない」，修飾名詞時用「べき＋名詞」（「読むべき本」：應該讀的書）。「べきだった」則是『當時應該…』，帶有後悔或責備的語氣。"
+    },
+    "notes": {
+      "en": "Never put the negative before it: 'you shouldn't go' is 行くべきではない, not ✗ 行かないべきだ. It is much stronger than the friendly advice 〜たほうがいい, so saying 〜するべきです to a superior sounds preachy; for laws and school rules use 〜なければならない or 〜ことになっている. English 'should' and Chinese 應該 can also mean 'probably' (he should be home by now), but べき never does; that meaning is はずだ.",
+      "zhHant": "否定一定放在「べき」後面：『不應該去』是「行くべきではない」，不能說「行かないべきだ」。語氣比朋友間的建議「〜たほうがいい」強得多，對上司說「〜するべきです」會像在說教；法律或校規等規定則用「〜なければならない」或「〜ことになっている」。中文的『應該』還有推測的意思（『他應該到家了』），但「べき」沒有這個用法，那是「はずだ」。"
+    },
+    "keys": ["べき"],
+    "examples": [
+      {
+        "ja": "約束の時間に遅れるときは、早めに連絡するべきです。",
+        "furigana": "{約束|やくそく}の{時間|じかん}に{遅|おく}れるときは、{早|はや}めに{連絡|れんらく}するべきです。",
+        "en": "If you're going to be late for an appointment, you should let the other person know early.",
+        "zhHant": "約好的時間要遲到時，應該早點聯絡對方。"
+      },
+      {
+        "ja": "電車の中で、大きな声で電話をするべきではありません。",
+        "furigana": "{電車|でんしゃ}の{中|なか}で、{大|おお}きな{声|こえ}で{電話|でんわ}をするべきではありません。",
+        "en": "You shouldn't talk loudly on the phone on the train.",
+        "zhHant": "在電車上不應該大聲講電話。"
+      },
+      {
+        "ja": "これは、日本で働く人がぜひ読むべき本です。",
+        "furigana": "これは、{日本|にほん}で{働|はたら}く{人|ひと}がぜひ{読|よ}むべき{本|ほん}です。",
+        "en": "This is a book that anyone working in Japan really ought to read.",
+        "zhHant": "這是在日本工作的人一定要讀的一本書。"
+      },
+      {
+        "ja": "こんなに痛くなる前に、もっと早く病院へ行くべきでした。",
+        "furigana": "こんなに{痛|いた}くなる{前|まえ}に、もっと{早|はや}く{病院|びょういん}へ{行|い}くべきでした。",
+        "en": "I should have gone to the hospital sooner, before it got this painful.",
+        "zhHant": "在痛成這樣之前，我應該早點去醫院的。"
+      }
+    ],
+    "similar": ["n4-g-022", "n3-g-035", "n5-g-046", "n3-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人の悪口は、（　）べきではない。",
+        "furigana": "{人|ひと}の{悪口|わるくち}は、（　）べきではない。",
+        "options": ["{言|い}って", "{言|い}う", "{言|い}った", "{言|い}い"],
+        "answer": 1,
+        "en": "You shouldn't speak ill of others.",
+        "zhHant": "不應該說別人的壞話。"
+      },
+      {
+        "kind": "form",
+        "ja": "お酒を飲んだら、絶対に車を運転する（　）。",
+        "furigana": "お{酒|さけ}を{飲|の}んだら、{絶対|ぜったい}に{車|くるま}を{運転|うんてん}する（　）。",
+        "options": ["べきだ", "ないべきだ", "べきがない", "べきではない"],
+        "answer": 3,
+        "en": "If you've been drinking, you should never drive.",
+        "zhHant": "喝了酒就絕對不應該開車。"
+      },
+      {
+        "kind": "form",
+        "ja": "困ったときは、一人で悩まないで、だれかに相談（　）べきだ。",
+        "furigana": "{困|こま}ったときは、{一人|ひとり}で{悩|なや}まないで、だれかに{相談|そうだん}（　）べきだ。",
+        "options": ["し", "す", "さ", "せ"],
+        "answer": 1,
+        "en": "When you're in trouble, you should talk it over with someone instead of worrying alone.",
+        "zhHant": "遇到困難時，不要一個人煩惱，應該找人商量。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{自分|じぶん}が{間違|まちが}えたときは、",
+        "pieces": ["すぐ", "{謝|あやま}る", "べき", "だ"],
+        "suffix": "と{思|おも}います。",
+        "en": "I think that when you've made a mistake, you should apologise right away.",
+        "zhHant": "我認為自己犯錯的時候，應該馬上道歉。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-067",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜ものだ（当然・回想）",
+    "formation": "V辞書形／い形容詞／な形容詞 + な + ものだ（当然）；Vた形 + ものだ（回想）（会話：〜もんだ）",
+    "meaning": {
+      "en": "that's just how it is; one should; used to (looking back)",
+      "zhHant": "本來就是…；就該…；以前常常…（懷念）"
+    },
+    "explanation": {
+      "en": "ものだ has two main uses. After the dictionary form it presents something as the natural way of things or as common sense: 間違いはだれにでもあるものだ ('everyone makes mistakes'), 目上の人には丁寧な言葉を使うものだ ('one speaks politely to one's seniors'). After the た-form it looks back fondly on something you often did in the past: 若いころは、よくこの川で泳いだものだ ('When I was young, I often swam in this river'). The negative ものではない means 'one shouldn't'.",
+      "zhHant": "「ものだ」主要有兩種用法。接辭書形時，表示事情本來就是這樣，或一般常識上該怎麼做：「間違いはだれにでもあるものだ」（人難免會犯錯）、「目上の人には丁寧な言葉を使うものだ」（對長輩本來就該用客氣的說法）。接「た」形時，表示懷念地回想過去常做的事：「若いころは、よくこの川で泳いだものだ」（年輕時常在這條河游泳）。否定「ものではない」表示『不應該…』。"
+    },
+    "notes": {
+      "en": "The first use is about people in general, not about one person's situation: to advise a friend, use 〜ことだ (lesson 5) or 〜たほうがいい. The second use needs a habit repeated over a period, not a single event (✗ 去年一度京都へ行ったものだ), and it sounds nostalgic, like 'those were the days'; plain よく〜ました is more neutral. Both uses sound a little formal or like an older speaker; in conversation もんだ is common.",
+      "zhHant": "第一種用法講的是一般人、一般道理，不是針對某個人的情況；要給朋友建議，用「〜ことだ」（第5課）或「〜たほうがいい」。第二種用法必須是過去一段時間裡反覆做的事，不能用在只發生一次的事（✗「去年一度京都へ行ったものだ」），而且帶有『那時候真好』的懷念語氣；單純說「よく〜ました」比較中性。兩種用法都稍微正式，或像年長者的口吻，會話中常說成「もんだ」。"
+    },
+    "keys": ["もの(だ|です|では)", "もんだ"],
+    "examples": [
+      {
+        "ja": "子どものころは、暗くなるまで友達と外で遊んだものです。",
+        "furigana": "{子|こ}どものころは、{暗|くら}くなるまで{友達|ともだち}と{外|そと}で{遊|あそ}んだものです。",
+        "en": "When I was a child, I used to play outside with my friends until it got dark.",
+        "zhHant": "小時候，我常常和朋友在外面玩到天黑。"
+      },
+      {
+        "ja": "時間がたつのは、本当に早いものですね。",
+        "furigana": "{時間|じかん}がたつのは、{本当|ほんとう}に{早|はや}いものですね。",
+        "en": "Time really does fly, doesn't it?",
+        "zhHant": "時間過得真快啊。"
+      },
+      {
+        "ja": "目上の人と話すときは、丁寧な言葉を使うものですよ。",
+        "furigana": "{目上|めうえ}の{人|ひと}と{話|はな}すときは、{丁寧|ていねい}な{言葉|ことば}を{使|つか}うものですよ。",
+        "en": "When you talk to your seniors, you're supposed to use polite language.",
+        "zhHant": "和長輩說話時，本來就該用客氣的說法喔。"
+      },
+      {
+        "ja": "人の手紙を、黙って読むものではありません。",
+        "furigana": "{人|ひと}の{手紙|てがみ}を、{黙|だま}って{読|よ}むものではありません。",
+        "en": "You shouldn't read other people's letters without asking.",
+        "zhHant": "不應該擅自看別人的信。"
+      }
+    ],
+    "similar": ["n3-g-035", "n3-g-066", "n3-g-068"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "若いころは、休みのたびに山に（　）ものだ。",
+        "furigana": "{若|わか}いころは、{休|やす}みのたびに{山|やま}に（　）ものだ。",
+        "options": ["{登|のぼ}ろう", "{登|のぼ}った", "{登|のぼ}って", "{登|のぼ}れ"],
+        "answer": 1,
+        "en": "When I was young, I used to go climbing in the mountains every holiday.",
+        "zhHant": "年輕的時候，每逢放假我就去爬山。"
+      },
+      {
+        "kind": "form",
+        "ja": "どんなに準備しても、失敗することは（　）ものです。",
+        "furigana": "どんなに{準備|じゅんび}しても、{失敗|しっぱい}することは（　）ものです。",
+        "options": ["あって", "あり", "ある", "あろう"],
+        "answer": 2,
+        "en": "However well you prepare, failure is just something that happens.",
+        "zhHant": "不管準備得多充分，失敗總是難免的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{学生|がくせい}のころは、{友達|ともだち}と",
+        "pieces": ["{朝|あさ}", "まで", "{話|はな}した", "もの"],
+        "suffix": "です。",
+        "en": "As a student, I used to talk with my friends until morning.",
+        "zhHant": "學生時代，我常常和朋友聊到天亮。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-068",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜もの／〜もん（理由）",
+    "formation": "普通形 + もの／もん（な形容詞・N：〜だもの／〜だもん；「〜んだもん」の形が多い）",
+    "meaning": {
+      "en": "because …, you know (a personal excuse)",
+      "zhHant": "因為…嘛；人家…嘛"
+    },
+    "explanation": {
+      "en": "At the end of a sentence, もの or もん gives a reason in a personal, self-justifying way, much like an excuse: 「どうして宿題をしないの。」「だって、難しいんだもん。」 ('Why aren't you doing your homework?' 'Because it's hard!'). It often follows んだ, and だって often starts the sentence. Nouns and な-adjectives take だ: 子どもだもん.",
+      "zhHant": "「もの」或「もん」放在句尾，表示用帶有個人情緒、替自己辯解的口氣說明理由，很像在找藉口：「どうして宿題をしないの。」「だって、難しいんだもん。」（「你怎麼不寫作業？」「因為很難嘛！」）。常接在「んだ」後面，句首也常加「だって」。名詞和「な」形容詞要加「だ」：「子どもだもん」。"
+    },
+    "notes": {
+      "en": "It sounds childish or sulky, so it belongs to casual talk with family and friends, mainly by children and young women; at work, give reasons with 〜ので or 〜からです. It is not used for neutral, objective reasons. Don't mix it up with ものだ (common sense or nostalgia): here もん closes the sentence by itself and answers an unspoken 'why?'.",
+      "zhHant": "聽起來有撒嬌或鬧彆扭的感覺，只用在和家人、朋友之間的輕鬆對話，多半是小孩或年輕女性在用；在職場上說明理由要用「〜ので」或「〜からです」。也不用來說客觀、中性的理由。不要和表示常理或懷念的「ものだ」混淆：這裡的「もん」單獨放在句尾，用來回答『為什麼』。"
+    },
+    "keys": ["だもん", "もん(?=[。！」])", "もの(?=[。！」])"],
+    "examples": [
+      {
+        "ja": "「どうして野菜を残すの。」「だって、苦いんだもん。」",
+        "furigana": "「どうして{野菜|やさい}を{残|のこ}すの。」「だって、{苦|にが}いんだもん。」",
+        "en": "\"Why are you leaving your vegetables?\" \"Because they're bitter!\"",
+        "zhHant": "「你為什麼把青菜剩下來？」「因為很苦嘛！」"
+      },
+      {
+        "ja": "「また遅刻？」「しかたないでしょう。電車が止まったんだもん。」",
+        "furigana": "「また{遅刻|ちこく}？」「しかたないでしょう。{電車|でんしゃ}が{止|と}まったんだもん。」",
+        "en": "\"Late again?\" \"I couldn't help it. The train stopped!\"",
+        "zhHant": "「又遲到？」「沒辦法啊，電車停駛了嘛。」"
+      },
+      {
+        "ja": "「もう帰るの？」「うん、明日は朝早いもん。」",
+        "furigana": "「もう{帰|かえ}るの？」「うん、{明日|あした}は{朝|あさ}{早|はや}いもん。」",
+        "en": "\"Leaving already?\" \"Yeah, I've got an early start tomorrow.\"",
+        "zhHant": "「要回去了？」「嗯，明天要早起嘛。」"
+      },
+      {
+        "ja": "一人で行けるよ。もう大人だもん。",
+        "furigana": "{一人|ひとり}で{行|い}けるよ。もう{大人|おとな}だもん。",
+        "en": "I can go by myself. I'm a grown-up now!",
+        "zhHant": "我可以自己去啦，人家已經是大人了嘛。"
+      }
+    ],
+    "similar": ["n3-g-067", "n5-g-061", "n5-g-083"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「どうして宿題をしなかったの。」「だって、時間がなかった（　）。」",
+        "furigana": "「どうして{宿題|しゅくだい}をしなかったの。」「だって、{時間|じかん}がなかった（　）。」",
+        "options": ["まま", "もん", "ところ", "ほど"],
+        "answer": 1,
+        "en": "\"Why didn't you do your homework?\" \"Because I didn't have time!\"",
+        "zhHant": "「你為什麼沒寫作業？」「因為沒時間嘛！」"
+      },
+      {
+        "kind": "form",
+        "ja": "「もっと食べたら？」「もういいよ。おなかいっぱい（　）もん。」",
+        "furigana": "「もっと{食|た}べたら？」「もういいよ。おなかいっぱい（　）もん。」",
+        "options": ["で", "の", "だ", "に"],
+        "answer": 2,
+        "en": "\"Why don't you eat some more?\" \"I'm fine. I'm full!\"",
+        "zhHant": "「要不要再多吃一點？」「不用了，人家已經很飽了嘛。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "「どうしてケーキを{食|た}べないの。」「だって、",
+        "pieces": ["{甘|あま}い", "もの", "は", "{苦手|にがて}"],
+        "suffix": "なんだもん。」",
+        "en": "\"Why aren't you eating the cake?\" \"Because I don't like sweet things!\"",
+        "zhHant": "「你怎麼不吃蛋糕？」「因為人家不喜歡吃甜的嘛。」"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-069",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜じゃないか",
+    "formation": "普通形 + じゃないか（な形容詞・N は だ を付けない）；丁寧：〜じゃないですか／〜ではありませんか；くだけた形：〜じゃない／〜じゃん",
+    "meaning": {
+      "en": "…, isn't it? / you see! (confirming, reproaching, surprise)",
+      "zhHant": "不是…嗎？；…嘛！（確認、責備、驚訝）"
+    },
+    "explanation": {
+      "en": "Said with a falling tone, じゃないか is not a real question: it pushes the listener to recognise something. It can reproach (だから言ったじゃないか, 'I told you so!'), show surprise at noticing something (あれ、山本さんじゃないですか, 'Oh, if it isn't Ms Yamamoto!') or praise (上手じゃないか, 'Hey, that's good!'). じゃないですか also brings up something the listener already knows, before you go on about it.",
+      "zhHant": "「じゃないか」用下降語調說，並不是真的在發問，而是要對方承認或注意到某件事。可以用來責備（「だから言ったじゃないか」：我不是早就說了嗎）、表示突然發現的驚訝（「あれ、山本さんじゃないですか」：咦，這不是山本小姐嗎）或稱讚（「上手じゃないか」：很厲害嘛）。「じゃないですか」也常用來先提起對方也知道的事，再接著往下說。"
+    },
+    "notes": {
+      "en": "Unlike a real negative question, the speaker already knows the answer, so the tone falls; Chinese 不是…嗎 works the same way. じゃないか sounds masculine: women and casual speakers say じゃない or じゃん, and ではないか is the written form used in essays. Using 〜じゃないですか again and again with superiors sounds pushy, as if you were saying 'you ought to know this'.",
+      "zhHant": "和真正的否定疑問句不同，說話者心裡早已確定答案，所以語調下降；中文的『不是…嗎』用法很接近。「じゃないか」聽起來比較男性化，女性或輕鬆的場合常說「じゃない」「じゃん」，書面語則用「ではないか」。對上司一直說「〜じゃないですか」，聽起來像在說『這你應該知道吧』，會顯得不客氣。"
+    },
+    "keys": ["じゃない(です)?か", "ではない(です)?か", "じゃん"],
+    "examples": [
+      {
+        "ja": "だから、傘を持って行ったほうがいいと言ったじゃないか。",
+        "furigana": "だから、{傘|かさ}を{持|も}って{行|い}ったほうがいいと{言|い}ったじゃないか。",
+        "en": "See? I told you to take an umbrella.",
+        "zhHant": "所以我不是跟你說過最好帶傘去嗎？"
+      },
+      {
+        "ja": "あれ、山本さんじゃないですか。久しぶりですね。",
+        "furigana": "あれ、{山本|やまもと}さんじゃないですか。{久|ひさ}しぶりですね。",
+        "en": "Oh, if it isn't Ms Yamamoto! It's been a while.",
+        "zhHant": "咦，這不是山本小姐嗎？好久不見。"
+      },
+      {
+        "ja": "この絵、自分で描いたの？上手じゃないか。",
+        "furigana": "この{絵|え}、{自分|じぶん}で{描|か}いたの？{上手|じょうず}じゃないか。",
+        "en": "You drew this yourself? Hey, that's really good!",
+        "zhHant": "這幅畫是你自己畫的？畫得很好嘛！"
+      },
+      {
+        "ja": "駅前に新しいカフェができたじゃないですか。もう行ってみましたか。",
+        "furigana": "{駅前|えきまえ}に{新|あたら}しいカフェができたじゃないですか。もう{行|い}ってみましたか。",
+        "en": "You know that new café that opened in front of the station? Have you been there yet?",
+        "zhHant": "車站前不是開了一家新的咖啡廳嗎？你去過了嗎？"
+      }
+    ],
+    "similar": ["n5-g-024", "n5-g-031", "n3-g-070"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "遅いよ。十時に集まろうって（　）じゃないか。",
+        "furigana": "{遅|おそ}いよ。{十時|じゅうじ}に{集|あつ}まろうって（　）じゃないか。",
+        "options": ["{言|い}って", "{言|い}った", "{言|い}い", "{言|い}わ"],
+        "answer": 1,
+        "en": "You're late! We said we'd meet at ten, didn't we?",
+        "zhHant": "你好慢喔！不是說好十點集合的嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "この部屋、広くて（　）じゃないか。",
+        "furigana": "この{部屋|へや}、{広|ひろ}くて（　）じゃないか。",
+        "options": ["きれいな", "きれいだ", "きれい", "きれいに"],
+        "answer": 2,
+        "en": "This room is nice and spacious and clean, isn't it!",
+        "zhHant": "這個房間又大又乾淨嘛！"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{書類|しょるい}なら、{昨日|きのう}",
+        "pieces": ["メール", "で", "{送|おく}った", "じゃない"],
+        "suffix": "ですか。",
+        "en": "The documents? I sent them to you by email yesterday, didn't I?",
+        "zhHant": "文件的話，我昨天不是已經用電子郵件寄給你了嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-070",
+    "level": "N3",
+    "lesson": 10,
+    "pattern": "〜っけ",
+    "formation": "普通形（過去形が多い）+ っけ；な形容詞・N：〜だっけ／〜だったっけ；丁寧：〜でしたっけ／〜ましたっけ",
+    "meaning": {
+      "en": "was it …? (trying to remember or checking)",
+      "zhHant": "是…來著？；…對吧？（想不起來、確認）"
+    },
+    "explanation": {
+      "en": "Ending a question with っけ shows that you once knew the answer, or think you did, and are trying to recall or check it: 会議は何時からでしたっけ ('What time does the meeting start again?'). Nouns and な-adjectives take だっけ or だったっけ, and the past tense is common even for present facts. You can also say it to yourself: あれ、鍵をかけたっけ.",
+      "zhHant": "疑問句句尾加上「っけ」，表示這件事以前知道（或以為知道），現在想不起來，想回想或向人確認：「会議は何時からでしたっけ」（會議是幾點開始來著？）。名詞和「な」形容詞用「だっけ」或「だったっけ」；即使問的是現在的事，也常用過去式。也可以自言自語：「あれ、鍵をかけたっけ」（咦，我鎖門了嗎？）。"
+    },
+    "notes": {
+      "en": "Use it only for things you should already know; asking a stranger the way with ✗ 駅はどこだっけ sounds odd. It is conversational: でしたっけ and ましたっけ are fine with colleagues, but with customers or in formal writing say 〜でしょうか. Don't add か: ✗ 何時ですかっけ. Chinese 來著 is a very close match.",
+      "zhHant": "只能用在自己本來應該知道的事；向陌生人問路時說「駅はどこだっけ」會很奇怪。這是口語說法：對同事說「でしたっけ」「ましたっけ」沒問題，但對客人或在正式文章中要說「〜でしょうか」。不要再加「か」：✗「何時ですかっけ」。中文的『…來著』意思非常接近。"
+    },
+    "keys": ["っけ"],
+    "examples": [
+      {
+        "ja": "あの映画のタイトル、何だっけ。",
+        "furigana": "あの{映画|えいが}のタイトル、{何|なん}だっけ。",
+        "en": "What was the title of that movie again?",
+        "zhHant": "那部電影的片名叫什麼來著？"
+      },
+      {
+        "ja": "すみません、次の会議は何時からでしたっけ。",
+        "furigana": "すみません、{次|つぎ}の{会議|かいぎ}は{何時|なんじ}からでしたっけ。",
+        "en": "Sorry, what time does the next meeting start again?",
+        "zhHant": "不好意思，下一場會議是幾點開始來著？"
+      },
+      {
+        "ja": "あれ、出かける前に鍵をかけたっけ。",
+        "furigana": "あれ、{出|で}かける{前|まえ}に{鍵|かぎ}をかけたっけ。",
+        "en": "Hmm, did I lock the door before I left?",
+        "zhHant": "咦，我出門前有鎖門嗎？"
+      },
+      {
+        "ja": "田中さんって、たしか大阪の出身でしたっけ。",
+        "furigana": "{田中|たなか}さんって、たしか{大阪|おおさか}の{出身|しゅっしん}でしたっけ。",
+        "en": "Mr Tanaka, you're from Osaka, if I remember right?",
+        "zhHant": "田中先生，你好像是大阪人，對吧？"
+      }
+    ],
+    "similar": ["n4-g-102", "n3-g-069"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "えっと、あの駅の名前、何（　）っけ。",
+        "furigana": "えっと、あの{駅|えき}の{名前|なまえ}、{何|なん}（　）っけ。",
+        "options": ["な", "の", "だった", "か"],
+        "answer": 2,
+        "en": "Um, what was the name of that station again?",
+        "zhHant": "嗯……那個車站叫什麼名字來著？"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんの誕生日って、来週（　）。",
+        "furigana": "{山田|やまだ}さんの{誕生日|たんじょうび}って、{来週|らいしゅう}（　）。",
+        "options": ["ですかっけ", "でしたっけ", "でしたかっけ", "ですけっ"],
+        "answer": 1,
+        "en": "Ms Yamada's birthday is next week, isn't it?",
+        "zhHant": "山田小姐的生日是下個星期，對吧？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{前|まえ}{話|はな}した{店|みせ}って、",
+        "pieces": ["どこ", "に", "ある", "ん"],
+        "suffix": "だっけ。",
+        "en": "Where was that shop we talked about the other day?",
+        "zhHant": "上次說的那家店是在哪裡來著？"
+      }
+    ]
+  }
+]

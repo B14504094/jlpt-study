@@ -1,0 +1,433 @@
+{
+  "topic": "transitivity",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "ending-patterns",
+      "title": { "en": "Reading the ending: a map of the patterns", "zhHant": "看詞尾判斷：動詞對的模式總整理" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "By now you know around thirty pairs, and N3 adds many more, so it pays to know the patterns. Two rules never fail. When one verb ends in -aru and its partner in -eru, the -aru verb is intransitive. And in a pair, the verb that ends in す is transitive. The other patterns are reliable once you know which group a pair belongs to.",
+            "zhHant": "到目前為止大家已經學了大約三十對動詞，N3 還會再增加很多，所以記住模式很划算。有兩條規則從來不會錯：一個以 -aru 結尾、另一個以 -eru 結尾時，-aru 的是自動詞；一對動詞中以「す」結尾的是他動詞。其他模式只要知道是屬於哪一組，也都很可靠。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "N3 pairs sorted by ending", "zhHant": "依詞尾分類的 N3 動詞對" },
+          "head": [
+            { "en": "Pattern", "zhHant": "模式" },
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Rule", "zhHant": "規則" }
+          ],
+          "rows": [
+            [{ "en": "-aru / -eru", "zhHant": "-aru／-eru" }, "{伝|つた}わる、{当|あ}たる、{広|ひろ}がる、{混|ま}ざる", "{伝|つた}える、{当|あ}てる、{広|ひろ}げる、{混|ま}ぜる", { "en": "-aru is always intransitive", "zhHant": "-aru 一定是自動詞" }],
+            [{ "en": "-reru / -su", "zhHant": "-reru／-su" }, "{流|なが}れる、{隠|かく}れる、{外|はず}れる、{離|はな}れる", "{流|なが}す、{隠|かく}す、{外|はず}す、{離|はな}す", { "en": "す is always transitive", "zhHant": "「す」一定是他動詞" }],
+            [{ "en": "-eru / -asu", "zhHant": "-eru／-asu" }, "{増|ふ}える、{冷|ひ}える、{燃|も}える、{冷|さ}める", "{増|ふ}やす、{冷|ひ}やす、{燃|も}やす、{冷|さ}ます", { "en": "す is always transitive", "zhHant": "「す」一定是他動詞" }],
+            [{ "en": "-u / -asu", "zhHant": "-u／-asu" }, "{乾|かわ}く、{減|へ}る、{鳴|な}る", "{乾|かわ}かす、{減|へ}らす、{鳴|な}らす", { "en": "す is always transitive", "zhHant": "「す」一定是他動詞" }],
+            [{ "en": "-iru / -asu, -iru / -osu", "zhHant": "-iru／-asu、-iru／-osu" }, "{伸|の}びる、{降|お}りる", "{伸|の}ばす、{降|お}ろす", { "en": "す is always transitive", "zhHant": "「す」一定是他動詞" }],
+            [{ "en": "-u / -eru", "zhHant": "-u／-eru" }, "そろう、{片付|かたづ}く", "そろえる、{片付|かたづ}ける", { "en": "here -eru is transitive", "zhHant": "這一組的 -eru 是他動詞" }],
+            [{ "en": "-eru / -u", "zhHant": "-eru／-u" }, "{解|と}ける、{抜|ぬ}ける", "{解|と}く、{抜|ぬ}く", { "en": "here -eru is intransitive", "zhHant": "這一組的 -eru 是自動詞" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The -eru ending is still the tricky one, so always look at the partner. Facing an -aru verb, -eru is transitive ({伝|つた}える). Facing an -asu verb, -eru is intransitive ({増|ふ}える). Facing a short -u verb, it can go either way: そろえる is transitive but {解|と}ける is intransitive, so learn those pairs one by one.",
+            "zhHant": "-eru 結尾仍然是最麻煩的，所以一定要看另一個動詞。另一個是 -aru 時，-eru 是他動詞（「{伝|つた}える」）；另一個是 -asu 時，-eru 是自動詞（「{増|ふ}える」）；另一個是短的 -u 動詞時，兩種都有可能：「そろえる」是他動詞，「{解|と}ける」卻是自動詞，這些只能一對一對記。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two look-alikes are not pairs at all. {預|あず}かる and {預|あず}ける both take を: you {預|あず}ける your bag with someone, and they {預|あず}かる it for you. {教|おそ}わる and {教|おし}える work the same way: {先生|せんせい}に{日本語|にほんご}を{教|おそ}わる means \"learn Japanese from a teacher\". These are really giving-and-receiving pairs, with one side giving and the other receiving.",
+            "zhHant": "有兩對看起來很像，其實根本不是自他動詞對。「{預|あず}かる」和「{預|あず}ける」都用「を」：你把包包「{預|あず}ける」給別人，對方幫你「{預|あず}かる」。「{教|おそ}わる」和「{教|おし}える」也一樣：「{先生|せんせい}に{日本語|にほんご}を{教|おそ}わる」是『跟老師學日文』。這兩對其實是授受關係：一方給，另一方收。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "ホテルのフロントに{荷物|にもつ}を{預|あず}けました。", "en": "I left my bags at the hotel front desk.", "zhHant": "我把行李寄放在飯店櫃台。" },
+            { "ja": "フロントの{人|ひと}が{荷物|にもつ}を{預|あず}かってくれました。", "en": "The front-desk staff looked after my bags.", "zhHant": "櫃台人員幫我保管了行李。" },
+            { "ja": "この{料理|りょうり}は{祖母|そぼ}に{教|おそ}わりました。", "en": "I learned this dish from my grandmother.", "zhHant": "這道菜是跟我奶奶學的。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-transitivity-01",
+          "ask": { "en": "Which of these verbs is transitive?", "zhHant": "下面哪一個是他動詞？" },
+          "options": ["{冷|ひ}やす", "{増|ふ}える", "{流|なが}れる", "{伝|つた}わる"],
+          "answer": 0,
+          "explain": {
+            "en": "{冷|ひ}やす ends in す, so it is the transitive one: ビールを{冷|ひ}やす. {増|ふ}える and {流|なが}れる are the intransitive partners of {増|ふ}やす and {流|なが}す, and {伝|つた}わる is an -aru verb, so it is intransitive.",
+            "zhHant": "「{冷|ひ}やす」以「す」結尾，所以是他動詞：「ビールを{冷|ひ}やす」。「{増|ふ}える」「{流|なが}れる」是「{増|ふ}やす」「{流|なが}す」的自動詞，「{伝|つた}わる」是 -aru 動詞，所以是自動詞。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-02",
+          "ask": { "en": "All four end in -eru. Which one is transitive?", "zhHant": "四個都是 -eru 結尾。哪一個是他動詞？" },
+          "options": ["そろえる", "{解|と}ける", "{抜|ぬ}ける", "{燃|も}える"],
+          "answer": 0,
+          "explain": {
+            "en": "そろえる is the transitive partner of そろう: {靴|くつ}をそろえる (put your shoes neatly together). {解|と}ける and {抜|ぬ}ける are intransitive, with the short partners {解|と}く and {抜|ぬ}く, and {燃|も}える is intransitive, with the partner {燃|も}やす.",
+            "zhHant": "「そろえる」是「そろう」的他動詞：「{靴|くつ}をそろえる」（把鞋子擺整齊）。「{解|と}ける」「{抜|ぬ}ける」是自動詞，另一半是短的「{解|と}く」「{抜|ぬ}く」；「{燃|も}える」也是自動詞，另一半是「{燃|も}やす」。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-03",
+          "ask": { "en": "Which of these is NOT an intransitive and transitive pair?", "zhHant": "下面哪一組不是自動詞和他動詞的組合？" },
+          "options": ["{預|あず}かる／{預|あず}ける", "{助|たす}かる／{助|たす}ける", "{伝|つた}わる／{伝|つた}える", "{当|あ}たる／{当|あ}てる"],
+          "answer": 0,
+          "explain": {
+            "en": "{預|あず}かる and {預|あず}ける both take を ({荷物|にもつ}を{預|あず}ける, {荷物|にもつ}を{預|あず}かる): one leaves something, the other keeps it. The other three are true pairs: {命|いのち}が{助|たす}かる／{人|ひと}を{助|たす}ける, {話|はなし}が{伝|つた}わる／{話|はなし}を{伝|つた}える, ボールが{当|あ}たる／ボールを{当|あ}てる.",
+            "zhHant": "「{預|あず}かる」和「{預|あず}ける」都用「を」（「{荷物|にもつ}を{預|あず}ける」「{荷物|にもつ}を{預|あず}かる」）：一方寄放東西，另一方保管。另外三組都是真正的自他動詞對：「{命|いのち}が{助|たす}かる／{人|ひと}を{助|たす}ける」「{話|はなし}が{伝|つた}わる／{話|はなし}を{伝|つた}える」「ボールが{当|あ}たる／ボールを{当|あ}てる」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "more-and-less",
+      "title": { "en": "Up, down, hot and cold: {増|ふ}える, {減|へ}る, {冷|ひ}える, {冷|さ}める", "zhHant": "增減與冷熱：「{増|ふ}える」「{減|へ}る」「{冷|ひ}える」「{冷|さ}める」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many N3 pairs describe amounts, temperature and other changes. Almost all of them make the transitive verb with -asu, so the す rule does the work for you.",
+            "zhHant": "很多 N3 的動詞對描述數量、溫度等變化。它們的他動詞幾乎都以 -asu 結尾，所以只要用「す」的規則就能判斷。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{増|ふ}える", { "en": "increase, grow in number", "zhHant": "增加" }, "{増|ふ}やす", { "en": "increase (something)", "zhHant": "增加（某物）" }],
+            ["{減|へ}る", { "en": "decrease, go down", "zhHant": "減少" }, "{減|へ}らす", { "en": "reduce, cut down on", "zhHant": "減少（某物）、減量" }],
+            ["{冷|ひ}える", { "en": "get cold, be chilled", "zhHant": "變冷、冰涼" }, "{冷|ひ}やす", { "en": "chill, cool", "zhHant": "冰鎮、使變冷" }],
+            ["{冷|さ}める", { "en": "(something hot) cool down", "zhHant": "（熱的東西）變涼" }, "{冷|さ}ます", { "en": "let (something hot) cool", "zhHant": "把（熱的東西）放涼" }],
+            ["{乾|かわ}く", { "en": "dry", "zhHant": "乾" }, "{乾|かわ}かす", { "en": "dry (something)", "zhHant": "把（某物）弄乾" }],
+            ["{燃|も}える", { "en": "burn", "zhHant": "燃燒" }, "{燃|も}やす", { "en": "burn (something)", "zhHant": "燒（某物）" }],
+            ["{濡|ぬ}れる", { "en": "get wet", "zhHant": "濕掉" }, "{濡|ぬ}らす", { "en": "get (something) wet", "zhHant": "把（某物）弄濕" }],
+            ["{伸|の}びる", { "en": "grow longer, stretch", "zhHant": "變長、伸展" }, "{伸|の}ばす", { "en": "lengthen, grow (hair), stretch", "zhHant": "留長、伸直" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{冷|ひ}える and {冷|さ}める share a kanji but not a meaning. {冷|ひ}える is for something becoming cold, such as a drink in the fridge or your feet in winter. {冷|さ}める is for something hot losing its heat, such as food, tea or a bath. Cold beer is {冷|ひ}えたビール, while soup you forget on the table gets {冷|さ}めた.",
+            "zhHant": "「{冷|ひ}える」和「{冷|さ}める」漢字相同，意思卻不一樣。「{冷|ひ}える」是東西變冷，例如冰箱裡的飲料、冬天的腳。「{冷|さ}める」是熱的東西失去溫度，例如菜、茶、洗澡水。冰涼的啤酒是「{冷|ひ}えたビール」，忘在桌上的湯則是「{冷|さ}めた」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{最近|さいきん}、{日本|にほん}に{来|く}る{外国人|がいこくじん}が{増|ふ}えています。", "en": "More and more foreigners are coming to Japan these days.", "zhHant": "最近來日本的外國人越來越多。" },
+            { "ja": "{健康|けんこう}のために、{甘|あま}い{物|もの}を{減|へ}らしています。", "en": "I'm cutting down on sweet things for my health.", "zhHant": "為了健康，我正在少吃甜食。" },
+            { "ja": "{冬|ふゆ}は{足|あし}が{冷|ひ}えて、なかなか{眠|ねむ}れません。", "en": "In winter my feet get cold and I can't get to sleep.", "zhHant": "冬天腳很冰，怎麼也睡不著。" },
+            { "ja": "{早|はや}く{食|た}べないと、スープが{冷|さ}めますよ。", "en": "Eat up, or your soup will go cold.", "zhHant": "不快點吃的話，湯會涼掉喔。" },
+            {
+              "ja": "{髪|かみ}が{伸|の}びたので、{来週|らいしゅう}{切|き}りに{行|い}きます。",
+              "en": "My hair has grown, so I'm going to get it cut next week.",
+              "zhHant": "頭髮變長了，所以下星期要去剪。",
+              "note": {
+                "en": "For time, the same sound is written {延|の}びる: {会議|かいぎ}が{延|の}びた, \"the meeting ran over\".",
+                "zhHant": "說時間時，同樣的發音寫成「{延|の}びる」：「{会議|かいぎ}が{延|の}びた」（會議延長了）。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-transitivity-04",
+          "ja": "{健康|けんこう}のために、お{酒|さけ}の{量|りょう}を（　）ことにしました。",
+          "options": ["{減|へ}らす", "{減|へ}る", "{増|ふ}える", "{冷|さ}める"],
+          "answer": 0,
+          "translation": { "en": "I've decided to cut down on how much I drink, for my health.", "zhHant": "為了健康，我決定減少喝酒的量。" },
+          "explain": {
+            "en": "お{酒|さけ}の{量|りょう}を has を, and you are the one acting, so the transitive {減|へ}らす is needed. {減|へ}る, {増|ふ}える and {冷|さ}める are intransitive and cannot take を; {増|ふ}える would also mean the opposite.",
+            "zhHant": "「お{酒|さけ}の{量|りょう}を」用了「を」，而且是你自己在做，所以要用他動詞「{減|へ}らす」。「{減|へ}る」「{増|ふ}える」「{冷|さ}める」是自動詞，不能接「を」；「{増|ふ}える」的意思也正好相反。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-05",
+          "ask": { "en": "Which sentence is natural?", "zhHant": "哪一句是自然的？" },
+          "options": [
+            "{冷蔵庫|れいぞうこ}に{入|い}れておいたので、ビールがよく{冷|ひ}えています。",
+            "{冷蔵庫|れいぞうこ}に{入|い}れておいたので、ビールがよく{冷|さ}めています。",
+            "{冷蔵庫|れいぞうこ}に{入|い}れておいたので、ビールがよく{冷|ひ}やしています。",
+            "{冷蔵庫|れいぞうこ}に{入|い}れておいたので、ビールをよく{冷|ひ}えています。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A drink that has become cold in the fridge is {冷|ひ}えている. {冷|さ}める is only for something hot losing its heat, and beer is never hot. {冷|ひ}やす is transitive and cannot have the beer as subject with が, and {冷|ひ}える is intransitive and cannot take を.",
+            "zhHant": "在冰箱裡變冰的飲料要說「{冷|ひ}えている」。「{冷|さ}める」只用在熱的東西變涼，而啤酒本來就不是熱的。「{冷|ひ}やす」是他動詞，不能用「が」把啤酒當主語；「{冷|ひ}える」是自動詞，不能接「を」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spread-and-pass",
+      "title": { "en": "Getting across, flowing, hitting: {伝|つた}わる, {流|なが}れる, {当|あ}たる, {外|はず}れる", "zhHant": "傳達、流動、命中：「{伝|つた}わる」「{流|なが}れる」「{当|あ}たる」「{外|はず}れる」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some pairs are used far beyond their basic meaning, so learn them with the words they usually go with.",
+            "zhHant": "有些動詞對的用法遠遠超出基本意思，所以最好連同常搭配的詞一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞，用「が」" },
+            { "en": "Transitive, with を", "zhHant": "他動詞，用「を」" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{気持|きも}ちが{伝|つた}わる", "{気持|きも}ちを{伝|つた}える", { "en": "your feelings get across / put your feelings across", "zhHant": "心意傳達到了／表達心意" }],
+            ["{音楽|おんがく}が{流|なが}れる", "トイレの{水|みず}を{流|なが}す", { "en": "music is playing / flush the toilet", "zhHant": "播放著音樂／沖馬桶" }],
+            ["{天気予報|てんきよほう}が{当|あ}たる", "{答|こた}えを{当|あ}てる", { "en": "the forecast turns out right / guess the answer", "zhHant": "天氣預報準了／猜中答案" }],
+            ["{天気予報|てんきよほう}が{外|はず}れる", "めがねを{外|はず}す", { "en": "the forecast turns out wrong / take off your glasses", "zhHant": "天氣預報不準／摘下眼鏡" }],
+            ["うわさが{広|ひろ}がる", "{地図|ちず}を{広|ひろ}げる", { "en": "a rumour spreads / spread out a map", "zhHant": "謠言傳開／攤開地圖" }],
+            ["{色|いろ}が{混|ま}ざる", "{卵|たまご}と{砂糖|さとう}を{混|ま}ぜる", { "en": "colours mix / mix eggs and sugar", "zhHant": "顏色混在一起／把蛋和砂糖混合" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{当|あ}たる and {外|はず}れる are opposites for anything you can win or predict: a forecast, a guess, a lottery ticket ({宝|たから}くじが{当|あ}たった, \"I won the lottery\"). And {外|はず}す turns up at work: {田中|たなか}は{席|せき}を{外|はず}しております means \"Tanaka is away from his desk\".",
+            "zhHant": "凡是能中獎或能預測的事，都用「{当|あ}たる」和「{外|はず}れる」表示準與不準、中與沒中：天氣預報、猜測、彩券（「{宝|たから}くじが{当|あ}たった」：彩券中獎了）。「{外|はず}す」在職場上也常聽到：「{田中|たなか}は{席|せき}を{外|はず}しております」的意思是『田中現在不在座位上』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{言|い}いたいことがうまく{伝|つた}わらなくて、{困|こま}りました。", "en": "I couldn't get across what I wanted to say, and that was frustrating.", "zhHant": "想說的話沒辦法好好傳達，真傷腦筋。" },
+            { "ja": "ご{家族|かぞく}の{皆|みな}さんによろしくお{伝|つた}えください。", "en": "Please give my regards to your family.", "zhHant": "請代我向您的家人問好。" },
+            { "ja": "{天気予報|てんきよほう}が{外|はず}れて、{午後|ごご}から{雨|あめ}が{降|ふ}ってきました。", "en": "The forecast was wrong, and it started raining in the afternoon.", "zhHant": "天氣預報不準，下午開始下起雨來了。" },
+            { "ja": "{店|みせ}の{中|なか}には{静|しず}かな{音楽|おんがく}が{流|なが}れていました。", "en": "Quiet music was playing in the shop.", "zhHant": "店裡播放著輕柔的音樂。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-transitivity-06",
+          "ja": "わたしの{気持|きも}ちが{彼女|かのじょ}に（　）といいんですが。",
+          "options": ["{伝|つた}わる", "{伝|つた}える", "{伝|つた}えて", "{流|なが}す"],
+          "answer": 0,
+          "translation": { "en": "I hope my feelings get across to her.", "zhHant": "希望我的心意能傳達給她。" },
+          "explain": {
+            "en": "{気持|きも}ちが has が, so the verb must be intransitive: {伝|つた}わる. {伝|つた}える is its transitive partner and needs {気持|きも}ちを; {伝|つた}えて cannot come before といい; and {流|なが}す is transitive and means \"pour away\".",
+            "zhHant": "「{気持|きも}ちが」用了「が」，所以要用自動詞「{伝|つた}わる」。「{伝|つた}える」是它的他動詞，要說「{気持|きも}ちを」；「{伝|つた}えて」不能接「といい」；「{流|なが}す」是他動詞，意思是『沖走、倒掉』。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-07",
+          "ask": {
+            "en": "The forecast said it would be sunny all day, but it rained. Which fits the blank?",
+            "zhHant": "天氣預報說整天都是晴天，結果卻下雨了。空格要填哪一個？"
+          },
+          "ja": "{天気予報|てんきよほう}が（　）、{午後|ごご}から{雨|あめ}になった。",
+          "options": ["{外|はず}れて", "{外|はず}して", "{当|あ}てて", "{流|なが}して"],
+          "answer": 0,
+          "translation": { "en": "The forecast was wrong, and it turned to rain in the afternoon.", "zhHant": "天氣預報不準，下午開始下雨了。" },
+          "explain": {
+            "en": "The forecast, marked with が, turned out wrong by itself, so the intransitive {外|はず}れる fits. {外|はず}す, {当|あ}てる and {流|なが}す are transitive and would need an object with を.",
+            "zhHant": "用「が」表示的天氣預報本身不準，所以用自動詞「{外|はず}れる」。「{外|はず}す」「{当|あ}てる」「{流|なが}す」都是他動詞，需要用「を」表示的受詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soft-intransitive",
+      "title": { "en": "The intransitive for tact, and for \"it just won't\"", "zhHant": "用自動詞表現體貼，以及『就是不……』" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned to admit your own mistakes with the transitive verb. The other side of the coin: when no one is to blame, or when the listener might be, Japanese reaches for the intransitive verb, so that nobody is pointed at. A customer phoning a shop says {荷物|にもつ}がまだ{届|とど}いていないんですが, not \"you haven't sent it\". A colleague passing on news says {会議|かいぎ}の{時間|じかん}が{変|か}わりました, even though somebody changed it.",
+            "zhHant": "N4 學過承認自己的錯誤時要用他動詞。反過來說：沒有人該負責，或是責任可能在對方的時候，日語會選擇自動詞，避免指著誰說。打電話給店家的客人會說「{荷物|にもつ}がまだ{届|とど}いていないんですが」，而不是『你們還沒寄』。同事轉達消息時會說「{会議|かいぎ}の{時間|じかん}が{変|か}わりました」，即使是有人改的。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "する and なる work like one big pair. 〜ことにしました says that you decided. 〜ことになりました presents the same news as something that came about, which sounds modest, and it is how people usually announce a move, a wedding or a new job: {来月|らいげつ}から{大阪|おおさか}の{支店|してん}で{働|はたら}くことになりました.",
+            "zhHant": "「する」和「なる」就像一對大的自他動詞。「〜ことにしました」表示是自己決定的；「〜ことになりました」則把同一件事說成是自然而然變成這樣的，聽起來比較謙虛。宣布搬家、結婚、換工作時通常都這樣說：「{来月|らいげつ}から{大阪|おおさか}の{支店|してん}で{働|はたら}くことになりました」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A negative intransitive is also the natural way to say that something resists, whoever tries: いくら{洗|あら}っても{汚|よご}れが{落|お}ちない (the stain won't come out), この{窓|まど}はなかなか{閉|し}まらない (this window just won't shut). {汚|よご}れを{落|お}とせない is possible too, but it is about your ability; the intransitive puts the problem on the stain.",
+            "zhHant": "自動詞的否定形，也是表示『不管誰來都不行』最自然的說法：「いくら{洗|あら}っても{汚|よご}れが{落|お}ちない」（怎麼洗都洗不掉污漬）、「この{窓|まど}はなかなか{閉|し}まらない」（這扇窗戶怎麼也關不上）。「{汚|よご}れを{落|お}とせない」也可以說，但重點在自己的能力；用自動詞則把問題歸到污漬本身。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Focus on who did it", "zhHant": "強調是誰做的" },
+            { "en": "Focus on what happened", "zhHant": "強調發生了什麼" },
+            { "en": "Good for", "zhHant": "適用情況" }
+          ],
+          "rows": [
+            ["{荷物|にもつ}をまだ{届|とど}けていませんね。", "{荷物|にもつ}がまだ{届|とど}いていないんですが…。", { "en": "complaining without accusing", "zhHant": "抱怨但不指責對方" }],
+            ["{会議|かいぎ}の{時間|じかん}を{変|か}えました。", "{会議|かいぎ}の{時間|じかん}が{変|か}わりました。", { "en": "passing on a change", "zhHant": "轉達變更" }],
+            ["{大阪|おおさか}に{引|ひ}っ{越|こ}すことにしました。", "{大阪|おおさか}に{引|ひ}っ{越|こ}すことになりました。", { "en": "announcing personal news modestly", "zhHant": "謙虛地宣布自己的消息" }],
+            ["{汚|よご}れを{落|お}とせません。", "{汚|よご}れが{落|お}ちません。", { "en": "something will not work, whoever tries", "zhHant": "不管誰來都沒辦法" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-transitivity-08",
+          "ask": {
+            "en": "A book you ordered two weeks ago has not arrived, and you phone the shop. Which sentence does not sound like an accusation?",
+            "zhHant": "兩個星期前訂的書還沒到，你打電話給店家。哪一句聽起來不像在指責對方？"
+          },
+          "options": [
+            "{注文|ちゅうもん}した{本|ほん}がまだ{届|とど}いていないんですが…。",
+            "{注文|ちゅうもん}した{本|ほん}をまだ{届|とど}けていませんね。",
+            "{注文|ちゅうもん}した{本|ほん}がまだ{届|とど}けていないんですが…。",
+            "{注文|ちゅうもん}した{本|ほん}をまだ{届|とど}いていないんですが…。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The intransitive {届|とど}く with が only reports that the book has not arrived, and んですが… leaves the rest to the shop. 〜を{届|とど}けていませんね says \"you haven't delivered it\", which sounds like blame. The last two mix up the verbs and the particles.",
+            "zhHant": "用「が」加自動詞「{届|とど}く」只是說明書還沒到，「んですが…」把後面的話留給店家。「〜を{届|とど}けていませんね」是『你們還沒送來』，聽起來像在責怪。後面兩句把動詞和助詞搭配錯了。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-09",
+          "ja": "いくら{洗|あら}っても、シャツの{汚|よご}れが（　）。",
+          "options": ["{落|お}ちない", "{落|お}とさない", "{落|お}ちる", "{汚|よご}さない"],
+          "answer": 0,
+          "translation": { "en": "No matter how much I wash it, the stain on my shirt won't come out.", "zhHant": "不管怎麼洗，襯衫上的污漬就是洗不掉。" },
+          "explain": {
+            "en": "{汚|よご}れが has が, and the sentence says the stain resists, so the negative intransitive {落|お}ちない fits. {落|お}とさない and {汚|よご}さない are transitive and need を, and {落|お}ちる does not fit いくら〜ても (no matter how much…).",
+            "zhHant": "「{汚|よご}れが」用了「が」，句子說的是污漬怎樣都弄不掉，所以用自動詞的否定形「{落|お}ちない」。「{落|お}とさない」「{汚|よご}さない」是他動詞，要用「を」；「{落|お}ちる」和「いくら〜ても」（不管怎麼……）接不起來。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-10",
+          "ask": {
+            "en": "Your company has decided to send you to its Osaka branch. You tell your colleagues, presenting it as something that came about rather than your own choice.",
+            "zhHant": "公司決定派你到大阪分公司。你告訴同事時，想說成是事情這樣安排，而不是你自己的選擇。"
+          },
+          "ja": "{来月|らいげつ}から{大阪|おおさか}の{支店|してん}で{働|はたら}くことに（　）。",
+          "options": ["なりました", "しました", "ありました", "いました"],
+          "answer": 0,
+          "translation": { "en": "I'm going to be working at the Osaka branch from next month.", "zhHant": "我下個月起要到大阪分公司工作了。" },
+          "explain": {
+            "en": "〜ことになりました presents the news as something that came about, which matches a company decision and sounds modest. 〜ことにしました would say that you chose it yourself. ことにありました and ことにいました are not real patterns.",
+            "zhHant": "「〜ことになりました」把消息說成是事情這樣決定的，符合公司做決定的情況，也聽起來比較謙虛。「〜ことにしました」則表示是你自己決定的。「ことにありました」「ことにいました」不是正確的句型。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-form-grid",
+      "title": { "en": "〜ている, 〜てある, 〜ておく with both verbs", "zhHant": "自他動詞與「〜ている」「〜てある」「〜ておく」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Now put it all together. With a single pair you can say quite different things, depending on what follows the て-form. Each form answers a different question.",
+            "zhHant": "現在把學過的全部整合起來。同一對動詞，「て形」後面接什麼，意思就大不相同。每一種形式回答的是不同的問題。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Form", "zhHant": "形式" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Answers the question", "zhHant": "回答的問題" }
+          ],
+          "rows": [
+            [{ "en": "intransitive + ている", "zhHant": "自動詞＋「ている」" }, "ビールが{冷|ひ}えている。", { "en": "The beer is cold.", "zhHant": "啤酒是冰的。" }, { "en": "How is it now?", "zhHant": "現在是什麼狀態？" }],
+            [{ "en": "transitive + ている", "zhHant": "他動詞＋「ている」" }, "{母|はは}がビールを{冷|ひ}やしている。", { "en": "Mum is chilling the beer.", "zhHant": "媽媽正在冰啤酒。" }, { "en": "What is someone doing?", "zhHant": "某人在做什麼？" }],
+            [{ "en": "transitive + てある", "zhHant": "他動詞＋「てある」" }, "ビールが{冷|ひ}やしてある。", { "en": "The beer has been chilled for us.", "zhHant": "啤酒已經冰好了。" }, { "en": "Has someone got it ready?", "zhHant": "有人準備好了嗎？" }],
+            [{ "en": "transitive + ておく", "zhHant": "他動詞＋「ておく」" }, "ビールを{冷|ひ}やしておく。", { "en": "I'll chill the beer in advance.", "zhHant": "我先把啤酒冰起來。" }, { "en": "What will you do to get ready?", "zhHant": "要先做什麼準備？" }],
+            [{ "en": "intransitive + てしまう", "zhHant": "自動詞＋「てしまう」" }, "お{茶|ちゃ}が{冷|さ}めてしまった。", { "en": "Oh no, the tea has gone cold.", "zhHant": "糟糕，茶涼掉了。" }, { "en": "Did something unwanted happen?", "zhHant": "發生了不希望的事嗎？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "てある and ておく need the transitive verb, because they are about someone acting on purpose. An intransitive verb that describes a thing changing, such as {冷|ひ}える or {届|とど}く, can take neither: ビールが{冷|ひ}えてある and ビールが{冷|ひ}えておく are both wrong.",
+            "zhHant": "「てある」和「ておく」要用他動詞，因為它們說的是某人特意做的事。描述東西變化的自動詞，例如「{冷|ひ}える」「{届|とど}く」，兩種都不能接：「ビールが{冷|ひ}えてある」和「ビールが{冷|ひ}えておく」都是錯的。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two more points. 〜ておく can also mean \"leave it as it is\": {窓|まど}は{開|あ}けておいてください, \"please leave the window open\". And when people talk about their own preparations, you will often hear を with てある: ホテルを{予約|よやく}してあるから、{大丈夫|だいじょうぶ}だよ. Both が and を are natural with てある; what matters is that the verb is transitive.",
+            "zhHant": "還有兩點。「〜ておく」也可以表示『讓它維持原狀』：「{窓|まど}は{開|あ}けておいてください」（窗戶請開著不要關）。另外，說到自己做好的準備時，也常聽到「を」加「てある」：「ホテルを{予約|よやく}してあるから、{大丈夫|だいじょうぶ}だよ」。「てある」前面用「が」或「を」都很自然，重點是動詞必須是他動詞。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "お{客|きゃく}さんが{来|く}るまでに、{部屋|へや}を{暖|あたた}めておいてくれる？", "en": "Could you warm the room up before the guests arrive?", "zhHant": "客人來之前，可以先把房間弄暖嗎？" },
+            { "speaker": "B", "ja": "もう{暖房|だんぼう}をつけてあるよ。だいぶ{暖|あたた}まってきた。", "en": "I've already put the heating on. It's warming up nicely.", "zhHant": "暖氣已經開了喔。房間已經暖多了。" },
+            { "speaker": "A", "ja": "ありがとう。ビールは？", "en": "Thanks. What about the beer?", "zhHant": "謝謝。那啤酒呢？" },
+            { "speaker": "B", "ja": "{冷蔵庫|れいぞうこ}で{冷|ひ}やしてある。もう{冷|ひ}えてると{思|おも}う。", "en": "It's chilling in the fridge. It should be cold by now.", "zhHant": "放在冰箱冰著了。我想應該已經冰了。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-transitivity-11",
+          "ja": "お{客|きゃく}さんが{来|く}る{前|まえ}に、ビールを（　）おきましょう。",
+          "options": ["{冷|ひ}やして", "{冷|ひ}えて", "{冷|さ}めて", "{冷|さ}まして"],
+          "answer": 0,
+          "translation": { "en": "Let's chill the beer before the guests arrive.", "zhHant": "客人來之前，我們先把啤酒冰起來吧。" },
+          "explain": {
+            "en": "ておく needs a transitive verb with を, and making a drink cold is {冷|ひ}やす. {冷|ひ}える and {冷|さ}める are intransitive and cannot take を or ておく. {冷|さ}ます is transitive, but it means letting something hot cool down, and beer is not hot.",
+            "zhHant": "「ておく」要接他動詞並用「を」，把飲料冰涼是「{冷|ひ}やす」。「{冷|ひ}える」「{冷|さ}める」是自動詞，不能接「を」或「ておく」。「{冷|さ}ます」雖然是他動詞，但意思是把熱的東西放涼，而啤酒不是熱的。"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-12",
+          "ask": {
+            "en": "Your friend asks if the drinks are ready. You put them in the fridge an hour ago, ready for the party. Which fits the blank?",
+            "zhHant": "朋友問飲料準備好了沒有。你一個小時前已經為了派對把飲料放進冰箱。空格要填哪一個？"
+          },
+          "ja": "{飲|の}み{物|もの}なら、もう（　）よ。",
+          "options": ["{冷|ひ}やしてある", "{冷|ひ}えてある", "{冷|さ}めてある"],
+          "answer": 0,
+          "translation": { "en": "The drinks? They've already been chilled.", "zhHant": "飲料的話，已經冰好了喔。" },
+          "explain": {
+            "en": "Someone has chilled the drinks on purpose, ready for the party: transitive {冷|ひ}やす + てある. {冷|ひ}える and {冷|さ}める are intransitive, so they cannot take てある. (The state alone would be {冷|ひ}えている.)",
+            "zhHant": "有人為了派對特地把飲料冰好了：他動詞「{冷|ひ}やす」加「てある」。「{冷|ひ}える」「{冷|さ}める」是自動詞，不能接「てある」。（只描述狀態的話要說「{冷|ひ}えている」。）"
+          }
+        },
+        {
+          "id": "n3-q-transitivity-13",
+          "ask": { "en": "Before leaving the meeting room, your boss says this. What does she mean?", "zhHant": "上司離開會議室前這樣說。她的意思是什麼？" },
+          "ja": "{窓|まど}は{開|あ}けておいてください。",
+          "options": [
+            { "en": "Please leave the window open.", "zhHant": "窗戶請開著不要關。" },
+            { "en": "The window has been opened.", "zhHant": "窗戶已經打開了。" },
+            { "en": "Please close the window afterwards.", "zhHant": "等一下請把窗戶關上。" },
+            { "en": "The window opened by itself.", "zhHant": "窗戶自己開了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜ておいてください asks someone to do something and leave it that way, here to keep the window open. \"Has been opened\" would be {開|あ}けてあります, \"close it\" {閉|し}めてください, and \"opened by itself\" the intransitive {開|あ}きました.",
+            "zhHant": "「〜ておいてください」是請對方做某事並讓它維持那個狀態，這裡是讓窗戶開著。『已經打開了』是「{開|あ}けてあります」，『請關上』是「{閉|し}めてください」，『自己開了』是自動詞「{開|あ}きました」。"
+          }
+        }
+      ]
+    }
+  ]
+}

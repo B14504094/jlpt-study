@@ -9,7 +9,8 @@
   },
   "done": [
     "N5",
-    "N4"
+    "N4",
+    "N3"
   ],
   "levels": [
     {
@@ -192,17 +193,86 @@
     },
     {
       "level": "N3",
-      "vocab": 0,
-      "vocabLessons": 0,
-      "grammar": 0,
-      "grammarLessons": 0,
-      "checkpoint": false,
-      "kanji": 0,
-      "kanjiLessons": 0,
-      "reading": {},
-      "listening": {},
-      "topics": {},
-      "path": 0
+      "vocab": 2107,
+      "vocabLessons": 105,
+      "grammar": 116,
+      "grammarLessons": 17,
+      "checkpoint": true,
+      "kanji": 367,
+      "kanjiLessons": 37,
+      "reading": {
+        "short": 6,
+        "medium": 4,
+        "long": 2,
+        "info": 2,
+        "cloze": 2
+      },
+      "listening": {
+        "task": 8,
+        "point": 8,
+        "summary": 5,
+        "utterance": 6,
+        "quick": 12
+      },
+      "topics": {
+        "particles": {
+          "sections": 6,
+          "quiz": 13
+        },
+        "numbers": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "kosoado": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "conjunctions": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "ending-particles": {
+          "sections": 6,
+          "quiz": 12
+        },
+        "giving-receiving": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "transitivity": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "keigo": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "casual": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "onomatopoeia": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "idioms": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "proverbs": {
+          "sections": 6,
+          "quiz": 13
+        },
+        "loanwords": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "confusables": {
+          "sections": 6,
+          "quiz": 14
+        }
+      },
+      "path": 187
     },
     {
       "level": "N2",

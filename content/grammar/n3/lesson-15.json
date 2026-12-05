@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-098",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜につれて",
+    "formation": "V辞書形／N + につれて（につれ）",
+    "meaning": {
+      "en": "as … (changes), so …; along with",
+      "zhHant": "隨著…"
+    },
+    "explanation": {
+      "en": "AにつれてB says that as A changes, B changes along with it, little by little: 時間がたつにつれて ('as time passes'), 年をとるにつれて ('as one gets older'). A is a verb of change in the dictionary form or a noun of change (経済の発展につれて). B is also a gradual change, often with 〜てくる, 〜ていく, 〜くなる or 〜ようになる. につれ is a more written variant.",
+      "zhHant": "「AにつれてB」表示隨著A的變化，B也跟著一點一點地改變：「時間がたつにつれて」（隨著時間過去）、「年をとるにつれて」（隨著年紀增長）。A是表示變化的動詞辭書形，或表示變化的名詞（「経済の発展につれて」）。B也是逐漸的變化，常和「〜てくる」「〜ていく」「〜くなる」「〜ようになる」一起用。「につれ」是比較書面的說法。"
+    },
+    "notes": {
+      "en": "Both halves must be gradual changes, so it doesn't work with a one-time event, or with your own wishes or requests in the second half: ✗ 大人になるにつれて、車を買いたい. Compare 〜ば〜ほど ('the more …, the more …'), which sounds more subjective, and 〜にしたがって and 〜とともに, which share this meaning but are more formal and have other uses too. Chinese 隨著… is a close match. Neutral; fine in speech and writing.",
+      "zhHant": "前後兩句都必須是逐漸的變化，所以不能用在一次性的事情，後半句也不能接說話者的願望或請求：✗「大人になるにつれて、車を買いたい」。請和「〜ば〜ほど」（越…越…）比較，後者比較主觀；「〜にしたがって」「〜とともに」也有這個意思，但比較正式，而且還有其他用法。中文的『隨著…』很接近。語氣中性，口語和書面都能用。"
+    },
+    "keys": ["につれて?"],
+    "examples": [
+      {
+        "ja": "時間がたつにつれて、町の様子も少しずつ変わってきました。",
+        "furigana": "{時間|じかん}がたつにつれて、{町|まち}の{様子|ようす}も{少|すこ}しずつ{変|か}わってきました。",
+        "en": "As time has passed, the town has gradually changed too.",
+        "zhHant": "隨著時間過去，城鎮的樣貌也漸漸改變了。"
+      },
+      {
+        "ja": "経済が発展するにつれて、私たちの生活も豊かになりました。",
+        "furigana": "{経済|けいざい}が{発展|はってん}するにつれて、{私|わたし}たちの{生活|せいかつ}も{豊|ゆた}かになりました。",
+        "en": "As the economy developed, our lives became more comfortable too.",
+        "zhHant": "隨著經濟發展，我們的生活也變得富裕了。"
+      },
+      {
+        "ja": "山を登るにつれて、気温が下がっていきます。",
+        "furigana": "{山|やま}を{登|のぼ}るにつれて、{気温|きおん}が{下|さ}がっていきます。",
+        "en": "As you climb the mountain, the temperature drops.",
+        "zhHant": "隨著往山上爬，氣溫會越來越低。"
+      },
+      {
+        "ja": "話が進むにつれて、だんだん意味がわからなくなりました。",
+        "furigana": "{話|はなし}が{進|すす}むにつれて、だんだん{意味|いみ}がわからなくなりました。",
+        "en": "As the talk went on, I gradually lost track of what it meant.",
+        "zhHant": "隨著話題深入，我漸漸聽不懂意思了。"
+      }
+    ],
+    "similar": ["n3-g-099", "n3-g-100", "n3-g-015", "n4-g-034"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "子どもが成長する（　）、家族で出かける機会が減ってきました。",
+        "furigana": "{子|こ}どもが{成長|せいちょう}する（　）、{家族|かぞく}で{出|で}かける{機会|きかい}が{減|へ}ってきました。",
+        "options": ["ついでに", "につれて", "とたんに", "{最中|さいちゅう}に"],
+        "answer": 1,
+        "en": "As the children have grown up, we've had fewer chances to go out as a family.",
+        "zhHant": "隨著孩子長大，全家一起出門的機會變少了。"
+      },
+      {
+        "kind": "form",
+        "ja": "寒く（　）につれて、温かい飲み物がよく売れるようになります。",
+        "furigana": "{寒|さむ}く（　）につれて、{温|あたた}かい{飲|の}み{物|もの}がよく{売|う}れるようになります。",
+        "options": ["なる", "なって", "なった", "なり"],
+        "answer": 0,
+        "en": "As it gets colder, hot drinks start to sell well.",
+        "zhHant": "隨著天氣變冷，熱飲會越來越好賣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}の{生活|せいかつ}に",
+        "pieces": ["{慣|な}れる", "につれて", "{友達|ともだち}も", "{増|ふ}えて"],
+        "suffix": "きました。",
+        "en": "As I got used to life in Japan, I made more friends too.",
+        "zhHant": "隨著習慣了日本的生活，朋友也變多了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-099",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜にしたがって",
+    "formation": "V辞書形／N + にしたがって（にしたがい）",
+    "meaning": {
+      "en": "as … (changes); following, in accordance with",
+      "zhHant": "隨著…；按照…、依照…"
+    },
+    "explanation": {
+      "en": "にしたがって (from 従う, 'follow, obey') has two uses. Like につれて, it can mean 'as A changes, B changes': 人口が増えるにしたがって ('as the population grows'). After nouns such as 規則, 説明, 案内 or someone's words, it means acting in line with them: 係の人の案内にしたがって進んでください ('please follow the staff's directions'). にしたがい is the more written form.",
+      "zhHant": "「にしたがって」（來自「従う」，遵從）有兩種用法。和「につれて」一樣，可以表示『隨著A變化，B也跟著變化』：「人口が増えるにしたがって」（隨著人口增加）。接在「規則」「説明」「案内」或某人的話等名詞後面，表示依照那些內容行動：「係の人の案内にしたがって進んでください」（請依照工作人員的引導前進）。「にしたがい」是比較書面的說法。"
+    },
+    "notes": {
+      "en": "Only にしたがって has the 'follow (rules, directions)' meaning: ✗ 規則につれて. For 'as A changes', it sounds a little more formal than につれて. Compare 〜とおり（に）: 地図のとおりに行く stresses doing exactly what the map shows, while 地図にしたがって行く stresses following it as a guide. Often written in kanji as 従って; common in announcements, notices and written instructions.",
+      "zhHant": "只有「にしたがって」有『遵照（規則、指示）』的意思，不能說「規則につれて」。表示『隨著A變化』時，比「につれて」稍微正式。請和「〜とおり（に）」比較：「地図のとおりに行く」強調完全照著地圖走，「地図にしたがって行く」則強調以地圖為依據前進。漢字寫作「従って」；常見於廣播、公告和書面說明。"
+    },
+    "keys": ["にしたが(って|い)"],
+    "examples": [
+      {
+        "ja": "係の人の案内にしたがって、ゆっくり進んでください。",
+        "furigana": "{係|かかり}の{人|ひと}の{案内|あんない}にしたがって、ゆっくり{進|すす}んでください。",
+        "en": "Please move forward slowly, following the staff's directions.",
+        "zhHant": "請依照工作人員的引導慢慢前進。"
+      },
+      {
+        "ja": "町が大きくなるにしたがって、交通の問題も増えてきました。",
+        "furigana": "{町|まち}が{大|おお}きくなるにしたがって、{交通|こうつう}の{問題|もんだい}も{増|ふ}えてきました。",
+        "en": "As the town has grown, traffic problems have increased too.",
+        "zhHant": "隨著城鎮擴大，交通問題也增加了。"
+      },
+      {
+        "ja": "年をとるにしたがって、朝早く目が覚めるようになりました。",
+        "furigana": "{年|とし}をとるにしたがって、{朝|あさ}{早|はや}く{目|め}が{覚|さ}めるようになりました。",
+        "en": "As I've got older, I've started waking up early in the morning.",
+        "zhHant": "隨著年紀增長，我早上變得很早就醒來。"
+      },
+      {
+        "ja": "この地図にしたがって行けば、迷わずに着けますか。",
+        "furigana": "この{地図|ちず}にしたがって{行|い}けば、{迷|まよ}わずに{着|つ}けますか。",
+        "en": "If I follow this map, will I get there without getting lost?",
+        "zhHant": "照著這張地圖走的話，就能不迷路地到達嗎？"
+      }
+    ],
+    "similar": ["n3-g-098", "n3-g-073", "n3-g-100"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このアパートのルール（　）、ごみを出してください。",
+        "furigana": "このアパートのルール（　）、ごみを{出|だ}してください。",
+        "options": ["にしたがって", "につれて", "にかわって", "を{中心|ちゅうしん}に"],
+        "answer": 0,
+        "en": "Please put out your rubbish according to this apartment building's rules.",
+        "zhHant": "請依照這棟公寓的規定倒垃圾。"
+      },
+      {
+        "kind": "form",
+        "ja": "駅から離れる（　）、家賃が安くなります。",
+        "furigana": "{駅|えき}から{離|はな}れる（　）、{家賃|やちん}が{安|やす}くなります。",
+        "options": ["にかわって", "をもとに", "にしたがって", "を{通|とお}して"],
+        "answer": 2,
+        "en": "The farther you get from the station, the cheaper the rent.",
+        "zhHant": "離車站越遠，房租就越便宜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{医者|いしゃ}の",
+        "pieces": ["{言|い}う", "ことに", "したがって", "お{酒|さけ}を"],
+        "suffix": "やめました。",
+        "en": "I followed the doctor's advice and gave up drinking.",
+        "zhHant": "我聽從醫生的話，戒了酒。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-100",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜とともに",
+    "formation": "N + とともに／V辞書形 + とともに",
+    "meaning": {
+      "en": "together with; at the same time as; as … (changes)",
+      "zhHant": "和…一起；在…的同時；隨著…"
+    },
+    "explanation": {
+      "en": "とともに (共に) is a formal way to say 'together with' and has three uses. With a person or group: 家族とともに暮らす ('live together with one's family'). With an event, it means 'at the same time as': 卒業とともに東京へ引っ越した ('moved to Tokyo when I graduated'). With a change, it means 'as', like につれて: 時代とともに考え方も変わる ('ways of thinking change with the times').",
+      "zhHant": "「とともに」（漢字寫作「共に」）是『和…一起』的正式說法，有三種用法。接人或團體時表示『和…一起』：「家族とともに暮らす」（和家人一起生活）。接事件時表示『在…的同時』：「卒業とともに東京へ引っ越した」（一畢業就搬到東京）。接變化時表示『隨著…』，和「につれて」一樣：「時代とともに考え方も変わる」（想法也隨著時代改變）。"
+    },
+    "notes": {
+      "en": "とともに belongs to speeches, the news and writing; in conversation, 友達と一緒に (N5 と) and につれて sound more natural. Unlike につれて, it can follow a person (✗ 友達につれて) and a one-time event (卒業とともに). Chinese speakers can think of it as written-style 與…一起 or 隨著….",
+      "zhHant": "「とともに」多用在演講、新聞和書面；日常會話說「友達と一緒に」（N5的「と」）或「につれて」比較自然。和「につれて」不同，「とともに」可以接人（不說「友達につれて」），也可以接一次性的事件（「卒業とともに」）。可以把它想成書面語的『與…一起』或『隨著…』。"
+    },
+    "keys": ["とともに"],
+    "examples": [
+      {
+        "ja": "時代とともに、結婚についての考え方も変わってきました。",
+        "furigana": "{時代|じだい}とともに、{結婚|けっこん}についての{考|かんが}え{方|かた}も{変|か}わってきました。",
+        "en": "Ideas about marriage have changed with the times too.",
+        "zhHant": "對婚姻的看法也隨著時代改變了。"
+      },
+      {
+        "ja": "引っ越しとともに、子どもたちは新しい学校に通い始めました。",
+        "furigana": "{引|ひ}っ{越|こ}しとともに、{子|こ}どもたちは{新|あたら}しい{学校|がっこう}に{通|かよ}い{始|はじ}めました。",
+        "en": "With the move, the children started going to a new school.",
+        "zhHant": "搬家的同時，孩子們也開始上新的學校了。"
+      },
+      {
+        "ja": "これからも地域の皆さんとともに、よい町を作っていきたいと思います。",
+        "furigana": "これからも{地域|ちいき}の{皆|みな}さんとともに、よい{町|まち}を{作|つく}っていきたいと{思|おも}います。",
+        "en": "We hope to keep building a good town together with everyone in the community.",
+        "zhHant": "今後也希望和地方上的各位一起，打造美好的城鎮。"
+      },
+      {
+        "ja": "ベルが鳴るとともに、子どもたちは教室から飛び出していきました。",
+        "furigana": "ベルが{鳴|な}るとともに、{子|こ}どもたちは{教室|きょうしつ}から{飛|と}び{出|だ}していきました。",
+        "en": "The moment the bell rang, the children rushed out of the classroom.",
+        "zhHant": "鈴聲一響，孩子們就衝出了教室。"
+      }
+    ],
+    "similar": ["n3-g-098", "n3-g-099", "n5-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "年齢（　）、体の働きは少しずつ弱くなっていきます。",
+        "furigana": "{年齢|ねんれい}（　）、{体|からだ}の{働|はたら}きは{少|すこ}しずつ{弱|よわ}くなっていきます。",
+        "options": ["をもとに", "とともに", "にかわって", "を{通|とお}して"],
+        "answer": 1,
+        "en": "With age, the body's functions gradually weaken.",
+        "zhHant": "隨著年齡增長，身體的機能會逐漸衰退。"
+      },
+      {
+        "kind": "form",
+        "ja": "留学生のリンさんは、日本人の家族（　）一年間暮らしました。",
+        "furigana": "{留学生|りゅうがくせい}のリンさんは、{日本人|にほんじん}の{家族|かぞく}（　）{一年間|いちねんかん}{暮|く}らしました。",
+        "options": ["につれて", "によると", "とともに", "をもとに"],
+        "answer": 2,
+        "en": "Lin, an international student, lived with a Japanese family for a year.",
+        "zhHant": "留學生林同學和一個日本家庭一起生活了一年。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大学|だいがく}",
+        "pieces": ["{卒業|そつぎょう}", "とともに", "{故郷|こきょう}を", "{離|はな}れて"],
+        "suffix": "{東京|とうきょう}で{働|はたら}き{始|はじ}めました。",
+        "en": "When I graduated from university, I left my hometown and started working in Tokyo.",
+        "zhHant": "大學一畢業，我就離開家鄉，開始在東京工作。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-101",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜を通じて／〜を通して",
+    "formation": "N + を通じて（つうじて）／N + を通して（とおして）",
+    "meaning": {
+      "en": "through, via; throughout (a period)",
+      "zhHant": "透過…、經由…；在整個…期間"
+    },
+    "explanation": {
+      "en": "Both have two uses. First, the noun is the channel, person or experience through which something happens: 友人を通じて知り合った ('we met through a friend'), この仕事を通して多くのことを学んだ ('I learned a lot through this job'). Second, after a period of time, they mean 'throughout': 一年を通して暖かい ('warm all year round'). 通じて is read つうじて and 通して is read とおして.",
+      "zhHant": "兩者都有兩種用法。第一，前面的名詞是事情發生的管道、中間人或經驗：「友人を通じて知り合った」（透過朋友認識的）、「この仕事を通して多くのことを学んだ」（透過這份工作學到很多）。第二，接在表示期間的詞後面，表示『在整個…』：「一年を通して暖かい」（一整年都很溫暖）。「通じて」唸「つうじて」，「通して」唸「とおして」。"
+    },
+    "notes": {
+      "en": "を通じて sounds a little more formal; を通して is common in speech too and suits a means someone uses on purpose (通訳を通して話す 'speak through an interpreter'). Compare で: メールで連絡する simply names the tool, while を通じて stresses going through a channel or a person. For physically passing through a place, use the verb 通る: 公園を通って駅へ行く. Chinese 透過 or 通過 is a good match.",
+      "zhHant": "「を通じて」稍微正式；「を通して」在口語裡也常用，適合表示刻意使用的方法（「通訳を通して話す」：透過口譯交談）。和「で」比較：「メールで連絡する」只是單純說出工具，「を通じて」則強調經由某個管道或某個人。實際穿過某個地方要用動詞「通る」：「公園を通って駅へ行く」。中文的『透過、通過』很接近。"
+    },
+    "keys": ["を通じて", "を通して"],
+    "examples": [
+      {
+        "ja": "妻とは、大学時代の友人を通じて知り合いました。",
+        "furigana": "{妻|つま}とは、{大学|だいがく}{時代|じだい}の{友人|ゆうじん}を{通|つう}じて{知|し}り{合|あ}いました。",
+        "en": "I met my wife through a friend from my university days.",
+        "zhHant": "我和太太是透過大學時代的朋友認識的。"
+      },
+      {
+        "ja": "このアルバイトを通して、お客さんと話す大切さを学びました。",
+        "furigana": "このアルバイトを{通|とお}して、お{客|きゃく}さんと{話|はな}す{大切|たいせつ}さを{学|まな}びました。",
+        "en": "Through this part-time job, I learned how important it is to talk with customers.",
+        "zhHant": "透過這份打工，我學到了和客人交談的重要性。"
+      },
+      {
+        "ja": "この島は一年を通して暖かく、冬でも泳げます。",
+        "furigana": "この{島|しま}は{一年|いちねん}を{通|とお}して{暖|あたた}かく、{冬|ふゆ}でも{泳|およ}げます。",
+        "en": "This island is warm all year round, and you can swim even in winter.",
+        "zhHant": "這座島一整年都很溫暖，冬天也能游泳。"
+      },
+      {
+        "ja": "その話は、誰を通して聞いたんですか。",
+        "furigana": "その{話|はなし}は、{誰|だれ}を{通|とお}して{聞|き}いたんですか。",
+        "en": "Who did you hear that from?",
+        "zhHant": "那件事你是透過誰聽說的？"
+      }
+    ],
+    "similar": ["n5-g-019", "n4-g-052", "n3-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この地方は一年（　）雨が多いです。",
+        "furigana": "この{地方|ちほう}は{一年|いちねん}（　）{雨|あめ}が{多|おお}いです。",
+        "options": ["とともに", "を{通|とお}して", "につれて", "をもとに"],
+        "answer": 1,
+        "en": "This region gets a lot of rain all year round.",
+        "zhHant": "這個地區一整年雨都很多。"
+      },
+      {
+        "kind": "form",
+        "ja": "インターネット（　）、世界中の人と話せるようになりました。",
+        "furigana": "インターネット（　）、{世界中|せかいじゅう}の{人|ひと}と{話|はな}せるようになりました。",
+        "options": ["を{通|つう}じて", "にかわって", "につれて", "に{比|くら}べて"],
+        "answer": 0,
+        "en": "Through the internet, we can now talk with people all over the world.",
+        "zhHant": "透過網路，我們可以和世界各地的人交談了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今|いま}の{会社|かいしゃ}には、",
+        "pieces": ["{先輩|せんぱい}を", "{通|つう}じて", "{紹介|しょうかい}して", "もらって"],
+        "suffix": "{入|はい}りました。",
+        "en": "I joined my current company after being introduced through a senior from school.",
+        "zhHant": "我是透過學長介紹，進入現在這家公司的。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-102",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜をもとに",
+    "formation": "N + をもとに（して）／N + をもとにした N",
+    "meaning": {
+      "en": "based on; using … as a basis",
+      "zhHant": "以…為基礎；根據…"
+    },
+    "explanation": {
+      "en": "Nをもとに says that N is the source or material from which something new is made or decided: 実際の事件をもとにした映画 ('a film based on a real case'), アンケートの結果をもとに新しい商品を考えた ('we came up with a new product based on the survey results'). The verb after it is usually one of making or deciding, such as 作る, 書く, 考える or 決める. Before a noun, use をもとにした.",
+      "zhHant": "「Nをもとに」表示以N作為素材或依據，創造或決定出新的東西：「実際の事件をもとにした映画」（根據真實事件改編的電影）、「アンケートの結果をもとに新しい商品を考えた」（根據問卷結果想出了新商品）。後面通常是『製作、決定』類的動詞，例如「作る」「書く」「考える」「決める」。修飾名詞時用「をもとにした」。"
+    },
+    "notes": {
+      "en": "The basis is raw material you build on and may change freely, so をもとに doesn't go with simple actions like walking or obeying: for 'follow the directions', use にしたがって. Compare を中心に, which picks out the main part among several, not the source. It is often written 元に or 基に. Neutral; common at work, at school and in the news.",
+      "zhHant": "前面的名詞是可以自由加工的素材或依據，所以不能和走路、遵守之類的單純動作搭配：『依照指示』要用「にしたがって」。請和「を中心に」比較，後者是從多個部分中挑出主要的部分，而不是來源。漢字常寫作「元に」或「基に」。語氣中性，在職場、學校和新聞中都很常見。"
+    },
+    "keys": ["をもとに"],
+    "examples": [
+      {
+        "ja": "この映画は、実際にあった事件をもとに作られました。",
+        "furigana": "この{映画|えいが}は、{実際|じっさい}にあった{事件|じけん}をもとに{作|つく}られました。",
+        "en": "This film is based on a case that really happened.",
+        "zhHant": "這部電影是根據真實事件拍攝的。"
+      },
+      {
+        "ja": "アンケートの結果をもとに、新しい商品を考えました。",
+        "furigana": "アンケートの{結果|けっか}をもとに、{新|あたら}しい{商品|しょうひん}を{考|かんが}えました。",
+        "en": "We came up with a new product based on the survey results.",
+        "zhHant": "我們根據問卷結果想出了新商品。"
+      },
+      {
+        "ja": "自分の経験をもとにして、留学についての本を書きました。",
+        "furigana": "{自分|じぶん}の{経験|けいけん}をもとにして、{留学|りゅうがく}についての{本|ほん}を{書|か}きました。",
+        "en": "I wrote a book about studying abroad, based on my own experience.",
+        "zhHant": "我以自己的經驗為基礎，寫了一本關於留學的書。"
+      },
+      {
+        "ja": "今日の話し合いをもとに、来週までに計画を作ってもらえますか。",
+        "furigana": "{今日|きょう}の{話|はな}し{合|あ}いをもとに、{来週|らいしゅう}までに{計画|けいかく}を{作|つく}ってもらえますか。",
+        "en": "Could you draw up a plan by next week, based on today's discussion?",
+        "zhHant": "可以請你根據今天的討論，在下週之前擬好計畫嗎？"
+      }
+    ],
+    "similar": ["n3-g-103", "n3-g-099", "n4-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "お客様の意見（　）、商品のデザインを変えることにしました。",
+        "furigana": "お{客様|きゃくさま}の{意見|いけん}（　）、{商品|しょうひん}のデザインを{変|か}えることにしました。",
+        "options": ["につれて", "をもとに", "にかわって", "とともに"],
+        "answer": 1,
+        "en": "We decided to change the product's design based on customers' opinions.",
+        "zhHant": "我們決定根據顧客的意見更改商品設計。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この地図は、昔の写真（　）もとに作られました。",
+        "furigana": "この{地図|ちず}は、{昔|むかし}の{写真|しゃしん}（　）もとに{作|つく}られました。",
+        "options": ["が", "に", "を", "で"],
+        "answer": 2,
+        "en": "This map was made based on old photographs.",
+        "zhHant": "這張地圖是根據以前的照片製作的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{本|ほん}は、",
+        "pieces": ["{昔|むかし}から", "{伝|つた}わる", "{話|はなし}を", "もとに"],
+        "suffix": "{書|か}かれました。",
+        "en": "This book was written based on a story handed down from long ago.",
+        "zhHant": "這本書是根據自古流傳下來的故事寫成的。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-103",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜を中心に",
+    "formation": "N + を中心に（して）／N + を中心とした N",
+    "meaning": {
+      "en": "centring on; mainly; with … at the centre",
+      "zhHant": "以…為中心；主要在…"
+    },
+    "explanation": {
+      "en": "Nを中心に says that N is the centre or main part of something that also includes other parts: 駅を中心に店が集まっている ('shops are clustered around the station'), 若い人を中心に人気がある ('popular mainly among young people'), 文法を中心に復習する ('review, focusing on grammar'). Weather forecasts use it a lot: 西日本を中心に雨が降るでしょう. Before a noun, use を中心とした.",
+      "zhHant": "「Nを中心に」表示N是某件事的中心或主要部分，但其他部分也包含在內：「駅を中心に店が集まっている」（商店集中在車站周圍）、「若い人を中心に人気がある」（主要受到年輕人歡迎）、「文法を中心に復習する」（以文法為主複習）。天氣預報很常用：「西日本を中心に雨が降るでしょう」。修飾名詞時用「を中心とした」。"
+    },
+    "notes": {
+      "en": "を中心に doesn't mean 'only': 若い人を中心に人気がある implies older people like it too; for 'only', use だけ. Compare をもとに, which is the basis something is built from, not its main part. Chinese 以…為中心 is a close match. Common in the news, reports and business talk.",
+      "zhHant": "「を中心に」不是『只有』：「若い人を中心に人気がある」表示其他年齡層也有人喜歡；『只有』要用「だけ」。請和「をもとに」比較，後者是製作東西的依據，而不是主要部分。中文的『以…為中心』很接近。常見於新聞、報告和商務談話。"
+    },
+    "keys": ["を中心(に|と)?"],
+    "examples": [
+      {
+        "ja": "駅を中心に、新しい店がどんどん増えています。",
+        "furigana": "{駅|えき}を{中心|ちゅうしん}に、{新|あたら}しい{店|みせ}がどんどん{増|ふ}えています。",
+        "en": "New shops keep opening, mostly around the station.",
+        "zhHant": "以車站為中心，新的店家不斷增加。"
+      },
+      {
+        "ja": "明日は、西日本を中心に強い雨が降るでしょう。",
+        "furigana": "{明日|あした}は、{西日本|にしにほん}を{中心|ちゅうしん}に{強|つよ}い{雨|あめ}が{降|ふ}るでしょう。",
+        "en": "Tomorrow there will be heavy rain, mainly in western Japan.",
+        "zhHant": "明天以西日本為主，將會下大雨。"
+      },
+      {
+        "ja": "来週のテストのために、文法を中心に復習しています。",
+        "furigana": "{来週|らいしゅう}のテストのために、{文法|ぶんぽう}を{中心|ちゅうしん}に{復習|ふくしゅう}しています。",
+        "en": "I'm reviewing for next week's test, focusing on grammar.",
+        "zhHant": "為了下週的考試，我正以文法為主在複習。"
+      },
+      {
+        "ja": "今日の会議では、どんなことを中心に話し合いますか。",
+        "furigana": "{今日|きょう}の{会議|かいぎ}では、どんなことを{中心|ちゅうしん}に{話|はな}し{合|あ}いますか。",
+        "en": "What are we mainly going to discuss in today's meeting?",
+        "zhHant": "今天的會議主要要討論哪些事情？"
+      }
+    ],
+    "similar": ["n3-g-102"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風の影響で、南の地方（　）大雨が降っています。",
+        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{南|みなみ}の{地方|ちほう}（　）{大雨|おおあめ}が{降|ふ}っています。",
+        "options": ["を{中心|ちゅうしん}に", "をもとに", "にかわって", "につれて"],
+        "answer": 0,
+        "en": "Because of the typhoon, heavy rain is falling, mainly in the southern regions.",
+        "zhHant": "受到颱風影響，以南部地區為主正下著大雨。"
+      },
+      {
+        "kind": "particle",
+        "ja": "今度の旅行は、京都（　）中心に回る予定です。",
+        "furigana": "{今度|こんど}の{旅行|りょこう}は、{京都|きょうと}（　）{中心|ちゅうしん}に{回|まわ}る{予定|よてい}です。",
+        "options": ["が", "で", "に", "を"],
+        "answer": 3,
+        "en": "On this trip, we plan to get around mainly in Kyoto.",
+        "zhHant": "這次旅行預計以京都為中心四處遊覽。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}は、",
+        "pieces": ["{若|わか}い", "{女性|じょせい}を", "{中心|ちゅうしん}に", "{人気|にんき}が"],
+        "suffix": "あります。",
+        "en": "This shop is popular mainly with young women.",
+        "zhHant": "這家店主要受到年輕女性歡迎。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-104",
+    "level": "N3",
+    "lesson": 15,
+    "pattern": "〜にかわって",
+    "formation": "N + にかわって（にかわり）／N + にかわる N",
+    "meaning": {
+      "en": "in place of; on behalf of; replacing",
+      "zhHant": "代替…；取代…"
+    },
+    "explanation": {
+      "en": "Nにかわって has two uses. With a person, someone else takes over that person's role: 部長にかわって、私がご説明します ('I'll explain on behalf of the manager'). With a thing, something new replaces something older: 手紙にかわって、メールがよく使われるようになった ('email has taken the place of letters'). In kanji it is 代わって; にかわり is more written, and before a noun it becomes にかわる (人にかわるロボット 'robots that replace people').",
+      "zhHant": "「Nにかわって」有兩種用法。接人時，表示由別人代替那個人的角色：「部長にかわって、私がご説明します」（由我代替部長來說明）。接事物時，表示新的東西取代了舊的東西：「手紙にかわって、メールがよく使われるようになった」（電子郵件取代了信件，變得很常用）。漢字寫作「代わって」；「にかわり」比較書面，修飾名詞時用「にかわる」（「人にかわるロボット」：取代人的機器人）。"
+    },
+    "notes": {
+      "en": "Compare 〜代わりに (lesson 11): Nの代わりに is close in meaning, but 代わりに can also mean 'instead of doing' (行く代わりに電話した) or 'in exchange'. にかわって sounds more formal and fits announcements and speeches; for everyday favours, 母の代わりに or 〜てあげる is more natural. Chinese 代替 matches the first use and 取代 the second.",
+      "zhHant": "請和第11課的「〜代わりに」比較：「Nの代わりに」意思很接近，但「代わりに」還能表示『不做…而改做…』（「行く代わりに電話した」）或『作為交換』。「にかわって」比較正式，適合用在廣播和致詞；日常生活中替別人做事，說「母の代わりに」或用「〜てあげる」比較自然。中文的『代替』對應第一種用法，『取代』對應第二種。"
+    },
+    "keys": ["にかわ(って|り|る)"],
+    "examples": [
+      {
+        "ja": "今日は、急な用事で来られなかった社長にかわって、私がご挨拶いたします。",
+        "furigana": "{今日|きょう}は、{急|きゅう}な{用事|ようじ}で{来|こ}られなかった{社長|しゃちょう}にかわって、{私|わたし}がご{挨拶|あいさつ}いたします。",
+        "en": "Today I'll give the greeting on behalf of our president, who couldn't come because of urgent business.",
+        "zhHant": "社長臨時有事無法前來，今天由我代替社長向各位致意。"
+      },
+      {
+        "ja": "これからは、ガソリン車にかわって電気自動車が増えていくでしょう。",
+        "furigana": "これからは、ガソリン{車|しゃ}にかわって{電気|でんき}{自動車|じどうしゃ}が{増|ふ}えていくでしょう。",
+        "en": "From now on, electric cars will probably take the place of petrol cars more and more.",
+        "zhHant": "今後電動車應該會漸漸取代汽油車。"
+      },
+      {
+        "ja": "最近は、人にかわってロボットが料理を運ぶレストランもあります。",
+        "furigana": "{最近|さいきん}は、{人|ひと}にかわってロボットが{料理|りょうり}を{運|はこ}ぶレストランもあります。",
+        "en": "These days there are even restaurants where robots bring the food instead of people.",
+        "zhHant": "最近甚至有餐廳用機器人代替人來送餐。"
+      },
+      {
+        "ja": "明日の会議、私にかわって出てもらえませんか。",
+        "furigana": "{明日|あした}の{会議|かいぎ}、{私|わたし}にかわって{出|で}てもらえませんか。",
+        "en": "Could you attend tomorrow's meeting in my place?",
+        "zhHant": "明天的會議，可以請你代替我出席嗎？"
+      }
+    ],
+    "similar": ["n3-g-077", "n4-g-036"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "母が入院しているので、母（　）父が料理を作っています。",
+        "furigana": "{母|はは}が{入院|にゅういん}しているので、{母|はは}（　）{父|ちち}が{料理|りょうり}を{作|つく}っています。",
+        "options": ["をもとに", "につれて", "にかわって", "を{中心|ちゅうしん}に"],
+        "answer": 2,
+        "en": "My mother is in hospital, so my father is cooking in her place.",
+        "zhHant": "媽媽住院了，所以由爸爸代替她做飯。"
+      },
+      {
+        "kind": "form",
+        "ja": "最近は、現金（　）カードで払う人が増えています。",
+        "furigana": "{最近|さいきん}は、{現金|げんきん}（　）カードで{払|はら}う{人|ひと}が{増|ふ}えています。",
+        "options": ["にしたがって", "をもとに", "につれて", "にかわって"],
+        "answer": 3,
+        "en": "These days more and more people pay by card instead of cash.",
+        "zhHant": "最近不用現金、改用刷卡付款的人越來越多了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は、",
+        "pieces": ["{会議|かいぎ}", "{中|ちゅう}の", "{部長|ぶちょう}に", "かわって"],
+        "suffix": "{私|わたし}がご{説明|せつめい}いたします。",
+        "en": "Today I'll explain on behalf of the manager, who is in a meeting.",
+        "zhHant": "今天由我代替正在開會的部長來說明。"
+      }
+    ]
+  }
+]

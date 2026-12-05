@@ -1,0 +1,784 @@
+[
+  {
+    "id": "n3-v-0301",
+    "zh": ["對方", "對手", "夥伴"],
+    "ex": {
+      "ja": "話すときは、相手の目を見て話しましょう。",
+      "furigana": "{話|はな}すときは、{相手|あいて}の{目|め}を{見|み}て{話|はな}しましょう。",
+      "target": "相手",
+      "en": "When you talk, look the other person in the eye.",
+      "zh": "說話的時候，要看著對方的眼睛。"
+    },
+    "tags": ["people", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0302",
+    "zh": ["不巧", "很遺憾"],
+    "ex": {
+      "ja": "あいにく、今日は部長が出張で会社にいません。",
+      "furigana": "あいにく、{今日|きょう}は{部長|ぶちょう}が{出張|しゅっちょう}で{会社|かいしゃ}にいません。",
+      "target": "あいにく",
+      "en": "Unfortunately, the department manager is away on a business trip today.",
+      "zh": "不巧，經理今天出差不在公司。"
+    },
+    "tags": ["basic", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0303",
+    "zh": ["遭遇", "碰上（不好的事）"],
+    "ex": {
+      "ja": "旅行中に事故に遭って、足にけがをしました。",
+      "furigana": "{旅行|りょこう}{中|ちゅう}に{事故|じこ}に{遭|あ}って、{足|あし}にけがをしました。",
+      "target": "遭って",
+      "en": "I was in an accident while traveling and hurt my leg.",
+      "zh": "旅行途中遇到事故，腳受傷了。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0304",
+    "zh": ["出局", "出界", "不行、完蛋"],
+    "ex": {
+      "ja": "ボールが線の外に出たので、アウトになりました。",
+      "furigana": "ボールが{線|せん}の{外|そと}に{出|で}たので、アウトになりました。",
+      "target": "アウト",
+      "en": "The ball went outside the line, so it was out.",
+      "zh": "球超出了線外，所以算出界。"
+    },
+    "tags": ["hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0305",
+    "zh": ["燈光", "光亮", "燈"],
+    "ex": {
+      "ja": "窓から町の明かりがきれいに見えます。",
+      "furigana": "{窓|まど}から{町|まち}の{明|あ}かりがきれいに{見|み}えます。",
+      "target": "明かり",
+      "en": "You can see the lights of the town beautifully from the window.",
+      "zh": "從窗戶可以清楚看見城市美麗的燈火。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0306",
+    "zh": ["空位", "空缺", "空間"],
+    "ex": {
+      "ja": "来週の土曜日は、まだ予約に空きがありますか。",
+      "furigana": "{来週|らいしゅう}の{土曜日|どようび}は、まだ{予約|よやく}に{空|あ}きがありますか。",
+      "target": "空き",
+      "en": "Are there still openings for reservations next Saturday?",
+      "zh": "下週六還有空位可以預約嗎？"
+    },
+    "tags": ["travel", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0307",
+    "zh": ["明顯", "清楚", "顯然"],
+    "ex": {
+      "ja": "調査の結果、事故の原因が明らかになりました。",
+      "furigana": "{調査|ちょうさ}の{結果|けっか}、{事故|じこ}の{原因|げんいん}が{明|あき}らかになりました。",
+      "target": "明らか",
+      "en": "The investigation made the cause of the accident clear.",
+      "zh": "經過調查，事故的原因已經明朗了。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0308",
+    "zh": ["放棄", "死心", "斷念"],
+    "ex": {
+      "ja": "雨が強かったので、山登りを諦めました。",
+      "furigana": "{雨|あめ}が{強|つよ}かったので、{山|やま}{登|のぼ}りを{諦|あきら}めました。",
+      "target": "諦めました",
+      "en": "The rain was heavy, so we gave up on climbing the mountain.",
+      "zh": "因為雨太大，我們放棄了爬山。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0309",
+    "zh": ["膩", "厭倦", "失去興趣"],
+    "ex": {
+      "ja": "毎日同じ料理だと、飽きてしまいます。",
+      "furigana": "{毎日|まいにち}{同|おな}じ{料理|りょうり}だと、{飽|あ}きてしまいます。",
+      "target": "飽きて",
+      "en": "If I eat the same food every day, I get tired of it.",
+      "zh": "每天都吃一樣的菜會膩。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0310",
+    "zh": ["握手"],
+    "ex": {
+      "ja": "試合の後、両方のチームの選手が握手をしました。",
+      "furigana": "{試合|しあい}の{後|あと}、{両方|りょうほう}のチームの{選手|せんしゅ}が{握手|あくしゅ}をしました。",
+      "target": "握手",
+      "en": "After the match, the players of both teams shook hands.",
+      "zh": "比賽結束後，兩隊的選手互相握手。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0311",
+    "zh": ["惡魔", "魔鬼"],
+    "ex": {
+      "ja": "昔話には、人をだます悪魔がよく出てきます。",
+      "furigana": "{昔話|むかしばなし}には、{人|ひと}をだます{悪魔|あくま}がよく{出|で}てきます。",
+      "target": "悪魔",
+      "en": "Devils that trick people often appear in old tales.",
+      "zh": "古老的故事裡常出現欺騙人的惡魔。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0312",
+    "zh": ["天亮", "（新年、期間）過去、結束"],
+    "ex": {
+      "ja": "夜が明けると、鳥が鳴き始めました。",
+      "furigana": "{夜|よる}が{明|あ}けると、{鳥|とり}が{鳴|な}き{始|はじ}めました。",
+      "target": "明ける",
+      "en": "When dawn broke, the birds began to sing.",
+      "zh": "天一亮，鳥兒就開始啼叫了。"
+    },
+    "tags": ["time", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0313",
+    "zh": ["油炸", "升起（旗子）", "放（風箏）"],
+    "ex": {
+      "ja": "母が晩ご飯に天ぷらを揚げています。",
+      "furigana": "{母|はは}が{晩|ばん}ご{飯|はん}に{天|てん}ぷらを{揚|あ}げています。",
+      "target": "揚げて",
+      "en": "My mother is frying tempura for dinner.",
+      "zh": "媽媽正在炸天婦羅當晚餐。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0314",
+    "zh": ["舉起（手）", "列舉、舉出", "舉行（婚禮等）"],
+    "ex": {
+      "ja": "例を挙げて、わかりやすく説明してください。",
+      "furigana": "{例|れい}を{挙|あ}げて、わかりやすく{説明|せつめい}してください。",
+      "target": "挙げて",
+      "en": "Please give an example and explain it clearly.",
+      "zh": "請舉個例子，清楚地說明。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0315",
+    "zh": ["保管", "代為照顧"],
+    "ex": {
+      "ja": "旅行の間、隣の人が犬を預かってくれました。",
+      "furigana": "{旅行|りょこう}の{間|あいだ}、{隣|となり}の{人|ひと}が{犬|いぬ}を{預|あず}かってくれました。",
+      "target": "預かって",
+      "en": "While we were away on a trip, our neighbor looked after our dog.",
+      "zh": "旅行期間，鄰居幫我們照顧了狗。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0316",
+    "zh": ["寄放", "存（錢）", "託付"],
+    "ex": {
+      "ja": "駅のロッカーに荷物を預けてから、観光しました。",
+      "furigana": "{駅|えき}のロッカーに{荷物|にもつ}を{預|あず}けてから、{観光|かんこう}しました。",
+      "target": "預けて",
+      "en": "I left my bags in a station locker and then went sightseeing.",
+      "zh": "我把行李寄放在車站的置物櫃後，就去觀光了。"
+    },
+    "tags": ["daily", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0317",
+    "zh": ["汗"],
+    "ex": {
+      "ja": "走ったら、汗をたくさんかきました。",
+      "furigana": "{走|はし}ったら、{汗|あせ}をたくさんかきました。",
+      "target": "汗",
+      "en": "I sweated a lot after running.",
+      "zh": "跑完步流了很多汗。"
+    },
+    "tags": ["body", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0318",
+    "zh": ["給", "授與", "造成（影響等）"],
+    "ex": {
+      "ja": "その事故は町の人々に大きなショックを与えました。",
+      "furigana": "その{事故|じこ}は{町|まち}の{人々|ひとびと}に{大|おお}きなショックを{与|あた}えました。",
+      "target": "与えました",
+      "en": "The accident gave the townspeople a great shock.",
+      "zh": "那起事故讓鎮上的人大為震驚。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0319",
+    "zh": ["溫暖", "溫熱", "（心）溫暖"],
+    "ex": {
+      "ja": "寒い日は、温かいスープが飲みたくなります。",
+      "furigana": "{寒|さむ}い{日|ひ}は、{温|あたた}かいスープが{飲|の}みたくなります。",
+      "target": "温かい",
+      "en": "On cold days, I feel like having warm soup.",
+      "zh": "天冷的時候就會想喝熱湯。"
+    },
+    "tags": ["describing", "food"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0320",
+    "zh": ["變暖", "暖和起來"],
+    "ex": {
+      "ja": "ストーブをつけたので、部屋がだんだん暖まってきました。",
+      "furigana": "ストーブをつけたので、{部屋|へや}がだんだん{暖|あたた}まってきました。",
+      "target": "暖まって",
+      "en": "I turned on the heater, so the room is gradually warming up.",
+      "zh": "開了暖爐，房間漸漸暖和起來了。"
+    },
+    "tags": ["weather", "home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0321",
+    "zh": ["暖和", "（心裡）感到溫暖"],
+    "ex": {
+      "ja": "お風呂に入って、体が温まりました。",
+      "furigana": "お{風呂|ふろ}に{入|はい}って、{体|からだ}が{温|あたた}まりました。",
+      "target": "温まりました",
+      "en": "I took a bath and warmed up.",
+      "zh": "泡了澡，身體暖和起來了。"
+    },
+    "tags": ["daily", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0322",
+    "zh": ["使暖和", "加溫"],
+    "ex": {
+      "ja": "お客さんが来る前に、エアコンで部屋を暖めておきました。",
+      "furigana": "お{客|きゃく}さんが{来|く}る{前|まえ}に、エアコンで{部屋|へや}を{暖|あたた}めておきました。",
+      "target": "暖めて",
+      "en": "I warmed up the room with the air conditioner before the guests arrived.",
+      "zh": "客人來之前，我先開空調把房間弄暖。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0323",
+    "zh": ["加熱", "溫（熱）", "使溫暖"],
+    "ex": {
+      "ja": "電子レンジでお弁当を温めます。",
+      "furigana": "{電子|でんし}レンジでお{弁当|べんとう}を{温|あたた}めます。",
+      "target": "温めます",
+      "en": "I heat up my boxed lunch in the microwave.",
+      "zh": "我用微波爐加熱便當。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0324",
+    "zh": ["附近", "一帶", "周圍"],
+    "ex": {
+      "ja": "この辺りには、古いお寺がたくさんあります。",
+      "furigana": "この{辺|あた}りには、{古|ふる}いお{寺|てら}がたくさんあります。",
+      "target": "辺り",
+      "en": "There are many old temples around here.",
+      "zh": "這一帶有很多古老的寺廟。"
+    },
+    "tags": ["position", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0325",
+    "zh": ["理所當然", "當然", "普通"],
+    "ex": {
+      "ja": "困っている人を助けるのは当たり前のことです。",
+      "furigana": "{困|こま}っている{人|ひと}を{助|たす}けるのは{当|あ}たり{前|まえ}のことです。",
+      "target": "当たり前",
+      "en": "Helping people in trouble is only natural.",
+      "zh": "幫助有困難的人是理所當然的事。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0326",
+    "zh": ["打中、碰上", "中（獎）、猜中", "（日光）照射"],
+    "ex": {
+      "ja": "商店街のくじで、自転車が当たりました。",
+      "furigana": "{商店街|しょうてんがい}のくじで、{自転車|じてんしゃ}が{当|あ}たりました。",
+      "target": "当たりました",
+      "en": "I won a bicycle in the shopping street's lottery.",
+      "zh": "我在商店街的抽獎中抽到了一台腳踏車。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0327",
+    "zh": ["到處", "各處"],
+    "ex": {
+      "ja": "週末は町のあちこちを歩いて回りました。",
+      "furigana": "{週末|しゅうまつ}は{町|まち}のあちこちを{歩|ある}いて{回|まわ}りました。",
+      "target": "あちこち",
+      "en": "On the weekend I walked around here and there in town.",
+      "zh": "週末我在城裡到處走走。"
+    },
+    "tags": ["position"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0328",
+    "zh": ["處理", "對待", "使用（物品）"],
+    "ex": {
+      "ja": "割れやすいので、丁寧に扱ってください。",
+      "furigana": "{割|わ}れやすいので、{丁寧|ていねい}に{扱|あつか}ってください。",
+      "target": "扱って",
+      "en": "It breaks easily, so please handle it with care.",
+      "zh": "這個容易碎，請小心輕放。"
+    },
+    "tags": ["daily", "work"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0329",
+    "zh": ["聚會", "集會"],
+    "ex": {
+      "ja": "毎月一回、近所の人たちの集まりがあります。",
+      "furigana": "{毎月|まいつき}{一回|いっかい}、{近所|きんじょ}の{人|ひと}たちの{集|あつ}まりがあります。",
+      "target": "集まり",
+      "en": "Once a month there's a get-together for the people in the neighborhood.",
+      "zh": "每個月有一次鄰居們的聚會。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0330",
+    "zh": ["碰、打中", "貼上、敷", "猜中"],
+    "ex": {
+      "ja": "熱があったので、冷たいタオルを頭に当てました。",
+      "furigana": "{熱|ねつ}があったので、{冷|つめ}たいタオルを{頭|あたま}に{当|あ}てました。",
+      "target": "当てました",
+      "en": "I had a fever, so I put a cold towel on my head.",
+      "zh": "因為發燒，我把冰毛巾敷在頭上。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0331",
+    "zh": ["痕跡", "遺跡", "疤痕"],
+    "ex": {
+      "ja": "テーブルの上に、コップの跡が残っています。",
+      "furigana": "テーブルの{上|うえ}に、コップの{跡|あと}が{残|のこ}っています。",
+      "target": "跡",
+      "en": "There's a ring left by a glass on the table.",
+      "zh": "桌上留下了杯子的痕跡。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0332",
+    "zh": ["洞", "孔", "坑"],
+    "ex": {
+      "ja": "靴下に穴があいています。",
+      "furigana": "{靴下|くつした}に{穴|あな}があいています。",
+      "target": "穴",
+      "en": "There's a hole in my sock.",
+      "zh": "襪子破了一個洞。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0333",
+    "zh": ["油", "食用油"],
+    "ex": {
+      "ja": "フライパンに油をひいて、卵を焼きます。",
+      "furigana": "フライパンに{油|あぶら}をひいて、{卵|たまご}を{焼|や}きます。",
+      "target": "油",
+      "en": "Put some oil in the frying pan and fry the egg.",
+      "zh": "在平底鍋裡倒一點油，然後煎蛋。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0334",
+    "zh": ["脂肪", "油脂"],
+    "ex": {
+      "ja": "この肉は脂が多いので、私には少し重いです。",
+      "furigana": "この{肉|にく}は{脂|あぶら}が{多|おお}いので、{私|わたし}には{少|すこ}し{重|おも}いです。",
+      "target": "脂",
+      "en": "This meat is very fatty, so it's a bit heavy for me.",
+      "zh": "這塊肉油脂很多，對我來說有點膩。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0335",
+    "zh": ["錯誤", "失誤"],
+    "ex": {
+      "ja": "書類に誤りがないか、もう一度確認してください。",
+      "furigana": "{書類|しょるい}に{誤|あやま}りがないか、もう{一度|いちど}{確認|かくにん}してください。",
+      "target": "誤り",
+      "en": "Please check once more that there are no errors in the documents.",
+      "zh": "請再確認一次文件有沒有錯誤。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0336",
+    "zh": ["缺點", "毛病", "瑕疵"],
+    "ex": {
+      "ja": "人のあらばかり探すのは、よくないですよ。",
+      "furigana": "{人|ひと}のあらばかり{探|さが}すのは、よくないですよ。",
+      "target": "あら",
+      "en": "It's not good to only look for other people's faults.",
+      "zh": "老是挑別人的毛病可不好喔。"
+    },
+    "tags": ["people"],
+    "freq": 3,
+    "note": "Not the interjection あら (oh!); this is the noun 粗 as in あらを探す (to find fault)."
+  },
+  {
+    "id": "n3-v-0337",
+    "zh": ["暴風雨", "風暴"],
+    "ex": {
+      "ja": "嵐のため、今日の船は出ません。",
+      "furigana": "{嵐|あらし}のため、{今日|きょう}の{船|ふね}は{出|で}ません。",
+      "target": "嵐",
+      "en": "Because of the storm, there are no boats today.",
+      "zh": "因為暴風雨，今天的船停駛。"
+    },
+    "tags": ["weather"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0338",
+    "zh": ["爭奪", "競爭", "爭吵"],
+    "ex": {
+      "ja": "二つのチームが優勝を争っています。",
+      "furigana": "{二|ふた}つのチームが{優勝|ゆうしょう}を{争|あらそ}っています。",
+      "target": "争って",
+      "en": "Two teams are competing for the championship.",
+      "zh": "兩支隊伍正在爭奪冠軍。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0339",
+    "zh": ["新的", "重新"],
+    "ex": {
+      "ja": "工事の途中で、新たな問題が見つかりました。",
+      "furigana": "{工事|こうじ}の{途中|とちゅう}で、{新|あら}たな{問題|もんだい}が{見|み}つかりました。",
+      "target": "新たな",
+      "en": "A new problem was found partway through the construction.",
+      "zh": "施工途中發現了新的問題。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0340",
+    "zh": ["所有的", "一切的"],
+    "ex": {
+      "ja": "あらゆる方法を試しましたが、うまくいきませんでした。",
+      "furigana": "あらゆる{方法|ほうほう}を{試|ため}しましたが、うまくいきませんでした。",
+      "target": "あらゆる",
+      "en": "I tried every possible method, but nothing worked.",
+      "zh": "我試過了所有方法，但都不順利。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0341",
+    "zh": ["表達", "表示", "代表"],
+    "ex": {
+      "ja": "言葉では表せないほど感謝しています。",
+      "furigana": "{言葉|ことば}では{表|あらわ}せないほど{感謝|かんしゃ}しています。",
+      "target": "表せない",
+      "en": "I'm more grateful than words can express.",
+      "zh": "我感激得無法用言語表達。"
+    },
+    "tags": ["communication"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0342",
+    "zh": ["顯露", "出現（身影）"],
+    "ex": {
+      "ja": "長い間いなくなっていた猫が、急に姿を現しました。",
+      "furigana": "{長|なが}い{間|あいだ}いなくなっていた{猫|ねこ}が、{急|きゅう}に{姿|すがた}を{現|あらわ}しました。",
+      "target": "現しました",
+      "en": "The cat that had been missing for a long time suddenly showed up.",
+      "zh": "失蹤很久的貓突然出現了。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0343",
+    "zh": ["著作", "撰寫", "出版"],
+    "ex": {
+      "ja": "その先生は、日本の歴史について多くの本を著しました。",
+      "furigana": "その{先生|せんせい}は、{日本|にほん}の{歴史|れきし}について{多|おお}くの{本|ほん}を{著|あらわ}しました。",
+      "target": "著しました",
+      "en": "That professor wrote many books on Japanese history.",
+      "zh": "那位教授寫了許多關於日本歷史的書。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0344",
+    "zh": ["表現", "體現", "跡象"],
+    "ex": {
+      "ja": "このいい結果は、毎日の努力の現れです。",
+      "furigana": "このいい{結果|けっか}は、{毎日|まいにち}の{努力|どりょく}の{現|あらわ}れです。",
+      "target": "現れ",
+      "en": "This good result is a sign of your daily effort.",
+      "zh": "這個好結果正是每天努力的展現。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0345",
+    "zh": ["出現", "顯現", "表現出來"],
+    "ex": {
+      "ja": "雲の間から月が現れました。",
+      "furigana": "{雲|くも}の{間|あいだ}から{月|つき}が{現|あらわ}れました。",
+      "target": "現れました",
+      "en": "The moon appeared from between the clouds.",
+      "zh": "月亮從雲間露了出來。"
+    },
+    "tags": ["nature"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0346",
+    "zh": ["謝謝"],
+    "ex": {
+      "ja": "荷物を運んでくれて、ありがとう。",
+      "furigana": "{荷物|にもつ}を{運|はこ}んでくれて、ありがとう。",
+      "target": "ありがとう",
+      "en": "Thanks for carrying my bags.",
+      "zh": "謝謝你幫我搬行李。"
+    },
+    "tags": ["greetings"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0347",
+    "zh": ["或者", "或是", "也許"],
+    "ex": {
+      "ja": "電話あるいはメールで連絡してください。",
+      "furigana": "{電話|でんわ}あるいはメールで{連絡|れんらく}してください。",
+      "target": "あるいは",
+      "en": "Please contact us by phone or email.",
+      "zh": "請用電話或電子郵件聯絡。"
+    },
+    "tags": ["basic"],
+    "freq": 2,
+    "en": ["or", "either ... or", "perhaps, possibly"]
+  },
+  {
+    "id": "n3-v-0348",
+    "zh": ["相簿", "（音樂）專輯"],
+    "ex": {
+      "ja": "祖母の家で、古い写真のアルバムを見ました。",
+      "furigana": "{祖母|そぼ}の{家|いえ}で、{古|ふる}い{写真|しゃしん}のアルバムを{見|み}ました。",
+      "target": "アルバム",
+      "en": "At my grandmother's house, I looked at an old photo album.",
+      "zh": "我在奶奶家看了舊相簿。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0349",
+    "zh": ["泡沫", "氣泡"],
+    "ex": {
+      "ja": "せっけんの泡で、手をよく洗いましょう。",
+      "furigana": "せっけんの{泡|あわ}で、{手|て}をよく{洗|あら}いましょう。",
+      "target": "泡",
+      "en": "Let's wash our hands well with soap lather.",
+      "zh": "用肥皂泡沫把手好好洗乾淨吧。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0350",
+    "zh": ["合起來", "配合", "對準、使一致"],
+    "ex": {
+      "ja": "みんなで力を合わせて、文化祭を成功させました。",
+      "furigana": "みんなで{力|ちから}を{合|あ}わせて、{文化祭|ぶんかさい}を{成功|せいこう}させました。",
+      "target": "合わせて",
+      "en": "Everyone worked together and made the school festival a success.",
+      "zh": "大家同心協力，讓校慶圓滿成功。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0351",
+    "zh": ["慌張", "驚慌", "急忙"],
+    "ex": {
+      "ja": "寝坊して、慌てて家を出ました。",
+      "furigana": "{寝坊|ねぼう}して、{慌|あわ}てて{家|いえ}を{出|で}ました。",
+      "target": "慌てて",
+      "en": "I overslept and rushed out of the house.",
+      "zh": "我睡過頭，急急忙忙出了門。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0352",
+    "zh": ["可憐", "悲慘", "悲哀"],
+    "ex": {
+      "ja": "雨の中で鳴いている子猫が哀れで、家に連れて帰りました。",
+      "furigana": "{雨|あめ}の{中|なか}で{鳴|な}いている{子猫|こねこ}が{哀|あわ}れで、{家|いえ}に{連|つ}れて{帰|かえ}りました。",
+      "target": "哀れ",
+      "en": "I felt so sorry for the kitten crying in the rain that I took it home.",
+      "zh": "在雨中哀叫的小貓太可憐了，我就把牠帶回家。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0353",
+    "zh": ["方案", "提案", "主意"],
+    "ex": {
+      "ja": "何かいい案があったら、教えてください。",
+      "furigana": "{何|なに}かいい{案|あん}があったら、{教|おし}えてください。",
+      "target": "案",
+      "en": "If you have any good ideas, please let me know.",
+      "zh": "如果有什麼好點子，請告訴我。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0354",
+    "zh": ["意外地", "出乎意料"],
+    "ex": {
+      "ja": "難しいと思っていたテストは、案外簡単でした。",
+      "furigana": "{難|むずか}しいと{思|おも}っていたテストは、{案外|あんがい}{簡単|かんたん}でした。",
+      "target": "案外",
+      "en": "The test I thought would be hard was surprisingly easy.",
+      "zh": "原本以為很難的考試，沒想到很簡單。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0355",
+    "zh": ["背誦", "記住"],
+    "ex": {
+      "ja": "毎日、新しい単語を20個ずつ暗記しています。",
+      "furigana": "{毎日|まいにち}、{新|あたら}しい{単語|たんご}を20{個|こ}ずつ{暗記|あんき}しています。",
+      "target": "暗記して",
+      "en": "Every day I memorize 20 new words.",
+      "zh": "我每天背二十個新單字。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0356",
+    "zh": ["穩定", "安定"],
+    "ex": {
+      "ja": "この仕事は給料が安定しているので人気があります。",
+      "furigana": "この{仕事|しごと}は{給料|きゅうりょう}が{安定|あんてい}しているので{人気|にんき}があります。",
+      "target": "安定して",
+      "en": "This job is popular because the pay is stable.",
+      "zh": "這份工作因為薪水穩定而很受歡迎。"
+    },
+    "tags": ["work", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0357",
+    "zh": ["那麼", "那樣地"],
+    "ex": {
+      "ja": "あんなにたくさん食べたのに、もうおなかがすいたの？",
+      "furigana": "あんなにたくさん{食|た}べたのに、もうおなかがすいたの？",
+      "target": "あんなに",
+      "en": "You ate that much and you're already hungry?",
+      "zh": "吃了那麼多，肚子已經餓了喔？"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0358",
+    "zh": ["（不）太", "（不）怎麼", "太過"],
+    "ex": {
+      "ja": "このカレーは、あんまり辛くないです。",
+      "furigana": "このカレーは、あんまり{辛|から}くないです。",
+      "target": "あんまり",
+      "en": "This curry isn't very spicy.",
+      "zh": "這個咖哩不太辣。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0359",
+    "zh": ["胃"],
+    "ex": {
+      "ja": "食べすぎて、胃が痛くなりました。",
+      "furigana": "{食|た}べすぎて、{胃|い}が{痛|いた}くなりました。",
+      "target": "胃",
+      "en": "I ate too much and my stomach started to hurt.",
+      "zh": "吃太多，胃痛了起來。"
+    },
+    "tags": ["body", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0360",
+    "zh": ["委員"],
+    "ex": {
+      "ja": "クラスの話し合いで、図書委員に選ばれました。",
+      "furigana": "クラスの{話|はな}し{合|あ}いで、{図書|としょ}{委員|いいん}に{選|えら}ばれました。",
+      "target": "委員",
+      "en": "In a class discussion, I was chosen as a library committee member.",
+      "zh": "在班會上，我被選為圖書股長。"
+    },
+    "tags": ["school", "society"],
+    "freq": 2
+  }
+]

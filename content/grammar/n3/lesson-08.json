@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-050",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜とは",
+    "formation": "N + とは（、〜という意味だ／〜のことだ）",
+    "meaning": {
+      "en": "(the word) … means; … is defined as",
+      "zhHant": "所謂…；…是指…"
+    },
+    "explanation": {
+      "en": "N とは picks up a word or an idea in order to define or explain it: 「エコバッグ」とは、買い物のときに使う自分のバッグのことです. The sentence usually ends with 〜のことだ, 〜という意味だ or 〜ことだ, and a question asks 〜とは何ですか or 〜とはどういう意味ですか. It is the style of dictionaries, textbooks, signs and formal explanations.",
+      "zhHant": "「N＋とは」提出一個詞或概念，然後下定義或加以說明：「エコバッグとは、買い物のときに使う自分のバッグのことです」。句尾通常是「〜のことだ」「〜という意味だ」或「〜ことだ」；提問時說「〜とは何ですか」或「〜とはどういう意味ですか」。這是字典、教科書、告示和正式說明的語氣。"
+    },
+    "notes": {
+      "en": "とは sounds formal and written; in conversation the same idea is usually expressed with というのは or, among friends, って (エコバッグって何？). Make the ending match: a definition ends in のことだ or という意味だ rather than stopping at a description. Don't confuse it with と + は after a person (田中さんとは話したことがない 'I've never talked with Tanaka'); later you will also meet a とは that expresses surprise.",
+      "zhHant": "「とは」語氣正式、偏書面；對話裡通常改用「というのは」，和朋友說話則用「って」（「エコバッグって何？」）。句尾要對應：下定義時用「のことだ」或「という意味だ」結尾，不要只停在描述。不要和接在人後面的「と＋は」混淆（「田中さんとは話したことがない」：我沒跟田中說過話）；之後還會學到表示驚訝的「とは」。"
+    },
+    "keys": ["とは"],
+    "examples": [
+      {
+        "ja": "「エコバッグ」とは、買い物のときに使う自分のバッグのことです。",
+        "furigana": "「エコバッグ」とは、{買|か}い{物|もの}のときに{使|つか}う{自分|じぶん}のバッグのことです。",
+        "en": "An \"eco bag\" is a bag of your own that you use when you go shopping.",
+        "zhHant": "所謂『環保袋』，是指購物時使用的自備袋子。"
+      },
+      {
+        "ja": "「定休日」とは、店が毎週決まって休む日のことです。",
+        "furigana": "「{定休日|ていきゅうび}」とは、{店|みせ}が{毎週|まいしゅう}{決|き}まって{休|やす}む{日|ひ}のことです。",
+        "en": "A shop's \"regular holiday\" is the day it is always closed each week.",
+        "zhHant": "所謂『公休日』，是指店家每週固定休息的日子。"
+      },
+      {
+        "ja": "「バリアフリー」とは、どういう意味ですか。",
+        "furigana": "「バリアフリー」とは、どういう{意味|いみ}ですか。",
+        "en": "What does \"barrier-free\" mean?",
+        "zhHant": "『無障礙』是什麼意思？"
+      },
+      {
+        "ja": "本当の友達とは、困ったときに助けてくれる人のことだと思います。",
+        "furigana": "{本当|ほんとう}の{友達|ともだち}とは、{困|こま}ったときに{助|たす}けてくれる{人|ひと}のことだと{思|おも}います。",
+        "en": "I think a true friend is someone who helps you when you're in trouble.",
+        "zhHant": "我認為真正的朋友，就是在你有困難時會幫助你的人。"
+      }
+    ],
+    "similar": ["n3-g-051", "n3-g-053", "n4-g-075"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "「禁煙席」（　）、たばこを吸ってはいけない席のことです。",
+        "furigana": "「{禁煙席|きんえんせき}」（　）、たばこを{吸|す}ってはいけない{席|せき}のことです。",
+        "options": ["とか", "とは", "とも", "となら"],
+        "answer": 1,
+        "en": "A \"non-smoking seat\" is a seat where you must not smoke.",
+        "zhHant": "所謂『禁菸座位』，是指不可以吸菸的座位。"
+      },
+      {
+        "kind": "form",
+        "ja": "「指定席」とは、だれが座るか先に決まっている席の（　）です。",
+        "furigana": "「{指定席|していせき}」とは、だれが{座|すわ}るか{先|さき}に{決|き}まっている{席|せき}の（　）です。",
+        "options": ["わけ", "ところ", "ため", "こと"],
+        "answer": 3,
+        "en": "A \"reserved seat\" is a seat for which it is decided in advance who will sit there.",
+        "zhHant": "所謂『對號座位』，是指事先決定好由誰坐的座位。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "「{満員電車|まんいんでんしゃ}」",
+        "pieces": ["とは", "{乗客|じょうきゃく}で", "いっぱいに", "なった"],
+        "suffix": "{電車|でんしゃ}のことです。",
+        "en": "A \"packed train\" is a train that has become full of passengers.",
+        "zhHant": "所謂『客滿電車』，是指擠滿了乘客的電車。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-051",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜というのは",
+    "formation": "N／普通形 + というのは（、〜という意味だ／〜ことだ／〜からだ）",
+    "meaning": {
+      "en": "what … means is; the thing called … is; (the reason is) that",
+      "zhHant": "所謂…；…的意思是…；（原因）是因為…"
+    },
+    "explanation": {
+      "en": "というのは takes up a word, a phrase or a whole statement and explains it: 「残業」というのは、決められた時間のあとも働くことです. It can also take up something someone said (田中さんが辞めるというのは、本当ですか). At the start of a sentence, というのは introduces the reason for what was just said, and the sentence ends with 〜からだ: 明日は行けません。というのは、急に仕事が入ったからです.",
+      "zhHant": "「というのは」提出一個詞、片語或整句話，然後加以說明：「残業というのは、決められた時間のあとも働くことです」。也可以提出別人說過的話（「田中さんが辞めるというのは、本当ですか」）。放在句首時，用來說明前一句的理由，句尾配合「〜からだ」：「明日は行けません。というのは、急に仕事が入ったからです」。"
+    },
+    "notes": {
+      "en": "It is more conversational than とは and politer than って, so it suits explaining things at work or in class. Match the ending to the use: a meaning ends with 〜という意味だ／〜ことだ, a reason with 〜からだ (✗ というのは、急に仕事が入りました). Compare N4 ということ, which turns a statement into a noun that is heard or known (結婚するということを聞いた); というのは sets something up as a topic and then explains it.",
+      "zhHant": "比「とは」口語，比「って」禮貌，適合在工作或課堂上說明事情。句尾要配合用法：說明意思時用「〜という意味だ」「〜ことだ」，說明理由時用「〜からだ」（不說「というのは、急に仕事が入りました」）。和N4的「ということ」比較：「ということ」把一句話變成名詞，當作聽到、知道的內容（「結婚するということを聞いた」）；「というのは」則是先把某件事提出來當話題，接著加以說明。"
+    },
+    "keys": ["というのは"],
+    "examples": [
+      {
+        "ja": "「残業」というのは、決められた時間のあとも会社で働くことです。",
+        "furigana": "「{残業|ざんぎょう}」というのは、{決|き}められた{時間|じかん}のあとも{会社|かいしゃ}で{働|はたら}くことです。",
+        "en": "\"Overtime\" means working at the office after your set hours.",
+        "zhHant": "所謂『加班』，就是在規定的時間之後還繼續在公司工作。"
+      },
+      {
+        "ja": "「考えておきます」というのは、断るという意味の場合もあります。",
+        "furigana": "「{考|かんが}えておきます」というのは、{断|ことわ}るという{意味|いみ}の{場合|ばあい}もあります。",
+        "en": "\"I'll think about it\" can sometimes mean \"no.\"",
+        "zhHant": "『我會考慮看看』這句話，有時候是拒絕的意思。"
+      },
+      {
+        "ja": "田中さんが会社を辞めるというのは、本当ですか。",
+        "furigana": "{田中|たなか}さんが{会社|かいしゃ}を{辞|や}めるというのは、{本当|ほんとう}ですか。",
+        "en": "Is it true that Mr. Tanaka is leaving the company?",
+        "zhHant": "田中先生要辭職，是真的嗎？"
+      },
+      {
+        "ja": "明日の旅行には行けなくなりました。というのは、急に仕事が入ったからです。",
+        "furigana": "{明日|あした}の{旅行|りょこう}には{行|い}けなくなりました。というのは、{急|きゅう}に{仕事|しごと}が{入|はい}ったからです。",
+        "en": "I can't go on tomorrow's trip after all. The reason is that some work suddenly came up.",
+        "zhHant": "我明天的旅行去不成了，因為突然有工作進來。"
+      }
+    ],
+    "similar": ["n3-g-050", "n3-g-053", "n4-g-075"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「ノー残業デー」（　）、残業をしないで早く帰る日のことです。",
+        "furigana": "「ノー{残業|ざんぎょう}デー」（　）、{残業|ざんぎょう}をしないで{早|はや}く{帰|かえ}る{日|ひ}のことです。",
+        "options": ["によると", "というのは", "に{対|たい}して", "として"],
+        "answer": 1,
+        "en": "A \"no-overtime day\" is a day when you go home early without doing overtime.",
+        "zhHant": "所謂『不加班日』，是指不加班、早點回家的日子。"
+      },
+      {
+        "kind": "particle",
+        "ja": "今朝は遅刻してしまいました。というのは、電車が事故で止まってしまった（　）です。",
+        "furigana": "{今朝|けさ}は{遅刻|ちこく}してしまいました。というのは、{電車|でんしゃ}が{事故|じこ}で{止|と}まってしまった（　）です。",
+        "options": ["ので", "のに", "から", "けど"],
+        "answer": 2,
+        "en": "I was late this morning. The reason is that my train stopped because of an accident.",
+        "zhHant": "我今天早上遲到了，因為電車發生事故停駛了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "「{自習|じしゅう}」",
+        "pieces": ["というのは", "{先生|せんせい}が", "いない", "{時間|じかん}に"],
+        "suffix": "{自分|じぶん}で{勉強|べんきょう}することです。",
+        "en": "\"Self-study\" means studying by yourself at a time when there is no teacher.",
+        "zhHant": "所謂『自習』，就是在老師不在的時間自己讀書。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-052",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜というと／〜といえば",
+    "formation": "N + というと／N + といえば（〜といったら）",
+    "meaning": {
+      "en": "speaking of; when it comes to; if you mention … (I think of)",
+      "zhHant": "說到…；提到…（就會想到）"
+    },
+    "explanation": {
+      "en": "N といえば／N というと takes a topic and brings up the first thing it calls to mind, or what is most typical of it: 日本の夏といえば、花火大会ですね. It is often used to pick up a word the other person has just said and carry the conversation on: 「週末、北海道へ行ってきました。」「北海道といえば、もう雪が降っていましたか。」",
+      "zhHant": "「N＋といえば／というと」提出一個話題，接著說出最先聯想到的事物或最具代表性的東西：「日本の夏といえば、花火大会ですね」。也常用來接住對方剛提到的詞，把話題延續下去，例如對方說週末去了北海道，就可以回答：「北海道といえば、もう雪が降っていましたか」。"
+    },
+    "notes": {
+      "en": "The second half gives an association or a typical example, not a definition; to explain what a word means, use とは or というのは. といえば is very common in conversation for changing or extending a topic (そういえば 'come to think of it' comes from it), while というと can also ask for clarification: 「というと？」 'Meaning?' Chinese 說到 and English 'speaking of' are close matches, so the main trap is using it to define a word.",
+      "zhHant": "後半句說的是聯想到的事物或代表性的例子，不是定義；要說明詞語的意思，用「とは」或「というのは」。「といえば」在對話中很常用來轉換或延伸話題（「そういえば」：說到這個，就是從這裡來的）；「というと」也可以用來請對方說明：「というと？」（你的意思是？）。中文的『說到』和它很接近，最容易犯的錯是拿它來下定義。"
+    },
+    "keys": ["といえば", "というと"],
+    "examples": [
+      {
+        "ja": "日本の夏といえば、やっぱり花火大会ですね。",
+        "furigana": "{日本|にほん}の{夏|なつ}といえば、やっぱり{花火|はなび}{大会|たいかい}ですね。",
+        "en": "When you think of summer in Japan, it has to be fireworks festivals.",
+        "zhHant": "說到日本的夏天，果然還是煙火大會吧。"
+      },
+      {
+        "ja": "「週末、北海道へ行ってきました。」「北海道といえば、もう雪が降っていましたか。」",
+        "furigana": "「{週末|しゅうまつ}、{北海道|ほっかいどう}へ{行|い}ってきました。」「{北海道|ほっかいどう}といえば、もう{雪|ゆき}が{降|ふ}っていましたか。」",
+        "en": "\"I went to Hokkaido over the weekend.\" \"Speaking of Hokkaido, was it snowing there already?\"",
+        "zhHant": "「我週末去了一趟北海道。」「說到北海道，那邊已經下雪了嗎？」"
+      },
+      {
+        "ja": "子どものころの思い出というと、祖父の家で過ごした夏休みを思い出します。",
+        "furigana": "{子|こ}どものころの{思|おも}い{出|で}というと、{祖父|そふ}の{家|いえ}で{過|す}ごした{夏休|なつやす}みを{思|おも}い{出|だ}します。",
+        "en": "When it comes to childhood memories, I think of the summer holidays I spent at my grandfather's house.",
+        "zhHant": "說到小時候的回憶，我就會想起在爺爺家度過的暑假。"
+      },
+      {
+        "ja": "台湾の食べ物というと、何が有名ですか。",
+        "furigana": "{台湾|たいわん}の{食|た}べ{物|もの}というと、{何|なに}が{有名|ゆうめい}ですか。",
+        "en": "When it comes to Taiwanese food, what's famous?",
+        "zhHant": "說到台灣的食物，什麼最有名？"
+      }
+    ],
+    "similar": ["n3-g-050", "n3-g-051", "n3-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「昨日、京都に行ってきました。」「京都（　）、お寺ですよね。どこか行きましたか。」",
+        "furigana": "「{昨日|きのう}、{京都|きょうと}に{行|い}ってきました。」「{京都|きょうと}（　）、お{寺|てら}ですよね。どこか{行|い}きましたか。」",
+        "options": ["にとって", "に{対|たい}して", "といえば", "として"],
+        "answer": 2,
+        "en": "\"I went to Kyoto yesterday.\" \"Kyoto means temples, right? Did you visit any?\"",
+        "zhHant": "「我昨天去了京都。」「說到京都，就是寺廟吧。你有去哪一間嗎？」"
+      },
+      {
+        "kind": "form",
+        "ja": "冬のスポーツ（　）、私はスキーを思い出します。",
+        "furigana": "{冬|ふゆ}のスポーツ（　）、{私|わたし}はスキーを{思|おも}い{出|だ}します。",
+        "options": ["というと", "に{比|くら}べて", "にとって", "に{対|たい}して"],
+        "answer": 0,
+        "en": "When it comes to winter sports, skiing is what comes to my mind.",
+        "zhHant": "說到冬天的運動，我就會想到滑雪。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{夏|なつ}の{果物|くだもの}",
+        "pieces": ["と", "いえば", "やっぱり", "スイカ"],
+        "suffix": "でしょう。",
+        "en": "When it comes to summer fruit, it's got to be watermelon.",
+        "zhHant": "說到夏天的水果，果然還是西瓜吧。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-053",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜って（話題）",
+    "formation": "N／普通形 + って（会話。「は」「とは」「というのは」のくだけた形）",
+    "meaning": {
+      "en": "(casual) as for; about; you know …",
+      "zhHant": "（口語）…啊；…這個嘛（提出話題）"
+    },
+    "explanation": {
+      "en": "In casual speech, って can replace は (or とは／というのは) to bring up a topic and then comment on it: 田中さんって、優しいよね ('Tanaka's really kind, isn't she?'). It is typical when you give an impression, share something you have found out, or ask about something new: 「サブスク」って何？ A plain-form clause can also be the topic: 一人暮らしって、大変だね.",
+      "zhHant": "在輕鬆的對話裡，「って」可以代替「は」（或「とは」「というのは」），先提出話題再加上評論：「田中さんって、優しいよね」（田中人真好耶）。常用在說出印象、分享剛知道的事，或詢問新事物的時候：「サブスクって何？」。也可以用普通形的句子當話題：「一人暮らしって、大変だね」。"
+    },
+    "notes": {
+      "en": "This って is strictly casual: with superiors or in writing use は, とは or というのは. Don't confuse it with the N4 って that reports speech (明日休みだって 'they say tomorrow's a day off'): topic って is followed by your own comment or question, while quoting って ends the sentence or comes before 言う. Topic って often carries a feeling of discovery or a personal impression, so 日本の夏って暑いね sounds livelier than a neutral 日本の夏は暑いです.",
+      "zhHant": "這個「って」只用於輕鬆的口語；對上司說話或寫文章時，要用「は」「とは」或「というのは」。不要和N4學過、轉述別人說法的「って」混淆（「明日休みだって」：聽說明天放假）：提出話題的「って」後面接自己的評論或問題，轉述的「って」則放在句尾或接「言う」。話題的「って」常帶有新發現或個人感受的語氣，所以「日本の夏って暑いね」比中性的「日本の夏は暑いです」更生動。"
+    },
+    "keys": ["って"],
+    "examples": [
+      {
+        "ja": "田中さんって、本当に優しい人だよね。",
+        "furigana": "{田中|たなか}さんって、{本当|ほんとう}に{優|やさ}しい{人|ひと}だよね。",
+        "en": "Tanaka's a really kind person, isn't she?",
+        "zhHant": "田中真的是個很溫柔的人耶。"
+      },
+      {
+        "ja": "「NPO」って何？よく聞くけど、意味がわからない。",
+        "furigana": "「NPO」って{何|なに}？よく{聞|き}くけど、{意味|いみ}がわからない。",
+        "en": "What's an \"NPO\"? I hear it a lot, but I don't know what it means.",
+        "zhHant": "『NPO』是什麼？常常聽到，可是不知道是什麼意思。"
+      },
+      {
+        "ja": "一人暮らしって、思っていたより大変だね。",
+        "furigana": "{一人|ひとり}{暮|ぐ}らしって、{思|おも}っていたより{大変|たいへん}だね。",
+        "en": "Living on your own is harder than I thought, isn't it?",
+        "zhHant": "一個人住，比想像中還辛苦耶。"
+      },
+      {
+        "ja": "あの新しいカフェって、もう行った？",
+        "furigana": "あの{新|あたら}しいカフェって、もう{行|い}った？",
+        "en": "Have you been to that new café yet?",
+        "zhHant": "那家新開的咖啡廳，你去過了嗎？"
+      }
+    ],
+    "similar": ["n4-g-076", "n3-g-056", "n3-g-051"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「ねえ、駅前のラーメン屋（　）、おいしい？」「うん、すごくおいしいよ。」",
+        "furigana": "「ねえ、{駅前|えきまえ}のラーメン{屋|や}（　）、おいしい？」「うん、すごくおいしいよ。」",
+        "options": ["として", "って", "とは", "に{対|たい}して"],
+        "answer": 1,
+        "en": "\"Hey, is the ramen place in front of the station any good?\" \"Yeah, it's really good.\"",
+        "zhHant": "「欸，車站前那家拉麵店好吃嗎？」「嗯，超好吃的。」"
+      },
+      {
+        "kind": "form",
+        "ja": "「テレワーク」（　）、どういう意味？",
+        "furigana": "「テレワーク」（　）、どういう{意味|いみ}？",
+        "options": ["にとって", "を", "って", "で"],
+        "answer": 2,
+        "en": "What does \"telework\" mean?",
+        "zhHant": "『遠距工作』是什麼意思？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本語|にほんご}の{敬語|けいご}",
+        "pieces": ["って", "{思|おも}って", "いたより", "{難|むずか}しい"],
+        "suffix": "ね。",
+        "en": "Japanese honorifics are harder than I thought, aren't they?",
+        "zhHant": "日文的敬語比我想像的還難耶。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-054",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜なんて",
+    "formation": "N／普通形 + なんて",
+    "meaning": {
+      "en": "such a thing as; (I can't believe) that …; the likes of",
+      "zhHant": "竟然…；…什麼的；…這種事"
+    },
+    "explanation": {
+      "en": "なんて after a noun or a plain-form clause shows how the speaker feels about it: surprise (あの田中さんが会社を辞めるなんて、信じられない), disdain (勉強なんて、つまらない) or modesty about oneself. With a clause, the rest of the sentence often gives the reaction: 信じられない, 驚いた, 思わなかった, ひどい. It belongs to spoken, emotional language; neutral writing uses など instead.",
+      "zhHant": "「なんて」接在名詞或普通形句子後面，表示說話者對這件事的感受：驚訝（「あの田中さんが会社を辞めるなんて、信じられない」）、輕視（「勉強なんて、つまらない」），或對自己的謙虛。接句子時，後面常接表示反應的說法：「信じられない」「驚いた」「思わなかった」「ひどい」。屬於帶感情的口語；中性的書面語則用「など」。"
+    },
+    "notes": {
+      "en": "Because it is emotional, なんて about something of the listener's (あなたの意見なんて) sounds rude, so keep it for surprises, complaints and modesty. Compared with なんか, which mostly follows nouns and belittles or softens, なんて more often wraps a whole clause in surprise ('to think that …'). Chinese speakers can link clause + なんて to 竟然…, English speakers to 'I can't believe that …'; don't mix it up with the exclamation なんて + adjective (なんてきれいな花だろう 'what a beautiful flower').",
+      "zhHant": "因為帶有感情，用「なんて」說對方的東西（「あなたの意見なんて」）會很失禮，所以多用在驚訝、抱怨和自謙的時候。和「なんか」相比，「なんか」多半接名詞，表示輕視或緩和語氣；「なんて」則常接整個句子，表示驚訝。可以把『句子＋なんて』想成中文的『竟然…』；另外，不要和表示『多麼…啊』的感嘆用法混淆（「なんてきれいな花だろう」）。"
+    },
+    "keys": ["なんて"],
+    "examples": [
+      {
+        "ja": "あの真面目な田中さんが、会社を辞めるなんて信じられません。",
+        "furigana": "あの{真面目|まじめ}な{田中|たなか}さんが、{会社|かいしゃ}を{辞|や}めるなんて{信|しん}じられません。",
+        "en": "I can't believe that serious, hard-working Mr. Tanaka is quitting the company.",
+        "zhHant": "那麼認真的田中先生竟然要辭職，真不敢相信。"
+      },
+      {
+        "ja": "一日に三時間も残業するなんて、体に悪いですよ。",
+        "furigana": "{一日|いちにち}に{三時間|さんじかん}も{残業|ざんぎょう}するなんて、{体|からだ}に{悪|わる}いですよ。",
+        "en": "Doing three hours of overtime a day is bad for your health, you know.",
+        "zhHant": "一天竟然加班三個小時，對身體不好啦。"
+      },
+      {
+        "ja": "まさか自分が試験に合格するなんて、思いませんでした。",
+        "furigana": "まさか{自分|じぶん}が{試験|しけん}に{合格|ごうかく}するなんて、{思|おも}いませんでした。",
+        "en": "I never imagined that I would actually pass the exam.",
+        "zhHant": "我完全沒想到自己竟然會考上。"
+      },
+      {
+        "ja": "お化けなんて、本当にいると思う？",
+        "furigana": "お{化|ば}けなんて、{本当|ほんとう}にいると{思|おも}う？",
+        "en": "Do you really think there's such a thing as ghosts?",
+        "zhHant": "你真的覺得有鬼這種東西嗎？"
+      }
+    ],
+    "similar": ["n3-g-055", "n3-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あんなに練習したのに、一回戦で負ける（　）、悔しいです。",
+        "furigana": "あんなに{練習|れんしゅう}したのに、{一回戦|いっかいせん}で{負|ま}ける（　）、{悔|くや}しいです。",
+        "options": ["によって", "なんて", "にとって", "に{対|たい}して"],
+        "answer": 1,
+        "en": "After all that practice, losing in the first round is so frustrating.",
+        "zhHant": "練習了那麼久，竟然在第一輪就輸了，好不甘心。"
+      },
+      {
+        "kind": "form",
+        "ja": "「日本語、上手ですね。」「いえ、私の日本語（　）、まだまだです。」",
+        "furigana": "「{日本語|にほんご}、{上手|じょうず}ですね。」「いえ、{私|わたし}の{日本語|にほんご}（　）、まだまだです。」",
+        "options": ["にとって", "として", "なんて", "に{加|くわ}えて"],
+        "answer": 2,
+        "en": "\"Your Japanese is good.\" \"Oh no, my Japanese still has a long way to go.\"",
+        "zhHant": "「你的日文很好呢。」「哪裡，我的日文還差得遠呢。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "こんなに{簡単|かんたん}な",
+        "pieces": ["{問題|もんだい}を", "{間違|まちが}える", "なんて", "{信|しん}じられ"],
+        "suffix": "ません。",
+        "en": "I can't believe I got such an easy question wrong.",
+        "zhHant": "竟然答錯這麼簡單的題目，真不敢相信。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-055",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜など／〜なんか",
+    "formation": "N（＋助詞）+ など／なんか（「が」「を」は省略することが多い）",
+    "meaning": {
+      "en": "things like; the likes of (modest, dismissive or softening)",
+      "zhHant": "…之類的；…什麼的（謙虛、輕視或緩和語氣）"
+    },
+    "explanation": {
+      "en": "Besides listing examples (N5 や〜など), など and なんか can single out one thing to be modest about yourself (私など、まだまだです), to belittle something (ゲームなんか、つまらない) or to make a suggestion sound softer (お茶なんかどうですか). With a negative ending they give a strong denial: 嘘なんかついていません. なんか is the spoken form of など; が and を usually drop out, while other particles stay in front (私になんかできない).",
+      "zhHant": "除了N5學過的列舉用法（「や〜など」）之外，「など」和「なんか」還可以特別提出一樣東西，用來謙稱自己（「私など、まだまだです」）、輕視某事（「ゲームなんか、つまらない」），或讓提議聽起來比較委婉（「お茶なんかどうですか」）。句尾是否定時，表示強烈否認：「嘘なんかついていません」。「なんか」是「など」的口語形；「が」「を」通常省略，其他助詞則留在前面（「私になんかできない」）。"
+    },
+    "notes": {
+      "en": "など is neutral and works in polite speech and writing (私などにはできません), while なんか is casual; using either about the listener's things sounds rude. Compare なんて, which more often follows a whole clause and shows surprise. In casual talk なんか on its own also means 'somehow, kind of' (なんか疲れた), a different use, so check whether it follows a noun.",
+      "zhHant": "「など」語氣中性，禮貌的口語和書面都能用（「私などにはできません」），「なんか」則是輕鬆的口語；用它們來說對方的東西都會很失禮。和「なんて」比較：「なんて」多半接整個句子，表示驚訝。在輕鬆的對話裡，單獨的「なんか」還有『總覺得、有點』的意思（「なんか疲れた」），那是不同的用法，要看它是不是接在名詞後面。"
+    },
+    "keys": ["など", "なんか"],
+    "examples": [
+      {
+        "ja": "私などはまだ新人ですから、そんな大きな仕事はできません。",
+        "furigana": "{私|わたし}などはまだ{新人|しんじん}ですから、そんな{大|おお}きな{仕事|しごと}はできません。",
+        "en": "Someone like me is still new here, so I couldn't handle such a big job.",
+        "zhHant": "像我這樣的還是新人，沒辦法做那麼重要的工作。"
+      },
+      {
+        "ja": "忙しくて、料理なんかする時間がないよ。",
+        "furigana": "{忙|いそが}しくて、{料理|りょうり}なんかする{時間|じかん}がないよ。",
+        "en": "I'm so busy I've got no time for cooking or anything like that.",
+        "zhHant": "忙死了，哪有時間做什麼菜啊。"
+      },
+      {
+        "ja": "疲れているなら、温かいお茶なんかどうですか。",
+        "furigana": "{疲|つか}れているなら、{温|あたた}かいお{茶|ちゃ}なんかどうですか。",
+        "en": "If you're tired, how about some hot tea or something?",
+        "zhHant": "如果累了，要不要喝點熱茶什麼的？"
+      },
+      {
+        "ja": "嘘なんかついていません。本当です。",
+        "furigana": "{嘘|うそ}なんかついていません。{本当|ほんとう}です。",
+        "en": "I'm not lying at all. It's the truth.",
+        "zhHant": "我才沒有說謊，是真的。"
+      }
+    ],
+    "similar": ["n5-g-012", "n3-g-054", "n4-g-092", "n4-g-071"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私（　）に、こんな大切な仕事ができるでしょうか。",
+        "furigana": "{私|わたし}（　）に、こんな{大切|たいせつ}な{仕事|しごと}ができるでしょうか。",
+        "options": ["こそ", "なんか", "さえ", "まで"],
+        "answer": 1,
+        "en": "Could someone like me really do such an important job?",
+        "zhHant": "像我這樣的人，真的能做這麼重要的工作嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "あんな人の言うこと（　）、気にしなくていいよ。",
+        "furigana": "あんな{人|ひと}の{言|い}うこと（　）、{気|き}にしなくていいよ。",
+        "options": ["にとって", "に{対|たい}して", "として", "なんか"],
+        "answer": 3,
+        "en": "Don't worry about what someone like that says.",
+        "zhHant": "那種人說的話，不用放在心上啦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "そんなに{難|むずか}しい{仕事|しごと}は、",
+        "pieces": ["{新人|しんじん}の", "{私|わたし}", "など", "には"],
+        "suffix": "できません。",
+        "en": "A newcomer like me can't do such a difficult job.",
+        "zhHant": "那麼難的工作，像我這樣的新人做不來。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-056",
+    "level": "N3",
+    "lesson": 8,
+    "pattern": "〜っていう",
+    "formation": "N（名前）+ っていう + N；普通形 + っていう + N（話・連絡・うわさ・メールなど）",
+    "meaning": {
+      "en": "called; named; (a …) saying that (casual という)",
+      "zhHant": "叫做…的；說…的（口語的「という」）"
+    },
+    "explanation": {
+      "en": "っていう is the casual form of という. After a name it means 'called' (「ひまわり」っていうカフェ), and after a plain-form clause it gives the content of a message, story, rumour or feeling: 明日の会議は中止だっていうメール ('an email saying tomorrow's meeting is cancelled'). In the same way, っていうのは is the casual form of というのは.",
+      "zhHant": "「っていう」是「という」的口語形。接在名字後面表示『叫做…的』（「ひまわりっていうカフェ」）；接在普通形句子後面，說明消息、話、傳聞或感受的內容：「明日の会議は中止だっていうメール」（說明天會議取消的郵件）。同樣地，「っていうのは」是「というのは」的口語形。"
+    },
+    "notes": {
+      "en": "Use it with friends, family and close colleagues; in polite speech and writing go back to という. In fast speech it often shrinks to って before a noun (田中って人 'a guy called Tanaka') or sounds like ってゆう, but it is still written っていう. Keep it apart from topic って (田中さんって優しいね), which is followed by a comment, and quoting って (休みだって), which reports what someone said.",
+      "zhHant": "對朋友、家人和熟的同事使用；禮貌的口語和書面要改回「という」。說話快的時候，在名詞前常縮成「って」（「田中って人」：一個叫田中的人），或聽起來像「ってゆう」，但寫的時候仍寫作「っていう」。要和提出話題的「って」（「田中さんって優しいね」，後面接評論）以及轉述的「って」（「休みだって」，轉述別人的話）分清楚。"
+    },
+    "keys": ["っていう"],
+    "examples": [
+      {
+        "ja": "駅の近くに「ひまわり」っていうカフェがあるんだけど、知ってる？",
+        "furigana": "{駅|えき}の{近|ちか}くに「ひまわり」っていうカフェがあるんだけど、{知|し}ってる？",
+        "en": "There's a café called \"Himawari\" near the station. Do you know it?",
+        "zhHant": "車站附近有一家叫『向日葵』的咖啡廳，你知道嗎？"
+      },
+      {
+        "ja": "部長から、明日の会議は中止だっていうメールが来たよ。",
+        "furigana": "{部長|ぶちょう}から、{明日|あした}の{会議|かいぎ}は{中止|ちゅうし}だっていうメールが{来|き}たよ。",
+        "en": "I got an email from the manager saying tomorrow's meeting is cancelled.",
+        "zhHant": "經理寄了一封郵件來，說明天的會議取消了。"
+      },
+      {
+        "ja": "駅前に大きなスーパーができるっていう話、本当？",
+        "furigana": "{駅前|えきまえ}に{大|おお}きなスーパーができるっていう{話|はなし}、{本当|ほんとう}？",
+        "en": "Is it true that a big supermarket is opening in front of the station?",
+        "zhHant": "聽說車站前要開一家大型超市，是真的嗎？"
+      },
+      {
+        "ja": "一人で全部やらなきゃいけないっていうのが、一番大変だった。",
+        "furigana": "{一人|ひとり}で{全部|ぜんぶ}やらなきゃいけないっていうのが、{一番|いちばん}{大変|たいへん}だった。",
+        "en": "Having to do everything by myself was the hardest part.",
+        "zhHant": "什麼都得一個人做，這一點最辛苦。"
+      }
+    ],
+    "similar": ["n4-g-074", "n4-g-076", "n3-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "昨日、山田さん（　）人から電話があったよ。知り合い？",
+        "furigana": "{昨日|きのう}、{山田|やまだ}さん（　）{人|ひと}から{電話|でんわ}があったよ。{知|し}り{合|あ}い？",
+        "options": ["っていう", "にとって", "として", "に{対|たい}して"],
+        "answer": 0,
+        "en": "Someone called Yamada phoned you yesterday. Do you know them?",
+        "zhHant": "昨天有個叫山田的人打電話來喔，你認識嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "来週から授業がオンラインになる（　）お知らせ、見た？",
+        "furigana": "{来週|らいしゅう}から{授業|じゅぎょう}がオンラインになる（　）お{知|し}らせ、{見|み}た？",
+        "options": ["に{比|くら}べて", "について", "っていう", "にとって"],
+        "answer": 2,
+        "en": "Did you see the notice saying classes will be online from next week?",
+        "zhHant": "你看到通知了嗎？說下星期開始改成線上上課。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大家|おおや}さんから、{来月|らいげつ}から{家賃|やちん}が",
+        "pieces": ["{上|あ}がる", "っていう", "{手紙|てがみ}", "が"],
+        "suffix": "{届|とど}いたよ。",
+        "en": "I got a letter from my landlord saying the rent's going up next month.",
+        "zhHant": "房東寄來一封信，說下個月起要漲房租。"
+      }
+    ]
+  }
+]

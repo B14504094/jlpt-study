@@ -1,0 +1,611 @@
+{
+  "topic": "confusables",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "lately-words",
+      "title": {
+        "en": "{最近|さいきん}, この{頃|ごろ} and {近頃|ちかごろ}",
+        "zhHant": "「{最近|さいきん}」「この{頃|ごろ}」「{近頃|ちかごろ}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "All three mean recently or these days, but {最近|さいきん} has the widest use. It can describe a situation that has continued lately, and also a single event in the recent past: {最近|さいきん}、{引|ひ}っ{越|こ}しました. この{頃|ごろ} and {近頃|ちかごろ} only describe a situation that has gone on for a while, so they cannot introduce one event.",
+            "zhHant": "三個詞都是『最近、近來』的意思，但「{最近|さいきん}」用途最廣。它可以描寫最近一直持續的狀況，也可以說最近發生的某一件事：「{最近|さいきん}、{引|ひ}っ{越|こ}しました」。「この{頃|ごろ}」和「{近頃|ちかごろ}」只能描寫持續了一段時間的狀況，不能用來說單一的事件。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "One recent event", "zhHant": "最近發生的一件事" },
+            { "en": "A situation these days", "zhHant": "近來持續的狀況" },
+            { "en": "Feel", "zhHant": "語感" }
+          ],
+          "rows": [
+            [
+              "{最近|さいきん}",
+              "{最近|さいきん}、{姉|あね}が{結婚|けっこん}しました。",
+              "{最近|さいきん}、よく{眠|ねむ}れません。",
+              { "en": "the most common; any style", "zhHant": "最常用；各種場合都適用" }
+            ],
+            [
+              "この{頃|ごろ}",
+              { "en": "not used", "zhHant": "不能用" },
+              "この{頃|ごろ}、よく{眠|ねむ}れません。",
+              { "en": "everyday conversation", "zhHant": "日常對話" }
+            ],
+            [
+              "{近頃|ちかごろ}",
+              { "en": "not used", "zhHant": "不能用" },
+              "{近頃|ちかごろ}、{物|もの}の{値段|ねだん}が{上|あ}がっています。",
+              {
+                "en": "a little old-fashioned; often in complaints about the times",
+                "zhHant": "稍微老派；常用在感嘆世風的話裡"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{最近|さいきん}、{駅前|えきまえ}に{新|あたら}しいカフェができました。",
+              "en": "A new café has recently opened in front of the station.",
+              "zhHant": "最近車站前開了一家新的咖啡廳。",
+              "note": {
+                "en": "One event, so only {最近|さいきん} works.",
+                "zhHant": "這是單一事件，所以只能用「{最近|さいきん}」。"
+              }
+            },
+            {
+              "ja": "この{頃|ごろ}、{朝|あさ}{起|お}きるのがつらいです。",
+              "en": "These days I find it hard to get up in the morning.",
+              "zhHant": "最近早上起床都很痛苦。"
+            },
+            {
+              "ja": "{近頃|ちかごろ}は、{手紙|てがみ}を{書|か}く{人|ひと}が{少|すく}なくなりました。",
+              "en": "Nowadays fewer people write letters.",
+              "zhHant": "近來寫信的人變少了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-01",
+          "ja": "（　）、{駅前|えきまえ}に{新|あたら}しい{本屋|ほんや}ができました。",
+          "options": ["この{頃|ごろ}", "{最近|さいきん}", "{近頃|ちかごろ}"],
+          "answer": 1,
+          "translation": {
+            "en": "A new bookshop has recently opened in front of the station.",
+            "zhHant": "最近車站前開了一家新的書店。"
+          },
+          "explain": {
+            "en": "A bookshop opening is a single event, and only {最近|さいきん} can introduce one event in the recent past. この{頃|ごろ} and {近頃|ちかごろ} describe a situation that has continued for some time.",
+            "zhHant": "書店開幕是單一事件，而能用來說最近發生的某一件事的只有「{最近|さいきん}」。「この{頃|ごろ}」和「{近頃|ちかごろ}」描寫的是持續了一段時間的狀況。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "certainty-adverbs",
+      "title": { "en": "{必|かなら}ず, きっと and ぜひ", "zhHant": "「{必|かなら}ず」「きっと」「ぜひ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "All three are often translated as definitely, but each expresses something different. {必|かなら}ず is about a fact, a rule or a habit with no exceptions, or a firm promise. きっと is the speaker's confident guess or hope. ぜひ is the speaker's strong wish, or a warm invitation, so it goes with 〜たい and 〜てください.",
+            "zhHant": "三個詞常常都翻成『一定』，但表達的東西各不相同。「{必|かなら}ず」是沒有例外的事實、規定或習慣，或是堅定的承諾。「きっと」是說話者有把握的推測或期望。「ぜひ」是說話者強烈的願望或熱情的邀請，所以和「〜たい」「〜てください」一起用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "What it expresses", "zhHant": "表達的意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "{必|かなら}ず",
+              { "en": "always, without fail: a fact, rule, habit or promise", "zhHant": "必定、一定：事實、規定、習慣或承諾" },
+              "{毎朝|まいあさ}{必|かなら}ずコーヒーを{飲|の}みます。"
+            ],
+            [
+              "きっと",
+              { "en": "surely: a confident guess or hope, often with でしょう or と{思|おも}う", "zhHant": "想必、一定：有把握的推測或期望，常接「でしょう」「と{思|おも}う」" },
+              "{明日|あした}はきっと{晴|は}れるでしょう。"
+            ],
+            [
+              "ぜひ",
+              { "en": "by all means: a strong wish or a warm invitation", "zhHant": "務必、一定要：強烈的願望或熱情的邀請" },
+              "ぜひ{一度|いちど}{遊|あそ}びに{来|き}てください。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ぜひ never goes with a guess or a negative, so ぜひ{雨|あめ}が{降|ふ}るでしょう is wrong. {必|かなら}ず can also be used in requests, but it sounds like a rule: {必|かなら}ず{名前|なまえ}を{書|か}いてください. ぜひ{来|き}てください sounds like a friendly invitation instead.",
+            "zhHant": "「ぜひ」不能和推測或否定一起用，所以「ぜひ{雨|あめ}が{降|ふ}るでしょう」是錯的。「{必|かなら}ず」也可以用在請求，但聽起來像規定：「{必|かなら}ず{名前|なまえ}を{書|か}いてください」。「ぜひ{来|き}てください」則是親切的邀請。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "この{薬|くすり}は、{食事|しょくじ}の{後|あと}に{必|かなら}ず{飲|の}んでください。",
+              "en": "Be sure to take this medicine after meals.",
+              "zhHant": "這個藥請務必在飯後服用。"
+            },
+            {
+              "ja": "{約束|やくそく}します。{来週|らいしゅう}までに{必|かなら}ず{返|かえ}します。",
+              "en": "I promise. I'll definitely pay you back by next week.",
+              "zhHant": "我保證，下星期之前一定還你。"
+            },
+            {
+              "ja": "{彼|かれ}はまじめだから、きっと{合格|ごうかく}すると{思|おも}います。",
+              "en": "He's a hard worker, so I'm sure he'll pass.",
+              "zhHant": "他很認真，我想他一定會考上。"
+            },
+            {
+              "ja": "{北海道|ほっかいどう}に{行|い}ったら、ぜひこの{店|みせ}のラーメンを{食|た}べてみてください。",
+              "en": "If you go to Hokkaido, you really must try the ramen at this shop.",
+              "zhHant": "如果去北海道，請務必吃吃看這家店的拉麵。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-02",
+          "ja": "{私|わたし}は{寝|ね}る{前|まえ}に（　）{歯|は}を{磨|みが}きます。",
+          "options": ["きっと", "{必|かなら}ず", "ぜひ", "わざと"],
+          "answer": 1,
+          "translation": { "en": "I always brush my teeth before I go to bed.", "zhHant": "我睡前一定會刷牙。" },
+          "explain": {
+            "en": "A habit with no exceptions takes {必|かなら}ず. きっと is a guess, which makes no sense about your own habit. ぜひ is a wish or invitation, and わざと (on purpose) does not fit brushing your teeth.",
+            "zhHant": "沒有例外的習慣要用「{必|かなら}ず」。「きっと」是推測，不能用來說自己的習慣。「ぜひ」是願望或邀請，「わざと」（故意）也不適合用在刷牙上。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-03",
+          "ask": { "en": "Which sentence is natural?", "zhHant": "哪一個句子是自然的？" },
+          "options": [
+            "{明日|あした}はぜひ{雨|あめ}が{降|ふ}るでしょう。",
+            "{彼|かれ}はぜひ{来|こ}ないと{思|おも}います。",
+            "ぜひ{一度|いちど}、{私|わたし}の{国|くに}にも{来|き}てください。",
+            "{弟|おとうと}はぜひ{毎朝|まいあさ}{走|はし}っています。"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "ぜひ goes with a wish or an invitation, such as 〜てください. It cannot go with a guess (でしょう, と{思|おも}う), a negative, or a plain description of what someone does every day.",
+            "zhHant": "「ぜひ」要和願望或邀請一起用，例如「〜てください」。不能和推測（「でしょう」「と{思|おも}う」）、否定，或單純描述某人每天做的事一起用。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-04",
+          "ja": "{田中|たなか}さんは{料理|りょうり}が{上手|じょうず}だから、このケーキも（　）おいしいでしょう。",
+          "options": ["ぜひ", "わざわざ", "せっかく", "きっと"],
+          "answer": 3,
+          "translation": {
+            "en": "Tanaka-san is a good cook, so I'm sure this cake will be delicious too.",
+            "zhHant": "田中小姐很會做菜，所以這個蛋糕想必也很好吃。"
+          },
+          "explain": {
+            "en": "A confident guess ending in でしょう takes きっと. ぜひ cannot go with でしょう, and わざわざ and せっかく are about effort, not about guessing how something will taste.",
+            "zhHant": "以「でしょう」結尾的有把握的推測要用「きっと」。「ぜひ」不能和「でしょう」一起用，「わざわざ」和「せっかく」是關於花費的心力，不是用來推測味道的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "on-purpose-words",
+      "title": { "en": "わざわざ, わざと and せっかく", "zhHant": "「わざわざ」「わざと」「せっかく」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "わざわざ and わざと both describe doing something deliberately, but the feeling is very different. わざわざ is taking trouble you did not have to take, often for someone else, which is why it appears in thanks. わざと is doing something on purpose that you should not do, such as tricking or annoying someone. せっかく is about the value of an effort or a rare chance: since you went to the trouble, since we have this chance.",
+            "zhHant": "「わざわざ」和「わざと」都表示刻意去做某件事，但感覺差很多。「わざわざ」是花了本來不必花的工夫，常常是為了別人，所以常用在道謝。「わざと」是故意做不該做的事，例如捉弄人或惹人生氣。「せっかく」則是強調付出的心力或難得的機會很寶貴：既然都花了工夫、既然機會難得。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "わざわざ",
+              { "en": "taking the trouble to do something you did not have to", "zhHant": "特地、專程（做本來不必做的事）" },
+              "{雨|あめ}の{中|なか}、わざわざ{来|き}てくださって、ありがとうございます。"
+            ],
+            [
+              "わざと",
+              { "en": "on purpose, deliberately (usually something bad)", "zhHant": "故意（通常是不好的事）" },
+              "{弟|おとうと}はわざと{私|わたし}のケーキを{食|た}べました。"
+            ],
+            [
+              "せっかく〜のに",
+              { "en": "the effort or chance was wasted, to the speaker's regret", "zhHant": "難得……卻（白費了，覺得可惜）" },
+              "せっかく{作|つく}ったのに、{誰|だれ}も{食|た}べてくれませんでした。"
+            ],
+            [
+              "せっかく〜から",
+              { "en": "this is a rare chance, so let's make use of it", "zhHant": "既然難得……（就好好利用）" },
+              "せっかく{京都|きょうと}に{来|き}たから、お{寺|てら}を{見|み}に{行|い}きましょう。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A quick test: if someone could thank you for it, it is わざわざ; if someone should apologise for it, it is わざと. Not on purpose is わざとじゃない. わざわざ can also sound critical when the trouble was unnecessary: わざわざ{言|い}わなくてもいいのに (you didn't need to go and say that).",
+            "zhHant": "簡單的判斷方法：如果別人會為這件事道謝，就是「わざわざ」；如果應該為這件事道歉，就是「わざと」。不是故意的說「わざとじゃない」。如果那份工夫根本沒必要，「わざわざ」也可能帶有批評的語氣：「わざわざ{言|い}わなくてもいいのに」（何必特地說出來）。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-05",
+          "ja": "{遠|とお}いところを（　）{来|き}てくださって、ありがとうございます。",
+          "options": ["わざと", "わざわざ", "きっと", "ぜひ"],
+          "answer": 1,
+          "translation": {
+            "en": "Thank you for taking the trouble to come all this way.",
+            "zhHant": "謝謝您大老遠特地過來。"
+          },
+          "explain": {
+            "en": "Thanking someone for trouble they took for you calls for わざわざ. わざと means on purpose in a bad sense, which would be an insult here. きっと is a guess, and ぜひ is a wish or invitation, not something you thank people for.",
+            "zhHant": "感謝別人為自己花了工夫，要用「わざわざ」。「わざと」是帶負面意思的故意，用在這裡會變成冒犯。「きっと」是推測，「ぜひ」是願望或邀請，都不是道謝的對象。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-06",
+          "ja": "{転|ころ}んだのは（　）じゃないよ。{本当|ほんとう}に{痛|いた}かったんだ。",
+          "options": ["わざと", "わざわざ", "せっかく", "きっと"],
+          "answer": 0,
+          "translation": {
+            "en": "I didn't fall over on purpose. It really hurt.",
+            "zhHant": "我不是故意跌倒的。真的很痛。"
+          },
+          "explain": {
+            "en": "Not on purpose is わざとじゃない. わざわざ, せっかく and きっと cannot be followed by じゃない like this.",
+            "zhHant": "不是故意的說「わざとじゃない」。「わざわざ」「せっかく」「きっと」都不能這樣接「じゃない」。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-07",
+          "ja": "（　）{作|つく}ったのに、{誰|だれ}も{食|た}べてくれませんでした。",
+          "options": ["わざと", "きっと", "せっかく", "ぜひ"],
+          "answer": 2,
+          "translation": {
+            "en": "I went to the trouble of making it, and nobody ate any.",
+            "zhHant": "難得做了，卻沒有人吃。"
+          },
+          "explain": {
+            "en": "せっかく〜のに expresses regret that an effort was wasted. わざと would mean the cooking was a mean trick, きっと is a guess, and ぜひ is a wish or invitation; none of them fits のに here.",
+            "zhHant": "「せっかく〜のに」表示付出的心力白費了，覺得可惜。「わざと」會變成做菜是在捉弄人，「きっと」是推測，「ぜひ」是願望或邀請，都不適合接「のに」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "finally-words",
+      "title": {
+        "en": "やっと, ついに, とうとう and {結局|けっきょく}",
+        "zhHant": "「やっと」「ついに」「とうとう」「{結局|けっきょく}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "All four can be translated as finally or in the end, and they often overlap. The table shows the feeling each one usually adds. The most important differences are these: やっと is only for something you wanted, and only {結局|けっきょく} can open a sentence that sums things up.",
+            "zhHant": "四個詞都可以翻成『終於』或『最後』，用法也常常重疊。下表列出每個詞通常帶有的感覺。最重要的差別是：「やっと」只能用在自己期望的事，而只有「{結局|けっきょく}」可以放在句首做總結。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "The feeling it adds", "zhHant": "帶有的感覺" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "やっと",
+              {
+                "en": "relief: something you hoped and waited or worked for has happened",
+                "zhHant": "鬆一口氣：期待已久、努力已久的事終於實現"
+              },
+              "3{時間|じかん}{並|なら}んで、やっと{店|みせ}に{入|はい}れました。"
+            ],
+            [
+              "ついに",
+              {
+                "en": "at last: a big moment after a long time, good or bad; a little dramatic",
+                "zhHant": "終於：經過很長時間迎來的重大時刻，好壞皆可；語氣稍微戲劇化"
+              },
+              "{十年|じゅうねん}かかった{橋|はし}が、ついに{完成|かんせい}しました。"
+            ],
+            [
+              "とうとう",
+              {
+                "en": "in the end, after a long time: often a sad or feared result",
+                "zhHant": "到頭來、終究：經過很長時間，常是令人難過或擔心的結果"
+              },
+              "{古|ふる}いパソコンが、とうとう{壊|こわ}れてしまいました。"
+            ],
+            [
+              "{結局|けっきょく}",
+              {
+                "en": "after all the discussion or changes, the final result, often not what was planned",
+                "zhHant": "到最後、結果：經過一番討論或變化後的最終結果，常和原本的打算不同"
+              },
+              "{色々|いろいろ}{迷|まよ}いましたが、{結局|けっきょく}いつもの{店|みせ}にしました。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Because やっと carries relief, it cannot describe a bad result you did not want, and it cannot go with a negative: say {結局|けっきょく}{来|こ}なかった or とうとう{来|こ}なかった, never やっと{来|こ}なかった. {結局|けっきょく} can also start a question that asks for the bottom line: {結局|けっきょく}、どうするんですか?",
+            "zhHant": "因為「やっと」帶有鬆一口氣的感覺，所以不能用來描寫自己不想要的壞結果，也不能和否定一起用：可以說「{結局|けっきょく}{来|こ}なかった」或「とうとう{来|こ}なかった」，但不能說「やっと{来|こ}なかった」。「{結局|けっきょく}」也可以放在問句開頭，追問最後的結論：「{結局|けっきょく}、どうするんですか？」"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-08",
+          "ask": { "en": "Which word does NOT fit the blank?", "zhHant": "哪一個詞不能填入空格？" },
+          "ja": "{一時間|いちじかん}{待|ま}ちましたが、{彼|かれ}は（　）{来|き}ませんでした。",
+          "options": ["とうとう", "{結局|けっきょく}", "やっと", "ついに"],
+          "answer": 2,
+          "translation": {
+            "en": "I waited an hour, but in the end he never came.",
+            "zhHant": "我等了一個小時，他最後還是沒來。"
+          },
+          "explain": {
+            "en": "やっと expresses relief that something you wanted has happened, so it cannot go with a negative result. とうとう, {結局|けっきょく} and ついに can all say that, in the end, he did not come.",
+            "zhHant": "「やっと」表示期望的事實現而鬆了一口氣，所以不能和否定的結果一起用。「とうとう」「{結局|けっきょく}」「ついに」都可以表示他最後還是沒來。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-09",
+          "ja": "（　）、{何|なに}が{言|い}いたいんですか。",
+          "options": ["やっと", "ついに", "とうとう", "{結局|けっきょく}"],
+          "answer": 3,
+          "translation": { "en": "So, in the end, what are you trying to say?", "zhHant": "所以你到底想說什麼？" },
+          "explain": {
+            "en": "Only {結局|けっきょく} can open a question that asks for the bottom line after a long explanation. やっと, ついに and とうとう describe something finally happening, so they cannot start a question like this.",
+            "zhHant": "只有「{結局|けっきょく}」可以放在問句開頭，在一長串說明之後追問結論。「やっと」「ついに」「とうとう」描寫的是事情終於發生，不能這樣放在問句開頭。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "temperature-and-life",
+      "title": { "en": "Temperature words and life words", "zhHant": "溫度的說法和生活的說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Chinese speakers can read these nouns at a glance, but each has a narrower job than you might expect. {温度|おんど} is the general word for the temperature of anything. The others name one particular kind: {気温|きおん} is the air outside, {体温|たいおん} the body, {水温|すいおん} water and {室温|しつおん} a room. A weather forecast always uses {気温|きおん}.",
+            "zhHant": "這些名詞華語使用者一看就懂，但每個詞的用法都比想像中窄。「{温度|おんど}」是泛指任何東西溫度的一般用語。其他詞則各指一種：「{気温|きおん}」是戶外的氣溫，「{体温|たいおん}」是體溫，「{水温|すいおん}」是水溫，「{室温|しつおん}」是室內溫度。天氣預報一定用「{気温|きおん}」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Temperature of", "zhHant": "指的是" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["{温度|おんど}", { "en": "anything (the general word)", "zhHant": "任何東西（一般用語）" }, "エアコンの{温度|おんど}を{下|さ}げてください。"],
+            ["{気温|きおん}", { "en": "the air outside (weather)", "zhHant": "戶外的空氣（天氣）" }, "{今日|きょう}の{最高|さいこう}{気温|きおん}は35{度|ど}です。"],
+            ["{体温|たいおん}", { "en": "the body", "zhHant": "身體" }, "{毎朝|まいあさ}、{体温|たいおん}を{測|はか}っています。"],
+            ["{水温|すいおん}", { "en": "water (the sea, a pool, a river)", "zhHant": "水（海、游泳池、河川）" }, "{海|うみ}の{水温|すいおん}が{年々|ねんねん}{上|あ}がっています。"],
+            ["{室温|しつおん}", { "en": "a room", "zhHant": "室內" }, "{夏|なつ}の{室温|しつおん}は28{度|ど}ぐらいがいいそうです。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Life words work the same way. {人生|じんせい} is your whole life, from birth to death. {生活|せいかつ} is daily living: your routine, money and the way you live. {暮|く}らし is also daily life, but it is a softer, native Japanese word. Each one forms its own compounds, so learn them as set phrases.",
+            "zhHant": "表示『生活』的詞也是一樣。「{人生|じんせい}」是一個人從出生到死亡的整個人生。「{生活|せいかつ}」是日常的生活，包括作息、金錢和過日子的方式。「{暮|く}らし」也是日常生活，但它是日語固有的詞，語感比較柔和。每個詞都有自己固定的複合詞，最好當成固定說法來記。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{人生|じんせい}",
+              "meaning": { "en": "one's whole life, a lifetime", "zhHant": "人生、一輩子" },
+              "note": {
+                "en": "{人生|じんせい}は{一度|いちど}しかない. {人生|じんせい}で{一番|いちばん}うれしかったこと.",
+                "zhHant": "「{人生|じんせい}は{一度|いちど}しかない」「{人生|じんせい}で{一番|いちばん}うれしかったこと」。"
+              }
+            },
+            {
+              "ja": "{生活|せいかつ}",
+              "meaning": { "en": "daily life, living (routine and money)", "zhHant": "生活、日常起居（作息和開銷）" },
+              "note": {
+                "en": "{学生|がくせい}{生活|せいかつ}, {食生活|しょくせいかつ} (eating habits), {生活費|せいかつひ} (living costs).",
+                "zhHant": "「{学生|がくせい}{生活|せいかつ}」「{食生活|しょくせいかつ}」（飲食習慣）「{生活費|せいかつひ}」（生活費）。"
+              }
+            },
+            {
+              "ja": "{暮|く}らし",
+              "meaning": { "en": "daily life, the way you live (softer)", "zhHant": "日子、過活的方式（語感柔和）" },
+              "note": {
+                "en": "{一人暮|ひとりぐ}らし (living alone), {田舎暮|いなかぐ}らし (country life). The verb is {暮|く}らす.",
+                "zhHant": "「{一人暮|ひとりぐ}らし」（一個人住）「{田舎暮|いなかぐ}らし」（鄉村生活）。動詞是「{暮|く}らす」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{日本|にほん}に{来|き}て、{人生|じんせい}が{大|おお}きく{変|か}わりました。",
+              "en": "Coming to Japan changed my life completely.",
+              "zhHant": "來到日本之後，我的人生有了很大的改變。"
+            },
+            {
+              "ja": "{東京|とうきょう}は{家賃|やちん}が{高|たか}いので、{生活|せいかつ}が{大変|たいへん}です。",
+              "en": "Rent is expensive in Tokyo, so making a living is hard.",
+              "zhHant": "東京房租很貴，所以生活很辛苦。"
+            },
+            {
+              "ja": "{大学|だいがく}に{入|はい}ってから、{一人暮|ひとりぐ}らしをしています。",
+              "en": "I've been living on my own since I started university.",
+              "zhHant": "上大學之後，我就一個人住。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-10",
+          "ja": "{熱|ねつ}があるかどうか、（　）を{測|はか}ってみましょう。",
+          "options": ["{気温|きおん}", "{水温|すいおん}", "{体温|たいおん}", "{室温|しつおん}"],
+          "answer": 2,
+          "translation": {
+            "en": "Let's take your temperature to see whether you have a fever.",
+            "zhHant": "量一下體溫，看看有沒有發燒吧。"
+          },
+          "explain": {
+            "en": "To find out whether you have a fever, you take your body temperature: {体温|たいおん}. {気温|きおん} is the air outside, {水温|すいおん} is water and {室温|しつおん} is a room.",
+            "zhHant": "想知道有沒有發燒，要量身體的溫度：「{体温|たいおん}」。「{気温|きおん}」是戶外氣溫，「{水温|すいおん}」是水溫，「{室温|しつおん}」是室內溫度。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-11",
+          "ja": "{天気|てんき}{予報|よほう}によると、{明日|あした}の{最高|さいこう}（　）は30{度|ど}だそうです。",
+          "options": ["{気温|きおん}", "{体温|たいおん}", "{水温|すいおん}", "{熱|ねつ}"],
+          "answer": 0,
+          "translation": {
+            "en": "According to the weather forecast, tomorrow's high will be 30 degrees.",
+            "zhHant": "根據天氣預報，明天的最高氣溫是三十度。"
+          },
+          "explain": {
+            "en": "A weather forecast talks about the air outside, so it is {最高|さいこう}{気温|きおん}. {体温|たいおん} is body temperature, {水温|すいおん} is water temperature, and {熱|ねつ} is heat or a fever, not a forecast figure.",
+            "zhHant": "天氣預報說的是戶外空氣的溫度，所以是「{最高|さいこう}{気温|きおん}」。「{体温|たいおん}」是體溫，「{水温|すいおん}」是水溫，「{熱|ねつ}」是熱度或發燒，都不是天氣預報的數字。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-12",
+          "ja": "（　）は{一度|いちど}しかないから、{好|す}きなことをしたいです。",
+          "options": ["{生活|せいかつ}", "{人生|じんせい}", "{暮|く}らし", "{体温|たいおん}"],
+          "answer": 1,
+          "translation": {
+            "en": "You only live once, so I want to do what I love.",
+            "zhHant": "人生只有一次，所以我想做自己喜歡的事。"
+          },
+          "explain": {
+            "en": "Something you have only once, from birth to death, is your {人生|じんせい}. {生活|せいかつ} and {暮|く}らし are daily life, which goes on day after day, and {体温|たいおん} is body temperature.",
+            "zhHant": "從出生到死亡只有一次的，是「{人生|じんせい}」。「{生活|せいかつ}」和「{暮|く}らし」是一天一天過下去的日常生活，「{体温|たいおん}」則是體溫。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chance-and-preparation",
+      "title": { "en": "Chances and getting ready", "zhHant": "機會和準備" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{機会|きかい} and チャンス both mean an opportunity. {機会|きかい} is neutral and a little formal; チャンス is a good chance, often one you must grab before it is gone. きっかけ is different: it is the trigger, the event that started something. For getting ready, {準備|じゅんび} is the broadest word, {用意|ようい} is getting concrete things ready, and {支度|したく} is getting yourself or a meal ready.",
+            "zhHant": "「{機会|きかい}」和「チャンス」都是機會的意思。「{機会|きかい}」語氣中性、稍微正式；「チャンス」是好機會，常指要在消失之前把握住的機會。「きっかけ」不一樣，它是引發某件事的契機。表示準備的詞當中，「{準備|じゅんび}」意思最廣，「{用意|ようい}」是把具體的東西準備好，「{支度|したく}」則是打點自己出門或準備飯菜。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "{機会|きかい}",
+              { "en": "an opportunity (neutral, a little formal)", "zhHant": "機會（中性、稍微正式）" },
+              "また{機会|きかい}があれば、ぜひ{一緒|いっしょ}に{仕事|しごと}をしましょう。"
+            ],
+            [
+              "チャンス",
+              { "en": "a good chance to grab", "zhHant": "要把握的好機會" },
+              "これは{最後|さいご}のチャンスかもしれません。"
+            ],
+            [
+              "きっかけ",
+              { "en": "the trigger, what started something", "zhHant": "契機、開端" },
+              "{旅行|りょこう}がきっかけで、{料理|りょうり}に{興味|きょうみ}を{持|も}ちました。"
+            ],
+            [
+              "{準備|じゅんび}",
+              { "en": "preparation of any kind, including plans and long-term work", "zhHant": "各種準備，包括計畫和長期的準備工作" },
+              "{試験|しけん}の{準備|じゅんび}で{忙|いそが}しいです。"
+            ],
+            [
+              "{用意|ようい}",
+              { "en": "getting concrete things ready (food, money, papers)", "zhHant": "把具體的東西準備好（食物、錢、文件）" },
+              "{会議|かいぎ}の{資料|しりょう}を{十人分|じゅうにんぶん}{用意|ようい}しました。"
+            ],
+            [
+              "{支度|したく}",
+              { "en": "getting yourself ready to go out; getting a meal ready", "zhHant": "打點自己準備出門；準備飯菜" },
+              "{早|はや}く{出|で}かける{支度|したく}をしなさい。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Some combinations are fixed: warming up before exercise is always {準備|じゅんび}{運動|うんどう}, and a race starts with {位置|いち}について、{用意|ようい}、ドン! A cause followed by がきっかけで or をきっかけに is a very common N3 pattern.",
+            "zhHant": "有些搭配是固定的：運動前的暖身一定說「{準備|じゅんび}{運動|うんどう}」，賽跑開始時則喊「{位置|いち}について、{用意|ようい}、ドン！」。原因後面接「がきっかけで」或「をきっかけに」，是 N3 非常常見的句型。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-confusables-13",
+          "ja": "{日本|にほん}のアニメが（　）で、{日本語|にほんご}の{勉強|べんきょう}を{始|はじ}めました。",
+          "options": ["{機会|きかい}", "チャンス", "{準備|じゅんび}", "きっかけ"],
+          "answer": 3,
+          "translation": {
+            "en": "Japanese anime got me started studying Japanese.",
+            "zhHant": "日本動畫是我開始學日語的契機。"
+          },
+          "explain": {
+            "en": "The thing that started something is its きっかけ, and 〜がきっかけで is the set pattern. {機会|きかい} and チャンス are opportunities, not causes, and {準備|じゅんび} is preparation.",
+            "zhHant": "引發某件事的開端是「きっかけ」，「〜がきっかけで」是固定句型。「{機会|きかい}」和「チャンス」是機會，不是原因；「{準備|じゅんび}」是準備。"
+          }
+        },
+        {
+          "id": "n3-q-confusables-14",
+          "ja": "{泳|およ}ぐ{前|まえ}には、{必|かなら}ず（　）{運動|うんどう}をしましょう。",
+          "options": ["{用意|ようい}", "{準備|じゅんび}", "{支度|したく}", "きっかけ"],
+          "answer": 1,
+          "translation": {
+            "en": "Always do warm-up exercises before you swim.",
+            "zhHant": "游泳前一定要做暖身運動。"
+          },
+          "explain": {
+            "en": "Warm-up exercises are always {準備|じゅんび}{運動|うんどう}, a fixed compound. {用意|ようい} and {支度|したく} also mean getting ready but never combine with {運動|うんどう}, and きっかけ is a trigger.",
+            "zhHant": "暖身運動一定說「{準備|じゅんび}{運動|うんどう}」，這是固定的複合詞。「{用意|ようい}」和「{支度|したく}」雖然也是準備的意思，但不能和「{運動|うんどう}」組合；「きっかけ」則是契機。"
+          }
+        }
+      ]
+    }
+  ]
+}

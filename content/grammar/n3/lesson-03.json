@@ -1,0 +1,570 @@
+[
+  {
+    "id": "n3-g-015",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜ば〜ほど",
+    "formation": "Vば + V辞書形 + ほど；い形容詞ければ + い形容詞 + ほど；な形容詞なら + な形容詞な + ほど",
+    "meaning": {
+      "en": "the more …, the more …",
+      "zhHant": "越…越…"
+    },
+    "explanation": {
+      "en": "〜ば〜ほど says that as A increases, B changes along with it: 練習すればするほど上手になる ('the more you practise, the better you get'). Say the same word twice: first in the ば-form, then in the dictionary form + ほど (安ければ安いほど, 便利なら便利なほど). The ば part can also be left out: 考えるほどわからなくなる.",
+      "zhHant": "「〜ば〜ほど」表示A的程度越高，B也跟著改變：「練習すればするほど上手になる」（越練習就越厲害）。同一個詞要說兩次：先用「ば」形，再用辭書形加「ほど」（「安ければ安いほど」「便利なら便利なほど」）。也可以省略「ば」的部分，只說「考えるほどわからなくなる」。"
+    },
+    "notes": {
+      "en": "Chinese 越A越B and English 'the more …' make it easy to understand, but don't forget to repeat the word: ✗ 練習すればほど. For する verbs, 勉強すればするほど is the usual form. The second part describes a gradual change or a degree, not a single action; the pattern works in both speech and writing. Don't confuse it with N4 〜ほど〜ない 'not as … as'.",
+      "zhHant": "中文的『越A越B』和英文的 the more … 都很好理解，但別忘了同一個詞要重複：✗「練習すればほど」。「する」動詞一般說成「勉強すればするほど」。後半句描述的是逐漸的變化或程度，不是一次性的動作；口語和書面語都能用。不要和N4的「〜ほど〜ない」（不如…）搞混。"
+    },
+    "keys": ["ば[^、。]{1,8}?ほど", "なら[^、。]{1,8}?ほど"],
+    "examples": [
+      {
+        "ja": "日本語は勉強すればするほど、おもしろくなります。",
+        "furigana": "{日本語|にほんご}は{勉強|べんきょう}すればするほど、おもしろくなります。",
+        "en": "The more you study Japanese, the more interesting it gets.",
+        "zhHant": "日語越學越有趣。"
+      },
+      {
+        "ja": "マニュアルは、簡単なら簡単なほど助かります。",
+        "furigana": "マニュアルは、{簡単|かんたん}なら{簡単|かんたん}なほど{助|たす}かります。",
+        "en": "The simpler a manual is, the more it helps.",
+        "zhHant": "說明手冊越簡單越好。"
+      },
+      {
+        "ja": "考えれば考えるほど、わからなくなってきました。",
+        "furigana": "{考|かんが}えれば{考|かんが}えるほど、わからなくなってきました。",
+        "en": "The more I thought about it, the less I understood.",
+        "zhHant": "越想越搞不懂了。"
+      },
+      {
+        "ja": "駅に近ければ近いほど、家賃は高くなりますか。",
+        "furigana": "{駅|えき}に{近|ちか}ければ{近|ちか}いほど、{家賃|やちん}は{高|たか}くなりますか。",
+        "en": "Does the rent go up the closer you are to the station?",
+        "zhHant": "離車站越近，房租就越貴嗎？"
+      }
+    ],
+    "similar": ["n4-g-016", "n4-g-088", "n3-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このワインは、古ければ（　）ほど値段が高くなります。",
+        "furigana": "このワインは、{古|ふる}ければ（　）ほど{値段|ねだん}が{高|たか}くなります。",
+        "options": ["{古|ふる}く", "{古|ふる}かった", "{古|ふる}い", "{古|ふる}くて"],
+        "answer": 2,
+        "en": "The older this wine is, the more expensive it gets.",
+        "zhHant": "這種葡萄酒越陳，價格就越高。"
+      },
+      {
+        "kind": "form",
+        "ja": "練習すれば（　）ほど、上手になりますよ。",
+        "furigana": "{練習|れんしゅう}すれば（　）ほど、{上手|じょうず}になりますよ。",
+        "options": ["して", "した", "しよう", "する"],
+        "answer": 3,
+        "en": "The more you practise, the better you'll get.",
+        "zhHant": "越練習就會越厲害喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "駅から（　）遠いほど、家賃は安くなります。",
+        "furigana": "{駅|えき}から（　）{遠|とお}いほど、{家賃|やちん}は{安|やす}くなります。",
+        "options": ["{遠|とお}ければ", "{遠|とお}くても", "{遠|とお}くて", "{遠|とお}いので"],
+        "answer": 0,
+        "en": "The farther from the station, the cheaper the rent.",
+        "zhHant": "離車站越遠，房租就越便宜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{本|ほん}は",
+        "pieces": ["{読|よ}めば", "{読|よ}む", "ほど", "おもしろく"],
+        "suffix": "なります。",
+        "en": "The more you read this book, the more interesting it becomes.",
+        "zhHant": "這本書越看越有趣。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-016",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜としたら／〜とすれば",
+    "formation": "普通形 + としたら／とすれば（N／な形容詞 + だ + としたら）",
+    "meaning": {
+      "en": "supposing that …; if (we assume) …",
+      "zhHant": "假如…的話；如果說…的話"
+    },
+    "explanation": {
+      "en": "〜としたら／〜とすれば sets up a supposition and then considers what would follow: もし一億円あったとしたら、何に使いますか ('supposing you had 100 million yen, what would you spend it on?'). It is used for imagined situations, often with もし or 仮に, and also for taking something you heard as a premise: 彼の話が本当だとすれば、大変だ ('if what he says is true, we're in trouble'). Use the plain form; nouns and な-adjectives take だ.",
+      "zhHant": "「〜としたら／〜とすれば」先提出一個假設，再思考接下來會怎樣：「もし一億円あったとしたら、何に使いますか」（假如有一億日圓，你會怎麼用？）。用於想像中的情況，常和「もし」「仮に」一起用；也可以把聽來的事當作前提：「彼の話が本当だとすれば、大変だ」（如果他說的是真的，那就糟了）。前面接普通形，名詞和「な」形容詞要加「だ」。"
+    },
+    "notes": {
+      "en": "N4 〜たら／〜ば／〜なら are ordinary conditions; としたら stresses 'let's suppose', so it suits unlikely or imagined cases, and the second part is a guess, an opinion or a question rather than an order or a fixed plan. としたら is a little more conversational, とすれば a little more logical and written. Don't forget だ after nouns: 学生だとしたら; 学生としたら means something else ('from a student's point of view').",
+      "zhHant": "N4的「〜たら／〜ば／〜なら」是一般的條件；「としたら」則強調『假設一下』，適合用在不太可能或想像中的情況，後半句多是推測、意見或疑問，而不是命令或已決定的計畫。「としたら」稍微口語，「とすれば」比較有邏輯、偏書面。名詞後面別忘了加「だ」：要說「学生だとしたら」；「学生としたら」是另一個意思（『從學生的立場來看』）。"
+    },
+    "keys": ["としたら", "とすれば"],
+    "examples": [
+      {
+        "ja": "もし一億円あったとしたら、何に使いますか。",
+        "furigana": "もし{一億円|いちおくえん}あったとしたら、{何|なに}に{使|つか}いますか。",
+        "en": "Supposing you had 100 million yen, what would you spend it on?",
+        "zhHant": "假如你有一億日圓，你會拿來做什麼？"
+      },
+      {
+        "ja": "彼の話が本当だとすれば、明日の会議は中止になるでしょう。",
+        "furigana": "{彼|かれ}の{話|はなし}が{本当|ほんとう}だとすれば、{明日|あした}の{会議|かいぎ}は{中止|ちゅうし}になるでしょう。",
+        "en": "If what he says is true, tomorrow's meeting will probably be called off.",
+        "zhHant": "如果他說的是真的，明天的會議大概會取消吧。"
+      },
+      {
+        "ja": "もう一度大学生になれるとしたら、何を勉強したいですか。",
+        "furigana": "もう{一度|いちど}{大学生|だいがくせい}になれるとしたら、{何|なに}を{勉強|べんきょう}したいですか。",
+        "en": "If you could be a university student again, what would you want to study?",
+        "zhHant": "如果能再當一次大學生，你想讀什麼？"
+      },
+      {
+        "ja": "今から行くとすれば、電車よりタクシーのほうが早いと思います。",
+        "furigana": "{今|いま}から{行|い}くとすれば、{電車|でんしゃ}よりタクシーのほうが{早|はや}いと{思|おも}います。",
+        "en": "If we're going now, I think a taxi would be faster than the train.",
+        "zhHant": "如果現在要出發的話，我覺得搭計程車會比搭電車快。"
+      }
+    ],
+    "similar": ["n4-g-017", "n4-g-019", "n3-g-019"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "もしあなたが先生（　）としたら、どんな授業をしたいですか。",
+        "furigana": "もしあなたが{先生|せんせい}（　）としたら、どんな{授業|じゅぎょう}をしたいですか。",
+        "options": ["な", "の", "だ", "で"],
+        "answer": 2,
+        "en": "If you were a teacher, what kind of lessons would you want to give?",
+        "zhHant": "如果你是老師，你想上什麼樣的課？"
+      },
+      {
+        "kind": "form",
+        "ja": "もし一年間休みが（　）としたら、何をしますか。",
+        "furigana": "もし{一年間|いちねんかん}{休|やす}みが（　）としたら、{何|なに}をしますか。",
+        "options": ["もらえ", "もらえる", "もらえて", "もらえれ"],
+        "answer": 1,
+        "en": "If you could get a whole year off, what would you do?",
+        "zhHant": "假如可以放一整年的假，你會做什麼？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "もし{明日|あした}{世界|せかい}が",
+        "pieces": ["{終|お}わる", "と", "したら", "{何|なに}を"],
+        "suffix": "しますか。",
+        "en": "If the world were going to end tomorrow, what would you do?",
+        "zhHant": "假如明天就是世界末日，你會做什麼？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-017",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "たとえ〜ても",
+    "formation": "たとえ + Vて形 + も；たとえ + い形容詞（〜く）+ ても；たとえ + な形容詞／N + でも",
+    "meaning": {
+      "en": "even if (strong concession)",
+      "zhHant": "即使…也…；就算…也…"
+    },
+    "explanation": {
+      "en": "たとえ at the start of a clause tells the listener that a 〜ても 'even if' is coming and makes it stronger: たとえ親に反対されても、留学するつもりです ('even if my parents are against it, I intend to study abroad'). A is often an extreme or imagined case, and B is a firm decision or something that won't change. With nouns and な-adjectives use でも: たとえ子どもでも.",
+      "zhHant": "「たとえ」放在子句開頭，預告後面會出現「〜ても」（即使），並加強語氣：「たとえ親に反対されても、留学するつもりです」（就算父母反對，我也打算去留學）。A常是極端或假設的情況，B則是堅定的決心或不會改變的事。名詞和「な」形容詞要用「でも」：「たとえ子どもでも」。"
+    },
+    "notes": {
+      "en": "たとえ must be followed by ても／でも (or としても); ✗ たとえ雨が降れば is wrong. Don't confuse it with たとえば 'for example'. Compared with plain N4 〜ても, たとえ〜ても sounds more emphatic and determined; it is used in both speech and writing.",
+      "zhHant": "「たとえ」後面一定要接「ても／でも」（或「としても」），「たとえ雨が降れば」是錯的。不要和「たとえば」（例如）搞混。和N4單純的「〜ても」相比，「たとえ〜ても」語氣更強，更有決心；口語和書面語都會用。"
+    },
+    "keys": ["たとえ"],
+    "examples": [
+      {
+        "ja": "たとえ親に反対されても、留学するつもりです。",
+        "furigana": "たとえ{親|おや}に{反対|はんたい}されても、{留学|りゅうがく}するつもりです。",
+        "en": "Even if my parents are against it, I intend to study abroad.",
+        "zhHant": "就算爸媽反對，我也打算去留學。"
+      },
+      {
+        "ja": "たとえ雨が降っても、試合は行われます。",
+        "furigana": "たとえ{雨|あめ}が{降|ふ}っても、{試合|しあい}は{行|おこな}われます。",
+        "en": "Even if it rains, the match will go ahead.",
+        "zhHant": "即使下雨，比賽也會照常舉行。"
+      },
+      {
+        "ja": "たとえ冗談でも、そんなことを言ってはいけません。",
+        "furigana": "たとえ{冗談|じょうだん}でも、そんなことを{言|い}ってはいけません。",
+        "en": "You mustn't say things like that, even as a joke.",
+        "zhHant": "就算是開玩笑，也不可以說那種話。"
+      },
+      {
+        "ja": "たとえ給料が安くても、好きな仕事がしたいです。",
+        "furigana": "たとえ{給料|きゅうりょう}が{安|やす}くても、{好|す}きな{仕事|しごと}がしたいです。",
+        "en": "Even if the pay is low, I want to do a job I love.",
+        "zhHant": "就算薪水低，我也想做自己喜歡的工作。"
+      }
+    ],
+    "similar": ["n4-g-020", "n3-g-019", "n3-g-021"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "たとえ明日雨が（　）、旅行には行きます。",
+        "furigana": "たとえ{明日|あした}{雨|あめ}が（　）、{旅行|りょこう}には{行|い}きます。",
+        "options": ["{降|ふ}れば", "{降|ふ}っても", "{降|ふ}ったら", "{降|ふ}るなら"],
+        "answer": 1,
+        "en": "Even if it rains tomorrow, I'm going on the trip.",
+        "zhHant": "就算明天下雨，我還是要去旅行。"
+      },
+      {
+        "kind": "form",
+        "ja": "たとえ（　）でも、約束は守らなければなりません。",
+        "furigana": "たとえ（　）でも、{約束|やくそく}は{守|まも}らなければなりません。",
+        "options": ["{子|こ}どもだ", "{子|こ}どもの", "{子|こ}ども", "{子|こ}どもな"],
+        "answer": 2,
+        "en": "Even a child has to keep a promise.",
+        "zhHant": "就算是小孩子，也必須遵守約定。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）お金があっても、時間がなければ旅行はできません。",
+        "furigana": "（　）お{金|かね}があっても、{時間|じかん}がなければ{旅行|りょこう}はできません。",
+        "options": ["どうか", "まるで", "たとえ", "ぜひ"],
+        "answer": 2,
+        "en": "Even if you have money, you can't travel without time.",
+        "zhHant": "就算有錢，沒有時間也沒辦法去旅行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "たとえ{何度|なんど}",
+        "pieces": ["{失敗|しっぱい}", "しても", "あきらめ", "ない"],
+        "suffix": "つもりです。",
+        "en": "No matter how many times I fail, I don't intend to give up.",
+        "zhHant": "就算失敗再多次，我也不打算放棄。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-018",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜さえ〜ば",
+    "formation": "N + さえ + Vば／い形容詞ければ／な形容詞・Nなら；Vます形 + さえすれば；Vて形 + さえいれば",
+    "meaning": {
+      "en": "if only …; as long as …",
+      "zhHant": "只要…就…"
+    },
+    "explanation": {
+      "en": "〜さえ〜ば says that one condition is enough: once it is met, the result follows and nothing else matters: 時間さえあれば、もっと旅行したい ('if only I had the time, I'd travel more'). After a noun, さえ replaces が or を (時間さえ, 薬さえ). With a verb, use the ます-stem + さえすれば (飲みさえすれば) or the て-form + さえいれば (寝てさえいれば).",
+      "zhHant": "「〜さえ〜ば」表示只要滿足這一個條件，就會有某個結果，其他都不重要：「時間さえあれば、もっと旅行したい」（只要有時間，我想多去旅行）。接在名詞後面時，「さえ」取代「が」或「を」（「時間さえ」「薬さえ」）。接動詞時用「ます」形＋「さえすれば」（「飲みさえすれば」）或「て」形＋「さえいれば」（「寝てさえいれば」）。"
+    },
+    "notes": {
+      "en": "Chinese 只要…就… and English 'as long as' are close matches. Don't write ✗ 時間がさえ: が and を drop out, though particles like に and で stay (日本にさえ行けば). On its own, さえ means 'even' (lesson 9); with ば it marks the one condition that is enough. Common in speech and writing.",
+      "zhHant": "意思和中文的『只要…就…』、英文的 as long as 很接近。不要說「時間がさえ」：「が」和「を」要拿掉，但「に」「で」等助詞會留下來（「日本にさえ行けば」）。單獨的「さえ」是『連…都』的意思（第9課）；和「ば」一起用時，則表示唯一且足夠的條件。口語和書面語都常用。"
+    },
+    "keys": ["さえ"],
+    "examples": [
+      {
+        "ja": "時間さえあれば、もっと旅行したいです。",
+        "furigana": "{時間|じかん}さえあれば、もっと{旅行|りょこう}したいです。",
+        "en": "If only I had the time, I'd travel more.",
+        "zhHant": "只要有時間，我想多去旅行。"
+      },
+      {
+        "ja": "この薬を飲みさえすれば、すぐに治りますよ。",
+        "furigana": "この{薬|くすり}を{飲|の}みさえすれば、すぐに{治|なお}りますよ。",
+        "en": "As long as you take this medicine, you'll get better quickly.",
+        "zhHant": "只要吃了這個藥，很快就會好喔。"
+      },
+      {
+        "ja": "住所さえわかれば、地図アプリで行けます。",
+        "furigana": "{住所|じゅうしょ}さえわかれば、{地図|ちず}アプリで{行|い}けます。",
+        "en": "As long as I know the address, I can get there with a map app.",
+        "zhHant": "只要知道地址，用地圖應用程式就能到。"
+      },
+      {
+        "ja": "パスポートさえ忘れなければ、あとは空港でも買えますよ。",
+        "furigana": "パスポートさえ{忘|わす}れなければ、あとは{空港|くうこう}でも{買|か}えますよ。",
+        "en": "As long as you don't forget your passport, you can buy everything else at the airport.",
+        "zhHant": "只要別忘了護照，其他東西在機場也買得到喔。"
+      }
+    ],
+    "similar": ["n3-g-060", "n4-g-016", "n5-g-072"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "お金（　）あれば幸せになれる、とは思いません。",
+        "furigana": "お{金|かね}（　）あれば{幸|しあわ}せになれる、とは{思|おも}いません。",
+        "options": ["さえ", "しか", "ほど", "より"],
+        "answer": 0,
+        "en": "I don't think that money alone is enough to make you happy.",
+        "zhHant": "我不認為只要有錢就能幸福。"
+      },
+      {
+        "kind": "form",
+        "ja": "このボタンを（　）さえすれば、電気がつきます。",
+        "furigana": "このボタンを（　）さえすれば、{電気|でんき}がつきます。",
+        "options": ["{押|お}す", "{押|お}して", "{押|お}し", "{押|お}せ"],
+        "answer": 2,
+        "en": "All you have to do is press this button, and the light comes on.",
+        "zhHant": "只要按下這個按鈕，燈就會亮。"
+      },
+      {
+        "kind": "particle",
+        "ja": "雨（　）降らなければ、明日はバーベキューをしましょう。",
+        "furigana": "{雨|あめ}（　）{降|ふ}らなければ、{明日|あした}はバーベキューをしましょう。",
+        "options": ["を", "さえ", "に", "で"],
+        "answer": 1,
+        "en": "As long as it doesn't rain, let's have a barbecue tomorrow.",
+        "zhHant": "只要不下雨，明天就來烤肉吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎日|まいにち}",
+        "pieces": ["{練習|れんしゅう}", "さえ", "すれば", "{上手|じょうず}に"],
+        "suffix": "なりますよ。",
+        "en": "As long as you practise every day, you'll get good at it.",
+        "zhHant": "只要每天練習，就會變厲害喔。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-019",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜としても",
+    "formation": "普通形 + としても（N／な形容詞 + だ + としても）",
+    "meaning": {
+      "en": "even if; even supposing (that)",
+      "zhHant": "即使…也…；就算（假設）…也…"
+    },
+    "explanation": {
+      "en": "〜としても supposes that A is (or were) true and says that B still holds: 今から急いだとしても、間に合わないでしょう ('even if we hurry now, we probably won't make it'). A can be imagined, or something the speaker accepts for the sake of argument. Use the plain form, including the past (行ったとしても); nouns and な-adjectives take だ.",
+      "zhHant": "「〜としても」表示即使假設A成立，B還是不變：「今から急いだとしても、間に合わないでしょう」（就算現在趕過去，大概也來不及吧）。A可以是想像的情況，也可以是說話者姑且承認的事。前面接普通形，也可以用過去式（「行ったとしても」）；名詞和「な」形容詞要加「だ」。"
+    },
+    "notes": {
+      "en": "N4 〜ても covers real and imagined cases alike; としても makes it clear that A is a supposition. It pairs with たとえ (たとえ〜としても) for extra force. Keep it apart from 〜としたら: としたら means 'if so, then …', while としても means 'even if so, still …'. Neutral; used in speech and writing.",
+      "zhHant": "N4的「〜ても」可以用在真實或假設的情況；「としても」則清楚表示A只是一個假設。可以和「たとえ」一起用（「たとえ〜としても」），語氣更強。要和「〜としたら」區分：「としたら」是『如果這樣的話，就…』，「としても」是『就算這樣，也還是…』。語體中性，口語和書面語都能用。"
+    },
+    "keys": ["としても"],
+    "examples": [
+      {
+        "ja": "今からタクシーで行ったとしても、会議には間に合わないでしょう。",
+        "furigana": "{今|いま}からタクシーで{行|い}ったとしても、{会議|かいぎ}には{間|ま}に{合|あ}わないでしょう。",
+        "en": "Even if we take a taxi now, we probably won't make it to the meeting.",
+        "zhHant": "就算現在搭計程車過去，大概也趕不上會議吧。"
+      },
+      {
+        "ja": "試験に落ちたとしても、また来年がんばればいいです。",
+        "furigana": "{試験|しけん}に{落|お}ちたとしても、また{来年|らいねん}がんばればいいです。",
+        "en": "Even if you fail the exam, you can just try again next year.",
+        "zhHant": "就算考試沒考上，明年再努力就好了。"
+      },
+      {
+        "ja": "それが本当だとしても、私は彼を信じたいです。",
+        "furigana": "それが{本当|ほんとう}だとしても、{私|わたし}は{彼|かれ}を{信|しん}じたいです。",
+        "en": "Even if that's true, I want to believe in him.",
+        "zhHant": "就算那是真的，我還是想相信他。"
+      },
+      {
+        "ja": "お金がたくさんあったとしても、会社は辞めないんですか。",
+        "furigana": "お{金|かね}がたくさんあったとしても、{会社|かいしゃ}は{辞|や}めないんですか。",
+        "en": "Even if you had lots of money, you wouldn't quit your job?",
+        "zhHant": "就算有很多錢，你也不會辭掉工作嗎？"
+      }
+    ],
+    "similar": ["n3-g-016", "n3-g-017", "n4-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "もし有名に（　）としても、この町を離れるつもりはありません。",
+        "furigana": "もし{有名|ゆうめい}に（　）としても、この{町|まち}を{離|はな}れるつもりはありません。",
+        "options": ["なって", "なれ", "なった", "なり"],
+        "answer": 2,
+        "en": "Even if I became famous, I'd have no intention of leaving this town.",
+        "zhHant": "就算出名了，我也不打算離開這個城鎮。"
+      },
+      {
+        "kind": "form",
+        "ja": "たとえ明日晴れた（　）、山には行きません。",
+        "furigana": "たとえ{明日|あした}{晴|は}れた（　）、{山|やま}には{行|い}きません。",
+        "options": ["としたら", "とすれば", "としても", "ので"],
+        "answer": 2,
+        "en": "Even if it's sunny tomorrow, I'm not going to the mountains.",
+        "zhHant": "就算明天放晴，我也不會去山上。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今|いま}から",
+        "pieces": ["{急|いそ}いだ", "と", "しても", "{間|ま}に"],
+        "suffix": "{合|あ}わないと{思|おも}います。",
+        "en": "Even if we hurry now, I don't think we'll make it.",
+        "zhHant": "就算現在趕過去，我想也來不及了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-020",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜ても〜ても",
+    "formation": "Vて形 + も + Vて形 + も（同じ動詞の繰り返し、または対になる二つの言葉）",
+    "meaning": {
+      "en": "no matter how many times …; whether … or …",
+      "zhHant": "怎麼…都…；不管…還是…都…"
+    },
+    "explanation": {
+      "en": "Repeating the same verb, as in 洗っても洗っても, means 'however many times I do it, the result doesn't change', usually with frustration: このシャツの汚れは洗っても洗っても落ちない ('however much I wash it, the stain on this shirt won't come out'). With two contrasting phrases, as in 雨が降っても雪が降っても, it means 'whichever happens, the result is the same'. The second part is usually negative or unchanged.",
+      "zhHant": "重複同一個動詞，例如「洗っても洗っても」，表示不管做了多少次，結果都不變，通常帶有無奈或煩躁的語氣：「このシャツの汚れは洗っても洗っても落ちない」（這件襯衫的污漬怎麼洗都洗不掉）。用兩個相對的說法，例如「雨が降っても雪が降っても」，則表示『不管哪一種情況，結果都一樣』。後半句通常是否定或沒有改變的結果。"
+    },
+    "notes": {
+      "en": "It is close to N4 いくら〜ても and 何度〜ても, but repeating the verb sounds more emotional and more spoken. Chinese 怎麼…都… and English 'no matter how much I …' give the idea. Since the point is that nothing changes, a happy result sounds odd (✗ 練習しても練習しても上手になった).",
+      "zhHant": "意思接近N4的「いくら〜ても」「何度〜ても」，但重複動詞更帶感情，也更口語。可以聯想中文的『怎麼…都…』和英文的 no matter how much I …。因為重點是『結果沒有改變』，所以後面接順利的結果會很奇怪（✗「練習しても練習しても上手になった」）。"
+    },
+    "keys": ["[^、。]{2}[てで]も[^、。]{1,8}?[てで]も"],
+    "examples": [
+      {
+        "ja": "このシャツの汚れは、洗っても洗っても落ちません。",
+        "furigana": "このシャツの{汚|よご}れは、{洗|あら}っても{洗|あら}っても{落|お}ちません。",
+        "en": "No matter how many times I wash it, the stain on this shirt won't come out.",
+        "zhHant": "這件襯衫上的污漬怎麼洗都洗不掉。"
+      },
+      {
+        "ja": "仕事が多すぎて、やってもやっても終わりません。",
+        "furigana": "{仕事|しごと}が{多|おお}すぎて、やってもやっても{終|お}わりません。",
+        "en": "I have so much work that no matter how much I do, it never ends.",
+        "zhHant": "工作太多了，怎麼做都做不完。"
+      },
+      {
+        "ja": "食べても食べても太らない人が、うらやましいです。",
+        "furigana": "{食|た}べても{食|た}べても{太|ふと}らない{人|ひと}が、うらやましいです。",
+        "en": "I envy people who never put on weight no matter how much they eat.",
+        "zhHant": "好羨慕那些怎麼吃都不會胖的人。"
+      },
+      {
+        "ja": "雨が降っても雪が降っても、父は毎朝散歩に行きます。",
+        "furigana": "{雨|あめ}が{降|ふ}っても{雪|ゆき}が{降|ふ}っても、{父|ちち}は{毎朝|まいあさ}{散歩|さんぽ}に{行|い}きます。",
+        "en": "Rain or snow, my father goes for a walk every morning.",
+        "zhHant": "不管是下雨還是下雪，爸爸每天早上都會去散步。"
+      }
+    ],
+    "similar": ["n4-g-020", "n4-g-021", "n3-g-017"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）も待っても、バスが来ません。",
+        "furigana": "（　）も{待|ま}っても、バスが{来|き}ません。",
+        "options": ["{待|ま}つ", "{待|ま}って", "{待|ま}ち", "{待|ま}った"],
+        "answer": 1,
+        "en": "I've waited and waited, but the bus still hasn't come.",
+        "zhHant": "等了又等，公車就是不來。"
+      },
+      {
+        "kind": "form",
+        "ja": "考えても（　）、答えがわかりません。",
+        "furigana": "{考|かんが}えても（　）、{答|こた}えがわかりません。",
+        "options": ["{考|かんが}えれば", "{考|かんが}えて", "{考|かんが}えたら", "{考|かんが}えても"],
+        "answer": 3,
+        "en": "No matter how hard I think, I can't work out the answer.",
+        "zhHant": "怎麼想都想不出答案。"
+      },
+      {
+        "kind": "form",
+        "ja": "練習しても練習しても、（　）。",
+        "furigana": "{練習|れんしゅう}しても{練習|れんしゅう}しても、（　）。",
+        "options": ["すぐに{上手|じょうず}になりました", "なかなか{上手|じょうず}になりません", "{上手|じょうず}になりたいです", "{上手|じょうず}になるでしょう"],
+        "answer": 1,
+        "en": "No matter how much I practise, I just don't get any better.",
+        "zhHant": "不管怎麼練習，都一直沒有進步。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{漢字|かんじ}は{覚|おぼ}えても",
+        "pieces": ["{覚|おぼ}えても", "すぐ", "{忘|わす}れて", "しまう"],
+        "suffix": "ので{困|こま}ります。",
+        "en": "No matter how many times I memorize kanji, I forget them right away, which is a real problem.",
+        "zhHant": "漢字不管怎麼背都馬上忘記，真傷腦筋。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-021",
+    "level": "N3",
+    "lesson": 3,
+    "pattern": "〜たって／〜だって",
+    "formation": "Vた形 + って（言ったって・読んだって）；い形容詞（〜く）+ たって；な形容詞／N + だって",
+    "meaning": {
+      "en": "even if (casual 〜ても)",
+      "zhHant": "就算…也…（口語）"
+    },
+    "explanation": {
+      "en": "〜たって／〜だって is the casual spoken form of 〜ても／〜でも: 今から走ったって、間に合わないよ ('even if you run now, you won't make it'). Verbs take the た-form + って, so verbs like 読む become 読んだって. い-adjectives use 〜くたって (高くたって), and nouns and な-adjectives use だって (雨だって, 静かだって).",
+      "zhHant": "「〜たって／〜だって」是「〜ても／〜でも」的口語說法：「今から走ったって、間に合わないよ」（就算現在用跑的也來不及啦）。動詞用「た」形加「って」，所以像「読む」這種動詞會變成「読んだって」。「い」形容詞用「〜くたって」（「高くたって」），名詞和「な」形容詞用「だって」（「雨だって」「静かだって」）。"
+    },
+    "notes": {
+      "en": "It is very casual: use it with friends and family, not in writing, at work or with superiors. It often comes with いくら or 何回 (いくら頼んだって). Don't confuse it with sentence-initial だって 'but, because' (だって、知らなかったんだもん) or with Nだって meaning 'even N' (子どもだって知っている). For い-adjectives say 高くたって, not ✗ 高いたって.",
+      "zhHant": "非常口語，只用在朋友或家人之間，不要用在文章、工作場合或對上司說話時。常和「いくら」「何回」一起用（「いくら頼んだって」）。不要和放在句首、表示『可是、因為』的「だって」（「だって、知らなかったんだもん」）搞混，也要和表示『連…都』的「Nだって」（「子どもだって知っている」）區分。「い」形容詞要說「高くたって」，不能說「高いたって」。"
+    },
+    "keys": ["[ただ]って"],
+    "examples": [
+      {
+        "ja": "今から走ったって、もう間に合わないよ。",
+        "furigana": "{今|いま}から{走|はし}ったって、もう{間|ま}に{合|あ}わないよ。",
+        "en": "Even if you run now, you won't make it.",
+        "zhHant": "就算現在用跑的，也已經來不及了啦。"
+      },
+      {
+        "ja": "いくら頼んだって、あの人は手伝ってくれないと思う。",
+        "furigana": "いくら{頼|たの}んだって、あの{人|ひと}は{手伝|てつだ}ってくれないと{思|おも}う。",
+        "en": "No matter how much you ask, I don't think he'll help you.",
+        "zhHant": "不管你怎麼拜託，我想那個人都不會幫忙的。"
+      },
+      {
+        "ja": "少し高くたって、おいしい店のほうがいいな。",
+        "furigana": "{少|すこ}し{高|たか}くたって、おいしい{店|みせ}のほうがいいな。",
+        "en": "I'd rather go somewhere good, even if it's a bit expensive.",
+        "zhHant": "就算貴一點，我還是比較想去好吃的店。"
+      },
+      {
+        "ja": "明日雨だって、行くんでしょ？",
+        "furigana": "{明日|あした}{雨|あめ}だって、{行|い}くんでしょ？",
+        "en": "You're going even if it rains tomorrow, right?",
+        "zhHant": "就算明天下雨，你也會去吧？"
+      }
+    ],
+    "similar": ["n4-g-020", "n3-g-017", "n3-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "いくら（　）たって、この問題はわからないよ。",
+        "furigana": "いくら（　）たって、この{問題|もんだい}はわからないよ。",
+        "options": ["{考|かんが}える", "{考|かんが}え", "{考|かんが}えよ", "{考|かんが}えな"],
+        "answer": 1,
+        "en": "No matter how much you think about it, you won't solve this problem.",
+        "zhHant": "不管怎麼想，這個問題都解不出來啦。"
+      },
+      {
+        "kind": "form",
+        "ja": "たとえ雨（　）、サッカーの練習は休みにならないよ。",
+        "furigana": "たとえ{雨|あめ}（　）、サッカーの{練習|れんしゅう}は{休|やす}みにならないよ。",
+        "options": ["だから", "なら", "だって", "だと"],
+        "answer": 2,
+        "en": "Even if it rains, soccer practice won't be cancelled.",
+        "zhHant": "就算下雨，足球練習也不會停喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "そんなに",
+        "pieces": ["{心配|しんぱい}", "した", "って", "しょうがない"],
+        "suffix": "よ。",
+        "en": "There's no point worrying so much.",
+        "zhHant": "那麼擔心也沒用啦。"
+      }
+    ]
+  }
+]

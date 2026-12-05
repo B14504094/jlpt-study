@@ -1,0 +1,663 @@
+{
+  "topic": "loanwords",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "more-wasei-eigo",
+      "title": { "en": "More English made in Japan", "zhHant": "更多日本自創的英語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met {和製英語|わせいえいご} such as サラリーマン and ペットボトル: words built from English parts that English speakers do not use. Here are six more that you will hear at work, on the street and in the news. Do not use them when you speak English; the notes give the real English word.",
+            "zhHant": "N5 學過「サラリーマン」「ペットボトル」等「{和製英語|わせいえいご}」，也就是用英語單字拼成、但英語母語者並不使用的詞。下面再介紹六個在職場、街上和新聞裡常聽到的詞。說英語時不要直接用這些詞，說明裡附有真正的英語說法。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "マイペース",
+              "meaning": {
+                "en": "doing things at your own pace, without being affected by others",
+                "zhHant": "按照自己的步調做事，不受別人影響"
+              },
+              "note": {
+                "en": "From my + pace. It can be praise or a gentle criticism: {彼|かれ}はマイペースな{人|ひと}だ.",
+                "zhHant": "由 my 和 pace 組成。可能是稱讚，也可能是委婉的批評：「{彼|かれ}はマイペースな{人|ひと}だ」。"
+              }
+            },
+            {
+              "ja": "ガードマン",
+              "meaning": { "en": "a security guard", "zhHant": "警衛、保全人員" },
+              "note": {
+                "en": "In English, a security guard. Signs and news also use {警備員|けいびいん}.",
+                "zhHant": "英語說 security guard。告示和新聞也常用「{警備員|けいびいん}」。"
+              }
+            },
+            {
+              "ja": "ペーパードライバー",
+              "meaning": {
+                "en": "someone who has a driving licence but almost never drives",
+                "zhHant": "有駕照卻幾乎不開車的人"
+              },
+              "note": {
+                "en": "The licence is only paper. There is no single English word for it.",
+                "zhHant": "意思是駕照只是一張紙。英語沒有對應的單一說法。"
+              }
+            },
+            {
+              "ja": "オーダーメイド",
+              "meaning": { "en": "made to order, custom-made", "zhHant": "訂製的、量身打造的" },
+              "note": {
+                "en": "オーダーメイドのスーツ. In English, made-to-order or custom-made.",
+                "zhHant": "「オーダーメイドのスーツ」。英語說 made-to-order 或 custom-made。"
+              }
+            },
+            {
+              "ja": "ベビーカー",
+              "meaning": { "en": "a baby's pushchair, a stroller", "zhHant": "嬰兒推車" },
+              "note": {
+                "en": "Not a car at all. In English, a stroller or a pushchair.",
+                "zhHant": "和汽車完全無關。英語說 stroller 或 pushchair。"
+              }
+            },
+            {
+              "ja": "フリーター",
+              "meaning": {
+                "en": "a young person who lives on part-time jobs instead of a full-time position",
+                "zhHant": "不做正職、靠打工維生的年輕人"
+              },
+              "note": {
+                "en": "Made from English free and German Arbeiter (worker), the same root as アルバイト.",
+                "zhHant": "由英語的 free 和德語的 Arbeiter（勞動者）組成，和「アルバイト」同一個字源。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{妹|いもうと}はマイペースで、{家族|かぞく}が{急|いそ}いでいても{全然|ぜんぜん}{気|き}にしません。",
+              "en": "My younger sister does everything at her own pace and doesn't care at all even when the rest of the family is in a hurry.",
+              "zhHant": "我妹妹做事有自己的步調，就算家人在趕時間，她也完全不在意。"
+            },
+            {
+              "ja": "{銀行|ぎんこう}の{入|い}り{口|ぐち}に、ガードマンが{立|た}っています。",
+              "en": "There's a security guard standing at the entrance of the bank.",
+              "zhHant": "銀行門口站著一位警衛。"
+            },
+            {
+              "ja": "{免許|めんきょ}はありますが、ペーパードライバーなので{運転|うんてん}が{怖|こわ}いです。",
+              "en": "I have a licence, but I hardly ever drive, so driving scares me.",
+              "zhHant": "我有駕照，但幾乎沒開過車，所以很怕開車。"
+            },
+            {
+              "ja": "{駅|えき}のエレベーターは、ベビーカーを{押|お}している{人|ひと}が{優先|ゆうせん}です。",
+              "en": "The station lift is for people pushing strollers first.",
+              "zhHant": "車站的電梯以推嬰兒車的人優先。"
+            },
+            {
+              "ja": "{大学|だいがく}を{出|で}てから{二年|にねん}ぐらいフリーターをしていました。",
+              "en": "After university I lived on part-time jobs for about two years.",
+              "zhHant": "大學畢業後，我大約有兩年都靠打工過日子。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-loanwords-01",
+          "ja": "{免許|めんきょ}はあるのに{全然|ぜんぜん}{運転|うんてん}しない{人|ひと}を、（　）と{言|い}います。",
+          "options": ["ガードマン", "フリーター", "ペーパードライバー", "サラリーマン"],
+          "answer": 2,
+          "translation": {
+            "en": "Someone who has a licence but never drives is called a paper driver.",
+            "zhHant": "有駕照卻完全不開車的人，叫做『紙上駕駛』。"
+          },
+          "explain": {
+            "en": "Someone with a licence who never drives is a ペーパードライバー. A ガードマン is a security guard, a フリーター lives on part-time jobs and a サラリーマン is an office worker; none of them is about driving.",
+            "zhHant": "有駕照卻不開車的人是「ペーパードライバー」。「ガードマン」是警衛，「フリーター」是靠打工維生的人，「サラリーマン」是上班族，都和開車無關。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-02",
+          "ask": {
+            "en": "{田中|たなか}さんはマイペースです。 What is Tanaka-san like?",
+            "zhHant": "「{田中|たなか}さんはマイペースです。」田中先生是什麼樣的人？"
+          },
+          "options": [
+            { "en": "He walks very fast.", "zhHant": "他走路很快。" },
+            { "en": "He does things his own way, at his own speed.", "zhHant": "他按照自己的步調做事。" },
+            { "en": "He is very good at running.", "zhHant": "他很會跑步。" },
+            { "en": "He always follows what others do.", "zhHant": "他總是跟著別人做。" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "マイペース means keeping your own pace and not being hurried by others. It is not about walking or running speed, and it is the opposite of following everyone else.",
+            "zhHant": "「マイペース」是保持自己的步調，不被別人催促。和走路或跑步的速度無關，也和跟著別人做正好相反。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shortening-patterns",
+      "title": { "en": "How long loanwords get shortened", "zhHant": "長的外來語怎麼縮短" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5 you met パソコン, エアコン and コンビニ. Japanese shortens long loanwords in two main ways. A word made of two parts usually keeps the first two kana beats of each part, as in パソ + コン. A single long word usually keeps only its beginning. The shortened form is often the normal word, and the full form can sound strange.",
+            "zhHant": "N5 學過「パソコン」「エアコン」「コンビニ」。日語縮短長外來語主要有兩種方式。由兩個部分組成的詞，通常各取前兩拍，例如「パソ」加「コン」。單一個長詞則通常只保留前半部。縮短後的說法往往才是平常用的詞，說完整的反而顯得奇怪。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Two parts: the start of each part", "zhHant": "兩個部分：各取開頭" },
+          "head": [
+            { "en": "Short form", "zhHant": "縮短的說法" },
+            { "en": "Full form", "zhHant": "完整的說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["スマホ", "スマートフォン", { "en": "a smartphone (フォ becomes ホ)", "zhHant": "智慧型手機（「フォ」變成「ホ」）" }],
+            ["リモコン", "リモートコントロール", { "en": "a remote control", "zhHant": "遙控器" }],
+            ["デジカメ", "デジタルカメラ", { "en": "a digital camera", "zhHant": "數位相機" }],
+            ["ファミレス", "ファミリーレストラン", { "en": "a family restaurant (a cheap chain restaurant)", "zhHant": "家庭餐廳（平價連鎖餐廳）" }],
+            ["コスパ", "コストパフォーマンス", { "en": "value for money", "zhHant": "性價比、CP值" }]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "One long word: only the beginning", "zhHant": "單一長詞：只取前半部" },
+          "head": [
+            { "en": "Short form", "zhHant": "縮短的說法" },
+            { "en": "Full form", "zhHant": "完整的說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["アニメ", "アニメーション", { "en": "animation, especially Japanese cartoons", "zhHant": "動畫，特別指日本動畫" }],
+            ["イラスト", "イラストレーション", { "en": "an illustration, a drawing", "zhHant": "插圖、插畫" }],
+            ["プロ", "プロフェッショナル", { "en": "a professional, a pro", "zhHant": "專業人士、職業選手" }],
+            ["リハビリ", "リハビリテーション", { "en": "rehabilitation (after an illness or injury)", "zhHant": "復健" }],
+            ["コネ", "コネクション", { "en": "connections, people who can help you (to get a job)", "zhHant": "人脈、關係（找工作時的門路）" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "テレビのリモコンが{見|み}つかりません。",
+              "en": "I can't find the TV remote.",
+              "zhHant": "找不到電視遙控器。"
+            },
+            {
+              "ja": "{最近|さいきん}は、デジカメを{使|つか}わないでスマホで{写真|しゃしん}を{撮|と}る{人|ひと}が{多|おお}いです。",
+              "en": "These days a lot of people take photos with their smartphones instead of digital cameras.",
+              "zhHant": "最近很多人不用數位相機，而是用智慧型手機拍照。"
+            },
+            {
+              "ja": "この{店|みせ}は{安|やす}くておいしいので、コスパがいいです。",
+              "en": "This place is cheap and the food is good, so it's great value for money.",
+              "zhHant": "這家店便宜又好吃，CP值很高。"
+            },
+            {
+              "ja": "{足|あし}のけがが{治|なお}るまで、{病院|びょういん}でリハビリをしています。",
+              "en": "I'm doing rehab at the hospital until my leg injury heals.",
+              "zhHant": "在腳傷痊癒之前，我都在醫院做復健。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Shortened words sound casual, and new ones appear all the time. Some, like コネ, also carry a feeling: getting a job through コネ suggests it was not quite fair. When you meet a short katakana word you do not know, try to guess which two English words are hiding in it.",
+            "zhHant": "縮短的詞聽起來比較口語，而且新的說法不斷出現。有些詞還帶有特別的感覺，例如靠「コネ」找到工作，暗示不太公平。遇到不認識的短片假名詞時，可以猜猜看裡面藏著哪兩個英語單字。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-loanwords-03",
+          "ja": "テレビの（　）はどこ？{番組|ばんぐみ}を{変|か}えたいんだけど。",
+          "options": ["リモコン", "デジカメ", "リハビリ", "コスパ"],
+          "answer": 0,
+          "translation": {
+            "en": "Where's the TV remote? I want to change the channel.",
+            "zhHant": "電視遙控器在哪裡？我想轉台。"
+          },
+          "explain": {
+            "en": "You change channels with the remote control, リモコン. デジカメ is a digital camera, リハビリ is rehabilitation and コスパ is value for money.",
+            "zhHant": "轉台要用遙控器「リモコン」。「デジカメ」是數位相機，「リハビリ」是復健，「コスパ」是CP值。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-04",
+          "ask": { "en": "Which word is ファミレス short for?", "zhHant": "「ファミレス」是哪個詞的縮寫？" },
+          "options": ["ファミリーレストラン", "ファミリーレス", "ファミリーレストルーム", "ファーストレストラン"],
+          "answer": 0,
+          "explain": {
+            "en": "ファミレス takes ファミ from ファミリー and レス from レストラン: two beats from each part, like パソコン. A family restaurant is a cheap chain restaurant with a menu for all ages.",
+            "zhHant": "「ファミレス」是從「ファミリー」取「ファミ」，從「レストラン」取「レス」，和「パソコン」一樣各取兩拍。家庭餐廳是適合全家大小的平價連鎖餐廳。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-05",
+          "ja": "このラーメンは{量|りょう}が{多|おお}くて{安|やす}いので、（　）がいいです。",
+          "options": ["コネ", "コスパ", "スマホ", "プロ"],
+          "answer": 1,
+          "translation": {
+            "en": "This ramen is a big portion and cheap, so it's good value for money.",
+            "zhHant": "這碗拉麵份量多又便宜，CP值很高。"
+          },
+          "explain": {
+            "en": "コスパがいい means good value for money, which fits a big, cheap bowl. コネ is connections, スマホ is a smartphone and プロ is a professional; none of them goes with ramen being cheap.",
+            "zhHant": "「コスパがいい」是CP值高，正適合份量多又便宜的拉麵。「コネ」是人脈關係，「スマホ」是智慧型手機，「プロ」是專業人士，都和拉麵便宜無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "meaning-gaps",
+      "title": { "en": "Same word, different meaning", "zhHant": "字一樣，意思不一樣" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These words come from real English words, but their meaning in Japanese has moved. They are dangerous in both directions: you may misunderstand them in Japanese, and you may confuse an English speaker if you use the English word with the Japanese meaning.",
+            "zhHant": "這些詞源自真正的英語單字，但在日語裡意思已經改變了。它們在兩個方向上都容易出錯：讀日語時可能誤解意思，說英語時如果用了日語的意思，也會讓對方聽不懂。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "クレーム",
+              "meaning": { "en": "a complaint (often from a customer)", "zhHant": "抱怨、客訴" },
+              "note": {
+                "en": "Not a claim in the English sense. To complain is クレームを{言|い}う or クレームをつける.",
+                "zhHant": "和英語 claim（主張、索賠）的意思不同。抱怨說「クレームを{言|い}う」或「クレームをつける」。"
+              }
+            },
+            {
+              "ja": "リフォーム",
+              "meaning": { "en": "renovating a home; altering clothes", "zhHant": "房屋翻修、裝修；修改衣服" },
+              "note": {
+                "en": "In English, reform is about changing a system; for a house you say renovation.",
+                "zhHant": "英語的 reform 是指改革制度，房子的翻修英語說 renovation。"
+              }
+            },
+            {
+              "ja": "スマート",
+              "meaning": { "en": "slim; stylish and smooth in manner", "zhHant": "身材苗條；舉止俐落、有型" },
+              "note": {
+                "en": "It does not mean clever, although スマートフォン keeps the English sense.",
+                "zhHant": "不是『聰明』的意思，不過「スマートフォン」保留了英語原本的意思。"
+              }
+            },
+            {
+              "ja": "ナイーブ",
+              "meaning": { "en": "sensitive, easily hurt", "zhHant": "敏感、纖細、容易受傷" },
+              "note": {
+                "en": "Neutral or even kind in Japanese, unlike naive in English, which suggests a lack of experience.",
+                "zhHant": "在日語裡是中性甚至帶有體貼的說法，不像英語的 naive 帶有『天真、不懂世事』的意思。"
+              }
+            },
+            {
+              "ja": "テンション",
+              "meaning": { "en": "how excited or energetic you feel", "zhHant": "情緒高低、興奮的程度" },
+              "note": {
+                "en": "テンションが{高|たか}い is being excited and lively, not stressed. Casual.",
+                "zhHant": "「テンションが{高|たか}い」是情緒高昂、很嗨，不是緊張。口語說法。"
+              }
+            },
+            {
+              "ja": "ルーズ",
+              "meaning": { "en": "careless, sloppy (especially about time or money)", "zhHant": "散漫、不守時、不嚴謹" },
+              "note": {
+                "en": "The thing takes に: {時間|じかん}にルーズな{人|ひと}. Loose clothes are usually ゆったりした{服|ふく}.",
+                "zhHant": "對象用「に」：「{時間|じかん}にルーズな{人|ひと}」。寬鬆的衣服通常說「ゆったりした{服|ふく}」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{料理|りょうり}が{遅|おそ}いと、お{客|きゃく}さんからクレームが{来|き}ました。",
+              "en": "A customer complained that the food was slow.",
+              "zhHant": "有客人抱怨上菜太慢。"
+            },
+            {
+              "ja": "{古|ふる}い{家|いえ}を{買|か}って、{台所|だいどころ}とお{風呂|ふろ}をリフォームしました。",
+              "en": "We bought an old house and renovated the kitchen and the bathroom.",
+              "zhHant": "我們買了一間老房子，把廚房和浴室翻修了。"
+            },
+            {
+              "ja": "{兄|あに}は{背|せ}が{高|たか}くて、スマートです。",
+              "en": "My older brother is tall and slim.",
+              "zhHant": "我哥哥個子高，身材又苗條。"
+            },
+            {
+              "ja": "{彼|かれ}はナイーブなので、{言|い}い{方|かた}に{気|き}をつけてください。",
+              "en": "He's sensitive, so please be careful how you put things.",
+              "zhHant": "他很敏感，說話的方式請多注意。"
+            },
+            {
+              "ja": "{明日|あした}から{夏休|なつやす}みなので、みんなテンションが{高|たか}いです。",
+              "en": "The summer holidays start tomorrow, so everyone is excited.",
+              "zhHant": "明天開始放暑假，所以大家都很嗨。"
+            },
+            {
+              "ja": "{時間|じかん}にルーズな{人|ひと}は、{仕事|しごと}で{信用|しんよう}されません。",
+              "en": "People who are careless about time aren't trusted at work.",
+              "zhHant": "不守時的人在工作上得不到信任。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-loanwords-06",
+          "ja": "{商品|しょうひん}が{壊|こわ}れていたので、お{店|みせ}に（　）を{言|い}いました。",
+          "options": ["リフォーム", "テンション", "クレーム", "コネ"],
+          "answer": 2,
+          "translation": {
+            "en": "The product was broken, so I complained to the shop.",
+            "zhHant": "商品壞掉了，所以我向店家抱怨。"
+          },
+          "explain": {
+            "en": "A complaint to a shop is クレーム, and it goes with {言|い}う. リフォーム is renovation, テンション is how excited you feel and コネ is connections; none of them can be said to a shop about a broken product.",
+            "zhHant": "向店家抱怨是「クレーム」，和「{言|い}う」搭配。「リフォーム」是翻修，「テンション」是情緒高低，「コネ」是人脈關係，都不能用來向店家反映商品壞掉的事。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-07",
+          "ask": {
+            "en": "{山田|やまだ}さんはとてもスマートですね。 What is the speaker saying about Yamada-san?",
+            "zhHant": "「{山田|やまだ}さんはとてもスマートですね。」說話者是在說山田先生怎麼樣？"
+          },
+          "options": [
+            { "en": "He is very clever.", "zhHant": "他非常聰明。" },
+            { "en": "He is slim and stylish.", "zhHant": "他身材苗條、很有型。" },
+            { "en": "He has a new smartphone.", "zhHant": "他有一支新的智慧型手機。" },
+            { "en": "He talks too much.", "zhHant": "他話太多。" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "Said about a person, スマート describes a slim figure or a stylish, smooth manner. It does not mean clever; for that, Japanese says {頭|あたま}がいい.",
+            "zhHant": "用在人身上，「スマート」是指身材苗條或舉止俐落有型，不是聰明的意思。說人聰明要用「{頭|あたま}がいい」。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-08",
+          "ja": "{弟|おとうと}は（　）で、{約束|やくそく}の{時間|じかん}をよく{忘|わす}れます。",
+          "options": ["ナイーブ", "スマート", "ハンサム", "ルーズ"],
+          "answer": 3,
+          "translation": {
+            "en": "My younger brother is careless and often forgets the time we agreed on.",
+            "zhHant": "我弟弟很散漫，常常忘記約好的時間。"
+          },
+          "explain": {
+            "en": "Forgetting appointments is being careless about time: ルーズ. ナイーブ is sensitive, スマート is slim or stylish and ハンサム is good-looking; none of them explains forgetting the time.",
+            "zhHant": "常常忘記約定的時間，就是不守時、散漫的「ルーズ」。「ナイーブ」是敏感，「スマート」是苗條或有型，「ハンサム」是長得帥，都無法說明為什麼會忘記時間。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-and-business",
+      "title": { "en": "Katakana in the news and at work", "zhHant": "新聞和職場上的片假名" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "News reports and offices are full of katakana. Many of these words also exist as kanji words, but the katakana word is shorter or sounds more modern. Some combine freely with kanji words: {給料|きゅうりょう}アップ is a pay rise and {計算|けいさん}ミス is a calculation error.",
+            "zhHant": "新聞報導和辦公室裡到處都是片假名。其中很多詞也有對應的漢字詞，但片假名的說法比較短，或聽起來比較新潮。有些還能自由地和漢字詞組合：「{給料|きゅうりょう}アップ」是加薪，「{計算|けいさん}ミス」是計算錯誤。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "メリット・デメリット",
+              "meaning": { "en": "advantage, a good point / disadvantage, a drawback", "zhHant": "優點、好處／缺點、壞處" },
+              "note": {
+                "en": "Far more common in Japanese than merit is in English: メリットとデメリットを{比|くら}べる.",
+                "zhHant": "在日語裡比英語的 merit 常用得多：「メリットとデメリットを{比|くら}べる」。"
+              }
+            },
+            {
+              "ja": "コスト",
+              "meaning": { "en": "cost (of running a business or making something)", "zhHant": "成本" },
+              "note": {
+                "en": "Business language. For the price of something you buy, use {値段|ねだん}.",
+                "zhHant": "商業用語。買東西的價格要用「{値段|ねだん}」。"
+              }
+            },
+            {
+              "ja": "トラブル",
+              "meaning": { "en": "a problem: a breakdown, an argument, a hitch", "zhHant": "糾紛、故障、麻煩" },
+              "note": {
+                "en": "Usually something concrete: トラブルが{起|お}きる, {機械|きかい}のトラブル.",
+                "zhHant": "通常指具體的麻煩：「トラブルが{起|お}きる」「{機械|きかい}のトラブル」。"
+              }
+            },
+            {
+              "ja": "ミス",
+              "meaning": { "en": "a mistake, an error", "zhHant": "失誤、錯誤" },
+              "note": {
+                "en": "From English miss, but it means a mistake: ミスをする, {入力|にゅうりょく}ミス.",
+                "zhHant": "源自英語 miss，但意思是錯誤：「ミスをする」「{入力|にゅうりょく}ミス」。"
+              }
+            },
+            {
+              "ja": "ブーム",
+              "meaning": { "en": "a boom, a craze, something suddenly popular", "zhHant": "熱潮、一時的流行" },
+              "note": {
+                "en": "{今|いま}、〜がブームだ. A craze that passes quickly is a {一時的|いちじてき}なブーム.",
+                "zhHant": "「{今|いま}、〜がブームだ」。很快就退燒的流行叫做「{一時的|いちじてき}なブーム」。"
+              }
+            },
+            {
+              "ja": "〜アップ・〜ダウン",
+              "meaning": { "en": "after a noun: … goes up / … goes down", "zhHant": "接在名詞後面：……提高／……降低" },
+              "note": {
+                "en": "{給料|きゅうりょう}アップ, レベルアップ, コストダウン. These compounds are made in Japan.",
+                "zhHant": "「{給料|きゅうりょう}アップ」「レベルアップ」「コストダウン」。這些組合是日本自創的。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{家|いえ}で{仕事|しごと}をすることには、メリットもデメリットもあります。",
+              "en": "Working from home has both advantages and disadvantages.",
+              "zhHant": "在家工作有優點也有缺點。"
+            },
+            {
+              "ja": "{工場|こうじょう}を{海外|かいがい}に{移|うつ}して、コストを{下|さ}げました。",
+              "en": "They moved the factory abroad and cut costs.",
+              "zhHant": "他們把工廠移到海外，降低了成本。"
+            },
+            {
+              "ja": "システムのトラブルで、{電車|でんしゃ}が{一時間|いちじかん}{止|と}まりました。",
+              "en": "Because of a system problem, the trains stopped for an hour.",
+              "zhHant": "因為系統故障，電車停駛了一個小時。"
+            },
+            {
+              "ja": "{小|ちい}さなミスでも、すぐに{上司|じょうし}に{報告|ほうこく}してください。",
+              "en": "Even if it's a small mistake, please report it to your boss right away.",
+              "zhHant": "即使是小小的失誤，也請馬上向上司報告。"
+            },
+            {
+              "ja": "{最近|さいきん}、{若|わか}い{人|ひと}の{間|あいだ}でキャンプがブームになっています。",
+              "en": "Camping has recently become a craze among young people.",
+              "zhHant": "最近露營在年輕人之間掀起了一股熱潮。"
+            },
+            {
+              "ja": "{来月|らいげつ}から{給料|きゅうりょう}アップです。",
+              "en": "I'm getting a pay rise from next month.",
+              "zhHant": "下個月開始加薪。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-loanwords-09",
+          "ja": "{計算|けいさん}（　）があったので、{書類|しょるい}を{作|つく}り{直|なお}しました。",
+          "options": ["ミス", "ブーム", "コスト", "メリット"],
+          "answer": 0,
+          "translation": {
+            "en": "There was a calculation error, so I redid the document.",
+            "zhHant": "因為有計算錯誤，所以我重新做了文件。"
+          },
+          "explain": {
+            "en": "{計算|けいさん}ミス is a calculation error, the reason for redoing the document. ブーム is a craze, コスト is cost and メリット is an advantage; none of them would make you redo a document after {計算|けいさん}.",
+            "zhHant": "「{計算|けいさん}ミス」是計算錯誤，所以才要重做文件。「ブーム」是熱潮，「コスト」是成本，「メリット」是優點，接在「{計算|けいさん}」後面都不會是重做文件的原因。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-10",
+          "ja": "{新|あたら}しい{機械|きかい}を{入|い}れて、{工場|こうじょう}のコスト（　）に{成功|せいこう}しました。",
+          "options": ["アップ", "ダウン", "トラブル", "クレーム"],
+          "answer": 1,
+          "translation": {
+            "en": "By bringing in new machines, the factory succeeded in cutting costs.",
+            "zhHant": "引進新機器之後，工廠成功降低了成本。"
+          },
+          "explain": {
+            "en": "Cutting costs is コストダウン, something a company is happy to succeed at. コストアップ (costs going up) is not a success, and コストトラブル and コストクレーム are not words.",
+            "zhHant": "降低成本是「コストダウン」，是公司樂於達成的成果。「コストアップ」（成本上升）不能說是成功，而「コストトラブル」「コストクレーム」都不是存在的詞。"
+          }
+        },
+        {
+          "id": "n3-q-loanwords-11",
+          "ask": {
+            "en": "You are comparing two apartments and listing the good and bad points of each. What are you comparing?",
+            "zhHant": "你在比較兩間公寓，列出各自的好處和壞處。你在比較的是什麼？"
+          },
+          "options": [
+            "メリットとデメリット",
+            "コストとブーム",
+            "トラブルとミス",
+            "アップとダウン"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Good points and bad points are メリット and デメリット. コスト is only the cost and ブーム is a craze, トラブル and ミス are problems and mistakes, and アップ and ダウン are not used alone for good and bad points.",
+            "zhHant": "好處和壞處就是「メリット」和「デメリット」。「コスト」只是成本，「ブーム」是熱潮，「トラブル」和「ミス」是麻煩和失誤，「アップ」和「ダウン」也不能單獨用來表示優缺點。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "katakana-or-native",
+      "title": { "en": "A loanword or a Japanese word?", "zhHant": "用外來語，還是用日語原有的詞？" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese often has both a loanword and an older Japanese word for similar things. Sometimes they name different things; sometimes they name the same thing with a different feeling. The loanword usually sounds more modern or Western, the Japanese word more homely or traditional.",
+            "zhHant": "日語裡常常同時有外來語和原有的日語詞，可以指相近的東西。有時兩者指的是不同的東西，有時指的是同一樣東西，只是感覺不同。外來語通常聽起來比較現代、比較西式，原有的日語詞則比較有家庭味或傳統感。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Loanword", "zhHant": "外來語" },
+            { "en": "Japanese word", "zhHant": "日語原有的詞" },
+            { "en": "The difference", "zhHant": "差別" }
+          ],
+          "rows": [
+            [
+              "ホテル",
+              "{旅館|りょかん}",
+              {
+                "en": "Different places. A ホテル is a Western-style hotel; a {旅館|りょかん} is a Japanese inn with tatami rooms, often with dinner and a big bath.",
+                "zhHant": "是不同的地方。「ホテル」是西式飯店；「{旅館|りょかん}」是日式旅館，有榻榻米房間，通常附晚餐和大浴場。"
+              }
+            ],
+            [
+              "キッチン",
+              "{台所|だいどころ}",
+              {
+                "en": "The same room. キッチン sounds modern, as in apartment adverts; {台所|だいどころ} sounds homely and a little old-fashioned.",
+                "zhHant": "是同一個地方。「キッチン」聽起來比較現代，常出現在租屋廣告；「{台所|だいどころ}」比較有家庭味，也稍微老派一點。"
+              }
+            ],
+            [
+              "ライス",
+              "ご{飯|はん}",
+              {
+                "en": "ライス is rice served on a plate in a Western-style restaurant. ご{飯|はん} is the everyday word, and it also means a meal.",
+                "zhHant": "「ライス」是西式餐廳裡盛在盤子上的白飯。「ご{飯|はん}」是日常說法，也可以指一餐飯。"
+              }
+            ],
+            [
+              "チケット",
+              "{切符|きっぷ}",
+              {
+                "en": "チケット is the usual word for concerts, films and flights. {切符|きっぷ} is mainly a train or bus ticket.",
+                "zhHant": "演唱會、電影、機票一般說「チケット」。「{切符|きっぷ}」主要指火車或公車的車票。"
+              }
+            ],
+            [
+              "ルール",
+              "{規則|きそく}",
+              {
+                "en": "Overlapping. ルール is for games, sports and everyday manners; {規則|きそく} sounds official, as in company or school regulations.",
+                "zhHant": "意思有重疊。「ルール」用在遊戲、運動和日常禮儀；「{規則|きそく}」比較正式，例如公司或學校的規定。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{京都|きょうと}では、ホテルではなく{旅館|りょかん}に{泊|と}まってみたいです。",
+              "en": "In Kyoto I'd like to try staying at a Japanese inn rather than a hotel.",
+              "zhHant": "在京都，我想住住看日式旅館，而不是飯店。"
+            },
+            {
+              "ja": "ハンバーグのセットは、ライスかパンを{選|えら}べます。",
+              "en": "With the hamburger steak set, you can choose rice or bread.",
+              "zhHant": "漢堡排套餐可以選白飯或麵包。"
+            },
+            {
+              "ja": "{好|す}きな{歌手|かしゅ}のコンサートのチケットが{取|と}れました。",
+              "en": "I managed to get tickets for my favourite singer's concert.",
+              "zhHant": "我搶到了喜歡的歌手的演唱會門票。"
+            },
+            {
+              "ja": "サッカーのルールを{教|おし}えてもらえますか。",
+              "en": "Could you teach me the rules of football?",
+              "zhHant": "可以教我足球的規則嗎？"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-loanwords-12",
+          "ask": {
+            "en": "Which word means a traditional Japanese inn with tatami rooms?",
+            "zhHant": "哪一個詞是指有榻榻米房間的傳統日式旅館？"
+          },
+          "options": ["ホテル", "マンション", "{旅館|りょかん}", "キッチン"],
+          "answer": 2,
+          "explain": {
+            "en": "A {旅館|りょかん} is a Japanese-style inn. A ホテル is a Western-style hotel, a マンション is a flat in an apartment building (N5), and a キッチン is a kitchen.",
+            "zhHant": "「{旅館|りょかん}」是日式旅館。「ホテル」是西式飯店，「マンション」是公寓大樓裡的住家（N5 學過），「キッチン」是廚房。"
+          }
+        }
+      ]
+    }
+  ]
+}

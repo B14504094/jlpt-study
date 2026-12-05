@@ -1,0 +1,788 @@
+[
+  {
+    "id": "n3-v-0361",
+    "zh": ["意外", "出乎意料"],
+    "ex": {
+      "ja": "試合は意外な結果に終わりました。",
+      "furigana": "{試合|しあい}は{意外|いがい}な{結果|けっか}に{終|お}わりました。",
+      "target": "意外な",
+      "en": "The match ended with an unexpected result.",
+      "zh": "比賽以出人意料的結果收場。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0362",
+    "zh": ["去程", "去的時候"],
+    "ex": {
+      "ja": "行きは電車を使い、帰りはバスに乗りました。",
+      "furigana": "{行|い}きは{電車|でんしゃ}を{使|つか}い、{帰|かえ}りはバスに{乗|の}りました。",
+      "target": "行き",
+      "en": "I took the train on the way there and a bus on the way back.",
+      "zh": "去程搭電車，回程搭公車。"
+    },
+    "tags": ["travel", "transport"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0363",
+    "zh": ["開往…", "往…（方向）", "去程"],
+    "ex": {
+      "ja": "次の東京行きの電車は、何時に出ますか。",
+      "furigana": "{次|つぎ}の{東京|とうきょう}{行|ゆ}きの{電車|でんしゃ}は、{何時|なんじ}に{出|で}ますか。",
+      "target": "行き",
+      "en": "What time does the next train bound for Tokyo leave?",
+      "zh": "下一班開往東京的電車幾點發車？"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 2,
+    "note": "Same word as n3-v-0362 (いき); ゆき is the more formal reading, typical of 〜行き (bound for) on signs and in announcements."
+  },
+  {
+    "id": "n3-v-0364",
+    "zh": ["呼吸", "氣息"],
+    "ex": {
+      "ja": "階段を走って上ったので、息が苦しいです。",
+      "furigana": "{階段|かいだん}を{走|はし}って{上|のぼ}ったので、{息|いき}が{苦|くる}しいです。",
+      "target": "息",
+      "en": "I ran up the stairs, so I'm out of breath.",
+      "zh": "因為跑上樓梯，現在喘不過氣來。"
+    },
+    "tags": ["body"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0365",
+    "zh": ["氣勢", "勢頭", "力量"],
+    "ex": {
+      "ja": "大雨の後、川の水が勢いよく流れています。",
+      "furigana": "{大雨|おおあめ}の{後|あと}、{川|かわ}の{水|みず}が{勢|いきお}いよく{流|なが}れています。",
+      "target": "勢い",
+      "en": "After the heavy rain, the river water is rushing along.",
+      "zh": "大雨過後，河水洶湧地奔流著。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0366",
+    "zh": ["生物", "動物"],
+    "ex": {
+      "ja": "この森には、いろいろな生き物がすんでいます。",
+      "furigana": "この{森|もり}には、いろいろな{生|い}き{物|もの}がすんでいます。",
+      "target": "生き物",
+      "en": "All kinds of creatures live in this forest.",
+      "zh": "這片森林裡住著各式各樣的生物。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0367",
+    "zh": ["不可以", "不行", "不好"],
+    "ex": {
+      "ja": "夜遅くまでゲームをしてはいけないと、母に言われました。",
+      "furigana": "{夜|よる}{遅|おそ}くまでゲームをしてはいけないと、{母|はは}に{言|い}われました。",
+      "target": "いけない",
+      "en": "My mother told me I mustn't play games until late at night.",
+      "zh": "媽媽跟我說不可以玩遊戲玩到太晚。"
+    },
+    "tags": ["basic"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0368",
+    "zh": ["醫師", "醫生"],
+    "ex": {
+      "ja": "薬を飲む前に、医師に相談してください。",
+      "furigana": "{薬|くすり}を{飲|の}む{前|まえ}に、{医師|いし}に{相談|そうだん}してください。",
+      "target": "医師",
+      "en": "Please consult a doctor before taking the medicine.",
+      "zh": "服藥前請先諮詢醫師。"
+    },
+    "tags": ["health", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0369",
+    "zh": ["意願", "想法", "意向"],
+    "ex": {
+      "ja": "進学するかどうかは、本人の意思に任せます。",
+      "furigana": "{進学|しんがく}するかどうかは、{本人|ほんにん}の{意思|いし}に{任|まか}せます。",
+      "target": "意思",
+      "en": "Whether to go on to higher education is left to the person's own wishes.",
+      "zh": "要不要升學，就看本人的意願。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0370",
+    "zh": ["意志", "決心"],
+    "ex": {
+      "ja": "彼は意志が強くて、一度決めたことは必ずやります。",
+      "furigana": "{彼|かれ}は{意志|いし}が{強|つよ}くて、{一度|いちど}{決|き}めたことは{必|かなら}ずやります。",
+      "target": "意志",
+      "en": "He has a strong will and always does what he has decided to do.",
+      "zh": "他意志堅強，一旦決定的事一定會做到。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0371",
+    "zh": ["維持", "保持"],
+    "ex": {
+      "ja": "健康を維持するために、毎朝散歩しています。",
+      "furigana": "{健康|けんこう}を{維持|いじ}するために、{毎朝|まいあさ}{散歩|さんぽ}しています。",
+      "target": "維持する",
+      "en": "I take a walk every morning to stay healthy.",
+      "zh": "為了維持健康，我每天早上散步。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0372",
+    "zh": ["意識、知覺", "意識到、在意"],
+    "ex": {
+      "ja": "事故の後、彼はしばらく意識がありませんでした。",
+      "furigana": "{事故|じこ}の{後|あと}、{彼|かれ}はしばらく{意識|いしき}がありませんでした。",
+      "target": "意識",
+      "en": "After the accident, he was unconscious for a while.",
+      "zh": "事故發生後，他有一段時間失去了意識。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0373",
+    "zh": ["異常", "反常", "不正常"],
+    "ex": {
+      "ja": "今年の夏は異常に暑いです。",
+      "furigana": "{今年|ことし}の{夏|なつ}は{異常|いじょう}に{暑|あつ}いです。",
+      "target": "異常に",
+      "en": "This summer is abnormally hot.",
+      "zh": "今年夏天熱得反常。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0374",
+    "zh": ["壞心眼", "刁難", "欺負人"],
+    "ex": {
+      "ja": "妹に意地悪をしてはだめですよ。",
+      "furigana": "{妹|いもうと}に{意地悪|いじわる}をしてはだめですよ。",
+      "target": "意地悪",
+      "en": "Don't be mean to your little sister.",
+      "zh": "不可以欺負妹妹喔。"
+    },
+    "tags": ["people", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0375",
+    "zh": ["泉", "泉水", "泉源"],
+    "ex": {
+      "ja": "森の奥に、きれいな水がわく泉があります。",
+      "furigana": "{森|もり}の{奥|おく}に、きれいな{水|みず}がわく{泉|いずみ}があります。",
+      "target": "泉",
+      "en": "Deep in the forest there is a spring of clear water.",
+      "zh": "森林深處有一處湧出清澈泉水的泉源。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0376",
+    "zh": ["哪個、哪一方", "遲早、總有一天"],
+    "ex": {
+      "ja": "赤か青のいずれかを選んでください。",
+      "furigana": "{赤|あか}か{青|あお}のいずれかを{選|えら}んでください。",
+      "target": "いずれ",
+      "en": "Please choose either red or blue.",
+      "zh": "請從紅色或藍色中選一個。"
+    },
+    "tags": ["basic"],
+    "freq": 2,
+    "en": ["which (of several), either", "sooner or later, someday"],
+    "note": "Also very common as an adverb meaning 'sooner or later, someday' (いずれわかる)."
+  },
+  {
+    "id": "n3-v-0377",
+    "zh": ["以前", "從前"],
+    "ex": {
+      "ja": "以前、この近くに住んでいたことがあります。",
+      "furigana": "{以前|いぜん}、この{近|ちか}くに{住|す}んでいたことがあります。",
+      "target": "以前",
+      "en": "I used to live near here.",
+      "zh": "我以前曾經住在這附近。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0378",
+    "zh": ["板子", "木板"],
+    "ex": {
+      "ja": "父は木の板で本棚を作ってくれました。",
+      "furigana": "{父|ちち}は{木|き}の{板|いた}で{本棚|ほんだな}を{作|つく}ってくれました。",
+      "target": "板",
+      "en": "My father made me a bookshelf out of wooden boards.",
+      "zh": "爸爸用木板幫我做了一個書架。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0379",
+    "zh": ["偉大", "了不起"],
+    "ex": {
+      "ja": "彼は世界で最も偉大な科学者の一人です。",
+      "furigana": "{彼|かれ}は{世界|せかい}で{最|もっと}も{偉大|いだい}な{科学者|かがくしゃ}の{一人|ひとり}です。",
+      "target": "偉大な",
+      "en": "He is one of the greatest scientists in the world.",
+      "zh": "他是世界上最偉大的科學家之一。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0380",
+    "zh": ["懷有（夢想、感情）", "抱、擁抱"],
+    "ex": {
+      "ja": "彼は大きな夢を抱いて東京に来ました。",
+      "furigana": "{彼|かれ}は{大|おお}きな{夢|ゆめ}を{抱|いだ}いて{東京|とうきょう}に{来|き}ました。",
+      "target": "抱いて",
+      "en": "He came to Tokyo with big dreams.",
+      "zh": "他懷著遠大的夢想來到東京。"
+    },
+    "tags": ["feelings"],
+    "freq": 3,
+    "note": "いだく is the written, formal reading, used mainly with dreams, hopes and feelings; to hold in your arms is usually だく."
+  },
+  {
+    "id": "n3-v-0381",
+    "zh": ["惡作劇", "淘氣", "玩笑"],
+    "ex": {
+      "ja": "弟はいたずらが好きで、よく母に叱られています。",
+      "furigana": "{弟|おとうと}はいたずらが{好|す}きで、よく{母|はは}に{叱|しか}られています。",
+      "target": "いたずら",
+      "en": "My little brother loves pranks and often gets scolded by our mother.",
+      "zh": "我弟弟很愛惡作劇，常常被媽媽罵。"
+    },
+    "tags": ["people", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0382",
+    "zh": ["我開動了", "（飯前用語）"],
+    "ex": {
+      "ja": "みんなで「いただきます」と言ってから食べ始めました。",
+      "furigana": "みんなで「いただきます」と{言|い}ってから{食|た}べ{始|はじ}めました。",
+      "target": "いただきます",
+      "en": "We all said \"itadakimasu\" and then started eating.",
+      "zh": "大家一起說了「我開動了」之後才開始吃。"
+    },
+    "tags": ["greetings", "food"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0383",
+    "zh": ["疼痛", "痛苦"],
+    "ex": {
+      "ja": "薬を飲んだら、痛みがだいぶ楽になりました。",
+      "furigana": "{薬|くすり}を{飲|の}んだら、{痛|いた}みがだいぶ{楽|らく}になりました。",
+      "target": "痛み",
+      "en": "After I took the medicine, the pain eased quite a bit.",
+      "zh": "吃了藥之後，疼痛緩和了不少。"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0384",
+    "zh": ["到達", "至、達到（某階段）", "導致"],
+    "ex": {
+      "ja": "その事件の原因は、今に至るまでわかっていません。",
+      "furigana": "その{事件|じけん}の{原因|げんいん}は、{今|いま}に{至|いた}るまでわかっていません。",
+      "target": "至る",
+      "en": "The cause of that incident remains unknown to this day.",
+      "zh": "那起事件的原因至今仍不明。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0385",
+    "zh": ["市集", "市場"],
+    "ex": {
+      "ja": "日曜日の朝、港で朝市が開かれます。",
+      "furigana": "{日曜日|にちようび}の{朝|あさ}、{港|みなと}で{朝|あさ}{市|いち}が{開|ひら}かれます。",
+      "target": "朝市",
+      "en": "On Sunday mornings, a morning market is held at the harbor.",
+      "zh": "星期天早上，港口會有早市。"
+    },
+    "tags": ["shopping", "places"],
+    "freq": 3,
+    "note": "As a standalone noun いち is uncommon; it appears in words such as 朝市 (morning market) and in 市が立つ (a market is held)."
+  },
+  {
+    "id": "n3-v-0386",
+    "zh": ["位置", "地點"],
+    "ex": {
+      "ja": "地図で駅の位置を確かめました。",
+      "furigana": "{地図|ちず}で{駅|えき}の{位置|いち}を{確|たし}かめました。",
+      "target": "位置",
+      "en": "I checked the station's location on the map.",
+      "zh": "我在地圖上確認了車站的位置。"
+    },
+    "tags": ["position"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0387",
+    "zh": ["一時、暫時", "一度"],
+    "ex": {
+      "ja": "大雪のため、電車が一時止まりました。",
+      "furigana": "{大雪|おおゆき}のため、{電車|でんしゃ}が{一時|いちじ}{止|と}まりました。",
+      "target": "一時",
+      "en": "Trains were temporarily stopped because of heavy snow.",
+      "zh": "因為下大雪，電車一度停駛。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0388",
+    "zh": ["一次", "同時、一下子"],
+    "ex": {
+      "ja": "そんなに一度にたくさん食べると、おなかを壊しますよ。",
+      "furigana": "そんなに{一度|いちど}にたくさん{食|た}べると、おなかを{壊|こわ}しますよ。",
+      "target": "一度に",
+      "en": "If you eat that much all at once, you'll upset your stomach.",
+      "zh": "一次吃那麼多會吃壞肚子喔。"
+    },
+    "tags": ["time", "basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0389",
+    "zh": ["市場", "菜市場"],
+    "ex": {
+      "ja": "市場で新鮮な魚と野菜を買いました。",
+      "furigana": "{市場|いちば}で{新鮮|しんせん}な{魚|さかな}と{野菜|やさい}を{買|か}いました。",
+      "target": "市場",
+      "en": "I bought fresh fish and vegetables at the market.",
+      "zh": "我在市場買了新鮮的魚和蔬菜。"
+    },
+    "tags": ["shopping", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0390",
+    "zh": ["總有一天", "改天", "不知不覺"],
+    "ex": {
+      "ja": "いつか家族と一緒に世界を旅行したいです。",
+      "furigana": "いつか{家族|かぞく}と{一緒|いっしょ}に{世界|せかい}を{旅行|りょこう}したいです。",
+      "target": "いつか",
+      "en": "Someday I want to travel around the world with my family.",
+      "zh": "總有一天我想和家人一起環遊世界。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0391",
+    "zh": ["一家人", "全家", "家庭"],
+    "ex": {
+      "ja": "週末、田中さん一家が遊びに来ました。",
+      "furigana": "{週末|しゅうまつ}、{田中|たなか}さん{一家|いっか}が{遊|あそ}びに{来|き}ました。",
+      "target": "一家",
+      "en": "On the weekend, the Tanaka family came over to visit.",
+      "zh": "週末田中一家人來我家玩。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0392",
+    "zh": ["一種", "某種"],
+    "ex": {
+      "ja": "パンダは、クマの一種です。",
+      "furigana": "パンダは、クマの{一種|いっしゅ}です。",
+      "target": "一種",
+      "en": "The panda is a kind of bear.",
+      "zh": "熊貓是熊的一種。"
+    },
+    "tags": ["abstract", "animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0393",
+    "zh": ["一瞬間", "剎那"],
+    "ex": {
+      "ja": "一瞬、何が起きたのかわかりませんでした。",
+      "furigana": "{一瞬|いっしゅん}、{何|なに}が{起|お}きたのかわかりませんでした。",
+      "target": "一瞬",
+      "en": "For a moment, I didn't know what had happened.",
+      "zh": "一瞬間我搞不清楚發生了什麼事。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0394",
+    "zh": ["一生", "一輩子", "終生"],
+    "ex": {
+      "ja": "あの日のことは、一生忘れません。",
+      "furigana": "あの{日|ひ}のことは、{一生|いっしょう}{忘|わす}れません。",
+      "target": "一生",
+      "en": "I will never forget that day as long as I live.",
+      "zh": "那天的事我一輩子都不會忘記。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0395",
+    "zh": ["更加", "越發"],
+    "ex": {
+      "ja": "夜になって、雨は一層強くなりました。",
+      "furigana": "{夜|よる}になって、{雨|あめ}は{一層|いっそう}{強|つよ}くなりました。",
+      "target": "一層",
+      "en": "When night came, the rain grew even stronger.",
+      "zh": "到了晚上，雨下得更大了。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0396",
+    "zh": ["到底、究竟", "一體"],
+    "ex": {
+      "ja": "こんな夜中に、一体誰が来たのでしょう。",
+      "furigana": "こんな{夜中|よなか}に、{一体|いったい}{誰|だれ}が{来|き}たのでしょう。",
+      "target": "一体",
+      "en": "Who on earth could have come at this time of night?",
+      "zh": "三更半夜的，到底是誰來了呢？"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0397",
+    "zh": ["一致", "符合"],
+    "ex": {
+      "ja": "話し合いの結果、全員の意見が一致しました。",
+      "furigana": "{話|はな}し{合|あ}いの{結果|けっか}、{全員|ぜんいん}の{意見|いけん}が{一致|いっち}しました。",
+      "target": "一致しました",
+      "en": "After the discussion, everyone's opinions were in agreement.",
+      "zh": "經過討論，全體的意見達成了一致。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0398",
+    "zh": ["隨時", "無論何時", "總是"],
+    "ex": {
+      "ja": "困ったときは、いつでも電話してください。",
+      "furigana": "{困|こま}ったときは、いつでも{電話|でんわ}してください。",
+      "target": "いつでも",
+      "en": "Call me any time you're in trouble.",
+      "zh": "有困難的時候，隨時打電話給我。"
+    },
+    "tags": ["time"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0399",
+    "zh": ["不知不覺", "不知什麼時候"],
+    "ex": {
+      "ja": "本を読んでいたら、いつのまにか外が暗くなっていました。",
+      "furigana": "{本|ほん}を{読|よ}んでいたら、いつのまにか{外|そと}が{暗|くら}くなっていました。",
+      "target": "いつのまにか",
+      "en": "While I was reading, it had gotten dark outside before I knew it.",
+      "zh": "看著書，不知不覺外面天都黑了。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0400",
+    "zh": ["一般", "普遍", "普通"],
+    "ex": {
+      "ja": "この大学の図書館は、一般の人も利用できます。",
+      "furigana": "この{大学|だいがく}の{図書館|としょかん}は、{一般|いっぱん}の{人|ひと}も{利用|りよう}できます。",
+      "target": "一般",
+      "en": "This university library can also be used by the general public.",
+      "zh": "這所大學的圖書館一般民眾也可以使用。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0401",
+    "zh": ["另一方面", "而、同時", "一方"],
+    "ex": {
+      "ja": "兄はスポーツが得意な一方、弟は勉強が得意です。",
+      "furigana": "{兄|あに}はスポーツが{得意|とくい}な{一方|いっぽう}、{弟|おとうと}は{勉強|べんきょう}が{得意|とくい}です。",
+      "target": "一方",
+      "en": "My older brother is good at sports, while my younger brother is good at studying.",
+      "zh": "哥哥擅長運動，而弟弟則擅長讀書。"
+    },
+    "tags": ["basic"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0402",
+    "zh": ["永遠", "始終", "一直"],
+    "ex": {
+      "ja": "おじいちゃん、いつまでも元気でいてね。",
+      "furigana": "おじいちゃん、いつまでも{元気|げんき}でいてね。",
+      "target": "いつまでも",
+      "en": "Grandpa, stay healthy forever, okay?",
+      "zh": "爺爺，要永遠健健康康的喔。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0403",
+    "zh": ["移動", "轉移"],
+    "ex": {
+      "ja": "空港からホテルまでは、バスで移動します。",
+      "furigana": "{空港|くうこう}からホテルまでは、バスで{移動|いどう}します。",
+      "target": "移動します",
+      "en": "We'll travel from the airport to the hotel by bus.",
+      "zh": "從機場到飯店搭巴士前往。"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0404",
+    "zh": ["堂兄弟、表兄弟", "堂表兄弟姊妹"],
+    "ex": {
+      "ja": "夏休みに、いとこの家へ遊びに行きました。",
+      "furigana": "{夏休|なつやす}みに、いとこの{家|いえ}へ{遊|あそ}びに{行|い}きました。",
+      "target": "いとこ",
+      "en": "During summer vacation, I went to visit my cousin's house.",
+      "zh": "暑假時我去了表哥家玩。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0405",
+    "zh": ["堂姊妹、表姊妹"],
+    "ex": {
+      "ja": "従姉妹は私より三つ年上です。",
+      "furigana": "{従姉妹|いとこ}は{私|わたし}より{三|みっ}つ{年上|としうえ}です。",
+      "target": "従姉妹",
+      "en": "My cousin is three years older than me.",
+      "zh": "我表姊比我大三歲。"
+    },
+    "tags": ["family"],
+    "freq": 3,
+    "note": "従姉妹 is the spelling for a female cousin; in everyday writing いとこ (any cousin) is far more common."
+  },
+  {
+    "id": "n3-v-0406",
+    "zh": ["稻子", "稻"],
+    "ex": {
+      "ja": "秋になると、田んぼの稲が黄色くなります。",
+      "furigana": "{秋|あき}になると、{田|た}んぼの{稲|いね}が{黄色|きいろ}くなります。",
+      "target": "稲",
+      "en": "In autumn, the rice plants in the paddies turn yellow.",
+      "zh": "到了秋天，田裡的稻子就會變黃。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0407",
+    "zh": ["打瞌睡", "打盹"],
+    "ex": {
+      "ja": "授業中に居眠りをして、先生に注意されました。",
+      "furigana": "{授業|じゅぎょう}{中|ちゅう}に{居眠|いねむ}りをして、{先生|せんせい}に{注意|ちゅうい}されました。",
+      "target": "居眠り",
+      "en": "I nodded off in class and got told off by the teacher.",
+      "zh": "我上課打瞌睡，被老師糾正了。"
+    },
+    "tags": ["school", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0408",
+    "zh": ["生命", "性命"],
+    "ex": {
+      "ja": "命より大切なものはありません。",
+      "furigana": "{命|いのち}より{大切|たいせつ}なものはありません。",
+      "target": "命",
+      "en": "Nothing is more precious than life.",
+      "zh": "沒有什麼比生命更重要。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0409",
+    "zh": ["違反", "違規"],
+    "ex": {
+      "ja": "スピード違反で、警察に止められました。",
+      "furigana": "スピード{違反|いはん}で、{警察|けいさつ}に{止|と}められました。",
+      "target": "違反",
+      "en": "I was stopped by the police for speeding.",
+      "zh": "我因為超速被警察攔下來。"
+    },
+    "tags": ["society", "transport"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0410",
+    "zh": ["衣服", "衣物"],
+    "ex": {
+      "ja": "季節に合った衣服を用意してください。",
+      "furigana": "{季節|きせつ}に{合|あ}った{衣服|いふく}を{用意|ようい}してください。",
+      "target": "衣服",
+      "en": "Please prepare clothing suited to the season.",
+      "zh": "請準備適合季節的衣物。"
+    },
+    "tags": ["clothing"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0411",
+    "zh": ["客廳", "起居室"],
+    "ex": {
+      "ja": "夕食の後は、家族みんなで居間でテレビを見ます。",
+      "furigana": "{夕食|ゆうしょく}の{後|あと}は、{家族|かぞく}みんなで{居間|いま}でテレビを{見|み}ます。",
+      "target": "居間",
+      "en": "After dinner, the whole family watches TV in the living room.",
+      "zh": "晚餐後，全家人一起在客廳看電視。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0412",
+    "zh": ["不久", "早晚、遲早"],
+    "ex": {
+      "ja": "毎日練習していれば、今に上手になりますよ。",
+      "furigana": "{毎日|まいにち}{練習|れんしゅう}していれば、{今|いま}に{上手|じょうず}になりますよ。",
+      "target": "今に",
+      "en": "If you practice every day, you'll get good before long.",
+      "zh": "只要每天練習，不久就會變厲害的。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0413",
+    "zh": ["眼看就要", "馬上就要"],
+    "ex": {
+      "ja": "空が暗くなって、今にも雨が降りそうです。",
+      "furigana": "{空|そら}が{暗|くら}くなって、{今|いま}にも{雨|あめ}が{降|ふ}りそうです。",
+      "target": "今にも",
+      "en": "The sky has gone dark and it looks like it could rain any minute.",
+      "zh": "天色暗了下來，眼看就要下雨了。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0414",
+    "zh": ["印象", "形象", "想像"],
+    "ex": {
+      "ja": "北海道には、寒くて雪が多いというイメージがあります。",
+      "furigana": "{北海道|ほっかいどう}には、{寒|さむ}くて{雪|ゆき}が{多|おお}いというイメージがあります。",
+      "target": "イメージ",
+      "en": "Hokkaido has an image of being cold and snowy.",
+      "zh": "北海道給人寒冷又多雪的印象。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0415",
+    "zh": ["不", "不是"],
+    "ex": {
+      "ja": "いや、それは違うと思います。",
+      "furigana": "いや、それは{違|ちが}うと{思|おも}います。",
+      "target": "いや",
+      "en": "No, I don't think that's right.",
+      "zh": "不，我覺得那不對。"
+    },
+    "tags": ["basic", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0416",
+    "zh": ["以來", "自從…之後"],
+    "ex": {
+      "ja": "日本に来て以来、毎日日本語で日記を書いています。",
+      "furigana": "{日本|にほん}に{来|き}て{以来|いらい}、{毎日|まいにち}{日本語|にほんご}で{日記|にっき}を{書|か}いています。",
+      "target": "以来",
+      "en": "Ever since I came to Japan, I've kept a diary in Japanese every day.",
+      "zh": "自從來到日本以後，我每天都用日文寫日記。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0417",
+    "zh": ["委託", "請求", "依賴"],
+    "ex": {
+      "ja": "エアコンが壊れたので、修理を依頼しました。",
+      "furigana": "エアコンが{壊|こわ}れたので、{修理|しゅうり}を{依頼|いらい}しました。",
+      "target": "依頼しました",
+      "en": "The air conditioner broke, so I asked for it to be repaired.",
+      "zh": "冷氣壞了，所以我請人來修理。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0418",
+    "zh": ["焦躁", "煩躁", "不耐煩"],
+    "ex": {
+      "ja": "電車がなかなか来なくて、いらいらしました。",
+      "furigana": "{電車|でんしゃ}がなかなか{来|こ}なくて、いらいらしました。",
+      "target": "いらいら",
+      "en": "The train just wouldn't come, and I got irritated.",
+      "zh": "電車遲遲不來，讓我很煩躁。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0419",
+    "zh": ["歡迎", "歡迎光臨"],
+    "ex": {
+      "ja": "いらっしゃい！今日はいい魚が入っていますよ。",
+      "furigana": "いらっしゃい！{今日|きょう}はいい{魚|さかな}が{入|はい}っていますよ。",
+      "target": "いらっしゃい",
+      "en": "Welcome! We've got some good fish in today.",
+      "zh": "歡迎光臨！今天有新鮮的好魚喔。"
+    },
+    "tags": ["greetings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0420",
+    "zh": ["醫療"],
+    "ex": {
+      "ja": "日本の医療は、世界でも進んでいると言われています。",
+      "furigana": "{日本|にほん}の{医療|いりょう}は、{世界|せかい}でも{進|すす}んでいると{言|い}われています。",
+      "target": "医療",
+      "en": "Japan's medical care is said to be among the most advanced in the world.",
+      "zh": "日本的醫療據說在世界上也很先進。"
+    },
+    "tags": ["health", "society"],
+    "freq": 2
+  }
+]

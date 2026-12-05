@@ -1,0 +1,482 @@
+{
+  "topic": "giving-receiving",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "request-ladder",
+      "title": { "en": "Softer and softer requests", "zhHant": "越來越委婉的請求" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned to ask with 〜てくれませんか, 〜てもらえませんか and 〜ていただけませんか. Three small changes make a request softer still. A negative question leaves the other person room to say no. The potential of もらう or いただく (もらえる, いただける) asks whether you could receive help, instead of asking what the other person will do. And でしょうか in place of か turns the question into \"I wonder\", so it does not press for an answer.",
+            "zhHant": "N4 學過用「〜てくれませんか」「〜てもらえませんか」「〜ていただけませんか」來請求。再做三個小改變，請求會更委婉。否定的問句給對方留下拒絕的空間。用「もらう」「いただく」的可能形（「もらえる」「いただける」），是問自己能不能得到幫忙，而不是問對方要不要做。把「か」換成「でしょうか」，問句就變成『不知道……』，不會催對方回答。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Three ways to soften a request", "zhHant": "讓請求變委婉的三個方法" },
+          "head": [
+            { "en": "Change", "zhHant": "改變" },
+            { "en": "Before", "zhHant": "改變前" },
+            { "en": "After", "zhHant": "改變後" },
+            { "en": "What it adds", "zhHant": "多了什麼語氣" }
+          ],
+          "rows": [
+            [
+              { "en": "positive → negative", "zhHant": "肯定 → 否定" },
+              "ちょっと{手伝|てつだ}ってくれる？",
+              "ちょっと{手伝|てつだ}ってくれない？",
+              { "en": "\"won't you?\": easier to say no", "zhHant": "『可以……嗎？』：對方比較好拒絕" }
+            ],
+            [
+              { "en": "くれる → もらえる", "zhHant": "「くれる」→「もらえる」" },
+              "ちょっと{手伝|てつだ}ってくれない？",
+              "ちょっと{手伝|てつだ}ってもらえない？",
+              { "en": "asks whether you can get help, not what they will do", "zhHant": "問自己能不能得到幫忙，而不是對方做不做" }
+            ],
+            [
+              { "en": "か → でしょうか", "zhHant": "「か」→「でしょうか」" },
+              "{手伝|てつだ}っていただけませんか。",
+              "{手伝|てつだ}っていただけないでしょうか。",
+              { "en": "\"I wonder if…\": does not press", "zhHant": "『不知道能不能……』：不催促對方" }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "New steps on the ladder", "zhHant": "請求階梯上的新說法" },
+          "head": [
+            { "en": "Request", "zhHant": "請求" },
+            { "en": "Politeness", "zhHant": "禮貌程度" },
+            { "en": "Say it to", "zhHant": "對象" }
+          ],
+          "rows": [
+            ["{約束|やくそく}の{日|ひ}、{変|か}えてくれない？", { "en": "casual", "zhHant": "隨便" }, { "en": "friends, family", "zhHant": "朋友、家人" }],
+            ["{約束|やくそく}の{日|ひ}、{変|か}えてもらえない？", { "en": "casual, softer", "zhHant": "隨便，語氣較委婉" }, { "en": "friends, for a bigger favour", "zhHant": "朋友，請對方幫比較大的忙時" }],
+            ["{約束|やくそく}の{日|ひ}を{変|か}えていただけますか。", { "en": "polite", "zhHant": "禮貌" }, { "en": "people above you, for a small favour", "zhHant": "長輩、上司，請對方幫小忙時" }],
+            ["{約束|やくそく}の{日|ひ}を{変|か}えていただけないでしょうか。", { "en": "very polite", "zhHant": "非常禮貌" }, { "en": "teachers, bosses, customers; big favours; e-mails", "zhHant": "老師、上司、客人；請對方幫大忙時；電子郵件" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Polite requests rarely start cold. A cushion phrase before the request prepares the listener and shows that you know you are asking for something. Between friends, {悪|わる}いけど does the same job.",
+            "zhHant": "有禮貌的請求很少一開口就直接說。在請求前面加一句緩衝的話，可以讓對方有心理準備，也表示你知道自己在麻煩對方。朋友之間則用「{悪|わる}いけど」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "すみませんが", "meaning": { "en": "Excuse me, but…", "zhHant": "不好意思……" }, "note": { "en": "with anyone", "zhHant": "對誰都可以用" } },
+            { "ja": "{悪|わる}いけど", "meaning": { "en": "Sorry to ask, but…", "zhHant": "不好意思，可以……" }, "note": { "en": "friends and family only", "zhHant": "只對朋友和家人用" } },
+            { "ja": "{申|もう}し{訳|わけ}ないんですが", "meaning": { "en": "I'm sorry to trouble you, but…", "zhHant": "很抱歉麻煩您……" } },
+            { "ja": "お{忙|いそが}しいところすみませんが", "meaning": { "en": "I'm sorry to bother you when you're busy, but…", "zhHant": "百忙之中打擾您，不好意思……" } },
+            { "ja": "もしよろしければ", "meaning": { "en": "If it's all right with you…", "zhHant": "如果方便的話……" } }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{悪|わる}いけど、{駅|えき}まで{迎|むか}えに{来|き}てくれない？", "en": "Sorry to ask, but could you come and pick me up at the station?", "zhHant": "不好意思，可以來車站接我嗎？" },
+            { "ja": "お{忙|いそが}しいところすみませんが、{推薦状|すいせんじょう}を{書|か}いていただけないでしょうか。", "en": "I'm sorry to bother you when you're busy, but would it be possible for you to write me a letter of recommendation?", "zhHant": "百忙之中打擾您，不知道能不能請您幫我寫推薦信？" },
+            { "ja": "もしよろしければ、もう{少|すこ}しゆっくり{話|はな}していただけますか。", "en": "If you don't mind, could you speak a little more slowly?", "zhHant": "如果方便的話，可以請您說慢一點嗎？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-giving-receiving-01",
+          "ask": {
+            "en": "You want your professor to write you a letter of recommendation, which is a big favour. Which request is the most appropriate?",
+            "zhHant": "你想請教授幫你寫推薦信，這是很大的請託。哪一個請求最恰當？"
+          },
+          "options": [
+            "お{忙|いそが}しいところすみませんが、{推薦状|すいせんじょう}を{書|か}いていただけないでしょうか。",
+            "{悪|わる}いけど、{推薦状|すいせんじょう}を{書|か}いてもらえない？",
+            "お{忙|いそが}しいところすみませんが、{推薦状|すいせんじょう}を{書|か}いてさしあげませんか。",
+            "お{忙|いそが}しいところすみませんが、{推薦状|すいせんじょう}を{書|か}いていただきませんか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A cushion phrase plus 〜ていただけないでしょうか is the right level for a big favour from a professor. {悪|わる}いけど…もらえない？ is for friends. 〜てさしあげませんか asks the professor to do a favour for someone else, and 〜ていただきませんか is not a request: いただく has to be in the potential, いただけ-.",
+            "zhHant": "緩衝的話加上「〜ていただけないでしょうか」，最適合向教授提出大的請託。「{悪|わる}いけど…もらえない？」是對朋友說的。「〜てさしあげませんか」是請教授為別人做事，「〜ていただきませんか」則不是請求的說法：「いただく」必須用可能形「いただけ-」。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-02",
+          "ask": {
+            "en": "You are asking a friend to help you. Which makes {手伝|てつだ}ってくれる？ softer, while keeping it casual?",
+            "zhHant": "你要請朋友幫忙。哪一句能讓「{手伝|てつだ}ってくれる？」更委婉，但仍是口語？"
+          },
+          "options": ["{手伝|てつだ}ってくれない？", "{手伝|てつだ}ってあげない？", "{手伝|てつだ}ってもらった？", "{手伝|てつだ}わなかった？"],
+          "answer": 0,
+          "explain": {
+            "en": "The negative question 〜てくれない？ leaves your friend room to say no, so it sounds softer. 〜てあげない？ asks your friend to help someone else, 〜てもらった？ asks whether they got help, and {手伝|てつだ}わなかった？ asks whether they helped in the past.",
+            "zhHant": "否定問句「〜てくれない？」給朋友留下拒絕的空間，所以聽起來比較委婉。「〜てあげない？」是請朋友幫別人，「〜てもらった？」是問對方有沒有得到幫忙，「{手伝|てつだ}わなかった？」則是問對方過去有沒有幫忙。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-03",
+          "ja": "（　）、{窓|まど}を{少|すこ}し{開|あ}けていただけますか。",
+          "options": ["すみませんが", "おかげさまで", "お{先|さき}に{失礼|しつれい}します", "ごちそうさまでした"],
+          "answer": 0,
+          "translation": { "en": "Excuse me, but could you open the window a little?", "zhHant": "不好意思，可以請您把窗戶打開一點嗎？" },
+          "explain": {
+            "en": "すみませんが is a cushion phrase that leads into a request. おかげさまで thanks someone for their help, お{先|さき}に{失礼|しつれい}します is said when you leave before others, and ごちそうさまでした is said after a meal. None of them can introduce a request.",
+            "zhHant": "「すみませんが」是引出請求的緩衝說法。「おかげさまで」是感謝對方的照顧，「お{先|さき}に{失礼|しつれい}します」是比別人先離開時說的話，「ごちそうさまでした」是吃完飯說的話，都不能用來引出請求。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sasete-morau",
+      "title": { "en": "〜させてもらう: being allowed to", "zhHant": "「〜させてもらう」：得到允許" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Put the causative て-form (〜させて, 〜せて) before a giving-receiving verb and the favour becomes permission: instead of someone doing something for you, someone lets you do it. The direction rules do not change. Use くれる when someone lets you, もらう when you are the subject, and あげる when you let someone else.",
+            "zhHant": "在授受動詞前面加上使役形的「て形」（「〜させて」「〜せて」），幫忙就變成了允許：不是別人為你做事，而是別人讓你做事。方向的規則不變：別人讓你做用「くれる」，以你為主語用「もらう」，你讓別人做用「あげる」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pattern", "zhHant": "句型" },
+            { "en": "Who lets whom", "zhHant": "誰讓誰做" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜させてくれる", { "en": "someone lets me", "zhHant": "別人讓我做" }, "{兄|あに}がパソコンを{使|つか}わせてくれました。", { "en": "My brother let me use his computer.", "zhHant": "哥哥讓我用了他的電腦。" }],
+            ["〜させてもらう", { "en": "I am allowed to", "zhHant": "我得到允許" }, "{店長|てんちょう}に{早|はや}く{帰|かえ}らせてもらいました。", { "en": "The manager let me go home early.", "zhHant": "店長讓我提早回家了。" }],
+            ["〜させてあげる", { "en": "I let someone", "zhHant": "我讓別人做" }, "{子供|こども}たちを{好|す}きなだけ{遊|あそ}ばせてあげました。", { "en": "I let the children play as much as they liked.", "zhHant": "我讓孩子們盡情地玩。" }],
+            ["〜させてください", { "en": "let me (a request)", "zhHant": "請讓我做（請求）" }, "その{仕事|しごと}、わたしにやらせてください。", { "en": "Please let me do that job.", "zhHant": "那份工作請讓我來做。" }],
+            ["〜させてもらえませんか", { "en": "could you let me…?", "zhHant": "可以讓我……嗎？" }, "{明日|あした}、{休|やす}ませてもらえませんか。", { "en": "Could I have tomorrow off?", "zhHant": "明天可以讓我請假嗎？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch who does the action. With 〜てもらう the other person acts for you. With 〜させてもらう you act yourself, with their permission. One extra さ or せ changes who is behind the wheel in the pair below.",
+            "zhHant": "注意是誰在做動作。「〜てもらう」是對方為你做，「〜させてもらう」是你自己做，只是得到了對方的允許。下面這兩句只差一個「させ」，開車的人就不一樣了。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{先輩|せんぱい}に{車|くるま}を{運転|うんてん}してもらいました。",
+              "en": "My senior drove the car for me.",
+              "zhHant": "學長幫我開了車。",
+              "note": { "en": "The senior drives.", "zhHant": "開車的是學長。" }
+            },
+            {
+              "ja": "{先輩|せんぱい}に{車|くるま}を{運転|うんてん}させてもらいました。",
+              "en": "My senior let me drive the car.",
+              "zhHant": "學長讓我開了他的車。",
+              "note": { "en": "You drive, with your senior's permission.", "zhHant": "開車的是你，得到了學長的允許。" }
+            },
+            { "ja": "すみません、ちょっとトイレを{使|つか}わせてもらえませんか。", "en": "Excuse me, could I possibly use your toilet?", "zhHant": "不好意思，可以借用一下洗手間嗎？" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The causative is formed as you learned at N4: {五段|ごだん} verbs move the last sound to the あ row and add せる ({休|やす}む → {休|やす}ませる, {使|つか}う → {使|つか}わせる), {一段|いちだん} verbs add させる ({見|み}る → {見|み}させる), and する and {来|く}る become させる and {来|こ}させる. The very polite 〜させていただく, so common at work, is explained on the Keigo page.",
+            "zhHant": "使役形的變化和 N4 學過的一樣：五段動詞把最後一個音改成「あ」段再加「せる」（「{休|やす}む」→「{休|やす}ませる」、「{使|つか}う」→「{使|つか}わせる」），一段動詞加「させる」（「{見|み}る」→「{見|み}させる」），「する」和「{来|く}る」變成「させる」和「{来|こ}させる」。職場上常聽到的非常禮貌的「〜させていただく」，請看『敬語』頁的說明。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-giving-receiving-04",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{店長|てんちょう}に{早|はや}く{帰|かえ}らせてもらいました。",
+          "options": [
+            { "en": "The manager let me go home early.", "zhHant": "店長讓我提早回家了。" },
+            { "en": "The manager went home early for my sake.", "zhHant": "店長為了我提早回家了。" },
+            { "en": "I made the manager go home early.", "zhHant": "我要求店長提早回家。" },
+            { "en": "I allowed the manager to go home early.", "zhHant": "我允許店長提早回家。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Causative + もらう: you are the one who goes home, and the manager, marked with に, gives permission. \"The manager went home for me\" would be {帰|かえ}ってくれた. Making or allowing the manager to go home would need you as the one who lets: {店長|てんちょう}を{帰|かえ}らせた or {帰|かえ}らせてあげた.",
+            "zhHant": "使役形加「もらう」：回家的是你，用「に」表示的店長給了你允許。『店長為了我回家』要說「{帰|かえ}ってくれた」。如果是你要求或允許店長回家，就變成由你讓對方做：「{店長|てんちょう}を{帰|かえ}らせた」或「{帰|かえ}らせてあげた」。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-05",
+          "ja": "すみません、{気分|きぶん}が{悪|わる}いので、{少|すこ}し（　）もらえませんか。",
+          "options": ["{休|やす}ませて", "{休|やす}んで", "{休|やす}まれて", "{休|やす}めて"],
+          "answer": 0,
+          "translation": { "en": "Excuse me, I don't feel well. Could you let me rest for a while?", "zhHant": "不好意思，我不太舒服，可以讓我休息一下嗎？" },
+          "explain": {
+            "en": "You are the one who wants to rest, so you ask for permission with the causative: {休|やす}ませてもらえませんか. {休|やす}んでもらえませんか would ask the listener to rest. {休|やす}まれて is the passive and {休|やす}めて the potential; neither can go before もらう here.",
+            "zhHant": "想休息的是你，所以用使役形請求允許：「{休|やす}ませてもらえませんか」。「{休|やす}んでもらえませんか」是請對方休息。「{休|やす}まれて」是被動形，「{休|やす}めて」是可能形，這裡都不能接「もらう」。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-06",
+          "ask": { "en": "Which sentence means \"I let my little sister use my computer\"?", "zhHant": "哪一句是『我讓妹妹用我的電腦』的意思？" },
+          "options": [
+            "{妹|いもうと}にパソコンを{使|つか}わせてあげました。",
+            "{妹|いもうと}にパソコンを{使|つか}ってあげました。",
+            "{妹|いもうと}にパソコンを{使|つか}わせてもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Causative + あげる means you let someone do something. {使|つか}ってあげました means you used the computer yourself for your sister, for example to look something up for her. {使|つか}わせてもらいました means your sister let you use hers.",
+            "zhHant": "使役形加「あげる」表示你讓別人做某事。「{使|つか}ってあげました」是你自己為妹妹用電腦，例如幫她查東西。「{使|つか}わせてもらいました」則是妹妹讓你用她的電腦。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "favours-for-others",
+      "title": { "en": "〜てあげて, 〜てやって and a strong 〜てやる", "zhHant": "「〜てあげて」「〜てやって」和語氣強烈的「〜てやる」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "You can also ask someone to do a favour for a third person. Use 〜てあげて between friends and 〜てあげてください politely. The あげる shows that the third person, not you, is the one who benefits: おばあちゃんに{電話|でんわ}してあげて, \"give Grandma a call, she'd like that\".",
+            "zhHant": "也可以請別人為第三個人做事。朋友之間用「〜てあげて」，有禮貌地說用「〜てあげてください」。「あげる」表示受惠的是第三個人，不是你：「おばあちゃんに{電話|でんわ}してあげて」（打個電話給奶奶吧，她會很高興）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "When the third person is your own child or family member and you are asking someone outside the family, many speakers use やる instead: うちの{息子|むすこ}と{遊|あそ}んでやってください. Lowering your own family like this is a kind of modesty, so it does not sound rough here.",
+            "zhHant": "如果第三個人是自己的孩子或家人，而你是在拜託家人以外的人，很多人會改用「やる」：「うちの{息子|むすこ}と{遊|あそ}んでやってください」。這樣降低自己家人的說法是一種謙虛，所以在這裡不會顯得粗魯。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜てやる has one more use, heard in dramas, in sport and in angry moments: strong determination, often against someone. {絶対|ぜったい}に{勝|か}ってやる means \"I'll beat them, just watch\". It sounds rough, so it is one to recognise rather than use.",
+            "zhHant": "「〜てやる」還有一個用法，常在電視劇、運動場上和生氣的時候聽到：表示強烈的決心，而且常常帶著和誰較勁的語氣。「{絶対|ぜったい}に{勝|か}ってやる」的意思是『我一定要贏給你看』。這個說法很粗魯，聽得懂就好，不必自己用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Form", "zhHant": "形式" },
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜てあげて", { "en": "asking a friend to do a favour for a third person", "zhHant": "請朋友為第三個人做事" }, "おばあちゃん、{寂|さび}しがってたよ。{電話|でんわ}してあげて。", { "en": "Grandma was feeling lonely. Give her a call.", "zhHant": "奶奶說她很寂寞喔。打個電話給她吧。" }],
+            ["〜てあげてください", { "en": "the same, politely", "zhHant": "同上，有禮貌的說法" }, "{新|あたら}しい{人|ひと}に{仕事|しごと}を{教|おし}えてあげてください。", { "en": "Please show the new person how the job is done.", "zhHant": "請教新來的人怎麼做這份工作。" }],
+            ["〜てやってください", { "en": "asking a favour for your own child or family", "zhHant": "為自己的孩子或家人拜託別人" }, "これからも{息子|むすこ}と{仲|なか}よくしてやってください。", { "en": "Please go on being friends with my son.", "zhHant": "今後也請和我兒子好好相處。" }],
+            ["〜てやる", { "en": "strong determination (rough)", "zhHant": "強烈的決心（粗魯）" }, "{次|つぎ}の{試合|しあい}は{絶対|ぜったい}に{勝|か}ってやる。", { "en": "I'm going to win the next match, no matter what.", "zhHant": "下一場比賽我一定要贏。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-giving-receiving-07",
+          "ask": {
+            "en": "Your friend's grandmother lives alone and feels lonely. What do you tell your friend?",
+            "zhHant": "朋友的奶奶一個人住，覺得很寂寞。你會對朋友怎麼說？"
+          },
+          "ja": "たまにはおばあちゃんに{電話|でんわ}して（　）。",
+          "options": ["あげて", "くれて", "いただいて", "くださって"],
+          "answer": 0,
+          "translation": { "en": "Give your grandma a call now and then.", "zhHant": "偶爾打個電話給奶奶吧。" },
+          "explain": {
+            "en": "You are asking your friend to do a favour for a third person, the grandmother, so 〜てあげて fits. くれて and くださって would make the favour come to you, and they are not request forms on their own. いただいて would mean receiving a favour, which does not fit either.",
+            "zhHant": "你是請朋友為第三個人（奶奶）做事，所以用「〜てあげて」。「くれて」「くださって」表示幫忙是給你的，而且單獨用也不是請求的說法。「いただいて」是接受別人的幫忙，意思也不對。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-08",
+          "ask": { "en": "A mother says this to her son's friend. Which fits the blank?", "zhHant": "一位媽媽對兒子的朋友這樣說。空格要填哪一個？" },
+          "ja": "これからも、うちの{子|こ}と{遊|あそ}んで（　）ね。",
+          "options": ["やって", "さしあげて", "もらって", "くれて"],
+          "answer": 0,
+          "translation": { "en": "Please keep playing with our boy.", "zhHant": "以後也要繼續陪我們家孩子玩喔。" },
+          "explain": {
+            "en": "The mother asks an outsider to do a favour for her own child, so the modest 〜てやって fits. さしあげて would raise her own child, もらって would ask the friend to get someone else to play, and くれて is not a request form.",
+            "zhHant": "媽媽是請外人為自己的孩子做事，所以用謙虛的「〜てやって」。「さしあげて」會抬高自己的孩子，「もらって」變成要朋友請別人來玩，「くれて」則不是請求的說法。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-09",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{今度|こんど}の{試験|しけん}は、{絶対|ぜったい}に{合格|ごうかく}してやる！",
+          "options": [
+            { "en": "I'm determined to pass the next exam.", "zhHant": "下次考試我一定要考過。" },
+            { "en": "I'll help someone pass the next exam.", "zhHant": "我會幫別人通過下次考試。" },
+            { "en": "Someone will help me pass the next exam.", "zhHant": "有人會幫我通過下次考試。" },
+            { "en": "I passed the exam for someone else.", "zhHant": "我替別人考過了考試。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Here 〜てやる does not give a favour to anyone: it shows strong determination. Helping someone pass would be {合格|ごうかく}できるように{手伝|てつだ}ってあげる, and help coming to you would use くれる or もらう.",
+            "zhHant": "這裡的「〜てやる」不是為誰做事，而是表示強烈的決心。幫別人考過要說「{合格|ごうかく}できるように{手伝|てつだ}ってあげる」，別人幫你則要用「くれる」或「もらう」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "favour-or-nuisance",
+      "title": { "en": "Favour or nuisance: 〜てもらって{助|たす}かった and 〜られて{困|こま}った", "zhHant": "是幫忙還是困擾：「〜てもらって{助|たす}かった」和「〜られて{困|こま}った」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The same event can be told as a favour or as a nuisance. 〜てくれる and 〜てもらう say that you were glad. The passive with the other person marked by に often says the opposite: it happened to you and you did not like it. This is called the suffering passive ({迷惑|めいわく}の{受身|うけみ}), and it often comes with {困|こま}った, {嫌|いや}だった or {眠|ねむ}れなかった.",
+            "zhHant": "同一件事，可以說成是幫忙，也可以說成是困擾。「〜てくれる」「〜てもらう」表示你很高興。用「に」表示對方的被動句，常常表示相反的意思：事情發生在你身上，而你不喜歡。這叫做「{迷惑|めいわく}の{受身|うけみ}」（受害被動），後面常接「{困|こま}った」「{嫌|いや}だった」「{眠|ねむ}れなかった」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "As a favour", "zhHant": "說成幫忙" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "As a nuisance", "zhHant": "說成困擾" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{母|はは}が{手紙|てがみ}を{読|よ}んでくれた。", { "en": "Mum read the letter to me.", "zhHant": "媽媽唸信給我聽。" }, "{母|はは}に{手紙|てがみ}を{読|よ}まれた。", { "en": "Mum read my letter (and I didn't want her to).", "zhHant": "我的信被媽媽看了（我不希望她看）。" }],
+            ["{友|とも}だちに{来|き}てもらって、{助|たす}かった。", { "en": "My friend came over, which was a big help.", "zhHant": "朋友來了，幫了我大忙。" }, "{友|とも}だちに{急|きゅう}に{来|こ}られて、{困|こま}った。", { "en": "My friend turned up out of the blue, which was awkward.", "zhHant": "朋友突然跑來，讓我很困擾。" }],
+            ["{弟|おとうと}が{残|のこ}りのケーキを{食|た}べてくれた。", { "en": "My brother finished the leftover cake for me.", "zhHant": "弟弟幫我把剩下的蛋糕吃掉了。" }, "{弟|おとうと}にわたしのケーキを{食|た}べられた。", { "en": "My brother ate my cake!", "zhHant": "我的蛋糕被弟弟吃掉了！" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Intransitive verbs can be used this way too, and then there is no favour version at all: {雨|あめ}に{降|ふ}られた (I got caught in the rain), {夜中|よなか}に{子供|こども}に{泣|な}かれた (my child cried in the night, and I got no sleep).",
+            "zhHant": "自動詞也可以這樣用，而且這時根本沒有『幫忙』的說法：「{雨|あめ}に{降|ふ}られた」（被雨淋了）、「{夜中|よなか}に{子供|こども}に{泣|な}かれた」（半夜孩子哭個不停，害我沒睡好）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "One more twist: くれる can be sarcastic. {大変|たいへん}なことをしてくれたね means \"well, you've really done it now\", not thanks. The tone and the situation tell you which it is.",
+            "zhHant": "還有一點：「くれる」也可以用來諷刺。「{大変|たいへん}なことをしてくれたね」的意思是『你可真是闖了大禍啊』，不是道謝。是哪一種意思，要看語氣和情況。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{引|ひ}っ{越|こ}しのとき、{先輩|せんぱい}に{車|くるま}を{出|だ}してもらって{助|たす}かりました。", "en": "When I moved house, my senior drove his car over for me, which was a great help.", "zhHant": "搬家的時候，學長開車來幫忙，真是幫了大忙。" },
+            { "ja": "{隣|となり}の{人|ひと}に{夜|よる}{遅|おそ}くまでピアノを{弾|ひ}かれて、{眠|ねむ}れませんでした。", "en": "The person next door played the piano until late at night, and I couldn't sleep.", "zhHant": "隔壁的人彈鋼琴彈到很晚，害我睡不著。" },
+            { "ja": "{駅|えき}から{歩|ある}いて{帰|かえ}る{途中|とちゅう}で、{雨|あめ}に{降|ふ}られました。", "en": "I got caught in the rain on my way home from the station.", "zhHant": "從車站走路回家的途中被雨淋了。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-giving-receiving-10",
+          "ja": "{引|ひ}っ{越|こ}しのとき、{友|とも}だちに（　）、{本当|ほんとう}に{助|たす}かりました。",
+          "options": ["{手伝|てつだ}ってもらって", "{手伝|てつだ}われて", "{手伝|てつだ}ってあげて", "{手伝|てつだ}わせられて"],
+          "answer": 0,
+          "translation": { "en": "When I moved house, my friends helped me, and it was a real help.", "zhHant": "搬家的時候，朋友來幫我，真的幫了大忙。" },
+          "explain": {
+            "en": "{助|たす}かりました says you were glad, so the favour form 〜てもらって fits. {手伝|てつだ}われて is a passive, which suggests a nuisance and clashes with {助|たす}かった. 〜てあげて would mean you helped your friends, and {手伝|てつだ}わせられて means you were made to help.",
+            "zhHant": "「{助|たす}かりました」表示你很感謝，所以用表示幫忙的「〜てもらって」。「{手伝|てつだ}われて」是被動形，帶有困擾的意思，和「{助|たす}かった」矛盾。「〜てあげて」是你幫朋友，「{手伝|てつだ}わせられて」是你被迫幫忙。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-11",
+          "ask": { "en": "How does the speaker feel?", "zhHant": "說話者的心情如何？" },
+          "ja": "{隣|となり}の{人|ひと}に{夜|よる}{遅|おそ}くまでピアノを{弾|ひ}かれました。",
+          "options": [
+            { "en": "Annoyed: the neighbour's playing bothered them.", "zhHant": "很困擾：鄰居的琴聲吵到了自己。" },
+            { "en": "Grateful: the neighbour played for them.", "zhHant": "很感謝：鄰居特地彈給自己聽。" },
+            { "en": "Proud: they played the piano for the neighbour.", "zhHant": "很得意：自己彈鋼琴給鄰居聽。" },
+            { "en": "Sorry: they kept the neighbour awake.", "zhHant": "很抱歉：自己吵得鄰居睡不著。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The passive with the neighbour marked by に is the suffering passive: the playing happened to the speaker and bothered them. A grateful speaker would say {弾|ひ}いてくれました. In the last two options the speaker plays, but here the neighbour does.",
+            "zhHant": "用「に」表示鄰居的被動句是受害被動：彈琴這件事發生在說話者身上，讓他很困擾。如果是感謝，會說「{弾|ひ}いてくれました」。後兩個選項是說話者在彈琴，但這句話裡彈琴的是鄰居。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-12",
+          "ja": "{駅|えき}から{歩|ある}いて{帰|かえ}る{途中|とちゅう}で、{雨|あめ}に（　）。",
+          "options": ["{降|ふ}られました", "{降|ふ}ってもらいました", "{降|ふ}らせました", "{降|ふ}ってくれました"],
+          "answer": 0,
+          "translation": { "en": "I got caught in the rain on my way home from the station.", "zhHant": "從車站走路回家的途中被雨淋了。" },
+          "explain": {
+            "en": "Getting rained on is a nuisance, and the intransitive {降|ふ}る takes the suffering passive: {雨|あめ}に{降|ふ}られました. The rain does nobody a favour, so もらう and くれる do not fit, and {降|ふ}らせました would mean you made it rain.",
+            "zhHant": "被雨淋是一件困擾的事，自動詞「{降|ふ}る」用受害被動：「{雨|あめ}に{降|ふ}られました」。雨不是在幫誰的忙，所以「もらう」和「くれる」都不對；「{降|ふ}らせました」則是你讓天下雨。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-wishes",
+      "title": { "en": "Thanking and wishing: 〜てくれてありがとう, 〜ていただきたい", "zhHant": "道謝與希望：「〜てくれてありがとう」「〜ていただきたい」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "To thank someone for something they did, put the て-form of くれる, くださる or いただく before ありがとう: {来|き}てくれてありがとう to a friend, {来|き}てくださって or {来|き}ていただいてありがとうございます to someone above you. The verb alone is not enough. {来|き}てありがとう sounds wrong, because ありがとう needs a favour to thank for.",
+            "zhHant": "要感謝別人為你做的事，就在「ありがとう」前面加上「くれる」「くださる」或「いただく」的「て形」：對朋友說「{来|き}てくれてありがとう」，對長輩說「{来|き}てくださって」或「{来|き}ていただいてありがとうございます」。只用動詞是不夠的。「{来|き}てありがとう」聽起來是錯的，因為「ありがとう」需要一個可以感謝的『幫忙』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To say you would like someone to do something, use 〜てほしい or 〜てもらいたい with friends and family, and 〜ていただきたい with people above you. Ending with んですが or のですが turns the wish into a gentle request: {先生|せんせい}にもぜひ{来|き}ていただきたいんですが.",
+            "zhHant": "要表示希望別人做某事，對朋友和家人用「〜てほしい」或「〜てもらいたい」，對長輩用「〜ていただきたい」。句尾加上「んですが」或「のですが」，希望就變成委婉的請求：「{先生|せんせい}にもぜひ{来|き}ていただきたいんですが」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "And when a favour goes unappreciated, 〜てあげたのに shows hurt feelings: せっかく{作|つく}ってあげたのに、{食|た}べてくれなかった, \"I went to the trouble of making it for him, and he wouldn't eat it\". Use it with care, because it reminds the listener that you did them a favour.",
+            "zhHant": "幫了忙卻沒有被領情時，「〜てあげたのに」表示心裡受傷：「せっかく{作|つく}ってあげたのに、{食|た}べてくれなかった」（我特地為他做的，他卻不吃）。這個說法要小心用，因為它等於在提醒對方：我可是幫過你的。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Purpose", "zhHant": "目的" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Polite", "zhHant": "禮貌" }
+          ],
+          "rows": [
+            [{ "en": "thanks", "zhHant": "道謝" }, "{手伝|てつだ}ってくれてありがとう。", "{手伝|てつだ}っていただいて、ありがとうございました。"],
+            [{ "en": "thanks: it helped", "zhHant": "道謝：幫了大忙" }, "{教|おし}えてくれて{助|たす}かった。", "{教|おし}えてくださって{助|たす}かりました。"],
+            [{ "en": "a wish", "zhHant": "希望" }, "{結婚式|けっこんしき}にぜひ{来|き}てほしいな。", "{結婚式|けっこんしき}にぜひ{来|き}ていただきたいです。"],
+            [{ "en": "hurt feelings", "zhHant": "心裡受傷" }, "せっかく{作|つく}ってあげたのに。", { "en": "(not said to people above you)", "zhHant": "（不對長輩說）" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-giving-receiving-13",
+          "ja": "わざわざ{駅|えき}まで{迎|むか}えに{来|き}て（　）、ありがとう。",
+          "options": ["くれて", "あげて", "やって", "させて"],
+          "answer": 0,
+          "translation": { "en": "Thanks for coming all the way to the station to pick me up.", "zhHant": "謝謝你特地到車站來接我。" },
+          "explain": {
+            "en": "Your friend did you a favour, so thank them with 〜てくれてありがとう. あげて and やって would send the favour away from you, and させて would mean someone let you come.",
+            "zhHant": "是朋友幫了你，所以用「〜てくれてありがとう」道謝。「あげて」「やって」表示幫忙是給別人的，「させて」則變成有人讓你來。"
+          }
+        },
+        {
+          "id": "n3-q-giving-receiving-14",
+          "ask": {
+            "en": "Your boss checked your documents although she was busy. Which fits the blank?",
+            "zhHant": "上司很忙，還是幫你看了資料。空格要填哪一個？"
+          },
+          "ja": "お{忙|いそが}しいところ、{資料|しりょう}を{見|み}て（　）、ありがとうございました。",
+          "options": ["いただいて", "さしあげて", "あげて", "もらわれて"],
+          "answer": 0,
+          "translation": { "en": "Thank you for looking at my documents when you were so busy.", "zhHant": "謝謝您百忙之中幫我看資料。" },
+          "explain": {
+            "en": "You received a favour from your boss, so the humble いただいて fits (くださって would also be right). さしあげて and あげて would mean you did the favour for her, and もらわれて is not a real form.",
+            "zhHant": "你接受了上司的幫忙，所以用謙讓的「いただいて」（用「くださって」也對）。「さしあげて」「あげて」表示是你幫上司，「もらわれて」則不是正確的說法。"
+          }
+        }
+      ]
+    }
+  ]
+}

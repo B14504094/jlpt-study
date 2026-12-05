@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-091",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜気味",
+    "formation": "N／Vます形（ますを取る）+ 気味（ぎみ）（だ／で／の N）",
+    "meaning": {
+      "en": "a touch of; slightly; a bit (on the … side)",
+      "zhHant": "有點…；稍微有…的傾向"
+    },
+    "explanation": {
+      "en": "気味 (read ぎみ here) says that a slight sign of some, usually unwelcome, state can be felt right now: 風邪気味 ('a touch of a cold'), 疲れ気味 ('a bit tired'), 太り気味 ('a bit overweight'), 遅れ気味 ('running a little behind'). It follows a noun or the ます-stem and is used as 〜気味だ, 〜気味で or 〜気味の + noun.",
+      "zhHant": "「気味」（這裡唸作「ぎみ」）表示現在稍微感覺得到某種狀態的跡象，通常是不好的狀態：「風邪気味」（有點感冒）、「疲れ気味」（有點累）、「太り気味」（有點發胖）、「遅れ気味」（進度有點落後）。接在名詞或動詞「ます」形語幹後面，用「〜気味だ」「〜気味で」「〜気味の＋名詞」的形式。"
+    },
+    "notes": {
+      "en": "Careful, Chinese speakers: 気味 has nothing to do with Chinese 氣味 'smell'. Compare 〜がち: がち is about how often something happens (風邪をひきがち 'I often catch colds'), 気味 about a slight sign now (風邪気味 'I feel a cold coming on'). 風邪っぽい means much the same as 風邪気味 but is more casual; 気味 is fine at work, for example when you call in sick.",
+      "zhHant": "要特別注意，「気味」和中文的『氣味』毫無關係。請和「〜がち」比較：「がち」說的是發生的頻率（「風邪をひきがち」：常常感冒），「気味」說的是現在稍微有點跡象（「風邪気味」：好像有點感冒）。「風邪っぽい」意思差不多，但比較口語；「気味」在職場上也能用，例如打電話請假的時候。"
+    },
+    "keys": ["気味"],
+    "examples": [
+      {
+        "ja": "少し風邪気味なので、今日は早めに帰ります。",
+        "furigana": "{少|すこ}し{風邪|かぜ}{気味|ぎみ}なので、{今日|きょう}は{早|はや}めに{帰|かえ}ります。",
+        "en": "I have a bit of a cold, so I'm going home early today.",
+        "zhHant": "我有點感冒，所以今天要早點回家。"
+      },
+      {
+        "ja": "最近、仕事が忙しくて、疲れ気味です。",
+        "furigana": "{最近|さいきん}、{仕事|しごと}が{忙|いそが}しくて、{疲|つか}れ{気味|ぎみ}です。",
+        "en": "Work has been busy lately, and I'm a little worn out.",
+        "zhHant": "最近工作很忙，有點累。"
+      },
+      {
+        "ja": "お正月に食べすぎて、ちょっと太り気味です。",
+        "furigana": "お{正月|しょうがつ}に{食|た}べすぎて、ちょっと{太|ふと}り{気味|ぎみ}です。",
+        "en": "I ate too much over New Year, and I've put on a little weight.",
+        "zhHant": "過年吃太多，有點發胖了。"
+      },
+      {
+        "ja": "パーティーの準備が少し遅れ気味ですが、間に合うでしょうか。",
+        "furigana": "パーティーの{準備|じゅんび}が{少|すこ}し{遅|おく}れ{気味|ぎみ}ですが、{間|ま}に{合|あ}うでしょうか。",
+        "en": "Preparations for the party are running a little behind. Will we make it in time?",
+        "zhHant": "派對的準備進度有點落後，來得及嗎？"
+      }
+    ],
+    "similar": ["n3-g-090", "n3-g-096", "n4-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "最近、寝る時間が少なくて、（　）気味です。",
+        "furigana": "{最近|さいきん}、{寝|ね}る{時間|じかん}が{少|すく}なくて、（　）{気味|ぎみ}です。",
+        "options": ["{疲|つか}れ", "{疲|つか}れて", "{疲|つか}れる", "{疲|つか}れた"],
+        "answer": 0,
+        "en": "I haven't been getting much sleep lately, so I'm a little tired.",
+        "zhHant": "最近睡眠時間很少，有點累。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日は朝から少し（　）なので、マスクをしています。",
+        "furigana": "{今日|きょう}は{朝|あさ}から{少|すこ}し（　）なので、マスクをしています。",
+        "options": ["{風邪|かぜ}がち", "{風邪|かぜ}だらけ", "{風邪|かぜ}{気味|ぎみ}", "{風邪|かぜ}{向|む}け"],
+        "answer": 2,
+        "en": "I've had a touch of a cold since this morning, so I'm wearing a mask.",
+        "zhHant": "我今天從早上就有點感冒，所以戴著口罩。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{初|はじ}めての{発表|はっぴょう}で、{田中|たなか}さんは",
+        "pieces": ["{少|すこ}し", "{緊張|きんちょう}", "{気味|ぎみ}の", "{顔|かお}を"],
+        "suffix": "していました。",
+        "en": "At his first presentation, Mr. Tanaka looked a little nervous.",
+        "zhHant": "第一次上台報告，田中先生的表情有點緊張。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-092",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜げ",
+    "formation": "い形容詞（〜い）／な形容詞（〜な）+ げ（だ／な N／に V）",
+    "meaning": {
+      "en": "looking …; with an air of …",
+      "zhHant": "看起來…的樣子；顯得…"
+    },
+    "explanation": {
+      "en": "げ attaches to an adjective stem (drop the い or な) and describes how someone's feelings show on the outside: 寂しげ ('lonely-looking'), 楽しげ ('cheerful'), 不安げ ('anxious-looking'), 得意げ ('proud, smug'). The result is a な-adjective: 寂しげな顔 ('a lonely face'), 楽しげに話す ('talk cheerfully').",
+      "zhHant": "「げ」接在形容詞語幹（去掉「い」或「な」）後面，描寫一個人的心情從外表看起來的樣子：「寂しげ」（顯得寂寞）、「楽しげ」（看起來很開心）、「不安げ」（顯得不安）、「得意げ」（得意洋洋）。變成「な」形容詞來用：「寂しげな顔」（寂寞的表情）、「楽しげに話す」（開心地聊天）。"
+    },
+    "notes": {
+      "en": "It is close to N4 〜そうだ（様態）, but 楽しげ sounds written and literary, so in everyday conversation 楽しそう is the natural choice. げ is used mainly for feelings seen in people's faces and behaviour, not for things like food or weather (✗ おいしげ → おいしそう), and it describes other people, not yourself. Common in novels, essays and descriptive writing.",
+      "zhHant": "和N4的「〜そうだ（様態）」很接近，但「楽しげ」比較書面、有文學味，日常會話一般說「楽しそう」。「げ」主要用在從表情或舉止看得出來的心情，不用在食物、天氣等事物上（✗「おいしげ」→「おいしそう」），而且是用來描寫別人，不用在自己身上。常見於小說、散文和描寫性的文章。"
+    },
+    "keys": ["[一-龯]+しげ", "[一-龯]+げ"],
+    "examples": [
+      {
+        "ja": "一人で座っている彼の顔は、どこか寂しげでした。",
+        "furigana": "{一人|ひとり}で{座|すわ}っている{彼|かれ}の{顔|かお}は、どこか{寂|さび}しげでした。",
+        "en": "Sitting there alone, he looked somehow lonely.",
+        "zhHant": "獨自坐著的他，表情顯得有些寂寞。"
+      },
+      {
+        "ja": "子どもたちが公園で楽しげに遊んでいます。",
+        "furigana": "{子|こ}どもたちが{公園|こうえん}で{楽|たの}しげに{遊|あそ}んでいます。",
+        "en": "The children are playing happily in the park.",
+        "zhHant": "孩子們在公園裡開心地玩耍。"
+      },
+      {
+        "ja": "試験に合格した弟は、得意げな顔をしていました。",
+        "furigana": "{試験|しけん}に{合格|ごうかく}した{弟|おとうと}は、{得意|とくい}げな{顔|かお}をしていました。",
+        "en": "Having passed the exam, my little brother looked very pleased with himself.",
+        "zhHant": "考試及格的弟弟一臉得意。"
+      },
+      {
+        "ja": "初めての会議で、新しく入った山田さんは不安げな様子でした。",
+        "furigana": "{初|はじ}めての{会議|かいぎ}で、{新|あたら}しく{入|はい}った{山田|やまだ}さんは{不安|ふあん}げな{様子|ようす}でした。",
+        "en": "At her first meeting, Ms. Yamada, who had just joined, looked anxious.",
+        "zhHant": "第一次開會，新進公司的山田小姐顯得很不安。"
+      }
+    ],
+    "similar": ["n4-g-043", "n4-g-055", "n3-g-096"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は（　）げに友達と話していました。",
+        "furigana": "{彼女|かのじょ}は（　）げに{友達|ともだち}と{話|はな}していました。",
+        "options": ["{楽|たの}しい", "{楽|たの}しく", "{楽|たの}し", "{楽|たの}しそう"],
+        "answer": 2,
+        "en": "She was chatting cheerfully with her friends.",
+        "zhHant": "她開心地和朋友聊天。"
+      },
+      {
+        "kind": "form",
+        "ja": "初めて一人で旅行に行く娘は、少し（　）げでした。",
+        "furigana": "{初|はじ}めて{一人|ひとり}で{旅行|りょこう}に{行|い}く{娘|むすめ}は、{少|すこ}し（　）げでした。",
+        "options": ["{不安|ふあん}な", "{不安|ふあん}", "{不安|ふあん}に", "{不安|ふあん}だ"],
+        "answer": 1,
+        "en": "My daughter, going on a trip alone for the first time, looked a little anxious.",
+        "zhHant": "第一次獨自去旅行的女兒，看起來有點不安。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}で{別|わか}れるとき、{祖母|そぼ}は",
+        "pieces": ["{少|すこ}し", "{悲|かな}し", "げな", "{顔|かお}を"],
+        "suffix": "していました。",
+        "en": "When we said goodbye at the station, my grandmother looked a little sad.",
+        "zhHant": "在車站分別的時候，奶奶的表情有點難過。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-093",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜向き／〜向け",
+    "formation": "N + 向き（むき）（だ／の N／に）／N + 向け（むけ）（だ／の N／に）",
+    "meaning": {
+      "en": "suitable for / aimed at, made for",
+      "zhHant": "適合…／以…為對象、專為…"
+    },
+    "explanation": {
+      "en": "Both follow a noun for a group of people. 向き (むき) means the thing happens to suit that group: この料理は簡単なので、忙しい人向きだ ('this dish is easy, so it suits busy people'). 向け (むけ) means it was made with that group as the target: 子ども向けの番組 ('a programme for children'), 海外向けの商品 ('products for overseas markets'). Both are used as 〜向き／向けだ, 〜向き／向けの + noun and 〜向き／向けに + verb.",
+      "zhHant": "兩者都接在表示某一群人的名詞後面。「向き」（唸作「むき」）表示東西本身剛好適合那群人：「この料理は簡単なので、忙しい人向きだ」（這道菜很簡單，適合忙碌的人）。「向け」（唸作「むけ」）表示製作時就以那群人為對象：「子ども向けの番組」（兒童節目）、「海外向けの商品」（外銷商品）。用法有「〜向き／向けだ」「〜向き／向けの＋名詞」「〜向き／向けに＋動詞」。"
+    },
+    "notes": {
+      "en": "The key is intention: 向け is about who the maker aimed at, 向き about who it suits, whatever the maker had in mind. A 子ども向けの本 was written for children; a 子ども向きの本 is suitable for children, though it may have been written for adults. 向き also means the direction something faces: 南向きの部屋 ('a south-facing room'), and here 向け is wrong. Both are neutral and very common in ads, shop signs and product descriptions.",
+      "zhHant": "關鍵在於『意圖』：「向け」說的是製作者鎖定的對象，「向き」說的則是適合誰，不管製作者原本怎麼想。「子ども向けの本」是專為兒童寫的書；「子ども向きの本」是適合兒童看的書，原本可能是寫給大人的。「向き」還可以表示朝向：「南向きの部屋」（朝南的房間），這時不能用「向け」。兩者語氣中性，在廣告、店家看板和商品說明裡都很常見。"
+    },
+    "keys": ["向き", "向け"],
+    "examples": [
+      {
+        "ja": "このゲームは子ども向けに作られましたが、大人にも人気があります。",
+        "furigana": "このゲームは{子|こ}ども{向|む}けに{作|つく}られましたが、{大人|おとな}にも{人気|にんき}があります。",
+        "en": "This game was made for children, but it's popular with adults too.",
+        "zhHant": "這款遊戲是為兒童設計的，但也很受大人歡迎。"
+      },
+      {
+        "ja": "この料理は簡単なので、忙しい人向きです。",
+        "furigana": "この{料理|りょうり}は{簡単|かんたん}なので、{忙|いそが}しい{人|ひと}{向|む}きです。",
+        "en": "This dish is easy, so it's ideal for busy people.",
+        "zhHant": "這道菜很簡單，很適合忙碌的人。"
+      },
+      {
+        "ja": "日本の会社が、海外向けの新しい車を発表しました。",
+        "furigana": "{日本|にほん}の{会社|かいしゃ}が、{海外|かいがい}{向|む}けの{新|あたら}しい{車|くるま}を{発表|はっぴょう}しました。",
+        "en": "A Japanese company has announced a new car for overseas markets.",
+        "zhHant": "一家日本公司發表了外銷用的新車。"
+      },
+      {
+        "ja": "南向きの部屋は、冬でも暖かくて明るいですよね。",
+        "furigana": "{南|みなみ}{向|む}きの{部屋|へや}は、{冬|ふゆ}でも{暖|あたた}かくて{明|あか}るいですよね。",
+        "en": "South-facing rooms are warm and bright even in winter, aren't they?",
+        "zhHant": "朝南的房間即使在冬天也很溫暖明亮，對吧？"
+      }
+    ],
+    "similar": ["n3-g-045", "n4-g-007"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この部屋は南（　）なので、日がよく当たります。",
+        "furigana": "この{部屋|へや}は{南|みなみ}（　）なので、{日|ひ}がよく{当|あ}たります。",
+        "options": ["{向|む}け", "{気味|ぎみ}", "{向|む}き", "{的|てき}"],
+        "answer": 2,
+        "en": "This room faces south, so it gets plenty of sun.",
+        "zhHant": "這個房間朝南，所以陽光充足。"
+      },
+      {
+        "kind": "form",
+        "ja": "この会社は、若い女性（　）の雑誌を作っています。",
+        "furigana": "この{会社|かいしゃ}は、{若|わか}い{女性|じょせい}（　）の{雑誌|ざっし}を{作|つく}っています。",
+        "options": ["{向|む}け", "{的|てき}", "{化|か}", "ぶり"],
+        "answer": 0,
+        "en": "This company makes magazines for young women.",
+        "zhHant": "這家公司在做以年輕女性為對象的雜誌。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大学|だいがく}の{近|ちか}くには、",
+        "pieces": ["{学生|がくせい}", "{向|む}けの", "アパートが", "{多|おお}い"],
+        "suffix": "です。",
+        "en": "There are a lot of apartments for students near the university.",
+        "zhHant": "大學附近有很多給學生住的公寓。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-094",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜的",
+    "formation": "N（主に漢語）+ 的（てき）（だ／な N／に V）",
+    "meaning": {
+      "en": "-ic, -al; -ly; in terms of …",
+      "zhHant": "…的；…性的；在…方面"
+    },
+    "explanation": {
+      "en": "的 (てき) turns a noun, usually a Sino-Japanese word, into a な-adjective: 国際的 ('international'), 経済的 ('economical'), 具体的 ('concrete, specific'), 積極的 ('active, positive'), 個人的 ('personal'). Use 〜的な before a noun (国際的な会議), 〜的に before a verb (具体的に説明する) and 〜的だ at the end of a sentence. 〜的に（は） can also mean 'in terms of …': 時間的には無理だ ('time-wise it's impossible').",
+      "zhHant": "「的」（唸作「てき」）把名詞（通常是漢語詞）變成「な」形容詞：「国際的」（國際性的）、「経済的」（經濟實惠的）、「具体的」（具體的）、「積極的」（積極的）、「個人的」（個人的）。修飾名詞時用「〜的な」（「国際的な会議」），修飾動詞時用「〜的に」（「具体的に説明する」），放在句尾用「〜的だ」。「〜的に（は）」也可以表示『在…方面』：「時間的には無理だ」（時間上來不及）。"
+    },
+    "notes": {
+      "en": "Chinese 的 is a linking particle (我的書), but Japanese 的 is a suffix, and the adjective it makes still needs な before a noun: ✗ 国際的会議 → 国際的な会議. It attaches mainly to kanji nouns, not to native Japanese words (✗ 春的). Some words differ from Chinese: 経済的 usually means 'cheap to run, money-saving'. Common in news, business and formal writing.",
+      "zhHant": "中文的『的』是連接詞語的助詞（我的書），日文的「的」則是詞尾，變成的形容詞修飾名詞時還要加「な」：✗「国際的会議」→「国際的な会議」。主要接在漢字名詞後面，不接在日本固有的和語詞後面（✗「春的」）。有些詞的意思和中文不同，例如「経済的」通常是『省錢、划算』的意思。常見於新聞、商務和正式的文章。"
+    },
+    "keys": ["[一-龯]+的"],
+    "examples": [
+      {
+        "ja": "来年、この町で国際的な会議が開かれます。",
+        "furigana": "{来年|らいねん}、この{町|まち}で{国際|こくさい}{的|てき}な{会議|かいぎ}が{開|ひら}かれます。",
+        "en": "An international conference will be held in this town next year.",
+        "zhHant": "明年這個城鎮將舉辦國際會議。"
+      },
+      {
+        "ja": "もう少し具体的に説明していただけませんか。",
+        "furigana": "もう{少|すこ}し{具体|ぐたい}{的|てき}に{説明|せつめい}していただけませんか。",
+        "en": "Could you explain that a little more specifically?",
+        "zhHant": "能不能請您再說明得具體一點？"
+      },
+      {
+        "ja": "毎日お弁当を作るのは、経済的でいいですね。",
+        "furigana": "{毎日|まいにち}お{弁当|べんとう}を{作|つく}るのは、{経済|けいざい}{的|てき}でいいですね。",
+        "en": "Making a packed lunch every day saves money. Nice.",
+        "zhHant": "每天自己做便當很省錢，真不錯。"
+      },
+      {
+        "ja": "個人的には、この計画に賛成です。",
+        "furigana": "{個人|こじん}{的|てき}には、この{計画|けいかく}に{賛成|さんせい}です。",
+        "en": "Personally, I'm in favour of this plan.",
+        "zhHant": "就我個人而言，我贊成這個計畫。"
+      }
+    ],
+    "similar": ["n3-g-095"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "会議では、もっと（　）に意見を言ったほうがいいですよ。",
+        "furigana": "{会議|かいぎ}では、もっと（　）に{意見|いけん}を{言|い}ったほうがいいですよ。",
+        "options": ["{積極|せっきょく}", "{積極|せっきょく}{的|てき}", "{積極|せっきょく}な", "{積極|せっきょく}の"],
+        "answer": 1,
+        "en": "You should speak up more actively in meetings.",
+        "zhHant": "開會的時候，最好更積極地發表意見喔。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この問題は、時間をかけて科学的（　）調べる必要があります。",
+        "furigana": "この{問題|もんだい}は、{時間|じかん}をかけて{科学|かがく}{的|てき}（　）{調|しら}べる{必要|ひつよう}があります。",
+        "options": ["な", "に", "の", "と"],
+        "answer": 1,
+        "en": "This problem needs to be looked into scientifically, taking proper time.",
+        "zhHant": "這個問題需要花時間進行科學的調查。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "もう{少|すこ}し",
+        "pieces": ["{具体|ぐたい}", "{的|てき}な", "{例|れい}を", "{挙|あ}げて"],
+        "suffix": "{説明|せつめい}してください。",
+        "en": "Please explain by giving a slightly more concrete example.",
+        "zhHant": "請再舉個更具體的例子來說明。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-095",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜化",
+    "formation": "N（主に漢語・カタカナ語）+ 化（か）（する／される）",
+    "meaning": {
+      "en": "-ization; turning into …",
+      "zhHant": "…化；變成…"
+    },
+    "explanation": {
+      "en": "化 (か) after a noun means becoming, or making something into, that state: 国際化 ('internationalization'), 少子化 ('falling birth rate'), 高齢化 ('ageing population'), 機械化 ('mechanization'). With する it becomes a verb: 映画化する ('make into a film'), 機械化される ('be mechanized'). It also attaches to katakana words, as in デジタル化 ('digitization').",
+      "zhHant": "「化」（唸作「か」）接在名詞後面，表示變成某種狀態，或使某事物成為那種狀態：「国際化」（國際化）、「少子化」（少子化）、「高齢化」（高齡化）、「機械化」（機械化）。加上「する」就變成動詞：「映画化する」（改編成電影）、「機械化される」（被機械化）。也可以接在片假名詞後面，例如「デジタル化」（數位化）。"
+    },
+    "notes": {
+      "en": "Chinese uses 化 the same way (現代化, 國際化), which helps, but Japanese has its own fixed words, so check each one. It is read か here, not け or ば. Unlike 的, which makes adjectives (国際的な), 化 makes nouns and する-verbs (国際化する); you can't attach it to adjectives (✗ 高い化). Mostly used in news, reports and formal speech.",
+      "zhHant": "中文也有同樣的用法（現代化、國際化），所以很好懂，但日文有自己固定的說法，要一個一個確認。這裡的「化」唸「か」，不是「け」也不是「ば」。和「的」不同：「的」把名詞變成形容詞（「国際的な」），「化」則變成名詞或「する」動詞（「国際化する」）；不能接在形容詞後面（✗「高い化」）。多用在新聞、報告和正式的談話中。"
+    },
+    "keys": ["化"],
+    "examples": [
+      {
+        "ja": "日本では少子化が進んでいます。",
+        "furigana": "{日本|にほん}では{少子化|しょうしか}が{進|すす}んでいます。",
+        "en": "In Japan, the birth rate keeps falling.",
+        "zhHant": "日本的少子化越來越嚴重。"
+      },
+      {
+        "ja": "あの人気の漫画が、来年映画化されるそうです。",
+        "furigana": "あの{人気|にんき}の{漫画|まんが}が、{来年|らいねん}{映画|えいが}{化|か}されるそうです。",
+        "en": "I hear that popular manga is being made into a film next year.",
+        "zhHant": "聽說那部很受歡迎的漫畫明年要改編成電影。"
+      },
+      {
+        "ja": "工場の機械化で、働く人の数が減りました。",
+        "furigana": "{工場|こうじょう}の{機械|きかい}{化|か}で、{働|はたら}く{人|ひと}の{数|かず}が{減|へ}りました。",
+        "en": "With the factory's mechanization, the number of workers went down.",
+        "zhHant": "工廠機械化之後，工作的人數減少了。"
+      },
+      {
+        "ja": "会社の書類を全部デジタル化するのに、どのくらいかかりますか。",
+        "furigana": "{会社|かいしゃ}の{書類|しょるい}を{全部|ぜんぶ}デジタル{化|か}するのに、どのくらいかかりますか。",
+        "en": "How long will it take to digitize all the company's documents?",
+        "zhHant": "要把公司的文件全部數位化，大概要花多少時間？"
+      }
+    ],
+    "similar": ["n3-g-094"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町でも、高齢（　）が問題になっています。",
+        "furigana": "この{町|まち}でも、{高齢|こうれい}（　）が{問題|もんだい}になっています。",
+        "options": ["{的|てき}", "{化|か}", "{気味|ぎみ}", "{向|む}け"],
+        "answer": 1,
+        "en": "In this town too, the ageing population has become a problem.",
+        "zhHant": "這個城鎮也面臨高齡化的問題。"
+      },
+      {
+        "kind": "form",
+        "ja": "この国では、経済の国際（　）が進んでいます。",
+        "furigana": "この{国|くに}では、{経済|けいざい}の{国際|こくさい}（　）が{進|すす}んでいます。",
+        "options": ["{的|てき}", "ぶり", "{化|か}", "{向|む}き"],
+        "answer": 2,
+        "en": "In this country, the economy is becoming more and more international.",
+        "zhHant": "這個國家的經濟正逐漸國際化。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{去年|きょねん}{読|よ}んだ",
+        "pieces": ["{小説|しょうせつ}が", "ドラマ", "{化|か}される", "ことに"],
+        "suffix": "なりました。",
+        "en": "The novel I read last year is going to be made into a TV drama.",
+        "zhHant": "我去年讀的小說要改編成電視劇了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-096",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜っぽい",
+    "formation": "N／Vます形（ますを取る）／い形容詞（〜い）+ っぽい",
+    "meaning": {
+      "en": "-ish; -like; easily, tending to",
+      "zhHant": "像…一樣；有…的感覺；動不動就…"
+    },
+    "explanation": {
+      "en": "っぽい has two main uses. After a noun or an adjective stem it means 'having the feel of', though it isn't really so: 子どもっぽい ('childish'), 大人っぽい ('grown-up-looking'), 黒っぽい ('blackish, dark'), 安っぽい ('cheap-looking'). After a ます-stem it means 'easily, often': 忘れっぽい ('forgetful'), 怒りっぽい ('quick-tempered'), 飽きっぽい ('easily bored'). It conjugates like an い-adjective (っぽくない, っぽかった).",
+      "zhHant": "「っぽい」主要有兩種用法。接在名詞或形容詞語幹後面，表示『有…的感覺、像…一樣』，但其實並不是：「子どもっぽい」（孩子氣）、「大人っぽい」（看起來成熟）、「黒っぽい」（偏黑色的）、「安っぽい」（看起來很廉價）。接在動詞「ます」形語幹後面，表示『動不動就…、容易…』：「忘れっぽい」（健忘）、「怒りっぽい」（容易生氣）、「飽きっぽい」（三分鐘熱度）。照「い」形容詞變化（「っぽくない」「っぽかった」）。"
+    },
+    "notes": {
+      "en": "Casual and spoken; avoid it in formal writing. Compare N4 〜らしい（典型）: 子どもらしい praises a child for being a real child, while 子どもっぽい criticizes someone older for acting like one. Compare N4 〜みたいだ: 風邪っぽい ('I think I'm getting a cold') is close to 風邪みたいだ. With verbs, 忘れっぽい is a character trait, unlike 〜がち, a tendency in certain situations.",
+      "zhHant": "語氣隨便，多用於口語，正式的文章裡不要用。請和N4的「〜らしい（典型）」比較：「子どもらしい」是稱讚孩子很有孩子的樣子，「子どもっぽい」則是批評年紀不小的人像小孩一樣幼稚。也和N4的「〜みたいだ」比較：「風邪っぽい」（好像感冒了）和「風邪みたいだ」很接近。接動詞時，「忘れっぽい」是一個人的個性，和表示在某些情況下容易發生的「〜がち」不同。"
+    },
+    "keys": ["っぽ(い|く|かっ)"],
+    "examples": [
+      {
+        "ja": "兄はもう大人なのに、考え方が子どもっぽいです。",
+        "furigana": "{兄|あに}はもう{大人|おとな}なのに、{考|かんが}え{方|かた}が{子|こ}どもっぽいです。",
+        "en": "My older brother is a grown man, but the way he thinks is childish.",
+        "zhHant": "哥哥已經是大人了，想法卻很幼稚。"
+      },
+      {
+        "ja": "祖母は最近、忘れっぽくなりました。",
+        "furigana": "{祖母|そぼ}は{最近|さいきん}、{忘|わす}れっぽくなりました。",
+        "en": "My grandmother has become forgetful lately.",
+        "zhHant": "奶奶最近變得很健忘。"
+      },
+      {
+        "ja": "黒っぽいコートを着た男の人を見ませんでしたか。",
+        "furigana": "{黒|くろ}っぽいコートを{着|き}た{男|おとこ}の{人|ひと}を{見|み}ませんでしたか。",
+        "en": "Did you see a man in a darkish coat?",
+        "zhHant": "你有沒有看到一個穿深色大衣的男人？"
+      },
+      {
+        "ja": "この時計、安っぽく見えるけど、実は高いんですよ。",
+        "furigana": "この{時計|とけい}、{安|やす}っぽく{見|み}えるけど、{実|じつ}は{高|たか}いんですよ。",
+        "en": "This watch looks cheap, but it's actually expensive.",
+        "zhHant": "這支錶看起來很廉價，其實很貴喔。"
+      }
+    ],
+    "similar": ["n4-g-109", "n4-g-047", "n3-g-090", "n3-g-091"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "父は（　）っぽい性格で、すぐ大きな声を出します。",
+        "furigana": "{父|ちち}は（　）っぽい{性格|せいかく}で、すぐ{大|おお}きな{声|こえ}を{出|だ}します。",
+        "options": ["{怒|おこ}って", "{怒|おこ}り", "{怒|おこ}る", "{怒|おこ}った"],
+        "answer": 1,
+        "en": "My father is quick-tempered and soon starts shouting.",
+        "zhHant": "爸爸的個性很容易生氣，動不動就大聲吼。"
+      },
+      {
+        "kind": "form",
+        "ja": "もう大学生なんだから、そんな（　）ことを言わないで。",
+        "furigana": "もう{大学生|だいがくせい}なんだから、そんな（　）ことを{言|い}わないで。",
+        "options": ["{子|こ}ども{向|む}け", "{子|こ}どもっぽい", "{子|こ}どもがち", "{子|こ}ども{気味|ぎみ}"],
+        "answer": 1,
+        "en": "You're a university student now, so don't say such childish things.",
+        "zhHant": "你都已經是大學生了，不要說那種幼稚的話。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{妹|いもうと}はまだ{中学生|ちゅうがくせい}ですが、",
+        "pieces": ["{大人|おとな}", "っぽい", "{服|ふく}を", "{着|き}る"],
+        "suffix": "のが{好|す}きです。",
+        "en": "My younger sister is still in junior high, but she likes wearing grown-up-looking clothes.",
+        "zhHant": "妹妹還是國中生，卻喜歡穿看起來很成熟的衣服。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-097",
+    "level": "N3",
+    "lesson": 14,
+    "pattern": "〜ぶり",
+    "formation": "期間 + ぶり（に／の N／だ）／N・Vます形（ますを取る）+ ぶり（様子）",
+    "meaning": {
+      "en": "for the first time in (a period); the way someone does something",
+      "zhHant": "隔了（多久）才再…；…的樣子、…的情形"
+    },
+    "explanation": {
+      "en": "After a length of time, ぶり means something happens again after that long gap: 三年ぶりに国へ帰った ('went home for the first time in three years'), 十年ぶりの大雪 ('the first heavy snow in ten years'). 久しぶり ('it's been a long time') is the everyday form. After a noun or a ます-stem, ぶり means the way someone does something: 仕事ぶり ('how someone works'), 話しぶり ('way of talking'), and, with a sound change, 食べっぷり ('way of eating').",
+      "zhHant": "接在表示時間長度的詞後面，表示隔了那麼久才又發生某件事：「三年ぶりに国へ帰った」（隔了三年才回國）、「十年ぶりの大雪」（睽違十年的大雪）。日常最常用的是「久しぶり」（好久不見、隔了很久）。接在名詞或動詞「ます」形語幹後面，表示做某件事的樣子或情形：「仕事ぶり」（工作的表現）、「話しぶり」（說話的樣子）；「食べっぷり」（吃相）則發生了音變。"
+    },
+    "notes": {
+      "en": "The time is the gap since the last time, not how long something lasted: 三年ぶりに会った means 'met again after three years', not 'met for three years'. For something that has never happened before, use 初めて, and for 'later' counted from some point, use 後 (三年後 'three years later'). Chinese 隔了三年才… or 睽違三年 is a good match. The time-gap use is common in everyday talk and the news; the 'manner' use is a little formal and often comments on or praises someone (彼のまじめな仕事ぶり).",
+      "zhHant": "前面的時間是『距離上一次多久』，不是持續了多久：「三年ぶりに会った」是『隔了三年才又見面』，不是『見了三年』。從來沒發生過的事要用「初めて」；從某個時間點算起的『…之後』要用「後」（「三年後」：三年後）。中文的『隔了三年才…』『睽違三年』很接近。表示時間間隔的用法在日常會話和新聞都很常見；表示樣子的用法稍微正式，常用來評論或稱讚別人（「彼のまじめな仕事ぶり」）。"
+    },
+    "keys": ["ぶり"],
+    "examples": [
+      {
+        "ja": "先週、五年ぶりに高校の友達に会いました。",
+        "furigana": "{先週|せんしゅう}、{五年|ごねん}ぶりに{高校|こうこう}の{友達|ともだち}に{会|あ}いました。",
+        "en": "Last week I saw a high school friend for the first time in five years.",
+        "zhHant": "上星期，我見到了五年沒見的高中同學。"
+      },
+      {
+        "ja": "久しぶりですね。お元気でしたか。",
+        "furigana": "{久|ひさ}しぶりですね。お{元気|げんき}でしたか。",
+        "en": "It's been a long time! How have you been?",
+        "zhHant": "好久不見！你好嗎？"
+      },
+      {
+        "ja": "田中さんのまじめな仕事ぶりは、社長にも高く評価されています。",
+        "furigana": "{田中|たなか}さんのまじめな{仕事|しごと}ぶりは、{社長|しゃちょう}にも{高|たか}く{評価|ひょうか}されています。",
+        "en": "Mr. Tanaka's conscientious way of working is highly rated, even by the company president.",
+        "zhHant": "田中先生認真的工作態度，連社長都非常肯定。"
+      },
+      {
+        "ja": "海外旅行は何年ぶりですか。",
+        "furigana": "{海外|かいがい}{旅行|りょこう}は{何年|なんねん}ぶりですか。",
+        "en": "How many years has it been since your last trip abroad?",
+        "zhHant": "你上次出國旅行是幾年前了？"
+      }
+    ],
+    "similar": ["n4-g-090"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "先週、三年（　）に国へ帰りました。",
+        "furigana": "{先週|せんしゅう}、{三年|さんねん}（　）に{国|くに}へ{帰|かえ}りました。",
+        "options": ["ずつ", "ぶり", "{的|てき}", "{気味|ぎみ}"],
+        "answer": 1,
+        "en": "Last week I went back to my home country for the first time in three years.",
+        "zhHant": "上星期我回國了，已經隔了三年。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんの（　）を見ると、とてもまじめな人だということがわかります。",
+        "furigana": "{山田|やまだ}さんの（　）を{見|み}ると、とてもまじめな{人|ひと}だということがわかります。",
+        "options": ["{働|はたら}きがち", "{働|はたら}きっぱなし", "{働|はたら}きぶり", "{働|はたら}き{気味|ぎみ}"],
+        "answer": 2,
+        "en": "Watching the way Ms. Yamada works, you can tell she's a very conscientious person.",
+        "zhHant": "看山田小姐工作的樣子，就知道她是個很認真的人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}は、",
+        "pieces": ["{十年|じゅうねん}", "ぶり", "の", "{大雪|おおゆき}で"],
+        "suffix": "{電車|でんしゃ}が{止|と}まりました。",
+        "en": "Yesterday the trains stopped because of the first heavy snow in ten years.",
+        "zhHant": "昨天因為睽違十年的大雪，電車停駛了。"
+      }
+    ]
+  }
+]

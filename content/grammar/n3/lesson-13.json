@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-084",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜きる／〜きれない",
+    "formation": "Vます形（ますを取る）+ きる／きれない",
+    "meaning": {
+      "en": "do completely, all the way / cannot do it all (too much)",
+      "zhHant": "…完、…到底／…不完"
+    },
+    "explanation": {
+      "en": "きる (切る, 'cut off') after the ます-stem means an action is carried all the way to the end, with nothing left over: 全部食べきった ('I ate every last bit'), 最後まで走りきった ('I ran all the way to the finish'). Its negative potential, きれない, says there is too much to get through: 一人では食べきれない ('too much for one person to eat'), 数えきれない ('countless'). With a few verbs it means 'completely, utterly': 疲れきっている ('be worn out').",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「きる」（漢字是「切る」），表示把動作做到最後、一點也不剩：「全部食べきった」（全部吃光了）、「最後まで走りきった」（一路跑到終點）。否定的可能形「きれない」表示數量太多，做不完：「一人では食べきれない」（一個人吃不完）、「数えきれない」（數不清）。和少數動詞搭配時表示『完全、徹底』：「疲れきっている」（累壞了）。"
+    },
+    "notes": {
+      "en": "Compare N4 〜終わる: 読み終わる just says the reading has ended, while 読みきる stresses getting through all of it, often with effort. For 'can't finish (there's too much)' say 食べきれない, not 食べられない, which means you can't eat it at all (you dislike it, are allergic, or it has gone bad); Chinese 吃不完 is 食べきれない. Usually written in hiragana and fine in both speech and writing.",
+      "zhHant": "請和N4的「〜終わる」比較：「読み終わる」只表示讀的動作結束了，「読みきる」則強調全部讀完、一點不剩，常帶有努力撐到最後的感覺。中文的『吃不完』要說「食べきれない」，不能說「食べられない」，後者是『不能吃』（不喜歡、過敏或已經壞掉）。一般寫成平假名，口語、書面都能用。"
+    },
+    "keys": ["きれ", "きり", "きっ", "きる"],
+    "examples": [
+      {
+        "ja": "この料理は量が多くて、一人では食べきれません。",
+        "furigana": "この{料理|りょうり}は{量|りょう}が{多|おお}くて、{一人|ひとり}では{食|た}べきれません。",
+        "en": "This dish is a huge portion; it's too much for one person to finish.",
+        "zhHant": "這道菜份量很多，一個人吃不完。"
+      },
+      {
+        "ja": "途中で足が痛くなりましたが、マラソンを最後まで走りきりました。",
+        "furigana": "{途中|とちゅう}で{足|あし}が{痛|いた}くなりましたが、マラソンを{最後|さいご}まで{走|はし}りきりました。",
+        "en": "My legs started hurting partway through, but I ran the marathon all the way to the end.",
+        "zhHant": "跑到一半腳開始痛，但我還是把馬拉松跑完了。"
+      },
+      {
+        "ja": "開けた牛乳は、三日以内に飲みきってください。",
+        "furigana": "{開|あ}けた{牛乳|ぎゅうにゅう}は、{三日|みっか}{以内|いない}に{飲|の}みきってください。",
+        "en": "Once opened, please finish the milk within three days.",
+        "zhHant": "開封後的牛奶，請在三天內喝完。"
+      },
+      {
+        "ja": "この本を一週間で読みきれますか。",
+        "furigana": "この{本|ほん}を{一週間|いっしゅうかん}で{読|よ}みきれますか。",
+        "en": "Can you get through this whole book in a week?",
+        "zhHant": "這本書你一個星期讀得完嗎？"
+      }
+    ],
+    "similar": ["n4-g-062", "n4-g-032", "n3-g-009"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "旅行でお金を全部（　）きってしまいました。",
+        "furigana": "{旅行|りょこう}でお{金|かね}を{全部|ぜんぶ}（　）きってしまいました。",
+        "options": ["{使|つか}って", "{使|つか}い", "{使|つか}う", "{使|つか}わ"],
+        "answer": 1,
+        "en": "I used up all my money on the trip.",
+        "zhHant": "我旅行把錢全部花光了。"
+      },
+      {
+        "kind": "form",
+        "ja": "料理を作りすぎて、とても二人では（　）。",
+        "furigana": "{料理|りょうり}を{作|つく}りすぎて、とても{二人|ふたり}では（　）。",
+        "options": ["{食|た}べきりました", "{食|た}べきってください", "{食|た}べきれません", "{食|た}べきりましょう"],
+        "answer": 2,
+        "en": "I cooked far too much; there's no way the two of us can eat it all.",
+        "zhHant": "菜做太多了，我們兩個人根本吃不完。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{本|ほん}は{厚|あつ}いので、",
+        "pieces": ["{一週間|いっしゅうかん}で", "{読|よ}み", "きれる", "かどうか"],
+        "suffix": "{心配|しんぱい}です。",
+        "en": "This book is thick, so I'm worried whether I can finish it in a week.",
+        "zhHant": "這本書很厚，我擔心一個星期能不能讀完。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-085",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜直す",
+    "formation": "Vます形（ますを取る）+ 直す（なおす）",
+    "meaning": {
+      "en": "do over again (to fix or improve it); re-",
+      "zhHant": "重新…；重…（為了改正或做得更好）"
+    },
+    "explanation": {
+      "en": "直す (なおす, 'fix') after the ます-stem means doing something again because the first try was wrong or not good enough: 書き直す ('rewrite'), やり直す ('redo, start over'), 考え直す ('reconsider'), 見直す ('look over again, check'). It conjugates as a Group 1 verb (書き直します, やり直して). On the phone, かけ直す means 'call back'.",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「直す」（唸作「なおす」，意思是『修正』），表示因為第一次做錯了或做得不夠好，所以再做一次：「書き直す」（重寫）、「やり直す」（重做、重新來過）、「考え直す」（重新考慮）、「見直す」（重新檢查）。照第Ⅰ類動詞變化（「書き直します」「やり直して」）。講電話時的「かけ直す」是『回電、重打』的意思。"
+    },
+    "notes": {
+      "en": "もう一度〜する simply repeats an action, but 〜直す adds the idea of correcting or improving: もう一度読む is 'read it again', 読み直す is 'reread it carefully to check or understand better'. So if you loved a film and want to see it again, say もう一度見たい; 見直したい sounds as if you want to check it or rethink your opinion. 見直す also has a set meaning, 'think better of someone' (彼を見直した). Neutral in register.",
+      "zhHant": "「もう一度〜する」只是單純再做一次，「〜直す」則帶有修正、改善的意思：「もう一度読む」是『再讀一次』，「読み直す」是『為了檢查或更了解而重新仔細讀一遍』。所以因為喜歡而想再看一次電影，要說「もう一度見たい」；說「見直したい」聽起來像是要檢查或重新評價。「見直す」還有『對某人刮目相看』的固定用法（「彼を見直した」）。語氣中性，口語、書面都能用。"
+    },
+    "keys": ["直"],
+    "examples": [
+      {
+        "ja": "名前の字が読みにくいので、もう一度書き直してください。",
+        "furigana": "{名前|なまえ}の{字|じ}が{読|よ}みにくいので、もう{一度|いちど}{書|か}き{直|なお}してください。",
+        "en": "Your name is hard to read, so please write it again.",
+        "zhHant": "名字的字不好認，請再重寫一次。"
+      },
+      {
+        "ja": "メールを送る前に、もう一度見直したほうがいいですよ。",
+        "furigana": "メールを{送|おく}る{前|まえ}に、もう{一度|いちど}{見直|みなお}したほうがいいですよ。",
+        "en": "You should look your email over once more before you send it.",
+        "zhHant": "寄出郵件之前，最好再檢查一遍喔。"
+      },
+      {
+        "ja": "今、電車の中なので、あとでかけ直します。",
+        "furigana": "{今|いま}、{電車|でんしゃ}の{中|なか}なので、あとでかけ{直|なお}します。",
+        "en": "I'm on the train right now, so I'll call you back later.",
+        "zhHant": "我現在在電車上，等一下再回電給你。"
+      },
+      {
+        "ja": "この計画、もう一度考え直してもらえませんか。",
+        "furigana": "この{計画|けいかく}、もう{一度|いちど}{考|かんが}え{直|なお}してもらえませんか。",
+        "en": "Could you reconsider this plan once more?",
+        "zhHant": "這個計畫，能不能請你再重新考慮一次？"
+      }
+    ],
+    "similar": ["n3-g-084", "n4-g-062"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "計算が間違っていたので、（　）直しました。",
+        "furigana": "{計算|けいさん}が{間違|まちが}っていたので、（　）{直|なお}しました。",
+        "options": ["{計算|けいさん}して", "{計算|けいさん}する", "{計算|けいさん}し", "{計算|けいさん}した"],
+        "answer": 2,
+        "en": "My calculation was wrong, so I did it again.",
+        "zhHant": "因為計算錯了，所以我重算了一次。"
+      },
+      {
+        "kind": "form",
+        "ja": "すみません、今、会議中なので、あとでこちらから電話を（　）。",
+        "furigana": "すみません、{今|いま}、{会議中|かいぎちゅう}なので、あとでこちらから{電話|でんわ}を（　）。",
+        "options": ["かけきります", "かけ{直|なお}します", "かけ{合|あ}います", "かけっぱなしです"],
+        "answer": 1,
+        "en": "Sorry, I'm in a meeting right now, so I'll call you back later.",
+        "zhHant": "不好意思，我現在在開會，等一下再回電給你。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{答|こた}えが{違|ちが}っていたので、{最初|さいしょ}から",
+        "pieces": ["{問題|もんだい}を", "{解|と}き", "{直|なお}す", "ことに"],
+        "suffix": "しました。",
+        "en": "My answer was wrong, so I decided to work the problem out again from the beginning.",
+        "zhHant": "答案錯了，所以我決定從頭重新解題。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-086",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜合う",
+    "formation": "Vます形（ますを取る）+ 合う（あう）",
+    "meaning": {
+      "en": "do to each other; do together",
+      "zhHant": "互相…；彼此…"
+    },
+    "explanation": {
+      "en": "合う (あう) after the ます-stem means that two or more people do the same thing to each other, or do it together: 助け合う ('help each other'), 話し合う ('talk it over, discuss'), 知り合う ('get to know each other'), 分け合う ('share'). The partner is marked with と (友達と話し合う) and the whole group with で (みんなで話し合う). It conjugates as a Group 1 verb, and some ます-stems are everyday nouns: 話し合い ('a discussion'), 知り合い ('an acquaintance').",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「合う」（唸作「あう」），表示兩個以上的人互相做同一個動作，或一起做某件事：「助け合う」（互相幫助）、「話し合う」（商量、討論）、「知り合う」（相識）、「分け合う」（分享）。對象用「と」（「友達と話し合う」），整個團體用「で」（「みんなで話し合う」）。照第Ⅰ類動詞變化，有些「ます」形語幹已經成為常用名詞：「話し合い」（討論）、「知り合い」（認識的人）。"
+    },
+    "notes": {
+      "en": "Chinese puts 互相 before the verb, but Japanese adds 合う after the stem; お互いに is often added for emphasis (お互いに助け合う). 話し合う is not just 'talk': it means discussing something seriously to reach a decision, so chatting with friends is 話す or しゃべる. Compare N4 〜てあげる and 〜てくれる, which go in one direction only. 似合う, 間に合う and 付き合う are separate words, not this pattern. Neutral and common in speech and writing.",
+      "zhHant": "中文的『互相』放在動詞前面，日文則是把「合う」接在動詞後面；也常加上「お互いに」來強調（「お互いに助け合う」）。「話し合う」不是單純的『聊天』，而是為了做決定而認真討論，和朋友閒聊要用「話す」或「しゃべる」。請和N4的「〜てあげる」「〜てくれる」比較，那些只有單一方向。「似合う」「間に合う」「付き合う」是獨立的單字，不屬於這個句型。語氣中性，口語、書面都很常用。"
+    },
+    "keys": ["合"],
+    "examples": [
+      {
+        "ja": "どこへ旅行に行くか、もう家族で話し合いましたか。",
+        "furigana": "どこへ{旅行|りょこう}に{行|い}くか、もう{家族|かぞく}で{話|はな}し{合|あ}いましたか。",
+        "en": "Have you talked it over with your family yet, where to go on your trip?",
+        "zhHant": "要去哪裡旅行，你們全家已經商量過了嗎？"
+      },
+      {
+        "ja": "困ったときは、お互いに助け合いましょう。",
+        "furigana": "{困|こま}ったときは、お{互|たが}いに{助|たす}け{合|あ}いましょう。",
+        "en": "When one of us is in trouble, let's help each other.",
+        "zhHant": "有困難的時候，我們互相幫忙吧。"
+      },
+      {
+        "ja": "妻とは、大学の授業で知り合いました。",
+        "furigana": "{妻|つま}とは、{大学|だいがく}の{授業|じゅぎょう}で{知|し}り{合|あ}いました。",
+        "en": "I got to know my wife in a class at university.",
+        "zhHant": "我和太太是在大學的課堂上認識的。"
+      },
+      {
+        "ja": "一つしかないケーキを、兄弟で分け合って食べました。",
+        "furigana": "{一|ひと}つしかないケーキを、{兄弟|きょうだい}で{分|わ}け{合|あ}って{食|た}べました。",
+        "en": "There was only one cake, so we brothers shared it.",
+        "zhHant": "蛋糕只有一個，我們兄弟分著吃了。"
+      }
+    ],
+    "similar": ["n4-g-036", "n4-g-037"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "地震のときは、近所の人と助け（　）ことが大切です。",
+        "furigana": "{地震|じしん}のときは、{近所|きんじょ}の{人|ひと}と{助|たす}け（　）ことが{大切|たいせつ}です。",
+        "options": ["{合|あ}う", "{直|なお}す", "きる", "{込|こ}む"],
+        "answer": 0,
+        "en": "When there's an earthquake, it's important to help each other with your neighbours.",
+        "zhHant": "發生地震的時候，和鄰居互相幫助是很重要的。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の会議では、新しい商品について（　）予定です。",
+        "furigana": "{明日|あした}の{会議|かいぎ}では、{新|あたら}しい{商品|しょうひん}について（　）{予定|よてい}です。",
+        "options": ["{話|はな}しかける", "{話|はな}しきる", "{話|はな}し{出|だ}す", "{話|はな}し{合|あ}う"],
+        "answer": 3,
+        "en": "At tomorrow's meeting, we plan to discuss the new product.",
+        "zhHant": "明天的會議預定要討論新商品。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "どのレストランにするか、",
+        "pieces": ["{家族|かぞく}", "みんなで", "{話|はな}し", "{合|あ}って"],
+        "suffix": "{決|き}めましょう。",
+        "en": "Let's talk it over as a whole family and decide which restaurant to go to.",
+        "zhHant": "要去哪家餐廳，全家人一起商量決定吧。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-087",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜込む",
+    "formation": "Vます形（ますを取る）+ 込む（こむ）",
+    "meaning": {
+      "en": "(go / put) into; do deeply, sink into (a state)",
+      "zhHant": "…進去；深深地…、陷入…"
+    },
+    "explanation": {
+      "en": "込む (こむ) after the ます-stem adds one of two meanings. With verbs of movement it means 'into': 飛び込む ('jump into'), 駆け込む ('rush into'), 書き込む ('write in, fill in'). With other verbs it means going deep into an action or a state: 考え込む ('be lost in thought'), 黙り込む ('fall silent'), 落ち込む ('feel down'), 思い込む ('be convinced, often wrongly'). It conjugates as a Group 1 verb, and many combinations are best learned as words, such as 申し込む ('apply, sign up').",
+      "zhHant": "動詞「ます」形去掉「ます」，加上「込む」（唸作「こむ」），會增加兩種意思之一。和移動的動詞搭配時表示『…進去』：「飛び込む」（跳進去）、「駆け込む」（衝進去）、「書き込む」（寫進去、填寫）。和其他動詞搭配時表示深深陷入某個動作或狀態：「考え込む」（陷入沉思）、「黙り込む」（沉默不語）、「落ち込む」（情緒低落）、「思い込む」（深信不疑，常指誤以為）。照第Ⅰ類動詞變化，很多組合最好當成單字來記，例如「申し込む」（報名、申請）。"
+    },
+    "notes": {
+      "en": "For movement, Chinese 跳進 and 衝進 are good matches: 川に飛び込む = 跳進河裡. 思い込む is not just 'think': it means firmly believing something, usually something untrue (彼は自分が正しいと思い込んでいる). On its own, 込む means 'be crowded' (電車が込んでいる), so read the whole verb. Neutral in register.",
+      "zhHant": "表示移動時，和中文的『跳進、衝進』很像：「川に飛び込む」＝跳進河裡。「思い込む」不只是『想』，而是深信某件事，通常是錯誤的想法（「彼は自分が正しいと思い込んでいる」）。單獨使用的「込む」是『擁擠』的意思（「電車が込んでいる」），所以要看整個動詞來判斷。語氣中性。"
+    },
+    "keys": ["込"],
+    "examples": [
+      {
+        "ja": "暑かったので、子どもたちは川に飛び込んで遊びました。",
+        "furigana": "{暑|あつ}かったので、{子|こ}どもたちは{川|かわ}に{飛|と}び{込|こ}んで{遊|あそ}びました。",
+        "en": "It was hot, so the children jumped into the river and played.",
+        "zhHant": "因為天氣很熱，孩子們跳進河裡玩水。"
+      },
+      {
+        "ja": "来月の試験に、もう申し込みましたか。",
+        "furigana": "{来月|らいげつ}の{試験|しけん}に、もう{申|もう}し{込|こ}みましたか。",
+        "en": "Have you already signed up for next month's exam?",
+        "zhHant": "下個月的考試，你已經報名了嗎？"
+      },
+      {
+        "ja": "部長に注意されて、山田さんは黙り込んでしまいました。",
+        "furigana": "{部長|ぶちょう}に{注意|ちゅうい}されて、{山田|やまだ}さんは{黙|だま}り{込|こ}んでしまいました。",
+        "en": "After being told off by the manager, Yamada fell completely silent.",
+        "zhHant": "被部長提醒之後，山田先生就一句話也不說了。"
+      },
+      {
+        "ja": "彼女は、私がまだ怒っていると思い込んでいるようです。",
+        "furigana": "{彼女|かのじょ}は、{私|わたし}がまだ{怒|おこ}っていると{思|おも}い{込|こ}んでいるようです。",
+        "en": "She seems convinced that I'm still angry.",
+        "zhHant": "她好像一直以為我還在生氣。"
+      }
+    ],
+    "similar": ["n4-g-063", "n3-g-084"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は自分がいちばん正しいと（　）いて、人の話を聞きません。",
+        "furigana": "{彼|かれ}は{自分|じぶん}がいちばん{正|ただ}しいと（　）いて、{人|ひと}の{話|はなし}を{聞|き}きません。",
+        "options": ["{思|おも}い{出|だ}して", "{飛|と}び{込|こ}んで", "{思|おも}い{込|こ}んで", "{申|もう}し{込|こ}んで"],
+        "answer": 2,
+        "en": "He's convinced he's the one who's right and won't listen to anyone.",
+        "zhHant": "他深信自己最正確，都不聽別人的話。"
+      },
+      {
+        "kind": "form",
+        "ja": "急に雨が降ってきたので、近くの店に（　）込みました。",
+        "furigana": "{急|きゅう}に{雨|あめ}が{降|ふ}ってきたので、{近|ちか}くの{店|みせ}に（　）{込|こ}みました。",
+        "options": ["{飛|と}ん", "{飛|と}ぶ", "{飛|と}んで", "{飛|と}び"],
+        "answer": 3,
+        "en": "It suddenly started to rain, so I dashed into a nearby shop.",
+        "zhHant": "突然下起雨來，所以我衝進了附近的店。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{朝|あさ}から",
+        "pieces": ["{何|なに}か", "{考|かんが}え", "{込|こ}んで", "いる"],
+        "suffix": "ようです。",
+        "en": "My father seems to have been lost in thought about something since this morning.",
+        "zhHant": "爸爸好像從早上就一直在沉思什麼。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-088",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜っぱなし",
+    "formation": "Vます形（ますを取る）+ っぱなし（だ／で／にする／の N）",
+    "meaning": {
+      "en": "leave (something) as it is, undone; keep on (in one state)",
+      "zhHant": "（做了之後）就一直放著不管；一直…"
+    },
+    "explanation": {
+      "en": "っぱなし (from 放す, 'let go') after the ます-stem has two uses. First, you do something and then leave it that way when you should have dealt with it: 電気をつけっぱなしにする ('leave the light on'), 窓を開けっぱなしで出かける ('go out with the window left open'). Second, one state goes on and on: 一日中立ちっぱなしだった ('I was on my feet all day'). Common forms are 〜っぱなしにする, 〜っぱなしだ, 〜っぱなしで and 〜っぱなしの + noun.",
+      "zhHant": "「っぱなし」（來自「放す」，放開）接在動詞「ます」形去掉「ます」的後面，有兩種用法。第一，做了某個動作之後就那樣放著不管，本來應該要處理：「電気をつけっぱなしにする」（電燈開著不關）、「窓を開けっぱなしで出かける」（窗戶開著就出門了）。第二，同一個狀態一直持續下去：「一日中立ちっぱなしだった」（站了一整天）。常見的形式有「〜っぱなしにする」「〜っぱなしだ」「〜っぱなしで」「〜っぱなしの＋名詞」。"
+    },
+    "notes": {
+      "en": "It usually sounds critical, as if blaming carelessness. Compare N4 〜まま: まま is neutral and follows the た-form or a noun (靴をはいたまま), while っぱなし follows the ます-stem (✗ 開けたっぱなし) and suggests something left undone. Compare N4 〜ておく too: 窓を開けておく is on purpose, 窓を開けっぱなしにする is usually forgetting to close it. Mostly conversational.",
+      "zhHant": "通常帶有批評的語氣，好像在責怪人粗心。請和N4的「〜まま」比較：「まま」語氣中性，接在「た」形或名詞後面（「靴をはいたまま」）；「っぱなし」接在「ます」形語幹後面（不說「開けたっぱなし」），暗示本來該處理卻沒處理。也請和N4的「〜ておく」比較：「窓を開けておく」是故意開著，「窓を開けっぱなしにする」通常是忘了關。多用於口語。"
+    },
+    "keys": ["っぱなし"],
+    "examples": [
+      {
+        "ja": "昨日の夜、テレビをつけっぱなしで寝てしまいました。",
+        "furigana": "{昨日|きのう}の{夜|よる}、テレビをつけっぱなしで{寝|ね}てしまいました。",
+        "en": "Last night I fell asleep with the TV still on.",
+        "zhHant": "昨天晚上我開著電視就睡著了。"
+      },
+      {
+        "ja": "水を出しっぱなしにしないでください。",
+        "furigana": "{水|みず}を{出|だ}しっぱなしにしないでください。",
+        "en": "Please don't leave the water running.",
+        "zhHant": "請不要讓水一直流著不關。"
+      },
+      {
+        "ja": "会社まで一時間、電車の中でずっと立ちっぱなしです。",
+        "furigana": "{会社|かいしゃ}まで{一時間|いちじかん}、{電車|でんしゃ}の{中|なか}でずっと{立|た}ちっぱなしです。",
+        "en": "It's an hour to the office, and I'm standing the whole way on the train.",
+        "zhHant": "到公司要一個小時，在電車上一路都站著。"
+      },
+      {
+        "ja": "冷蔵庫のドア、開けっぱなしになっていませんか。",
+        "furigana": "{冷蔵庫|れいぞうこ}のドア、{開|あ}けっぱなしになっていませんか。",
+        "en": "Isn't the fridge door open?",
+        "zhHant": "冰箱的門是不是沒關？"
+      }
+    ],
+    "similar": ["n4-g-084", "n4-g-030"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "テレビを（　）っぱなしにして、出かけてしまいました。",
+        "furigana": "テレビを（　）っぱなしにして、{出|で}かけてしまいました。",
+        "options": ["つけて", "つける", "つけ", "つけた"],
+        "answer": 2,
+        "en": "I went out and left the TV on.",
+        "zhHant": "我電視沒關就出門了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "窓を開けっぱなし（　）しないでください。",
+        "furigana": "{窓|まど}を{開|あ}けっぱなし（　）しないでください。",
+        "options": ["で", "が", "と", "に"],
+        "answer": 3,
+        "en": "Please don't leave the window open.",
+        "zhHant": "請不要讓窗戶一直開著。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}は{忙|いそが}しくて、{朝|あさ}から{晩|ばん}まで",
+        "pieces": ["{立|た}ち", "っぱなし", "だった", "ので"],
+        "suffix": "とても{疲|つか}れました。",
+        "en": "Yesterday was busy; I was on my feet from morning till night, so I was exhausted.",
+        "zhHant": "昨天很忙，從早到晚一直站著，所以累壞了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-089",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜だらけ",
+    "formation": "N + だらけ（だ／で／の N／になる）",
+    "meaning": {
+      "en": "covered in; full of (something unwanted)",
+      "zhHant": "滿是…；到處都是…"
+    },
+    "explanation": {
+      "en": "だらけ attaches straight to a noun to say that something is covered in it or full of it, far more than anyone would like: 泥だらけの靴 ('shoes caked in mud'), 間違いだらけの作文 ('an essay full of mistakes'), 部屋がごみだらけだ ('the room is full of rubbish'). It works like a noun: だらけだ, だらけで, だらけの + noun, だらけになる.",
+      "zhHant": "「だらけ」直接接在名詞後面，表示某樣東西多到布滿表面或塞滿整個空間，而且是沒有人希望有的東西：「泥だらけの靴」（沾滿泥巴的鞋子）、「間違いだらけの作文」（錯誤百出的作文）、「部屋がごみだらけだ」（房間裡到處都是垃圾）。用法和名詞一樣：「だらけだ」「だらけで」「だらけの＋名詞」「だらけになる」。"
+    },
+    "notes": {
+      "en": "だらけ is almost always negative, so for pleasant things use いっぱい: 'the park is full of flowers' is 公園は花がいっぱいだ. Compare N4 ばかり: ばかり means 'nothing but' and also goes with verbs (遊んでばかりいる), while だらけ follows nouns only and paints a picture of a messy surface or space. Mainly conversational, but also seen in writing.",
+      "zhHant": "「だらけ」幾乎都帶有負面的語氣，好的東西很多要用「いっぱい」：『公園裡開滿了花』說「公園は花がいっぱいだ」。請和N4的「ばかり」比較：「ばかり」是『光是、淨是』，也能接動詞（「遊んでばかりいる」）；「だらけ」只接名詞，描寫表面或空間被弄得亂七八糟的樣子。多用於口語，書面也看得到。"
+    },
+    "keys": ["だらけ"],
+    "examples": [
+      {
+        "ja": "雨の中でサッカーをして、子どもたちは泥だらけになりました。",
+        "furigana": "{雨|あめ}の{中|なか}でサッカーをして、{子|こ}どもたちは{泥|どろ}だらけになりました。",
+        "en": "The kids played soccer in the rain and got covered in mud.",
+        "zhHant": "孩子們在雨中踢足球，弄得全身都是泥巴。"
+      },
+      {
+        "ja": "この道は穴だらけで、自転車で走るのは危ないです。",
+        "furigana": "この{道|みち}は{穴|あな}だらけで、{自転車|じてんしゃ}で{走|はし}るのは{危|あぶ}ないです。",
+        "en": "This road is full of potholes, so it's dangerous to ride a bike on it.",
+        "zhHant": "這條路坑坑洞洞的，騎腳踏車很危險。"
+      },
+      {
+        "ja": "弟の部屋は、いつもごみだらけです。",
+        "furigana": "{弟|おとうと}の{部屋|へや}は、いつもごみだらけです。",
+        "en": "My little brother's room is always full of rubbish.",
+        "zhHant": "弟弟的房間總是到處都是垃圾。"
+      },
+      {
+        "ja": "どうしたんですか。手が傷だらけですよ。",
+        "furigana": "どうしたんですか。{手|て}が{傷|きず}だらけですよ。",
+        "en": "What happened? Your hands are covered in cuts.",
+        "zhHant": "怎麼了？你的手上都是傷耶。"
+      }
+    ],
+    "similar": ["n4-g-087"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "長い間掃除をしていないので、部屋がほこり（　）です。",
+        "furigana": "{長|なが}い{間|あいだ}{掃除|そうじ}をしていないので、{部屋|へや}がほこり（　）です。",
+        "options": ["っぱなし", "だらけ", "がち", "{向|む}け"],
+        "answer": 1,
+        "en": "I haven't cleaned for ages, so the room is covered in dust.",
+        "zhHant": "很久沒打掃了，房間裡到處都是灰塵。"
+      },
+      {
+        "kind": "form",
+        "ja": "姉の机の上は、書類や本（　）で、何も置けません。",
+        "furigana": "{姉|あね}の{机|つくえ}の{上|うえ}は、{書類|しょるい}や{本|ほん}（　）で、{何|なに}も{置|お}けません。",
+        "options": ["しか", "ほど", "だらけ", "ずつ"],
+        "answer": 2,
+        "en": "My older sister's desk is covered with papers and books, so there's no room to put anything.",
+        "zhHant": "姊姊的桌上堆滿了文件和書，什麼都放不下。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{書|か}いた{作文|さくぶん}を{先生|せんせい}に{見|み}せたら、",
+        "pieces": ["{間違|まちが}い", "だらけ", "だと", "{言|い}われ"],
+        "suffix": "ました。",
+        "en": "When I showed my essay to the teacher, I was told it was full of mistakes.",
+        "zhHant": "我把寫好的作文拿給老師看，結果被說錯誤百出。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-090",
+    "level": "N3",
+    "lesson": 13,
+    "pattern": "〜がち",
+    "formation": "Vます形（ますを取る）／N + がち（だ／な N／の N）",
+    "meaning": {
+      "en": "tend to; be apt to (something undesirable)",
+      "zhHant": "容易…；往往…；常常…（不好的事）"
+    },
+    "explanation": {
+      "en": "がち says that something, usually undesirable, tends to happen often: 忘れがち ('apt to forget'), 遅れがち ('often late'), 病気がち ('sickly'), 曇りがち ('mostly cloudy'). It follows the ます-stem or a few nouns and works like a な-adjective: 忘れがちな物 ('things people tend to forget'), 冬は運動不足になりがちだ ('in winter we tend not to get enough exercise').",
+      "zhHant": "「がち」表示某件事（通常是不好的事）容易發生、常常發生：「忘れがち」（容易忘記）、「遅れがち」（常常誤點、延誤）、「病気がち」（體弱多病）、「曇りがち」（多雲）。接在動詞「ます」形語幹或少數名詞後面，用法和「な」形容詞一樣：「忘れがちな物」（容易忘記的東西）、「冬は運動不足になりがちだ」（冬天往往運動不足）。"
+    },
+    "notes": {
+      "en": "Use it only for unwanted tendencies: ✗ 毎日勉強しがちだ. Compare N4 〜やすい: 壊れやすい is about the nature of the thing ('fragile'), while がち is about how often something actually happens. Compare 〜っぽい: 忘れっぽい describes a person's character, 忘れがち a tendency in certain situations. 〜気味 is a slight sign right now (風邪気味 'I feel a cold coming on'). Neutral to slightly formal; fine in speech and writing.",
+      "zhHant": "只能用在不希望發生的傾向，不說「毎日勉強しがちだ」。請和N4的「〜やすい」比較：「壊れやすい」說的是東西本身的性質（容易壞），「がち」則是實際上常常發生。也和「〜っぽい」比較：「忘れっぽい」形容一個人的個性（健忘），「忘れがち」是在某些情況下容易忘記。「〜気味」則表示現在稍微有某種跡象（「風邪気味」：好像有點感冒）。語氣中性或稍微正式，口語和書面都能用。"
+    },
+    "keys": ["がち"],
+    "examples": [
+      {
+        "ja": "傘は、電車の中に忘れがちな物の一つです。",
+        "furigana": "{傘|かさ}は、{電車|でんしゃ}の{中|なか}に{忘|わす}れがちな{物|もの}の{一|ひと}つです。",
+        "en": "Umbrellas are one of the things people most often leave on trains.",
+        "zhHant": "雨傘是大家很容易忘在電車上的東西之一。"
+      },
+      {
+        "ja": "母は最近、病気がちです。",
+        "furigana": "{母|はは}は{最近|さいきん}、{病気|びょうき}がちです。",
+        "en": "My mother has often been ill lately.",
+        "zhHant": "媽媽最近常常生病。"
+      },
+      {
+        "ja": "雪の日は、電車が遅れがちです。",
+        "furigana": "{雪|ゆき}の{日|ひ}は、{電車|でんしゃ}が{遅|おく}れがちです。",
+        "en": "On snowy days the trains tend to run late.",
+        "zhHant": "下雪天電車常常誤點。"
+      },
+      {
+        "ja": "忙しいと、朝ご飯を抜きがちじゃありませんか。",
+        "furigana": "{忙|いそが}しいと、{朝|あさ}ご{飯|はん}を{抜|ぬ}きがちじゃありませんか。",
+        "en": "When you're busy, don't you tend to skip breakfast?",
+        "zhHant": "忙的時候，不是常常不吃早餐嗎？"
+      }
+    ],
+    "similar": ["n4-g-056", "n3-g-091", "n3-g-096"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私は人の名前を（　）がちなので、すぐメモします。",
+        "furigana": "{私|わたし}は{人|ひと}の{名前|なまえ}を（　）がちなので、すぐメモします。",
+        "options": ["{忘|わす}れて", "{忘|わす}れ", "{忘|わす}れる", "{忘|わす}れた"],
+        "answer": 1,
+        "en": "I tend to forget people's names, so I write them down right away.",
+        "zhHant": "我很容易忘記別人的名字，所以會馬上記下來。"
+      },
+      {
+        "kind": "form",
+        "ja": "この季節は、曇り（　）の天気が続きます。",
+        "furigana": "この{季節|きせつ}は、{曇|くも}り（　）の{天気|てんき}が{続|つづ}きます。",
+        "options": ["だらけ", "ぶり", "がち", "{向|む}け"],
+        "answer": 2,
+        "en": "At this time of year, the weather stays mostly cloudy.",
+        "zhHant": "這個季節多雲的天氣會一直持續。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{冬|ふゆ}は{寒|さむ}くて{外|そと}に{出|で}ないので、",
+        "pieces": ["{運動|うんどう}", "{不足|ぶそく}に", "なり", "がち"],
+        "suffix": "です。",
+        "en": "In winter it's cold and I don't go out, so I tend not to get enough exercise.",
+        "zhHant": "冬天很冷又不出門，所以常常運動不足。"
+      }
+    ]
+  }
+]

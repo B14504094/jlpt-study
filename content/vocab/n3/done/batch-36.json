@@ -1,0 +1,434 @@
+[
+  {
+    "id": "n3-v-2101",
+    "zh": [
+      "補償",
+      "賠償"
+    ],
+    "ex": {
+      "ja": "工事で家が傷ついたので、会社から補償を受けました。",
+      "furigana": "{工事|こうじ}で{家|いえ}が{傷|きず}ついたので、{会社|かいしゃ}から{補償|ほしょう}を{受|う}けました。",
+      "target": "補償",
+      "en": "Our house was damaged by the construction work, so we received compensation from the company.",
+      "zh": "因為施工讓房子受損，我們得到了公司的賠償。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2102",
+    "zh": [
+      "鬆了一口氣",
+      "放心"
+    ],
+    "ex": {
+      "ja": "子どもが無事に帰ってきて、ほっとしました。",
+      "furigana": "{子|こ}どもが{無事|ぶじ}に{帰|かえ}ってきて、ほっとしました。",
+      "target": "ほっと",
+      "en": "I was relieved when my child came home safely.",
+      "zh": "孩子平安回到家，我終於鬆了一口氣。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2103",
+    "zh": [
+      "事先",
+      "預先"
+    ],
+    "ex": {
+      "ja": "休むときは、前もって連絡してください。",
+      "furigana": "{休|やす}むときは、{前|まえ}もって{連絡|れんらく}してください。",
+      "target": "前もって",
+      "en": "If you're going to be absent, please let us know in advance.",
+      "zh": "要請假的時候，請事先聯絡。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2104",
+    "zh": [
+      "膜",
+      "薄膜"
+    ],
+    "ex": {
+      "ja": "温めた牛乳の表面に、薄い膜ができました。",
+      "furigana": "{温|あたた}めた{牛乳|ぎゅうにゅう}の{表面|ひょうめん}に、{薄|うす}い{膜|まく}ができました。",
+      "target": "膜",
+      "en": "A thin skin formed on the surface of the warmed milk.",
+      "zh": "加熱過的牛奶表面結了一層薄膜。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2105",
+    "zh": [
+      "大眾傳播",
+      "媒體"
+    ],
+    "ex": {
+      "ja": "その事件は、マスコミに大きく取り上げられました。",
+      "furigana": "その{事件|じけん}は、マスコミに{大|おお}きく{取|と}り{上|あ}げられました。",
+      "target": "マスコミ",
+      "en": "The incident got wide coverage in the media.",
+      "zh": "那起事件被媒體大幅報導。"
+    },
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2106",
+    "zh": [
+      "胯下",
+      "大腿根部"
+    ],
+    "ex": {
+      "ja": "サッカーの練習で、股のあたりを痛めてしまいました。",
+      "furigana": "サッカーの{練習|れんしゅう}で、{股|また}のあたりを{痛|いた}めてしまいました。",
+      "target": "股",
+      "en": "I hurt my groin at soccer practice.",
+      "zh": "我在練足球時傷到了胯下附近。"
+    },
+    "tags": [
+      "body"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2107",
+    "zh": [
+      "末、底",
+      "（某段時間的）最後"
+    ],
+    "ex": {
+      "ja": "レポートは、今月末までに出してください。",
+      "furigana": "レポートは、{今月|こんげつ}{末|まつ}までに{出|だ}してください。",
+      "target": "末",
+      "en": "Please hand in your report by the end of this month.",
+      "zh": "報告請在這個月底之前交。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2108",
+    "zh": [
+      "按摩",
+      "推拿"
+    ],
+    "ex": {
+      "ja": "仕事で疲れた母の肩を、マッサージしてあげました。",
+      "furigana": "{仕事|しごと}で{疲|つか}れた{母|はは}の{肩|かた}を、マッサージしてあげました。",
+      "target": "マッサージ",
+      "en": "I gave my mother a shoulder massage because she was tired from work.",
+      "zh": "媽媽工作很累，我幫她按摩了肩膀。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2109",
+    "zh": [
+      "看到",
+      "偶然看見",
+      "碰見"
+    ],
+    "ex": {
+      "ja": "昨日、駅で田中さんを見かけました。",
+      "furigana": "{昨日|きのう}、{駅|えき}で{田中|たなか}さんを{見|み}かけました。",
+      "target": "見かけました",
+      "en": "I happened to see Mr. Tanaka at the station yesterday.",
+      "zh": "昨天我在車站看到了田中先生。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2110",
+    "zh": [
+      "翻（頁）",
+      "掀開"
+    ],
+    "ex": {
+      "ja": "彼はゆっくりと本のページをめくりました。",
+      "furigana": "{彼|かれ}はゆっくりと{本|ほん}のページをめくりました。",
+      "target": "めくりました",
+      "en": "He slowly turned the pages of the book.",
+      "zh": "他慢慢地翻著書頁。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2111",
+    "zh": [
+      "訊息",
+      "留言",
+      "寄語"
+    ],
+    "ex": {
+      "ja": "誕生日に、友達からたくさんのメッセージが届きました。",
+      "furigana": "{誕生日|たんじょうび}に、{友達|ともだち}からたくさんのメッセージが{届|とど}きました。",
+      "target": "メッセージ",
+      "en": "On my birthday, I got lots of messages from my friends.",
+      "zh": "生日那天，我收到了朋友們傳來的許多訊息。"
+    },
+    "tags": [
+      "communication",
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-2112",
+    "zh": [
+      "在野黨"
+    ],
+    "ex": {
+      "ja": "野党は、政府の新しい計画に反対しています。",
+      "furigana": "{野党|やとう}は、{政府|せいふ}の{新|あたら}しい{計画|けいかく}に{反対|はんたい}しています。",
+      "target": "野党",
+      "en": "The opposition parties are against the government's new plan.",
+      "zh": "在野黨反對政府的新計畫。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2113",
+    "zh": [
+      "優（成績等級）",
+      "優秀、優越"
+    ],
+    "ex": {
+      "ja": "大学の成績は、ほとんどの科目が優でした。",
+      "furigana": "{大学|だいがく}の{成績|せいせき}は、ほとんどの{科目|かもく}が{優|ゆう}でした。",
+      "target": "優",
+      "en": "At university, I got an 'Excellent' in almost every subject.",
+      "zh": "大學時，我幾乎每一科的成績都是優等。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2114",
+    "zh": [
+      "有機"
+    ],
+    "ex": {
+      "ja": "この店では、有機野菜だけを使っています。",
+      "furigana": "この{店|みせ}では、{有機|ゆうき}{野菜|やさい}だけを{使|つか}っています。",
+      "target": "有機",
+      "en": "This restaurant uses only organic vegetables.",
+      "zh": "這家店只使用有機蔬菜。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2115",
+    "zh": [
+      "世上、世間",
+      "社會",
+      "時代"
+    ],
+    "ex": {
+      "ja": "この世には、まだ知らないことがたくさんあります。",
+      "furigana": "この{世|よ}には、まだ{知|し}らないことがたくさんあります。",
+      "target": "世",
+      "en": "There are still so many things in this world that we don't know.",
+      "zh": "這世上還有很多我們不知道的事。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2116",
+    "zh": [
+      "好",
+      "優秀",
+      "可以"
+    ],
+    "ex": {
+      "ja": "良い結果が出るように、最後まで頑張ります。",
+      "furigana": "{良|よ}い{結果|けっか}が{出|で}るように、{最後|さいご}まで{頑張|がんば}ります。",
+      "target": "良い",
+      "en": "I'll keep at it to the end so that I get good results.",
+      "zh": "為了得到好結果，我會努力到最後。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "よい is the more formal form of いい, which is already in the N5 list."
+  },
+  {
+    "id": "n3-v-2117",
+    "zh": [
+      "預想",
+      "預料",
+      "預測"
+    ],
+    "ex": {
+      "ja": "今日の試験は、予想していたよりずっと簡単でした。",
+      "furigana": "{今日|きょう}の{試験|しけん}は、{予想|よそう}していたよりずっと{簡単|かんたん}でした。",
+      "target": "予想",
+      "en": "Today's exam was much easier than I had expected.",
+      "zh": "今天的考試比我預想的簡單多了。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-2118",
+    "zh": [
+      "變弱",
+      "減弱"
+    ],
+    "ex": {
+      "ja": "台風の勢いは、明日の朝には弱まるそうです。",
+      "furigana": "{台風|たいふう}の{勢|いきお}いは、{明日|あした}の{朝|あさ}には{弱|よわ}まるそうです。",
+      "target": "弱まる",
+      "en": "They say the typhoon will weaken by tomorrow morning.",
+      "zh": "聽說颱風的威力到明天早上就會減弱。"
+    },
+    "tags": [
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2119",
+    "zh": [
+      "減弱",
+      "削弱",
+      "（把火）轉小"
+    ],
+    "ex": {
+      "ja": "スープが沸いたら、火を弱めて十分ほど煮てください。",
+      "furigana": "スープが{沸|わ}いたら、{火|ひ}を{弱|よわ}めて{十分|じゅっぷん}ほど{煮|に}てください。",
+      "target": "弱めて",
+      "en": "When the soup comes to a boil, turn down the heat and let it simmer for about ten minutes.",
+      "zh": "湯滾了之後，把火轉小再煮大約十分鐘。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2120",
+    "zh": [
+      "標籤"
+    ],
+    "ex": {
+      "ja": "瓶のラベルに、作った日付を書いておきました。",
+      "furigana": "{瓶|びん}のラベルに、{作|つく}った{日付|ひづけ}を{書|か}いておきました。",
+      "target": "ラベル",
+      "en": "I wrote the date I made it on the jar's label.",
+      "zh": "我在瓶子的標籤上寫了製作日期。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2121",
+    "zh": [
+      "規則",
+      "規矩"
+    ],
+    "ex": {
+      "ja": "ごみを出すときは、町のルールを守ってください。",
+      "furigana": "ごみを{出|だ}すときは、{町|まち}のルールを{守|まも}ってください。",
+      "target": "ルール",
+      "en": "Please follow the town's rules when you put out the trash.",
+      "zh": "丟垃圾的時候，請遵守鎮上的規定。"
+    },
+    "tags": [
+      "society",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2122",
+    "zh": [
+      "框、框框",
+      "框架",
+      "範圍、限度"
+    ],
+    "ex": {
+      "ja": "答えは、この枠の中に書いてください。",
+      "furigana": "{答|こた}えは、この{枠|わく}の{中|なか}に{書|か}いてください。",
+      "target": "枠",
+      "en": "Please write your answer inside this box.",
+      "zh": "答案請寫在這個框框裡。"
+    },
+    "tags": [
+      "school",
+      "describing"
+    ],
+    "freq": 2,
+    "en": [
+      "frame",
+      "box (on a form)",
+      "framework, limit"
+    ],
+    "note": "The list hint 'frame, slide' is odd: 'slide' is not a usual sense of 枠."
+  },
+  {
+    "id": "n3-v-2123",
+    "zh": [
+      "顯示",
+      "標示",
+      "表示（意思）"
+    ],
+    "ex": {
+      "ja": "この店の値段は、税込みで表示されています。",
+      "furigana": "この{店|みせ}の{値段|ねだん}は、{税込|ぜいこ}みで{表示|ひょうじ}されています。",
+      "target": "表示",
+      "en": "Prices in this shop are shown including tax.",
+      "zh": "這家店的價格是以含稅金額標示的。"
+    },
+    "tags": [
+      "shopping",
+      "technology"
+    ],
+    "freq": 2
+  }
+]

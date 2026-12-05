@@ -1,0 +1,792 @@
+[
+  {
+    "id": "n3-v-1981",
+    "zh": ["耀眼", "刺眼", "光彩奪目"],
+    "ex": {
+      "ja": "朝日がまぶしくて、目を開けていられませんでした。",
+      "furigana": "{朝日|あさひ}がまぶしくて、{目|め}を{開|あ}けていられませんでした。",
+      "target": "まぶしくて",
+      "en": "The morning sun was so bright that I couldn't keep my eyes open.",
+      "zh": "早晨的陽光太刺眼，我睜不開眼睛。"
+    },
+    "tags": ["describing", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1982",
+    "zh": ["柵欄", "圍欄"],
+    "ex": {
+      "ja": "危ないので、柵の中に入らないでください。",
+      "furigana": "{危|あぶ}ないので、{柵|さく}の{中|なか}に{入|はい}らないでください。",
+      "target": "柵",
+      "en": "It's dangerous, so please don't go inside the fence.",
+      "zh": "很危險，請不要進入柵欄裡面。"
+    },
+    "tags": ["places"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1983",
+    "zh": ["裂開", "破裂", "撕破"],
+    "ex": {
+      "ja": "強い風で、旗が二つに裂けてしまいました。",
+      "furigana": "{強|つよ}い{風|かぜ}で、{旗|はた}が{二|ふた}つに{裂|さ}けてしまいました。",
+      "target": "裂けて",
+      "en": "The strong wind tore the flag in two.",
+      "zh": "強風把旗子撕成了兩半。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1984",
+    "zh": ["審判", "裁決", "評斷"],
+    "ex": {
+      "ja": "その事件は、来月の裁判で裁かれることになりました。",
+      "furigana": "その{事件|じけん}は、{来月|らいげつ}の{裁判|さいばん}で{裁|さば}かれることになりました。",
+      "target": "裁かれる",
+      "en": "The case is going to be tried in court next month.",
+      "zh": "那起案件將在下個月開庭審判。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1985",
+    "zh": ["氧化"],
+    "ex": {
+      "ja": "切ったりんごは、酸化して色が茶色くなります。",
+      "furigana": "{切|き}ったりんごは、{酸化|さんか}して{色|いろ}が{茶色|ちゃいろ}くなります。",
+      "target": "酸化",
+      "en": "Cut apples oxidize and turn brown.",
+      "zh": "切開的蘋果會氧化變成褐色。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1986",
+    "zh": ["死", "死亡"],
+    "ex": {
+      "ja": "祖父の死をきっかけに、家族について考えるようになりました。",
+      "furigana": "{祖父|そふ}の{死|し}をきっかけに、{家族|かぞく}について{考|かんが}えるようになりました。",
+      "target": "死",
+      "en": "My grandfather's death made me start thinking about my family.",
+      "zh": "祖父的過世讓我開始思考家人的事。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1987",
+    "zh": ["資格", "證照", "條件"],
+    "ex": {
+      "ja": "仕事に役立つ資格を取るために、勉強しています。",
+      "furigana": "{仕事|しごと}に{役立|やくだ}つ{資格|しかく}を{取|と}るために、{勉強|べんきょう}しています。",
+      "target": "資格",
+      "en": "I'm studying to get a qualification that will help me in my work.",
+      "zh": "我正在念書，想考取對工作有幫助的證照。"
+    },
+    "tags": ["work", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1988",
+    "zh": ["視覺"],
+    "ex": {
+      "ja": "人は情報の多くを視覚から得ていると言われます。",
+      "furigana": "{人|ひと}は{情報|じょうほう}の{多|おお}くを{視覚|しかく}から{得|え}ていると{言|い}われます。",
+      "target": "視覚",
+      "en": "It's said that people get most of their information through sight.",
+      "zh": "據說人類大部分的資訊是透過視覺獲得的。"
+    },
+    "tags": ["body"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1989",
+    "zh": ["指揮", "命令、指導"],
+    "ex": {
+      "ja": "今夜のコンサートでは、若い女性がオーケストラを指揮します。",
+      "furigana": "{今夜|こんや}のコンサートでは、{若|わか}い{女性|じょせい}がオーケストラを{指揮|しき}します。",
+      "target": "指揮",
+      "en": "At tonight's concert, a young woman will conduct the orchestra.",
+      "zh": "今晚的音樂會將由一位年輕女性指揮管弦樂團。"
+    },
+    "tags": ["hobbies", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1990",
+    "zh": ["磁性", "磁力"],
+    "ex": {
+      "ja": "スマホの近くに置くと、カードの磁気が弱くなることがあります。",
+      "furigana": "スマホの{近|ちか}くに{置|お}くと、カードの{磁気|じき}が{弱|よわ}くなることがあります。",
+      "target": "磁気",
+      "en": "If you keep a card near your smartphone, its magnetic strip can get weaker.",
+      "zh": "把卡片放在手機旁邊，卡片的磁性有時會變弱。"
+    },
+    "tags": ["technology"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1991",
+    "zh": ["瓷器"],
+    "ex": {
+      "ja": "この町は、昔から白い磁器を作ることで有名です。",
+      "furigana": "この{町|まち}は、{昔|むかし}から{白|しろ}い{磁器|じき}を{作|つく}ることで{有名|ゆうめい}です。",
+      "target": "磁器",
+      "en": "This town has long been famous for making white porcelain.",
+      "zh": "這個城鎮自古以來就以製作白瓷聞名。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1992",
+    "zh": ["自己", "自我"],
+    "ex": {
+      "ja": "新しいクラスで、一人ずつ自己紹介をしました。",
+      "furigana": "{新|あたら}しいクラスで、{一人|ひとり}ずつ{自己|じこ}{紹介|しょうかい}をしました。",
+      "target": "自己",
+      "en": "In the new class, we introduced ourselves one by one.",
+      "zh": "在新的班級裡，大家輪流自我介紹。"
+    },
+    "tags": ["people", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1993",
+    "zh": ["字體", "字型"],
+    "ex": {
+      "ja": "タイトルだけ字体を変えると、ずっと読みやすくなります。",
+      "furigana": "タイトルだけ{字体|じたい}を{変|か}えると、ずっと{読|よ}みやすくなります。",
+      "target": "字体",
+      "en": "Changing the font for just the title makes it much easier to read.",
+      "zh": "只把標題換個字型，就會好讀很多。"
+    },
+    "tags": ["technology", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1994",
+    "zh": ["辭退", "謝絕", "婉拒"],
+    "ex": {
+      "ja": "体調が悪いので、明日の大会への参加を辞退しました。",
+      "furigana": "{体調|たいちょう}が{悪|わる}いので、{明日|あした}の{大会|たいかい}への{参加|さんか}を{辞退|じたい}しました。",
+      "target": "辞退",
+      "en": "I'm not feeling well, so I pulled out of tomorrow's tournament.",
+      "zh": "因為身體不舒服，我婉拒參加明天的比賽。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1995",
+    "zh": ["觀點", "角度", "視角"],
+    "ex": {
+      "ja": "子どもの視点から見ると、この町には危ない場所が多いです。",
+      "furigana": "{子|こ}どもの{視点|してん}から{見|み}ると、この{町|まち}には{危|あぶ}ない{場所|ばしょ}が{多|おお}いです。",
+      "target": "視点",
+      "en": "Seen from a child's point of view, this town has a lot of dangerous places.",
+      "zh": "從孩子的角度來看，這個城鎮有很多危險的地方。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1996",
+    "zh": ["脂肪"],
+    "ex": {
+      "ja": "毎日歩いて、おなかの脂肪を減らしたいです。",
+      "furigana": "{毎日|まいにち}{歩|ある}いて、おなかの{脂肪|しぼう}を{減|へ}らしたいです。",
+      "target": "脂肪",
+      "en": "I want to walk every day and lose some belly fat.",
+      "zh": "我想每天走路，減掉肚子上的脂肪。"
+    },
+    "tags": ["body", "health"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1997",
+    "zh": ["志願", "志向", "希望"],
+    "ex": {
+      "ja": "第一志望の大学に合格して、とてもうれしいです。",
+      "furigana": "{第一|だいいち}{志望|しぼう}の{大学|だいがく}に{合格|ごうかく}して、とてもうれしいです。",
+      "target": "志望",
+      "en": "I'm so happy I got into my first-choice university.",
+      "zh": "我考上了第一志願的大學，非常開心。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1998",
+    "zh": ["眾人", "群眾", "（一群）人們"],
+    "ex": {
+      "ja": "祭りの日には、町の若い衆がみこしを担ぎます。",
+      "furigana": "{祭|まつ}りの{日|ひ}には、{町|まち}の{若|わか}い{衆|しゅう}がみこしを{担|かつ}ぎます。",
+      "target": "衆",
+      "en": "On festival day, the young men of the town carry the portable shrine.",
+      "zh": "祭典那天，鎮上的年輕人會扛神轎。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3,
+    "note": "On its own 衆 is rare; it appears mostly in set phrases (若い衆) and compounds (大衆, 民衆, 衆議院)."
+  },
+  {
+    "id": "n3-v-1999",
+    "zh": ["居住", "住所"],
+    "ex": {
+      "ja": "衣食住に困らない生活ができれば、それで十分です。",
+      "furigana": "{衣|い}{食|しょく}{住|じゅう}に{困|こま}らない{生活|せいかつ}ができれば、それで{十分|じゅうぶん}です。",
+      "target": "住",
+      "en": "As long as I never have to worry about food, clothing and housing, that's enough for me.",
+      "zh": "只要過著不愁吃穿住的生活，我就心滿意足了。"
+    },
+    "tags": ["home", "society"],
+    "freq": 3,
+    "note": "Standalone 住 is rare; the example uses the fixed expression 衣食住 (food, clothing and shelter)."
+  },
+  {
+    "id": "n3-v-2000",
+    "zh": ["（文法）修飾", "裝飾、潤飾"],
+    "ex": {
+      "ja": "形容詞は、名詞を修飾することができます。",
+      "furigana": "{形容詞|けいようし}は、{名詞|めいし}を{修飾|しゅうしょく}することができます。",
+      "target": "修飾",
+      "en": "Adjectives can modify nouns.",
+      "zh": "形容詞可以修飾名詞。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 3,
+    "en": ["modification (grammar)", "ornamentation, embellishment"]
+  },
+  {
+    "id": "n3-v-2001",
+    "zh": ["私事", "私人用途"],
+    "ex": {
+      "ja": "会社の電話を私用で使ってはいけません。",
+      "furigana": "{会社|かいしゃ}の{電話|でんわ}を{私用|しよう}で{使|つか}ってはいけません。",
+      "target": "私用",
+      "en": "You mustn't use the company phone for personal matters.",
+      "zh": "不可以用公司的電話處理私事。"
+    },
+    "tags": ["work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2002",
+    "zh": ["方法、辦法", "規格、樣式"],
+    "ex": {
+      "ja": "もう終わったことだから、悩んでも仕様がないよ。",
+      "furigana": "もう{終|お}わったことだから、{悩|なや}んでも{仕様|しよう}がないよ。",
+      "target": "仕様",
+      "en": "It's already over, so there's no point worrying about it.",
+      "zh": "事情都已經過去了，煩惱也沒有用啦。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2003",
+    "zh": ["感情", "情意", "人情"],
+    "ex": {
+      "ja": "彼は情が深い人で、困っている人を放っておけません。",
+      "furigana": "{彼|かれ}は{情|じょう}が{深|ふか}い{人|ひと}で、{困|こま}っている{人|ひと}を{放|ほう}っておけません。",
+      "target": "情",
+      "en": "He's a warm-hearted person who can't leave people in trouble on their own.",
+      "zh": "他是個重感情的人，看到有困難的人就沒辦法置之不理。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2004",
+    "zh": ["一生", "生涯", "終身"],
+    "ex": {
+      "ja": "祖父は生涯この村で暮らしました。",
+      "furigana": "{祖父|そふ}は{生涯|しょうがい}この{村|むら}で{暮|く}らしました。",
+      "target": "生涯",
+      "en": "My grandfather lived in this village his whole life.",
+      "zh": "我爺爺一輩子都住在這個村子裡。"
+    },
+    "tags": ["time"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2005",
+    "zh": ["上司", "主管"],
+    "ex": {
+      "ja": "明日休みを取ることを、上司に伝えておきました。",
+      "furigana": "{明日|あした}{休|やす}みを{取|と}ることを、{上司|じょうし}に{伝|つた}えておきました。",
+      "target": "上司",
+      "en": "I've already told my boss that I'm taking tomorrow off.",
+      "zh": "我已經跟主管說明天要請假了。"
+    },
+    "tags": ["work", "people"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-2006",
+    "zh": ["真面目", "原形", "真實身分"],
+    "ex": {
+      "ja": "夜中に聞こえた音の正体は、隣の猫でした。",
+      "furigana": "{夜中|よなか}に{聞|き}こえた{音|おと}の{正体|しょうたい}は、{隣|となり}の{猫|ねこ}でした。",
+      "target": "正体",
+      "en": "The noise I heard in the middle of the night turned out to be the neighbor's cat.",
+      "zh": "半夜聽到的聲音，原來是鄰居家的貓。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2007",
+    "zh": ["照明", "燈光"],
+    "ex": {
+      "ja": "部屋の照明を少し暗くして、映画を見ました。",
+      "furigana": "{部屋|へや}の{照明|しょうめい}を{少|すこ}し{暗|くら}くして、{映画|えいが}を{見|み}ました。",
+      "target": "照明",
+      "en": "We dimmed the room lights a little and watched a movie.",
+      "zh": "我們把房間的燈光調暗一點，看了電影。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2008",
+    "zh": ["女士", "（對有成就女性的敬稱）女史"],
+    "ex": {
+      "ja": "今日は、作家の山田女史が講演をなさいます。",
+      "furigana": "{今日|きょう}は、{作家|さっか}の{山田|やまだ}{女史|じょし}が{講演|こうえん}をなさいます。",
+      "target": "女史",
+      "en": "Today, the writer Ms. Yamada will be giving a lecture.",
+      "zh": "今天由作家山田女士為大家演講。"
+    },
+    "tags": ["people"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2009",
+    "zh": ["助詞"],
+    "ex": {
+      "ja": "日本語では、助詞の使い方がとても大切です。",
+      "furigana": "{日本語|にほんご}では、{助詞|じょし}の{使|つか}い{方|かた}がとても{大切|たいせつ}です。",
+      "target": "助詞",
+      "en": "In Japanese, how you use particles is very important.",
+      "zh": "在日語中，助詞的用法非常重要。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2010",
+    "zh": ["打擊", "震驚", "衝擊"],
+    "ex": {
+      "ja": "大好きな店が閉まると聞いて、ショックを受けました。",
+      "furigana": "{大好|だいす}きな{店|みせ}が{閉|し}まると{聞|き}いて、ショックを{受|う}けました。",
+      "target": "ショック",
+      "en": "I was shocked to hear that my favorite shop is closing.",
+      "zh": "聽說我最喜歡的店要關門，讓我大受打擊。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2011",
+    "zh": ["進行", "進展", "前進"],
+    "ex": {
+      "ja": "会議は予定どおりに進行しています。",
+      "furigana": "{会議|かいぎ}は{予定|よてい}どおりに{進行|しんこう}しています。",
+      "target": "進行",
+      "en": "The meeting is proceeding as planned.",
+      "zh": "會議正按照預定進行中。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2012",
+    "zh": ["新興"],
+    "ex": {
+      "ja": "新興国の経済は、この十年で大きく成長しました。",
+      "furigana": "{新興|しんこう}{国|こく}の{経済|けいざい}は、この{十年|じゅうねん}で{大|おお}きく{成長|せいちょう}しました。",
+      "target": "新興",
+      "en": "The economies of emerging countries have grown a lot over the past ten years.",
+      "zh": "新興國家的經濟在這十年間大幅成長。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2013",
+    "zh": ["振興", "促進"],
+    "ex": {
+      "ja": "市は観光の振興に力を入れています。",
+      "furigana": "{市|し}は{観光|かんこう}の{振興|しんこう}に{力|ちから}を{入|い}れています。",
+      "target": "振興",
+      "en": "The city is putting a lot of effort into promoting tourism.",
+      "zh": "市政府正致力於振興觀光。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2014",
+    "zh": ["申報", "報告"],
+    "ex": {
+      "ja": "税金の申告は、三月十五日までにしなければなりません。",
+      "furigana": "{税金|ぜいきん}の{申告|しんこく}は、{三月|さんがつ}{十五日|じゅうごにち}までにしなければなりません。",
+      "target": "申告",
+      "en": "Tax returns have to be filed by March 15.",
+      "zh": "報稅必須在三月十五日之前完成。"
+    },
+    "tags": ["society", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2015",
+    "zh": ["真理"],
+    "ex": {
+      "ja": "先生の言葉には、人生の真理があると思います。",
+      "furigana": "{先生|せんせい}の{言葉|ことば}には、{人生|じんせい}の{真理|しんり}があると{思|おも}います。",
+      "target": "真理",
+      "en": "I think my teacher's words hold a truth about life.",
+      "zh": "我覺得老師的話裡蘊含著人生的真理。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2016",
+    "zh": ["用水沖洗", "沖水（式）"],
+    "ex": {
+      "ja": "この山小屋のトイレは、水洗ではありません。",
+      "furigana": "この{山小屋|やまごや}のトイレは、{水洗|すいせん}ではありません。",
+      "target": "水洗",
+      "en": "The toilet in this mountain hut isn't a flush toilet.",
+      "zh": "這間山屋的廁所不是沖水式的。"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2017",
+    "zh": ["壓力", "緊張"],
+    "ex": {
+      "ja": "仕事のストレスで、最近よく眠れません。",
+      "furigana": "{仕事|しごと}のストレスで、{最近|さいきん}よく{眠|ねむ}れません。",
+      "target": "ストレス",
+      "en": "Stress from work has been keeping me from sleeping well lately.",
+      "zh": "因為工作壓力，我最近都睡不好。"
+    },
+    "tags": ["health", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2018",
+    "zh": ["摩擦", "擦", "劃（火柴）"],
+    "ex": {
+      "ja": "マッチを擦って、ろうそくに火をつけました。",
+      "furigana": "マッチを{擦|す}って、ろうそくに{火|ひ}をつけました。",
+      "target": "擦って",
+      "en": "I struck a match and lit the candle.",
+      "zh": "我劃了一根火柴，點燃了蠟燭。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "擦る is more often read こする (to rub); with the reading する it is used mainly for striking a match or rubbing hard."
+  },
+  {
+    "id": "n3-v-2019",
+    "zh": ["正規", "正式", "正職"],
+    "ex": {
+      "ja": "来月から、この会社で正規の社員として働きます。",
+      "furigana": "{来月|らいげつ}から、この{会社|かいしゃ}で{正規|せいき}の{社員|しゃいん}として{働|はたら}きます。",
+      "target": "正規",
+      "en": "From next month, I'll be working at this company as a regular employee.",
+      "zh": "從下個月起，我將以正職員工的身分在這家公司工作。"
+    },
+    "tags": ["work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2020",
+    "zh": ["精巧", "精緻"],
+    "ex": {
+      "ja": "この時計は、とても精巧に作られています。",
+      "furigana": "この{時計|とけい}は、とても{精巧|せいこう}に{作|つく}られています。",
+      "target": "精巧",
+      "en": "This watch is very finely made.",
+      "zh": "這支手錶做得非常精巧。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2021",
+    "zh": ["精算", "結算", "補（差額）"],
+    "ex": {
+      "ja": "乗り越したので、改札の前で運賃を精算しました。",
+      "furigana": "{乗|の}り{越|こ}したので、{改札|かいさつ}の{前|まえ}で{運賃|うんちん}を{精算|せいさん}しました。",
+      "target": "精算",
+      "en": "I rode past my stop, so I paid the fare difference before going through the ticket gate.",
+      "zh": "我坐過站了，所以在剪票口前補了車資差額。"
+    },
+    "tags": ["transport", "shopping"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2022",
+    "zh": ["成年"],
+    "ex": {
+      "ja": "日本では、十八歳で成年になります。",
+      "furigana": "{日本|にほん}では、{十八歳|じゅうはっさい}で{成年|せいねん}になります。",
+      "target": "成年",
+      "en": "In Japan, you come of age at eighteen.",
+      "zh": "在日本，滿十八歲就成年。"
+    },
+    "tags": ["society", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2023",
+    "zh": ["聲明", "宣言"],
+    "ex": {
+      "ja": "政府は事故について声明を出しました。",
+      "furigana": "{政府|せいふ}は{事故|じこ}について{声明|せいめい}を{出|だ}しました。",
+      "target": "声明",
+      "en": "The government issued a statement about the accident.",
+      "zh": "政府針對這起事故發表了聲明。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2024",
+    "zh": ["姓名", "全名"],
+    "ex": {
+      "ja": "申込書には、姓名をはっきり書いてください。",
+      "furigana": "{申込書|もうしこみしょ}には、{姓名|せいめい}をはっきり{書|か}いてください。",
+      "target": "姓名",
+      "en": "Please write your full name clearly on the application form.",
+      "zh": "請在申請書上清楚寫下姓名。"
+    },
+    "tags": ["communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2025",
+    "zh": ["生理", "月經、生理期"],
+    "ex": {
+      "ja": "生理のときは、無理をしないでくださいね。",
+      "furigana": "{生理|せいり}のときは、{無理|むり}をしないでくださいね。",
+      "target": "生理",
+      "en": "Please don't push yourself when you're on your period.",
+      "zh": "生理期的時候不要太勉強喔。"
+    },
+    "tags": ["health", "body"],
+    "freq": 3,
+    "en": ["physiology", "menstruation, period"]
+  },
+  {
+    "id": "n3-v-2026",
+    "zh": ["時候、之際", "（文章、樂曲的）段落、節"],
+    "ex": {
+      "ja": "その節は、大変お世話になりました。",
+      "furigana": "その{節|せつ}は、{大変|たいへん}お{世話|せわ}になりました。",
+      "target": "節",
+      "en": "Thank you so much for all your help on that occasion.",
+      "zh": "那時候真是承蒙您多方照顧了。"
+    },
+    "tags": ["communication", "time"],
+    "freq": 3,
+    "en": ["occasion, time", "section, paragraph (of a text)", "clause"],
+    "note": "JMdict glosses only the 'section' sense; the list hint also gives 'when', the sense in the common phrase その節は."
+  },
+  {
+    "id": "n3-v-2027",
+    "zh": ["（日式）小餐桌、托盤", "（一人份的）飯菜"],
+    "ex": {
+      "ja": "旅館の夕食は、一人ずつお膳で運ばれてきました。",
+      "furigana": "{旅館|りょかん}の{夕食|ゆうしょく}は、{一人|ひとり}ずつお{膳|ぜん}で{運|はこ}ばれてきました。",
+      "target": "膳",
+      "en": "At the inn, dinner was brought to each of us on an individual tray.",
+      "zh": "旅館的晚餐是一人一份，用小餐盤端上來的。"
+    },
+    "tags": ["food", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2028",
+    "zh": ["禪", "禪宗"],
+    "ex": {
+      "ja": "京都のお寺で、禅を体験しました。",
+      "furigana": "{京都|きょうと}のお{寺|てら}で、{禅|ぜん}を{体験|たいけん}しました。",
+      "target": "禅",
+      "en": "I tried Zen meditation at a temple in Kyoto.",
+      "zh": "我在京都的寺廟體驗了禪修。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2029",
+    "zh": ["選舉"],
+    "ex": {
+      "ja": "十八歳になったので、初めて選挙で投票しました。",
+      "furigana": "{十八歳|じゅうはっさい}になったので、{初|はじ}めて{選挙|せんきょ}で{投票|とうひょう}しました。",
+      "target": "選挙",
+      "en": "I turned eighteen, so I voted in an election for the first time.",
+      "zh": "我滿十八歲了，第一次在選舉中投票。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2030",
+    "zh": ["先行", "領先", "優先（進行）"],
+    "ex": {
+      "ja": "コンサートのチケットは、会員に先行して販売されます。",
+      "furigana": "コンサートのチケットは、{会員|かいいん}に{先行|せんこう}して{販売|はんばい}されます。",
+      "target": "先行",
+      "en": "Concert tickets go on sale to members first.",
+      "zh": "演唱會門票會先開放給會員購買。"
+    },
+    "tags": ["shopping", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2031",
+    "zh": ["選拔", "甄選", "審查"],
+    "ex": {
+      "ja": "書類の選考に通ったので、来週面接があります。",
+      "furigana": "{書類|しょるい}の{選考|せんこう}に{通|とお}ったので、{来週|らいしゅう}{面接|めんせつ}があります。",
+      "target": "選考",
+      "en": "I passed the document screening, so I have an interview next week.",
+      "zh": "我通過了書面審查，下週要去面試。"
+    },
+    "tags": ["work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2032",
+    "zh": ["相貌、面相", "樣子、狀態"],
+    "ex": {
+      "ja": "占い師に、顔に苦労の相が出ていると言われました。",
+      "furigana": "{占|うらな}い{師|し}に、{顔|かお}に{苦労|くろう}の{相|そう}が{出|で}ていると{言|い}われました。",
+      "target": "相",
+      "en": "A fortune-teller told me that my face shows signs of hardship.",
+      "zh": "算命師說我臉上有勞苦之相。"
+    },
+    "tags": ["abstract"],
+    "freq": 3,
+    "note": "Standalone 相 is limited (fortune-telling, physics 'phase'); it appears mostly in compounds such as 手相, 人相 and 様相."
+  },
+  {
+    "id": "n3-v-2033",
+    "zh": ["沿著", "按照、依照"],
+    "ex": {
+      "ja": "川に沿って歩くと、駅に着きます。",
+      "furigana": "{川|かわ}に{沿|そ}って{歩|ある}くと、{駅|えき}に{着|つ}きます。",
+      "target": "沿って",
+      "en": "If you walk along the river, you'll come to the station.",
+      "zh": "沿著河邊走，就會到車站。"
+    },
+    "tags": ["position"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2034",
+    "zh": ["符合（期望）", "陪伴、跟隨"],
+    "ex": {
+      "ja": "お客様のご希望に添うように、計画を変えました。",
+      "furigana": "お{客|きゃく}{様|さま}のご{希望|きぼう}に{添|そ}うように、{計画|けいかく}を{変|か}えました。",
+      "target": "添う",
+      "en": "We changed the plan to meet the customer's wishes.",
+      "zh": "為了符合客人的期望，我們修改了計畫。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2035",
+    "zh": ["僧侶", "和尚"],
+    "ex": {
+      "ja": "朝早く、お寺の僧が庭を掃除していました。",
+      "furigana": "{朝|あさ}{早|はや}く、お{寺|てら}の{僧|そう}が{庭|にわ}を{掃除|そうじ}していました。",
+      "target": "僧",
+      "en": "Early in the morning, a monk was cleaning the temple garden.",
+      "zh": "一大早，寺裡的僧人正在打掃庭院。"
+    },
+    "tags": ["culture", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2036",
+    "zh": ["雕像、塑像", "影像、形象"],
+    "ex": {
+      "ja": "駅前に、この町出身の作家の像が立っています。",
+      "furigana": "{駅前|えきまえ}に、この{町|まち}{出身|しゅっしん}の{作家|さっか}の{像|ぞう}が{立|た}っています。",
+      "target": "像",
+      "en": "In front of the station stands a statue of a writer from this town.",
+      "zh": "車站前立著一座本地出身作家的雕像。"
+    },
+    "tags": ["culture", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2037",
+    "zh": ["搜查", "偵查"],
+    "ex": {
+      "ja": "警察は、事件の捜査を続けています。",
+      "furigana": "{警察|けいさつ}は、{事件|じけん}の{捜査|そうさ}を{続|つづ}けています。",
+      "target": "捜査",
+      "en": "The police are continuing their investigation into the case.",
+      "zh": "警方持續偵辦這起案件。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2038",
+    "zh": ["駕駛（飛機、船）", "操縱、操控"],
+    "ex": {
+      "ja": "兄は飛行機を操縦する仕事をしています。",
+      "furigana": "{兄|あに}は{飛行機|ひこうき}を{操縦|そうじゅう}する{仕事|しごと}をしています。",
+      "target": "操縦",
+      "en": "My older brother's job is flying airplanes.",
+      "zh": "我哥哥的工作是駕駛飛機。"
+    },
+    "tags": ["transport", "work"],
+    "freq": 3,
+    "en": ["piloting, flying (a plane)", "operating, steering (a machine or ship)", "manipulating (people)"],
+    "note": "JMdict's first gloss 'management (of people)' is a minor sense; the main sense is piloting or operating a vehicle or machine."
+  },
+  {
+    "id": "n3-v-2039",
+    "zh": ["創造", "創作"],
+    "ex": {
+      "ja": "子どもには、新しいものを創造する力があります。",
+      "furigana": "{子|こ}どもには、{新|あたら}しいものを{創造|そうぞう}する{力|ちから}があります。",
+      "target": "創造",
+      "en": "Children have the power to create new things.",
+      "zh": "孩子擁有創造新事物的能力。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-2040",
+    "zh": ["隊、隊伍", "部隊"],
+    "ex": {
+      "ja": "山で道に迷った人を、救助隊が見つけました。",
+      "furigana": "{山|やま}で{道|みち}に{迷|まよ}った{人|ひと}を、{救助|きゅうじょ}{隊|たい}が{見|み}つけました。",
+      "target": "隊",
+      "en": "The rescue team found the person who had gotten lost in the mountains.",
+      "zh": "救難隊找到了在山上迷路的人。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3
+  }
+]

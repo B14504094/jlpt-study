@@ -1,0 +1,774 @@
+[
+  {
+    "id": "n3-v-1321",
+    "zh": ["成長、長大", "（植物）生長", "被養育"],
+    "ex": {
+      "ja": "このトマトは、日当たりのいい場所でよく育ちます。",
+      "furigana": "このトマトは、{日当|ひあ}たりのいい{場所|ばしょ}でよく{育|そだ}ちます。",
+      "target": "育ちます",
+      "en": "These tomatoes grow well in a sunny spot.",
+      "zh": "這種番茄在日照充足的地方長得很好。"
+    },
+    "tags": ["nature", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1322",
+    "zh": ["一模一樣、極像", "全部、原封不動"],
+    "ex": {
+      "ja": "彼女は、笑った顔がお母さんにそっくりですね。",
+      "furigana": "{彼女|かのじょ}は、{笑|わら}った{顔|かお}がお{母|かあ}さんにそっくりですね。",
+      "target": "そっくり",
+      "en": "When she smiles, she looks just like her mother.",
+      "zh": "她笑起來跟她媽媽一模一樣呢。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1323",
+    "zh": ["悄悄地", "輕輕地"],
+    "ex": {
+      "ja": "赤ちゃんが寝ているので、そっとドアを閉めました。",
+      "furigana": "{赤|あか}ちゃんが{寝|ね}ているので、そっとドアを{閉|し}めました。",
+      "target": "そっと",
+      "en": "The baby was sleeping, so I closed the door gently.",
+      "zh": "因為小嬰兒在睡覺，我輕輕地把門關上。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1324",
+    "zh": ["袖子"],
+    "ex": {
+      "ja": "このシャツは、私には袖が少し長いです。",
+      "furigana": "このシャツは、{私|わたし}には{袖|そで}が{少|すこ}し{長|なが}いです。",
+      "target": "袖",
+      "en": "The sleeves of this shirt are a little long for me.",
+      "zh": "這件襯衫的袖子對我來說有點長。"
+    },
+    "tags": ["clothing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1325",
+    "zh": ["防備、做準備", "具備、配備"],
+    "ex": {
+      "ja": "地震に備えて、水と食べ物を用意しておきましょう。",
+      "furigana": "{地震|じしん}に{備|そな}えて、{水|みず}と{食|た}べ{物|もの}を{用意|ようい}しておきましょう。",
+      "target": "備えて",
+      "en": "Let's keep water and food on hand in case of an earthquake.",
+      "zh": "為了防範地震，先準備好水和食物吧。"
+    },
+    "tags": ["daily", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1327",
+    "zh": ["而且", "再加上"],
+    "ex": {
+      "ja": "この店は値段が安くて、そのうえ料理もおいしいです。",
+      "furigana": "この{店|みせ}は{値段|ねだん}が{安|やす}くて、そのうえ{料理|りょうり}もおいしいです。",
+      "target": "そのうえ",
+      "en": "This restaurant is cheap, and on top of that, the food is delicious.",
+      "zh": "這家店價格便宜，而且菜也很好吃。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1328",
+    "zh": ["過些時候、不久", "改天"],
+    "ex": {
+      "ja": "また、そのうち一緒に飲みに行きましょう。",
+      "furigana": "また、そのうち{一緒|いっしょ}に{飲|の}みに{行|い}きましょう。",
+      "target": "そのうち",
+      "en": "Let's go out for a drink together again sometime soon.",
+      "zh": "改天再一起去喝一杯吧。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1329",
+    "zh": ["原封不動", "就這樣、照原樣"],
+    "ex": {
+      "ja": "靴はそのままで、どうぞお入りください。",
+      "furigana": "{靴|くつ}はそのままで、どうぞお{入|はい}りください。",
+      "target": "そのまま",
+      "en": "Please come in. You can keep your shoes on.",
+      "zh": "不用脫鞋，請直接進來。"
+    },
+    "tags": ["basic", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1330",
+    "zh": ["沙發"],
+    "ex": {
+      "ja": "疲れていたので、ソファーで寝てしまいました。",
+      "furigana": "{疲|つか}れていたので、ソファーで{寝|ね}てしまいました。",
+      "target": "ソファー",
+      "en": "I was tired, so I fell asleep on the sofa.",
+      "zh": "因為太累了，我在沙發上睡著了。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1331",
+    "zh": ["粗糙、簡陋", "不愛惜、糟蹋"],
+    "ex": {
+      "ja": "食べ物を粗末にしてはいけません。",
+      "furigana": "{食|た}べ{物|もの}を{粗末|そまつ}にしてはいけません。",
+      "target": "粗末",
+      "en": "You mustn't waste food.",
+      "zh": "不可以糟蹋食物。"
+    },
+    "tags": ["describing", "food"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1332",
+    "zh": ["各自", "分別"],
+    "ex": {
+      "ja": "人には、それぞれ違う考え方があります。",
+      "furigana": "{人|ひと}には、それぞれ{違|ちが}う{考|かんが}え{方|かた}があります。",
+      "target": "それぞれ",
+      "en": "Everyone has their own way of thinking.",
+      "zh": "每個人都有各自不同的想法。"
+    },
+    "tags": ["basic"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1333",
+    "zh": ["儘管如此", "即使那樣也"],
+    "ex": {
+      "ja": "雨が強くなりました。それでも、試合は続けられました。",
+      "furigana": "{雨|あめ}が{強|つよ}くなりました。それでも、{試合|しあい}は{続|つづ}けられました。",
+      "target": "それでも",
+      "en": "The rain got heavier. Even so, the game went on.",
+      "zh": "雨變大了。儘管如此，比賽仍繼續進行。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1334",
+    "zh": ["還有", "另外"],
+    "ex": {
+      "ja": "コーヒーを一つください。それと、サンドイッチもお願いします。",
+      "furigana": "コーヒーを{一|ひと}つください。それと、サンドイッチもお{願|ねが}いします。",
+      "target": "それと",
+      "en": "One coffee, please. And a sandwich too.",
+      "zh": "請給我一杯咖啡。還有，也要一份三明治。"
+    },
+    "tags": ["basic", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1335",
+    "zh": ["還是", "或者"],
+    "ex": {
+      "ja": "飲み物はコーヒーにしますか、それとも紅茶にしますか。",
+      "furigana": "{飲|の}み{物|もの}はコーヒーにしますか、それとも{紅茶|こうちゃ}にしますか。",
+      "target": "それとも",
+      "en": "Would you like coffee or tea to drink?",
+      "zh": "飲料您要咖啡，還是紅茶？"
+    },
+    "tags": ["basic", "question"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1336",
+    "zh": ["到齊", "齊全、成套", "一致"],
+    "ex": {
+      "ja": "必要な書類が全部揃ったら、窓口に出してください。",
+      "furigana": "{必要|ひつよう}な{書類|しょるい}が{全部|ぜんぶ}{揃|そろ}ったら、{窓口|まどぐち}に{出|だ}してください。",
+      "target": "揃ったら",
+      "en": "Once you have all the necessary documents, please hand them in at the counter.",
+      "zh": "必要的文件都備齊之後，請交到櫃台。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1337",
+    "zh": ["擺齊、使整齊", "備齊、湊齊", "使一致"],
+    "ex": {
+      "ja": "玄関で靴を脱いだら、きちんと揃えてください。",
+      "furigana": "{玄関|げんかん}で{靴|くつ}を{脱|ぬ}いだら、きちんと{揃|そろ}えてください。",
+      "target": "揃えて",
+      "en": "When you take off your shoes at the entrance, please line them up neatly.",
+      "zh": "在玄關脫鞋後，請把鞋子擺整齊。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1338",
+    "zh": ["虧損、損失", "吃虧、不划算"],
+    "ex": {
+      "ja": "こんなに安いなら、今買わないと損ですよ。",
+      "furigana": "こんなに{安|やす}いなら、{今|いま}{買|か}わないと{損|そん}ですよ。",
+      "target": "損",
+      "en": "At this price, you'd be losing out if you didn't buy it now.",
+      "zh": "這麼便宜，現在不買就虧大了喔。"
+    },
+    "tags": ["shopping", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1339",
+    "zh": ["損害", "損失"],
+    "ex": {
+      "ja": "台風で、多くの農家が大きな損害を受けました。",
+      "furigana": "{台風|たいふう}で、{多|おお}くの{農家|のうか}が{大|おお}きな{損害|そんがい}を{受|う}けました。",
+      "target": "損害",
+      "en": "Many farmers suffered heavy losses because of the typhoon.",
+      "zh": "許多農家因為颱風蒙受了重大損失。"
+    },
+    "tags": ["society", "weather"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1340",
+    "zh": ["尊敬", "敬重"],
+    "ex": {
+      "ja": "私が一番尊敬している人は父です。",
+      "furigana": "{私|わたし}が{一番|いちばん}{尊敬|そんけい}している{人|ひと}は{父|ちち}です。",
+      "target": "尊敬",
+      "en": "The person I respect most is my father.",
+      "zh": "我最尊敬的人是我父親。"
+    },
+    "tags": ["people", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1341",
+    "zh": ["存在"],
+    "ex": {
+      "ja": "宇宙人は本当に存在すると思いますか。",
+      "furigana": "{宇宙人|うちゅうじん}は{本当|ほんとう}に{存在|そんざい}すると{思|おも}いますか。",
+      "target": "存在",
+      "en": "Do you think aliens really exist?",
+      "zh": "你認為外星人真的存在嗎？"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1342",
+    "zh": ["尊重"],
+    "ex": {
+      "ja": "自分と違う意見も、尊重することが大切です。",
+      "furigana": "{自分|じぶん}と{違|ちが}う{意見|いけん}も、{尊重|そんちょう}することが{大切|たいせつ}です。",
+      "target": "尊重",
+      "en": "It's important to respect opinions that differ from your own, too.",
+      "zh": "和自己不同的意見也要尊重，這一點很重要。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1343",
+    "zh": ["稻田", "水田"],
+    "ex": {
+      "ja": "春になると、田に水を入れて田植えをします。",
+      "furigana": "{春|はる}になると、{田|た}に{水|みず}を{入|い}れて{田植|たう}えをします。",
+      "target": "田",
+      "en": "In spring, farmers flood the rice fields and plant the rice seedlings.",
+      "zh": "到了春天，農家會在田裡放水插秧。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1344",
+    "zh": ["其他", "別的"],
+    "ex": {
+      "ja": "名前と住所、その他の必要なことをこの紙に書いてください。",
+      "furigana": "{名前|なまえ}と{住所|じゅうしょ}、その{他|た}の{必要|ひつよう}なことをこの{紙|かみ}に{書|か}いてください。",
+      "target": "他",
+      "en": "Please write your name, address and any other necessary information on this sheet.",
+      "zh": "請在這張紙上寫下姓名、地址和其他必要事項。"
+    },
+    "tags": ["basic"],
+    "freq": 3,
+    "note": "Read た mainly in その他 and compounds (他人, 他国); alone 他 is usually ほか (n3-v-1926). The list hint 'esp. places and things' describes ほか, not た."
+  },
+  {
+    "id": "n3-v-1345",
+    "zh": ["對（比分、比例）", "對抗"],
+    "ex": {
+      "ja": "試合は3対2で、私たちのチームが勝ちました。",
+      "furigana": "{試合|しあい}は3{対|たい}2で、{私|わたし}たちのチームが{勝|か}ちました。",
+      "target": "対",
+      "en": "Our team won the game 3 to 2.",
+      "zh": "比賽以3比2由我們隊獲勝。"
+    },
+    "tags": ["numbers", "hobbies"],
+    "freq": 2,
+    "note": "List hint 'pair, couple, set' is the meaning of 対 (つい, n3-v-2051); 対 (たい) means 'versus / to (in scores and ratios)'."
+  },
+  {
+    "id": "n3-v-1346",
+    "zh": ["大", "（接頭）大…、非常"],
+    "ex": {
+      "ja": "先週のパーティーは大成功でした。",
+      "furigana": "{先週|せんしゅう}のパーティーは{大|だい}{成功|せいこう}でした。",
+      "target": "大",
+      "en": "Last week's party was a huge success.",
+      "zh": "上週的派對非常成功。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1347",
+    "zh": ["題目", "標題"],
+    "ex": {
+      "ja": "作文の題は「私の夢」です。",
+      "furigana": "{作文|さくぶん}の{題|だい}は「{私|わたし}の{夢|ゆめ}」です。",
+      "target": "題",
+      "en": "The title of the essay is \"My Dream.\"",
+      "zh": "作文的題目是「我的夢想」。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1348",
+    "zh": ["體育", "體育課"],
+    "ex": {
+      "ja": "今日の体育の授業では、バスケットボールをしました。",
+      "furigana": "{今日|きょう}の{体育|たいいく}の{授業|じゅぎょう}では、バスケットボールをしました。",
+      "target": "体育",
+      "en": "We played basketball in today's PE class.",
+      "zh": "今天的體育課我們打了籃球。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1349",
+    "zh": ["體溫"],
+    "ex": {
+      "ja": "毎朝、起きたらすぐに体温を測っています。",
+      "furigana": "{毎朝|まいあさ}、{起|お}きたらすぐに{体温|たいおん}を{測|はか}っています。",
+      "target": "体温",
+      "en": "Every morning, I take my temperature as soon as I get up.",
+      "zh": "我每天早上一起床就量體溫。"
+    },
+    "tags": ["health", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1350",
+    "zh": ["大會", "大賽、錦標賽"],
+    "ex": {
+      "ja": "来月、市のマラソン大会に出ることにしました。",
+      "furigana": "{来月|らいげつ}、{市|し}のマラソン{大会|たいかい}に{出|で}ることにしました。",
+      "target": "大会",
+      "en": "I've decided to run in the city marathon next month.",
+      "zh": "我決定下個月參加市裡的馬拉松大賽。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1351",
+    "zh": ["大氣", "空氣"],
+    "ex": {
+      "ja": "工場の煙で、町の大気が汚れています。",
+      "furigana": "{工場|こうじょう}の{煙|けむり}で、{町|まち}の{大気|たいき}が{汚|よご}れています。",
+      "target": "大気",
+      "en": "The air in the town is polluted by smoke from the factories.",
+      "zh": "工廠的煙讓鎮上的空氣變得很髒。"
+    },
+    "tags": ["nature", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1352",
+    "zh": ["貨款", "費用"],
+    "ex": {
+      "ja": "商品の代金は、届いたときに払います。",
+      "furigana": "{商品|しょうひん}の{代金|だいきん}は、{届|とど}いたときに{払|はら}います。",
+      "target": "代金",
+      "en": "I'll pay for the item when it's delivered.",
+      "zh": "商品的貨款會在送達時支付。"
+    },
+    "tags": ["shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1353",
+    "zh": ["無聊", "厭倦"],
+    "ex": {
+      "ja": "その映画は長いだけで、とても退屈でした。",
+      "furigana": "その{映画|えいが}は{長|なが}いだけで、とても{退屈|たいくつ}でした。",
+      "target": "退屈",
+      "en": "That movie was just long and very boring.",
+      "zh": "那部電影只是很長，非常無聊。"
+    },
+    "tags": ["feelings", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1354",
+    "zh": ["停留", "逗留"],
+    "ex": {
+      "ja": "日本には二週間滞在する予定です。",
+      "furigana": "{日本|にほん}には{二週間|にしゅうかん}{滞在|たいざい}する{予定|よてい}です。",
+      "target": "滞在",
+      "en": "I plan to stay in Japan for two weeks.",
+      "zh": "我預計在日本停留兩個星期。"
+    },
+    "tags": ["travel"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1355",
+    "zh": ["大使"],
+    "ex": {
+      "ja": "来週、フランスの大使がこの大学を訪問します。",
+      "furigana": "{来週|らいしゅう}、フランスの{大使|たいし}がこの{大学|だいがく}を{訪問|ほうもん}します。",
+      "target": "大使",
+      "en": "Next week, the French ambassador will visit this university.",
+      "zh": "下週法國大使將造訪這所大學。"
+    },
+    "tags": ["society", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1356",
+    "zh": ["了不起的", "（後接否定）沒什麼大不了"],
+    "ex": {
+      "ja": "大したけがではないので、心配しないでください。",
+      "furigana": "{大|たい}したけがではないので、{心配|しんぱい}しないでください。",
+      "target": "大した",
+      "en": "It's not a serious injury, so please don't worry.",
+      "zh": "不是什麼嚴重的傷，請不要擔心。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1357",
+    "zh": ["體重"],
+    "ex": {
+      "ja": "冬休みの間に、体重が3キロも増えてしまいました。",
+      "furigana": "{冬休|ふゆやす}みの{間|あいだ}に、{体重|たいじゅう}が3キロも{増|ふ}えてしまいました。",
+      "target": "体重",
+      "en": "I put on a whole three kilos over winter break.",
+      "zh": "寒假期間，我的體重竟然增加了三公斤。"
+    },
+    "tags": ["body", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1358",
+    "zh": ["對象", "目標"],
+    "ex": {
+      "ja": "この調査は、二十代の若者を対象に行われました。",
+      "furigana": "この{調査|ちょうさ}は、{二十代|にじゅうだい}の{若者|わかもの}を{対象|たいしょう}に{行|おこな}われました。",
+      "target": "対象",
+      "en": "This survey was carried out on young people in their twenties.",
+      "zh": "這項調查是以二十多歲的年輕人為對象進行的。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1359",
+    "zh": ["對照", "對比"],
+    "ex": {
+      "ja": "姉は明るく、妹は静かで、二人は対照的です。",
+      "furigana": "{姉|あね}は{明|あか}るく、{妹|いもうと}は{静|しず}かで、{二人|ふたり}は{対照|たいしょう}{的|てき}です。",
+      "target": "対照",
+      "en": "The older sister is outgoing and the younger one is quiet; they're complete opposites.",
+      "zh": "姊姊開朗，妹妹文靜，兩人形成鮮明的對比。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1360",
+    "zh": ["大臣", "（內閣）部長"],
+    "ex": {
+      "ja": "大臣は記者の質問に答えませんでした。",
+      "furigana": "{大臣|だいじん}は{記者|きしゃ}の{質問|しつもん}に{答|こた}えませんでした。",
+      "target": "大臣",
+      "en": "The minister did not answer the reporters' questions.",
+      "zh": "部長沒有回答記者的提問。"
+    },
+    "tags": ["society", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1361",
+    "zh": ["對於、針對", "面對、對抗", "與…相對"],
+    "ex": {
+      "ja": "先生に対して、そんな言い方をしてはいけません。",
+      "furigana": "{先生|せんせい}に{対|たい}して、そんな{言|い}い{方|かた}をしてはいけません。",
+      "target": "対して",
+      "en": "You mustn't speak to your teacher like that.",
+      "zh": "不可以用那種口氣對老師說話。"
+    },
+    "tags": ["basic", "communication"],
+    "freq": 1,
+    "en": ["to face, to confront, to oppose", "(as 〜に対して) toward, regarding", "(as 〜に対して) in contrast to"],
+    "note": "Mostly used as 〜に対して / 〜に対する; the imported glosses cover only 'to confront / oppose'."
+  },
+  {
+    "id": "n3-v-1362",
+    "zh": ["大戰"],
+    "ex": {
+      "ja": "祖父は、第二次世界大戦のころの話をよくしてくれました。",
+      "furigana": "{祖父|そふ}は、{第二次|だいにじ}{世界|せかい}{大戦|たいせん}のころの{話|はなし}をよくしてくれました。",
+      "target": "大戦",
+      "en": "My grandfather often told me stories from the time of World War II.",
+      "zh": "爺爺常常跟我講第二次世界大戰時期的事。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1363",
+    "zh": ["態度"],
+    "ex": {
+      "ja": "あの店員は態度が悪くて、がっかりしました。",
+      "furigana": "あの{店員|てんいん}は{態度|たいど}が{悪|わる}くて、がっかりしました。",
+      "target": "態度",
+      "en": "That clerk had a bad attitude, and I was disappointed.",
+      "zh": "那個店員態度很差，讓我很失望。"
+    },
+    "tags": ["people", "describing"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1364",
+    "zh": ["總統"],
+    "ex": {
+      "ja": "アメリカの大統領が、来月日本を訪問します。",
+      "furigana": "アメリカの{大統領|だいとうりょう}が、{来月|らいげつ}{日本|にほん}を{訪問|ほうもん}します。",
+      "target": "大統領",
+      "en": "The President of the United States will visit Japan next month.",
+      "zh": "美國總統下個月將訪問日本。"
+    },
+    "tags": ["society", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1365",
+    "zh": ["大半", "大部分"],
+    "ex": {
+      "ja": "クラスの大半の学生が、その意見に賛成しました。",
+      "furigana": "クラスの{大半|たいはん}の{学生|がくせい}が、その{意見|いけん}に{賛成|さんせい}しました。",
+      "target": "大半",
+      "en": "Most of the students in the class agreed with that opinion.",
+      "zh": "班上大半的學生都贊成那個意見。"
+    },
+    "tags": ["numbers", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1366",
+    "zh": ["代表"],
+    "ex": {
+      "ja": "彼女は学校の代表として、スピーチ大会に出ました。",
+      "furigana": "{彼女|かのじょ}は{学校|がっこう}の{代表|だいひょう}として、スピーチ{大会|たいかい}に{出|で}ました。",
+      "target": "代表",
+      "en": "She took part in the speech contest as her school's representative.",
+      "zh": "她代表學校參加了演講比賽。"
+    },
+    "tags": ["people", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1367",
+    "zh": ["大部分"],
+    "ex": {
+      "ja": "仕事の大部分は、もう終わりました。",
+      "furigana": "{仕事|しごと}の{大部分|だいぶぶん}は、もう{終|お}わりました。",
+      "target": "大部分",
+      "en": "Most of the work is already done.",
+      "zh": "工作的大部分已經完成了。"
+    },
+    "tags": ["numbers", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1368",
+    "zh": ["打字機"],
+    "ex": {
+      "ja": "祖父は昔、タイプライターで手紙を書いていました。",
+      "furigana": "{祖父|そふ}は{昔|むかし}、タイプライターで{手紙|てがみ}を{書|か}いていました。",
+      "target": "タイプライター",
+      "en": "My grandfather used to write letters on a typewriter.",
+      "zh": "爺爺以前都用打字機寫信。"
+    },
+    "tags": ["technology"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1369",
+    "zh": ["逮捕"],
+    "ex": {
+      "ja": "警察は、店のお金を盗んだ男を逮捕しました。",
+      "furigana": "{警察|けいさつ}は、{店|みせ}のお{金|かね}を{盗|ぬす}んだ{男|おとこ}を{逮捕|たいほ}しました。",
+      "target": "逮捕",
+      "en": "The police arrested the man who stole money from the shop.",
+      "zh": "警方逮捕了偷走店裡錢的男子。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1370",
+    "zh": ["標題", "（書、電影等的）名稱"],
+    "ex": {
+      "ja": "昨日見た映画の題名を、忘れてしまいました。",
+      "furigana": "{昨日|きのう}{見|み}た{映画|えいが}の{題名|だいめい}を、{忘|わす}れてしまいました。",
+      "target": "題名",
+      "en": "I've forgotten the title of the movie I saw yesterday.",
+      "zh": "我忘了昨天看的那部電影的片名。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1371",
+    "zh": ["（電車等的）行車時刻表", "鑽石"],
+    "ex": {
+      "ja": "大雪の影響で、電車のダイヤが乱れています。",
+      "furigana": "{大雪|おおゆき}の{影響|えいきょう}で、{電車|でんしゃ}のダイヤが{乱|みだ}れています。",
+      "target": "ダイヤ",
+      "en": "Train schedules are disrupted because of the heavy snow.",
+      "zh": "受大雪影響，電車班次大亂。"
+    },
+    "tags": ["transport"],
+    "freq": 2,
+    "en": ["(railway) schedule, timetable", "diamond"]
+  },
+  {
+    "id": "n3-v-1372",
+    "zh": ["太陽"],
+    "ex": {
+      "ja": "太陽が沈むと、急に寒くなりました。",
+      "furigana": "{太陽|たいよう}が{沈|しず}むと、{急|きゅう}に{寒|さむ}くなりました。",
+      "target": "太陽",
+      "en": "When the sun went down, it suddenly got cold.",
+      "zh": "太陽一下山，天氣突然變冷了。"
+    },
+    "tags": ["nature"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1373",
+    "zh": ["平坦", "平整"],
+    "ex": {
+      "ja": "テントは、なるべく平らな所に立ててください。",
+      "furigana": "テントは、なるべく{平|たい}らな{所|ところ}に{立|た}ててください。",
+      "target": "平ら",
+      "en": "Please put the tent up on ground that's as flat as possible.",
+      "zh": "帳篷請盡量搭在平坦的地方。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1374",
+    "zh": ["代理", "代理人"],
+    "ex": {
+      "ja": "部長の代理で、私が会議に出席しました。",
+      "furigana": "{部長|ぶちょう}の{代理|だいり}で、{私|わたし}が{会議|かいぎ}に{出席|しゅっせき}しました。",
+      "target": "代理",
+      "en": "I attended the meeting in place of the department manager.",
+      "zh": "我代替部長出席了會議。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1375",
+    "zh": ["大陸", "洲"],
+    "ex": {
+      "ja": "南極大陸には、たくさんのペンギンが住んでいます。",
+      "furigana": "{南極|なんきょく}{大陸|たいりく}には、たくさんのペンギンが{住|す}んでいます。",
+      "target": "大陸",
+      "en": "Lots of penguins live on the Antarctic continent.",
+      "zh": "南極大陸上住著很多企鵝。"
+    },
+    "tags": ["nature", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1376",
+    "zh": ["弄倒、推倒", "打倒、打敗"],
+    "ex": {
+      "ja": "手が当たって、コップを倒してしまいました。",
+      "furigana": "{手|て}が{当|あ}たって、コップを{倒|たお}してしまいました。",
+      "target": "倒して",
+      "en": "My hand bumped it, and I knocked over the glass.",
+      "zh": "手不小心碰到，把杯子打翻了。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1377",
+    "zh": ["毛巾"],
+    "ex": {
+      "ja": "お風呂から出たら、タオルで体をよくふいてください。",
+      "furigana": "お{風呂|ふろ}から{出|で}たら、タオルで{体|からだ}をよくふいてください。",
+      "target": "タオル",
+      "en": "When you get out of the bath, dry yourself well with a towel.",
+      "zh": "洗完澡出來後，請用毛巾把身體擦乾。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1378",
+    "zh": ["但是", "可是"],
+    "ex": {
+      "ja": "この仕事は大変だ。だが、とてもやりがいがある。",
+      "furigana": "この{仕事|しごと}は{大変|たいへん}だ。だが、とてもやりがいがある。",
+      "target": "だが",
+      "en": "This job is tough. But it's very rewarding.",
+      "zh": "這份工作很辛苦，但是非常有成就感。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1379",
+    "zh": ["互相", "彼此"],
+    "ex": {
+      "ja": "私たちは、困ったときにお互いに助け合っています。",
+      "furigana": "{私|わたし}たちは、{困|こま}ったときにお{互|たが}いに{助|たす}け{合|あ}っています。",
+      "target": "互い",
+      "en": "We help each other out when we're in trouble.",
+      "zh": "我們遇到困難時會互相幫忙。"
+    },
+    "tags": ["people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1380",
+    "zh": ["提高", "提升"],
+    "ex": {
+      "ja": "毎日運動して、体力を高めています。",
+      "furigana": "{毎日|まいにち}{運動|うんどう}して、{体力|たいりょく}を{高|たか}めています。",
+      "target": "高めて",
+      "en": "I exercise every day to build up my stamina.",
+      "zh": "我每天運動來提升體力。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 2
+  }
+]

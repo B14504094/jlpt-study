@@ -1,0 +1,305 @@
+[
+  {
+    "id": "n3-ls-017",
+    "format": "summary",
+    "title": {
+      "en": "A notebook of mistakes",
+      "zhHant": "失敗筆記本"
+    },
+    "setup": "ラジオで{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は{何|なに}について{話|はな}していますか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "みなさんは、{失敗|しっぱい}したとき、どうしていますか。わたしは{以前|いぜん}、なるべく{早|はや}く{忘|わす}れるようにしていました。"
+      },
+      {
+        "speaker": "F",
+        "ja": "でも、{三年前|さんねんまえ}に{仕事|しごと}で{大|おお}きな{失敗|しっぱい}をしたのをきっかけに、{失敗|しっぱい}したことをノートに{書|か}くようになったんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{失敗|しっぱい}したら、その{日|ひ}のうちに、{何|なに}があったのか、どうしてそうなったのかを{書|か}いておきます。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{正直|しょうじき}に{言|い}うと、{書|か}いているときは、あまり{楽|たの}しくありません。"
+      },
+      {
+        "speaker": "F",
+        "ja": "でも、あとで{読|よ}んでみると、{同|おな}じような{失敗|しっぱい}を{何度|なんど}もしていることに{気|き}がつくんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{理由|りゆう}がわかっていれば、{次|つぎ}は{気|き}をつけられますよね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それに、{一年前|いちねんまえ}のノートを{見|み}ると、もうしなくなった{失敗|しっぱい}もあって、{自分|じぶん}も{少|すこ}しは{成長|せいちょう}しているんだなと{思|おも}えるんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{失敗|しっぱい}は{忘|わす}れてしまうより、{書|か}いて{残|のこ}しておくほうが、ずっと{役|やく}に{立|た}つと{思|おも}いますよ。"
+      }
+    ],
+    "options": [
+      "{仕事|しごと}で{大|おお}きな{失敗|しっぱい}をした{理由|りゆう}",
+      "{失敗|しっぱい}を{早|はや}く{忘|わす}れる{方法|ほうほう}",
+      "{失敗|しっぱい}を{書|か}いて{残|のこ}すことのよさ",
+      "ノートを{毎日|まいにち}つけるのが{楽|たの}しい{理由|りゆう}"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "A woman is talking on the radio.\nWoman: Everyone, what do you do when you make a mistake? I used to try to forget it as quickly as I could.\nWoman: But three years ago I made a big mistake at work, and since then I've been writing my mistakes down in a notebook.\nWoman: When I make a mistake, I write down that same day what happened and why it happened.\nWoman: To be honest, it isn't much fun while I'm writing.\nWoman: But when I read it later, I notice that I've made the same kind of mistake again and again.\nWoman: If you know the reason, you can be careful next time, right?\nWoman: Also, when I look at my notebook from a year ago, there are mistakes I don't make anymore, and I can feel that I've grown a little, too.\nWoman: I think writing your mistakes down and keeping them is far more useful than forgetting them.\nWhat is the woman talking about?\n1. The reason she made a big mistake at work\n2. A way to forget mistakes quickly\n3. The good side of writing your mistakes down\n4. Why she enjoys writing in her notebook every day",
+      "zhHant": "女人在廣播節目中說話。\n女：大家失敗的時候都怎麼做呢？我以前都是盡量早點忘掉。\n女：不過，三年前我在工作上犯了一個大錯，從那次開始，我就會把失敗的事寫在筆記本上。\n女：失敗了，就在當天把發生了什麼事、為什麼會變成那樣寫下來。\n女：老實說，寫的時候並不怎麼愉快。\n女：可是，之後拿出來看，就會發現自己一再犯同樣的錯。\n女：只要知道原因，下次就能小心了，對吧？\n女：而且，看一年前的筆記，會發現有些錯現在已經不再犯了，讓我覺得自己也多少有點成長。\n女：我覺得，與其把失敗忘掉，不如寫下來留著，有用多了。\n女人在談論什麼？\n1. 在工作上犯大錯的原因\n2. 盡快忘掉失敗的方法\n3. 把失敗寫下來留著的好處\n4. 每天寫筆記很愉快的理由"
+    },
+    "explain": {
+      "en": "The whole talk is about why writing your mistakes down helps: you notice the ones you repeat, you can be careful next time, and you can see that you have grown. Her big mistake at work is only how the habit started (〜をきっかけに), forgetting quickly is what she used to do before, and she says writing is not much fun (あまり{楽|たの}しくありません). Options 1, 2 and 4 each take words from the talk but miss its main point.",
+      "zhHant": "整段話都在說把失敗寫下來的好處：會發現自己重複犯的錯、下次能小心，還能看到自己的成長。工作上的大錯只是開始這個習慣的契機（「〜をきっかけに」）；盡快忘掉是她以前的做法；她也說寫的時候「あまり{楽|たの}しくありません」。選項1、2、4都用了話裡的字，但都不是整段話的重點。"
+    }
+  },
+  {
+    "id": "n3-ls-018",
+    "format": "summary",
+    "title": {
+      "en": "Before the speech contest",
+      "zhHant": "演講比賽之前"
+    },
+    "setup": "{日本語学校|にほんごがっこう}で{先生|せんせい}が{学生|がくせい}に{話|はな}しています。",
+    "question": "{先生|せんせい}は{何|なに}について{話|はな}していますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{来月|らいげつ}のスピーチ{大会|たいかい}まで、あと{三週間|さんしゅうかん}になりましたね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{話|はな}す{内容|ないよう}は、もうみなさん{決|き}まったと{思|おも}います。スピーチの{文章|ぶんしょう}も、もう{書|か}けた{人|ひと}が{多|おお}いでしょう。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{書|か}き{終|お}わると、それを{全部|ぜんぶ}そのまま{覚|おぼ}えようとする{人|ひと}がいますが、それはやめたほうがいいです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{全部|ぜんぶ}{覚|おぼ}えようとすると、{大会|たいかい}の{日|ひ}に{言葉|ことば}を{一|ひと}つ{忘|わす}れただけで、{次|つぎ}に{何|なに}を{言|い}うのか、わからなくなってしまうからです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから、{覚|おぼ}えるのは、{話|はなし}の{順番|じゅんばん}と{大事|だいじ}な{言葉|ことば}だけにしてください。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それから、{練習|れんしゅう}は{一人|ひとり}でするより、だれかに{聞|き}いてもらうほうがいいです。{友達|ともだち}でも{家族|かぞく}でもかまいません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{聞|き}いている{人|ひと}の{顔|かお}を{見|み}ながら{話|はな}すことに{慣|な}れておけば、{大会|たいかい}の{日|ひ}もあまり{緊張|きんちょう}しなくなりますよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{内容|ないよう}や{文章|ぶんしょう}の{書|か}き{方|かた}について{質問|しつもん}があれば、いつでも{研究室|けんきゅうしつ}に{来|き}てください。"
+      }
+    ],
+    "options": [
+      "スピーチの{内容|ないよう}の{決|き}め{方|かた}",
+      "スピーチの{練習|れんしゅう}のしかた",
+      "スピーチの{文章|ぶんしょう}の{書|か}き{方|かた}",
+      "{大会|たいかい}の{日|ひ}に{言葉|ことば}を{忘|わす}れたときにどうすればいいか"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a Japanese language school, a teacher is talking to the students.\nTeacher: There are only three weeks left until next month's speech contest.\nTeacher: I think you've all decided what you'll talk about. Many of you have probably already written your speech, too.\nTeacher: Once they've finished writing, some people try to memorize the whole thing word for word, but it's better not to.\nTeacher: That's because if you try to memorize all of it, forgetting just one word on the day of the contest will leave you not knowing what to say next.\nTeacher: So please memorize only the order of your talk and the important words.\nTeacher: Also, rather than practicing alone, it's better to have someone listen to you. A friend or someone in your family is fine.\nTeacher: If you get used to speaking while looking at the faces of the people listening, you won't get so nervous on the day of the contest, either.\nTeacher: If you have questions about the content or about how to write your speech, come to my office any time.\nWhat is the teacher talking about?\n1. How to decide what the speech is about\n2. How to practice for the speech\n3. How to write the text of the speech\n4. What to do if you forget a word on the day of the contest",
+      "zhHant": "日語學校裡，老師正在對學生說話。\n老師：離下個月的演講比賽只剩三個禮拜了呢。\n老師：我想大家都已經決定好要講的內容了，應該也有很多人已經寫好講稿了吧。\n老師：寫完之後，有些人會想把整篇一字不漏地背下來，不過最好不要這樣做。\n老師：因為想全部背起來的話，比賽當天只要忘了一個詞，就會不知道接下來要說什麼。\n老師：所以，要背的只有講話的順序和重要的詞語就好。\n老師：還有，與其一個人練習，不如請別人聽你講。朋友或家人都可以。\n老師：如果事先習慣一邊看著聽眾的臉一邊講話，比賽當天也就不會那麼緊張了。\n老師：如果對內容或講稿的寫法有問題，隨時都可以來研究室找我。\n老師在談論什麼？\n1. 演講內容的決定方法\n2. 演講的練習方法\n3. 演講稿的寫法\n4. 比賽當天忘詞的時候該怎麼辦"
+    },
+    "explain": {
+      "en": "Most of the talk is advice on practicing: don't memorize the whole text, memorize only the order and the important words, and practice in front of someone. The content and the text are already done (もう{決|き}まった, もう{書|か}けた), and he mentions them again only to invite questions. Forgetting a word is his reason for not memorizing everything; he never says what to do if it happens.",
+      "zhHant": "大部分內容都是練習的建議：不要整篇背下來，只背順序和重要的詞，並且找人聽自己練習。內容和講稿大家都已經準備好了（「もう{決|き}まった」「もう{書|か}けた」），最後再提到只是說有問題可以來問。忘詞是用來說明不要全部背下來的理由，老師並沒有說忘詞時該怎麼辦。"
+    }
+  },
+  {
+    "id": "n3-ls-019",
+    "format": "summary",
+    "title": {
+      "en": "A message about a camera",
+      "zhHant": "關於相機的留言"
+    },
+    "setup": "{男|おとこ}の{人|ひと}が{友達|ともだち}の{電話|でんわ}にメッセージを{残|のこ}しています。",
+    "question": "{男|おとこ}の{人|ひと}は{何|なん}のために{電話|でんわ}をしましたか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "もしもし、ゆうこ？けんたです。{先週|せんしゅう}{借|か}りたカメラのことなんだけど。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{旅行|りょこう}では、すごく{役|やく}に{立|た}ったよ。きれいな{写真|しゃしん}がたくさん{撮|と}れて、{本当|ほんとう}に{助|たす}かった。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ただ、{実|じつ}は{帰|かえ}りの{電車|でんしゃ}で、かばんから{出|だ}そうとしたときに、{落|お}としちゃったんだ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{写真|しゃしん}は{今|いま}も{撮|と}れるんだけど、{横|よこ}のところに{大|おお}きな{傷|きず}がついちゃって。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{大事|だいじ}にしてたカメラなのに、{本当|ほんとう}にごめん。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{店|みせ}で{見|み}てもらったら、きれいに{直|なお}せるって{言|い}われたから、お{金|かね}はもちろんぼくが{払|はら}うよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ただ、{直|なお}すのに{二週間|にしゅうかん}ぐらいかかるらしくて、{返|かえ}すのが{遅|おそ}くなっちゃうんだ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{来週|らいしゅう}カメラを{使|つか}う{予定|よてい}があるって{言|い}ってたよね。{困|こま}るようなら、ほかの{方法|ほうほう}を{考|かんが}えるから、{電話|でんわ}もらえるかな。"
+      }
+    ],
+    "options": [
+      "{旅行|りょこう}で{撮|と}った{写真|しゃしん}を{送|おく}るため",
+      "カメラを{直|なお}してくれる{店|みせ}を{教|おし}えるため",
+      "カメラをもう{一度|いちど}{貸|か}してほしいと{頼|たの}むため",
+      "カメラに{傷|きず}をつけたことを{謝|あやま}るため"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "A man is leaving a message on a friend's phone.\nMan: Hello, Yuko? It's Kenta. It's about the camera I borrowed last week.\nMan: It was really useful on the trip. I got lots of nice photos, so it was a big help.\nMan: But actually, on the train home, I dropped it when I was trying to take it out of my bag.\nMan: It still takes photos, but it got a big scratch on the side.\nMan: I know you took good care of that camera. I'm really sorry.\nMan: I had a shop look at it, and they said they can fix it so it looks like new, so of course I'll pay for it.\nMan: But it seems the repair will take about two weeks, so I'll be late giving it back.\nMan: You said you were planning to use the camera next week, right? If that's a problem, I'll think of something else, so could you give me a call?\nWhy did the man call?\n1. To send the photos he took on the trip\n2. To tell her about a shop that repairs cameras\n3. To ask her to lend him the camera again\n4. To apologize for scratching the camera",
+      "zhHant": "男人在朋友的電話裡留言。\n男：喂，優子嗎？我是健太。是關於上禮拜跟妳借的相機。\n男：旅行的時候真的很好用，拍了很多漂亮的照片，幫了我大忙。\n男：不過，其實我在回程的電車上，想從包包拿出來的時候，不小心摔到了。\n男：現在還是可以拍照，但是側面刮出了一道很大的傷痕。\n男：那是妳很珍惜的相機，真的很對不起。\n男：我拿去店裡請人看過，他們說可以修得很漂亮，錢當然是我出。\n男：只是修理好像要兩個禮拜左右，會比較晚還妳。\n男：妳說過下禮拜要用相機吧？如果會造成困擾，我會再想別的辦法，可以打個電話給我嗎？\n男人為什麼打電話？\n1. 為了寄旅行時拍的照片\n2. 為了告訴她修相機的店\n3. 為了請她再借一次相機\n4. 為了道歉把相機弄出傷痕"
+    },
+    "explain": {
+      "en": "The thanks for the trip only opens the message. Most of it is about dropping the camera and scratching it: he apologizes ({本当|ほんとう}にごめん), offers to pay for the repair and asks whether a late return is all right. The shop is mentioned only to say the camera can be fixed, and he is not asking to borrow it again; it will come back late because of the repair.",
+      "zhHant": "旅行的道謝只是開場白。留言大部分在說相機摔到、刮傷的事：他道歉（「{本当|ほんとう}にごめん」），表示會付修理費，並問晚點還可不可以。提到店家只是為了說明可以修好；他也不是想再借一次相機，而是因為要修理才會晚還。"
+    }
+  },
+  {
+    "id": "n3-ls-020",
+    "format": "summary",
+    "title": {
+      "en": "A bicycle shop's class",
+      "zhHant": "腳踏車店的教室"
+    },
+    "setup": "テレビで{自転車屋|じてんしゃや}の{店長|てんちょう}が{話|はな}しています。",
+    "question": "{店長|てんちょう}は{何|なに}について{話|はな}していますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "うちの{店|みせ}では、{毎月|まいつき}{最初|さいしょ}の{日曜日|にちようび}に、お{客|きゃく}さんに{自転車|じてんしゃ}の{簡単|かんたん}な{直|なお}し{方|かた}を{教|おし}えています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{自分|じぶん}で{直|なお}せるようになったら、{修理|しゅうり}を{頼|たの}むお{客|きゃく}さんが{減|へ}って、{店|みせ}が{損|そん}をするんじゃないか、とよく{言|い}われます。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{確|たし}かに、{修理|しゅうり}のお{客|きゃく}さんは{少|すこ}し{減|へ}りました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "でも、{自転車|じてんしゃ}は、{走|はし}っている{途中|とちゅう}で{急|きゅう}に{動|うご}かなくなることがあるんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{近|ちか}くに{店|みせ}がない{場所|ばしょ}だと、{自分|じぶん}で{直|なお}せなければ、{押|お}して{帰|かえ}るしかありません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{簡単|かんたん}な{修理|しゅうり}さえできれば、{安心|あんしん}して{遠|とお}くまで{出|で}かけられますよね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "そうして{自転車|じてんしゃ}がもっと{好|す}きになったお{客|きゃく}さんは、{新|あたら}しい{自転車|じてんしゃ}を{買|か}うとき、またうちに{来|き}てくれるんですよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから、この{教室|きょうしつ}は、お{客|きゃく}さんのためでもあり、{店|みせ}のためでもあるんです。"
+      }
+    ],
+    "options": [
+      "{客|きゃく}に{自転車|じてんしゃ}の{直|なお}し{方|かた}を{教|おし}えている{理由|りゆう}",
+      "{自転車|じてんしゃ}の{修理|しゅうり}にお{金|かね}がかかる{理由|りゆう}",
+      "{店|みせ}の{客|きゃく}が{減|へ}ってしまった{理由|りゆう}",
+      "{自転車|じてんしゃ}で{遠|とお}くへ{出|で}かけるときの{注意|ちゅうい}"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "On TV, the manager of a bicycle shop is talking.\nManager: At our shop, on the first Sunday of every month, we teach customers simple ways to fix their bicycles.\nManager: People often tell me that once customers can fix things themselves, fewer of them will ask us for repairs and the shop will lose out.\nManager: It's true that we have a few fewer repair customers.\nManager: But a bicycle can suddenly stop working while you're out riding.\nManager: If there's no shop nearby and you can't fix it yourself, all you can do is push it home.\nManager: As long as you can do simple repairs, you can ride a long way without worrying, right?\nManager: Customers who come to like cycling even more that way come back to us when they buy a new bicycle.\nManager: So this class is for our customers, and it's also for the shop.\nWhat is the manager talking about?\n1. Why he teaches customers how to fix bicycles\n2. Why bicycle repairs cost money\n3. Why the shop has lost customers\n4. What to be careful about when cycling a long way",
+      "zhHant": "電視上，一家腳踏車店的店長正在說話。\n店長：我們店每個月的第一個星期天，會教客人簡單的腳踏車修理方法。\n店長：常有人說，客人會自己修以後，來找我們修理的人就會變少，店裡不是會吃虧嗎？\n店長：的確，來修理的客人是少了一點。\n店長：不過，腳踏車有時候騎到一半會突然不能動。\n店長：如果附近沒有店，自己又不會修，就只能牽著走回家了。\n店長：只要會簡單的修理，就能放心地騎到遠一點的地方，對吧？\n店長：這樣變得更喜歡腳踏車的客人，要買新車的時候，還是會來我們店裡。\n店長：所以，這個教室是為了客人，也是為了店裡。\n店長在談論什麼？\n1. 教客人修理腳踏車的理由\n2. 修理腳踏車要花錢的理由\n3. 店裡客人變少的理由\n4. 騎腳踏車去遠處時要注意的事"
+    },
+    "explain": {
+      "en": "The manager explains why he teaches repairs even though people say it is bad for business: riders can deal with a breakdown far from any shop and ride without worrying, and happy customers come back to buy new bicycles. He admits that repair customers have dropped a little ({少|すこ}し{減|へ}りました), but that is not his topic, and riding far is one of his reasons, not advice about what to be careful of.",
+      "zhHant": "店長在說明：雖然有人說會影響生意，但他還是教客人修車的理由——在附近沒有店的地方也能自己處理故障，可以放心騎遠；喜歡上腳踏車的客人買新車時會再回來。他承認來修理的客人「{少|すこ}し{減|へ}りました」，但那不是重點；騎到遠處是他的理由之一，不是在說要注意什麼。"
+    }
+  },
+  {
+    "id": "n3-ls-021",
+    "format": "summary",
+    "title": {
+      "en": "A film of a novel",
+      "zhHant": "小說改編的電影"
+    },
+    "setup": "{大学|だいがく}で{女|おんな}の{学生|がくせい}と{男|おとこ}の{学生|がくせい}が{映画|えいが}について{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}は{映画|えいが}についてどう{思|おも}っていますか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "ねえ、{先週|せんしゅう}{始|はじ}まったあの{映画|えいが}、もう{見|み}た？ほら、{小説|しょうせつ}が{人気|にんき}だったやつ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "うん、{昨日|きのう}{見|み}てきたよ。でも、{話|はなし}がずいぶん{変|か}わってたんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "えっ、そうなの？"
+      },
+      {
+        "speaker": "M",
+        "ja": "{小説|しょうせつ}で{大事|だいじ}だった{家族|かぞく}の{話|はなし}がほとんど{出|で}てこないし、{最後|さいご}も{全然|ぜんぜん}{違|ちが}うんだよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうなんだ。{小説|しょうせつ}が{好|す}きな{人|ひと}は、がっかりするかもね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ぼくも{最初|さいしょ}はがっかりしたよ。でも、{見|み}ているうちに、これはこれでいいなと{思|おも}えてきたんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "どうして？"
+      },
+      {
+        "speaker": "M",
+        "ja": "{二時間|にじかん}で{小説|しょうせつ}と{同|おな}じ{話|はなし}をやろうとしたら、きっと{急|いそ}ぎすぎてわかりにくくなるでしょ。{話|はなし}を{短|みじか}くしたぶん、{一人一人|ひとりひとり}の{気持|きも}ちがよく{伝|つた}わってきたんだよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "へえ。{俳優|はいゆう}はどうだった？"
+      },
+      {
+        "speaker": "M",
+        "ja": "{先生|せんせい}の{役|やく}の{人|ひと}がちょっと{若|わか}すぎる{気|き}がしたけど、それは{小|ちい}さなことだよ。{小説|しょうせつ}を{読|よ}んだ{人|ひと}にも、ぜひ{見|み}てほしいな。"
+      }
+    ],
+    "options": [
+      "{小説|しょうせつ}と{違|ちが}うところが{多|おお}くて、がっかりした。",
+      "{小説|しょうせつ}とは{違|ちが}うが、{映画|えいが}としてはよかった。",
+      "{小説|しょうせつ}と{同|おな}じ{話|はなし}なので、わかりやすかった。",
+      "{話|はなし}はいいが、{俳優|はいゆう}が{役|やく}に{合|あ}っていなかった。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a university, a female student and a male student are talking about a film.\nWoman: Hey, have you seen that film that started last week? You know, the one from that popular novel.\nMan: Yeah, I went and saw it yesterday. But the story had changed quite a lot.\nWoman: Really?\nMan: The family story that was so important in the novel hardly appears, and the ending is completely different, too.\nWoman: I see. People who love the novel might be disappointed.\nMan: I was disappointed at first, too. But as I watched, I started to feel it was good in its own way.\nWoman: Why?\nMan: If they tried to tell the same story as the novel in two hours, it would surely feel rushed and be hard to follow, right? Because they made the story shorter, each character's feelings came across really well.\nWoman: Huh. How were the actors?\nMan: The man playing the teacher seemed a bit too young, but that's a small thing. I'd really like people who've read the novel to see it, too.\nWhat does the male student think about the film?\n1. There were many differences from the novel, so he was disappointed.\n2. It is different from the novel, but it was good as a film.\n3. It was the same story as the novel, so it was easy to follow.\n4. The story was good, but the actors didn't suit their roles.",
+      "zhHant": "大學裡，女學生和男學生正在聊一部電影。\n女：欸，上禮拜上映的那部電影，你看了嗎？就是小說很紅的那部。\n男：嗯，我昨天去看了。不過，故事改了很多。\n女：咦，是喔？\n男：小說裡很重要的家人的故事幾乎都沒出現，結局也完全不一樣。\n女：這樣啊。喜歡小說的人可能會很失望吧。\n男：我一開始也很失望。不過，看著看著，就覺得這樣也不錯。\n女：為什麼？\n男：如果想在兩個小時裡演出跟小說一樣的故事，一定會太趕，變得很難懂吧。故事縮短了，反而讓每個人的心情都傳達得很清楚。\n女：是喔。那演員呢？\n男：演老師的那個人好像有點太年輕了，不過那是小事啦。我很希望讀過小說的人也去看看。\n男學生覺得這部電影怎麼樣？\n1. 跟小說不一樣的地方很多，所以很失望。\n2. 雖然跟小說不一樣，但以電影來說很好看。\n3. 跟小說是一樣的故事，所以很好懂。\n4. 故事不錯，但演員不適合角色。"
+    },
+    "explain": {
+      "en": "He was disappointed only at first ({最初|さいしょ}は). As he watched, he came to think これはこれでいい (it's good in its own way): the shorter story let each character's feelings come across, and he wants readers of the novel to see it. He calls the young actor a small thing ({小|ちい}さなこと), and the story is not the same as the novel, so options 1, 3 and 4 miss his overall opinion.",
+      "zhHant": "他只有「{最初|さいしょ}は」（一開始）很失望。看著看著就覺得「これはこれでいい」（這樣也不錯）：故事縮短了，反而讓每個人物的心情傳達得更清楚，他也希望讀過小說的人去看。演員太年輕，他說是「{小|ちい}さなこと」（小事）；而且故事和小說並不一樣。所以選項1、3、4都不是他整體的看法。"
+    }
+  }
+]

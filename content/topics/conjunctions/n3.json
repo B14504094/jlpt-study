@@ -1,0 +1,355 @@
+{
+  "topic": "conjunctions",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "adding-written",
+      "title": { "en": "Adding a point: そのうえ, しかも, さらに, また", "zhHant": "補充：「そのうえ」「しかも」「さらに」「また」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4, それに piled one more point on top of another in conversation. In careful speech and in writing you also meet そのうえ and しかも. そのうえ (\"on top of that\") adds more of the same, often when things keep piling up: {給料|きゅうりょう}が{安|やす}い。そのうえ、{休|やす}みも{少|すく}ない \"The pay is low. On top of that, there are hardly any days off\". しかも (\"what's more\") adds a point that makes the first one stronger or more striking, and it can also join two qualities inside one sentence: {安|やす}くて、しかもおいしい \"cheap, and tasty too\".",
+            "zhHant": "N4 學過的「それに」在會話中用來再補充一點。在比較正式的談話和文章裡，還會看到「そのうえ」和「しかも」。「そのうえ」（再加上）補充同一方向的事，常用在情況越來越嚴重的時候：「{給料|きゅうりょう}が{安|やす}い。そのうえ、{休|やす}みも{少|すく}ない」（薪水低，再加上休假也少）。「しかも」（而且）補充一個讓前面的內容更強烈、更引人注意的點，也可以在一個句子裡連接兩個特點：「{安|やす}くて、しかもおいしい」（便宜，而且好吃）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "さらに (\"furthermore, even more\") adds the next point in a series and sounds formal; explanations and the news use it a lot. また (\"also, in addition\") adds another fact of the same kind, often a different side of the same topic. Inside one sentence, the N3 grammar points 〜に{加|くわ}えて and 〜だけでなく do a similar job.",
+            "zhHant": "「さらに」（此外、更加）按順序再補充下一點，語氣正式，說明文和新聞很常用。「また」（另外、而且）補充同一類的另一個事實，常常是同一個話題的另一面。在一個句子之內，N3 文法的「〜に{加|くわ}えて」和「〜だけでなく」也有類似的功能。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Feel", "zhHant": "語感" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["それに", { "en": "spoken; one more reason (N4)", "zhHant": "口語；再多一個理由（N4）" }, "この{部屋|へや}は{広|ひろ}いし、それに{安|やす}い。", { "en": "This room is big, and cheap besides.", "zhHant": "這個房間很大，而且又便宜。" }],
+            ["そのうえ", { "en": "more of the same, piling up", "zhHant": "同方向的事一再累積" }, "{道|みち}に{迷|まよ}った。そのうえ、{雨|あめ}まで{降|ふ}ってきた。", { "en": "I got lost. On top of that, it even started to rain.", "zhHant": "我迷路了，再加上竟然還下起雨來。" }],
+            ["しかも", { "en": "a point that makes it stronger", "zhHant": "讓前面的內容更強烈" }, "{彼女|かのじょ}は{英語|えいご}が{話|はな}せる。しかも、{中国語|ちゅうごくご}もできる。", { "en": "She speaks English. What's more, she can speak Chinese too.", "zhHant": "她會說英語，而且還會中文。" }],
+            ["さらに", { "en": "formal; the next point, even more", "zhHant": "正式；下一點、更進一步" }, "{駅|えき}が{新|あたら}しくなり、さらに{大|おお}きいスーパーもできる{予定|よてい}だ。", { "en": "The station has been rebuilt, and a big supermarket is also planned.", "zhHant": "車站翻新了，此外還預定要開一家大超市。" }],
+            ["また", { "en": "formal; another fact of the same kind", "zhHant": "正式；同類的另一個事實" }, "この{町|まち}は{海|うみ}が{美|うつく}しい。また、{魚|さかな}もおいしい。", { "en": "This town has a beautiful sea. Also, the fish is delicious.", "zhHant": "這個城鎮的海很美，另外魚也很好吃。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-conjunctions-01",
+          "ja": "このアパートは{駅|えき}から{遠|とお}いです。（　）、{家賃|やちん}も{高|たか}いです。",
+          "options": ["そのうえ", "ところが", "つまり", "そこで"],
+          "answer": 0,
+          "translation": { "en": "This flat is far from the station. On top of that, the rent is high.", "zhHant": "這間公寓離車站很遠，再加上房租也很貴。" },
+          "explain": {
+            "en": "Both points are bad, so the second is added on top of the first: そのうえ. ところが introduces something unexpected, つまり restates the same thing in other words, and そこで introduces an action taken because of the situation.",
+            "zhHant": "兩點都是缺點，第二點疊加在第一點上，所以用「そのうえ」。「ところが」引出出乎意料的事，「つまり」是換句話說，「そこで」引出因應情況而採取的行動。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-02",
+          "ask": { "en": "Which sentence uses しかも naturally?", "zhHant": "哪一句的「しかも」用得自然？" },
+          "options": [
+            "この{店|みせ}は{夜|よる}{遅|おそ}くまで{開|あ}いている。しかも、{日曜日|にちようび}も{休|やす}まない。",
+            "{熱|ねつ}がある。しかも、{今日|きょう}は{学校|がっこう}を{休|やす}みます。",
+            "{駅|えき}に{着|つ}いた。しかも、{電車|でんしゃ}に{乗|の}った。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "しかも adds a point that makes the first one stronger: open late, and not even closed on Sundays. Staying home because of a fever is a decision that follows from a reason, which needs だから, and getting on the train is just the next step, which needs それから.",
+            "zhHant": "「しかも」補充一點讓前面的內容更強烈：營業到很晚，而且星期天也不休息。因為發燒而請假是根據理由做的決定，要用「だから」；上電車只是下一個步驟，要用「それから」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unexpected-contrast",
+      "title": { "en": "Contrast in texts: ところが, それなのに, それでも, {一方|いっぽう}", "zhHant": "文章中的轉折：「ところが」「それなのに」「それでも」「{一方|いっぽう}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "でも and しかし (N5) are the all-purpose words for \"but\". N3 texts use more precise ones. ところが introduces a fact that goes against what was expected, so it is common in stories and reports: {天気予報|てんきよほう}では{晴|は}れだった。ところが、{午後|ごご}から{大雨|おおあめ}になった \"The forecast said sunny. But from the afternoon it poured\". The sentence after ところが describes what happened, never the speaker's own plan or a request. それなのに starts a sentence the way 〜のに (N4) ends a clause: the speaker finds the result unfair or disappointing.",
+            "zhHant": "「でも」和「しかし」（N5）是萬用的『但是』。N3 的文章會用更精確的詞。「ところが」引出和預期相反的事實，所以常見於故事和報導：「{天気予報|てんきよほう}では{晴|は}れだった。ところが、{午後|ごご}から{大雨|おおあめ}になった」（天氣預報說是晴天，沒想到下午下起大雨）。「ところが」後面描述的是發生的事，不會是說話者自己的打算或請求。「それなのに」放在句首，作用和 N4 的「〜のに」一樣：說話者覺得結果不合理或令人失望。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "それでも means \"even so\": the first fact should change things, but someone keeps going, or the result stays the same. Unlike ところが, it can be followed by the speaker's own will: {雨|あめ}が{強|つよ}い。それでも{行|い}きます \"The rain is heavy. Even so, I'm going\". {一方|いっぽう} (\"on the other hand, meanwhile\") calmly sets two sides or two situations side by side, with no surprise; inside one sentence, the N3 grammar point 〜{一方|いっぽう}で does the same.",
+            "zhHant": "「それでも」是『即使如此』：前面的事實照理說會改變情況，但有人仍然堅持，或結果依舊不變。和「ところが」不同，它後面可以接說話者自己的意志：「{雨|あめ}が{強|つよ}い。それでも{行|い}きます」（雨很大，即使如此我還是要去）。「{一方|いっぽう}」（另一方面、同時）平靜地把兩個方面或兩種情況並列，沒有意外的感覺；在一個句子之內，N3 文法的「〜{一方|いっぽう}で」也有同樣的作用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Feel", "zhHant": "語感" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ところが", { "en": "an unexpected fact", "zhHant": "出乎意料的事實" }, "{急|いそ}いで{駅|えき}に{行|い}った。ところが、{電車|でんしゃ}はもう{出|で}た{後|あと}だった。", { "en": "I hurried to the station. But the train had already left.", "zhHant": "我急忙趕到車站，沒想到電車已經開走了。" }],
+            ["それなのに", { "en": "disappointment, complaint", "zhHant": "失望、抱怨" }, "{毎日|まいにち}{練習|れんしゅう}した。それなのに、{試合|しあい}に{負|ま}けた。", { "en": "I practised every day. And yet I lost the match.", "zhHant": "我每天都練習，結果比賽還是輸了。" }],
+            ["それでも", { "en": "even so; someone keeps going", "zhHant": "即使如此；仍然堅持" }, "{何度|なんど}も{失敗|しっぱい}した。それでも、{彼|かれ}はあきらめなかった。", { "en": "He failed again and again. Even so, he didn't give up.", "zhHant": "他失敗了好幾次，即使如此也沒有放棄。" }],
+            ["{一方|いっぽう}", { "en": "a calm comparison of two sides", "zhHant": "平靜地比較兩個方面" }, "{都会|とかい}は{便利|べんり}だ。{一方|いっぽう}、{家賃|やちん}が{高|たか}い。", { "en": "Cities are convenient. On the other hand, rent is high.", "zhHant": "都市很方便，另一方面房租很貴。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-conjunctions-03",
+          "ja": "{雨|あめ}がかなり{強|つよ}くなってきた。（　）、{予定|よてい}どおり{出発|しゅっぱつ}しよう。",
+          "options": ["それでも", "ところが", "それなのに", "すると"],
+          "answer": 0,
+          "translation": { "en": "The rain has got quite heavy. Even so, let's set off as planned.", "zhHant": "雨變得相當大了。即使如此，我們還是照預定出發吧。" },
+          "explain": {
+            "en": "The second sentence is the speaker's own decision (〜しよう), and of these words only それでも can introduce one. ところが and それなのに must be followed by something that actually happened, and すると reports what happened next.",
+            "zhHant": "第二句是說話者自己的決定（「〜しよう」），這幾個詞裡只有「それでも」能引出意志。「ところが」和「それなのに」後面一定是實際發生的事，「すると」是描述接下來發生了什麼。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-04",
+          "ja": "{兄|あに}は{外|そと}で{体|からだ}を{動|うご}かすのが{好|す}きだ。（　）、{弟|おとうと}は{家|いえ}で{本|ほん}を{読|よ}むのが{好|す}きだ。",
+          "options": ["{一方|いっぽう}", "そのうえ", "それなのに", "そこで"],
+          "answer": 0,
+          "translation": { "en": "My older brother likes being active outdoors. My younger brother, on the other hand, likes reading at home.", "zhHant": "哥哥喜歡在外面活動身體；另一方面，弟弟喜歡在家看書。" },
+          "explain": {
+            "en": "Two people are compared calmly, with no surprise and no complaint, so {一方|いっぽう}. そのうえ would add more of the same, それなのに would complain that the brother should have been different, and そこで introduces an action taken in response.",
+            "zhHant": "這裡只是平靜地比較兩個人，沒有意外也沒有抱怨，所以用「{一方|いっぽう}」。「そのうえ」是補充同方向的事，「それなのに」會變成在抱怨弟弟不該這樣，「そこで」則引出因應情況的行動。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-05",
+          "ask": { "en": "What does それなのに add to these sentences?", "zhHant": "「それなのに」為這兩句加上了什麼語氣？" },
+          "ja": "{毎日|まいにち}{三時間|さんじかん}{勉強|べんきょう}した。それなのに、{試験|しけん}に{落|お}ちた。",
+          "options": [
+            { "en": "Disappointment: the result feels unfair", "zhHant": "失望：覺得結果不合理" },
+            { "en": "A calm comparison of two facts", "zhHant": "平靜地比較兩個事實" },
+            { "en": "A decision the speaker made because of the first fact", "zhHant": "說話者根據前面的事實所做的決定" }
+          ],
+          "answer": 0,
+          "translation": { "en": "I studied three hours every day. And yet I failed the exam.", "zhHant": "我每天念三個小時的書，結果考試還是沒過。" },
+          "explain": {
+            "en": "それなのに works like 〜のに: after all that studying, failing seems unfair, and the speaker is disappointed. A calm comparison would use {一方|いっぽう}, and a decision based on the first fact would come after そこで or だから.",
+            "zhHant": "「それなのに」和「〜のに」一樣：念了那麼多書還考不過，讓人覺得不合理、很失望。平靜的比較要用「{一方|いっぽう}」，根據前面的事實做決定則用「そこで」或「だから」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cause-result-written",
+      "title": { "en": "Reasons and results in writing: そのため, したがって, そこで, なぜなら", "zhHant": "書面的原因與結果：「そのため」「したがって」「そこで」「なぜなら」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "だから and それで (N5, N4) are the everyday words for \"so\". Written Japanese prefers そのため (\"because of that\"), which reports a result much like それで, only more formally: {大雪|おおゆき}が{降|ふ}った。そのため、{電車|でんしゃ}が{遅|おく}れた. したがって (\"therefore\") draws a logical conclusion and is the stiffest of all; it belongs to reports, rules and explanations. The N3 grammar point 〜ため（に） is the same idea inside one sentence.",
+            "zhHant": "「だから」和「それで」（N5、N4）是日常的『所以』。書面語比較常用「そのため」（因此），它和「それで」一樣是陳述結果，只是更正式：「{大雪|おおゆき}が{降|ふ}った。そのため、{電車|でんしゃ}が{遅|おく}れた」（下了大雪，因此電車誤點）。「したがって」（因此、所以）表示依邏輯推出的結論，是最生硬的說法，用在報告、規則和說明文中。N3 文法的「〜ため（に）」是在一個句子之內表達同樣的意思。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "そこで (\"so, and so\") is different: it says that someone responded to the situation by doing something, so the sentence after it is an action or a decision: {駅|えき}まで{遠|とお}くて{不便|ふべん}だった。そこで、{自転車|じてんしゃ}を{買|か}った. なぜなら turns the order around: the result comes first, then なぜなら and the reason, closed with 〜からだ: この{計画|けいかく}には{反対|はんたい}だ。なぜなら、お{金|かね}がかかりすぎるからだ. In conversation, だって plays this role, often with 〜もん at the end.",
+            "zhHant": "「そこで」（於是）不一樣：它表示有人針對當時的情況採取了行動，所以後面接的是行動或決定：「{駅|えき}まで{遠|とお}くて{不便|ふべん}だった。そこで、{自転車|じてんしゃ}を{買|か}った」（到車站很遠很不方便，於是我買了腳踏車）。「なぜなら」則把順序倒過來：先說結果，再用「なぜなら」帶出理由，句尾用「〜からだ」：「この{計画|けいかく}には{反対|はんたい}だ。なぜなら、お{金|かね}がかかりすぎるからだ」（我反對這個計畫，因為太花錢了）。會話中則用「だって」，句尾常加「〜もん」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "What follows", "zhHant": "後面接什麼" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["そのため", { "en": "a result (a fact); formal", "zhHant": "結果（事實）；正式" }, "{事故|じこ}があった。そのため、{道|みち}が{込|こ}んでいる。", { "en": "There was an accident. Because of that, the road is congested.", "zhHant": "發生了事故，因此路上很塞。" }],
+            ["したがって", { "en": "a logical conclusion; very formal", "zhHant": "邏輯上的結論；非常正式" }, "この{薬|くすり}を{飲|の}むと{眠|ねむ}くなる。したがって、{飲|の}んだ{後|あと}は{運転|うんてん}してはいけない。", { "en": "This medicine makes you sleepy. Therefore, you must not drive after taking it.", "zhHant": "吃了這種藥會想睡，因此服藥後不可以開車。" }],
+            ["そこで", { "en": "an action taken in response", "zhHant": "因應情況而採取的行動" }, "{会議|かいぎ}の{時間|じかん}が{足|た}りなかった。そこで、{来週|らいしゅう}もう{一度|いちど}{集|あつ}まることにした。", { "en": "We ran out of time in the meeting. So we decided to meet again next week.", "zhHant": "會議時間不夠，於是決定下週再開一次。" }],
+            ["なぜなら〜からだ", { "en": "the reason, after the result; formal", "zhHant": "先說結果再說理由；正式" }, "{私|わたし}は{毎朝|まいあさ}{歩|ある}いて{通勤|つうきん}している。なぜなら、{健康|けんこう}にいいからだ。", { "en": "I walk to work every morning. That's because it's good for my health.", "zhHant": "我每天早上走路上班，因為對健康有益。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-conjunctions-06",
+          "ja": "{駅|えき}まで{歩|ある}くと{三十分|さんじゅっぷん}もかかる。（　）、{自転車|じてんしゃ}を{買|か}うことにした。",
+          "options": ["そこで", "ところが", "なぜなら", "{一方|いっぽう}"],
+          "answer": 0,
+          "translation": { "en": "Walking to the station takes a whole thirty minutes. So I decided to buy a bicycle.", "zhHant": "走到車站要花三十分鐘，於是我決定買腳踏車。" },
+          "explain": {
+            "en": "The speaker responds to the problem with a decision, which is exactly what そこで introduces. ところが would need an unexpected fact, なぜなら would need a reason ending in からだ, and {一方|いっぽう} compares two sides.",
+            "zhHant": "說話者針對問題做出決定，這正是「そこで」的用法。「ところが」後面要接出乎意料的事實，「なぜなら」後面要接以「からだ」結尾的理由，「{一方|いっぽう}」則是比較兩個方面。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-07",
+          "ja": "{私|わたし}はこの{案|あん}に{賛成|さんせい}できない。（　）、{一番|いちばん}{大切|たいせつ}な{問題|もんだい}が{解決|かいけつ}しないからだ。",
+          "options": ["なぜなら", "したがって", "そのうえ", "ところが"],
+          "answer": 0,
+          "translation": { "en": "I can't agree with this plan. That's because it doesn't solve the most important problem.", "zhHant": "我無法贊成這個方案，因為最重要的問題沒有解決。" },
+          "explain": {
+            "en": "The second sentence ends in 〜からだ and gives the reason for the first, so it starts with なぜなら. したがって would make it a conclusion drawn from the first sentence, the opposite direction; そのうえ adds another point, and ところが introduces an unexpected fact.",
+            "zhHant": "第二句以「〜からだ」結尾，說明第一句的理由，所以開頭用「なぜなら」。「したがって」會變成從第一句推出的結論，方向正好相反；「そのうえ」是再補充一點，「ところが」是引出意外的事實。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restating-notes",
+      "title": { "en": "In other words, and one more note: つまり, すなわち, {要|よう}するに, ただし, なお", "zhHant": "換句話說與補充說明：「つまり」「すなわち」「{要|よう}するに」「ただし」「なお」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "つまり (\"in other words, that is\") restates what was just said more simply or more directly, or gives the conclusion; it is used in both speech and writing. すなわち means the same but is formal and written, and it usually gives an exact equivalent: {日本|にほん}の{首都|しゅと}、すなわち{東京|とうきょう} \"the capital of Japan, namely Tokyo\". {要|よう}するに (\"in short\") sums up a long explanation in a few words, and can sound blunt, as if the speaker were cutting the explanation short.",
+            "zhHant": "「つまり」（也就是說）把剛才的話說得更簡單、更直接，或帶出結論，口語和書面都能用。「すなわち」意思相同，但正式、偏書面，通常用來表示完全等同的內容：「{日本|にほん}の{首都|しゅと}、すなわち{東京|とうきょう}」（日本的首都，也就是東京）。「{要|よう}するに」（總之、簡單地說）用幾句話總結一長段說明，有時聽起來很直接，好像說話者不想再聽下去了。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ただし and なお add a note after a rule or an announcement. ただし gives an exception or a condition that limits what was just said: {入場|にゅうじょう}は{無料|むりょう}です。ただし、{飲|の}み{物|もの}は{持|も}ち{込|こ}めません \"Admission is free. However, you may not bring in drinks\". なお adds separate extra information, \"please also note\". Both are typical of notices, emails and instructions.",
+            "zhHant": "「ただし」和「なお」都用在規則或公告後面補充說明。「ただし」提出例外或條件，限制前面所說的內容：「{入場|にゅうじょう}は{無料|むりょう}です。ただし、{飲|の}み{物|もの}は{持|も}ち{込|こ}めません」（免費入場，但不能攜帶飲料進場）。「なお」補充另外的資訊，意思是『另外請注意』。兩者常見於公告、電子郵件和說明。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Job", "zhHant": "功能" },
+            { "en": "Style", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["つまり", { "en": "restates; gives the conclusion", "zhHant": "換句話說；帶出結論" }, { "en": "speech and writing", "zhHant": "口語、書面都可" }],
+            ["すなわち", { "en": "gives an exact equivalent", "zhHant": "表示完全等同" }, { "en": "formal, written", "zhHant": "正式、書面" }],
+            ["{要|よう}するに", { "en": "sums up briefly", "zhHant": "簡短總結" }, { "en": "can sound blunt", "zhHant": "有時聽起來很直接" }],
+            ["ただし", { "en": "adds an exception or a condition", "zhHant": "補充例外或條件" }, { "en": "notices, rules", "zhHant": "公告、規則" }],
+            ["なお", { "en": "adds separate extra information", "zhHant": "補充另外的資訊" }, { "en": "notices, emails", "zhHant": "公告、電子郵件" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{来週|らいしゅう}の{会議|かいぎ}は{中止|ちゅうし}になりました。つまり、{資料|しりょう}を{準備|じゅんび}しなくてもいいということです。", "en": "Next week's meeting has been cancelled. In other words, you don't need to prepare the documents.", "zhHant": "下週的會議取消了。也就是說，不用準備資料了。" },
+            { "ja": "{要|よう}するに、もっと{練習|れんしゅう}しなさいということですね。", "en": "In short, you're telling me to practise more.", "zhHant": "總之，你的意思是要我多練習吧。" },
+            { "ja": "{図書館|としょかん}の{本|ほん}は{二週間|にしゅうかん}{借|か}りられます。ただし、{辞書|じしょ}は{借|か}りられません。", "en": "Library books can be borrowed for two weeks. Dictionaries, however, cannot be borrowed.", "zhHant": "圖書館的書可以借兩個星期，但字典不能外借。" },
+            { "ja": "{説明会|せつめいかい}は{十時|じゅうじ}からです。なお、{駐車場|ちゅうしゃじょう}はありませんので、{電車|でんしゃ}でお{越|こ}しください。", "en": "The information session starts at ten. Please also note that there is no car park, so please come by train.", "zhHant": "說明會十點開始。另外，現場沒有停車場，請搭電車前來。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-conjunctions-08",
+          "ja": "このプールは{誰|だれ}でも{使|つか}えます。（　）、{十歳|じゅっさい}{以下|いか}の{子供|こども}は{大人|おとな}と{一緒|いっしょ}に{入|はい}ってください。",
+          "options": ["ただし", "そのうえ", "つまり", "したがって"],
+          "answer": 0,
+          "translation": { "en": "Anyone can use this pool. However, children aged ten and under must come in with an adult.", "zhHant": "這座游泳池誰都可以使用，但十歲以下的兒童請由大人陪同進入。" },
+          "explain": {
+            "en": "The second sentence limits the rule \"anyone can use it\" with a condition, so ただし. そのうえ would add more of the same, つまり would claim both sentences say the same thing, and したがって would make the condition follow logically from \"anyone can use it\".",
+            "zhHant": "第二句用條件限制了『誰都可以使用』這條規則，所以用「ただし」。「そのうえ」是補充同方向的事，「つまり」表示兩句話意思相同，「したがって」則表示這個條件是從『誰都可以使用』推論出來的。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-09",
+          "ja": "{父|ちち}の{妹|いもうと}、（　）{私|わたし}のおばが、{来月|らいげつ}{結婚|けっこん}します。",
+          "options": ["つまり", "ただし", "ところが", "そこで"],
+          "answer": 0,
+          "translation": { "en": "My father's younger sister, that is, my aunt, is getting married next month.", "zhHant": "我爸爸的妹妹，也就是我的姑姑，下個月要結婚。" },
+          "explain": {
+            "en": "\"My father's younger sister\" and \"my aunt\" are the same person said two ways, which is what つまり does. ただし adds an exception, ところが an unexpected fact, and そこで an action taken in response.",
+            "zhHant": "『爸爸的妹妹』和『我的姑姑』是同一個人的兩種說法，這正是「つまり」的功能。「ただし」補充例外，「ところが」引出意外的事實，「そこで」引出因應的行動。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spoken-written",
+      "title": { "en": "Spoken or written? Matching the style", "zhHant": "口語還是書面？配合文體選詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Most meanings have a spoken word and a written one, and mixing them up sounds odd: したがって in a chat with a friend sounds like a lecture, and だって in a report sounds childish. The table pairs them up. In polite speech, such as a presentation or an interview, the written words are mostly fine too, although すなわち and したがって still sound stiff.",
+            "zhHant": "大部分的意思都有口語和書面兩種說法，用錯了聽起來很奇怪：和朋友聊天時說「したがって」像在上課，報告裡寫「だって」又顯得幼稚。下表把它們配成對。在發表、面試等禮貌的場合，書面的詞大多也可以用，不過「すなわち」和「したがって」還是顯得生硬。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Spoken", "zhHant": "口語" },
+            { "en": "Written", "zhHant": "書面" }
+          ],
+          "rows": [
+            [{ "en": "but", "zhHant": "但是" }, "でも、だけど", "しかし、だが"],
+            [{ "en": "so (a result)", "zhHant": "所以（結果）" }, "だから、それで", "そのため、したがって"],
+            [{ "en": "besides, what's more", "zhHant": "而且、再加上" }, "それに", "そのうえ、さらに"],
+            [{ "en": "because (the reason comes second)", "zhHant": "因為（理由放在後面）" }, "だって", "なぜなら"],
+            [{ "en": "in other words", "zhHant": "也就是說" }, "つまり", "つまり、すなわち"],
+            [{ "en": "now, moving on", "zhHant": "那麼（轉換話題）" }, "ところで、じゃあ", "さて、では"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨日|きのう}は{雨|あめ}だったから、{試合|しあい}は{中止|ちゅうし}。でも、{来週|らいしゅう}やるって。", "en": "It rained yesterday, so the match was off. But they say they'll play next week.", "zhHant": "昨天下雨，所以比賽取消了。不過聽說下週會比。", "note": { "en": "Spoken: telling a friend.", "zhHant": "口語：告訴朋友。" } },
+            { "ja": "{昨日|きのう}は{雨|あめ}だった。そのため、{試合|しあい}は{中止|ちゅうし}になった。しかし、{来週|らいしゅう}{行|おこな}われる{予定|よてい}だ。", "en": "It rained yesterday. Because of that, the match was cancelled. However, it is scheduled to take place next week.", "zhHant": "昨天下雨，因此比賽取消。但預定下週舉行。", "note": { "en": "Written: a school newspaper.", "zhHant": "書面：校刊。" } }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "さて, in the written column, moves on to the next part of a speech, a letter or an announcement: さて、{次|つぎ}の{話題|わだい}です \"Now, on to the next topic\". ところで (N4) changes to a different topic in conversation, often something unrelated.",
+            "zhHant": "書面欄的「さて」用在演講、書信或廣播中，進入下一個部分：「さて、{次|つぎ}の{話題|わだい}です」（那麼，接下來是下一個話題）。N4 學過的「ところで」則是在會話中轉換到另一個話題，常常是不相關的事。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-conjunctions-10",
+          "ask": { "en": "You are writing a report for class. Which passage fits best?", "zhHant": "你正在寫課堂報告。哪一段最合適？" },
+          "options": [
+            "アンケートの{結果|けっか}、{朝|あさ}ご{飯|はん}を{食|た}べない{学生|がくせい}が{多|おお}かった。そのため、{授業|じゅぎょう}に{集中|しゅうちゅう}できない{学生|がくせい}も{多|おお}い。",
+            "アンケートの{結果|けっか}、{朝|あさ}ご{飯|はん}を{食|た}べない{学生|がくせい}が{多|おお}かった。だって、{朝|あさ}は{時間|じかん}がないもん。",
+            "アンケートの{結果|けっか}、{朝|あさ}ご{飯|はん}を{食|た}べない{学生|がくせい}が{多|おお}かった。だから、{授業|じゅぎょう}に{集中|しゅうちゅう}できない{学生|がくせい}も{多|おお}いんだよね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A report needs written style: そのため and the plain form. だって…もん is a childish spoken excuse, and だから with 〜んだよね is chatty conversation.",
+            "zhHant": "報告要用書面體：「そのため」加普通形。「だって…もん」是孩子氣的口語藉口，「だから」配上「〜んだよね」則是聊天的語氣。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-11",
+          "ask": { "en": "Chatting with a friend, which sounds natural?", "zhHant": "和朋友聊天時，哪一句聽起來自然？" },
+          "options": [
+            "{今日|きょう}は{疲|つか}れたから、もう{帰|かえ}るね。それに、{明日|あした}{早|はや}いし。",
+            "{今日|きょう}は{疲|つか}れた。したがって、もう{帰|かえ}るね。",
+            "{今日|きょう}は{疲|つか}れた。すなわち、もう{帰|かえ}るね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a friend, use the spoken words から and それに. したがって sounds like a lecture in casual talk, and すなわち means \"namely\", which neither fits the meaning nor the situation.",
+            "zhHant": "和朋友說話要用口語的「から」和「それに」。「したがって」在閒聊中聽起來像在上課；「すなわち」是『也就是』，意思和場合都不合。"
+          }
+        },
+        {
+          "id": "n3-q-conjunctions-12",
+          "ja": "（　）、{次|つぎ}は{来年|らいねん}の{計画|けいかく}についてお{話|はな}しします。",
+          "options": ["さて", "ところが", "しかも", "なぜなら"],
+          "answer": 0,
+          "translation": { "en": "Now, next I'll talk about next year's plans.", "zhHant": "那麼，接下來我要談談明年的計畫。" },
+          "explain": {
+            "en": "The speaker finishes one part of a presentation and moves on to the next, which is what さて does. ところが introduces an unexpected fact, しかも adds a stronger point, and なぜなら gives a reason.",
+            "zhHant": "說話者結束發表的一個部分，進入下一個部分，這正是「さて」的用法。「ところが」引出意外的事實，「しかも」補充更強的一點，「なぜなら」是說明理由。"
+          }
+        }
+      ]
+    }
+  ]
+}

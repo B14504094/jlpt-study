@@ -1,0 +1,232 @@
+[
+  {
+    "id": "n3-ls-009",
+    "format": "point",
+    "title": { "en": "Quitting the tennis club", "zhHant": "退出網球社" },
+    "setup": "{大学|だいがく}で{男|おとこ}の{学生|がくせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}はどうしてテニスのサークルをやめましたか。",
+    "script": [
+      { "speaker": "M", "ja": "{聞|き}いたよ。テニスのサークル、やめたんだって？" },
+      { "speaker": "F", "ja": "うん、{先月|せんげつ}ね。" },
+      { "speaker": "M", "ja": "どうして？アルバイトが{忙|いそが}しくなったの？" },
+      { "speaker": "F", "ja": "ううん、バイトはむしろ{前|まえ}より{減|へ}らしたんだ。" },
+      { "speaker": "M", "ja": "じゃあ、{先輩|せんぱい}と{何|なに}かあったとか？" },
+      { "speaker": "F", "ja": "まさか。みんな{優|やさ}しくて、{本当|ほんとう}に{楽|たの}しかったよ。" },
+      { "speaker": "M", "ja": "じゃあ、どうして？" },
+      { "speaker": "F", "ja": "{実|じつ}は、{来年|らいねん}アメリカに{留学|りゅうがく}することにしたの。" },
+      { "speaker": "M", "ja": "えっ、すごいね。じゃあ、もうすぐ{行|い}っちゃうの？" },
+      { "speaker": "F", "ja": "ううん、{行|い}くのは{来年|らいねん}の{秋|あき}。それまではサークルも{続|つづ}けるつもりだったんだけど、{英語|えいご}の{授業|じゅぎょう}を{増|ふ}やしたら、{練習|れんしゅう}の{日|ひ}と{重|かさ}なっちゃって。" },
+      { "speaker": "M", "ja": "そうか。それじゃ、しかたないね。" }
+    ],
+    "options": ["アルバイトが{忙|いそが}しくなったから", "{先輩|せんぱい}とうまくいかなかったから", "もうすぐ{留学|りゅうがく}するから", "{授業|じゅぎょう}と{練習|れんしゅう}の{日|ひ}が{重|かさ}なったから"],
+    "answer": 3,
+    "translation": {
+      "en": "At a university, a male student and a female student are talking.\nWhy did the female student quit the tennis club?\nMan: I heard you quit the tennis club?\nWoman: Yeah, last month.\nMan: Why? Did your part-time job get busy?\nWoman: No, actually I've cut my hours compared with before.\nMan: Then did something happen with the older members?\nWoman: No way. Everyone was kind, and it was really fun.\nMan: Then why?\nWoman: Actually, I've decided to study abroad in America next year.\nMan: Wow, that's great. So are you leaving soon?\nWoman: No, I'm going next fall. I meant to stay in the club until then, but when I added more English classes, they fell on the same days as practice.\nMan: I see. Then it can't be helped.",
+      "zhHant": "大學裡，男學生和女學生正在說話。\n女學生為什麼退出了網球社？\n男：我聽說了，妳退出網球社了？\n女：嗯，上個月。\n男：為什麼？打工變忙了嗎？\n女：不是，打工反而比以前減少了。\n男：那是跟學長姊發生了什麼事嗎？\n女：怎麼可能。大家都很好，真的很開心。\n男：那到底是為什麼？\n女：其實，我決定明年要去美國留學。\n男：咦，好厲害。那妳很快就要走了嗎？\n女：不是，明年秋天才去。本來打算在那之前繼續參加社團的，可是我多選了英文課，結果跟練習的日子撞在一起了。\n男：這樣啊。那也沒辦法了。"
+    },
+    "explain": {
+      "en": "Her part-time job is not the reason: she has actually cut her hours (むしろ{前|まえ}より{減|へ}らした). She got on well with the older members too. Studying abroad is the tempting option, but she leaves only next fall and wanted to stay in the club until then. The real reason is that her extra English classes fall on practice days: {練習|れんしゅう}の{日|ひ}と{重|かさ}なっちゃって.",
+      "zhHant": "不是因為打工，她打工「むしろ{前|まえ}より{減|へ}らした」（反而比以前少了）；跟學長姊也相處得很好。『留學』容易讓人誤選，但她明年秋天才出發，本來打算在那之前繼續參加社團。真正的原因是多選的英文課跟練習日撞在一起：「{練習|れんしゅう}の{日|ひ}と{重|かさ}なっちゃって」。"
+    }
+  },
+  {
+    "id": "n3-ls-010",
+    "format": "point",
+    "title": { "en": "After the presentation", "zhHant": "報告結束後" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は{今|いま}、どんな{気持|きも}ちですか。",
+    "script": [
+      { "speaker": "M", "ja": "{森|もり}さん、さっきの{発表|はっぴょう}、お{疲|つか}れさま。" },
+      { "speaker": "F", "ja": "ありがとうございます。{途中|とちゅう}でスライドの{順番|じゅんばん}を{間違|まちが}えてしまって、{恥|は}ずかしかったです。" },
+      { "speaker": "M", "ja": "ああ、あれくらい{大丈夫|だいじょうぶ}だよ。だれも{気|き}にしてないって。" },
+      { "speaker": "F", "ja": "でも、そのあと、{部長|ぶちょう}の{質問|しつもん}にもうまく{答|こた}えられなくて、{悔|くや}しかったです。{部長|ぶちょう}、{怒|おこ}っていらっしゃいませんでしたか。" },
+      { "speaker": "M", "ja": "{怒|おこ}ってなんかいないよ。{会議|かいぎ}のあと、「{一年目|いちねんめ}にしては、よく{調|しら}べてあった」って{言|い}ってたよ。" },
+      { "speaker": "F", "ja": "{本当|ほんとう}ですか。" },
+      { "speaker": "M", "ja": "うん。{次|つぎ}の{会議|かいぎ}でも、また{森|もり}さんに{発表|はっぴょう}してもらいたいって。" },
+      { "speaker": "F", "ja": "そうですか…。{部長|ぶちょう}がどう{思|おも}っているか、ずっと{気|き}になっていたので、それを{聞|き}いて、やっと{安心|あんしん}しました。" }
+    ],
+    "options": ["{恥|は}ずかしい", "{悔|くや}しい", "ほっとしている", "{腹|はら}が{立|た}っている"],
+    "answer": 2,
+    "translation": {
+      "en": "At an office, a man and a woman are talking.\nHow does the woman feel now?\nMan: Mori-san, good work on the presentation just now.\nWoman: Thank you. I got the slides in the wrong order partway through, and it was embarrassing.\nMan: Oh, something like that is fine. Nobody minded.\nWoman: But after that, I couldn't answer the manager's question well either, and I was so frustrated. Wasn't the manager angry?\nMan: He wasn't angry at all. After the meeting he said that for someone in her first year, she had researched it well.\nWoman: Really?\nMan: Yes. He said he wants you to present again at the next meeting too.\nWoman: I see... I'd been worried the whole time about what the manager thought, so hearing that, I'm finally relieved.",
+      "zhHant": "公司裡，男人和女人正在說話。\n女人現在是什麼樣的心情？\n男：森小姐，剛才的報告辛苦了。\n女：謝謝。中間把投影片的順序弄錯了，好丟臉。\n男：啊，那種程度沒關係啦。沒有人在意的。\n女：可是後來部長的問題我也沒能好好回答，很不甘心。部長沒有生氣嗎？\n男：他才沒有生氣呢。會議結束後他還說，以第一年來說，調查做得很仔細。\n女：真的嗎？\n男：嗯。他還說下次開會也想請森小姐報告。\n女：這樣啊……我一直很在意部長怎麼想，聽到這些，終於放心了。"
+    },
+    "explain": {
+      "en": "She was embarrassed about the slides ({恥|は}ずかしかった) and frustrated about the question ({悔|くや}しかった), but those feelings are in the past. When she hears that the manager praised her ({一年目|いちねんめ}にしては…) and wants her to present again, she says やっと{安心|あんしん}しました (I'm finally relieved). {安心|あんしん}する means the same as ほっとする. Nobody in the talk is angry.",
+      "zhHant": "她對投影片順序弄錯覺得「{恥|は}ずかしかった」，對沒回答好問題覺得「{悔|くや}しかった」，但這些都是過去的心情。聽到部長稱讚她（「{一年目|いちねんめ}にしては…」），還想請她再報告後，她說「やっと{安心|あんしん}しました」（終於放心了）。「{安心|あんしん}する」和「ほっとする」意思相同。對話中沒有人生氣。"
+    }
+  },
+  {
+    "id": "n3-ls-011",
+    "format": "point",
+    "title": { "en": "A problem with a bookshelf", "zhHant": "書櫃出了問題" },
+    "setup": "{女|おんな}の{人|ひと}が{家具|かぐ}の{店|みせ}に{電話|でんわ}をかけています。",
+    "question": "{女|おんな}の{人|ひと}は{何|なに}が{問題|もんだい}だと{言|い}っていますか。",
+    "script": [
+      { "speaker": "M", "ja": "お{電話|でんわ}ありがとうございます。みどり{家具|かぐ}でございます。" },
+      { "speaker": "F", "ja": "もしもし、{先週|せんしゅう}、そちらのホームページで{本棚|ほんだな}を{注文|ちゅうもん}した{者|もの}なんですが。" },
+      { "speaker": "M", "ja": "いつもありがとうございます。{何|なに}かございましたか。" },
+      { "speaker": "F", "ja": "{昨日|きのう}{届|とど}いたんですが…。" },
+      { "speaker": "M", "ja": "{申|もう}し{訳|わけ}ございません。お{届|とど}けが{予定|よてい}より{遅|おそ}くなってしまいましたでしょうか。" },
+      { "speaker": "F", "ja": "いえ、それは{大丈夫|だいじょうぶ}なんです。{色|いろ}も{大|おお}きさも、{注文|ちゅうもん}したとおりでしたし。" },
+      { "speaker": "M", "ja": "さようでございますか。" },
+      { "speaker": "F", "ja": "ただ、{説明書|せつめいしょ}を{見|み}ながら{作|つく}ろうとしたら、{棚|たな}の{板|いた}が{一枚|いちまい}{足|た}りなくて。{五枚|ごまい}のはずなのに、{四枚|よんまい}しか{入|はい}っていなかったんです。" },
+      { "speaker": "M", "ja": "{大変|たいへん}{失礼|しつれい}いたしました。すぐに{足|た}りない{板|いた}をお{送|おく}りいたします。" },
+      { "speaker": "F", "ja": "よろしくお{願|ねが}いします。いつごろ{届|とど}きますか。" },
+      { "speaker": "M", "ja": "あさってにはお{届|とど}けできると{思|おも}います。" }
+    ],
+    "options": ["{届|とど}くのが{遅|おそ}かった", "{板|いた}が{一枚|いちまい}{足|た}りなかった", "{色|いろ}が{注文|ちゅうもん}と{違|ちが}っていた", "{大|おお}きさが{注文|ちゅうもん}と{違|ちが}っていた"],
+    "answer": 1,
+    "translation": {
+      "en": "A woman is calling a furniture store.\nWhat does the woman say the problem is?\nClerk: Thank you for calling. This is Midori Furniture.\nWoman: Hello, I ordered a bookshelf on your website last week.\nClerk: Thank you for shopping with us. Was there a problem?\nWoman: It arrived yesterday, but...\nClerk: I'm very sorry. Did the delivery come later than planned?\nWoman: No, that's fine. The color and the size were exactly what I ordered, too.\nClerk: I see.\nWoman: But when I tried to put it together following the instructions, one of the shelf boards was missing. There should be five, but there were only four.\nClerk: We sincerely apologize. We'll send the missing board right away.\nWoman: Thank you. Around when will it arrive?\nClerk: I think we can deliver it the day after tomorrow.",
+      "zhHant": "女人打電話到家具店。\n女人說問題是什麼？\n店員：感謝您的來電，這裡是綠家具。\n女：喂，我上週在你們的網站上訂了一個書櫃。\n店員：謝謝您一直以來的支持。請問有什麼問題嗎？\n女：昨天送到了，可是……\n店員：非常抱歉，是送達時間比預定的晚了嗎？\n女：不是，那個沒關係。顏色和尺寸也都跟我訂的一樣。\n店員：這樣子啊。\n女：只是我看著說明書要組裝的時候，發現書櫃的層板少了一片。應該有五片，結果只放了四片。\n店員：真的非常抱歉。我們馬上把缺少的層板寄給您。\n女：麻煩你們了。大概什麼時候會到呢？\n店員：我想後天就能送到。"
+    },
+    "explain": {
+      "en": "The clerk first guesses a late delivery, but she says それは{大丈夫|だいじょうぶ}なんです (that's fine), and the color and size were as ordered ({注文|ちゅうもん}したとおり). The problem comes after ただ (but): one shelf board is missing, with four in the box instead of five.",
+      "zhHant": "店員一開始以為是送太晚，但她說「それは{大丈夫|だいじょうぶ}なんです」（那個沒關係），顏色和尺寸也都「{注文|ちゅうもん}したとおり」（跟訂的一樣）。問題在「ただ」（只是）之後：層板少了一片，應該有五片卻只有四片。"
+    }
+  },
+  {
+    "id": "n3-ls-012",
+    "format": "point",
+    "title": { "en": "How did you hurt your leg?", "zhHant": "腳怎麼受傷了？" },
+    "setup": "{大学|だいがく}で{女|おんな}の{学生|がくせい}と{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}はどうして{足|あし}にけがをしましたか。",
+    "script": [
+      { "speaker": "F", "ja": "あれ、どうしたの、その{足|あし}。" },
+      { "speaker": "M", "ja": "ちょっとけがしちゃって。{一週間|いっしゅうかん}ぐらいで{治|なお}るって{言|い}われたけど。" },
+      { "speaker": "F", "ja": "{週末|しゅうまつ}、サッカーの{試合|しあい}だったよね。{試合|しあい}で？" },
+      { "speaker": "M", "ja": "それが、{試合|しあい}は{雨|あめ}で{中止|ちゅうし}になったんだ。" },
+      { "speaker": "F", "ja": "じゃあ、{自転車|じてんしゃ}で{転|ころ}んだとか？{前|まえ}にも{転|ころ}んでたじゃない。" },
+      { "speaker": "M", "ja": "{違|ちが}うよ。{自転車|じてんしゃ}は{先月|せんげつ}{壊|こわ}れちゃって、{最近|さいきん}は{乗|の}ってないし。" },
+      { "speaker": "F", "ja": "じゃあ、どうしたの？" },
+      { "speaker": "M", "ja": "{日曜日|にちようび}に{部屋|へや}の{電気|でんき}が{切|き}れたから、{新|あたら}しいのに{替|か}えようと{思|おも}って、いすに{乗|の}ったんだ。そしたら、いすが{動|うご}いて、{落|お}ちちゃって。" },
+      { "speaker": "F", "ja": "えー、{気|き}をつけてよ。" },
+      { "speaker": "M", "ja": "うん。{試合|しあい}でけがするより、ずっと{恥|は}ずかしいよ。" }
+    ],
+    "options": ["いすから{落|お}ちたから", "サッカーの{試合|しあい}で{転|ころ}んだから", "{自転車|じてんしゃ}で{転|ころ}んだから", "{階段|かいだん}から{落|お}ちたから"],
+    "answer": 0,
+    "translation": {
+      "en": "At a university, a female student and a male student are talking.\nWhy did the male student hurt his leg?\nWoman: Huh, what happened to your leg?\nMan: I hurt it a bit. I was told it'll get better in about a week, though.\nWoman: You had a soccer match on the weekend, right? Was it in the match?\nMan: Well, actually, the match was canceled because of rain.\nWoman: Then did you fall off your bike or something? You fell before too, didn't you?\nMan: No. My bike broke last month, and I haven't been riding lately.\nWoman: Then what happened?\nMan: On Sunday the light in my room burned out, so I stood on a chair to change it for a new one. Then the chair moved and I fell off.\nWoman: Oh no, be careful.\nMan: Yeah. It's much more embarrassing than getting hurt in a match.",
+      "zhHant": "大學裡，女學生和男學生正在說話。\n男學生的腳為什麼受傷了？\n女：咦，你的腳怎麼了？\n男：不小心受了點傷。說是大概一個星期就會好了。\n女：你週末有足球比賽吧。是比賽時受傷的嗎？\n男：其實比賽因為下雨取消了。\n女：那是騎腳踏車跌倒之類的嗎？你之前也跌倒過不是嗎？\n男：不是啦。腳踏車上個月壞了，最近都沒騎。\n女：那到底怎麼了？\n男：星期天我房間的燈壞了，想換新的，就站到椅子上。結果椅子一動，我就摔下來了。\n女：唉，要小心啦。\n男：嗯。比在比賽中受傷還丟臉多了。"
+    },
+    "explain": {
+      "en": "The soccer match was canceled because of rain, and his bike has been broken since last month, so neither is the cause. He got hurt at home: he stood on a chair to change the light, the chair moved, and he fell, いすが{動|うご}いて、{落|お}ちちゃって. Stairs are never mentioned.",
+      "zhHant": "足球比賽因為下雨取消了，腳踏車上個月就壞了，所以都不是原因。他是在家裡受傷的：為了換燈站到椅子上，結果「いすが{動|うご}いて、{落|お}ちちゃって」（椅子一動就摔下來了）。對話中沒有提到樓梯。"
+    }
+  },
+  {
+    "id": "n3-ls-013",
+    "format": "point",
+    "title": { "en": "Why the meeting moved", "zhHant": "會議為什麼改期" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{会議|かいぎ}はどうして{金曜日|きんようび}に{変|か}わりましたか。",
+    "script": [
+      { "speaker": "F", "ja": "{来週|らいしゅう}の{会議|かいぎ}、{水曜日|すいようび}から{金曜日|きんようび}に{変|か}わったって{聞|き}きました？" },
+      { "speaker": "M", "ja": "うん、さっき{課長|かちょう}から{聞|き}いたよ。" },
+      { "speaker": "F", "ja": "{課長|かちょう}が{出張|しゅっちょう}に{行|い}くからですか。" },
+      { "speaker": "M", "ja": "いや、{出張|しゅっちょう}は{来月|らいげつ}に{延|の}びたんだって。" },
+      { "speaker": "F", "ja": "じゃあ、{会議室|かいぎしつ}が{取|と}れなかったとか？" },
+      { "speaker": "M", "ja": "{会議室|かいぎしつ}は、{水曜日|すいようび}でも{予約|よやく}できたらしいよ。" },
+      { "speaker": "F", "ja": "じゃあ、どうしてですか。" },
+      { "speaker": "M", "ja": "{新|あたら}しい{商品|しょうひん}のサンプルを{今|いま}、{工場|こうじょう}で{作|つく}ってるんだけど、それがまだできてないんだって。{課長|かちょう}が、みんなでサンプルを{見|み}ながら{話|はな}したいって{言|い}って、{届|とど}く{日|ひ}に{合|あ}わせたそうだよ。" },
+      { "speaker": "F", "ja": "なるほど。じゃあ、それまでに{私|わたし}たちも{準備|じゅんび}しておかないといけませんね。" }
+    ],
+    "options": ["{課長|かちょう}が{出張|しゅっちょう}に{行|い}くから", "{会議室|かいぎしつ}が{予約|よやく}できなかったから", "{会議|かいぎ}の{準備|じゅんび}が{間|ま}に{合|あ}わないから", "サンプルがまだできていないから"],
+    "answer": 3,
+    "translation": {
+      "en": "At an office, a woman and a man are talking.\nWhy was the meeting moved to Friday?\nWoman: Did you hear that next week's meeting has been moved from Wednesday to Friday?\nMan: Yeah, I heard it from the section chief just now.\nWoman: Is it because the section chief is going on a business trip?\nMan: No, apparently the business trip has been put off until next month.\nWoman: Then they couldn't get a meeting room or something?\nMan: Apparently they could have booked a meeting room on Wednesday too.\nWoman: Then why?\nMan: The factory is making samples of the new product right now, but they're not ready yet. The section chief said he wants everyone to talk while looking at the samples, so he moved the meeting to the day they arrive.\nWoman: I see. Then we need to get ready by then too.",
+      "zhHant": "公司裡，女人和男人正在說話。\n會議為什麼改到星期五？\n女：你有聽說下週的會議從星期三改到星期五了嗎？\n男：嗯，剛才聽課長說了。\n女：是因為課長要出差嗎？\n男：不是，聽說出差延到下個月了。\n女：那是借不到會議室之類的嗎？\n男：會議室好像星期三也預約得到。\n女：那是為什麼呢？\n男：新商品的樣品現在正在工廠做，可是還沒做好。課長說想讓大家一邊看樣品一邊討論，所以配合樣品送到的日子改了時間。\n女：原來如此。那在那之前我們也得先準備好才行。"
+    },
+    "explain": {
+      "en": "The section chief's business trip has been put off until next month, and a meeting room was available on Wednesday too, so those are not the reasons. The factory hasn't finished the samples of the new product, and the chief wants to discuss them while looking at them, so he moved the meeting to the day they arrive ({届|とど}く{日|ひ}に{合|あ}わせた). Getting ready is what the woman says they must do next, not the reason for the change.",
+      "zhHant": "課長的出差延到下個月了，星期三也訂得到會議室，所以都不是原因。新商品的樣品工廠還沒做好，課長想一邊看樣品一邊討論，所以「{届|とど}く{日|ひ}に{合|あ}わせた」（配合樣品送到的日子）。準備工作是女人說接下來要做的事，不是改期的原因。"
+    }
+  },
+  {
+    "id": "n3-ls-014",
+    "format": "point",
+    "title": { "en": "Why is Mom angry?", "zhHant": "媽媽為什麼生氣？" },
+    "setup": "{家|いえ}でお{母|かあ}さんと{息子|むすこ}が{話|はな}しています。",
+    "question": "お{母|かあ}さんはどうして{怒|おこ}っていますか。",
+    "script": [
+      { "speaker": "F", "ja": "ひろし、ちょっとこっちに{来|き}なさい。" },
+      { "speaker": "M", "ja": "{何|なに}？{昨日|きのう}、{帰|かえ}りが{遅|おそ}かったこと？" },
+      { "speaker": "F", "ja": "それは、{遅|おそ}くなるって{電話|でんわ}をくれたから、いいの。" },
+      { "speaker": "M", "ja": "じゃあ、{部屋|へや}のこと？{週末|しゅうまつ}にはちゃんと{片付|かたづ}けるってば。" },
+      { "speaker": "F", "ja": "{部屋|へや}が{汚|きたな}いのは、いつものことでしょう。{今日|きょう}はそうじゃなくて。{冷蔵庫|れいぞうこ}に{入|い}れておいたケーキ、{食|た}べたでしょう。" },
+      { "speaker": "M", "ja": "あ、うん…。おいしそうだったから、つい。" },
+      { "speaker": "F", "ja": "あれは、{明日|あした}いらっしゃるお{客|きゃく}さんにお{出|だ}しするために、{遠|とお}くのお{店|みせ}まで{行|い}って{買|か}ってきたのよ。" },
+      { "speaker": "M", "ja": "ごめん。{知|し}らなかったんだ。{明日|あした}の{朝|あさ}、{同|おな}じのを{買|か}ってくるよ。" },
+      { "speaker": "F", "ja": "あのお{店|みせ}、{日曜日|にちようび}は{休|やす}みなのよ。もう…。" }
+    ],
+    "options": ["{帰|かえ}りが{遅|おそ}かったから", "お{客|きゃく}さんに{出|だ}すケーキを{食|た}べたから", "{部屋|へや}を{片付|かたづ}けないから", "{遅|おそ}くなると{連絡|れんらく}しなかったから"],
+    "answer": 1,
+    "translation": {
+      "en": "At home, a mother and her son are talking.\nWhy is the mother angry?\nMother: Hiroshi, come over here for a minute.\nSon: What? Is it about coming home late yesterday?\nMother: That's fine, because you called to say you'd be late.\nSon: Then is it about my room? I told you I'll clean it up properly at the weekend.\nMother: Your room is always messy, isn't it? It's not that today. You ate the cake I put in the fridge, didn't you?\nSon: Oh, yeah... It looked so good, I couldn't help it.\nMother: I went all the way to a shop far away to buy that, to serve to the guests coming tomorrow.\nSon: Sorry. I didn't know. I'll buy the same one tomorrow morning.\nMother: That shop is closed on Sundays. Honestly...",
+      "zhHant": "家裡，媽媽和兒子正在說話。\n媽媽為什麼生氣？\n媽媽：浩史，過來一下。\n兒子：什麼事？是昨天太晚回家的事嗎？\n媽媽：那個你有打電話說會晚回來，所以沒關係。\n兒子：那是房間的事？我就說週末會好好整理啦。\n媽媽：你房間亂是常有的事吧。今天不是那個。你把我放在冰箱裡的蛋糕吃掉了吧。\n兒子：啊，嗯……因為看起來很好吃，就忍不住了。\n媽媽：那是為了招待明天要來的客人，我特地跑到很遠的店去買的耶。\n兒子：對不起，我不知道。明天早上我去買一樣的回來。\n媽媽：那家店星期天公休啦。真是的……"
+    },
+    "explain": {
+      "en": "Coming home late is fine because he phoned, so the option about not getting in touch is wrong too. The messy room is いつものこと (always the case), and she says {今日|きょう}はそうじゃなくて (today it's not that). She is angry because he ate the cake she had bought at a faraway shop to serve to tomorrow's guests.",
+      "zhHant": "晚回家沒關係，因為他有打電話，所以『沒有聯絡』也不對。房間亂是「いつものこと」（常有的事），媽媽說「{今日|きょう}はそうじゃなくて」（今天不是那個）。她生氣是因為兒子吃掉了她特地到遠處的店買來、要招待明天客人的蛋糕。"
+    }
+  },
+  {
+    "id": "n3-ls-015",
+    "format": "point",
+    "title": { "en": "Throwing away furniture", "zhHant": "丟棄家具" },
+    "setup": "{市役所|しやくしょ}で{女|おんな}の{人|ひと}と{係|かかり}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はシールに{全部|ぜんぶ}でいくら{払|はら}いますか。",
+    "script": [
+      { "speaker": "F", "ja": "すみません。{引|ひ}っ{越|こ}しをするので、{使|つか}わなくなった{机|つくえ}といすを{捨|す}てたいんですが。" },
+      { "speaker": "M", "ja": "{大|おお}きいごみですね。{机|つくえ}は{一|ひと}つ{千円|せんえん}、いすは{一|ひと}つ{四百円|よんひゃくえん}です。コンビニで{売|う}っているシールを{買|か}って、はってから{出|だ}してください。" },
+      { "speaker": "F", "ja": "いすは{二|ふた}つあるんですが。" },
+      { "speaker": "M", "ja": "では、{机|つくえ}が{千円|せんえん}、いすが{八百円|はっぴゃくえん}で、{全部|ぜんぶ}で{千八百円|せんはっぴゃくえん}ですね。" },
+      { "speaker": "F", "ja": "そうですか…。あ、そういえば、{机|つくえ}は{友達|ともだち}がほしいって{言|い}っていたので、あげることにします。" },
+      { "speaker": "M", "ja": "それでしたら、いすのぶんだけですね。" },
+      { "speaker": "F", "ja": "はい。あ、でも、いすの{一|ひと}つは{小|ちい}さいプラスチックのいすなんですけど、それも{四百円|よんひゃくえん}ですか。" },
+      { "speaker": "M", "ja": "その{大|おお}きさでしたら、{燃|も}えないごみの{日|ひ}に{普通|ふつう}に{出|だ}せますので、シールはいりません。" },
+      { "speaker": "F", "ja": "そうなんですか。じゃあ、もう{一|ひと}つのいすのぶんだけ{買|か}えばいいんですね。" },
+      { "speaker": "M", "ja": "はい、そうです。" }
+    ],
+    "options": ["400{円|えん}", "800{円|えん}", "1000{円|えん}", "1800{円|えん}"],
+    "answer": 0,
+    "translation": {
+      "en": "At a city office, a woman and a staff member are talking.\nHow much will the woman pay for stickers in total?\nWoman: Excuse me. I'm moving, so I'd like to throw away a desk and chairs I no longer use.\nStaff: Large garbage, then. A desk is 1,000 yen each and a chair is 400 yen each. Please buy the stickers sold at convenience stores, stick them on, and then put the items out.\nWoman: I have two chairs, though.\nStaff: Then the desk is 1,000 yen and the chairs are 800 yen, so 1,800 yen in total.\nWoman: I see... Oh, come to think of it, a friend said she wanted the desk, so I'll give it to her.\nStaff: In that case, it's just the chairs.\nWoman: Yes. Oh, but one of the chairs is a small plastic one. Is that 400 yen too?\nStaff: If it's that size, you can put it out as usual on the day for non-burnable garbage, so you don't need a sticker.\nWoman: Really? Then I only need to buy one for the other chair, right?\nStaff: Yes, that's right.",
+      "zhHant": "市公所裡，女人和承辦人員正在說話。\n女人買貼紙總共要付多少錢？\n女：不好意思。我要搬家，想丟掉不用的桌子和椅子。\n人員：是大型垃圾吧。桌子一張1000日圓，椅子一張400日圓。請在便利商店買貼紙，貼好之後再拿出去丟。\n女：椅子有兩張。\n人員：那麼，桌子1000日圓，椅子800日圓，總共是1800日圓。\n女：這樣啊……啊，對了，朋友說她想要那張桌子，我就送給她好了。\n人員：這樣的話，就只有椅子的部分了。\n女：對。啊，不過其中一張椅子是小的塑膠椅，那也要400日圓嗎？\n人員：那個大小的話，可以在不可燃垃圾的日子照一般方式丟，不需要貼紙。\n女：原來是這樣。那我只要買另一張椅子的就好了吧。\n人員：是的，沒錯。"
+    },
+    "explain": {
+      "en": "The first total is 1,800 yen (the desk at 1,000 plus two chairs at 800). The desk goes to a friend, which leaves 800 yen for the chairs. The small plastic chair can go out with non-burnable garbage, and シールはいりません (no sticker is needed), so she pays only for the other chair: 400 yen.",
+      "zhHant": "一開始總共是1800日圓（桌子1000日圓加兩張椅子800日圓）。桌子要送給朋友，剩下椅子的800日圓。小塑膠椅可以在不可燃垃圾的日子丟，「シールはいりません」（不需要貼紙），所以只要付另一張椅子的400日圓。"
+    }
+  },
+  {
+    "id": "n3-ls-016",
+    "format": "point",
+    "title": { "en": "A word from the manager", "zhHant": "店長的提醒" },
+    "setup": "レストランで{店長|てんちょう}とアルバイトの{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{店長|てんちょう}は{男|おとこ}の{学生|がくせい}の{何|なに}がよくないと{言|い}っていますか。",
+    "script": [
+      { "speaker": "F", "ja": "{木村|きむら}くん、ちょっといい？{働|はたら}き{始|はじ}めて、もう{一|いっ}か{月|げつ}だね。" },
+      { "speaker": "M", "ja": "はい。あの、{何|なに}か{問題|もんだい}がありましたか。" },
+      { "speaker": "F", "ja": "ううん、いいところもたくさんあるよ。あいさつの{声|こえ}も{大|おお}きくて、お{客|きゃく}さんにも{喜|よろこ}ばれてるし。" },
+      { "speaker": "M", "ja": "ありがとうございます。でも、まだ{料理|りょうり}を{運|はこ}ぶのが{遅|おそ}くて、すみません。" },
+      { "speaker": "F", "ja": "それは{慣|な}れれば{速|はや}くなるから、{気|き}にしなくていいよ。それより、{昨日|きのう}の{夜|よる}、お{客|きゃく}さんから{電話|でんわ}があったでしょう。" },
+      { "speaker": "M", "ja": "はい。{予約|よやく}の{時間|じかん}を{七時|しちじ}から{六時|ろくじ}に{変|か}えたいという{電話|でんわ}でした。" },
+      { "speaker": "F", "ja": "それ、だれにも{言|い}わなかったよね。{予約|よやく}のノートも{古|ふる}いままだったから、{席|せき}の{準備|じゅんび}が{間|ま}に{合|あ}わなくて、{大変|たいへん}だったのよ。" },
+      { "speaker": "M", "ja": "すみません。あとで{伝|つた}えようと{思|おも}っていたら、{忘|わす}れてしまって…。" },
+      { "speaker": "F", "ja": "{電話|でんわ}で{聞|き}いたことは、すぐほかの{人|ひと}に{伝|つた}えるか、ノートに{書|か}いておくこと。それだけ{気|き}をつけてね。" },
+      { "speaker": "M", "ja": "はい。これから{気|き}をつけます。" }
+    ],
+    "options": ["あいさつの{声|こえ}が{小|ちい}さいこと", "{料理|りょうり}を{運|はこ}ぶのが{遅|おそ}いこと", "{聞|き}いたことをほかの{人|ひと}に{伝|つた}えないこと", "{予約|よやく}の{電話|でんわ}に{出|で}ないこと"],
+    "answer": 2,
+    "translation": {
+      "en": "At a restaurant, the manager and a male student who works there part-time are talking.\nWhat does the manager say is not good about the student?\nManager: Kimura-kun, got a minute? It's already been a month since you started here.\nStudent: Yes. Um, was there some problem?\nManager: No, you have lots of good points. You greet people in a nice loud voice, and the customers like that too.\nStudent: Thank you. But I'm still slow at carrying the food. I'm sorry.\nManager: That'll get faster once you're used to it, so don't worry about it. More importantly, a customer called last night, didn't they?\nStudent: Yes. They wanted to change their booking from seven to six.\nManager: You didn't tell anyone about it, did you? The booking notebook still had the old time too, so we couldn't get the table ready in time, and it was a real mess.\nStudent: I'm sorry. I meant to tell someone later, but I forgot.\nManager: Anything you hear on the phone, tell someone else right away or write it in the notebook. Just be careful about that.\nStudent: Yes. I'll be careful from now on.",
+      "zhHant": "餐廳裡，店長和打工的男學生正在說話。\n店長說男學生哪裡做得不好？\n店長：木村，現在方便嗎？你開始在這裡工作已經一個月了呢。\n學生：是的。那個……有什麼問題嗎？\n店長：沒有，你也有很多優點喔。打招呼的聲音很大，客人也很喜歡。\n學生：謝謝您。不過我送餐還是很慢，不好意思。\n店長：那個習慣了就會變快，不用在意。比起那個，昨天晚上有客人打電話來吧。\n學生：是的。客人說想把預約時間從7點改到6點。\n店長：那件事你沒跟任何人說對吧。預約本上寫的也還是舊的，結果座位來不及準備，忙得一團亂。\n學生：對不起。我本來想等一下再說，結果就忘了……\n店長：電話裡聽到的事，要馬上告訴其他人，或是寫在預約本上。只要注意這一點就好。\n學生：好的，以後我會注意。"
+    },
+    "explain": {
+      "en": "The manager praises his loud greetings and says his slow serving will improve once he is used to it ({気|き}にしなくていい). The problem is the phone call: he heard about a booking change but told nobody (だれにも{言|い}わなかった). He did answer the call, so the last option is wrong. She ends with the instruction pattern 〜こと: すぐほかの{人|ひと}に{伝|つた}えるか、ノートに{書|か}いておくこと.",
+      "zhHant": "店長稱讚他打招呼聲音大，送餐慢則說習慣了就會變快，「{気|き}にしなくていい」（不用在意）。問題在那通電話：他聽到客人要改預約時間，卻「だれにも{言|い}わなかった」（沒跟任何人說）。他有接電話，所以最後一個選項不對。店長最後用表示指示的「〜こと」提醒他：「すぐほかの{人|ひと}に{伝|つた}えるか、ノートに{書|か}いておくこと」。"
+    }
+  }
+]

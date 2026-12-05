@@ -1,0 +1,543 @@
+[
+  {
+    "id": "n3-g-036",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜くせに",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + の + くせに",
+    "meaning": {
+      "en": "even though (with blame or contempt)",
+      "zhHant": "明明…卻…；明明…還…（帶責備）"
+    },
+    "explanation": {
+      "en": "くせに links two clashing facts like のに, but adds the speaker's irritation or contempt toward the person: 知っているくせに、教えてくれない ('He knows, yet he won't tell me'). The first half is a fact about someone that should lead to certain behavior, and the second half complains that they act otherwise. Both halves are normally about the same person, and the sentence can even stop at くせに, leaving the complaint unsaid: 自分だってできないくせに ('As if you could do it yourself').",
+      "zhHant": "「くせに」和「のに」一樣連接兩件相反的事，但帶有說話者對那個人的不滿或輕蔑：「知っているくせに、教えてくれない」（明明知道，卻不告訴我）。前半句是關於某人的事實，照理應該有某種表現；後半句則抱怨他的表現正好相反。前後通常是同一個人，也可以說到「くせに」就停住，把抱怨的話省略：「自分だってできないくせに」（你自己明明也不會）。"
+    },
+    "notes": {
+      "en": "It is strongly negative and conversational, so never use it about your boss or a customer, and it is normally not used about yourself. のに (N4) is neutral and can express your own disappointment (頑張ったのに、だめだった); くせに always criticizes someone. Chinese 明明…還… said in a scolding tone is a good match. Phrases like 子どものくせに or 男のくせに are common but can sound prejudiced.",
+      "zhHant": "語氣非常負面，屬於口語，絕對不要用在上司或客人身上，通常也不用來說自己。N4 的「のに」語氣中性，也能表達自己的失望（「頑張ったのに、だめだった」）；「くせに」則一定是在批評別人。中文帶責備語氣的『明明…還…』很接近。「子どものくせに」「男のくせに」等說法很常見，但可能帶有偏見，使用時要小心。"
+    },
+    "keys": ["くせに"],
+    "examples": [
+      {
+        "ja": "弟は自分では何もしないくせに、文句ばかり言います。",
+        "furigana": "{弟|おとうと}は{自分|じぶん}では{何|なに}もしないくせに、{文句|もんく}ばかり{言|い}います。",
+        "en": "My little brother never does anything himself, yet all he does is complain.",
+        "zhHant": "弟弟自己什麼都不做，還老是在抱怨。"
+      },
+      {
+        "ja": "田中さんは本当は答えを知っているくせに、何も教えてくれません。",
+        "furigana": "{田中|たなか}さんは{本当|ほんとう}は{答|こた}えを{知|し}っているくせに、{何|なに}も{教|おし}えてくれません。",
+        "en": "Tanaka actually knows the answer, yet he won't tell me anything.",
+        "zhHant": "田中明明知道答案，卻什麼都不告訴我。"
+      },
+      {
+        "ja": "自分も遅刻したくせに、どうして私にだけ怒るんですか。",
+        "furigana": "{自分|じぶん}も{遅刻|ちこく}したくせに、どうして{私|わたし}にだけ{怒|おこ}るんですか。",
+        "en": "You were late too, so why are you only angry with me?",
+        "zhHant": "你自己明明也遲到了，為什麼只罵我？"
+      },
+      {
+        "ja": "あの人はお金持ちのくせに、とてもけちです。",
+        "furigana": "あの{人|ひと}はお{金持|かねも}ちのくせに、とてもけちです。",
+        "en": "That man is rich, yet he's really stingy.",
+        "zhHant": "那個人明明很有錢，卻非常小氣。"
+      }
+    ],
+    "similar": ["n4-g-066", "n3-g-037", "n3-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "兄は（　）くせに、弟の宿題を手伝おうとしません。",
+        "furigana": "{兄|あに}は（　）くせに、{弟|おとうと}の{宿題|しゅくだい}を{手伝|てつだ}おうとしません。",
+        "options": ["{暇|ひま}な", "{暇|ひま}だ", "{暇|ひま}の", "{暇|ひま}で"],
+        "answer": 0,
+        "en": "My older brother has plenty of free time, yet he won't even try to help our little brother with his homework.",
+        "zhHant": "哥哥明明很閒，卻不肯幫弟弟做作業。"
+      },
+      {
+        "kind": "form",
+        "ja": "自分で「やる」と言った（　）、山田さんは結局何もしなかった。",
+        "furigana": "{自分|じぶん}で「やる」と{言|い}った（　）、{山田|やまだ}さんは{結局|けっきょく}{何|なに}もしなかった。",
+        "options": ["おかげで", "くせに", "からこそ", "ついでに"],
+        "answer": 1,
+        "en": "Yamada said he'd do it himself, yet in the end he did nothing.",
+        "zhHant": "山田明明說要自己來，結果什麼都沒做。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}はいつも、{自分|じぶん}が",
+        "pieces": ["{悪|わる}い", "くせに", "{謝|あやま}ろうと", "しない"],
+        "suffix": "んです。",
+        "en": "My older brother never even tries to apologize, even when he's the one at fault.",
+        "zhHant": "哥哥明明是自己不對，卻總是不肯道歉。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-037",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜ながら（も）（逆接）",
+    "formation": "Vます形（ますを取る）・Vていながら／い形容詞〜い／な形容詞語幹・N + ながら（も）",
+    "meaning": {
+      "en": "although; while (contrary to expectation)",
+      "zhHant": "雖然…但是…；儘管…卻…"
+    },
+    "explanation": {
+      "en": "This ながら does not mean doing two things at once: it joins two facts that clash, like 'although': この店は小さいながらも、料理はとてもおいしい ('This restaurant is small, but the food is excellent'). It follows the ます-stem (usually of a state verb, as in 知りながら or 知っていながら), an い-adjective, a な-adjective stem or a noun, and adding も makes the contrast stronger. Set phrases include 残念ながら ('unfortunately') and 勝手ながら ('we regret to inform you', in notices).",
+      "zhHant": "這個「ながら」不是『一邊…一邊…』，而是把兩件互相矛盾的事連起來，意思是『雖然…』：「この店は小さいながらも、料理はとてもおいしい」（這家店雖然小，菜卻非常好吃）。前面接動詞「ます」形去掉「ます」（多半是表示狀態的動詞，如「知りながら」「知っていながら」）、「い」形容詞、「な」形容詞語幹或名詞，加上「も」語氣更強。固定說法有「残念ながら」（很遺憾）、公告中的「勝手ながら」（敬請見諒）等。"
+    },
+    "notes": {
+      "en": "To tell it apart from the N4 'while doing' ながら, look at the second half: if it goes against the first (知っていながら、教えなかった), it means 'although'. It sounds somewhat written or formal; in conversation のに or けど is more usual. Unlike くせに it carries no blame, and unlike のに it shows no strong disappointment. Chinese 雖然…卻… is a close match.",
+      "zhHant": "要和 N4 表示『一邊…一邊…』的「ながら」分辨，可以看後半句：如果和前半句相反（「知っていながら、教えなかった」），就是『雖然』的意思。聽起來偏書面、正式，日常對話多用「のに」或「けど」。它不像「くせに」帶有責備，也不像「のに」那樣表現強烈的失望。中文的『雖然…卻…』很接近。"
+    },
+    "keys": ["ながら(も)?"],
+    "examples": [
+      {
+        "ja": "残念ながら、今回の旅行には参加できません。",
+        "furigana": "{残念|ざんねん}ながら、{今回|こんかい}の{旅行|りょこう}には{参加|さんか}できません。",
+        "en": "Unfortunately, I can't join the trip this time.",
+        "zhHant": "很遺憾，我這次沒辦法參加旅行。"
+      },
+      {
+        "ja": "この店は小さいながらも、料理はとてもおいしいです。",
+        "furigana": "この{店|みせ}は{小|ちい}さいながらも、{料理|りょうり}はとてもおいしいです。",
+        "en": "This restaurant is small, but the food is excellent.",
+        "zhHant": "這家店雖然小，菜卻非常好吃。"
+      },
+      {
+        "ja": "体に悪いと知りながら、なかなかたばこがやめられません。",
+        "furigana": "{体|からだ}に{悪|わる}いと{知|し}りながら、なかなかたばこがやめられません。",
+        "en": "Although I know it's bad for me, I just can't seem to quit smoking.",
+        "zhHant": "雖然知道對身體不好，卻怎麼也戒不了菸。"
+      },
+      {
+        "ja": "この子はまだ八歳ながら、大人のように上手にピアノを弾きます。",
+        "furigana": "この{子|こ}はまだ{八歳|はっさい}ながら、{大人|おとな}のように{上手|じょうず}にピアノを{弾|ひ}きます。",
+        "en": "This child is only eight, yet she plays the piano as well as an adult.",
+        "zhHant": "這孩子雖然才八歲，鋼琴卻彈得跟大人一樣好。"
+      }
+    ],
+    "similar": ["n4-g-057", "n4-g-066", "n3-g-036", "n3-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このカメラは（　）ながらも、とてもきれいな写真が撮れます。",
+        "furigana": "このカメラは（　）ながらも、とてもきれいな{写真|しゃしん}が{撮|と}れます。",
+        "options": ["{小|ちい}さく", "{小|ちい}さくて", "{小|ちい}さい", "{小|ちい}さかった"],
+        "answer": 2,
+        "en": "This camera is small, but it takes really beautiful pictures.",
+        "zhHant": "這台相機雖然小，卻能拍出很漂亮的照片。"
+      },
+      {
+        "kind": "form",
+        "ja": "悪いことだと（　）ながら、つい友達のノートを写してしまった。",
+        "furigana": "{悪|わる}いことだと（　）ながら、つい{友達|ともだち}のノートを{写|うつ}してしまった。",
+        "options": ["{知|し}る", "{知|し}り", "{知|し}って", "{知|し}った"],
+        "answer": 1,
+        "en": "Although I knew it was wrong, I ended up copying my friend's notes.",
+        "zhHant": "雖然知道這樣不對，還是忍不住抄了朋友的筆記。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）ながら、明日の試合は雨で中止になりました。",
+        "furigana": "（　）ながら、{明日|あした}の{試合|しあい}は{雨|あめ}で{中止|ちゅうし}になりました。",
+        "options": ["{残念|ざんねん}な", "{残念|ざんねん}", "{残念|ざんねん}に", "{残念|ざんねん}だ"],
+        "answer": 1,
+        "en": "Unfortunately, tomorrow's game has been cancelled because of rain.",
+        "zhHant": "很遺憾，明天的比賽因為下雨取消了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は",
+        "pieces": ["{事故|じこ}の", "ことを", "{知|し}って", "いながら"],
+        "suffix": "、{誰|だれ}にも{話|はな}さなかった。",
+        "en": "Although he knew about the accident, he didn't tell anyone.",
+        "zhHant": "他明明知道那起事故，卻沒有告訴任何人。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-038",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜にもかかわらず",
+    "formation": "V普通形／い形容詞普通形 + にもかかわらず／な形容詞・N（である）+ にもかかわらず",
+    "meaning": {
+      "en": "despite; in spite of; although",
+      "zhHant": "儘管…；雖然…卻…"
+    },
+    "explanation": {
+      "en": "にもかかわらず reports a result that goes against what the first fact would lead you to expect: 雨にもかかわらず、たくさんの人が集まった ('Despite the rain, a lot of people came'). Nouns and な-adjectives attach directly or with である (雨にもかかわらず, 平日であるにもかかわらず), while verbs and い-adjectives use the plain form. It is formal and written: news, reports, speeches and business documents.",
+      "zhHant": "「にもかかわらず」表示結果和前面的事實所預期的相反：「雨にもかかわらず、たくさんの人が集まった」（儘管下雨，還是來了很多人）。名詞和「な」形容詞直接接，或加「である」（「雨にもかかわらず」「平日であるにもかかわらず」）；動詞和「い」形容詞用普通形。屬於正式的書面語，常見於新聞、報告、演講和商業文件。"
+    },
+    "notes": {
+      "en": "It means much the same as のに (N4) but sounds objective and formal, without のに's personal disappointment. Like のに, it is not followed by a request, an invitation or your own intention (✗ 雨にもかかわらず、来てください). Don't put だ before it (✗ 雨だにもかかわらず). Chinese 儘管…還是… is a near match; in conversation, use のに or けど instead.",
+      "zhHant": "意思和 N4 的「のに」差不多，但聽起來客觀、正式，沒有「のに」那種個人的失望感。和「のに」一樣，後面不能接請求、邀約或自己的意志（✗「雨にもかかわらず、来てください」）。前面不能加「だ」（✗「雨だにもかかわらず」）。中文的『儘管…還是…』很接近；日常對話請改用「のに」或「けど」。"
+    },
+    "keys": ["にもかかわらず"],
+    "examples": [
+      {
+        "ja": "雨にもかかわらず、試合を見にたくさんの人が集まりました。",
+        "furigana": "{雨|あめ}にもかかわらず、{試合|しあい}を{見|み}にたくさんの{人|ひと}が{集|あつ}まりました。",
+        "en": "Despite the rain, a lot of people came to watch the game.",
+        "zhHant": "儘管下著雨，還是有很多人來看比賽。"
+      },
+      {
+        "ja": "何度も注意したにもかかわらず、彼はまた同じミスをしました。",
+        "furigana": "{何度|なんど}も{注意|ちゅうい}したにもかかわらず、{彼|かれ}はまた{同|おな}じミスをしました。",
+        "en": "Despite being warned many times, he made the same mistake again.",
+        "zhHant": "儘管提醒過他好幾次，他還是又犯了同樣的錯。"
+      },
+      {
+        "ja": "月曜日にもかかわらず、動物園はとても混んでいました。",
+        "furigana": "{月曜日|げつようび}にもかかわらず、{動物園|どうぶつえん}はとても{混|こ}んでいました。",
+        "en": "Even though it was a Monday, the zoo was very crowded.",
+        "zhHant": "儘管是星期一，動物園還是擠滿了人。"
+      },
+      {
+        "ja": "あんなに準備したにもかかわらず、どうして失敗したのでしょうか。",
+        "furigana": "あんなに{準備|じゅんび}したにもかかわらず、どうして{失敗|しっぱい}したのでしょうか。",
+        "en": "We prepared so thoroughly, so why did it fail?",
+        "zhHant": "儘管做了那麼多準備，為什麼還是失敗了呢？"
+      }
+    ],
+    "similar": ["n4-g-066", "n3-g-037", "n3-g-036", "n5-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）にもかかわらず、会場には大勢の人が集まりました。",
+        "furigana": "（　）にもかかわらず、{会場|かいじょう}には{大勢|おおぜい}の{人|ひと}が{集|あつ}まりました。",
+        "options": ["{大雨|おおあめ}の", "{大雨|おおあめ}", "{大雨|おおあめ}だ", "{大雨|おおあめ}な"],
+        "answer": 1,
+        "en": "Despite the heavy rain, a large crowd gathered at the venue.",
+        "zhHant": "儘管下大雨，會場還是聚集了很多人。"
+      },
+      {
+        "kind": "form",
+        "ja": "十分に注意していた（　）、事故は起きてしまいました。",
+        "furigana": "{十分|じゅうぶん}に{注意|ちゅうい}していた（　）、{事故|じこ}は{起|お}きてしまいました。",
+        "options": ["おかげで", "からこそ", "にもかかわらず", "ために"],
+        "answer": 2,
+        "en": "Despite great care being taken, the accident still happened.",
+        "zhHant": "儘管已經非常小心，事故還是發生了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{熱|ねつ}が",
+        "pieces": ["あった", "にも", "かかわらず", "{会社|かいしゃ}を"],
+        "suffix": "{休|やす}まなかった。",
+        "en": "Despite having a fever, he didn't take the day off work.",
+        "zhHant": "儘管發燒了，他還是沒有請假。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-039",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜一方（で）",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な・である／N + である + 一方（で）",
+    "meaning": {
+      "en": "while; on the other hand; at the same time",
+      "zhHant": "另一方面…；…的同時…"
+    },
+    "explanation": {
+      "en": "一方（で） sets two things side by side to contrast them: two sides of one thing (都会は便利な一方で、家賃が高い 'The city is convenient, but rent is high'), or two different people or things (兄は外で遊ぶのが好きな一方、弟は家で本を読むのが好きだ). It can also mean 'while also doing': 会社で働く一方で、夜は大学で勉強している. At the start of a sentence, 一方、 means 'meanwhile', as heard in the news.",
+      "zhHant": "「一方（で）」把兩件事並列對比：可以是同一件事的兩面（「都会は便利な一方で、家賃が高い」：都市很方便，但房租很貴），也可以是兩個不同的人或事物（「兄は外で遊ぶのが好きな一方、弟は家で本を読むのが好きだ」）。也能表示『在做…的同時，也…』：「会社で働く一方で、夜は大学で勉強している」。放在句首的「一方、」則是『另一方面』，常見於新聞。"
+    },
+    "notes": {
+      "en": "Don't confuse it with 〜一方だ (lesson 2), which means 'more and more'. 反面 is limited to two opposite sides of the same thing, while 一方で can also compare different subjects. It sounds a little formal and is common in writing and news; in casual talk, けど or のに is more usual. Chinese 一方面…另一方面… is a good match.",
+      "zhHant": "不要和第2課表示『越來越…』的「〜一方だ」搞混。「反面」只能用在同一件事相反的兩面，「一方で」則也能比較不同的主體。語氣稍微正式，常見於書面和新聞；輕鬆的對話裡多用「けど」或「のに」。中文的『一方面…另一方面…』很接近。"
+    },
+    "keys": ["一方(で)?"],
+    "examples": [
+      {
+        "ja": "都会の生活は便利な一方で、家賃が高いです。",
+        "furigana": "{都会|とかい}の{生活|せいかつ}は{便利|べんり}な{一方|いっぽう}で、{家賃|やちん}が{高|たか}いです。",
+        "en": "City life is convenient, but the rent is high.",
+        "zhHant": "都市生活很方便，但另一方面房租很貴。"
+      },
+      {
+        "ja": "兄は外で遊ぶのが好きな一方、弟は家で本を読むのが好きです。",
+        "furigana": "{兄|あに}は{外|そと}で{遊|あそ}ぶのが{好|す}きな{一方|いっぽう}、{弟|おとうと}は{家|いえ}で{本|ほん}を{読|よ}むのが{好|す}きです。",
+        "en": "My older brother likes playing outside, whereas my younger brother likes reading at home.",
+        "zhHant": "哥哥喜歡在外面玩，弟弟則喜歡在家看書。"
+      },
+      {
+        "ja": "彼女は会社で働く一方で、夜は大学で勉強しています。",
+        "furigana": "{彼女|かのじょ}は{会社|かいしゃ}で{働|はたら}く{一方|いっぽう}で、{夜|よる}は{大学|だいがく}で{勉強|べんきょう}しています。",
+        "en": "She works at a company while also studying at university at night.",
+        "zhHant": "她在公司上班，同時晚上還在大學念書。"
+      },
+      {
+        "ja": "東京では雨が降っています。一方、大阪では晴れの天気が続いています。",
+        "furigana": "{東京|とうきょう}では{雨|あめ}が{降|ふ}っています。{一方|いっぽう}、{大阪|おおさか}では{晴|は}れの{天気|てんき}が{続|つづ}いています。",
+        "en": "It's raining in Tokyo. Meanwhile, in Osaka the sunny weather continues.",
+        "zhHant": "東京正在下雨；另一方面，大阪則持續晴朗的天氣。"
+      }
+    ],
+    "similar": ["n3-g-040", "n3-g-011", "n5-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町は自然が（　）一方で、買い物には不便です。",
+        "furigana": "この{町|まち}は{自然|しぜん}が（　）{一方|いっぽう}で、{買|か}い{物|もの}には{不便|ふべん}です。",
+        "options": ["{豊|ゆた}かだ", "{豊|ゆた}かの", "{豊|ゆた}かな", "{豊|ゆた}かで"],
+        "answer": 2,
+        "en": "This town is rich in nature, but it's inconvenient for shopping.",
+        "zhHant": "這個小鎮自然環境豐富，但另一方面買東西很不方便。"
+      },
+      {
+        "kind": "form",
+        "ja": "この仕事は給料がいい（　）、休みが少ないです。",
+        "furigana": "この{仕事|しごと}は{給料|きゅうりょう}がいい（　）、{休|やす}みが{少|すく}ないです。",
+        "options": ["おかげで", "{一方|いっぽう}で", "たびに", "ついでに"],
+        "answer": 1,
+        "en": "This job pays well, but there aren't many days off.",
+        "zhHant": "這份工作薪水很好，但另一方面休假很少。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{山田|やまだ}さんは{銀行|ぎんこう}で",
+        "pieces": ["{働|はたら}く", "{一方|いっぽう}", "で", "{小説|しょうせつ}も"],
+        "suffix": "{書|か}いています。",
+        "en": "Mr. Yamada works at a bank and also writes novels.",
+        "zhHant": "山田先生在銀行上班，同時也在寫小說。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-040",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜反面",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な・である／N + である + 反面",
+    "meaning": {
+      "en": "on the other hand (two sides of the same thing)",
+      "zhHant": "另一方面…；（同一件事）…，但相對地…"
+    },
+    "explanation": {
+      "en": "反面 says that one and the same thing has two opposite sides: 一人暮らしは自由な反面、寂しいこともある ('Living alone gives you freedom, but it can also be lonely'). The first half is usually one side (often the good one) and the second half the opposite side. Verbs and い-adjectives use the plain form, and な-adjectives take な.",
+      "zhHant": "「反面」表示同一件事物具有相反的兩面：「一人暮らしは自由な反面、寂しいこともある」（一個人住很自由，但相對地也會覺得寂寞）。前半句通常是其中一面（多半是好的一面），後半句是相反的一面。動詞和「い」形容詞用普通形，「な」形容詞加「な」。"
+    },
+    "notes": {
+      "en": "The subject must be the same on both sides; to contrast two different people, use 一方で (✗ 兄は背が高い反面、弟は低い → 兄は背が高い一方で、弟は低い). It is slightly formal but common when weighing up the pros and cons of something. In Chinese, 反面 is a noun meaning 'the reverse side' or 'a negative example', so read the Japanese 反面 as 但相對地 or 另一方面.",
+      "zhHant": "前後的主體必須相同；要對比兩個不同的人，要用「一方で」（✗「兄は背が高い反面、弟は低い」→「兄は背が高い一方で、弟は低い」）。語氣稍微正式，但評論事物的優缺點時很常用。中文的『反面』是名詞，指『背面』或『反面教材』，所以要把日文的「反面」理解成『但相對地』『另一方面』。"
+    },
+    "keys": ["反面"],
+    "examples": [
+      {
+        "ja": "一人暮らしは自由な反面、寂しく感じることもあります。",
+        "furigana": "{一人|ひとり}{暮|ぐ}らしは{自由|じゆう}な{反面|はんめん}、{寂|さび}しく{感|かん}じることもあります。",
+        "en": "Living alone gives you freedom, but it can also feel lonely.",
+        "zhHant": "一個人住很自由，但相對地有時也會覺得寂寞。"
+      },
+      {
+        "ja": "この薬はよく効く反面、眠くなりやすいです。",
+        "furigana": "この{薬|くすり}はよく{効|き}く{反面|はんめん}、{眠|ねむ}くなりやすいです。",
+        "en": "This medicine works well, but it tends to make you sleepy.",
+        "zhHant": "這個藥很有效，但相對地容易讓人想睡。"
+      },
+      {
+        "ja": "携帯は便利な反面、使いすぎると目が疲れます。",
+        "furigana": "{携帯|けいたい}は{便利|べんり}な{反面|はんめん}、{使|つか}いすぎると{目|め}が{疲|つか}れます。",
+        "en": "Cell phones are convenient, but if you use them too much your eyes get tired.",
+        "zhHant": "手機雖然方便，但用太多眼睛會很累。"
+      },
+      {
+        "ja": "大きな会社は給料が安定している反面、自由が少ないと思いませんか。",
+        "furigana": "{大|おお}きな{会社|かいしゃ}は{給料|きゅうりょう}が{安定|あんてい}している{反面|はんめん}、{自由|じゆう}が{少|すく}ないと{思|おも}いませんか。",
+        "en": "Don't you think big companies offer a stable salary, but less freedom?",
+        "zhHant": "你不覺得大公司的薪水雖然穩定，但相對地比較不自由嗎？"
+      }
+    ],
+    "similar": ["n3-g-039", "n3-g-037", "n5-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この部屋は駅に（　）反面、電車の音が少しうるさいです。",
+        "furigana": "この{部屋|へや}は{駅|えき}に（　）{反面|はんめん}、{電車|でんしゃ}の{音|おと}が{少|すこ}しうるさいです。",
+        "options": ["{近|ちか}くて", "{近|ちか}い", "{近|ちか}く", "{近|ちか}さ"],
+        "answer": 1,
+        "en": "This apartment is close to the station, but the train noise is a bit loud.",
+        "zhHant": "這間房子離車站很近，但相對地電車的聲音有點吵。"
+      },
+      {
+        "kind": "form",
+        "ja": "車があると便利な（　）、お金もかかります。",
+        "furigana": "{車|くるま}があると{便利|べんり}な（　）、お{金|かね}もかかります。",
+        "options": ["おかげで", "とたんに", "{反面|はんめん}", "ついでに"],
+        "answer": 2,
+        "en": "Having a car is convenient, but it also costs money.",
+        "zhHant": "有車雖然方便，但相對地也很花錢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "インターネットは",
+        "pieces": ["{便利|べんり}", "な", "{反面|はんめん}", "{危険|きけん}な"],
+        "suffix": "こともあります。",
+        "en": "The internet is convenient, but it can also be dangerous.",
+        "zhHant": "網路雖然方便，但相對地也有危險的一面。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-041",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜わりに（は）",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + の + わりに（は）",
+    "meaning": {
+      "en": "considering; for (unexpectedly)",
+      "zhHant": "雖然…卻（和預期不同）；以…來說"
+    },
+    "explanation": {
+      "en": "わりに（は） says that the result is not what you would expect from the level of something: この店は値段のわりにおいしい ('This restaurant is good for the price'). The first part is often a degree word such as 値段, 年, 量 or 大きさ, or a clause: あまり勉強しなかったわりには、よくできた ('Considering I didn't study much, I did well'). The surprise can be pleasant or unpleasant, and は adds emphasis.",
+      "zhHant": "「わりに（は）」表示結果和從某種程度所預期的不一樣：「この店は値段のわりにおいしい」（這家店以這個價格來說很好吃）。前面常接「値段」「年」「量」「大きさ」等表示程度的詞，也可以接句子：「あまり勉強しなかったわりには、よくできた」（雖然沒怎麼念書，卻考得不錯）。出乎意料的結果可好可壞，加上「は」語氣更強。"
+    },
+    "notes": {
+      "en": "Compare にしては: わりに measures against a scale or amount (price, age, how much you studied), while にしては takes a fact or category as the standard (小学生にしては, 初めてにしては); わりに also follows adjectives freely. On its own, わりに (or わりと) is an adverb meaning 'fairly' (わりに簡単だ). It is used in speech and writing; Chinese 以…來說 or 相較於… is close.",
+      "zhHant": "請和「にしては」比較：「わりに」是和某種尺度或程度相比（價格、年紀、念書的量），「にしては」則是以某個事實或身分當標準（「小学生にしては」「初めてにしては」）；「わりに」也可以自由地接在形容詞後面。單獨使用的「わりに」（或「わりと」）是副詞，意思是『相當、還算』（「わりに簡単だ」）。口語、書面都能用，中文的『以…來說』『相較於…』很接近。"
+    },
+    "keys": ["わりに(は)?"],
+    "examples": [
+      {
+        "ja": "この店は値段のわりに、料理の量が多いです。",
+        "furigana": "この{店|みせ}は{値段|ねだん}のわりに、{料理|りょうり}の{量|りょう}が{多|おお}いです。",
+        "en": "This restaurant serves big portions for the price.",
+        "zhHant": "這家店以這個價格來說，份量很多。"
+      },
+      {
+        "ja": "兄はたくさん食べるわりには、全然太りません。",
+        "furigana": "{兄|あに}はたくさん{食|た}べるわりには、{全然|ぜんぜん}{太|ふと}りません。",
+        "en": "My older brother eats a lot, yet he never gains any weight.",
+        "zhHant": "哥哥吃那麼多，卻完全不會胖。"
+      },
+      {
+        "ja": "今日のテストは、あまり勉強しなかったわりには、よくできました。",
+        "furigana": "{今日|きょう}のテストは、あまり{勉強|べんきょう}しなかったわりには、よくできました。",
+        "en": "Considering I didn't study much, I did well on today's test.",
+        "zhHant": "雖然沒怎麼念書，今天的考試卻考得不錯。"
+      },
+      {
+        "ja": "あのレストラン、有名なわりにおいしくないと思いませんか。",
+        "furigana": "あのレストラン、{有名|ゆうめい}なわりにおいしくないと{思|おも}いませんか。",
+        "en": "Don't you think that restaurant isn't very good, considering how famous it is?",
+        "zhHant": "你不覺得那家餐廳名氣那麼大，卻不怎麼好吃嗎？"
+      }
+    ],
+    "similar": ["n3-g-042", "n4-g-066", "n3-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "祖母は（　）わりに、とても元気です。",
+        "furigana": "{祖母|そぼ}は（　）わりに、とても{元気|げんき}です。",
+        "options": ["{年|とし}な", "{年|とし}の", "{年|とし}だ", "{年|とし}で"],
+        "answer": 1,
+        "en": "My grandmother is very healthy for her age.",
+        "zhHant": "以奶奶的年紀來說，她非常硬朗。"
+      },
+      {
+        "kind": "form",
+        "ja": "このレストランは、値段が安い（　）おいしいです。",
+        "furigana": "このレストランは、{値段|ねだん}が{安|やす}い（　）おいしいです。",
+        "options": ["わりに", "せいで", "ついでに", "とたんに"],
+        "answer": 0,
+        "en": "This restaurant is tasty, considering how cheap it is.",
+        "zhHant": "這家餐廳價格便宜，卻很好吃。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{弟|おとうと}は",
+        "pieces": ["よく", "{勉強|べんきょう}する", "わりには", "{成績|せいせき}が"],
+        "suffix": "{上|あ}がらない。",
+        "en": "My younger brother studies a lot, but his grades don't improve.",
+        "zhHant": "弟弟雖然很用功，成績卻沒有進步。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-042",
+    "level": "N3",
+    "lesson": 6,
+    "pattern": "〜にしては",
+    "formation": "N／V普通形 + にしては",
+    "meaning": {
+      "en": "for (a …, it is surprisingly)",
+      "zhHant": "以…來說（算是…）；就…而言"
+    },
+    "explanation": {
+      "en": "にしては takes a fact as the standard and says that reality is surprisingly different from what that fact would suggest: 三月にしては寒い ('It's cold for March'). It follows a noun directly or a verb in the plain form: 初めて作ったにしては、よくできている ('For a first attempt, it's very well made'). It is often used to evaluate a person or thing, positively or negatively.",
+      "zhHant": "「にしては」以某個事實為標準，表示實際情況和從這個事實所預期的出乎意料地不同：「三月にしては寒い」（以三月來說算冷）。前面直接接名詞，或接動詞普通形：「初めて作ったにしては、よくできている」（以第一次做來說，做得很好）。常用來評價人或事物，可褒可貶。"
+    },
+    "notes": {
+      "en": "Nouns attach directly, with no の or だ (✗ 子どものにしては). Compare わりに: にしては uses a fact or category (小学生, 初めて, 三月) as the standard, while わりに compares with a degree or amount, and it is わりに that follows adjectives naturally. Because it is an evaluation, using it about superiors (部長にしては…) can sound rude. Chinese 以…來說 matches it closely; it is common in speech.",
+      "zhHant": "名詞直接接，不加「の」或「だ」（✗「子どものにしては」）。請和「わりに」比較：「にしては」是以某個事實或身分（「小学生」「初めて」「三月」）當標準，「わりに」則是和某種程度或份量相比，接形容詞時用「わりに」比較自然。因為是在評價別人，用在上司身上（「部長にしては…」）可能會失禮。中文的『以…來說』很接近；口語中很常用。"
+    },
+    "keys": ["にしては"],
+    "examples": [
+      {
+        "ja": "初めて作ったにしては、このケーキはよくできていますね。",
+        "furigana": "{初|はじ}めて{作|つく}ったにしては、このケーキはよくできていますね。",
+        "en": "For a first attempt, this cake turned out really well.",
+        "zhHant": "以第一次做來說，這個蛋糕做得很好呢。"
+      },
+      {
+        "ja": "三月にしては、今日はずいぶん寒いですね。",
+        "furigana": "{三月|さんがつ}にしては、{今日|きょう}はずいぶん{寒|さむ}いですね。",
+        "en": "It's pretty cold today for March, isn't it?",
+        "zhHant": "以三月來說，今天還真冷呢。"
+      },
+      {
+        "ja": "田中さんは日本に来てまだ一年にしては、日本語がとても上手です。",
+        "furigana": "{田中|たなか}さんは{日本|にほん}に{来|き}てまだ{一年|いちねん}にしては、{日本語|にほんご}がとても{上手|じょうず}です。",
+        "en": "Considering he's only been in Japan for a year, Mr. Tanaka speaks Japanese very well.",
+        "zhHant": "田中先生來日本才一年，日語卻說得非常好。"
+      },
+      {
+        "ja": "旅行から帰ってきたにしては、あまり楽しそうじゃないですね。何かあったんですか。",
+        "furigana": "{旅行|りょこう}から{帰|かえ}ってきたにしては、あまり{楽|たの}しそうじゃないですね。{何|なに}かあったんですか。",
+        "en": "For someone who just got back from a trip, you don't look very happy. Did something happen?",
+        "zhHant": "你才剛旅行回來，看起來卻不怎麼開心呢。發生什麼事了嗎？"
+      }
+    ],
+    "similar": ["n3-g-041", "n3-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）にしては、この子は字がとても上手です。",
+        "furigana": "（　）にしては、この{子|こ}は{字|じ}がとても{上手|じょうず}です。",
+        "options": ["{小学生|しょうがくせい}の", "{小学生|しょうがくせい}だ", "{小学生|しょうがくせい}", "{小学生|しょうがくせい}な"],
+        "answer": 2,
+        "en": "This child's handwriting is very good for an elementary school student.",
+        "zhHant": "以小學生來說，這孩子的字寫得非常好。"
+      },
+      {
+        "kind": "form",
+        "ja": "初めての試合（　）、よく頑張りましたね。",
+        "furigana": "{初|はじ}めての{試合|しあい}（　）、よく{頑張|がんば}りましたね。",
+        "options": ["のくせに", "にしては", "のせいで", "のついでに"],
+        "answer": 1,
+        "en": "For your first match, you did really well.",
+        "zhHant": "以第一次比賽來說，你表現得很好呢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は",
+        "pieces": ["{十二月|じゅうにがつ}", "にしては", "{暖|あたた}か", "すぎる"],
+        "suffix": "ような{気|き}がします。",
+        "en": "I feel like it's much too warm today for December.",
+        "zhHant": "我覺得以十二月來說，今天好像太暖和了。"
+      }
+    ]
+  }
+]

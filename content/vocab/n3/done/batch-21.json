@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "n3-v-1201",
+    "zh": [
+      "中獎",
+      "（猜、擊）中",
+      "成功"
+    ],
+    "ex": {
+      "ja": "くじを引いたら、当たりが出ました。",
+      "furigana": "くじを{引|ひ}いたら、{当|あ}たりが{出|で}ました。",
+      "target": "当たり",
+      "en": "I drew a lottery ticket and got a winner.",
+      "zh": "我抽了籤，結果中獎了。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1202",
+    "zh": [
+      "提高、上升",
+      "增加",
+      "特寫"
+    ],
+    "ex": {
+      "ja": "来月から給料が少しアップします。",
+      "furigana": "{来月|らいげつ}から{給料|きゅうりょう}が{少|すこ}しアップします。",
+      "target": "アップ",
+      "en": "My pay is going up a little from next month.",
+      "zh": "從下個月起，薪水會稍微調漲。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1203",
+    "zh": [
+      "寄給",
+      "以…為收件人"
+    ],
+    "ex": {
+      "ja": "これは社長に宛てた手紙です。",
+      "furigana": "これは{社長|しゃちょう}に{宛|あ}てた{手紙|てがみ}です。",
+      "target": "宛てた",
+      "en": "This is a letter addressed to the company president.",
+      "zh": "這是寫給社長的信。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1204",
+    "zh": [
+      "問卷調查",
+      "問卷"
+    ],
+    "ex": {
+      "ja": "授業の後で、学生にアンケートを書いてもらいました。",
+      "furigana": "{授業|じゅぎょう}の{後|あと}で、{学生|がくせい}にアンケートを{書|か}いてもらいました。",
+      "target": "アンケート",
+      "en": "After class, we had the students fill out a questionnaire.",
+      "zh": "下課後，我們請學生填寫了問卷。"
+    },
+    "tags": [
+      "communication",
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1205",
+    "zh": [
+      "異議",
+      "不同（的意見）"
+    ],
+    "ex": {
+      "ja": "その計画に異を唱える人はいませんでした。",
+      "furigana": "その{計画|けいかく}に{異|い}を{唱|とな}える{人|ひと}はいませんでした。",
+      "target": "異",
+      "en": "No one raised any objection to the plan.",
+      "zh": "沒有人對那個計畫提出異議。"
+    },
+    "tags": [
+      "communication",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1206",
+    "zh": [
+      "心意、心情",
+      "意思、想法",
+      "意志"
+    ],
+    "ex": {
+      "ja": "お世話になった先生に感謝の意を伝えました。",
+      "furigana": "お{世話|せわ}になった{先生|せんせい}に{感謝|かんしゃ}の{意|い}を{伝|つた}えました。",
+      "target": "意",
+      "en": "I expressed my gratitude to the teacher who had looked after me.",
+      "zh": "我向照顧過我的老師表達了感謝之意。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 3,
+    "en": [
+      "feelings, thoughts",
+      "intention, will",
+      "meaning"
+    ],
+    "note": "List hint 'will' covers only one sense; 意 is mostly met in set phrases such as 感謝の意 and 意を決する."
+  },
+  {
+    "id": "n3-v-1207",
+    "zh": [
+      "診所",
+      "（私人開業的）醫院"
+    ],
+    "ex": {
+      "ja": "近所の医院で風邪の薬をもらいました。",
+      "furigana": "{近所|きんじょ}の{医院|いいん}で{風邪|かぜ}の{薬|くすり}をもらいました。",
+      "target": "医院",
+      "en": "I got some cold medicine at the local clinic.",
+      "zh": "我在附近的診所拿了感冒藥。"
+    },
+    "tags": [
+      "health",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1208",
+    "zh": [
+      "憤怒",
+      "生氣"
+    ],
+    "ex": {
+      "ja": "彼の失礼な言葉に、強い怒りを感じました。",
+      "furigana": "{彼|かれ}の{失礼|しつれい}な{言葉|ことば}に、{強|つよ}い{怒|いか}りを{感|かん}じました。",
+      "target": "怒り",
+      "en": "I felt strong anger at his rude words.",
+      "zh": "他無禮的話讓我感到非常憤怒。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1209",
+    "zh": [
+      "瀟灑、有品味",
+      "通情達理、漂亮"
+    ],
+    "ex": {
+      "ja": "あの人は話し方も服装も粋ですね。",
+      "furigana": "あの{人|ひと}は{話|はな}し{方|かた}も{服装|ふくそう}も{粋|いき}ですね。",
+      "target": "粋",
+      "en": "That person is so stylish, both in how they talk and how they dress.",
+      "zh": "那個人無論說話還是穿著都很瀟灑呢。"
+    },
+    "tags": [
+      "describing",
+      "culture"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1210",
+    "zh": [
+      "固執、倔強",
+      "骨氣",
+      "心術、脾氣"
+    ],
+    "ex": {
+      "ja": "弟は意地を張って、なかなか謝ろうとしません。",
+      "furigana": "{弟|おとうと}は{意地|いじ}を{張|は}って、なかなか{謝|あやま}ろうとしません。",
+      "target": "意地",
+      "en": "My little brother is being stubborn and just won't apologize.",
+      "zh": "弟弟在鬧彆扭，怎麼樣都不肯道歉。"
+    },
+    "tags": [
+      "feelings",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1211",
+    "zh": [
+      "依然",
+      "仍然"
+    ],
+    "ex": {
+      "ja": "事故の原因は依然としてわかっていません。",
+      "furigana": "{事故|じこ}の{原因|げんいん}は{依然|いぜん}としてわかっていません。",
+      "target": "依然",
+      "en": "The cause of the accident is still unknown.",
+      "zh": "事故的原因仍然不明。"
+    },
+    "tags": [
+      "time",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1212",
+    "zh": [
+      "損傷",
+      "弄壞",
+      "使…受損"
+    ],
+    "ex": {
+      "ja": "毎日ドライヤーを使うと、髪を傷めますよ。",
+      "furigana": "{毎日|まいにち}ドライヤーを{使|つか}うと、{髪|かみ}を{傷|いた}めますよ。",
+      "target": "傷めます",
+      "en": "Using a hair dryer every day will damage your hair.",
+      "zh": "每天用吹風機會傷頭髮喔。"
+    },
+    "tags": [
+      "daily",
+      "body"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1213",
+    "zh": [
+      "炒",
+      "翻炒"
+    ],
+    "ex": {
+      "ja": "野菜と肉をフライパンで炒めます。",
+      "furigana": "{野菜|やさい}と{肉|にく}をフライパンで{炒|いた}めます。",
+      "target": "炒めます",
+      "en": "I stir-fry the vegetables and meat in a frying pan.",
+      "zh": "把蔬菜和肉放進平底鍋裡炒。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1214",
+    "zh": [
+      "一帶",
+      "整個地區"
+    ],
+    "ex": {
+      "ja": "大雨のため、この辺り一帯が停電しました。",
+      "furigana": "{大雨|おおあめ}のため、この{辺|あた}り{一帯|いったい}が{停電|ていでん}しました。",
+      "target": "一帯",
+      "en": "Because of the heavy rain, there was a power outage across this whole area.",
+      "zh": "因為大雨，這附近一帶都停電了。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1215",
+    "zh": [
+      "（人事）調動",
+      "調職"
+    ],
+    "ex": {
+      "ja": "四月から大阪の支店に異動することになりました。",
+      "furigana": "{四月|しがつ}から{大阪|おおさか}の{支店|してん}に{異動|いどう}することになりました。",
+      "target": "異動",
+      "en": "I'm being transferred to the Osaka branch from April.",
+      "zh": "我四月起要調到大阪分店了。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1216",
+    "zh": [
+      "衣服",
+      "衣料"
+    ],
+    "ex": {
+      "ja": "このデパートの三階は衣料品の売り場です。",
+      "furigana": "このデパートの{三階|さんがい}は{衣料|いりょう}{品|ひん}の{売|う}り{場|ば}です。",
+      "target": "衣料",
+      "en": "The third floor of this department store sells clothing.",
+      "zh": "這家百貨公司的三樓是服飾賣場。"
+    },
+    "tags": [
+      "clothing",
+      "shopping"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1217",
+    "zh": [
+      "漩渦",
+      "渦流"
+    ],
+    "ex": {
+      "ja": "川の真ん中に大きな渦ができていました。",
+      "furigana": "{川|かわ}の{真|ま}ん{中|なか}に{大|おお}きな{渦|うず}ができていました。",
+      "target": "渦",
+      "en": "A big whirlpool had formed in the middle of the river.",
+      "zh": "河中央形成了一個大漩渦。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1218",
+    "zh": [
+      "被埋住",
+      "填滿、佔滿"
+    ],
+    "ex": {
+      "ja": "週末の予定は、もう全部埋まっています。",
+      "furigana": "{週末|しゅうまつ}の{予定|よてい}は、もう{全部|ぜんぶ}{埋|う}まっています。",
+      "target": "埋まって",
+      "en": "My weekend is already completely booked up.",
+      "zh": "週末的行程已經全部排滿了。"
+    },
+    "tags": [
+      "daily",
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1219",
+    "zh": [
+      "生（孩子）",
+      "產下",
+      "產生"
+    ],
+    "ex": {
+      "ja": "姉は先月、元気な女の子を産みました。",
+      "furigana": "{姉|あね}は{先月|せんげつ}、{元気|げんき}な{女|おんな}の{子|こ}を{産|う}みました。",
+      "target": "産みました",
+      "en": "My older sister gave birth to a healthy baby girl last month.",
+      "zh": "我姊姊上個月生了一個健康的女嬰。"
+    },
+    "tags": [
+      "family",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1220",
+    "zh": [
+      "緣分",
+      "關係、因緣"
+    ],
+    "ex": {
+      "ja": "ご縁があったら、またどこかでお会いしましょう。",
+      "furigana": "ご{縁|えん}があったら、またどこかでお{会|あ}いしましょう。",
+      "target": "縁",
+      "en": "If fate allows, let's meet again somewhere.",
+      "zh": "有緣的話，我們再在某個地方見面吧。"
+    },
+    "tags": [
+      "people",
+      "abstract"
+    ],
+    "freq": 2,
+    "en": [
+      "fate (that brings people together)",
+      "relationship, connection, tie",
+      "chance, opportunity"
+    ]
+  },
+  {
+    "id": "n3-v-1221",
+    "zh": [
+      "尾巴",
+      "尾端"
+    ],
+    "ex": {
+      "ja": "犬はうれしそうに尾を振っていました。",
+      "furigana": "{犬|いぬ}はうれしそうに{尾|お}を{振|ふ}っていました。",
+      "target": "尾",
+      "en": "The dog was happily wagging its tail.",
+      "zh": "狗開心地搖著尾巴。"
+    },
+    "tags": [
+      "animals",
+      "body"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1222",
+    "zh": [
+      "背負",
+      "承擔（責任）",
+      "受（傷）"
+    ],
+    "ex": {
+      "ja": "リーダーはチームの結果に責任を負います。",
+      "furigana": "リーダーはチームの{結果|けっか}に{責任|せきにん}を{負|お}います。",
+      "target": "負います",
+      "en": "The leader takes responsibility for the team's results.",
+      "zh": "領導者要對團隊的成果負責。"
+    },
+    "tags": [
+      "work",
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1223",
+    "zh": [
+      "延誤、誤點",
+      "落後"
+    ],
+    "ex": {
+      "ja": "電車の遅れで、会議に間に合いませんでした。",
+      "furigana": "{電車|でんしゃ}の{遅|おく}れで、{会議|かいぎ}に{間|ま}に{合|あ}いませんでした。",
+      "target": "遅れ",
+      "en": "Because the train was late, I didn't make it to the meeting on time.",
+      "zh": "因為電車誤點，我沒趕上會議。"
+    },
+    "tags": [
+      "transport",
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1224",
+    "zh": [
+      "教誨、教導",
+      "教義"
+    ],
+    "ex": {
+      "ja": "祖母の教えを、今でも大切に守っています。",
+      "furigana": "{祖母|そぼ}の{教|おし}えを、{今|いま}でも{大切|たいせつ}に{守|まも}っています。",
+      "target": "教え",
+      "en": "I still faithfully follow what my grandmother taught me.",
+      "zh": "我到現在仍珍惜並遵守著祖母的教誨。"
+    },
+    "tags": [
+      "family",
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1225",
+    "zh": [
+      "驚訝",
+      "吃驚",
+      "驚奇"
+    ],
+    "ex": {
+      "ja": "二人が結婚すると聞いて、驚きを隠せませんでした。",
+      "furigana": "{二人|ふたり}が{結婚|けっこん}すると{聞|き}いて、{驚|おどろ}きを{隠|かく}せませんでした。",
+      "target": "驚き",
+      "en": "When I heard the two of them were getting married, I couldn't hide my surprise.",
+      "zh": "聽說他們兩人要結婚，我掩飾不住驚訝。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1226",
+    "zh": [
+      "織",
+      "編織（布）"
+    ],
+    "ex": {
+      "ja": "この布は、村の女性たちが手で織ったものです。",
+      "furigana": "この{布|ぬの}は、{村|むら}の{女性|じょせい}たちが{手|て}で{織|お}ったものです。",
+      "target": "織った",
+      "en": "This cloth was woven by hand by the women of the village.",
+      "zh": "這塊布是村裡的婦女們用手織的。"
+    },
+    "tags": [
+      "culture",
+      "clothing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1227",
+    "zh": [
+      "缺乏、欠缺",
+      "弄缺、缺損"
+    ],
+    "ex": {
+      "ja": "注意を欠いた運転が、事故の原因になりました。",
+      "furigana": "{注意|ちゅうい}を{欠|か}いた{運転|うんてん}が、{事故|じこ}の{原因|げんいん}になりました。",
+      "target": "欠いた",
+      "en": "Careless driving was the cause of the accident.",
+      "zh": "疏忽大意的駕駛導致了事故。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1228",
+    "zh": [
+      "角、角度",
+      "（數學）角"
+    ],
+    "ex": {
+      "ja": "三角形の三つの角を足すと、180度になります。",
+      "furigana": "{三角形|さんかくけい}の{三|みっ}つの{角|かく}を{足|た}すと、180{度|ど}になります。",
+      "target": "角",
+      "en": "The three angles of a triangle add up to 180 degrees.",
+      "zh": "三角形的三個角加起來是180度。"
+    },
+    "tags": [
+      "numbers",
+      "school"
+    ],
+    "freq": 3,
+    "note": "Different word from N5 角 (かど, corner)."
+  },
+  {
+    "id": "n3-v-1229",
+    "zh": [
+      "核心",
+      "（原子）核、細胞核",
+      "果核"
+    ],
+    "ex": {
+      "ja": "彼女はこのチームの核となる選手です。",
+      "furigana": "{彼女|かのじょ}はこのチームの{核|かく}となる{選手|せんしゅ}です。",
+      "target": "核",
+      "en": "She is the core player of this team.",
+      "zh": "她是這支隊伍的核心選手。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1230",
+    "zh": [
+      "等級、地位",
+      "品格、格調"
+    ],
+    "ex": {
+      "ja": "プロの選手は、私たちとは格が違います。",
+      "furigana": "プロの{選手|せんしゅ}は、{私|わたし}たちとは{格|かく}が{違|ちが}います。",
+      "target": "格",
+      "en": "Professional players are in a completely different league from us.",
+      "zh": "職業選手跟我們根本不是同一個等級。"
+    },
+    "tags": [
+      "describing",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1231",
+    "zh": [
+      "學歷"
+    ],
+    "ex": {
+      "ja": "この会社では、学歴より経験が大切にされています。",
+      "furigana": "この{会社|かいしゃ}では、{学歴|がくれき}より{経験|けいけん}が{大切|たいせつ}にされています。",
+      "target": "学歴",
+      "en": "At this company, experience counts for more than academic background.",
+      "zh": "這家公司比起學歷更重視經驗。"
+    },
+    "tags": [
+      "school",
+      "work"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1232",
+    "zh": [
+      "跑",
+      "奔跑",
+      "疾馳"
+    ],
+    "ex": {
+      "ja": "子どもたちが元気に校庭を駆けていきました。",
+      "furigana": "{子|こ}どもたちが{元気|げんき}に{校庭|こうてい}を{駆|か}けていきました。",
+      "target": "駆けて",
+      "en": "The children ran energetically across the schoolyard.",
+      "zh": "孩子們精神飽滿地跑過操場。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1233",
+    "zh": [
+      "打賭",
+      "賭上",
+      "孤注一擲"
+    ],
+    "ex": {
+      "ja": "彼はこの試合に選手生命を賭けています。",
+      "furigana": "{彼|かれ}はこの{試合|しあい}に{選手|せんしゅ}{生命|せいめい}を{賭|か}けています。",
+      "target": "賭けて",
+      "en": "He's staking his whole career as an athlete on this match.",
+      "zh": "他把自己的運動員生涯都賭在這場比賽上。"
+    },
+    "tags": [
+      "hobbies",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1234",
+    "zh": [
+      "課題、作業",
+      "（待解決的）問題",
+      "題目"
+    ],
+    "ex": {
+      "ja": "夏休みの課題が、まだ半分も終わっていません。",
+      "furigana": "{夏休|なつやす}みの{課題|かだい}が、まだ{半分|はんぶん}も{終|お}わっていません。",
+      "target": "課題",
+      "en": "I haven't even finished half of my summer vacation assignments yet.",
+      "zh": "暑假作業我連一半都還沒寫完。"
+    },
+    "tags": [
+      "school",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1235",
+    "zh": [
+      "收拾、整理",
+      "（工作的）處理完畢"
+    ],
+    "ex": {
+      "ja": "パーティーの後、みんなで片付けをしました。",
+      "furigana": "パーティーの{後|あと}、みんなで{片付|かたづ}けをしました。",
+      "target": "片付け",
+      "en": "After the party, everyone helped tidy up.",
+      "zh": "派對結束後，大家一起收拾了。"
+    },
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1236",
+    "zh": [
+      "考慮進去、納入",
+      "調味"
+    ],
+    "ex": {
+      "ja": "成績は、テストの点に授業態度を加味して決めます。",
+      "furigana": "{成績|せいせき}は、テストの{点|てん}に{授業|じゅぎょう}{態度|たいど}を{加味|かみ}して{決|き}めます。",
+      "target": "加味して",
+      "en": "Grades are decided from test scores, taking class attitude into account as well.",
+      "zh": "成績是以考試分數為基礎，再考量上課態度來決定的。"
+    },
+    "tags": [
+      "abstract",
+      "school"
+    ],
+    "freq": 3,
+    "en": [
+      "taking into account",
+      "adding (an element)",
+      "seasoning, flavoring"
+    ],
+    "note": "Imported glosses give only the literal 'seasoning'; in modern use 加味 almost always means 'taking (something) into account'."
+  },
+  {
+    "id": "n3-v-1237",
+    "zh": [
+      "借（的東西）",
+      "欠債",
+      "人情債"
+    ],
+    "ex": {
+      "ja": "彼には前に助けてもらった借りがあります。",
+      "furigana": "{彼|かれ}には{前|まえ}に{助|たす}けてもらった{借|か}りがあります。",
+      "target": "借り",
+      "en": "I owe him one, since he helped me before.",
+      "zh": "他以前幫過我，我欠他一份人情。"
+    },
+    "tags": [
+      "people",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1238",
+    "zh": [
+      "打獵、狩獵",
+      "（採果、賞楓等）郊遊活動"
+    ],
+    "ex": {
+      "ja": "秋になると、山へ紅葉狩りに行く人が増えます。",
+      "furigana": "{秋|あき}になると、{山|やま}へ{紅葉|もみじ}{狩|が}りに{行|い}く{人|ひと}が{増|ふ}えます。",
+      "target": "狩り",
+      "en": "When autumn comes, more people head to the mountains to view the autumn leaves.",
+      "zh": "到了秋天，去山上賞楓的人就會變多。"
+    },
+    "tags": [
+      "hobbies",
+      "nature"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1239",
+    "zh": [
+      "管子",
+      "管道"
+    ],
+    "ex": {
+      "ja": "古い水道管が壊れて、水が漏れています。",
+      "furigana": "{古|ふる}い{水道|すいどう}{管|かん}が{壊|こわ}れて、{水|みず}が{漏|も}れています。",
+      "target": "管",
+      "en": "An old water pipe broke, and water is leaking.",
+      "zh": "老舊的水管破了，正在漏水。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 3,
+    "note": "Read かん mainly in compounds (水道管, 血管); on its own 管 is usually くだ (n3-v-0778)."
+  },
+  {
+    "id": "n3-v-1240",
+    "zh": [
+      "（接尾）…觀",
+      "看法、觀點"
+    ],
+    "ex": {
+      "ja": "一年間の留学で、私の人生観は大きく変わりました。",
+      "furigana": "{一年間|いちねんかん}の{留学|りゅうがく}で、{私|わたし}の{人生|じんせい}{観|かん}は{大|おお}きく{変|か}わりました。",
+      "target": "観",
+      "en": "A year of studying abroad completely changed my outlook on life.",
+      "zh": "一年的留學讓我的人生觀有了很大的改變。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1241",
+    "zh": [
+      "癌症"
+    ],
+    "ex": {
+      "ja": "早く見つかったので、祖父のがんは手術で治りました。",
+      "furigana": "{早|はや}く{見|み}つかったので、{祖父|そふ}のがんは{手術|しゅじゅつ}で{治|なお}りました。",
+      "target": "がん",
+      "en": "Because it was found early, my grandfather's cancer was cured with surgery.",
+      "zh": "因為發現得早，爺爺的癌症動手術就治好了。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1242",
+    "zh": [
+      "出版",
+      "發行"
+    ],
+    "ex": {
+      "ja": "この雑誌は1980年から毎月刊行されています。",
+      "furigana": "この{雑誌|ざっし}は1980{年|ねん}から{毎月|まいつき}{刊行|かんこう}されています。",
+      "target": "刊行",
+      "en": "This magazine has been published monthly since 1980.",
+      "zh": "這本雜誌從1980年起每月發行。"
+    },
+    "tags": [
+      "culture",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1243",
+    "zh": [
+      "慣例",
+      "老規矩"
+    ],
+    "ex": {
+      "ja": "年末に取引先へあいさつに行くのは、この業界の慣行です。",
+      "furigana": "{年末|ねんまつ}に{取引先|とりひきさき}へあいさつに{行|い}くのは、この{業界|ぎょうかい}の{慣行|かんこう}です。",
+      "target": "慣行",
+      "en": "Visiting clients at the end of the year to pay your respects is customary practice in this industry.",
+      "zh": "年底去拜訪客戶問候，是這個業界的慣例。"
+    },
+    "tags": [
+      "work",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1244",
+    "zh": [
+      "歡呼聲"
+    ],
+    "ex": {
+      "ja": "ゴールが決まると、スタジアムに大きな歓声が上がりました。",
+      "furigana": "ゴールが{決|き}まると、スタジアムに{大|おお}きな{歓声|かんせい}が{上|あ}がりました。",
+      "target": "歓声",
+      "en": "When the goal went in, a huge cheer rose up in the stadium.",
+      "zh": "一進球，體育場裡就響起了熱烈的歡呼聲。"
+    },
+    "tags": [
+      "hobbies",
+      "feelings"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1245",
+    "zh": [
+      "官僚",
+      "政府官員"
+    ],
+    "ex": {
+      "ja": "父は国の官僚として、長年働いてきました。",
+      "furigana": "{父|ちち}は{国|くに}の{官僚|かんりょう}として、{長年|ながねん}{働|はたら}いてきました。",
+      "target": "官僚",
+      "en": "My father has worked for many years as a government official.",
+      "zh": "我父親多年來一直是中央政府的官員。"
+    },
+    "tags": [
+      "society",
+      "work"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1246",
+    "zh": [
+      "器官"
+    ],
+    "ex": {
+      "ja": "肺は呼吸をするための大切な器官です。",
+      "furigana": "{肺|はい}は{呼吸|こきゅう}をするための{大切|たいせつ}な{器官|きかん}です。",
+      "target": "器官",
+      "en": "The lungs are important organs for breathing.",
+      "zh": "肺是用來呼吸的重要器官。"
+    },
+    "tags": [
+      "body",
+      "health"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1247",
+    "zh": [
+      "季刊"
+    ],
+    "ex": {
+      "ja": "この雑誌は季刊なので、年に四回しか出ません。",
+      "furigana": "この{雑誌|ざっし}は{季刊|きかん}なので、{年|ねん}に{四回|よんかい}しか{出|で}ません。",
+      "target": "季刊",
+      "en": "This magazine is a quarterly, so it only comes out four times a year.",
+      "zh": "這本雜誌是季刊，所以一年只出四期。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1248",
+    "zh": [
+      "起源",
+      "由來"
+    ],
+    "ex": {
+      "ja": "この祭りの起源は、四百年以上前だと言われています。",
+      "furigana": "この{祭|まつ}りの{起源|きげん}は、{四百年|よんひゃくねん}{以上|いじょう}{前|まえ}だと{言|い}われています。",
+      "target": "起源",
+      "en": "The origins of this festival are said to go back more than 400 years.",
+      "zh": "據說這個祭典的起源可以追溯到四百多年前。"
+    },
+    "tags": [
+      "culture",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1249",
+    "zh": [
+      "構造、機制",
+      "機構、組織"
+    ],
+    "ex": {
+      "ja": "時計の中の機構は、とても複雑です。",
+      "furigana": "{時計|とけい}の{中|なか}の{機構|きこう}は、とても{複雑|ふくざつ}です。",
+      "target": "機構",
+      "en": "The mechanism inside a clock is very complicated.",
+      "zh": "時鐘內部的構造非常複雜。"
+    },
+    "tags": [
+      "technology",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1250",
+    "zh": [
+      "建立（關係、地位等）",
+      "修築"
+    ],
+    "ex": {
+      "ja": "新しい職場の人たちと、いい関係を築きたいです。",
+      "furigana": "{新|あたら}しい{職場|しょくば}の{人|ひと}たちと、いい{関係|かんけい}を{築|きず}きたいです。",
+      "target": "築きたい",
+      "en": "I want to build good relationships with the people at my new workplace.",
+      "zh": "我想和新職場的同事建立良好的關係。"
+    },
+    "tags": [
+      "people",
+      "work"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1251",
+    "zh": [
+      "管制",
+      "限制、規定"
+    ],
+    "ex": {
+      "ja": "マラソン大会のため、駅前で交通規制が行われます。",
+      "furigana": "マラソン{大会|たいかい}のため、{駅前|えきまえ}で{交通|こうつう}{規制|きせい}が{行|おこな}われます。",
+      "target": "規制",
+      "en": "Because of the marathon, traffic restrictions will be in place in front of the station.",
+      "zh": "因為舉辦馬拉松比賽，車站前會實施交通管制。"
+    },
+    "tags": [
+      "society",
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1252",
+    "zh": [
+      "丘陵"
+    ],
+    "ex": {
+      "ja": "町の北側には、なだらかな丘陵が広がっています。",
+      "furigana": "{町|まち}の{北側|きたがわ}には、なだらかな{丘陵|きゅうりょう}が{広|ひろ}がっています。",
+      "target": "丘陵",
+      "en": "Gentle rolling hills stretch out to the north of the town.",
+      "zh": "小鎮的北邊是一片平緩的丘陵。"
+    },
+    "tags": [
+      "nature",
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1253",
+    "zh": [
+      "協商",
+      "商議"
+    ],
+    "ex": {
+      "ja": "両国は問題を解決するために協議を続けています。",
+      "furigana": "{両国|りょうこく}は{問題|もんだい}を{解決|かいけつ}するために{協議|きょうぎ}を{続|つづ}けています。",
+      "target": "協議",
+      "en": "The two countries are continuing talks to resolve the issue.",
+      "zh": "兩國為了解決問題持續進行協商。"
+    },
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1254",
+    "zh": [
+      "享受",
+      "享有"
+    ],
+    "ex": {
+      "ja": "今の若者は、親の世代より自由を享受しています。",
+      "furigana": "{今|いま}の{若者|わかもの}は、{親|おや}の{世代|せだい}より{自由|じゆう}を{享受|きょうじゅ}しています。",
+      "target": "享受",
+      "en": "Young people today enjoy more freedom than their parents' generation did.",
+      "zh": "現在的年輕人比父母那一代享有更多自由。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1255",
+    "zh": [
+      "協調",
+      "合作"
+    ],
+    "ex": {
+      "ja": "チームで働くときは、周りの人と協調することが大切です。",
+      "furigana": "チームで{働|はたら}くときは、{周|まわ}りの{人|ひと}と{協調|きょうちょう}することが{大切|たいせつ}です。",
+      "target": "協調",
+      "en": "When working in a team, it's important to cooperate with the people around you.",
+      "zh": "團隊工作時，和周遭的人互相配合很重要。"
+    },
+    "tags": [
+      "work",
+      "people"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1256",
+    "zh": [
+      "段落、告一段落之處",
+      "限度、止境"
+    ],
+    "ex": {
+      "ja": "きりのいいところで、少し休憩しましょう。",
+      "furigana": "きりのいいところで、{少|すこ}し{休憩|きゅうけい}しましょう。",
+      "target": "きり",
+      "en": "Let's take a short break when we get to a good stopping point.",
+      "zh": "做到一個段落時，我們稍微休息一下吧。"
+    },
+    "tags": [
+      "time",
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1257",
+    "zh": [
+      "細菌",
+      "病菌"
+    ],
+    "ex": {
+      "ja": "料理の前には、石けんで手を洗って菌を落としましょう。",
+      "furigana": "{料理|りょうり}の{前|まえ}には、{石|せっ}けんで{手|て}を{洗|あら}って{菌|きん}を{落|お}としましょう。",
+      "target": "菌",
+      "en": "Before cooking, wash your hands with soap to get rid of germs.",
+      "zh": "做菜前，用肥皂洗手把細菌洗掉吧。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1258",
+    "zh": [
+      "近視"
+    ],
+    "ex": {
+      "ja": "スマホの使いすぎで、近視になる子どもが増えています。",
+      "furigana": "スマホの{使|つか}いすぎで、{近視|きんし}になる{子|こ}どもが{増|ふ}えています。",
+      "target": "近視",
+      "en": "More and more children are becoming nearsighted from using smartphones too much.",
+      "zh": "因為過度使用智慧型手機，近視的孩子越來越多。"
+    },
+    "tags": [
+      "health",
+      "body"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1259",
+    "zh": [
+      "痛苦、辛苦",
+      "苦惱、負擔"
+    ],
+    "ex": {
+      "ja": "料理が好きなので、毎日作るのも苦になりません。",
+      "furigana": "{料理|りょうり}が{好|す}きなので、{毎日|まいにち}{作|つく}るのも{苦|く}になりません。",
+      "target": "苦",
+      "en": "I like cooking, so making meals every day isn't a burden at all.",
+      "zh": "我喜歡做菜，所以每天煮也不覺得辛苦。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1260",
+    "zh": [
+      "群",
+      "群體"
+    ],
+    "ex": {
+      "ja": "彼女の成績は、クラスの中で群を抜いています。",
+      "furigana": "{彼女|かのじょ}の{成績|せいせき}は、クラスの{中|なか}で{群|ぐん}を{抜|ぬ}いています。",
+      "target": "群",
+      "en": "Her grades are by far the best in the class.",
+      "zh": "她的成績在班上遙遙領先。"
+    },
+    "tags": [
+      "describing",
+      "abstract"
+    ],
+    "freq": 3
+  }
+]

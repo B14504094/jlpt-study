@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n3-g-008",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜ところに／〜ところへ／〜ところを",
+    "formation": "V辞書形／Vている／Vた形 + ところに・ところへ・ところを",
+    "meaning": {
+      "en": "just when …; (be seen or caught) in the middle of …",
+      "zhHant": "正當…的時候；正在…時（被…）"
+    },
+    "explanation": {
+      "en": "Here ところ is a moment in an action. 〜ところに／〜ところへ says that just at that moment someone came or something happened that affected the situation: 出かけようとしているところに電話がかかってきた ('just as I was about to go out, the phone rang'). 〜ところを says that someone saw, caught or helped you at that moment: 寝ているところを先生に見られた ('the teacher saw me sleeping'). The verb before ところ is in the dictionary, ている or た form, depending on the moment.",
+      "zhHant": "這裡的「ところ」指的是動作進行中的某個時間點。「〜ところに／〜ところへ」表示就在那個時候，有人來了或發生了某件事，影響到當時的狀況：「出かけようとしているところに電話がかかってきた」（正要出門的時候，電話打來了）。「〜ところを」則表示在那個時候被人看見、抓到或幫助：「寝ているところを先生に見られた」（睡覺的樣子被老師看到了）。「ところ」前面依時間點的不同，接辭書形、「ている」形或「た」形。"
+    },
+    "notes": {
+      "en": "After ところに／へ the verb is usually one of arriving or happening (来る, 帰ってくる, 電話がかかってくる); after ところを it is a verb that acts on the person, such as 見る, 見つける, 助ける or 起こす, often in the passive. N4 〜ところだ only describes your own situation (今、出かけるところです), while these forms bring in an outside event. お忙しいところ(を)すみません is a fixed polite phrase for apologizing for taking someone's time.",
+      "zhHant": "「ところに／へ」後面多半是表示到來或發生的動詞（「来る」「帰ってくる」「電話がかかってくる」）；「ところを」後面則是對人產生作用的動詞，例如「見る」「見つける」「助ける」「起こす」，而且常用被動形。N4的「〜ところだ」只是說明自己的狀況（「今、出かけるところです」），這裡的用法則是帶出外來的事件。「お忙しいところ（を）すみません」是佔用對方時間時常用的客套話。"
+    },
+    "keys": ["ところ[にへを]"],
+    "examples": [
+      {
+        "ja": "出かけようとしているところに、友達から電話がかかってきました。",
+        "furigana": "{出|で}かけようとしているところに、{友達|ともだち}から{電話|でんわ}がかかってきました。",
+        "en": "Just as I was about to go out, a friend called me.",
+        "zhHant": "我正要出門的時候，朋友打電話來了。"
+      },
+      {
+        "ja": "道に迷って困っているところへ、親切な人が声をかけてくれました。",
+        "furigana": "{道|みち}に{迷|まよ}って{困|こま}っているところへ、{親切|しんせつ}な{人|ひと}が{声|こえ}をかけてくれました。",
+        "en": "Just when I was lost and didn't know what to do, a kind person came up and spoke to me.",
+        "zhHant": "我迷了路正不知所措的時候，有位好心人過來跟我搭話。"
+      },
+      {
+        "ja": "授業中に寝ているところを、先生に見られてしまいました。",
+        "furigana": "{授業|じゅぎょう}{中|ちゅう}に{寝|ね}ているところを、{先生|せんせい}に{見|み}られてしまいました。",
+        "en": "The teacher caught me sleeping in class.",
+        "zhHant": "上課時睡覺被老師看到了。"
+      },
+      {
+        "ja": "お忙しいところをすみません。少しよろしいでしょうか。",
+        "furigana": "お{忙|いそが}しいところをすみません。{少|すこ}しよろしいでしょうか。",
+        "en": "Sorry to bother you when you're busy. Do you have a moment?",
+        "zhHant": "百忙之中打擾您，不好意思。可以耽誤您一點時間嗎？"
+      }
+    ],
+    "similar": ["n4-g-058", "n3-g-002", "n3-g-013"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "夜中にケーキを食べているところ（　）、母に見られてしまいました。",
+        "furigana": "{夜中|よなか}にケーキを{食|た}べているところ（　）、{母|はは}に{見|み}られてしまいました。",
+        "options": ["へ", "を", "の", "と"],
+        "answer": 1,
+        "en": "My mother caught me eating cake in the middle of the night.",
+        "zhHant": "我半夜在吃蛋糕的時候，被媽媽看到了。"
+      },
+      {
+        "kind": "form",
+        "ja": "ちょうど家を（　）ところに、雨が降ってきました。",
+        "furigana": "ちょうど{家|いえ}を（　）ところに、{雨|あめ}が{降|ふ}ってきました。",
+        "options": ["{出|で}よう", "{出|で}て", "{出|で}ない", "{出|で}る"],
+        "answer": 3,
+        "en": "It started to rain just as I was about to leave the house.",
+        "zhHant": "我正要出門的時候，就下起雨來了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "ちょうど{晩|ばん}ご{飯|はん}を",
+        "pieces": ["{食|た}べて", "いる", "ところへ", "{父|ちち}が"],
+        "suffix": "{帰|かえ}ってきました。",
+        "en": "My father came home just as we were eating dinner.",
+        "zhHant": "我們正在吃晚餐的時候，爸爸剛好回來了。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-009",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜かける／〜かけの",
+    "formation": "Vます形 + かける／かけだ；Vます形 + かけの + N",
+    "meaning": {
+      "en": "half-done; start to … but not finish; be about to",
+      "zhHant": "做到一半；…了一半（還沒完成）；差點…"
+    },
+    "explanation": {
+      "en": "〜かける means an action has started but stopped partway: 言いかけてやめた ('started to say something and stopped'). かけの + noun describes something left unfinished: 読みかけの本 ('a half-read book'), 飲みかけのコーヒー ('a half-finished coffee'). With verbs of change such as 忘れる, 消える or 死ぬ, it means something was about to happen or had partly happened: 忘れかけていた約束 ('a promise I had almost forgotten').",
+      "zhHant": "「〜かける」表示動作已經開始，但做到一半就停了：「言いかけてやめた」（話說到一半就不說了）。「かけの＋名詞」描述做到一半、還沒完成的東西：「読みかけの本」（看到一半的書）、「飲みかけのコーヒー」（喝了一半的咖啡）。接「忘れる」「消える」「死ぬ」等表示變化的動詞時，表示快要發生或已經發生了一部分：「忘れかけていた約束」（差點忘記的約定）。"
+    },
+    "notes": {
+      "en": "N4 〜はじめる focuses on the start of an action, while かける stresses that it was left unfinished. Chinese speakers can think of …到一半, and English speakers of 'half-eaten, half-read'. Don't confuse it with the verb かける (to hang, to make a phone call) or with 出かける. Neutral; common in speech and writing.",
+      "zhHant": "N4的「〜はじめる」著重在動作的開始，「かける」則強調做到一半沒有完成。可以聯想中文的『…到一半』，英文的 half-eaten、half-read。不要和動詞「かける」（掛、打電話）或「出かける」搞混。語體中性，口語和書面語都常用。"
+    },
+    "keys": ["かけ"],
+    "examples": [
+      {
+        "ja": "机の上に、読みかけの雑誌が置いてあります。",
+        "furigana": "{机|つくえ}の{上|うえ}に、{読|よ}みかけの{雑誌|ざっし}が{置|お}いてあります。",
+        "en": "There's a half-read magazine on the desk.",
+        "zhHant": "桌上放著一本看到一半的雜誌。"
+      },
+      {
+        "ja": "彼女は何か言いかけて、やめてしまいました。",
+        "furigana": "{彼女|かのじょ}は{何|なに}か{言|い}いかけて、やめてしまいました。",
+        "en": "She started to say something, then stopped.",
+        "zhHant": "她話說到一半，就不說了。"
+      },
+      {
+        "ja": "忘れかけていた昔の約束を、急に思い出しました。",
+        "furigana": "{忘|わす}れかけていた{昔|むかし}の{約束|やくそく}を、{急|きゅう}に{思|おも}い{出|だ}しました。",
+        "en": "I suddenly remembered an old promise I had almost forgotten.",
+        "zhHant": "我突然想起了一個差點忘記的舊約定。"
+      },
+      {
+        "ja": "この飲みかけのコーヒー、誰のですか。",
+        "furigana": "この{飲|の}みかけのコーヒー、{誰|だれ}のですか。",
+        "en": "Whose half-finished coffee is this?",
+        "zhHant": "這杯喝到一半的咖啡是誰的？"
+      }
+    ],
+    "similar": ["n4-g-062", "n4-g-058", "n3-g-084"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "読み（　）の本が、ベッドの横に何冊もあります。",
+        "furigana": "{読|よ}み（　）の{本|ほん}が、ベッドの{横|よこ}に{何冊|なんさつ}もあります。",
+        "options": ["すぎ", "かけ", "ながら", "たい"],
+        "answer": 1,
+        "en": "There are several half-read books beside my bed.",
+        "zhHant": "床邊放著好幾本看到一半的書。"
+      },
+      {
+        "kind": "form",
+        "ja": "このパンは妹の（　）かけだから、食べないでね。",
+        "furigana": "このパンは{妹|いもうと}の（　）かけだから、{食|た}べないでね。",
+        "options": ["{食|た}べ", "{食|た}べる", "{食|た}べて", "{食|た}べた"],
+        "answer": 0,
+        "en": "This bread is the one my sister was halfway through, so don't eat it.",
+        "zhHant": "這個麵包是妹妹吃到一半的，你不要吃喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{電話|でんわ}が{鳴|な}ったので、",
+        "pieces": ["{洗|あら}い", "かけの", "お{皿|さら}を", "{置|お}いて"],
+        "suffix": "{電話|でんわ}に{出|で}ました。",
+        "en": "The phone rang, so I put down the dish I was washing and answered it.",
+        "zhHant": "電話響了，所以我放下洗到一半的盤子去接電話。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-010",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜ばかりだ（変化）",
+    "formation": "V辞書形 + ばかりだ",
+    "meaning": {
+      "en": "keeps getting (worse); just keeps …ing",
+      "zhHant": "一直（往不好的方向）…；只會越來越…"
+    },
+    "explanation": {
+      "en": "With a verb of change in the dictionary form, ばかりだ says a situation keeps moving in one direction, usually a bad one, with no sign of getting better: 物価は上がるばかりだ ('prices just keep going up'). Typical verbs are 増える, 減る, 上がる, 下がる and 〜くなる／〜になる. It often carries the speaker's worry or frustration.",
+      "zhHant": "動詞辭書形加上「ばかりだ」，表示情況一直朝同一個方向（通常是不好的方向）發展，完全沒有好轉的跡象：「物価は上がるばかりだ」（物價一直漲個不停）。常用的動詞有「増える」「減る」「上がる」「下がる」和「〜くなる／〜になる」。多半帶有說話者擔心或不滿的語氣。"
+    },
+    "notes": {
+      "en": "Don't mix it up with the N4 uses of ばかり: 〜たばかり 'have just done' (上がったばかり) and Nばかり／〜てばかり 'nothing but'. 〜一方だ (next point) means nearly the same, but ばかりだ is more emotional and almost always about something bad, while 一方だ also suits neutral reports. Use a verb of change in the dictionary form. Common in both speech and writing.",
+      "zhHant": "不要和N4學過的「ばかり」搞混：「〜たばかり」是『剛剛…』（「上がったばかり」），「Nばかり／〜てばかり」是『光是…』。下一個句型「〜一方だ」意思幾乎相同，但「ばかりだ」比較帶感情，而且幾乎都用在不好的事；「一方だ」則也能用在中性的報導。前面要接表示變化的動詞辭書形。口語和書面語都會用。"
+    },
+    "keys": ["るばかり"],
+    "examples": [
+      {
+        "ja": "最近、物価は上がるばかりで、生活が苦しいです。",
+        "furigana": "{最近|さいきん}、{物価|ぶっか}は{上|あ}がるばかりで、{生活|せいかつ}が{苦|くる}しいです。",
+        "en": "Prices just keep going up these days, and life is tough.",
+        "zhHant": "最近物價一直漲，生活很辛苦。"
+      },
+      {
+        "ja": "薬を飲んでいるのに、熱は高くなるばかりです。",
+        "furigana": "{薬|くすり}を{飲|の}んでいるのに、{熱|ねつ}は{高|たか}くなるばかりです。",
+        "en": "I'm taking medicine, but my fever just keeps getting higher.",
+        "zhHant": "明明有吃藥，燒卻越來越高。"
+      },
+      {
+        "ja": "何度注意しても、彼の遅刻は増えるばかりです。",
+        "furigana": "{何度|なんど}{注意|ちゅうい}しても、{彼|かれ}の{遅刻|ちこく}は{増|ふ}えるばかりです。",
+        "en": "No matter how many times I warn him, he's only late more and more often.",
+        "zhHant": "不管提醒他幾次，他遲到的次數只是越來越多。"
+      },
+      {
+        "ja": "ちゃんと話し合わないと、二人の関係は悪くなるばかりですよ。",
+        "furigana": "ちゃんと{話|はな}し{合|あ}わないと、{二人|ふたり}の{関係|かんけい}は{悪|わる}くなるばかりですよ。",
+        "en": "If you two don't talk it through properly, your relationship will only get worse.",
+        "zhHant": "如果不好好談一談，兩個人的關係只會越來越糟喔。"
+      }
+    ],
+    "similar": ["n3-g-011", "n4-g-087", "n4-g-059"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "駅前の店は、年々（　）ばかりです。",
+        "furigana": "{駅前|えきまえ}の{店|みせ}は、{年々|ねんねん}（　）ばかりです。",
+        "options": ["{減|へ}った", "{減|へ}ろう", "{減|へ}る", "{減|へ}らない"],
+        "answer": 2,
+        "en": "The shops in front of the station keep dwindling year after year.",
+        "zhHant": "車站前的店家一年比一年少。"
+      },
+      {
+        "kind": "form",
+        "ja": "何度言っても聞かないので、息子がゲームをする時間は長くなる（　）です。",
+        "furigana": "{何度|なんど}{言|い}っても{聞|き}かないので、{息子|むすこ}がゲームをする{時間|じかん}は{長|なが}くなる（　）です。",
+        "options": ["うち", "とたん", "ばかり", "たび"],
+        "answer": 2,
+        "en": "My son won't listen however often I tell him, so the time he spends gaming just keeps getting longer.",
+        "zhHant": "不管說了幾次他都不聽，所以兒子玩遊戲的時間越來越長。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{仕事|しごと}が{忙|いそが}しくて、",
+        "pieces": ["ストレス", "が", "たまる", "ばかり"],
+        "suffix": "です。",
+        "en": "Work is so busy that my stress just keeps building up.",
+        "zhHant": "工作太忙，壓力一直累積。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-011",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜一方だ",
+    "formation": "V辞書形 + 一方だ",
+    "meaning": {
+      "en": "more and more; keeps …ing (in one direction)",
+      "zhHant": "越來越…；一直…下去"
+    },
+    "explanation": {
+      "en": "〜一方だ says a trend keeps going in one direction without stopping: この町に住む外国人は増える一方だ ('the number of foreigners living in this town keeps growing'). It follows verbs of change in the dictionary form, such as 増える, 減る, 進む or 〜くなる. It is common in news, reports and formal talk about society, the economy or health.",
+      "zhHant": "「〜一方だ」表示某個趨勢一直朝同一個方向發展，沒有停下來：「この町に住む外国人は増える一方だ」（住在這個城鎮的外國人越來越多）。前面接表示變化的動詞辭書形，例如「増える」「減る」「進む」「〜くなる」。常出現在新聞、報告，或談論社會、經濟、健康等話題的正式場合。"
+    },
+    "notes": {
+      "en": "〜ばかりだ means nearly the same but is more emotional and almost always about something bad; 一方だ is more objective and can describe a neutral or even welcome trend (利用者は増える一方です). Don't confuse it with 〜一方（で） 'on the other hand' (lesson 6), which joins two contrasting clauses. Like ばかりだ, it needs a verb of change, not an ordinary action.",
+      "zhHant": "「〜ばかりだ」意思幾乎相同，但比較帶感情，而且幾乎只用在不好的事；「一方だ」比較客觀，也能描述中性甚至令人高興的趨勢（「利用者は増える一方です」）。不要和第6課的「〜一方（で）」（另一方面）搞混，那是用來連接兩個對比的句子。和「ばかりだ」一樣，前面要接表示變化的動詞，不能接一般的動作。"
+    },
+    "keys": ["一方"],
+    "examples": [
+      {
+        "ja": "この町に来る外国人観光客は、増える一方です。",
+        "furigana": "この{町|まち}に{来|く}る{外国人|がいこくじん}{観光客|かんこうきゃく}は、{増|ふ}える{一方|いっぽう}です。",
+        "en": "The number of foreign tourists coming to this town keeps rising.",
+        "zhHant": "來這個城鎮的外國觀光客越來越多。"
+      },
+      {
+        "ja": "雨が降らない日が続いて、川の水は減る一方です。",
+        "furigana": "{雨|あめ}が{降|ふ}らない{日|ひ}が{続|つづ}いて、{川|かわ}の{水|みず}は{減|へ}る{一方|いっぽう}です。",
+        "en": "We've had day after day without rain, and the river keeps getting lower.",
+        "zhHant": "一直都沒下雨，河水越來越少。"
+      },
+      {
+        "ja": "新しい駅ができてから、この辺りの家賃は高くなる一方です。",
+        "furigana": "{新|あたら}しい{駅|えき}ができてから、この{辺|あた}りの{家賃|やちん}は{高|たか}くなる{一方|いっぽう}です。",
+        "en": "Since the new station opened, rents around here have kept going up.",
+        "zhHant": "自從新車站蓋好以後，這一帶的房租越來越貴。"
+      },
+      {
+        "ja": "部屋が散らかる一方だけど、いつ片付けるの？",
+        "furigana": "{部屋|へや}が{散|ち}らかる{一方|いっぽう}だけど、いつ{片付|かたづ}けるの？",
+        "en": "Your room just keeps getting messier. When are you going to tidy it?",
+        "zhHant": "你的房間越來越亂了，到底什麼時候要整理？"
+      }
+    ],
+    "similar": ["n3-g-010", "n3-g-012", "n3-g-039"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "インターネットで買い物をする人は、（　）一方です。",
+        "furigana": "インターネットで{買|か}い{物|もの}をする{人|ひと}は、（　）{一方|いっぽう}です。",
+        "options": ["{増|ふ}えて", "{増|ふ}えない", "{増|ふ}えた", "{増|ふ}える"],
+        "answer": 3,
+        "en": "The number of people who shop online keeps growing.",
+        "zhHant": "在網路上購物的人越來越多。"
+      },
+      {
+        "kind": "form",
+        "ja": "この10年、町の人口は減る（　）です。",
+        "furigana": "この10{年|ねん}、{町|まち}の{人口|じんこう}は{減|へ}る（　）です。",
+        "options": ["{最中|さいちゅう}", "{一方|いっぽう}", "とたん", "ついで"],
+        "answer": 1,
+        "en": "Over the past ten years, the town's population has kept falling.",
+        "zhHant": "這十年來，鎮上的人口一直在減少。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{最近|さいきん}、",
+        "pieces": ["{仕事|しごと}の", "{量|りょう}が", "{増|ふ}える", "{一方|いっぽう}"],
+        "suffix": "です。",
+        "en": "Lately my workload just keeps increasing.",
+        "zhHant": "最近工作量一直增加。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-012",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜つつある",
+    "formation": "Vます形 + つつある",
+    "meaning": {
+      "en": "is in the process of …; is gradually …ing",
+      "zhHant": "正在逐漸…；正處於…之中"
+    },
+    "explanation": {
+      "en": "〜つつある says a change is under way and moving step by step toward a result: 台風が日本に近づきつつある ('the typhoon is approaching Japan'). Attach it to the ます-stem of a verb of change, such as 変わる, 増える, 回復する or なくなる. It sounds formal and is typical of news, reports and speeches.",
+      "zhHant": "「〜つつある」表示變化正在進行，一步一步朝著某個結果發展：「台風が日本に近づきつつある」（颱風正逐漸接近日本）。接在表示變化的動詞「ます」形後面，例如「変わる」「増える」「回復する」「なくなる」。語氣正式，常見於新聞、報告和演講。"
+    },
+    "notes": {
+      "en": "With verbs of change, 〜ている often shows the result (治っている 'is healed'), while つつある shows the process still going on (治りつつある 'is getting better'). 〜一方だ stresses that a trend never stops; つつある simply reports progress. It isn't used for repeated everyday actions (✗ 食べつつある); in casual speech 〜てきている is more natural.",
+      "zhHant": "表示變化的動詞加上「〜ている」時，常表示變化後的結果（「治っている」：已經好了），「つつある」則表示變化還在進行中（「治りつつある」：正在好轉）。「〜一方だ」強調趨勢一直持續、沒有停止，「つつある」則只是客觀地說明正在進展。不能用在日常反覆的動作上（✗「食べつつある」）；日常會話中多用「〜てきている」。"
+    },
+    "keys": ["つつあ[るり]"],
+    "examples": [
+      {
+        "ja": "強い台風が、日本に近づきつつあります。",
+        "furigana": "{強|つよ}い{台風|たいふう}が、{日本|にほん}に{近|ちか}づきつつあります。",
+        "en": "A powerful typhoon is approaching Japan.",
+        "zhHant": "一個強烈颱風正逐漸接近日本。"
+      },
+      {
+        "ja": "景気は少しずつ回復しつつあると言われています。",
+        "furigana": "{景気|けいき}は{少|すこ}しずつ{回復|かいふく}しつつあると{言|い}われています。",
+        "en": "The economy is said to be gradually recovering.",
+        "zhHant": "據說景氣正在慢慢復甦。"
+      },
+      {
+        "ja": "若い人の間で、新聞を読む習慣はなくなりつつあります。",
+        "furigana": "{若|わか}い{人|ひと}の{間|あいだ}で、{新聞|しんぶん}を{読|よ}む{習慣|しゅうかん}はなくなりつつあります。",
+        "en": "Among young people, the habit of reading newspapers is dying out.",
+        "zhHant": "在年輕人之間，看報紙的習慣正在逐漸消失。"
+      },
+      {
+        "ja": "足のけがは治りつつありますが、まだ走ることはできません。",
+        "furigana": "{足|あし}のけがは{治|なお}りつつありますが、まだ{走|はし}ることはできません。",
+        "en": "My leg injury is getting better, but I still can't run.",
+        "zhHant": "腳傷正在好轉，但還不能跑步。"
+      }
+    ],
+    "similar": ["n3-g-011", "n4-g-034", "n5-g-039"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "町の様子は、少しずつ（　）つつあります。",
+        "furigana": "{町|まち}の{様子|ようす}は、{少|すこ}しずつ（　）つつあります。",
+        "options": ["{変|か}わる", "{変|か}わり", "{変|か}わって", "{変|か}わった"],
+        "answer": 1,
+        "en": "The town is gradually changing.",
+        "zhHant": "城鎮的樣貌正在一點一點地改變。"
+      },
+      {
+        "kind": "form",
+        "ja": "雪が解けて、春が近づき（　）。",
+        "furigana": "{雪|ゆき}が{解|と}けて、{春|はる}が{近|ちか}づき（　）。",
+        "options": ["おわります", "すぎます", "つつあります", "やすいです"],
+        "answer": 2,
+        "en": "The snow is melting, and spring is drawing near.",
+        "zhHant": "雪開始融化，春天的腳步越來越近了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}の{病気|びょうき}は",
+        "pieces": ["{少|すこ}しずつ", "よく", "なり", "つつ"],
+        "suffix": "あります。",
+        "en": "My father's illness is slowly getting better.",
+        "zhHant": "爸爸的病正在慢慢好轉。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-013",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜たところ（結果）",
+    "formation": "Vた形 + ところ、〜",
+    "meaning": {
+      "en": "when I did …, (it turned out that) …",
+      "zhHant": "（試著）…之後，結果…；…了一下，發現…"
+    },
+    "explanation": {
+      "en": "〜たところ says that the speaker did A, often to check or try something, and as a result found out B or B happened: 先輩に聞いてみたところ、すぐに教えてくれました ('when I asked a senior colleague, they told me right away'). B is a past fact, often something the speaker didn't know beforehand. It sounds formal and is common in reports, e-mails and polite explanations.",
+      "zhHant": "「〜たところ」表示說話者做了A（常是為了確認或嘗試），結果發現了B，或發生了B：「先輩に聞いてみたところ、すぐに教えてくれました」（問了前輩之後，他馬上就告訴我了）。B是過去的事實，多半是說話者事前不知道的事。語氣比較正式，常用於報告、電子郵件和有禮貌的說明。"
+    },
+    "notes": {
+      "en": "It is close to N4 〜たら〜た, which is more casual; たところ also implies that A was done on purpose to find something out. Don't confuse it with N4 〜たところだ 'have just done': here ところ is followed by a comma and a new clause. B is a result you discovered, not a plan or request (✗ 調べたところ、行きましょう).",
+      "zhHant": "意思接近N4的「〜たら〜た」，但「〜たら」比較口語；「たところ」還隱含了『A是為了查明某事而刻意做的』。不要和N4的「〜たところだ」（剛剛…）搞混：這裡的「ところ」後面是逗號，接著另一個子句。B是發現到的結果，不能是計畫或請求（✗「調べたところ、行きましょう」）。"
+    },
+    "keys": ["[ただ]ところ"],
+    "examples": [
+      {
+        "ja": "駅に電話してみたところ、忘れ物が届いていました。",
+        "furigana": "{駅|えき}に{電話|でんわ}してみたところ、{忘|わす}れ{物|もの}が{届|とど}いていました。",
+        "en": "When I called the station, I found that my lost item had been handed in.",
+        "zhHant": "打電話到車站問了一下，結果我遺失的東西已經被送到那裡了。"
+      },
+      {
+        "ja": "新しいレストランに行ってみたところ、思ったより安くておいしかったです。",
+        "furigana": "{新|あたら}しいレストランに{行|い}ってみたところ、{思|おも}ったより{安|やす}くておいしかったです。",
+        "en": "I tried the new restaurant, and it was cheaper and tastier than I expected.",
+        "zhHant": "去那家新餐廳吃了一下，發現比想像中便宜又好吃。"
+      },
+      {
+        "ja": "部長に相談したところ、計画を少し変えるように言われました。",
+        "furigana": "{部長|ぶちょう}に{相談|そうだん}したところ、{計画|けいかく}を{少|すこ}し{変|か}えるように{言|い}われました。",
+        "en": "When I consulted the department manager, I was told to change the plan a little.",
+        "zhHant": "和部長商量之後，他要我稍微修改一下計畫。"
+      },
+      {
+        "ja": "ネットで調べたところ、その店は去年なくなったことがわかりました。",
+        "furigana": "ネットで{調|しら}べたところ、その{店|みせ}は{去年|きょねん}なくなったことがわかりました。",
+        "en": "When I looked it up online, I found out the shop had closed down last year.",
+        "zhHant": "上網查了一下，才知道那家店去年就收掉了。"
+      }
+    ],
+    "similar": ["n4-g-018", "n4-g-058", "n3-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "先輩に（　）ところ、親切に教えてくれました。",
+        "furigana": "{先輩|せんぱい}に（　）ところ、{親切|しんせつ}に{教|おし}えてくれました。",
+        "options": ["{聞|き}こう", "{聞|き}いた", "{聞|き}いて", "{聞|き}く"],
+        "answer": 1,
+        "en": "When I asked a senior colleague, they kindly explained it to me.",
+        "zhHant": "問了前輩之後，他很親切地教了我。"
+      },
+      {
+        "kind": "form",
+        "ja": "店に電話してみたところ、（　）。",
+        "furigana": "{店|みせ}に{電話|でんわ}してみたところ、（　）。",
+        "options": ["{明日|あした}{行|い}くつもりです", "{予約|よやく}はもういっぱいでした", "もう{一度|いちど}かけてみましょう", "{電話番号|でんわばんごう}を{調|しら}べてください"],
+        "answer": 1,
+        "en": "When I called the restaurant, I found it was already fully booked.",
+        "zhHant": "打電話到店裡問了一下，結果預約已經滿了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}の{近|ちか}くで",
+        "pieces": ["{探|さが}して", "みた", "ところ", "{安|やす}い"],
+        "suffix": "ホテルが{見|み}つかりました。",
+        "en": "When I looked around near the station, I found a cheap hotel.",
+        "zhHant": "在車站附近找了一下，結果找到了一間便宜的旅館。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-014",
+    "level": "N3",
+    "lesson": 2,
+    "pattern": "〜ついでに",
+    "formation": "V辞書形／Vた形 + ついでに；Nの + ついでに",
+    "meaning": {
+      "en": "while (I'm) at it; on the way; taking the opportunity",
+      "zhHant": "順便…"
+    },
+    "explanation": {
+      "en": "〜ついでに says that while doing A, your main purpose, you also do B because it is a good chance: 買い物に行くついでに、郵便局に寄ります ('while I'm out shopping, I'll drop by the post office'). Use the dictionary form when A is still to come and the た-form when it has already happened (京都に来たついでに). Nouns take の: 散歩のついでに. ついでに can also start a sentence on its own: ついでに、これもお願い.",
+      "zhHant": "「〜ついでに」表示做A這件主要的事時，趁機順便做B：「買い物に行くついでに、郵便局に寄ります」（去買東西時順便去一趟郵局）。A還沒做時用辭書形，已經做了則用「た」形（「京都に来たついでに」）。名詞要加「の」：「散歩のついでに」。「ついでに」也可以單獨放在句首：「ついでに、これもお願い」。"
+    },
+    "notes": {
+      "en": "A is the main purpose and B is the extra, so don't swap them. Chinese 順便 comes before the extra action (去超市順便寄信), while Japanese ついでに comes after the main one: スーパーに行くついでに手紙を出す. N4 〜ながら is two actions at the same moment, and 〜ために states a purpose; ついでに means 'since I'm doing A anyway'. Very common in everyday speech.",
+      "zhHant": "A是主要目的，B是順便做的事，兩者不能顛倒。中文的『順便』放在順便做的事前面（『去超市順便寄信』），日文的「ついでに」則接在主要的事後面：「スーパーに行くついでに手紙を出す」。N4的「〜ながら」是同時做兩個動作，「〜ために」是表示目的；「ついでに」則是『反正要做A，就順便…』。日常會話中非常常用。"
+    },
+    "keys": ["ついでに"],
+    "examples": [
+      {
+        "ja": "コンビニに行くついでに、この手紙を出してきてくれる？",
+        "furigana": "コンビニに{行|い}くついでに、この{手紙|てがみ}を{出|だ}してきてくれる？",
+        "en": "Since you're going to the convenience store, could you mail this letter for me?",
+        "zhHant": "你去便利商店的時候，可以順便幫我寄這封信嗎？"
+      },
+      {
+        "ja": "仕事で大阪へ行ったついでに、大学時代の友達に会いました。",
+        "furigana": "{仕事|しごと}で{大阪|おおさか}へ{行|い}ったついでに、{大学|だいがく}{時代|じだい}の{友達|ともだち}に{会|あ}いました。",
+        "en": "When I went to Osaka on business, I took the chance to see a friend from university.",
+        "zhHant": "因為工作去大阪時，順便和大學時代的朋友見了面。"
+      },
+      {
+        "ja": "散歩のついでに、パン屋で明日の朝ご飯を買ってきました。",
+        "furigana": "{散歩|さんぽ}のついでに、パン{屋|や}で{明日|あした}の{朝|あさ}ご{飯|はん}を{買|か}ってきました。",
+        "en": "While I was out for a walk, I picked up tomorrow's breakfast at the bakery.",
+        "zhHant": "散步時順便去麵包店買了明天的早餐。"
+      },
+      {
+        "ja": "京都に来たついでに、有名なお寺も見ていきませんか。",
+        "furigana": "{京都|きょうと}に{来|き}たついでに、{有名|ゆうめい}なお{寺|てら}も{見|み}ていきませんか。",
+        "en": "Since we've come all the way to Kyoto, why don't we see a famous temple too?",
+        "zhHant": "既然都來京都了，要不要順便去看看有名的寺廟？"
+      }
+    ],
+    "similar": ["n4-g-057", "n4-g-006"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "買い物（　）ついでに、本屋に寄りました。",
+        "furigana": "{買|か}い{物|もの}（　）ついでに、{本屋|ほんや}に{寄|よ}りました。",
+        "options": ["に", "を", "の", "で"],
+        "answer": 2,
+        "en": "While I was out shopping, I stopped by a bookstore.",
+        "zhHant": "去買東西時，順便繞到書店看看。"
+      },
+      {
+        "kind": "form",
+        "ja": "郵便局へ（　）ついでに、銀行にも寄ってきます。",
+        "furigana": "{郵便局|ゆうびんきょく}へ（　）ついでに、{銀行|ぎんこう}にも{寄|よ}ってきます。",
+        "options": ["{行|い}って", "{行|い}こう", "{行|い}く", "{行|い}かない"],
+        "answer": 2,
+        "en": "I'll stop by the bank on my way to the post office.",
+        "zhHant": "我去郵局的時候，順便也去一趟銀行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}まで{友達|ともだち}を",
+        "pieces": ["{送|おく}った", "ついでに", "{切符|きっぷ}を", "{買|か}って"],
+        "suffix": "きました。",
+        "en": "When I saw my friend off at the station, I bought a ticket while I was there.",
+        "zhHant": "送朋友到車站的時候，順便買了車票。"
+      }
+    ]
+  }
+]

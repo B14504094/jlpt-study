@@ -1,0 +1,784 @@
+[
+  {
+    "id": "n3-v-1261",
+    "zh": ["刑罰", "徒刑"],
+    "ex": {
+      "ja": "裁判で、その男には重い刑が下されました。",
+      "furigana": "{裁判|さいばん}で、その{男|おとこ}には{重|おも}い{刑|けい}が{下|くだ}されました。",
+      "target": "刑",
+      "en": "At the trial, the man was given a heavy sentence.",
+      "zh": "審判中，那名男子被判了重刑。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1262",
+    "zh": ["經過", "來龍去脈"],
+    "ex": {
+      "ja": "事故が起きた経緯を、詳しく説明してください。",
+      "furigana": "{事故|じこ}が{起|お}きた{経緯|けいい}を、{詳|くわ}しく{説明|せつめい}してください。",
+      "target": "経緯",
+      "en": "Please explain in detail how the accident happened.",
+      "zh": "請詳細說明事故發生的經過。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1263",
+    "zh": ["儀表", "計量儀器"],
+    "ex": {
+      "ja": "出発の前に、パイロットは計器を一つずつ確かめます。",
+      "furigana": "{出発|しゅっぱつ}の{前|まえ}に、パイロットは{計器|けいき}を{一|ひと}つずつ{確|たし}かめます。",
+      "target": "計器",
+      "en": "Before takeoff, the pilot checks the instruments one by one.",
+      "zh": "起飛前，機師會逐一確認儀表。"
+    },
+    "tags": ["technology", "transport"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1264",
+    "zh": ["契機", "轉機"],
+    "ex": {
+      "ja": "留学を契機に、日本の文化に興味を持つようになりました。",
+      "furigana": "{留学|りゅうがく}を{契機|けいき}に、{日本|にほん}の{文化|ぶんか}に{興味|きょうみ}を{持|も}つようになりました。",
+      "target": "契機",
+      "en": "Studying abroad was what got me interested in Japanese culture.",
+      "zh": "以留學為契機，我開始對日本文化產生興趣。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1265",
+    "zh": ["手機", "攜帶"],
+    "ex": {
+      "ja": "映画が始まる前に、携帯の電源を切ってください。",
+      "furigana": "{映画|えいが}が{始|はじ}まる{前|まえ}に、{携帯|けいたい}の{電源|でんげん}を{切|き}ってください。",
+      "target": "携帯",
+      "en": "Please turn off your cell phone before the movie starts.",
+      "zh": "電影開始前，請將手機關機。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1266",
+    "zh": ["形態", "形式"],
+    "ex": {
+      "ja": "最近は、家で働くなど、さまざまな形態の仕事が増えています。",
+      "furigana": "{最近|さいきん}は、{家|いえ}で{働|はたら}くなど、さまざまな{形態|けいたい}の{仕事|しごと}が{増|ふ}えています。",
+      "target": "形態",
+      "en": "These days there are more and more forms of work, such as working from home.",
+      "zh": "最近，在家工作等各種形態的工作越來越多。"
+    },
+    "tags": ["abstract", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1267",
+    "zh": ["血管"],
+    "ex": {
+      "ja": "適度な運動は、血管の健康にもいいそうです。",
+      "furigana": "{適度|てきど}な{運動|うんどう}は、{血管|けっかん}の{健康|けんこう}にもいいそうです。",
+      "target": "血管",
+      "en": "I hear moderate exercise is good for the health of your blood vessels too.",
+      "zh": "聽說適度的運動對血管健康也有好處。"
+    },
+    "tags": ["body", "health"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1268",
+    "zh": ["堅決實行", "照常舉行"],
+    "ex": {
+      "ja": "少しぐらいの雨なら、運動会は決行します。",
+      "furigana": "{少|すこ}しぐらいの{雨|あめ}なら、{運動会|うんどうかい}は{決行|けっこう}します。",
+      "target": "決行",
+      "en": "If it's just a little rain, the sports day will go ahead as planned.",
+      "zh": "如果只是下點小雨，運動會就照常舉行。"
+    },
+    "tags": ["school", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1269",
+    "zh": ["事情、事件", "（計算事件、案件的量詞）件"],
+    "ex": {
+      "ja": "昨日お願いした件は、どうなりましたか。",
+      "furigana": "{昨日|きのう}お{願|ねが}いした{件|けん}は、どうなりましたか。",
+      "target": "件",
+      "en": "What happened with the matter I asked you about yesterday?",
+      "zh": "昨天拜託你的那件事，後來怎麼樣了？"
+    },
+    "tags": ["work", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1270",
+    "zh": ["減少", "下降"],
+    "ex": {
+      "ja": "この町の人口は、年々減少しています。",
+      "furigana": "この{町|まち}の{人口|じんこう}は、{年々|ねんねん}{減少|げんしょう}しています。",
+      "target": "減少",
+      "en": "This town's population is decreasing year by year.",
+      "zh": "這個城鎮的人口逐年減少。"
+    },
+    "tags": ["society", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1271",
+    "zh": ["公演", "演出"],
+    "ex": {
+      "ja": "このミュージカルの東京公演は、来月までです。",
+      "furigana": "このミュージカルの{東京|とうきょう}{公演|こうえん}は、{来月|らいげつ}までです。",
+      "target": "公演",
+      "en": "This musical's Tokyo run lasts until next month.",
+      "zh": "這齣音樂劇的東京公演只到下個月。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1272",
+    "zh": ["後悔"],
+    "ex": {
+      "ja": "学生のころ、もっと勉強すればよかったと後悔しています。",
+      "furigana": "{学生|がくせい}のころ、もっと{勉強|べんきょう}すればよかったと{後悔|こうかい}しています。",
+      "target": "後悔",
+      "en": "I regret not studying harder when I was a student.",
+      "zh": "我很後悔學生時代沒有更用功讀書。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1273",
+    "zh": ["航海", "航行"],
+    "ex": {
+      "ja": "船は一か月の航海を終えて、港に戻ってきました。",
+      "furigana": "{船|ふね}は{一|いっ}か{月|げつ}の{航海|こうかい}を{終|お}えて、{港|みなと}に{戻|もど}ってきました。",
+      "target": "航海",
+      "en": "The ship returned to port after a month-long voyage.",
+      "zh": "船結束了為期一個月的航行，回到了港口。"
+    },
+    "tags": ["travel", "transport"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1274",
+    "zh": ["拘束、束縛", "（警方）拘留"],
+    "ex": {
+      "ja": "この仕事は給料はいいですが、拘束時間が長いです。",
+      "furigana": "この{仕事|しごと}は{給料|きゅうりょう}はいいですが、{拘束|こうそく}{時間|じかん}が{長|なが}いです。",
+      "target": "拘束",
+      "en": "This job pays well, but you're tied up for long hours.",
+      "zh": "這份工作薪水不錯，但被綁住的時間很長。"
+    },
+    "tags": ["work", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1275",
+    "zh": ["荒廢", "荒蕪"],
+    "ex": {
+      "ja": "住む人がいなくなり、村は荒廃してしまいました。",
+      "furigana": "{住|す}む{人|ひと}がいなくなり、{村|むら}は{荒廃|こうはい}してしまいました。",
+      "target": "荒廃",
+      "en": "With no one left living there, the village fell into ruin.",
+      "zh": "沒有人住之後，村子就荒廢了。"
+    },
+    "tags": ["society", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1276",
+    "zh": ["投降", "屈服"],
+    "ex": {
+      "ja": "長い戦いの後、敵の軍はついに降伏しました。",
+      "furigana": "{長|なが}い{戦|たたか}いの{後|あと}、{敵|てき}の{軍|ぐん}はついに{降伏|こうふく}しました。",
+      "target": "降伏",
+      "en": "After a long battle, the enemy army finally surrendered.",
+      "zh": "經過長期的戰鬥，敵軍終於投降了。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1277",
+    "zh": ["興奮", "激動"],
+    "ex": {
+      "ja": "子どもたちは初めての遊園地に興奮して、なかなか寝ませんでした。",
+      "furigana": "{子|こ}どもたちは{初|はじ}めての{遊園地|ゆうえんち}に{興奮|こうふん}して、なかなか{寝|ね}ませんでした。",
+      "target": "興奮",
+      "en": "The kids were so excited about their first trip to an amusement park that they just wouldn't go to sleep.",
+      "zh": "孩子們第一次去遊樂園太興奮了，遲遲不肯睡覺。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1278",
+    "zh": ["詞句", "語詞"],
+    "ex": {
+      "ja": "わからない語句は、辞書で調べてください。",
+      "furigana": "わからない{語句|ごく}は、{辞書|じしょ}で{調|しら}べてください。",
+      "target": "語句",
+      "en": "Look up any words and phrases you don't know in the dictionary.",
+      "zh": "不懂的詞句請查字典。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1279",
+    "zh": ["個別", "各個"],
+    "ex": {
+      "ja": "先生は、個々の学生に合わせて教え方を変えています。",
+      "furigana": "{先生|せんせい}は、{個々|ここ}の{学生|がくせい}に{合|あ}わせて{教|おし}え{方|かた}を{変|か}えています。",
+      "target": "個々",
+      "en": "The teacher adjusts how she teaches to suit each individual student.",
+      "zh": "老師會配合每個學生調整教學方式。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1280",
+    "zh": ["逝者", "故人、死者"],
+    "ex": {
+      "ja": "お葬式で、みんなが故人の思い出を話しました。",
+      "furigana": "お{葬式|そうしき}で、みんなが{故人|こじん}の{思|おも}い{出|で}を{話|はな}しました。",
+      "target": "故人",
+      "en": "At the funeral, everyone shared memories of the deceased.",
+      "zh": "在喪禮上，大家談起了對逝者的回憶。"
+    },
+    "tags": ["people", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1281",
+    "zh": ["零錢", "硬幣"],
+    "ex": {
+      "ja": "すみません、自動販売機で使う小銭を持っていませんか。",
+      "furigana": "すみません、{自動|じどう}{販売機|はんばいき}で{使|つか}う{小銭|こぜに}を{持|も}っていませんか。",
+      "target": "小銭",
+      "en": "Excuse me, do you have any coins I could use in the vending machine?",
+      "zh": "不好意思，你有可以投自動販賣機的零錢嗎？"
+    },
+    "tags": ["shopping", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1282",
+    "zh": ["說不定", "或許", "也許"],
+    "ex": {
+      "ja": "ことによると、明日は雪になるかもしれません。",
+      "furigana": "ことによると、{明日|あした}は{雪|ゆき}になるかもしれません。",
+      "target": "ことによると",
+      "en": "It might possibly snow tomorrow.",
+      "zh": "說不定明天會下雪。"
+    },
+    "tags": ["basic"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1283",
+    "zh": ["比賽", "競賽"],
+    "ex": {
+      "ja": "妹は歌のコンテストで一位になりました。",
+      "furigana": "{妹|いもうと}は{歌|うた}のコンテストで{一位|いちい}になりました。",
+      "target": "コンテスト",
+      "en": "My little sister took first place in a singing contest.",
+      "zh": "我妹妹在歌唱比賽中得了第一名。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1284",
+    "zh": ["採集", "收集"],
+    "ex": {
+      "ja": "子どものころ、夏休みによく昆虫採集をしました。",
+      "furigana": "{子|こ}どものころ、{夏休|なつやす}みによく{昆虫|こんちゅう}{採集|さいしゅう}をしました。",
+      "target": "採集",
+      "en": "As a kid, I often went bug collecting during summer vacation.",
+      "zh": "小時候，我暑假常常去採集昆蟲。"
+    },
+    "tags": ["hobbies", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1285",
+    "zh": ["作品", "（接尾）…作", "收成"],
+    "ex": {
+      "ja": "この映画は、あの有名な監督の最新作です。",
+      "furigana": "この{映画|えいが}は、あの{有名|ゆうめい}な{監督|かんとく}の{最新|さいしん}{作|さく}です。",
+      "target": "作",
+      "en": "This film is the latest work by that famous director.",
+      "zh": "這部電影是那位知名導演的最新作品。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1286",
+    "zh": ["計策、辦法", "政策、對策"],
+    "ex": {
+      "ja": "この問題を解決する、何かいい策はありませんか。",
+      "furigana": "この{問題|もんだい}を{解決|かいけつ}する、{何|なに}かいい{策|さく}はありませんか。",
+      "target": "策",
+      "en": "Is there any good way to solve this problem?",
+      "zh": "有沒有什麼好辦法可以解決這個問題？"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1287",
+    "zh": ["設備", "設施"],
+    "ex": {
+      "ja": "このホテルは設備が新しくて、とても快適です。",
+      "furigana": "このホテルは{設備|せつび}が{新|あたら}しくて、とても{快適|かいてき}です。",
+      "target": "設備",
+      "en": "This hotel's facilities are new, so it's very comfortable.",
+      "zh": "這家飯店的設備很新，非常舒適。"
+    },
+    "tags": ["places", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1288",
+    "zh": ["滅絕", "絕種"],
+    "ex": {
+      "ja": "この鳥は数が減って、絶滅しそうになっています。",
+      "furigana": "この{鳥|とり}は{数|かず}が{減|へ}って、{絶滅|ぜつめつ}しそうになっています。",
+      "target": "絶滅",
+      "en": "This bird's numbers have fallen, and it is close to extinction.",
+      "zh": "這種鳥的數量減少，快要絕種了。"
+    },
+    "tags": ["nature", "animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1289",
+    "zh": ["節省", "節約"],
+    "ex": {
+      "ja": "お金を節約するために、毎日お弁当を作っています。",
+      "furigana": "お{金|かね}を{節約|せつやく}するために、{毎日|まいにち}お{弁当|べんとう}を{作|つく}っています。",
+      "target": "節約",
+      "en": "To save money, I make a packed lunch every day.",
+      "zh": "為了省錢，我每天都自己做便當。"
+    },
+    "tags": ["daily", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1290",
+    "zh": ["進攻", "攻擊"],
+    "ex": {
+      "ja": "後半になると、私たちのチームは積極的に攻めました。",
+      "furigana": "{後半|こうはん}になると、{私|わたし}たちのチームは{積極的|せっきょくてき}に{攻|せ}めました。",
+      "target": "攻めました",
+      "en": "In the second half, our team went on the attack.",
+      "zh": "到了下半場，我們隊積極展開進攻。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1291",
+    "zh": ["責備", "指責"],
+    "ex": {
+      "ja": "失敗した人を責めても、何も解決しません。",
+      "furigana": "{失敗|しっぱい}した{人|ひと}を{責|せ}めても、{何|なに}も{解決|かいけつ}しません。",
+      "target": "責めても",
+      "en": "Blaming the person who made the mistake won't solve anything.",
+      "zh": "責怪失敗的人也解決不了任何事情。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1292",
+    "zh": ["善", "善良、好事"],
+    "ex": {
+      "ja": "子どもに善と悪の区別を教えるのは、親の役目です。",
+      "furigana": "{子|こ}どもに{善|ぜん}と{悪|あく}の{区別|くべつ}を{教|おし}えるのは、{親|おや}の{役目|やくめ}です。",
+      "target": "善",
+      "en": "It's a parent's job to teach children the difference between good and evil.",
+      "zh": "教導孩子分辨善惡是父母的責任。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1293",
+    "zh": ["（接頭）全、整個", "所有"],
+    "ex": {
+      "ja": "今日は、店の全商品が二割引きです。",
+      "furigana": "{今日|きょう}は、{店|みせ}の{全|ぜん}{商品|しょうひん}が{二割|にわり}{引|び}きです。",
+      "target": "全",
+      "en": "Today, everything in the store is 20% off.",
+      "zh": "今天店裡所有商品都打八折。"
+    },
+    "tags": ["basic", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1294",
+    "zh": ["全體人員", "大家"],
+    "ex": {
+      "ja": "全員集まったら、バスに乗って出発します。",
+      "furigana": "{全員|ぜんいん}{集|あつ}まったら、バスに{乗|の}って{出発|しゅっぱつ}します。",
+      "target": "全員",
+      "en": "Once everyone has gathered, we'll get on the bus and leave.",
+      "zh": "等大家都到齊了，就搭巴士出發。"
+    },
+    "tags": ["people"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1295",
+    "zh": ["主修", "專業"],
+    "ex": {
+      "ja": "大学では経済学を専攻しています。",
+      "furigana": "{大学|だいがく}では{経済学|けいざいがく}を{専攻|せんこう}しています。",
+      "target": "専攻",
+      "en": "I'm majoring in economics at university.",
+      "zh": "我在大學主修經濟學。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1296",
+    "zh": ["全國"],
+    "ex": {
+      "ja": "明日は全国的に晴れるでしょう。",
+      "furigana": "{明日|あした}は{全国|ぜんこく}{的|てき}に{晴|は}れるでしょう。",
+      "target": "全国",
+      "en": "Tomorrow it should be sunny all over the country.",
+      "zh": "明天全國各地大致都是晴天。"
+    },
+    "tags": ["places", "weather"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1297",
+    "zh": ["清潔劑", "洗衣精、洗碗精"],
+    "ex": {
+      "ja": "洗濯をするとき、洗剤を入れすぎないでください。",
+      "furigana": "{洗濯|せんたく}をするとき、{洗剤|せんざい}を{入|い}れすぎないでください。",
+      "target": "洗剤",
+      "en": "Don't put in too much detergent when you do the laundry.",
+      "zh": "洗衣服的時候，請不要放太多洗衣精。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1298",
+    "zh": ["前幾天", "日前"],
+    "ex": {
+      "ja": "先日は手伝っていただいて、ありがとうございました。",
+      "furigana": "{先日|せんじつ}は{手伝|てつだ}っていただいて、ありがとうございました。",
+      "target": "先日",
+      "en": "Thank you for helping me the other day.",
+      "zh": "前幾天謝謝您的幫忙。"
+    },
+    "tags": ["time", "greetings"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1299",
+    "zh": ["前者"],
+    "ex": {
+      "ja": "A案とB案なら、私は前者に賛成です。",
+      "furigana": "A{案|あん}とB{案|あん}なら、{私|わたし}は{前者|ぜんしゃ}に{賛成|さんせい}です。",
+      "target": "前者",
+      "en": "Between Plan A and Plan B, I'm in favor of the former.",
+      "zh": "A案和B案的話，我贊成前者。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1300",
+    "zh": ["選手", "運動員"],
+    "ex": {
+      "ja": "兄は高校のころ、野球の選手でした。",
+      "furigana": "{兄|あに}は{高校|こうこう}のころ、{野球|やきゅう}の{選手|せんしゅ}でした。",
+      "target": "選手",
+      "en": "My older brother was a baseball player in high school.",
+      "zh": "我哥哥高中時是棒球選手。"
+    },
+    "tags": ["hobbies", "people"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1301",
+    "zh": ["全身", "（照片、畫像）全身"],
+    "ex": {
+      "ja": "久しぶりに運動したら、全身が痛くなりました。",
+      "furigana": "{久|ひさ}しぶりに{運動|うんどう}したら、{全身|ぜんしん}が{痛|いた}くなりました。",
+      "target": "全身",
+      "en": "I exercised for the first time in ages, and now my whole body aches.",
+      "zh": "好久沒運動了，結果全身痠痛。"
+    },
+    "tags": ["body"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1302",
+    "zh": ["前進", "進展"],
+    "ex": {
+      "ja": "話し合いは、少しずつ前進しています。",
+      "furigana": "{話|はな}し{合|あ}いは、{少|すこ}しずつ{前進|ぜんしん}しています。",
+      "target": "前進",
+      "en": "The talks are making progress little by little.",
+      "zh": "討論正在一點一點地往前推進。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1303",
+    "zh": ["中心", "（設施名稱）…中心"],
+    "ex": {
+      "ja": "週末、駅前のショッピングセンターで買い物をしました。",
+      "furigana": "{週末|しゅうまつ}、{駅前|えきまえ}のショッピングセンターで{買|か}い{物|もの}をしました。",
+      "target": "センター",
+      "en": "On the weekend, I went shopping at the mall by the station.",
+      "zh": "週末我在車站前的購物中心買東西。"
+    },
+    "tags": ["places", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1304",
+    "zh": ["全體", "整體"],
+    "ex": {
+      "ja": "クラス全体で協力して、文化祭の準備をしました。",
+      "furigana": "クラス{全体|ぜんたい}で{協力|きょうりょく}して、{文化祭|ぶんかさい}の{準備|じゅんび}をしました。",
+      "target": "全体",
+      "en": "The whole class worked together to prepare for the school festival.",
+      "zh": "全班同心協力準備了校慶活動。"
+    },
+    "tags": ["basic", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1305",
+    "zh": ["選擇"],
+    "ex": {
+      "ja": "どの大学に進むかは、人生の大きな選択です。",
+      "furigana": "どの{大学|だいがく}に{進|すす}むかは、{人生|じんせい}の{大|おお}きな{選択|せんたく}です。",
+      "target": "選択",
+      "en": "Which university to go to is a big choice in life.",
+      "zh": "要讀哪所大學，是人生中的重大選擇。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1306",
+    "zh": ["宣傳", "廣告"],
+    "ex": {
+      "ja": "その会社は、新しい商品をテレビで宣伝しています。",
+      "furigana": "その{会社|かいしゃ}は、{新|あたら}しい{商品|しょうひん}をテレビで{宣伝|せんでん}しています。",
+      "target": "宣伝",
+      "en": "That company is advertising its new product on TV.",
+      "zh": "那家公司正在電視上宣傳新商品。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1307",
+    "zh": ["大象"],
+    "ex": {
+      "ja": "動物園で、象が鼻で水を浴びていました。",
+      "furigana": "{動物園|どうぶつえん}で、{象|ぞう}が{鼻|はな}で{水|みず}を{浴|あ}びていました。",
+      "target": "象",
+      "en": "At the zoo, an elephant was showering itself with water using its trunk.",
+      "zh": "在動物園裡，大象正用鼻子往身上灑水。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1308",
+    "zh": ["噪音"],
+    "ex": {
+      "ja": "隣の工事の騒音がひどくて、勉強に集中できません。",
+      "furigana": "{隣|となり}の{工事|こうじ}の{騒音|そうおん}がひどくて、{勉強|べんきょう}に{集中|しゅうちゅう}できません。",
+      "target": "騒音",
+      "en": "The noise from the construction next door is so bad that I can't concentrate on studying.",
+      "zh": "隔壁施工的噪音太嚴重，我沒辦法專心讀書。"
+    },
+    "tags": ["home", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1309",
+    "zh": ["增加", "增長"],
+    "ex": {
+      "ja": "日本を訪れる外国人観光客が増加しています。",
+      "furigana": "{日本|にほん}を{訪|おとず}れる{外国人|がいこくじん}{観光客|かんこうきゃく}が{増加|ぞうか}しています。",
+      "target": "増加",
+      "en": "The number of foreign tourists visiting Japan is increasing.",
+      "zh": "造訪日本的外國觀光客正在增加。"
+    },
+    "tags": ["society", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1310",
+    "zh": ["操作", "操縱"],
+    "ex": {
+      "ja": "祖母はまだ、スマホの操作に慣れていません。",
+      "furigana": "{祖母|そぼ}はまだ、スマホの{操作|そうさ}に{慣|な}れていません。",
+      "target": "操作",
+      "en": "My grandmother still isn't used to operating a smartphone.",
+      "zh": "我奶奶還不太會操作智慧型手機。"
+    },
+    "tags": ["technology"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1311",
+    "zh": ["想像"],
+    "ex": {
+      "ja": "十年後の自分を想像してみてください。",
+      "furigana": "{十年後|じゅうねんご}の{自分|じぶん}を{想像|そうぞう}してみてください。",
+      "target": "想像",
+      "en": "Try to imagine yourself ten years from now.",
+      "zh": "請試著想像十年後的自己。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-1312",
+    "zh": ["繼承", "遺產繼承"],
+    "ex": {
+      "ja": "父が亡くなって、兄が実家を相続しました。",
+      "furigana": "{父|ちち}が{亡|な}くなって、{兄|あに}が{実家|じっか}を{相続|そうぞく}しました。",
+      "target": "相続",
+      "en": "After my father passed away, my older brother inherited the family home.",
+      "zh": "父親過世後，哥哥繼承了老家。"
+    },
+    "tags": ["family", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-1313",
+    "zh": ["裝置", "設備"],
+    "ex": {
+      "ja": "この部屋には、火事を知らせる装置が付いています。",
+      "furigana": "この{部屋|へや}には、{火事|かじ}を{知|し}らせる{装置|そうち}が{付|つ}いています。",
+      "target": "装置",
+      "en": "This room is fitted with a device that alerts you to fires.",
+      "zh": "這個房間裝有火災警報裝置。"
+    },
+    "tags": ["technology"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1314",
+    "zh": ["相當", "頗、很"],
+    "ex": {
+      "ja": "彼は昨日から寝ていないので、相当疲れているはずです。",
+      "furigana": "{彼|かれ}は{昨日|きのう}から{寝|ね}ていないので、{相当|そうとう}{疲|つか}れているはずです。",
+      "target": "相当",
+      "en": "He hasn't slept since yesterday, so he must be pretty exhausted.",
+      "zh": "他從昨天就沒睡，應該相當累了。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1315",
+    "zh": ["速度"],
+    "ex": {
+      "ja": "学校の近くでは、車の速度を落としてください。",
+      "furigana": "{学校|がっこう}の{近|ちか}くでは、{車|くるま}の{速度|そくど}を{落|お}としてください。",
+      "target": "速度",
+      "en": "Please slow down your car near schools.",
+      "zh": "在學校附近請放慢車速。"
+    },
+    "tags": ["transport"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1316",
+    "zh": ["底", "底部"],
+    "ex": {
+      "ja": "よく混ぜないと、砂糖がコップの底に残りますよ。",
+      "furigana": "よく{混|ま}ぜないと、{砂糖|さとう}がコップの{底|そこ}に{残|のこ}りますよ。",
+      "target": "底",
+      "en": "If you don't stir it well, the sugar will be left at the bottom of the glass.",
+      "zh": "不好好攪拌的話，糖會沉在杯底喔。"
+    },
+    "tags": ["position", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1317",
+    "zh": ["於是", "因此"],
+    "ex": {
+      "ja": "道に迷ってしまいました。そこで、近くの人に聞きました。",
+      "furigana": "{道|みち}に{迷|まよ}ってしまいました。そこで、{近|ちか}くの{人|ひと}に{聞|き}きました。",
+      "target": "そこで",
+      "en": "I got lost, so I asked someone nearby.",
+      "zh": "我迷路了，於是問了附近的人。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1318",
+    "zh": ["組織", "機構", "（生物）組織"],
+    "ex": {
+      "ja": "大きな組織では、一人で決められないことが多いです。",
+      "furigana": "{大|おお}きな{組織|そしき}では、{一人|ひとり}で{決|き}められないことが{多|おお}いです。",
+      "target": "組織",
+      "en": "In a large organization, there are many things you can't decide on your own.",
+      "zh": "在大型組織裡，很多事情無法一個人決定。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-1319",
+    "zh": ["然後", "而且"],
+    "ex": {
+      "ja": "ドアが開きました。そして、先生が入ってきました。",
+      "furigana": "ドアが{開|あ}きました。そして、{先生|せんせい}が{入|はい}ってきました。",
+      "target": "そして",
+      "en": "The door opened, and then the teacher came in.",
+      "zh": "門開了，然後老師走了進來。"
+    },
+    "tags": ["basic"],
+    "freq": 1,
+    "note": "Really an N5-level word (the N5 list has そうして, n5-v-0357)."
+  },
+  {
+    "id": "n3-v-1320",
+    "zh": ["倒入、注入", "傾注（心力）"],
+    "ex": {
+      "ja": "カップにお湯を注いで、三分待ってください。",
+      "furigana": "カップにお{湯|ゆ}を{注|そそ}いで、{三分|さんぷん}{待|ま}ってください。",
+      "target": "注いで",
+      "en": "Pour hot water into the cup and wait three minutes.",
+      "zh": "把熱水倒進杯子裡，等三分鐘。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 2,
+    "note": "Same spelling as つぐ (n3-v-1501, alt 注ぐ); different reading."
+  }
+]

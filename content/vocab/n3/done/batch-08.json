@@ -1,0 +1,789 @@
+[
+  {
+    "id": "n3-v-0421",
+    "zh": ["岩石", "大石頭"],
+    "ex": {
+      "ja": "海岸に大きな岩がいくつも並んでいます。",
+      "furigana": "{海岸|かいがん}に{大|おお}きな{岩|いわ}がいくつも{並|なら}んでいます。",
+      "target": "岩",
+      "en": "Several large rocks line the shore.",
+      "zh": "海岸邊排列著好幾塊大岩石。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0422",
+    "zh": ["祝賀", "慶祝", "賀禮"],
+    "ex": {
+      "ja": "友達の結婚のお祝いに、花を贈りました。",
+      "furigana": "{友達|ともだち}の{結婚|けっこん}のお{祝|いわ}いに、{花|はな}を{贈|おく}りました。",
+      "target": "お祝い",
+      "en": "I sent flowers to celebrate my friend's wedding.",
+      "zh": "我送花祝賀朋友結婚。"
+    },
+    "tags": ["culture", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0423",
+    "zh": ["慶祝", "祝賀"],
+    "ex": {
+      "ja": "家族みんなで父の誕生日を祝いました。",
+      "furigana": "{家族|かぞく}みんなで{父|ちち}の{誕生日|たんじょうび}を{祝|いわ}いました。",
+      "target": "祝いました",
+      "en": "The whole family celebrated my father's birthday.",
+      "zh": "全家人一起為爸爸慶生。"
+    },
+    "tags": ["family", "culture"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0424",
+    "zh": ["可以說", "說起來"],
+    "ex": {
+      "ja": "この市場は、いわば町の台所です。",
+      "furigana": "この{市場|いちば}は、いわば{町|まち}の{台所|だいどころ}です。",
+      "target": "いわば",
+      "en": "This market is, so to speak, the town's kitchen.",
+      "zh": "這個市場可以說是這座城市的廚房。"
+    },
+    "tags": ["basic"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0425",
+    "zh": ["所謂的", "通常說的"],
+    "ex": {
+      "ja": "彼は子どものころから何でもできる、いわゆる天才です。",
+      "furigana": "{彼|かれ}は{子|こ}どものころから{何|なん}でもできる、いわゆる{天才|てんさい}です。",
+      "target": "いわゆる",
+      "en": "He has been able to do anything since he was a child; he's what you'd call a genius.",
+      "zh": "他從小就什麼都會，就是所謂的天才。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0426",
+    "zh": ["墨水"],
+    "ex": {
+      "ja": "プリンターのインクがなくなったので、買いに行きます。",
+      "furigana": "プリンターのインクがなくなったので、{買|か}いに{行|い}きます。",
+      "target": "インク",
+      "en": "The printer is out of ink, so I'm going to buy some.",
+      "zh": "印表機沒墨水了，所以我要去買。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0427",
+    "zh": ["印刷", "列印"],
+    "ex": {
+      "ja": "会議の資料を10部印刷してください。",
+      "furigana": "{会議|かいぎ}の{資料|しりょう}を10{部|ぶ}{印刷|いんさつ}してください。",
+      "target": "印刷して",
+      "en": "Please print ten copies of the meeting materials.",
+      "zh": "請把會議資料印十份。"
+    },
+    "tags": ["work", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0428",
+    "zh": ["印象"],
+    "ex": {
+      "ja": "初めて会ったとき、優しそうな人だという印象を受けました。",
+      "furigana": "{初|はじ}めて{会|あ}ったとき、{優|やさ}しそうな{人|ひと}だという{印象|いんしょう}を{受|う}けました。",
+      "target": "印象",
+      "en": "When I first met them, I got the impression that they were a kind person.",
+      "zh": "第一次見面時，對方給我一種很溫柔的印象。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0429",
+    "zh": ["引退", "退休"],
+    "ex": {
+      "ja": "あの選手は、今シーズンで引退するそうです。",
+      "furigana": "あの{選手|せんしゅ}は、{今|こん}シーズンで{引退|いんたい}するそうです。",
+      "target": "引退する",
+      "en": "I hear that player will retire at the end of this season.",
+      "zh": "聽說那位選手這一季打完就要退休了。"
+    },
+    "tags": ["work", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0430",
+    "zh": ["採訪", "訪談"],
+    "ex": {
+      "ja": "新聞の記者が、優勝した選手にインタビューしました。",
+      "furigana": "{新聞|しんぶん}の{記者|きしゃ}が、{優勝|ゆうしょう}した{選手|せんしゅ}にインタビューしました。",
+      "target": "インタビュー",
+      "en": "A newspaper reporter interviewed the winning athlete.",
+      "zh": "報社記者採訪了獲勝的選手。"
+    },
+    "tags": ["communication", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0431",
+    "zh": ["引用", "引述"],
+    "ex": {
+      "ja": "レポートに本の文章を引用するときは、書名も書いてください。",
+      "furigana": "レポートに{本|ほん}の{文章|ぶんしょう}を{引用|いんよう}するときは、{書名|しょめい}も{書|か}いてください。",
+      "target": "引用する",
+      "en": "When you quote a passage from a book in your report, please write the title too.",
+      "zh": "在報告中引用書中的文字時，請一併寫上書名。"
+    },
+    "tags": ["school"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0432",
+    "zh": ["威士忌"],
+    "ex": {
+      "ja": "父は寝る前に、ウイスキーを少しだけ飲みます。",
+      "furigana": "{父|ちち}は{寝|ね}る{前|まえ}に、ウイスキーを{少|すこ}しだけ{飲|の}みます。",
+      "target": "ウイスキー",
+      "en": "My father has just a little whiskey before bed.",
+      "zh": "我爸爸睡前會喝一點點威士忌。"
+    },
+    "tags": ["food"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0433",
+    "zh": ["上面的、上層的", "外面的、表面的"],
+    "ex": {
+      "ja": "外は寒いから、上着を着て行きなさい。",
+      "furigana": "{外|そと}は{寒|さむ}いから、{上|うわ}{着|ぎ}を{着|き}て{行|い}きなさい。",
+      "target": "上",
+      "en": "It's cold outside, so put on a jacket before you go.",
+      "zh": "外面很冷，穿件外套再出門。"
+    },
+    "tags": ["position", "clothing"],
+    "freq": 3,
+    "note": "うわ appears only in compounds such as 上着, 上履き and 上の空; the example shows 上着."
+  },
+  {
+    "id": "n3-v-0434",
+    "zh": ["魚"],
+    "ex": {
+      "ja": "早朝の魚市場は、とてもにぎやかです。",
+      "furigana": "{早朝|そうちょう}の{魚|うお}{市場|いちば}は、とてもにぎやかです。",
+      "target": "魚",
+      "en": "The fish market is very lively early in the morning.",
+      "zh": "清晨的魚市場非常熱鬧。"
+    },
+    "tags": ["animals", "food"],
+    "freq": 3,
+    "note": "In everyday speech a fish is さかな; うお survives in compounds such as 魚市場 and in set phrases."
+  },
+  {
+    "id": "n3-v-0435",
+    "zh": ["漱口"],
+    "ex": {
+      "ja": "外から帰ったら、手を洗ってうがいをしましょう。",
+      "furigana": "{外|そと}から{帰|かえ}ったら、{手|て}を{洗|あら}ってうがいをしましょう。",
+      "target": "うがい",
+      "en": "When you come home, wash your hands and gargle.",
+      "zh": "從外面回來後，要洗手和漱口。"
+    },
+    "tags": ["health", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0436",
+    "zh": ["收到", "領取", "接受"],
+    "ex": {
+      "ja": "郵便局で荷物を受け取りました。",
+      "furigana": "{郵便局|ゆうびんきょく}で{荷物|にもつ}を{受|う}け{取|と}りました。",
+      "target": "受け取りました",
+      "en": "I picked up a package at the post office.",
+      "zh": "我在郵局領了包裹。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0437",
+    "zh": ["移動", "挪動", "打動、使運轉"],
+    "ex": {
+      "ja": "机を窓の近くに動かしてもいいですか。",
+      "furigana": "{机|つくえ}を{窓|まど}の{近|ちか}くに{動|うご}かしてもいいですか。",
+      "target": "動かして",
+      "en": "May I move the desk closer to the window?",
+      "zh": "我可以把桌子移到窗邊嗎？"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0438",
+    "zh": ["兔子"],
+    "ex": {
+      "ja": "小学校で、白いうさぎを飼っています。",
+      "furigana": "{小学校|しょうがっこう}で、{白|しろ}いうさぎを{飼|か}っています。",
+      "target": "うさぎ",
+      "en": "The elementary school keeps a white rabbit.",
+      "zh": "小學裡養了一隻白兔。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0439",
+    "zh": ["牛"],
+    "ex": {
+      "ja": "北海道の広い牧場で、牛がのんびり草を食べています。",
+      "furigana": "{北海道|ほっかいどう}の{広|ひろ}い{牧場|ぼくじょう}で、{牛|うし}がのんびり{草|くさ}を{食|た}べています。",
+      "target": "牛",
+      "en": "On a wide Hokkaido farm, cows are leisurely grazing.",
+      "zh": "在北海道遼闊的牧場上，牛悠閒地吃著草。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0440",
+    "zh": ["失去", "喪失", "痛失（親人）"],
+    "ex": {
+      "ja": "試験に落ちて、すっかり自信を失いました。",
+      "furigana": "{試験|しけん}に{落|お}ちて、すっかり{自信|じしん}を{失|うしな}いました。",
+      "target": "失いました",
+      "en": "I failed the exam and completely lost my confidence.",
+      "zh": "考試沒考過，我完全失去了自信。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0441",
+    "zh": ["懷疑", "不相信"],
+    "ex": {
+      "ja": "あまりに安い値段を見て、自分の目を疑いました。",
+      "furigana": "あまりに{安|やす}い{値段|ねだん}を{見|み}て、{自分|じぶん}の{目|め}を{疑|うたが}いました。",
+      "target": "疑いました",
+      "en": "When I saw such a low price, I couldn't believe my eyes.",
+      "zh": "看到那麼便宜的價格，我簡直不敢相信自己的眼睛。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0442",
+    "zh": ["宇宙", "太空"],
+    "ex": {
+      "ja": "いつか宇宙から地球を見てみたいです。",
+      "furigana": "いつか{宇宙|うちゅう}から{地球|ちきゅう}を{見|み}てみたいです。",
+      "target": "宇宙",
+      "en": "Someday I'd like to see the Earth from space.",
+      "zh": "總有一天我想從太空看看地球。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0443",
+    "zh": ["討伐、攻打", "報（仇）"],
+    "ex": {
+      "ja": "物語の主人公は、父のかたきを討つために旅に出ました。",
+      "furigana": "{物語|ものがたり}の{主人公|しゅじんこう}は、{父|ちち}のかたきを{討|う}つために{旅|たび}に{出|で}ました。",
+      "target": "討つ",
+      "en": "The hero of the story set off on a journey to avenge his father.",
+      "zh": "故事的主角為了替父親報仇而踏上旅程。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0444",
+    "zh": ["射擊", "開（槍）"],
+    "ex": {
+      "ja": "映画の中で、男が空に向かって銃を撃ちました。",
+      "furigana": "{映画|えいが}の{中|なか}で、{男|おとこ}が{空|そら}に{向|む}かって{銃|じゅう}を{撃|う}ちました。",
+      "target": "撃ちました",
+      "en": "In the film, a man fired a gun into the sky.",
+      "zh": "電影中，有個男人朝天開槍。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0445",
+    "zh": ["不小心", "一時疏忽", "糊里糊塗"],
+    "ex": {
+      "ja": "うっかりして、電車に傘を忘れてしまいました。",
+      "furigana": "うっかりして、{電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。",
+      "target": "うっかり",
+      "en": "I carelessly left my umbrella on the train.",
+      "zh": "我一不小心把傘忘在電車上了。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0446",
+    "zh": ["映照", "倒映", "放映"],
+    "ex": {
+      "ja": "出かける前に、鏡に自分の姿を映してみました。",
+      "furigana": "{出|で}かける{前|まえ}に、{鏡|かがみ}に{自分|じぶん}の{姿|すがた}を{映|うつ}してみました。",
+      "target": "映して",
+      "en": "Before going out, I checked myself in the mirror.",
+      "zh": "出門前，我照了照鏡子看看自己的樣子。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0447",
+    "zh": ["控告", "訴說（痛苦等）", "呼籲"],
+    "ex": {
+      "ja": "工場の近くに住む人たちが、会社を訴えました。",
+      "furigana": "{工場|こうじょう}の{近|ちか}くに{住|す}む{人|ひと}たちが、{会社|かいしゃ}を{訴|うった}えました。",
+      "target": "訴えました",
+      "en": "People living near the factory sued the company.",
+      "zh": "住在工廠附近的居民控告了那家公司。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0448",
+    "zh": ["（被）拍進照片", "照得（好、不好）"],
+    "ex": {
+      "ja": "この写真に写っている人は誰ですか。",
+      "furigana": "この{写真|しゃしん}に{写|うつ}っている{人|ひと}は{誰|だれ}ですか。",
+      "target": "写って",
+      "en": "Who is the person in this photo?",
+      "zh": "這張照片裡的人是誰？"
+    },
+    "tags": ["hobbies", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0449",
+    "zh": ["映照", "倒映", "（畫面）出現"],
+    "ex": {
+      "ja": "湖に山が映っていて、とてもきれいです。",
+      "furigana": "{湖|みずうみ}に{山|やま}が{映|うつ}っていて、とてもきれいです。",
+      "target": "映って",
+      "en": "The mountain is reflected in the lake, and it's beautiful.",
+      "zh": "山倒映在湖面上，非常美麗。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0450",
+    "zh": ["呻吟", "（動物）低吼", "（機器）轟鳴"],
+    "ex": {
+      "ja": "知らない人を見て、犬が低い声でうなりました。",
+      "furigana": "{知|し}らない{人|ひと}を{見|み}て、{犬|いぬ}が{低|ひく}い{声|こえ}でうなりました。",
+      "target": "うなりました",
+      "en": "The dog growled in a low voice when it saw a stranger.",
+      "zh": "狗看到陌生人，低聲吼叫。"
+    },
+    "tags": ["animals"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0451",
+    "zh": ["搶奪", "奪走", "剝奪"],
+    "ex": {
+      "ja": "駅で、泥棒にかばんを奪われました。",
+      "furigana": "{駅|えき}で、{泥棒|どろぼう}にかばんを{奪|うば}われました。",
+      "target": "奪われました",
+      "en": "A thief snatched my bag at the station.",
+      "zh": "我的包包在車站被小偷搶走了。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0452",
+    "zh": ["馬"],
+    "ex": {
+      "ja": "牧場で、生まれて初めて馬に乗りました。",
+      "furigana": "{牧場|ぼくじょう}で、{生|う}まれて{初|はじ}めて{馬|うま}に{乗|の}りました。",
+      "target": "馬",
+      "en": "At the farm, I rode a horse for the first time in my life.",
+      "zh": "我在牧場第一次騎了馬。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0453",
+    "zh": ["出生", "出生地", "出身"],
+    "ex": {
+      "ja": "私は大阪生まれですが、東京で育ちました。",
+      "furigana": "{私|わたし}は{大阪|おおさか}{生|う}まれですが、{東京|とうきょう}で{育|そだ}ちました。",
+      "target": "生まれ",
+      "en": "I was born in Osaka, but I grew up in Tokyo.",
+      "zh": "我在大阪出生，但在東京長大。"
+    },
+    "tags": ["people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0454",
+    "zh": ["有無", "是否"],
+    "ex": {
+      "ja": "パーティーへの参加の有無を、金曜日までに知らせてください。",
+      "furigana": "パーティーへの{参加|さんか}の{有無|うむ}を、{金曜日|きんようび}までに{知|し}らせてください。",
+      "target": "有無",
+      "en": "Please let us know by Friday whether or not you will attend the party.",
+      "zh": "請在星期五前告知是否參加派對。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0455",
+    "zh": ["梅、梅樹", "梅子", "（松竹梅中）最低等級"],
+    "ex": {
+      "ja": "庭の梅の花が咲き始めました。",
+      "furigana": "{庭|にわ}の{梅|うめ}の{花|はな}が{咲|さ}き{始|はじ}めました。",
+      "target": "梅",
+      "en": "The plum blossoms in the garden have started to bloom.",
+      "zh": "院子裡的梅花開始綻放了。"
+    },
+    "tags": ["nature"],
+    "freq": 2,
+    "en": ["Japanese apricot, plum (ume)", "plum blossom", "lowest grade (of a three-tier ranking)"]
+  },
+  {
+    "id": "n3-v-0456",
+    "zh": ["埋", "填滿", "填補"],
+    "ex": {
+      "ja": "犬が庭に骨を埋めています。",
+      "furigana": "{犬|いぬ}が{庭|にわ}に{骨|ほね}を{埋|う}めています。",
+      "target": "埋めて",
+      "en": "The dog is burying a bone in the yard.",
+      "zh": "狗正在院子裡埋骨頭。"
+    },
+    "tags": ["daily"],
+    "freq": 2,
+    "en": ["to bury", "to fill (a gap, a blank)", "to make up for (a loss)"]
+  },
+  {
+    "id": "n3-v-0457",
+    "zh": ["背叛", "出賣", "辜負（期待）"],
+    "ex": {
+      "ja": "その映画は、いい意味で期待を裏切ってくれました。",
+      "furigana": "その{映画|えいが}は、いい{意味|いみ}で{期待|きたい}を{裏切|うらぎ}ってくれました。",
+      "target": "裏切って",
+      "en": "That film defied my expectations, in a good way.",
+      "zh": "那部電影出乎我的意料，而且是好的那種。"
+    },
+    "tags": ["people", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0458",
+    "zh": ["羨慕", "令人羨慕"],
+    "ex": {
+      "ja": "海外で働いている友達が羨ましいです。",
+      "furigana": "{海外|かいがい}で{働|はたら}いている{友達|ともだち}が{羨|うらや}ましいです。",
+      "target": "羨ましい",
+      "en": "I envy my friend who works overseas.",
+      "zh": "我很羨慕在國外工作的朋友。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0459",
+    "zh": ["暢銷", "賣得出去", "出名、受歡迎"],
+    "ex": {
+      "ja": "この新しいゲームは、若い人たちによく売れています。",
+      "furigana": "この{新|あたら}しいゲームは、{若|わか}い{人|ひと}たちによく{売|う}れています。",
+      "target": "売れて",
+      "en": "This new game is selling well among young people.",
+      "zh": "這款新遊戲在年輕人之間很暢銷。"
+    },
+    "tags": ["shopping"],
+    "freq": 1,
+    "en": ["to sell (well)", "to be sold", "to be popular, to become well known"]
+  },
+  {
+    "id": "n3-v-0460",
+    "zh": ["傳聞", "謠言", "八卦"],
+    "ex": {
+      "ja": "駅前の新しいパン屋がおいしいと噂になっています。",
+      "furigana": "{駅前|えきまえ}の{新|あたら}しいパン{屋|や}がおいしいと{噂|うわさ}になっています。",
+      "target": "噂",
+      "en": "Word is going around that the new bakery in front of the station is good.",
+      "zh": "大家都在傳車站前新開的麵包店很好吃。"
+    },
+    "tags": ["communication", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0461",
+    "zh": ["運氣", "命運"],
+    "ex": {
+      "ja": "宝くじが当たるなんて、本当に運がいいですね。",
+      "furigana": "{宝|たから}くじが{当|あ}たるなんて、{本当|ほんとう}に{運|うん}がいいですね。",
+      "target": "運",
+      "en": "You won the lottery? You're really lucky!",
+      "zh": "竟然中了彩券，你運氣真好啊。"
+    },
+    "tags": ["abstract", "feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0462",
+    "zh": ["柄", "把手"],
+    "ex": {
+      "ja": "強い風で、傘の柄が折れてしまいました。",
+      "furigana": "{強|つよ}い{風|かぜ}で、{傘|かさ}の{柄|え}が{折|お}れてしまいました。",
+      "target": "柄",
+      "en": "The strong wind snapped the handle of my umbrella.",
+      "zh": "強風把我的傘柄吹斷了。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "The same kanji read がら means 'pattern'."
+  },
+  {
+    "id": "n3-v-0463",
+    "zh": ["永遠", "永恆"],
+    "ex": {
+      "ja": "楽しい時間が永遠に続けばいいのに。",
+      "furigana": "{楽|たの}しい{時間|じかん}が{永遠|えいえん}に{続|つづ}けばいいのに。",
+      "target": "永遠",
+      "en": "If only this fun time could go on forever.",
+      "zh": "要是快樂的時光能永遠持續下去就好了。"
+    },
+    "tags": ["time", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0464",
+    "zh": ["永久", "永遠", "長久"],
+    "ex": {
+      "ja": "この会員カードは、永久に使えます。",
+      "furigana": "この{会員|かいいん}カードは、{永久|えいきゅう}に{使|つか}えます。",
+      "target": "永久",
+      "en": "This membership card can be used permanently.",
+      "zh": "這張會員卡可以永久使用。"
+    },
+    "tags": ["time"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0465",
+    "zh": ["影響"],
+    "ex": {
+      "ja": "台風の影響で、電車が止まっています。",
+      "furigana": "{台風|たいふう}の{影響|えいきょう}で、{電車|でんしゃ}が{止|と}まっています。",
+      "target": "影響",
+      "en": "Trains are stopped because of the typhoon.",
+      "zh": "受颱風影響，電車停駛了。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0466",
+    "zh": ["營業", "業務、銷售"],
+    "ex": {
+      "ja": "この店は朝九時から夜十時まで営業しています。",
+      "furigana": "この{店|みせ}は{朝|あさ}{九時|くじ}から{夜|よる}{十時|じゅうじ}まで{営業|えいぎょう}しています。",
+      "target": "営業して",
+      "en": "This shop is open from 9 a.m. to 10 p.m.",
+      "zh": "這家店從早上九點營業到晚上十點。"
+    },
+    "tags": ["work", "shopping"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0467",
+    "zh": ["衛星", "人造衛星"],
+    "ex": {
+      "ja": "月は地球のただ一つの衛星です。",
+      "furigana": "{月|つき}は{地球|ちきゅう}のただ{一|ひと}つの{衛星|えいせい}です。",
+      "target": "衛星",
+      "en": "The Moon is Earth's only satellite.",
+      "zh": "月球是地球唯一的衛星。"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0468",
+    "zh": ["營養"],
+    "ex": {
+      "ja": "栄養のバランスを考えて、毎日の食事を作っています。",
+      "furigana": "{栄養|えいよう}のバランスを{考|かんが}えて、{毎日|まいにち}の{食事|しょくじ}を{作|つく}っています。",
+      "target": "栄養",
+      "en": "I cook our daily meals with a balanced diet in mind.",
+      "zh": "我考慮營養均衡來準備每天的三餐。"
+    },
+    "tags": ["food", "health"],
+    "freq": 1
+  },
+  {
+    "id": "n3-v-0469",
+    "zh": ["笑臉", "笑容"],
+    "ex": {
+      "ja": "彼女はいつも笑顔で挨拶してくれます。",
+      "furigana": "{彼女|かのじょ}はいつも{笑顔|えがお}で{挨拶|あいさつ}してくれます。",
+      "target": "笑顔",
+      "en": "She always greets me with a smile.",
+      "zh": "她總是笑著跟我打招呼。"
+    },
+    "tags": ["feelings", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0470",
+    "zh": ["描寫", "描繪", "畫"],
+    "ex": {
+      "ja": "この小説は、ある家族の三十年を描いています。",
+      "furigana": "この{小説|しょうせつ}は、ある{家族|かぞく}の{三十年|さんじゅうねん}を{描|えが}いています。",
+      "target": "描いて",
+      "en": "This novel depicts thirty years in the life of a family.",
+      "zh": "這本小說描寫了一個家庭三十年的故事。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0471",
+    "zh": ["飼料", "餌、誘餌"],
+    "ex": {
+      "ja": "毎朝、池の金魚に餌をやります。",
+      "furigana": "{毎朝|まいあさ}、{池|いけ}の{金魚|きんぎょ}に{餌|えさ}をやります。",
+      "target": "餌",
+      "en": "Every morning I feed the goldfish in the pond.",
+      "zh": "我每天早上餵池塘裡的金魚。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0472",
+    "zh": ["能量", "能源", "精力"],
+    "ex": {
+      "ja": "太陽のエネルギーを使って電気を作ります。",
+      "furigana": "{太陽|たいよう}のエネルギーを{使|つか}って{電気|でんき}を{作|つく}ります。",
+      "target": "エネルギー",
+      "en": "We use energy from the sun to make electricity.",
+      "zh": "利用太陽的能量來發電。"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0473",
+    "zh": ["得到", "獲得", "取得"],
+    "ex": {
+      "ja": "この仕事を通して、多くの経験を得ました。",
+      "furigana": "この{仕事|しごと}を{通|とお}して、{多|おお}くの{経験|けいけん}を{得|え}ました。",
+      "target": "得ました",
+      "en": "Through this job, I gained a lot of experience.",
+      "zh": "透過這份工作，我獲得了很多經驗。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0474",
+    "zh": ["能、可能（接在動詞後）", "得到、獲得"],
+    "ex": {
+      "ja": "そういうミスは、誰にでも起こり得ることです。",
+      "furigana": "そういうミスは、{誰|だれ}にでも{起|お}こり{得|う}ることです。",
+      "target": "得る",
+      "en": "That kind of mistake can happen to anyone.",
+      "zh": "那種失誤任何人都有可能發生。"
+    },
+    "tags": ["abstract"],
+    "freq": 3,
+    "note": "うる is a literary form of える, met mainly in 〜得る meaning 'can, possible' (起こり得る, あり得る); the example shows that use."
+  },
+  {
+    "id": "n3-v-0475",
+    "zh": ["延期", "延後"],
+    "ex": {
+      "ja": "雨のため、運動会は来週に延期されました。",
+      "furigana": "{雨|あめ}のため、{運動会|うんどうかい}は{来週|らいしゅう}に{延期|えんき}されました。",
+      "target": "延期されました",
+      "en": "Because of rain, the sports day was postponed to next week.",
+      "zh": "因為下雨，運動會延到下週舉行。"
+    },
+    "tags": ["school", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0476",
+    "zh": ["演技", "表演"],
+    "ex": {
+      "ja": "あの俳優の演技は、本当にすばらしかったです。",
+      "furigana": "あの{俳優|はいゆう}の{演技|えんぎ}は、{本当|ほんとう}にすばらしかったです。",
+      "target": "演技",
+      "en": "That actor's performance was truly wonderful.",
+      "zh": "那位演員的演技真的很精湛。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0477",
+    "zh": ["援助", "支援", "資助"],
+    "ex": {
+      "ja": "大学の四年間、親から経済的な援助を受けていました。",
+      "furigana": "{大学|だいがく}の{四年間|よねんかん}、{親|おや}から{経済的|けいざいてき}な{援助|えんじょ}を{受|う}けていました。",
+      "target": "援助",
+      "en": "During my four years at university, I received financial support from my parents.",
+      "zh": "大學四年期間，我接受父母的經濟援助。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0478",
+    "zh": ["引擎", "發動機"],
+    "ex": {
+      "ja": "寒い朝は、車のエンジンがなかなかかかりません。",
+      "furigana": "{寒|さむ}い{朝|あさ}は、{車|くるま}のエンジンがなかなかかかりません。",
+      "target": "エンジン",
+      "en": "On cold mornings, the car engine just won't start.",
+      "zh": "寒冷的早上，車子的引擎很難發動。"
+    },
+    "tags": ["transport", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-0479",
+    "zh": ["演說", "演講"],
+    "ex": {
+      "ja": "選挙の前になると、駅前で演説をする人が増えます。",
+      "furigana": "{選挙|せんきょ}の{前|まえ}になると、{駅前|えきまえ}で{演説|えんぜつ}をする{人|ひと}が{増|ふ}えます。",
+      "target": "演説",
+      "en": "Before elections, more people give speeches in front of the station.",
+      "zh": "一到選舉前，在車站前演講的人就會變多。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n3-v-0480",
+    "zh": ["演奏"],
+    "ex": {
+      "ja": "週末、友達とピアノの演奏を聞きに行きました。",
+      "furigana": "{週末|しゅうまつ}、{友達|ともだち}とピアノの{演奏|えんそう}を{聞|き}きに{行|い}きました。",
+      "target": "演奏",
+      "en": "On the weekend, I went to a piano performance with a friend.",
+      "zh": "週末我和朋友去聽了鋼琴演奏。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  }
+]

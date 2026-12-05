@@ -1,0 +1,432 @@
+{
+  "topic": "casual",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "casual-endings",
+      "title": { "en": "じゃん, ってば, もん, し: endings with an attitude", "zhHant": "「じゃん」「ってば」「もん」「し」：帶情緒的句尾" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some casual endings add the speaker's attitude rather than any new meaning. You will hear these four all the time among friends, in dramas and on social media. All of them are casual: never use them with teachers, customers or people you have just met.",
+            "zhHant": "有些口語的句尾不增加意思，而是加上說話者的情緒。下面這四個在朋友之間、電視劇裡和社群網站上隨時都聽得到。它們都是口語，對老師、客人和剛認識的人絕對不要用。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Ending", "zhHant": "句尾" },
+            { "en": "What it adds", "zhHant": "加上的語氣" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜じゃん", { "en": "\"you see?\": points out something the listener should notice", "zhHant": "『你看吧』：指出對方應該注意到的事" }, "この{歌|うた}、いいじゃん。", { "en": "Hey, this song's good!", "zhHant": "這首歌不錯耶！" }],
+            ["〜じゃん", { "en": "the same, as a mild reproach", "zhHant": "同上，帶有輕微的責備" }, "{先|さき}に{言|い}ってくれればよかったじゃん。", { "en": "You could have told me before!", "zhHant": "你早點跟我說不就好了！" }],
+            ["〜ってば", { "en": "impatience: \"I'm telling you!\"", "zhHant": "不耐煩：『我都說了啦！』" }, "わかったってば。", { "en": "All right, I said I've got it!", "zhHant": "我知道了啦！" }],
+            ["〜（ん）だもん", { "en": "a childish excuse: \"but…!\"", "zhHant": "孩子氣的藉口：『可是人家……嘛！』" }, "だって、{眠|ねむ}かったんだもん。", { "en": "But I was sleepy!", "zhHant": "可是人家很睏嘛！" }],
+            ["〜し", { "en": "gives one reason and hints at more", "zhHant": "舉出一個理由，暗示還有別的理由" }, "{今日|きょう}は{雨|あめ}だし、{家|いえ}で{映画|えいが}でも{見|み}よう。", { "en": "It's raining today, so let's watch a film at home.", "zhHant": "今天下雨，我們就在家看個電影吧。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "じゃん comes from 〜じゃないか and began as Tokyo-area slang; today people all over Japan use it. ってば comes from と{言|い}っているのに, \"even though I'm saying so\", and also follows ねえ or a name when someone is not listening: ねえってば. もん is a short もの; it sounds childish or sulky, so adults use it mostly in fun. し can line up several reasons, or end the sentence and leave the conclusion unsaid.",
+            "zhHant": "「じゃん」來自「〜じゃないか」，原本是東京一帶的年輕人用語，現在日本各地都在用。「ってば」來自「と{言|い}っているのに」（我都這麼說了），對方不理你的時候，也可以接在「ねえ」或名字後面：「ねえってば」。「もん」是「もの」的縮短，聽起來孩子氣或在鬧彆扭，所以大人多半是開玩笑時才用。「し」可以列舉好幾個理由，也可以放在句尾，把結論留著不說。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "ねえ、{聞|き}いてる？ねえってば。", "en": "Hey, are you listening? Hey!", "zhHant": "欸，你有在聽嗎？欸，我在跟你說話啦。" },
+            { "ja": "この{店|みせ}、{安|やす}いし、おいしいし、よく{来|く}るんだ。", "en": "This place is cheap and the food's good, so I come here a lot.", "zhHant": "這家店又便宜又好吃，所以我常來。" },
+            { "ja": "だって、{宿題|しゅくだい}が{難|むずか}しすぎるんだもん。", "en": "But the homework is way too hard!", "zhHant": "可是作業太難了嘛！" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-casual-01",
+          "ask": { "en": "What does the speaker mean?", "zhHant": "說話者的意思是什麼？" },
+          "ja": "{遅|おく}れるなら、{連絡|れんらく}してくれればよかったじゃん。",
+          "options": [
+            { "en": "You could have let me know you'd be late!", "zhHant": "要遲到的話，你跟我說一聲不就好了！" },
+            { "en": "Thanks for letting me know you'd be late.", "zhHant": "謝謝你通知我你會遲到。" },
+            { "en": "I'll let you know if I'm going to be late.", "zhHant": "如果我會遲到，我會通知你。" },
+            { "en": "Did you let me know you'd be late?", "zhHant": "你有通知我你會遲到嗎？" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜ばよかったじゃん is a mild reproach: じゃん, from 〜じゃないか, says \"wouldn't that have been better?\" and expects the listener to see it. The speaker is not thanking anyone, promising anything or asking a question.",
+            "zhHant": "「〜ばよかったじゃん」是輕微的責備：「じゃん」來自「〜じゃないか」，意思是『那樣不是比較好嗎』，期待對方也明白。說話者不是在道謝、承諾，也不是在問問題。"
+          }
+        },
+        {
+          "id": "n3-q-casual-02",
+          "ask": {
+            "en": "Your mother has asked you three times to tidy your room. You answer わかった、あとでやるってば！ How do you sound?",
+            "zhHant": "媽媽已經叫你整理房間三次了。你回答：「わかった、あとでやるってば！」你聽起來是什麼語氣？"
+          },
+          "options": [
+            { "en": "Impatient", "zhHant": "不耐煩" },
+            { "en": "Apologetic", "zhHant": "很抱歉" },
+            { "en": "Surprised and pleased", "zhHant": "又驚又喜" },
+            { "en": "Unsure", "zhHant": "沒有把握" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ってば comes from と{言|い}っているのに, \"I'm telling you\", so it shows impatience at being asked again. An apology would be ごめん, and nothing here sounds surprised or unsure.",
+            "zhHant": "「ってば」來自「と{言|い}っているのに」（我都說了），表示被一再催促而不耐煩。道歉會說「ごめん」，這句話也沒有驚訝或沒把握的語氣。"
+          }
+        },
+        {
+          "id": "n3-q-casual-03",
+          "ja": "{今日|きょう}は{雨|あめ}だ（　）、{寒|さむ}いし、{家|いえ}で{映画|えいが}でも{見|み}ない？",
+          "options": ["し", "けど", "のに", "ても"],
+          "answer": 0,
+          "translation": { "en": "It's raining and it's cold, so why don't we watch a film at home?", "zhHant": "今天又下雨又冷，要不要在家看個電影？" },
+          "explain": {
+            "en": "Rain and cold are two reasons for staying in, so they are lined up with し, like the {寒|さむ}いし that follows. けど (but) does not fit the meaning. のに would need な after a noun ({雨|あめ}なのに), and ても cannot follow だ.",
+            "zhHant": "下雨和寒冷是待在家的兩個理由，所以用「し」列舉，和後面的「{寒|さむ}いし」一樣。「けど」（但是）意思不對。名詞後面接「のに」要說「{雨|あめ}なのに」，「ても」也不能接在「だ」後面。"
+          }
+        },
+        {
+          "id": "n3-q-casual-04",
+          "ask": {
+            "en": "A child is asked why she hasn't finished her homework. Which reply is a childish excuse?",
+            "zhHant": "有人問小女孩為什麼沒寫完作業。哪一個回答是孩子氣的藉口？"
+          },
+          "options": ["だって、{眠|ねむ}かったんだもん。", "{眠|ねむ}かったっけ？", "{眠|ねむ}くないってば。", "{眠|ねむ}くなったら{寝|ね}なさい。"],
+          "answer": 0,
+          "explain": {
+            "en": "だって…んだもん gives a reason in a childish, sulky way: \"but I was sleepy!\" {眠|ねむ}かったっけ？ asks whether she was sleepy, {眠|ねむ}くないってば impatiently insists she is not sleepy, and {寝|ね}なさい is a parent's order.",
+            "zhHant": "「だって…んだもん」用孩子氣、鬧彆扭的語氣說理由：『可是人家很睏嘛！』。「{眠|ねむ}かったっけ？」是在問自己是不是很睏，「{眠|ねむ}くないってば」是不耐煩地堅持自己不睏，「{寝|ね}なさい」則是父母的命令。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sound-contractions",
+      "title": { "en": "Fast-speech contractions: そりゃ, 〜けりゃ, 〜てんの, 〜とこ", "zhHant": "說得快時的縮約：「そりゃ」「〜けりゃ」「〜てんの」「〜とこ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "When people talk fast, sounds run together. At N4 you met 〜てる, 〜ちゃう and わかんない; here are more that you will hear all the time. Most are fine between friends, but the ones marked \"rough\" can sound tough or careless.",
+            "zhHant": "說話說得快的時候，聲音會連在一起。N4 學過「〜てる」「〜ちゃう」「わかんない」，下面是更多常聽到的縮約形。大部分在朋友之間都可以用，但標示『粗魯』的聽起來可能很兇或很隨便。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Full form", "zhHant": "完整形式" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["それは", "そりゃ", "そりゃ、{無理|むり}だよ。", { "en": "Well, that's impossible.", "zhHant": "那當然不可能啊。" }],
+            ["〜ければ", "〜けりゃ", "もっと{安|やす}けりゃ{買|か}うのに。", { "en": "If it were cheaper, I'd buy it.", "zhHant": "要是再便宜一點我就買了。" }],
+            ["〜ば", "〜りゃ、〜きゃ", "{今|いま}{行|い}きゃ{間|ま}に{合|あ}うよ。", { "en": "If you go now, you'll make it. (rough)", "zhHant": "現在去還來得及喔。（粗魯）" }],
+            ["〜ては", "〜ちゃ", "こんな{所|ところ}で{寝|ね}ちゃ、{風邪|かぜ}ひくよ。", { "en": "You'll catch a cold if you sleep in a place like this.", "zhHant": "在這種地方睡覺會感冒喔。" }],
+            ["〜ているの", "〜てんの", "{何|なに}やってんの？", { "en": "What are you doing?", "zhHant": "你在幹嘛？" }],
+            ["〜ところ", "〜とこ", "{今|いま}、{出|で}かけるとこ。", { "en": "I'm just about to go out.", "zhHant": "我正要出門。" }],
+            ["〜てくれない", "〜てくんない", "ちょっと{手伝|てつだ}ってくんない？", { "en": "Give me a hand, will you? (rough)", "zhHant": "幫我一下好不好？（粗魯）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two patterns explain most of them. An e-sound followed by ば or は melts into や: sore wa becomes sorya, yasukereba becomes yasukerya, ikeba becomes ikya. And a sound from the ら row (ら, り, る, れ) before a sound in the n-row often becomes ん: やってるの becomes やってんの, くれない becomes くんない, just like わかんない.",
+            "zhHant": "大部分都可以用兩個規律來理解。e 段的音後面接「ば」或「は」時，會融合成「や」：sore wa 變成 sorya，yasukereba 變成 yasukerya，ikeba 變成 ikya。「ら」行的音（「ら、り、る、れ」）後面接 n 行的音時，常常變成「ん」：「やってるの」變成「やってんの」，「くれない」變成「くんない」，就和「わかんない」一樣。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Learn to recognise all of them. If you want to use some yourself, start with そりゃ, 〜とこ and 〜てんの, which are the least rough, and keep them for friends.",
+            "zhHant": "這些都要聽得懂。如果想自己用，可以先從最不粗魯的「そりゃ」「〜とこ」「〜てんの」開始，而且只對朋友用。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-casual-05",
+          "ask": { "en": "In もっと{安|やす}けりゃ{買|か}うのに, what is {安|やす}けりゃ short for?", "zhHant": "「もっと{安|やす}けりゃ{買|か}うのに」裡的「{安|やす}けりゃ」是哪個說法的縮約？" },
+          "options": ["{安|やす}ければ", "{安|やす}くても", "{安|やす}いから", "{安|やす}くて"],
+          "answer": 0,
+          "explain": {
+            "en": "〜ければ shortens to 〜けりゃ: the れば melts into りゃ. The sentence means \"if it were cheaper, I'd buy it\". {安|やす}くても (even if), {安|やす}いから (because) and {安|やす}くて (and cheap) do not contract this way.",
+            "zhHant": "「〜ければ」縮約成「〜けりゃ」：「れば」融合成「りゃ」。整句的意思是『要是再便宜一點我就買了』。「{安|やす}くても」（即使）、「{安|やす}いから」（因為）、「{安|やす}くて」（便宜而且）都不會這樣縮約。"
+          }
+        },
+        {
+          "id": "n3-q-casual-06",
+          "ask": { "en": "A friend asks {何|なに}やってんの？ Which full form is this?", "zhHant": "朋友問：「{何|なに}やってんの？」這是哪一個完整形式？" },
+          "options": ["{何|なに}をやっているの？", "{何|なに}をやってしまうの？", "{何|なに}をやっておくの？", "{何|なに}をやってみるの？"],
+          "answer": 0,
+          "explain": {
+            "en": "やってんの comes from やってるの, itself short for やっているの: the る before の becomes ん. 〜てしまう would shorten to 〜ちゃう, 〜ておく to 〜とく, and 〜てみる does not shorten to てん.",
+            "zhHant": "「やってんの」來自「やってるの」，也就是「やっているの」的縮短：「の」前面的「る」變成「ん」。「〜てしまう」會縮成「〜ちゃう」，「〜ておく」會縮成「〜とく」，「〜てみる」則不會縮成「てん」。"
+          }
+        },
+        {
+          "id": "n3-q-casual-07",
+          "ask": { "en": "Which sentence means \"You'll catch a cold if you sleep in a place like this\"?", "zhHant": "哪一句是『在這種地方睡覺會感冒喔』的意思？" },
+          "options": [
+            "こんな{所|ところ}で{寝|ね}ちゃ、{風邪|かぜ}ひくよ。",
+            "こんな{所|ところ}で{寝|ね}ちゃった、{風邪|かぜ}ひくよ。",
+            "こんな{所|ところ}で{寝|ね}とく、{風邪|かぜ}ひくよ。",
+            "こんな{所|ところ}で{寝|ね}なきゃ、{風邪|かぜ}ひくよ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{寝|ね}ちゃ is short for {寝|ね}ては, \"if you sleep\", which leads to an unwanted result. {寝|ね}ちゃった means \"I fell asleep\", {寝|ね}とく means \"sleep in advance\", and {寝|ね}なきゃ means \"unless you sleep here\", the opposite of the meaning.",
+            "zhHant": "「{寝|ね}ちゃ」是「{寝|ね}ては」（如果睡覺的話）的縮約，後面接不好的結果。「{寝|ね}ちゃった」是『睡著了』，「{寝|ね}とく」是『先睡好』，「{寝|ね}なきゃ」則是『如果不在這裡睡』，意思相反。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "iisashi",
+      "title": { "en": "Leaving the sentence unfinished: 〜けど…, 〜から…, 〜て…", "zhHant": "話只說一半：「〜けど…」「〜から…」「〜て…」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese speakers often stop before the end of a sentence and let the listener fill in the rest. This is not laziness. Leaving out the request, the refusal or the excuse makes it softer, because the listener can guess it without your having to say it out loud. You will hear this in polite speech too.",
+            "zhHant": "日本人說話常常說到一半就停下來，讓對方自己補上後面的部分。這不是偷懶。把請求、拒絕或藉口省略掉，語氣會比較委婉，因為對方猜得到，你就不必明說。禮貌的說話方式裡也常聽到。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Unfinished sentence", "zhHant": "沒說完的句子" },
+            { "en": "Left unsaid", "zhHant": "省略的部分" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ちょっとお{願|ねが}いがあるんだけど…。", "{聞|き}いてくれる？", { "en": "I've got a favour to ask… (will you hear me out?)", "zhHant": "我有件事想拜託你……（可以聽我說嗎？）" }],
+            ["{明日|あした}はちょっと{用事|ようじ}があって…。", "{行|い}けません。", { "en": "I've got something on tomorrow… (so I can't come)", "zhHant": "明天我有點事……（所以不能去）" }],
+            ["もう{遅|おそ}いから…。", "{帰|かえ}ります。", { "en": "It's getting late… (so I'll be going)", "zhHant": "已經很晚了……（所以我要回去了）" }],
+            ["すみません、{道|みち}が{混|こ}んでいて…。", "{遅|おく}れました。", { "en": "Sorry, the roads were busy… (that's why I'm late)", "zhHant": "對不起，路上塞車……（所以遲到了）" }],
+            ["{先生|せんせい}に{聞|き}いてみたら？", "いいんじゃない？", { "en": "Why don't you ask the teacher?", "zhHant": "你要不要問問老師？" }],
+            ["もう{寝|ね}ないと…。", "いけない。", { "en": "I'd better get to bed…", "zhHant": "我得去睡了……" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The most useful polite version is a refusal: {申|もう}し{訳|わけ}ないんですが、その{日|ひ}はちょっと…。 Stopping at ちょっと is a clear but gentle no. In the same way, 〜んですけど at the start of a conversation tells the listener that you need something: すみません、{郵便局|ゆうびんきょく}を{探|さが}しているんですけど…。",
+            "zhHant": "最實用的禮貌用法是拒絕：「{申|もう}し{訳|わけ}ないんですが、その{日|ひ}はちょっと…。」說到「ちょっと」就停下來，是明確又委婉的拒絕。同樣地，在對話一開始用「〜んですけど」，就是告訴對方你需要幫忙：「すみません、{郵便局|ゆうびんきょく}を{探|さが}しているんですけど…。」"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{今度|こんど}の{土曜日|どようび}、みんなでカラオケに{行|い}くんだけど、{来|こ}ない？", "en": "We're all going to karaoke this Saturday. Want to come?", "zhHant": "這個星期六大家要去唱卡拉OK，你要不要來？" },
+            { "speaker": "B", "ja": "あ、{土曜日|どようび}はちょっと…。アルバイトがあって…。", "en": "Oh, Saturday's a bit… I've got my part-time job…", "zhHant": "啊，星期六有點……我要打工……" },
+            { "speaker": "A", "ja": "そっか、{残念|ざんねん}。じゃあ、また{今度|こんど}ね。", "en": "Oh well, too bad. Next time, then.", "zhHant": "這樣啊，好可惜。那下次吧。" },
+            { "speaker": "B", "ja": "うん、ごめんね。また{誘|さそ}って。", "en": "Yeah, sorry. Ask me again.", "zhHant": "嗯，抱歉喔。下次再約我。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-casual-08",
+          "ask": { "en": "You invite a friend out on Saturday, and she answers like this. What does she mean?", "zhHant": "你約朋友星期六出去，她這樣回答。她的意思是什麼？" },
+          "ja": "あ、{土曜日|どようび}はちょっと…。",
+          "options": [
+            { "en": "She can't come on Saturday.", "zhHant": "她星期六不能去。" },
+            { "en": "She can come, but only for a little while.", "zhHant": "她可以去，但只能待一下子。" },
+            { "en": "She'll be a little late on Saturday.", "zhHant": "她星期六會晚一點到。" },
+            { "en": "She is asking what time it starts.", "zhHant": "她在問幾點開始。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Stopping at ちょっと… leaves out the refusal itself (だめなんだ, {行|い}けない), which makes it a gentle no. Here ちょっと does not mean \"a little\" in amount or time, and the sentence asks nothing.",
+            "zhHant": "說到「ちょっと…」就停下來，是把拒絕的部分（「だめなんだ」「{行|い}けない」）省略掉，成為委婉的拒絕。這裡的「ちょっと」不是指數量或時間上的『一點點』，這句話也沒有在問問題。"
+          }
+        },
+        {
+          "id": "n3-q-casual-09",
+          "ask": { "en": "You go up to a shop assistant. Which is a natural, soft way to ask for help?", "zhHant": "你走向店員。哪一句是自然又委婉地請對方幫忙的說法？" },
+          "options": [
+            "すみません、この{本|ほん}を{探|さが}しているんですけど…。",
+            "すみません、この{本|ほん}を{探|さが}しているって。",
+            "すみません、この{本|ほん}を{探|さが}しちゃった。",
+            "すみません、この{本|ほん}を{探|さが}してたじゃん。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜んですけど… explains your situation and leaves the request unsaid, so the assistant knows to help. 〜って reports what someone else said, {探|さが}しちゃった means \"I ended up looking for it\", and じゃん is far too casual and makes no sense here.",
+            "zhHant": "「〜んですけど…」說明自己的情況，把請求留著不說，店員就知道要幫忙。「〜って」是轉述別人說的話，「{探|さが}しちゃった」是『不小心找了』，「じゃん」太隨便，在這裡意思也不通。"
+          }
+        },
+        {
+          "id": "n3-q-casual-10",
+          "ask": { "en": "What does this mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{先生|せんせい}に{聞|き}いてみたら？",
+          "options": [
+            { "en": "Why don't you ask the teacher?", "zhHant": "你要不要問問老師？" },
+            { "en": "What will happen if I ask the teacher?", "zhHant": "如果我問老師，會怎麼樣？" },
+            { "en": "Did you ask the teacher?", "zhHant": "你問過老師了嗎？" },
+            { "en": "The teacher asked you, didn't she?", "zhHant": "老師問過你了吧？" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜たら？ is short for 〜たらいいんじゃない？, so it is a suggestion. Asking about results would need a full sentence such as {聞|き}いたらどうなる？, \"did you ask\" is {聞|き}いた？, and the teacher asking you would be {先生|せんせい}に{聞|き}かれた.",
+            "zhHant": "「〜たら？」是「〜たらいいんじゃない？」的省略，是在提建議。問結果要說完整的句子，例如「{聞|き}いたらどうなる？」；『你問過了嗎』是「{聞|き}いた？」；老師問你則是「{先生|せんせい}に{聞|き}かれた」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gender-generation",
+      "title": { "en": "Who sounds like what: gender and generation", "zhHant": "聽起來像誰：性別與世代" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Casual Japanese often shows who is speaking. Some forms have traditionally sounded masculine and rough: ない pronounced ねえ ({知|し}らねえ), すげえ for すごい, the verb {食|く}う for {食|た}べる, {腹|はら}{減|へ}った for おなかすいた, and 〜だろ for 〜でしょ. Endings such as 〜わ and 〜のよ have traditionally sounded feminine.",
+            "zhHant": "口語常常透露出說話的人是誰。有些說法傳統上聽起來偏男性、比較粗魯：把「ない」說成「ねえ」（「{知|し}らねえ」）、把「すごい」說成「すげえ」、用「{食|く}う」代替「{食|た}べる」、用「{腹|はら}{減|へ}った」代替「おなかすいた」，以及用「〜だろ」代替「〜でしょ」。「〜わ」「〜のよ」等句尾傳統上則聽起來偏女性。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Neutral", "zhHant": "中性" },
+            { "en": "Traditionally masculine, rough", "zhHant": "傳統上偏男性、粗魯" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{知|し}らない", "{知|し}らねえ", { "en": "I don't know", "zhHant": "不知道" }],
+            ["すごい", "すげえ", { "en": "amazing", "zhHant": "好厲害" }],
+            ["おなかすいた", "{腹|はら}{減|へ}った", { "en": "I'm hungry", "zhHant": "肚子餓了" }],
+            ["{食|た}べる", "{食|く}う", { "en": "eat", "zhHant": "吃" }],
+            ["〜でしょ？", "〜だろ？", { "en": "…, right?", "zhHant": "……對吧？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Today the lines are much weaker. Many young women say すげえ among friends, and many men prefer soft forms. Dramas, manga and anime exaggerate the differences, so do not copy a character's way of talking before you know how it sounds.",
+            "zhHant": "現在這些界線已經淡了很多。很多年輕女性在朋友之間也說「すげえ」，很多男性則喜歡用柔和的說法。電視劇、漫畫和動畫會誇大這些差異，所以在知道聽起來是什麼感覺之前，不要模仿角色的說話方式。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Generation shows in vocabulary. Young people use words like these among friends; older people use them much less, and none of them belongs at work.",
+            "zhHant": "世代的差異表現在用詞上。年輕人在朋友之間常用下面這些詞；年長的人比較少用，而且這些詞都不適合在職場上用。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "めっちゃ", "meaning": { "en": "very, really", "zhHant": "超、非常" }, "note": { "en": "from the Kansai area, now heard everywhere: めっちゃおいしい", "zhHant": "來自關西地區，現在到處都聽得到：「めっちゃおいしい」" } },
+            { "ja": "{超|ちょう}〜", "meaning": { "en": "super-", "zhHant": "超級……" }, "note": { "en": "{超|ちょう}{楽|たの}しい (super fun)", "zhHant": "「{超|ちょう}{楽|たの}しい」（超好玩）" } },
+            { "ja": "マジで", "meaning": { "en": "seriously; really?", "zhHant": "真的；真的假的？" } },
+            { "ja": "ヤバい", "meaning": { "en": "awful, or amazing", "zhHant": "糟了，或是超讚" }, "note": { "en": "originally \"dangerous\"; the situation tells you which", "zhHant": "原本是『危險』的意思；是好是壞要看情況" } },
+            { "ja": "〜みたいな", "meaning": { "en": "kind of like…", "zhHant": "好像……那樣" }, "note": { "en": "added after a quote to make it vaguer", "zhHant": "加在引用的話後面，讓語氣變得含糊" } }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-casual-11",
+          "ask": { "en": "Which phrase has traditionally sounded rough and masculine?", "zhHant": "哪一個說法傳統上聽起來偏男性、比較粗魯？" },
+          "options": ["{腹|はら}{減|へ}った", "おなかすいた", "{疲|つか}れた", "{眠|ねむ}い"],
+          "answer": 0,
+          "explain": {
+            "en": "{腹|はら} for \"stomach\" and {減|へ}る for \"get hungry\" make {腹|はら}{減|へ}った a rough, traditionally male way of saying you are hungry. おなかすいた is the neutral version, and {疲|つか}れた and {眠|ねむ}い are neutral words that anyone uses.",
+            "zhHant": "用「{腹|はら}」表示肚子、用「{減|へ}る」表示餓，所以「{腹|はら}{減|へ}った」是粗魯、傳統上偏男性的『肚子餓了』。「おなかすいた」是中性的說法，「{疲|つか}れた」「{眠|ねむ}い」也都是任何人都會用的中性詞語。"
+          }
+        },
+        {
+          "id": "n3-q-casual-12",
+          "ask": { "en": "Your friend takes a bite of cake, smiles broadly and says this. What does she mean?", "zhHant": "朋友吃了一口蛋糕，滿臉笑容地這樣說。她的意思是什麼？" },
+          "ja": "このケーキ、ヤバい！",
+          "options": [
+            { "en": "This cake is amazingly good!", "zhHant": "這個蛋糕好吃得不得了！" },
+            { "en": "This cake is dangerous to eat.", "zhHant": "這個蛋糕吃了很危險。" },
+            { "en": "This cake has gone bad.", "zhHant": "這個蛋糕壞掉了。" },
+            { "en": "This cake is far too expensive.", "zhHant": "這個蛋糕太貴了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ヤバい began as \"dangerous\", but young people also use it for something so good it is almost too much. Her big smile tells you it is praise here. With a worried face, the same words could mean the cake has gone off.",
+            "zhHant": "「ヤバい」原本是『危險』的意思，但年輕人也用來形容好到不行的東西。她滿臉笑容，可見這裡是在稱讚。如果是一臉擔心地說，同一句話也可能是蛋糕壞掉了。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "style-switch",
+      "title": { "en": "One message, two styles", "zhHant": "同一件事，兩種說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Switching between casual and polite speech is a skill of its own. When you turn a message for a friend into one for a teacher or boss, four things change: plain forms become です／ます, contractions go back to their full forms, casual words become standard words or keigo, and a cushion phrase often appears at the start.",
+            "zhHant": "在口語和禮貌體之間切換，本身就是一種技巧。把對朋友說的話改成對老師或上司說的話時，有四個地方要改：普通形改成「です／ます」，縮約形改回完整的形式，口語詞改成一般用語或敬語，而且開頭常常要加一句緩衝的話。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "To a friend", "zhHant": "對朋友" },
+            { "en": "To your teacher or boss", "zhHant": "對老師或上司" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ごめん、{明日|あした}{行|い}けなくなっちゃった。", "{申|もう}し{訳|わけ}ありません、{明日|あした}{伺|うかが}えなくなってしまいました。", { "en": "Sorry, it turns out I can't come tomorrow.", "zhHant": "對不起，明天我不能去了。" }],
+            ["これ、ちょっと{見|み}てくんない？", "すみません、これを{少|すこ}し{見|み}ていただけませんか。", { "en": "Could you take a look at this?", "zhHant": "可以幫我看一下這個嗎？" }],
+            ["マジで？{知|し}らなかった。", "{本当|ほんとう}ですか。{存|ぞん}じませんでした。", { "en": "Really? I didn't know.", "zhHant": "真的嗎？我都不知道。" }],
+            ["じゃ、{先|さき}に{帰|かえ}るね。", "では、お{先|さき}に{失礼|しつれい}します。", { "en": "Well, I'll head off first.", "zhHant": "那我先走了。" }],
+            ["それ、いいじゃん。", "それはいいですね。", { "en": "That's a good idea.", "zhHant": "那個主意不錯耶。" }],
+            ["わかった、やっとく。", "{承知|しょうち}しました。やっておきます。", { "en": "Got it, I'll take care of it.", "zhHant": "知道了，我會先處理好。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A common slip is to make the ending polite but keep a contraction or a casual word: やっとくです, {見|み}てくんないですか or マジですか all sound odd to a teacher. Change the whole sentence, not just the end.",
+            "zhHant": "常見的錯誤是只把句尾改成禮貌體，卻保留了縮約形或口語詞：「やっとくです」「{見|み}てくんないですか」「マジですか」對老師說都很奇怪。要改就整句一起改，不能只改句尾。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-casual-13",
+          "ask": {
+            "en": "Your boss asks you to send a document. Which is the polite version of わかった、やっとく。?",
+            "zhHant": "上司請你寄一份文件。「わかった、やっとく。」的禮貌說法是哪一個？"
+          },
+          "options": ["{承知|しょうち}しました。やっておきます。", "わかりました。やっとくです。", "{承知|しょうち}した。やっておくよ。", "わかった。やっておきます。"],
+          "answer": 0,
+          "explain": {
+            "en": "Every part has to change: {承知|しょうち}しました for わかった, and the full やっておきます for やっとく. やっとくです keeps the contraction, {承知|しょうち}した…よ stays in plain form, and わかった。やっておきます mixes casual and polite.",
+            "zhHant": "每個部分都要改：「わかった」改成「{承知|しょうち}しました」，「やっとく」改成完整的「やっておきます」。「やっとくです」保留了縮約形，「{承知|しょうち}した…よ」還是普通形，「わかった。やっておきます」則把口語和禮貌體混在一起。"
+          }
+        },
+        {
+          "id": "n3-q-casual-14",
+          "ask": { "en": "You have to cancel tomorrow's appointment with your teacher. Which is appropriate?", "zhHant": "你必須取消明天和老師的約。哪一句恰當？" },
+          "options": [
+            "{申|もう}し{訳|わけ}ありません、{明日|あした}{伺|うかが}えなくなってしまいました。",
+            "ごめん、{明日|あした}{行|い}けなくなっちゃった。",
+            "{申|もう}し{訳|わけ}ありません、{明日|あした}{行|い}けなくなっちゃった。",
+            "ごめん、{明日|あした}{伺|うかが}えなくなってしまいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a teacher, the apology, the verb and the ending all need to be polite: {申|もう}し{訳|わけ}ありません, the humble {伺|うかが}える and 〜てしまいました. The second is for a friend, and the last two mix casual and polite parts.",
+            "zhHant": "對老師說時，道歉、動詞和句尾都要用禮貌的說法：「{申|もう}し{訳|わけ}ありません」、謙讓的「{伺|うかが}える」和「〜てしまいました」。第二句是對朋友說的，後兩句則把口語和禮貌的部分混在一起。"
+          }
+        }
+      ]
+    }
+  ]
+}

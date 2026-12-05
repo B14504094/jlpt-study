@@ -1,0 +1,458 @@
+[
+  {
+    "id": "n3-g-078",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜てもらえませんか",
+    "formation": "Vて形 + もらえませんか（もらえる＝もらう の可能形）；くだけた形：〜てもらえない？",
+    "meaning": {
+      "en": "could you …? (polite request)",
+      "zhHant": "可以請你…嗎？；能不能幫我…？"
+    },
+    "explanation": {
+      "en": "〜てもらえませんか is a polite, soft request. もらえる is the potential form of もらう, so it literally asks 'Can't I receive the favour of your doing …?': もう少しゆっくり話してもらえませんか ('Could you speak a little more slowly?'). It suits colleagues, classmates, shop staff and people you don't know well; among friends 〜てもらえない？ is common. A step more polite is 〜ていただけませんか (N4).",
+      "zhHant": "「〜てもらえませんか」是客氣、委婉的請託。「もらえる」是「もらう」的可能形，字面意思是『我能不能得到你為我做…的恩惠？』：「もう少しゆっくり話してもらえませんか」（可以請你說慢一點嗎？）。適合對同事、同學、店員或不太熟的人使用；朋友之間常說「〜てもらえない？」。再客氣一級的說法是「〜ていただけませんか」（N4）。"
+    },
+    "notes": {
+      "en": "From plain to polite: 〜て(ください) → 〜てくれませんか ≈ 〜てもらえませんか → 〜ていただけませんか → 〜ていただけないでしょうか. The negative question sounds softer than もらえますか. Chinese speakers often turn 可以…嗎 into 〜てもいいですか, but that asks permission for your own action: 'Could you open the window?' is 窓を開けてもらえませんか, while 窓を開けてもいいですか means 'May I open the window?'.",
+      "zhHant": "禮貌程度由低到高：「〜て（ください）」→「〜てくれませんか」≈「〜てもらえませんか」→「〜ていただけませんか」→「〜ていただけないでしょうか」。用否定疑問的說法比「もらえますか」更委婉。中文的『可以…嗎』常被直接翻成「〜てもいいですか」，但那是請求對方允許『自己』做某事：『可以請你開窗嗎』要說「窓を開けてもらえませんか」，說「窓を開けてもいいですか」就變成『我可以開窗嗎』了。"
+    },
+    "keys": ["[てで]もらえ(ません|ない)"],
+    "examples": [
+      {
+        "ja": "すみません、この荷物を少しの間、見ていてもらえませんか。",
+        "furigana": "すみません、この{荷物|にもつ}を{少|すこ}しの{間|あいだ}、{見|み}ていてもらえませんか。",
+        "en": "Excuse me, could you keep an eye on my bags for a moment?",
+        "zhHant": "不好意思，可以請你幫我看一下行李嗎？"
+      },
+      {
+        "ja": "来週の会議の書類、明日までにまとめてもらえませんか。",
+        "furigana": "{来週|らいしゅう}の{会議|かいぎ}の{書類|しょるい}、{明日|あした}までにまとめてもらえませんか。",
+        "en": "Could you put together the documents for next week's meeting by tomorrow?",
+        "zhHant": "下星期開會的文件，可以請你在明天以前整理好嗎？"
+      },
+      {
+        "ja": "今ちょっと手が離せないので、代わりに電話に出てもらえませんか。",
+        "furigana": "{今|いま}ちょっと{手|て}が{離|はな}せないので、{代|か}わりに{電話|でんわ}に{出|で}てもらえませんか。",
+        "en": "I'm a bit tied up right now. Could you answer the phone for me?",
+        "zhHant": "我現在有點走不開，可以請你幫我接一下電話嗎？"
+      },
+      {
+        "ja": "ねえ、そこの塩、取ってもらえない？",
+        "furigana": "ねえ、そこの{塩|しお}、{取|と}ってもらえない？",
+        "en": "Hey, could you pass me the salt?",
+        "zhHant": "欸，可以幫我拿一下那邊的鹽嗎？"
+      }
+    ],
+    "similar": ["n4-g-039", "n4-g-038", "n3-g-080", "n5-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、写真を（　）もらえませんか。",
+        "furigana": "すみません、{写真|しゃしん}を（　）もらえませんか。",
+        "options": ["{撮|と}る", "{撮|と}り", "{撮|と}って", "{撮|と}った"],
+        "answer": 2,
+        "en": "Excuse me, could you take a photo for us?",
+        "zhHant": "不好意思，可以請你幫我們拍張照嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "ペンを忘れてしまったんですが、ちょっと貸して（　）。",
+        "furigana": "ペンを{忘|わす}れてしまったんですが、ちょっと{貸|か}して（　）。",
+        "options": ["あげませんか", "もらえませんか", "もらいたいですか", "くれてもいいですか"],
+        "answer": 1,
+        "en": "I've forgotten my pen. Could you lend me one for a moment?",
+        "zhHant": "我忘了帶筆，可以借我一下嗎？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、この{書類|しょるい}の",
+        "pieces": ["{書|か}き{方|かた}を", "{教|おし}えて", "もらえ", "ません"],
+        "suffix": "か。",
+        "en": "Excuse me, could you show me how to fill in this form?",
+        "zhHant": "不好意思，可以請你教我這份文件怎麼填嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-079",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜させてもらう／〜させていただく",
+    "formation": "V使役形のて形 + もらう／いただく（休む → 休ませて、説明する → 説明させて、来る → 来させて）",
+    "meaning": {
+      "en": "(humbly) do; be allowed to do",
+      "zhHant": "（請容我）…；讓我…（謙讓）"
+    },
+    "explanation": {
+      "en": "Causative て-form + もらう／いただく literally means 'receive (your) letting me do', and it presents your own action humbly, as something done with the listener's permission or thanks to them: 明日は休ませていただきます ('I'll be taking tomorrow off, if I may'). いただく is the humble version used at work and in formal speech: それでは、自己紹介させていただきます. もらう is the plain version for friends and family: 先輩の車を使わせてもらった ('My senior let me use his car').",
+      "zhHant": "「使役て形＋もらう／いただく」字面意思是『得到（對方）讓我做…』，用來謙虛地表達自己的動作，好像是在對方的允許或恩惠下才做的：「明日は休ませていただきます」（明天請容我請假）。「いただく」是謙讓說法，用在職場或正式場合：「それでは、自己紹介させていただきます」（那麼，請容我自我介紹）。「もらう」是一般說法，用在朋友、家人之間：「先輩の車を使わせてもらった」（前輩讓我用了他的車）。"
+    },
+    "notes": {
+      "en": "It describes your own actions only. Don't drop the causative: 説明していただきます means 'I'll have you explain', the opposite. Group 1 verbs take せる (休ませて, 使わせて); adding an extra さ (✗ 休まさせて) is a common error. Compare 〜させてください (N4), which asks for permission, while 〜させていただきます announces what you are going to do. Some people find させていただく overused where no permission is involved, but it is everywhere in business Japanese.",
+      "zhHant": "只能用在自己的動作上。不要漏掉使役形：「説明していただきます」是『請您說明』，意思正好相反。第一類動詞接「せる」（「休ませて」「使わせて」），多加一個「さ」（✗「休まさせて」）是常見的錯誤。請和「〜させてください」（N4）比較：那是請求許可，「〜させていただきます」則是告知自己要做的事。有人認為在不需要對方允許的場合也用「させていただく」太過頭，但它在商務日語中非常普遍。"
+    },
+    "keys": ["させて(もら|いただ)", "せて(もら|いただ)"],
+    "examples": [
+      {
+        "ja": "体の具合が悪いので、今日は早めに帰らせていただきます。",
+        "furigana": "{体|からだ}の{具合|ぐあい}が{悪|わる}いので、{今日|きょう}は{早|はや}めに{帰|かえ}らせていただきます。",
+        "en": "I'm not feeling well, so I'll be leaving a little early today, if I may.",
+        "zhHant": "我身體不太舒服，今天請容我早點回去。"
+      },
+      {
+        "ja": "夏休みに、おじの店で働かせてもらいました。",
+        "furigana": "{夏休|なつやす}みに、おじの{店|みせ}で{働|はたら}かせてもらいました。",
+        "en": "During the summer holidays, my uncle let me work at his shop.",
+        "zhHant": "暑假的時候，叔叔讓我在他的店裡打工。"
+      },
+      {
+        "ja": "それでは、私から新しい計画について説明させていただきます。",
+        "furigana": "それでは、{私|わたし}から{新|あたら}しい{計画|けいかく}について{説明|せつめい}させていただきます。",
+        "en": "Now, allow me to explain the new plan.",
+        "zhHant": "那麼，請容我來說明新的計畫。"
+      },
+      {
+        "ja": "この書類、コピーさせてもらってもいいですか。",
+        "furigana": "この{書類|しょるい}、コピーさせてもらってもいいですか。",
+        "en": "Would it be all right if I made a copy of this document?",
+        "zhHant": "這份文件可以讓我影印一下嗎？"
+      }
+    ],
+    "similar": ["n4-g-042", "n4-g-053", "n3-g-083", "n4-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "熱があるので、今日は（　）いただきます。",
+        "furigana": "{熱|ねつ}があるので、{今日|きょう}は（　）いただきます。",
+        "options": ["{休|やす}む", "{休|やす}ませ", "{休|やす}ませて", "{休|やす}まされて"],
+        "answer": 2,
+        "en": "I have a fever, so I'll be taking today off, if I may.",
+        "zhHant": "我發燒了，今天請容我請假。"
+      },
+      {
+        "kind": "form",
+        "ja": "それでは、会議を（　）させていただきます。",
+        "furigana": "それでは、{会議|かいぎ}を（　）させていただきます。",
+        "options": ["{始|はじ}まら", "{始|はじ}め", "{始|はじ}めて", "{始|はじ}まり"],
+        "answer": 1,
+        "en": "Well then, let us begin the meeting.",
+        "zhHant": "那麼，會議就此開始。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみませんが、",
+        "pieces": ["この", "パソコンを", "{使|つか}わせて", "もらって"],
+        "suffix": "もいいですか。",
+        "en": "Excuse me, would it be all right if I used this computer?",
+        "zhHant": "不好意思，可以讓我用一下這台電腦嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-080",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜ていただけないでしょうか",
+    "formation": "Vて形 + いただけないでしょうか（いただける＝いただく の可能形）；お／ご〜いただけないでしょうか",
+    "meaning": {
+      "en": "would it be possible for you to …? (very polite)",
+      "zhHant": "能否請您…？；不知道能不能麻煩您…？"
+    },
+    "explanation": {
+      "en": "This is one of the most polite ways to ask for something: いただける (the potential of humble いただく) + ない + でしょうか, roughly 'I wonder if I might not receive the favour of …'. It is used with superiors, teachers and customers, in business emails, and for requests that put the other person to trouble: 来週の会議の日を変えていただけないでしょうか. It is often softened further with a cushion phrase such as お忙しいところすみませんが.",
+      "zhHant": "這是最客氣的請託說法之一：「いただける」（謙讓語「いただく」的可能形）＋「ない」＋「でしょうか」，大意是『不知道能不能承蒙您為我…』。用在對上司、老師、客人說話時或商務電子郵件中，也用在會給對方添麻煩的請求：「来週の会議の日を変えていただけないでしょうか」（能否請您更改下星期開會的日期？）。前面常再加上「お忙しいところすみませんが」之類的緩衝說法。"
+    },
+    "notes": {
+      "en": "It is a step more polite than 〜ていただけませんか (N4), because でしょうか adds hesitation. Among friends it sounds stiff and distant, so use 〜てもらえない？ there. For your own action, combine it with the causative: 早く帰らせていただけないでしょうか ('Might I be allowed to leave early?'). Keep the verb in the て-form: ✗ 書きいただけないでしょうか (the honorific version is お書きいただけないでしょうか).",
+      "zhHant": "因為「でしょうか」多了一層猶豫的語氣，所以比「〜ていただけませんか」（N4）更客氣。對朋友說會顯得生硬、有距離，朋友之間用「〜てもらえない？」就好。請求允許自己做某事時，可以和使役形一起用：「早く帰らせていただけないでしょうか」（不知道能不能讓我早點回去？）。動詞要用「て」形：✗「書きいただけないでしょうか」（尊敬的說法是「お書きいただけないでしょうか」）。"
+    },
+    "keys": ["[てで]いただけないでしょうか"],
+    "examples": [
+      {
+        "ja": "お忙しいところすみませんが、この書類を確認していただけないでしょうか。",
+        "furigana": "お{忙|いそが}しいところすみませんが、この{書類|しょるい}を{確認|かくにん}していただけないでしょうか。",
+        "en": "I'm sorry to bother you when you're busy, but would you mind checking this document?",
+        "zhHant": "百忙之中打擾您很抱歉，能否請您確認一下這份文件？"
+      },
+      {
+        "ja": "申し訳ありませんが、レポートの提出を一日延ばしていただけないでしょうか。",
+        "furigana": "{申|もう}し{訳|わけ}ありませんが、レポートの{提出|ていしゅつ}を{一日|いちにち}{延|の}ばしていただけないでしょうか。",
+        "en": "I'm very sorry, but would it be possible to extend the report deadline by one day?",
+        "zhHant": "非常抱歉，能否請您讓報告的繳交期限延後一天？"
+      },
+      {
+        "ja": "先生、私の作文を一度読んでいただけないでしょうか。",
+        "furigana": "{先生|せんせい}、{私|わたし}の{作文|さくぶん}を{一度|いちど}{読|よ}んでいただけないでしょうか。",
+        "en": "Professor, would you be willing to read over my essay once?",
+        "zhHant": "老師，能不能請您看一下我的作文？"
+      },
+      {
+        "ja": "もしよろしければ、駅までの道を教えていただけないでしょうか。",
+        "furigana": "もしよろしければ、{駅|えき}までの{道|みち}を{教|おし}えていただけないでしょうか。",
+        "en": "If it's no trouble, could you possibly tell me the way to the station?",
+        "zhHant": "如果方便的話，能否請您告訴我去車站的路？"
+      }
+    ],
+    "similar": ["n4-g-039", "n3-g-078", "n3-g-079", "n4-g-095"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみませんが、こちらにお名前を（　）いただけないでしょうか。",
+        "furigana": "すみませんが、こちらにお{名前|なまえ}を（　）いただけないでしょうか。",
+        "options": ["{書|か}く", "{書|か}こう", "{書|か}いて", "{書|か}いた"],
+        "answer": 2,
+        "en": "Excuse me, would you mind writing your name here?",
+        "zhHant": "不好意思，能否請您在這裡寫上大名？"
+      },
+      {
+        "kind": "form",
+        "ja": "先生、明日の発表の練習を見て（　）。",
+        "furigana": "{先生|せんせい}、{明日|あした}の{発表|はっぴょう}の{練習|れんしゅう}を{見|み}て（　）。",
+        "options": ["いただかないでしょうか", "いただけないでしょうか", "さしあげないでしょうか", "もらわないでしょうか"],
+        "answer": 1,
+        "en": "Professor, would you be so kind as to watch me practise for tomorrow's presentation?",
+        "zhHant": "老師，能不能請您看我練習明天的報告？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{申|もう}し{訳|わけ}ありませんが、もう{一度|いちど}",
+        "pieces": ["{説明|せつめい}", "して", "いただけない", "でしょう"],
+        "suffix": "か。",
+        "en": "I'm sorry, but would you mind explaining it once more?",
+        "zhHant": "不好意思，能否請您再說明一次？"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-081",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜ばいいのに／〜たらいいのに",
+    "formation": "V条件形（〜ば）+ いいのに／Vた形 + ら + いいのに；い形容詞：〜ければいいのに；な形容詞・N：〜だったらいいのに",
+    "meaning": {
+      "en": "I wish …; it would be nice if …; why don't (you) just …?",
+      "zhHant": "要是…就好了；…不就好了嘛"
+    },
+    "explanation": {
+      "en": "〜ばいいのに／〜たらいいのに expresses a wish that reality were different, with a sigh of regret or frustration: 毎日が休みだったらいいのに ('I wish every day were a holiday'). Said about someone else, it is a mild criticism or suggestion: 疲れているなら、早く寝ればいいのに ('If you're tired, why don't you just go to bed early?'). The のに marks the gap between the wish and the real situation.",
+      "zhHant": "「〜ばいいのに／〜たらいいのに」表示希望現實能夠不一樣，帶有惋惜或不滿的語氣：「毎日が休みだったらいいのに」（要是每天都放假就好了）。用在別人身上時，是溫和的批評或建議：「疲れているなら、早く寝ればいいのに」（累了的話，早點睡不就好了嘛）。「のに」表示願望和現實之間的落差。"
+    },
+    "notes": {
+      "en": "Compare 〜ばいい／〜たらいい (N4), neutral advice ('all you have to do is'), and 〜ばよかった (N4), regret about the past. 〜といい (next point) is a hopeful wish with no frustration, so 'I hope it's sunny tomorrow' is 明日晴れるといいね; 晴れればいいのに sounds as if you expect rain. Said directly to a superior, ばいいのに sounds critical. It is conversational, often with ね or なあ.",
+      "zhHant": "請和「〜ばいい／〜たらいい」（N4，中性的建議『只要…就好』）及「〜ばよかった」（N4，對過去的後悔）比較。下一個句型「〜といい」是單純的期望，沒有不滿，所以『希望明天是晴天』要說「明日晴れるといいね」；說「晴れればいいのに」聽起來像是你覺得會下雨。直接對上司說「ばいいのに」會顯得在批評他。這是口語說法，常加上「ね」或「なあ」。"
+    },
+    "keys": ["(ば|たら|だら)いいのに"],
+    "examples": [
+      {
+        "ja": "わからないなら、先生に聞けばいいのに。",
+        "furigana": "わからないなら、{先生|せんせい}に{聞|き}けばいいのに。",
+        "en": "If he doesn't understand, he should just ask the teacher.",
+        "zhHant": "不懂的話，問老師不就好了嘛。"
+      },
+      {
+        "ja": "明日の試験、なければいいのになあ。",
+        "furigana": "{明日|あした}の{試験|しけん}、なければいいのになあ。",
+        "en": "I wish there were no exam tomorrow.",
+        "zhHant": "要是明天沒有考試就好了。"
+      },
+      {
+        "ja": "この店、もう少し駅から近ければいいのにね。",
+        "furigana": "この{店|みせ}、もう{少|すこ}し{駅|えき}から{近|ちか}ければいいのにね。",
+        "en": "It would be nice if this shop were a bit closer to the station, wouldn't it?",
+        "zhHant": "這家店要是離車站再近一點就好了。"
+      },
+      {
+        "ja": "私も、兄みたいに背が高かったらいいのに。",
+        "furigana": "{私|わたし}も、{兄|あに}みたいに{背|せ}が{高|たか}かったらいいのに。",
+        "en": "I wish I were tall like my older brother.",
+        "zhHant": "要是我也像哥哥一樣高就好了。"
+      }
+    ],
+    "similar": ["n4-g-024", "n4-g-025", "n3-g-082", "n3-g-116"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "そんなに眠いなら、少し（　）いいのに。",
+        "furigana": "そんなに{眠|ねむ}いなら、{少|すこ}し（　）いいのに。",
+        "options": ["{寝|ね}る", "{寝|ね}よう", "{寝|ね}れば", "{寝|ね}た"],
+        "answer": 2,
+        "en": "If you're that sleepy, why don't you just take a little nap?",
+        "zhHant": "那麼睏的話，稍微睡一下不就好了嘛。"
+      },
+      {
+        "kind": "form",
+        "ja": "このかばん、もう少し（　）いいのに。",
+        "furigana": "このかばん、もう{少|すこ}し（　）いいのに。",
+        "options": ["{軽|かる}い", "{軽|かる}ければ", "{軽|かる}く", "{軽|かる}かった"],
+        "answer": 1,
+        "en": "I wish this bag were a little lighter.",
+        "zhHant": "這個包包要是再輕一點就好了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{行|い}きたくないなら、はっきり",
+        "pieces": ["{行|い}かない", "って", "{言|い}え", "ば"],
+        "suffix": "いいのに。",
+        "en": "If she doesn't want to go, she should just say clearly that she isn't going.",
+        "zhHant": "不想去的話，清楚說『不去』不就好了嘛。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-082",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜といい（願望）",
+    "formation": "V辞書形／Vない形／い形容詞 + といい；な形容詞・N + だ + といい（ですね／なあ／んですが）",
+    "meaning": {
+      "en": "I hope …; it would be good if …",
+      "zhHant": "希望…；要是…就好了"
+    },
+    "explanation": {
+      "en": "〜といい expresses a hope that something will turn out well, usually something outside the speaker's control: 明日晴れるといいですね ('I hope it's sunny tomorrow'). Common endings are といいですね (hoping together with the listener), といいなあ (to yourself) and といいんですが or といいけど (a hope mixed with some worry). Nouns and な-adjectives take だ: 優しい先生だといいな.",
+      "zhHant": "「〜といい」表示希望事情能有好的結果，通常是說話者自己無法控制的事：「明日晴れるといいですね」（希望明天是晴天）。常見的句尾有：「といいですね」（和對方一起期盼）、「といいなあ」（自言自語）、「といいんですが」或「といいけど」（期望中帶著一點擔心）。名詞和「な」形容詞要加「だ」：「優しい先生だといいな」（希望是位溫柔的老師）。"
+    },
+    "notes": {
+      "en": "Unlike 〜ばいいのに, there is no sense of regret or criticism; it simply looks forward. For things you can control yourself, use 〜ようにする or 〜つもりだ, and for wanting someone else to act, 〜てほしい (N4). 〜ますように (N4) is closer to a prayer. Note that 〜といいですよ said to someone is advice, 'you'd do well to …': この薬を飲むといいですよ.",
+      "zhHant": "和「〜ばいいのに」不同，沒有惋惜或批評的意思，只是單純地期盼。自己能控制的事要用「〜ようにする」或「〜つもりだ」；希望別人做某事則用「〜てほしい」（N4）。「〜ますように」（N4）比較接近祈禱。另外，對別人說「〜といいですよ」是建議『…比較好喔』：「この薬を飲むといいですよ」（吃這個藥會比較好喔）。"
+    },
+    "keys": ["といい"],
+    "examples": [
+      {
+        "ja": "今度の旅行、雨が降らないといいですね。",
+        "furigana": "{今度|こんど}の{旅行|りょこう}、{雨|あめ}が{降|ふ}らないといいですね。",
+        "en": "I hope it doesn't rain on our trip.",
+        "zhHant": "希望這次旅行不會下雨。"
+      },
+      {
+        "ja": "試験に合格するといいなあ。",
+        "furigana": "{試験|しけん}に{合格|ごうかく}するといいなあ。",
+        "en": "I really hope I pass the exam.",
+        "zhHant": "真希望能考上。"
+      },
+      {
+        "ja": "隣に引っ越してくる人が、静かな人だといいんですが。",
+        "furigana": "{隣|となり}に{引|ひ}っ{越|こ}してくる{人|ひと}が、{静|しず}かな{人|ひと}だといいんですが。",
+        "en": "I hope whoever is moving in next door is a quiet person.",
+        "zhHant": "希望搬到隔壁的人是個安靜的人。"
+      },
+      {
+        "ja": "田中さんの手術が、無事に終わるといいですね。",
+        "furigana": "{田中|たなか}さんの{手術|しゅじゅつ}が、{無事|ぶじ}に{終|お}わるといいですね。",
+        "en": "I hope Mr Tanaka's operation goes smoothly.",
+        "zhHant": "希望田中先生的手術能順利結束。"
+      }
+    ],
+    "similar": ["n3-g-081", "n4-g-100", "n4-g-041", "n4-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日のテスト、簡単（　）といいなあ。",
+        "furigana": "{明日|あした}のテスト、{簡単|かんたん}（　）といいなあ。",
+        "options": ["な", "の", "だ", "に"],
+        "answer": 2,
+        "en": "I hope tomorrow's test is easy.",
+        "zhHant": "希望明天的考試很簡單。"
+      },
+      {
+        "kind": "form",
+        "ja": "風邪、早く（　）といいですね。",
+        "furigana": "{風邪|かぜ}、{早|はや}く（　）といいですね。",
+        "options": ["{治|なお}って", "{治|なお}る", "{治|なお}ろう", "{治|なお}り"],
+        "answer": 1,
+        "en": "I hope your cold gets better soon.",
+        "zhHant": "希望你的感冒早日康復。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{来週|らいしゅう}の{面接|めんせつ}、",
+        "pieces": ["うまく", "いく", "と", "いい"],
+        "suffix": "ですね。",
+        "en": "I hope your interview next week goes well.",
+        "zhHant": "希望你下星期的面試順利。"
+      }
+    ]
+  },
+  {
+    "id": "n3-g-083",
+    "level": "N3",
+    "lesson": 12,
+    "pattern": "〜（さ）せてあげる",
+    "formation": "V使役形のて形 + あげる（人 + に／を + 〜せてあげる・〜させてあげる）",
+    "meaning": {
+      "en": "let someone do (as a favour)",
+      "zhHant": "讓（某人）…（出於好意給對方方便）"
+    },
+    "explanation": {
+      "en": "Causative て-form + あげる means you kindly allow someone to do what they want: 弟に私のゲームをさせてあげた ('I let my little brother play my game'). The person allowed is usually younger than you or of lower status, or an animal. They are marked with に, or with を when the verb takes no object: 子どもを遊ばせてあげる ('let the children play').",
+      "zhHant": "「使役て形＋あげる」表示出於好意，讓對方做他想做的事：「弟に私のゲームをさせてあげた」（我讓弟弟玩我的電玩）。被允許的人通常是年紀比自己小、地位比自己低的人或動物，用「に」表示；動詞沒有受詞時也可以用「を」：「子どもを遊ばせてあげる」（讓孩子們玩）。"
+    },
+    "notes": {
+      "en": "The plain causative 〜させる can sound like 'make (someone) do', so adding てあげる makes it clear you are letting them do it as a favour. Because あげる presents you as doing a favour, don't use it about superiors; ask with 〜ていただけませんか instead. Compare 〜させてもらう (you receive permission) and 〜させてください (you ask for it). Chinese 讓 covers both 'make' and 'let'; Japanese separates them with てあげる.",
+      "zhHant": "單用使役形「〜させる」有時聽起來像『強迫對方做』，加上「てあげる」就能清楚表示是出於好意『讓』對方做。因為「あげる」表示自己施恩，所以不能用在上司或長輩身上，那時要改用「〜ていただけませんか」之類的請託。請和「〜させてもらう」（自己得到允許）及「〜させてください」（請求允許）比較。中文的『讓』同時有『叫…做』和『允許…做』的意思，日文則靠「てあげる」來區分。"
+    },
+    "keys": ["させてあげ", "[あかがさたなばまらわ]せてあげ"],
+    "examples": [
+      {
+        "ja": "妹に、私の新しいパソコンを使わせてあげました。",
+        "furigana": "{妹|いもうと}に、{私|わたし}の{新|あたら}しいパソコンを{使|つか}わせてあげました。",
+        "en": "I let my little sister use my new computer.",
+        "zhHant": "我讓妹妹用我的新電腦。"
+      },
+      {
+        "ja": "子どもたちが楽しそうなので、もう少し公園で遊ばせてあげましょう。",
+        "furigana": "{子|こ}どもたちが{楽|たの}しそうなので、もう{少|すこ}し{公園|こうえん}で{遊|あそ}ばせてあげましょう。",
+        "en": "The kids are having fun, so let's let them play in the park a little longer.",
+        "zhHant": "孩子們玩得很開心，就讓他們在公園再玩一下吧。"
+      },
+      {
+        "ja": "息子が留学したいと言うので、行かせてあげることにしました。",
+        "furigana": "{息子|むすこ}が{留学|りゅうがく}したいと{言|い}うので、{行|い}かせてあげることにしました。",
+        "en": "Our son says he wants to study abroad, so we've decided to let him go.",
+        "zhHant": "兒子說想去留學，所以我們決定讓他去。"
+      },
+      {
+        "ja": "田中さんは疲れているみたいだから、今日は早く帰らせてあげたらどうですか。",
+        "furigana": "{田中|たなか}さんは{疲|つか}れているみたいだから、{今日|きょう}は{早|はや}く{帰|かえ}らせてあげたらどうですか。",
+        "en": "Tanaka looks tired. Why don't you let him go home early today?",
+        "zhHant": "田中好像很累，今天就讓他早點回去，你覺得呢？"
+      }
+    ],
+    "similar": ["n3-g-079", "n4-g-042", "n4-g-053", "n4-g-036"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "子どもが犬を飼いたいと言うので、（　）あげることにしました。",
+        "furigana": "{子|こ}どもが{犬|いぬ}を{飼|か}いたいと{言|い}うので、（　）あげることにしました。",
+        "options": ["{飼|か}わされて", "{飼|か}えて", "{飼|か}わせて", "{飼|か}わせ"],
+        "answer": 2,
+        "en": "Our child says he wants a dog, so we've decided to let him have one.",
+        "zhHant": "孩子說想養狗，所以我們決定讓他養。"
+      },
+      {
+        "kind": "form",
+        "ja": "妹がやってみたいと言ったので、料理を（　）てあげた。",
+        "furigana": "{妹|いもうと}がやってみたいと{言|い}ったので、{料理|りょうり}を（　）てあげた。",
+        "options": ["され", "させ", "さ", "せ"],
+        "answer": 1,
+        "en": "My little sister said she wanted to try, so I let her do the cooking.",
+        "zhHant": "妹妹說想試試看，所以我讓她做菜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{犬|いぬ}が{走|はし}りたそうだったので、{広|ひろ}い{公園|こうえん}で",
+        "pieces": ["{自由|じゆう}に", "{走|はし}ら", "せて", "あげ"],
+        "suffix": "ました。",
+        "en": "The dog looked like it wanted to run, so I let it run freely in a big park.",
+        "zhHant": "狗看起來很想跑，所以我讓牠在大公園裡自由地跑。"
+      }
+    ]
+  }
+]

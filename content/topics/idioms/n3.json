@@ -1,0 +1,715 @@
+{
+  "topic": "idioms",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "head-and-mouth",
+      "title": { "en": "Head, face and mouth", "zhHant": "頭、臉和嘴巴" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned {顔|かお}が{広|ひろ}い and {鼻|はな}が{高|たか}い. Many more body idioms describe a person's character, and several come in opposite pairs: {口|くち}が{軽|かる}い is someone who cannot keep a secret, {口|くち}が{堅|かた}い someone who can. Notice the kanji too: a stubborn head is {固|かた}い, a mouth that keeps secrets is usually {堅|かた}い.",
+            "zhHant": "N4 學過「{顔|かお}が{広|ひろ}い」和「{鼻|はな}が{高|たか}い」。還有很多用身體部位描寫個性的慣用句，其中有幾組意思相反：「{口|くち}が{軽|かる}い」是守不住秘密的人，「{口|くち}が{堅|かた}い」是守得住秘密的人。也要注意漢字：頑固的頭用「{固|かた}い」，守口如瓶的嘴通常寫成「{堅|かた}い」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{頭|あたま}が{固|かた}い",
+              "meaning": { "en": "stubborn, unable to accept new ideas", "zhHant": "頭腦僵化、死腦筋" },
+              "note": {
+                "en": "The opposite is {頭|あたま}が{柔|やわ}らかい: flexible in your thinking.",
+                "zhHant": "相反的說法是「{頭|あたま}が{柔|やわ}らかい」：想法很有彈性。"
+              }
+            },
+            {
+              "ja": "{頭|あたま}に{来|く}る",
+              "meaning": { "en": "to get angry, to be really annoyed", "zhHant": "火大、氣得要命" },
+              "note": {
+                "en": "Casual and usually in the past: {頭|あたま}に{来|き}た. Close to {腹|はら}が{立|た}つ from N4.",
+                "zhHant": "口語說法，通常用過去式：「{頭|あたま}に{来|き}た」。和 N4 學過的「{腹|はら}が{立|た}つ」意思相近。"
+              }
+            },
+            {
+              "ja": "{口|くち}が{軽|かる}い",
+              "meaning": { "en": "unable to keep a secret, talking too freely", "zhHant": "嘴巴不牢、守不住秘密" }
+            },
+            {
+              "ja": "{口|くち}が{堅|かた}い",
+              "meaning": { "en": "able to keep a secret", "zhHant": "嘴巴很緊、守口如瓶" },
+              "note": {
+                "en": "A compliment: you can trust this person with something private.",
+                "zhHant": "是稱讚的說法：可以放心把私事告訴這個人。"
+              }
+            },
+            {
+              "ja": "{口|くち}を{出|だ}す",
+              "meaning": { "en": "to butt in, to give your opinion on something that is not your business", "zhHant": "插嘴、多管閒事" },
+              "note": { "en": "The matter takes に: {人|ひと}の{仕事|しごと}に{口|くち}を{出|だ}す.", "zhHant": "插手的事情用「に」：「{人|ひと}の{仕事|しごと}に{口|くち}を{出|だ}す」。" }
+            },
+            {
+              "ja": "{顔|かお}を{出|だ}す",
+              "meaning": { "en": "to show up, to drop in (at a party or meeting)", "zhHant": "露個臉、到場一下" },
+              "note": {
+                "en": "Often for a short visit: ちょっと{顔|かお}を{出|だ}す.",
+                "zhHant": "常指短暫出席：「ちょっと{顔|かお}を{出|だ}す」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{父|ちち}は{頭|あたま}が{固|かた}くて、{私|わたし}の{考|かんが}えを{聞|き}いてくれません。",
+              "en": "My father is so stubborn that he won't listen to my ideas.",
+              "zhHant": "我爸爸很死腦筋，都不肯聽我的想法。"
+            },
+            {
+              "ja": "{友達|ともだち}が{約束|やくそく}をすっかり{忘|わす}れていて、{頭|あたま}に{来|き}ました。",
+              "en": "My friend had completely forgotten our plans, and I was furious.",
+              "zhHant": "朋友把我們的約定忘得一乾二淨，我氣死了。"
+            },
+            {
+              "ja": "{彼|かれ}は{口|くち}が{軽|かる}いから、この{話|はなし}はしないほうがいいですよ。",
+              "en": "He can't keep a secret, so you'd better not tell him about this.",
+              "zhHant": "他嘴巴不牢，這件事最好不要跟他說喔。"
+            },
+            {
+              "ja": "{森|もり}さんは{口|くち}が{堅|かた}いので、{安心|あんしん}して{相談|そうだん}できます。",
+              "en": "Mori-san can keep a secret, so you can talk to her without worrying.",
+              "zhHant": "森小姐嘴巴很緊，可以放心找她商量。"
+            },
+            {
+              "ja": "{母|はは}は{私|わたし}の{仕事|しごと}のことに、すぐ{口|くち}を{出|だ}します。",
+              "en": "My mother is always quick to butt in about my job.",
+              "zhHant": "我媽媽對我工作上的事，總是很快就插嘴。"
+            },
+            {
+              "ja": "{忙|いそが}しいですが、パーティーには{少|すこ}しだけ{顔|かお}を{出|だ}します。",
+              "en": "I'm busy, but I'll drop in at the party for a little while.",
+              "zhHant": "雖然很忙，不過我會去派對露個臉。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-idioms-01",
+          "ja": "{秘密|ひみつ}を{相談|そうだん}するなら、（　）{人|ひと}がいいです。",
+          "options": ["{口|くち}が{軽|かる}い", "{口|くち}が{堅|かた}い", "{頭|あたま}が{固|かた}い", "{顔|かお}が{広|ひろ}い"],
+          "answer": 1,
+          "translation": {
+            "en": "If you want to talk about a secret, it's best to choose someone who can keep one.",
+            "zhHant": "如果要商量秘密的事，最好找嘴巴緊的人。"
+          },
+          "explain": {
+            "en": "{口|くち}が{堅|かた}い is someone who keeps secrets. {口|くち}が{軽|かる}い is the opposite, {頭|あたま}が{固|かた}い is being stubborn, and {顔|かお}が{広|ひろ}い (knowing lots of people) is no reason to trust someone with a secret.",
+            "zhHant": "「{口|くち}が{堅|かた}い」是守得住秘密的人。「{口|くち}が{軽|かる}い」意思正好相反，「{頭|あたま}が{固|かた}い」是死腦筋，「{顔|かお}が{広|ひろ}い」（人脈廣）也不是可以託付秘密的理由。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-02",
+          "ja": "{部長|ぶちょう}は（　）ので、{新|あたら}しいやり{方|かた}を{全然|ぜんぜん}{試|ため}してくれません。",
+          "options": ["{口|くち}が{堅|かた}い", "{鼻|はな}が{高|たか}い", "{顔|かお}が{広|ひろ}い", "{頭|あたま}が{固|かた}い"],
+          "answer": 3,
+          "translation": {
+            "en": "Our manager is so set in his ways that he won't try new methods at all.",
+            "zhHant": "部長很死腦筋，完全不肯嘗試新的做法。"
+          },
+          "explain": {
+            "en": "Refusing to try anything new is {頭|あたま}が{固|かた}い. {口|くち}が{堅|かた}い sounds the same but means keeping secrets. {鼻|はな}が{高|たか}い is feeling proud and {顔|かお}が{広|ひろ}い is knowing many people.",
+            "zhHant": "不肯嘗試新事物是「{頭|あたま}が{固|かた}い」。「{口|くち}が{堅|かた}い」發音一樣，意思卻是守得住秘密。「{鼻|はな}が{高|たか}い」是引以為傲，「{顔|かお}が{広|ひろ}い」是人脈很廣。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eyes-ears-neck",
+      "title": { "en": "Eyes, ears and neck", "zhHant": "眼睛、耳朵和脖子" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These idioms appear often in workplace Japanese and in stories. Several of them replace a plain verb: {目|め}を{通|とお}す is a way of reading, {耳|みみ}にする is a way of hearing. Pay attention to the particles, which are part of each idiom.",
+            "zhHant": "這些慣用句在職場和故事裡都很常見。其中有幾個可以代替一般的動詞：「{目|め}を{通|とお}す」是一種『看』，「{耳|みみ}にする」是一種『聽』。也要注意助詞，助詞也是慣用句的一部分。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{目|め}を{通|とお}す",
+              "meaning": { "en": "to look through, to read over (a document)", "zhHant": "過目、瀏覽一遍（文件等）" },
+              "note": {
+                "en": "The document takes に: {書類|しょるい}に{目|め}を{通|とお}す.",
+                "zhHant": "文件用「に」：「{書類|しょるい}に{目|め}を{通|とお}す」。"
+              }
+            },
+            {
+              "ja": "{目|め}が{回|まわ}る",
+              "meaning": { "en": "to be extremely busy; to feel dizzy", "zhHant": "忙得團團轉；頭暈" },
+              "note": {
+                "en": "Literally the eyes spin. Often {目|め}が{回|まわ}るほど{忙|いそが}しい.",
+                "zhHant": "字面是『眼睛在轉』。常說「{目|め}が{回|まわ}るほど{忙|いそが}しい」。"
+              }
+            },
+            {
+              "ja": "{目|め}を{離|はな}す",
+              "meaning": { "en": "to take your eyes off something", "zhHant": "移開視線、不看著" },
+              "note": {
+                "en": "Usually in warnings: {子供|こども}から{目|め}を{離|はな}さないでください.",
+                "zhHant": "常用在提醒：「{子供|こども}から{目|め}を{離|はな}さないでください」。"
+              }
+            },
+            {
+              "ja": "{耳|みみ}にする",
+              "meaning": { "en": "to hear (by chance), to hear it said", "zhHant": "（偶然）聽到、聽說" },
+              "note": {
+                "en": "Often about news or rumours: {噂|うわさ}を{耳|みみ}にする.",
+                "zhHant": "常用在消息或傳聞：「{噂|うわさ}を{耳|みみ}にする」。"
+              }
+            },
+            {
+              "ja": "{耳|みみ}を{疑|うたが}う",
+              "meaning": { "en": "to not believe your ears", "zhHant": "不敢相信自己的耳朵" }
+            },
+            {
+              "ja": "{首|くび}を{長|なが}くする",
+              "meaning": { "en": "to wait eagerly, to look forward to impatiently", "zhHant": "引頸期盼、望眼欲穿" },
+              "note": {
+                "en": "Almost always {首|くび}を{長|なが}くして{待|ま}つ.",
+                "zhHant": "幾乎都說「{首|くび}を{長|なが}くして{待|ま}つ」。"
+              }
+            },
+            {
+              "ja": "{首|くび}をかしげる",
+              "meaning": { "en": "to tilt your head in doubt; to be puzzled", "zhHant": "歪著頭納悶、感到疑惑" }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{会議|かいぎ}の{前|まえ}に、この{資料|しりょう}に{目|め}を{通|とお}しておいてください。",
+              "en": "Please look through these papers before the meeting.",
+              "zhHant": "開會前請先把這份資料看過一遍。"
+            },
+            {
+              "ja": "{年末|ねんまつ}は{目|め}が{回|まわ}るほど{忙|いそが}しいです。",
+              "en": "At the end of the year I'm so busy my head spins.",
+              "zhHant": "年底忙得團團轉。"
+            },
+            {
+              "ja": "{駅前|えきまえ}のパン{屋|や}が{閉|し}まるという{話|はなし}を{耳|みみ}にしました。",
+              "en": "I heard that the bakery in front of the station is closing.",
+              "zhHant": "我聽說車站前的麵包店要關了。"
+            },
+            {
+              "ja": "{合格|ごうかく}したと{聞|き}いて、{自分|じぶん}の{耳|みみ}を{疑|うたが}いました。",
+              "en": "When I heard I had passed, I couldn't believe my ears.",
+              "zhHant": "聽到自己考上了，我簡直不敢相信自己的耳朵。"
+            },
+            {
+              "ja": "{祖母|そぼ}は{孫|まご}が{来|く}るのを{首|くび}を{長|なが}くして{待|ま}っています。",
+              "en": "My grandmother is eagerly waiting for her grandchildren to come.",
+              "zhHant": "奶奶引頸期盼著孫子們來。"
+            },
+            {
+              "ja": "{先生|せんせい}は{私|わたし}の{答|こた}えを{見|み}て、{首|くび}をかしげました。",
+              "en": "The teacher looked at my answer and tilted her head, puzzled.",
+              "zhHant": "老師看了我的答案，歪著頭一臉疑惑。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-idioms-03",
+          "ja": "{大切|たいせつ}な{書類|しょるい}なので、サインする{前|まえ}によく（　）ください。",
+          "options": ["{耳|みみ}にして", "{目|め}を{通|とお}して", "{首|くび}を{長|なが}くして", "{目|め}を{離|はな}して"],
+          "answer": 1,
+          "translation": {
+            "en": "It's an important document, so please read it through carefully before you sign.",
+            "zhHant": "這是重要的文件，簽名前請仔細看過一遍。"
+          },
+          "explain": {
+            "en": "Reading a document through is {目|め}を{通|とお}す. {耳|みみ}にする is hearing, {首|くび}を{長|なが}くする is waiting eagerly, and {目|め}を{離|はな}す is looking away, the opposite of what you should do before signing.",
+            "zhHant": "把文件看過一遍是「{目|め}を{通|とお}す」。「{耳|みみ}にする」是聽到，「{首|くび}を{長|なが}くする」是引頸期盼，「{目|め}を{離|はな}す」是移開視線，和簽名前該做的事正好相反。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-04",
+          "ask": {
+            "en": "{子供|こども}たちは{夏休|なつやす}みを{首|くび}を{長|なが}くして{待|ま}っています。 How do the children feel?",
+            "zhHant": "「{子供|こども}たちは{夏休|なつやす}みを{首|くび}を{長|なが}くして{待|ま}っています。」孩子們的心情是怎樣的？"
+          },
+          "options": [
+            { "en": "They can hardly wait for it.", "zhHant": "迫不及待。" },
+            { "en": "They are worried about it.", "zhHant": "很擔心。" },
+            { "en": "They have forgotten about it.", "zhHant": "已經忘了。" },
+            { "en": "They are tired of waiting and have given up.", "zhHant": "等累了，已經放棄了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{首|くび}を{長|なが}くして{待|ま}つ pictures stretching your neck to look for something you want: waiting eagerly. It is a happy, impatient feeling, not worry or giving up.",
+            "zhHant": "「{首|くび}を{長|なが}くして{待|ま}つ」描寫伸長脖子張望期待中的東西，也就是殷切地等待。是開心又等不及的心情，不是擔心或放棄。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hands-arms-legs",
+      "title": { "en": "Hands, arms, legs and chest", "zhHant": "手、手臂、腳和胸口" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you met {手|て}を{貸|か}す and {手|て}が{足|た}りない. The idioms below use the hands, arms and legs for work, skill and money, and the chest for strong feelings. Be careful with {足|あし}: {足|あし}が{出|で}る is about money, {足|あし}が{棒|ぼう}になる is about tired legs, and {足|あし}を{引|ひ}っ{張|ぱ}る is about other people.",
+            "zhHant": "N4 學過「{手|て}を{貸|か}す」和「{手|て}が{足|た}りない」。下面的慣用句用手、手臂和腳來談工作、技術和金錢，用胸口來表達強烈的情感。「{足|あし}」的說法要特別注意：「{足|あし}が{出|で}る」和錢有關，「{足|あし}が{棒|ぼう}になる」是腳很痠，「{足|あし}を{引|ひ}っ{張|ぱ}る」則和別人有關。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{手|て}を{抜|ぬ}く",
+              "meaning": { "en": "to cut corners, not to put in full effort", "zhHant": "偷工減料、敷衍了事" },
+              "note": { "en": "The noun is {手抜|てぬ}き.", "zhHant": "名詞是「{手抜|てぬ}き」。" }
+            },
+            {
+              "ja": "{手間|てま}がかかる",
+              "meaning": { "en": "to take a lot of time and work", "zhHant": "費工夫、很麻煩" },
+              "note": {
+                "en": "{手間|てま} is the work and trouble something needs.",
+                "zhHant": "「{手間|てま}」是做一件事需要花的工夫。"
+              }
+            },
+            {
+              "ja": "{腕|うで}がいい",
+              "meaning": { "en": "to be skilled (a cook, a doctor, a craftsman)", "zhHant": "手藝好、技術高明" },
+              "note": {
+                "en": "To improve your skill is {腕|うで}を{上|あ}げる.",
+                "zhHant": "技術進步說「{腕|うで}を{上|あ}げる」。"
+              }
+            },
+            {
+              "ja": "{足|あし}を{引|ひ}っ{張|ぱ}る",
+              "meaning": { "en": "to hold others back, to drag the team down", "zhHant": "扯後腿、拖累別人" }
+            },
+            {
+              "ja": "{足|あし}が{出|で}る",
+              "meaning": { "en": "to go over budget", "zhHant": "超出預算、透支" }
+            },
+            {
+              "ja": "{足|あし}が{棒|ぼう}になる",
+              "meaning": { "en": "to have legs as stiff as sticks from walking or standing", "zhHant": "（走路或站太久）腳痠得像木棍一樣" }
+            },
+            {
+              "ja": "{胸|むね}がいっぱいになる",
+              "meaning": { "en": "to be filled with emotion, too moved to speak", "zhHant": "百感交集、感動得說不出話" },
+              "note": {
+                "en": "About feelings, not food. A full stomach is おなかがいっぱい.",
+                "zhHant": "指的是情感，不是吃飽。吃飽是「おなかがいっぱい」。"
+              }
+            },
+            {
+              "ja": "{腰|こし}が{低|ひく}い",
+              "meaning": { "en": "humble and polite in manner", "zhHant": "態度謙恭、不擺架子" },
+              "note": {
+                "en": "A compliment, especially for someone important.",
+                "zhHant": "是稱讚的說法，特別用在地位高的人身上。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{忙|いそが}しくても、{仕事|しごと}の{手|て}を{抜|ぬ}いてはいけません。",
+              "en": "Even when you're busy, you mustn't cut corners at work.",
+              "zhHant": "就算再忙，工作也不可以敷衍了事。"
+            },
+            {
+              "ja": "この{料理|りょうり}は{手間|てま}がかかりますが、とてもおいしいです。",
+              "en": "This dish takes a lot of work, but it's delicious.",
+              "zhHant": "這道菜很費工夫，不過非常好吃。"
+            },
+            {
+              "ja": "あの{歯医者|はいしゃ}さんは{腕|うで}がいいので、いつも{込|こ}んでいます。",
+              "en": "That dentist is very skilled, so the clinic is always busy.",
+              "zhHant": "那位牙醫技術很好，所以總是很多人。"
+            },
+            {
+              "ja": "{私|わたし}のミスで、チームの{足|あし}を{引|ひ}っ{張|ぱ}ってしまいました。",
+              "en": "My mistake held the team back.",
+              "zhHant": "因為我的失誤，扯了團隊的後腿。"
+            },
+            {
+              "ja": "お{土産|みやげ}を{買|か}いすぎて、{旅行|りょこう}の{予算|よさん}から{足|あし}が{出|で}ました。",
+              "en": "I bought too many souvenirs and went over my travel budget.",
+              "zhHant": "伴手禮買太多，超出了旅行的預算。"
+            },
+            {
+              "ja": "{一日中|いちにちじゅう}{歩|ある}き{回|まわ}って、{足|あし}が{棒|ぼう}になりました。",
+              "en": "I walked around all day, and my legs are like sticks.",
+              "zhHant": "走了一整天，腳痠得像木棍一樣。"
+            },
+            {
+              "ja": "{卒業式|そつぎょうしき}で{先生|せんせい}の{話|はなし}を{聞|き}いて、{胸|むね}がいっぱいになりました。",
+              "en": "Listening to our teacher's speech at the graduation ceremony, I was filled with emotion.",
+              "zhHant": "在畢業典禮上聽了老師的話，我感動得說不出話來。"
+            },
+            {
+              "ja": "あの{方|かた}は{社長|しゃちょう}なのに、とても{腰|こし}が{低|ひく}いです。",
+              "en": "He's the company president, yet he's very humble.",
+              "zhHant": "那位雖然是社長，態度卻非常謙恭。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-idioms-05",
+          "ja": "{予算|よさん}は5{万円|まんえん}でしたが、6{万円|まんえん}{使|つか}って（　）しまいました。",
+          "options": [
+            "{足|あし}が{出|で}て",
+            "{足|あし}が{棒|ぼう}になって",
+            "{足|あし}を{引|ひ}っ{張|ぱ}って",
+            "{手|て}を{抜|ぬ}いて"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "The budget was 50,000 yen, but I spent 60,000 and went over it.",
+            "zhHant": "預算是五萬日圓，結果花了六萬，超出預算了。"
+          },
+          "explain": {
+            "en": "Spending more than the budget is {足|あし}が{出|で}る. {足|あし}が{棒|ぼう}になる is tired legs, {足|あし}を{引|ひ}っ{張|ぱ}る needs someone to hold back, and {手|て}を{抜|ぬ}く is not trying hard, none of which is about money.",
+            "zhHant": "花的錢比預算多是「{足|あし}が{出|で}る」。「{足|あし}が{棒|ぼう}になる」是腳很痠，「{足|あし}を{引|ひ}っ{張|ぱ}る」要有被拖累的對象，「{手|て}を{抜|ぬ}く」是不認真，都和錢無關。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-06",
+          "ja": "{試合|しあい}で{何度|なんど}もミスをして、チームの（　）しまいました。",
+          "options": [
+            "{手|て}を{貸|か}して",
+            "{顔|かお}を{出|だ}して",
+            "{足|あし}を{引|ひ}っ{張|ぱ}って",
+            "{腕|うで}を{上|あ}げて"
+          ],
+          "answer": 2,
+          "translation": {
+            "en": "I made mistakes again and again in the match and held the team back.",
+            "zhHant": "我在比賽中一再失誤，扯了團隊的後腿。"
+          },
+          "explain": {
+            "en": "Repeated mistakes drag the team down: チームの{足|あし}を{引|ひ}っ{張|ぱ}る. {手|て}を{貸|か}す is helping, the opposite. {顔|かお}を{出|だ}す is showing up, and {腕|うで}を{上|あ}げる is improving your own skill; neither takes チームの here.",
+            "zhHant": "一再失誤會拖累團隊：「チームの{足|あし}を{引|ひ}っ{張|ぱ}る」。「{手|て}を{貸|か}す」是幫忙，意思相反。「{顔|かお}を{出|だ}す」是露臉，「{腕|うで}を{上|あ}げる」是自己的技術進步，這裡都不能接「チームの」。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-07",
+          "ask": {
+            "en": "{娘|むすめ}の{結婚式|けっこんしき}で、{胸|むね}がいっぱいになりました。 What does the speaker mean?",
+            "zhHant": "「{娘|むすめ}の{結婚式|けっこんしき}で、{胸|むね}がいっぱいになりました。」說話者是什麼意思？"
+          },
+          "options": [
+            { "en": "I ate too much at the wedding.", "zhHant": "我在婚禮上吃太多了。" },
+            { "en": "I was so moved I could hardly speak.", "zhHant": "我感動得幾乎說不出話。" },
+            { "en": "I had a pain in my chest.", "zhHant": "我胸口痛。" },
+            { "en": "I was too busy to enjoy it.", "zhHant": "我忙到沒辦法好好享受。" }
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "{胸|むね}がいっぱいになる is being filled with emotion, perfect for a daughter's wedding. Eating too much is おなかがいっぱい, and the idiom is never about pain or being busy.",
+            "zhHant": "「{胸|むね}がいっぱいになる」是百感交集，正適合用在女兒的婚禮上。吃太飽是「おなかがいっぱい」，而這個慣用句也和胸痛或忙碌無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ki-character",
+      "title": { "en": "More {気|き} phrases: character and mood", "zhHant": "更多「{気|き}」的說法：個性和心情" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned {気|き}がつく, {気|き}にする, {気|き}になる and {気|き}に{入|い}る. In the phrases below, {気|き} means a person's temper or spirit, so most of them describe what someone is like. Two of them are a pair of opposites: {気|き}が{短|みじか}い and {気|き}が{長|なが}い.",
+            "zhHant": "N4 學過「{気|き}がつく」「{気|き}にする」「{気|き}になる」「{気|き}に{入|い}る」。下面這些說法裡的「{気|き}」指的是人的性情或心思，所以大多用來描寫一個人的個性。其中「{気|き}が{短|みじか}い」和「{気|き}が{長|なが}い」是一組反義詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Phrase", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "{気|き}が{利|き}く",
+              { "en": "thoughtful; notices what others need and does it", "zhHant": "機靈、貼心，會主動察覺別人的需要" },
+              "{山本|やまもと}さんは{気|き}が{利|き}くので、みんなに{好|す}かれています。"
+            ],
+            [
+              "{気|き}が{済|す}む",
+              { "en": "to feel satisfied, to feel settled (once you have done something)", "zhHant": "（做了某件事之後）心裡才舒坦、才甘心" },
+              "{一度|いちど}きちんと{謝|あやま}らないと、{気|き}が{済|す}みません。"
+            ],
+            [
+              "{気|き}が{短|みじか}い",
+              { "en": "short-tempered, impatient", "zhHant": "急性子、沒耐性" },
+              "{祖父|そふ}は{気|き}が{短|みじか}くて、{待|ま}つのが{大嫌|だいきら}いです。"
+            ],
+            [
+              "{気|き}が{長|なが}い",
+              { "en": "patient, easygoing", "zhHant": "慢性子、很有耐心" },
+              "{子供|こども}に{教|おし}える{仕事|しごと}は、{気|き}が{長|なが}い{人|ひと}に{向|む}いています。"
+            ],
+            [
+              "{気|き}が{合|あ}う",
+              { "en": "to get along well, to be on the same wavelength", "zhHant": "合得來、投緣" },
+              "{彼|かれ}とは{初|はじ}めて{会|あ}ったときから{気|き}が{合|あ}います。"
+            ],
+            [
+              "{気|き}が{重|おも}い",
+              { "en": "to feel heavy-hearted, to dread doing something", "zhHant": "心情沉重、提不起勁" },
+              "{明日|あした}の{発表|はっぴょう}のことを{考|かんが}えると、{気|き}が{重|おも}いです。"
+            ],
+            [
+              "{気|き}が{小|ちい}さい",
+              { "en": "timid, easily worried", "zhHant": "膽小、容易擔心" },
+              "{弟|おとうと}は{気|き}が{小|ちい}さくて、{人前|ひとまえ}で{話|はな}すのが{苦手|にがて}です。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{気|き}が{利|き}く is one of the best compliments at a Japanese workplace: making tea before anyone asks, or noticing that a guest is cold. The opposite is {気|き}が{利|き}かない. Be careful not to confuse {気|き}が{済|す}む (to feel satisfied) with {気|き}が{重|おも}い (to dread something).",
+            "zhHant": "「{気|き}が{利|き}く」是日本職場上最好的稱讚之一，例如沒人開口就先泡好茶，或注意到客人覺得冷。相反的說法是「{気|き}が{利|き}かない」。另外不要把「{気|き}が{済|す}む」（心裡舒坦）和「{気|き}が{重|おも}い」（心情沉重）搞混。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-idioms-08",
+          "ja": "{彼女|かのじょ}は（　）ので、{何|なに}も{言|い}わなくてもお{茶|ちゃ}を{出|だ}してくれます。",
+          "options": ["{気|き}が{短|みじか}い", "{気|き}が{重|おも}い", "{気|き}が{利|き}く", "{気|き}が{小|ちい}さい"],
+          "answer": 2,
+          "translation": {
+            "en": "She's so thoughtful that she brings me tea without my saying anything.",
+            "zhHant": "她很貼心，什麼都不用說，就會端茶給我。"
+          },
+          "explain": {
+            "en": "Noticing what someone needs and doing it is {気|き}が{利|き}く. {気|き}が{短|みじか}い is impatient, {気|き}が{重|おも}い is feeling gloomy and {気|き}が{小|ちい}さい is timid; none of them explains bringing tea unasked.",
+            "zhHant": "察覺別人的需要並主動去做，就是「{気|き}が{利|き}く」。「{気|き}が{短|みじか}い」是急性子，「{気|き}が{重|おも}い」是心情沉重，「{気|き}が{小|ちい}さい」是膽小，都無法說明為什麼會主動端茶。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-09",
+          "ja": "{明日|あした}は{嫌|いや}な{仕事|しごと}があるので、（　）です。",
+          "options": ["{気|き}が{重|おも}い", "{気|き}が{利|き}く", "{気|き}が{合|あ}う", "{気|き}が{長|なが}い"],
+          "answer": 0,
+          "translation": {
+            "en": "I have an unpleasant job to do tomorrow, so I'm dreading it.",
+            "zhHant": "明天有討厭的工作要做，所以心情很沉重。"
+          },
+          "explain": {
+            "en": "Dreading something you have to do is {気|き}が{重|おも}い. {気|き}が{利|き}く (thoughtful), {気|き}が{合|あ}う (getting along with someone) and {気|き}が{長|なが}い (patient) do not follow from an unpleasant job.",
+            "zhHant": "想到不得不做的事就提不起勁，是「{気|き}が{重|おも}い」。「{気|き}が{利|き}く」（貼心）、「{気|き}が{合|あ}う」（合得來）、「{気|き}が{長|なが}い」（有耐心）都無法從討厭的工作推出來。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-10",
+          "ja": "{兄|あに}は（　）ので、{店|みせ}で5{分|ふん}{待|ま}たされただけで{怒|おこ}ります。",
+          "options": ["{気|き}が{長|なが}い", "{気|き}が{短|みじか}い", "{気|き}が{利|き}く", "{気|き}が{済|す}む"],
+          "answer": 1,
+          "translation": {
+            "en": "My brother is so impatient that he gets angry if a shop keeps him waiting even five minutes.",
+            "zhHant": "我哥哥是急性子，在店裡只是等了五分鐘就會生氣。"
+          },
+          "explain": {
+            "en": "Getting angry after only five minutes is {気|き}が{短|みじか}い. {気|き}が{長|なが}い is the opposite. {気|き}が{利|き}く is thoughtful, and {気|き}が{済|す}む (to feel satisfied) does not describe a person's character.",
+            "zhHant": "才等五分鐘就生氣，是「{気|き}が{短|みじか}い」。「{気|き}が{長|なが}い」意思相反。「{気|き}が{利|き}く」是貼心，「{気|き}が{済|す}む」（心裡舒坦）不是用來描寫個性的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-collocations",
+      "title": { "en": "Noun and verb pairs for N3 reading", "zhHant": "N3 閱讀常見的名詞與動詞搭配" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In articles and essays, many nouns come with a fixed verb. You can guess the noun from its kanji, but the verb is often not the one you would expect, and some nouns take a different verb depending on the meaning. Learn each noun together with its verb, and with the particle in front.",
+            "zhHant": "在報導和文章裡，很多名詞都有固定搭配的動詞。名詞看漢字就猜得出意思，但動詞常常和預期的不一樣，有些名詞還會因為意思不同而搭配不同的動詞。請把名詞、動詞和前面的助詞一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pair", "zhHant": "搭配" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Notes", "zhHant": "說明" }
+          ],
+          "rows": [
+            [
+              "{計画|けいかく}を{立|た}てる",
+              { "en": "to make a plan", "zhHant": "擬定計畫" },
+              {
+                "en": "Also {予定|よてい}を{立|た}てる and {目標|もくひょう}を{立|た}てる (to set a goal).",
+                "zhHant": "也說「{予定|よてい}を{立|た}てる」「{目標|もくひょう}を{立|た}てる」（訂定目標）。"
+              }
+            ],
+            [
+              "{責任|せきにん}を{取|と}る",
+              { "en": "to take the blame, to accept the consequences", "zhHant": "負起責任（為出錯的事承擔後果）" },
+              {
+                "en": "After something has gone wrong, for example by resigning. Being in charge of something is {責任|せきにん}を{持|も}つ.",
+                "zhHant": "用在出事之後，例如辭職負責。事先負責某件事則是「{責任|せきにん}を{持|も}つ」。"
+              }
+            ],
+            [
+              "{連絡|れんらく}を{取|と}る",
+              { "en": "to get in touch, to contact", "zhHant": "取得聯繫" },
+              { "en": "The person takes と: {家族|かぞく}と{連絡|れんらく}を{取|と}る.", "zhHant": "對象用「と」：「{家族|かぞく}と{連絡|れんらく}を{取|と}る」。" }
+            ],
+            [
+              "{経験|けいけん}を{積|つ}む",
+              { "en": "to gain experience", "zhHant": "累積經驗" },
+              { "en": "{積|つ}む means to pile up.", "zhHant": "「{積|つ}む」是堆積的意思。" }
+            ],
+            [
+              "{影響|えいきょう}を{受|う}ける",
+              { "en": "to be influenced", "zhHant": "受到影響" },
+              {
+                "en": "The source takes から or に. To influence someone is {影響|えいきょう}を{与|あた}える.",
+                "zhHant": "影響的來源用「から」或「に」。影響別人是「{影響|えいきょう}を{与|あた}える」。"
+              }
+            ],
+            [
+              "{興味|きょうみ}を{持|も}つ",
+              { "en": "to become interested", "zhHant": "產生興趣" },
+              { "en": "The topic takes に. Being interested is 〜に{興味|きょうみ}がある.", "zhHant": "感興趣的對象用「に」。表示狀態時說「〜に{興味|きょうみ}がある」。" }
+            ],
+            [
+              "{夢|ゆめ}がかなう",
+              { "en": "a dream comes true", "zhHant": "夢想實現" },
+              {
+                "en": "To make it come true is {夢|ゆめ}をかなえる. Do not confuse it with {夢|ゆめ}を{見|み}る (N4), dreaming in your sleep.",
+                "zhHant": "主動實現夢想是「{夢|ゆめ}をかなえる」。不要和 N4 的「{夢|ゆめ}を{見|み}る」（睡覺時做夢）搞混。"
+              }
+            ],
+            [
+              "{差|さ}がつく",
+              { "en": "a gap opens up (in scores, skill)", "zhHant": "拉開差距" },
+              { "en": "To open a gap is {差|さ}をつける.", "zhHant": "主動拉開差距是「{差|さ}をつける」。" }
+            ],
+            [
+              "{癖|くせ}がつく",
+              { "en": "to get into a habit", "zhHant": "養成習慣、染上毛病" },
+              { "en": "Often for habits you did not choose: {夜更|よふ}かしの{癖|くせ}がつく.", "zhHant": "常指不知不覺養成的習慣：「{夜更|よふ}かしの{癖|くせ}がつく」。" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{夏休|なつやす}みの{前|まえ}に、{勉強|べんきょう}の{計画|けいかく}を{立|た}てましょう。",
+              "en": "Let's make a study plan before the summer holidays.",
+              "zhHant": "暑假前先擬定讀書計畫吧。"
+            },
+            {
+              "ja": "{社長|しゃちょう}は{事故|じこ}の{責任|せきにん}を{取|と}って、{会社|かいしゃ}を{辞|や}めました。",
+              "en": "The president took responsibility for the accident and resigned.",
+              "zhHant": "社長為事故負起責任，辭去了職務。"
+            },
+            {
+              "ja": "{若|わか}いうちに、{色々|いろいろ}な{仕事|しごと}で{経験|けいけん}を{積|つ}みたいです。",
+              "en": "While I'm young, I want to gain experience in many different jobs.",
+              "zhHant": "我想趁年輕，在各種工作中累積經驗。"
+            },
+            {
+              "ja": "{私|わたし}は{祖父|そふ}の{影響|えいきょう}を{受|う}けて、{将棋|しょうぎ}を{始|はじ}めました。",
+              "en": "I took up shogi because of my grandfather's influence.",
+              "zhHant": "我受到爺爺的影響，開始下日本將棋。"
+            },
+            {
+              "ja": "{十年|じゅうねん}{頑張|がんば}って、ついに{夢|ゆめ}がかないました。",
+              "en": "After ten years of hard work, my dream finally came true.",
+              "zhHant": "努力了十年，夢想終於實現了。"
+            },
+            {
+              "ja": "{毎日|まいにち}{練習|れんしゅう}する{人|ひと}としない{人|ひと}では、すぐに{差|さ}がつきます。",
+              "en": "A gap soon opens up between people who practise every day and people who don't.",
+              "zhHant": "每天練習的人和不練習的人，很快就會拉開差距。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-idioms-11",
+          "ja": "{夏休|なつやす}みの{旅行|りょこう}の{計画|けいかく}を（　）。",
+          "options": ["{積|つ}みました", "{取|と}りました", "{与|あた}えました", "{立|た}てました"],
+          "answer": 3,
+          "translation": { "en": "I made a plan for a summer holiday trip.", "zhHant": "我擬定了暑假旅行的計畫。" },
+          "explain": {
+            "en": "A plan is made with {立|た}てる: {計画|けいかく}を{立|た}てる. {積|つ}む goes with {経験|けいけん}, {取|と}る with {連絡|れんらく} or {責任|せきにん}, and {与|あた}える with {影響|えいきょう}.",
+            "zhHant": "計畫要用「{立|た}てる」：「{計画|けいかく}を{立|た}てる」。「{積|つ}む」搭配「{経験|けいけん}」，「{取|と}る」搭配「{連絡|れんらく}」或「{責任|せきにん}」，「{与|あた}える」搭配「{影響|えいきょう}」。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-12",
+          "ja": "{社長|しゃちょう}は{事故|じこ}の{責任|せきにん}を（　）、{会社|かいしゃ}を{辞|や}めました。",
+          "options": ["{立|た}てて", "{取|と}って", "{積|つ}んで", "{受|う}けて"],
+          "answer": 1,
+          "translation": {
+            "en": "The president took responsibility for the accident and resigned.",
+            "zhHant": "社長為事故負起責任，辭去了職務。"
+          },
+          "explain": {
+            "en": "Accepting the blame after something has gone wrong is {責任|せきにん}を{取|と}る. {立|た}てる goes with plans, {積|つ}む with experience, and {受|う}ける with influence ({影響|えいきょう}を{受|う}ける), not with {責任|せきにん}.",
+            "zhHant": "出事之後承擔後果是「{責任|せきにん}を{取|と}る」。「{立|た}てる」搭配計畫，「{積|つ}む」搭配經驗，「{受|う}ける」搭配影響（「{影響|えいきょう}を{受|う}ける」），都不和「{責任|せきにん}」搭配。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-13",
+          "ja": "{若|わか}いうちに、{色々|いろいろ}な{仕事|しごと}をして{経験|けいけん}を（　）たいです。",
+          "options": ["{立|た}て", "{与|あた}え", "{積|つ}み", "{取|と}り"],
+          "answer": 2,
+          "translation": {
+            "en": "While I'm young, I want to try many different jobs and gain experience.",
+            "zhHant": "我想趁年輕做各種工作，累積經驗。"
+          },
+          "explain": {
+            "en": "Experience is piled up: {経験|けいけん}を{積|つ}む. {立|た}てる goes with plans and goals, {与|あた}える with influence, and {取|と}る with contact or responsibility.",
+            "zhHant": "經驗是一點一點堆積起來的：「{経験|けいけん}を{積|つ}む」。「{立|た}てる」搭配計畫和目標，「{与|あた}える」搭配影響，「{取|と}る」搭配聯繫或責任。"
+          }
+        },
+        {
+          "id": "n3-q-idioms-14",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
+          "options": [
+            "{日本|にほん}のアニメに{興味|きょうみ}を{持|も}って、{日本語|にほんご}を{始|はじ}めました。",
+            "{日本|にほん}のアニメに{興味|きょうみ}を{取|と}って、{日本語|にほんご}を{始|はじ}めました。",
+            "{日本|にほん}のアニメに{興味|きょうみ}を{立|た}てて、{日本語|にほんご}を{始|はじ}めました。",
+            "{日本|にほん}のアニメに{興味|きょうみ}を{積|つ}んで、{日本語|にほんご}を{始|はじ}めました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Becoming interested is 〜に{興味|きょうみ}を{持|も}つ. {興味|きょうみ} never takes {取|と}る, {立|た}てる or {積|つ}む; those verbs belong to other nouns on this page.",
+            "zhHant": "產生興趣是「〜に{興味|きょうみ}を{持|も}つ」。「{興味|きょうみ}」不能和「{取|と}る」「{立|た}てる」「{積|つ}む」搭配，這些動詞是搭配本頁其他名詞的。"
+          }
+        }
+      ]
+    }
+  ]
+}
