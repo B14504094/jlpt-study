@@ -1,0 +1,485 @@
+[
+  {
+    "id": "n5-g-061",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "〜から（理由）",
+    "formation": "普通形／丁寧形 + から（N・な形容詞 + だ／です + から）",
+    "meaning": { "en": "because …; …, so …", "zhHant": "因為…（所以…）" },
+    "explanation": {
+      "en": "から comes at the end of the clause that gives a reason, and the result or conclusion follows: reason + から, result. Notice that the order is the reverse of English 'because': the reason is said first. Before から you can use either the polite form (寒いですから) or the plain form (寒いから); nouns and な-adjectives need だ or です in front of it (休みだから／休みですから). To answer a どうして question, you can give only the reason and end with 〜からです.",
+      "zhHant": "「から」接在說明原因的句子後面，後半句才是結果或結論，也就是「原因＋から、結果」。前面可以接禮貌形（「寒いですから」），也可以接普通形（「寒いから」）；名詞和「な」形容詞要先加「だ」或「です」，例如「休みだから」「休みですから」。回答「どうして」的問題時，可以只說原因，用「〜からです」結尾。"
+    },
+    "notes": {
+      "en": "から states your own reason quite directly, so it goes well with requests, invitations and opinions (〜てください, 〜ましょう, 〜たいです). When you apologise or ask a favour, ので sounds softer. Common mistakes: leaving out だ after a noun or な-adjective (✗ 雨から、… — after a noun, から means 'from'), and putting から in front of the reason the way English puts 'because' first.",
+      "zhHant": "「から」是直接說出自己認定的理由，後面常接請求、邀約或意見（「〜てください」「〜ましょう」「〜たいです」）；向人道歉或請託時，用「ので」比較委婉。常見錯誤有兩個：一是名詞、「な」形容詞後面漏掉「だ」，把「雨だから」說成「雨から」，這樣會變成表示起點的「從…」；二是受中文「因為」的影響，把「から」放到原因的前面。另外，中文常說「因為…所以…」，日文只要在原因的句尾放一個「から」就夠了。"
+    },
+    "keys": ["から"],
+    "examples": [
+      {
+        "ja": "寒いですから、窓を閉めてください。",
+        "furigana": "{寒|さむ}いですから、{窓|まど}を{閉|し}めてください。",
+        "en": "It's cold, so please close the window.",
+        "zhHant": "因為很冷，請把窗戶關上。"
+      },
+      {
+        "ja": "今日は日曜日だから、銀行は休みです。",
+        "furigana": "{今日|きょう}は{日曜日|にちようび}だから、{銀行|ぎんこう}は{休|やす}みです。",
+        "en": "Today is Sunday, so the bank is closed.",
+        "zhHant": "今天是星期日，所以銀行沒開。"
+      },
+      {
+        "ja": "時間がありませんから、タクシーで行きましょう。",
+        "furigana": "{時間|じかん}がありませんから、タクシーで{行|い}きましょう。",
+        "en": "We don't have time, so let's go by taxi.",
+        "zhHant": "沒有時間了，我們搭計程車去吧。"
+      },
+      {
+        "ja": "薬を飲みました。頭が痛かったからです。",
+        "furigana": "{薬|くすり}を{飲|の}みました。{頭|あたま}が{痛|いた}かったからです。",
+        "en": "I took some medicine. It's because I had a headache.",
+        "zhHant": "我吃了藥，因為頭很痛。"
+      }
+    ],
+    "similar": ["n5-g-062", "n5-g-021", "n5-g-043"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "もう遅いです（　）、帰りましょう。",
+        "furigana": "もう{遅|おそ}いです（　）、{帰|かえ}りましょう。",
+        "options": ["まで", "から", "より", "だけ"],
+        "answer": 1,
+        "en": "It's already late, so let's go home.",
+        "zhHant": "已經很晚了，我們回去吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日は雨（　）、うちで本を読みます。",
+        "furigana": "{今日|きょう}は{雨|あめ}（　）、うちで{本|ほん}を{読|よ}みます。",
+        "options": ["から", "なから", "だから", "のから"],
+        "answer": 2,
+        "en": "It's raining today, so I'll read a book at home.",
+        "zhHant": "今天下雨，所以我要在家看書。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日はタクシーで帰りました。電車が（　）からです。",
+        "furigana": "{昨日|きのう}はタクシーで{帰|かえ}りました。{電車|でんしゃ}が（　）からです。",
+        "options": ["なくて", "なかっただ", "ないで", "なかった"],
+        "answer": 3,
+        "en": "I went home by taxi yesterday. It's because there were no trains.",
+        "zhHant": "昨天我搭計程車回家，因為沒有電車了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}は",
+        "pieces": ["{母|はは}の", "{誕生日|たんじょうび}", "だ", "から"],
+        "suffix": "、{早|はや}く{帰|かえ}ります。",
+        "en": "Tomorrow is my mother's birthday, so I'll go home early.",
+        "zhHant": "明天是媽媽的生日，所以我要早點回家。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-062",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "〜ので",
+    "formation": "普通形 + ので（N・な形容詞 + な + ので）",
+    "meaning": { "en": "because; since; …, so …", "zhHant": "因為…；由於…" },
+    "explanation": {
+      "en": "ので also links a reason to its result: reason + ので, result. It presents the reason as a plain fact or circumstance rather than as your personal argument, so the whole sentence sounds calm and polite. It normally follows the plain form, and nouns and な-adjectives take な before it (雨なので, 静かなので). The sentence itself still ends in です／ます.",
+      "zhHant": "「ので」同樣是「原因＋ので、結果」的句型，但它是把原因當成客觀的事實或情況來說明，而不是強調自己的主張，所以整句話聽起來比較平和、有禮貌。前面通常接普通形；名詞和「な」形容詞要加「な」，變成「雨なので」「静かなので」。句尾照樣用「です／ます」。"
+    },
+    "notes": {
+      "en": "Choose ので when you explain your situation, apologise, ask permission or turn something down (おなかが痛いので、休みます); から there can sound as if you are insisting. The usual slip is the connection: nouns and な-adjectives take な (雨なので — ✗ 雨だので, ✗ 雨ので), whereas から takes だ (雨だから). You also cannot end an answer with ✗ 〜のでです; reply to どうして with 〜からです. In very polite speech you will also hear です／ます + ので.",
+      "zhHant": "向人說明狀況、道歉、徵求同意或婉拒時，用「ので」比較得體（例如「おなかが痛いので、休みます」）；這時用「から」聽起來像在強調自己的理由。最容易錯的是接續：名詞和「な」形容詞要用「な」，說「雨なので」，不能說成「雨だので」或「雨ので」；「から」則是接「だ」（「雨だから」）。另外，回答「どうして」時要用「〜からです」，沒有「〜のでです」這種說法。在非常客氣的場合，也會聽到「です／ます」加「ので」。"
+    },
+    "keys": ["ので"],
+    "examples": [
+      {
+        "ja": "おなかが痛いので、今日は休みます。",
+        "furigana": "おなかが{痛|いた}いので、{今日|きょう}は{休|やす}みます。",
+        "en": "My stomach hurts, so I'll take today off.",
+        "zhHant": "因為肚子痛，今天要請假。"
+      },
+      {
+        "ja": "雨なので、タクシーで帰ります。",
+        "furigana": "{雨|あめ}なので、タクシーで{帰|かえ}ります。",
+        "en": "It's raining, so I'll go home by taxi.",
+        "zhHant": "因為下雨，我要搭計程車回家。"
+      },
+      {
+        "ja": "この図書館は静かなので、よく来ます。",
+        "furigana": "この{図書館|としょかん}は{静|しず}かなので、よく{来|き}ます。",
+        "en": "This library is quiet, so I come here often.",
+        "zhHant": "這間圖書館很安靜，所以我常來。"
+      },
+      {
+        "ja": "道がわからなかったので、交番で聞きました。",
+        "furigana": "{道|みち}がわからなかったので、{交番|こうばん}で{聞|き}きました。",
+        "en": "I didn't know the way, so I asked at the police box.",
+        "zhHant": "因為不知道路，所以我去派出所問了。"
+      }
+    ],
+    "similar": ["n5-g-061", "n5-g-083"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日は休み（　）、友だちと海へ行きます。",
+        "furigana": "{明日|あした}は{休|やす}み（　）、{友|とも}だちと{海|うみ}へ{行|い}きます。",
+        "options": ["なので", "だので", "ので", "のので"],
+        "answer": 0,
+        "en": "Tomorrow is a day off, so I'm going to the sea with a friend.",
+        "zhHant": "明天放假，所以我要和朋友去海邊。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日は（　）ので、早く寝ました。",
+        "furigana": "{昨日|きのう}は（　）ので、{早|はや}く{寝|ね}ました。",
+        "options": ["{疲|つか}れて", "{疲|つか}れたり", "{疲|つか}れた", "{疲|つか}れ"],
+        "answer": 2,
+        "en": "I was tired yesterday, so I went to bed early.",
+        "zhHant": "昨天很累，所以很早就睡了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "バスが来なかった（　）、歩いて来ました。",
+        "furigana": "バスが{来|こ}なかった（　）、{歩|ある}いて{来|き}ました。",
+        "options": ["まで", "ので", "より", "と"],
+        "answer": 1,
+        "en": "The bus didn't come, so I walked here.",
+        "zhHant": "因為公車沒來，所以我是走路來的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{店|みせ}の", "パンは", "おいしい", "ので"],
+        "suffix": "、よく{買|か}います。",
+        "en": "The bread at this shop is good, so I often buy it.",
+        "zhHant": "這家店的麵包很好吃，所以我常買。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-063",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "〜が（逆接）",
+    "formation": "文（丁寧形／普通形）+ が、文",
+    "meaning": { "en": "…, but …", "zhHant": "…，但是…；雖然…可是…" },
+    "explanation": {
+      "en": "This が is attached to the end of a whole clause and joins two statements that contrast: 'A, but B'. In polite speech the first clause ends in です or ます, then comes が, then a comma. が is also used where there is no real contrast, simply to lead gently into a question or request, as in すみませんが、….",
+      "zhHant": "這裡的「が」接在整個句子的後面，把兩個意思相反或形成對比的句子連起來，相當於「…，但是…」。在禮貌體中，前半句以「です／ます」結尾，後面接「が」，再打逗號。另外，「すみませんが、…」這類開場白裡的「が」並沒有轉折的意思，只是在提出問題或請求之前先緩和語氣。"
+    },
+    "notes": {
+      "en": "が sounds a little formal, so it suits polite speech and writing; in relaxed conversation people mostly say けど. Don't confuse it with the subject particle が, which follows a noun — this one follows a full clause. Where English and Chinese open the second half with 'but' / 但是, Japanese closes the first half with が (…ですが、…), so there is no need to add でも after it. The two things being contrasted are often marked with は: 肉は食べますが、魚は食べません.",
+      "zhHant": "「が」的語氣比較正式，適合禮貌體和書面語；輕鬆的對話大多用「けど」。它和接在名詞後面的主語助詞「が」不一樣，這裡是接在整個句子的後面。中文的「但是」放在後半句的開頭，日文的「が」卻屬於前半句的句尾，要說成「…ですが、…」，後面也不必再加「でも」。表示對比時，被比較的兩項常用「は」來標示，例如「肉は食べますが、魚は食べません」。"
+    },
+    "keys": ["が(?=、)"],
+    "examples": [
+      {
+        "ja": "このカメラは小さいですが、重いです。",
+        "furigana": "このカメラは{小|ちい}さいですが、{重|おも}いです。",
+        "en": "This camera is small, but it's heavy.",
+        "zhHant": "這台相機很小，但是很重。"
+      },
+      {
+        "ja": "肉は食べますが、魚は食べません。",
+        "furigana": "{肉|にく}は{食|た}べますが、{魚|さかな}は{食|た}べません。",
+        "en": "I eat meat, but I don't eat fish.",
+        "zhHant": "我吃肉，但是不吃魚。"
+      },
+      {
+        "ja": "デパートへ行きましたが、休みでした。",
+        "furigana": "デパートへ{行|い}きましたが、{休|やす}みでした。",
+        "en": "I went to the department store, but it was closed.",
+        "zhHant": "我去了百貨公司，可是沒開。"
+      },
+      {
+        "ja": "すみませんが、駅はどこですか。",
+        "furigana": "すみませんが、{駅|えき}はどこですか。",
+        "en": "Excuse me, where is the station?",
+        "zhHant": "不好意思，請問車站在哪裡？"
+      }
+    ],
+    "similar": ["n5-g-064", "n5-g-023"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "兄は背が高いです（　）、私は低いです。",
+        "furigana": "{兄|あに}は{背|せ}が{高|たか}いです（　）、{私|わたし}は{低|ひく}いです。",
+        "options": ["から", "が", "ので", "まで"],
+        "answer": 1,
+        "en": "My older brother is tall, but I am short.",
+        "zhHant": "哥哥個子很高，但是我很矮。"
+      },
+      {
+        "kind": "particle",
+        "ja": "すみません（　）、ちょっと待ってください。",
+        "furigana": "すみません（　）、ちょっと{待|ま}ってください。",
+        "options": ["を", "に", "で", "が"],
+        "answer": 3,
+        "en": "I'm sorry, but please wait a moment.",
+        "zhHant": "不好意思，請稍等一下。"
+      },
+      {
+        "kind": "form",
+        "ja": "この辞書は（　）が、とても便利です。",
+        "furigana": "この{辞書|じしょ}は（　）が、とても{便利|べんり}です。",
+        "options": ["{高|たか}くて", "{高|たか}いだ", "{高|たか}いです", "{高|たか}いな"],
+        "answer": 2,
+        "en": "This dictionary is expensive, but it's very useful.",
+        "zhHant": "這本字典很貴，但是非常方便。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{風邪|かぜ}を",
+        "pieces": ["{引|ひ}きました", "が", "{学校|がっこう}へ", "{行|い}き"],
+        "suffix": "ました。",
+        "en": "I caught a cold, but I went to school.",
+        "zhHant": "我感冒了，但還是去了學校。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-064",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "〜けど／〜けれども",
+    "formation": "普通形／丁寧形 + けど／けれども（普通体の N・な形容詞 + だ + けど）",
+    "meaning": { "en": "but; although", "zhHant": "雖然…但是…；…，不過…" },
+    "explanation": {
+      "en": "けど does the same job as the 'but' が: it closes the first clause, and a contrasting or unexpected clause follows. It is the everyday spoken choice. けれども is the full form and sounds a little more careful; けれど and けど are shorter and more casual. It can follow plain or polite forms; in plain style, nouns and な-adjectives need だ before it (雨だけど, 好きだけど). Like が, it can also simply lead into a question or request.",
+      "zhHant": "「けど」的作用和表示轉折的「が」相同，接在前半句的句尾，後面接意思相反或出乎意料的內容，是日常會話中最常用的說法。「けれども」是完整的形式，語氣比較慎重；「けれど」「けど」是縮短的說法，比較口語。前面可以接普通形或禮貌形；用普通形時，名詞和「な」形容詞後面要加「だ」，例如「雨だけど」「好きだけど」。它也和「が」一樣，可以放在提問或請求之前當開場白。"
+    },
+    "notes": {
+      "en": "From formal to casual: が → けれども → けれど → けど. With friends, plain form + けど is natural; です／ます + けど is polite but friendly, while formal writing prefers が. Typical mistakes: dropping だ after a noun or な-adjective in plain style (✗ 雨けど → 雨だけど) and adding だ after an い-adjective (✗ 高いだけど → 高いけど). In conversation people often stop at けど and leave the rest unsaid (行きたいですけど…), which sounds soft and indirect.",
+      "zhHant": "正式程度由高到低是「が」→「けれども」→「けれど」→「けど」。和朋友聊天時用普通形加「けど」最自然；「です／ます」加「けど」有禮貌又不會太生硬，正式的文章則多用「が」。常見錯誤：普通體的名詞、「な」形容詞後面漏掉「だ」，把「雨だけど」說成「雨けど」；或者反過來，在「い」形容詞後面多加「だ」，把「高いけど」說成「高いだけど」。會話中也常常說到「けど」就停住（例如「行きたいですけど…」），把後半句留給對方體會，語氣比較委婉。"
+    },
+    "keys": ["けれども", "けど"],
+    "examples": [
+      {
+        "ja": "このシャツは好きだけど、ちょっと小さい。",
+        "furigana": "このシャツは{好|す}きだけど、ちょっと{小|ちい}さい。",
+        "en": "I like this shirt, but it's a bit small.",
+        "zhHant": "我喜歡這件襯衫，可是有點小。"
+      },
+      {
+        "ja": "毎日勉強していますけど、漢字は難しいです。",
+        "furigana": "{毎日|まいにち}{勉強|べんきょう}していますけど、{漢字|かんじ}は{難|むずか}しいです。",
+        "en": "I study every day, but kanji are difficult.",
+        "zhHant": "我每天都在念書，可是漢字很難。"
+      },
+      {
+        "ja": "雨だけど、出かける？",
+        "furigana": "{雨|あめ}だけど、{出|で}かける？",
+        "en": "It's raining, but are you going out?",
+        "zhHant": "外面在下雨，你還要出門嗎？"
+      },
+      {
+        "ja": "旅行に行きたいけれども、お金がありません。",
+        "furigana": "{旅行|りょこう}に{行|い}きたいけれども、お{金|かね}がありません。",
+        "en": "I want to go on a trip, but I don't have any money.",
+        "zhHant": "我很想去旅行，可是沒有錢。"
+      }
+    ],
+    "similar": ["n5-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "今日は日曜日（　）、会社へ行く。",
+        "furigana": "{今日|きょう}は{日曜日|にちようび}（　）、{会社|かいしゃ}へ{行|い}く。",
+        "options": ["けど", "だけど", "なけど", "のけど"],
+        "answer": 1,
+        "en": "It's Sunday today, but I'm going to the office.",
+        "zhHant": "今天是星期日，但我還是要去公司。"
+      },
+      {
+        "kind": "form",
+        "ja": "このかばんは（　）けど、とても丈夫です。",
+        "furigana": "このかばんは（　）けど、とても{丈夫|じょうぶ}です。",
+        "options": ["{安|やす}いだ", "{安|やす}くて", "{安|やす}いな", "{安|やす}い"],
+        "answer": 3,
+        "en": "This bag is cheap, but it's very sturdy.",
+        "zhHant": "這個包包很便宜，但是非常耐用。"
+      },
+      {
+        "kind": "particle",
+        "ja": "薬を飲みました（　）、まだ頭が痛いです。",
+        "furigana": "{薬|くすり}を{飲|の}みました（　）、まだ{頭|あたま}が{痛|いた}いです。",
+        "options": ["や", "まで", "けど", "より"],
+        "answer": 2,
+        "en": "I took some medicine, but my head still hurts.",
+        "zhHant": "我吃了藥，可是頭還是很痛。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}は",
+        "pieces": ["{料理|りょうり}が", "{上手|じょうず}", "だ", "けど"],
+        "suffix": "、あまり{作|つく}らない。",
+        "en": "My older brother is good at cooking, but he doesn't cook much.",
+        "zhHant": "哥哥很會做菜，但是不太下廚。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-065",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "〜とき",
+    "formation": "V普通形／い形容詞／な形容詞 + な／N + の + とき",
+    "meaning": { "en": "when …; at the time of …", "zhHant": "…的時候" },
+    "explanation": {
+      "en": "とき is a noun meaning 'time', so whatever stands before it modifies it the way it would modify any noun: a plain-form verb (寝るとき, 行ったとき), an い-adjective (忙しいとき), a な-adjective + な (暇なとき) or a noun + の (子どものとき). The とき clause sets the time or situation, and the main clause says what happens then. You can add に (ときに) to pinpoint the moment or は (ときは) to make it the topic.",
+      "zhHant": "「とき」本身是名詞，意思是「時候」，所以前面的詞要用修飾名詞的方式來接：動詞用普通形（「寝るとき」「行ったとき」），「い」形容詞直接接（「忙しいとき」），「な」形容詞加「な」（「暇なとき」），名詞加「の」（「子どものとき」）。前半句說明時間或情況，後半句說明那時候發生的事。後面可以加「に」強調那個時間點，或加「は」把它當作主題。"
+    },
+    "notes": {
+      "en": "Mistakes to avoid: a polite form before とき (✗ 行きますとき → 行くとき) and a missing の or な (✗ 学生とき → 学生のとき, ✗ 暇とき → 暇なとき). With verbs, the form before とき shows the order of events, not the tense of the sentence: the dictionary form means the main action happens before or while that action takes place (寝るとき、電気を消します), and the た-form means it happens after that action is complete (うちへ帰ったとき、手を洗います).",
+      "zhHant": "常見錯誤：在「とき」前面用禮貌形，「行きますとき」是錯的，要說「行くとき」；或是漏掉「の」「な」，把「学生のとき」說成「学生とき」、把「暇なとき」說成「暇とき」。動詞要特別注意：「とき」前面的形態表示的是動作的先後，和整句是過去還是現在無關。辭書形表示後半句的事發生在那個動作之前或進行當中（「寝るとき、電気を消します」）；「た」形表示發生在那個動作完成之後（「うちへ帰ったとき、手を洗います」）。"
+    },
+    "keys": ["とき"],
+    "examples": [
+      {
+        "ja": "子どものとき、よくこの公園で遊びました。",
+        "furigana": "{子|こ}どものとき、よくこの{公園|こうえん}で{遊|あそ}びました。",
+        "en": "When I was a child, I often played in this park.",
+        "zhHant": "小時候我常在這座公園玩。"
+      },
+      {
+        "ja": "寝るとき、電気を消します。",
+        "furigana": "{寝|ね}るとき、{電気|でんき}を{消|け}します。",
+        "en": "I turn off the light when I go to bed.",
+        "zhHant": "睡覺的時候我會把燈關掉。"
+      },
+      {
+        "ja": "暇なとき、何をしますか。",
+        "furigana": "{暇|ひま}なとき、{何|なに}をしますか。",
+        "en": "What do you do when you have free time?",
+        "zhHant": "你有空的時候都做什麼？"
+      },
+      {
+        "ja": "東京へ行ったとき、このかばんを買いました。",
+        "furigana": "{東京|とうきょう}へ{行|い}ったとき、このかばんを{買|か}いました。",
+        "en": "I bought this bag when I went to Tokyo.",
+        "zhHant": "我去東京的時候買了這個包包。"
+      }
+    ],
+    "similar": ["n5-g-053", "n5-g-054"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "学生（　）とき、よく旅行しました。",
+        "furigana": "{学生|がくせい}（　）とき、よく{旅行|りょこう}しました。",
+        "options": ["な", "だ", "の", "で"],
+        "answer": 2,
+        "en": "When I was a student, I travelled a lot.",
+        "zhHant": "學生時代我常去旅行。"
+      },
+      {
+        "kind": "form",
+        "ja": "ご飯を（　）とき、「いただきます」と言います。",
+        "furigana": "ご{飯|はん}を（　）とき、「いただきます」と{言|い}います。",
+        "options": ["{食|た}べる", "{食|た}べます", "{食|た}べて", "{食|た}べ"],
+        "answer": 0,
+        "en": "When we eat a meal, we say 'itadakimasu'.",
+        "zhHant": "吃飯的時候要說「我開動了」。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）とき、セーターを着ます。",
+        "furigana": "（　）とき、セーターを{着|き}ます。",
+        "options": ["{寒|さむ}くて", "{寒|さむ}いの", "{寒|さむ}いな", "{寒|さむ}い"],
+        "answer": 3,
+        "en": "When it's cold, I wear a sweater.",
+        "zhHant": "天氣冷的時候我會穿毛衣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{朝|あさ}、{時間|じかん}が",
+        "pieces": ["ない", "ときは", "パンを", "{食|た}べ"],
+        "suffix": "ます。",
+        "en": "In the morning, when I don't have time, I eat bread.",
+        "zhHant": "早上沒時間的時候，我就吃麵包。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-066",
+    "level": "N5",
+    "lesson": 11,
+    "pattern": "そして／それから",
+    "formation": "文。そして、文。／文。それから、文。",
+    "meaning": { "en": "and; and then; after that", "zhHant": "而且、還有；然後、接著" },
+    "explanation": {
+      "en": "Both are connecting words: they stand at the beginning of a new sentence and tie it to the one before. そして simply adds something — another fact, another quality, or the next event ('and', 'and also'). それから stresses the order in time, 'after that' or 'and then'; it is also used to add one more item, for example when ordering ('and also …').",
+      "zhHant": "這兩個都是接續詞，放在新句子的開頭，把它和前一句連起來。「そして」單純表示添加，可以補充另一件事、另一個特點，或接下來發生的事，相當於「而且」「還有」。「それから」強調時間上的先後，相當於「然後」「接著」；也可以用來追加項目，表示「另外還要…」，點餐或買東西時很常用。"
+    },
+    "notes": {
+      "en": "Unlike English 'and', these words do not join two nouns (use と) and they do not sit in the middle of a clause: end the first sentence, then start the next with そして or それから. Inside one sentence the て-form does that job (朝ご飯を食べて、学校へ行きます). To give two qualities of the same thing, use そして (広いです。そして、明るいです。); それから would suggest a sequence in time. Don't mix up それから with the reason particle から or with 〜てから.",
+      "zhHant": "中文的「和」「然後」可以連接名詞，也可以放在句子中間，但「そして」「それから」只能放在新句子的開頭：連接名詞要用「と」，在同一個句子裡連接動作則用「て」形（例如「朝ご飯を食べて、学校へ行きます」）。描述同一個人或事物的兩個特點時用「そして」（「広いです。そして、明るいです。」），用「それから」會讓人以為是時間的先後。另外，「それから」和表示原因的「から」、表示「…之後」的「〜てから」是不同的用法，不要混淆。"
+    },
+    "keys": ["そして", "それから"],
+    "examples": [
+      {
+        "ja": "この部屋は広いです。そして、明るいです。",
+        "furigana": "この{部屋|へや}は{広|ひろ}いです。そして、{明|あか}るいです。",
+        "en": "This room is spacious. And it's bright.",
+        "zhHant": "這個房間很寬敞，而且很明亮。"
+      },
+      {
+        "ja": "朝、公園を散歩しました。それから、買い物に行きました。",
+        "furigana": "{朝|あさ}、{公園|こうえん}を{散歩|さんぽ}しました。それから、{買|か}い{物|もの}に{行|い}きました。",
+        "en": "In the morning I took a walk in the park. After that, I went shopping.",
+        "zhHant": "早上我在公園散步，然後去買東西。"
+      },
+      {
+        "ja": "カレーをください。それから、水もお願いします。",
+        "furigana": "カレーをください。それから、{水|みず}もお{願|ねが}いします。",
+        "en": "Curry, please. And some water too, please.",
+        "zhHant": "請給我咖哩。另外也請給我水。"
+      },
+      {
+        "ja": "昨日は部屋を掃除しました。そして、洗濯もしました。",
+        "furigana": "{昨日|きのう}は{部屋|へや}を{掃除|そうじ}しました。そして、{洗濯|せんたく}もしました。",
+        "en": "Yesterday I cleaned my room. And I did the laundry too.",
+        "zhHant": "昨天我打掃了房間，還洗了衣服。"
+      }
+    ],
+    "similar": ["n5-g-037", "n5-g-043", "n5-g-011"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この公園は広いです。（　）、静かです。",
+        "furigana": "この{公園|こうえん}は{広|ひろ}いです。（　）、{静|しず}かです。",
+        "options": ["そして", "と", "や", "も"],
+        "answer": 0,
+        "en": "This park is large. And it's quiet.",
+        "zhHant": "這座公園很大，而且很安靜。"
+      },
+      {
+        "kind": "form",
+        "ja": "うちへ帰って、シャワーを浴びました。（　）、晩ご飯を作りました。",
+        "furigana": "うちへ{帰|かえ}って、シャワーを{浴|あ}びました。（　）、{晩|ばん}ご{飯|はん}を{作|つく}りました。",
+        "options": ["てから", "から", "それから", "まで"],
+        "answer": 2,
+        "en": "I went home and took a shower. Then I made dinner.",
+        "zhHant": "我回到家沖了澡，然後做了晚餐。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "コーヒーを{二|ふた}つください。それから、",
+        "pieces": ["{冷|つめ}たい", "{牛乳|ぎゅうにゅう}", "も", "お{願|ねが}い"],
+        "suffix": "します。",
+        "en": "Two coffees, please. And a cold milk too, please.",
+        "zhHant": "請給我兩杯咖啡。另外也請給我冰牛奶。"
+      }
+    ]
+  }
+]

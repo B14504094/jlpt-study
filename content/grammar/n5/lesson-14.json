@@ -1,0 +1,545 @@
+[
+  {
+    "id": "n5-g-079",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "もう／まだ",
+    "formation": "もう + Vました／まだ + Vて形 + いません／まだ + 肯定文（Vています・〜です）",
+    "meaning": { "en": "already / not yet / still", "zhHant": "已經…／還沒…／還（在）…" },
+    "explanation": {
+      "en": "もう with a past-tense verb says that something is already done: もう食べました (I've already eaten). まだ with 〜ていません says it has not happened yet: まだ食べていません (I haven't eaten yet). まだ with an affirmative sentence means \"still\": まだ学生です (I'm still a student), まだねています (still sleeping). A quick way to answer \"not yet\" is いいえ、まだです.",
+      "zhHant": "「もう」搭配動詞過去式，表示事情已經完成：「もう食べました」（已經吃了）。「まだ」搭配「〜ていません」，表示到現在還沒做：「まだ食べていません」（還沒吃）。「まだ」搭配肯定句則是「還、仍然」的意思，表示狀態仍在持續：「まだ学生です」（還是學生）、「まだねています」（還在睡）。被問到「もう〜ましたか」時，也可以簡短地回答「いいえ、まだです」。"
+    },
+    "notes": {
+      "en": "For \"not yet\", use まだ〜ていません, not まだ〜ませんでした: the past negative closes the matter, while 〜ていません means you have not done it so far and still may. まだ食べません is different again — it sounds like \"I won't eat yet\". Don't confuse this もう with the もう in もう一つ or もう少し, which means \"more\".",
+      "zhHant": "「還沒…」要說「まだ〜ていません」，不能說「まだ〜ませんでした」：過去否定是指在某個已經結束的時間沒做，「〜ていません」則是到現在為止還沒做、之後還有可能做。把中文的「還沒吃」直接說成「まだ食べません」也不對，那聽起來像是「我現在還不打算吃」。另外，「もう一つ」「もう少し」的「もう」是「再」的意思，和表示「已經」的「もう」不同。"
+    },
+    "keys": ["もう", "まだ"],
+    "examples": [
+      {
+        "ja": "もう昼ご飯を食べましたか。",
+        "furigana": "もう{昼|ひる}ご{飯|はん}を{食|た}べましたか。",
+        "en": "Have you already had lunch?",
+        "zhHant": "你已經吃過午餐了嗎？"
+      },
+      {
+        "ja": "宿題はまだ終わっていません。",
+        "furigana": "{宿題|しゅくだい}はまだ{終|お}わっていません。",
+        "en": "I haven't finished my homework yet.",
+        "zhHant": "我的作業還沒寫完。"
+      },
+      {
+        "ja": "外はまだ明るいです。",
+        "furigana": "{外|そと}はまだ{明|あか}るいです。",
+        "en": "It's still light outside.",
+        "zhHant": "外面天還很亮。"
+      },
+      {
+        "ja": "その映画はもう見ました。",
+        "furigana": "その{映画|えいが}はもう{見|み}ました。",
+        "en": "I've already seen that movie.",
+        "zhHant": "那部電影我已經看過了。"
+      }
+    ],
+    "similar": ["n5-g-040", "n5-g-039", "n5-g-014"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この手紙はまだ（　）。あした出します。",
+        "furigana": "この{手紙|てがみ}はまだ（　）。あした{出|だ}します。",
+        "options": ["{出|だ}しました", "{出|だ}していません", "{出|だ}しませんでした", "{出|だ}しましょう"],
+        "answer": 1,
+        "en": "I haven't mailed this letter yet. I'll mail it tomorrow.",
+        "zhHant": "這封信還沒寄，我明天寄。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんは（　）帰りましたよ。",
+        "furigana": "{山田|やまだ}さんは（　）{帰|かえ}りましたよ。",
+        "options": ["まだ", "あまり", "とても", "もう"],
+        "answer": 3,
+        "en": "Ms. Yamada has already gone home.",
+        "zhHant": "山田小姐已經回去了喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "「もう切符を買いましたか。」「いいえ、（　）です。」",
+        "furigana": "「もう{切符|きっぷ}を{買|か}いましたか。」「いいえ、（　）です。」",
+        "options": ["まだ", "もう", "また", "まで"],
+        "answer": 0,
+        "en": "Have you bought the tickets yet? — No, not yet.",
+        "zhHant": "你已經買票了嗎？——不，還沒。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は",
+        "pieces": ["まだ", "きょうの{新聞|しんぶん}", "を{読|よ}んでい", "ません"],
+        "suffix": "。",
+        "en": "My father hasn't read today's newspaper yet.",
+        "zhHant": "爸爸還沒看今天的報紙。"
+      },
+      {
+        "prefix": "{子供|こども}たちは",
+        "pieces": ["もう", "{学校|がっこう}", "へ{行|い}き", "ました"],
+        "suffix": "よ。",
+        "en": "The children have already left for school.",
+        "zhHant": "孩子們已經去學校了喔。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-080",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "〜ごろ／〜ぐらい",
+    "formation": "時刻・日付 + ごろ／数量・期間 + ぐらい（くらい）",
+    "meaning": {
+      "en": "around (a point in time) / about (an amount or length of time)",
+      "zhHant": "…左右（時間點）／大約…（數量、時間長度）"
+    },
+    "explanation": {
+      "en": "Both words make a number approximate, but they attach to different things. ごろ follows a point in time — a clock time, date, month or year: 7時ごろ (around seven o'clock). ぐらい (also said くらい) follows an amount — how long, how many, how much: 2時間ぐらい (about two hours), 10人ぐらい (about ten people). Ask with 何時ごろ or いつごろ for a time, and with どのぐらい or 何 + counter + ぐらい for an amount.",
+      "zhHant": "兩個都表示「大約」，但接的對象不同。「ごろ」接在時間點後面（幾點、幾號、幾月、哪一年），例如「7時ごろ」（七點左右）。「ぐらい」（也說「くらい」）接在數量後面，表示大約多久、多少，例如「2時間ぐらい」（大約兩小時）、「10人ぐらい」（大約十個人）。問大概的時間點用「何時ごろ」「いつごろ」，問大概的數量用「どのぐらい」或「何〜ぐらい」。"
+    },
+    "notes": {
+      "en": "English \"about\" covers both, so learners mix them up: 3時ごろ is \"around three o'clock\" (a point), 3時間ぐらい is \"about three hours\" (a length). The time particle に is usually dropped after ごろ (7時ごろ起きます). In casual speech you may hear 3時ぐらい for a point in time, but ごろ can never follow an amount: 3時間ごろ is wrong.",
+      "zhHant": "中文的「左右」「大約」兩種情況都通用，所以很容易混淆：「3時ごろ」是「三點左右」（時間點），「3時間ぐらい」是「大約三個小時」（時間長度）。「ごろ」後面的「に」通常省略，如「7時ごろ起きます」。口語中有時會聽到用「3時ぐらい」表示時間點，但「ごろ」絕對不能接在數量後面，「3時間ごろ」是錯的。"
+    },
+    "keys": ["ごろ", "ぐらい|くらい"],
+    "examples": [
+      {
+        "ja": "毎朝、6時ごろ起きます。",
+        "furigana": "{毎朝|まいあさ}、6{時|じ}ごろ{起|お}きます。",
+        "en": "I get up at around six every morning.",
+        "zhHant": "我每天早上六點左右起床。"
+      },
+      {
+        "ja": "うちから駅まで歩いて10分ぐらいです。",
+        "furigana": "うちから{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
+        "en": "It's about ten minutes on foot from my home to the station.",
+        "zhHant": "從我家走到車站大約十分鐘。"
+      },
+      {
+        "ja": "パーティーに30人ぐらい来ました。",
+        "furigana": "パーティーに30{人|にん}ぐらい{来|き}ました。",
+        "en": "About thirty people came to the party.",
+        "zhHant": "大約有三十個人來參加派對。"
+      },
+      {
+        "ja": "何時ごろ帰りますか。",
+        "furigana": "{何時|なんじ}ごろ{帰|かえ}りますか。",
+        "en": "Around what time will you get home?",
+        "zhHant": "你大概幾點回來？"
+      }
+    ],
+    "similar": ["n5-g-016", "n5-g-078", "n5-g-081"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "きのうは3時間（　）勉強しました。",
+        "furigana": "きのうは3{時間|じかん}（　）{勉強|べんきょう}しました。",
+        "options": ["ぐらい", "ごろ", "に", "へ"],
+        "answer": 0,
+        "en": "I studied for about three hours yesterday.",
+        "zhHant": "我昨天讀了大約三個小時的書。"
+      },
+      {
+        "kind": "form",
+        "ja": "夏休みは（　）始まりますか。",
+        "furigana": "{夏休|なつやす}みは（　）{始|はじ}まりますか。",
+        "options": ["どのぐらい", "{何人|なんにん}ぐらい", "いくらぐらい", "いつごろ"],
+        "answer": 3,
+        "en": "Around when does summer vacation start?",
+        "zhHant": "暑假大概什麼時候開始？"
+      },
+      {
+        "kind": "form",
+        "ja": "うちから学校までバスで（　）かかりますか。",
+        "furigana": "うちから{学校|がっこう}までバスで（　）かかりますか。",
+        "options": ["いつごろ", "どのぐらい", "{何時|なんじ}ごろ", "どんな"],
+        "answer": 1,
+        "en": "About how long does it take by bus from your home to school?",
+        "zhHant": "從你家搭公車到學校大概要多久？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎晩|まいばん}",
+        "pieces": ["11{時|じ}", "ごろ", "まで", "{起|お}きて"],
+        "suffix": "います。",
+        "en": "I stay up until around eleven every night.",
+        "zhHant": "我每天晚上都到十一點左右才睡。"
+      },
+      {
+        "prefix": "{夏休|なつやす}みに",
+        "pieces": ["{二週間|にしゅうかん}", "ぐらい", "{国|くに}", "へ{帰|かえ}り"],
+        "suffix": "ます。",
+        "en": "I'm going back to my home country for about two weeks during summer vacation.",
+        "zhHant": "暑假我要回國大約兩個星期。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-081",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "〜に〜回",
+    "formation": "期間（1日・週・月・年 など）+ に + 数 + 回",
+    "meaning": {
+      "en": "… times a day / week / month / year (frequency)",
+      "zhHant": "（一天、一週、一個月…）…次"
+    },
+    "explanation": {
+      "en": "To say how often something happens, name the period, add に, then give the number of times with the counter 回: 週に3回 (three times a week), 1日に2回 (twice a day), 月に1回 (once a month). The period comes first — the reverse of English \"three times a week\". To ask, use 何回: 週に何回行きますか.",
+      "zhHant": "表達頻率時，先說期間，加上「に」，再說次數（數字加「回」）：「週に3回」（一週三次）、「1日に2回」（一天兩次）、「月に1回」（一個月一次）。這裡的「に」表示以這段期間為單位。問次數時用「何回」，例如「週に何回行きますか」（一週去幾次？）。"
+    },
+    "notes": {
+      "en": "Readings: 1回 いっかい, 6回 ろっかい, 8回 はっかい, 10回 じゅっかい, 何回 なんかい. The period can be said with or without a number: 週に or 1週間に, 月に or 1か月に, 年に or 1年に. No particle follows 回 before the verb (not 3回を or 3回に). Add ぐらい after 回 for \"about\": 月に2回ぐらい.",
+      "zhHant": "讀音要注意：「1回」讀「いっかい」、「6回」讀「ろっかい」、「8回」讀「はっかい」、「10回」讀「じゅっかい」、「何回」讀「なんかい」。期間可以說「週に」或「1週間に」、「月に」或「1か月に」、「年に」或「1年に」。語順和中文的「一週三次」相同，但中文中間沒有任何字，所以要記得加「に」；「回」後面直接接動詞，不要再加助詞。想說「大約」時在「回」後面加「ぐらい」，如「月に2回ぐらい」。"
+    },
+    "keys": ["に[一二三四五六七八九十何0-9]+回"],
+    "examples": [
+      {
+        "ja": "週に三回、プールで泳ぎます。",
+        "furigana": "{週|しゅう}に{三回|さんかい}、プールで{泳|およ}ぎます。",
+        "en": "I swim at the pool three times a week.",
+        "zhHant": "我一週去游泳池游三次泳。"
+      },
+      {
+        "ja": "この薬は一日に二回飲んでください。",
+        "furigana": "この{薬|くすり}は{一日|いちにち}に{二回|にかい}{飲|の}んでください。",
+        "en": "Please take this medicine twice a day.",
+        "zhHant": "這個藥請一天吃兩次。"
+      },
+      {
+        "ja": "月に一回、国の母に手紙を書きます。",
+        "furigana": "{月|つき}に{一回|いっかい}、{国|くに}の{母|はは}に{手紙|てがみ}を{書|か}きます。",
+        "en": "Once a month I write a letter to my mother back home.",
+        "zhHant": "我每個月寫一封信給在家鄉的媽媽。"
+      },
+      {
+        "ja": "一週間に何回日本語のクラスがありますか。",
+        "furigana": "{一週間|いっしゅうかん}に{何回|なんかい}{日本語|にほんご}のクラスがありますか。",
+        "en": "How many times a week do you have Japanese class?",
+        "zhHant": "你一個星期有幾次日文課？"
+      }
+    ],
+    "similar": ["n5-g-078", "n5-g-080", "n5-g-016"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "一週間（　）二回、スポーツをします。",
+        "furigana": "{一週間|いっしゅうかん}（　）{二回|にかい}、スポーツをします。",
+        "options": ["を", "に", "が", "へ"],
+        "answer": 1,
+        "en": "I play sports twice a week.",
+        "zhHant": "我一個星期運動兩次。"
+      },
+      {
+        "kind": "form",
+        "ja": "年に（　）、国へ帰ります。",
+        "furigana": "{年|ねん}に（　）、{国|くに}へ{帰|かえ}ります。",
+        "options": ["{一回|いっかい}に", "{一回|いっかい}を", "{一回|いっかい}", "{一回|いっかい}で"],
+        "answer": 2,
+        "en": "I go back to my home country once a year.",
+        "zhHant": "我一年回國一次。"
+      },
+      {
+        "kind": "form",
+        "ja": "「週に（　）ギターを練習しますか。」「二回です。」",
+        "furigana": "「{週|しゅう}に（　）ギターを{練習|れんしゅう}しますか。」「{二回|にかい}です。」",
+        "options": ["{何回|なんかい}", "{何時|なんじ}", "{何曜日|なんようび}", "いつ"],
+        "answer": 0,
+        "en": "How many times a week do you practise the guitar? — Twice.",
+        "zhHant": "你一週練幾次吉他？——兩次。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一週間|いっしゅうかん}",
+        "pieces": ["に", "{何回|なんかい}", "{洗濯|せんたく}", "をし"],
+        "suffix": "ますか。",
+        "en": "How many times a week do you do the laundry?",
+        "zhHant": "你一個星期洗幾次衣服？"
+      },
+      {
+        "prefix": "{歯|は}は",
+        "pieces": ["{一日|いちにち}", "に{三回|さんかい}", "みがき", "ましょう"],
+        "suffix": "。",
+        "en": "Let's brush our teeth three times a day.",
+        "zhHant": "一天刷三次牙吧。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-082",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "〜方",
+    "formation": "Vます形（ます を取る）+ 方／N を V → N の V方",
+    "meaning": { "en": "how to …; way of doing", "zhHant": "…的方法；怎麼…" },
+    "explanation": {
+      "en": "Take ます off the ます-form and add 方 (read かた) to make a noun meaning \"how to do\" or \"the way of doing\": 使います → 使い方 (how to use), 読みます → 読み方 (how to read). Because the result is a noun, the object's を changes to の: 漢字を書きます → 漢字の書き方. With する-verbs, say noun + の + し方: 勉強のし方 (how to study).",
+      "zhHant": "把動詞「ます」形的「ます」去掉，加上「方」（讀作「かた」），就成了表示做法、方法的名詞：「使います」→「使い方」（用法）、「読みます」→「読み方」（讀法）。因為整個詞變成了名詞，原本受詞後面的「を」要改成「の」：「漢字を書きます」→「漢字の書き方」。「する」動詞則說成「名詞＋の＋し方」，例如「勉強のし方」（讀書的方法）。"
+    },
+    "notes": {
+      "en": "The most common mistake is keeping を: say 漢字の書き方, not 漢字を書き方. Attach 方 to the ます-stem, not to the dictionary form (not 使う方). For a destination, use までの: 駅までの行き方 (how to get to the station). Here 方 is read かた; in comparisons (〜のほうが) the same kanji is read ほう and means something different.",
+      "zhHant": "最常見的錯誤是保留「を」：要說「漢字の書き方」，不能說「漢字を書き方」。「方」要接在「ます」形去掉「ます」的部分後面，不能接辭書形，所以「使う方」是錯的。中文的「寫法、用法、做法」正好和這個句型對應，可以幫助記憶。這裡的「方」讀「かた」；比較句「〜のほうが」裡的「方」讀「ほう」，意思不同，不要混淆。"
+    },
+    "keys": ["[ぁ-ん]方"],
+    "examples": [
+      {
+        "ja": "このカメラの使い方を教えてください。",
+        "furigana": "このカメラの{使|つか}い{方|かた}を{教|おし}えてください。",
+        "en": "Please show me how to use this camera.",
+        "zhHant": "請教我這台相機怎麼用。"
+      },
+      {
+        "ja": "この漢字の読み方がわかりません。",
+        "furigana": "この{漢字|かんじ}の{読|よ}み{方|かた}がわかりません。",
+        "en": "I don't know how to read this kanji.",
+        "zhHant": "我不知道這個漢字怎麼唸。"
+      },
+      {
+        "ja": "母にカレーの作り方を習いました。",
+        "furigana": "{母|はは}にカレーの{作|つく}り{方|かた}を{習|なら}いました。",
+        "en": "I learned how to make curry from my mother.",
+        "zhHant": "我跟媽媽學了咖哩的做法。"
+      },
+      {
+        "ja": "切符の買い方がわかりますか。",
+        "furigana": "{切符|きっぷ}の{買|か}い{方|かた}がわかりますか。",
+        "en": "Do you know how to buy a ticket?",
+        "zhHant": "你知道怎麼買票嗎？"
+      }
+    ],
+    "similar": ["n5-g-005", "n5-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この料理の（　）方を教えてください。",
+        "furigana": "この{料理|りょうり}の（　）{方|かた}を{教|おし}えてください。",
+        "options": ["{作|つく}り", "{作|つく}る", "{作|つく}って", "{作|つく}った"],
+        "answer": 0,
+        "en": "Please teach me how to make this dish.",
+        "zhHant": "請教我這道菜的做法。"
+      },
+      {
+        "kind": "particle",
+        "ja": "すみません、この辞書（　）使い方を教えてください。",
+        "furigana": "すみません、この{辞書|じしょ}（　）{使|つか}い{方|かた}を{教|おし}えてください。",
+        "options": ["を", "に", "の", "へ"],
+        "answer": 2,
+        "en": "Excuse me, please show me how to use this dictionary.",
+        "zhHant": "不好意思，請教我這本字典的用法。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本語の勉強の（　）がよくわかりません。",
+        "furigana": "{日本語|にほんご}の{勉強|べんきょう}の（　）がよくわかりません。",
+        "options": ["する{方|かた}", "し{方|かた}", "して{方|かた}", "します{方|かた}"],
+        "answer": 1,
+        "en": "I don't really know how to study Japanese.",
+        "zhHant": "我不太清楚日文該怎麼學。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{漢字|かんじ}", "の{書|か}き", "{方|かた}", "を"],
+        "suffix": "{教|おし}えてください。",
+        "en": "Please teach me how to write this kanji.",
+        "zhHant": "請教我這個漢字的寫法。"
+      },
+      {
+        "prefix": "{友|とも}だちに",
+        "pieces": ["おいしい", "コーヒー", "の{入|い}れ{方|かた}", "を{習|なら}い"],
+        "suffix": "ました。",
+        "en": "I learned how to make good coffee from a friend.",
+        "zhHant": "我跟朋友學了怎麼泡出好喝的咖啡。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-083",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "〜んです／〜のです",
+    "formation": "普通形 + んです／のです（な形容詞・N：〜だ → 〜な + んです）",
+    "meaning": {
+      "en": "it's that …; you see, … (explaining, or asking for an explanation)",
+      "zhHant": "（說明原因、情況，或請對方說明）是…的；因為…"
+    },
+    "explanation": {
+      "en": "Add んです (のです in writing or formal speech) to the plain form to show that you are explaining something — giving a reason or background — or asking the listener to explain what you have noticed. Seeing a friend who looks unwell, you ask どうしたんですか (What's wrong?), and the friend explains あたまがいたいんです (I have a headache, you see). With な-adjectives and nouns, だ becomes な: ひまなんです, 休みなんです.",
+      "zhHant": "「んです」（書面或正式場合用「のです」）接在普通形後面，表示說話者在說明情況，也就是說出原因、理由或背景，或是看到、聽到某件事之後請對方說明。例如看到朋友不舒服的樣子，問「どうしたんですか」（你怎麼了？），對方回答「あたまがいたいんです」（我頭痛）。「な」形容詞和名詞要把「だ」改成「な」，說成「ひまなんです」「休みなんです」。"
+    },
+    "notes": {
+      "en": "んです is not a more polite です; use it only when there is something to explain. Adding it to every sentence sounds pushy, and a plain fact such as わたしは学生です does not need it. Compare 行きますか (a neutral question) with 行くんですか (you saw them putting on their shoes and want to confirm). Typical form mistakes: 行きますんです (use the plain form: 行くんです) and 休みんです (nouns need な: 休みなんです).",
+      "zhHant": "「んです」不是比「です」更禮貌的說法，只有在需要說明或想請對方說明時才用；每句話都加，聽起來會像在強調或質問。比較看看：「行きますか」只是單純地問，「行くんですか」則是看到對方正在穿鞋，想確認一下。常見的錯誤是接在「ます」形後面（「行きますんです」），或是名詞後面忘了加「な」（「休みんです」），正確的說法是「行くんです」「休みなんです」。中文常用「是…的」或「因為…」來表達這種語氣。"
+    },
+    "keys": ["んです", "のです"],
+    "examples": [
+      {
+        "ja": "顔が赤いですね。どうしたんですか。",
+        "furigana": "{顔|かお}が{赤|あか}いですね。どうしたんですか。",
+        "en": "Your face is red. What's the matter?",
+        "zhHant": "你的臉好紅，怎麼了嗎？"
+      },
+      {
+        "ja": "今日は早く帰ります。あしたはテストなんです。",
+        "furigana": "{今日|きょう}は{早|はや}く{帰|かえ}ります。あしたはテストなんです。",
+        "en": "I'm going home early today. I have a test tomorrow, you see.",
+        "zhHant": "我今天要早點回家，因為明天有考試。"
+      },
+      {
+        "ja": "遅くなってすみません。バスが来なかったのです。",
+        "furigana": "{遅|おそ}くなってすみません。バスが{来|こ}なかったのです。",
+        "en": "I'm sorry I'm late. The bus didn't come.",
+        "zhHant": "對不起，我來晚了。因為公車一直沒來。"
+      },
+      {
+        "ja": "いい時計ですね。どこで買ったんですか。",
+        "furigana": "いい{時計|とけい}ですね。どこで{買|か}ったんですか。",
+        "en": "That's a nice watch. Where did you buy it?",
+        "zhHant": "這支手錶真好看，是在哪裡買的？"
+      }
+    ],
+    "similar": ["n5-g-061", "n5-g-062", "n5-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、頭が（　）んです。早く帰ってもいいですか。",
+        "furigana": "すみません、{頭|あたま}が（　）んです。{早|はや}く{帰|かえ}ってもいいですか。",
+        "options": ["{痛|いた}い", "{痛|いた}く", "{痛|いた}いな", "{痛|いた}いだ"],
+        "answer": 0,
+        "en": "Excuse me, I have a headache. May I go home early?",
+        "zhHant": "不好意思，我頭很痛，可以早點回去嗎？"
+      },
+      {
+        "kind": "form",
+        "ja": "すみません、あしたは行きません。仕事（　）んです。",
+        "furigana": "すみません、あしたは{行|い}きません。{仕事|しごと}（　）んです。",
+        "options": ["だ", "の", "な", "で"],
+        "answer": 2,
+        "en": "Sorry, I'm not going tomorrow. I have work, you see.",
+        "zhHant": "不好意思，我明天不去，因為要工作。"
+      },
+      {
+        "kind": "form",
+        "ja": "どうしてパーティーに（　）んですか。",
+        "furigana": "どうしてパーティーに（　）んですか。",
+        "options": ["{来|き}ませんでした", "{来|こ}なかった", "{来|き}ません", "{来|こ}なくて"],
+        "answer": 1,
+        "en": "Why didn't you come to the party?",
+        "zhHant": "你為什麼沒來參加派對？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、",
+        "pieces": ["{駅|えき}", "へ{行|い}き", "たい", "んです"],
+        "suffix": "が、{道|みち}がわかりません。",
+        "en": "Excuse me, I'd like to go to the station, but I don't know the way.",
+        "zhHant": "不好意思，我想去車站，可是不知道路怎麼走。"
+      },
+      {
+        "prefix": "どうして",
+        "pieces": ["{晩|ばん}ご{飯|はん}", "を", "{食|た}べない", "んです"],
+        "suffix": "か。",
+        "en": "Why aren't you eating dinner?",
+        "zhHant": "你為什麼不吃晚餐？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-084",
+    "level": "N5",
+    "lesson": 14,
+    "pattern": "〜にする",
+    "formation": "N + に + する（します／しました／しましょう）",
+    "meaning": { "en": "to decide on …; I'll have …; let's make it …", "zhHant": "決定要…；選…；我要…" },
+    "explanation": {
+      "en": "Noun + にする means you choose that thing out of several options. It is the standard way to announce your choice in a restaurant or shop (コーヒーにします — I'll have coffee) and to settle a time, place or plan (日曜日にしましょう — let's make it Sunday). To ask what someone will choose, say 何にしますか or どれにしますか.",
+      "zhHant": "「名詞＋にする」表示從幾個選項當中決定選這一個。在餐廳點餐、在店裡挑東西時最常用，例如「コーヒーにします」（我要咖啡）；決定時間、地點或計畫時也可以用，例如「日曜日にしましょう」（就訂星期天吧）。問對方要選什麼時說「何にしますか」或「どれにしますか」。"
+    },
+    "notes": {
+      "en": "The particle is に, not を: コーヒーをします does not mean \"I'll have coffee\". Don't confuse it with 〜になる: にする is a choice someone makes, になる is a change that happens by itself. 〜をください asks the staff to bring something, while 〜にします simply states your decision, so it also works when talking with friends over the menu. Use にしました for a decision already made.",
+      "zhHant": "助詞是「に」不是「を」，「コーヒーをします」不是點咖啡的意思。也別和「〜になる」混淆：「にする」是某人主動做的選擇，「になる」是自然產生的變化。「〜をください」是請店員把東西給你，「〜にします」則只是說出自己的決定，所以和朋友一起看菜單時也能用。中文的「我要咖啡」「就這個吧」都可以用這個句型來說；已經決定好的事用「にしました」。"
+    },
+    "keys": ["にし(ます|ました|ましょう)|にする"],
+    "examples": [
+      {
+        "ja": "わたしはコーヒーにします。",
+        "furigana": "わたしはコーヒーにします。",
+        "en": "I'll have coffee.",
+        "zhHant": "我要咖啡。"
+      },
+      {
+        "ja": "飲み物は何にしますか。",
+        "furigana": "{飲|の}み{物|もの}は{何|なに}にしますか。",
+        "en": "What will you have to drink?",
+        "zhHant": "飲料要喝什麼？"
+      },
+      {
+        "ja": "パーティーは土曜日にしましょう。",
+        "furigana": "パーティーは{土曜日|どようび}にしましょう。",
+        "en": "Let's have the party on Saturday.",
+        "zhHant": "派對就訂在星期六吧。"
+      },
+      {
+        "ja": "昼ご飯はカレーにしました。",
+        "furigana": "{昼|ひる}ご{飯|はん}はカレーにしました。",
+        "en": "I decided on curry for lunch.",
+        "zhHant": "午餐我選了咖哩。"
+      }
+    ],
+    "similar": ["n5-g-073", "n5-g-074"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "「飲み物は何がいいですか。」「わたしは紅茶（　）します。」",
+        "furigana": "「{飲|の}み{物|もの}は{何|なに}がいいですか。」「わたしは{紅茶|こうちゃ}（　）します。」",
+        "options": ["を", "が", "に", "へ"],
+        "answer": 2,
+        "en": "What would you like to drink? — I'll have black tea.",
+        "zhHant": "你想喝什麼飲料？——我要紅茶。"
+      },
+      {
+        "kind": "form",
+        "ja": "次の練習は金曜日に（　）。",
+        "furigana": "{次|つぎ}の{練習|れんしゅう}は{金曜日|きんようび}に（　）。",
+        "options": ["なりましょう", "しましょう", "ありましょう", "いましょう"],
+        "answer": 1,
+        "en": "Let's make the next practice Friday.",
+        "zhHant": "下次的練習就訂在星期五吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "きょうは暑いですから、冷たいお茶（　）。",
+        "furigana": "きょうは{暑|あつ}いですから、{冷|つめ}たいお{茶|ちゃ}（　）。",
+        "options": ["にします", "にあります", "がします", "をなります"],
+        "answer": 0,
+        "en": "It's hot today, so I'll have cold tea.",
+        "zhHant": "今天很熱，所以我要冰的茶。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{晩|ばん}ご{飯|はん}は",
+        "pieces": ["{駅|えき}の{前|まえ}", "のレストラン", "に", "し"],
+        "suffix": "ましょう。",
+        "en": "Let's have dinner at the restaurant in front of the station.",
+        "zhHant": "晚餐就去車站前面那家餐廳吧。"
+      },
+      {
+        "prefix": "あしたの",
+        "pieces": ["{朝|あさ}ご{飯|はん}", "は{何|なに}", "に", "し"],
+        "suffix": "ますか。",
+        "en": "What will you have for breakfast tomorrow?",
+        "zhHant": "明天的早餐要吃什麼？"
+      }
+    ]
+  }
+]

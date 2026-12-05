@@ -1,0 +1,519 @@
+[
+  {
+    "id": "n5-g-037",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜て、〜",
+    "formation": "Vて形、V（〜ます／〜ました など）",
+    "meaning": {
+      "en": "do A and then B; … and …",
+      "zhHant": "做A，然後做B；先…再…"
+    },
+    "explanation": {
+      "en": "The て-form links two or more actions in the order they happen: A て、B ます means 'do A and then B'. Tense and politeness are shown only by the last verb, so the て-form itself stays the same for the past, the present, invitations and requests. To make it from the ます-form, Group 1 verbs change by the sound before ます: い・ち・り → って (買います → 買って), み・び・に → んで (飲みます → 飲んで), き → いて (書きます → 書いて), ぎ → いで (泳ぎます → 泳いで), し → して (話します → 話して), with one exception, 行きます → 行って. Group 2 verbs simply replace ます with て (食べます → 食べて, 見ます → 見て), and the irregular verbs are します → して and 来ます → 来て (きて).",
+      "zhHant": "動詞「て」形可以把兩個以上的動作依照發生的先後順序連成一句：「Aて、Bます」就是「做A，然後做B」。時態和禮貌程度只由句尾最後一個動詞表示，所以不管是過去、現在還是邀約，前面的「て」形都不變。「て」形的變法要看「ます」前面的音：第一類動詞「い・ち・り」→「って」（「買います」→「買って」）、「み・び・に」→「んで」（「飲みます」→「飲んで」）、「き」→「いて」（「書きます」→「書いて」）、「ぎ」→「いで」（「泳ぎます」→「泳いで」）、「し」→「して」（「話します」→「話して」），只有「行きます」例外，變成「行って」。第二類動詞直接把「ます」換成「て」（「食べます」→「食べて」、「見ます」→「見て」）；第三類（不規則）動詞是「します」→「して」、「来ます」→「来て」。"
+    },
+    "notes": {
+      "en": "The actions are normally done by the same person and are listed in the order they happen; only the last verb carries the tense, so never put ました in the middle (✗ 行きましたて). Don't link verbs with と, which joins nouns only: ✗ 食べますと飲みます → ○ 食べて、飲みます. Chinese can simply line verbs up, but Japanese needs て on every verb except the last; to stress 'only after A' use 〜てから, and to join adjectives or nouns use 〜くて／〜で.",
+      "zhHant": "中文可以直接把動詞排在一起（例如：去超市買東西），但日文除了最後一個動詞以外，每個動詞都要變成「て」形。動詞不能用「と」連接（「と」只能連接名詞），過去式也只能放在句尾，不能說成「行きましたて」。如果想強調做完A才做B，要用「〜てから」；連接形容詞或名詞則用「〜くて／〜で」。"
+    },
+    "keys": ["て、", "で、"],
+    "examples": [
+      {
+        "ja": "朝起きて、顔を洗います。",
+        "furigana": "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
+        "en": "I get up in the morning and wash my face.",
+        "zhHant": "我早上起床後洗臉。"
+      },
+      {
+        "ja": "デパートへ行って、靴を買いました。",
+        "furigana": "デパートへ{行|い}って、{靴|くつ}を{買|か}いました。",
+        "en": "I went to the department store and bought shoes.",
+        "zhHant": "我去百貨公司買了鞋子。"
+      },
+      {
+        "ja": "晩ご飯を食べて、お風呂に入って、寝ます。",
+        "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べて、お{風呂|ふろ}に{入|はい}って、{寝|ね}ます。",
+        "en": "I eat dinner, take a bath, and then go to bed.",
+        "zhHant": "我吃完晚餐，洗個澡，然後睡覺。"
+      },
+      {
+        "ja": "昨日はうちへ帰って、何をしましたか。",
+        "furigana": "{昨日|きのう}はうちへ{帰|かえ}って、{何|なに}をしましたか。",
+        "en": "What did you do after you got home yesterday?",
+        "zhHant": "你昨天回家以後做了什麼？"
+      }
+    ],
+    "similar": ["n5-g-043", "n5-g-047", "n5-g-066"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "図書館へ（　）、本を借りました。",
+        "furigana": "{図書館|としょかん}へ（　）、{本|ほん}を{借|か}りました。",
+        "options": ["{行|い}いて", "{行|い}きて", "{行|い}って", "{行|い}んで"],
+        "answer": 2,
+        "en": "I went to the library and borrowed a book.",
+        "zhHant": "我去圖書館借了書。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日、友達に（　）、映画を見ました。",
+        "furigana": "{昨日|きのう}、{友達|ともだち}に（　）、{映画|えいが}を{見|み}ました。",
+        "options": ["{会|あ}いました", "{会|あ}います", "{会|あ}う", "{会|あ}って"],
+        "answer": 3,
+        "en": "Yesterday I met a friend and we saw a movie.",
+        "zhHant": "昨天我跟朋友見面，然後看了電影。"
+      },
+      {
+        "kind": "form",
+        "ja": "毎朝、コーヒーを（　）、会社へ行きます。",
+        "furigana": "{毎朝|まいあさ}、コーヒーを（　）、{会社|かいしゃ}へ{行|い}きます。",
+        "options": ["{飲|の}んで", "{飲|の}みて", "{飲|の}って", "{飲|の}いで"],
+        "answer": 0,
+        "en": "Every morning I drink coffee and then go to the office.",
+        "zhHant": "我每天早上喝了咖啡再去公司。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "うち",
+        "pieces": ["へ", "{帰|かえ}って", "おいしい", "{晩|ばん}ご{飯|はん}"],
+        "suffix": "を{作|つく}ります。",
+        "en": "I'll go home and make a delicious dinner.",
+        "zhHant": "我要回家做好吃的晚餐。"
+      },
+      {
+        "prefix": "{毎朝|まいあさ}シャワー",
+        "pieces": ["を", "{浴|あ}びて", "{冷|つめ}たい", "{牛乳|ぎゅうにゅう}"],
+        "suffix": "を{飲|の}みます。",
+        "en": "Every morning I take a shower and drink cold milk.",
+        "zhHant": "我每天早上沖完澡後喝冰牛奶。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-038",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜てください",
+    "formation": "Vて形 + ください",
+    "meaning": {
+      "en": "please do …",
+      "zhHant": "請…（請對方做某事）"
+    },
+    "explanation": {
+      "en": "Add ください to the て-form of a verb to ask or tell someone politely to do something: 待ってください ('Please wait'). It covers requests, instructions (for example from a teacher or a doctor), and friendly invitations to do something for the listener's own good, such as どうぞ、座ってください ('Please have a seat'). Starting with すみません makes a request sound softer.",
+      "zhHant": "動詞「て」形加上「ください」，用來禮貌地請對方做某件事，例如「待ってください」（請等一下）。除了拜託別人幫忙，也用在老師、醫生等人給指示，或是親切地請對方做對他自己有好處的事，像「どうぞ、座ってください」（請坐）。開口前先說「すみません」，聽起來會更客氣。"
+    },
+    "notes": {
+      "en": "It is polite, but it is still a direct request that expects the listener to comply, so with superiors soften it with すみません first. ください attaches only to the て-form: ✗ 待つください, ✗ 待ちますください → ○ 待ってください. To ask for a thing, use N をください (水をください), and to ask someone not to do something, use 〜ないでください.",
+      "zhHant": "雖然是禮貌的說法，但語氣仍是直接要求對方照做，對長輩或上司最好先說「すみません」緩和語氣。中文的「請」放在動詞前面，日文的「ください」則要接在動詞「て」形後面，不能接辭書形或「ます」形（✗「待つください」、✗「待ちますください」）。向人要東西時用「名詞＋をください」（例如「水をください」），請對方不要做則用「〜ないでください」。"
+    },
+    "keys": ["てください", "でください"],
+    "examples": [
+      {
+        "ja": "ここに名前を書いてください。",
+        "furigana": "ここに{名前|なまえ}を{書|か}いてください。",
+        "en": "Please write your name here.",
+        "zhHant": "請在這裡寫上名字。"
+      },
+      {
+        "ja": "すみません、ちょっと待ってください。",
+        "furigana": "すみません、ちょっと{待|ま}ってください。",
+        "en": "Excuse me, please wait a moment.",
+        "zhHant": "不好意思，請稍等一下。"
+      },
+      {
+        "ja": "どうぞ、中に入ってください。",
+        "furigana": "どうぞ、{中|なか}に{入|はい}ってください。",
+        "en": "Please, come inside.",
+        "zhHant": "請進，到裡面來。"
+      },
+      {
+        "ja": "この薬は朝と晩に飲んでください。",
+        "furigana": "この{薬|くすり}は{朝|あさ}と{晩|ばん}に{飲|の}んでください。",
+        "en": "Please take this medicine in the morning and in the evening.",
+        "zhHant": "這個藥請在早上和晚上吃。"
+      }
+    ],
+    "similar": ["n5-g-044", "n5-g-074"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、ドアを（　）ください。",
+        "furigana": "すみません、ドアを（　）ください。",
+        "options": ["{閉|し}める", "{閉|し}めて", "{閉|し}めます", "{閉|し}めた"],
+        "answer": 1,
+        "en": "Excuse me, please close the door.",
+        "zhHant": "不好意思，請把門關上。"
+      },
+      {
+        "kind": "form",
+        "ja": "この本の15ページを（　）ください。",
+        "furigana": "この{本|ほん}の15ページを（　）ください。",
+        "options": ["{読|よ}みて", "{読|よ}って", "{読|よ}んで", "{読|よ}いで"],
+        "answer": 2,
+        "en": "Please read page 15 of this book.",
+        "zhHant": "請讀這本書的第15頁。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日、8時に学校へ（　）ください。",
+        "furigana": "{明日|あした}、8{時|じ}に{学校|がっこう}へ（　）ください。",
+        "options": ["きて", "くて", "こて", "くるて"],
+        "answer": 0,
+        "en": "Please come to school at eight tomorrow.",
+        "zhHant": "明天請在八點到學校來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、その",
+        "pieces": ["{黒|くろ}い", "かばん", "を", "{見|み}せて"],
+        "suffix": "ください。",
+        "en": "Excuse me, please show me that black bag.",
+        "zhHant": "不好意思，請讓我看一下那個黑色的包包。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-039",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜ている（進行）",
+    "formation": "Vて形 + いる（います）",
+    "meaning": {
+      "en": "be doing (right now)",
+      "zhHant": "正在…"
+    },
+    "explanation": {
+      "en": "て-form + います (the polite form of いる) shows that an action is in progress right now: 今、ご飯を食べています ('I am eating now'). Tense and negation go on います: 〜ています (is doing), 〜ていません (is not doing), 〜ていました (was doing). It is used with actions that go on for a while, such as 食べます, 読みます and 待ちます, and with 雨が降ります.",
+      "zhHant": "動詞「て」形加上「います」，表示動作現在正在進行，相當於中文的「正在…」「在…」：「今、ご飯を食べています」（我現在正在吃飯）。時態和否定都在「います」上變化：「〜ています」（正在做）、「〜ていません」（沒有在做）、「〜ていました」（那時候正在做）。常用於會持續一段時間的動作，例如「食べます」「読みます」「待ちます」，以及「雨が降ります」。"
+    },
+    "notes": {
+      "en": "English speakers: plain 〜ます means a habit or the future, not 'right now', so 'I'm reading' is 読んでいます, not 読みます. Chinese speakers: 在／正在 comes before the verb, but います follows the て-form, never the ます-stem or the dictionary form (✗ 読みています, ✗ 読むいます). In casual speech い is often dropped (食べてます); with change-of-state verbs such as 結婚します or 知ります the same form describes a state instead, as explained in 〜ている（状態・習慣）.",
+      "zhHant": "中文的「在／正在」放在動詞前面，日文則是把動詞變成「て」形之後再接「います」，不能說成「読みています」或「読むいます」。只用「〜ます」表示的是習慣或未來，要說現在正在做，一定要用「〜ています」。口語常省略「い」，說成「食べてます」；另外，「結婚します」「知ります」這類表示瞬間變化的動詞接「〜ています」時，表示的是狀態而不是進行，請看「〜ている（状態・習慣）」。"
+    },
+    "keys": ["てい(ます|ません|ました)", "でい(ます|ません|ました)"],
+    "examples": [
+      {
+        "ja": "今、母と電話で話しています。",
+        "furigana": "{今|いま}、{母|はは}と{電話|でんわ}で{話|はな}しています。",
+        "en": "I'm talking with my mother on the phone now.",
+        "zhHant": "我現在正在跟媽媽講電話。"
+      },
+      {
+        "ja": "外は雨が降っています。",
+        "furigana": "{外|そと}は{雨|あめ}が{降|ふ}っています。",
+        "en": "It's raining outside.",
+        "zhHant": "外面正在下雨。"
+      },
+      {
+        "ja": "子どもたちは公園で遊んでいます。",
+        "furigana": "{子|こ}どもたちは{公園|こうえん}で{遊|あそ}んでいます。",
+        "en": "The children are playing in the park.",
+        "zhHant": "孩子們正在公園玩。"
+      },
+      {
+        "ja": "今、何をしていますか。",
+        "furigana": "{今|いま}、{何|なに}をしていますか。",
+        "en": "What are you doing now?",
+        "zhHant": "你現在在做什麼？"
+      }
+    ],
+    "similar": ["n5-g-040", "n5-g-013"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "妹は今、部屋で本を（　）います。",
+        "furigana": "{妹|いもうと}は{今|いま}、{部屋|へや}で{本|ほん}を（　）います。",
+        "options": ["{読|よ}み", "{読|よ}んで", "{読|よ}む", "{読|よ}んだ"],
+        "answer": 1,
+        "en": "My younger sister is reading a book in her room now.",
+        "zhHant": "妹妹現在正在房間裡看書。"
+      },
+      {
+        "kind": "form",
+        "ja": "山田さんは今、あそこで友達を（　）。",
+        "furigana": "{山田|やまだ}さんは{今|いま}、あそこで{友達|ともだち}を（　）。",
+        "options": ["{待|ま}ちています", "{待|ま}つています", "{待|ま}っています", "{待|ま}いています"],
+        "answer": 2,
+        "en": "Mr. Yamada is waiting for a friend over there now.",
+        "zhHant": "山田先生現在正在那邊等朋友。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日の夜、何をして（　）か。",
+        "furigana": "{昨日|きのう}の{夜|よる}、{何|なに}をして（　）か。",
+        "options": ["います", "でした", "しました", "いました"],
+        "answer": 3,
+        "en": "What were you doing last night?",
+        "zhHant": "你昨天晚上在做什麼？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{母|はは}は{今|いま}、{台所|だいどころ}",
+        "pieces": ["で", "{弟|おとうと}の", "お{弁当|べんとう}を", "{作|つく}って"],
+        "suffix": "います。",
+        "en": "My mother is making my younger brother's lunch in the kitchen now.",
+        "zhHant": "媽媽現在正在廚房做弟弟的便當。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-040",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜ている（状態・習慣）",
+    "formation": "Vて形 + いる（います）",
+    "meaning": {
+      "en": "be in a state (is married, knows, lives in …); do regularly or as a job",
+      "zhHant": "處於…的狀態（已婚、知道、住在…）；表示習慣或職業"
+    },
+    "explanation": {
+      "en": "With verbs such as 結婚します, 知ります, 住みます and 持ちます, 〜ています does not mean 'is in the middle of doing'. It describes a state that began at some moment and still continues: 結婚しています ('is married'), 知っています ('know'), 東京に住んでいます ('live in Tokyo'). The same form also expresses what someone does regularly or as a job: 銀行で働いています ('I work at a bank'), 毎日、日本語を勉強しています ('I study Japanese every day').",
+      "zhHant": "「結婚します」「知ります」「住みます」「持ちます」這類動詞接「〜ています」時，不是「正在做」的意思，而是表示某個變化發生之後一直持續到現在的狀態：「結婚しています」是已婚，「知っています」是知道，「東京に住んでいます」是住在東京。另外，同樣的形式也可以表示反覆進行的習慣或職業，例如「銀行で働いています」（在銀行工作）、「毎日、日本語を勉強しています」（每天都在學日語）。"
+    },
+    "notes": {
+      "en": "English uses simple verbs here (know, live, am married) and Chinese says 結婚了, 知道, 住在…, so both groups tend to forget ています: ✗ 結婚します means 'will get married', and ✗ 東京に住みます is not 'I live in Tokyo'. The negative of 知っています is 知りません, not ✗ 知っていません. Mind the particles: 住んでいます takes に for the place, while 働いています takes で.",
+      "zhHant": "中文說結婚了、知道、住在某地時，動詞後面不需要另外加表示狀態的字，所以很容易忘記「ています」；說「結婚します」會變成將來要結婚的意思。「知っています」的否定是「知りません」，不說「知っていません」。助詞也要注意：「住んでいます」的地點用「に」，「働いています」的地點用「で」。"
+    },
+    "keys": ["てい(ます|ません|ました)", "でい(ます|ません|ました)"],
+    "examples": [
+      {
+        "ja": "姉は結婚しています。",
+        "furigana": "{姉|あね}は{結婚|けっこん}しています。",
+        "en": "My older sister is married.",
+        "zhHant": "我姊姊已經結婚了。"
+      },
+      {
+        "ja": "両親は台湾に住んでいます。",
+        "furigana": "{両親|りょうしん}は{台湾|たいわん}に{住|す}んでいます。",
+        "en": "My parents live in Taiwan.",
+        "zhHant": "我父母住在台灣。"
+      },
+      {
+        "ja": "田中さんの電話番号を知っていますか。",
+        "furigana": "{田中|たなか}さんの{電話番号|でんわばんごう}を{知|し}っていますか。",
+        "en": "Do you know Mr. Tanaka's phone number?",
+        "zhHant": "你知道田中先生的電話號碼嗎？"
+      },
+      {
+        "ja": "父は銀行で働いています。",
+        "furigana": "{父|ちち}は{銀行|ぎんこう}で{働|はたら}いています。",
+        "en": "My father works at a bank.",
+        "zhHant": "我爸爸在銀行工作。"
+      }
+    ],
+    "similar": ["n5-g-039", "n5-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "山田さんは大阪に（　）います。",
+        "furigana": "{山田|やまだ}さんは{大阪|おおさか}に（　）います。",
+        "options": ["{住|す}んで", "{住|す}み", "{住|す}む", "{住|す}みて"],
+        "answer": 0,
+        "en": "Ms. Yamada lives in Osaka.",
+        "zhHant": "山田小姐住在大阪。"
+      },
+      {
+        "kind": "particle",
+        "ja": "姉は病院（　）働いています。",
+        "furigana": "{姉|あね}は{病院|びょういん}（　）{働|はたら}いています。",
+        "options": ["に", "を", "へ", "で"],
+        "answer": 3,
+        "en": "My older sister works at a hospital.",
+        "zhHant": "我姊姊在醫院工作。"
+      },
+      {
+        "kind": "form",
+        "ja": "「あの人を知っていますか。」「いいえ、（　）。」",
+        "furigana": "「あの{人|ひと}を{知|し}っていますか。」「いいえ、（　）。」",
+        "options": ["{知|し}っていません", "{知|し}りません", "{知|し}ってありません", "{知|し}りていません"],
+        "answer": 1,
+        "en": "\"Do you know that person?\" \"No, I don't.\"",
+        "zhHant": "「你認識那個人嗎？」「不，我不認識。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}は{今|いま}、",
+        "pieces": ["{東京|とうきょう}", "の", "{会社|かいしゃ}で", "{働|はたら}いて"],
+        "suffix": "います。",
+        "en": "My older brother now works at a company in Tokyo.",
+        "zhHant": "我哥哥現在在東京的公司上班。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-041",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜てもいい",
+    "formation": "Vて形 + も + いい（です）",
+    "meaning": {
+      "en": "may …; it's OK to …",
+      "zhHant": "可以…；…也行（表示許可）"
+    },
+    "explanation": {
+      "en": "て-form + もいいです says that an action is allowed, and adding か turns it into a request for permission: 入ってもいいですか ('May I come in?'). Literally it means 'even if someone does it, it's fine'. Typical answers are はい、どうぞ or ええ、いいですよ for yes, and すみません、ちょっと… for a gentle no.",
+      "zhHant": "動詞「て」形加上「もいいです」，表示允許做某件事；句尾加「か」就變成徵求對方同意的問句，例如「入ってもいいですか」（我可以進去嗎？）。字面上的意思是「就算做了也沒關係」。答應時常說「はい、どうぞ」或「ええ、いいですよ」，委婉拒絕時則說「すみません、ちょっと…」。"
+    },
+    "notes": {
+      "en": "Asking 〜てもいいですか is polite to anyone, but telling a superior 〜てもいいです sounds like granting permission from above, so keep that for rules or for people of equal or lower status. Chinese 可以 covers both ability and permission; for permission use 〜てもいい, not できます. In casual speech も is often dropped (食べていい？); a firm refusal is 〜てはいけません, and 〜なくてもいい means 'don't have to'.",
+      "zhHant": "用「〜てもいいですか」請求許可，對任何人都很禮貌；但直接對長輩或上司說「〜てもいいです」，聽起來像是上對下的准許，要避免。中文的「可以」同時有能力和許可兩種意思，表示許可時要用「〜てもいい」，不要說成「できます」。口語常省略「も」（例如「食べていい？」）；明確禁止用「〜てはいけません」，而「〜なくてもいい」是不做也可以的意思，不要混淆。"
+    },
+    "keys": ["てもいい", "でもいい"],
+    "examples": [
+      {
+        "ja": "すみません、ここに座ってもいいですか。",
+        "furigana": "すみません、ここに{座|すわ}ってもいいですか。",
+        "en": "Excuse me, may I sit here?",
+        "zhHant": "不好意思，我可以坐這裡嗎？"
+      },
+      {
+        "ja": "テストでは辞書を使ってもいいです。",
+        "furigana": "テストでは{辞書|じしょ}を{使|つか}ってもいいです。",
+        "en": "You may use a dictionary in the test.",
+        "zhHant": "考試時可以使用字典。"
+      },
+      {
+        "ja": "このお茶を飲んでもいいですか。",
+        "furigana": "このお{茶|ちゃ}を{飲|の}んでもいいですか。",
+        "en": "May I drink this tea?",
+        "zhHant": "我可以喝這杯茶嗎？"
+      },
+      {
+        "ja": "宿題は明日出してもいいですよ。",
+        "furigana": "{宿題|しゅくだい}は{明日|あした}{出|だ}してもいいですよ。",
+        "en": "You can hand in your homework tomorrow.",
+        "zhHant": "作業明天再交也可以喔。"
+      }
+    ],
+    "similar": ["n5-g-042", "n5-g-045"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "すみません、窓を（　）もいいですか。",
+        "furigana": "すみません、{窓|まど}を（　）もいいですか。",
+        "options": ["{開|あ}け", "{開|あ}ける", "{開|あ}けて", "{開|あ}けた"],
+        "answer": 2,
+        "en": "Excuse me, may I open the window?",
+        "zhHant": "不好意思，我可以開窗戶嗎？"
+      },
+      {
+        "kind": "particle",
+        "ja": "今日は早く帰って（　）いいですよ。",
+        "furigana": "{今日|きょう}は{早|はや}く{帰|かえ}って（　）いいですよ。",
+        "options": ["は", "を", "に", "も"],
+        "answer": 3,
+        "en": "You may go home early today.",
+        "zhHant": "今天可以早點回家喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "このお菓子を全部食べても（　）。",
+        "furigana": "このお{菓子|かし}を{全部|ぜんぶ}{食|た}べても（　）。",
+        "options": ["いいですか", "ください", "ませんか", "でしたか"],
+        "answer": 0,
+        "en": "May I eat all of these sweets?",
+        "zhHant": "這些點心我可以全部吃掉嗎？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "すみません、",
+        "pieces": ["この", "{傘|かさ}を", "{借|か}りても", "いい"],
+        "suffix": "ですか。",
+        "en": "Excuse me, may I borrow this umbrella?",
+        "zhHant": "不好意思，我可以借這把傘嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-042",
+    "level": "N5",
+    "lesson": 7,
+    "pattern": "〜てはいけない",
+    "formation": "Vて形 + は + いけない（いけません）",
+    "meaning": {
+      "en": "must not …; not allowed to …",
+      "zhHant": "不可以…；不准…"
+    },
+    "explanation": {
+      "en": "て-form + はいけません says that an action is not allowed: ここに入ってはいけません ('You must not enter here'). It is typical of rules, signs and warnings, for example from teachers to students or from parents to children. It is also the firm 'no' to a 〜てもいいですか question: いいえ、いけません.",
+      "zhHant": "動詞「て」形加上「はいけません」，表示禁止、不被允許：「ここに入ってはいけません」（這裡不可以進去）。常用在規定、告示，或是老師對學生、父母對孩子的告誡。別人用「〜てもいいですか」詢問時，如果明確不行，也可以回答「いいえ、いけません」。"
+    },
+    "notes": {
+      "en": "This is a strong prohibition; said directly to an adult it can sound like a scolding, so when you personally ask someone not to do something, 〜ないでください is kinder. The は is the particle (pronounced わ, written は), and it must not be swapped with the も of 〜てもいい: も is for permission, は for prohibition. In casual speech ては／では shrink to ちゃ／じゃ (食べちゃいけない).",
+      "zhHant": "語氣相當強，直接對大人或長輩說會像在訓斥對方；如果只是想請對方別這麼做，用「〜ないでください」比較客氣。這裡的「は」是助詞，唸作「わ」但要寫成「は」；也不要和「〜てもいい」的「も」弄反：許可用「も」，禁止用「は」。口語中「ては／では」常縮成「ちゃ／じゃ」，例如「食べちゃいけない」。"
+    },
+    "keys": ["てはいけません", "ではいけません"],
+    "examples": [
+      {
+        "ja": "ここでたばこを吸ってはいけません。",
+        "furigana": "ここでたばこを{吸|す}ってはいけません。",
+        "en": "You must not smoke here.",
+        "zhHant": "這裡不可以抽菸。"
+      },
+      {
+        "ja": "この川で泳いではいけません。",
+        "furigana": "この{川|かわ}で{泳|およ}いではいけません。",
+        "en": "You must not swim in this river.",
+        "zhHant": "不可以在這條河裡游泳。"
+      },
+      {
+        "ja": "教室でお菓子を食べてはいけません。",
+        "furigana": "{教室|きょうしつ}でお{菓子|かし}を{食|た}べてはいけません。",
+        "en": "You must not eat snacks in the classroom.",
+        "zhHant": "不可以在教室吃零食。"
+      },
+      {
+        "ja": "ここに自転車を置いてはいけませんか。",
+        "furigana": "ここに{自転車|じてんしゃ}を{置|お}いてはいけませんか。",
+        "en": "Am I not allowed to leave my bicycle here?",
+        "zhHant": "這裡不可以停腳踏車嗎？"
+      }
+    ],
+    "similar": ["n5-g-041", "n5-g-044", "n5-g-046"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この電話を（　）はいけません。",
+        "furigana": "この{電話|でんわ}を（　）はいけません。",
+        "options": ["{使|つか}い", "{使|つか}う", "{使|つか}った", "{使|つか}って"],
+        "answer": 3,
+        "en": "You must not use this telephone.",
+        "zhHant": "不可以使用這支電話。"
+      },
+      {
+        "kind": "form",
+        "ja": "この水は飲んでは（　）。",
+        "furigana": "この{水|みず}は{飲|の}んでは（　）。",
+        "options": ["いいです", "ください", "いけません", "ありません"],
+        "answer": 2,
+        "en": "You must not drink this water.",
+        "zhHant": "這個水不可以喝。"
+      },
+      {
+        "kind": "form",
+        "ja": "「ここで遊んでもいいですか。」「いいえ、（　）。危ないです。」",
+        "furigana": "「ここで{遊|あそ}んでもいいですか。」「いいえ、（　）。{危|あぶ}ないです。」",
+        "options": ["{遊|あそ}んではいけません", "{遊|あそ}んでもいいです", "{遊|あそ}んでください", "{遊|あそ}びましょう"],
+        "answer": 0,
+        "en": "\"May I play here?\" \"No, you must not. It's dangerous.\"",
+        "zhHant": "「可以在這裡玩嗎？」「不行，不可以在這裡玩。很危險。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{図書館|としょかん}では",
+        "pieces": ["{大|おお}きい", "{声|こえ}で", "{話|はな}しては", "いけ"],
+        "suffix": "ません。",
+        "en": "You must not talk loudly in the library.",
+        "zhHant": "在圖書館裡不可以大聲說話。"
+      }
+    ]
+  }
+]

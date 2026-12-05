@@ -1,0 +1,494 @@
+[
+  {
+    "id": "n5-g-067",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜より〜のほうが",
+    "formation": "A より B のほうが + 形容詞／B は A より + 形容詞（A・B は N）",
+    "meaning": { "en": "B is more … than A", "zhHant": "B比A更…；比起A，B比較…" },
+    "explanation": {
+      "en": "To compare two things, put より ('than') after the one that serves as the standard and のほうが after the one that has more of the quality: A より B のほうが 大きいです means 'B is bigger than A'. The adjective itself does not change — Japanese has no '-er' form. The two phrases can change places (B のほうが A より…), and when B is already the topic you can simply say B は A より 大きいです.",
+      "zhHant": "比較兩樣東西時，「より」接在被當作比較基準的那一方後面，相當於「比…」；「のほうが」接在程度比較高的那一方後面。「AよりBのほうが大きいです」的意思是「B比A大」。形容詞本身不必變化，日文沒有比較級。這兩個部分可以對調，說成「BのほうがAより…」；如果B已經是話題，也可以直接說「BはAより大きいです」。"
+    },
+    "notes": {
+      "en": "Check which side より is on: it follows the 'loser', so A より B のほうが… says that B wins. English speakers used to 'than A' and Chinese speakers used to 比 A often read it backwards. ほう is a noun meaning 'side', so a noun needs の before it (✗ バスほうが → バスのほうが). You do not need もっと unless you mean 'even more'. A dictionary-form verb can also come before より: 歩くよりバスのほうが速いです.",
+      "zhHant": "要看清楚「より」跟在誰後面：它接在「比輸」的那一方後面，所以「AよりBのほうが…」是B勝出。中文的「比」放在基準的前面，日文的「より」卻放在基準的後面，很容易把「AよりB」看成「A比B」而理解反了。「ほう」是名詞，意思是「那一邊」，所以名詞後面一定要加「の」，「バスほうが」是錯的，要說「バスのほうが」。除非要表達「更加」，否則不需要加「もっと」。「より」前面也可以放動詞辭書形，例如「歩くよりバスのほうが速いです」。"
+    },
+    "keys": ["より.+のほうが", "より"],
+    "examples": [
+      {
+        "ja": "バスより電車のほうが速いです。",
+        "furigana": "バスより{電車|でんしゃ}のほうが{速|はや}いです。",
+        "en": "The train is faster than the bus.",
+        "zhHant": "電車比公車快。"
+      },
+      {
+        "ja": "コーヒーより紅茶のほうが好きです。",
+        "furigana": "コーヒーより{紅茶|こうちゃ}のほうが{好|す}きです。",
+        "en": "I like tea better than coffee.",
+        "zhHant": "比起咖啡，我比較喜歡紅茶。"
+      },
+      {
+        "ja": "今日は昨日より暖かいです。",
+        "furigana": "{今日|きょう}は{昨日|きのう}より{暖|あたた}かいです。",
+        "en": "Today is warmer than yesterday.",
+        "zhHant": "今天比昨天暖和。"
+      },
+      {
+        "ja": "この店よりあの店のほうが安いですか。",
+        "furigana": "この{店|みせ}よりあの{店|みせ}のほうが{安|やす}いですか。",
+        "en": "Is that shop cheaper than this one?",
+        "zhHant": "那家店比這家店便宜嗎？"
+      }
+    ],
+    "similar": ["n5-g-068", "n5-g-069"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "地下鉄はバス（　）速いです。",
+        "furigana": "{地下鉄|ちかてつ}はバス（　）{速|はや}いです。",
+        "options": ["から", "より", "まで", "だけ"],
+        "answer": 1,
+        "en": "The subway is faster than the bus.",
+        "zhHant": "地下鐵比公車快。"
+      },
+      {
+        "kind": "form",
+        "ja": "夏より冬（　）好きです。",
+        "furigana": "{夏|なつ}より{冬|ふゆ}（　）{好|す}きです。",
+        "options": ["のほうが", "ほうが", "のほうに", "がほう"],
+        "answer": 0,
+        "en": "I like winter better than summer.",
+        "zhHant": "比起夏天，我比較喜歡冬天。"
+      },
+      {
+        "kind": "particle",
+        "ja": "漢字のほう（　）ひらがなより難しいです。",
+        "furigana": "{漢字|かんじ}のほう（　）ひらがなより{難|むずか}しいです。",
+        "options": ["を", "に", "が", "で"],
+        "answer": 2,
+        "en": "Kanji are more difficult than hiragana.",
+        "zhHant": "漢字比平假名難。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{東京|とうきょう}より",
+        "pieces": ["{私|わたし}の", "{町|まち}", "のほう", "が"],
+        "suffix": "{静|しず}かです。",
+        "en": "My town is quieter than Tokyo.",
+        "zhHant": "我住的城鎮比東京安靜。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-068",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜と〜とどちらが",
+    "formation": "A と B と、どちら（のほう）が + 形容詞 + か（A・B は N）",
+    "meaning": { "en": "which is more …, A or B?", "zhHant": "A和B，哪一個比較…？" },
+    "explanation": {
+      "en": "To ask someone to compare two things, name both with と and then ask with どちらが: A と B と、どちらが 好きですか. The second と is often left out in speech, and どちらのほうが is also common. どちら is used for any pair — things, people, places or times — in place of どれ, だれ, どこ or いつ. The answer is 〜のほうが…, or どちらも… when both are the same.",
+      "zhHant": "要請對方比較兩樣東西時，先用「と」把兩者並列，再用「どちらが」發問：「AとBと、どちらが好きですか」。第二個「と」在口語中常常省略，也常說成「どちらのほうが」。只要是二選一，不管比的是東西、人、地點還是時間，都用「どちら」，不用「どれ」「だれ」「どこ」「いつ」。回答時說「〜のほうが…」；兩者差不多時說「どちらも…」。"
+    },
+    "notes": {
+      "en": "どちら is only for a choice between two; with three or more, use どれ／だれ／どこ…がいちばん. In casual speech it becomes どっち. A question word takes が, never は (✗ どちらは好きですか), and the answer keeps が too: 犬のほうが好きです. English 'A or B' may tempt you to join the two with か, but this pattern lists them with と. どちらも with a negative means 'neither': どちらも好きじゃありません.",
+      "zhHant": "「どちら」只用在兩者之間的選擇；三者以上要用「どれ／だれ／どこ…がいちばん」。口語中會說成「どっち」。疑問詞後面要用「が」，不能用「は」，「どちらは好きですか」是錯的；回答時也用「が」，例如「犬のほうが好きです」。中文說「A還是B」，容易讓人想用「か」來連接兩個選項，但這個句型是用「と」並列。「どちらも」加否定表示「兩個都不…」，例如「どちらも好きじゃありません」。"
+    },
+    "keys": ["どちら(のほう)?が"],
+    "examples": [
+      {
+        "ja": "犬と猫と、どちらが好きですか。",
+        "furigana": "{犬|いぬ}と{猫|ねこ}と、どちらが{好|す}きですか。",
+        "en": "Which do you like better, dogs or cats?",
+        "zhHant": "狗和貓，你比較喜歡哪一種？"
+      },
+      {
+        "ja": "土曜日と日曜日と、どちらが暇ですか。",
+        "furigana": "{土曜日|どようび}と{日曜日|にちようび}と、どちらが{暇|ひま}ですか。",
+        "en": "Which day are you freer, Saturday or Sunday?",
+        "zhHant": "星期六和星期日，你哪一天比較有空？"
+      },
+      {
+        "ja": "地下鉄とタクシーと、どちらのほうが速いですか。",
+        "furigana": "{地下鉄|ちかてつ}とタクシーと、どちらのほうが{速|はや}いですか。",
+        "en": "Which is faster, the subway or a taxi?",
+        "zhHant": "地下鐵和計程車，哪一個比較快？"
+      },
+      {
+        "ja": "紅茶とコーヒー、どちらがいいですか。",
+        "furigana": "{紅茶|こうちゃ}とコーヒー、どちらがいいですか。",
+        "en": "Which would you like, tea or coffee?",
+        "zhHant": "紅茶和咖啡，你要哪一個？"
+      }
+    ],
+    "similar": ["n5-g-067", "n5-g-069", "n5-g-076"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "肉と魚と、（　）が好きですか。",
+        "furigana": "{肉|にく}と{魚|さかな}と、（　）が{好|す}きですか。",
+        "options": ["どれ", "だれ", "どちら", "どこ"],
+        "answer": 2,
+        "en": "Which do you like better, meat or fish?",
+        "zhHant": "肉和魚，你比較喜歡哪一個？"
+      },
+      {
+        "kind": "particle",
+        "ja": "春と秋（　）、どちらが好きですか。",
+        "furigana": "{春|はる}と{秋|あき}（　）、どちらが{好|す}きですか。",
+        "options": ["と", "や", "も", "を"],
+        "answer": 0,
+        "en": "Which do you like better, spring or autumn?",
+        "zhHant": "春天和秋天，你比較喜歡哪一個？"
+      },
+      {
+        "kind": "particle",
+        "ja": "このかばんとあのかばんと、どちら（　）軽いですか。",
+        "furigana": "このかばんとあのかばんと、どちら（　）{軽|かる}いですか。",
+        "options": ["は", "が", "を", "に"],
+        "answer": 1,
+        "en": "Which is lighter, this bag or that one?",
+        "zhHant": "這個包包和那個包包，哪一個比較輕？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{海|うみ}と",
+        "pieces": ["{山|やま}と", "どちら", "のほうが", "{好|す}き"],
+        "suffix": "ですか。",
+        "en": "Which do you like better, the sea or the mountains?",
+        "zhHant": "海邊和山上，你比較喜歡哪一個？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-069",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜の中で〜がいちばん",
+    "formation": "N の中で、N が いちばん + 形容詞（場所・グループは N + で）",
+    "meaning": { "en": "… is the most … of / among …", "zhHant": "在…當中，…最…" },
+    "explanation": {
+      "en": "This is how Japanese makes a superlative. の中で marks the group you are choosing from, the item that comes out on top takes が, and いちばん ('number one') goes before the adjective: 一年の中で、八月がいちばん暑いです. To ask, replace the item with a suitable question word — 何 for things, だれ for people, どこ for places, いつ for times. When the range is a place or a group such as a class, で alone is enough (日本で, クラスで).",
+      "zhHant": "這是日文表達「最…」的句型。「の中で」表示比較的範圍，「が」的前面是勝出的那一項，「いちばん」（原意是「第一」）放在形容詞前面，例如「一年の中で、八月がいちばん暑いです」。發問時把那一項換成合適的疑問詞：東西用「何」，人用「だれ」，地點用「どこ」，時間用「いつ」。如果範圍是地點或班級這類團體，只用「で」就可以了（「日本で」「クラスで」）。"
+    },
+    "notes": {
+      "en": "Use this pattern for three or more things; for two, use どちら and 〜のほうが. The adjective keeps its ordinary form — いちばん alone means 'most', and it is not combined with より. Mark the range with で, not に (✗ クラスの中に いちばん…), and follow the question word with が, not は. When you pick from a few items actually listed or in front of you, ask with どれ (この三つの中で、どれがいちばん…); 何 is for an open category such as food. In kanji いちばん is 一番.",
+      "zhHant": "這個句型用在三者以上的比較；只有兩者時要用「どちら」和「〜のほうが」。形容詞維持原來的形態，光靠「いちばん」就表示「最」，也不和「より」一起用。範圍要用「で」來表示，不要受中文「在…裡面」的影響而用「に」；疑問詞後面用「が」，不用「は」。從已經列出來或擺在眼前的幾樣東西裡挑選時用「どれ」（「この三つの中で、どれがいちばん…」），泛問某一類東西（例如食物）時才用「何」。「いちばん」的漢字寫作「一番」。"
+    },
+    "keys": ["の中で.+がいちばん", "いちばん"],
+    "examples": [
+      {
+        "ja": "一年の中で、八月がいちばん暑いです。",
+        "furigana": "{一年|いちねん}の{中|なか}で、{八月|はちがつ}がいちばん{暑|あつ}いです。",
+        "en": "August is the hottest month of the year.",
+        "zhHant": "一年當中，八月最熱。"
+      },
+      {
+        "ja": "家族の中で、だれがいちばん背が高いですか。",
+        "furigana": "{家族|かぞく}の{中|なか}で、だれがいちばん{背|せ}が{高|たか}いですか。",
+        "en": "Who is the tallest in your family?",
+        "zhHant": "你們家誰最高？"
+      },
+      {
+        "ja": "クラスで、山田さんがいちばん足が速いです。",
+        "furigana": "クラスで、{山田|やまだ}さんがいちばん{足|あし}が{速|はや}いです。",
+        "en": "Yamada is the fastest runner in the class.",
+        "zhHant": "班上跑得最快的是山田同學。"
+      },
+      {
+        "ja": "この三つの中で、これがいちばん安いです。",
+        "furigana": "この{三|みっ}つの{中|なか}で、これがいちばん{安|やす}いです。",
+        "en": "Of these three, this one is the cheapest.",
+        "zhHant": "這三個當中，這個最便宜。"
+      }
+    ],
+    "similar": ["n5-g-067", "n5-g-068"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "飲み物の中（　）、牛乳がいちばん好きです。",
+        "furigana": "{飲|の}み{物|もの}の{中|なか}（　）、{牛乳|ぎゅうにゅう}がいちばん{好|す}きです。",
+        "options": ["に", "で", "を", "へ"],
+        "answer": 1,
+        "en": "Of all drinks, I like milk best.",
+        "zhHant": "飲料當中，我最喜歡牛奶。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本の食べ物の中で、（　）がいちばん好きですか。",
+        "furigana": "{日本|にほん}の{食|た}べ{物|もの}の{中|なか}で、（　）がいちばん{好|す}きですか。",
+        "options": ["だれ", "いつ", "どちら", "{何|なに}"],
+        "answer": 3,
+        "en": "Which Japanese food do you like best?",
+        "zhHant": "日本的食物當中，你最喜歡什麼？"
+      },
+      {
+        "kind": "form",
+        "ja": "この店のパンの中で、これが（　）おいしいです。",
+        "furigana": "この{店|みせ}のパンの{中|なか}で、これが（　）おいしいです。",
+        "options": ["いちばん", "あまり", "のほうが", "どちら"],
+        "answer": 0,
+        "en": "Of the breads at this shop, this one is the most delicious.",
+        "zhHant": "這家店的麵包當中，這個最好吃。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{色|いろ}",
+        "pieces": ["の{中|なか}で", "{青|あお}", "がいちばん", "{好|す}き"],
+        "suffix": "です。",
+        "en": "Of all colours, I like blue best.",
+        "zhHant": "所有顏色當中，我最喜歡藍色。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-070",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜すぎる",
+    "formation": "Vます形（ますを取る）／い形容詞（いを取る）／な形容詞 + すぎる",
+    "meaning": { "en": "too …; … too much", "zhHant": "太…；過於…；…過頭" },
+    "explanation": {
+      "en": "すぎる means 'to go past'. Added to another word, it says that an action or a quality goes beyond what is right or comfortable. Attach it to the verb stem (食べます → 食べすぎる), to an い-adjective minus its final い (高い → 高すぎる), or directly to a な-adjective (静か → 静かすぎる). The new word conjugates like an ordinary る-verb: 〜すぎます, 〜すぎました, 〜すぎて.",
+      "zhHant": "「すぎる」原本是「超過」的意思，接在其他詞後面，表示動作或程度超過了適當的範圍，帶有「這樣不太好」的語感。接法是：動詞去掉「ます」（「食べます」→「食べすぎる」），「い」形容詞去掉詞尾的「い」（「高い」→「高すぎる」），「な」形容詞直接接（「静か」→「静かすぎる」）。接上之後，整個詞當作第二類動詞來變化：「〜すぎます」「〜すぎました」「〜すぎて」。"
+    },
+    "notes": {
+      "en": "すぎる nearly always carries a negative judgement — 'more than is good' — so it does not fit every Chinese 太 or English 'so': to praise food, say とてもおいしいです rather than おいしすぎます. Form mistakes: keeping the い (✗ 高いすぎる), using the dictionary form of a verb (✗ 食べるすぎる), and adding です to the verb (✗ 高すぎるです → 高すぎます). いい becomes よすぎる. For something already done, use the past: 食べすぎました.",
+      "zhHant": "「すぎる」幾乎都帶有負面的評價，表示超過了適當的程度，所以中文用來稱讚的「太好吃了」不能直接套用，要說「とてもおいしいです」，而不是「おいしすぎます」。接續上常見的錯誤是保留「い」（「高いすぎる」）或用動詞辭書形（「食べるすぎる」）。另外「〜すぎる」是動詞，後面不能直接加「です」，「高すぎるです」是錯的，要說「高すぎます」；已經發生的事用過去式，例如「食べすぎました」。「いい」要變成「よすぎる」。"
+    },
+    "keys": ["すぎ"],
+    "examples": [
+      {
+        "ja": "昨日の晩、食べすぎました。",
+        "furigana": "{昨日|きのう}の{晩|ばん}、{食|た}べすぎました。",
+        "en": "I ate too much last night.",
+        "zhHant": "昨天晚上吃太多了。"
+      },
+      {
+        "ja": "このかばんは高すぎます。",
+        "furigana": "このかばんは{高|たか}すぎます。",
+        "en": "This bag is too expensive.",
+        "zhHant": "這個包包太貴了。"
+      },
+      {
+        "ja": "この問題は難しすぎて、わかりません。",
+        "furigana": "この{問題|もんだい}は{難|むずか}しすぎて、わかりません。",
+        "en": "This question is too difficult, so I can't understand it.",
+        "zhHant": "這個問題太難了，我不懂。"
+      },
+      {
+        "ja": "テレビを見すぎないでください。",
+        "furigana": "テレビを{見|み}すぎないでください。",
+        "en": "Please don't watch too much TV.",
+        "zhHant": "請不要看太多電視。"
+      }
+    ],
+    "similar": ["n5-g-071"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このコーヒーは（　）すぎます。",
+        "furigana": "このコーヒーは（　）すぎます。",
+        "options": ["{熱|あつ}い", "{熱|あつ}く", "{熱|あつ}", "{熱|あつ}くて"],
+        "answer": 2,
+        "en": "This coffee is too hot.",
+        "zhHant": "這杯咖啡太燙了。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日はお酒を（　）すぎました。",
+        "furigana": "{昨日|きのう}はお{酒|さけ}を（　）すぎました。",
+        "options": ["{飲|の}み", "{飲|の}む", "{飲|の}んで", "{飲|の}んだ"],
+        "answer": 0,
+        "en": "I drank too much yesterday.",
+        "zhHant": "昨天酒喝太多了。"
+      },
+      {
+        "kind": "form",
+        "ja": "この仕事は（　）すぎます。",
+        "furigana": "この{仕事|しごと}は（　）すぎます。",
+        "options": ["{大変|たいへん}な", "{大変|たいへん}だ", "{大変|たいへん}で", "{大変|たいへん}"],
+        "answer": 3,
+        "en": "This job is too tough.",
+        "zhHant": "這份工作太辛苦了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{歯|は}に{悪|わる}いですから、{甘|あま}い{物|もの}を",
+        "pieces": ["{食|た}べ", "すぎ", "ないで", "ください"],
+        "suffix": "。",
+        "en": "It's bad for your teeth, so please don't eat too many sweet things.",
+        "zhHant": "對牙齒不好，所以請不要吃太多甜食。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-071",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "あまり〜ない",
+    "formation": "あまり + 否定形（Vません／い形容詞〜くないです／な形容詞・N + じゃありません）",
+    "meaning": { "en": "not very …; not much; not often", "zhHant": "不太…；不怎麼…；不常…" },
+    "explanation": {
+      "en": "あまり is an adverb that works together with a negative ending and softens it: 'not very', 'not much', 'not often'. Put あまり before the word it limits and make the predicate negative: あまり高くないです, あまり食べません, あまり好きじゃありません. With adjectives it says the degree is low; with verbs it says the amount or the frequency is low.",
+      "zhHant": "「あまり」是副詞，和否定形搭配使用，把否定的語氣減弱，表示「不太…」「不怎麼…」「不常…」。「あまり」放在要修飾的詞前面，後面的述語一定要用否定形：「あまり高くないです」「あまり食べません」「あまり好きじゃありません」。搭配形容詞時表示程度不高，搭配動詞時表示數量不多或次數很少。"
+    },
+    "notes": {
+      "en": "The predicate must be negative: ✗ あまり高いです cannot mean 'not very expensive'. あまり〜ない is gentler than a flat negative, which makes it a polite way to say you don't care for something (あまり好きじゃありません). For 'not at all' use ぜんぜん〜ない; in affirmative sentences switch to とても (degree) or よく／たくさん (frequency, amount) — ✗ とても食べません. In casual speech you will often hear あんまり. Its opposite in meaning is 〜すぎる, 'too much'.",
+      "zhHant": "後面一定要用否定形，「あまり高いです」不能表示「不太貴」。中文的「不太」是否定詞在前，日文則是「あまり」在前、否定放在最後，所以不要說完「あまり」就忘了否定。它比直接否定委婉，想客氣地表示不喜歡時常說「あまり好きじゃありません」。完全否定用「ぜんぜん〜ない」；肯定句則改用「とても」（程度）或「よく」「たくさん」（次數、數量），不能說「とても食べません」。口語中常說成「あんまり」。"
+    },
+    "keys": ["あまり"],
+    "examples": [
+      {
+        "ja": "この映画はあまりおもしろくないです。",
+        "furigana": "この{映画|えいが}はあまりおもしろくないです。",
+        "en": "This movie is not very interesting.",
+        "zhHant": "這部電影不太好看。"
+      },
+      {
+        "ja": "私はあまりテレビを見ません。",
+        "furigana": "{私|わたし}はあまりテレビを{見|み}ません。",
+        "en": "I don't watch TV much.",
+        "zhHant": "我不太看電視。"
+      },
+      {
+        "ja": "魚はあまり好きじゃありません。",
+        "furigana": "{魚|さかな}はあまり{好|す}きじゃありません。",
+        "en": "I don't like fish very much.",
+        "zhHant": "我不太喜歡吃魚。"
+      },
+      {
+        "ja": "昨日はあまり勉強しませんでした。",
+        "furigana": "{昨日|きのう}はあまり{勉強|べんきょう}しませんでした。",
+        "en": "I didn't study much yesterday.",
+        "zhHant": "昨天沒怎麼念書。"
+      }
+    ],
+    "similar": ["n5-g-070", "n5-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この店はあまり（　）。",
+        "furigana": "この{店|みせ}はあまり（　）。",
+        "options": ["{高|たか}いです", "{高|たか}くないです", "{高|たか}かったです", "{高|たか}いでした"],
+        "answer": 1,
+        "en": "This shop is not very expensive.",
+        "zhHant": "這家店不太貴。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日は（　）寒くないです。",
+        "furigana": "{今日|きょう}は（　）{寒|さむ}くないです。",
+        "options": ["とても", "たくさん", "あまり", "よく"],
+        "answer": 2,
+        "en": "It's not very cold today.",
+        "zhHant": "今天不太冷。"
+      },
+      {
+        "kind": "form",
+        "ja": "休みの日は、あまり（　）。",
+        "furigana": "{休|やす}みの{日|ひ}は、あまり（　）。",
+        "options": ["{出|で}かけます", "{出|で}かけましょう", "{出|で}かけてください", "{出|で}かけません"],
+        "answer": 3,
+        "en": "I don't go out much on my days off.",
+        "zhHant": "放假的日子我不太出門。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この",
+        "pieces": ["{町|まち}の", "{冬|ふゆ}は", "あまり", "{寒|さむ}く"],
+        "suffix": "ありません。",
+        "en": "Winters in this town are not very cold.",
+        "zhHant": "這個城鎮的冬天不太冷。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-072",
+    "level": "N5",
+    "lesson": 12,
+    "pattern": "〜だけ",
+    "formation": "N／数量 + だけ／V普通形 + だけ",
+    "meaning": { "en": "only; just", "zhHant": "只…；只有…" },
+    "explanation": {
+      "en": "だけ goes right after the word it limits and means 'this and nothing else'. After a noun, the particles が and を are usually dropped (水だけ飲みます). It also follows amounts (一つだけ, 少しだけ) and plain-form verbs (見るだけです, 'I'm just looking'). At the end of a sentence, use 〜だけです.",
+      "zhHant": "「だけ」緊接在要限定的詞後面，表示「只有這個，沒有別的」。接在名詞後面時，助詞「が」「を」通常可以省略（「水だけ飲みます」）。它也可以接在數量後面（「一つだけ」「少しだけ」），或接在動詞普通形後面（「見るだけです」是「只是看看」的意思）。放在句尾時說「〜だけです」。"
+    },
+    "notes": {
+      "en": "Word order is the trap: 'only' and Chinese 只 come before the word, but だけ comes after it (✗ だけ水 → 水だけ). だけ simply draws a limit, and the verb stays affirmative. Don't confuse it with あまり〜ない, which says an amount or degree is low rather than limited to one thing: あまり食べません 'I don't eat much' vs パンだけ食べます 'I eat only bread'. Later you will meet しか〜ない, which also means 'only' but needs a negative verb and suggests 'not enough'.",
+      "zhHant": "要注意語順：中文的「只」放在前面，「だけ」卻要放在被限定的詞後面，所以「只喝水」是「水だけ飲みます」，不能說成「だけ水」。「だけ」只是單純劃出範圍，句尾維持肯定形就可以了。不要和「あまり〜ない」混淆：「あまり食べません」是「吃得不多」，表示數量或程度不高；「パンだけ食べます」是「只吃麵包」，表示沒有別的。以後會學到的「しか〜ない」也是「只」的意思，但句尾必須用否定形，而且帶有「不夠」的語感。"
+    },
+    "keys": ["だけ"],
+    "examples": [
+      {
+        "ja": "朝はコーヒーだけ飲みます。",
+        "furigana": "{朝|あさ}はコーヒーだけ{飲|の}みます。",
+        "en": "In the morning I only drink coffee.",
+        "zhHant": "我早上只喝咖啡。"
+      },
+      {
+        "ja": "卵を一つだけ使いました。",
+        "furigana": "{卵|たまご}を{一|ひと}つだけ{使|つか}いました。",
+        "en": "I used just one egg.",
+        "zhHant": "我只用了一顆蛋。"
+      },
+      {
+        "ja": "今日の宿題はこれだけですか。",
+        "furigana": "{今日|きょう}の{宿題|しゅくだい}はこれだけですか。",
+        "en": "Is this all the homework for today?",
+        "zhHant": "今天的作業只有這些嗎？"
+      },
+      {
+        "ja": "今日は買いません。見るだけです。",
+        "furigana": "{今日|きょう}は{買|か}いません。{見|み}るだけです。",
+        "en": "I'm not buying today. I'm just looking.",
+        "zhHant": "今天不買，只是看看。"
+      }
+    ],
+    "similar": ["n5-g-071"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "この店は日曜日（　）休みです。",
+        "furigana": "この{店|みせ}は{日曜日|にちようび}（　）{休|やす}みです。",
+        "options": ["を", "だけ", "と", "へ"],
+        "answer": 1,
+        "en": "This shop is closed only on Sundays.",
+        "zhHant": "這家店只有星期日休息。"
+      },
+      {
+        "kind": "form",
+        "ja": "このお菓子を（　）食べてもいいですか。",
+        "furigana": "このお{菓子|かし}を（　）{食|た}べてもいいですか。",
+        "options": ["だけ{少|すこ}し", "{少|すこ}しをだけ", "{少|すこ}しだけ", "{少|すこ}しだけを"],
+        "answer": 2,
+        "en": "May I eat just a little of this snack?",
+        "zhHant": "這個點心我可以吃一點點嗎？"
+      },
+      {
+        "kind": "particle",
+        "ja": "私は肉を食べません。野菜（　）食べます。",
+        "furigana": "{私|わたし}は{肉|にく}を{食|た}べません。{野菜|やさい}（　）{食|た}べます。",
+        "options": ["あまり", "より", "に", "だけ"],
+        "answer": 3,
+        "en": "I don't eat meat. I eat only vegetables.",
+        "zhHant": "我不吃肉，只吃蔬菜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "お{金|かね}があまりなかったので、パンを",
+        "pieces": ["{一|ひと}つ", "だけ", "{買|か}い", "ました"],
+        "suffix": "。",
+        "en": "I didn't have much money, so I bought just one bread roll.",
+        "zhHant": "因為錢不多，所以只買了一個麵包。"
+      }
+    ]
+  }
+]

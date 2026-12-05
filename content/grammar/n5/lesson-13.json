@@ -1,0 +1,530 @@
+[
+  {
+    "id": "n5-g-073",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "〜くなる／〜になる",
+    "formation": "い形容詞（〜い → 〜く）+ なる／な形容詞 + に + なる／N + に + なる",
+    "meaning": { "en": "to become …; to get …", "zhHant": "變得…；成為…" },
+    "explanation": {
+      "en": "なる means \"to become\" and shows a change from one state to another. With an い-adjective, change the final い to く and add なる (さむい → さむくなる); with a な-adjective or a noun, add に and then なる (しずかになる, 先生になる). Use なりました for a change that has already happened and なります for one that will happen or happens regularly.",
+      "zhHant": "「なる」表示變化，也就是從原本的狀態變成另一種狀態。「い」形容詞要把字尾的「い」改成「く」再接「なる」（「さむい」→「さむくなる」）；「な」形容詞和名詞則是先加「に」再接「なる」（「しずかになる」、「先生になる」）。已經發生的變化用「なりました」，將來會發生或固定會發生的變化用「なります」。"
+    },
+    "notes": {
+      "en": "いい is irregular: よくなる, never いくなる. Don't mix the two patterns (おおきいになる and しずかくなる are both wrong), and don't drop に after a noun: English says \"become a doctor\" with nothing in between, but Japanese needs 医者になる. なる describes a change that comes about by itself; when someone chooses or decides something, use 〜にする instead.",
+      "zhHant": "「いい」的變化不規則，要說「よくなる」，不能說「いくなる」。兩種接法不能混用，「おおきいになる」「しずかくなる」都是錯的。中文說「當醫生」「變安靜」時中間不需要加任何字，所以很容易漏掉「に」，把「医者になりたい」說成「医者なりたい」。另外，「なる」說的是自然產生的變化；如果是某人主動選擇、決定，要用「〜にする」。"
+    },
+    "keys": ["くな(る|り|っ)", "にな(る|り|っ)"],
+    "examples": [
+      {
+        "ja": "午後から寒くなりました。",
+        "furigana": "{午後|ごご}から{寒|さむ}くなりました。",
+        "en": "It got cold in the afternoon.",
+        "zhHant": "下午開始變冷了。"
+      },
+      {
+        "ja": "掃除をして、部屋がきれいになりました。",
+        "furigana": "{掃除|そうじ}をして、{部屋|へや}がきれいになりました。",
+        "en": "I cleaned up, and now the room is nice and tidy.",
+        "zhHant": "打掃之後，房間變乾淨了。"
+      },
+      {
+        "ja": "妹は来年、六歳になります。",
+        "furigana": "{妹|いもうと}は{来年|らいねん}、{六歳|ろくさい}になります。",
+        "en": "My little sister will turn six next year.",
+        "zhHant": "我妹妹明年就六歲了。"
+      },
+      {
+        "ja": "かぜはよくなりましたか。",
+        "furigana": "かぜはよくなりましたか。",
+        "en": "Has your cold gotten better?",
+        "zhHant": "你的感冒好一點了嗎？"
+      }
+    ],
+    "similar": ["n5-g-084", "n5-g-025", "n5-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町は前より（　）なりました。",
+        "furigana": "この{町|まち}は{前|まえ}より（　）なりました。",
+        "options": ["にぎやかに", "にぎやかく", "にぎやかで", "にぎやかな"],
+        "answer": 0,
+        "en": "This town has become livelier than before.",
+        "zhHant": "這個城鎮變得比以前熱鬧了。"
+      },
+      {
+        "kind": "form",
+        "ja": "夜は（　）なりますから、コートを着てください。",
+        "furigana": "{夜|よる}は（　）なりますから、コートを{着|き}てください。",
+        "options": ["{寒|さむ}い", "{寒|さむ}く", "{寒|さむ}くて", "{寒|さむ}いに"],
+        "answer": 1,
+        "en": "It gets cold at night, so please wear a coat.",
+        "zhHant": "晚上會變冷，請穿上外套。"
+      },
+      {
+        "kind": "particle",
+        "ja": "わたしは医者（　）なりたいです。",
+        "furigana": "わたしは{医者|いしゃ}（　）なりたいです。",
+        "options": ["を", "が", "で", "に"],
+        "answer": 3,
+        "en": "I want to become a doctor.",
+        "zhHant": "我想當醫生。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{妹|いもうと}は",
+        "pieces": ["ギター", "が{上手|じょうず}", "に", "なり"],
+        "suffix": "ました。",
+        "en": "My little sister has gotten good at the guitar.",
+        "zhHant": "我妹妹的吉他彈得變好了。"
+      },
+      {
+        "prefix": "{兄|あに}は",
+        "pieces": ["{大学|だいがく}", "の{先生|せんせい}", "に", "なり"],
+        "suffix": "ました。",
+        "en": "My older brother became a university teacher.",
+        "zhHant": "我哥哥當上了大學老師。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-074",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "〜をください",
+    "formation": "N + を + ください／N + を + 数量 + ください",
+    "meaning": { "en": "please give me …; I'd like … (asking for a thing)", "zhHant": "請給我…；我要…" },
+    "explanation": {
+      "en": "Put をください after a noun to ask politely for a thing — in a shop, in a restaurant, or from someone you know. To say how many you want, put the quantity between を and ください with no particle after it: りんごを三つください. If you can point at the item, これをください is all you need.",
+      "zhHant": "名詞後面加上「をください」，就能有禮貌地請對方給你某樣東西，買東西、點餐的時候最常用。要說數量時，把數量直接放在「を」和「ください」的中間，數量後面不加助詞，例如「りんごを三つください」。東西就在眼前時，指著說「これをください」就可以了。"
+    },
+    "notes": {
+      "en": "This pattern asks for a thing; to ask someone to do something, use a verb in the て-form + ください. Keep the order noun を + amount (切手を五枚ください): English puts the number first (\"five stamps\"), but that order sounds unnatural here, and no を follows the amount. In conversation を is often dropped (水、ください), and 〜をおねがいします is a slightly softer alternative.",
+      "zhHant": "「をください」要的是東西；請別人做某個動作要用動詞「て」形加「ください」（「〜てください」）。中文說「請給我五張郵票」，數量在名詞前面，日文自然的語順卻是「名詞＋を＋數量＋ください」（「切手を五枚ください」），數量後面也不要再加「を」。口語中「を」常常省略；在餐廳也常聽到語氣更柔和的「〜をおねがいします」。"
+    },
+    "keys": ["を(.{1,4})?ください"],
+    "examples": [
+      {
+        "ja": "すみません、水をください。",
+        "furigana": "すみません、{水|みず}をください。",
+        "en": "Excuse me, could I have some water?",
+        "zhHant": "不好意思，請給我水。"
+      },
+      {
+        "ja": "この赤いかさをください。",
+        "furigana": "この{赤|あか}いかさをください。",
+        "en": "I'll take this red umbrella, please.",
+        "zhHant": "我要這把紅色的雨傘。"
+      },
+      {
+        "ja": "80円の切手を五枚ください。",
+        "furigana": "80{円|えん}の{切手|きって}を{五枚|ごまい}ください。",
+        "en": "Five 80-yen stamps, please.",
+        "zhHant": "請給我五張八十日圓的郵票。"
+      },
+      {
+        "ja": "すみません、お茶をもう一杯ください。",
+        "furigana": "すみません、お{茶|ちゃ}をもう{一杯|いっぱい}ください。",
+        "en": "Excuse me, another cup of tea, please.",
+        "zhHant": "不好意思，請再給我一杯茶。"
+      }
+    ],
+    "similar": ["n5-g-038", "n5-g-078", "n5-g-084"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "すみません、このお菓子（　）ください。",
+        "furigana": "すみません、このお{菓子|かし}（　）ください。",
+        "options": ["に", "で", "を", "へ"],
+        "answer": 2,
+        "en": "Excuse me, I'd like these sweets, please.",
+        "zhHant": "不好意思，我要這個點心。"
+      },
+      {
+        "kind": "form",
+        "ja": "この小さいお皿を（　）ください。",
+        "furigana": "この{小|ちい}さいお{皿|さら}を（　）ください。",
+        "options": ["{四枚|よんまい}", "{四枚|よんまい}を", "{四枚|よんまい}の", "{四枚|よんまい}に"],
+        "answer": 0,
+        "en": "Four of these small plates, please.",
+        "zhHant": "請給我四個這種小盤子。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "カレーを",
+        "pieces": ["{二|ふた}つ", "と", "コーヒー", "を{一|ひと}つ"],
+        "suffix": "ください。",
+        "en": "Two curries and one coffee, please.",
+        "zhHant": "請給我兩份咖哩和一杯咖啡。"
+      },
+      {
+        "prefix": "あの",
+        "pieces": ["{白|しろ}い", "シャツ", "を{一枚|いちまい}", "ください"],
+        "suffix": "。",
+        "en": "One of those white shirts over there, please.",
+        "zhHant": "我要一件那邊的白襯衫。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-075",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "あげる／もらう／くれる",
+    "formation": "A は B に N を あげる（A→B）／B は A に・から N を もらう（A→B）／A は（わたしに）N を くれる（A→わたし）",
+    "meaning": { "en": "to give / to receive / to give (to me)", "zhHant": "給（別人）／收到、得到／（別人）給我" },
+    "explanation": {
+      "en": "Japanese has three verbs for giving and receiving, and you choose by the direction the thing moves. あげる: the giver is the subject and the receiver takes に — use it when you give something, or when one person gives to another. もらう: the receiver is the subject and the giver takes に or から. くれる: someone else is the subject and gives to me (or to my family), so わたしに is usually left out.",
+      "zhHant": "日文表達「給」和「收到」有三個動詞，要看東西往哪個方向移動來選。「あげる」：給的人是主語，收的人用「に」表示，用在「我給別人」或「別人給別人」。「もらう」：收的人是主語，給的人用「に」或「から」表示。「くれる」：別人是主語，把東西給我（或我的家人），這時「わたしに」通常省略不說。"
+    },
+    "notes": {
+      "en": "English \"give\" works in every direction, but あげる cannot be used for something given to you: say 友だちが本をくれました or 友だちに本をもらいました, not 友だちはわたしに本をあげました. Watch に: with あげる and くれる it marks the receiver, but with もらう it marks the giver. Only もらう allows から, which is preferred when the giver is a company or school. あげる can sound condescending toward a teacher or boss, so avoid it when talking about giving to superiors.",
+      "zhHant": "中文一個「給」字就能通用，日文卻要分方向：別人給我的時候不能用「あげる」，「友だちはわたしに本をあげました」是錯的，要說「友だちが本をくれました」或「友だちに本をもらいました」。同樣是「に」，在「あげる」「くれる」的句子裡指的是收的人，在「もらう」的句子裡指的卻是給的人；只有「もらう」可以把「に」換成「から」，對方是公司、學校等團體時多用「から」。另外，對老師或上司用「あげる」聽起來有點失禮，要避免。"
+    },
+    "keys": ["あげ(ます|ました|ません|る|た)", "もら(い|う|っ)", "くれ(ます|ました|ません|る|た)"],
+    "examples": [
+      {
+        "ja": "わたしは母に花をあげました。",
+        "furigana": "わたしは{母|はは}に{花|はな}をあげました。",
+        "en": "I gave my mother some flowers.",
+        "zhHant": "我送了花給媽媽。"
+      },
+      {
+        "ja": "誕生日に友だちから時計をもらいました。",
+        "furigana": "{誕生日|たんじょうび}に{友|とも}だちから{時計|とけい}をもらいました。",
+        "en": "I got a watch from a friend for my birthday.",
+        "zhHant": "生日那天，我收到朋友送的手錶。"
+      },
+      {
+        "ja": "姉がこのかばんをくれました。",
+        "furigana": "{姉|あね}がこのかばんをくれました。",
+        "en": "My older sister gave me this bag.",
+        "zhHant": "這個包包是姊姊給我的。"
+      },
+      {
+        "ja": "そのネクタイはだれにもらいましたか。",
+        "furigana": "そのネクタイはだれにもらいましたか。",
+        "en": "Who did you get that tie from?",
+        "zhHant": "那條領帶是誰送你的？"
+      }
+    ],
+    "similar": ["n5-g-022", "n5-g-074"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "きのう、友だちがわたしにお菓子を（　）。",
+        "furigana": "きのう、{友|とも}だちがわたしにお{菓子|かし}を（　）。",
+        "options": ["あげました", "もらいました", "くれました", "もらいます"],
+        "answer": 2,
+        "en": "Yesterday a friend gave me some sweets.",
+        "zhHant": "昨天朋友給了我一些點心。"
+      },
+      {
+        "kind": "particle",
+        "ja": "兄はわたし（　）古いカメラをくれました。",
+        "furigana": "{兄|あに}はわたし（　）{古|ふる}いカメラをくれました。",
+        "options": ["から", "を", "で", "に"],
+        "answer": 3,
+        "en": "My older brother gave me an old camera.",
+        "zhHant": "哥哥給了我一台舊相機。"
+      },
+      {
+        "kind": "form",
+        "ja": "わたしは友だちから手紙を（　）。",
+        "furigana": "わたしは{友|とも}だちから{手紙|てがみ}を（　）。",
+        "options": ["もらいました", "くれました", "あげました", "あげます"],
+        "answer": 0,
+        "en": "I received a letter from a friend.",
+        "zhHant": "我收到了朋友寄來的信。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "わたしは",
+        "pieces": ["{会社|かいしゃ}の{人|ひと}", "からお{菓子|かし}", "を", "もらい"],
+        "suffix": "ました。",
+        "en": "I got some sweets from someone at work.",
+        "zhHant": "我收到公司同事送的點心。"
+      },
+      {
+        "prefix": "{誕生日|たんじょうび}に",
+        "pieces": ["{姉|あね}", "がセーター", "を", "くれ"],
+        "suffix": "ました。",
+        "en": "My older sister gave me a sweater for my birthday.",
+        "zhHant": "生日的時候，姊姊送了我一件毛衣。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-076",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "疑問詞（何・だれ・いつ・どこ・どうして）",
+    "formation": "何／だれ／どこ + 助詞（が・を・に・で・へ など）… か／いつ・どうして … か",
+    "meaning": { "en": "question words: what, who, when, where, why", "zhHant": "疑問詞：什麼、誰、什麼時候、哪裡、為什麼" },
+    "explanation": {
+      "en": "To ask for a piece of information, keep the normal word order, put a question word where the unknown part would be, and end the sentence with か: パンを食べます → 何を食べますか. 何 (what), だれ (who) and どこ (where) take the same particle the answer would take, while いつ (when) and どうして (why) usually stand alone. The answer reuses the particle: だれが来ますか — 田中さんが来ます.",
+      "zhHant": "日文的疑問句不必改變語順，只要把不知道的部分換成疑問詞，句尾加上「か」就可以了，例如「パンを食べます」→「何を食べますか」。「何」（什麼）、「だれ」（誰）、「どこ」（哪裡）後面要接和答案相同的助詞，「いつ」（什麼時候）和「どうして」（為什麼）通常單獨使用。回答時沿用同一個助詞：「だれが来ますか」→「田中さんが来ます」。"
+    },
+    "notes": {
+      "en": "A question word used as the subject takes が, never は: だれが来ますか, not だれは来ますか (it can follow a は-topic, though: これは何ですか). English speakers tend to move the question word to the front, but in Japanese it stays where the answer would go. 何 is read なん before です, の and counters (何ですか, 何時) and なに before を, が and も. Answer a どうして question with 〜から.",
+      "zhHant": "疑問詞當主語時要用「が」，不能用「は」：要說「だれが来ますか」，不能說「だれは来ますか」（但疑問詞可以出現在「は」的後面，如「これは何ですか」）。中文的疑問詞同樣留在原位，所以語順不難，要注意的是別漏掉助詞，例如「你去哪裡？」要說「どこへ行きますか」。「何」在「です」「の」和助數詞前面讀「なん」（「何ですか」「何時」），在「を」「が」「も」前面讀「なに」。用「どうして」問的問題，要用「〜から」回答。"
+    },
+    "keys": ["何|だれ|いつ|どこ|どうして"],
+    "examples": [
+      {
+        "ja": "日曜日に何をしますか。",
+        "furigana": "{日曜日|にちようび}に{何|なに}をしますか。",
+        "en": "What are you going to do on Sunday?",
+        "zhHant": "你星期天要做什麼？"
+      },
+      {
+        "ja": "だれがこの料理を作りましたか。",
+        "furigana": "だれがこの{料理|りょうり}を{作|つく}りましたか。",
+        "en": "Who made this dish?",
+        "zhHant": "這道菜是誰做的？"
+      },
+      {
+        "ja": "いつ、どこで会いますか。",
+        "furigana": "いつ、どこで{会|あ}いますか。",
+        "en": "When and where shall we meet?",
+        "zhHant": "我們什麼時候、在哪裡見面？"
+      },
+      {
+        "ja": "どうして日本語を勉強していますか。",
+        "furigana": "どうして{日本語|にほんご}を{勉強|べんきょう}していますか。",
+        "en": "Why are you studying Japanese?",
+        "zhHant": "你為什麼在學日文？"
+      }
+    ],
+    "similar": ["n5-g-077", "n5-g-023", "n5-g-003"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "あした、だれ（　）来ますか。",
+        "furigana": "あした、だれ（　）{来|き}ますか。",
+        "options": ["は", "が", "を", "で"],
+        "answer": 1,
+        "en": "Who is coming tomorrow?",
+        "zhHant": "明天誰會來？"
+      },
+      {
+        "kind": "form",
+        "ja": "「（　）日本へ来ましたか。」「去年の四月に来ました。」",
+        "furigana": "「（　）{日本|にほん}へ{来|き}ましたか。」「{去年|きょねん}の{四月|しがつ}に{来|き}ました。」",
+        "options": ["いつ", "どこで", "だれが", "{何|なに}を"],
+        "answer": 0,
+        "en": "When did you come to Japan? — I came in April last year.",
+        "zhHant": "你是什麼時候來日本的？——去年四月來的。"
+      },
+      {
+        "kind": "form",
+        "ja": "きのう、デパートで（　）買いましたか。",
+        "furigana": "きのう、デパートで（　）{買|か}いましたか。",
+        "options": ["{何|なに}は", "{何|なに}も", "{何|なに}へ", "{何|なに}を"],
+        "answer": 3,
+        "en": "What did you buy at the department store yesterday?",
+        "zhHant": "你昨天在百貨公司買了什麼？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "きのうは",
+        "pieces": ["どうして", "{学校|がっこう}", "へ{来|き}", "ません"],
+        "suffix": "でしたか。",
+        "en": "Why didn't you come to school yesterday?",
+        "zhHant": "你昨天為什麼沒來學校？"
+      },
+      {
+        "prefix": "{机|つくえ}の",
+        "pieces": ["{上|うえ}", "に{何|なに}", "が", "あり"],
+        "suffix": "ますか。",
+        "en": "What is on the desk?",
+        "zhHant": "桌子上有什麼？"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-077",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "何か／だれか・何も／だれも",
+    "formation": "何／だれ／どこ + か（何か・だれか・どこか）／何／だれ／どこ（＋へ・に）+ も + 否定（〜ません）",
+    "meaning": { "en": "something, someone / nothing, no one (not … anything)", "zhHant": "某個東西、某個人／什麼都不…、誰都不…" },
+    "explanation": {
+      "en": "A question word + か means \"some-\": 何か (something), だれか (someone), どこか (somewhere). A question word + も with a negative verb means \"no-\" or \"not any\": 何も食べません (I don't eat anything), だれもいません (nobody is there). The particles が and を are usually dropped after 何か and だれか and are never used with 何も and だれも; other particles go before も: どこへも, だれにも.",
+      "zhHant": "疑問詞加「か」表示不確定的某個對象：「何か」（某個東西）、「だれか」（某個人）、「どこか」（某個地方）。疑問詞加「も」再搭配否定，表示全部否定：「何も食べません」（什麼都不吃）、「だれもいません」（一個人也沒有）。「何か」「だれか」後面的「が」「を」通常省略，「何も」「だれも」則一定不加「が」「を」；其他助詞要放在「も」的前面，如「どこへも」「だれにも」。"
+    },
+    "notes": {
+      "en": "何も and だれも must end in a negative: English \"nothing\" and \"nobody\" are already negative, so learners forget it and say だれもいます instead of だれもいません (for \"everything\" or \"everyone\" use ぜんぶ or みんな). 何か食べましたか is a yes/no question — \"Did you eat anything?\" — so answer はい or いいえ first; 何を食べましたか asks what you ate.",
+      "zhHant": "「何も」「だれも」後面一定要接否定，不能說「何も食べました」；肯定句的「全部」「大家」要用「ぜんぶ」「みんな」。「何か食べましたか」問的是有沒有吃東西，要先回答「はい」或「いいえ」；「何を食べましたか」才是問吃了什麼。中文的「什麼」既是疑問詞，也能表示不確定的東西（如「要不要喝點什麼」），日文則要分清楚：不確定的時候要用「何か」，不能只說「何」。"
+    },
+    "keys": ["何か|だれか|どこか", "何も|だれも|どこ(へ|に)も"],
+    "examples": [
+      {
+        "ja": "ちょっと休んで、何か飲みませんか。",
+        "furigana": "ちょっと{休|やす}んで、{何|なに}か{飲|の}みませんか。",
+        "en": "Shall we take a short break and have something to drink?",
+        "zhHant": "要不要休息一下，喝點什麼？"
+      },
+      {
+        "ja": "教室にだれかいますか。",
+        "furigana": "{教室|きょうしつ}にだれかいますか。",
+        "en": "Is there anyone in the classroom?",
+        "zhHant": "教室裡有人嗎？"
+      },
+      {
+        "ja": "けさは何も食べませんでした。",
+        "furigana": "けさは{何|なに}も{食|た}べませんでした。",
+        "en": "I didn't eat anything this morning.",
+        "zhHant": "我今天早上什麼都沒吃。"
+      },
+      {
+        "ja": "部屋にはだれもいませんでした。",
+        "furigana": "{部屋|へや}にはだれもいませんでした。",
+        "en": "There was nobody in the room.",
+        "zhHant": "房間裡一個人也沒有。"
+      }
+    ],
+    "similar": ["n5-g-076", "n5-g-004"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "きのうはどこ（　）行きませんでした。",
+        "furigana": "きのうはどこ（　）{行|い}きませんでした。",
+        "options": ["へも", "もへ", "へが", "もを"],
+        "answer": 0,
+        "en": "I didn't go anywhere yesterday.",
+        "zhHant": "我昨天哪裡都沒去。"
+      },
+      {
+        "kind": "form",
+        "ja": "かばんの中に（　）ありません。",
+        "furigana": "かばんの{中|なか}に（　）ありません。",
+        "options": ["{何|なに}か", "だれも", "{何|なに}も", "{何|なに}を"],
+        "answer": 2,
+        "en": "There is nothing in the bag.",
+        "zhHant": "包包裡什麼都沒有。"
+      },
+      {
+        "kind": "form",
+        "ja": "あ、外に（　）いますよ。",
+        "furigana": "あ、{外|そと}に（　）いますよ。",
+        "options": ["だれも", "だれか", "だれが", "だれを"],
+        "answer": 1,
+        "en": "Oh, there's someone outside.",
+        "zhHant": "啊，外面有人喔。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "きのうのパーティーで",
+        "pieces": ["{何|なに}", "も", "{飲|の}み", "ません"],
+        "suffix": "でした。",
+        "en": "I didn't drink anything at yesterday's party.",
+        "zhHant": "昨天的派對上我什麼都沒喝。"
+      },
+      {
+        "prefix": "{兄|あに}は{駅|えき}で",
+        "pieces": ["だれ", "か", "を", "{待|ま}って"],
+        "suffix": "います。",
+        "en": "My older brother is waiting for someone at the station.",
+        "zhHant": "我哥哥在車站等人。"
+      }
+    ]
+  },
+  {
+    "id": "n5-g-078",
+    "level": "N5",
+    "lesson": 13,
+    "pattern": "数量＋助数詞",
+    "formation": "N + を／が + 数量（数＋助数詞：〜つ・〜人・〜枚・〜本・〜冊）+ V",
+    "meaning": {
+      "en": "numbers with counters (〜つ things, 〜人 people, 〜枚 flat objects, 〜本 long objects, 〜冊 books)",
+      "zhHant": "數量詞：數字加助數詞（個、人、張、支、本等）"
+    },
+    "explanation": {
+      "en": "To count, Japanese adds a counter to the number, chosen by the kind of thing: 〜つ for general objects (one to ten only), 〜人 for people, 〜枚 for flat things such as paper, shirts and plates, 〜本 for long thin things such as pens, bottles and umbrellas, and 〜冊 for books and notebooks. The quantity normally comes right after the noun and its particle, with no particle of its own: りんごを三つ買いました. To ask how many, use いくつ or 何 + counter (何人, 何枚, 何本, 何冊).",
+      "zhHant": "日文數東西時，要在數字後面加上助數詞，並依東西的種類來選：一般物品用「〜つ」（只能數一到十）、人用「〜人」、紙、襯衫、盤子等扁平的東西用「〜枚」、筆、瓶子、雨傘等細長的東西用「〜本」、書和筆記本用「〜冊」。數量通常緊接在「名詞＋助詞」的後面，本身不加助詞，例如「りんごを三つ買いました」。問數量時用「いくつ」，或「何」加助數詞（「何人」「何枚」「何本」「何冊」）。"
+    },
+    "notes": {
+      "en": "Irregular readings to memorise — 〜つ: ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお. 〜人: ひとり, ふたり, then さんにん, and よにん for four. 〜本: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん, なんぼん (the others are ほん). 〜冊: いっさつ, はっさつ, じゅっさつ. 〜枚 never changes. English speakers tend to say the number first, but the natural order is noun を + quantity, and no を follows the quantity (not りんごを三つを).",
+      "zhHant": "不規則的讀音要背起來。「〜つ」：「ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ、とお」。「〜人」：「ひとり」「ふたり」，三人以上是「さんにん」，但四人讀「よにん」。「〜本」：「いっぽん」「さんぼん」「ろっぽん」「はっぽん」「じゅっぽん」「なんぼん」，其餘讀「ほん」。「〜冊」：「いっさつ」「はっさつ」「じゅっさつ」。「〜枚」沒有音變。要特別注意：日文的「本」不是用來數書的（書用「冊」），「枚」也不只用來數硬幣；語順是「名詞＋を＋數量」，和中文的「三個蘋果」相反，數量後面不能再加「を」。"
+    },
+    "keys": ["[一二三四五六七八九十何0-9]+(つ|人|枚|本|冊)"],
+    "examples": [
+      {
+        "ja": "卵を三つ使います。",
+        "furigana": "{卵|たまご}を{三|みっ}つ{使|つか}います。",
+        "en": "I'll use three eggs.",
+        "zhHant": "要用三顆蛋。"
+      },
+      {
+        "ja": "教室に学生が四人います。",
+        "furigana": "{教室|きょうしつ}に{学生|がくせい}が{四人|よにん}います。",
+        "en": "There are four students in the classroom.",
+        "zhHant": "教室裡有四個學生。"
+      },
+      {
+        "ja": "ペンを一本とノートを二冊買いました。",
+        "furigana": "ペンを{一本|いっぽん}とノートを{二冊|にさつ}{買|か}いました。",
+        "en": "I bought one pen and two notebooks.",
+        "zhHant": "我買了一支筆和兩本筆記本。"
+      },
+      {
+        "ja": "写真は何枚撮りましたか。",
+        "furigana": "{写真|しゃしん}は{何枚|なんまい}{撮|と}りましたか。",
+        "en": "How many photos did you take?",
+        "zhHant": "你拍了幾張照片？"
+      }
+    ],
+    "similar": ["n5-g-074", "n5-g-081", "n5-g-080"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "鉛筆を（　）買いました。",
+        "furigana": "{鉛筆|えんぴつ}を（　）{買|か}いました。",
+        "options": ["{五枚|ごまい}", "{五冊|ごさつ}", "{五本|ごほん}", "{五人|ごにん}"],
+        "answer": 2,
+        "en": "I bought five pencils.",
+        "zhHant": "我買了五支鉛筆。"
+      },
+      {
+        "kind": "form",
+        "ja": "きのう、りんご（　）食べました。",
+        "furigana": "きのう、りんご（　）{食|た}べました。",
+        "options": ["を{二|ふた}つ", "を{二|ふた}つを", "の{二|ふた}つ", "に{二|ふた}つ"],
+        "answer": 0,
+        "en": "I ate two apples yesterday.",
+        "zhHant": "我昨天吃了兩顆蘋果。"
+      },
+      {
+        "kind": "form",
+        "ja": "わたしの家族は（　）です。",
+        "furigana": "わたしの{家族|かぞく}は（　）です。",
+        "options": ["よんにん", "よにん", "よんじん", "よっにん"],
+        "answer": 1,
+        "en": "There are four people in my family.",
+        "zhHant": "我家有四個人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "きのう",
+        "pieces": ["{郵便局|ゆうびんきょく}", "で{切手|きって}", "を{十枚|じゅうまい}", "{買|か}い"],
+        "suffix": "ました。",
+        "en": "I bought ten stamps at the post office yesterday.",
+        "zhHant": "我昨天在郵局買了十張郵票。"
+      },
+      {
+        "prefix": "テーブルの{上|うえ}に",
+        "pieces": ["{小|ちい}さい", "コップ", "が{六|むっ}つ", "あり"],
+        "suffix": "ます。",
+        "en": "There are six small glasses on the table.",
+        "zhHant": "桌上有六個小杯子。"
+      }
+    ]
+  }
+]
