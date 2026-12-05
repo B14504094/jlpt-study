@@ -1,0 +1,130 @@
+[
+  {
+    "id": "n5-ls-022",
+    "format": "quick",
+    "title": { "en": "Last night", "zhHant": "昨天晚上" },
+    "script": [{ "speaker": "F", "ja": "{昨日|きのう}の{夜|よる}、{何時|なんじ}に{寝|ね}ましたか。" }],
+    "options": ["7{時|じ}に{起|お}きました。", "11{時|じ}ごろです。", "8{時間|じかん}{寝|ね}ました。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: What time did you go to bed last night?\n1. I got up at 7 o'clock.\n2. At about 11 o'clock.\n3. I slept for 8 hours.",
+      "zhHant": "女：昨天晚上幾點睡覺？\n1. 我7點起床。\n2. 11點左右。\n3. 我睡了8個小時。"
+    },
+    "explain": {
+      "en": "{何時|なんじ}に{寝|ね}ましたか asks for the time you went to bed, so 11{時|じ}ごろです fits. Option 1 gives the time of getting up ({起|お}きました), and option 3 gives a length of time (8{時間|じかん}), which answers 'how long'.",
+      "zhHant": "「{何時|なんじ}に{寝|ね}ましたか」問的是幾點睡，所以回答「11{時|じ}ごろです」。選項1說的是起床（「{起|お}きました」）的時間；選項3的「8{時間|じかん}」是時間的長度，回答的是『睡了多久』。"
+    }
+  },
+  {
+    "id": "n5-ls-023",
+    "format": "quick",
+    "title": { "en": "Heavy luggage", "zhHant": "很重的行李" },
+    "script": [{ "speaker": "M", "ja": "{重|おも}いでしょう。その{荷物|にもつ}、{持|も}ちましょうか。" }],
+    "options": ["ありがとうございます。お{願|ねが}いします。", "はい、{持|も}ちましょう。", "いいえ、{持|も}ちませんでした。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: That must be heavy. Shall I carry that luggage for you?\n1. Thank you. Yes, please.\n2. Yes, let's carry it.\n3. No, I didn't carry it.",
+      "zhHant": "男：很重吧。那個行李我幫你拿好嗎？\n1. 謝謝，麻煩你了。\n2. 好，我們來拿吧。\n3. 不，我沒有拿。"
+    },
+    "explain": {
+      "en": "〜ましょうか here is an offer to help. You accept with ありがとうございます。お{願|ねが}いします. はい、{持|も}ちましょう sounds as if you were the one who is going to carry it, and {持|も}ちませんでした talks about the past.",
+      "zhHant": "這裡的「〜ましょうか」是主動提議幫忙，接受時說「ありがとうございます。お{願|ねが}いします」。「はい、{持|も}ちましょう」聽起來像是自己要來拿；「{持|も}ちませんでした」說的是過去的事。"
+    }
+  },
+  {
+    "id": "n5-ls-024",
+    "format": "quick",
+    "title": { "en": "Dinner tonight", "zhHant": "今天的晚餐" },
+    "script": [{ "speaker": "F", "ja": "{今晩|こんばん}、{一緒|いっしょ}に{晩|ばん}ご{飯|はん}を{食|た}べませんか。" }],
+    "options": ["いいえ、{食|た}べませんでした。", "はい、おいしかったです。", "すみません、{今晩|こんばん}はちょっと……。"],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: Won't you have dinner with me tonight?\n1. No, I didn't eat.\n2. Yes, it was delicious.\n3. I'm sorry, tonight is a bit…",
+      "zhHant": "女：今天晚上要不要一起吃晚餐？\n1. 不，我沒有吃。\n2. 是的，很好吃。\n3. 不好意思，今天晚上有點……"
+    },
+    "explain": {
+      "en": "〜ませんか is an invitation. すみません、{今晩|こんばん}はちょっと…… is the usual soft way to say no. Options 1 and 2 are in the past tense: they talk about a meal that is already over, not about tonight.",
+      "zhHant": "「〜ませんか」是邀請。「すみません、{今晩|こんばん}はちょっと……」是委婉拒絕的常用說法。選項1和2都是過去式，說的是已經吃完的事，和今天晚上的邀請對不上。"
+    }
+  },
+  {
+    "id": "n5-ls-025",
+    "format": "quick",
+    "title": { "en": "Meeting for the first time", "zhHant": "初次見面" },
+    "script": [{ "speaker": "M", "ja": "はじめまして。{木村|きむら}です。どうぞよろしく。" }],
+    "options": ["ごちそうさまでした。", "こちらこそ、よろしくお{願|ねが}いします。", "はい、{元気|げんき}です。"],
+    "answer": 1,
+    "translation": {
+      "en": "Man: How do you do? I'm Kimura. Nice to meet you.\n1. Thank you for the meal.\n2. Nice to meet you, too.\n3. Yes, I'm fine.",
+      "zhHant": "男：初次見面，我是木村。請多指教。\n1. 謝謝招待，我吃飽了。\n2. 彼此彼此，請多指教。\n3. 是的，我很好。"
+    },
+    "explain": {
+      "en": "To どうぞよろしく you answer こちらこそ、よろしくお{願|ねが}いします ('I am the one who should say so'). ごちそうさまでした is said after a meal, and はい、{元気|げんき}です answers お{元気|げんき}ですか (how are you?).",
+      "zhHant": "對方說「どうぞよろしく」時，回答「こちらこそ、よろしくお{願|ねが}いします」（我才要請你多指教）。「ごちそうさまでした」是吃完飯時說的；「はい、{元気|げんき}です」是回答「お{元気|げんき}ですか」（你好嗎）的。"
+    }
+  },
+  {
+    "id": "n5-ls-026",
+    "format": "quick",
+    "title": { "en": "The window", "zhHant": "窗戶" },
+    "script": [{ "speaker": "F", "ja": "すみません、ちょっと{寒|さむ}いですから、{窓|まど}を{閉|し}めてください。" }],
+    "options": ["はい、わかりました。", "はい、{閉|し}めてください。", "いいえ、{閉|し}めませんでした。"],
+    "answer": 0,
+    "translation": {
+      "en": "Woman: Excuse me, it's a little cold, so please close the window.\n1. Yes, certainly.\n2. Yes, please close it.\n3. No, I didn't close it.",
+      "zhHant": "女：不好意思，有點冷，請把窗戶關上。\n1. 好的，我知道了。\n2. 好，請關上。\n3. 不，我沒有關。"
+    },
+    "explain": {
+      "en": "〜てください is a request, and you agree with はい、わかりました. はい、{閉|し}めてください hands the request back to the speaker instead of answering it, and {閉|し}めませんでした is about the past.",
+      "zhHant": "「〜てください」是請求，答應時說「はい、わかりました」。「はい、{閉|し}めてください」是反過來請對方關，沒有回應請求；「{閉|し}めませんでした」說的是過去的事。"
+    }
+  },
+  {
+    "id": "n5-ls-027",
+    "format": "quick",
+    "title": { "en": "Studying Japanese", "zhHant": "學日語" },
+    "script": [{ "speaker": "M", "ja": "{日本語|にほんご}の{勉強|べんきょう}はどうですか。" }],
+    "options": ["{毎日|まいにち}{学校|がっこう}でします。", "はい、そうです。", "{難|むずか}しいですが、{面白|おもしろ}いです。"],
+    "answer": 2,
+    "translation": {
+      "en": "Man: How is your Japanese study going?\n1. I do it at school every day.\n2. Yes, that's right.\n3. It's difficult, but it's interesting.",
+      "zhHant": "男：日語學得怎麼樣？\n1. 我每天在學校學。\n2. 是的，沒錯。\n3. 雖然很難，但是很有趣。"
+    },
+    "explain": {
+      "en": "どうですか asks for your impression, so you answer with adjectives: {難|むずか}しいですが、{面白|おもしろ}いです. Option 1 answers 'where' or 'how often', and はい、そうです only fits a yes-or-no question.",
+      "zhHant": "「どうですか」問的是感想，所以用形容詞回答：「{難|むずか}しいですが、{面白|おもしろ}いです」。選項1回答的是『在哪裡』或『多久一次』；「はい、そうです」只能用來回答是非問句。"
+    }
+  },
+  {
+    "id": "n5-ls-028",
+    "format": "quick",
+    "title": { "en": "Taking a photo", "zhHant": "拍照" },
+    "script": [{ "speaker": "F", "ja": "すみません、ここで{写真|しゃしん}を{撮|と}ってもいいですか。" }],
+    "options": ["はい、{撮|と}りました。", "ええ、どうぞ。", "いいえ、{撮|と}らなくてもいいです。"],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: Excuse me, may I take a photo here?\n1. Yes, I took one.\n2. Yes, go ahead.\n3. No, you don't have to take one.",
+      "zhHant": "女：不好意思，可以在這裡拍照嗎？\n1. 是的，我拍了。\n2. 可以，請。\n3. 不，不拍也沒關係。"
+    },
+    "explain": {
+      "en": "〜てもいいですか asks for permission, and ええ、どうぞ gives it. {撮|と}りました says you already took a photo, and {撮|と}らなくてもいいです means 'you don't need to', which is about necessity, not permission.",
+      "zhHant": "「〜てもいいですか」是徵求許可，同意時說「ええ、どうぞ」。「{撮|と}りました」是說自己已經拍了；「{撮|と}らなくてもいいです」是『不拍也可以』，說的是需不需要，而不是可不可以。"
+    }
+  },
+  {
+    "id": "n5-ls-029",
+    "format": "quick",
+    "title": { "en": "An umbrella", "zhHant": "一把雨傘" },
+    "script": [{ "speaker": "M", "ja": "この{傘|かさ}は{誰|だれ}のですか。" }],
+    "options": ["{私|わたし}のです。", "{雨|あめ}の{日|ひ}に{使|つか}います。", "{駅|えき}で{買|か}いました。"],
+    "answer": 0,
+    "translation": {
+      "en": "Man: Whose umbrella is this?\n1. It's mine.\n2. I use it on rainy days.\n3. I bought it at the station.",
+      "zhHant": "男：這把雨傘是誰的？\n1. 是我的。\n2. 下雨天用的。\n3. 在車站買的。"
+    },
+    "explain": {
+      "en": "{誰|だれ}のですか asks who it belongs to, so {私|わたし}のです is the answer. Option 2 answers 'when do you use it?' and option 3 answers 'where did you buy it?'.",
+      "zhHant": "「{誰|だれ}のですか」問的是東西是誰的，所以回答「{私|わたし}のです」。選項2回答的是『什麼時候用』，選項3回答的是『在哪裡買的』。"
+    }
+  }
+]

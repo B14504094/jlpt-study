@@ -1,0 +1,318 @@
+{
+  "topic": "transitivity",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "two-kinds",
+      "title": { "en": "Transitive and intransitive verbs", "zhHant": "他動詞和自動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A transitive verb ({他動詞|たどうし}) is something a person does to something, so it has an object marked with を: ドアを{開|あ}けます, \"(someone) opens the door\". An intransitive verb ({自動詞|じどうし}) tells what the thing itself does or how it changes, so the thing is the subject, marked with が: ドアが{開|あ}きます, \"the door opens\". Many everyday verbs come in pairs like this.",
+            "zhHant": "他動詞是某人對某個東西做的動作，所以有用「を」表示的受詞：「ドアを{開|あ}けます」（某人把門打開）。自動詞說的是東西本身的動作或變化，所以那個東西是主語，用「が」表示：「ドアが{開|あ}きます」（門開了）。很多日常動詞都像這樣成對出現。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In English one verb often works both ways: \"I open the door\" and \"the door opens\". Japanese uses two different verbs, so you have to choose the right one. Not every verb has a partner, though: {食|た}べる always takes an object, and {行|い}く never does.",
+            "zhHant": "中文的『開』兩種用法都可以（『開門』『門開了』），英文的 open 也一樣。日語則用兩個不同的動詞，所以必須選對。不過，並不是每個動詞都有成對的另一半：「{食|た}べる」一定有受詞，「{行|い}く」則永遠沒有受詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Point", "zhHant": "項目" },
+            { "en": "Transitive ({他動詞|たどうし})", "zhHant": "他動詞" },
+            { "en": "Intransitive ({自動詞|じどうし})", "zhHant": "自動詞" }
+          ],
+          "rows": [
+            [{ "en": "The thing takes", "zhHant": "東西用的助詞" }, { "en": "を", "zhHant": "「を」" }, { "en": "が", "zhHant": "「が」" }],
+            [{ "en": "Tells you", "zhHant": "說的是" }, { "en": "what someone does", "zhHant": "某人做了什麼" }, { "en": "what happens to the thing", "zhHant": "東西發生了什麼變化" }],
+            [{ "en": "Example", "zhHant": "例子" }, "ドアを{開|あ}けます。", "ドアが{開|あ}きます。"],
+            [{ "en": "Meaning", "zhHant": "意思" }, { "en": "(Someone) opens the door.", "zhHant": "（某人）把門打開。" }, { "en": "The door opens.", "zhHant": "門開了。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-transitivity-01",
+          "ask": { "en": "Which sentence uses an intransitive verb?", "zhHant": "哪一句用的是自動詞？" },
+          "options": ["ドアが{開|あ}きました。", "ドアを{開|あ}けました。", "{窓|まど}を{閉|し}めました。", "{電気|でんき}を{消|け}しました。"],
+          "answer": 0,
+          "explain": {
+            "en": "{開|あ}く, with が, tells what the door did. {開|あ}ける, {閉|し}める and {消|け}す all take an object with を, so they are transitive.",
+            "zhHant": "「{開|あ}く」用「が」，說的是門本身的變化。「{開|あ}ける」「{閉|し}める」「{消|け}す」都有用「を」表示的受詞，是他動詞。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-02",
+          "ask": { "en": "What does ドアが{開|あ}きました。 tell you?", "zhHant": "「ドアが{開|あ}きました。」表達的是什麼？" },
+          "options": [
+            { "en": "The door opened; it does not say who opened it.", "zhHant": "門開了；沒有說是誰開的。" },
+            { "en": "I opened the door.", "zhHant": "我把門打開了。" },
+            { "en": "Please open the door.", "zhHant": "請把門打開。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "An intransitive verb describes the thing itself. The door may have opened by itself or someone may have opened it, but the sentence does not say. \"I opened the door\" is ドアを{開|あ}けました.",
+            "zhHant": "自動詞描述的是東西本身。門可能是自己開的，也可能是有人開的，但這句話沒有說。『我把門打開了』要說「ドアを{開|あ}けました」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n5-pairs",
+      "title": { "en": "The pairs to learn at N5", "zhHant": "N5 要記的成對動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These pairs are made of N5 words. Learn the two verbs together, with their particles: ドアが{開|あ}く／ドアを{開|あ}ける. Watch the readings: {入|はい}る／{入|い}れる, {出|で}る／{出|だ}す and {消|き}える／{消|け}す share a kanji but are read differently.",
+            "zhHant": "下面是由 N5 單字組成的成對動詞。記的時候兩個一起記，連助詞也一起記：「ドアが{開|あ}く／ドアを{開|あ}ける」。要注意讀音：「{入|はい}る／{入|い}れる」「{出|で}る／{出|だ}す」「{消|き}える／{消|け}す」漢字相同，讀音卻不一樣。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "N5 verb pairs", "zhHant": "N5 的成對動詞" },
+          "head": [
+            { "en": "Intransitive, with が", "zhHant": "自動詞（用「が」）" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Transitive, with を", "zhHant": "他動詞（用「を」）" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{開|あ}く", { "en": "(a door, a shop) opens", "zhHant": "（門、店）開" }, "{開|あ}ける", { "en": "open (a door, a box)", "zhHant": "打開（門、箱子）" }],
+            ["{閉|し}まる", { "en": "(a door, a shop) closes", "zhHant": "（門、店）關" }, "{閉|し}める", { "en": "close (a door, a window)", "zhHant": "關上（門、窗）" }],
+            ["つく", { "en": "(a light, the TV) comes on", "zhHant": "（燈、電視）亮起來、開著" }, "つける", { "en": "turn on (a light, the TV)", "zhHant": "打開（燈、電視）" }],
+            ["{消|き}える", { "en": "(a light) goes out; disappears", "zhHant": "（燈）熄滅；消失" }, "{消|け}す", { "en": "turn off; erase", "zhHant": "關掉（燈、電視）；擦掉" }],
+            ["{始|はじ}まる", { "en": "(a class, a film) begins", "zhHant": "（課、電影）開始" }, "{始|はじ}める", { "en": "begin, start (something)", "zhHant": "開始（做某事）" }],
+            ["{入|はい}る", { "en": "go in, enter; fit inside", "zhHant": "進入；裝得下" }, "{入|い}れる", { "en": "put (something) in", "zhHant": "放進去、裝進去" }],
+            ["{出|で}る", { "en": "go out, leave; come out", "zhHant": "出去、離開；出來" }, "{出|だ}す", { "en": "take out; send, hand in", "zhHant": "拿出來；寄出、交出" }],
+            ["{並|なら}ぶ", { "en": "(people, things) stand in a line", "zhHant": "（人、東西）排成一列、排隊" }, "{並|なら}べる", { "en": "line up, arrange (things)", "zhHant": "把（東西）排好、擺好" }],
+            ["{止|と}まる", { "en": "(a car, a clock) stops", "zhHant": "（車子、時鐘）停下來" }, "{止|と}める", { "en": "stop (something); park (a car)", "zhHant": "把（車子、機器）停下來；停（車）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "No single rule covers every pair, but two patterns help. When one verb ends in -aru and the other in -eru, the -aru verb is intransitive: {始|はじ}まる／{始|はじ}める, {閉|し}まる／{閉|し}める, {止|と}まる／{止|と}める. In a pair, the verb ending in す, such as {消|け}す or {出|だ}す, is the transitive one. But -eru alone tells you nothing: {開|あ}ける is transitive, while {消|き}える is intransitive.",
+            "zhHant": "沒有一條規則能套用在所有動詞上，但有兩個規律可以幫忙。兩個動詞分別以 -aru 和 -eru 結尾時，-aru 的是自動詞：「{始|はじ}まる／{始|はじ}める」「{閉|し}まる／{閉|し}める」「{止|と}まる／{止|と}める」。成對的動詞中，以「す」結尾的，例如「{消|け}す」「{出|だ}す」，是他動詞。但光看 -eru 結尾無法判斷：「{開|あ}ける」是他動詞，「{消|き}える」卻是自動詞。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{電気|でんき}がつきました。", "en": "The light came on.", "zhHant": "燈亮了。" },
+            { "ja": "{電気|でんき}をつけました。", "en": "I turned on the light.", "zhHant": "我把燈打開了。" },
+            { "ja": "{映画|えいが}は{七時|しちじ}に{始|はじ}まります。", "en": "The film starts at seven.", "zhHant": "電影七點開始。" },
+            { "ja": "{財布|さいふ}からお{金|かね}を{出|だ}しました。", "en": "I took some money out of my wallet.", "zhHant": "我從錢包裡拿出錢。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-transitivity-03",
+          "ja": "{暑|あつ}いですから、{窓|まど}を（　）。",
+          "options": ["{開|あ}けましょう", "{開|あ}きましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
+          "answer": 0,
+          "translation": { "en": "It's hot, so let's open the window.", "zhHant": "很熱，我們把窗戶打開吧。" },
+          "explain": {
+            "en": "{窓|まど}を has を, so the verb must be transitive: {開|あ}ける. {開|あ}く and {閉|し}まる are intransitive and cannot take を.",
+            "zhHant": "「{窓|まど}を」用了「を」，所以動詞必須是他動詞「{開|あ}ける」。「{開|あ}く」和「{閉|し}まる」是自動詞，不能接「を」。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-04",
+          "ja": "{授業|じゅぎょう}が{九時|くじ}に（　）。",
+          "options": ["{始|はじ}まります", "{始|はじ}めます", "{入|い}れます", "{出|だ}します"],
+          "answer": 0,
+          "translation": { "en": "The class starts at nine.", "zhHant": "課九點開始。" },
+          "explain": {
+            "en": "{授業|じゅぎょう}が is the subject and the sentence tells what the class itself does, so the intransitive {始|はじ}まる is right. {始|はじ}める needs an object: {先生|せんせい}が{授業|じゅぎょう}を{始|はじ}めます.",
+            "zhHant": "「{授業|じゅぎょう}が」是主語，句子說的是課本身開始，所以用自動詞「{始|はじ}まる」。「{始|はじ}める」需要受詞：「{先生|せんせい}が{授業|じゅぎょう}を{始|はじ}めます」。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-05",
+          "ask": { "en": "Which verb is the transitive partner of {消|き}える?", "zhHant": "「{消|き}える」對應的他動詞是哪一個？" },
+          "options": ["{消|け}す", "つける", "{閉|し}める", "{出|で}る"],
+          "answer": 0,
+          "explain": {
+            "en": "{消|き}える (go out) and {消|け}す (turn off) share a kanji but are read differently. つける is the opposite action, turning something on.",
+            "zhHant": "「{消|き}える」（熄滅）和「{消|け}す」（關掉）漢字相同，讀音不同。「つける」是相反的動作，意思是打開。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-06",
+          "ask": { "en": "Which of these verbs is intransitive?", "zhHant": "下面哪一個是自動詞？" },
+          "options": ["{消|き}える", "{開|あ}ける", "{入|い}れる", "{並|なら}べる"],
+          "answer": 0,
+          "explain": {
+            "en": "{消|き}える is intransitive: {電気|でんき}が{消|き}える. The other three take を. All four end in -eru, so the ending does not tell you which kind a verb is.",
+            "zhHant": "「{消|き}える」是自動詞：「{電気|でんき}が{消|き}える」。其他三個都接「を」。四個動詞都以 -eru 結尾，可見光看詞尾無法判斷。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-07",
+          "ja": "{本|ほん}をかばんに（　）。",
+          "options": ["{入|い}れました", "{入|はい}りました", "{出|で}ました", "{並|なら}びました"],
+          "answer": 0,
+          "translation": { "en": "I put the book in my bag.", "zhHant": "我把書放進包包裡。" },
+          "explain": {
+            "en": "Someone put the book in, and {本|ほん}を is the object, so use the transitive {入|い}れる. {入|はい}る is intransitive: {本|ほん}がかばんに{入|はい}りました would mean \"the book went into the bag\".",
+            "zhHant": "是有人把書放進去，「{本|ほん}を」是受詞，所以用他動詞「{入|い}れる」。「{入|はい}る」是自動詞，「{本|ほん}がかばんに{入|はい}りました」是『書進到包包裡了』的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "choosing",
+      "title": { "en": "Did someone do it, or did it happen?", "zhHant": "是有人做的，還是自己發生的？" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Ask yourself one question: is someone doing something, or is something happening? To say what a person did, use the transitive verb with を; the person can be left out when it is obvious. To describe what happened to the thing, use the intransitive verb with が. Japanese often prefers the intransitive verb when the doer is unknown or not important, for example when a light suddenly goes out.",
+            "zhHant": "先問自己一個問題：是有人做了什麼，還是發生了什麼？要說某人做了什麼，就用他動詞加「を」；做的人很清楚時可以省略。要描述東西發生了什麼變化，就用自動詞加「が」。不知道是誰做的，或做的人不重要時，例如燈突然熄了，日語常用自動詞。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "あれ？{電気|でんき}が{消|き}えましたね。", "en": "Huh? The lights went out.", "zhHant": "咦？燈熄了耶。" },
+            { "speaker": "B", "ja": "すみません、わたしが{消|け}しました。", "en": "Sorry, I turned them off.", "zhHant": "不好意思，是我關的。" },
+            { "speaker": "A", "ja": "そうですか。{暗|くら}いですから、つけてください。", "en": "I see. It's dark, so please turn them on.", "zhHant": "這樣啊。太暗了，請把燈打開。" },
+            { "speaker": "B", "ja": "はい。…あ、つきました。", "en": "Sure. … There, they're on.", "zhHant": "好。……啊，亮了。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two more points. A request always needs the transitive verb, because you are asking someone to act: {窓|まど}を{開|あ}けてください, never {窓|まど}が{開|あ}いてください. And verbs of moving, such as {出|で}る, can take を for the place you leave: {家|いえ}を{出|で}ます. This を marks a place, not an object, so {出|で}る is still intransitive.",
+            "zhHant": "還有兩點要注意。請別人做事時一定用他動詞，因為是要對方動手：「{窓|まど}を{開|あ}けてください」，不能說「{窓|まど}が{開|あ}いてください」。另外，「{出|で}る」等表示移動的動詞，可以用「を」表示離開的地方：「{家|いえ}を{出|で}ます」。這個「を」表示地點，不是受詞，所以「{出|で}る」仍然是自動詞。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-transitivity-08",
+          "ja": "すみません、{窓|まど}を（　）ください。",
+          "options": ["{閉|し}めて", "{閉|し}まって", "{止|と}まって", "{消|き}えて"],
+          "answer": 0,
+          "translation": { "en": "Excuse me, please close the window.", "zhHant": "不好意思，請把窗戶關上。" },
+          "explain": {
+            "en": "A request asks someone to act, so it needs the transitive verb with を: {閉|し}めてください. {閉|し}まって comes from the intransitive {閉|し}まる and cannot take を.",
+            "zhHant": "請別人做事，要用他動詞加「を」：「{閉|し}めてください」。「{閉|し}まって」是自動詞「{閉|し}まる」的「て」形，不能接「を」。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-09",
+          "ask": { "en": "You turned off the TV yourself. Which sentence says so?", "zhHant": "電視是你自己關的。哪一句表達了這個意思？" },
+          "options": ["テレビを{消|け}しました。", "テレビが{消|き}えました。", "テレビを{消|き}えました。", "テレビが{消|け}しました。"],
+          "answer": 0,
+          "explain": {
+            "en": "To say what you did, use the transitive {消|け}す with を. テレビが{消|き}えました only says that the TV went off, not who did it. The last two mix up the verbs and the particles.",
+            "zhHant": "要說自己做了什麼，用他動詞「{消|け}す」加「を」。「テレビが{消|き}えました」只說電視關了，沒有說是誰關的。後面兩句把動詞和助詞搭配錯了。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-10",
+          "ja": "バスが{駅|えき}の{前|まえ}に（　）。",
+          "options": ["{止|と}まりました", "{止|と}めました", "{並|なら}べました", "{出|だ}しました"],
+          "answer": 0,
+          "translation": { "en": "The bus stopped in front of the station.", "zhHant": "公車停在車站前面。" },
+          "explain": {
+            "en": "The bus is the subject with が, and there is no object, so the intransitive {止|と}まる is right. {止|と}める needs something to stop: {車|くるま}を{止|と}めました, \"I parked the car\".",
+            "zhHant": "公車是用「が」表示的主語，句中沒有受詞，所以用自動詞「{止|と}まる」。「{止|と}める」需要受詞，例如「{車|くるま}を{止|と}めました」（我把車停好了）。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-11",
+          "ja": "{毎朝|まいあさ}{八時|はちじ}に{家|いえ}（　）{出|で}ます。",
+          "options": ["を", "が", "で", "へ"],
+          "answer": 0,
+          "translation": { "en": "I leave home at eight every morning.", "zhHant": "我每天早上八點出門。" },
+          "explain": {
+            "en": "With {出|で}る, を marks the place you leave. It is not an object, so {出|で}る is still intransitive. から is also possible here, but が, で and へ are not.",
+            "zhHant": "「{出|で}る」的「を」表示離開的地方。這不是受詞，所以「{出|で}る」仍然是自動詞。這裡也可以用「から」，但不能用「が」「で」「へ」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "state-teimasu",
+      "title": { "en": "〜ています: how things are now", "zhHant": "「〜ています」：現在的狀態" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "An intransitive verb + ています describes the state that a change has left behind: ドアが{開|あ}いています means \"the door is open\", not \"the door is opening\". This is how you say that a light is on, a shop is closed or a car is standing still. With a transitive verb, ています usually describes someone in the middle of doing the action.",
+            "zhHant": "自動詞加「ています」，表示變化之後留下的狀態：「ドアが{開|あ}いています」是『門開著』，不是『門正在打開』。燈開著、店關著、車子停著，都用這個說法。他動詞加「ています」，通常表示某人正在做那個動作。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ドアが{開|あ}いています。", { "en": "The door is open.", "zhHant": "門開著。" }],
+            ["{電気|でんき}がついています。", { "en": "The light is on.", "zhHant": "燈開著。" }],
+            ["{店|みせ}が{閉|し}まっています。", { "en": "The shop is closed.", "zhHant": "店關著。" }],
+            ["{車|くるま}が{止|と}まっています。", { "en": "A car is stopped there.", "zhHant": "有一輛車停著。" }],
+            ["{本|ほん}が{並|なら}んでいます。", { "en": "The books are standing in a row.", "zhHant": "書排成一排。" }],
+            ["{店|みせ}の{人|ひと}が{本|ほん}を{並|なら}べています。", { "en": "A shop assistant is putting the books in a row. (an action going on)", "zhHant": "店員正在把書排好。（正在進行的動作）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Coming at N4: 〜てあります with transitive verbs (ドアが{開|あ}けてあります: someone opened the door on purpose and left it that way), compared with 〜ています, and more pairs such as {起|お}きる／{起|お}こす, {落|お}ちる／{落|お}とす and {壊|こわ}れる／{壊|こわ}す.",
+            "zhHant": "N4 會學到：他動詞加「〜てあります」（「ドアが{開|あ}けてあります」：有人特意把門打開，並讓它保持開著），以及它和「〜ています」的比較；還有更多成對的動詞，例如「{起|お}きる／{起|お}こす」「{落|お}ちる／{落|お}とす」「{壊|こわ}れる／{壊|こわ}す」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-transitivity-12",
+          "ask": { "en": "What does {電気|でんき}がついています。 mean?", "zhHant": "「{電気|でんき}がついています。」是什麼意思？" },
+          "options": [
+            { "en": "The light is on.", "zhHant": "燈開著。" },
+            { "en": "Someone is turning on the light right now.", "zhHant": "有人正在開燈。" },
+            { "en": "Please turn on the light.", "zhHant": "請開燈。" },
+            { "en": "The light went out.", "zhHant": "燈熄了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "つく is intransitive, so ついています describes the state after the change: the light came on and is still on. Someone turning it on would be {電気|でんき}をつけています.",
+            "zhHant": "「つく」是自動詞，所以「ついています」表示變化之後的狀態：燈亮了，而且現在還亮著。有人正在開燈則是「{電気|でんき}をつけています」。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-13",
+          "ja": "{日曜日|にちようび}は{銀行|ぎんこう}が（　）います。",
+          "options": ["{閉|し}まって", "{閉|し}めて", "{消|け}して", "{入|い}れて"],
+          "answer": 0,
+          "translation": { "en": "On Sundays the banks are closed.", "zhHant": "星期天銀行沒有開。" },
+          "explain": {
+            "en": "The bank is the subject with が, and the sentence describes a state, so use the intransitive {閉|し}まる: {閉|し}まっています. {閉|し}めて, {消|け}して and {入|い}れて come from transitive verbs, which need an object with を.",
+            "zhHant": "銀行是用「が」表示的主語，句子描述的是狀態，所以用自動詞「{閉|し}まる」：「{閉|し}まっています」。「{閉|し}めて」「{消|け}して」「{入|い}れて」都來自他動詞，需要用「を」表示的受詞。"
+          }
+        },
+        {
+          "id": "n5-q-transitivity-14",
+          "ask": { "en": "The window is open. Which sentence describes it?", "zhHant": "窗戶開著。哪一句描述了這個狀態？" },
+          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}を{開|あ}いています。", "{窓|まど}を{開|あ}きます。"],
+          "answer": 0,
+          "explain": {
+            "en": "A state left by a change is the intransitive verb + ています, with が: {窓|まど}が{開|あ}いています. {開|あ}ける cannot be used with が for the thing, and {開|あ}く cannot take を.",
+            "zhHant": "變化之後留下的狀態，用自動詞加「ています」，東西用「が」：「{窓|まど}が{開|あ}いています」。「{開|あ}ける」的東西不能用「が」，「{開|あ}く」也不能接「を」。"
+          }
+        }
+      ]
+    }
+  ]
+}

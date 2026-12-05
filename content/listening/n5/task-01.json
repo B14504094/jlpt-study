@@ -1,0 +1,203 @@
+[
+  {
+    "id": "n5-ls-001",
+    "format": "task",
+    "title": { "en": "A test tomorrow", "zhHant": "明天的考試" },
+    "setup": "{教室|きょうしつ}で{先生|せんせい}と{学生|がくせい}が{話|はな}しています。",
+    "question": "{学生|がくせい}は{明日|あした}{何|なに}を{持|も}ってきますか。",
+    "script": [
+      { "speaker": "F", "ja": "{皆|みな}さん、{明日|あした}は{漢字|かんじ}のテストです。" },
+      { "speaker": "M", "ja": "{先生|せんせい}、{辞書|じしょ}を{持|も}ってきてもいいですか。" },
+      { "speaker": "F", "ja": "いいえ、テストですから、{辞書|じしょ}は{使|つか}いません。" },
+      { "speaker": "M", "ja": "わかりました。ペンで{書|か}きますか。" },
+      { "speaker": "F", "ja": "いいえ、{鉛筆|えんぴつ}で{書|か}いてください。{鉛筆|えんぴつ}を{忘|わす}れないでくださいね。" },
+      { "speaker": "M", "ja": "はい。ノートも{要|い}りますか。" },
+      { "speaker": "F", "ja": "いいえ、ノートは{要|い}りません。" }
+    ],
+    "options": ["{辞書|じしょ}", "ペン", "{鉛筆|えんぴつ}", "ノート"],
+    "answer": 2,
+    "translation": {
+      "en": "In a classroom, a teacher and a student are talking.\nWhat will the student bring tomorrow?\nTeacher: Everyone, tomorrow is the kanji test.\nStudent: Teacher, may I bring a dictionary?\nTeacher: No. It's a test, so we don't use dictionaries.\nStudent: I see. Do we write with a pen?\nTeacher: No, please write in pencil. Don't forget your pencil.\nStudent: Okay. Do we need a notebook too?\nTeacher: No, you don't need a notebook.",
+      "zhHant": "教室裡，老師和學生正在說話。\n學生明天要帶什麼來？\n老師：各位同學，明天要考漢字。\n學生：老師，可以帶字典來嗎？\n老師：不行，因為是考試，不用字典。\n學生：知道了。要用原子筆寫嗎？\n老師：不是，請用鉛筆寫。不要忘了帶鉛筆喔。\n學生：好的。筆記本也需要嗎？\n老師：不用，不需要筆記本。"
+    },
+    "explain": {
+      "en": "The teacher says {鉛筆|えんぴつ}で{書|か}いてください (please write in pencil) and adds 'don't forget your pencil', so the student brings a pencil. The dictionary is not used in the test, the answer to 'with a pen?' is いいえ, and the teacher says ノートは{要|い}りません (you don't need a notebook).",
+      "zhHant": "老師說「{鉛筆|えんぴつ}で{書|か}いてください」（請用鉛筆寫），還提醒不要忘了帶，所以學生要帶鉛筆。字典在考試時不用；問到要不要用原子筆寫時，老師回答「いいえ」；筆記本則是「{要|い}りません」（不需要）。"
+    }
+  },
+  {
+    "id": "n5-ls-002",
+    "format": "task",
+    "title": { "en": "Going to the shop", "zhHant": "去店裡買東西" },
+    "setup": "{家|いえ}でお{母|かあ}さんと{男|おとこ}の{子|こ}が{話|はな}しています。",
+    "question": "{男|おとこ}の{子|こ}は{何|なに}を{買|か}いますか。",
+    "script": [
+      { "speaker": "F", "ja": "けんた、{店|みせ}で{卵|たまご}を{買|か}ってきて。" },
+      { "speaker": "M", "ja": "うん、いいよ。{牛乳|ぎゅうにゅう}も{買|か}う？" },
+      { "speaker": "F", "ja": "{牛乳|ぎゅうにゅう}はまだあるから、{要|い}らない。あ、パンがないね。パンもお{願|ねが}い。" },
+      { "speaker": "M", "ja": "わかった。{卵|たまご}とパンだね。" },
+      { "speaker": "F", "ja": "あ、ちょっと{待|ま}って。{卵|たまご}は{冷蔵庫|れいぞうこ}にあった。パンだけでいいよ。" },
+      { "speaker": "M", "ja": "はい。じゃ、いってきます。" }
+    ],
+    "options": ["{卵|たまご}とパン", "{卵|たまご}と{牛乳|ぎゅうにゅう}", "{牛乳|ぎゅうにゅう}とパン", "パンだけ"],
+    "answer": 3,
+    "translation": {
+      "en": "At home, a mother and a boy are talking.\nWhat will the boy buy?\nMother: Kenta, go and buy some eggs at the shop.\nBoy: Sure. Shall I buy milk too?\nMother: We still have milk, so we don't need any. Oh, there's no bread. Get some bread too, please.\nBoy: Okay. Eggs and bread, right?\nMother: Oh, wait a moment. There were eggs in the fridge. Just bread is fine.\nBoy: Okay. I'm off, then.",
+      "zhHant": "家裡，媽媽和男孩正在說話。\n男孩要買什麼？\n媽媽：健太，去店裡買雞蛋回來。\n男孩：好啊。牛奶也要買嗎？\n媽媽：牛奶還有，不用買。啊，麵包沒有了，麵包也拜託你。\n男孩：知道了，雞蛋和麵包對吧。\n媽媽：啊，等一下。冰箱裡有雞蛋。只買麵包就好。\n男孩：好，那我出門了。"
+    },
+    "explain": {
+      "en": "The mother first asks for eggs and then adds bread, but at the end she remembers: {卵|たまご}は{冷蔵庫|れいぞうこ}にあった。パンだけでいいよ (there were eggs in the fridge; just bread is fine). Milk is not needed because there is still some (まだある). So he buys only bread.",
+      "zhHant": "媽媽一開始要雞蛋，後來加了麵包，最後想起「{卵|たまご}は{冷蔵庫|れいぞうこ}にあった」（冰箱裡有雞蛋），改成「パンだけでいいよ」（只買麵包就好）。牛奶因為「まだある」（還有）所以不用買。答案是只買麵包。"
+    }
+  },
+  {
+    "id": "n5-ls-003",
+    "format": "task",
+    "title": { "en": "At a restaurant", "zhHant": "在餐廳" },
+    "setup": "レストランで{男|おとこ}の{人|ひと}と{店|みせ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}は{何|なに}を{食|た}べますか。",
+    "script": [
+      { "speaker": "F", "ja": "いらっしゃいませ。{何|なに}にしますか。" },
+      { "speaker": "M", "ja": "ええと、{魚|さかな}の{料理|りょうり}はありますか。" },
+      { "speaker": "F", "ja": "すみません。{今日|きょう}、{魚|さかな}はもうありません。{肉|にく}の{料理|りょうり}とカレーがあります。" },
+      { "speaker": "M", "ja": "そうですか。{肉|にく}は{昨日|きのう}{食|た}べましたから……。じゃ、カレーをお{願|ねが}いします。" },
+      { "speaker": "F", "ja": "はい。カレーは{少|すこ}しからいですが、いいですか。" },
+      { "speaker": "M", "ja": "ええ、{大丈夫|だいじょうぶ}です。" }
+    ],
+    "options": ["カレー", "{魚|さかな}の{料理|りょうり}", "{肉|にく}の{料理|りょうり}", "{野菜|やさい}の{料理|りょうり}"],
+    "answer": 0,
+    "translation": {
+      "en": "At a restaurant, a man and a member of staff are talking.\nWhat will the man eat?\nStaff: Welcome. What will you have?\nMan: Um, do you have a fish dish?\nStaff: I'm sorry. We have no more fish today. We have a meat dish and curry.\nMan: I see. I had meat yesterday, so… Well then, curry, please.\nStaff: Certainly. The curry is a little spicy. Is that all right?\nMan: Yes, that's fine.",
+      "zhHant": "餐廳裡，男人和店員正在說話。\n男人要吃什麼？\n店員：歡迎光臨。請問要點什麼？\n男：嗯，有魚的料理嗎？\n店員：不好意思，今天魚已經沒有了。有肉的料理和咖哩。\n男：這樣啊。肉昨天吃過了……那麼，請給我咖哩。\n店員：好的。咖哩有一點辣，可以嗎？\n男：嗯，沒問題。"
+    },
+    "explain": {
+      "en": "He asks for fish, but there is none left ({魚|さかな}はもうありません). He ate meat yesterday, so he does not choose the meat dish and says カレーをお{願|ねが}いします (curry, please). A vegetable dish is never mentioned.",
+      "zhHant": "他想吃魚，但店員說「{魚|さかな}はもうありません」（魚已經沒有了）。肉因為「{昨日|きのう}{食|た}べました」（昨天吃過了）而不選，最後說「カレーをお{願|ねが}いします」。對話裡沒有提到蔬菜料理。"
+    }
+  },
+  {
+    "id": "n5-ls-004",
+    "format": "task",
+    "title": { "en": "Getting to the hospital", "zhHant": "怎麼去醫院" },
+    "setup": "{駅|えき}で{男|おとこ}の{人|ひと}と{駅|えき}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はどうやって{病院|びょういん}へ{行|い}きますか。",
+    "script": [
+      { "speaker": "M", "ja": "すみません。さくら{病院|びょういん}へ{行|い}きたいんですが、バスはありますか。" },
+      { "speaker": "F", "ja": "はい、ありますよ。でも、{次|つぎ}のバスは30{分|ぷん}あとです。" },
+      { "speaker": "M", "ja": "そうですか。{歩|ある}いて{行|い}くことができますか。" },
+      { "speaker": "F", "ja": "{歩|ある}いて40{分|ぷん}ぐらいかかりますよ。{遠|とお}いです。" },
+      { "speaker": "M", "ja": "うーん。じゃ、タクシーはどうですか。" },
+      { "speaker": "F", "ja": "タクシーは5{分|ふん}ぐらいで{着|つ}きます。{駅|えき}の{前|まえ}で{乗|の}ることができますよ。" },
+      { "speaker": "M", "ja": "じゃ、そうします。ありがとうございました。" }
+    ],
+    "options": ["バスで{行|い}きます", "タクシーで{行|い}きます", "{電車|でんしゃ}で{行|い}きます", "{歩|ある}いて{行|い}きます"],
+    "answer": 1,
+    "translation": {
+      "en": "At a station, a man and a member of the station staff are talking.\nHow will the man go to the hospital?\nMan: Excuse me. I'd like to go to Sakura Hospital. Is there a bus?\nStaff: Yes, there is. But the next bus is in 30 minutes.\nMan: I see. Can I walk there?\nStaff: It takes about 40 minutes on foot. It's far.\nMan: Hmm. Then how about a taxi?\nStaff: A taxi gets there in about 5 minutes. You can get one in front of the station.\nMan: Then I'll do that. Thank you very much.",
+      "zhHant": "車站裡，男人和站務員正在說話。\n男人要怎麼去醫院？\n男：不好意思，我想去櫻花醫院，有公車嗎？\n站務員：有的。不過下一班公車要30分鐘以後。\n男：這樣啊。可以走路去嗎？\n站務員：走路大約要40分鐘喔，很遠。\n男：嗯……那計程車呢？\n站務員：計程車大約5分鐘就到了。可以在車站前面搭。\n男：那就這麼辦。謝謝您。"
+    },
+    "explain": {
+      "en": "The next bus is 30 minutes away and walking takes about 40 minutes ({遠|とお}いです), so he gives up both. A taxi takes only about 5 minutes, and he says じゃ、そうします (then I'll do that), which means he will take a taxi. The train is never mentioned.",
+      "zhHant": "下一班公車要等30分鐘，走路要40分鐘左右，而且「{遠|とお}いです」（很遠），所以都放棄。計程車5分鐘左右就到，他說「じゃ、そうします」（那就這麼辦），也就是搭計程車去。對話裡沒有提到電車。"
+    }
+  },
+  {
+    "id": "n5-ls-005",
+    "format": "task",
+    "title": { "en": "Where to meet", "zhHant": "約在哪裡見面" },
+    "setup": "{電話|でんわ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{二人|ふたり}は{明日|あした}どこで{会|あ}いますか。",
+    "script": [
+      { "speaker": "M", "ja": "もしもし、リンさん。{明日|あした}の{映画|えいが}ですが、どこで{会|あ}いましょうか。" },
+      { "speaker": "F", "ja": "そうですね。{駅|えき}の{前|まえ}はどうですか。" },
+      { "speaker": "M", "ja": "{駅|えき}の{前|まえ}は{人|ひと}が{多|おお}いですよ。{映画館|えいがかん}の{入口|いりぐち}はどうですか。" },
+      { "speaker": "F", "ja": "でも、{明日|あした}は{雨|あめ}でしょう。{外|そと}で{待|ま}つのはちょっと……。" },
+      { "speaker": "M", "ja": "じゃ、{映画館|えいがかん}の{隣|となり}の{喫茶店|きっさてん}にしましょう。" },
+      { "speaker": "F", "ja": "いいですね。じゃ、1{時|じ}にそこで{会|あ}いましょう。" }
+    ],
+    "options": ["{駅|えき}の{前|まえ}", "{映画館|えいがかん}の{入口|いりぐち}", "{映画館|えいがかん}の{中|なか}", "{喫茶店|きっさてん}"],
+    "answer": 3,
+    "translation": {
+      "en": "A man and a woman are talking on the phone.\nWhere will the two meet tomorrow?\nMan: Hello, Lin-san. About tomorrow's film: where shall we meet?\nWoman: Let me see. How about in front of the station?\nMan: There are a lot of people in front of the station. How about the entrance of the cinema?\nWoman: But it will probably rain tomorrow. Waiting outside is a bit…\nMan: Then let's make it the coffee shop next to the cinema.\nWoman: Sounds good. Let's meet there at 1 o'clock, then.",
+      "zhHant": "男人和女人正在講電話。\n兩個人明天要在哪裡見面？\n男：喂，林小姐。明天看電影的事，我們要在哪裡見面呢？\n女：嗯……車站前面怎麼樣？\n男：車站前面人很多喔。電影院門口怎麼樣？\n女：可是明天應該會下雨吧。在外面等有點……\n男：那就約在電影院隔壁的咖啡廳吧。\n女：好啊。那就1點在那裡見。"
+    },
+    "explain": {
+      "en": "In front of the station is too crowded, and the cinema entrance is outside, which is no good on a rainy day. They finally choose {映画館|えいがかん}の{隣|となり}の{喫茶店|きっさてん} (the coffee shop next to the cinema). Meeting inside the cinema is never suggested.",
+      "zhHant": "車站前面「{人|ひと}が{多|おお}い」（人很多）；電影院門口在外面，明天又可能下雨，所以都不行。最後決定「{映画館|えいがかん}の{隣|となり}の{喫茶店|きっさてん}にしましょう」（就約在電影院隔壁的咖啡廳）。沒有人提到在電影院裡面見面。"
+    }
+  },
+  {
+    "id": "n5-ls-006",
+    "format": "task",
+    "title": { "en": "A request at the office", "zhHant": "辦公室裡的請託" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は{初|はじ}めに{何|なに}をしますか。",
+    "script": [
+      { "speaker": "M", "ja": "{山田|やまだ}さん、この{紙|かみ}を10{枚|まい}コピーしてください。" },
+      { "speaker": "F", "ja": "はい、すぐします。" },
+      { "speaker": "M", "ja": "あ、すみません。コピーの{前|まえ}に、{田中|たなか}さんに{電話|でんわ}をかけてください。{明日|あした}の{時間|じかん}を{聞|き}きたいんです。" },
+      { "speaker": "F", "ja": "わかりました。そのあとで、コピーをします。お{茶|ちゃ}も{入|い}れましょうか。" },
+      { "speaker": "M", "ja": "いいえ、お{茶|ちゃ}は{結構|けっこう}です。ありがとう。" }
+    ],
+    "options": ["{電話|でんわ}をかけます", "コピーをします", "お{茶|ちゃ}を{入|い}れます", "{手紙|てがみ}を{書|か}きます"],
+    "answer": 0,
+    "translation": {
+      "en": "At an office, a man and a woman are talking.\nWhat will the woman do first?\nMan: Yamada-san, please make 10 copies of this sheet.\nWoman: Yes, I'll do it right away.\nMan: Oh, sorry. Before copying, please call Tanaka-san. I'd like to ask about the time tomorrow.\nWoman: All right. I'll do the copying after that. Shall I make some tea as well?\nMan: No, thank you, I'm fine without tea.",
+      "zhHant": "公司裡，男人和女人正在說話。\n女人首先要做什麼？\n男：山田小姐，請把這張紙影印10張。\n女：好的，我馬上印。\n男：啊，不好意思。影印之前，請先打電話給田中先生。我想問一下明天的時間。\n女：知道了。打完電話再影印。要不要也幫您泡茶？\n男：不用了，茶就不必了。謝謝。"
+    },
+    "explain": {
+      "en": "Copying was asked for first, but the man then says コピーの{前|まえ}に (before the copying) she should telephone Tanaka-san, so the phone call comes first and the copying after it. He turns down the tea with お{茶|ちゃ}は{結構|けっこう}です, and nobody mentions writing a letter.",
+      "zhHant": "男人先說要影印，但接著說「コピーの{前|まえ}に」（影印之前）請她打電話給田中先生，所以第一件事是打電話，影印排在後面。茶被「お{茶|ちゃ}は{結構|けっこう}です」（茶就不用了）拒絕了，也沒有人提到寫信。"
+    }
+  },
+  {
+    "id": "n5-ls-007",
+    "format": "task",
+    "title": { "en": "At the doctor's", "zhHant": "在醫院看病" },
+    "setup": "{病院|びょういん}で{医者|いしゃ}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}は{明日|あした}{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{風邪|かぜ}ですね。{今日|きょう}はお{風呂|ふろ}に{入|はい}らないで、{早|はや}く{寝|ね}てください。" },
+      { "speaker": "M", "ja": "はい。{先生|せんせい}、{明日|あした}は{会社|かいしゃ}へ{行|い}ってもいいですか。{仕事|しごと}が{忙|いそが}しいんです。" },
+      { "speaker": "F", "ja": "いいえ、{明日|あした}は{休|やす}んでください。{家|いえ}でゆっくり{寝|ね}てください。" },
+      { "speaker": "M", "ja": "そうですか……。わかりました。あさって、また{来|こ}なければなりませんか。" },
+      { "speaker": "F", "ja": "いいえ、{来|こ}なくてもいいですよ。{薬|くすり}を{三日|みっか}{飲|の}んでください。" },
+      { "speaker": "M", "ja": "はい。ありがとうございました。" }
+    ],
+    "options": ["{会社|かいしゃ}で{働|はたら}きます", "{家|いえ}で{休|やす}みます", "お{風呂|ふろ}に{入|はい}ります", "{病院|びょういん}へ{行|い}きます"],
+    "answer": 1,
+    "translation": {
+      "en": "At a hospital, a doctor and a man are talking.\nWhat will the man do tomorrow?\nDoctor: It's a cold. Please don't take a bath today, and go to bed early.\nMan: Yes. Doctor, may I go to the office tomorrow? I'm busy at work.\nDoctor: No, please take tomorrow off. Rest well at home.\nMan: I see… All right. Do I have to come again the day after tomorrow?\nDoctor: No, you don't have to come. Please take the medicine for three days.\nMan: Okay. Thank you very much.",
+      "zhHant": "醫院裡，醫生和男人正在說話。\n男人明天要做什麼？\n醫生：是感冒呢。今天請不要泡澡，早點睡。\n男：好的。醫生，明天可以去公司嗎？工作很忙。\n醫生：不行，明天請休息。在家好好睡覺。\n男：這樣啊……我知道了。後天還要再來嗎？\n醫生：不用，不來也沒關係。藥請吃三天。\n男：好的，謝謝醫生。"
+    },
+    "explain": {
+      "en": "He asks whether he may go to the office tomorrow, and the doctor answers {明日|あした}は{休|やす}んでください。{家|いえ}でゆっくり{寝|ね}てください (take tomorrow off and rest at home). The bath is something he must not take today, and the doctor says he need not come back to the hospital ({来|こ}なくてもいいですよ).",
+      "zhHant": "男人問明天可不可以去公司，醫生回答「{明日|あした}は{休|やす}んでください」（明天請休息），並要他在家好好睡，所以明天是在家休息。泡澡是今天不可以做的事；回診則是「{来|こ}なくてもいいですよ」（不來也可以）。"
+    }
+  },
+  {
+    "id": "n5-ls-008",
+    "format": "task",
+    "title": { "en": "A party on Saturday", "zhHant": "星期六的派對" },
+    "setup": "{大学|だいがく}で{女|おんな}の{学生|がくせい}と{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{男|おとこ}の{学生|がくせい}はパーティーに{何|なに}を{持|も}っていきますか。",
+    "script": [
+      { "speaker": "F", "ja": "{土曜日|どようび}、うちでパーティーをするよ。{来|こ}ない？" },
+      { "speaker": "M", "ja": "{行|い}く、{行|い}く。{何|なに}か{持|も}っていくよ。{飲|の}み{物|もの}はどう？" },
+      { "speaker": "F", "ja": "{飲|の}み{物|もの}はもうたくさんあるよ。" },
+      { "speaker": "M", "ja": "じゃ、お{菓子|かし}は？" },
+      { "speaker": "F", "ja": "お{菓子|かし}は{田中|たなか}さんが{作|つく}るから、{大丈夫|だいじょうぶ}。{果物|くだもの}がないから、{果物|くだもの}をお{願|ねが}い。" },
+      { "speaker": "M", "ja": "わかった。じゃ、そうするね。" }
+    ],
+    "options": ["{飲|の}み{物|もの}", "お{菓子|かし}", "{果物|くだもの}", "{料理|りょうり}"],
+    "answer": 2,
+    "translation": {
+      "en": "At a university, a female student and a male student are talking.\nWhat will the male student take to the party?\nWoman: I'm having a party at my place on Saturday. Won't you come?\nMan: I'll come, I'll come! I'll bring something. How about drinks?\nWoman: We already have plenty of drinks.\nMan: Then how about sweets?\nWoman: Tanaka-san is making sweets, so that's fine. There's no fruit, so fruit, please.\nMan: Got it. I'll do that, then.",
+      "zhHant": "大學裡，女學生和男學生正在說話。\n男學生要帶什麼去派對？\n女：星期六要在我家開派對喔，要不要來？\n男：要去要去！我帶點東西去吧。飲料怎麼樣？\n女：飲料已經有很多了。\n男：那點心呢？\n女：點心田中同學會做，所以沒問題。沒有水果，所以拜託你帶水果。\n男：知道了，那就這樣。"
+    },
+    "explain": {
+      "en": "There are already plenty of drinks ({飲|の}み{物|もの}はもうたくさんある) and Tanaka-san will make the sweets, so neither is needed. The woman asks for fruit: {果物|くだもの}をお{願|ねが}い, and he agrees. Cooked food is not mentioned.",
+      "zhHant": "飲料「もうたくさんある」（已經有很多），點心由田中同學做，所以都不需要。女學生說「{果物|くだもの}をお{願|ねが}い」（拜託帶水果），男學生也答應了。對話裡沒有提到料理。"
+    }
+  }
+]

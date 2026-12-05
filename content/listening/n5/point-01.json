@@ -1,0 +1,191 @@
+[
+  {
+    "id": "n5-ls-009",
+    "format": "point",
+    "title": { "en": "Choosing a bag", "zhHant": "挑選包包" },
+    "setup": "{店|みせ}で{女|おんな}の{人|ひと}と{店|みせ}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はどのかばんを{買|か}いますか。",
+    "script": [
+      { "speaker": "F", "ja": "すみません。あの{黒|くろ}いかばんを{見|み}せてください。" },
+      { "speaker": "M", "ja": "はい、どうぞ。{大|おお}きくて、{丈夫|じょうぶ}ですよ。" },
+      { "speaker": "F", "ja": "いいですね。でも、ちょっと{重|おも}いです。もっと{軽|かる}いのはありませんか。" },
+      { "speaker": "M", "ja": "では、こちらの{小|ちい}さいのはどうですか。{色|いろ}は{赤|あか}と{白|しろ}があります。" },
+      { "speaker": "F", "ja": "{軽|かる}くていいですね。{黒|くろ}はありませんか。" },
+      { "speaker": "M", "ja": "すみません。{小|ちい}さいかばんは、{黒|くろ}がないんです。" },
+      { "speaker": "F", "ja": "そうですか。じゃ、{白|しろ}いのをください。" }
+    ],
+    "options": [
+      "{大|おお}きくて{黒|くろ}いかばん",
+      "{小|ちい}さくて{白|しろ}いかばん",
+      "{小|ちい}さくて{赤|あか}いかばん",
+      "{小|ちい}さくて{黒|くろ}いかばん"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a shop, a woman and a shop assistant are talking.\nWhich bag will the woman buy?\nWoman: Excuse me. Please show me that black bag.\nAssistant: Here you are. It's big and strong.\nWoman: It's nice. But it's a bit heavy. Don't you have a lighter one?\nAssistant: Then how about this small one? It comes in red and white.\nWoman: It's nice and light. Don't you have it in black?\nAssistant: I'm sorry. We don't have the small bag in black.\nWoman: I see. Then I'll take the white one, please.",
+      "zhHant": "店裡，女人和店員正在說話。\n女人要買哪一個包包？\n女：不好意思，請讓我看一下那個黑色的包包。\n店員：好的，請看。又大又耐用喔。\n女：不錯呢。可是有點重。有沒有更輕的？\n店員：那麼，這個小的怎麼樣？顏色有紅色和白色。\n女：很輕，不錯呢。沒有黑色的嗎？\n店員：不好意思，小的包包沒有黑色。\n女：這樣啊。那請給我白色的。"
+    },
+    "explain": {
+      "en": "The big black bag is too heavy ({重|おも}い). The small bag is light, but it does not come in black, only in red and white, and she says {白|しろ}いのをください (the white one, please). So she buys the small white bag; red is offered but she does not choose it.",
+      "zhHant": "大的黑色包包「{重|おも}い」（太重）所以不要。小的很輕，但沒有黑色，只有紅色和白色，最後她說「{白|しろ}いのをください」（請給我白色的）。所以買的是又小又白的包包；紅色雖然有，但她沒有選。"
+    }
+  },
+  {
+    "id": "n5-ls-010",
+    "format": "point",
+    "title": { "en": "Borrowing books", "zhHant": "借書" },
+    "setup": "{図書館|としょかん}で{女|おんな}の{学生|がくせい}と{図書館|としょかん}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}は{今日|きょう}、{本|ほん}を{何冊|なんさつ}{借|か}りますか。",
+    "script": [
+      { "speaker": "F", "ja": "すみません。この5{冊|さつ}を{借|か}りたいんですが。" },
+      { "speaker": "M", "ja": "すみません。{一人|ひとり}3{冊|さつ}までです。" },
+      { "speaker": "F", "ja": "そうですか。じゃ、この3{冊|さつ}をお{願|ねが}いします。" },
+      { "speaker": "M", "ja": "はい。あ、この{辞書|じしょ}は{借|か}りることができません。{図書館|としょかん}の{中|なか}で{使|つか}ってください。" },
+      { "speaker": "F", "ja": "わかりました。じゃ、{今日|きょう}は2{冊|さつ}だけ{借|か}ります。" },
+      { "speaker": "M", "ja": "はい、どうぞ。" }
+    ],
+    "options": ["2{冊|さつ}", "3{冊|さつ}", "4{冊|さつ}", "5{冊|さつ}"],
+    "answer": 0,
+    "translation": {
+      "en": "At a library, a female student and a librarian are talking.\nHow many books will the student borrow today?\nStudent: Excuse me. I'd like to borrow these 5 books.\nLibrarian: I'm sorry. It's up to 3 books per person.\nStudent: I see. Then these 3, please.\nLibrarian: All right. Oh, this dictionary can't be borrowed. Please use it inside the library.\nStudent: I understand. Then I'll borrow just 2 today.\nLibrarian: Here you are.",
+      "zhHant": "圖書館裡，女學生和館員正在說話。\n女學生今天要借幾本書？\n學生：不好意思，我想借這5本。\n館員：不好意思，一個人最多3本。\n學生：這樣啊。那麻煩這3本。\n館員：好的。啊，這本字典不能外借，請在圖書館裡面使用。\n學生：知道了。那今天只借2本。\n館員：好的，請拿。"
+    },
+    "explain": {
+      "en": "She wants 5, but one person may borrow only 3 ({一人|ひとり}3{冊|さつ}まで). Of the 3 she chooses, one is a dictionary that cannot be taken out, so she says 2{冊|さつ}だけ{借|か}ります (I'll borrow just 2). 4 is never mentioned.",
+      "zhHant": "她本來想借5本，但規定「{一人|ひとり}3{冊|さつ}まで」（一個人最多3本）。選好的3本裡有一本是不能外借的字典，所以她說「2{冊|さつ}だけ{借|か}ります」（只借2本）。對話裡沒有出現4本。"
+    }
+  },
+  {
+    "id": "n5-ls-011",
+    "format": "point",
+    "title": { "en": "Going to the pool", "zhHant": "去游泳池" },
+    "setup": "{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{二人|ふたり}はいつプールへ{行|い}きますか。",
+    "script": [
+      { "speaker": "M", "ja": "リンさん、{今週|こんしゅう}、{一緒|いっしょ}にプールへ{行|い}きませんか。" },
+      { "speaker": "F", "ja": "いいですね。いつですか。" },
+      { "speaker": "M", "ja": "{土曜日|どようび}はどうですか。" },
+      { "speaker": "F", "ja": "すみません、{土曜日|どようび}は{友達|ともだち}と{買|か}い{物|もの}に{行|い}きます。{金曜日|きんようび}の{夜|よる}はどうですか。" },
+      { "speaker": "M", "ja": "{金曜日|きんようび}は{夜|よる}まで{仕事|しごと}があるんです。{日曜日|にちようび}は{暇|ひま}ですか。" },
+      { "speaker": "F", "ja": "ええ、{日曜日|にちようび}は{暇|ひま}ですよ。" },
+      { "speaker": "M", "ja": "じゃ、その{日|ひ}にしましょう。" }
+    ],
+    "options": ["{金曜日|きんようび}", "{土曜日|どようび}", "{日曜日|にちようび}", "{月曜日|げつようび}"],
+    "answer": 2,
+    "translation": {
+      "en": "A man and a woman are talking.\nWhen will the two go to the pool?\nMan: Lin-san, won't you come to the pool with me this week?\nWoman: That sounds nice. When?\nMan: How about Saturday?\nWoman: Sorry, on Saturday I'm going shopping with a friend. How about Friday night?\nMan: On Friday I have work until night. Are you free on Sunday?\nWoman: Yes, I'm free on Sunday.\nMan: Then let's make it that day.",
+      "zhHant": "男人和女人正在說話。\n兩個人什麼時候去游泳池？\n男：林小姐，這個星期要不要一起去游泳池？\n女：好啊。什麼時候？\n男：星期六怎麼樣？\n女：不好意思，星期六我要和朋友去買東西。星期五晚上怎麼樣？\n男：星期五我要工作到晚上。星期日有空嗎？\n女：有，星期日有空喔。\n男：那就那一天吧。"
+    },
+    "explain": {
+      "en": "Saturday is out because the woman is going shopping, and Friday is out because the man works until night. The woman is free on Sunday, and the man says その{日|ひ}にしましょう (let's make it that day), which means Sunday. Monday is not mentioned.",
+      "zhHant": "星期六女人要去買東西，星期五男人要工作到晚上，所以都不行。女人星期日有空，男人說「その{日|ひ}にしましょう」（就那一天吧），指的就是星期日。對話裡沒有提到星期一。"
+    }
+  },
+  {
+    "id": "n5-ls-012",
+    "format": "point",
+    "title": { "en": "Tomorrow's school outing", "zhHant": "明天的校外活動" },
+    "setup": "{学校|がっこう}で{先生|せんせい}と{学生|がくせい}が{話|はな}しています。",
+    "question": "{学生|がくせい}は{明日|あした}{何時|なんじ}に{学校|がっこう}へ{来|き}ますか。",
+    "script": [
+      { "speaker": "M", "ja": "{明日|あした}はみんなでバスに{乗|の}って{山|やま}へ{行|い}きます。バスは9{時|じ}に{学校|がっこう}を{出|で}ます。" },
+      { "speaker": "F", "ja": "{先生|せんせい}、いつもと{同|おな}じ8{時|じ}{半|はん}に{来|き}ますか。" },
+      { "speaker": "M", "ja": "いいえ、{明日|あした}は8{時|じ}{半|はん}じゃなくてもいいです。バスの{時間|じかん}の15{分|ふん}{前|まえ}に{来|き}てください。" },
+      { "speaker": "F", "ja": "15{分|ふん}{前|まえ}ですね。わかりました。" }
+    ],
+    "options": ["8{時|じ}{半|はん}", "8{時|じ}45{分|ふん}", "9{時|じ}", "9{時|じ}15{分|ふん}"],
+    "answer": 1,
+    "translation": {
+      "en": "At school, a teacher and a student are talking.\nWhat time will the student come to school tomorrow?\nTeacher: Tomorrow we are all going to the mountain by bus. The bus leaves the school at 9 o'clock.\nStudent: Teacher, do we come at 8:30 as usual?\nTeacher: No, tomorrow it doesn't have to be 8:30. Please come 15 minutes before the bus time.\nStudent: 15 minutes before. I understand.",
+      "zhHant": "學校裡，老師和學生正在說話。\n學生明天幾點來學校？\n老師：明天大家一起搭公車去山上。公車9點從學校出發。\n學生：老師，和平常一樣8點半來嗎？\n老師：不用，明天不必8點半到。請在公車出發時間的15分鐘前來。\n學生：15分鐘前對吧。知道了。"
+    },
+    "explain": {
+      "en": "The bus leaves at 9 o'clock and the teacher says to come バスの{時間|じかん}の15{分|ふん}{前|まえ}に (15 minutes before the bus time), so the student comes at 8:45. 8:30 is the usual time, which the teacher says is not necessary tomorrow; 9:00 is when the bus leaves; at 9:15 the bus would already be gone.",
+      "zhHant": "公車9點出發，老師說「バスの{時間|じかん}の15{分|ふん}{前|まえ}に{来|き}てください」（請在公車時間的15分鐘前來），所以是8點45分。8點半是平常的時間，老師說明天不必那麼早；9點是公車出發的時間；9點15分公車已經開走了。"
+    }
+  },
+  {
+    "id": "n5-ls-013",
+    "format": "point",
+    "title": { "en": "Yesterday's party", "zhHant": "昨天的派對" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}は{昨日|きのう}、どうしてパーティーに{行|い}きませんでしたか。",
+    "script": [
+      { "speaker": "F", "ja": "{木村|きむら}さん、{昨日|きのう}のパーティーに{来|き}ませんでしたね。{仕事|しごと}が{忙|いそが}しかったんですか。" },
+      { "speaker": "M", "ja": "いいえ、{仕事|しごと}は5{時|じ}に{終|お}わりました。" },
+      { "speaker": "F", "ja": "じゃ、{病気|びょうき}でしたか。" },
+      { "speaker": "M", "ja": "いいえ、{元気|げんき}ですよ。{昨日|きのう}は{国|くに}から{母|はは}が{来|き}ましたから、{一緒|いっしょ}に{晩|ばん}ご{飯|はん}を{食|た}べたんです。" },
+      { "speaker": "F", "ja": "そうですか。それはよかったですね。" }
+    ],
+    "options": [
+      "お{母|かあ}さんが{来|き}たから",
+      "{仕事|しごと}が{忙|いそが}しかったから",
+      "{病気|びょうき}だったから",
+      "パーティーが{嫌|きら}いだから"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "At an office, a woman and a man are talking.\nWhy didn't the man go to the party yesterday?\nWoman: Kimura-san, you didn't come to the party yesterday. Were you busy with work?\nMan: No, work finished at 5 o'clock.\nWoman: Then were you ill?\nMan: No, I'm fine. My mother came from my home country yesterday, so we had dinner together.\nWoman: I see. That's nice.",
+      "zhHant": "公司裡，女人和男人正在說話。\n男人昨天為什麼沒有去派對？\n女：木村先生，昨天的派對你沒有來呢。是工作很忙嗎？\n男：不是，工作5點就結束了。\n女：那是生病了嗎？\n男：沒有，我很健康喔。昨天我媽媽從家鄉來了，所以我們一起吃了晚餐。\n女：這樣啊。那真是太好了。"
+    },
+    "explain": {
+      "en": "The woman guesses work and illness, but he denies both: work ended at 5 and he is well ({元気|げんき}ですよ). The real reason is {国|くに}から{母|はは}が{来|き}ましたから (because my mother came from my country). He says nothing about disliking parties.",
+      "zhHant": "女人猜是工作忙或生病，但男人都否定了：工作5點就結束，身體也「{元気|げんき}ですよ」（很好）。真正的原因是「{国|くに}から{母|はは}が{来|き}ましたから」（因為媽媽從家鄉來了）。他沒有說討厭派對。"
+    }
+  },
+  {
+    "id": "n5-ls-014",
+    "format": "point",
+    "title": { "en": "Summer holiday plans", "zhHant": "暑假的計畫" },
+    "setup": "{男|おとこ}の{学生|がくせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}は{今年|ことし}、{誰|だれ}と{旅行|りょこう}に{行|い}きますか。",
+    "script": [
+      { "speaker": "M", "ja": "{夏休|なつやす}みはどこかへ{行|い}きますか。" },
+      { "speaker": "F", "ja": "ええ、{海|うみ}へ{旅行|りょこう}に{行|い}きます。" },
+      { "speaker": "M", "ja": "いいですね。ご{両親|りょうしん}と{行|い}きますか。" },
+      { "speaker": "F", "ja": "いいえ。{去年|きょねん}は{両親|りょうしん}と{行|い}きましたが、{今年|ことし}は{父|ちち}も{母|はは}も{忙|いそが}しいんです。" },
+      { "speaker": "M", "ja": "じゃ、{友達|ともだち}と{行|い}きますか。" },
+      { "speaker": "F", "ja": "{友達|ともだち}はみんな{夏休|なつやす}みに{国|くに}へ{帰|かえ}ります。ですから、{姉|あね}と{二人|ふたり}で{行|い}きます。" }
+    ],
+    "options": [
+      "{一人|ひとり}で{行|い}きます",
+      "{両親|りょうしん}と{行|い}きます",
+      "{友達|ともだち}と{行|い}きます",
+      "お{姉|ねえ}さんと{行|い}きます"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "A male student and a female student are talking.\nWho will the female student travel with this year?\nMan: Are you going anywhere in the summer holidays?\nWoman: Yes, I'm going on a trip to the sea.\nMan: That's nice. Are you going with your parents?\nWoman: No. Last year I went with my parents, but this year both my father and my mother are busy.\nMan: Then are you going with friends?\nWoman: My friends are all going back to their home countries in the summer holidays. So I'm going with my older sister, just the two of us.",
+      "zhHant": "男學生和女學生正在說話。\n女學生今年要和誰去旅行？\n男：暑假要去什麼地方嗎？\n女：要，我要去海邊旅行。\n男：真好。和父母一起去嗎？\n女：不是。去年是和父母去的，但今年爸爸和媽媽都很忙。\n男：那是和朋友去嗎？\n女：朋友暑假都要回國。所以我和姊姊兩個人去。"
+    },
+    "explain": {
+      "en": "She went with her parents last year, but this year they are busy, and her friends are all going home. She says {姉|あね}と{二人|ふたり}で{行|い}きます: {姉|あね} is how you call your own older sister (お{姉|ねえ}さん in the option). Since the two of them go together, she is not going alone.",
+      "zhHant": "去年是和父母去的，但今年父母很忙；朋友也都要回國。她說「{姉|あね}と{二人|ふたり}で{行|い}きます」（和姊姊兩個人去），「{姉|あね}」是稱呼自己的姊姊，也就是選項裡的「お{姉|ねえ}さん」。既然是兩個人去，就不是一個人去。"
+    }
+  },
+  {
+    "id": "n5-ls-015",
+    "format": "point",
+    "title": { "en": "Buying stamps", "zhHant": "買郵票" },
+    "setup": "{郵便局|ゆうびんきょく}で{男|おとこ}の{人|ひと}と{郵便局|ゆうびんきょく}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}は{切手|きって}を{何枚|なんまい}{買|か}いますか。",
+    "script": [
+      { "speaker": "M", "ja": "すみません。{手紙|てがみ}の{切手|きって}を5{枚|まい}ください。" },
+      { "speaker": "F", "ja": "はい、5{枚|まい}ですね。" },
+      { "speaker": "M", "ja": "あ、それから、はがきの{切手|きって}も3{枚|まい}お{願|ねが}いします。" },
+      { "speaker": "F", "ja": "はい。{全部|ぜんぶ}で8{枚|まい}ですね。" },
+      { "speaker": "M", "ja": "あ、すみません。はがきは2{枚|まい}だけでした。はがきの{切手|きって}は2{枚|まい}でいいです。" },
+      { "speaker": "F", "ja": "わかりました。{手紙|てがみ}のが5{枚|まい}、はがきのが2{枚|まい}ですね。" }
+    ],
+    "options": ["2{枚|まい}", "5{枚|まい}", "7{枚|まい}", "8{枚|まい}"],
+    "answer": 2,
+    "translation": {
+      "en": "At a post office, a man and a member of the post office staff are talking.\nHow many stamps will the man buy?\nMan: Excuse me. Five stamps for letters, please.\nStaff: Certainly, five.\nMan: Oh, and three stamps for postcards as well, please.\nStaff: Certainly. That's eight altogether.\nMan: Oh, sorry. I had only two postcards. Two postcard stamps will do.\nStaff: All right. Five for letters and two for postcards.",
+      "zhHant": "郵局裡，男人和郵局人員正在說話。\n男人要買幾張郵票？\n男：不好意思，請給我5張寄信用的郵票。\n郵局人員：好的，5張。\n男：啊，還有，明信片用的郵票也麻煩給我3張。\n郵局人員：好的，一共8張對吧。\n男：啊，不好意思，明信片只有2張。明信片的郵票2張就好。\n郵局人員：知道了。信的5張，明信片的2張。"
+    },
+    "explain": {
+      "en": "He asks for 5 letter stamps and 3 postcard stamps (8 altogether), then corrects the postcard stamps to 2: はがきの{切手|きって}は2{枚|まい}でいいです. 5 + 2 = 7 stamps. 8 is the total before the correction, and 5 and 2 are each only part of what he buys.",
+      "zhHant": "他先要5張信用的郵票，又加了3張明信片用的，一共8張；但後來改口說「はがきの{切手|きって}は2{枚|まい}でいいです」（明信片的郵票2張就好）。5張加2張，一共7張。8張是更正之前的數量，5張和2張都只是其中一部分。"
+    }
+  }
+]

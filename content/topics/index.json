@@ -1,0 +1,355 @@
+[
+  {
+    "id": "pronunciation",
+    "group": "foundations",
+    "module": 2,
+    "ja": "{発音|はつおん}",
+    "title": {
+      "en": "Pronunciation",
+      "zhHant": "發音"
+    },
+    "summary": {
+      "en": "Long vowels, the small っ, ん, whispered vowels and the basics of pitch accent.",
+      "zhHant": "長音、促音「っ」、撥音「ん」、母音無聲化，以及高低重音的基礎。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "sentence-basics",
+    "group": "foundations",
+    "module": 3,
+    "ja": "{文|ぶん}の{基本|きほん}",
+    "title": {
+      "en": "Sentence basics",
+      "zhHant": "句子的基本"
+    },
+    "summary": {
+      "en": "Word order, です and だ, and when to use the polite style or the plain style.",
+      "zhHant": "語順、「です」與「だ」，以及禮貌體和普通體的使用時機。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "particles",
+    "group": "core",
+    "module": 6,
+    "ja": "{助詞|じょし}",
+    "title": {
+      "en": "Particles",
+      "zhHant": "助詞"
+    },
+    "summary": {
+      "en": "Every particle and its uses, with the pairs that are easy to mix up: は and が, に and で, に and へ.",
+      "zhHant": "每個助詞的用法，以及容易混淆的組合：「は」和「が」、「に」和「で」、「に」和「へ」。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "numbers",
+    "group": "core",
+    "module": 7,
+    "ja": "{数字|すうじ}と{助数詞|じょすうし}",
+    "title": {
+      "en": "Numbers and counters",
+      "zhHant": "數字與量詞"
+    },
+    "summary": {
+      "en": "Numbers, counters and their sound changes, dates, days of the month, time, ages and money.",
+      "zhHant": "數字、量詞與音變，日期、每月的日子、時間、年齡和金額。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "kosoado",
+    "group": "core",
+    "module": 8,
+    "ja": "こそあど",
+    "title": {
+      "en": "こそあど words",
+      "zhHant": "「こそあど」指示詞"
+    },
+    "summary": {
+      "en": "これ, それ, あれ, どれ and their relatives: pointing at things, places, directions and kinds.",
+      "zhHant": "「これ、それ、あれ、どれ」系列：指東西、地點、方向和種類的說法。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "question-words",
+    "group": "core",
+    "module": 8,
+    "ja": "{疑問詞|ぎもんし}",
+    "title": {
+      "en": "Question words",
+      "zhHant": "疑問詞"
+    },
+    "summary": {
+      "en": "What, who, when, where, why, how and how many, and what they become with か and も.",
+      "zhHant": "什麼、誰、何時、哪裡、為什麼、怎麼、多少，以及加上「か」「も」之後的意思。"
+    },
+    "levels": [
+      "N5",
+      "N4"
+    ]
+  },
+  {
+    "id": "conjunctions",
+    "group": "core",
+    "module": 8,
+    "ja": "{接続詞|せつぞくし}",
+    "title": {
+      "en": "Conjunctions",
+      "zhHant": "接續詞"
+    },
+    "summary": {
+      "en": "Words that join sentences: adding, contrasting, giving reasons and results, changing the subject.",
+      "zhHant": "連接句子的詞：補充、轉折、原因與結果、轉換話題。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "ending-particles",
+    "group": "core",
+    "module": 8,
+    "ja": "{終助詞|しゅうじょし}",
+    "title": {
+      "en": "Sentence-ending particles",
+      "zhHant": "終助詞（句尾語氣詞）"
+    },
+    "summary": {
+      "en": "ね, よ, よね, か, かな and the others that show how the speaker feels about what is said.",
+      "zhHant": "「ね、よ、よね、か、かな」等，用來表達說話者語氣的句尾助詞。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "giving-receiving",
+    "group": "core",
+    "module": 9,
+    "ja": "{授受表現|じゅじゅひょうげん}",
+    "title": {
+      "en": "Giving and receiving",
+      "zhHant": "授受表現（給與收）"
+    },
+    "summary": {
+      "en": "あげる, くれる and もらう, their polite and humble versions, and the て-forms for favours.",
+      "zhHant": "「あげる、くれる、もらう」，其敬語和謙讓的說法，以及表示幫忙的「て形」用法。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "transitivity",
+    "group": "core",
+    "module": 10,
+    "ja": "{自動詞|じどうし}と{他動詞|たどうし}",
+    "title": {
+      "en": "Transitive and intransitive verbs",
+      "zhHant": "自動詞與他動詞"
+    },
+    "summary": {
+      "en": "Verb pairs such as {開|あ}く and {開|あ}ける, which particle each takes, and てある compared with ている.",
+      "zhHant": "像「{開|あ}く」和「{開|あ}ける」這樣成對的動詞、各自搭配的助詞，以及「てある」和「ている」的比較。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "keigo",
+    "group": "core",
+    "module": 11,
+    "ja": "{敬語|けいご}",
+    "title": {
+      "en": "Keigo (honorific language)",
+      "zhHant": "敬語"
+    },
+    "summary": {
+      "en": "Polite, respectful and humble language, the special verbs, and set phrases for work, e-mail and the phone.",
+      "zhHant": "丁寧語、尊敬語和謙讓語，特殊敬語動詞，以及職場、電子郵件和電話的固定說法。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "casual",
+    "group": "core",
+    "module": 12,
+    "ja": "{話|はな}し{言葉|ことば}",
+    "title": {
+      "en": "Casual speech",
+      "zhHant": "口語與縮約形"
+    },
+    "summary": {
+      "en": "How friends really talk: dropped particles, contractions such as ちゃう and なきゃ, and spoken style compared with written style.",
+      "zhHant": "朋友之間實際的說法：省略助詞、「ちゃう」「なきゃ」等縮約形，以及口語和書面語的差別。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2"
+    ]
+  },
+  {
+    "id": "onomatopoeia",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{擬音語|ぎおんご}・{擬態語|ぎたいご}",
+    "title": {
+      "en": "Onomatopoeia",
+      "zhHant": "擬聲語、擬態語"
+    },
+    "summary": {
+      "en": "Sound words and manner words such as ぺこぺこ and ゆっくり, grouped by what they describe.",
+      "zhHant": "像「ぺこぺこ」「ゆっくり」這類形容聲音和狀態的詞，依描述的對象分類。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "idioms",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{慣用句|かんようく}",
+    "title": {
+      "en": "Idioms and set phrases",
+      "zhHant": "慣用句與固定搭配"
+    },
+    "summary": {
+      "en": "Fixed combinations of words whose meaning you cannot guess from the parts.",
+      "zhHant": "固定搭配的說法，意思往往無法從字面直接推測。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "proverbs",
+    "group": "expressions",
+    "module": 13,
+    "ja": "ことわざ",
+    "title": {
+      "en": "Proverbs",
+      "zhHant": "諺語"
+    },
+    "summary": {
+      "en": "Well-known Japanese sayings, what they literally say and when people use them.",
+      "zhHant": "常見的日本諺語：字面的意思，以及實際使用的場合。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "yojijukugo",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{四字熟語|よじじゅくご}",
+    "title": {
+      "en": "Four-character idioms",
+      "zhHant": "四字熟語"
+    },
+    "summary": {
+      "en": "Four-kanji compounds for N2 and N1, with the ones that differ from Chinese four-character idioms.",
+      "zhHant": "N2、N1 的四字熟語，並說明和中文成語不同的地方。"
+    },
+    "levels": [
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "loanwords",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{外来語|がいらいご}",
+    "title": {
+      "en": "Loanwords that changed meaning",
+      "zhHant": "意思改變的外來語"
+    },
+    "summary": {
+      "en": "Katakana words that do not mean what the original word means, such as マンション and スマート.",
+      "zhHant": "意思和原文不同的片假名詞，例如「マンション」「スマート」。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "confusables",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{紛|まぎ}らわしい{言葉|ことば}",
+    "title": {
+      "en": "Easily confused words",
+      "zhHant": "容易混淆的詞"
+    },
+    "summary": {
+      "en": "Words that sound the same, kanji that look alike, and near-synonyms with different uses.",
+      "zhHant": "同音詞、長得很像的漢字，以及意思相近但用法不同的詞。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ]
+  }
+]

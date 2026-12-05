@@ -1,0 +1,104 @@
+[
+  {
+    "id": "n5-ls-016",
+    "format": "utterance",
+    "title": { "en": "Leaving the office", "zhHant": "下班的時候" },
+    "setup": "{仕事|しごと}が{終|お}わりました。{会社|かいしゃ}の{人|ひと}はまだ{働|はたら}いていますが、{先|さき}に{帰|かえ}ります。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["お{先|さき}に{失礼|しつれい}します。", "おかえりなさい。", "いらっしゃいませ。"],
+    "answer": 0,
+    "translation": {
+      "en": "Your work is finished. Your colleagues are still working, but you are going home first. What do you say?\n1. Excuse me for leaving before you.\n2. Welcome home.\n3. Welcome. (said to customers)",
+      "zhHant": "工作做完了。公司的同事還在工作，但你要先回家。這時候要說什麼？\n1. 我先告辭了。\n2. 你回來了。\n3. 歡迎光臨。"
+    },
+    "explain": {
+      "en": "お{先|さき}に{失礼|しつれい}します is the set phrase for leaving before others. おかえりなさい is said to someone who has just come home, and いらっしゃいませ is how shop staff greet a customer.",
+      "zhHant": "比別人先離開時說「お{先|さき}に{失礼|しつれい}します」。「おかえりなさい」是對剛回到家的人說的；「いらっしゃいませ」是店員迎接客人的話。"
+    }
+  },
+  {
+    "id": "n5-ls-017",
+    "format": "utterance",
+    "title": { "en": "Nothing to write with", "zhHant": "沒有筆" },
+    "setup": "{教室|きょうしつ}で{書|か}くものがありません。{隣|となり}の{人|ひと}のペンを{使|つか}いたいです。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["ペンを{借|か}りてください。", "ペンを{貸|か}してください。", "ペンを{貸|か}しましょうか。"],
+    "answer": 1,
+    "translation": {
+      "en": "You are in the classroom and have nothing to write with. You want to use the pen of the person next to you. What do you say?\n1. Please borrow a pen.\n2. Please lend me a pen.\n3. Shall I lend you a pen?",
+      "zhHant": "在教室裡沒有可以寫字的東西，想用旁邊的人的筆。這時候要說什麼？\n1. 請你去借筆。\n2. 請借我筆。\n3. 要我借你筆嗎？"
+    },
+    "explain": {
+      "en": "{貸|か}す is to lend and {借|か}りる is to borrow. You want the other person to lend, so ペンを{貸|か}してください is right. {借|か}りてください tells the other person to borrow one, and {貸|か}しましょうか is what the person who has a pen offers.",
+      "zhHant": "「{貸|か}す」是『借出』，「{借|か}りる」是『借入』。希望對方把筆借給自己，所以說「ペンを{貸|か}してください」。「{借|か}りてください」是叫對方去借；「{貸|か}しましょうか」則是有筆的人主動說要借給別人。"
+    }
+  },
+  {
+    "id": "n5-ls-018",
+    "format": "utterance",
+    "title": { "en": "A watch in a shop", "zhHant": "店裡的手錶" },
+    "setup": "{店|みせ}にいい{時計|とけい}があります。{近|ちか}くでよく{見|み}たいです。{店|みせ}の{人|ひと}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["その{時計|とけい}を{見|み}てください。", "その{時計|とけい}を{見|み}ましょうか。", "その{時計|とけい}を{見|み}せてください。"],
+    "answer": 2,
+    "translation": {
+      "en": "There is a nice watch in a shop. You want to look at it closely. What do you say to the shop assistant?\n1. Please look at that watch.\n2. Shall I look at that watch?\n3. Please show me that watch.",
+      "zhHant": "店裡有一支不錯的手錶，想靠近仔細看。這時候要對店員說什麼？\n1. 請你看那支手錶。\n2. 要我看看那支手錶嗎？\n3. 請讓我看那支手錶。"
+    },
+    "explain": {
+      "en": "{見|み}せる means to show. You ask the assistant to show it to you: {見|み}せてください. {見|み}てください asks the assistant to look at it, and {見|み}ましょうか offers to look at it yourself.",
+      "zhHant": "「{見|み}せる」是『給別人看』，請店員拿給自己看要說「{見|み}せてください」。「{見|み}てください」是請對方看；「{見|み}ましょうか」是提議由自己來看。"
+    }
+  },
+  {
+    "id": "n5-ls-019",
+    "format": "utterance",
+    "title": { "en": "On the train", "zhHant": "在電車上" },
+    "setup": "{電車|でんしゃ}で{座|すわ}っています。{前|まえ}におばあさんが{立|た}っています。{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["ここに{座|すわ}ってもいいですか。", "どうぞ、{座|すわ}ってください。", "すみません、{立|た}ってください。"],
+    "answer": 1,
+    "translation": {
+      "en": "You are sitting on a train. An elderly woman is standing in front of you. What do you say?\n1. May I sit here?\n2. Please, have a seat.\n3. Excuse me, please stand up.",
+      "zhHant": "你坐在電車上，前面站著一位老奶奶。這時候要說什麼？\n1. 我可以坐這裡嗎？\n2. 請坐。\n3. 不好意思，請站起來。"
+    },
+    "explain": {
+      "en": "You offer your seat with どうぞ、{座|すわ}ってください. {座|すわ}ってもいいですか asks permission to sit down yourself, but you are already sitting. {立|た}ってください would tell the woman, who is already standing, to stand up.",
+      "zhHant": "讓座時說「どうぞ、{座|すわ}ってください」。「{座|すわ}ってもいいですか」是自己想坐下時徵求同意，但你已經坐著了。「{立|た}ってください」是叫人站起來，而老奶奶本來就站著。"
+    }
+  },
+  {
+    "id": "n5-ls-020",
+    "format": "utterance",
+    "title": { "en": "A friend who looks unwell", "zhHant": "看起來不舒服的朋友" },
+    "setup": "{友達|ともだち}の{顔|かお}が{赤|あか}いです。{元気|げんき}もありません。{友達|ともだち}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["どうしましたか。", "どういたしまして。", "どうぞよろしく。"],
+    "answer": 0,
+    "translation": {
+      "en": "Your friend's face is red, and your friend has no energy. What do you say to your friend?\n1. What's the matter?\n2. You're welcome.\n3. Nice to meet you.",
+      "zhHant": "朋友的臉很紅，也沒有精神。這時候要對朋友說什麼？\n1. 你怎麼了？\n2. 不客氣。\n3. 請多指教。"
+    },
+    "explain": {
+      "en": "どうしましたか asks what is wrong when someone looks unwell. どういたしまして is the reply to thanks, and どうぞよろしく is said when you meet someone for the first time.",
+      "zhHant": "看到對方不舒服的樣子，用「どうしましたか」詢問怎麼了。「どういたしまして」是別人道謝時的回答；「どうぞよろしく」是初次見面時說的話。"
+    }
+  },
+  {
+    "id": "n5-ls-021",
+    "format": "utterance",
+    "title": { "en": "Leaving home in the morning", "zhHant": "早上出門" },
+    "setup": "{朝|あさ}、{家|いえ}を{出|で}て{学校|がっこう}へ{行|い}きます。{家族|かぞく}に{何|なん}と{言|い}いますか。",
+    "script": [],
+    "options": ["ただいま。", "いってらっしゃい。", "いってきます。"],
+    "answer": 2,
+    "translation": {
+      "en": "In the morning you leave home to go to school. What do you say to your family?\n1. I'm home.\n2. Have a good day. (said to the person leaving)\n3. I'm off.",
+      "zhHant": "早上要出門去學校。這時候要對家人說什麼？\n1. 我回來了。\n2. 路上小心。\n3. 我出門了。"
+    },
+    "explain": {
+      "en": "The person who leaves says いってきます. いってらっしゃい is what the family says to the person who is leaving, and ただいま is said when you come back home.",
+      "zhHant": "出門的人說「いってきます」。「いってらっしゃい」是留在家裡的人對出門的人說的；「ただいま」是回到家時說的。"
+    }
+  }
+]

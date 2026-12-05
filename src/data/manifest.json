@@ -2,8 +2,14 @@
   "generatedAt": "2026-12-05",
   "sources": {
     "jmdictVersion": "3.6.2",
-    "jmdictDate": "2026-11-30"
+    "jmdictDate": "2026-11-30",
+    "kanjidicVersion": "3.6.2",
+    "kanjidicDate": "2026-11-30",
+    "kanjivgRelease": "20260714"
   },
+  "done": [
+    "N5"
+  ],
   "levels": [
     {
       "level": "N5",
@@ -11,7 +17,92 @@
       "vocabLessons": 36,
       "grammar": 84,
       "grammarLessons": 14,
-      "checkpoint": true
+      "checkpoint": true,
+      "kanji": 79,
+      "kanjiLessons": 8,
+      "reading": {
+        "short": 4,
+        "medium": 3,
+        "info": 2,
+        "cloze": 2
+      },
+      "listening": {
+        "task": 8,
+        "point": 7,
+        "utterance": 6,
+        "quick": 8
+      },
+      "topics": {
+        "pronunciation": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "sentence-basics": {
+          "sections": 7,
+          "quiz": 16
+        },
+        "particles": {
+          "sections": 16,
+          "quiz": 29
+        },
+        "numbers": {
+          "sections": 12,
+          "quiz": 30
+        },
+        "kosoado": {
+          "sections": 6,
+          "quiz": 12
+        },
+        "question-words": {
+          "sections": 6,
+          "quiz": 16
+        },
+        "conjunctions": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "ending-particles": {
+          "sections": 6,
+          "quiz": 13
+        },
+        "giving-receiving": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "transitivity": {
+          "sections": 4,
+          "quiz": 14
+        },
+        "keigo": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "casual": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "onomatopoeia": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "idioms": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "proverbs": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "loanwords": {
+          "sections": 4,
+          "quiz": 13
+        },
+        "confusables": {
+          "sections": 5,
+          "quiz": 16
+        }
+      },
+      "path": 88
     },
     {
       "level": "N4",
@@ -19,7 +110,13 @@
       "vocabLessons": 0,
       "grammar": 0,
       "grammarLessons": 0,
-      "checkpoint": false
+      "checkpoint": false,
+      "kanji": 0,
+      "kanjiLessons": 0,
+      "reading": {},
+      "listening": {},
+      "topics": {},
+      "path": 0
     },
     {
       "level": "N3",
@@ -27,7 +124,13 @@
       "vocabLessons": 0,
       "grammar": 0,
       "grammarLessons": 0,
-      "checkpoint": false
+      "checkpoint": false,
+      "kanji": 0,
+      "kanjiLessons": 0,
+      "reading": {},
+      "listening": {},
+      "topics": {},
+      "path": 0
     },
     {
       "level": "N2",
@@ -35,7 +138,13 @@
       "vocabLessons": 0,
       "grammar": 0,
       "grammarLessons": 0,
-      "checkpoint": false
+      "checkpoint": false,
+      "kanji": 0,
+      "kanjiLessons": 0,
+      "reading": {},
+      "listening": {},
+      "topics": {},
+      "path": 0
     },
     {
       "level": "N1",
@@ -43,7 +152,13 @@
       "vocabLessons": 0,
       "grammar": 0,
       "grammarLessons": 0,
-      "checkpoint": false
+      "checkpoint": false,
+      "kanji": 0,
+      "kanjiLessons": 0,
+      "reading": {},
+      "listening": {},
+      "topics": {},
+      "path": 0
     }
   ]
 }

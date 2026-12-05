@@ -1,0 +1,552 @@
+{
+  "topic": "sentence-basics",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "word-order",
+      "title": { "en": "Word order: the verb comes last", "zhHant": "語順：動詞放在最後" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A Japanese sentence ends with its predicate: a verb, an adjective, or a noun followed by です. Everything else comes before it. English says \"I drink coffee\"; Japanese says {私|わたし}はコーヒーを{飲|の}みます, literally \"I coffee drink\".",
+            "zhHant": "日語的句子以述語結尾：動詞、形容詞，或是名詞加「です」，其他成分都放在述語前面。中文說『我喝咖啡』，日語說「{私|わたし}はコーヒーを{飲|の}みます」，順序是『我、咖啡、喝』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Each noun is followed by a particle that shows its role: は marks the topic, を the object, に a time or a destination, で the place where something is done. Because the particles carry this information, the phrases in front of the verb can change places and the meaning stays the same. A common order is topic, time, place, object, verb, but only the verb has a fixed position.",
+            "zhHant": "名詞後面會接助詞，用來表示它在句子裡的角色：「は」表示主題，「を」表示受詞，「に」表示時間或目的地，「で」表示動作發生的地點。因為角色是由助詞標示的，動詞前面的各個成分即使調換位置，意思也不變。常見的順序是『主題、時間、地點、受詞、動詞』，但只有動詞的位置是固定的。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{私|わたし}は{毎朝|まいあさ}コーヒーを{飲|の}みます。", "en": "I drink coffee every morning.", "zhHant": "我每天早上喝咖啡。" },
+            { "ja": "{明日|あした}{友達|ともだち}と{映画|えいが}を{見|み}ます。", "en": "I'm going to watch a film with a friend tomorrow.", "zhHant": "明天要和朋友看電影。" },
+            {
+              "ja": "{図書館|としょかん}で{本|ほん}を{読|よ}みます。",
+              "en": "I read books in the library.",
+              "zhHant": "在圖書館看書。",
+              "note": {
+                "en": "{本|ほん}を{図書館|としょかん}で{読|よ}みます means the same: で still marks the place and を still marks the object.",
+                "zhHant": "說成「{本|ほん}を{図書館|としょかん}で{読|よ}みます」意思也一樣：「で」仍然表示地點，「を」仍然表示受詞。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-01",
+          "ask": { "en": "Which sentence has the correct word order?", "zhHant": "哪一句的語順正確？" },
+          "options": [
+            "{私|わたし}は{水|みず}を{飲|の}みます。",
+            "{私|わたし}は{飲|の}みますを{水|みず}。",
+            "は{私|わたし}を{水|みず}{飲|の}みます。",
+            "{私|わたし}は{水|みず}{飲|の}みますを。"
+          ],
+          "answer": 0,
+          "translation": { "en": "I drink water.", "zhHant": "我喝水。" },
+          "explain": {
+            "en": "The verb closes the sentence, and each particle comes right after its noun: {私|わたし}は, {水|みず}を. A particle never stands before its noun or after the verb.",
+            "zhHant": "動詞放在句尾，助詞緊接在名詞後面：「{私|わたし}は」「{水|みず}を」。助詞不會出現在名詞前面，也不會放在動詞後面。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-02",
+          "ask": {
+            "en": "Compare {公園|こうえん}で{犬|いぬ}と{遊|あそ}びます。 and {犬|いぬ}と{公園|こうえん}で{遊|あそ}びます。 Which statement is true?",
+            "zhHant": "比較「{公園|こうえん}で{犬|いぬ}と{遊|あそ}びます。」和「{犬|いぬ}と{公園|こうえん}で{遊|あそ}びます。」，哪一個說明正確？"
+          },
+          "options": [
+            { "en": "They mean the same: the particles show each role, so the order can change.", "zhHant": "意思相同：角色由助詞表示，所以順序可以調換。" },
+            { "en": "The second sentence is wrong because the place must come first.", "zhHant": "第二句是錯的，因為地點一定要放在最前面。" },
+            { "en": "In the second sentence the dog is the place.", "zhHant": "第二句裡，狗變成了地點。" },
+            { "en": "The second sentence is a question.", "zhHant": "第二句是疑問句。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "で marks the place and と marks the companion wherever the phrases stand. Both sentences mean \"I play with the dog in the park\".",
+            "zhHant": "不管放在哪裡，「で」都表示地點，「と」都表示一起做的對象。兩句都是『在公園和狗玩』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "topic-comment",
+      "title": { "en": "Topic and comment; leaving out what is obvious", "zhHant": "主題與說明；省略已知的部分" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many sentences have the shape \"topic + comment\": は announces what the sentence is about, and the rest says something about it. The topic is often the person who does the action, but it can also be a time, a place or a thing. {今日|きょう}は{学校|がっこう}に{行|い}きません is \"As for today, (I) am not going to school\".",
+            "zhHant": "很多句子是『主題＋說明』的結構：先用「は」點出這句話要談什麼，後面再加以說明。主題常常是做動作的人，但也可以是時間、地點或東西。「{今日|きょう}は{学校|がっこう}に{行|い}きません」的意思是『今天（我）不去學校』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Anything the listener can already work out is normally left out, above all {私|わたし} and あなた. Starting every sentence with {私|わたし}は sounds unnatural, and あなた can sound cold or too direct; use the person's name with さん instead. When no subject is stated, a statement is usually about the speaker and a question is usually about the listener.",
+            "zhHant": "對方已經知道的部分通常會省略，尤其是「{私|わたし}」和「あなた」。每一句都用「{私|わたし}は」開頭很不自然；「あなた」聽起來可能冷淡或太直接，稱呼對方時改用姓名加「さん」。沒有說出主語時，敘述句多半是在說自己，疑問句多半是在問對方。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{田中|たなか}さんは{学生|がくせい}ですか。", "en": "Tanaka-san, are you a student?", "zhHant": "田中小姐是學生嗎？" },
+            { "speaker": "B", "ja": "はい、{学生|がくせい}です。", "en": "Yes, I am.", "zhHant": "是的，我是學生。" },
+            { "speaker": "A", "ja": "{毎日|まいにち}{大学|だいがく}に{行|い}きますか。", "en": "Do you go to university every day?", "zhHant": "每天都去大學嗎？" },
+            { "speaker": "B", "ja": "いいえ、{火曜日|かようび}は{行|い}きません。", "en": "No, I don't go on Tuesdays.", "zhHant": "不，星期二不去。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-03",
+          "ask": { "en": "Choose the most natural reply.", "zhHant": "請選出最自然的回答。" },
+          "ja": "{昨日|きのう}、{何|なに}を{食|た}べましたか。",
+          "options": [
+            "カレーを{食|た}べました。",
+            "あなたはカレーを{食|た}べました。",
+            "カレーが{食|た}べます。",
+            "カレーです{食|た}べました。"
+          ],
+          "answer": 0,
+          "translation": { "en": "What did you eat yesterday?", "zhHant": "你昨天吃了什麼？" },
+          "explain": {
+            "en": "The question is clearly about the listener, so the reply simply leaves out {私|わたし}は. あなたは… would mean \"you ate curry\", and the other two are not grammatical.",
+            "zhHant": "問的顯然是對方，所以回答時直接省略「{私|わたし}は」。用「あなたは…」會變成『你吃了咖哩』，另外兩句則不合文法。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-04",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{日曜日|にちようび}は{働|はたら}きません。",
+          "options": [
+            { "en": "I don't work on Sundays.", "zhHant": "我星期天不工作。" },
+            { "en": "I work only on Sundays.", "zhHant": "我只有星期天工作。" },
+            { "en": "I didn't work last Sunday.", "zhHant": "我上星期天沒有工作。" },
+            { "en": "Do you work on Sundays?", "zhHant": "你星期天工作嗎？" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "は makes {日曜日|にちようび} the topic: \"as for Sunday, (I) don't work\". The subject \"I\" is left out. 〜ません is negative but not past, and without か it is not a question.",
+            "zhHant": "「は」把「{日曜日|にちようび}」當作主題：『說到星期天，（我）不工作』，主語『我』被省略了。「〜ません」是否定但不是過去式；句尾沒有「か」，所以也不是疑問句。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modifiers",
+      "title": { "en": "Describing words come before the noun", "zhHant": "修飾語放在名詞前面" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Whatever describes a noun stands in front of it: an adjective, another noun with の, or a word like この or あの. English sometimes puts the description after the noun (\"the book on the desk\"), but Japanese never does: {机|つくえ}の{上|うえ}の{本|ほん}. An い-adjective goes directly before the noun, a な-adjective needs な, and a noun needs の.",
+            "zhHant": "修飾名詞的詞一律放在名詞前面：形容詞、名詞加「の」，或是「この」「あの」這類詞。這一點和中文相同，例如「{机|つくえ}の{上|うえ}の{本|ほん}」就是『桌子上的書』。要注意接法：「い」形容詞直接接名詞，「な」形容詞要加「な」，名詞要加「の」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Describing word", "zhHant": "修飾語" },
+            { "en": "Noun", "zhHant": "名詞" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{大|おお}きい", "{犬|いぬ}", { "en": "a big dog", "zhHant": "大狗" }],
+            ["{静|しず}かな", "{部屋|へや}", { "en": "a quiet room", "zhHant": "安靜的房間" }],
+            ["{私|わたし}の", "かばん", { "en": "my bag", "zhHant": "我的包包" }],
+            ["{日本語|にほんご}の", "{先生|せんせい}", { "en": "a teacher of Japanese", "zhHant": "日語老師" }],
+            ["あの", "{建物|たてもの}", { "en": "that building over there", "zhHant": "那棟建築物" }],
+            ["{机|つくえ}の{上|うえ}の", "{本|ほん}", { "en": "the book on the desk", "zhHant": "桌子上的書" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Words that describe a verb or an adjective, such as とても, よく, {少|すこ}し and ゆっくり, also come before the word they describe: とても{高|たか}いです, ゆっくり{話|はな}します.",
+            "zhHant": "修飾動詞或形容詞的副詞，例如「とても」「よく」「{少|すこ}し」「ゆっくり」，也放在被修飾的詞前面：「とても{高|たか}いです」「ゆっくり{話|はな}します」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "これは{友達|ともだち}の{新|あたら}しい{車|くるま}です。", "en": "This is my friend's new car.", "zhHant": "這是朋友的新車。" },
+            { "ja": "{駅|えき}の{前|まえ}に{有名|ゆうめい}なレストランがあります。", "en": "There is a famous restaurant in front of the station.", "zhHant": "車站前面有一家有名的餐廳。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-05",
+          "ask": { "en": "Which phrase means \"the book on the desk\"?", "zhHant": "哪一個是『桌子上的書』？" },
+          "options": [
+            "{机|つくえ}の{上|うえ}の{本|ほん}",
+            "{本|ほん}の{上|うえ}の{机|つくえ}",
+            "{本|ほん}の{机|つくえ}の{上|うえ}",
+            "{上|うえ}の{本|ほん}の{机|つくえ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The noun being described comes last, so the phrase must end in {本|ほん}. {本|ほん}の{上|うえ}の{机|つくえ} would be \"the desk on the book\".",
+            "zhHant": "被修飾的名詞放在最後，所以要以「{本|ほん}」結尾。「{本|ほん}の{上|うえ}の{机|つくえ}」會變成『書上面的桌子』。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-06",
+          "ja": "{静|しず}か（　）{公園|こうえん}を{散歩|さんぽ}します。",
+          "options": ["な", "の", "い", "を"],
+          "answer": 0,
+          "translation": { "en": "I take a walk in a quiet park.", "zhHant": "我在安靜的公園散步。" },
+          "explain": {
+            "en": "{静|しず}か is a な-adjective, so it needs な before a noun. の joins two nouns, and い belongs only to い-adjectives.",
+            "zhHant": "「{静|しず}か」是「な」形容詞，接名詞時要加「な」。「の」用來連接兩個名詞，「い」只出現在「い」形容詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "desu-da",
+      "title": { "en": "です and だ", "zhHant": "「です」和「だ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "です ends a sentence whose predicate is a noun or a な-adjective, and makes it polite: {学生|がくせい}です \"I am a student\", {元気|げんき}です \"I am well\". だ is its plain-style partner. Both have a negative, a past and a past negative form. In the negative, じゃ is the everyday form; では is more formal and is common in writing.",
+            "zhHant": "「です」接在名詞或「な」形容詞後面當作句尾，是禮貌的說法：「{学生|がくせい}です」是『我是學生』，「{元気|げんき}です」是『我很好』。「だ」是和它對應的普通體。兩者都有否定、過去、過去否定的形式。否定形裡的「じゃ」是日常說法，「では」比較正式，常用於書面。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Noun + です／だ", "zhHant": "名詞＋「です／だ」" },
+          "head": [
+            { "en": "Form", "zhHant": "形式" },
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Plain", "zhHant": "普通體" }
+          ],
+          "rows": [
+            [{ "en": "Present", "zhHant": "現在" }, "{学生|がくせい}です", "{学生|がくせい}だ"],
+            [{ "en": "Negative", "zhHant": "否定" }, "{学生|がくせい}じゃありません", "{学生|がくせい}じゃない"],
+            [{ "en": "Past", "zhHant": "過去" }, "{学生|がくせい}でした", "{学生|がくせい}だった"],
+            [{ "en": "Past negative", "zhHant": "過去否定" }, "{学生|がくせい}じゃありませんでした", "{学生|がくせい}じゃなかった"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "な-adjectives follow exactly the same pattern: {静|しず}かです, {静|しず}かじゃありません, {静|しず}かでした, {静|しず}かじゃありませんでした. You will also hear じゃないです and じゃなかったです; they are polite too, but slightly more casual.",
+            "zhHant": "「な」形容詞的變化完全相同：「{静|しず}かです」「{静|しず}かじゃありません」「{静|しず}かでした」「{静|しず}かじゃありませんでした」。另外也會聽到「じゃないです」「じゃなかったです」，同樣是禮貌的說法，只是稍微口語一點。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{父|ちち}は{医者|いしゃ}です。", "en": "My father is a doctor.", "zhHant": "我父親是醫生。" },
+            { "ja": "{今日|きょう}は{休|やす}みじゃありません。", "en": "Today is not a day off.", "zhHant": "今天不放假。" },
+            { "ja": "{昨日|きのう}は{雨|あめ}でした。", "en": "It was rainy yesterday.", "zhHant": "昨天下雨。" },
+            { "ja": "{先週|せんしゅう}は{暇|ひま}じゃありませんでした。", "en": "I wasn't free last week.", "zhHant": "上星期沒有空。" },
+            { "ja": "{明日|あした}は{休|やす}みだ。", "en": "Tomorrow is a day off. (plain style)", "zhHant": "明天放假。（普通體）" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-07",
+          "ja": "{昨日|きのう}は{日曜日|にちようび}（　）。",
+          "options": ["でした", "ました", "かったです", "くないです"],
+          "answer": 0,
+          "translation": { "en": "Yesterday was Sunday.", "zhHant": "昨天是星期天。" },
+          "explain": {
+            "en": "{日曜日|にちようび} is a noun, so its past is noun + でした. ました follows a verb, and かったです and くないです are endings of い-adjectives.",
+            "zhHant": "「{日曜日|にちようび}」是名詞，過去式是名詞加「でした」。「ました」接在動詞後面，「かったです」和「くないです」則是「い」形容詞的詞尾。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-08",
+          "ask": { "en": "Which is the polite negative of {学生|がくせい}です?", "zhHant": "「{学生|がくせい}です」的禮貌體否定是哪一個？" },
+          "options": [
+            "{学生|がくせい}じゃありません",
+            "{学生|がくせい}くないです",
+            "{学生|がくせい}ません",
+            "{学生|がくせい}じゃなかった"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A noun takes じゃありません (or ではありません). くないです is for い-adjectives, ません is for verbs, and じゃなかった is plain style and past.",
+            "zhHant": "名詞的否定是「じゃありません」（或「ではありません」）。「くないです」用於「い」形容詞，「ません」用於動詞，「じゃなかった」則是普通體的過去否定。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i-adjectives-and-questions",
+      "title": { "en": "い-adjectives with です, and questions with か", "zhHant": "「い」形容詞加「です」，以及用「か」提問" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "An い-adjective is a complete predicate on its own and changes its own ending: {高|たか}い, {高|たか}くない, {高|たか}かった, {高|たか}くなかった. Adding です only makes the sentence polite; after an い-adjective です never changes. So \"it was expensive\" is {高|たか}かったです, not {高|たか}いでした, and the plain form is {高|たか}い with no だ. The only irregular one is いい: よくない, よかった, よくなかった.",
+            "zhHant": "「い」形容詞本身就可以當述語，變化的是它自己的詞尾：「{高|たか}い」「{高|たか}くない」「{高|たか}かった」「{高|たか}くなかった」。加上「です」只是讓句子變禮貌，接在「い」形容詞後面的「です」不會變化。所以『（當時）很貴』是「{高|たか}かったです」，不是「{高|たか}いでした」；普通體是「{高|たか}い」，後面不加「だ」。唯一不規則的是「いい」：「よくない」「よかった」「よくなかった」。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "い-adjective", "zhHant": "「い」形容詞" },
+          "head": [
+            { "en": "Form", "zhHant": "形式" },
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Plain", "zhHant": "普通體" }
+          ],
+          "rows": [
+            [{ "en": "Present", "zhHant": "現在" }, "{高|たか}いです", "{高|たか}い"],
+            [{ "en": "Negative", "zhHant": "否定" }, "{高|たか}くないです／{高|たか}くありません", "{高|たか}くない"],
+            [{ "en": "Past", "zhHant": "過去" }, "{高|たか}かったです", "{高|たか}かった"],
+            [{ "en": "Past negative", "zhHant": "過去否定" }, "{高|たか}くなかったです／{高|たか}くありませんでした", "{高|たか}くなかった"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To ask a polite question, add か to the end of the sentence. The word order stays the same, and in writing the question normally ends with 。 rather than a question mark. Answer with はい or いいえ; when you ask for information, put a question word in the place of the unknown part: これは{何|なん}ですか。",
+            "zhHant": "禮貌體的疑問句只要在句尾加「か」，語順不變；書寫時通常用「。」結尾，不一定加問號。回答時用「はい」或「いいえ」；要問具體內容時，把疑問詞放在想問的位置就可以了：「これは{何|なん}ですか。」"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{田中|たなか}さんは{先生|せんせい}ですか。", "en": "Is Tanaka-san a teacher?", "zhHant": "田中先生是老師嗎？" },
+            { "ja": "この{映画|えいが}は{面白|おもしろ}いですか。", "en": "Is this film interesting?", "zhHant": "這部電影好看嗎？" },
+            { "ja": "{旅行|りょこう}は{楽|たの}しかったです。", "en": "The trip was fun.", "zhHant": "旅行很開心。" },
+            { "ja": "{昨日|きのう}のテストは{難|むずか}しくなかったです。", "en": "Yesterday's test wasn't difficult.", "zhHant": "昨天的考試不難。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-09",
+          "ask": { "en": "Which sentence correctly says \"The trip was fun\"?", "zhHant": "『旅行很開心』的正確說法是哪一句？" },
+          "options": [
+            "{旅行|りょこう}は{楽|たの}しかったです。",
+            "{旅行|りょこう}は{楽|たの}しいでした。",
+            "{旅行|りょこう}は{楽|たの}しいだった。",
+            "{旅行|りょこう}は{楽|たの}しでした。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The past of an い-adjective is made inside the adjective: {楽|たの}しい becomes {楽|たの}しかった, and です is added for politeness. でした and だった are for nouns and な-adjectives.",
+            "zhHant": "「い」形容詞的過去式是改變形容詞本身：「{楽|たの}しい」變成「{楽|たの}しかった」，再加「です」表示禮貌。「でした」和「だった」用於名詞和「な」形容詞。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-10",
+          "ja": "この{部屋|へや}は（　）ないです。",
+          "options": ["{広|ひろ}く", "{広|ひろ}い", "{広|ひろ}じゃ", "{広|ひろ}いく"],
+          "answer": 0,
+          "translation": { "en": "This room is not spacious.", "zhHant": "這個房間不寬敞。" },
+          "explain": {
+            "en": "For the negative of an い-adjective, change the final い to く and add ない: {広|ひろ}くない. じゃない is the negative for nouns and な-adjectives.",
+            "zhHant": "「い」形容詞的否定是把詞尾的「い」改成「く」，再加「ない」：「{広|ひろ}くない」。「じゃない」是名詞和「な」形容詞的否定。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-11",
+          "ask": { "en": "Choose the correct reply.", "zhHant": "請選出正確的回答。" },
+          "ja": "その{本|ほん}は{面白|おもしろ}いですか。",
+          "options": [
+            "はい、{面白|おもしろ}いです。",
+            "はい、{面白|おもしろ}いだ。",
+            "いいえ、{面白|おもしろ}いじゃありません。",
+            "いいえ、{面白|おもしろ}でした。"
+          ],
+          "answer": 0,
+          "translation": { "en": "Is that book interesting?", "zhHant": "那本書好看嗎？" },
+          "explain": {
+            "en": "い-adjective + です is the polite form. だ never follows an い-adjective, and its negative is {面白|おもしろ}くないです, not 〜いじゃありません.",
+            "zhHant": "「い」形容詞加「です」是禮貌體。「い」形容詞後面不能接「だ」；否定是「{面白|おもしろ}くないです」，不是「〜いじゃありません」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polite-and-plain",
+      "title": { "en": "Polite style and plain style: the forms", "zhHant": "禮貌體與普通體：形式" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese has two basic styles. In the polite style ({丁寧形|ていねいけい}) sentences end in です or ます. The plain style ({普通形|ふつうけい}) uses the dictionary form and its relatives: {行|い}く, {行|い}かない, {行|い}った, {行|い}かなかった. Both say the same thing; what changes is how much distance and respect you show to the listener.",
+            "zhHant": "日語有兩種基本的文體。禮貌體（「{丁寧形|ていねいけい}」）的句子以「です」或「ます」結尾；普通體（「{普通形|ふつうけい}」）則用辭書形和它的各種變化：「{行|い}く」「{行|い}かない」「{行|い}った」「{行|い}かなかった」。兩者表達的內容相同，差別在於對聽話者表現的距離感和敬意。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Affirmative ／ negative in each style", "zhHant": "兩種文體的肯定／否定" },
+          "head": [
+            { "en": "Word type", "zhHant": "詞類" },
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Plain", "zhHant": "普通體" }
+          ],
+          "rows": [
+            [{ "en": "Verb, non-past", "zhHant": "動詞（非過去）" }, "{行|い}きます／{行|い}きません", "{行|い}く／{行|い}かない"],
+            [{ "en": "Verb, past", "zhHant": "動詞（過去）" }, "{行|い}きました／{行|い}きませんでした", "{行|い}った／{行|い}かなかった"],
+            [{ "en": "い-adjective, non-past", "zhHant": "「い」形容詞（非過去）" }, "{安|やす}いです／{安|やす}くないです", "{安|やす}い／{安|やす}くない"],
+            [{ "en": "い-adjective, past", "zhHant": "「い」形容詞（過去）" }, "{安|やす}かったです／{安|やす}くなかったです", "{安|やす}かった／{安|やす}くなかった"],
+            [{ "en": "な-adjective, non-past", "zhHant": "「な」形容詞（非過去）" }, "{元気|げんき}です／{元気|げんき}じゃありません", "{元気|げんき}だ／{元気|げんき}じゃない"],
+            [{ "en": "な-adjective, past", "zhHant": "「な」形容詞（過去）" }, "{元気|げんき}でした／{元気|げんき}じゃありませんでした", "{元気|げんき}だった／{元気|げんき}じゃなかった"],
+            [{ "en": "Noun, non-past", "zhHant": "名詞（非過去）" }, "{雨|あめ}です／{雨|あめ}じゃありません", "{雨|あめ}だ／{雨|あめ}じゃない"],
+            [{ "en": "Noun, past", "zhHant": "名詞（過去）" }, "{雨|あめ}でした／{雨|あめ}じゃありませんでした", "{雨|あめ}だった／{雨|あめ}じゃなかった"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{明日|あした}、{映画|えいが}を{見|み}ます。", "en": "I'm going to watch a film tomorrow. (polite)", "zhHant": "明天要看電影。（禮貌體）" },
+            { "ja": "{明日|あした}、{映画|えいが}を{見|み}る。", "en": "I'm going to watch a film tomorrow. (plain)", "zhHant": "明天要看電影。（普通體）" },
+            { "ja": "この{店|みせ}のパンは{安|やす}かったです。", "en": "The bread at this shop was cheap. (polite)", "zhHant": "這家店的麵包很便宜。（禮貌體）" },
+            { "ja": "この{店|みせ}のパンは{安|やす}かった。", "en": "The bread at this shop was cheap. (plain)", "zhHant": "這家店的麵包很便宜。（普通體）" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In casual speech the plain style is often even shorter: だ is dropped after a noun or a な-adjective, particles such as は and を may be left out, and a question is shown by a rising tone instead of か. {元気|げんき}？ is the plain-style version of {元気|げんき}ですか.",
+            "zhHant": "口語中的普通體常常更簡短：名詞和「な」形容詞後面的「だ」會省略，「は」「を」等助詞也可能省略，疑問句不加「か」，只把句尾的音調上揚。「{元気|げんき}？」就是「{元気|げんき}ですか」的普通體說法。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-12",
+          "ask": { "en": "Which is the plain-style form of {食|た}べませんでした?", "zhHant": "「{食|た}べませんでした」的普通體是哪一個？" },
+          "options": ["{食|た}べなかった", "{食|た}べない", "{食|た}べた", "{食|た}べないだった"],
+          "answer": 0,
+          "explain": {
+            "en": "〜ませんでした is past and negative, so the plain form is 〜なかった. {食|た}べない is negative but not past, and {食|た}べた is past but not negative.",
+            "zhHant": "「〜ませんでした」是過去否定，普通體是「〜なかった」。「{食|た}べない」是否定但不是過去，「{食|た}べた」是過去但不是否定。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-13",
+          "ask": { "en": "Which sentence is in the polite style?", "zhHant": "哪一句是禮貌體？" },
+          "options": [
+            "{毎朝|まいあさ}パンを{食|た}べます。",
+            "{毎朝|まいあさ}パンを{食|た}べる。",
+            "{昨日|きのう}は{寒|さむ}かった。",
+            "{明日|あした}は{休|やす}みだ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A polite sentence ends in ます or です. {食|た}べる, {寒|さむ}かった and {休|やす}みだ are all plain forms.",
+            "zhHant": "禮貌體的句子以「ます」或「です」結尾。「{食|た}べる」「{寒|さむ}かった」「{休|やす}みだ」都是普通體。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "choosing-a-style",
+      "title": { "en": "When to use each style", "zhHant": "什麼時候用哪一種文體" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Choose the style by the person you are talking to. Use the polite style with people you do not know well, with people older or senior to you, with teachers, and with customers or staff in shops; for a learner it is always the safe choice. Use the plain style with family, close friends and children. Plain style to a stranger or a teacher sounds rude, while staying polite with a close friend can feel distant.",
+            "zhHant": "用哪一種文體，取決於說話的對象。對不熟的人、長輩或上司、老師，以及店員和客人，要用禮貌體；對學習者來說，用禮貌體最保險。對家人、好朋友和小孩則用普通體。對陌生人或老師用普通體很失禮，對好朋友一直用禮貌體又會顯得生疏。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Plain forms have a second job: they are used inside a sentence in front of many grammar patterns, even when the sentence as a whole is polite. In {明日|あした}は{雨|あめ}だと{思|おも}います, the part before と{思|おも}います is plain, and the final ます keeps the whole sentence polite. Politeness is shown once, at the end.",
+            "zhHant": "普通形還有另一個功用：在句子中間、許多句型的前面要用普通形，即使整句是禮貌體也一樣。「{明日|あした}は{雨|あめ}だと{思|おも}います」裡，「と{思|おも}います」前面是普通形，句尾的「ます」讓整句保持禮貌。禮貌只在句尾表現一次。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{田中|たなか}さんは{来|こ}ないと{思|おも}います。", "en": "I think Tanaka-san won't come.", "zhHant": "我想田中先生不會來。" },
+            { "ja": "{日本|にほん}に{行|い}ったことがあります。", "en": "I have been to Japan.", "zhHant": "我去過日本。" },
+            { "ja": "{寝|ね}る{前|まえ}に{本|ほん}を{読|よ}みます。", "en": "I read a book before going to sleep.", "zhHant": "我睡覺前會看書。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In writing, think about the reader. A letter or an e-mail is addressed to a particular person, so it follows the same rule as speech: polite unless the reader is family or a close friend. A diary or a note to yourself has no listener, so the plain style is normal; newspapers and novels use it too. Keep to one style within one piece of writing.",
+            "zhHant": "寫文章時要考慮讀的人。信和電子郵件是寫給特定對象的，所以規則和說話時一樣：除非對方是家人或好朋友，否則用禮貌體。日記和寫給自己看的筆記沒有說話的對象，通常用普通體；報紙和小說也是普通體。同一篇文章裡不要把兩種文體混在一起。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Situation", "zhHant": "情況" },
+            { "en": "Style", "zhHant": "文體" }
+          ],
+          "rows": [
+            [
+              { "en": "Talking to a teacher, a shop assistant or a stranger", "zhHant": "和老師、店員或陌生人說話" },
+              { "en": "Polite", "zhHant": "禮貌體" }
+            ],
+            [
+              { "en": "Talking to family, close friends or children", "zhHant": "和家人、好朋友或小孩說話" },
+              { "en": "Plain", "zhHant": "普通體" }
+            ],
+            [
+              { "en": "A letter or e-mail to someone you are not close to", "zhHant": "寫信或電子郵件給不熟的人" },
+              { "en": "Polite", "zhHant": "禮貌體" }
+            ],
+            [
+              { "en": "A diary or a note to yourself", "zhHant": "日記、寫給自己看的筆記" },
+              { "en": "Plain", "zhHant": "普通體" }
+            ],
+            [
+              { "en": "Before と{思|おも}います, ことがあります, {前|まえ}に and similar patterns", "zhHant": "「と{思|おも}います」「ことがあります」「{前|まえ}に」等句型的前面" },
+              { "en": "Plain form, even in a polite sentence", "zhHant": "普通形（整句是禮貌體時也一樣）" }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-sentence-basics-14",
+          "ask": { "en": "You ask a station employee where the toilet is. Which is appropriate?", "zhHant": "向車站的站務員問廁所在哪裡時，哪一句最適當？" },
+          "options": ["トイレはどこですか。", "トイレはどこ？", "トイレはどこだ。"],
+          "answer": 0,
+          "explain": {
+            "en": "Use the polite style with staff and strangers. どこ？ is how you would ask a friend, and どこだ sounds rough.",
+            "zhHant": "對工作人員和陌生人要用禮貌體。「どこ？」是問朋友時的說法，「どこだ」聽起來很粗魯。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-15",
+          "ja": "{明日|あした}は{雨|あめ}が（　）と{思|おも}います。",
+          "options": ["{降|ふ}る", "{降|ふ}ります", "{降|ふ}って", "{降|ふ}り"],
+          "answer": 0,
+          "translation": { "en": "I think it will rain tomorrow.", "zhHant": "我想明天會下雨。" },
+          "explain": {
+            "en": "The part before と{思|おも}います is in the plain form: {降|ふ}る. The sentence is still polite because it ends in ます; {降|ふ}りますと{思|おも}います is wrong.",
+            "zhHant": "「と{思|おも}います」前面要用普通形「{降|ふ}る」。句尾有「ます」，所以整句仍然是禮貌體；「{降|ふ}りますと{思|おも}います」是錯的。"
+          }
+        },
+        {
+          "id": "n5-q-sentence-basics-16",
+          "ask": { "en": "Which statement about the two styles is correct?", "zhHant": "關於兩種文體，哪一個說明正確？" },
+          "options": [
+            { "en": "A diary is normally written in the plain style.", "zhHant": "日記通常用普通體寫。" },
+            { "en": "A letter to your teacher should be in the plain style.", "zhHant": "寫給老師的信應該用普通體。" },
+            { "en": "A plain form can never appear inside a polite sentence.", "zhHant": "禮貌體的句子裡絕對不會出現普通形。" },
+            { "en": "With close friends you must always use です and ます.", "zhHant": "和好朋友說話時一定要用「です」和「ます」。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A diary has no listener, so the plain style is normal. A teacher is addressed politely, plain forms appear before patterns such as と{思|おも}います, and close friends usually talk in the plain style.",
+            "zhHant": "日記沒有說話的對象，所以通常用普通體。對老師要用禮貌體；「と{思|おも}います」等句型前面會用普通形；好朋友之間通常用普通體。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "topic": "casual",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "plain-with-friends",
+      "title": { "en": "Plain forms between friends", "zhHant": "朋友之間用普通形" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "With family and close friends, Japanese people end their sentences in plain forms instead of です and ます: {行|い}く, {行|い}かない, {行|い}った. ね and よ go straight after the plain form: {寒|さむ}いね, {雨|あめ}だよ. In questions, だ is dropped after a noun or a な-adjective: {元気|げんき}？ {学生|がくせい}？",
+            "zhHant": "跟家人和好朋友說話時，日本人句尾不用「です」「ます」，而是用普通形：「{行|い}く」「{行|い}かない」「{行|い}った」。「ね」和「よ」直接接在普通形後面：「{寒|さむ}いね」「{雨|あめ}だよ」。疑問句裡，名詞和「な」形容詞後面的「だ」會省略：「{元気|げんき}？」「{学生|がくせい}？」"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{明日|あした}{行|い}きますか。", "{明日|あした}{行|い}く？", { "en": "Are you going tomorrow?", "zhHant": "明天要去嗎？" }],
+            ["{昨日|きのう}{見|み}ました。", "{昨日|きのう}{見|み}た。", { "en": "I saw it yesterday.", "zhHant": "昨天看了。" }],
+            ["{時間|じかん}がありません。", "{時間|じかん}がない。", { "en": "I don't have time.", "zhHant": "沒時間。" }],
+            ["{今日|きょう}は{寒|さむ}いですね。", "{今日|きょう}は{寒|さむ}いね。", { "en": "It's cold today, isn't it?", "zhHant": "今天好冷喔。" }],
+            ["{雨|あめ}ですよ。", "{雨|あめ}だよ。", { "en": "It's raining, you know.", "zhHant": "在下雨喔。" }],
+            ["お{元気|げんき}ですか。", "{元気|げんき}？", { "en": "How are you?", "zhHant": "你好嗎？" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "{昨日|きのう}、{何|なに}をした？", "en": "What did you do yesterday?", "zhHant": "你昨天做了什麼？" },
+            { "speaker": "B", "ja": "{友|とも}だちと{映画|えいが}を{見|み}た。", "en": "I saw a film with a friend.", "zhHant": "跟朋友去看電影了。" },
+            { "speaker": "A", "ja": "いいね。おもしろかった？", "en": "Nice. Was it good?", "zhHant": "不錯耶。好看嗎？" },
+            { "speaker": "B", "ja": "うん、とてもおもしろかったよ。", "en": "Yeah, it was really good.", "zhHant": "嗯，非常好看喔。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-01",
+          "ask": { "en": "Which is the casual version of this question?", "zhHant": "這個問句的口語說法是哪一個？" },
+          "ja": "{明日|あした}、{学校|がっこう}に{行|い}きますか。",
+          "options": ["{明日|あした}、{学校|がっこう}に{行|い}く？", "{明日|あした}、{学校|がっこう}に{行|い}かない。", "{明日|あした}、{学校|がっこう}に{行|い}った？"],
+          "answer": 0,
+          "explain": {
+            "en": "{行|い}きますか becomes the dictionary form {行|い}く, and a rising tone replaces か. {行|い}かない is a negative statement, and {行|い}った？ asks about the past.",
+            "zhHant": "「{行|い}きますか」變成辭書形「{行|い}く」，用上揚的音調代替「か」。「{行|い}かない」是否定的陳述句，「{行|い}った？」問的是過去的事。"
+          }
+        },
+        {
+          "id": "n5-q-casual-02",
+          "ask": {
+            "en": "A friend asks {昨日|きのう}の{映画|えいが}、どうだった？ Complete your answer.",
+            "zhHant": "朋友問：「{昨日|きのう}の{映画|えいが}、どうだった？」請完成你的回答。"
+          },
+          "ja": "とても（　）よ。",
+          "options": ["おもしろかった", "おもしろいでした", "おもしろかっただ", "おもしろくて"],
+          "answer": 0,
+          "translation": { "en": "It was really good.", "zhHant": "非常好看喔。" },
+          "explain": {
+            "en": "The plain past of an い-adjective is 〜かった, and よ follows it directly. おもしろいでした is a common mistake even in polite speech, and だ never follows an い-adjective.",
+            "zhHant": "「い」形容詞的普通形過去式是「〜かった」，後面直接接「よ」。「おもしろいでした」即使在禮貌體裡也是常見的錯誤，而「い」形容詞後面不能接「だ」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dropping-particles",
+      "title": { "en": "Dropping particles and か", "zhHant": "省略助詞和「か」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In casual speech, は, を and が are often left out when the meaning is clear: コーヒー、{飲|の}む？ {宿題|しゅくだい}、もう{終|お}わった？ Particles that carry more meaning, such as で, と, から and まで, usually stay. The question particle か is normally dropped too: a rising tone at the end is enough to make a question.",
+            "zhHant": "口語裡，意思很清楚時，「は」「を」「が」常常省略：「コーヒー、{飲|の}む？」「{宿題|しゅくだい}、もう{終|お}わった？」。「で」「と」「から」「まで」等意思比較重要的助詞通常保留。疑問的「か」通常也省略，只要把句尾的音調提高就是問句。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A plain form + か can sound blunt or rough in conversation, so friends rarely ask that way. Instead they use a rising tone, or add の: どこに{行|い}くの？ The の makes the question softer and shows that you would like an explanation.",
+            "zhHant": "普通形加「か」在對話中聽起來可能很生硬、粗魯，所以朋友之間很少這樣問，而是把音調提高，或在句尾加「の」：「どこに{行|い}くの？」。「の」讓問句變得柔和，帶有想聽對方說明的語氣。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昼|ひる}ご{飯|はん}、もう{食|た}べた？", "en": "Have you had lunch yet?", "zhHant": "午餐吃了嗎？" },
+            { "ja": "この{本|ほん}、おもしろいよ。", "en": "This book is good, you know.", "zhHant": "這本書很好看喔。" },
+            { "ja": "どうして{来|こ}なかったの？", "en": "Why didn't you come?", "zhHant": "你怎麼沒來？" },
+            {
+              "ja": "{明日|あした}、{図書館|としょかん}で{勉強|べんきょう}する？",
+              "en": "Are you going to study at the library tomorrow?",
+              "zhHant": "明天要在圖書館唸書嗎？",
+              "note": {
+                "en": "で stays: without it, you would not know what the library has to do with studying.",
+                "zhHant": "「で」不省略，少了它就不知道圖書館和唸書是什麼關係。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-03",
+          "ask": { "en": "Which particle is usually NOT dropped in casual speech?", "zhHant": "口語裡，哪一個助詞通常不會省略？" },
+          "options": ["で", "を", "は", "が"],
+          "answer": 0,
+          "explain": {
+            "en": "で tells you where or how something is done, so it stays. は, を and が are often left out when the meaning is clear.",
+            "zhHant": "「で」表示在哪裡或用什麼方法做事，所以要保留。「は」「を」「が」在意思清楚時常常省略。"
+          }
+        },
+        {
+          "id": "n5-q-casual-04",
+          "ask": { "en": "A friend asks コーヒー、{飲|の}む？ What does this mean?", "zhHant": "朋友問：「コーヒー、{飲|の}む？」這是什麼意思？" },
+          "options": [
+            { "en": "Do you want some coffee?", "zhHant": "要不要喝咖啡？" },
+            { "en": "Drink your coffee!", "zhHant": "快喝咖啡！" },
+            { "en": "I drank some coffee.", "zhHant": "我喝了咖啡。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "を and か are dropped, and the rising tone makes it a question. An order would be {飲|の}んで, and \"I drank\" would be {飲|の}んだ.",
+            "zhHant": "省略了「を」和「か」，上揚的音調讓它成為問句。命令對方喝是「{飲|の}んで」，『我喝了』是「{飲|の}んだ」。"
+          }
+        },
+        {
+          "id": "n5-q-casual-05",
+          "ask": { "en": "Which question sounds soft and natural between friends?", "zhHant": "朋友之間，哪一個問法聽起來柔和又自然？" },
+          "options": ["どこに{行|い}くの？", "どこに{行|い}くか？", "どこに{行|い}くですか？"],
+          "answer": 0,
+          "explain": {
+            "en": "Friends ask with a rising tone or with の. A plain form + か sounds blunt, and です cannot follow the dictionary form of a verb.",
+            "zhHant": "朋友之間用上揚的音調或加「の」來問。普通形加「か」聽起來很生硬，而動詞辭書形後面不能接「です」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "short-words",
+      "title": { "en": "うん, ううん and じゃ", "zhHant": "「うん」「ううん」和「じゃ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Between friends, はい becomes うん and いいえ becomes ううん. They sound alike, so listen carefully: うん is short, while ううん is longer, with the voice going down and back up, often with a shake of the head. A long, thoughtful うーん means \"hmm, let me think\".",
+            "zhHant": "朋友之間，「はい」變成「うん」，「いいえ」變成「ううん」。兩個聽起來很像，要仔細聽：「うん」很短；「ううん」比較長，音調先降再升，常常還會搖頭。拉長、帶著思考語氣的「うーん」則是『嗯……讓我想想』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In speech, では becomes じゃ: {学生|がくせい}じゃない, \"not a student\"; じゃあ、また{明日|あした}, \"well then, see you tomorrow\". You will also hear 〜んです and 〜んだ all the time. The ん is a shortened の that adds an \"explaining\" feeling, as in どうしたんですか, \"what happened?\" For now, it is enough to recognise it.",
+            "zhHant": "說話時「では」會變成「じゃ」：「{学生|がくせい}じゃない」（不是學生）、「じゃあ、また{明日|あした}」（那明天見）。你也會常常聽到「〜んです」「〜んだ」；這個「ん」是「の」的縮短，帶有『說明、解釋』的語氣，例如「どうしたんですか」（怎麼了？）。目前只要聽得懂就可以了。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["はい", "うん", { "en": "yes", "zhHant": "是、嗯" }],
+            ["いいえ", "ううん", { "en": "no", "zhHant": "不是、沒有" }],
+            ["{学生|がくせい}ではありません", "{学生|がくせい}じゃない", { "en": "not a student", "zhHant": "不是學生" }],
+            ["では、また", "じゃあ、また", { "en": "well then, see you", "zhHant": "那麼，再見" }],
+            ["どうしたんですか", "どうしたの？", { "en": "What happened? What's wrong?", "zhHant": "怎麼了？" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-06",
+          "ask": {
+            "en": "A friend asks {宿題|しゅくだい}、もう{終|お}わった？ You have not finished. Complete your answer.",
+            "zhHant": "朋友問：「{宿題|しゅくだい}、もう{終|お}わった？」你還沒做完。請完成你的回答。"
+          },
+          "ja": "（　）、まだ。",
+          "options": ["ううん", "うん", "はい"],
+          "answer": 0,
+          "translation": { "en": "No, not yet.", "zhHant": "還沒。" },
+          "explain": {
+            "en": "ううん is the casual \"no\". うん means \"yes\", which does not fit with まだ, and はい is too formal for a friend.",
+            "zhHant": "「ううん」是口語的『不』。「うん」是『是』，和「まだ」接不起來；「はい」對朋友來說太正式了。"
+          }
+        },
+        {
+          "id": "n5-q-casual-07",
+          "ask": { "en": "Which is the casual way to say {学生|がくせい}ではありません?", "zhHant": "「{学生|がくせい}ではありません」的口語說法是哪一個？" },
+          "options": ["{学生|がくせい}じゃない", "{学生|がくせい}じゃあ", "{学生|がくせい}ではないです", "{学生|がくせい}だない"],
+          "answer": 0,
+          "explain": {
+            "en": "では shortens to じゃ, and ありません becomes ない: じゃない. {学生|がくせい}ではないです is still polite, and だない does not exist.",
+            "zhHant": "「では」縮短成「じゃ」，「ありません」變成「ない」：「じゃない」。「{学生|がくせい}ではないです」仍然是禮貌體，「だない」這個說法不存在。"
+          }
+        },
+        {
+          "id": "n5-q-casual-08",
+          "ask": { "en": "In どうしたんですか, what is ん?", "zhHant": "「どうしたんですか」裡的「ん」是什麼？" },
+          "options": [
+            { "en": "A shortened の that adds an \"explaining\" feeling", "zhHant": "「の」的縮短，帶有說明的語氣" },
+            { "en": "A negative, meaning \"not\"", "zhHant": "否定，表示『不』" },
+            { "en": "A past-tense ending", "zhHant": "過去式的詞尾" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ん is a spoken form of の. 〜んですか asks about the situation or the reason behind it. It is not negative, and the past is already shown by した.",
+            "zhHant": "「ん」是「の」在口語中的形式。「〜んですか」是在詢問情況或背後的原因。它不是否定，過去式則已經由「した」表示了。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "casual-phrases",
+      "title": { "en": "Casual set phrases", "zhHant": "常用語的口語說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many set phrases have a shorter, casual form for friends and family. Usually the polite part is simply cut off: ありがとうございます becomes ありがとう, and おはようございます becomes おはよう. Friends rarely say さようなら to each other; they say じゃあね or またね instead.",
+            "zhHant": "很多常用語都有給朋友和家人用的簡短說法，通常就是把禮貌的部分去掉：「ありがとうございます」變成「ありがとう」，「おはようございます」變成「おはよう」。朋友之間很少說「さようなら」，而是說「じゃあね」或「またね」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Polite", "zhHant": "禮貌體" },
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["ありがとうございます", "ありがとう", { "en": "thank you", "zhHant": "謝謝" }],
+            ["すみません／ごめんなさい", "ごめん", { "en": "sorry", "zhHant": "對不起、抱歉" }],
+            ["おはようございます", "おはよう", { "en": "good morning", "zhHant": "早安" }],
+            ["おやすみなさい", "おやすみ", { "en": "good night", "zhHant": "晚安" }],
+            ["さようなら", "じゃあね／またね", { "en": "bye, see you", "zhHant": "拜拜、再見" }],
+            ["いいですよ", "いいよ", { "en": "sure, that's fine", "zhHant": "好啊、可以啊" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "あ、ペンを{忘|わす}れた。", "en": "Oh, I forgot my pen.", "zhHant": "啊，我忘了帶筆。" },
+            { "speaker": "B", "ja": "これ、{使|つか}う？", "en": "Want to use this one?", "zhHant": "要用這支嗎？" },
+            { "speaker": "A", "ja": "ありがとう！{明日|あした}{返|かえ}すね。", "en": "Thanks! I'll give it back tomorrow.", "zhHant": "謝啦！明天還你。" },
+            { "speaker": "B", "ja": "いいよ。じゃあね、また{明日|あした}。", "en": "No problem. Bye, see you tomorrow.", "zhHant": "不客氣。拜拜，明天見。" },
+            { "speaker": "A", "ja": "うん、またね！", "en": "Yeah, see you!", "zhHant": "嗯，再見！" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-09",
+          "ask": { "en": "You are saying goodbye to a friend after class. What do you say?", "zhHant": "下課後跟朋友道別，要說什麼？" },
+          "options": ["じゃあね、また{明日|あした}！", "いただきます！", "おはよう！", "ごめん！"],
+          "answer": 0,
+          "explain": {
+            "en": "じゃあね and また{明日|あした} are how friends say goodbye. いただきます is said before eating, おはよう is \"good morning\", and ごめん is \"sorry\".",
+            "zhHant": "朋友道別時說「じゃあね」「また{明日|あした}」。「いただきます」是吃飯前說的話，「おはよう」是『早安』，「ごめん」是『對不起』。"
+          }
+        },
+        {
+          "id": "n5-q-casual-10",
+          "ask": { "en": "You bump into a friend by accident. What do you say?", "zhHant": "你不小心撞到朋友，要說什麼？" },
+          "options": ["あ、ごめん！", "あ、ありがとう！", "あ、おはよう！", "あ、またね！"],
+          "answer": 0,
+          "explain": {
+            "en": "ごめん is the casual \"sorry\", short for ごめんなさい. With a teacher or a stranger, say すみません instead.",
+            "zhHant": "「ごめん」是「ごめんなさい」的簡短說法，意思是『對不起』。對老師或陌生人則要說「すみません」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "who-not",
+      "title": { "en": "When not to use casual speech", "zhHant": "什麼時候不能用口語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Casual speech is for family, friends and children. With teachers, older people you do not know well, strangers, shop staff and customers, keep to です and ます, and say はい, すみません and ありがとうございます. Your teacher may talk to you in plain style, but you still answer politely.",
+            "zhHant": "口語只用在家人、朋友和小孩身上。對老師、不太熟的長輩、陌生人、店員和客人，要用「です」「ます」，並說「はい」「すみません」「ありがとうございます」。老師也許會用普通體跟你說話，但你回答時還是要用禮貌體。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Do not mix the two styles in one reply either: うん、しました sounds odd. Choose one style for each person and keep to it.",
+            "zhHant": "同一句回答也不要把兩種說法混在一起：「うん、しました」聽起來很奇怪。對每個人選定一種說法，然後一直用下去。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Talking to", "zhHant": "說話對象" },
+            { "en": "Style", "zhHant": "說法" }
+          ],
+          "rows": [
+            [{ "en": "Close friends, classmates of your age", "zhHant": "好朋友、同年齡的同學" }, { "en": "Casual is fine", "zhHant": "可以用口語" }],
+            [{ "en": "Your own family, children", "zhHant": "自己的家人、小孩" }, { "en": "Casual is fine", "zhHant": "可以用口語" }],
+            [{ "en": "Teachers", "zhHant": "老師" }, { "en": "Polite", "zhHant": "禮貌體" }],
+            [{ "en": "Strangers, people you have just met", "zhHant": "陌生人、剛認識的人" }, { "en": "Polite", "zhHant": "禮貌體" }],
+            [{ "en": "Shop staff; customers at your part-time job", "zhHant": "店員；打工時的客人" }, { "en": "Polite", "zhHant": "禮貌體" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-11",
+          "ask": { "en": "Your teacher asks {宿題|しゅくだい}はしましたか。 Which reply is right?", "zhHant": "老師問：「{宿題|しゅくだい}はしましたか。」哪一個回答正確？" },
+          "options": ["はい、しました。", "うん、した。", "うん、しました。", "はい、した。"],
+          "answer": 0,
+          "explain": {
+            "en": "Answer a teacher politely, with both はい and the ます form. うん、した is for friends, and the other two mix casual and polite speech.",
+            "zhHant": "回答老師要用禮貌體，「はい」和「ます」形都要用。「うん、した」是對朋友說的，另外兩句把口語和禮貌體混在一起了。"
+          }
+        },
+        {
+          "id": "n5-q-casual-12",
+          "ask": {
+            "en": "At your part-time job, a customer asks トイレはどこですか。 Which reply is right?",
+            "zhHant": "打工時，客人問：「トイレはどこですか。」哪一個回答正確？"
+          },
+          "options": ["あちらです。", "あっちだよ。", "あそこ。"],
+          "answer": 0,
+          "explain": {
+            "en": "Staff speak politely to customers: あちらです. あっちだよ and あそこ。 are how you would answer a friend.",
+            "zhHant": "店員對客人要用禮貌的說法：「あちらです」。「あっちだよ」和「あそこ。」是回答朋友時的說法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spoken-written",
+      "title": { "en": "Spoken and written style", "zhHant": "口語和書面語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Writing has styles too. Letters and e-mails are written to a person, so they use です and ます unless the reader is family or a close friend. Diaries, newspapers, articles and reports use plain forms, and in articles and reports だ often becomes である, a form you read but almost never hear in conversation.",
+            "zhHant": "寫文章也有文體之分。信和電子郵件是寫給某個人的，所以除非對方是家人或好朋友，都用「です」「ます」。日記、報紙、文章和報告用普通形；文章和報告裡的「だ」常常寫成「である」，這種說法只在書面上看得到，日常對話裡幾乎聽不到。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{先生|せんせい}、お{元気|げんき}ですか。{東京|とうきょう}は{今日|きょう}も{暑|あつ}いです。",
+              "en": "Sensei, how are you? It is hot again in Tokyo today. (an e-mail)",
+              "zhHant": "老師，您好嗎？東京今天也很熱。（電子郵件）"
+            },
+            { "ja": "{今日|きょう}は{友|とも}だちと{海|うみ}へ{行|い}った。", "en": "Today I went to the sea with a friend. (a diary)", "zhHant": "今天和朋友去了海邊。（日記）" },
+            { "ja": "{富士山|ふじさん}は{日本|にほん}でいちばん{高|たか}い{山|やま}である。", "en": "Mount Fuji is the highest mountain in Japan. (an article)", "zhHant": "富士山是日本最高的山。（文章）" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Coming at N4–N3: the contractions you hear everywhere in casual speech, such as 〜ちゃう ({食|た}べちゃう), 〜なきゃ ({行|い}かなきゃ), 〜てる ({見|み}てる), 〜とく ({買|か}っとく), and って used for と or は.",
+            "zhHant": "N4～N3 會學到：口語裡到處都聽得到的縮約形，例如「〜ちゃう」（「{食|た}べちゃう」）、「〜なきゃ」（「{行|い}かなきゃ」）、「〜てる」（「{見|み}てる」）、「〜とく」（「{買|か}っとく」），以及代替「と」或「は」的「って」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-casual-13",
+          "ask": {
+            "en": "Which piece of writing normally uses だ or である instead of です and ます?",
+            "zhHant": "哪一種文章通常用「だ」或「である」，而不用「です」「ます」？"
+          },
+          "options": [
+            { "en": "A newspaper article", "zhHant": "報紙上的報導" },
+            { "en": "An e-mail to your teacher", "zhHant": "寫給老師的電子郵件" },
+            { "en": "A letter to a hotel", "zhHant": "寫給飯店的信" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A newspaper article is not addressed to one particular reader, so it uses plain forms. E-mails and letters to people you are not close to use です and ます.",
+            "zhHant": "報紙的報導不是寫給特定的讀者，所以用普通形。寫給不熟的人的電子郵件和信，要用「です」「ます」。"
+          }
+        },
+        {
+          "id": "n5-q-casual-14",
+          "ask": { "en": "Where are you most likely to meet である?", "zhHant": "最可能在哪裡看到「である」？" },
+          "options": [
+            { "en": "In a report or an article", "zhHant": "報告或文章裡" },
+            { "en": "In a chat between friends", "zhHant": "朋友之間的聊天" },
+            { "en": "In a shop assistant's greeting", "zhHant": "店員的招呼語" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "である is a written form of だ, used in reports and articles. Friends say だ or drop it, and shop staff use very polite forms such as でございます.",
+            "zhHant": "「である」是「だ」的書面說法，用在報告和文章裡。朋友之間說「だ」或乾脆省略，店員則用「でございます」等非常有禮貌的說法。"
+          }
+        }
+      ]
+    }
+  ]
+}

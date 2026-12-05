@@ -1,0 +1,98 @@
+[
+  {
+    "id": "n5-cz-001",
+    "title": { "en": "My town (a student's composition)", "zhHant": "我的城鎮（學生的作文）" },
+    "text": [
+      "{私|わたし}は{今|いま}、{海|うみ}の{近|ちか}くの{小|ちい}さい{町|まち}（１）{住|す}んでいます。{駅|えき}の{前|まえ}には、{本屋|ほんや}と{八百屋|やおや}と{喫茶店|きっさてん}があります。（２）、デパートや{映画館|えいがかん}はありません。{買|か}い{物|もの}のときは、バスで{隣|となり}の{町|まち}へ{行|い}きます。",
+      "{町|まち}はいつも{静|しず}かで、{人|ひと}はみんなやさしいです。{私|わたし}はこの{町|まち}が{大好|だいす}きです。{休|やす}みの{日|ひ}は、{海|うみ}で{泳|およ}いだり、{山|やま}に（３）します。{夏|なつ}は{海|うみ}に{人|ひと}がたくさん{来|き}て、{町|まち}がにぎやかになります。",
+      "{皆|みな}さんの{町|まち}は（４）{町|まち}ですか。{教|おし}えてください。"
+    ],
+    "translation": {
+      "en": "I now live in a small town near the sea. In front of the station there are a bookshop, a greengrocer's and a café. But there are no department stores or cinemas. When I go shopping, I take the bus to the next town.\nThe town is always quiet, and the people are all kind. I love this town. On my days off, I do things like swimming in the sea and climbing the mountains. In summer lots of people come to the sea, and the town becomes lively.\nWhat kind of town is your town? Please tell me.",
+      "zhHant": "我現在住在海邊附近的一個小鎮。車站前面有書店、蔬果店和咖啡店。可是，沒有百貨公司和電影院。買東西的時候，我會搭公車到隔壁的城鎮。\n小鎮總是很安靜，這裡的人都很親切。我非常喜歡這個小鎮。放假的日子，我會在海裡游泳、去爬山等等。夏天會有很多人來海邊，小鎮就變得很熱鬧。\n大家住的城鎮是什麼樣的城鎮呢？請告訴我。"
+    },
+    "blanks": [
+      {
+        "options": ["で", "に", "を", "へ"],
+        "answer": 1,
+        "explain": {
+          "en": "{住|す}む marks the place where you live with に: {町|まち}に{住|す}んでいます. で marks the place of an action ({町|まち}で{働|はたら}きます), and を and へ do not go with {住|す}む.",
+          "zhHant": "「{住|す}む」用「に」表示居住的地方：「{町|まち}に{住|す}んでいます」。「で」表示動作進行的地方（「{町|まち}で{働|はたら}きます」），「を」和「へ」都不能和「{住|す}む」一起用。"
+        }
+      },
+      {
+        "options": ["だから", "それから", "でも", "それでは"],
+        "answer": 2,
+        "explain": {
+          "en": "The town has a few small shops, but no department stores or cinemas: the second sentence goes against the first, so でも (but). だから (so) needs a cause and its result, それから (and then) adds the next thing, and それでは means \"well then\".",
+          "zhHant": "前一句說有書店等小店，後一句說沒有百貨公司和電影院，前後意思相反，所以用「でも」（可是）。「だから」表示原因和結果，「それから」表示接下來、還有，「それでは」是『那麼』，都不合。"
+        }
+      },
+      {
+        "options": ["{登|のぼ}って", "{登|のぼ}る", "{登|のぼ}らない", "{登|のぼ}ったり"],
+        "answer": 3,
+        "explain": {
+          "en": "〜たり、〜たりします gives some examples of what you do. The first verb is {泳|およ}いだり, so the second one is also in the たり form: {登|のぼ}ったり. The other forms cannot come straight before します here.",
+          "zhHant": "「〜たり、〜たりします」用來舉例說明做哪些事。前面是「{泳|およ}いだり」，後面也要用「たり」形：「{登|のぼ}ったり」。其他形式在這裡都不能直接接「します」。"
+        }
+      },
+      {
+        "options": ["どんな", "どこ", "どれ", "いつ"],
+        "answer": 0,
+        "explain": {
+          "en": "どんな + noun asks what kind: どんな{町|まち}ですか (what kind of town is it?). どこ, どれ and いつ cannot be put directly before a noun.",
+          "zhHant": "「どんな」＋名詞是問『什麼樣的』：「どんな{町|まち}ですか」。「どこ」、「どれ」、「いつ」都不能直接放在名詞前面。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-cz-002",
+    "title": { "en": "A letter to a former teacher", "zhHant": "寫給以前老師的信" },
+    "text": [
+      "{鈴木|すずき}{先生|せんせい}",
+      "お{元気|げんき}ですか。{私|わたし}は{今|いま}、{家族|かぞく}（１）{一緒|いっしょ}にカナダに{住|す}んでいます。{去年|きょねん}まで{日本|にほん}で{日本語|にほんご}を{勉強|べんきょう}していましたが、{今|いま}は{父|ちち}の{店|みせ}で{働|はたら}いています。",
+      "{先週|せんしゅう}の{土曜日|どようび}は{母|はは}の{誕生日|たんじょうび}でした。{家族|かぞく}みんなで{晩|ばん}ご{飯|はん}を（２）あとで、{私|わたし}は{母|はは}に{日本|にほん}で{買|か}ったきれいな{茶碗|ちゃわん}をあげました。{母|はは}は「{大切|たいせつ}にします」と{言|い}いました。",
+      "こちらは{今|いま}、とても{寒|さむ}いです。{毎日|まいにち}{雪|ゆき}が{降|ふ}っています。（３）、{外|そと}にはあまり{出|で}かけません。{日本|にほん}の{天気|てんき}は（４）ですか。また{手紙|てがみ}を{書|か}きます。",
+      "エマ"
+    ],
+    "translation": {
+      "en": "Dear Suzuki-sensei,\nHow are you? I now live in Canada together with my family. Until last year I was studying Japanese in Japan, but now I work at my father's shop.\nLast Saturday was my mother's birthday. After the whole family had dinner, I gave my mother a pretty rice bowl that I bought in Japan. My mother said, \"I will take good care of it.\"\nIt is very cold here now. It is snowing every day. So I don't go out much. How is the weather in Japan? I will write to you again.\nEmma",
+      "zhHant": "鈴木老師：\n您好嗎？我現在和家人一起住在加拿大。我到去年為止都在日本學日文，現在在爸爸的店裡工作。\n上星期六是媽媽的生日。全家一起吃完晚餐以後，我把在日本買的漂亮飯碗送給了媽媽。媽媽說：「我會好好珍惜。」\n這裡現在非常冷，每天都在下雪。所以我不太出門。日本的天氣怎麼樣呢？我會再寫信給您。\n艾瑪"
+    },
+    "blanks": [
+      {
+        "options": ["を", "と", "に", "へ"],
+        "answer": 1,
+        "explain": {
+          "en": "〜と{一緒|いっしょ}に means \"together with\": {家族|かぞく}と{一緒|いっしょ}に. を, に and へ cannot come before {一緒|いっしょ}に in this meaning.",
+          "zhHant": "「〜と{一緒|いっしょ}に」是『和…一起』的意思：「{家族|かぞく}と{一緒|いっしょ}に」。「を」、「に」、「へ」都不能這樣接「{一緒|いっしょ}に」。"
+        }
+      },
+      {
+        "options": ["{食|た}べて", "{食|た}べる", "{食|た}べた", "{食|た}べない"],
+        "answer": 2,
+        "explain": {
+          "en": "〜たあとで (after doing) always takes the た form: {食|た}べたあとで. The dictionary form, the て form and the ない form cannot come before あとで.",
+          "zhHant": "「〜たあとで」（做完…以後）前面一定用「た」形：「{食|た}べたあとで」。辭書形、「て」形和「ない」形都不能接「あとで」。"
+        }
+      },
+      {
+        "options": ["だから", "でも", "それから", "それでは"],
+        "answer": 0,
+        "explain": {
+          "en": "It snows every day, and because of that Emma does not go out much: a cause and its result, so だから (so). でも shows contrast, それから adds the next event, and それでは means \"well then\".",
+          "zhHant": "每天下雪，所以不太出門，前後是原因和結果，要用「だから」（所以）。「でも」表示相反，「それから」表示接下來的事，「それでは」是『那麼』。"
+        }
+      },
+      {
+        "options": ["だれ", "どれ", "いつ", "どう"],
+        "answer": 3,
+        "explain": {
+          "en": "〜はどうですか asks how something is: {天気|てんき}はどうですか (how is the weather?). だれ asks about a person, どれ about one of several things, and いつ about a time.",
+          "zhHant": "「〜はどうですか」是問『…怎麼樣』：「{天気|てんき}はどうですか」。「だれ」問人，「どれ」問幾個東西中的哪一個，「いつ」問時間。"
+        }
+      }
+    ]
+  }
+]

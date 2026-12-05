@@ -1,0 +1,461 @@
+{
+  "topic": "keigo",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "three-kinds",
+      "title": { "en": "Three kinds of polite language", "zhHant": "三種敬語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Polite language, {敬語|けいご}, is usually divided into three kinds. {丁寧語|ていねいご} is politeness towards the listener: です, ます and polite words such as お{茶|ちゃ}. {尊敬語|そんけいご} raises the person you are talking about by using special words for their actions, and {謙譲語|けんじょうご} lowers your own actions to show respect. At N5 you need {丁寧語|ていねいご}; the other two start at N4.",
+            "zhHant": "日語的敬語一般分成三種。丁寧語是對聽話者的禮貌：「です」「ます」，以及「お{茶|ちゃ}」等禮貌用詞。尊敬語用特別的說法描述對方的動作，藉此抬高對方；謙讓語則把自己的動作說得謙虛，藉此表示敬意。N5 只需要學丁寧語，另外兩種從 N4 開始。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Kind", "zhHant": "種類" },
+            { "en": "What it does", "zhHant": "作用" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            ["{丁寧語|ていねいご}", { "en": "polite to the listener (N5)", "zhHant": "對聽話者有禮貌（N5）" }, "{学校|がっこう}に{行|い}きます。"],
+            ["{尊敬語|そんけいご}", { "en": "raises the other person's actions (N4 and later)", "zhHant": "抬高對方的動作（N4 以後）" }, "{先生|せんせい}がいらっしゃいます。"],
+            ["{謙譲語|けんじょうご}", { "en": "lowers your own actions (N4 and later)", "zhHant": "把自己的動作說得謙虛（N4 以後）" }, "{林|りん}と{申|もう}します。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{丁寧語|ていねいご} is simply the です／ます style you already know. With it you can talk politely to anyone: teachers, shop staff, strangers and people older than you. Even when the people around you use more advanced keigo, です and ます are a safe choice for a learner.",
+            "zhHant": "丁寧語其實就是你已經學過的「です／ます」體。用這種說法，對老師、店員、陌生人和長輩說話都很得體。即使周圍的人用了更高級的敬語，對學習者來說，「です」「ます」仍然是安全的選擇。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-01",
+          "ask": { "en": "です and ます belong to which kind of polite language?", "zhHant": "「です」和「ます」屬於哪一種敬語？" },
+          "options": ["{丁寧語|ていねいご}", "{尊敬語|そんけいご}", "{謙譲語|けんじょうご}"],
+          "answer": 0,
+          "explain": {
+            "en": "です and ます are {丁寧語|ていねいご}, politeness towards the listener. {尊敬語|そんけいご} and {謙譲語|けんじょうご} use special words for actions and start at N4.",
+            "zhHant": "「です」「ます」是丁寧語，是對聽話者的禮貌。尊敬語和謙讓語要用特別的動作說法，從 N4 開始學。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "o-and-go",
+      "title": { "en": "お and ご before nouns", "zhHant": "名詞前面的「お」和「ご」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Putting お or ご before a noun makes it polite. As a rule of thumb, お goes before native Japanese words (お{茶|ちゃ}, お{金|かね}) and ご before words made of Chinese readings (ご{家族|かぞく}, ご{両親|りょうしん}), but there are common exceptions such as お{元気|げんき} and お{電話|でんわ}. Loanwords such as コーヒー normally take neither.",
+            "zhHant": "在名詞前面加上「お」或「ご」，可以讓說法變得禮貌。大致的規則是：日語固有的詞加「お」（「お{茶|ちゃ}」「お{金|かね}」），漢字音讀的詞加「ご」（「ご{家族|かぞく}」「ご{両親|りょうしん}」）；但也有常見的例外，例如「お{元気|げんき}」「お{電話|でんわ}」。「コーヒー」等外來語通常兩個都不加。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Some words nearly always carry お or ご: お{茶|ちゃ}, お{金|かね}, お{手洗|てあら}い, ご{飯|はん}. Use them for your own things too. But when お or ご shows respect for the other person's things, as in お{名前|なまえ} or ご{家族|かぞく}, do not use it for your own: わたしの{名前|なまえ}は….",
+            "zhHant": "有些詞幾乎一定加「お」或「ご」：「お{茶|ちゃ}」「お{金|かね}」「お{手洗|てあら}い」「ご{飯|はん}」，說自己的東西時也照樣用。但像「お{名前|なまえ}」「ご{家族|かぞく}」這種為了尊重對方而加的「お」「ご」，說到自己時就不能用：「わたしの{名前|なまえ}は…」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Note", "zhHant": "說明" }
+          ],
+          "rows": [
+            ["お{茶|ちゃ}", { "en": "tea", "zhHant": "茶" }, { "en": "nearly always with お", "zhHant": "幾乎一定加「お」" }],
+            ["ご{飯|はん}", { "en": "rice; a meal", "zhHant": "飯；一餐" }, { "en": "nearly always with ご", "zhHant": "幾乎一定加「ご」" }],
+            ["お{名前|なまえ}", { "en": "(your) name", "zhHant": "（您的）名字" }, { "en": "only for someone else's name", "zhHant": "只用在別人的名字" }],
+            ["ご{家族|かぞく}", { "en": "(your) family", "zhHant": "（您的）家人" }, { "en": "only for someone else's family", "zhHant": "只用在別人的家人" }],
+            ["お{仕事|しごと}", { "en": "(your) work", "zhHant": "（您的）工作" }, { "en": "only for someone else's work", "zhHant": "只用在別人的工作" }],
+            ["お{元気|げんき}", { "en": "well, in good health", "zhHant": "健康、有精神" }, { "en": "お{元気|げんき}ですか: How are you?", "zhHant": "「お{元気|げんき}ですか」：您好嗎？" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "お{名前|なまえ}は{何|なん}ですか。", "en": "What is your name?", "zhHant": "請問您叫什麼名字？" },
+            { "ja": "ご{家族|かぞく}はお{元気|げんき}ですか。", "en": "Is your family well?", "zhHant": "您的家人都好嗎？" },
+            { "ja": "お{茶|ちゃ}をどうぞ。", "en": "Please have some tea.", "zhHant": "請喝茶。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-02",
+          "ja": "{先生|せんせい}、ご（　）はお{元気|げんき}ですか。",
+          "options": ["{家族|かぞく}", "{名前|なまえ}", "{茶|ちゃ}", "{金|かね}"],
+          "answer": 0,
+          "translation": { "en": "Sensei, is your family well?", "zhHant": "老師，您的家人都好嗎？" },
+          "explain": {
+            "en": "{家族|かぞく} is a word with Chinese readings and takes ご: ご{家族|かぞく}. {名前|なまえ}, {茶|ちゃ} and {金|かね} take お, not ご.",
+            "zhHant": "「{家族|かぞく}」是音讀的詞，要加「ご」：「ご{家族|かぞく}」。「{名前|なまえ}」「{茶|ちゃ}」「{金|かね}」加的是「お」，不是「ご」。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-03",
+          "ask": { "en": "Which sentence is natural?", "zhHant": "哪一句自然？" },
+          "options": ["わたしの{名前|なまえ}は{林|りん}です。", "わたしのお{名前|なまえ}は{林|りん}です。", "わたしのご{名前|なまえ}は{林|りん}です。"],
+          "answer": 0,
+          "explain": {
+            "en": "お{名前|なまえ} shows respect for someone else's name, so you never use it for your own. ご{名前|なまえ} does not exist.",
+            "zhHant": "「お{名前|なまえ}」是尊重別人名字的說法，不能用在自己身上。「ご{名前|なまえ}」這個說法不存在。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "san-sama-sensei",
+      "title": { "en": "〜さん, 〜{様|さま} and {先生|せんせい}", "zhHant": "「〜さん」「〜{様|さま}」和「{先生|せんせい}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Add 〜さん to other people's names, usually the family name: {田中|たなか}さん. 〜{様|さま} is more formal; shops, hotels and offices use it for customers, and it is written on envelopes. Teachers and doctors are called {先生|せんせい}, alone or after the family name: {田中|たなか}{先生|せんせい}, never {先生|せんせい}さん.",
+            "zhHant": "提到別人時，在名字（通常是姓）後面加「〜さん」：「{田中|たなか}さん」。「〜{様|さま}」更正式，商店、飯店、公司對客人用，信封上也寫「〜{様|さま}」。老師和醫生稱為「{先生|せんせい}」，可以單獨用，也可以接在姓後面：「{田中|たなか}{先生|せんせい}」，但不能說「{先生|せんせい}さん」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Never put さん, {様|さま} or {先生|せんせい} after your own name, even when you introduce yourself: say {林|りん}です, not {林|りん}さんです. Also remember that {先生|せんせい} means \"teacher\" or \"doctor\"; it is not a word for \"Mr\".",
+            "zhHant": "自己的名字後面絕對不加「さん」「{様|さま}」或「{先生|せんせい}」，自我介紹時也一樣：要說「{林|りん}です」，不是「{林|りん}さんです」。另外要注意：日語的「{先生|せんせい}」是『老師、醫生』，不是中文裡稱呼男士的『先生』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "はじめまして。{林|りん}です。", "en": "Nice to meet you. I'm Lin.", "zhHant": "初次見面，我姓林。" },
+            { "ja": "{田中|たなか}{先生|せんせい}は{教室|きょうしつ}にいます。", "en": "Tanaka-sensei is in the classroom.", "zhHant": "田中老師在教室裡。" },
+            { "ja": "{陳|ちん}{様|さま}、こちらへどうぞ。", "en": "Mr Chen, this way, please.", "zhHant": "陳先生，這邊請。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-04",
+          "ask": { "en": "Your family name is {陳|ちん}. Which self-introduction is correct?", "zhHant": "你姓陳。哪一個自我介紹正確？" },
+          "options": ["はじめまして。{陳|ちん}です。", "はじめまして。{陳|ちん}さんです。", "はじめまして。{陳|ちん}{様|さま}です。"],
+          "answer": 0,
+          "explain": {
+            "en": "さん and {様|さま} show respect for someone else, so they are never used for yourself. Just say your name + です.",
+            "zhHant": "「さん」和「{様|さま}」是對別人的敬稱，不能用在自己身上。只要說名字加「です」就可以了。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-05",
+          "ask": { "en": "Who would say this?", "zhHant": "這句話最可能是誰說的？" },
+          "ja": "{木村|きむら}{様|さま}、お{待|ま}たせしました。",
+          "options": [
+            { "en": "A shop or hotel employee, to a customer", "zhHant": "店員或飯店員工對客人說" },
+            { "en": "Mr Kimura, about himself", "zhHant": "木村先生說自己" },
+            { "en": "A student, to a close friend", "zhHant": "學生對好朋友說" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Mr Kimura, thank you for waiting.", "zhHant": "木村先生，讓您久等了。" },
+          "explain": {
+            "en": "〜{様|さま} is the formal title that shops, hotels and offices use for customers. Nobody uses it for themselves, and it is far too formal for a friend.",
+            "zhHant": "「〜{様|さま}」是商店、飯店、公司稱呼客人的正式說法。沒有人會用在自己身上，對朋友用也太正式了。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-06",
+          "ask": { "en": "How do you greet your teacher, Ms Tanaka?", "zhHant": "跟田中老師打招呼，要怎麼說？" },
+          "options": [
+            "{田中|たなか}{先生|せんせい}、おはようございます。",
+            "{田中|たなか}{先生|せんせい}さん、おはようございます。",
+            "{先生|せんせい}さん、おはようございます。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{先生|せんせい} is already a respectful title, so it replaces さん. {先生|せんせい}さん is a typical beginner's mistake.",
+            "zhHant": "「{先生|せんせい}」本身就是敬稱，用了就不再加「さん」。「{先生|せんせい}さん」是初學者常犯的錯誤。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "family-words",
+      "title": { "en": "Your family and other people's families", "zhHant": "自己的家人和別人的家人" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese has two sets of family words. When you talk to others about your own family, use the plain words: {母|はは}, {父|ちち}, {兄|あに}. For someone else's family, use the polite words with さん: お{母|かあ}さん, お{父|とう}さん, お{兄|にい}さん. Calling your own mother お{母|かあ}さん when you talk to a teacher sounds childish.",
+            "zhHant": "日語的家人稱謂有兩套。跟別人提到自己的家人時，用不加敬稱的說法：「{母|はは}」「{父|ちち}」「{兄|あに}」。說到別人的家人時，用加「さん」的禮貌說法：「お{母|かあ}さん」「お{父|とう}さん」「お{兄|にい}さん」。跟老師說話時把自己的媽媽說成「お{母|かあ}さん」，聽起來很孩子氣。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "My family (talking to others)", "zhHant": "自己的家人（對別人說）" },
+            { "en": "Someone else's family", "zhHant": "別人的家人" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{父|ちち}", "お{父|とう}さん", { "en": "father", "zhHant": "父親、爸爸" }],
+            ["{母|はは}", "お{母|かあ}さん", { "en": "mother", "zhHant": "母親、媽媽" }],
+            ["{兄|あに}", "お{兄|にい}さん", { "en": "older brother", "zhHant": "哥哥" }],
+            ["{姉|あね}", "お{姉|ねえ}さん", { "en": "older sister", "zhHant": "姊姊" }],
+            ["{弟|おとうと}", "{弟|おとうと}さん", { "en": "younger brother", "zhHant": "弟弟" }],
+            ["{妹|いもうと}", "{妹|いもうと}さん", { "en": "younger sister", "zhHant": "妹妹" }],
+            ["{祖父|そふ}", "おじいさん", { "en": "grandfather", "zhHant": "爺爺、外公" }],
+            ["{祖母|そぼ}", "おばあさん", { "en": "grandmother", "zhHant": "奶奶、外婆" }],
+            ["{両親|りょうしん}", "ご{両親|りょうしん}", { "en": "parents", "zhHant": "父母" }],
+            ["{家族|かぞく}", "ご{家族|かぞく}", { "en": "family", "zhHant": "家人" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "One exception: when you call your own family at home, you use the polite set: お{母|かあ}さん、ただいま！ Younger brothers and sisters are simply called by their names.",
+            "zhHant": "只有一個例外：在家直接叫自己的家人時，用禮貌的那一套：「お{母|かあ}さん、ただいま！」弟弟妹妹則直接叫名字。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{母|はは}は{銀行|ぎんこう}で{働|はたら}いています。", "en": "My mother works at a bank.", "zhHant": "我媽媽在銀行上班。" },
+            { "ja": "{鈴木|すずき}さんのお{姉|ねえ}さんは{学生|がくせい}ですか。", "en": "Is your older sister a student, Suzuki-san?", "zhHant": "鈴木小姐，你姊姊是學生嗎？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-07",
+          "ja": "{先生|せんせい}、これは（　）が{作|つく}ったお{菓子|かし}です。",
+          "options": ["{母|はは}", "お{母|かあ}さん", "{母|かあ}さん"],
+          "answer": 0,
+          "translation": { "en": "Sensei, these are sweets my mother made.", "zhHant": "老師，這是我媽媽做的點心。" },
+          "explain": {
+            "en": "When you talk to someone else about your own mother, use {母|はは}. お{母|かあ}さん is for someone else's mother, or for calling your own mother at home, and {母|かあ}さん is family talk.",
+            "zhHant": "跟別人提到自己的媽媽時，用「{母|はは}」。「お{母|かあ}さん」用在別人的媽媽，或在家叫自己的媽媽；「{母|かあ}さん」是家人之間的說法。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-08",
+          "ask": {
+            "en": "You are talking to Suzuki-san about her younger sister. Which word do you use?",
+            "zhHant": "你跟鈴木小姐聊到她的妹妹。要用哪一個說法？"
+          },
+          "options": ["{妹|いもうと}さん", "{妹|いもうと}", "お{妹|いもうと}さん"],
+          "answer": 0,
+          "explain": {
+            "en": "Someone else's younger sister is {妹|いもうと}さん. {妹|いもうと} alone is for your own sister, and お{妹|いもうと}さん is not used.",
+            "zhHant": "別人的妹妹是「{妹|いもうと}さん」。只說「{妹|いもうと}」是指自己的妹妹，而「お{妹|いもうと}さん」這個說法不存在。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polite-words",
+      "title": { "en": "Polite versions of everyday words", "zhHant": "日常用語的禮貌說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some everyday words have a more polite partner. You hear them all the time in shops, offices and on the phone, and using them yourself makes you sound polite. こちら, そちら, あちら and どちら are the polite forms of ここ, そこ, あそこ and どこ, and こちら also means \"this person\" when you introduce someone.",
+            "zhHant": "有些日常用語有更禮貌的說法。在商店、公司、電話裡經常聽到，自己用也會顯得有禮貌。「こちら」「そちら」「あちら」「どちら」是「ここ」「そこ」「あそこ」「どこ」的禮貌說法；介紹別人時，「こちら」也可以指『這一位』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Everyday", "zhHant": "一般說法" },
+            { "en": "Polite", "zhHant": "禮貌說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["だれ", "どなた", { "en": "who", "zhHant": "誰" }, "どなたですか。"],
+            ["ここ", "こちら", { "en": "here; this way; this person", "zhHant": "這裡；這邊；這一位" }, "こちらは{山田|やまだ}さんです。"],
+            ["どこ", "どちら", { "en": "where; which way", "zhHant": "哪裡；哪邊" }, "お{手洗|てあら}いはどちらですか。"],
+            ["どう", "いかが", { "en": "how; how about", "zhHant": "如何；要不要" }, "コーヒーはいかがですか。"],
+            ["いい", "よろしい", { "en": "good, all right", "zhHant": "好、可以" }, "これでよろしいですか。"],
+            ["ちょっと", "{少々|しょうしょう}", { "en": "a little; a moment", "zhHant": "一點；稍微" }, "{少々|しょうしょう}お{待|ま}ちください。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-09",
+          "ask": { "en": "Which is the polite word for どこ?", "zhHant": "「どこ」的禮貌說法是哪一個？" },
+          "options": ["どちら", "どなた", "いかが", "こちら"],
+          "answer": 0,
+          "explain": {
+            "en": "どちら is the polite どこ: お{手洗|てあら}いはどちらですか. どなた is the polite だれ, いかが the polite どう, and こちら the polite ここ.",
+            "zhHant": "「どちら」是「どこ」的禮貌說法：「お{手洗|てあら}いはどちらですか」。「どなた」是「だれ」，「いかが」是「どう」，「こちら」是「ここ」的禮貌說法。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-10",
+          "ask": { "en": "You want to offer a guest some tea. Which is natural?", "zhHant": "你想請客人喝茶。哪一句最自然？" },
+          "options": ["お{茶|ちゃ}はいかがですか。", "お{茶|ちゃ}はどなたですか。", "お{茶|ちゃ}はどうでしたか。", "お{茶|ちゃ}をください。"],
+          "answer": 0,
+          "explain": {
+            "en": "〜はいかがですか is the polite way to offer something. どなた means \"who\", どうでしたか asks how something was, and お{茶|ちゃ}をください asks for tea for yourself.",
+            "zhHant": "「〜はいかがですか」是請對方用東西的禮貌說法。「どなた」是『誰』，「どうでしたか」是問某件事怎麼樣，「お{茶|ちゃ}をください」則是自己要茶。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-11",
+          "ask": {
+            "en": "Your teacher says こちらは{山田|やまだ}さんです。 What does こちら mean here?",
+            "zhHant": "老師說：「こちらは{山田|やまだ}さんです。」這裡的「こちら」是什麼意思？"
+          },
+          "options": [
+            { "en": "this person", "zhHant": "這一位" },
+            { "en": "over there", "zhHant": "那邊" },
+            { "en": "which way", "zhHant": "哪邊" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "When you introduce someone, こちら politely means \"this person\". \"Over there\" is あちら and \"which way\" is どちら.",
+            "zhHant": "介紹別人時，「こちら」是『這一位』的禮貌說法。『那邊』是「あちら」，『哪邊』是「どちら」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "set-phrases",
+      "title": { "en": "Phrases for shops and everyday life", "zhHant": "商店裡和日常生活中的常用語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Shop and restaurant staff speak very politely, and a few phrases come up again and again. You do not need to say them yourself, but you should understand them. 〜でございます is a very polite です: コーヒーでございます, \"here is your coffee\".",
+            "zhHant": "店員說話非常有禮貌，有幾句話一再出現。這些不必自己說，但要聽得懂。「〜でございます」是非常有禮貌的「です」：「コーヒーでございます」意思是『這是您的咖啡』。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "いらっしゃいませ",
+              "meaning": { "en": "Welcome! (as you come into a shop)", "zhHant": "歡迎光臨" },
+              "note": { "en": "You do not need to answer; a small nod is enough.", "zhHant": "不需要回答，輕輕點頭就可以了。" }
+            },
+            { "ja": "{少々|しょうしょう}お{待|ま}ちください", "meaning": { "en": "Please wait a moment.", "zhHant": "請稍等。" } },
+            { "ja": "かしこまりました", "meaning": { "en": "Certainly. (I understand your request.)", "zhHant": "好的，明白了。（接受客人的要求）" } },
+            { "ja": "お{待|ま}たせしました", "meaning": { "en": "Sorry to have kept you waiting.", "zhHant": "讓您久等了。" } },
+            { "ja": "〜でございます", "meaning": { "en": "a very polite です", "zhHant": "非常有禮貌的「です」" } },
+            { "ja": "ありがとうございました", "meaning": { "en": "Thank you (for coming).", "zhHant": "謝謝光臨。" } }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "These are the phrases to say yourself. They are polite enough for any situation, so you can use them with teachers, staff and strangers.",
+            "zhHant": "下面是自己要會說的話。這些說法在任何場合都夠禮貌，對老師、店員和陌生人都可以用。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "お{願|ねが}いします",
+              "meaning": { "en": "Please. (when asking for something)", "zhHant": "麻煩您、拜託。（請求時）" },
+              "note": { "en": "コーヒーをお{願|ねが}いします: A coffee, please.", "zhHant": "「コーヒーをお{願|ねが}いします」：請給我咖啡。" }
+            },
+            {
+              "ja": "{失礼|しつれい}します",
+              "meaning": { "en": "Excuse me. (entering or leaving a room)", "zhHant": "打擾了、告辭了。（進出房間時）" },
+              "note": { "en": "Said at the door of a teacher's office, and again when you leave.", "zhHant": "進老師辦公室時說，離開時也說。" }
+            },
+            {
+              "ja": "すみません",
+              "meaning": { "en": "Excuse me; I'm sorry", "zhHant": "不好意思；對不起" },
+              "note": { "en": "Also used to call staff, and to thank someone who took trouble for you.", "zhHant": "也用來叫店員，或向為你費心的人道謝。" }
+            },
+            {
+              "ja": "ありがとうございます",
+              "meaning": { "en": "Thank you.", "zhHant": "謝謝。" },
+              "note": { "en": "ありがとうございました thanks someone for something that is over.", "zhHant": "「ありがとうございました」是對已經結束的事道謝。" }
+            },
+            {
+              "ja": "どうぞ",
+              "meaning": { "en": "Please, go ahead. (offering)", "zhHant": "請。（請對方先做、請對方用）" },
+              "note": { "en": "どうぞ is for offering; お{願|ねが}いします is for asking.", "zhHant": "「どうぞ」用在請對方用；「お{願|ねが}いします」用在請求。" }
+            },
+            {
+              "ja": "どうも",
+              "meaning": { "en": "Thanks. (short and light)", "zhHant": "謝謝。（簡短、輕鬆）" },
+              "note": { "en": "Fine for small things, such as taking your receipt. どうもありがとうございます is very polite.", "zhHant": "適合小事，例如接過收據時。「どうもありがとうございます」則非常有禮貌。" }
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "店員", "ja": "いらっしゃいませ。", "en": "Welcome.", "zhHant": "歡迎光臨。" },
+            { "speaker": "客", "ja": "すみません、コーヒーを{一|ひと}つお{願|ねが}いします。", "en": "Excuse me, one coffee, please.", "zhHant": "不好意思，請給我一杯咖啡。" },
+            { "speaker": "店員", "ja": "かしこまりました。{少々|しょうしょう}お{待|ま}ちください。", "en": "Certainly. Please wait a moment.", "zhHant": "好的。請稍等。" },
+            { "speaker": "店員", "ja": "お{待|ま}たせしました。コーヒーでございます。", "en": "Sorry to keep you waiting. Here is your coffee.", "zhHant": "讓您久等了。這是您的咖啡。" },
+            { "speaker": "客", "ja": "どうも。", "en": "Thanks.", "zhHant": "謝謝。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Coming at N4–N3: {尊敬語|そんけいご} and {謙譲語|けんじょうご} proper, with special verbs such as いらっしゃる, {召|め}し{上|あ}がる and {申|もう}す and the patterns お〜になる and お〜する, plus more polite phrases for work and the phone.",
+            "zhHant": "N4～N3 會學到：真正的尊敬語和謙讓語，包括「いらっしゃる」「{召|め}し{上|あ}がる」「{申|もう}す」等特殊動詞，以及「お〜になる」「お〜する」句型，還有職場和電話裡更多的禮貌說法。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-keigo-12",
+          "ask": {
+            "en": "A shop assistant says {少々|しょうしょう}お{待|ま}ちください。 What should you do?",
+            "zhHant": "店員說：「{少々|しょうしょう}お{待|ま}ちください。」你應該怎麼做？"
+          },
+          "options": [
+            { "en": "Wait a moment", "zhHant": "稍等一下" },
+            { "en": "Pay now", "zhHant": "馬上付錢" },
+            { "en": "Leave the shop", "zhHant": "離開店裡" },
+            { "en": "Say what you want to order", "zhHant": "說出要點的東西" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{少々|しょうしょう} is the polite ちょっと, and お{待|ま}ちください means \"please wait\": the assistant is asking you to wait a moment.",
+            "zhHant": "「{少々|しょうしょう}」是「ちょっと」的禮貌說法，「お{待|ま}ちください」是『請等』，店員是請你稍等一下。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-13",
+          "ask": {
+            "en": "You knock on the door of the teachers' room and go in. What do you say?",
+            "zhHant": "你敲了教師辦公室的門，走進去時要說什麼？"
+          },
+          "options": ["{失礼|しつれい}します。", "いらっしゃいませ。", "かしこまりました。", "どうぞ。"],
+          "answer": 0,
+          "explain": {
+            "en": "{失礼|しつれい}します is said when you enter or leave someone's room. いらっしゃいませ and かしこまりました are staff phrases, and どうぞ is what the teacher might say to let you in.",
+            "zhHant": "進出別人的房間時說「{失礼|しつれい}します」。「いらっしゃいませ」和「かしこまりました」是店員說的話，「どうぞ」則是老師請你進來時可能會說的。"
+          }
+        },
+        {
+          "id": "n5-q-keigo-14",
+          "ja": "すみません、コーヒーを{二|ふた}つ（　）。",
+          "options": ["お{願|ねが}いします", "かしこまりました", "いらっしゃいませ", "{失礼|しつれい}します"],
+          "answer": 0,
+          "translation": { "en": "Excuse me, two coffees, please.", "zhHant": "不好意思，請給我兩杯咖啡。" },
+          "explain": {
+            "en": "To ask for something, say 〜をお{願|ねが}いします. かしこまりました and いらっしゃいませ are what the staff say, and {失礼|しつれい}します is for entering or leaving a room.",
+            "zhHant": "請求某樣東西時說「〜をお{願|ねが}いします」。「かしこまりました」和「いらっしゃいませ」是店員說的話，「{失礼|しつれい}します」用在進出房間時。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+[
+  {
+    "id": "n5-rd-001",
+    "format": "short",
+    "title": { "en": "A note on a classmate's desk", "zhHant": "同學桌上的便條" },
+    "text": [
+      "リンさんの{机|つくえ}にメモがありました。",
+      "リンさんへ",
+      "{明日|あした}は{教室|きょうしつ}でテストがありますね。テストのあとで、{郵便局|ゆうびんきょく}へ{荷物|にもつ}を{出|だ}しに{行|い}きます。それから、{一緒|いっしょ}に{昼|ひる}ご{飯|はん}を{食|た}べませんか。12{時|じ}に{食堂|しょくどう}の{前|まえ}で{待|ま}っています。",
+      "キム"
+    ],
+    "translation": {
+      "en": "There was a note on Lin's desk.\nTo Lin,\nWe have a test in the classroom tomorrow, don't we? After the test, I'm going to the post office to send a parcel. After that, shall we have lunch together? I'll be waiting in front of the cafeteria at 12.\nKim",
+      "zhHant": "林的桌上有一張便條。\n給林：\n明天在教室有考試吧。考完試以後，我要去郵局寄包裹。然後，要不要一起吃午餐？我十二點會在學生餐廳前面等你。\n金"
+    },
+    "glossary": [
+      { "ja": "メモ", "meaning": { "en": "note, memo", "zhHant": "便條、紙條" } },
+      { "ja": "{荷物|にもつ}", "meaning": { "en": "parcel, luggage", "zhHant": "包裹、行李" } },
+      { "ja": "{出|だ}しに{行|い}きます", "meaning": { "en": "go to send (it)", "zhHant": "去寄" } },
+      { "ja": "{食堂|しょくどう}", "meaning": { "en": "cafeteria, dining hall", "zhHant": "餐廳、學生餐廳" } },
+      { "ja": "{待|ま}っています", "meaning": { "en": "(I) will be waiting", "zhHant": "（我）會等著" } }
+    ],
+    "questions": [
+      {
+        "q": "キムさんは{明日|あした}の12{時|じ}に、どこにいますか。",
+        "options": [
+          "{教室|きょうしつ}です。",
+          "{郵便局|ゆうびんきょく}です。",
+          "{食堂|しょくどう}の{前|まえ}です。",
+          "{食堂|しょくどう}の{中|なか}です。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "The note ends with 12{時|じ}に{食堂|しょくどう}の{前|まえ}で{待|ま}っています: at twelve Kim will be waiting in front of the cafeteria, not inside it. The test is in the classroom, and Kim goes to the post office after the test, before lunch.",
+          "zhHant": "便條最後寫著「12{時|じ}に{食堂|しょくどう}の{前|まえ}で{待|ま}っています」，所以十二點金會在學生餐廳前面等，不是在裡面。教室是考試的地方，郵局是考完試以後、吃午餐以前要去的地方。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-002",
+    "format": "short",
+    "title": { "en": "A message from a friend", "zhHant": "朋友寄來的訊息" },
+    "text": [
+      "アンナさんからメールが{来|き}ました。",
+      "{田中|たなか}さん、{明日|あした}は{晴|は}れですね。でも、テニスに{行|い}くことができません。{昨日|きのう}から{風邪|かぜ}で{頭|あたま}が{痛|いた}いんです。{今日|きょう}、{病院|びょういん}で{薬|くすり}をもらいました。{来週|らいしゅう}の{土曜日|どようび}はどうですか。",
+      "アンナ"
+    ],
+    "translation": {
+      "en": "An e-mail came from Anna.\nTanaka, it's going to be sunny tomorrow, isn't it? But I can't go to tennis. I've had a cold since yesterday, and my head hurts. I got some medicine at the hospital today. How about next Saturday?\nAnna",
+      "zhHant": "安娜寄來了一封電子郵件。\n田中，明天是晴天吧。可是，我不能去打網球。我從昨天開始感冒，頭很痛。今天在醫院拿了藥。下個星期六怎麼樣？\n安娜"
+    },
+    "glossary": [
+      { "ja": "メール", "meaning": { "en": "e-mail, message", "zhHant": "電子郵件、訊息" } },
+      { "ja": "{晴|は}れ", "meaning": { "en": "sunny weather", "zhHant": "晴天" } },
+      { "ja": "{風邪|かぜ}", "meaning": { "en": "a cold", "zhHant": "感冒" } },
+      { "ja": "{痛|いた}いんです", "meaning": { "en": "(it) hurts (giving the reason)", "zhHant": "很痛（說明原因）" } },
+      { "ja": "{薬|くすり}", "meaning": { "en": "medicine", "zhHant": "藥" } }
+    ],
+    "questions": [
+      {
+        "q": "アンナさんはどうして{明日|あした}テニスに{行|い}きませんか。",
+        "options": [
+          "{雨|あめ}が{降|ふ}るからです。",
+          "{頭|あたま}が{痛|いた}いからです。",
+          "{病院|びょういん}へ{行|い}くからです。",
+          "{薬|くすり}を{買|か}いに{行|い}くからです。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "Anna writes {昨日|きのう}から{風邪|かぜ}で{頭|あたま}が{痛|いた}いんです: she has a cold and a headache. Tomorrow will be sunny ({晴|は}れ), and she already went to the hospital and got medicine today.",
+          "zhHant": "安娜寫著「{昨日|きのう}から{風邪|かぜ}で{頭|あたま}が{痛|いた}いんです」，她感冒了，頭很痛。明天是晴天（「{晴|は}れ」），醫院今天已經去過了，藥也拿到了。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-003",
+    "format": "short",
+    "title": { "en": "A diary entry", "zhHant": "一篇日記" },
+    "text": [
+      "これはハンさんの{日記|にっき}です。",
+      "{今日|きょう}はとても{寒|さむ}かった。{午後|ごご}から{雪|ゆき}が{降|ふ}ったので、{出|で}かけないで、{妹|いもうと}とうちでカレーを{作|つく}った。{少|すこ}し{辛|から}すぎたけど、{父|ちち}は「おいしい」と{言|い}って、たくさん{食|た}べた。"
+    ],
+    "translation": {
+      "en": "This is Han's diary.\nIt was very cold today. It snowed from the afternoon, so I didn't go out, and I made curry at home with my younger sister. It was a little too spicy, but Dad said \"It's delicious\" and ate a lot.",
+      "zhHant": "這是韓的日記。\n今天非常冷。下午開始下雪，所以我沒有出門，和妹妹在家裡做了咖哩。雖然有點太辣，但是爸爸說「很好吃」，吃了很多。"
+    },
+    "glossary": [
+      { "ja": "{日記|にっき}", "meaning": { "en": "diary", "zhHant": "日記" } },
+      { "ja": "{出|で}かけないで", "meaning": { "en": "without going out", "zhHant": "沒有出門，而…" } },
+      { "ja": "{辛|から}すぎた", "meaning": { "en": "was too spicy", "zhHant": "太辣了" } },
+      { "ja": "{正|ただ}しい", "meaning": { "en": "correct, true", "zhHant": "正確的" } }
+    ],
+    "questions": [
+      {
+        "q": "この{日記|にっき}について、{正|ただ}しいものはどれですか。",
+        "options": [
+          "ハンさんは{午後|ごご}、{妹|いもうと}と{出|で}かけました。",
+          "ハンさんは{店|みせ}でカレーを{食|た}べました。",
+          "ハンさんのカレーは{少|すこ}し{甘|あま}かったです。",
+          "お{父|とう}さんはカレーをたくさん{食|た}べました。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The last sentence says {父|ちち}は…たくさん{食|た}べた: Han's father ate a lot of the curry. Han did not go out ({出|で}かけないで), made the curry at home, and it was a little too spicy ({辛|から}すぎた), not sweet.",
+          "zhHant": "最後一句寫著「{父|ちち}は…たくさん{食|た}べた」，爸爸吃了很多咖哩。韓沒有出門（「{出|で}かけないで」），咖哩是在家裡做的，而且是有點太辣（「{辛|から}すぎた」），不是甜。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-004",
+    "format": "short",
+    "title": { "en": "A notice from the teacher", "zhHant": "老師的通知" },
+    "text": [
+      "{先生|せんせい}が{学生|がくせい}にお{知|し}らせを{書|か}きました。",
+      "{学生|がくせい}のみなさんへ",
+      "{明日|あした}の{授業|じゅぎょう}は{教室|きょうしつ}じゃなくて、{図書館|としょかん}の2{階|かい}でします。{辞書|じしょ}を{使|つか}いますから、{持|も}ってきてください。ノートは{要|い}りません。",
+      "{山田|やまだ}"
+    ],
+    "translation": {
+      "en": "The teacher wrote a notice for the students.\nTo all students,\nTomorrow's class will not be in the classroom; it will be on the second floor of the library. We will use dictionaries, so please bring yours. You do not need your notebooks.\nYamada",
+      "zhHant": "老師寫了一張通知給學生。\n各位同學：\n明天的課不在教室上，而是在圖書館二樓上。因為要用字典，請帶來。不需要筆記本。\n山田"
+    },
+    "glossary": [
+      { "ja": "お{知|し}らせ", "meaning": { "en": "notice, announcement", "zhHant": "通知、公告" } },
+      { "ja": "{授業|じゅぎょう}", "meaning": { "en": "class, lesson", "zhHant": "課、上課" } },
+      { "ja": "じゃなくて", "meaning": { "en": "not … but", "zhHant": "不是…而是" } },
+      { "ja": "{持|も}ってきてください", "meaning": { "en": "please bring (it)", "zhHant": "請帶來" } },
+      { "ja": "{要|い}りません", "meaning": { "en": "is not needed", "zhHant": "不需要" } }
+    ],
+    "questions": [
+      {
+        "q": "{学生|がくせい}は{明日|あした}、{何|なに}を{持|も}って、どこへ{行|い}きますか。",
+        "options": [
+          "{辞書|じしょ}を{持|も}って、{図書館|としょかん}へ{行|い}きます。",
+          "{辞書|じしょ}を{持|も}って、{教室|きょうしつ}へ{行|い}きます。",
+          "ノートを{持|も}って、{図書館|としょかん}へ{行|い}きます。",
+          "ノートを{持|も}って、{教室|きょうしつ}へ{行|い}きます。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "The class is not in the classroom but in the library ({教室|きょうしつ}じゃなくて、{図書館|としょかん}の2{階|かい}でします). Students must bring a dictionary ({辞書|じしょ}を…{持|も}ってきてください); notebooks are not needed (ノートは{要|い}りません).",
+          "zhHant": "通知寫著「{教室|きょうしつ}じゃなくて、{図書館|としょかん}の2{階|かい}でします」，上課地點是圖書館。還要帶字典（「{辞書|じしょ}を…{持|も}ってきてください」），筆記本不需要（「ノートは{要|い}りません」）。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-005",
+    "format": "medium",
+    "title": { "en": "A shop I like", "zhHant": "我喜歡的店" },
+    "text": [
+      "{私|わたし}のアパートの{近|ちか}くに、{小|ちい}さいパン{屋|や}があります。おじいさんとおばあさんの{店|みせ}です。{朝|あさ}{七時|しちじ}に{開|あ}きますから、{私|わたし}はよく{学校|がっこう}へ{行|い}く{前|まえ}に、ここで{朝|あさ}ご{飯|はん}のパンを{買|か}います。",
+      "この{店|みせ}のパンはどれもおいしいですが、{私|わたし}はカレーパンが{一番|いちばん}{好|す}きです。{一|ひと}つ200{円|えん}で{少|すこ}し{高|たか}いですが、{大|おお}きくて、{肉|にく}や{野菜|やさい}がたくさん{入|はい}っています。",
+      "{先週|せんしゅう}の{土曜日|どようび}は、{午後|ごご}{三時|さんじ}ごろ{行|い}きましたが、カレーパンはもうありませんでした。おばあさんは「ごめんなさいね」と{言|い}って、{小|ちい}さいパンを{一|ひと}つくれました。それはとても{甘|あま}くて、おいしかったです。{次|つぎ}は{朝|あさ}{行|い}きます。"
+    ],
+    "translation": {
+      "en": "Near my apartment there is a small bakery. It is an old man and an old woman's shop. It opens at seven in the morning, so I often buy bread for breakfast here before going to school.\nAll the bread in this shop is good, but I like the curry bread best. It is 200 yen each, which is a little expensive, but it is big and has lots of meat and vegetables in it.\nLast Saturday I went at about three in the afternoon, but there was no curry bread left. The old woman said, \"I'm sorry,\" and gave me a small bun. It was very sweet and delicious. Next time I will go in the morning.",
+      "zhHant": "我住的公寓附近有一家小麵包店，是一對老爺爺和老奶奶開的店。因為早上七點就開門，所以我常常在上學以前，來這裡買早餐吃的麵包。\n這家店的麵包每一種都很好吃，不過我最喜歡咖哩麵包。一個200日圓，有點貴，但是很大，裡面有很多肉和蔬菜。\n上星期六，我下午三點左右去，咖哩麵包已經沒有了。老奶奶說：「真不好意思喔。」然後送了我一個小麵包。那個麵包很甜，很好吃。下次我要早上去。"
+    },
+    "glossary": [
+      { "ja": "パン{屋|や}", "meaning": { "en": "bakery", "zhHant": "麵包店" } },
+      { "ja": "{開|あ}きます", "meaning": { "en": "opens", "zhHant": "開門" } },
+      { "ja": "{入|はい}っています", "meaning": { "en": "is inside, contains", "zhHant": "裡面有、裝著" } },
+      { "ja": "くれました", "meaning": { "en": "gave (me)", "zhHant": "給了（我）" } },
+      { "ja": "{甘|あま}くて", "meaning": { "en": "sweet, and …", "zhHant": "很甜，而且…" } }
+    ],
+    "questions": [
+      {
+        "q": "カレーパンはどんなパンですか。",
+        "options": [
+          "{安|やす}くて、{小|ちい}さいパンです。",
+          "{高|たか}くて、{甘|あま}いパンです。",
+          "{安|やす}いですが、{小|ちい}さいパンです。",
+          "{少|すこ}し{高|たか}いですが、{大|おお}きいパンです。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The writer says {一|ひと}つ200{円|えん}で{少|すこ}し{高|たか}いですが、{大|おお}きくて…: the curry bread is a little expensive, but big. The sweet bread is the small bun the old woman gave the writer, not the curry bread.",
+          "zhHant": "文中寫著「{一|ひと}つ200{円|えん}で{少|すこ}し{高|たか}いですが、{大|おお}きくて」，咖哩麵包有點貴，但是很大。很甜的是老奶奶送的小麵包，不是咖哩麵包。"
+        }
+      },
+      {
+        "q": "「それ」は{何|なん}ですか。",
+        "options": [
+          "おばあさんがくれたパンです。",
+          "{店|みせ}のカレーパンです。",
+          "{朝|あさ}ご{飯|はん}に{食|た}べるパンです。",
+          "「{私|わたし}」が{買|か}った{小|ちい}さいパンです。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "Just before それ, the old woman gives the writer a small bun ({小|ちい}さいパンを{一|ひと}つくれました), and それ is that bun. The curry bread was already gone, and the writer did not buy the small bun: it was a present.",
+          "zhHant": "「それ」前面一句是「{小|ちい}さいパンを{一|ひと}つくれました」，老奶奶送了一個小麵包，「それ」就是指這個麵包。咖哩麵包已經沒有了，小麵包也不是作者自己買的，是老奶奶送的。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-006",
+    "format": "medium",
+    "title": { "en": "A mistake at my part-time job", "zhHant": "打工時犯的錯" },
+    "text": [
+      "{私|わたし}は{留学生|りゅうがくせい}で、{駅|えき}の{近|ちか}くの{喫茶店|きっさてん}でアルバイトをしています。{先週|せんしゅう}の{金曜日|きんようび}、{店長|てんちょう}が「{日曜日|にちようび}は{七時|しちじ}に{来|き}てください」と{言|い}いました。{日曜日|にちようび}は{夜|よる}がとても{忙|いそが}しいからです。",
+      "{日曜日|にちようび}、{私|わたし}は{午後|ごご}{一時|いちじ}に{店|みせ}へ{行|い}きました。{店長|てんちょう}は「どうしましたか。{七時|しちじ}ですよ」と{言|い}いました。{私|わたし}は「しちじ」を「いちじ」だと{思|おも}いました。{顔|かお}が{赤|あか}くなりました。",
+      "それから、{店|みせ}でコーヒーを{一杯|いっぱい}{飲|の}んで、{家|いえ}へ{帰|かえ}りました。{夜|よる}、また{店|みせ}へ{行|い}って、{十時|じゅうじ}まで{働|はたら}きました。{本当|ほんとう}に{忙|いそが}しかったです。{今|いま}は、{時間|じかん}を{聞|き}いたとき、いつもノートに{書|か}きます。"
+    ],
+    "translation": {
+      "en": "I am an international student, and I work part-time at a café near the station. Last Friday, the manager said, \"Please come at seven on Sunday.\" That is because Sunday evenings are very busy.\nOn Sunday, I went to the café at one in the afternoon. The manager said, \"What's wrong? It's seven o'clock.\" I had thought \"shichiji\" (seven o'clock) was \"ichiji\" (one o'clock). My face turned red.\nAfter that, I drank a cup of coffee at the café and went home. In the evening I went to the café again and worked until ten. It was really busy. Now, when I hear a time, I always write it in my notebook.",
+      "zhHant": "我是留學生，在車站附近的咖啡店打工。上星期五，店長說：「星期天請七點來。」因為星期天晚上非常忙。\n星期天，我下午一點就去了店裡。店長說：「怎麼了？是七點喔。」原來我把『七點』聽成了『一點』。我的臉都紅了。\n後來，我在店裡喝了一杯咖啡，就回家了。晚上我又去店裡，一直工作到十點。真的很忙。現在，我聽到時間的時候，總是會寫在筆記本上。"
+    },
+    "glossary": [
+      { "ja": "{喫茶店|きっさてん}", "meaning": { "en": "café, coffee shop", "zhHant": "咖啡店" } },
+      { "ja": "{店長|てんちょう}", "meaning": { "en": "shop manager", "zhHant": "店長" } },
+      { "ja": "だと{思|おも}いました", "meaning": { "en": "thought (it) was", "zhHant": "以為是" } },
+      { "ja": "{赤|あか}くなりました", "meaning": { "en": "turned red", "zhHant": "變紅了" } },
+      { "ja": "{一杯|いっぱい}", "meaning": { "en": "one cup", "zhHant": "一杯" } }
+    ],
+    "questions": [
+      {
+        "q": "「{私|わたし}」はどうして{日曜日|にちようび}の{午後|ごご}{一時|いちじ}に{店|みせ}へ{行|い}きましたか。",
+        "options": [
+          "{店長|てんちょう}が{一時|いちじ}と{言|い}ったからです。",
+          "{日曜日|にちようび}は{昼|ひる}が{忙|いそが}しいからです。",
+          "「しちじ」を「いちじ」だと{思|おも}ったからです。",
+          "{店|みせ}でコーヒーを{飲|の}みたかったからです。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "{私|わたし}は「しちじ」を「いちじ」だと{思|おも}いました: the writer heard seven as one. The manager really said {七時|しちじ}, because Sunday evenings ({夜|よる}) are busy, not the daytime. The coffee came later, after the mistake.",
+          "zhHant": "文中寫著「{私|わたし}は『しちじ』を『いちじ』だと{思|おも}いました」，作者把七點聽成了一點。店長說的其實是「{七時|しちじ}」，因為星期天晚上（「{夜|よる}」）很忙，不是白天忙。喝咖啡是弄錯以後的事。"
+        }
+      },
+      {
+        "q": "「{私|わたし}」は{日曜日|にちようび}の{夜|よる}、{何|なに}をしましたか。",
+        "options": [
+          "{家|いえ}でコーヒーを{飲|の}みました。",
+          "{店|みせ}で{十時|じゅうじ}まで{働|はたら}きました。",
+          "{店|みせ}で{七時|しちじ}まで{働|はたら}きました。",
+          "{家|いえ}へ{帰|かえ}って、{寝|ね}ました。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "{夜|よる}、また{店|みせ}へ{行|い}って、{十時|じゅうじ}まで{働|はたら}きました: in the evening the writer went back and worked until ten. The coffee was at the café in the afternoon, and seven was the time to start work, not to finish.",
+          "zhHant": "文中寫著「{夜|よる}、また{店|みせ}へ{行|い}って、{十時|じゅうじ}まで{働|はたら}きました」，晚上又去店裡工作到十點。咖啡是下午在店裡喝的，七點是開始工作的時間，不是結束的時間。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-007",
+    "format": "medium",
+    "title": { "en": "A friend from university", "zhHant": "大學的朋友" },
+    "text": [
+      "{山本|やまもと}さんは{大学|だいがく}の{友達|ともだち}です。{背|せ}が{高|たか}くて、あまり{話|はな}さない{静|しず}かな{人|ひと}ですが、{鳥|とり}の{話|はなし}をするときは、とてもよく{話|はな}します。{山本|やまもと}さんは{鳥|とり}の{写真|しゃしん}を{撮|と}るのが{大好|だいす}きです。",
+      "{先月|せんげつ}の{日曜日|にちようび}、{山本|やまもと}さんと{町|まち}の{北|きた}にある{大|おお}きい{池|いけ}へ{行|い}きました。そこには、{冬|ふゆ}に{遠|とお}い{国|くに}から{来|く}る{鳥|とり}がたくさんいます。{私|わたし}たちは{朝|あさ}{六時|ろくじ}から{十時|じゅうじ}まで、{池|いけ}のそばで{鳥|とり}を{見|み}ました。{山本|やまもと}さんは{鳥|とり}の{名前|なまえ}をよく{知|し}っています。{寒|さむ}かったですが、とても{楽|たの}しかったです。",
+      "{私|わたし}も{鳥|とり}が{好|す}きになりました。{来月|らいげつ}、{駅|えき}の{前|まえ}のカメラ{屋|や}でカメラを{買|か}うつもりです。{山本|やまもと}さんに{写真|しゃしん}の{撮|と}り{方|かた}を{習|なら}いたいです。"
+    ],
+    "translation": {
+      "en": "Yamamoto is a friend from university. Yamamoto is tall and a quiet person who does not talk much, but talks a lot when the subject is birds. Yamamoto loves taking photos of birds.\nOne Sunday last month, I went with Yamamoto to a big pond in the north of the town. There are many birds there that come from faraway countries in winter. We watched the birds beside the pond from six to ten in the morning. Yamamoto knows the names of the birds well. It was cold, but it was a lot of fun.\nI have come to like birds too. Next month I plan to buy a camera at the camera shop in front of the station. I want to learn from Yamamoto how to take photos.",
+      "zhHant": "山本是我大學的朋友。山本個子很高，是個不太說話、很安靜的人，可是聊到鳥的時候，就會說很多話。山本非常喜歡拍鳥的照片。\n上個月的一個星期天，我和山本一起去了城鎮北邊的一個大池塘。那裡有很多冬天從遙遠的國家飛來的鳥。我們從早上六點到十點，在池塘旁邊看鳥。山本很清楚鳥的名字。雖然很冷，但是非常開心。\n我也變得喜歡鳥了。下個月我打算在車站前面的相機店買相機。我想跟山本學拍照的方法。"
+    },
+    "glossary": [
+      { "ja": "{背|せ}が{高|たか}くて", "meaning": { "en": "tall, and …", "zhHant": "個子高，而且…" } },
+      { "ja": "{撮|と}るのが", "meaning": { "en": "taking (photos)", "zhHant": "拍（照片）" } },
+      { "ja": "{池|いけ}", "meaning": { "en": "pond", "zhHant": "池塘" } },
+      { "ja": "{好|す}きになりました", "meaning": { "en": "have come to like", "zhHant": "變得喜歡了" } },
+      { "ja": "{撮|と}り{方|かた}", "meaning": { "en": "how to take (photos)", "zhHant": "拍的方法" } }
+    ],
+    "questions": [
+      {
+        "q": "{山本|やまもと}さんはどんな{人|ひと}ですか。",
+        "options": [
+          "いつもよく{話|はな}す、にぎやかな{人|ひと}です。",
+          "{鳥|とり}の{話|はなし}のときは、よく{話|はな}す{人|ひと}です。",
+          "{背|せ}が{低|ひく}くて、あまり{話|はな}さない{人|ひと}です。",
+          "カメラ{屋|や}で{働|はたら}いている{人|ひと}です。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "Yamamoto is a quiet person who does not talk much, but {鳥|とり}の{話|はなし}をするときは、とてもよく{話|はな}します. Yamamoto is tall ({背|せ}が{高|たか}くて) and a university friend; the camera shop is where the writer plans to buy a camera.",
+          "zhHant": "山本平常話不多，但是「{鳥|とり}の{話|はなし}をするときは、とてもよく{話|はな}します」。山本個子很高（「{背|せ}が{高|たか}くて」），是大學的朋友；相機店是作者打算去買相機的地方。"
+        }
+      },
+      {
+        "q": "「そこ」はどこですか。",
+        "options": [
+          "{山本|やまもと}さんの{大学|だいがく}です。",
+          "{鳥|とり}が{来|く}る{遠|とお}い{国|くに}です。",
+          "{駅|えき}の{前|まえ}のカメラ{屋|や}です。",
+          "{町|まち}の{北|きた}にある{池|いけ}です。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The sentence before そこ says they went to {町|まち}の{北|きた}にある{大|おお}きい{池|いけ}, so そこ is that pond. The faraway countries are where the birds come from, not the place they visited.",
+          "zhHant": "「そこ」前一句說兩人去了「{町|まち}の{北|きた}にある{大|おお}きい{池|いけ}」，所以「そこ」就是指這個池塘。遙遠的國家是鳥飛來的地方，不是兩人去的地方。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-008",
+    "format": "info",
+    "title": { "en": "A sports centre notice", "zhHant": "運動中心的公告" },
+    "text": ["スポーツセンターに、このお{知|し}らせがあります。"],
+    "notice": {
+      "title": "さくらスポーツセンターの{子供|こども}プール{教室|きょうしつ}",
+      "lines": [
+        "{四月|しがつ}から{新|あたら}しいクラスが{始|はじ}まります。",
+        "クラスは{一週間|いっしゅうかん}に{二回|にかい}です。{土曜日|どようび}のクラスは{一回|いっかい}です。",
+        "お{金|かね}は{一|いっ}か{月|げつ}3,000{円|えん}です。{土曜日|どようび}のクラスは2,000{円|えん}です。",
+        "{入|はい}りたい{人|ひと}は、スポーツセンターに{来|き}て、{名前|なまえ}を{書|か}いてください。"
+      ],
+      "table": {
+        "head": ["クラス", "{曜日|ようび}", "{時間|じかん}", "{何歳|なんさい}"],
+        "rows": [
+          ["{海|うみ}クラス", "{月|げつ}・{水|すい}", "{午後|ごご}3{時|じ}〜4{時|じ}", "4〜6{歳|さい}"],
+          ["{空|そら}クラス", "{火|か}・{木|もく}", "{午後|ごご}4{時|じ}〜5{時|じ}", "7〜12{歳|さい}"],
+          ["{山|やま}クラス", "{水|すい}・{金|きん}", "{午後|ごご}5{時|じ}〜6{時|じ}", "7〜12{歳|さい}"],
+          ["{川|かわ}クラス", "{土|ど}", "{午前|ごぜん}10{時|じ}〜11{時|じ}", "4〜6{歳|さい}"]
+        ]
+      }
+    },
+    "translation": {
+      "en": "This notice is at the sports centre.\nSakura Sports Centre: swimming classes for children\nNew classes start in April.\nEach class meets twice a week. The Saturday class meets once a week.\nThe fee is 3,000 yen a month. The Saturday class is 2,000 yen.\nIf you want to join, please come to the sports centre and write your name.\nClass | Days | Time | Age\nUmi (Sea) | Mon, Wed | 3–4 p.m. | 4–6\nSora (Sky) | Tue, Thu | 4–5 p.m. | 7–12\nYama (Mountain) | Wed, Fri | 5–6 p.m. | 7–12\nKawa (River) | Sat | 10–11 a.m. | 4–6",
+      "zhHant": "運動中心貼著這張公告。\n櫻花運動中心的兒童游泳班\n四月開始有新的班。\n每一班一個星期上兩次課。星期六的班一個星期上一次。\n費用是一個月3,000日圓。星期六的班是2,000日圓。\n想參加的人，請到運動中心來寫下名字。\n班級｜星期｜時間｜年齡\n海班｜一、三｜下午3點到4點｜4到6歲\n天空班｜二、四｜下午4點到5點｜7到12歲\n山班｜三、五｜下午5點到6點｜7到12歲\n河班｜六｜上午10點到11點｜4到6歲"
+    },
+    "glossary": [
+      { "ja": "プール{教室|きょうしつ}", "meaning": { "en": "swimming class", "zhHant": "游泳班" } },
+      { "ja": "{一週間|いっしゅうかん}に{二回|にかい}", "meaning": { "en": "twice a week", "zhHant": "一個星期兩次" } },
+      { "ja": "{一|いっ}か{月|げつ}", "meaning": { "en": "one month", "zhHant": "一個月" } },
+      { "ja": "{何歳|なんさい}", "meaning": { "en": "how old, age", "zhHant": "幾歲、年齡" } }
+    ],
+    "questions": [
+      {
+        "q": "マリアさんの{子供|こども}は8{歳|さい}です。{月曜日|げつようび}から{金曜日|きんようび}まで、{午後|ごご}4{時|じ}{半|はん}まで{学校|がっこう}にいます。どのクラスに{入|はい}ることができますか。",
+        "options": [
+          "{海|うみ}クラスです。",
+          "{空|そら}クラスです。",
+          "{山|やま}クラスです。",
+          "{川|かわ}クラスです。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "An 8-year-old can only join a class for ages 7–12: {空|そら}クラス or {山|やま}クラス. {空|そら}クラス starts at 4 p.m., but the child is at school until 4:30, so only {山|やま}クラス (Wednesday and Friday, 5–6 p.m.) fits.",
+          "zhHant": "8歲的孩子只能參加7到12歲的班，也就是「{空|そら}クラス」或「{山|やま}クラス」。「{空|そら}クラス」下午4點開始，可是孩子在學校待到4點半，所以只有星期三、五下午5點到6點的「{山|やま}クラス」可以。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5-rd-009",
+    "format": "info",
+    "title": { "en": "A bus timetable", "zhHant": "公車時刻表" },
+    "text": ["みどり{駅|えき}の{前|まえ}に、これがあります。"],
+    "notice": {
+      "title": "みどり{駅|えき}から、かもめ{公園|こうえん}へ{行|い}くバス（{土曜日|どようび}・{日曜日|にちようび}）",
+      "lines": [
+        "ふつうのバスは300{円|えん}、{速|はや}いバスは500{円|えん}です。{子供|こども}は{半分|はんぶん}です。",
+        "{速|はや}いバスは、かもめ{公園|こうえん}まで、どこにも{止|と}まりません。",
+        "かもめ{公園|こうえん}は{午前|ごぜん}9{時|じ}から{午後|ごご}5{時|じ}までです。",
+        "{帰|かえ}りのバスは、{公園|こうえん}の{入口|いりぐち}の{前|まえ}から{乗|の}ってください。"
+      ],
+      "table": {
+        "head": ["みどり{駅|えき}を{出|で}る", "かもめ{公園|こうえん}に{着|つ}く", "バス"],
+        "rows": [
+          ["8:30", "9:20", "ふつう"],
+          ["9:00", "9:50", "ふつう"],
+          ["9:20", "10:10", "ふつう"],
+          ["9:30", "9:55", "{速|はや}い"],
+          ["9:40", "10:30", "ふつう"],
+          ["10:00", "10:25", "{速|はや}い"]
+        ]
+      }
+    },
+    "translation": {
+      "en": "This is in front of Midori Station.\nBuses from Midori Station to Kamome Park (Saturdays and Sundays)\nThe ordinary bus is 300 yen and the fast bus is 500 yen. Children pay half.\nThe fast bus does not stop anywhere before Kamome Park.\nKamome Park is open from 9 a.m. to 5 p.m.\nFor the bus back, please get on in front of the park entrance.\nLeaves Midori Station | Arrives at Kamome Park | Bus\n8:30 | 9:20 | ordinary\n9:00 | 9:50 | ordinary\n9:20 | 10:10 | ordinary\n9:30 | 9:55 | fast\n9:40 | 10:30 | ordinary\n10:00 | 10:25 | fast",
+      "zhHant": "綠站前面有這個。\n從綠站開往海鷗公園的公車（星期六、星期日）\n普通公車300日圓，快速公車500日圓。兒童半價。\n快速公車到海鷗公園以前，中途都不停。\n海鷗公園的開放時間是上午9點到下午5點。\n回程的公車，請在公園入口前面搭乘。\n綠站出發｜海鷗公園抵達｜公車\n8:30｜9:20｜普通\n9:00｜9:50｜普通\n9:20｜10:10｜普通\n9:30｜9:55｜快速\n9:40｜10:30｜普通\n10:00｜10:25｜快速"
+    },
+    "glossary": [
+      { "ja": "ふつう", "meaning": { "en": "ordinary, regular", "zhHant": "普通" } },
+      { "ja": "{速|はや}い", "meaning": { "en": "fast", "zhHant": "快" } },
+      { "ja": "{半分|はんぶん}", "meaning": { "en": "half", "zhHant": "一半" } },
+      { "ja": "{止|と}まりません", "meaning": { "en": "does not stop", "zhHant": "不停" } },
+      { "ja": "{入口|いりぐち}", "meaning": { "en": "entrance", "zhHant": "入口" } }
+    ],
+    "questions": [
+      {
+        "q": "{小川|おがわ}さんは{日曜日|にちようび}の9{時|じ}15{分|ふん}に、みどり{駅|えき}に{着|つ}きます。10{時|じ}の{前|まえ}に、かもめ{公園|こうえん}に{着|つ}きたいです。{何時|なんじ}のバスに{乗|の}りますか。",
+        "options": [
+          "9{時|じ}のバスです。",
+          "9{時|じ}20{分|ぷん}のバスです。",
+          "9{時|じ}{半|はん}のバスです。",
+          "9{時|じ}40{分|ぷん}のバスです。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "Ogawa reaches the station at 9:15, so the 8:30 and 9:00 buses have already left. The 9:20 bus arrives at 10:10 and the 9:40 bus at 10:30, both after ten. Only the 9:30 fast bus arrives before ten, at 9:55.",
+          "zhHant": "小川9點15分才到車站，8點30分和9點的公車已經開走了。9點20分的公車10點10分到，9點40分的公車10點30分到，都超過十點。只有9點半的快速公車在9點55分到，比十點早。"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,345 @@
+{
+  "topic": "giving-receiving",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "three-verbs",
+      "title": { "en": "Three verbs: あげる, もらう, くれる", "zhHant": "三個動詞：「あげる」「もらう」「くれる」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "English uses \"give\" for every direction, but Japanese chooses among three verbs. あげる is giving when the thing moves away from you, or from one person to another. もらう is receiving, told from the receiver's side. くれる is giving when the thing comes to you. So before you speak, think about which way the thing moves and whose side you are telling it from.",
+            "zhHant": "中文一個『給』字可以用在各種方向，日語卻要從三個動詞中選一個。「あげる」是東西從自己這邊送出去，或從一個人到另一個人時的『給』。「もらう」是『收到』，站在收的人的角度說。「くれる」是東西往自己這邊來時的『給』。所以開口之前，先想想東西往哪個方向移動，以及你是站在誰的立場說話。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "The three verbs at a glance", "zhHant": "三個動詞一覽" },
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "Pattern", "zhHant": "句型" },
+            { "en": "Direction", "zhHant": "方向" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["あげる", "〜は〜に〜をあげる", { "en": "me → others; one person → another", "zhHant": "我→別人；某人→另一個人" }, { "en": "give", "zhHant": "給、送" }],
+            ["もらう", "〜は〜に／から〜をもらう", { "en": "the receiver gets it from someone", "zhHant": "收的人從某人那裡得到" }, { "en": "receive, get", "zhHant": "收到、得到" }],
+            ["くれる", "〜が（わたしに）〜をくれる", { "en": "others → me (or my family)", "zhHant": "別人→我（或我的家人）" }, { "en": "give (to me)", "zhHant": "（別人）給我" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-giving-receiving-01",
+          "ask": { "en": "Which verb has the receiver as its subject?", "zhHant": "哪一個動詞以『收的人』為主語？" },
+          "options": ["あげる", "もらう", "くれる"],
+          "answer": 1,
+          "explain": {
+            "en": "With もらう the receiver is the subject: わたしは…をもらいました. With あげる and くれる the subject is the giver.",
+            "zhHant": "「もらう」的主語是收的人：「わたしは…をもらいました」。「あげる」和「くれる」的主語都是給的人。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-02",
+          "ask": { "en": "When do you use くれる?", "zhHant": "什麼時候用「くれる」？" },
+          "options": [
+            { "en": "When someone gives something to me or my family", "zhHant": "別人給我或我的家人東西的時候" },
+            { "en": "When I give something to someone", "zhHant": "我給別人東西的時候" },
+            { "en": "When one friend gives something to another friend", "zhHant": "一個朋友送東西給另一個朋友的時候" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "くれる is only for things that come towards you: to you, or to someone on your side such as your family. Giving from you, or between other people, is あげる.",
+            "zhHant": "「くれる」只用在東西往自己這邊來的時候：給我，或給家人等自己這邊的人。我給別人，或別人之間互相給，都用「あげる」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ageru",
+      "title": { "en": "あげる: giving away", "zhHant": "「あげる」：送出去" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "With あげる the giver is the subject, marked with は or が, and the receiver is marked with に. Use it when you give something to someone, and when you talk about one person giving something to another. In this meaning it is usually written in hiragana.",
+            "zhHant": "「あげる」的主語是給的人，用「は」或「が」表示；收的人用「に」表示。自己送東西給別人，或敘述某人送東西給另一個人時，都用「あげる」。表示『給』的時候，通常寫成平假名。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "わたしは{友|とも}だちに{本|ほん}をあげました。", "en": "I gave my friend a book.", "zhHant": "我送了一本書給朋友。" },
+            { "ja": "{兄|あに}は{妹|いもうと}にお{菓子|かし}をあげました。", "en": "My older brother gave our younger sister some sweets.", "zhHant": "哥哥給了妹妹一些點心。" },
+            { "ja": "{友|とも}だちの{誕生日|たんじょうび}に{何|なに}をあげますか。", "en": "What will you give your friend for their birthday?", "zhHant": "朋友生日要送什麼呢？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-giving-receiving-03",
+          "ja": "わたしは{弟|おとうと}（　）{古|ふる}いカメラをあげました。",
+          "options": ["に", "を", "で", "から"],
+          "answer": 0,
+          "translation": { "en": "I gave my younger brother my old camera.", "zhHant": "我把舊相機給了弟弟。" },
+          "explain": {
+            "en": "With あげる the receiver takes に. から goes with もらう, never with あげる.",
+            "zhHant": "「あげる」的句子裡，收的人用「に」表示。「から」要和「もらう」搭配，不能用在「あげる」。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-04",
+          "ask": { "en": "Who received the flowers?", "zhHant": "誰收到了花？" },
+          "ja": "{鈴木|すずき}さんは{中村|なかむら}さんに{花|はな}をあげました。",
+          "options": ["{鈴木|すずき}さん", "{中村|なかむら}さん", "わたし"],
+          "answer": 1,
+          "explain": {
+            "en": "With あげる, に marks the receiver, so {中村|なかむら}さん got the flowers. {鈴木|すずき}さん, marked with は, is the giver.",
+            "zhHant": "「あげる」的句子裡，「に」表示收的人，所以收到花的是「{中村|なかむら}さん」。用「は」表示的「{鈴木|すずき}さん」是給的人。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "morau",
+      "title": { "en": "もらう: receiving", "zhHant": "「もらう」：收到" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "With もらう the receiver is the subject, and the giver is marked with に or から. Take care: in an あげる sentence に marks the person who gets the thing, but in a もらう sentence it marks the person who gives it. から (\"from\") can only be used with もらう, and it is the natural choice when the giver is a school, a shop or a company.",
+            "zhHant": "「もらう」的主語是收的人，給的人用「に」或「から」表示。要注意：在「あげる」的句子裡，「に」表示收到東西的人；在「もらう」的句子裡，「に」卻表示給東西的人。「から」（從）只能和「もらう」一起用；給的一方是學校、商店或公司時，用「から」比較自然。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "The same に, opposite roles", "zhHant": "同樣是「に」，角色卻相反" },
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Who gives?", "zhHant": "誰給？" },
+            { "en": "Who receives?", "zhHant": "誰收？" }
+          ],
+          "rows": [
+            ["{妹|いもうと}は{母|はは}にペンをあげました。", { "en": "my younger sister", "zhHant": "妹妹" }, { "en": "my mother", "zhHant": "媽媽" }],
+            ["{妹|いもうと}は{母|はは}にペンをもらいました。", { "en": "my mother", "zhHant": "媽媽" }, { "en": "my younger sister", "zhHant": "妹妹" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "わたしは{兄|あに}に{自転車|じてんしゃ}をもらいました。", "en": "I got a bicycle from my older brother.", "zhHant": "我從哥哥那裡得到一台腳踏車。" },
+            { "ja": "{銀行|ぎんこう}から{手紙|てがみ}をもらいました。", "en": "I got a letter from the bank.", "zhHant": "我收到銀行寄來的信。" },
+            { "ja": "{誕生日|たんじょうび}に{何|なに}をもらいましたか。", "en": "What did you get for your birthday?", "zhHant": "你生日收到了什麼？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-giving-receiving-05",
+          "ask": { "en": "In which sentence can に be replaced by から?", "zhHant": "哪一句的「に」可以換成「から」？" },
+          "options": [
+            "{友|とも}だちに{本|ほん}をもらいました。",
+            "{友|とも}だちに{本|ほん}をあげました。",
+            "{兄|あに}がわたしに{本|ほん}をくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "から can only be used with もらう, where に marks the giver. In the other two sentences に marks the receiver, so から is impossible.",
+            "zhHant": "只有「もらう」可以用「から」，因為這時「に」表示給的人。另外兩句的「に」表示收的人，不能換成「から」。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-06",
+          "ask": { "en": "Who gave the watch?", "zhHant": "手錶是誰給的？" },
+          "ja": "{妹|いもうと}は{父|ちち}に{時計|とけい}をもらいました。",
+          "options": ["{父|ちち}", "{妹|いもうと}", "わたし"],
+          "answer": 0,
+          "translation": { "en": "My younger sister got a watch from our father.", "zhHant": "妹妹從爸爸那裡得到一支手錶。" },
+          "explain": {
+            "en": "In a もらう sentence the subject (here {妹|いもうと}) is the receiver and に marks the giver, so {父|ちち} gave it.",
+            "zhHant": "「もらう」句的主語（這裡是「{妹|いもうと}」）是收的人，「に」表示給的人，所以是「{父|ちち}」給的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kureru",
+      "title": { "en": "くれる: giving to me", "zhHant": "「くれる」：給我" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "くれる is for giving that comes towards you: to you, or to someone on your side, such as your family. The giver is the subject, marked with が or は. わたしに is normally left out, because くれる already tells the listener who received the thing.",
+            "zhHant": "「くれる」用在東西往自己這邊來的時候：給我，或給家人等自己這邊的人。給的人是主語，用「が」或「は」表示。「わたしに」通常省略，因為一說「くれる」，對方就知道收到東西的是誰。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The other side of this rule: あげる never moves towards you. Learners often translate \"gave\" word for word and say {友|とも}だちがわたしに{本|ほん}をあげました, but this sounds wrong in Japanese. Use くれました, or tell it from your own side with もらいました.",
+            "zhHant": "反過來說，「あげる」絕對不能用在往自己這邊來的情況。學習者常把『給』直接翻成「あげる」，說出「{友|とも}だちがわたしに{本|ほん}をあげました」，但這在日語裡是錯的。要說「くれました」，或站在自己的立場改用「もらいました」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Not natural", "zhHant": "不自然" },
+            { "en": "Natural", "zhHant": "自然" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{友|とも}だちがわたしに{本|ほん}をあげました。", "{友|とも}だちが{本|ほん}をくれました。", { "en": "My friend gave me a book.", "zhHant": "朋友給了我一本書。" }],
+            ["{山田|やまだ}さんがわたしに{地図|ちず}をあげました。", "{山田|やまだ}さんが{地図|ちず}をくれました。", { "en": "Yamada-san gave me a map.", "zhHant": "山田先生給了我一張地圖。" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{母|はは}がこの{財布|さいふ}をくれました。", "en": "My mother gave me this wallet.", "zhHant": "這個錢包是媽媽給我的。" },
+            {
+              "ja": "{隣|となり}の{人|ひと}が{弟|おとうと}にお{菓子|かし}をくれました。",
+              "en": "Our neighbour gave my younger brother some sweets.",
+              "zhHant": "鄰居給了我弟弟一些點心。",
+              "note": {
+                "en": "The receiver is your brother, someone on your side, so くれる is used.",
+                "zhHant": "收的人是弟弟，是自己這邊的人，所以用「くれる」。"
+              }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-giving-receiving-07",
+          "ja": "{田中|たなか}さんがわたしに{辞書|じしょ}を（　）。",
+          "options": ["くれました", "あげました", "もらいました"],
+          "answer": 0,
+          "translation": { "en": "Tanaka-san gave me a dictionary.", "zhHant": "田中先生給了我一本字典。" },
+          "explain": {
+            "en": "The dictionary comes to me, so the verb is くれました. あげました never moves towards the speaker. もらいました needs me as the subject: わたしは{田中|たなか}さんに{辞書|じしょ}をもらいました.",
+            "zhHant": "字典是往我這邊來的，所以用「くれました」。「あげました」不能用在給自己的情況。「もらいました」要以我為主語：「わたしは{田中|たなか}さんに{辞書|じしょ}をもらいました」。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-08",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{友|とも}だちがわたしにお{菓子|かし}をあげました。",
+            "{友|とも}だちがわたしにお{菓子|かし}をくれました。",
+            "わたしは{友|とも}だちにお{菓子|かし}をくれました。",
+            "わたしは{友|とも}だちからお{菓子|かし}をあげました。"
+          ],
+          "answer": 1,
+          "explain": {
+            "en": "Sweets coming to me take くれました. あげる cannot move towards me, くれる cannot move away from me, and から cannot be used with あげる.",
+            "zhHant": "點心往我這邊來，要用「くれました」。「あげる」不能用在給我的情況，「くれる」不能用在我給別人的情況，「あげる」也不能和「から」一起用。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-09",
+          "ask": { "en": "Who received the book?", "zhHant": "誰收到了書？" },
+          "ja": "{友|とも}だちが{妹|いもうと}に{本|ほん}をくれました。",
+          "options": ["{妹|いもうと}", "{友|とも}だち", "わたし"],
+          "answer": 0,
+          "explain": {
+            "en": "に marks the receiver, so my younger sister got the book. くれる is used because she is family, on the speaker's side; it does not have to be the speaker who receives.",
+            "zhHant": "「に」表示收的人，所以收到書的是妹妹。因為妹妹是家人，屬於說話者這邊，所以用「くれる」；收的人不一定是說話者本人。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-ways",
+      "title": { "en": "One event, two ways of telling it", "zhHant": "同一件事，兩種說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The same event can be told from the giver's side or from the receiver's side. Between other people, use あげる for the giver's side and もらう for the receiver's side. When the thing comes to you, use くれる (the giver is the subject) or もらう (you are the subject). Both are correct; pick the one whose subject you want to talk about.",
+            "zhHant": "同一件事可以從給的人的角度說，也可以從收的人的角度說。如果是別人之間的事，從給的人說用「あげる」，從收的人說用「もらう」。如果東西是給我的，可以用「くれる」（給的人當主語），也可以用「もらう」（我當主語）。兩種都正確，看你想以誰為主語來說。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "What happened", "zhHant": "發生的事" },
+            { "en": "From the giver's side", "zhHant": "從給的人的角度" },
+            { "en": "From the receiver's side", "zhHant": "從收的人的角度" }
+          ],
+          "rows": [
+            [{ "en": "Ken → Mari: a notebook", "zhHant": "「ケン」→「マリ」：筆記本" }, "ケンさんはマリさんにノートをあげました。", "マリさんはケンさんにノートをもらいました。"],
+            [{ "en": "My father → me: a bag", "zhHant": "爸爸→我：包包" }, "{父|ちち}がかばんをくれました。", "わたしは{父|ちち}にかばんをもらいました。"],
+            [{ "en": "Me → Ken: a map", "zhHant": "我→「ケン」：地圖" }, "わたしはケンさんに{地図|ちず}をあげました。", { "en": "Usually not told this way: when you are the giver, use あげる.", "zhHant": "一般不這樣說：自己是給的人時，用「あげる」。" }]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "A", "ja": "そのかばん、いいですね。", "en": "That bag is nice.", "zhHant": "那個包包很好看呢。" },
+            { "speaker": "B", "ja": "ありがとうございます。{父|ちち}がくれました。", "en": "Thank you. My father gave it to me.", "zhHant": "謝謝。是我爸爸給我的。" },
+            { "speaker": "A", "ja": "{誕生日|たんじょうび}にもらいましたか。", "en": "Did you get it for your birthday?", "zhHant": "是生日的時候收到的嗎？" },
+            { "speaker": "B", "ja": "はい。わたしも{父|ちち}の{誕生日|たんじょうび}にネクタイをあげました。", "en": "Yes. And I gave my father a tie on his birthday.", "zhHant": "對。我也在爸爸生日時送了他一條領帶。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Coming at N4: polite and humble versions of the three verbs (さしあげる, いただく, くださる), やる for feeding animals and watering plants, and the て-forms 〜てあげる, 〜てくれる and 〜てもらう, which talk about doing a favour instead of giving a thing.",
+            "zhHant": "N4 會學到：三個動詞的敬語和謙讓說法（「さしあげる」「いただく」「くださる」）、餵動物或幫植物澆水時用的「やる」，以及表示『幫別人做事』而不是送東西的「〜てあげる」「〜てくれる」「〜てもらう」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-giving-receiving-10",
+          "ask": { "en": "Which sentence describes the same event?", "zhHant": "哪一句說的是同一件事？" },
+          "ja": "{木村|きむら}さんは{山田|やまだ}さんにペンをあげました。",
+          "options": [
+            "{山田|やまだ}さんは{木村|きむら}さんにペンをもらいました。",
+            "{木村|きむら}さんは{山田|やまだ}さんにペンをもらいました。",
+            "{山田|やまだ}さんは{木村|きむら}さんにペンをあげました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Told from the receiver's side, {山田|やまだ}さん becomes the subject of もらいました, and the giver, {木村|きむら}さん, takes に. In the other two sentences the pen moves the opposite way.",
+            "zhHant": "從收的人的角度說，「{山田|やまだ}さん」成為「もらいました」的主語，給的人「{木村|きむら}さん」用「に」表示。另外兩句裡，筆移動的方向正好相反。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-11",
+          "ask": { "en": "Which sentence describes the same event?", "zhHant": "哪一句說的是同一件事？" },
+          "ja": "{佐藤|さとう}さんが{写真|しゃしん}をくれました。",
+          "options": [
+            "わたしは{佐藤|さとう}さんに{写真|しゃしん}をもらいました。",
+            "わたしは{佐藤|さとう}さんに{写真|しゃしん}をあげました。",
+            "{佐藤|さとう}さんはわたしに{写真|しゃしん}をもらいました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "くれました means the photo came to me from {佐藤|さとう}さん. From my side, that is わたしは{佐藤|さとう}さんにもらいました. In the other two sentences the photo goes from me to {佐藤|さとう}さん.",
+            "zhHant": "「くれました」表示照片是「{佐藤|さとう}さん」給我的。從我的角度說，就是「わたしは{佐藤|さとう}さんにもらいました」。另外兩句都變成我把照片給「{佐藤|さとう}さん」。"
+          }
+        },
+        {
+          "id": "n5-q-giving-receiving-12",
+          "ask": {
+            "en": "A classmate says その{傘|かさ}、きれいですね。 Your mother gave you the umbrella. Which reply fits?",
+            "zhHant": "同學說：「その{傘|かさ}、きれいですね。」這把傘是媽媽給你的。哪一個回答正確？"
+          },
+          "options": [
+            "ありがとうございます。{母|はは}がくれました。",
+            "ありがとうございます。{母|はは}にあげました。",
+            "ありがとうございます。{母|はは}がもらいました。",
+            "ありがとうございます。わたしが{母|はは}にくれました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The umbrella came from your mother to you, so she is the subject of くれました. {母|はは}にあげました means you gave it to her, {母|はは}がもらいました means she received it, and くれる cannot be used for something you give.",
+            "zhHant": "雨傘是媽媽給你的，所以媽媽是「くれました」的主語。「{母|はは}にあげました」是你送給媽媽，「{母|はは}がもらいました」是媽媽收到，而自己給別人時不能用「くれる」。"
+          }
+        }
+      ]
+    }
+  ]
+}
