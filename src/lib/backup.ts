@@ -26,6 +26,7 @@ export const ExportSchema = z.object({
       theme: z.enum(['system', 'light', 'dark']),
       unlockAll: z.boolean(),
       timer: z.boolean(),
+      listenRate: z.enum(['0.7', '0.85', '1']),
     })
     .partial()
     .optional(),
@@ -40,6 +41,8 @@ export const ExportSchema = z.object({
     unlocked: z.array(levelSchema),
     // Added with the conjugation drill; older exports do not have it.
     conj: z.record(z.string(), z.object({ right: z.number().int().min(0), wrong: z.number().int().min(0) })).default({}),
+    // Added with the study path; older exports do not have it.
+    done: z.record(z.string(), z.object({ at: z.number(), score: z.number().min(0).max(100).optional() })).default({}),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -57,6 +60,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       checkpoints: progress.checkpoints,
       unlocked: progress.unlocked,
       conj: progress.conj ?? {},
+      done: progress.done ?? {},
     },
   }
 }

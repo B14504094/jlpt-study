@@ -65,3 +65,23 @@ button {
     transition: none !important;
   }
 }
+
+/* Stroke-order animation: each stroke is drawn in turn (KanjiVG paths with pathLength=1). */
+.stroke-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation-name: stroke-draw;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes stroke-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stroke-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

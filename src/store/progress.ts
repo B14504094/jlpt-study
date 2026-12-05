@@ -22,6 +22,17 @@ export interface ProgressState {
   unlocked: Level[]
   /** Conjugation answers per form (`te`, `nai` … and `group`), for the accuracy table. */
   conj: Record<string, ConjTally>
+  /**
+   * Finished activities with their best score (0–100), keyed as in lib/path.ts:
+   * `kana`, `topic:<id>:<level>`, `conj:<level>`, `guide:<level>`, `mock:<level>`,
+   * and reading / listening item ids.
+   */
+  done: Record<string, DoneRecord>
+}
+
+export interface DoneRecord {
+  at: number
+  score?: number
 }
 
 export interface ConjTally {
@@ -36,6 +47,7 @@ export const EMPTY_PROGRESS: ProgressState = {
   checkpoints: {},
   unlocked: ['N5'],
   conj: {},
+  done: {},
 }
 
 interface ProgressActions {
@@ -48,6 +60,8 @@ interface ProgressActions {
   /** Count one conjugation answer for a form. */
   recordConj: (key: string, correct: boolean) => void
   unlock: (levels: Level[]) => void
+  /** Mark an activity finished; keeps the best score. */
+  markDone: (key: string, score?: number) => void
   replace: (state: ProgressState) => void
   reset: () => void
 }
@@ -103,6 +117,12 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           return { conj: { ...s.conj, [key]: { right: prev.right + (correct ? 1 : 0), wrong: prev.wrong + (correct ? 0 : 1) } } }
         }),
       unlock: (levels) => set((s) => ({ unlocked: [...new Set([...s.unlocked, ...levels])] })),
+      markDone: (key, score) =>
+        set((s) => {
+          const prev = s.done[key]
+          const best = score === undefined ? prev?.score : Math.max(score, prev?.score ?? 0)
+          return { done: { ...s.done, [key]: best === undefined ? { at: Date.now() } : { at: Date.now(), score: best } } }
+        }),
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
@@ -111,6 +131,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 )
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked, conj } = s
-  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {} }
+  const { cards, mistakes, days, checkpoints, unlocked, conj, done } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {} }
 }

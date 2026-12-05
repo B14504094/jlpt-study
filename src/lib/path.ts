@@ -1,0 +1,159 @@
+/** The study path: one ordered list of steps per level that mixes every module. */
+import type {
+  GrammarPoint,
+  Kanji,
+  Level,
+  ListeningItem,
+  PathFile,
+  PathStep,
+  ReadingFile,
+  VocabItem,
+} from '../data/schema.ts'
+import { isLearned, type Card } from './srs.ts'
+
+/** Stable key of a step, unique within a level (`vocab:3`, `topic:particles`, `reading:short`, `mock`). */
+export function pathStepKey(step: PathStep): string {
+  switch (step.kind) {
+    case 'topic':
+      return `topic:${step.topic}`
+    case 'vocab':
+    case 'grammar':
+    case 'kanji':
+      return `${step.kind}:${step.lesson}`
+    case 'reading':
+    case 'listening':
+      return `${step.kind}:${step.format}`
+    default:
+      return step.kind
+  }
+}
+
+/** Share of a lesson's items that must be learned, or of a drill that must be right, to finish a step. */
+export const PASS_SHARE = 0.8
+
+/** Keys of finished activities in the progress store (`done`). */
+export const doneKey = {
+  kana: () => 'kana',
+  topic: (topic: string, level: Level) => `topic:${topic}:${level}`,
+  conj: (level: Level) => `conj:${level}`,
+  guide: (level: Level) => `guide:${level}`,
+  mock: (level: Level) => `mock:${level}`,
+}
+
+export interface PathInput {
+  level: Level
+  vocab: readonly VocabItem[]
+  grammar: readonly GrammarPoint[]
+  kanji: readonly Kanji[]
+  reading: ReadingFile | null
+  listening: readonly ListeningItem[]
+  cards: Readonly<Record<string, Card>>
+  done: Readonly<Record<string, unknown>>
+  checkpointPassed: boolean
+}
+
+export interface StepProgress {
+  done: number
+  total: number
+  complete: boolean
+}
+
+function learned(ids: readonly string[], cards: PathInput['cards']): StepProgress {
+  const done = ids.filter((id) => isLearned(cards[id])).length
+  return { done, total: ids.length, complete: ids.length > 0 && done >= Math.ceil(ids.length * PASS_SHARE) }
+}
+
+function finished(ids: readonly string[], doneMap: PathInput['done']): StepProgress {
+  const done = ids.filter((id) => id in doneMap).length
+  return { done, total: ids.length, complete: ids.length > 0 && done === ids.length }
+}
+
+const flag = (on: boolean): StepProgress => ({ done: on ? 1 : 0, total: 1, complete: on })
+
+/** Ids of the reading or listening items a step covers. */
+export function stepItemIds(step: PathStep, input: Pick<PathInput, 'reading' | 'listening'>): string[] {
+  if (step.kind === 'reading') {
+    if (step.format === 'cloze') return input.reading?.cloze.map((c) => c.id) ?? []
+    return input.reading?.passages.filter((p) => p.format === step.format).map((p) => p.id) ?? []
+  }
+  if (step.kind === 'listening') return input.listening.filter((i) => i.format === step.format).map((i) => i.id)
+  return []
+}
+
+export function stepProgress(step: PathStep, input: PathInput): StepProgress {
+  const { level, cards, done } = input
+  switch (step.kind) {
+    case 'vocab':
+      return learned(input.vocab.filter((v) => v.lesson === step.lesson).map((v) => v.id), cards)
+    case 'grammar':
+      return learned(input.grammar.filter((g) => g.lesson === step.lesson).map((g) => g.id), cards)
+    case 'kanji':
+      return learned(input.kanji.filter((k) => k.lesson === step.lesson).map((k) => k.id), cards)
+    case 'kana':
+      return flag(doneKey.kana() in done)
+    case 'topic':
+      return flag(doneKey.topic(step.topic, level) in done)
+    case 'conjugation':
+      return flag(doneKey.conj(level) in done)
+    case 'reading':
+    case 'listening':
+      return finished(stepItemIds(step, input), done)
+    case 'guide':
+      return flag(doneKey.guide(level) in done)
+    case 'mock':
+      return flag(doneKey.mock(level) in done)
+    case 'checkpoint':
+      return flag(input.checkpointPassed)
+  }
+}
+
+/** Where a step is studied. */
+export function stepLink(step: PathStep, level: Level): string {
+  switch (step.kind) {
+    case 'kana':
+      return '/kana'
+    case 'topic':
+      return `/topic/${step.topic}?level=${level}`
+    case 'vocab':
+    case 'grammar':
+    case 'kanji':
+      return `/level/${level}/${step.kind}/${step.lesson}`
+    case 'conjugation':
+      return '/conjugation'
+    case 'reading':
+      return `/level/${level}/reading/${step.format}`
+    case 'listening':
+      return `/level/${level}/listening/${step.format}`
+    case 'guide':
+      return `/guide/${level}`
+    case 'mock':
+      return `/mock/${level}`
+    case 'checkpoint':
+      return `/checkpoint/${level}`
+  }
+}
+
+export interface PathPosition {
+  stage: number
+  step: number
+  /** Position in the whole path (0-based). */
+  index: number
+}
+
+/** The first step that is not complete, or undefined when the whole path is done. */
+export function nextStep(path: PathFile, input: PathInput): PathPosition | undefined {
+  let index = 0
+  for (const [si, stage] of path.stages.entries()) {
+    for (const [ti, step] of stage.steps.entries()) {
+      if (!stepProgress(step, input).complete) return { stage: si, step: ti, index }
+      index++
+    }
+  }
+  return undefined
+}
+
+/** Completed steps / all steps. */
+export function pathTotals(path: PathFile, input: PathInput): { done: number; total: number } {
+  const steps = path.stages.flatMap((s) => s.steps)
+  return { done: steps.filter((s) => stepProgress(s, input).complete).length, total: steps.length }
+}

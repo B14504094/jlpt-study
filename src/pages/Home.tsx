@@ -10,6 +10,7 @@ import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../com
 import { LangText } from '../components/Loc.tsx'
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
+import { NextStepCard } from './Path.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
   return (
@@ -42,6 +43,8 @@ export function HomePage() {
   const sum = (kind: 'v' | 'g') => LEVELS.reduce((n, l) => n + (learned[`${l.toLowerCase()}-${kind}`] ?? 0), 0)
   const due = dueIds(cards, dayNumber()).length
   const badges = LEVELS.filter((l) => checkpoints[l]?.passed)
+  // The study path of the highest open level that has one.
+  const pathLevel = [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
 
   const levelCard = (level: Level) => {
     const info = levelInfo(level)
@@ -103,6 +106,8 @@ export function HomePage() {
         </Link>
       )}
 
+      {pathLevel && <NextStepCard level={pathLevel} />}
+
       <SectionTitle>{t('home.levels')}</SectionTitle>
       <div className="grid gap-2.5">{LEVELS.map(levelCard)}</div>
 
@@ -123,16 +128,19 @@ export function HomePage() {
       )}
 
       <Card className="mt-6">
-        <h2 className="font-semibold">{t('conj.title')}</h2>
+        <h2 className="font-semibold">{t('learn.title')}</h2>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-          <LangText lang={lang}>{t('conj.home.body')}</LangText>
+          <LangText lang={lang}>{t('home.learn.body')}</LangText>
         </p>
         <div className="mt-3 flex flex-wrap gap-2">
+          <Link to="/learn" className={btn('secondary')} data-testid="learn-link">
+            {t('home.learn.cta')}
+          </Link>
+          <Link to="/kana" className={btn('secondary')}>
+            {t('kana.title')}
+          </Link>
           <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
             {t('conj.home.reference')}
-          </Link>
-          <Link to="/conjugation/drill" className={btn('secondary')}>
-            {t('conj.drill')}
           </Link>
         </div>
       </Card>

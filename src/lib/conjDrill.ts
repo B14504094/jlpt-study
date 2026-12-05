@@ -141,8 +141,10 @@ export function ruleFor(c: Conjugable, form: ConjForm, ref: ConjReference = conj
   } else {
     const f = ref.adjectives.forms.find((x) => x.form === form)
     if (!f) return undefined
-    rule = f.rules[c.group]
-    label = ref.adjectives.types[c.group].name
+    // Noun + だ follows the な-adjective rules.
+    const type = c.group === 'noun' ? 'na' : c.group
+    rule = f.rules[type]
+    label = ref.adjectives.types[type].name
   }
   const worked = `${furi(drillPrompt(c, form))} → ${furi(answer)}`
   const note = answer.exception ? ref.exceptions[answer.exception] : undefined

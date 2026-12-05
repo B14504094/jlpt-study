@@ -51,6 +51,14 @@ export const ConjIcon = (p: P) => (
     <path d="m10 12-4 4 4 4" />
   </Svg>
 )
+/** Learn: an open book. */
+export const BookIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2" />
+    <path d="M12 6.5c1.5-1.5 4-2 8-2v14c-4 0-6.5.5-8 2" />
+    <path d="M12 6.5v14" />
+  </Svg>
+)
 export const SearchIcon = (p: P) => (
   <Svg {...p}>
     <circle cx="11" cy="11" r="7" />

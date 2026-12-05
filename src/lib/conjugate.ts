@@ -9,7 +9,9 @@
 /** 1 = 五段 (Group 1), 2 = 一段 (Group 2), 3 = する / 来る (Group 3). */
 export type VerbGroup = 1 | 2 | 3
 export type AdjType = 'i' | 'na'
-export type ConjGroup = VerbGroup | AdjType
+/** A noun with the copula だ (学生だ, 学生じゃない …). */
+export type NounType = 'noun'
+export type ConjGroup = VerbGroup | AdjType | NounType
 
 export const VERB_FORMS = [
   'masu',
@@ -32,6 +34,9 @@ export type VerbForm = (typeof VERB_FORMS)[number]
 
 export const ADJ_FORMS = ['present', 'past', 'negative', 'pastNegative', 'te', 'adverb'] as const
 export type AdjForm = (typeof ADJ_FORMS)[number]
+
+/** Noun + だ takes the adjective forms except the adverb (there is no 学生に in this sense). */
+export const NOUN_FORMS = ['present', 'past', 'negative', 'pastNegative', 'te'] as const satisfies readonly AdjForm[]
 
 export type ConjForm = VerbForm | AdjForm
 export const CONJ_FORMS: readonly ConjForm[] = [...new Set<ConjForm>([...VERB_FORMS, ...ADJ_FORMS])]
@@ -117,7 +122,7 @@ export function isAdjForm(form: ConjForm): form is AdjForm {
 
 /** The forms that exist for a group, in teaching order. */
 export function formsFor(group: ConjGroup): readonly ConjForm[] {
-  return isVerbGroup(group) ? VERB_FORMS : ADJ_FORMS
+  return isVerbGroup(group) ? VERB_FORMS : group === 'noun' ? NOUN_FORMS : ADJ_FORMS
 }
 
 // ---------- helpers ----------
@@ -381,7 +386,7 @@ export const NO_POTENTIAL: ReadonlySet<string> = new Set(['できる', '出来�
  * @param word    dictionary form as written (書く, 食べる, 勉強する, 高い, 静か).
  *                A Group 3 noun without する (勉強) is conjugated as 勉強する.
  * @param reading the same word in kana
- * @param group   1 / 2 / 3 for verbs, 'i' / 'na' for adjectives
+ * @param group   1 / 2 / 3 for verbs, 'i' / 'na' for adjectives, 'noun' for noun + だ
  * @param form    the form to make
  * @returns the form, or `null` when it does not exist for this word (a verb
  *          form asked of an adjective, the potential of ある, …)
@@ -396,6 +401,7 @@ export function conjugate(word: string, reading: string, group: ConjGroup, form:
     return irregular(p, form)
   }
   if (!isAdjForm(form)) return null
+  if (group === 'noun') return form === 'adverb' ? null : naAdjective(p, form)
   return group === 'i' ? iAdjective(p, form) : naAdjective(p, form)
 }
 

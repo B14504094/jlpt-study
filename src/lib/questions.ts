@@ -265,11 +265,27 @@ export interface ItemLookup {
   vocab: ReadonlyMap<string, VocabItem>
   grammar: ReadonlyMap<string, GrammarPoint>
   vocabPool: (item: VocabItem) => readonly VocabItem[]
+  /** A question for an item of another kind (a kanji, a topic question); undefined if the id is not one. */
+  other?: (id: string, rng: Rng) => Question | undefined
 }
 
-/** Is this progress id something that can still be studied (a word, a grammar point or a conjugation)? */
-export function isKnownItem(id: string, lookup: Pick<ItemLookup, 'vocab' | 'grammar'>): boolean {
-  return lookup.vocab.has(id) || lookup.grammar.has(id) || isConjItem(id, lookup.vocab)
+/** Maps that say which ids still exist. */
+export interface KnownItems {
+  vocab: ReadonlyMap<string, unknown>
+  grammar: ReadonlyMap<string, unknown>
+  kanji?: ReadonlyMap<string, unknown>
+  quiz?: ReadonlyMap<string, unknown>
+}
+
+/** Is this progress id something that can still be studied (a word, grammar point, conjugation, kanji or topic question)? */
+export function isKnownItem(id: string, known: KnownItems): boolean {
+  return (
+    known.vocab.has(id) ||
+    known.grammar.has(id) ||
+    !!known.kanji?.has(id) ||
+    !!known.quiz?.has(id) ||
+    isConjItem(id, known.vocab as ReadonlyMap<string, VocabItem>)
+  )
 }
 
 /** Spaced-repetition review: flashcards for words, a blank for grammar, the form again for conjugations. */
@@ -282,7 +298,7 @@ export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, r
       const p = lookup.grammar.get(id)
       if (p) out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
       else {
-        const q = conjQuestionForId(id, lookup.vocab, rng)
+        const q = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)
         if (q) out.push(q)
       }
     }
@@ -316,7 +332,7 @@ export function buildMistakesSession(
       else out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
       continue
     }
-    const q = conjQuestionForId(id, lookup.vocab, rng)
+    const q = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)
     if (q) out.push(q)
   }
   return out

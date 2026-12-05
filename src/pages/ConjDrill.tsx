@@ -14,6 +14,7 @@ import {
   type ConjTarget,
   type DrillConfig,
 } from '../lib/conjDrill.ts'
+import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { Question } from '../lib/types.ts'
 import { DRILL_SIZES, cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
@@ -275,6 +276,7 @@ function Run({ all }: { all: AllData }) {
     return { seed, questions }
   }
   const [run, setRun] = useState(build)
+  const markDone = useProgress((s) => s.markDone)
   return (
     <Session
       key={run.seed}
@@ -284,6 +286,11 @@ function Run({ all }: { all: AllData }) {
       mode="practice"
       exitTo="/conjugation/drill"
       onRestart={() => setRun(build())}
+      onComplete={(correct, total) => {
+        // A drill of 80 % or more finishes the conjugation step of each level it covered.
+        const score = Math.round((correct / total) * 100)
+        if (correct >= total * PASS_SHARE) for (const l of cleanDrill(useDrill.getState()).levels) markDone(doneKey.conj(l), score)
+      }}
     />
   )
 }

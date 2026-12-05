@@ -3,7 +3,9 @@ import { Link } from 'react-router'
 import type { AllData } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
+import { kanjiQuestionForId } from '../lib/kanjiDrill.ts'
 import type { ItemLookup } from '../lib/questions.ts'
+import { quizQuestion, quizRefs } from '../lib/topicDrill.ts'
 import { isLearned, type Card as SrsCard } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
@@ -58,6 +60,19 @@ export function lookupOf(all: AllData): ItemLookup {
     vocab: all.vocab,
     grammar: all.grammar,
     vocabPool: (item) => all.byLevel.get(item.level)?.vocab ?? [],
+    other: (id, rng) => {
+      const k = all.kanji.get(id)
+      if (k) {
+        const data = all.byLevel.get(k.level)
+        return data ? kanjiQuestionForId(k, data.kanji, data.vocabById, rng) : undefined
+      }
+      const entry = all.quiz.get(id)
+      if (entry) {
+        const ref = quizRefs(entry.file, entry.level).find((r) => r.quiz.id === id)
+        return ref ? quizQuestion(ref, rng) : undefined
+      }
+      return undefined
+    },
   }
 }
 

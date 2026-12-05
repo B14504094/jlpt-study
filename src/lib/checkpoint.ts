@@ -3,7 +3,7 @@
  * the placement test. Pure functions: randomness comes from `rng`.
  */
 import { conjCheckpointQuestions } from './conjDrill.ts'
-import { BLANK, type CheckpointData, type GrammarPoint, type Level, type VocabItem } from '../data/schema.ts'
+import { BLANK, type CheckpointData, type GrammarPoint, type Level, type Paraphrase, type VocabItem } from '../data/schema.ts'
 import {
   KANJI_RE,
   hasKanji,
@@ -113,7 +113,7 @@ export function kanjiCounts(vocab: readonly VocabItem[]): Map<string, number> {
 }
 
 /** Words suited to kanji questions: every kanji is shared with at least one other word of the level. */
-function kanjiCandidates(vocab: readonly VocabItem[]): VocabItem[] {
+export function kanjiCandidates(vocab: readonly VocabItem[]): VocabItem[] {
   const counts = kanjiCounts(vocab)
   const ok = (v: VocabItem, min: number) =>
     hasKanji(v.word) &&
@@ -137,15 +137,25 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
       if (wrong.size >= 6) break
     }
   }
-  // Fall back to readings of other words when a short reading has too few variants.
+  // A short reading has few variants: fall back to the same kanji read another way elsewhere in
+  // the level (入 → い in 入れる), then to readings of other kanji of the same length.
   if (wrong.size < 3) {
-    const tail = correct.slice(segsReading(t.mid.slice(0, rubyIndexes[0] + 1)).length)
-    for (const o of shuffle(pool, rng)) {
+    const i = rubyIndexes[0]
+    const seg = t.mid[i]
+    const same = new Set<string>()
+    const similar = new Set<string>()
+    for (const o of pool) {
+      if (o.id === v.id) continue
+      for (const s of parseFurigana(o.example.furigana)) {
+        if (s.rt === undefined || s.rt === seg.rt) continue
+        if (s.base === seg.base) same.add(s.rt)
+        else if ([...s.base].length === [...seg.base].length && [...s.rt].length === [...seg.rt!].length) similar.add(s.rt)
+      }
+    }
+    for (const r of [...shuffle([...same], rng), ...shuffle([...similar], rng)]) {
       if (wrong.size >= 3) break
-      if (o.id === v.id || !hasKanji(o.word)) continue
-      const first = parseFurigana(o.example.furigana).find((s) => s.rt !== undefined)
-      const candidate = first ? segsReading(t.mid.slice(0, rubyIndexes[0])) + first.rt + tail : ''
-      if (candidate && candidate !== correct) wrong.add(candidate)
+      const candidate = segsReading(t.mid.map((s, j) => (j === i ? { ...s, rt: r } : s)))
+      if (candidate !== correct) wrong.add(candidate)
     }
   }
   if (wrong.size < 3) return undefined
@@ -228,7 +238,8 @@ export function contextQuestion(v: VocabItem, pool: readonly VocabItem[], rng: R
   const group = posGroup(v.pos)
   if (group === 'other' || v.word.includes('〜')) return undefined
   const t = findTarget(v)
-  if (!t) return undefined
+  // The blank must cover exactly the word: not a larger furigana group such as {三万円|さんまんえん} for 万.
+  if (!t || segsText(t.mid) !== v.example.target) return undefined
   const distractors = pickDistractors(v, pool, 3, rng, { differentTopic: true })
   if (distractors.length < 3) return undefined
   const arranged = arrange(v, distractors, rng)
@@ -248,6 +259,21 @@ export function contextQuestion(v: VocabItem, pool: readonly VocabItem[], rng: R
 function shuffledOptions(options: readonly string[], answer: number, rng: Rng): { options: string[]; answer: number } {
   const idx = shuffle(options.map((_, i) => i), rng)
   return { options: idx.map((i) => options[i]), answer: idx.indexOf(answer) }
+}
+
+export function paraphraseQuestion(p: Paraphrase, rng: Rng): McQuestion {
+  const o = shuffledOptions(p.options, p.answer, rng)
+  return {
+    kind: 'mc',
+    qid: p.id,
+    variant: 'paraphrase',
+    section: 'paraphrase',
+    itemIds: p.refs,
+    prompt: ja(p.furigana),
+    options: o.options.map((x) => ja(x)),
+    answer: o.answer,
+    explain: p.explain,
+  }
 }
 
 /** Build one checkpoint test from a level's content. */
@@ -281,20 +307,7 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
 
   take(vocab, counts.context, (v) => contextQuestion(v, vocab, rng))
 
-  for (const p of sample(checkpoint?.paraphrase ?? [], counts.paraphrase, rng)) {
-    const o = shuffledOptions(p.options, p.answer, rng)
-    out.push({
-      kind: 'mc',
-      qid: p.id,
-      variant: 'paraphrase',
-      section: 'paraphrase',
-      itemIds: p.refs,
-      prompt: ja(p.furigana),
-      options: o.options.map((x) => ja(x)),
-      answer: o.answer,
-      explain: p.explain,
-    })
-  }
+  for (const p of sample(checkpoint?.paraphrase ?? [], counts.paraphrase, rng)) out.push(paraphraseQuestion(p, rng))
 
   const fills = shuffle(grammar.flatMap((p) => p.fill.map((f) => ({ p, f }))), rng)
   const seenPoints = new Set<string>()

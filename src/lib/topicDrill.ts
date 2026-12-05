@@ -1,0 +1,44 @@
+/** Drills for the topic pages (particles, counters, keigo …): the authored quiz questions. */
+import type { Level, Localized, TopicFile, TopicId, TopicQuiz, TopicSection } from '../data/schema.ts'
+import { shuffle, type Rng } from './rng.ts'
+import { ja, loc, type McQuestion } from './types.ts'
+
+export interface QuizRef {
+  topic: TopicId
+  level: Level
+  section: TopicSection
+  quiz: TopicQuiz
+}
+
+export function quizRefs(file: TopicFile, level?: Level): QuizRef[] {
+  return file.levels
+    .filter((l) => !level || l.level === level)
+    .flatMap((l) => l.sections.flatMap((section) => section.quiz.map((quiz) => ({ topic: file.id, level: l.level, section, quiz }))))
+}
+
+export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
+  const { quiz } = ref
+  const order = shuffle(quiz.options.map((_, i) => i), rng)
+  const options = order.map((i) => {
+    const o = quiz.options[i]
+    return typeof o === 'string' ? ja(o) : loc(o as Localized)
+  })
+  const q: McQuestion = {
+    kind: 'mc',
+    qid: quiz.id,
+    variant: 'topic',
+    itemIds: [quiz.id],
+    options,
+    answer: order.indexOf(quiz.answer),
+    explain: quiz.explain,
+  }
+  if (quiz.ja) q.prompt = ja(quiz.ja)
+  if (quiz.ask) q.ask = quiz.ask
+  if (quiz.translation) q.translation = quiz.translation
+  return q
+}
+
+/** Every quiz question of a topic at one level, in random order. */
+export function buildTopicSession(file: TopicFile, level: Level, rng: Rng): McQuestion[] {
+  return shuffle(quizRefs(file, level), rng).map((r) => quizQuestion(r, rng))
+}

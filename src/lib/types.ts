@@ -1,4 +1,4 @@
-import type { Level, Localized } from '../data/schema.ts'
+import type { ItemType, Level, ListeningFormat, Localized, ReadingPassage, Speaker } from '../data/schema.ts'
 import type { ConjForm } from './conjugate.ts'
 
 /** How a marked range of a Japanese sentence is shown. */
@@ -50,6 +50,18 @@ export type McVariant =
   | 'reading'
   | 'conj'
   | 'conjGroup'
+  /** kana → romaji, romaji → kana, heard kana → kana */
+  | 'kanaRead'
+  | 'kanaPick'
+  | 'kanaListen'
+  /** kanji → meaning; a compound with one kanji missing */
+  | 'kanjiMeaning'
+  | 'kanjiFill'
+  /** a question from a topic page */
+  | 'topic'
+  /** a numbered blank in a text-grammar passage */
+  | 'cloze'
+  | 'listening'
 
 interface QBase {
   /** Unique within a session. */
@@ -62,6 +74,8 @@ interface QBase {
   section?: SectionId
   /** Level the question was drawn from (placement test). */
   level?: Level
+  /** Mock exams: the JLPT item type. */
+  itemType?: ItemType
 }
 
 export interface McQuestion extends QBase {
@@ -79,7 +93,34 @@ export interface McQuestion extends QBase {
   /** Conjugation questions: the form asked for. */
   form?: ConjForm
   /** Reading passage shown above the question. */
-  passage?: { id: string; title: Localized; paragraphs: string[]; translation: Localized }
+  passage?: PassageView
+  /** Listening item played above the question. */
+  clip?: ListeningClip
+  /** The question in the learner's language, shown above the Japanese prompt. */
+  ask?: Localized
+  /** A hint shown under the prompt (e.g. the meaning of a compound). */
+  hint?: Localized
+}
+
+export interface PassageView {
+  id: string
+  title: Localized
+  paragraphs: string[]
+  translation: Localized
+  /** Integrated comprehension: the second text. */
+  textB?: string[]
+  /** Information retrieval: the notice to search. */
+  notice?: ReadingPassage['notice']
+}
+
+export interface ListeningClip {
+  id: string
+  format: ListeningFormat
+  setup?: string
+  question?: string
+  script: { speaker: Speaker; ja: string }[]
+  /** The choices are spoken after the recording (they are not printed in the real test). */
+  spokenOptions: boolean
 }
 
 export interface TypeQuestion extends QBase {
@@ -96,6 +137,8 @@ export interface TypeQuestion extends QBase {
   answer?: string
   /** … and the rule, shown after answering. */
   explain?: Localized
+  /** `romaji`: the learner types romaji for the kana shown (no kana conversion while typing). */
+  input?: 'romaji'
 }
 
 export interface OrderQuestion extends QBase {

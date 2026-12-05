@@ -1,0 +1,274 @@
+import { useState } from 'react'
+import { Link } from 'react-router'
+import type { Kanji, TopicBlock, TopicQuiz } from '../data/schema.ts'
+import { useT } from '../i18n/index.ts'
+import { stripFurigana } from '../lib/furigana.ts'
+import { kanjiMeaning } from '../lib/kanjiDrill.ts'
+import { Ja } from './Ja.tsx'
+import { Loc } from './Loc.tsx'
+import { ChevronRight } from './icons.tsx'
+import { SpeakButton } from './ui.tsx'
+
+// ---------- stroke order ----------
+
+/** Seconds to draw one stroke. */
+const STROKE_SECONDS = 0.55
+
+/** Where a stroke starts (its first move-to), for the stroke number. */
+function strokeStart(d: string): [number, number] | undefined {
+  const m = /^[Mm]\s*(-?[\d.]+)[\s,]*(-?[\d.]+)/.exec(d)
+  return m ? [Number(m[1]), Number(m[2])] : undefined
+}
+
+/**
+ * Animated stroke order from KanjiVG paths (109 × 109 units): the character in grey,
+ * then each stroke drawn in turn, with stroke numbers at the start of each stroke.
+ */
+export function StrokeOrder({ paths, size = 168, label }: { paths: readonly string[]; size?: number; label: string }) {
+  const t = useT()
+  const [run, setRun] = useState(0)
+  const [numbers, setNumbers] = useState(true)
+  return (
+    <figure className="inline-flex flex-col items-center gap-2" data-testid="stroke-order">
+      <svg
+        key={run}
+        viewBox="0 0 109 109"
+        width={size}
+        height={size}
+        role="img"
+        aria-label={label}
+        className="rounded-2xl border border-slate-200 bg-white text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+      >
+        <path d="M54.5 2v105M2 54.5h105" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
+        {paths.map((d, i) => (
+          <path key={`g${i}`} d={d} fill="none" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={3.2} strokeLinecap="round" strokeLinejoin="round" />
+        ))}
+        {paths.map((d, i) => (
+          <path
+            key={`s${i}`}
+            d={d}
+            pathLength={1}
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={3.2}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="stroke-draw"
+            style={{ animationDelay: `${i * STROKE_SECONDS}s`, animationDuration: `${STROKE_SECONDS}s` }}
+          />
+        ))}
+        {numbers &&
+          paths.map((d, i) => {
+            const at = strokeStart(d)
+            return at ? (
+              <text key={`n${i}`} x={at[0] - 4} y={at[1] - 2} fontSize={7} className="fill-rose-500 font-sans" aria-hidden="true">
+                {i + 1}
+              </text>
+            ) : null
+          })}
+      </svg>
+      <figcaption className="flex items-center gap-3 text-sm">
+        <button type="button" className="font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setRun((r) => r + 1)} data-testid="stroke-replay">
+          {t('stroke.replay')}
+        </button>
+        <button type="button" className="text-slate-500 dark:text-slate-400" onClick={() => setNumbers(!numbers)} aria-pressed={numbers}>
+          {t(numbers ? 'stroke.hideNumbers' : 'stroke.showNumbers')}
+        </button>
+        <span className="text-slate-500 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>
+      </figcaption>
+    </figure>
+  )
+}
+
+// ---------- pitch accent ----------
+
+const SMALL = 'ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ'
+
+/** Split kana into morae: small ゃ etc. join the kana before them; っ, ん and ー count on their own. */
+export function morae(reading: string): string[] {
+  const out: string[] = []
+  for (const ch of reading) {
+    if (SMALL.includes(ch) && out.length > 0) out[out.length - 1] += ch
+    else out.push(ch)
+  }
+  return out
+}
+
+/** High (true) or low for each mora, plus the particle after the word. `accent` = mora after which the pitch falls. */
+export function pitchPattern(count: number, accent: number): boolean[] {
+  const out: boolean[] = []
+  for (let i = 1; i <= count + 1; i++) {
+    if (accent === 0) out.push(i > 1)
+    else if (accent === 1) out.push(i === 1)
+    else out.push(i > 1 && i <= accent)
+  }
+  return out
+}
+
+/** A word with its pitch drawn as a line over (high) or under (low) each mora; the last box is a particle. */
+export function PitchWord({ reading, accent }: { reading: string; accent: number }) {
+  const t = useT()
+  const m = morae(reading)
+  const highs = pitchPattern(m.length, accent)
+  return (
+    <span className="inline-flex items-end" lang="ja" aria-label={t('pitch.label', { reading, n: accent })} data-testid="pitch">
+      {[...m, 'が'].map((mora, i) => {
+        const high = highs[i]
+        const drop = i < m.length && high && !highs[i + 1]
+        const particle = i === m.length
+        return (
+          <span
+            key={i}
+            className={`relative inline-block min-w-7 px-0.5 pb-0.5 pt-1 text-center text-lg leading-tight ${
+              high ? 'border-t-2 border-rose-500' : 'border-b-2 border-sky-500'
+            } ${drop ? 'border-r-2 border-r-rose-500' : ''} ${particle ? 'text-slate-400 dark:text-slate-500' : ''}`}
+          >
+            {mora}
+          </span>
+        )
+      })}
+    </span>
+  )
+}
+
+// ---------- topic page blocks ----------
+
+const cellClass = 'border border-slate-200 px-2 py-1.5 align-top dark:border-slate-700'
+
+/** One block of a topic page: text, examples, table, word list, dialogue or pitch accent. */
+export function TopicBlockView({ block }: { block: TopicBlock }) {
+  switch (block.type) {
+    case 'text':
+      return <Loc text={block.text} block className="whitespace-pre-line leading-relaxed" />
+    case 'examples':
+      return (
+        <ul className="grid gap-2">
+          {block.items.map((ex, i) => (
+            <li key={i} className="flex items-start gap-1 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+              <div className="min-w-0 flex-1">
+                <Ja text={ex.ja} block className="text-lg leading-loose" />
+                <Loc text={{ en: ex.en, zhHant: ex.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
+                {ex.note && <Loc text={ex.note} block className="mt-1 text-sm text-indigo-700 dark:text-indigo-300" />}
+              </div>
+              <SpeakButton text={stripFurigana(ex.ja)} />
+            </li>
+          ))}
+        </ul>
+      )
+    case 'table':
+      return (
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse text-left text-sm">
+            {block.caption && (
+              <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
+                <Loc text={block.caption} />
+              </caption>
+            )}
+            <thead>
+              <tr>
+                {block.head.map((h, i) => (
+                  <th key={i} className={`${cellClass} bg-slate-100 font-semibold dark:bg-slate-800`}>
+                    <Loc text={h} />
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row, i) => (
+                <tr key={i}>
+                  {row.map((c, j) => (
+                    <td key={j} className={cellClass}>
+                      {typeof c === 'string' ? <Ja text={c} className="text-base leading-loose" /> : <Loc text={c} />}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )
+    case 'terms':
+      return (
+        <dl className="grid gap-1.5">
+          {block.items.map((it, i) => (
+            <div key={i} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+              <dt className="flex items-center gap-1">
+                <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
+                <SpeakButton text={stripFurigana(it.ja)} />
+              </dt>
+              <dd className="min-w-0 flex-1">
+                <Loc text={it.meaning} />
+                {it.note && <Loc text={it.note} block className="text-sm text-slate-500 dark:text-slate-400" />}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      )
+    case 'dialogue':
+      return (
+        <div className="grid gap-2 rounded-xl border border-slate-200 p-3 dark:border-slate-700">
+          {block.lines.map((l, i) => (
+            <div key={i} className="flex items-start gap-2">
+              <Ja text={l.speaker} className="w-14 shrink-0 pt-1 text-sm font-semibold text-slate-500 dark:text-slate-400" />
+              <div className="min-w-0 flex-1">
+                <Ja text={l.ja} block className="text-lg leading-loose" />
+                <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
+              </div>
+              <SpeakButton text={stripFurigana(l.ja)} />
+            </div>
+          ))}
+        </div>
+      )
+    case 'pitch':
+      return (
+        <ul className="grid gap-2">
+          {block.items.map((it, i) => (
+            <li key={i} className="flex flex-wrap items-center gap-3 rounded-xl bg-slate-50 px-3 py-2 dark:bg-slate-800/60">
+              <Ja text={it.word} className="w-16 text-lg font-semibold leading-loose" />
+              <PitchWord reading={it.reading} accent={it.accent} />
+              <Loc text={it.meaning} className="text-sm text-slate-600 dark:text-slate-300" />
+              <SpeakButton text={stripFurigana(it.word)} />
+            </li>
+          ))}
+        </ul>
+      )
+  }
+}
+
+// ---------- rows for kanji and topic questions (missed lists, mistakes) ----------
+
+export function KanjiRow({ kanji }: { kanji: Kanji }) {
+  const readings = [...kanji.on, ...kanji.kun].slice(0, 4).join('・')
+  return (
+    <Link
+      to={`/kanji/${kanji.id}`}
+      className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      data-testid={`kanji-row-${kanji.id}`}
+    >
+      <span lang="ja" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-4xl font-semibold dark:bg-indigo-950">
+        {kanji.char}
+      </span>
+      <div className="min-w-0 flex-1">
+        <Loc text={kanjiMeaning(kanji)} block className="font-semibold" />
+        <div lang="ja" className="truncate text-sm text-slate-500 dark:text-slate-400">
+          {readings}
+        </div>
+      </div>
+      <ChevronRight className="shrink-0 text-slate-400" />
+    </Link>
+  )
+}
+
+export function QuizRow({ quiz, to, title }: { quiz: TopicQuiz; to: string; title: React.ReactNode }) {
+  return (
+    <Link
+      to={to}
+      className="block rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+    >
+      <div className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{title}</div>
+      {quiz.ask && <Loc text={quiz.ask} block className="mt-1 font-medium" />}
+      {quiz.ja && <Ja text={quiz.ja} block className="mt-1 text-lg leading-loose" />}
+      <Loc text={quiz.explain} block className="mt-1 text-sm text-slate-600 dark:text-slate-300" />
+    </Link>
+  )
+}

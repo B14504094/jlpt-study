@@ -6,6 +6,14 @@ import { NotFound } from './pages/common.tsx'
 import { ConjDrillPage, ConjDrillRunPage } from './pages/ConjDrill.tsx'
 import { ConjugationPage } from './pages/Conjugation.tsx'
 import { GrammarLessonPage, GrammarPointPage } from './pages/Grammar.tsx'
+import { GuidePage } from './pages/Guide.tsx'
+import { KanaDrillPage, KanaPage, KanaTestPage } from './pages/Kana.tsx'
+import { KanjiLessonPage, KanjiPage } from './pages/Kanji.tsx'
+import { LearnPage } from './pages/Learn.tsx'
+import { MockPage } from './pages/Mock.tsx'
+import { PathPage } from './pages/Path.tsx'
+import { ListeningPage, ReadingPage, SkillListPage } from './pages/Skills.tsx'
+import { TopicDrillPage, TopicPage } from './pages/Topic.tsx'
 import { HomePage } from './pages/Home.tsx'
 import { LevelPage } from './pages/Level.tsx'
 import { MistakesPage, MistakesPracticePage } from './pages/Mistakes.tsx'
@@ -27,7 +35,22 @@ export function App() {
           <Route path="level/:level" element={<LevelPage />} />
           <Route path="level/:level/vocab/:lesson" element={<VocabLessonPage />} />
           <Route path="level/:level/grammar/:lesson" element={<GrammarLessonPage />} />
+          <Route path="level/:level/kanji/:lesson" element={<KanjiLessonPage />} />
+          <Route path="level/:level/reading/:format" element={<SkillListPage skill="reading" />} />
+          <Route path="level/:level/listening/:format" element={<SkillListPage skill="listening" />} />
           <Route path="grammar/:id" element={<GrammarPointPage />} />
+          <Route path="kanji/:id" element={<KanjiPage />} />
+          <Route path="reading/:id" element={<ReadingPage />} />
+          <Route path="listening/:id" element={<ListeningPage />} />
+          <Route path="learn" element={<LearnPage />} />
+          <Route path="kana" element={<KanaPage />} />
+          <Route path="kana/drill" element={<KanaDrillPage />} />
+          <Route path="kana/test" element={<KanaTestPage />} />
+          <Route path="topic/:id" element={<TopicPage />} />
+          <Route path="topic/:id/drill/:level" element={<TopicDrillPage />} />
+          <Route path="guide/:level" element={<GuidePage />} />
+          <Route path="mock/:level" element={<MockPage />} />
+          <Route path="path/:level" element={<PathPage />} />
           <Route path="word/:id" element={<WordPage />} />
           <Route path="conjugation" element={<ConjugationPage />} />
           <Route path="conjugation/drill" element={<ConjDrillPage />} />

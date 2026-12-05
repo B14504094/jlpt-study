@@ -4,7 +4,7 @@ import { useLang, useT, type Key } from '../i18n/index.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
-import { ConjIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
+import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
 import { LanguagePicker } from './LanguagePicker.tsx'
 
 function useApplyTheme() {
@@ -46,7 +46,8 @@ export function Layout() {
   }, [lang, t])
 
   useEffect(() => {
-    window.scrollTo(0, 0)
+    // 'instant': the page-wide smooth scrolling would be cut short while the new page loads.
+    window.scrollTo({ top: 0, behavior: 'instant' })
   }, [location.pathname])
 
   const due = dueIds(cards, dayNumber()).length
@@ -54,7 +55,7 @@ export function Layout() {
     { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
     { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
     { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: Object.keys(mistakes).length },
-    { to: '/conjugation', key: 'nav.conjugation', icon: <ConjIcon /> },
+    { to: '/learn', key: 'nav.learn', icon: <BookIcon /> },
     { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
   ]

@@ -55,3 +55,58 @@ export function speak(textIn: string, rate = 0.9): void {
   u.rate = rate
   engine.speak(u)
 }
+
+export interface SpokenLine {
+  text: string
+  /** Voice pitch, 0–2 (1 = normal); used to tell speakers apart. */
+  pitch?: number
+  /** Silence after the line, in milliseconds. */
+  pause?: number
+}
+
+/**
+ * Speak lines one after another (a listening recording). `onLine` is called as each
+ * line starts, `onEnd` after the last one. Returns a function that stops playback.
+ */
+export function speakSequence(lines: readonly SpokenLine[], rate: number, onLine?: (index: number) => void, onEnd?: () => void): () => void {
+  const engine = synth()
+  if (!engine || !voice) {
+    onEnd?.()
+    return () => {}
+  }
+  engine.cancel()
+  let stopped = false
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const play = (i: number) => {
+    if (stopped) return
+    if (i >= lines.length) {
+      onEnd?.()
+      return
+    }
+    onLine?.(i)
+    const u = new SpeechSynthesisUtterance(lines[i].text.replace(/[〜（）　]/g, ''))
+    u.voice = voice!
+    u.lang = 'ja-JP'
+    u.rate = rate
+    u.pitch = lines[i].pitch ?? 1
+    let advanced = false
+    const advance = () => {
+      if (advanced) return
+      advanced = true
+      timer = setTimeout(() => play(i + 1), lines[i].pause ?? 500)
+    }
+    u.onend = advance
+    u.onerror = advance
+    engine.speak(u)
+  }
+  play(0)
+  return () => {
+    stopped = true
+    if (timer) clearTimeout(timer)
+    engine.cancel()
+  }
+}
+
+export function stopSpeaking(): void {
+  synth()?.cancel()
+}

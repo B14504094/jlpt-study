@@ -70,6 +70,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
       <div className="mb-2 flex items-center gap-3 text-sm">
         <span className="font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
         {q.section && <span className="text-slate-500 dark:text-slate-400">· {t(`section.${q.section}` as Key)}</span>}
+        {q.itemType && <span className="text-slate-500 dark:text-slate-400">· {t(`item.${q.itemType}` as Key)}</span>}
         {q.level && <span className="text-slate-500 dark:text-slate-400">· {q.level}</span>}
         <span className="ml-auto" />
         {minutes !== undefined && (
@@ -94,7 +95,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
 
       <div key={q.qid} data-testid="question" data-kind={q.kind}>
         {q.kind === 'mc' ? (
-          <McView q={q} selected={answers[index]} revealed={false} onSelect={select} />
+          <McView q={q} exam selected={answers[index]} revealed={false} onSelect={select} />
         ) : (
           <OrderView q={q} selected={answers[index]} revealed={false} onSelect={select} />
         )}

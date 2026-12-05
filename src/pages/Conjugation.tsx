@@ -27,6 +27,7 @@ type GrammarMap = ReadonlyMap<string, GrammarPoint>
 const SURU: ConjWord = { word: 'する', reading: 'する' }
 const KURU: ConjWord = { word: '来る', reading: 'くる' }
 const II: Conjugable = { word: 'いい', reading: 'いい', group: 'i' }
+const NOUN: Conjugable = { word: '学生', reading: 'がくせい', group: 'noun' }
 
 /** One verb for each irregularity, so a form's card can show the exceptions that apply to it. */
 const EXCEPTION_VERBS: { key: ConjException; verb: Conjugable }[] = [
@@ -209,7 +210,7 @@ export function ConjugationPage() {
 
   return (
     <article data-testid="conjugation-page">
-      <PageHeader title={t('conj.title')} back="/" />
+      <PageHeader title={t('conj.title')} back="/learn" />
       <Prose text={ref.intro} className="-mt-2" />
       <Link to="/conjugation/drill" className={btn('primary', 'mt-4 w-full')} data-testid="drill-link">
         {t('conj.drill')}
@@ -439,6 +440,17 @@ export function ConjugationPage() {
             )
           })}
         </div>
+
+        <SubTitle>{t('conj.noun.title')}</SubTitle>
+        <Card data-testid="noun-table">
+          <p className="mb-2 text-sm text-slate-700 dark:text-slate-200">
+            <LangText lang={lang}>{t('conj.noun.about')}</LangText>
+          </p>
+          <ConjTable word={NOUN} levels={false} />
+          <p className="mt-2 text-sm text-slate-700 dark:text-slate-200">
+            <LangText lang={lang}>{t('conj.noun.polite')}</LangText>
+          </p>
+        </Card>
 
         <SubTitle>{t('conj.adjectives.ii')}</SubTitle>
         <Card>

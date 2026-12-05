@@ -1,0 +1,146 @@
+import type { ReactNode } from 'react'
+import { Link } from 'react-router'
+import { availableLevels, levelInfo, topicIndex } from '../data/index.ts'
+import { LEVELS, type TopicGroup } from '../data/schema.ts'
+import { useT } from '../i18n/index.ts'
+import { doneKey } from '../lib/path.ts'
+import { useProgress } from '../store/progress.ts'
+import { CheckIcon, ChevronRight } from '../components/icons.tsx'
+import { Ja } from '../components/Ja.tsx'
+import { Loc } from '../components/Loc.tsx'
+import { Card, Chip, PageHeader, btn } from '../components/ui.tsx'
+import { SectionTitle } from './common.tsx'
+
+function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; sub?: ReactNode; right?: ReactNode; testid?: string }) {
+  return (
+    <Link
+      to={to}
+      data-testid={testid}
+      className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+    >
+      <div className="min-w-0 flex-1">
+        <div className="font-semibold">{title}</div>
+        {sub && <div className="text-sm text-slate-500 dark:text-slate-400">{sub}</div>}
+      </div>
+      {right}
+      <ChevronRight className="shrink-0 text-slate-400" />
+    </Link>
+  )
+}
+
+const DoneMark = () => (
+  <span className="shrink-0 text-emerald-600 dark:text-emerald-400">
+    <CheckIcon />
+  </span>
+)
+
+export function LearnPage() {
+  const t = useT()
+  const done = useProgress((s) => s.done)
+  const topicRows = (group: TopicGroup) =>
+    topicIndex
+      .filter((x) => x.group === group)
+      .map((x) => {
+        const have = LEVELS.filter((l) => (levelInfo(l).topics[x.id]?.sections ?? 0) > 0)
+        const first = have[0]
+        const allDone = have.length > 0 && have.every((l) => doneKey.topic(x.id, l) in done)
+        return (
+          <Row
+            key={x.id}
+            to={first ? `/topic/${x.id}?level=${first}` : `/topic/${x.id}`}
+            testid={`topic-link-${x.id}`}
+            title={
+              <>
+                <Loc text={x.title} /> <Ja text={x.ja} className="ml-1 text-sm font-normal text-slate-500 dark:text-slate-400" />
+              </>
+            }
+            sub={<Loc text={x.summary} />}
+            right={
+              <span className="flex shrink-0 items-center gap-1">
+                {allDone && <DoneMark />}
+                {x.levels.map((l) => (
+                  <Chip key={l} className={have.includes(l) ? '' : 'opacity-40'}>
+                    {l}
+                  </Chip>
+                ))}
+              </span>
+            }
+          />
+        )
+      })
+
+  return (
+    <div>
+      <PageHeader title={t('learn.title')} />
+      <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('learn.intro')}</p>
+
+      <SectionTitle>{t('learn.path')}</SectionTitle>
+      <div className="grid gap-2">
+        {availableLevels
+          .filter((l) => levelInfo(l).path > 0)
+          .map((l) => (
+            <Row key={l} to={`/path/${l}`} testid={`path-${l}`} title={t('path.title', { level: l })} sub={t('learn.pathAbout')} />
+          ))}
+      </div>
+
+      <SectionTitle>{t('learn.foundations')}</SectionTitle>
+      <div className="grid gap-2">
+        <Row
+          to="/kana"
+          testid="kana-link"
+          title={
+            <>
+              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-slate-500 dark:text-slate-400" />
+            </>
+          }
+          sub={t('learn.kanaAbout')}
+          right={doneKey.kana() in done ? <DoneMark /> : undefined}
+        />
+        {topicRows('foundations')}
+      </div>
+
+      <SectionTitle>{t('learn.conjugation')}</SectionTitle>
+      <Card>
+        <p className="text-sm text-slate-600 dark:text-slate-300">{t('conj.home.body')}</p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
+            {t('conj.home.reference')}
+          </Link>
+          <Link to="/conjugation/drill" className={btn('secondary')}>
+            {t('conj.drill')}
+          </Link>
+        </div>
+      </Card>
+
+      <SectionTitle>{t('learn.core')}</SectionTitle>
+      <div className="grid gap-2">{topicRows('core')}</div>
+
+      <SectionTitle>{t('learn.expressions')}</SectionTitle>
+      <div className="grid gap-2">{topicRows('expressions')}</div>
+
+      <SectionTitle>{t('learn.exam')}</SectionTitle>
+      <div className="grid gap-3">
+        {availableLevels.map((l) => (
+          <Card key={l}>
+            <h3 className="font-semibold">{t('level.title', { level: l })}</h3>
+            <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
+              <Link to={`/level/${l}?tab=reading`} className={btn('secondary')} data-testid={`reading-link-${l}`}>
+                {t('level.reading')}
+              </Link>
+              <Link to={`/level/${l}?tab=listening`} className={btn('secondary')} data-testid={`listening-link-${l}`}>
+                {t('level.listening')}
+              </Link>
+              <Link to={`/guide/${l}`} className={btn('secondary')} data-testid={`guide-link-${l}`}>
+                {t('learn.guide')}
+              </Link>
+              <Link to={`/mock/${l}`} className={btn('secondary')} data-testid={`mock-link-${l}`}>
+                {t('learn.mock')}
+              </Link>
+            </div>
+          </Card>
+        ))}
+        <Row to="/guide/N5" title={t('learn.guideAll')} sub={t('learn.guideAllAbout')} />
+      </div>
+    </div>
+  )
+}

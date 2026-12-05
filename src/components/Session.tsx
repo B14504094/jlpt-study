@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
@@ -23,6 +23,12 @@ export interface SessionProps {
   mode: 'practice' | 'review' | 'mistakes'
   exitTo: string
   onRestart: () => void
+  /** Record answers in spaced repetition and the mistakes list (kana drills do not). Default true. */
+  track?: boolean
+  /** Called once when the last question is answered. */
+  onComplete?: (correct: number, total: number) => void
+  /** Rows for missed items that are not words, grammar points or conjugations (kanji, topic questions). */
+  renderMissed?: (id: string) => ReactNode
 }
 
 interface Result {
@@ -31,7 +37,7 @@ interface Result {
 }
 
 /** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: SessionProps) {
+export function Session({ questions, vocab, grammar, mode, exitTo, onRestart, track = true, onComplete, renderMissed }: SessionProps) {
   const t = useT()
   const answer = useProgress((s) => s.answer)
   const recordConj = useProgress((s) => s.recordConj)
@@ -55,7 +61,8 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
   }, [])
 
   const record = (question: Question, correct: boolean) => {
-    const itemIds = question.itemIds
+    const itemIds = track ? question.itemIds : []
+    // Untracked answers still count towards the day's streak.
     answer(itemIds, gradeFromAnswer(correct), { clearMistake })
     // Conjugation questions also count towards the accuracy of their form.
     const form = conjKeyOf(question)
@@ -80,6 +87,13 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
       window.removeEventListener('keydown', listener)
     }
   }, [feedback, next])
+
+  const completed = useRef(false)
+  useEffect(() => {
+    if (!done || completed.current || results.length === 0) return
+    completed.current = true
+    onComplete?.(results.filter((r) => r.correct).length, results.length)
+  }, [done, results, onComplete])
 
   if (questions.length === 0) {
     return (
@@ -121,7 +135,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
                 if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={vocab} />
                 const v = vocab.get(id)
                 const g = grammar.get(id)
-                return v ? <VocabCard key={id} item={v} /> : g ? <GrammarRow key={id} point={g} /> : null
+                return v ? <VocabCard key={id} item={v} /> : g ? <GrammarRow key={id} point={g} /> : <div key={id}>{renderMissed?.(id)}</div>
               })}
             </div>
           </section>
@@ -225,7 +239,9 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
                   </span>
                 )}
                 {t('practice.answer')}:{' '}
-                {q.answer ? (
+                {q.input === 'romaji' ? (
+                  <span className="text-xl font-semibold">{q.accept?.[0]}</span>
+                ) : q.answer ? (
                   <Ja text={q.answer} className="text-xl font-semibold" />
                 ) : (
                   <span lang="ja" className="text-xl font-semibold">

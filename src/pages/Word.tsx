@@ -43,7 +43,7 @@ export function WordPage() {
 function Forms({ word }: { word: Conjugable }) {
   const t = useT()
   const verb = isVerbGroup(word.group)
-  const name = isVerbGroup(word.group) ? ref.groups[word.group - 1].name : ref.adjectives.types[word.group].name
+  const name = isVerbGroup(word.group) ? ref.groups[word.group - 1].name : ref.adjectives.types[word.group === 'noun' ? 'na' : word.group].name
   return (
     <Card className="mt-2.5">
       <h3 className="font-semibold" data-testid="word-group">

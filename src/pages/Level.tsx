@@ -1,15 +1,22 @@
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { hasContent, levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { hasContent, levelInfo, parseLevelParam, topicsAt, useLevelData, type LevelData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { ChevronRight, LockIcon } from '../components/icons.tsx'
 import { Loc } from '../components/Loc.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
-import { Loaded, NotFound, learnedCount, useIsUnlocked } from './common.tsx'
+import { doneKey } from '../lib/path.ts'
+import { Ja } from '../components/Ja.tsx'
+import { CheckIcon } from '../components/icons.tsx'
+import { Loaded, NotFound, SectionTitle, learnedCount, useIsUnlocked } from './common.tsx'
+import { FalseFriends } from './Kanji.tsx'
+import { NextStepCard } from './Path.tsx'
+import { SkillFormats } from './Skills.tsx'
 
-type Tab = 'vocab' | 'grammar'
+const TABS = ['vocab', 'grammar', 'kanji', 'reading', 'listening'] as const
+type Tab = (typeof TABS)[number]
 
 export function LevelPage() {
   const t = useT()
@@ -68,8 +75,9 @@ function LevelBody({ data }: { data: LevelData }) {
   const level: Level = data.level
   const cards = useProgress((s) => s.cards)
   const record = useProgress((s) => s.checkpoints[level])
+  const done = useProgress((s) => s.done)
   const [params, setParams] = useSearchParams()
-  const tab: Tab = params.get('tab') === 'grammar' ? 'grammar' : 'vocab'
+  const tab: Tab = (TABS as readonly string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'vocab'
   const info = levelInfo(level)
 
   const vocabLessons = Array.from({ length: info.vocabLessons }, (_, i) => data.vocab.filter((v) => v.lesson === i + 1))
@@ -106,22 +114,47 @@ function LevelBody({ data }: { data: LevelData }) {
 
   return (
     <div>
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+      {info.path > 0 && <NextStepCard level={level} />}
+
+      <div className="-mx-4 mb-3 mt-5 overflow-x-auto px-4">
         <Segmented<Tab>
           label={t('level.title', { level })}
           value={tab}
           onChange={(v) => setParams(v === 'vocab' ? {} : { tab: v }, { replace: true })}
-          options={[
-            { value: 'vocab', label: t('level.vocab') },
-            { value: 'grammar', label: t('level.grammar') },
-          ]}
+          options={TABS.map((x) => ({ value: x, label: t(`level.${x}`) }))}
         />
-        <span className="text-sm text-slate-500 dark:text-slate-400">
-          {tab === 'vocab' ? t('common.words', { n: info.vocab }) : t('common.points', { n: info.grammar })}
-        </span>
       </div>
+      <p className="mb-3 text-sm text-slate-500 dark:text-slate-400">
+        {tab === 'vocab'
+          ? t('common.words', { n: info.vocab })
+          : tab === 'grammar'
+            ? t('common.points', { n: info.grammar })
+            : tab === 'kanji'
+              ? t('common.kanji', { n: info.kanji })
+              : tab === 'reading'
+                ? t('level.readingAbout')
+                : t('level.listeningAbout')}
+      </p>
 
-      {tab === 'vocab' ? (
+      {tab === 'kanji' ? (
+        <>
+          <div className="grid gap-2">
+            {Array.from({ length: info.kanjiLessons }, (_, i) => {
+              const items = data.kanji.filter((k) => k.lesson === i + 1)
+              return row(
+                `/level/${level}/kanji/${i + 1}`,
+                i + 1,
+                t('common.lesson', { n: i + 1 }),
+                <span lang="ja" className="tracking-wider">{items.map((k) => k.char).join(' ')}</span>,
+                items.map((k) => k.id),
+              )
+            })}
+          </div>
+          <FalseFriends items={data.falseFriends} />
+        </>
+      ) : tab === 'reading' || tab === 'listening' ? (
+        <SkillFormats data={data} skill={tab} />
+      ) : tab === 'vocab' ? (
         <div className="grid gap-2">
           {vocabLessons.map((items, i) =>
             row(
@@ -153,7 +186,40 @@ function LevelBody({ data }: { data: LevelData }) {
         </div>
       )}
 
+      {topicsAt(level).length > 0 && (
+        <>
+          <SectionTitle>{t('level.topics')}</SectionTitle>
+          <div className="flex flex-wrap gap-2" data-testid="level-topics">
+            {topicsAt(level).map((x) => (
+              <Link
+                key={x.id}
+                to={`/topic/${x.id}?level=${level}`}
+                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900"
+              >
+                {doneKey.topic(x.id, level) in done && <CheckIcon className="text-emerald-600 dark:text-emerald-400" />}
+                <Loc text={x.title} /> <Ja text={x.ja} className="text-xs text-slate-500 dark:text-slate-400" />
+              </Link>
+            ))}
+          </div>
+        </>
+      )}
+
       <Card className="mt-6">
+        <h2 className="font-semibold">{t('level.exam')}</h2>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.examAbout', { level })}</p>
+        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <Link to={`/guide/${level}`} className={btn('secondary')} data-testid="guide-link">
+            {doneKey.guide(level) in done && <CheckIcon className="text-emerald-600" />}
+            {t('guide.title', { level })}
+          </Link>
+          <Link to={`/mock/${level}`} className={btn('secondary')} data-testid="mock-link">
+            {doneKey.mock(level) in done && <CheckIcon className="text-emerald-600" />}
+            {t('mock.title', { level })}
+          </Link>
+        </div>
+      </Card>
+
+      <Card className="mt-3">
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="font-semibold">{level === 'N1' ? t('checkpoint.titleFinal') : t('checkpoint.title', { level })}</h2>
           {record?.passed && (

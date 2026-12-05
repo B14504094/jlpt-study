@@ -10,6 +10,8 @@ import type { Grade } from '../lib/srs.ts'
 import type { MatchQuestion, McQuestion, OrderQuestion, TypeQuestion } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
+import { ListeningPlayer } from './listening.tsx'
+import { PassageBlock } from './reading.tsx'
 import { ExampleLine, WordHead, targetMark } from './items.tsx'
 import { meaningText } from '../lib/questions.ts'
 import { Button, SpeakButton } from './ui.tsx'
@@ -91,32 +93,30 @@ function stateFor(i: number, answer: number, { selected, revealed }: ChoiceProps
   return 'dim'
 }
 
-export function McView({ q, ...choice }: { q: McQuestion } & ChoiceProps) {
+/** Variants whose prompt is a single word or pattern, shown large and centred. */
+const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill'])
+/** Variants whose prompt is one character (kana or kanji), shown very large. */
+const HUGE_PROMPT = new Set(['kanaRead', 'kanaPick', 'kanjiMeaning'])
+
+export function McView({ q, exam = false, ...choice }: { q: McQuestion; exam?: boolean } & ChoiceProps) {
   const t = useT()
   const { revealed, onSelect, locked } = choice
   useNumberKeys(!revealed && !locked, q.options.length, onSelect)
   useEffect(() => {
     if (q.audio) speak(q.audio)
   }, [q.qid, q.audio])
+  const spokenTexts = useMemo(() => q.options.map((o) => (o.t === 'ja' ? o.furi : '')), [q.options])
+  // Choices that are only heard in the real test are shown as numbers until the answer is revealed.
+  const hideOptions = !!q.clip?.spokenOptions && !revealed
 
-  const bigPrompt = q.variant === 'ja2m' || q.variant === 'pattern' || q.variant === 'conj' || q.variant === 'conjGroup'
+  const huge = HUGE_PROMPT.has(q.variant)
+  const bigPrompt = huge || BIG_PROMPT.has(q.variant)
   return (
     <div>
       <Instruction>{q.variant === 'conj' && q.form ? formInstruction(t, 'q.conj', q.form) : t(`q.${q.variant}` as Key)}</Instruction>
-      {q.passage && (
-        <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-          <Loc text={q.passage.title} block className="mb-2 text-sm font-semibold text-slate-500 dark:text-slate-400" />
-          {q.passage.paragraphs.map((p, i) => (
-            <Ja key={i} text={p} block className="mb-2 text-lg leading-loose last:mb-0" />
-          ))}
-          {revealed && (
-            <details className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-              <summary className="cursor-pointer font-semibold">{t('q.showTranslation')}</summary>
-              <Loc text={q.passage.translation} block className="mt-2 leading-relaxed" />
-            </details>
-          )}
-        </div>
-      )}
+      {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} translation={revealed} />}
+      {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={!exam || revealed} />}
+      {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
       {q.audio && (
         <div className="mb-5 flex justify-center">
           <SpeakButton text={q.audio} size="lg" />
@@ -128,12 +128,17 @@ export function McView({ q, ...choice }: { q: McQuestion } & ChoiceProps) {
             value={q.prompt}
             className={
               q.prompt.t === 'ja'
-                ? bigPrompt
-                  ? 'text-4xl font-semibold leading-loose'
-                  : 'text-xl leading-loose sm:text-2xl sm:leading-loose'
-                : 'text-2xl font-semibold'
+                ? huge
+                  ? 'text-7xl font-semibold leading-normal'
+                  : bigPrompt
+                    ? 'text-4xl font-semibold leading-loose'
+                    : 'text-xl leading-loose sm:text-2xl sm:leading-loose'
+                : huge
+                  ? 'text-5xl font-semibold'
+                  : 'text-2xl font-semibold'
             }
           />
+          {q.hint && <Loc text={q.hint} block className="mt-1 text-slate-600 dark:text-slate-300" />}
         </div>
       )}
       <div className="grid gap-2.5">
@@ -149,7 +154,13 @@ export function McView({ q, ...choice }: { q: McQuestion } & ChoiceProps) {
             className={optionClass(stateFor(i, q.answer, choice))}
           >
             <NumberBadge n={i + 1} />
-            <TxtView value={o} className={o.t === 'ja' ? 'text-xl leading-loose' : 'text-base'} tappable={false} />
+            {hideOptions ? (
+              <span className="text-slate-400 dark:text-slate-500" aria-label={t('listen.choice', { n: i + 1 })}>
+                ・・・
+              </span>
+            ) : (
+              <TxtView value={o} className={o.t === 'ja' ? 'text-xl leading-loose' : 'text-base'} tappable={false} />
+            )}
           </button>
         ))}
       </div>
@@ -228,12 +239,14 @@ export function TypeView({
 }) {
   const t = useT()
   const input = useRef<HTMLInputElement>(null)
+  const romajiInput = q.input === 'romaji'
   useEffect(() => {
     const el = input.current
     if (!el) return
     el.value = ''
-    bind(el, { IMEMode: 'toHiragana' })
     el.focus()
+    if (romajiInput) return
+    bind(el, { IMEMode: 'toHiragana' })
     return () => {
       try {
         unbind(el)
@@ -241,8 +254,8 @@ export function TypeView({
         // already unbound
       }
     }
-  }, [q.qid])
-  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form) : t('q.type')
+  }, [q.qid, romajiInput])
+  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form) : t(romajiInput ? 'q.kanaType' : 'q.type')
   return (
     <form
       onSubmit={(e) => {
@@ -252,12 +265,12 @@ export function TypeView({
     >
       <Instruction>{instruction}</Instruction>
       <div className="mb-2 text-center" data-testid="type-word">
-        <Ja text={q.word} furigana={q.form ? undefined : 'never'} className="text-5xl font-semibold leading-loose" />
+        <Ja text={q.word} furigana={q.form ? undefined : 'never'} className={romajiInput ? 'text-7xl font-semibold leading-normal' : 'text-5xl font-semibold leading-loose'} />
         {item && <Loc text={meaningText(item)} block className="text-slate-600 dark:text-slate-300" />}
       </div>
       <input
         ref={input}
-        lang="ja"
+        lang={romajiInput ? 'en' : 'ja'}
         type="text"
         inputMode="text"
         autoComplete="off"
@@ -268,10 +281,10 @@ export function TypeView({
         readOnly={revealed}
         data-testid="reading-input"
         aria-label={instruction}
-        placeholder={t(q.form ? 'q.conjType.placeholder' : 'q.type.placeholder')}
+        placeholder={t(romajiInput ? 'q.kanaType.placeholder' : q.form ? 'q.conjType.placeholder' : 'q.type.placeholder')}
         className="mt-3 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 py-3 text-center text-2xl outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
       />
-      <p className="mt-2 text-center text-sm text-slate-500 dark:text-slate-400">{t('q.type.hint')}</p>
+      {!romajiInput && <p className="mt-2 text-center text-sm text-slate-500 dark:text-slate-400">{t('q.type.hint')}</p>}
       {!revealed && (
         <Button type="submit" className="mt-4 w-full">
           {t('practice.check')}
@@ -498,9 +511,9 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
 /** The complete sentence of a fill-in or ordering question, for feedback. */
 export function completedSentence(q: McQuestion | OrderQuestion): string | undefined {
   if (q.kind === 'order') return q.prefix + q.correct.map((i) => q.pieces[i]).join('') + q.suffix
-  if ((q.variant === 'fill' || q.variant === 'particle' || q.variant === 'context') && q.prompt?.t === 'ja') {
+  if ((q.variant === 'fill' || q.variant === 'particle' || q.variant === 'context' || q.variant === 'topic') && q.prompt?.t === 'ja') {
     const answer = q.options[q.answer]
-    if (answer.t === 'ja') return q.prompt.furi.replace('（　）', answer.furi)
+    if (answer.t === 'ja' && q.prompt.furi.includes('（　）')) return q.prompt.furi.replace('（　）', answer.furi)
   }
   return undefined
 }
