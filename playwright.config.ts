@@ -1,7 +1,10 @@
 import { defineConfig, devices } from '@playwright/test'
 
 const PORT = 4173
-const URL = `http://localhost:${PORT}/jlpt-study/`
+const LOCAL = `http://localhost:${PORT}/jlpt-study/`
+// Set E2E_BASE_URL to run the same test against the deployed site, e.g.
+//   E2E_BASE_URL=https://b14504094.github.io/jlpt-study/ npm run e2e
+const LIVE = process.env.E2E_BASE_URL
 
 // One mobile smoke test against the production build (`npm run build` first).
 export default defineConfig({
@@ -11,15 +14,17 @@ export default defineConfig({
   reporter: [['list']],
   use: {
     ...devices['Pixel 7'],
-    baseURL: URL,
+    baseURL: LIVE ?? LOCAL,
     locale: 'zh-TW',
     serviceWorkers: 'block',
     trace: 'retain-on-failure',
   },
-  webServer: {
-    command: `npm run preview -- --port ${PORT} --strictPort`,
-    url: URL,
-    reuseExistingServer: !process.env.CI,
-    timeout: 60_000,
-  },
+  webServer: LIVE
+    ? undefined
+    : {
+        command: `npm run preview -- --port ${PORT} --strictPort`,
+        url: LOCAL,
+        reuseExistingServer: !process.env.CI,
+        timeout: 60_000,
+      },
 })

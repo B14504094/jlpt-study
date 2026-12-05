@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-05. **Phase 1 (N5) is built and passing locally; it is not deployed yet** (see "Next").
+Last updated: 2026-12-05. **Phase 1 (N5) is live** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study). Waiting for feedback on Phase 1 before starting N4.
 
 ## Counts
 
@@ -23,14 +23,13 @@ Last updated: 2026-12-05. **Phase 1 (N5) is built and passing locally; it is not
 
 ## Next
 
-1. **Deploy (blocked: needs the GitHub CLI).** `gh` is not installed on this machine. Run `winget install --id GitHub.cli -e`, open a new terminal, then `gh auth login`. After that:
-   - `gh repo create jlpt-study --public --source . --remote origin --push`
-   - enable Pages with GitHub Actions as the source: `gh api -X POST repos/{owner}/jlpt-study/pages -f build_type=workflow`
-   - set `REPO_URL` in `src/config.ts` to the repository URL (shows the feedback link on the About page), commit, push
-   - wait for the "Deploy to GitHub Pages" run, then open `https://<username>.github.io/jlpt-study/` in a mobile viewport and confirm it loads.
-   - Note: the local commits use the personal e-mail in `git config user.email`; switch to the GitHub no-reply address before the first push if that should stay private.
-2. Report the URL and wait for feedback on Phase 1 before starting N4.
-3. **Phases 2–5: N4, N3, N2, N1**, one level per phase. Follow "Workflow for one level" in `content/README.md`: import vocabulary, write zh-Hant batches, write the grammar outline and lessons, write the checkpoint file, merge, validate, test, commit, deploy, report counts.
+1. Act on the feedback for Phase 1.
+2. **Phases 2–5: N4, N3, N2, N1**, one level per phase. Follow "Workflow for one level" in `content/README.md`: import vocabulary, write zh-Hant batches, write the grammar outline and lessons, write the checkpoint file, merge, validate, test, commit, deploy, report counts.
+
+## Deploying
+
+Every push to `main` runs `.github/workflows/deploy.yml` (validate, test, build, publish). Pages is set to "GitHub Actions" as its source. The GitHub CLI lives at `C:\Program Files\GitHub CLI\gh.exe` and is logged in; git has no credential helper configured for GitHub, so push with
+`git -c credential.helper= -c "credential.helper=!'/c/Program Files/GitHub CLI/gh.exe' auth git-credential" push` (or run `gh auth setup-git` once). Run `npm run check` before pushing, then `gh run watch` and open the live URL in a mobile viewport.
 
 ## Notes for whoever continues
 
