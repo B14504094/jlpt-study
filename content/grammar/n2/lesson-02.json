@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-009",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜つつ／〜つつも",
+    "formation": "Vます形（ますを取る）+ つつ（も）",
+    "meaning": {
+      "en": "while doing; although (written)",
+      "zhHant": "一邊…一邊…；雖然…但是…（書面）"
+    },
+    "explanation": {
+      "en": "つつ has two uses. After the ます-stem it can mean 'while doing', a written version of ながら: 景色を楽しみつつ歩く ('walk along enjoying the view'). More often, especially as つつも, it means 'although': you admit A but do B anyway, as in 体に悪いと知りつつも、たばこをやめられない ('I know it's bad for me, yet I can't quit smoking'). The 'although' use favors verbs of knowing, thinking and saying: 知りつつ, 思いつつ, 言いつつ.",
+      "zhHant": "「つつ」有兩種用法。接在動詞「ます」形去掉「ます」後面，可以表示『一邊…一邊…』，是「ながら」的書面說法：「景色を楽しみつつ歩く」（一邊欣賞風景一邊走）。更常見的是表示『雖然…』，特別是「つつも」：明知A卻還是做了B，例如「体に悪いと知りつつも、たばこをやめられない」（明知道對身體不好，卻還是戒不了菸）。『雖然』的用法常搭配表示知道、想法或說話的動詞：「知りつつ」「思いつつ」「言いつつ」。"
+    },
+    "notes": {
+      "en": "It is written and formal; in conversation say ながら, のに or けど instead. Both halves must have the same subject. Don't confuse it with N3 つつある, which describes an ongoing change (増えつつある). Compared with N3 ながら（も）, つつも is stiffer and attaches only to verbs, so 小さいながらも can't become ✗ 小さいつつも.",
+      "zhHant": "屬於書面、正式的說法，日常會話用「ながら」「のに」或「けど」即可。前後兩句的主語必須相同。不要和N3的「つつある」混淆，那是表示正在變化中（「増えつつある」）。和N3的「ながら（も）」相比，「つつも」更生硬，而且只能接動詞，所以「小さいながらも」不能換成✗「小さいつつも」。"
+    },
+    "keys": ["つつも?"],
+    "examples": [
+      {
+        "ja": "体に悪いと知りつつも、毎晩遅くまでスマートフォンを見てしまいます。",
+        "furigana": "{体|からだ}に{悪|わる}いと{知|し}りつつも、{毎晩|まいばん}{遅|おそ}くまでスマートフォンを{見|み}てしまいます。",
+        "en": "I know it's bad for me, but I still end up looking at my phone until late every night.",
+        "zhHant": "明知道對身體不好，我每天晚上還是會滑手機到很晚。"
+      },
+      {
+        "ja": "今年こそ運動しようと思いつつ、まだ何も始めていません。",
+        "furigana": "{今年|ことし}こそ{運動|うんどう}しようと{思|おも}いつつ、まだ{何|なに}も{始|はじ}めていません。",
+        "en": "I keep telling myself this is the year I'll start exercising, but I haven't started anything yet.",
+        "zhHant": "雖然一直想著今年一定要運動，卻到現在都還沒開始。"
+      },
+      {
+        "ja": "本日は皆様と昼食を楽しみつつ、新しい計画についてお話ししたいと思います。",
+        "furigana": "{本日|ほんじつ}は{皆様|みなさま}と{昼食|ちゅうしょく}を{楽|たの}しみつつ、{新|あたら}しい{計画|けいかく}についてお{話|はな}ししたいと{思|おも}います。",
+        "en": "Today I'd like to tell you about our new plan while we all enjoy lunch together.",
+        "zhHant": "今天想一邊和各位享用午餐，一邊談談新的計畫。"
+      },
+      {
+        "ja": "部長は反対だと言いつつも、最後には私たちの案を認めてくれました。",
+        "furigana": "{部長|ぶちょう}は{反対|はんたい}だと{言|い}いつつも、{最後|さいご}には{私|わたし}たちの{案|あん}を{認|みと}めてくれました。",
+        "en": "Our department head said he was against it, but in the end he approved our proposal.",
+        "zhHant": "部長雖然嘴上說反對，最後還是同意了我們的提案。"
+      }
+    ],
+    "similar": ["n4-g-057", "n3-g-037", "n3-g-012"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "悪いと（　）つつも、友達の秘密をほかの人に話してしまった。",
+        "furigana": "{悪|わる}いと（　）つつも、{友達|ともだち}の{秘密|ひみつ}をほかの{人|ひと}に{話|はな}してしまった。",
+        "options": ["{知|し}る", "{知|し}り", "{知|し}って", "{知|し}った"],
+        "answer": 1,
+        "en": "I knew it was wrong, but I ended up telling someone else my friend's secret.",
+        "zhHant": "明知道不對，我還是把朋友的秘密告訴了別人。"
+      },
+      {
+        "kind": "form",
+        "ja": "早く寝なければと（　）、つい夜遅くまでゲームをしてしまう。",
+        "furigana": "{早|はや}く{寝|ね}なければと（　）、つい{夜|よる}{遅|おそ}くまでゲームをしてしまう。",
+        "options": ["{思|おも}い{次第|しだい}", "{思|おも}うにあたって", "{思|おも}ったかと{思|おも}うと", "{思|おも}いつつ"],
+        "answer": 3,
+        "en": "I tell myself I should get to bed early, but I always end up playing games until late at night.",
+        "zhHant": "雖然想著得早點睡，卻總是忍不住打電動到深夜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{悪|わる}いこととは",
+        "pieces": ["{分|わ}かり", "つつも", "{同僚|どうりょう}の", "{失敗|しっぱい}を"],
+        "suffix": "{笑|わら}ってしまいました。",
+        "en": "I knew it wasn't nice, but I couldn't help laughing at my colleague's mistake.",
+        "zhHant": "雖然知道這樣不好，我還是忍不住笑了同事的失誤。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-010",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜に伴って／〜に伴い",
+    "formation": "N／V辞書形 + に伴って（に伴い）；N + に伴う + N",
+    "meaning": {
+      "en": "along with; as … (changes)",
+      "zhHant": "隨著…；伴隨…"
+    },
+    "explanation": {
+      "en": "Aに伴って (ともなって) B says that B happens or changes as a result of A, or together with it: 人口の減少に伴って、学校の数も減っている ('Along with the falling population, the number of schools is also dropping'). A is usually a noun of change or of an event, such as 増加, 発展, 移転 or 工事, or a verb in the dictionary form. に伴い is the more written form, and に伴う links to a noun: 工事に伴う騒音 ('noise from the construction work').",
+      "zhHant": "「Aに伴ってB」（「伴って」唸作「ともなって」）表示B隨著A發生或變化，或是A帶來的結果：「人口の減少に伴って、学校の数も減っている」（隨著人口減少，學校的數量也在減少）。A通常是表示變化或事件的名詞，例如「増加」「発展」「移転」「工事」，也可以是動詞辭書形。「に伴い」是更書面的說法，修飾名詞時用「に伴う」：「工事に伴う騒音」（工程帶來的噪音）。"
+    },
+    "notes": {
+      "en": "It is formal and typical of news, reports and official notices; in conversation people more often say につれて, or simply explain the cause with から. Unlike N3 につれて, which needs a gradual change on both sides, に伴って also works for a one-time change: 事務所の移転に伴い、電話番号が変わります. N3 とともに is close in meaning but has other uses as well ('together with'). Chinese 隨著 and 伴隨 match it well.",
+      "zhHant": "語氣正式，常見於新聞、報告和正式公告；日常會話比較常說「につれて」，或直接用「から」說明原因。N3的「につれて」要求前後都是逐漸的變化，「に伴って」則也能用在一次性的變化：「事務所の移転に伴い、電話番号が変わります」。N3的「とともに」意思相近，但還有『和…一起』等其他用法。中文的『隨著』『伴隨』都很貼切。"
+    },
+    "keys": ["に伴(って|い|う)"],
+    "examples": [
+      {
+        "ja": "人口の減少に伴って、町のバスの本数も減っています。",
+        "furigana": "{人口|じんこう}の{減少|げんしょう}に{伴|ともな}って、{町|まち}のバスの{本数|ほんすう}も{減|へ}っています。",
+        "en": "As the population shrinks, there are fewer and fewer buses in town.",
+        "zhHant": "隨著人口減少，鎮上的公車班次也在減少。"
+      },
+      {
+        "ja": "事務所の移転に伴い、電話番号が変わりますのでご注意ください。",
+        "furigana": "{事務所|じむしょ}の{移転|いてん}に{伴|ともな}い、{電話|でんわ}{番号|ばんごう}が{変|か}わりますのでご{注意|ちゅうい}ください。",
+        "en": "Please note that our phone number will change because our office is moving.",
+        "zhHant": "由於事務所搬遷，電話號碼將會變更，敬請留意。"
+      },
+      {
+        "ja": "気温が上がるに伴って、電気の使用量も増えています。",
+        "furigana": "{気温|きおん}が{上|あ}がるに{伴|ともな}って、{電気|でんき}の{使用量|しようりょう}も{増|ふ}えています。",
+        "en": "As temperatures rise, electricity use is going up as well.",
+        "zhHant": "隨著氣溫上升，用電量也在增加。"
+      },
+      {
+        "ja": "駅前の工事に伴って、バスの乗り場も変わるんですか。",
+        "furigana": "{駅前|えきまえ}の{工事|こうじ}に{伴|ともな}って、バスの{乗|の}り{場|ば}も{変|か}わるんですか。",
+        "en": "Is the bus stop moving too because of the construction in front of the station?",
+        "zhHant": "因為車站前的工程，公車站也要換位置嗎？"
+      }
+    ],
+    "similar": ["n3-g-098", "n3-g-100", "n3-g-099"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人口が（　）に伴って、町に活気がなくなってきた。",
+        "furigana": "{人口|じんこう}が（　）に{伴|ともな}って、{町|まち}に{活気|かっき}がなくなってきた。",
+        "options": ["{減|へ}る", "{減|へ}った", "{減|へ}って", "{減|へ}り"],
+        "answer": 0,
+        "en": "As the population has shrunk, the town has lost its liveliness.",
+        "zhHant": "隨著人口減少，鎮上變得越來越沒有活力。"
+      },
+      {
+        "kind": "form",
+        "ja": "会社が大きくなる（　）、社員の数も増えていった。",
+        "furigana": "{会社|かいしゃ}が{大|おお}きくなる（　）、{社員|しゃいん}の{数|かず}も{増|ふ}えていった。",
+        "options": ["をはじめ", "によっては", "に{伴|ともな}って", "にわたって"],
+        "answer": 2,
+        "en": "As the company grew, the number of employees increased too.",
+        "zhHant": "隨著公司規模擴大，員工人數也跟著增加了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{町|まち}では、",
+        "pieces": ["{人口|じんこう}が", "{増|ふ}える", "に", "{伴|ともな}って"],
+        "suffix": "{新|あたら}しい{店|みせ}が{次々|つぎつぎ}にできています。",
+        "en": "In this town, new shops are opening one after another as the population grows.",
+        "zhHant": "在這個小鎮，隨著人口增加，新店家一間接一間地開幕。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-011",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜に応じて／〜に応じ",
+    "formation": "N + に応じて（に応じ）；N + に応じた + N",
+    "meaning": {
+      "en": "according to; in response to",
+      "zhHant": "根據…；按照…；因應…"
+    },
+    "explanation": {
+      "en": "Aに応じて (おうじて) B says that B is adjusted to fit A, where A can vary: age, budget, ability, season, the number of people. 予算に応じて、プランを選べます ('You can choose a plan according to your budget'). With words like 希望 or 要望 it means 'in response to (a request)'. に応じ is more written, and に応じた links to a noun: 能力に応じた給料 ('pay that matches one's ability').",
+      "zhHant": "「Aに応じてB」（「応じて」唸作「おうじて」）表示配合會變動的A，適當地調整B；A可以是年齡、預算、能力、季節、人數等：「予算に応じて、プランを選べます」（可以依預算選擇方案）。和「希望」「要望」等詞一起用時，表示『回應（要求）』。「に応じ」是更書面的說法，修飾名詞時用「に応じた」：「能力に応じた給料」（和能力相符的薪水）。"
+    },
+    "notes": {
+      "en": "N3 によって simply says that things differ depending on A; に応じて adds the idea of adapting B so that it suits A, which is why it is so common in service and business language. It needs an A that can take different values, so it sounds odd with something fixed (✗ 私の名前に応じて). Compare 次第だ／次第で ('depends on'), which says that A decides the outcome. Neutral to formal; English 'according to' and Chinese 依照 or 因應 work well.",
+      "zhHant": "N3的「によって」只表示隨A不同而不同；「に応じて」則多了『配合A來調整B』的意思，所以在服務業和商務場合特別常用。A必須是會變動的東西，用在固定不變的事物上會很奇怪（✗「私の名前に応じて」）。請和表示『取決於』的「次第だ／次第で」比較，後者強調A決定了結果。語氣中性到正式；英文的 according to、中文的『依照』『因應』都很貼切。"
+    },
+    "keys": ["に応じ(て|た)?"],
+    "examples": [
+      {
+        "ja": "料金は、利用する時間に応じて変わります。",
+        "furigana": "{料金|りょうきん}は、{利用|りよう}する{時間|じかん}に{応|おう}じて{変|か}わります。",
+        "en": "The fee changes according to how long you use it.",
+        "zhHant": "費用會依照使用時間而不同。"
+      },
+      {
+        "ja": "お客様のご予算に応じて、旅行のプランをご提案いたします。",
+        "furigana": "お{客様|きゃくさま}のご{予算|よさん}に{応|おう}じて、{旅行|りょこう}のプランをご{提案|ていあん}いたします。",
+        "en": "We'll suggest travel plans to suit your budget.",
+        "zhHant": "我們會依照客人的預算，為您規劃旅遊行程。"
+      },
+      {
+        "ja": "社員の能力に応じた仕事を任せることが大切です。",
+        "furigana": "{社員|しゃいん}の{能力|のうりょく}に{応|おう}じた{仕事|しごと}を{任|まか}せることが{大切|たいせつ}です。",
+        "en": "It's important to give employees work that matches their abilities.",
+        "zhHant": "交給員工和能力相符的工作是很重要的。"
+      },
+      {
+        "ja": "この店では、季節に応じてメニューを変えているんですか。",
+        "furigana": "この{店|みせ}では、{季節|きせつ}に{応|おう}じてメニューを{変|か}えているんですか。",
+        "en": "Does this restaurant change its menu with the seasons?",
+        "zhHant": "這家店會依季節更換菜單嗎？"
+      }
+    ],
+    "similar": ["n3-g-025", "n2-g-012", "n2-g-013"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この教室では、生徒のレベル（　）、クラスを三つに分けています。",
+        "furigana": "この{教室|きょうしつ}では、{生徒|せいと}のレベル（　）、クラスを{三|みっ}つに{分|わ}けています。",
+        "options": ["にわたって", "をはじめ", "に{先立|さきだ}って", "に{応|おう}じて"],
+        "answer": 3,
+        "en": "At this school, students are split into three classes according to their level.",
+        "zhHant": "這間補習班依照學生的程度，分成三個班級。"
+      },
+      {
+        "kind": "particle",
+        "ja": "参加者の人数（　）応じて、部屋の広さを決めます。",
+        "furigana": "{参加者|さんかしゃ}の{人数|にんずう}（　）{応|おう}じて、{部屋|へや}の{広|ひろ}さを{決|き}めます。",
+        "options": ["を", "に", "で", "が"],
+        "answer": 1,
+        "en": "We'll decide how big a room to use according to the number of participants.",
+        "zhHant": "我們會依照參加人數決定房間的大小。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "ケーキの{大|おお}きさは、お{客様|きゃくさま}の",
+        "pieces": ["ご{希望|きぼう}", "に", "{応|おう}じて", "{変|か}える"],
+        "suffix": "ことができます。",
+        "en": "We can make the cake whatever size the customer would like.",
+        "zhHant": "蛋糕的大小可以依照客人的需求調整。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-012",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜次第だ／〜次第で",
+    "formation": "N + 次第だ／次第で（次第では）",
+    "meaning": {
+      "en": "depends on; depending on",
+      "zhHant": "取決於…；要看…；視…而定"
+    },
+    "explanation": {
+      "en": "A次第だ says that the outcome is decided by A: 合格できるかどうかは、努力次第だ ('Whether you pass depends on your effort'). A次第で(は)B says that B can happen depending on A: 天気次第で、予定を変えます ('Depending on the weather, we'll change our plans'). A is a noun, often a person's effort, attitude or decision, or a condition such as the weather or the results.",
+      "zhHant": "「A次第だ」表示結果由A決定：「合格できるかどうかは、努力次第だ」（能不能考上，要看你的努力）。「A次第で（は）B」表示視A的情況，可能會B：「天気次第で、予定を変えます」（看天氣決定是否更改行程）。A是名詞，常是人的努力、態度或決定，也可以是天氣、結果等條件。"
+    },
+    "notes": {
+      "en": "This 次第 follows a noun directly, whereas the 'as soon as' 次第 from Lesson 1 follows the ます-stem: 天気次第 ('depending on the weather') vs 終わり次第 ('as soon as it's over'). Compared with N3 によって, 次第 stresses that A is the deciding factor, often something people can control (やり方次第, 考え方次第). 次第では picks out a possible special case, close to によっては. Neutral and common in both speech and writing; Chinese 看… or 取決於… is the natural match.",
+      "zhHant": "這個「次第」直接接在名詞後面；第1課表示『一…就…』的「次第」則接在動詞「ます」形去掉「ます」後面：「天気次第」（看天氣）和「終わり次第」（一結束就…）不同。和N3的「によって」相比，「次第」強調A是決定性的因素，而且常是人可以掌控的事（「やり方次第」「考え方次第」）。「次第では」挑出可能發生的特殊情況，意思接近「によっては」。語氣中性，口語和書面都很常用；中文的『看…』『取決於…』最貼切。"
+    },
+    "keys": ["次第"],
+    "examples": [
+      {
+        "ja": "合格できるかどうかは、これからの努力次第です。",
+        "furigana": "{合格|ごうかく}できるかどうかは、これからの{努力|どりょく}{次第|しだい}です。",
+        "en": "Whether you pass depends on how hard you work from now on.",
+        "zhHant": "能不能考上，要看你接下來的努力。"
+      },
+      {
+        "ja": "明日の試合は、天気次第で中止になるかもしれません。",
+        "furigana": "{明日|あした}の{試合|しあい}は、{天気|てんき}{次第|しだい}で{中止|ちゅうし}になるかもしれません。",
+        "en": "Depending on the weather, tomorrow's game may be called off.",
+        "zhHant": "明天的比賽可能會視天氣而取消。"
+      },
+      {
+        "ja": "考え方次第で、失敗もいい経験になります。",
+        "furigana": "{考|かんが}え{方|かた}{次第|しだい}で、{失敗|しっぱい}もいい{経験|けいけん}になります。",
+        "en": "Depending on how you look at it, even a failure can be a good experience.",
+        "zhHant": "換個想法，失敗也能成為好的經驗。"
+      },
+      {
+        "ja": "給料は経験や能力次第ですか。",
+        "furigana": "{給料|きゅうりょう}は{経験|けいけん}や{能力|のうりょく}{次第|しだい}ですか。",
+        "en": "Does the salary depend on experience and ability?",
+        "zhHant": "薪水是看經驗和能力而定嗎？"
+      }
+    ],
+    "similar": ["n2-g-005", "n2-g-013", "n3-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このプロジェクトが成功するかどうかは、チームの協力（　）だ。",
+        "furigana": "このプロジェクトが{成功|せいこう}するかどうかは、チームの{協力|きょうりょく}（　）だ。",
+        "options": ["{次第|しだい}", "ばかり", "だらけ", "ぶり"],
+        "answer": 0,
+        "en": "Whether this project succeeds depends on how well the team works together.",
+        "zhHant": "這個專案能否成功，取決於團隊的合作。"
+      },
+      {
+        "kind": "form",
+        "ja": "成功するかどうかは、あなたの（　）次第です。",
+        "furigana": "{成功|せいこう}するかどうかは、あなたの（　）{次第|しだい}です。",
+        "options": ["やる", "やって", "やる{気|き}", "やろう"],
+        "answer": 2,
+        "en": "Whether you succeed depends on how motivated you are.",
+        "zhHant": "能不能成功，要看你的幹勁。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{留学|りゅうがく}するかどうかは、",
+        "pieces": ["{試験|しけん}の", "{結果|けっか}", "{次第|しだい}で", "{決|き}める"],
+        "suffix": "つもりです。",
+        "en": "I'm going to decide whether to study abroad depending on my exam results.",
+        "zhHant": "要不要出國留學，我打算看考試結果再決定。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-013",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜によっては",
+    "formation": "N + によっては",
+    "meaning": {
+      "en": "in some cases (depending on); some …",
+      "zhHant": "有的…；視…（有時）…"
+    },
+    "explanation": {
+      "en": "AによってはB picks out some of the cases covered by A and says that B can happen in those cases: 人によっては、この薬で眠くなることがある ('Some people may get sleepy from this medicine'). Set phrases such as 人によっては ('for some people'), 場合によっては ('in some cases, if necessary') and 地域によっては ('in some areas') are very common. B often ends with こともある, 場合がある or かもしれない.",
+      "zhHant": "「AによってはB」從A所包含的各種情況中挑出一部分，表示在那些情況下可能會B：「人によっては、この薬で眠くなることがある」（有些人吃了這種藥會想睡）。「人によっては」（有的人）、「場合によっては」（視情況、必要時）、「地域によっては」（有些地區）等說法非常常見。B常以「こともある」「場合がある」「かもしれない」結尾。"
+    },
+    "notes": {
+      "en": "N3 によって says that things differ depending on A (人によって考え方が違う, 'Ways of thinking differ from person to person'); adding は shifts the focus to particular cases (人によっては反対するかもしれない, 'Some people may object'). So don't use によっては for a general statement of difference. 場合によっては is a polite way to warn of a possible step in business and in notices. Neutral; used in both speech and writing.",
+      "zhHant": "N3的「によって」表示隨A不同而有差異（「人によって考え方が違う」，每個人想法不同）；加上「は」之後，重點就變成特定的情況（「人によっては反対するかもしれない」，有些人可能會反對）。所以單純說明差異時不要用「によっては」。「場合によっては」是商務和公告中委婉預告可能採取某種措施的說法。語氣中性，口語和書面都能用。"
+    },
+    "keys": ["によっては"],
+    "examples": [
+      {
+        "ja": "人によっては、この薬で眠くなることがあります。",
+        "furigana": "{人|ひと}によっては、この{薬|くすり}で{眠|ねむ}くなることがあります。",
+        "en": "Some people may get sleepy from this medicine.",
+        "zhHant": "有些人吃了這種藥會想睡覺。"
+      },
+      {
+        "ja": "場合によっては、会議の時間が延びるかもしれません。",
+        "furigana": "{場合|ばあい}によっては、{会議|かいぎ}の{時間|じかん}が{延|の}びるかもしれません。",
+        "en": "The meeting may run long, depending on how things go.",
+        "zhHant": "視情況而定，會議時間可能會延長。"
+      },
+      {
+        "ja": "地域によっては、明日の朝、雪が積もるところもあるでしょう。",
+        "furigana": "{地域|ちいき}によっては、{明日|あした}の{朝|あさ}、{雪|ゆき}が{積|つ}もるところもあるでしょう。",
+        "en": "In some areas, snow may pile up by tomorrow morning.",
+        "zhHant": "部分地區明天早上可能會積雪。"
+      },
+      {
+        "ja": "天気によっては、花火大会が中止になることもあるんですか。",
+        "furigana": "{天気|てんき}によっては、{花火|はなび}{大会|たいかい}が{中止|ちゅうし}になることもあるんですか。",
+        "en": "Can the fireworks festival be canceled, depending on the weather?",
+        "zhHant": "視天氣狀況，煙火大會也有可能取消嗎？"
+      }
+    ],
+    "similar": ["n3-g-025", "n2-g-012", "n4-g-107"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "店（　）、日曜日は休みのところもあります。",
+        "furigana": "{店|みせ}（　）、{日曜日|にちようび}は{休|やす}みのところもあります。",
+        "options": ["によると", "にとっては", "にしては", "によっては"],
+        "answer": 3,
+        "en": "Some shops are closed on Sundays.",
+        "zhHant": "有些店家星期日公休。"
+      },
+      {
+        "kind": "form",
+        "ja": "場合（　）、出張が一週間ほど延びることもあります。",
+        "furigana": "{場合|ばあい}（　）、{出張|しゅっちょう}が{一週間|いっしゅうかん}ほど{延|の}びることもあります。",
+        "options": ["によっては", "に{際|さい}しては", "をはじめ", "に{先立|さきだ}っては"],
+        "answer": 0,
+        "en": "In some cases, a business trip can be extended by about a week.",
+        "zhHant": "視情況而定，出差有時會延長一週左右。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{天気|てんき}",
+        "pieces": ["に", "よっては", "{飛行機|ひこうき}が", "{遅|おく}れる"],
+        "suffix": "こともあります。",
+        "en": "Depending on the weather, flights are sometimes delayed.",
+        "zhHant": "視天氣狀況，飛機有時會誤點。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-014",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜から〜にかけて",
+    "formation": "N（時間・場所）+ から + N（時間・場所）+ にかけて（にかけての + N）",
+    "meaning": {
+      "en": "from … through (a span of time or area)",
+      "zhHant": "從…到…（一帶、期間）"
+    },
+    "explanation": {
+      "en": "AからBにかけて marks a rough span of time or area without exact borders: 今夜から明日の朝にかけて ('from tonight into tomorrow morning'), 関東から東北にかけて ('from the Kanto region up through Tohoku'). Something happens somewhere within that span, or across it. It is a favorite of weather forecasts and news reports, and にかけて also appears on its own: 週末にかけて ('into the weekend').",
+      "zhHant": "「AからBにかけて」表示一段沒有明確界線的大概時間或範圍：「今夜から明日の朝にかけて」（從今晚到明天早上）、「関東から東北にかけて」（從關東到東北一帶）。事情發生在這個範圍內的某處，或者遍及整個範圍。天氣預報和新聞中特別常用，「にかけて」也可以單獨使用：「週末にかけて」（到週末期間）。"
+    },
+    "notes": {
+      "en": "N5 から〜まで marks an exact start and end, so business hours and timetables need まで (9時から5時まで, ✗ 9時から5時にかけて). から〜にかけて is vaguer: 'somewhere around that period or area'. Compared with にわたって, which stresses that something covers the whole span, にかけて just locates it. Neutral; it is also used for parts of the body (首から肩にかけて痛い).",
+      "zhHant": "N5的「から〜まで」標出明確的起點和終點，所以營業時間、時刻表要用「まで」（「9時から5時まで」，✗「9時から5時にかけて」）。「から〜にかけて」比較模糊，表示『大約在那段期間或那一帶』。和強調遍及整個範圍的「にわたって」相比，「にかけて」只是說明時間或位置。語氣中性；也能用在身體部位（「首から肩にかけて痛い」）。"
+    },
+    "keys": ["から[^、。]{1,10}にかけて", "にかけて"],
+    "examples": [
+      {
+        "ja": "今夜から明日の朝にかけて、強い雨が降るでしょう。",
+        "furigana": "{今夜|こんや}から{明日|あした}の{朝|あさ}にかけて、{強|つよ}い{雨|あめ}が{降|ふ}るでしょう。",
+        "en": "Heavy rain is expected from tonight into tomorrow morning.",
+        "zhHant": "從今晚到明天早上，將會下大雨。"
+      },
+      {
+        "ja": "毎年、三月から四月にかけて、引っ越しをする人が増えます。",
+        "furigana": "{毎年|まいとし}、{三月|さんがつ}から{四月|しがつ}にかけて、{引|ひ}っ{越|こ}しをする{人|ひと}が{増|ふ}えます。",
+        "en": "Every year, more people move house around March and April.",
+        "zhHant": "每年三月到四月期間，搬家的人都會變多。"
+      },
+      {
+        "ja": "首から肩にかけて痛みがあるんですが、診ていただけますか。",
+        "furigana": "{首|くび}から{肩|かた}にかけて{痛|いた}みがあるんですが、{診|み}ていただけますか。",
+        "en": "I have pain from my neck down to my shoulders. Could you take a look?",
+        "zhHant": "我從脖子到肩膀一帶都會痛，可以幫我看一下嗎？"
+      },
+      {
+        "ja": "九州から四国にかけての地域では、大雨に十分注意してください。",
+        "furigana": "{九州|きゅうしゅう}から{四国|しこく}にかけての{地域|ちいき}では、{大雨|おおあめ}に{十分|じゅうぶん}{注意|ちゅうい}してください。",
+        "en": "In the region from Kyushu to Shikoku, please be on the alert for heavy rain.",
+        "zhHant": "九州到四國一帶的地區，請嚴加防範大雨。"
+      }
+    ],
+    "similar": ["n5-g-021", "n2-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風の影響で、今夜から明日の昼（　）、海が荒れるでしょう。",
+        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{今夜|こんや}から{明日|あした}の{昼|ひる}（　）、{海|うみ}が{荒|あ}れるでしょう。",
+        "options": ["に{応|おう}じて", "にかけて", "によっては", "に{先立|さきだ}って"],
+        "answer": 1,
+        "en": "Because of the typhoon, the sea will be rough from tonight into tomorrow afternoon.",
+        "zhHant": "受颱風影響，從今晚到明天中午海面將會波濤洶湧。"
+      },
+      {
+        "kind": "particle",
+        "ja": "関東（　）東海にかけて、強い風が吹いています。",
+        "furigana": "{関東|かんとう}（　）{東海|とうかい}にかけて、{強|つよ}い{風|かぜ}が{吹|ふ}いています。",
+        "options": ["まで", "に", "から", "を"],
+        "answer": 2,
+        "en": "Strong winds are blowing from the Kanto region through Tokai.",
+        "zhHant": "從關東到東海一帶正颳著強風。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{明日|あした}は{北海道|ほっかいどう}",
+        "pieces": ["から", "{東北|とうほく}", "にかけて", "{雪|ゆき}が"],
+        "suffix": "{降|ふ}るでしょう。",
+        "en": "Tomorrow, snow is expected from Hokkaido down through Tohoku.",
+        "zhHant": "明天從北海道到東北一帶將會下雪。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-015",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜にわたって／〜にわたり",
+    "formation": "N（期間・範囲・回数）+ にわたって（にわたり）；N + にわたる + N",
+    "meaning": {
+      "en": "over; throughout (a whole span)",
+      "zhHant": "長達…；遍及…"
+    },
+    "explanation": {
+      "en": "AにわたってB says that B covers the whole of span A, and it stresses how long or wide that span is: 会議は三時間にわたって続いた ('The meeting went on for three whole hours'). A is a period (十年), an area (全国, 広い範囲), a number of times (五回) or a range of fields. にわたり is more written, and にわたる links to a noun: 十年にわたる研究 ('research spanning ten years').",
+      "zhHant": "「AにわたってB」表示B遍及整個A的範圍，強調時間之長或範圍之廣：「会議は三時間にわたって続いた」（會議足足開了三個小時）。A是期間（「十年」）、地區範圍（「全国」「広い範囲」）、次數（「五回」）或各個領域。「にわたり」是更書面的說法，修飾名詞時用「にわたる」：「十年にわたる研究」（長達十年的研究）。"
+    },
+    "notes": {
+      "en": "Because it emphasizes scale, it sounds odd with a short or small span (✗ 五分にわたって話した). Compared with から〜にかけて, which only roughly locates an event, にわたって says it fills the whole span. N3 を通じて／を通して can also mean 'throughout a period' (一年を通じて), but it focuses on 'all the way through' rather than on scale. Formal; typical of news, reports and speeches, where Chinese uses 長達… or 遍及….",
+      "zhHant": "因為強調規模，所以用在很短或很小的範圍上會很奇怪（✗「五分にわたって話した」）。和只大概標出時間或地點的「から〜にかけて」相比，「にわたって」表示遍及整個範圍。N3的「を通じて／を通して」也能表示『在整段期間內』（「一年を通じて」），但重點是『從頭到尾一直』，而不是規模。語氣正式，常見於新聞、報告和演講，相當於中文的『長達…』『遍及…』。"
+    },
+    "keys": ["にわた(って|り|る|った)"],
+    "examples": [
+      {
+        "ja": "会議は三時間にわたって続きました。",
+        "furigana": "{会議|かいぎ}は{三時間|さんじかん}にわたって{続|つづ}きました。",
+        "en": "The meeting went on for three whole hours.",
+        "zhHant": "會議足足開了三個小時。"
+      },
+      {
+        "ja": "昨日の大雨で、広い範囲にわたって電気が止まりました。",
+        "furigana": "{昨日|きのう}の{大雨|おおあめ}で、{広|ひろ}い{範囲|はんい}にわたって{電気|でんき}が{止|と}まりました。",
+        "en": "Yesterday's heavy rain cut off the power over a wide area.",
+        "zhHant": "昨天的大雨造成大範圍停電。"
+      },
+      {
+        "ja": "十年にわたる研究の結果が、ついに発表されました。",
+        "furigana": "{十年|じゅうねん}にわたる{研究|けんきゅう}の{結果|けっか}が、ついに{発表|はっぴょう}されました。",
+        "en": "The results of research spanning ten years have finally been announced.",
+        "zhHant": "長達十年的研究成果終於發表了。"
+      },
+      {
+        "ja": "このドラマは、何年にわたって放送されたんですか。",
+        "furigana": "このドラマは、{何年|なんねん}にわたって{放送|ほうそう}されたんですか。",
+        "en": "How many years was this drama on the air?",
+        "zhHant": "這部連續劇總共播了幾年？"
+      }
+    ],
+    "similar": ["n2-g-014", "n3-g-101"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この祭りは、三日間（　）行われます。",
+        "furigana": "この{祭|まつ}りは、{三日間|みっかかん}（　）{行|おこな}われます。",
+        "options": ["にわたって", "にかけて", "に{先立|さきだ}って", "に{応|おう}じて"],
+        "answer": 0,
+        "en": "This festival is held over three days.",
+        "zhHant": "這個祭典為期三天。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）にわたって、雨が降り続いています。",
+        "furigana": "（　）にわたって、{雨|あめ}が{降|ふ}り{続|つづ}いています。",
+        "options": ["{昨日|きのう}", "{明日|あした}", "{一週間前|いっしゅうかんまえ}", "{一週間|いっしゅうかん}"],
+        "answer": 3,
+        "en": "It has been raining for a whole week.",
+        "zhHant": "雨已經連續下了一整個星期。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{作家|さっか}は、",
+        "pieces": ["{五十年|ごじゅうねん}", "に", "わたって", "{小説|しょうせつ}を"],
+        "suffix": "{書|か}き{続|つづ}けてきました。",
+        "en": "This author has been writing novels for fifty years.",
+        "zhHant": "這位作家五十年來持續創作小說。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-016",
+    "level": "N2",
+    "lesson": 2,
+    "pattern": "〜をはじめ（として）",
+    "formation": "N + をはじめ（として）；N + をはじめとする + N",
+    "meaning": {
+      "en": "starting with; including … and others",
+      "zhHant": "以…為首；以…為代表；…等"
+    },
+    "explanation": {
+      "en": "AをはじめB names A as the leading or most typical member of a larger group B: 社長をはじめ、社員全員が賛成した ('Everyone, from the president down, agreed'). B is a group or many things that include A, so the sentence often contains words like 全員, 多くの or いろいろな. をはじめとして means the same, and をはじめとする links to a noun: 東京をはじめとする大都市 ('Tokyo and other big cities').",
+      "zhHant": "「AをはじめB」把A當作某個群體B中最重要或最具代表性的成員提出來：「社長をはじめ、社員全員が賛成した」（以社長為首，全體員工都贊成了）。B是包含A在內的群體或許多事物，所以句中常有「全員」「多くの」「いろいろな」等詞。「をはじめとして」意思相同，修飾名詞時用「をはじめとする」：「東京をはじめとする大都市」（以東京為首的大城市）。"
+    },
+    "notes": {
+      "en": "Although it comes from 始める, it has nothing to do with time and does not mean 'beginning on a date' (that is から). B must be more than A, so it can't introduce a single item (✗ 社長をはじめ、来ました). It is more formal than N5 や〜など, and unlike N3 はもちろん, it presents A as the leading example rather than as the obvious case. Common in speeches, introductions and written texts; Chinese 以…為首 fits.",
+      "zhHant": "雖然來自動詞「始める」，但和時間無關，不是『從某天開始』的意思（那要用「から」）。B必須比A多，所以不能只帶出一個項目（✗「社長をはじめ、来ました」）。比N5的「や〜など」正式；和N3的「はもちろん」不同，它把A當作帶頭的代表，而不是理所當然的例子。常見於演講、介紹和書面文章；中文的『以…為首』很貼切。"
+    },
+    "keys": ["をはじめ(として|とする)?"],
+    "examples": [
+      {
+        "ja": "社長をはじめ、社員全員がこの計画に賛成しています。",
+        "furigana": "{社長|しゃちょう}をはじめ、{社員|しゃいん}{全員|ぜんいん}がこの{計画|けいかく}に{賛成|さんせい}しています。",
+        "en": "Everyone in the company, from the president down, supports this plan.",
+        "zhHant": "以社長為首，全體員工都贊成這個計畫。"
+      },
+      {
+        "ja": "日本には、富士山をはじめとして、美しい山がたくさんあります。",
+        "furigana": "{日本|にほん}には、{富士山|ふじさん}をはじめとして、{美|うつく}しい{山|やま}がたくさんあります。",
+        "en": "Japan has many beautiful mountains, with Mount Fuji at the top of the list.",
+        "zhHant": "日本有許多美麗的山，富士山就是其中的代表。"
+      },
+      {
+        "ja": "東京をはじめとする大都市では、家賃がとても高いです。",
+        "furigana": "{東京|とうきょう}をはじめとする{大都市|だいとし}では、{家賃|やちん}がとても{高|たか}いです。",
+        "en": "In Tokyo and other big cities, rent is very expensive.",
+        "zhHant": "在東京等大城市，房租非常貴。"
+      },
+      {
+        "ja": "この店では、ラーメンをはじめ、いろいろな料理が食べられるんですか。",
+        "furigana": "この{店|みせ}では、ラーメンをはじめ、いろいろな{料理|りょうり}が{食|た}べられるんですか。",
+        "en": "Can you get all kinds of dishes at this restaurant, ramen included?",
+        "zhHant": "這家店除了拉麵，還能吃到各式各樣的料理嗎？"
+      }
+    ],
+    "similar": ["n3-g-049", "n5-g-012", "n3-g-103"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この大学には、中国（　）、アジアの国々から多くの留学生が来ています。",
+        "furigana": "この{大学|だいがく}には、{中国|ちゅうごく}（　）、アジアの{国々|くにぐに}から{多|おお}くの{留学生|りゅうがくせい}が{来|き}ています。",
+        "options": ["にかけて", "をはじめ", "にわたって", "によっては"],
+        "answer": 1,
+        "en": "Many international students come to this university from China and other Asian countries.",
+        "zhHant": "這所大學有許多來自中國等亞洲各國的留學生。"
+      },
+      {
+        "kind": "particle",
+        "ja": "部長（　）はじめ、営業部の全員が会議に出席しました。",
+        "furigana": "{部長|ぶちょう}（　）はじめ、{営業部|えいぎょうぶ}の{全員|ぜんいん}が{会議|かいぎ}に{出席|しゅっせき}しました。",
+        "options": ["が", "に", "を", "で"],
+        "answer": 2,
+        "en": "Everyone in the sales department, starting with the manager, attended the meeting.",
+        "zhHant": "以部長為首，業務部全員都出席了會議。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{社長|しゃちょう}",
+        "pieces": ["を", "はじめ", "{多|おお}くの", "{社員|しゃいん}が"],
+        "suffix": "{説明会|せつめいかい}に{参加|さんか}しました。",
+        "en": "The president and many other employees attended the briefing.",
+        "zhHant": "以社長為首，許多員工都參加了說明會。"
+      }
+    ]
+  }
+]

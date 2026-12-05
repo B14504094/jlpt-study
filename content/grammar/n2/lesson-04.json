@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-025",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜上（に）",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な・である／N + の・である + 上（に）",
+    "meaning": {
+      "en": "on top of …; in addition to …; not only … but also",
+      "zhHant": "不但…而且…；再加上…"
+    },
+    "explanation": {
+      "en": "上に piles a second fact on top of the first, like 'on top of that' or 'what's more': この部屋は駅から近い上に、家賃も安い ('This apartment is close to the station, and the rent is cheap as well'). Use the plain form of verbs and い-adjectives, な or である after な-adjectives, and の or である after nouns. The second half often carries も to mark the addition, and in writing に is often dropped (〜上、).",
+      "zhHant": "「上に」表示在前一件事之上再加上另一件事，相當於『不但…而且…』『再加上…』：「この部屋は駅から近い上に、家賃も安い」（這間房子離車站近，房租也便宜）。動詞和「い」形容詞用普通形，「な」形容詞接「な」或「である」，名詞接「の」或「である」。後半句常用「も」表示追加，書面語也常省略「に」，寫成「〜上、」。"
+    },
+    "notes": {
+      "en": "Both facts must point the same way: two good points or two bad points. For a contrast (cheap but tasteless) use けど or のに, not 上に. The second half states a fact, so it can't be a request, order or invitation (✗ 暇な上に、手伝ってください). Compared with だけでなく (N3), 上に is a little more formal and stresses one thing piling onto another; it is used in both speech and writing. Don't mix it up with the place word 机の上に ('on the desk') or with the N2 patterns 上で and 上は, which mean something else.",
+      "zhHant": "前後兩件事的評價方向必須一致：都是優點，或都是缺點。要表達相反的情況（便宜但不好吃）時，要用「けど」或「のに」，不能用「上に」。後半句是在敘述事實，所以不能接請求、命令或邀約（✗「暇な上に、手伝ってください」）。和N3的「だけでなく」相比，「上に」稍微正式一點，強調一件又一件疊上去，口語和書面都能用。不要和表示位置的「机の上に」（在桌上），或N2中意思不同的「上で」「上は」混淆。"
+    },
+    "keys": ["上に", "上、"],
+    "examples": [
+      {
+        "ja": "この部屋は駅から近い上に、家賃も安いので、すぐに決めました。",
+        "furigana": "この{部屋|へや}は{駅|えき}から{近|ちか}い{上|うえ}に、{家賃|やちん}も{安|やす}いので、すぐに{決|き}めました。",
+        "en": "This apartment is close to the station, and on top of that the rent is cheap, so I decided on it right away.",
+        "zhHant": "這間房子離車站很近，再加上房租也便宜，所以我馬上就決定了。"
+      },
+      {
+        "ja": "昨日は道に迷った上に、携帯の電池も切れて、誰にも連絡できませんでした。",
+        "furigana": "{昨日|きのう}は{道|みち}に{迷|まよ}った{上|うえ}に、{携帯|けいたい}の{電池|でんち}も{切|き}れて、{誰|だれ}にも{連絡|れんらく}できませんでした。",
+        "en": "Yesterday I got lost, and on top of that my phone battery died, so I couldn't contact anyone.",
+        "zhHant": "昨天不但迷了路，手機也沒電了，結果誰都聯絡不上。"
+      },
+      {
+        "ja": "新しい課長は仕事が丁寧な上に、部下の話もよく聞いてくれます。",
+        "furigana": "{新|あたら}しい{課長|かちょう}は{仕事|しごと}が{丁寧|ていねい}な{上|うえ}に、{部下|ぶか}の{話|はなし}もよく{聞|き}いてくれます。",
+        "en": "Our new section manager is careful in her work, and she really listens to her staff, too.",
+        "zhHant": "新來的課長做事很仔細，而且也很願意聽部屬說話。"
+      },
+      {
+        "ja": "彼女は医者である上に、小説家としても知られている。",
+        "furigana": "{彼女|かのじょ}は{医者|いしゃ}である{上|うえ}に、{小説家|しょうせつか}としても{知|し}られている。",
+        "en": "She is a doctor, and in addition she is also known as a novelist.",
+        "zhHant": "她不但是醫生，還是一位知名的小說家。"
+      }
+    ],
+    "similar": ["n3-g-062", "n3-g-048", "n2-g-024", "n2-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この店の料理は安い（　）、量も多いので、学生に人気があります。",
+        "furigana": "この{店|みせ}の{料理|りょうり}は{安|やす}い（　）、{量|りょう}も{多|おお}いので、{学生|がくせい}に{人気|にんき}があります。",
+        "options": ["{上|うえ}で", "{次第|しだい}で", "{上|うえ}に", "とたんに"],
+        "answer": 2,
+        "en": "The food at this restaurant is cheap, and the portions are big too, so it's popular with students.",
+        "zhHant": "這家店的菜很便宜，份量又多，所以很受學生歡迎。"
+      },
+      {
+        "kind": "form",
+        "ja": "この辺りは（　）上に、近くに大きな公園もあって、子どものいる家族にぴったりです。",
+        "furigana": "この{辺|あた}りは（　）{上|うえ}に、{近|ちか}くに{大|おお}きな{公園|こうえん}もあって、{子|こ}どものいる{家族|かぞく}にぴったりです。",
+        "options": ["{静|しず}かだ", "{静|しず}かな", "{静|しず}かの", "{静|しず}かで"],
+        "answer": 1,
+        "en": "This area is quiet, and there's a big park nearby as well, so it's perfect for families with children.",
+        "zhHant": "這一帶很安靜，附近又有大公園，非常適合有小孩的家庭。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{山田|やまだ}さんは",
+        "pieces": ["{英語|えいご}が", "{話|はな}せる", "{上|うえ}に", "{中国語|ちゅうごくご}"],
+        "suffix": "も{得意|とくい}です。",
+        "en": "Ms. Yamada can speak English, and she's good at Chinese as well.",
+        "zhHant": "山田小姐不但會說英語，中文也很拿手。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-026",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜はもとより",
+    "formation": "N + はもとより（、N + も）",
+    "meaning": {
+      "en": "not to mention …; … and of course also",
+      "zhHant": "…就不用說了；不僅…連…也"
+    },
+    "explanation": {
+      "en": "AはもとよりBも says that A is included as a matter of course, and so is B, which is less obvious: 子どもはもとより、大人も楽しめる ('Adults can enjoy it too, not to mention children'). A is the obvious, central case and B the wider or more surprising one, so B usually takes も or まで. It attaches mainly to nouns.",
+      "zhHant": "「AはもとよりBも」表示A理所當然包含在內，連比較出乎意料的B也一樣：「子どもはもとより、大人も楽しめる」（小孩就不用說了，連大人也能樂在其中）。A是理所當然的核心對象，B則是範圍更廣或更令人意外的對象，所以B後面通常接「も」或「まで」。主要接在名詞後面。"
+    },
+    "notes": {
+      "en": "It means the same as はもちろん (N3) but is more formal and written: it suits speeches, notices, reports and announcements, while はもちろん is the everyday word. Keep the order, with the obvious item first: 大人はもとより、子どもも楽しめる would mean the event is mainly meant for adults. Unlike 上に, which joins two clauses, はもとより normally follows a noun. Chinese 『…就不用說了』 is a close match.",
+      "zhHant": "意思和N3的「はもちろん」相同，但比較正式、偏書面語，適合演講、公告、報告和廣播；日常對話則用「はもちろん」。要注意順序，理所當然的放前面：說「大人はもとより、子どもも楽しめる」，就表示這活動原本是給大人的。「上に」連接兩個子句，「はもとより」則通常接在名詞後面。中文的『…就不用說了』很接近。"
+    },
+    "keys": ["はもとより"],
+    "examples": [
+      {
+        "ja": "このイベントは、子どもはもとより、大人も十分に楽しめる内容になっています。",
+        "furigana": "このイベントは、{子|こ}どもはもとより、{大人|おとな}も{十分|じゅうぶん}に{楽|たの}しめる{内容|ないよう}になっています。",
+        "en": "This event is designed so that adults, not to mention children, can fully enjoy it.",
+        "zhHant": "這場活動小孩就不用說了，連大人也能玩得盡興。"
+      },
+      {
+        "ja": "彼女は英語はもとより、フランス語やスペイン語も話せるそうです。",
+        "furigana": "{彼女|かのじょ}は{英語|えいご}はもとより、フランス{語|ご}やスペイン{語|ご}も{話|はな}せるそうです。",
+        "en": "I hear she speaks French and Spanish, not to mention English.",
+        "zhHant": "聽說她英語就不用說了，連法語和西班牙語都會說。"
+      },
+      {
+        "ja": "地震に備えて、水や食料はもとより、薬や電池も用意しておきましょう。",
+        "furigana": "{地震|じしん}に{備|そな}えて、{水|みず}や{食料|しょくりょう}はもとより、{薬|くすり}や{電池|でんち}も{用意|ようい}しておきましょう。",
+        "en": "To prepare for earthquakes, let's keep medicine and batteries ready, as well as water and food, of course.",
+        "zhHant": "為了防範地震，水和食物就不用說了，藥品和電池也要事先準備好。"
+      },
+      {
+        "ja": "健康のためには、食事はもとより、睡眠も大切だと思いませんか。",
+        "furigana": "{健康|けんこう}のためには、{食事|しょくじ}はもとより、{睡眠|すいみん}も{大切|たいせつ}だと{思|おも}いませんか。",
+        "en": "Don't you think that for your health, sleep matters too, not just what you eat?",
+        "zhHant": "你不覺得為了健康，飲食就不用說了，睡眠也很重要嗎？"
+      }
+    ],
+    "similar": ["n3-g-049", "n2-g-023", "n2-g-021", "n2-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この公園は、週末（　）、平日も朝から人が多い。",
+        "furigana": "この{公園|こうえん}は、{週末|しゅうまつ}（　）、{平日|へいじつ}も{朝|あさ}から{人|ひと}が{多|おお}い。",
+        "options": ["に{対|たい}して", "はもとより", "にとって", "について"],
+        "answer": 1,
+        "en": "This park is busy from the morning even on weekdays, not to mention weekends.",
+        "zhHant": "這座公園週末就不用說了，連平日一早人就很多。"
+      },
+      {
+        "kind": "form",
+        "ja": "本日の説明会には、学生（　）、ご家族の方もご参加いただけます。",
+        "furigana": "{本日|ほんじつ}の{説明会|せつめいかい}には、{学生|がくせい}（　）、ご{家族|かぞく}の{方|かた}もご{参加|さんか}いただけます。",
+        "options": ["に{限|かぎ}って", "ばかりに", "はもとより", "のくせに"],
+        "answer": 2,
+        "en": "Today's information session is open to students and, of course, to their families as well.",
+        "zhHant": "今天的說明會，學生就不用說了，家人也可以參加。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}は",
+        "pieces": ["{料理|りょうり}の", "{味|あじ}は", "もとより", "サービスも"],
+        "suffix": "{評判|ひょうばん}がいい。",
+        "en": "This restaurant is known for its service, not to mention the taste of its food.",
+        "zhHant": "這家店菜的味道就不用說了，服務也很有口碑。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-027",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜すら／〜ですら",
+    "formation": "N（＋助詞）+ すら（「が」「を」は「すら」に変わる）／N + ですら（主語のとき）／V辞書形・Vた形 + こと + すら",
+    "meaning": {
+      "en": "even (an extreme example)",
+      "zhHant": "連…都；甚至連…"
+    },
+    "explanation": {
+      "en": "すら picks out an extreme example and says that even it is affected, so everything else goes without saying: 名前すら知らない ('I don't even know his name'). It is used mostly in negative or critical sentences. After a subject, ですら is common (専門家ですら分からない, 'even experts don't know'), and particles such as に and と stay in front (家族にすら言っていない). With verbs, use こと + すら, or a する-noun + すら + する: 想像すらしなかった.",
+      "zhHant": "「すら」舉出一個極端的例子，表示『連這個都…』，其他的就更不用說了：「名前すら知らない」（連名字都不知道）。多用在否定句或帶批評語氣的句子裡。用在主語時常說「ですら」（「専門家ですら分からない」，連專家都不懂）；「に」「と」等助詞則留在前面（「家族にすら言っていない」，連家人都沒說）。動詞要用「こと＋すら」，或像「想像すらしなかった」這樣用『動作名詞＋すら＋する』。"
+    },
+    "notes": {
+      "en": "It means the same as さえ (N3) but is stiffer and more written; in conversation さえ or も sounds more natural. Unlike さえ, it is not used in the 'if only' pattern: say 時間さえあれば, not 時間すらあれば. Chinese needs two words, 連…都, but Japanese needs only すら after the noun: 名前すら知らない. Compare まで (next point), which adds a surprising item on top of others, often in positive sentences.",
+      "zhHant": "意思和N3的「さえ」相同，但更生硬、偏書面語，口語中用「さえ」或「も」比較自然。和「さえ」不同，它不用在『只要…就…』的句型裡：要說「時間さえあれば」，不說「時間すらあれば」。中文需要『連…都』兩個字，日文只要在名詞後加「すら」：「名前すら知らない」。下一個句型「まで」也有『連…』的意思，但它是在其他事物之上再加一個出乎意料的，多用在肯定句。"
+    },
+    "keys": ["ですら", "にすら", "すら"],
+    "examples": [
+      {
+        "ja": "忙しすぎて、昼ご飯を食べる時間すらありませんでした。",
+        "furigana": "{忙|いそが}しすぎて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}すらありませんでした。",
+        "en": "I was so busy that I didn't even have time to eat lunch.",
+        "zhHant": "忙到連吃午餐的時間都沒有。"
+      },
+      {
+        "ja": "この問題については、専門家ですら意見が分かれている。",
+        "furigana": "この{問題|もんだい}については、{専門家|せんもんか}ですら{意見|いけん}が{分|わ}かれている。",
+        "en": "On this issue, even the experts are divided.",
+        "zhHant": "關於這個問題，連專家的意見都很分歧。"
+      },
+      {
+        "ja": "彼は家族にすら相談せずに、会社を辞めてしまった。",
+        "furigana": "{彼|かれ}は{家族|かぞく}にすら{相談|そうだん}せずに、{会社|かいしゃ}を{辞|や}めてしまった。",
+        "en": "He quit his job without even talking it over with his family.",
+        "zhHant": "他連家人都沒商量，就把工作辭了。"
+      },
+      {
+        "ja": "二十年前は、スマホで買い物をする時代が来るとは想像すらしなかった。",
+        "furigana": "{二十年前|にじゅうねんまえ}は、スマホで{買|か}い{物|もの}をする{時代|じだい}が{来|く}るとは{想像|そうぞう}すらしなかった。",
+        "en": "Twenty years ago, I never even imagined a time would come when we'd shop on our phones.",
+        "zhHant": "二十年前，我連想都沒想過會有用手機購物的時代。"
+      }
+    ],
+    "similar": ["n3-g-060", "n2-g-028", "n2-g-024"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "足をけがして、一人では（　）すら難しい。",
+        "furigana": "{足|あし}をけがして、{一人|ひとり}では（　）すら{難|むずか}しい。",
+        "options": ["{歩|ある}く", "{歩|ある}くこと", "{歩|ある}いて", "{歩|ある}き"],
+        "answer": 1,
+        "en": "I hurt my leg, and now even walking on my own is hard.",
+        "zhHant": "我腳受傷了，連自己走路都很困難。"
+      },
+      {
+        "kind": "particle",
+        "ja": "この漢字は、日本人（　）よく間違える。",
+        "furigana": "この{漢字|かんじ}は、{日本人|にほんじん}（　）よく{間違|まちが}える。",
+        "options": ["をすら", "とすら", "ですら", "にすら"],
+        "answer": 2,
+        "en": "Even Japanese people often get this kanji wrong.",
+        "zhHant": "這個漢字連日本人都常常寫錯。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{疲|つか}れすぎて、",
+        "pieces": ["シャワーを", "{浴|あ}びる", "{元気|げんき}", "すら"],
+        "suffix": "なかった。",
+        "en": "I was so tired I didn't even have the energy to take a shower.",
+        "zhHant": "累到連洗澡的力氣都沒有。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-028",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜まで（極端）",
+    "formation": "N + まで（「が」「を」は「まで」に変わる。「に」などは「にまで」）／Vて形 + まで",
+    "meaning": {
+      "en": "even (going as far as); to the point of",
+      "zhHant": "連…都；甚至…；不惜…"
+    },
+    "explanation": {
+      "en": "Besides 'until', まで can say that things went as far as an unexpected extreme, often added on top of something else: 頭が痛いと思っていたら、熱まで出てきた ('I thought it was just a headache, and then I even got a fever'). After the て-form it means 'go so far as to': 借金してまで買う ('even go into debt to buy it'), which usually suggests the action is too much or not worth it.",
+      "zhHant": "「まで」除了『到…為止』之外，也能表示事情發展到出乎意料的極端程度，常是在某件事之上再加上一件：「頭が痛いと思っていたら、熱まで出てきた」（本來以為只是頭痛，結果連發燒都來了）。接在動詞「て」形後面表示『不惜…、甚至做到…的地步』：「借金してまで買う」（不惜借錢也要買），通常帶有『做過頭了、不值得』的語氣。"
+    },
+    "notes": {
+      "en": "さえ and すら usually pick the most basic case in a negative sentence (名前さえ知らない), while まで stretches a list outward, mostly in positive sentences: 子どもまで知っている ('even children know it', so everyone does). Vてまで often comes with 〜必要はない or 〜たくない to criticise the cost. It is common in both speech and writing. Don't confuse it with まで for time and place ('until') or with までに ('by a deadline').",
+      "zhHant": "「さえ」「すら」通常是在否定句中舉出最基本的例子（「名前さえ知らない」），「まで」則是把範圍往外擴大，多用在肯定句：「子どもまで知っている」（連小孩都知道，也就是大家都知道）。「Vてまで」常和「〜必要はない」「〜たくない」一起用，批評代價太大。口語和書面都很常用。不要和表示時間、地點的「まで」（到…為止）或表示期限的「までに」混淆。"
+    },
+    "keys": ["にまで", "てまで", "でまで", "まで"],
+    "examples": [
+      {
+        "ja": "頭が痛いと思っていたら、熱まで出てきました。",
+        "furigana": "{頭|あたま}が{痛|いた}いと{思|おも}っていたら、{熱|ねつ}まで{出|で}てきました。",
+        "en": "I thought I just had a headache, but then I even came down with a fever.",
+        "zhHant": "本來以為只是頭痛，結果連發燒都來了。"
+      },
+      {
+        "ja": "親友にまでうそをつかれて、もう誰も信じられない。",
+        "furigana": "{親友|しんゆう}にまでうそをつかれて、もう{誰|だれ}も{信|しん}じられない。",
+        "en": "Even my best friend lied to me; I can't trust anyone anymore.",
+        "zhHant": "連最好的朋友都對我說謊，我再也不能相信任何人了。"
+      },
+      {
+        "ja": "徹夜してまで終わらせる必要はないと思いますよ。",
+        "furigana": "{徹夜|てつや}してまで{終|お}わらせる{必要|ひつよう}はないと{思|おも}いますよ。",
+        "en": "I don't think you need to go so far as to stay up all night to finish it.",
+        "zhHant": "我覺得沒必要熬夜也要把它做完。"
+      },
+      {
+        "ja": "まさか社長まで会議に出席するとは思いませんでした。",
+        "furigana": "まさか{社長|しゃちょう}まで{会議|かいぎ}に{出席|しゅっせき}するとは{思|おも}いませんでした。",
+        "en": "I never imagined that even the company president would attend the meeting.",
+        "zhHant": "沒想到連社長都會出席會議。"
+      }
+    ],
+    "similar": ["n2-g-027", "n3-g-060", "n2-g-024", "n2-g-120"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "友達にお金を借りて（　）、新しいスマホを買う必要はないでしょう。",
+        "furigana": "{友達|ともだち}にお{金|かね}を{借|か}りて（　）、{新|あたら}しいスマホを{買|か}う{必要|ひつよう}はないでしょう。",
+        "options": ["こそ", "まで", "ほど", "しか"],
+        "answer": 1,
+        "en": "There's no need to go as far as borrowing money from friends to buy a new smartphone.",
+        "zhHant": "沒必要跟朋友借錢也要買新手機吧。"
+      },
+      {
+        "kind": "particle",
+        "ja": "弟は自分の分だけでなく、私のケーキ（　）食べてしまった。",
+        "furigana": "{弟|おとうと}は{自分|じぶん}の{分|ぶん}だけでなく、{私|わたし}のケーキ（　）{食|た}べてしまった。",
+        "options": ["しか", "こそ", "ほど", "まで"],
+        "answer": 3,
+        "en": "My little brother ate not only his own share but even my cake.",
+        "zhHant": "弟弟不只吃了自己那份，連我的蛋糕都吃掉了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{仕事|しごと}を",
+        "pieces": ["{休|やす}んで", "まで", "{行|い}く", "ほどの"],
+        "suffix": "コンサートではない。",
+        "en": "It's not the kind of concert worth taking time off work for.",
+        "zhHant": "那場演唱會不值得我請假去看。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-029",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜にすぎない",
+    "formation": "N／普通形（な形容詞・N は「である」も）+ にすぎない",
+    "meaning": {
+      "en": "merely; no more than; only",
+      "zhHant": "只不過是…；不過…而已"
+    },
+    "explanation": {
+      "en": "にすぎない says that something is only A and nothing more, playing down its size or importance: それはただの噂にすぎない ('That's nothing more than a rumour'). It follows nouns (very often numbers) and the plain form of verbs and adjectives. ただ or ほんの often comes in front for emphasis; the polite form is にすぎません and the linking form is にすぎず.",
+      "zhHant": "「にすぎない」表示『只不過是…而已』，把事情的份量或重要性往小處說：「それはただの噂にすぎない」（那只不過是謠言罷了）。接在名詞（常是數字）以及動詞、形容詞的普通形後面。前面常加「ただ」或「ほんの」加強語氣，禮貌形是「にすぎません」，中頓形是「にすぎず」。"
+    },
+    "notes": {
+      "en": "It means the same as だけだ but is more formal and stresses that it is nothing more significant, so it suits news, reports and modest remarks about yourself (私は一社員にすぎません, 'I'm just an ordinary employee'). It is the opposite of にほかならない, which insists that something is exactly A. Don't confuse it with 〜すぎる ('too much'), which attaches to the ます-stem (食べすぎる).",
+      "zhHant": "意思和「だけだ」相同，但比較正式，強調『不過如此、沒什麼大不了』，適合新聞、報告，或謙虛地說自己（「私は一社員にすぎません」，我只是個普通員工）。它和強調『正是A』的「にほかならない」方向相反。不要和接在動詞「ます」形後面、表示『過度』的「〜すぎる」（「食べすぎる」）混淆。"
+    },
+    "keys": ["にすぎ(ない|ません|ず)"],
+    "examples": [
+      {
+        "ja": "今回の調査に答えたのは、社員全体の15パーセントにすぎませんでした。",
+        "furigana": "{今回|こんかい}の{調査|ちょうさ}に{答|こた}えたのは、{社員|しゃいん}{全体|ぜんたい}の15パーセントにすぎませんでした。",
+        "en": "Only 15 percent of all employees responded to this survey.",
+        "zhHant": "回答這次調查的，只占全體員工的百分之十五而已。"
+      },
+      {
+        "ja": "それはただの噂にすぎないから、あまり気にしないほうがいいよ。",
+        "furigana": "それはただの{噂|うわさ}にすぎないから、あまり{気|き}にしないほうがいいよ。",
+        "en": "That's nothing more than a rumour, so you shouldn't worry about it too much.",
+        "zhHant": "那只不過是謠言而已，你最好別太在意。"
+      },
+      {
+        "ja": "私は自分の意見を述べたにすぎず、誰かを批判するつもりはありませんでした。",
+        "furigana": "{私|わたし}は{自分|じぶん}の{意見|いけん}を{述|の}べたにすぎず、{誰|だれ}かを{批判|ひはん}するつもりはありませんでした。",
+        "en": "I was merely stating my own opinion; I had no intention of criticising anyone.",
+        "zhHant": "我只不過是說出自己的意見，並沒有要批評任何人的意思。"
+      },
+      {
+        "ja": "彼の計画は、ただの理想にすぎないのではないでしょうか。",
+        "furigana": "{彼|かれ}の{計画|けいかく}は、ただの{理想|りそう}にすぎないのではないでしょうか。",
+        "en": "Isn't his plan just an ideal, nothing more?",
+        "zhHant": "他的計畫，不就只是個理想而已嗎？"
+      }
+    ],
+    "similar": ["n2-g-090", "n5-g-072", "n2-g-097"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このアプリの利用者は、まだ全国で三千人（　）。",
+        "furigana": "このアプリの{利用者|りようしゃ}は、まだ{全国|ぜんこく}で{三千人|さんぜんにん}（　）。",
+        "options": ["に{限|かぎ}る", "にすぎない", "にわたる", "に{応|おう}じる"],
+        "answer": 1,
+        "en": "This app still has no more than 3,000 users nationwide.",
+        "zhHant": "這個應用程式的使用者，全國也還只有三千人而已。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは私の個人的な（　）にすぎませんが、参考にしていただければうれしいです。",
+        "furigana": "これは{私|わたし}の{個人的|こじんてき}な（　）にすぎませんが、{参考|さんこう}にしていただければうれしいです。",
+        "options": ["{意見|いけん}だ", "{意見|いけん}の", "{意見|いけん}", "{意見|いけん}な"],
+        "answer": 2,
+        "en": "This is merely my personal opinion, but I'd be glad if you found it useful.",
+        "zhHant": "這只不過是我個人的意見，如果能供您參考，我會很高興。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{試験|しけん}に{合格|ごうかく}できたのは、",
+        "pieces": ["{運|うん}が", "よかった", "から", "にすぎません"],
+        "suffix": "。",
+        "en": "I only passed the exam because I was lucky.",
+        "zhHant": "我能通過考試，只不過是運氣好而已。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-030",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜てならない",
+    "formation": "Vて形／い形容詞（〜くて）／な形容詞（〜で）+ ならない",
+    "meaning": {
+      "en": "can't help feeling …; feel terribly …",
+      "zhHant": "…得不得了；不由得…；總覺得…"
+    },
+    "explanation": {
+      "en": "てならない says a feeling or thought wells up by itself so strongly that you can't hold it back: 心配でならない ('I can't stop worrying'), 悔しくてならない ('I'm terribly frustrated'). It follows the て-form of adjectives and of verbs of feeling and thinking, and is especially common with spontaneous forms: 〜気がしてならない ('I can't shake the feeling that …'), 〜と思えてならない, 思い出されてならない.",
+      "zhHant": "「てならない」表示某種情緒或想法自然湧上來，強烈到壓抑不住：「心配でならない」（擔心得不得了）、「悔しくてならない」（懊悔得不得了）。接在形容詞和表示情緒、思考的動詞「て」形後面，特別常和自發的說法一起用：「〜気がしてならない」（總覺得…）、「〜と思えてならない」、「思い出されてならない」（不由得想起）。"
+    },
+    "notes": {
+      "en": "It is close to てたまらない and て仕方がない (N3) but sounds more written and formal, and it suits worries and nagging thoughts better than physical sensations: for 'unbearably hot' say 暑くてたまらない. Like those patterns, it describes your own feelings; for someone else add ようだ or らしい. Don't confuse it with てはならない ('must not'): 忘れてはならない is a rule, while 気がしてならない is a feeling.",
+      "zhHant": "和N3的「てたまらない」「て仕方がない」很接近，但聽起來更書面、正式，比起身體感覺，更適合用在擔憂或揮之不去的念頭；『熱得受不了』要說「暑くてたまらない」。和那些句型一樣，用來描述自己的感受，說別人時要加「ようだ」或「らしい」。不要和表示『不可以』的「てはならない」混淆：「忘れてはならない」是規範，「気がしてならない」是感覺。"
+    },
+    "keys": ["[てで]なら(ない|なかった)", "[てで]なりません"],
+    "examples": [
+      {
+        "ja": "息子が一人で海外へ行くので、親として心配でならない。",
+        "furigana": "{息子|むすこ}が{一人|ひとり}で{海外|かいがい}へ{行|い}くので、{親|おや}として{心配|しんぱい}でならない。",
+        "en": "My son is going abroad on his own, and as a parent I can't stop worrying.",
+        "zhHant": "兒子要一個人出國，身為父母，我擔心得不得了。"
+      },
+      {
+        "ja": "あと少しのところで試合に負けてしまい、悔しくてならない。",
+        "furigana": "あと{少|すこ}しのところで{試合|しあい}に{負|ま}けてしまい、{悔|くや}しくてならない。",
+        "en": "We lost the match when we were so close to winning, and I'm terribly frustrated.",
+        "zhHant": "只差一點就贏了，卻輸掉比賽，真是懊悔得不得了。"
+      },
+      {
+        "ja": "何か大切なことを忘れているような気がしてならないんです。",
+        "furigana": "{何|なに}か{大切|たいせつ}なことを{忘|わす}れているような{気|き}がしてならないんです。",
+        "en": "I can't shake the feeling that I've forgotten something important.",
+        "zhHant": "我總覺得好像忘了什麼重要的事。"
+      },
+      {
+        "ja": "父が亡くなって十年になりますが、今でもあの日のことが思い出されてなりません。",
+        "furigana": "{父|ちち}が{亡|な}くなって{十年|じゅうねん}になりますが、{今|いま}でもあの{日|ひ}のことが{思|おも}い{出|だ}されてなりません。",
+        "en": "It's been ten years since my father died, but I still can't help remembering that day.",
+        "zhHant": "父親過世已經十年了，但我至今仍不由得想起那一天。"
+      }
+    ],
+    "similar": ["n3-g-112", "n3-g-113", "n3-g-115", "n2-g-031"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "合格の知らせを聞いて、（　）ならなかった。",
+        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、（　）ならなかった。",
+        "options": ["うれしい", "うれしさ", "うれしくて", "うれしかった"],
+        "answer": 2,
+        "en": "When I heard I had passed, I was overjoyed.",
+        "zhHant": "聽到合格的消息，我高興得不得了。"
+      },
+      {
+        "kind": "form",
+        "ja": "今度の計画は、どこかうまくいかないような気が（　）。",
+        "furigana": "{今度|こんど}の{計画|けいかく}は、どこかうまくいかないような{気|き}が（　）。",
+        "options": ["してはならない", "してならない", "しなければならない", "してもかまわない"],
+        "answer": 1,
+        "en": "I can't shake the feeling that something about this plan won't go well.",
+        "zhHant": "這次的計畫，我總覺得哪裡會出問題。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一人暮|ひとりぐ}らしを{始|はじ}めた{娘|むすめ}の",
+        "pieces": ["ことが", "{気|き}に", "なって", "ならない"],
+        "suffix": "。",
+        "en": "I can't stop worrying about my daughter, who has just started living on her own.",
+        "zhHant": "我一直放心不下剛開始一個人住的女兒。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-031",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜限りだ",
+    "formation": "い形容詞（〜い）／な形容詞 + な／N + の + 限りだ",
+    "meaning": {
+      "en": "(I feel) extremely …; I couldn't be more …",
+      "zhHant": "…極了；非常…；無比…"
+    },
+    "explanation": {
+      "en": "限りだ after an adjective of feeling says the speaker feels it to the fullest: うれしい限りです ('I couldn't be happier'), 寂しい限りだ ('it's so sad'). Typical adjectives are うれしい, 寂しい, うらやましい, 恥ずかしい, ありがたい and 残念な. い-adjectives attach directly and な-adjectives keep な.",
+      "zhHant": "「限りだ」接在表示情感的形容詞後面，表示說話者的感受到了極點：「うれしい限りです」（高興極了）、「寂しい限りだ」（寂寞極了）。常見的形容詞有「うれしい」「寂しい」「うらやましい」「恥ずかしい」「ありがたい」「残念な」等。「い」形容詞直接接，「な」形容詞要留「な」。"
+    },
+    "notes": {
+      "en": "It only expresses the speaker's own emotion, so it doesn't work with adjectives that describe things (✗ この山は高い限りだ). It is formal and suits speeches, letters and greetings; in conversation just say 本当にうれしい. Don't confuse it with 限り（は） ('as long as') or 限りでは ('as far as I know') from lesson 3. Chinese …極了 or 無比… is a good match.",
+      "zhHant": "只能表達說話者自己的情感，不能接描述事物性質的形容詞（✗「この山は高い限りだ」）。語氣正式，適合致詞、書信和問候；日常對話直接說「本当にうれしい」就好。不要和第3課的「限り（は）」（只要…）或「限りでは」（就…所知）混淆。中文可以想成『…極了』『無比…』。"
+    },
+    "keys": ["限り"],
+    "examples": [
+      {
+        "ja": "皆様にこのように温かく迎えていただき、うれしい限りです。",
+        "furigana": "{皆様|みなさま}にこのように{温|あたた}かく{迎|むか}えていただき、うれしい{限|かぎ}りです。",
+        "en": "I couldn't be happier to receive such a warm welcome from all of you.",
+        "zhHant": "承蒙各位如此熱情的歡迎，我真是高興極了。"
+      },
+      {
+        "ja": "何年も一緒に働いてきた同僚が辞めてしまうのは、寂しい限りだ。",
+        "furigana": "{何年|なんねん}も{一緒|いっしょ}に{働|はたら}いてきた{同僚|どうりょう}が{辞|や}めてしまうのは、{寂|さび}しい{限|かぎ}りだ。",
+        "en": "It's so sad that a colleague I've worked with for years is leaving.",
+        "zhHant": "共事多年的同事要離職了，真是令人萬分不捨。"
+      },
+      {
+        "ja": "毎年家族で海外旅行に行けるなんて、うらやましい限りですね。",
+        "furigana": "{毎年|まいとし}{家族|かぞく}で{海外|かいがい}{旅行|りょこう}に{行|い}けるなんて、うらやましい{限|かぎ}りですね。",
+        "en": "You get to travel abroad with your family every year? I'm so envious.",
+        "zhHant": "每年都能和家人出國旅行，真是太令人羨慕了。"
+      },
+      {
+        "ja": "楽しみにしていた花火大会が雨で中止になってしまい、残念な限りです。",
+        "furigana": "{楽|たの}しみにしていた{花火|はなび}{大会|たいかい}が{雨|あめ}で{中止|ちゅうし}になってしまい、{残念|ざんねん}な{限|かぎ}りです。",
+        "en": "The fireworks festival I'd been looking forward to was cancelled because of rain. What a terrible shame.",
+        "zhHant": "一直很期待的煙火大會因為下雨取消了，真是遺憾極了。"
+      }
+    ],
+    "similar": ["n2-g-032", "n2-g-030", "n2-g-017", "n2-g-018"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "皆様から温かい言葉をたくさんいただき、（　）限りです。",
+        "furigana": "{皆様|みなさま}から{温|あたた}かい{言葉|ことば}をたくさんいただき、（　）{限|かぎ}りです。",
+        "options": ["うれしく", "うれしい", "うれしさ", "うれしかった"],
+        "answer": 1,
+        "en": "I've received so many kind words from all of you, and I couldn't be happier.",
+        "zhHant": "收到各位許多溫暖的話語，我真是高興極了。"
+      },
+      {
+        "kind": "form",
+        "ja": "応援していたチームが最初の試合で負けてしまい、（　）限りだ。",
+        "furigana": "{応援|おうえん}していたチームが{最初|さいしょ}の{試合|しあい}で{負|ま}けてしまい、（　）{限|かぎ}りだ。",
+        "options": ["{残念|ざんねん}だ", "{残念|ざんねん}の", "{残念|ざんねん}に", "{残念|ざんねん}な"],
+        "answer": 3,
+        "en": "The team I was cheering for lost its very first match. What a shame.",
+        "zhHant": "我支持的隊伍在第一場比賽就輸了，真是遺憾極了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "こんなに{大勢|おおぜい}の{方|かた}に",
+        "pieces": ["{集|あつ}まって", "いただき", "うれしい", "{限|かぎ}り"],
+        "suffix": "です。",
+        "en": "I'm delighted that so many of you have come.",
+        "zhHant": "有這麼多人前來，我真是高興極了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-032",
+    "level": "N2",
+    "lesson": 4,
+    "pattern": "〜といったらない",
+    "formation": "N（「〜さ」など）／い形容詞（〜い）+ といったらない（話し言葉：ったらない）",
+    "meaning": {
+      "en": "indescribably …; … beyond words",
+      "zhHant": "…得無法形容；…得不得了"
+    },
+    "explanation": {
+      "en": "といったらない literally says 'there's no way to put it into words', and means the degree is extreme: 山の上から見た夕日の美しさといったらなかった ('The sunset from the mountaintop was beautiful beyond words'). It usually follows a noun made from an adjective with さ (美しさ, 暑さ, 悔しさ), or the adjective itself. It is often in the past (といったらなかった) when describing an experience, and in casual speech it shortens to ったらない.",
+      "zhHant": "「といったらない」字面意思是『沒辦法用言語形容』，表示程度極高：「山の上から見た夕日の美しさといったらなかった」（從山上看到的夕陽美得無法形容）。通常接在形容詞加「さ」變成的名詞（「美しさ」「暑さ」「悔しさ」）或形容詞本身後面。描述過去的經驗時常用過去式「といったらなかった」，口語中會縮短成「ったらない」。"
+    },
+    "notes": {
+      "en": "Although it ends in ない, the meaning is not 'I can't say' but 'it was incredibly …'. It can praise or complain, and is often used for annoyance or embarrassment (態度の悪さといったらない). It is emotional and fairly conversational, though it also appears in essays. Compare 限りだ, which is formal and only for your own feelings, and てならない, which describes a feeling you can't hold back. Don't mix it up with といっても (lesson 6).",
+      "zhHant": "雖然結尾是「ない」，意思卻不是『說不出來』，而是『…得不得了』。可用於稱讚也可用於抱怨，常用在不滿或難為情的場合（「態度の悪さといったらない」）。帶有強烈情緒、偏口語，但隨筆中也看得到。請和正式、只能表達自己情感的「限りだ」，以及表示情緒壓抑不住的「てならない」比較。也不要和第6課的「といっても」混淆。"
+    },
+    "keys": ["といったら(ない|なかった)", "ったらない"],
+    "examples": [
+      {
+        "ja": "山の上から見た夕日の美しさといったらなかった。",
+        "furigana": "{山|やま}の{上|うえ}から{見|み}た{夕日|ゆうひ}の{美|うつく}しさといったらなかった。",
+        "en": "The sunset I saw from the mountaintop was beautiful beyond words.",
+        "zhHant": "從山上看到的夕陽，美得無法形容。"
+      },
+      {
+        "ja": "大勢の人の前で転んでしまって、恥ずかしいといったらなかったよ。",
+        "furigana": "{大勢|おおぜい}の{人|ひと}の{前|まえ}で{転|ころ}んでしまって、{恥|は}ずかしいといったらなかったよ。",
+        "en": "I tripped and fell in front of a crowd of people. I can't tell you how embarrassing it was.",
+        "zhHant": "我在一大群人面前跌倒，簡直丟臉到不行。"
+      },
+      {
+        "ja": "毎朝の満員電車の暑さといったらない。",
+        "furigana": "{毎朝|まいあさ}の{満員|まんいん}{電車|でんしゃ}の{暑|あつ}さといったらない。",
+        "en": "The heat on the packed trains every morning is unbearable.",
+        "zhHant": "每天早上擠滿人的電車，熱得不得了。"
+      },
+      {
+        "ja": "あの店員の態度の悪さといったらない。",
+        "furigana": "あの{店員|てんいん}の{態度|たいど}の{悪|わる}さといったらない。",
+        "en": "That clerk's attitude is unbelievably rude.",
+        "zhHant": "那個店員的態度真是差到極點。"
+      }
+    ],
+    "similar": ["n2-g-031", "n2-g-030", "n3-g-112"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "初めて富士山の頂上から見た景色の（　）といったらなかった。",
+        "furigana": "{初|はじ}めて{富士山|ふじさん}の{頂上|ちょうじょう}から{見|み}た{景色|けしき}の（　）といったらなかった。",
+        "options": ["{美|うつく}しく", "{美|うつく}しくて", "{美|うつく}しさ", "{美|うつく}しかった"],
+        "answer": 2,
+        "en": "The view I saw for the first time from the top of Mt. Fuji was beautiful beyond words.",
+        "zhHant": "第一次從富士山山頂看到的景色，美得無法形容。"
+      },
+      {
+        "kind": "form",
+        "ja": "締め切り前の一週間の忙しさ（　）。毎日最終電車で帰っていた。",
+        "furigana": "{締|し}め{切|き}り{前|まえ}の{一週間|いっしゅうかん}の{忙|いそが}しさ（　）。{毎日|まいにち}{最終|さいしゅう}{電車|でんしゃ}で{帰|かえ}っていた。",
+        "options": ["といったらなかった", "といってもいい", "といえば", "といっても"],
+        "answer": 0,
+        "en": "The week before the deadline was incredibly busy. I went home on the last train every day.",
+        "zhHant": "截止日前那一週忙得不得了，每天都搭末班車回家。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{初|はじ}めて{一人|ひとり}で",
+        "pieces": ["{海外|かいがい}へ", "{行|い}ったときの", "{不安|ふあん}と", "いったら"],
+        "suffix": "なかった。",
+        "en": "When I went abroad alone for the first time, I was more anxious than I can say.",
+        "zhHant": "第一次一個人出國時，那種不安真是難以形容。"
+      }
+    ]
+  }
+]

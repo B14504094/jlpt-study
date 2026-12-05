@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "n2-v-0001",
+    "zh": [
+      "（表示名次）第…名",
+      "（數字的）…位"
+    ],
+    "ex": {
+      "ja": "新しい商品は、売り上げランキングで1位になりました。",
+      "furigana": "{新|あたら}しい{商品|しょうひん}は、{売|う}り{上|あ}げランキングで1{位|い}になりました。",
+      "target": "位",
+      "en": "The new product took first place in the sales ranking.",
+      "zh": "新商品在銷售排行榜上拿下了第一名。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0002",
+    "zh": [
+      "（接在名詞後）…第一",
+      "…之最"
+    ],
+    "ex": {
+      "ja": "この店のラーメンは世界一おいしいと、父はいつも言っています。",
+      "furigana": "この{店|みせ}のラーメンは{世界|せかい}{一|いち}おいしいと、{父|ちち}はいつも{言|い}っています。",
+      "target": "一",
+      "en": "My father always says the ramen at this shop is the best in the world.",
+      "zh": "我爸總是說這家店的拉麵是世界第一好吃。"
+    },
+    "tags": [
+      "numbers",
+      "describing"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0003",
+    "zh": [
+      "…園（幼兒園、動物園等）",
+      "庭園、園地"
+    ],
+    "ex": {
+      "ja": "息子は来年の春から、近くの保育園に通います。",
+      "furigana": "{息子|むすこ}は{来年|らいねん}の{春|はる}から、{近|ちか}くの{保育|ほいく}{園|えん}に{通|かよ}います。",
+      "target": "園",
+      "en": "Starting next spring, my son will go to a nearby daycare center.",
+      "zh": "兒子從明年春天開始，要去附近的托兒所。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0004",
+    "zh": [
+      "結束、完了",
+      "（事情）完蛋、沒救了"
+    ],
+    "ex": {
+      "ja": "一度信用を失ったら、商売はおしまいだ。",
+      "furigana": "{一度|いちど}{信用|しんよう}を{失|うしな}ったら、{商売|しょうばい}はおしまいだ。",
+      "target": "おしまい",
+      "en": "Once you lose people's trust, your business is finished.",
+      "zh": "一旦失去信用，生意就完了。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Typical patterns: 〜たらおしまいだ 'once ~, it's all over', and これでおしまい 'that's the end'."
+  },
+  {
+    "id": "n2-v-0005",
+    "zh": [
+      "（計算天數）…天",
+      "（日期）…日、…號"
+    ],
+    "ex": {
+      "ja": "風邪をひいて、3日も会社を休んでしまいました。",
+      "furigana": "{風邪|かぜ}をひいて、3{日|か}も{会社|かいしゃ}を{休|やす}んでしまいました。",
+      "target": "日",
+      "en": "I caught a cold and ended up missing three whole days of work.",
+      "zh": "我感冒了，結果整整三天沒去上班。"
+    },
+    "tags": [
+      "numbers",
+      "time"
+    ],
+    "freq": 1,
+    "note": "か is used for 2–10, 14, 20 and 24 (ふつか, みっか … とおか, はつか); other numbers take にち."
+  },
+  {
+    "id": "n2-v-0006",
+    "zh": [
+      "在…之下",
+      "（處於）…下（影響下、管理下）"
+    ],
+    "ex": {
+      "ja": "その国は、長い間ほかの国の支配下にありました。",
+      "furigana": "その{国|くに}は、{長|なが}い{間|あいだ}ほかの{国|くに}の{支配|しはい}{下|か}にありました。",
+      "target": "下",
+      "en": "That country was under the rule of another country for a long time.",
+      "zh": "那個國家長期處於其他國家的統治之下。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0007",
+    "zh": [
+      "…化",
+      "變成…、使成為…"
+    ],
+    "ex": {
+      "ja": "人気の小説が、映画化されることになりました。",
+      "furigana": "{人気|にんき}の{小説|しょうせつ}が、{映画|えいが}{化|か}されることになりました。",
+      "target": "化",
+      "en": "It's been decided that the popular novel will be made into a film.",
+      "zh": "那部受歡迎的小說確定要改編成電影了。"
+    },
+    "tags": [
+      "abstract",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0008",
+    "zh": [
+      "（醫院的）…科",
+      "（學校的）…科、…系",
+      "（生物分類）…科"
+    ],
+    "ex": {
+      "ja": "熱が下がらないので、内科で診てもらいました。",
+      "furigana": "{熱|ねつ}が{下|さ}がらないので、{内|ない}{科|か}で{診|み}てもらいました。",
+      "target": "科",
+      "en": "My fever wouldn't go down, so I had a doctor of internal medicine look at me.",
+      "zh": "因為燒一直不退，所以去看了內科。"
+    },
+    "tags": [
+      "health",
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0009",
+    "zh": [
+      "…歌",
+      "歌曲"
+    ],
+    "ex": {
+      "ja": "試合の前に、日本と韓国の国歌が流れました。",
+      "furigana": "{試合|しあい}の{前|まえ}に、{日本|にほん}と{韓国|かんこく}の{国|こっ}{歌|か}が{流|なが}れました。",
+      "target": "歌",
+      "en": "Before the match, the national anthems of Japan and South Korea were played.",
+      "zh": "比賽開始前，播放了日本和韓國的國歌。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3,
+    "en": [
+      "song",
+      "(national, school, etc.) anthem"
+    ],
+    "note": "The imported glosses ('acceptable, satisfactory') belong to 可 (か); this entry is 歌 'song' as in 国歌, 校歌, 応援歌."
+  },
+  {
+    "id": "n2-v-0010",
+    "zh": [
+      "…畫",
+      "圖畫、繪畫"
+    ],
+    "ex": {
+      "ja": "母の趣味は、山や海の風景画を描くことです。",
+      "furigana": "{母|はは}の{趣味|しゅみ}は、{山|やま}や{海|うみ}の{風景|ふうけい}{画|が}を{描|か}くことです。",
+      "target": "画",
+      "en": "My mother's hobby is painting landscapes of the mountains and the sea.",
+      "zh": "媽媽的興趣是畫山和海的風景畫。"
+    },
+    "tags": [
+      "hobbies",
+      "culture"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0011",
+    "zh": [
+      "…以外、…之外",
+      "超出…範圍"
+    ],
+    "ex": {
+      "ja": "申し訳ありませんが、セール品は割引の対象外となっております。",
+      "furigana": "{申|もう}し{訳|わけ}ありませんが、セール{品|ひん}は{割引|わりびき}の{対象|たいしょう}{外|がい}となっております。",
+      "target": "外",
+      "en": "We're sorry, but sale items are not eligible for the discount.",
+      "zh": "很抱歉，特價商品不在折扣範圍內。"
+    },
+    "tags": [
+      "shopping",
+      "abstract"
+    ],
+    "freq": 1,
+    "note": "Common compounds: 予想外 (unexpected), 対象外 (not eligible), 時間外 (outside business hours)."
+  },
+  {
+    "id": "n2-v-0012",
+    "zh": [
+      "難以…",
+      "（心理上）很難…"
+    ],
+    "ex": {
+      "ja": "あんなに真面目な彼が嘘をついたなんて、信じがたいことです。",
+      "furigana": "あんなに{真面目|まじめ}な{彼|かれ}が{嘘|うそ}をついたなんて、{信|しん}じがたいことです。",
+      "target": "がたい",
+      "en": "It's hard to believe that someone as serious as him would lie.",
+      "zh": "那麼認真的他竟然會說謊，真令人難以置信。"
+    },
+    "tags": [
+      "describing",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Formal; means something is (emotionally) almost impossible to do: 信じがたい, 許しがたい, 理解しがたい. Not used for physical difficulty, where 〜にくい is used."
+  },
+  {
+    "id": "n2-v-0013",
+    "zh": [
+      "容易…、往往…",
+      "（不好的傾向）常常…"
+    ],
+    "ex": {
+      "ja": "忙しいと、つい食事を抜きがちになります。",
+      "furigana": "{忙|いそが}しいと、つい{食事|しょくじ}を{抜|ぬ}きがちになります。",
+      "target": "がち",
+      "en": "When I'm busy, I tend to skip meals.",
+      "zh": "一忙起來，就常常不吃飯。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Mostly for undesirable tendencies (忘れがち, 遅れがち, 病気がち)."
+  },
+  {
+    "id": "n2-v-0014",
+    "zh": [
+      "（報刊）…刊",
+      "出版、發行"
+    ],
+    "ex": {
+      "ja": "父は毎朝、朝刊を読みながらコーヒーを飲みます。",
+      "furigana": "{父|ちち}は{毎朝|まいあさ}、{朝|ちょう}{刊|かん}を{読|よ}みながらコーヒーを{飲|の}みます。",
+      "target": "刊",
+      "en": "Every morning my father drinks his coffee while reading the morning paper.",
+      "zh": "父親每天早上都一邊看早報一邊喝咖啡。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0015",
+    "zh": [
+      "…之間",
+      "（期間）…期間"
+    ],
+    "ex": {
+      "ja": "両国間の貿易は、ここ数年で大きく増えています。",
+      "furigana": "{両国|りょうこく}{間|かん}の{貿易|ぼうえき}は、ここ{数年|すうねん}で{大|おお}きく{増|ふ}えています。",
+      "target": "間",
+      "en": "Trade between the two countries has grown a lot over the past few years.",
+      "zh": "兩國之間的貿易在這幾年大幅增加。"
+    },
+    "tags": [
+      "society",
+      "time"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0016",
+    "zh": [
+      "（書籍）…卷、…集",
+      "（膠卷等）…捲"
+    ],
+    "ex": {
+      "ja": "この漫画はもう20巻まで出ていますが、まだ終わりません。",
+      "furigana": "この{漫画|まんが}はもう20{巻|かん}まで{出|で}ていますが、まだ{終|お}わりません。",
+      "target": "巻",
+      "en": "This manga is already up to volume 20, and it still hasn't ended.",
+      "zh": "這部漫畫已經出到第二十集了，卻還沒完結。"
+    },
+    "tags": [
+      "hobbies",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0017",
+    "zh": [
+      "…館",
+      "（大型、公共的）建築物"
+    ],
+    "ex": {
+      "ja": "週末に、新しくできた科学館へ子どもを連れて行きました。",
+      "furigana": "{週末|しゅうまつ}に、{新|あたら}しくできた{科学|かがく}{館|かん}へ{子|こ}どもを{連|つ}れて{行|い}きました。",
+      "target": "館",
+      "en": "On the weekend I took my kids to the new science museum.",
+      "zh": "週末我帶孩子去了新開幕的科學館。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0018",
+    "zh": [
+      "…感",
+      "感覺、感受"
+    ],
+    "ex": {
+      "ja": "彼は責任感が強いので、安心して仕事を任せられます。",
+      "furigana": "{彼|かれ}は{責任|せきにん}{感|かん}が{強|つよ}いので、{安心|あんしん}して{仕事|しごと}を{任|まか}せられます。",
+      "target": "感",
+      "en": "He has a strong sense of responsibility, so I can leave work to him without worrying.",
+      "zh": "他責任感很強，可以放心把工作交給他。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 1,
+    "note": "Watch 違和感: it means 'a feeling that something is off', not disharmony between people."
+  },
+  {
+    "id": "n2-v-0019",
+    "zh": [
+      "…期、…時期"
+    ],
+    "ex": {
+      "ja": "成長期の子どもには、十分な睡眠が必要です。",
+      "furigana": "{成長|せいちょう}{期|き}の{子|こ}どもには、{十分|じゅうぶん}な{睡眠|すいみん}が{必要|ひつよう}です。",
+      "target": "期",
+      "en": "Growing children need plenty of sleep.",
+      "zh": "成長期的孩子需要充足的睡眠。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0020",
+    "zh": [
+      "…器",
+      "器具、器皿"
+    ],
+    "ex": {
+      "ja": "冬は空気が乾燥するので、部屋で加湿器を使っています。",
+      "furigana": "{冬|ふゆ}は{空気|くうき}が{乾燥|かんそう}するので、{部屋|へや}で{加湿|かしつ}{器|き}を{使|つか}っています。",
+      "target": "器",
+      "en": "The air gets dry in winter, so I use a humidifier in my room.",
+      "zh": "冬天空氣很乾燥，所以我在房間裡用加濕器。"
+    },
+    "tags": [
+      "home",
+      "technology"
+    ],
+    "freq": 2,
+    "note": "Compare 〜機 (machines with motors or moving parts: 洗濯機, 掃除機). Which suffix a word takes has to be learned word by word (加湿器 but 扇風機)."
+  },
+  {
+    "id": "n2-v-0021",
+    "zh": [
+      "…機",
+      "機器、機械"
+    ],
+    "ex": {
+      "ja": "古い洗濯機が壊れたので、新しいのを買いました。",
+      "furigana": "{古|ふる}い{洗濯|せんたく}{機|き}が{壊|こわ}れたので、{新|あたら}しいのを{買|か}いました。",
+      "target": "機",
+      "en": "Our old washing machine broke, so we bought a new one.",
+      "zh": "舊的洗衣機壞了，所以買了一台新的。"
+    },
+    "tags": [
+      "home",
+      "technology"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0022",
+    "zh": [
+      "有點…",
+      "有…的傾向"
+    ],
+    "ex": {
+      "ja": "今日は少し風邪気味なので、早めに帰ります。",
+      "furigana": "{今日|きょう}は{少|すこ}し{風邪|かぜ}{気味|ぎみ}なので、{早|はや}めに{帰|かえ}ります。",
+      "target": "気味",
+      "en": "I think I'm coming down with a cold today, so I'll go home early.",
+      "zh": "我今天有點感冒的樣子，所以要早點回家。"
+    },
+    "tags": [
+      "health",
+      "describing"
+    ],
+    "freq": 1,
+    "note": "As a suffix it is read ぎみ (風邪気味, 疲れ気味, 太り気味). The N3 noun 気味 (きみ) is the one in 気味が悪い 'creepy'."
+  },
+  {
+    "id": "n2-v-0023",
+    "zh": [
+      "（宗教）…教"
+    ],
+    "ex": {
+      "ja": "タイでは、多くの人が仏教を信じています。",
+      "furigana": "タイでは、{多|おお}くの{人|ひと}が{仏|ぶっ}{教|きょう}を{信|しん}じています。",
+      "target": "教",
+      "en": "In Thailand, many people are Buddhists.",
+      "zh": "在泰國，很多人信仰佛教。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0024",
+    "zh": [
+      "（文章的）…行",
+      "（五十音表的）…行"
+    ],
+    "ex": {
+      "ja": "この文章の3行目に、間違いが一つあります。",
+      "furigana": "この{文章|ぶんしょう}の3{行|ぎょう}{目|め}に、{間違|まちが}いが{一|ひと}つあります。",
+      "target": "行",
+      "en": "There's a mistake in the third line of this text.",
+      "zh": "這篇文章的第三行有一個錯誤。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2,
+    "note": "Also the rows of the kana chart: あ行, か行."
+  },
+  {
+    "id": "n2-v-0025",
+    "zh": [
+      "…業",
+      "行業、產業"
+    ],
+    "ex": {
+      "ja": "この町では、多くの人が観光業で働いています。",
+      "furigana": "この{町|まち}では、{多|おお}くの{人|ひと}が{観光|かんこう}{業|ぎょう}で{働|はたら}いています。",
+      "target": "業",
+      "en": "In this town, many people work in the tourism industry.",
+      "zh": "這個小鎮有很多人從事觀光業。"
+    },
+    "tags": [
+      "work",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0026",
+    "zh": [
+      "…完、…盡",
+      "徹底…、完全…"
+    ],
+    "ex": {
+      "ja": "冷蔵庫の野菜を、悪くなる前に全部使いきりました。",
+      "furigana": "{冷蔵庫|れいぞうこ}の{野菜|やさい}を、{悪|わる}くなる{前|まえ}に{全部|ぜんぶ}{使|つか}いきりました。",
+      "target": "きりました",
+      "en": "I used up all the vegetables in the fridge before they went bad.",
+      "zh": "我趁冰箱裡的蔬菜壞掉之前，把它們全部用完了。"
+    },
+    "tags": [
+      "daily",
+      "abstract"
+    ],
+    "freq": 1,
+    "note": "Also written with the kanji 切る (使い切る). The potential negative 〜きれない means 'cannot finish' (食べきれない). The list hint 'nevertheless' does not fit this suffix."
+  },
+  {
+    "id": "n2-v-0027",
+    "zh": [
+      "（接在姓氏後）…家",
+      "家族、家門"
+    ],
+    "ex": {
+      "ja": "田中家では、毎年お正月に親戚が集まります。",
+      "furigana": "{田中|たなか}{家|け}では、{毎年|まいとし}お{正月|しょうがつ}に{親戚|しんせき}が{集|あつ}まります。",
+      "target": "家",
+      "en": "In the Tanaka family, the relatives get together every New Year.",
+      "zh": "田中家每年過年時，親戚們都會聚在一起。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 2,
+    "note": "Read け after a family name (田中家, 両家). The N4 suffix 〜家 (か) means a professional or specialist (作家, 画家)."
+  },
+  {
+    "id": "n2-v-0028",
+    "zh": [
+      "…形",
+      "形狀",
+      "（文法的）…形"
+    ],
+    "ex": {
+      "ja": "パンを三角形に切って、お皿に並べました。",
+      "furigana": "パンを{三角|さんかく}{形|けい}に{切|き}って、お{皿|さら}に{並|なら}べました。",
+      "target": "形",
+      "en": "I cut the bread into triangles and arranged them on a plate.",
+      "zh": "我把麵包切成三角形，排在盤子上。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also for grammatical forms: 過去形 (past form), 辞書形 (dictionary form)."
+  },
+  {
+    "id": "n2-v-0029",
+    "zh": [
+      "…系、…系統",
+      "（血統、派別）…系",
+      "…類型"
+    ],
+    "ex": {
+      "ja": "大学では、理系の学部に進みたいと思っています。",
+      "furigana": "{大学|だいがく}では、{理|り}{系|けい}の{学部|がくぶ}に{進|すす}みたいと{思|おも}っています。",
+      "target": "系",
+      "en": "At university, I'd like to go into a science department.",
+      "zh": "上大學後，我想讀理組的科系。"
+    },
+    "tags": [
+      "school",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "理系 / 文系 correspond to Taiwan's 理組 / 文組; 日系 means 'of Japanese descent' or 'Japanese-affiliated'."
+  },
+  {
+    "id": "n2-v-0030",
+    "zh": [
+      "…圈",
+      "（某種範圍的）區域"
+    ],
+    "ex": {
+      "ja": "首都圏では、朝の電車がとても混雑します。",
+      "furigana": "{首都|しゅと}{圏|けん}では、{朝|あさ}の{電車|でんしゃ}がとても{混雑|こんざつ}します。",
+      "target": "圏",
+      "en": "In the Greater Tokyo area, the morning trains get very crowded.",
+      "zh": "在首都圈，早上的電車非常擁擠。"
+    },
+    "tags": [
+      "places",
+      "society"
+    ],
+    "freq": 3,
+    "note": "Also on phone screens: 圏外 = no signal (out of range)."
+  },
+  {
+    "id": "n2-v-0031",
+    "zh": [
+      "（計算學校的量詞）所",
+      "…學校"
+    ],
+    "ex": {
+      "ja": "今年の大会には、全国から48校が参加しました。",
+      "furigana": "{今年|ことし}の{大会|たいかい}には、{全国|ぜんこく}から48{校|こう}が{参加|さんか}しました。",
+      "target": "校",
+      "en": "Forty-eight schools from all over the country took part in this year's tournament.",
+      "zh": "今年的比賽有來自全國的四十八所學校參加。"
+    },
+    "tags": [
+      "school",
+      "numbers"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0032",
+    "zh": [
+      "（接在地名後）…港"
+    ],
+    "ex": {
+      "ja": "大きな客船が、横浜港に到着しました。",
+      "furigana": "{大|おお}きな{客船|きゃくせん}が、{横浜|よこはま}{港|こう}に{到着|とうちゃく}しました。",
+      "target": "港",
+      "en": "A large passenger ship arrived at the Port of Yokohama.",
+      "zh": "一艘大型客輪抵達了橫濱港。"
+    },
+    "tags": [
+      "places",
+      "transport"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0033",
+    "zh": [
+      "（雜誌等的）…期、…號",
+      "（列車、船等名稱）…號"
+    ],
+    "ex": {
+      "ja": "この雑誌の来月号に、私の書いた記事が載る予定です。",
+      "furigana": "この{雑誌|ざっし}の{来月|らいげつ}{号|ごう}に、{私|わたし}の{書|か}いた{記事|きじ}が{載|の}る{予定|よてい}です。",
+      "target": "号",
+      "en": "An article I wrote is going to appear in next month's issue of this magazine.",
+      "zh": "我寫的文章預定會刊登在這本雜誌的下個月號。"
+    },
+    "tags": [
+      "communication",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0034",
+    "zh": [
+      "…國",
+      "國家"
+    ],
+    "ex": {
+      "ja": "多くの先進国では、子どもの数が毎年少しずつ減っています。",
+      "furigana": "{多|おお}くの{先進|せんしん}{国|こく}では、{子|こ}どもの{数|かず}が{毎年|まいとし}{少|すこ}しずつ{減|へ}っています。",
+      "target": "国",
+      "en": "In many developed countries, the number of children is falling little by little every year.",
+      "zh": "在許多已開發國家，兒童人數每年都在逐漸減少。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2,
+    "en": [
+      "country",
+      "nation (e.g. 先進国 developed country)"
+    ],
+    "note": "The imported glosses belong to 刻 (こく, an old unit of time); the list means 国 'country' as in 先進国, 加盟国, 外国."
+  },
+  {
+    "id": "n2-v-0035",
+    "zh": [
+      "每…",
+      "每隔…"
+    ],
+    "ex": {
+      "ja": "このバスは、15分ごとに駅前から出ています。",
+      "furigana": "このバスは、15{分|ふん}ごとに{駅前|えきまえ}から{出|で}ています。",
+      "target": "ごと",
+      "en": "This bus leaves from in front of the station every fifteen minutes.",
+      "zh": "這班公車每隔十五分鐘從車站前發車。"
+    },
+    "tags": [
+      "time",
+      "basic"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0036",
+    "zh": [
+      "（山名）…山"
+    ],
+    "ex": {
+      "ja": "天気がいい日には、ここから富士山が見えます。",
+      "furigana": "{天気|てんき}がいい{日|ひ}には、ここから{富士|ふじ}{山|さん}が{見|み}えます。",
+      "target": "山",
+      "en": "On clear days you can see Mt. Fuji from here.",
+      "zh": "天氣好的日子，從這裡可以看到富士山。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0037",
+    "zh": [
+      "…產、…出產",
+      "（產地）…製造"
+    ],
+    "ex": {
+      "ja": "このスーパーでは、北海道産のじゃがいもが安く売られています。",
+      "furigana": "このスーパーでは、{北海道|ほっかいどう}{産|さん}のじゃがいもが{安|やす}く{売|う}られています。",
+      "target": "産",
+      "en": "This supermarket sells potatoes from Hokkaido at low prices.",
+      "zh": "這家超市便宜販售北海道產的馬鈴薯。"
+    },
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0038",
+    "zh": [
+      "…史",
+      "歷史"
+    ],
+    "ex": {
+      "ja": "父の影響で、日本の近代史に興味を持つようになりました。",
+      "furigana": "{父|ちち}の{影響|えいきょう}で、{日本|にほん}の{近代|きんだい}{史|し}に{興味|きょうみ}を{持|も}つようになりました。",
+      "target": "史",
+      "en": "Thanks to my father, I became interested in modern Japanese history.",
+      "zh": "受到父親的影響，我開始對日本近代史產生了興趣。"
+    },
+    "tags": [
+      "school",
+      "culture"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0039",
+    "zh": [
+      "（報紙）…報",
+      "（某種）…紙"
+    ],
+    "ex": {
+      "ja": "その事件は、次の日の全国紙に大きく載りました。",
+      "furigana": "その{事件|じけん}は、{次|つぎ}の{日|ひ}の{全国|ぜんこく}{紙|し}に{大|おお}きく{載|の}りました。",
+      "target": "紙",
+      "en": "The incident made big news in the national papers the next day.",
+      "zh": "那起事件隔天被大幅刊登在全國性的報紙上。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 3,
+    "note": "Also kinds of paper: 用紙 (ようし, a form), 表紙 (ひょうし, a cover)."
+  },
+  {
+    "id": "n2-v-0040",
+    "zh": [
+      "（寺名）…寺"
+    ],
+    "ex": {
+      "ja": "京都に行ったら、金閣寺を見に行きたいです。",
+      "furigana": "{京都|きょうと}に{行|い}ったら、{金閣|きんかく}{寺|じ}を{見|み}に{行|い}きたいです。",
+      "target": "寺",
+      "en": "When I go to Kyoto, I want to go and see Kinkakuji.",
+      "zh": "去京都的話，我想去看金閣寺。"
+    },
+    "tags": [
+      "culture",
+      "places"
+    ],
+    "freq": 3,
+    "note": "Some temple names use でら instead (清水寺 きよみずでら)."
+  },
+  {
+    "id": "n2-v-0041",
+    "zh": [
+      "第…節（課）",
+      "第…堂課"
+    ],
+    "ex": {
+      "ja": "今日は、3時間目の授業が急に休講になりました。",
+      "furigana": "{今日|きょう}は、3{時間|じかん}{目|め}の{授業|じゅぎょう}が{急|きゅう}に{休講|きゅうこう}になりました。",
+      "target": "時間目",
+      "en": "Today the third-period class was suddenly canceled.",
+      "zh": "今天第三節課突然停課了。"
+    },
+    "tags": [
+      "school",
+      "time"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0042",
+    "zh": [
+      "…室",
+      "房間"
+    ],
+    "ex": {
+      "ja": "病院の待合室は、朝から患者さんでいっぱいでした。",
+      "furigana": "{病院|びょういん}の{待合|まちあい}{室|しつ}は、{朝|あさ}から{患者|かんじゃ}さんでいっぱいでした。",
+      "target": "室",
+      "en": "The hospital waiting room was full of patients from early morning.",
+      "zh": "醫院的候診室從早上就擠滿了病人。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0043",
+    "zh": [
+      "…日、…天"
+    ],
+    "ex": {
+      "ja": "検査の結果は、後日メールでお知らせします。",
+      "furigana": "{検査|けんさ}の{結果|けっか}は、{後|ご}{日|じつ}メールでお{知|し}らせします。",
+      "target": "日",
+      "en": "We'll let you know the test results by email at a later date.",
+      "zh": "檢查結果將於日後以電子郵件通知您。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 2,
+    "note": "Read じつ in compounds such as 本日, 前日, 後日, 休日; compare 〜日 (にち) for dates and 〜日 (か) for counting days."
+  },
+  {
+    "id": "n2-v-0044",
+    "zh": [
+      "…車",
+      "（列車的）第…節車廂"
+    ],
+    "ex": {
+      "ja": "最近、電気自動車に乗り換える人が増えています。",
+      "furigana": "{最近|さいきん}、{電気|でんき}{自動|じどう}{車|しゃ}に{乗|の}り{換|か}える{人|ひと}が{増|ふ}えています。",
+      "target": "車",
+      "en": "More and more people are switching to electric cars these days.",
+      "zh": "最近改開電動車的人越來越多。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2,
+    "note": "On trains it also numbers the cars: 5号車 = car No. 5."
+  },
+  {
+    "id": "n2-v-0045",
+    "zh": [
+      "…者、…的人"
+    ],
+    "ex": {
+      "ja": "このイベントの参加者は、去年の2倍に増えました。",
+      "furigana": "このイベントの{参加|さんか}{者|しゃ}は、{去年|きょねん}の2{倍|ばい}に{増|ふ}えました。",
+      "target": "者",
+      "en": "The number of people taking part in this event has doubled since last year.",
+      "zh": "這個活動的參加者比去年增加了一倍。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0046",
+    "zh": [
+      "（計算公司的量詞）家",
+      "…公司、…社"
+    ],
+    "ex": {
+      "ja": "就職活動で、これまでに10社の面接を受けました。",
+      "furigana": "{就職|しゅうしょく}{活動|かつどう}で、これまでに10{社|しゃ}の{面接|めんせつ}を{受|う}けました。",
+      "target": "社",
+      "en": "In my job hunt, I've interviewed with ten companies so far.",
+      "zh": "求職期間，我到目前為止已經去十家公司面試過了。"
+    },
+    "tags": [
+      "work",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0047",
+    "zh": [
+      "（從事某事的人）…手",
+      "…員、…者"
+    ],
+    "ex": {
+      "ja": "タクシーの運転手さんが、混まない道を選んでくれました。",
+      "furigana": "タクシーの{運転|うんてん}{手|しゅ}さんが、{混|こ}まない{道|みち}を{選|えら}んでくれました。",
+      "target": "手",
+      "en": "The taxi driver chose a route that wasn't busy.",
+      "zh": "計程車司機幫我選了一條不塞車的路。"
+    },
+    "tags": [
+      "people",
+      "work"
+    ],
+    "freq": 2,
+    "en": [
+      "person who does (e.g. 運転手 driver)",
+      "player (e.g. 選手, 投手)"
+    ],
+    "note": "The imported glosses ('people, folk, clique') belong to 衆 (しゅ); the list means 手 as in 運転手, 選手, 歌手, 助手."
+  },
+  {
+    "id": "n2-v-0048",
+    "zh": [
+      "（某種）…酒"
+    ],
+    "ex": {
+      "ja": "祖母は毎年、庭の梅で梅酒を作っています。",
+      "furigana": "{祖母|そぼ}は{毎年|まいとし}、{庭|にわ}の{梅|うめ}で{梅|うめ}{酒|しゅ}を{作|つく}っています。",
+      "target": "酒",
+      "en": "Every year my grandmother makes plum liqueur from the plums in her garden.",
+      "zh": "祖母每年都用院子裡的梅子釀梅酒。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 3,
+    "note": "日本酒 is sake specifically; 洋酒 means Western liquor."
+  },
+  {
+    "id": "n2-v-0049",
+    "zh": [
+      "…集",
+      "合集、選集"
+    ],
+    "ex": {
+      "ja": "試験の前に、問題集を最初から最後までやり直しました。",
+      "furigana": "{試験|しけん}の{前|まえ}に、{問題|もんだい}{集|しゅう}を{最初|さいしょ}から{最後|さいご}までやり{直|なお}しました。",
+      "target": "集",
+      "en": "Before the exam, I went through the workbook again from start to finish.",
+      "zh": "考試前，我把習題集從頭到尾重新做了一遍。"
+    },
+    "tags": [
+      "school",
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0050",
+    "zh": [
+      "…所、…處（機關、設施）",
+      "場所"
+    ],
+    "ex": {
+      "ja": "引っ越したら、市役所で住所の変更をしてください。",
+      "furigana": "{引|ひ}っ{越|こ}したら、{市|し}{役|やく}{所|しょ}で{住所|じゅうしょ}の{変更|へんこう}をしてください。",
+      "target": "所",
+      "en": "After you move, please change your address at city hall.",
+      "zh": "搬家之後，請到市公所辦理地址變更。"
+    },
+    "tags": [
+      "places",
+      "society"
+    ],
+    "freq": 2,
+    "note": "Whether a word takes しょ or じょ has to be learned word by word: 市役所 (しやくしょ), 事務所 (じむしょ) but 停留所 (ていりゅうじょ); some, like 研究所, take either."
+  },
+  {
+    "id": "n2-v-0051",
+    "zh": [
+      "…所（機關、設施）",
+      "…站、…處"
+    ],
+    "ex": {
+      "ja": "雨の中、バスの停留所で30分も待たされました。",
+      "furigana": "{雨|あめ}の{中|なか}、バスの{停留|ていりゅう}{所|じょ}で30{分|ぷん}も{待|ま}たされました。",
+      "target": "所",
+      "en": "I was kept waiting thirty minutes at the bus stop in the rain.",
+      "zh": "我在雨中的公車站等了足足三十分鐘。"
+    },
+    "tags": [
+      "places",
+      "transport"
+    ],
+    "freq": 2,
+    "note": "See 〜所 (しょ): 停留所, 保健所 and 避難所 take じょ."
+  },
+  {
+    "id": "n2-v-0052",
+    "zh": [
+      "（排行）…女兒",
+      "女性、女子"
+    ],
+    "ex": {
+      "ja": "長女は大学生で、次女はまだ高校生です。",
+      "furigana": "{長|ちょう}{女|じょ}は{大学生|だいがくせい}で、{次|じ}{女|じょ}はまだ{高校生|こうこうせい}です。",
+      "target": "女",
+      "en": "Our eldest daughter is in university, and our second daughter is still in high school.",
+      "zh": "大女兒是大學生，二女兒還在讀高中。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0053",
+    "zh": [
+      "（日本中央政府的）…省、…部"
+    ],
+    "ex": {
+      "ja": "出発の前に、外務省のホームページで海外の安全情報を確認しました。",
+      "furigana": "{出発|しゅっぱつ}の{前|まえ}に、{外務|がいむ}{省|しょう}のホームページで{海外|かいがい}の{安全|あんぜん}{情報|じょうほう}を{確認|かくにん}しました。",
+      "target": "省",
+      "en": "Before leaving, I checked the overseas safety information on the Ministry of Foreign Affairs website.",
+      "zh": "出發前，我在外務省的網站上確認了海外的安全資訊。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2,
+    "note": "Japanese ministries are 〜省 (外務省 = foreign ministry, 文部科学省 = education ministry), where Taiwan says 〜部. The hint's 'economizing' sense is the prefix 省〜 (省エネ)."
+  },
+  {
+    "id": "n2-v-0054",
+    "zh": [
+      "…商、…商人",
+      "生意、商業"
+    ],
+    "ex": {
+      "ja": "祖父は若いころ、貿易商として世界中を回っていました。",
+      "furigana": "{祖父|そふ}は{若|わか}いころ、{貿易|ぼうえき}{商|しょう}として{世界中|せかいじゅう}を{回|まわ}っていました。",
+      "target": "商",
+      "en": "When he was young, my grandfather traveled the world as a trader.",
+      "zh": "祖父年輕時，曾以貿易商的身分走遍世界各地。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0055",
+    "zh": [
+      "（計算勝場的量詞）…勝",
+      "勝利"
+    ],
+    "ex": {
+      "ja": "このピッチャーは、今シーズンすでに10勝を挙げています。",
+      "furigana": "このピッチャーは、{今|こん}シーズンすでに10{勝|しょう}を{挙|あ}げています。",
+      "target": "勝",
+      "en": "This pitcher has already racked up ten wins this season.",
+      "zh": "這位投手本季已經拿下十勝。"
+    },
+    "tags": [
+      "hobbies",
+      "numbers"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0056",
+    "zh": [
+      "（法律、契約的）第…條",
+      "條文"
+    ],
+    "ex": {
+      "ja": "契約書の第5条をよく読んでから、サインしてください。",
+      "furigana": "{契約|けいやく}{書|しょ}の{第|だい}5{条|じょう}をよく{読|よ}んでから、サインしてください。",
+      "target": "条",
+      "en": "Please read Article 5 of the contract carefully before you sign.",
+      "zh": "請仔細閱讀契約書的第五條後再簽名。"
+    },
+    "tags": [
+      "society",
+      "work"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0057",
+    "zh": [
+      "…場",
+      "場所、會場"
+    ],
+    "ex": {
+      "ja": "駐車場が狭いので、なるべく電車で来てください。",
+      "furigana": "{駐車|ちゅうしゃ}{場|じょう}が{狭|せま}いので、なるべく{電車|でんしゃ}で{来|き}てください。",
+      "target": "場",
+      "en": "The parking lot is small, so please come by train if you can.",
+      "zh": "停車場很小，請盡量搭電車來。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 1,
+    "note": "In compounds 場 is usually read じょう (会場, 駐車場, 工場); the noun on its own is ば."
+  },
+  {
+    "id": "n2-v-0058",
+    "zh": [
+      "（計算榻榻米的量詞）張",
+      "（表示房間大小）…疊"
+    ],
+    "ex": {
+      "ja": "駅から近いのはいいのですが、この部屋は6畳しかありません。",
+      "furigana": "{駅|えき}から{近|ちか}いのはいいのですが、この{部屋|へや}は6{畳|じょう}しかありません。",
+      "target": "畳",
+      "en": "It's nice that it's close to the station, but this room is only six tatami mats.",
+      "zh": "離車站近是很好，但這個房間只有六疊大。"
+    },
+    "tags": [
+      "home",
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "Room sizes in Japan are given in 畳 (one mat is about 1.6 square meters), even for rooms with wooden floors."
+  },
+  {
+    "id": "n2-v-0059",
+    "zh": [
+      "…色彩、…特色",
+      "（某種）顏色"
+    ],
+    "ex": {
+      "ja": "この大学は留学生が多く、国際色豊かです。",
+      "furigana": "この{大学|だいがく}は{留学生|りゅうがくせい}が{多|おお}く、{国際|こくさい}{色|しょく}{豊|ゆた}かです。",
+      "target": "色",
+      "en": "This university has lots of international students and a very international atmosphere.",
+      "zh": "這所大學留學生很多，充滿國際色彩。"
+    },
+    "tags": [
+      "describing",
+      "colors"
+    ],
+    "freq": 3,
+    "note": "Read しょく in compounds such as 国際色, 特色, 原色; the everyday word is 色 (いろ)."
+  },
+  {
+    "id": "n2-v-0060",
+    "zh": [
+      "過於…、太…",
+      "…過頭"
+    ],
+    "ex": {
+      "ja": "このかばんは、仕事で使うには少し大きすぎます。",
+      "furigana": "このかばんは、{仕事|しごと}で{使|つか}うには{少|すこ}し{大|おお}きすぎます。",
+      "target": "すぎます",
+      "en": "This bag is a little too big to use for work.",
+      "zh": "這個包包拿來上班用有點太大了。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "The same verb as N4 過ぎる 'to pass'; after a verb stem or adjective stem it means 'too (much)', usually written in kana."
+  }
+]

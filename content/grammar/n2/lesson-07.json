@@ -1,0 +1,695 @@
+[
+  {
+    "id": "n2-g-048",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜あまり（に）",
+    "formation": "V辞書形・Vた形／な形容詞 + な／N（感情の名詞・い形容詞〜さ）+ の + あまり（に）",
+    "meaning": {
+      "en": "so … that; out of too much …",
+      "zhHant": "因為太…以致…；過於…而…"
+    },
+    "explanation": {
+      "en": "あまり（に） says that a feeling or state went so far that it led to an unusual result, usually one the person did not want: 緊張のあまり、何も言えなかった ('I was so nervous I couldn't say a thing'). Nouns take の, especially feeling nouns such as 心配, 驚き and 喜び, or い-adjectives turned into nouns (うれしさ, 悲しさ); verbs use the dictionary or た-form (急ぐあまり), and な-adjectives take な (熱心なあまり). The second half reports what happened as a result, so it is not a request or the speaker's plan.",
+      "zhHant": "「あまり（に）」表示某種情緒或狀態過了頭，因而造成不尋常的結果，而且多半是當事人不希望的結果：「緊張のあまり、何も言えなかった」（太緊張了，結果什麼都說不出來）。名詞加「の」，特別是「心配」「驚き」「喜び」等表示情緒的名詞，或「うれしさ」「悲しさ」這類由「い」形容詞變成的名詞；動詞用辭書形或「た」形（「急ぐあまり」），「な」形容詞加「な」（「熱心なあまり」）。後半句敘述因此發生的結果，所以不能接請求或說話者的打算。"
+    },
+    "notes": {
+      "en": "Don't mix it up with N5 あまり〜ない ('not very') or with あまりに before an adjective ('too': あまりに高い); in this pattern あまり comes after the cause. The related set phrase あまりの + noun + に works the same way (あまりの暑さに、倒れそうになった). It is rather written; in conversation 〜すぎて is more usual (緊張しすぎて). Compare ばかりに, which blames one small cause, while あまり blames too much feeling or effort; Chinese 太…以致於… is a close match.",
+      "zhHant": "不要和 N5 的「あまり〜ない」（不太…）或放在形容詞前面的「あまりに」（太…：「あまりに高い」）搞混；這個句型的「あまり」放在原因的後面。相關的固定說法「あまりの＋名詞＋に」用法相同（「あまりの暑さに、倒れそうになった」）。語氣偏書面，口語多說「〜すぎて」（「緊張しすぎて」）。請和「ばかりに」比較：「ばかりに」怪罪某個小原因，「あまり」則是情緒或努力過了頭；中文的『太…以致於…』很接近。"
+    },
+    "keys": ["あまりに|あまり"],
+    "examples": [
+      {
+        "ja": "面接では緊張のあまり、準備していた答えが一つも出てきませんでした。",
+        "furigana": "{面接|めんせつ}では{緊張|きんちょう}のあまり、{準備|じゅんび}していた{答|こた}えが{一|ひと}つも{出|で}てきませんでした。",
+        "en": "I was so nervous in the interview that not one of the answers I'd prepared came out.",
+        "zhHant": "面試時太緊張了，準備好的答案一個也說不出來。"
+      },
+      {
+        "ja": "合格の知らせを聞いた母は、うれしさのあまり泣き出しました。",
+        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いた{母|はは}は、うれしさのあまり{泣|な}き{出|だ}しました。",
+        "en": "When my mother heard I'd passed, she was so happy she burst into tears.",
+        "zhHant": "媽媽聽到我考上的消息，高興得哭了出來。"
+      },
+      {
+        "ja": "彼は失敗を恐れるあまりに、新しいことに挑戦しようとしません。",
+        "furigana": "{彼|かれ}は{失敗|しっぱい}を{恐|おそ}れるあまりに、{新|あたら}しいことに{挑戦|ちょうせん}しようとしません。",
+        "en": "He's so afraid of failing that he won't even try anything new.",
+        "zhHant": "他太害怕失敗，連新的事情都不肯嘗試。"
+      },
+      {
+        "ja": "健康を気にするあまり、好きなものまで我慢するのは、かえって体によくないのではないでしょうか。",
+        "furigana": "{健康|けんこう}を{気|き}にするあまり、{好|す}きなものまで{我慢|がまん}するのは、かえって{体|からだ}によくないのではないでしょうか。",
+        "en": "Isn't worrying about your health so much that you give up even the things you love actually bad for you?",
+        "zhHant": "太在意健康，連喜歡的東西都忍著不吃，這樣反而對身體不好吧？"
+      }
+    ],
+    "similar": ["n2-g-052", "n5-g-071", "n3-g-057"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "驚き（　）あまり、声も出ませんでした。",
+        "furigana": "{驚|おどろ}き（　）あまり、{声|こえ}も{出|で}ませんでした。",
+        "options": ["が", "の", "に", "な"],
+        "answer": 1,
+        "en": "I was so surprised I couldn't even make a sound.",
+        "zhHant": "我驚訝得連聲音都發不出來。"
+      },
+      {
+        "kind": "form",
+        "ja": "早く仕事に慣れようと（　）あまり、体を壊してしまいました。",
+        "furigana": "{早|はや}く{仕事|しごと}に{慣|な}れようと（　）あまり、{体|からだ}を{壊|こわ}してしまいました。",
+        "options": ["{頑張|がんば}って", "{頑張|がんば}り", "{頑張|がんば}る", "{頑張|がんば}ろう"],
+        "answer": 2,
+        "en": "I pushed myself so hard to get used to the job quickly that I ruined my health.",
+        "zhHant": "我太努力想早點習慣工作，結果把身體搞壞了。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもの将来を心配する（　）、つい厳しく言いすぎてしまいます。",
+        "furigana": "{子|こ}どもの{将来|しょうらい}を{心配|しんぱい}する（　）、つい{厳|きび}しく{言|い}いすぎてしまいます。",
+        "options": ["からには", "あまり", "だけあって", "ことから"],
+        "answer": 1,
+        "en": "I worry so much about my child's future that I end up being too harsh.",
+        "zhHant": "我太擔心孩子的將來，常常一不小心就說得太嚴厲。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は",
+        "pieces": ["{仕事|しごと}に", "{熱心|ねっしん}な", "あまり", "{家族|かぞく}との"],
+        "suffix": "{時間|じかん}を{大切|たいせつ}にしませんでした。",
+        "en": "My father was so wrapped up in his work that he didn't value time with his family.",
+        "zhHant": "爸爸太熱衷於工作，沒有好好珍惜和家人相處的時間。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-049",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜以上（は）",
+    "formation": "V普通形／い形容詞普通形／な形容詞・N + である + 以上（は）",
+    "meaning": {
+      "en": "now that; since (it follows that …)",
+      "zhHant": "既然…（就應該）…"
+    },
+    "explanation": {
+      "en": "以上（は） takes a fact or a decision as settled and states what must follow from it: 約束した以上、守らなければならない ('Since you promised, you have to keep your word'). The second half is an obligation, resolve, piece of advice or firm conclusion, often with なければならない, べきだ, つもりだ, はずだ, わけにはいかない or てください. Verbs and い-adjectives use the plain form; nouns and な-adjectives take である (学生である以上).",
+      "zhHant": "「以上（は）」把某個事實或決定當作已成定局，再說出隨之而來的必然結果：「約束した以上、守らなければならない」（既然答應了，就必須遵守）。後半句是義務、決心、建議或肯定的結論，常接「なければならない」「べきだ」「つもりだ」「はずだ」「わけにはいかない」「てください」等。動詞和「い」形容詞用普通形，名詞和「な」形容詞要加「である」（「学生である以上」）。"
+    },
+    "notes": {
+      "en": "以上, からには and 上は all mean 'now that'; 以上 is the most neutral and sounds logical rather than emotional, a little formal but fine in conversation, business and writing. The second half must be a strong conclusion, so a plain description doesn't work (✗ 日本に来た以上、毎日暑い). Don't confuse it with 以上 meaning 'or more' (三人以上) or 以上です ('that is all'); Chinese 既然…就… is a close match.",
+      "zhHant": "「以上」「からには」「上は」都表示『既然』，其中「以上」最中性，聽起來偏理性而不是情緒性；語氣稍微正式，但對話、商務、書面都能用。後半句必須是強烈的結論，單純描述事實是不行的（✗「日本に来た以上、毎日暑い」）。不要和表示『…以上』的「以上」（「三人以上」）或表示『報告完畢』的「以上です」搞混；中文的『既然…就…』很接近。"
+    },
+    "keys": ["以上は|以上"],
+    "examples": [
+      {
+        "ja": "一度引き受けた以上は、最後まで責任を持ってやります。",
+        "furigana": "{一度|いちど}{引|ひ}き{受|う}けた{以上|いじょう}は、{最後|さいご}まで{責任|せきにん}を{持|も}ってやります。",
+        "en": "Now that I've taken it on, I'll see it through and take full responsibility.",
+        "zhHant": "既然接下來了，我就會負責做到最後。"
+      },
+      {
+        "ja": "この会社の社員である以上、会社の規則は守ってもらいます。",
+        "furigana": "この{会社|かいしゃ}の{社員|しゃいん}である{以上|いじょう}、{会社|かいしゃ}の{規則|きそく}は{守|まも}ってもらいます。",
+        "en": "As long as you're an employee of this company, you'll be expected to follow its rules.",
+        "zhHant": "既然是這家公司的員工，就得遵守公司的規定。"
+      },
+      {
+        "ja": "試合に出る以上、勝ちたいと思うのは当然でしょう。",
+        "furigana": "{試合|しあい}に{出|で}る{以上|いじょう}、{勝|か}ちたいと{思|おも}うのは{当然|とうぜん}でしょう。",
+        "en": "If you're going to play in the match, it's only natural to want to win.",
+        "zhHant": "既然要上場比賽，想贏也是理所當然的吧。"
+      },
+      {
+        "ja": "契約書にサインした以上、今さら断るわけにはいきませんよね。",
+        "furigana": "{契約書|けいやくしょ}にサインした{以上|いじょう}、{今|いま}さら{断|ことわ}るわけにはいきませんよね。",
+        "en": "Now that we've signed the contract, we can hardly back out at this point, can we?",
+        "zhHant": "既然已經在合約上簽了名，現在總不能再拒絕了吧？"
+      }
+    ],
+    "similar": ["n2-g-050", "n2-g-051", "n3-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "プロの選手（　）以上、言い訳はできません。",
+        "furigana": "プロの{選手|せんしゅ}（　）{以上|いじょう}、{言|い}い{訳|わけ}はできません。",
+        "options": ["の", "な", "である", "に"],
+        "answer": 2,
+        "en": "As a professional athlete, you can't make excuses.",
+        "zhHant": "既然是職業選手，就不能找藉口。"
+      },
+      {
+        "kind": "form",
+        "ja": "みんなの前で「やる」と言った（　）、途中でやめるわけにはいかない。",
+        "furigana": "みんなの{前|まえ}で「やる」と{言|い}った（　）、{途中|とちゅう}でやめるわけにはいかない。",
+        "options": ["あまり", "くせに", "{以上|いじょう}", "たびに"],
+        "answer": 2,
+        "en": "Since I said 'I'll do it' in front of everyone, I can't quit halfway.",
+        "zhHant": "既然在大家面前說了『我來做』，就不能半途而廢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "もう",
+        "pieces": ["{社会人|しゃかいじん}", "である", "{以上|いじょう}", "{自分|じぶん}の"],
+        "suffix": "{行動|こうどう}に{責任|せきにん}を{持|も}つべきです。",
+        "en": "Now that you're a working adult, you should take responsibility for your own actions.",
+        "zhHant": "既然已經是社會人士了，就應該為自己的行為負責。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-050",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜からには",
+    "formation": "V普通形／い形容詞普通形／な形容詞・N + である + からには",
+    "meaning": {
+      "en": "since; now that (one is determined to …)",
+      "zhHant": "既然…就一定要…"
+    },
+    "explanation": {
+      "en": "からには states a fact or a decision and then the strong will, duty or wish that comes with it: やるからには、優勝を目指したい ('If I'm going to do it, I want to aim for first place'). The second half is typically つもりだ, たい, (よ)う, なければならない or べきだ, or a confident guess such as はずだ or に違いない. Verbs and い-adjectives use the plain form; nouns and な-adjectives take である.",
+      "zhHant": "「からには」先說出一個事實或決定，再說出隨之而來的強烈意志、義務或願望：「やるからには、優勝を目指したい」（既然要做，就想以冠軍為目標）。後半句常是「つもりだ」「たい」「（よ）う」「なければならない」「べきだ」，或「はずだ」「に違いない」等有把握的推測。動詞和「い」形容詞用普通形，名詞和「な」形容詞要加「である」。"
+    },
+    "notes": {
+      "en": "からには is very close to 以上 but sounds more personal and emotional, so it is often used to declare your own determination (来たからには, 選ばれたからには); it is common in both speech and writing. Don't mix it up with N3 からこそ ('precisely because') or からといって ('just because … doesn't mean'). Like 以上, it needs a strong second half, not a simple fact; Chinese 既然…就一定… is a good match.",
+      "zhHant": "「からには」和「以上」非常接近，但聽起來更個人、更有感情，常用來宣示自己的決心（「来たからには」「選ばれたからには」）；口語、書面都很常用。不要和 N3 的「からこそ」（正因為）或「からといって」（不能因為…就…）搞混。和「以上」一樣，後半句要接強烈的意志或判斷，不能只是單純的事實；中文的『既然…就一定…』很接近。"
+    },
+    "keys": ["からには"],
+    "examples": [
+      {
+        "ja": "やるからには、最後まで全力でやります。",
+        "furigana": "やるからには、{最後|さいご}まで{全力|ぜんりょく}でやります。",
+        "en": "If I'm going to do it, I'll give it everything right to the end.",
+        "zhHant": "既然要做，就會全力以赴做到最後。"
+      },
+      {
+        "ja": "せっかく日本に留学したからには、日本人の友達をたくさん作りたいです。",
+        "furigana": "せっかく{日本|にほん}に{留学|りゅうがく}したからには、{日本人|にほんじん}の{友達|ともだち}をたくさん{作|つく}りたいです。",
+        "en": "Now that I've finally come to study in Japan, I want to make lots of Japanese friends.",
+        "zhHant": "既然好不容易來日本留學了，就想多交一些日本朋友。"
+      },
+      {
+        "ja": "自分の店を持つからには、お客さんに心から喜んでもらえる料理を出したいと思っています。",
+        "furigana": "{自分|じぶん}の{店|みせ}を{持|も}つからには、お{客|きゃく}さんに{心|こころ}から{喜|よろこ}んでもらえる{料理|りょうり}を{出|だ}したいと{思|おも}っています。",
+        "en": "Since I'm going to have my own restaurant, I want to serve food that truly delights customers.",
+        "zhHant": "既然要開自己的店，我想端出能讓客人打從心底滿意的料理。"
+      },
+      {
+        "ja": "会議であれほど反対したからには、何か別の案があるんでしょうね。",
+        "furigana": "{会議|かいぎ}であれほど{反対|はんたい}したからには、{何|なに}か{別|べつ}の{案|あん}があるんでしょうね。",
+        "en": "Since you objected so strongly in the meeting, I take it you have some other plan?",
+        "zhHant": "既然你在會議上那麼反對，應該有什麼其他方案吧？"
+      }
+    ],
+    "similar": ["n2-g-049", "n2-g-051", "n3-g-026", "n3-g-027"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "リーダー（　）からには、チームのみんなを守らなければならない。",
+        "furigana": "リーダー（　）からには、チームのみんなを{守|まも}らなければならない。",
+        "options": ["の", "である", "な", "で"],
+        "answer": 1,
+        "en": "As the leader, I have to look out for everyone on the team.",
+        "zhHant": "既然是隊長，就必須保護團隊裡的每一個人。"
+      },
+      {
+        "kind": "form",
+        "ja": "引き受けた（　）、どんなに大変でも最後までやるつもりです。",
+        "furigana": "{引|ひ}き{受|う}けた（　）、どんなに{大変|たいへん}でも{最後|さいご}までやるつもりです。",
+        "options": ["ばかりに", "からといって", "からには", "あまり"],
+        "answer": 2,
+        "en": "Now that I've accepted it, I intend to see it through, however hard it gets.",
+        "zhHant": "既然接下來了，不管多辛苦我都打算做到最後。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{試合|しあい}に",
+        "pieces": ["{出|で}る", "からには", "{優勝|ゆうしょう}を", "{目指|めざ}し"],
+        "suffix": "たいです。",
+        "en": "If I'm going to compete, I want to aim for the championship.",
+        "zhHant": "既然要參加比賽，就想以冠軍為目標。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-051",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜上は",
+    "formation": "V辞書形／Vた形 + 上は（うえは）",
+    "meaning": {
+      "en": "now that; since (formal resolve)",
+      "zhHant": "既然…（就只有…）"
+    },
+    "explanation": {
+      "en": "上は (read うえは) is the formal, written relative of 以上 and からには: given a serious decision or situation, the second half states a firm resolve or the only course left: こうなった上は、社長に直接話すしかない ('Now that it has come to this, the only option is to talk to the president directly'). It attaches to verbs, usually weighty ones such as 決める, 引き受ける or 決まる, and the second half often has しかない, ほかない, なければならない or つもりだ.",
+      "zhHant": "「上は」（讀作「うえは」）是「以上」和「からには」的正式書面版本：面對一個重大的決定或局面，後半句說出堅定的決心或唯一的出路：「こうなった上は、社長に直接話すしかない」（事到如今，只能直接去跟社長說了）。前面接動詞，通常是「決める」「引き受ける」「決まる」等分量很重的動作，後半句常接「しかない」「ほかない」「なければならない」「つもりだ」。"
+    },
+    "notes": {
+      "en": "Of the three 'now that' patterns, 上は is the stiffest: it belongs to formal writing, speeches and solemn declarations, and sounds out of place in casual talk, where 以上 or からには is natural. It follows verbs only, not nouns or adjectives. Don't confuse it with 上に ('on top of', lesson 4) or 上で ('in doing', lesson 8); Chinese 既然…就只能… captures its tone of resolve.",
+      "zhHant": "三個表示『既然』的句型中，「上は」最生硬，屬於正式文章、演講和鄭重表明決心的場合，在輕鬆的對話裡會顯得突兀，這時用「以上」或「からには」比較自然。前面只接動詞，不接名詞或形容詞。不要和第4課的「上に」（而且）或第8課的「上で」（在…方面）搞混；中文的『既然…就只能…』能表現出它下定決心的語氣。"
+    },
+    "keys": ["上は"],
+    "examples": [
+      {
+        "ja": "契約を結んだ上は、期限までに必ず完成させなければなりません。",
+        "furigana": "{契約|けいやく}を{結|むす}んだ{上|うえ}は、{期限|きげん}までに{必|かなら}ず{完成|かんせい}させなければなりません。",
+        "en": "Now that we've signed the contract, we must finish the work by the deadline without fail.",
+        "zhHant": "既然簽了約，就一定要在期限前完成。"
+      },
+      {
+        "ja": "こうなった上は、社長に直接事情を説明するしかありません。",
+        "furigana": "こうなった{上|うえ}は、{社長|しゃちょう}に{直接|ちょくせつ}{事情|じじょう}を{説明|せつめい}するしかありません。",
+        "en": "Now that it's come to this, the only option is to explain the situation to the president directly.",
+        "zhHant": "事到如今，只能直接向社長說明情況了。"
+      },
+      {
+        "ja": "代表に選ばれた上は、国のために全力で戦うつもりです。",
+        "furigana": "{代表|だいひょう}に{選|えら}ばれた{上|うえ}は、{国|くに}のために{全力|ぜんりょく}で{戦|たたか}うつもりです。",
+        "en": "Now that I've been chosen to represent my country, I intend to fight with everything I have.",
+        "zhHant": "既然被選為代表，我打算為國家全力奮戰。"
+      },
+      {
+        "ja": "工場を移すことが決まった上は、一日も早く準備を始めるべきではないでしょうか。",
+        "furigana": "{工場|こうじょう}を{移|うつ}すことが{決|き}まった{上|うえ}は、{一日|いちにち}も{早|はや}く{準備|じゅんび}を{始|はじ}めるべきではないでしょうか。",
+        "en": "Now that the factory's move has been decided, shouldn't we start preparing as soon as possible?",
+        "zhHant": "既然已經確定要遷移工廠，難道不該盡早開始準備嗎？"
+      }
+    ],
+    "similar": ["n2-g-049", "n2-g-050", "n2-g-025", "n2-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "留学すると（　）上は、途中で帰るわけにはいかない。",
+        "furigana": "{留学|りゅうがく}すると（　）{上|うえ}は、{途中|とちゅう}で{帰|かえ}るわけにはいかない。",
+        "options": ["{決|き}めて", "{決|き}めた", "{決|き}め", "{決|き}めない"],
+        "answer": 1,
+        "en": "Now that I've decided to study abroad, I can't come home halfway through.",
+        "zhHant": "既然決定要留學，就不能半途回來。"
+      },
+      {
+        "kind": "form",
+        "ja": "事故の責任が会社にあると分かった（　）、社長として謝るほかありません。",
+        "furigana": "{事故|じこ}の{責任|せきにん}が{会社|かいしゃ}にあると{分|わ}かった（　）、{社長|しゃちょう}として{謝|あやま}るほかありません。",
+        "options": ["{上|うえ}は", "あまり", "わりに", "だけあって"],
+        "answer": 0,
+        "en": "Now that it's clear the company is responsible for the accident, as president I have no choice but to apologize.",
+        "zhHant": "既然已經知道事故的責任在公司，身為社長只能道歉了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一度|いちど}{引|ひ}き{受|う}けると",
+        "pieces": ["{決|き}めた", "{上|うえ}は", "どんな", "{困難|こんなん}が"],
+        "suffix": "あっても{逃|に}げません。",
+        "en": "Now that I've decided to take it on, I won't run away, whatever difficulties come up.",
+        "zhHant": "既然決定接下來，不管遇到什麼困難我都不會逃避。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-052",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜ばかりに",
+    "formation": "V普通形（多くはVた形）／い形容詞普通形／な形容詞 + な・である／N + である + ばかりに",
+    "meaning": {
+      "en": "just because; only because (leading to a bad result)",
+      "zhHant": "就因為…（才落得…）"
+    },
+    "explanation": {
+      "en": "ばかりに says that one cause, often a small one, led to a bad result the speaker regrets: 一言多かったばかりに、彼女を怒らせてしまった ('Just because I said one word too many, I made her angry'). The second half is an unwanted result, often with てしまった. After たい it means 'wanting something so badly that one goes to great lengths': 彼に会いたいばかりに、毎日駅で待った.",
+      "zhHant": "「ばかりに」表示只因為某個（往往很小的）原因，就造成了說話者感到後悔的壞結果：「一言多かったばかりに、彼女を怒らせてしまった」（就因為多說了一句話，惹她生氣了）。後半句是不希望發生的結果，常接「てしまった」。接在「たい」後面表示『因為太想…而不惜做出很大的努力』：「彼に会いたいばかりに、毎日駅で待った」。"
+    },
+    "notes": {
+      "en": "It is never used for good results (✗ 毎日練習したばかりに合格できた → おかげで). Compare N3 せいで: せいで simply blames a cause, while ばかりに adds regret that such a small thing led to so much. Don't confuse it with たばかり ('have just done', N4) or ばかりか ('not only', lesson 3). It sounds a little literary but is used in conversation too; Chinese 就因為…才… is a good match.",
+      "zhHant": "不能用在好的結果上（✗「毎日練習したばかりに合格できた」→「おかげで」）。請和 N3 的「せいで」比較：「せいで」只是怪罪原因，「ばかりに」還帶有『只為了這麼一點小事就落得這種下場』的懊悔。不要和 N4 的「たばかり」（剛…）或第3課的「ばかりか」（不僅）搞混。語氣稍帶文學色彩，但口語也會用；中文的『就因為…才…』很接近。"
+    },
+    "keys": ["ばかりに"],
+    "examples": [
+      {
+        "ja": "パスワードをメモしておかなかったばかりに、大切なデータが開けなくなってしまいました。",
+        "furigana": "パスワードをメモしておかなかったばかりに、{大切|たいせつ}なデータが{開|ひら}けなくなってしまいました。",
+        "en": "Just because I didn't write down the password, I can no longer open some important data.",
+        "zhHant": "就因為沒把密碼記下來，重要的資料都打不開了。"
+      },
+      {
+        "ja": "たった五分遅れたばかりに、大事な面接を受けられませんでした。",
+        "furigana": "たった{五分|ごふん}{遅|おく}れたばかりに、{大事|だいじ}な{面接|めんせつ}を{受|う}けられませんでした。",
+        "en": "I was only five minutes late, and because of that I couldn't take an important interview.",
+        "zhHant": "只不過遲到了五分鐘，就沒能參加重要的面試。"
+      },
+      {
+        "ja": "英語が苦手なばかりに、海外で働くチャンスを失ってしまいました。",
+        "furigana": "{英語|えいご}が{苦手|にがて}なばかりに、{海外|かいがい}で{働|はたら}くチャンスを{失|うしな}ってしまいました。",
+        "en": "Just because I'm weak at English, I lost my chance to work abroad.",
+        "zhHant": "就因為英文不好，錯過了到國外工作的機會。"
+      },
+      {
+        "ja": "彼女は家族に楽をさせたいばかりに、休まずに働き続けて体を壊してしまったそうです。",
+        "furigana": "{彼女|かのじょ}は{家族|かぞく}に{楽|らく}をさせたいばかりに、{休|やす}まずに{働|はたら}き{続|つづ}けて{体|からだ}を{壊|こわ}してしまったそうです。",
+        "en": "I heard she wanted so badly to make life easier for her family that she worked without a break and ruined her health.",
+        "zhHant": "聽說她一心想讓家人過好日子，不休息地一直工作，結果把身體搞壞了。"
+      }
+    ],
+    "similar": ["n3-g-024", "n2-g-048", "n4-g-059", "n2-g-024"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "値段が安いという理由だけで古い車を買った（　）、修理に何十万円もかかってしまった。",
+        "furigana": "{値段|ねだん}が{安|やす}いという{理由|りゆう}だけで{古|ふる}い{車|くるま}を{買|か}った（　）、{修理|しゅうり}に{何十万円|なんじゅうまんえん}もかかってしまった。",
+        "options": ["からには", "ばかりに", "{上|うえ}は", "あまり"],
+        "answer": 1,
+        "en": "I bought an old car only because it was cheap, and because of that the repairs ended up costing hundreds of thousands of yen.",
+        "zhHant": "就因為只看價格便宜就買了舊車，結果修理花了好幾十萬日圓。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼女は彼に会い（　）ばかりに、仕事を休んで東京まで行った。",
+        "furigana": "{彼女|かのじょ}は{彼|かれ}に{会|あ}い（　）ばかりに、{仕事|しごと}を{休|やす}んで{東京|とうきょう}まで{行|い}った。",
+        "options": ["たく", "たい", "たくて", "たさ"],
+        "answer": 1,
+        "en": "She wanted to see him so badly that she took time off work and went all the way to Tokyo.",
+        "zhHant": "她一心想見他，甚至向公司請假跑到東京去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}が{時間|じかん}を",
+        "pieces": ["{間違|まちが}えた", "ばかりに", "みんなを", "{待|ま}たせて"],
+        "suffix": "しまいました。",
+        "en": "Just because I got the time wrong, I kept everyone waiting.",
+        "zhHant": "就因為我把時間弄錯了，害大家等了很久。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-053",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜ものだから／〜もので",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + な + ものだから（もので）",
+    "meaning": {
+      "en": "because; since (explaining or excusing)",
+      "zhHant": "因為…（所以…）（說明理由、辯解）"
+    },
+    "explanation": {
+      "en": "ものだから gives a reason as a personal explanation, often an excuse when apologizing: 電車が遅れたものですから、遅くなってしまいました ('The train was delayed, so I'm late'). It suggests the cause was unexpected or beyond one's control. もので is shorter and softer and is common in polite speech; in casual talk they become もんだから and もんで. Nouns and な-adjectives take な.",
+      "zhHant": "「ものだから」把理由當作個人的說明提出來，道歉時常用來辯解：「電車が遅れたものですから、遅くなってしまいました」（因為電車誤點，所以遲到了）。帶有『原因出乎意料、不是自己能控制』的感覺。「もので」較短、語氣較柔和，常用在禮貌的對話中；隨意的對話裡會說成「もんだから」「もんで」。名詞和「な」形容詞要加「な」。"
+    },
+    "notes": {
+      "en": "The second half reports what happened as a result, so it is not normally followed by a command, an invitation or your own intention (✗ 時間がないものだから、急ごう → から). It belongs to spoken Japanese, polite or casual; when apologizing, plain から can sound as if you are pushing the blame elsewhere, which is why ものですから or もので is preferred; in a formal written apology, use ため instead. Compare N3 もの／もん, which ends the sentence and sounds childish, and ことから (written, objective grounds).",
+      "zhHant": "後半句敘述因此發生的結果，所以通常不接命令、邀約或自己的意志（✗「時間がないものだから、急ごう」→ 用「から」）。屬於口語，禮貌或隨意的場合都能用；道歉時只用「から」可能聽起來像在推卸責任，所以多用「ものですから」或「もので」；正式的書面道歉則改用「ため」。請和 N3 放在句尾、聽起來像小孩撒嬌的「もの／もん」，以及書面、客觀的「ことから」比較。"
+    },
+    "keys": ["もの(だ|です)から|もん(だ|です)から|もので|もんで"],
+    "examples": [
+      {
+        "ja": "すみません。目覚まし時計が鳴らなかったものですから、遅刻してしまいました。",
+        "furigana": "すみません。{目覚|めざ}まし{時計|どけい}が{鳴|な}らなかったものですから、{遅刻|ちこく}してしまいました。",
+        "en": "I'm sorry. My alarm clock didn't go off, so I was late.",
+        "zhHant": "對不起，因為鬧鐘沒響，所以我遲到了。"
+      },
+      {
+        "ja": "母が入院したもので、しばらく実家に帰っていました。",
+        "furigana": "{母|はは}が{入院|にゅういん}したもので、しばらく{実家|じっか}に{帰|かえ}っていました。",
+        "en": "My mother was in the hospital, so I was back at my parents' home for a while.",
+        "zhHant": "因為我媽媽住院了，所以我回老家待了一陣子。"
+      },
+      {
+        "ja": "「どうして返事くれなかったの？」「ごめん、携帯の電池が切れちゃったもんだから。」",
+        "furigana": "「どうして{返事|へんじ}くれなかったの？」「ごめん、{携帯|けいたい}の{電池|でんち}が{切|き}れちゃったもんだから。」",
+        "en": "'Why didn't you reply?' 'Sorry, my phone battery died.'",
+        "zhHant": "「你怎麼沒回我？」「抱歉，因為我手機沒電了。」"
+      },
+      {
+        "ja": "何しろ初めての海外出張なものですから、分からないことばかりです。",
+        "furigana": "{何|なに}しろ{初|はじ}めての{海外|かいがい}{出張|しゅっちょう}なものですから、{分|わ}からないことばかりです。",
+        "en": "It's my first business trip abroad, you see, so there's a lot I don't know.",
+        "zhHant": "畢竟是第一次到國外出差，有好多事情都不懂。"
+      }
+    ],
+    "similar": ["n3-g-068", "n5-g-062", "n2-g-054", "n2-g-104"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "道がひどく（　）ものだから、約束の時間に間に合いませんでした。",
+        "furigana": "{道|みち}がひどく（　）ものだから、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}いませんでした。",
+        "options": ["{混|こ}んでいて", "{混|こ}んでいた", "{混|こ}み", "{混|こ}んだら"],
+        "answer": 1,
+        "en": "The traffic was terrible, so I didn't make it in time for our appointment.",
+        "zhHant": "因為路上塞得很嚴重，所以沒能趕上約定的時間。"
+      },
+      {
+        "kind": "form",
+        "ja": "すみません、急に熱が出た（　）、昨日の会議に出られませんでした。",
+        "furigana": "すみません、{急|きゅう}に{熱|ねつ}が{出|で}た（　）、{昨日|きのう}の{会議|かいぎ}に{出|で}られませんでした。",
+        "options": ["ものの", "ものなら", "ものですから", "ものか"],
+        "answer": 2,
+        "en": "I'm sorry, I suddenly came down with a fever, so I couldn't attend yesterday's meeting.",
+        "zhHant": "不好意思，因為突然發燒，所以沒辦法出席昨天的會議。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{昨日|きのう}は",
+        "pieces": ["{工事|こうじ}の", "{音|おと}が", "うるさかった", "もの"],
+        "suffix": "ですから、{仕事|しごと}に{集中|しゅうちゅう}できませんでした。",
+        "en": "The construction noise was so loud yesterday that I couldn't concentrate on my work.",
+        "zhHant": "昨天因為施工的聲音很吵，所以沒辦法專心工作。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-054",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜ことから",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な・である／N + である + ことから",
+    "meaning": {
+      "en": "from the fact that; because (as grounds)",
+      "zhHant": "從…這一點（來看）；由於…"
+    },
+    "explanation": {
+      "en": "ことから presents an observed fact as the grounds for a judgement, for a name, or for how something came about: 道路が濡れていることから、夜中に雨が降ったと分かる ('From the wet road, we can tell it rained during the night'). It is especially common when explaining where a name comes from. The second half is often と考えられる, と分かる, と呼ばれる or ようになった.",
+      "zhHant": "「ことから」把觀察到的事實當作判斷、命名或事情發展的根據：「道路が濡れていることから、夜中に雨が降ったと分かる」（從路面是濕的這一點，可以知道半夜下過雨）。說明名稱的由來時特別常用。後半句常接「と考えられる」「と分かる」「と呼ばれる」「ようになった」等。"
+    },
+    "notes": {
+      "en": "It is written and objective, typical of news, guidebooks and reports, so it is not used for personal excuses (that is ものだから) and is not followed by requests or intentions. Don't confuse it with ことだから (lesson 14, 'knowing what someone is like'). Nouns take である (医者であることから), and な-adjectives take な or である; Chinese 由於… or 從…來看 is a close match.",
+      "zhHant": "語氣書面、客觀，常見於新聞、旅遊介紹和報告，所以不用來替自己辯解（那是「ものだから」），後面也不接請求或意志。不要和第14課的「ことだから」（以某人的個性來看）搞混。名詞要加「である」（「医者であることから」），「な」形容詞加「な」或「である」；中文的『由於…』或『從…來看』很接近。"
+    },
+    "keys": ["ことから"],
+    "examples": [
+      {
+        "ja": "窓ガラスが割られていたことから、犯人は窓から入ったと考えられています。",
+        "furigana": "{窓|まど}ガラスが{割|わ}られていたことから、{犯人|はんにん}は{窓|まど}から{入|はい}ったと{考|かんが}えられています。",
+        "en": "Since the window pane had been smashed, it is believed the culprit got in through the window.",
+        "zhHant": "由於窗戶玻璃被打破了，研判犯人是從窗戶進來的。"
+      },
+      {
+        "ja": "この橋は、夜になると七色に光ることから、「虹の橋」と呼ばれています。",
+        "furigana": "この{橋|はし}は、{夜|よる}になると{七色|なないろ}に{光|ひか}ることから、「{虹|にじ}の{橋|はし}」と{呼|よ}ばれています。",
+        "en": "This bridge is called the 'Rainbow Bridge' because it lights up in seven colours at night.",
+        "zhHant": "這座橋因為到了晚上會發出七彩的光，所以被稱為『彩虹橋』。"
+      },
+      {
+        "ja": "駅から近く家賃も安いことから、この地域は若い人に人気があります。",
+        "furigana": "{駅|えき}から{近|ちか}く{家賃|やちん}も{安|やす}いことから、この{地域|ちいき}は{若|わか}い{人|ひと}に{人気|にんき}があります。",
+        "en": "Because it's close to the station and rents are low, this area is popular with young people.",
+        "zhHant": "由於離車站近、房租又便宜，這個地區很受年輕人歡迎。"
+      },
+      {
+        "ja": "社員からの不満が多かったことから、会社は残業の制度を見直すことにしました。",
+        "furigana": "{社員|しゃいん}からの{不満|ふまん}が{多|おお}かったことから、{会社|かいしゃ}は{残業|ざんぎょう}の{制度|せいど}を{見直|みなお}すことにしました。",
+        "en": "Because so many employees had complained, the company decided to review its overtime system.",
+        "zhHant": "由於員工的不滿很多，公司決定重新檢討加班制度。"
+      }
+    ],
+    "similar": ["n2-g-053", "n2-g-104", "n3-g-022"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この町は温泉が（　）ことから、昔から多くの観光客がやって来る。",
+        "furigana": "この{町|まち}は{温泉|おんせん}が（　）ことから、{昔|むかし}から{多|おお}くの{観光客|かんこうきゃく}がやって{来|く}る。",
+        "options": ["{多|おお}く", "{多|おお}い", "{多|おお}くて", "{多|おお}さ"],
+        "answer": 1,
+        "en": "Because it has many hot springs, this town has drawn lots of visitors since long ago.",
+        "zhHant": "這個小鎮因為溫泉很多，自古以來就有許多觀光客造訪。"
+      },
+      {
+        "kind": "form",
+        "ja": "二人は顔がそっくりな（　）、よく兄弟に間違えられる。",
+        "furigana": "{二人|ふたり}は{顔|かお}がそっくりな（　）、よく{兄弟|きょうだい}に{間違|まちが}えられる。",
+        "options": ["ことなく", "ことから", "ことか", "ことには"],
+        "answer": 1,
+        "en": "The two of them look so alike that they're often mistaken for brothers.",
+        "zhHant": "這兩個人長得一模一樣，所以常被誤認為是兄弟。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{形|かたち}が{魚|さかな}に",
+        "pieces": ["{似|に}て", "いる", "ことから", "この{島|しま}は"],
+        "suffix": "「{魚|さかな}の{島|しま}」と{呼|よ}ばれています。",
+        "en": "Because its shape resembles a fish, this island is called 'Fish Island'.",
+        "zhHant": "這座島因為形狀像魚，被稱為『魚之島』。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-055",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜だけに",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + だけに",
+    "meaning": {
+      "en": "precisely because; all the more because",
+      "zhHant": "正因為…（所以更加…）；到底是…"
+    },
+    "explanation": {
+      "en": "だけに says that a result follows naturally from the special nature of the first part, or that a feeling is all the stronger because of it: 期待していただけに、がっかりした ('I'd had high hopes, so I was all the more disappointed'). It can also simply mean 'as you would expect, given …': 駅前にあるだけに、いつも混んでいる. The result can be good or bad.",
+      "zhHant": "「だけに」表示結果是從前項的特殊性質自然而來的，或是情緒因此更加強烈：「期待していただけに、がっかりした」（正因為很期待，所以更加失望）。也可以單純表示『正因為是…，所以（理所當然）…』：「駅前にあるだけに、いつも混んでいる」。結果可好可壞。"
+    },
+    "notes": {
+      "en": "Compare だけあって, which is only used for praise that matches expectations; だけに also covers disappointment and is often followed by feelings such as 残念だ, ショックだ or なおさら. It is close to N3 からこそ, but stresses degree ('all the more') rather than pointing out the true reason. Don't read it as だけ 'only'; it works in speech and writing, and Chinese 正因為…才更… is a close match.",
+      "zhHant": "請和「だけあって」比較：「だけあって」只用於符合期待的稱讚；「だけに」也能表達失望，後面常接「残念だ」「ショックだ」「なおさら」等情緒。它和 N3 的「からこそ」很接近，但重點在程度（『更加…』），而不是指出真正的原因。不要把它理解成『只有』的「だけ」；口語、書面都能用，中文的『正因為…才更…』很接近。"
+    },
+    "keys": ["だけに"],
+    "examples": [
+      {
+        "ja": "一生懸命準備していただけに、発表会が中止になったのは本当に残念です。",
+        "furigana": "{一生懸命|いっしょうけんめい}{準備|じゅんび}していただけに、{発表会|はっぴょうかい}が{中止|ちゅうし}になったのは{本当|ほんとう}に{残念|ざんねん}です。",
+        "en": "We'd prepared so hard, which makes it all the more disappointing that the recital was cancelled.",
+        "zhHant": "正因為很努力地準備了，發表會被取消真的非常可惜。"
+      },
+      {
+        "ja": "この店は駅前にあるだけに、平日の夜でもお客さんでいっぱいです。",
+        "furigana": "この{店|みせ}は{駅前|えきまえ}にあるだけに、{平日|へいじつ}の{夜|よる}でもお{客|きゃく}さんでいっぱいです。",
+        "en": "Being right in front of the station, this restaurant is packed even on weeknights.",
+        "zhHant": "這家店正因為就在車站前，連平日晚上都擠滿了客人。"
+      },
+      {
+        "ja": "彼は十年もアメリカに住んでいただけに、英語の発音がとてもきれいです。",
+        "furigana": "{彼|かれ}は{十年|じゅうねん}もアメリカに{住|す}んでいただけに、{英語|えいご}の{発音|はつおん}がとてもきれいです。",
+        "en": "Having lived in America for ten years, he has really good English pronunciation.",
+        "zhHant": "他到底在美國住了十年，英文發音非常漂亮。"
+      },
+      {
+        "ja": "信頼していた部下だけに、裏切られたときのショックは大きかったです。",
+        "furigana": "{信頼|しんらい}していた{部下|ぶか}だけに、{裏切|うらぎ}られたときのショックは{大|おお}きかったです。",
+        "en": "He was a subordinate I'd trusted, so being betrayed by him was all the more of a shock.",
+        "zhHant": "正因為是我信任的部下，被背叛的時候打擊才更大。"
+      }
+    ],
+    "similar": ["n2-g-056", "n3-g-026", "n2-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "楽しみにしていた（　）、旅行が雨で中止になってがっかりした。",
+        "furigana": "{楽|たの}しみにしていた（　）、{旅行|りょこう}が{雨|あめ}で{中止|ちゅうし}になってがっかりした。",
+        "options": ["からには", "だけあって", "だけに", "{以上|いじょう}は"],
+        "answer": 2,
+        "en": "I'd been looking forward to the trip, so I was all the more disappointed when it was called off because of rain.",
+        "zhHant": "正因為一直很期待，旅行因為下雨取消讓我更加失望。"
+      },
+      {
+        "kind": "form",
+        "ja": "この地域は自然が（　）だけに、週末は家族で遊びに来る人が多い。",
+        "furigana": "この{地域|ちいき}は{自然|しぜん}が（　）だけに、{週末|しゅうまつ}は{家族|かぞく}で{遊|あそ}びに{来|く}る{人|ひと}が{多|おお}い。",
+        "options": ["{豊|ゆた}かだ", "{豊|ゆた}かな", "{豊|ゆた}かの", "{豊|ゆた}かに"],
+        "answer": 1,
+        "en": "Because it's so rich in nature, this area draws a lot of families on weekends.",
+        "zhHant": "這個地區正因為自然環境豐富，週末有很多人全家一起來玩。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{有名|ゆうめい}な",
+        "pieces": ["{作家|さっか}の", "{新|あたら}しい{小説|しょうせつ}", "だけに", "{発売|はつばい}"],
+        "suffix": "{前|まえ}から{話題|わだい}になっています。",
+        "en": "Since it's a new novel by a famous author, people were talking about it even before its release.",
+        "zhHant": "正因為是知名作家的新小說，還沒發售就已經引起話題了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-056",
+    "level": "N2",
+    "lesson": 7,
+    "pattern": "〜だけあって",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な／N + だけあって（〜だけのことはある）",
+    "meaning": {
+      "en": "as one would expect of; not surprisingly, since",
+      "zhHant": "不愧是…；到底是…，難怪…"
+    },
+    "explanation": {
+      "en": "だけあって praises something for living up to what you would expect from its status, effort or price: 高かっただけあって、このかばんは丈夫だ ('As you'd expect for the price, this bag is sturdy'). The first part is a fact such as a reputation, years of practice or a high price, and the second half is a positive evaluation that fits it. It often comes with さすが, and the sentence-final form 〜だけのことはある means 'it lives up to …'.",
+      "zhHant": "「だけあって」稱讚某事物果然符合其身分、努力或價格所帶來的期待：「高かっただけあって、このかばんは丈夫だ」（不愧是貴的，這個包包很耐用）。前項是名聲、多年的練習、高價等事實，後項是與之相符的正面評價。常和「さすが」一起用；放在句尾的「〜だけのことはある」意思是『果然名不虛傳』。"
+    },
+    "notes": {
+      "en": "Use it only for positive results that match expectations; for disappointment use だけに, and for a bad result caused by something use ばかりに or せいで. Compare N4 らしい ('typical of'): 学生らしい describes typical behaviour, while 学生だけあって credits a result to that status. Chinese 不愧是… and 難怪… are close matches; it is common in conversation and writing alike.",
+      "zhHant": "只用於符合期待的正面結果；要表達失望用「だけに」，表示某個原因造成壞結果則用「ばかりに」或「せいで」。請和 N4 的「らしい」（像…的樣子）比較：「学生らしい」描述典型的表現，「学生だけあって」則把結果歸功於這個身分。中文的『不愧是…』『難怪…』很接近；口語和書面都很常用。"
+    },
+    "keys": ["だけあって|だけのことは"],
+    "examples": [
+      {
+        "ja": "さすが一流のホテルだけあって、サービスがとても丁寧です。",
+        "furigana": "さすが{一流|いちりゅう}のホテルだけあって、サービスがとても{丁寧|ていねい}です。",
+        "en": "As you'd expect of a top-class hotel, the service is extremely attentive.",
+        "zhHant": "不愧是一流飯店，服務非常周到。"
+      },
+      {
+        "ja": "毎日五時間も練習しているだけあって、彼女のピアノは本当に見事です。",
+        "furigana": "{毎日|まいにち}{五時間|ごじかん}も{練習|れんしゅう}しているだけあって、{彼女|かのじょ}のピアノは{本当|ほんとう}に{見事|みごと}です。",
+        "en": "She practises five hours a day, and it shows: her piano playing is truly superb.",
+        "zhHant": "到底是每天練習五個小時的人，她的鋼琴彈得真是精彩。"
+      },
+      {
+        "ja": "値段が高かっただけあって、このコートは軽くて暖かいです。",
+        "furigana": "{値段|ねだん}が{高|たか}かっただけあって、このコートは{軽|かる}くて{暖|あたた}かいです。",
+        "en": "It was expensive, and it shows: this coat is light and warm.",
+        "zhHant": "不愧是貴的，這件大衣又輕又保暖。"
+      },
+      {
+        "ja": "「このパン、本当においしいですね。」「朝から行列ができるだけのことはありますね。」",
+        "furigana": "「このパン、{本当|ほんとう}においしいですね。」「{朝|あさ}から{行列|ぎょうれつ}ができるだけのことはありますね。」",
+        "en": "'This bread is really good.' 'No wonder people line up for it from the morning.'",
+        "zhHant": "「這個麵包真好吃。」「難怪從早上就大排長龍。」"
+      }
+    ],
+    "similar": ["n2-g-055", "n4-g-109", "n3-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "さすが元教師（　）、田中さんの説明はとても分かりやすい。",
+        "furigana": "さすが{元|もと}{教師|きょうし}（　）、{田中|たなか}さんの{説明|せつめい}はとても{分|わ}かりやすい。",
+        "options": ["だけあって", "ばかりに", "ものの", "からには"],
+        "answer": 0,
+        "en": "As you'd expect of a former teacher, Mr. Tanaka's explanations are very easy to follow.",
+        "zhHant": "不愧是當過老師的人，田中先生的說明非常好懂。"
+      },
+      {
+        "kind": "form",
+        "ja": "この旅館は（　）だけあって、料理も部屋も最高だった。",
+        "furigana": "この{旅館|りょかん}は（　）だけあって、{料理|りょうり}も{部屋|へや}も{最高|さいこう}だった。",
+        "options": ["{有名|ゆうめい}の", "{有名|ゆうめい}だ", "{有名|ゆうめい}な", "{有名|ゆうめい}で"],
+        "answer": 2,
+        "en": "This inn lived up to its reputation: both the food and the rooms were superb.",
+        "zhHant": "這家旅館果然名不虛傳，料理和房間都是一流的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "さすが",
+        "pieces": ["{人気|にんき}の", "レストラン", "だけ", "あって"],
+        "suffix": "、{予約|よやく}がなかなか{取|と}れません。",
+        "en": "As you'd expect of such a popular restaurant, it's really hard to get a reservation.",
+        "zhHant": "不愧是人氣餐廳，位子很難訂到。"
+      }
+    ]
+  }
+]

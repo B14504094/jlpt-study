@@ -1,0 +1,818 @@
+[
+  {
+    "id": "n2-v-0121",
+    "zh": ["堅持到底、始終", "徹底", "（強調）只不過是、終究是"],
+    "ex": {
+      "ja": "彼はあくまで自分のやり方を変えようとしませんでした。",
+      "furigana": "{彼|かれ}はあくまで{自分|じぶん}のやり{方|かた}を{変|か}えようとしませんでした。",
+      "target": "あくまで",
+      "en": "He stubbornly refused to change the way he did things.",
+      "zh": "他始終不肯改變自己的做法。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Also very common as 'strictly, merely': これはあくまで私の意見です (this is just my personal opinion)."
+  },
+  {
+    "id": "n2-v-0122",
+    "zh": ["（接在日、朝、年前）次、翌、第二"],
+    "ex": {
+      "ja": "あくる朝、雨はすっかりやんでいました。",
+      "furigana": "あくる{朝|あさ}、{雨|あめ}はすっかりやんでいました。",
+      "target": "あくる",
+      "en": "By the next morning, the rain had stopped completely.",
+      "zh": "隔天早上，雨已經完全停了。"
+    },
+    "tags": ["time"],
+    "freq": 3,
+    "note": "Only before time words (あくる日, あくる朝, あくる年) and mostly in stories; in everyday speech 次の日 or 翌日 is used."
+  },
+  {
+    "id": "n2-v-0123",
+    "zh": ["黎明", "天快亮時"],
+    "ex": {
+      "ja": "明け方まで仕事をしていたので、とても眠いです。",
+      "furigana": "{明|あ}け{方|がた}まで{仕事|しごと}をしていたので、とても{眠|ねむ}いです。",
+      "target": "明け方",
+      "en": "I worked until dawn, so I'm really sleepy.",
+      "zh": "我工作到天快亮，所以現在非常睏。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0124",
+    "zh": ["憧憬、嚮往", "仰慕"],
+    "ex": {
+      "ja": "子どものころから、パイロットという仕事に憧れていました。",
+      "furigana": "{子|こ}どものころから、パイロットという{仕事|しごと}に{憧|あこが}れていました。",
+      "target": "憧れて",
+      "en": "Ever since I was a child, I dreamed of working as a pilot.",
+      "zh": "我從小就很嚮往飛行員這份工作。"
+    },
+    "tags": ["feelings"],
+    "freq": 1,
+    "note": "Takes に: 都会の生活に憧れる, 先輩に憧れる."
+  },
+  {
+    "id": "n2-v-0125",
+    "zh": ["睡過頭、睡懶覺", "愛賴床的人"],
+    "ex": {
+      "ja": "朝寝坊して、いつものバスに乗り遅れてしまいました。",
+      "furigana": "{朝|あさ}{寝坊|ねぼう}して、いつものバスに{乗|の}り{遅|おく}れてしまいました。",
+      "target": "朝寝坊して",
+      "en": "I overslept and missed my usual bus.",
+      "zh": "我睡過頭，沒趕上平常搭的那班公車。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0126",
+    "zh": ["腳印、足跡", "（比喻）足跡、經歷"],
+    "ex": {
+      "ja": "雪の上に、小さな動物の足跡が続いていました。",
+      "furigana": "{雪|ゆき}の{上|うえ}に、{小|ちい}さな{動物|どうぶつ}の{足跡|あしあと}が{続|つづ}いていました。",
+      "target": "足跡",
+      "en": "A trail of small animal footprints ran across the snow.",
+      "zh": "雪地上留著一串小動物的腳印。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0127",
+    "zh": ["腳下、腳邊", "腳步"],
+    "ex": {
+      "ja": "雨で滑りやすくなっていますので、足元にご注意ください。",
+      "furigana": "{雨|あめ}で{滑|すべ}りやすくなっていますので、{足元|あしもと}にご{注意|ちゅうい}ください。",
+      "target": "足元",
+      "en": "It's slippery because of the rain, so please watch your step.",
+      "zh": "下雨路滑，請小心腳步。"
+    },
+    "tags": ["position", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0128",
+    "zh": ["品嘗、品味", "體驗、感受"],
+    "ex": {
+      "ja": "旅行先では、その土地の料理をゆっくり味わいたいです。",
+      "furigana": "{旅行|りょこう}{先|さき}では、その{土地|とち}の{料理|りょうり}をゆっくり{味|あじ}わいたいです。",
+      "target": "味わいたい",
+      "en": "When I travel, I like to take my time savoring the local food.",
+      "zh": "旅行時，我想慢慢品嘗當地的料理。"
+    },
+    "tags": ["food", "feelings"],
+    "freq": 2,
+    "note": "Also for experiences: 達成感を味わう (to taste a sense of achievement), 苦しみを味わう (to go through hardship)."
+  },
+  {
+    "id": "n2-v-0129",
+    "zh": ["到處", "各處、這裡那裡"],
+    "ex": {
+      "ja": "駅前のあちらこちらに、新しい店ができています。",
+      "furigana": "{駅前|えきまえ}のあちらこちらに、{新|あたら}しい{店|みせ}ができています。",
+      "target": "あちらこちら",
+      "en": "New shops are popping up here and there around the station.",
+      "zh": "車站前到處都開了新的店。"
+    },
+    "tags": ["position"],
+    "freq": 3,
+    "note": "A slightly more formal form of あちこち."
+  },
+  {
+    "id": "n2-v-0130",
+    "zh": ["厚臉皮", "不知羞恥"],
+    "ex": {
+      "ja": "初めて会ったのにお金を貸してほしいなんて、厚かましい人ですね。",
+      "furigana": "{初|はじ}めて{会|あ}ったのにお{金|かね}を{貸|か}してほしいなんて、{厚|あつ}かましい{人|ひと}ですね。",
+      "target": "厚かましい",
+      "en": "Asking to borrow money the first time you meet someone? What a nerve!",
+      "zh": "才第一次見面就要借錢，真是個厚臉皮的人。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0131",
+    "zh": ["壓縮"],
+    "ex": {
+      "ja": "ファイルが大きすぎるので、圧縮してから送ります。",
+      "furigana": "ファイルが{大|おお}きすぎるので、{圧縮|あっしゅく}してから{送|おく}ります。",
+      "target": "圧縮して",
+      "en": "The file is too big, so I'll compress it before sending it.",
+      "zh": "檔案太大了，我先壓縮再傳過去。"
+    },
+    "tags": ["technology"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0132",
+    "zh": ["收件人姓名", "（信封上的）收件人"],
+    "ex": {
+      "ja": "封筒の宛名を書き間違えたので、新しい封筒に書き直しました。",
+      "furigana": "{封筒|ふうとう}の{宛名|あてな}を{書|か}き{間違|まちが}えたので、{新|あたら}しい{封筒|ふうとう}に{書|か}き{直|なお}しました。",
+      "target": "宛名",
+      "en": "I wrote the addressee wrong on the envelope, so I rewrote it on a new one.",
+      "zh": "我把信封上的收件人寫錯了，所以換了一個新信封重寫。"
+    },
+    "tags": ["communication"],
+    "freq": 2,
+    "note": "The recipient's name (often with the address) written on mail; the address alone is 住所."
+  },
+  {
+    "id": "n2-v-0133",
+    "zh": ["適用", "符合、合乎（條件）"],
+    "ex": {
+      "ja": "この規則は、アルバイトの人にも当てはまります。",
+      "furigana": "この{規則|きそく}は、アルバイトの{人|ひと}にも{当|あ}てはまります。",
+      "target": "当てはまります",
+      "en": "This rule applies to part-time workers as well.",
+      "zh": "這條規定也適用於打工的人。"
+    },
+    "tags": ["abstract"],
+    "freq": 1,
+    "note": "Intransitive: AがBに当てはまる. The transitive partner is 当てはめる."
+  },
+  {
+    "id": "n2-v-0134",
+    "zh": ["套用", "應用、適用於"],
+    "ex": {
+      "ja": "自分の経験を、そのまま他人に当てはめるのはよくありません。",
+      "furigana": "{自分|じぶん}の{経験|けいけん}を、そのまま{他人|たにん}に{当|あ}てはめるのはよくありません。",
+      "target": "当てはめる",
+      "en": "It's not good to apply your own experience to other people just as it is.",
+      "zh": "把自己的經驗原封不動地套用在別人身上，並不是好事。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0135",
+    "zh": ["胡鬧、大鬧", "（動物等）亂動、掙扎"],
+    "ex": {
+      "ja": "酔った客が店で暴れて、警察が呼ばれました。",
+      "furigana": "{酔|よ}った{客|きゃく}が{店|みせ}で{暴|あば}れて、{警察|けいさつ}が{呼|よ}ばれました。",
+      "target": "暴れて",
+      "en": "A drunk customer ran wild in the shop, and the police were called.",
+      "zh": "喝醉的客人在店裡鬧事，結果警察被叫來了。"
+    },
+    "tags": ["describing", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0136",
+    "zh": ["（用火）烤、炙", "烘"],
+    "ex": {
+      "ja": "お正月に、お餅を軽くあぶって、しょうゆをつけて食べました。",
+      "furigana": "お{正月|しょうがつ}に、お{餅|もち}を{軽|かる}くあぶって、しょうゆをつけて{食|た}べました。",
+      "target": "あぶって",
+      "en": "At New Year, I lightly toasted some rice cakes and ate them with soy sauce.",
+      "zh": "過年時，我把年糕稍微烤一下，沾醬油吃。"
+    },
+    "tags": ["food"],
+    "freq": 3,
+    "note": "Grilling quickly over or near a flame (のりをあぶる, あぶりサーモン); 焼く is the general word."
+  },
+  {
+    "id": "n2-v-0137",
+    "zh": ["溢出、氾濫", "充滿、擠滿"],
+    "ex": {
+      "ja": "激しい雨で川の水があふれ、道路が通れなくなりました。",
+      "furigana": "{激|はげ}しい{雨|あめ}で{川|かわ}の{水|みず}があふれ、{道路|どうろ}が{通|とお}れなくなりました。",
+      "target": "あふれ",
+      "en": "The river overflowed in the heavy rain, and the road became impassable.",
+      "zh": "豪雨導致河水氾濫，道路無法通行了。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 1,
+    "note": "Also figurative: 涙があふれる (tears well up), 自信にあふれる (brimming with confidence)."
+  },
+  {
+    "id": "n2-v-0138",
+    "zh": ["防雨窗板", "擋雨板"],
+    "ex": {
+      "ja": "台風が来る前に、雨戸をしっかり閉めておきました。",
+      "furigana": "{台風|たいふう}が{来|く}る{前|まえ}に、{雨戸|あまど}をしっかり{閉|し}めておきました。",
+      "target": "雨戸",
+      "en": "Before the typhoon came, we shut the storm shutters tight.",
+      "zh": "颱風來之前，我們先把防雨窗板關緊了。"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0139",
+    "zh": ["寵、溺愛", "嬌慣"],
+    "ex": {
+      "ja": "うちの両親は孫を甘やかして、何でも買ってあげます。",
+      "furigana": "うちの{両親|りょうしん}は{孫|まご}を{甘|あま}やかして、{何|なん}でも{買|か}ってあげます。",
+      "target": "甘やかして",
+      "en": "My parents spoil their grandkids and buy them anything they want.",
+      "zh": "我爸媽很寵孫子，什麼都買給他們。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0140",
+    "zh": ["剩下、剩餘", "多出、過多"],
+    "ex": {
+      "ja": "パーティーの料理が余ったので、みんなで分けて持って帰りました。",
+      "furigana": "パーティーの{料理|りょうり}が{余|あま}ったので、みんなで{分|わ}けて{持|も}って{帰|かえ}りました。",
+      "target": "余った",
+      "en": "There was food left over from the party, so we divided it up and took it home.",
+      "zh": "派對的菜剩下來了，所以大家分一分帶回家。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0141",
+    "zh": ["編織、打毛線", "編織品"],
+    "ex": {
+      "ja": "冬になると、母はよく編み物をしています。",
+      "furigana": "{冬|ふゆ}になると、{母|はは}はよく{編|あ}み{物|もの}をしています。",
+      "target": "編み物",
+      "en": "When winter comes, my mother often does knitting.",
+      "zh": "一到冬天，媽媽就常常在打毛線。"
+    },
+    "tags": ["hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0142",
+    "zh": ["編織", "編（辮子）"],
+    "ex": {
+      "ja": "友達の赤ちゃんのために、帽子を編んでいます。",
+      "furigana": "{友達|ともだち}の{赤|あか}ちゃんのために、{帽子|ぼうし}を{編|あ}んでいます。",
+      "target": "編んで",
+      "en": "I'm knitting a hat for my friend's baby.",
+      "zh": "我正在為朋友的寶寶織一頂帽子。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0143",
+    "zh": ["危險、危急", "令人擔心、岌岌可危"],
+    "ex": {
+      "ja": "このまま売り上げが減り続ければ、会社の将来が危うくなります。",
+      "furigana": "このまま{売|う}り{上|あ}げが{減|へ}り{続|つづ}ければ、{会社|かいしゃ}の{将来|しょうらい}が{危|あや}うくなります。",
+      "target": "危うく",
+      "en": "If sales keep falling like this, the company's future will be in jeopardy.",
+      "zh": "如果營業額繼續這樣下滑，公司的前途將岌岌可危。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "More formal than 危ない. The adverb 危うく means 'nearly' (危うく遅刻するところだった)."
+  },
+  {
+    "id": "n2-v-0144",
+    "zh": ["可疑", "靠不住、令人懷疑", "（天氣）不太妙"],
+    "ex": {
+      "ja": "家の前を、怪しい男が何度も行ったり来たりしていました。",
+      "furigana": "{家|いえ}の{前|まえ}を、{怪|あや}しい{男|おとこ}が{何度|なんど}も{行|い}ったり{来|き}たりしていました。",
+      "target": "怪しい",
+      "en": "A suspicious-looking man kept walking back and forth in front of the house.",
+      "zh": "有個可疑的男子在家門前來回走了好幾趟。"
+    },
+    "tags": ["describing"],
+    "freq": 1,
+    "note": "Means suspicious or doubtful rather than just 'strange' (Chinese 怪): 怪しい天気 = weather that looks iffy, 彼の話は怪しい = his story is dubious."
+  },
+  {
+    "id": "n2-v-0145",
+    "zh": ["（浪、風）猛烈", "粗暴、粗魯", "（花錢）浪費"],
+    "ex": {
+      "ja": "今日は波が荒いので、海で泳がないでください。",
+      "furigana": "{今日|きょう}は{波|なみ}が{荒|あら}いので、{海|うみ}で{泳|およ}がないでください。",
+      "target": "荒い",
+      "en": "The waves are rough today, so please don't swim in the sea.",
+      "zh": "今天浪很大，請不要下海游泳。"
+    },
+    "tags": ["describing", "nature"],
+    "freq": 2,
+    "note": "荒い = violent or rough in force or manner (波が荒い, 言葉遣いが荒い, 金遣いが荒い); 粗い = coarse, not fine (粒が粗い)."
+  },
+  {
+    "id": "n2-v-0146",
+    "zh": ["粗糙", "（顆粒、網眼）粗、大", "粗略、草率"],
+    "ex": {
+      "ja": "この写真は粗くて、顔がよく分かりません。",
+      "furigana": "この{写真|しゃしん}は{粗|あら}くて、{顔|かお}がよく{分|わ}かりません。",
+      "target": "粗くて",
+      "en": "This photo is so grainy you can't really make out the face.",
+      "zh": "這張照片很粗糙模糊，看不太清楚臉。"
+    },
+    "tags": ["describing"],
+    "freq": 3,
+    "note": "粗い = coarse, not fine or detailed (目が粗い, 粒が粗い, 画像が粗い); 荒い = rough or violent (波が荒い)."
+  },
+  {
+    "id": "n2-v-0147",
+    "zh": ["梗概、大綱", "（故事）劇情概要"],
+    "ex": {
+      "ja": "映画を見る前に、インターネットであらすじを読みました。",
+      "furigana": "{映画|えいが}を{見|み}る{前|まえ}に、インターネットであらすじを{読|よ}みました。",
+      "target": "あらすじ",
+      "en": "I read the plot summary online before seeing the movie.",
+      "zh": "看電影之前，我先在網路上看了劇情大綱。"
+    },
+    "tags": ["hobbies", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0148",
+    "zh": ["重新、再次", "另行、改天", "（重新）深刻地"],
+    "ex": {
+      "ja": "詳しいことは、また改めてご連絡いたします。",
+      "furigana": "{詳|くわ}しいことは、また{改|あらた}めてご{連絡|れんらく}いたします。",
+      "target": "改めて",
+      "en": "We'll be in touch again later with the details.",
+      "zh": "詳細內容我們會再另行與您聯絡。"
+    },
+    "tags": ["time", "communication"],
+    "freq": 1,
+    "note": "Also 'anew, once more' with feelings: 改めて感謝します (I thank you once again), 家族の大切さを改めて感じた."
+  },
+  {
+    "id": "n2-v-0149",
+    "zh": ["修改、更改", "改正（缺點、習慣）"],
+    "ex": {
+      "ja": "お客様の声を受けて、サービスの内容を改めました。",
+      "furigana": "お{客様|きゃくさま}の{声|こえ}を{受|う}けて、サービスの{内容|ないよう}を{改|あらた}めました。",
+      "target": "改めました",
+      "en": "In response to customer feedback, we revised our services.",
+      "zh": "我們根據顧客的意見，修改了服務內容。"
+    },
+    "tags": ["abstract", "work"],
+    "freq": 1,
+    "note": "More formal than 変える; typical objects are rules, habits, attitudes and plans (規則を改める, 態度を改める)."
+  },
+  {
+    "id": "n2-v-0150",
+    "zh": ["值得感謝、感激", "難得、求之不得"],
+    "ex": {
+      "ja": "忙しいときに手伝ってもらえると、本当にありがたいです。",
+      "furigana": "{忙|いそが}しいときに{手伝|てつだ}ってもらえると、{本当|ほんとう}にありがたいです。",
+      "target": "ありがたい",
+      "en": "It really helps when someone pitches in while I'm busy.",
+      "zh": "忙碌的時候有人幫忙，真的很感激。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0151",
+    "zh": ["這個那個、種種", "東想西想"],
+    "ex": {
+      "ja": "旅行の計画をあれこれ考えるのは、楽しいものです。",
+      "furigana": "{旅行|りょこう}の{計画|けいかく}をあれこれ{考|かんが}えるのは、{楽|たの}しいものです。",
+      "target": "あれこれ",
+      "en": "Mulling over all sorts of plans for a trip is fun.",
+      "zh": "東想西想地規劃旅行，是件開心的事。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0152",
+    "zh": ["（天氣、海）變得狂暴", "（皮膚）變粗糙", "荒廢；（場面）混亂"],
+    "ex": {
+      "ja": "台風の影響で、明日は海が荒れるでしょう。",
+      "furigana": "{台風|たいふう}の{影響|えいきょう}で、{明日|あした}は{海|うみ}が{荒|あ}れるでしょう。",
+      "target": "荒れる",
+      "en": "Because of the typhoon, the sea will be rough tomorrow.",
+      "zh": "受颱風影響，明天海上風浪會很大。"
+    },
+    "tags": ["weather", "nature"],
+    "freq": 2,
+    "note": "Also 手が荒れる (hands get chapped), 会議が荒れる (a meeting turns stormy)."
+  },
+  {
+    "id": "n2-v-0153",
+    "zh": ["匆忙、慌忙", "忙亂"],
+    "ex": {
+      "ja": "12月は毎年、慌ただしく過ぎていきます。",
+      "furigana": "12{月|がつ}は{毎年|まいとし}、{慌|あわ}ただしく{過|す}ぎていきます。",
+      "target": "慌ただしく",
+      "en": "Every year, December rushes by in a blur.",
+      "zh": "每年十二月總是匆匆忙忙地就過去了。"
+    },
+    "tags": ["describing", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0154",
+    "zh": ["輕率、隨便", "（貶義）輕易"],
+    "ex": {
+      "ja": "安易に人を信じると、だまされることがあります。",
+      "furigana": "{安易|あんい}に{人|ひと}を{信|しん}じると、だまされることがあります。",
+      "target": "安易",
+      "en": "If you trust people too readily, you can get taken in.",
+      "zh": "太輕易相信別人，有時會被騙。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Negative in Japanese: done without enough thought (安易な考え, 安易に決める). It does not mean 'easy and comfortable' like Chinese 安逸."
+  },
+  {
+    "id": "n2-v-0155",
+    "zh": ["天線", "（比喻）對資訊的敏感度"],
+    "ex": {
+      "ja": "屋根の上のアンテナが、強い風で倒れてしまいました。",
+      "furigana": "{屋根|やね}の{上|うえ}のアンテナが、{強|つよ}い{風|かぜ}で{倒|たお}れてしまいました。",
+      "target": "アンテナ",
+      "en": "The antenna on the roof was blown over by the strong wind.",
+      "zh": "屋頂上的天線被強風吹倒了。"
+    },
+    "tags": ["technology"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0156",
+    "zh": ["說出口、提出", "開始說"],
+    "ex": {
+      "ja": "最初に旅行に行こうと言い出したのは、姉でした。",
+      "furigana": "{最初|さいしょ}に{旅行|りょこう}に{行|い}こうと{言|い}い{出|だ}したのは、{姉|あね}でした。",
+      "target": "言い出した",
+      "en": "It was my older sister who first suggested going on a trip.",
+      "zh": "最先提議去旅行的是姊姊。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0157",
+    "zh": ["吩咐、命令", "告狀"],
+    "ex": {
+      "ja": "母に言い付けられて、弟を駅まで迎えに行きました。",
+      "furigana": "{母|はは}に{言|い}い{付|つ}けられて、{弟|おとうと}を{駅|えき}まで{迎|むか}えに{行|い}きました。",
+      "target": "言い付けられて",
+      "en": "My mother told me to, so I went to pick up my little brother at the station.",
+      "zh": "媽媽吩咐我去車站接弟弟，我就去了。"
+    },
+    "tags": ["communication", "family"],
+    "freq": 3,
+    "note": "Also 'to tell on someone' (先生に言い付ける), mainly among children."
+  },
+  {
+    "id": "n2-v-0158",
+    "zh": ["意義", "價值、重要性"],
+    "ex": {
+      "ja": "このボランティア活動には、大きな意義があると思います。",
+      "furigana": "このボランティア{活動|かつどう}には、{大|おお}きな{意義|いぎ}があると{思|おも}います。",
+      "target": "意義",
+      "en": "I think this volunteer work is truly worthwhile.",
+      "zh": "我認為這項志工活動很有意義。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Means significance or worth; for the meaning of a word Japanese uses 意味 (言葉の意味), not 意義."
+  },
+  {
+    "id": "n2-v-0159",
+    "zh": ["生氣勃勃、有活力", "栩栩如生、生動"],
+    "ex": {
+      "ja": "新しい仕事を始めてから、彼女は毎日生き生きとしています。",
+      "furigana": "{新|あたら}しい{仕事|しごと}を{始|はじ}めてから、{彼女|かのじょ}は{毎日|まいにち}{生|い}き{生|い}きとしています。",
+      "target": "生き生き",
+      "en": "Since starting her new job, she's been full of life every day.",
+      "zh": "自從開始新工作以後，她每天都充滿活力。"
+    },
+    "tags": ["describing", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0160",
+    "zh": ["突然、冷不防", "一下子就…"],
+    "ex": {
+      "ja": "いきなり後ろから声をかけられて、驚きました。",
+      "furigana": "いきなり{後|うし}ろから{声|こえ}をかけられて、{驚|おどろ}きました。",
+      "target": "いきなり",
+      "en": "Someone suddenly called out to me from behind, and it startled me.",
+      "zh": "突然有人從背後叫我，嚇了我一跳。"
+    },
+    "tags": ["describing"],
+    "freq": 1,
+    "note": "Like 突然, but stresses skipping the expected steps: いきなり本番 (straight into the real thing without practice)."
+  },
+  {
+    "id": "n2-v-0161",
+    "zh": ["幾…、好幾…", "多少…"],
+    "ex": {
+      "ja": "幾日も続いた雨が、やっとやみました。",
+      "furigana": "{幾|いく}{日|にち}も{続|つづ}いた{雨|あめ}が、やっとやみました。",
+      "target": "幾",
+      "en": "The rain that had gone on for days finally stopped.",
+      "zh": "連續下了好幾天的雨終於停了。"
+    },
+    "tags": ["numbers"],
+    "freq": 3,
+    "note": "Mostly in set words: 幾日も, 幾度も, 幾つ (usually written いくつ), 幾分."
+  },
+  {
+    "id": "n2-v-0162",
+    "zh": ["育兒、養育孩子"],
+    "ex": {
+      "ja": "最近は、育児休暇を取る男性も増えてきました。",
+      "furigana": "{最近|さいきん}は、{育児|いくじ}{休暇|きゅうか}を{取|と}る{男性|だんせい}も{増|ふ}えてきました。",
+      "target": "育児",
+      "en": "These days, more men are taking childcare leave too.",
+      "zh": "最近請育嬰假的男性也變多了。"
+    },
+    "tags": ["family", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0163",
+    "zh": ["稍微、多少", "一部分"],
+    "ex": {
+      "ja": "薬を飲んだら、痛みが幾分楽になりました。",
+      "furigana": "{薬|くすり}を{飲|の}んだら、{痛|いた}みが{幾分|いくぶん}{楽|らく}になりました。",
+      "target": "幾分",
+      "en": "After I took the medicine, the pain eased somewhat.",
+      "zh": "吃了藥之後，疼痛稍微緩和了一些。"
+    },
+    "tags": ["describing"],
+    "freq": 3,
+    "note": "A little formal; everyday equivalents are 少し and いくらか."
+  },
+  {
+    "id": "n2-v-0164",
+    "zh": ["插花（日本花道）"],
+    "ex": {
+      "ja": "母は、もう30年も生け花を習っています。",
+      "furigana": "{母|はは}は、もう30{年|ねん}も{生|い}け{花|ばな}を{習|なら}っています。",
+      "target": "生け花",
+      "en": "My mother has been studying ikebana for thirty years.",
+      "zh": "媽媽學插花已經學了三十年。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0165",
+    "zh": ["以後、今後", "（某時點）之後"],
+    "ex": {
+      "ja": "以後、このようなことがないように気をつけます。",
+      "furigana": "{以後|いご}、このようなことがないように{気|き}をつけます。",
+      "target": "以後",
+      "en": "From now on, I'll be careful that nothing like this happens again.",
+      "zh": "今後我會注意，不讓這種事再發生。"
+    },
+    "tags": ["time"],
+    "freq": 2,
+    "note": "On its own (以後気をつけます) it means 'from now on'. After a time it means 'after' (8時以後), where 以降 is more common."
+  },
+  {
+    "id": "n2-v-0166",
+    "zh": ["等於", "相等"],
+    "ex": {
+      "ja": "給料が高いことが、イコール幸せだとは限りません。",
+      "furigana": "{給料|きゅうりょう}が{高|たか}いことが、イコール{幸|しあわ}せだとは{限|かぎ}りません。",
+      "target": "イコール",
+      "en": "A high salary doesn't necessarily equal happiness.",
+      "zh": "薪水高不一定就等於幸福。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0167",
+    "zh": ["…以後、…之後", "從…起"],
+    "ex": {
+      "ja": "午後6時以降は、裏の入口をご利用ください。",
+      "furigana": "{午後|ごご}6{時|じ}{以降|いこう}は、{裏|うら}の{入口|いりぐち}をご{利用|りよう}ください。",
+      "target": "以降",
+      "en": "After 6 p.m., please use the back entrance.",
+      "zh": "下午六點以後，請從後門出入。"
+    },
+    "tags": ["time"],
+    "freq": 1,
+    "note": "Includes the starting point: 6時以降 = from 6:00 on."
+  },
+  {
+    "id": "n2-v-0168",
+    "zh": ["勇敢、英勇", "雄壯、振奮人心"],
+    "ex": {
+      "ja": "消防士たちは、燃える建物の中へ勇ましく入っていきました。",
+      "furigana": "{消防|しょうぼう}{士|し}たちは、{燃|も}える{建物|たてもの}の{中|なか}へ{勇|いさ}ましく{入|はい}っていきました。",
+      "target": "勇ましく",
+      "en": "The firefighters bravely went into the burning building.",
+      "zh": "消防員們英勇地進入了燃燒中的建築物。"
+    },
+    "tags": ["describing"],
+    "freq": 3,
+    "note": "Also for music or looks that are bold and stirring: 勇ましい音楽."
+  },
+  {
+    "id": "n2-v-0169",
+    "zh": ["衣食住", "基本生活所需"],
+    "ex": {
+      "ja": "衣食住に困らない生活ができれば、それで十分です。",
+      "furigana": "{衣食住|いしょくじゅう}に{困|こま}らない{生活|せいかつ}ができれば、それで{十分|じゅうぶん}です。",
+      "target": "衣食住",
+      "en": "As long as I never have to worry about food, clothing and a roof over my head, that's enough for me.",
+      "zh": "只要能過著不愁吃穿住的生活，那就足夠了。"
+    },
+    "tags": ["daily", "society"],
+    "freq": 3,
+    "note": "Japanese says 衣食住 (clothing, food, housing); Taiwanese usually says 食衣住行, which adds transport."
+  },
+  {
+    "id": "n2-v-0170",
+    "zh": ["一一、逐一", "（不耐煩）每次都、事事都"],
+    "ex": {
+      "ja": "そんな小さなことで、いちいち怒らないでください。",
+      "furigana": "そんな{小|ちい}さなことで、いちいち{怒|おこ}らないでください。",
+      "target": "いちいち",
+      "en": "Please don't get angry over every little thing like that.",
+      "zh": "請不要為了那種小事動不動就生氣。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Often has an annoyed tone: 'every single time, over every little thing'."
+  },
+  {
+    "id": "n2-v-0171",
+    "zh": ["姑且、暫且", "以防萬一", "大致上"],
+    "ex": {
+      "ja": "雨は降らないと思いますが、一応傘を持って行きます。",
+      "furigana": "{雨|あめ}は{降|ふ}らないと{思|おも}いますが、{一応|いちおう}{傘|かさ}を{持|も}って{行|い}きます。",
+      "target": "一応",
+      "en": "I don't think it'll rain, but I'll take an umbrella just in case.",
+      "zh": "我想應該不會下雨，不過還是帶把傘以防萬一。"
+    },
+    "tags": ["basic"],
+    "freq": 1,
+    "note": "Also softens a statement: 一応終わりました ('I've more or less finished')."
+  },
+  {
+    "id": "n2-v-0172",
+    "zh": ["更加、越發", "格外"],
+    "ex": {
+      "ja": "雨が降ったあと、寒さが一段と厳しくなりました。",
+      "furigana": "{雨|あめ}が{降|ふ}ったあと、{寒|さむ}さが{一段|いちだん}と{厳|きび}しくなりました。",
+      "target": "一段と",
+      "en": "After the rain, the cold became even more bitter.",
+      "zh": "下過雨之後，天氣變得更加寒冷了。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0173",
+    "zh": ["一流、第一流", "頂尖"],
+    "ex": {
+      "ja": "一流ホテルのサービスは、やはり違います。",
+      "furigana": "{一流|いちりゅう}ホテルのサービスは、やはり{違|ちが}います。",
+      "target": "一流",
+      "en": "The service at a top-class hotel really is something else.",
+      "zh": "一流飯店的服務果然不一樣。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0174",
+    "zh": ["前天"],
+    "ex": {
+      "ja": "一昨日お送りした資料は、ご覧いただけましたでしょうか。",
+      "furigana": "{一昨日|いっさくじつ}お{送|おく}りした{資料|しりょう}は、ご{覧|らん}いただけましたでしょうか。",
+      "target": "一昨日",
+      "en": "Have you had a chance to look at the materials I sent the day before yesterday?",
+      "zh": "前天寄給您的資料，不知道您看過了嗎？"
+    },
+    "tags": ["time"],
+    "freq": 3,
+    "note": "Formal reading of 一昨日 for business and announcements; in conversation the same kanji are read おととい (N5)."
+  },
+  {
+    "id": "n2-v-0175",
+    "zh": ["前年"],
+    "ex": {
+      "ja": "一昨年と比べると、売り上げは倍近くに増えています。",
+      "furigana": "{一昨年|いっさくねん}と{比|くら}べると、{売|う}り{上|あ}げは{倍|ばい}{近|ちか}くに{増|ふ}えています。",
+      "target": "一昨年",
+      "en": "Compared with the year before last, sales have nearly doubled.",
+      "zh": "和前年相比，營業額增加了將近一倍。"
+    },
+    "tags": ["time"],
+    "freq": 3,
+    "note": "Formal reading; in conversation it is おととし (N5). Chinese 前年 is this word, not 'last year' (去年)."
+  },
+  {
+    "id": "n2-v-0176",
+    "zh": ["一齊、同時", "全體一起"],
+    "ex": {
+      "ja": "試験終了のチャイムが鳴ると、全員が一斉にペンを置きました。",
+      "furigana": "{試験|しけん}{終了|しゅうりょう}のチャイムが{鳴|な}ると、{全員|ぜんいん}が{一斉|いっせい}にペンを{置|お}きました。",
+      "target": "一斉",
+      "en": "When the bell for the end of the exam rang, everyone put down their pens at once.",
+      "zh": "考試結束的鐘聲一響，所有人同時放下了筆。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Mostly as 一斉に (all at once) or in compounds such as 一斉送信 (sending to everyone at once)."
+  },
+  {
+    "id": "n2-v-0177",
+    "zh": ["一旦", "暫且、先（暫時）"],
+    "ex": {
+      "ja": "いったん決めたことは、最後までやり通すつもりです。",
+      "furigana": "いったん{決|き}めたことは、{最後|さいご}までやり{通|とお}すつもりです。",
+      "target": "いったん",
+      "en": "Once I've decided on something, I mean to see it through to the end.",
+      "zh": "一旦決定的事，我就打算堅持做到最後。"
+    },
+    "tags": ["time", "basic"],
+    "freq": 1,
+    "note": "Two uses: 'once (something happens)', as in Chinese 一旦, and 'for now, temporarily': いったん休憩しましょう (let's take a break for now). Chinese speakers tend to miss the second."
+  },
+  {
+    "id": "n2-v-0178",
+    "zh": ["固定、恆定", "規定的、一定的（數量、程度）"],
+    "ex": {
+      "ja": "ワインを保存する部屋は、温度を一定にしておく必要があります。",
+      "furigana": "ワインを{保存|ほぞん}する{部屋|へや}は、{温度|おんど}を{一定|いってい}にしておく{必要|ひつよう}があります。",
+      "target": "一定",
+      "en": "A room for storing wine has to be kept at a constant temperature.",
+      "zh": "存放葡萄酒的房間，必須讓溫度保持恆定。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1,
+    "en": ["fixed, constant", "regular, set (amount, period)", "a certain (degree, level)"],
+    "note": "Not Chinese 一定 'definitely': Japanese 一定 means fixed or constant (一定の温度), or 'a certain' (一定の条件). 'Definitely' is きっと or 必ず."
+  },
+  {
+    "id": "n2-v-0179",
+    "zh": ["慢走、路上小心", "（送人出門時說）早點回來"],
+    "ex": {
+      "ja": "毎朝、玄関で子どもたちに「いってらっしゃい」と声をかけます。",
+      "furigana": "{毎朝|まいあさ}、{玄関|げんかん}で{子|こ}どもたちに「いってらっしゃい」と{声|こえ}をかけます。",
+      "target": "いってらっしゃい",
+      "en": "Every morning at the front door, I call out 'Have a good day!' to my kids.",
+      "zh": "每天早上，我都會在玄關對孩子們說「路上小心」。"
+    },
+    "tags": ["greetings"],
+    "freq": 2,
+    "note": "The reply to いってきます, said to someone leaving who will come back (family, coworkers, hotel guests)."
+  },
+  {
+    "id": "n2-v-0180",
+    "zh": ["我出門了", "我走了（之後會回來）"],
+    "ex": {
+      "ja": "娘は「いってきます」と言って、元気に学校へ出かけていきました。",
+      "furigana": "{娘|むすめ}は「いってきます」と{言|い}って、{元気|げんき}に{学校|がっこう}へ{出|で}かけていきました。",
+      "target": "いってきます",
+      "en": "My daughter said 'I'm off!' and headed out to school full of energy.",
+      "zh": "女兒說了聲「我出門了」，就精神飽滿地上學去了。"
+    },
+    "tags": ["greetings"],
+    "freq": 2,
+    "note": "Said when leaving a place you will return to (home, the office); the answer is いってらっしゃい. On coming back: ただいま and おかえりなさい."
+  }
+]

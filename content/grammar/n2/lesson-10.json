@@ -1,0 +1,619 @@
+[
+  {
+    "id": "n2-g-071",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜に基づいて／〜に基づく",
+    "formation": "N + に基づいて／に基づき／に基づく N／に基づいた N",
+    "meaning": {
+      "en": "based on; on the basis of",
+      "zhHant": "根據…；以…為依據"
+    },
+    "explanation": {
+      "en": "に基づいて says that an action, a decision or a piece of work rests on something solid such as data, facts, a law, rules or experience: 調査の結果に基づいて計画を立てる ('draw up a plan based on the survey results'). Before a noun it becomes に基づく or に基づいた (事実に基づいた映画 'a film based on real events'), and に基づき is the written form used to link two clauses. It belongs to formal language: reports, rules, the news and business documents.",
+      "zhHant": "「に基づいて」表示行為、判斷或作品是以資料、事實、法律、規則、經驗等確實的東西為依據：「調査の結果に基づいて計画を立てる」（根據調查結果擬定計畫）。修飾名詞時用「に基づく」或「に基づいた」（「事実に基づいた映画」：根據真實事件改編的電影），連接前後兩個句子的書面形式是「に基づき」。屬於正式用語，常見於報告、規章、新聞和商業文件。"
+    },
+    "notes": {
+      "en": "Compare をもとに (N3): をもとに treats the source as raw material for making something new (小説をもとに映画を作る), while に基づいて treats it as a standard you must not stray from (法律に基づいて判断する); with data or facts either works. It is not used for a source of information: 'according to the forecast' is 天気予報によると, never に基づくと. Chinese 根據 covers both ideas, so check which one you mean; in casual talk, をもとに is more common.",
+      "zhHant": "請和 N3 的「をもとに」比較：「をもとに」把來源當成創作新東西的素材（「小説をもとに映画を作る」），「に基づいて」則把它當成不能偏離的標準（「法律に基づいて判断する」）；資料或事實兩者都能用。表示消息來源時不能用：『根據天氣預報』要說「天気予報によると」，不能說「に基づくと」。中文的『根據』兩種意思都有，要分清楚；日常對話多用「をもとに」。"
+    },
+    "keys": ["に基づ(いて|いた|き|く)"],
+    "examples": [
+      {
+        "ja": "去年の調査結果に基づき、このグラフを作成しました。",
+        "furigana": "{去年|きょねん}の{調査|ちょうさ}{結果|けっか}に{基|もと}づき、このグラフを{作成|さくせい}しました。",
+        "en": "I made this graph based on the results of last year's survey.",
+        "zhHant": "我根據去年的調查結果，製作了這張圖表。"
+      },
+      {
+        "ja": "この映画は、実際に起きた事件に基づいています。",
+        "furigana": "この{映画|えいが}は、{実際|じっさい}に{起|お}きた{事件|じけん}に{基|もと}づいています。",
+        "en": "This film is based on an incident that really happened.",
+        "zhHant": "這部電影是根據真實發生的事件改編的。"
+      },
+      {
+        "ja": "アンケートに基づく改善案を、来週の会議で発表します。",
+        "furigana": "アンケートに{基|もと}づく{改善案|かいぜんあん}を、{来週|らいしゅう}の{会議|かいぎ}で{発表|はっぴょう}します。",
+        "en": "At next week's meeting we'll present ideas for improvement based on the questionnaire.",
+        "zhHant": "我們會在下週的會議上，發表根據問卷結果提出的改善方案。"
+      },
+      {
+        "ja": "その意見は、何かデータに基づいているんですか。",
+        "furigana": "その{意見|いけん}は、{何|なに}かデータに{基|もと}づいているんですか。",
+        "en": "Is that opinion based on any actual data?",
+        "zhHant": "那個意見是根據什麼數據提出的嗎？"
+      }
+    ],
+    "similar": ["n3-g-102", "n2-g-072", "n3-g-099", "n4-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この報告書は、実際のデータに（　）書かれています。",
+        "furigana": "この{報告書|ほうこくしょ}は、{実際|じっさい}のデータに（　）{書|か}かれています。",
+        "options": ["{基|もと}づく", "{基|もと}づいた", "{基|もと}づいて", "{基|もと}づけば"],
+        "answer": 2,
+        "en": "This report is written on the basis of real data.",
+        "zhHant": "這份報告是根據實際數據寫成的。"
+      },
+      {
+        "kind": "form",
+        "ja": "この小説は、作者自身の経験（　）書かれたそうです。",
+        "furigana": "この{小説|しょうせつ}は、{作者|さくしゃ}{自身|じしん}の{経験|けいけん}（　）{書|か}かれたそうです。",
+        "options": ["に{比|くら}べて", "に{基|もと}づいて", "にかわって", "のついでに"],
+        "answer": 1,
+        "en": "I hear this novel was written based on the author's own experiences.",
+        "zhHant": "聽說這本小說是根據作者自己的親身經歷寫成的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{計画|けいかく}は、",
+        "pieces": ["{専門家|せんもんか}の", "{意見|いけん}に", "{基|もと}づいて", "{立|た}てられた"],
+        "suffix": "ものです。",
+        "en": "This plan was drawn up based on the opinions of experts.",
+        "zhHant": "這個計畫是根據專家的意見擬定的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-072",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜に沿って／〜に沿う",
+    "formation": "N + に沿って／に沿い／に沿う N／に沿った N",
+    "meaning": {
+      "en": "along; in line with; following",
+      "zhHant": "沿著…；按照…；符合…"
+    },
+    "explanation": {
+      "en": "に沿って has two uses. After something long such as a river, a road or a coast, it means 'along': 川に沿って桜が咲いている ('cherry trees are blooming along the river'). After a plan, a policy, a manual or someone's wishes, it means acting in line with it without going off course: マニュアルに沿って作業する ('work following the manual'). Before a noun it becomes に沿う or に沿った: お客様の希望に沿ったプラン ('a plan that matches the customer's wishes').",
+      "zhHant": "「に沿って」有兩種用法。前面是河川、道路、海岸等長條狀的東西時，意思是『沿著』：「川に沿って桜が咲いている」（櫻花沿著河邊盛開）。前面是計畫、方針、手冊或別人的希望時，表示照著它進行、不偏離方向：「マニュアルに沿って作業する」（按照手冊作業）。修飾名詞時用「に沿う」或「に沿った」：「お客様の希望に沿ったプラン」（符合顧客需求的方案）。"
+    },
+    "notes": {
+      "en": "Compare に基づいて: に基づいて names the grounds for a judgement (data, a law), while に沿って means keeping to a line, a plan or an expectation; とおりに (N3) stresses doing something exactly as shown, and に沿って is looser. In business you will hear ご期待に沿えるよう努力します ('we will do our best to meet your expectations') and the polite refusal ご希望に沿えず申し訳ありません, with the potential form 沿える. Chinese 沿著 only covers the first use; for the second think 按照 or 符合, which is also the more formal one.",
+      "zhHant": "請和「に基づいて」比較：「に基づいて」指出判斷的依據（資料、法律），「に沿って」則是順著某條線、計畫或期待走；N3 的「とおりに」強調完全照著做，「に沿って」比較寬鬆。商務場合常聽到「ご期待に沿えるよう努力します」（我們會努力不辜負您的期待），以及用可能形「沿える」委婉拒絕的「ご希望に沿えず申し訳ありません」。中文的『沿著』只對應第一種用法，第二種請理解為『按照』或『符合』，語氣也比較正式。"
+    },
+    "keys": ["に沿(って|った|う|い)"],
+    "examples": [
+      {
+        "ja": "川に沿って、桜の木がずっと続いています。",
+        "furigana": "{川|かわ}に{沿|そ}って、{桜|さくら}の{木|き}がずっと{続|つづ}いています。",
+        "en": "Cherry trees stretch all the way along the river.",
+        "zhHant": "沿著河邊，櫻花樹一路延伸下去。"
+      },
+      {
+        "ja": "会議は、事前にお配りした資料に沿って進めます。",
+        "furigana": "{会議|かいぎ}は、{事前|じぜん}にお{配|くば}りした{資料|しりょう}に{沿|そ}って{進|すす}めます。",
+        "en": "We'll run the meeting following the materials we handed out beforehand.",
+        "zhHant": "會議將按照事先發給各位的資料進行。"
+      },
+      {
+        "ja": "お客様のご希望に沿ったプランをご提案いたします。",
+        "furigana": "お{客様|きゃくさま}のご{希望|きぼう}に{沿|そ}ったプランをご{提案|ていあん}いたします。",
+        "en": "We'll propose a plan that matches your wishes.",
+        "zhHant": "我們會提出符合您需求的方案。"
+      },
+      {
+        "ja": "この道に沿って行けば、駅に出られますか。",
+        "furigana": "この{道|みち}に{沿|そ}って{行|い}けば、{駅|えき}に{出|で}られますか。",
+        "en": "If I follow this road, will I come out at the station?",
+        "zhHant": "沿著這條路走，就能走到車站嗎？"
+      }
+    ],
+    "similar": ["n2-g-071", "n3-g-073", "n3-g-099", "n2-g-083"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この線に（　）紙を切ってください。",
+        "furigana": "この{線|せん}に（　）{紙|かみ}を{切|き}ってください。",
+        "options": ["{沿|そ}う", "{沿|そ}った", "{沿|そ}えば", "{沿|そ}って"],
+        "answer": 3,
+        "en": "Please cut the paper along this line.",
+        "zhHant": "請沿著這條線把紙剪開。"
+      },
+      {
+        "kind": "form",
+        "ja": "海岸（　）歩くと、とても気持ちがいいですよ。",
+        "furigana": "{海岸|かいがん}（　）{歩|ある}くと、とても{気持|きも}ちがいいですよ。",
+        "options": ["に{基|もと}づいて", "に{沿|そ}って", "を{除|のぞ}いて", "をもって"],
+        "answer": 1,
+        "en": "Walking along the coast feels really nice.",
+        "zhHant": "沿著海岸散步，感覺非常舒服喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "会社の新しい方針（　）、仕事の進め方を変えることになった。",
+        "furigana": "{会社|かいしゃ}の{新|あたら}しい{方針|ほうしん}（　）、{仕事|しごと}の{進|すす}め{方|かた}を{変|か}えることになった。",
+        "options": ["をこめて", "を{除|のぞ}いて", "に{沿|そ}って", "のついでに"],
+        "answer": 2,
+        "en": "In line with the company's new policy, we're changing the way we work.",
+        "zhHant": "按照公司的新方針，我們要改變工作的進行方式。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{利用者|りようしゃ}の",
+        "pieces": ["{声|こえ}に", "{沿|そ}った", "サービスを", "{目指|めざ}して"],
+        "suffix": "います。",
+        "en": "We aim to offer services that reflect what our users tell us.",
+        "zhHant": "我們致力於提供符合使用者心聲的服務。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-073",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜をもって",
+    "formation": "N + をもって（さらに丁寧：をもちまして）",
+    "meaning": {
+      "en": "with, by means of; as of (a cut-off point)",
+      "zhHant": "以…；憑…；於…（為止）"
+    },
+    "explanation": {
+      "en": "をもって is a ceremonial way of saying で. It marks the means: 書面をもってお知らせします ('we will inform you in writing'). It also marks the point at which something stops: 十日をもって締め切ります ('applications close on the 10th'). In speeches and announcements the even politer をもちまして is used, as in これをもちまして、本日の会を終了いたします ('this concludes today's event').",
+      "zhHant": "「をもって」是「で」的鄭重說法。可以表示手段：「書面をもってお知らせします」（將以書面通知）；也可以表示某件事停止的時間點：「十日をもって締め切ります」（受理至十號截止）。在致詞或廣播中常用更客氣的「をもちまして」，例如「これをもちまして、本日の会を終了いたします」（今天的活動到此結束）。"
+    },
+    "notes": {
+      "en": "It is very formal (notices, ceremonies, official letters, the end of a meeting); in everyday talk just use で (メールで連絡する, 今日で終わり). The time use marks a cut-off and mostly goes with endings such as 終了, 閉店, 締め切る and 退職. Don't confuse it with 持って ('carrying', as in 傘を持って出かける), although the same もって lives on in set phrases like 身をもって知る ('learn first-hand') and 自信をもって ('with confidence'). Chinese 以… or 於…為止 fits well.",
+      "zhHant": "語氣非常鄭重（公告、典禮、正式信函、會議結尾），日常對話直接用「で」就好（「メールで連絡する」「今日で終わり」）。表示時間時是一個分界點，多半和「終了」「閉店」「締め切る」「退職」等結束的詞搭配。不要和表示『拿著』的「持って」搞混（「傘を持って出かける」），不過同樣的「もって」也保留在「身をもって知る」（親身體會）、「自信をもって」（有自信地）等固定說法中。中文的『以…』或『於…為止』很接近。"
+    },
+    "keys": ["をもって", "をもちまして"],
+    "examples": [
+      {
+        "ja": "参加の申し込みは、十日の午後五時をもって締め切ります。",
+        "furigana": "{参加|さんか}の{申|もう}し{込|こ}みは、{十日|とおか}の{午後|ごご}{五時|ごじ}をもって{締|し}め{切|き}ります。",
+        "en": "Applications to take part close at 5 p.m. on the 10th.",
+        "zhHant": "參加報名將於十號下午五點截止。"
+      },
+      {
+        "ja": "試験の結果は、後日書面をもってお知らせします。",
+        "furigana": "{試験|しけん}の{結果|けっか}は、{後日|ごじつ}{書面|しょめん}をもってお{知|し}らせします。",
+        "en": "We will inform you of the exam results in writing at a later date.",
+        "zhHant": "考試結果將於日後以書面通知。"
+      },
+      {
+        "ja": "新しく入った三名を、温かい拍手をもってお迎えください。",
+        "furigana": "{新|あたら}しく{入|はい}った{三名|さんめい}を、{温|あたた}かい{拍手|はくしゅ}をもってお{迎|むか}えください。",
+        "en": "Please welcome our three new members with a warm round of applause.",
+        "zhHant": "讓我們以熱烈的掌聲歡迎三位新成員。"
+      },
+      {
+        "ja": "これをもちまして、本日の説明会を終了いたします。",
+        "furigana": "これをもちまして、{本日|ほんじつ}の{説明会|せつめいかい}を{終了|しゅうりょう}いたします。",
+        "en": "This concludes today's information session.",
+        "zhHant": "今天的說明會到此結束。"
+      }
+    ],
+    "similar": ["n3-g-025", "n2-g-127", "n3-g-101"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "本日の受付は、午後六時（　）終了いたします。",
+        "furigana": "{本日|ほんじつ}の{受付|うけつけ}は、{午後|ごご}{六時|ろくじ}（　）{終了|しゅうりょう}いたします。",
+        "options": ["をこめて", "をもって", "に{沿|そ}って", "を{頼|たよ}りに"],
+        "answer": 1,
+        "en": "Reception closes at 6 p.m. today.",
+        "zhHant": "今天的受理時間到下午六點為止。"
+      },
+      {
+        "kind": "form",
+        "ja": "以上（　）、本日の会議を終わります。",
+        "furigana": "{以上|いじょう}（　）、{本日|ほんじつ}の{会議|かいぎ}を{終|お}わります。",
+        "options": ["を{除|のぞ}きまして", "に{基|もと}づきまして", "をもちまして", "をこめまして"],
+        "answer": 2,
+        "en": "With that, we'll close today's meeting.",
+        "zhHant": "以上，今天的會議到此結束。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}は、",
+        "pieces": ["{今月末|こんげつまつ}", "を", "もって", "{閉店|へいてん}"],
+        "suffix": "いたします。",
+        "en": "This shop will close for good at the end of this month.",
+        "zhHant": "本店將於本月底停止營業。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-074",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜を契機に（して）",
+    "formation": "N + を契機に（して）／を契機として；V普通形 + の + を契機に",
+    "meaning": {
+      "en": "taking … as an opportunity; with … as a turning point",
+      "zhHant": "以…為契機；以…為轉機"
+    },
+    "explanation": {
+      "en": "を契機に names an event that became the turning point for a new start or a change: 留学を契機に、環境問題に関心を持つようになった ('studying abroad got me interested in environmental issues'). The second half is a beginning, a decision or a development, in one person's life or in society. A verb takes の first (駅ができたのを契機に), and を契機として is a stiffer variant.",
+      "zhHant": "「を契機に」表示某件事成為新開始或變化的轉捩點：「留学を契機に、環境問題に関心を持つようになった」（以留學為契機，開始關心環境問題）。後半句是開始、決定或發展，可以是個人的人生，也可以是社會的變化。前面是動詞時先加「の」（「駅ができたのを契機に」），「を契機として」是更生硬的說法。"
+    },
+    "notes": {
+      "en": "It means the same as をきっかけに (N3) but is formal and written (the news, reports, speeches, company histories); when chatting with a friend about how you got into a hobby, use きっかけ. Like きっかけ, it is not for a simple cause and its direct result (✗ 台風を契機に電車が止まった → 台風で電車が止まった). Note the particles: を契機に, but が契機となって. The Chinese word 契機 is just as formal, so here the feel carries over well.",
+      "zhHant": "意思和 N3 的「をきっかけに」相同，但屬於正式的書面語（新聞、報告、致詞、公司沿革），和朋友聊自己怎麼開始某個嗜好時，用「きっかけ」就好。和「きっかけ」一樣，不能用在單純的原因和直接結果上（✗「台風を契機に電車が止まった」→「台風で電車が止まった」）。注意助詞：「を契機に」，但「が契機となって」。中文的『契機』同樣是正式的詞，所以語感很接近。"
+    },
+    "keys": ["を契機(に|として)"],
+    "examples": [
+      {
+        "ja": "父は病気を契機に、たばこをやめました。",
+        "furigana": "{父|ちち}は{病気|びょうき}を{契機|けいき}に、たばこをやめました。",
+        "en": "My father's illness was what made him quit smoking.",
+        "zhHant": "父親以那次生病為契機，把菸戒掉了。"
+      },
+      {
+        "ja": "留学を契機に、環境問題に関心を持つようになりました。",
+        "furigana": "{留学|りゅうがく}を{契機|けいき}に、{環境|かんきょう}{問題|もんだい}に{関心|かんしん}を{持|も}つようになりました。",
+        "en": "Studying abroad is what got me interested in environmental issues.",
+        "zhHant": "以留學為契機，我開始關心環境問題。"
+      },
+      {
+        "ja": "今回の事故を契機として、会社全体で安全対策が見直されました。",
+        "furigana": "{今回|こんかい}の{事故|じこ}を{契機|けいき}として、{会社|かいしゃ}{全体|ぜんたい}で{安全|あんぜん}{対策|たいさく}が{見直|みなお}されました。",
+        "en": "Following this accident, safety measures were reviewed across the whole company.",
+        "zhHant": "以這次的事故為契機，全公司重新檢討了安全對策。"
+      },
+      {
+        "ja": "新しい駅ができたのを契機に、この辺りには若い家族が増えてきました。",
+        "furigana": "{新|あたら}しい{駅|えき}ができたのを{契機|けいき}に、この{辺|あた}りには{若|わか}い{家族|かぞく}が{増|ふ}えてきました。",
+        "en": "Since the new station opened, more and more young families have moved to this area.",
+        "zhHant": "以新車站落成為契機，這一帶的年輕家庭越來越多了。"
+      }
+    ],
+    "similar": ["n3-g-028", "n2-g-008", "n3-g-006"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "結婚（　）、彼女は仕事をやめて田舎に帰った。",
+        "furigana": "{結婚|けっこん}（　）、{彼女|かのじょ}は{仕事|しごと}をやめて{田舎|いなか}に{帰|かえ}った。",
+        "options": ["を{除|のぞ}いて", "に{反|はん}して", "を{契機|けいき}に", "をこめて"],
+        "answer": 2,
+        "en": "When she got married, she took the chance to quit her job and move back to the countryside.",
+        "zhHant": "她以結婚為契機，辭掉工作回到了鄉下。"
+      },
+      {
+        "kind": "form",
+        "ja": "近くに大きな工場が（　）を契機に、町の人口は増え始めた。",
+        "furigana": "{近|ちか}くに{大|おお}きな{工場|こうじょう}が（　）を{契機|けいき}に、{町|まち}の{人口|じんこう}は{増|ふ}え{始|はじ}めた。",
+        "options": ["できた", "できて", "できたの", "できたり"],
+        "answer": 2,
+        "en": "After a large factory was built nearby, the town's population began to grow.",
+        "zhHant": "以附近蓋了一座大工廠為契機，鎮上的人口開始增加。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{大学|だいがく}を",
+        "pieces": ["{卒業|そつぎょう}した", "の", "を", "{契機|けいき}に"],
+        "suffix": "、{一人|ひとり}{暮|ぐ}らしを{始|はじ}めた。",
+        "en": "When he graduated from university, he took the chance to start living on his own.",
+        "zhHant": "他以大學畢業為契機，開始一個人生活。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-075",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜を頼りに",
+    "formation": "N + を頼りに（して）",
+    "meaning": {
+      "en": "relying on; guided by; with the help of",
+      "zhHant": "依靠…；靠著…；憑著…"
+    },
+    "explanation": {
+      "en": "を頼りに says you manage to do something by depending on one thing, usually when you have little else to go on: 古い地図を頼りに村を訪ねた ('I found the village with only an old map to guide me'). The noun is often a clue, a light, a memory, a person or a small source of income. を頼りにして means the same.",
+      "zhHant": "「を頼りに」表示在沒有其他依靠的情況下，靠著某樣東西來做某事：「古い地図を頼りに村を訪ねた」（靠著一張舊地圖找到了那個村子）。前面的名詞常是線索、光、記憶、人或微薄的收入等。「を頼りにして」意思相同。"
+    },
+    "notes": {
+      "en": "Watch the particle: the verb 頼る takes に (兄に頼る), but this pattern takes を (兄を頼りに上京した). Compare をもとに (N3), which is material you build something from; を頼りに is something you lean on to find your way or to get by. On its own, 頼りにする means 'count on someone': 君を頼りにしているよ. It is neutral and found in speech, writing and stories; Chinese 靠著 or 憑著 is a close match.",
+      "zhHant": "注意助詞：動詞「頼る」用「に」（「兄に頼る」），這個句型卻用「を」（「兄を頼りに上京した」）。請和 N3 的「をもとに」比較：「をもとに」是製作東西的素材，「を頼りに」則是用來找路或維持生活的依靠。單獨的「頼りにする」是『倚重、信賴某人』的意思：「君を頼りにしているよ」。語氣中性，口語、書面和故事中都會用；中文的『靠著』『憑著』很接近。"
+    },
+    "keys": ["を頼りに"],
+    "examples": [
+      {
+        "ja": "古い地図を頼りに、祖父が生まれた村を訪ねました。",
+        "furigana": "{古|ふる}い{地図|ちず}を{頼|たよ}りに、{祖父|そふ}が{生|う}まれた{村|むら}を{訪|たず}ねました。",
+        "en": "Guided by an old map, I visited the village where my grandfather was born.",
+        "zhHant": "我靠著一張舊地圖，找到了祖父出生的村子。"
+      },
+      {
+        "ja": "月の明かりを頼りに、暗い山道を下りました。",
+        "furigana": "{月|つき}の{明|あ}かりを{頼|たよ}りに、{暗|くら}い{山道|やまみち}を{下|お}りました。",
+        "en": "We made our way down the dark mountain path by the light of the moon.",
+        "zhHant": "我們靠著月光，走下了昏暗的山路。"
+      },
+      {
+        "ja": "彼女は知り合いを頼りに、一人で東京に出てきたそうです。",
+        "furigana": "{彼女|かのじょ}は{知|し}り{合|あ}いを{頼|たよ}りに、{一人|ひとり}で{東京|とうきょう}に{出|で}てきたそうです。",
+        "en": "I hear she came to Tokyo on her own, counting on an acquaintance there.",
+        "zhHant": "聽說她是投靠一個熟人，一個人來到東京的。"
+      },
+      {
+        "ja": "何を頼りに、この店を見つけたんですか。",
+        "furigana": "{何|なに}を{頼|たよ}りに、この{店|みせ}を{見|み}つけたんですか。",
+        "en": "What did you go on to find this shop?",
+        "zhHant": "你是靠什麼線索找到這家店的？"
+      }
+    ],
+    "similar": ["n3-g-102", "n2-g-071", "n2-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "昔の記憶（　）、子どもの頃に遊んだ公園を探した。",
+        "furigana": "{昔|むかし}の{記憶|きおく}（　）、{子|こ}どもの{頃|ころ}に{遊|あそ}んだ{公園|こうえん}を{探|さが}した。",
+        "options": ["を{除|のぞ}いて", "を{頼|たよ}りに", "をこめて", "を{問|と}わず"],
+        "answer": 1,
+        "en": "Going by old memories, I looked for the park where I used to play as a child.",
+        "zhHant": "我憑著以前的記憶，尋找小時候玩過的公園。"
+      },
+      {
+        "kind": "particle",
+        "ja": "東京に住む兄（　）頼りに、田舎から出てきた。",
+        "furigana": "{東京|とうきょう}に{住|す}む{兄|あに}（　）{頼|たよ}りに、{田舎|いなか}から{出|で}てきた。",
+        "options": ["に", "が", "を", "で"],
+        "answer": 2,
+        "en": "I came up from the countryside, counting on my older brother who lives in Tokyo.",
+        "zhHant": "我投靠住在東京的哥哥，從鄉下來到了這裡。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{友人|ゆうじん}に",
+        "pieces": ["{教|おし}えて", "もらった", "{住所|じゅうしょ}を", "{頼|たよ}りに"],
+        "suffix": "、その{店|みせ}を{探|さが}した。",
+        "en": "I looked for the shop using the address a friend had given me.",
+        "zhHant": "我靠著朋友告訴我的地址，去找那家店。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-076",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜を除いて（は）",
+    "formation": "N + を除いて（は）／を除き／を除く N",
+    "meaning": {
+      "en": "except (for); excluding",
+      "zhHant": "除了…以外；…除外"
+    },
+    "explanation": {
+      "en": "を除いて takes one item out of a group and says that everything else is covered: 月曜日を除いて毎日開いている ('open every day except Monday'). を除いては is often followed by a negative: 彼を除いては、誰も知らない ('nobody but him knows'). In notices and forecasts, を除き and を除く + noun are common: 一部の地域を除き, 祝日を除く平日 ('weekdays, excluding public holidays').",
+      "zhHant": "「を除いて」把某個項目從整體中排除，表示其餘全都適用：「月曜日を除いて毎日開いている」（除了星期一以外每天都開）。「を除いては」後面常接否定：「彼を除いては、誰も知らない」（除了他以外沒有人知道）。公告或氣象預報中常用「を除き」和「を除く＋名詞」：「一部の地域を除き」「祝日を除く平日」（國定假日以外的平日）。"
+    },
+    "notes": {
+      "en": "It is a formal version of 以外; in conversation 月曜日以外 is more usual. Chinese speakers take care: 除了…以外 can also mean 'besides, in addition to' (除了英文以外，我還會說法文), but を除いて only means 'except'; for 'in addition to', use に加えて (N3) or のほかに. Compare は別として, which sets something aside to be dealt with separately rather than leaving it out of a count. It is common in notices, rules, forecasts and business writing.",
+      "zhHant": "是「以外」的正式說法，日常對話多說「月曜日以外」。請中文母語者特別注意：中文的『除了…以外』還有『除此之外還…』的意思（除了英文以外，我還會說法文），但「を除いて」只表示『排除』；要說『除此之外還…』，請用 N3 的「に加えて」或「のほかに」。請和「は別として」比較，後者是把某件事先放一邊另外處理，而不是從計算中排除。常見於公告、規章、氣象預報和商業文書。"
+    },
+    "keys": ["を除(いて(は)?|き|く)"],
+    "examples": [
+      {
+        "ja": "この図書館は、月曜日を除いて毎日開いています。",
+        "furigana": "この{図書館|としょかん}は、{月曜日|げつようび}を{除|のぞ}いて{毎日|まいにち}{開|あ}いています。",
+        "en": "This library is open every day except Monday.",
+        "zhHant": "這間圖書館除了星期一以外，每天都開放。"
+      },
+      {
+        "ja": "明日は一部の地域を除き、全国的に晴れるでしょう。",
+        "furigana": "{明日|あす}は{一部|いちぶ}の{地域|ちいき}を{除|のぞ}き、{全国的|ぜんこくてき}に{晴|は}れるでしょう。",
+        "en": "Tomorrow will be sunny across the country, except in some areas.",
+        "zhHant": "明天除了部分地區以外，全國各地都會是晴天。"
+      },
+      {
+        "ja": "田中さんを除いては、まだ誰もこのことを知りません。",
+        "furigana": "{田中|たなか}さんを{除|のぞ}いては、まだ{誰|だれ}もこのことを{知|し}りません。",
+        "en": "Apart from Mr. Tanaka, nobody knows about this yet.",
+        "zhHant": "除了田中先生以外，還沒有任何人知道這件事。"
+      },
+      {
+        "ja": "土日を除いて、何日ぐらいで届きますか。",
+        "furigana": "{土日|どにち}を{除|のぞ}いて、{何日|なんにち}ぐらいで{届|とど}きますか。",
+        "en": "Not counting weekends, how many days will it take to arrive?",
+        "zhHant": "不算週末的話，大概幾天會送到？"
+      }
+    ],
+    "similar": ["n2-g-068", "n3-g-048", "n2-g-066"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この店は年末年始（　）、一年中休まずに営業しています。",
+        "furigana": "この{店|みせ}は{年末年始|ねんまつねんし}（　）、{一年中|いちねんじゅう}{休|やす}まずに{営業|えいぎょう}しています。",
+        "options": ["を{除|のぞ}いて", "に{沿|そ}って", "をこめて", "を{頼|たよ}りに"],
+        "answer": 0,
+        "en": "This shop is open all year round, except over the New Year holidays.",
+        "zhHant": "這家店除了年底年初以外，一整年都照常營業。"
+      },
+      {
+        "kind": "form",
+        "ja": "一部の商品を（　）、今日はすべて三割引きです。",
+        "furigana": "{一部|いちぶ}の{商品|しょうひん}を（　）、{今日|きょう}はすべて{三割引|さんわりび}きです。",
+        "options": ["{除|のぞ}いた", "{除|のぞ}く", "{除|のぞ}かない", "{除|のぞ}いて"],
+        "answer": 3,
+        "en": "Except for a few items, everything is 30% off today.",
+        "zhHant": "除了部分商品以外，今天全部打七折。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は",
+        "pieces": ["{出張中|しゅっちょうちゅう}の", "{部長|ぶちょう}", "を", "{除|のぞ}いて"],
+        "suffix": "、{全員|ぜんいん}が{会議|かいぎ}に{出席|しゅっせき}した。",
+        "en": "Today everyone attended the meeting except the department manager, who is away on business.",
+        "zhHant": "今天除了出差中的部長以外，全員都出席了會議。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-077",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜をこめて",
+    "formation": "N + をこめて／をこめた N",
+    "meaning": {
+      "en": "with (a feeling); putting … into",
+      "zhHant": "滿懷…；傾注…；帶著…的心意"
+    },
+    "explanation": {
+      "en": "をこめて says you put a feeling, a wish or effort into what you do or make: 感謝の気持ちをこめて手紙を書いた ('I wrote the letter full of gratitude'). Typical nouns are 心, 愛, 感謝, 願い, 思い and 祈り. Before a noun it becomes をこめた: 心をこめた料理 ('food made with love'). The kanji is 込めて, but kana is common.",
+      "zhHant": "「をこめて」表示把感情、心願或心力投入到所做或所製作的東西中：「感謝の気持ちをこめて手紙を書いた」（滿懷感謝寫了這封信）。常見的名詞有「心」「愛」「感謝」「願い」「思い」「祈り」。修飾名詞時用「をこめた」：「心をこめた料理」（用心做的料理）。漢字寫作「込めて」，但也常寫成假名。"
+    },
+    "notes": {
+      "en": "Only feelings and effort can be 'put in'; for real ingredients use 入れる (✗ 砂糖をこめる). English 'with' is a trap: 'with love' is 愛をこめて, but 'with a pen' is ペンで and 'with a friend' is 友達と. The intransitive partner is こもる: 心のこもったプレゼント ('a heartfelt present'). It is neutral to slightly literary and very common in letters, speeches, songs and advertising; Chinese 滿懷… or 帶著…的心意 is a good match.",
+      "zhHant": "只有感情或心力可以「こめる」；放入實際的材料要用「入れる」（✗「砂糖をこめる」）。英文的 with 容易混淆：『滿懷愛意』是「愛をこめて」，但『用筆』是「ペンで」，『和朋友』是「友達と」。對應的自動詞是「こもる」：「心のこもったプレゼント」（充滿心意的禮物）。語氣中性或稍帶文學性，常見於書信、致詞、歌詞和廣告；中文的『滿懷…』『帶著…的心意』很接近。"
+    },
+    "keys": ["をこめ(て|た)"],
+    "examples": [
+      {
+        "ja": "母の誕生日に、感謝の気持ちをこめて手紙を書きました。",
+        "furigana": "{母|はは}の{誕生日|たんじょうび}に、{感謝|かんしゃ}の{気持|きも}ちをこめて{手紙|てがみ}を{書|か}きました。",
+        "en": "For my mother's birthday, I wrote her a letter full of gratitude.",
+        "zhHant": "媽媽生日時，我滿懷感謝地寫了一封信給她。"
+      },
+      {
+        "ja": "このパンは、職人が一つ一つ心をこめて焼いています。",
+        "furigana": "このパンは、{職人|しょくにん}が{一|ひと}つ{一|ひと}つ{心|こころ}をこめて{焼|や}いています。",
+        "en": "Our bakers put their heart into baking each of these loaves.",
+        "zhHant": "這些麵包都是師傅一個一個用心烤出來的。"
+      },
+      {
+        "ja": "平和への願いをこめて、子どもたちが歌を歌いました。",
+        "furigana": "{平和|へいわ}への{願|ねが}いをこめて、{子|こ}どもたちが{歌|うた}を{歌|うた}いました。",
+        "en": "The children sang a song, putting into it their wish for peace.",
+        "zhHant": "孩子們懷著對和平的祈願，唱了一首歌。"
+      },
+      {
+        "ja": "この絵には、どんな思いをこめたんですか。",
+        "furigana": "この{絵|え}には、どんな{思|おも}いをこめたんですか。",
+        "en": "What feelings did you put into this painting?",
+        "zhHant": "你在這幅畫裡傾注了什麼樣的心意？"
+      }
+    ],
+    "similar": ["n2-g-073"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "お世話になった先輩に、お礼の気持ち（　）プレゼントを贈った。",
+        "furigana": "お{世話|せわ}になった{先輩|せんぱい}に、お{礼|れい}の{気持|きも}ち（　）プレゼントを{贈|おく}った。",
+        "options": ["を{頼|たよ}りに", "を{除|のぞ}いて", "に{反|はん}して", "をこめて"],
+        "answer": 3,
+        "en": "We gave a present to a senior colleague who had helped us so much, to say thank you.",
+        "zhHant": "我們懷著感謝的心意，送了禮物給照顧過我們的前輩。"
+      },
+      {
+        "kind": "form",
+        "ja": "祖母が心を（　）編んでくれたセーターは、今でも大切にしている。",
+        "furigana": "{祖母|そぼ}が{心|こころ}を（　）{編|あ}んでくれたセーターは、{今|いま}でも{大切|たいせつ}にしている。",
+        "options": ["こめた", "こもって", "こめて", "こめる"],
+        "answer": 2,
+        "en": "I still treasure the sweater my grandmother lovingly knitted for me.",
+        "zhHant": "奶奶用心為我織的毛衣，我到現在都還很珍惜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{母|はは}が",
+        "pieces": ["{心|こころ}を", "こめて", "{作|つく}った", "{料理|りょうり}"],
+        "suffix": "は、どれもおいしい。",
+        "en": "Everything my mother cooks with love is delicious.",
+        "zhHant": "媽媽用心做的料理，每一道都很好吃。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-078",
+    "level": "N2",
+    "lesson": 10,
+    "pattern": "〜に反して／〜に反する",
+    "formation": "N + に反して／に反し／に反する N／に反した N",
+    "meaning": {
+      "en": "contrary to; against",
+      "zhHant": "與…相反；違反…"
+    },
+    "explanation": {
+      "en": "に反して has two uses. After words like 予想, 期待 and 予報, it says the result turned out the opposite of what was expected: 予想に反して、新人が優勝した ('contrary to expectations, a newcomer won'). After 規則, 法律 or 意思, it means going against a rule or someone's will: 法律に反する行為 ('an act that breaks the law'). Before a noun it becomes に反する or に反した, and に反し is the written form used to link two clauses.",
+      "zhHant": "「に反して」有兩種用法。接在「予想」「期待」「予報」等詞後面，表示結果和預期相反：「予想に反して、新人が優勝した」（出乎預料，新人奪得了冠軍）。接在「規則」「法律」「意思」等詞後面，表示違反規則或違背某人的意願：「法律に反する行為」（違法的行為）。修飾名詞時用「に反する」或「に反した」，連接前後兩個句子的書面形式是「に反し」。"
+    },
+    "notes": {
+      "en": "Compare にもかかわらず (N3): にもかかわらず follows a fact (雨にもかかわらず 'despite the rain'), while に反して follows an expectation or a rule, so ✗ 雨に反して. It is the opposite of に沿って: 期待に沿う ('meet expectations') vs 期待に反する ('go against them'). It is formal and typical of the news and reports; in conversation say 予想と違って or 思ったより. Chinese 違反 matches only the rule use; for the expectation use, think 與…相反 or 出乎…意料.",
+      "zhHant": "請和 N3 的「にもかかわらず」比較：「にもかかわらず」接在事實後面（「雨にもかかわらず」：儘管下雨），「に反して」則接在預期或規則後面，所以不能說「雨に反して」。它和「に沿って」意思相反：「期待に沿う」（符合期待）對「期待に反する」（與期待相反）。語氣正式，常見於新聞和報告；日常對話多說「予想と違って」或「思ったより」。中文的『違反』只對應規則的用法，預期的用法請理解為『與…相反』或『出乎…意料』。"
+    },
+    "keys": ["に反(して|し|する|した)"],
+    "examples": [
+      {
+        "ja": "みんなの予想に反して、新人の選手が優勝しました。",
+        "furigana": "みんなの{予想|よそう}に{反|はん}して、{新人|しんじん}の{選手|せんしゅ}が{優勝|ゆうしょう}しました。",
+        "en": "Against everyone's expectations, a rookie won the championship.",
+        "zhHant": "出乎大家的預料，一名新人選手拿下了冠軍。"
+      },
+      {
+        "ja": "期待に反し、新商品の売り上げはあまり伸びなかった。",
+        "furigana": "{期待|きたい}に{反|はん}し、{新|しん}{商品|しょうひん}の{売|う}り{上|あ}げはあまり{伸|の}びなかった。",
+        "en": "Contrary to expectations, sales of the new product didn't grow much.",
+        "zhHant": "與期待相反，新產品的銷售額並沒有什麼成長。"
+      },
+      {
+        "ja": "法律に反する行為は、決して許されません。",
+        "furigana": "{法律|ほうりつ}に{反|はん}する{行為|こうい}は、{決|けっ}して{許|ゆる}されません。",
+        "en": "Acts that break the law will never be tolerated.",
+        "zhHant": "違反法律的行為絕對不會被允許。"
+      },
+      {
+        "ja": "本人の意思に反して、無理に仕事を続けさせるのは問題ではないでしょうか。",
+        "furigana": "{本人|ほんにん}の{意思|いし}に{反|はん}して、{無理|むり}に{仕事|しごと}を{続|つづ}けさせるのは{問題|もんだい}ではないでしょうか。",
+        "en": "Isn't it wrong to force people to keep working against their will?",
+        "zhHant": "違背本人的意願，硬要他繼續工作，難道不是個問題嗎？"
+      }
+    ],
+    "similar": ["n3-g-038", "n2-g-072", "n3-g-044"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "雨の予報（　）、週末は一日中よく晴れた。",
+        "furigana": "{雨|あめ}の{予報|よほう}（　）、{週末|しゅうまつ}は{一日中|いちにちじゅう}よく{晴|は}れた。",
+        "options": ["をこめて", "に{反|はん}して", "を{頼|たよ}りに", "を{契機|けいき}に"],
+        "answer": 1,
+        "en": "Contrary to the forecast of rain, it was sunny all weekend.",
+        "zhHant": "和下雨的預報相反，週末一整天都是大晴天。"
+      },
+      {
+        "kind": "form",
+        "ja": "ルールに（　）ことをした選手は、次の試合に出られない。",
+        "furigana": "ルールに（　）ことをした{選手|せんしゅ}は、{次|つぎ}の{試合|しあい}に{出|で}られない。",
+        "options": ["{反|はん}して", "{反|はん}し", "{反|はん}すれば", "{反|はん}する"],
+        "answer": 3,
+        "en": "A player who breaks the rules can't play in the next match.",
+        "zhHant": "做出違反規則行為的選手，不能出賽下一場比賽。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{選挙|せんきょ}の{結果|けっか}は、",
+        "pieces": ["{多|おお}くの", "{予想|よそう}", "に", "{反|はん}する"],
+        "suffix": "ものだった。",
+        "en": "The election result went against most people's predictions.",
+        "zhHant": "選舉結果和多數人的預測相反。"
+      }
+    ]
+  }
+]

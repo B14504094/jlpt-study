@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-017",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜限り（は）",
+    "formation": "V辞書形／Vている + 限り（は）；い形容詞〜い／な形容詞〜な + 限り（は）；N + である + 限り（は）",
+    "meaning": {
+      "en": "as long as",
+      "zhHant": "只要…（就）…"
+    },
+    "explanation": {
+      "en": "A限りB says that B holds for as long as the situation A continues: 体が元気な限り、働きたい ('I want to keep working as long as I'm healthy'). A is usually a state, so verbs tend to appear as 〜ている or as state verbs like いる and ある, and nouns take である: 学生である限り ('as long as you are a student'). B is often a firm decision, a promise or a rule.",
+      "zhHant": "「A限りB」表示只要A這個狀態持續，B就成立：「体が元気な限り、働きたい」（只要身體健康，我就想繼續工作）。A通常是狀態，所以動詞常用「〜ている」或「いる」「ある」等狀態動詞，名詞則用「である」：「学生である限り」（只要還是學生）。B多半是堅定的決心、承諾或規定。"
+    },
+    "notes": {
+      "en": "It sounds firm and somewhat formal, often with a sense of commitment (私がいる限り、心配はいらない, 'As long as I'm here, there's nothing to worry about'). Keep it apart from its relatives in this lesson: 限りでは means 'as far as (I know)', and ない限り means 'unless'. Compared with N3 うちに ('while still …, before it changes'), 限り is about a condition that keeps B true, not about timing. Chinese 只要…就… is a good match, but Japanese puts 限り after the condition.",
+      "zhHant": "語氣堅定、稍微正式，常帶有承諾的意味（「私がいる限り、心配はいらない」，只要有我在，就不用擔心）。要和本課的相關句型分清楚：「限りでは」是『就…所知』，「ない限り」是『除非』。和N3的「うちに」（趁…還沒改變）相比，「限り」說的是讓B成立的條件，而不是時機。中文的『只要…就…』很接近，但日文是把「限り」放在條件後面。"
+    },
+    "keys": ["限り(は)?"],
+    "examples": [
+      {
+        "ja": "体が元気な限り、毎年この山に登りたいと思っています。",
+        "furigana": "{体|からだ}が{元気|げんき}な{限|かぎ}り、{毎年|まいとし}この{山|やま}に{登|のぼ}りたいと{思|おも}っています。",
+        "en": "As long as I'm healthy, I want to climb this mountain every year.",
+        "zhHant": "只要身體還健康，我每年都想來爬這座山。"
+      },
+      {
+        "ja": "このアパートに住んでいる限りは、ペットを飼うことはできません。",
+        "furigana": "このアパートに{住|す}んでいる{限|かぎ}りは、ペットを{飼|か}うことはできません。",
+        "en": "As long as you live in this apartment, you can't keep pets.",
+        "zhHant": "只要住在這間公寓，就不能養寵物。"
+      },
+      {
+        "ja": "私がこのチームのリーダーである限り、誰にも無理はさせません。",
+        "furigana": "{私|わたし}がこのチームのリーダーである{限|かぎ}り、{誰|だれ}にも{無理|むり}はさせません。",
+        "en": "As long as I'm the leader of this team, I won't make anyone push themselves too hard.",
+        "zhHant": "只要我還是這個團隊的領導者，就不會讓任何人勉強自己。"
+      },
+      {
+        "ja": "日本にいる限り、ずっとこの仕事を続けるつもりですか。",
+        "furigana": "{日本|にほん}にいる{限|かぎ}り、ずっとこの{仕事|しごと}を{続|つづ}けるつもりですか。",
+        "en": "Do you plan to keep doing this job for as long as you're in Japan?",
+        "zhHant": "只要待在日本，你就打算一直做這份工作嗎？"
+      }
+    ],
+    "similar": ["n2-g-018", "n2-g-019", "n3-g-001"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この会社に（　）限り、全力で働くつもりです。",
+        "furigana": "この{会社|かいしゃ}に（　）{限|かぎ}り、{全力|ぜんりょく}で{働|はたら}くつもりです。",
+        "options": ["いて", "いた", "いる", "いよう"],
+        "answer": 2,
+        "en": "As long as I'm with this company, I intend to give it my all.",
+        "zhHant": "只要還在這家公司，我就打算全力以赴。"
+      },
+      {
+        "kind": "form",
+        "ja": "体が（　）限り、自分の店を続けたいです。",
+        "furigana": "{体|からだ}が（　）{限|かぎ}り、{自分|じぶん}の{店|みせ}を{続|つづ}けたいです。",
+        "options": ["{丈夫|じょうぶ}な", "{丈夫|じょうぶ}だ", "{丈夫|じょうぶ}で", "{丈夫|じょうぶ}の"],
+        "answer": 0,
+        "en": "As long as my health holds up, I want to keep running my own shop.",
+        "zhHant": "只要身體還硬朗，我就想繼續經營自己的店。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}が",
+        "pieces": ["{降|ふ}って", "いる", "{限|かぎ}り", "{試合|しあい}は"],
+        "suffix": "{始|はじ}まりません。",
+        "en": "The game won't start as long as it's raining.",
+        "zhHant": "只要還在下雨，比賽就不會開始。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-018",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜限りでは",
+    "formation": "V辞書形／Vた形／Vている + 限りでは（知る・聞く・見る・調べる など）",
+    "meaning": {
+      "en": "as far as (I know / I can see)",
+      "zhHant": "就…所知；據…來看"
+    },
+    "explanation": {
+      "en": "A限りではB limits a statement to what the speaker has learned through A, so B is a careful, hedged judgment: 私の知る限りでは、彼はまだ独身です ('As far as I know, he's still single'). A is a verb of getting information: 知る, 聞く, 見る, 調べる, 覚えている. In this clause the subject can take の instead of が: 私の知る限り.",
+      "zhHant": "「A限りではB」把說法限定在說話者透過A所得到的資訊範圍內，所以B是謹慎、保留的判斷：「私の知る限りでは、彼はまだ独身です」（就我所知，他還是單身）。A是表示取得資訊的動詞，例如「知る」「聞く」「見る」「調べる」「覚えている」。在這個子句中，主語可以用「の」代替「が」：「私の知る限り」。"
+    },
+    "notes": {
+      "en": "Use it with verbs of getting information: what you know, have seen, heard or looked up. Keep it apart from 限り ('as long as'): では plus an information verb is the signal, though では is often dropped in speech (私の知る限り). It is careful and polite, handy at work when you don't want to promise too much; English 'as far as I know' and Chinese 就我所知 match it exactly.",
+      "zhHant": "前面接表示取得資訊的動詞：知道的、看到的、聽到的或查到的。要和『只要』的「限り」分清楚：「では」加上表示資訊的動詞就是辨認的線索，不過口語中常省略「では」（「私の知る限り」）。語氣謹慎有禮，在職場上不想把話說死時很好用；英文的 as far as I know、中文的『就我所知』完全對應。"
+    },
+    "keys": ["限りでは"],
+    "examples": [
+      {
+        "ja": "私の知る限りでは、彼はまだ結婚していません。",
+        "furigana": "{私|わたし}の{知|し}る{限|かぎ}りでは、{彼|かれ}はまだ{結婚|けっこん}していません。",
+        "en": "As far as I know, he isn't married yet.",
+        "zhHant": "就我所知，他還沒結婚。"
+      },
+      {
+        "ja": "インターネットで調べた限りでは、この店の評判はとてもいいようです。",
+        "furigana": "インターネットで{調|しら}べた{限|かぎ}りでは、この{店|みせ}の{評判|ひょうばん}はとてもいいようです。",
+        "en": "From what I've found online, this restaurant seems to have a very good reputation.",
+        "zhHant": "就我在網路上查到的來看，這家店的評價似乎非常好。"
+      },
+      {
+        "ja": "資料を見た限りでは、特に問題はないと思います。",
+        "furigana": "{資料|しりょう}を{見|み}た{限|かぎ}りでは、{特|とく}に{問題|もんだい}はないと{思|おも}います。",
+        "en": "From what I've seen of the documents, I don't think there are any particular problems.",
+        "zhHant": "從我看過的資料來看，應該沒什麼特別的問題。"
+      },
+      {
+        "ja": "田中さんが聞いた限りでは、新しい部長はどんな人なんですか。",
+        "furigana": "{田中|たなか}さんが{聞|き}いた{限|かぎ}りでは、{新|あたら}しい{部長|ぶちょう}はどんな{人|ひと}なんですか。",
+        "en": "From what you've heard, Mr. Tanaka, what is the new department head like?",
+        "zhHant": "田中先生，就你聽到的，新部長是個什麼樣的人？"
+      }
+    ],
+    "similar": ["n2-g-017", "n4-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "私が（　）限りでは、この辺りに駐車場はありません。",
+        "furigana": "{私|わたし}が（　）{限|かぎ}りでは、この{辺|あた}りに{駐車場|ちゅうしゃじょう}はありません。",
+        "options": ["{調|しら}べて", "{調|しら}べた", "{調|しら}べよう", "{調|しら}べ"],
+        "answer": 1,
+        "en": "As far as I've been able to find out, there's no parking lot around here.",
+        "zhHant": "就我查到的，這附近沒有停車場。"
+      },
+      {
+        "kind": "form",
+        "ja": "今日のニュースを（　）、事故の原因はまだ分かっていないようです。",
+        "furigana": "{今日|きょう}のニュースを（　）、{事故|じこ}の{原因|げんいん}はまだ{分|わ}かっていないようです。",
+        "options": ["{見|み}ない{限|かぎ}り", "{見|み}{次第|しだい}", "{見|み}るにあたって", "{見|み}た{限|かぎ}りでは"],
+        "answer": 3,
+        "en": "From what I saw on today's news, the cause of the accident still doesn't seem to be known.",
+        "zhHant": "從今天的新聞看來，事故原因似乎還不清楚。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}が",
+        "pieces": ["{聞|き}いた", "{限|かぎ}り", "では", "{今回|こんかい}の"],
+        "suffix": "{旅行|りょこう}は{中止|ちゅうし}になったそうです。",
+        "en": "From what I've heard, this trip has been called off.",
+        "zhHant": "就我聽到的，這次的旅行好像取消了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-019",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜ない限り",
+    "formation": "Vない形 + 限り；い形容詞〜くない + 限り；N／な形容詞 + でない + 限り",
+    "meaning": {
+      "en": "unless",
+      "zhHant": "除非…（否則）…；只要不…就（不）…"
+    },
+    "explanation": {
+      "en": "Aない限りB says that B will stay the case unless A happens: 本人が来ない限り、書類は渡せません ('We can't hand over the documents unless the person comes in themselves'). B is usually negative or difficult, so the whole sentence means 'only A can change this'. Nouns take でない限り: 会員でない限り、利用できません ('Unless you're a member, you can't use it').",
+      "zhHant": "「Aない限りB」表示除非A發生，否則B的情況不會改變：「本人が来ない限り、書類は渡せません」（除非本人親自來，否則不能交付文件）。B通常是否定或困難的事，整句話的意思是『只有A才能改變這個情況』。名詞用「でない限り」：「会員でない限り、利用できません」（不是會員就不能使用）。"
+    },
+    "notes": {
+      "en": "It is stronger than N4 〜なければ or 〜ないと and suggests there is no other way. English 'unless' and Chinese 除非 put the condition in the positive, but Japanese uses the negative form, so learners often drop the ない by mistake (✗ 本人が来る限り, which would mean 'as long as the person comes'). Compare 限り ('as long as') and N3 てからでないと ('not until after'). Common in rules, notices and firm statements, but natural in conversation too (よほどのことがない限り, 'barring anything unusual').",
+      "zhHant": "語氣比N4的「〜なければ」「〜ないと」更強，暗示沒有其他辦法。英文的 unless 和中文的『除非』條件部分都是肯定的，但日文要用否定形，所以學習者常漏掉「ない」（✗「本人が来る限り」，這樣就變成『只要本人來』）。請和『只要』的「限り」以及N3的「てからでないと」（不先…就不能…）比較。常見於規定、公告和語氣堅定的說法，日常會話也很自然（「よほどのことがない限り」，只要沒有什麼特別的事）。"
+    },
+    "keys": ["ない限り"],
+    "examples": [
+      {
+        "ja": "よほどのことがない限り、明日の会議には出席します。",
+        "furigana": "よほどのことがない{限|かぎ}り、{明日|あした}の{会議|かいぎ}には{出席|しゅっせき}します。",
+        "en": "Barring anything unusual, I'll be at tomorrow's meeting.",
+        "zhHant": "只要沒有什麼特別的事，我就會出席明天的會議。"
+      },
+      {
+        "ja": "本人が来ない限り、この書類はお渡しできません。",
+        "furigana": "{本人|ほんにん}が{来|こ}ない{限|かぎ}り、この{書類|しょるい}はお{渡|わた}しできません。",
+        "en": "We can't hand over these documents unless the person comes in themselves.",
+        "zhHant": "除非本人親自前來，否則無法交付這份文件。"
+      },
+      {
+        "ja": "毎日練習しない限り、上手にはなりませんよ。",
+        "furigana": "{毎日|まいにち}{練習|れんしゅう}しない{限|かぎ}り、{上手|じょうず}にはなりませんよ。",
+        "en": "You won't get good at it unless you practice every day.",
+        "zhHant": "除非每天練習，否則是不會進步的喔。"
+      },
+      {
+        "ja": "雨が降らない限り、明日のバーベキューは予定どおりですか。",
+        "furigana": "{雨|あめ}が{降|ふ}らない{限|かぎ}り、{明日|あした}のバーベキューは{予定|よてい}どおりですか。",
+        "en": "Unless it rains, is tomorrow's barbecue going ahead as planned?",
+        "zhHant": "只要不下雨，明天的烤肉就照原定計畫進行嗎？"
+      }
+    ],
+    "similar": ["n2-g-017", "n3-g-005", "n4-g-016"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "医者の許可が（　）限り、退院できません。",
+        "furigana": "{医者|いしゃ}の{許可|きょか}が（　）{限|かぎ}り、{退院|たいいん}できません。",
+        "options": ["{出|で}る", "{出|で}た", "{出|で}て", "{出|で}ない"],
+        "answer": 3,
+        "en": "You can't leave the hospital unless the doctor gives permission.",
+        "zhHant": "除非醫生許可，否則不能出院。"
+      },
+      {
+        "kind": "form",
+        "ja": "大きな問題が起きない（　）、計画は予定どおりに進めます。",
+        "furigana": "{大|おお}きな{問題|もんだい}が{起|お}きない（　）、{計画|けいかく}は{予定|よてい}どおりに{進|すす}めます。",
+        "options": ["{限|かぎ}り", "{次第|しだい}", "{際|さい}に", "にあたって"],
+        "answer": 0,
+        "en": "Unless a serious problem comes up, we'll go ahead with the plan as scheduled.",
+        "zhHant": "只要沒有發生什麼重大問題，計畫就會照預定進行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{本人|ほんにん}の",
+        "pieces": ["{許可|きょか}が", "ない", "{限|かぎ}り", "{個人|こじん}{情報|じょうほう}は"],
+        "suffix": "ほかの{人|ひと}に{教|おし}えません。",
+        "en": "We will not share personal information with anyone else without the person's permission.",
+        "zhHant": "除非得到本人同意，否則不會把個人資料告訴其他人。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-020",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜に限って",
+    "formation": "N + に限って（に限り）",
+    "meaning": {
+      "en": "(of all times or people) just when; only; (that person) would never",
+      "zhHant": "偏偏…；唯獨…；…絕不會…；僅限…"
+    },
+    "explanation": {
+      "en": "Nに限って has a few uses. Most often it complains that something bad happens on exactly the occasion you least want it: 急いでいる時に限って、電車が遅れる ('The train is always late just when I'm in a hurry'). After a person, followed by a negative, it expresses trust that this person in particular would never do such a thing: うちの子に限って、そんなことはしない ('My child, of all people, would never do that'). In notices, に限って or に限り means 'only (for)': 本日に限り、半額 ('half price, today only').",
+      "zhHant": "「Nに限って」有幾種用法。最常見的是抱怨偏偏在最不希望的時候發生壞事：「急いでいる時に限って、電車が遅れる」（偏偏在趕時間的時候電車誤點）。接在人的後面、後半句是否定時，表示相信這個人絕對不會做那種事：「うちの子に限って、そんなことはしない」（我家孩子絕不會做那種事）。在公告中，「に限って」或「に限り」表示『僅限』：「本日に限り、半額」（僅限今天半價）。"
+    },
+    "notes": {
+      "en": "The complaint use is conversational and often comes with 〜んですよね or a sigh; Chinese 偏偏 is the perfect match, and in English you would say 'of all days' or 'always … just when'. Don't confuse it with に限らず ('not only') or に限る ('… is best'): only the ending tells them apart. In the trust use, the second half is always a denial, such as 〜はずがない or 〜ないと思う.",
+      "zhHant": "抱怨的用法很口語，常和「〜んですよね」或嘆氣一起出現；中文的『偏偏』完全對應，英文則可以說 of all days 或 always … just when。不要和「に限らず」（不只）、「に限る」（…最好）混淆，只有結尾不同。表示信任的用法，後半句一定是否認，例如「〜はずがない」「〜ないと思う」。"
+    },
+    "keys": ["に限(って|り)"],
+    "examples": [
+      {
+        "ja": "どうして急いでいる時に限って、電車が遅れるんでしょうか。",
+        "furigana": "どうして{急|いそ}いでいる{時|とき}に{限|かぎ}って、{電車|でんしゃ}が{遅|おく}れるんでしょうか。",
+        "en": "Why is the train always late just when I'm in a hurry?",
+        "zhHant": "為什麼偏偏在趕時間的時候，電車就會誤點呢？"
+      },
+      {
+        "ja": "傘を持ってこなかった日に限って、雨が降るんですよね。",
+        "furigana": "{傘|かさ}を{持|も}ってこなかった{日|ひ}に{限|かぎ}って、{雨|あめ}が{降|ふ}るんですよね。",
+        "en": "It always rains on the one day I don't bring an umbrella.",
+        "zhHant": "偏偏在沒帶傘的日子就會下雨。"
+      },
+      {
+        "ja": "うちの息子に限って、人の物を盗むようなことはしないと思います。",
+        "furigana": "うちの{息子|むすこ}に{限|かぎ}って、{人|ひと}の{物|もの}を{盗|ぬす}むようなことはしないと{思|おも}います。",
+        "en": "My son, of all people, would never steal other people's things.",
+        "zhHant": "我兒子絕對不會做出偷別人東西這種事。"
+      },
+      {
+        "ja": "このクーポンは、本日に限りご利用いただけます。",
+        "furigana": "このクーポンは、{本日|ほんじつ}に{限|かぎ}りご{利用|りよう}いただけます。",
+        "en": "This coupon can be used today only.",
+        "zhHant": "這張優惠券僅限今天使用。"
+      }
+    ],
+    "similar": ["n2-g-021", "n2-g-022"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "財布を家に忘れた日（　）、欲しい物が見つかるんです。",
+        "furigana": "{財布|さいふ}を{家|いえ}に{忘|わす}れた{日|ひ}（　）、{欲|ほ}しい{物|もの}が{見|み}つかるんです。",
+        "options": ["にわたって", "をはじめ", "に{限|かぎ}って", "にかけて"],
+        "answer": 2,
+        "en": "It's always on the day I leave my wallet at home that I find something I want.",
+        "zhHant": "偏偏在把錢包忘在家裡的日子，就會看到想買的東西。"
+      },
+      {
+        "kind": "form",
+        "ja": "あのまじめな田中さん（　）、連絡もせずに会社を休むはずがない。",
+        "furigana": "あのまじめな{田中|たなか}さん（　）、{連絡|れんらく}もせずに{会社|かいしゃ}を{休|やす}むはずがない。",
+        "options": ["に{応|おう}じて", "に{限|かぎ}って", "に{伴|ともな}って", "にわたって"],
+        "answer": 1,
+        "en": "Tanaka, as serious as he is, would never take a day off without letting anyone know.",
+        "zhHant": "那麼認真的田中先生，絕對不可能沒聯絡就請假。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{時間|じかん}がない",
+        "pieces": ["{時|とき}", "に", "{限|かぎ}って", "{道|みち}が"],
+        "suffix": "{混|こ}んでいるんです。",
+        "en": "The roads are always jammed just when I'm short on time.",
+        "zhHant": "偏偏在沒時間的時候，路上就塞車。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-021",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜に限らず",
+    "formation": "N + に限らず",
+    "meaning": {
+      "en": "not just; not limited to",
+      "zhHant": "不限於…；不只…（…也）"
+    },
+    "explanation": {
+      "en": "Aに限らずB says that something is true not only of A but more widely: この漫画は子どもに限らず、大人にも人気がある ('This manga is popular not just with children but with adults too'). B often widens the range with も or with words like 誰でも, いつも, どこでも or 世界中, so the point is that the limit set by A doesn't apply.",
+      "zhHant": "「Aに限らずB」表示某件事不只適用於A，範圍更廣：「この漫画は子どもに限らず、大人にも人気がある」（這部漫畫不只受小孩歡迎，大人也很喜歡）。B常用「も」或「誰でも」「いつも」「どこでも」「世界中」等詞擴大範圍，重點在於A這個界線並不適用。"
+    },
+    "notes": {
+      "en": "It is close to N3 だけでなく, but に限らず stresses that the range is wider than A, and it normally follows a noun only (✗ 安いに限らず). Watch the similar-looking に限って ('just when, of all times') and に限る ('… is best'). のみならず and ばかりか in this lesson also mean 'not only', but they add a second, often stronger fact rather than widening a category. Neutral to formal; Chinese 不限於 or 不只 fits well.",
+      "zhHant": "意思和N3的「だけでなく」很接近，但「に限らず」強調範圍比A更廣，而且通常只接名詞（✗「安いに限らず」）。注意長得很像的「に限って」（偏偏）和「に限る」（…最好）。本課的「のみならず」「ばかりか」也是『不只』，但它們是再加上一件（常常更進一步的）事實，而不是擴大類別。語氣中性到正式；中文的『不限於』『不只』很貼切。"
+    },
+    "keys": ["に限らず"],
+    "examples": [
+      {
+        "ja": "この漫画は、子どもに限らず大人にも人気があります。",
+        "furigana": "この{漫画|まんが}は、{子|こ}どもに{限|かぎ}らず{大人|おとな}にも{人気|にんき}があります。",
+        "en": "This manga is popular not only with children but also with adults.",
+        "zhHant": "這部漫畫不只受小孩歡迎，也很受大人喜愛。"
+      },
+      {
+        "ja": "あの店は、週末に限らずいつも混んでいます。",
+        "furigana": "あの{店|みせ}は、{週末|しゅうまつ}に{限|かぎ}らずいつも{混|こ}んでいます。",
+        "en": "That shop is always crowded, not just on weekends.",
+        "zhHant": "那家店不只週末，平常也總是人很多。"
+      },
+      {
+        "ja": "このイベントは、学生に限らず誰でも参加できます。",
+        "furigana": "このイベントは、{学生|がくせい}に{限|かぎ}らず{誰|だれ}でも{参加|さんか}できます。",
+        "en": "This event isn't just for students; anyone can take part.",
+        "zhHant": "這個活動不限學生，任何人都可以參加。"
+      },
+      {
+        "ja": "この問題は日本に限らず、世界中で起きているのではないでしょうか。",
+        "furigana": "この{問題|もんだい}は{日本|にほん}に{限|かぎ}らず、{世界中|せかいじゅう}で{起|お}きているのではないでしょうか。",
+        "en": "Isn't this problem happening all over the world, not just in Japan?",
+        "zhHant": "這個問題不只發生在日本，全世界不是都有嗎？"
+      }
+    ],
+    "similar": ["n3-g-062", "n2-g-020", "n2-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ストレスは大人（　）、子どもにとっても大きな問題です。",
+        "furigana": "ストレスは{大人|おとな}（　）、{子|こ}どもにとっても{大|おお}きな{問題|もんだい}です。",
+        "options": ["に{限|かぎ}って", "に{限|かぎ}る", "にわたって", "に{限|かぎ}らず"],
+        "answer": 3,
+        "en": "Stress is a big problem not only for adults but for children too.",
+        "zhHant": "壓力不只是大人的問題，對小孩來說也是個大問題。"
+      },
+      {
+        "kind": "form",
+        "ja": "この公園では、春（　）一年中きれいな花が見られます。",
+        "furigana": "この{公園|こうえん}では、{春|はる}（　）{一年中|いちねんじゅう}きれいな{花|はな}が{見|み}られます。",
+        "options": ["に{限|かぎ}らず", "に{先立|さきだ}って", "に{限|かぎ}って", "にかけて"],
+        "answer": 0,
+        "en": "In this park you can see beautiful flowers all year round, not just in spring.",
+        "zhHant": "這座公園不只春天，一年四季都看得到美麗的花。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{料理|りょうり}は",
+        "pieces": ["{日本人|にほんじん}", "に", "{限|かぎ}らず", "{外国|がいこく}の"],
+        "suffix": "{方|かた}にも{人気|にんき}があります。",
+        "en": "This dish is popular not only with Japanese people but also with visitors from other countries.",
+        "zhHant": "這道菜不只受日本人歡迎，也很受外國人喜愛。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-022",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜に限る",
+    "formation": "N／V辞書形／Vない形 + に限る",
+    "meaning": {
+      "en": "… is the best (thing to do)",
+      "zhHant": "…最好；最好是…；沒有比…更好的"
+    },
+    "explanation": {
+      "en": "Aに限る states the speaker's firm opinion that A is the best thing to do or have in some situation: 疲れた時は寝るに限る ('When you're tired, nothing beats sleep'). It follows a noun, a verb in the dictionary form, or a ない-form (無理をしないに限る, 'it's best not to push yourself'). The situation is usually set out first with 〜時は, 〜なら or 〜には.",
+      "zhHant": "「Aに限る」表達說話者堅信在某種情況下A是最好的做法或選擇：「疲れた時は寝るに限る」（累的時候睡覺最好）。前面接名詞、動詞辭書形或「ない」形（「無理をしないに限る」，最好不要勉強）。通常會先用「〜時は」「〜なら」「〜には」說明情況。"
+    },
+    "notes": {
+      "en": "It expresses a personal conviction, so it sounds odd for objective facts or as advice to a superior. N4 たほうがいい and N3 ことだ give advice to others, while に限る sounds like the speaker's own 'nothing beats it' experience. In rules and notices, 〜に限ります means 'limited to' (参加は会員に限ります, 'members only'), which is a different use. Casual to neutral; English 'there's nothing like …' and Chinese …最好了 match.",
+      "zhHant": "這是個人的信念，所以用在客觀事實或給上司建議時會很奇怪。N4的「たほうがいい」和N3的「ことだ」是給別人建議，「に限る」則像是說話者根據自身經驗說『沒有比這更好的了』。在規定和公告中，「〜に限ります」是『僅限』的意思（「参加は会員に限ります」，僅限會員參加），是另一種用法。語氣輕鬆到中性；英文的 there's nothing like …、中文的『…最好了』都很接近。"
+    },
+    "keys": ["に限(る|ります)"],
+    "examples": [
+      {
+        "ja": "疲れた時は、何も考えずに早く寝るに限ります。",
+        "furigana": "{疲|つか}れた{時|とき}は、{何|なに}も{考|かんが}えずに{早|はや}く{寝|ね}るに{限|かぎ}ります。",
+        "en": "When you're tired, the best thing is to stop thinking and go to bed early.",
+        "zhHant": "累的時候，什麼都別想，早點睡最好。"
+      },
+      {
+        "ja": "暑い夏の夜は、やっぱり冷たいビールに限りますね。",
+        "furigana": "{暑|あつ}い{夏|なつ}の{夜|よる}は、やっぱり{冷|つめ}たいビールに{限|かぎ}りますね。",
+        "en": "On a hot summer night, there's nothing like a cold beer.",
+        "zhHant": "炎熱的夏夜，果然還是冰啤酒最棒了。"
+      },
+      {
+        "ja": "嫌なことがあった日は、好きな音楽を聴くに限ります。",
+        "furigana": "{嫌|いや}なことがあった{日|ひ}は、{好|す}きな{音楽|おんがく}を{聴|き}くに{限|かぎ}ります。",
+        "en": "On a day when something bad happens, the best cure is listening to music you love.",
+        "zhHant": "遇到不愉快的事的日子，聽喜歡的音樂最好了。"
+      },
+      {
+        "ja": "風邪をひいたかなと思ったら、無理をしないに限ります。",
+        "furigana": "{風邪|かぜ}をひいたかなと{思|おも}ったら、{無理|むり}をしないに{限|かぎ}ります。",
+        "en": "If you think you might be coming down with a cold, it's best not to push yourself.",
+        "zhHant": "覺得自己好像感冒時，最好不要勉強。"
+      }
+    ],
+    "similar": ["n3-g-035", "n4-g-022", "n2-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "寒い冬の日は、温泉（　）。",
+        "furigana": "{寒|さむ}い{冬|ふゆ}の{日|ひ}は、{温泉|おんせん}（　）。",
+        "options": ["に{限|かぎ}って", "に{限|かぎ}らず", "に{限|かぎ}る", "にかけて"],
+        "answer": 2,
+        "en": "On a cold winter day, there's nothing like a hot spring.",
+        "zhHant": "寒冷的冬天，泡溫泉最棒了。"
+      },
+      {
+        "kind": "form",
+        "ja": "疲れているときは、ゆっくり（　）に限る。",
+        "furigana": "{疲|つか}れているときは、ゆっくり（　）に{限|かぎ}る。",
+        "options": ["{休|やす}んで", "{休|やす}む", "{休|やす}み", "{休|やす}もう"],
+        "answer": 1,
+        "en": "When you're tired, the best thing is to take a good rest.",
+        "zhHant": "累的時候，好好休息最好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{分|わ}からないことは、",
+        "pieces": ["{詳|くわ}しい", "{人|ひと}に", "{聞|き}く", "に{限|かぎ}ります"],
+        "suffix": "よ。",
+        "en": "When there's something you don't understand, the best thing is to ask someone who knows.",
+        "zhHant": "遇到不懂的事，問內行的人最好了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-023",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜のみならず",
+    "formation": "N + のみならず；普通形 + のみならず（な形容詞と名詞の述語は「である」）",
+    "meaning": {
+      "en": "not only … but also (written)",
+      "zhHant": "不僅…而且…；不只…"
+    },
+    "explanation": {
+      "en": "AのみならずB(も) is the written, formal way of saying だけでなく: この問題は日本のみならず、世界中に影響を与えている ('This issue affects not only Japan but the whole world'). のみ is a literary word for だけ. Nouns attach directly, verbs and い-adjectives use the plain form, and な-adjectives, or nouns at the end of a clause, take である: 優秀であるのみならず ('not only is she outstanding, …').",
+      "zhHant": "「AのみならずB（も）」是「だけでなく」的書面、正式說法：「この問題は日本のみならず、世界中に影響を与えている」（這個問題不僅影響日本，也影響全世界）。「のみ」是「だけ」的文言說法。名詞直接接，動詞和「い」形容詞用普通形，「な」形容詞或子句結尾的名詞要加「である」：「優秀であるのみならず」（不僅優秀…）。"
+    },
+    "notes": {
+      "en": "It belongs to news, essays, reports and speeches; in conversation it sounds stiff, so say だけじゃなく instead. Compared with ばかりか, which adds surprise ('even'), のみならず simply adds a second point in a neutral way, and compared with に限らず it adds facts rather than widening a category. Chinese 不僅…而且… is an exact match in register as well as meaning.",
+      "zhHant": "屬於新聞、論說文、報告和演講的用語，在會話中聽起來很生硬，口語要說「だけじゃなく」。和帶有意外語氣（甚至）的「ばかりか」相比，「のみならず」只是中性地再加上一點；和「に限らず」相比，它是追加事實，而不是擴大類別。中文的『不僅…而且…』不論意思或語體都完全對應。"
+    },
+    "keys": ["のみならず"],
+    "examples": [
+      {
+        "ja": "この問題は、日本のみならず世界中の国々に影響を与えています。",
+        "furigana": "この{問題|もんだい}は、{日本|にほん}のみならず{世界中|せかいじゅう}の{国々|くにぐに}に{影響|えいきょう}を{与|あた}えています。",
+        "en": "This problem is affecting not only Japan but countries all over the world.",
+        "zhHant": "這個問題不僅影響日本，也影響世界各國。"
+      },
+      {
+        "ja": "彼女は優秀な研究者であるのみならず、すばらしい教育者でもあります。",
+        "furigana": "{彼女|かのじょ}は{優秀|ゆうしゅう}な{研究者|けんきゅうしゃ}であるのみならず、すばらしい{教育者|きょういくしゃ}でもあります。",
+        "en": "She is not only an outstanding researcher but also a wonderful teacher.",
+        "zhHant": "她不僅是一位優秀的研究者，也是一位出色的教育家。"
+      },
+      {
+        "ja": "環境問題は、政府のみならず、私たち一人一人が考えるべき問題です。",
+        "furigana": "{環境|かんきょう}{問題|もんだい}は、{政府|せいふ}のみならず、{私|わたし}たち{一人一人|ひとりひとり}が{考|かんが}えるべき{問題|もんだい}です。",
+        "en": "Environmental issues are something not only the government but each one of us should think about.",
+        "zhHant": "環境問題不僅是政府的事，也是我們每個人都應該思考的問題。"
+      },
+      {
+        "ja": "この地域は、交通が不便であるのみならず、近くに病院もありません。",
+        "furigana": "この{地域|ちいき}は、{交通|こうつう}が{不便|ふべん}であるのみならず、{近|ちか}くに{病院|びょういん}もありません。",
+        "en": "Not only is it hard to get around in this area, there isn't even a hospital nearby.",
+        "zhHant": "這個地區不僅交通不便，附近也沒有醫院。"
+      }
+    ],
+    "similar": ["n3-g-062", "n2-g-024", "n2-g-021"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この薬は、大人（　）子どもにも効果があります。",
+        "furigana": "この{薬|くすり}は、{大人|おとな}（　）{子|こ}どもにも{効果|こうか}があります。",
+        "options": ["のみならず", "にかけて", "に{限|かぎ}って", "によっては"],
+        "answer": 0,
+        "en": "This medicine works not only for adults but for children too.",
+        "zhHant": "這種藥不僅對大人有效，對小孩也有效。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼は試験に（　）のみならず、学年で一番の成績を取りました。",
+        "furigana": "{彼|かれ}は{試験|しけん}に（　）のみならず、{学年|がくねん}で{一番|いちばん}の{成績|せいせき}を{取|と}りました。",
+        "options": ["{合格|ごうかく}して", "{合格|ごうかく}し", "{合格|ごうかく}しよう", "{合格|ごうかく}した"],
+        "answer": 3,
+        "en": "He not only passed the exam but got the top score in his year.",
+        "zhHant": "他不僅通過了考試，還拿到了全年級第一名的成績。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{技術|ぎじゅつ}は、",
+        "pieces": ["{医療|いりょう}", "のみならず", "{教育|きょういく}の", "{分野|ぶんや}でも"],
+        "suffix": "{使|つか}われています。",
+        "en": "This technology is used not only in medicine but also in education.",
+        "zhHant": "這項技術不僅用於醫療，也運用在教育領域。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-024",
+    "level": "N2",
+    "lesson": 3,
+    "pattern": "〜ばかりか",
+    "formation": "N／普通形 + ばかりか（な形容詞は「な」）",
+    "meaning": {
+      "en": "not only … but even",
+      "zhHant": "不但…甚至…；不僅…連…也…"
+    },
+    "explanation": {
+      "en": "AばかりかB says 'not only A, but even B', where B goes further than A and is often surprising: 彼は遅れたばかりか、謝りもしなかった ('Not only was he late, he didn't even apologize'). B often contains も, まで or さえ. It works for good and bad news, but it is especially common when things go from bad to worse. Nouns attach directly, verbs and adjectives use the plain form, and な-adjectives keep な.",
+      "zhHant": "「AばかりかB」表示『不但A，甚至B』，B比A更進一步，常常令人意外：「彼は遅れたばかりか、謝りもしなかった」（他不但遲到，甚至連道歉都沒有）。B常含有「も」「まで」「さえ」。好事壞事都能用，但特別常用在情況越來越糟的時候。名詞直接接，動詞和形容詞用普通形，「な」形容詞保留「な」。"
+    },
+    "notes": {
+      "en": "The second half states a fact, so it can't be a request, command or invitation (✗ 掃除ばかりか料理もしてください; use だけでなく). Compared with N3 だけでなく (neutral) and のみならず (formal but neutral), ばかりか carries the speaker's surprise or exasperation. Don't confuse it with ばかり ('only', 'just did') or with ばかりに ('just because', a later lesson). Slightly formal but fine in conversation; Chinese 不但…甚至… fits.",
+      "zhHant": "後半句是陳述事實，所以不能是請求、命令或邀約（✗「掃除ばかりか料理もしてください」，這時要用「だけでなく」）。和N3語氣中性的「だけでなく」、正式而中性的「のみならず」相比，「ばかりか」帶有說話者的驚訝或無奈。不要和表示『只、剛剛』的「ばかり」或之後會學的「ばかりに」（就因為）混淆。語氣稍微正式，但會話中也能用；中文的『不但…甚至…』很貼切。"
+    },
+    "keys": ["ばかりか"],
+    "examples": [
+      {
+        "ja": "彼は約束の時間に遅れたばかりか、謝りもしませんでした。",
+        "furigana": "{彼|かれ}は{約束|やくそく}の{時間|じかん}に{遅|おく}れたばかりか、{謝|あやま}りもしませんでした。",
+        "en": "Not only was he late for our appointment, he didn't even apologize.",
+        "zhHant": "他不但約好的時間遲到，甚至連道歉都沒有。"
+      },
+      {
+        "ja": "この店は値段が安いばかりか、店員もとても親切です。",
+        "furigana": "この{店|みせ}は{値段|ねだん}が{安|やす}いばかりか、{店員|てんいん}もとても{親切|しんせつ}です。",
+        "en": "Not only are the prices low at this shop, the staff are really kind too.",
+        "zhHant": "這家店不但價格便宜，店員也非常親切。"
+      },
+      {
+        "ja": "薬を飲んだのに、熱が下がらないばかりか、さらに上がってしまいました。",
+        "furigana": "{薬|くすり}を{飲|の}んだのに、{熱|ねつ}が{下|さ}がらないばかりか、さらに{上|あ}がってしまいました。",
+        "en": "I took the medicine, but my fever didn't go down; it actually went up even more.",
+        "zhHant": "明明吃了藥，燒不但沒退，反而更高了。"
+      },
+      {
+        "ja": "山田さんは、英語ばかりか中国語や韓国語まで話せるんですか。",
+        "furigana": "{山田|やまだ}さんは、{英語|えいご}ばかりか{中国語|ちゅうごくご}や{韓国語|かんこくご}まで{話|はな}せるんですか。",
+        "en": "Ms. Yamada speaks not only English but even Chinese and Korean?",
+        "zhHant": "山田小姐不但會說英文，連中文和韓文都會說嗎？"
+      }
+    ],
+    "similar": ["n3-g-062", "n2-g-023", "n4-g-087"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この部屋は（　）ばかりか、日当たりも悪い。",
+        "furigana": "この{部屋|へや}は（　）ばかりか、{日当|ひあ}たりも{悪|わる}い。",
+        "options": ["{狭|せま}くて", "{狭|せま}い", "{狭|せま}く", "{狭|せま}かろう"],
+        "answer": 1,
+        "en": "Not only is this room small, it doesn't get much sunlight either.",
+        "zhHant": "這個房間不但很小，採光也很差。"
+      },
+      {
+        "kind": "form",
+        "ja": "地震で電気が止まった（　）、水道も使えなくなった。",
+        "furigana": "{地震|じしん}で{電気|でんき}が{止|と}まった（　）、{水道|すいどう}も{使|つか}えなくなった。",
+        "options": ["に{限|かぎ}って", "に{伴|ともな}って", "ばかりか", "{次第|しだい}"],
+        "answer": 2,
+        "en": "The earthquake not only cut off the power but left us without running water as well.",
+        "zhHant": "地震不但造成停電，連自來水也不能用了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{仕事|しごと}を",
+        "pieces": ["{手伝|てつだ}わない", "ばかりか", "{文句|もんく}", "まで"],
+        "suffix": "{言|い}ってきます。",
+        "en": "Not only does he not help with the work, he even complains to me.",
+        "zhHant": "他不但不幫忙工作，甚至還會跑來抱怨。"
+      }
+    ]
+  }
+]

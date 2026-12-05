@@ -1,0 +1,382 @@
+[
+  {
+    "id": "n2-g-079",
+    "level": "N2",
+    "lesson": 11,
+    "pattern": "〜にかかわらず／〜にかかわりなく",
+    "formation": "N + にかかわらず／にかかわりなく；V辞書形 + Vない形 + にかかわらず；〜かどうか + にかかわらず",
+    "meaning": {
+      "en": "regardless of; whether … or not",
+      "zhHant": "不論…；不管…"
+    },
+    "explanation": {
+      "en": "にかかわらず says that differences in something do not change the result: 天候にかかわらず、試合は行われます ('the match will be held whatever the weather'). The word before it must contain a range or a choice: a noun such as 天候, 年齢, 結果 or 金額, a pair of opposites (行く行かない, 多い少ない, 好き嫌い), or a 〜かどうか clause. にかかわりなく means the same and sounds slightly softer.",
+      "zhHant": "「にかかわらず」表示某方面的差異不會影響結果：「天候にかかわらず、試合は行われます」（不論天氣如何，比賽都會舉行）。前面的詞必須包含範圍或選項：可以是「天候」「年齢」「結果」「金額」等名詞、一對相反的詞（「行く行かない」「多い少ない」「好き嫌い」），或「〜かどうか」子句。「にかかわりなく」意思相同，語氣稍微柔和。"
+    },
+    "notes": {
+      "en": "The big trap is にもかかわらず (N3): one も turns it into 'despite', so 雨にもかかわらず means it really rained and people came anyway, while 天候にかかわらず means whatever the weather turns out to be. A single fixed situation cannot come before it (✗ 雨にかかわらず → 雨でも). It is close to を問わず, but にかかわらず also takes pairs of verbs and adjectives. It is formal (notices, rules, announcements); in conversation say 〜でも〜でも or 〜ても〜なくても.",
+      "zhHant": "最大的陷阱是 N3 的「にもかかわらず」：多一個「も」就變成『儘管』，所以「雨にもかかわらず」是真的下了雨，大家還是來了，「天候にかかわらず」則是不管天氣變成怎樣。前面不能只放一個固定的情況（✗「雨にかかわらず」→「雨でも」）。意思和「を問わず」很接近，但「にかかわらず」也能接成對的動詞或形容詞。語氣正式，常見於公告、規章和廣播；日常對話多說「〜でも〜でも」或「〜ても〜なくても」。"
+    },
+    "keys": ["にかかわらず", "にかかわりなく"],
+    "examples": [
+      {
+        "ja": "試合は、天候にかかわらず予定どおり行われます。",
+        "furigana": "{試合|しあい}は、{天候|てんこう}にかかわらず{予定|よてい}どおり{行|おこな}われます。",
+        "en": "The match will go ahead as scheduled, whatever the weather.",
+        "zhHant": "不論天氣如何，比賽都會按照預定舉行。"
+      },
+      {
+        "ja": "参加するしないにかかわらず、金曜日までにお返事ください。",
+        "furigana": "{参加|さんか}するしないにかかわらず、{金曜日|きんようび}までにお{返事|へんじ}ください。",
+        "en": "Whether or not you're coming, please reply by Friday.",
+        "zhHant": "不論參加與否，請在星期五之前回覆。"
+      },
+      {
+        "ja": "このサービスは、年齢にかかわりなく、どなたでもご利用いただけます。",
+        "furigana": "このサービスは、{年齢|ねんれい}にかかわりなく、どなたでもご{利用|りよう}いただけます。",
+        "en": "Anyone can use this service, whatever their age.",
+        "zhHant": "這項服務不論年齡，任何人都可以使用。"
+      },
+      {
+        "ja": "金額の多い少ないにかかわらず、領収書は必ずもらってください。",
+        "furigana": "{金額|きんがく}の{多|おお}い{少|すく}ないにかかわらず、{領収書|りょうしゅうしょ}は{必|かなら}ずもらってください。",
+        "en": "However large or small the amount, be sure to get a receipt.",
+        "zhHant": "不管金額多少，都請一定要拿收據。"
+      }
+    ],
+    "similar": ["n3-g-038", "n2-g-080", "n2-g-043", "n4-g-021"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この仕事は、経験が（　）にかかわらず、誰でも応募できます。",
+        "furigana": "この{仕事|しごと}は、{経験|けいけん}が（　）にかかわらず、{誰|だれ}でも{応募|おうぼ}できます。",
+        "options": ["あっても", "あるのに", "あるから", "あるかないか"],
+        "answer": 3,
+        "en": "Anyone can apply for this job, whether or not they have experience.",
+        "zhHant": "這份工作不論有沒有經驗，任何人都可以應徵。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の説明会は、天候（　）予定どおり行います。",
+        "furigana": "{明日|あした}の{説明会|せつめいかい}は、{天候|てんこう}（　）{予定|よてい}どおり{行|おこな}います。",
+        "options": ["にもかかわらず", "にかかわらず", "に{反|はん}して", "をこめて"],
+        "answer": 1,
+        "en": "Tomorrow's information session will be held as planned, whatever the weather.",
+        "zhHant": "明天的說明會不論天氣如何，都會照預定舉行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{料理|りょうり}{教室|きょうしつ}は",
+        "pieces": ["{年齢|ねんれい}", "や", "{経験|けいけん}に", "かかわらず"],
+        "suffix": "、どなたでも{参加|さんか}できます。",
+        "en": "Anyone can join this cooking class, whatever their age or experience.",
+        "zhHant": "這個烹飪教室不論年齡或經驗，任何人都可以參加。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-080",
+    "level": "N2",
+    "lesson": 11,
+    "pattern": "〜を問わず",
+    "formation": "N + を問わず；N + は問わない",
+    "meaning": {
+      "en": "regardless of; irrespective of",
+      "zhHant": "不論…；不分…；不拘…"
+    },
+    "explanation": {
+      "en": "を問わず says that a certain condition is not taken into account: 年齢を問わず、誰でも参加できます ('anyone can take part, whatever their age'). The noun usually covers a range, such as 年齢, 性別, 国籍, 経験, 季節 or 曜日, or is a pair of opposites such as 男女, 昼夜 or 国内外. 問う means 'to ask about', so the idea is 'without asking about …'. Job ads also use the sentence form 経験は問いません ('no experience required').",
+      "zhHant": "「を問わず」表示不把某個條件列入考慮：「年齢を問わず、誰でも参加できます」（不論年齡，任何人都能參加）。前面的名詞通常涵蓋一個範圍，如「年齢」「性別」「国籍」「経験」「季節」「曜日」，或是「男女」「昼夜」「国内外」等成對的反義詞。「問う」是『詢問、追究』，所以字面意思是『不追究…』。徵人廣告中也常看到句尾形式「経験は問いません」（不限經驗）。"
+    },
+    "notes": {
+      "en": "It is close to にかかわらず, but を問わず mostly follows nouns; pairs of verbs and adjectives (行く行かない, 多い少ない) sound more natural with にかかわらず. Like にかかわらず, it needs a word with variety in it: ✗ 雨を問わず → 雨でも. Compare に限らず (lesson 3, 'not only …'), which adds more items, while を問わず ignores the differences. It is formal and written (job ads, notices, the news); Chinese 不分 or 不拘 is a good match.",
+      "zhHant": "和「にかかわらず」很接近，但「を問わず」主要接名詞，成對的動詞或形容詞（「行く行かない」「多い少ない」）接「にかかわらず」比較自然。和「にかかわらず」一樣，前面的詞必須包含差異：✗「雨を問わず」→「雨でも」。請和第3課的「に限らず」（不只…）比較：「に限らず」是追加更多對象，「を問わず」則是不管其中的差別。語氣正式，屬於書面語，常見於徵人廣告、公告和新聞；中文的『不分』『不拘』很接近。"
+    },
+    "keys": ["を問わず"],
+    "examples": [
+      {
+        "ja": "この会社では、国籍を問わず多くの人が働いています。",
+        "furigana": "この{会社|かいしゃ}では、{国籍|こくせき}を{問|と}わず{多|おお}くの{人|ひと}が{働|はたら}いています。",
+        "en": "People of all nationalities work at this company.",
+        "zhHant": "這家公司裡，不分國籍，有很多人在工作。"
+      },
+      {
+        "ja": "この公園には、季節を問わず多くの観光客が来ます。",
+        "furigana": "この{公園|こうえん}には、{季節|きせつ}を{問|と}わず{多|おお}くの{観光客|かんこうきゃく}が{来|き}ます。",
+        "en": "This park draws lots of tourists in every season.",
+        "zhHant": "這座公園不論什麼季節，都有很多觀光客來訪。"
+      },
+      {
+        "ja": "最近は男女を問わず、料理を習う人が増えています。",
+        "furigana": "{最近|さいきん}は{男女|だんじょ}を{問|と}わず、{料理|りょうり}を{習|なら}う{人|ひと}が{増|ふ}えています。",
+        "en": "These days more and more people, men and women alike, are taking cooking lessons.",
+        "zhHant": "最近不分男女，學做菜的人越來越多。"
+      },
+      {
+        "ja": "このイベントは、年齢を問わず参加できるんですか。",
+        "furigana": "このイベントは、{年齢|ねんれい}を{問|と}わず{参加|さんか}できるんですか。",
+        "en": "Can anyone join this event, whatever their age?",
+        "zhHant": "這個活動不論年齡都可以參加嗎？"
+      }
+    ],
+    "similar": ["n2-g-079", "n2-g-021", "n2-g-081"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このスポーツは、男女（　）楽しめるのが魅力です。",
+        "furigana": "このスポーツは、{男女|だんじょ}（　）{楽|たの}しめるのが{魅力|みりょく}です。",
+        "options": ["に{反|はん}して", "をこめて", "を{問|と}わず", "を{契機|けいき}に"],
+        "answer": 2,
+        "en": "The appeal of this sport is that men and women alike can enjoy it.",
+        "zhHant": "這項運動的魅力在於不分男女都能樂在其中。"
+      },
+      {
+        "kind": "form",
+        "ja": "駅前のあの店は、（　）を問わず、いつも混んでいる。",
+        "furigana": "{駅前|えきまえ}のあの{店|みせ}は、（　）を{問|と}わず、いつも{混|こ}んでいる。",
+        "options": ["{平日|へいじつ}", "{曜日|ようび}", "{週末|しゅうまつ}", "{毎日|まいにち}"],
+        "answer": 1,
+        "en": "That shop in front of the station is always crowded, whatever day of the week it is.",
+        "zhHant": "車站前那家店不論星期幾，總是擠滿了人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{地震|じしん}は",
+        "pieces": ["{季節|きせつ}", "や", "{時間|じかん}を", "{問|と}わず"],
+        "suffix": "、いつ{起|お}きるかわからない。",
+        "en": "Earthquakes can strike at any time, whatever the season or the hour.",
+        "zhHant": "地震不分季節或時間，不知道何時會發生。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-081",
+    "level": "N2",
+    "lesson": 11,
+    "pattern": "〜もかまわず",
+    "formation": "N + もかまわず；V普通形 + の + もかまわず",
+    "meaning": {
+      "en": "without caring about; ignoring",
+      "zhHant": "不顧…；不在乎…"
+    },
+    "explanation": {
+      "en": "もかまわず says someone acts without caring about something people normally worry about: 人目もかまわず泣いた ('she cried, not caring who saw'). The thing ignored is often other people's eyes, the people nearby, getting dirty or wet, the rain or the late hour. A verb takes の first: 服が汚れるのもかまわず ('not caring that his clothes got dirty').",
+      "zhHant": "「もかまわず」表示某人不顧一般人會在意的事，照樣去做：「人目もかまわず泣いた」（不顧旁人的眼光哭了起來）。被忽略的通常是別人的眼光、周圍的人、弄髒或淋濕、下雨、時間很晚等。前面是動詞時先加「の」：「服が汚れるのもかまわず」（不顧衣服會弄髒）。"
+    },
+    "notes": {
+      "en": "It is not a neutral 'regardless' like にかかわらず or を問わず: it describes someone's attitude, usually another person's, with surprise or criticism, though it can also praise devotion (服が汚れるのもかまわず、けが人を助けた). It comes from かまう 'to mind', as in てもかまわない (N4) 'I don't mind if …', and 〜もかまわずに is also used. It is neutral in register and common in conversation, novels and news stories; Chinese 不顧… is a close match.",
+      "zhHant": "它不像「にかかわらず」「を問わず」那樣只是中性的『不論』，而是描述某人的態度，通常是別人，帶有驚訝或批評；不過也能用來稱讚某人的投入（「服が汚れるのもかまわず、けが人を助けた」）。來自動詞「かまう」（在意），和 N4 的「てもかまわない」（…也沒關係）同源，也可以說「〜もかまわずに」。語氣中性，常見於對話、小說和新聞報導；中文的『不顧…』很接近。"
+    },
+    "keys": ["もかまわず"],
+    "examples": [
+      {
+        "ja": "彼女は人目もかまわず、駅のホームで泣いていた。",
+        "furigana": "{彼女|かのじょ}は{人目|ひとめ}もかまわず、{駅|えき}のホームで{泣|な}いていた。",
+        "en": "She was crying on the station platform, not caring who saw her.",
+        "zhHant": "她不顧旁人的眼光，在車站月台上哭泣。"
+      },
+      {
+        "ja": "子どもたちは服が汚れるのもかまわず、泥の中で遊んでいます。",
+        "furigana": "{子|こ}どもたちは{服|ふく}が{汚|よご}れるのもかまわず、{泥|どろ}の{中|なか}で{遊|あそ}んでいます。",
+        "en": "The children are playing in the mud without a thought for their clothes.",
+        "zhHant": "孩子們不管衣服會弄髒，在泥巴裡玩耍。"
+      },
+      {
+        "ja": "隣の部屋の学生は、夜遅い時間もかまわず友達と騒いでいます。",
+        "furigana": "{隣|となり}の{部屋|へや}の{学生|がくせい}は、{夜|よる}{遅|おそ}い{時間|じかん}もかまわず{友達|ともだち}と{騒|さわ}いでいます。",
+        "en": "The student next door makes a racket with his friends, no matter how late at night it is.",
+        "zhHant": "隔壁房間的學生不管已經很晚了，還在和朋友吵吵鬧鬧。"
+      },
+      {
+        "ja": "どうしてあの人は、周りの迷惑もかまわず電話を続けるんでしょうか。",
+        "furigana": "どうしてあの{人|ひと}は、{周|まわ}りの{迷惑|めいわく}もかまわず{電話|でんわ}を{続|つづ}けるんでしょうか。",
+        "en": "Why does that man keep talking on the phone without caring how much he's bothering everyone?",
+        "zhHant": "為什麼那個人不顧給周圍的人添麻煩，一直講電話呢？"
+      }
+    ],
+    "similar": ["n2-g-080", "n2-g-079", "n4-g-104"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "父は雨に濡れるの（　）、外に干してあった服を家の中に入れた。",
+        "furigana": "{父|ちち}は{雨|あめ}に{濡|ぬ}れるの（　）、{外|そと}に{干|ほ}してあった{服|ふく}を{家|いえ}の{中|なか}に{入|い}れた。",
+        "options": ["もかまわず", "を{問|と}わず", "に{反|はん}して", "をこめて"],
+        "answer": 0,
+        "en": "Not caring that he'd get wet in the rain, my father brought in the clothes that were hanging outside.",
+        "zhHant": "爸爸不顧會被雨淋濕，把晾在外面的衣服收進了屋裡。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼は服が汚れる（　）もかまわず、倒れた人を助け起こした。",
+        "furigana": "{彼|かれ}は{服|ふく}が{汚|よご}れる（　）もかまわず、{倒|たお}れた{人|ひと}を{助|たす}け{起|お}こした。",
+        "options": ["ので", "けど", "だ", "の"],
+        "answer": 3,
+        "en": "Without caring that his clothes would get dirty, he helped up the man who had fallen.",
+        "zhHant": "他不顧衣服會弄髒，扶起了跌倒的人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{友人|ゆうじん}は",
+        "pieces": ["{夜中|よなか}", "なの", "も", "かまわず"],
+        "suffix": "、{何度|なんど}も{電話|でんわ}をかけてきた。",
+        "en": "My friend called me again and again, even though it was the middle of the night.",
+        "zhHant": "朋友不管現在是半夜，打了好幾次電話給我。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-082",
+    "level": "N2",
+    "lesson": 11,
+    "pattern": "〜にかかわる",
+    "formation": "N + にかかわる（+ N）",
+    "meaning": {
+      "en": "affecting; having a serious bearing on",
+      "zhHant": "關係到…；攸關…"
+    },
+    "explanation": {
+      "en": "にかかわる says that something has a serious effect on an important matter: 命にかかわる病気 ('a life-threatening illness'). Typical nouns are 命, 将来, 信用, 評判, 安全 and 生活. It usually modifies a noun (信用にかかわる問題 'a matter that affects our credibility') or ends the sentence (これは会社の信用にかかわる).",
+      "zhHant": "「にかかわる」表示某件事會嚴重影響到重要的事物：「命にかかわる病気」（攸關性命的疾病）。常見的名詞有「命」「将来」「信用」「評判」「安全」「生活」等。通常用來修飾名詞（「信用にかかわる問題」：攸關信譽的問題），或放在句尾（「これは会社の信用にかかわる」）。"
+    },
+    "notes": {
+      "en": "It is not a neutral 'about' like に関して (N3) or について: にかかわる means something important is at stake, so ✗ 天気にかかわる話 → 天気に関する話. Don't confuse it with にかかわらず ('regardless of'), which looks almost the same. The verb かかわる also means 'to be involved in' (事件にかかわった人 'the people involved in the case'); in kanji it is 関わる. It is used in both speech and writing, and Chinese 攸關 or 關係到 is a good match.",
+      "zhHant": "它不像 N3 的「に関して」或「について」只是中性的『關於』，「にかかわる」表示有重要的東西受到影響，所以不能說「天気にかかわる話」，要說「天気に関する話」。不要和長得幾乎一樣的「にかかわらず」（不論）搞混。動詞「かかわる」也有『牽涉、參與』的意思（「事件にかかわった人」：和案件有關的人），漢字寫作「関わる」。口語和書面都會用，中文的『攸關』『關係到』很接近。"
+    },
+    "keys": ["にかかわ(る|ります)"],
+    "examples": [
+      {
+        "ja": "この病気は、早く治療しないと命にかかわります。",
+        "furigana": "この{病気|びょうき}は、{早|はや}く{治療|ちりょう}しないと{命|いのち}にかかわります。",
+        "en": "If this illness isn't treated early, it can be life-threatening.",
+        "zhHant": "這種病如果不早點治療，會危及性命。"
+      },
+      {
+        "ja": "会社の信用にかかわる問題ですから、慎重に進めてください。",
+        "furigana": "{会社|かいしゃ}の{信用|しんよう}にかかわる{問題|もんだい}ですから、{慎重|しんちょう}に{進|すす}めてください。",
+        "en": "This could affect the company's credibility, so please handle it carefully.",
+        "zhHant": "這是攸關公司信譽的問題，請謹慎處理。"
+      },
+      {
+        "ja": "進学は将来にかかわることだから、よく考えて決めたほうがいいよ。",
+        "furigana": "{進学|しんがく}は{将来|しょうらい}にかかわることだから、よく{考|かんが}えて{決|き}めたほうがいいよ。",
+        "en": "Going on to further study affects your future, so you'd better think it over before you decide.",
+        "zhHant": "升學關係到你的將來，最好仔細想清楚再決定喔。"
+      },
+      {
+        "ja": "たった一つの小さなミスが、店の評判にかかわることもあります。",
+        "furigana": "たった{一|ひと}つの{小|ちい}さなミスが、{店|みせ}の{評判|ひょうばん}にかかわることもあります。",
+        "en": "Even a single small mistake can hurt a shop's reputation.",
+        "zhHant": "就算只是一個小失誤，也可能影響到店的名聲。"
+      }
+    ],
+    "similar": ["n3-g-043", "n2-g-079", "n2-g-064"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "これは人の命（　）問題だから、絶対にミスは許されない。",
+        "furigana": "これは{人|ひと}の{命|いのち}（　）{問題|もんだい}だから、{絶対|ぜったい}にミスは{許|ゆる}されない。",
+        "options": ["にかかわらず", "にかかわる", "を{問|と}わず", "もかまわず"],
+        "answer": 1,
+        "en": "This is a matter of life and death, so no mistakes can be allowed.",
+        "zhHant": "這是攸關人命的問題，絕對不容許任何失誤。"
+      },
+      {
+        "kind": "form",
+        "ja": "一人の社員の小さな失敗が、会社全体の信用に（　）こともある。",
+        "furigana": "{一人|ひとり}の{社員|しゃいん}の{小|ちい}さな{失敗|しっぱい}が、{会社|かいしゃ}{全体|ぜんたい}の{信用|しんよう}に（　）こともある。",
+        "options": ["かかわって", "かかわらず", "かかわる", "かかわり"],
+        "answer": 2,
+        "en": "A small mistake by a single employee can damage trust in the whole company.",
+        "zhHant": "一名員工的小失誤，也可能影響整間公司的信譽。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{医者|いしゃ}によると、",
+        "pieces": ["{命|いのち}に", "かかわる", "ような", "{病気|びょうき}では"],
+        "suffix": "ないそうです。",
+        "en": "According to the doctor, it isn't a life-threatening illness.",
+        "zhHant": "根據醫生的說法，這不是會危及性命的疾病。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-083",
+    "level": "N2",
+    "lesson": 11,
+    "pattern": "〜にこたえて／〜にこたえる",
+    "formation": "N + にこたえて／にこたえ／にこたえる N",
+    "meaning": {
+      "en": "in response to; to meet (expectations or requests)",
+      "zhHant": "回應…；響應…；不辜負…"
+    },
+    "explanation": {
+      "en": "にこたえて says someone acts so as to meet a request, an expectation or the support of others: ファンの応援にこたえて、選手が手を振った ('the players waved back in response to the fans' cheers'). Typical nouns are 期待, 声, 要望, 応援, 希望 and リクエスト. Before a noun it becomes にこたえる (利用者の声にこたえるサービス), and the potential form gives 期待にこたえられなかった ('I couldn't live up to expectations').",
+      "zhHant": "「にこたえて」表示為了滿足別人的要求、期待或支持而採取行動：「ファンの応援にこたえて、選手が手を振った」（選手揮手回應球迷的加油）。常見的名詞有「期待」「声」「要望」「応援」「希望」「リクエスト」。修飾名詞時用「にこたえる」（「利用者の声にこたえるサービス」），用可能形則是「期待にこたえられなかった」（沒能達到期待）。"
+    },
+    "notes": {
+      "en": "In kanji it is 応える, not 答える: 答える is answering a question (質問に答える), while 応える is responding to feelings and hopes (期待に応える); writing it in kana avoids the problem. Compare に応じて (lesson 2), which means adjusting to changing conditions (季節に応じて), while にこたえて means doing what people hoped for. It is neutral to formal and common in the news and at work; Chinese 回應 or 不辜負 fits well.",
+      "zhHant": "漢字寫作「応える」，不是「答える」：「答える」是回答問題（「質問に答える」），「応える」是回應心意或期望（「期待に応える」）；寫成假名就不會弄錯。請和第2課的「に応じて」比較：「に応じて」是配合不同的情況做調整（「季節に応じて」），「にこたえて」則是做到別人所期望的事。語氣中性到正式，常見於新聞和職場；中文的『回應』『不辜負』很接近。"
+    },
+    "keys": ["にこたえ(て|る|られ)"],
+    "examples": [
+      {
+        "ja": "選手たちはファンの応援にこたえて、最後まで全力で戦いました。",
+        "furigana": "{選手|せんしゅ}たちはファンの{応援|おうえん}にこたえて、{最後|さいご}まで{全力|ぜんりょく}で{戦|たたか}いました。",
+        "en": "Answering the fans' support, the players gave everything they had right to the end.",
+        "zhHant": "選手們為了回應球迷的加油，全力奮戰到最後一刻。"
+      },
+      {
+        "ja": "利用者の声にこたえて、図書館は夜九時まで開くことになりました。",
+        "furigana": "{利用者|りようしゃ}の{声|こえ}にこたえて、{図書館|としょかん}は{夜|よる}{九時|くじ}まで{開|あ}くことになりました。",
+        "en": "In response to users' requests, the library will now stay open until 9 p.m.",
+        "zhHant": "為了回應使用者的意見，圖書館決定開放到晚上九點。"
+      },
+      {
+        "ja": "お客様の希望にこたえる新しいサービスを、来月から始めます。",
+        "furigana": "お{客様|きゃくさま}の{希望|きぼう}にこたえる{新|あたら}しいサービスを、{来月|らいげつ}から{始|はじ}めます。",
+        "en": "Next month we'll launch a new service that meets our customers' wishes.",
+        "zhHant": "我們將從下個月開始，推出回應顧客需求的新服務。"
+      },
+      {
+        "ja": "部長の期待にこたえられなくて、申し訳ありません。",
+        "furigana": "{部長|ぶちょう}の{期待|きたい}にこたえられなくて、{申|もう}し{訳|わけ}ありません。",
+        "en": "I'm sorry I couldn't live up to your expectations.",
+        "zhHant": "沒能達到部長的期待，真的很抱歉。"
+      }
+    ],
+    "similar": ["n2-g-011", "n2-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "観客の拍手（　）、歌手はもう一曲歌った。",
+        "furigana": "{観客|かんきゃく}の{拍手|はくしゅ}（　）、{歌手|かしゅ}はもう{一曲|いっきょく}{歌|うた}った。",
+        "options": ["にこたえて", "を{問|と}わず", "に{反|はん}して", "もかまわず"],
+        "answer": 0,
+        "en": "In response to the audience's applause, the singer sang one more song.",
+        "zhHant": "為了回應觀眾的掌聲，歌手又唱了一首歌。"
+      },
+      {
+        "kind": "form",
+        "ja": "市民の声に（　）、駅前に自転車置き場が作られた。",
+        "furigana": "{市民|しみん}の{声|こえ}に（　）、{駅前|えきまえ}に{自転車|じてんしゃ}{置|お}き{場|ば}が{作|つく}られた。",
+        "options": ["こたえる", "こたえて", "こたえた", "こたえれば"],
+        "answer": 1,
+        "en": "In response to residents' requests, a bicycle parking area was built in front of the station.",
+        "zhHant": "為了回應市民的意見，車站前設置了腳踏車停車場。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{監督|かんとく}の",
+        "pieces": ["{期待|きたい}に", "こたえる", "ような", "{活躍|かつやく}が"],
+        "suffix": "できなかった。",
+        "en": "I didn't manage to play well enough to meet the coach's expectations.",
+        "zhHant": "我沒能有不辜負教練期待的表現。"
+      }
+    ]
+  }
+]

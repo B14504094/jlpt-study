@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-001",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜際（に）",
+    "formation": "V辞書形／Vた形 + 際（に）；N + の + 際（に）",
+    "meaning": {
+      "en": "when; on the occasion of (formal)",
+      "zhHant": "…的時候；…之際（正式）"
+    },
+    "explanation": {
+      "en": "際 (さい) is a formal word for 'time, occasion' and works like a stiff とき: ご利用の際は ('when using this service'), 来日した際に ('when I came to Japan'). Use a verb in the dictionary form for an occasion that is still ahead or under way, and the た-form for one that has already happened; a noun takes の, often with the polite prefix ご or お (ご注文の際, お帰りの際). It is the word you see on notices and hear in announcements, and it is everywhere in business emails.",
+      "zhHant": "「際」（唸作「さい」）是『時候、時機』的正式說法，用法像比較生硬的「とき」：「ご利用の際は」（使用時）、「来日した際に」（來日本的時候）。還沒發生或正在進行的事用動詞辭書形，已經發生的事用「た」形；名詞要加「の」，而且常加上表示禮貌的「ご」或「お」（「ご注文の際」「お帰りの際」）。公告、廣播和商業書信中隨處可見。"
+    },
+    "notes": {
+      "en": "It sounds formal, so in everyday talk just use とき. 'When I was a child' is 子どものとき, never 子どもの際, because 際 marks one particular occasion, not a stretch of life. Compared with に際して (a special one-time event), 際 also covers routine situations, which is why notices say ご利用の際は. English 'upon …' or 'when …ing' in a notice is a good match, and so is Chinese …時 or …之際.",
+      "zhHant": "語氣正式，日常會話用「とき」就好。『小時候』要說「子どものとき」，不能說「子どもの際」，因為「際」指的是某個特定的場合，而不是一段人生時期。和「に際して」（特別的、一次性的場合）相比，「際」也能用在日常反覆發生的情況，所以公告上會寫「ご利用の際は」。英文告示中的 upon …、when …ing，以及中文的『…時』『…之際』都很接近。"
+    },
+    "keys": ["際(には|に|は)?"],
+    "examples": [
+      {
+        "ja": "会議室をご利用の際は、受付でお名前をお書きください。",
+        "furigana": "{会議室|かいぎしつ}をご{利用|りよう}の{際|さい}は、{受付|うけつけ}でお{名前|なまえ}をお{書|か}きください。",
+        "en": "When using the meeting room, please write your name at reception.",
+        "zhHant": "使用會議室時，請在櫃台寫下您的名字。"
+      },
+      {
+        "ja": "以前この町を訪れた際に、偶然この店を見つけました。",
+        "furigana": "{以前|いぜん}この{町|まち}を{訪|おとず}れた{際|さい}に、{偶然|ぐうぜん}この{店|みせ}を{見|み}つけました。",
+        "en": "When I visited this town before, I happened to find this shop.",
+        "zhHant": "以前造訪這個小鎮時，我偶然發現了這家店。"
+      },
+      {
+        "ja": "地震が起きた際は、エレベーターを使わないでください。",
+        "furigana": "{地震|じしん}が{起|お}きた{際|さい}は、エレベーターを{使|つか}わないでください。",
+        "en": "In the event of an earthquake, do not use the elevators.",
+        "zhHant": "發生地震時，請不要搭乘電梯。"
+      },
+      {
+        "ja": "パスポートを申請する際には、何が必要ですか。",
+        "furigana": "パスポートを{申請|しんせい}する{際|さい}には、{何|なに}が{必要|ひつよう}ですか。",
+        "en": "What do I need when I apply for a passport?",
+        "zhHant": "申請護照的時候需要準備什麼？"
+      }
+    ],
+    "similar": ["n5-g-065", "n4-g-064", "n2-g-002", "n2-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "書類を（　）際には、必ずはんこをお持ちください。",
+        "furigana": "{書類|しょるい}を（　）{際|さい}には、{必|かなら}ずはんこをお{持|も}ちください。",
+        "options": ["{提出|ていしゅつ}して", "{提出|ていしゅつ}し", "{提出|ていしゅつ}する", "{提出|ていしゅつ}しよう"],
+        "answer": 2,
+        "en": "When you submit the documents, be sure to bring your personal seal.",
+        "zhHant": "提交文件時，請務必攜帶印章。"
+      },
+      {
+        "kind": "particle",
+        "ja": "お帰り（　）際は、お忘れ物のないようご注意ください。",
+        "furigana": "お{帰|かえ}り（　）{際|さい}は、お{忘|わす}れ{物|もの}のないようご{注意|ちゅうい}ください。",
+        "options": ["な", "の", "に", "で"],
+        "answer": 1,
+        "en": "When you leave, please make sure you haven't left anything behind.",
+        "zhHant": "離開的時候，請注意不要遺忘隨身物品。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "これは{先週|せんしゅう}、{北海道|ほっかいどう}へ",
+        "pieces": ["{出張|しゅっちょう}", "した", "{際|さい}に", "{買|か}って"],
+        "suffix": "きたお{土産|みやげ}です。",
+        "en": "This is a souvenir I bought when I went to Hokkaido on business last week.",
+        "zhHant": "這是我上週去北海道出差時買回來的伴手禮。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-002",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜に際して／〜に際し",
+    "formation": "N／V辞書形 + に際して（に際し）；N + に際しての + N",
+    "meaning": {
+      "en": "on the occasion of; upon (a special event)",
+      "zhHant": "在…之際；值此…之時"
+    },
+    "explanation": {
+      "en": "に際して marks a special, one-time event such as joining a company, signing a contract, moving house or opening a shop, and the second half says what is done on that occasion: a greeting, a procedure, a warning. It follows a noun (入社に際して) or a verb in the dictionary form (契約を結ぶに際して). に際し is the stiffer written form, and に際しての links to a noun: 引っ越しに際しての手続き ('the procedures for moving').",
+      "zhHant": "「に際して」用在進公司、簽約、搬家、開店等特別的、一次性的事情上，後半句說明在這個場合要做什麼，例如致詞、辦手續或提醒注意事項。前面接名詞（「入社に際して」）或動詞辭書形（「契約を結ぶに際して」）。「に際し」是更生硬的書面說法；修飾名詞時用「に際しての」：「引っ越しに際しての手続き」（搬家時的手續）。"
+    },
+    "notes": {
+      "en": "It is more formal than 際 and is kept for occasions that matter, so it sounds odd with daily routines (✗ 毎朝の食事に際して). It does not follow the た-form: say 卒業するに際して or 卒業に際して, not ✗ 卒業したに際して. にあたって is often interchangeable; に際して looks at the moment itself, while にあたって leans toward getting ready for a task. It belongs to speeches, notices and business writing; Chinese 值此…之際 has the same ring.",
+      "zhHant": "比「際」更正式，只用在重要的場合，用在每天的例行公事上會很奇怪（✗「毎朝の食事に際して」）。前面不接「た」形：要說「卒業するに際して」或「卒業に際して」，不說✗「卒業したに際して」。「にあたって」常常可以互換；「に際して」著重在那個時刻本身，「にあたって」則偏向為了做某件事而事先準備。屬於演講、公告和商業文書的用語，和中文『值此…之際』的語感相同。"
+    },
+    "keys": ["に際し(ての|て)?"],
+    "examples": [
+      {
+        "ja": "入社に際して、健康診断を受けていただきます。",
+        "furigana": "{入社|にゅうしゃ}に{際|さい}して、{健康|けんこう}{診断|しんだん}を{受|う}けていただきます。",
+        "en": "Upon joining the company, you will be asked to have a medical checkup.",
+        "zhHant": "進公司時，需要請您接受健康檢查。"
+      },
+      {
+        "ja": "契約に際し、身分証明書をご用意ください。",
+        "furigana": "{契約|けいやく}に{際|さい}し、{身分|みぶん}{証明書|しょうめいしょ}をご{用意|ようい}ください。",
+        "en": "Please have your ID ready when signing the contract.",
+        "zhHant": "簽約時，請準備好身分證明文件。"
+      },
+      {
+        "ja": "引っ越しに際しての手続きは、インターネットでもできます。",
+        "furigana": "{引|ひ}っ{越|こ}しに{際|さい}しての{手続|てつづ}きは、インターネットでもできます。",
+        "en": "The paperwork for moving house can also be done online.",
+        "zhHant": "搬家時的相關手續也可以在網路上辦理。"
+      },
+      {
+        "ja": "新しい店のオープンに際して、何か特別なイベントを行う予定はありますか。",
+        "furigana": "{新|あたら}しい{店|みせ}のオープンに{際|さい}して、{何|なに}か{特別|とくべつ}なイベントを{行|おこな}う{予定|よてい}はありますか。",
+        "en": "Are you planning any special events for the opening of the new store?",
+        "zhHant": "新店開幕時，有沒有計畫舉辦什麼特別的活動？"
+      }
+    ],
+    "similar": ["n2-g-001", "n2-g-003", "n2-g-004"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "社長の交代（　）、記念のパーティーが開かれました。",
+        "furigana": "{社長|しゃちょう}の{交代|こうたい}（　）、{記念|きねん}のパーティーが{開|ひら}かれました。",
+        "options": ["について", "にとって", "に{対|たい}して", "に{際|さい}して"],
+        "answer": 3,
+        "en": "A commemorative party was held on the occasion of the change of company president.",
+        "zhHant": "值此社長交接之際，公司舉辦了紀念派對。"
+      },
+      {
+        "kind": "form",
+        "ja": "大学を（　）に際して、お世話になった先生方にお礼の手紙を書きました。",
+        "furigana": "{大学|だいがく}を（　）に{際|さい}して、お{世話|せわ}になった{先生方|せんせいがた}にお{礼|れい}の{手紙|てがみ}を{書|か}きました。",
+        "options": ["{卒業|そつぎょう}する", "{卒業|そつぎょう}した", "{卒業|そつぎょう}して", "{卒業|そつぎょう}し"],
+        "answer": 0,
+        "en": "On graduating from university, I wrote thank-you letters to the teachers who had helped me.",
+        "zhHant": "大學畢業之際，我寫了感謝信給照顧過我的老師們。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{新|あたら}しいシステムへの",
+        "pieces": ["{変更|へんこう}", "に", "{際|さい}して", "{社員|しゃいん}{向|む}けの"],
+        "suffix": "{説明会|せつめいかい}が{開|ひら}かれます。",
+        "en": "A briefing for employees will be held for the switch to the new system.",
+        "zhHant": "因應改用新系統，公司將舉辦員工說明會。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-003",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜にあたって／〜にあたり",
+    "formation": "N／V辞書形 + にあたって（にあたり・にあたっては）",
+    "meaning": {
+      "en": "when starting; on undertaking (something important)",
+      "zhHant": "在…之際；在著手…時"
+    },
+    "explanation": {
+      "en": "にあたって is used when you are about to take on something important, such as a new year, a new job, a project or a speech, and the second half says what you do to prepare, what is needed, or how you feel about it: 新年を迎えるにあたって、目標を立てた ('As the new year began, I set some goals'). It follows a noun or a verb in the dictionary form. にあたり is the more written version, and にあたっては puts the stress on 'when doing this'.",
+      "zhHant": "「にあたって」用在即將著手重要的事情時，例如迎接新年、開始新工作、執行計畫或上台致詞，後半句說明為此要做的準備、需要的東西或自己的心情：「新年を迎えるにあたって、目標を立てた」（迎接新年之際，訂下了目標）。前面接名詞或動詞辭書形。「にあたり」是更書面的說法，「にあたっては」則加強『在做這件事的時候』的語氣。"
+    },
+    "notes": {
+      "en": "Formal: you hear it in speeches, greetings and business documents, and with a trivial action it sounds comical (✗ 昼ご飯を食べるにあたって). It is close to に際して, but にあたって suits the attitude or preparation a task needs, as in 始めるにあたって、これを読んでください ('Before you start, please read this'). It does not follow the た-form. Don't mix it up with 当たる meaning 'to hit' or 'to win' (宝くじが当たる).",
+      "zhHant": "語氣正式，常出現在演講、致詞和商業文書中，用在小事上聽起來會很滑稽（✗「昼ご飯を食べるにあたって」）。和「に際して」很接近，但「にあたって」更適合表達做某件事時應有的態度或準備，例如「始めるにあたって、これを読んでください」（開始之前請先讀這個）。前面不接「た」形。不要和表示『打中、中獎』的「当たる」（「宝くじが当たる」）混淆。"
+    },
+    "keys": ["にあた(っては|って|り)"],
+    "examples": [
+      {
+        "ja": "新年を迎えるにあたって、今年の目標を手帳に書きました。",
+        "furigana": "{新年|しんねん}を{迎|むか}えるにあたって、{今年|ことし}の{目標|もくひょう}を{手帳|てちょう}に{書|か}きました。",
+        "en": "As the new year began, I wrote down this year's goals in my planner.",
+        "zhHant": "迎接新年之際，我把今年的目標寫在記事本上。"
+      },
+      {
+        "ja": "会議を始めるにあたり、部長から一言お願いします。",
+        "furigana": "{会議|かいぎ}を{始|はじ}めるにあたり、{部長|ぶちょう}から{一言|ひとこと}お{願|ねが}いします。",
+        "en": "Before we begin the meeting, I'd like to ask our department head to say a few words.",
+        "zhHant": "會議開始之前，想請部長跟大家說幾句話。"
+      },
+      {
+        "ja": "海外で働くにあたって、どんな準備をしておけばいいでしょうか。",
+        "furigana": "{海外|かいがい}で{働|はたら}くにあたって、どんな{準備|じゅんび}をしておけばいいでしょうか。",
+        "en": "What should I do to prepare for working abroad?",
+        "zhHant": "要到國外工作，應該先做好哪些準備呢？"
+      },
+      {
+        "ja": "アンケート調査を行うにあたっては、個人情報の扱いに十分注意しなければなりません。",
+        "furigana": "アンケート{調査|ちょうさ}を{行|おこな}うにあたっては、{個人|こじん}{情報|じょうほう}の{扱|あつか}いに{十分|じゅうぶん}{注意|ちゅうい}しなければなりません。",
+        "en": "When carrying out a survey, we must be very careful about how we handle personal information.",
+        "zhHant": "進行問卷調查時，必須非常注意個人資料的處理方式。"
+      }
+    ],
+    "similar": ["n2-g-002", "n2-g-001", "n2-g-004"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "論文を（　）にあたって、たくさんの資料を集めました。",
+        "furigana": "{論文|ろんぶん}を（　）にあたって、たくさんの{資料|しりょう}を{集|あつ}めました。",
+        "options": ["{書|か}く", "{書|か}いた", "{書|か}いて", "{書|か}き"],
+        "answer": 0,
+        "en": "Before writing my thesis, I gathered a lot of materials.",
+        "zhHant": "撰寫論文之際，我蒐集了大量資料。"
+      },
+      {
+        "kind": "form",
+        "ja": "自分の店を開く（　）、銀行からお金を借りることにしました。",
+        "furigana": "{自分|じぶん}の{店|みせ}を{開|ひら}く（　）、{銀行|ぎんこう}からお{金|かね}を{借|か}りることにしました。",
+        "options": ["にかけて", "にあたって", "{最中|さいちゅう}に", "にわたって"],
+        "answer": 1,
+        "en": "When I opened my own shop, I decided to borrow money from the bank.",
+        "zhHant": "自己開店之際，我決定向銀行借錢。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{留学|りゅうがく}する",
+        "pieces": ["に", "あたって", "{必要|ひつよう}な", "{書類|しょるい}を"],
+        "suffix": "{教|おし}えていただけますか。",
+        "en": "Could you tell me which documents I need for studying abroad?",
+        "zhHant": "可以告訴我出國留學需要哪些文件嗎？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-004",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜に先立って／〜に先立ち",
+    "formation": "N／V辞書形 + に先立って（に先立ち）；N + に先立つ + N",
+    "meaning": {
+      "en": "prior to; before (formal)",
+      "zhHant": "在…之前（先…）"
+    },
+    "explanation": {
+      "en": "Aに先立って (さきだって) B says that B is done first, ahead of an important event A, usually as preparation or as an opening step: 工事に先立って、説明会が開かれた ('Before the construction work, a briefing was held'). A is a planned public event such as a release, a ceremony, a game or a construction project. に先立ち is the more written form, and に先立つ links to a noun (試合に先立つ記者会見, 'the press conference before the match').",
+      "zhHant": "「Aに先立ってB」（「先立って」唸作「さきだって」）表示在重要的事情A之前，先做B，通常是準備工作或開場的步驟：「工事に先立って、説明会が開かれた」（施工之前先舉辦了說明會）。A是事先安排好的公開活動，例如發售、典禮、比賽或工程。「に先立ち」是更書面的說法，修飾名詞時用「に先立つ」（「試合に先立つ記者会見」，賽前記者會）。"
+    },
+    "notes": {
+      "en": "It is a formal 前に, typical of news, notices and official speeches; for ordinary things just say 前に (✗ 寝るに先立って歯を磨く). Don't confuse it with に際して and にあたって, which mean 'at the time of' or 'when taking on'; に先立って clearly puts B before A. English 'prior to' and Chinese 在…之前先… are close, but A should be an event worth announcing.",
+      "zhHant": "這是正式的「前に」，常見於新聞、公告和正式致詞；一般的事情說「前に」就好（✗「寝るに先立って歯を磨く」）。不要和「に際して」「にあたって」混淆，那兩個是『在…的時候、在著手…時』，「に先立って」則清楚表示B發生在A之前。英文的 prior to、中文的『在…之前先…』都很接近，但要記得A應該是值得對外公告的活動。"
+    },
+    "keys": ["に先立(って|ち|つ)"],
+    "examples": [
+      {
+        "ja": "新しいゲームの発売に先立って、一部の店で試しに遊べるイベントが開かれました。",
+        "furigana": "{新|あたら}しいゲームの{発売|はつばい}に{先立|さきだ}って、{一部|いちぶ}の{店|みせ}で{試|ため}しに{遊|あそ}べるイベントが{開|ひら}かれました。",
+        "en": "Ahead of the new game's release, some stores held events where people could try it out.",
+        "zhHant": "新遊戲發售之前，部分店家先舉辦了試玩活動。"
+      },
+      {
+        "ja": "工事に先立ち、近所の住民向けの説明会が行われます。",
+        "furigana": "{工事|こうじ}に{先立|さきだ}ち、{近所|きんじょ}の{住民|じゅうみん}{向|む}けの{説明会|せつめいかい}が{行|おこな}われます。",
+        "en": "Prior to the construction work, a briefing will be held for local residents.",
+        "zhHant": "施工之前，將為附近居民舉辦說明會。"
+      },
+      {
+        "ja": "面接に先立って、簡単な筆記試験を受けていただきます。",
+        "furigana": "{面接|めんせつ}に{先立|さきだ}って、{簡単|かんたん}な{筆記|ひっき}{試験|しけん}を{受|う}けていただきます。",
+        "en": "Before the interview, we'll ask you to take a short written test.",
+        "zhHant": "面試之前，要請您先參加簡單的筆試。"
+      },
+      {
+        "ja": "会議に先立って、資料を皆さんにメールで送っておいていただけますか。",
+        "furigana": "{会議|かいぎ}に{先立|さきだ}って、{資料|しりょう}を{皆|みな}さんにメールで{送|おく}っておいていただけますか。",
+        "en": "Could you email the materials to everyone ahead of the meeting?",
+        "zhHant": "可以在會議之前，先把資料用電子郵件寄給大家嗎？"
+      }
+    ],
+    "similar": ["n5-g-054", "n2-g-002", "n2-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "コンサートが（　）に先立って、歌手のインタビューがテレビで放送された。",
+        "furigana": "コンサートが（　）に{先立|さきだ}って、{歌手|かしゅ}のインタビューがテレビで{放送|ほうそう}された。",
+        "options": ["{始|はじ}まった", "{始|はじ}まり", "{始|はじ}まって", "{始|はじ}まる"],
+        "answer": 3,
+        "en": "Before the concert began, an interview with the singer was shown on TV.",
+        "zhHant": "演唱會開始之前，電視上先播出了歌手的訪問。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい図書館のオープン（　）、市民向けの見学会が開かれた。",
+        "furigana": "{新|あたら}しい{図書館|としょかん}のオープン（　）、{市民|しみん}{向|む}けの{見学会|けんがくかい}が{開|ひら}かれた。",
+        "options": ["ばかりか", "に{先立|さきだ}って", "をはじめ", "にわたって"],
+        "answer": 1,
+        "en": "Before the new library opened, a tour was held for local residents.",
+        "zhHant": "新圖書館開館之前，先舉辦了市民參觀活動。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{新|あたら}しい{道路|どうろ}の",
+        "pieces": ["{開通|かいつう}", "に", "{先立|さきだ}って", "{記念|きねん}の"],
+        "suffix": "イベントが{行|おこな}われました。",
+        "en": "Ahead of the opening of the new road, a commemorative event was held.",
+        "zhHant": "新道路通車之前，舉辦了紀念活動。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-005",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜次第（すぐ）",
+    "formation": "Vます形（ますを取る）+ 次第；N（する動詞の名詞）+ 次第",
+    "meaning": {
+      "en": "as soon as … (then)",
+      "zhHant": "一…就（立刻）…"
+    },
+    "explanation": {
+      "en": "A次第B says that B will be done right after A happens: 分かり次第、ご連絡します ('I'll contact you as soon as I know'). A is something expected to happen, and B is what the speaker will do or asks someone to do. It follows the ます-stem (届き次第, 終わり次第) or a する-noun (到着次第, 決定次第), and it is a fixture of business phone calls, emails and announcements.",
+      "zhHant": "「A次第B」表示A一發生就立刻做B：「分かり次第、ご連絡します」（一知道就跟您聯絡）。A是預期會發生的事，B是說話者打算做的事或請對方做的事。前面接動詞「ます」形去掉「ます」（「届き次第」「終わり次第」）或「する」動詞的名詞（「到着次第」「決定次第」），在商務電話、電子郵件和廣播中非常常見。"
+    },
+    "notes": {
+      "en": "B must be a plan, promise or request, never something that already happened: for 'As soon as I got home, it started raining', use 家に着いたとたん or 着くとすぐ, not ✗ 着き次第. That is the key difference from N3 たとたん, which describes a past surprise. Don't confuse it with 次第だ／次第で ('depends on', next lesson), which follows a noun: 天気次第. Polite and businesslike; Chinese 一…就… fits, but only for actions still to come.",
+      "zhHant": "B必須是計畫、承諾或請求，不能是已經發生的事：『我一到家就下起雨來』要說「家に着いたとたん」或「着くとすぐ」，不能說✗「着き次第」。這就是它和N3「たとたん」最大的不同，「たとたん」描述的是過去的意外。也不要和下一課表示『取決於』的「次第だ／次第で」混淆，那個前面接名詞：「天気次第」。語氣禮貌、帶有公事的感覺；中文的『一…就…』可以對應，但只能用在還沒做的動作上。"
+    },
+    "keys": ["次第"],
+    "examples": [
+      {
+        "ja": "詳しいことが分かり次第、メールでお知らせします。",
+        "furigana": "{詳|くわ}しいことが{分|わ}かり{次第|しだい}、メールでお{知|し}らせします。",
+        "en": "We'll let you know by email as soon as we have the details.",
+        "zhHant": "一知道詳細情況，就會用電子郵件通知您。"
+      },
+      {
+        "ja": "準備ができ次第、会議を始めましょう。",
+        "furigana": "{準備|じゅんび}ができ{次第|しだい}、{会議|かいぎ}を{始|はじ}めましょう。",
+        "en": "Let's start the meeting as soon as everything is ready.",
+        "zhHant": "準備好就馬上開會吧。"
+      },
+      {
+        "ja": "空港に着き次第、こちらにお電話をいただけますか。",
+        "furigana": "{空港|くうこう}に{着|つ}き{次第|しだい}、こちらにお{電話|でんわ}をいただけますか。",
+        "en": "Could you give us a call as soon as you arrive at the airport?",
+        "zhHant": "一到機場，可以打個電話給我們嗎？"
+      },
+      {
+        "ja": "新しい担当者が決定次第、改めてご連絡いたします。",
+        "furigana": "{新|あたら}しい{担当者|たんとうしゃ}が{決定|けってい}{次第|しだい}、{改|あらた}めてご{連絡|れんらく}いたします。",
+        "en": "We will get in touch again as soon as a new person in charge has been decided.",
+        "zhHant": "一決定新的負責人，我們會再另行通知您。"
+      }
+    ],
+    "similar": ["n3-g-003", "n2-g-006", "n2-g-012"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "雨が（　）次第、出発しましょう。",
+        "furigana": "{雨|あめ}が（　）{次第|しだい}、{出発|しゅっぱつ}しましょう。",
+        "options": ["やんだ", "やむ", "やみ", "やんで"],
+        "answer": 2,
+        "en": "Let's set off as soon as the rain stops.",
+        "zhHant": "雨一停就出發吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "資料が（　）、すぐにお送りします。",
+        "furigana": "{資料|しりょう}が（　）、すぐにお{送|おく}りします。",
+        "options": ["{完成|かんせい}し{次第|しだい}", "{完成|かんせい}したとたん", "{完成|かんせい}するうちに", "{完成|かんせい}した{最中|さいちゅう}に"],
+        "answer": 0,
+        "en": "We'll send you the materials as soon as they're finished.",
+        "zhHant": "資料一完成，就會立刻寄給您。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会議|かいぎ}の{日程|にってい}が",
+        "pieces": ["{決|き}まり", "{次第|しだい}", "{皆|みな}さんに", "お{知|し}らせ"],
+        "suffix": "します。",
+        "en": "As soon as the meeting schedule is decided, I'll let everyone know.",
+        "zhHant": "會議日程一確定，我就會通知大家。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-006",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜か〜ないかのうちに",
+    "formation": "V辞書形／Vた形 + か + Vない形 + かのうちに（同じ動詞を繰り返す）",
+    "meaning": {
+      "en": "no sooner … than; just as",
+      "zhHant": "剛…（還沒…完）就…；幾乎同時"
+    },
+    "explanation": {
+      "en": "AかAないかのうちにB repeats the same verb, positive and then negative, to say that B happened so fast you could hardly tell whether A had finished: チャイムが鳴るか鳴らないかのうちに、学生たちは教室を出た ('The bell had barely rung when the students left the classroom'). The first verb is in the dictionary form or the た-form. The second half describes something that actually happened, often someone's hasty or impatient behavior.",
+      "zhHant": "「AかAないかのうちにB」把同一個動詞的肯定和否定重複一次，表示B發生得非常快，快到幾乎分不清A到底完成了沒有：「チャイムが鳴るか鳴らないかのうちに、学生たちは教室を出た」（鐘聲才剛響，學生們就離開教室了）。第一個動詞用辭書形或「た」形。後半句描述實際發生的事，常用來形容某人急急忙忙或沒耐性的行為。"
+    },
+    "notes": {
+      "en": "Because it describes facts, the second half can't be a wish, plan or request (✗ 着くか着かないかのうちに電話してください; use 着き次第). Compared with N3 たとたん ('the moment …, something unexpected happened'), this pattern stresses that the two things almost overlap. Learners often forget to repeat the verb; think of it as 'A or not A' plus のうちに, 'within that moment'. It is a little literary, typical of stories and descriptive writing.",
+      "zhHant": "因為描述的是事實，後半句不能是願望、計畫或請求（✗「着くか着かないかのうちに電話してください」，這時要用「着き次第」）。和N3的「たとたん」（一…就發生了意外的事）相比，這個句型強調兩件事幾乎同時發生。學習者常忘記重複動詞；可以把它理解成『A還是沒A』加上「のうちに」（就在那一瞬間）。語氣稍帶文學性，常見於故事和描寫性的文章。"
+    },
+    "keys": ["[一-鿿]+[ぁ-ん]{1,3}か[一-鿿]+[ぁ-ん]{0,3}ないかのうちに", "ないかのうちに"],
+    "examples": [
+      {
+        "ja": "授業終了のチャイムが鳴るか鳴らないかのうちに、学生たちは教室を飛び出していきました。",
+        "furigana": "{授業|じゅぎょう}{終了|しゅうりょう}のチャイムが{鳴|な}るか{鳴|な}らないかのうちに、{学生|がくせい}たちは{教室|きょうしつ}を{飛|と}び{出|だ}していきました。",
+        "en": "The end-of-class bell had barely rung when the students rushed out of the classroom.",
+        "zhHant": "下課鐘聲才剛響起，學生們就衝出了教室。"
+      },
+      {
+        "ja": "息子は布団に入るか入らないかのうちに、もう寝てしまいました。",
+        "furigana": "{息子|むすこ}は{布団|ふとん}に{入|はい}るか{入|はい}らないかのうちに、もう{寝|ね}てしまいました。",
+        "en": "My son was asleep almost the moment he got into bed.",
+        "zhHant": "兒子才剛鑽進被窩，就已經睡著了。"
+      },
+      {
+        "ja": "電車のドアが開くか開かないかのうちに、たくさんの乗客が降りてきました。",
+        "furigana": "{電車|でんしゃ}のドアが{開|ひら}くか{開|ひら}かないかのうちに、たくさんの{乗客|じょうきゃく}が{降|お}りてきました。",
+        "en": "The train doors had hardly opened when a crowd of passengers came pouring out.",
+        "zhHant": "電車的門才剛打開，大批乘客就湧了出來。"
+      },
+      {
+        "ja": "彼女は席に着いたか着かないかのうちに、パソコンを開いて仕事を始めました。",
+        "furigana": "{彼女|かのじょ}は{席|せき}に{着|つ}いたか{着|つ}かないかのうちに、パソコンを{開|ひら}いて{仕事|しごと}を{始|はじ}めました。",
+        "en": "She had barely sat down when she opened her laptop and got to work.",
+        "zhHant": "她才剛坐下，就打開電腦開始工作了。"
+      }
+    ],
+    "similar": ["n3-g-003", "n2-g-007", "n2-g-005"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は料理がテーブルに（　）か置かれないかのうちに、食べ始めた。",
+        "furigana": "{彼|かれ}は{料理|りょうり}がテーブルに（　）か{置|お}かれないかのうちに、{食|た}べ{始|はじ}めた。",
+        "options": ["{置|お}かれて", "{置|お}かれず", "{置|お}かれよう", "{置|お}かれる"],
+        "answer": 3,
+        "en": "He started eating almost before the food had even been put on the table.",
+        "zhHant": "菜才剛放上桌，他就開始吃了。"
+      },
+      {
+        "kind": "form",
+        "ja": "社長の話が（　）、会場から大きな拍手が起こった。",
+        "furigana": "{社長|しゃちょう}の{話|はなし}が（　）、{会場|かいじょう}から{大|おお}きな{拍手|はくしゅ}が{起|お}こった。",
+        "options": ["{終|お}わり{次第|しだい}", "{終|お}わるにあたって", "{終|お}わるか{終|お}わらないかのうちに", "{終|お}わってからというもの"],
+        "answer": 2,
+        "en": "The president had barely finished speaking when loud applause broke out in the hall.",
+        "zhHant": "社長的話才剛說完，會場就響起了熱烈的掌聲。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{娘|むすめ}は{家|いえ}に",
+        "pieces": ["{帰|かえ}る", "か", "{帰|かえ}らない", "かのうちに"],
+        "suffix": "、また{遊|あそ}びに{出|で}かけていきました。",
+        "en": "My daughter had barely got home when she went out to play again.",
+        "zhHant": "女兒才剛回到家，就又出去玩了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-007",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜かと思うと／〜かと思ったら",
+    "formation": "Vた形 + かと思うと／かと思ったら",
+    "meaning": {
+      "en": "just when …, (something else suddenly happens)",
+      "zhHant": "剛…就（突然）…；才剛…馬上又…"
+    },
+    "explanation": {
+      "en": "Aたかと思うとB describes two things the speaker sees happen one right after the other, where B is a sudden or surprising change: 空が暗くなったかと思うと、雨が降り出した ('No sooner had the sky gone dark than it started to rain'). A is in the た-form. かと思ったら is the more conversational version, and it can also mean 'I thought …, but actually': もう帰ったのかと思ったら、まだ会社にいた ('I thought he'd gone home, but he was still at the office').",
+      "zhHant": "「Aたかと思うとB」描述說話者看到兩件事接連發生，B是突然的或令人意外的變化：「空が暗くなったかと思うと、雨が降り出した」（天空才剛暗下來，就下起雨了）。A用「た」形。「かと思ったら」比較口語，另外還能表示『原本以為…，結果卻…』：「もう帰ったのかと思ったら、まだ会社にいた」（還以為他已經回家了，沒想到還在公司）。"
+    },
+    "notes": {
+      "en": "You describe other people or things as an observer, so it is not used for your own actions (✗ 私は家に帰ったかと思うと、すぐ寝た), and the second half can't be a wish or request. Compared with N3 たとたん, it often shows a contrast or a quick back-and-forth change (泣いたかと思うと笑う); compared with か〜ないかのうちに, the focus is on surprise rather than near overlap. かと思うと is fine in writing, and かと思ったら is common in speech.",
+      "zhHant": "這是站在旁觀者的角度描述別人或事物，所以不用在自己的動作上（✗「私は家に帰ったかと思うと、すぐ寝た」），後半句也不能是願望或請求。和N3的「たとたん」相比，它常表示對比或來回的快速變化（「泣いたかと思うと笑う」）；和「か〜ないかのうちに」相比，重點在於意外，而不是兩件事幾乎重疊。「かと思うと」也能用在書面，「かと思ったら」則常用於口語。"
+    },
+    "keys": ["かと思(うと|ったら)"],
+    "examples": [
+      {
+        "ja": "空が急に暗くなったかと思うと、激しい雨が降り出しました。",
+        "furigana": "{空|そら}が{急|きゅう}に{暗|くら}くなったかと{思|おも}うと、{激|はげ}しい{雨|あめ}が{降|ふ}り{出|だ}しました。",
+        "en": "The sky suddenly went dark, and the next moment heavy rain was pouring down.",
+        "zhHant": "天空突然暗了下來，緊接著就下起了大雨。"
+      },
+      {
+        "ja": "弟は帰ってきたかと思ったら、またすぐに出かけていきました。",
+        "furigana": "{弟|おとうと}は{帰|かえ}ってきたかと{思|おも}ったら、またすぐに{出|で}かけていきました。",
+        "en": "My little brother had only just come home when he went straight back out again.",
+        "zhHant": "弟弟才剛回家，馬上又出門了。"
+      },
+      {
+        "ja": "部長は会議室に入ってきたかと思うと、何も言わずに出ていきました。",
+        "furigana": "{部長|ぶちょう}は{会議室|かいぎしつ}に{入|はい}ってきたかと{思|おも}うと、{何|なに}も{言|い}わずに{出|で}ていきました。",
+        "en": "The department head came into the meeting room and then walked out without a word.",
+        "zhHant": "部長才剛走進會議室，就一句話也沒說地離開了。"
+      },
+      {
+        "ja": "やっと晴れたかと思ったら、また雨ですか。",
+        "furigana": "やっと{晴|は}れたかと{思|おも}ったら、また{雨|あめ}ですか。",
+        "en": "It finally cleared up, and now it's raining again?",
+        "zhHant": "好不容易才放晴，怎麼又下雨了？"
+      }
+    ],
+    "similar": ["n3-g-003", "n2-g-006"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "弟は部屋に（　）かと思うと、すぐに出ていった。",
+        "furigana": "{弟|おとうと}は{部屋|へや}に（　）かと{思|おも}うと、すぐに{出|で}ていった。",
+        "options": ["{入|はい}って", "{入|はい}った", "{入|はい}り", "{入|はい}らず"],
+        "answer": 1,
+        "en": "My little brother had barely gone into his room when he left again.",
+        "zhHant": "弟弟才剛進房間，就馬上又出去了。"
+      },
+      {
+        "kind": "form",
+        "ja": "雨がやんだ（　）、また降り出した。",
+        "furigana": "{雨|あめ}がやんだ（　）、また{降|ふ}り{出|だ}した。",
+        "options": ["{次第|しだい}", "{際|さい}して", "{先立|さきだ}って", "かと{思|おも}ったら"],
+        "answer": 3,
+        "en": "Just when the rain had stopped, it started again.",
+        "zhHant": "雨才剛停，就又下起來了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{赤|あか}ちゃんは{今|いま}まで",
+        "pieces": ["{泣|な}いて", "いた", "かと{思|おも}うと", "もう"],
+        "suffix": "{笑|わら}っています。",
+        "en": "The baby was crying a moment ago, and now she's already laughing.",
+        "zhHant": "小寶寶剛才還在哭，現在已經在笑了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-008",
+    "level": "N2",
+    "lesson": 1,
+    "pattern": "〜てからというもの",
+    "formation": "Vて形 + からというもの",
+    "meaning": {
+      "en": "ever since (and things have changed)",
+      "zhHant": "自從…之後（就完全變了）"
+    },
+    "explanation": {
+      "en": "AてからというものB says that A was a turning point and that things have been quite different ever since, right up to now: 犬を飼い始めてからというもの、毎朝散歩するようになった ('Ever since we got a dog, I've been going for a walk every morning'). B is a state or habit that has continued, often with 〜ようになった, 〜なくなった or ずっと. The pattern carries the speaker's feeling about how big the change was.",
+      "zhHant": "「AてからというものB」表示A是一個轉捩點，從那之後情況就和以前大不相同，一直持續到現在：「犬を飼い始めてからというもの、毎朝散歩するようになった」（自從開始養狗以後，我每天早上都會去散步）。B是一直持續的狀態或習慣，常和「〜ようになった」「〜なくなった」「ずっと」一起用。這個句型帶有說話者對這個巨大變化的感慨。"
+    },
+    "notes": {
+      "en": "N3 て以来 also means 'ever since', but it simply states that a situation has continued; てからというもの stresses a dramatic change and sounds more emotional and literary. Both need a continuing state in the second half, so a single event is wrong (✗ 日本に来てからというもの、一度京都へ行った). Don't confuse it with plain てから, which only gives the order of events. It is mostly written or used when talking seriously; Chinese 自從…之後就… is a close match.",
+      "zhHant": "N3的「て以来」也是『自從…以來』，但只是陳述某種狀況一直持續；「てからというもの」則強調發生了很大的變化，語氣更感性、更有文學味。兩者的後半句都必須是持續的狀態，所以不能接一次性的事情（✗「日本に来てからというもの、一度京都へ行った」）。也不要和單純表示先後順序的「てから」混淆。多用於書面或比較嚴肅的談話；中文的『自從…之後就…』很接近。"
+    },
+    "keys": ["[てで]からというもの"],
+    "examples": [
+      {
+        "ja": "犬を飼い始めてからというもの、毎朝早く起きるようになりました。",
+        "furigana": "{犬|いぬ}を{飼|か}い{始|はじ}めてからというもの、{毎朝|まいあさ}{早|はや}く{起|お}きるようになりました。",
+        "en": "Ever since we got a dog, I've been getting up early every morning.",
+        "zhHant": "自從開始養狗之後，我每天早上都早早起床。"
+      },
+      {
+        "ja": "子どもが生まれてからというもの、夫は毎日早く家に帰ってくるようになりました。",
+        "furigana": "{子|こ}どもが{生|う}まれてからというもの、{夫|おっと}は{毎日|まいにち}{早|はや}く{家|いえ}に{帰|かえ}ってくるようになりました。",
+        "en": "Ever since our child was born, my husband has been coming home early every day.",
+        "zhHant": "自從孩子出生之後，我先生每天都很早回家。"
+      },
+      {
+        "ja": "父が入院してからというもの、母は毎日病院に通っています。",
+        "furigana": "{父|ちち}が{入院|にゅういん}してからというもの、{母|はは}は{毎日|まいにち}{病院|びょういん}に{通|かよ}っています。",
+        "en": "Ever since my father went into the hospital, my mother has been visiting him there every day.",
+        "zhHant": "自從父親住院之後，母親每天都往醫院跑。"
+      },
+      {
+        "ja": "スマートフォンを買ってからというもの、ほとんど本を読まなくなりました。",
+        "furigana": "スマートフォンを{買|か}ってからというもの、ほとんど{本|ほん}を{読|よ}まなくなりました。",
+        "en": "Ever since I bought a smartphone, I've hardly read any books.",
+        "zhHant": "自從買了智慧型手機之後，我就幾乎不看書了。"
+      }
+    ],
+    "similar": ["n3-g-006", "n5-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女と（　）からというもの、毎日が楽しくてしかたがない。",
+        "furigana": "{彼女|かのじょ}と（　）からというもの、{毎日|まいにち}が{楽|たの}しくてしかたがない。",
+        "options": ["{出会|であ}う", "{出会|であ}い", "{出会|であ}って", "{出会|であ}った"],
+        "answer": 2,
+        "en": "Ever since I met her, every day has been wonderful.",
+        "zhHant": "自從遇見她之後，每天都快樂得不得了。"
+      },
+      {
+        "kind": "form",
+        "ja": "日本に来てからというもの、（　）。",
+        "furigana": "{日本|にほん}に{来|き}てからというもの、（　）。",
+        "options": ["{毎日|まいにち}{日本語|にほんご}で{日記|にっき}を{書|か}いています", "{一度|いちど}{京都|きょうと}へ{行|い}きました", "{来週|らいしゅう}{友達|ともだち}に{会|あ}うつもりです", "{明日|あした}{引|ひ}っ{越|こ}しましょう"],
+        "answer": 0,
+        "en": "Ever since I came to Japan, I've been keeping a diary in Japanese every day.",
+        "zhHant": "自從來到日本之後，我每天都用日文寫日記。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会社|かいしゃ}を",
+        "pieces": ["{辞|や}めて", "から", "というもの", "{毎日|まいにち}"],
+        "suffix": "{近所|きんじょ}を{散歩|さんぽ}しています。",
+        "en": "Ever since I quit my job, I've been taking a walk around the neighborhood every day.",
+        "zhHant": "自從辭掉工作之後，我每天都在附近散步。"
+      }
+    ]
+  }
+]

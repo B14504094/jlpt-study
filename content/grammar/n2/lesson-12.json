@@ -1,0 +1,619 @@
+[
+  {
+    "id": "n2-g-084",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜に相違ない",
+    "formation": "V普通形／い形容詞普通形 + に相違ない；な形容詞語幹・N（である）+ に相違ない",
+    "meaning": {
+      "en": "must be; there is no doubt that",
+      "zhHant": "一定是…；無疑是…"
+    },
+    "explanation": {
+      "en": "に相違ない states a strong conviction reached by reasoning: この字は父の字に相違ない ('this handwriting is without doubt my father's'). It is the written, stiffer twin of に違いない (N3) and attaches the same way: the plain form of verbs and い-adjectives, and nouns or な-adjective stems directly, without だ. In formal speech and documents it becomes に相違ありません.",
+      "zhHant": "「に相違ない」表示經過推論後的強烈確信：「この字は父の字に相違ない」（這筆跡無疑是父親的）。它是 N3「に違いない」更書面、更生硬的說法，接續方式也相同：動詞和「い」形容詞用普通形，名詞和「な」形容詞語幹直接接，不加「だ」。在正式的談話或文件中說成「に相違ありません」。"
+    },
+    "notes": {
+      "en": "相違 means 'difference', so the phrase literally says 'there is no difference': it is that and nothing else. It belongs to novels, essays, reports and formal statements; in conversation it sounds stiff, so use に違いない or きっと〜だろう. On forms, 上記のとおり相違ありません is a fixed line meaning 'I confirm the above is correct', a declaration rather than a guess. Like に違いない, it is a judgement, not an obligation, and never takes だ (✗ 本物だに相違ない).",
+      "zhHant": "「相違」是『差異』，字面意思是『沒有差異』，也就是『正是如此』。用於小說、評論、報告和正式聲明；日常對話中聽起來很生硬，請改用「に違いない」或「きっと〜だろう」。表格或文件上的「上記のとおり相違ありません」是固定說法，意思是『確認以上內容屬實』，是一種聲明而不是推測。和「に違いない」一樣，它表示判斷而不是義務，前面不加「だ」（✗「本物だに相違ない」）。"
+    },
+    "keys": ["に相違(ない|ありません)"],
+    "examples": [
+      {
+        "ja": "この手紙の字は、父の字に相違ない。",
+        "furigana": "この{手紙|てがみ}の{字|じ}は、{父|ちち}の{字|じ}に{相違|そうい}ない。",
+        "en": "The handwriting in this letter is without doubt my father's.",
+        "zhHant": "這封信的筆跡，無疑是父親的字。"
+      },
+      {
+        "ja": "彼の表情から見て、何か重大な事実を知っているに相違ない。",
+        "furigana": "{彼|かれ}の{表情|ひょうじょう}から{見|み}て、{何|なに}か{重大|じゅうだい}な{事実|じじつ}を{知|し}っているに{相違|そうい}ない。",
+        "en": "Judging from his expression, he must know some important fact.",
+        "zhHant": "從他的表情看來，他一定知道什麼重大的事實。"
+      },
+      {
+        "ja": "新しい駅ができれば、この町の生活は大きく変わるに相違ない。",
+        "furigana": "{新|あたら}しい{駅|えき}ができれば、この{町|まち}の{生活|せいかつ}は{大|おお}きく{変|か}わるに{相違|そうい}ない。",
+        "en": "Once the new station is built, life in this town will surely change a great deal.",
+        "zhHant": "新車站一旦落成，這個鎮上的生活一定會有很大的改變。"
+      },
+      {
+        "ja": "現場に残っていた靴の跡から考えて、犯人はこの男に相違ありません。",
+        "furigana": "{現場|げんば}に{残|のこ}っていた{靴|くつ}の{跡|あと}から{考|かんが}えて、{犯人|はんにん}はこの{男|おとこ}に{相違|そうい}ありません。",
+        "en": "Judging from the shoe prints left at the scene, the culprit is certainly this man.",
+        "zhHant": "從現場留下的鞋印來判斷，犯人無疑就是這個男人。"
+      }
+    ],
+    "similar": ["n3-g-064", "n3-g-065", "n4-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この絵は、有名な画家の（　）に相違ない。",
+        "furigana": "この{絵|え}は、{有名|ゆうめい}な{画家|がか}の（　）に{相違|そうい}ない。",
+        "options": ["{作品|さくひん}だ", "{作品|さくひん}の", "{作品|さくひん}", "{作品|さくひん}な"],
+        "answer": 2,
+        "en": "This painting is without doubt the work of a famous painter.",
+        "zhHant": "這幅畫無疑是名畫家的作品。"
+      },
+      {
+        "kind": "form",
+        "ja": "あの真面目な彼が約束を破るなんて、何か事情があった（　）。",
+        "furigana": "あの{真面目|まじめ}な{彼|かれ}が{約束|やくそく}を{破|やぶ}るなんて、{何|なに}か{事情|じじょう}があった（　）。",
+        "options": ["にかかわる", "に{相違|そうい}ない", "にこたえる", "に{反|はん}する"],
+        "answer": 1,
+        "en": "For someone as conscientious as him to break a promise, there must have been some reason.",
+        "zhHant": "那麼認真的他竟然會失約，一定是有什麼苦衷。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{状況|じょうきょう}から{見|み}て、",
+        "pieces": ["{犯人|はんにん}は", "{彼|かれ}の", "{知|し}り{合|あ}い", "に{相違|そうい}"],
+        "suffix": "ない。",
+        "en": "Judging from the situation, the culprit must be someone he knows.",
+        "zhHant": "從情況看來，犯人一定是他認識的人。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-085",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜まい／〜まいか",
+    "formation": "V辞書形 + まい（グループ2はVない形 + まい も可；する → するまい／すまい；来る → 来るまい／来まい）；〜（よ）うか〜まいか；〜のではあるまいか",
+    "meaning": {
+      "en": "will not (intention); probably not (guess)",
+      "zhHant": "絕不…（決心）；大概不會…（推測）"
+    },
+    "explanation": {
+      "en": "まい is a written negative counterpart of the volitional form. It expresses a firm negative intention, 'I will never …' (もう二度と行くまい), or a negative guess, 'probably not' (この雨では誰も来るまい). It follows the dictionary form; Group 2 verbs can also drop る (食べるまい／食べまい), and する and 来る become するまい／すまい and 来るまい／来まい. 〜（よ）うか〜まいか means 'whether to … or not' (行こうか行くまいか迷う), and 〜のではあるまいか is a written 'could it be that …?'.",
+      "zhHant": "「まい」是和意向形相對的否定說法，屬於書面語。可以表示堅定的否定意志『絕不再…』（「もう二度と行くまい」），也可以表示否定的推測『大概不會…』（「この雨では誰も来るまい」）。接在動詞辭書形後面；第二類動詞也可以去掉「る」（「食べるまい／食べまい」），「する」和「来る」則變成「するまい／すまい」和「来るまい／来まい」。「〜（よ）うか〜まいか」表示『要不要…』（「行こうか行くまいか迷う」），「〜のではあるまいか」則是書面語的『會不會是…呢』。"
+    },
+    "notes": {
+      "en": "It sounds literary or old-fashioned; in conversation the intention use becomes 二度と〜ないつもりだ or 〜ないようにしよう, and the guess becomes 〜ないだろう. The intention use is about the speaker; for someone else add と思う or と決める (彼は二度と遅刻するまいと決めた). Don't confuse it with っこない (lesson 15, 'no way'), which is casual and much stronger. Chinese 絕不再… for the intention and 恐怕不會… for the guess fit well.",
+      "zhHant": "聽起來偏文學或老派；日常對話中，意志用法多說「二度と〜ないつもりだ」或「〜ないようにしよう」，推測用法多說「〜ないだろう」。意志用法是說話者自己的決心，說別人時要加「と思う」或「と決める」（「彼は二度と遅刻するまいと決めた」）。不要和第15課的「っこない」（不可能…）搞混，後者是口語，語氣也強得多。中文的『絕不再…』（意志）和『恐怕不會…』（推測）很接近。"
+    },
+    "keys": ["まいか", "まい"],
+    "examples": [
+      {
+        "ja": "あんなにひどい店には、もう二度と行くまいと思った。",
+        "furigana": "あんなにひどい{店|みせ}には、もう{二度|にど}と{行|い}くまいと{思|おも}った。",
+        "en": "I swore I would never go back to such an awful shop.",
+        "zhHant": "那麼糟糕的店，我心想絕對不會再去第二次了。"
+      },
+      {
+        "ja": "この雨では、今日はもう誰も来るまい。",
+        "furigana": "この{雨|あめ}では、{今日|きょう}はもう{誰|だれ}も{来|く}るまい。",
+        "en": "In this rain, no one else is likely to come today.",
+        "zhHant": "下這麼大的雨，今天大概不會再有人來了吧。"
+      },
+      {
+        "ja": "留学しようかするまいか、まだ決められずにいます。",
+        "furigana": "{留学|りゅうがく}しようかするまいか、まだ{決|き}められずにいます。",
+        "en": "I still can't make up my mind whether to study abroad or not.",
+        "zhHant": "要不要去留學，我到現在還是決定不了。"
+      },
+      {
+        "ja": "この計画には、何か大きな問題があるのではあるまいか。",
+        "furigana": "この{計画|けいかく}には、{何|なに}か{大|おお}きな{問題|もんだい}があるのではあるまいか。",
+        "en": "Could it be that there is some serious problem with this plan?",
+        "zhHant": "這個計畫會不會有什麼重大的問題呢？"
+      }
+    ],
+    "similar": ["n4-g-008", "n3-g-031", "n2-g-111"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あんな恥ずかしい失敗は、二度と（　）まいと心に決めた。",
+        "furigana": "あんな{恥|は}ずかしい{失敗|しっぱい}は、{二度|にど}と（　）まいと{心|こころ}に{決|き}めた。",
+        "options": ["した", "して", "する", "しよう"],
+        "answer": 2,
+        "en": "I made up my mind never to make such an embarrassing mistake again.",
+        "zhHant": "我下定決心，絕不再犯那麼丟臉的錯。"
+      },
+      {
+        "kind": "form",
+        "ja": "パーティーに行こうか（　）か、まだ迷っている。",
+        "furigana": "パーティーに{行|い}こうか（　）か、まだ{迷|まよ}っている。",
+        "options": ["{行|い}かず", "{行|い}くまい", "{行|い}くな", "{行|い}きたい"],
+        "answer": 1,
+        "en": "I still can't decide whether to go to the party or not.",
+        "zhHant": "要不要去參加派對，我還在猶豫。"
+      },
+      {
+        "kind": "form",
+        "ja": "この程度の雨なら、試合が中止になることはある（　）。",
+        "furigana": "この{程度|ていど}の{雨|あめ}なら、{試合|しあい}が{中止|ちゅうし}になることはある（　）。",
+        "options": ["まい", "ない", "ず", "ません"],
+        "answer": 0,
+        "en": "With rain this light, the match probably won't be called off.",
+        "zhHant": "這種程度的雨，比賽應該不至於取消吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{二度|にど}と",
+        "pieces": ["{同|おな}じ", "{失敗|しっぱい}は", "{繰|く}り{返|かえ}す", "まい"],
+        "suffix": "と{心|こころ}に{決|き}めた。",
+        "en": "He resolved never to repeat the same mistake.",
+        "zhHant": "他下定決心，絕不再犯同樣的錯誤。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-086",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜かねない",
+    "formation": "Vます形 + かねない",
+    "meaning": {
+      "en": "could well (lead to something bad); might end up",
+      "zhHant": "很可能…；搞不好會…（不好的結果）"
+    },
+    "explanation": {
+      "en": "かねない warns that a bad result is quite possible: このままでは事故になりかねない ('at this rate there could well be an accident'). It attaches to the ます-stem (起こしかねない, なりかねない) and is used only for outcomes the speaker sees as undesirable. The polite form is かねません.",
+      "zhHant": "「かねない」警告某種不好的結果很有可能發生：「このままでは事故になりかねない」（再這樣下去，很可能會出事）。接在動詞「ます」形去掉「ます」的後面（「起こしかねない」「なりかねない」），只用於說話者認為不好的結果。禮貌形是「かねません」。"
+    },
+    "notes": {
+      "en": "Despite the ない, it means something can happen, not that it can't; its look-alike かねる (this lesson) is the one that means 'cannot'. Only bad results: ✗ 合格しかねない → 合格するかもしれない. Compare おそれがある, which is more objective and official (forecasts, warnings) and follows the dictionary form, while かねない voices the speaker's own worry; あの人ならやりかねない ('he's quite capable of doing that') is a typical spoken use. It works in speech and writing; Chinese 很可能會… or 搞不好會… is close.",
+      "zhHant": "雖然有「ない」，意思卻是『可能會發生』，而不是『不會』；長得很像的「かねる」（本課）才是『無法…』。只能用於不好的結果：✗「合格しかねない」→「合格するかもしれない」。請和「おそれがある」比較：後者比較客觀、正式（氣象預報、警告），接在辭書形後面；「かねない」則是說話者自己的擔心，口語中常說「あの人ならやりかねない」（那個人很可能真的會做出那種事）。口語、書面都能用；中文的『很可能會…』『搞不好會…』很接近。"
+    },
+    "keys": ["かね(ない|ません)"],
+    "examples": [
+      {
+        "ja": "睡眠不足のまま運転すると、事故を起こしかねません。",
+        "furigana": "{睡眠|すいみん}{不足|ぶそく}のまま{運転|うんてん}すると、{事故|じこ}を{起|お}こしかねません。",
+        "en": "Driving without enough sleep could well cause an accident.",
+        "zhHant": "睡眠不足還開車，很可能會引發事故。"
+      },
+      {
+        "ja": "そんな言い方をしたら、誤解されかねないよ。",
+        "furigana": "そんな{言|い}い{方|かた}をしたら、{誤解|ごかい}されかねないよ。",
+        "en": "If you put it like that, people might get the wrong idea.",
+        "zhHant": "你那樣說的話，搞不好會被誤會喔。"
+      },
+      {
+        "ja": "このまま売り上げが減り続ければ、会社は倒産しかねない。",
+        "furigana": "このまま{売|う}り{上|あ}げが{減|へ}り{続|つづ}ければ、{会社|かいしゃ}は{倒産|とうさん}しかねない。",
+        "en": "If sales keep falling like this, the company could go bankrupt.",
+        "zhHant": "如果營業額繼續這樣下滑，公司很可能會倒閉。"
+      },
+      {
+        "ja": "あの人なら、本当にやりかねないと思いませんか。",
+        "furigana": "あの{人|ひと}なら、{本当|ほんとう}にやりかねないと{思|おも}いませんか。",
+        "en": "Don't you think he's actually capable of doing something like that?",
+        "zhHant": "你不覺得那個人真的有可能做出那種事嗎？"
+      }
+    ],
+    "similar": ["n2-g-087", "n2-g-089", "n4-g-048"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "そんなに無理をしていると、体を（　）かねないよ。",
+        "furigana": "そんなに{無理|むり}をしていると、{体|からだ}を（　）かねないよ。",
+        "options": ["{壊|こわ}す", "{壊|こわ}して", "{壊|こわ}し", "{壊|こわ}さ"],
+        "answer": 2,
+        "en": "If you keep pushing yourself that hard, you could end up ruining your health.",
+        "zhHant": "你那樣勉強自己，搞不好會把身體搞壞喔。"
+      },
+      {
+        "kind": "form",
+        "ja": "このまま雨が降り続くと、川があふれ（　）。",
+        "furigana": "このまま{雨|あめ}が{降|ふ}り{続|つづ}くと、{川|かわ}があふれ（　）。",
+        "options": ["かねる", "おそれがある", "っこない", "かねない"],
+        "answer": 3,
+        "en": "If the rain keeps falling like this, the river could overflow.",
+        "zhHant": "如果雨繼續這樣下，河水很可能會氾濫。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "その{一言|ひとこと}が、",
+        "pieces": ["{大|おお}きな", "{問題|もんだい}に", "なり", "かねない"],
+        "suffix": "から{気|き}をつけてください。",
+        "en": "That one remark could turn into a big problem, so please be careful.",
+        "zhHant": "那一句話很可能演變成大問題，請小心。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-087",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜おそれがある",
+    "formation": "V辞書形／Vない形 + おそれがある；N + の + おそれがある",
+    "meaning": {
+      "en": "there is a risk that; may (something bad)",
+      "zhHant": "有…的危險；可能會…（不好的事）"
+    },
+    "explanation": {
+      "en": "おそれがある says there is a possibility that something undesirable will happen: 台風の影響で大雨になるおそれがある ('the typhoon may bring heavy rain'). It follows the dictionary form or the ない-form of a verb, or a noun + の (大雪のおそれ). It is the standard phrase of weather forecasts, the news, warnings, medicine labels and official documents; the negative おそれはない means 'there is no risk'.",
+      "zhHant": "「おそれがある」表示有發生不好的事的可能性：「台風の影響で大雨になるおそれがある」（受颱風影響，可能會下大雨）。接在動詞辭書形或「ない」形後面，或用「名詞＋の」（「大雪のおそれ」）。是氣象預報、新聞、警告、藥品說明和公文的標準說法；否定的「おそれはない」表示『沒有危險』。"
+    },
+    "notes": {
+      "en": "It is formal and objective; in daily conversation かもしれない or かねない is more natural. Compare かねない: かねない attaches to the ます-stem and voices the speaker's own worry (起こしかねない), while おそれがある takes the dictionary form and sounds like an official warning (起こすおそれがある). おそれ is written 恐れ ('fear'), but here it means 'risk', not that anyone is scared. Chinese 恐怕 can soften any guess (恐怕他不會來), but おそれがある is only used for the risk of something bad.",
+      "zhHant": "語氣正式、客觀；日常對話中用「かもしれない」或「かねない」比較自然。請和「かねない」比較：「かねない」接「ます」形去掉「ます」，表達說話者自己的擔心（「起こしかねない」）；「おそれがある」接辭書形，聽起來像正式的警告（「起こすおそれがある」）。「おそれ」漢字寫作「恐れ」（恐懼），但這裡是『風險』的意思，並不表示有人害怕。中文的『恐怕』可以用來緩和任何推測（恐怕他不會來），「おそれがある」卻只用於發生壞事的風險。"
+    },
+    "keys": ["おそれが(ある|あります)", "おそれ"],
+    "examples": [
+      {
+        "ja": "台風の影響で、明日は大雨になるおそれがあります。",
+        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{明日|あす}は{大雨|おおあめ}になるおそれがあります。",
+        "en": "Because of the typhoon, there may be heavy rain tomorrow.",
+        "zhHant": "受颱風影響，明天可能會下大雨。"
+      },
+      {
+        "ja": "この薬は眠くなるおそれがあるので、飲んだ後は運転しないでください。",
+        "furigana": "この{薬|くすり}は{眠|ねむ}くなるおそれがあるので、{飲|の}んだ{後|あと}は{運転|うんてん}しないでください。",
+        "en": "This medicine may make you drowsy, so please don't drive after taking it.",
+        "zhHant": "這種藥可能會讓人想睡，服用後請不要開車。"
+      },
+      {
+        "ja": "今夜から明日の朝にかけて、関東地方では大雪のおそれがあります。",
+        "furigana": "{今夜|こんや}から{明日|あす}の{朝|あさ}にかけて、{関東|かんとう}{地方|ちほう}では{大雪|おおゆき}のおそれがあります。",
+        "en": "Heavy snow is possible in the Kanto region from tonight through tomorrow morning.",
+        "zhHant": "從今晚到明天早上，關東地區可能會降下大雪。"
+      },
+      {
+        "ja": "けがをそのままにしておくと、もっと悪くなるおそれがありますよ。",
+        "furigana": "けがをそのままにしておくと、もっと{悪|わる}くなるおそれがありますよ。",
+        "en": "If you leave the injury untreated, it may get worse.",
+        "zhHant": "傷如果放著不管，可能會變得更嚴重喔。"
+      }
+    ],
+    "similar": ["n2-g-086", "n4-g-048", "n2-g-088"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日は強い風のため、電車が（　）おそれがあります。",
+        "furigana": "{明日|あす}は{強|つよ}い{風|かぜ}のため、{電車|でんしゃ}が（　）おそれがあります。",
+        "options": ["{止|と}まり", "{止|と}まって", "{止|と}まれ", "{止|と}まる"],
+        "answer": 3,
+        "en": "Because of strong winds tomorrow, trains may stop running.",
+        "zhHant": "明天因為強風，電車可能會停駛。"
+      },
+      {
+        "kind": "particle",
+        "ja": "今夜は大雨（　）おそれがあるので、早めに帰りましょう。",
+        "furigana": "{今夜|こんや}は{大雨|おおあめ}（　）おそれがあるので、{早|はや}めに{帰|かえ}りましょう。",
+        "options": ["な", "の", "が", "で"],
+        "answer": 1,
+        "en": "There may be heavy rain tonight, so let's head home early.",
+        "zhHant": "今晚可能會下大雨，我們早點回家吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{地域|ちいき}は{大雨|おおあめ}が",
+        "pieces": ["{降|ふ}ると", "{川|かわ}が", "あふれる", "おそれが"],
+        "suffix": "あります。",
+        "en": "In this area, the river may overflow when there is heavy rain.",
+        "zhHant": "這個地區一下大雨，河水就可能氾濫。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-088",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜得る／〜得ない",
+    "formation": "Vます形 + 得る（うる／える）／得ない（えない）",
+    "meaning": {
+      "en": "can (possibly) / cannot (possibly)",
+      "zhHant": "可能…／不可能…"
+    },
+    "explanation": {
+      "en": "得る after the ます-stem says that something is possible as an event or a thought, not as a personal skill: 誰にでも起こり得ること ('something that can happen to anyone'). 得ない says it is impossible: そんなことはあり得ない ('that's impossible'). The dictionary form is read うる or える, but the other forms always use え: 得ない, 得ます, 得た. It is written and formal, except that あり得ない is everyday speech ('no way!').",
+      "zhHant": "「得る」接在「ます」形去掉「ます」的後面，表示某件事作為事件或想法是可能的，而不是個人的能力：「誰にでも起こり得ること」（任何人都可能遇到的事）。「得ない」表示不可能：「そんなことはあり得ない」（那種事不可能）。辭書形可以唸「うる」或「える」，其他形式一律唸「え」：「得ない」「得ます」「得た」。屬於書面、正式的說法，只有「あり得ない」在日常口語中很常用（意思是『怎麼可能！』）。"
+    },
+    "notes": {
+      "en": "It is not for ability ('I can swim' is 泳げる, never ✗ 泳ぎ得る); it typically goes with verbs such as ある, 起こる, 考える, 想像する and 理解する. Mind the reading: あり得る is ありうる or ありえる, but あり得ない is only ありえない. Compare かねない, which predicts a bad result; 得る is a neutral possibility. Chinese 可能 is close, but English 'can' also covers ability, which 得る does not.",
+      "zhHant": "不能表示能力（『我會游泳』是「泳げる」，不能說「泳ぎ得る」），常和「ある」「起こる」「考える」「想像する」「理解する」等動詞搭配。注意讀音：「あり得る」可唸「ありうる」或「ありえる」，但「あり得ない」只能唸「ありえない」。請和「かねない」比較：「かねない」預測不好的結果，「得る」則是中性的可能性。中文的『可能』很接近，但英文的 can 也包含能力，「得る」沒有這個用法。"
+    },
+    "keys": ["得(る|ない)"],
+    "examples": [
+      {
+        "ja": "このような事故は、誰にでも起こり得ることです。",
+        "furigana": "このような{事故|じこ}は、{誰|だれ}にでも{起|お}こり{得|う}ることです。",
+        "en": "An accident like this could happen to anyone.",
+        "zhHant": "這樣的事故，任何人都有可能遇到。"
+      },
+      {
+        "ja": "環境問題は、一つの国だけでは解決し得ない。",
+        "furigana": "{環境|かんきょう}{問題|もんだい}は、{一|ひと}つの{国|くに}だけでは{解決|かいけつ}し{得|え}ない。",
+        "en": "Environmental problems cannot be solved by one country alone.",
+        "zhHant": "環境問題不可能只靠一個國家解決。"
+      },
+      {
+        "ja": "考え得る方法はすべて試しましたが、うまくいきませんでした。",
+        "furigana": "{考|かんが}え{得|う}る{方法|ほうほう}はすべて{試|ため}しましたが、うまくいきませんでした。",
+        "en": "We tried every method we could think of, but nothing worked.",
+        "zhHant": "能想到的方法我們全都試過了，但都不順利。"
+      },
+      {
+        "ja": "そんなことが本当にあり得るんですか。",
+        "furigana": "そんなことが{本当|ほんとう}にあり{得|う}るんですか。",
+        "en": "Can something like that really happen?",
+        "zhHant": "那種事真的有可能發生嗎？"
+      }
+    ],
+    "similar": ["n4-g-001", "n2-g-086", "n2-g-112"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼が嘘をつくなんて、絶対に（　）得ない。",
+        "furigana": "{彼|かれ}が{嘘|うそ}をつくなんて、{絶対|ぜったい}に（　）{得|え}ない。",
+        "options": ["ある", "あって", "あり", "あれ"],
+        "answer": 2,
+        "en": "Him telling a lie? That's absolutely impossible.",
+        "zhHant": "他會說謊？絕對不可能。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは誰にでも（　）ミスだから、そんなに気にしなくていいよ。",
+        "furigana": "これは{誰|だれ}にでも（　）ミスだから、そんなに{気|き}にしなくていいよ。",
+        "options": ["{起|お}こり{得|え}ない", "{起|お}こりかねる", "{起|お}こり{得|う}る", "{起|お}こりっこない"],
+        "answer": 2,
+        "en": "This is a mistake that could happen to anyone, so don't worry about it so much.",
+        "zhHant": "這是誰都可能犯的錯，不用那麼在意啦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{専門家|せんもんか}によると、この{地域|ちいき}でも",
+        "pieces": ["{大|おお}きな", "{地震|じしん}が", "{起|お}こり", "{得|う}る"],
+        "suffix": "そうだ。",
+        "en": "According to experts, a major earthquake could happen in this area too.",
+        "zhHant": "根據專家的說法，這個地區也可能發生大地震。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-089",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜かねる",
+    "formation": "Vます形 + かねる（かねます）",
+    "meaning": {
+      "en": "cannot (politely); find it hard to bring oneself to",
+      "zhHant": "難以…；無法…（委婉拒絕）"
+    },
+    "explanation": {
+      "en": "かねる says you cannot do something, not because it is physically impossible but because of your position, the rules or your feelings: 申し訳ございませんが、その件についてはお答えしかねます ('I'm afraid I'm unable to answer that'). It is the standard polite refusal in business and customer service. It also goes with verbs of judgement: 決めかねる ('can't make up one's mind'), 賛成しかねる ('can't really agree').",
+      "zhHant": "「かねる」表示無法做某事，但原因不是能力上做不到，而是立場、規定或心情上不方便：「申し訳ございませんが、その件についてはお答えしかねます」（很抱歉，這件事恕我無法回答）。是商務和客服場合委婉拒絕的標準說法。也常和表示判斷的動詞連用：「決めかねる」（拿不定主意）、「賛成しかねる」（難以贊成）。"
+    },
+    "notes": {
+      "en": "Don't mix it up with かねない (this lesson): かねる means 'cannot', かねない means 'could well happen'. It is not for physical inability: 'it's too heavy to carry' is 重くて持てない, not ✗ 持ちかねる. Phrases like わかりかねます ('I'm afraid I can't say') and お受けいたしかねます ('we are unable to accept') are very common in shops and offices; between friends just say できない or わからない. Chinese 恕難… or 無法… is close; in English, 'I'm afraid I can't …'.",
+      "zhHant": "不要和本課的「かねない」搞混：「かねる」是『無法』，「かねない」是『很可能會』。不能用於能力上做不到：『太重了拿不動』是「重くて持てない」，不能說「持ちかねる」。「わかりかねます」（恕我無法確定）、「お受けいたしかねます」（恕難接受）等說法在商店和公司裡很常見；朋友之間直接說「できない」「わからない」就好。中文的『恕難…』『無法…』很接近。"
+    },
+    "keys": ["かね(る|ます|て)"],
+    "examples": [
+      {
+        "ja": "申し訳ございませんが、個人的なご質問にはお答えしかねます。",
+        "furigana": "{申|もう}し{訳|わけ}ございませんが、{個人的|こじんてき}なご{質問|しつもん}にはお{答|こた}えしかねます。",
+        "en": "I'm very sorry, but I'm unable to answer personal questions.",
+        "zhHant": "非常抱歉，私人的問題恕我無法回答。"
+      },
+      {
+        "ja": "担当の者が今日は休みのため、詳しいことはわかりかねます。",
+        "furigana": "{担当|たんとう}の{者|もの}が{今日|きょう}は{休|やす}みのため、{詳|くわ}しいことはわかりかねます。",
+        "en": "The person in charge is off today, so I'm afraid I can't give you any details.",
+        "zhHant": "負責的人今天休假，詳細情形我這邊無法確定。"
+      },
+      {
+        "ja": "どちらの案にもいいところがあって、なかなか決めかねています。",
+        "furigana": "どちらの{案|あん}にもいいところがあって、なかなか{決|き}めかねています。",
+        "en": "Both proposals have their good points, so I just can't make up my mind.",
+        "zhHant": "兩個方案各有優點，我一直拿不定主意。"
+      },
+      {
+        "ja": "その条件では、ちょっと賛成しかねますね。",
+        "furigana": "その{条件|じょうけん}では、ちょっと{賛成|さんせい}しかねますね。",
+        "en": "On those terms, I can't really agree.",
+        "zhHant": "在那種條件下，我實在難以贊成。"
+      }
+    ],
+    "similar": ["n2-g-086", "n3-g-032", "n2-g-109"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "申し訳ありませんが、電話ではお答え（　）。",
+        "furigana": "{申|もう}し{訳|わけ}ありませんが、{電話|でんわ}ではお{答|こた}え（　）。",
+        "options": ["しかねません", "しかねます", "しっこないです", "しかねないです"],
+        "answer": 1,
+        "en": "I'm sorry, but I'm unable to answer that over the phone.",
+        "zhHant": "很抱歉，這個問題恕我無法在電話中回答。"
+      },
+      {
+        "kind": "form",
+        "ja": "赤と青のどちらにするか、まだ決め（　）います。",
+        "furigana": "{赤|あか}と{青|あお}のどちらにするか、まだ{決|き}め（　）います。",
+        "options": ["かねて", "かねなくて", "がたくて", "{得|え}なくて"],
+        "answer": 0,
+        "en": "I still can't decide between the red one and the blue one.",
+        "zhHant": "紅色和藍色要選哪一個，我還拿不定主意。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{申|もう}し{訳|わけ}ございませんが、",
+        "pieces": ["そのような", "ご{希望|きぼう}には", "お{応|こた}え", "いたし"],
+        "suffix": "かねます。",
+        "en": "I'm very sorry, but we are unable to meet a request like that.",
+        "zhHant": "非常抱歉，這樣的要求恕我們無法配合。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-090",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜にほかならない",
+    "formation": "N + にほかならない；〜から + にほかならない",
+    "meaning": {
+      "en": "is nothing but; is precisely",
+      "zhHant": "正是…；不外乎…"
+    },
+    "explanation": {
+      "en": "にほかならない states firmly that something is exactly this and nothing else: 今回の成功は、皆さんの努力の結果にほかならない ('this success is nothing other than the result of your hard work'). It often explains a reason in the form 〜のは、〜からにほかならない ('it is precisely because …'). It is written and formal: essays, speeches and editorials.",
+      "zhHant": "「にほかならない」斷定某件事正是如此，沒有其他可能：「今回の成功は、皆さんの努力の結果にほかならない」（這次的成功，正是大家努力的成果）。常以「〜のは、〜からにほかならない」（之所以…，正是因為…）的形式說明理由。屬於正式的書面語，常見於評論、致詞和社論。"
+    },
+    "notes": {
+      "en": "Literally ほか ('other') + ならない ('is not'): 'is nothing other than'. Don't confuse it with にすぎない (lesson 4): にすぎない makes something small ('merely, no more than'), while にほかならない stresses that it is exactly that, so ✗ 彼はただの学生にほかならない. Chinese 無非是 can sound dismissive (無非是想要錢), but にほかならない never does; think 正是 instead. In conversation, use まさに〜だ or こそ.",
+      "zhHant": "字面上是「ほか」（其他）加「ならない」（不是），也就是『不是別的，正是…』。不要和第4課的「にすぎない」搞混：「にすぎない」是把事情說小（只不過是…），「にほかならない」則強調正是如此，所以不能說「彼はただの学生にほかならない」。中文的『無非是』有時帶有輕視的語氣（無非是想要錢），「にほかならない」卻沒有，請理解為『正是』。日常對話中多用「まさに〜だ」或「こそ」。"
+    },
+    "keys": ["にほかな(らない|りません)"],
+    "examples": [
+      {
+        "ja": "今回の優勝は、チーム全員の努力の結果にほかなりません。",
+        "furigana": "{今回|こんかい}の{優勝|ゆうしょう}は、チーム{全員|ぜんいん}の{努力|どりょく}の{結果|けっか}にほかなりません。",
+        "en": "This championship is nothing other than the result of the whole team's hard work.",
+        "zhHant": "這次奪冠，正是全隊每個人努力的成果。"
+      },
+      {
+        "ja": "彼が厳しく注意するのは、君の将来を心配しているからにほかならない。",
+        "furigana": "{彼|かれ}が{厳|きび}しく{注意|ちゅうい}するのは、{君|きみ}の{将来|しょうらい}を{心配|しんぱい}しているからにほかならない。",
+        "en": "The only reason he's so strict with you is that he's worried about your future.",
+        "zhHant": "他之所以嚴厲地提醒你，正是因為擔心你的將來。"
+      },
+      {
+        "ja": "失敗を恐れて何もしないのは、成長の機会を自分で捨てることにほかならない。",
+        "furigana": "{失敗|しっぱい}を{恐|おそ}れて{何|なに}もしないのは、{成長|せいちょう}の{機会|きかい}を{自分|じぶん}で{捨|す}てることにほかならない。",
+        "en": "Doing nothing for fear of failing is nothing less than throwing away your own chance to grow.",
+        "zhHant": "因為害怕失敗而什麼都不做，無異於親手丟掉成長的機會。"
+      },
+      {
+        "ja": "私たちが今日ここにいられるのは、皆様が支えてくださったからにほかなりません。",
+        "furigana": "{私|わたし}たちが{今日|きょう}ここにいられるのは、{皆様|みなさま}が{支|ささ}えてくださったからにほかなりません。",
+        "en": "We are able to be here today only because all of you have supported us.",
+        "zhHant": "我們今天能站在這裡，正是因為有各位的支持。"
+      }
+    ],
+    "similar": ["n2-g-029", "n3-g-061", "n3-g-026"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "この賞をいただけたのは、家族が支えてくれた（　）にほかなりません。",
+        "furigana": "この{賞|しょう}をいただけたのは、{家族|かぞく}が{支|ささ}えてくれた（　）にほかなりません。",
+        "options": ["ので", "から", "のに", "けど"],
+        "answer": 1,
+        "en": "I was able to win this award only because my family supported me.",
+        "zhHant": "我之所以能得到這個獎，正是因為有家人的支持。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは偶然ではなく、彼の努力の（　）にほかならない。",
+        "furigana": "これは{偶然|ぐうぜん}ではなく、{彼|かれ}の{努力|どりょく}の（　）にほかならない。",
+        "options": ["{結果|けっか}だ", "{結果|けっか}な", "{結果|けっか}", "{結果|けっか}の"],
+        "answer": 2,
+        "en": "This is no coincidence; it is nothing other than the result of his efforts.",
+        "zhHant": "這不是偶然，正是他努力的成果。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{言葉|ことば}を{学|まな}ぶことは、その{国|くに}の",
+        "pieces": ["{文化|ぶんか}を", "{学|まな}ぶ", "ことに", "ほかならない"],
+        "suffix": "。",
+        "en": "Learning a language is nothing other than learning the culture of that country.",
+        "zhHant": "學習語言，正是在學習那個國家的文化。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-091",
+    "level": "N2",
+    "lesson": 12,
+    "pattern": "〜というものだ／〜というものではない",
+    "formation": "V普通形／い形容詞普通形／な形容詞語幹・N + というものだ；普通形 + というものではない（というものでもない）",
+    "meaning": {
+      "en": "that is (just) what … is; it is not (necessarily) the case that",
+      "zhHant": "這才叫…；這就是…；並不是…就…"
+    },
+    "explanation": {
+      "en": "というものだ gives the speaker's firm judgement about the nature of something, as if stating a general truth: 困ったときに助け合うのが友達というものだ ('helping each other out in hard times is what friends are for'). With a noun or an adjective it often criticizes: それはわがままというものだ ('that's what I call selfish'). というものではない rejects a too-simple belief, often in the form 〜ば〜というものではない: 高ければいいというものではない ('expensive doesn't automatically mean good').",
+      "zhHant": "「というものだ」表示說話者對事物本質的堅定看法，彷彿在陳述一個普遍的道理：「困ったときに助け合うのが友達というものだ」（在困難時互相幫助，這才叫朋友）。接名詞或形容詞時常帶批評：「それはわがままというものだ」（那就叫任性）。「というものではない」則否定過於簡單的想法，常用「〜ば〜というものではない」的形式：「高ければいいというものではない」（並不是貴就好）。"
+    },
+    "notes": {
+      "en": "Compare ものだ (N3), which states what is natural or normal; というものだ adds 'that is the very essence of …', often in a lecturing tone. というものではない is close to わけではない (N3), but わけではない corrects a conclusion someone might draw from the situation, while というものではない rejects a general rule; というものでもない is softer ('not necessarily'). It is used in speech and writing; Chinese 這才叫… and 並不是…就… fit well.",
+      "zhHant": "請和 N3 的「ものだ」比較：「ものだ」陳述理所當然的事，「というものだ」則多了一層『這才是…的本質』的意味，常帶有說教的語氣。「というものではない」和 N3 的「わけではない」很接近，但「わけではない」是修正別人可能從眼前情況推出的結論，「というものではない」則是否定一般性的規則；「というものでもない」語氣更柔和（未必…）。口語、書面都能用；中文的『這才叫…』『並不是…就…』很接近。"
+    },
+    "keys": ["というもの(だ|です|では|でも)"],
+    "examples": [
+      {
+        "ja": "困ったときに助け合うのが、本当の友達というものです。",
+        "furigana": "{困|こま}ったときに{助|たす}け{合|あ}うのが、{本当|ほんとう}の{友達|ともだち}というものです。",
+        "en": "Helping each other when times are hard: that's what real friends do.",
+        "zhHant": "在困難時互相幫助，這才叫真正的朋友。"
+      },
+      {
+        "ja": "人に頼むだけで自分は何もしないのは、わがままというものだ。",
+        "furigana": "{人|ひと}に{頼|たの}むだけで{自分|じぶん}は{何|なに}もしないのは、わがままというものだ。",
+        "en": "Just asking others and doing nothing yourself is what I call selfish.",
+        "zhHant": "只會拜託別人，自己什麼都不做，這就叫任性。"
+      },
+      {
+        "ja": "値段が高ければ質もいいというものではありません。",
+        "furigana": "{値段|ねだん}が{高|たか}ければ{質|しつ}もいいというものではありません。",
+        "en": "A high price doesn't automatically mean high quality.",
+        "zhHant": "並不是價格高，品質就一定好。"
+      },
+      {
+        "ja": "練習は、ただ長い時間やればいいというものでもないでしょう。",
+        "furigana": "{練習|れんしゅう}は、ただ{長|なが}い{時間|じかん}やればいいというものでもないでしょう。",
+        "en": "Surely practice isn't just a matter of putting in long hours.",
+        "zhHant": "練習也不是光花很長的時間就好了吧。"
+      }
+    ],
+    "similar": ["n3-g-067", "n3-g-030"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人の話を最後まで聞かずに反対するのは、失礼（　）。",
+        "furigana": "{人|ひと}の{話|はなし}を{最後|さいご}まで{聞|き}かずに{反対|はんたい}するのは、{失礼|しつれい}（　）。",
+        "options": ["わけがない", "というものだ", "ことになる", "ようがない"],
+        "answer": 1,
+        "en": "Objecting before you've even heard someone out is just plain rude.",
+        "zhHant": "沒把別人的話聽完就反對，這就叫失禮。"
+      },
+      {
+        "kind": "form",
+        "ja": "料理は、高い材料を使えばおいしくなる（　）。大切なのは作る人の工夫だ。",
+        "furigana": "{料理|りょうり}は、{高|たか}い{材料|ざいりょう}を{使|つか}えばおいしくなる（　）。{大切|たいせつ}なのは{作|つく}る{人|ひと}の{工夫|くふう}だ。",
+        "options": ["というものだ", "に{相違|そうい}ない", "というものではない", "にかかわる"],
+        "answer": 2,
+        "en": "Expensive ingredients don't automatically make food taste good. What matters is the cook's skill and care.",
+        "zhHant": "做菜並不是用了昂貴的食材就會好吃。重要的是做菜的人花的心思。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{薬|くすり}は",
+        "pieces": ["{飲|の}めば", "{飲|の}む", "ほど", "{効|き}く"],
+        "suffix": "というものではない。",
+        "en": "Medicine doesn't work better the more of it you take.",
+        "zhHant": "藥並不是吃得越多就越有效。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1135 @@
+[
+  {
+    "id": "n2-v-0301",
+    "zh": [
+      "溫室"
+    ],
+    "ex": {
+      "ja": "この農家では、温室でいちごを育てている。",
+      "furigana": "この{農家|のうか}では、{温室|おんしつ}でいちごを{育|そだ}てている。",
+      "target": "温室",
+      "en": "This farm grows strawberries in greenhouses.",
+      "zh": "這戶農家在溫室裡種草莓。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3,
+    "note": "Also in 温室効果ガス (greenhouse gases)."
+  },
+  {
+    "id": "n2-v-0302",
+    "zh": [
+      "溫泉",
+      "溫泉勝地"
+    ],
+    "ex": {
+      "ja": "週末は、山の中の温泉でゆっくり休むつもりです。",
+      "furigana": "{週末|しゅうまつ}は、{山|やま}の{中|なか}の{温泉|おんせん}でゆっくり{休|やす}むつもりです。",
+      "target": "温泉",
+      "en": "This weekend I plan to relax at a hot spring in the mountains.",
+      "zh": "這個週末我打算去山裡的溫泉好好休息。"
+    },
+    "tags": [
+      "travel"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0303",
+    "zh": [
+      "溫帶"
+    ],
+    "ex": {
+      "ja": "日本の大部分は温帯に属していて、四季がはっきりしている。",
+      "furigana": "{日本|にほん}の{大部分|だいぶぶん}は{温帯|おんたい}に{属|ぞく}していて、{四季|しき}がはっきりしている。",
+      "target": "温帯",
+      "en": "Most of Japan lies in the temperate zone and has four distinct seasons.",
+      "zh": "日本大部分地區屬於溫帶，四季分明。"
+    },
+    "tags": [
+      "nature",
+      "weather"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0304",
+    "zh": [
+      "（寫在公司、機關名稱後的敬稱）……收",
+      "公啟"
+    ],
+    "ex": {
+      "ja": "会社あての封筒には、会社名の後に「御中」と書きます。",
+      "furigana": "{会社|かいしゃ}あての{封筒|ふうとう}には、{会社名|かいしゃめい}の{後|あと}に「{御中|おんちゅう}」と{書|か}きます。",
+      "target": "御中",
+      "en": "On an envelope addressed to a company, you write \"onchu\" after the company name.",
+      "zh": "寄給公司的信封上，要在公司名稱後面寫「御中」。"
+    },
+    "tags": [
+      "communication",
+      "work"
+    ],
+    "freq": 3,
+    "note": "Used after the name of an organisation or department, not a person; for a named person use 様. The two are never combined."
+  },
+  {
+    "id": "n2-v-0305",
+    "zh": [
+      "女人",
+      "女性"
+    ],
+    "ex": {
+      "ja": "受付にいる女の人に聞けば、会議室の場所を教えてくれますよ。",
+      "furigana": "{受付|うけつけ}にいる{女|おんな}の{人|ひと}に{聞|き}けば、{会議室|かいぎしつ}の{場所|ばしょ}を{教|おし}えてくれますよ。",
+      "target": "女の人",
+      "en": "If you ask the woman at reception, she'll tell you where the meeting room is.",
+      "zh": "去問櫃台的那位女士，她會告訴你會議室在哪裡。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 1,
+    "note": "Basic N5-level word (女 + の + 人). More polite: 女の方; in writing and formal speech: 女性 (N4)."
+  },
+  {
+    "id": "n2-v-0306",
+    "zh": [
+      "彎道、轉彎",
+      "曲線",
+      "（棒球）曲球"
+    ],
+    "ex": {
+      "ja": "この先は急なカーブが続くので、スピードを落としてください。",
+      "furigana": "この{先|さき}は{急|きゅう}なカーブが{続|つづ}くので、スピードを{落|お}としてください。",
+      "target": "カーブ",
+      "en": "There's a series of sharp bends ahead, so please slow down.",
+      "zh": "前方有連續急彎，請減速慢行。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0307",
+    "zh": [
+      "（會議、大會）開幕",
+      "宣布開會"
+    ],
+    "ex": {
+      "ja": "午前十時に、市長のあいさつで大会が開会した。",
+      "furigana": "{午前|ごぜん}{十時|じゅうじ}に、{市長|しちょう}のあいさつで{大会|たいかい}が{開会|かいかい}した。",
+      "target": "開会した",
+      "en": "The convention opened at 10 a.m. with a speech by the mayor.",
+      "zh": "上午十點，大會在市長致詞中開幕。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3,
+    "note": "The formal opening of a meeting or event (開会式, 開会のあいさつ), not simply 'having a meeting' as Chinese 開會 usually means; that is 会議をする or 会議に出る."
+  },
+  {
+    "id": "n2-v-0308",
+    "zh": [
+      "會館",
+      "活動中心、禮堂"
+    ],
+    "ex": {
+      "ja": "来週の説明会は、駅前の市民会館で行われます。",
+      "furigana": "{来週|らいしゅう}の{説明会|せつめいかい}は、{駅前|えきまえ}の{市民|しみん}{会館|かいかん}で{行|おこな}われます。",
+      "target": "会館",
+      "en": "Next week's information session will be held at the civic hall in front of the station.",
+      "zh": "下週的說明會將在車站前的市民會館舉行。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0309",
+    "zh": [
+      "剪票、驗票",
+      "剪票口、驗票閘門"
+    ],
+    "ex": {
+      "ja": "東口の改札を出たところで待っていてください。",
+      "furigana": "{東口|ひがしぐち}の{改札|かいさつ}を{出|で}たところで{待|ま}っていてください。",
+      "target": "改札",
+      "en": "Please wait just outside the ticket gates at the east exit.",
+      "zh": "請在東口剪票口出來的地方等我。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 1,
+    "note": "In everyday speech it means the ticket gates themselves (改札口)."
+  },
+  {
+    "id": "n2-v-0310",
+    "zh": [
+      "解散",
+      "散會"
+    ],
+    "ex": {
+      "ja": "遠足は、午後三時に学校の前で解散する予定です。",
+      "furigana": "{遠足|えんそく}は、{午後|ごご}{三時|さんじ}に{学校|がっこう}の{前|まえ}で{解散|かいさん}する{予定|よてい}です。",
+      "target": "解散する",
+      "en": "The school outing is scheduled to break up in front of the school at 3 p.m.",
+      "zh": "遠足預定下午三點在學校前解散。"
+    },
+    "tags": [
+      "society",
+      "school"
+    ],
+    "freq": 2,
+    "note": "Used both for a group splitting up at the end of an outing and for dissolving a company, a band or the Diet (衆議院の解散)."
+  },
+  {
+    "id": "n2-v-0311",
+    "zh": [
+      "海水浴",
+      "在海邊游泳戲水"
+    ],
+    "ex": {
+      "ja": "夏休みに家族で海水浴に行くのが、毎年の楽しみだ。",
+      "furigana": "{夏休|なつやす}みに{家族|かぞく}で{海水浴|かいすいよく}に{行|い}くのが、{毎年|まいとし}の{楽|たの}しみだ。",
+      "target": "海水浴",
+      "en": "Going to the beach for a swim with my family in the summer is something I look forward to every year.",
+      "zh": "暑假全家去海邊戲水，是我每年最期待的事。"
+    },
+    "tags": [
+      "hobbies",
+      "travel"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0312",
+    "zh": [
+      "次數",
+      "頻率"
+    ],
+    "ex": {
+      "ja": "最近、運動する回数が減って、少し太ってしまった。",
+      "furigana": "{最近|さいきん}、{運動|うんどう}する{回数|かいすう}が{減|へ}って、{少|すこ}し{太|ふと}ってしまった。",
+      "target": "回数",
+      "en": "I've been exercising less often lately and have put on a little weight.",
+      "zh": "最近運動的次數變少，結果胖了一點。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0313",
+    "zh": [
+      "回數票",
+      "套票"
+    ],
+    "ex": {
+      "ja": "毎日同じバスに乗るので、回数券を買っておいた。",
+      "furigana": "{毎日|まいにち}{同|おな}じバスに{乗|の}るので、{回数券|かいすうけん}を{買|か}っておいた。",
+      "target": "回数券",
+      "en": "I take the same bus every day, so I bought a book of tickets in advance.",
+      "zh": "我每天都搭同一班公車，所以先買了回數票。"
+    },
+    "tags": [
+      "transport",
+      "shopping"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0314",
+    "zh": [
+      "修改、修正",
+      "修訂（法律、規則）"
+    ],
+    "ex": {
+      "ja": "法律が改正されて、来年から制度が大きく変わる。",
+      "furigana": "{法律|ほうりつ}が{改正|かいせい}されて、{来年|らいねん}から{制度|せいど}が{大|おお}きく{変|か}わる。",
+      "target": "改正されて",
+      "en": "The law has been amended, so the system will change significantly from next year.",
+      "zh": "法律修正後，制度從明年起將有很大的改變。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 1,
+    "note": "Used for laws, rules and timetables (ダイヤ改正). Correcting a mistake in a text is 訂正, and adjusting a plan is 修正."
+  },
+  {
+    "id": "n2-v-0315",
+    "zh": [
+      "晴朗無雲",
+      "萬里無雲的好天氣"
+    ],
+    "ex": {
+      "ja": "運動会の日は朝から快晴で、空には雲ひとつなかった。",
+      "furigana": "{運動会|うんどうかい}の{日|ひ}は{朝|あさ}から{快晴|かいせい}で、{空|そら}には{雲|くも}ひとつなかった。",
+      "target": "快晴",
+      "en": "On sports day it was perfectly clear from the morning, without a cloud in the sky.",
+      "zh": "運動會那天一早就晴空萬里，天上一片雲都沒有。"
+    },
+    "tags": [
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0316",
+    "zh": [
+      "解說、說明",
+      "講解、評論"
+    ],
+    "ex": {
+      "ja": "ニュース番組で、専門家が今回の選挙の結果を解説していた。",
+      "furigana": "ニュース{番組|ばんぐみ}で、{専門家|せんもんか}が{今回|こんかい}の{選挙|せんきょ}の{結果|けっか}を{解説|かいせつ}していた。",
+      "target": "解説していた",
+      "en": "On the news program, an expert was explaining the results of the election.",
+      "zh": "新聞節目中，專家正在解說這次選舉的結果。"
+    },
+    "tags": [
+      "communication",
+      "society"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0317",
+    "zh": [
+      "改造",
+      "改建、改裝"
+    ],
+    "ex": {
+      "ja": "古い倉庫を改造して、おしゃれなカフェにした。",
+      "furigana": "{古|ふる}い{倉庫|そうこ}を{改造|かいぞう}して、おしゃれなカフェにした。",
+      "target": "改造して",
+      "en": "They converted an old warehouse into a stylish café.",
+      "zh": "他們把老倉庫改造成時髦的咖啡廳。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0318",
+    "zh": [
+      "開通",
+      "通車"
+    ],
+    "ex": {
+      "ja": "新しいトンネルが開通して、隣の町まで二十分で行けるようになった。",
+      "furigana": "{新|あたら}しいトンネルが{開通|かいつう}して、{隣|となり}の{町|まち}まで{二十分|にじゅっぷん}で{行|い}けるようになった。",
+      "target": "開通して",
+      "en": "Now that the new tunnel has opened, you can get to the next town in twenty minutes.",
+      "zh": "新隧道通車之後，二十分鐘就能到隔壁鎮了。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0319",
+    "zh": [
+      "旋轉、轉動",
+      "（頭腦）反應、運轉",
+      "（店家）翻桌、周轉"
+    ],
+    "ex": {
+      "ja": "彼は頭の回転が速くて、どんな質問にもすぐに答えられる。",
+      "furigana": "{彼|かれ}は{頭|あたま}の{回転|かいてん}が{速|はや}くて、どんな{質問|しつもん}にもすぐに{答|こた}えられる。",
+      "target": "回転",
+      "en": "He's quick-witted and can answer any question right away.",
+      "zh": "他腦筋轉得很快，任何問題都能馬上回答。"
+    },
+    "tags": [
+      "describing",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "頭の回転が速い (quick-witted) is a very common collocation; also 回転寿司 (conveyor-belt sushi)."
+  },
+  {
+    "id": "n2-v-0320",
+    "zh": [
+      "解答",
+      "（考試、問題的）答案"
+    ],
+    "ex": {
+      "ja": "試験の解答は、明日ホームページで発表されます。",
+      "furigana": "{試験|しけん}の{解答|かいとう}は、{明日|あした}ホームページで{発表|はっぴょう}されます。",
+      "target": "解答",
+      "en": "The answers to the exam will be posted on the website tomorrow.",
+      "zh": "考試的解答明天會公布在網站上。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 2,
+    "note": "解答 is the answer to a problem or test question (解答用紙); 回答 (n2-v-0321) is a reply to a question, request or survey."
+  },
+  {
+    "id": "n2-v-0321",
+    "zh": [
+      "回答、答覆",
+      "回覆"
+    ],
+    "ex": {
+      "ja": "お客様からの問い合わせには、三日以内に回答するようにしている。",
+      "furigana": "お{客様|きゃくさま}からの{問|と}い{合|あ}わせには、{三日|みっか}{以内|いない}に{回答|かいとう}するようにしている。",
+      "target": "回答する",
+      "en": "We make a point of replying to customer inquiries within three days.",
+      "zh": "對於顧客的詢問，我們都盡量在三天內回覆。"
+    },
+    "tags": [
+      "communication",
+      "work"
+    ],
+    "freq": 1,
+    "note": "A reply to a question, request or survey (アンケートの回答); the answer to a test question is 解答 (n2-v-0320)."
+  },
+  {
+    "id": "n2-v-0322",
+    "zh": [
+      "外部",
+      "外界、外面"
+    ],
+    "ex": {
+      "ja": "会議の内容は、外部の人に話さないようにしてください。",
+      "furigana": "{会議|かいぎ}の{内容|ないよう}は、{外部|がいぶ}の{人|ひと}に{話|はな}さないようにしてください。",
+      "target": "外部",
+      "en": "Please don't tell anyone outside the company what was discussed at the meeting.",
+      "zh": "會議內容請不要告訴外部的人。"
+    },
+    "tags": [
+      "work",
+      "position"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0323",
+    "zh": [
+      "解放",
+      "釋放",
+      "擺脫"
+    ],
+    "ex": {
+      "ja": "試験がやっと終わって、勉強から解放された。",
+      "furigana": "{試験|しけん}がやっと{終|お}わって、{勉強|べんきょう}から{解放|かいほう}された。",
+      "target": "解放された",
+      "en": "The exams are finally over, and I'm free from studying.",
+      "zh": "考試終於結束，我總算從讀書中解放了。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "解放 is freeing someone from a constraint (人質の解放, 仕事から解放される); 開放 (n2-v-0324) is opening a place or door to people."
+  },
+  {
+    "id": "n2-v-0324",
+    "zh": [
+      "開放",
+      "敞開"
+    ],
+    "ex": {
+      "ja": "夏休みの間、小学校のプールが地域の子どもたちに開放される。",
+      "furigana": "{夏休|なつやす}みの{間|あいだ}、{小学校|しょうがっこう}のプールが{地域|ちいき}の{子|こ}どもたちに{開放|かいほう}される。",
+      "target": "開放される",
+      "en": "During summer vacation, the elementary school pool is opened to local children.",
+      "zh": "暑假期間，小學的游泳池會開放給社區的孩子使用。"
+    },
+    "tags": [
+      "society",
+      "places"
+    ],
+    "freq": 2,
+    "note": "Opening a place, door or market to others (校庭を開放する, 窓を開放する); freeing someone is 解放 (n2-v-0323)."
+  },
+  {
+    "id": "n2-v-0325",
+    "zh": [
+      "海洋"
+    ],
+    "ex": {
+      "ja": "プラスチックごみによる海洋汚染が、世界中で問題になっている。",
+      "furigana": "プラスチックごみによる{海洋|かいよう}{汚染|おせん}が、{世界中|せかいじゅう}で{問題|もんだい}になっている。",
+      "target": "海洋",
+      "en": "Ocean pollution from plastic waste has become a problem all over the world.",
+      "zh": "塑膠垃圾造成的海洋汙染，已成為全球性的問題。"
+    },
+    "tags": [
+      "nature",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0326",
+    "zh": [
+      "概論",
+      "概說"
+    ],
+    "ex": {
+      "ja": "大学一年生のときは、経済学概論のような基礎的な授業が多かった。",
+      "furigana": "{大学|だいがく}{一年生|いちねんせい}のときは、{経済学|けいざいがく}{概論|がいろん}のような{基礎的|きそてき}な{授業|じゅぎょう}が{多|おお}かった。",
+      "target": "概論",
+      "en": "In my first year at university, I had a lot of basic classes like Introduction to Economics.",
+      "zh": "大一的時候，有很多像經濟學概論這樣的基礎課程。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0327",
+    "zh": [
+      "反而",
+      "相反地"
+    ],
+    "ex": {
+      "ja": "急いでタクシーに乗ったら、渋滞でかえって遅くなってしまった。",
+      "furigana": "{急|いそ}いでタクシーに{乗|の}ったら、{渋滞|じゅうたい}でかえって{遅|おそ}くなってしまった。",
+      "target": "かえって",
+      "en": "I jumped into a taxi to save time, but the traffic jam actually made me later.",
+      "zh": "我急忙搭了計程車，結果因為塞車反而更晚到。"
+    },
+    "tags": [
+      "describing",
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0328",
+    "zh": [
+      "房屋",
+      "住宅"
+    ],
+    "ex": {
+      "ja": "今回の台風で、多くの家屋が被害を受けた。",
+      "furigana": "{今回|こんかい}の{台風|たいふう}で、{多|おお}くの{家屋|かおく}が{被害|ひがい}を{受|う}けた。",
+      "target": "家屋",
+      "en": "Many houses were damaged in this typhoon.",
+      "zh": "這次颱風造成許多房屋受損。"
+    },
+    "tags": [
+      "home",
+      "society"
+    ],
+    "freq": 3,
+    "note": "Formal word used in news and official writing; in everyday speech 家 or 住宅."
+  },
+  {
+    "id": "n2-v-0329",
+    "zh": [
+      "有關係、涉及",
+      "參與、牽涉"
+    ],
+    "ex": {
+      "ja": "将来は、子どもの教育に関わる仕事がしたい。",
+      "furigana": "{将来|しょうらい}は、{子|こ}どもの{教育|きょういく}に{関|かか}わる{仕事|しごと}がしたい。",
+      "target": "関わる",
+      "en": "In the future, I want a job that has to do with children's education.",
+      "zh": "將來我想從事和兒童教育相關的工作。"
+    },
+    "tags": [
+      "abstract",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0330",
+    "zh": [
+      "掛號（郵件）",
+      "掛號信"
+    ],
+    "ex": {
+      "ja": "大切な書類なので、書留で送ることにした。",
+      "furigana": "{大切|たいせつ}な{書類|しょるい}なので、{書留|かきとめ}で{送|おく}ることにした。",
+      "target": "書留",
+      "en": "They're important documents, so I decided to send them by registered mail.",
+      "zh": "因為是重要文件，所以我決定用掛號寄出。"
+    },
+    "tags": [
+      "communication",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0331",
+    "zh": [
+      "默寫（漢字）",
+      "聽寫"
+    ],
+    "ex": {
+      "ja": "毎週金曜日には、漢字の書き取りテストがある。",
+      "furigana": "{毎週|まいしゅう}{金曜日|きんようび}には、{漢字|かんじ}の{書|か}き{取|と}りテストがある。",
+      "target": "書き取り",
+      "en": "Every Friday there's a kanji writing test.",
+      "zh": "每週五都有漢字默寫測驗。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0332",
+    "zh": [
+      "籬笆、圍籬",
+      "隔閡、界線"
+    ],
+    "ex": {
+      "ja": "言葉や国の垣根を越えて、多くの人がボランティアに参加した。",
+      "furigana": "{言葉|ことば}や{国|くに}の{垣根|かきね}を{越|こ}えて、{多|おお}くの{人|ひと}がボランティアに{参加|さんか}した。",
+      "target": "垣根",
+      "en": "Many people took part as volunteers, reaching across the barriers of language and nationality.",
+      "zh": "跨越語言和國家的隔閡，許多人參加了志工活動。"
+    },
+    "tags": [
+      "home",
+      "abstract"
+    ],
+    "freq": 3,
+    "note": "Literally a hedge or fence around a garden; figuratively a barrier between groups (垣根を越える)."
+  },
+  {
+    "id": "n2-v-0333",
+    "zh": [
+      "限度、極限",
+      "只要……就",
+      "盡量、盡可能"
+    ],
+    "ex": {
+      "ja": "できる限り早く、お返事をいただけると助かります。",
+      "furigana": "できる{限|かぎ}り{早|はや}く、お{返事|へんじ}をいただけると{助|たす}かります。",
+      "target": "限り",
+      "en": "I'd be grateful if you could reply as soon as possible.",
+      "zh": "如果您能盡快回覆，那就幫了大忙。"
+    },
+    "tags": [
+      "abstract",
+      "basic"
+    ],
+    "freq": 1,
+    "en": [
+      "limit, bounds",
+      "as long as …, as far as …",
+      "as much as (possible)"
+    ],
+    "note": "Very common in patterns: できる限り (as much as possible), 〜限り (as long as), 今日限り (today only)."
+  },
+  {
+    "id": "n2-v-0334",
+    "zh": [
+      "（接頭詞）各、每"
+    ],
+    "ex": {
+      "ja": "市役所から各家庭に、ごみの出し方のお知らせが届いた。",
+      "furigana": "{市役所|しやくしょ}から{各|かく}{家庭|かてい}に、ごみの{出|だ}し{方|かた}のお{知|し}らせが{届|とど}いた。",
+      "target": "各",
+      "en": "City hall sent every household a notice about how to put out the garbage.",
+      "zh": "市公所寄了倒垃圾方式的通知給各個家庭。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0335",
+    "zh": [
+      "虛構",
+      "假想、捏造"
+    ],
+    "ex": {
+      "ja": "この小説に出てくる町は架空のもので、実際には存在しない。",
+      "furigana": "この{小説|しょうせつ}に{出|で}てくる{町|まち}は{架空|かくう}のもので、{実際|じっさい}には{存在|そんざい}しない。",
+      "target": "架空",
+      "en": "The town in this novel is fictional and doesn't really exist.",
+      "zh": "這本小說裡的城鎮是虛構的，現實中並不存在。"
+    },
+    "tags": [
+      "abstract",
+      "culture"
+    ],
+    "freq": 3,
+    "note": "Means fictitious or made-up (架空の人物; 架空請求 = a bill for a service never used). It lacks the Chinese sense of 'stripped of real power' (被架空)."
+  },
+  {
+    "id": "n2-v-0336",
+    "zh": [
+      "各自",
+      "每個人"
+    ],
+    "ex": {
+      "ja": "当日の昼食は、各自で用意してきてください。",
+      "furigana": "{当日|とうじつ}の{昼食|ちゅうしょく}は、{各自|かくじ}で{用意|ようい}してきてください。",
+      "target": "各自",
+      "en": "Please bring your own lunch on the day.",
+      "zh": "當天的午餐請各自準備。"
+    },
+    "tags": [
+      "people",
+      "basic"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0337",
+    "zh": [
+      "擴充"
+    ],
+    "ex": {
+      "ja": "市は、お年寄り向けのサービスをさらに拡充する方針だ。",
+      "furigana": "{市|し}は、お{年寄|としよ}り{向|む}けのサービスをさらに{拡充|かくじゅう}する{方針|ほうしん}だ。",
+      "target": "拡充する",
+      "en": "The city plans to further expand its services for elderly people.",
+      "zh": "市政府的方針是進一步擴充針對長者的服務。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0338",
+    "zh": [
+      "學術"
+    ],
+    "ex": {
+      "ja": "この発見は、学術的にも大きな価値があると言われている。",
+      "furigana": "この{発見|はっけん}は、{学術的|がくじゅつてき}にも{大|おお}きな{価値|かち}があると{言|い}われている。",
+      "target": "学術",
+      "en": "This discovery is said to be of great academic value as well.",
+      "zh": "據說這項發現在學術上也有很大的價值。"
+    },
+    "tags": [
+      "school",
+      "abstract"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0339",
+    "zh": [
+      "各地"
+    ],
+    "ex": {
+      "ja": "台風の影響で、全国各地で大雨が降っている。",
+      "furigana": "{台風|たいふう}の{影響|えいきょう}で、{全国|ぜんこく}{各地|かくち}で{大雨|おおあめ}が{降|ふ}っている。",
+      "target": "各地",
+      "en": "Because of the typhoon, heavy rain is falling all over the country.",
+      "zh": "受颱風影響，全國各地都下著大雨。"
+    },
+    "tags": [
+      "places",
+      "weather"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0340",
+    "zh": [
+      "擴張、擴大",
+      "擴建"
+    ],
+    "ex": {
+      "ja": "利用者が増えたため、駅前の駐車場を拡張することになった。",
+      "furigana": "{利用者|りようしゃ}が{増|ふ}えたため、{駅前|えきまえ}の{駐車場|ちゅうしゃじょう}を{拡張|かくちょう}することになった。",
+      "target": "拡張する",
+      "en": "Because more people are using it, the parking lot by the station is going to be expanded.",
+      "zh": "由於使用者增加，車站前的停車場決定擴建。"
+    },
+    "tags": [
+      "society",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0341",
+    "zh": [
+      "角度"
+    ],
+    "ex": {
+      "ja": "同じ問題でも、角度を変えて考えると、別の答えが見えてくる。",
+      "furigana": "{同|おな}じ{問題|もんだい}でも、{角度|かくど}を{変|か}えて{考|かんが}えると、{別|べつ}の{答|こた}えが{見|み}えてくる。",
+      "target": "角度",
+      "en": "Even with the same problem, looking at it from a different angle can reveal another answer.",
+      "zh": "即使是同樣的問題，換個角度思考，就會看到不同的答案。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0342",
+    "zh": [
+      "年級",
+      "學年"
+    ],
+    "ex": {
+      "ja": "兄とは学年が三つ違うので、中学も高校も一緒に通ったことがない。",
+      "furigana": "{兄|あに}とは{学年|がくねん}が{三|みっ}つ{違|ちが}うので、{中学|ちゅうがく}も{高校|こうこう}も{一緒|いっしょ}に{通|かよ}ったことがない。",
+      "target": "学年",
+      "en": "My brother is three years above me in school, so we were never at the same junior high or high school at the same time.",
+      "zh": "我和哥哥差三個年級，所以國中和高中都不曾同時在同一所學校就讀。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0343",
+    "zh": [
+      "特別、格外",
+      "非常好、無比"
+    ],
+    "ex": {
+      "ja": "仕事の後に飲む冷たいビールの味は格別だ。",
+      "furigana": "{仕事|しごと}の{後|あと}に{飲|の}む{冷|つめ}たいビールの{味|あじ}は{格別|かくべつ}だ。",
+      "target": "格別",
+      "en": "A cold beer after work tastes exceptionally good.",
+      "zh": "下班後喝的冰啤酒，滋味格外美好。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0344",
+    "zh": [
+      "機率",
+      "可能性"
+    ],
+    "ex": {
+      "ja": "天気予報によると、明日雨が降る確率は70%だそうだ。",
+      "furigana": "{天気|てんき}{予報|よほう}によると、{明日|あした}{雨|あめ}が{降|ふ}る{確率|かくりつ}は70%だそうだ。",
+      "target": "確率",
+      "en": "According to the weather forecast, there's a 70% chance of rain tomorrow.",
+      "zh": "根據氣象預報，明天下雨的機率是百分之七十。"
+    },
+    "tags": [
+      "numbers",
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0345",
+    "zh": [
+      "學力",
+      "學業能力"
+    ],
+    "ex": {
+      "ja": "この学校では、一人一人の学力に合わせて指導している。",
+      "furigana": "この{学校|がっこう}では、{一人一人|ひとりひとり}の{学力|がくりょく}に{合|あ}わせて{指導|しどう}している。",
+      "target": "学力",
+      "en": "At this school, teaching is matched to each student's academic level.",
+      "zh": "這所學校會依照每個學生的學力程度來指導。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0346",
+    "zh": [
+      "乘法"
+    ],
+    "ex": {
+      "ja": "小学二年生になると、掛け算の九九を覚える。",
+      "furigana": "{小学|しょうがく}{二年生|にねんせい}になると、{掛|か}け{算|ざん}の{九九|くく}を{覚|おぼ}える。",
+      "target": "掛け算",
+      "en": "In the second year of elementary school, children learn their multiplication tables.",
+      "zh": "升上小學二年級，就要背九九乘法表。"
+    },
+    "tags": [
+      "numbers",
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0347",
+    "zh": [
+      "（議案）通過",
+      "表決通過"
+    ],
+    "ex": {
+      "ja": "新しい予算案は、昨日の議会で賛成多数で可決された。",
+      "furigana": "{新|あたら}しい{予算案|よさんあん}は、{昨日|きのう}の{議会|ぎかい}で{賛成|さんせい}{多数|たすう}で{可決|かけつ}された。",
+      "target": "可決された",
+      "en": "The new budget was passed by a majority vote in the assembly yesterday.",
+      "zh": "新的預算案昨天在議會以多數贊成通過。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3,
+    "note": "The opposite is 否決 (rejection of a motion)."
+  },
+  {
+    "id": "n2-v-0348",
+    "zh": [
+      "火山口"
+    ],
+    "ex": {
+      "ja": "山の上からは、今も煙を出している火口が見える。",
+      "furigana": "{山|やま}の{上|うえ}からは、{今|いま}も{煙|けむり}を{出|だ}している{火口|かこう}が{見|み}える。",
+      "target": "火口",
+      "en": "From the top of the mountain you can see the crater, which is still giving off smoke.",
+      "zh": "從山頂可以看到至今仍在冒煙的火山口。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0349",
+    "zh": [
+      "下降",
+      "降低"
+    ],
+    "ex": {
+      "ja": "飛行機は空港に向かって、ゆっくりと下降を始めた。",
+      "furigana": "{飛行機|ひこうき}は{空港|くうこう}に{向|む}かって、ゆっくりと{下降|かこう}を{始|はじ}めた。",
+      "target": "下降",
+      "en": "The plane began its slow descent toward the airport.",
+      "zh": "飛機朝著機場開始慢慢下降。"
+    },
+    "tags": [
+      "transport",
+      "describing"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0350",
+    "zh": [
+      "火山"
+    ],
+    "ex": {
+      "ja": "日本には火山が多く、そのおかげで温泉もたくさんある。",
+      "furigana": "{日本|にほん}には{火山|かざん}が{多|おお}く、そのおかげで{温泉|おんせん}もたくさんある。",
+      "target": "火山",
+      "en": "Japan has many volcanoes, which is why it also has lots of hot springs.",
+      "zh": "日本火山很多，也因此有很多溫泉。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0351",
+    "zh": [
+      "好的、遵命",
+      "知道了（恭敬說法）"
+    ],
+    "ex": {
+      "ja": "「かしこまりました。すぐにお持ちします」と、店員は笑顔で答えた。",
+      "furigana": "「かしこまりました。すぐにお{持|も}ちします」と、{店員|てんいん}は{笑顔|えがお}で{答|こた}えた。",
+      "target": "かしこまりました",
+      "en": "\"Certainly. I'll bring it right away,\" the server replied with a smile.",
+      "zh": "店員笑著回答：「好的，馬上為您送來。」"
+    },
+    "tags": [
+      "greetings",
+      "work"
+    ],
+    "freq": 1,
+    "note": "Humbler than わかりました; the standard reply to a request from a customer or superior (similar: 承知しました)."
+  },
+  {
+    "id": "n2-v-0352",
+    "zh": [
+      "出借、借出",
+      "外借"
+    ],
+    "ex": {
+      "ja": "この図書館では、本の貸し出しは一人十冊までです。",
+      "furigana": "この{図書館|としょかん}では、{本|ほん}の{貸|か}し{出|だ}しは{一人|ひとり}{十冊|じゅっさつ}までです。",
+      "target": "貸し出し",
+      "en": "At this library, you can borrow up to ten books per person.",
+      "zh": "這間圖書館每人最多可以借十本書。"
+    },
+    "tags": [
+      "places",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0353",
+    "zh": [
+      "過失",
+      "疏失、失誤"
+    ],
+    "ex": {
+      "ja": "調査の結果、事故は運転手の過失によるものだと分かった。",
+      "furigana": "{調査|ちょうさ}の{結果|けっか}、{事故|じこ}は{運転手|うんてんしゅ}の{過失|かしつ}によるものだと{分|わ}かった。",
+      "target": "過失",
+      "en": "The investigation found that the accident was caused by the driver's negligence.",
+      "zh": "調查結果顯示，事故是司機的過失所造成的。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0354",
+    "zh": [
+      "果實",
+      "水果"
+    ],
+    "ex": {
+      "ja": "この木の果実は、ジャムやお酒の材料として使われる。",
+      "furigana": "この{木|き}の{果実|かじつ}は、ジャムやお{酒|さけ}の{材料|ざいりょう}として{使|つか}われる。",
+      "target": "果実",
+      "en": "The fruit of this tree is used to make jam and liquor.",
+      "zh": "這種樹的果實會被拿來做果醬和釀酒。"
+    },
+    "tags": [
+      "food",
+      "nature"
+    ],
+    "freq": 3,
+    "note": "Formal or botanical; for fruit you eat, the everyday word is 果物."
+  },
+  {
+    "id": "n2-v-0355",
+    "zh": [
+      "出租的房間",
+      "雅房"
+    ],
+    "ex": {
+      "ja": "学生のころは、大家さんの家の二階にある貸間に住んでいた。",
+      "furigana": "{学生|がくせい}のころは、{大家|おおや}さんの{家|いえ}の{二階|にかい}にある{貸間|かしま}に{住|す}んでいた。",
+      "target": "貸間",
+      "en": "When I was a student, I lived in a rented room on the second floor of my landlord's house.",
+      "zh": "學生時代，我住在房東家二樓出租的房間。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 3,
+    "note": "Dated word; today people simply say 部屋を借りる."
+  },
+  {
+    "id": "n2-v-0356",
+    "zh": [
+      "出租的房子",
+      "租屋"
+    ],
+    "ex": {
+      "ja": "駅から近い貸家を探しているが、なかなか見つからない。",
+      "furigana": "{駅|えき}から{近|ちか}い{貸家|かしや}を{探|さが}しているが、なかなか{見|み}つからない。",
+      "target": "貸家",
+      "en": "I'm looking for a house to rent near the station, but I can't find one.",
+      "zh": "我在找離車站近的出租房屋，但一直找不到。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 3,
+    "note": "A whole house for rent; a rented flat is アパート or 賃貸マンション."
+  },
+  {
+    "id": "n2-v-0357",
+    "zh": [
+      "地方、部分",
+      "（計算處所的量詞）處"
+    ],
+    "ex": {
+      "ja": "報告書の間違っている箇所に、赤で線を引いておきました。",
+      "furigana": "{報告書|ほうこくしょ}の{間違|まちが}っている{箇所|かしょ}に、{赤|あか}で{線|せん}を{引|ひ}いておきました。",
+      "target": "箇所",
+      "en": "I've underlined the mistakes in the report in red.",
+      "zh": "我已經用紅筆在報告中錯誤的地方畫了線。"
+    },
+    "tags": [
+      "position",
+      "abstract"
+    ],
+    "freq": 1,
+    "note": "As a counter it is often written か所 or ヶ所 (三か所)."
+  },
+  {
+    "id": "n2-v-0358",
+    "zh": [
+      "過剩",
+      "過度、過多"
+    ],
+    "ex": {
+      "ja": "過剰な包装をやめて、ごみを減らす店が増えている。",
+      "furigana": "{過剰|かじょう}な{包装|ほうそう}をやめて、ごみを{減|へ}らす{店|みせ}が{増|ふ}えている。",
+      "target": "過剰な",
+      "en": "More and more shops are cutting out excessive packaging to reduce waste.",
+      "zh": "越來越多店家停止過度包裝來減少垃圾。"
+    },
+    "tags": [
+      "describing",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0359",
+    "zh": [
+      "啃、咬",
+      "略懂、稍微學過"
+    ],
+    "ex": {
+      "ja": "犬が新しい靴をかじって、穴をあけてしまった。",
+      "furigana": "{犬|いぬ}が{新|あたら}しい{靴|くつ}をかじって、{穴|あな}をあけてしまった。",
+      "target": "かじって",
+      "en": "The dog chewed my new shoes and made a hole in them.",
+      "zh": "狗把新鞋子咬出了一個洞。"
+    },
+    "tags": [
+      "daily",
+      "animals"
+    ],
+    "freq": 3,
+    "note": "Also figurative: フランス語を少しかじった (I dabbled in French a little)."
+  },
+  {
+    "id": "n2-v-0360",
+    "zh": [
+      "課稅",
+      "徵稅"
+    ],
+    "ex": {
+      "ja": "政府は、たばこへの課税を強化する方針を示した。",
+      "furigana": "{政府|せいふ}は、たばこへの{課税|かぜい}を{強化|きょうか}する{方針|ほうしん}を{示|しめ}した。",
+      "target": "課税",
+      "en": "The government announced a plan to tax tobacco more heavily.",
+      "zh": "政府表示將加強對香菸課稅。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  }
+]

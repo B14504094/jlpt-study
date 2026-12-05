@@ -16,7 +16,7 @@
   },
   {
     "id": "n2-v-0002",
-    "word": "〜いち",
+    "word": "〜一",
     "reading": "いち",
     "pos": [
       "num",
@@ -25,12 +25,14 @@
       "suf"
     ],
     "en": [
-      "one",
-      "1",
-      "best"
+      "the best in ...",
+      "number one in ..."
     ],
     "hint": "No. 1 ~ (in)",
-    "jmdictId": "1160790"
+    "jmdictId": "1160790",
+    "alt": [
+      "〜いち"
+    ]
   },
   {
     "id": "n2-v-0003",
@@ -1566,20 +1568,22 @@
   },
   {
     "id": "n2-v-0104",
-    "word": "〜もち",
+    "word": "〜持ち",
     "reading": "もち",
     "pos": [
       "n",
       "suf"
     ],
     "en": [
+      "person who has ...",
       "having",
-      "holding",
-      "possessing",
-      "wear"
+      "holding"
     ],
     "hint": "person who has ~",
-    "jmdictId": "1612060"
+    "jmdictId": "1612060",
+    "alt": [
+      "〜もち"
+    ]
   },
   {
     "id": "n2-v-0105",
@@ -2955,19 +2959,6 @@
     "jmdictId": "1587840"
   },
   {
-    "id": "n2-v-0191",
-    "word": "インキ",
-    "reading": "インキ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "ink"
-    ],
-    "hint": "ink",
-    "jmdictId": "2856157"
-  },
-  {
     "id": "n2-v-0192",
     "word": "引力",
     "reading": "いんりょく",
@@ -3054,7 +3045,7 @@
   },
   {
     "id": "n2-v-0198",
-    "word": "浮ぶ",
+    "word": "浮かぶ",
     "reading": "うかぶ",
     "pos": [
       "v5",
@@ -3068,7 +3059,10 @@
       "to come to mind"
     ],
     "hint": "to float, to rise to surface, to come to mind",
-    "jmdictId": "1497430"
+    "jmdictId": "1497430",
+    "alt": [
+      "浮ぶ"
+    ]
   },
   {
     "id": "n2-v-0199",
@@ -4244,7 +4238,7 @@
   },
   {
     "id": "n2-v-0274",
-    "word": "落着く",
+    "word": "落ち着く",
     "reading": "おちつく",
     "pos": [
       "v5",
@@ -4257,11 +4251,14 @@
       "to die down"
     ],
     "hint": "to calm down, to settle down",
-    "jmdictId": "1589220"
+    "jmdictId": "1589220",
+    "alt": [
+      "落着く"
+    ]
   },
   {
     "id": "n2-v-0275",
-    "word": "お出掛け",
+    "word": "お出かけ",
     "reading": "おでかけ",
     "pos": [
       "n"
@@ -4271,7 +4268,10 @@
       "trip"
     ],
     "hint": "outing",
-    "jmdictId": "1338475"
+    "jmdictId": "1338475",
+    "alt": [
+      "お出掛け"
+    ]
   },
   {
     "id": "n2-v-0276",
@@ -4305,7 +4305,7 @@
   },
   {
     "id": "n2-v-0278",
-    "word": "落し物",
+    "word": "落とし物",
     "reading": "おとしもの",
     "pos": [
       "n"
@@ -4315,7 +4315,10 @@
       "something dropped and left behind"
     ],
     "hint": "lost property",
-    "jmdictId": "1589250"
+    "jmdictId": "1589250",
+    "alt": [
+      "落し物"
+    ]
   },
   {
     "id": "n2-v-0279",
@@ -4474,7 +4477,7 @@
   },
   {
     "id": "n2-v-0290",
-    "word": "思い掛けない",
+    "word": "思いがけない",
     "reading": "おもいがけない",
     "pos": [
       "adj-i"
@@ -4486,7 +4489,10 @@
       "by chance"
     ],
     "hint": "unexpected, casual",
-    "jmdictId": "1610630"
+    "jmdictId": "1610630",
+    "alt": [
+      "思い掛けない"
+    ]
   },
   {
     "id": "n2-v-0291",
@@ -5106,7 +5112,7 @@
   },
   {
     "id": "n2-v-0329",
-    "word": "係わる",
+    "word": "関わる",
     "reading": "かかわる",
     "pos": [
       "v5",
@@ -5119,7 +5125,10 @@
       "to concern oneself (with)"
     ],
     "hint": "to concern oneself in, to be involved in",
-    "jmdictId": "1589880"
+    "jmdictId": "1589880",
+    "alt": [
+      "係わる"
+    ]
   },
   {
     "id": "n2-v-0330",
@@ -5139,7 +5148,7 @@
   },
   {
     "id": "n2-v-0331",
-    "word": "書取",
+    "word": "書き取り",
     "reading": "かきとり",
     "pos": [
       "n"
@@ -5149,7 +5158,10 @@
       "dictation"
     ],
     "hint": "dictation",
-    "jmdictId": "1589970"
+    "jmdictId": "1589970",
+    "alt": [
+      "書取"
+    ]
   },
   {
     "id": "n2-v-0332",
@@ -5658,20 +5670,6 @@
     "jmdictId": "1190390"
   },
   {
-    "id": "n2-v-0365",
-    "word": "かたかな",
-    "reading": "かたかな",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "katakana",
-      "angular Japanese syllabary used primarily for loanwords"
-    ],
-    "hint": "katakana",
-    "jmdictId": "1511600"
-  },
-  {
     "id": "n2-v-0366",
     "word": "塊",
     "reading": "かたまり",
@@ -5971,7 +5969,7 @@
   },
   {
     "id": "n2-v-0385",
-    "word": "〜かび",
+    "word": "かび",
     "reading": "かび",
     "pos": [
       "n"
@@ -6017,20 +6015,6 @@
     ],
     "hint": "iron pot, kettle",
     "jmdictId": "1209080"
-  },
-  {
-    "id": "n2-v-0388",
-    "word": "構いません",
-    "reading": "かまいません",
-    "pos": [
-      "exp"
-    ],
-    "en": [
-      "no problem",
-      "it doesn't matter"
-    ],
-    "hint": "it's all right; one doesn’t mind",
-    "jmdictId": "1279670"
   },
   {
     "id": "n2-v-0389",
@@ -7158,20 +7142,6 @@
     "jmdictId": "1591990"
   },
   {
-    "id": "n2-v-0462",
-    "word": "琴",
-    "reading": "きん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "qin (7-stringed Chinese zither)",
-      "guqin"
-    ],
-    "hint": "13-string Japanese zither",
-    "jmdictId": "2229960"
-  },
-  {
     "id": "n2-v-0463",
     "word": "金魚",
     "reading": "きんぎょ",
@@ -7645,7 +7615,7 @@
   },
   {
     "id": "n2-v-0493",
-    "word": "組合せ",
+    "word": "組み合わせ",
     "reading": "くみあわせ",
     "pos": [
       "n"
@@ -7656,7 +7626,10 @@
       "set"
     ],
     "hint": "combination",
-    "jmdictId": "1592290"
+    "jmdictId": "1592290",
+    "alt": [
+      "組合せ"
+    ]
   },
   {
     "id": "n2-v-0494",

@@ -1,0 +1,1165 @@
+[
+  {
+    "id": "n2-v-0241",
+    "zh": [
+      "追趕",
+      "追逐、追求"
+    ],
+    "ex": {
+      "ja": "発車しそうなバスを追いかけて、なんとか間に合った。",
+      "furigana": "{発車|はっしゃ}しそうなバスを{追|お}いかけて、なんとか{間|ま}に{合|あ}った。",
+      "target": "追いかけて",
+      "en": "I ran after the bus that was about to leave and just barely made it.",
+      "zh": "我追著快要開走的公車跑，總算趕上了。"
+    },
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0242",
+    "zh": [
+      "超越、超過",
+      "超車"
+    ],
+    "ex": {
+      "ja": "前の車を追い越すときは、十分に気をつけてください。",
+      "furigana": "{前|まえ}の{車|くるま}を{追|お}い{越|こ}すときは、{十分|じゅうぶん}に{気|き}をつけてください。",
+      "target": "追い越す",
+      "en": "Be very careful when overtaking the car in front.",
+      "zh": "要超越前方車輛時，請務必小心。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0243",
+    "zh": [
+      "油",
+      "機油",
+      "（美容、料理用的）油"
+    ],
+    "ex": {
+      "ja": "車のオイルは、半年に一回は交換したほうがいい。",
+      "furigana": "{車|くるま}のオイルは、{半年|はんとし}に{一回|いっかい}は{交換|こうかん}したほうがいい。",
+      "target": "オイル",
+      "en": "You should change your car's oil at least once every six months.",
+      "zh": "汽車的機油最好每半年換一次。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0244",
+    "zh": [
+      "公主"
+    ],
+    "ex": {
+      "ja": "その国の王女が来日し、各地で歓迎を受けた。",
+      "furigana": "その{国|くに}の{王女|おうじょ}が{来日|らいにち}し、{各地|かくち}で{歓迎|かんげい}を{受|う}けた。",
+      "target": "王女",
+      "en": "The country's princess visited Japan and was welcomed everywhere she went.",
+      "zh": "那個國家的公主訪問日本，在各地都受到熱烈歡迎。"
+    },
+    "tags": [
+      "people",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0245",
+    "zh": [
+      "回應、響應",
+      "接受、答應",
+      "按照、依照"
+    ],
+    "ex": {
+      "ja": "市役所には、住民の相談に無料で応ずる窓口がある。",
+      "furigana": "{市役所|しやくしょ}には、{住民|じゅうみん}の{相談|そうだん}に{無料|むりょう}で{応|おう}ずる{窓口|まどぐち}がある。",
+      "target": "応ずる",
+      "en": "City hall has a counter where residents can get advice for free.",
+      "zh": "市公所設有免費為居民提供諮詢的窗口。"
+    },
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "freq": 3,
+    "note": "Formal, written variant of 応じる (N3 n3-v-0488), which is more common. It conjugates like 応じる (応じない, 応じて), not as a plain 一段 verb: base.json gives pos v1 / verbGroup 2, but JMdict class is vz (ずる verb)."
+  },
+  {
+    "id": "n2-v-0246",
+    "zh": [
+      "接待（客人）",
+      "應對"
+    ],
+    "ex": {
+      "ja": "お客様がいらっしゃったら、応接室にご案内してください。",
+      "furigana": "お{客様|きゃくさま}がいらっしゃったら、{応接室|おうせつしつ}にご{案内|あんない}してください。",
+      "target": "応接",
+      "en": "When the visitors arrive, please show them to the reception room.",
+      "zh": "客人來了的話，請帶他們到會客室。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 2,
+    "note": "Mostly met in 応接室 / 応接間 (reception room, parlour). For dealing with customers, 応対 (n2-v-0247) is more common."
+  },
+  {
+    "id": "n2-v-0247",
+    "zh": [
+      "應對、接待",
+      "應付（客人、電話等）"
+    ],
+    "ex": {
+      "ja": "彼女は電話の応対がとても丁寧だと、お客様からほめられた。",
+      "furigana": "{彼女|かのじょ}は{電話|でんわ}の{応対|おうたい}がとても{丁寧|ていねい}だと、お{客様|きゃくさま}からほめられた。",
+      "target": "応対",
+      "en": "A customer praised her for being very polite on the phone.",
+      "zh": "客人稱讚她接電話的應對非常有禮貌。"
+    },
+    "tags": [
+      "work",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0248",
+    "zh": [
+      "來回、往返",
+      "來回票"
+    ],
+    "ex": {
+      "ja": "会社まで往復三時間かかるので、引っ越しを考えている。",
+      "furigana": "{会社|かいしゃ}まで{往復|おうふく}{三時間|さんじかん}かかるので、{引|ひ}っ{越|こ}しを{考|かんが}えている。",
+      "target": "往復",
+      "en": "It takes me three hours to get to work and back, so I'm thinking of moving.",
+      "zh": "到公司來回要三個小時，所以我在考慮搬家。"
+    },
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0249",
+    "zh": [
+      "歐美",
+      "西方國家"
+    ],
+    "ex": {
+      "ja": "欧米では、家の中でも靴をはいたまま過ごす人が多い。",
+      "furigana": "{欧米|おうべい}では、{家|いえ}の{中|なか}でも{靴|くつ}をはいたまま{過|す}ごす{人|ひと}が{多|おお}い。",
+      "target": "欧米",
+      "en": "In Europe and America, many people keep their shoes on even inside the house.",
+      "zh": "在歐美，很多人在家裡也穿著鞋子。"
+    },
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0250",
+    "zh": [
+      "應用",
+      "運用"
+    ],
+    "ex": {
+      "ja": "授業で習ったことを、実際の仕事に応用するのは簡単ではない。",
+      "furigana": "{授業|じゅぎょう}で{習|なら}ったことを、{実際|じっさい}の{仕事|しごと}に{応用|おうよう}するのは{簡単|かんたん}ではない。",
+      "target": "応用する",
+      "en": "Applying what you learned in class to real work isn't easy.",
+      "zh": "要把課堂上學到的東西運用在實際工作上並不容易。"
+    },
+    "tags": [
+      "abstract",
+      "school"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0251",
+    "zh": [
+      "粗略、大致",
+      "粗枝大葉、馬虎"
+    ],
+    "ex": {
+      "ja": "細かい数字はいいので、おおざっぱな予算を教えてください。",
+      "furigana": "{細|こま}かい{数字|すうじ}はいいので、おおざっぱな{予算|よさん}を{教|おし}えてください。",
+      "target": "おおざっぱな",
+      "en": "Never mind the exact figures; just give me a rough budget.",
+      "zh": "細節的數字沒關係，請告訴我大概的預算。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also describes a careless, easygoing person (性格がおおざっぱだ)."
+  },
+  {
+    "id": "n2-v-0252",
+    "zh": [
+      "大街",
+      "大馬路、主要道路"
+    ],
+    "ex": {
+      "ja": "駅前の大通りを渡ると、右側に銀行があります。",
+      "furigana": "{駅前|えきまえ}の{大通|おおどお}りを{渡|わた}ると、{右側|みぎがわ}に{銀行|ぎんこう}があります。",
+      "target": "大通り",
+      "en": "Cross the main street in front of the station and you'll see a bank on the right.",
+      "zh": "過了車站前的大馬路，右邊就有一家銀行。"
+    },
+    "tags": [
+      "places",
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0253",
+    "zh": [
+      "大約、大概",
+      "大致"
+    ],
+    "ex": {
+      "ja": "ここから空港までは、車でおおよそ一時間かかります。",
+      "furigana": "ここから{空港|くうこう}までは、{車|くるま}でおおよそ{一時間|いちじかん}かかります。",
+      "target": "おおよそ",
+      "en": "It takes roughly an hour by car from here to the airport.",
+      "zh": "從這裡開車到機場大約要一個小時。"
+    },
+    "tags": [
+      "numbers",
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Longer form of およそ (N3 n3-v-0530) with the same meaning; also written 大凡."
+  },
+  {
+    "id": "n2-v-0254",
+    "zh": [
+      "（對回家的人說）你回來了",
+      "（敬語）回去、歸來"
+    ],
+    "ex": {
+      "ja": "「お帰り。外は寒かったでしょう」と、母が玄関で迎えてくれた。",
+      "furigana": "「お{帰|かえ}り。{外|そと}は{寒|さむ}かったでしょう」と、{母|はは}が{玄関|げんかん}で{迎|むか}えてくれた。",
+      "target": "お帰り",
+      "en": "\"Welcome home. It must have been cold out,\" my mother said, meeting me at the door.",
+      "zh": "媽媽在玄關迎接我說：「你回來啦，外面很冷吧。」"
+    },
+    "tags": [
+      "greetings",
+      "family"
+    ],
+    "freq": 2,
+    "note": "Casual form of お帰りなさい. As a noun it is the polite word for someone's return or departure: お帰りの際は (when you leave)."
+  },
+  {
+    "id": "n2-v-0255",
+    "zh": [
+      "請坐"
+    ],
+    "ex": {
+      "ja": "担当者がすぐに参りますので、こちらにおかけください。",
+      "furigana": "{担当者|たんとうしゃ}がすぐに{参|まい}りますので、こちらにおかけください。",
+      "target": "おかけください",
+      "en": "The person in charge will be right with you, so please have a seat here.",
+      "zh": "負責人馬上就來，請在這邊坐一下。"
+    },
+    "tags": [
+      "greetings",
+      "work"
+    ],
+    "freq": 2,
+    "note": "Polite request from 掛ける 'to sit down'; also written お掛けください."
+  },
+  {
+    "id": "n2-v-0256",
+    "zh": [
+      "託您的福",
+      "多虧大家"
+    ],
+    "ex": {
+      "ja": "おかげさまで、父の手術は無事に終わりました。",
+      "furigana": "おかげさまで、{父|ちち}の{手術|しゅじゅつ}は{無事|ぶじ}に{終|お}わりました。",
+      "target": "おかげさまで",
+      "en": "Thankfully, my father's operation went well.",
+      "zh": "託您的福，家父的手術順利完成了。"
+    },
+    "tags": [
+      "greetings",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "A polite set phrase, used even when the listener did nothing in particular (お元気ですか。—ええ、おかげさまで)."
+  },
+  {
+    "id": "n2-v-0257",
+    "zh": [
+      "菜、配菜",
+      "（配飯吃的）菜餚"
+    ],
+    "ex": {
+      "ja": "今夜のおかずは、魚にしようか肉にしようか迷っている。",
+      "furigana": "{今夜|こんや}のおかずは、{魚|さかな}にしようか{肉|にく}にしようか{迷|まよ}っている。",
+      "target": "おかず",
+      "en": "I can't decide whether to have fish or meat with rice tonight.",
+      "zh": "我在猶豫今晚的菜要煮魚還是煮肉。"
+    },
+    "tags": [
+      "food",
+      "home"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0258",
+    "zh": [
+      "請別張羅、別費心",
+      "不用麻煩了"
+    ],
+    "ex": {
+      "ja": "すぐに失礼しますので、どうぞおかまいなく。",
+      "furigana": "すぐに{失礼|しつれい}しますので、どうぞおかまいなく。",
+      "target": "おかまいなく",
+      "en": "I'll be leaving soon, so please don't go to any trouble.",
+      "zh": "我馬上就走，請不用招呼我。"
+    },
+    "tags": [
+      "greetings",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0259",
+    "zh": [
+      "合掌參拜、膜拜",
+      "懇求"
+    ],
+    "ex": {
+      "ja": "祖母は神社の前で立ち止まり、手を合わせて拝んだ。",
+      "furigana": "{祖母|そぼ}は{神社|じんじゃ}の{前|まえ}で{立|た}ち{止|ど}まり、{手|て}を{合|あ}わせて{拝|おが}んだ。",
+      "target": "拝んだ",
+      "en": "My grandmother stopped in front of the shrine, put her hands together and prayed.",
+      "zh": "奶奶在神社前停下腳步，雙手合十拜了拜。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3,
+    "en": [
+      "to pray (with hands together)",
+      "to worship",
+      "to beg, to implore"
+    ]
+  },
+  {
+    "id": "n2-v-0260",
+    "zh": [
+      "（飯菜）再來一份、續碗",
+      "續杯"
+    ],
+    "ex": {
+      "ja": "このお店は、ご飯のおかわりが無料です。",
+      "furigana": "このお{店|みせ}は、ご{飯|はん}のおかわりが{無料|むりょう}です。",
+      "target": "おかわり",
+      "en": "At this restaurant, extra helpings of rice are free.",
+      "zh": "這家店的白飯可以免費續碗。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0261",
+    "zh": [
+      "補充、補足",
+      "彌補"
+    ],
+    "ex": {
+      "ja": "野菜不足を補うために、毎朝野菜ジュースを飲んでいる。",
+      "furigana": "{野菜|やさい}{不足|ぶそく}を{補|おぎな}うために、{毎朝|まいあさ}{野菜|やさい}ジュースを{飲|の}んでいる。",
+      "target": "補う",
+      "en": "To make up for not eating enough vegetables, I drink vegetable juice every morning.",
+      "zh": "為了彌補蔬菜攝取不足，我每天早上都喝蔬菜汁。"
+    },
+    "tags": [
+      "health",
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0262",
+    "zh": [
+      "真遺憾、真可憐",
+      "（表示同情）真是辛苦了"
+    ],
+    "ex": {
+      "ja": "旅行の前日に足の骨を折ったなんて、それはお気の毒に。",
+      "furigana": "{旅行|りょこう}の{前日|ぜんじつ}に{足|あし}の{骨|ほね}を{折|お}ったなんて、それはお{気|き}の{毒|どく}に。",
+      "target": "お気の毒に",
+      "en": "You broke your leg the day before your trip? I'm so sorry to hear that.",
+      "zh": "旅行前一天腳骨折了，那真是太遺憾了。"
+    },
+    "tags": [
+      "communication",
+      "feelings"
+    ],
+    "freq": 3,
+    "note": "Can sound a little detached; to a superior, 大変でしたね is often safer."
+  },
+  {
+    "id": "n2-v-0263",
+    "zh": [
+      "戶外、室外",
+      "露天"
+    ],
+    "ex": {
+      "ja": "雨の場合、屋外のイベントは中止になることがあります。",
+      "furigana": "{雨|あめ}の{場合|ばあい}、{屋外|おくがい}のイベントは{中止|ちゅうし}になることがあります。",
+      "target": "屋外",
+      "en": "In case of rain, outdoor events may be cancelled.",
+      "zh": "如果下雨，戶外活動可能會取消。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0264",
+    "zh": [
+      "送假名",
+      "（接在漢字後的）假名詞尾"
+    ],
+    "ex": {
+      "ja": "テストで送り仮名を間違えて、点数を引かれた。",
+      "furigana": "テストで{送|おく}り{仮名|がな}を{間違|まちが}えて、{点数|てんすう}を{引|ひ}かれた。",
+      "target": "送り仮名",
+      "en": "I got the okurigana wrong on the test and lost points.",
+      "zh": "我考試時把送假名寫錯，被扣了分。"
+    },
+    "tags": [
+      "school",
+      "communication"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0265",
+    "zh": [
+      "保重",
+      "祝你一切順利（道別時）"
+    ],
+    "ex": {
+      "ja": "向こうに行っても、どうかお元気で。",
+      "furigana": "{向|む}こうに{行|い}っても、どうかお{元気|げんき}で。",
+      "target": "お元気で",
+      "en": "Take good care of yourself over there.",
+      "zh": "到了那邊也請多保重。"
+    },
+    "tags": [
+      "greetings"
+    ],
+    "freq": 2,
+    "note": "Said when parting for a long time (someone moving away or retiring), not for everyday goodbyes."
+  },
+  {
+    "id": "n2-v-0266",
+    "zh": [
+      "怠忽、疏忽",
+      "懈怠"
+    ],
+    "ex": {
+      "ja": "確認を怠ったせいで、大きなミスにつながってしまった。",
+      "furigana": "{確認|かくにん}を{怠|おこた}ったせいで、{大|おお}きなミスにつながってしまった。",
+      "target": "怠った",
+      "en": "Failing to double-check led to a big mistake.",
+      "zh": "因為疏於確認，結果釀成了大錯。"
+    },
+    "tags": [
+      "work",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Formal; takes a duty as its object (注意を怠る, 努力を怠る). For being lazy in general, 怠ける (N3) is used."
+  },
+  {
+    "id": "n2-v-0267",
+    "zh": [
+      "先走一步",
+      "您先請"
+    ],
+    "ex": {
+      "ja": "今日は用事があるので、お先に失礼します。",
+      "furigana": "{今日|きょう}は{用事|ようじ}があるので、お{先|さき}に{失礼|しつれい}します。",
+      "target": "お先に",
+      "en": "I have something to take care of today, so I'll head out before you.",
+      "zh": "我今天有事，先走一步了。"
+    },
+    "tags": [
+      "greetings",
+      "work"
+    ],
+    "freq": 1,
+    "en": [
+      "pardon me for leaving first",
+      "after you, go ahead (お先にどうぞ)"
+    ],
+    "note": "Mostly in お先に失礼します (leaving work before others) and お先にどうぞ (after you); the imported glosses only cover the first."
+  },
+  {
+    "id": "n2-v-0268",
+    "zh": [
+      "（比父母年長的）伯伯、舅舅",
+      "（父母姊姊的丈夫）姑丈、姨丈"
+    ],
+    "ex": {
+      "ja": "伯父は父より五歳上で、昔から兄弟の仲がいい。",
+      "furigana": "{伯父|おじ}は{父|ちち}より{五歳|ごさい}{上|うえ}で、{昔|むかし}から{兄弟|きょうだい}の{仲|なか}がいい。",
+      "target": "伯父",
+      "en": "My uncle is five years older than my father, and the two brothers have always got along well.",
+      "zh": "伯父比我爸大五歲，兩兄弟從以前感情就很好。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 3,
+    "note": "The hint's '(humble)' is misleading: 伯父 is simply the written form for an uncle older than one's parent, 叔父 (n2-v-0269) for a younger one. Both are read おじ; in speech people say おじさん (N5)."
+  },
+  {
+    "id": "n2-v-0269",
+    "zh": [
+      "（比父母年輕的）叔叔、舅舅",
+      "（父母妹妹的丈夫）姑丈、姨丈"
+    ],
+    "ex": {
+      "ja": "叔父は母の弟で、駅前でパン屋を経営している。",
+      "furigana": "{叔父|おじ}は{母|はは}の{弟|おとうと}で、{駅前|えきまえ}でパン{屋|や}を{経営|けいえい}している。",
+      "target": "叔父",
+      "en": "My uncle, my mother's younger brother, runs a bakery near the station.",
+      "zh": "我舅舅是媽媽的弟弟，在車站前經營一家麵包店。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 3,
+    "note": "Written form for an uncle younger than one's parent; 伯父 (n2-v-0268) is an older one. Both are read おじ."
+  },
+  {
+    "id": "n2-v-0270",
+    "zh": [
+      "可惜",
+      "捨不得、珍惜"
+    ],
+    "ex": {
+      "ja": "あと一点で合格だったのに、本当に惜しかった。",
+      "furigana": "あと{一点|いってん}で{合格|ごうかく}だったのに、{本当|ほんとう}に{惜|お}しかった。",
+      "target": "惜しかった",
+      "en": "I was just one point short of passing. So close!",
+      "zh": "只差一分就及格了，真的好可惜。"
+    },
+    "tags": [
+      "feelings",
+      "describing"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0271",
+    "zh": [
+      "打擾了（進入別人家時）"
+    ],
+    "ex": {
+      "ja": "「お邪魔します」と言って、靴をそろえてから上がった。",
+      "furigana": "「お{邪魔|じゃま}します」と{言|い}って、{靴|くつ}をそろえてから{上|あ}がった。",
+      "target": "お邪魔します",
+      "en": "I said, \"Sorry to intrude,\" lined up my shoes, and stepped inside.",
+      "zh": "我說了聲「打擾了」，把鞋子擺好才進屋。"
+    },
+    "tags": [
+      "greetings",
+      "home"
+    ],
+    "freq": 1,
+    "note": "Said when entering someone's home or room; when leaving, people say お邪魔しました."
+  },
+  {
+    "id": "n2-v-0272",
+    "zh": [
+      "承蒙您照顧了",
+      "感謝您的關照"
+    ],
+    "ex": {
+      "ja": "会社をやめる日、部長に「三年間大変お世話になりました」とあいさつした。",
+      "furigana": "{会社|かいしゃ}をやめる{日|ひ}、{部長|ぶちょう}に「{三年間|さんねんかん}{大変|たいへん}お{世話|せわ}になりました」とあいさつした。",
+      "target": "お世話になりました",
+      "en": "On my last day at the company, I told the manager, \"Thank you so much for everything these three years.\"",
+      "zh": "離職那天，我向部長致意：「這三年來承蒙您多方照顧。」"
+    },
+    "tags": [
+      "greetings",
+      "work"
+    ],
+    "freq": 1,
+    "note": "Past form, used at the end of a relationship (leaving a job, moving out). Ongoing business emails open with いつもお世話になっております instead."
+  },
+  {
+    "id": "n2-v-0273",
+    "zh": [
+      "請保重身體",
+      "祝早日康復"
+    ],
+    "ex": {
+      "ja": "薬局で薬を受け取ると、「お大事に」と声をかけられた。",
+      "furigana": "{薬局|やっきょく}で{薬|くすり}を{受|う}け{取|と}ると、「お{大事|だいじ}に」と{声|こえ}をかけられた。",
+      "target": "お大事に",
+      "en": "When I picked up my medicine at the pharmacy, they told me to take care of myself.",
+      "zh": "在藥局領藥時，對方跟我說：「請多保重。」"
+    },
+    "tags": [
+      "greetings",
+      "health"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0274",
+    "zh": [
+      "冷靜、鎮定",
+      "安定、穩定下來",
+      "（顏色、氣氛）素雅、沉穩"
+    ],
+    "ex": {
+      "ja": "地震が起きたら、あわてずに落ち着いて行動しましょう。",
+      "furigana": "{地震|じしん}が{起|お}きたら、あわてずに{落|お}ち{着|つ}いて{行動|こうどう}しましょう。",
+      "target": "落ち着いて",
+      "en": "If an earthquake strikes, don't panic; stay calm and act carefully.",
+      "zh": "發生地震時，不要慌張，要冷靜行動。"
+    },
+    "tags": [
+      "feelings",
+      "describing"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0275",
+    "zh": [
+      "出門、外出",
+      "出遊"
+    ],
+    "ex": {
+      "ja": "週末は晴れるので、家族でのお出かけにぴったりです。",
+      "furigana": "{週末|しゅうまつ}は{晴|は}れるので、{家族|かぞく}でのお{出|で}かけにぴったりです。",
+      "target": "お出かけ",
+      "en": "It'll be sunny at the weekend, perfect for a family outing.",
+      "zh": "週末會放晴，非常適合全家出遊。"
+    },
+    "tags": [
+      "daily",
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0276",
+    "zh": [
+      "女傭、幫傭",
+      "家事幫手"
+    ],
+    "ex": {
+      "ja": "祖父の家にはお手伝いさんがいて、料理や掃除をしてくれていた。",
+      "furigana": "{祖父|そふ}の{家|いえ}にはお{手伝|てつだ}いさんがいて、{料理|りょうり}や{掃除|そうじ}をしてくれていた。",
+      "target": "お手伝いさん",
+      "en": "My grandfather's house had a housekeeper who did the cooking and cleaning.",
+      "zh": "祖父家裡有幫傭，會幫忙煮飯和打掃。"
+    },
+    "tags": [
+      "people",
+      "home"
+    ],
+    "freq": 3,
+    "note": "Somewhat old-fashioned; today 家政婦 or a housekeeping service (家事代行) is more common."
+  },
+  {
+    "id": "n2-v-0277",
+    "zh": [
+      "嚇唬、嚇人",
+      "威脅、恐嚇"
+    ],
+    "ex": {
+      "ja": "弟はドアの後ろに隠れていて、「わっ」と大きな声で私を脅かした。",
+      "furigana": "{弟|おとうと}はドアの{後|うし}ろに{隠|かく}れていて、「わっ」と{大|おお}きな{声|こえ}で{私|わたし}を{脅|おど}かした。",
+      "target": "脅かした",
+      "en": "My little brother was hiding behind the door and jumped out at me with a loud \"Boo!\"",
+      "zh": "弟弟躲在門後，突然大叫一聲嚇我。"
+    },
+    "tags": [
+      "feelings",
+      "communication"
+    ],
+    "freq": 3,
+    "en": [
+      "to scare, to startle",
+      "to threaten, to intimidate"
+    ],
+    "note": "Read おどかす it mostly means to startle or scare someone; the same kanji read おびやかす means to threaten or endanger (生活を脅かす). 脅す (おどす) is the usual word for threatening someone."
+  },
+  {
+    "id": "n2-v-0278",
+    "zh": [
+      "遺失物、失物",
+      "掉落的東西"
+    ],
+    "ex": {
+      "ja": "電車の中で落とし物をしたら、すぐに駅員に知らせてください。",
+      "furigana": "{電車|でんしゃ}の{中|なか}で{落|お}とし{物|もの}をしたら、すぐに{駅員|えきいん}に{知|し}らせてください。",
+      "target": "落とし物",
+      "en": "If you lose something on the train, tell a station attendant right away.",
+      "zh": "如果在電車上遺失了東西，請立刻告知站務員。"
+    },
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0279",
+    "zh": [
+      "使驚訝、嚇一跳",
+      "轟動、震驚"
+    ],
+    "ex": {
+      "ja": "母の誕生日にこっそりプレゼントを用意して、驚かそうと思っている。",
+      "furigana": "{母|はは}の{誕生日|たんじょうび}にこっそりプレゼントを{用意|ようい}して、{驚|おどろ}かそうと{思|おも}っている。",
+      "target": "驚かそう",
+      "en": "I'm planning to secretly get a present ready for my mom's birthday and surprise her.",
+      "zh": "我打算在媽媽生日時偷偷準備禮物，給她一個驚喜。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Same meaning as 驚かせる, a little more casual. 世間を驚かす = to cause a sensation."
+  },
+  {
+    "id": "n2-v-0280",
+    "zh": [
+      "拜託了、麻煩您",
+      "請（給我）……"
+    ],
+    "ex": {
+      "ja": "ホテルのフロントで「明日の朝六時にタクシーをお願いします」と頼んだ。",
+      "furigana": "ホテルのフロントで「{明日|あした}の{朝|あさ}{六時|ろくじ}にタクシーをお{願|ねが}いします」と{頼|たの}んだ。",
+      "target": "お願いします",
+      "en": "At the hotel front desk I asked, \"Could you book me a taxi for six tomorrow morning?\"",
+      "zh": "我在飯店櫃台拜託說：「麻煩明天早上六點幫我叫計程車。」"
+    },
+    "tags": [
+      "greetings",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "Basic N5-level expression (お願い + します)."
+  },
+  {
+    "id": "n2-v-0281",
+    "zh": [
+      "各自",
+      "每個、各個"
+    ],
+    "ex": {
+      "ja": "参加者は各々、自分の意見を紙に書いて提出した。",
+      "furigana": "{参加者|さんかしゃ}は{各々|おのおの}、{自分|じぶん}の{意見|いけん}を{紙|かみ}に{書|か}いて{提出|ていしゅつ}した。",
+      "target": "各々",
+      "en": "Each participant wrote down their own opinion on paper and handed it in.",
+      "zh": "參加者各自把自己的意見寫在紙上交了出去。"
+    },
+    "tags": [
+      "basic",
+      "people"
+    ],
+    "freq": 3,
+    "note": "Formal; in speech それぞれ is more common. Also written 各."
+  },
+  {
+    "id": "n2-v-0282",
+    "zh": [
+      "（父母的姊姊）姑媽、阿姨",
+      "（父母兄長的妻子）伯母、舅媽"
+    ],
+    "ex": {
+      "ja": "母の姉である伯母は、毎年お正月に手作りの料理を送ってくれる。",
+      "furigana": "{母|はは}の{姉|あね}である{伯母|おば}は、{毎年|まいとし}お{正月|しょうがつ}に{手作|てづく}りの{料理|りょうり}を{送|おく}ってくれる。",
+      "target": "伯母",
+      "en": "My aunt, my mother's older sister, sends us home-cooked food every New Year.",
+      "zh": "我阿姨是媽媽的姊姊，每年過年都會寄親手做的菜給我們。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 3,
+    "note": "The hint's '(humble)' is misleading: 伯母 is the written form for an aunt older than one's parent, 叔母 (n2-v-0283) for a younger one. Both are read おば; in speech people say おばさん (N5)."
+  },
+  {
+    "id": "n2-v-0283",
+    "zh": [
+      "（父母的妹妹）姑姑、阿姨",
+      "（父母弟弟的妻子）嬸嬸、舅媽"
+    ],
+    "ex": {
+      "ja": "叔母は父の妹で、私とは十歳しか違わない。",
+      "furigana": "{叔母|おば}は{父|ちち}の{妹|いもうと}で、{私|わたし}とは{十歳|じゅっさい}しか{違|ちが}わない。",
+      "target": "叔母",
+      "en": "My aunt is my father's younger sister and only ten years older than me.",
+      "zh": "我姑姑是爸爸的妹妹，只比我大十歲。"
+    },
+    "tags": [
+      "family"
+    ],
+    "freq": 3,
+    "note": "Written form for an aunt younger than one's parent; 伯母 (n2-v-0282) is an older one. Both are read おば."
+  },
+  {
+    "id": "n2-v-0284",
+    "zh": [
+      "早安",
+      "早"
+    ],
+    "ex": {
+      "ja": "「おはよう。今日は早いね」と、兄が声をかけてきた。",
+      "furigana": "「おはよう。{今日|きょう}は{早|はや}いね」と、{兄|あに}が{声|こえ}をかけてきた。",
+      "target": "おはよう",
+      "en": "\"Morning! You're up early today,\" my brother said to me.",
+      "zh": "哥哥跟我打招呼說：「早安，你今天好早喔。」"
+    },
+    "tags": [
+      "greetings"
+    ],
+    "freq": 1,
+    "note": "Casual form of おはようございます, used with family and friends; a basic N5-level greeting."
+  },
+  {
+    "id": "n2-v-0285",
+    "zh": [
+      "參拜（神社、寺廟）",
+      "掃墓"
+    ],
+    "ex": {
+      "ja": "お正月には、家族で近くの神社にお参りに行きます。",
+      "furigana": "お{正月|しょうがつ}には、{家族|かぞく}で{近|ちか}くの{神社|じんじゃ}にお{参|まい}りに{行|い}きます。",
+      "target": "お参り",
+      "en": "At New Year, our family goes to pray at a nearby shrine.",
+      "zh": "過年時，我們全家會去附近的神社參拜。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 2,
+    "note": "Also お墓参り (visiting a family grave)."
+  },
+  {
+    "id": "n2-v-0286",
+    "zh": [
+      "讓您久等了"
+    ],
+    "ex": {
+      "ja": "お待たせしました、こちらがご注文のアイスコーヒーです。",
+      "furigana": "お{待|ま}たせしました、こちらがご{注文|ちゅうもん}のアイスコーヒーです。",
+      "target": "お待たせしました",
+      "en": "Sorry to keep you waiting. Here's the iced coffee you ordered.",
+      "zh": "讓您久等了，這是您點的冰咖啡。"
+    },
+    "tags": [
+      "greetings",
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0287",
+    "zh": [
+      "請稍候",
+      "請等一下"
+    ],
+    "ex": {
+      "ja": "担当の者に代わりますので、少々お待ちください。",
+      "furigana": "{担当|たんとう}の{者|もの}に{代|か}わりますので、{少々|しょうしょう}お{待|ま}ちください。",
+      "target": "お待ちください",
+      "en": "I'll put you through to the person in charge, so please hold for a moment.",
+      "zh": "我幫您轉給負責人，請稍候。"
+    },
+    "tags": [
+      "greetings",
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0288",
+    "zh": [
+      "讓你久等了"
+    ],
+    "ex": {
+      "ja": "「おまちどおさま」と言って、店のおじさんがラーメンを運んできた。",
+      "furigana": "「おまちどおさま」と{言|い}って、{店|みせ}のおじさんがラーメンを{運|はこ}んできた。",
+      "target": "おまちどおさま",
+      "en": "\"Here you go, sorry for the wait,\" said the man running the shop, bringing over the ramen.",
+      "zh": "店裡的大叔說了聲「久等了」，把拉麵端了過來。"
+    },
+    "tags": [
+      "greetings",
+      "food"
+    ],
+    "freq": 3,
+    "note": "Casual, friendly version of お待たせしました, typical of small restaurants and between friends; also written お待ちどおさま."
+  },
+  {
+    "id": "n2-v-0289",
+    "zh": [
+      "可喜可賀",
+      "喜慶、吉利"
+    ],
+    "ex": {
+      "ja": "結婚に子どもの誕生と、今年はおめでたいことが続いた。",
+      "furigana": "{結婚|けっこん}に{子|こ}どもの{誕生|たんじょう}と、{今年|ことし}はおめでたいことが{続|つづ}いた。",
+      "target": "おめでたい",
+      "en": "What with weddings and new babies, this year has been one happy event after another.",
+      "zh": "結婚、生小孩，今年喜事一件接著一件。"
+    },
+    "tags": [
+      "feelings",
+      "culture"
+    ],
+    "freq": 3,
+    "note": "Polite form of めでたい (n2-v-1596). Said of a person (おめでたい人) it is sarcastic: naive, too optimistic."
+  },
+  {
+    "id": "n2-v-0290",
+    "zh": [
+      "意想不到",
+      "意外"
+    ],
+    "ex": {
+      "ja": "旅行中に思いがけない人に会って、びっくりした。",
+      "furigana": "{旅行中|りょこうちゅう}に{思|おも}いがけない{人|ひと}に{会|あ}って、びっくりした。",
+      "target": "思いがけない",
+      "en": "I was surprised to run into someone I never expected to see while I was traveling.",
+      "zh": "旅行途中遇見意想不到的人，嚇了我一跳。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0291",
+    "zh": [
+      "盡情、痛快地",
+      "使盡全力"
+    ],
+    "ex": {
+      "ja": "試験が終わったら、週末は思い切り遊ぶつもりだ。",
+      "furigana": "{試験|しけん}が{終|お}わったら、{週末|しゅうまつ}は{思|おも}い{切|き}り{遊|あそ}ぶつもりだ。",
+      "target": "思い切り",
+      "en": "Once my exams are over, I'm going to have as much fun as I like at the weekend.",
+      "zh": "考試結束後，我週末打算盡情地玩。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Same word as 思いっきり (n2-v-0293), which is more emphatic and conversational. As a noun it also means decisiveness (思い切りがいい)."
+  },
+  {
+    "id": "n2-v-0292",
+    "zh": [
+      "深信、認定",
+      "（錯誤地）以為"
+    ],
+    "ex": {
+      "ja": "会議は三時からだと思い込んでいて、遅刻してしまった。",
+      "furigana": "{会議|かいぎ}は{三時|さんじ}からだと{思|おも}い{込|こ}んでいて、{遅刻|ちこく}してしまった。",
+      "target": "思い込んで",
+      "en": "I was convinced the meeting started at three, so I ended up being late.",
+      "zh": "我一直以為會議是三點開始，結果遲到了。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0293",
+    "zh": [
+      "盡情地",
+      "用盡全力",
+      "狠狠地"
+    ],
+    "ex": {
+      "ja": "大きな声で思いっきり歌ったら、すっきりした。",
+      "furigana": "{大|おお}きな{声|こえ}で{思|おも}いっきり{歌|うた}ったら、すっきりした。",
+      "target": "思いっきり",
+      "en": "I sang at the top of my voice and felt so much better.",
+      "zh": "放聲盡情唱完歌之後，心情舒暢多了。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Emphatic, spoken form of 思い切り (n2-v-0291)."
+  },
+  {
+    "id": "n2-v-0294",
+    "zh": [
+      "沉重",
+      "（心情、氣氛）沉悶"
+    ],
+    "ex": {
+      "ja": "社長の話の後、会議室には重たい空気が流れていた。",
+      "furigana": "{社長|しゃちょう}の{話|はなし}の{後|あと}、{会議室|かいぎしつ}には{重|おも}たい{空気|くうき}が{流|なが}れていた。",
+      "target": "重たい",
+      "en": "After the president's talk, a heavy mood hung over the meeting room.",
+      "zh": "社長講完話後，會議室裡瀰漫著沉重的氣氛。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Close to 重い (N5) but more colloquial and focused on how heavy something feels (重たいかばん, 重たい気分)."
+  },
+  {
+    "id": "n2-v-0295",
+    "zh": [
+      "休假、休息日",
+      "請假、缺席",
+      "晚安"
+    ],
+    "ex": {
+      "ja": "田中さんは、今日は風邪でお休みです。",
+      "furigana": "{田中|たなか}さんは、{今日|きょう}は{風邪|かぜ}でお{休|やす}みです。",
+      "target": "お休み",
+      "en": "Mr. Tanaka is off sick with a cold today.",
+      "zh": "田中先生今天感冒請假。"
+    },
+    "tags": [
+      "work",
+      "greetings"
+    ],
+    "freq": 1,
+    "note": "Polite form of 休み (N5); おやすみ(なさい) means 'good night'."
+  },
+  {
+    "id": "n2-v-0296",
+    "zh": [
+      "點心、零食",
+      "下午茶點心"
+    ],
+    "ex": {
+      "ja": "子どもたちは、三時のおやつを楽しみにしている。",
+      "furigana": "{子|こ}どもたちは、{三時|さんじ}のおやつを{楽|たの}しみにしている。",
+      "target": "おやつ",
+      "en": "The kids are looking forward to their three o'clock snack.",
+      "zh": "孩子們很期待三點的點心時間。"
+    },
+    "tags": [
+      "food",
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0297",
+    "zh": [
+      "大拇指",
+      "大腳趾"
+    ],
+    "ex": {
+      "ja": "ドアに親指をはさんでしまい、しばらく痛かった。",
+      "furigana": "ドアに{親指|おやゆび}をはさんでしまい、しばらく{痛|いた}かった。",
+      "target": "親指",
+      "en": "I caught my thumb in the door, and it hurt for a while.",
+      "zh": "我的大拇指被門夾到，痛了好一陣子。"
+    },
+    "tags": [
+      "body"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0298",
+    "zh": [
+      "風琴"
+    ],
+    "ex": {
+      "ja": "小学校の音楽の時間に、先生がオルガンをひいてくれた。",
+      "furigana": "{小学校|しょうがっこう}の{音楽|おんがく}の{時間|じかん}に、{先生|せんせい}がオルガンをひいてくれた。",
+      "target": "オルガン",
+      "en": "In music class at elementary school, our teacher played the organ for us.",
+      "zh": "小學上音樂課時，老師會為我們彈風琴。"
+    },
+    "tags": [
+      "hobbies",
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0299",
+    "zh": [
+      "（接頭詞，表示尊敬或鄭重）貴、尊"
+    ],
+    "ex": {
+      "ja": "面接では、相手の会社のことを「御社」と呼びます。",
+      "furigana": "{面接|めんせつ}では、{相手|あいて}の{会社|かいしゃ}のことを「{御社|おんしゃ}」と{呼|よ}びます。",
+      "target": "御",
+      "en": "In a job interview, you refer to the interviewer's company as \"onsha\" (your esteemed company).",
+      "zh": "面試時，要用敬稱「御社」來稱呼對方的公司。"
+    },
+    "tags": [
+      "basic",
+      "work"
+    ],
+    "freq": 3,
+    "note": "Read おん, it survives in fixed formal words such as 御社, 御中 (n2-v-0304) and 御礼. The same kanji is far more often read お or ご (御飯, ご案内)."
+  },
+  {
+    "id": "n2-v-0300",
+    "zh": [
+      "恩惠",
+      "好處、利益"
+    ],
+    "ex": {
+      "ja": "新しい駅ができて、この地域の住民はその恩恵を大きく受けている。",
+      "furigana": "{新|あたら}しい{駅|えき}ができて、この{地域|ちいき}の{住民|じゅうみん}はその{恩恵|おんけい}を{大|おお}きく{受|う}けている。",
+      "target": "恩恵",
+      "en": "Since the new station opened, residents of this area have benefited greatly.",
+      "zh": "新車站落成後，這一帶的居民受惠良多。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 2
+  }
+]

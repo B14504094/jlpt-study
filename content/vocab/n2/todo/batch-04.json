@@ -144,18 +144,6 @@
     "hint": "container, case"
   },
   {
-    "id": "n2-v-0191",
-    "word": "インキ",
-    "reading": "インキ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "ink"
-    ],
-    "hint": "ink"
-  },
-  {
     "id": "n2-v-0192",
     "word": "引力",
     "reading": "いんりょく",
@@ -235,7 +223,7 @@
   },
   {
     "id": "n2-v-0198",
-    "word": "浮ぶ",
+    "word": "浮かぶ",
     "reading": "うかぶ",
     "pos": [
       "v5",
@@ -247,7 +235,10 @@
       "to emerge",
       "to come to mind"
     ],
-    "hint": "to float, to rise to surface, to come to mind"
+    "hint": "to float, to rise to surface, to come to mind",
+    "alt": [
+      "浮ぶ"
+    ]
   },
   {
     "id": "n2-v-0199",

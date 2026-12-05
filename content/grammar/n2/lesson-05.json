@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n2-g-033",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜ものなら",
+    "formation": "V可能形（辞書形）+ ものなら",
+    "meaning": {
+      "en": "if (only) one could …; if you can (go ahead and try)",
+      "zhHant": "如果能…的話；要是…得了的話"
+    },
+    "explanation": {
+      "en": "ものなら after a potential verb imagines something that is hard or impossible to do and says what you would do if it were possible: できるものなら、学生時代に戻りたい ('If I could, I'd go back to my student days'). The second half is usually a wish (〜たい), a request or an attempt. Said to someone else, やれるものならやってみろ is a challenge: 'try it if you think you can'.",
+      "zhHant": "「ものなら」接在可能動詞後面，假設一件很難或不可能實現的事，表示『如果真能…的話，就想…』：「できるものなら、学生時代に戻りたい」（如果可以的話，真想回到學生時代）。後半句通常是願望（「〜たい」）、請求或嘗試。對別人說「やれるものならやってみろ」則是挑釁：『有本事你就做做看』。"
+    },
+    "notes": {
+      "en": "The verb in front is almost always a potential form (行けるものなら, 戻れるものなら), and the hope is unlikely to come true, so don't use it for easy, everyday conditions; for those use たら or ば. It looks like 〜（よ）うものなら (next point), but that one takes the volitional form and warns of a bad result. Also keep it apart from ものの ('although') and ものだから ('because'). It is used in both speech and writing; the challenge use is rough and only for close friends or heated moments.",
+      "zhHant": "前面幾乎都是可能形（「行けるものなら」「戻れるものなら」），而且這個希望不太可能實現，所以不要用在容易做到的日常條件上，那種情況用「たら」或「ば」。它和下一個句型「〜（よ）うものなら」很像，但後者接意向形，警告會有不好的結果。也要和「ものの」（雖然）、「ものだから」（因為）區分。口語、書面都能用；挑釁的用法語氣粗魯，只用在很熟的朋友之間或吵架的時候。"
+    },
+    "keys": ["ものなら"],
+    "examples": [
+      {
+        "ja": "できるものなら、学生時代に戻ってもう一度やり直したい。",
+        "furigana": "できるものなら、{学生|がくせい}{時代|じだい}に{戻|もど}ってもう{一度|いちど}やり{直|なお}したい。",
+        "en": "If I could, I'd go back to my student days and start all over again.",
+        "zhHant": "如果可以的話，真想回到學生時代重新來過。"
+      },
+      {
+        "ja": "休めるものなら、一週間ぐらい休んでのんびり旅行したいです。",
+        "furigana": "{休|やす}めるものなら、{一週間|いっしゅうかん}ぐらい{休|やす}んでのんびり{旅行|りょこう}したいです。",
+        "en": "If I could take time off, I'd take a week or so and go on a relaxing trip.",
+        "zhHant": "要是能請假的話，真想休個一星期左右，悠閒地去旅行。"
+      },
+      {
+        "ja": "行けるものなら行きたいのですが、その日はどうしても都合がつかないんです。",
+        "furigana": "{行|い}けるものなら{行|い}きたいのですが、その{日|ひ}はどうしても{都合|つごう}がつかないんです。",
+        "en": "I'd love to go if I could, but I just can't make it that day.",
+        "zhHant": "如果能去的話我也很想去，可是那天我怎麼樣都抽不出時間。"
+      },
+      {
+        "ja": "そんなに簡単だと言うなら、できるものならやってみてよ。",
+        "furigana": "そんなに{簡単|かんたん}だと{言|い}うなら、できるものならやってみてよ。",
+        "en": "If you say it's that easy, go ahead and try it, if you can.",
+        "zhHant": "既然你說那麼簡單，有本事你就做做看啊。"
+      }
+    ],
+    "similar": ["n2-g-034", "n4-g-019", "n3-g-016", "n2-g-040"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "時間を（　）ものなら、あの日に戻りたい。",
+        "furigana": "{時間|じかん}を（　）ものなら、あの{日|ひ}に{戻|もど}りたい。",
+        "options": ["{戻|もど}して", "{戻|もど}せる", "{戻|もど}した", "{戻|もど}そう"],
+        "answer": 1,
+        "en": "If I could turn back time, I'd want to go back to that day.",
+        "zhHant": "如果時間能倒流的話，我想回到那一天。"
+      },
+      {
+        "kind": "form",
+        "ja": "代われる（　）代わってあげたいが、私にはどうすることもできない。",
+        "furigana": "{代|か}われる（　）{代|か}わってあげたいが、{私|わたし}にはどうすることもできない。",
+        "options": ["ものの", "ものなら", "ものだから", "もので"],
+        "answer": 1,
+        "en": "I'd take your place if I could, but there's nothing I can do.",
+        "zhHant": "如果能代替你，我真想替你承擔，可是我什麼也做不了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "できる",
+        "pieces": ["ものなら", "{今|いま}の", "{仕事|しごと}を", "{辞|や}めたい"],
+        "suffix": "のですが、{生活|せいかつ}のためにそうもいきません。",
+        "en": "I'd quit my current job if I could, but I can't, because I need to make a living.",
+        "zhHant": "如果可以的話，我真想辭掉現在的工作，但為了生活也沒辦法這麼做。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-034",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜（よ）うものなら",
+    "formation": "V意向形（〜よう・〜おう）+ ものなら",
+    "meaning": {
+      "en": "if one were to … (something terrible would happen)",
+      "zhHant": "要是…的話（可就糟了）；萬一…"
+    },
+    "explanation": {
+      "en": "The volitional form + ものなら imagines someone doing something and warns that a serious, often exaggerated, bad result would follow: 会議に一分でも遅れようものなら、怒鳴られる ('If you're even a minute late to a meeting, you get yelled at'). The second half is always an unwelcome result, such as 大変なことになる, 怒られる or 〜てしまう. 少しでも or 一度でも often appears in the first half.",
+      "zhHant": "意向形加上「ものなら」，假設某人做了某件事，並警告會帶來嚴重、常帶誇張的不良後果：「会議に一分でも遅れようものなら、怒鳴られる」（開會只要遲到一分鐘，就會被吼）。後半句一定是不希望發生的結果，例如「大変なことになる」「怒られる」「〜てしまう」。前半句常和「少しでも」「一度でも」一起出現。"
+    },
+    "notes": {
+      "en": "Mind the form: volitional (遅れよう, 言おう, しよう), not potential. With a potential verb, ものなら is a wish (previous point); with a volitional verb, it is a warning. It is emotional and often exaggerated, typical of conversation when describing strict people or fragile situations; 〜たら大変だ is a calmer way to say the same thing. Chinese 『要是敢…，就…』 captures the feeling.",
+      "zhHant": "注意形式：要用意向形（「遅れよう」「言おう」「しよう」），不是可能形。可能形加「ものなら」是願望（上一個句型），意向形加「ものなら」則是警告。語氣帶情緒、常有誇張成分，多在口語中描述嚴格的人或一碰就出問題的狀況；比較平穩的說法是「〜たら大変だ」。中文的『要是敢…，就…』很能表達這種感覺。"
+    },
+    "keys": ["[ぁ-ゖ]うものなら"],
+    "examples": [
+      {
+        "ja": "うちの部長は厳しくて、会議に一分でも遅れようものなら、怒鳴られます。",
+        "furigana": "うちの{部長|ぶちょう}は{厳|きび}しくて、{会議|かいぎ}に{一分|いっぷん}でも{遅|おく}れようものなら、{怒鳴|どな}られます。",
+        "en": "Our manager is strict: if you're even one minute late to a meeting, you get yelled at.",
+        "zhHant": "我們部長很嚴格，開會只要遲到一分鐘，就會被吼。"
+      },
+      {
+        "ja": "母の料理に文句を言おうものなら、もう作ってもらえなくなる。",
+        "furigana": "{母|はは}の{料理|りょうり}に{文句|もんく}を{言|い}おうものなら、もう{作|つく}ってもらえなくなる。",
+        "en": "If you dare complain about my mother's cooking, she'll stop cooking for you.",
+        "zhHant": "要是敢嫌媽媽做的菜，她就再也不煮給你吃了。"
+      },
+      {
+        "ja": "彼女に年齢を聞こうものなら、きっと機嫌が悪くなるよ。",
+        "furigana": "{彼女|かのじょ}に{年齢|ねんれい}を{聞|き}こうものなら、きっと{機嫌|きげん}が{悪|わる}くなるよ。",
+        "en": "If you were to ask her age, she'd definitely get in a bad mood.",
+        "zhHant": "要是問她年紀，她一定會不高興喔。"
+      },
+      {
+        "ja": "このパソコンは古いので、ソフトを一度に三つも開こうものなら、すぐに止まってしまう。",
+        "furigana": "このパソコンは{古|ふる}いので、ソフトを{一度|いちど}に{三|みっ}つも{開|ひら}こうものなら、すぐに{止|と}まってしまう。",
+        "en": "This computer is old, so if you try to open as many as three programs at once, it freezes right away.",
+        "zhHant": "這台電腦很舊，要是一次開個三個軟體，馬上就當機了。"
+      }
+    ],
+    "similar": ["n2-g-033", "n2-g-086", "n4-g-017"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "父が大切にしている車に傷でも（　）ものなら、大変なことになる。",
+        "furigana": "{父|ちち}が{大切|たいせつ}にしている{車|くるま}に{傷|きず}でも（　）ものなら、{大変|たいへん}なことになる。",
+        "options": ["つけて", "つけられる", "つけよう", "つけない"],
+        "answer": 2,
+        "en": "If you were to put so much as a scratch on the car my father treasures, there'd be serious trouble.",
+        "zhHant": "要是在爸爸寶貝的車上弄出一點刮痕，可就不得了了。"
+      },
+      {
+        "kind": "form",
+        "ja": "この地域は、雨が少しでも強く（　）、すぐに電車が止まってしまう。",
+        "furigana": "この{地域|ちいき}は、{雨|あめ}が{少|すこ}しでも{強|つよ}く（　）、すぐに{電車|でんしゃ}が{止|と}まってしまう。",
+        "options": ["{降|ふ}れるものなら", "{降|ふ}ろうものなら", "{降|ふ}るものの", "{降|ふ}ってこそ"],
+        "answer": 1,
+        "en": "In this area, if it rains even a little hard, the trains stop right away.",
+        "zhHant": "這個地區只要雨下得稍微大一點，電車馬上就停駛。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}の{前|まえ}で{政治|せいじ}の{話|はなし}を",
+        "pieces": ["しよう", "ものなら", "{二時間|にじかん}は", "{終|お}わらない"],
+        "suffix": "よ。",
+        "en": "If you start talking politics in front of my father, it won't end for at least two hours.",
+        "zhHant": "要是在爸爸面前聊政治，至少兩個小時都停不下來喔。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-035",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜なくしては／〜なしには",
+    "formation": "N + なくしては／なしには／なしでは（＋否定・不可能の表現）",
+    "meaning": {
+      "en": "without … (it would be impossible)",
+      "zhHant": "沒有…就（不可能）…；少了…就無法…"
+    },
+    "explanation": {
+      "en": "AなくしてはBない says that without A, B could not happen, so A is absolutely necessary. The second half is a negative or an expression of impossibility (できない, ありえない, 語れない). なくしては is the most formal; なしには and なしでは are a little softer. A is usually a noun such as 協力, 努力, 支え or 理解.",
+      "zhHant": "「AなくしてはBない」表示沒有A的話，B就不可能發生，也就是A是不可或缺的。後半句一定是否定或表示不可能的說法（「できない」「ありえない」「語れない」）。「なくしては」最正式，「なしには」「なしでは」稍微柔和一點。A通常是「協力」「努力」「支え」「理解」等名詞。"
+    },
+    "notes": {
+      "en": "Because the second half must be negative, ✗ 努力なしには成功できる is wrong; for a positive idea use 〜があれば. It is formal and typical of speeches, thank-you messages and essays (皆様のご協力なくしては、成功はありませんでした). In conversation 〜がなかったら or 〜なしでは sounds more natural. Compare を抜きにして, which simply leaves something out, and ないことには, which follows a verb ('unless you first do …').",
+      "zhHant": "因為後半句必須是否定，所以✗「努力なしには成功できる」是錯的；要表達肯定的意思請用「〜があれば」。語氣正式，常見於致詞、感謝函和文章（「皆様のご協力なくしては、成功はありませんでした」）。日常對話用「〜がなかったら」或「〜なしでは」比較自然。請和單純表示『去掉、省略』的「を抜きにして」，以及接在動詞後面、表示『不先做…就…』的「ないことには」比較。"
+    },
+    "keys": ["なくしては", "なしには", "なしでは"],
+    "examples": [
+      {
+        "ja": "皆様のご協力なくしては、このプロジェクトの成功はありませんでした。",
+        "furigana": "{皆様|みなさま}のご{協力|きょうりょく}なくしては、このプロジェクトの{成功|せいこう}はありませんでした。",
+        "en": "Without everyone's cooperation, this project would never have succeeded.",
+        "zhHant": "沒有各位的協助，這個專案就不可能成功。"
+      },
+      {
+        "ja": "家族の支えなしには、ここまで続けてこられなかったと思います。",
+        "furigana": "{家族|かぞく}の{支|ささ}えなしには、ここまで{続|つづ}けてこられなかったと{思|おも}います。",
+        "en": "I don't think I could have kept going this far without my family's support.",
+        "zhHant": "如果沒有家人的支持，我想我不可能堅持到今天。"
+      },
+      {
+        "ja": "住民の理解なくしては、新しい空港の建設は進まないだろう。",
+        "furigana": "{住民|じゅうみん}の{理解|りかい}なくしては、{新|あたら}しい{空港|くうこう}の{建設|けんせつ}は{進|すす}まないだろう。",
+        "en": "Without the understanding of local residents, construction of the new airport probably won't move forward.",
+        "zhHant": "沒有居民的理解，新機場的興建恐怕很難推動。"
+      },
+      {
+        "ja": "今では、スマホなしでは一日も過ごせないという人も多いのではないでしょうか。",
+        "furigana": "{今|いま}では、スマホなしでは{一日|いちにち}も{過|す}ごせないという{人|ひと}も{多|おお}いのではないでしょうか。",
+        "en": "These days, plenty of people probably can't get through a single day without their smartphone, don't you think?",
+        "zhHant": "現在應該有不少人沒有手機就連一天都過不下去吧？"
+      }
+    ],
+    "similar": ["n2-g-036", "n2-g-037", "n2-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "皆様の温かい応援（　）、今日の私はありません。",
+        "furigana": "{皆様|みなさま}の{温|あたた}かい{応援|おうえん}（　）、{今日|きょう}の{私|わたし}はありません。",
+        "options": ["ないことには", "なくしては", "を{問|と}わず", "に{限|かぎ}らず"],
+        "answer": 1,
+        "en": "Without all your warm support, I wouldn't be where I am today.",
+        "zhHant": "沒有各位溫暖的支持，就沒有今天的我。"
+      },
+      {
+        "kind": "form",
+        "ja": "十分な話し合い（　）、この問題は解決できないでしょう。",
+        "furigana": "{十分|じゅうぶん}な{話|はな}し{合|あ}い（　）、この{問題|もんだい}は{解決|かいけつ}できないでしょう。",
+        "options": ["ないまでも", "ものなら", "なしには", "ばかりか"],
+        "answer": 2,
+        "en": "Without thorough discussion, this problem probably can't be solved.",
+        "zhHant": "沒有充分的討論，這個問題恐怕無法解決。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{社員|しゃいん}{一人|ひとり}ひとりの",
+        "pieces": ["{努力|どりょく}", "なくしては", "{今日|こんにち}の", "{発展|はってん}は"],
+        "suffix": "ありませんでした。",
+        "en": "Without the efforts of each and every employee, the company would never have grown into what it is today.",
+        "zhHant": "沒有每一位員工的努力，就沒有公司今日的發展。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-036",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜を抜きにして（は）／〜抜きで",
+    "formation": "N + を抜きにして（は）／N + は抜きにして／N + 抜きで・抜きの + N",
+    "meaning": {
+      "en": "without; leaving out; setting … aside",
+      "zhHant": "撇開…；去掉…；不加…"
+    },
+    "explanation": {
+      "en": "抜き (from 抜く, 'pull out') means leaving something out. In everyday use, N抜きで or N抜きの means 'without N': わさび抜きでお願いします ('No wasabi, please'), 朝ご飯抜きで出かける. Nは抜きにして means 'setting N aside' (冗談は抜きにして, 'joking aside'). Nを抜きにしては + a negative says you can't discuss or think about something without N: この町の歴史は、鉄道を抜きにしては語れない.",
+      "zhHant": "「抜き」來自「抜く」（抽掉），表示把某樣東西去掉。日常生活中「N抜きで」「N抜きの」是『不要N、不含N』：「わさび抜きでお願いします」（請不要加芥末）、「朝ご飯抜きで出かける」（不吃早餐就出門）。「Nは抜きにして」是『撇開N不談』（「冗談は抜きにして」，說正經的）。「Nを抜きにしては」後面接否定，表示少了N就無法談論或思考某件事：「この町の歴史は、鉄道を抜きにしては語れない」（談這個城鎮的歷史，不能不提鐵路）。"
+    },
+    "notes": {
+      "en": "抜きで is everyday and neutral (ordering food, skipping a meal). を抜きにしては + 語れない／考えられない is formal and close to なくしては, but its focus is that a topic can't be left out of a discussion, rather than that support is lacking. 堅い話は抜きにして ('let's skip the formalities') is a set phrase at parties and in speeches. It also works with people: 社長抜きで会議を始める ('start the meeting without the president').",
+      "zhHant": "「抜きで」是日常、中性的說法（點餐、不吃某一餐）。「を抜きにしては」加「語れない」「考えられない」則比較正式，和「なくしては」很接近，但重點在於『談論時不能略過某個話題』，而不是『缺少支持』。「堅い話は抜きにして」（客套話就免了）是聚會、致詞中的固定說法。也能用在人身上：「社長抜きで会議を始める」（社長不在也先開會）。"
+    },
+    "keys": ["抜き"],
+    "examples": [
+      {
+        "ja": "すみません、このお寿司、わさび抜きでお願いできますか。",
+        "furigana": "すみません、このお{寿司|すし}、わさび{抜|ぬ}きでお{願|ねが}いできますか。",
+        "en": "Excuse me, could I have this sushi without wasabi?",
+        "zhHant": "不好意思，這份壽司可以不要加芥末嗎？"
+      },
+      {
+        "ja": "今日は堅い話は抜きにして、楽しく飲みましょう。",
+        "furigana": "{今日|きょう}は{堅|かた}い{話|はなし}は{抜|ぬ}きにして、{楽|たの}しく{飲|の}みましょう。",
+        "en": "Let's skip the serious talk today and just enjoy our drinks.",
+        "zhHant": "今天就別談嚴肅的事了，大家開開心心地喝吧。"
+      },
+      {
+        "ja": "日本のアニメの歴史は、この監督を抜きにしては語れない。",
+        "furigana": "{日本|にほん}のアニメの{歴史|れきし}は、この{監督|かんとく}を{抜|ぬ}きにしては{語|かた}れない。",
+        "en": "You can't talk about the history of Japanese animation without mentioning this director.",
+        "zhHant": "談到日本動畫的歷史，就不能不提這位導演。"
+      },
+      {
+        "ja": "忙しくて、昼ご飯抜きで働く日も少なくありません。",
+        "furigana": "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}{抜|ぬ}きで{働|はたら}く{日|ひ}も{少|すく}なくありません。",
+        "en": "I'm so busy that there are quite a few days when I work straight through without lunch.",
+        "zhHant": "因為太忙，不吃午餐就工作的日子也不少。"
+      }
+    ],
+    "similar": ["n2-g-035", "n2-g-066", "n2-g-076"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "冗談は（　）、本当のことを教えてください。",
+        "furigana": "{冗談|じょうだん}は（　）、{本当|ほんとう}のことを{教|おし}えてください。",
+        "options": ["{抜|ぬ}きにしては", "{抜|ぬ}こうものなら", "{抜|ぬ}きにして", "{抜|ぬ}いたら"],
+        "answer": 2,
+        "en": "Joking aside, please tell me the truth.",
+        "zhHant": "別開玩笑了，請告訴我實話。"
+      },
+      {
+        "kind": "form",
+        "ja": "この地域の経済は、観光（　）考えられない。",
+        "furigana": "この{地域|ちいき}の{経済|けいざい}は、{観光|かんこう}（　）{考|かんが}えられない。",
+        "options": ["にもかかわらず", "を{抜|ぬ}きにしては", "を{問|と}わず", "に{加|くわ}えて"],
+        "answer": 1,
+        "en": "The economy of this region is unthinkable without tourism.",
+        "zhHant": "這個地區的經濟，少了觀光就無從談起。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今日|きょう}は",
+        "pieces": ["{仕事|しごと}の", "{話|はなし}は", "{抜|ぬ}きに", "して"],
+        "suffix": "、ゆっくり{楽|たの}しみましょう。",
+        "en": "Let's leave work talk aside today and just relax and enjoy ourselves.",
+        "zhHant": "今天就別談公事了，好好放鬆享受吧。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-037",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜ないことには",
+    "formation": "Vない形 + ことには／い形容詞（〜くない）・な形容詞・N（〜でない）+ ことには（＋否定）",
+    "meaning": {
+      "en": "unless (you first) …, (you can't) …",
+      "zhHant": "不先…的話，就（無法）…；如果不…就沒辦法…"
+    },
+    "explanation": {
+      "en": "AないことにはBない says that unless A happens first, B cannot happen: 実際に使ってみないことには、便利かどうか分からない ('You can't tell whether it's handy until you actually try it'). A is the necessary first step, and the second half is negative or describes something impossible or difficult (分からない, 始まらない, 何とも言えない).",
+      "zhHant": "「AないことにはBない」表示不先讓A發生，B就無法實現：「実際に使ってみないことには、便利かどうか分からない」（不實際用用看，就不知道好不好用）。A是必要的第一步，後半句一定是否定，或表示不可能、困難的說法（「分からない」「始まらない」「何とも言えない」）。"
+    },
+    "notes": {
+      "en": "The second half must be negative: ✗ 練習しないことには、上手になる. It is close to てからでないと (N3) and ない限り (lesson 3), but ないことには stresses that A is the very first step, and the speaker often sounds a little impatient. ない限り can also describe a lasting condition with a positive result (雨が降らない限り、試合は行う). It is fine in both speech and writing; Chinese 『不先…就…』 is a close match.",
+      "zhHant": "後半句必須是否定：✗「練習しないことには、上手になる」。和N3的「てからでないと」、第3課的「ない限り」很接近，但「ないことには」強調A是第一步，說話者常帶有一點著急的語氣。「ない限り」還能描述持續的條件並接肯定的結果（「雨が降らない限り、試合は行う」）。口語、書面都能用；中文的『不先…就…』很接近。"
+    },
+    "keys": ["ないことには"],
+    "examples": [
+      {
+        "ja": "実際に使ってみないことには、このソフトが便利かどうか分かりません。",
+        "furigana": "{実際|じっさい}に{使|つか}ってみないことには、このソフトが{便利|べんり}かどうか{分|わ}かりません。",
+        "en": "You can't tell whether this software is handy until you actually try it.",
+        "zhHant": "不實際用用看，就不知道這個軟體好不好用。"
+      },
+      {
+        "ja": "社長の許可が出ないことには、新しい計画は始められない。",
+        "furigana": "{社長|しゃちょう}の{許可|きょか}が{出|で}ないことには、{新|あたら}しい{計画|けいかく}は{始|はじ}められない。",
+        "en": "Unless the president gives permission, we can't start the new plan.",
+        "zhHant": "社長不批准的話，新計畫就無法啟動。"
+      },
+      {
+        "ja": "体が健康でないことには、どんな仕事も長くは続けられません。",
+        "furigana": "{体|からだ}が{健康|けんこう}でないことには、どんな{仕事|しごと}も{長|なが}くは{続|つづ}けられません。",
+        "en": "Unless you're in good health, you can't keep up any job for long.",
+        "zhHant": "身體不健康的話，不管什麼工作都沒辦法長久做下去。"
+      },
+      {
+        "ja": "まず本人に話を聞かないことには、何とも言えないね。",
+        "furigana": "まず{本人|ほんにん}に{話|はなし}を{聞|き}かないことには、{何|なん}とも{言|い}えないね。",
+        "en": "I can't really say anything until I've heard from the person themselves.",
+        "zhHant": "不先聽聽當事人怎麼說，我也不好下定論。"
+      }
+    ],
+    "similar": ["n2-g-019", "n3-g-005", "n2-g-035", "n2-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "実物を（　）ことには、買うかどうか決められない。",
+        "furigana": "{実物|じつぶつ}を（　）ことには、{買|か}うかどうか{決|き}められない。",
+        "options": ["{見|み}ず", "{見|み}ない", "{見|み}なくて", "{見|み}なかった"],
+        "answer": 1,
+        "en": "I can't decide whether to buy it until I see the real thing.",
+        "zhHant": "不先看看實物，我沒辦法決定要不要買。"
+      },
+      {
+        "kind": "form",
+        "ja": "部長が来ないことには、会議を（　）。",
+        "furigana": "{部長|ぶちょう}が{来|こ}ないことには、{会議|かいぎ}を（　）。",
+        "options": ["{始|はじ}めましょう", "{始|はじ}めてください", "{始|はじ}められません", "{始|はじ}めました"],
+        "answer": 2,
+        "en": "We can't start the meeting until the manager arrives.",
+        "zhHant": "部長沒來的話，會議就沒辦法開始。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{件|けん}は、",
+        "pieces": ["{担当者|たんとうしゃ}に", "{確認|かくにん}して", "みない", "ことには"],
+        "suffix": "お{答|こた}えできません。",
+        "en": "I can't give you an answer on this matter until I check with the person in charge.",
+        "zhHant": "這件事不先跟負責人確認，我沒辦法回答您。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-038",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜てこそ",
+    "formation": "Vて形 + こそ",
+    "meaning": {
+      "en": "only by (doing) …; it is only when … that …",
+      "zhHant": "只有…才…；唯有…才能…"
+    },
+    "explanation": {
+      "en": "Vてこそ says that only by doing A does B, some real value or understanding, become possible: 自分でやってみてこそ、その難しさが分かる ('Only when you try it yourself do you understand how hard it is'). こそ puts strong emphasis on A as the one condition that counts. The second half is usually a positive judgment such as 意味がある, 本当の〜だ or 分かる.",
+      "zhHant": "「Vてこそ」表示唯有做了A，B（真正的價值或理解）才會成立：「自分でやってみてこそ、その難しさが分かる」（只有自己做做看，才會明白有多難）。「こそ」強烈強調A才是關鍵條件。後半句通常是正面的判斷，例如「意味がある」「本当の〜だ」「分かる」。"
+    },
+    "notes": {
+      "en": "It often states a general belief or lesson, so it suits essays, speeches and advice. Compare てはじめて (N3), which reports the moment you first realised something (失ってはじめて気づいた), while てこそ asserts that A is what gives B its value. ないことには expresses a similar idea from the negative side (やってみないことには分からない). Don't confuse it with からこそ (N3, 'precisely because').",
+      "zhHant": "常用來陳述一般的信念或道理，所以適合文章、演講和建議。請和N3的「てはじめて」比較：「てはじめて」是敘述第一次察覺某事的那一刻（「失ってはじめて気づいた」），「てこそ」則主張正是A讓B有了價值。「ないことには」是從否定面表達類似的意思（「やってみないことには分からない」）。不要和N3的「からこそ」（正因為…）混淆。"
+    },
+    "keys": ["てこそ", "でこそ"],
+    "examples": [
+      {
+        "ja": "自分で失敗してこそ、本当に大切なことが学べるのだと思います。",
+        "furigana": "{自分|じぶん}で{失敗|しっぱい}してこそ、{本当|ほんとう}に{大切|たいせつ}なことが{学|まな}べるのだと{思|おも}います。",
+        "en": "I believe it's only by failing yourself that you learn what really matters.",
+        "zhHant": "我認為唯有自己經歷失敗，才能學到真正重要的事。"
+      },
+      {
+        "ja": "練習は毎日続けてこそ意味がある。",
+        "furigana": "{練習|れんしゅう}は{毎日|まいにち}{続|つづ}けてこそ{意味|いみ}がある。",
+        "en": "Practice only means something if you keep it up every day.",
+        "zhHant": "練習只有每天持續下去才有意義。"
+      },
+      {
+        "ja": "親になってこそ、親のありがたさが分かると言われます。",
+        "furigana": "{親|おや}になってこそ、{親|おや}のありがたさが{分|わ}かると{言|い}われます。",
+        "en": "They say it's only when you become a parent yourself that you truly appreciate your own parents.",
+        "zhHant": "人家常說，唯有自己當了父母，才懂得父母的恩情。"
+      },
+      {
+        "ja": "相手の話をよく聞いてこそ、いい関係が作れるのではないでしょうか。",
+        "furigana": "{相手|あいて}の{話|はなし}をよく{聞|き}いてこそ、いい{関係|かんけい}が{作|つく}れるのではないでしょうか。",
+        "en": "Isn't it only by really listening to the other person that you can build a good relationship?",
+        "zhHant": "不正是要好好傾聽對方，才能建立良好的關係嗎？"
+      }
+    ],
+    "similar": ["n3-g-007", "n3-g-061", "n3-g-026", "n2-g-037"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "何度も失敗を（　）こそ、人は成長できる。",
+        "furigana": "{何度|なんど}も{失敗|しっぱい}を（　）こそ、{人|ひと}は{成長|せいちょう}できる。",
+        "options": ["{重|かさ}ねる", "{重|かさ}ねた", "{重|かさ}ね", "{重|かさ}ねて"],
+        "answer": 3,
+        "en": "It's only by failing again and again that people grow.",
+        "zhHant": "人唯有一次次經歷失敗，才能成長。"
+      },
+      {
+        "kind": "particle",
+        "ja": "自分の国を離れてみて（　）、そのよさが分かるものだ。",
+        "furigana": "{自分|じぶん}の{国|くに}を{離|はな}れてみて（　）、そのよさが{分|わ}かるものだ。",
+        "options": ["しか", "こそ", "ばかり", "ほど"],
+        "answer": 1,
+        "en": "It's only when you leave your own country that you realise how good it is.",
+        "zhHant": "唯有離開自己的國家，才會明白它的好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{健康|けんこう}は",
+        "pieces": ["{失|うしな}って", "こそ", "その", "{大切|たいせつ}さが"],
+        "suffix": "{分|わ}かるものだ。",
+        "en": "It's only when you lose your health that you understand how precious it is.",
+        "zhHant": "健康唯有失去了，才會明白它的可貴。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-039",
+    "level": "N2",
+    "lesson": 5,
+    "pattern": "〜となると／〜となれば",
+    "formation": "普通形（N・な形容詞は「だ」なしでも可）+ となると／となれば",
+    "meaning": {
+      "en": "when it comes to …; if it turns out that …; if (we really) …",
+      "zhHant": "如果（真的）要…；一旦…的話；一說到…就…"
+    },
+    "explanation": {
+      "en": "となると takes a situation that has come up, or that you are seriously considering, and draws a consequence from it: 海外で働くとなると、家族とよく相談しなければならない ('If it comes to working abroad, I'll have to talk it over carefully with my family'). After a noun it can also mean 'when it comes to': 料理の話となると、彼は止まらない. となれば is similar and a little more formal; in conversation となったら is common.",
+      "zhHant": "「となると」承接已經出現、或正在認真考慮的情況，推出隨之而來的結果：「海外で働くとなると、家族とよく相談しなければならない」（如果真要到國外工作，就得好好跟家人商量）。接在名詞後面也可以表示『一說到…』：「料理の話となると、彼は止まらない」（一說到做菜，他就停不下來）。「となれば」意思相近，稍微正式一點；口語中常說「となったら」。"
+    },
+    "notes": {
+      "en": "Unlike plain なら or たら, となると stresses 'now that this is, or would be, the case', and the second half is the speaker's judgment or a natural consequence (大変だ, 話は別だ, 〜なければならない), not a request or an invitation. Compare としたら／とすれば (N3), which set up a purely imaginary case, and といえば (N3), which simply brings up a topic. It is used in both speech and writing; Chinese 『真要…的話』 fits well.",
+      "zhHant": "和單純的「なら」「たら」不同，「となると」強調『既然（真的）變成這種情況』，後半句是說話者的判斷或自然的結果（「大変だ」「話は別だ」「〜なければならない」），不接請求或邀約。請和N3的「としたら」「とすれば」（純粹假設）以及「といえば」（單純提起話題）比較。口語、書面都能用；中文的『真要…的話』很貼切。"
+    },
+    "keys": ["となると", "となれば", "となったら"],
+    "examples": [
+      {
+        "ja": "海外で働くとなると、家族ともよく相談しなければなりません。",
+        "furigana": "{海外|かいがい}で{働|はたら}くとなると、{家族|かぞく}ともよく{相談|そうだん}しなければなりません。",
+        "en": "If it comes to working abroad, I'll need to talk it over carefully with my family.",
+        "zhHant": "如果真要到國外工作，就得好好跟家人商量才行。"
+      },
+      {
+        "ja": "自分で店を開くとなれば、かなりのお金が必要になるだろう。",
+        "furigana": "{自分|じぶん}で{店|みせ}を{開|ひら}くとなれば、かなりのお{金|かね}が{必要|ひつよう}になるだろう。",
+        "en": "If you're actually going to open your own shop, you'll probably need quite a lot of money.",
+        "zhHant": "如果真要自己開店，應該需要一大筆錢吧。"
+      },
+      {
+        "ja": "普段はおとなしい彼も、サッカーの話となると急に熱くなる。",
+        "furigana": "{普段|ふだん}はおとなしい{彼|かれ}も、サッカーの{話|はなし}となると{急|きゅう}に{熱|あつ}くなる。",
+        "en": "He's usually quiet, but when it comes to soccer, he suddenly gets fired up.",
+        "zhHant": "平常很文靜的他，一說到足球就突然激動起來。"
+      },
+      {
+        "ja": "結婚するとなると、何から準備すればいいんでしょうか。",
+        "furigana": "{結婚|けっこん}するとなると、{何|なに}から{準備|じゅんび}すればいいんでしょうか。",
+        "en": "If we're really getting married, where should we start with the preparations?",
+        "zhHant": "如果真的要結婚，該從哪裡開始準備才好呢？"
+      }
+    ],
+    "similar": ["n3-g-016", "n4-g-019", "n3-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎日片道二時間かけて通勤する（　）、体がもたないだろう。",
+        "furigana": "{毎日|まいにち}{片道|かたみち}{二時間|にじかん}かけて{通勤|つうきん}する（　）、{体|からだ}がもたないだろう。",
+        "options": ["どころか", "となると", "にすぎず", "ばかりか"],
+        "answer": 1,
+        "en": "If I had to commute two hours each way every day, my body probably wouldn't hold up.",
+        "zhHant": "如果每天單程都要花兩小時通勤，身體恐怕會吃不消吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "家を（　）となると、いくらぐらいかかるのだろう。",
+        "furigana": "{家|いえ}を（　）となると、いくらぐらいかかるのだろう。",
+        "options": ["{建|た}てて", "{建|た}てれば", "{建|た}て", "{建|た}てる"],
+        "answer": 3,
+        "en": "If we were actually to build a house, I wonder how much it would cost.",
+        "zhHant": "如果真要蓋房子，大概要花多少錢呢？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "いよいよ{明日|あした}から{一人|ひとり}で",
+        "pieces": ["{全部|ぜんぶ}", "やる", "となると", "{不安|ふあん}に"],
+        "suffix": "なってきた。",
+        "en": "Now that I'll actually be doing everything on my own starting tomorrow, I'm beginning to feel nervous.",
+        "zhHant": "從明天起終於要一個人包辦所有事情，我開始感到不安了。"
+      }
+    ]
+  }
+]

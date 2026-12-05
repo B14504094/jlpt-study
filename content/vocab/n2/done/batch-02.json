@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "n2-v-0061",
+    "zh": [
+      "已…完、已…過",
+      "（表示完成）…完畢"
+    ],
+    "ex": {
+      "ja": "確認済みの書類は、右の箱に入れておいてください。",
+      "furigana": "{確認|かくにん}{済|ず}みの{書類|しょるい}は、{右|みぎ}の{箱|はこ}に{入|い}れておいてください。",
+      "target": "済み",
+      "en": "Please put the documents you've already checked in the box on the right.",
+      "zh": "已確認過的文件，請放進右邊的箱子裡。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 2,
+    "note": "Usually written 〜済み (確認済み, 使用済み, 支払い済み); 済 alone is used on stamps and in tables."
+  },
+  {
+    "id": "n2-v-0062",
+    "zh": [
+      "…船"
+    ],
+    "ex": {
+      "ja": "外国の貨物船が、ゆっくりと港に入ってきました。",
+      "furigana": "{外国|がいこく}の{貨物|かもつ}{船|せん}が、ゆっくりと{港|みなと}に{入|はい}ってきました。",
+      "target": "船",
+      "en": "A foreign cargo ship slowly came into the harbor.",
+      "zh": "一艘外國貨輪緩緩駛進了港口。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 3,
+    "note": "The list hint says 'counter for ships', but ships are counted with 隻 (せき); 〜船 names a kind of ship (貨物船, 漁船, 宇宙船)."
+  },
+  {
+    "id": "n2-v-0063",
+    "zh": [
+      "…戰、…賽",
+      "比賽"
+    ],
+    "ex": {
+      "ja": "日曜日の決勝戦は、テレビで放送されます。",
+      "furigana": "{日曜日|にちようび}の{決勝|けっしょう}{戦|せん}は、テレビで{放送|ほうそう}されます。",
+      "target": "戦",
+      "en": "Sunday's final will be shown on TV.",
+      "zh": "星期日的決賽會在電視上轉播。"
+    },
+    "tags": [
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0064",
+    "zh": [
+      "前任…、前…",
+      "…以前"
+    ],
+    "ex": {
+      "ja": "昨日のパーティーには、前社長も来ていました。",
+      "furigana": "{昨日|きのう}のパーティーには、{前|ぜん}{社長|しゃちょう}も{来|き}ていました。",
+      "target": "前",
+      "en": "The former company president also came to yesterday's party.",
+      "zh": "昨天的派對，前任社長也來了。"
+    },
+    "tags": [
+      "work",
+      "time"
+    ],
+    "freq": 2,
+    "note": "As a prefix: 前社長 (former president). As a suffix: 戦前 (before the war), 紀元前 (BC)."
+  },
+  {
+    "id": "n2-v-0065",
+    "zh": [
+      "沿著…",
+      "…沿岸、…旁"
+    ],
+    "ex": {
+      "ja": "毎朝、川沿いの道をジョギングしています。",
+      "furigana": "{毎朝|まいあさ}、{川|かわ}{沿|ぞ}いの{道|みち}をジョギングしています。",
+      "target": "沿い",
+      "en": "Every morning I go jogging on the path along the river.",
+      "zh": "我每天早上都沿著河邊的步道慢跑。"
+    },
+    "tags": [
+      "position"
+    ],
+    "freq": 2,
+    "note": "Voiced after a noun: 川沿い (かわぞい), 線路沿い (せんろぞい), 海沿い (うみぞい)."
+  },
+  {
+    "id": "n2-v-0066",
+    "zh": [
+      "（計算小船的量詞）艘"
+    ],
+    "ex": {
+      "ja": "湖には、小さなボートが何艘も浮かんでいました。",
+      "furigana": "{湖|みずうみ}には、{小|ちい}さなボートが{何|なん}{艘|そう}も{浮|う}かんでいました。",
+      "target": "艘",
+      "en": "Several small boats were floating on the lake.",
+      "zh": "湖面上漂著好幾艘小船。"
+    },
+    "tags": [
+      "numbers",
+      "transport"
+    ],
+    "freq": 3,
+    "note": "For large ships 隻 (せき) is used."
+  },
+  {
+    "id": "n2-v-0067",
+    "zh": [
+      "（計算鞋襪的量詞）雙"
+    ],
+    "ex": {
+      "ja": "セールで、スニーカーを2足まとめて買いました。",
+      "furigana": "セールで、スニーカーを2{足|そく}まとめて{買|か}いました。",
+      "target": "足",
+      "en": "I bought two pairs of sneakers at once in the sale.",
+      "zh": "我趁特價一次買了兩雙運動鞋。"
+    },
+    "tags": [
+      "clothing",
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "Becomes ぞく after 三 and 何 (さんぞく, なんぞく)."
+  },
+  {
+    "id": "n2-v-0068",
+    "zh": [
+      "滿是…、全是…",
+      "沾滿…"
+    ],
+    "ex": {
+      "ja": "息子は泥だらけになって、公園から帰ってきました。",
+      "furigana": "{息子|むすこ}は{泥|どろ}だらけになって、{公園|こうえん}から{帰|かえ}ってきました。",
+      "target": "だらけ",
+      "en": "My son came home from the park covered in mud.",
+      "zh": "兒子渾身是泥地從公園回來了。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Usually for unpleasant things (間違いだらけ, ほこりだらけ, 傷だらけ). Compare 〜まみれ (smeared all over with something wet or dirty)."
+  },
+  {
+    "id": "n2-v-0069",
+    "zh": [
+      "…團",
+      "團體"
+    ],
+    "ex": {
+      "ja": "日本の選手団が、オリンピックの会場に到着しました。",
+      "furigana": "{日本|にほん}の{選手|せんしゅ}{団|だん}が、オリンピックの{会場|かいじょう}に{到着|とうちゃく}しました。",
+      "target": "団",
+      "en": "The Japanese team arrived at the Olympic venue.",
+      "zh": "日本代表團抵達了奧運會場。"
+    },
+    "tags": [
+      "people",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0070",
+    "zh": [
+      "（計算衣服的量詞）件、套",
+      "（比賽抵達的）第…名"
+    ],
+    "ex": {
+      "ja": "出張には、スーツを2着持って行きます。",
+      "furigana": "{出張|しゅっちょう}には、スーツを2{着|ちゃく}{持|も}って{行|い}きます。",
+      "target": "着",
+      "en": "I'm taking two suits on the business trip.",
+      "zh": "出差時我會帶兩套西裝去。"
+    },
+    "tags": [
+      "clothing",
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "Also 'arriving at': 東京着 = arriving in Tokyo, the opposite of 〜発."
+  },
+  {
+    "id": "n2-v-0071",
+    "zh": [
+      "（政府機關）…廳、…署"
+    ],
+    "ex": {
+      "ja": "気象庁によると、今年の夏は去年より暑くなるそうです。",
+      "furigana": "{気象|きしょう}{庁|ちょう}によると、{今年|ことし}の{夏|なつ}は{去年|きょねん}より{暑|あつ}くなるそうです。",
+      "target": "庁",
+      "en": "According to the Meteorological Agency, this summer will be hotter than last year.",
+      "zh": "根據氣象廳的消息，今年夏天會比去年更熱。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0072",
+    "zh": [
+      "兆（一萬億）"
+    ],
+    "ex": {
+      "ja": "国の借金は、すでに1000兆円を超えています。",
+      "furigana": "{国|くに}の{借金|しゃっきん}は、すでに1000{兆|ちょう}{円|えん}を{超|こ}えています。",
+      "target": "兆",
+      "en": "The national debt has already passed 1,000 trillion yen.",
+      "zh": "國家的債務已經超過一千兆日圓。"
+    },
+    "tags": [
+      "numbers",
+      "society"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0073",
+    "zh": [
+      "…長（負責人）",
+      "首長、領導者"
+    ],
+    "ex": {
+      "ja": "店長に相談して、来週の休みを変えてもらいました。",
+      "furigana": "{店|てん}{長|ちょう}に{相談|そうだん}して、{来週|らいしゅう}の{休|やす}みを{変|か}えてもらいました。",
+      "target": "長",
+      "en": "I talked to the store manager and got my day off next week changed.",
+      "zh": "我跟店長商量後，他幫我調換了下週的休假。"
+    },
+    "tags": [
+      "work",
+      "people"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0074",
+    "zh": [
+      "…簿、…本",
+      "本子、冊子"
+    ],
+    "ex": {
+      "ja": "銀行の通帳をどこにしまったか、忘れてしまいました。",
+      "furigana": "{銀行|ぎんこう}の{通|つう}{帳|ちょう}をどこにしまったか、{忘|わす}れてしまいました。",
+      "target": "帳",
+      "en": "I've forgotten where I put my bankbook.",
+      "zh": "我忘了把銀行存摺收到哪裡去了。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0075",
+    "zh": [
+      "（日本地址的區劃）…丁目"
+    ],
+    "ex": {
+      "ja": "会社は、銀座4丁目の交差点のすぐ近くです。",
+      "furigana": "{会社|かいしゃ}は、{銀座|ぎんざ}4{丁目|ちょうめ}の{交差点|こうさてん}のすぐ{近|ちか}くです。",
+      "target": "丁目",
+      "en": "Our office is right near the Ginza 4-chome intersection.",
+      "zh": "公司就在銀座四丁目的十字路口旁邊。"
+    },
+    "tags": [
+      "places",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0076",
+    "zh": [
+      "（計算信件、文件的量詞）封、份"
+    ],
+    "ex": {
+      "ja": "1週間休んだら、メールが100通以上たまっていました。",
+      "furigana": "1{週間|しゅうかん}{休|やす}んだら、メールが100{通|つう}{以上|いじょう}たまっていました。",
+      "target": "通",
+      "en": "After a week off, more than a hundred emails had piled up.",
+      "zh": "休假一個星期回來，累積了一百多封電子郵件。"
+    },
+    "tags": [
+      "communication",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0077",
+    "zh": [
+      "（用詞、用錢等的）使用方式",
+      "…的用法"
+    ],
+    "ex": {
+      "ja": "お客様と話すときは、言葉遣いに気をつけてください。",
+      "furigana": "お{客様|きゃくさま}と{話|はな}すときは、{言葉|ことば}{遣|づか}いに{気|き}をつけてください。",
+      "target": "遣い",
+      "en": "Please watch your language when talking with customers.",
+      "zh": "和客人說話時，請注意措辭。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2,
+    "note": "Common compounds: 言葉遣い (choice of words), 金遣い (way of spending money: 金遣いが荒い), 気遣い (consideration), 無駄遣い (waste)."
+  },
+  {
+    "id": "n2-v-0078",
+    "zh": [
+      "附…、附帶…",
+      "含…"
+    ],
+    "ex": {
+      "ja": "このホテルは朝食付きで、一泊8000円です。",
+      "furigana": "このホテルは{朝食|ちょうしょく}{付|つ}きで、{一泊|いっぱく}8000{円|えん}です。",
+      "target": "付き",
+      "en": "This hotel costs 8,000 yen a night, breakfast included.",
+      "zh": "這家飯店附早餐，一晚八千日圓。"
+    },
+    "tags": [
+      "travel",
+      "shopping"
+    ],
+    "freq": 1,
+    "note": "Usually written 〜付き (朝食付き, 保証付き, 写真付き)."
+  },
+  {
+    "id": "n2-v-0079",
+    "zh": [
+      "難以…、不好…",
+      "（身心上）…起來很吃力"
+    ],
+    "ex": {
+      "ja": "上司の意見に反対するのは、なかなか言いづらいものです。",
+      "furigana": "{上司|じょうし}の{意見|いけん}に{反対|はんたい}するのは、なかなか{言|い}いづらいものです。",
+      "target": "づらい",
+      "en": "It's pretty hard to speak up against your boss's opinion.",
+      "zh": "要反對上司的意見，總是很難說出口。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 1,
+    "note": "Close to 〜にくい but more personal, often about physical or emotional discomfort (言いづらい, 歩きづらい). Compare 〜がたい (formal, nearly impossible)."
+  },
+  {
+    "id": "n2-v-0080",
+    "zh": [
+      "（計算液體的量詞）滴"
+    ],
+    "ex": {
+      "ja": "この一か月、雨が一滴も降っていません。",
+      "furigana": "この{一|いっ}か{月|げつ}、{雨|あめ}が{一|いっ}{滴|てき}も{降|ふ}っていません。",
+      "target": "滴",
+      "en": "Not a single drop of rain has fallen this past month.",
+      "zh": "這一個月來，連一滴雨都沒下過。"
+    },
+    "tags": [
+      "numbers",
+      "weather"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0081",
+    "zh": [
+      "（計算大型動物的量詞）頭、匹"
+    ],
+    "ex": {
+      "ja": "この牧場では、牛を50頭飼っています。",
+      "furigana": "この{牧場|ぼくじょう}では、{牛|うし}を50{頭|とう}{飼|か}っています。",
+      "target": "頭",
+      "en": "This farm keeps fifty cows.",
+      "zh": "這座牧場養了五十頭牛。"
+    },
+    "tags": [
+      "animals",
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "Small animals such as cats and dogs are counted with 〜匹 (ひき)."
+  },
+  {
+    "id": "n2-v-0082",
+    "zh": [
+      "（等級）…等、第…獎",
+      "…等（列舉）"
+    ],
+    "ex": {
+      "ja": "宝くじで3等が当たって、家族で旅行に行きました。",
+      "furigana": "{宝|たから}くじで3{等|とう}が{当|あ}たって、{家族|かぞく}で{旅行|りょこう}に{行|い}きました。",
+      "target": "等",
+      "en": "I won third prize in the lottery, so the family went on a trip.",
+      "zh": "我中了彩券的三獎，於是全家去旅行了。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "In formal writing 等 after a noun also means 'etc.' (書類等), read とう or など."
+  },
+  {
+    "id": "n2-v-0083",
+    "zh": [
+      "…島"
+    ],
+    "ex": {
+      "ja": "もし無人島に一つだけ持って行けるなら、何を選びますか。",
+      "furigana": "もし{無人|むじん}{島|とう}に{一|ひと}つだけ{持|も}って{行|い}けるなら、{何|なに}を{選|えら}びますか。",
+      "target": "島",
+      "en": "If you could take just one thing to a desert island, what would you choose?",
+      "zh": "如果只能帶一樣東西去無人島，你會選什麼？"
+    },
+    "tags": [
+      "nature",
+      "places"
+    ],
+    "freq": 3,
+    "note": "Read とう in compounds (無人島, 半島, 列島); an island on its own is 島 (しま), and some names use じま (宮島)."
+  },
+  {
+    "id": "n2-v-0084",
+    "zh": [
+      "…道、…路",
+      "（技藝的）…道"
+    ],
+    "ex": {
+      "ja": "自転車は、歩道ではなく車道を走ってください。",
+      "furigana": "{自転車|じてんしゃ}は、{歩|ほ}{道|どう}ではなく{車|しゃ}{道|どう}を{走|はし}ってください。",
+      "target": "道",
+      "en": "Please ride your bicycle on the road, not on the sidewalk.",
+      "zh": "腳踏車請騎在車道上，不要騎在人行道上。"
+    },
+    "tags": [
+      "transport",
+      "places"
+    ],
+    "freq": 2,
+    "note": "Also arts and disciplines: 柔道, 書道, 茶道."
+  },
+  {
+    "id": "n2-v-0085",
+    "zh": [
+      "正要…",
+      "正在…",
+      "剛剛…"
+    ],
+    "ex": {
+      "ja": "ちょうど今から会議が始まるところなので、後でかけ直します。",
+      "furigana": "ちょうど{今|いま}から{会議|かいぎ}が{始|はじ}まるところなので、{後|あと}でかけ{直|なお}します。",
+      "target": "ところ",
+      "en": "A meeting is just about to start, so I'll call you back later.",
+      "zh": "會議現在正要開始，我等一下再回電給你。"
+    },
+    "tags": [
+      "basic",
+      "time"
+    ],
+    "freq": 1,
+    "en": [
+      "(just) about to ...",
+      "in the middle of ...",
+      "(have) just ..."
+    ],
+    "note": "After a verb: dictionary form = about to (始まるところ), ている form = in the middle of, た form = have just done. The imported glosses are those of the noun 所 'place' (N5)."
+  },
+  {
+    "id": "n2-v-0086",
+    "zh": [
+      "…內、…之內",
+      "…以內"
+    ],
+    "ex": {
+      "ja": "うちの会社では、社内の会議も英語で行います。",
+      "furigana": "うちの{会社|かいしゃ}では、{社|しゃ}{内|ない}の{会議|かいぎ}も{英語|えいご}で{行|おこな}います。",
+      "target": "内",
+      "en": "At our company, even internal meetings are held in English.",
+      "zh": "我們公司連內部會議都用英語進行。"
+    },
+    "tags": [
+      "position",
+      "work"
+    ],
+    "freq": 1,
+    "note": "Common compounds: 社内 (in the company), 国内 (domestic), 車内 (in the train or car), 期限内 (within the deadline)."
+  },
+  {
+    "id": "n2-v-0087",
+    "zh": [
+      "…年級（學生）"
+    ],
+    "ex": {
+      "ja": "息子は今年、小学3年生になりました。",
+      "furigana": "{息子|むすこ}は{今年|ことし}、{小学|しょうがく}3{年生|ねんせい}になりました。",
+      "target": "年生",
+      "en": "My son started third grade this year.",
+      "zh": "兒子今年升上小學三年級了。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0088",
+    "zh": [
+      "（計算住宿天數的量詞）…晚、…夜"
+    ],
+    "ex": {
+      "ja": "来月、友人と2泊3日で京都へ旅行します。",
+      "furigana": "{来月|らいげつ}、{友人|ゆうじん}と2{泊|はく}3{日|か}で{京都|きょうと}へ{旅行|りょこう}します。",
+      "target": "泊",
+      "en": "Next month I'm going on a three-day, two-night trip to Kyoto with a friend.",
+      "zh": "下個月我要和朋友去京都玩三天兩夜。"
+    },
+    "tags": [
+      "travel",
+      "numbers"
+    ],
+    "freq": 1,
+    "note": "Sound changes: 一泊 いっぱく, 三泊 さんぱく, 何泊 なんぱく."
+  },
+  {
+    "id": "n2-v-0089",
+    "zh": [
+      "（從…）出發、…開",
+      "（計算子彈、煙火等的量詞）發"
+    ],
+    "ex": {
+      "ja": "9時発の飛行機に乗るので、7時までには空港に着きたいです。",
+      "furigana": "9{時|じ}{発|はつ}の{飛行機|ひこうき}に{乗|の}るので、7{時|じ}までには{空港|くうこう}に{着|つ}きたいです。",
+      "target": "発",
+      "en": "I'm catching the 9:00 flight, so I want to be at the airport by 7.",
+      "zh": "我要搭九點起飛的班機，所以想在七點前抵達機場。"
+    },
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0090",
+    "zh": [
+      "第…（個）"
+    ],
+    "ex": {
+      "ja": "名前を呼ばれたら、前から3番目の席に座ってください。",
+      "furigana": "{名前|なまえ}を{呼|よ}ばれたら、{前|まえ}から3{番|ばん}{目|め}の{席|せき}に{座|すわ}ってください。",
+      "target": "番目",
+      "en": "When your name is called, please sit in the third seat from the front.",
+      "zh": "叫到名字之後，請坐在從前面數來第三個位子。"
+    },
+    "tags": [
+      "numbers",
+      "position"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0091",
+    "zh": [
+      "…費",
+      "費用"
+    ],
+    "ex": {
+      "ja": "東京は家賃が高いので、生活費がかなりかかります。",
+      "furigana": "{東京|とうきょう}は{家賃|やちん}が{高|たか}いので、{生活|せいかつ}{費|ひ}がかなりかかります。",
+      "target": "費",
+      "en": "Rent in Tokyo is high, so living costs add up quite a bit.",
+      "zh": "東京房租很貴，所以生活費相當高。"
+    },
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0092",
+    "zh": [
+      "…病",
+      "疾病"
+    ],
+    "ex": {
+      "ja": "父は心臓病のため、毎日薬を飲んでいます。",
+      "furigana": "{父|ちち}は{心臓|しんぞう}{病|びょう}のため、{毎日|まいにち}{薬|くすり}を{飲|の}んでいます。",
+      "target": "病",
+      "en": "My father takes medicine every day for his heart disease.",
+      "zh": "父親因為有心臟病，每天都在吃藥。"
+    },
+    "tags": [
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0093",
+    "zh": [
+      "（公司的）…部",
+      "（學校的）…社、…隊",
+      "…部分、…部"
+    ],
+    "ex": {
+      "ja": "4月から、営業部から人事部に異動になりました。",
+      "furigana": "4{月|がつ}から、{営業|えいぎょう}{部|ぶ}から{人事|じんじ}{部|ぶ}に{異動|いどう}になりました。",
+      "target": "部",
+      "en": "In April I was transferred from the sales department to human resources.",
+      "zh": "從四月起，我從業務部調到了人事部。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0094",
+    "zh": [
+      "…式、…風格",
+      "…樣子"
+    ],
+    "ex": {
+      "ja": "このレストランは、和風の落ち着いた雰囲気です。",
+      "furigana": "このレストランは、{和|わ}{風|ふう}の{落|お}ち{着|つ}いた{雰囲気|ふんいき}です。",
+      "target": "風",
+      "en": "This restaurant has a calm, Japanese-style atmosphere.",
+      "zh": "這家餐廳是日式風格，氣氛很沉穩。"
+    },
+    "tags": [
+      "describing",
+      "culture"
+    ],
+    "freq": 2,
+    "note": "和風 means 'Japanese style', not a breeze; likewise 洋風 (Western style), 中華風 (Chinese style)."
+  },
+  {
+    "id": "n2-v-0095",
+    "zh": [
+      "相隔…、睽違…",
+      "…的樣子"
+    ],
+    "ex": {
+      "ja": "大学時代の友人に、10年ぶりに会いました。",
+      "furigana": "{大学|だいがく}{時代|じだい}の{友人|ゆうじん}に、10{年|ねん}ぶりに{会|あ}いました。",
+      "target": "ぶり",
+      "en": "I saw a friend from university for the first time in ten years.",
+      "zh": "我和大學時代的朋友睽違十年再次見面。"
+    },
+    "tags": [
+      "time"
+    ],
+    "freq": 1,
+    "note": "Also 'manner, way of doing': 仕事ぶり (way of working), 話しぶり."
+  },
+  {
+    "id": "n2-v-0096",
+    "zh": [
+      "（計算次數的量詞）遍、次"
+    ],
+    "ex": {
+      "ja": "この本はとても面白くて、もう二遍も読みました。",
+      "furigana": "この{本|ほん}はとても{面白|おもしろ}くて、もう{二|に}{遍|へん}も{読|よ}みました。",
+      "target": "遍",
+      "en": "This book is so good that I've already read it twice.",
+      "zh": "這本書非常有趣，我已經讀了兩遍。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 3,
+    "note": "Mostly spoken; 〜回 and 〜度 are more common. Sound changes: 一遍 いっぺん, 三遍 さんべん."
+  },
+  {
+    "id": "n2-v-0097",
+    "zh": [
+      "…腔、…方言"
+    ],
+    "ex": {
+      "ja": "大阪出身の同僚は、普段から関西弁で話します。",
+      "furigana": "{大阪|おおさか}{出身|しゅっしん}の{同僚|どうりょう}は、{普段|ふだん}から{関西|かんさい}{弁|べん}で{話|はな}します。",
+      "target": "弁",
+      "en": "My coworker from Osaka always speaks in Kansai dialect.",
+      "zh": "大阪出身的同事平常都說關西腔。"
+    },
+    "tags": [
+      "communication",
+      "culture"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0098",
+    "zh": [
+      "（計算步數的量詞）步"
+    ],
+    "ex": {
+      "ja": "健康のために、一日1万歩を目標に歩いています。",
+      "furigana": "{健康|けんこう}のために、{一日|いちにち}1{万|まん}{歩|ぽ}を{目標|もくひょう}に{歩|ある}いています。",
+      "target": "歩",
+      "en": "For my health, I aim to walk 10,000 steps a day.",
+      "zh": "為了健康，我以一天走一萬步為目標。"
+    },
+    "tags": [
+      "numbers",
+      "health"
+    ],
+    "freq": 2,
+    "note": "Sound changes: 一歩 いっぽ, 三歩 さんぽ, 万歩 まんぽ."
+  },
+  {
+    "id": "n2-v-0099",
+    "zh": [
+      "有點…、像…一樣",
+      "容易…、動不動就…"
+    ],
+    "ex": {
+      "ja": "最近、年のせいか忘れっぽくなりました。",
+      "furigana": "{最近|さいきん}、{年|とし}のせいか{忘|わす}れっぽくなりました。",
+      "target": "っぽく",
+      "en": "Lately I've become forgetful; maybe it's my age.",
+      "zh": "最近可能是上了年紀，變得很健忘。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Written っぽい after most words (子どもっぽい, 白っぽい, 安っぽい). After a verb stem it means 'prone to' (忘れっぽい, 怒りっぽい)."
+  },
+  {
+    "id": "n2-v-0100",
+    "zh": [
+      "（比較的）一方、比較…",
+      "（建議）最好…"
+    ],
+    "ex": {
+      "ja": "電車より、バスで行ったほうが早いですよ。",
+      "furigana": "{電車|でんしゃ}より、バスで{行|い}ったほうが{早|はや}いですよ。",
+      "target": "ほう",
+      "en": "It's quicker to go by bus than by train.",
+      "zh": "比起搭電車，搭公車去比較快喔。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 1,
+    "en": [
+      "side, one (in comparisons)",
+      "it is better to ... (〜ほうがいい)"
+    ],
+    "note": "The imported glosses belong to 報 (ほう, 'news'); the list means the comparison word ほう (方): AよりBのほうが, 〜たほうがいい. Same word as N3 方 (ほう)."
+  },
+  {
+    "id": "n2-v-0101",
+    "zh": [
+      "好像…",
+      "像…一樣"
+    ],
+    "ex": {
+      "ja": "鈴木さんは今日、具合が悪いみたいで、会社を休んでいます。",
+      "furigana": "{鈴木|すずき}さんは{今日|きょう}、{具合|ぐあい}が{悪|わる}いみたいで、{会社|かいしゃ}を{休|やす}んでいます。",
+      "target": "みたい",
+      "en": "Suzuki seems to be unwell today and is off work.",
+      "zh": "鈴木今天好像身體不舒服，請假沒來上班。"
+    },
+    "tags": [
+      "basic"
+    ],
+    "freq": 1,
+    "note": "Casual equivalent of 〜ようだ; also 'like': 夢みたいな話 (a story like a dream)."
+  },
+  {
+    "id": "n2-v-0102",
+    "zh": [
+      "以…為對象的",
+      "針對…、適合…的"
+    ],
+    "ex": {
+      "ja": "この携帯は、お年寄り向けに文字が大きくなっています。",
+      "furigana": "この{携帯|けいたい}は、お{年寄|としよ}り{向|む}けに{文字|もじ}が{大|おお}きくなっています。",
+      "target": "向け",
+      "en": "This phone has large text, since it's made for older people.",
+      "zh": "這款手機是針對年長者設計的，字體比較大。"
+    },
+    "tags": [
+      "describing",
+      "society"
+    ],
+    "freq": 1,
+    "note": "〜向け = made or intended for a target group (子ども向けの番組); compare 〜向き = suited to (a program that happens to suit children)."
+  },
+  {
+    "id": "n2-v-0103",
+    "zh": [
+      "（計算人數的量詞）…名、…位",
+      "有名的…"
+    ],
+    "ex": {
+      "ja": "説明会には、50名の学生が参加しました。",
+      "furigana": "{説明|せつめい}{会|かい}には、50{名|めい}の{学生|がくせい}が{参加|さんか}しました。",
+      "target": "名",
+      "en": "Fifty students attended the information session.",
+      "zh": "說明會有五十名學生參加。"
+    },
+    "tags": [
+      "numbers",
+      "people"
+    ],
+    "freq": 1,
+    "note": "A polite, formal counter for people used in reservations and announcements; 〜人 is the everyday one. As a prefix 名〜 means 'famous, great' (名作, 名医)."
+  },
+  {
+    "id": "n2-v-0104",
+    "zh": [
+      "擁有…（的人）",
+      "耐用、持久"
+    ],
+    "ex": {
+      "ja": "うちの父は力持ちで、重い荷物も一人で運んでしまいます。",
+      "furigana": "うちの{父|ちち}は{力|ちから}{持|も}ちで、{重|おも}い{荷物|にもつ}も{一人|ひとり}で{運|はこ}んでしまいます。",
+      "target": "持ち",
+      "en": "My dad is really strong; he carries heavy luggage all by himself.",
+      "zh": "我爸力氣很大，再重的行李都能一個人搬走。"
+    },
+    "tags": [
+      "people",
+      "describing"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0105",
+    "zh": [
+      "（計算題目的量詞）題"
+    ],
+    "ex": {
+      "ja": "試験は全部で50問あり、時間は60分です。",
+      "furigana": "{試験|しけん}は{全部|ぜんぶ}で50{問|もん}あり、{時間|じかん}は60{分|ぷん}です。",
+      "target": "問",
+      "en": "The exam has fifty questions in all, and you get sixty minutes.",
+      "zh": "考試總共五十題，時間是六十分鐘。"
+    },
+    "tags": [
+      "school",
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0106",
+    "zh": [
+      "（計算夜晚的量詞）…夜、…晚"
+    ],
+    "ex": {
+      "ja": "このドラマは、三夜連続で放送されます。",
+      "furigana": "このドラマは、{三|さん}{夜|や}{連続|れんぞく}で{放送|ほうそう}されます。",
+      "target": "夜",
+      "en": "This drama will air on three nights in a row.",
+      "zh": "這部連續劇將連續三晚播出。"
+    },
+    "tags": [
+      "time",
+      "numbers"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0107",
+    "zh": [
+      "（表示複數）…們",
+      "（表示大概）…等"
+    ],
+    "ex": {
+      "ja": "彼らは、このプロジェクトのために海外から来ました。",
+      "furigana": "{彼|かれ}らは、このプロジェクトのために{海外|かいがい}から{来|き}ました。",
+      "target": "ら",
+      "en": "They came from abroad for this project.",
+      "zh": "他們是為了這個計畫從海外來的。"
+    },
+    "tags": [
+      "basic",
+      "people"
+    ],
+    "freq": 1,
+    "note": "Plainer than 〜たち; not used for people you show respect to (use 〜方: 先生方)."
+  },
+  {
+    "id": "n2-v-0108",
+    "zh": [
+      "…式、…風格",
+      "（技藝的）…流派"
+    ],
+    "ex": {
+      "ja": "料理は、本に書いてあるとおりではなく、自分流に作るのが好きです。",
+      "furigana": "{料理|りょうり}は、{本|ほん}に{書|か}いてあるとおりではなく、{自分|じぶん}{流|りゅう}に{作|つく}るのが{好|す}きです。",
+      "target": "流",
+      "en": "I like to cook my own way rather than exactly as the book says.",
+      "zh": "做菜時，我喜歡用自己的方式，而不是完全照書上寫的做。"
+    },
+    "tags": [
+      "abstract",
+      "culture"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0109",
+    "zh": [
+      "…費",
+      "費用"
+    ],
+    "ex": {
+      "ja": "3000円以上買うと、送料が無料になります。",
+      "furigana": "3000{円|えん}{以上|いじょう}{買|か}うと、{送|そう}{料|りょう}が{無料|むりょう}になります。",
+      "target": "料",
+      "en": "If you spend 3,000 yen or more, shipping is free.",
+      "zh": "購物滿三千日圓就免運費。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1,
+    "note": "〜料 is a fee for a service or use (送料, 入場料, 授業料); 〜費 is money spent on something (生活費, 交通費); 〜代 is a charge for goods or use (電気代)."
+  },
+  {
+    "id": "n2-v-0110",
+    "zh": [
+      "…領土、…屬地"
+    ],
+    "ex": {
+      "ja": "この島は、昔フランス領でした。",
+      "furigana": "この{島|しま}は、{昔|むかし}フランス{領|りょう}でした。",
+      "target": "領",
+      "en": "This island used to be French territory.",
+      "zh": "這座島以前是法國的屬地。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0111",
+    "zh": [
+      "…力、…能力"
+    ],
+    "ex": {
+      "ja": "最近、集中力が続かなくて困っています。",
+      "furigana": "{最近|さいきん}、{集中|しゅうちゅう}{力|りょく}が{続|つづ}かなくて{困|こま}っています。",
+      "target": "力",
+      "en": "Lately I've been having trouble staying focused.",
+      "zh": "最近專注力總是無法持久，真傷腦筋。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0112",
+    "zh": [
+      "…論",
+      "理論、主張"
+    ],
+    "ex": {
+      "ja": "それは一般論にすぎず、すべての人に当てはまるわけではありません。",
+      "furigana": "それは{一般|いっぱん}{論|ろん}にすぎず、すべての{人|ひと}に{当|あ}てはまるわけではありません。",
+      "target": "論",
+      "en": "That's just a generalization; it doesn't apply to everyone.",
+      "zh": "那只不過是一般論，並不適用於所有人。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0113",
+    "zh": [
+      "（計算鳥、兔的量詞）隻"
+    ],
+    "ex": {
+      "ja": "庭の木に、小さな鳥が2羽止まっています。",
+      "furigana": "{庭|にわ}の{木|き}に、{小|ちい}さな{鳥|とり}が2{羽|わ}{止|と}まっています。",
+      "target": "羽",
+      "en": "Two small birds are perched in the tree in the garden.",
+      "zh": "院子的樹上停著兩隻小鳥。"
+    },
+    "tags": [
+      "animals",
+      "numbers"
+    ],
+    "freq": 2,
+    "note": "Sound changes: 三羽 さんば (also さんわ), 六羽 ろっぱ, 十羽 じっぱ."
+  },
+  {
+    "id": "n2-v-0114",
+    "zh": [
+      "點子、主意",
+      "構想"
+    ],
+    "ex": {
+      "ja": "会議で出たアイデアを、来週までにまとめておいてください。",
+      "furigana": "{会議|かいぎ}で{出|で}たアイデアを、{来週|らいしゅう}までにまとめておいてください。",
+      "target": "アイデア",
+      "en": "Please put together the ideas that came up in the meeting by next week.",
+      "zh": "請在下週前把會議中提出的點子整理好。"
+    },
+    "tags": [
+      "work",
+      "abstract"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-0115",
+    "zh": [
+      "含糊、不明確",
+      "模稜兩可"
+    ],
+    "ex": {
+      "ja": "彼の返事はあいまいで、来るのか来ないのか分かりません。",
+      "furigana": "{彼|かれ}の{返事|へんじ}はあいまいで、{来|く}るのか{来|こ}ないのか{分|わ}かりません。",
+      "target": "あいまい",
+      "en": "His answer was vague, so I can't tell whether he's coming or not.",
+      "zh": "他的回答很含糊，不知道他到底來不來。"
+    },
+    "tags": [
+      "describing",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "Written 曖昧 in kanji, but it just means vague or unclear (あいまいな返事, 記憶があいまい), not the romantic 'ambiguous relationship' sense the word often has in Chinese."
+  },
+  {
+    "id": "n2-v-0116",
+    "zh": [
+      "搧（風）",
+      "用扇子搧"
+    ],
+    "ex": {
+      "ja": "暑かったので、うちわで顔を扇ぎました。",
+      "furigana": "{暑|あつ}かったので、うちわで{顔|かお}を{扇|あお}ぎました。",
+      "target": "扇ぎました",
+      "en": "It was hot, so I fanned my face with a hand fan.",
+      "zh": "因為很熱，我拿扇子搧了搧臉。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 3,
+    "note": "Often written in kana (あおぐ); do not confuse with 仰ぐ (あおぐ, to look up at)."
+  },
+  {
+    "id": "n2-v-0117",
+    "zh": [
+      "蒼白",
+      "青白色"
+    ],
+    "ex": {
+      "ja": "顔が青白いけど、大丈夫？少し休んだほうがいいよ。",
+      "furigana": "{顔|かお}が{青白|あおじろ}いけど、{大丈夫|だいじょうぶ}？{少|すこ}し{休|やす}んだほうがいいよ。",
+      "target": "青白い",
+      "en": "You look pale. Are you OK? You should rest a little.",
+      "zh": "你臉色好蒼白，還好嗎？最好休息一下喔。"
+    },
+    "tags": [
+      "describing",
+      "health"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-0118",
+    "zh": [
+      "傻眼、目瞪口呆",
+      "（對離譜的事）無言、受不了"
+    ],
+    "ex": {
+      "ja": "何度注意しても遅刻する彼には、本当に呆れました。",
+      "furigana": "{何度|なんど}{注意|ちゅうい}しても{遅刻|ちこく}する{彼|かれ}には、{本当|ほんとう}に{呆|あき}れました。",
+      "target": "呆れました",
+      "en": "He keeps coming in late no matter how many times he's warned; I'm just speechless.",
+      "zh": "不管提醒幾次他還是遲到，真讓我傻眼。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Not 'dull or stupid' (Chinese 呆): it is the speechless, fed-up feeling at something absurd or shameless (呆れて物が言えない)."
+  },
+  {
+    "id": "n2-v-0119",
+    "zh": [
+      "重音、聲調",
+      "口音"
+    ],
+    "ex": {
+      "ja": "日本語には、アクセントによって意味が変わる言葉があります。",
+      "furigana": "{日本語|にほんご}には、アクセントによって{意味|いみ}が{変|か}わる{言葉|ことば}があります。",
+      "target": "アクセント",
+      "en": "In Japanese, some words change meaning depending on the pitch accent.",
+      "zh": "日語中有些詞會因為重音不同而改變意思。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-0120",
+    "zh": [
+      "哈欠",
+      "打哈欠"
+    ],
+    "ex": {
+      "ja": "会議中に、思わずあくびが出てしまいました。",
+      "furigana": "{会議|かいぎ}{中|ちゅう}に、{思|おも}わずあくびが{出|で}てしまいました。",
+      "target": "あくび",
+      "en": "I couldn't help yawning during the meeting.",
+      "zh": "開會時，我忍不住打了個哈欠。"
+    },
+    "tags": [
+      "body",
+      "daily"
+    ],
+    "freq": 2
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n2-g-064",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜をめぐって／〜をめぐる",
+    "formation": "N + をめぐって（は）／をめぐり／N + をめぐる + N",
+    "meaning": {
+      "en": "over; concerning (a dispute or debate)",
+      "zhHant": "圍繞著…；就…（展開爭論）"
+    },
+    "explanation": {
+      "en": "をめぐって names the issue that people argue, debate or compete over: 新しい空港の建設をめぐって、住民の意見が分かれている ('Residents are divided over the construction of the new airport'). The second half usually involves several parties: 議論する, 争う, 対立する, 意見が分かれる, 問題になる. Before a noun use をめぐる (遺産をめぐる争い), and in writing をめぐり is also common.",
+      "zhHant": "「をめぐって」提出人們爭論、討論或競爭的焦點：「新しい空港の建設をめぐって、住民の意見が分かれている」（圍繞新機場的興建，居民意見分歧）。後半句通常涉及多方，常接「議論する」「争う」「対立する」「意見が分かれる」「問題になる」。修飾名詞時用「をめぐる」（「遺産をめぐる争い」），書面上也常用「をめぐり」。"
+    },
+    "notes": {
+      "en": "Unlike について ('about'), をめぐって implies debate or conflict among several people, so it doesn't fit simply talking, writing or thinking about something (✗ 日本の文化をめぐってレポートを書いた → について). It is formal and very common in news reports and headlines. Chinese 圍繞… is a close match, but Chinese uses it more broadly, so check that there really is a dispute.",
+      "zhHant": "和「について」（關於）不同，「をめぐって」暗示多方之間的爭論或對立，所以不能用在單純的說、寫、想（✗「日本の文化をめぐってレポートを書いた」→「について」）。語氣正式，在新聞報導和標題中非常常見。中文的『圍繞…』很接近，但中文的用法比較廣，使用時要確認是否真的有爭議。"
+    },
+    "keys": ["をめぐ(って|る|り)"],
+    "examples": [
+      {
+        "ja": "新しいゴミ処理場の建設をめぐって、住民の意見が分かれています。",
+        "furigana": "{新|あたら}しいゴミ{処理場|しょりじょう}の{建設|けんせつ}をめぐって、{住民|じゅうみん}の{意見|いけん}が{分|わ}かれています。",
+        "en": "Residents are divided over the construction of a new waste-treatment plant.",
+        "zhHant": "圍繞新垃圾處理場的興建，居民的意見分歧。"
+      },
+      {
+        "ja": "父が残した土地をめぐって、兄弟が争うことになってしまいました。",
+        "furigana": "{父|ちち}が{残|のこ}した{土地|とち}をめぐって、{兄弟|きょうだい}が{争|あらそ}うことになってしまいました。",
+        "en": "My brothers and I ended up fighting over the land our father left us.",
+        "zhHant": "我們兄弟最後為了父親留下的土地起了爭執。"
+      },
+      {
+        "ja": "会議では、来年度の予算をめぐる議論が夜まで続きました。",
+        "furigana": "{会議|かいぎ}では、{来年度|らいねんど}の{予算|よさん}をめぐる{議論|ぎろん}が{夜|よる}まで{続|つづ}きました。",
+        "en": "At the meeting, the debate over next year's budget went on into the night.",
+        "zhHant": "會議上，關於明年度預算的爭論一直持續到晚上。"
+      },
+      {
+        "ja": "この問題をめぐっては、専門家の間でもさまざまな意見があります。",
+        "furigana": "この{問題|もんだい}をめぐっては、{専門家|せんもんか}の{間|あいだ}でもさまざまな{意見|いけん}があります。",
+        "en": "Even among experts, opinions on this issue vary widely.",
+        "zhHant": "針對這個問題，連專家之間也有各種不同的意見。"
+      }
+    ],
+    "similar": ["n3-g-043", "n4-g-078", "n3-g-103"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "新しい練習方法（　）、監督と選手の意見が対立している。",
+        "furigana": "{新|あたら}しい{練習|れんしゅう}{方法|ほうほう}（　）、{監督|かんとく}と{選手|せんしゅ}の{意見|いけん}が{対立|たいりつ}している。",
+        "options": ["にかけては", "をめぐって", "にとって", "にしてみれば"],
+        "answer": 1,
+        "en": "The coach and the players are at odds over the new training method.",
+        "zhHant": "圍繞新的練習方法，教練和選手的意見對立。"
+      },
+      {
+        "kind": "form",
+        "ja": "給料の引き上げを（　）話し合いは、結局まとまらなかった。",
+        "furigana": "{給料|きゅうりょう}の{引|ひ}き{上|あ}げを（　）{話|はな}し{合|あ}いは、{結局|けっきょく}まとまらなかった。",
+        "options": ["めぐって", "めぐる", "めぐり", "めぐれ"],
+        "answer": 1,
+        "en": "The talks over a pay raise ended without an agreement.",
+        "zhHant": "關於調漲薪水的協商，最後還是沒有達成共識。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{観光客|かんこうきゃく}の{増加|ぞうか}",
+        "pieces": ["を", "めぐる", "トラブルが", "{各地|かくち}で"],
+        "suffix": "{起|お}きています。",
+        "en": "Trouble over the growing number of tourists is breaking out in many places.",
+        "zhHant": "各地都發生了因觀光客增加而引起的糾紛。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-065",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜ときたら",
+    "formation": "N + ときたら",
+    "meaning": {
+      "en": "when it comes to … (complaining)",
+      "zhHant": "說到…（真是讓人受不了）"
+    },
+    "explanation": {
+      "en": "ときたら picks out a person or thing close to the speaker as the topic in order to complain about it: うちの息子ときたら、毎日ゲームばかりしている ('My son, honestly—all he does is play games every day'). The second half expresses dissatisfaction, exasperation or disbelief. It is typically used about family members, colleagues, neighbours or one's own belongings.",
+      "zhHant": "「ときたら」把說話者身邊的人或事物提出來當話題，為的是抱怨：「うちの息子ときたら、毎日ゲームばかりしている」（說到我兒子啊，每天只會打電動）。後半句表達不滿、無奈或難以置信。通常用在家人、同事、鄰居或自己的東西上。"
+    },
+    "notes": {
+      "en": "It is almost always negative and strictly conversational, so it is not used for praise or in formal writing, and using it about a superior in front of others can sound disrespectful. Compare ったら (this lesson), which is lighter and can be affectionate, and N3 というと／といえば, which brings up a topic neutrally. Chinese 說到…真是… or 我們家那個…啊 captures the tone.",
+      "zhHant": "幾乎都是負面的，而且只用於口語，不用於稱讚，也不用於正式文章；在別人面前這樣說上司可能顯得不敬。請和本課的「ったら」比較，「ったら」語氣較輕，也能帶點親暱；N3 的「というと／といえば」則只是中性地提起話題。中文的『說到…真是…』或『我們家那個…啊』很能表現這種語氣。"
+    },
+    "keys": ["ときたら"],
+    "examples": [
+      {
+        "ja": "うちの夫ときたら、休みの日は一日中テレビの前から動きません。",
+        "furigana": "うちの{夫|おっと}ときたら、{休|やす}みの{日|ひ}は{一日中|いちにちじゅう}テレビの{前|まえ}から{動|うご}きません。",
+        "en": "My husband, honestly—on his days off he doesn't budge from the TV all day.",
+        "zhHant": "說到我老公啊，放假的時候一整天都待在電視前面不動。"
+      },
+      {
+        "ja": "このパソコンときたら、買ってまだ一年なのに、もう三回も故障しています。",
+        "furigana": "このパソコンときたら、{買|か}ってまだ{一年|いちねん}なのに、もう{三回|さんかい}も{故障|こしょう}しています。",
+        "en": "This computer, I swear—it's barely a year old and it's already broken down three times.",
+        "zhHant": "說到這台電腦，才買一年，就已經壞了三次。"
+      },
+      {
+        "ja": "隣の部屋の学生ときたら、毎晩遅くまで大きな音で音楽を聞いているんですよ。",
+        "furigana": "{隣|となり}の{部屋|へや}の{学生|がくせい}ときたら、{毎晩|まいばん}{遅|おそ}くまで{大|おお}きな{音|おと}で{音楽|おんがく}を{聞|き}いているんですよ。",
+        "en": "The student next door, honestly—he plays loud music until late every night.",
+        "zhHant": "說到隔壁房間的學生啊，每天晚上都大聲放音樂到很晚。"
+      },
+      {
+        "ja": "「田中君、また遅刻？」「まったく、あいつときたら、何度注意しても直らないんだ。」",
+        "furigana": "「{田中|たなか}{君|くん}、また{遅刻|ちこく}？」「まったく、あいつときたら、{何度|なんど}{注意|ちゅうい}しても{直|なお}らないんだ。」",
+        "en": "'Tanaka's late again?' 'Honestly, that guy—no matter how many times I warn him, he never changes.'",
+        "zhHant": "「田中又遲到了？」「真是的，那傢伙啊，不管提醒他幾次都改不過來。」"
+      }
+    ],
+    "similar": ["n2-g-069", "n3-g-052", "n3-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "うちの犬（　）、食べることしか考えていないんです。",
+        "furigana": "うちの{犬|いぬ}（　）、{食|た}べることしか{考|かんが}えていないんです。",
+        "options": ["にかけては", "ときたら", "をめぐって", "からいうと"],
+        "answer": 1,
+        "en": "Our dog, honestly—all he ever thinks about is eating.",
+        "zhHant": "說到我們家的狗啊，腦子裡只有吃。"
+      },
+      {
+        "kind": "form",
+        "ja": "うちの課長ときたら、（　）。",
+        "furigana": "うちの{課長|かちょう}ときたら、（　）。",
+        "options": ["{部下|ぶか}の{話|はなし}を{最後|さいご}まで{聞|き}いたことがない", "いつも{部下|ぶか}の{相談|そうだん}に{親切|しんせつ}に{乗|の}ってくれる", "{来週|らいしゅう}{大阪|おおさか}に{出張|しゅっちょう}する{予定|よてい}だ", "{背|せ}が{高|たか}くて{声|こえ}が{低|ひく}い"],
+        "answer": 0,
+        "en": "Our section chief, honestly—he has never once listened to his staff all the way to the end.",
+        "zhHant": "說到我們課長啊，從來沒有把部下的話聽完過。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "うちの{息子|むすこ}",
+        "pieces": ["ときたら", "{部屋|へや}を", "{片付|かたづ}けろと", "{言|い}っても"],
+        "suffix": "{全然|ぜんぜん}{聞|き}かないんです。",
+        "en": "My son, honestly—even when I tell him to tidy his room, he doesn't listen at all.",
+        "zhHant": "說到我兒子啊，叫他整理房間，他完全不聽。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-066",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜はともかく（として）",
+    "formation": "N + はともかく（として）／〜か（どうか）+ はともかく",
+    "meaning": {
+      "en": "setting aside; never mind …",
+      "zhHant": "姑且不論…；…先不說"
+    },
+    "explanation": {
+      "en": "はともかく sets one point aside as less important for now in order to focus on another: 見た目はともかく、味はいい ('Never mind how it looks, it tastes good'). It often compares two aspects of the same thing and puts the weight on the second. After a question clause it means 'regardless of whether': 勝てるかどうかはともかく、全力でやろう.",
+      "zhHant": "「はともかく」把某一點暫時當作次要的擱在一邊，好把重點放在另一點上：「見た目はともかく、味はいい」（外觀先不說，味道很好）。常用來比較同一件事物的兩個方面，重點在後面那一點。接疑問句時表示『不管是不是…』：「勝てるかどうかはともかく、全力でやろう」。"
+    },
+    "notes": {
+      "en": "Compare N3 はもちろん, which includes the first item as obvious ('not to mention'), whereas はともかく sets it aside. はさておき (this lesson) is more about moving on to the main topic, and は別として treats something as an exception. On its own, ともかく is an adverb meaning 'anyway' (ともかく行ってみよう); the pattern is neutral in register, and Chinese 姑且不論… or …先不說 is a close match.",
+      "zhHant": "請和 N3 的「はもちろん」比較：「はもちろん」把前項當作理所當然地包含進去（『…就不用說了』），「はともかく」則是把前項擱在一邊。本課的「はさておき」重點在轉入正題，「は別として」則是把某事當作例外。單獨使用的「ともかく」是副詞，意思是『總之、不管怎樣』（「ともかく行ってみよう」）；這個句型語氣中性，中文的『姑且不論…』或『…先不說』很接近。"
+    },
+    "keys": ["はともかく"],
+    "examples": [
+      {
+        "ja": "この店は見た目はともかく、料理の味は確かです。",
+        "furigana": "この{店|みせ}は{見|み}た{目|め}はともかく、{料理|りょうり}の{味|あじ}は{確|たし}かです。",
+        "en": "Never mind how this place looks—the food is reliably good.",
+        "zhHant": "這家店的外觀先不說，料理的味道是有保證的。"
+      },
+      {
+        "ja": "値段はともかくとして、このデザインはちょっと好きになれません。",
+        "furigana": "{値段|ねだん}はともかくとして、このデザインはちょっと{好|す}きになれません。",
+        "en": "Price aside, I just can't bring myself to like this design.",
+        "zhHant": "價格姑且不論，這個設計我實在不太喜歡。"
+      },
+      {
+        "ja": "勝てるかどうかはともかく、最後まで全力でやりましょう。",
+        "furigana": "{勝|か}てるかどうかはともかく、{最後|さいご}まで{全力|ぜんりょく}でやりましょう。",
+        "en": "Whether or not we can win, let's give it everything to the end.",
+        "zhHant": "先不管能不能贏，我們都全力拚到最後吧。"
+      },
+      {
+        "ja": "ほかの人はともかく、あなただけはこの計画に賛成してくれると思っていました。",
+        "furigana": "ほかの{人|ひと}はともかく、あなただけはこの{計画|けいかく}に{賛成|さんせい}してくれると{思|おも}っていました。",
+        "en": "Never mind the others—I thought that you, at least, would support this plan.",
+        "zhHant": "別人先不說，我以為至少你會贊成這個計畫。"
+      }
+    ],
+    "similar": ["n2-g-067", "n2-g-068", "n3-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "デザイン（　）、このかばんは軽くて使いやすい。",
+        "furigana": "デザイン（　）、このかばんは{軽|かる}くて{使|つか}いやすい。",
+        "options": ["はともかく", "をめぐって", "にかけては", "ときたら"],
+        "answer": 0,
+        "en": "Never mind the design—this bag is light and easy to use.",
+        "zhHant": "設計先不說，這個包包又輕又好用。"
+      },
+      {
+        "kind": "form",
+        "ja": "行ける（　）はともかく、一応その日は予定を空けておきます。",
+        "furigana": "{行|い}ける（　）はともかく、{一応|いちおう}その{日|ひ}は{予定|よてい}を{空|あ}けておきます。",
+        "options": ["ことか", "ように", "かどうか", "ために"],
+        "answer": 2,
+        "en": "Whether or not I can go, I'll keep that day free just in case.",
+        "zhHant": "先不管去不去得成，那天我還是會先把時間空出來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{上手|じょうず}",
+        "pieces": ["か", "{下手|へた}か", "はともかく", "{一度|いちど}"],
+        "suffix": "やってみることが{大事|だいじ}です。",
+        "en": "Whether you're good at it or not, the important thing is to give it a try.",
+        "zhHant": "先不管擅不擅長，試著做一次才是最重要的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-067",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜はさておき",
+    "formation": "N + はさておき（それはさておき）",
+    "meaning": {
+      "en": "setting aside (let us move on to …)",
+      "zhHant": "暫且不談…；…先擱在一邊"
+    },
+    "explanation": {
+      "en": "はさておき puts a topic aside for the moment in order to move on to what matters more: 冗談はさておき、本題に入りましょう ('Joking aside, let's get down to business'). At the start of a sentence, それはさておき means 'be that as it may' or 'anyway' and changes the subject. It is common in speeches, meetings and essays.",
+      "zhHant": "「はさておき」把某個話題暫時放在一邊，好轉到更重要的事情上：「冗談はさておき、本題に入りましょう」（玩笑話先不說，我們進入正題吧）。放在句首的「それはさておき」意思是『這個先不談、言歸正傳』，用來轉換話題。常見於演講、會議和文章。"
+    },
+    "notes": {
+      "en": "It is close to はともかく, but はさておき signals more clearly that the speaker is dropping one topic and turning to another or to the main point, and it sounds a bit more formal. 何はさておき is a set phrase meaning 'before anything else', so it puts that thing first rather than aside. Chinese 閒話少說 or 這個先不談 fits the common uses.",
+      "zhHant": "和「はともかく」很接近，但「はさておき」更明確地表示說話者要放下一個話題，轉到另一個話題或正題上，語氣也稍微正式。「何はさておき」是固定說法，意思是『不管怎樣，首先…』，是把那件事放在第一位，而不是擱在一邊。中文的『閒話少說』或『這個先不談』很適合常見的用法。"
+    },
+    "keys": ["はさておき"],
+    "examples": [
+      {
+        "ja": "冗談はさておき、そろそろ本題に入りましょう。",
+        "furigana": "{冗談|じょうだん}はさておき、そろそろ{本題|ほんだい}に{入|はい}りましょう。",
+        "en": "Joking aside, let's get down to business.",
+        "zhHant": "玩笑話先不說，我們差不多該進入正題了。"
+      },
+      {
+        "ja": "細かい点はさておき、まずは全体の流れを確認しましょう。",
+        "furigana": "{細|こま}かい{点|てん}はさておき、まずは{全体|ぜんたい}の{流|なが}れを{確認|かくにん}しましょう。",
+        "en": "Let's put the details aside and first check the overall flow.",
+        "zhHant": "細節先擱在一邊，我們先確認整體的流程吧。"
+      },
+      {
+        "ja": "費用の問題はさておき、この計画に賛成する人はどのくらいいるでしょうか。",
+        "furigana": "{費用|ひよう}の{問題|もんだい}はさておき、この{計画|けいかく}に{賛成|さんせい}する{人|ひと}はどのくらいいるでしょうか。",
+        "en": "Leaving the question of cost aside, how many people would actually support this plan?",
+        "zhHant": "費用的問題暫且不談，到底有多少人會贊成這個計畫呢？"
+      },
+      {
+        "ja": "何はさておき、まずは無事に帰ってきてくれて本当によかったです。",
+        "furigana": "{何|なに}はさておき、まずは{無事|ぶじ}に{帰|かえ}ってきてくれて{本当|ほんとう}によかったです。",
+        "en": "Above all, I'm just so glad you came back safely.",
+        "zhHant": "不管怎樣，最重要的是你平安回來了，真是太好了。"
+      }
+    ],
+    "similar": ["n2-g-066", "n2-g-068"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "難しい話（　）、まずは乾杯しましょう。",
+        "furigana": "{難|むずか}しい{話|はなし}（　）、まずは{乾杯|かんぱい}しましょう。",
+        "options": ["に{至|いた}っては", "はさておき", "ときたら", "にかけては"],
+        "answer": 1,
+        "en": "Let's set the serious talk aside and start with a toast.",
+        "zhHant": "難懂的話先擱在一邊，我們先乾杯吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "この件の細かい話は（　）、まずは結論だけ聞かせてください。",
+        "furigana": "この{件|けん}の{細|こま}かい{話|はなし}は（　）、まずは{結論|けつろん}だけ{聞|き}かせてください。",
+        "options": ["さておく", "さておけ", "さておき", "さておかない"],
+        "answer": 2,
+        "en": "Leave the details of this matter aside for now—just tell me the conclusion first.",
+        "zhHant": "這件事的細節先不談，請先告訴我結論就好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{誰|だれ}が{悪|わる}いか",
+        "pieces": ["は", "さておき", "{問題|もんだい}を", "{解決|かいけつ}する"],
+        "suffix": "ことが{先|さき}です。",
+        "en": "Never mind who's to blame—solving the problem comes first.",
+        "zhHant": "誰對誰錯先不談，先解決問題才是最重要的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-068",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜は別として",
+    "formation": "N + は別として（も）／〜か（どうか）+ は別として",
+    "meaning": {
+      "en": "apart from; except for; leaving aside",
+      "zhHant": "除了…之外；…另當別論"
+    },
+    "explanation": {
+      "en": "は別として treats one item as an exception or a separate matter, and the rest of the sentence applies to everything else: 子どもは別として、大人は全員入場料が必要です ('Except for children, all adults must pay admission'). After a question clause it means 'regardless of whether': 好きか嫌いかは別として、一度は読んでおくべきだ.",
+      "zhHant": "「は別として」把某一項當作例外或另一回事，句子的其餘部分適用於其他所有的對象：「子どもは別として、大人は全員入場料が必要です」（除了小孩以外，大人都需要入場費）。接疑問句時表示『不管…』：「好きか嫌いかは別として、一度は読んでおくべきだ」。"
+    },
+    "notes": {
+      "en": "はともかく, はさておき and は別として can all set something aside, but は別として stresses that it is a special case outside the general statement, much like 'except for'. Compare を除いて (lesson 10), a more objective and formal 'except'; a common variant is は別にして. It is neutral in register, and Chinese …另當別論 or 除了…以外 is a close match.",
+      "zhHant": "「はともかく」「はさておき」「は別として」都能表示把某事擱在一邊，但「は別として」強調那是一般說法之外的特殊情況，接近『除了…以外』。請和第10課的「を除いて」比較，「を除いて」是更客觀、正式的『除了』；也常說成「は別にして」。語氣中性，中文的『…另當別論』或『除了…以外』很接近。"
+    },
+    "keys": ["は別(として|にして)"],
+    "examples": [
+      {
+        "ja": "子どもは別として、大人は全員入場料が必要です。",
+        "furigana": "{子|こ}どもは{別|べつ}として、{大人|おとな}は{全員|ぜんいん}{入場料|にゅうじょうりょう}が{必要|ひつよう}です。",
+        "en": "Except for children, every adult needs to pay the admission fee.",
+        "zhHant": "除了小孩以外，大人都需要付入場費。"
+      },
+      {
+        "ja": "好きか嫌いかは別として、この作家の作品は一度読んでおいたほうがいいですよ。",
+        "furigana": "{好|す}きか{嫌|きら}いかは{別|べつ}として、この{作家|さっか}の{作品|さくひん}は{一度|いちど}{読|よ}んでおいたほうがいいですよ。",
+        "en": "Whether you end up liking it or not, you should read something by this writer at least once.",
+        "zhHant": "不管喜不喜歡，這位作家的作品最好都讀一次。"
+      },
+      {
+        "ja": "週末は別として、平日はほとんど家で料理をしません。",
+        "furigana": "{週末|しゅうまつ}は{別|べつ}として、{平日|へいじつ}はほとんど{家|いえ}で{料理|りょうり}をしません。",
+        "en": "Weekends aside, I hardly ever cook at home on weekdays.",
+        "zhHant": "週末另當別論，平日我幾乎不在家做飯。"
+      },
+      {
+        "ja": "経験があるかどうかは別として、この仕事に興味はありますか。",
+        "furigana": "{経験|けいけん}があるかどうかは{別|べつ}として、この{仕事|しごと}に{興味|きょうみ}はありますか。",
+        "en": "Leaving aside whether you have experience, are you interested in this job?",
+        "zhHant": "先不管有沒有經驗，你對這份工作有興趣嗎？"
+      }
+    ],
+    "similar": ["n2-g-066", "n2-g-067", "n2-g-076"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "急ぎの用事（　）、夜九時以降は電話しないでください。",
+        "furigana": "{急|いそ}ぎの{用事|ようじ}（　）、{夜|よる}{九時|くじ}{以降|いこう}は{電話|でんわ}しないでください。",
+        "options": ["ときたら", "にかけては", "は{別|べつ}として", "をめぐって"],
+        "answer": 2,
+        "en": "Unless it's urgent, please don't call after 9 p.m.",
+        "zhHant": "除了急事以外，晚上九點以後請不要打電話。"
+      },
+      {
+        "kind": "form",
+        "ja": "料理が得意な母（　）、うちの家族はみんな料理が苦手です。",
+        "furigana": "{料理|りょうり}が{得意|とくい}な{母|はは}（　）、うちの{家族|かぞく}はみんな{料理|りょうり}が{苦手|にがて}です。",
+        "options": ["は{別|べつ}として", "からして", "にしたら", "に{至|いた}っては"],
+        "answer": 0,
+        "en": "Apart from my mother, who's a good cook, everyone in my family is bad at cooking.",
+        "zhHant": "除了很會做菜的媽媽以外，我們家每個人都不擅長做菜。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅前|えきまえ}の{一部|いちぶ}の{店|みせ}",
+        "pieces": ["は", "{別|べつ}として", "この{辺|へん}の", "{店|みせ}は"],
+        "suffix": "{夜|よる}{八時|はちじ}には{閉|し}まります。",
+        "en": "Apart from a few shops in front of the station, the shops around here close by 8 p.m.",
+        "zhHant": "除了車站前的少數幾家店以外，這一帶的店晚上八點就關門了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-069",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜ったら",
+    "formation": "N（人）+ ったら",
+    "meaning": {
+      "en": "(exasperated) speaking of …; honestly, …",
+      "zhHant": "（說到）…真是的；…你喔"
+    },
+    "explanation": {
+      "en": "ったら attaches to a person, often a family member or friend, and picks them out as the topic with mild exasperation, surprise or affectionate criticism: お母さんったら、また鍵を忘れてる ('Honestly, Mom's forgotten her keys again'). It can also be used when speaking to the person directly: もう、健太ったら！ It is very casual spoken language.",
+      "zhHant": "「ったら」接在人（多半是家人或朋友）後面，把他提出來當話題，帶有輕微的無奈、驚訝或親暱的責怪：「お母さんったら、また鍵を忘れてる」（媽媽真是的，又忘了帶鑰匙）。也可以直接對那個人說：「もう、健太ったら！」。屬於非常隨意的口語。"
+    },
+    "notes": {
+      "en": "Compare ときたら: ったら is lighter and often teasing or affectionate, while ときたら is a heavier complaint; ってば is a similar casual form. Don't confuse it with the conditional たら (行ったら) or with the ったら of insistence (行くったら行く, 'I said I'm going, and I'm going'). It is not used in writing or toward superiors; Chinese 真是的 or …你喔 matches the tone.",
+      "zhHant": "請和「ときたら」比較：「ったら」語氣較輕，常帶有調侃或親暱；「ときたら」則是比較重的抱怨；「ってば」是類似的口語說法。不要和條件的「たら」（「行ったら」）或表示堅持的「ったら」（「行くったら行く」：我說要去就是要去）搞混。不用於書面，也不對上司使用；中文的『真是的』或『…你喔』很接近。"
+    },
+    "keys": ["ったら"],
+    "examples": [
+      {
+        "ja": "姉ったら、また私の服を勝手に着て出かけたんです。",
+        "furigana": "{姉|あね}ったら、また{私|わたし}の{服|ふく}を{勝手|かって}に{着|き}て{出|で}かけたんです。",
+        "en": "My sister, honestly—she went out wearing my clothes without asking again.",
+        "zhHant": "我姊姊真是的，又擅自穿我的衣服出門了。"
+      },
+      {
+        "ja": "もう、お父さんったら、メガネならずっと頭の上にあるじゃない。",
+        "furigana": "もう、お{父|とう}さんったら、メガネならずっと{頭|あたま}の{上|うえ}にあるじゃない。",
+        "en": "Oh, Dad, honestly—your glasses have been on top of your head the whole time!",
+        "zhHant": "唉，爸你喔，眼鏡一直都在你頭上啊。"
+      },
+      {
+        "ja": "うちの猫ったら、新しいベッドを買ってあげたのに、箱の中でばかり寝ているんです。",
+        "furigana": "うちの{猫|ねこ}ったら、{新|あたら}しいベッドを{買|か}ってあげたのに、{箱|はこ}の{中|なか}でばかり{寝|ね}ているんです。",
+        "en": "Our cat, honestly—we bought her a new bed, but she only ever sleeps in a box.",
+        "zhHant": "我們家的貓真是的，特地買了新床給牠，牠卻老是睡在箱子裡。"
+      },
+      {
+        "ja": "健太ったら、こんな時間までどこへ行っちゃったのかしら。",
+        "furigana": "{健太|けんた}ったら、こんな{時間|じかん}までどこへ{行|い}っちゃったのかしら。",
+        "en": "Honestly, Kenta—where on earth has he got to at this hour?",
+        "zhHant": "健太真是的，這麼晚了到底跑去哪裡了？"
+      }
+    ],
+    "similar": ["n2-g-065", "n3-g-053", "n4-g-017"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "母（　）、また同じ話をしているよ。",
+        "furigana": "{母|はは}（　）、また{同|おな}じ{話|はなし}をしているよ。",
+        "options": ["っぽい", "ったら", "ったって", "っぱなし"],
+        "answer": 1,
+        "en": "Honestly, Mom's telling the same story again.",
+        "zhHant": "媽媽真是的，又在講同樣的事了。"
+      },
+      {
+        "kind": "form",
+        "ja": "まったく、うちの子（　）、宿題もしないで遊んでばかりいるんだから。",
+        "furigana": "まったく、うちの{子|こ}（　）、{宿題|しゅくだい}もしないで{遊|あそ}んでばかりいるんだから。",
+        "options": ["にかけては", "をめぐって", "ったら", "にしてみれば"],
+        "answer": 2,
+        "en": "Honestly, my kid—he does nothing but play and doesn't even do his homework.",
+        "zhHant": "真是的，我們家孩子喔，作業也不寫，整天只知道玩。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "うちの{夫|おっと}",
+        "pieces": ["ったら", "{自分|じぶん}の", "{誕生日|たんじょうび}", "まで"],
+        "suffix": "{忘|わす}れていたんですよ。",
+        "en": "My husband, honestly—he even forgot his own birthday.",
+        "zhHant": "我老公真是的，連自己的生日都忘了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-070",
+    "level": "N2",
+    "lesson": 9,
+    "pattern": "〜に至っては",
+    "formation": "N + に至っては（にいたっては）",
+    "meaning": {
+      "en": "as for (the most extreme case)",
+      "zhHant": "至於…（更是…）；甚至…"
+    },
+    "explanation": {
+      "en": "に至っては (read にいたっては) brings in the most extreme example after a general statement about a group of similar, usually bad, cases: この町はどの店も客が減っているが、駅前の店に至っては半分以下になった ('Every shop in town has lost customers, and the one by the station is down to less than half'). The first part describes the overall situation, and に至っては singles out the worst or most surprising case.",
+      "zhHant": "「に至っては」（讀作「にいたっては」）先敘述一群類似（多半是不好）的情況，再提出其中最極端的例子：「この町はどの店も客が減っているが、駅前の店に至っては半分以下になった」（這個小鎮每家店的客人都在減少，車站前那家店更是少到一半以下）。前半句說明整體情況，「に至っては」則挑出最嚴重或最令人驚訝的一個。"
+    },
+    "notes": {
+      "en": "It needs a context of several similar cases, so it cannot bring up a topic out of nowhere, and the extreme case is usually negative or shocking. Unlike ときたら, it is not a personal complaint but an objective, rather formal expression used in news, reports and serious conversation. Don't confuse it with に至るまで (lesson 17, 'all the way down to'); Chinese 至於…更是… or 甚至… is a close match.",
+      "zhHant": "前面需要先有幾個類似情況的脈絡，不能憑空提出話題，而且舉出的極端例子通常是負面或令人震驚的。和「ときたら」不同，它不是個人的抱怨，而是客觀、相當正式的說法，常見於新聞、報告和嚴肅的對話。不要和第17課的「に至るまで」（甚至到…）搞混；中文的『至於…更是…』或『甚至…』很接近。"
+    },
+    "keys": ["に至って(は)?"],
+    "examples": [
+      {
+        "ja": "今年はどの野菜も値段が上がっていて、キャベツに至っては去年の三倍もします。",
+        "furigana": "{今年|ことし}はどの{野菜|やさい}も{値段|ねだん}が{上|あ}がっていて、キャベツに{至|いた}っては{去年|きょねん}の{三倍|さんばい}もします。",
+        "en": "Every vegetable has gone up in price this year, and cabbage costs as much as three times what it did last year.",
+        "zhHant": "今年每種蔬菜都在漲價，高麗菜甚至是去年的三倍。"
+      },
+      {
+        "ja": "うちの課はみんな残業が多く、課長に至っては先月一日も休んでいません。",
+        "furigana": "うちの{課|か}はみんな{残業|ざんぎょう}が{多|おお}く、{課長|かちょう}に{至|いた}っては{先月|せんげつ}{一日|いちにち}も{休|やす}んでいません。",
+        "en": "Everyone in our section works a lot of overtime, and the section chief didn't take a single day off last month.",
+        "zhHant": "我們課每個人都經常加班，課長甚至上個月一天都沒休息。"
+      },
+      {
+        "ja": "この地域では若い人が減り続けており、北部の村に至っては住民の半分以上が七十歳を超えています。",
+        "furigana": "この{地域|ちいき}では{若|わか}い{人|ひと}が{減|へ}り{続|つづ}けており、{北部|ほくぶ}の{村|むら}に{至|いた}っては{住民|じゅうみん}の{半分|はんぶん}{以上|いじょう}が{七十歳|ななじゅっさい}を{超|こ}えています。",
+        "en": "The number of young people in this region keeps falling, and in the villages in the north, more than half the residents are over seventy.",
+        "zhHant": "這個地區的年輕人持續減少，北部的村子甚至有一半以上的居民超過七十歲。"
+      },
+      {
+        "ja": "うちの家族はみんな機械に弱く、父に至っては携帯電話でメールを送ることさえできません。",
+        "furigana": "うちの{家族|かぞく}はみんな{機械|きかい}に{弱|よわ}く、{父|ちち}に{至|いた}っては{携帯|けいたい}{電話|でんわ}でメールを{送|おく}ることさえできません。",
+        "en": "Everyone in my family is hopeless with gadgets, and my father can't even send a text from his phone.",
+        "zhHant": "我們家每個人都不太會用機器，爸爸甚至連用手機傳訊息都不會。"
+      }
+    ],
+    "similar": ["n2-g-129", "n2-g-028", "n2-g-065"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このクラスは宿題を忘れる学生が多く、田中君（　）、今月は一度も出していない。",
+        "furigana": "このクラスは{宿題|しゅくだい}を{忘|わす}れる{学生|がくせい}が{多|おお}く、{田中|たなか}{君|くん}（　）、{今月|こんげつ}は{一度|いちど}も{出|だ}していない。",
+        "options": ["をめぐって", "にかけては", "からいうと", "に{至|いた}っては"],
+        "answer": 3,
+        "en": "Many students in this class forget their homework, and Tanaka hasn't handed it in even once this month.",
+        "zhHant": "這個班很多學生忘記交作業，田中更是這個月一次都沒交過。"
+      },
+      {
+        "kind": "form",
+        "ja": "最近は全国的に雨が少なく、西の地方（　）三か月も雨が降っていないそうだ。",
+        "furigana": "{最近|さいきん}は{全国的|ぜんこくてき}に{雨|あめ}が{少|すく}なく、{西|にし}の{地方|ちほう}（　）{三|さん}か{月|げつ}も{雨|あめ}が{降|ふ}っていないそうだ。",
+        "options": ["にとって", "をめぐって", "に{至|いた}っては", "に{対|たい}して"],
+        "answer": 2,
+        "en": "There has been little rain across the country lately, and in the western region it reportedly hasn't rained for three whole months.",
+        "zhHant": "最近全國各地都很少下雨，西部地區甚至已經三個月沒下雨了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄弟|きょうだい}はみんな{朝|あさ}が{苦手|にがて}で、",
+        "pieces": ["{一番|いちばん}{下|した}の", "{弟|おとうと}", "に{至|いた}っては", "{昼|ひる}まで"],
+        "suffix": "{寝|ね}ています。",
+        "en": "All my brothers are bad at getting up in the morning, and the youngest sleeps until noon.",
+        "zhHant": "我們兄弟都不擅長早起，最小的弟弟更是睡到中午。"
+      }
+    ]
+  }
+]

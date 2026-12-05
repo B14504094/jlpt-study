@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n2-g-092",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜ざるを得ない",
+    "formation": "Vない形（ないを取る）+ ざるを得ない（する → せざるを得ない）",
+    "meaning": {
+      "en": "have no choice but to …; be forced to …",
+      "zhHant": "不得不…；只好…"
+    },
+    "explanation": {
+      "en": "ざるを得ない says you are forced to do something you would rather not do, because the situation leaves no alternative: 雨なので、試合は中止せざるを得ない ('With this rain, we have no choice but to call off the game'). ざる is an old negative form, so the phrase literally means 'cannot get by without doing'. Attach it to the ない-stem (the ない-form minus ない): 行かざる, 認めざる; する becomes せざるを得ない and 来る becomes 来ざる (こざる) を得ない.",
+      "zhHant": "「ざるを得ない」表示因為情況所逼、沒有其他選擇，只好去做自己其實不太想做的事：「雨なので、試合は中止せざるを得ない」（因為下雨，比賽不得不取消）。「ざる」是古語的否定形，所以字面意思是『不能不做』。接在動詞「ない」形去掉「ない」的形式後面：「行かざる」「認めざる」；「する」要變成「せざるを得ない」，「来る」則是「来ざる（こざる）を得ない」。"
+    },
+    "notes": {
+      "en": "It is formal and slightly stiff, typical of news, business and careful speech; in casual talk people say しかない or なきゃいけない instead. Unlike なければならない (a plain obligation), it stresses reluctance: you would not do it if you had a choice. Don't confuse it with ずにはいられない (N3), an inner urge you can't hold back (笑わずにはいられない), not outside pressure. Watch the forms: ✗ しざるを得ない → せざるを得ない, and 得 is read え here.",
+      "zhHant": "語氣正式、略顯生硬，多見於新聞、商務場合和正式談話；日常對話一般說「しかない」或「なきゃいけない」。和單純表示義務的「なければならない」不同，它強調『心不甘情不願』：如果有選擇就不會這麼做。不要和 N3 的「ずにはいられない」混淆，後者是內心忍不住的衝動（「笑わずにはいられない」），不是外在壓力。注意形式：✗「しざるを得ない」→「せざるを得ない」，「得」在這裡唸「え」。"
+    },
+    "keys": ["ざるを得"],
+    "examples": [
+      {
+        "ja": "台風が近づいているため、明日のイベントは中止せざるを得ません。",
+        "furigana": "{台風|たいふう}が{近|ちか}づいているため、{明日|あした}のイベントは{中止|ちゅうし}せざるを{得|え}ません。",
+        "en": "With a typhoon approaching, we have no choice but to cancel tomorrow's event.",
+        "zhHant": "因為颱風逼近，明天的活動不得不取消。"
+      },
+      {
+        "ja": "部長に直接頼まれたら、引き受けざるを得ないだろう。",
+        "furigana": "{部長|ぶちょう}に{直接|ちょくせつ}{頼|たの}まれたら、{引|ひ}き{受|う}けざるを{得|え}ないだろう。",
+        "en": "If the department manager asks me directly, I'll have no choice but to take it on.",
+        "zhHant": "如果是部長直接拜託，我恐怕不得不接下來。"
+      },
+      {
+        "ja": "材料費が上がり続けているので、来月から値段を上げざるを得ない状況です。",
+        "furigana": "{材料費|ざいりょうひ}が{上|あ}がり{続|つづ}けているので、{来月|らいげつ}から{値段|ねだん}を{上|あ}げざるを{得|え}ない{状況|じょうきょう}です。",
+        "en": "Material costs keep rising, so we have no choice but to raise our prices from next month.",
+        "zhHant": "材料費持續上漲，我們不得不從下個月開始漲價。"
+      },
+      {
+        "ja": "これだけ反対意見が多くては、計画を見直さざるを得ないでしょう。",
+        "furigana": "これだけ{反対|はんたい}{意見|いけん}が{多|おお}くては、{計画|けいかく}を{見直|みなお}さざるを{得|え}ないでしょう。",
+        "en": "With this many objections, we will probably have to rethink the plan.",
+        "zhHant": "反對意見這麼多，恐怕不得不重新檢討計畫了。"
+      }
+    ],
+    "similar": ["n2-g-093", "n3-g-063", "n3-g-115", "n5-g-046", "n3-g-032"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ひどい風邪をひいたため、楽しみにしていた旅行をキャンセル（　）ざるを得なかった。",
+        "furigana": "ひどい{風邪|かぜ}をひいたため、{楽|たの}しみにしていた{旅行|りょこう}をキャンセル（　）ざるを{得|え}なかった。",
+        "options": ["し", "する", "さ", "せ"],
+        "answer": 3,
+        "en": "I caught a bad cold, so I had no choice but to cancel the trip I'd been looking forward to.",
+        "zhHant": "因為得了重感冒，不得不取消期待已久的旅行。"
+      },
+      {
+        "kind": "form",
+        "ja": "最終電車に乗り遅れたので、タクシーで（　）ざるを得なかった。",
+        "furigana": "{最終|さいしゅう}{電車|でんしゃ}に{乗|の}り{遅|おく}れたので、タクシーで（　）ざるを{得|え}なかった。",
+        "options": ["{帰|かえ}り", "{帰|かえ}る", "{帰|かえ}ら", "{帰|かえ}れ"],
+        "answer": 2,
+        "en": "I missed the last train, so I had no choice but to go home by taxi.",
+        "zhHant": "沒趕上末班電車，只好搭計程車回家。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{予算|よさん}が{足|た}りないので、",
+        "pieces": ["{計画|けいかく}の", "{内容|ないよう}を", "{変更|へんこう}せ", "ざるを"],
+        "suffix": "{得|え}ません。",
+        "en": "The budget isn't enough, so we have no choice but to change the content of the plan.",
+        "zhHant": "預算不夠，我們不得不變更計畫的內容。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-093",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜ほかない／〜よりほかない",
+    "formation": "V辞書形 + ほか（は）ない／よりほか（は）ない",
+    "meaning": {
+      "en": "there is nothing to do but …; can only …",
+      "zhHant": "只好…；只能…；除了…之外別無他法"
+    },
+    "explanation": {
+      "en": "ほかない says that one course of action is the only one left, so you accept it: 雨がやまないから、家で待つほかない ('The rain won't stop, so there's nothing for it but to wait at home'). ほか means 'other', so the phrase literally says 'there is no other (way)'. Attach it to the dictionary form; よりほかない ('nothing other than …') and ほかはない are slightly more emphatic, and the polite form is ほかありません.",
+      "zhHant": "「ほかない」表示只剩下這一個辦法，只好接受：「雨がやまないから、家で待つほかない」（雨一直不停，只好在家等了）。「ほか」是『其他』的意思，所以字面上是『沒有其他（辦法）』。接在動詞辭書形後面；「よりほかない」（除了…之外沒有）和「ほかはない」語氣稍強，禮貌形是「ほかありません」。"
+    },
+    "notes": {
+      "en": "It means the same as しかない (N3) but sounds more formal and resigned; in everyday conversation しかない is far more common. Compare ざるを得ない: ざるを得ない stresses being forced into something against your will, while ほかない stresses that there is simply no other option. Only the dictionary form comes before it (✗ 歩きほかない).",
+      "zhHant": "意思和 N3 的「しかない」相同，但聽起來比較正式，帶有『認命』的語感；日常對話中「しかない」常用得多。和「ざるを得ない」比較：「ざるを得ない」強調被迫去做違背意願的事，「ほかない」則強調除此之外根本沒有別的辦法。前面只能接動詞辭書形（✗「歩きほかない」）。"
+    },
+    "keys": ["(より)?ほか(は)?(ない|なかった|ありません)"],
+    "examples": [
+      {
+        "ja": "最終バスが出てしまったので、歩いて帰るほかない。",
+        "furigana": "{最終|さいしゅう}バスが{出|で}てしまったので、{歩|ある}いて{帰|かえ}るほかない。",
+        "en": "The last bus has already left, so I have no choice but to walk home.",
+        "zhHant": "末班公車已經開走了，只好走路回家了。"
+      },
+      {
+        "ja": "誰も手伝ってくれないなら、自分でやるよりほかありません。",
+        "furigana": "{誰|だれ}も{手伝|てつだ}ってくれないなら、{自分|じぶん}でやるよりほかありません。",
+        "en": "If nobody will help, there's nothing for it but to do it myself.",
+        "zhHant": "如果沒有人肯幫忙，就只能自己做了。"
+      },
+      {
+        "ja": "薬で治らない以上、手術を受けるほかはないと医者に言われた。",
+        "furigana": "{薬|くすり}で{治|なお}らない{以上|いじょう}、{手術|しゅじゅつ}を{受|う}けるほかはないと{医者|いしゃ}に{言|い}われた。",
+        "en": "The doctor told me that since medicine won't cure it, there's no option but to have surgery.",
+        "zhHant": "醫生說，既然吃藥治不好，就只能動手術了。"
+      },
+      {
+        "ja": "会社が決めたことなので、納得できなくても従うほかなかった。",
+        "furigana": "{会社|かいしゃ}が{決|き}めたことなので、{納得|なっとく}できなくても{従|したが}うほかなかった。",
+        "en": "It was the company's decision, so even though I wasn't convinced, I had no choice but to go along with it.",
+        "zhHant": "因為是公司決定的事，就算無法認同也只能服從。"
+      }
+    ],
+    "similar": ["n3-g-063", "n2-g-092", "n2-g-097"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "頼れる人がいないので、自分で（　）ほかない。",
+        "furigana": "{頼|たよ}れる{人|ひと}がいないので、{自分|じぶん}で（　）ほかない。",
+        "options": ["{調|しら}べる", "{調|しら}べて", "{調|しら}べ", "{調|しら}べない"],
+        "answer": 0,
+        "en": "There's no one I can rely on, so I have no choice but to look into it myself.",
+        "zhHant": "沒有可以依靠的人，只好自己查了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "バスも電車も止まっていたので、会社まで歩く（　）ほかなかった。",
+        "furigana": "バスも{電車|でんしゃ}も{止|と}まっていたので、{会社|かいしゃ}まで{歩|ある}く（　）ほかなかった。",
+        "options": ["から", "より", "まで", "ほど"],
+        "answer": 1,
+        "en": "The buses and trains had all stopped, so I had no choice but to walk to the office.",
+        "zhHant": "公車和電車都停駛了，只好走路去公司。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "ここまで{来|き}たら、",
+        "pieces": ["{最後|さいご}まで", "やる", "より", "ほか"],
+        "suffix": "ない。",
+        "en": "Having come this far, there's nothing to do but see it through to the end.",
+        "zhHant": "都已經走到這一步了，只能做到最後了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-094",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜に越したことはない",
+    "formation": "V辞書形・Vない形／い形容詞〜い／な形容詞語幹・N + に越したことはない",
+    "meaning": {
+      "en": "it's best to …; nothing beats …; … is always better",
+      "zhHant": "最好是…；…再好不過；…總是比較好"
+    },
+    "explanation": {
+      "en": "に越したことはない literally says 'nothing goes beyond (越す) this', so it states what is obviously best or safest, as common sense: 早く行くに越したことはない ('It's best to get there early'). It attaches to the dictionary or ない-form of a verb, an い-adjective, or a な-adjective stem or noun (安全に越したことはない). It is often followed by が or けど, admitting that the ideal is not always possible: 貯金は多いに越したことはないが….",
+      "zhHant": "「に越したことはない」字面意思是『沒有比這更好的（「越す」＝超過）』，用來表示按常理來說這樣最好、最保險：「早く行くに越したことはない」（早點去總是比較好）。前面接動詞辭書形或「ない」形、「い」形容詞，或「な」形容詞語幹、名詞（「安全に越したことはない」）。後面常接「が」或「けど」，承認理想狀況不一定做得到：「貯金は多いに越したことはないが…」。"
+    },
+    "notes": {
+      "en": "It sounds like a general rule rather than personal advice: ほうがいい (N4) tells someone what to do, while に越したことはない says what is ideal in general, often implying 'but it isn't essential'. に限る (N2) is the speaker's own firm view that X is the best (暑い日は冷たいビールに限る); に越したことはない is common sense. Neutral to slightly formal, used in both conversation and writing. 越 is read こ here.",
+      "zhHant": "它聽起來像一般常理，而不是針對個人的建議：N4 的「ほうがいい」是在告訴對方該怎麼做，「に越したことはない」則是說一般而言這樣最理想，常隱含『但也不是非這樣不可』。N2 的「に限る」是說話者個人認定『…最好』（「暑い日は冷たいビールに限る」），「に越したことはない」則是常識性的判斷。語氣中性偏正式，口語、書面都能用。「越」在這裡唸「こ」。"
+    },
+    "keys": ["に越したこと"],
+    "examples": [
+      {
+        "ja": "面接の日は、少し早めに会場に着くに越したことはありません。",
+        "furigana": "{面接|めんせつ}の{日|ひ}は、{少|すこ}し{早|はや}めに{会場|かいじょう}に{着|つ}くに{越|こ}したことはありません。",
+        "en": "On the day of an interview, it's always best to arrive at the venue a little early.",
+        "zhHant": "面試當天，最好稍微提早到會場。"
+      },
+      {
+        "ja": "家を買うなら駅から近いに越したことはないが、その分値段も高くなる。",
+        "furigana": "{家|いえ}を{買|か}うなら{駅|えき}から{近|ちか}いに{越|こ}したことはないが、その{分|ぶん}{値段|ねだん}も{高|たか}くなる。",
+        "en": "If you're buying a house, closer to the station is always better, but the price goes up accordingly.",
+        "zhHant": "買房子的話，離車站近當然最好，但價格也會相對變高。"
+      },
+      {
+        "ja": "大きな地震はいつ来るかわからないので、用心に越したことはありません。",
+        "furigana": "{大|おお}きな{地震|じしん}はいつ{来|く}るかわからないので、{用心|ようじん}に{越|こ}したことはありません。",
+        "en": "No one knows when a big earthquake will come, so you can't be too careful.",
+        "zhHant": "大地震不知道什麼時候會來，小心為上。"
+      },
+      {
+        "ja": "給料は高いに越したことはないけど、それより人間関係のいい職場で働きたい。",
+        "furigana": "{給料|きゅうりょう}は{高|たか}いに{越|こ}したことはないけど、それより{人間|にんげん}{関係|かんけい}のいい{職場|しょくば}で{働|はたら}きたい。",
+        "en": "Of course a higher salary is better, but more than that, I want to work somewhere people get along.",
+        "zhHant": "薪水當然是越高越好，但我更想在人際關係良好的職場工作。"
+      }
+    ],
+    "similar": ["n4-g-022", "n2-g-022", "n3-g-035"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "旅行の荷物は（　）に越したことはない。",
+        "furigana": "{旅行|りょこう}の{荷物|にもつ}は（　）に{越|こ}したことはない。",
+        "options": ["{軽|かる}く", "{軽|かる}い", "{軽|かる}くて", "{軽|かる}かった"],
+        "answer": 1,
+        "en": "When you travel, the lighter your luggage, the better.",
+        "zhHant": "旅行的行李越輕越好。"
+      },
+      {
+        "kind": "form",
+        "ja": "お金はある（　）が、なくても幸せに暮らしている人はたくさんいる。",
+        "furigana": "お{金|かね}はある（　）が、なくても{幸|しあわ}せに{暮|く}らしている{人|ひと}はたくさんいる。",
+        "options": ["までもない", "ほかない", "に{越|こ}したことはない", "ざるを{得|え}ない"],
+        "answer": 2,
+        "en": "Having money is of course better, but plenty of people live happily without it.",
+        "zhHant": "有錢當然最好，但沒有錢也過得很幸福的人多得是。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{地震|じしん}に{備|そな}えて、{水|みず}や{食料|しょくりょう}は",
+        "pieces": ["{多|おお}めに", "{用意|ようい}して", "おくに", "{越|こ}した"],
+        "suffix": "ことはない。",
+        "en": "To prepare for earthquakes, it's best to keep plenty of water and food on hand.",
+        "zhHant": "為了防範地震，水和糧食最好多準備一些。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-095",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜てはいられない",
+    "formation": "Vて形 + はいられない（口語：〜ちゃいられない／〜じゃいられない）",
+    "meaning": {
+      "en": "can't afford to keep …; can't just go on …",
+      "zhHant": "不能再…下去；哪能一直…"
+    },
+    "explanation": {
+      "en": "てはいられない says the situation is too urgent or serious to stay in your current state any longer: もう泣いてはいられない ('I can't go on crying'). It is built from ている ('be doing') with the potential いられる in the negative, and は adds emphasis. Typical partners are いつまでも, のんびり, じっと and 黙って, and verbs like 待つ, 休む, 遊ぶ and 落ち込む.",
+      "zhHant": "「てはいられない」表示情況緊迫或嚴重，不能再維持目前的狀態：「もう泣いてはいられない」（不能再哭下去了）。由「ている」（正在…）加上可能形「いられる」的否定形構成，中間的「は」加強語氣。常和「いつまでも」「のんびり」「じっと」「黙って」，以及「待つ」「休む」「遊ぶ」「落ち込む」等動詞一起用。"
+    },
+    "notes": {
+      "en": "Don't mix it up with ずにはいられない (N3), which goes the other way: 笑わずにはいられない means you can't stop yourself from laughing, while 笑ってはいられない means the situation is no laughing matter. It is not a prohibition like てはいけない (N5). Used in both speech and writing; in casual speech it shrinks to ちゃいられない／じゃいられない.",
+      "zhHant": "不要和 N3 的「ずにはいられない」混淆，兩者方向相反：「笑わずにはいられない」是忍不住要笑，「笑ってはいられない」是情況嚴重、笑不出來了。它也不是 N5「てはいけない」那種禁止。口語、書面都能用，輕鬆的口語中會縮成「ちゃいられない」「じゃいられない」。"
+    },
+    "keys": ["[てで]はいられ", "[ちじ]ゃいられ"],
+    "examples": [
+      {
+        "ja": "試験まであと一週間だから、もう遊んではいられない。",
+        "furigana": "{試験|しけん}まであと{一週間|いっしゅうかん}だから、もう{遊|あそ}んではいられない。",
+        "en": "There's only a week until the exam, so I can't afford to fool around anymore.",
+        "zhHant": "離考試只剩一個星期，不能再玩了。"
+      },
+      {
+        "ja": "ライバル会社が次々に新製品を出しているので、今の売り上げに満足してはいられません。",
+        "furigana": "ライバル{会社|がいしゃ}が{次々|つぎつぎ}に{新|しん}{製品|せいひん}を{出|だ}しているので、{今|いま}の{売|う}り{上|あ}げに{満足|まんぞく}してはいられません。",
+        "en": "Rival companies are releasing new products one after another, so we can't just sit back, satisfied with our current sales.",
+        "zhHant": "競爭對手接連推出新產品，我們不能滿足於現在的業績。"
+      },
+      {
+        "ja": "子どもが熱を出したと学校から連絡があり、じっとしてはいられなかった。",
+        "furigana": "{子|こ}どもが{熱|ねつ}を{出|だ}したと{学校|がっこう}から{連絡|れんらく}があり、じっとしてはいられなかった。",
+        "en": "When the school called to say my child had a fever, I couldn't just sit still.",
+        "zhHant": "學校打電話來說孩子發燒了，我根本坐不住。"
+      },
+      {
+        "ja": "一度失敗したからといって、いつまでも落ち込んではいられないよ。",
+        "furigana": "{一度|いちど}{失敗|しっぱい}したからといって、いつまでも{落|お}ち{込|こ}んではいられないよ。",
+        "en": "You can't stay down forever just because you failed once.",
+        "zhHant": "不能因為失敗過一次，就一直消沉下去啊。"
+      }
+    ],
+    "similar": ["n3-g-115", "n5-g-042", "n3-g-032"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "締め切りは明日なので、今夜はゆっくり（　）はいられない。",
+        "furigana": "{締|し}め{切|き}りは{明日|あした}なので、{今夜|こんや}はゆっくり（　）はいられない。",
+        "options": ["{寝|ね}る", "{寝|ね}", "{寝|ね}て", "{寝|ね}た"],
+        "answer": 2,
+        "en": "The deadline is tomorrow, so I can't afford a good night's sleep tonight.",
+        "zhHant": "明天就是截止日，今晚沒辦法好好睡了。"
+      },
+      {
+        "kind": "form",
+        "ja": "来週は大事な試合だから、もっと練習しないと。のんびり（　）よ。",
+        "furigana": "{来週|らいしゅう}は{大事|だいじ}な{試合|しあい}だから、もっと{練習|れんしゅう}しないと。のんびり（　）よ。",
+        "options": ["せずにはいられない", "してはいられない", "するに{越|こ}したことはない", "せざるを{得|え}ない"],
+        "answer": 1,
+        "en": "The big game is next week, so we need to practice more. We can't afford to take it easy.",
+        "zhHant": "下星期有重要的比賽，得多練習才行。不能再悠哉下去了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あんなにひどいことを{言|い}われたら、",
+        "pieces": ["{私|わたし}だって", "{黙|だま}って", "はいられ", "ない"],
+        "suffix": "よ。",
+        "en": "If someone said something that awful to me, even I couldn't just keep quiet.",
+        "zhHant": "被說了那麼過分的話，就算是我也不會默不作聲啊。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-096",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜までもない",
+    "formation": "V辞書形 + までもない（までもなく）",
+    "meaning": {
+      "en": "there's no need to …; it goes without saying",
+      "zhHant": "不必…；用不著…；不用說"
+    },
+    "explanation": {
+      "en": "までもない says an action is unnecessary because the matter is obvious, simple or minor: わざわざ行くまでもない ('There's no need to go all the way there'). Attach it to the dictionary form. The set phrases 言うまでもない ('it goes without saying') and 言うまでもなく ('needless to say') are very common in speeches and writing, and 〜までもなく can link to the rest of a sentence.",
+      "zhHant": "「までもない」表示事情很明顯、很簡單或不嚴重，所以沒必要做某件事：「わざわざ行くまでもない」（用不著特地跑一趟）。接在動詞辭書形後面。固定說法「言うまでもない」（不用說）和「言うまでもなく」（不用說，…）在演講和文章中非常常見；「〜までもなく」也可以接後面的句子。"
+    },
+    "notes": {
+      "en": "Compare ことはない (N3): ことはない reassures someone that they don't have to do something (心配することはない), while までもない says doing it would be overdoing it, because the answer is already clear. なくてもいい (N5) is the neutral everyday 'don't have to'. までもない is a bit formal; in conversation it often comes with わざわざ. Only the dictionary form goes before it.",
+      "zhHant": "和 N3 的「ことはない」比較：「ことはない」是安慰對方不必做某事（「心配することはない」），「までもない」則是說答案已經很明顯，做了反而多此一舉。N5 的「なくてもいい」是日常中性的『不必』。「までもない」語氣稍正式，口語中常和「わざわざ」一起用。前面只接動詞辭書形。"
+    },
+    "keys": ["までも(な|あり)"],
+    "examples": [
+      {
+        "ja": "その程度の修理なら、わざわざ専門の人に頼むまでもありません。",
+        "furigana": "その{程度|ていど}の{修理|しゅうり}なら、わざわざ{専門|せんもん}の{人|ひと}に{頼|たの}むまでもありません。",
+        "en": "For a repair that small, there's no need to call in a professional.",
+        "zhHant": "那種程度的修理，用不著特地找專業人士。"
+      },
+      {
+        "ja": "健康のために睡眠が大切なことは、言うまでもない。",
+        "furigana": "{健康|けんこう}のために{睡眠|すいみん}が{大切|たいせつ}なことは、{言|い}うまでもない。",
+        "en": "It goes without saying that sleep is important for your health.",
+        "zhHant": "睡眠對健康很重要，這一點不用多說。"
+      },
+      {
+        "ja": "言うまでもなく、この計画の成功には皆さんの協力が必要です。",
+        "furigana": "{言|い}うまでもなく、この{計画|けいかく}の{成功|せいこう}には{皆|みな}さんの{協力|きょうりょく}が{必要|ひつよう}です。",
+        "en": "Needless to say, the success of this project depends on everyone's cooperation.",
+        "zhHant": "不用說，這個計畫要成功，需要各位的協助。"
+      },
+      {
+        "ja": "このくらいのけがなら、病院に行くまでもないんじゃない？",
+        "furigana": "このくらいのけがなら、{病院|びょういん}に{行|い}くまでもないんじゃない？",
+        "en": "For a scrape like this, you don't really need to go to the hospital, do you?",
+        "zhHant": "這點小傷，用不著去醫院吧？"
+      }
+    ],
+    "similar": ["n3-g-033", "n5-g-045", "n2-g-097"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "駅はすぐそこなので、タクシーを（　）までもない。",
+        "furigana": "{駅|えき}はすぐそこなので、タクシーを（　）までもない。",
+        "options": ["{呼|よ}ぶ", "{呼|よ}ばない", "{呼|よ}んで", "{呼|よ}び"],
+        "answer": 0,
+        "en": "The station is right there, so there's no need to call a taxi.",
+        "zhHant": "車站就在那裡，用不著叫計程車。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもでも知っていることだから、わざわざ説明する（　）。",
+        "furigana": "{子|こ}どもでも{知|し}っていることだから、わざわざ{説明|せつめい}する（　）。",
+        "options": ["ほかない", "に{越|こ}したことはない", "ざるを{得|え}ない", "までもない"],
+        "answer": 3,
+        "en": "Even children know that, so there's no need to go out of your way to explain it.",
+        "zhHant": "連小孩都知道，用不著特地說明。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{程度|ていど}の{雨|あめ}なら、",
+        "pieces": ["{試合|しあい}を", "{中止|ちゅうし}", "する", "までも"],
+        "suffix": "ないだろう。",
+        "en": "With rain this light, there's probably no need to call off the game.",
+        "zhHant": "這種程度的雨，應該用不著取消比賽吧。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-097",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜までだ／〜までのことだ",
+    "formation": "V辞書形 + までだ（までのことだ）〔決心〕／Vた形 + までだ（までのことだ）〔只是〕",
+    "meaning": {
+      "en": "(I'll) just …; (I) merely …, nothing more",
+      "zhHant": "大不了就…；只不過是…而已"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. After the dictionary form it shows calm resolve: if one plan fails, you will simply do something else, and that's that: バスがなければ、歩くまでだ ('If there's no bus, I'll just walk'). After the た-form it plays down what you did, saying there was no special reason behind it: 聞かれたから答えたまでです ('I only answered because I was asked'). までのことだ is a slightly more emphatic version of both.",
+      "zhHant": "這個句型有兩種用法。接動詞辭書形時，表示從容的決心：這個辦法不行，就換另一個，如此而已：「バスがなければ、歩くまでだ」（沒有公車的話，大不了走路）。接「た」形時，表示自己只是做了某件事，沒有其他特別的用意：「聞かれたから答えたまでです」（只是因為被問了才回答而已）。「までのことだ」是兩種用法都適用、語氣稍強的說法。"
+    },
+    "notes": {
+      "en": "The dictionary-form use often follows a condition (〜ても, 〜なら, 〜たら) and sounds determined, almost carefree, while ほかない sounds resigned. The た-form use is a modest or defensive reply, as in 当然のことをしたまでです ('I only did what anyone would'). Both sound a little stiff and grown-up; in casual speech people say 〜ばいい or 〜ただけ. Don't confuse it with までに ('by' a deadline).",
+      "zhHant": "辭書形的用法常接在「〜ても」「〜なら」「〜たら」等條件之後，語氣堅定、甚至有點灑脫；相對地，「ほかない」帶有無奈的感覺。「た」形的用法多用於謙虛或辯解的回答，例如「当然のことをしたまでです」（我只是做了該做的事）。兩者都稍顯生硬、成熟，輕鬆的口語中多說「〜ばいい」或「〜ただけ」。不要和表示期限的「までに」搞混。"
+    },
+    "keys": ["まで(のこと)?(だ|です)"],
+    "examples": [
+      {
+        "ja": "今年の試験に落ちたら、また来年受けるまでだ。",
+        "furigana": "{今年|ことし}の{試験|しけん}に{落|お}ちたら、また{来年|らいねん}{受|う}けるまでだ。",
+        "en": "If I fail this year's exam, I'll just take it again next year.",
+        "zhHant": "如果今年的考試沒考上，大不了明年再考。"
+      },
+      {
+        "ja": "反対する人がいても、正しいと思うならやるまでのことだ。",
+        "furigana": "{反対|はんたい}する{人|ひと}がいても、{正|ただ}しいと{思|おも}うならやるまでのことだ。",
+        "en": "Even if some people are against it, if I think it's right, I'll simply go ahead and do it.",
+        "zhHant": "就算有人反對，只要認為是對的，去做就是了。"
+      },
+      {
+        "ja": "お礼なんていりませんよ。自分の仕事をしたまでですから。",
+        "furigana": "お{礼|れい}なんていりませんよ。{自分|じぶん}の{仕事|しごと}をしたまでですから。",
+        "en": "There's no need to thank me. I was only doing my job.",
+        "zhHant": "不用謝我啦，我只是做了自己的工作而已。"
+      },
+      {
+        "ja": "怒っているわけではありません。事実を言ったまでのことです。",
+        "furigana": "{怒|おこ}っているわけではありません。{事実|じじつ}を{言|い}ったまでのことです。",
+        "en": "I'm not angry. I was merely stating the facts.",
+        "zhHant": "我不是在生氣，只是陳述事實而已。"
+      }
+    ],
+    "similar": ["n2-g-093", "n2-g-096", "n2-g-029"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "明日も電車が動かないなら、歩いて会社に（　）までだ。",
+        "furigana": "{明日|あした}も{電車|でんしゃ}が{動|うご}かないなら、{歩|ある}いて{会社|かいしゃ}に（　）までだ。",
+        "options": ["{行|い}った", "{行|い}こう", "{行|い}け", "{行|い}く"],
+        "answer": 3,
+        "en": "If the trains still aren't running tomorrow, I'll just walk to work.",
+        "zhHant": "如果明天電車還是不通，大不了走路去公司。"
+      },
+      {
+        "kind": "form",
+        "ja": "お礼を言われるようなことはしていません。昨日は、上司に頼まれた仕事を（　）までです。",
+        "furigana": "お{礼|れい}を{言|い}われるようなことはしていません。{昨日|きのう}は、{上司|じょうし}に{頼|たの}まれた{仕事|しごと}を（　）までです。",
+        "options": ["やる", "やった", "やろう", "やって"],
+        "answer": 1,
+        "en": "I didn't do anything worth thanking me for. Yesterday I simply did the work my boss asked me to do.",
+        "zhHant": "我沒做什麼值得道謝的事。昨天只是做了上司交代的工作而已。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{誰|だれ}も{手伝|てつだ}ってくれないなら、",
+        "pieces": ["{一人|ひとり}で", "やる", "まで", "のこと"],
+        "suffix": "だ。",
+        "en": "If no one will help me, I'll just do it on my own.",
+        "zhHant": "如果沒有人肯幫忙，我自己一個人做就是了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-098",
+    "level": "N2",
+    "lesson": 13,
+    "pattern": "〜ねばならない",
+    "formation": "Vない形（ないを取る）+ ねばならない（する → せねばならない）",
+    "meaning": {
+      "en": "must; have to (written, formal)",
+      "zhHant": "必須…；非…不可（書面語）"
+    },
+    "explanation": {
+      "en": "ねば is the old written form of なければ, so ねばならない means the same as なければならない: 約束は守らねばならない ('Promises must be kept'). Attach it to the ない-stem (守ら, 変え, 行か); する becomes せねばならない and 来る becomes 来ねば (こねば). You will meet it in speeches, editorials, essays and official statements; ねばならぬ is an even older, more solemn version.",
+      "zhHant": "「ねば」是「なければ」的古典書面形式，所以「ねばならない」和「なければならない」意思相同：「約束は守らねばならない」（承諾必須遵守）。接在動詞「ない」形去掉「ない」的形式後面（「守ら」「変え」「行か」）；「する」要變成「せねばならない」，「来る」則是「来ねば（こねば）」。常見於演講、社論、評論文章和正式聲明，「ねばならぬ」是更古老、更莊重的說法。"
+    },
+    "notes": {
+      "en": "It sounds stiff, serious or determined, so in ordinary conversation use なければならない or なきゃ. People sometimes use it alone, half-jokingly, to sound resolute: そろそろ帰らねば ('I really must be going'). The classic mistake is ✗ しねばならない; the correct form is せねばならない. Compare べきだ (N3), which says what is right or proper rather than what is required.",
+      "zhHant": "語氣生硬、嚴肅或帶有決心，日常對話請用「なければならない」或「なきゃ」。有時也會單獨用，半開玩笑地表現決心：「そろそろ帰らねば」（我差不多該回去了）。最常見的錯誤是 ✗「しねばならない」，正確的是「せねばならない」。和 N3 的「べきだ」比較：「べきだ」表示道理上應該，「ねばならない」表示必須。"
+    },
+    "keys": ["ねば"],
+    "examples": [
+      {
+        "ja": "環境を守るために、私たち一人一人が生活を見直さねばならない。",
+        "furigana": "{環境|かんきょう}を{守|まも}るために、{私|わたし}たち{一人|ひとり}{一人|ひとり}が{生活|せいかつ}を{見直|みなお}さねばならない。",
+        "en": "To protect the environment, each one of us must rethink the way we live.",
+        "zhHant": "為了保護環境，我們每個人都必須重新檢視自己的生活方式。"
+      },
+      {
+        "ja": "政府は、若い人たちが安心して子どもを育てられる社会を作らねばならない。",
+        "furigana": "{政府|せいふ}は、{若|わか}い{人|ひと}たちが{安心|あんしん}して{子|こ}どもを{育|そだ}てられる{社会|しゃかい}を{作|つく}らねばならない。",
+        "en": "The government must build a society where young people can raise children without worry.",
+        "zhHant": "政府必須打造一個讓年輕人能安心養育孩子的社會。"
+      },
+      {
+        "ja": "この問題は、今すぐにでも解決せねばならないのではないか。",
+        "furigana": "この{問題|もんだい}は、{今|いま}すぐにでも{解決|かいけつ}せねばならないのではないか。",
+        "en": "Isn't this a problem that must be solved right away?",
+        "zhHant": "這個問題，難道不是必須立刻解決嗎？"
+      },
+      {
+        "ja": "もうこんな時間か。そろそろ帰らねば。",
+        "furigana": "もうこんな{時間|じかん}か。そろそろ{帰|かえ}らねば。",
+        "en": "Is it that late already? I really must be heading home.",
+        "zhHant": "已經這麼晚了啊，我差不多該回去了。"
+      }
+    ],
+    "similar": ["n5-g-046", "n3-g-066", "n4-g-103"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "期限までに報告書を提出（　）ねばならない。",
+        "furigana": "{期限|きげん}までに{報告書|ほうこくしょ}を{提出|ていしゅつ}（　）ねばならない。",
+        "options": ["し", "せ", "する", "さ"],
+        "answer": 1,
+        "en": "The report must be submitted by the deadline.",
+        "zhHant": "報告書必須在期限前提交。"
+      },
+      {
+        "kind": "form",
+        "ja": "どんなに苦しくても、約束は（　）ねばならない。",
+        "furigana": "どんなに{苦|くる}しくても、{約束|やくそく}は（　）ねばならない。",
+        "options": ["{守|まも}ら", "{守|まも}る", "{守|まも}り", "{守|まも}れ"],
+        "answer": 0,
+        "en": "No matter how hard it is, a promise must be kept.",
+        "zhHant": "不管多麼辛苦，承諾都必須遵守。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{未来|みらい}の{子|こ}どもたちのために、",
+        "pieces": ["{美|うつく}しい", "{自然|しぜん}を", "{残|のこ}さ", "ねば"],
+        "suffix": "ならない。",
+        "en": "We must preserve the beauty of nature for the children of the future.",
+        "zhHant": "為了未來的孩子們，我們必須留下美麗的大自然。"
+      }
+    ]
+  }
+]

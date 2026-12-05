@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n2-g-057",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜からすると／〜からすれば",
+    "formation": "N + からすると／からすれば（からしたら）",
+    "meaning": {
+      "en": "from the standpoint of; judging from",
+      "zhHant": "從…的立場來看；從…來判斷"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. After a person or group, it looks at something from their standpoint: 子どもからすると、大人のルールは不思議に見える ('From a child's point of view, adults' rules seem strange'). After a piece of evidence, it gives the basis for a guess: あの話し方からすると、彼は関西の人だろう ('Judging from the way he talks, he must be from Kansai'); the second half is then だろう, ようだ, らしい or に違いない.",
+      "zhHant": "這個句型有兩種用法。接人或團體時，表示站在他們的立場看事情：「子どもからすると、大人のルールは不思議に見える」（從小孩的角度來看，大人的規矩很奇怪）。接某個線索時，表示推測的根據：「あの話し方からすると、彼は関西の人だろう」（從他的說話方式來判斷，應該是關西人吧）；這時後半句常接「だろう」「ようだ」「らしい」「に違いない」。"
+    },
+    "notes": {
+      "en": "Compare N3 にとって: にとって is followed by an evaluation such as 大切だ or 難しい, while からすると introduces an opinion or judgement made from that position. から見ると is almost the same, and からして ('starting with even …') is more emotional. からすると and からすれば are neutral and からしたら is more casual; Chinese 從…來看 covers both uses.",
+      "zhHant": "請和 N3 的「にとって」比較：「にとって」後面接「大切だ」「難しい」等評價，「からすると」則是引出站在那個立場所做的意見或判斷。「から見ると」的意思幾乎相同，「からして」（光是…就…）則帶有較強的情緒。「からすると」「からすれば」語氣中性，「からしたら」比較口語；中文的『從…來看』兩種用法都能涵蓋。"
+    },
+    "keys": ["からすると|からすれば|からしたら"],
+    "examples": [
+      {
+        "ja": "子どもからすれば、宿題のない夏休みが一番うれしいでしょう。",
+        "furigana": "{子|こ}どもからすれば、{宿題|しゅくだい}のない{夏休|なつやす}みが{一番|いちばん}うれしいでしょう。",
+        "en": "From a child's point of view, a summer vacation with no homework would be the best thing of all.",
+        "zhHant": "從孩子的角度來看，沒有作業的暑假應該是最開心的吧。"
+      },
+      {
+        "ja": "あの人の話し方からすると、関西の出身のようですね。",
+        "furigana": "あの{人|ひと}の{話|はな}し{方|かた}からすると、{関西|かんさい}の{出身|しゅっしん}のようですね。",
+        "en": "Judging from the way that person talks, they seem to be from the Kansai region.",
+        "zhHant": "從那個人的說話方式來判斷，他好像是關西出身的呢。"
+      },
+      {
+        "ja": "現場で働く人からすると、この新しいルールはかえって不便なだけです。",
+        "furigana": "{現場|げんば}で{働|はたら}く{人|ひと}からすると、この{新|あたら}しいルールはかえって{不便|ふべん}なだけです。",
+        "en": "For the people working on site, this new rule just makes things more inconvenient.",
+        "zhHant": "從在現場工作的人的立場來看，這條新規定反而只會帶來不便。"
+      },
+      {
+        "ja": "今の売り上げからすると、今年の目標を達成するのは難しいのではないでしょうか。",
+        "furigana": "{今|いま}の{売|う}り{上|あ}げからすると、{今年|ことし}の{目標|もくひょう}を{達成|たっせい}するのは{難|むずか}しいのではないでしょうか。",
+        "en": "Judging from current sales, isn't it going to be hard to reach this year's target?",
+        "zhHant": "從目前的營業額來判斷，今年的目標恐怕很難達成吧？"
+      }
+    ],
+    "similar": ["n2-g-058", "n2-g-063", "n3-g-045", "n2-g-059"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "親（　）すれば、子どもが遠くに住むのは心配なものだ。",
+        "furigana": "{親|おや}（　）すれば、{子|こ}どもが{遠|とお}くに{住|す}むのは{心配|しんぱい}なものだ。",
+        "options": ["が", "へ", "から", "で"],
+        "answer": 2,
+        "en": "From a parent's point of view, it's natural to worry when your child lives far away.",
+        "zhHant": "站在父母的立場，孩子住得很遠總是會擔心的。"
+      },
+      {
+        "kind": "form",
+        "ja": "空の様子（　）、夕方から雨が降りそうだ。",
+        "furigana": "{空|そら}の{様子|ようす}（　）、{夕方|ゆうがた}から{雨|あめ}が{降|ふ}りそうだ。",
+        "options": ["にとって", "として", "からすると", "に{対|たい}して"],
+        "answer": 2,
+        "en": "Judging from the look of the sky, it seems likely to rain from this evening.",
+        "zhHant": "從天空的樣子來判斷，傍晚好像會下雨。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{机|つくえ}の{上|うえ}の",
+        "pieces": ["{書類|しょるい}の", "{量|りょう}", "からすると", "{今夜|こんや}も"],
+        "suffix": "{早|はや}くは{帰|かえ}れそうにありません。",
+        "en": "Judging from the pile of papers on my desk, it doesn't look like I'll get home early tonight either.",
+        "zhHant": "從桌上文件的數量來看，今晚好像又沒辦法早點回家了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-058",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜から見ると／〜から見れば／〜から見て",
+    "formation": "N + から見ると／から見れば／から見て（も）／から見たら",
+    "meaning": {
+      "en": "seen from; judging by",
+      "zhHant": "從…來看；在…眼中"
+    },
+    "explanation": {
+      "en": "から見ると looks at something from a person's position or judges it from some evidence, much like からすると: 外国人から見ると、日本の習慣には不思議なものも多い ('Through a foreigner's eyes, many Japanese customs seem strange'). から見て often introduces a judgement (状況から見て、中止はしかたがない), and 誰から見ても means 'in anyone's eyes'. Literally, it can also mean looking out from a place (窓から見ると、海が見える).",
+      "zhHant": "「から見ると」表示站在某人的位置看事情，或根據某個線索來判斷，用法和「からすると」很像：「外国人から見ると、日本の習慣には不思議なものも多い」（在外國人眼中，日本的習慣有很多令人不解）。「から見て」常用來引出判斷（「状況から見て、中止はしかたがない」），「誰から見ても」則是『不管誰來看都…』。它也可以是字面上的『從某處看出去』（「窓から見ると、海が見える」）。"
+    },
+    "notes": {
+      "en": "It is nearly interchangeable with からすると, but keeps a sense of 'looking from where someone stands' and sounds a little more conversational, while からすると sounds more like reasoning. Compare N3 にとって, which needs an evaluation after it (✗ 私にとって、彼は間違っている → 私から見ると). から見ると, から見れば and から見て are neutral, から見たら is casual, and Chinese 在…眼中 or 從…來看 is a good match.",
+      "zhHant": "它和「からすると」幾乎可以互換，但保留了『站在某處看』的感覺，語氣稍微口語；「からすると」則更像推理。請和 N3 的「にとって」比較，「にとって」後面要接評價（✗「私にとって、彼は間違っている」→「私から見ると」）。「から見ると」「から見れば」「から見て」語氣中性，「から見たら」比較口語；中文的『在…眼中』或『從…來看』很接近。"
+    },
+    "keys": ["から見(ると|れば|て|たら)"],
+    "examples": [
+      {
+        "ja": "外国人から見ると、日本の会社の習慣には不思議なものが多いようです。",
+        "furigana": "{外国人|がいこくじん}から{見|み}ると、{日本|にほん}の{会社|かいしゃ}の{習慣|しゅうかん}には{不思議|ふしぎ}なものが{多|おお}いようです。",
+        "en": "To foreigners, many customs at Japanese companies apparently seem strange.",
+        "zhHant": "在外國人眼中，日本公司的習慣好像有很多令人不解的地方。"
+      },
+      {
+        "ja": "誰から見ても、今回の判断は間違っていたと思います。",
+        "furigana": "{誰|だれ}から{見|み}ても、{今回|こんかい}の{判断|はんだん}は{間違|まちが}っていたと{思|おも}います。",
+        "en": "I think anyone can see that this decision was a mistake.",
+        "zhHant": "不管誰來看，我都認為這次的判斷是錯的。"
+      },
+      {
+        "ja": "専門家から見れば、このデータにはいくつか問題があるそうです。",
+        "furigana": "{専門家|せんもんか}から{見|み}れば、このデータにはいくつか{問題|もんだい}があるそうです。",
+        "en": "Apparently, in an expert's eyes, there are several problems with this data.",
+        "zhHant": "據說在專家看來，這份資料有幾個問題。"
+      },
+      {
+        "ja": "子どもの目から見て、今の社会はどのように映っているのでしょうか。",
+        "furigana": "{子|こ}どもの{目|め}から{見|み}て、{今|いま}の{社会|しゃかい}はどのように{映|うつ}っているのでしょうか。",
+        "en": "How does today's society look through a child's eyes, I wonder?",
+        "zhHant": "在孩子眼中，現在的社會是什麼樣子呢？"
+      }
+    ],
+    "similar": ["n2-g-057", "n2-g-059", "n3-g-045", "n2-g-062"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "若い人（　）、この歌はちょっと古く感じるかもしれません。",
+        "furigana": "{若|わか}い{人|ひと}（　）、この{歌|うた}はちょっと{古|ふる}く{感|かん}じるかもしれません。",
+        "options": ["にかけては", "から{見|み}ると", "をめぐって", "に{至|いた}っては"],
+        "answer": 1,
+        "en": "To young people, this song might feel a little dated.",
+        "zhHant": "在年輕人眼中，這首歌可能有點過時。"
+      },
+      {
+        "kind": "form",
+        "ja": "現在の状況から（　）、工事は予定どおりには終わらないだろう。",
+        "furigana": "{現在|げんざい}の{状況|じょうきょう}から（　）、{工事|こうじ}は{予定|よてい}どおりには{終|お}わらないだろう。",
+        "options": ["{見|み}る", "{見|み}よう", "{見|み}て", "{見|み}た"],
+        "answer": 2,
+        "en": "Judging from the current situation, the construction probably won't finish on schedule.",
+        "zhHant": "從目前的情況來看，工程大概沒辦法如期完成吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{親|おや}",
+        "pieces": ["から", "{見|み}れば", "{子|こ}どもは", "いくつに"],
+        "suffix": "なっても{子|こ}どもです。",
+        "en": "In a parent's eyes, children are still children no matter how old they get.",
+        "zhHant": "在父母眼中，孩子不管長到幾歲都還是孩子。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-059",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜にしてみれば／〜にしたら",
+    "formation": "N（人・組織）+ にしてみれば／にしたら／にすれば",
+    "meaning": {
+      "en": "for (someone); from their point of view",
+      "zhHant": "對…來說；站在…的立場"
+    },
+    "explanation": {
+      "en": "にしてみれば puts yourself in a particular person's shoes and imagines how a situation feels to them: 母にしてみれば、私の一人暮らしは心配でしかたがないのだろう ('For my mother, my living alone must be a constant worry'). It attaches only to people or organizations, and the second half is usually their feelings or opinion, often with だろう, はずだ or のも無理はない. にしたら and にすれば mean the same and are a little more casual.",
+      "zhHant": "「にしてみれば」表示設身處地站在某人的立場，想像那件事對他來說是什麼感受：「母にしてみれば、私の一人暮らしは心配でしかたがないのだろう」（對媽媽來說，我一個人住大概讓她擔心得不得了吧）。前面只接人或組織，後半句通常是那個人的感受或看法，常接「だろう」「はずだ」「のも無理はない」。「にしたら」「にすれば」意思相同，語氣稍微隨意。"
+    },
+    "notes": {
+      "en": "Compare N3 にとって: にとって gives a fairly objective evaluation (この写真は私にとって宝物だ), while にしてみれば empathizes with someone's feelings, often feelings that differ from the speaker's or other people's. Unlike からすると, it cannot take evidence such as 話し方 or 状況. It is mainly spoken but also appears in essays; Chinese 對…來說 or 站在…的立場 is a close match.",
+      "zhHant": "請和 N3 的「にとって」比較：「にとって」是比較客觀的評價（「この写真は私にとって宝物だ」），「にしてみれば」則是體會某人的感受，而且往往是和說話者或其他人不同的感受。它也不像「からすると」可以接「話し方」「状況」這類線索。主要用於口語，但文章裡也會出現；中文的『對…來說』或『站在…的立場』很接近。"
+    },
+    "keys": ["にしてみれば|にしたら|にすれば"],
+    "examples": [
+      {
+        "ja": "新入社員にしてみれば、毎日が覚えることばかりで大変なはずです。",
+        "furigana": "{新入|しんにゅう}{社員|しゃいん}にしてみれば、{毎日|まいにち}が{覚|おぼ}えることばかりで{大変|たいへん}なはずです。",
+        "en": "For new employees, every day must be tough, with so much to learn.",
+        "zhHant": "對新進員工來說，每天都有一堆東西要記，一定很辛苦。"
+      },
+      {
+        "ja": "冗談のつもりでしたが、彼女にしたら傷つく一言だったのかもしれません。",
+        "furigana": "{冗談|じょうだん}のつもりでしたが、{彼女|かのじょ}にしたら{傷|きず}つく{一言|ひとこと}だったのかもしれません。",
+        "en": "I meant it as a joke, but to her it may have been a hurtful remark.",
+        "zhHant": "我本來只是開玩笑，但對她來說，那句話也許很傷人。"
+      },
+      {
+        "ja": "子どもにしてみれば、急に転校するのはつらいことだと思いますよ。",
+        "furigana": "{子|こ}どもにしてみれば、{急|きゅう}に{転校|てんこう}するのはつらいことだと{思|おも}いますよ。",
+        "en": "For a child, suddenly having to change schools must be hard, I think.",
+        "zhHant": "我想對孩子來說，突然要轉學是很難受的事。"
+      },
+      {
+        "ja": "店にしたら、連絡なしのキャンセルほど困るものはないでしょう。",
+        "furigana": "{店|みせ}にしたら、{連絡|れんらく}なしのキャンセルほど{困|こま}るものはないでしょう。",
+        "en": "For a restaurant, nothing is more of a headache than a customer who cancels without calling.",
+        "zhHant": "對店家來說，沒有比不聯絡就取消更讓人困擾的事了吧。"
+      }
+    ],
+    "similar": ["n3-g-045", "n2-g-057", "n2-g-058"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "部長（　）してみれば、若い社員の考え方は理解しにくいのだろう。",
+        "furigana": "{部長|ぶちょう}（　）してみれば、{若|わか}い{社員|しゃいん}の{考|かんが}え{方|かた}は{理解|りかい}しにくいのだろう。",
+        "options": ["で", "に", "が", "へ"],
+        "answer": 1,
+        "en": "For the department manager, young employees' way of thinking is probably hard to understand.",
+        "zhHant": "對部長來說，年輕員工的想法大概很難理解吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "近所の住民（　）、夜遅くまで続く工事の音は迷惑なだけだ。",
+        "furigana": "{近所|きんじょ}の{住民|じゅうみん}（　）、{夜|よる}{遅|おそ}くまで{続|つづ}く{工事|こうじ}の{音|おと}は{迷惑|めいわく}なだけだ。",
+        "options": ["にかけては", "にしてみれば", "をめぐって", "だけあって"],
+        "answer": 1,
+        "en": "For the local residents, construction noise that goes on late into the night is nothing but a nuisance.",
+        "zhHant": "對附近的居民來說，一直持續到深夜的施工噪音只是一種困擾。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{急|きゅう}に{担当|たんとう}を{外|はず}された",
+        "pieces": ["{本人|ほんにん}", "にして", "みれば", "{納得|なっとく}"],
+        "suffix": "できないのも{当然|とうぜん}です。",
+        "en": "It's only natural that the person suddenly taken off the job can't accept it.",
+        "zhHant": "對突然被撤換的當事人來說，無法接受也是理所當然的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-060",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜上で（観点・目的）",
+    "formation": "V辞書形 + 上で（は／も）／N + の + 上で（は）",
+    "meaning": {
+      "en": "in (doing); for the purpose of; in terms of",
+      "zhHant": "在…方面；在…的過程中；從…上來說"
+    },
+    "explanation": {
+      "en": "After a dictionary-form verb, 上で (read うえで) means 'when it comes to doing' or 'for the purpose of doing', and the second half says what is important, necessary or useful for it: 外国語を学ぶ上で大切なのは、毎日続けることだ ('What matters in learning a foreign language is keeping at it every day'). After Nの, it means 'in terms of' or 'according to': 計算の上では利益が出るはずだ ('On paper, it should make a profit'). It is common in essays, speeches and business talk.",
+      "zhHant": "接在動詞辭書形後面的「上で」（讀作「うえで」）表示『在做…的方面、為了做…』，後半句說明對此而言重要、必要或有用的事：「外国語を学ぶ上で大切なのは、毎日続けることだ」（學外語最重要的是每天持續）。接在「Nの」後面時表示『從…上來說』：「計算の上では利益が出るはずだ」（照計算來說應該會有利潤）。常見於文章、演講和商務對話。"
+    },
+    "notes": {
+      "en": "Don't confuse it with Vた + 上で ('after doing …, then', as in よく考えた上で決める), which is about the order of actions; this point uses the dictionary form. Also keep it apart from 上は ('now that', lesson 7) and 上に ('on top of', lesson 4). With nouns, writing often uses the shorter N + 上 (法律上, 健康上), much like Chinese 法律上; the tone is slightly formal.",
+      "zhHant": "不要和「Vた＋上で」（『…之後再…』，如「よく考えた上で決める」）搞混，那是在說動作的先後順序；本句型接的是辭書形。也要和第7課的「上は」（既然）及第4課的「上に」（而且）區分。接名詞時，書面上也常用更簡短的「N＋上」（「法律上」「健康上」），和中文的『法律上』類似；語氣稍微正式。"
+    },
+    "keys": ["上で"],
+    "examples": [
+      {
+        "ja": "外国語を学ぶ上で最も大切なのは、毎日少しずつでも続けることです。",
+        "furigana": "{外国語|がいこくご}を{学|まな}ぶ{上|うえ}で{最|もっと}も{大切|たいせつ}なのは、{毎日|まいにち}{少|すこ}しずつでも{続|つづ}けることです。",
+        "en": "The most important thing in learning a foreign language is to keep at it every day, even a little at a time.",
+        "zhHant": "學習外語最重要的，是每天持續下去，即使一點一點也好。"
+      },
+      {
+        "ja": "この資格は、就職する上で有利になると言われています。",
+        "furigana": "この{資格|しかく}は、{就職|しゅうしょく}する{上|うえ}で{有利|ゆうり}になると{言|い}われています。",
+        "en": "This qualification is said to give you an advantage when looking for a job.",
+        "zhHant": "據說這張證照在找工作方面很有利。"
+      },
+      {
+        "ja": "数字の上では景気は回復していますが、生活が楽になったと感じる人は少ないようです。",
+        "furigana": "{数字|すうじ}の{上|うえ}では{景気|けいき}は{回復|かいふく}していますが、{生活|せいかつ}が{楽|らく}になったと{感|かん}じる{人|ひと}は{少|すく}ないようです。",
+        "en": "On paper the economy is recovering, but few people seem to feel that life has got any easier.",
+        "zhHant": "從數字上來看景氣正在復甦，但覺得生活變輕鬆的人似乎很少。"
+      },
+      {
+        "ja": "チームで仕事を進める上で、何に一番気をつけていますか。",
+        "furigana": "チームで{仕事|しごと}を{進|すす}める{上|うえ}で、{何|なに}に{一番|いちばん}{気|き}をつけていますか。",
+        "en": "What do you pay the most attention to when working as part of a team?",
+        "zhHant": "在團隊合作推動工作時，你最注意的是什麼？"
+      }
+    ],
+    "similar": ["n2-g-051", "n2-g-025", "n4-g-007"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "健康を（　）上で、睡眠は食事と同じくらい大切だ。",
+        "furigana": "{健康|けんこう}を（　）{上|うえ}で、{睡眠|すいみん}は{食事|しょくじ}と{同|おな}じくらい{大切|たいせつ}だ。",
+        "options": ["{守|まも}った", "{守|まも}って", "{守|まも}る", "{守|まも}り"],
+        "answer": 2,
+        "en": "When it comes to staying healthy, sleep is just as important as diet.",
+        "zhHant": "在維持健康方面，睡眠和飲食一樣重要。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい商品を考える（　）、お客様の声は欠かせない。",
+        "furigana": "{新|あたら}しい{商品|しょうひん}を{考|かんが}える（　）、お{客|きゃく}{様|さま}の{声|こえ}は{欠|か}かせない。",
+        "options": ["{上|うえ}を", "{上|うえ}に", "あまり", "{上|うえ}で"],
+        "answer": 3,
+        "en": "Customer feedback is indispensable when planning new products.",
+        "zhHant": "在構思新商品方面，顧客的意見是不可或缺的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{日本|にほん}で",
+        "pieces": ["{生活|せいかつ}", "する", "{上|うえ}で", "{困|こま}った"],
+        "suffix": "ことはありませんか。",
+        "en": "Is there anything you've had trouble with while living in Japan?",
+        "zhHant": "在日本生活方面，有沒有遇到什麼困難？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-061",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜にかけては",
+    "formation": "N + にかけては（にかけても）",
+    "meaning": {
+      "en": "when it comes to (being good at)",
+      "zhHant": "在…方面（不輸任何人）；論…的話"
+    },
+    "explanation": {
+      "en": "にかけては names a skill or area and says someone is outstanding at it, often second to none: 料理の腕にかけては、母は誰にも負けない ('When it comes to cooking, my mother is second to none'). The second half is praise or confidence, such as 誰にも負けない, 自信がある, 一番だ or 右に出る者はいない.",
+      "zhHant": "「にかけては」提出某項技能或領域，表示某人在這方面特別出色，往往是無人能及：「料理の腕にかけては、母は誰にも負けない」（論廚藝，我媽媽不輸任何人）。後半句是稱讚或自信，常接「誰にも負けない」「自信がある」「一番だ」「右に出る者はいない」等。"
+    },
+    "notes": {
+      "en": "It is used only for abilities and positive evaluations; for a neutral topic use について or に関しては (✗ 天気にかけては話したくない), and it isn't used for weaknesses. Don't confuse it with から〜にかけて ('from … through', lesson 2). It is slightly formal but also common in speech when praising someone or showing confidence in yourself; Chinese 論…的話 or 在…方面 is a close match.",
+      "zhHant": "只用於能力和正面評價；中性的話題要用「について」或「に関しては」（✗「天気にかけては話したくない」），也不用來說弱點。不要和第2課的「から〜にかけて」（從…到…）搞混。語氣稍微正式，但稱讚別人或展現自信時口語也常用；中文的『論…的話』或『在…方面』很接近。"
+    },
+    "keys": ["にかけて(は|も)"],
+    "examples": [
+      {
+        "ja": "足の速さにかけては、クラスの誰にも負けません。",
+        "furigana": "{足|あし}の{速|はや}さにかけては、クラスの{誰|だれ}にも{負|ま}けません。",
+        "en": "When it comes to running fast, I can beat anyone in my class.",
+        "zhHant": "論跑步速度，我不輸班上任何人。"
+      },
+      {
+        "ja": "数字の正確さにかけては、佐藤さんが社内で一番です。",
+        "furigana": "{数字|すうじ}の{正確|せいかく}さにかけては、{佐藤|さとう}さんが{社内|しゃない}で{一番|いちばん}です。",
+        "en": "When it comes to accuracy with numbers, Ms. Sato is the best in the company.",
+        "zhHant": "論數字的精確度，佐藤小姐是全公司第一。"
+      },
+      {
+        "ja": "歌は下手ですが、ダンスにかけては少し自信があります。",
+        "furigana": "{歌|うた}は{下手|へた}ですが、ダンスにかけては{少|すこ}し{自信|じしん}があります。",
+        "en": "I'm bad at singing, but when it comes to dancing, I'm fairly confident.",
+        "zhHant": "我歌唱得不好，但論跳舞，我還算有點自信。"
+      },
+      {
+        "ja": "この店は、魚の新鮮さにかけてはどこにも負けないと言われています。",
+        "furigana": "この{店|みせ}は、{魚|さかな}の{新鮮|しんせん}さにかけてはどこにも{負|ま}けないと{言|い}われています。",
+        "en": "This shop is said to be second to none when it comes to the freshness of its fish.",
+        "zhHant": "據說這家店的魚，論新鮮度沒有一家比得上。"
+      }
+    ],
+    "similar": ["n2-g-014", "n3-g-043", "n2-g-062"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "スピーチのうまさ（　）、彼女が社内で一番だと思う。",
+        "furigana": "スピーチのうまさ（　）、{彼女|かのじょ}が{社内|しゃない}で{一番|いちばん}だと{思|おも}う。",
+        "options": ["をめぐって", "にかけては", "に{対|たい}して", "にしたら"],
+        "answer": 1,
+        "en": "When it comes to giving speeches, I think she's the best in the company.",
+        "zhHant": "論演講的功力，我覺得她是全公司第一。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）にかけては、誰にも負けない自信があります。",
+        "furigana": "（　）にかけては、{誰|だれ}にも{負|ま}けない{自信|じしん}があります。",
+        "options": ["{泳|およ}ぎの", "{泳|およ}ぎ", "{泳|およ}ぎが", "{泳|およ}ぎで"],
+        "answer": 1,
+        "en": "When it comes to swimming, I'm confident no one can beat me.",
+        "zhHant": "論游泳，我有自信不輸給任何人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{記憶力|きおくりょく}",
+        "pieces": ["に", "かけては", "{兄|あに}より", "{弟|おとうと}の"],
+        "suffix": "ほうが{上|うえ}です。",
+        "en": "When it comes to memory, my younger brother is better than my older brother.",
+        "zhHant": "論記憶力，弟弟比哥哥強。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-062",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜からいうと／〜からいえば",
+    "formation": "N + からいうと／からいえば／からいって",
+    "meaning": {
+      "en": "in terms of; from the point of view of",
+      "zhHant": "從…（這一點）來說"
+    },
+    "explanation": {
+      "en": "からいうと judges something by one particular criterion, such as price, quality, experience or position: 値段からいうと、駅前の店のほうが安い ('In terms of price, the shop by the station is cheaper'). It is often used when comparing options or stating a conclusion, and 結論からいうと ('to give you the conclusion first') is a very common set phrase at work. It is also often written with kanji: から言うと.",
+      "zhHant": "「からいうと」以某個特定標準來判斷，例如價格、品質、經驗或立場：「値段からいうと、駅前の店のほうが安い」（從價格來說，車站前那家店比較便宜）。常用於比較選項或提出結論，「結論からいうと」（先說結論）是職場上非常常見的固定說法。也常寫成漢字「から言うと」。"
+    },
+    "notes": {
+      "en": "It normally takes an abstract criterion (値段, 経験, 立場, 安全性), not a person; for a person's viewpoint use からすると, から見ると or にしてみれば (✗ 母からいうと → 母から見ると). Compare N3 というと／といえば ('speaking of'), which only brings up a topic. からいって is often used for judgements (この成績からいって、合格は間違いない); the pattern is neutral and common in speech and writing, and Chinese 從…來說 is a close match.",
+      "zhHant": "通常接「値段」「経験」「立場」「安全性」等抽象的標準，不接人；要表達某人的觀點，用「からすると」「から見ると」或「にしてみれば」（✗「母からいうと」→「母から見ると」）。請和 N3 的「というと／といえば」（說到）比較，那只是提起話題。「からいって」常用於判斷（「この成績からいって、合格は間違いない」）；語氣中性，口語、書面都常用，中文的『從…來說』很接近。"
+    },
+    "keys": ["から(い|言)(うと|えば|って)"],
+    "examples": [
+      {
+        "ja": "結論から言うと、今回の計画は一度見直す必要があります。",
+        "furigana": "{結論|けつろん}から{言|い}うと、{今回|こんかい}の{計画|けいかく}は{一度|いちど}{見直|みなお}す{必要|ひつよう}があります。",
+        "en": "To give you the conclusion first, this plan needs to be reconsidered.",
+        "zhHant": "先說結論，這次的計畫有必要重新檢討。"
+      },
+      {
+        "ja": "値段からいえば、駅前の店のほうがずっと安いです。",
+        "furigana": "{値段|ねだん}からいえば、{駅前|えきまえ}の{店|みせ}のほうがずっと{安|やす}いです。",
+        "en": "In terms of price, the shop in front of the station is much cheaper.",
+        "zhHant": "從價格來說，車站前那家店便宜多了。"
+      },
+      {
+        "ja": "私の経験からいうと、新しい職場では最初の三か月が一番大変です。",
+        "furigana": "{私|わたし}の{経験|けいけん}からいうと、{新|あたら}しい{職場|しょくば}では{最初|さいしょ}の{三|さん}か{月|げつ}が{一番|いちばん}{大変|たいへん}です。",
+        "en": "From my experience, the first three months at a new workplace are the hardest.",
+        "zhHant": "就我的經驗來說，在新的職場最辛苦的是頭三個月。"
+      },
+      {
+        "ja": "安全性からいえば、どちらの方法を選ぶべきだと思いますか。",
+        "furigana": "{安全性|あんぜんせい}からいえば、どちらの{方法|ほうほう}を{選|えら}ぶべきだと{思|おも}いますか。",
+        "en": "In terms of safety, which method do you think we should choose?",
+        "zhHant": "從安全性來說，你覺得應該選哪一個方法？"
+      }
+    ],
+    "similar": ["n2-g-057", "n2-g-058", "n3-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "広さではこの部屋が一番だが、家賃（　）、あちらの部屋のほうがいい。",
+        "furigana": "{広|ひろ}さではこの{部屋|へや}が{一番|いちばん}だが、{家賃|やちん}（　）、あちらの{部屋|へや}のほうがいい。",
+        "options": ["をめぐって", "からいうと", "に{至|いた}っては", "ときたら"],
+        "answer": 1,
+        "en": "This room is the most spacious, but in terms of rent, that one is better.",
+        "zhHant": "論空間是這間房間最大，但從房租來說，那一間比較好。"
+      },
+      {
+        "kind": "form",
+        "ja": "質から（　）、この店の野菜は値段のわりにとてもいい。",
+        "furigana": "{質|しつ}から（　）、この{店|みせ}の{野菜|やさい}は{値段|ねだん}のわりにとてもいい。",
+        "options": ["いい", "いえば", "いおう", "いわれ"],
+        "answer": 1,
+        "en": "In terms of quality, this shop's vegetables are very good for the price.",
+        "zhHant": "從品質來說，這家店的蔬菜以這個價格來看非常好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{使|つか}いやすさ",
+        "pieces": ["から", "いえば", "{新|あたら}しい", "モデルの"],
+        "suffix": "ほうが{優|すぐ}れています。",
+        "en": "In terms of ease of use, the new model is better.",
+        "zhHant": "從好不好用來說，新型號比較優秀。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-063",
+    "level": "N2",
+    "lesson": 8,
+    "pattern": "〜からして",
+    "formation": "N + からして",
+    "meaning": {
+      "en": "judging from; even (starting with) …",
+      "zhHant": "光從…就…；從…來看"
+    },
+    "explanation": {
+      "en": "からして has two uses. First, it picks out one basic or obvious element and says that even this already shows the whole picture, usually a negative one: この店は店員の態度からして感じが悪い ('This shop is unpleasant, starting with the staff's attitude'). Second, it means 'judging from' and gives the basis for a guess: あの口調からして、相当怒っているようだ ('Judging from that tone, he seems pretty angry').",
+      "zhHant": "「からして」有兩種用法。第一，舉出一個最基本、最明顯的部分，表示光是這一點就能看出整體，多半是負面的：「この店は店員の態度からして感じが悪い」（這家店光是店員的態度就讓人不舒服）。第二，表示『從…來判斷』，提出推測的根據：「あの口調からして、相当怒っているようだ」（從那個口氣來看，他好像很生氣）。"
+    },
+    "notes": {
+      "en": "In the first use, the item is the most basic part of the whole (名前, タイトル, 見た目, 第一印象) and the implication is 'so the rest goes without saying'; it often carries criticism and is close to N3 さえ or すら (lesson 4). In the second use, it is close to からすると but sounds more emotional and certain. It is common in conversation and writing; Chinese 光是…就… fits the first use.",
+      "zhHant": "第一種用法舉出的是整體中最基本的部分（「名前」「タイトル」「見た目」「第一印象」），言下之意是『其他的就更不用說了』；常帶有批評，和 N3 的「さえ」或第4課的「すら」很接近。第二種用法和「からすると」接近，但語氣更帶情緒、更肯定。口語、書面都常見；中文的『光是…就…』很適合第一種用法。"
+    },
+    "keys": ["からして"],
+    "examples": [
+      {
+        "ja": "この映画はタイトルからして怖そうで、見る気になれません。",
+        "furigana": "この{映画|えいが}はタイトルからして{怖|こわ}そうで、{見|み}る{気|き}になれません。",
+        "en": "Even the title of this movie sounds scary, so I can't bring myself to watch it.",
+        "zhHant": "這部電影光看片名就很恐怖，我實在提不起勁去看。"
+      },
+      {
+        "ja": "あの店は店員の態度からして感じが悪いので、もう行きたくありません。",
+        "furigana": "あの{店|みせ}は{店員|てんいん}の{態度|たいど}からして{感|かん}じが{悪|わる}いので、もう{行|い}きたくありません。",
+        "en": "That shop is unpleasant, starting with the staff's attitude, so I don't want to go there again.",
+        "zhHant": "那家店光是店員的態度就讓人不舒服，我再也不想去了。"
+      },
+      {
+        "ja": "彼の話し方からして、かなり怒っているようですね。",
+        "furigana": "{彼|かれ}の{話|はな}し{方|かた}からして、かなり{怒|おこ}っているようですね。",
+        "en": "Judging from the way he's talking, he seems pretty angry.",
+        "zhHant": "從他說話的樣子來看，他好像相當生氣呢。"
+      },
+      {
+        "ja": "あのレストラン、店の見た目からして高そうじゃないですか。",
+        "furigana": "あのレストラン、{店|みせ}の{見|み}た{目|め}からして{高|たか}そうじゃないですか。",
+        "en": "Doesn't that restaurant look expensive, just from the outside?",
+        "zhHant": "那家餐廳光看外觀就覺得很貴，不是嗎？"
+      }
+    ],
+    "similar": ["n2-g-057", "n2-g-027", "n3-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この報告書は、表紙（　）間違いだらけで、中身を読む気にならない。",
+        "furigana": "この{報告書|ほうこくしょ}は、{表紙|ひょうし}（　）{間違|まちが}いだらけで、{中身|なかみ}を{読|よ}む{気|き}にならない。",
+        "options": ["にかけては", "からして", "にしてみれば", "をめぐって"],
+        "answer": 1,
+        "en": "This report is full of mistakes, starting with the cover, so I don't feel like reading what's inside.",
+        "zhHant": "這份報告光是封面就錯誤百出，讓人不想讀內容。"
+      },
+      {
+        "kind": "particle",
+        "ja": "あの人の服装（　）して、普通の会社員ではなさそうだ。",
+        "furigana": "あの{人|ひと}の{服装|ふくそう}（　）して、{普通|ふつう}の{会社員|かいしゃいん}ではなさそうだ。",
+        "options": ["に", "で", "から", "が"],
+        "answer": 2,
+        "en": "Judging from that person's clothes, he doesn't seem to be an ordinary office worker.",
+        "zhHant": "從那個人的穿著來看，他好像不是普通的上班族。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は",
+        "pieces": ["{返事|へんじ}の", "{仕方|しかた}", "からして", "やる{気|き}が"],
+        "suffix": "{感|かん}じられません。",
+        "en": "Just from the way he answers, I can tell he has no motivation.",
+        "zhHant": "他光是回應的方式就讓人感覺不到幹勁。"
+      }
+    ]
+  }
+]

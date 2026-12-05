@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-040",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜ものの",
+    "formation": "V普通形／い形容詞普通形／な形容詞 + な・である／N + である + ものの",
+    "meaning": {
+      "en": "although (it is true that) …",
+      "zhHant": "雖然…但是…；…是…了，可是…"
+    },
+    "explanation": {
+      "en": "AもののB admits that A is true but says that what you'd expect from it doesn't follow: 免許は取ったものの、まだ一度も運転していない ('I did get my licence, but I still haven't driven once'). A is a fact, very often something done or achieved (〜たものの), and B says things didn't go further or as hoped. It follows the plain form; な-adjectives take な or である, and nouns take である.",
+      "zhHant": "「AもののB」承認A是事實，但從A預期會有的結果並沒有出現：「免許は取ったものの、まだ一度も運転していない」（駕照是考到了，可是一次都還沒開過車）。A是事實，很多時候是已經做到的事（「〜たものの」），B則表示事情沒有進一步發展或不如預期。接普通形；「な」形容詞接「な」或「である」，名詞接「である」。"
+    },
+    "notes": {
+      "en": "It is more formal than けれど and, unlike のに, carries no complaint or surprise. A must be a real fact, not a supposition (for 'even if' use ても), and B can't be a request, invitation or intention (✗ 高いものの、買おう). It sounds a bit written but is also common in careful speech. Keep it apart from ものなら ('if one could') and ものだから ('because'), which look similar. Chinese 『…是…了，可是…』 often matches the feeling.",
+      "zhHant": "比「けれど」正式，也不像「のに」那樣帶有抱怨或意外。A必須是實際的事實，不能是假設（『即使』要用「ても」），B也不能是請求、邀約或意志（✗「高いものの、買おう」）。聽起來偏書面，但在比較慎重的口語中也常用。要和長得很像的「ものなら」（如果能…）、「ものだから」（因為）區分。中文的『…是…了，可是…』常常很貼切。"
+    },
+    "keys": ["ものの"],
+    "examples": [
+      {
+        "ja": "運転免許は取ったものの、まだ一度も高速道路を走ったことがありません。",
+        "furigana": "{運転|うんてん}{免許|めんきょ}は{取|と}ったものの、まだ{一度|いちど}も{高速|こうそく}{道路|どうろ}を{走|はし}ったことがありません。",
+        "en": "I did get my driver's licence, but I've never once driven on an expressway.",
+        "zhHant": "駕照是考到了，可是一次都還沒在高速公路上開過車。"
+      },
+      {
+        "ja": "新しい制度が始まったものの、利用する人はまだ少ない。",
+        "furigana": "{新|あたら}しい{制度|せいど}が{始|はじ}まったものの、{利用|りよう}する{人|ひと}はまだ{少|すく}ない。",
+        "en": "The new system has started, but few people are using it yet.",
+        "zhHant": "新制度雖然已經上路，但使用的人還很少。"
+      },
+      {
+        "ja": "頭では分かっているものの、なかなか実行できないのが現実です。",
+        "furigana": "{頭|あたま}では{分|わ}かっているものの、なかなか{実行|じっこう}できないのが{現実|げんじつ}です。",
+        "en": "I understand it in my head, but the reality is that I just can't seem to put it into practice.",
+        "zhHant": "道理雖然都懂，但現實是怎麼也做不到。"
+      },
+      {
+        "ja": "この店は駅から遠いものの、味がいいので、いつも客でいっぱいだ。",
+        "furigana": "この{店|みせ}は{駅|えき}から{遠|とお}いものの、{味|あじ}がいいので、いつも{客|きゃく}でいっぱいだ。",
+        "en": "This restaurant is far from the station, but the food is so good that it's always full of customers.",
+        "zhHant": "這家店雖然離車站很遠，但因為好吃，總是高朋滿座。"
+      }
+    ],
+    "similar": ["n2-g-041", "n4-g-066", "n3-g-037", "n2-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎日日記をつけようと（　）ものの、三日で終わってしまった。",
+        "furigana": "{毎日|まいにち}{日記|にっき}をつけようと（　）ものの、{三日|みっか}で{終|お}わってしまった。",
+        "options": ["{決|き}めよう", "{決|き}めた", "{決|き}めて", "{決|き}めれば"],
+        "answer": 1,
+        "en": "I decided to keep a diary every day, but it only lasted three days.",
+        "zhHant": "我是決定要每天寫日記了，結果三天就放棄了。"
+      },
+      {
+        "kind": "form",
+        "ja": "せっかく立派な計画を立てた（　）、予算が足りず、実行できなかった。",
+        "furigana": "せっかく{立派|りっぱ}な{計画|けいかく}を{立|た}てた（　）、{予算|よさん}が{足|た}りず、{実行|じっこう}できなかった。",
+        "options": ["ことなく", "ものの", "ものなら", "ばかりか"],
+        "answer": 1,
+        "en": "We went to the trouble of drawing up a fine plan, but there wasn't enough budget, so we couldn't carry it out.",
+        "zhHant": "好不容易擬定了一個很棒的計畫，卻因為預算不足而無法執行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会議|かいぎ}で{意見|いけん}を{言|い}おうと",
+        "pieces": ["{手|て}を", "{挙|あ}げた", "ものの", "{緊張|きんちょう}して"],
+        "suffix": "{何|なに}も{言|い}えなかった。",
+        "en": "I raised my hand to give my opinion at the meeting, but I got so nervous that I couldn't say anything.",
+        "zhHant": "我在會議上舉手想發表意見，卻因為太緊張什麼也說不出來。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-041",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜とはいえ",
+    "formation": "普通形（N・な形容詞は「だ」なしでも可）+ とはいえ／文頭：とはいえ、",
+    "meaning": {
+      "en": "although; even though it is …; that said",
+      "zhHant": "雖說…但…；話雖如此"
+    },
+    "explanation": {
+      "en": "AとはいえB grants that A is true, but then says B, which is not what you'd expect from A: 三月とはいえ、朝晩はまだ寒い ('It may be March, but mornings and evenings are still cold'). It often follows a noun directly (春とはいえ, 仕事とはいえ), and it can also open a sentence on its own: とはいえ、… ('That said, …').",
+      "zhHant": "「AとはいえB」承認A是事實，但接著說出和A的預期不同的B：「三月とはいえ、朝晩はまだ寒い」（雖說已經三月了，早晚還是很冷）。常直接接在名詞後面（「春とはいえ」「仕事とはいえ」），也可以單獨放在句首：「とはいえ、…」（話雖如此，…）。"
+    },
+    "notes": {
+      "en": "It is formal and written; in conversation といっても or けど is more usual. It is close to ものの, but the second half of とはいえ can be the speaker's opinion or advice (休日とはいえ、連絡ぐらいはするべきだ), which ものの avoids. といっても (next point) corrects an impression ('it's not as much as it sounds'), while とはいえ simply concedes a fact. Chinese 『雖說…』 is an exact match.",
+      "zhHant": "語氣正式、偏書面，日常對話多用「といっても」或「けど」。和「ものの」很接近，但「とはいえ」的後半句可以是說話者的意見或建議（「休日とはいえ、連絡ぐらいはするべきだ」），「ものの」則不太這樣用。下一個句型「といっても」是在修正對方的印象（其實沒那麼…），「とはいえ」則單純讓步、承認事實。中文的『雖說…』完全對應。"
+    },
+    "keys": ["とはいえ"],
+    "examples": [
+      {
+        "ja": "三月とはいえ、朝晩はまだかなり冷えますね。",
+        "furigana": "{三月|さんがつ}とはいえ、{朝晩|あさばん}はまだかなり{冷|ひ}えますね。",
+        "en": "It may be March, but mornings and evenings are still pretty cold, aren't they?",
+        "zhHant": "雖說已經三月了，早晚還是相當冷呢。"
+      },
+      {
+        "ja": "仕事とはいえ、毎週末出張するのは大変だ。",
+        "furigana": "{仕事|しごと}とはいえ、{毎週末|まいしゅうまつ}{出張|しゅっちょう}するのは{大変|たいへん}だ。",
+        "en": "I know it's for work, but going on business trips every weekend is tough.",
+        "zhHant": "雖說是工作，每個週末都要出差還是很辛苦。"
+      },
+      {
+        "ja": "便利になったとはいえ、ネットでの買い物に不安を感じる人もまだ多い。",
+        "furigana": "{便利|べんり}になったとはいえ、ネットでの{買|か}い{物|もの}に{不安|ふあん}を{感|かん}じる{人|ひと}もまだ{多|おお}い。",
+        "en": "Online shopping may have become convenient, but many people still feel uneasy about it.",
+        "zhHant": "網路購物雖說變方便了，但對它感到不安的人還是很多。"
+      },
+      {
+        "ja": "試験まであと一か月ある。とはいえ、のんびりしている時間はない。",
+        "furigana": "{試験|しけん}まであと{一|いっ}か{月|げつ}ある。とはいえ、のんびりしている{時間|じかん}はない。",
+        "en": "There's still a month until the exam. That said, there's no time to take it easy.",
+        "zhHant": "離考試還有一個月。話雖如此，也沒有時間悠哉了。"
+      }
+    ],
+    "similar": ["n2-g-040", "n2-g-042", "n3-g-038", "n3-g-042"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "まだ（　）とはいえ、自分の行動には責任を持つべきだ。",
+        "furigana": "まだ（　）とはいえ、{自分|じぶん}の{行動|こうどう}には{責任|せきにん}を{持|も}つべきだ。",
+        "options": ["{学生|がくせい}な", "{学生|がくせい}の", "{学生|がくせい}", "{学生|がくせい}で"],
+        "answer": 2,
+        "en": "You may still be a student, but you should take responsibility for your own actions.",
+        "zhHant": "雖說還是學生，也應該為自己的行為負責。"
+      },
+      {
+        "kind": "form",
+        "ja": "値段が安くなった（　）、まだ簡単に買える金額ではない。",
+        "furigana": "{値段|ねだん}が{安|やす}くなった（　）、まだ{簡単|かんたん}に{買|か}える{金額|きんがく}ではない。",
+        "options": ["ばかりか", "どころか", "とはいえ", "からには"],
+        "answer": 2,
+        "en": "It may have become cheaper, but it's still not an amount you can spend without a second thought.",
+        "zhHant": "雖說價格變便宜了，但還不是能隨手買下的金額。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{夏休|なつやす}み",
+        "pieces": ["とはいえ", "{毎日|まいにち}", "{遊|あそ}んで", "ばかり"],
+        "suffix": "はいられない。",
+        "en": "It may be summer vacation, but I can't just play every day.",
+        "zhHant": "雖說是暑假，也不能每天只顧著玩。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-042",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜といっても",
+    "formation": "普通形（N・な形容詞は「だ」なしでも可）+ といっても／文頭：といっても、",
+    "meaning": {
+      "en": "although I say …, (it's actually not much)",
+      "zhHant": "雖說是…，其實（並沒有那麼…）"
+    },
+    "explanation": {
+      "en": "AといってもB mentions A and then immediately corrects the impression it might give, usually saying the reality is smaller or less impressive: 料理ができるといっても、簡単なものだけです ('I say I can cook, but only simple things'). It is common in conversation and can also start a sentence: といっても、三日だけなんですけど ('Mind you, it's only three days').",
+      "zhHant": "「AといってもB」先提出A，再馬上修正A可能給人的印象，通常是說實際情況沒那麼多、沒那麼厲害：「料理ができるといっても、簡単なものだけです」（雖說會做菜，其實也只會做簡單的）。在對話中很常用，也可以放在句首：「といっても、三日だけなんですけど」（不過也只有三天而已）。"
+    },
+    "notes": {
+      "en": "The point is lowering expectations, so it is perfect for modesty about yourself (社長といっても、社員は五人だけです). とはいえ (previous point) is more formal and simply concedes a fact, while といっても is conversational and heads off a possible misunderstanding. Don't confuse it with 何度言っても ('no matter how many times I say it'), where 言う keeps its literal meaning, or with といえば ('speaking of').",
+      "zhHant": "重點在降低對方的期待，所以很適合用來謙虛地說自己（「社長といっても、社員は五人だけです」）。上一個句型「とはいえ」比較正式，單純讓步承認事實；「といっても」偏口語，用來事先修正可能的誤會。不要和「何度言っても」（不管說幾次）混淆，那裡的「言う」是字面上的『說』；也不要和「といえば」（說到…）搞混。"
+    },
+    "keys": ["といっても"],
+    "examples": [
+      {
+        "ja": "英語が話せるといっても、日常会話ができる程度です。",
+        "furigana": "{英語|えいご}が{話|はな}せるといっても、{日常|にちじょう}{会話|かいわ}ができる{程度|ていど}です。",
+        "en": "I say I can speak English, but it's only enough for everyday conversation.",
+        "zhHant": "雖說會講英語，其實也只是能應付日常會話的程度。"
+      },
+      {
+        "ja": "来週から休暇です。といっても、三日だけなんですけどね。",
+        "furigana": "{来週|らいしゅう}から{休暇|きゅうか}です。といっても、{三日|みっか}だけなんですけどね。",
+        "en": "I'm on vacation from next week. Mind you, it's only three days.",
+        "zhHant": "我下週開始放假。不過也只有三天而已啦。"
+      },
+      {
+        "ja": "社長といっても、社員が五人しかいない小さな会社なんです。",
+        "furigana": "{社長|しゃちょう}といっても、{社員|しゃいん}が{五人|ごにん}しかいない{小|ちい}さな{会社|かいしゃ}なんです。",
+        "en": "I may be the company president, but it's a small company with only five employees.",
+        "zhHant": "雖說是社長，其實只是個只有五名員工的小公司。"
+      },
+      {
+        "ja": "雪が降ったといっても、少し積もった程度で、電車は普通に動いています。",
+        "furigana": "{雪|ゆき}が{降|ふ}ったといっても、{少|すこ}し{積|つ}もった{程度|ていど}で、{電車|でんしゃ}は{普通|ふつう}に{動|うご}いています。",
+        "en": "It did snow, but only a light covering, and the trains are running normally.",
+        "zhHant": "雖說下了雪，也只是稍微積了一點，電車都正常行駛。"
+      }
+    ],
+    "similar": ["n2-g-041", "n2-g-040", "n3-g-052", "n3-g-027"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "料理が（　）といっても、カレーぐらいしか作れません。",
+        "furigana": "{料理|りょうり}が（　）といっても、カレーぐらいしか{作|つく}れません。",
+        "options": ["できて", "できる", "でき", "できれば"],
+        "answer": 1,
+        "en": "I say I can cook, but curry is about all I can make.",
+        "zhHant": "雖說會做菜，其實也只會煮咖哩而已。"
+      },
+      {
+        "kind": "form",
+        "ja": "昔、海外に住んでいた（　）、半年だけなので、英語はあまり話せません。",
+        "furigana": "{昔|むかし}、{海外|かいがい}に{住|す}んでいた（　）、{半年|はんとし}だけなので、{英語|えいご}はあまり{話|はな}せません。",
+        "options": ["といえば", "といっても", "というと", "とすれば"],
+        "answer": 1,
+        "en": "I did live abroad once, but only for six months, so I can't speak much English.",
+        "zhHant": "我以前雖說在國外住過，但也只有半年，所以英語說得不太好。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{休|やす}みが{取|と}れた",
+        "pieces": ["といっても", "{週末|しゅうまつ}を", "{入|い}れて", "{三日|みっか}"],
+        "suffix": "だけです。",
+        "en": "I did manage to get some time off, but it's only three days, including the weekend.",
+        "zhHant": "雖說請到了假，其實連週末在內也只有三天。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-043",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜にしても／〜にしろ／〜にせよ",
+    "formation": "普通形（N・な形容詞は「だ」なし、または「である」）+ にしても／にしろ／にせよ；AにしろBにしろ",
+    "meaning": {
+      "en": "even if …; even granting that …; whether … or …",
+      "zhHant": "即使…也…；就算…；不論是…還是…"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. (1) Concession: it accepts A, as a fact or a supposition, but says that B still holds: 忙しいにしても、連絡ぐらいはするべきだ ('Even if you're busy, you should at least get in touch'). (2) AにしろBにしろ or AにせよBにせよ means 'whether A or B, either way': 行くにしろ行かないにしろ、早めに返事をください ('Whether you go or not, please let me know soon').",
+      "zhHant": "這個句型有兩種用法。（1）讓步：先接受A（事實或假設），但B仍然成立：「忙しいにしても、連絡ぐらいはするべきだ」（就算再忙，至少也該聯絡一下）。（2）「AにしろBにしろ」「AにせよBにせよ」表示『不論A還是B，都…』：「行くにしろ行かないにしろ、早めに返事をください」（不管去不去，都請早點回覆）。"
+    },
+    "notes": {
+      "en": "The three forms differ in register: にしても is conversational, にしろ is firmer and a little blunt, and にせよ is formal and written. The second half is usually the speaker's judgment, advice or criticism (べきだ, たほうがいい). Compare としても (N3), a pure supposition, and にしては (N3, 'for a …'): 子どもにしては上手だ means 'good for a child'. Useful set phrases are いずれにせよ ('in any case') and 何にしても ('whatever happens').",
+      "zhHant": "三種形式的語體不同：「にしても」偏口語，「にしろ」語氣較強、略顯直接，「にせよ」正式、偏書面。後半句通常是說話者的判斷、建議或批評（「べきだ」「たほうがいい」）。請和N3的「としても」（純粹假設）以及「にしては」（以…來說）比較：「子どもにしては上手だ」是『以小孩來說算很厲害』。常用的固定說法有「いずれにせよ」（無論如何）、「何にしても」（不管怎樣）。"
+    },
+    "keys": ["にしても", "にしろ", "にせよ"],
+    "examples": [
+      {
+        "ja": "忙しいにしても、連絡ぐらいはしてほしかった。",
+        "furigana": "{忙|いそが}しいにしても、{連絡|れんらく}ぐらいはしてほしかった。",
+        "en": "Even if you were busy, I wish you had at least got in touch.",
+        "zhHant": "就算再忙，至少也希望你聯絡一下。"
+      },
+      {
+        "ja": "参加するにせよしないにせよ、今週中に返事をください。",
+        "furigana": "{参加|さんか}するにせよしないにせよ、{今週中|こんしゅうちゅう}に{返事|へんじ}をください。",
+        "en": "Whether or not you'll take part, please reply by the end of this week.",
+        "zhHant": "不論參不參加，都請在這週內回覆。"
+      },
+      {
+        "ja": "冗談にしても、言っていいことと悪いことがある。",
+        "furigana": "{冗談|じょうだん}にしても、{言|い}っていいことと{悪|わる}いことがある。",
+        "en": "Even as a joke, there are things you can say and things you can't.",
+        "zhHant": "就算是開玩笑，有些話能說，有些話不能說。"
+      },
+      {
+        "ja": "どの案を選ぶにしろ、予算の問題は避けられないだろう。",
+        "furigana": "どの{案|あん}を{選|えら}ぶにしろ、{予算|よさん}の{問題|もんだい}は{避|さ}けられないだろう。",
+        "en": "Whichever plan we choose, we probably can't avoid the budget problem.",
+        "zhHant": "不管選哪個方案，預算問題恐怕都避免不了。"
+      }
+    ],
+    "similar": ["n3-g-019", "n3-g-042", "n4-g-020", "n2-g-044"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "たとえ冗談（　）、人の失敗を笑うのはよくない。",
+        "furigana": "たとえ{冗談|じょうだん}（　）、{人|ひと}の{失敗|しっぱい}を{笑|わら}うのはよくない。",
+        "options": ["にしては", "にとって", "にしても", "に{対|たい}して"],
+        "answer": 2,
+        "en": "Even as a joke, it's not nice to laugh at other people's mistakes.",
+        "zhHant": "就算是開玩笑，嘲笑別人的失敗也不好。"
+      },
+      {
+        "kind": "form",
+        "ja": "どんな理由がある（　）、約束を破るのはよくない。",
+        "furigana": "どんな{理由|りゆう}がある（　）、{約束|やくそく}を{破|やぶ}るのはよくない。",
+        "options": ["ばかりに", "ものの", "どころか", "にせよ"],
+        "answer": 3,
+        "en": "Whatever the reason, it's wrong to break a promise.",
+        "zhHant": "不管有什麼理由，違背承諾都是不對的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{理由|りゆう}は",
+        "pieces": ["{何|なん}で", "ある", "にせよ", "{連絡|れんらく}もせずに"],
+        "suffix": "{休|やす}むのはよくない。",
+        "en": "Whatever the reason, it's wrong to take the day off without even letting anyone know.",
+        "zhHant": "不管理由是什麼，連聯絡都不聯絡就請假是不對的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-044",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜たところで",
+    "formation": "Vた形 + ところで（＋否定・無駄だという表現）",
+    "meaning": {
+      "en": "even if (you) did …, (it would be no use)",
+      "zhHant": "即使…也（沒用）；就算…也…"
+    },
+    "explanation": {
+      "en": "AたところでB says that even if you did A, it would make no difference, or only a small one: 今から急いだところで、間に合わない ('Even if we hurry now, we won't make it'). The verb is always in the た-form, even when talking about the future. The second half is negative, useless or small (〜ない, 無駄だ, せいぜい〜だ), and いくら, どんなに or 何度 often comes in the first half.",
+      "zhHant": "「AたところでB」表示就算做了A，也沒有用，或效果很小：「今から急いだところで、間に合わない」（就算現在趕，也來不及了）。即使說的是未來，動詞也一定用「た」形。後半句是否定、沒用或很少的說法（「〜ない」「無駄だ」「せいぜい〜だ」），前半句常加「いくら」「どんなに」「何度」。"
+    },
+    "notes": {
+      "en": "It carries resignation: the speaker has already decided A is pointless. Plain ても (N4) is neutral and can be followed by anything, but たところで always leads to 'no use'; in casual speech たって (N3) is similar. Don't confuse it with たところ (N3, 'when I did …, it turned out that …') or with ところで ('by the way') at the start of a sentence. It is used in both speech and writing.",
+      "zhHant": "帶有放棄的語氣：說話者已經認定做A也沒用。N4的「ても」語氣中性，後面接什麼都可以，「たところで」則一定接『沒用』；口語中N3的「たって」意思相近。不要和N3的「たところ」（做了…結果發現…）或句首的「ところで」（對了、順便一提）混淆。口語、書面都能用。"
+    },
+    "keys": ["たところで", "だところで"],
+    "examples": [
+      {
+        "ja": "今から急いだところで、もう最終電車には間に合わないよ。",
+        "furigana": "{今|いま}から{急|いそ}いだところで、もう{最終|さいしゅう}{電車|でんしゃ}には{間|ま}に{合|あ}わないよ。",
+        "en": "Even if we hurry now, we won't make the last train.",
+        "zhHant": "就算現在趕，也趕不上末班車了啦。"
+      },
+      {
+        "ja": "いくら謝ったところで、彼は許してくれないだろう。",
+        "furigana": "いくら{謝|あやま}ったところで、{彼|かれ}は{許|ゆる}してくれないだろう。",
+        "en": "No matter how much I apologise, he probably won't forgive me.",
+        "zhHant": "不管再怎麼道歉，他大概都不會原諒我吧。"
+      },
+      {
+        "ja": "一人で悩んだところで、何も解決しませんよ。",
+        "furigana": "{一人|ひとり}で{悩|なや}んだところで、{何|なに}も{解決|かいけつ}しませんよ。",
+        "en": "Worrying about it on your own won't solve anything.",
+        "zhHant": "就算一個人煩惱，也什麼都解決不了喔。"
+      },
+      {
+        "ja": "給料が上がったところで、せいぜい月に数千円です。",
+        "furigana": "{給料|きゅうりょう}が{上|あ}がったところで、せいぜい{月|つき}に{数千円|すうせんえん}です。",
+        "en": "Even if I get a raise, it'll be a few thousand yen a month at most.",
+        "zhHant": "就算加薪，頂多也只是每個月多幾千日圓。"
+      }
+    ],
+    "similar": ["n3-g-021", "n3-g-013", "n2-g-043", "n4-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "今になって（　）ところで、結果は変わらない。",
+        "furigana": "{今|いま}になって（　）ところで、{結果|けっか}は{変|か}わらない。",
+        "options": ["{後悔|こうかい}する", "{後悔|こうかい}した", "{後悔|こうかい}して", "{後悔|こうかい}しよう"],
+        "answer": 1,
+        "en": "Regretting it now won't change the result.",
+        "zhHant": "事到如今再後悔，結果也不會改變。"
+      },
+      {
+        "kind": "form",
+        "ja": "いくら説明したところで、子どもには（　）。",
+        "furigana": "いくら{説明|せつめい}したところで、{子|こ}どもには（　）。",
+        "options": ["{分|わ}かるはずだ", "{分|わ}からないだろう", "{分|わ}かってもらえた", "{分|わ}かりやすい"],
+        "answer": 1,
+        "en": "No matter how much you explain it, a child probably won't understand.",
+        "zhHant": "不管再怎麼解釋，小孩大概也聽不懂吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会議|かいぎ}が{終|お}わってから",
+        "pieces": ["{文句|もんく}を", "{言|い}った", "ところで", "{決定|けってい}は"],
+        "suffix": "{変|か}わらない。",
+        "en": "Complaining after the meeting is over won't change the decision.",
+        "zhHant": "會議結束後才抱怨，決定也不會改變。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-045",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜ないまでも",
+    "formation": "Vない形 + までも",
+    "meaning": {
+      "en": "even if not (quite) …, at least …",
+      "zhHant": "即使不到…，至少也…；就算不…，也…"
+    },
+    "explanation": {
+      "en": "AないまでもB says that even if the higher level A isn't reached, at least the lower level B is, or should be: 毎日とは言わないまでも、週に二、三回は運動したほうがいい ('I won't say every day, but you should exercise at least two or three times a week'). The second half often contains せめて, 少なくとも, べきだ, たい or ほしい, and the set phrase 〜とは言わないまでも is very common.",
+      "zhHant": "「AないまでもB」表示就算達不到較高程度的A，至少也要（或已經）達到較低程度的B：「毎日とは言わないまでも、週に二、三回は運動したほうがいい」（不說每天，至少一週也該運動兩三次）。後半句常有「せめて」「少なくとも」「べきだ」「たい」「ほしい」，「〜とは言わないまでも」是非常常見的固定說法。"
+    },
+    "notes": {
+      "en": "A is the bigger or ideal level and B the smaller one, so don't reverse them: ✗ 週に一回とは言わないまでも、毎日運動したい. It sounds somewhat formal and is used in writing and careful speech. Don't confuse it with までもない (lesson 13, 'there's no need to'), which looks similar but means something else. Chinese 『就算不…，至少也…』 is a close match.",
+      "zhHant": "A是較高或理想的程度，B是較低的程度，順序不能顛倒：✗「週に一回とは言わないまでも、毎日運動したい」。語氣稍微正式，書面和比較慎重的口語都能用。不要和第13課長得很像、意思卻是『沒必要…』的「までもない」混淆。中文的『就算不…，至少也…』很接近。"
+    },
+    "keys": ["ないまでも"],
+    "examples": [
+      {
+        "ja": "毎日とは言わないまでも、週に二、三回は運動したほうがいいですよ。",
+        "furigana": "{毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{二|に}、{三回|さんかい}は{運動|うんどう}したほうがいいですよ。",
+        "en": "I won't say every day, but you should exercise at least two or three times a week.",
+        "zhHant": "不說每天，至少一週也該運動兩三次比較好喔。"
+      },
+      {
+        "ja": "優勝できないまでも、せめて一回は勝ちたい。",
+        "furigana": "{優勝|ゆうしょう}できないまでも、せめて{一回|いっかい}は{勝|か}ちたい。",
+        "en": "Even if we can't win the championship, I want to win at least one game.",
+        "zhHant": "就算拿不到冠軍，至少也想贏一場。"
+      },
+      {
+        "ja": "全員とは言わないまでも、半分ぐらいの社員はこの案に反対している。",
+        "furigana": "{全員|ぜんいん}とは{言|い}わないまでも、{半分|はんぶん}ぐらいの{社員|しゃいん}はこの{案|あん}に{反対|はんたい}している。",
+        "en": "Not everyone, but about half of the employees are against this proposal.",
+        "zhHant": "雖說不是全部，但大約有一半的員工反對這個方案。"
+      },
+      {
+        "ja": "手伝わないまでも、せめて邪魔はしないでもらえますか。",
+        "furigana": "{手伝|てつだ}わないまでも、せめて{邪魔|じゃま}はしないでもらえますか。",
+        "en": "Even if you won't help, could you at least not get in the way?",
+        "zhHant": "就算不幫忙，至少也別礙手礙腳好嗎？"
+      }
+    ],
+    "similar": ["n2-g-096", "n2-g-043", "n2-g-041"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "プロとは（　）までも、彼はかなり歌が上手だ。",
+        "furigana": "プロとは（　）までも、{彼|かれ}はかなり{歌|うた}が{上手|じょうず}だ。",
+        "options": ["{言|い}わず", "{言|い}わない", "{言|い}った", "{言|い}おう"],
+        "answer": 1,
+        "en": "I wouldn't call him a professional, but he sings quite well.",
+        "zhHant": "雖說稱不上專業，但他歌唱得相當好。"
+      },
+      {
+        "kind": "form",
+        "ja": "全部は覚えられない（　）、大事な単語だけは覚えておこう。",
+        "furigana": "{全部|ぜんぶ}は{覚|おぼ}えられない（　）、{大事|だいじ}な{単語|たんご}だけは{覚|おぼ}えておこう。",
+        "options": ["までも", "ばかりか", "どころか", "{上|うえ}に"],
+        "answer": 0,
+        "en": "Even if I can't memorise all of them, let me at least learn the important words.",
+        "zhHant": "就算沒辦法全部記住，至少也要把重要的單字記起來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{毎日|まいにち}とは",
+        "pieces": ["{言|い}わない", "までも", "{週|しゅう}に", "{一度|いちど}は"],
+        "suffix": "{電話|でんわ}してね。",
+        "en": "I won't ask for every day, but call me at least once a week, okay?",
+        "zhHant": "不說每天，至少一週也要打一次電話給我喔。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-046",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜どころか",
+    "formation": "普通形（な形容詞は「な」、N はそのまま）+ どころか",
+    "meaning": {
+      "en": "far from …; let alone …; on the contrary",
+      "zhHant": "別說…了，連…；不但不…反而…"
+    },
+    "explanation": {
+      "en": "どころか strongly denies A and replaces it with B, which goes the other way or much further. (1) 'Far from A, actually B': 雨は止むどころか、ますます強くなってきた ('Far from stopping, the rain got even heavier'). (2) 'Let alone A, not even B': 旅行どころか、週末に休むこともできない ('Let alone a trip, I can't even rest on weekends'), where B is a smaller thing and the sentence is negative.",
+      "zhHant": "「どころか」強烈否定A，再提出方向相反或程度更甚的B。（1）『不但不A，反而B』：「雨は止むどころか、ますます強くなってきた」（雨不但沒停，反而越下越大）。（2）『別說A了，連B都…』：「旅行どころか、週末に休むこともできない」（別說旅行了，連週末都沒辦法休息），這時B是更小的事，句子是否定。"
+    },
+    "notes": {
+      "en": "B always goes against what the listener expects. Compare ばかりか (lesson 3), which adds something in the same direction (英語ばかりか、中国語も話せる), while どころか rejects A (英語どころか、日本語の敬語もまだ苦手だ). In use (2) the second half normally has も or さえ and a negative verb. It is used in both speech and writing; Chinese 『別說…了』 or 『非但不…反而…』 fits well.",
+      "zhHant": "B一定和聽話者的預期相反。請和第3課的「ばかりか」比較：「ばかりか」是往同一個方向追加（「英語ばかりか、中国語も話せる」），「どころか」則是否定A（「英語どころか、日本語の敬語もまだ苦手だ」）。用法（2）的後半句通常有「も」或「さえ」，並接否定。口語、書面都能用；中文的『別說…了』『非但不…反而…』很貼切。"
+    },
+    "keys": ["どころか"],
+    "examples": [
+      {
+        "ja": "薬を飲んだのに、熱は下がるどころか、ますます上がってきた。",
+        "furigana": "{薬|くすり}を{飲|の}んだのに、{熱|ねつ}は{下|さ}がるどころか、ますます{上|あ}がってきた。",
+        "en": "I took medicine, but far from going down, my fever kept getting higher.",
+        "zhHant": "明明吃了藥，燒不但沒退，反而越來越高。"
+      },
+      {
+        "ja": "忙しくて、旅行どころか、週末に休むこともできません。",
+        "furigana": "{忙|いそが}しくて、{旅行|りょこう}どころか、{週末|しゅうまつ}に{休|やす}むこともできません。",
+        "en": "I'm so busy that, let alone travelling, I can't even rest on weekends.",
+        "zhHant": "忙到別說旅行了，連週末都沒辦法休息。"
+      },
+      {
+        "ja": "彼は反省するどころか、私のせいだと言い出した。",
+        "furigana": "{彼|かれ}は{反省|はんせい}するどころか、{私|わたし}のせいだと{言|い}い{出|だ}した。",
+        "en": "Far from reflecting on what he'd done, he started saying it was my fault.",
+        "zhHant": "他不但沒有反省，反而說是我的錯。"
+      },
+      {
+        "ja": "貯金どころか、毎月の生活費も足りないくらいだ。",
+        "furigana": "{貯金|ちょきん}どころか、{毎月|まいつき}の{生活費|せいかつひ}も{足|た}りないくらいだ。",
+        "en": "Forget saving money; I barely have enough to cover my living costs each month.",
+        "zhHant": "別說存錢了，連每個月的生活費都快不夠了。"
+      }
+    ],
+    "similar": ["n2-g-024", "n2-g-047", "n3-g-062", "n2-g-028"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "新しい方法を試したのに、作業は早くなる（　）、かえって時間がかかるようになった。",
+        "furigana": "{新|あたら}しい{方法|ほうほう}を{試|ため}したのに、{作業|さぎょう}は{早|はや}くなる（　）、かえって{時間|じかん}がかかるようになった。",
+        "options": ["どころか", "ばかりか", "{上|うえ}に", "うちに"],
+        "answer": 0,
+        "en": "We tried a new method, but far from speeding up, the work actually started taking longer.",
+        "zhHant": "明明試了新方法，作業不但沒變快，反而更花時間了。"
+      },
+      {
+        "kind": "form",
+        "ja": "母はパソコン（　）、スマホの使い方もよく分からないそうだ。",
+        "furigana": "{母|はは}はパソコン（　）、スマホの{使|つか}い{方|かた}もよく{分|わ}からないそうだ。",
+        "options": ["こそ", "どころか", "に{限|かぎ}って", "ばかりに"],
+        "answer": 1,
+        "en": "Apparently my mother doesn't really know how to use a smartphone, let alone a computer.",
+        "zhHant": "聽說我媽別說電腦了，連手機都不太會用。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}は",
+        "pieces": ["{止|や}む", "どころか", "ますます", "{強|つよ}く"],
+        "suffix": "なってきた。",
+        "en": "Far from stopping, the rain only got heavier.",
+        "zhHant": "雨不但沒停，反而越下越大。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-047",
+    "level": "N2",
+    "lesson": 6,
+    "pattern": "〜どころではない",
+    "formation": "V辞書形／N + どころではない（程度：い形容詞 + どころではない）（話し言葉：どころじゃない）",
+    "meaning": {
+      "en": "this is no time for …; … is out of the question",
+      "zhHant": "哪有心思…；根本顧不上…；不是…的時候"
+    },
+    "explanation": {
+      "en": "Aどころではない says that, because of the present situation, A is impossible or not something you can even think about: 明日が締め切りなので、飲み会どころではない ('The deadline is tomorrow, so going out drinking is out of the question'). It follows nouns, often for leisure or plans (花見, 旅行, 勉強), or the dictionary form of verbs. After an adjective it can also mean 'far beyond …': 寒いどころではない ('it's way worse than just cold').",
+      "zhHant": "「Aどころではない」表示因為眼前的狀況，A根本不可能，或連想的心思都沒有：「明日が締め切りなので、飲み会どころではない」（明天就截止了，哪有心思去聚餐）。接在名詞後面（常是休閒或計畫，例如「花見」「旅行」「勉強」）或動詞辭書形後面。接在形容詞後面還能表示『遠遠不只…』：「寒いどころではない」（何止是冷而已）。"
+    },
+    "notes": {
+      "en": "It closes the sentence, while どころか (previous point) links two clauses. Use it to describe your own or someone's circumstances, not as a polite refusal to a customer. どころじゃない is the casual spoken form; in writing use どころではない. Chinese 『哪有心思…』 or 『根本顧不上…』 matches the feeling. Compare てはいられない (lesson 13), which says you can't afford to keep doing something.",
+      "zhHant": "「どころではない」用在句尾，上一個句型「どころか」則用來連接兩個子句。用於描述自己或某人的處境，不適合拿來禮貌地拒絕客人。「どころじゃない」是口語形式，書面用「どころではない」。中文的『哪有心思…』『根本顧不上…』很能表達這種感覺。也可以和第13課的「てはいられない」（不能再…下去）比較。"
+    },
+    "keys": ["どころでは", "どころじゃ"],
+    "examples": [
+      {
+        "ja": "明日が締め切りなので、飲み会どころではありません。",
+        "furigana": "{明日|あした}が{締|し}め{切|き}りなので、{飲|の}み{会|かい}どころではありません。",
+        "en": "The deadline is tomorrow, so going out drinking is out of the question.",
+        "zhHant": "明天就截止了，哪有心思去聚餐。"
+      },
+      {
+        "ja": "子どもが熱を出して、のんびり旅行を楽しむどころではなかった。",
+        "furigana": "{子|こ}どもが{熱|ねつ}を{出|だ}して、のんびり{旅行|りょこう}を{楽|たの}しむどころではなかった。",
+        "en": "Our child came down with a fever, so relaxing and enjoying the trip was out of the question.",
+        "zhHant": "孩子發燒了，根本沒辦法悠閒地享受旅行。"
+      },
+      {
+        "ja": "引っ越しの準備で忙しくて、今は趣味どころじゃないよ。",
+        "furigana": "{引|ひ}っ{越|こ}しの{準備|じゅんび}で{忙|いそが}しくて、{今|いま}は{趣味|しゅみ}どころじゃないよ。",
+        "en": "I'm busy getting ready to move, so I've got no time for hobbies right now.",
+        "zhHant": "我正忙著準備搬家，現在哪有心思管什麼興趣。"
+      },
+      {
+        "ja": "山の上は寒いどころではなく、指が痛くなるほどだった。",
+        "furigana": "{山|やま}の{上|うえ}は{寒|さむ}いどころではなく、{指|ゆび}が{痛|いた}くなるほどだった。",
+        "en": "It wasn't just cold at the top of the mountain; it was so cold my fingers hurt.",
+        "zhHant": "山上何止是冷，冷到手指都痛了。"
+      }
+    ],
+    "similar": ["n2-g-046", "n2-g-095"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "隣の部屋の工事がうるさくて、勉強（　）。",
+        "furigana": "{隣|となり}の{部屋|へや}の{工事|こうじ}がうるさくて、{勉強|べんきょう}（　）。",
+        "options": ["どころか", "どころではない", "にすぎない", "に{限|かぎ}る"],
+        "answer": 1,
+        "en": "The construction work next door is so noisy that studying is out of the question.",
+        "zhHant": "隔壁房間施工太吵了，根本沒辦法唸書。"
+      },
+      {
+        "kind": "form",
+        "ja": "仕事がたくさん残っていて、ゆっくり（　）どころではない。",
+        "furigana": "{仕事|しごと}がたくさん{残|のこ}っていて、ゆっくり（　）どころではない。",
+        "options": ["{休|やす}んで", "{休|やす}む", "{休|やす}もう", "{休|やす}んだ"],
+        "answer": 1,
+        "en": "I've got a lot of work left, so taking it easy is out of the question.",
+        "zhHant": "工作還剩一大堆，哪有空好好休息。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{試験|しけん}の{前|まえ}の{日|ひ}なので、",
+        "pieces": ["{友達|ともだち}と", "{遊|あそ}ぶ", "どころでは", "ない"],
+        "suffix": "んです。",
+        "en": "It's the day before the exam, so hanging out with friends is out of the question.",
+        "zhHant": "明天就要考試了，哪有心思跟朋友出去玩。"
+      }
+    ]
+  }
+]

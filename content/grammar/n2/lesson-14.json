@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n2-g-099",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ものがある",
+    "formation": "V辞書形・Vない形／い形容詞〜い／な形容詞〜な + ものがある",
+    "meaning": {
+      "en": "there is something (moving, impressive …) about; really is …",
+      "zhHant": "確實有…之處；讓人感到…"
+    },
+    "explanation": {
+      "en": "ものがある expresses a strong impression the speaker gets from something, stated as if pointing out a quality it has: 彼の歌には人の心を動かすものがある ('There's something in his singing that moves people'). It follows a verb or adjective of feeling or evaluation, usually with 〜には marking what you are judging. Common combinations: 心を打つものがある, 見るべきものがある, 光るものがある ('shows real promise'), つらいものがある, 厳しいものがある.",
+      "zhHant": "「ものがある」表示說話者從某件事物感受到的強烈印象，說法上像是指出它本身具有某種特質：「彼の歌には人の心を動かすものがある」（他的歌聲有一種打動人心的力量）。前面接表示感受或評價的動詞、形容詞，評論的對象常用「〜には」提示。常見組合有「心を打つものがある」「見るべきものがある」「光るものがある」（很有潛力）「つらいものがある」「厳しいものがある」。"
+    },
+    "notes": {
+      "en": "もの here is not a physical object; ものがある makes a judgement sound weightier and more reflective than the adjective alone (つらい vs つらいものがある, 'it really is hard'). Don't confuse it with ことがある (N4, 'sometimes …') or with ものだ (N3, a general truth or a memory). It is a bit formal and common in reviews, essays and thoughtful adult conversation.",
+      "zhHant": "這裡的「もの」不是具體的東西；用「ものがある」比單說形容詞更有分量、更像深思後的感想（「つらい」對比「つらいものがある」：確實很難受）。不要和 N4 表示『有時候…』的「ことがある」或 N3 表示常理、回憶的「ものだ」混淆。語氣稍正式，常見於評論、文章和成熟穩重的對話中。"
+    },
+    "keys": ["ものがあ"],
+    "examples": [
+      {
+        "ja": "あの監督の映画には、見る人の心を動かすものがある。",
+        "furigana": "あの{監督|かんとく}の{映画|えいが}には、{見|み}る{人|ひと}の{心|こころ}を{動|うご}かすものがある。",
+        "en": "There's something in that director's films that really moves the audience.",
+        "zhHant": "那位導演的電影，有一股打動觀眾的力量。"
+      },
+      {
+        "ja": "毎日満員電車で一時間かけて通勤するのは、つらいものがあります。",
+        "furigana": "{毎日|まいにち}{満員|まんいん}{電車|でんしゃ}で{一時間|いちじかん}かけて{通勤|つうきん}するのは、つらいものがあります。",
+        "en": "Commuting for an hour on packed trains every day really is tough.",
+        "zhHant": "每天花一個小時擠滿員電車通勤，真的很辛苦。"
+      },
+      {
+        "ja": "まだ若いとはいえ、彼女のアイデアには光るものがある。",
+        "furigana": "まだ{若|わか}いとはいえ、{彼女|かのじょ}のアイデアには{光|ひか}るものがある。",
+        "en": "She may still be young, but her ideas show real promise.",
+        "zhHant": "雖說還年輕，她的點子確實有過人之處。"
+      },
+      {
+        "ja": "三十年住んだ町を離れるのは、寂しいものがありますね。",
+        "furigana": "{三十年|さんじゅうねん}{住|す}んだ{町|まち}を{離|はな}れるのは、{寂|さび}しいものがありますね。",
+        "en": "Leaving a town you've lived in for thirty years must be really hard.",
+        "zhHant": "要離開住了三十年的城市，心裡一定很捨不得吧。"
+      }
+    ],
+    "similar": ["n3-g-067", "n4-g-014", "n2-g-101"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女のスピーチには、聞く人の心に（　）ものがあった。",
+        "furigana": "{彼女|かのじょ}のスピーチには、{聞|き}く{人|ひと}の{心|こころ}に（　）ものがあった。",
+        "options": ["{響|ひび}き", "{響|ひび}いて", "{響|ひび}け", "{響|ひび}く"],
+        "answer": 3,
+        "en": "There was something in her speech that really struck a chord with the listeners.",
+        "zhHant": "她的演講有一股觸動聽眾內心的力量。"
+      },
+      {
+        "kind": "form",
+        "ja": "この店のラーメンのおいしさには、（　）ものがある。",
+        "furigana": "この{店|みせ}のラーメンのおいしさには、（　）ものがある。",
+        "options": ["{特別|とくべつ}だ", "{特別|とくべつ}な", "{特別|とくべつ}で", "{特別|とくべつ}"],
+        "answer": 1,
+        "en": "There's something special about how good this shop's ramen is.",
+        "zhHant": "這家店的拉麵好吃得很特別。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{作家|さっか}の{小説|しょうせつ}には、",
+        "pieces": ["{読|よ}む", "{人|ひと}を", "{引|ひ}きつける", "ものが"],
+        "suffix": "ある。",
+        "en": "There's something about this author's novels that draws readers in.",
+        "zhHant": "這位作家的小說有一種吸引讀者的魅力。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-100",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ものか／〜もんか",
+    "formation": "V辞書形／い形容詞〜い／な形容詞〜な／N + な + ものか（口語：もんか；丁寧：ものですか）",
+    "meaning": {
+      "en": "no way …; as if …; I'll never …",
+      "zhHant": "才不…呢；怎麼可能…；絕不…"
+    },
+    "explanation": {
+      "en": "ものか is an emotional, rhetorical denial: it looks like a question, but it means 'definitely not': あんな人に頼むものか ('I'd never ask someone like him'). With a verb it often shows the speaker's firm resolve; after an adjective it flatly rejects what someone has just said: 「楽な仕事でしょう？」「楽なものか。」 ('Easy? Far from it!'). もんか is the casual spoken form and ものですか the polite one. The intonation falls at the end, unlike a real question.",
+      "zhHant": "「ものか」是帶著情緒的反問式否定：形式上像問句，意思卻是『絕對不…』：「あんな人に頼むものか」（我才不會去拜託那種人）。接動詞時常表示說話者堅決的決心；接形容詞時則是斷然否定對方剛說的話：「楽な仕事でしょう？」「楽なものか。」（輕鬆？才不輕鬆呢！）。「もんか」是口語形式，「ものですか」是禮貌形式。句尾語調下降，和真正的疑問句不同。"
+    },
+    "notes": {
+      "en": "It is strongly emotional and conversational, so keep it out of formal writing and don't use it to superiors. Compare わけがない (N3): わけがない denies on logical grounds ('it can't be'), while ものか is a personal, heated refusal or denial. Don't confuse it with ないものか (N2), which is a wish ('isn't there some way to …?'), or with ことか, an exclamation of degree.",
+      "zhHant": "情緒強烈，屬於口語，不要用在正式文章裡，也不要對上司使用。和 N3 的「わけがない」比較：「わけがない」是根據道理否定可能性（『不可能』），「ものか」則是個人帶著情緒的拒絕或否定。不要和 N2 表示願望的「ないものか」（難道沒有辦法…嗎）或表示感嘆程度的「ことか」搞混。"
+    },
+    "keys": ["もの(です)?か", "もんか"],
+    "examples": [
+      {
+        "ja": "あんな失礼な店には、もう二度と行くものか。",
+        "furigana": "あんな{失礼|しつれい}な{店|みせ}には、もう{二度|にど}と{行|い}くものか。",
+        "en": "I'll never go back to that rude shop again.",
+        "zhHant": "那種沒禮貌的店，我再也不會去了。"
+      },
+      {
+        "ja": "「この仕事、簡単でしょう？」「簡単なものですか。毎日夜中まで残業ですよ。」",
+        "furigana": "「この{仕事|しごと}、{簡単|かんたん}でしょう？」「{簡単|かんたん}なものですか。{毎日|まいにち}{夜中|よなか}まで{残業|ざんぎょう}ですよ。」",
+        "en": "\"This job is easy, isn't it?\" \"Easy? Hardly. I'm doing overtime until midnight every day.\"",
+        "zhHant": "「這份工作很簡單吧？」「哪裡簡單了，我每天都加班到半夜呢。」"
+      },
+      {
+        "ja": "こんなに寒い日に海で泳ぐ人なんて、いるもんか。",
+        "furigana": "こんなに{寒|さむ}い{日|ひ}に{海|うみ}で{泳|およ}ぐ{人|ひと}なんて、いるもんか。",
+        "en": "Who'd go swimming in the sea on a day this cold? Nobody, that's who.",
+        "zhHant": "這麼冷的天，哪會有人去海邊游泳啊。"
+      },
+      {
+        "ja": "あいつにだけは、絶対に負けるもんか。",
+        "furigana": "あいつにだけは、{絶対|ぜったい}に{負|ま}けるもんか。",
+        "en": "He's the one person I will never lose to.",
+        "zhHant": "我絕對不會輸給那傢伙。"
+      }
+    ],
+    "similar": ["n3-g-031", "n2-g-111", "n2-g-117", "n2-g-101"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あんなにひどいことを言われて、（　）ものか。",
+        "furigana": "あんなにひどいことを{言|い}われて、（　）ものか。",
+        "options": ["{許|ゆる}す", "{許|ゆる}して", "{許|ゆる}さない", "{許|ゆる}した"],
+        "answer": 0,
+        "en": "After being told something that cruel, there's no way I'll forgive him.",
+        "zhHant": "被說了那麼過分的話，我才不會原諒他。"
+      },
+      {
+        "kind": "form",
+        "ja": "「この仕事は楽でいいね。」「（　）もんか。毎日残業だよ。」",
+        "furigana": "「この{仕事|しごと}は{楽|らく}でいいね。」「（　）もんか。{毎日|まいにち}{残業|ざんぎょう}だよ。」",
+        "options": ["{楽|らく}だ", "{楽|らく}で", "{楽|らく}な", "{楽|らく}に"],
+        "answer": 2,
+        "en": "\"This job must be nice and easy.\" \"Easy? No way. I'm working overtime every day.\"",
+        "zhHant": "「這份工作很輕鬆，真好啊。」「哪裡輕鬆了，每天都在加班耶。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あの{人|ひと}の{言|い}うことなんか、",
+        "pieces": ["{二度|にど}と", "{信|しん}じて", "やる", "もんか"],
+        "suffix": "。",
+        "en": "I'm never going to believe a word he says again.",
+        "zhHant": "那個人說的話，我再也不會相信了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-101",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ことか",
+    "formation": "疑問詞（どんなに・どれほど・何度など）+ V普通形／い形容詞〜い／な形容詞〜な + ことか",
+    "meaning": {
+      "en": "how (very) …!; how many times …!",
+      "zhHant": "多麼…啊；…了多少次啊"
+    },
+    "explanation": {
+      "en": "ことか turns a sentence into a heartfelt exclamation about degree: 合格したと聞いて、どんなにうれしかったことか ('How happy I was to hear I'd passed!'). It almost always goes with a question word such as どんなに, どれほど, どれだけ, 何度, 何回 or なんと, but it is not a question. The sentence ends with ことか, usually after the plain form.",
+      "zhHant": "「ことか」把句子變成發自內心的感嘆，強調程度之深：「合格したと聞いて、どんなにうれしかったことか」（聽到考上了，不知道有多高興）。幾乎都會和「どんなに」「どれほど」「どれだけ」「何度」「何回」「なんと」等疑問詞一起用，但並不是在發問。句子以「ことか」結尾，前面通常用普通形。"
+    },
+    "notes": {
+      "en": "Without the question word it sounds unnatural, so learn it as a pair: どれほど…ことか. Don't confuse it with ものか, which looks similar but denies something (行くものか, 'I'll never go'), while ことか stresses how much. It has a written, emotional tone, common in essays, letters and speeches; in casual talk people simply say 本当に or すごく.",
+      "zhHant": "少了疑問詞會很不自然，所以請成對記住：「どれほど…ことか」。不要和形式相似的「ものか」搞混：「ものか」是否定（「行くものか」：我才不去），「ことか」則是強調程度。帶有書面、抒情的語氣，常見於文章、書信和演講；日常輕鬆對話一般直接說「本当に」或「すごく」。"
+    },
+    "keys": ["ことか"],
+    "examples": [
+      {
+        "ja": "留学中、家族からの手紙にどれほど支えられたことか。",
+        "furigana": "{留学中|りゅうがくちゅう}、{家族|かぞく}からの{手紙|てがみ}にどれほど{支|ささ}えられたことか。",
+        "en": "While I was studying abroad, I can't tell you how much my family's letters kept me going.",
+        "zhHant": "留學期間，家人的來信不知道給了我多少支持。"
+      },
+      {
+        "ja": "「早く寝なさい」と、子どもに何度言ったことか。",
+        "furigana": "「{早|はや}く{寝|ね}なさい」と、{子|こ}どもに{何度|なんど}{言|い}ったことか。",
+        "en": "I've lost count of how many times I've told my kids to go to bed.",
+        "zhHant": "「快去睡覺」這句話，我不知道對孩子說過多少次了。"
+      },
+      {
+        "ja": "手術が成功したと聞いて、家族はどんなに安心したことか。",
+        "furigana": "{手術|しゅじゅつ}が{成功|せいこう}したと{聞|き}いて、{家族|かぞく}はどんなに{安心|あんしん}したことか。",
+        "en": "How relieved the family was to hear the operation had been a success!",
+        "zhHant": "聽到手術成功，家人不知道有多放心。"
+      },
+      {
+        "ja": "毎日元気に働けることが、なんと幸せなことか。",
+        "furigana": "{毎日|まいにち}{元気|げんき}に{働|はたら}けることが、なんと{幸|しあわ}せなことか。",
+        "en": "What a blessing it is to be able to work in good health every day!",
+        "zhHant": "每天都能健健康康地工作，是多麼幸福的事啊。"
+      }
+    ],
+    "similar": ["n2-g-100", "n2-g-102", "n3-g-035"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "合格の知らせを聞いて、両親はどんなに（　）ことか。",
+        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、{両親|りょうしん}はどんなに（　）ことか。",
+        "options": ["{喜|よろこ}んで", "{喜|よろこ}び", "{喜|よろこ}ぼう", "{喜|よろこ}んだ"],
+        "answer": 3,
+        "en": "How delighted my parents were to hear I'd passed!",
+        "zhHant": "聽到我考上的消息，爸媽不知道有多高興。"
+      },
+      {
+        "kind": "form",
+        "ja": "この日が来るのを、どれほど待った（　）。",
+        "furigana": "この{日|ひ}が{来|く}るのを、どれほど{待|ま}った（　）。",
+        "options": ["ことに", "ことか", "ことなく", "ことだし"],
+        "answer": 1,
+        "en": "How long I've waited for this day to come!",
+        "zhHant": "我不知道等這一天等了多久。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一人|ひとり}{暮|ぐ}らしを{始|はじ}めてから、{母|はは}の{料理|りょうり}を",
+        "pieces": ["{何度|なんど}", "{恋|こい}しく", "{思|おも}った", "ことか"],
+        "suffix": "。",
+        "en": "Since I started living on my own, I can't count how many times I've missed my mother's cooking.",
+        "zhHant": "自從一個人生活以來，我不知道有多少次想念媽媽做的菜。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-102",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ことに（は）",
+    "formation": "Vた形／い形容詞〜い／な形容詞〜な + ことに（は）",
+    "meaning": {
+      "en": "to my (surprise, delight …); what is (surprising) is that",
+      "zhHant": "令人…的是；…的是"
+    },
+    "explanation": {
+      "en": "ことに（は） puts the speaker's feeling first and then gives the fact that caused it: 驚いたことに、彼はもう結婚していた ('To my surprise, he was already married'). It attaches to words of emotion or evaluation: 驚いた, 困った, うれしい, ありがたい, 残念な, 不思議な, 幸いな. Adding は gives a little extra emphasis and sounds more written.",
+      "zhHant": "「ことに（は）」先說出說話者的感受，再說出引起這種感受的事實：「驚いたことに、彼はもう結婚していた」（令人驚訝的是，他已經結婚了）。前面接表示情緒或評價的詞，如「驚いた」「困った」「うれしい」「ありがたい」「残念な」「不思議な」「幸いな」。加上「は」語氣稍強，也更偏書面。"
+    },
+    "notes": {
+      "en": "Only emotion words fit (✗ 行ったことに), and the feeling is the speaker's own, so it suits stories, reports and speeches more than quick chat. It works like English 'Fortunately, …' or 'Sadly, …' and Chinese 令人…的是 or 幸運的是. Don't confuse it with ことになる (N4), or with ことか, which ends a sentence as an exclamation.",
+      "zhHant": "前面只能接表示情緒的詞（✗「行ったことに」），而且是說話者自己的感受，所以比起隨口的閒聊，更適合用在敘述、報告和演講中。用法類似英文的『Fortunately, …』，或中文的『令人…的是』『幸運的是』。不要和 N4 的「ことになる」，或放在句尾表示感嘆的「ことか」搞混。"
+    },
+    "keys": ["ことに(は)?"],
+    "examples": [
+      {
+        "ja": "驚いたことに、十年ぶりに会った友人が同じ会社で働いていた。",
+        "furigana": "{驚|おどろ}いたことに、{十年|じゅうねん}ぶりに{会|あ}った{友人|ゆうじん}が{同|おな}じ{会社|かいしゃ}で{働|はたら}いていた。",
+        "en": "To my surprise, a friend I hadn't seen in ten years turned out to work at the same company.",
+        "zhHant": "令人驚訝的是，十年沒見的朋友竟然在同一家公司上班。"
+      },
+      {
+        "ja": "うれしいことに、私が出したアイデアが新しい商品に使われることになった。",
+        "furigana": "うれしいことに、{私|わたし}が{出|だ}したアイデアが{新|あたら}しい{商品|しょうひん}に{使|つか}われることになった。",
+        "en": "I'm happy to say that an idea I came up with is going to be used in a new product.",
+        "zhHant": "令人高興的是，我提出的點子將被用在新商品上。"
+      },
+      {
+        "ja": "残念なことに、雨のため花火大会は中止になりました。",
+        "furigana": "{残念|ざんねん}なことに、{雨|あめ}のため{花火|はなび}{大会|たいかい}は{中止|ちゅうし}になりました。",
+        "en": "Unfortunately, the fireworks festival was cancelled because of rain.",
+        "zhHant": "很遺憾，煙火大會因為下雨取消了。"
+      },
+      {
+        "ja": "困ったことには、その書類がどこにあるのか誰も知らないのです。",
+        "furigana": "{困|こま}ったことには、その{書類|しょるい}がどこにあるのか{誰|だれ}も{知|し}らないのです。",
+        "en": "The trouble is, nobody knows where that document is.",
+        "zhHant": "傷腦筋的是，沒有人知道那份文件在哪裡。"
+      }
+    ],
+    "similar": ["n2-g-101", "n2-g-031", "n4-g-013"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）ことに、財布を拾った人が交番に届けてくれた。",
+        "furigana": "（　）ことに、{財布|さいふ}を{拾|ひろ}った{人|ひと}が{交番|こうばん}に{届|とど}けてくれた。",
+        "options": ["ありがたく", "ありがたい", "ありがたさ", "ありがたくて"],
+        "answer": 1,
+        "en": "Thankfully, the person who found my wallet took it to the police box.",
+        "zhHant": "值得慶幸的是，撿到我錢包的人把它送到了派出所。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）ことに、台風で帰りの飛行機が飛ばなくなってしまった。",
+        "furigana": "（　）ことに、{台風|たいふう}で{帰|かえ}りの{飛行機|ひこうき}が{飛|と}ばなくなってしまった。",
+        "options": ["{困|こま}って", "{困|こま}り", "{困|こま}ろう", "{困|こま}った"],
+        "answer": 3,
+        "en": "Unfortunately for us, our flight home was grounded by the typhoon.",
+        "zhHant": "傷腦筋的是，回程的班機因為颱風停飛了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "",
+        "pieces": ["{残念|ざんねん}な", "ことに", "{楽|たの}しみに", "していた"],
+        "suffix": "{旅行|りょこう}に、{仕事|しごと}で{行|い}けなくなった。",
+        "en": "Sadly, because of work I can no longer go on the trip I'd been looking forward to.",
+        "zhHant": "很遺憾，期待已久的旅行因為工作去不成了。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-103",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ことなく",
+    "formation": "V辞書形 + ことなく",
+    "meaning": {
+      "en": "without (ever) …",
+      "zhHant": "不…；沒有…（就）…"
+    },
+    "explanation": {
+      "en": "ことなく is the written way to say 'without doing': 彼は一日も休むことなく働き続けた ('He kept working without taking a single day off'). Attach it to the dictionary form. It often stresses that something you might expect (rest, hesitation, giving up, being noticed) never happened, so it often appears with 一度も, 一日も, 最後まで, 迷う, あきらめる or 恐れる.",
+      "zhHant": "「ことなく」是『不做…（而…）』的書面說法：「彼は一日も休むことなく働き続けた」（他一天也沒休息，一直工作）。接在動詞辭書形後面。常用來強調原本可能發生的事（休息、猶豫、放棄、被發現）一次也沒有發生，所以常和「一度も」「一日も」「最後まで」「迷う」「あきらめる」「恐れる」等一起出現。"
+    },
+    "notes": {
+      "en": "It means the same as ずに (N4) and ないで (N5) but sounds formal and written: news, speeches, essays, company messages. ないで can also mean 'instead of' (バスに乗らないで歩いた); ことなく only means 'without', and it often carries admiration for someone's persistence. For ordinary daily actions it sounds overly dramatic: 朝ご飯を食べずに出かけた is more natural than 食べることなく.",
+      "zhHant": "意思和 N4 的「ずに」、N5 的「ないで」相同，但語氣正式、偏書面，常見於新聞、演講、文章和公司的公告。「ないで」還可以表示『不做A而改做B』（「バスに乗らないで歩いた」），「ことなく」則只有『沒有…』的意思，而且常帶有讚嘆對方堅持不懈的語感。用在日常小事上會顯得太誇張：「朝ご飯を食べずに出かけた」比「食べることなく」自然。"
+    },
+    "keys": ["ことなく"],
+    "examples": [
+      {
+        "ja": "彼は三十年間、一日も休むことなく店を開け続けた。",
+        "furigana": "{彼|かれ}は{三十年間|さんじゅうねんかん}、{一日|いちにち}も{休|やす}むことなく{店|みせ}を{開|あ}け{続|つづ}けた。",
+        "en": "For thirty years, he kept his shop open without taking a single day off.",
+        "zhHant": "三十年來，他一天也沒休息，每天都開店營業。"
+      },
+      {
+        "ja": "失敗を恐れることなく、新しいことに挑戦してほしい。",
+        "furigana": "{失敗|しっぱい}を{恐|おそ}れることなく、{新|あたら}しいことに{挑戦|ちょうせん}してほしい。",
+        "en": "I want you to take on new challenges without being afraid of failure.",
+        "zhHant": "希望你們不要害怕失敗，勇於挑戰新事物。"
+      },
+      {
+        "ja": "その秘密は、誰にも知られることなく今日まで守られてきた。",
+        "furigana": "その{秘密|ひみつ}は、{誰|だれ}にも{知|し}られることなく{今日|きょう}まで{守|まも}られてきた。",
+        "en": "That secret has been kept to this day without anyone finding out.",
+        "zhHant": "那個秘密一直沒有被任何人知道，保守到了今天。"
+      },
+      {
+        "ja": "どうすれば、途中であきらめることなく勉強を続けられるでしょうか。",
+        "furigana": "どうすれば、{途中|とちゅう}であきらめることなく{勉強|べんきょう}を{続|つづ}けられるでしょうか。",
+        "en": "How can I keep studying without giving up halfway?",
+        "zhHant": "要怎麼做，才能不半途而廢，持續讀書呢？"
+      }
+    ],
+    "similar": ["n4-g-085", "n5-g-048", "n2-g-108"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は周りの意見に（　）ことなく、自分の道を選んだ。",
+        "furigana": "{彼女|かのじょ}は{周|まわ}りの{意見|いけん}に（　）ことなく、{自分|じぶん}の{道|みち}を{選|えら}んだ。",
+        "options": ["{流|なが}される", "{流|なが}されて", "{流|なが}されない", "{流|なが}され"],
+        "answer": 0,
+        "en": "She chose her own path without being swayed by the opinions of those around her.",
+        "zhHant": "她沒有被周圍的意見左右，選擇了自己的路。"
+      },
+      {
+        "kind": "form",
+        "ja": "十年間、一度も（　）、会社に通い続けた。",
+        "furigana": "{十年間|じゅうねんかん}、{一度|いちど}も（　）、{会社|かいしゃ}に{通|かよ}い{続|つづ}けた。",
+        "options": ["{遅刻|ちこく}したことに", "{遅刻|ちこく}することなく", "{遅刻|ちこく}することだし", "{遅刻|ちこく}することか"],
+        "answer": 1,
+        "en": "For ten years, I went to work without being late even once.",
+        "zhHant": "十年來，我一次也沒遲到，天天到公司上班。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{周|まわ}りの{反対|はんたい}を",
+        "pieces": ["{気|き}に", "する", "ことなく", "{自分|じぶん}の"],
+        "suffix": "{夢|ゆめ}を{追|お}い{続|つづ}けた。",
+        "en": "Paying no attention to the objections of those around him, he kept chasing his dream.",
+        "zhHant": "他不在意周圍的反對，持續追逐自己的夢想。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-104",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ことだから",
+    "formation": "N + の + ことだから",
+    "meaning": {
+      "en": "knowing (someone) …; since it's (someone like) …",
+      "zhHant": "因為是…（所以一定…）；以…的個性來看"
+    },
+    "explanation": {
+      "en": "ことだから takes a person (or group) that both speaker and listener know well and uses their known character or habits as the basis for a guess: 真面目な田中さんのことだから、きっと約束を守るだろう ('Knowing how conscientious Tanaka is, he'll surely keep his word'). It follows a noun + の, often with a description of the person in front (責任感の強い彼のことだから). The second half is usually a judgement: きっと〜だろう, 〜に違いない, 〜と思う.",
+      "zhHant": "「ことだから」以說話者和聽話者都很熟悉的人（或團體）為根據，從他平常的個性或習慣做出推測：「真面目な田中さんのことだから、きっと約束を守るだろう」（以田中認真的個性，一定會遵守約定）。前面接「名詞＋の」，名詞前面常加上描述這個人的修飾語（「責任感の強い彼のことだから」）。後半句通常是推測或判斷：「きっと〜だろう」「〜に違いない」「〜と思う」。"
+    },
+    "notes": {
+      "en": "The noun is almost always someone whose habits are known, and the conclusion can be positive or negative (いつも遅れる兄のことだから…). Compare ことだし: ことだし gives a reason for a decision ('so let's …'), while ことだから leads to a guess about someone. ものだから (N2) is an excuse, and ことから (N2) draws a conclusion from evidence. Neutral register, common in conversation.",
+      "zhHant": "前面的名詞幾乎都是大家熟悉其習慣的人，結論可以是正面也可以是負面（「いつも遅れる兄のことだから…」）。和「ことだし」比較：「ことだし」是為某個決定提出理由（『所以就…吧』），「ことだから」則是推測某人會怎麼做。N2 的「ものだから」是辯解，「ことから」是根據證據下結論。語氣中性，口語中很常見。"
+    },
+    "keys": ["ことだから"],
+    "examples": [
+      {
+        "ja": "責任感の強い田中さんのことだから、途中で仕事をやめたりはしないでしょう。",
+        "furigana": "{責任感|せきにんかん}の{強|つよ}い{田中|たなか}さんのことだから、{途中|とちゅう}で{仕事|しごと}をやめたりはしないでしょう。",
+        "en": "Knowing how responsible Tanaka is, he won't quit the job halfway through.",
+        "zhHant": "以田中強烈的責任感，應該不會半途而廢吧。"
+      },
+      {
+        "ja": "人気のあの店のことだから、週末は予約しないと入れないと思うよ。",
+        "furigana": "{人気|にんき}のあの{店|みせ}のことだから、{週末|しゅうまつ}は{予約|よやく}しないと{入|はい}れないと{思|おも}うよ。",
+        "en": "That place is so popular, I bet you can't get in on weekends without a reservation.",
+        "zhHant": "那家店那麼受歡迎，週末沒預約的話應該進不去喔。"
+      },
+      {
+        "ja": "いつも時間に遅れる兄のことだから、今日もきっと遅刻してくるに違いない。",
+        "furigana": "いつも{時間|じかん}に{遅|おく}れる{兄|あに}のことだから、{今日|きょう}もきっと{遅刻|ちこく}してくるに{違|ちが}いない。",
+        "en": "My brother is always late, so I'm sure he'll show up late today too.",
+        "zhHant": "我哥老是遲到，今天一定又會遲到。"
+      },
+      {
+        "ja": "子どもが大好きな彼女のことだから、いい先生になるんじゃないでしょうか。",
+        "furigana": "{子|こ}どもが{大好|だいす}きな{彼女|かのじょ}のことだから、いい{先生|せんせい}になるんじゃないでしょうか。",
+        "en": "She loves children so much; don't you think she'll make a great teacher?",
+        "zhHant": "她那麼喜歡小孩，應該會成為一位好老師吧？"
+      }
+    ],
+    "similar": ["n2-g-105", "n2-g-054", "n3-g-064"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "真面目な彼（　）ことだから、書類にミスはないだろう。",
+        "furigana": "{真面目|まじめ}な{彼|かれ}（　）ことだから、{書類|しょるい}にミスはないだろう。",
+        "options": ["な", "に", "が", "の"],
+        "answer": 3,
+        "en": "Knowing how conscientious he is, there won't be any mistakes in the documents.",
+        "zhHant": "以他認真的個性，文件應該不會有錯。"
+      },
+      {
+        "kind": "form",
+        "ja": "おしゃべりな山田さんの（　）、今ごろもうみんなにそのことを話しているだろう。",
+        "furigana": "おしゃべりな{山田|やまだ}さんの（　）、{今|いま}ごろもうみんなにそのことを{話|はな}しているだろう。",
+        "options": ["ことなく", "ことに", "ことだから", "ことか"],
+        "answer": 2,
+        "en": "Knowing how chatty Yamada is, she's probably already told everyone about it by now.",
+        "zhHant": "以山田愛聊天的個性，現在大概已經跟大家說了吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{約束|やくそく}を{必|かなら}ず{守|まも}る",
+        "pieces": ["{彼|かれ}の", "ことだから", "{時間|じかん}どおりに", "{来|く}る"],
+        "suffix": "に{違|ちが}いない。",
+        "en": "He always keeps his promises, so he's sure to come on time.",
+        "zhHant": "他向來守約，一定會準時來的。"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-105",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ことだし",
+    "formation": "V普通形／い形容詞〜い／な形容詞〜な・である／N である + ことだし",
+    "meaning": {
+      "en": "since …, (let's / I'll) …",
+      "zhHant": "既然…（就…吧）"
+    },
+    "explanation": {
+      "en": "ことだし gives one reason, implying there may be others, to support a light decision, suggestion or invitation: 天気もいいことだし、散歩にでも行こうか ('The weather's nice, so shall we go for a walk or something?'). The reason often contains も, and the second half is usually 〜よう, 〜ましょう, 〜ませんか, 〜ことにする or 〜てもいい. It attaches to the plain form; な-adjectives take な.",
+      "zhHant": "「ことだし」提出一個理由（暗示還有其他理由），用來支持一個輕鬆的決定、提議或邀約：「天気もいいことだし、散歩にでも行こうか」（天氣也不錯，要不要去散散步？）。理由部分常帶「も」，後半句多半是「〜よう」「〜ましょう」「〜ませんか」「〜ことにする」「〜てもいい」。接在普通形後面，「な」形容詞要加「な」。"
+    },
+    "notes": {
+      "en": "It is conversational and light, used for everyday decisions; for serious or official reasons use ので or ため. Compare し (N4): ことだし sounds softer, like 'taking that into account'. Compare ことだから: ことだから uses a person's known character to make a guess, while ことだし is a reason for what to do now. The second half is a decision or suggestion, not a report of a past fact.",
+      "zhHant": "屬於輕鬆的口語，用在日常的小決定；嚴肅或正式的理由請用「ので」或「ため」。和 N4 的「し」比較：「ことだし」語氣更柔和，有『考慮到這一點』的感覺。和「ことだから」比較：「ことだから」是根據某人的個性做推測，「ことだし」則是說明現在要做某事的理由。後半句是決定或提議，不是陳述過去的事實。"
+    },
+    "keys": ["ことだし"],
+    "examples": [
+      {
+        "ja": "天気もいいことだし、お昼は外で食べませんか。",
+        "furigana": "{天気|てんき}もいいことだし、お{昼|ひる}は{外|そと}で{食|た}べませんか。",
+        "en": "The weather's nice, so why don't we eat lunch outside?",
+        "zhHant": "天氣也不錯，午餐要不要去外面吃？"
+      },
+      {
+        "ja": "全員そろったことだし、そろそろ会議を始めましょう。",
+        "furigana": "{全員|ぜんいん}そろったことだし、そろそろ{会議|かいぎ}を{始|はじ}めましょう。",
+        "en": "Now that everyone's here, let's get the meeting started.",
+        "zhHant": "大家都到齊了，我們開始開會吧。"
+      },
+      {
+        "ja": "もう遅いことだし、今日はこの辺で終わりにしよう。",
+        "furigana": "もう{遅|おそ}いことだし、{今日|きょう}はこの{辺|へん}で{終|お}わりにしよう。",
+        "en": "It's getting late, so let's call it a day here.",
+        "zhHant": "時間也不早了，今天就到此為止吧。"
+      },
+      {
+        "ja": "ボーナスも出たことだし、たまには家族で旅行にでも行こうか。",
+        "furigana": "ボーナスも{出|で}たことだし、たまには{家族|かぞく}で{旅行|りょこう}にでも{行|い}こうか。",
+        "en": "I got my bonus, so why don't we take a family trip for a change?",
+        "zhHant": "獎金也發了，偶爾全家一起去旅行吧？"
+      }
+    ],
+    "similar": ["n2-g-104", "n4-g-065", "n5-g-061"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "仕事も（　）ことだし、一緒に飲みに行きませんか。",
+        "furigana": "{仕事|しごと}も（　）ことだし、{一緒|いっしょ}に{飲|の}みに{行|い}きませんか。",
+        "options": ["{終|お}わって", "{終|お}わり", "{終|お}わろう", "{終|お}わった"],
+        "answer": 3,
+        "en": "Work's done, so how about going out for a drink together?",
+        "zhHant": "工作也做完了，要不要一起去喝一杯？"
+      },
+      {
+        "kind": "form",
+        "ja": "せっかく京都まで来た（　）、有名なお寺をいくつか見て帰ろう。",
+        "furigana": "せっかく{京都|きょうと}まで{来|き}た（　）、{有名|ゆうめい}なお{寺|てら}をいくつか{見|み}て{帰|かえ}ろう。",
+        "options": ["ことだし", "ことか", "ことなく", "ものか"],
+        "answer": 0,
+        "en": "Since we've come all the way to Kyoto, let's see a few famous temples before we go home.",
+        "zhHant": "難得來到京都，就去看幾間有名的寺廟再回去吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}も",
+        "pieces": ["{止|や}んだ", "ことだし", "{歩|ある}いて", "{帰|かえ}ろう"],
+        "suffix": "か。",
+        "en": "The rain has stopped, so shall we walk home?",
+        "zhHant": "雨也停了，我們走路回去吧？"
+      }
+    ]
+  },
+  {
+    "id": "n2-g-106",
+    "level": "N2",
+    "lesson": 14,
+    "pattern": "〜ところだった",
+    "formation": "V辞書形 + ところだった（もう少しで・危うく〜ところだった）",
+    "meaning": {
+      "en": "almost …; nearly … (but didn't)",
+      "zhHant": "差一點就…；險些…"
+    },
+    "explanation": {
+      "en": "ところだった says something nearly happened but in the end did not, usually something bad: もう少しで電車に乗り遅れるところだった ('I very nearly missed the train'). Attach it to the dictionary form. It often comes with もう少しで, 危うく or あと少しで, or after a condition that didn't happen: 〜なかったら／〜ていたら…ところだった ('if … had …, I would have …').",
+      "zhHant": "「ところだった」表示某件事（通常是不好的事）差一點就發生了，但最後沒有發生：「もう少しで電車に乗り遅れるところだった」（差一點就沒趕上電車）。接在動詞辭書形後面。常和「もう少しで」「危うく」「あと少しで」一起用，或接在沒有實現的條件後面：「〜なかったら／〜ていたら…ところだった」（要是…的話，就…了）。"
+    },
+    "notes": {
+      "en": "Dictionary form + ところだった can also simply mean 'was just about to', the past of ところだ (N4): ちょうど出かけるところだった. With もう少しで, 危うく or a condition, it means a near miss. Don't confuse it with ているところだった ('was in the middle of') or たところだった ('had just done'). 転びそうになった describes a physical near miss in the moment, while ところだった also works for consequences: 大変なことになるところだった. Neutral and very common in conversation.",
+      "zhHant": "辭書形＋「ところだった」也可以單純表示『那時正要…』，是 N4「ところだ」的過去形（「ちょうど出かけるところだった」）；搭配「もう少しで」「危うく」或條件句時，則表示『差一點就…』。不要和「ているところだった」（那時正在…）、「たところだった」（那時剛…完）混淆。「転びそうになった」描述當下身體上差點發生的事，「ところだった」也可以用在後果上：「大変なことになるところだった」（差點就出大事了）。語氣中性，口語中很常用。"
+    },
+    "keys": ["ところ(だった|でした)"],
+    "examples": [
+      {
+        "ja": "目覚まし時計が鳴らなくて、もう少しで大事な会議に遅れるところでした。",
+        "furigana": "{目覚|めざ}まし{時計|どけい}が{鳴|な}らなくて、もう{少|すこ}しで{大事|だいじ}な{会議|かいぎ}に{遅|おく}れるところでした。",
+        "en": "My alarm didn't go off, and I was very nearly late for an important meeting.",
+        "zhHant": "鬧鐘沒響，我差一點就趕不上重要的會議。"
+      },
+      {
+        "ja": "気づくのがあと少し遅かったら、大きな事故になるところだった。",
+        "furigana": "{気|き}づくのがあと{少|すこ}し{遅|おそ}かったら、{大|おお}きな{事故|じこ}になるところだった。",
+        "en": "If we'd noticed it a little later, it would have turned into a serious accident.",
+        "zhHant": "要是再晚一點發現，就會釀成大事故了。"
+      },
+      {
+        "ja": "危うく大事なファイルを消してしまうところだった。",
+        "furigana": "{危|あや}うく{大事|だいじ}なファイルを{消|け}してしまうところだった。",
+        "en": "I nearly deleted an important file.",
+        "zhHant": "我差一點就把重要的檔案刪掉了。"
+      },
+      {
+        "ja": "君が言ってくれなかったら、締め切りを忘れるところだったよ。ありがとう。",
+        "furigana": "{君|きみ}が{言|い}ってくれなかったら、{締|し}め{切|き}りを{忘|わす}れるところだったよ。ありがとう。",
+        "en": "If you hadn't told me, I would have forgotten the deadline. Thanks.",
+        "zhHant": "要不是你提醒我，我差點就忘了截止日期。謝啦。"
+      }
+    ],
+    "similar": ["n4-g-058", "n3-g-009", "n3-g-013"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "足元をよく見ていなかったので、階段で（　）ところだった。",
+        "furigana": "{足元|あしもと}をよく{見|み}ていなかったので、{階段|かいだん}で（　）ところだった。",
+        "options": ["{転|ころ}ぶ", "{転|ころ}んで", "{転|ころ}び", "{転|ころ}ぼう"],
+        "answer": 0,
+        "en": "I wasn't watching my step and nearly fell on the stairs.",
+        "zhHant": "因為沒注意腳下，差一點在樓梯上摔倒。"
+      },
+      {
+        "kind": "form",
+        "ja": "あと一分遅かったら、最終電車に（　）。",
+        "furigana": "あと{一分|いっぷん}{遅|おそ}かったら、{最終|さいしゅう}{電車|でんしゃ}に（　）。",
+        "options": ["{乗|の}り{遅|おく}れたところだ", "{乗|の}り{遅|おく}れているところだ", "{乗|の}り{遅|おく}れるところだった", "{乗|の}り{遅|おく}れるところだ"],
+        "answer": 2,
+        "en": "If I'd been one minute later, I would have missed the last train.",
+        "zhHant": "要是再晚一分鐘，我就趕不上末班電車了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{地図|ちず}を{確認|かくにん}しなかったら、",
+        "pieces": ["{反対|はんたい}の", "{方向|ほうこう}へ", "{行|い}く", "ところ"],
+        "suffix": "だった。",
+        "en": "If I hadn't checked the map, I would have gone the wrong way.",
+        "zhHant": "要是沒有確認地圖，我就要往反方向走了。"
+      }
+    ]
+  }
+]
