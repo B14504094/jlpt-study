@@ -94,7 +94,7 @@ function stateFor(i: number, answer: number, { selected, revealed }: ChoiceProps
 }
 
 /** Variants whose prompt is a single word or pattern, shown large and centred. */
-const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill'])
+const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill', 'usage'])
 /** Variants whose prompt is one character (kana or kanji), shown very large. */
 const HUGE_PROMPT = new Set(['kanaRead', 'kanaPick', 'kanjiMeaning'])
 

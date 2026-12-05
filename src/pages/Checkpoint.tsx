@@ -118,7 +118,8 @@ function CheckpointBody({ data }: { data: LevelData }) {
   }
 
   const reading = data.checkpoint?.passages[0]?.questions.length ?? 0
-  const approx = SECTIONS.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
+  const sections = SECTIONS.filter((id) => id !== 'usage' || (data.checkpoint?.usage?.length ?? 0) > 0)
+  const approx = sections.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
   return (
     <>
       <PageHeader title={title} back={back} />
@@ -129,7 +130,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
         </p>
         <p className="mt-3 text-sm font-semibold">{t('checkpoint.sections')}</p>
         <ul className="mt-1 flex flex-wrap gap-1.5">
-          {SECTIONS.map((id) => (
+          {sections.map((id) => (
             <li key={id}>
               <Chip>{t(`section.${id}`)}</Chip>
             </li>

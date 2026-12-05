@@ -126,7 +126,7 @@ for (const file of listJson(join(DATA, 'checkpoint'))) {
     continue
   }
   if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
-  add(name, '', checkpointProblems(r.data, ids))
+  add(name, '', checkpointProblems(r.data, ids, new Map([...vocab.values()].flat().map((v) => [v.id, v]))))
   checkpoints.set(level, r.data)
 }
 

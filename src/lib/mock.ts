@@ -27,6 +27,7 @@ import {
   kanjiReadingQuestion,
   kanjiWritingQuestion,
   paraphraseQuestion,
+  usageQuestion,
 } from './checkpoint.ts'
 import { grammarFillQuestion, grammarOrderQuestion } from './questions.ts'
 import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
@@ -119,6 +120,7 @@ export function mockSupply(content: MockContent, rng: Rng): Record<ItemType, num
   out.orthography = kanjiWords
   out.context = vocab.filter((v) => contextQuestion(v, vocab, rng)).length
   out.paraphrase = checkpoint?.paraphrase.length ?? 0
+  out.usage = checkpoint?.usage?.length ?? 0
   out.grammarForm = grammar.filter((p) => p.fill.length > 0).length
   out.sentenceOrder = grammar.filter((p) => p.order.length > 0).length
   for (const [t, format] of Object.entries(PASSAGE_FORMAT) as [ItemType, ReadingFormat | 'cloze'][]) {
@@ -190,8 +192,11 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
         return fromPoints(n, (p) => (p.fill.length ? grammarFillQuestion(p, pick(p.fill), rng) : undefined))
       case 'sentenceOrder':
         return fromPoints(n, (p) => (p.order.length ? grammarOrderQuestion(p, pick(p.order), rng) : undefined))
+      case 'usage': {
+        const byId = new Map(vocab.map((v) => [v.id, v]))
+        return sample(checkpoint?.usage ?? [], n, rng).map((u) => usageQuestion(u, byId.get(u.word), rng))
+      }
       case 'wordFormation':
-      case 'usage':
         return []
       default: {
         const passage = PASSAGE_FORMAT[t]

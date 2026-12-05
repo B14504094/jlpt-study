@@ -24,7 +24,7 @@ describe('checkpoint building', () => {
       expect(qs.length).toBeGreaterThanOrEqual(30)
       expect(qs.length).toBeLessThanOrEqual(40)
       const sections = new Set(qs.map((q) => q.section))
-      for (const id of SECTIONS) expect(sections.has(id)).toBe(true)
+      for (const id of SECTIONS) expect(sections.has(id)).toBe(id !== 'usage') // N5 has no 用法 items
       expect(new Set(qs.map((q) => q.qid)).size).toBe(qs.length)
     }
   })

@@ -140,7 +140,7 @@ const cpFile = join(CONTENT, 'checkpoint', `${lv}.json`)
 if (existsSync(cpFile)) {
   const cp = readJson<CheckpointData>(cpFile)
   writeJson(join(DATA, 'checkpoint', `${lv}.json`), cp, false)
-  console.log(`checkpoint: ${cp.paraphrase.length} paraphrase items, ${cp.passages.length} passages`)
+  console.log(`checkpoint: ${cp.paraphrase.length} paraphrase items, ${cp.passages.length} passages, ${cp.usage?.length ?? 0} usage items`)
 } else {
   incomplete = true
   console.warn('checkpoint: content/checkpoint file not written yet')

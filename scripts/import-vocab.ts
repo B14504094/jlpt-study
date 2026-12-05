@@ -46,6 +46,8 @@ export interface BaseWord {
 
 interface Override {
   skip?: boolean
+  /** false: the row is marked as a prefix / suffix (〜) but is a word of its own. */
+  affix?: boolean
   word?: string
   reading?: string
   alt?: string[]
@@ -235,13 +237,16 @@ for (const row of rows) {
     continue
   }
   const first = clean(expression.split(/[;；]/)[0])
-  const affix = /[～〜~]/.test(expression)
+  const affix = ov.affix ?? /[～〜~]/.test(expression)
   const prefixAffix = /^[^～〜~]+[～〜~]$/.test(first)
   const variants = expression
     .split(/\s*[;；]\s*/)
     .map((v) => bare(clean(v)))
     .filter(Boolean)
-  const reading = ov.reading ?? bare(clean(readingRaw.split(/\s*[;；]\s*/)[0]))
+  const listed = bare(clean(readingRaw.split(/\s*[;；]\s*/)[0]))
+  // Some rows give a noun's reading with する added (運動 / うんどうする): drop it unless the word has it too.
+  // A verb that itself ends in る (擦る / こする) keeps its reading.
+  const reading = ov.reading ?? (listed.length > 2 && listed.endsWith('する') && !variants[0].endsWith('る') ? listed.slice(0, -2) : listed)
   let picked = pick(variants, reading, hint, affix, ov.jmdictId)
   // "コピーする" / "ゆっくりと": look up the bare word when the full form is not an entry.
   for (const tail of ['する', 'と']) {

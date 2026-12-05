@@ -3,7 +3,7 @@
  * the placement test. Pure functions: randomness comes from `rng`.
  */
 import { conjCheckpointQuestions } from './conjDrill.ts'
-import { BLANK, type CheckpointData, type GrammarPoint, type Level, type Paraphrase, type VocabItem } from '../data/schema.ts'
+import { BLANK, type CheckpointData, type GrammarPoint, type Level, type Paraphrase, type Usage, type VocabItem } from '../data/schema.ts'
 import {
   KANJI_RE,
   hasKanji,
@@ -12,6 +12,7 @@ import {
   segsReading,
   segsText,
   splitAt,
+  wordFurigana,
   type Seg,
 } from './furigana.ts'
 import {
@@ -43,6 +44,7 @@ export const DEFAULT_COUNTS: SectionCounts = {
   kanjiWriting: 5,
   context: 6,
   paraphrase: 4,
+  usage: 3,
   grammar: 6,
   conjugation: 4,
   order: 4,
@@ -276,6 +278,23 @@ export function paraphraseQuestion(p: Paraphrase, rng: Rng): McQuestion {
   }
 }
 
+/** 用法: the word is shown on its own; the learner picks the sentence that uses it correctly. */
+export function usageQuestion(u: Usage, word: VocabItem | undefined, rng: Rng): McQuestion {
+  const o = shuffledOptions(u.options, u.answer, rng)
+  return {
+    kind: 'mc',
+    qid: u.id,
+    variant: 'usage',
+    section: 'usage',
+    itemIds: [u.word],
+    prompt: ja(word ? wordFurigana(word.word, word.reading) : u.word),
+    options: o.options.map((x) => ja(x)),
+    answer: o.answer,
+    translation: u.translation,
+    explain: u.explain,
+  }
+}
+
 /** Build one checkpoint test from a level's content. */
 export function buildCheckpoint(content: LevelContent, rng: Rng, counts: SectionCounts = DEFAULT_COUNTS): ChoiceQuestion[] {
   const { vocab, grammar, checkpoint } = content
@@ -308,6 +327,9 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
   take(vocab, counts.context, (v) => contextQuestion(v, vocab, rng))
 
   for (const p of sample(checkpoint?.paraphrase ?? [], counts.paraphrase, rng)) out.push(paraphraseQuestion(p, rng))
+
+  const byId = new Map(vocab.map((v) => [v.id, v]))
+  for (const u of sample(checkpoint?.usage ?? [], counts.usage, rng)) out.push(usageQuestion(u, byId.get(u.word), rng))
 
   const fills = shuffle(grammar.flatMap((p) => p.fill.map((f) => ({ p, f }))), rng)
   const seenPoints = new Set<string>()

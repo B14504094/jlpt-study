@@ -210,6 +210,23 @@ Check: `npm run data:check -- grammar content/grammar/<level>/lesson-NN.json`
 
 - `paraphrase` (at least 12): a sentence and four candidate sentences; exactly one has nearly the same meaning.
 - `passages` (at least 3): short original texts with 2–3 questions each. `refs` list the vocabulary/grammar ids a learner should review if they miss the question.
+- `usage` (用法, N4–N1, at least 12): one word of the level and four sentences that all contain it; exactly one uses it
+  correctly. Used by the checkpoint ("Usage" section) and by the mock exam.
+
+  ```json
+  {
+    "id": "n4-u-001",
+    "word": "n4-v-0123",
+    "options": ["…sentence in furigana markup…", "…", "…", "…"],
+    "answer": 2,
+    "translation": { "en": "…of the correct sentence…", "zhHant": "…" },
+    "explain": { "en": "why the answer is right and what is wrong with each other sentence", "zhHant": "…" }
+  }
+  ```
+
+  Every sentence contains the word (inflected forms are fine; the checker looks for its stem). The wrong sentences must be
+  wrong because of the word itself — wrong meaning, wrong collocation, wrong situation or wrong grammar around it — and
+  each would become correct with a different word, as in the real test. Never test the same word twice.
 
 ## Conjugation reference
 

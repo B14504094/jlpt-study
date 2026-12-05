@@ -197,7 +197,25 @@ export function grammarPointProblems(p: GrammarPoint, knownIds: ReadonlySet<stri
   return out
 }
 
-export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<string>): string[] {
+/** Stems that every sentence of a 用法 item must contain: the word without its inflecting ending. */
+export function usageStems(word: string, reading: string, alt: readonly string[] = []): string[] {
+  const stem = (w: string) => {
+    const bare = w.replace(/[〜～]/g, '')
+    if (bare.length > 2 && bare.endsWith('する')) return bare.slice(0, -2)
+    if (bare.length > 1 && /[うくぐすつぬぶむるい]$/.test(bare)) return bare.slice(0, -1)
+    return bare
+  }
+  return [...new Set([word, reading, ...alt].map(stem).filter(Boolean))]
+}
+
+/** Plain text and kana reading of a furigana-markup sentence. */
+function readingOf(markup: string): string {
+  return markup.replace(/\{([^{}|]+)\|([^{}|]+)\}/g, '$2')
+}
+
+export interface UsageWord { word: string; reading: string; alt?: string[] }
+
+export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<string>, words?: ReadonlyMap<string, UsageWord>): string[] {
   const out: string[] = []
   const seen = new Set<string>()
   const checkRefs = (label: string, refs: string[]) => {
@@ -225,6 +243,32 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
       out.push(...localizedProblems(`${r.id}.questions[${j}].explain`, q.explain))
     })
     checkRefs(r.id, r.refs)
+  }
+  const usageWords = new Set<string>()
+  for (const u of data.usage ?? []) {
+    if (seen.has(u.id)) out.push(`${u.id}: duplicate id`)
+    seen.add(u.id)
+    if (!knownIds.has(u.word)) out.push(`${u.id}: unknown word ${u.word}`)
+    if (usageWords.has(u.word)) out.push(`${u.id}: ${u.word} is tested twice`)
+    usageWords.add(u.word)
+    u.options.forEach((o, j) => {
+      out.push(...markupProblems(`${u.id}.options[${j}]`, o))
+      if (!/[。？！]$/.test(stripFurigana(o))) out.push(`${u.id}.options[${j}]: end the sentence with 。, ？ or ！`)
+    })
+    if (new Set(u.options.map(stripFurigana)).size !== 4) out.push(`${u.id}: options are not all different`)
+    const w = words?.get(u.word)
+    if (w) {
+      const stems = usageStems(w.word, w.reading, w.alt)
+      u.options.forEach((o, j) => {
+        const plain = stripFurigana(o)
+        const kana = readingOf(o)
+        if (!stems.some((s) => plain.includes(s) || kana.includes(s))) {
+          out.push(`${u.id}.options[${j}]: does not contain ${w.word} (looked for ${stems.join(' / ')})`)
+        }
+      })
+    }
+    out.push(...localizedProblems(`${u.id}.translation`, u.translation))
+    out.push(...localizedProblems(`${u.id}.explain`, u.explain))
   }
   return out
 }

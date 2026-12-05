@@ -151,10 +151,27 @@ export const PassageSchema = z.strictObject({
 })
 export type Passage = z.infer<typeof PassageSchema>
 
+/** 用法 (N4–N1): four sentences that all contain the word; only one uses it correctly. */
+export const UsageSchema = z.strictObject({
+  id: z.string().regex(/^n[1-5]-u-\d{3}$/),
+  /** The vocabulary item whose use is tested. */
+  word: z.string().regex(/^n[1-5]-v-\d{4}$/),
+  /** Four sentences in furigana markup. */
+  options: z.array(text).length(4),
+  answer: z.number().int().min(0).max(3),
+  /** Translation of the correct sentence. */
+  translation: LocalizedSchema,
+  /** Why the answer is right and what is wrong with each other sentence. */
+  explain: LocalizedSchema,
+})
+export type Usage = z.infer<typeof UsageSchema>
+
 export const CheckpointDataSchema = z.strictObject({
   level: LevelSchema,
   paraphrase: z.array(ParaphraseSchema).min(6),
   passages: z.array(PassageSchema).min(2),
+  /** 用法 items, from N4 on. */
+  usage: z.array(UsageSchema).optional(),
 })
 export type CheckpointData = z.infer<typeof CheckpointDataSchema>
 

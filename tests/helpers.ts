@@ -16,6 +16,17 @@ export const n5: LevelContent = {
   checkpoint: CheckpointDataSchema.parse(read('checkpoint/n5.json')),
 }
 
+/** Ids of every published grammar point, at every level that has grammar so far. */
+export const allGrammarIds = new Set(
+  ['n5', 'n4', 'n3', 'n2', 'n1'].flatMap((lv) => {
+    try {
+      return GrammarFileSchema.parse(read(`grammar/${lv}.json`)).points.map((p) => p.id)
+    } catch {
+      return []
+    }
+  }),
+)
+
 export const txt = (t: Txt): string => (t.t === 'ja' ? stripFurigana(t.furi) : `${t.text.en} / ${t.text.zhHant}`)
 
 export function mc(id: string, answer: number, extra: Partial<McQuestion> = {}): McQuestion {

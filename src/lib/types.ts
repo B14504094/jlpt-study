@@ -29,6 +29,7 @@ export const SECTIONS = [
   'kanjiWriting',
   'context',
   'paraphrase',
+  'usage',
   'grammar',
   'conjugation',
   'order',
@@ -47,6 +48,8 @@ export type McVariant =
   | 'kanjiWrite'
   | 'context'
   | 'paraphrase'
+  /** 用法: which sentence uses the word correctly */
+  | 'usage'
   | 'reading'
   | 'conj'
   | 'conjGroup'

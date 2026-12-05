@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import {
+  CheckpointDataSchema,
   GuideSchema,
   KanjiFileSchema,
   ListeningFileSchema,
@@ -10,10 +11,14 @@ import {
   ReadingFileSchema,
   SPOKEN_OPTIONS,
   TopicFileSchema,
+  type GrammarPoint,
   type Kanji,
+  type Level,
   type VocabItem,
 } from '../src/data/schema.ts'
+import { checkpointProblems, usageStems } from '../scripts/lib/checks.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
+import { usageQuestion } from '../src/lib/checkpoint.ts'
 import { checkReading } from '../src/lib/kana.ts'
 import { KANA_TABLES, inScript, kanaCount, kanaList } from '../src/lib/kanaChart.ts'
 import { SKIP_TEST_SIZE, buildKanaSession, buildKanaSkipTest, soundOf } from '../src/lib/kanaDrill.ts'
@@ -308,5 +313,62 @@ describe('backup', () => {
   it('still reads an export made before the study path existed', () => {
     const old = { app: 'jlpt-study', version: 1, exportedAt: 'x', progress: { cards: {}, mistakes: {}, days: {}, checkpoints: {}, unlocked: [] } }
     expect(parseExport(JSON.stringify(old))?.progress.done).toEqual({})
+  })
+})
+
+describe('usage (用法) items', () => {
+  const word = { ...n5.vocab.find((v) => v.word === '食べる')!, id: 'n4-v-9001' } as VocabItem
+  const item = {
+    id: 'n4-u-001',
+    word: word.id,
+    options: [
+      '{朝|あさ}ご{飯|はん}を{食|た}べました。',
+      '{本|ほん}を{食|た}べました。',
+      '{電車|でんしゃ}を{食|た}べました。',
+      '{音楽|おんがく}を{食|た}べました。',
+    ],
+    answer: 0,
+    translation: { en: 'I ate breakfast.', zhHant: '我吃了早餐。' },
+    explain: { en: 'Only food can be eaten.', zhHant: '只有食物能「{食|た}べる」。' },
+  }
+
+  it('finds the stem of verbs, adjectives and する-nouns in every sentence', () => {
+    expect(usageStems('食べる', 'たべる')).toEqual(['食べ', 'たべ'])
+    expect(usageStems('固い', 'かたい', ['硬い'])).toEqual(['固', 'かた', '硬'])
+    expect(usageStems('準備する', 'じゅんびする')).toEqual(['準備', 'じゅんび'])
+    expect(checkpointProblems({ level: 'N4', paraphrase: [], passages: [], usage: [item] }, new Set([word.id]), new Map([[word.id, word]]))).toEqual([])
+    const broken = { ...item, options: [...item.options.slice(0, 3), '{水|みず}を{飲|の}みました。'] }
+    expect(checkpointProblems({ level: 'N4', paraphrase: [], passages: [], usage: [broken] }, new Set([word.id]), new Map([[word.id, word]]))).toHaveLength(1)
+  })
+
+  it('becomes a question that shows the word and keeps the right sentence', () => {
+    for (let seed = 1; seed < 6; seed++) {
+      const q = usageQuestion(item, word, mulberry32(seed))
+      expect(q.variant).toBe('usage')
+      expect(q.itemIds).toEqual([word.id])
+      expect(txt(q.prompt!)).toBe('食べる')
+      expect(txt(q.options[q.answer])).toBe('朝ご飯を食べました。')
+    }
+  })
+})
+
+describe('every finished level', () => {
+  const levels = (JSON.parse(readFileSync(fileURLToPath(new URL('../content/levels.json', import.meta.url)), 'utf8')) as { done: Level[] }).done
+  const guide = GuideSchema.parse(read('guide.json'))
+  it.each(levels)('%s can supply and build every item type of its mock exam', (level) => {
+    const lv = level.toLowerCase()
+    const content = {
+      level,
+      vocab: read(`vocab/${lv}.json`) as VocabItem[],
+      grammar: (read(`grammar/${lv}.json`) as { points: GrammarPoint[] }).points,
+      checkpoint: CheckpointDataSchema.parse(read(`checkpoint/${lv}.json`)),
+      reading: ReadingFileSchema.parse(read(`reading/${lv}.json`)),
+      listening: ListeningFileSchema.parse(read(`listening/${lv}.json`)).items,
+    }
+    const info = guide.levels.find((l) => l.level === level)!
+    const supply = mockSupply(content, mulberry32(1))
+    for (const [t, n] of Object.entries(info.mock)) expect(supply[t as keyof typeof supply], `${level} ${t}`).toBeGreaterThanOrEqual(n!)
+    const parts = buildMock(content, info, mulberry32(2)).flatMap((s) => s.parts)
+    expect(new Set(parts.map((p) => p.itemType))).toEqual(new Set(Object.keys(info.mock)))
   })
 })

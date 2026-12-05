@@ -33,7 +33,7 @@ import type { McQuestion, Question } from '../src/lib/types.ts'
 import { adjTypeOf, conjugableOf, verbGroupOf, withWordClass, wordClassProblems } from '../src/lib/wordClass.ts'
 import { DEFAULT_DRILL, cleanDrill } from '../src/store/drill.ts'
 import { conjReferenceProblems } from '../scripts/lib/checks.ts'
-import { n5, txt } from './helpers.ts'
+import { allGrammarIds, n5, txt } from './helpers.ts'
 
 const vocab = n5.vocab
 const byId = new Map(vocab.map((v) => [v.id, v]))
@@ -400,7 +400,7 @@ describe('conjugation in reviews, mistakes and checkpoints', () => {
 })
 
 describe('conjugation reference content', () => {
-  const grammarIds = new Set(n5.grammar.map((g) => g.id))
+  const grammarIds = allGrammarIds
 
   it('is valid and consistent with the conjugation engine', () => {
     expect(() => ConjReferenceSchema.parse(conjReference)).not.toThrow()
@@ -413,9 +413,12 @@ describe('conjugation reference content', () => {
     expect(conjReference.groups.map((g) => g.group)).toEqual([1, 2, 3])
   })
 
-  it('links every N5 form to grammar points that exist', () => {
+  it('links every N5 form to grammar points that exist, and N4 forms once N4 grammar is published', () => {
     for (const f of conjReference.forms) {
       if (VERB_FORM_LEVEL[f.form] === 'N5') expect(f.grammar.length, f.form).toBeGreaterThan(0)
+      if (VERB_FORM_LEVEL[f.form] === 'N4' && [...grammarIds].some((id) => id.startsWith('n4-'))) {
+        expect(f.grammar.some((id) => id.startsWith('n4-')), f.form).toBe(true)
+      }
       for (const id of f.grammar) expect(grammarIds.has(id), `${f.form} → ${id}`).toBe(true)
     }
     for (const f of conjReference.adjectives.forms) {

@@ -194,8 +194,13 @@ if (kind === 'vocab') {
   const r = CheckpointDataSchema.safeParse(raw)
   if (!r.success) problems.push(...zodProblems(r.error))
   else {
-    count = r.data.paraphrase.length + r.data.passages.length
-    problems.push(...checkpointProblems(r.data, allKnownIds()))
+    count = r.data.paraphrase.length + r.data.passages.length + (r.data.usage?.length ?? 0)
+    const words = new Map<string, BaseWord>()
+    for (const l of LEVELS) {
+      const base = join(CONTENT, 'vocab', lower(l as Level), 'base.json')
+      if (existsSync(base)) for (const w of readJson<BaseWord[]>(base)) words.set(w.id, w)
+    }
+    problems.push(...checkpointProblems(r.data, allKnownIds(), words))
   }
 }
 
