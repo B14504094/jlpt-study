@@ -4,6 +4,7 @@ import { useLang, useT, type Key } from '../i18n/index.ts'
 import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
 import { meaningText } from '../lib/questions.ts'
+import { conjugableOf } from '../lib/wordClass.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from './Ja.tsx'
@@ -84,8 +85,20 @@ export function PosChips({ item }: { item: VocabItem }) {
 }
 
 /** Full card for one word: used in lesson lists, feedback and search. */
-export function VocabCard({ item, showExample = true, id }: { item: VocabItem; showExample?: boolean; id?: string }) {
+export function VocabCard({
+  item,
+  showExample = true,
+  id,
+  detailLink = true,
+}: {
+  item: VocabItem
+  showExample?: boolean
+  id?: string
+  /** Link verbs and adjectives to their page with the full conjugation table. */
+  detailLink?: boolean
+}) {
   const t = useT()
+  const conjugates = detailLink && !item.word.includes('〜') && conjugableOf(item) !== undefined
   return (
     <div id={id} className="scroll-mt-20 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div className="flex items-start justify-between gap-2">
@@ -120,6 +133,15 @@ export function VocabCard({ item, showExample = true, id }: { item: VocabItem; s
           translation={{ en: item.example.en, zhHant: item.example.zhHant }}
           mark={targetMark(item.example.ja, item.example.target)}
         />
+      )}
+      {conjugates && (
+        <Link
+          to={`/word/${item.id}`}
+          data-testid="word-link"
+          className="mt-2 inline-flex min-h-9 items-center gap-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400"
+        >
+          {t('conj.table.link')} <ChevronRight />
+        </Link>
       )}
     </div>
   )

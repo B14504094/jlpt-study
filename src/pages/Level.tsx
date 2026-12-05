@@ -166,6 +166,18 @@ function LevelBody({ data }: { data: LevelData }) {
           {t('level.checkpoint')}
         </Link>
       </Card>
+
+      <Card className="mt-3">
+        <h2 className="font-semibold">{t('conj.title')}</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Link to="/conjugation" className={btn('secondary')}>
+            {t('conj.home.reference')}
+          </Link>
+          <Link to="/conjugation/drill" className={btn('secondary')}>
+            {t('conj.drill')}
+          </Link>
+        </div>
+      </Card>
     </div>
   )
 }

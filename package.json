@@ -16,6 +16,7 @@
     "data:import": "tsx scripts/import-vocab.ts",
     "data:export": "tsx scripts/export-batches.ts",
     "data:check": "tsx scripts/check-batch.ts",
+    "data:class": "tsx scripts/set-word-class.ts",
     "data:merge": "tsx scripts/merge.ts",
     "icons": "tsx scripts/make-icons.ts"
   },

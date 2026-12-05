@@ -4,7 +4,7 @@ import { useLang, useT, type Key } from '../i18n/index.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
-import { HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
+import { ConjIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
 import { LanguagePicker } from './LanguagePicker.tsx'
 
 function useApplyTheme() {
@@ -54,6 +54,7 @@ export function Layout() {
     { to: '/', key: 'nav.home', icon: <HomeIcon />, end: true },
     { to: '/review', key: 'nav.review', icon: <ReviewIcon />, badge: due },
     { to: '/mistakes', key: 'nav.mistakes', icon: <MistakeIcon />, badge: Object.keys(mistakes).length },
+    { to: '/conjugation', key: 'nav.conjugation', icon: <ConjIcon /> },
     { to: '/search', key: 'nav.search', icon: <SearchIcon /> },
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
   ]
@@ -82,7 +83,7 @@ export function Layout() {
                 to={it.to}
                 end={it.end}
                 className={({ isActive }) =>
-                  `rounded-lg px-3 py-2 text-sm font-medium ${
+                  `rounded-lg px-2.5 py-2 text-sm font-medium ${
                     isActive
                       ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
                       : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'

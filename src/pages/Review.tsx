@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { useAllData, type AllData } from '../data/index.ts'
 import { useT } from '../i18n/index.ts'
-import { buildReviewSession } from '../lib/questions.ts'
+import { buildReviewSession, isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
@@ -25,7 +25,7 @@ export function ReviewPage() {
 function ReviewBody({ all }: { all: AllData }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
-  const due = useMemo(() => dueIds(cards, dayNumber()).filter((id) => all.vocab.has(id) || all.grammar.has(id)), [cards, all])
+  const due = useMemo(() => dueIds(cards, dayNumber()).filter((id) => isKnownItem(id, all)), [cards, all])
   // The question list is frozen when a run starts; answering changes what is due.
   const [run, setRun] = useState<{ seed: number; questions: Question[] } | null>(null)
 

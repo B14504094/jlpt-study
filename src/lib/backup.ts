@@ -38,6 +38,8 @@ export const ExportSchema = z.object({
       z.object({ best: z.number().min(0).max(100), passed: z.boolean(), attempts: z.number().int().min(0), at: z.number() }),
     ),
     unlocked: z.array(levelSchema),
+    // Added with the conjugation drill; older exports do not have it.
+    conj: z.record(z.string(), z.object({ right: z.number().int().min(0), wrong: z.number().int().min(0) })).default({}),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -54,6 +56,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       days: progress.days,
       checkpoints: progress.checkpoints,
       unlocked: progress.unlocked,
+      conj: progress.conj ?? {},
     },
   }
 }

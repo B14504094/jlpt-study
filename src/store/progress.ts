@@ -20,6 +20,13 @@ export interface ProgressState {
   checkpoints: Partial<Record<Level, CheckpointRecord>>
   /** Levels opened by passing a checkpoint or by the placement test (N5 is always open). */
   unlocked: Level[]
+  /** Conjugation answers per form (`te`, `nai` … and `group`), for the accuracy table. */
+  conj: Record<string, ConjTally>
+}
+
+export interface ConjTally {
+  right: number
+  wrong: number
 }
 
 export const EMPTY_PROGRESS: ProgressState = {
@@ -28,6 +35,7 @@ export const EMPTY_PROGRESS: ProgressState = {
   days: {},
   checkpoints: {},
   unlocked: ['N5'],
+  conj: {},
 }
 
 interface ProgressActions {
@@ -37,6 +45,8 @@ interface ProgressActions {
   removeMistake: (id: string) => void
   clearMistakes: () => void
   recordCheckpoint: (level: Level, percent: number, passed: boolean) => void
+  /** Count one conjugation answer for a form. */
+  recordConj: (key: string, correct: boolean) => void
   unlock: (levels: Level[]) => void
   replace: (state: ProgressState) => void
   reset: () => void
@@ -87,8 +97,13 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           const unlocked = passed && next && !s.unlocked.includes(next) ? [...s.unlocked, next] : s.unlocked
           return { checkpoints: { ...s.checkpoints, [level]: record }, unlocked }
         }),
+      recordConj: (key, correct) =>
+        set((s) => {
+          const prev = s.conj[key] ?? { right: 0, wrong: 0 }
+          return { conj: { ...s.conj, [key]: { right: prev.right + (correct ? 1 : 0), wrong: prev.wrong + (correct ? 0 : 1) } } }
+        }),
       unlock: (levels) => set((s) => ({ unlocked: [...new Set([...s.unlocked, ...levels])] })),
-      replace: (state) => set({ ...state }),
+      replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
     { name: PROGRESS_KEY, version: 1 },
@@ -96,6 +111,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 )
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked } = s
-  return { cards, mistakes, days, checkpoints, unlocked }
+  const { cards, mistakes, days, checkpoints, unlocked, conj } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {} }
 }

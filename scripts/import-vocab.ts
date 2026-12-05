@@ -14,6 +14,7 @@ import { parseCsv } from './lib/csv.ts'
 import { CONTENT, RAW, existsSync, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import { LEVELS, POS, type Level, type Pos } from '../src/data/schema.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
+import { withWordClass, wordClassProblems } from '../src/lib/wordClass.ts'
 
 interface JmForm { common: boolean; text: string; tags: string[]; appliesToKanji?: string[] }
 interface JmSense {
@@ -33,6 +34,10 @@ export interface BaseWord {
   reading: string
   alt?: string[]
   pos: Pos[]
+  /** Set on every verb: 1 = 五段, 2 = 一段, 3 = する / 来る. Derived from `pos`. */
+  verbGroup?: 1 | 2 | 3
+  /** Set on every adjective. Derived from `pos`. */
+  adjType?: 'i' | 'na'
   en: string[]
   /** Meaning given in the JLPT word list (shows which sense is intended). */
   hint: string
@@ -316,7 +321,12 @@ for (const row of rows) {
 }
 
 result.sort((a, b) => a.id.localeCompare(b.id))
-writeJson(outFile, result)
+// Verb group / adjective type, derived from the part of speech once duplicates are merged.
+const classified = result.map((w) => withWordClass(w))
+for (const w of classified) {
+  for (const p of wordClassProblems(w)) report.unmatched.push(`${w.id} ${w.word}: ${p} — fix "pos" with an override`)
+}
+writeJson(outFile, classified)
 writeJson(join(CONTENT, 'vocab', 'sources.json'), { jmdictVersion: jm.version, jmdictDate: jm.dictDate })
 
 console.log(`\n${level}: ${rows.length} list rows → ${result.length} words → ${outFile}`)

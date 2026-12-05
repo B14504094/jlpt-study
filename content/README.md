@@ -13,6 +13,7 @@ content/
   grammar/<level>/lessons.json   lesson titles
   grammar/<level>/lesson-NN.json authored grammar points (source of truth)
   checkpoint/<level>.json        paraphrase questions and reading passages
+  conjugation/reference.json     text of the Verb conjugation page (all levels)
 ```
 
 ## Getting the sources (only needed for `data:import`)
@@ -25,13 +26,15 @@ content/
 ## Workflow for one level
 
 1. `npm run data:import -- n4` builds `content/vocab/n4/base.json` (word, reading, part of speech, English glosses from JMdict). Fix anything listed under "needs attention" in `content/vocab/overrides.json` and re-run.
+   The import also writes `verbGroup` (1 = 五段, 2 = 一段, 3 = する / 来る) on every verb and `adjType` (`i` / `na`) on every adjective, from the part of speech. After correcting a part of speech by hand, run `npm run data:class -- n4` to re-derive them; validation fails when a verb or adjective lacks its field.
 2. `npm run data:export -- n4` writes `todo/batch-NN.json` (60 words each).
 3. For each batch, write `done/batch-NN.json` following "Vocabulary batches" below, then run
    `npm run data:check -- vocab content/vocab/n4/done/batch-NN.json` until it prints ✓.
 4. Write `content/grammar/n4/outline.json` and `lessons.json`, then each `lesson-NN.json` following "Grammar lessons" below; check with
    `npm run data:check -- grammar content/grammar/n4/lesson-NN.json`.
 5. Write `content/checkpoint/n4.json`; check with `npm run data:check -- checkpoint content/checkpoint/n4.json`.
-6. `npm run data:merge -- n4` builds `src/data/…`. Then `npm run validate && npm test && npm run build`.
+6. Add the new grammar points that use a conjugated form to that form's `grammar` list in `content/conjugation/reference.json` (see "Conjugation reference" below).
+7. `npm run data:merge -- n4` builds `src/data/…`. Then `npm run validate && npm test && npm run build`.
 
 ## Rules for all text
 
@@ -194,3 +197,12 @@ Check: `npm run data:check -- grammar content/grammar/<level>/lesson-NN.json`
 
 - `paraphrase` (at least 12): a sentence and four candidate sentences; exactly one has nearly the same meaning.
 - `passages` (at least 3): short original texts with 2–3 questions each. `refs` list the vocabulary/grammar ids a learner should review if they miss the question.
+
+## Conjugation reference
+
+`content/conjugation/reference.json` holds the explanations of the Verb conjugation page; `data:merge` copies it to `src/data/conjugation.json`. It contains only prose and lists: every conjugated form shown on the site is produced by `conjugate()` in `src/lib/conjugate.ts`, never typed by hand.
+
+- `groups`, `identify`, `lookalikes`, `teTa`, `exceptions`, `irregular`, `honorific`, `adjectives`: text in both languages. The sentences under `identify`, `lookalikes.intro` and `exceptions` are also shown as feedback after a wrong answer in the drill, so they must read well on their own (no "see the list below").
+- `forms`: one entry per verb form, in teaching order, with `use`, a rule for each group (`rules.g1` / `g2` / `g3`), a Group 1 and a Group 2 example verb, and `grammar`: the ids of grammar points that use the form. The level a form is taught at is fixed in code (`VERB_FORM_LEVEL`).
+- Japanese inside the prose carries furigana markup on every kanji ({書|か}く) and, in Chinese text, sits inside 「 」. Quote Chinese glosses with 『 』, not 「 」.
+- `npm run validate` checks the file against the engine: the forms are complete and in order, every example verb conjugates, each look-alike verb really is a Group 1 verb that looks like Group 2, the て / た table agrees with the engine, every grammar id exists, and both languages carry the same furigana.

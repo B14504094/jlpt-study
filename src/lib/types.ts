@@ -1,4 +1,5 @@
 import type { Level, Localized } from '../data/schema.ts'
+import type { ConjForm } from './conjugate.ts'
 
 /** How a marked range of a Japanese sentence is shown. */
 export type MarkMode =
@@ -29,6 +30,7 @@ export const SECTIONS = [
   'context',
   'paraphrase',
   'grammar',
+  'conjugation',
   'order',
   'reading',
 ] as const
@@ -46,11 +48,16 @@ export type McVariant =
   | 'context'
   | 'paraphrase'
   | 'reading'
+  | 'conj'
+  | 'conjGroup'
 
 interface QBase {
   /** Unique within a session. */
   qid: string
-  /** Vocabulary or grammar ids this question trains (used for SRS, mistakes and weak-point lists). */
+  /**
+   * Vocabulary or grammar ids this question trains (used for SRS, mistakes and weak-point lists).
+   * Conjugation questions use `<vocabulary id>#<form>` (see conjDrill.ts).
+   */
   itemIds: string[]
   section?: SectionId
   /** Level the question was drawn from (placement test). */
@@ -69,14 +76,26 @@ export interface McQuestion extends QBase {
   translation?: Localized
   /** Extra explanation shown after answering. */
   explain?: Localized
+  /** Conjugation questions: the form asked for. */
+  form?: ConjForm
   /** Reading passage shown above the question. */
   passage?: { id: string; title: Localized; paragraphs: string[]; translation: Localized }
 }
 
 export interface TypeQuestion extends QBase {
   kind: 'type'
+  /** The word shown (furigana markup for conjugation questions). */
   word: string
+  /** The kana to type. */
   reading: string
+  /** Other answers that count as correct. Defaults to the word itself. */
+  accept?: string[]
+  /** Conjugation questions: the form to produce … */
+  form?: ConjForm
+  /** … the full answer in furigana markup … */
+  answer?: string
+  /** … and the rule, shown after answering. */
+  explain?: Localized
 }
 
 export interface OrderQuestion extends QBase {

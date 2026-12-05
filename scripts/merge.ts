@@ -17,6 +17,7 @@ import {
   LEVELS,
   TAGS,
   type CheckpointData,
+  type ConjReference,
   type GrammarFile,
   type GrammarPoint,
   type Level,
@@ -63,6 +64,8 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       word: w.word,
       reading: w.reading,
       pos: w.pos,
+      ...(w.verbGroup !== undefined ? { verbGroup: w.verbGroup } : {}),
+      ...(w.adjType !== undefined ? { adjType: w.adjType } : {}),
       meanings: { en: a.en ?? w.en, zhHant: a.zh },
       example: { ja: a.ex.ja, furigana: a.ex.furigana, en: a.ex.en, zhHant: a.ex.zh, target: a.ex.target },
       tags: a.tags,
@@ -119,6 +122,14 @@ if (existsSync(cpFile)) {
 } else {
   incomplete = true
   console.warn('checkpoint: content/checkpoint file not written yet')
+}
+
+// ---------- conjugation reference (shared by all levels) ----------
+const conjFile = join(CONTENT, 'conjugation', 'reference.json')
+if (existsSync(conjFile)) {
+  const ref = readJson<ConjReference>(conjFile)
+  writeJson(join(DATA, 'conjugation.json'), ref)
+  console.log(`conjugation: ${ref.forms.length} verb forms, ${ref.adjectives.forms.length} adjective forms`)
 }
 
 // ---------- manifest ----------

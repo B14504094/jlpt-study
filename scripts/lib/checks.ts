@@ -7,12 +7,15 @@ import {
   BLANK,
   TAGS,
   type CheckpointData,
+  type ConjReference,
   type GrammarPoint,
   type Localized,
   type Pos,
   type VocabItem,
 } from '../../src/data/schema.ts'
-import { furiganaProblems, stripFurigana } from '../../src/lib/furigana.ts'
+import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
+import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
+import { wordClassProblems } from '../../src/lib/wordClass.ts'
 import { hasBareKana, nonTraditionalChars } from './hanzi.ts'
 
 const text = z.string().min(1).refine((s) => s.trim() === s, { message: 'leading/trailing space' })
@@ -113,6 +116,7 @@ export function vocabItemProblems(v: VocabItem): string[] {
   out.push(...furiganaProblems(v.example.ja, v.example.furigana).map((p) => `example: ${p}`))
   out.push(...exampleTargetProblems(v, v.example.ja, v.example.target))
   if (!v.id.startsWith(v.level.toLowerCase())) out.push('id does not match level')
+  out.push(...wordClassProblems(v))
   return out
 }
 
@@ -198,5 +202,113 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
     })
     checkRefs(r.id, r.refs)
   }
+  return out
+}
+
+// ---------- conjugation reference ----------
+
+const RUBY_GROUP = /\{([^{}|]+)\|([^{}|]+)\}/g
+/** Kanji of grammar terms that may stand without furigana inside 「」 in Chinese text (ます形, 名詞＋する). */
+const TERM_KANJI = /[形名詞]/g
+
+/** Japanese quoted in the explanations must carry furigana on every kanji. */
+function proseProblems(label: string, loc: Localized): string[] {
+  const out = localizedProblems(label, { en: loc.en.replace(RUBY_GROUP, '$1'), zhHant: loc.zhHant.replace(RUBY_GROUP, '$1') })
+  for (const [lang, value] of [['en', loc.en], ['zhHant', loc.zhHant]] as const) {
+    for (const m of value.matchAll(RUBY_GROUP)) {
+      if (!hasKanji(m[1])) out.push(`${label}.${lang}: ruby base has no kanji: ${m[0]}`)
+      if (!/^[぀-ゟ]+$/.test(m[2])) out.push(`${label}.${lang}: reading is not hiragana: ${m[0]}`)
+    }
+    const bare = value.replace(RUBY_GROUP, '')
+    if (/[{}|]/.test(bare)) out.push(`${label}.${lang}: malformed furigana braces`)
+    const japanese = lang === 'en' ? bare : (bare.match(/「[^」]*」/g) ?? []).join('').replace(TERM_KANJI, '')
+    if (hasKanji(japanese)) out.push(`${label}.${lang}: kanji without furigana in quoted Japanese`)
+    if (lang === 'zhHant') {
+      const en = [...loc.en.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
+      const zh = [...value.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
+      if (en.join() !== zh.join()) out.push(`${label}: the English and Chinese texts quote different Japanese words`)
+    }
+  }
+  return out
+}
+
+function isLocalized(v: unknown): v is Localized {
+  return typeof v === 'object' && v !== null && typeof (v as Localized).en === 'string' && typeof (v as Localized).zhHant === 'string'
+}
+
+function eachLocalized(value: unknown, path: string, visit: (label: string, loc: Localized) => void): void {
+  if (isLocalized(value)) visit(path, value)
+  else if (Array.isArray(value)) value.forEach((v, i) => eachLocalized(v, `${path}[${i}]`, visit))
+  else if (typeof value === 'object' && value !== null) {
+    for (const [k, v] of Object.entries(value)) eachLocalized(v, path ? `${path}.${k}` : k, visit)
+  }
+}
+
+export function conjReferenceProblems(ref: ConjReference, knownIds: ReadonlySet<string>): string[] {
+  const out: string[] = []
+  eachLocalized(ref, '', (label, loc) => {
+    // Meanings of words are plain glosses; everything else is prose that may quote Japanese.
+    if (label.endsWith('.meaning')) out.push(...localizedProblems(label, loc))
+    else out.push(...proseProblems(label, loc))
+  })
+
+  const conjugates = (label: string, w: { word: string; reading: string }, group: ConjGroup) => {
+    for (const form of formsFor(group)) {
+      if (!conjugate(w.word, w.reading, group, form)) {
+        out.push(`${label}: ${w.word} has no ${form} form in group ${group}`)
+      }
+    }
+  }
+  const checkGrammar = (label: string, ids: readonly string[]) => {
+    for (const id of ids) if (!knownIds.has(id)) out.push(`${label}: unknown grammar point ${id}`)
+    if (new Set(ids).size !== ids.length) out.push(`${label}: duplicate grammar point`)
+  }
+
+  ref.groups.forEach((g, i) => {
+    if (g.group !== i + 1) out.push(`groups[${i}]: expected group ${i + 1}`)
+    for (const w of g.examples) conjugates(`groups[${i}]`, w, g.group)
+  })
+
+  if (ref.forms.map((f) => f.form).join() !== VERB_FORMS.join()) out.push('forms: must list every verb form once, in teaching order')
+  for (const f of ref.forms) {
+    conjugates(`forms.${f.form}.examples.g1`, f.examples.g1, 1)
+    conjugates(`forms.${f.form}.examples.g2`, f.examples.g2, 2)
+    checkGrammar(`forms.${f.form}.grammar`, f.grammar)
+  }
+
+  const seen = new Set<string>()
+  for (const v of ref.lookalikes.verbs) {
+    const label = `lookalikes ${v.word}`
+    if (seen.has(v.word)) out.push(`${label}: listed twice`)
+    seen.add(v.word)
+    if (!looksIchidan(v.reading)) out.push(`${label}: does not look like a Group 2 verb`)
+    if (!conjugate(v.word, v.reading, 1, 'masu')?.reading.endsWith('ります')) out.push(`${label}: is not a Group 1 verb ending in る`)
+  }
+  ref.lookalikes.pairs.forEach((p, i) => {
+    if (p.g1.reading !== p.g2.reading) out.push(`lookalikes.pairs[${i}]: the two verbs must sound the same`)
+    conjugates(`lookalikes.pairs[${i}].g1`, p.g1, 1)
+    conjugates(`lookalikes.pairs[${i}].g2`, p.g2, 2)
+  })
+
+  const endings = ref.teTa.rows.flatMap((r) => r.endings)
+  if ([...endings].sort().join() !== [...GODAN_ENDINGS].sort().join()) out.push('teTa: rows must cover each Group 1 ending exactly once')
+  for (const row of ref.teTa.rows) {
+    for (const w of row.examples) {
+      const te = conjugate(w.word, w.reading, 1, 'te')
+      const ta = conjugate(w.word, w.reading, 1, 'ta')
+      if (!row.endings.includes(w.word.slice(-1))) out.push(`teTa: ${w.word} does not end in ${row.endings.join(' / ')}`)
+      if (!te || te.exception || !te.word.endsWith(row.te)) out.push(`teTa: ${w.word} does not become 〜${row.te}`)
+      if (!ta || ta.exception || !ta.word.endsWith(row.ta)) out.push(`teTa: ${w.word} does not become 〜${row.ta}`)
+    }
+  }
+
+  for (const v of ref.honorific.verbs) {
+    if (conjugate(v.word, v.reading, 1, 'masu')?.exception !== 'honorific') out.push(`honorific ${v.word}: is not one of the honorific verbs`)
+  }
+
+  if (ref.adjectives.forms.map((f) => f.form).join() !== ADJ_FORMS.join()) out.push('adjectives.forms: must list every adjective form once, in order')
+  for (const f of ref.adjectives.forms) checkGrammar(`adjectives.forms.${f.form}.grammar`, f.grammar)
+  conjugates('adjectives.types.i.example', ref.adjectives.types.i.example, 'i')
+  conjugates('adjectives.types.na.example', ref.adjectives.types.na.example, 'na')
   return out
 }

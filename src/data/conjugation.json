@@ -1,0 +1,1194 @@
+{
+  "intro": {
+    "en": "Japanese verbs fall into three groups, and every form is made from the dictionary form by a fixed rule for its group. Learn to tell the group first; after that it is pattern practice.",
+    "zhHant": "日語動詞分成三類，每一種變化形都是依照該類的固定規則，從辭書形變出來的。先學會判斷動詞屬於哪一類，剩下的就是把規則練熟。"
+  },
+  "groups": [
+    {
+      "group": 1,
+      "ja": "五段動詞",
+      "short": {
+        "en": "Group 1",
+        "zhHant": "第Ⅰ類"
+      },
+      "name": {
+        "en": "Group 1 (godan verbs, u-verbs)",
+        "zhHant": "第Ⅰ類動詞（五段動詞）"
+      },
+      "about": {
+        "en": "The largest group. The last kana of the dictionary form is always in the う row (う, く, ぐ, す, つ, ぬ, ぶ, む, る) and shifts to another row of the kana chart depending on the form: {書|か}く → {書|か}かない, {書|か}きます, {書|か}けば, {書|か}こう.",
+        "zhHant": "數量最多的一類。辭書形的最後一個假名一定在「う」段（「う、く、ぐ、す、つ、ぬ、ぶ、む、る」），變化時依形態改成同一行的其他段：「{書|か}く → {書|か}かない、{書|か}きます、{書|か}けば、{書|か}こう」。"
+      },
+      "examples": [
+        {
+          "word": "書く",
+          "reading": "かく"
+        },
+        {
+          "word": "飲む",
+          "reading": "のむ"
+        },
+        {
+          "word": "話す",
+          "reading": "はなす"
+        },
+        {
+          "word": "買う",
+          "reading": "かう"
+        },
+        {
+          "word": "待つ",
+          "reading": "まつ"
+        },
+        {
+          "word": "作る",
+          "reading": "つくる"
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "ja": "一段動詞",
+      "short": {
+        "en": "Group 2",
+        "zhHant": "第Ⅱ類"
+      },
+      "name": {
+        "en": "Group 2 (ichidan verbs, ru-verbs)",
+        "zhHant": "第Ⅱ類動詞（一段動詞）"
+      },
+      "about": {
+        "en": "Always ends in る, with an い-row or え-row kana before it. The stem never changes: drop る and attach the ending. {食|た}べる → {食|た}べます, {食|た}べない, {食|た}べて.",
+        "zhHant": "一定以「る」結尾，而且「る」前面是「い」段或「え」段的假名。語幹不變，只要去掉「る」再接上語尾：「{食|た}べる → {食|た}べます、{食|た}べない、{食|た}べて」。"
+      },
+      "examples": [
+        {
+          "word": "食べる",
+          "reading": "たべる"
+        },
+        {
+          "word": "見る",
+          "reading": "みる"
+        },
+        {
+          "word": "起きる",
+          "reading": "おきる"
+        },
+        {
+          "word": "寝る",
+          "reading": "ねる"
+        },
+        {
+          "word": "教える",
+          "reading": "おしえる"
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "ja": "不規則動詞",
+      "short": {
+        "en": "Group 3",
+        "zhHant": "第Ⅲ類"
+      },
+      "name": {
+        "en": "Group 3 (irregular verbs)",
+        "zhHant": "第Ⅲ類動詞（不規則動詞）"
+      },
+      "about": {
+        "en": "Only two verbs: する and {来|く}る. A noun that takes する ({勉強|べんきょう}する, {散歩|さんぽ}する) conjugates exactly like する. These forms have to be memorised.",
+        "zhHant": "只有「する」和「{来|く}る」兩個。「{勉強|べんきょう}する」「{散歩|さんぽ}する」這類「名詞＋する」的動詞，變化和「する」完全相同。這一類的變化需要直接背起來。"
+      },
+      "examples": [
+        {
+          "word": "する",
+          "reading": "する"
+        },
+        {
+          "word": "来る",
+          "reading": "くる"
+        },
+        {
+          "word": "勉強する",
+          "reading": "べんきょうする"
+        }
+      ]
+    }
+  ],
+  "identify": {
+    "group3": {
+      "en": "する, {来|く}る and any noun + する ({勉強|べんきょう}する) are Group 3.",
+      "zhHant": "「する」「{来|く}る」，以及「{勉強|べんきょう}する」這種「名詞＋する」，是第Ⅲ類。"
+    },
+    "notRu": {
+      "en": "A verb that does not end in る is Group 1: {書|か}く, {飲|の}む, {話|はな}す, {買|か}う, {待|ま}つ.",
+      "zhHant": "不是以「る」結尾的動詞，都是第Ⅰ類：「{書|か}く、{飲|の}む、{話|はな}す、{買|か}う、{待|ま}つ」。"
+    },
+    "otherRu": {
+      "en": "A verb that ends in る with an あ-row, う-row or お-row kana before it is Group 1: {止|と}まる, {作|つく}る, {乗|の}る.",
+      "zhHant": "以「る」結尾，而且「る」前面是「あ」段、「う」段或「お」段假名的動詞，是第Ⅰ類：「{止|と}まる、{作|つく}る、{乗|の}る」。"
+    },
+    "ieRu": {
+      "en": "A verb that ends in る with an い-row or え-row kana before it is almost always Group 2: {見|み}る, {起|お}きる, {食|た}べる, {寝|ね}る. A small number of Group 1 verbs have the same shape, such as {帰|かえ}る, {入|はい}る and {走|はし}る; they have to be memorised.",
+      "zhHant": "以「る」結尾，而且「る」前面是「い」段或「え」段假名的動詞，幾乎都是第Ⅱ類：「{見|み}る、{起|お}きる、{食|た}べる、{寝|ね}る」。不過有少數第Ⅰ類動詞長得一模一樣，例如「{帰|かえ}る、{入|はい}る、{走|はし}る」，需要個別記住。"
+    },
+    "fromMasu": {
+      "en": "Starting from the ます-form: an え-row kana before ます means Group 2 ({食|た}べます). An い-row kana usually means Group 1 ({書|か}きます), apart from a few Group 2 verbs such as {見|み}ます, {起|お}きます, {借|か}ります, {着|き}ます, います and できます.",
+      "zhHant": "從「ます形」判斷：「ます」前面是「え」段假名的是第Ⅱ類（「{食|た}べます」）；是「い」段假名的通常是第Ⅰ類（「{書|か}きます」），但「{見|み}ます、{起|お}きます、{借|か}ります、{着|き}ます、います、できます」等少數動詞屬於第Ⅱ類。"
+    }
+  },
+  "lookalikes": {
+    "intro": {
+      "en": "Some verbs end in an い-row or え-row kana + る, so they look like Group 2, but they are Group 1. Their ます-form ends in 〜ります and their て-form in 〜って.",
+      "zhHant": "有些動詞以「い」段或「え」段假名加「る」結尾，看起來像第Ⅱ類，其實是第Ⅰ類。它們的「ます形」是「〜ります」，「て形」是「〜って」。"
+    },
+    "verbs": [
+      {
+        "word": "帰る",
+        "reading": "かえる",
+        "meaning": {
+          "en": "to go home, to return",
+          "zhHant": "回家、回去"
+        }
+      },
+      {
+        "word": "入る",
+        "reading": "はいる",
+        "meaning": {
+          "en": "to enter",
+          "zhHant": "進入"
+        }
+      },
+      {
+        "word": "走る",
+        "reading": "はしる",
+        "meaning": {
+          "en": "to run",
+          "zhHant": "跑"
+        }
+      },
+      {
+        "word": "知る",
+        "reading": "しる",
+        "meaning": {
+          "en": "to know, to find out",
+          "zhHant": "知道"
+        }
+      },
+      {
+        "word": "切る",
+        "reading": "きる",
+        "meaning": {
+          "en": "to cut",
+          "zhHant": "切、剪"
+        }
+      },
+      {
+        "word": "要る",
+        "reading": "いる",
+        "meaning": {
+          "en": "to need",
+          "zhHant": "需要"
+        }
+      },
+      {
+        "word": "減る",
+        "reading": "へる",
+        "meaning": {
+          "en": "to decrease",
+          "zhHant": "減少"
+        }
+      },
+      {
+        "word": "喋る",
+        "reading": "しゃべる",
+        "meaning": {
+          "en": "to chat, to talk",
+          "zhHant": "聊天、說話"
+        }
+      },
+      {
+        "word": "滑る",
+        "reading": "すべる",
+        "meaning": {
+          "en": "to slip, to slide",
+          "zhHant": "滑、滑倒"
+        }
+      },
+      {
+        "word": "限る",
+        "reading": "かぎる",
+        "meaning": {
+          "en": "to limit",
+          "zhHant": "限定、限於"
+        }
+      },
+      {
+        "word": "握る",
+        "reading": "にぎる",
+        "meaning": {
+          "en": "to grip, to grasp",
+          "zhHant": "握、抓住"
+        }
+      },
+      {
+        "word": "蹴る",
+        "reading": "ける",
+        "meaning": {
+          "en": "to kick",
+          "zhHant": "踢"
+        }
+      },
+      {
+        "word": "焦る",
+        "reading": "あせる",
+        "meaning": {
+          "en": "to be in a hurry, to be flustered",
+          "zhHant": "著急、焦急"
+        }
+      },
+      {
+        "word": "参る",
+        "reading": "まいる",
+        "meaning": {
+          "en": "to go, to come (humble)",
+          "zhHant": "去、來（謙讓語）"
+        }
+      },
+      {
+        "word": "散る",
+        "reading": "ちる",
+        "meaning": {
+          "en": "to fall, to scatter (petals, leaves)",
+          "zhHant": "凋落、散落"
+        }
+      },
+      {
+        "word": "照る",
+        "reading": "てる",
+        "meaning": {
+          "en": "to shine",
+          "zhHant": "照耀"
+        }
+      },
+      {
+        "word": "湿る",
+        "reading": "しめる",
+        "meaning": {
+          "en": "to get damp",
+          "zhHant": "受潮、變濕"
+        }
+      }
+    ],
+    "pairs": [
+      {
+        "g1": {
+          "word": "切る",
+          "reading": "きる",
+          "meaning": {
+            "en": "to cut",
+            "zhHant": "切、剪"
+          }
+        },
+        "g2": {
+          "word": "着る",
+          "reading": "きる",
+          "meaning": {
+            "en": "to wear",
+            "zhHant": "穿"
+          }
+        }
+      },
+      {
+        "g1": {
+          "word": "帰る",
+          "reading": "かえる",
+          "meaning": {
+            "en": "to go home",
+            "zhHant": "回家"
+          }
+        },
+        "g2": {
+          "word": "変える",
+          "reading": "かえる",
+          "meaning": {
+            "en": "to change (something)",
+            "zhHant": "改變"
+          }
+        }
+      },
+      {
+        "g1": {
+          "word": "要る",
+          "reading": "いる",
+          "meaning": {
+            "en": "to need",
+            "zhHant": "需要"
+          }
+        },
+        "g2": {
+          "word": "いる",
+          "reading": "いる",
+          "meaning": {
+            "en": "to be, to exist (people, animals)",
+            "zhHant": "（人、動物）在、有"
+          }
+        }
+      }
+    ]
+  },
+  "forms": [
+    {
+      "form": "masu",
+      "use": {
+        "en": "The polite present / future, used at the end of polite sentences. The part before ます (the ます-stem) also takes 〜たい, 〜ましょう, 〜に{行|い}く and more.",
+        "zhHant": "禮貌體的現在、未來形，用在禮貌句的句尾。「ます」前面的部分（語幹）還可以接「〜たい」「〜ましょう」「〜に{行|い}く」等句型。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its い-row kana and add ます: く → きます, む → みます, る → ります.",
+          "zhHant": "把語尾的「う」段假名改成「い」段，再加「ます」：「く → きます」「む → みます」「る → ります」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add ます.",
+          "zhHant": "去掉語尾的「る」，加上「ます」。"
+        },
+        "g3": {
+          "en": "Irregular: する → します, {来|く}る → {来|き}ます.",
+          "zhHant": "不規則：「する → します」、「{来|く}る → {来|き}ます」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "書く",
+          "reading": "かく"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": [
+        "n5-g-013",
+        "n5-g-014",
+        "n5-g-031",
+        "n5-g-032",
+        "n5-g-033",
+        "n5-g-034",
+        "n5-g-036",
+        "n5-g-070",
+        "n5-g-082"
+      ]
+    },
+    {
+      "form": "dict",
+      "use": {
+        "en": "The plain present / future, and the form listed in dictionaries. Used in casual speech and before many patterns: 〜ことができる, 〜まえに, 〜つもりだ.",
+        "zhHant": "普通體的現在、未來形，也是字典上查得到的形態。用於常體會話，後面也可以接許多句型：「〜ことができる」「〜まえに」「〜つもりだ」。"
+      },
+      "rules": {
+        "g1": {
+          "en": "From the ます-form: change the い-row kana before ます to its う-row kana. きます → く, みます → む, ります → る.",
+          "zhHant": "從「ます形」變回來：把「ます」前面的「い」段假名改成「う」段。「きます → く」「みます → む」「ります → る」。"
+        },
+        "g2": {
+          "en": "From the ます-form: replace ます with る.",
+          "zhHant": "從「ます形」變回來：把「ます」換成「る」。"
+        },
+        "g3": {
+          "en": "Irregular: します → する, {来|き}ます → {来|く}る.",
+          "zhHant": "不規則：「します → する」、「{来|き}ます → {来|く}る」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "飲む",
+          "reading": "のむ"
+        },
+        "g2": {
+          "word": "見る",
+          "reading": "みる"
+        }
+      },
+      "grammar": [
+        "n5-g-049",
+        "n5-g-054",
+        "n5-g-055",
+        "n5-g-056",
+        "n5-g-060",
+        "n5-g-065"
+      ]
+    },
+    {
+      "form": "nai",
+      "use": {
+        "en": "The plain negative: “do not / will not …”. Also the base of 〜ないでください, 〜なくてもいい and 〜なければならない.",
+        "zhHant": "普通體的否定：『不…』。也是「〜ないでください」「〜なくてもいい」「〜なければならない」等句型的基礎。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its あ-row kana and add ない: く → かない, む → まない. A final う becomes わ: {買|か}う → {買|か}わない.",
+          "zhHant": "把語尾的「う」段假名改成「あ」段，再加「ない」：「く → かない」「む → まない」。語尾是「う」時要改成「わ」：「{買|か}う → {買|か}わない」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add ない.",
+          "zhHant": "去掉語尾的「る」，加上「ない」。"
+        },
+        "g3": {
+          "en": "Irregular: する → しない, {来|く}る → {来|こ}ない.",
+          "zhHant": "不規則：「する → しない」、「{来|く}る → {来|こ}ない」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "買う",
+          "reading": "かう"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": [
+        "n5-g-044",
+        "n5-g-045",
+        "n5-g-046",
+        "n5-g-048",
+        "n5-g-049"
+      ]
+    },
+    {
+      "form": "nakatta",
+      "use": {
+        "en": "The plain past negative: “did not …”.",
+        "zhHant": "普通體的過去否定：『（當時）沒有…』。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Make the ない-form, then change ない to なかった: かない → かなかった.",
+          "zhHant": "先變成「ない形」，再把「ない」改成「なかった」：「かない → かなかった」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add なかった.",
+          "zhHant": "去掉語尾的「る」，加上「なかった」。"
+        },
+        "g3": {
+          "en": "Irregular: する → しなかった, {来|く}る → {来|こ}なかった.",
+          "zhHant": "不規則：「する → しなかった」、「{来|く}る → {来|こ}なかった」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "話す",
+          "reading": "はなす"
+        },
+        "g2": {
+          "word": "起きる",
+          "reading": "おきる"
+        }
+      },
+      "grammar": [
+        "n5-g-050"
+      ]
+    },
+    {
+      "form": "te",
+      "use": {
+        "en": "Links actions and sentences, and makes requests and many patterns: 〜てください, 〜ている, 〜てもいい, 〜てから.",
+        "zhHant": "用來連接動作或句子，也用於請求和許多句型：「〜てください」「〜ている」「〜てもいい」「〜てから」。"
+      },
+      "rules": {
+        "g1": {
+          "en": "The ending changes by sound: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して.",
+          "zhHant": "語尾依發音變化：「う・つ・る → って」「む・ぶ・ぬ → んで」「く → いて」「ぐ → いで」「す → して」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add て.",
+          "zhHant": "去掉語尾的「る」，加上「て」。"
+        },
+        "g3": {
+          "en": "Irregular: する → して, {来|く}る → {来|き}て.",
+          "zhHant": "不規則：「する → して」、「{来|く}る → {来|き}て」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "待つ",
+          "reading": "まつ"
+        },
+        "g2": {
+          "word": "見る",
+          "reading": "みる"
+        }
+      },
+      "grammar": [
+        "n5-g-037",
+        "n5-g-038",
+        "n5-g-039",
+        "n5-g-040",
+        "n5-g-041",
+        "n5-g-042",
+        "n5-g-043"
+      ]
+    },
+    {
+      "form": "ta",
+      "use": {
+        "en": "The plain past: “did …”. Also used in 〜たことがある, 〜たり〜たりする and 〜たあとで.",
+        "zhHant": "普通體的過去形：『…了』。也用於「〜たことがある」「〜たり〜たりする」「〜たあとで」。"
+      },
+      "rules": {
+        "g1": {
+          "en": "The same sound changes as the て-form, with た / だ: う・つ・る → った, む・ぶ・ぬ → んだ, く → いた, ぐ → いだ, す → した.",
+          "zhHant": "和「て形」的變化相同，只是換成「た／だ」：「う・つ・る → った」「む・ぶ・ぬ → んだ」「く → いた」「ぐ → いだ」「す → した」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add た.",
+          "zhHant": "去掉語尾的「る」，加上「た」。"
+        },
+        "g3": {
+          "en": "Irregular: する → した, {来|く}る → {来|き}た.",
+          "zhHant": "不規則：「する → した」、「{来|く}る → {来|き}た」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "読む",
+          "reading": "よむ"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": [
+        "n5-g-050",
+        "n5-g-051",
+        "n5-g-052",
+        "n5-g-053"
+      ]
+    },
+    {
+      "form": "potential",
+      "use": {
+        "en": "“can …, be able to …”. Every potential form is itself a Group 2 verb, and the object is often marked with が.",
+        "zhHant": "表示能力或可能：『能…、會…』。變出來的可能形本身都是第Ⅱ類動詞，受詞常用「が」表示。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its え-row kana and add る: く → ける, む → める, う → える.",
+          "zhHant": "把語尾的「う」段假名改成「え」段，再加「る」：「く → ける」「む → める」「う → える」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add られる.",
+          "zhHant": "去掉語尾的「る」，加上「られる」。"
+        },
+        "g3": {
+          "en": "Irregular: する → できる, {来|く}る → {来|こ}られる.",
+          "zhHant": "不規則：「する → できる」、「{来|く}る → {来|こ}られる」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "泳ぐ",
+          "reading": "およぐ"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "volitional",
+      "use": {
+        "en": "“let's …” in plain speech; with 〜と{思|おも}う it states what you intend to do.",
+        "zhHant": "常體的『…吧』，用於邀約或提議；加上「〜と{思|おも}う」則表示自己的打算。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its お-row kana and add う: く → こう, む → もう, う → おう.",
+          "zhHant": "把語尾的「う」段假名改成「お」段，再加「う」：「く → こう」「む → もう」「う → おう」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add よう.",
+          "zhHant": "去掉語尾的「る」，加上「よう」。"
+        },
+        "g3": {
+          "en": "Irregular: する → しよう, {来|く}る → {来|こ}よう.",
+          "zhHant": "不規則：「する → しよう」、「{来|く}る → {来|こ}よう」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "行く",
+          "reading": "いく"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "ba",
+      "use": {
+        "en": "A condition: “if …”. States a general or hypothetical condition.",
+        "zhHant": "表示條件：『如果…的話』。用於一般性或假設性的條件。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its え-row kana and add ば: く → けば, む → めば, う → えば.",
+          "zhHant": "把語尾的「う」段假名改成「え」段，再加「ば」：「く → けば」「む → めば」「う → えば」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add れば.",
+          "zhHant": "去掉語尾的「る」，加上「れば」。"
+        },
+        "g3": {
+          "en": "Irregular: する → すれば, {来|く}る → {来|く}れば.",
+          "zhHant": "不規則：「する → すれば」、「{来|く}る → {来|く}れば」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "飲む",
+          "reading": "のむ"
+        },
+        "g2": {
+          "word": "見る",
+          "reading": "みる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "tara",
+      "use": {
+        "en": "A condition or a sequence: “if / when …, then …”. The most widely usable conditional in conversation.",
+        "zhHant": "表示條件或先後順序：『如果…、…之後』。是會話中適用範圍最廣的條件形。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Make the た-form and add ら: った → ったら, んだ → んだら, いた → いたら.",
+          "zhHant": "先變成「た形」，再加「ら」：「った → ったら」「んだ → んだら」「いた → いたら」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add たら.",
+          "zhHant": "去掉語尾的「る」，加上「たら」。"
+        },
+        "g3": {
+          "en": "Irregular: する → したら, {来|く}る → {来|き}たら.",
+          "zhHant": "不規則：「する → したら」、「{来|く}る → {来|き}たら」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "会う",
+          "reading": "あう"
+        },
+        "g2": {
+          "word": "起きる",
+          "reading": "おきる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "imperative",
+      "use": {
+        "en": "A blunt order: “do it!”. Used by superiors, in emergencies, on signs and when reporting a command; rude in ordinary conversation.",
+        "zhHant": "強硬的命令：『去做！』。用於上對下、緊急情況、標語或轉述命令，一般對話中使用會顯得失禮。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its え-row kana: く → け, む → め, る → れ.",
+          "zhHant": "把語尾的「う」段假名改成「え」段：「く → け」「む → め」「る → れ」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add ろ (よ in formal writing).",
+          "zhHant": "去掉語尾的「る」，加上「ろ」（書面語用「よ」）。"
+        },
+        "g3": {
+          "en": "Irregular: する → しろ, {来|く}る → {来|こ}い.",
+          "zhHant": "不規則：「する → しろ」、「{来|く}る → {来|こ}い」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "走る",
+          "reading": "はしる"
+        },
+        "g2": {
+          "word": "見る",
+          "reading": "みる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "prohibitive",
+      "use": {
+        "en": "A blunt prohibition: “don't …!”. Seen on signs and heard in strong warnings.",
+        "zhHant": "強硬的禁止：『不准…！』。常見於標語和強烈的警告。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Add な to the dictionary form.",
+          "zhHant": "在辭書形後面加「な」。"
+        },
+        "g2": {
+          "en": "Add な to the dictionary form.",
+          "zhHant": "在辭書形後面加「な」。"
+        },
+        "g3": {
+          "en": "Add な to the dictionary form: する → するな, {来|く}る → {来|く}るな.",
+          "zhHant": "在辭書形後面加「な」：「する → するな」、「{来|く}る → {来|く}るな」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "入る",
+          "reading": "はいる"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "passive",
+      "use": {
+        "en": "“be …-ed”: the subject receives the action. Also used when someone's action causes you trouble, and as an honorific.",
+        "zhHant": "表示被動：『被…』，主語是承受動作的一方。也用來表示因他人的行為而受到困擾，或當作尊敬語使用。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its あ-row kana and add れる: く → かれる, む → まれる. A final う becomes わ: {言|い}う → {言|い}われる.",
+          "zhHant": "把語尾的「う」段假名改成「あ」段，再加「れる」：「く → かれる」「む → まれる」。語尾是「う」時要改成「わ」：「{言|い}う → {言|い}われる」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add られる (the same shape as the potential).",
+          "zhHant": "去掉語尾的「る」，加上「られる」（和可能形同形）。"
+        },
+        "g3": {
+          "en": "Irregular: する → される, {来|く}る → {来|こ}られる.",
+          "zhHant": "不規則：「する → される」、「{来|く}る → {来|こ}られる」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "言う",
+          "reading": "いう"
+        },
+        "g2": {
+          "word": "見る",
+          "reading": "みる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "causative",
+      "use": {
+        "en": "“make / let someone …”.",
+        "zhHant": "表示使役：『讓、叫（某人）…』。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its あ-row kana and add せる: く → かせる, む → ませる. A final う becomes わ: {買|か}う → {買|か}わせる.",
+          "zhHant": "把語尾的「う」段假名改成「あ」段，再加「せる」：「く → かせる」「む → ませる」。語尾是「う」時要改成「わ」：「{買|か}う → {買|か}わせる」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add させる.",
+          "zhHant": "去掉語尾的「る」，加上「させる」。"
+        },
+        "g3": {
+          "en": "Irregular: する → させる, {来|く}る → {来|こ}させる.",
+          "zhHant": "不規則：「する → させる」、「{来|く}る → {来|こ}させる」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "書く",
+          "reading": "かく"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": []
+    },
+    {
+      "form": "causativePassive",
+      "use": {
+        "en": "“be made to …”: the subject is forced to do something they do not want to do.",
+        "zhHant": "表示使役被動：『被迫…、被叫去…』，主語不情願地做某件事。"
+      },
+      "rules": {
+        "g1": {
+          "en": "Change the final う-row kana to its あ-row kana and add される (short for せられる): く → かされる, む → まされる. Verbs ending in す keep the long form: {話|はな}す → {話|はな}させられる.",
+          "zhHant": "把語尾的「う」段假名改成「あ」段，再加「される」（「せられる」的縮略）：「く → かされる」「む → まされる」。語尾是「す」的動詞只用長的形態：「{話|はな}す → {話|はな}させられる」。"
+        },
+        "g2": {
+          "en": "Drop the final る and add させられる.",
+          "zhHant": "去掉語尾的「る」，加上「させられる」。"
+        },
+        "g3": {
+          "en": "Irregular: する → させられる, {来|く}る → {来|こ}させられる.",
+          "zhHant": "不規則：「する → させられる」、「{来|く}る → {来|こ}させられる」。"
+        }
+      },
+      "examples": {
+        "g1": {
+          "word": "待つ",
+          "reading": "まつ"
+        },
+        "g2": {
+          "word": "食べる",
+          "reading": "たべる"
+        }
+      },
+      "grammar": []
+    }
+  ],
+  "teTa": {
+    "intro": {
+      "en": "For Group 1 verbs the て-form depends on the last kana of the dictionary form. The た-form changes in exactly the same way, with た / だ in place of て / で.",
+      "zhHant": "第Ⅰ類動詞的「て形」依辭書形最後一個假名而定。「た形」的變化方式完全相同，只是把「て／で」換成「た／だ」。"
+    },
+    "rows": [
+      {
+        "endings": [
+          "う",
+          "つ",
+          "る"
+        ],
+        "te": "って",
+        "ta": "った",
+        "examples": [
+          {
+            "word": "会う",
+            "reading": "あう"
+          },
+          {
+            "word": "待つ",
+            "reading": "まつ"
+          },
+          {
+            "word": "乗る",
+            "reading": "のる"
+          }
+        ]
+      },
+      {
+        "endings": [
+          "む",
+          "ぶ",
+          "ぬ"
+        ],
+        "te": "んで",
+        "ta": "んだ",
+        "examples": [
+          {
+            "word": "飲む",
+            "reading": "のむ"
+          },
+          {
+            "word": "遊ぶ",
+            "reading": "あそぶ"
+          },
+          {
+            "word": "死ぬ",
+            "reading": "しぬ"
+          }
+        ]
+      },
+      {
+        "endings": [
+          "く"
+        ],
+        "te": "いて",
+        "ta": "いた",
+        "examples": [
+          {
+            "word": "書く",
+            "reading": "かく"
+          }
+        ]
+      },
+      {
+        "endings": [
+          "ぐ"
+        ],
+        "te": "いで",
+        "ta": "いだ",
+        "examples": [
+          {
+            "word": "泳ぐ",
+            "reading": "およぐ"
+          }
+        ]
+      },
+      {
+        "endings": [
+          "す"
+        ],
+        "te": "して",
+        "ta": "した",
+        "examples": [
+          {
+            "word": "話す",
+            "reading": "はなす"
+          }
+        ]
+      }
+    ]
+  },
+  "exceptions": {
+    "iku": {
+      "en": "Exception: {行|い}く ends in く, but its て-form and た-form are {行|い}って and {行|い}った, not {行|い}いて.",
+      "zhHant": "例外：「{行|い}く」雖然以「く」結尾，「て形」和「た形」卻是「{行|い}って」「{行|い}った」，不是「{行|い}いて」。"
+    },
+    "tou": {
+      "en": "Exception: {問|と}う (to ask, to question) keeps its う: {問|と}うて and {問|と}うた, not {問|と}って. {請|こ}う works the same way.",
+      "zhHant": "例外：「{問|と}う」（詢問）保留「う」，變成「{問|と}うて」「{問|と}うた」，不是「{問|と}って」。「{請|こ}う」也是一樣。"
+    },
+    "aru": {
+      "en": "Exception: the negative of ある is ない (past: なかった), not あらない.",
+      "zhHant": "例外：「ある」的否定是「ない」（過去是「なかった」），不是「あらない」。"
+    },
+    "honorific": {
+      "en": "Exception: the honorific verbs いらっしゃる, くださる, なさる and おっしゃる change る to い before ます (いらっしゃいます), and their imperative also ends in い (ください, なさい).",
+      "zhHant": "例外：敬語動詞「いらっしゃる、くださる、なさる、おっしゃる」接「ます」時，「る」要變成「い」而不是「り」（「いらっしゃいます」），命令形也以「い」結尾（「ください、なさい」）。"
+    },
+    "kureru": {
+      "en": "Exception: the imperative of くれる is くれ, not くれろ.",
+      "zhHant": "例外：「くれる」的命令形是「くれ」，不是「くれろ」。"
+    },
+    "ii": {
+      "en": "Exception: いい conjugates from its older form よい: よかった, よくない, よくて, よく. Only the plain present stays いい.",
+      "zhHant": "例外：「いい」要用原本的形態「よい」來變化：「よかった、よくない、よくて、よく」。只有現在肯定形維持「いい」。"
+    }
+  },
+  "irregular": {
+    "intro": {
+      "en": "Group 3 has only two verbs, but they are among the most frequent verbs in Japanese. A few other everyday verbs have one or two irregular forms.",
+      "zhHant": "第Ⅲ類只有兩個動詞，卻是日語中最常用的動詞。另外還有幾個常見動詞，有一兩個形態不照規則變化。"
+    },
+    "suru": {
+      "en": "する: the stem alternates between し (します, して, しない), す (する, すれば) and さ (される, させる). The potential is a different verb, できる.",
+      "zhHant": "「する」：語幹在「し」（「します、して、しない」）、「す」（「する、すれば」）和「さ」（「される、させる」）之間變化。可能形則是另一個動詞「できる」。"
+    },
+    "kuru": {
+      "en": "{来|く}る: the kanji stays the same while its reading changes. It is read き before ます, て and た; こ before ない, られる, させる and よう, and in the imperative {来|こ}い; and く in {来|く}る, {来|く}れば and {来|く}るな.",
+      "zhHant": "「{来|く}る」：漢字不變，讀音卻會變。在「ます、て、た」前面讀「き」；在「ない、られる、させる、よう」前面和命令形「{来|こ}い」讀「こ」；「{来|く}る、{来|く}れば、{来|く}るな」則讀「く」。"
+    },
+    "aru": {
+      "en": "ある is a Group 1 verb (あります, あって, あった), but its negative is the adjective ない. It has no potential, passive or causative form.",
+      "zhHant": "「ある」是第Ⅰ類動詞（「あります、あって、あった」），但否定形是形容詞「ない」。它沒有可能形、受身形和使役形。"
+    }
+  },
+  "honorific": {
+    "intro": {
+      "en": "Five honorific Group 1 verbs ending in る take い instead of り before ます. In every other form they are regular: いらっしゃって, くださらない.",
+      "zhHant": "有五個以「る」結尾的第Ⅰ類敬語動詞，接「ます」時用「い」而不是「り」。其他形態則照規則變化：「いらっしゃって、くださらない」。"
+    },
+    "verbs": [
+      {
+        "word": "いらっしゃる",
+        "reading": "いらっしゃる",
+        "meaning": {
+          "en": "to be, to come, to go (honorific)",
+          "zhHant": "在、來、去（尊敬語）"
+        }
+      },
+      {
+        "word": "くださる",
+        "reading": "くださる",
+        "meaning": {
+          "en": "to give to me (honorific)",
+          "zhHant": "給（我）（尊敬語）"
+        }
+      },
+      {
+        "word": "なさる",
+        "reading": "なさる",
+        "meaning": {
+          "en": "to do (honorific)",
+          "zhHant": "做（尊敬語）"
+        }
+      },
+      {
+        "word": "おっしゃる",
+        "reading": "おっしゃる",
+        "meaning": {
+          "en": "to say (honorific)",
+          "zhHant": "說（尊敬語）"
+        }
+      },
+      {
+        "word": "ござる",
+        "reading": "ござる",
+        "meaning": {
+          "en": "to be, to exist (very polite; used as ございます)",
+          "zhHant": "有、在（鄭重語，以「ございます」的形式使用）"
+        }
+      }
+    ]
+  },
+  "adjectives": {
+    "intro": {
+      "en": "Adjectives conjugate too. い-adjectives change their final い; な-adjectives behave like nouns and take だ / です.",
+      "zhHant": "形容詞也有變化。「い」形容詞是把最後的「い」換掉；「な」形容詞則和名詞一樣，後面接「だ／です」。"
+    },
+    "types": {
+      "i": {
+        "ja": "い形容詞",
+        "name": {
+          "en": "い-adjectives",
+          "zhHant": "「い」形容詞"
+        },
+        "about": {
+          "en": "End in い in the dictionary form: {高|たか}い, おいしい, {新|あたら}しい. Add です to the plain forms to make them polite: {高|たか}かったです.",
+          "zhHant": "辭書形以「い」結尾：「{高|たか}い、おいしい、{新|あたら}しい」。在普通形後面加「です」就是禮貌體：「{高|たか}かったです」。"
+        },
+        "example": {
+          "word": "高い",
+          "reading": "たかい"
+        }
+      },
+      "na": {
+        "ja": "な形容詞",
+        "name": {
+          "en": "な-adjectives",
+          "zhHant": "「な」形容詞"
+        },
+        "about": {
+          "en": "Take な before a noun: {静|しず}かな{部屋|へや}. A few end in い but are still な-adjectives: きれい, {嫌|きら}い, {有名|ゆうめい}.",
+          "zhHant": "修飾名詞時加「な」：「{静|しず}かな{部屋|へや}」。有些以「い」結尾，卻仍然是「な」形容詞：「きれい、{嫌|きら}い、{有名|ゆうめい}」。"
+        },
+        "example": {
+          "word": "静か",
+          "reading": "しずか"
+        }
+      }
+    },
+    "forms": [
+      {
+        "form": "present",
+        "rules": {
+          "i": {
+            "en": "The dictionary form itself, ending in い.",
+            "zhHant": "就是辭書形，以「い」結尾。"
+          },
+          "na": {
+            "en": "Add だ (polite: です).",
+            "zhHant": "加「だ」（禮貌體用「です」）。"
+          }
+        },
+        "grammar": [
+          "n5-g-025",
+          "n5-g-026",
+          "n5-g-028"
+        ]
+      },
+      {
+        "form": "past",
+        "rules": {
+          "i": {
+            "en": "Change the final い to かった.",
+            "zhHant": "把最後的「い」改成「かった」。"
+          },
+          "na": {
+            "en": "Add だった (polite: でした).",
+            "zhHant": "加「だった」（禮貌體用「でした」）。"
+          }
+        },
+        "grammar": [
+          "n5-g-027"
+        ]
+      },
+      {
+        "form": "negative",
+        "rules": {
+          "i": {
+            "en": "Change the final い to くない.",
+            "zhHant": "把最後的「い」改成「くない」。"
+          },
+          "na": {
+            "en": "Add じゃない (more formal: ではない).",
+            "zhHant": "加「じゃない」（較正式的說法是「ではない」）。"
+          }
+        },
+        "grammar": [
+          "n5-g-025",
+          "n5-g-026"
+        ]
+      },
+      {
+        "form": "pastNegative",
+        "rules": {
+          "i": {
+            "en": "Change the final い to くなかった.",
+            "zhHant": "把最後的「い」改成「くなかった」。"
+          },
+          "na": {
+            "en": "Add じゃなかった (more formal: ではなかった).",
+            "zhHant": "加「じゃなかった」（較正式的說法是「ではなかった」）。"
+          }
+        },
+        "grammar": [
+          "n5-g-027"
+        ]
+      },
+      {
+        "form": "te",
+        "rules": {
+          "i": {
+            "en": "Change the final い to くて.",
+            "zhHant": "把最後的「い」改成「くて」。"
+          },
+          "na": {
+            "en": "Add で.",
+            "zhHant": "加「で」。"
+          }
+        },
+        "grammar": [
+          "n5-g-047"
+        ]
+      },
+      {
+        "form": "adverb",
+        "rules": {
+          "i": {
+            "en": "Change the final い to く.",
+            "zhHant": "把最後的「い」改成「く」。"
+          },
+          "na": {
+            "en": "Add に.",
+            "zhHant": "加「に」。"
+          }
+        },
+        "grammar": [
+          "n5-g-073"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "en": "The negative forms end in ない, so they conjugate like い-adjectives themselves: {高|たか}くない → {高|たか}くなかった.",
+        "zhHant": "否定形以「ない」結尾，所以本身也像「い」形容詞一樣變化：「{高|たか}くない → {高|たか}くなかった」。"
+      },
+      {
+        "en": "The adverb form goes before a verb: {早|はや}く{起|お}きる, {静|しず}かに{話|はな}す. With なる it means “become …”: {大|おお}きくなる, {元気|げんき}になる.",
+        "zhHant": "副詞形放在動詞前面：「{早|はや}く{起|お}きる」「{静|しず}かに{話|はな}す」。接「なる」則表示『變得…』：「{大|おお}きくなる」「{元気|げんき}になる」。"
+      }
+    ]
+  }
+}

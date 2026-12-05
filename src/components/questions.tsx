@@ -1,14 +1,15 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { bind, unbind } from 'wanakana'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { useLang, useT, type Key, type T } from '../i18n/index.ts'
+import { FORM_JA, type ConjForm } from '../lib/conjugate.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { speak } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
 import type { MatchQuestion, McQuestion, OrderQuestion, TypeQuestion } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
-import { Loc, TxtView } from './Loc.tsx'
+import { LangText, Loc, TxtView } from './Loc.tsx'
 import { ExampleLine, WordHead, targetMark } from './items.tsx'
 import { meaningText } from '../lib/questions.ts'
 import { Button, SpeakButton } from './ui.tsx'
@@ -60,7 +61,17 @@ function NumberBadge({ n }: { n: number }) {
 }
 
 export function Instruction({ children }: { children: string }) {
-  return <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">{children}</p>
+  const lang = useLang()
+  return (
+    <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
+      <LangText lang={lang}>{children}</LangText>
+    </p>
+  )
+}
+
+/** "Choose the て形 (te-form)": the instruction of a conjugation question. */
+function formInstruction(t: T, key: 'q.conj' | 'q.conjType', form: ConjForm): string {
+  return t(key, { form: FORM_JA[form], name: t(`conj.form.${form}` as Key) })
 }
 
 interface ChoiceProps {
@@ -88,10 +99,10 @@ export function McView({ q, ...choice }: { q: McQuestion } & ChoiceProps) {
     if (q.audio) speak(q.audio)
   }, [q.qid, q.audio])
 
-  const bigPrompt = q.variant === 'ja2m' || q.variant === 'pattern'
+  const bigPrompt = q.variant === 'ja2m' || q.variant === 'pattern' || q.variant === 'conj' || q.variant === 'conjGroup'
   return (
     <div>
-      <Instruction>{t(`q.${q.variant}` as Key)}</Instruction>
+      <Instruction>{q.variant === 'conj' && q.form ? formInstruction(t, 'q.conj', q.form) : t(`q.${q.variant}` as Key)}</Instruction>
       {q.passage && (
         <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
           <Loc text={q.passage.title} block className="mb-2 text-sm font-semibold text-slate-500 dark:text-slate-400" />
@@ -231,6 +242,7 @@ export function TypeView({
       }
     }
   }, [q.qid])
+  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form) : t('q.type')
   return (
     <form
       onSubmit={(e) => {
@@ -238,9 +250,9 @@ export function TypeView({
         if (!revealed && input.current?.value.trim()) onSubmit(input.current.value)
       }}
     >
-      <Instruction>{t('q.type')}</Instruction>
-      <div className="mb-2 text-center">
-        <Ja text={q.word} furigana="never" className="text-5xl font-semibold leading-loose" />
+      <Instruction>{instruction}</Instruction>
+      <div className="mb-2 text-center" data-testid="type-word">
+        <Ja text={q.word} furigana={q.form ? undefined : 'never'} className="text-5xl font-semibold leading-loose" />
         {item && <Loc text={meaningText(item)} block className="text-slate-600 dark:text-slate-300" />}
       </div>
       <input
@@ -255,8 +267,8 @@ export function TypeView({
         enterKeyHint="done"
         readOnly={revealed}
         data-testid="reading-input"
-        aria-label={t('q.type')}
-        placeholder={t('q.type.placeholder')}
+        aria-label={instruction}
+        placeholder={t(q.form ? 'q.conjType.placeholder' : 'q.type.placeholder')}
         className="mt-3 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 py-3 text-center text-2xl outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
       />
       <p className="mt-2 text-center text-sm text-slate-500 dark:text-slate-400">{t('q.type.hint')}</p>

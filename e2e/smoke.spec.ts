@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 import { toRomaji } from 'wanakana'
 import vocab from '../src/data/vocab/n5.json' with { type: 'json' }
+import { VERB_FORMS, conjugate } from '../src/lib/conjugate.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
 
@@ -148,4 +149,93 @@ test('typing a reading in romaji converts to kana and is accepted', async ({ pag
     return
   }
   throw new Error('no typing question appeared in the session')
+})
+
+test('the conjugation guide, a word table and the drill work on a phone', async ({ page }) => {
+  const errors: string[] = []
+  page.on('pageerror', (e) => errors.push(String(e)))
+  page.on('console', (m) => {
+    if (m.type() === 'error') errors.push(m.text())
+  })
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
+  })
+
+  // The guide: every form with its level, rules for the three groups, exceptions and grammar links.
+  await page.goto('./')
+  await page.getByTestId('conjugation-link').click()
+  await expect(page.getByTestId('conjugation-page')).toBeVisible()
+  for (const form of VERB_FORMS) await expect(page.getByTestId(`form-${form}`)).toBeVisible()
+  const te = page.getByTestId('form-te')
+  await expect(te).toContainText('N5')
+  await expect(te).toContainText('Group 1')
+  await expect(te).toContainText('Exception')
+  expect(await te.locator('a[href*="/grammar/"]').count()).toBeGreaterThan(0)
+  await expect(page.getByTestId('form-passive')).toContainText('N4')
+  await expect(page.getByTestId('lookalikes').locator('> div')).toHaveCount(17)
+  await expect(page.getByTestId('irregular-table')).toContainText('できる')
+  await expect(page.getByTestId('adj-form-past')).toContainText('かった')
+  expect(await page.locator('[data-testid="conjugation-page"] ruby rt').count()).toBeGreaterThan(50)
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
+
+  // A grammar link from the guide opens that grammar point.
+  await te.locator('a[href*="/grammar/"]').first().click()
+  await expect(page.getByText(en['grammar.examples'], { exact: true })).toBeVisible()
+
+  // A verb in a lesson links to its page with all fifteen forms.
+  const iku = vocab.find((v) => v.word === '行く')!
+  await page.goto(`./#/level/N5/vocab/${iku.lesson}`)
+  await page.locator(`[id="${iku.id}"]`).getByTestId('word-link').click()
+  await expect(page.getByTestId('word-page')).toBeVisible()
+  await expect(page.getByTestId('word-group')).toContainText('Group 1')
+  await expect(page.locator('[data-testid="conj-table"] tr[data-form]')).toHaveCount(15)
+  await expect(page.locator('tr[data-form="te"]')).toContainText('って')
+  await expect(page.getByTestId('conj-table')).toContainText('Exception')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
+
+  // The drill: only the て-form, typed answers only.
+  await page.goto('./#/conjugation/drill')
+  await expect(page.getByTestId('accuracy-none')).toBeVisible()
+  await page.getByTestId('forms-none').click()
+  await page.getByTestId('pick-te').click()
+  await page.getByTestId('kind-mc').click()
+  await page.getByTestId('kind-group').click()
+  await page.getByTestId('drill-start').click()
+
+  const question = page.getByTestId('question')
+  const input = page.getByTestId('reading-input')
+  for (let i = 0; i < 10; i++) {
+    await expect(question).toHaveAttribute('data-kind', 'type')
+    // The word on screen, without its furigana.
+    const word = await page.getByTestId('type-word').locator('[lang="ja"]').first().evaluate((el) => {
+      const copy = el.cloneNode(true) as HTMLElement
+      copy.querySelectorAll('rt').forEach((rt) => rt.remove())
+      return copy.textContent ?? ''
+    })
+    const item = vocab.find((v) => v.verbGroup !== undefined && (v.word === word || `${v.word}する` === word))
+    expect(item, `word on screen: ${word}`).toBeTruthy()
+    const reading = item!.word === word ? item!.reading : `${item!.reading}する`
+    const answer = conjugate(word, reading, item!.verbGroup as 1 | 2 | 3, 'te')!
+    if (i === 0) {
+      // A wrong answer shows the right form and the rule.
+      await input.fill('まちがい')
+      await input.press('Enter')
+      await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'false')
+      await expect(page.getByTestId('explain')).toContainText(/Group [123]/)
+    } else {
+      await input.fill(answer.reading)
+      await input.press('Enter')
+      await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'true')
+    }
+    await page.getByTestId('next').click()
+  }
+  await expect(page.getByTestId('session-summary')).toContainText('90%')
+
+  // Accuracy is tracked per form, and the mistake is on the Mistakes list.
+  await page.getByRole('link', { name: en['practice.summary.done'] }).click()
+  await expect(page.getByTestId('accuracy-te')).toContainText('9 / 10')
+  await page.goto('./#/mistakes')
+  await expect(page.getByTestId('mistakes-list')).toContainText('て形')
+
+  expect(errors).toEqual([])
 })

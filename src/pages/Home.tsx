@@ -2,11 +2,12 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { hasContent, levelInfo } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { useLang, useT } from '../i18n/index.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
 import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../components/icons.tsx'
+import { LangText } from '../components/Loc.tsx'
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
 
@@ -24,6 +25,7 @@ function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number;
 
 export function HomePage() {
   const t = useT()
+  const lang = useLang()
   const cards = useProgress((s) => s.cards)
   const days = useProgress((s) => s.days)
   const checkpoints = useProgress((s) => s.checkpoints)
@@ -32,7 +34,8 @@ export function HomePage() {
   // Learned items per level and kind, read off the id prefix (`n5-v-0001`, `n5-g-001`).
   const learned: Record<string, number> = {}
   for (const id of Object.keys(cards)) {
-    if (!isLearned(cards[id])) continue
+    // Conjugation cards (`n5-v-0123#te`) are practice on a word, not a word learned.
+    if (id.includes('#') || !isLearned(cards[id])) continue
     const key = id.slice(0, 4)
     learned[key] = (learned[key] ?? 0) + 1
   }
@@ -120,6 +123,21 @@ export function HomePage() {
       )}
 
       <Card className="mt-6">
+        <h2 className="font-semibold">{t('conj.title')}</h2>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+          <LangText lang={lang}>{t('conj.home.body')}</LangText>
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
+            {t('conj.home.reference')}
+          </Link>
+          <Link to="/conjugation/drill" className={btn('secondary')}>
+            {t('conj.drill')}
+          </Link>
+        </div>
+      </Card>
+
+      <Card className="mt-3">
         <h2 className="font-semibold">{t('home.placement.title')}</h2>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('home.placement.body')}</p>
         <Link to="/placement" className={btn('secondary', 'mt-3')} data-testid="placement-link">

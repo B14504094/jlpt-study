@@ -3,6 +3,7 @@
  * comes from the `rng` argument.
  */
 import type { GrammarFill, GrammarOrder, GrammarPoint, Localized, Pos, VocabItem } from '../data/schema.ts'
+import { conjQuestionForId, isConjItem } from './conjDrill.ts'
 import { hasKanji, wordFurigana } from './furigana.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
 import {
@@ -266,7 +267,12 @@ export interface ItemLookup {
   vocabPool: (item: VocabItem) => readonly VocabItem[]
 }
 
-/** Spaced-repetition review: flashcards for words, a blank for grammar. */
+/** Is this progress id something that can still be studied (a word, a grammar point or a conjugation)? */
+export function isKnownItem(id: string, lookup: Pick<ItemLookup, 'vocab' | 'grammar'>): boolean {
+  return lookup.vocab.has(id) || lookup.grammar.has(id) || isConjItem(id, lookup.vocab)
+}
+
+/** Spaced-repetition review: flashcards for words, a blank for grammar, the form again for conjugations. */
 export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, rng: Rng, limit = 20): Question[] {
   const out: Question[] = []
   for (const id of ids) {
@@ -275,6 +281,10 @@ export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, r
     else {
       const p = lookup.grammar.get(id)
       if (p) out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
+      else {
+        const q = conjQuestionForId(id, lookup.vocab, rng)
+        if (q) out.push(q)
+      }
     }
   }
   return out
@@ -304,7 +314,10 @@ export function buildMistakesSession(
     if (p) {
       if (rng() < 0.3) out.push(grammarOrderQuestion(p, p.order[Math.floor(rng() * p.order.length)], rng))
       else out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
+      continue
     }
+    const q = conjQuestionForId(id, lookup.vocab, rng)
+    if (q) out.push(q)
   }
   return out
 }

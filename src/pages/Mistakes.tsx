@@ -2,11 +2,12 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useAllData, type AllData } from '../data/index.ts'
 import { useT } from '../i18n/index.ts'
-import { buildMistakesSession } from '../lib/questions.ts'
+import { buildMistakesSession, isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
+import { ConjItemRow } from '../components/conj.tsx'
 import { CrossIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
@@ -30,7 +31,7 @@ function MistakesList({ all }: { all: AllData }) {
   const remove = useProgress((s) => s.removeMistake)
   const clear = useProgress((s) => s.clearMistakes)
   const ids = Object.keys(mistakes)
-    .filter((id) => all.vocab.has(id) || all.grammar.has(id))
+    .filter((id) => isKnownItem(id, all))
     .sort((a, b) => mistakes[b].at - mistakes[a].at)
 
   if (ids.length === 0) {
@@ -70,7 +71,7 @@ function MistakesList({ all }: { all: AllData }) {
                   <CrossIcon /> {t('mistakes.remove')}
                 </button>
               </div>
-              {v ? <VocabCard item={v} /> : g ? <GrammarRow point={g} /> : null}
+              {id.includes('#') ? <ConjItemRow id={id} vocab={all.vocab} /> : v ? <VocabCard item={v} /> : g ? <GrammarRow point={g} /> : null}
             </div>
           )
         })}

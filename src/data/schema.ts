@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { ADJ_FORMS, VERB_FORMS } from '../lib/conjugate.ts'
 
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 export const LevelSchema = z.enum(LEVELS)
@@ -51,6 +52,10 @@ export const VocabItemSchema = z.strictObject({
   reading: text,
   alt: z.array(text).optional(),
   pos: z.array(z.enum(POS)).min(1),
+  /** Required on every verb: 1 = 五段, 2 = 一段, 3 = する / 来る (also nouns that take する). */
+  verbGroup: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
+  /** Required on every adjective: い-adjective or な-adjective. */
+  adjType: z.enum(['i', 'na']).optional(),
   meanings: z.strictObject({
     en: z.array(text).min(1),
     zhHant: z.array(text).min(1),
@@ -168,3 +173,107 @@ export const ManifestSchema = z.strictObject({
   ),
 })
 export type Manifest = z.infer<typeof ManifestSchema>
+
+// ---------- conjugation reference ----------
+
+const grammarId = z.string().regex(/^n[1-5]-g-\d{3}$/)
+
+/** A word in its dictionary form, as written and in kana. */
+export const ConjWordSchema = z.strictObject({ word: text, reading: text })
+export type ConjWord = z.infer<typeof ConjWordSchema>
+
+export const ConjGlossedWordSchema = ConjWordSchema.extend({ meaning: LocalizedSchema })
+export type ConjGlossedWord = z.infer<typeof ConjGlossedWordSchema>
+
+const verbGroupSchema = z.union([z.literal(1), z.literal(2), z.literal(3)])
+
+/**
+ * Explanations for the conjugation reference page, the drill feedback and the
+ * checkpoint explanations. Prose may contain furigana markup; every conjugated
+ * example is produced by `conjugate()` from the dictionary forms listed here.
+ */
+export const ConjReferenceSchema = z.strictObject({
+  intro: LocalizedSchema,
+  groups: z
+    .array(
+      z.strictObject({
+        group: verbGroupSchema,
+        /** Japanese name of the group (五段動詞 …). */
+        ja: text,
+        /** Short label used in rules and answer choices (Group 1 / 第Ⅰ類). */
+        short: LocalizedSchema,
+        name: LocalizedSchema,
+        about: LocalizedSchema,
+        examples: z.array(ConjWordSchema).min(2),
+      }),
+    )
+    .length(3),
+  /** How to tell which group a verb belongs to: the steps, in the order they are applied. */
+  identify: z.strictObject({
+    /** する, 来る and noun + する */
+    group3: LocalizedSchema,
+    /** not ending in る → Group 1 */
+    notRu: LocalizedSchema,
+    /** あ / う / お row + る → Group 1 */
+    otherRu: LocalizedSchema,
+    /** い / え row + る → usually Group 2 */
+    ieRu: LocalizedSchema,
+    /** working from the ます-form */
+    fromMasu: LocalizedSchema,
+  }),
+  /** Group 1 verbs that look like Group 2. */
+  lookalikes: z.strictObject({
+    intro: LocalizedSchema,
+    verbs: z.array(ConjGlossedWordSchema).min(13),
+    /** Verbs that sound the same but belong to different groups. */
+    pairs: z.array(z.strictObject({ g1: ConjGlossedWordSchema, g2: ConjGlossedWordSchema })).min(1),
+  }),
+  forms: z
+    .array(
+      z.strictObject({
+        form: z.enum(VERB_FORMS),
+        use: LocalizedSchema,
+        rules: z.strictObject({ g1: LocalizedSchema, g2: LocalizedSchema, g3: LocalizedSchema }),
+        examples: z.strictObject({ g1: ConjWordSchema, g2: ConjWordSchema }),
+        /** Grammar points that use the form. */
+        grammar: z.array(grammarId),
+      }),
+    )
+    .length(VERB_FORMS.length),
+  /** て / た sound changes of Group 1, one row per set of endings. */
+  teTa: z.strictObject({
+    intro: LocalizedSchema,
+    rows: z
+      .array(z.strictObject({ endings: z.array(text).min(1), te: text, ta: text, examples: z.array(ConjWordSchema).min(1) }))
+      .min(5),
+  }),
+  /** One note per `ConjException`, shown wherever the exceptional form appears. */
+  exceptions: z.strictObject({
+    iku: LocalizedSchema,
+    tou: LocalizedSchema,
+    aru: LocalizedSchema,
+    honorific: LocalizedSchema,
+    kureru: LocalizedSchema,
+    ii: LocalizedSchema,
+  }),
+  irregular: z.strictObject({ intro: LocalizedSchema, suru: LocalizedSchema, kuru: LocalizedSchema, aru: LocalizedSchema }),
+  honorific: z.strictObject({ intro: LocalizedSchema, verbs: z.array(ConjGlossedWordSchema).min(4) }),
+  adjectives: z.strictObject({
+    intro: LocalizedSchema,
+    types: z.strictObject({
+      i: z.strictObject({ ja: text, name: LocalizedSchema, about: LocalizedSchema, example: ConjWordSchema }),
+      na: z.strictObject({ ja: text, name: LocalizedSchema, about: LocalizedSchema, example: ConjWordSchema }),
+    }),
+    forms: z
+      .array(
+        z.strictObject({
+          form: z.enum(ADJ_FORMS),
+          rules: z.strictObject({ i: LocalizedSchema, na: LocalizedSchema }),
+          grammar: z.array(grammarId),
+        }),
+      )
+      .length(ADJ_FORMS.length),
+    notes: z.array(LocalizedSchema),
+  }),
+})
+export type ConjReference = z.infer<typeof ConjReferenceSchema>

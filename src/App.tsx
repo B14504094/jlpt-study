@@ -3,6 +3,8 @@ import { Layout } from './components/Layout.tsx'
 import { AboutPage } from './pages/About.tsx'
 import { CheckpointPage } from './pages/Checkpoint.tsx'
 import { NotFound } from './pages/common.tsx'
+import { ConjDrillPage, ConjDrillRunPage } from './pages/ConjDrill.tsx'
+import { ConjugationPage } from './pages/Conjugation.tsx'
 import { GrammarLessonPage, GrammarPointPage } from './pages/Grammar.tsx'
 import { HomePage } from './pages/Home.tsx'
 import { LevelPage } from './pages/Level.tsx'
@@ -13,6 +15,7 @@ import { ReviewPage } from './pages/Review.tsx'
 import { SearchPage } from './pages/Search.tsx'
 import { SettingsPage } from './pages/Settings.tsx'
 import { VocabLessonPage } from './pages/VocabLesson.tsx'
+import { WordPage } from './pages/Word.tsx'
 
 // HashRouter: the site is served as static files from a sub-path, so routes live after the #.
 export function App() {
@@ -25,6 +28,10 @@ export function App() {
           <Route path="level/:level/vocab/:lesson" element={<VocabLessonPage />} />
           <Route path="level/:level/grammar/:lesson" element={<GrammarLessonPage />} />
           <Route path="grammar/:id" element={<GrammarPointPage />} />
+          <Route path="word/:id" element={<WordPage />} />
+          <Route path="conjugation" element={<ConjugationPage />} />
+          <Route path="conjugation/drill" element={<ConjDrillPage />} />
+          <Route path="conjugation/drill/run" element={<ConjDrillRunPage />} />
           <Route path="practice/:level/:kind/:lesson" element={<PracticePage />} />
           <Route path="review" element={<ReviewPage />} />
           <Route path="mistakes" element={<MistakesPage />} />

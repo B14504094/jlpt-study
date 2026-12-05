@@ -2,12 +2,14 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
+import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { checkReading } from '../lib/kana.ts'
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from './Ja.tsx'
 import { Loc } from './Loc.tsx'
+import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
 import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
 import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence } from './questions.tsx'
@@ -32,6 +34,7 @@ interface Result {
 export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: SessionProps) {
   const t = useT()
   const answer = useProgress((s) => s.answer)
+  const recordConj = useProgress((s) => s.recordConj)
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState<number | null>(null)
   const [typed, setTyped] = useState('')
@@ -51,8 +54,12 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
     window.scrollTo(0, 0)
   }, [])
 
-  const record = (itemIds: string[], correct: boolean) => {
+  const record = (question: Question, correct: boolean) => {
+    const itemIds = question.itemIds
     answer(itemIds, gradeFromAnswer(correct), { clearMistake })
+    // Conjugation questions also count towards the accuracy of their form.
+    const form = conjKeyOf(question)
+    if (form) recordConj(form, correct)
     setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
     setFeedback(correct)
   }
@@ -111,6 +118,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
             <h3 className="mb-2 text-lg font-bold">{t('practice.summary.missed')}</h3>
             <div className="grid gap-2.5">
               {missed.map((id) => {
+                if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={vocab} />
                 const v = vocab.get(id)
                 const g = grammar.get(id)
                 return v ? <VocabCard key={id} item={v} /> : g ? <GrammarRow key={id} point={g} /> : null
@@ -123,7 +131,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
   }
 
   const firstId = q.itemIds[0]
-  const v = vocab.get(firstId)
+  const v = vocab.get(baseItemId(firstId))
   const g = grammar.get(firstId)
   const sentence = q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : undefined
 
@@ -147,7 +155,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
             revealed={feedback !== null}
             onSelect={(i) => {
               setSelected(i)
-              record(q.itemIds, i === q.answer)
+              record(q, i === q.answer)
             }}
           />
         )}
@@ -158,7 +166,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
             revealed={feedback !== null}
             onSelect={(i) => {
               setSelected(i)
-              record(q.itemIds, i === q.answer)
+              record(q, i === q.answer)
             }}
           />
         )}
@@ -169,7 +177,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
             revealed={feedback !== null}
             onSubmit={(input) => {
               setTyped(input)
-              record(q.itemIds, checkReading(input, q.reading, [q.word]))
+              record(q, checkReading(input, q.reading, q.accept ?? [q.word]))
             }}
           />
         )}
@@ -217,9 +225,13 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
                   </span>
                 )}
                 {t('practice.answer')}:{' '}
-                <span lang="ja" className="text-xl font-semibold">
-                  {q.reading}
-                </span>
+                {q.answer ? (
+                  <Ja text={q.answer} className="text-xl font-semibold" />
+                ) : (
+                  <span lang="ja" className="text-xl font-semibold">
+                    {q.reading}
+                  </span>
+                )}
               </p>
             )}
             {sentence && (
@@ -229,13 +241,17 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart }: 
               </div>
             )}
             {(q.kind === 'mc' || q.kind === 'order') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
-            {q.kind === 'mc' && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
+            {(q.kind === 'mc' || q.kind === 'type') && q.explain && (
+              <div className="mt-2 text-sm leading-relaxed" data-testid="explain">
+                <Loc text={q.explain} block />
+              </div>
+            )}
             <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus>
               {index + 1 < questions.length ? t('common.next') : t('common.continue')}
             </Button>
             <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">{t('practice.kbd')}</p>
           </div>
-          <div className="mt-3">{v ? <VocabCard item={v} /> : g ? <GrammarBrief point={g} /> : null}</div>
+          <div className="mt-3">{v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : null}</div>
         </div>
       )}
     </div>

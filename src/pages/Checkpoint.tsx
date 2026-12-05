@@ -4,11 +4,14 @@ import { CHECKPOINT_MINUTES } from '../config.ts'
 import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
+import { conjKeyOf } from '../lib/conjDrill.ts'
+import { isKnownItem } from '../lib/questions.ts'
 import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { SECTIONS, type ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
+import { ConjItemRow } from '../components/conj.tsx'
 import { BadgeIcon, CheckIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc } from '../components/Loc.tsx'
@@ -57,6 +60,7 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const next = LEVELS[LEVELS.indexOf(level) + 1] as Level | undefined
   const record = useProgress((s) => s.checkpoints[level])
   const recordCheckpoint = useProgress((s) => s.recordCheckpoint)
+  const recordConj = useProgress((s) => s.recordConj)
   const timer = useSettings((s) => s.timer)
   const setSettings = useSettings((s) => s.set)
   const [run, setRun] = useState<{ seed: number; questions: ChoiceQuestion[] } | null>(null)
@@ -100,6 +104,11 @@ function CheckpointBody({ data }: { data: LevelData }) {
           onFinish={(answers) => {
             const result = scoreCheckpoint(run.questions, answers)
             recordCheckpoint(level, result.percent, result.passed)
+            // Conjugation questions count towards the accuracy of their form.
+            run.questions.forEach((q, i) => {
+              const form = conjKeyOf(q)
+              if (form) recordConj(form, answers[i] === q.answer)
+            })
             setDone({ answers, result })
             window.scrollTo(0, 0)
           }}
@@ -167,7 +176,7 @@ function ResultView({
   const [added, setAdded] = useState(false)
   const { result, answers } = done
   const level = data.level
-  const weak = result.weakIds.filter((id) => data.vocabById.has(id) || data.grammarById.has(id))
+  const weak = result.weakIds.filter((id) => isKnownItem(id, { vocab: data.vocabById, grammar: data.grammarById }))
 
   return (
     <div data-testid="checkpoint-result" data-passed={result.passed}>
@@ -246,6 +255,7 @@ function ResultView({
           </Button>
           <div className="grid gap-2.5">
             {weak.map((id) => {
+              if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={data.vocabById} />
               const v = data.vocabById.get(id)
               const g = data.grammarById.get(id)
               return v ? <VocabCard key={id} item={v} showExample={false} /> : g ? <GrammarRow key={id} point={g} /> : null

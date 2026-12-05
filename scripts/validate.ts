@@ -8,10 +8,12 @@
  */
 import { basename, join } from 'node:path'
 import { z } from 'zod'
-import { DATA, existsSync, listJson, readJson } from './lib/paths.ts'
-import { checkpointProblems, grammarPointProblems, vocabItemProblems, zodProblems } from './lib/checks.ts'
+import { CONTENT, DATA, existsSync, listJson, readJson } from './lib/paths.ts'
+import { checkpointProblems, conjReferenceProblems, grammarPointProblems, vocabItemProblems, zodProblems } from './lib/checks.ts'
+import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   CheckpointDataSchema,
+  ConjReferenceSchema,
   GrammarFileSchema,
   LEVELS,
   ManifestSchema,
@@ -95,6 +97,37 @@ for (const file of listJson(join(DATA, 'checkpoint'))) {
   if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
   add(name, '', checkpointProblems(r.data, ids))
   checkpoints.set(level, r.data)
+}
+
+// Conjugation reference: explanations for the reference page, the drill and the checkpoints.
+const conjBuilt = join(DATA, 'conjugation.json')
+const conjSource = join(CONTENT, 'conjugation', 'reference.json')
+if (!existsSync(conjBuilt)) problems.push('conjugation.json is missing (run npm run data:merge)')
+else {
+  const r = ConjReferenceSchema.safeParse(readJson(conjBuilt))
+  if (!r.success) add('conjugation.json', '', zodProblems(r.error))
+  else {
+    add('conjugation.json', '', conjReferenceProblems(r.data, ids))
+    if (existsSync(conjSource) && JSON.stringify(readJson(conjSource)) !== JSON.stringify(readJson(conjBuilt))) {
+      problems.push('conjugation.json is stale (run npm run data:merge)')
+    }
+  }
+}
+
+// The imported word lists must carry the verb group / adjective type too, and agree with the built data.
+for (const level of LEVELS) {
+  const lv = level.toLowerCase()
+  const file = join(CONTENT, 'vocab', lv, 'base.json')
+  if (!existsSync(file)) continue
+  const name = `content/vocab/${lv}/base.json`
+  const built = new Map((vocab.get(level) ?? []).map((v) => [v.id, v]))
+  for (const w of readJson<(Classified & { id: string })[]>(file)) {
+    add(name, `${w.id} ${w.word}`, wordClassProblems(w))
+    const b = built.get(w.id)
+    if (b && (b.verbGroup !== w.verbGroup || b.adjType !== w.adjType)) {
+      add(name, `${w.id} ${w.word}`, ['verbGroup / adjType differ from src/data (run npm run data:merge)'])
+    }
+  }
 }
 
 const manifestFile = join(DATA, 'manifest.json')

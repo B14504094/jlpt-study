@@ -2,6 +2,7 @@
  * Checkpoint tests (JLPT-style sections built from one level's content) and
  * the placement test. Pure functions: randomness comes from `rng`.
  */
+import { conjCheckpointQuestions } from './conjDrill.ts'
 import { BLANK, type CheckpointData, type GrammarPoint, type Level, type VocabItem } from '../data/schema.ts'
 import {
   KANJI_RE,
@@ -36,13 +37,14 @@ export interface LevelContent {
 
 export type SectionCounts = Record<Exclude<SectionId, 'reading'>, number> & { reading: number }
 
-/** Questions per section; `reading` is the number of passages. 36–37 questions in total. */
+/** Questions per section; `reading` is the number of passages. 37–38 questions in total. */
 export const DEFAULT_COUNTS: SectionCounts = {
-  kanjiReading: 7,
+  kanjiReading: 6,
   kanjiWriting: 5,
-  context: 7,
+  context: 6,
   paraphrase: 4,
-  grammar: 7,
+  grammar: 6,
+  conjugation: 4,
   order: 4,
   reading: 1,
 }
@@ -303,6 +305,9 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
     out.push({ ...grammarFillQuestion(p, f, rng), section: 'grammar' })
   }
 
+  // Conjugation: the basic forms at N5, every form from N4 on.
+  out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng))
+
   const orders = shuffle(grammar.flatMap((p) => p.order.map((o) => ({ p, o }))), rng)
   const orderPoints = new Set<string>()
   for (const { p, o } of orders) {
@@ -345,7 +350,7 @@ export interface CheckpointResult {
   percent: number
   passed: boolean
   sections: SectionScore[]
-  /** Vocabulary / grammar ids behind the wrong or unanswered questions. */
+  /** Vocabulary / grammar ids (and `<word>#<form>` conjugation ids) behind the wrong or unanswered questions. */
   weakIds: string[]
 }
 

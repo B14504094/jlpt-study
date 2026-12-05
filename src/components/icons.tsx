@@ -42,6 +42,15 @@ export const MistakeIcon = (p: P) => (
     <path d="M12 16.5v.5" />
   </Svg>
 )
+/** Conjugation: one form turning into another. */
+export const ConjIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M4 8h13" />
+    <path d="m14 4 4 4-4 4" />
+    <path d="M20 16H7" />
+    <path d="m10 12-4 4 4 4" />
+  </Svg>
+)
 export const SearchIcon = (p: P) => (
   <Svg {...p}>
     <circle cx="11" cy="11" r="7" />
