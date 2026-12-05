@@ -17,11 +17,14 @@ interface Line {
   ja: string
 }
 
-/** Everything heard, in order: situation and question, the conversation, the question again, spoken choices. */
+/**
+ * Everything heard, in order: situation and question, the conversation, the question again, spoken choices.
+ * In 概要理解 (summary) the test asks the question only after the talk.
+ */
 export function clipLines(clip: ListeningClip, options: readonly string[]): Line[] {
   const lines: Line[] = []
   if (clip.setup) lines.push({ speaker: 'N', ja: clip.setup })
-  if (clip.question) lines.push({ speaker: 'N', ja: clip.question })
+  if (clip.question && clip.format !== 'summary') lines.push({ speaker: 'N', ja: clip.question })
   lines.push(...clip.script)
   if (clip.question) lines.push({ speaker: 'N', ja: clip.question })
   if (clip.spokenOptions) options.forEach((o, i) => lines.push({ speaker: 'N', ja: `${i + 1}、${o}` }))

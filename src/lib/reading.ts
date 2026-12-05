@@ -89,7 +89,8 @@ export function listeningQuestion(it: ListeningItem): McQuestion {
 export function transcript(it: Pick<ListeningItem, 'setup' | 'question' | 'script' | 'options' | 'format'>): { speaker: string; ja: string }[] {
   const lines: { speaker: string; ja: string }[] = []
   if (it.setup) lines.push({ speaker: 'N', ja: it.setup })
-  if (it.question) lines.push({ speaker: 'N', ja: it.question })
+  // 概要理解 (summary): the test asks the question only after the talk.
+  if (it.question && it.format !== 'summary') lines.push({ speaker: 'N', ja: it.question })
   lines.push(...it.script)
   if (it.question) lines.push({ speaker: 'N', ja: it.question })
   if (SPOKEN_OPTIONS.includes(it.format)) it.options.forEach((o, i) => lines.push({ speaker: 'N', ja: `${i + 1}. ${o}` }))

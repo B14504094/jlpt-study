@@ -396,7 +396,7 @@ Each file is a JSON array of scripts, read aloud by the device's Japanese voice.
 | --- | --- | --- |
 | `task` | 課題理解 | `setup`, `question`, `script` (2+ lines), 4 printed options: what will the person do next? |
 | `point` | ポイント理解 | same shape: a detail (when, why, which, how many) |
-| `summary` | 概要理解 (N3–N1) | same shape; the options are only heard |
+| `summary` | 概要理解 (N3–N1) | same shape, but the question is heard only after the talk and the options are only heard; `translation` follows that order |
 | `utterance` | 発話表現 (N5–N3) | `setup` only (situation + 「何と言いますか。」), empty `script`, 3 spoken options |
 | `quick` | 即時応答 | no `setup` / `question`; `script` is the one line to answer; 3 spoken replies |
 | `integrated` | 統合理解 (N2, N1) | like `task`, with a long conversation |
