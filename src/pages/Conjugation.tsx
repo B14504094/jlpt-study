@@ -37,6 +37,7 @@ const EXCEPTION_VERBS: { key: ConjException; verb: Conjugable }[] = [
   { key: 'honorific', verb: { word: 'いらっしゃる', reading: 'いらっしゃる', group: 1 } },
   { key: 'kureru', verb: { word: 'くれる', reading: 'くれる', group: 2 } },
   { key: 'kanjiSuru', verb: { word: '愛する', reading: 'あいする', group: 3 } },
+  { key: 'zuru', verb: { word: '応ずる', reading: 'おうずる', group: 2 } },
 ]
 
 function exceptionsFor(form: ConjForm): ConjException[] {

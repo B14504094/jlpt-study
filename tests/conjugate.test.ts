@@ -228,6 +228,34 @@ describe('Group 3: する and 来る', () => {
     expect(word('達する', 'たっする', 3, 'nai')).toBe('達しない')
     expect(word('勉強する', 'べんきょうする', 3, 'potential')).toBe('勉強できる')
   })
+
+  it('〜ずる verbs conjugate like 〜じる, but keep ず on the dictionary-form stem', () =>
+    checkAll('応ずる', 'おうずる', 2, [
+      w('応じます', 'おうじます'),
+      w('応ずる', 'おうずる'),
+      w('応じない', 'おうじない'),
+      w('応じなかった', 'おうじなかった'),
+      w('応じて', 'おうじて'),
+      w('応じた', 'おうじた'),
+      w('応じられる', 'おうじられる'),
+      w('応じよう', 'おうじよう'),
+      w('応ずれば', 'おうずれば'),
+      w('応じたら', 'おうじたら'),
+      w('応じろ', 'おうじろ'),
+      w('応ずるな', 'おうずるな'),
+      w('応じられる', 'おうじられる'),
+      w('応じさせる', 'おうじさせる'),
+      w('応じさせられる', 'おうじさせられる'),
+    ]))
+
+  it('marks the 〜ずる forms and offers the 〜じる and written alternatives', () => {
+    expect(conjugate('信ずる', 'しんずる', 2, 'nai')).toMatchObject({ word: '信じない', exception: 'zuru' })
+    expect(conjugate('信ずる', 'しんずる', 2, 'ba')?.alt).toEqual([{ word: '信じれば', reading: 'しんじれば' }])
+    expect(conjugate('重んずる', 'おもんずる', 2, 'imperative')?.alt).toEqual([{ word: '重んぜよ', reading: 'おもんぜよ' }])
+    expect(conjugate('信ずる', 'しんずる', 2, 'dict')?.exception).toBeUndefined()
+    // 〜ずる in a Group 1 verb is regular.
+    expect(word('引きずる', 'ひきずる', 1, 'nai')).toBe('引きずらない')
+  })
 })
 
 describe('て / た sound changes (Group 1)', () => {

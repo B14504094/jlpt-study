@@ -93,8 +93,9 @@ export const FORM_JA: Record<ConjForm, string> = {
  * - `kureru`: くれる → くれ (imperative)
  * - `ii`: いい → よかった, よくない … (conjugates from よい)
  * - `kanjiSuru`: 愛する → 愛さない, 愛せる, 愛そう (from 愛す)
+ * - `zuru`: 応ずる → 応じない, 応じます … like 応じる, but 応ずれば
  */
-export type ConjException = 'iku' | 'tou' | 'aru' | 'honorific' | 'kureru' | 'ii' | 'kanjiSuru'
+export type ConjException = 'iku' | 'tou' | 'aru' | 'honorific' | 'kureru' | 'ii' | 'kanjiSuru' | 'zuru'
 
 export interface Written {
   /** Written form, with the kanji of the dictionary form. */
@@ -237,8 +238,32 @@ function godan(p: Written, form: VerbForm): Conjugated | null {
 
 const KURERU_RE = /^(.*[てで])?(くれる|呉れる)$/
 
+/**
+ * 〜ずる verbs (応ずる, 信ずる) conjugate like their 〜じる twins (応じる), except the forms
+ * built on the dictionary form itself: 応ずれば, 応ずるな, and the written imperative 応ぜよ.
+ */
+function zuru(p: Written, form: VerbForm): Conjugated | null {
+  const ji = cut(p, 2, 'じる')
+  const stem = (suffix: string) => cut(p, 2, suffix)
+  switch (form) {
+    case 'dict':
+      return done(p)
+    case 'ba':
+      return done(stem('ずれば'), [stem('じれば')], 'zuru')
+    case 'prohibitive':
+      return done(add(p, 'な'), [], 'zuru')
+    case 'imperative':
+      return done(stem('じろ'), [stem('ぜよ')], 'zuru')
+    default: {
+      const r = ichidan(ji, form)
+      return r && done(r, r.alt, 'zuru')
+    }
+  }
+}
+
 function ichidan(p: Written, form: VerbForm): Conjugated | null {
   if (!p.word.endsWith('る') || !p.reading.endsWith('る')) return null
+  if (p.reading.endsWith('ずる') && p.word.endsWith('ずる')) return zuru(p, form)
   const stem = (suffix: string) => cut(p, 1, suffix)
   switch (form) {
     case 'dict':

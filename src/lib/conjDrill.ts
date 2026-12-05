@@ -320,6 +320,8 @@ export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng:
 /** "Which group is this verb?" — three fixed choices. */
 export function conjGroupQuestion(v: VocabItem, c: Conjugable, ref: ConjReference = conjReference): McQuestion | undefined {
   if (!isVerbGroup(c.group)) return undefined
+  // 〜ずる verbs (応ずる) are Group 2 in their own way; the group rules do not explain them.
+  if (c.group === 2 && c.reading.endsWith('ずる')) return undefined
   return {
     kind: 'mc',
     qid: qid('conj-group'),
