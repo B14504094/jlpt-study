@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "n2-wf-001",
+    "word": "前年度",
+    "reading": "ぜんねんど",
+    "affix": "前",
+    "affixReading": "ぜん",
+    "position": "prefix",
+    "stem": "n2-v-1269",
+    "options": [
+      "再",
+      "諸",
+      "前",
+      "準"
+    ],
+    "answer": 2,
+    "sentence": "{会社|かいしゃ}の{売上|うりあげ}は{前年度|ぜんねんど}に{比|くら}べて{一割|いちわり}{増|ふ}えた。",
+    "translation": {
+      "en": "The company's sales rose by ten percent compared with the previous fiscal year.",
+      "zhHant": "公司的營業額比上一個年度增加了一成。"
+    },
+    "explain": {
+      "en": "{前|ぜん} before a time word means 'the previous one': {前年度|ぜんねんど} is the fiscal year before this one (compare {前回|ぜんかい} 'last time' and {前日|ぜんじつ} 'the day before'). {再|さい} means 'again', {諸|しょ} 'various' and {準|じゅん} 'semi-, associate'; none of them makes a word with {年度|ねんど}.",
+      "zhHant": "「{前|ぜん}」接在表示時間的詞前面，表示『上一個、前一個』，「{前年度|ぜんねんど}」就是上一個年度（同類的有「{前回|ぜんかい}」上一次、「{前日|ぜんじつ}」前一天）。「{再|さい}」是『再次』，「{諸|しょ}」是『各種』，「{準|じゅん}」是『次一級、準…』，都不能和「{年度|ねんど}」組成詞。日本的「{年度|ねんど}」通常是四月到隔年三月。"
+    }
+  },
+  {
+    "id": "n2-wf-002",
+    "word": "非公式",
+    "reading": "ひこうしき",
+    "affix": "非",
+    "affixReading": "ひ",
+    "position": "prefix",
+    "stem": "n2-v-0560",
+    "options": [
+      "非",
+      "不",
+      "未",
+      "無"
+    ],
+    "answer": 0,
+    "sentence": "これはまだ{非公式|ひこうしき}の{情報|じょうほう}なので、ほかの{人|ひと}には{話|はな}さないでください。",
+    "translation": {
+      "en": "This information isn't official yet, so please don't tell anyone else.",
+      "zhHant": "這還是非正式的消息，所以請不要告訴別人。"
+    },
+    "explain": {
+      "en": "{非|ひ} denies a status or category: {非公式|ひこうしき} is 'unofficial, informal' (like {非公開|ひこうかい} 'closed to the public'). {不|ふ} 'not', {未|み} 'not yet' and {無|む} 'without' do not combine with {公式|こうしき}.",
+      "zhHant": "「{非|ひ}」表示『不是…、非…』，否定某種身分或性質，「{非公式|ひこうしき}」就是非正式、非官方（同類的有「{非公開|ひこうかい}」不公開）。「{不|ふ}」（不）、「{未|み}」（尚未）、「{無|む}」（沒有）都不能接「{公式|こうしき}」。注意日文的「{公式|こうしき}」除了數學的公式之外，也有『正式、官方』的意思。"
+    }
+  },
+  {
+    "id": "n2-wf-003",
+    "word": "全速力",
+    "reading": "ぜんそくりょく",
+    "affix": "全",
+    "affixReading": "ぜん",
+    "position": "prefix",
+    "stem": "n2-v-0972",
+    "options": [
+      "両",
+      "全",
+      "多",
+      "諸"
+    ],
+    "answer": 1,
+    "sentence": "{電車|でんしゃ}に{間|ま}に{合|あ}うように、{駅|えき}まで{全速力|ぜんそくりょく}で{走|はし}った。",
+    "translation": {
+      "en": "I ran to the station at full speed to catch the train.",
+      "zhHant": "為了趕上電車，我全速跑到了車站。"
+    },
+    "explain": {
+      "en": "{全|ぜん} means 'all, whole': {全速力|ぜんそくりょく} is all the speed you have, full speed. {両|りょう} means 'both' ({両手|りょうて}), {多|た} 'many' ({多機能|たきのう}) and {諸|しょ} 'various'; none of them makes a word with {速力|そくりょく}.",
+      "zhHant": "「{全|ぜん}」表示『全部、整個』，「{全速力|ぜんそくりょく}」就是用盡全部的速度，也就是中文的『全速』。「{両|りょう}」是『兩邊、雙方』（「{両手|りょうて}」），「{多|た}」是『多』（「{多機能|たきのう}」），「{諸|しょ}」是『各種』，都不能接「{速力|そくりょく}」。"
+    }
+  },
+  {
+    "id": "n2-wf-005",
+    "word": "反体制",
+    "reading": "はんたいせい",
+    "affix": "反",
+    "affixReading": "はん",
+    "position": "prefix",
+    "stem": "n2-v-0999",
+    "options": [
+      "未",
+      "反",
+      "無",
+      "不"
+    ],
+    "answer": 1,
+    "sentence": "その{国|くに}では、{反体制|はんたいせい}の{運動|うんどう}に{参加|さんか}した{学生|がくせい}が{次々|つぎつぎ}に{逮捕|たいほ}された。",
+    "translation": {
+      "en": "In that country, students who took part in the anti-government movement were arrested one after another.",
+      "zhHant": "在那個國家，參加反體制運動的學生接連遭到逮捕。"
+    },
+    "explain": {
+      "en": "{反|はん} means 'against': {反体制|はんたいせい} is 'against the ruling system', anti-establishment. {未|み} 'not yet', {無|む} 'without' and {不|ふ} 'not' only deny something, and none of them forms a word with {体制|たいせい}.",
+      "zhHant": "「{反|はん}」是『反對、對抗』，「{反体制|はんたいせい}」就是反對當權的體制，和中文的『反』用法相同。「{未|み}」（尚未）、「{無|む}」（沒有）、「{不|ふ}」（不）都只表示否定，不能接「{体制|たいせい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-006",
+    "word": "不合理",
+    "reading": "ふごうり",
+    "affix": "不",
+    "affixReading": "ふ",
+    "position": "prefix",
+    "stem": "n2-v-0584",
+    "options": [
+      "無",
+      "未",
+      "不",
+      "準"
+    ],
+    "answer": 2,
+    "sentence": "{会社|かいしゃ}の{古|ふる}い{規則|きそく}には、{不合理|ふごうり}な{点|てん}が{多|おお}い。",
+    "translation": {
+      "en": "There is a lot that makes no sense in the company's old rules.",
+      "zhHant": "公司的舊規定有很多不合理的地方。"
+    },
+    "explain": {
+      "en": "{不|ふ} 'not' negates a quality: {不合理|ふごうり}な is 'unreasonable, illogical'. {無|む} 'without', {未|み} 'not yet' and {準|じゅん} 'semi-' make no word with {合理|ごうり}. (The word {非合理|ひごうり} also exists, but {非|ひ} is not among the choices.)",
+      "zhHant": "「{不|ふ}」表示否定，「{不合理|ふごうり}」就是不合理、沒有道理，和中文完全一樣。「{無|む}」（沒有）、「{未|み}」（尚未）、「{準|じゅん}」（準…）都不能接「{合理|ごうり}」。另外也有「{非合理|ひごうり}」一詞，但選項裡沒有「{非|ひ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-007",
+    "word": "最先端",
+    "reading": "さいせんたん",
+    "affix": "最",
+    "affixReading": "さい",
+    "position": "prefix",
+    "stem": "n2-v-0942",
+    "options": [
+      "真",
+      "高",
+      "最",
+      "悪"
+    ],
+    "answer": 2,
+    "sentence": "この{工場|こうじょう}では、{最先端|さいせんたん}の{技術|ぎじゅつ}が{使|つか}われている。",
+    "translation": {
+      "en": "This factory uses cutting-edge technology.",
+      "zhHant": "這座工廠使用的是最尖端的技術。"
+    },
+    "explain": {
+      "en": "{最|さい} means 'most': {最先端|さいせんたん} is the very front, the newest and most advanced. {真|ま} 'exactly', {高|こう} 'high' and {悪|あく} 'bad' make no word with {先端|せんたん}.",
+      "zhHant": "「{最|さい}」表示『最』，「{最先端|さいせんたん}」就是最前端、最先進，和中文的『最尖端』相近。「{真|ま}」（正、恰好）、「{高|こう}」（高）、「{悪|あく}」（壞）都不能接「{先端|せんたん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-008",
+    "word": "最高級",
+    "reading": "さいこうきゅう",
+    "affix": "最",
+    "affixReading": "さい",
+    "position": "prefix",
+    "stem": "n2-v-0553",
+    "options": [
+      "被",
+      "最",
+      "悪",
+      "高"
+    ],
+    "answer": 1,
+    "sentence": "{記念日|きねんび}なので、ホテルの{最高級|さいこうきゅう}のレストランを{予約|よやく}した。",
+    "translation": {
+      "en": "Since it's our anniversary, I booked the hotel's finest restaurant.",
+      "zhHant": "因為是紀念日，我預約了飯店裡最高級的餐廳。"
+    },
+    "explain": {
+      "en": "{最|さい} 'most' plus {高級|こうきゅう} 'high-class' gives {最高級|さいこうきゅう}, 'top class, the very best'. {被|ひ} marks something done to someone ({被害|ひがい} 'damage'), {悪|あく} means 'bad', and {高|こう} would only repeat the {高|こう} already in the word; none of them forms a word with {高級|こうきゅう}.",
+      "zhHant": "「{最|さい}」加上「{高級|こうきゅう}」成為「{最高級|さいこうきゅう}」，意思是最高等級、頂級，和中文相同。「{被|ひ}」表示『受到』（「{被害|ひがい}」受害），「{悪|あく}」是『壞』，「{高|こう}」則會和「{高級|こうきゅう}」裡的「{高|こう}」重複，都不能成詞。"
+    }
+  },
+  {
+    "id": "n2-wf-009",
+    "word": "無重量",
+    "reading": "むじゅうりょう",
+    "affix": "無",
+    "affixReading": "む",
+    "position": "prefix",
+    "stem": "n2-v-0766",
+    "options": [
+      "無",
+      "未",
+      "不",
+      "非"
+    ],
+    "answer": 0,
+    "sentence": "{宇宙|うちゅう}ステーションの{中|なか}は{無重量|むじゅうりょう}{状態|じょうたい}なので、{体|からだ}がふわふわと{浮|う}く。",
+    "translation": {
+      "en": "Inside the space station you are weightless, so your body floats around.",
+      "zhHant": "太空站裡是無重力狀態，所以身體會輕飄飄地浮起來。"
+    },
+    "explain": {
+      "en": "{無|む} means 'without': {無重量|むじゅうりょう} is having no weight, weightlessness ({無重力|むじゅうりょく} is used the same way). {未|み} 'not yet', and {不|ふ} and {非|ひ} 'not', make no word with {重量|じゅうりょう}.",
+      "zhHant": "「{無|む}」表示『沒有』，「{無重量|むじゅうりょう}」就是沒有重量的狀態，也就是中文的『失重、無重力』（日文也說「{無重力|むじゅうりょく}」）。「{未|み}」（尚未）、「{不|ふ}」（不）、「{非|ひ}」（非）都不能接「{重量|じゅうりょう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-010",
+    "word": "新発売",
+    "reading": "しんはつばい",
+    "affix": "新",
+    "affixReading": "しん",
+    "position": "prefix",
+    "stem": "n2-v-1313",
+    "options": [
+      "昨",
+      "来",
+      "翌",
+      "新"
+    ],
+    "answer": 3,
+    "sentence": "コンビニで{新発売|しんはつばい}のアイスを{見|み}つけたので、{買|か}ってみた。",
+    "translation": {
+      "en": "I found a newly released ice cream at the convenience store, so I bought one to try.",
+      "zhHant": "我在便利商店看到新上市的冰淇淋，就買來吃吃看。"
+    },
+    "explain": {
+      "en": "{新|しん} means 'new': {新発売|しんはつばい} is 'newly on sale', a typical word on packages and in ads. {昨|さく} 'last' ({昨年|さくねん}), {来|らい} 'next' ({来年|らいねん}) and {翌|よく} 'following' ({翌日|よくじつ}) only go with time words, not with {発売|はつばい}.",
+      "zhHant": "「{新|しん}」是『新』，「{新発売|しんはつばい}」就是新上市、新發售，常見於商品包裝和廣告。「{昨|さく}」（「{昨年|さくねん}」去年）、「{来|らい}」（「{来年|らいねん}」明年）、「{翌|よく}」（「{翌日|よくじつ}」隔天）都只接表示時間的詞，不能接「{発売|はつばい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-011",
+    "word": "低気圧",
+    "reading": "ていきあつ",
+    "affix": "低",
+    "affixReading": "てい",
+    "position": "prefix",
+    "stem": "n2-v-0423",
+    "options": [
+      "真",
+      "異",
+      "好",
+      "低"
+    ],
+    "answer": 3,
+    "sentence": "{低気圧|ていきあつ}が{近|ちか}づいているため、{午後|ごご}から{雨|あめ}が{強|つよ}くなるでしょう。",
+    "translation": {
+      "en": "A low-pressure system is approaching, so the rain will get heavier from the afternoon.",
+      "zhHant": "由於低氣壓正在接近，下午開始雨勢將會增強。"
+    },
+    "explain": {
+      "en": "{低|てい} means 'low': {低気圧|ていきあつ} is low atmospheric pressure, the opposite of {高気圧|こうきあつ}. {真|ま} 'exactly, pure', {異|い} 'different' and {好|こう} 'good' do not combine with {気圧|きあつ}.",
+      "zhHant": "「{低|てい}」是『低』，「{低気圧|ていきあつ}」就是低氣壓，反義詞是「{高気圧|こうきあつ}」。「{真|ま}」（正、純）、「{異|い}」（不同）、「{好|こう}」（好）都不能接「{気圧|きあつ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-012",
+    "word": "高性能",
+    "reading": "こうせいのう",
+    "affix": "高",
+    "affixReading": "こう",
+    "position": "prefix",
+    "stem": "n2-v-0912",
+    "options": [
+      "最",
+      "逆",
+      "真",
+      "高"
+    ],
+    "answer": 3,
+    "sentence": "{新|あたら}しいパソコンは{高性能|こうせいのう}で、{重|おも}い{作業|さぎょう}も{速|はや}く{処理|しょり}できる。",
+    "translation": {
+      "en": "The new computer is high-performance and handles heavy work quickly.",
+      "zhHant": "新電腦性能很高，再繁重的工作也能很快處理完。"
+    },
+    "explain": {
+      "en": "{高|こう} means 'high': {高性能|こうせいのう} is 'high performance'. {最|さい} needs a word of degree after it ({最高|さいこう}, {最新|さいしん}) and does not attach to {性能|せいのう} directly; {逆|ぎゃく} 'reverse' and {真|ま} 'exactly' make no word with it either.",
+      "zhHant": "「{高|こう}」是『高』，「{高性能|こうせいのう}」就是高性能，和中文相同。「{最|さい}」要接表示程度的詞（「{最高|さいこう}」、「{最新|さいしん}」），不能直接接「{性能|せいのう}」；「{逆|ぎゃく}」（相反）、「{真|ま}」（正、恰好）也不能成詞。"
+    }
+  },
+  {
+    "id": "n2-wf-013",
+    "word": "不成立",
+    "reading": "ふせいりつ",
+    "affix": "不",
+    "affixReading": "ふ",
+    "position": "prefix",
+    "stem": "n2-v-0918",
+    "options": [
+      "非",
+      "不",
+      "無",
+      "準"
+    ],
+    "answer": 1,
+    "sentence": "{条件|じょうけん}が{合|あ}わず、{二社|にしゃ}の{契約|けいやく}は{不成立|ふせいりつ}に{終|お}わった。",
+    "translation": {
+      "en": "The two companies could not agree on terms, and the contract fell through.",
+      "zhHant": "因為條件談不攏，兩家公司的合約最後沒有談成。"
+    },
+    "explain": {
+      "en": "{不|ふ} 'not' plus {成立|せいりつ} gives {不成立|ふせいりつ}: a deal, bill or motion that did not come about. {非|ひ} 'non-', {無|む} 'without' and {準|じゅん} 'semi-' do not combine with {成立|せいりつ}.",
+      "zhHant": "「{不|ふ}」加上「{成立|せいりつ}」成為「{不成立|ふせいりつ}」，指交易、法案、提案等沒有談成或沒有通過。中文的『成立』多指組織成立，日文的「{成立|せいりつ}」還可以表示協議談成、法案通過。「{非|ひ}」、「{無|む}」、「{準|じゅん}」都不能接「{成立|せいりつ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-014",
+    "word": "悪循環",
+    "reading": "あくじゅんかん",
+    "affix": "悪",
+    "affixReading": "あく",
+    "position": "prefix",
+    "stem": "n2-v-0780",
+    "options": [
+      "真",
+      "最",
+      "高",
+      "悪"
+    ],
+    "answer": 3,
+    "sentence": "{寝不足|ねぶそく}で{仕事|しごと}が{進|すす}まず、また{夜|よる}{遅|おそ}くまで{働|はたら}くという{悪循環|あくじゅんかん}が{続|つづ}いている。",
+    "translation": {
+      "en": "I'm stuck in a vicious circle: lack of sleep slows my work, so I end up working late into the night again.",
+      "zhHant": "睡眠不足讓工作沒有進度，結果又得工作到深夜，這樣的惡性循環一直持續著。"
+    },
+    "explain": {
+      "en": "{悪|あく} means 'bad': {悪循環|あくじゅんかん} is a vicious circle, where one bad thing keeps causing another (the opposite is {好循環|こうじゅんかん}). {真|ま}, {最|さい} and {高|こう} make no word with {循環|じゅんかん}.",
+      "zhHant": "「{悪|あく}」是『壞、不好』，「{悪循環|あくじゅんかん}」就是中文的『惡性循環』，反義詞是「{好循環|こうじゅんかん}」（良性循環）。注意日文只說「{悪循環|あくじゅんかん}」，不加『性』字。「{真|ま}」、「{最|さい}」、「{高|こう}」都不能接「{循環|じゅんかん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-015",
+    "word": "現段階",
+    "reading": "げんだんかい",
+    "affix": "現",
+    "affixReading": "げん",
+    "position": "prefix",
+    "stem": "n2-v-1032",
+    "options": [
+      "昨",
+      "翌",
+      "現",
+      "再"
+    ],
+    "answer": 2,
+    "sentence": "{現段階|げんだんかい}では、{事故|じこ}の{原因|げんいん}はまだ{分|わ}かっていません。",
+    "translation": {
+      "en": "At this stage, the cause of the accident is still unknown.",
+      "zhHant": "目前這個階段，事故的原因還不清楚。"
+    },
+    "explain": {
+      "en": "{現|げん} means 'present, current': {現段階|げんだんかい} is 'the present stage', usually in {現段階|げんだんかい}では 'at this point'. {昨|さく} 'last' and {翌|よく} 'next' go with time words ({昨年|さくねん}, {翌日|よくじつ}), and {再|さい} 'again' with actions; none of them fits {段階|だんかい}.",
+      "zhHant": "「{現|げん}」表示『現在的、目前的』，「{現段階|げんだんかい}」就是中文的『現階段』，常用「{現段階|げんだんかい}では」表示『就目前來說』。注意日文說「{段階|だんかい}」，不是『階段』（日文的「{階段|かいだん}」是樓梯）。「{昨|さく}」、「{翌|よく}」只接時間詞（「{昨年|さくねん}」、「{翌日|よくじつ}」），「{再|さい}」接動作，都不能接「{段階|だんかい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-016",
+    "word": "真正面",
+    "reading": "ましょうめん",
+    "affix": "真",
+    "affixReading": "ま",
+    "position": "prefix",
+    "stem": "n2-v-0815",
+    "options": [
+      "最",
+      "逆",
+      "低",
+      "真"
+    ],
+    "answer": 3,
+    "sentence": "{駅|えき}を{出|で}ると、{真正面|ましょうめん}に{大|おお}きなデパートが{見|み}える。",
+    "translation": {
+      "en": "When you come out of the station, you see a big department store right in front of you.",
+      "zhHant": "一走出車站，正前方就能看到一間大百貨公司。"
+    },
+    "explain": {
+      "en": "{真|ま} means 'exactly, right': {真正面|ましょうめん} is 'directly in front', like {真上|まうえ} 'right above'. Here {真|ま} is read ま and has nothing to do with 'true'. {最|さい} 'most', {逆|ぎゃく} 'reverse' and {低|てい} 'low' make no word with {正面|しょうめん}.",
+      "zhHant": "「{真|ま}」表示『正、恰好』，「{真正面|ましょうめん}」就是正前方、正對面，同類的有「{真上|まうえ}」（正上方）。這裡的「{真|ま}」讀作「ま」，和『真假』無關。「{最|さい}」（最）、「{逆|ぎゃく}」（相反）、「{低|てい}」（低）都不能接「{正面|しょうめん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-017",
+    "word": "無資格",
+    "reading": "むしかく",
+    "affix": "無",
+    "affixReading": "む",
+    "position": "prefix",
+    "stem": "n3-v-1987",
+    "options": [
+      "未",
+      "不",
+      "非",
+      "無"
+    ],
+    "answer": 3,
+    "sentence": "その{病院|びょういん}では、{無資格|むしかく}の{人|ひと}が{注射|ちゅうしゃ}をしていたことが{分|わ}かった。",
+    "translation": {
+      "en": "It came out that unqualified people had been giving injections at that hospital.",
+      "zhHant": "調查發現，那家醫院曾讓沒有執照的人替病人打針。"
+    },
+    "explain": {
+      "en": "{無|む} means 'without': {無資格|むしかく} is 'having no qualification or license'. {未|み} 'not yet' goes with actions, {不|ふ} 'not' with qualities, and {非|ひ} 'non-' with status words such as {非公開|ひこうかい}; none of them makes a word with {資格|しかく}.",
+      "zhHant": "「{無|む}」表示『沒有』，「{無資格|むしかく}」就是沒有資格、沒有執照。「{未|み}」（尚未）接動作，「{不|ふ}」（不）接性質，「{非|ひ}」（非）接表示身分或性質的詞（如「{非公開|ひこうかい}」），都不能接「{資格|しかく}」。"
+    }
+  },
+  {
+    "id": "n2-wf-019",
+    "word": "初舞台",
+    "reading": "はつぶたい",
+    "affix": "初",
+    "affixReading": "はつ",
+    "position": "prefix",
+    "stem": "n3-v-1863",
+    "options": [
+      "再",
+      "翌",
+      "初",
+      "昨"
+    ],
+    "answer": 2,
+    "sentence": "{彼女|かのじょ}は{六歳|ろくさい}で{初舞台|はつぶたい}を{踏|ふ}み、{今|いま}では{人気|にんき}{女優|じょゆう}になった。",
+    "translation": {
+      "en": "She made her stage debut at six and has now become a popular actress.",
+      "zhHant": "她六歲第一次登台演出，現在已經成為很受歡迎的女演員。"
+    },
+    "explain": {
+      "en": "{初|はつ} means 'first': {初舞台|はつぶたい} is a performer's first appearance on stage, often in {初舞台|はつぶたい}を{踏|ふ}む 'make one's debut' (also {初恋|はつこい} 'first love'). {再|さい} 'again' goes with actions, and {翌|よく} 'next' and {昨|さく} 'last' with time words; none of them combines with {舞台|ぶたい}.",
+      "zhHant": "「{初|はつ}」表示『第一次』，讀作「はつ」，「{初舞台|はつぶたい}」就是第一次登台，常用「{初舞台|はつぶたい}を{踏|ふ}む」（初次登台），同類的有「{初恋|はつこい}」（初戀）。「{再|さい}」（再次）接動作，「{翌|よく}」（隔、次）、「{昨|さく}」（上一個）只接時間詞，都不能接「{舞台|ぶたい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-020",
+    "word": "未解決",
+    "reading": "みかいけつ",
+    "affix": "未",
+    "affixReading": "み",
+    "position": "prefix",
+    "stem": "n3-v-0550",
+    "options": [
+      "未",
+      "非",
+      "無",
+      "不"
+    ],
+    "answer": 0,
+    "sentence": "その{事件|じけん}は、{三十年|さんじゅうねん}たった{今|いま}も{未解決|みかいけつ}のままだ。",
+    "translation": {
+      "en": "Thirty years on, that case is still unsolved.",
+      "zhHant": "那起案件過了三十年，至今仍未解決。"
+    },
+    "explain": {
+      "en": "{未|み} means 'not yet': {未解決|みかいけつ} is 'not solved yet', and のまま stresses that it is still so. {非|ひ} 'non-', {無|む} 'without' and {不|ふ} 'not' do not combine with {解決|かいけつ}.",
+      "zhHant": "「{未|み}」表示『尚未、還沒』，「{未解決|みかいけつ}」就是還沒解決，和中文的『未』相同。句中的「のまま」也強調現在仍是這個狀態。「{非|ひ}」（非）、「{無|む}」（沒有）、「{不|ふ}」（不）都不能接「{解決|かいけつ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-021",
+    "word": "好景気",
+    "reading": "こうけいき",
+    "affix": "好",
+    "affixReading": "こう",
+    "position": "prefix",
+    "stem": "n3-v-0819",
+    "options": [
+      "高",
+      "最",
+      "好",
+      "逆"
+    ],
+    "answer": 2,
+    "sentence": "{好景気|こうけいき}が{続|つづ}き、{多|おお}くの{会社|かいしゃ}が{給料|きゅうりょう}を{上|あ}げている。",
+    "translation": {
+      "en": "The economy keeps booming, and many companies are raising wages.",
+      "zhHant": "景氣持續繁榮，許多公司都在調漲薪水。"
+    },
+    "explain": {
+      "en": "{好|こう} means 'good': {好景気|こうけいき} is a boom, good economic times; the opposite is {不景気|ふけいき}. {高|こう} 'high' (read the same way), {最|さい} 'most' and {逆|ぎゃく} 'reverse' make no word with {景気|けいき}.",
+      "zhHant": "「{好|こう}」是『好』，「{好景気|こうけいき}」就是景氣好、經濟繁榮，反義詞是「{不景気|ふけいき}」。中文說『景氣好』，日文則把「{好|こう}」放在前面組成一個詞。「{高|こう}」（高，讀音相同）、「{最|さい}」（最）、「{逆|ぎゃく}」（相反）都不能接「{景気|けいき}」。"
+    }
+  },
+  {
+    "id": "n2-wf-022",
+    "word": "新商品",
+    "reading": "しんしょうひん",
+    "affix": "新",
+    "affixReading": "しん",
+    "position": "prefix",
+    "stem": "n3-v-0154",
+    "options": [
+      "翌",
+      "再",
+      "新",
+      "来"
+    ],
+    "answer": 2,
+    "sentence": "{会議|かいぎ}で、{来月|らいげつ}{発売|はつばい}する{新商品|しんしょうひん}の{値段|ねだん}を{決|き}めた。",
+    "translation": {
+      "en": "At the meeting we decided the price of the new product going on sale next month.",
+      "zhHant": "我們在會議上決定了下個月要上市的新商品的價格。"
+    },
+    "explain": {
+      "en": "{新|しん} 'new' plus {商品|しょうひん} gives {新商品|しんしょうひん}, a new product. {翌|よく} 'following', {再|さい} 'again' and {来|らい} 'next' do not attach to {商品|しょうひん}: {来|らい} only goes with time words, as in {来月|らいげつ} in the same sentence.",
+      "zhHant": "「{新|しん}」加上「{商品|しょうひん}」就是「{新商品|しんしょうひん}」，和中文的『新商品』一樣。「{翌|よく}」（隔、次）、「{再|さい}」（再次）、「{来|らい}」（下一個）都不能接「{商品|しょうひん}」；句中的「{来月|らいげつ}」可以成立，是因為「{来|らい}」只接時間詞。"
+    }
+  },
+  {
+    "id": "n2-wf-023",
+    "word": "副知事",
+    "reading": "ふくちじ",
+    "affix": "副",
+    "affixReading": "ふく",
+    "position": "prefix",
+    "stem": "n3-v-1453",
+    "options": [
+      "正",
+      "主",
+      "副",
+      "総"
+    ],
+    "answer": 2,
+    "sentence": "{知事|ちじ}が{入院|にゅういん}したため、{副知事|ふくちじ}が{代|か}わりに{記者|きしゃ}の{質問|しつもん}に{答|こた}えた。",
+    "translation": {
+      "en": "Because the governor was in hospital, the vice-governor answered the reporters' questions instead.",
+      "zhHant": "因為縣知事住院，由副知事代為回答記者的提問。"
+    },
+    "explain": {
+      "en": "{副|ふく} means 'vice-, deputy': {副知事|ふくちじ} is the deputy governor of a prefecture (like {副社長|ふくしゃちょう} 'vice-president'). {正|せい} 'regular, chief', {主|しゅ} 'main' and {総|そう} 'general, whole' make no word with {知事|ちじ}.",
+      "zhHant": "「{副|ふく}」表示『副…』，「{副知事|ふくちじ}」就是副知事，相當於副縣長，同類的有「{副社長|ふくしゃちょう}」（副總經理）。「{正|せい}」（正）、「{主|しゅ}」（主要）、「{総|そう}」（總）都不能接「{知事|ちじ}」。日本的「{知事|ちじ}」是都道府縣的首長。"
+    }
+  },
+  {
+    "id": "n2-wf-025",
+    "word": "全日本",
+    "reading": "ぜんにほん",
+    "affix": "全",
+    "affixReading": "ぜん",
+    "position": "prefix",
+    "stem": "n3-v-1670",
+    "options": [
+      "半",
+      "諸",
+      "全",
+      "両"
+    ],
+    "answer": 2,
+    "sentence": "{兄|あに}は{高校生|こうこうせい}のとき、{柔道|じゅうどう}の{全日本|ぜんにほん}{大会|たいかい}で{優勝|ゆうしょう}した。",
+    "translation": {
+      "en": "When my brother was in high school, he won the all-Japan judo championship.",
+      "zhHant": "我哥哥高中時在柔道全日本大賽中拿下冠軍。"
+    },
+    "explain": {
+      "en": "{全|ぜん} means 'all, whole': {全日本|ぜんにほん} is 'all of Japan', used for national events and teams. {半|はん} 'half', {諸|しょ} 'various' and {両|りょう} 'both' do not attach to {日本|にほん}.",
+      "zhHant": "「{全|ぜん}」表示『全部、整個』，「{全日本|ぜんにほん}」就是日本全國，常用於全國性的比賽或代表隊。「{半|はん}」（一半）、「{諸|しょ}」（各種）、「{両|りょう}」（兩個）都不能接「{日本|にほん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-026",
+    "word": "非常識",
+    "reading": "ひじょうしき",
+    "affix": "非",
+    "affixReading": "ひ",
+    "position": "prefix",
+    "stem": "n3-v-0139",
+    "options": [
+      "不",
+      "非",
+      "未",
+      "無"
+    ],
+    "answer": 1,
+    "sentence": "{夜中|よなか}の{二時|にじ}に{電話|でんわ}をかけてくるなんて、{非常識|ひじょうしき}だ。",
+    "translation": {
+      "en": "Calling someone at two in the morning is just thoughtless.",
+      "zhHant": "半夜兩點打電話來，真是太沒常識了。"
+    },
+    "explain": {
+      "en": "{非|ひ} 'not' plus {常識|じょうしき} 'common sense' gives {非常識|ひじょうしき}, behavior that ignores common sense and manners. The word is always formed with {非|ひ}: {不|ふ}, {未|み} and {無|む} do not combine with {常識|じょうしき}.",
+      "zhHant": "「{非|ひ}」加上「{常識|じょうしき}」成為「{非常識|ひじょうしき}」，指言行違反一般常識、不懂禮貌。中文說『沒常識』，但日文不用「{無|む}」，固定說「{非常識|ひじょうしき}」。「{不|ふ}」、「{未|み}」也不能接「{常識|じょうしき}」。"
+    }
+  },
+  {
+    "id": "n2-wf-027",
+    "word": "未完成",
+    "reading": "みかんせい",
+    "affix": "未",
+    "affixReading": "み",
+    "position": "prefix",
+    "stem": "n3-v-0674",
+    "options": [
+      "無",
+      "未",
+      "不",
+      "非"
+    ],
+    "answer": 1,
+    "sentence": "この{絵|え}は、{画家|がか}が{亡|な}くなったため{未完成|みかんせい}のまま{残|のこ}されている。",
+    "translation": {
+      "en": "Because the painter died, this picture was left unfinished.",
+      "zhHant": "這幅畫因為畫家過世，至今仍是未完成的狀態。"
+    },
+    "explain": {
+      "en": "{未|み} means 'not yet': {未完成|みかんせい} is 'not finished yet, incomplete'. {無|む} 'without', and {不|ふ} and {非|ひ} 'not', do not combine with {完成|かんせい}. Do not confuse it with {不完全|ふかんぜん} 'imperfect', which has a different stem.",
+      "zhHant": "「{未|み}」表示『尚未』，「{未完成|みかんせい}」就是還沒完成，和中文的『未完成』相同。「{無|む}」（沒有）、「{不|ふ}」（不）、「{非|ひ}」（非）都不能接「{完成|かんせい}」。不要和「{不完全|ふかんぜん}」（不完整）混淆，兩者的詞幹不同。"
+    }
+  },
+  {
+    "id": "n2-wf-028",
+    "word": "真四角",
+    "reading": "ましかく",
+    "affix": "真",
+    "affixReading": "ま",
+    "position": "prefix",
+    "stem": "n3-v-0023",
+    "options": [
+      "高",
+      "最",
+      "逆",
+      "真"
+    ],
+    "answer": 3,
+    "sentence": "{誕生日|たんじょうび}に、{真四角|ましかく}の{箱|はこ}に{入|はい}ったケーキをもらった。",
+    "translation": {
+      "en": "For my birthday I got a cake in a perfectly square box.",
+      "zhHant": "我生日的時候收到一個裝在正方形盒子裡的蛋糕。"
+    },
+    "explain": {
+      "en": "{真|ま} means 'exactly, perfectly': {真四角|ましかく} is a perfect square, like {真上|まうえ} 'right above'. {高|こう} 'high', {最|さい} 'most' and {逆|ぎゃく} 'reverse' make no word with {四角|しかく}.",
+      "zhHant": "「{真|ま}」表示『正、完全』，讀作「ま」，「{真四角|ましかく}」就是正方形，同類的有「{真上|まうえ}」（正上方）。「{高|こう}」（高）、「{最|さい}」（最）、「{逆|ぎゃく}」（相反）都不能接「{四角|しかく}」。注意日文的「{四角|しかく}」是四邊形、方形，不是『四個角』。"
+    }
+  },
+  {
+    "id": "n2-wf-029",
+    "word": "悪天候",
+    "reading": "あくてんこう",
+    "affix": "悪",
+    "affixReading": "あく",
+    "position": "prefix",
+    "stem": "n3-v-1552",
+    "options": [
+      "真",
+      "異",
+      "低",
+      "悪"
+    ],
+    "answer": 3,
+    "sentence": "{悪天候|あくてんこう}のため、{明日|あした}の{花火|はなび}{大会|たいかい}は{中止|ちゅうし}になりました。",
+    "translation": {
+      "en": "Because of bad weather, tomorrow's fireworks festival has been cancelled.",
+      "zhHant": "因為天候不佳，明天的煙火大會取消了。"
+    },
+    "explain": {
+      "en": "{悪|あく} means 'bad': {悪天候|あくてんこう} is bad weather, a set phrase in notices ({悪天候|あくてんこう}のため 'due to bad weather'). {真|ま} 'exactly', {異|い} 'different' and {低|てい} 'low' make no word with {天候|てんこう}.",
+      "zhHant": "「{悪|あく}」是『壞、不好』，「{悪天候|あくてんこう}」就是惡劣天候，常見於公告「{悪天候|あくてんこう}のため」（因天候不佳）。「{真|ま}」（正、恰好）、「{異|い}」（不同）、「{低|てい}」（低）都不能接「{天候|てんこう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-030",
+    "word": "総選挙",
+    "reading": "そうせんきょ",
+    "affix": "総",
+    "affixReading": "そう",
+    "position": "prefix",
+    "stem": "n3-v-2029",
+    "options": [
+      "主",
+      "総",
+      "副",
+      "正"
+    ],
+    "answer": 1,
+    "sentence": "{来月|らいげつ}の{総選挙|そうせんきょ}に{向|む}けて、どの{政党|せいとう}も{準備|じゅんび}を{急|いそ}いでいる。",
+    "translation": {
+      "en": "With the general election coming next month, every party is hurrying to get ready.",
+      "zhHant": "為了下個月的大選，各個政黨都在加緊準備。"
+    },
+    "explain": {
+      "en": "{総|そう} means 'general, whole': {総選挙|そうせんきょ} is a general election, in which all the seats are elected at once. {主|しゅ} 'main', {副|ふく} 'vice-' and {正|せい} 'regular' make no word with {選挙|せんきょ}.",
+      "zhHant": "「{総|そう}」表示『總、全體』，「{総選挙|そうせんきょ}」指所有議席一起改選的大選。「{主|しゅ}」（主要）、「{副|ふく}」（副）、「{正|せい}」（正）都不能接「{選挙|せんきょ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-031",
+    "word": "発電所",
+    "reading": "はつでんしょ",
+    "affix": "所",
+    "affixReading": "しょ",
+    "position": "suffix",
+    "stem": "n2-v-1312",
+    "options": [
+      "先",
+      "地",
+      "所",
+      "圏"
+    ],
+    "answer": 2,
+    "sentence": "この{町|まち}には{大|おお}きな{発電所|はつでんしょ}があり、{多|おお}くの{住民|じゅうみん}がそこで{働|はたら}いている。",
+    "translation": {
+      "en": "There is a large power plant in this town, and many residents work there.",
+      "zhHant": "這個小鎮有一座大型發電廠，很多居民都在那裡工作。"
+    },
+    "explain": {
+      "en": "{所|しょ} means 'place, facility': {発電所|はつでんしょ} is a power plant (compare {研究所|けんきゅうしょ} 'research institute'). {先|さき} is a destination ({出張先|しゅっちょうさき}), {地|ち} a piece of land or region ({産地|さんち}), and {圏|けん} a sphere or zone ({首都圏|しゅとけん}); none of them forms a word with {発電|はつでん}.",
+      "zhHant": "「{所|しょ}」表示『設施、場所』，「{発電所|はつでんしょ}」就是發電廠，中文說『廠』，日文用「{所|しょ}」（同類的有「{研究所|けんきゅうしょ}」）。「{先|さき}」是去處、對象（「{出張先|しゅっちょうさき}」出差地點），「{地|ち}」是土地、地區（「{産地|さんち}」），「{圏|けん}」是範圍（「{首都圏|しゅとけん}」），都不能接「{発電|はつでん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-032",
+    "word": "統一感",
+    "reading": "とういつかん",
+    "affix": "感",
+    "affixReading": "かん",
+    "position": "suffix",
+    "stem": "n2-v-1169",
+    "options": [
+      "力",
+      "感",
+      "率",
+      "型"
+    ],
+    "answer": 1,
+    "sentence": "{家具|かぐ}の{色|いろ}をそろえたら、{部屋|へや}に{統一感|とういつかん}が{出|で}た。",
+    "translation": {
+      "en": "Once I matched the colors of the furniture, the room looked much more unified.",
+      "zhHant": "把家具的顏色統一之後，房間變得更有整體感了。"
+    },
+    "explain": {
+      "en": "{感|かん} means 'feeling, sense': {統一感|とういつかん} is the impression that things belong together, a sense of unity. {力|りょく} 'power', {率|りつ} 'rate' and {型|がた} 'type' do not form a word with {統一|とういつ}.",
+      "zhHant": "「{感|かん}」表示『感覺、…感』，「{統一感|とういつかん}」就是整體感、一致感。「{力|りょく}」（能力）、「{率|りつ}」（比率）、「{型|がた}」（類型）都不能接「{統一|とういつ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-033",
+    "word": "水産物",
+    "reading": "すいさんぶつ",
+    "affix": "物",
+    "affixReading": "ぶつ",
+    "position": "suffix",
+    "stem": "n2-v-0854",
+    "options": [
+      "器",
+      "具",
+      "産",
+      "物"
+    ],
+    "answer": 3,
+    "sentence": "この{地方|ちほう}は、{魚|さかな}や{貝|かい}などの{水産物|すいさんぶつ}が{豊富|ほうふ}だ。",
+    "translation": {
+      "en": "This region is rich in seafood such as fish and shellfish.",
+      "zhHant": "這個地區盛產魚、貝類等水產品。"
+    },
+    "explain": {
+      "en": "{物|ぶつ} means 'thing, product': {水産物|すいさんぶつ} are marine products such as fish, shellfish and seaweed (compare {農産物|のうさんぶつ} 'farm produce'). {器|き} is a container or device, {具|ぐ} a tool, and {産|さん} 'produced in' would repeat the {産|さん} already in {水産|すいさん}; none of them makes a word here.",
+      "zhHant": "「{物|ぶつ}」表示『物品、產物』，「{水産物|すいさんぶつ}」就是中文的『水產品』，同類的有「{農産物|のうさんぶつ}」（農產品）。「{器|き}」是容器、器具，「{具|ぐ}」是工具，「{産|さん}」則會和「{水産|すいさん}」裡的「{産|さん}」重複，都不能成詞。"
+    }
+  },
+  {
+    "id": "n2-wf-034",
+    "word": "標準的",
+    "reading": "ひょうじゅんてき",
+    "affix": "的",
+    "affixReading": "てき",
+    "position": "suffix",
+    "stem": "n2-v-1388",
+    "options": [
+      "率",
+      "力",
+      "的",
+      "流"
+    ],
+    "answer": 2,
+    "sentence": "この{部屋|へや}は、{一人|ひとり}{暮|ぐ}らし{向|む}けとしては{標準的|ひょうじゅんてき}な{広|ひろ}さだ。",
+    "translation": {
+      "en": "For someone living alone, this room is a standard size.",
+      "zhHant": "以一個人住來說，這個房間的大小算是標準的。"
+    },
+    "explain": {
+      "en": "{的|てき} turns a noun into a な-adjective meaning 'typical of, -like': {標準的|ひょうじゅんてき}な is 'standard, average'. {率|りつ} 'rate', {力|りょく} 'power' and {流|りゅう} 'style, school' do not combine with {標準|ひょうじゅん}.",
+      "zhHant": "「{的|てき}」接在名詞後面，構成「な」形容詞，「{標準的|ひょうじゅんてき}な」就是『標準的、一般的』。和中文的『的』不同，日文的「{的|てき}」是構成形容詞的接尾詞，修飾名詞時要加「な」。「{率|りつ}」（比率）、「{力|りょく}」（能力）、「{流|りゅう}」（流派、風格）都不能接「{標準|ひょうじゅん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-035",
+    "word": "北極圏",
+    "reading": "ほっきょくけん",
+    "affix": "圏",
+    "affixReading": "けん",
+    "position": "suffix",
+    "stem": "n2-v-1504",
+    "options": [
+      "場",
+      "際",
+      "圏",
+      "先"
+    ],
+    "answer": 2,
+    "sentence": "{夏|なつ}の{北極圏|ほっきょくけん}では、{夜|よる}になっても{太陽|たいよう}が{沈|しず}まない。",
+    "translation": {
+      "en": "In the Arctic Circle in summer, the sun doesn't set even at night.",
+      "zhHant": "夏天的北極圈，即使到了晚上太陽也不會下山。"
+    },
+    "explain": {
+      "en": "{圏|けん} means 'sphere, zone': {北極圏|ほっきょくけん} is the Arctic region around the North Pole (compare {首都圏|しゅとけん} 'the Tokyo area'). {場|じょう} is a place for an activity, {際|さい} means 'occasion, edge', and {先|さき} is a destination; none of them combines with {北極|ほっきょく}.",
+      "zhHant": "「{圏|けん}」表示『範圍、圈』，「{北極圏|ほっきょくけん}」就是北極圈，中文寫作『圈』（同類的有「{首都圏|しゅとけん}」首都圈）。「{場|じょう}」是進行活動的場地，「{際|さい}」是『時候、邊際』，「{先|さき}」是去處，都不能接「{北極|ほっきょく}」。"
+    }
+  },
+  {
+    "id": "n2-wf-036",
+    "word": "間接的",
+    "reading": "かんせつてき",
+    "affix": "的",
+    "affixReading": "てき",
+    "position": "suffix",
+    "stem": "n2-v-0409",
+    "options": [
+      "率",
+      "型",
+      "力",
+      "的"
+    ],
+    "answer": 3,
+    "sentence": "{部長|ぶちょう}は{直接|ちょくせつ}{言|い}わずに、{間接的|かんせつてき}に{不満|ふまん}を{伝|つた}えてきた。",
+    "translation": {
+      "en": "The department manager didn't say it directly, but let us know indirectly that he was unhappy.",
+      "zhHant": "部長沒有直接說出口，而是間接地表達了他的不滿。"
+    },
+    "explain": {
+      "en": "{的|てき} turns a noun into a な-adjective: {間接的|かんせつてき} is 'indirect', and {間接的|かんせつてき}に works as an adverb, 'indirectly'. {率|りつ} 'rate', {型|がた} 'type' and {力|りょく} 'power' do not form a word with {間接|かんせつ}.",
+      "zhHant": "「{的|てき}」把名詞變成「な」形容詞，「{間接的|かんせつてき}」就是『間接的』，加上「に」變成副詞『間接地』，和中文用法很接近。「{率|りつ}」（比率）、「{型|がた}」（類型）、「{力|りょく}」（能力）都不能接「{間接|かんせつ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-037",
+    "word": "出張所",
+    "reading": "しゅっちょうじょ",
+    "affix": "所",
+    "affixReading": "じょ",
+    "position": "suffix",
+    "stem": "n2-v-0776",
+    "options": [
+      "所",
+      "圏",
+      "際",
+      "度"
+    ],
+    "answer": 0,
+    "sentence": "{書類|しょるい}は、{駅前|えきまえ}にある{市|し}の{出張所|しゅっちょうじょ}でも{受|う}け{取|と}れます。",
+    "translation": {
+      "en": "You can also pick up the documents at the city's branch office in front of the station.",
+      "zhHant": "文件也可以在車站前的市政府辦事處領取。"
+    },
+    "explain": {
+      "en": "{所|じょ} means 'office, facility', read じょ here: an {出張所|しゅっちょうじょ} is a small branch office, for example of a city hall. {圏|けん} 'zone', {際|さい} 'occasion' and {度|ど} 'degree' make no word with {出張|しゅっちょう}.",
+      "zhHant": "「{所|じょ}」表示『辦公處、設施』，在這裡讀作「じょ」。「{出張所|しゅっちょうじょ}」是市公所等機關設在別處的小型辦事處。注意日文的「{出張|しゅっちょう}」本身是『出差』的意思。「{圏|けん}」（範圍）、「{際|さい}」（時候）、「{度|ど}」（程度）都不能接「{出張|しゅっちょう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-038",
+    "word": "美容師",
+    "reading": "びようし",
+    "affix": "師",
+    "affixReading": "し",
+    "position": "suffix",
+    "stem": "n2-v-1385",
+    "options": [
+      "手",
+      "師",
+      "派",
+      "者"
+    ],
+    "answer": 1,
+    "sentence": "{美容師|びようし}に{勧|すす}められて、{髪|かみ}を{短|みじか}く{切|き}ってみた。",
+    "translation": {
+      "en": "On my hairdresser's advice, I tried having my hair cut short.",
+      "zhHant": "在美髮師的建議下，我試著把頭髮剪短了。"
+    },
+    "explain": {
+      "en": "{師|し} marks a person with a professional skill, often licensed: {美容師|びようし} is a hairdresser (also {看護師|かんごし} 'nurse'). {手|しゅ} is used for drivers and players ({運転手|うんてんしゅ}), {派|は} for a faction or school, and {者|しゃ} for a person who does something; none of them makes a word with {美容|びよう}.",
+      "zhHant": "「{師|し}」表示具備專業技術、多半需要執照的人，「{美容師|びようし}」就是美髮師，同類的有「{看護師|かんごし}」（護理師）。日文的「{美容|びよう}」也包括剪髮、造型。「{手|しゅ}」用於駕駛、選手（「{運転手|うんてんしゅ}」司機），「{派|は}」是派別，「{者|しゃ}」是做某事的人，都不能接「{美容|びよう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-039",
+    "word": "製作費",
+    "reading": "せいさくひ",
+    "affix": "費",
+    "affixReading": "ひ",
+    "position": "suffix",
+    "stem": "n2-v-0904",
+    "options": [
+      "金",
+      "費",
+      "賃",
+      "税"
+    ],
+    "answer": 1,
+    "sentence": "この{映画|えいが}は{製作費|せいさくひ}が{足|た}りず、{完成|かんせい}までに{五年|ごねん}もかかった。",
+    "translation": {
+      "en": "This film kept running short of production money, and it took five years to finish.",
+      "zhHant": "這部電影因為製作費不足，花了整整五年才完成。"
+    },
+    "explain": {
+      "en": "{費|ひ} means 'cost, expenses': {製作費|せいさくひ} is the cost of making something, such as a film. {金|きん} is a sum of money or fund ({奨学金|しょうがくきん} 'scholarship'), {賃|ちん} a fee for labor or for using something ({家賃|やちん} 'rent'), and {税|ぜい} a tax; none of them combines with {製作|せいさく}.",
+      "zhHant": "「{費|ひ}」表示『費用』，「{製作費|せいさくひ}」就是製作費，和中文相同。「{金|きん}」是一筆錢、資金（「{奨学金|しょうがくきん}」獎學金），「{賃|ちん}」是工錢或租金（「{家賃|やちん}」房租），「{税|ぜい}」是稅，都不能接「{製作|せいさく}」。"
+    }
+  },
+  {
+    "id": "n2-wf-040",
+    "word": "予備費",
+    "reading": "よびひ",
+    "affix": "費",
+    "affixReading": "ひ",
+    "position": "suffix",
+    "stem": "n2-v-1680",
+    "options": [
+      "代",
+      "賃",
+      "料",
+      "費"
+    ],
+    "answer": 3,
+    "sentence": "{旅行|りょこう}の{予算|よさん}には、{何|なに}かあったときのための{予備費|よびひ}も{入|い}れておこう。",
+    "translation": {
+      "en": "Let's put some emergency money into the travel budget, in case something happens.",
+      "zhHant": "旅行預算裡也放一些備用金，以防萬一吧。"
+    },
+    "explain": {
+      "en": "{費|ひ} means 'expenses': {予備費|よびひ} is money set aside for unexpected costs, a reserve fund. {代|だい} is the price of a thing or service ({電気代|でんきだい} 'electricity bill'), {賃|ちん} a fee for labor or use ({家賃|やちん}), and {料|りょう} a charge ({手数料|てすうりょう} 'handling fee'); none of them attaches to {予備|よび}.",
+      "zhHant": "「{費|ひ}」表示『費用、經費』，「{予備費|よびひ}」就是中文的『預備金、備用金』。「{代|だい}」是商品或服務的費用（「{電気代|でんきだい}」電費），「{賃|ちん}」是工錢或租金（「{家賃|やちん}」房租），「{料|りょう}」是使用費、手續費（「{手数料|てすうりょう}」），都不能接「{予備|よび}」。"
+    }
+  },
+  {
+    "id": "n2-wf-042",
+    "word": "関西人",
+    "reading": "かんさいじん",
+    "affix": "人",
+    "affixReading": "じん",
+    "position": "suffix",
+    "stem": "n2-v-0405",
+    "options": [
+      "人",
+      "層",
+      "長",
+      "手"
+    ],
+    "answer": 0,
+    "sentence": "{彼|かれ}は{東京|とうきょう}に{住|す}んで{十年|じゅうねん}になるが、{話|はな}し{方|かた}は{今|いま}も{関西人|かんさいじん}そのものだ。",
+    "translation": {
+      "en": "He's lived in Tokyo for ten years, but he still talks like a true Kansai native.",
+      "zhHant": "他住在東京已經十年了，說話方式卻仍是道地的關西人。"
+    },
+    "explain": {
+      "en": "{人|じん} after a place name means 'a person from there': {関西人|かんさいじん} is someone from the Kansai area (like {日本人|にほんじん}). {層|そう} is a group or layer ({年齢層|ねんれいそう} 'age group'), {長|ちょう} a head ({部長|ぶちょう}), and {手|しゅ} a player or operator; none of them combines with {関西|かんさい}.",
+      "zhHant": "「{人|じん}」接在地名後面，表示『…出身的人』，「{関西人|かんさいじん}」就是關西人，用法和「{日本人|にほんじん}」相同。「{層|そう}」是階層、族群（「{年齢層|ねんれいそう}」年齡層），「{長|ちょう}」是首長（「{部長|ぶちょう}」），「{手|しゅ}」是選手、操作的人，都不能接「{関西|かんさい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-043",
+    "word": "領収書",
+    "reading": "りょうしゅうしょ",
+    "affix": "書",
+    "affixReading": "しょ",
+    "position": "suffix",
+    "stem": "n2-v-1703",
+    "options": [
+      "品",
+      "書",
+      "産",
+      "機"
+    ],
+    "answer": 1,
+    "sentence": "{会社|かいしゃ}のお{金|かね}で{払|はら}うので、{領収書|りょうしゅうしょ}をもらってください。",
+    "translation": {
+      "en": "The company is paying for this, so please get a receipt.",
+      "zhHant": "這筆是用公司的錢支付，所以請記得拿收據。"
+    },
+    "explain": {
+      "en": "{書|しょ} means 'document': {領収書|りょうしゅうしょ} is a receipt showing that money was received (compare {申込書|もうしこみしょ} 'application form'). {品|ひん} is goods, {産|さん} 'produced in', and {機|き} a machine; none of them forms a word with {領収|りょうしゅう}.",
+      "zhHant": "「{書|しょ}」表示『文件、書面』，「{領収書|りょうしゅうしょ}」就是收據：中文說『收據』，日文用「{領収|りょうしゅう}」（收款）加上「{書|しょ}」（同類的有「{申込書|もうしこみしょ}」申請書）。「{品|ひん}」是物品，「{産|さん}」是產地，「{機|き}」是機器，都不能接「{領収|りょうしゅう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-044",
+    "word": "評論家",
+    "reading": "ひょうろんか",
+    "affix": "家",
+    "affixReading": "か",
+    "position": "suffix",
+    "stem": "n2-v-1390",
+    "options": [
+      "家",
+      "手",
+      "長",
+      "層"
+    ],
+    "answer": 0,
+    "sentence": "その{映画|えいが}は{評論家|ひょうろんか}の{評価|ひょうか}は{高|たか}いが、{客|きゃく}はあまり{入|はい}っていない。",
+    "translation": {
+      "en": "That film is rated highly by critics, but it isn't drawing many viewers.",
+      "zhHant": "那部電影雖然獲得評論家很高的評價，觀眾卻不多。"
+    },
+    "explain": {
+      "en": "{家|か} marks a person who does something as a profession or specialty: {評論家|ひょうろんか} is a critic (also {作家|さっか} 'writer', {専門家|せんもんか} 'expert'). {手|しゅ} 'player, operator', {長|ちょう} 'head' and {層|そう} 'group, layer' make no word with {評論|ひょうろん}.",
+      "zhHant": "「{家|か}」表示以某事為專業的人，「{評論家|ひょうろんか}」就是評論家，和中文相同，同類的有「{作家|さっか}」、「{専門家|せんもんか}」（專家）。「{手|しゅ}」（選手、操作者）、「{長|ちょう}」（首長）、「{層|そう}」（階層）都不能接「{評論|ひょうろん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-045",
+    "word": "限度額",
+    "reading": "げんどがく",
+    "affix": "額",
+    "affixReading": "がく",
+    "position": "suffix",
+    "stem": "n2-v-0539",
+    "options": [
+      "代",
+      "税",
+      "額",
+      "料"
+    ],
+    "answer": 2,
+    "sentence": "カードの{利用|りよう}{限度額|げんどがく}を{超|こ}えてしまい、{支払|しはら}いができなかった。",
+    "translation": {
+      "en": "I went over my card's spending limit and couldn't pay.",
+      "zhHant": "我超過了信用卡的使用額度，結果無法付款。"
+    },
+    "explain": {
+      "en": "{額|がく} means 'amount of money': {限度額|げんどがく} is the maximum amount allowed, such as a credit card limit. {代|だい} 'price, charge', {税|ぜい} 'tax' and {料|りょう} 'fee' do not combine with {限度|げんど}.",
+      "zhHant": "「{額|がく}」表示『金額』，「{限度額|げんどがく}」就是上限金額，例如信用卡的額度。「{代|だい}」（費用）、「{税|ぜい}」（稅）、「{料|りょう}」（使用費、手續費）都不能接「{限度|げんど}」。"
+    }
+  },
+  {
+    "id": "n2-wf-047",
+    "word": "芸能人",
+    "reading": "げいのうじん",
+    "affix": "人",
+    "affixReading": "じん",
+    "position": "suffix",
+    "stem": "n2-v-0507",
+    "options": [
+      "人",
+      "派",
+      "士",
+      "員"
+    ],
+    "answer": 0,
+    "sentence": "この{店|みせ}は、{有名|ゆうめい}な{芸能人|げいのうじん}がよく{来|く}ることで{知|し}られている。",
+    "translation": {
+      "en": "This restaurant is known as a place where famous celebrities often come.",
+      "zhHant": "這家店以常有知名藝人光顧而聞名。"
+    },
+    "explain": {
+      "en": "{人|じん} means 'person': {芸能人|げいのうじん} is someone who works in show business, an entertainer or celebrity. {派|は} is a faction or school, {士|し} a qualified professional ({弁護士|べんごし} 'lawyer'), and {員|いん} a member or staff ({会社員|かいしゃいん} 'office worker'); none of them makes a word with {芸能|げいのう}.",
+      "zhHant": "「{人|じん}」表示『人』，「{芸能人|げいのうじん}」就是中文的『藝人』。日文的「{芸能|げいのう}」是演藝、表演藝術，「{芸|げい}」是『藝』的日文寫法。「{派|は}」（派別）、「{士|し}」（有資格的專業人士，如「{弁護士|べんごし}」律師）、「{員|いん}」（成員、職員，如「{会社員|かいしゃいん}」上班族）都不能接「{芸能|げいのう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-048",
+    "word": "原産地",
+    "reading": "げんさんち",
+    "affix": "地",
+    "affixReading": "ち",
+    "position": "suffix",
+    "stem": "n2-v-0533",
+    "options": [
+      "際",
+      "地",
+      "所",
+      "先"
+    ],
+    "answer": 1,
+    "sentence": "{食品|しょくひん}を{買|か}うときは、{必|かなら}ず{原産地|げんさんち}の{表示|ひょうじ}を{確認|かくにん}している。",
+    "translation": {
+      "en": "When I buy food, I always check the label that shows where it comes from.",
+      "zhHant": "買食品的時候，我一定會確認原產地標示。"
+    },
+    "explain": {
+      "en": "{地|ち} means 'land, place': {原産地|げんさんち} is the place a product or species originally comes from. {際|さい} 'occasion, edge', {所|しょ} 'facility, office' and {先|さき} 'destination' make no word with {原産|げんさん}.",
+      "zhHant": "「{地|ち}」表示『地方、土地』，「{原産地|げんさんち}」就是原產地，和中文相同。「{際|さい}」（時候、邊際）、「{所|しょ}」（設施、辦事處）、「{先|さき}」（去處）都不能接「{原産|げんさん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-050",
+    "word": "洗面器",
+    "reading": "せんめんき",
+    "affix": "器",
+    "affixReading": "き",
+    "position": "suffix",
+    "stem": "n2-v-0947",
+    "options": [
+      "器",
+      "品",
+      "書",
+      "証"
+    ],
+    "answer": 0,
+    "sentence": "{温泉|おんせん}に{入|はい}る{前|まえ}に、{洗面器|せんめんき}でお{湯|ゆ}を{体|からだ}にかけた。",
+    "translation": {
+      "en": "Before getting into the hot spring, I poured hot water over myself with a washbowl.",
+      "zhHant": "泡溫泉之前，我先用臉盆舀熱水淋在身上。"
+    },
+    "explain": {
+      "en": "{器|き} means 'container, utensil': {洗面器|せんめんき} is a washbowl, the kind used in Japanese baths. {品|ひん} is goods, {書|しょ} a document, and {証|しょう} a certificate or card; none of them combines with {洗面|せんめん}.",
+      "zhHant": "「{器|き}」表示『容器、器具』，「{洗面器|せんめんき}」就是臉盆，在日本的澡堂和溫泉很常見。「{品|ひん}」是物品，「{書|しょ}」是文件，「{証|しょう}」是證件，都不能接「{洗面|せんめん}」。"
+    }
+  },
+  {
+    "id": "n2-wf-051",
+    "word": "競馬場",
+    "reading": "けいばじょう",
+    "affix": "場",
+    "affixReading": "じょう",
+    "position": "suffix",
+    "stem": "n2-v-0508",
+    "options": [
+      "際",
+      "場",
+      "先",
+      "所"
+    ],
+    "answer": 1,
+    "sentence": "{週末|しゅうまつ}の{競馬場|けいばじょう}は、{大勢|おおぜい}の{人|ひと}で{混|こ}んでいた。",
+    "translation": {
+      "en": "The racecourse was crowded with people on the weekend.",
+      "zhHant": "週末的賽馬場擠滿了人。"
+    },
+    "explain": {
+      "en": "{場|じょう} means 'ground, venue' for an activity: {競馬場|けいばじょう} is a racecourse (also {野球場|やきゅうじょう} 'ballpark', {会場|かいじょう} 'venue'). {際|さい} 'occasion', {先|さき} 'destination' and {所|しょ} 'office, facility' make no word with {競馬|けいば}.",
+      "zhHant": "「{場|じょう}」表示進行某種活動的『場地』，「{競馬場|けいばじょう}」就是賽馬場，同類的有「{野球場|やきゅうじょう}」（棒球場）、「{会場|かいじょう}」。「{際|さい}」（時候）、「{先|さき}」（去處）、「{所|しょ}」（辦事處、設施）都不能接「{競馬|けいば}」。"
+    }
+  },
+  {
+    "id": "n2-wf-052",
+    "word": "編集者",
+    "reading": "へんしゅうしゃ",
+    "affix": "者",
+    "affixReading": "しゃ",
+    "position": "suffix",
+    "stem": "n2-v-1476",
+    "options": [
+      "派",
+      "士",
+      "者",
+      "官"
+    ],
+    "answer": 2,
+    "sentence": "{作家|さっか}は{編集者|へんしゅうしゃ}と{相談|そうだん}しながら、{新|あたら}しい{小説|しょうせつ}を{書|か}いている。",
+    "translation": {
+      "en": "The writer is working on a new novel while consulting with her editor.",
+      "zhHant": "作家一邊和編輯討論，一邊寫新的小說。"
+    },
+    "explain": {
+      "en": "{者|しゃ} means 'a person who does': {編集者|へんしゅうしゃ} is an editor, a person who edits books or magazines. {派|は} is a faction, {士|し} a licensed professional, and {官|かん} a government official ({警察官|けいさつかん} 'police officer'); none of them combines with {編集|へんしゅう}.",
+      "zhHant": "「{者|しゃ}」表示『做某事的人』，「{編集者|へんしゅうしゃ}」就是中文的『編輯』（人）。中文直接用『編輯』稱呼人，日文則要加上「{者|しゃ}」。「{派|は}」（派別）、「{士|し}」（有資格的專業人士）、「{官|かん}」（官員，如「{警察官|けいさつかん}」警察）都不能接「{編集|へんしゅう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-053",
+    "word": "司会者",
+    "reading": "しかいしゃ",
+    "affix": "者",
+    "affixReading": "しゃ",
+    "position": "suffix",
+    "stem": "n2-v-0688",
+    "options": [
+      "長",
+      "手",
+      "者",
+      "家"
+    ],
+    "answer": 2,
+    "sentence": "{結婚式|けっこんしき}の{司会者|しかいしゃ}が{緊張|きんちょう}して、{二人|ふたり}の{名前|なまえ}を{間違|まちが}えた。",
+    "translation": {
+      "en": "The MC at the wedding was so nervous that he got the couple's names wrong.",
+      "zhHant": "婚禮的主持人太緊張，把新人的名字說錯了。"
+    },
+    "explain": {
+      "en": "{者|しゃ} means 'a person who does': {司会者|しかいしゃ} is the person who runs a meeting, show or ceremony, an MC or host. {長|ちょう} 'head', {手|しゅ} 'player, operator' and {家|か} 'specialist' make no word with {司会|しかい}.",
+      "zhHant": "「{者|しゃ}」表示『做某事的人』，「{司会者|しかいしゃ}」就是中文的『主持人、司儀』。「{長|ちょう}」（首長）、「{手|しゅ}」（選手、操作者）、「{家|か}」（專家）都不能接「{司会|しかい}」。"
+    }
+  },
+  {
+    "id": "n2-wf-054",
+    "word": "構造物",
+    "reading": "こうぞうぶつ",
+    "affix": "物",
+    "affixReading": "ぶつ",
+    "position": "suffix",
+    "stem": "n2-v-0568",
+    "options": [
+      "品",
+      "物",
+      "書",
+      "証"
+    ],
+    "answer": 1,
+    "sentence": "{地震|じしん}で、{橋|はし}やトンネルなどの{構造物|こうぞうぶつ}に{被害|ひがい}が{出|で}た。",
+    "translation": {
+      "en": "The earthquake damaged structures such as bridges and tunnels.",
+      "zhHant": "地震造成橋梁、隧道等結構物受損。"
+    },
+    "explain": {
+      "en": "{物|ぶつ} means 'thing, object': {構造物|こうぞうぶつ} is anything built as a structure, such as a bridge, tower or tunnel. {品|ひん} 'goods', {書|しょ} 'document' and {証|しょう} 'certificate' do not combine with {構造|こうぞう}.",
+      "zhHant": "「{物|ぶつ}」表示『物體』，「{構造物|こうぞうぶつ}」指橋梁、高塔、隧道等人工建造的結構物。「{品|ひん}」（物品）、「{書|しょ}」（文件）、「{証|しょう}」（證件）都不能接「{構造|こうぞう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-055",
+    "word": "海水浴場",
+    "reading": "かいすいよくじょう",
+    "affix": "場",
+    "affixReading": "じょう",
+    "position": "suffix",
+    "stem": "n2-v-0311",
+    "options": [
+      "所",
+      "先",
+      "場",
+      "際"
+    ],
+    "answer": 2,
+    "sentence": "{夏休|なつやす}みの{海水浴場|かいすいよくじょう}は、{家族|かぞく}{連|づ}れでいっぱいだった。",
+    "translation": {
+      "en": "During the summer holidays, the swimming beach was full of families.",
+      "zhHant": "暑假期間的海水浴場擠滿了全家出遊的人。"
+    },
+    "explain": {
+      "en": "{場|じょう} means 'ground, venue' for an activity: {海水浴場|かいすいよくじょう} is a beach that is open for swimming. {所|しょ} 'office, facility', {先|さき} 'destination' and {際|さい} 'occasion' make no word with {海水浴|かいすいよく}.",
+      "zhHant": "「{場|じょう}」表示進行某種活動的『場地』，「{海水浴場|かいすいよくじょう}」就是開放游泳的海灘，中文也說『海水浴場』。「{所|しょ}」（辦事處、設施）、「{先|さき}」（去處）、「{際|さい}」（時候）都不能接「{海水浴|かいすいよく}」。"
+    }
+  },
+  {
+    "id": "n2-wf-056",
+    "word": "公務員",
+    "reading": "こうむいん",
+    "affix": "員",
+    "affixReading": "いん",
+    "position": "suffix",
+    "stem": "n2-v-0581",
+    "options": [
+      "者",
+      "員",
+      "派",
+      "師"
+    ],
+    "answer": 1,
+    "sentence": "{安定|あんてい}した{仕事|しごと}がしたいので、{公務員|こうむいん}の{試験|しけん}を{受|う}けるつもりだ。",
+    "translation": {
+      "en": "I want a stable job, so I'm planning to take the civil service exam.",
+      "zhHant": "我想找一份穩定的工作，所以打算報考公務員考試。"
+    },
+    "explain": {
+      "en": "{員|いん} means 'member, staff': {公務員|こうむいん} is a public servant, someone employed by the state or a local government (like {会社員|かいしゃいん} 'office worker'). {者|しゃ} 'person who does', {派|は} 'faction' and {師|し} 'skilled professional' do not combine with {公務|こうむ}.",
+      "zhHant": "「{員|いん}」表示『成員、職員』，「{公務員|こうむいん}」就是公務員，和中文相同，同類的有「{会社員|かいしゃいん}」（上班族）。「{者|しゃ}」（做某事的人）、「{派|は}」（派別）、「{師|し}」（專業技術人員）都不能接「{公務|こうむ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-057",
+    "word": "免許証",
+    "reading": "めんきょしょう",
+    "affix": "証",
+    "affixReading": "しょう",
+    "position": "suffix",
+    "stem": "n3-v-1049",
+    "options": [
+      "機",
+      "証",
+      "物",
+      "器"
+    ],
+    "answer": 1,
+    "sentence": "{車|くるま}を{運転|うんてん}するときは、{必|かなら}ず{免許証|めんきょしょう}を{持|も}っていなければならない。",
+    "translation": {
+      "en": "When you drive a car, you must always have your license with you.",
+      "zhHant": "開車的時候，一定要隨身攜帶駕照。"
+    },
+    "explain": {
+      "en": "{証|しょう} means 'certificate, card': {免許証|めんきょしょう} is the license card itself (also {学生証|がくせいしょう} 'student ID', {保険証|ほけんしょう} 'health insurance card'). {機|き} 'machine', {物|ぶつ} 'thing' and {器|き} 'container, device' make no word with {免許|めんきょ}.",
+      "zhHant": "「{証|しょう}」表示『證件』，「{免許証|めんきょしょう}」就是駕照等執照證件，同類的有「{学生証|がくせいしょう}」（學生證）、「{保険証|ほけんしょう}」（健保卡）。「{機|き}」（機器）、「{物|ぶつ}」（物品）、「{器|き}」（容器）都不能接「{免許|めんきょ}」。"
+    }
+  },
+  {
+    "id": "n2-wf-058",
+    "word": "方法論",
+    "reading": "ほうほうろん",
+    "affix": "論",
+    "affixReading": "ろん",
+    "position": "suffix",
+    "stem": "n3-v-1918",
+    "options": [
+      "法",
+      "制",
+      "権",
+      "論"
+    ],
+    "answer": 3,
+    "sentence": "{目標|もくひょう}は{同|おな}じでも、{方法論|ほうほうろん}が{違|ちが}うと{話|はな}し{合|あ}いはなかなかまとまらない。",
+    "translation": {
+      "en": "Even when the goal is the same, talks rarely reach agreement if the approaches differ.",
+      "zhHant": "即使目標相同，只要方法論不同，討論就很難有共識。"
+    },
+    "explain": {
+      "en": "{論|ろん} means 'theory, view': {方法論|ほうほうろん} is a methodology, a way of thinking about how to do something. {法|ほう} 'method, law' would repeat the meaning of {方法|ほうほう}, {制|せい} is a system ({制度|せいど}), and {権|けん} a right ({人権|じんけん} 'human rights'); none of them makes a word with {方法|ほうほう}.",
+      "zhHant": "「{論|ろん}」表示『理論、論點』，「{方法論|ほうほうろん}」就是方法論，和中文相同。「{法|ほう}」（方法、法律）會和「{方法|ほうほう}」的意思重複，「{制|せい}」是制度（「{制度|せいど}」），「{権|けん}」是權利（「{人権|じんけん}」人權），都不能接「{方法|ほうほう}」。"
+    }
+  },
+  {
+    "id": "n2-wf-059",
+    "word": "販売員",
+    "reading": "はんばいいん",
+    "affix": "員",
+    "affixReading": "いん",
+    "position": "suffix",
+    "stem": "n3-v-1791",
+    "options": [
+      "官",
+      "員",
+      "手",
+      "層"
+    ],
+    "answer": 1,
+    "sentence": "{販売員|はんばいいん}の{説明|せつめい}が{分|わ}かりやすかったので、その{場|ば}で{買|か}うことにした。",
+    "translation": {
+      "en": "The salesperson explained it so clearly that I decided to buy it on the spot.",
+      "zhHant": "店員說明得很清楚，所以我當場就決定買了。"
+    },
+    "explain": {
+      "en": "{員|いん} means 'member, staff': {販売員|はんばいいん} is a salesperson (also {店員|てんいん} 'shop clerk'). {官|かん} is a government official, {手|しゅ} a player or operator, and {層|そう} a group or layer; none of them makes a word with {販売|はんばい}.",
+      "zhHant": "「{員|いん}」表示『職員、人員』，「{販売員|はんばいいん}」就是銷售人員、店員，同類的有「{店員|てんいん}」。「{官|かん}」（官員）、「{手|しゅ}」（選手、操作者）、「{層|そう}」（階層）都不能接「{販売|はんばい}」。"
+    }
+  }
+]
