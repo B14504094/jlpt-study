@@ -1,0 +1,875 @@
+[
+  {
+    "id": "n3-v-0781",
+    "word": "下る",
+    "reading": "くだる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to descend",
+      "to go down",
+      "to come down"
+    ],
+    "hint": "to get down, to descend"
+  },
+  {
+    "id": "n3-v-0782",
+    "word": "苦痛",
+    "reading": "くつう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pain",
+      "agony",
+      "suffering"
+    ],
+    "hint": "pain, agony"
+  },
+  {
+    "id": "n3-v-0783",
+    "word": "ぐっすり",
+    "reading": "ぐっすり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "soundly (sleeping)",
+      "fast (asleep)"
+    ],
+    "hint": "sound asleep, fast asleep"
+  },
+  {
+    "id": "n3-v-0784",
+    "word": "区別",
+    "reading": "くべつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "distinction",
+      "differentiation",
+      "discrimination"
+    ],
+    "hint": "distinction, differentiation, classification"
+  },
+  {
+    "id": "n3-v-0785",
+    "word": "組",
+    "reading": "くみ",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "class (of students)",
+      "group (of people)",
+      "party"
+    ],
+    "hint": "class, team, set"
+  },
+  {
+    "id": "n3-v-0786",
+    "word": "組合",
+    "reading": "くみあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "association",
+      "union",
+      "guild"
+    ],
+    "hint": "association, union"
+  },
+  {
+    "id": "n3-v-0787",
+    "word": "組む",
+    "reading": "くむ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to put together",
+      "to construct",
+      "to assemble"
+    ],
+    "hint": "to put together"
+  },
+  {
+    "id": "n3-v-0788",
+    "word": "汲む",
+    "reading": "くむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to draw (water)",
+      "to ladle",
+      "to dip up"
+    ],
+    "hint": "to draw, to scoop, to pump"
+  },
+  {
+    "id": "n3-v-0789",
+    "word": "酌む",
+    "reading": "くむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pour (sake)",
+      "to serve",
+      "to drink (together)"
+    ],
+    "hint": "to serve sake"
+  },
+  {
+    "id": "n3-v-0790",
+    "word": "悔しい",
+    "reading": "くやしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "frustrated (over a failure, humiliation or injustice)",
+      "annoyed",
+      "chagrined"
+    ],
+    "hint": "regrettable, mortifying, vexing"
+  },
+  {
+    "id": "n3-v-0791",
+    "word": "位",
+    "reading": "くらい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grade (of quality, etc.)",
+      "level",
+      "tier"
+    ],
+    "hint": "grade, rank, about"
+  },
+  {
+    "id": "n3-v-0792",
+    "word": "暮らし",
+    "reading": "くらし",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "(way of) life",
+      "lifestyle",
+      "living"
+    ],
+    "hint": "living; life style"
+  },
+  {
+    "id": "n3-v-0793",
+    "word": "クラシック",
+    "reading": "クラシック",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "classic",
+      "classical",
+      "classic (work)",
+      "the classics"
+    ],
+    "hint": "classic(s)"
+  },
+  {
+    "id": "n3-v-0794",
+    "word": "暮らす",
+    "reading": "くらす",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to live (on, by, etc.)",
+      "to lead a life",
+      "to get along"
+    ],
+    "hint": "to live, to get along"
+  },
+  {
+    "id": "n3-v-0795",
+    "word": "グラス",
+    "reading": "グラス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "glass (drinking vessel)",
+      "glass (material)"
+    ],
+    "hint": "glass; grass"
+  },
+  {
+    "id": "n3-v-0796",
+    "word": "グランド",
+    "reading": "グランド",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "grand",
+      "large"
+    ],
+    "hint": "gland, grand, (electrical) ground"
+  },
+  {
+    "id": "n3-v-0797",
+    "word": "クリーム",
+    "reading": "クリーム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cream",
+      "ice cream"
+    ],
+    "hint": "cream"
+  },
+  {
+    "id": "n3-v-0798",
+    "word": "繰り返す",
+    "reading": "くりかえす",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to repeat",
+      "to do over again"
+    ],
+    "hint": "to repeat, to do something over again"
+  },
+  {
+    "id": "n3-v-0799",
+    "word": "クリスマス",
+    "reading": "クリスマス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Christmas"
+    ],
+    "hint": "Christmas"
+  },
+  {
+    "id": "n3-v-0800",
+    "word": "狂う",
+    "reading": "くるう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get out of order",
+      "to go amiss",
+      "to malfunction"
+    ],
+    "hint": "to go mad, to get out of order"
+  },
+  {
+    "id": "n3-v-0801",
+    "word": "グループ",
+    "reading": "グループ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "group (usu. of people)"
+    ],
+    "hint": "group"
+  },
+  {
+    "id": "n3-v-0802",
+    "word": "苦しい",
+    "reading": "くるしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "painful",
+      "difficult",
+      "tough"
+    ],
+    "hint": "tough; physically strenuous"
+  },
+  {
+    "id": "n3-v-0803",
+    "word": "苦しむ",
+    "reading": "くるしむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to suffer",
+      "to groan",
+      "to be worried"
+    ],
+    "hint": "to suffer, to groan, to be worried"
+  },
+  {
+    "id": "n3-v-0804",
+    "word": "暮れ",
+    "reading": "くれ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "year-end",
+      "end of the year"
+    ],
+    "hint": "year end,"
+  },
+  {
+    "id": "n3-v-0805",
+    "word": "苦労",
+    "reading": "くろう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "trouble",
+      "hardship",
+      "difficulty"
+    ],
+    "hint": "hardship; suffering"
+  },
+  {
+    "id": "n3-v-0806",
+    "word": "加える",
+    "reading": "くわえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to add",
+      "to add up",
+      "to sum up"
+    ],
+    "hint": "to append, to sum up, to add (up)"
+  },
+  {
+    "id": "n3-v-0807",
+    "word": "くわえる",
+    "reading": "くわえる",
+    "alt": [
+      "咥える"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to hold in one's mouth"
+    ],
+    "hint": "to hold something in the mouth"
+  },
+  {
+    "id": "n3-v-0808",
+    "word": "詳しい",
+    "reading": "くわしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "detailed",
+      "full",
+      "minute"
+    ],
+    "hint": "detailed; full; accurate"
+  },
+  {
+    "id": "n3-v-0809",
+    "word": "加わる",
+    "reading": "くわわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to join in (e.g. a group of friends)",
+      "to participate"
+    ],
+    "hint": "to join in, to accede to"
+  },
+  {
+    "id": "n3-v-0810",
+    "word": "訓",
+    "reading": "くん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "native Japanese reading of a Chinese character"
+    ],
+    "hint": "native Japanese reading of a Chinese character"
+  },
+  {
+    "id": "n3-v-0811",
+    "word": "軍",
+    "reading": "ぐん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "army",
+      "armed forces",
+      "troops"
+    ],
+    "hint": "army, force, troops"
+  },
+  {
+    "id": "n3-v-0812",
+    "word": "郡",
+    "reading": "ぐん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "district",
+      "county"
+    ],
+    "hint": "country, district"
+  },
+  {
+    "id": "n3-v-0813",
+    "word": "軍隊",
+    "reading": "ぐんたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "armed forces",
+      "military",
+      "troops"
+    ],
+    "hint": "army, troops"
+  },
+  {
+    "id": "n3-v-0814",
+    "word": "訓練",
+    "reading": "くんれん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "training",
+      "drill",
+      "practice"
+    ],
+    "hint": "practice, training"
+  },
+  {
+    "id": "n3-v-0815",
+    "word": "下",
+    "reading": "げ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lowness (of degree, value, etc.)",
+      "inferiority"
+    ],
+    "hint": "under, below, beneath"
+  },
+  {
+    "id": "n3-v-0816",
+    "word": "計",
+    "reading": "けい",
+    "pos": [
+      "n",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "plan",
+      "(in) total",
+      "total (of)"
+    ],
+    "hint": "plan; sum, total"
+  },
+  {
+    "id": "n3-v-0817",
+    "word": "敬意",
+    "reading": "けいい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "respect",
+      "honour",
+      "honor"
+    ],
+    "hint": "respect, honor"
+  },
+  {
+    "id": "n3-v-0818",
+    "word": "経営",
+    "reading": "けいえい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "management",
+      "administration",
+      "operation"
+    ],
+    "hint": "management, administration"
+  },
+  {
+    "id": "n3-v-0819",
+    "word": "景気",
+    "reading": "けいき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business conditions",
+      "the market",
+      "economic activity"
+    ],
+    "hint": "condition, state, business (condition)"
+  },
+  {
+    "id": "n3-v-0820",
+    "word": "傾向",
+    "reading": "けいこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tendency",
+      "trend",
+      "inclination"
+    ],
+    "hint": "tendency, trend, inclination"
+  },
+  {
+    "id": "n3-v-0821",
+    "word": "警告",
+    "reading": "けいこく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "warning",
+      "caution",
+      "admonition"
+    ],
+    "hint": "warning"
+  },
+  {
+    "id": "n3-v-0822",
+    "word": "計算",
+    "reading": "けいさん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "calculation",
+      "computation",
+      "reckoning"
+    ],
+    "hint": "calculation, reckoning"
+  },
+  {
+    "id": "n3-v-0823",
+    "word": "掲示",
+    "reading": "けいじ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "notice",
+      "bulletin",
+      "post"
+    ],
+    "hint": "notice, bulletin"
+  },
+  {
+    "id": "n3-v-0824",
+    "word": "刑事",
+    "reading": "けいじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(police) detective"
+    ],
+    "hint": "criminal case, (police) detective"
+  },
+  {
+    "id": "n3-v-0825",
+    "word": "芸術",
+    "reading": "げいじゅつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "art",
+      "the arts"
+    ],
+    "hint": "(fine) art, the arts"
+  },
+  {
+    "id": "n3-v-0826",
+    "word": "契約",
+    "reading": "けいやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "contract",
+      "compact",
+      "agreement"
+    ],
+    "hint": "contract, compact, agreement"
+  },
+  {
+    "id": "n3-v-0827",
+    "word": "経由",
+    "reading": "けいゆ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "going through",
+      "going via",
+      "going by way of"
+    ],
+    "hint": "go by the way, via"
+  },
+  {
+    "id": "n3-v-0828",
+    "word": "ケース",
+    "reading": "ケース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "case (container)",
+      "case (instance, situation)"
+    ],
+    "hint": "case"
+  },
+  {
+    "id": "n3-v-0829",
+    "word": "ゲーム",
+    "reading": "ゲーム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "game"
+    ],
+    "hint": "game"
+  },
+  {
+    "id": "n3-v-0830",
+    "word": "劇",
+    "reading": "げき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "drama",
+      "play"
+    ],
+    "hint": "drama, play"
+  },
+  {
+    "id": "n3-v-0831",
+    "word": "劇場",
+    "reading": "げきじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "theatre",
+      "theater",
+      "playhouse"
+    ],
+    "hint": "theater, playhouse"
+  },
+  {
+    "id": "n3-v-0832",
+    "word": "化粧",
+    "reading": "けしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "make-up",
+      "makeup",
+      "cosmetics"
+    ],
+    "hint": "make-up (cosmetic)"
+  },
+  {
+    "id": "n3-v-0833",
+    "word": "けち",
+    "reading": "けち",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "stinginess",
+      "miserliness",
+      "penny-pinching"
+    ],
+    "hint": "stinginess, miser"
+  },
+  {
+    "id": "n3-v-0834",
+    "word": "血液",
+    "reading": "けつえき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blood"
+    ],
+    "hint": "blood"
+  },
+  {
+    "id": "n3-v-0835",
+    "word": "結果",
+    "reading": "けっか",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "prt",
+      "conj"
+    ],
+    "en": [
+      "result",
+      "consequence",
+      "outcome",
+      "as a result of"
+    ],
+    "hint": "result, consequence"
+  },
+  {
+    "id": "n3-v-0836",
+    "word": "欠陥",
+    "reading": "けっかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "defect",
+      "fault",
+      "flaw"
+    ],
+    "hint": "defect, fault, deficiency"
+  },
+  {
+    "id": "n3-v-0837",
+    "word": "結局",
+    "reading": "けっきょく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "after all",
+      "in the end",
+      "ultimately"
+    ],
+    "hint": "after all, eventually"
+  },
+  {
+    "id": "n3-v-0838",
+    "word": "決心",
+    "reading": "けっしん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "determination",
+      "resolution"
+    ],
+    "hint": "determination, resolution"
+  },
+  {
+    "id": "n3-v-0839",
+    "word": "欠席",
+    "reading": "けっせき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "absence",
+      "non-attendance"
+    ],
+    "hint": "absence, non-attendance"
+  },
+  {
+    "id": "n3-v-0840",
+    "word": "決定",
+    "reading": "けってい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "decision",
+      "determination"
+    ],
+    "hint": "decision, determination"
+  }
+]

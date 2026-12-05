@@ -1,0 +1,858 @@
+[
+  {
+    "id": "n3-v-1741",
+    "word": "博物館",
+    "reading": "はくぶつかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "museum"
+    ],
+    "hint": "museum"
+  },
+  {
+    "id": "n3-v-1742",
+    "word": "激しい",
+    "reading": "はげしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "violent",
+      "furious",
+      "tempestuous",
+      "extreme"
+    ],
+    "hint": "violent, vehement, intense"
+  },
+  {
+    "id": "n3-v-1743",
+    "word": "はさみ",
+    "reading": "はさみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scissors",
+      "shears",
+      "clippers"
+    ],
+    "hint": "scissors"
+  },
+  {
+    "id": "n3-v-1744",
+    "word": "破産",
+    "reading": "はさん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "bankruptcy",
+      "insolvency"
+    ],
+    "hint": "(personal) bankruptcy"
+  },
+  {
+    "id": "n3-v-1745",
+    "word": "端",
+    "reading": "はし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "end (e.g. of street)",
+      "tip",
+      "point"
+    ],
+    "hint": "end (e.g., of street), edge, margin"
+  },
+  {
+    "id": "n3-v-1746",
+    "word": "始まり",
+    "reading": "はじまり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "origin",
+      "beginning",
+      "start"
+    ],
+    "hint": "origin, beginning"
+  },
+  {
+    "id": "n3-v-1747",
+    "word": "パス",
+    "reading": "パス",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "pass (for admission, transport, etc.)",
+      "ticket",
+      "pass (ceding one's turn)",
+      "giving (something) a pass"
+    ],
+    "hint": "path, pass (in games)"
+  },
+  {
+    "id": "n3-v-1748",
+    "word": "外す",
+    "reading": "はずす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to remove",
+      "to take off",
+      "to detach"
+    ],
+    "hint": "to unfasten, to remove"
+  },
+  {
+    "id": "n3-v-1749",
+    "word": "パスポート",
+    "reading": "パスポート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "passport"
+    ],
+    "hint": "passport"
+  },
+  {
+    "id": "n3-v-1750",
+    "word": "外れる",
+    "reading": "はずれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be disconnected",
+      "to get out of place",
+      "to be off"
+    ],
+    "hint": "to be disconnected, to be out (e.g., of gear)"
+  },
+  {
+    "id": "n3-v-1751",
+    "word": "旗",
+    "reading": "はた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flag"
+    ],
+    "hint": "flag"
+  },
+  {
+    "id": "n3-v-1752",
+    "word": "肌",
+    "reading": "はだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "skin"
+    ],
+    "hint": "skin"
+  },
+  {
+    "id": "n3-v-1753",
+    "word": "裸",
+    "reading": "はだか",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "nakedness",
+      "nudity"
+    ],
+    "hint": "naked, nude"
+  },
+  {
+    "id": "n3-v-1754",
+    "word": "畑",
+    "reading": "はたけ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "field (for growing wheat, fruit, vegetables, etc.)",
+      "cultivated land",
+      "vegetable plot",
+      "field (of specialization)"
+    ],
+    "hint": "field, patch"
+  },
+  {
+    "id": "n3-v-1755",
+    "word": "働き",
+    "reading": "はたらき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "work",
+      "labor",
+      "labour"
+    ],
+    "hint": "work, labor"
+  },
+  {
+    "id": "n3-v-1756",
+    "word": "バッグ",
+    "reading": "バッグ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bag"
+    ],
+    "hint": "bag"
+  },
+  {
+    "id": "n3-v-1757",
+    "word": "発見",
+    "reading": "はっけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "discovery",
+      "detection",
+      "finding"
+    ],
+    "hint": "discovery, detection, finding"
+  },
+  {
+    "id": "n3-v-1758",
+    "word": "発行",
+    "reading": "はっこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "publication (of a newspaper, magazine, book, etc.)",
+      "issue"
+    ],
+    "hint": "issue (publications)"
+  },
+  {
+    "id": "n3-v-1759",
+    "word": "発車",
+    "reading": "はっしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "departure (of a train, car, etc.)",
+      "starting",
+      "leaving"
+    ],
+    "hint": "departure of a vehicle"
+  },
+  {
+    "id": "n3-v-1760",
+    "word": "発射",
+    "reading": "はっしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "firing (esp. a rocket or missile)",
+      "launching",
+      "shooting"
+    ],
+    "hint": "firing, shooting, discharge"
+  },
+  {
+    "id": "n3-v-1761",
+    "word": "罰する",
+    "reading": "ばっする",
+    "pos": [
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to punish",
+      "to penalize",
+      "to penalise"
+    ],
+    "hint": "to punish, to penalize"
+  },
+  {
+    "id": "n3-v-1762",
+    "word": "発達",
+    "reading": "はったつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "development",
+      "growth"
+    ],
+    "hint": "development, growth"
+  },
+  {
+    "id": "n3-v-1763",
+    "word": "ばったり",
+    "reading": "ばったり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "with a clash",
+      "with a thud",
+      "with a bang"
+    ],
+    "hint": "(to meet) by chance"
+  },
+  {
+    "id": "n3-v-1764",
+    "word": "発展",
+    "reading": "はってん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "development",
+      "growth",
+      "expansion"
+    ],
+    "hint": "development, growth, progress"
+  },
+  {
+    "id": "n3-v-1765",
+    "word": "発表",
+    "reading": "はっぴょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "announcement",
+      "publication",
+      "presenting"
+    ],
+    "hint": "announcement; publication; presentation"
+  },
+  {
+    "id": "n3-v-1766",
+    "word": "発明",
+    "reading": "はつめい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "invention"
+    ],
+    "hint": "invention"
+  },
+  {
+    "id": "n3-v-1767",
+    "word": "派手",
+    "reading": "はで",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "showy",
+      "loud",
+      "flashy"
+    ],
+    "hint": "showy, flashy, gaudy"
+  },
+  {
+    "id": "n3-v-1768",
+    "word": "話し合う",
+    "reading": "はなしあう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to discuss",
+      "to talk together"
+    ],
+    "hint": "to discuss, to talk together"
+  },
+  {
+    "id": "n3-v-1769",
+    "word": "離す",
+    "reading": "はなす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to separate",
+      "to part",
+      "to divide"
+    ],
+    "hint": "to part, to separate"
+  },
+  {
+    "id": "n3-v-1770",
+    "word": "放す",
+    "reading": "はなす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to release",
+      "to let go",
+      "to free"
+    ],
+    "hint": "to separate, to set free"
+  },
+  {
+    "id": "n3-v-1771",
+    "word": "離れる",
+    "reading": "はなれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be separated",
+      "to be apart",
+      "to be distant"
+    ],
+    "hint": "(something, someone) separates; parts from; to be apart"
+  },
+  {
+    "id": "n3-v-1772",
+    "word": "放れる",
+    "reading": "はなれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get free (from)",
+      "to be freed",
+      "to be released"
+    ],
+    "hint": "to leave, to get free, to cut oneself off"
+  },
+  {
+    "id": "n3-v-1773",
+    "word": "羽",
+    "reading": "はね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wing"
+    ],
+    "hint": "wing"
+  },
+  {
+    "id": "n3-v-1774",
+    "word": "羽根",
+    "reading": "はね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feather",
+      "plume",
+      "down",
+      "arrow feathers"
+    ],
+    "hint": "feather"
+  },
+  {
+    "id": "n3-v-1775",
+    "word": "幅",
+    "reading": "はば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "width",
+      "breadth"
+    ],
+    "hint": "width, breadth"
+  },
+  {
+    "id": "n3-v-1776",
+    "word": "母親",
+    "reading": "ははおや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mother"
+    ],
+    "hint": "mother"
+  },
+  {
+    "id": "n3-v-1777",
+    "word": "省く",
+    "reading": "はぶく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to omit",
+      "to leave out",
+      "to exclude"
+    ],
+    "hint": "to omit, to eliminate"
+  },
+  {
+    "id": "n3-v-1778",
+    "word": "場面",
+    "reading": "ばめん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scene",
+      "setting",
+      "place (where something happens)"
+    ],
+    "hint": "scene, setting (e.g., of novel)"
+  },
+  {
+    "id": "n3-v-1779",
+    "word": "流行る",
+    "reading": "はやる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be popular",
+      "to come into fashion"
+    ],
+    "hint": "to be popular, to come into fashion"
+  },
+  {
+    "id": "n3-v-1780",
+    "word": "腹",
+    "reading": "はら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "abdomen",
+      "belly",
+      "stomach"
+    ],
+    "hint": "abdomen, belly, stomach"
+  },
+  {
+    "id": "n3-v-1781",
+    "word": "原",
+    "reading": "はら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "field",
+      "plain",
+      "prairie"
+    ],
+    "hint": "field, plain"
+  },
+  {
+    "id": "n3-v-1782",
+    "word": "バランス",
+    "reading": "バランス",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "balance"
+    ],
+    "hint": "balance"
+  },
+  {
+    "id": "n3-v-1783",
+    "word": "針",
+    "reading": "はり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hand (e.g. clock, etc.)",
+      "pointer"
+    ],
+    "hint": "needle, hand (e.g., clock)"
+  },
+  {
+    "id": "n3-v-1784",
+    "word": "範囲",
+    "reading": "はんい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "extent",
+      "scope",
+      "sphere"
+    ],
+    "hint": "extent, scope, range"
+  },
+  {
+    "id": "n3-v-1785",
+    "word": "反抗",
+    "reading": "はんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "opposition",
+      "resistance",
+      "insubordination"
+    ],
+    "hint": "opposition, resistance"
+  },
+  {
+    "id": "n3-v-1786",
+    "word": "犯罪",
+    "reading": "はんざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crime",
+      "offence",
+      "offense"
+    ],
+    "hint": "crime"
+  },
+  {
+    "id": "n3-v-1787",
+    "word": "ハンサム",
+    "reading": "ハンサム",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "handsome"
+    ],
+    "hint": "handsome"
+  },
+  {
+    "id": "n3-v-1788",
+    "word": "反省",
+    "reading": "はんせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "reflection",
+      "reconsideration",
+      "introspection"
+    ],
+    "hint": "reflection, reconsideration, regret"
+  },
+  {
+    "id": "n3-v-1789",
+    "word": "判断",
+    "reading": "はんだん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "judgment",
+      "judgement",
+      "decision"
+    ],
+    "hint": "judgment, decision"
+  },
+  {
+    "id": "n3-v-1790",
+    "word": "犯人",
+    "reading": "はんにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "offender",
+      "criminal",
+      "culprit"
+    ],
+    "hint": "offender, criminal"
+  },
+  {
+    "id": "n3-v-1791",
+    "word": "販売",
+    "reading": "はんばい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sale",
+      "sales",
+      "selling"
+    ],
+    "hint": "sale, selling, marketing"
+  },
+  {
+    "id": "n3-v-1792",
+    "word": "灯",
+    "reading": "ひ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "light",
+      "lamp"
+    ],
+    "hint": "light"
+  },
+  {
+    "id": "n3-v-1793",
+    "word": "ビール",
+    "reading": "ビール",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beer"
+    ],
+    "hint": "beer"
+  },
+  {
+    "id": "n3-v-1794",
+    "word": "被害",
+    "reading": "ひがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(suffering) damage",
+      "injury",
+      "harm"
+    ],
+    "hint": "damage"
+  },
+  {
+    "id": "n3-v-1795",
+    "word": "比較",
+    "reading": "ひかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "comparison"
+    ],
+    "hint": "comparison"
+  },
+  {
+    "id": "n3-v-1796",
+    "word": "ピクニック",
+    "reading": "ピクニック",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "picnic"
+    ],
+    "hint": "picnic"
+  },
+  {
+    "id": "n3-v-1797",
+    "word": "悲劇",
+    "reading": "ひげき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tragedy",
+      "tragic drama",
+      "tragic play",
+      "calamity"
+    ],
+    "hint": "tragedy"
+  },
+  {
+    "id": "n3-v-1798",
+    "word": "飛行",
+    "reading": "ひこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "flight",
+      "flying",
+      "aviation"
+    ],
+    "hint": "aviation, flight"
+  },
+  {
+    "id": "n3-v-1799",
+    "word": "膝",
+    "reading": "ひざ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lap",
+      "knee and thigh (while sitting)"
+    ],
+    "hint": "knee, lap"
+  },
+  {
+    "id": "n3-v-1800",
+    "word": "非常",
+    "reading": "ひじょう",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "extreme",
+      "great",
+      "extraordinary"
+    ],
+    "hint": "emergency, extraordinary, unusual"
+  }
+]

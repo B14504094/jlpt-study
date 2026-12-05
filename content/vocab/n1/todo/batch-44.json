@@ -1,0 +1,865 @@
+[
+  {
+    "id": "n1-v-2581",
+    "word": "ルーズ",
+    "reading": "ルーズ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "loose-fitting",
+      "relaxed-fit",
+      "baggy"
+    ],
+    "hint": "loose"
+  },
+  {
+    "id": "n1-v-2582",
+    "word": "冷酷",
+    "reading": "れいこく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cruelty",
+      "coldheartedness",
+      "relentless"
+    ],
+    "hint": "cruelty, coldheartedness, ruthless"
+  },
+  {
+    "id": "n1-v-2583",
+    "word": "冷蔵",
+    "reading": "れいぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cold storage",
+      "refrigeration"
+    ],
+    "hint": "refrigeration"
+  },
+  {
+    "id": "n1-v-2584",
+    "word": "冷淡",
+    "reading": "れいたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cool",
+      "indifferent",
+      "apathetic"
+    ],
+    "hint": "coolness, indifference"
+  },
+  {
+    "id": "n1-v-2585",
+    "word": "レース",
+    "reading": "レース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "race"
+    ],
+    "hint": "race; lace"
+  },
+  {
+    "id": "n1-v-2586",
+    "word": "レギュラー",
+    "reading": "レギュラー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "regular",
+      "standard",
+      "regular player (on a team)",
+      "regular guest (on a TV show)"
+    ],
+    "hint": "regular"
+  },
+  {
+    "id": "n1-v-2587",
+    "word": "レッスン",
+    "reading": "レッスン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lesson"
+    ],
+    "hint": "lesson"
+  },
+  {
+    "id": "n1-v-2588",
+    "word": "レディー",
+    "reading": "レディー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lady"
+    ],
+    "hint": "lady"
+  },
+  {
+    "id": "n1-v-2589",
+    "word": "レバー",
+    "reading": "レバー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "liver"
+    ],
+    "hint": "lever; liver"
+  },
+  {
+    "id": "n1-v-2590",
+    "word": "恋愛",
+    "reading": "れんあい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "love",
+      "romance",
+      "tender passion"
+    ],
+    "hint": "love, romance"
+  },
+  {
+    "id": "n1-v-2591",
+    "word": "バッテリー",
+    "reading": "バッテリー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "battery"
+    ],
+    "hint": "battery"
+  },
+  {
+    "id": "n1-v-2592",
+    "word": "バット",
+    "reading": "バット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bat (in baseball, cricket, etc.)"
+    ],
+    "hint": "bat, vat"
+  },
+  {
+    "id": "n1-v-2593",
+    "word": "発病",
+    "reading": "はつびょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "onset of an illness",
+      "falling ill"
+    ],
+    "hint": "attack, to become sick"
+  },
+  {
+    "id": "n1-v-2594",
+    "word": "初耳",
+    "reading": "はつみみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "something heard for the first time",
+      "hearing something for the first time"
+    ],
+    "hint": "something heard for the first time"
+  },
+  {
+    "id": "n1-v-2595",
+    "word": "果て",
+    "reading": "はて",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "end",
+      "extremity",
+      "limit"
+    ],
+    "hint": "the end, the extremity, the limit(s)"
+  },
+  {
+    "id": "n1-v-2596",
+    "word": "果てる",
+    "reading": "はてる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to end",
+      "to be finished",
+      "to be exhausted"
+    ],
+    "hint": "to end, to be finished, to be exhausted"
+  },
+  {
+    "id": "n1-v-2597",
+    "word": "ばてる",
+    "reading": "ばてる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be exhausted",
+      "to be worn out"
+    ],
+    "hint": "to be exhausted, to be worn out"
+  },
+  {
+    "id": "n1-v-2598",
+    "word": "パトカー",
+    "reading": "パトカー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "patrol car",
+      "police car",
+      "squad car"
+    ],
+    "hint": "patrol car"
+  },
+  {
+    "id": "n1-v-2599",
+    "word": "甚だ",
+    "reading": "はなはだ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "greatly",
+      "extremely"
+    ],
+    "hint": "very, greatly, exceedingly"
+  },
+  {
+    "id": "n1-v-2600",
+    "word": "華々しい",
+    "reading": "はなばなしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "brilliant",
+      "splendid",
+      "glorious"
+    ],
+    "hint": "brilliant, magnificent, spectacular"
+  },
+  {
+    "id": "n1-v-2601",
+    "word": "花びら",
+    "reading": "はなびら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "petal"
+    ],
+    "hint": "(flower) petal"
+  },
+  {
+    "id": "n1-v-2602",
+    "word": "華やか",
+    "reading": "はなやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "bright and beautiful",
+      "gorgeous",
+      "showy"
+    ],
+    "hint": "brilliant, gorgeous, florid"
+  },
+  {
+    "id": "n1-v-2603",
+    "word": "阻む",
+    "reading": "はばむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to keep someone from doing",
+      "to stop",
+      "to prevent"
+    ],
+    "hint": "to keep someone from doing, to stop, to oppose"
+  },
+  {
+    "id": "n1-v-2604",
+    "word": "浜",
+    "reading": "はま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beach",
+      "seashore"
+    ],
+    "hint": "beach, seashore"
+  },
+  {
+    "id": "n1-v-2605",
+    "word": "浜辺",
+    "reading": "はまべ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beach",
+      "foreshore"
+    ],
+    "hint": "beach, foreshore"
+  },
+  {
+    "id": "n1-v-2606",
+    "word": "はまる",
+    "reading": "はまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to fit",
+      "to get into",
+      "to go into"
+    ],
+    "hint": "to get into, to go into, to fit, to be fit for, to suit"
+  },
+  {
+    "id": "n1-v-2607",
+    "word": "早める",
+    "reading": "はやめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to quicken (e.g. one's step)",
+      "to speed up",
+      "to accelerate"
+    ],
+    "hint": "to hasten, to quicken, to accelerate"
+  },
+  {
+    "id": "n1-v-2608",
+    "word": "腹立ち",
+    "reading": "はらだち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "anger"
+    ],
+    "hint": "anger"
+  },
+  {
+    "id": "n1-v-2609",
+    "word": "原っぱ",
+    "reading": "はらっぱ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "open field",
+      "empty lot",
+      "plain"
+    ],
+    "hint": "open field, empty lot, plain"
+  },
+  {
+    "id": "n1-v-2610",
+    "word": "はらはら",
+    "reading": "はらはら",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "to feel anxious",
+      "to feel nervous",
+      "to be kept in suspense"
+    ],
+    "hint": "feel nervous"
+  },
+  {
+    "id": "n1-v-2611",
+    "word": "ばらまく",
+    "reading": "ばらまく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to scatter",
+      "to disseminate (e.g. a rumor)",
+      "to spread (e.g. germs)"
+    ],
+    "hint": "to disseminate, to scatter"
+  },
+  {
+    "id": "n1-v-2612",
+    "word": "張り紙",
+    "reading": "はりがみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "notice",
+      "poster"
+    ],
+    "hint": "notice, poster"
+  },
+  {
+    "id": "n1-v-2613",
+    "word": "はるか",
+    "reading": "はるか",
+    "alt": [
+      "遥か"
+    ],
+    "pos": [
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "far away",
+      "far off",
+      "far"
+    ],
+    "hint": "far, far-away, distant"
+  },
+  {
+    "id": "n1-v-2614",
+    "word": "破裂",
+    "reading": "はれつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "bursting",
+      "rupture",
+      "explosion"
+    ],
+    "hint": "explosion, rupture, break off"
+  },
+  {
+    "id": "n1-v-2615",
+    "word": "腫れる",
+    "reading": "はれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to swell (from inflammation)",
+      "to become swollen"
+    ],
+    "hint": "to swell (from inflammation, to become swollen)"
+  },
+  {
+    "id": "n1-v-2616",
+    "word": "繁栄",
+    "reading": "はんえい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "prosperity",
+      "thriving",
+      "flourishing"
+    ],
+    "hint": "prospering, prosperity, flourishing"
+  },
+  {
+    "id": "n1-v-2617",
+    "word": "版画",
+    "reading": "はんが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "woodcut",
+      "woodblock print",
+      "art print"
+    ],
+    "hint": "art print"
+  },
+  {
+    "id": "n1-v-2618",
+    "word": "ハンガー",
+    "reading": "ハンガー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(coat) hanger"
+    ],
+    "hint": "(coat) hanger"
+  },
+  {
+    "id": "n1-v-2619",
+    "word": "反感",
+    "reading": "はんかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "antipathy",
+      "antagonism",
+      "animosity"
+    ],
+    "hint": "antipathy, revolt, animosity"
+  },
+  {
+    "id": "n1-v-2620",
+    "word": "反響",
+    "reading": "はんきょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "echo",
+      "reverberation"
+    ],
+    "hint": "echo, reverberation, repercussion"
+  },
+  {
+    "id": "n1-v-2621",
+    "word": "パンク",
+    "reading": "パンク",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "puncture",
+      "flat tyre (tire)",
+      "blowout",
+      "bursting"
+    ],
+    "hint": "puncture, bursting; punk"
+  },
+  {
+    "id": "n1-v-2622",
+    "word": "反撃",
+    "reading": "はんげき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "counterattack",
+      "counteroffensive",
+      "counterblow"
+    ],
+    "hint": "counterattack, counteroffensive, counterblow"
+  },
+  {
+    "id": "n1-v-2623",
+    "word": "判決",
+    "reading": "はんけつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "judicial decision",
+      "judgement",
+      "judgment"
+    ],
+    "hint": "judicial decision, judgment, sentence, decree"
+  },
+  {
+    "id": "n1-v-2624",
+    "word": "反射",
+    "reading": "はんしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "reflection",
+      "reverberation"
+    ],
+    "hint": "reflection, reverberation"
+  },
+  {
+    "id": "n1-v-2625",
+    "word": "繁盛",
+    "reading": "はんじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "prosperity",
+      "flourishing",
+      "thriving"
+    ],
+    "hint": "prosperity, flourishing, thriving"
+  },
+  {
+    "id": "n1-v-2626",
+    "word": "繁殖",
+    "reading": "はんしょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "breeding",
+      "propagation",
+      "reproduction"
+    ],
+    "hint": "breed, multiply, propagation"
+  },
+  {
+    "id": "n1-v-2627",
+    "word": "反する",
+    "reading": "はんする",
+    "pos": [
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "to be contrary (to)",
+      "to go against",
+      "to run counter (to)"
+    ],
+    "hint": "to be inconsistent with, to oppose, to contradict"
+  },
+  {
+    "id": "n1-v-2628",
+    "word": "判定",
+    "reading": "はんてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "judgement",
+      "judgment",
+      "decision"
+    ],
+    "hint": "judgment, decision, award, verdict"
+  },
+  {
+    "id": "n1-v-2629",
+    "word": "万人",
+    "reading": "ばんにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "all people",
+      "everybody"
+    ],
+    "hint": "all people, everybody, 10000 people"
+  },
+  {
+    "id": "n1-v-2630",
+    "word": "晩年",
+    "reading": "ばんねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "one's later years",
+      "final years (in life)"
+    ],
+    "hint": "(one's) last years"
+  },
+  {
+    "id": "n1-v-2631",
+    "word": "反応",
+    "reading": "はんのう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "reaction",
+      "response",
+      "physical reaction (to a stimulus)",
+      "observable response (of an organism)"
+    ],
+    "hint": "reaction, response"
+  },
+  {
+    "id": "n1-v-2632",
+    "word": "万能",
+    "reading": "ばんのう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "all-powerful",
+      "almighty",
+      "omnipotent"
+    ],
+    "hint": "all-purpose, almighty, omnipotent"
+  },
+  {
+    "id": "n1-v-2633",
+    "word": "半端",
+    "reading": "はんぱ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "remnant",
+      "fragment",
+      "incomplete set"
+    ],
+    "hint": "fragment, fraction, incompleteness"
+  },
+  {
+    "id": "n1-v-2634",
+    "word": "反発",
+    "reading": "はんぱつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "opposition",
+      "rebellion",
+      "revolt"
+    ],
+    "hint": "repelling, rebound, oppose"
+  },
+  {
+    "id": "n1-v-2635",
+    "word": "反乱",
+    "reading": "はんらん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "insurrection",
+      "mutiny",
+      "rebellion"
+    ],
+    "hint": "rebellion, revolt, uprising"
+  },
+  {
+    "id": "n1-v-2636",
+    "word": "氾濫",
+    "reading": "はんらん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "overflowing",
+      "flood",
+      "inundation"
+    ],
+    "hint": "overflowing, flood"
+  },
+  {
+    "id": "n1-v-2637",
+    "word": "美",
+    "reading": "び",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "beauty"
+    ],
+    "hint": "beauty"
+  },
+  {
+    "id": "n1-v-2638",
+    "word": "ひいては",
+    "reading": "ひいては",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by extension",
+      "in turn",
+      "by the same token"
+    ],
+    "hint": "not only…but also, in addition to, consequently"
+  },
+  {
+    "id": "n1-v-2639",
+    "word": "ビールス",
+    "reading": "ビールス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "virus"
+    ],
+    "hint": "virus"
+  },
+  {
+    "id": "n1-v-2640",
+    "word": "控室",
+    "reading": "ひかえしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waiting room",
+      "anteroom",
+      "antechamber"
+    ],
+    "hint": "waiting room"
+  }
+]

@@ -1,0 +1,859 @@
+[
+  {
+    "id": "n3-v-0841",
+    "word": "欠点",
+    "reading": "けってん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fault",
+      "defect",
+      "flaw"
+    ],
+    "hint": "faults, defect, weakness"
+  },
+  {
+    "id": "n3-v-0842",
+    "word": "結論",
+    "reading": "けつろん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "conclusion (of an argument, discussion, study, etc.)"
+    ],
+    "hint": "conclusion"
+  },
+  {
+    "id": "n3-v-0843",
+    "word": "煙",
+    "reading": "けむり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "smoke",
+      "fumes"
+    ],
+    "hint": "smoke, fumes"
+  },
+  {
+    "id": "n3-v-0844",
+    "word": "蹴る",
+    "reading": "ける",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to kick"
+    ],
+    "hint": "to kick"
+  },
+  {
+    "id": "n3-v-0845",
+    "word": "券",
+    "reading": "けん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "ticket",
+      "coupon",
+      "bond"
+    ],
+    "hint": "ticket, certificate"
+  },
+  {
+    "id": "n3-v-0846",
+    "word": "県",
+    "reading": "けん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "prefecture (of Japan)",
+      "county (of China, Taiwan, Norway, etc.)",
+      "department (of France)"
+    ],
+    "hint": "prefecture"
+  },
+  {
+    "id": "n3-v-0847",
+    "word": "見解",
+    "reading": "けんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opinion",
+      "point of view"
+    ],
+    "hint": "opinion, point of view"
+  },
+  {
+    "id": "n3-v-0848",
+    "word": "限界",
+    "reading": "げんかい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "limit",
+      "bound"
+    ],
+    "hint": "limit, bound"
+  },
+  {
+    "id": "n3-v-0849",
+    "word": "現金",
+    "reading": "げんきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cash",
+      "ready money",
+      "money on hand"
+    ],
+    "hint": "cash"
+  },
+  {
+    "id": "n3-v-0850",
+    "word": "言語",
+    "reading": "げんご",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "language"
+    ],
+    "hint": "language"
+  },
+  {
+    "id": "n3-v-0851",
+    "word": "健康",
+    "reading": "けんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "health"
+    ],
+    "hint": "health(y)"
+  },
+  {
+    "id": "n3-v-0852",
+    "word": "検査",
+    "reading": "けんさ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "inspection (e.g. customs, factory)",
+      "examination",
+      "test"
+    ],
+    "hint": "inspection, examination"
+  },
+  {
+    "id": "n3-v-0853",
+    "word": "現在",
+    "reading": "げんざい",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "the present",
+      "present time",
+      "now"
+    ],
+    "hint": "now (same as 今 (いま)), present, current"
+  },
+  {
+    "id": "n3-v-0854",
+    "word": "現実",
+    "reading": "げんじつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reality",
+      "actuality",
+      "hard fact"
+    ],
+    "hint": "reality"
+  },
+  {
+    "id": "n3-v-0855",
+    "word": "現象",
+    "reading": "げんしょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "phenomenon"
+    ],
+    "hint": "phenomenon"
+  },
+  {
+    "id": "n3-v-0856",
+    "word": "現状",
+    "reading": "げんじょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "present condition",
+      "existing state",
+      "status quo"
+    ],
+    "hint": "present condition, status quo"
+  },
+  {
+    "id": "n3-v-0857",
+    "word": "建設",
+    "reading": "けんせつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "construction",
+      "establishment"
+    ],
+    "hint": "construction, foundation"
+  },
+  {
+    "id": "n3-v-0858",
+    "word": "現代",
+    "reading": "げんだい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "present age",
+      "present day",
+      "contemporary"
+    ],
+    "hint": "today, present-day"
+  },
+  {
+    "id": "n3-v-0859",
+    "word": "建築",
+    "reading": "けんちく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "construction",
+      "architecture (of buildings)"
+    ],
+    "hint": "construction, architecture"
+  },
+  {
+    "id": "n3-v-0860",
+    "word": "見当",
+    "reading": "けんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "estimate",
+      "guess",
+      "conjecture"
+    ],
+    "hint": "estimate, guess"
+  },
+  {
+    "id": "n3-v-0861",
+    "word": "検討",
+    "reading": "けんとう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "consideration",
+      "examination",
+      "investigation"
+    ],
+    "hint": "consideration, examination, investigation"
+  },
+  {
+    "id": "n3-v-0862",
+    "word": "現場",
+    "reading": "げんば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "actual spot",
+      "scene (of a crime, accident, etc.)"
+    ],
+    "hint": "actual spot, scene, field"
+  },
+  {
+    "id": "n3-v-0863",
+    "word": "憲法",
+    "reading": "けんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "constitution"
+    ],
+    "hint": "constitution"
+  },
+  {
+    "id": "n3-v-0864",
+    "word": "権利",
+    "reading": "けんり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "right",
+      "privilege"
+    ],
+    "hint": "right, privilege"
+  },
+  {
+    "id": "n3-v-0865",
+    "word": "後",
+    "reading": "ご",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "after"
+    ],
+    "hint": "afterwards, since then"
+  },
+  {
+    "id": "n3-v-0866",
+    "word": "碁",
+    "reading": "ご",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "go (board game)"
+    ],
+    "hint": "Go (board game of capturing territory)"
+  },
+  {
+    "id": "n3-v-0867",
+    "word": "恋",
+    "reading": "こい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(romantic) love"
+    ],
+    "hint": "love, tender passion"
+  },
+  {
+    "id": "n3-v-0868",
+    "word": "濃い",
+    "reading": "こい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "thick (consistency)",
+      "dense"
+    ],
+    "hint": "thick (as of color, liquid), dense, strong"
+  },
+  {
+    "id": "n3-v-0869",
+    "word": "恋人",
+    "reading": "こいびと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lover",
+      "sweetheart",
+      "boyfriend"
+    ],
+    "hint": "lover; sweetheart; girlfriend"
+  },
+  {
+    "id": "n3-v-0870",
+    "word": "幸運",
+    "reading": "こううん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "good luck",
+      "fortune"
+    ],
+    "hint": "good luck, fortune"
+  },
+  {
+    "id": "n3-v-0871",
+    "word": "講演",
+    "reading": "こうえん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "lecture",
+      "address",
+      "speech"
+    ],
+    "hint": "lecture, talk"
+  },
+  {
+    "id": "n3-v-0872",
+    "word": "効果",
+    "reading": "こうか",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "effect",
+      "effectiveness",
+      "efficacy"
+    ],
+    "hint": "effect, result"
+  },
+  {
+    "id": "n3-v-0873",
+    "word": "硬貨",
+    "reading": "こうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "coin"
+    ],
+    "hint": "coin"
+  },
+  {
+    "id": "n3-v-0874",
+    "word": "高価",
+    "reading": "こうか",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "highly priced",
+      "expensive",
+      "valuable"
+    ],
+    "hint": "high price"
+  },
+  {
+    "id": "n3-v-0875",
+    "word": "豪華",
+    "reading": "ごうか",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "extravagant",
+      "lavish",
+      "opulent"
+    ],
+    "hint": "luxurious, gorgeous, extravagance"
+  },
+  {
+    "id": "n3-v-0876",
+    "word": "合格",
+    "reading": "ごうかく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "passing (an exam)",
+      "pass",
+      "success"
+    ],
+    "hint": "success, passing (e.g., exam)"
+  },
+  {
+    "id": "n3-v-0877",
+    "word": "交換",
+    "reading": "こうかん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exchange",
+      "interchange",
+      "switching"
+    ],
+    "hint": "exchange, swap"
+  },
+  {
+    "id": "n3-v-0878",
+    "word": "航空",
+    "reading": "こうくう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aviation",
+      "flying"
+    ],
+    "hint": "aviation, flying"
+  },
+  {
+    "id": "n3-v-0879",
+    "word": "光景",
+    "reading": "こうけい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scene",
+      "spectacle",
+      "sight"
+    ],
+    "hint": "scene, spectacle"
+  },
+  {
+    "id": "n3-v-0880",
+    "word": "合計",
+    "reading": "ごうけい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sum total",
+      "total amount"
+    ],
+    "hint": "sum total, total amount"
+  },
+  {
+    "id": "n3-v-0881",
+    "word": "攻撃",
+    "reading": "こうげき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "attack",
+      "assault",
+      "raid"
+    ],
+    "hint": "attack, strike, offensive"
+  },
+  {
+    "id": "n3-v-0882",
+    "word": "貢献",
+    "reading": "こうけん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "contribution (furthering a goal or cause)",
+      "services (to a cause)"
+    ],
+    "hint": "contribution, services"
+  },
+  {
+    "id": "n3-v-0883",
+    "word": "広告",
+    "reading": "こうこく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "advertisement",
+      "advertising"
+    ],
+    "hint": "advertisement"
+  },
+  {
+    "id": "n3-v-0884",
+    "word": "交際",
+    "reading": "こうさい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "company",
+      "friendship",
+      "association"
+    ],
+    "hint": "friendship, association, acquaintance"
+  },
+  {
+    "id": "n3-v-0885",
+    "word": "校舎",
+    "reading": "こうしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "school building",
+      "schoolhouse"
+    ],
+    "hint": "school building"
+  },
+  {
+    "id": "n3-v-0886",
+    "word": "後者",
+    "reading": "こうしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the latter",
+      "the second"
+    ],
+    "hint": "the latter"
+  },
+  {
+    "id": "n3-v-0887",
+    "word": "工場",
+    "reading": "こうば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "factory",
+      "plant",
+      "mill"
+    ],
+    "hint": "factory, plant"
+  },
+  {
+    "id": "n3-v-0888",
+    "word": "公正",
+    "reading": "こうせい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "justice",
+      "fairness",
+      "impartiality"
+    ],
+    "hint": "justice, fairness, impartiality"
+  },
+  {
+    "id": "n3-v-0889",
+    "word": "構成",
+    "reading": "こうせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "composition",
+      "construction",
+      "formation"
+    ],
+    "hint": "organization, composition"
+  },
+  {
+    "id": "n3-v-0890",
+    "word": "高速",
+    "reading": "こうそく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "high-speed",
+      "rapid",
+      "express"
+    ],
+    "hint": "high speed, high gear"
+  },
+  {
+    "id": "n3-v-0891",
+    "word": "行動",
+    "reading": "こうどう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "action",
+      "conduct",
+      "behaviour"
+    ],
+    "hint": "action, conduct, behavior"
+  },
+  {
+    "id": "n3-v-0892",
+    "word": "強盗",
+    "reading": "ごうとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "robbery",
+      "burglary"
+    ],
+    "hint": "robbery, burglary"
+  },
+  {
+    "id": "n3-v-0893",
+    "word": "後輩",
+    "reading": "こうはい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "junior (at work, school, etc.)",
+      "younger people",
+      "younger student"
+    ],
+    "hint": "junior members of a group"
+  },
+  {
+    "id": "n3-v-0894",
+    "word": "幸福",
+    "reading": "こうふく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "happiness",
+      "well-being",
+      "joy"
+    ],
+    "hint": "happiness, blessedness"
+  },
+  {
+    "id": "n3-v-0895",
+    "word": "公平",
+    "reading": "こうへい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fairness",
+      "impartiality",
+      "justice"
+    ],
+    "hint": "fairness, impartial, justice"
+  },
+  {
+    "id": "n3-v-0896",
+    "word": "候補",
+    "reading": "こうほ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "candidacy",
+      "candidature",
+      "nomination"
+    ],
+    "hint": "candidacy"
+  },
+  {
+    "id": "n3-v-0897",
+    "word": "考慮",
+    "reading": "こうりょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "consideration",
+      "taking into account"
+    ],
+    "hint": "consideration, taking into account"
+  },
+  {
+    "id": "n3-v-0898",
+    "word": "越える",
+    "reading": "こえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to cross over",
+      "to cross",
+      "to pass through"
+    ],
+    "hint": "to exceed, to cross over, to cross"
+  },
+  {
+    "id": "n3-v-0899",
+    "word": "超える",
+    "reading": "こえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to cross over",
+      "to cross",
+      "to pass through"
+    ],
+    "hint": "to exceed, to cross over, to cross"
+  },
+  {
+    "id": "n3-v-0900",
+    "word": "コーチ",
+    "reading": "コーチ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "coach"
+    ],
+    "hint": "coach"
+  }
+]

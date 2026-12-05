@@ -1,0 +1,847 @@
+[
+  {
+    "id": "n2-v-0001",
+    "word": "〜位",
+    "reading": "い",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "rank",
+      "place (e.g. first place)",
+      "decimal place"
+    ],
+    "hint": "~th place"
+  },
+  {
+    "id": "n2-v-0002",
+    "word": "〜いち",
+    "reading": "いち",
+    "pos": [
+      "num",
+      "adj-no",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "one",
+      "1",
+      "best"
+    ],
+    "hint": "No. 1 ~ (in)"
+  },
+  {
+    "id": "n2-v-0003",
+    "word": "〜園",
+    "reading": "えん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "garden",
+      "orchard",
+      "park"
+    ],
+    "hint": "~ garden (especially man made)"
+  },
+  {
+    "id": "n2-v-0004",
+    "word": "〜おしまい",
+    "reading": "おしまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the end",
+      "closing",
+      "being done for"
+    ],
+    "hint": "end up ~"
+  },
+  {
+    "id": "n2-v-0005",
+    "word": "〜日",
+    "reading": "か",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for days"
+    ],
+    "hint": "counter for days"
+  },
+  {
+    "id": "n2-v-0006",
+    "word": "〜下",
+    "reading": "か",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "under (influence, control, conditions, etc. of)",
+      "during (war, occupation, etc.)"
+    ],
+    "hint": "under ~"
+  },
+  {
+    "id": "n2-v-0007",
+    "word": "〜化",
+    "reading": "か",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "change to ...",
+      "becoming ...",
+      "making into ..."
+    ],
+    "hint": "action of making something"
+  },
+  {
+    "id": "n2-v-0008",
+    "word": "〜科",
+    "reading": "か",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "course (of study)",
+      "branch of study",
+      "specialization"
+    ],
+    "hint": "family, group, course"
+  },
+  {
+    "id": "n2-v-0009",
+    "word": "〜歌",
+    "reading": "か",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "acceptable",
+      "satisfactory",
+      "allowed"
+    ],
+    "hint": "song of ~"
+  },
+  {
+    "id": "n2-v-0010",
+    "word": "〜画",
+    "reading": "が",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "picture",
+      "drawing",
+      "painting"
+    ],
+    "hint": "picture, painting"
+  },
+  {
+    "id": "n2-v-0011",
+    "word": "〜外",
+    "reading": "がい",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "outside ...",
+      "beyond ...",
+      "not included in ..."
+    ],
+    "hint": "out of ~; foreign ~, outside ~"
+  },
+  {
+    "id": "n2-v-0012",
+    "word": "〜がたい",
+    "reading": "がたい",
+    "alt": [
+      "〜難い"
+    ],
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "very difficult to ...",
+      "nearly impossible to ..."
+    ],
+    "hint": "hard (difficult) to do ~"
+  },
+  {
+    "id": "n2-v-0013",
+    "word": "〜がち",
+    "reading": "がち",
+    "pos": [
+      "adj-na",
+      "suf"
+    ],
+    "en": [
+      "apt to (do)",
+      "liable to",
+      "prone to"
+    ],
+    "hint": "tend to do ~"
+  },
+  {
+    "id": "n2-v-0014",
+    "word": "〜刊",
+    "reading": "かん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "publication",
+      "edition (e.g. morning, evening, special)",
+      "published in (year)"
+    ],
+    "hint": "~ issued (magazine, newspaper)"
+  },
+  {
+    "id": "n2-v-0015",
+    "word": "〜間",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "among",
+      "between",
+      "inter-"
+    ],
+    "hint": "between, during"
+  },
+  {
+    "id": "n2-v-0016",
+    "word": "〜巻",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "volume (of book)",
+      "reel (of film)"
+    ],
+    "hint": "volume"
+  },
+  {
+    "id": "n2-v-0017",
+    "word": "〜館",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "(large) building",
+      "public building",
+      "hall"
+    ],
+    "hint": "~ hall, ~ building"
+  },
+  {
+    "id": "n2-v-0018",
+    "word": "〜感",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "feeling",
+      "sensation",
+      "emotion"
+    ],
+    "hint": "feeling, sense, impression"
+  },
+  {
+    "id": "n2-v-0019",
+    "word": "〜期",
+    "reading": "き",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "period",
+      "time"
+    ],
+    "hint": "~age, ~period"
+  },
+  {
+    "id": "n2-v-0020",
+    "word": "〜器",
+    "reading": "き",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "device",
+      "instrument"
+    ],
+    "hint": "device, equipment"
+  },
+  {
+    "id": "n2-v-0021",
+    "word": "〜機",
+    "reading": "き",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "machine"
+    ],
+    "hint": "machine"
+  },
+  {
+    "id": "n2-v-0022",
+    "word": "〜気味",
+    "reading": "ぎみ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "-like",
+      "-looking",
+      "-looked"
+    ],
+    "hint": "slightly ~"
+  },
+  {
+    "id": "n2-v-0023",
+    "word": "〜教",
+    "reading": "きょう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "-ism (religion)"
+    ],
+    "hint": "religion"
+  },
+  {
+    "id": "n2-v-0024",
+    "word": "〜行",
+    "reading": "ぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "line (of text)",
+      "row",
+      "verse"
+    ],
+    "hint": "line, row"
+  },
+  {
+    "id": "n2-v-0025",
+    "word": "〜業",
+    "reading": "ぎょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "work",
+      "business",
+      "company"
+    ],
+    "hint": "type of business"
+  },
+  {
+    "id": "n2-v-0026",
+    "word": "〜きる",
+    "reading": "きる",
+    "pos": [
+      "v5",
+      "suf"
+    ],
+    "en": [
+      "to do completely",
+      "to finish doing",
+      "to be completely ...",
+      "to be totally ..."
+    ],
+    "hint": "nevertheless, to carry through"
+  },
+  {
+    "id": "n2-v-0027",
+    "word": "〜家",
+    "reading": "け",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "house",
+      "family"
+    ],
+    "hint": "~'s family, the house of ~"
+  },
+  {
+    "id": "n2-v-0028",
+    "word": "〜形",
+    "reading": "けい",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "form"
+    ],
+    "hint": "shape of ~"
+  },
+  {
+    "id": "n2-v-0029",
+    "word": "〜系",
+    "reading": "けい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "system",
+      "lineage",
+      "group"
+    ],
+    "hint": "~ system, ~ lineage, ~ group"
+  },
+  {
+    "id": "n2-v-0030",
+    "word": "〜圏",
+    "reading": "けん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "sphere",
+      "circle",
+      "range"
+    ],
+    "hint": "bloc, sphere, area"
+  },
+  {
+    "id": "n2-v-0031",
+    "word": "〜校",
+    "reading": "こう",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "school"
+    ],
+    "hint": "counter for school"
+  },
+  {
+    "id": "n2-v-0032",
+    "word": "〜港",
+    "reading": "こう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "harbour"
+    ],
+    "hint": "~ port"
+  },
+  {
+    "id": "n2-v-0033",
+    "word": "〜号",
+    "reading": "ごう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "suffix attached to names of ships, trains, airplanes, etc."
+    ],
+    "hint": "counter for magazine; the name of ship"
+  },
+  {
+    "id": "n2-v-0034",
+    "word": "〜国",
+    "reading": "こく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "period of time (usu. a period of approx. two hours corresponding to one of the signs of the Chinese zodiac)"
+    ],
+    "hint": "nation of ~"
+  },
+  {
+    "id": "n2-v-0035",
+    "word": "〜ごと",
+    "reading": "ごと",
+    "alt": [
+      "〜毎"
+    ],
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "each",
+      "every"
+    ],
+    "hint": "every ~, each ~"
+  },
+  {
+    "id": "n2-v-0036",
+    "word": "〜山",
+    "reading": "さん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mt.",
+      "Mount",
+      "temple"
+    ],
+    "hint": "the name of mountain"
+  },
+  {
+    "id": "n2-v-0037",
+    "word": "〜産",
+    "reading": "さん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "product of",
+      "produced in",
+      "-grown"
+    ],
+    "hint": "made in ~"
+  },
+  {
+    "id": "n2-v-0038",
+    "word": "〜史",
+    "reading": "し",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "history"
+    ],
+    "hint": "history of ~"
+  },
+  {
+    "id": "n2-v-0039",
+    "word": "〜紙",
+    "reading": "し",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "newspaper",
+      "paper"
+    ],
+    "hint": "newspaper, type of paper"
+  },
+  {
+    "id": "n2-v-0040",
+    "word": "〜寺",
+    "reading": "じ",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for temples"
+    ],
+    "hint": "the name of temple"
+  },
+  {
+    "id": "n2-v-0041",
+    "word": "〜時間目",
+    "reading": "じかんめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "period (e.g. class)"
+    ],
+    "hint": "~th hour, ~th period"
+  },
+  {
+    "id": "n2-v-0042",
+    "word": "〜室",
+    "reading": "しつ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "room"
+    ],
+    "hint": "counter for room"
+  },
+  {
+    "id": "n2-v-0043",
+    "word": "〜日",
+    "reading": "じつ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "nth day (of the month)"
+    ],
+    "hint": "day"
+  },
+  {
+    "id": "n2-v-0044",
+    "word": "〜車",
+    "reading": "しゃ",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "car",
+      "vehicle",
+      "van",
+      "(train) car"
+    ],
+    "hint": "~ car"
+  },
+  {
+    "id": "n2-v-0045",
+    "word": "〜者",
+    "reading": "しゃ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "person",
+      "-er"
+    ],
+    "hint": "person"
+  },
+  {
+    "id": "n2-v-0046",
+    "word": "〜社",
+    "reading": "しゃ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for companies, shrines, etc."
+    ],
+    "hint": "counter for company"
+  },
+  {
+    "id": "n2-v-0047",
+    "word": "〜手",
+    "reading": "しゅ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "people",
+      "folk",
+      "clique"
+    ],
+    "hint": "~ player, person who does ~"
+  },
+  {
+    "id": "n2-v-0048",
+    "word": "〜酒",
+    "reading": "しゅ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "alcohol",
+      "(alcoholic) drink",
+      "liqueur"
+    ],
+    "hint": "kind of alcohol"
+  },
+  {
+    "id": "n2-v-0049",
+    "word": "〜集",
+    "reading": "しゅう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "collection",
+      "compilation"
+    ],
+    "hint": "collection of ~"
+  },
+  {
+    "id": "n2-v-0050",
+    "word": "〜所",
+    "reading": "しょ",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for places (offices, facilities, stations)"
+    ],
+    "hint": "place"
+  },
+  {
+    "id": "n2-v-0051",
+    "word": "〜所",
+    "reading": "じょ",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for places (offices, facilities, stations)"
+    ],
+    "hint": "place"
+  },
+  {
+    "id": "n2-v-0052",
+    "word": "〜女",
+    "reading": "じょ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "woman",
+      "girl",
+      "daughter"
+    ],
+    "hint": "count for sisters; things done by women"
+  },
+  {
+    "id": "n2-v-0053",
+    "word": "〜省",
+    "reading": "しょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "ministry",
+      "department",
+      "province (of China)"
+    ],
+    "hint": "kind of ministry; economizing ~"
+  },
+  {
+    "id": "n2-v-0054",
+    "word": "〜商",
+    "reading": "しょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business",
+      "merchant",
+      "dealer"
+    ],
+    "hint": "merchant, business"
+  },
+  {
+    "id": "n2-v-0055",
+    "word": "〜勝",
+    "reading": "しょう",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for wins"
+    ],
+    "hint": "count for victory"
+  },
+  {
+    "id": "n2-v-0056",
+    "word": "〜条",
+    "reading": "じょう",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "article (in a document)",
+      "clause",
+      "section",
+      "counter for lines, stripes, streaks, rays, etc."
+    ],
+    "hint": "counter for article"
+  },
+  {
+    "id": "n2-v-0057",
+    "word": "〜場",
+    "reading": "じょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "place",
+      "spot",
+      "grounds"
+    ],
+    "hint": "kind of field, ground"
+  },
+  {
+    "id": "n2-v-0058",
+    "word": "〜畳",
+    "reading": "じょう",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "tatami mat (esp. as a measure of room size, either 1.82 sqm or 1.54 sqm)"
+    ],
+    "hint": "count for tatami, mat"
+  },
+  {
+    "id": "n2-v-0059",
+    "word": "〜色",
+    "reading": "しょく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "color",
+      "colour",
+      "colouring"
+    ],
+    "hint": "kind of color"
+  },
+  {
+    "id": "n2-v-0060",
+    "word": "〜すぎる",
+    "reading": "すぎる",
+    "alt": [
+      "〜過ぎる"
+    ],
+    "pos": [
+      "v1",
+      "suf"
+    ],
+    "en": [
+      "to be excessive",
+      "to be too much",
+      "to be too ..."
+    ],
+    "hint": "too much ~"
+  }
+]

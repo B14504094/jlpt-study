@@ -1,0 +1,848 @@
+[
+  {
+    "id": "n2-v-0901",
+    "word": "すっきり",
+    "reading": "すっきり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "shapely",
+      "neatly",
+      "refinedly"
+    ],
+    "hint": "shapely, clear, neat"
+  },
+  {
+    "id": "n2-v-0902",
+    "word": "ステージ",
+    "reading": "ステージ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stage (platform)",
+      "performance",
+      "show"
+    ],
+    "hint": "stage; performance"
+  },
+  {
+    "id": "n2-v-0903",
+    "word": "ストッキング",
+    "reading": "ストッキング",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stockings"
+    ],
+    "hint": "stockings"
+  },
+  {
+    "id": "n2-v-0904",
+    "word": "ストップ",
+    "reading": "ストップ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "stop"
+    ],
+    "hint": "stop"
+  },
+  {
+    "id": "n2-v-0905",
+    "word": "素直",
+    "reading": "すなお",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "obedient",
+      "meek",
+      "docile"
+    ],
+    "hint": "obedient, meek, docile"
+  },
+  {
+    "id": "n2-v-0906",
+    "word": "頭脳",
+    "reading": "ずのう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head",
+      "brains"
+    ],
+    "hint": "head, brains, intellect"
+  },
+  {
+    "id": "n2-v-0907",
+    "word": "スピーカー",
+    "reading": "スピーカー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "speaker"
+    ],
+    "hint": "speaker"
+  },
+  {
+    "id": "n2-v-0908",
+    "word": "図表",
+    "reading": "ずひょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "chart",
+      "diagram",
+      "graph"
+    ],
+    "hint": "chart, diagram, graph"
+  },
+  {
+    "id": "n2-v-0909",
+    "word": "スマート",
+    "reading": "スマート",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "smart (clothing, etc.)",
+      "stylish"
+    ],
+    "hint": "smart, stylish, slim"
+  },
+  {
+    "id": "n2-v-0910",
+    "word": "住まい",
+    "reading": "すまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dwelling",
+      "house",
+      "residence"
+    ],
+    "hint": "dwelling, house"
+  },
+  {
+    "id": "n2-v-0911",
+    "word": "すまない",
+    "reading": "すまない",
+    "pos": [
+      "adj-i",
+      "int"
+    ],
+    "en": [
+      "sorry",
+      "remorseful",
+      "apologetic",
+      "excuse me"
+    ],
+    "hint": "sorry (phrase)"
+  },
+  {
+    "id": "n2-v-0912",
+    "word": "相撲",
+    "reading": "すもう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sumo (wrestling)"
+    ],
+    "hint": "sumo wrestling"
+  },
+  {
+    "id": "n2-v-0913",
+    "word": "スライド",
+    "reading": "スライド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slide (for projection)",
+      "transparency",
+      "(microscope) slide"
+    ],
+    "hint": "slide"
+  },
+  {
+    "id": "n2-v-0914",
+    "word": "ずらす",
+    "reading": "ずらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to move (an appointment, meeting, etc.)",
+      "to bring forward",
+      "to put back"
+    ],
+    "hint": "to put off, to delay"
+  },
+  {
+    "id": "n2-v-0915",
+    "word": "ずらり",
+    "reading": "ずらり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "in a row",
+      "in a line"
+    ],
+    "hint": "in a line, in a row"
+  },
+  {
+    "id": "n2-v-0916",
+    "word": "スリッパ",
+    "reading": "スリッパ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slipper",
+      "slippers"
+    ],
+    "hint": "slippers"
+  },
+  {
+    "id": "n2-v-0917",
+    "word": "ずるい",
+    "reading": "ずるい",
+    "alt": [
+      "狡い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sly",
+      "cunning",
+      "sneaky"
+    ],
+    "hint": "sly, cunning"
+  },
+  {
+    "id": "n2-v-0918",
+    "word": "寸法",
+    "reading": "すんぽう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "measurement",
+      "size",
+      "extent"
+    ],
+    "hint": "measurement, size, dimension"
+  },
+  {
+    "id": "n2-v-0919",
+    "word": "税関",
+    "reading": "ぜいかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "customs",
+      "customs house"
+    ],
+    "hint": "customs"
+  },
+  {
+    "id": "n2-v-0920",
+    "word": "製作",
+    "reading": "せいさく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "manufacture",
+      "production"
+    ],
+    "hint": "manufacture, production"
+  },
+  {
+    "id": "n2-v-0921",
+    "word": "制作",
+    "reading": "せいさく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "work (film, book)"
+    ],
+    "hint": "work (e.g., film, book)"
+  },
+  {
+    "id": "n2-v-0922",
+    "word": "清書",
+    "reading": "せいしょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "fair copy",
+      "clean copy"
+    ],
+    "hint": "clean copy"
+  },
+  {
+    "id": "n2-v-0923",
+    "word": "青少年",
+    "reading": "せいしょうねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "young people (ages 12 to 25)",
+      "youth",
+      "the younger generation"
+    ],
+    "hint": "youth, young person"
+  },
+  {
+    "id": "n2-v-0924",
+    "word": "整数",
+    "reading": "せいすう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "integer"
+    ],
+    "hint": "integer"
+  },
+  {
+    "id": "n2-v-0925",
+    "word": "清掃",
+    "reading": "せいそう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cleaning",
+      "clean-up",
+      "garbage collection"
+    ],
+    "hint": "cleaning"
+  },
+  {
+    "id": "n2-v-0926",
+    "word": "生存",
+    "reading": "せいぞん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "existence",
+      "being",
+      "life"
+    ],
+    "hint": "existence, being, survival"
+  },
+  {
+    "id": "n2-v-0927",
+    "word": "政党",
+    "reading": "せいとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "political party"
+    ],
+    "hint": "(member of) political party"
+  },
+  {
+    "id": "n2-v-0928",
+    "word": "性能",
+    "reading": "せいのう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ability",
+      "performance",
+      "efficiency"
+    ],
+    "hint": "ability, capability"
+  },
+  {
+    "id": "n2-v-0929",
+    "word": "整備",
+    "reading": "せいび",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "maintenance",
+      "servicing"
+    ],
+    "hint": "maintenance, overhaul"
+  },
+  {
+    "id": "n2-v-0930",
+    "word": "成分",
+    "reading": "せいぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ingredient",
+      "component",
+      "composition"
+    ],
+    "hint": "ingredient, component, composition"
+  },
+  {
+    "id": "n2-v-0931",
+    "word": "性別",
+    "reading": "せいべつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(distinction of) sex",
+      "gender"
+    ],
+    "hint": "sex, gender"
+  },
+  {
+    "id": "n2-v-0932",
+    "word": "正方形",
+    "reading": "せいほうけい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "square"
+    ],
+    "hint": "square"
+  },
+  {
+    "id": "n2-v-0933",
+    "word": "正門",
+    "reading": "せいもん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "main gate",
+      "main entrance"
+    ],
+    "hint": "main gate, main entrance"
+  },
+  {
+    "id": "n2-v-0934",
+    "word": "成立",
+    "reading": "せいりつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "formation",
+      "establishment",
+      "materialization"
+    ],
+    "hint": "formation, establishment, completion"
+  },
+  {
+    "id": "n2-v-0935",
+    "word": "西暦",
+    "reading": "せいれき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Common Era",
+      "CE",
+      "Christian Era"
+    ],
+    "hint": "Christian Era, after (Christ’s) death (A.D.)"
+  },
+  {
+    "id": "n2-v-0936",
+    "word": "背負う",
+    "reading": "せおう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to carry on one's back",
+      "to be burdened with",
+      "to take responsibility for"
+    ],
+    "hint": "to be burdened with; to carry on (one's) back or shoulder(s)"
+  },
+  {
+    "id": "n2-v-0937",
+    "word": "赤道",
+    "reading": "せきどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "equator"
+    ],
+    "hint": "equator"
+  },
+  {
+    "id": "n2-v-0938",
+    "word": "せっかく",
+    "reading": "せっかく",
+    "alt": [
+      "折角"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "with trouble",
+      "at great pains"
+    ],
+    "hint": "with trouble, at great pains, long-awaited"
+  },
+  {
+    "id": "n2-v-0939",
+    "word": "接近",
+    "reading": "せっきん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "getting closer",
+      "drawing nearer",
+      "approaching"
+    ],
+    "hint": "getting closer, drawing nearer, approaching"
+  },
+  {
+    "id": "n2-v-0940",
+    "word": "接する",
+    "reading": "せっする",
+    "pos": [
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "to receive (e.g. visitor)",
+      "to attend to",
+      "to serve"
+    ],
+    "hint": "to attend to (someone); to associate with"
+  },
+  {
+    "id": "n2-v-0941",
+    "word": "せっせと",
+    "reading": "せっせと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "diligently",
+      "assiduously",
+      "industriously"
+    ],
+    "hint": "busily, away"
+  },
+  {
+    "id": "n2-v-0942",
+    "word": "接続",
+    "reading": "せつぞく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "connection",
+      "attachment",
+      "union"
+    ],
+    "hint": "connection, union, join, link; changing trains"
+  },
+  {
+    "id": "n2-v-0943",
+    "word": "瀬戸物",
+    "reading": "せともの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "earthenware",
+      "porcelain",
+      "china"
+    ],
+    "hint": "earthenware, crockery, china"
+  },
+  {
+    "id": "n2-v-0944",
+    "word": "ぜひとも",
+    "reading": "ぜひとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by all means",
+      "at all costs",
+      "absolutely"
+    ],
+    "hint": "by all means (with sense of not taking 'no' for an answer)"
+  },
+  {
+    "id": "n2-v-0945",
+    "word": "迫る",
+    "reading": "せまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to approach",
+      "to draw near",
+      "to be imminent"
+    ],
+    "hint": "to draw near, to press"
+  },
+  {
+    "id": "n2-v-0946",
+    "word": "ゼミ",
+    "reading": "ゼミ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seminar"
+    ],
+    "hint": "seminar"
+  },
+  {
+    "id": "n2-v-0947",
+    "word": "せめて",
+    "reading": "せめて",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at least",
+      "at most",
+      "(even) just"
+    ],
+    "hint": "at least"
+  },
+  {
+    "id": "n2-v-0948",
+    "word": "セメント",
+    "reading": "セメント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cement"
+    ],
+    "hint": "cement"
+  },
+  {
+    "id": "n2-v-0949",
+    "word": "せりふ",
+    "reading": "せりふ",
+    "alt": [
+      "台詞"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "comment",
+      "remark",
+      "phrase"
+    ],
+    "hint": "speech, words, one's lines, remarks"
+  },
+  {
+    "id": "n2-v-0950",
+    "word": "栓",
+    "reading": "せん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stopper",
+      "cork",
+      "plug"
+    ],
+    "hint": "stopper, cork, stopcock"
+  },
+  {
+    "id": "n2-v-0951",
+    "word": "前後",
+    "reading": "ぜんご",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "front and rear",
+      "front and back",
+      "before and behind"
+    ],
+    "hint": "front and back, before and after"
+  },
+  {
+    "id": "n2-v-0952",
+    "word": "全集",
+    "reading": "ぜんしゅう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "complete works",
+      "complete collection",
+      "complete series"
+    ],
+    "hint": "complete works"
+  },
+  {
+    "id": "n2-v-0953",
+    "word": "扇子",
+    "reading": "せんす",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "folding fan"
+    ],
+    "hint": "folding fan"
+  },
+  {
+    "id": "n2-v-0954",
+    "word": "専制",
+    "reading": "せんせい",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no"
+    ],
+    "en": [
+      "despotism",
+      "autocracy"
+    ],
+    "hint": "despotism, autocracy"
+  },
+  {
+    "id": "n2-v-0955",
+    "word": "先々月",
+    "reading": "せんせんげつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "month before last"
+    ],
+    "hint": "month before last"
+  },
+  {
+    "id": "n2-v-0956",
+    "word": "先々週",
+    "reading": "せんせんしゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "week before last"
+    ],
+    "hint": "2 weeks before"
+  },
+  {
+    "id": "n2-v-0957",
+    "word": "先祖",
+    "reading": "せんぞ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ancestor",
+      "forefather",
+      "foremother"
+    ],
+    "hint": "ancestor"
+  },
+  {
+    "id": "n2-v-0958",
+    "word": "先端",
+    "reading": "せんたん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pointed end",
+      "tip",
+      "point"
+    ],
+    "hint": "pointed end, tip"
+  },
+  {
+    "id": "n2-v-0959",
+    "word": "センチ",
+    "reading": "センチ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "centimeter",
+      "centimetre"
+    ],
+    "hint": "centimeter"
+  },
+  {
+    "id": "n2-v-0960",
+    "word": "先頭",
+    "reading": "せんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head (of a line, group, etc.)",
+      "front",
+      "lead"
+    ],
+    "hint": "head, lead, vanguard"
+  }
+]

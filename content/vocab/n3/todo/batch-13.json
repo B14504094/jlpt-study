@@ -1,0 +1,883 @@
+[
+  {
+    "id": "n3-v-0721",
+    "word": "義務",
+    "reading": "ぎむ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "duty",
+      "obligation",
+      "responsibility"
+    ],
+    "hint": "duty, obligation, responsibility"
+  },
+  {
+    "id": "n3-v-0722",
+    "word": "疑問",
+    "reading": "ぎもん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "doubt",
+      "question",
+      "suspicion"
+    ],
+    "hint": "question, problem, doubt"
+  },
+  {
+    "id": "n3-v-0723",
+    "word": "逆",
+    "reading": "ぎゃく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "reverse",
+      "opposite"
+    ],
+    "hint": "reverse, opposite"
+  },
+  {
+    "id": "n3-v-0724",
+    "word": "キャプテン",
+    "reading": "キャプテン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "captain"
+    ],
+    "hint": "captain"
+  },
+  {
+    "id": "n3-v-0725",
+    "word": "キャンプ",
+    "reading": "キャンプ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "camp",
+      "camping",
+      "camp (for refugees, prisoners, etc.)"
+    ],
+    "hint": "camp"
+  },
+  {
+    "id": "n3-v-0726",
+    "word": "旧",
+    "reading": "きゅう",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "old",
+      "former",
+      "ex-"
+    ],
+    "hint": "ex-"
+  },
+  {
+    "id": "n3-v-0727",
+    "word": "級",
+    "reading": "きゅう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "class",
+      "grade",
+      "rank"
+    ],
+    "hint": "class, grade, rank"
+  },
+  {
+    "id": "n3-v-0728",
+    "word": "球",
+    "reading": "きゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sphere",
+      "globe",
+      "ball"
+    ],
+    "hint": "globe, sphere, ball"
+  },
+  {
+    "id": "n3-v-0729",
+    "word": "休暇",
+    "reading": "きゅうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "holiday",
+      "vacation",
+      "day off"
+    ],
+    "hint": "vacation, holiday, day off"
+  },
+  {
+    "id": "n3-v-0730",
+    "word": "休憩",
+    "reading": "きゅうけい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "rest",
+      "break",
+      "recess"
+    ],
+    "hint": "rest, break, intermission"
+  },
+  {
+    "id": "n3-v-0731",
+    "word": "急激",
+    "reading": "きゅうげき",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "sudden",
+      "abrupt",
+      "rapid"
+    ],
+    "hint": "sudden, precipitous, radical"
+  },
+  {
+    "id": "n3-v-0732",
+    "word": "吸収",
+    "reading": "きゅうしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "absorption",
+      "suction",
+      "attraction"
+    ],
+    "hint": "absorption, suction"
+  },
+  {
+    "id": "n3-v-0733",
+    "word": "救助",
+    "reading": "きゅうじょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "relief",
+      "aid",
+      "rescue"
+    ],
+    "hint": "relief, aid, rescue"
+  },
+  {
+    "id": "n3-v-0734",
+    "word": "急速",
+    "reading": "きゅうそく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "rapid (e.g. progress)"
+    ],
+    "hint": "rapid (e.g., progress)"
+  },
+  {
+    "id": "n3-v-0735",
+    "word": "休息",
+    "reading": "きゅうそく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "rest",
+      "relief",
+      "relaxation"
+    ],
+    "hint": "rest, relief, relaxation"
+  },
+  {
+    "id": "n3-v-0736",
+    "word": "急に",
+    "reading": "きゅうに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "suddenly",
+      "abruptly",
+      "unexpectedly"
+    ],
+    "hint": "suddenly"
+  },
+  {
+    "id": "n3-v-0737",
+    "word": "給料",
+    "reading": "きゅうりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "salary",
+      "wages",
+      "pay"
+    ],
+    "hint": "salary, wages"
+  },
+  {
+    "id": "n3-v-0738",
+    "word": "器用",
+    "reading": "きよう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "skillful",
+      "skilful",
+      "adroit"
+    ],
+    "hint": "skillful, handy"
+  },
+  {
+    "id": "n3-v-0739",
+    "word": "教科書",
+    "reading": "きょうかしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "textbook",
+      "coursebook",
+      "schoolbook"
+    ],
+    "hint": "textbook"
+  },
+  {
+    "id": "n3-v-0740",
+    "word": "競技",
+    "reading": "きょうぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "game",
+      "match",
+      "contest"
+    ],
+    "hint": "game, match, contest"
+  },
+  {
+    "id": "n3-v-0741",
+    "word": "行儀",
+    "reading": "ぎょうぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "manners",
+      "behavior",
+      "behaviour"
+    ],
+    "hint": "manners"
+  },
+  {
+    "id": "n3-v-0742",
+    "word": "供給",
+    "reading": "きょうきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "supply",
+      "provision",
+      "service"
+    ],
+    "hint": "supply, provision"
+  },
+  {
+    "id": "n3-v-0743",
+    "word": "教授",
+    "reading": "きょうじゅ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "teaching",
+      "instruction"
+    ],
+    "hint": "teaching, instruction; professor"
+  },
+  {
+    "id": "n3-v-0744",
+    "word": "強調",
+    "reading": "きょうちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "emphasis",
+      "stress",
+      "highlighting"
+    ],
+    "hint": "emphasis, stress, stressed point"
+  },
+  {
+    "id": "n3-v-0745",
+    "word": "共通",
+    "reading": "きょうつう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "common",
+      "shared",
+      "mutual"
+    ],
+    "hint": "commonness, mutual"
+  },
+  {
+    "id": "n3-v-0746",
+    "word": "共同",
+    "reading": "きょうどう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no",
+      "pref"
+    ],
+    "en": [
+      "cooperation",
+      "collaboration",
+      "association"
+    ],
+    "hint": "cooperation, association, collaboration"
+  },
+  {
+    "id": "n3-v-0747",
+    "word": "恐怖",
+    "reading": "きょうふ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "fear",
+      "dread",
+      "dismay"
+    ],
+    "hint": "fear, terror"
+  },
+  {
+    "id": "n3-v-0748",
+    "word": "協力",
+    "reading": "きょうりょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "cooperation",
+      "collaboration",
+      "help"
+    ],
+    "hint": "cooperation, collaboration"
+  },
+  {
+    "id": "n3-v-0749",
+    "word": "強力",
+    "reading": "きょうりょく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "powerful",
+      "strong"
+    ],
+    "hint": "powerful, strong"
+  },
+  {
+    "id": "n3-v-0750",
+    "word": "許可",
+    "reading": "きょか",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "permission",
+      "approval",
+      "authorization"
+    ],
+    "hint": "permission, approval"
+  },
+  {
+    "id": "n3-v-0751",
+    "word": "局",
+    "reading": "きょく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "office (e.g. post, telephone)",
+      "broadcasting station (e.g. television, radio)",
+      "channel"
+    ],
+    "hint": "office, bureau, station(TV, radio)"
+  },
+  {
+    "id": "n3-v-0752",
+    "word": "巨大",
+    "reading": "きょだい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "huge",
+      "gigantic",
+      "enormous"
+    ],
+    "hint": "huge, gigantic, enormous"
+  },
+  {
+    "id": "n3-v-0753",
+    "word": "嫌う",
+    "reading": "きらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hate",
+      "to dislike",
+      "to loathe"
+    ],
+    "hint": "to hate, to dislike, to loathe"
+  },
+  {
+    "id": "n3-v-0754",
+    "word": "霧",
+    "reading": "きり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fog",
+      "mist"
+    ],
+    "hint": "fog, mist"
+  },
+  {
+    "id": "n3-v-0755",
+    "word": "切れ",
+    "reading": "きれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "piece",
+      "slice",
+      "strip",
+      "cloth"
+    ],
+    "hint": "cloth, piece, cut"
+  },
+  {
+    "id": "n3-v-0756",
+    "word": "切れる",
+    "reading": "きれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be broken off (e.g. of a relationship)",
+      "to break up",
+      "to have severed ties",
+      "to cut well"
+    ],
+    "hint": "to cut well, to be sharp; to break (off)"
+  },
+  {
+    "id": "n3-v-0757",
+    "word": "記録",
+    "reading": "きろく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "record",
+      "document",
+      "minutes"
+    ],
+    "hint": "record, minutes, document"
+  },
+  {
+    "id": "n3-v-0758",
+    "word": "議論",
+    "reading": "ぎろん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "argument",
+      "discussion",
+      "dispute"
+    ],
+    "hint": "argument, discussion, dispute"
+  },
+  {
+    "id": "n3-v-0759",
+    "word": "金",
+    "reading": "きん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gold (metal)",
+      "money",
+      "gold coin"
+    ],
+    "hint": "gold, metal; money"
+  },
+  {
+    "id": "n3-v-0760",
+    "word": "銀",
+    "reading": "ぎん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "silver (Ag)",
+      "silver (color)"
+    ],
+    "hint": "silver"
+  },
+  {
+    "id": "n3-v-0761",
+    "word": "禁煙",
+    "reading": "きんえん",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "No Smoking",
+      "Smoking Prohibited"
+    ],
+    "hint": "No Smoking"
+  },
+  {
+    "id": "n3-v-0762",
+    "word": "金額",
+    "reading": "きんがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "amount of money",
+      "sum"
+    ],
+    "hint": "amount of money"
+  },
+  {
+    "id": "n3-v-0763",
+    "word": "金庫",
+    "reading": "きんこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "safe",
+      "strongbox",
+      "cashbox"
+    ],
+    "hint": "safe, vault"
+  },
+  {
+    "id": "n3-v-0764",
+    "word": "禁止",
+    "reading": "きんし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "prohibition",
+      "inhibition",
+      "ban"
+    ],
+    "hint": "prohibition, ban"
+  },
+  {
+    "id": "n3-v-0765",
+    "word": "金銭",
+    "reading": "きんせん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "money",
+      "cash"
+    ],
+    "hint": "money, cash"
+  },
+  {
+    "id": "n3-v-0766",
+    "word": "金属",
+    "reading": "きんぞく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "metal"
+    ],
+    "hint": "metal"
+  },
+  {
+    "id": "n3-v-0767",
+    "word": "近代",
+    "reading": "きんだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "present day",
+      "modern times",
+      "recent times"
+    ],
+    "hint": "modern times"
+  },
+  {
+    "id": "n3-v-0768",
+    "word": "緊張",
+    "reading": "きんちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "tension",
+      "strain",
+      "nervousness"
+    ],
+    "hint": "tension, mental strain, nervousness"
+  },
+  {
+    "id": "n3-v-0769",
+    "word": "筋肉",
+    "reading": "きんにく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "muscle"
+    ],
+    "hint": "muscle, sinews"
+  },
+  {
+    "id": "n3-v-0770",
+    "word": "金融",
+    "reading": "きんゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "finance",
+      "financing",
+      "credit transacting"
+    ],
+    "hint": "finance, money and banking"
+  },
+  {
+    "id": "n3-v-0771",
+    "word": "句",
+    "reading": "く",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "section (i.e. of text)",
+      "sentence",
+      "passage"
+    ],
+    "hint": "phrase"
+  },
+  {
+    "id": "n3-v-0772",
+    "word": "食う",
+    "reading": "くう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to eat",
+      "to encroach on",
+      "to eat into"
+    ],
+    "hint": "(male) (vulg.) to eat"
+  },
+  {
+    "id": "n3-v-0773",
+    "word": "偶然",
+    "reading": "ぐうぜん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by chance",
+      "unexpectedly",
+      "accidentally"
+    ],
+    "hint": "(by) chance, unexpectedly"
+  },
+  {
+    "id": "n3-v-0774",
+    "word": "臭い",
+    "reading": "くさい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "stinking",
+      "smelly",
+      "smelling of"
+    ],
+    "hint": "stinky, smelly, bad-smelling"
+  },
+  {
+    "id": "n3-v-0775",
+    "word": "鎖",
+    "reading": "くさり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chain",
+      "chains"
+    ],
+    "hint": "chain"
+  },
+  {
+    "id": "n3-v-0776",
+    "word": "腐る",
+    "reading": "くさる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to rot",
+      "to go bad",
+      "to decay"
+    ],
+    "hint": "to rot, to go bad"
+  },
+  {
+    "id": "n3-v-0777",
+    "word": "癖",
+    "reading": "くせ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "habit (usu. a bad one)",
+      "tendency"
+    ],
+    "hint": "a habit (often a bad habit), peculiarity"
+  },
+  {
+    "id": "n3-v-0778",
+    "word": "管",
+    "reading": "くだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pipe",
+      "tube"
+    ],
+    "hint": "pipe, tube"
+  },
+  {
+    "id": "n3-v-0779",
+    "word": "具体",
+    "reading": "ぐたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "concreteness",
+      "embodiment"
+    ],
+    "hint": "concrete, tangible, material"
+  },
+  {
+    "id": "n3-v-0780",
+    "word": "下り",
+    "reading": "くだり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "down-train",
+      "train heading toward the ending point of its route",
+      "down-slope",
+      "downward going"
+    ],
+    "hint": "down-train (going away from Tokyo)"
+  }
+]

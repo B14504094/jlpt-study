@@ -1,0 +1,885 @@
+[
+  {
+    "id": "n3-v-0661",
+    "word": "環境",
+    "reading": "かんきょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "environment",
+      "surroundings",
+      "circumstances"
+    ],
+    "hint": "environment, circumstance"
+  },
+  {
+    "id": "n3-v-0662",
+    "word": "歓迎",
+    "reading": "かんげい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "welcome",
+      "(warm) reception"
+    ],
+    "hint": "welcome, reception"
+  },
+  {
+    "id": "n3-v-0663",
+    "word": "観光",
+    "reading": "かんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sightseeing",
+      "tourism"
+    ],
+    "hint": "sightseeing"
+  },
+  {
+    "id": "n3-v-0664",
+    "word": "観察",
+    "reading": "かんさつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "observation",
+      "survey",
+      "watching"
+    ],
+    "hint": "observation, survey"
+  },
+  {
+    "id": "n3-v-0665",
+    "word": "感じ",
+    "reading": "かんじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feeling",
+      "sense",
+      "impression"
+    ],
+    "hint": "feeling, sense, impression"
+  },
+  {
+    "id": "n3-v-0666",
+    "word": "感謝",
+    "reading": "かんしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "thanks",
+      "gratitude",
+      "appreciation"
+    ],
+    "hint": "thanks, gratitude"
+  },
+  {
+    "id": "n3-v-0667",
+    "word": "患者",
+    "reading": "かんじゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "patient"
+    ],
+    "hint": "patient"
+  },
+  {
+    "id": "n3-v-0668",
+    "word": "勘定",
+    "reading": "かんじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "calculation",
+      "computation",
+      "counting"
+    ],
+    "hint": "calculation, counting, consideration"
+  },
+  {
+    "id": "n3-v-0669",
+    "word": "感情",
+    "reading": "かんじょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "emotion",
+      "feeling",
+      "feelings"
+    ],
+    "hint": "emotion(s), feeling(s), sentiment"
+  },
+  {
+    "id": "n3-v-0670",
+    "word": "感じる",
+    "reading": "かんじる",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to feel",
+      "to sense",
+      "to experience"
+    ],
+    "hint": "to feel, to sense"
+  },
+  {
+    "id": "n3-v-0671",
+    "word": "感心",
+    "reading": "かんしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "admiration",
+      "being impressed"
+    ],
+    "hint": "admiration"
+  },
+  {
+    "id": "n3-v-0672",
+    "word": "関心",
+    "reading": "かんしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "concern",
+      "interest"
+    ],
+    "hint": "concern, interest"
+  },
+  {
+    "id": "n3-v-0673",
+    "word": "関する",
+    "reading": "かんする",
+    "pos": [
+      "vs"
+    ],
+    "en": [
+      "to concern",
+      "to be related"
+    ],
+    "hint": "to concern, to be related"
+  },
+  {
+    "id": "n3-v-0674",
+    "word": "完成",
+    "reading": "かんせい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "completion",
+      "perfection",
+      "accomplishment"
+    ],
+    "hint": "complete, completion; perfection"
+  },
+  {
+    "id": "n3-v-0675",
+    "word": "完全",
+    "reading": "かんぜん",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "perfect",
+      "complete"
+    ],
+    "hint": "perfection, completeness"
+  },
+  {
+    "id": "n3-v-0676",
+    "word": "乾燥",
+    "reading": "かんそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "dryness",
+      "aridity",
+      "drying (e.g. clothes)"
+    ],
+    "hint": "dry, arid, dehydrated"
+  },
+  {
+    "id": "n3-v-0677",
+    "word": "感想",
+    "reading": "かんそう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "impressions",
+      "thoughts",
+      "feelings"
+    ],
+    "hint": "(one's) impressions, (one's) thoughts"
+  },
+  {
+    "id": "n3-v-0678",
+    "word": "感動",
+    "reading": "かんどう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "being deeply moved emotionally",
+      "excitement",
+      "passion"
+    ],
+    "hint": "being deeply moved, excitement"
+  },
+  {
+    "id": "n3-v-0679",
+    "word": "監督",
+    "reading": "かんとく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "supervision",
+      "control",
+      "superintendence"
+    ],
+    "hint": "supervision, control, (movie) director"
+  },
+  {
+    "id": "n3-v-0680",
+    "word": "管理",
+    "reading": "かんり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "control",
+      "management (e.g. of a business)"
+    ],
+    "hint": "control, management (e.g., of a business)"
+  },
+  {
+    "id": "n3-v-0681",
+    "word": "完了",
+    "reading": "かんりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "completion",
+      "conclusion"
+    ],
+    "hint": "completion, conclusion"
+  },
+  {
+    "id": "n3-v-0682",
+    "word": "関連",
+    "reading": "かんれん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "relation",
+      "connection",
+      "relevance"
+    ],
+    "hint": "relation, connection, relevance"
+  },
+  {
+    "id": "n3-v-0683",
+    "word": "議員",
+    "reading": "ぎいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "member of an assembly",
+      "member of the Diet",
+      "member of parliament"
+    ],
+    "hint": "member of the Diet, congress, or parliament"
+  },
+  {
+    "id": "n3-v-0684",
+    "word": "記憶",
+    "reading": "きおく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "memory",
+      "recollection",
+      "remembrance"
+    ],
+    "hint": "memory, recollection, remembrance"
+  },
+  {
+    "id": "n3-v-0685",
+    "word": "気温",
+    "reading": "きおん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(air) temperature"
+    ],
+    "hint": "temperature (weather - not used for things)"
+  },
+  {
+    "id": "n3-v-0686",
+    "word": "機械",
+    "reading": "きかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "machine",
+      "mechanism"
+    ],
+    "hint": "machine, machinery"
+  },
+  {
+    "id": "n3-v-0687",
+    "word": "器械",
+    "reading": "きかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "instrument",
+      "appliance",
+      "apparatus"
+    ],
+    "hint": "instrument"
+  },
+  {
+    "id": "n3-v-0688",
+    "word": "議会",
+    "reading": "ぎかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "congress",
+      "parliament",
+      "diet"
+    ],
+    "hint": "Diet, congress, parliament"
+  },
+  {
+    "id": "n3-v-0689",
+    "word": "期間",
+    "reading": "きかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "period",
+      "term",
+      "interval"
+    ],
+    "hint": "period, term"
+  },
+  {
+    "id": "n3-v-0690",
+    "word": "機関",
+    "reading": "きかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "agency",
+      "organisation",
+      "organization"
+    ],
+    "hint": "engine; institution, organization"
+  },
+  {
+    "id": "n3-v-0691",
+    "word": "企業",
+    "reading": "きぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "enterprise",
+      "business",
+      "company"
+    ],
+    "hint": "industry, business, undertaking"
+  },
+  {
+    "id": "n3-v-0692",
+    "word": "効く",
+    "reading": "きく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be effective",
+      "to take effect",
+      "to be good (for)"
+    ],
+    "hint": "to be effective"
+  },
+  {
+    "id": "n3-v-0693",
+    "word": "期限",
+    "reading": "きげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "term",
+      "period",
+      "time frame",
+      "time limit"
+    ],
+    "hint": "deadline, term"
+  },
+  {
+    "id": "n3-v-0694",
+    "word": "機嫌",
+    "reading": "きげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "humour",
+      "humor",
+      "temper"
+    ],
+    "hint": "humor, temper, mood"
+  },
+  {
+    "id": "n3-v-0695",
+    "word": "気候",
+    "reading": "きこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "climate"
+    ],
+    "hint": "climate"
+  },
+  {
+    "id": "n3-v-0696",
+    "word": "岸",
+    "reading": "きし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bank",
+      "coast",
+      "shore"
+    ],
+    "hint": "bank, coast, shore"
+  },
+  {
+    "id": "n3-v-0697",
+    "word": "生地",
+    "reading": "きじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cloth",
+      "fabric",
+      "material",
+      "dough"
+    ],
+    "hint": "fabric; dough"
+  },
+  {
+    "id": "n3-v-0698",
+    "word": "記事",
+    "reading": "きじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "article",
+      "news story",
+      "report"
+    ],
+    "hint": "article, news story"
+  },
+  {
+    "id": "n3-v-0699",
+    "word": "技師",
+    "reading": "ぎし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "engineer",
+      "technical officer"
+    ],
+    "hint": "engineer, technician"
+  },
+  {
+    "id": "n3-v-0700",
+    "word": "記者",
+    "reading": "きしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reporter",
+      "journalist"
+    ],
+    "hint": "reporter"
+  },
+  {
+    "id": "n3-v-0701",
+    "word": "傷",
+    "reading": "きず",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wound",
+      "injury",
+      "cut"
+    ],
+    "hint": "wound, injury, hurt"
+  },
+  {
+    "id": "n3-v-0702",
+    "word": "期待",
+    "reading": "きたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "expectation",
+      "anticipation",
+      "hope"
+    ],
+    "hint": "expectation, anticipation, hope"
+  },
+  {
+    "id": "n3-v-0703",
+    "word": "気体",
+    "reading": "きたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gas",
+      "vapour",
+      "vapor"
+    ],
+    "hint": "vapor, gas"
+  },
+  {
+    "id": "n3-v-0704",
+    "word": "帰宅",
+    "reading": "きたく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "returning home",
+      "going home",
+      "coming home"
+    ],
+    "hint": "returning home"
+  },
+  {
+    "id": "n3-v-0705",
+    "word": "貴重",
+    "reading": "きちょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "precious",
+      "valuable"
+    ],
+    "hint": "precious, valuable"
+  },
+  {
+    "id": "n3-v-0706",
+    "word": "議長",
+    "reading": "ぎちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chair",
+      "chairman",
+      "chairperson"
+    ],
+    "hint": "chairman"
+  },
+  {
+    "id": "n3-v-0707",
+    "word": "きちんと",
+    "reading": "きちんと",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "properly",
+      "accurately",
+      "exactly"
+    ],
+    "hint": "precisely, accurately"
+  },
+  {
+    "id": "n3-v-0708",
+    "word": "きつい",
+    "reading": "きつい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "(too) tight",
+      "constricting",
+      "close"
+    ],
+    "hint": "tight, close, intense"
+  },
+  {
+    "id": "n3-v-0709",
+    "word": "気付く",
+    "reading": "きづく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to notice",
+      "to realize",
+      "to realise"
+    ],
+    "hint": "to notice, to recognize, to become aware of"
+  },
+  {
+    "id": "n3-v-0710",
+    "word": "気に入る",
+    "reading": "きにいる",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "en": [
+      "to like",
+      "to be pleased with",
+      "to be delighted with"
+    ],
+    "hint": "to like, to be please"
+  },
+  {
+    "id": "n3-v-0711",
+    "word": "記入",
+    "reading": "きにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "entry (in a form, register, diary, etc.)",
+      "filling in",
+      "filling out"
+    ],
+    "hint": "entry, filling in of forms"
+  },
+  {
+    "id": "n3-v-0712",
+    "word": "記念",
+    "reading": "きねん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "commemoration",
+      "celebration",
+      "remembrance"
+    ],
+    "hint": "commemoration, memory"
+  },
+  {
+    "id": "n3-v-0713",
+    "word": "機能",
+    "reading": "きのう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "function",
+      "facility",
+      "faculty"
+    ],
+    "hint": "function, faculty"
+  },
+  {
+    "id": "n3-v-0714",
+    "word": "気の毒",
+    "reading": "きのどく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "pitiful",
+      "unfortunate",
+      "poor"
+    ],
+    "hint": "pitiful, a pity"
+  },
+  {
+    "id": "n3-v-0715",
+    "word": "寄付",
+    "reading": "きふ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "contribution",
+      "donation"
+    ],
+    "hint": "contribution, donation"
+  },
+  {
+    "id": "n3-v-0716",
+    "word": "希望",
+    "reading": "きぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "hope",
+      "wish",
+      "aspiration"
+    ],
+    "hint": "hope, wish, aspiration"
+  },
+  {
+    "id": "n3-v-0717",
+    "word": "基本",
+    "reading": "きほん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "basics",
+      "fundamentals",
+      "basis"
+    ],
+    "hint": "basic, basis"
+  },
+  {
+    "id": "n3-v-0718",
+    "word": "決まり",
+    "reading": "きまり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "settlement",
+      "conclusion",
+      "end"
+    ],
+    "hint": "settlement, conclusion, rule"
+  },
+  {
+    "id": "n3-v-0719",
+    "word": "気味",
+    "reading": "きみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sensation",
+      "feeling"
+    ],
+    "hint": "-like, -looking, -looked"
+  },
+  {
+    "id": "n3-v-0720",
+    "word": "奇妙",
+    "reading": "きみょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "strange",
+      "odd",
+      "peculiar"
+    ],
+    "hint": "strange, queer, curious"
+  }
+]

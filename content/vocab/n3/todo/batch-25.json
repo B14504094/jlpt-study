@@ -1,0 +1,878 @@
+[
+  {
+    "id": "n3-v-1441",
+    "word": "地位",
+    "reading": "ちい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(social) position",
+      "status",
+      "standing"
+    ],
+    "hint": "(social) position, status"
+  },
+  {
+    "id": "n3-v-1442",
+    "word": "地域",
+    "reading": "ちいき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "area",
+      "region",
+      "district"
+    ],
+    "hint": "area, region"
+  },
+  {
+    "id": "n3-v-1443",
+    "word": "チーズ",
+    "reading": "チーズ",
+    "pos": [
+      "n",
+      "int"
+    ],
+    "en": [
+      "cheese",
+      "cheese (said when taking a photograph)"
+    ],
+    "hint": "cheese"
+  },
+  {
+    "id": "n3-v-1444",
+    "word": "チーム",
+    "reading": "チーム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "team"
+    ],
+    "hint": "team"
+  },
+  {
+    "id": "n3-v-1445",
+    "word": "知恵",
+    "reading": "ちえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wisdom",
+      "wit",
+      "sagacity"
+    ],
+    "hint": "wisdom, wit, intelligence"
+  },
+  {
+    "id": "n3-v-1446",
+    "word": "地下",
+    "reading": "ちか",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "underground",
+      "below the ground",
+      "underground (activities, movement, etc.)",
+      "secret"
+    ],
+    "hint": "basement, underground"
+  },
+  {
+    "id": "n3-v-1447",
+    "word": "違い",
+    "reading": "ちがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "difference",
+      "distinction",
+      "discrepancy"
+    ],
+    "hint": "difference, discrepancy"
+  },
+  {
+    "id": "n3-v-1448",
+    "word": "違いない",
+    "reading": "ちがいない",
+    "pos": [
+      "adj-i",
+      "exp"
+    ],
+    "en": [
+      "sure",
+      "no mistaking it",
+      "for certain"
+    ],
+    "hint": "(phrase) sure, no mistaking it, for certain"
+  },
+  {
+    "id": "n3-v-1449",
+    "word": "近頃",
+    "reading": "ちかごろ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "lately",
+      "recently",
+      "nowadays"
+    ],
+    "hint": "lately, recently, nowadays"
+  },
+  {
+    "id": "n3-v-1450",
+    "word": "地球",
+    "reading": "ちきゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Earth",
+      "the globe"
+    ],
+    "hint": "the earth"
+  },
+  {
+    "id": "n3-v-1451",
+    "word": "地区",
+    "reading": "ちく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "district",
+      "area",
+      "zone"
+    ],
+    "hint": "district, section"
+  },
+  {
+    "id": "n3-v-1452",
+    "word": "遅刻",
+    "reading": "ちこく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "lateness",
+      "tardiness",
+      "arriving late"
+    ],
+    "hint": "lateness, late coming"
+  },
+  {
+    "id": "n3-v-1453",
+    "word": "知事",
+    "reading": "ちじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prefectural governor"
+    ],
+    "hint": "prefectural governor"
+  },
+  {
+    "id": "n3-v-1454",
+    "word": "知識",
+    "reading": "ちしき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knowledge",
+      "information"
+    ],
+    "hint": "knowledge, information"
+  },
+  {
+    "id": "n3-v-1455",
+    "word": "父親",
+    "reading": "ちちおや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "father"
+    ],
+    "hint": "father"
+  },
+  {
+    "id": "n3-v-1456",
+    "word": "知能",
+    "reading": "ちのう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "intelligence",
+      "intellect",
+      "brains"
+    ],
+    "hint": "intelligence, brains"
+  },
+  {
+    "id": "n3-v-1457",
+    "word": "地平線",
+    "reading": "ちへいせん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "horizon (related to land)"
+    ],
+    "hint": "horizon"
+  },
+  {
+    "id": "n3-v-1458",
+    "word": "地方",
+    "reading": "ちほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "district",
+      "region",
+      "area"
+    ],
+    "hint": "area, locality, region"
+  },
+  {
+    "id": "n3-v-1459",
+    "word": "茶",
+    "reading": "ちゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tea",
+      "tea plant (Camellia sinensis)"
+    ],
+    "hint": "tea"
+  },
+  {
+    "id": "n3-v-1460",
+    "word": "チャンス",
+    "reading": "チャンス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chance",
+      "opportunity"
+    ],
+    "hint": "chance, opportunity"
+  },
+  {
+    "id": "n3-v-1461",
+    "word": "ちゃんと",
+    "reading": "ちゃんと",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "perfectly",
+      "properly",
+      "exactly"
+    ],
+    "hint": "perfectly, properly, exactly"
+  },
+  {
+    "id": "n3-v-1462",
+    "word": "注",
+    "reading": "ちゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "annotation",
+      "explanatory note",
+      "comment"
+    ],
+    "hint": "annotation, explanatory note"
+  },
+  {
+    "id": "n3-v-1463",
+    "word": "中央",
+    "reading": "ちゅうおう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "centre",
+      "center",
+      "middle"
+    ],
+    "hint": "central, center, middle"
+  },
+  {
+    "id": "n3-v-1464",
+    "word": "中学",
+    "reading": "ちゅうがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "junior high school",
+      "middle school",
+      "lower secondary school"
+    ],
+    "hint": "middle school, junior high school"
+  },
+  {
+    "id": "n3-v-1465",
+    "word": "中古",
+    "reading": "ちゅうこ",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "used",
+      "second-hand",
+      "old"
+    ],
+    "hint": "used, second-hand"
+  },
+  {
+    "id": "n3-v-1466",
+    "word": "中止",
+    "reading": "ちゅうし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "interruption",
+      "discontinuance",
+      "suspension"
+    ],
+    "hint": "suspension, stoppage, discontinuance"
+  },
+  {
+    "id": "n3-v-1467",
+    "word": "駐車",
+    "reading": "ちゅうしゃ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "parking (a vehicle)"
+    ],
+    "hint": "parking (e.g., car)"
+  },
+  {
+    "id": "n3-v-1468",
+    "word": "昼食",
+    "reading": "ちゅうしょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lunch",
+      "midday meal"
+    ],
+    "hint": "lunch (same as 昼ご飯 (ひるごはん))"
+  },
+  {
+    "id": "n3-v-1469",
+    "word": "中心",
+    "reading": "ちゅうしん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "center",
+      "centre",
+      "middle"
+    ],
+    "hint": "center, core"
+  },
+  {
+    "id": "n3-v-1470",
+    "word": "注目",
+    "reading": "ちゅうもく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "notice",
+      "attention",
+      "observation"
+    ],
+    "hint": "notice, attention, observation"
+  },
+  {
+    "id": "n3-v-1471",
+    "word": "注文",
+    "reading": "ちゅうもん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "order (for an item)",
+      "request",
+      "demand"
+    ],
+    "hint": "order, request"
+  },
+  {
+    "id": "n3-v-1472",
+    "word": "長期",
+    "reading": "ちょうき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "long-term"
+    ],
+    "hint": "long time period"
+  },
+  {
+    "id": "n3-v-1473",
+    "word": "調査",
+    "reading": "ちょうさ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "investigation",
+      "examination",
+      "inquiry"
+    ],
+    "hint": "survey; investigation"
+  },
+  {
+    "id": "n3-v-1474",
+    "word": "調子",
+    "reading": "ちょうし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tune",
+      "tone",
+      "key",
+      "condition"
+    ],
+    "hint": "condition, state, tune, tone"
+  },
+  {
+    "id": "n3-v-1475",
+    "word": "頂上",
+    "reading": "ちょうじょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "top",
+      "summit",
+      "peak"
+    ],
+    "hint": "top, summit, peak"
+  },
+  {
+    "id": "n3-v-1476",
+    "word": "ちょうだい",
+    "reading": "ちょうだい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "receiving",
+      "getting",
+      "accepting"
+    ],
+    "hint": "-- colloquial form of ください; typically used by children or women --"
+  },
+  {
+    "id": "n3-v-1477",
+    "word": "貯金",
+    "reading": "ちょきん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "putting money aside",
+      "savings",
+      "deposit (e.g. in a bank)"
+    ],
+    "hint": "(bank) savings"
+  },
+  {
+    "id": "n3-v-1478",
+    "word": "直接",
+    "reading": "ちょくせつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "direct",
+      "immediate",
+      "personal"
+    ],
+    "hint": "direct, immediate, firsthand"
+  },
+  {
+    "id": "n3-v-1479",
+    "word": "著者",
+    "reading": "ちょしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "author (usu. of a particular book)",
+      "writer"
+    ],
+    "hint": "author, writer"
+  },
+  {
+    "id": "n3-v-1480",
+    "word": "散らす",
+    "reading": "ちらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to disperse",
+      "to distribute",
+      "to spread"
+    ],
+    "hint": "to scatter, to disperse, to distribute"
+  },
+  {
+    "id": "n3-v-1481",
+    "word": "散る",
+    "reading": "ちる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to fall (e.g. blossoms, leaves)"
+    ],
+    "hint": "to fall, to scatter (e.g., blossoms)"
+  },
+  {
+    "id": "n3-v-1482",
+    "word": "ついに",
+    "reading": "ついに",
+    "alt": [
+      "遂に"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "finally",
+      "in the end",
+      "at last"
+    ],
+    "hint": "finally, at last"
+  },
+  {
+    "id": "n3-v-1483",
+    "word": "通過",
+    "reading": "つうか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "passing through (a tunnel, station, town, etc.)",
+      "passing by (e.g. of a typhoon)",
+      "transit",
+      "passage (of a bill, e.g. through parliament)"
+    ],
+    "hint": "passage through, passing"
+  },
+  {
+    "id": "n3-v-1484",
+    "word": "通貨",
+    "reading": "つうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "currency"
+    ],
+    "hint": "currency"
+  },
+  {
+    "id": "n3-v-1485",
+    "word": "通学",
+    "reading": "つうがく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "commuting to school",
+      "school commute"
+    ],
+    "hint": "commuting to school"
+  },
+  {
+    "id": "n3-v-1486",
+    "word": "通勤",
+    "reading": "つうきん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "commuting to work"
+    ],
+    "hint": "commuting to work"
+  },
+  {
+    "id": "n3-v-1487",
+    "word": "通行",
+    "reading": "つうこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "passage (of people or vehicles)",
+      "passing (through)",
+      "traffic"
+    ],
+    "hint": "passage, passing"
+  },
+  {
+    "id": "n3-v-1488",
+    "word": "通じる",
+    "reading": "つうじる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be open (to traffic)",
+      "to lead (to)",
+      "to connect (to)"
+    ],
+    "hint": "to run to, to lead to, to communicate"
+  },
+  {
+    "id": "n3-v-1489",
+    "word": "通信",
+    "reading": "つうしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "correspondence",
+      "communication",
+      "transmission"
+    ],
+    "hint": "correspondence, communications"
+  },
+  {
+    "id": "n3-v-1490",
+    "word": "通訳",
+    "reading": "つうやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "interpretation (i.e. oral translation)",
+      "interpreter"
+    ],
+    "hint": "interpretation; interpreter"
+  },
+  {
+    "id": "n3-v-1491",
+    "word": "捕まる",
+    "reading": "つかまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be caught",
+      "to be arrested"
+    ],
+    "hint": "to be arrested; to be caught"
+  },
+  {
+    "id": "n3-v-1492",
+    "word": "つかむ",
+    "reading": "つかむ",
+    "alt": [
+      "掴む"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to seize",
+      "to catch",
+      "to grasp"
+    ],
+    "hint": "to seize, to catch, to grasp"
+  },
+  {
+    "id": "n3-v-1493",
+    "word": "疲れ",
+    "reading": "つかれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tiredness",
+      "fatigue"
+    ],
+    "hint": "tiredness, fatigue"
+  },
+  {
+    "id": "n3-v-1494",
+    "word": "付き合い",
+    "reading": "つきあい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "association",
+      "socializing",
+      "socialising"
+    ],
+    "hint": "socialization; friendship; association"
+  },
+  {
+    "id": "n3-v-1495",
+    "word": "付合う",
+    "reading": "つきあう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to associate with",
+      "to keep company with",
+      "to get on with"
+    ],
+    "hint": "to associate with, to keep company with, to get on with"
+  },
+  {
+    "id": "n3-v-1496",
+    "word": "次々",
+    "reading": "つぎつぎ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "in succession",
+      "one by one"
+    ],
+    "hint": "in succession, one by one"
+  },
+  {
+    "id": "n3-v-1497",
+    "word": "付く",
+    "reading": "つく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be attached",
+      "to be connected with",
+      "to adhere"
+    ],
+    "hint": "to adjoin, to be attached, to adhere"
+  },
+  {
+    "id": "n3-v-1498",
+    "word": "就く",
+    "reading": "つく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to take (seat, position, course, office, etc.)",
+      "to assume",
+      "to be hired",
+      "to study (under teacher)"
+    ],
+    "hint": "to settle in (place), to take (seat position), to study (under teacher)"
+  },
+  {
+    "id": "n3-v-1499",
+    "word": "突く",
+    "reading": "つく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to poke",
+      "to prod",
+      "to push"
+    ],
+    "hint": "to thrust, to strike; to poke"
+  },
+  {
+    "id": "n3-v-1500",
+    "word": "次ぐ",
+    "reading": "つぐ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to follow",
+      "to come after",
+      "to come next (to)"
+    ],
+    "hint": "to rank next to, to come after"
+  }
+]

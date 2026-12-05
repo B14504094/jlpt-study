@@ -1,0 +1,880 @@
+[
+  {
+    "id": "n1-v-0661",
+    "word": "老いる",
+    "reading": "おいる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to age",
+      "to grow old"
+    ],
+    "hint": "to age, to grow old"
+  },
+  {
+    "id": "n1-v-0662",
+    "word": "応急",
+    "reading": "おうきゅう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "emergency fix",
+      "tentative measure",
+      "temporary solution"
+    ],
+    "hint": "emergency"
+  },
+  {
+    "id": "n1-v-0663",
+    "word": "黄金",
+    "reading": "おうごん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gold (Au)"
+    ],
+    "hint": "gold"
+  },
+  {
+    "id": "n1-v-0664",
+    "word": "往診",
+    "reading": "おうしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "doctor's visit",
+      "house call"
+    ],
+    "hint": "doctor's visit, house call"
+  },
+  {
+    "id": "n1-v-0665",
+    "word": "応募",
+    "reading": "おうぼ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "application",
+      "subscription",
+      "entry (competition, raffle, etc.)"
+    ],
+    "hint": "subscription, application"
+  },
+  {
+    "id": "n1-v-0666",
+    "word": "おおい",
+    "reading": "おおい",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "hey!",
+      "oi!",
+      "ahoy!"
+    ],
+    "hint": "hey"
+  },
+  {
+    "id": "n1-v-0667",
+    "word": "大方",
+    "reading": "おおかた",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "large part",
+      "greater part",
+      "majority",
+      "mostly"
+    ],
+    "hint": "almost all, majority"
+  },
+  {
+    "id": "n1-v-0668",
+    "word": "大柄",
+    "reading": "おおがら",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "large build",
+      "large pattern"
+    ],
+    "hint": "large build, large pattern"
+  },
+  {
+    "id": "n1-v-0669",
+    "word": "おおげさ",
+    "reading": "おおげさ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "exaggerated",
+      "overdone",
+      "overblown"
+    ],
+    "hint": "grandiose, exaggerated"
+  },
+  {
+    "id": "n1-v-0670",
+    "word": "大筋",
+    "reading": "おおすじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "outline",
+      "summary",
+      "gist"
+    ],
+    "hint": "outline, summary"
+  },
+  {
+    "id": "n1-v-0671",
+    "word": "大空",
+    "reading": "おおぞら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wide open sky",
+      "the blue",
+      "heavens"
+    ],
+    "hint": "heaven, the sky"
+  },
+  {
+    "id": "n1-v-0672",
+    "word": "オートマチック",
+    "reading": "オートマチック",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "automatic",
+      "automatic firearm"
+    ],
+    "hint": "automatic"
+  },
+  {
+    "id": "n1-v-0673",
+    "word": "大幅",
+    "reading": "おおはば",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "big",
+      "large",
+      "drastic"
+    ],
+    "hint": "full width, large scale, drastic"
+  },
+  {
+    "id": "n1-v-0674",
+    "word": "大まか",
+    "reading": "おおまか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "rough (estimate, outline, etc.)",
+      "broad",
+      "general"
+    ],
+    "hint": "rough, approximate"
+  },
+  {
+    "id": "n1-v-0675",
+    "word": "大水",
+    "reading": "おおみず",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "flood"
+    ],
+    "hint": "flood"
+  },
+  {
+    "id": "n1-v-0676",
+    "word": "公",
+    "reading": "おおやけ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "public (use, matter, forum, etc.)",
+      "common",
+      "being public knowledge",
+      "being out in the open"
+    ],
+    "hint": "public"
+  },
+  {
+    "id": "n1-v-0677",
+    "word": "犯す",
+    "reading": "おかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to commit (e.g. crime)",
+      "to perpetrate",
+      "to make (e.g. mistake)",
+      "to break (e.g. rule)"
+    ],
+    "hint": "to perpetrate, to violate"
+  },
+  {
+    "id": "n1-v-0678",
+    "word": "侵す",
+    "reading": "おかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to invade",
+      "to raid",
+      "to violate (airspace, etc.)"
+    ],
+    "hint": "to invade, to raid, to trespass"
+  },
+  {
+    "id": "n1-v-0679",
+    "word": "臆病",
+    "reading": "おくびょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cowardly",
+      "timid",
+      "easily frightened"
+    ],
+    "hint": "cowardice, timidity"
+  },
+  {
+    "id": "n1-v-0680",
+    "word": "遅らす",
+    "reading": "おくらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to delay",
+      "to postpone",
+      "to slow down"
+    ],
+    "hint": "to retard, to delay"
+  },
+  {
+    "id": "n1-v-0681",
+    "word": "厳か",
+    "reading": "おごそか",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "solemn (ceremony, atmosphere, etc.)",
+      "austere",
+      "grave"
+    ],
+    "hint": "majestic, dignified"
+  },
+  {
+    "id": "n1-v-0682",
+    "word": "行い",
+    "reading": "おこない",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "conduct",
+      "behavior",
+      "behaviour"
+    ],
+    "hint": "conduct, behavior, action"
+  },
+  {
+    "id": "n1-v-0683",
+    "word": "〜おごる",
+    "reading": "おごる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to treat (someone) to (something)",
+      "to give (someone) a treat",
+      "to buy (someone a meal, drink, etc.)"
+    ],
+    "hint": "to give (someone) a treat"
+  },
+  {
+    "id": "n1-v-0684",
+    "word": "収まる",
+    "reading": "おさまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to settle down (into)",
+      "to be installed (in one's rightful place)",
+      "to be returned (to one's original position)"
+    ],
+    "hint": "to settle into; to be obtained"
+  },
+  {
+    "id": "n1-v-0685",
+    "word": "納まる",
+    "reading": "おさまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to settle down (into)",
+      "to be installed (in one's rightful place)",
+      "to be returned (to one's original position)"
+    ],
+    "hint": "to settle into; to be obtained"
+  },
+  {
+    "id": "n1-v-0686",
+    "word": "治まる",
+    "reading": "おさまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to die down (storm, anger, conflict, etc.)",
+      "to calm down",
+      "to cool off"
+    ],
+    "hint": "to be at peace, to calm down"
+  },
+  {
+    "id": "n1-v-0687",
+    "word": "お産",
+    "reading": "おさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(giving) birth",
+      "childbirth",
+      "delivery"
+    ],
+    "hint": "(giving) birth"
+  },
+  {
+    "id": "n1-v-0688",
+    "word": "押し切る",
+    "reading": "おしきる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to overcome (opposition)",
+      "to push past",
+      "to force one's way"
+    ],
+    "hint": "to have one's own way"
+  },
+  {
+    "id": "n1-v-0689",
+    "word": "押し込む",
+    "reading": "おしこむ",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to push into",
+      "to cram into",
+      "to stuff into"
+    ],
+    "hint": "to push into, to crowd into"
+  },
+  {
+    "id": "n1-v-0690",
+    "word": "惜しむ",
+    "reading": "おしむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to spare",
+      "to grudge",
+      "to be sparing (with)"
+    ],
+    "hint": "to be frugal, to value, to regret"
+  },
+  {
+    "id": "n1-v-0691",
+    "word": "押し寄せる",
+    "reading": "おしよせる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to advance on",
+      "to close in",
+      "to march on"
+    ],
+    "hint": "to push aside, to advance on"
+  },
+  {
+    "id": "n1-v-0692",
+    "word": "おす",
+    "reading": "おす",
+    "alt": [
+      "雄"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "male (animal, plant)"
+    ],
+    "hint": "male (animal)"
+  },
+  {
+    "id": "n1-v-0693",
+    "word": "お世辞",
+    "reading": "おせじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flattery",
+      "compliment"
+    ],
+    "hint": "flattery, compliment"
+  },
+  {
+    "id": "n1-v-0694",
+    "word": "襲う",
+    "reading": "おそう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to attack",
+      "to assail",
+      "to make an assault"
+    ],
+    "hint": "to attack"
+  },
+  {
+    "id": "n1-v-0695",
+    "word": "遅くとも",
+    "reading": "おそくとも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at the latest"
+    ],
+    "hint": "at the latest"
+  },
+  {
+    "id": "n1-v-0696",
+    "word": "恐れ",
+    "reading": "おそれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fear",
+      "horror",
+      "anxiety"
+    ],
+    "hint": "fear, horror"
+  },
+  {
+    "id": "n1-v-0697",
+    "word": "恐れ入る",
+    "reading": "おそれいる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be sorry",
+      "to beg someone's pardon",
+      "to feel small"
+    ],
+    "hint": "to be filled with awe, to feel small"
+  },
+  {
+    "id": "n1-v-0698",
+    "word": "おだてる",
+    "reading": "おだてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to flatter",
+      "to soft-soap",
+      "to sweet talk"
+    ],
+    "hint": "to flatter"
+  },
+  {
+    "id": "n1-v-0699",
+    "word": "落ち込む",
+    "reading": "おちこむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to feel down",
+      "to feel sad",
+      "to be depressed"
+    ],
+    "hint": "to get depressed"
+  },
+  {
+    "id": "n1-v-0700",
+    "word": "落ち着き",
+    "reading": "おちつき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "calmness",
+      "composure",
+      "presence of mind"
+    ],
+    "hint": "calm, composure"
+  },
+  {
+    "id": "n1-v-0701",
+    "word": "落葉",
+    "reading": "おちば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fallen leaves",
+      "leaf litter",
+      "falling leaves"
+    ],
+    "hint": "fallen leaves"
+  },
+  {
+    "id": "n1-v-0702",
+    "word": "乙",
+    "reading": "おつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(the) second (party, rank, etc.)",
+      "B (grade)",
+      "the latter"
+    ],
+    "hint": "2nd in rank"
+  },
+  {
+    "id": "n1-v-0703",
+    "word": "お使い",
+    "reading": "おつかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "errand",
+      "mission",
+      "going on an errand",
+      "messenger"
+    ],
+    "hint": "errand"
+  },
+  {
+    "id": "n1-v-0704",
+    "word": "おっかない",
+    "reading": "おっかない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "frightening",
+      "scary"
+    ],
+    "hint": "frightening, scary"
+  },
+  {
+    "id": "n1-v-0705",
+    "word": "お手上げ",
+    "reading": "おてあげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "being done for",
+      "giving up",
+      "being in a hopeless situation"
+    ],
+    "hint": "given in, given up hope"
+  },
+  {
+    "id": "n1-v-0706",
+    "word": "おどおど",
+    "reading": "おどおど",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "timidly",
+      "nervously",
+      "hesitantly"
+    ],
+    "hint": "coweringly, hesitantly"
+  },
+  {
+    "id": "n1-v-0707",
+    "word": "脅す",
+    "reading": "おどす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to threaten",
+      "to menace",
+      "to frighten (into doing)"
+    ],
+    "hint": "to threaten, to menace"
+  },
+  {
+    "id": "n1-v-0708",
+    "word": "訪れる",
+    "reading": "おとずれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to visit",
+      "to call on"
+    ],
+    "hint": "to visit"
+  },
+  {
+    "id": "n1-v-0709",
+    "word": "お供",
+    "reading": "おとも",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "attendant",
+      "companion"
+    ],
+    "hint": "attendant, companion"
+  },
+  {
+    "id": "n1-v-0710",
+    "word": "衰える",
+    "reading": "おとろえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become weak",
+      "to decline",
+      "to wear"
+    ],
+    "hint": "to become weak, to decline"
+  },
+  {
+    "id": "n1-v-0711",
+    "word": "同い年",
+    "reading": "おないどし",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "the same age"
+    ],
+    "hint": "of the same age"
+  },
+  {
+    "id": "n1-v-0712",
+    "word": "おのずから",
+    "reading": "おのずから",
+    "alt": [
+      "自ずから"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "naturally",
+      "in due course",
+      "by itself"
+    ],
+    "hint": "naturally, as a matter of course"
+  },
+  {
+    "id": "n1-v-0713",
+    "word": "怯える",
+    "reading": "おびえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become frightened",
+      "to be frightened (of)",
+      "to be scared (of)"
+    ],
+    "hint": "to become frightened"
+  },
+  {
+    "id": "n1-v-0714",
+    "word": "おびただしい",
+    "reading": "おびただしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "large number",
+      "innumerable",
+      "great many"
+    ],
+    "hint": "abundantly, innumerably"
+  },
+  {
+    "id": "n1-v-0715",
+    "word": "脅かす",
+    "reading": "おびやかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to threaten (e.g. peace)",
+      "to jeopardize",
+      "to endanger"
+    ],
+    "hint": "to threaten, to coerce"
+  },
+  {
+    "id": "n1-v-0716",
+    "word": "帯びる",
+    "reading": "おびる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to wear (a sword, decoration, etc.)",
+      "to carry",
+      "to bear",
+      "to be entrusted with (a mission)"
+    ],
+    "hint": "to bear, to carry, to be entrusted"
+  },
+  {
+    "id": "n1-v-0717",
+    "word": "おふくろ",
+    "reading": "おふくろ",
+    "alt": [
+      "お袋"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's) mother"
+    ],
+    "hint": "mother"
+  },
+  {
+    "id": "n1-v-0718",
+    "word": "覚え",
+    "reading": "おぼえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "memory",
+      "sense",
+      "experience"
+    ],
+    "hint": "memory, sense, experience"
+  },
+  {
+    "id": "n1-v-0719",
+    "word": "おまけ",
+    "reading": "おまけ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "(giving a) discount",
+      "price reduction"
+    ],
+    "hint": "a discount; something additional"
+  },
+  {
+    "id": "n1-v-0720",
+    "word": "お宮",
+    "reading": "おみや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Shinto shrine"
+    ],
+    "hint": "Shinto shrine"
+  }
+]

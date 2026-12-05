@@ -1,0 +1,863 @@
+[
+  {
+    "id": "n3-v-1081",
+    "word": "役",
+    "reading": "やく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "role",
+      "assignment",
+      "responsibility",
+      "position (of responsibility)"
+    ],
+    "hint": "role, position"
+  },
+  {
+    "id": "n3-v-1082",
+    "word": "約",
+    "reading": "やく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "approximately",
+      "about"
+    ],
+    "hint": "approximately, about, some"
+  },
+  {
+    "id": "n3-v-1083",
+    "word": "訳",
+    "reading": "やく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "translation",
+      "version (e.g. \"English version\")"
+    ],
+    "hint": "translation"
+  },
+  {
+    "id": "n3-v-1084",
+    "word": "訳す",
+    "reading": "やくす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to translate",
+      "to interpret"
+    ],
+    "hint": "to translate"
+  },
+  {
+    "id": "n3-v-1085",
+    "word": "役割",
+    "reading": "やくわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "part",
+      "assigning (allotment of) parts",
+      "role"
+    ],
+    "hint": "assigning (allotment of) parts, role, duties"
+  },
+  {
+    "id": "n3-v-1086",
+    "word": "家賃",
+    "reading": "やちん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rent"
+    ],
+    "hint": "rent"
+  },
+  {
+    "id": "n3-v-1087",
+    "word": "厄介",
+    "reading": "やっかい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "trouble",
+      "burden",
+      "nuisance"
+    ],
+    "hint": "trouble, burden, care"
+  },
+  {
+    "id": "n3-v-1088",
+    "word": "宿",
+    "reading": "やど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lodging",
+      "inn",
+      "hotel"
+    ],
+    "hint": "inn, lodging"
+  },
+  {
+    "id": "n3-v-1089",
+    "word": "雇う",
+    "reading": "やとう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to employ",
+      "to hire",
+      "to take on"
+    ],
+    "hint": "to employ, to hire"
+  },
+  {
+    "id": "n3-v-1090",
+    "word": "屋根",
+    "reading": "やね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "roof"
+    ],
+    "hint": "roof"
+  },
+  {
+    "id": "n3-v-1091",
+    "word": "破る",
+    "reading": "やぶる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tear",
+      "to rip",
+      "to break",
+      "to defeat"
+    ],
+    "hint": "to tear; to violate; to defeat"
+  },
+  {
+    "id": "n3-v-1092",
+    "word": "破れる",
+    "reading": "やぶれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get torn",
+      "to tear",
+      "to rip"
+    ],
+    "hint": "to get torn, to wear out"
+  },
+  {
+    "id": "n3-v-1093",
+    "word": "辞める",
+    "reading": "やめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to resign",
+      "to retire",
+      "to quit"
+    ],
+    "hint": "to retire"
+  },
+  {
+    "id": "n3-v-1094",
+    "word": "やや",
+    "reading": "やや",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "a little",
+      "partially",
+      "somewhat"
+    ],
+    "hint": "a little, partially, somewhat"
+  },
+  {
+    "id": "n3-v-1095",
+    "word": "唯一",
+    "reading": "ゆいいつ",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "only",
+      "sole",
+      "unique"
+    ],
+    "hint": "only, sole, unique"
+  },
+  {
+    "id": "n3-v-1096",
+    "word": "勇気",
+    "reading": "ゆうき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "courage",
+      "bravery",
+      "valour"
+    ],
+    "hint": "courage, bravery, boldness"
+  },
+  {
+    "id": "n3-v-1097",
+    "word": "友好",
+    "reading": "ゆうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friendship"
+    ],
+    "hint": "friendship"
+  },
+  {
+    "id": "n3-v-1098",
+    "word": "有効",
+    "reading": "ゆうこう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "valid",
+      "effective"
+    ],
+    "hint": "valid, effectual"
+  },
+  {
+    "id": "n3-v-1099",
+    "word": "優秀",
+    "reading": "ゆうしゅう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "superior",
+      "excellent",
+      "brilliant"
+    ],
+    "hint": "superiority, excellence"
+  },
+  {
+    "id": "n3-v-1100",
+    "word": "優勝",
+    "reading": "ゆうしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "overall victory",
+      "championship",
+      "winning the title"
+    ],
+    "hint": "overall victory, championship"
+  },
+  {
+    "id": "n3-v-1101",
+    "word": "友情",
+    "reading": "ゆうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friendship",
+      "fellowship",
+      "camaraderie"
+    ],
+    "hint": "friendship, fellowship"
+  },
+  {
+    "id": "n3-v-1102",
+    "word": "友人",
+    "reading": "ゆうじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friend"
+    ],
+    "hint": "friend (formal)"
+  },
+  {
+    "id": "n3-v-1103",
+    "word": "有能",
+    "reading": "ゆうのう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "able",
+      "capable",
+      "competent"
+    ],
+    "hint": "able, capable, efficient"
+  },
+  {
+    "id": "n3-v-1104",
+    "word": "郵便",
+    "reading": "ゆうびん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mail service",
+      "postal service",
+      "mail"
+    ],
+    "hint": "mail, postal service"
+  },
+  {
+    "id": "n3-v-1105",
+    "word": "ユーモア",
+    "reading": "ユーモア",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "humor",
+      "humour",
+      "joke"
+    ],
+    "hint": "humor"
+  },
+  {
+    "id": "n3-v-1106",
+    "word": "有利",
+    "reading": "ゆうり",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "advantageous",
+      "favourable",
+      "better"
+    ],
+    "hint": "advantageous, better"
+  },
+  {
+    "id": "n3-v-1107",
+    "word": "床",
+    "reading": "ゆか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "floor"
+    ],
+    "hint": "floor"
+  },
+  {
+    "id": "n3-v-1108",
+    "word": "愉快",
+    "reading": "ゆかい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "pleasant",
+      "delightful",
+      "enjoyable"
+    ],
+    "hint": "pleasant, happy"
+  },
+  {
+    "id": "n3-v-1109",
+    "word": "譲る",
+    "reading": "ゆずる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hand over",
+      "to transfer",
+      "to turn over"
+    ],
+    "hint": "to turn over, to assign, to hand over"
+  },
+  {
+    "id": "n3-v-1110",
+    "word": "豊か",
+    "reading": "ゆたか",
+    "pos": [
+      "adj-na",
+      "suf"
+    ],
+    "en": [
+      "abundant",
+      "plentiful",
+      "rich"
+    ],
+    "hint": "abundant, wealthy, plentiful, rich"
+  },
+  {
+    "id": "n3-v-1111",
+    "word": "茹でる",
+    "reading": "ゆでる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to boil (something in hot water)"
+    ],
+    "hint": "to boil"
+  },
+  {
+    "id": "n3-v-1112",
+    "word": "許す",
+    "reading": "ゆるす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to permit",
+      "to allow",
+      "to approve"
+    ],
+    "hint": "to permit, to allow, to approve"
+  },
+  {
+    "id": "n3-v-1113",
+    "word": "夜",
+    "reading": "よ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "night",
+      "evening"
+    ],
+    "hint": "evening, night"
+  },
+  {
+    "id": "n3-v-1114",
+    "word": "夜明け",
+    "reading": "よあけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dawn",
+      "daybreak"
+    ],
+    "hint": "dawn, daybreak"
+  },
+  {
+    "id": "n3-v-1115",
+    "word": "酔う",
+    "reading": "よう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to get drunk",
+      "to become intoxicated"
+    ],
+    "hint": "to get drunk"
+  },
+  {
+    "id": "n3-v-1116",
+    "word": "容易",
+    "reading": "ようい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "easy",
+      "simple",
+      "plain"
+    ],
+    "hint": "easy, simple, plain"
+  },
+  {
+    "id": "n3-v-1117",
+    "word": "容器",
+    "reading": "ようき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "container",
+      "receptacle",
+      "vessel"
+    ],
+    "hint": "container, vessel"
+  },
+  {
+    "id": "n3-v-1118",
+    "word": "陽気",
+    "reading": "ようき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weather",
+      "season"
+    ],
+    "hint": "season, weather, cheerfulness"
+  },
+  {
+    "id": "n3-v-1119",
+    "word": "要求",
+    "reading": "ようきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "demand",
+      "firm request",
+      "requisition"
+    ],
+    "hint": "request, demand"
+  },
+  {
+    "id": "n3-v-1120",
+    "word": "用心",
+    "reading": "ようじん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "care",
+      "precaution",
+      "guarding"
+    ],
+    "hint": "care, precaution, caution"
+  },
+  {
+    "id": "n3-v-1121",
+    "word": "様子",
+    "reading": "ようす",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "state (of affairs)",
+      "situation",
+      "circumstances",
+      "appearance"
+    ],
+    "hint": "aspect, state, appearance"
+  },
+  {
+    "id": "n3-v-1122",
+    "word": "要するに",
+    "reading": "ようするに",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "in short",
+      "in a word",
+      "to sum up"
+    ],
+    "hint": "in a word, after all, in short …"
+  },
+  {
+    "id": "n3-v-1123",
+    "word": "要素",
+    "reading": "ようそ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "element",
+      "component",
+      "factor"
+    ],
+    "hint": "element"
+  },
+  {
+    "id": "n3-v-1124",
+    "word": "要点",
+    "reading": "ようてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gist",
+      "main point"
+    ],
+    "hint": "gist, main point"
+  },
+  {
+    "id": "n3-v-1125",
+    "word": "曜日",
+    "reading": "ようび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "day of the week"
+    ],
+    "hint": "day of the week"
+  },
+  {
+    "id": "n3-v-1126",
+    "word": "ヨーロッパ",
+    "reading": "ヨーロッパ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Europe"
+    ],
+    "hint": "Europe"
+  },
+  {
+    "id": "n3-v-1127",
+    "word": "予期",
+    "reading": "よき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "expectation",
+      "anticipation",
+      "forecast"
+    ],
+    "hint": "expectation, forecast"
+  },
+  {
+    "id": "n3-v-1128",
+    "word": "横切る",
+    "reading": "よこぎる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cross (e.g. road)",
+      "to traverse"
+    ],
+    "hint": "to cross (e.g., arms), to traverse"
+  },
+  {
+    "id": "n3-v-1129",
+    "word": "汚す",
+    "reading": "よごす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pollute",
+      "to contaminate",
+      "to soil"
+    ],
+    "hint": "to pollute, to make dirty"
+  },
+  {
+    "id": "n3-v-1130",
+    "word": "予算",
+    "reading": "よさん",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "estimate (of costs)",
+      "budget"
+    ],
+    "hint": "estimate, budget"
+  },
+  {
+    "id": "n3-v-1131",
+    "word": "よす",
+    "reading": "よす",
+    "alt": [
+      "止す"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to stop (doing)",
+      "to cease",
+      "to desist"
+    ],
+    "hint": "to cease, to give up"
+  },
+  {
+    "id": "n3-v-1132",
+    "word": "寄せる",
+    "reading": "よせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to bring near",
+      "to bring together",
+      "to collect",
+      "to put aside"
+    ],
+    "hint": "to collect, to gather, to put aside"
+  },
+  {
+    "id": "n3-v-1133",
+    "word": "予測",
+    "reading": "よそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "prediction",
+      "estimation"
+    ],
+    "hint": "prediction, estimation"
+  },
+  {
+    "id": "n3-v-1134",
+    "word": "ヨット",
+    "reading": "ヨット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "yacht (esp. a sailing boat with one mast)",
+      "sailing boat",
+      "sailboat"
+    ],
+    "hint": "yacht"
+  },
+  {
+    "id": "n3-v-1135",
+    "word": "夜中",
+    "reading": "よなか",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "middle of the night",
+      "dead of night"
+    ],
+    "hint": "midnight, dead of night"
+  },
+  {
+    "id": "n3-v-1136",
+    "word": "世の中",
+    "reading": "よのなか",
+    "pos": [
+      "n",
+      "exp"
+    ],
+    "en": [
+      "society",
+      "the world",
+      "the times"
+    ],
+    "hint": "society, the world"
+  },
+  {
+    "id": "n3-v-1137",
+    "word": "余分",
+    "reading": "よぶん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "extra",
+      "excess",
+      "surplus"
+    ],
+    "hint": "extra, excess, surplus"
+  },
+  {
+    "id": "n3-v-1138",
+    "word": "予報",
+    "reading": "よほう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "forecast",
+      "prediction"
+    ],
+    "hint": "forecast, prediction"
+  },
+  {
+    "id": "n3-v-1139",
+    "word": "予防",
+    "reading": "よぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "prevention",
+      "protection (against)",
+      "precaution"
+    ],
+    "hint": "prevention, protection against"
+  },
+  {
+    "id": "n3-v-1140",
+    "word": "読み",
+    "reading": "よみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reading",
+      "reading (of a kanji, esp. kun reading)"
+    ],
+    "hint": "reading"
+  }
+]

@@ -1,0 +1,874 @@
+[
+  {
+    "id": "n1-v-1021",
+    "word": "郷土",
+    "reading": "きょうど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "native place",
+      "birth-place",
+      "one's old home"
+    ],
+    "hint": "homeland"
+  },
+  {
+    "id": "n1-v-1022",
+    "word": "脅迫",
+    "reading": "きょうはく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "threat",
+      "menace",
+      "coercion"
+    ],
+    "hint": "threat, coercion"
+  },
+  {
+    "id": "n1-v-1023",
+    "word": "業務",
+    "reading": "ぎょうむ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "business",
+      "work",
+      "operations"
+    ],
+    "hint": "business, duties, work"
+  },
+  {
+    "id": "n1-v-1024",
+    "word": "共鳴",
+    "reading": "きょうめい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "resonance",
+      "sympathy (with a view, idea, etc.)"
+    ],
+    "hint": "resonance, sympathy"
+  },
+  {
+    "id": "n1-v-1025",
+    "word": "郷里",
+    "reading": "きょうり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hometown",
+      "birthplace"
+    ],
+    "hint": "birth-place, home town"
+  },
+  {
+    "id": "n1-v-1026",
+    "word": "強烈",
+    "reading": "きょうれつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "strong",
+      "intense",
+      "severe"
+    ],
+    "hint": "strong, intense, severe"
+  },
+  {
+    "id": "n1-v-1027",
+    "word": "共和",
+    "reading": "きょうわ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "republicanism",
+      "cooperation",
+      "working together"
+    ],
+    "hint": "republicanism, cooperation"
+  },
+  {
+    "id": "n1-v-1028",
+    "word": "局限",
+    "reading": "きょくげん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "limit",
+      "localize",
+      "localise"
+    ],
+    "hint": "limit, localize"
+  },
+  {
+    "id": "n1-v-1029",
+    "word": "極端",
+    "reading": "きょくたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "extreme",
+      "extremity"
+    ],
+    "hint": "extreme, extremity"
+  },
+  {
+    "id": "n1-v-1030",
+    "word": "居住",
+    "reading": "きょじゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "residence",
+      "living (at, in)",
+      "abode"
+    ],
+    "hint": "residence"
+  },
+  {
+    "id": "n1-v-1031",
+    "word": "拒絶",
+    "reading": "きょぜつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "refusal",
+      "rejection"
+    ],
+    "hint": "refusal, rejection"
+  },
+  {
+    "id": "n1-v-1032",
+    "word": "漁船",
+    "reading": "ぎょせん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fishing boat"
+    ],
+    "hint": "fishing boat"
+  },
+  {
+    "id": "n1-v-1033",
+    "word": "漁村",
+    "reading": "ぎょそん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fishing village"
+    ],
+    "hint": "fishing village"
+  },
+  {
+    "id": "n1-v-1034",
+    "word": "拒否",
+    "reading": "きょひ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "refusal",
+      "rejection",
+      "denial"
+    ],
+    "hint": "denial, rejection, refusal"
+  },
+  {
+    "id": "n1-v-1035",
+    "word": "許容",
+    "reading": "きょよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "permission",
+      "allowance",
+      "acceptance"
+    ],
+    "hint": "permission, pardon"
+  },
+  {
+    "id": "n1-v-1036",
+    "word": "清らか",
+    "reading": "きよらか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "pure",
+      "honest",
+      "clean"
+    ],
+    "hint": "clean, pure, chaste"
+  },
+  {
+    "id": "n1-v-1037",
+    "word": "きらびやか",
+    "reading": "きらびやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "gorgeous",
+      "gaudy",
+      "dazzling"
+    ],
+    "hint": "gorgeous, gaudy, dazzling"
+  },
+  {
+    "id": "n1-v-1038",
+    "word": "義理",
+    "reading": "ぎり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "duty",
+      "sense of duty",
+      "honor"
+    ],
+    "hint": "debt of gratitude, obligation"
+  },
+  {
+    "id": "n1-v-1039",
+    "word": "切替",
+    "reading": "きりかえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "exchange",
+      "conversion",
+      "replacement"
+    ],
+    "hint": "exchange, conversion, switchover"
+  },
+  {
+    "id": "n1-v-1040",
+    "word": "気流",
+    "reading": "きりゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "atmospheric current",
+      "air current",
+      "airflow"
+    ],
+    "hint": "atmospheric current"
+  },
+  {
+    "id": "n1-v-1041",
+    "word": "切れ目",
+    "reading": "きれめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gap",
+      "break",
+      "rift"
+    ],
+    "hint": "break, pause, gap"
+  },
+  {
+    "id": "n1-v-1042",
+    "word": "疑惑",
+    "reading": "ぎわく",
+    "pos": [
+      "n",
+      "adj-no",
+      "suf"
+    ],
+    "en": [
+      "doubt",
+      "misgivings",
+      "distrust"
+    ],
+    "hint": "doubt, misgivings, suspicion"
+  },
+  {
+    "id": "n1-v-1043",
+    "word": "極めて",
+    "reading": "きわめて",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "exceedingly",
+      "extremely",
+      "decisively"
+    ],
+    "hint": "exceedingly, extremely (written expression)"
+  },
+  {
+    "id": "n1-v-1044",
+    "word": "近眼",
+    "reading": "きんがん",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "nearsightedness",
+      "shortsightedness",
+      "myopia"
+    ],
+    "hint": "nearsightedness"
+  },
+  {
+    "id": "n1-v-1045",
+    "word": "緊急",
+    "reading": "きんきゅう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "urgency",
+      "emergency"
+    ],
+    "hint": "urgent, pressing, emergency"
+  },
+  {
+    "id": "n1-v-1046",
+    "word": "近郊",
+    "reading": "きんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "outskirts",
+      "environs (of a city)",
+      "surrounding area"
+    ],
+    "hint": "suburbs, outskirts"
+  },
+  {
+    "id": "n1-v-1047",
+    "word": "均衡",
+    "reading": "きんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "balance",
+      "equilibrium"
+    ],
+    "hint": "equilibrium, balance"
+  },
+  {
+    "id": "n1-v-1048",
+    "word": "禁じる",
+    "reading": "きんじる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to forbid",
+      "to ban",
+      "to prohibit"
+    ],
+    "hint": "to prohibit"
+  },
+  {
+    "id": "n1-v-1049",
+    "word": "勤勉",
+    "reading": "きんべん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "diligent",
+      "hard-working",
+      "industrious"
+    ],
+    "hint": "industry, diligence"
+  },
+  {
+    "id": "n1-v-1050",
+    "word": "吟味",
+    "reading": "ぎんみ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "close examination",
+      "careful investigation",
+      "close inspection"
+    ],
+    "hint": "examination, careful investigation"
+  },
+  {
+    "id": "n1-v-1051",
+    "word": "勤務",
+    "reading": "きんむ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "service",
+      "duty",
+      "work"
+    ],
+    "hint": "service, duty, work"
+  },
+  {
+    "id": "n1-v-1052",
+    "word": "禁物",
+    "reading": "きんもつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thing that should be (carefully) avoided",
+      "no-no",
+      "thing to definitely not do"
+    ],
+    "hint": "taboo, forbidden thing"
+  },
+  {
+    "id": "n1-v-1053",
+    "word": "勤労",
+    "reading": "きんろう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "labor",
+      "labour",
+      "exertion"
+    ],
+    "hint": "labor, exertion, diligent service"
+  },
+  {
+    "id": "n1-v-1054",
+    "word": "クイズ",
+    "reading": "クイズ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "quiz"
+    ],
+    "hint": "quiz"
+  },
+  {
+    "id": "n1-v-1055",
+    "word": "食い違う",
+    "reading": "くいちがう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to differ (e.g. of opinions)",
+      "to clash",
+      "to be in conflict (e.g. with the facts)"
+    ],
+    "hint": "to cross each other, to differ"
+  },
+  {
+    "id": "n1-v-1056",
+    "word": "空間",
+    "reading": "くうかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "space",
+      "room",
+      "airspace"
+    ],
+    "hint": "space, room, airspace"
+  },
+  {
+    "id": "n1-v-1057",
+    "word": "空腹",
+    "reading": "くうふく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "empty stomach",
+      "hunger"
+    ],
+    "hint": "hunger"
+  },
+  {
+    "id": "n1-v-1058",
+    "word": "区画",
+    "reading": "くかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "division",
+      "section",
+      "compartment"
+    ],
+    "hint": "division, section, area"
+  },
+  {
+    "id": "n1-v-1059",
+    "word": "区間",
+    "reading": "くかん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "section (of track, etc.)",
+      "segment",
+      "dimension"
+    ],
+    "hint": "section"
+  },
+  {
+    "id": "n1-v-1060",
+    "word": "茎",
+    "reading": "くき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stalk",
+      "stem"
+    ],
+    "hint": "stalk"
+  },
+  {
+    "id": "n1-v-1061",
+    "word": "区切り",
+    "reading": "くぎり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "break",
+      "end",
+      "(place to) stop"
+    ],
+    "hint": "an end, a stop, punctuation"
+  },
+  {
+    "id": "n1-v-1062",
+    "word": "くぐる",
+    "reading": "くぐる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go under",
+      "to pass under",
+      "to go through"
+    ],
+    "hint": "to pass through; to go around"
+  },
+  {
+    "id": "n1-v-1063",
+    "word": "〜くじ",
+    "reading": "くじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lottery",
+      "lot",
+      "raffle"
+    ],
+    "hint": "lottery, lot"
+  },
+  {
+    "id": "n1-v-1064",
+    "word": "くじびき",
+    "reading": "くじびき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "lottery",
+      "drawn lot"
+    ],
+    "hint": "lottery, drawn lot"
+  },
+  {
+    "id": "n1-v-1065",
+    "word": "くすぐったい",
+    "reading": "くすぐったい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "ticklish"
+    ],
+    "hint": "ticklish"
+  },
+  {
+    "id": "n1-v-1066",
+    "word": "愚痴",
+    "reading": "ぐち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "idle complaint",
+      "grumble"
+    ],
+    "hint": "idle complaint, grumble"
+  },
+  {
+    "id": "n1-v-1067",
+    "word": "口吟む",
+    "reading": "くちずさむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hum (a tune)",
+      "to sing to oneself",
+      "to croon"
+    ],
+    "hint": "to humble"
+  },
+  {
+    "id": "n1-v-1068",
+    "word": "くちばし",
+    "reading": "くちばし",
+    "alt": [
+      "嘴"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beak",
+      "bill"
+    ],
+    "hint": "beak, bill"
+  },
+  {
+    "id": "n1-v-1069",
+    "word": "朽ちる",
+    "reading": "くちる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to rot",
+      "to decay"
+    ],
+    "hint": "to rot"
+  },
+  {
+    "id": "n1-v-1070",
+    "word": "覆す",
+    "reading": "くつがえす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to overturn",
+      "to capsize",
+      "to upset"
+    ],
+    "hint": "to overturn, to upset, to overthrow"
+  },
+  {
+    "id": "n1-v-1071",
+    "word": "くっきり",
+    "reading": "くっきり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "clearly (standing out)",
+      "distinctly",
+      "sharply"
+    ],
+    "hint": "distinctly, clearly, boldly"
+  },
+  {
+    "id": "n1-v-1072",
+    "word": "屈折",
+    "reading": "くっせつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "bending",
+      "curving",
+      "twisting",
+      "refraction"
+    ],
+    "hint": "bending, indentation, refraction"
+  },
+  {
+    "id": "n1-v-1073",
+    "word": "ぐっと",
+    "reading": "ぐっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "firmly",
+      "with an effort",
+      "tightly"
+    ],
+    "hint": "firmly, fast, more"
+  },
+  {
+    "id": "n1-v-1074",
+    "word": "首飾り",
+    "reading": "くびかざり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "necklace",
+      "choker"
+    ],
+    "hint": "necklace"
+  },
+  {
+    "id": "n1-v-1075",
+    "word": "首輪",
+    "reading": "くびわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "necklace",
+      "choker"
+    ],
+    "hint": "necklace, choker"
+  },
+  {
+    "id": "n1-v-1076",
+    "word": "組み込む",
+    "reading": "くみこむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to insert",
+      "to include",
+      "to incorporate"
+    ],
+    "hint": "to insert, to include, to cut in (printing)"
+  },
+  {
+    "id": "n1-v-1077",
+    "word": "組み合わせる",
+    "reading": "くみあわせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to put together",
+      "to combine",
+      "to join together"
+    ],
+    "hint": "to join together, to combine, to join up"
+  },
+  {
+    "id": "n1-v-1078",
+    "word": "蔵",
+    "reading": "くら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "warehouse",
+      "storehouse",
+      "cellar"
+    ],
+    "hint": "warehouse, cellar"
+  },
+  {
+    "id": "n1-v-1079",
+    "word": "グレー",
+    "reading": "グレー",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "grey",
+      "gray"
+    ],
+    "hint": "grey, gray"
+  },
+  {
+    "id": "n1-v-1080",
+    "word": "クレーン",
+    "reading": "クレーン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crane (machine)"
+    ],
+    "hint": "crane"
+  }
+]

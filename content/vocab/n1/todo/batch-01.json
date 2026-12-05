@@ -1,0 +1,876 @@
+[
+  {
+    "id": "n1-v-0001",
+    "word": "現像",
+    "reading": "げんぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "development (of film)",
+      "photographic processing"
+    ],
+    "hint": "developing (film)"
+  },
+  {
+    "id": "n1-v-0002",
+    "word": "原則",
+    "reading": "げんそく",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "principle",
+      "general rule",
+      "as a rule",
+      "in principle"
+    ],
+    "hint": "principle, general rule"
+  },
+  {
+    "id": "n1-v-0003",
+    "word": "見地",
+    "reading": "けんち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "point of view",
+      "viewpoint",
+      "standpoint"
+    ],
+    "hint": "point of view"
+  },
+  {
+    "id": "n1-v-0004",
+    "word": "現地",
+    "reading": "げんち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "actual place",
+      "actual location",
+      "the spot"
+    ],
+    "hint": "actual place, local"
+  },
+  {
+    "id": "n1-v-0005",
+    "word": "限定",
+    "reading": "げんてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "limit",
+      "restriction"
+    ],
+    "hint": "limit, restriction"
+  },
+  {
+    "id": "n1-v-0006",
+    "word": "原点",
+    "reading": "げんてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "starting point",
+      "origin",
+      "beginning"
+    ],
+    "hint": "origin (coordinates, starting point)"
+  },
+  {
+    "id": "n1-v-0007",
+    "word": "原典",
+    "reading": "げんてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "original (text)"
+    ],
+    "hint": "original, source"
+  },
+  {
+    "id": "n1-v-0008",
+    "word": "原爆",
+    "reading": "げんばく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "atomic bomb",
+      "A-bomb"
+    ],
+    "hint": "atomic bomb"
+  },
+  {
+    "id": "n1-v-0009",
+    "word": "原文",
+    "reading": "げんぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "original text"
+    ],
+    "hint": "the text, original"
+  },
+  {
+    "id": "n1-v-0010",
+    "word": "厳密",
+    "reading": "げんみつ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "strict",
+      "close",
+      "precise"
+    ],
+    "hint": "strict, close"
+  },
+  {
+    "id": "n1-v-0011",
+    "word": "賢明",
+    "reading": "けんめい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "wise",
+      "sensible",
+      "well-advised"
+    ],
+    "hint": "wisdom, intelligence, prudence"
+  },
+  {
+    "id": "n1-v-0012",
+    "word": "倹約",
+    "reading": "けんやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-na"
+    ],
+    "en": [
+      "thrift",
+      "economy",
+      "frugality"
+    ],
+    "hint": "thrift, economy, frugality"
+  },
+  {
+    "id": "n1-v-0013",
+    "word": "原油",
+    "reading": "げんゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crude oil"
+    ],
+    "hint": "crude oil"
+  },
+  {
+    "id": "n1-v-0014",
+    "word": "兼用",
+    "reading": "けんよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "multi-use",
+      "combined use",
+      "combination"
+    ],
+    "hint": "multi-use, combined use"
+  },
+  {
+    "id": "n1-v-0015",
+    "word": "権力",
+    "reading": "けんりょく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "(political) power",
+      "authority",
+      "influence"
+    ],
+    "hint": "(political) power, authority, influence"
+  },
+  {
+    "id": "n1-v-0016",
+    "word": "言論",
+    "reading": "げんろん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's) speech",
+      "expression of views",
+      "discussion"
+    ],
+    "hint": "discussion, speech"
+  },
+  {
+    "id": "n1-v-0017",
+    "word": "故〜",
+    "reading": "こ",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "the late",
+      "the deceased"
+    ],
+    "hint": "deceased, late"
+  },
+  {
+    "id": "n1-v-0018",
+    "word": "語彙",
+    "reading": "ごい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "vocabulary",
+      "lexicon",
+      "lexis"
+    ],
+    "hint": "vocabulary, glossary"
+  },
+  {
+    "id": "n1-v-0019",
+    "word": "恋する",
+    "reading": "こいする",
+    "pos": [
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to fall in love (with)",
+      "to love"
+    ],
+    "hint": "to fall in love with, to love"
+  },
+  {
+    "id": "n1-v-0020",
+    "word": "甲",
+    "reading": "こう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "1st in rank",
+      "grade A"
+    ],
+    "hint": "1st in rank; shell"
+  },
+  {
+    "id": "n1-v-0021",
+    "word": "〜光",
+    "reading": "こう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "marquis",
+      "second highest rank of the five ranks of nobility"
+    ],
+    "hint": "light"
+  },
+  {
+    "id": "n1-v-0022",
+    "word": "好意",
+    "reading": "こうい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kindness",
+      "favor",
+      "favour"
+    ],
+    "hint": "good will, favor, courtesy"
+  },
+  {
+    "id": "n1-v-0023",
+    "word": "行為",
+    "reading": "こうい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "act",
+      "deed",
+      "conduct"
+    ],
+    "hint": "act, deed, conduct"
+  },
+  {
+    "id": "n1-v-0024",
+    "word": "合意",
+    "reading": "ごうい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "(coming to an) agreement",
+      "consent",
+      "mutual understanding"
+    ],
+    "hint": "agreement, consent, mutual understanding"
+  },
+  {
+    "id": "n1-v-0025",
+    "word": "工学",
+    "reading": "こうがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "engineering"
+    ],
+    "hint": "engineering"
+  },
+  {
+    "id": "n1-v-0026",
+    "word": "抗議",
+    "reading": "こうぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "protest",
+      "objection"
+    ],
+    "hint": "protest, objection"
+  },
+  {
+    "id": "n1-v-0027",
+    "word": "合議",
+    "reading": "ごうぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "consultation",
+      "conference",
+      "discussion"
+    ],
+    "hint": "consultation, conference"
+  },
+  {
+    "id": "n1-v-0028",
+    "word": "皇居",
+    "reading": "こうきょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Imperial Palace (of Japan)",
+      "imperial residence"
+    ],
+    "hint": "Imperial Palace"
+  },
+  {
+    "id": "n1-v-0029",
+    "word": "好況",
+    "reading": "こうきょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prosperous (economic) conditions",
+      "favourable conditions",
+      "(economic) boom"
+    ],
+    "hint": "prosperous conditions, healthy economy"
+  },
+  {
+    "id": "n1-v-0030",
+    "word": "鉱業",
+    "reading": "こうぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mining industry"
+    ],
+    "hint": "mining industry"
+  },
+  {
+    "id": "n1-v-0031",
+    "word": "興業",
+    "reading": "こうぎょう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "promotion of industry",
+      "inauguration of a new industrial enterprise"
+    ],
+    "hint": "starting a business; industry"
+  },
+  {
+    "id": "n1-v-0032",
+    "word": "高原",
+    "reading": "こうげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tableland",
+      "plateau"
+    ],
+    "hint": "tableland, plateau"
+  },
+  {
+    "id": "n1-v-0033",
+    "word": "交互",
+    "reading": "こうご",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no"
+    ],
+    "en": [
+      "alternate",
+      "alternating"
+    ],
+    "hint": "mutual, reciprocal, alternate"
+  },
+  {
+    "id": "n1-v-0034",
+    "word": "煌々と",
+    "reading": "こうこうと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "brilliant",
+      "bright",
+      "dazzling"
+    ],
+    "hint": "brightly"
+  },
+  {
+    "id": "n1-v-0035",
+    "word": "考古学",
+    "reading": "こうこがく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "archaeology",
+      "archeology"
+    ],
+    "hint": "archeology"
+  },
+  {
+    "id": "n1-v-0036",
+    "word": "工作",
+    "reading": "こうさく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "handicraft",
+      "maneuvering",
+      "manoeuvring"
+    ],
+    "hint": "handicraft, maneuvering"
+  },
+  {
+    "id": "n1-v-0037",
+    "word": "耕作",
+    "reading": "こうさく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "cultivation",
+      "farming"
+    ],
+    "hint": "cultivation, farming"
+  },
+  {
+    "id": "n1-v-0038",
+    "word": "鉱山",
+    "reading": "こうざん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mine (gold, coal, etc.)"
+    ],
+    "hint": "mine"
+  },
+  {
+    "id": "n1-v-0039",
+    "word": "講習",
+    "reading": "こうしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "short course",
+      "training"
+    ],
+    "hint": "short course, training"
+  },
+  {
+    "id": "n1-v-0040",
+    "word": "口述",
+    "reading": "こうじゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "dictation",
+      "verbal statement"
+    ],
+    "hint": "verbal statement"
+  },
+  {
+    "id": "n1-v-0041",
+    "word": "控除",
+    "reading": "こうじょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "subtraction",
+      "deduction (e.g. of tax)"
+    ],
+    "hint": "subsidy, deduction"
+  },
+  {
+    "id": "n1-v-0042",
+    "word": "交渉",
+    "reading": "こうしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "negotiations",
+      "bargaining",
+      "discussions"
+    ],
+    "hint": "negotiation"
+  },
+  {
+    "id": "n1-v-0043",
+    "word": "高尚",
+    "reading": "こうしょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "high",
+      "noble",
+      "refined"
+    ],
+    "hint": "high, noble, refined"
+  },
+  {
+    "id": "n1-v-0044",
+    "word": "向上",
+    "reading": "こうじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "elevation",
+      "rise",
+      "improvement"
+    ],
+    "hint": "rise, improvement, progress"
+  },
+  {
+    "id": "n1-v-0045",
+    "word": "行進",
+    "reading": "こうしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "march",
+      "parade"
+    ],
+    "hint": "march, parade"
+  },
+  {
+    "id": "n1-v-0046",
+    "word": "香辛料",
+    "reading": "こうしんりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spice",
+      "spices",
+      "condiment"
+    ],
+    "hint": "spices"
+  },
+  {
+    "id": "n1-v-0047",
+    "word": "降水",
+    "reading": "こうすい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rainfall",
+      "precipitation"
+    ],
+    "hint": "rainfall, precipitation"
+  },
+  {
+    "id": "n1-v-0048",
+    "word": "洪水",
+    "reading": "こうずい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flood",
+      "flooding"
+    ],
+    "hint": "flood"
+  },
+  {
+    "id": "n1-v-0049",
+    "word": "合成",
+    "reading": "ごうせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "composition",
+      "synthesis",
+      "compounding"
+    ],
+    "hint": "synthetic, mixed"
+  },
+  {
+    "id": "n1-v-0050",
+    "word": "公然",
+    "reading": "こうぜん",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "open",
+      "public",
+      "official"
+    ],
+    "hint": "openly"
+  },
+  {
+    "id": "n1-v-0051",
+    "word": "抗争",
+    "reading": "こうそう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "rivalry",
+      "feud",
+      "conflict"
+    ],
+    "hint": "dispute, resistance"
+  },
+  {
+    "id": "n1-v-0052",
+    "word": "構想",
+    "reading": "こうそう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "plan",
+      "plot",
+      "idea"
+    ],
+    "hint": "plan, plot, idea, conception"
+  },
+  {
+    "id": "n1-v-0053",
+    "word": "後退",
+    "reading": "こうたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "retreat",
+      "falling back",
+      "moving backwards"
+    ],
+    "hint": "retreat, backspace"
+  },
+  {
+    "id": "n1-v-0054",
+    "word": "光沢",
+    "reading": "こうたく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "brilliance",
+      "polish",
+      "lustre"
+    ],
+    "hint": "luster, glossy finish (of photographs)"
+  },
+  {
+    "id": "n1-v-0055",
+    "word": "公団",
+    "reading": "こうだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "public corporation"
+    ],
+    "hint": "public corporation"
+  },
+  {
+    "id": "n1-v-0056",
+    "word": "好調",
+    "reading": "こうちょう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "favourable",
+      "favorable",
+      "promising"
+    ],
+    "hint": "satisfactory, in good shape"
+  },
+  {
+    "id": "n1-v-0057",
+    "word": "口頭",
+    "reading": "こうとう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "oral",
+      "verbal",
+      "spoken"
+    ],
+    "hint": "oral"
+  },
+  {
+    "id": "n1-v-0058",
+    "word": "講読",
+    "reading": "こうどく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "reading",
+      "translation"
+    ],
+    "hint": "reading"
+  },
+  {
+    "id": "n1-v-0059",
+    "word": "購読",
+    "reading": "こうどく",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "buying and reading (book, magazine, etc.)",
+      "subscribing (incl. free subscriptions)",
+      "taking (e.g. newspaper)"
+    ],
+    "hint": "subscription"
+  },
+  {
+    "id": "n1-v-0060",
+    "word": "購入",
+    "reading": "こうにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "purchase",
+      "buying"
+    ],
+    "hint": "purchase, buy"
+  }
+]

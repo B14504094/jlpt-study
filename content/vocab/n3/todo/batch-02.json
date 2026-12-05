@@ -1,0 +1,864 @@
+[
+  {
+    "id": "n3-v-0061",
+    "word": "実は",
+    "reading": "じつは",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "as a matter of fact",
+      "by the way",
+      "to tell you the truth"
+    ],
+    "hint": "actually; in fact"
+  },
+  {
+    "id": "n3-v-0062",
+    "word": "失望",
+    "reading": "しつぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "disappointment",
+      "despair"
+    ],
+    "hint": "disappointment, despair"
+  },
+  {
+    "id": "n3-v-0063",
+    "word": "実力",
+    "reading": "じつりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(real) ability",
+      "true strength",
+      "merit",
+      "arms"
+    ],
+    "hint": "ability; force"
+  },
+  {
+    "id": "n3-v-0064",
+    "word": "支店",
+    "reading": "してん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "branch office",
+      "branch store"
+    ],
+    "hint": "branch store (office)"
+  },
+  {
+    "id": "n3-v-0065",
+    "word": "指導",
+    "reading": "しどう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "guidance",
+      "leadership",
+      "instruction"
+    ],
+    "hint": "leadership, guidance, coaching"
+  },
+  {
+    "id": "n3-v-0066",
+    "word": "自動",
+    "reading": "じどう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "automatic"
+    ],
+    "hint": "automatic, self-motion"
+  },
+  {
+    "id": "n3-v-0067",
+    "word": "児童",
+    "reading": "じどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "children",
+      "juvenile"
+    ],
+    "hint": "children, juvenile"
+  },
+  {
+    "id": "n3-v-0068",
+    "word": "品",
+    "reading": "しな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "article",
+      "item",
+      "thing"
+    ],
+    "hint": "thing, article, goods"
+  },
+  {
+    "id": "n3-v-0069",
+    "word": "支配",
+    "reading": "しはい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "rule",
+      "domination",
+      "control"
+    ],
+    "hint": "rule, control, direction"
+  },
+  {
+    "id": "n3-v-0070",
+    "word": "芝居",
+    "reading": "しばい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "play",
+      "drama"
+    ],
+    "hint": "play, drama"
+  },
+  {
+    "id": "n3-v-0071",
+    "word": "しばしば",
+    "reading": "しばしば",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "often",
+      "again and again",
+      "frequently"
+    ],
+    "hint": "often, again and again, frequently"
+  },
+  {
+    "id": "n3-v-0072",
+    "word": "芝生",
+    "reading": "しばふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lawn",
+      "grass",
+      "turf"
+    ],
+    "hint": "lawn"
+  },
+  {
+    "id": "n3-v-0073",
+    "word": "支払",
+    "reading": "しはらい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "payment"
+    ],
+    "hint": "payment"
+  },
+  {
+    "id": "n3-v-0074",
+    "word": "支払う",
+    "reading": "しはらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pay"
+    ],
+    "hint": "to pay"
+  },
+  {
+    "id": "n3-v-0075",
+    "word": "死亡",
+    "reading": "しぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "death",
+      "dying",
+      "mortality"
+    ],
+    "hint": "death"
+  },
+  {
+    "id": "n3-v-0076",
+    "word": "資本",
+    "reading": "しほん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "funds",
+      "capital"
+    ],
+    "hint": "funds, capital"
+  },
+  {
+    "id": "n3-v-0077",
+    "word": "姉妹",
+    "reading": "しまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sisters"
+    ],
+    "hint": "sisters"
+  },
+  {
+    "id": "n3-v-0078",
+    "word": "しまった",
+    "reading": "しまった",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "darn it!",
+      "darn!",
+      "oops!"
+    ],
+    "hint": "Damn it!"
+  },
+  {
+    "id": "n3-v-0079",
+    "word": "自慢",
+    "reading": "じまん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "pride (in one's achievements, possessions, etc.)",
+      "self-praise",
+      "boast"
+    ],
+    "hint": "pride, boast"
+  },
+  {
+    "id": "n3-v-0080",
+    "word": "地味",
+    "reading": "じみ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "plain",
+      "simple",
+      "subdued",
+      "reserved (behaviour, attitude, etc.)"
+    ],
+    "hint": "quiet, plain, conservative"
+  },
+  {
+    "id": "n3-v-0081",
+    "word": "示す",
+    "reading": "しめす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to indicate",
+      "to show",
+      "to represent"
+    ],
+    "hint": "to show, to indicate"
+  },
+  {
+    "id": "n3-v-0082",
+    "word": "占める",
+    "reading": "しめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to account for",
+      "to make up",
+      "to take up"
+    ],
+    "hint": "to take up; to account for"
+  },
+  {
+    "id": "n3-v-0083",
+    "word": "湿る",
+    "reading": "しめる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become damp",
+      "to become moist",
+      "to become wet"
+    ],
+    "hint": "to be wet, to be damp"
+  },
+  {
+    "id": "n3-v-0084",
+    "word": "下",
+    "reading": "しも",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lower reaches (of a river)"
+    ],
+    "hint": "under, below, beneath"
+  },
+  {
+    "id": "n3-v-0085",
+    "word": "霜",
+    "reading": "しも",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "frost"
+    ],
+    "hint": "frost"
+  },
+  {
+    "id": "n3-v-0086",
+    "word": "借金",
+    "reading": "しゃっきん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "debt",
+      "loan",
+      "liabilities"
+    ],
+    "hint": "debt, loan, liabilities"
+  },
+  {
+    "id": "n3-v-0087",
+    "word": "しゃべる",
+    "reading": "しゃべる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to talk",
+      "to chat",
+      "to chatter"
+    ],
+    "hint": "to talk, to chat, to chatter (same as 話す (はなす))"
+  },
+  {
+    "id": "n3-v-0088",
+    "word": "週",
+    "reading": "しゅう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "week"
+    ],
+    "hint": "week"
+  },
+  {
+    "id": "n3-v-0089",
+    "word": "州",
+    "reading": "しゅう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "state (of the US, Australia, India, Germany, etc.)",
+      "province (e.g. of Canada)",
+      "county (e.g. of the UK)"
+    ],
+    "hint": "state, province"
+  },
+  {
+    "id": "n3-v-0090",
+    "word": "銃",
+    "reading": "じゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gun",
+      "firearm",
+      "small arms (e.g. rifle, pistol, etc)"
+    ],
+    "hint": "gun"
+  },
+  {
+    "id": "n3-v-0091",
+    "word": "周囲",
+    "reading": "しゅうい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "surroundings",
+      "environs"
+    ],
+    "hint": "surroundings, circumference, environs"
+  },
+  {
+    "id": "n3-v-0092",
+    "word": "収穫",
+    "reading": "しゅうかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "harvest",
+      "crop",
+      "ingathering"
+    ],
+    "hint": "harvest, crop, ingathering"
+  },
+  {
+    "id": "n3-v-0093",
+    "word": "宗教",
+    "reading": "しゅうきょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "religion",
+      "religious affiliation",
+      "belief"
+    ],
+    "hint": "religion"
+  },
+  {
+    "id": "n3-v-0094",
+    "word": "重視",
+    "reading": "じゅうし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "regarding as important",
+      "attaching importance to",
+      "taking a serious view of"
+    ],
+    "hint": "importance, stress"
+  },
+  {
+    "id": "n3-v-0095",
+    "word": "就職",
+    "reading": "しゅうしょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "finding employment",
+      "getting a job"
+    ],
+    "hint": "finding employment"
+  },
+  {
+    "id": "n3-v-0096",
+    "word": "ジュース",
+    "reading": "ジュース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soft drink (usu. fruit-based)",
+      "sweetened drink"
+    ],
+    "hint": "juice, soft drink; deuce"
+  },
+  {
+    "id": "n3-v-0097",
+    "word": "修正",
+    "reading": "しゅうせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "amendment",
+      "correction",
+      "revision"
+    ],
+    "hint": "amendment, correction"
+  },
+  {
+    "id": "n3-v-0098",
+    "word": "重体",
+    "reading": "じゅうたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "serious condition",
+      "critical condition"
+    ],
+    "hint": "seriously ill, critical state"
+  },
+  {
+    "id": "n3-v-0099",
+    "word": "渋滞",
+    "reading": "じゅうたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "(traffic) congestion",
+      "traffic jam",
+      "gridlock"
+    ],
+    "hint": "congestion (e.g., traffic), delay"
+  },
+  {
+    "id": "n3-v-0100",
+    "word": "重大",
+    "reading": "じゅうだい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "serious",
+      "important",
+      "significant"
+    ],
+    "hint": "serious, important"
+  },
+  {
+    "id": "n3-v-0101",
+    "word": "住宅",
+    "reading": "じゅうたく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "residence",
+      "housing",
+      "residential building"
+    ],
+    "hint": "resident, housing"
+  },
+  {
+    "id": "n3-v-0102",
+    "word": "集団",
+    "reading": "しゅうだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "group",
+      "mass"
+    ],
+    "hint": "group, mass"
+  },
+  {
+    "id": "n3-v-0103",
+    "word": "集中",
+    "reading": "しゅうちゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "concentration (on a task)",
+      "focusing one's attention"
+    ],
+    "hint": "concentration, focusing the mind"
+  },
+  {
+    "id": "n3-v-0104",
+    "word": "収入",
+    "reading": "しゅうにゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "income",
+      "earnings",
+      "revenue"
+    ],
+    "hint": "income, revenue"
+  },
+  {
+    "id": "n3-v-0105",
+    "word": "住民",
+    "reading": "じゅうみん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "inhabitant",
+      "resident",
+      "citizen"
+    ],
+    "hint": "inhabitants, residents"
+  },
+  {
+    "id": "n3-v-0106",
+    "word": "重要",
+    "reading": "じゅうよう",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "important",
+      "essential",
+      "significant"
+    ],
+    "hint": "important, essential"
+  },
+  {
+    "id": "n3-v-0107",
+    "word": "修理",
+    "reading": "しゅうり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "repair",
+      "mending",
+      "fixing"
+    ],
+    "hint": "repairing, mending"
+  },
+  {
+    "id": "n3-v-0108",
+    "word": "主義",
+    "reading": "しゅぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "doctrine",
+      "rule",
+      "principle"
+    ],
+    "hint": "doctrine, cause, principle"
+  },
+  {
+    "id": "n3-v-0109",
+    "word": "宿泊",
+    "reading": "しゅくはく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "accommodation",
+      "lodging"
+    ],
+    "hint": "lodging"
+  },
+  {
+    "id": "n3-v-0110",
+    "word": "手術",
+    "reading": "しゅじゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "surgery",
+      "operation",
+      "procedure"
+    ],
+    "hint": "surgical operation"
+  },
+  {
+    "id": "n3-v-0111",
+    "word": "首相",
+    "reading": "しゅしょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prime minister",
+      "chancellor (Germany, Austria, etc.)",
+      "premier"
+    ],
+    "hint": "Prime Minister"
+  },
+  {
+    "id": "n3-v-0112",
+    "word": "手段",
+    "reading": "しゅだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "means",
+      "way",
+      "method"
+    ],
+    "hint": "means, way, measure"
+  },
+  {
+    "id": "n3-v-0113",
+    "word": "主張",
+    "reading": "しゅちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "claim",
+      "insistence",
+      "assertion"
+    ],
+    "hint": "claim, insistence, assertion"
+  },
+  {
+    "id": "n3-v-0114",
+    "word": "出場",
+    "reading": "しゅつじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "participation (in a tournament, match, race, etc.)",
+      "entry",
+      "taking part (in)"
+    ],
+    "hint": "participation"
+  },
+  {
+    "id": "n3-v-0115",
+    "word": "出身",
+    "reading": "しゅっしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "one's origin (e.g. city, country, parentage, school)"
+    ],
+    "hint": "come from"
+  },
+  {
+    "id": "n3-v-0116",
+    "word": "出版",
+    "reading": "しゅっぱん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "publication"
+    ],
+    "hint": "publication"
+  },
+  {
+    "id": "n3-v-0117",
+    "word": "首都",
+    "reading": "しゅと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(national) capital (city)",
+      "metropolis"
+    ],
+    "hint": "capital city"
+  },
+  {
+    "id": "n3-v-0118",
+    "word": "主婦",
+    "reading": "しゅふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "housewife",
+      "mistress (of the house)",
+      "homemaker"
+    ],
+    "hint": "housewife"
+  },
+  {
+    "id": "n3-v-0119",
+    "word": "主要",
+    "reading": "しゅよう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "chief",
+      "main",
+      "principal"
+    ],
+    "hint": "chief, main"
+  },
+  {
+    "id": "n3-v-0120",
+    "word": "需要",
+    "reading": "じゅよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "demand",
+      "need"
+    ],
+    "hint": "demand"
+  }
+]

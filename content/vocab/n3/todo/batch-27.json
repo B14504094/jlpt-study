@@ -1,0 +1,864 @@
+[
+  {
+    "id": "n3-v-1561",
+    "word": "同一",
+    "reading": "どういつ",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "identical",
+      "same",
+      "one and the same"
+    ],
+    "hint": "identity, sameness, similarity"
+  },
+  {
+    "id": "n3-v-1562",
+    "word": "銅貨",
+    "reading": "どうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "copper coin"
+    ],
+    "hint": "copper coin"
+  },
+  {
+    "id": "n3-v-1563",
+    "word": "当時",
+    "reading": "とうじ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "at that time",
+      "in those days"
+    ],
+    "hint": "at that time, in those days (same as そのころ)"
+  },
+  {
+    "id": "n3-v-1564",
+    "word": "動詞",
+    "reading": "どうし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "verb"
+    ],
+    "hint": "verb"
+  },
+  {
+    "id": "n3-v-1565",
+    "word": "同時",
+    "reading": "どうじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "same time"
+    ],
+    "hint": "simultaneous(ly), same time"
+  },
+  {
+    "id": "n3-v-1566",
+    "word": "どうしても",
+    "reading": "どうしても",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "by all means",
+      "at any cost",
+      "no matter what"
+    ],
+    "hint": "at any cost, no matter what, no matter how hard one tries"
+  },
+  {
+    "id": "n3-v-1567",
+    "word": "どうぞよろしく",
+    "reading": "どうぞよろしく",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "pleased to meet you",
+      "how do you do"
+    ],
+    "hint": "pleased to meet you"
+  },
+  {
+    "id": "n3-v-1568",
+    "word": "到着",
+    "reading": "とうちゃく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "arrival"
+    ],
+    "hint": "arrival"
+  },
+  {
+    "id": "n3-v-1569",
+    "word": "道徳",
+    "reading": "どうとく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "morals",
+      "morality"
+    ],
+    "hint": "morals"
+  },
+  {
+    "id": "n3-v-1570",
+    "word": "投票",
+    "reading": "とうひょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "voting",
+      "ballot",
+      "poll"
+    ],
+    "hint": "voting, poll"
+  },
+  {
+    "id": "n3-v-1571",
+    "word": "東洋",
+    "reading": "とうよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the East",
+      "the Orient",
+      "(East) Asia"
+    ],
+    "hint": "Orient"
+  },
+  {
+    "id": "n3-v-1572",
+    "word": "同様",
+    "reading": "どうよう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "suf"
+    ],
+    "en": [
+      "same",
+      "similar",
+      "(just) like"
+    ],
+    "hint": "identical, same (kind), like"
+  },
+  {
+    "id": "n3-v-1573",
+    "word": "童謡",
+    "reading": "どうよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "children's song",
+      "nursery rhyme"
+    ],
+    "hint": "children's song, nursery rhyme"
+  },
+  {
+    "id": "n3-v-1574",
+    "word": "同僚",
+    "reading": "どうりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "coworker",
+      "co-worker",
+      "colleague"
+    ],
+    "hint": "colleague; co-worker"
+  },
+  {
+    "id": "n3-v-1575",
+    "word": "道路",
+    "reading": "どうろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "road",
+      "highway"
+    ],
+    "hint": "road"
+  },
+  {
+    "id": "n3-v-1576",
+    "word": "通す",
+    "reading": "とおす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to let pass",
+      "to allow through",
+      "to let through",
+      "to pass (a student, applicant, etc.)"
+    ],
+    "hint": "to let pass, to overlook, to continue"
+  },
+  {
+    "id": "n3-v-1577",
+    "word": "通り過ぎる",
+    "reading": "とおりすぎる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to go past",
+      "to pass",
+      "to pass by"
+    ],
+    "hint": "to pass, to pass through"
+  },
+  {
+    "id": "n3-v-1578",
+    "word": "都会",
+    "reading": "とかい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "city"
+    ],
+    "hint": "city"
+  },
+  {
+    "id": "n3-v-1579",
+    "word": "溶く",
+    "reading": "とく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to mix (e.g. water with flour)",
+      "to dissolve (salt in water, paint, etc.)",
+      "to mix in"
+    ],
+    "hint": "to dissolve (paint)"
+  },
+  {
+    "id": "n3-v-1580",
+    "word": "解く",
+    "reading": "とく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to solve",
+      "to work out",
+      "to answer"
+    ],
+    "hint": "to unfasten; answer, solve"
+  },
+  {
+    "id": "n3-v-1581",
+    "word": "どく",
+    "reading": "どく",
+    "alt": [
+      "退く"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to step aside",
+      "to move (out of the way)",
+      "to make way"
+    ],
+    "hint": "to retreat, to recede, to withdraw"
+  },
+  {
+    "id": "n3-v-1582",
+    "word": "毒",
+    "reading": "どく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "poison",
+      "toxicant",
+      "venom"
+    ],
+    "hint": "poison, toxicant"
+  },
+  {
+    "id": "n3-v-1583",
+    "word": "得意",
+    "reading": "とくい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "satisfaction",
+      "pride",
+      "triumph"
+    ],
+    "hint": "pride, triumph, prosperity"
+  },
+  {
+    "id": "n3-v-1584",
+    "word": "読書",
+    "reading": "どくしょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "reading (books)"
+    ],
+    "hint": "reading"
+  },
+  {
+    "id": "n3-v-1585",
+    "word": "独身",
+    "reading": "どくしん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "unmarried",
+      "single"
+    ],
+    "hint": "single, unmarried"
+  },
+  {
+    "id": "n3-v-1586",
+    "word": "特徴",
+    "reading": "とくちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feature",
+      "trait",
+      "characteristic"
+    ],
+    "hint": "characteristic(s); feature(s); trait(s)"
+  },
+  {
+    "id": "n3-v-1587",
+    "word": "特長",
+    "reading": "とくちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "strong point",
+      "forte",
+      "merit"
+    ],
+    "hint": "forte, merit"
+  },
+  {
+    "id": "n3-v-1588",
+    "word": "独特",
+    "reading": "どくとく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "peculiarity",
+      "uniqueness",
+      "characteristic"
+    ],
+    "hint": "peculiarity, uniqueness, characteristic"
+  },
+  {
+    "id": "n3-v-1589",
+    "word": "独立",
+    "reading": "どくりつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "independence",
+      "self-reliance",
+      "supporting oneself"
+    ],
+    "hint": "independence (e.g., Ind. Day), self-support"
+  },
+  {
+    "id": "n3-v-1590",
+    "word": "溶ける",
+    "reading": "とける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to melt",
+      "to liquefy",
+      "to soften (e.g. through heat)"
+    ],
+    "hint": "to melt, to thaw, to dissolve"
+  },
+  {
+    "id": "n3-v-1591",
+    "word": "解ける",
+    "reading": "とける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to come loose",
+      "to come untied",
+      "to come undone"
+    ],
+    "hint": "to come untied, to come apart"
+  },
+  {
+    "id": "n3-v-1592",
+    "word": "どこか",
+    "reading": "どこか",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "somewhere"
+    ],
+    "hint": "somewhere, anywhere"
+  },
+  {
+    "id": "n3-v-1593",
+    "word": "ところが",
+    "reading": "ところが",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "even so",
+      "however",
+      "still"
+    ],
+    "hint": "however, while, even if"
+  },
+  {
+    "id": "n3-v-1594",
+    "word": "ところで",
+    "reading": "ところで",
+    "pos": [
+      "prt",
+      "conj"
+    ],
+    "en": [
+      "even if",
+      "no matter (what, where, how, etc.)"
+    ],
+    "hint": "by the way; even if"
+  },
+  {
+    "id": "n3-v-1595",
+    "word": "登山",
+    "reading": "とざん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "mountain climbing",
+      "mountaineering",
+      "ascent of a mountain"
+    ],
+    "hint": "mountain-climbing"
+  },
+  {
+    "id": "n3-v-1596",
+    "word": "都市",
+    "reading": "とし",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "town",
+      "city",
+      "municipal"
+    ],
+    "hint": "town, city, urban"
+  },
+  {
+    "id": "n3-v-1597",
+    "word": "年月",
+    "reading": "としつき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "months and years"
+    ],
+    "hint": "months and years"
+  },
+  {
+    "id": "n3-v-1598",
+    "word": "図書",
+    "reading": "としょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "books"
+    ],
+    "hint": "books"
+  },
+  {
+    "id": "n3-v-1599",
+    "word": "年寄",
+    "reading": "としより",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "old person",
+      "elderly person",
+      "senior citizen"
+    ],
+    "hint": "old people, the aged"
+  },
+  {
+    "id": "n3-v-1600",
+    "word": "閉じる",
+    "reading": "とじる",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to close (e.g. book, eyes, meeting, etc.)",
+      "to shut"
+    ],
+    "hint": "to close (e.g., book, eyes), to shut"
+  },
+  {
+    "id": "n3-v-1601",
+    "word": "途端",
+    "reading": "とたん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "just (now, at the moment, etc.)",
+      "just as",
+      "in the act of"
+    ],
+    "hint": "just (now, at the moment, etc.)"
+  },
+  {
+    "id": "n3-v-1602",
+    "word": "土地",
+    "reading": "とち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "plot of land",
+      "lot",
+      "soil"
+    ],
+    "hint": "plot of land, lot, soil"
+  },
+  {
+    "id": "n3-v-1603",
+    "word": "突然",
+    "reading": "とつぜん",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "abrupt",
+      "sudden",
+      "unexpected"
+    ],
+    "hint": "abruptly, suddenly, unexpectedly"
+  },
+  {
+    "id": "n3-v-1604",
+    "word": "トップ",
+    "reading": "トップ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "top",
+      "top position"
+    ],
+    "hint": "top"
+  },
+  {
+    "id": "n3-v-1605",
+    "word": "届く",
+    "reading": "とどく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to reach",
+      "to touch",
+      "to get to"
+    ],
+    "hint": "to reach"
+  },
+  {
+    "id": "n3-v-1606",
+    "word": "とにかく",
+    "reading": "とにかく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "anyway",
+      "anyhow",
+      "at any rate"
+    ],
+    "hint": "anyhow, at any rate, anyway"
+  },
+  {
+    "id": "n3-v-1607",
+    "word": "飛ばす",
+    "reading": "とばす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to skip over",
+      "to leave out",
+      "to omit"
+    ],
+    "hint": "to skip over, to omit"
+  },
+  {
+    "id": "n3-v-1608",
+    "word": "飛び出す",
+    "reading": "とびだす",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to jump out",
+      "to leap out",
+      "to fly out"
+    ],
+    "hint": "to jump out, to rush out, to fly out"
+  },
+  {
+    "id": "n3-v-1609",
+    "word": "留める",
+    "reading": "とめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stop",
+      "to turn off"
+    ],
+    "hint": "to fasten, to turn off, to detain"
+  },
+  {
+    "id": "n3-v-1610",
+    "word": "泊める",
+    "reading": "とめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to give shelter to",
+      "to lodge",
+      "to put up"
+    ],
+    "hint": "to have someone stay (over night) (v.t.)"
+  },
+  {
+    "id": "n3-v-1611",
+    "word": "友",
+    "reading": "とも",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friend",
+      "companion",
+      "comrade"
+    ],
+    "hint": "friend, companion, pal"
+  },
+  {
+    "id": "n3-v-1612",
+    "word": "ともに",
+    "reading": "ともに",
+    "alt": [
+      "共に"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "together",
+      "jointly"
+    ],
+    "hint": "sharing with, participate in"
+  },
+  {
+    "id": "n3-v-1613",
+    "word": "虎",
+    "reading": "とら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tiger (Panthera tigris)"
+    ],
+    "hint": "tiger"
+  },
+  {
+    "id": "n3-v-1614",
+    "word": "ドライブ",
+    "reading": "ドライブ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "drive",
+      "trip by car",
+      "driving"
+    ],
+    "hint": "drive, driving"
+  },
+  {
+    "id": "n3-v-1615",
+    "word": "トラック",
+    "reading": "トラック",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(running) track"
+    ],
+    "hint": "truck; (running) track"
+  },
+  {
+    "id": "n3-v-1616",
+    "word": "ドラマ",
+    "reading": "ドラマ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(non-documentary) television series",
+      "TV drama",
+      "teledrama",
+      "drama"
+    ],
+    "hint": "drama"
+  },
+  {
+    "id": "n3-v-1617",
+    "word": "トランプ",
+    "reading": "トランプ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(Western) playing cards"
+    ],
+    "hint": "playing cards (lit: trump)"
+  },
+  {
+    "id": "n3-v-1618",
+    "word": "取り上げる",
+    "reading": "とりあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to pick up",
+      "to adopt (a proposal)",
+      "to take up (a topic)"
+    ],
+    "hint": "to take up, to pick up; to confiscate"
+  },
+  {
+    "id": "n3-v-1619",
+    "word": "努力",
+    "reading": "どりょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "effort",
+      "exertion",
+      "endeavour"
+    ],
+    "hint": "great effort, exertion, endeavor"
+  },
+  {
+    "id": "n3-v-1620",
+    "word": "トレーニング",
+    "reading": "トレーニング",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "training (for a skill, job, sport, etc.)",
+      "practice",
+      "working out",
+      "workout"
+    ],
+    "hint": "training"
+  }
+]

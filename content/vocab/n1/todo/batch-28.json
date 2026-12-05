@@ -1,0 +1,880 @@
+[
+  {
+    "id": "n1-v-1621",
+    "word": "絶える",
+    "reading": "たえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to die out",
+      "to peter out",
+      "to become extinct"
+    ],
+    "hint": "to die out, to become extinct"
+  },
+  {
+    "id": "n1-v-1622",
+    "word": "断える",
+    "reading": "たえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to die out",
+      "to peter out",
+      "to become extinct"
+    ],
+    "hint": "to cease, to become extinct"
+  },
+  {
+    "id": "n1-v-1623",
+    "word": "打開",
+    "reading": "だかい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "break in the deadlock"
+    ],
+    "hint": "solution, breakthrough"
+  },
+  {
+    "id": "n1-v-1624",
+    "word": "焚火",
+    "reading": "たきび",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "open-air fire (e.g. for garden refuse)",
+      "bonfire",
+      "campfire",
+      "open fire (e.g. in a kitchen)"
+    ],
+    "hint": "(open) fire"
+  },
+  {
+    "id": "n1-v-1625",
+    "word": "妥協",
+    "reading": "だきょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "compromise",
+      "giving in"
+    ],
+    "hint": "compromise, giving in"
+  },
+  {
+    "id": "n1-v-1626",
+    "word": "たくましい",
+    "reading": "たくましい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "burly",
+      "strong",
+      "sturdy"
+    ],
+    "hint": "burly, strong, sturdy"
+  },
+  {
+    "id": "n1-v-1627",
+    "word": "巧み",
+    "reading": "たくみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "craft",
+      "craftsmanship",
+      "skill"
+    ],
+    "hint": "skill, cleverness"
+  },
+  {
+    "id": "n1-v-1628",
+    "word": "丈",
+    "reading": "たけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "height",
+      "stature",
+      "length (esp. of clothing)"
+    ],
+    "hint": "length, height"
+  },
+  {
+    "id": "n1-v-1629",
+    "word": "打撃",
+    "reading": "だげき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blow",
+      "shock",
+      "strike"
+    ],
+    "hint": "blow, damage; batting (baseball)"
+  },
+  {
+    "id": "n1-v-1630",
+    "word": "妥結",
+    "reading": "だけつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "settlement",
+      "an agreement"
+    ],
+    "hint": "agreement"
+  },
+  {
+    "id": "n1-v-1631",
+    "word": "駄作",
+    "reading": "ださく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "poor piece of work",
+      "rubbish",
+      "trash"
+    ],
+    "hint": "poor work"
+  },
+  {
+    "id": "n1-v-1632",
+    "word": "足し算",
+    "reading": "たしざん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "addition"
+    ],
+    "hint": "addition"
+  },
+  {
+    "id": "n1-v-1633",
+    "word": "多数決",
+    "reading": "たすうけつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "majority decision",
+      "majority vote",
+      "majority rule"
+    ],
+    "hint": "majority rule"
+  },
+  {
+    "id": "n1-v-1634",
+    "word": "助け",
+    "reading": "たすけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "assistance",
+      "help",
+      "aid"
+    ],
+    "hint": "assistance"
+  },
+  {
+    "id": "n1-v-1635",
+    "word": "携わる",
+    "reading": "たずさわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to engage in",
+      "to participate in",
+      "to take part in"
+    ],
+    "hint": "to engage, to involve"
+  },
+  {
+    "id": "n1-v-1636",
+    "word": "漂う",
+    "reading": "ただよう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to drift",
+      "to float",
+      "to waft (e.g. a scent)",
+      "to hang in the air"
+    ],
+    "hint": "to drift about, to float, to hang in air"
+  },
+  {
+    "id": "n1-v-1637",
+    "word": "立ち去る",
+    "reading": "たちさる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to leave",
+      "to depart",
+      "to take one's leave"
+    ],
+    "hint": "to leave, to depart"
+  },
+  {
+    "id": "n1-v-1638",
+    "word": "立ち寄る",
+    "reading": "たちよる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to drop by",
+      "to stop by",
+      "to drop in"
+    ],
+    "hint": "to stop by, to drop in for a short visit"
+  },
+  {
+    "id": "n1-v-1639",
+    "word": "抱っこ",
+    "reading": "だっこ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "carrying in one's arms (a baby, pet, doll, etc.)",
+      "holding"
+    ],
+    "hint": "(child's) hug"
+  },
+  {
+    "id": "n1-v-1640",
+    "word": "達者",
+    "reading": "たっしゃ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "in good health",
+      "healthy",
+      "well"
+    ],
+    "hint": "skillful, in good health"
+  },
+  {
+    "id": "n1-v-1641",
+    "word": "脱出",
+    "reading": "だっしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "escape",
+      "getting away (from)",
+      "getting out (of)"
+    ],
+    "hint": "escape"
+  },
+  {
+    "id": "n1-v-1642",
+    "word": "脱する",
+    "reading": "だっする",
+    "pos": [
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to escape from",
+      "to get out"
+    ],
+    "hint": "to escape from, to get out"
+  },
+  {
+    "id": "n1-v-1643",
+    "word": "達成",
+    "reading": "たっせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "achievement",
+      "attainment",
+      "accomplishment"
+    ],
+    "hint": "achievement"
+  },
+  {
+    "id": "n1-v-1644",
+    "word": "脱退",
+    "reading": "だったい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "withdrawal (e.g. from an organization)",
+      "secession",
+      "leaving"
+    ],
+    "hint": "secession, withdrawal"
+  },
+  {
+    "id": "n1-v-1645",
+    "word": "だったら",
+    "reading": "だったら",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "then",
+      "in that case",
+      "if so"
+    ],
+    "hint": "if it's the case"
+  },
+  {
+    "id": "n1-v-1646",
+    "word": "立て替える",
+    "reading": "たてかえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to pay for someone else (with the expectation of being reimbursed later)",
+      "to lend someone the money to pay for (e.g. rent)",
+      "to make a temporary payment on someone's behalf"
+    ],
+    "hint": "to pay in advance, to pay for another"
+  },
+  {
+    "id": "n1-v-1647",
+    "word": "建前",
+    "reading": "たてまえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "face",
+      "official stance",
+      "public position or attitude (as opposed to private thoughts)"
+    ],
+    "hint": "position; stance one takes in public; principle"
+  },
+  {
+    "id": "n1-v-1648",
+    "word": "奉る",
+    "reading": "たてまつる",
+    "pos": [
+      "v5",
+      "aux"
+    ],
+    "en": [
+      "to do respectfully"
+    ],
+    "hint": "to offer, to do respectfully"
+  },
+  {
+    "id": "n1-v-1649",
+    "word": "だと",
+    "reading": "だと",
+    "pos": [
+      "aux"
+    ],
+    "en": [
+      "be",
+      "is"
+    ],
+    "hint": "if it's the case"
+  },
+  {
+    "id": "n1-v-1650",
+    "word": "他動詞",
+    "reading": "たどうし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "transitive verb"
+    ],
+    "hint": "transitive verb (direct object)"
+  },
+  {
+    "id": "n1-v-1651",
+    "word": "辿り着く",
+    "reading": "たどりつく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to (finally) arrive at",
+      "to reach (at last)",
+      "to (manage to) get to"
+    ],
+    "hint": "to reach, to make it somehow"
+  },
+  {
+    "id": "n1-v-1652",
+    "word": "たどる",
+    "reading": "たどる",
+    "alt": [
+      "辿る"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to follow (a road, path, etc.)",
+      "to trace",
+      "to head towards (of a situation)",
+      "to go in the direction of"
+    ],
+    "hint": "to follow (road, to pursue (course), to follow up"
+  },
+  {
+    "id": "n1-v-1653",
+    "word": "束ねる",
+    "reading": "たばねる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to tie up in a bundle (e.g. straw, hair, bills, letters)",
+      "to bundle",
+      "to sheathe"
+    ],
+    "hint": "to tie up in a bundle, to control"
+  },
+  {
+    "id": "n1-v-1654",
+    "word": "だぶだぶ",
+    "reading": "だぶだぶ",
+    "pos": [
+      "vs",
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "loose (of clothing)",
+      "baggy"
+    ],
+    "hint": "loose, baggy"
+  },
+  {
+    "id": "n1-v-1655",
+    "word": "他方",
+    "reading": "たほう",
+    "pos": [
+      "n",
+      "adj-no",
+      "conj"
+    ],
+    "en": [
+      "one (esp. of two)",
+      "the other",
+      "one way",
+      "on the other hand"
+    ],
+    "hint": "another side, on the other hand"
+  },
+  {
+    "id": "n1-v-1656",
+    "word": "多忙",
+    "reading": "たぼう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "being very busy",
+      "busyness"
+    ],
+    "hint": "busy"
+  },
+  {
+    "id": "n1-v-1657",
+    "word": "給う",
+    "reading": "たまう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to give"
+    ],
+    "hint": "to receive, to grant"
+  },
+  {
+    "id": "n1-v-1658",
+    "word": "魂",
+    "reading": "たましい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "soul",
+      "spirit",
+      "mind"
+    ],
+    "hint": "soul, spirit"
+  },
+  {
+    "id": "n1-v-1659",
+    "word": "溜まり",
+    "reading": "たまり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gathering spot"
+    ],
+    "hint": "collected things, gathering place, arrears"
+  },
+  {
+    "id": "n1-v-1660",
+    "word": "賜る",
+    "reading": "たまわる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to give",
+      "to bestow",
+      "to confer"
+    ],
+    "hint": "to grant, to bestow"
+  },
+  {
+    "id": "n1-v-1661",
+    "word": "保つ",
+    "reading": "たもつ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to keep",
+      "to preserve",
+      "to hold"
+    ],
+    "hint": "to keep, to preserve, to sustain"
+  },
+  {
+    "id": "n1-v-1662",
+    "word": "たやすい",
+    "reading": "たやすい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "easy",
+      "simple",
+      "light"
+    ],
+    "hint": "easy, simple, light"
+  },
+  {
+    "id": "n1-v-1663",
+    "word": "多様",
+    "reading": "たよう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "diverse",
+      "various"
+    ],
+    "hint": "diversity, variety"
+  },
+  {
+    "id": "n1-v-1664",
+    "word": "だるい",
+    "reading": "だるい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sluggish",
+      "languid",
+      "listless"
+    ],
+    "hint": "sluggish, feel heavy (tired), languid"
+  },
+  {
+    "id": "n1-v-1665",
+    "word": "たるみ",
+    "reading": "たるみ",
+    "alt": [
+      "弛み"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slack",
+      "slackening",
+      "sagginess"
+    ],
+    "hint": "slack, slackening"
+  },
+  {
+    "id": "n1-v-1666",
+    "word": "たるむ",
+    "reading": "たるむ",
+    "alt": [
+      "弛む"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to slacken",
+      "to loosen",
+      "to relax"
+    ],
+    "hint": "to slacken, to loosen, to relax"
+  },
+  {
+    "id": "n1-v-1667",
+    "word": "垂れる",
+    "reading": "たれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to hang",
+      "to droop",
+      "to dangle"
+    ],
+    "hint": "to hang, to droop; to drip"
+  },
+  {
+    "id": "n1-v-1668",
+    "word": "タレント",
+    "reading": "タレント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(TV or radio) entertainer",
+      "television personality",
+      "radio personality",
+      "talent"
+    ],
+    "hint": "talent, star, personality"
+  },
+  {
+    "id": "n1-v-1669",
+    "word": "タワー",
+    "reading": "タワー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tower"
+    ],
+    "hint": "tower"
+  },
+  {
+    "id": "n1-v-1670",
+    "word": "単一",
+    "reading": "たんいつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "single",
+      "simple",
+      "sole"
+    ],
+    "hint": "single, simple, sole"
+  },
+  {
+    "id": "n1-v-1671",
+    "word": "短歌",
+    "reading": "たんか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tanka",
+      "31-mora Japanese poem"
+    ],
+    "hint": "31-syllable Japanese poem"
+  },
+  {
+    "id": "n1-v-1672",
+    "word": "担架",
+    "reading": "たんか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stretcher",
+      "litter",
+      "gurney"
+    ],
+    "hint": "stretcher, litter"
+  },
+  {
+    "id": "n1-v-1673",
+    "word": "短気",
+    "reading": "たんき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "short temper",
+      "quick temper",
+      "hot temper"
+    ],
+    "hint": "quick temper"
+  },
+  {
+    "id": "n1-v-1674",
+    "word": "団結",
+    "reading": "だんけつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "unity",
+      "union",
+      "solidarity"
+    ],
+    "hint": "unity, union, solidarity"
+  },
+  {
+    "id": "n1-v-1675",
+    "word": "探検",
+    "reading": "たんけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exploration",
+      "expedition"
+    ],
+    "hint": "exploration, expedition"
+  },
+  {
+    "id": "n1-v-1676",
+    "word": "断言",
+    "reading": "だんげん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "assertion",
+      "declaration",
+      "affirmation"
+    ],
+    "hint": "assertion, declaration, affirmation"
+  },
+  {
+    "id": "n1-v-1677",
+    "word": "短縮",
+    "reading": "たんしゅく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "shortening",
+      "contraction",
+      "reduction"
+    ],
+    "hint": "shortening, abbreviation, reduction"
+  },
+  {
+    "id": "n1-v-1678",
+    "word": "断然",
+    "reading": "だんぜん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "firmly",
+      "flatly",
+      "resolutely"
+    ],
+    "hint": "firmly, absolutely, definitely"
+  },
+  {
+    "id": "n1-v-1679",
+    "word": "炭素",
+    "reading": "たんそ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "carbon (C)"
+    ],
+    "hint": "carbon (C)"
+  },
+  {
+    "id": "n1-v-1680",
+    "word": "短大",
+    "reading": "たんだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "junior college"
+    ],
+    "hint": "junior college"
+  }
+]

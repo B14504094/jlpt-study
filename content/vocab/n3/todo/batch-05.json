@@ -1,0 +1,876 @@
+[
+  {
+    "id": "n3-v-0241",
+    "word": "スピーチ",
+    "reading": "スピーチ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "speech"
+    ],
+    "hint": "speech"
+  },
+  {
+    "id": "n3-v-0242",
+    "word": "すべて",
+    "reading": "すべて",
+    "alt": [
+      "全て"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "everything",
+      "all",
+      "the whole",
+      "entirely"
+    ],
+    "hint": "all, the whole, entirely"
+  },
+  {
+    "id": "n3-v-0243",
+    "word": "済ませる",
+    "reading": "すませる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to finish",
+      "to make an end of",
+      "to get through with"
+    ],
+    "hint": "to be finished"
+  },
+  {
+    "id": "n3-v-0244",
+    "word": "角",
+    "reading": "すみ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "corner",
+      "nook",
+      "recess"
+    ],
+    "hint": "corner"
+  },
+  {
+    "id": "n3-v-0245",
+    "word": "墨",
+    "reading": "すみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sumi",
+      "India ink",
+      "Chinese ink",
+      "squid ink"
+    ],
+    "hint": "ink"
+  },
+  {
+    "id": "n3-v-0246",
+    "word": "すみません",
+    "reading": "すみません",
+    "pos": [
+      "int",
+      "exp"
+    ],
+    "en": [
+      "excuse me",
+      "pardon me",
+      "I'm sorry"
+    ],
+    "hint": "sorry, excuse me"
+  },
+  {
+    "id": "n3-v-0247",
+    "word": "澄む",
+    "reading": "すむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become clear (water, air, etc.)",
+      "to become transparent"
+    ],
+    "hint": "to clear (e.g., weather), to become transparent"
+  },
+  {
+    "id": "n3-v-0248",
+    "word": "清む",
+    "reading": "すむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become clear (water, air, etc.)",
+      "to become transparent"
+    ],
+    "hint": "to clear (e.g., weather), to become transparent"
+  },
+  {
+    "id": "n3-v-0249",
+    "word": "刷る",
+    "reading": "する",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to print"
+    ],
+    "hint": "to print"
+  },
+  {
+    "id": "n3-v-0250",
+    "word": "鋭い",
+    "reading": "するどい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sharp (knife, claws, etc.)",
+      "pointed",
+      "sharp (pain, tone, etc.)",
+      "acute"
+    ],
+    "hint": "pointed, sharp"
+  },
+  {
+    "id": "n3-v-0251",
+    "word": "すれ違う",
+    "reading": "すれちがう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to pass (by) each other",
+      "to brush past"
+    ],
+    "hint": "to pass by one another"
+  },
+  {
+    "id": "n3-v-0252",
+    "word": "ずれる",
+    "reading": "ずれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to slide",
+      "to slip off",
+      "to get dislocated"
+    ],
+    "hint": "move, off the point"
+  },
+  {
+    "id": "n3-v-0253",
+    "word": "正",
+    "reading": "せい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "(logical) true",
+      "regular"
+    ],
+    "hint": "(logical) true, regular"
+  },
+  {
+    "id": "n3-v-0254",
+    "word": "生",
+    "reading": "せい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "life",
+      "living"
+    ],
+    "hint": "birth"
+  },
+  {
+    "id": "n3-v-0255",
+    "word": "性",
+    "reading": "せい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sex",
+      "gender"
+    ],
+    "hint": "sex, gender"
+  },
+  {
+    "id": "n3-v-0256",
+    "word": "姓",
+    "reading": "せい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "surname",
+      "family name"
+    ],
+    "hint": "surname, family name"
+  },
+  {
+    "id": "n3-v-0257",
+    "word": "せい",
+    "reading": "せい",
+    "alt": [
+      "所為"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "consequence",
+      "outcome",
+      "result"
+    ],
+    "hint": "cause, reason, fault"
+  },
+  {
+    "id": "n3-v-0258",
+    "word": "税",
+    "reading": "ぜい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "tax"
+    ],
+    "hint": "tax"
+  },
+  {
+    "id": "n3-v-0259",
+    "word": "性格",
+    "reading": "せいかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "character (of a person)",
+      "personality",
+      "disposition"
+    ],
+    "hint": "character, personality"
+  },
+  {
+    "id": "n3-v-0260",
+    "word": "正確",
+    "reading": "せいかく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "accurate",
+      "correct",
+      "precise"
+    ],
+    "hint": "accurate, punctuality, exact"
+  },
+  {
+    "id": "n3-v-0261",
+    "word": "世紀",
+    "reading": "せいき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "century",
+      "of the century (e.g. fight of the century)"
+    ],
+    "hint": "century"
+  },
+  {
+    "id": "n3-v-0262",
+    "word": "請求",
+    "reading": "せいきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "claim",
+      "demand",
+      "charge"
+    ],
+    "hint": "claim, demand, request"
+  },
+  {
+    "id": "n3-v-0263",
+    "word": "税金",
+    "reading": "ぜいきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tax",
+      "duty"
+    ],
+    "hint": "tax, duty"
+  },
+  {
+    "id": "n3-v-0264",
+    "word": "清潔",
+    "reading": "せいけつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "clean",
+      "hygienic",
+      "sanitary"
+    ],
+    "hint": "clean"
+  },
+  {
+    "id": "n3-v-0265",
+    "word": "制限",
+    "reading": "せいげん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "restriction",
+      "restraint",
+      "limitation"
+    ],
+    "hint": "restriction, restraint, limitation"
+  },
+  {
+    "id": "n3-v-0266",
+    "word": "成功",
+    "reading": "せいこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "success",
+      "achievement",
+      "succeeding (in life)",
+      "(worldly) success"
+    ],
+    "hint": "success, hit"
+  },
+  {
+    "id": "n3-v-0267",
+    "word": "正式",
+    "reading": "せいしき",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "formal",
+      "official",
+      "regular"
+    ],
+    "hint": "official, formal"
+  },
+  {
+    "id": "n3-v-0268",
+    "word": "性質",
+    "reading": "せいしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nature (of a person)",
+      "disposition",
+      "temperament",
+      "quality"
+    ],
+    "hint": "nature, property, disposition"
+  },
+  {
+    "id": "n3-v-0269",
+    "word": "精神",
+    "reading": "せいしん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mind",
+      "spirit",
+      "soul"
+    ],
+    "hint": "mind, soul, spirit"
+  },
+  {
+    "id": "n3-v-0270",
+    "word": "成人",
+    "reading": "せいじん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "adult",
+      "grown-up",
+      "becoming an adult",
+      "coming of age"
+    ],
+    "hint": "adult"
+  },
+  {
+    "id": "n3-v-0271",
+    "word": "せいぜい",
+    "reading": "せいぜい",
+    "alt": [
+      "精々"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at the most",
+      "at best"
+    ],
+    "hint": "at the most, at best"
+  },
+  {
+    "id": "n3-v-0272",
+    "word": "成績",
+    "reading": "せいせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "results",
+      "record",
+      "grades"
+    ],
+    "hint": "grade (i.e., on a test), academic record"
+  },
+  {
+    "id": "n3-v-0273",
+    "word": "製造",
+    "reading": "せいぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "manufacture",
+      "production"
+    ],
+    "hint": "manufacture, production"
+  },
+  {
+    "id": "n3-v-0274",
+    "word": "贅沢",
+    "reading": "ぜいたく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "luxury",
+      "extravagance"
+    ],
+    "hint": "luxury, extravagance"
+  },
+  {
+    "id": "n3-v-0275",
+    "word": "成長",
+    "reading": "せいちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "growth",
+      "development",
+      "growing up",
+      "growth (of a company, the economy, etc.)"
+    ],
+    "hint": "growth"
+  },
+  {
+    "id": "n3-v-0276",
+    "word": "生長",
+    "reading": "せいちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "growth (of a plant)"
+    ],
+    "hint": "growth"
+  },
+  {
+    "id": "n3-v-0277",
+    "word": "制度",
+    "reading": "せいど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "system",
+      "institution",
+      "organization"
+    ],
+    "hint": "system, institution"
+  },
+  {
+    "id": "n3-v-0278",
+    "word": "青年",
+    "reading": "せいねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "youth",
+      "young man"
+    ],
+    "hint": "youth, young man"
+  },
+  {
+    "id": "n3-v-0279",
+    "word": "生年月日",
+    "reading": "せいねんがっぴ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "birth date",
+      "date of birth",
+      "DOB"
+    ],
+    "hint": "birth date"
+  },
+  {
+    "id": "n3-v-0280",
+    "word": "製品",
+    "reading": "せいひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "manufactured goods",
+      "finished goods",
+      "product"
+    ],
+    "hint": "manufactured goods, finished goods"
+  },
+  {
+    "id": "n3-v-0281",
+    "word": "政府",
+    "reading": "せいふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "government",
+      "administration",
+      "ministry"
+    ],
+    "hint": "government, administration"
+  },
+  {
+    "id": "n3-v-0282",
+    "word": "生物",
+    "reading": "せいぶつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "living thing",
+      "organism",
+      "creature"
+    ],
+    "hint": "living thing, organism"
+  },
+  {
+    "id": "n3-v-0283",
+    "word": "生命",
+    "reading": "せいめい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "life",
+      "existence",
+      "(one's) working life",
+      "career"
+    ],
+    "hint": "life"
+  },
+  {
+    "id": "n3-v-0284",
+    "word": "整理",
+    "reading": "せいり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sorting",
+      "arrangement",
+      "organization"
+    ],
+    "hint": "sorting, arrangement"
+  },
+  {
+    "id": "n3-v-0285",
+    "word": "咳",
+    "reading": "せき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cough",
+      "coughing",
+      "tussis"
+    ],
+    "hint": "cough"
+  },
+  {
+    "id": "n3-v-0286",
+    "word": "石炭",
+    "reading": "せきたん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "coal"
+    ],
+    "hint": "coal"
+  },
+  {
+    "id": "n3-v-0287",
+    "word": "責任",
+    "reading": "せきにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "duty",
+      "responsibility (incl. supervision of staff)"
+    ],
+    "hint": "duty, responsibility"
+  },
+  {
+    "id": "n3-v-0288",
+    "word": "石油",
+    "reading": "せきゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "oil",
+      "petroleum"
+    ],
+    "hint": "oil, petroleum, kerosene"
+  },
+  {
+    "id": "n3-v-0289",
+    "word": "世間",
+    "reading": "せけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "world",
+      "society",
+      "people"
+    ],
+    "hint": "world, society"
+  },
+  {
+    "id": "n3-v-0290",
+    "word": "説",
+    "reading": "せつ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "theory",
+      "doctrine"
+    ],
+    "hint": "theory"
+  },
+  {
+    "id": "n3-v-0291",
+    "word": "積極的",
+    "reading": "せっきょくてき",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "positive",
+      "assertive",
+      "active"
+    ],
+    "hint": "positive, active, proactive"
+  },
+  {
+    "id": "n3-v-0292",
+    "word": "設計",
+    "reading": "せっけい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "plan",
+      "design",
+      "layout"
+    ],
+    "hint": "plan, design"
+  },
+  {
+    "id": "n3-v-0293",
+    "word": "絶対",
+    "reading": "ぜったい",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "absolutely",
+      "definitely",
+      "unconditionally",
+      "absoluteness"
+    ],
+    "hint": "definitely, without fail, absoluteness"
+  },
+  {
+    "id": "n3-v-0294",
+    "word": "セット",
+    "reading": "セット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "set (of things)",
+      "combo",
+      "set (in a play, film, etc.)",
+      "movie set"
+    ],
+    "hint": "set"
+  },
+  {
+    "id": "n3-v-0295",
+    "word": "愛",
+    "reading": "あい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "love",
+      "affection",
+      "care"
+    ],
+    "hint": "love"
+  },
+  {
+    "id": "n3-v-0296",
+    "word": "相変わらず",
+    "reading": "あいかわらず",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "as usual",
+      "as always",
+      "as before"
+    ],
+    "hint": "as ever, as usual"
+  },
+  {
+    "id": "n3-v-0297",
+    "word": "愛情",
+    "reading": "あいじょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "love",
+      "affection"
+    ],
+    "hint": "love, affection"
+  },
+  {
+    "id": "n3-v-0298",
+    "word": "合図",
+    "reading": "あいず",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "sign",
+      "signal",
+      "cue"
+    ],
+    "hint": "sign, signal"
+  },
+  {
+    "id": "n3-v-0299",
+    "word": "アイスクリーム",
+    "reading": "アイスクリーム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ice cream"
+    ],
+    "hint": "ice cream"
+  },
+  {
+    "id": "n3-v-0300",
+    "word": "愛する",
+    "reading": "あいする",
+    "pos": [
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to love"
+    ],
+    "hint": "to love"
+  }
+]

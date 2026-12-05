@@ -1,0 +1,868 @@
+[
+  {
+    "id": "n3-v-1501",
+    "word": "つぐ",
+    "reading": "つぐ",
+    "alt": [
+      "注ぐ"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pour (into a vessel)",
+      "to fill (a cup, bowl, etc.) with",
+      "to dish out (food or drink)"
+    ],
+    "hint": "to pour (into)"
+  },
+  {
+    "id": "n3-v-1502",
+    "word": "伝わる",
+    "reading": "つたわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be handed down (from generation to generation)",
+      "to be passed down"
+    ],
+    "hint": "to be handed down, to be transmitted"
+  },
+  {
+    "id": "n3-v-1503",
+    "word": "土",
+    "reading": "つち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "earth",
+      "soil",
+      "dirt"
+    ],
+    "hint": "earth, soil"
+  },
+  {
+    "id": "n3-v-1504",
+    "word": "続き",
+    "reading": "つづき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "continuation",
+      "rest (of the story, work, etc.)",
+      "next installment"
+    ],
+    "hint": "sequel, continuation"
+  },
+  {
+    "id": "n3-v-1505",
+    "word": "包み",
+    "reading": "つつみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bundle",
+      "package",
+      "parcel"
+    ],
+    "hint": "bundle, package"
+  },
+  {
+    "id": "n3-v-1506",
+    "word": "勤め",
+    "reading": "つとめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "service",
+      "duty",
+      "business"
+    ],
+    "hint": "work, employment"
+  },
+  {
+    "id": "n3-v-1507",
+    "word": "務め",
+    "reading": "つとめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "service",
+      "duty",
+      "business"
+    ],
+    "hint": "duty"
+  },
+  {
+    "id": "n3-v-1508",
+    "word": "つながる",
+    "reading": "つながる",
+    "alt": [
+      "繋がる"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be related (e.g. to a matter)",
+      "to be connected (to)",
+      "to have something to do (with)"
+    ],
+    "hint": "to be connected to, to be related to"
+  },
+  {
+    "id": "n3-v-1509",
+    "word": "つなぐ",
+    "reading": "つなぐ",
+    "alt": [
+      "繋ぐ"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tie",
+      "to fasten",
+      "to restrain"
+    ],
+    "hint": "to tie, to fasten, to connect"
+  },
+  {
+    "id": "n3-v-1510",
+    "word": "つなげる",
+    "reading": "つなげる",
+    "alt": [
+      "繋げる"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to connect"
+    ],
+    "hint": "to connect"
+  },
+  {
+    "id": "n3-v-1511",
+    "word": "常に",
+    "reading": "つねに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "always",
+      "constantly",
+      "at all times"
+    ],
+    "hint": "always (same as いつも) (written expression)"
+  },
+  {
+    "id": "n3-v-1512",
+    "word": "翼",
+    "reading": "つばさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wing"
+    ],
+    "hint": "wings"
+  },
+  {
+    "id": "n3-v-1513",
+    "word": "つまり",
+    "reading": "つまり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "that is to say",
+      "that is",
+      "in other words"
+    ],
+    "hint": "namely; in other words; in short"
+  },
+  {
+    "id": "n3-v-1514",
+    "word": "罪",
+    "reading": "つみ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "crime",
+      "sin",
+      "wrongdoing"
+    ],
+    "hint": "crime, fault, indiscretion"
+  },
+  {
+    "id": "n3-v-1515",
+    "word": "積む",
+    "reading": "つむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pile up",
+      "to stack"
+    ],
+    "hint": "to pile up, to stack"
+  },
+  {
+    "id": "n3-v-1516",
+    "word": "詰める",
+    "reading": "つめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to go through thoroughly",
+      "to work out (details)",
+      "to bring to a conclusion"
+    ],
+    "hint": "to pack, to shorten, to work out (details)"
+  },
+  {
+    "id": "n3-v-1517",
+    "word": "積もる",
+    "reading": "つもる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to pile up",
+      "to accumulate"
+    ],
+    "hint": "to pile up"
+  },
+  {
+    "id": "n3-v-1518",
+    "word": "梅雨",
+    "reading": "つゆ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(East Asian) rainy season (in Japan, usu. from early June to mid-July)",
+      "rain during the rainy season"
+    ],
+    "hint": "rainy season"
+  },
+  {
+    "id": "n3-v-1519",
+    "word": "つらい",
+    "reading": "つらい",
+    "alt": [
+      "辛い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "painful",
+      "bitter",
+      "heart-breaking"
+    ],
+    "hint": "painful, heart-breaking"
+  },
+  {
+    "id": "n3-v-1520",
+    "word": "釣",
+    "reading": "つり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fishing",
+      "angling"
+    ],
+    "hint": "fishing"
+  },
+  {
+    "id": "n3-v-1521",
+    "word": "連れ",
+    "reading": "つれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "companion",
+      "company"
+    ],
+    "hint": "companion, company"
+  },
+  {
+    "id": "n3-v-1522",
+    "word": "出",
+    "reading": "で",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "coming out",
+      "going out",
+      "outflow"
+    ],
+    "hint": "outflow, coming (going) out, graduate (of)"
+  },
+  {
+    "id": "n3-v-1523",
+    "word": "出会い",
+    "reading": "であい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "meeting",
+      "rendezvous",
+      "encounter"
+    ],
+    "hint": "meeting, rendezvous, encounter"
+  },
+  {
+    "id": "n3-v-1524",
+    "word": "出合い",
+    "reading": "であい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "meeting",
+      "rendezvous",
+      "encounter"
+    ],
+    "hint": "an encounter"
+  },
+  {
+    "id": "n3-v-1525",
+    "word": "出会う",
+    "reading": "であう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to meet (by chance)",
+      "to come across",
+      "to run across"
+    ],
+    "hint": "to meet by chance, to come across, to happen to encounter"
+  },
+  {
+    "id": "n3-v-1526",
+    "word": "提案",
+    "reading": "ていあん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "proposal",
+      "proposition",
+      "suggestion"
+    ],
+    "hint": "proposal, proposition, suggestion"
+  },
+  {
+    "id": "n3-v-1527",
+    "word": "定期",
+    "reading": "ていき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fixed period",
+      "fixed term",
+      "fixed-term commuter pass"
+    ],
+    "hint": "fixed term"
+  },
+  {
+    "id": "n3-v-1528",
+    "word": "抵抗",
+    "reading": "ていこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "resistance",
+      "opposition",
+      "standing up to"
+    ],
+    "hint": "resistance, opposition"
+  },
+  {
+    "id": "n3-v-1529",
+    "word": "提出",
+    "reading": "ていしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "presentation (of documents)",
+      "submission (of an application, report, etc.)",
+      "production (e.g. of evidence)"
+    ],
+    "hint": "presentation, submission, filing"
+  },
+  {
+    "id": "n3-v-1530",
+    "word": "停電",
+    "reading": "ていでん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "power outage",
+      "power failure",
+      "power cut"
+    ],
+    "hint": "failure of electricity"
+  },
+  {
+    "id": "n3-v-1531",
+    "word": "程度",
+    "reading": "ていど",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "degree",
+      "amount",
+      "grade"
+    ],
+    "hint": "degree, amount, level"
+  },
+  {
+    "id": "n3-v-1532",
+    "word": "停留所",
+    "reading": "ていりゅうじょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stop (bus, tram, etc.)",
+      "station",
+      "stopping place"
+    ],
+    "hint": "bus or tram stop"
+  },
+  {
+    "id": "n3-v-1533",
+    "word": "デート",
+    "reading": "デート",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "date (with someone)",
+      "(social) outing (for two)",
+      "date night"
+    ],
+    "hint": "date (in the sense of 'social engagement' only)"
+  },
+  {
+    "id": "n3-v-1534",
+    "word": "敵",
+    "reading": "てき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opponent",
+      "rival",
+      "adversary",
+      "menace"
+    ],
+    "hint": "enemy, rival"
+  },
+  {
+    "id": "n3-v-1535",
+    "word": "出来事",
+    "reading": "できごと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "occurrence",
+      "happening",
+      "incident"
+    ],
+    "hint": "incident happening, event"
+  },
+  {
+    "id": "n3-v-1536",
+    "word": "適する",
+    "reading": "てきする",
+    "pos": [
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "to fit",
+      "to suit"
+    ],
+    "hint": "to fit, to suit"
+  },
+  {
+    "id": "n3-v-1537",
+    "word": "適切",
+    "reading": "てきせつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "appropriate",
+      "suitable",
+      "fitting"
+    ],
+    "hint": "appropriate, adequate, relevance"
+  },
+  {
+    "id": "n3-v-1538",
+    "word": "適度",
+    "reading": "てきど",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "moderate (degree)",
+      "proper (amount)",
+      "temperate"
+    ],
+    "hint": "moderate"
+  },
+  {
+    "id": "n3-v-1539",
+    "word": "適用",
+    "reading": "てきよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "application (of a rule, law, method, etc.)"
+    ],
+    "hint": "applying"
+  },
+  {
+    "id": "n3-v-1540",
+    "word": "できれば",
+    "reading": "できれば",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "if possible"
+    ],
+    "hint": "if possible…"
+  },
+  {
+    "id": "n3-v-1541",
+    "word": "手品",
+    "reading": "てじな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "magic (illusion)",
+      "conjuring",
+      "magic trick"
+    ],
+    "hint": "conjuring trick, magic"
+  },
+  {
+    "id": "n3-v-1542",
+    "word": "ですから",
+    "reading": "ですから",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "therefore",
+      "accordingly"
+    ],
+    "hint": "therefore"
+  },
+  {
+    "id": "n3-v-1543",
+    "word": "鉄",
+    "reading": "てつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "iron (Fe)",
+      "iron (will, discipline, lady, etc.)"
+    ],
+    "hint": "iron"
+  },
+  {
+    "id": "n3-v-1544",
+    "word": "哲学",
+    "reading": "てつがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "philosophy"
+    ],
+    "hint": "philosophy"
+  },
+  {
+    "id": "n3-v-1545",
+    "word": "手伝い",
+    "reading": "てつだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "helper",
+      "assistant"
+    ],
+    "hint": "help, helper, assistant"
+  },
+  {
+    "id": "n3-v-1546",
+    "word": "徹底",
+    "reading": "てってい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "thoroughness",
+      "completeness",
+      "consistency"
+    ],
+    "hint": "thoroughness, completeness"
+  },
+  {
+    "id": "n3-v-1547",
+    "word": "鉄道",
+    "reading": "てつどう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "railroad",
+      "railway",
+      "rail transport"
+    ],
+    "hint": "railway; railroad"
+  },
+  {
+    "id": "n3-v-1548",
+    "word": "徹夜",
+    "reading": "てつや",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "staying up all night"
+    ],
+    "hint": "staying up all night, sleepless night"
+  },
+  {
+    "id": "n3-v-1549",
+    "word": "手間",
+    "reading": "てま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "time",
+      "labour",
+      "labor"
+    ],
+    "hint": "time, labor"
+  },
+  {
+    "id": "n3-v-1550",
+    "word": "デモ",
+    "reading": "デモ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(giving a) demo",
+      "demonstration",
+      "presentation"
+    ],
+    "hint": "demo, demonstration"
+  },
+  {
+    "id": "n3-v-1551",
+    "word": "典型",
+    "reading": "てんけい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "type",
+      "pattern",
+      "model"
+    ],
+    "hint": "type, pattern, archetypal"
+  },
+  {
+    "id": "n3-v-1552",
+    "word": "天候",
+    "reading": "てんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weather"
+    ],
+    "hint": "weather"
+  },
+  {
+    "id": "n3-v-1553",
+    "word": "電子",
+    "reading": "でんし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "electron",
+      "electronic"
+    ],
+    "hint": "electron; electronic"
+  },
+  {
+    "id": "n3-v-1554",
+    "word": "テント",
+    "reading": "テント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tent"
+    ],
+    "hint": "tent"
+  },
+  {
+    "id": "n3-v-1555",
+    "word": "伝統",
+    "reading": "でんとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tradition",
+      "convention"
+    ],
+    "hint": "tradition, convention"
+  },
+  {
+    "id": "n3-v-1556",
+    "word": "天然",
+    "reading": "てんねん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "nature",
+      "spontaneity"
+    ],
+    "hint": "nature, spontaneity"
+  },
+  {
+    "id": "n3-v-1557",
+    "word": "問い",
+    "reading": "とい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "question",
+      "query"
+    ],
+    "hint": "question, query"
+  },
+  {
+    "id": "n3-v-1558",
+    "word": "党",
+    "reading": "とう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "party (political)"
+    ],
+    "hint": "party (political)"
+  },
+  {
+    "id": "n3-v-1559",
+    "word": "塔",
+    "reading": "とう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "tower",
+      "steeple",
+      "spire",
+      "stupa"
+    ],
+    "hint": "tower, pagoda"
+  },
+  {
+    "id": "n3-v-1560",
+    "word": "答案",
+    "reading": "とうあん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "examination paper",
+      "examination script",
+      "answer sheet"
+    ],
+    "hint": "examination paper, examination script"
+  }
+]

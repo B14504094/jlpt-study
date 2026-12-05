@@ -1,0 +1,871 @@
+[
+  {
+    "id": "n1-v-0481",
+    "word": "寝かせる",
+    "reading": "ねかせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to lay (something) down",
+      "to put on its side",
+      "to (let) ferment",
+      "to (let) age"
+    ],
+    "hint": "to put to bed, to lay down, to ferment"
+  },
+  {
+    "id": "n1-v-0482",
+    "word": "ねじまわし",
+    "reading": "ねじまわし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "screwdriver"
+    ],
+    "hint": "screwdriver"
+  },
+  {
+    "id": "n1-v-0483",
+    "word": "ねじれる",
+    "reading": "ねじれる",
+    "alt": [
+      "捩れる"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get twisted",
+      "to get crooked",
+      "to get warped"
+    ],
+    "hint": "twist, strain"
+  },
+  {
+    "id": "n1-v-0484",
+    "word": "妬む",
+    "reading": "ねたむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to be jealous of",
+      "to envy",
+      "to begrudge"
+    ],
+    "hint": "to be jealous, to be envious"
+  },
+  {
+    "id": "n1-v-0485",
+    "word": "ねだる",
+    "reading": "ねだる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to beg",
+      "to pester",
+      "to plead"
+    ],
+    "hint": "to nag, to demand"
+  },
+  {
+    "id": "n1-v-0486",
+    "word": "熱意",
+    "reading": "ねつい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zeal",
+      "enthusiasm",
+      "ardor"
+    ],
+    "hint": "zeal, enthusiasm"
+  },
+  {
+    "id": "n1-v-0487",
+    "word": "熱湯",
+    "reading": "ねっとう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "boiling water"
+    ],
+    "hint": "boiling water"
+  },
+  {
+    "id": "n1-v-0488",
+    "word": "熱量",
+    "reading": "ねつりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "quantity of heat (e.g. in calories, BTU, etc.)",
+      "heat value",
+      "calorific value"
+    ],
+    "hint": "calorific value"
+  },
+  {
+    "id": "n1-v-0489",
+    "word": "粘り",
+    "reading": "ねばり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stickiness",
+      "viscosity"
+    ],
+    "hint": "stickiness, viscosity"
+  },
+  {
+    "id": "n1-v-0490",
+    "word": "粘る",
+    "reading": "ねばる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be sticky",
+      "to be adhesive"
+    ],
+    "hint": "to be sticky, to be adhesive, to persist, to stick to"
+  },
+  {
+    "id": "n1-v-0491",
+    "word": "値引き",
+    "reading": "ねびき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "price reduction",
+      "discount"
+    ],
+    "hint": "price reduction, discount"
+  },
+  {
+    "id": "n1-v-0492",
+    "word": "根回し",
+    "reading": "ねまわし",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "laying the groundwork",
+      "behind-the-scenes maneuvering",
+      "consensus-building process"
+    ],
+    "hint": "making necessary arrangements"
+  },
+  {
+    "id": "n1-v-0493",
+    "word": "眠たい",
+    "reading": "ねむたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "sleepy",
+      "drowsy"
+    ],
+    "hint": "sleepy"
+  },
+  {
+    "id": "n1-v-0494",
+    "word": "練る",
+    "reading": "ねる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to knead",
+      "to thicken into a paste (stirring over a flame)",
+      "to polish (a plan, etc.)",
+      "to refine"
+    ],
+    "hint": "to knead, to work over, to polish up"
+  },
+  {
+    "id": "n1-v-0495",
+    "word": "念",
+    "reading": "ねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sense",
+      "idea",
+      "thought"
+    ],
+    "hint": "sense, feeling, desire"
+  },
+  {
+    "id": "n1-v-0496",
+    "word": "年賀",
+    "reading": "ねんが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "New Year's greetings",
+      "New Year's call",
+      "New Year's gift"
+    ],
+    "hint": "New Year's greetings, New Year's card"
+  },
+  {
+    "id": "n1-v-0497",
+    "word": "念願",
+    "reading": "ねんがん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "one's heart's desire",
+      "one's dearest wish"
+    ],
+    "hint": "one's heart's desire, earnest petition"
+  },
+  {
+    "id": "n1-v-0498",
+    "word": "年号",
+    "reading": "ねんごう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "name of an imperial era (e.g. Heisei, Shōwa)",
+      "Japanese era name"
+    ],
+    "hint": "name of an era, year number"
+  },
+  {
+    "id": "n1-v-0499",
+    "word": "燃焼",
+    "reading": "ねんしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "burning",
+      "combustion"
+    ],
+    "hint": "burning, combustion"
+  },
+  {
+    "id": "n1-v-0500",
+    "word": "年長",
+    "reading": "ねんちょう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "senior",
+      "older"
+    ],
+    "hint": "seniority"
+  },
+  {
+    "id": "n1-v-0501",
+    "word": "燃料",
+    "reading": "ねんりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fuel"
+    ],
+    "hint": "fuel"
+  },
+  {
+    "id": "n1-v-0502",
+    "word": "年輪",
+    "reading": "ねんりん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "annual tree ring",
+      "growth ring"
+    ],
+    "hint": "annual tree ring"
+  },
+  {
+    "id": "n1-v-0503",
+    "word": "ノイローゼ",
+    "reading": "ノイローゼ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "neurosis",
+      "nervous breakdown",
+      "mental problem"
+    ],
+    "hint": "neurosis (GER: Neurose)"
+  },
+  {
+    "id": "n1-v-0504",
+    "word": "農耕",
+    "reading": "のうこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "farming",
+      "agriculture",
+      "cultivation"
+    ],
+    "hint": "farming, agriculture"
+  },
+  {
+    "id": "n1-v-0505",
+    "word": "農場",
+    "reading": "のうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "farm (agriculture)"
+    ],
+    "hint": "farm"
+  },
+  {
+    "id": "n1-v-0506",
+    "word": "農地",
+    "reading": "のうち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "agricultural land",
+      "farmland"
+    ],
+    "hint": "agricultural land"
+  },
+  {
+    "id": "n1-v-0507",
+    "word": "納入",
+    "reading": "のうにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "payment (of taxes, fees, etc.)",
+      "supply (of goods)",
+      "delivery"
+    ],
+    "hint": "payment, supply"
+  },
+  {
+    "id": "n1-v-0508",
+    "word": "逃す",
+    "reading": "のがす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to set free",
+      "to let go"
+    ],
+    "hint": "to let loose, to set free, to let escape"
+  },
+  {
+    "id": "n1-v-0509",
+    "word": "逃れる",
+    "reading": "のがれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to escape"
+    ],
+    "hint": "to escape"
+  },
+  {
+    "id": "n1-v-0510",
+    "word": "軒並",
+    "reading": "のきなみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "row of houses"
+    ],
+    "hint": "row of houses; uniformly"
+  },
+  {
+    "id": "n1-v-0511",
+    "word": "望ましい",
+    "reading": "のぞましい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "desirable",
+      "hoped for",
+      "preferable"
+    ],
+    "hint": "desirable, hoped for"
+  },
+  {
+    "id": "n1-v-0512",
+    "word": "乗っ取る",
+    "reading": "のっとる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take possession of (forcibly)",
+      "to take over (a company, account, etc.)",
+      "to capture (a castle, enemy position, etc.)"
+    ],
+    "hint": "to capture, to occupy, to take over"
+  },
+  {
+    "id": "n1-v-0513",
+    "word": "のどか",
+    "reading": "のどか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "tranquil",
+      "calm",
+      "quiet"
+    ],
+    "hint": "tranquil, calm, quiet"
+  },
+  {
+    "id": "n1-v-0514",
+    "word": "罵る",
+    "reading": "ののしる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to abuse (verbally)",
+      "to curse at",
+      "to shout abuse at"
+    ],
+    "hint": "to speak ill of, to abuse"
+  },
+  {
+    "id": "n1-v-0515",
+    "word": "延べ",
+    "reading": "のべ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "credit (buying)"
+    ],
+    "hint": "futures, credit (buying), stretching, total"
+  },
+  {
+    "id": "n1-v-0516",
+    "word": "飲み込む",
+    "reading": "のみこむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to swallow",
+      "to gulp down"
+    ],
+    "hint": "to gulp down, to swallow deeply, to understand"
+  },
+  {
+    "id": "n1-v-0517",
+    "word": "乗り込む",
+    "reading": "のりこむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to board (a train, plane, etc.)",
+      "to get into (a car)",
+      "to get on (a bus)"
+    ],
+    "hint": "to board, to get into (a car); to march into, to enter"
+  },
+  {
+    "id": "n1-v-0518",
+    "word": "刃",
+    "reading": "は",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "edge (of a knife or sword)",
+      "blade"
+    ],
+    "hint": "blade, sword"
+  },
+  {
+    "id": "n1-v-0519",
+    "word": "〜派",
+    "reading": "は",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "group",
+      "faction",
+      "clique"
+    ],
+    "hint": "group, party, section (mil)"
+  },
+  {
+    "id": "n1-v-0520",
+    "word": "バー",
+    "reading": "バー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bar",
+      "tavern",
+      "barroom"
+    ],
+    "hint": "bar"
+  },
+  {
+    "id": "n1-v-0521",
+    "word": "把握",
+    "reading": "はあく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "grasp (of the situation, meaning, etc.)",
+      "understanding",
+      "control"
+    ],
+    "hint": "grasp, catch, understanding"
+  },
+  {
+    "id": "n1-v-0522",
+    "word": "廃棄",
+    "reading": "はいき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "disposal",
+      "abandonment",
+      "scrapping"
+    ],
+    "hint": "disposal, abandon, discarding"
+  },
+  {
+    "id": "n1-v-0523",
+    "word": "配給",
+    "reading": "はいきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "distribution (e.g. films, rice)"
+    ],
+    "hint": "distribution (e.g., films, rice"
+  },
+  {
+    "id": "n1-v-0524",
+    "word": "ばい菌",
+    "reading": "ばいきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "germ",
+      "germs",
+      "bacteria"
+    ],
+    "hint": "bacteria, germ(s)"
+  },
+  {
+    "id": "n1-v-0525",
+    "word": "配偶者",
+    "reading": "はいぐうしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spouse",
+      "wife",
+      "husband"
+    ],
+    "hint": "spouse"
+  },
+  {
+    "id": "n1-v-0526",
+    "word": "拝啓",
+    "reading": "はいけい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Dear (so and so)",
+      "Dear Sir",
+      "Dear Madam"
+    ],
+    "hint": "-- a formal greeting used at the beginning of a letter --"
+  },
+  {
+    "id": "n1-v-0527",
+    "word": "背景",
+    "reading": "はいけい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "background",
+      "scenery",
+      "backdrop"
+    ],
+    "hint": "background, scenery, setting"
+  },
+  {
+    "id": "n1-v-0528",
+    "word": "背後",
+    "reading": "はいご",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "back",
+      "rear"
+    ],
+    "hint": "back, rear"
+  },
+  {
+    "id": "n1-v-0529",
+    "word": "廃止",
+    "reading": "はいし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "abolition",
+      "discontinuance",
+      "discontinuation"
+    ],
+    "hint": "abolition, repeal"
+  },
+  {
+    "id": "n1-v-0530",
+    "word": "拝借",
+    "reading": "はいしゃく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "borrowing"
+    ],
+    "hint": "(humble) (polite) borrowing"
+  },
+  {
+    "id": "n1-v-0531",
+    "word": "排除",
+    "reading": "はいじょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exclusion",
+      "removal",
+      "elimination"
+    ],
+    "hint": "exclusion, removal, rejection"
+  },
+  {
+    "id": "n1-v-0532",
+    "word": "賠償",
+    "reading": "ばいしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "compensation",
+      "reparations",
+      "indemnity"
+    ],
+    "hint": "reparations, indemnity, compensation"
+  },
+  {
+    "id": "n1-v-0533",
+    "word": "排水",
+    "reading": "はいすい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "drainage",
+      "draining",
+      "pumping out (water)"
+    ],
+    "hint": "drainage"
+  },
+  {
+    "id": "n1-v-0534",
+    "word": "敗戦",
+    "reading": "はいせん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "defeat",
+      "lost battle",
+      "losing a war"
+    ],
+    "hint": "defeat, losing a war"
+  },
+  {
+    "id": "n1-v-0535",
+    "word": "配置",
+    "reading": "はいち",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "arrangement (of resources)",
+      "deployment",
+      "stationing"
+    ],
+    "hint": "arrangement (of resources), disposition"
+  },
+  {
+    "id": "n1-v-0536",
+    "word": "配布",
+    "reading": "はいふ",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "distribution"
+    ],
+    "hint": "distribution"
+  },
+  {
+    "id": "n1-v-0537",
+    "word": "配分",
+    "reading": "はいぶん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "distribution",
+      "allotment"
+    ],
+    "hint": "distribution, allotment"
+  },
+  {
+    "id": "n1-v-0538",
+    "word": "敗北",
+    "reading": "はいぼく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "defeat",
+      "loss",
+      "reverse"
+    ],
+    "hint": "defeat (as a verb it means 'to be defeated')"
+  },
+  {
+    "id": "n1-v-0539",
+    "word": "倍率",
+    "reading": "ばいりつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "magnification",
+      "leverage",
+      "amplification"
+    ],
+    "hint": "diameter, magnification"
+  },
+  {
+    "id": "n1-v-0540",
+    "word": "配慮",
+    "reading": "はいりょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "consideration",
+      "concern",
+      "attention"
+    ],
+    "hint": "consideration, concern, forethought"
+  }
+]

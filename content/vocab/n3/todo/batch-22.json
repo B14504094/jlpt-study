@@ -1,0 +1,886 @@
+[
+  {
+    "id": "n3-v-1261",
+    "word": "刑",
+    "reading": "けい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "penalty",
+      "sentence",
+      "punishment"
+    ],
+    "hint": "penalty, sentence, punishment"
+  },
+  {
+    "id": "n3-v-1262",
+    "word": "経緯",
+    "reading": "けいい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "details",
+      "particulars",
+      "sequence of events"
+    ],
+    "hint": "sequence of events, course"
+  },
+  {
+    "id": "n3-v-1263",
+    "word": "計器",
+    "reading": "けいき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "meter",
+      "gauge"
+    ],
+    "hint": "meter, gauge"
+  },
+  {
+    "id": "n3-v-1264",
+    "word": "契機",
+    "reading": "けいき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "opportunity",
+      "chance"
+    ],
+    "hint": "opportunity, chance"
+  },
+  {
+    "id": "n3-v-1265",
+    "word": "携帯",
+    "reading": "けいたい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "carrying (on one's person or in the hand)",
+      "mobile phone",
+      "cell phone"
+    ],
+    "hint": "carrying something; mobile telephone"
+  },
+  {
+    "id": "n3-v-1266",
+    "word": "形態",
+    "reading": "けいたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "form",
+      "shape",
+      "figure"
+    ],
+    "hint": "form, shape, figure"
+  },
+  {
+    "id": "n3-v-1267",
+    "word": "血管",
+    "reading": "けっかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blood vessel",
+      "vein"
+    ],
+    "hint": "blood vessel"
+  },
+  {
+    "id": "n3-v-1268",
+    "word": "決行",
+    "reading": "けっこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "doing (with resolve)",
+      "carrying out (e.g. a plan)"
+    ],
+    "hint": "doing (with resolve), carrying out (e.g., a plan)"
+  },
+  {
+    "id": "n3-v-1269",
+    "word": "件",
+    "reading": "けん",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "matter",
+      "affair",
+      "case"
+    ],
+    "hint": "matter, case, item"
+  },
+  {
+    "id": "n3-v-1270",
+    "word": "減少",
+    "reading": "げんしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "decrease",
+      "reduction",
+      "decline"
+    ],
+    "hint": "decrease, reduction, decline"
+  },
+  {
+    "id": "n3-v-1271",
+    "word": "公演",
+    "reading": "こうえん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "public performance"
+    ],
+    "hint": "public performance"
+  },
+  {
+    "id": "n3-v-1272",
+    "word": "後悔",
+    "reading": "こうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "regret",
+      "repentance",
+      "remorse"
+    ],
+    "hint": "regret, repentance"
+  },
+  {
+    "id": "n3-v-1273",
+    "word": "航海",
+    "reading": "こうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "(sea) voyage",
+      "navigation",
+      "sailing"
+    ],
+    "hint": "sail, voyage"
+  },
+  {
+    "id": "n3-v-1274",
+    "word": "拘束",
+    "reading": "こうそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "restriction",
+      "restraint",
+      "binding"
+    ],
+    "hint": "restriction, restraint"
+  },
+  {
+    "id": "n3-v-1275",
+    "word": "荒廃",
+    "reading": "こうはい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "ruin",
+      "destruction",
+      "devastation"
+    ],
+    "hint": "ruin"
+  },
+  {
+    "id": "n3-v-1276",
+    "word": "降伏",
+    "reading": "こうふく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "surrender",
+      "capitulation",
+      "submission"
+    ],
+    "hint": "capitulation, surrender, submission"
+  },
+  {
+    "id": "n3-v-1277",
+    "word": "興奮",
+    "reading": "こうふん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "excitement",
+      "stimulation",
+      "agitation"
+    ],
+    "hint": "excitement, stimulation"
+  },
+  {
+    "id": "n3-v-1278",
+    "word": "語句",
+    "reading": "ごく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "words and phrases",
+      "words"
+    ],
+    "hint": "words, phrases"
+  },
+  {
+    "id": "n3-v-1279",
+    "word": "個々",
+    "reading": "ここ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "individual",
+      "one by one",
+      "separate"
+    ],
+    "hint": "individual, one by one"
+  },
+  {
+    "id": "n3-v-1280",
+    "word": "故人",
+    "reading": "こじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the deceased",
+      "the departed"
+    ],
+    "hint": "the deceased"
+  },
+  {
+    "id": "n3-v-1281",
+    "word": "小銭",
+    "reading": "こぜに",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "small change",
+      "pocket change",
+      "coins"
+    ],
+    "hint": "coins, small change"
+  },
+  {
+    "id": "n3-v-1282",
+    "word": "ことによると",
+    "reading": "ことによると",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "possibly",
+      "maybe",
+      "perhaps"
+    ],
+    "hint": "(depending on the circumstances)"
+  },
+  {
+    "id": "n3-v-1283",
+    "word": "コンテスト",
+    "reading": "コンテスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "contest"
+    ],
+    "hint": "contest"
+  },
+  {
+    "id": "n3-v-1284",
+    "word": "採集",
+    "reading": "さいしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "collecting",
+      "gathering"
+    ],
+    "hint": "collecting, gathering"
+  },
+  {
+    "id": "n3-v-1285",
+    "word": "作",
+    "reading": "さく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "work (e.g. of art)",
+      "piece",
+      "production",
+      "harvest"
+    ],
+    "hint": "a work, a harvest"
+  },
+  {
+    "id": "n3-v-1286",
+    "word": "策",
+    "reading": "さく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "plan",
+      "policy",
+      "means"
+    ],
+    "hint": "plan, policy"
+  },
+  {
+    "id": "n3-v-1287",
+    "word": "設備",
+    "reading": "せつび",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "equipment",
+      "facilities",
+      "installation"
+    ],
+    "hint": "equipment, device, facilities"
+  },
+  {
+    "id": "n3-v-1288",
+    "word": "絶滅",
+    "reading": "ぜつめつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "extinction",
+      "extermination"
+    ],
+    "hint": "destruction, extinction"
+  },
+  {
+    "id": "n3-v-1289",
+    "word": "節約",
+    "reading": "せつやく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "saving (e.g. time, money, resources)",
+      "economising",
+      "economizing"
+    ],
+    "hint": "economizing, saving"
+  },
+  {
+    "id": "n3-v-1290",
+    "word": "攻める",
+    "reading": "せめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to attack",
+      "to assault",
+      "to assail"
+    ],
+    "hint": "to attack, to assault"
+  },
+  {
+    "id": "n3-v-1291",
+    "word": "責める",
+    "reading": "せめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to condemn",
+      "to blame",
+      "to criticize"
+    ],
+    "hint": "to condemn, to blame, to criticize"
+  },
+  {
+    "id": "n3-v-1292",
+    "word": "善",
+    "reading": "ぜん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "good",
+      "goodness",
+      "right"
+    ],
+    "hint": "good, virtue"
+  },
+  {
+    "id": "n3-v-1293",
+    "word": "全",
+    "reading": "ぜん",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "all",
+      "whole",
+      "entire"
+    ],
+    "hint": "all, whole, entire"
+  },
+  {
+    "id": "n3-v-1294",
+    "word": "全員",
+    "reading": "ぜんいん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "all members",
+      "all hands",
+      "everyone"
+    ],
+    "hint": "all members"
+  },
+  {
+    "id": "n3-v-1295",
+    "word": "専攻",
+    "reading": "せんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "major subject",
+      "special study"
+    ],
+    "hint": "major subject, special study"
+  },
+  {
+    "id": "n3-v-1296",
+    "word": "全国",
+    "reading": "ぜんこく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the whole country"
+    ],
+    "hint": "the entire nation, country-wide, nation-wide"
+  },
+  {
+    "id": "n3-v-1297",
+    "word": "洗剤",
+    "reading": "せんざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "detergent",
+      "cleanser",
+      "cleaning agent"
+    ],
+    "hint": "detergent"
+  },
+  {
+    "id": "n3-v-1298",
+    "word": "先日",
+    "reading": "せんじつ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "the other day",
+      "a few days ago"
+    ],
+    "hint": "the other day, a few days ago"
+  },
+  {
+    "id": "n3-v-1299",
+    "word": "前者",
+    "reading": "ぜんしゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the former",
+      "the first"
+    ],
+    "hint": "the former"
+  },
+  {
+    "id": "n3-v-1300",
+    "word": "選手",
+    "reading": "せんしゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "player (of a sport)",
+      "athlete",
+      "team member"
+    ],
+    "hint": "player selected for a team (usually athletic)"
+  },
+  {
+    "id": "n3-v-1301",
+    "word": "全身",
+    "reading": "ぜんしん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "whole (body)",
+      "full-length (e.g. portrait)"
+    ],
+    "hint": "the whole body, full-length (portrait)"
+  },
+  {
+    "id": "n3-v-1302",
+    "word": "前進",
+    "reading": "ぜんしん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "advance",
+      "moving forward",
+      "progress"
+    ],
+    "hint": "advance, drive, progress"
+  },
+  {
+    "id": "n3-v-1303",
+    "word": "センター",
+    "reading": "センター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "centre",
+      "center"
+    ],
+    "hint": "center"
+  },
+  {
+    "id": "n3-v-1304",
+    "word": "全体",
+    "reading": "ぜんたい",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "whole",
+      "entirety"
+    ],
+    "hint": "whole, entirety, whatever (is the matter)"
+  },
+  {
+    "id": "n3-v-1305",
+    "word": "選択",
+    "reading": "せんたく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "choice",
+      "selection",
+      "option"
+    ],
+    "hint": "selection, choice"
+  },
+  {
+    "id": "n3-v-1306",
+    "word": "宣伝",
+    "reading": "せんでん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "publicity",
+      "advertisement",
+      "advertising"
+    ],
+    "hint": "advertisement, publicity"
+  },
+  {
+    "id": "n3-v-1307",
+    "word": "象",
+    "reading": "ぞう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "elephant (Elephantidae spp.)"
+    ],
+    "hint": "elephant"
+  },
+  {
+    "id": "n3-v-1308",
+    "word": "騒音",
+    "reading": "そうおん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "noise",
+      "din"
+    ],
+    "hint": "noise"
+  },
+  {
+    "id": "n3-v-1309",
+    "word": "増加",
+    "reading": "ぞうか",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "increase",
+      "rise",
+      "growth"
+    ],
+    "hint": "increase, addition"
+  },
+  {
+    "id": "n3-v-1310",
+    "word": "操作",
+    "reading": "そうさ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "operation",
+      "management",
+      "handling"
+    ],
+    "hint": "operation, management, processing"
+  },
+  {
+    "id": "n3-v-1311",
+    "word": "想像",
+    "reading": "そうぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "imagination",
+      "supposition",
+      "guess"
+    ],
+    "hint": "imagination, guess"
+  },
+  {
+    "id": "n3-v-1312",
+    "word": "相続",
+    "reading": "そうぞく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "succession",
+      "inheritance"
+    ],
+    "hint": "succession, inheritance"
+  },
+  {
+    "id": "n3-v-1313",
+    "word": "装置",
+    "reading": "そうち",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "equipment",
+      "device",
+      "installation"
+    ],
+    "hint": "equipment, installation, apparatus"
+  },
+  {
+    "id": "n3-v-1314",
+    "word": "相当",
+    "reading": "そうとう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "considerably",
+      "rather",
+      "quite"
+    ],
+    "hint": "considerably, fairly; worth ~"
+  },
+  {
+    "id": "n3-v-1315",
+    "word": "速度",
+    "reading": "そくど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "speed",
+      "velocity",
+      "pace"
+    ],
+    "hint": "speed, velocity, rate"
+  },
+  {
+    "id": "n3-v-1316",
+    "word": "底",
+    "reading": "そこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bottom",
+      "sole",
+      "bed (of a river)"
+    ],
+    "hint": "bottom, sole"
+  },
+  {
+    "id": "n3-v-1317",
+    "word": "そこで",
+    "reading": "そこで",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "so",
+      "accordingly",
+      "now"
+    ],
+    "hint": "so (conj.), accordingly"
+  },
+  {
+    "id": "n3-v-1318",
+    "word": "組織",
+    "reading": "そしき",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "organization",
+      "organisation",
+      "formation",
+      "structure"
+    ],
+    "hint": "organization; structure; tissue"
+  },
+  {
+    "id": "n3-v-1319",
+    "word": "そして",
+    "reading": "そして",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "and",
+      "and then",
+      "thus"
+    ],
+    "hint": "and then"
+  },
+  {
+    "id": "n3-v-1320",
+    "word": "注ぐ",
+    "reading": "そそぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pour (into)"
+    ],
+    "hint": "to pour (into)"
+  }
+]

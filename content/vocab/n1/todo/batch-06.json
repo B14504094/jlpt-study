@@ -1,0 +1,880 @@
+[
+  {
+    "id": "n1-v-0301",
+    "word": "尊ぶ",
+    "reading": "とうとぶ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to value",
+      "to prize",
+      "to esteem"
+    ],
+    "hint": "to value, to prize, to esteem"
+  },
+  {
+    "id": "n1-v-0302",
+    "word": "どうにか",
+    "reading": "どうにか",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "in some way or other",
+      "one way or another",
+      "somehow"
+    ],
+    "hint": "in some way or other, one way or another"
+  },
+  {
+    "id": "n1-v-0303",
+    "word": "投入",
+    "reading": "とうにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "investment",
+      "commitment (of funds, personnel, etc.)",
+      "injection"
+    ],
+    "hint": "throw, investment, making (an electrical circuit)"
+  },
+  {
+    "id": "n1-v-0304",
+    "word": "導入",
+    "reading": "どうにゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "introduction",
+      "bringing in",
+      "installation"
+    ],
+    "hint": "introduction, bringing in, leading in"
+  },
+  {
+    "id": "n1-v-0305",
+    "word": "当人",
+    "reading": "とうにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the person concerned",
+      "the person in question",
+      "the said person"
+    ],
+    "hint": "the one concerned, the said person"
+  },
+  {
+    "id": "n1-v-0306",
+    "word": "同封",
+    "reading": "どうふう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "enclosing (e.g. with a letter)"
+    ],
+    "hint": "enclosure (e.g., in a letter)"
+  },
+  {
+    "id": "n1-v-0307",
+    "word": "逃亡",
+    "reading": "とうぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "escape",
+      "flight",
+      "running away"
+    ],
+    "hint": "escape"
+  },
+  {
+    "id": "n1-v-0308",
+    "word": "冬眠",
+    "reading": "とうみん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "hibernation",
+      "winter sleep",
+      "brumation"
+    ],
+    "hint": "hibernation, winter sleep"
+  },
+  {
+    "id": "n1-v-0309",
+    "word": "同盟",
+    "reading": "どうめい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "alliance",
+      "union",
+      "league"
+    ],
+    "hint": "alliance, union, league"
+  },
+  {
+    "id": "n1-v-0310",
+    "word": "どうやら",
+    "reading": "どうやら",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "somehow or other",
+      "with difficulty",
+      "barely"
+    ],
+    "hint": "it seems like, somehow or other"
+  },
+  {
+    "id": "n1-v-0311",
+    "word": "動力",
+    "reading": "どうりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "power",
+      "motive power"
+    ],
+    "hint": "power, motive power, dynamic force"
+  },
+  {
+    "id": "n1-v-0312",
+    "word": "登録",
+    "reading": "とうろく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "registration",
+      "accession",
+      "register"
+    ],
+    "hint": "registration, register, record"
+  },
+  {
+    "id": "n1-v-0313",
+    "word": "討論",
+    "reading": "とうろん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "debate",
+      "discussion"
+    ],
+    "hint": "discussion; debate"
+  },
+  {
+    "id": "n1-v-0314",
+    "word": "遠ざかる",
+    "reading": "とおざかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go away",
+      "to become more distant",
+      "to fade away"
+    ],
+    "hint": "to go far off"
+  },
+  {
+    "id": "n1-v-0315",
+    "word": "遠回り",
+    "reading": "とおまわり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "detour",
+      "roundabout way"
+    ],
+    "hint": "detour, roundabout way"
+  },
+  {
+    "id": "n1-v-0316",
+    "word": "トーン",
+    "reading": "トーン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tone",
+      "tone (color)"
+    ],
+    "hint": "tone"
+  },
+  {
+    "id": "n1-v-0317",
+    "word": "とかく",
+    "reading": "とかく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at any rate",
+      "anyhow",
+      "anyway"
+    ],
+    "hint": "anyhow, anyway, in any case"
+  },
+  {
+    "id": "n1-v-0318",
+    "word": "とがめる",
+    "reading": "とがめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to blame",
+      "to reproach",
+      "to censure"
+    ],
+    "hint": "to blame, to rebuke"
+  },
+  {
+    "id": "n1-v-0319",
+    "word": "時折",
+    "reading": "ときおり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "sometimes",
+      "at intervals",
+      "occasionally"
+    ],
+    "hint": "sometimes"
+  },
+  {
+    "id": "n1-v-0320",
+    "word": "とぎれる",
+    "reading": "とぎれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to break off",
+      "to come to an end",
+      "to be interrupted"
+    ],
+    "hint": "to pause, to be interrupted"
+  },
+  {
+    "id": "n1-v-0321",
+    "word": "研ぐ",
+    "reading": "とぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to sharpen",
+      "to hone",
+      "to whet"
+    ],
+    "hint": "to sharpen, to grind, to polish"
+  },
+  {
+    "id": "n1-v-0322",
+    "word": "特技",
+    "reading": "とくぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "special skill"
+    ],
+    "hint": "special talent; skill"
+  },
+  {
+    "id": "n1-v-0323",
+    "word": "独裁",
+    "reading": "どくさい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dictatorship",
+      "despotism",
+      "autocracy"
+    ],
+    "hint": "dictatorship, despotism"
+  },
+  {
+    "id": "n1-v-0324",
+    "word": "特産",
+    "reading": "とくさん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "being produced in a particular region",
+      "local specialty"
+    ],
+    "hint": "specialty, special product"
+  },
+  {
+    "id": "n1-v-0325",
+    "word": "独自",
+    "reading": "どくじ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "original",
+      "unique",
+      "distinctive"
+    ],
+    "hint": "original, peculiar, characteristic"
+  },
+  {
+    "id": "n1-v-0326",
+    "word": "特集",
+    "reading": "とくしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "feature (e.g. newspaper)",
+      "special edition",
+      "report"
+    ],
+    "hint": "feature (e.g., newspaper, special edition, report)"
+  },
+  {
+    "id": "n1-v-0327",
+    "word": "独占",
+    "reading": "どくせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "monopoly",
+      "monopolization",
+      "exclusivity"
+    ],
+    "hint": "monopoly"
+  },
+  {
+    "id": "n1-v-0328",
+    "word": "独創",
+    "reading": "どくそう",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "originality"
+    ],
+    "hint": "originality"
+  },
+  {
+    "id": "n1-v-0329",
+    "word": "得点",
+    "reading": "とくてん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "scoring",
+      "score",
+      "points made"
+    ],
+    "hint": "score, points made"
+  },
+  {
+    "id": "n1-v-0330",
+    "word": "特派",
+    "reading": "とくは",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "send specially",
+      "special envoy"
+    ],
+    "hint": "send specially, special envoy"
+  },
+  {
+    "id": "n1-v-0331",
+    "word": "特有",
+    "reading": "とくゆう",
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "characteristic (of)",
+      "peculiar (to)"
+    ],
+    "hint": "characteristic (of, peculiar (to))"
+  },
+  {
+    "id": "n1-v-0332",
+    "word": "とげ",
+    "reading": "とげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thorn",
+      "spine",
+      "prickle"
+    ],
+    "hint": "thorn"
+  },
+  {
+    "id": "n1-v-0333",
+    "word": "遂げる",
+    "reading": "とげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to accomplish",
+      "to achieve",
+      "to carry out"
+    ],
+    "hint": "to accomplish, to achieve, to carry out"
+  },
+  {
+    "id": "n1-v-0334",
+    "word": "〜どころか",
+    "reading": "どころか",
+    "pos": [
+      "prt"
+    ],
+    "en": [
+      "far from",
+      "anything but",
+      "not at all ... but rather ..."
+    ],
+    "hint": "rather, far from"
+  },
+  {
+    "id": "n1-v-0335",
+    "word": "年頃",
+    "reading": "としごろ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "marriageable age (esp. of a woman)",
+      "age of maturity",
+      "age of adulthood"
+    ],
+    "hint": "age, marriageable age, adolescence"
+  },
+  {
+    "id": "n1-v-0336",
+    "word": "戸締り",
+    "reading": "とじまり",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "locking up (doors and windows)",
+      "fastening the doors"
+    ],
+    "hint": "closing up, locking the doors"
+  },
+  {
+    "id": "n1-v-0337",
+    "word": "途上",
+    "reading": "とじょう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "on the way",
+      "en route"
+    ],
+    "hint": "en/in route, half way"
+  },
+  {
+    "id": "n1-v-0338",
+    "word": "土台",
+    "reading": "どだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "foundation",
+      "base",
+      "basis"
+    ],
+    "hint": "foundation, base, basis"
+  },
+  {
+    "id": "n1-v-0339",
+    "word": "途絶える",
+    "reading": "とだえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to stop",
+      "to cease",
+      "to come to an end"
+    ],
+    "hint": "to stop, to cease, to come to an end"
+  },
+  {
+    "id": "n1-v-0340",
+    "word": "特許",
+    "reading": "とっきょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "special permission",
+      "license",
+      "licence"
+    ],
+    "hint": "special permission, patent"
+  },
+  {
+    "id": "n1-v-0341",
+    "word": "特権",
+    "reading": "とっけん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "privilege",
+      "special right"
+    ],
+    "hint": "privilege, special right"
+  },
+  {
+    "id": "n1-v-0342",
+    "word": "とっさに",
+    "reading": "とっさに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at once",
+      "immediately",
+      "instantly"
+    ],
+    "hint": "at once"
+  },
+  {
+    "id": "n1-v-0343",
+    "word": "突如",
+    "reading": "とつじょ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "suddenly",
+      "all of a sudden",
+      "unexpectedly"
+    ],
+    "hint": "suddenly, all of a sudden"
+  },
+  {
+    "id": "n1-v-0344",
+    "word": "とって",
+    "reading": "とって",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "handle",
+      "grip",
+      "knob"
+    ],
+    "hint": "handle, grip, knob"
+  },
+  {
+    "id": "n1-v-0345",
+    "word": "突破",
+    "reading": "とっぱ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "breaking through",
+      "breakthrough",
+      "penetration"
+    ],
+    "hint": "breaking through, breakthrough, penetration"
+  },
+  {
+    "id": "n1-v-0346",
+    "word": "土手",
+    "reading": "どて",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "embankment",
+      "bank"
+    ],
+    "hint": "embankment, bank"
+  },
+  {
+    "id": "n1-v-0347",
+    "word": "届",
+    "reading": "とどけ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "report",
+      "notification",
+      "registration"
+    ],
+    "hint": "report, notification, registration"
+  },
+  {
+    "id": "n1-v-0348",
+    "word": "滞る",
+    "reading": "とどこおる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stagnate",
+      "to be delayed",
+      "to be left undone"
+    ],
+    "hint": "to stagnate, to be delayed"
+  },
+  {
+    "id": "n1-v-0349",
+    "word": "整える",
+    "reading": "ととのえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to get ready",
+      "to prepare",
+      "to arrange"
+    ],
+    "hint": "to put in order, to arrange, to adjust; to get ready, to prepare; to raise money"
+  },
+  {
+    "id": "n1-v-0350",
+    "word": "止める",
+    "reading": "とどめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to stop",
+      "to halt",
+      "to hold back"
+    ],
+    "hint": "to end, to stop, to cease, to resign"
+  },
+  {
+    "id": "n1-v-0351",
+    "word": "唱える",
+    "reading": "となえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to recite",
+      "to chant"
+    ],
+    "hint": "to recite, to chant, to call upon"
+  },
+  {
+    "id": "n1-v-0352",
+    "word": "殿様",
+    "reading": "とのさま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nobleman",
+      "dignitary",
+      "lord"
+    ],
+    "hint": "feudal lord"
+  },
+  {
+    "id": "n1-v-0353",
+    "word": "土俵",
+    "reading": "どひょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(wrestling) ring"
+    ],
+    "hint": "arena"
+  },
+  {
+    "id": "n1-v-0354",
+    "word": "扉",
+    "reading": "とびら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "door",
+      "gate",
+      "opening"
+    ],
+    "hint": "door, opening"
+  },
+  {
+    "id": "n1-v-0355",
+    "word": "どぶ",
+    "reading": "どぶ",
+    "alt": [
+      "溝"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ditch",
+      "drain",
+      "gutter"
+    ],
+    "hint": "ditch, drain, gap"
+  },
+  {
+    "id": "n1-v-0356",
+    "word": "徒歩",
+    "reading": "とほ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "walking",
+      "going on foot"
+    ],
+    "hint": "walking, going on foot"
+  },
+  {
+    "id": "n1-v-0357",
+    "word": "土木",
+    "reading": "どぼく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "engineering works",
+      "civil engineering",
+      "public works"
+    ],
+    "hint": "public works"
+  },
+  {
+    "id": "n1-v-0358",
+    "word": "とぼける",
+    "reading": "とぼける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to play dumb",
+      "to feign ignorance",
+      "to play innocent"
+    ],
+    "hint": "to play dumb, to feign ignorance, to play innocent, to have a blank facial expression; to play the fool; to be in one's dotage"
+  },
+  {
+    "id": "n1-v-0359",
+    "word": "乏しい",
+    "reading": "とぼしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "meagre",
+      "meager",
+      "scarce"
+    ],
+    "hint": "meager, scarce, hard up, poor"
+  },
+  {
+    "id": "n1-v-0360",
+    "word": "富",
+    "reading": "とみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "riches",
+      "wealth",
+      "fortune"
+    ],
+    "hint": "wealth, fortune"
+  }
+]

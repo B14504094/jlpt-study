@@ -1,0 +1,862 @@
+[
+  {
+    "id": "n2-v-0721",
+    "word": "自治",
+    "reading": "じち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "self-government",
+      "autonomy"
+    ],
+    "hint": "self-government, autonomy"
+  },
+  {
+    "id": "n2-v-0722",
+    "word": "実感",
+    "reading": "じっかん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "real feeling",
+      "actual feeling",
+      "to actually feel",
+      "to have a real feeling (that ...)"
+    ],
+    "hint": "feelings, realization"
+  },
+  {
+    "id": "n2-v-0723",
+    "word": "湿気",
+    "reading": "しっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moisture",
+      "humidity",
+      "dampness"
+    ],
+    "hint": "moisture, humidity, dampness"
+  },
+  {
+    "id": "n2-v-0724",
+    "word": "しつこい",
+    "reading": "しつこい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "insistent",
+      "obstinate",
+      "persistent"
+    ],
+    "hint": "insistent, obstinate"
+  },
+  {
+    "id": "n2-v-0725",
+    "word": "実習",
+    "reading": "じっしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "practice (in the field)",
+      "training (esp. practical and hands-on)",
+      "practical exercise"
+    ],
+    "hint": "practice, training"
+  },
+  {
+    "id": "n2-v-0726",
+    "word": "実績",
+    "reading": "じっせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "achievements",
+      "actual results",
+      "accomplishments"
+    ],
+    "hint": "achievements, actual results"
+  },
+  {
+    "id": "n2-v-0727",
+    "word": "執筆",
+    "reading": "しっぴつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "writing",
+      "authoring"
+    ],
+    "hint": "writing"
+  },
+  {
+    "id": "n2-v-0728",
+    "word": "実物",
+    "reading": "じつぶつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "real thing",
+      "original",
+      "actual"
+    ],
+    "hint": "an actual thing"
+  },
+  {
+    "id": "n2-v-0729",
+    "word": "しっぽ",
+    "reading": "しっぽ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tail (of an animal)"
+    ],
+    "hint": "tail (animal)"
+  },
+  {
+    "id": "n2-v-0730",
+    "word": "実用",
+    "reading": "じつよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "practical use",
+      "utility"
+    ],
+    "hint": "practical use, utility"
+  },
+  {
+    "id": "n2-v-0731",
+    "word": "実例",
+    "reading": "じつれい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "example",
+      "illustration",
+      "precedent"
+    ],
+    "hint": "example, instance"
+  },
+  {
+    "id": "n2-v-0732",
+    "word": "しつれいしました",
+    "reading": "しつれいしました",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "my apologies",
+      "I'm sorry",
+      "excuse me"
+    ],
+    "hint": "Excuse me., I'm sorry."
+  },
+  {
+    "id": "n2-v-0733",
+    "word": "失恋",
+    "reading": "しつれん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "disappointed love",
+      "broken heart",
+      "unrequited love"
+    ],
+    "hint": "broken heart, unrequited love"
+  },
+  {
+    "id": "n2-v-0734",
+    "word": "指定",
+    "reading": "してい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "designation",
+      "specification",
+      "assignment"
+    ],
+    "hint": "designation, specification, assignment"
+  },
+  {
+    "id": "n2-v-0735",
+    "word": "私鉄",
+    "reading": "してつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "private railway"
+    ],
+    "hint": "private railway"
+  },
+  {
+    "id": "n2-v-0736",
+    "word": "縛る",
+    "reading": "しばる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tie",
+      "to bind",
+      "to fasten"
+    ],
+    "hint": "to tie, to bind"
+  },
+  {
+    "id": "n2-v-0737",
+    "word": "地盤",
+    "reading": "じばん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ground",
+      "crust (earth)",
+      "bed (gravel, river, etc.)"
+    ],
+    "hint": "(the) ground"
+  },
+  {
+    "id": "n2-v-0738",
+    "word": "しびれる",
+    "reading": "しびれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become numb",
+      "to go to sleep (e.g. a limb)"
+    ],
+    "hint": "to become numb"
+  },
+  {
+    "id": "n2-v-0739",
+    "word": "紙幣",
+    "reading": "しへい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "paper money",
+      "note",
+      "bill"
+    ],
+    "hint": "paper money, notes, bills"
+  },
+  {
+    "id": "n2-v-0740",
+    "word": "しぼむ",
+    "reading": "しぼむ",
+    "alt": [
+      "萎む"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to wither (of flowers, dreams, etc.)",
+      "to wilt",
+      "to droop"
+    ],
+    "hint": "to wither, to shrivel; to wither (of flowers, dreams, etc.), to wilt"
+  },
+  {
+    "id": "n2-v-0741",
+    "word": "絞る",
+    "reading": "しぼる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wring (towel, rag)",
+      "to squeeze",
+      "to squeeze (fruit to extract juice)",
+      "to press"
+    ],
+    "hint": "to press, to wring, to squeeze"
+  },
+  {
+    "id": "n2-v-0742",
+    "word": "縞",
+    "reading": "しま",
+    "pos": [
+      "n",
+      "adj-no",
+      "suf"
+    ],
+    "en": [
+      "stripe",
+      "bar",
+      "streak",
+      "(weaved) stripe pattern (of 2 or more different colors)"
+    ],
+    "hint": "stripe"
+  },
+  {
+    "id": "n2-v-0743",
+    "word": "しみじみ",
+    "reading": "しみじみ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "keenly",
+      "deeply",
+      "fully"
+    ],
+    "hint": "keenly, deeply, heartily"
+  },
+  {
+    "id": "n2-v-0744",
+    "word": "氏名",
+    "reading": "しめい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(full) name",
+      "identity"
+    ],
+    "hint": "full name"
+  },
+  {
+    "id": "n2-v-0745",
+    "word": "締切",
+    "reading": "しめきり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "deadline",
+      "closing",
+      "cut-off"
+    ],
+    "hint": "deadline"
+  },
+  {
+    "id": "n2-v-0746",
+    "word": "締め切り",
+    "reading": "しめきり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "deadline",
+      "closing",
+      "cut-off"
+    ],
+    "hint": "deadline, closing, cut-off, end"
+  },
+  {
+    "id": "n2-v-0747",
+    "word": "締め切る",
+    "reading": "しめきる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to close up",
+      "to shut up (e.g. behind doors)",
+      "to cut off (e.g. because a deadline has expired)",
+      "to close off (e.g. subscription list)"
+    ],
+    "hint": "to close, cancel"
+  },
+  {
+    "id": "n2-v-0748",
+    "word": "しめた",
+    "reading": "しめた",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "I've got it!",
+      "I've done it!",
+      "that's it!"
+    ],
+    "hint": "I've got it, all right, fine"
+  },
+  {
+    "id": "n2-v-0749",
+    "word": "しめる",
+    "reading": "しめる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become damp",
+      "to become moist",
+      "to become wet"
+    ],
+    "hint": "to be wet, to become wet, to be damp"
+  },
+  {
+    "id": "n2-v-0750",
+    "word": "地面",
+    "reading": "じめん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ground",
+      "earth's surface"
+    ],
+    "hint": "ground, earth's surface"
+  },
+  {
+    "id": "n2-v-0751",
+    "word": "ジャーナリスト",
+    "reading": "ジャーナリスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "journalist"
+    ],
+    "hint": "journalist"
+  },
+  {
+    "id": "n2-v-0752",
+    "word": "社会科学",
+    "reading": "しゃかいかがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "social science"
+    ],
+    "hint": "social science"
+  },
+  {
+    "id": "n2-v-0753",
+    "word": "しゃがむ",
+    "reading": "しゃがむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to squat",
+      "to crouch"
+    ],
+    "hint": "to squat"
+  },
+  {
+    "id": "n2-v-0754",
+    "word": "蛇口",
+    "reading": "じゃぐち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "faucet",
+      "tap"
+    ],
+    "hint": "faucet, tap"
+  },
+  {
+    "id": "n2-v-0755",
+    "word": "弱点",
+    "reading": "じゃくてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weak point",
+      "weakness",
+      "shortcoming"
+    ],
+    "hint": "weak point, weakness"
+  },
+  {
+    "id": "n2-v-0756",
+    "word": "車庫",
+    "reading": "しゃこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "garage",
+      "carport",
+      "depot (for trains, buses, etc.)"
+    ],
+    "hint": "garage, car shed"
+  },
+  {
+    "id": "n2-v-0757",
+    "word": "車掌",
+    "reading": "しゃしょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(train) conductor"
+    ],
+    "hint": "(train) conductor"
+  },
+  {
+    "id": "n2-v-0758",
+    "word": "写生",
+    "reading": "しゃせい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sketching",
+      "drawing from nature",
+      "portrayal"
+    ],
+    "hint": "sketching, drawing from nature"
+  },
+  {
+    "id": "n2-v-0759",
+    "word": "社説",
+    "reading": "しゃせつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "editorial",
+      "leading article",
+      "leader"
+    ],
+    "hint": "editorial"
+  },
+  {
+    "id": "n2-v-0760",
+    "word": "しゃっくり",
+    "reading": "しゃっくり",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "hiccup",
+      "hiccough"
+    ],
+    "hint": "hiccough, hiccup"
+  },
+  {
+    "id": "n2-v-0761",
+    "word": "シャッター",
+    "reading": "シャッター",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(camera) shutter",
+      "shutter (for a door, window, etc.)"
+    ],
+    "hint": "shutter"
+  },
+  {
+    "id": "n2-v-0762",
+    "word": "しゃぶる",
+    "reading": "しゃぶる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to suck",
+      "to lick"
+    ],
+    "hint": "to suck, to chew"
+  },
+  {
+    "id": "n2-v-0763",
+    "word": "車輪",
+    "reading": "しゃりん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(vehicle) wheel"
+    ],
+    "hint": "(car) wheel"
+  },
+  {
+    "id": "n2-v-0764",
+    "word": "洒落",
+    "reading": "しゃれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "joke",
+      "pun",
+      "jest"
+    ],
+    "hint": "joke, pun, witticism"
+  },
+  {
+    "id": "n2-v-0765",
+    "word": "じゃんけん",
+    "reading": "じゃんけん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "rock-paper-scissors (game)",
+      "janken"
+    ],
+    "hint": "rock-scissors-paper game"
+  },
+  {
+    "id": "n2-v-0766",
+    "word": "重〜",
+    "reading": "じゅう",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "heavy"
+    ],
+    "hint": "heavy ~"
+  },
+  {
+    "id": "n2-v-0767",
+    "word": "集会",
+    "reading": "しゅうかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "meeting",
+      "assembly",
+      "gathering"
+    ],
+    "hint": "meeting, assembly"
+  },
+  {
+    "id": "n2-v-0768",
+    "word": "住居",
+    "reading": "じゅうきょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dwelling",
+      "house",
+      "residence"
+    ],
+    "hint": "dwelling, house, residence, address"
+  },
+  {
+    "id": "n2-v-0769",
+    "word": "集金",
+    "reading": "しゅうきん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "money collection"
+    ],
+    "hint": "money collection"
+  },
+  {
+    "id": "n2-v-0770",
+    "word": "集合",
+    "reading": "しゅうごう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "meeting up",
+      "gathering",
+      "assembly"
+    ],
+    "hint": "gathering, assembly"
+  },
+  {
+    "id": "n2-v-0771",
+    "word": "習字",
+    "reading": "しゅうじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "penmanship",
+      "calligraphy"
+    ],
+    "hint": "penmanship"
+  },
+  {
+    "id": "n2-v-0772",
+    "word": "修繕",
+    "reading": "しゅうぜん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "repair",
+      "mending"
+    ],
+    "hint": "repair, mending"
+  },
+  {
+    "id": "n2-v-0773",
+    "word": "じゅうたん",
+    "reading": "じゅうたん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "carpet",
+      "rug",
+      "runner"
+    ],
+    "hint": "carpet"
+  },
+  {
+    "id": "n2-v-0774",
+    "word": "終点",
+    "reading": "しゅうてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "terminus",
+      "last stop (e.g. train)"
+    ],
+    "hint": "terminus, last stop (e.g train)"
+  },
+  {
+    "id": "n2-v-0775",
+    "word": "重点",
+    "reading": "じゅうてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "important point",
+      "emphasis",
+      "stress"
+    ],
+    "hint": "important point, lay stress on, emphasis"
+  },
+  {
+    "id": "n2-v-0776",
+    "word": "就任",
+    "reading": "しゅうにん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "assumption (of office)",
+      "taking up (a post)",
+      "inauguration"
+    ],
+    "hint": "inauguration, assumption of office"
+  },
+  {
+    "id": "n2-v-0777",
+    "word": "周辺",
+    "reading": "しゅうへん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "circumference",
+      "outskirts",
+      "environs"
+    ],
+    "hint": "circumference, peripheral"
+  },
+  {
+    "id": "n2-v-0778",
+    "word": "重役",
+    "reading": "じゅうやく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(company) director",
+      "executive",
+      "top management"
+    ],
+    "hint": "director, high executive"
+  },
+  {
+    "id": "n2-v-0779",
+    "word": "終了",
+    "reading": "しゅうりょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "end",
+      "close",
+      "conclusion"
+    ],
+    "hint": "end, close, termination"
+  },
+  {
+    "id": "n2-v-0780",
+    "word": "重量",
+    "reading": "じゅうりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weight"
+    ],
+    "hint": "heavyweight"
+  }
+]

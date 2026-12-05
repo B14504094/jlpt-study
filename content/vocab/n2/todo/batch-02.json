@@ -1,0 +1,853 @@
+[
+  {
+    "id": "n2-v-0061",
+    "word": "〜済",
+    "reading": "ずみ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "arranged",
+      "taken care of",
+      "settled"
+    ],
+    "hint": "finished"
+  },
+  {
+    "id": "n2-v-0062",
+    "word": "〜船",
+    "reading": "せん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "ship",
+      "boat",
+      "vessel"
+    ],
+    "hint": "counter for ships"
+  },
+  {
+    "id": "n2-v-0063",
+    "word": "〜戦",
+    "reading": "せん",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "match",
+      "game",
+      "competition"
+    ],
+    "hint": "counter for games, matches"
+  },
+  {
+    "id": "n2-v-0064",
+    "word": "〜前",
+    "reading": "ぜん",
+    "pos": [
+      "n",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "before",
+      "last (i.e. immediately preceding)",
+      "previous",
+      "ex-"
+    ],
+    "hint": "before ~; former, late ~, past ~"
+  },
+  {
+    "id": "n2-v-0065",
+    "word": "〜沿い",
+    "reading": "そい",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "along (a river, coast, railway, etc.)",
+      "on (e.g. a street)"
+    ],
+    "hint": "along"
+  },
+  {
+    "id": "n2-v-0066",
+    "word": "〜艘",
+    "reading": "そう",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for (small) boats"
+    ],
+    "hint": "counter for ships"
+  },
+  {
+    "id": "n2-v-0067",
+    "word": "〜足",
+    "reading": "そく",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for pairs of socks, shoes, etc."
+    ],
+    "hint": "counter for shoes"
+  },
+  {
+    "id": "n2-v-0068",
+    "word": "〜だらけ",
+    "reading": "だらけ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "full of (e.g. mistakes)",
+      "riddled with"
+    ],
+    "hint": "be full of ~, be filled with ~"
+  },
+  {
+    "id": "n2-v-0069",
+    "word": "〜団",
+    "reading": "だん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "group",
+      "body",
+      "party"
+    ],
+    "hint": "group, corps, party"
+  },
+  {
+    "id": "n2-v-0070",
+    "word": "〜着",
+    "reading": "ちゃく",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for items or suits of clothing",
+      "nth place (in a race)"
+    ],
+    "hint": "counter for clothes; finishing place"
+  },
+  {
+    "id": "n2-v-0071",
+    "word": "〜庁",
+    "reading": "ちょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "government office",
+      "agency",
+      "board"
+    ],
+    "hint": "office, agency"
+  },
+  {
+    "id": "n2-v-0072",
+    "word": "〜兆",
+    "reading": "ちょう",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "10^12",
+      "1,000,000,000,000",
+      "trillion"
+    ],
+    "hint": "trillion"
+  },
+  {
+    "id": "n2-v-0073",
+    "word": "〜長",
+    "reading": "ちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "head",
+      "chief",
+      "leader"
+    ],
+    "hint": "leader, head; long ~"
+  },
+  {
+    "id": "n2-v-0074",
+    "word": "〜帳",
+    "reading": "ちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "book",
+      "register"
+    ],
+    "hint": "~ book, notebook"
+  },
+  {
+    "id": "n2-v-0075",
+    "word": "〜丁目",
+    "reading": "ちょうめ",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "nth district of a town",
+      "nth city block"
+    ],
+    "hint": "~ district (of a town; city, block)"
+  },
+  {
+    "id": "n2-v-0076",
+    "word": "〜通",
+    "reading": "つう",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for messages, letters, notes, documents, etc."
+    ],
+    "hint": "counter for letters"
+  },
+  {
+    "id": "n2-v-0077",
+    "word": "〜遣い",
+    "reading": "づかい",
+    "pos": [
+      "n",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "use",
+      "usage",
+      "user"
+    ],
+    "hint": "use of ~"
+  },
+  {
+    "id": "n2-v-0078",
+    "word": "〜付",
+    "reading": "つき",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "furnished with",
+      "including",
+      "attached to"
+    ],
+    "hint": "with ~"
+  },
+  {
+    "id": "n2-v-0079",
+    "word": "〜づらい",
+    "reading": "づらい",
+    "alt": [
+      "〜辛い"
+    ],
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "difficult to ... (physically or emotionally)",
+      "hard to ..."
+    ],
+    "hint": "hard to do ~"
+  },
+  {
+    "id": "n2-v-0080",
+    "word": "〜滴",
+    "reading": "てき",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for drops of liquid"
+    ],
+    "hint": "drop"
+  },
+  {
+    "id": "n2-v-0081",
+    "word": "〜頭",
+    "reading": "とう",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for large animals (e.g. head of cattle)",
+      "counter for insects in a collection",
+      "counter for helmets, masks, etc."
+    ],
+    "hint": "counter for animals"
+  },
+  {
+    "id": "n2-v-0082",
+    "word": "〜等",
+    "reading": "とう",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "class",
+      "order",
+      "rank",
+      "et cetera"
+    ],
+    "hint": "level, place"
+  },
+  {
+    "id": "n2-v-0083",
+    "word": "〜島",
+    "reading": "とう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "Island",
+      "insula",
+      "island"
+    ],
+    "hint": "kind of islands"
+  },
+  {
+    "id": "n2-v-0084",
+    "word": "〜道",
+    "reading": "どう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "road",
+      "path",
+      "street"
+    ],
+    "hint": "kind of path, road"
+  },
+  {
+    "id": "n2-v-0085",
+    "word": "〜ところ",
+    "reading": "ところ",
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ],
+    "en": [
+      "place",
+      "spot",
+      "scene",
+      "address"
+    ],
+    "hint": "about to do ~"
+  },
+  {
+    "id": "n2-v-0086",
+    "word": "〜内",
+    "reading": "ない",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "within ...",
+      "inside ..."
+    ],
+    "hint": "inside ~"
+  },
+  {
+    "id": "n2-v-0087",
+    "word": "〜年生",
+    "reading": "ねんせい",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "nth-year student",
+      "nth-year pupil"
+    ],
+    "hint": "counter for school year"
+  },
+  {
+    "id": "n2-v-0088",
+    "word": "〜泊",
+    "reading": "はく",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for nights of a stay"
+    ],
+    "hint": "counter for staying (e.g., 2 nights)"
+  },
+  {
+    "id": "n2-v-0089",
+    "word": "〜発",
+    "reading": "はつ",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for gunshots, bursts of gas, etc.",
+      "counter for bullets, bombs, etc.",
+      "counter for blows (punches)",
+      "departure"
+    ],
+    "hint": "counter for bullets; to depart (e.g., on a plane, train)"
+  },
+  {
+    "id": "n2-v-0090",
+    "word": "〜番目",
+    "reading": "ばんめ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "the nth ..."
+    ],
+    "hint": "~th"
+  },
+  {
+    "id": "n2-v-0091",
+    "word": "〜費",
+    "reading": "ひ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "cost",
+      "expense"
+    ],
+    "hint": "cost of ~"
+  },
+  {
+    "id": "n2-v-0092",
+    "word": "〜病",
+    "reading": "びょう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "disease"
+    ],
+    "hint": "kind of disease"
+  },
+  {
+    "id": "n2-v-0093",
+    "word": "〜部",
+    "reading": "ぶ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "part",
+      "portion",
+      "region"
+    ],
+    "hint": "~ part"
+  },
+  {
+    "id": "n2-v-0094",
+    "word": "〜風",
+    "reading": "ふう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "-ish",
+      "resembling",
+      "-looking"
+    ],
+    "hint": "~ style"
+  },
+  {
+    "id": "n2-v-0095",
+    "word": "〜ぶり",
+    "reading": "ぶり",
+    "alt": [
+      "〜振り"
+    ],
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "(for) the first time in (e.g. ten years)",
+      "after ..."
+    ],
+    "hint": "after an interval of ~"
+  },
+  {
+    "id": "n2-v-0096",
+    "word": "〜遍",
+    "reading": "へん",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for occurrences"
+    ],
+    "hint": "time"
+  },
+  {
+    "id": "n2-v-0097",
+    "word": "〜弁",
+    "reading": "べん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "dialect",
+      "brogue",
+      "accent"
+    ],
+    "hint": "speech, dialect"
+  },
+  {
+    "id": "n2-v-0098",
+    "word": "〜歩",
+    "reading": "ほ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for steps"
+    ],
+    "hint": "step, pace"
+  },
+  {
+    "id": "n2-v-0099",
+    "word": "〜ぽい",
+    "reading": "ぽい",
+    "pos": [
+      "adj-i",
+      "suf"
+    ],
+    "en": [
+      "-ish",
+      "-like",
+      "prone to ..."
+    ],
+    "hint": "~ish"
+  },
+  {
+    "id": "n2-v-0100",
+    "word": "〜ほう",
+    "reading": "ほう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "information",
+      "news",
+      "report"
+    ],
+    "hint": "(in comparison)"
+  },
+  {
+    "id": "n2-v-0101",
+    "word": "〜みたい",
+    "reading": "みたい",
+    "pos": [
+      "adj-na",
+      "suf"
+    ],
+    "en": [
+      "-like",
+      "sort of",
+      "similar to"
+    ],
+    "hint": "looks like ~"
+  },
+  {
+    "id": "n2-v-0102",
+    "word": "〜向け",
+    "reading": "むけ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "intended for ...",
+      "oriented towards ...",
+      "aimed at ..."
+    ],
+    "hint": "for ~"
+  },
+  {
+    "id": "n2-v-0103",
+    "word": "〜名",
+    "reading": "めい",
+    "pos": [
+      "ctr",
+      "pref"
+    ],
+    "en": [
+      "counter for people (usu. seating, reservations and such)",
+      "famous",
+      "great"
+    ],
+    "hint": "counter for people; famous ~"
+  },
+  {
+    "id": "n2-v-0104",
+    "word": "〜もち",
+    "reading": "もち",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "having",
+      "holding",
+      "possessing",
+      "wear"
+    ],
+    "hint": "person who has ~"
+  },
+  {
+    "id": "n2-v-0105",
+    "word": "〜問",
+    "reading": "もん",
+    "pos": [
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "counter for questions"
+    ],
+    "hint": "counter for questions"
+  },
+  {
+    "id": "n2-v-0106",
+    "word": "〜夜",
+    "reading": "や",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for nights"
+    ],
+    "hint": "counter for nights"
+  },
+  {
+    "id": "n2-v-0107",
+    "word": "〜ら",
+    "reading": "ら",
+    "alt": [
+      "〜等"
+    ],
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "pluralizing suffix",
+      "or so",
+      "rough indicator of direction, location, amount, etc."
+    ],
+    "hint": "plural persons"
+  },
+  {
+    "id": "n2-v-0108",
+    "word": "〜流",
+    "reading": "りゅう",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "way",
+      "manner",
+      "style"
+    ],
+    "hint": "fashion, manner, way"
+  },
+  {
+    "id": "n2-v-0109",
+    "word": "〜料",
+    "reading": "りょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "fee",
+      "charge",
+      "rate"
+    ],
+    "hint": "fare, charge"
+  },
+  {
+    "id": "n2-v-0110",
+    "word": "〜領",
+    "reading": "りょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "territory (of country, feudal domain, etc.)"
+    ],
+    "hint": "territory"
+  },
+  {
+    "id": "n2-v-0111",
+    "word": "〜力",
+    "reading": "りょく",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "strength",
+      "power",
+      "proficiency"
+    ],
+    "hint": "power of ~"
+  },
+  {
+    "id": "n2-v-0112",
+    "word": "〜論",
+    "reading": "ろん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "theory (e.g. of evolution)",
+      "doctrine"
+    ],
+    "hint": "theory"
+  },
+  {
+    "id": "n2-v-0113",
+    "word": "〜羽",
+    "reading": "わ",
+    "pos": [
+      "ctr"
+    ],
+    "en": [
+      "counter for birds or rabbits"
+    ],
+    "hint": "counter for rabbits; birds"
+  },
+  {
+    "id": "n2-v-0114",
+    "word": "アイデア",
+    "reading": "アイデア",
+    "alt": [
+      "アイディア"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "idea"
+    ],
+    "hint": "idea"
+  },
+  {
+    "id": "n2-v-0115",
+    "word": "あいまい",
+    "reading": "あいまい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "vague",
+      "ambiguous",
+      "unclear"
+    ],
+    "hint": "vague, ambiguous"
+  },
+  {
+    "id": "n2-v-0116",
+    "word": "扇ぐ",
+    "reading": "あおぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to fan"
+    ],
+    "hint": "to fan, to flap"
+  },
+  {
+    "id": "n2-v-0117",
+    "word": "青白い",
+    "reading": "あおじろい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "pale",
+      "pallid"
+    ],
+    "hint": "pale"
+  },
+  {
+    "id": "n2-v-0118",
+    "word": "呆れる",
+    "reading": "あきれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be amazed",
+      "to be shocked",
+      "to be astonished"
+    ],
+    "hint": "to be shocked, to be appalled"
+  },
+  {
+    "id": "n2-v-0119",
+    "word": "アクセント",
+    "reading": "アクセント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "accent (on a syllable, word)",
+      "stress",
+      "pitch accent",
+      "(language) accent (e.g. American, British)"
+    ],
+    "hint": "accent"
+  },
+  {
+    "id": "n2-v-0120",
+    "word": "あくび",
+    "reading": "あくび",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "yawn",
+      "yawning"
+    ],
+    "hint": "yawn"
+  }
+]

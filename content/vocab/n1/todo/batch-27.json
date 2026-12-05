@@ -1,0 +1,889 @@
+[
+  {
+    "id": "n1-v-1561",
+    "word": "そっけない",
+    "reading": "そっけない",
+    "alt": [
+      "素っ気無い"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "cold",
+      "short",
+      "curt"
+    ],
+    "hint": "cold, short, curt, blunt"
+  },
+  {
+    "id": "n1-v-1562",
+    "word": "そっぽ",
+    "reading": "そっぽ",
+    "alt": [
+      "外方"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the other way"
+    ],
+    "hint": "look (or turn) the other way"
+  },
+  {
+    "id": "n1-v-1563",
+    "word": "備え付ける",
+    "reading": "そなえつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to provide",
+      "to furnish",
+      "to equip"
+    ],
+    "hint": "to provide, to equip, to install"
+  },
+  {
+    "id": "n1-v-1564",
+    "word": "備わる",
+    "reading": "そなわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be furnished with",
+      "to be provided with",
+      "to be equipped with"
+    ],
+    "hint": "to be furnished with"
+  },
+  {
+    "id": "n1-v-1565",
+    "word": "具わる",
+    "reading": "そなわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be furnished with",
+      "to be provided with",
+      "to be equipped with"
+    ],
+    "hint": "to be furnished with"
+  },
+  {
+    "id": "n1-v-1566",
+    "word": "そびえる",
+    "reading": "そびえる",
+    "alt": [
+      "聳える"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to rise (of a building, mountain, etc.)",
+      "to tower",
+      "to soar"
+    ],
+    "hint": "to rise, to tower, to soar"
+  },
+  {
+    "id": "n1-v-1567",
+    "word": "素朴",
+    "reading": "そぼく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "simple",
+      "artless",
+      "naive"
+    ],
+    "hint": "simplicity, artlessness, naivety"
+  },
+  {
+    "id": "n1-v-1568",
+    "word": "背く",
+    "reading": "そむく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to run counter to",
+      "to go against",
+      "to disobey"
+    ],
+    "hint": "to run counter to, to go against"
+  },
+  {
+    "id": "n1-v-1569",
+    "word": "染まる",
+    "reading": "そまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be dyed"
+    ],
+    "hint": "to be dyed"
+  },
+  {
+    "id": "n1-v-1570",
+    "word": "染める",
+    "reading": "そめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to dye",
+      "to colour",
+      "to color"
+    ],
+    "hint": "to dye, to color"
+  },
+  {
+    "id": "n1-v-1571",
+    "word": "そらす",
+    "reading": "そらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to bend",
+      "to warp",
+      "to curve"
+    ],
+    "hint": "to bend, to warp"
+  },
+  {
+    "id": "n1-v-1572",
+    "word": "〜そり",
+    "reading": "そり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sleigh",
+      "sled",
+      "sledge"
+    ],
+    "hint": "sleigh, sled"
+  },
+  {
+    "id": "n1-v-1573",
+    "word": "反る",
+    "reading": "そる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to warp",
+      "to curve",
+      "to arch"
+    ],
+    "hint": "to warp, to be warped, to curve"
+  },
+  {
+    "id": "n1-v-1574",
+    "word": "それゆえ",
+    "reading": "それゆえ",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "therefore",
+      "for that reason",
+      "so"
+    ],
+    "hint": "therefore, for that reason, so"
+  },
+  {
+    "id": "n1-v-1575",
+    "word": "ソロ",
+    "reading": "ソロ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "solo"
+    ],
+    "hint": "solo"
+  },
+  {
+    "id": "n1-v-1576",
+    "word": "揃い",
+    "reading": "そろい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "set",
+      "suit",
+      "uniform collection"
+    ],
+    "hint": "set, suit, uniform"
+  },
+  {
+    "id": "n1-v-1577",
+    "word": "ぞんざい",
+    "reading": "ぞんざい",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "rough",
+      "careless",
+      "slovenly"
+    ],
+    "hint": "rude, careless, slovenly"
+  },
+  {
+    "id": "n1-v-1578",
+    "word": "損失",
+    "reading": "そんしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "loss (of assets, profit, etc.)"
+    ],
+    "hint": "loss"
+  },
+  {
+    "id": "n1-v-1579",
+    "word": "存続",
+    "reading": "そんぞく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "continuance",
+      "survival",
+      "persistence"
+    ],
+    "hint": "duration, continuance"
+  },
+  {
+    "id": "n1-v-1580",
+    "word": "ダース",
+    "reading": "ダース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dozen"
+    ],
+    "hint": "dozen"
+  },
+  {
+    "id": "n1-v-1581",
+    "word": "対応",
+    "reading": "たいおう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dealing with",
+      "coping with",
+      "handling"
+    ],
+    "hint": "dealing with"
+  },
+  {
+    "id": "n1-v-1582",
+    "word": "大家",
+    "reading": "たいか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rich family",
+      "distinguished family"
+    ],
+    "hint": "rich family, distinguished family"
+  },
+  {
+    "id": "n1-v-1583",
+    "word": "退化",
+    "reading": "たいか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "degeneration",
+      "retrogression",
+      "atrophy"
+    ],
+    "hint": "degeneration, retrogression"
+  },
+  {
+    "id": "n1-v-1584",
+    "word": "大概",
+    "reading": "たいがい",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "generally",
+      "mainly",
+      "usually"
+    ],
+    "hint": "in general, mainly"
+  },
+  {
+    "id": "n1-v-1585",
+    "word": "体格",
+    "reading": "たいかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "build",
+      "physique",
+      "frame"
+    ],
+    "hint": "physique, constitution"
+  },
+  {
+    "id": "n1-v-1586",
+    "word": "大金",
+    "reading": "たいきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "large amount of money",
+      "great cost"
+    ],
+    "hint": "large amount of money"
+  },
+  {
+    "id": "n1-v-1587",
+    "word": "待遇",
+    "reading": "たいぐう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "suf"
+    ],
+    "en": [
+      "treatment",
+      "reception",
+      "service"
+    ],
+    "hint": "treatment, reception"
+  },
+  {
+    "id": "n1-v-1588",
+    "word": "対決",
+    "reading": "たいけつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "confrontation",
+      "showdown"
+    ],
+    "hint": "confrontation, showdown"
+  },
+  {
+    "id": "n1-v-1589",
+    "word": "体験",
+    "reading": "たいけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "(practical) experience",
+      "personal experience",
+      "hands-on experience"
+    ],
+    "hint": "personal experience"
+  },
+  {
+    "id": "n1-v-1590",
+    "word": "対抗",
+    "reading": "たいこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "opposition",
+      "rivalry",
+      "competition"
+    ],
+    "hint": "opposition, antagonism"
+  },
+  {
+    "id": "n1-v-1591",
+    "word": "退治",
+    "reading": "たいじ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "extermination",
+      "elimination",
+      "eradication"
+    ],
+    "hint": "extermination"
+  },
+  {
+    "id": "n1-v-1592",
+    "word": "大衆",
+    "reading": "たいしゅう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "general public",
+      "the masses"
+    ],
+    "hint": "general public"
+  },
+  {
+    "id": "n1-v-1593",
+    "word": "対処",
+    "reading": "たいしょ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dealing with",
+      "coping with"
+    ],
+    "hint": "deal with, cope"
+  },
+  {
+    "id": "n1-v-1594",
+    "word": "退職",
+    "reading": "たいしょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "retirement",
+      "resignation"
+    ],
+    "hint": "retirement (from office)"
+  },
+  {
+    "id": "n1-v-1595",
+    "word": "題する",
+    "reading": "だいする",
+    "pos": [
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to be titled (e.g. a book)",
+      "to be named"
+    ],
+    "hint": "to title"
+  },
+  {
+    "id": "n1-v-1596",
+    "word": "態勢",
+    "reading": "たいせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "attitude",
+      "posture",
+      "preparedness"
+    ],
+    "hint": "attitude, conditions, tendency"
+  },
+  {
+    "id": "n1-v-1597",
+    "word": "対談",
+    "reading": "たいだん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "talk",
+      "dialogue",
+      "conversation"
+    ],
+    "hint": "talk, dialogue"
+  },
+  {
+    "id": "n1-v-1598",
+    "word": "大胆",
+    "reading": "だいたん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "bold",
+      "daring",
+      "audacious"
+    ],
+    "hint": "bold, daring, audacious"
+  },
+  {
+    "id": "n1-v-1599",
+    "word": "対等",
+    "reading": "たいとう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "equality (esp. of status)",
+      "equal footing",
+      "equal terms"
+    ],
+    "hint": "equivalent"
+  },
+  {
+    "id": "n1-v-1600",
+    "word": "台無し",
+    "reading": "だいなし",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "spoiled",
+      "spoilt",
+      "ruined"
+    ],
+    "hint": "mess, spoiled, (come to) nothing"
+  },
+  {
+    "id": "n1-v-1601",
+    "word": "滞納",
+    "reading": "たいのう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "falling behind (with a payment)",
+      "being in arrears",
+      "non-payment"
+    ],
+    "hint": "non-payment, default"
+  },
+  {
+    "id": "n1-v-1602",
+    "word": "対比",
+    "reading": "たいひ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "contrast",
+      "juxtaposition",
+      "comparison"
+    ],
+    "hint": "contrast, comparison"
+  },
+  {
+    "id": "n1-v-1603",
+    "word": "タイピスト",
+    "reading": "タイピスト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "typist"
+    ],
+    "hint": "typist"
+  },
+  {
+    "id": "n1-v-1604",
+    "word": "大部",
+    "reading": "たいぶ",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "most (e.g. most part)",
+      "greater",
+      "fairly"
+    ],
+    "hint": "most (e.g., most part, greater, fairly, a good deal, much)"
+  },
+  {
+    "id": "n1-v-1605",
+    "word": "大便",
+    "reading": "だいべん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feces",
+      "faeces",
+      "excrement"
+    ],
+    "hint": "feces"
+  },
+  {
+    "id": "n1-v-1606",
+    "word": "代弁",
+    "reading": "だいべん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "speaking by proxy",
+      "speaking for (someone else)",
+      "acting as spokesman (for)"
+    ],
+    "hint": "speak for another"
+  },
+  {
+    "id": "n1-v-1607",
+    "word": "待望",
+    "reading": "たいぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "waiting expectantly",
+      "waiting eagerly",
+      "looking forward to",
+      "long-awaited"
+    ],
+    "hint": "long-expected, waiting"
+  },
+  {
+    "id": "n1-v-1608",
+    "word": "台本",
+    "reading": "だいほん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "script",
+      "libretto",
+      "scenario"
+    ],
+    "hint": "libretto, scenario"
+  },
+  {
+    "id": "n1-v-1609",
+    "word": "タイマー",
+    "reading": "タイマー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "timer",
+      "time switch"
+    ],
+    "hint": "timer"
+  },
+  {
+    "id": "n1-v-1610",
+    "word": "怠慢",
+    "reading": "たいまん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "negligence",
+      "neglect",
+      "carelessness"
+    ],
+    "hint": "negligence, carelessness"
+  },
+  {
+    "id": "n1-v-1611",
+    "word": "タイミング",
+    "reading": "タイミング",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "timing"
+    ],
+    "hint": "timing"
+  },
+  {
+    "id": "n1-v-1612",
+    "word": "タイム",
+    "reading": "タイム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "time (for, to do)",
+      "time (to finish a race, lap, etc.)"
+    ],
+    "hint": "time"
+  },
+  {
+    "id": "n1-v-1613",
+    "word": "タイムリー",
+    "reading": "タイムリー",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "timely",
+      "well-timed"
+    ],
+    "hint": "timely, run-batted-in (baseball), RBI"
+  },
+  {
+    "id": "n1-v-1614",
+    "word": "対面",
+    "reading": "たいめん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "meeting face-to-face",
+      "seeing in person"
+    ],
+    "hint": "interview, meeting"
+  },
+  {
+    "id": "n1-v-1615",
+    "word": "代用",
+    "reading": "だいよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "substitution"
+    ],
+    "hint": "substitution"
+  },
+  {
+    "id": "n1-v-1616",
+    "word": "体力",
+    "reading": "たいりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "physical strength",
+      "power",
+      "stamina"
+    ],
+    "hint": "physical strength"
+  },
+  {
+    "id": "n1-v-1617",
+    "word": "タイル",
+    "reading": "タイル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tile"
+    ],
+    "hint": "tile"
+  },
+  {
+    "id": "n1-v-1618",
+    "word": "対話",
+    "reading": "たいわ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "dialogue",
+      "conversation",
+      "talk"
+    ],
+    "hint": "conversation, dialogue"
+  },
+  {
+    "id": "n1-v-1619",
+    "word": "耐える",
+    "reading": "たえる",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to bear",
+      "to stand",
+      "to endure"
+    ],
+    "hint": "to endure, to put up with"
+  },
+  {
+    "id": "n1-v-1620",
+    "word": "堪える",
+    "reading": "たえる",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to bear",
+      "to stand",
+      "to endure"
+    ],
+    "hint": "to endure, to put up with"
+  }
+]

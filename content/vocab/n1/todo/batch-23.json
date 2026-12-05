@@ -1,0 +1,872 @@
+[
+  {
+    "id": "n1-v-1321",
+    "word": "情勢",
+    "reading": "じょうせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "state of things",
+      "state of affairs",
+      "situation"
+    ],
+    "hint": "state of things, condition, situation"
+  },
+  {
+    "id": "n1-v-1322",
+    "word": "消息",
+    "reading": "しょうそく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "news (from someone)",
+      "letter",
+      "contact"
+    ],
+    "hint": "news, letter, circumstances"
+  },
+  {
+    "id": "n1-v-1323",
+    "word": "承諾",
+    "reading": "しょうだく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "consent",
+      "approval",
+      "acceptance"
+    ],
+    "hint": "consent, agreement"
+  },
+  {
+    "id": "n1-v-1324",
+    "word": "情緒",
+    "reading": "じょうちょ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "emotion",
+      "feeling"
+    ],
+    "hint": "emotion, feeling"
+  },
+  {
+    "id": "n1-v-1325",
+    "word": "情緒",
+    "reading": "じょうしょ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "emotion",
+      "feeling"
+    ],
+    "hint": "emotion, feeling"
+  },
+  {
+    "id": "n1-v-1326",
+    "word": "象徴",
+    "reading": "しょうちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "symbol (of something abstract)",
+      "emblem",
+      "(symbolic) representation"
+    ],
+    "hint": "symbol"
+  },
+  {
+    "id": "n1-v-1327",
+    "word": "小児科",
+    "reading": "しょうにか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pediatrics"
+    ],
+    "hint": "pediatrics"
+  },
+  {
+    "id": "n1-v-1328",
+    "word": "使用人",
+    "reading": "しようにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "employee",
+      "servant"
+    ],
+    "hint": "employee, servant"
+  },
+  {
+    "id": "n1-v-1329",
+    "word": "情熱",
+    "reading": "じょうねつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "passion",
+      "enthusiasm",
+      "zeal"
+    ],
+    "hint": "passion, enthusiasm, zeal"
+  },
+  {
+    "id": "n1-v-1330",
+    "word": "譲歩",
+    "reading": "じょうほ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "concession",
+      "conciliation",
+      "compromise"
+    ],
+    "hint": "concession, conciliation, compromise"
+  },
+  {
+    "id": "n1-v-1331",
+    "word": "条約",
+    "reading": "じょうやく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "treaty",
+      "pact",
+      "convention"
+    ],
+    "hint": "treaty, pact"
+  },
+  {
+    "id": "n1-v-1332",
+    "word": "勝利",
+    "reading": "しょうり",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "victory",
+      "triumph",
+      "win"
+    ],
+    "hint": "victory, triumph, win"
+  },
+  {
+    "id": "n1-v-1333",
+    "word": "上陸",
+    "reading": "じょうりく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "landing",
+      "going ashore",
+      "disembarkation"
+    ],
+    "hint": "landing, disembarkation"
+  },
+  {
+    "id": "n1-v-1334",
+    "word": "蒸溜",
+    "reading": "じょうりゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "distillation"
+    ],
+    "hint": "distillation"
+  },
+  {
+    "id": "n1-v-1335",
+    "word": "奨励",
+    "reading": "しょうれい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "encouragement",
+      "promotion",
+      "inducement"
+    ],
+    "hint": "encouragement, promotion"
+  },
+  {
+    "id": "n1-v-1336",
+    "word": "ショー",
+    "reading": "ショー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "show",
+      "performance",
+      "exhibition"
+    ],
+    "hint": "show"
+  },
+  {
+    "id": "n1-v-1337",
+    "word": "除外",
+    "reading": "じょがい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exception",
+      "exclusion"
+    ],
+    "hint": "exception, exclusion"
+  },
+  {
+    "id": "n1-v-1338",
+    "word": "職員",
+    "reading": "しょくいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "staff member",
+      "employee",
+      "worker"
+    ],
+    "hint": "staff member, personnel"
+  },
+  {
+    "id": "n1-v-1339",
+    "word": "植民地",
+    "reading": "しょくみんち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "colony"
+    ],
+    "hint": "colony"
+  },
+  {
+    "id": "n1-v-1340",
+    "word": "職務",
+    "reading": "しょくむ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "professional duties"
+    ],
+    "hint": "professional duties"
+  },
+  {
+    "id": "n1-v-1341",
+    "word": "諸君",
+    "reading": "しょくん",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "gentlemen",
+      "ladies and gentlemen",
+      "my friends"
+    ],
+    "hint": "Gentlemen!, Ladies!"
+  },
+  {
+    "id": "n1-v-1342",
+    "word": "助言",
+    "reading": "じょげん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "advice",
+      "counsel",
+      "suggestion"
+    ],
+    "hint": "advice, suggestion"
+  },
+  {
+    "id": "n1-v-1343",
+    "word": "徐行",
+    "reading": "じょこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "going slowly (esp. to enable a vehicle to stop immediately)",
+      "going at a reduced speed",
+      "slowing down"
+    ],
+    "hint": "going slowly"
+  },
+  {
+    "id": "n1-v-1344",
+    "word": "所在",
+    "reading": "しょざい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "location (of)",
+      "position",
+      "whereabouts"
+    ],
+    "hint": "whereabouts"
+  },
+  {
+    "id": "n1-v-1345",
+    "word": "所持",
+    "reading": "しょじ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "possession",
+      "having (on one's person)",
+      "carrying (with one)"
+    ],
+    "hint": "possession, owning"
+  },
+  {
+    "id": "n1-v-1346",
+    "word": "所属",
+    "reading": "しょぞく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "belonging to (a group, organization, etc.)",
+      "affiliation (with)",
+      "being attached to"
+    ],
+    "hint": "attached to, belong to"
+  },
+  {
+    "id": "n1-v-1347",
+    "word": "処置",
+    "reading": "しょち",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "medical treatment"
+    ],
+    "hint": "treatment"
+  },
+  {
+    "id": "n1-v-1348",
+    "word": "しょっちゅう",
+    "reading": "しょっちゅう",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "always",
+      "all the time",
+      "constantly"
+    ],
+    "hint": "always, constantly"
+  },
+  {
+    "id": "n1-v-1349",
+    "word": "所定",
+    "reading": "しょてい",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "prescribed",
+      "designated",
+      "appointed"
+    ],
+    "hint": "fixed, prescribed"
+  },
+  {
+    "id": "n1-v-1350",
+    "word": "所得",
+    "reading": "しょとく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "income",
+      "earnings"
+    ],
+    "hint": "income"
+  },
+  {
+    "id": "n1-v-1351",
+    "word": "処罰",
+    "reading": "しょばつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "punishment",
+      "penalty"
+    ],
+    "hint": "punishment"
+  },
+  {
+    "id": "n1-v-1352",
+    "word": "初版",
+    "reading": "しょはん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "first edition"
+    ],
+    "hint": "first edition"
+  },
+  {
+    "id": "n1-v-1353",
+    "word": "書評",
+    "reading": "しょひょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "book review"
+    ],
+    "hint": "book review"
+  },
+  {
+    "id": "n1-v-1354",
+    "word": "処分",
+    "reading": "しょぶん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "disposal",
+      "throwing away",
+      "selling off",
+      "dealing with (a problem)"
+    ],
+    "hint": "disposal, dealing, punishment"
+  },
+  {
+    "id": "n1-v-1355",
+    "word": "庶民",
+    "reading": "しょみん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "common people",
+      "ordinary people",
+      "masses"
+    ],
+    "hint": "masses, common people"
+  },
+  {
+    "id": "n1-v-1356",
+    "word": "庶務",
+    "reading": "しょむ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "general affairs"
+    ],
+    "hint": "general affairs"
+  },
+  {
+    "id": "n1-v-1357",
+    "word": "所有",
+    "reading": "しょゆう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "possession",
+      "ownership"
+    ],
+    "hint": "one's possessions, ownership"
+  },
+  {
+    "id": "n1-v-1358",
+    "word": "調べ",
+    "reading": "しらべ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "investigation",
+      "inspection",
+      "examination"
+    ],
+    "hint": "investigation, inspection"
+  },
+  {
+    "id": "n1-v-1359",
+    "word": "自立",
+    "reading": "じりつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "independence",
+      "self-reliance"
+    ],
+    "hint": "independence, self-reliance"
+  },
+  {
+    "id": "n1-v-1360",
+    "word": "記す",
+    "reading": "しるす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to write down",
+      "to note down",
+      "to jot down"
+    ],
+    "hint": "to note, to write down"
+  },
+  {
+    "id": "n1-v-1361",
+    "word": "指令",
+    "reading": "しれい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "order",
+      "directive",
+      "instructions"
+    ],
+    "hint": "orders, instructions, directive"
+  },
+  {
+    "id": "n1-v-1362",
+    "word": "〜心",
+    "reading": "しん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "heart",
+      "mind",
+      "spirit"
+    ],
+    "hint": "mind of ~"
+  },
+  {
+    "id": "n1-v-1363",
+    "word": "陣",
+    "reading": "じん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "battle formation",
+      "camp",
+      "encampment"
+    ],
+    "hint": "battle formation, camp, encampment"
+  },
+  {
+    "id": "n1-v-1364",
+    "word": "進化",
+    "reading": "しんか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "evolution",
+      "becoming more advanced",
+      "progress"
+    ],
+    "hint": "evolution, progress"
+  },
+  {
+    "id": "n1-v-1365",
+    "word": "人格",
+    "reading": "じんかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "personality",
+      "character",
+      "individuality"
+    ],
+    "hint": "personality, character"
+  },
+  {
+    "id": "n1-v-1366",
+    "word": "審議",
+    "reading": "しんぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "deliberation",
+      "discussion",
+      "consideration"
+    ],
+    "hint": "deliberation"
+  },
+  {
+    "id": "n1-v-1367",
+    "word": "新婚",
+    "reading": "しんこん",
+    "pos": [
+      "n",
+      "vs",
+      "adj-no"
+    ],
+    "en": [
+      "newly-wed",
+      "newly married"
+    ],
+    "hint": "newly-wed"
+  },
+  {
+    "id": "n1-v-1368",
+    "word": "審査",
+    "reading": "しんさ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "judging",
+      "inspection",
+      "examination"
+    ],
+    "hint": "judging, inspection, examination"
+  },
+  {
+    "id": "n1-v-1369",
+    "word": "人材",
+    "reading": "じんざい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "capable person",
+      "talented person"
+    ],
+    "hint": "man of talent"
+  },
+  {
+    "id": "n1-v-1370",
+    "word": "紳士",
+    "reading": "しんし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gentleman"
+    ],
+    "hint": "gentleman"
+  },
+  {
+    "id": "n1-v-1371",
+    "word": "真実",
+    "reading": "しんじつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "truth",
+      "reality"
+    ],
+    "hint": "truth, reality"
+  },
+  {
+    "id": "n1-v-1372",
+    "word": "信者",
+    "reading": "しんじゃ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "believer",
+      "adherent",
+      "devotee"
+    ],
+    "hint": "believer, devotee"
+  },
+  {
+    "id": "n1-v-1373",
+    "word": "真珠",
+    "reading": "しんじゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pearl"
+    ],
+    "hint": "pearl"
+  },
+  {
+    "id": "n1-v-1374",
+    "word": "進出",
+    "reading": "しんしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "advance (into a new market, industry, etc.)",
+      "expansion (into)",
+      "launch (into)"
+    ],
+    "hint": "advancement"
+  },
+  {
+    "id": "n1-v-1375",
+    "word": "心情",
+    "reading": "しんじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sentiment",
+      "emotions",
+      "one's feelings"
+    ],
+    "hint": "mentality"
+  },
+  {
+    "id": "n1-v-1376",
+    "word": "新人",
+    "reading": "しんじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "newcomer",
+      "new figure",
+      "new member"
+    ],
+    "hint": "new face, newcomer"
+  },
+  {
+    "id": "n1-v-1377",
+    "word": "神聖",
+    "reading": "しんせい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "holiness",
+      "sacredness",
+      "sanctity"
+    ],
+    "hint": "holiness, sacredness, dignity"
+  },
+  {
+    "id": "n1-v-1378",
+    "word": "親善",
+    "reading": "しんぜん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friendship",
+      "goodwill",
+      "friendly relations"
+    ],
+    "hint": "friendship"
+  },
+  {
+    "id": "n1-v-1379",
+    "word": "真相",
+    "reading": "しんそう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "truth",
+      "real situation"
+    ],
+    "hint": "truth, real situation"
+  },
+  {
+    "id": "n1-v-1380",
+    "word": "迅速",
+    "reading": "じんそく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "(very) quick",
+      "rapid",
+      "swift"
+    ],
+    "hint": "quick, fast, prompt"
+  }
+]

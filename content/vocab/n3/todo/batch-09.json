@@ -1,0 +1,873 @@
+[
+  {
+    "id": "n3-v-0481",
+    "word": "老い",
+    "reading": "おい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "old age",
+      "ageing",
+      "aging",
+      "old person"
+    ],
+    "hint": "old age, the aged"
+  },
+  {
+    "id": "n3-v-0482",
+    "word": "追い付く",
+    "reading": "おいつく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to catch up (with)",
+      "to draw level",
+      "to pull even"
+    ],
+    "hint": "to overtake, to catch up (with)"
+  },
+  {
+    "id": "n3-v-0483",
+    "word": "王",
+    "reading": "おう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "king",
+      "ruler",
+      "sovereign"
+    ],
+    "hint": "king"
+  },
+  {
+    "id": "n3-v-0484",
+    "word": "追う",
+    "reading": "おう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to chase",
+      "to run after",
+      "to pursue"
+    ],
+    "hint": "to chase, to run after"
+  },
+  {
+    "id": "n3-v-0485",
+    "word": "応援",
+    "reading": "おうえん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "aid",
+      "assistance",
+      "help"
+    ],
+    "hint": "aid, assistance, help"
+  },
+  {
+    "id": "n3-v-0486",
+    "word": "王様",
+    "reading": "おうさま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "king"
+    ],
+    "hint": "king"
+  },
+  {
+    "id": "n3-v-0487",
+    "word": "王子",
+    "reading": "おうじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prince"
+    ],
+    "hint": "prince"
+  },
+  {
+    "id": "n3-v-0488",
+    "word": "応じる",
+    "reading": "おうじる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to respond",
+      "to answer",
+      "to reply",
+      "to accept (an invitation, offer, etc.)"
+    ],
+    "hint": "to adapt, to respond, to comply with"
+  },
+  {
+    "id": "n3-v-0489",
+    "word": "横断",
+    "reading": "おうだん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "crossing (a road, river, etc.)",
+      "cutting through (e.g. of a river through a town)",
+      "cutting across",
+      "crossing (east-west)"
+    ],
+    "hint": "crossing"
+  },
+  {
+    "id": "n3-v-0490",
+    "word": "終える",
+    "reading": "おえる",
+    "pos": [
+      "v1",
+      "vt",
+      "aux"
+    ],
+    "en": [
+      "to finish",
+      "to get through with",
+      "to complete",
+      "to finish doing ..."
+    ],
+    "hint": "to finish"
+  },
+  {
+    "id": "n3-v-0491",
+    "word": "大いに",
+    "reading": "おおいに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "very",
+      "very much",
+      "greatly"
+    ],
+    "hint": "much, considerably (same as 大変 (たいへん)), greatly"
+  },
+  {
+    "id": "n3-v-0492",
+    "word": "覆う",
+    "reading": "おおう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cover",
+      "to hide",
+      "to conceal"
+    ],
+    "hint": "to cover, to hide, to conceal"
+  },
+  {
+    "id": "n3-v-0493",
+    "word": "大家",
+    "reading": "おおや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "landlord",
+      "landlady"
+    ],
+    "hint": "landlord"
+  },
+  {
+    "id": "n3-v-0494",
+    "word": "丘",
+    "reading": "おか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hill",
+      "height",
+      "knoll"
+    ],
+    "hint": "hill, height"
+  },
+  {
+    "id": "n3-v-0495",
+    "word": "沖",
+    "reading": "おき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "open sea"
+    ],
+    "hint": "open sea"
+  },
+  {
+    "id": "n3-v-0496",
+    "word": "奥",
+    "reading": "おく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "inner part",
+      "interior",
+      "back (of a drawer, one's throat, etc.)"
+    ],
+    "hint": "interior, inner part"
+  },
+  {
+    "id": "n3-v-0497",
+    "word": "贈る",
+    "reading": "おくる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to give (as a gift)",
+      "to present"
+    ],
+    "hint": "to present, to give to, to award to"
+  },
+  {
+    "id": "n3-v-0498",
+    "word": "起こる",
+    "reading": "おこる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to occur",
+      "to happen"
+    ],
+    "hint": "to occur, to happen"
+  },
+  {
+    "id": "n3-v-0499",
+    "word": "押える",
+    "reading": "おさえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to pin down",
+      "to hold down",
+      "to press down"
+    ],
+    "hint": "to stop, to restrain, to press down"
+  },
+  {
+    "id": "n3-v-0500",
+    "word": "幼い",
+    "reading": "おさない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "very young",
+      "little"
+    ],
+    "hint": "very young, childish"
+  },
+  {
+    "id": "n3-v-0501",
+    "word": "収める",
+    "reading": "おさめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to put (into)",
+      "to put away (in)",
+      "to put back (in)"
+    ],
+    "hint": "to store to pay, to supply"
+  },
+  {
+    "id": "n3-v-0502",
+    "word": "納める",
+    "reading": "おさめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to pay (fees, taxes, etc.)",
+      "to deliver",
+      "to supply"
+    ],
+    "hint": "to store to pay, to supply"
+  },
+  {
+    "id": "n3-v-0503",
+    "word": "治める",
+    "reading": "おさめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to rule",
+      "to govern",
+      "to reign over"
+    ],
+    "hint": "to govern, to manage; to subdue"
+  },
+  {
+    "id": "n3-v-0504",
+    "word": "お辞儀",
+    "reading": "おじぎ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "bow",
+      "bowing"
+    ],
+    "hint": "bow"
+  },
+  {
+    "id": "n3-v-0505",
+    "word": "おしゃれ",
+    "reading": "おしゃれ",
+    "alt": [
+      "お洒落"
+    ],
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "stylish",
+      "fashionable",
+      "trendy",
+      "fashionable dresser"
+    ],
+    "hint": "smartly dressed, fashion-conscious"
+  },
+  {
+    "id": "n3-v-0506",
+    "word": "おしゃべり",
+    "reading": "おしゃべり",
+    "alt": [
+      "お喋り"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "chattering",
+      "talk",
+      "idle talk"
+    ],
+    "hint": "chattering, talk"
+  },
+  {
+    "id": "n3-v-0507",
+    "word": "汚染",
+    "reading": "おせん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "pollution",
+      "contamination"
+    ],
+    "hint": "pollution, contamination"
+  },
+  {
+    "id": "n3-v-0508",
+    "word": "おそらく",
+    "reading": "おそらく",
+    "alt": [
+      "恐らく"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "probably",
+      "(most) likely",
+      "in all likelihood"
+    ],
+    "hint": "perhaps"
+  },
+  {
+    "id": "n3-v-0509",
+    "word": "恐れる",
+    "reading": "おそれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to fear",
+      "to be afraid of"
+    ],
+    "hint": "to fear, to be afraid of"
+  },
+  {
+    "id": "n3-v-0510",
+    "word": "恐ろしい",
+    "reading": "おそろしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "terrible",
+      "dreadful",
+      "terrifying"
+    ],
+    "hint": "terrible, dreadful"
+  },
+  {
+    "id": "n3-v-0511",
+    "word": "教わる",
+    "reading": "おそわる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to be taught",
+      "to learn",
+      "to take lessons in"
+    ],
+    "hint": "to be taught"
+  },
+  {
+    "id": "n3-v-0512",
+    "word": "お互い",
+    "reading": "おたがい",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "each other",
+      "one another"
+    ],
+    "hint": "mutual, reciprocal, each other"
+  },
+  {
+    "id": "n3-v-0513",
+    "word": "穏やか",
+    "reading": "おだやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "calm",
+      "quiet",
+      "gentle"
+    ],
+    "hint": "calm, gentle, quiet"
+  },
+  {
+    "id": "n3-v-0514",
+    "word": "男の人",
+    "reading": "おとこのひと",
+    "pos": [
+      "n",
+      "exp"
+    ],
+    "en": [
+      "man"
+    ],
+    "hint": "man"
+  },
+  {
+    "id": "n3-v-0515",
+    "word": "おとなしい",
+    "reading": "おとなしい",
+    "alt": [
+      "大人しい"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "gentle",
+      "quiet",
+      "mild"
+    ],
+    "hint": "obedient, docile, quiet"
+  },
+  {
+    "id": "n3-v-0516",
+    "word": "劣る",
+    "reading": "おとる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be inferior to",
+      "to be less good at",
+      "to fall behind"
+    ],
+    "hint": "to fall behind, to be inferior to"
+  },
+  {
+    "id": "n3-v-0517",
+    "word": "鬼",
+    "reading": "おに",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ogre",
+      "demon",
+      "oni",
+      "it (in a game of tag, hide-and-seek, etc.)"
+    ],
+    "hint": "ogre, demon, 'it' (e.g.,in a game of tag)"
+  },
+  {
+    "id": "n3-v-0518",
+    "word": "帯",
+    "reading": "おび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "obi (kimono sash)",
+      "band",
+      "belt"
+    ],
+    "hint": "band, sash"
+  },
+  {
+    "id": "n3-v-0519",
+    "word": "お昼",
+    "reading": "おひる",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lunch",
+      "noon",
+      "midday"
+    ],
+    "hint": "lunch, noon"
+  },
+  {
+    "id": "n3-v-0520",
+    "word": "オフィス",
+    "reading": "オフィス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "office"
+    ],
+    "hint": "office"
+  },
+  {
+    "id": "n3-v-0521",
+    "word": "溺れる",
+    "reading": "おぼれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to indulge in",
+      "to lose one's head over something",
+      "to be addicted"
+    ],
+    "hint": "to be drowned, to indulge in"
+  },
+  {
+    "id": "n3-v-0522",
+    "word": "お前",
+    "reading": "おまえ",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "you"
+    ],
+    "hint": "you (sing), presence (of a high personage)"
+  },
+  {
+    "id": "n3-v-0523",
+    "word": "おめでとう",
+    "reading": "おめでとう",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "congratulations!",
+      "well done!",
+      "best wishes!"
+    ],
+    "hint": "Congratulations!, an auspicious occasion!"
+  },
+  {
+    "id": "n3-v-0524",
+    "word": "お目に掛かる",
+    "reading": "おめにかかる",
+    "pos": [
+      "v5",
+      "exp"
+    ],
+    "en": [
+      "to meet (someone of higher status)"
+    ],
+    "hint": "meet ~, see ~"
+  },
+  {
+    "id": "n3-v-0525",
+    "word": "思い付く",
+    "reading": "おもいつく",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to think of",
+      "to hit upon",
+      "to come into one's mind"
+    ],
+    "hint": "to think of, to hit upon"
+  },
+  {
+    "id": "n3-v-0526",
+    "word": "思い出",
+    "reading": "おもいで",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "memories",
+      "recollections",
+      "reminiscence"
+    ],
+    "hint": "memories, recollections, reminiscence"
+  },
+  {
+    "id": "n3-v-0527",
+    "word": "主に",
+    "reading": "おもに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "mainly",
+      "primarily",
+      "mostly"
+    ],
+    "hint": "mainly, primarily"
+  },
+  {
+    "id": "n3-v-0528",
+    "word": "思わず",
+    "reading": "おもわず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "unconsciously",
+      "involuntarily",
+      "instinctively"
+    ],
+    "hint": "unintentional, spontaneous"
+  },
+  {
+    "id": "n3-v-0529",
+    "word": "泳ぎ",
+    "reading": "およぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "swimming"
+    ],
+    "hint": "swimming"
+  },
+  {
+    "id": "n3-v-0530",
+    "word": "およそ",
+    "reading": "およそ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "about",
+      "roughly",
+      "approximately"
+    ],
+    "hint": "about, roughly, approximately"
+  },
+  {
+    "id": "n3-v-0531",
+    "word": "及ぼす",
+    "reading": "およぼす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to exert (influence)",
+      "to exercise",
+      "to cause (e.g. damage)"
+    ],
+    "hint": "to exert, to cause, to exercise"
+  },
+  {
+    "id": "n3-v-0532",
+    "word": "下す",
+    "reading": "おろす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take down",
+      "to bring down",
+      "to lower (a hand, flag, shutter, etc.)"
+    ],
+    "hint": "to lower, to let go down"
+  },
+  {
+    "id": "n3-v-0533",
+    "word": "降ろす",
+    "reading": "おろす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take down",
+      "to bring down",
+      "to lower (a hand, flag, shutter, etc.)"
+    ],
+    "hint": "to take down, to launch, to drop"
+  },
+  {
+    "id": "n3-v-0534",
+    "word": "卸す",
+    "reading": "おろす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to sell wholesale"
+    ],
+    "hint": "to sell wholesale, grated (vegetables)"
+  },
+  {
+    "id": "n3-v-0535",
+    "word": "音",
+    "reading": "おん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "sound",
+      "noise",
+      "(speech) sound"
+    ],
+    "hint": "sound, note"
+  },
+  {
+    "id": "n3-v-0536",
+    "word": "恩",
+    "reading": "おん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "favour",
+      "favor",
+      "obligation"
+    ],
+    "hint": "favor, obligation, debt of gratitude"
+  },
+  {
+    "id": "n3-v-0537",
+    "word": "温暖",
+    "reading": "おんだん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "warm",
+      "mild",
+      "temperate"
+    ],
+    "hint": "warmth"
+  },
+  {
+    "id": "n3-v-0538",
+    "word": "温度",
+    "reading": "おんど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "temperature"
+    ],
+    "hint": "temperature"
+  },
+  {
+    "id": "n3-v-0539",
+    "word": "可",
+    "reading": "か",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "acceptable",
+      "satisfactory",
+      "allowed"
+    ],
+    "hint": "passable"
+  },
+  {
+    "id": "n3-v-0540",
+    "word": "蚊",
+    "reading": "か",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mosquito"
+    ],
+    "hint": "mosquito"
+  }
+]

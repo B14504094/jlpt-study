@@ -1,0 +1,845 @@
+[
+  {
+    "id": "n2-v-0181",
+    "word": "行ってらっしゃい",
+    "reading": "いってらっしゃい",
+    "alt": [
+      "行っていらっしゃい"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "see you later",
+      "have a good day (to someone leaving)"
+    ],
+    "hint": "have a nice day, see you"
+  },
+  {
+    "id": "n2-v-0182",
+    "word": "いってきます",
+    "reading": "いってきます",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "I'm off (and will be back later)",
+      "see you later"
+    ],
+    "hint": "(Lit.) I'll go and come back, 'I'm going, see you later'"
+  },
+  {
+    "id": "n2-v-0183",
+    "word": "いってまいります",
+    "reading": "いってまいります",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "good bye",
+      "I'm off",
+      "see you later"
+    ],
+    "hint": "(Lit.) I'll go and come back, 'I'm going, see you later'"
+  },
+  {
+    "id": "n2-v-0184",
+    "word": "いってらっしゃい",
+    "reading": "いってらっしゃい",
+    "alt": [
+      "行ってらっしゃい"
+    ],
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "have a good day",
+      "take care",
+      "see you"
+    ],
+    "hint": "have a nice day, see you"
+  },
+  {
+    "id": "n2-v-0185",
+    "word": "移転",
+    "reading": "いてん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "moving",
+      "relocation",
+      "change of address",
+      "transfer (of deeds, property, etc.)"
+    ],
+    "hint": "moving, transfer"
+  },
+  {
+    "id": "n2-v-0186",
+    "word": "井戸",
+    "reading": "いど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "water well"
+    ],
+    "hint": "water well"
+  },
+  {
+    "id": "n2-v-0187",
+    "word": "緯度",
+    "reading": "いど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "latitude"
+    ],
+    "hint": "latitude (navigation)"
+  },
+  {
+    "id": "n2-v-0188",
+    "word": "威張る",
+    "reading": "いばる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to put on airs",
+      "to throw one's weight about",
+      "to swagger"
+    ],
+    "hint": "to be proud, to swagger"
+  },
+  {
+    "id": "n2-v-0189",
+    "word": "嫌がる",
+    "reading": "いやがる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to appear uncomfortable (with)",
+      "to seem to hate",
+      "to express dislike"
+    ],
+    "hint": "reluctant, to dislike"
+  },
+  {
+    "id": "n2-v-0190",
+    "word": "いよいよ",
+    "reading": "いよいよ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "more and more",
+      "all the more",
+      "increasingly"
+    ],
+    "hint": "more and more, increasingly, at last"
+  },
+  {
+    "id": "n2-v-0191",
+    "word": "煎る",
+    "reading": "いる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to roast",
+      "to parch",
+      "to toast"
+    ],
+    "hint": "to roast"
+  },
+  {
+    "id": "n2-v-0192",
+    "word": "炒る",
+    "reading": "いる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to roast",
+      "to parch",
+      "to toast"
+    ],
+    "hint": "to parch, to roast"
+  },
+  {
+    "id": "n2-v-0193",
+    "word": "入れ物",
+    "reading": "いれもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "container",
+      "case",
+      "receptacle"
+    ],
+    "hint": "container, case"
+  },
+  {
+    "id": "n2-v-0194",
+    "word": "インキ",
+    "reading": "インキ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ink"
+    ],
+    "hint": "ink"
+  },
+  {
+    "id": "n2-v-0195",
+    "word": "引力",
+    "reading": "いんりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "attraction (e.g. magnetic, gravitation)",
+      "affinity",
+      "gravitational pull"
+    ],
+    "hint": "gravity"
+  },
+  {
+    "id": "n2-v-0196",
+    "word": "ウーマン",
+    "reading": "ウーマン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "woman"
+    ],
+    "hint": "woman"
+  },
+  {
+    "id": "n2-v-0197",
+    "word": "ウール",
+    "reading": "ウール",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wool"
+    ],
+    "hint": "wool"
+  },
+  {
+    "id": "n2-v-0198",
+    "word": "ウエートレス",
+    "reading": "ウエートレス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waitress"
+    ],
+    "hint": "waitress"
+  },
+  {
+    "id": "n2-v-0199",
+    "word": "植木",
+    "reading": "うえき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "garden plant",
+      "garden tree"
+    ],
+    "hint": "garden shrubs, trees, potted plant"
+  },
+  {
+    "id": "n2-v-0200",
+    "word": "飢える",
+    "reading": "うえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to starve",
+      "to be famished",
+      "to be hungry"
+    ],
+    "hint": "to starve"
+  },
+  {
+    "id": "n2-v-0201",
+    "word": "浮ぶ",
+    "reading": "うかぶ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to rise to the surface",
+      "to appear",
+      "to emerge",
+      "to come to mind"
+    ],
+    "hint": "to float, to rise to surface, to come to mind"
+  },
+  {
+    "id": "n2-v-0202",
+    "word": "浮かべる",
+    "reading": "うかべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to float",
+      "to set afloat",
+      "to launch"
+    ],
+    "hint": "to float; to express"
+  },
+  {
+    "id": "n2-v-0203",
+    "word": "浮く",
+    "reading": "うく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to float"
+    ],
+    "hint": "to float"
+  },
+  {
+    "id": "n2-v-0204",
+    "word": "承る",
+    "reading": "うけたまわる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hear",
+      "to be told",
+      "to know"
+    ],
+    "hint": "(humble) to hear, to be told, to know"
+  },
+  {
+    "id": "n2-v-0205",
+    "word": "受取",
+    "reading": "うけとり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "receiving",
+      "receipt"
+    ],
+    "hint": "receipt"
+  },
+  {
+    "id": "n2-v-0206",
+    "word": "受け持つ",
+    "reading": "うけもつ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to take (be in) charge of"
+    ],
+    "hint": "to take (be in) charge of"
+  },
+  {
+    "id": "n2-v-0207",
+    "word": "薄暗い",
+    "reading": "うすぐらい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "dim",
+      "gloomy"
+    ],
+    "hint": "dim, gloomy"
+  },
+  {
+    "id": "n2-v-0208",
+    "word": "薄める",
+    "reading": "うすめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to dilute",
+      "to water down",
+      "to thin"
+    ],
+    "hint": "to dilute, to water down"
+  },
+  {
+    "id": "n2-v-0209",
+    "word": "打合せ",
+    "reading": "うちあわせ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "(preparatory) meeting",
+      "briefing session",
+      "(making) advance arrangements"
+    ],
+    "hint": "business meeting, previous arrangement"
+  },
+  {
+    "id": "n2-v-0210",
+    "word": "打ち消す",
+    "reading": "うちけす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to deny",
+      "to contradict",
+      "to negate (esp. a sound)",
+      "to drown out"
+    ],
+    "hint": "to deny, to negate"
+  },
+  {
+    "id": "n2-v-0211",
+    "word": "うどん",
+    "reading": "うどん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "udon",
+      "thick Japanese wheat noodles"
+    ],
+    "hint": "udon noodles (Japanese traditional noodles)"
+  },
+  {
+    "id": "n2-v-0212",
+    "word": "うなずく",
+    "reading": "うなずく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to nod",
+      "to bow one's head in assent",
+      "to agree"
+    ],
+    "hint": "to nod"
+  },
+  {
+    "id": "n2-v-0213",
+    "word": "敬う",
+    "reading": "うやまう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to show respect for",
+      "to revere",
+      "to honour"
+    ],
+    "hint": "to show respect, to honor"
+  },
+  {
+    "id": "n2-v-0214",
+    "word": "裏返す",
+    "reading": "うらがえす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to turn inside out",
+      "to turn the other way",
+      "to turn (something) over"
+    ],
+    "hint": "to turn inside out, to turn (something) over"
+  },
+  {
+    "id": "n2-v-0215",
+    "word": "裏口",
+    "reading": "うらぐち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "backdoor",
+      "rear entrance",
+      "rear exit"
+    ],
+    "hint": "backdoor, rear entrance"
+  },
+  {
+    "id": "n2-v-0216",
+    "word": "占う",
+    "reading": "うらなう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tell someone's fortune",
+      "to divine (the future)",
+      "to predict",
+      "to forecast"
+    ],
+    "hint": "to predict, to divine"
+  },
+  {
+    "id": "n2-v-0217",
+    "word": "恨み",
+    "reading": "うらみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "resentment",
+      "grudge",
+      "malice"
+    ],
+    "hint": "resentment"
+  },
+  {
+    "id": "n2-v-0218",
+    "word": "恨む",
+    "reading": "うらむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to bear a grudge against",
+      "to resent",
+      "to blame"
+    ],
+    "hint": "to curse, to feel bitter"
+  },
+  {
+    "id": "n2-v-0219",
+    "word": "羨む",
+    "reading": "うらやむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to envy",
+      "to be envious of",
+      "to be jealous of"
+    ],
+    "hint": "to envy"
+  },
+  {
+    "id": "n2-v-0220",
+    "word": "売上",
+    "reading": "うりあげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "amount sold",
+      "sales",
+      "proceeds"
+    ],
+    "hint": "amount sold, proceeds"
+  },
+  {
+    "id": "n2-v-0221",
+    "word": "売り上げ",
+    "reading": "うりあげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "amount sold",
+      "sales",
+      "proceeds"
+    ],
+    "hint": "amount sold, sales, proceeds, takings, turnover"
+  },
+  {
+    "id": "n2-v-0222",
+    "word": "売り切れ",
+    "reading": "うりきれ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "sold-out"
+    ],
+    "hint": "sold-out"
+  },
+  {
+    "id": "n2-v-0223",
+    "word": "売り切れる",
+    "reading": "うりきれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be sold out"
+    ],
+    "hint": "to be sold out"
+  },
+  {
+    "id": "n2-v-0224",
+    "word": "売行き",
+    "reading": "うれゆき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sales",
+      "demand"
+    ],
+    "hint": "sales"
+  },
+  {
+    "id": "n2-v-0225",
+    "word": "売れ行き",
+    "reading": "うれゆき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sales",
+      "demand"
+    ],
+    "hint": "sales, demand"
+  },
+  {
+    "id": "n2-v-0226",
+    "word": "うろうろ",
+    "reading": "うろうろ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "restlessly",
+      "aimlessly",
+      "without purpose"
+    ],
+    "hint": "loitering, aimless wandering"
+  },
+  {
+    "id": "n2-v-0227",
+    "word": "運河",
+    "reading": "うんが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(navigable) canal",
+      "waterway"
+    ],
+    "hint": "canal, waterway"
+  },
+  {
+    "id": "n2-v-0228",
+    "word": "うんと",
+    "reading": "うんと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "a great deal",
+      "very much",
+      "a lot"
+    ],
+    "hint": "a great deal, very much"
+  },
+  {
+    "id": "n2-v-0229",
+    "word": "英文",
+    "reading": "えいぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "English writing",
+      "English sentence",
+      "English text"
+    ],
+    "hint": "sentence in English"
+  },
+  {
+    "id": "n2-v-0230",
+    "word": "英和",
+    "reading": "えいわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "English-Japanese dictionary"
+    ],
+    "hint": "English-Japanese (e.g., dictionary)"
+  },
+  {
+    "id": "n2-v-0231",
+    "word": "ええと",
+    "reading": "ええと",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "let me see",
+      "well",
+      "errr ..."
+    ],
+    "hint": "let me see, well, er..."
+  },
+  {
+    "id": "n2-v-0232",
+    "word": "液体",
+    "reading": "えきたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "liquid"
+    ],
+    "hint": "liquid, fluid"
+  },
+  {
+    "id": "n2-v-0233",
+    "word": "エチケット",
+    "reading": "エチケット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "politeness",
+      "good manners",
+      "courtesy"
+    ],
+    "hint": "etiquette"
+  },
+  {
+    "id": "n2-v-0234",
+    "word": "絵の具",
+    "reading": "えのぐ",
+    "pos": [
+      "n",
+      "exp"
+    ],
+    "en": [
+      "paint",
+      "coloring materials",
+      "colors"
+    ],
+    "hint": "colors, paints"
+  },
+  {
+    "id": "n2-v-0235",
+    "word": "エプロン",
+    "reading": "エプロン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "apron",
+      "apron (airport)"
+    ],
+    "hint": "apron"
+  },
+  {
+    "id": "n2-v-0236",
+    "word": "偉い",
+    "reading": "えらい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "great",
+      "excellent",
+      "admirable",
+      "awful"
+    ],
+    "hint": "great, celebrated, remarkable,"
+  },
+  {
+    "id": "n2-v-0237",
+    "word": "宴会",
+    "reading": "えんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "party",
+      "banquet",
+      "reception"
+    ],
+    "hint": "party, banquet"
+  },
+  {
+    "id": "n2-v-0238",
+    "word": "園芸",
+    "reading": "えんげい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "horticulture",
+      "gardening"
+    ],
+    "hint": "horticulture, gardening"
+  },
+  {
+    "id": "n2-v-0239",
+    "word": "演劇",
+    "reading": "えんげき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "drama",
+      "theatre",
+      "theater"
+    ],
+    "hint": "play (theatrical)"
+  },
+  {
+    "id": "n2-v-0240",
+    "word": "円周",
+    "reading": "えんしゅう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "circumference"
+    ],
+    "hint": "circumference"
+  }
+]

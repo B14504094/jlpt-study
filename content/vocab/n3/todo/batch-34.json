@@ -1,0 +1,878 @@
+[
+  {
+    "id": "n3-v-1981",
+    "word": "まぶしい",
+    "reading": "まぶしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "dazzling",
+      "radiant"
+    ],
+    "hint": "dazzling, radiant"
+  },
+  {
+    "id": "n3-v-1982",
+    "word": "柵",
+    "reading": "さく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fence",
+      "paling",
+      "railing"
+    ],
+    "hint": "fence, paling"
+  },
+  {
+    "id": "n3-v-1983",
+    "word": "裂ける",
+    "reading": "さける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to split",
+      "to tear",
+      "to burst"
+    ],
+    "hint": "to split, to tear, to burst"
+  },
+  {
+    "id": "n3-v-1984",
+    "word": "裁く",
+    "reading": "さばく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to judge",
+      "to try",
+      "to sit in judgement (on)"
+    ],
+    "hint": "to judge"
+  },
+  {
+    "id": "n3-v-1985",
+    "word": "酸化",
+    "reading": "さんか",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "oxidation",
+      "oxidization"
+    ],
+    "hint": "oxidation"
+  },
+  {
+    "id": "n3-v-1986",
+    "word": "死",
+    "reading": "し",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "death"
+    ],
+    "hint": "death, decease"
+  },
+  {
+    "id": "n3-v-1987",
+    "word": "資格",
+    "reading": "しかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "qualifications",
+      "requirements",
+      "capabilities"
+    ],
+    "hint": "qualifications, requirements, capabilities"
+  },
+  {
+    "id": "n3-v-1988",
+    "word": "視覚",
+    "reading": "しかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(sense of) sight",
+      "eyesight",
+      "vision"
+    ],
+    "hint": "sense of sight, vision"
+  },
+  {
+    "id": "n3-v-1989",
+    "word": "指揮",
+    "reading": "しき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "command",
+      "direction",
+      "supervision"
+    ],
+    "hint": "command, direction"
+  },
+  {
+    "id": "n3-v-1990",
+    "word": "磁気",
+    "reading": "じき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "magnetism"
+    ],
+    "hint": "magnetism"
+  },
+  {
+    "id": "n3-v-1991",
+    "word": "磁器",
+    "reading": "じき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "porcelain",
+      "china",
+      "chinaware"
+    ],
+    "hint": "porcelain, china"
+  },
+  {
+    "id": "n3-v-1992",
+    "word": "自己",
+    "reading": "じこ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "self",
+      "oneself"
+    ],
+    "hint": "self, oneself"
+  },
+  {
+    "id": "n3-v-1993",
+    "word": "字体",
+    "reading": "じたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "type",
+      "typeface",
+      "font"
+    ],
+    "hint": "font, lettering"
+  },
+  {
+    "id": "n3-v-1994",
+    "word": "辞退",
+    "reading": "じたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "declining",
+      "refusal",
+      "nonacceptance"
+    ],
+    "hint": "refusal"
+  },
+  {
+    "id": "n3-v-1995",
+    "word": "視点",
+    "reading": "してん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "point of view",
+      "viewpoint",
+      "angle"
+    ],
+    "hint": "opinion, point of view, visual point"
+  },
+  {
+    "id": "n3-v-1996",
+    "word": "脂肪",
+    "reading": "しぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fat",
+      "grease",
+      "blubber"
+    ],
+    "hint": "fat, grease"
+  },
+  {
+    "id": "n3-v-1997",
+    "word": "志望",
+    "reading": "しぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "wish",
+      "desire",
+      "ambition"
+    ],
+    "hint": "wish, desire, ambition"
+  },
+  {
+    "id": "n3-v-1998",
+    "word": "衆",
+    "reading": "しゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "great numbers (of people)",
+      "numerical superiority",
+      "masses"
+    ],
+    "hint": "masses, people"
+  },
+  {
+    "id": "n3-v-1999",
+    "word": "住",
+    "reading": "じゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dwelling",
+      "living"
+    ],
+    "hint": "dwelling, living"
+  },
+  {
+    "id": "n3-v-2000",
+    "word": "修飾",
+    "reading": "しゅうしょく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "ornamentation",
+      "embellishment",
+      "decoration"
+    ],
+    "hint": "ornamentation; modification (gram)"
+  },
+  {
+    "id": "n3-v-2001",
+    "word": "私用",
+    "reading": "しよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "personal use",
+      "private use",
+      "private business",
+      "personal business"
+    ],
+    "hint": "personal use, private business"
+  },
+  {
+    "id": "n3-v-2002",
+    "word": "仕様",
+    "reading": "しよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "way",
+      "method",
+      "means"
+    ],
+    "hint": "way, method, specification"
+  },
+  {
+    "id": "n3-v-2003",
+    "word": "情",
+    "reading": "じょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "feelings",
+      "emotion",
+      "sentiment"
+    ],
+    "hint": "feelings, emotion, passion"
+  },
+  {
+    "id": "n3-v-2004",
+    "word": "生涯",
+    "reading": "しょうがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "life",
+      "lifetime",
+      "career"
+    ],
+    "hint": "one's lifetime"
+  },
+  {
+    "id": "n3-v-2005",
+    "word": "上司",
+    "reading": "じょうし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's) superior",
+      "(one's) boss",
+      "the higher-ups"
+    ],
+    "hint": "one's superior"
+  },
+  {
+    "id": "n3-v-2006",
+    "word": "正体",
+    "reading": "しょうたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "true character",
+      "true form",
+      "true colors"
+    ],
+    "hint": "natural shape, one's true colors, true character"
+  },
+  {
+    "id": "n3-v-2007",
+    "word": "照明",
+    "reading": "しょうめい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "illumination",
+      "lighting"
+    ],
+    "hint": "illumination"
+  },
+  {
+    "id": "n3-v-2008",
+    "word": "女史",
+    "reading": "じょし",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "Ms",
+      "Mrs",
+      "Miss"
+    ],
+    "hint": "Ms."
+  },
+  {
+    "id": "n3-v-2009",
+    "word": "助詞",
+    "reading": "じょし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "particle"
+    ],
+    "hint": "(gram) particle(s), postposition"
+  },
+  {
+    "id": "n3-v-2010",
+    "word": "ショック",
+    "reading": "ショック",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shock (emotional)",
+      "shock (physical)",
+      "impact"
+    ],
+    "hint": "shock"
+  },
+  {
+    "id": "n3-v-2011",
+    "word": "進行",
+    "reading": "しんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "progress (of work, activities, etc.)",
+      "advance",
+      "making headway"
+    ],
+    "hint": "advance"
+  },
+  {
+    "id": "n3-v-2012",
+    "word": "新興",
+    "reading": "しんこう",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "rising",
+      "developing",
+      "emergent"
+    ],
+    "hint": "rising, developing, emergent"
+  },
+  {
+    "id": "n3-v-2013",
+    "word": "振興",
+    "reading": "しんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "promotion",
+      "encouragement"
+    ],
+    "hint": "promotion, encouragement"
+  },
+  {
+    "id": "n3-v-2014",
+    "word": "申告",
+    "reading": "しんこく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "report",
+      "return (e.g. tax)",
+      "statement"
+    ],
+    "hint": "report, statement"
+  },
+  {
+    "id": "n3-v-2015",
+    "word": "真理",
+    "reading": "しんり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "truth"
+    ],
+    "hint": "truth"
+  },
+  {
+    "id": "n3-v-2016",
+    "word": "水洗",
+    "reading": "すいせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "washing with water",
+      "rinsing",
+      "flushing"
+    ],
+    "hint": "flushing"
+  },
+  {
+    "id": "n3-v-2017",
+    "word": "ストレス",
+    "reading": "ストレス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stress (mental or physical)",
+      "strain"
+    ],
+    "hint": "stress"
+  },
+  {
+    "id": "n3-v-2018",
+    "word": "擦る",
+    "reading": "する",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to rub",
+      "to chafe",
+      "to strike (match)"
+    ],
+    "hint": "to rub, to chafe"
+  },
+  {
+    "id": "n3-v-2019",
+    "word": "正規",
+    "reading": "せいき",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "regular",
+      "normal",
+      "formal"
+    ],
+    "hint": "regular, legitimate"
+  },
+  {
+    "id": "n3-v-2020",
+    "word": "精巧",
+    "reading": "せいこう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "elaborate",
+      "delicate",
+      "exquisite"
+    ],
+    "hint": "elaborate, delicate, exquisite"
+  },
+  {
+    "id": "n3-v-2021",
+    "word": "精算",
+    "reading": "せいさん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exact calculation",
+      "squaring of accounts",
+      "adjustment"
+    ],
+    "hint": "exact calculation, adjustment"
+  },
+  {
+    "id": "n3-v-2022",
+    "word": "成年",
+    "reading": "せいねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "adult age",
+      "majority"
+    ],
+    "hint": "majority, adult age"
+  },
+  {
+    "id": "n3-v-2023",
+    "word": "声明",
+    "reading": "せいめい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "declaration",
+      "statement",
+      "proclamation"
+    ],
+    "hint": "declaration, statement, proclamation"
+  },
+  {
+    "id": "n3-v-2024",
+    "word": "姓名",
+    "reading": "せいめい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(full) name",
+      "family name and given name"
+    ],
+    "hint": "full name"
+  },
+  {
+    "id": "n3-v-2025",
+    "word": "生理",
+    "reading": "せいり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "physiology"
+    ],
+    "hint": "physiology, menses"
+  },
+  {
+    "id": "n3-v-2026",
+    "word": "節",
+    "reading": "せつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "section (of a literary work or piece of music)",
+      "passage",
+      "paragraph"
+    ],
+    "hint": "when, if; section; clause"
+  },
+  {
+    "id": "n3-v-2027",
+    "word": "膳",
+    "reading": "ぜん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "small dining table (usu. for a single person)",
+      "serving tray (with legs)"
+    ],
+    "hint": "(small) table, tray, meal"
+  },
+  {
+    "id": "n3-v-2028",
+    "word": "禅",
+    "reading": "ぜん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Zen (Buddhism)"
+    ],
+    "hint": "Zen (Buddhism)"
+  },
+  {
+    "id": "n3-v-2029",
+    "word": "選挙",
+    "reading": "せんきょ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "election"
+    ],
+    "hint": "election"
+  },
+  {
+    "id": "n3-v-2030",
+    "word": "先行",
+    "reading": "せんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "going ahead",
+      "going first",
+      "preceding",
+      "coming before"
+    ],
+    "hint": "preceding, going first"
+  },
+  {
+    "id": "n3-v-2031",
+    "word": "選考",
+    "reading": "せんこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "selection",
+      "choice",
+      "screening"
+    ],
+    "hint": "selection, screening"
+  },
+  {
+    "id": "n3-v-2032",
+    "word": "相",
+    "reading": "そう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aspect",
+      "appearance",
+      "look"
+    ],
+    "hint": "aspect, phase, countenance"
+  },
+  {
+    "id": "n3-v-2033",
+    "word": "沿う",
+    "reading": "そう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to run along",
+      "to run beside",
+      "to stick to (a line)"
+    ],
+    "hint": "to run along, to follow"
+  },
+  {
+    "id": "n3-v-2034",
+    "word": "添う",
+    "reading": "そう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to meet (wishes, expectations, etc.)",
+      "to satisfy",
+      "to comply with",
+      "to accompany"
+    ],
+    "hint": "to accompany, to comply with"
+  },
+  {
+    "id": "n3-v-2035",
+    "word": "僧",
+    "reading": "そう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "monk",
+      "priest"
+    ],
+    "hint": "monk, priest"
+  },
+  {
+    "id": "n3-v-2036",
+    "word": "像",
+    "reading": "ぞう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "image",
+      "figure",
+      "statue"
+    ],
+    "hint": "statue, image"
+  },
+  {
+    "id": "n3-v-2037",
+    "word": "捜査",
+    "reading": "そうさ",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "search (esp. in criminal investigations)",
+      "investigation",
+      "inquiry"
+    ],
+    "hint": "search (esp. in criminal investigations, investigation)"
+  },
+  {
+    "id": "n3-v-2038",
+    "word": "操縦",
+    "reading": "そうじゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "management (of people)",
+      "handling",
+      "manipulation"
+    ],
+    "hint": "management, control, manipulation"
+  },
+  {
+    "id": "n3-v-2039",
+    "word": "創造",
+    "reading": "そうぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "creation",
+      "Creation (by God)"
+    ],
+    "hint": "creation"
+  },
+  {
+    "id": "n3-v-2040",
+    "word": "隊",
+    "reading": "たい",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "party",
+      "group",
+      "crew",
+      "company (of troops)"
+    ],
+    "hint": "party, troops"
+  }
+]

@@ -1,0 +1,865 @@
+[
+  {
+    "id": "n3-v-0001",
+    "word": "作法",
+    "reading": "さほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "manners",
+      "etiquette",
+      "propriety"
+    ],
+    "hint": "manners, etiquette, propriety"
+  },
+  {
+    "id": "n3-v-0002",
+    "word": "様々",
+    "reading": "さまざま",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "various",
+      "varied",
+      "diverse"
+    ],
+    "hint": "varied, various"
+  },
+  {
+    "id": "n3-v-0003",
+    "word": "冷ます",
+    "reading": "さます",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cool (e.g. from a high temperature to room temperature)",
+      "to let cool"
+    ],
+    "hint": "to cool, to let cool"
+  },
+  {
+    "id": "n3-v-0004",
+    "word": "覚ます",
+    "reading": "さます",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to awaken",
+      "to arouse from sleep"
+    ],
+    "hint": "to awaken"
+  },
+  {
+    "id": "n3-v-0005",
+    "word": "冷める",
+    "reading": "さめる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to cool off (excitement, temper, etc.)",
+      "to subside",
+      "to dampen"
+    ],
+    "hint": "to become cool, to wear off"
+  },
+  {
+    "id": "n3-v-0006",
+    "word": "覚める",
+    "reading": "さめる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to wake",
+      "to wake up"
+    ],
+    "hint": "to wake, to wake up"
+  },
+  {
+    "id": "n3-v-0007",
+    "word": "左右",
+    "reading": "さゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "left and right",
+      "right and left"
+    ],
+    "hint": "left and right; influence"
+  },
+  {
+    "id": "n3-v-0008",
+    "word": "皿",
+    "reading": "さら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "plate",
+      "dish",
+      "platter"
+    ],
+    "hint": "plate, dish"
+  },
+  {
+    "id": "n3-v-0009",
+    "word": "さらに",
+    "reading": "さらに",
+    "alt": [
+      "更に"
+    ],
+    "pos": [
+      "adv",
+      "conj"
+    ],
+    "en": [
+      "furthermore",
+      "again",
+      "after all"
+    ],
+    "hint": "furthermore, moreover"
+  },
+  {
+    "id": "n3-v-0010",
+    "word": "去る",
+    "reading": "さる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to leave",
+      "to go away"
+    ],
+    "hint": "to leave, to go away"
+  },
+  {
+    "id": "n3-v-0011",
+    "word": "さる",
+    "reading": "さる",
+    "alt": [
+      "猿"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "monkey (esp. the Japanese macaque, Macaca fuscata)",
+      "ape",
+      "non-human primate"
+    ],
+    "hint": "monkey"
+  },
+  {
+    "id": "n3-v-0012",
+    "word": "騒ぎ",
+    "reading": "さわぎ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "uproar",
+      "disturbance"
+    ],
+    "hint": "uproar, disturbance"
+  },
+  {
+    "id": "n3-v-0013",
+    "word": "参加",
+    "reading": "さんか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "participation",
+      "joining",
+      "entry"
+    ],
+    "hint": "participation"
+  },
+  {
+    "id": "n3-v-0014",
+    "word": "参考",
+    "reading": "さんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "reference",
+      "consultation"
+    ],
+    "hint": "reference, consultation"
+  },
+  {
+    "id": "n3-v-0015",
+    "word": "賛成",
+    "reading": "さんせい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "approval",
+      "agreement",
+      "support"
+    ],
+    "hint": "approval, agreement"
+  },
+  {
+    "id": "n3-v-0016",
+    "word": "酸性",
+    "reading": "さんせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "acidity"
+    ],
+    "hint": "acidity"
+  },
+  {
+    "id": "n3-v-0017",
+    "word": "酸素",
+    "reading": "さんそ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "oxygen (O)"
+    ],
+    "hint": "oxygen"
+  },
+  {
+    "id": "n3-v-0018",
+    "word": "氏",
+    "reading": "し",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "Mr",
+      "Mrs",
+      "Ms"
+    ],
+    "hint": "family name, lineage"
+  },
+  {
+    "id": "n3-v-0019",
+    "word": "詩",
+    "reading": "し",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "poem",
+      "poetry",
+      "verse"
+    ],
+    "hint": "poem; poetry"
+  },
+  {
+    "id": "n3-v-0020",
+    "word": "幸せ",
+    "reading": "しあわせ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "happiness",
+      "good fortune",
+      "luck"
+    ],
+    "hint": "happiness, blessing"
+  },
+  {
+    "id": "n3-v-0021",
+    "word": "ジーンズ",
+    "reading": "ジーンズ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "jeans",
+      "denim",
+      "jean"
+    ],
+    "hint": "jeans"
+  },
+  {
+    "id": "n3-v-0022",
+    "word": "ジェット機",
+    "reading": "ジェットき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "jet aeroplane",
+      "jet airplane"
+    ],
+    "hint": "jet plane"
+  },
+  {
+    "id": "n3-v-0023",
+    "word": "四角",
+    "reading": "しかく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "quadrilateral",
+      "square"
+    ],
+    "hint": "square"
+  },
+  {
+    "id": "n3-v-0024",
+    "word": "じかに",
+    "reading": "じかに",
+    "alt": [
+      "直に"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "directly",
+      "in person",
+      "firsthand"
+    ],
+    "hint": "immediately, readily, directly"
+  },
+  {
+    "id": "n3-v-0025",
+    "word": "しかも",
+    "reading": "しかも",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "moreover",
+      "furthermore"
+    ],
+    "hint": "moreover, furthermore, besides, plus"
+  },
+  {
+    "id": "n3-v-0026",
+    "word": "四季",
+    "reading": "しき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "the four seasons"
+    ],
+    "hint": "four seasons"
+  },
+  {
+    "id": "n3-v-0027",
+    "word": "直",
+    "reading": "じき",
+    "pos": [
+      "n",
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "soon",
+      "in a moment",
+      "before long"
+    ],
+    "hint": "immediately, soon, shortly"
+  },
+  {
+    "id": "n3-v-0028",
+    "word": "時期",
+    "reading": "じき",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "time",
+      "season",
+      "period"
+    ],
+    "hint": "time, season, period"
+  },
+  {
+    "id": "n3-v-0029",
+    "word": "支給",
+    "reading": "しきゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "provision",
+      "supply",
+      "payment"
+    ],
+    "hint": "payment, allowance"
+  },
+  {
+    "id": "n3-v-0030",
+    "word": "至急",
+    "reading": "しきゅう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "urgent",
+      "pressing",
+      "immediate"
+    ],
+    "hint": "urgent, pressing"
+  },
+  {
+    "id": "n3-v-0031",
+    "word": "しきりに",
+    "reading": "しきりに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "frequently",
+      "repeatedly",
+      "often"
+    ],
+    "hint": "frequently, repeatedly, eagerly"
+  },
+  {
+    "id": "n3-v-0032",
+    "word": "刺激",
+    "reading": "しげき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "impetus",
+      "impulse",
+      "stimulus"
+    ],
+    "hint": "stimulus, impetus, incentive"
+  },
+  {
+    "id": "n3-v-0033",
+    "word": "資源",
+    "reading": "しげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "resources"
+    ],
+    "hint": "resources"
+  },
+  {
+    "id": "n3-v-0034",
+    "word": "事件",
+    "reading": "じけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "event",
+      "affair",
+      "incident"
+    ],
+    "hint": "event, affair, incident"
+  },
+  {
+    "id": "n3-v-0035",
+    "word": "時刻",
+    "reading": "じこく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "time",
+      "(the) hour"
+    ],
+    "hint": "time, hour"
+  },
+  {
+    "id": "n3-v-0036",
+    "word": "自殺",
+    "reading": "じさつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "suicide"
+    ],
+    "hint": "suicide"
+  },
+  {
+    "id": "n3-v-0037",
+    "word": "事実",
+    "reading": "じじつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fact",
+      "truth",
+      "reality"
+    ],
+    "hint": "fact, truth, reality"
+  },
+  {
+    "id": "n3-v-0038",
+    "word": "支出",
+    "reading": "ししゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "expenditure",
+      "disbursement",
+      "expenses"
+    ],
+    "hint": "expenditure, expenses"
+  },
+  {
+    "id": "n3-v-0039",
+    "word": "事情",
+    "reading": "じじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "circumstances",
+      "conditions",
+      "situation"
+    ],
+    "hint": "circumstances, situation, reasons"
+  },
+  {
+    "id": "n3-v-0040",
+    "word": "詩人",
+    "reading": "しじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "poet"
+    ],
+    "hint": "poet"
+  },
+  {
+    "id": "n3-v-0041",
+    "word": "自身",
+    "reading": "じしん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "(one's) self",
+      "oneself",
+      "yourself"
+    ],
+    "hint": "oneself"
+  },
+  {
+    "id": "n3-v-0042",
+    "word": "沈む",
+    "reading": "しずむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to feel depressed",
+      "to become subdued",
+      "to become somber"
+    ],
+    "hint": "to sink; to feel depressed"
+  },
+  {
+    "id": "n3-v-0043",
+    "word": "自然",
+    "reading": "しぜん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "nature",
+      "natural",
+      "spontaneous"
+    ],
+    "hint": "nature, spontaneous"
+  },
+  {
+    "id": "n3-v-0044",
+    "word": "思想",
+    "reading": "しそう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thought",
+      "idea",
+      "ideology"
+    ],
+    "hint": "thought, idea"
+  },
+  {
+    "id": "n3-v-0045",
+    "word": "舌",
+    "reading": "した",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tongue",
+      "tongue-like object",
+      "clapper (of a bell)"
+    ],
+    "hint": "tongue"
+  },
+  {
+    "id": "n3-v-0046",
+    "word": "次第",
+    "reading": "しだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "order",
+      "program",
+      "programme",
+      "circumstances"
+    ],
+    "hint": "order; circumstances; immediate(ly)"
+  },
+  {
+    "id": "n3-v-0047",
+    "word": "従う",
+    "reading": "したがう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to obey (an order, law, etc.)",
+      "to abide by (a rule, custom, etc.)",
+      "to follow"
+    ],
+    "hint": "to abide (by the rules), to obey"
+  },
+  {
+    "id": "n3-v-0048",
+    "word": "したがって",
+    "reading": "したがって",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "therefore",
+      "consequently",
+      "accordingly"
+    ],
+    "hint": "therefore, consequently"
+  },
+  {
+    "id": "n3-v-0049",
+    "word": "親しい",
+    "reading": "したしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "close (e.g. friend)",
+      "familiar",
+      "friendly"
+    ],
+    "hint": "intimate, close (e.g., friend)"
+  },
+  {
+    "id": "n3-v-0050",
+    "word": "質",
+    "reading": "しつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nature",
+      "inherent quality",
+      "character"
+    ],
+    "hint": "quality, nature (of person)"
+  },
+  {
+    "id": "n3-v-0051",
+    "word": "失業",
+    "reading": "しつぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "unemployment"
+    ],
+    "hint": "unemployment"
+  },
+  {
+    "id": "n3-v-0052",
+    "word": "湿気",
+    "reading": "しっけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moisture",
+      "humidity",
+      "dampness"
+    ],
+    "hint": "moisture, humidity, dampness"
+  },
+  {
+    "id": "n3-v-0053",
+    "word": "実験",
+    "reading": "じっけん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "experiment",
+      "experimentation"
+    ],
+    "hint": "lab work; experiment"
+  },
+  {
+    "id": "n3-v-0054",
+    "word": "実現",
+    "reading": "じつげん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "implementation (e.g. of a system)",
+      "materialization",
+      "materialisation"
+    ],
+    "hint": "implementation, materialization, realization"
+  },
+  {
+    "id": "n3-v-0055",
+    "word": "実行",
+    "reading": "じっこう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "execution (e.g. of a plan)",
+      "carrying out",
+      "(putting into) practice"
+    ],
+    "hint": "practice, execution (e.g., program), realization"
+  },
+  {
+    "id": "n3-v-0056",
+    "word": "実際",
+    "reading": "じっさい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "reality",
+      "actuality",
+      "truth"
+    ],
+    "hint": "in fact; in actuality"
+  },
+  {
+    "id": "n3-v-0057",
+    "word": "実施",
+    "reading": "じっし",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "enforcement",
+      "implementation",
+      "putting into practice"
+    ],
+    "hint": "enforcement, carry out, operation"
+  },
+  {
+    "id": "n3-v-0058",
+    "word": "湿度",
+    "reading": "しつど",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "humidity"
+    ],
+    "hint": "humidity"
+  },
+  {
+    "id": "n3-v-0059",
+    "word": "じっと",
+    "reading": "じっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "patiently (e.g. endure)",
+      "stoically"
+    ],
+    "hint": "patiently, quietly"
+  },
+  {
+    "id": "n3-v-0060",
+    "word": "実に",
+    "reading": "じつに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "really",
+      "truly",
+      "indeed"
+    ],
+    "hint": "indeed, truly, surely"
+  }
+]

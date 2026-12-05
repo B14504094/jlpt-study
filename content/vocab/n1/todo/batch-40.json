@@ -1,0 +1,875 @@
+[
+  {
+    "id": "n1-v-2341",
+    "word": "身の回り",
+    "reading": "みのまわり",
+    "pos": [
+      "n",
+      "adj-no",
+      "exp"
+    ],
+    "en": [
+      "one's personal belongings",
+      "one's vicinity",
+      "one's daily life"
+    ],
+    "hint": "one's personal appearance, personal belongings"
+  },
+  {
+    "id": "n1-v-2342",
+    "word": "見計らう",
+    "reading": "みはからう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to choose at one's own discretion"
+    ],
+    "hint": "to choose at one's own discretion"
+  },
+  {
+    "id": "n1-v-2343",
+    "word": "見晴らし",
+    "reading": "みはらし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(scenic) view",
+      "prospect",
+      "outlook"
+    ],
+    "hint": "view"
+  },
+  {
+    "id": "n1-v-2344",
+    "word": "身振り",
+    "reading": "みぶり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "gesture",
+      "gesticulation",
+      "motion"
+    ],
+    "hint": "gesture"
+  },
+  {
+    "id": "n1-v-2345",
+    "word": "脈",
+    "reading": "みゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pulse"
+    ],
+    "hint": "pulse"
+  },
+  {
+    "id": "n1-v-2346",
+    "word": "ミュージック",
+    "reading": "ミュージック",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "music"
+    ],
+    "hint": "music"
+  },
+  {
+    "id": "n1-v-2347",
+    "word": "未練",
+    "reading": "みれん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "lingering attachment",
+      "lingering affection",
+      "regret"
+    ],
+    "hint": "lingering affection, attachment, regret(s)"
+  },
+  {
+    "id": "n1-v-2348",
+    "word": "見渡す",
+    "reading": "みわたす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to look out over",
+      "to survey (scene)",
+      "to take an extensive view of"
+    ],
+    "hint": "to look out over, to survey (scene), to take an extensive view of"
+  },
+  {
+    "id": "n1-v-2349",
+    "word": "民宿",
+    "reading": "みんしゅく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "guest house",
+      "private home providing lodging for travelers",
+      "bed and breakfast"
+    ],
+    "hint": "private house providing lodging and meals to tourists"
+  },
+  {
+    "id": "n1-v-2350",
+    "word": "民族",
+    "reading": "みんぞく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "people",
+      "race",
+      "nation"
+    ],
+    "hint": "people, race"
+  },
+  {
+    "id": "n1-v-2351",
+    "word": "民俗",
+    "reading": "みんぞく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "folk customs",
+      "folkways",
+      "ethnic customs"
+    ],
+    "hint": "folk customs"
+  },
+  {
+    "id": "n1-v-2352",
+    "word": "無意味",
+    "reading": "むいみ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "nonsense",
+      "no meaning",
+      "meaningless"
+    ],
+    "hint": "nonsense, no meaning"
+  },
+  {
+    "id": "n1-v-2353",
+    "word": "ムード",
+    "reading": "ムード",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mood",
+      "atmosphere"
+    ],
+    "hint": "mood"
+  },
+  {
+    "id": "n1-v-2354",
+    "word": "無口",
+    "reading": "むくち",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "taciturn",
+      "reticent",
+      "quiet"
+    ],
+    "hint": "reticence"
+  },
+  {
+    "id": "n1-v-2355",
+    "word": "婿",
+    "reading": "むこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's) son-in-law"
+    ],
+    "hint": "son-in-law"
+  },
+  {
+    "id": "n1-v-2356",
+    "word": "無効",
+    "reading": "むこう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "invalid",
+      "void",
+      "ineffective"
+    ],
+    "hint": "invalid, no effect, unavailable"
+  },
+  {
+    "id": "n1-v-2357",
+    "word": "無言",
+    "reading": "むごん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "silence (not speaking)",
+      "muteness"
+    ],
+    "hint": "silence"
+  },
+  {
+    "id": "n1-v-2358",
+    "word": "無邪気",
+    "reading": "むじゃき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "thoughtless",
+      "simple-minded",
+      "lacking consideration"
+    ],
+    "hint": "innocence, simple-mindedness"
+  },
+  {
+    "id": "n1-v-2359",
+    "word": "むしる",
+    "reading": "むしる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pluck",
+      "to pick",
+      "to tear"
+    ],
+    "hint": "to pluck, to pick, to tear"
+  },
+  {
+    "id": "n1-v-2360",
+    "word": "結び",
+    "reading": "むすび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ending",
+      "conclusion"
+    ],
+    "hint": "ending, conclusion, union"
+  },
+  {
+    "id": "n1-v-2361",
+    "word": "結び付き",
+    "reading": "むすびつき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "connection",
+      "relation"
+    ],
+    "hint": "connection, relation"
+  },
+  {
+    "id": "n1-v-2362",
+    "word": "結び付く",
+    "reading": "むすびつく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be related",
+      "to be connected",
+      "to be joined together"
+    ],
+    "hint": "to be connected or related, to join together"
+  },
+  {
+    "id": "n1-v-2363",
+    "word": "結び付ける",
+    "reading": "むすびつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to tie (to)",
+      "to fasten",
+      "to attach"
+    ],
+    "hint": "to combine, to join, to tie on, to attach with a knot"
+  },
+  {
+    "id": "n1-v-2364",
+    "word": "無線",
+    "reading": "むせん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "radio (communication)",
+      "wireless",
+      "not using wires"
+    ],
+    "hint": "wireless, radio"
+  },
+  {
+    "id": "n1-v-2365",
+    "word": "無駄遣い",
+    "reading": "むだづかい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "waste (of money, time, etc.)",
+      "squandering",
+      "frittering away"
+    ],
+    "hint": "waste money on, squander money on"
+  },
+  {
+    "id": "n1-v-2366",
+    "word": "無断",
+    "reading": "むだん",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "absence of permission",
+      "lack of permission",
+      "absence of (advance) notice",
+      "lack of notice"
+    ],
+    "hint": "without permission, without notice"
+  },
+  {
+    "id": "n1-v-2367",
+    "word": "無知",
+    "reading": "むち",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "ignorance",
+      "innocence",
+      "stupidity"
+    ],
+    "hint": "ignorance"
+  },
+  {
+    "id": "n1-v-2368",
+    "word": "無茶",
+    "reading": "むちゃ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "absurd",
+      "unreasonable",
+      "ridiculous"
+    ],
+    "hint": "absurd, unreasonable"
+  },
+  {
+    "id": "n1-v-2369",
+    "word": "むちゃくちゃ",
+    "reading": "むちゃくちゃ",
+    "alt": [
+      "無茶苦茶"
+    ],
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "disorder",
+      "confusion",
+      "being jumbled"
+    ],
+    "hint": "confused, jumbled, mixed up, unreasonable"
+  },
+  {
+    "id": "n1-v-2370",
+    "word": "空しい",
+    "reading": "むなしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "vain",
+      "fruitless",
+      "futile"
+    ],
+    "hint": "vacant, futile, vain"
+  },
+  {
+    "id": "n1-v-2371",
+    "word": "無念",
+    "reading": "むねん",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "regret",
+      "chagrin",
+      "mortification"
+    ],
+    "hint": "chagrin, regret"
+  },
+  {
+    "id": "n1-v-2372",
+    "word": "無能",
+    "reading": "むのう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "incompetence",
+      "inefficiency",
+      "inability"
+    ],
+    "hint": "inefficiency, incompetence"
+  },
+  {
+    "id": "n1-v-2373",
+    "word": "むやみに",
+    "reading": "むやみに",
+    "alt": [
+      "無闇に"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "excessively",
+      "unreasonably",
+      "immoderately"
+    ],
+    "hint": "unreasonably, absurdly, at random"
+  },
+  {
+    "id": "n1-v-2374",
+    "word": "無用",
+    "reading": "むよう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "useless",
+      "futile"
+    ],
+    "hint": "useless, needlessness, unnecessariness"
+  },
+  {
+    "id": "n1-v-2375",
+    "word": "むら",
+    "reading": "むら",
+    "alt": [
+      "斑"
+    ],
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "unevenness (of colour, paint, etc.)",
+      "irregularity",
+      "nonuniformity",
+      "unevenness (of quality, results, behaviour, etc.)"
+    ],
+    "hint": "unevenness, inconsistency, irregularity"
+  },
+  {
+    "id": "n1-v-2376",
+    "word": "群がる",
+    "reading": "むらがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to swarm",
+      "to gather"
+    ],
+    "hint": "to swarm, to gather"
+  },
+  {
+    "id": "n1-v-2377",
+    "word": "無論",
+    "reading": "むろん",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "of course",
+      "certainly",
+      "naturally"
+    ],
+    "hint": "of course, naturally"
+  },
+  {
+    "id": "n1-v-2378",
+    "word": "名産",
+    "reading": "めいさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "noted product",
+      "local specialty"
+    ],
+    "hint": "noted product"
+  },
+  {
+    "id": "n1-v-2379",
+    "word": "名称",
+    "reading": "めいしょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "name",
+      "title"
+    ],
+    "hint": "name"
+  },
+  {
+    "id": "n1-v-2380",
+    "word": "命中",
+    "reading": "めいちゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "(direct) hit",
+      "hitting the mark"
+    ],
+    "hint": "a hit"
+  },
+  {
+    "id": "n1-v-2381",
+    "word": "明白",
+    "reading": "めいはく",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "obvious",
+      "clear",
+      "plain"
+    ],
+    "hint": "obvious, clear"
+  },
+  {
+    "id": "n1-v-2382",
+    "word": "名簿",
+    "reading": "めいぼ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "register of names",
+      "list of names",
+      "roll"
+    ],
+    "hint": "register of names"
+  },
+  {
+    "id": "n1-v-2383",
+    "word": "名誉",
+    "reading": "めいよ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "honor",
+      "honour",
+      "credit",
+      "prestige"
+    ],
+    "hint": "honor, credit, prestige"
+  },
+  {
+    "id": "n1-v-2384",
+    "word": "明瞭",
+    "reading": "めいりょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "clear",
+      "plain",
+      "distinct"
+    ],
+    "hint": "clarity"
+  },
+  {
+    "id": "n1-v-2385",
+    "word": "明朗",
+    "reading": "めいろう",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "cheerful",
+      "bright"
+    ],
+    "hint": "bright, clear, cheerful"
+  },
+  {
+    "id": "n1-v-2386",
+    "word": "メーカー",
+    "reading": "メーカー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "manufacturer (esp. a major company)",
+      "producer",
+      "maker"
+    ],
+    "hint": "manufacturer"
+  },
+  {
+    "id": "n1-v-2387",
+    "word": "目方",
+    "reading": "めかた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weight"
+    ],
+    "hint": "weight"
+  },
+  {
+    "id": "n1-v-2388",
+    "word": "恵み",
+    "reading": "めぐみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "blessing",
+      "grace"
+    ],
+    "hint": "blessing"
+  },
+  {
+    "id": "n1-v-2389",
+    "word": "恵む",
+    "reading": "めぐむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to bless",
+      "to show mercy to"
+    ],
+    "hint": "to bless, to show mercy to"
+  },
+  {
+    "id": "n1-v-2390",
+    "word": "目覚しい",
+    "reading": "めざましい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "remarkable",
+      "striking",
+      "brilliant"
+    ],
+    "hint": "brilliant, remarkable"
+  },
+  {
+    "id": "n1-v-2391",
+    "word": "目覚める",
+    "reading": "めざめる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to wake up",
+      "to awake"
+    ],
+    "hint": "to wake up"
+  },
+  {
+    "id": "n1-v-2392",
+    "word": "召す",
+    "reading": "めす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to call",
+      "to summon",
+      "to send for"
+    ],
+    "hint": "to call, to send for, to put on"
+  },
+  {
+    "id": "n1-v-2393",
+    "word": "めす",
+    "reading": "めす",
+    "alt": [
+      "雌"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "female (animal, plant)"
+    ],
+    "hint": "female (animal)"
+  },
+  {
+    "id": "n1-v-2394",
+    "word": "目付き",
+    "reading": "めつき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "look (in someone's eyes)",
+      "expression (of the eyes)",
+      "eyes"
+    ],
+    "hint": "look, expression of the eyes, eyes"
+  },
+  {
+    "id": "n1-v-2395",
+    "word": "滅亡",
+    "reading": "めつぼう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "downfall",
+      "ruin",
+      "collapse"
+    ],
+    "hint": "downfall, collapse, destruction"
+  },
+  {
+    "id": "n1-v-2396",
+    "word": "メディア",
+    "reading": "メディア",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "media",
+      "medium (of communication)"
+    ],
+    "hint": "media"
+  },
+  {
+    "id": "n1-v-2397",
+    "word": "めど",
+    "reading": "めど",
+    "alt": [
+      "目途"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aim",
+      "goal",
+      "prospect",
+      "outlook"
+    ],
+    "hint": "goal, outlook"
+  },
+  {
+    "id": "n1-v-2398",
+    "word": "目盛",
+    "reading": "めもり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "graduations (on a ruler, thermometer, etc.)",
+      "gradations",
+      "division"
+    ],
+    "hint": "scale, gradations"
+  },
+  {
+    "id": "n1-v-2399",
+    "word": "メロディー",
+    "reading": "メロディー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "melody",
+      "tune"
+    ],
+    "hint": "melody"
+  },
+  {
+    "id": "n1-v-2400",
+    "word": "面会",
+    "reading": "めんかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "meeting (face-to-face)",
+      "seeing",
+      "visit"
+    ],
+    "hint": "interview"
+  }
+]

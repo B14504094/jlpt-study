@@ -1,0 +1,850 @@
+[
+  {
+    "id": "n1-v-0181",
+    "word": "捧げる",
+    "reading": "ささげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to lift up",
+      "to hold up",
+      "to hold above eye level",
+      "to give"
+    ],
+    "hint": "to lift up, to give, to offer"
+  },
+  {
+    "id": "n1-v-0182",
+    "word": "差し掛かる",
+    "reading": "さしかかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to come near (to)",
+      "to approach"
+    ],
+    "hint": "to come near to, to approach"
+  },
+  {
+    "id": "n1-v-0183",
+    "word": "指図",
+    "reading": "さしず",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "directions",
+      "instructions",
+      "orders"
+    ],
+    "hint": "instruction, mandate"
+  },
+  {
+    "id": "n1-v-0184",
+    "word": "差し出す",
+    "reading": "さしだす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold out",
+      "to extend (e.g. a hand)",
+      "to present",
+      "to submit"
+    ],
+    "hint": "to present, to submit, to hold out"
+  },
+  {
+    "id": "n1-v-0185",
+    "word": "差し支える",
+    "reading": "さしつかえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to interfere (with)",
+      "to hinder",
+      "to be hindered (from doing)"
+    ],
+    "hint": "to interfere, to hinder"
+  },
+  {
+    "id": "n1-v-0186",
+    "word": "授ける",
+    "reading": "さずける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to grant",
+      "to give",
+      "to confer"
+    ],
+    "hint": "to grant, to award, to teach"
+  },
+  {
+    "id": "n1-v-0187",
+    "word": "さする",
+    "reading": "さする",
+    "alt": [
+      "摩する"
+    ],
+    "pos": [
+      "v5",
+      "vt",
+      "vs"
+    ],
+    "en": [
+      "to rub",
+      "to pat",
+      "to stroke"
+    ],
+    "hint": "to rub, to stroke"
+  },
+  {
+    "id": "n1-v-0188",
+    "word": "さぞ",
+    "reading": "さぞ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "surely",
+      "certainly",
+      "no doubt"
+    ],
+    "hint": "I am sure, certainly, no doubt"
+  },
+  {
+    "id": "n1-v-0189",
+    "word": "定まる",
+    "reading": "さだまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to become settled",
+      "to be fixed"
+    ],
+    "hint": "to become settled, to be fixed"
+  },
+  {
+    "id": "n1-v-0190",
+    "word": "定める",
+    "reading": "さだめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to decide",
+      "to determine"
+    ],
+    "hint": "to decide, to determine"
+  },
+  {
+    "id": "n1-v-0191",
+    "word": "座談会",
+    "reading": "ざだんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "symposium",
+      "round-table discussion"
+    ],
+    "hint": "symposium, round-table discussion"
+  },
+  {
+    "id": "n1-v-0192",
+    "word": "雑",
+    "reading": "ざつ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "rough",
+      "crude",
+      "sloppy"
+    ],
+    "hint": "rough, crude"
+  },
+  {
+    "id": "n1-v-0193",
+    "word": "雑貨",
+    "reading": "ざっか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "miscellaneous goods",
+      "general goods",
+      "sundries"
+    ],
+    "hint": "miscellaneous goods, general goods"
+  },
+  {
+    "id": "n1-v-0194",
+    "word": "殺人",
+    "reading": "さつじん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "murder",
+      "homicide",
+      "manslaughter"
+    ],
+    "hint": "murder"
+  },
+  {
+    "id": "n1-v-0195",
+    "word": "察する",
+    "reading": "さっする",
+    "pos": [
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to guess",
+      "to sense",
+      "to presume"
+    ],
+    "hint": "to guess, to sense, to judge"
+  },
+  {
+    "id": "n1-v-0196",
+    "word": "雑談",
+    "reading": "ざつだん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "chatting",
+      "idle talk"
+    ],
+    "hint": "chatting, idle talk"
+  },
+  {
+    "id": "n1-v-0197",
+    "word": "さっと",
+    "reading": "さっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "suddenly (esp. wind, rain, etc.)"
+    ],
+    "hint": "suddenly, smoothly"
+  },
+  {
+    "id": "n1-v-0198",
+    "word": "さっぱりする",
+    "reading": "さっぱりする",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "feeling refreshed",
+      "feeling relieved"
+    ],
+    "hint": "to refresh"
+  },
+  {
+    "id": "n1-v-0199",
+    "word": "悟る",
+    "reading": "さとる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to understand",
+      "to comprehend",
+      "to realize"
+    ],
+    "hint": "to attain enlightenment, to understand"
+  },
+  {
+    "id": "n1-v-0200",
+    "word": "最中",
+    "reading": "さなか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(in) the middle of",
+      "(in) the midst of",
+      "(in) the course of"
+    ],
+    "hint": "in the middle of, midst"
+  },
+  {
+    "id": "n1-v-0201",
+    "word": "座標",
+    "reading": "ざひょう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "coordinate",
+      "coordinates"
+    ],
+    "hint": "coordinates"
+  },
+  {
+    "id": "n1-v-0202",
+    "word": "さほど",
+    "reading": "さほど",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) so",
+      "(not) particularly",
+      "(not) very"
+    ],
+    "hint": "not so, not that much"
+  },
+  {
+    "id": "n1-v-0203",
+    "word": "サボる",
+    "reading": "サボる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to be truant",
+      "to slack off",
+      "to play hooky"
+    ],
+    "hint": "to cut (skip) classes; to loaf on the job; to idle away one's time"
+  },
+  {
+    "id": "n1-v-0204",
+    "word": "寒気",
+    "reading": "さむけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chill",
+      "the shivers",
+      "shivering fit"
+    ],
+    "hint": "chill, shiver, cold"
+  },
+  {
+    "id": "n1-v-0205",
+    "word": "侍",
+    "reading": "さむらい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "warrior (esp. of military retainers of daimyos in the Edo period)",
+      "samurai"
+    ],
+    "hint": "samurai"
+  },
+  {
+    "id": "n1-v-0206",
+    "word": "さも",
+    "reading": "さも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "really (seem, appear, etc.)",
+      "truly",
+      "evidently"
+    ],
+    "hint": "with gusto, with satisfaction"
+  },
+  {
+    "id": "n1-v-0207",
+    "word": "作用",
+    "reading": "さよう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "action",
+      "operation",
+      "process"
+    ],
+    "hint": "operation, effect, function"
+  },
+  {
+    "id": "n1-v-0208",
+    "word": "〜さらう",
+    "reading": "さらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to carry off",
+      "to run away with",
+      "to sweep away"
+    ],
+    "hint": "to kidnap"
+  },
+  {
+    "id": "n1-v-0209",
+    "word": "障る",
+    "reading": "さわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be harmful to",
+      "to hinder",
+      "to interfere with"
+    ],
+    "hint": "to hinder, to interfere with, to affect"
+  },
+  {
+    "id": "n1-v-0210",
+    "word": "酸",
+    "reading": "さん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "acid"
+    ],
+    "hint": "acid"
+  },
+  {
+    "id": "n1-v-0211",
+    "word": "山岳",
+    "reading": "さんがく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mountain chain",
+      "mountains"
+    ],
+    "hint": "mountains"
+  },
+  {
+    "id": "n1-v-0212",
+    "word": "参議院",
+    "reading": "さんぎいん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "House of Councillors (upper house of the National Diet of Japan)"
+    ],
+    "hint": "House of Councilors"
+  },
+  {
+    "id": "n1-v-0213",
+    "word": "産休",
+    "reading": "さんきゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "maternity leave",
+      "paternity leave"
+    ],
+    "hint": "maternity leave"
+  },
+  {
+    "id": "n1-v-0214",
+    "word": "サンキュー",
+    "reading": "サンキュー",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "thank you",
+      "thanks"
+    ],
+    "hint": "thank you"
+  },
+  {
+    "id": "n1-v-0215",
+    "word": "残金",
+    "reading": "ざんきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "remaining money"
+    ],
+    "hint": "remaining money"
+  },
+  {
+    "id": "n1-v-0216",
+    "word": "産後",
+    "reading": "さんご",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "after childbirth",
+      "postpartum"
+    ],
+    "hint": "postpartum, after childbirth"
+  },
+  {
+    "id": "n1-v-0217",
+    "word": "残酷",
+    "reading": "ざんこく",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "cruel",
+      "brutal",
+      "ruthless"
+    ],
+    "hint": "cruelty, harshness"
+  },
+  {
+    "id": "n1-v-0218",
+    "word": "産出",
+    "reading": "さんしゅつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "production",
+      "output",
+      "turning out"
+    ],
+    "hint": "yield, produce"
+  },
+  {
+    "id": "n1-v-0219",
+    "word": "参照",
+    "reading": "さんしょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "reference (e.g. to a dictionary, passage, footnotes)",
+      "consultation",
+      "comparison"
+    ],
+    "hint": "reference, consultation, consultation"
+  },
+  {
+    "id": "n1-v-0220",
+    "word": "参上",
+    "reading": "さんじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "calling on",
+      "visiting"
+    ],
+    "hint": "calling on, visiting"
+  },
+  {
+    "id": "n1-v-0221",
+    "word": "残高",
+    "reading": "ざんだか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(bank) balance",
+      "remainder"
+    ],
+    "hint": "(bank) balance, remainder"
+  },
+  {
+    "id": "n1-v-0222",
+    "word": "サンタクロース",
+    "reading": "サンタクロース",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Santa Claus"
+    ],
+    "hint": "Santa Claus"
+  },
+  {
+    "id": "n1-v-0223",
+    "word": "桟橋",
+    "reading": "さんばし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wharf",
+      "bridge",
+      "jetty"
+    ],
+    "hint": "wharf, jetty, pier"
+  },
+  {
+    "id": "n1-v-0224",
+    "word": "賛美",
+    "reading": "さんび",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "praise",
+      "glorification",
+      "extolment"
+    ],
+    "hint": "praise, adoration, glorification"
+  },
+  {
+    "id": "n1-v-0225",
+    "word": "山腹",
+    "reading": "さんぷく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hillside",
+      "mountainside"
+    ],
+    "hint": "hillside, mountainside"
+  },
+  {
+    "id": "n1-v-0226",
+    "word": "産婦人科",
+    "reading": "さんふじんか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "maternity and gynaecology department (gynecology)",
+      "department of obstetrics and gynaecology (gynecology)"
+    ],
+    "hint": "maternity and gynecology department"
+  },
+  {
+    "id": "n1-v-0227",
+    "word": "産物",
+    "reading": "さんぶつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "result",
+      "fruit"
+    ],
+    "hint": "product, result, fruit"
+  },
+  {
+    "id": "n1-v-0228",
+    "word": "山脈",
+    "reading": "さんみゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mountain range",
+      "mountain belt"
+    ],
+    "hint": "mountain range"
+  },
+  {
+    "id": "n1-v-0229",
+    "word": "仕上がり",
+    "reading": "しあがり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "finish",
+      "end",
+      "completion"
+    ],
+    "hint": "finish, end, completion"
+  },
+  {
+    "id": "n1-v-0230",
+    "word": "仕上",
+    "reading": "しあげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "finish",
+      "finishing",
+      "finishing touches"
+    ],
+    "hint": "end, finishing touches"
+  },
+  {
+    "id": "n1-v-0231",
+    "word": "仕上げる",
+    "reading": "しあげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to finish up",
+      "to complete",
+      "to finish off"
+    ],
+    "hint": "to finish up, to complete"
+  },
+  {
+    "id": "n1-v-0232",
+    "word": "飼育",
+    "reading": "しいく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "breeding",
+      "raising",
+      "rearing"
+    ],
+    "hint": "breeding, raising, rearing"
+  },
+  {
+    "id": "n1-v-0233",
+    "word": "強いて",
+    "reading": "しいて",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by force"
+    ],
+    "hint": "to dare, to insist"
+  },
+  {
+    "id": "n1-v-0234",
+    "word": "シート",
+    "reading": "シート",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seat"
+    ],
+    "hint": "seat; sheet"
+  },
+  {
+    "id": "n1-v-0235",
+    "word": "ジーパン",
+    "reading": "ジーパン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "jeans",
+      "dungarees"
+    ],
+    "hint": "jeans"
+  },
+  {
+    "id": "n1-v-0236",
+    "word": "仕入れる",
+    "reading": "しいれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to buy (stock, materials, etc.)",
+      "to purchase",
+      "to lay in"
+    ],
+    "hint": "to lay in stock, to replenish stock, to procure"
+  },
+  {
+    "id": "n1-v-0237",
+    "word": "強いる",
+    "reading": "しいる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to force",
+      "to compel",
+      "to coerce"
+    ],
+    "hint": "to force, to compel, to coerce"
+  },
+  {
+    "id": "n1-v-0238",
+    "word": "潮",
+    "reading": "しお",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tide",
+      "current"
+    ],
+    "hint": "tide"
+  },
+  {
+    "id": "n1-v-0239",
+    "word": "歯科",
+    "reading": "しか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dentistry"
+    ],
+    "hint": "dentistry"
+  },
+  {
+    "id": "n1-v-0240",
+    "word": "自我",
+    "reading": "じが",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ego"
+    ],
+    "hint": "self, ego"
+  }
+]

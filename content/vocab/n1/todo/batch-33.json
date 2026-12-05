@@ -1,0 +1,866 @@
+[
+  {
+    "id": "n1-v-1921",
+    "word": "発言",
+    "reading": "はつげん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "statement",
+      "remark",
+      "observation"
+    ],
+    "hint": "utterance, speech, proposal"
+  },
+  {
+    "id": "n1-v-1922",
+    "word": "バッジ",
+    "reading": "バッジ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "badge"
+    ],
+    "hint": "badge"
+  },
+  {
+    "id": "n1-v-1923",
+    "word": "発生",
+    "reading": "はっせい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "occurrence",
+      "incidence",
+      "outbreak"
+    ],
+    "hint": "outbreak, spring forth, occurrence"
+  },
+  {
+    "id": "n1-v-1924",
+    "word": "仕立てる",
+    "reading": "したてる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to tailor",
+      "to make (clothing)"
+    ],
+    "hint": "to tailor, to make, to prepare"
+  },
+  {
+    "id": "n1-v-1925",
+    "word": "下取り",
+    "reading": "したどり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "trade-in",
+      "part exchange"
+    ],
+    "hint": "trade in, part exchange"
+  },
+  {
+    "id": "n1-v-1926",
+    "word": "下火",
+    "reading": "したび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waning (of a trend, fad, popularity, epidemic, etc.)",
+      "declining",
+      "ebbing"
+    ],
+    "hint": "burning low, waning, declining"
+  },
+  {
+    "id": "n1-v-1927",
+    "word": "実",
+    "reading": "じつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "(good) result"
+    ],
+    "hint": "fruit, good result"
+  },
+  {
+    "id": "n1-v-1928",
+    "word": "実家",
+    "reading": "じっか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's parents') home"
+    ],
+    "hint": "(one's parents') home"
+  },
+  {
+    "id": "n1-v-1929",
+    "word": "失格",
+    "reading": "しっかく",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "disqualification",
+      "elimination",
+      "incapacity"
+    ],
+    "hint": "disqualification, elimination, incapacity (legal)"
+  },
+  {
+    "id": "n1-v-1930",
+    "word": "質疑",
+    "reading": "しつぎ",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "question"
+    ],
+    "hint": "question"
+  },
+  {
+    "id": "n1-v-1931",
+    "word": "失脚",
+    "reading": "しっきゃく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "losing one's position",
+      "losing one's standing",
+      "downfall"
+    ],
+    "hint": "losing one's standing, being overthrown, falling"
+  },
+  {
+    "id": "n1-v-1932",
+    "word": "実業家",
+    "reading": "じつぎょうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "businessperson",
+      "businessman",
+      "businesswoman"
+    ],
+    "hint": "industrialist, businessman"
+  },
+  {
+    "id": "n1-v-1933",
+    "word": "シック",
+    "reading": "シック",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "chic",
+      "stylish",
+      "smart"
+    ],
+    "hint": "chic"
+  },
+  {
+    "id": "n1-v-1934",
+    "word": "じっくり",
+    "reading": "じっくり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(slowly and) carefully",
+      "without haste",
+      "thoroughly"
+    ],
+    "hint": "deliberately, carefully"
+  },
+  {
+    "id": "n1-v-1935",
+    "word": "しつけ",
+    "reading": "しつけ",
+    "alt": [
+      "躾"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "discipline",
+      "training",
+      "teaching manners"
+    ],
+    "hint": "discipline, training"
+  },
+  {
+    "id": "n1-v-1936",
+    "word": "しつける",
+    "reading": "しつける",
+    "alt": [
+      "躾ける"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to train",
+      "to discipline",
+      "to teach manners"
+    ],
+    "hint": "to discipline, to teach manners"
+  },
+  {
+    "id": "n1-v-1937",
+    "word": "実践",
+    "reading": "じっせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "practice",
+      "putting into practice",
+      "implementation"
+    ],
+    "hint": "practice, put into practice"
+  },
+  {
+    "id": "n1-v-1938",
+    "word": "質素",
+    "reading": "しっそ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "simple",
+      "plain"
+    ],
+    "hint": "simplicity, modesty, frugality"
+  },
+  {
+    "id": "n1-v-1939",
+    "word": "実態",
+    "reading": "じったい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "true state",
+      "actual condition",
+      "reality"
+    ],
+    "hint": "truth, fact"
+  },
+  {
+    "id": "n1-v-1940",
+    "word": "失調",
+    "reading": "しっちょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lack of harmony",
+      "lack of balance",
+      "lack of coordination"
+    ],
+    "hint": "lack of harmony, imbalance"
+  },
+  {
+    "id": "n1-v-1941",
+    "word": "嫉妬",
+    "reading": "しっと",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "jealousy",
+      "envy"
+    ],
+    "hint": "jealousy"
+  },
+  {
+    "id": "n1-v-1942",
+    "word": "実費",
+    "reading": "じっぴ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "actual expenses",
+      "out-of-pocket expenses",
+      "cost price"
+    ],
+    "hint": "actual expense, cost price"
+  },
+  {
+    "id": "n1-v-1943",
+    "word": "指摘",
+    "reading": "してき",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "pointing out",
+      "identification"
+    ],
+    "hint": "pointing out, identification"
+  },
+  {
+    "id": "n1-v-1944",
+    "word": "自転",
+    "reading": "じてん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "rotation (on an axis)",
+      "rotation (under its own power)"
+    ],
+    "hint": "rotation, spin"
+  },
+  {
+    "id": "n1-v-1945",
+    "word": "助動詞",
+    "reading": "じょどうし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "inflecting dependent word (in Japanese)",
+      "bound auxiliary"
+    ],
+    "hint": "auxiliary verb"
+  },
+  {
+    "id": "n1-v-1946",
+    "word": "しとやか",
+    "reading": "しとやか",
+    "alt": [
+      "淑やか"
+    ],
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "graceful",
+      "ladylike",
+      "modest"
+    ],
+    "hint": "graceful"
+  },
+  {
+    "id": "n1-v-1947",
+    "word": "しなびる",
+    "reading": "しなびる",
+    "alt": [
+      "萎びる"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to shrivel (e.g. cut vegetables, skin)",
+      "to wilt",
+      "to fade"
+    ],
+    "hint": "to shrivel, to fade"
+  },
+  {
+    "id": "n1-v-1948",
+    "word": "シナリオ",
+    "reading": "シナリオ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scenario"
+    ],
+    "hint": "scenario"
+  },
+  {
+    "id": "n1-v-1949",
+    "word": "しなやか",
+    "reading": "しなやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "supple",
+      "flexible",
+      "elastic"
+    ],
+    "hint": "supple, flexible, elastic"
+  },
+  {
+    "id": "n1-v-1950",
+    "word": "屎尿",
+    "reading": "しにょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "excreta",
+      "raw sewage",
+      "human waste"
+    ],
+    "hint": "human waste"
+  },
+  {
+    "id": "n1-v-1951",
+    "word": "地主",
+    "reading": "じぬし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "landowner",
+      "landlord",
+      "landlady"
+    ],
+    "hint": "landlord"
+  },
+  {
+    "id": "n1-v-1952",
+    "word": "凌ぐ",
+    "reading": "しのぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to surpass",
+      "to outdo",
+      "to excel"
+    ],
+    "hint": "to outdo, to surpass; to endure"
+  },
+  {
+    "id": "n1-v-1953",
+    "word": "芝",
+    "reading": "しば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lawn",
+      "sod",
+      "turf"
+    ],
+    "hint": "lawn"
+  },
+  {
+    "id": "n1-v-1954",
+    "word": "始発",
+    "reading": "しはつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "first departure (of the day)",
+      "first train",
+      "first bus"
+    ],
+    "hint": "first train"
+  },
+  {
+    "id": "n1-v-1955",
+    "word": "耳鼻科",
+    "reading": "じびか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "otolaryngology",
+      "ear, nose, and throat department"
+    ],
+    "hint": "otolaryngology"
+  },
+  {
+    "id": "n1-v-1956",
+    "word": "私物",
+    "reading": "しぶつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "private property",
+      "personal belongings",
+      "personal effects"
+    ],
+    "hint": "private property, personal effects"
+  },
+  {
+    "id": "n1-v-1957",
+    "word": "しぶとい",
+    "reading": "しぶとい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "tenacious",
+      "tough",
+      "enduring"
+    ],
+    "hint": "tenacious, stubborn"
+  },
+  {
+    "id": "n1-v-1958",
+    "word": "司法",
+    "reading": "しほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "administration of justice",
+      "judicature"
+    ],
+    "hint": "administration of justice"
+  },
+  {
+    "id": "n1-v-1959",
+    "word": "始末",
+    "reading": "しまつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "management",
+      "dealing with",
+      "settlement"
+    ],
+    "hint": "disposal; cleaning up afterwards"
+  },
+  {
+    "id": "n1-v-1960",
+    "word": "しみる",
+    "reading": "しみる",
+    "alt": [
+      "染みる"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to soak (into)",
+      "to permeate",
+      "to seep (in)"
+    ],
+    "hint": "to soak; pierce"
+  },
+  {
+    "id": "n1-v-1961",
+    "word": "使命",
+    "reading": "しめい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mission",
+      "errand"
+    ],
+    "hint": "mission, errand, message"
+  },
+  {
+    "id": "n1-v-1962",
+    "word": "地元",
+    "reading": "じもと",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "local"
+    ],
+    "hint": "local"
+  },
+  {
+    "id": "n1-v-1963",
+    "word": "視野",
+    "reading": "しや",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "field of vision",
+      "view"
+    ],
+    "hint": "field of vision, outlook"
+  },
+  {
+    "id": "n1-v-1964",
+    "word": "弱",
+    "reading": "じゃく",
+    "pos": [
+      "suf"
+    ],
+    "en": [
+      "a little less than",
+      "a little under",
+      "slightly fewer than"
+    ],
+    "hint": "delicate, supple"
+  },
+  {
+    "id": "n1-v-1965",
+    "word": "社交",
+    "reading": "しゃこう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "social life",
+      "social intercourse"
+    ],
+    "hint": "social life"
+  },
+  {
+    "id": "n1-v-1966",
+    "word": "ジャズ",
+    "reading": "ジャズ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "jazz"
+    ],
+    "hint": "jazz"
+  },
+  {
+    "id": "n1-v-1967",
+    "word": "謝絶",
+    "reading": "しゃぜつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "refusal",
+      "declining"
+    ],
+    "hint": "refusal"
+  },
+  {
+    "id": "n1-v-1968",
+    "word": "社宅",
+    "reading": "しゃたく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "company housing",
+      "housing provided by one's company"
+    ],
+    "hint": "company owned house"
+  },
+  {
+    "id": "n1-v-1969",
+    "word": "若干",
+    "reading": "じゃっかん",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "some",
+      "few",
+      "a number of"
+    ],
+    "hint": "some, few, number of"
+  },
+  {
+    "id": "n1-v-1970",
+    "word": "三味線",
+    "reading": "しゃみせん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shamisen",
+      "samisen",
+      "three-stringed Japanese lute"
+    ],
+    "hint": "three-stringed Japanese guitar"
+  },
+  {
+    "id": "n1-v-1971",
+    "word": "斜面",
+    "reading": "しゃめん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "slope",
+      "slanting surface",
+      "bevel"
+    ],
+    "hint": "slope, slanting surface, bevel"
+  },
+  {
+    "id": "n1-v-1972",
+    "word": "砂利",
+    "reading": "じゃり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "gravel",
+      "ballast",
+      "pebbles"
+    ],
+    "hint": "gravel, ballast, pebbles"
+  },
+  {
+    "id": "n1-v-1973",
+    "word": "洒落る",
+    "reading": "しゃれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to joke",
+      "to play on words"
+    ],
+    "hint": "to joke, to play on words; stylish"
+  },
+  {
+    "id": "n1-v-1974",
+    "word": "ジャンパー",
+    "reading": "ジャンパー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(short) jacket",
+      "blouson",
+      "windbreaker"
+    ],
+    "hint": "jacket, jumper"
+  },
+  {
+    "id": "n1-v-1975",
+    "word": "ジャンプ",
+    "reading": "ジャンプ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "jump",
+      "jump (in price)",
+      "sudden rise"
+    ],
+    "hint": "jump"
+  },
+  {
+    "id": "n1-v-1976",
+    "word": "ジャンボ",
+    "reading": "ジャンボ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "jumbo",
+      "jumbo-sized",
+      "jumbo jet"
+    ],
+    "hint": "jumbo"
+  },
+  {
+    "id": "n1-v-1977",
+    "word": "ジャンル",
+    "reading": "ジャンル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "genre",
+      "category",
+      "kind"
+    ],
+    "hint": "genre"
+  },
+  {
+    "id": "n1-v-1978",
+    "word": "主",
+    "reading": "しゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(one's) master",
+      "(one's) employer",
+      "(one's) lord"
+    ],
+    "hint": "owner, master, god"
+  },
+  {
+    "id": "n1-v-1979",
+    "word": "種",
+    "reading": "しゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kind",
+      "sort",
+      "type"
+    ],
+    "hint": "seed; variety"
+  },
+  {
+    "id": "n1-v-1980",
+    "word": "私有",
+    "reading": "しゆう",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "private ownership"
+    ],
+    "hint": "private ownership"
+  }
+]

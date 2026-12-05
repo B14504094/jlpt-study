@@ -1,0 +1,881 @@
+[
+  {
+    "id": "n1-v-1201",
+    "word": "麻",
+    "reading": "あさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cannabis (Cannabis sativa)",
+      "hemp (plant)",
+      "hemp (fiber)",
+      "linen"
+    ],
+    "hint": "hemp"
+  },
+  {
+    "id": "n1-v-1202",
+    "word": "あざ",
+    "reading": "あざ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "birthmark",
+      "nevus",
+      "bruise"
+    ],
+    "hint": "birthmark, bruise"
+  },
+  {
+    "id": "n1-v-1203",
+    "word": "浅ましい",
+    "reading": "あさましい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "wretched",
+      "miserable",
+      "shameful"
+    ],
+    "hint": "shameful, mean, despicable"
+  },
+  {
+    "id": "n1-v-1204",
+    "word": "欺く",
+    "reading": "あざむく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to deceive",
+      "to delude",
+      "to trick"
+    ],
+    "hint": "to deceive"
+  },
+  {
+    "id": "n1-v-1205",
+    "word": "鮮やか",
+    "reading": "あざやか",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "vivid",
+      "bright",
+      "brilliant"
+    ],
+    "hint": "vivid, clear"
+  },
+  {
+    "id": "n1-v-1206",
+    "word": "嘲笑う",
+    "reading": "あざわらう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to laugh at",
+      "to ridicule",
+      "to mock"
+    ],
+    "hint": "to sneer at, to ridicule"
+  },
+  {
+    "id": "n1-v-1207",
+    "word": "あしからず",
+    "reading": "あしからず",
+    "alt": [
+      "悪しからず"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "don't get me wrong, but ...",
+      "I'm sorry"
+    ],
+    "hint": "don't take me wrong, but..., I'm sorry"
+  },
+  {
+    "id": "n1-v-1208",
+    "word": "味わい",
+    "reading": "あじわい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "flavour",
+      "flavor",
+      "taste"
+    ],
+    "hint": "flavor, relish"
+  },
+  {
+    "id": "n1-v-1209",
+    "word": "焦る",
+    "reading": "あせる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be in a hurry",
+      "to be impatient",
+      "to be anxious (to do)"
+    ],
+    "hint": "to be in a hurry, to be impatient"
+  },
+  {
+    "id": "n1-v-1210",
+    "word": "〜あせる",
+    "reading": "あせる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to fade",
+      "to discolor",
+      "to discolour"
+    ],
+    "hint": "to fade, to discolor"
+  },
+  {
+    "id": "n1-v-1211",
+    "word": "値",
+    "reading": "あたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "value",
+      "worth",
+      "merit"
+    ],
+    "hint": "value, price, worth"
+  },
+  {
+    "id": "n1-v-1212",
+    "word": "値する",
+    "reading": "あたいする",
+    "pos": [
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "to be worth",
+      "to be worthy of",
+      "to deserve"
+    ],
+    "hint": "to be worth, to deserve"
+  },
+  {
+    "id": "n1-v-1213",
+    "word": "悪化",
+    "reading": "あっか",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "deterioration",
+      "getting worse",
+      "worsening"
+    ],
+    "hint": "deterioration, worsen"
+  },
+  {
+    "id": "n1-v-1214",
+    "word": "扱い",
+    "reading": "あつかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "treatment",
+      "service",
+      "dealing (with)"
+    ],
+    "hint": "treatment, service"
+  },
+  {
+    "id": "n1-v-1215",
+    "word": "あっけない",
+    "reading": "あっけない",
+    "alt": [
+      "呆気ない"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "unsatisfying",
+      "disappointing",
+      "abrupt"
+    ],
+    "hint": "not enough, too quick (short, long, etc.)"
+  },
+  {
+    "id": "n1-v-1216",
+    "word": "あっさり",
+    "reading": "あっさり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "easily",
+      "readily",
+      "quickly"
+    ],
+    "hint": "easily, readily, quickly"
+  },
+  {
+    "id": "n1-v-1217",
+    "word": "斡旋",
+    "reading": "あっせん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "good offices",
+      "kind offices",
+      "services"
+    ],
+    "hint": "kind offices, mediation"
+  },
+  {
+    "id": "n1-v-1218",
+    "word": "圧倒",
+    "reading": "あっとう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "to overwhelm (e.g. an opponent)",
+      "to overpower",
+      "to crush"
+    ],
+    "hint": "overwhelm, overpower"
+  },
+  {
+    "id": "n1-v-1219",
+    "word": "圧迫",
+    "reading": "あっぱく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "pressure",
+      "oppression",
+      "suppression"
+    ],
+    "hint": "pressure, coercion, oppression"
+  },
+  {
+    "id": "n1-v-1220",
+    "word": "あつらえる",
+    "reading": "あつらえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to give an order",
+      "to place an order",
+      "to have made to order"
+    ],
+    "hint": "to give an order, to place an order"
+  },
+  {
+    "id": "n1-v-1221",
+    "word": "圧力",
+    "reading": "あつりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pressure",
+      "pressure (e.g. political)",
+      "arm-twisting"
+    ],
+    "hint": "stress, pressure"
+  },
+  {
+    "id": "n1-v-1222",
+    "word": "当て",
+    "reading": "あて",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "expectations",
+      "prospects",
+      "hopes"
+    ],
+    "hint": "expectations; depend"
+  },
+  {
+    "id": "n1-v-1223",
+    "word": "〜宛",
+    "reading": "あて",
+    "pos": [
+      "n",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "pad",
+      "guard",
+      "blow",
+      "strike"
+    ],
+    "hint": "for…(e.g., In a letter)"
+  },
+  {
+    "id": "n1-v-1224",
+    "word": "当て字",
+    "reading": "あてじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kanji used as a phonetic symbol, instead of for the meaning",
+      "phonetic-equivalent character",
+      "substitute character"
+    ],
+    "hint": "phonetic-equivalent character, substitute character"
+  },
+  {
+    "id": "n1-v-1225",
+    "word": "跡継ぎ",
+    "reading": "あとつぎ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "heir",
+      "inheritor",
+      "successor"
+    ],
+    "hint": "heir, successor"
+  },
+  {
+    "id": "n1-v-1226",
+    "word": "後回し",
+    "reading": "あとまわし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "putting off",
+      "postponing"
+    ],
+    "hint": "putting off, postponing"
+  },
+  {
+    "id": "n1-v-1227",
+    "word": "油絵",
+    "reading": "あぶらえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "oil painting"
+    ],
+    "hint": "oil painting"
+  },
+  {
+    "id": "n1-v-1228",
+    "word": "アプローチ",
+    "reading": "アプローチ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "approach (to a problem, issue, etc.)",
+      "approach (of a long jump, aircraft's flight, etc.)",
+      "inrun (of a ski jump)"
+    ],
+    "hint": "approach (in golf)"
+  },
+  {
+    "id": "n1-v-1229",
+    "word": "あべこべ",
+    "reading": "あべこべ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "contrary",
+      "opposite",
+      "inverse"
+    ],
+    "hint": "contrary, opposite, inverse"
+  },
+  {
+    "id": "n1-v-1230",
+    "word": "甘える",
+    "reading": "あまえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to behave like a spoiled child",
+      "to fawn on"
+    ],
+    "hint": "to behave like a spoiled child, to fawn on"
+  },
+  {
+    "id": "n1-v-1231",
+    "word": "雨具",
+    "reading": "あまぐ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rain gear"
+    ],
+    "hint": "rain gear"
+  },
+  {
+    "id": "n1-v-1232",
+    "word": "甘口",
+    "reading": "あまくち",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "sweet flavour",
+      "sweet flavor",
+      "mildness"
+    ],
+    "hint": "sweet flavor"
+  },
+  {
+    "id": "n1-v-1233",
+    "word": "アマチュア",
+    "reading": "アマチュア",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "amateur"
+    ],
+    "hint": "amateur"
+  },
+  {
+    "id": "n1-v-1234",
+    "word": "網",
+    "reading": "あみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "net",
+      "netting"
+    ],
+    "hint": "net"
+  },
+  {
+    "id": "n1-v-1235",
+    "word": "操る",
+    "reading": "あやつる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to manipulate (a person, public opinion, etc.)",
+      "to pull the strings",
+      "to control from the shadows"
+    ],
+    "hint": "to manipulate, to operate, to pull strings"
+  },
+  {
+    "id": "n1-v-1236",
+    "word": "危ぶむ",
+    "reading": "あやぶむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to fear",
+      "to doubt",
+      "to have misgivings about"
+    ],
+    "hint": "to fear, to have misgivings, to be doubtful"
+  },
+  {
+    "id": "n1-v-1237",
+    "word": "あやふや",
+    "reading": "あやふや",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "uncertain",
+      "indefinite",
+      "vague"
+    ],
+    "hint": "uncertain, vague, ambiguous"
+  },
+  {
+    "id": "n1-v-1238",
+    "word": "過ち",
+    "reading": "あやまち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fault",
+      "error",
+      "indiscretion"
+    ],
+    "hint": "fault, error, indiscretion"
+  },
+  {
+    "id": "n1-v-1239",
+    "word": "誤る",
+    "reading": "あやまる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to make a mistake (in)",
+      "to commit an error",
+      "to do incorrectly"
+    ],
+    "hint": "to make a mistake"
+  },
+  {
+    "id": "n1-v-1240",
+    "word": "歩み",
+    "reading": "あゆみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "course (of history, one's life, etc.)",
+      "history",
+      "progress"
+    ],
+    "hint": "step, progress, history"
+  },
+  {
+    "id": "n1-v-1241",
+    "word": "歩む",
+    "reading": "あゆむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to walk",
+      "to go on foot"
+    ],
+    "hint": "to walk"
+  },
+  {
+    "id": "n1-v-1242",
+    "word": "あらかじめ",
+    "reading": "あらかじめ",
+    "alt": [
+      "予め"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "beforehand",
+      "in advance",
+      "ahead of time"
+    ],
+    "hint": "in advance, previously"
+  },
+  {
+    "id": "n1-v-1243",
+    "word": "荒らす",
+    "reading": "あらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lay waste",
+      "to devastate",
+      "to damage",
+      "to invade"
+    ],
+    "hint": "to damage; to invade"
+  },
+  {
+    "id": "n1-v-1244",
+    "word": "争い",
+    "reading": "あらそい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fight",
+      "dispute",
+      "feud"
+    ],
+    "hint": "dispute, quarrel, conflict"
+  },
+  {
+    "id": "n1-v-1245",
+    "word": "改まる",
+    "reading": "あらたまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be renewed",
+      "to change",
+      "to stand on ceremony",
+      "to be formal"
+    ],
+    "hint": "to be renewed; to be formal"
+  },
+  {
+    "id": "n1-v-1246",
+    "word": "荒っぽい",
+    "reading": "あらっぽい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "wild",
+      "violent",
+      "rough-mannered"
+    ],
+    "hint": "rough, rude"
+  },
+  {
+    "id": "n1-v-1247",
+    "word": "アラブ",
+    "reading": "アラブ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Arab",
+      "Arab countries",
+      "Arab (horse)",
+      "Arabian"
+    ],
+    "hint": "Arab"
+  },
+  {
+    "id": "n1-v-1248",
+    "word": "あられ",
+    "reading": "あられ",
+    "alt": [
+      "霰"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hail (esp. hailballs under 5 mm)",
+      "graupel"
+    ],
+    "hint": "hail (e.g., falling ice balls)"
+  },
+  {
+    "id": "n1-v-1249",
+    "word": "有り様",
+    "reading": "ありさま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "state",
+      "condition",
+      "circumstances"
+    ],
+    "hint": "state, condition"
+  },
+  {
+    "id": "n1-v-1250",
+    "word": "ありのまま",
+    "reading": "ありのまま",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "as it is",
+      "plain (truth)",
+      "bare"
+    ],
+    "hint": "the truth, as it is, frankly"
+  },
+  {
+    "id": "n1-v-1251",
+    "word": "ありふれる",
+    "reading": "ありふれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be common"
+    ],
+    "hint": "common, ordinary, routine"
+  },
+  {
+    "id": "n1-v-1252",
+    "word": "アルカリ",
+    "reading": "アルカリ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "alkali"
+    ],
+    "hint": "alkali"
+  },
+  {
+    "id": "n1-v-1253",
+    "word": "アルミ",
+    "reading": "アルミ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aluminum",
+      "aluminium"
+    ],
+    "hint": "aluminum (Al, aluminum)"
+  },
+  {
+    "id": "n1-v-1254",
+    "word": "アワー",
+    "reading": "アワー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "hour"
+    ],
+    "hint": "hour"
+  },
+  {
+    "id": "n1-v-1255",
+    "word": "合わす",
+    "reading": "あわす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to combine",
+      "to unite",
+      "to bring together"
+    ],
+    "hint": "to join together, to face, to unite"
+  },
+  {
+    "id": "n1-v-1256",
+    "word": "〜合せ",
+    "reading": "あわせ",
+    "pos": [
+      "n",
+      "pref",
+      "suf"
+    ],
+    "en": [
+      "joint together",
+      "opposite",
+      "facing"
+    ],
+    "hint": "in all"
+  },
+  {
+    "id": "n1-v-1257",
+    "word": "アンコール",
+    "reading": "アンコール",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "encore"
+    ],
+    "hint": "encore"
+  },
+  {
+    "id": "n1-v-1258",
+    "word": "暗殺",
+    "reading": "あんさつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "assassination"
+    ],
+    "hint": "assassination"
+  },
+  {
+    "id": "n1-v-1259",
+    "word": "暗算",
+    "reading": "あんざん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "mental arithmetic"
+    ],
+    "hint": "mental arithmetic"
+  },
+  {
+    "id": "n1-v-1260",
+    "word": "暗示",
+    "reading": "あんじ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "hint",
+      "suggestion",
+      "clue"
+    ],
+    "hint": "hint, suggestion"
+  }
+]

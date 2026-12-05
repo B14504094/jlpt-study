@@ -1,0 +1,855 @@
+[
+  {
+    "id": "n1-v-0061",
+    "word": "公認",
+    "reading": "こうにん",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "official recognition",
+      "official approval",
+      "certification"
+    ],
+    "hint": "official recognition, authorization"
+  },
+  {
+    "id": "n1-v-0062",
+    "word": "光熱費",
+    "reading": "こうねつひ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cost of fuel and lighting",
+      "cost of heat and electricity",
+      "energy bill"
+    ],
+    "hint": "cost of fuel and light"
+  },
+  {
+    "id": "n1-v-0063",
+    "word": "購買",
+    "reading": "こうばい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "procurement",
+      "purchase",
+      "buying"
+    ],
+    "hint": "purchase, buy"
+  },
+  {
+    "id": "n1-v-0064",
+    "word": "好評",
+    "reading": "こうひょう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "favorable reception",
+      "good reputation",
+      "popularity"
+    ],
+    "hint": "popularity, favorable reputation"
+  },
+  {
+    "id": "n1-v-0065",
+    "word": "交付",
+    "reading": "こうふ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "delivery",
+      "issuance",
+      "handing over"
+    ],
+    "hint": "delivering, furnishing (with copies)"
+  },
+  {
+    "id": "n1-v-0066",
+    "word": "公募",
+    "reading": "こうぼ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "public appeal (e.g. for contributions)",
+      "public advertisement (of a post)",
+      "open recruitment"
+    ],
+    "hint": "public appeal, public contribution"
+  },
+  {
+    "id": "n1-v-0067",
+    "word": "巧妙",
+    "reading": "こうみょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "ingenious",
+      "skillful",
+      "clever"
+    ],
+    "hint": "ingenious, skillful, clever"
+  },
+  {
+    "id": "n1-v-0068",
+    "word": "公用",
+    "reading": "こうよう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "official business",
+      "government business",
+      "public business",
+      "public use"
+    ],
+    "hint": "government business, public use, public expense"
+  },
+  {
+    "id": "n1-v-0069",
+    "word": "小売",
+    "reading": "こうり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "retail"
+    ],
+    "hint": "retail"
+  },
+  {
+    "id": "n1-v-0070",
+    "word": "効率",
+    "reading": "こうりつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "efficiency"
+    ],
+    "hint": "efficiency"
+  },
+  {
+    "id": "n1-v-0071",
+    "word": "公立",
+    "reading": "こうりつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "public (institution)"
+    ],
+    "hint": "public institution"
+  },
+  {
+    "id": "n1-v-0072",
+    "word": "護衛",
+    "reading": "ごえい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "guard",
+      "convoy",
+      "escort"
+    ],
+    "hint": "guard, convoy, escort"
+  },
+  {
+    "id": "n1-v-0073",
+    "word": "コーナー",
+    "reading": "コーナー",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "corner",
+      "bend",
+      "turn"
+    ],
+    "hint": "corner"
+  },
+  {
+    "id": "n1-v-0074",
+    "word": "小柄",
+    "reading": "こがら",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "small build",
+      "small stature",
+      "petite",
+      "small pattern"
+    ],
+    "hint": "small, diminutive"
+  },
+  {
+    "id": "n1-v-0075",
+    "word": "小切手",
+    "reading": "こぎって",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cheque",
+      "check"
+    ],
+    "hint": "cheque, check"
+  },
+  {
+    "id": "n1-v-0076",
+    "word": "国産",
+    "reading": "こくさん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "domestically produced",
+      "domestic",
+      "Japanese-made"
+    ],
+    "hint": "domestic products"
+  },
+  {
+    "id": "n1-v-0077",
+    "word": "国定",
+    "reading": "こくてい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "state-sponsored",
+      "national"
+    ],
+    "hint": "state-sponsored, national"
+  },
+  {
+    "id": "n1-v-0078",
+    "word": "告白",
+    "reading": "こくはく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "confession (to a crime, wrongdoing, etc.)",
+      "admission"
+    ],
+    "hint": "confession, acknowledgment"
+  },
+  {
+    "id": "n1-v-0079",
+    "word": "国防",
+    "reading": "こくぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "national defence",
+      "national defense"
+    ],
+    "hint": "national defense"
+  },
+  {
+    "id": "n1-v-0080",
+    "word": "国有",
+    "reading": "こくゆう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "national ownership",
+      "state ownership",
+      "government ownership"
+    ],
+    "hint": "national ownership"
+  },
+  {
+    "id": "n1-v-0081",
+    "word": "極楽",
+    "reading": "ごくらく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "paradise",
+      "heaven on earth"
+    ],
+    "hint": "paradise"
+  },
+  {
+    "id": "n1-v-0082",
+    "word": "国連",
+    "reading": "こくれん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "United Nations",
+      "UN"
+    ],
+    "hint": "U.N., United Nations"
+  },
+  {
+    "id": "n1-v-0083",
+    "word": "焦げ茶",
+    "reading": "こげちゃ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "dark brown",
+      "olive brown"
+    ],
+    "hint": "dark brown"
+  },
+  {
+    "id": "n1-v-0084",
+    "word": "語源",
+    "reading": "ごげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "origin of a word",
+      "derivation of a word",
+      "etymology"
+    ],
+    "hint": "word root, word derivation, etymology"
+  },
+  {
+    "id": "n1-v-0085",
+    "word": "心地",
+    "reading": "ここち",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "hint": "feeling, sensation, mood"
+  },
+  {
+    "id": "n1-v-0086",
+    "word": "心得",
+    "reading": "こころえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knowledge (of a skill, art, etc.)",
+      "proficiency",
+      "understanding"
+    ],
+    "hint": "knowledge, information"
+  },
+  {
+    "id": "n1-v-0087",
+    "word": "心掛け",
+    "reading": "こころがけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(mental) attitude",
+      "way of thinking",
+      "attention"
+    ],
+    "hint": "readiness, intention, aim"
+  },
+  {
+    "id": "n1-v-0088",
+    "word": "心掛ける",
+    "reading": "こころがける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to keep in mind",
+      "to bear in mind",
+      "to try"
+    ],
+    "hint": "to bear in mind, to aim to do"
+  },
+  {
+    "id": "n1-v-0089",
+    "word": "志",
+    "reading": "こころざし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "will",
+      "resolution",
+      "intention"
+    ],
+    "hint": "will, intention, motive"
+  },
+  {
+    "id": "n1-v-0090",
+    "word": "志す",
+    "reading": "こころざす",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to aspire to",
+      "to aim for",
+      "to intend"
+    ],
+    "hint": "to plan, to intend, to aspire to"
+  },
+  {
+    "id": "n1-v-0091",
+    "word": "心強い",
+    "reading": "こころづよい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "heartening",
+      "reassuring"
+    ],
+    "hint": "heartening, reassuring"
+  },
+  {
+    "id": "n1-v-0092",
+    "word": "心細い",
+    "reading": "こころぼそい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "helpless",
+      "forlorn",
+      "hopeless"
+    ],
+    "hint": "helpless, hopeless, discouraging"
+  },
+  {
+    "id": "n1-v-0093",
+    "word": "試み",
+    "reading": "こころみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "attempt",
+      "trial",
+      "experiment"
+    ],
+    "hint": "trial, experiment"
+  },
+  {
+    "id": "n1-v-0094",
+    "word": "試みる",
+    "reading": "こころみる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to try",
+      "to attempt",
+      "to have a go (at)"
+    ],
+    "hint": "to try, to test"
+  },
+  {
+    "id": "n1-v-0095",
+    "word": "快い",
+    "reading": "こころよい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "pleasant",
+      "agreeable",
+      "comfortable"
+    ],
+    "hint": "pleasant, agreeable"
+  },
+  {
+    "id": "n1-v-0096",
+    "word": "誤差",
+    "reading": "ごさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "measurement error",
+      "calculation error"
+    ],
+    "hint": "error"
+  },
+  {
+    "id": "n1-v-0097",
+    "word": "孤児",
+    "reading": "こじ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "orphan"
+    ],
+    "hint": "orphan"
+  },
+  {
+    "id": "n1-v-0098",
+    "word": "こじれる",
+    "reading": "こじれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to get complicated",
+      "to grow worse",
+      "to turn sour"
+    ],
+    "hint": "to get complicated, to grow worse"
+  },
+  {
+    "id": "n1-v-0099",
+    "word": "〜こす",
+    "reading": "こす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to filter",
+      "to strain"
+    ],
+    "hint": "to strain, to filter"
+  },
+  {
+    "id": "n1-v-0100",
+    "word": "梢",
+    "reading": "こずえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "treetop",
+      "tip of a branch"
+    ],
+    "hint": "treetop"
+  },
+  {
+    "id": "n1-v-0101",
+    "word": "個性",
+    "reading": "こせい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "individuality",
+      "personality",
+      "quirk"
+    ],
+    "hint": "individuality, personality, idiosyncrasy"
+  },
+  {
+    "id": "n1-v-0102",
+    "word": "戸籍",
+    "reading": "こせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "family register"
+    ],
+    "hint": "census, family register"
+  },
+  {
+    "id": "n1-v-0103",
+    "word": "古代",
+    "reading": "こだい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "ancient times",
+      "distant past",
+      "antiquity"
+    ],
+    "hint": "ancient times"
+  },
+  {
+    "id": "n1-v-0104",
+    "word": "こたつ",
+    "reading": "こたつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kotatsu"
+    ],
+    "hint": "table with heater, (originally) charcoal brazier in a floor well"
+  },
+  {
+    "id": "n1-v-0105",
+    "word": "こだわる",
+    "reading": "こだわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be obsessive (about)",
+      "to be overly concerned (with)",
+      "to fuss (over)"
+    ],
+    "hint": "to fuss over, to be particular about"
+  },
+  {
+    "id": "n1-v-0106",
+    "word": "誇張",
+    "reading": "こちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "exaggeration"
+    ],
+    "hint": "exaggeration"
+  },
+  {
+    "id": "n1-v-0107",
+    "word": "こつ",
+    "reading": "こつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "knack",
+      "skill",
+      "trick"
+    ],
+    "hint": "secret, trick, hang"
+  },
+  {
+    "id": "n1-v-0108",
+    "word": "滑稽",
+    "reading": "こっけい",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "funny",
+      "comical",
+      "humorous"
+    ],
+    "hint": "funny, humorous, comical"
+  },
+  {
+    "id": "n1-v-0109",
+    "word": "国交",
+    "reading": "こっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diplomatic relations"
+    ],
+    "hint": "diplomatic relations"
+  },
+  {
+    "id": "n1-v-0110",
+    "word": "骨董品",
+    "reading": "こっとうひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "curio",
+      "antique"
+    ],
+    "hint": "curio"
+  },
+  {
+    "id": "n1-v-0111",
+    "word": "固定",
+    "reading": "こてい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "fixing (e.g. salary, capital)",
+      "keeping the same"
+    ],
+    "hint": "fixation, fixing (e.g., salary, capital)"
+  },
+  {
+    "id": "n1-v-0112",
+    "word": "事柄",
+    "reading": "ことがら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "matter",
+      "thing",
+      "affair"
+    ],
+    "hint": "matter, thing, affair, circumstance"
+  },
+  {
+    "id": "n1-v-0113",
+    "word": "孤独",
+    "reading": "こどく",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "solitude",
+      "loneliness",
+      "isolation"
+    ],
+    "hint": "isolation, loneliness, solitude"
+  },
+  {
+    "id": "n1-v-0114",
+    "word": "ことごとく",
+    "reading": "ことごとく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "altogether",
+      "entirely"
+    ],
+    "hint": "altogether, entirely"
+  },
+  {
+    "id": "n1-v-0115",
+    "word": "言付け",
+    "reading": "ことづけ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "(verbal) message",
+      "sending word"
+    ],
+    "hint": "to leave a message"
+  },
+  {
+    "id": "n1-v-0116",
+    "word": "殊に",
+    "reading": "ことに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "especially",
+      "particularly",
+      "unusually"
+    ],
+    "hint": "especially, above all"
+  },
+  {
+    "id": "n1-v-0117",
+    "word": "粉々",
+    "reading": "こなごな",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "in very small pieces"
+    ],
+    "hint": "in very small pieces"
+  },
+  {
+    "id": "n1-v-0118",
+    "word": "好ましい",
+    "reading": "このましい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "nice",
+      "likeable",
+      "desirable"
+    ],
+    "hint": "nice, likable, desirable"
+  },
+  {
+    "id": "n1-v-0119",
+    "word": "碁盤",
+    "reading": "ごばん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Go board"
+    ],
+    "hint": "Go board"
+  },
+  {
+    "id": "n1-v-0120",
+    "word": "個別",
+    "reading": "こべつ",
+    "pos": [
+      "adj-no"
+    ],
+    "en": [
+      "individual",
+      "separate",
+      "personal"
+    ],
+    "hint": "particular case"
+  }
+]

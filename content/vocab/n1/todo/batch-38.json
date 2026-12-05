@@ -1,0 +1,862 @@
+[
+  {
+    "id": "n1-v-2221",
+    "word": "補足",
+    "reading": "ほそく",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "adj-no"
+    ],
+    "en": [
+      "supplement",
+      "complement"
+    ],
+    "hint": "supplement, complement"
+  },
+  {
+    "id": "n1-v-2222",
+    "word": "墓地",
+    "reading": "ぼち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cemetery",
+      "graveyard"
+    ],
+    "hint": "cemetery, graveyard"
+  },
+  {
+    "id": "n1-v-2223",
+    "word": "発作",
+    "reading": "ほっさ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fit",
+      "attack",
+      "spasm"
+    ],
+    "hint": "fit, attack"
+  },
+  {
+    "id": "n1-v-2224",
+    "word": "没収",
+    "reading": "ぼっしゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "seizure",
+      "confiscation",
+      "impounding"
+    ],
+    "hint": "forfeited"
+  },
+  {
+    "id": "n1-v-2225",
+    "word": "発足",
+    "reading": "ほっそく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "starting",
+      "inauguration",
+      "launch"
+    ],
+    "hint": "starting, inauguration"
+  },
+  {
+    "id": "n1-v-2226",
+    "word": "ポット",
+    "reading": "ポット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pot (esp. teapot, coffee pot)"
+    ],
+    "hint": "pot"
+  },
+  {
+    "id": "n1-v-2227",
+    "word": "ほっぺた",
+    "reading": "ほっぺた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cheek"
+    ],
+    "hint": "cheek"
+  },
+  {
+    "id": "n1-v-2228",
+    "word": "ぼつぼつ",
+    "reading": "ぼつぼつ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "here and there",
+      "scattered"
+    ],
+    "hint": "gradually, here and there, spots"
+  },
+  {
+    "id": "n1-v-2229",
+    "word": "没落",
+    "reading": "ぼつらく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "ruin",
+      "fall",
+      "collapse"
+    ],
+    "hint": "ruin, fall, collapse"
+  },
+  {
+    "id": "n1-v-2230",
+    "word": "ほどける",
+    "reading": "ほどける",
+    "alt": [
+      "解ける"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to come loose",
+      "to come untied",
+      "to come undone"
+    ],
+    "hint": "to come untied, to come apart"
+  },
+  {
+    "id": "n1-v-2231",
+    "word": "施す",
+    "reading": "ほどこす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to do",
+      "to perform",
+      "to conduct"
+    ],
+    "hint": "to give, to conduct, to perform"
+  },
+  {
+    "id": "n1-v-2232",
+    "word": "ほとり",
+    "reading": "ほとり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "side (esp. of a waterbody)",
+      "edge",
+      "bank"
+    ],
+    "hint": "vicinity of lake; river"
+  },
+  {
+    "id": "n1-v-2233",
+    "word": "ぼやく",
+    "reading": "ぼやく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to grumble",
+      "to complain"
+    ],
+    "hint": "to grumble, to complain"
+  },
+  {
+    "id": "n1-v-2234",
+    "word": "ぼやける",
+    "reading": "ぼやける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become dim",
+      "to become blurred"
+    ],
+    "hint": "to become dim, to become blurred"
+  },
+  {
+    "id": "n1-v-2235",
+    "word": "保養",
+    "reading": "ほよう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "health preservation",
+      "recuperation",
+      "recreation"
+    ],
+    "hint": "health preservation, recuperation, recreation"
+  },
+  {
+    "id": "n1-v-2236",
+    "word": "捕虜",
+    "reading": "ほりょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prisoner (of war)",
+      "POW",
+      "captive"
+    ],
+    "hint": "prisoner of war"
+  },
+  {
+    "id": "n1-v-2237",
+    "word": "ボルト",
+    "reading": "ボルト",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "volt"
+    ],
+    "hint": "volt; bolt"
+  },
+  {
+    "id": "n1-v-2238",
+    "word": "滅びる",
+    "reading": "ほろびる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to go to ruin",
+      "to go under",
+      "to fall"
+    ],
+    "hint": "to be ruined, to perish, to be destroyed"
+  },
+  {
+    "id": "n1-v-2239",
+    "word": "滅ぼす",
+    "reading": "ほろぼす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to destroy",
+      "to overthrow",
+      "to wreck"
+    ],
+    "hint": "to destroy, to overthrow, to ruin"
+  },
+  {
+    "id": "n1-v-2240",
+    "word": "本格",
+    "reading": "ほんかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "original method",
+      "original procedure",
+      "genuine way (of doing something)"
+    ],
+    "hint": "propriety, full-scale"
+  },
+  {
+    "id": "n1-v-2241",
+    "word": "本館",
+    "reading": "ほんかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "main building (as opposed to an annex, outbuilding, etc.)"
+    ],
+    "hint": "main building"
+  },
+  {
+    "id": "n1-v-2242",
+    "word": "本気",
+    "reading": "ほんき",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "seriousness",
+      "earnestness",
+      "sincerity"
+    ],
+    "hint": "seriousness, truth, sanctity"
+  },
+  {
+    "id": "n1-v-2243",
+    "word": "本国",
+    "reading": "ほんごく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "home country",
+      "one's own country",
+      "country of origin"
+    ],
+    "hint": "one's own country"
+  },
+  {
+    "id": "n1-v-2244",
+    "word": "本質",
+    "reading": "ほんしつ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "essence",
+      "true nature",
+      "substance"
+    ],
+    "hint": "essence, true nature, reality"
+  },
+  {
+    "id": "n1-v-2245",
+    "word": "本体",
+    "reading": "ほんたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "substance",
+      "true form",
+      "true character",
+      "main part"
+    ],
+    "hint": "substance, body, trunk"
+  },
+  {
+    "id": "n1-v-2246",
+    "word": "本音",
+    "reading": "ほんね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "real intention",
+      "motive",
+      "true opinion"
+    ],
+    "hint": "(one's) real intention, motive"
+  },
+  {
+    "id": "n1-v-2247",
+    "word": "本能",
+    "reading": "ほんのう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "instinct"
+    ],
+    "hint": "instinct"
+  },
+  {
+    "id": "n1-v-2248",
+    "word": "本場",
+    "reading": "ほんば",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "home (of something)",
+      "place famous for its ...",
+      "center (e.g. of manufacture)"
+    ],
+    "hint": "home, best place, genuine"
+  },
+  {
+    "id": "n1-v-2249",
+    "word": "ポンプ",
+    "reading": "ポンプ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pump"
+    ],
+    "hint": "pump"
+  },
+  {
+    "id": "n1-v-2250",
+    "word": "本文",
+    "reading": "ほんぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "text (of a book, document, etc.)",
+      "body (of a letter)"
+    ],
+    "hint": "text (of document), body (of letter)"
+  },
+  {
+    "id": "n1-v-2251",
+    "word": "本名",
+    "reading": "ほんみょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "real name"
+    ],
+    "hint": "real name"
+  },
+  {
+    "id": "n1-v-2252",
+    "word": "マーク",
+    "reading": "マーク",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "mark",
+      "sign",
+      "symbol",
+      "to mark"
+    ],
+    "hint": "mark"
+  },
+  {
+    "id": "n1-v-2253",
+    "word": "マイ〜",
+    "reading": "マイ",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "my",
+      "one's own",
+      "personal"
+    ],
+    "hint": "my ~, one's own ~"
+  },
+  {
+    "id": "n1-v-2254",
+    "word": "マイクロフォン",
+    "reading": "マイクロフォン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "microphone"
+    ],
+    "hint": "microphone"
+  },
+  {
+    "id": "n1-v-2255",
+    "word": "埋蔵",
+    "reading": "まいぞう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "burying in the ground"
+    ],
+    "hint": "buried property, treasure trove"
+  },
+  {
+    "id": "n1-v-2256",
+    "word": "舞う",
+    "reading": "まう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to whirl (in the wind)",
+      "to flutter (about)",
+      "to swirl"
+    ],
+    "hint": "to dance, to flutter about, to revolve"
+  },
+  {
+    "id": "n1-v-2257",
+    "word": "真上",
+    "reading": "まうえ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "right above",
+      "just above",
+      "directly above"
+    ],
+    "hint": "just above, right overhead"
+  },
+  {
+    "id": "n1-v-2258",
+    "word": "前売",
+    "reading": "まえうり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "advance sale",
+      "booking"
+    ],
+    "hint": "advance sale, booking"
+  },
+  {
+    "id": "n1-v-2259",
+    "word": "前置き",
+    "reading": "まえおき",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "preface",
+      "introduction",
+      "preamble"
+    ],
+    "hint": "preface, introduction"
+  },
+  {
+    "id": "n1-v-2260",
+    "word": "任す",
+    "reading": "まかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to entrust (to someone)",
+      "to leave (in someone's hands)"
+    ],
+    "hint": "to entrust, to leave to a person"
+  },
+  {
+    "id": "n1-v-2261",
+    "word": "負かす",
+    "reading": "まかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to defeat"
+    ],
+    "hint": "to defeat"
+  },
+  {
+    "id": "n1-v-2262",
+    "word": "まかなう",
+    "reading": "まかなう",
+    "alt": [
+      "賄う"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to give board",
+      "to provide meals"
+    ],
+    "hint": "to give board to, to provide meals, to pay"
+  },
+  {
+    "id": "n1-v-2263",
+    "word": "紛らわしい",
+    "reading": "まぎらわしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "easily mixed up (e.g. similar words)",
+      "easily mistaken",
+      "confusing"
+    ],
+    "hint": "confusing, misleading, ambiguous"
+  },
+  {
+    "id": "n1-v-2264",
+    "word": "紛れる",
+    "reading": "まぎれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to disappear into",
+      "to be lost in",
+      "to slip into"
+    ],
+    "hint": "to be diverted, to slip into"
+  },
+  {
+    "id": "n1-v-2265",
+    "word": "真心",
+    "reading": "まごころ",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "sincerity",
+      "true heart",
+      "devotion"
+    ],
+    "hint": "sincerity, devotion"
+  },
+  {
+    "id": "n1-v-2266",
+    "word": "まごつく",
+    "reading": "まごつく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be confused",
+      "to be flustered",
+      "to be at a loss"
+    ],
+    "hint": "to be confused, to be flustered"
+  },
+  {
+    "id": "n1-v-2267",
+    "word": "誠",
+    "reading": "まこと",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "truth",
+      "reality",
+      "fact",
+      "sincerity"
+    ],
+    "hint": "truth, faith, fidelity"
+  },
+  {
+    "id": "n1-v-2268",
+    "word": "誠に",
+    "reading": "まことに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "really",
+      "truly",
+      "very"
+    ],
+    "hint": "indeed, really (very polite), absolutely"
+  },
+  {
+    "id": "n1-v-2269",
+    "word": "まさしく",
+    "reading": "まさしく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "certainly",
+      "surely",
+      "undoubtedly"
+    ],
+    "hint": "surely, no doubt, evidently"
+  },
+  {
+    "id": "n1-v-2270",
+    "word": "勝る",
+    "reading": "まさる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to excel",
+      "to surpass",
+      "to exceed"
+    ],
+    "hint": "to excel, to surpass, to out-rival"
+  },
+  {
+    "id": "n1-v-2271",
+    "word": "〜増し",
+    "reading": "まし",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "more",
+      "increase",
+      "extra"
+    ],
+    "hint": "~increase"
+  },
+  {
+    "id": "n1-v-2272",
+    "word": "交える",
+    "reading": "まじえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to cross (e.g. swords)",
+      "to join together"
+    ],
+    "hint": "to mix, to converse with, to cross (swords)"
+  },
+  {
+    "id": "n1-v-2273",
+    "word": "真下",
+    "reading": "ました",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "right under",
+      "directly below",
+      "right beneath"
+    ],
+    "hint": "right under, directly below"
+  },
+  {
+    "id": "n1-v-2274",
+    "word": "まして",
+    "reading": "まして",
+    "pos": [
+      "adv",
+      "exp"
+    ],
+    "en": [
+      "still more",
+      "to say nothing of",
+      "not to mention"
+    ],
+    "hint": "still more, still less (with neg. verb), to say nothing of"
+  },
+  {
+    "id": "n1-v-2275",
+    "word": "交わる",
+    "reading": "まじわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to cross",
+      "to intersect",
+      "to join"
+    ],
+    "hint": "to cross, to intersect, to mingle with,"
+  },
+  {
+    "id": "n1-v-2276",
+    "word": "麻酔",
+    "reading": "ますい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "anaesthesia",
+      "anesthesia"
+    ],
+    "hint": "anesthesia"
+  },
+  {
+    "id": "n1-v-2277",
+    "word": "〜またがる",
+    "reading": "またがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to mount (a horse, bicycle, etc.)",
+      "to straddle",
+      "to sit astride"
+    ],
+    "hint": "to straddle"
+  },
+  {
+    "id": "n1-v-2278",
+    "word": "待ち合わせ",
+    "reading": "まちあわせ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "appointment"
+    ],
+    "hint": "appointment"
+  },
+  {
+    "id": "n1-v-2279",
+    "word": "待ち遠しい",
+    "reading": "まちどおしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "longed-for",
+      "anxiously awaited"
+    ],
+    "hint": "looking forward to"
+  },
+  {
+    "id": "n1-v-2280",
+    "word": "待ち望む",
+    "reading": "まちのぞむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wait eagerly for",
+      "to look forward to"
+    ],
+    "hint": "to look anxiously for, to wait eagerly for"
+  }
+]

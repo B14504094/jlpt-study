@@ -1,0 +1,863 @@
+[
+  {
+    "id": "n3-v-1681",
+    "word": "願い",
+    "reading": "ねがい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "desire",
+      "wish",
+      "hope"
+    ],
+    "hint": "desire, wish, request"
+  },
+  {
+    "id": "n3-v-1682",
+    "word": "願う",
+    "reading": "ねがう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to desire",
+      "to wish",
+      "to hope"
+    ],
+    "hint": "to desire, to wish, to request"
+  },
+  {
+    "id": "n3-v-1683",
+    "word": "ねずみ",
+    "reading": "ねずみ",
+    "alt": [
+      "鼠"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mouse",
+      "rat"
+    ],
+    "hint": "mouse, rat"
+  },
+  {
+    "id": "n3-v-1684",
+    "word": "熱帯",
+    "reading": "ねったい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tropics"
+    ],
+    "hint": "tropics"
+  },
+  {
+    "id": "n3-v-1685",
+    "word": "熱中",
+    "reading": "ねっちゅう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "being enthusiastic about",
+      "being wild about",
+      "being absorbed in"
+    ],
+    "hint": "enthusiasm, zeal, mania"
+  },
+  {
+    "id": "n3-v-1686",
+    "word": "年間",
+    "reading": "ねんかん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "(period of) a year"
+    ],
+    "hint": "year"
+  },
+  {
+    "id": "n3-v-1687",
+    "word": "年月",
+    "reading": "ねんげつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "months and years"
+    ],
+    "hint": "months and years"
+  },
+  {
+    "id": "n3-v-1688",
+    "word": "年中",
+    "reading": "ねんじゅう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "whole year",
+      "all year round",
+      "throughout the year"
+    ],
+    "hint": "whole year, always, everyday"
+  },
+  {
+    "id": "n3-v-1689",
+    "word": "年代",
+    "reading": "ねんだい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "age",
+      "era",
+      "period"
+    ],
+    "hint": "age, era, period"
+  },
+  {
+    "id": "n3-v-1690",
+    "word": "年齢",
+    "reading": "ねんれい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "age",
+      "years"
+    ],
+    "hint": "age, years"
+  },
+  {
+    "id": "n3-v-1691",
+    "word": "野",
+    "reading": "の",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "field",
+      "plain"
+    ],
+    "hint": "field"
+  },
+  {
+    "id": "n3-v-1692",
+    "word": "能",
+    "reading": "のう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "talent",
+      "gift",
+      "function"
+    ],
+    "hint": "being skilled in, nicely, properly"
+  },
+  {
+    "id": "n3-v-1693",
+    "word": "農家",
+    "reading": "のうか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "farmer",
+      "farming family"
+    ],
+    "hint": "farmer, farm family"
+  },
+  {
+    "id": "n3-v-1694",
+    "word": "農業",
+    "reading": "のうぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "agriculture",
+      "farming"
+    ],
+    "hint": "agriculture"
+  },
+  {
+    "id": "n3-v-1695",
+    "word": "農民",
+    "reading": "のうみん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "farmer",
+      "peasant"
+    ],
+    "hint": "farmers, peasants"
+  },
+  {
+    "id": "n3-v-1696",
+    "word": "能力",
+    "reading": "のうりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ability",
+      "faculty"
+    ],
+    "hint": "ability, faculty"
+  },
+  {
+    "id": "n3-v-1697",
+    "word": "ノー",
+    "reading": "ノー",
+    "pos": [
+      "int",
+      "pref"
+    ],
+    "en": [
+      "no",
+      "without"
+    ],
+    "hint": "no"
+  },
+  {
+    "id": "n3-v-1698",
+    "word": "軒",
+    "reading": "のき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "eaves"
+    ],
+    "hint": "eaves"
+  },
+  {
+    "id": "n3-v-1699",
+    "word": "残す",
+    "reading": "のこす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to leave (behind)",
+      "to save",
+      "to set aside"
+    ],
+    "hint": "to leave (behind, over), to save, to reserve"
+  },
+  {
+    "id": "n3-v-1700",
+    "word": "残り",
+    "reading": "のこり",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "remainder",
+      "remnant",
+      "the rest"
+    ],
+    "hint": "remaining, left-over"
+  },
+  {
+    "id": "n3-v-1701",
+    "word": "乗せる",
+    "reading": "のせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to load (luggage)",
+      "to carry",
+      "to take on board"
+    ],
+    "hint": "to place on (something), to take on board"
+  },
+  {
+    "id": "n3-v-1702",
+    "word": "載せる",
+    "reading": "のせる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to place on (something)",
+      "to publish (an article)",
+      "to run (an ad)"
+    ],
+    "hint": "to place on (something); to publish"
+  },
+  {
+    "id": "n3-v-1703",
+    "word": "覗く",
+    "reading": "のぞく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to peek (through a keyhole, gap, etc.)",
+      "to look down into (a ravine, etc.)"
+    ],
+    "hint": "to peek in, to look in"
+  },
+  {
+    "id": "n3-v-1704",
+    "word": "除く",
+    "reading": "のぞく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to exclude",
+      "to except",
+      "to leave out"
+    ],
+    "hint": "to remove, to exclude, to except"
+  },
+  {
+    "id": "n3-v-1705",
+    "word": "望み",
+    "reading": "のぞみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wish",
+      "desire",
+      "hope"
+    ],
+    "hint": "wish, desire, (a) hope"
+  },
+  {
+    "id": "n3-v-1706",
+    "word": "望む",
+    "reading": "のぞむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to desire",
+      "to want",
+      "to wish for"
+    ],
+    "hint": "to desire, to wish for; to view"
+  },
+  {
+    "id": "n3-v-1707",
+    "word": "のち",
+    "reading": "のち",
+    "alt": [
+      "後"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "later",
+      "afterwards"
+    ],
+    "hint": "afterwards, since then"
+  },
+  {
+    "id": "n3-v-1708",
+    "word": "ノック",
+    "reading": "ノック",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "knock",
+      "knocking"
+    ],
+    "hint": "knock; fungo (baseball)"
+  },
+  {
+    "id": "n3-v-1709",
+    "word": "伸ばす",
+    "reading": "のばす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lengthen",
+      "to extend",
+      "to stretch",
+      "to reach out"
+    ],
+    "hint": "to extend, to stretch, to reach out"
+  },
+  {
+    "id": "n3-v-1710",
+    "word": "延ばす",
+    "reading": "のばす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lengthen",
+      "to extend",
+      "to stretch",
+      "to reach out"
+    ],
+    "hint": "to extend, to stretch, to reach out"
+  },
+  {
+    "id": "n3-v-1711",
+    "word": "伸びる",
+    "reading": "のびる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to stretch",
+      "to extend",
+      "to lengthen",
+      "to make progress"
+    ],
+    "hint": "to extend, to make progress, to grow"
+  },
+  {
+    "id": "n3-v-1712",
+    "word": "延びる",
+    "reading": "のびる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be prolonged (of a meeting, life span, etc.)",
+      "to be extended (e.g. of a deadline)",
+      "to lengthen (e.g. of the days)"
+    ],
+    "hint": "to be prolonged"
+  },
+  {
+    "id": "n3-v-1713",
+    "word": "述べる",
+    "reading": "のべる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to state",
+      "to express",
+      "to say"
+    ],
+    "hint": "to state, to express, to mention"
+  },
+  {
+    "id": "n3-v-1714",
+    "word": "上る",
+    "reading": "のぼる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to ascend",
+      "to go up",
+      "to climb"
+    ],
+    "hint": "to ascend, to go up, to climb"
+  },
+  {
+    "id": "n3-v-1715",
+    "word": "昇る",
+    "reading": "のぼる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to ascend (as a natural process, e.g. the Sun)",
+      "to rise"
+    ],
+    "hint": "to arise, to ascend, to go up"
+  },
+  {
+    "id": "n3-v-1716",
+    "word": "載る",
+    "reading": "のる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to appear (in print)",
+      "to be mentioned",
+      "to be recorded"
+    ],
+    "hint": "to appear (in print), to be recorded"
+  },
+  {
+    "id": "n3-v-1717",
+    "word": "のんびり",
+    "reading": "のんびり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at leisure",
+      "in a relaxed manner",
+      "in a carefree manner"
+    ],
+    "hint": "carefree, at leisure"
+  },
+  {
+    "id": "n3-v-1718",
+    "word": "場",
+    "reading": "ば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "place",
+      "spot",
+      "space",
+      "field"
+    ],
+    "hint": "place, field (physics)"
+  },
+  {
+    "id": "n3-v-1719",
+    "word": "はあ",
+    "reading": "はあ",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "sigh"
+    ],
+    "hint": "(sigh)"
+  },
+  {
+    "id": "n3-v-1720",
+    "word": "パーセント",
+    "reading": "パーセント",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "percent",
+      "per cent",
+      "percentage"
+    ],
+    "hint": "percent"
+  },
+  {
+    "id": "n3-v-1721",
+    "word": "灰",
+    "reading": "はい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ash",
+      "ashes"
+    ],
+    "hint": "ash"
+  },
+  {
+    "id": "n3-v-1722",
+    "word": "梅雨",
+    "reading": "ばいう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(East Asian) rainy season (in Japan, usu. from early June to mid-July)",
+      "rain during the rainy season"
+    ],
+    "hint": "rainy season"
+  },
+  {
+    "id": "n3-v-1723",
+    "word": "バイオリン",
+    "reading": "バイオリン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "violin"
+    ],
+    "hint": "violin"
+  },
+  {
+    "id": "n3-v-1724",
+    "word": "ハイキング",
+    "reading": "ハイキング",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "hiking"
+    ],
+    "hint": "hiking"
+  },
+  {
+    "id": "n3-v-1725",
+    "word": "配達",
+    "reading": "はいたつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "delivery"
+    ],
+    "hint": "delivery, distribution"
+  },
+  {
+    "id": "n3-v-1726",
+    "word": "パイプ",
+    "reading": "パイプ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pipe",
+      "tube",
+      "(tobacco) pipe"
+    ],
+    "hint": "pipe; channels official or otherwise"
+  },
+  {
+    "id": "n3-v-1727",
+    "word": "俳優",
+    "reading": "はいゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "actor",
+      "actress",
+      "player"
+    ],
+    "hint": "actor, actress, performer"
+  },
+  {
+    "id": "n3-v-1728",
+    "word": "パイロット",
+    "reading": "パイロット",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pilot"
+    ],
+    "hint": "pilot"
+  },
+  {
+    "id": "n3-v-1729",
+    "word": "生える",
+    "reading": "はえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to grow",
+      "to spring up",
+      "to sprout"
+    ],
+    "hint": "to grow, to spring up; to cut (teeth)"
+  },
+  {
+    "id": "n3-v-1730",
+    "word": "墓",
+    "reading": "はか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "grave",
+      "gravesite",
+      "tomb"
+    ],
+    "hint": "grave, tomb"
+  },
+  {
+    "id": "n3-v-1731",
+    "word": "ばか",
+    "reading": "ばか",
+    "alt": [
+      "馬鹿"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "idiot",
+      "moron",
+      "fool"
+    ],
+    "hint": "fool, idiot"
+  },
+  {
+    "id": "n3-v-1732",
+    "word": "博士",
+    "reading": "はかせ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "doctor",
+      "PhD",
+      "Dr."
+    ],
+    "hint": "doctorate, PhD., doctor"
+  },
+  {
+    "id": "n3-v-1733",
+    "word": "計る",
+    "reading": "はかる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to measure",
+      "to weigh",
+      "to survey"
+    ],
+    "hint": "to measure, to weigh, to survey"
+  },
+  {
+    "id": "n3-v-1734",
+    "word": "量る",
+    "reading": "はかる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to measure",
+      "to weigh",
+      "to survey"
+    ],
+    "hint": "to measure, to weigh, to survey"
+  },
+  {
+    "id": "n3-v-1735",
+    "word": "測る",
+    "reading": "はかる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to measure",
+      "to weigh",
+      "to survey"
+    ],
+    "hint": "to measure, to weigh, to survey"
+  },
+  {
+    "id": "n3-v-1736",
+    "word": "掃く",
+    "reading": "はく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to sweep",
+      "to brush",
+      "to clean"
+    ],
+    "hint": "to sweep, to brush, to gather up"
+  },
+  {
+    "id": "n3-v-1737",
+    "word": "吐く",
+    "reading": "はく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to vomit",
+      "to throw up",
+      "to spit up"
+    ],
+    "hint": "to throw up, to vomit"
+  },
+  {
+    "id": "n3-v-1738",
+    "word": "拍手",
+    "reading": "はくしゅ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "clapping hands",
+      "applause"
+    ],
+    "hint": "clapping hands, applause"
+  },
+  {
+    "id": "n3-v-1739",
+    "word": "莫大",
+    "reading": "ばくだい",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "vast",
+      "huge",
+      "immense"
+    ],
+    "hint": "enormous, vast"
+  },
+  {
+    "id": "n3-v-1740",
+    "word": "爆発",
+    "reading": "ばくはつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "explosion",
+      "detonation",
+      "blast"
+    ],
+    "hint": "explosion, detonation, eruption"
+  }
+]

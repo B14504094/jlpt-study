@@ -1,0 +1,862 @@
+[
+  {
+    "id": "n1-v-0541",
+    "word": "配列",
+    "reading": "はいれつ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "sequence (e.g. DNA sequence)",
+      "arrangement",
+      "alignment"
+    ],
+    "hint": "arrangement, array (programming)"
+  },
+  {
+    "id": "n1-v-0542",
+    "word": "破壊",
+    "reading": "はかい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "destruction",
+      "disruption"
+    ],
+    "hint": "destruction"
+  },
+  {
+    "id": "n1-v-0543",
+    "word": "いたわる",
+    "reading": "いたわる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pity",
+      "to sympathize with",
+      "to sympathise with"
+    ],
+    "hint": "to sympathize with, to console, to care for"
+  },
+  {
+    "id": "n1-v-0544",
+    "word": "一概に",
+    "reading": "いちがいに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "unconditionally",
+      "as a rule"
+    ],
+    "hint": "unconditionally, necessarily"
+  },
+  {
+    "id": "n1-v-0545",
+    "word": "著しい",
+    "reading": "いちじるしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "striking",
+      "remarkable",
+      "considerable"
+    ],
+    "hint": "remarkable, considerable"
+  },
+  {
+    "id": "n1-v-0546",
+    "word": "一同",
+    "reading": "いちどう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "all present",
+      "all concerned",
+      "all of us"
+    ],
+    "hint": "all present, all concerned, all of us"
+  },
+  {
+    "id": "n1-v-0547",
+    "word": "一部分",
+    "reading": "いちぶぶん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "one part",
+      "one portion",
+      "one section"
+    ],
+    "hint": "a part, a portion"
+  },
+  {
+    "id": "n1-v-0548",
+    "word": "一別",
+    "reading": "いちべつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "parting"
+    ],
+    "hint": "parting"
+  },
+  {
+    "id": "n1-v-0549",
+    "word": "一面",
+    "reading": "いちめん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "(on) the other hand"
+    ],
+    "hint": "one side, the other hand"
+  },
+  {
+    "id": "n1-v-0550",
+    "word": "一目",
+    "reading": "いちもく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "look",
+      "glance",
+      "glimpse"
+    ],
+    "hint": "a glance, a look, a glimpse"
+  },
+  {
+    "id": "n1-v-0551",
+    "word": "一様",
+    "reading": "いちよう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "uniform",
+      "equal",
+      "even"
+    ],
+    "hint": "uniform, similar, equal"
+  },
+  {
+    "id": "n1-v-0552",
+    "word": "一律",
+    "reading": "いちりつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "uniform",
+      "even",
+      "across-the-board"
+    ],
+    "hint": "even, uniform, equal"
+  },
+  {
+    "id": "n1-v-0553",
+    "word": "一連",
+    "reading": "いちれん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "series",
+      "chain",
+      "sequence",
+      "two reams (i.e. 1000 sheets of paper)"
+    ],
+    "hint": "a series, a chain, a ream (of paper)"
+  },
+  {
+    "id": "n1-v-0554",
+    "word": "一括",
+    "reading": "いっかつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "lumping together",
+      "summing up",
+      "bundle"
+    ],
+    "hint": "all together, batch"
+  },
+  {
+    "id": "n1-v-0555",
+    "word": "一気",
+    "reading": "いっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "one breath"
+    ],
+    "hint": "at one push, in one gulp"
+  },
+  {
+    "id": "n1-v-0556",
+    "word": "一挙に",
+    "reading": "いっきょに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at a stroke",
+      "with a single swoop"
+    ],
+    "hint": "at a stroke, with a single swoop"
+  },
+  {
+    "id": "n1-v-0557",
+    "word": "一見",
+    "reading": "いっけん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "look",
+      "glimpse",
+      "glance"
+    ],
+    "hint": "a look, a glimpse, glance; first meeting"
+  },
+  {
+    "id": "n1-v-0558",
+    "word": "一切",
+    "reading": "いっさい",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "absolutely (not)",
+      "(not) at all",
+      "(none) whatsoever"
+    ],
+    "hint": "without exception, the whole"
+  },
+  {
+    "id": "n1-v-0559",
+    "word": "一心",
+    "reading": "いっしん",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "one mind"
+    ],
+    "hint": "one mind, with rapt attention"
+  },
+  {
+    "id": "n1-v-0560",
+    "word": "いっそ",
+    "reading": "いっそ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "rather",
+      "sooner",
+      "preferably"
+    ],
+    "hint": "rather, sooner, might as well"
+  },
+  {
+    "id": "n1-v-0561",
+    "word": "一変",
+    "reading": "いっぺん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "complete change",
+      "about-face"
+    ],
+    "hint": "complete change"
+  },
+  {
+    "id": "n1-v-0562",
+    "word": "意図",
+    "reading": "いと",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "intention",
+      "aim",
+      "design"
+    ],
+    "hint": "intention, aim, design"
+  },
+  {
+    "id": "n1-v-0563",
+    "word": "営む",
+    "reading": "いとなむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to run (a business)",
+      "to operate",
+      "to conduct"
+    ],
+    "hint": "to carry on (e.g., in ceremony), to run a business"
+  },
+  {
+    "id": "n1-v-0564",
+    "word": "挑む",
+    "reading": "いどむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to challenge to (a fight, game, etc.)",
+      "to throw down the gauntlet",
+      "to contend for"
+    ],
+    "hint": "to challenge"
+  },
+  {
+    "id": "n1-v-0565",
+    "word": "稲光",
+    "reading": "いなびかり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(flash of) lightning"
+    ],
+    "hint": "(flash of) lightning"
+  },
+  {
+    "id": "n1-v-0566",
+    "word": "祈り",
+    "reading": "いのり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prayer",
+      "supplication"
+    ],
+    "hint": "prayer, supplication"
+  },
+  {
+    "id": "n1-v-0567",
+    "word": "いびき",
+    "reading": "いびき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "snoring",
+      "snore"
+    ],
+    "hint": "snoring"
+  },
+  {
+    "id": "n1-v-0568",
+    "word": "今更",
+    "reading": "いまさら",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "now (when it is already much too late)",
+      "at this stage",
+      "afresh",
+      "anew"
+    ],
+    "hint": "now, again"
+  },
+  {
+    "id": "n1-v-0569",
+    "word": "いまだ",
+    "reading": "いまだ",
+    "alt": [
+      "未だ"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "still",
+      "as yet",
+      "only"
+    ],
+    "hint": "yet, still"
+  },
+  {
+    "id": "n1-v-0570",
+    "word": "移民",
+    "reading": "いみん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "immigrant",
+      "emigrant"
+    ],
+    "hint": "emigrant, immigrant"
+  },
+  {
+    "id": "n1-v-0571",
+    "word": "いやいや",
+    "reading": "いやいや",
+    "alt": [
+      "嫌々"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "unwillingly",
+      "reluctantly",
+      "grudgingly"
+    ],
+    "hint": "reluctantly, by no means, unwillingly"
+  },
+  {
+    "id": "n1-v-0572",
+    "word": "卑しい",
+    "reading": "いやしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "vulgar",
+      "coarse",
+      "crude",
+      "shabby"
+    ],
+    "hint": "greedy, vulgar, shabby"
+  },
+  {
+    "id": "n1-v-0573",
+    "word": "いやに",
+    "reading": "いやに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "awfully",
+      "terribly"
+    ],
+    "hint": "awfully, terribly"
+  },
+  {
+    "id": "n1-v-0574",
+    "word": "いやらしい",
+    "reading": "いやらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "unpleasant",
+      "disagreeable",
+      "nasty"
+    ],
+    "hint": "unpleasant, disgusting, indecent"
+  },
+  {
+    "id": "n1-v-0575",
+    "word": "意欲",
+    "reading": "いよく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "will",
+      "desire",
+      "eagerness"
+    ],
+    "hint": "will, desire, ambition"
+  },
+  {
+    "id": "n1-v-0576",
+    "word": "威力",
+    "reading": "いりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "power",
+      "might",
+      "authority"
+    ],
+    "hint": "power, might, authority"
+  },
+  {
+    "id": "n1-v-0577",
+    "word": "衣類",
+    "reading": "いるい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "clothes",
+      "clothing",
+      "garments"
+    ],
+    "hint": "clothes, clothing, garments"
+  },
+  {
+    "id": "n1-v-0578",
+    "word": "異論",
+    "reading": "いろん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "different opinion",
+      "objection"
+    ],
+    "hint": "different opinion, objection"
+  },
+  {
+    "id": "n1-v-0579",
+    "word": "印鑑",
+    "reading": "いんかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "stamp",
+      "seal"
+    ],
+    "hint": "stamp, seal"
+  },
+  {
+    "id": "n1-v-0580",
+    "word": "陰気",
+    "reading": "いんき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "gloomy",
+      "dismal",
+      "miserable"
+    ],
+    "hint": "gloom, melancholy"
+  },
+  {
+    "id": "n1-v-0581",
+    "word": "隠居",
+    "reading": "いんきょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "retired person",
+      "retiree"
+    ],
+    "hint": "retirement; retired person"
+  },
+  {
+    "id": "n1-v-0582",
+    "word": "インターチェンジ",
+    "reading": "インターチェンジ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "interchange",
+      "service interchange"
+    ],
+    "hint": "interchange"
+  },
+  {
+    "id": "n1-v-0583",
+    "word": "インターナショナル",
+    "reading": "インターナショナル",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "international"
+    ],
+    "hint": "international"
+  },
+  {
+    "id": "n1-v-0584",
+    "word": "インターフォン",
+    "reading": "インターフォン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "intercom"
+    ],
+    "hint": "entry phone, intercom"
+  },
+  {
+    "id": "n1-v-0585",
+    "word": "インテリ",
+    "reading": "インテリ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "intelligentsia"
+    ],
+    "hint": "(abbr.) egghead, intelligentsia"
+  },
+  {
+    "id": "n1-v-0586",
+    "word": "インフォメーション",
+    "reading": "インフォメーション",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "information"
+    ],
+    "hint": "information"
+  },
+  {
+    "id": "n1-v-0587",
+    "word": "インフレ",
+    "reading": "インフレ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "inflation"
+    ],
+    "hint": "(abbr.) inflation"
+  },
+  {
+    "id": "n1-v-0588",
+    "word": "受かる",
+    "reading": "うかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to pass (examination)"
+    ],
+    "hint": "to pass (examination)"
+  },
+  {
+    "id": "n1-v-0589",
+    "word": "受け入れ",
+    "reading": "うけいれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "receiving",
+      "acceptance",
+      "reception"
+    ],
+    "hint": "receiving, acceptance"
+  },
+  {
+    "id": "n1-v-0590",
+    "word": "受け入れる",
+    "reading": "うけいれる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to accept",
+      "to receive",
+      "to agree"
+    ],
+    "hint": "to accept, to receive"
+  },
+  {
+    "id": "n1-v-0591",
+    "word": "受け継ぐ",
+    "reading": "うけつぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to inherit",
+      "to succeed",
+      "to take over"
+    ],
+    "hint": "to inherit, to succeed"
+  },
+  {
+    "id": "n1-v-0592",
+    "word": "受け付ける",
+    "reading": "うけつける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to accept",
+      "to receive (an application)",
+      "to take up"
+    ],
+    "hint": "to be accepted, to receive (an application)"
+  },
+  {
+    "id": "n1-v-0593",
+    "word": "受け止める",
+    "reading": "うけとめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to react to",
+      "to take (advice, etc.)",
+      "to accept"
+    ],
+    "hint": "to catch, to react to, to take"
+  },
+  {
+    "id": "n1-v-0594",
+    "word": "受身",
+    "reading": "うけみ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "passive attitude",
+      "passivity",
+      "passiveness"
+    ],
+    "hint": "passive, passive voice"
+  },
+  {
+    "id": "n1-v-0595",
+    "word": "受持ち",
+    "reading": "うけもち",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "charge (of something)",
+      "matter in one's charge",
+      "(one's) assignment"
+    ],
+    "hint": "charge (of something), matter in one's charge"
+  },
+  {
+    "id": "n1-v-0596",
+    "word": "動き",
+    "reading": "うごき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "movement",
+      "move",
+      "motion",
+      "trend"
+    ],
+    "hint": "movement, activity, trend"
+  },
+  {
+    "id": "n1-v-0597",
+    "word": "埋める",
+    "reading": "うずめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to cover",
+      "to bury (e.g. one's face in hands)",
+      "to submerge",
+      "to fill (completely)"
+    ],
+    "hint": "to bury, to fill"
+  },
+  {
+    "id": "n1-v-0598",
+    "word": "嘘つき",
+    "reading": "うそつき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "liar",
+      "fibber"
+    ],
+    "hint": "liar"
+  },
+  {
+    "id": "n1-v-0599",
+    "word": "うたた寝",
+    "reading": "うたたね",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "doze",
+      "nap",
+      "snooze"
+    ],
+    "hint": "dozing, napping"
+  },
+  {
+    "id": "n1-v-0600",
+    "word": "打ち明ける",
+    "reading": "うちあける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to confide",
+      "to reveal",
+      "to disclose"
+    ],
+    "hint": "to confess, to be open"
+  }
+]

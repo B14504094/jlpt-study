@@ -1,0 +1,869 @@
+[
+  {
+    "id": "n3-v-1621",
+    "word": "ドレス",
+    "reading": "ドレス",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dress (esp. a formal one)",
+      "gown"
+    ],
+    "hint": "dress"
+  },
+  {
+    "id": "n3-v-1622",
+    "word": "取れる",
+    "reading": "とれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to go away (of a fever, pain, swelling, etc.)",
+      "to disappear",
+      "to come out (of a stain)"
+    ],
+    "hint": "to come off, to be taken off"
+  },
+  {
+    "id": "n3-v-1623",
+    "word": "泥",
+    "reading": "どろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mud",
+      "(wet) dirt"
+    ],
+    "hint": "mud"
+  },
+  {
+    "id": "n3-v-1624",
+    "word": "トン",
+    "reading": "トン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ton (esp. a metric ton, i.e. 1000 kg)",
+      "tonne"
+    ],
+    "hint": "ton (1000 lbs.)"
+  },
+  {
+    "id": "n3-v-1625",
+    "word": "とんでもない",
+    "reading": "とんでもない",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "absolutely not!",
+      "far from it!",
+      "impossible!"
+    ],
+    "hint": "outrageous, No way!"
+  },
+  {
+    "id": "n3-v-1626",
+    "word": "どんなに",
+    "reading": "どんなに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "how",
+      "how much",
+      "to what extent",
+      "no matter how (much)"
+    ],
+    "hint": "how, how much"
+  },
+  {
+    "id": "n3-v-1627",
+    "word": "トンネル",
+    "reading": "トンネル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tunnel"
+    ],
+    "hint": "tunnel"
+  },
+  {
+    "id": "n3-v-1628",
+    "word": "名",
+    "reading": "な",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "name",
+      "given name",
+      "fame",
+      "renown"
+    ],
+    "hint": "name, reputation"
+  },
+  {
+    "id": "n3-v-1629",
+    "word": "内容",
+    "reading": "ないよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "contents",
+      "content",
+      "substance"
+    ],
+    "hint": "subject, contents, detail"
+  },
+  {
+    "id": "n3-v-1630",
+    "word": "なお",
+    "reading": "なお",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "still",
+      "yet"
+    ],
+    "hint": "still, yet"
+  },
+  {
+    "id": "n3-v-1631",
+    "word": "仲",
+    "reading": "なか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "relation",
+      "relationship"
+    ],
+    "hint": "relation, relationship"
+  },
+  {
+    "id": "n3-v-1632",
+    "word": "流す",
+    "reading": "ながす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to drain",
+      "to pour",
+      "to run"
+    ],
+    "hint": "to drain, to float, to shed (e.g., blood, tears)"
+  },
+  {
+    "id": "n3-v-1633",
+    "word": "半ば",
+    "reading": "なかば",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "middle",
+      "halfway",
+      "midway"
+    ],
+    "hint": "middle, halfway"
+  },
+  {
+    "id": "n3-v-1634",
+    "word": "仲間",
+    "reading": "なかま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "companion",
+      "fellow",
+      "friend"
+    ],
+    "hint": "company, fellow, colleague, associate"
+  },
+  {
+    "id": "n3-v-1635",
+    "word": "中身",
+    "reading": "なかみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "substance",
+      "content"
+    ],
+    "hint": "content(s); substance"
+  },
+  {
+    "id": "n3-v-1636",
+    "word": "中味",
+    "reading": "なかみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "contents",
+      "interior",
+      "filling"
+    ],
+    "hint": "contents, interior, filling"
+  },
+  {
+    "id": "n3-v-1637",
+    "word": "眺め",
+    "reading": "ながめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scene",
+      "view",
+      "prospect"
+    ],
+    "hint": "scene; view; prospect; outlook"
+  },
+  {
+    "id": "n3-v-1638",
+    "word": "眺める",
+    "reading": "ながめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to look at",
+      "to gaze at",
+      "to watch",
+      "to look out over"
+    ],
+    "hint": "to view, to gaze at"
+  },
+  {
+    "id": "n3-v-1639",
+    "word": "流れ",
+    "reading": "ながれ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flow (of a fluid or gas)",
+      "stream",
+      "current"
+    ],
+    "hint": "stream, current"
+  },
+  {
+    "id": "n3-v-1640",
+    "word": "流れる",
+    "reading": "ながれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be washed away",
+      "to be carried"
+    ],
+    "hint": "to flow, to be washed away"
+  },
+  {
+    "id": "n3-v-1641",
+    "word": "亡くす",
+    "reading": "なくす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to lose (through death; e.g. a wife, child)"
+    ],
+    "hint": "to lose someone"
+  },
+  {
+    "id": "n3-v-1642",
+    "word": "殴る",
+    "reading": "なぐる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to strike",
+      "to hit",
+      "to beat"
+    ],
+    "hint": "to strike; to hit; to punch"
+  },
+  {
+    "id": "n3-v-1643",
+    "word": "なし",
+    "reading": "なし",
+    "alt": [
+      "無し"
+    ],
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "without"
+    ],
+    "hint": "without"
+  },
+  {
+    "id": "n3-v-1644",
+    "word": "なぜなら",
+    "reading": "なぜなら",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "because",
+      "the reason is",
+      "if you want to know why"
+    ],
+    "hint": "because"
+  },
+  {
+    "id": "n3-v-1645",
+    "word": "謎",
+    "reading": "なぞ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "riddle",
+      "puzzle",
+      "enigma"
+    ],
+    "hint": "riddle, puzzle, enigma"
+  },
+  {
+    "id": "n3-v-1646",
+    "word": "納得",
+    "reading": "なっとく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "consent",
+      "agreement",
+      "acceptance",
+      "understanding"
+    ],
+    "hint": "consent, assent, understanding"
+  },
+  {
+    "id": "n3-v-1647",
+    "word": "何か",
+    "reading": "なにか",
+    "pos": [
+      "pn"
+    ],
+    "en": [
+      "something",
+      "some",
+      "any"
+    ],
+    "hint": "something"
+  },
+  {
+    "id": "n3-v-1648",
+    "word": "なにも",
+    "reading": "なにも",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "(not) anything",
+      "(nothing) at all",
+      "(not) any"
+    ],
+    "hint": "nothing"
+  },
+  {
+    "id": "n3-v-1649",
+    "word": "鍋",
+    "reading": "なべ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pan",
+      "pot",
+      "saucepan"
+    ],
+    "hint": "saucepan, pot"
+  },
+  {
+    "id": "n3-v-1650",
+    "word": "生",
+    "reading": "なま",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "raw",
+      "uncooked",
+      "fresh",
+      "natural"
+    ],
+    "hint": "raw, unprocessed"
+  },
+  {
+    "id": "n3-v-1651",
+    "word": "怠ける",
+    "reading": "なまける",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to be lazy",
+      "to be idle",
+      "to slack",
+      "to neglect (e.g. one's work)"
+    ],
+    "hint": "to be idle, to neglect"
+  },
+  {
+    "id": "n3-v-1652",
+    "word": "波",
+    "reading": "なみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "wave",
+      "billow",
+      "ripple"
+    ],
+    "hint": "wave"
+  },
+  {
+    "id": "n3-v-1653",
+    "word": "涙",
+    "reading": "なみだ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tear",
+      "tears",
+      "lachrymal secretion"
+    ],
+    "hint": "tear"
+  },
+  {
+    "id": "n3-v-1654",
+    "word": "悩む",
+    "reading": "なやむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be worried",
+      "to be troubled"
+    ],
+    "hint": "to agonize, to be troubled"
+  },
+  {
+    "id": "n3-v-1655",
+    "word": "鳴らす",
+    "reading": "ならす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to ring",
+      "to sound",
+      "to chime"
+    ],
+    "hint": "to ring, to sound"
+  },
+  {
+    "id": "n3-v-1656",
+    "word": "馴れる",
+    "reading": "なれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to become tame",
+      "to become domesticated"
+    ],
+    "hint": "to become domesticated, to become tame"
+  },
+  {
+    "id": "n3-v-1657",
+    "word": "縄",
+    "reading": "なわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rope",
+      "cord",
+      "policeman's rope"
+    ],
+    "hint": "rope"
+  },
+  {
+    "id": "n3-v-1658",
+    "word": "なんで",
+    "reading": "なんで",
+    "alt": [
+      "何で"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "why?",
+      "what for?"
+    ],
+    "hint": "Why, What for"
+  },
+  {
+    "id": "n3-v-1659",
+    "word": "なんでも",
+    "reading": "なんでも",
+    "alt": [
+      "何でも"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "any",
+      "anything",
+      "whatever"
+    ],
+    "hint": "by all means, everything"
+  },
+  {
+    "id": "n3-v-1660",
+    "word": "なんとか",
+    "reading": "なんとか",
+    "alt": [
+      "何とか"
+    ],
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "somehow (handling, dealing with something)",
+      "anyhow",
+      "one way or another"
+    ],
+    "hint": "somehow, anyhow, one way or another"
+  },
+  {
+    "id": "n3-v-1661",
+    "word": "似合う",
+    "reading": "にあう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to suit",
+      "to match",
+      "to become"
+    ],
+    "hint": "to suit (a person), to match (clothing), (something) becomes (someone)"
+  },
+  {
+    "id": "n3-v-1662",
+    "word": "煮える",
+    "reading": "にえる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be boiled",
+      "to be cooked"
+    ],
+    "hint": "to boil, to cook, to be cooked"
+  },
+  {
+    "id": "n3-v-1663",
+    "word": "苦手",
+    "reading": "にがて",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "poor (at)",
+      "weak (in)",
+      "not very good (at)"
+    ],
+    "hint": "poor (at), weak (in), dislike (of)"
+  },
+  {
+    "id": "n3-v-1664",
+    "word": "握る",
+    "reading": "にぎる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to clasp",
+      "to grasp",
+      "to grip",
+      "to seize (power)"
+    ],
+    "hint": "to grasp, to seize, to mold sushi"
+  },
+  {
+    "id": "n3-v-1665",
+    "word": "日常",
+    "reading": "にちじょう",
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "everyday",
+      "daily",
+      "ordinary"
+    ],
+    "hint": "ordinary, regular, everyday"
+  },
+  {
+    "id": "n3-v-1666",
+    "word": "日光",
+    "reading": "にっこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sunlight",
+      "sunshine",
+      "sunbeams"
+    ],
+    "hint": "sunlight"
+  },
+  {
+    "id": "n3-v-1667",
+    "word": "日中",
+    "reading": "にっちゅう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "daytime",
+      "during the day"
+    ],
+    "hint": "daytime, broad daylight"
+  },
+  {
+    "id": "n3-v-1668",
+    "word": "にっこり",
+    "reading": "にっこり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "sweetly (smiling)",
+      "broadly (grinning)"
+    ],
+    "hint": "smile sweetly, smile, grin"
+  },
+  {
+    "id": "n3-v-1669",
+    "word": "日本",
+    "reading": "にっぽん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Japan"
+    ],
+    "hint": "Japan"
+  },
+  {
+    "id": "n3-v-1670",
+    "word": "日本",
+    "reading": "にほん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Japan"
+    ],
+    "hint": "Japan"
+  },
+  {
+    "id": "n3-v-1671",
+    "word": "入場",
+    "reading": "にゅうじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "entrance",
+      "entering",
+      "admission"
+    ],
+    "hint": "entrance, admission, entering"
+  },
+  {
+    "id": "n3-v-1672",
+    "word": "煮る",
+    "reading": "にる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to boil",
+      "to simmer",
+      "to stew"
+    ],
+    "hint": "to boil, to cook"
+  },
+  {
+    "id": "n3-v-1673",
+    "word": "人気",
+    "reading": "にんき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "popularity",
+      "public favor"
+    ],
+    "hint": "popularity"
+  },
+  {
+    "id": "n3-v-1674",
+    "word": "人間",
+    "reading": "にんげん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "human being",
+      "human",
+      "person"
+    ],
+    "hint": "human being, person"
+  },
+  {
+    "id": "n3-v-1675",
+    "word": "抜く",
+    "reading": "ぬく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pull out",
+      "to draw out",
+      "to extract"
+    ],
+    "hint": "to extract, to omit, to unplug"
+  },
+  {
+    "id": "n3-v-1676",
+    "word": "抜ける",
+    "reading": "ぬける",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to come out",
+      "to fall out",
+      "to be omitted"
+    ],
+    "hint": "to come out, to fall out, to be omitted"
+  },
+  {
+    "id": "n3-v-1677",
+    "word": "布",
+    "reading": "ぬの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cloth",
+      "fabric",
+      "material"
+    ],
+    "hint": "cloth"
+  },
+  {
+    "id": "n3-v-1678",
+    "word": "濡らす",
+    "reading": "ぬらす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wet",
+      "to moisten",
+      "to dampen"
+    ],
+    "hint": "to wet, to soak"
+  },
+  {
+    "id": "n3-v-1679",
+    "word": "根",
+    "reading": "ね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "root (of a plant)",
+      "root (of a tooth, hair, etc.)",
+      "center (of a pimple, etc.)"
+    ],
+    "hint": "root"
+  },
+  {
+    "id": "n3-v-1680",
+    "word": "値",
+    "reading": "ね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "price",
+      "cost"
+    ],
+    "hint": "value, price, cost"
+  }
+]

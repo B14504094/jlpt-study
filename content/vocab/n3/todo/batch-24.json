@@ -1,0 +1,896 @@
+[
+  {
+    "id": "n3-v-1381",
+    "word": "宝",
+    "reading": "たから",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "treasure"
+    ],
+    "hint": "treasure"
+  },
+  {
+    "id": "n3-v-1382",
+    "word": "宅",
+    "reading": "たく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "house",
+      "home",
+      "one's house",
+      "one's home"
+    ],
+    "hint": "house, home"
+  },
+  {
+    "id": "n3-v-1383",
+    "word": "炊く",
+    "reading": "たく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cook (grains, e.g. rice)",
+      "to boil",
+      "to simmer"
+    ],
+    "hint": "to boil, to cook"
+  },
+  {
+    "id": "n3-v-1384",
+    "word": "焚く",
+    "reading": "たく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to burn",
+      "to kindle",
+      "to light (a fire)"
+    ],
+    "hint": "to burn, to kindle, to build a fire"
+  },
+  {
+    "id": "n3-v-1385",
+    "word": "抱く",
+    "reading": "だく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to hold in one's arms (e.g. a baby)",
+      "to embrace",
+      "to hug"
+    ],
+    "hint": "to embrace, to hug"
+  },
+  {
+    "id": "n3-v-1386",
+    "word": "だけど",
+    "reading": "だけど",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "although"
+    ],
+    "hint": "however"
+  },
+  {
+    "id": "n3-v-1387",
+    "word": "たしか",
+    "reading": "たしか",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "If I'm not mistaken",
+      "If I remember correctly",
+      "If I remember rightly"
+    ],
+    "hint": "certain, sure, if I remember correctly"
+  },
+  {
+    "id": "n3-v-1388",
+    "word": "確かめる",
+    "reading": "たしかめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to make sure",
+      "to check",
+      "to ascertain"
+    ],
+    "hint": "to ascertain, to make sure"
+  },
+  {
+    "id": "n3-v-1389",
+    "word": "多少",
+    "reading": "たしょう",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "a little",
+      "some",
+      "somewhat"
+    ],
+    "hint": "a little (same as 少し (すこし))"
+  },
+  {
+    "id": "n3-v-1390",
+    "word": "助かる",
+    "reading": "たすかる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be saved",
+      "to be rescued",
+      "to survive",
+      "to be helped"
+    ],
+    "hint": "to be saved; (something) helps (v.i.)"
+  },
+  {
+    "id": "n3-v-1391",
+    "word": "助ける",
+    "reading": "たすける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to save",
+      "to rescue",
+      "to spare"
+    ],
+    "hint": "to help (v.t.), to save, to rescue"
+  },
+  {
+    "id": "n3-v-1392",
+    "word": "ただ",
+    "reading": "ただ",
+    "alt": [
+      "只",
+      "唯"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "free of charge",
+      "free",
+      "only",
+      "merely"
+    ],
+    "hint": "free of charge; just (~); only (~); free of charge, mere, only; mere, sole, plain"
+  },
+  {
+    "id": "n3-v-1393",
+    "word": "戦い",
+    "reading": "たたかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "battle",
+      "war",
+      "fight",
+      "fight (against time, poverty, etc.)"
+    ],
+    "hint": "battle, fight"
+  },
+  {
+    "id": "n3-v-1394",
+    "word": "戦う",
+    "reading": "たたかう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to make war (on)",
+      "to wage war (against)",
+      "to go to war (with)"
+    ],
+    "hint": "to fight, to compete, to battle"
+  },
+  {
+    "id": "n3-v-1395",
+    "word": "叩く",
+    "reading": "たたく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to strike",
+      "to hit",
+      "to beat"
+    ],
+    "hint": "to strike, to beat"
+  },
+  {
+    "id": "n3-v-1396",
+    "word": "直ちに",
+    "reading": "ただちに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "at once",
+      "immediately",
+      "right away"
+    ],
+    "hint": "at once, immediately"
+  },
+  {
+    "id": "n3-v-1397",
+    "word": "たたむ",
+    "reading": "たたむ",
+    "alt": [
+      "畳む"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to fold (clothes, umbrella)"
+    ],
+    "hint": "to fold (clothes)"
+  },
+  {
+    "id": "n3-v-1398",
+    "word": "立ち上がる",
+    "reading": "たちあがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stand up",
+      "to get up",
+      "to rise (to one's feet)",
+      "to (stand up and) take action"
+    ],
+    "hint": "to stand up"
+  },
+  {
+    "id": "n3-v-1399",
+    "word": "立場",
+    "reading": "たちば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "position",
+      "situation"
+    ],
+    "hint": "standpoint, position, situation"
+  },
+  {
+    "id": "n3-v-1400",
+    "word": "建つ",
+    "reading": "たつ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be erected",
+      "to be built"
+    ],
+    "hint": "to stand; to be built (v.i.), to erect, to be erected"
+  },
+  {
+    "id": "n3-v-1401",
+    "word": "経つ",
+    "reading": "たつ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to pass (of time)",
+      "to elapse"
+    ],
+    "hint": "(time) passes"
+  },
+  {
+    "id": "n3-v-1402",
+    "word": "達する",
+    "reading": "たっする",
+    "pos": [
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "to reach",
+      "to get to",
+      "to arrive at"
+    ],
+    "hint": "to reach, to get to"
+  },
+  {
+    "id": "n3-v-1403",
+    "word": "たった",
+    "reading": "たった",
+    "alt": [
+      "唯"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "only",
+      "merely",
+      "just"
+    ],
+    "hint": "only, just"
+  },
+  {
+    "id": "n3-v-1404",
+    "word": "だって",
+    "reading": "だって",
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "after all",
+      "because",
+      "but"
+    ],
+    "hint": "but, because, even"
+  },
+  {
+    "id": "n3-v-1405",
+    "word": "たっぷり",
+    "reading": "たっぷり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "a good (e.g. two weeks, ten kilometres)",
+      "a full",
+      "at least"
+    ],
+    "hint": "full, in plenty, ample"
+  },
+  {
+    "id": "n3-v-1406",
+    "word": "たとえ",
+    "reading": "たとえ",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "even if",
+      "no matter (what)",
+      "if"
+    ],
+    "hint": "even if, no matter, though"
+  },
+  {
+    "id": "n3-v-1407",
+    "word": "谷",
+    "reading": "たに",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "valley",
+      "ravine",
+      "gorge"
+    ],
+    "hint": "valley"
+  },
+  {
+    "id": "n3-v-1408",
+    "word": "他人",
+    "reading": "たにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "unrelated person (i.e. not related by blood)"
+    ],
+    "hint": "unrelated person, stranger"
+  },
+  {
+    "id": "n3-v-1409",
+    "word": "種",
+    "reading": "たね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cause",
+      "source",
+      "seed"
+    ],
+    "hint": "seed; material; cause"
+  },
+  {
+    "id": "n3-v-1410",
+    "word": "束",
+    "reading": "たば",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "bundle",
+      "bunch",
+      "sheaf"
+    ],
+    "hint": "bunch, bundle"
+  },
+  {
+    "id": "n3-v-1411",
+    "word": "足袋",
+    "reading": "たび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tabi",
+      "traditional split-toe socks"
+    ],
+    "hint": "Japanese socks (with split toe)"
+  },
+  {
+    "id": "n3-v-1412",
+    "word": "度",
+    "reading": "たび",
+    "pos": [
+      "n",
+      "ctr",
+      "suf"
+    ],
+    "en": [
+      "time (three times, each time, etc.)",
+      "times"
+    ],
+    "hint": "counter for occurrences"
+  },
+  {
+    "id": "n3-v-1413",
+    "word": "旅",
+    "reading": "たび",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "travel",
+      "trip",
+      "journey"
+    ],
+    "hint": "travel, trip, journey"
+  },
+  {
+    "id": "n3-v-1414",
+    "word": "たびたび",
+    "reading": "たびたび",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "often",
+      "again and again",
+      "over and over again"
+    ],
+    "hint": "often, repeatedly, frequently"
+  },
+  {
+    "id": "n3-v-1415",
+    "word": "玉",
+    "reading": "たま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ball",
+      "sphere",
+      "globe"
+    ],
+    "hint": "ball, sphere, coin"
+  },
+  {
+    "id": "n3-v-1416",
+    "word": "球",
+    "reading": "たま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ball",
+      "sphere",
+      "globe"
+    ],
+    "hint": "globe, sphere, ball"
+  },
+  {
+    "id": "n3-v-1417",
+    "word": "弾",
+    "reading": "たま",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bullet"
+    ],
+    "hint": "bullet, shot"
+  },
+  {
+    "id": "n3-v-1418",
+    "word": "たま",
+    "reading": "たま",
+    "alt": [
+      "偶"
+    ],
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "occasional",
+      "infrequent",
+      "rare"
+    ],
+    "hint": "even number, couple, friend"
+  },
+  {
+    "id": "n3-v-1419",
+    "word": "騙す",
+    "reading": "だます",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to trick",
+      "to cheat",
+      "to deceive"
+    ],
+    "hint": "to trick, to cheat, to deceive"
+  },
+  {
+    "id": "n3-v-1420",
+    "word": "たまたま",
+    "reading": "たまたま",
+    "alt": [
+      "偶々"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "by chance",
+      "by accident",
+      "accidentally"
+    ],
+    "hint": "unexpectedly, accidentally, by chance"
+  },
+  {
+    "id": "n3-v-1421",
+    "word": "たまらない",
+    "reading": "たまらない",
+    "pos": [
+      "adj-i",
+      "exp"
+    ],
+    "en": [
+      "intolerable",
+      "unbearable",
+      "unendurable"
+    ],
+    "hint": "intolerable, unbearable, unendurable"
+  },
+  {
+    "id": "n3-v-1422",
+    "word": "たまる",
+    "reading": "たまる",
+    "alt": [
+      "溜まる"
+    ],
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to collect",
+      "to gather",
+      "to save"
+    ],
+    "hint": "to collect, to gather, to accumulate"
+  },
+  {
+    "id": "n3-v-1423",
+    "word": "黙る",
+    "reading": "だまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be silent",
+      "to say nothing"
+    ],
+    "hint": "to be silent"
+  },
+  {
+    "id": "n3-v-1424",
+    "word": "試し",
+    "reading": "ためし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "trial",
+      "test",
+      "try"
+    ],
+    "hint": "trial, test"
+  },
+  {
+    "id": "n3-v-1425",
+    "word": "試す",
+    "reading": "ためす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to try (out)",
+      "to have a try (at)",
+      "to test"
+    ],
+    "hint": "to attempt, to test"
+  },
+  {
+    "id": "n3-v-1426",
+    "word": "溜める",
+    "reading": "ためる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to amass",
+      "to accumulate",
+      "to store"
+    ],
+    "hint": "to accumulate, to collect"
+  },
+  {
+    "id": "n3-v-1427",
+    "word": "便り",
+    "reading": "たより",
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "suf"
+    ],
+    "en": [
+      "news",
+      "tidings",
+      "information"
+    ],
+    "hint": "news, correspondence, letter"
+  },
+  {
+    "id": "n3-v-1428",
+    "word": "頼る",
+    "reading": "たよる",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to rely on",
+      "to depend on",
+      "to count on"
+    ],
+    "hint": "to rely on, to have recourse to, to depend on"
+  },
+  {
+    "id": "n3-v-1429",
+    "word": "段",
+    "reading": "だん",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "step",
+      "stair",
+      "rung"
+    ],
+    "hint": "step, stair, grade"
+  },
+  {
+    "id": "n3-v-1430",
+    "word": "単位",
+    "reading": "たんい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "unit (e.g. meters, grams, etc.)",
+      "denomination",
+      "credit (in school, university, etc.)",
+      "point"
+    ],
+    "hint": "credit (for a course in school); unit, denomination"
+  },
+  {
+    "id": "n3-v-1431",
+    "word": "単語",
+    "reading": "たんご",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "word",
+      "vocabulary"
+    ],
+    "hint": "word; vocabulary"
+  },
+  {
+    "id": "n3-v-1432",
+    "word": "男子",
+    "reading": "だんし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "man",
+      "male"
+    ],
+    "hint": "young man"
+  },
+  {
+    "id": "n3-v-1433",
+    "word": "単純",
+    "reading": "たんじゅん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "simple",
+      "plain",
+      "uncomplicated"
+    ],
+    "hint": "simplicity"
+  },
+  {
+    "id": "n3-v-1434",
+    "word": "誕生",
+    "reading": "たんじょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "birth (of a person)",
+      "nativity",
+      "creation",
+      "formation"
+    ],
+    "hint": "birth"
+  },
+  {
+    "id": "n3-v-1435",
+    "word": "ダンス",
+    "reading": "ダンス",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dance",
+      "dancing"
+    ],
+    "hint": "dance"
+  },
+  {
+    "id": "n3-v-1436",
+    "word": "団体",
+    "reading": "だんたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "organization",
+      "organisation",
+      "association"
+    ],
+    "hint": "organization, association"
+  },
+  {
+    "id": "n3-v-1437",
+    "word": "担当",
+    "reading": "たんとう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "being in charge (of an area of responsibility)",
+      "being responsible (e.g. for a work role)",
+      "person in charge",
+      "person responsible"
+    ],
+    "hint": "(in) charge"
+  },
+  {
+    "id": "n3-v-1438",
+    "word": "単なる",
+    "reading": "たんなる",
+    "pos": [
+      "adj-pn"
+    ],
+    "en": [
+      "mere",
+      "simple",
+      "sheer"
+    ],
+    "hint": "mere, simple, sheer"
+  },
+  {
+    "id": "n3-v-1439",
+    "word": "単に",
+    "reading": "たんに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "simply",
+      "merely",
+      "only"
+    ],
+    "hint": "simply, merely"
+  },
+  {
+    "id": "n3-v-1440",
+    "word": "地",
+    "reading": "ち",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "earth",
+      "ground",
+      "land",
+      "earth (one of the five elements)"
+    ],
+    "hint": "earth"
+  }
+]

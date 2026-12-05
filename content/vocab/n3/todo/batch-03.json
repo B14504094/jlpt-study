@@ -1,0 +1,854 @@
+[
+  {
+    "id": "n3-v-0121",
+    "word": "種類",
+    "reading": "しゅるい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "variety",
+      "kind",
+      "type"
+    ],
+    "hint": "variety, kind"
+  },
+  {
+    "id": "n3-v-0122",
+    "word": "順",
+    "reading": "じゅん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "order",
+      "turn",
+      "sorting"
+    ],
+    "hint": "order, turn"
+  },
+  {
+    "id": "n3-v-0123",
+    "word": "瞬間",
+    "reading": "しゅんかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "moment",
+      "instant",
+      "second"
+    ],
+    "hint": "moment, second"
+  },
+  {
+    "id": "n3-v-0124",
+    "word": "順調",
+    "reading": "じゅんちょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "favourable",
+      "favorable",
+      "doing well"
+    ],
+    "hint": "doing well"
+  },
+  {
+    "id": "n3-v-0125",
+    "word": "順番",
+    "reading": "じゅんばん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "order",
+      "turn"
+    ],
+    "hint": "turn (in line), order of things"
+  },
+  {
+    "id": "n3-v-0126",
+    "word": "使用",
+    "reading": "しよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "use",
+      "application",
+      "employment"
+    ],
+    "hint": "use (same as 使うこと (つかうこと)), application, employment, utilization"
+  },
+  {
+    "id": "n3-v-0127",
+    "word": "小",
+    "reading": "しょう",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "smallness",
+      "small item"
+    ],
+    "hint": "small"
+  },
+  {
+    "id": "n3-v-0128",
+    "word": "章",
+    "reading": "しょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chapter",
+      "section"
+    ],
+    "hint": "chapter, section; medal"
+  },
+  {
+    "id": "n3-v-0129",
+    "word": "賞",
+    "reading": "しょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "prize",
+      "award"
+    ],
+    "hint": "prize, award"
+  },
+  {
+    "id": "n3-v-0130",
+    "word": "上",
+    "reading": "じょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "first volume (of a two or three-volume set)",
+      "first book"
+    ],
+    "hint": "first volume; superior quality; governmental"
+  },
+  {
+    "id": "n3-v-0131",
+    "word": "障害",
+    "reading": "しょうがい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "obstacle",
+      "impediment",
+      "hindrance"
+    ],
+    "hint": "obstacle, impediment"
+  },
+  {
+    "id": "n3-v-0132",
+    "word": "奨学金",
+    "reading": "しょうがくきん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "scholarship",
+      "stipend",
+      "bursary"
+    ],
+    "hint": "scholarship"
+  },
+  {
+    "id": "n3-v-0133",
+    "word": "乗客",
+    "reading": "じょうきゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "passenger"
+    ],
+    "hint": "passenger"
+  },
+  {
+    "id": "n3-v-0134",
+    "word": "上京",
+    "reading": "じょうきょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "going (up) to the capital",
+      "going to Tokyo"
+    ],
+    "hint": "proceeding to the capital (Tokyo)"
+  },
+  {
+    "id": "n3-v-0135",
+    "word": "状況",
+    "reading": "じょうきょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "state of affairs",
+      "situation",
+      "conditions"
+    ],
+    "hint": "state of affairs, situation"
+  },
+  {
+    "id": "n3-v-0136",
+    "word": "条件",
+    "reading": "じょうけん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "condition",
+      "term",
+      "requirement"
+    ],
+    "hint": "conditions, terms"
+  },
+  {
+    "id": "n3-v-0137",
+    "word": "正午",
+    "reading": "しょうご",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "noon",
+      "midday"
+    ],
+    "hint": "noon, mid-day"
+  },
+  {
+    "id": "n3-v-0138",
+    "word": "正直",
+    "reading": "しょうじき",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "honest",
+      "frank",
+      "candid"
+    ],
+    "hint": "honesty, integrity, frankness"
+  },
+  {
+    "id": "n3-v-0139",
+    "word": "常識",
+    "reading": "じょうしき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "common sense",
+      "good sense",
+      "common knowledge"
+    ],
+    "hint": "common sense"
+  },
+  {
+    "id": "n3-v-0140",
+    "word": "少女",
+    "reading": "しょうじょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "girl (usu. between 7 and 17)",
+      "young lady"
+    ],
+    "hint": "young girl"
+  },
+  {
+    "id": "n3-v-0141",
+    "word": "少々",
+    "reading": "しょうしょう",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "a little while",
+      "a short time",
+      "a moment"
+    ],
+    "hint": "a little; short (time) (formal for 少し (すこし))"
+  },
+  {
+    "id": "n3-v-0142",
+    "word": "症状",
+    "reading": "しょうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "symptoms",
+      "condition (of a patient)"
+    ],
+    "hint": "symptoms, condition"
+  },
+  {
+    "id": "n3-v-0143",
+    "word": "生じる",
+    "reading": "しょうじる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to result from",
+      "to arise",
+      "to be generated"
+    ],
+    "hint": "to occur, to arise, to be generated"
+  },
+  {
+    "id": "n3-v-0144",
+    "word": "状態",
+    "reading": "じょうたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "state",
+      "condition",
+      "situation"
+    ],
+    "hint": "condition, situation"
+  },
+  {
+    "id": "n3-v-0145",
+    "word": "上達",
+    "reading": "じょうたつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "improvement (e.g. in skill, ability)",
+      "advance",
+      "progress"
+    ],
+    "hint": "improvement, advance"
+  },
+  {
+    "id": "n3-v-0146",
+    "word": "冗談",
+    "reading": "じょうだん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "joke",
+      "jest",
+      "funny story"
+    ],
+    "hint": "a joke"
+  },
+  {
+    "id": "n3-v-0147",
+    "word": "上等",
+    "reading": "じょうとう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "superior",
+      "first-class",
+      "excellent"
+    ],
+    "hint": "first class, very good"
+  },
+  {
+    "id": "n3-v-0148",
+    "word": "衝突",
+    "reading": "しょうとつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "collision",
+      "crash",
+      "impact",
+      "clash"
+    ],
+    "hint": "collision, conflict"
+  },
+  {
+    "id": "n3-v-0149",
+    "word": "商人",
+    "reading": "しょうにん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "merchant",
+      "trader",
+      "tradesman"
+    ],
+    "hint": "trader, shopkeeper, merchant"
+  },
+  {
+    "id": "n3-v-0150",
+    "word": "承認",
+    "reading": "しょうにん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "recognition",
+      "acknowledgement",
+      "acknowledgment"
+    ],
+    "hint": "recognition, approval"
+  },
+  {
+    "id": "n3-v-0151",
+    "word": "少年",
+    "reading": "しょうねん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "juvenile",
+      "child"
+    ],
+    "hint": "boys, juveniles"
+  },
+  {
+    "id": "n3-v-0152",
+    "word": "商売",
+    "reading": "しょうばい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "trade",
+      "business",
+      "commerce"
+    ],
+    "hint": "trade, business, commerce"
+  },
+  {
+    "id": "n3-v-0153",
+    "word": "消費",
+    "reading": "しょうひ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "consumption",
+      "expenditure",
+      "spending"
+    ],
+    "hint": "consumption, expenditure"
+  },
+  {
+    "id": "n3-v-0154",
+    "word": "商品",
+    "reading": "しょうひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "commodity",
+      "article of commerce",
+      "goods"
+    ],
+    "hint": "commodity, merchandise"
+  },
+  {
+    "id": "n3-v-0155",
+    "word": "賞品",
+    "reading": "しょうひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "prize",
+      "trophy"
+    ],
+    "hint": "prize, trophy"
+  },
+  {
+    "id": "n3-v-0156",
+    "word": "消防",
+    "reading": "しょうぼう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fire fighting",
+      "fire department",
+      "fire brigade"
+    ],
+    "hint": "fire fighting, fire department"
+  },
+  {
+    "id": "n3-v-0157",
+    "word": "情報",
+    "reading": "じょうほう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "information",
+      "news",
+      "report"
+    ],
+    "hint": "information, (military) intelligence"
+  },
+  {
+    "id": "n3-v-0158",
+    "word": "証明",
+    "reading": "しょうめい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "proof",
+      "testimony",
+      "demonstration"
+    ],
+    "hint": "proof, verification"
+  },
+  {
+    "id": "n3-v-0159",
+    "word": "省略",
+    "reading": "しょうりゃく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "abbreviation",
+      "abridgment",
+      "abridgement"
+    ],
+    "hint": "omission, abbreviation, abridgment"
+  },
+  {
+    "id": "n3-v-0160",
+    "word": "女王",
+    "reading": "じょおう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "queen",
+      "female monarch",
+      "female sovereign",
+      "queen consort"
+    ],
+    "hint": "queen"
+  },
+  {
+    "id": "n3-v-0161",
+    "word": "職",
+    "reading": "しょく",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "job",
+      "work",
+      "employment"
+    ],
+    "hint": "employment"
+  },
+  {
+    "id": "n3-v-0162",
+    "word": "職業",
+    "reading": "しょくぎょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "occupation",
+      "profession",
+      "job"
+    ],
+    "hint": "occupation, business"
+  },
+  {
+    "id": "n3-v-0163",
+    "word": "食卓",
+    "reading": "しょくたく",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "dining table"
+    ],
+    "hint": "dining table"
+  },
+  {
+    "id": "n3-v-0164",
+    "word": "食品",
+    "reading": "しょくひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "food",
+      "food products",
+      "foodstuffs"
+    ],
+    "hint": "foodstuff"
+  },
+  {
+    "id": "n3-v-0165",
+    "word": "植物",
+    "reading": "しょくぶつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "plant",
+      "vegetation",
+      "flora"
+    ],
+    "hint": "plant, vegetation"
+  },
+  {
+    "id": "n3-v-0166",
+    "word": "食物",
+    "reading": "しょくもつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "food",
+      "foodstuff"
+    ],
+    "hint": "food, foodstuff"
+  },
+  {
+    "id": "n3-v-0167",
+    "word": "食欲",
+    "reading": "しょくよく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "appetite (for food)"
+    ],
+    "hint": "appetite (for food)"
+  },
+  {
+    "id": "n3-v-0168",
+    "word": "食料",
+    "reading": "しょくりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "food"
+    ],
+    "hint": "food"
+  },
+  {
+    "id": "n3-v-0169",
+    "word": "食糧",
+    "reading": "しょくりょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "food (esp. staple food such as rice or wheat)",
+      "provisions",
+      "rations"
+    ],
+    "hint": "provisions, rations"
+  },
+  {
+    "id": "n3-v-0170",
+    "word": "書斎",
+    "reading": "しょさい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "study",
+      "library",
+      "den"
+    ],
+    "hint": "study, den"
+  },
+  {
+    "id": "n3-v-0171",
+    "word": "女子",
+    "reading": "じょし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "woman",
+      "girl"
+    ],
+    "hint": "woman, girl"
+  },
+  {
+    "id": "n3-v-0172",
+    "word": "助手",
+    "reading": "じょしゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "assistant",
+      "helper"
+    ],
+    "hint": "helper, assistant"
+  },
+  {
+    "id": "n3-v-0173",
+    "word": "徐々に",
+    "reading": "じょじょに",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "gradually",
+      "steadily",
+      "slowly"
+    ],
+    "hint": "slowly, little by little"
+  },
+  {
+    "id": "n3-v-0174",
+    "word": "署名",
+    "reading": "しょめい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "signature",
+      "autograph"
+    ],
+    "hint": "signature"
+  },
+  {
+    "id": "n3-v-0175",
+    "word": "書物",
+    "reading": "しょもつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "book",
+      "volume"
+    ],
+    "hint": "books"
+  },
+  {
+    "id": "n3-v-0176",
+    "word": "女優",
+    "reading": "じょゆう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "actress",
+      "female actor"
+    ],
+    "hint": "actress"
+  },
+  {
+    "id": "n3-v-0177",
+    "word": "処理",
+    "reading": "しょり",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "processing",
+      "dealing with",
+      "treatment"
+    ],
+    "hint": "processing, treatment, disposition"
+  },
+  {
+    "id": "n3-v-0178",
+    "word": "書類",
+    "reading": "しょるい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "document",
+      "papers"
+    ],
+    "hint": "documents, official papers"
+  },
+  {
+    "id": "n3-v-0179",
+    "word": "知らせ",
+    "reading": "しらせ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "news",
+      "word",
+      "tidings"
+    ],
+    "hint": "notice"
+  },
+  {
+    "id": "n3-v-0180",
+    "word": "尻",
+    "reading": "しり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "buttocks",
+      "behind",
+      "rump"
+    ],
+    "hint": "buttocks, bottom"
+  }
+]

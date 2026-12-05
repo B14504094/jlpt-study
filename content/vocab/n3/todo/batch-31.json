@@ -1,0 +1,887 @@
+[
+  {
+    "id": "n3-v-1801",
+    "word": "美人",
+    "reading": "びじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beautiful woman",
+      "(a) beauty",
+      "belle"
+    ],
+    "hint": "beautiful person (woman)"
+  },
+  {
+    "id": "n3-v-1802",
+    "word": "額",
+    "reading": "ひたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "forehead",
+      "brow"
+    ],
+    "hint": "forehead, brow"
+  },
+  {
+    "id": "n3-v-1803",
+    "word": "日付",
+    "reading": "ひづけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "date",
+      "dating"
+    ],
+    "hint": "date, dating"
+  },
+  {
+    "id": "n3-v-1804",
+    "word": "引越し",
+    "reading": "ひっこし",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "moving (dwelling, office, etc.)",
+      "changing residence"
+    ],
+    "hint": "moving, changing residence"
+  },
+  {
+    "id": "n3-v-1805",
+    "word": "必死",
+    "reading": "ひっし",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "frantic",
+      "frenetic",
+      "desperate",
+      "inevitable death"
+    ],
+    "hint": "desperation, frantic, inevitable result"
+  },
+  {
+    "id": "n3-v-1806",
+    "word": "ぴったり",
+    "reading": "ぴったり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "exactly",
+      "precisely"
+    ],
+    "hint": "exactly, neatly, sharp"
+  },
+  {
+    "id": "n3-v-1807",
+    "word": "引っ張る",
+    "reading": "ひっぱる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pull",
+      "to draw",
+      "to pull tight",
+      "to string (lines)"
+    ],
+    "hint": "to pull, to stretch, to drag"
+  },
+  {
+    "id": "n3-v-1808",
+    "word": "否定",
+    "reading": "ひてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "denial",
+      "negation",
+      "repudiation"
+    ],
+    "hint": "negation, denial"
+  },
+  {
+    "id": "n3-v-1809",
+    "word": "ビデオ",
+    "reading": "ビデオ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "video (esp. a televised image)",
+      "videotape",
+      "VHS tape"
+    ],
+    "hint": "video tape; VCR"
+  },
+  {
+    "id": "n3-v-1810",
+    "word": "一言",
+    "reading": "ひとこと",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "single word",
+      "a few words",
+      "brief comment"
+    ],
+    "hint": "one word"
+  },
+  {
+    "id": "n3-v-1811",
+    "word": "人込み",
+    "reading": "ひとごみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crowd of people"
+    ],
+    "hint": "crowd of people"
+  },
+  {
+    "id": "n3-v-1812",
+    "word": "等しい",
+    "reading": "ひとしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "equal",
+      "identical",
+      "the same"
+    ],
+    "hint": "equal"
+  },
+  {
+    "id": "n3-v-1813",
+    "word": "独り",
+    "reading": "ひとり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "being alone",
+      "being by oneself",
+      "being single",
+      "being unmarried"
+    ],
+    "hint": "alone, unmarried"
+  },
+  {
+    "id": "n3-v-1814",
+    "word": "一人一人",
+    "reading": "ひとりひとり",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "each (person)",
+      "individually",
+      "one by one"
+    ],
+    "hint": "one by one, each"
+  },
+  {
+    "id": "n3-v-1815",
+    "word": "批判",
+    "reading": "ひはん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "criticism",
+      "judgement",
+      "judgment"
+    ],
+    "hint": "criticism"
+  },
+  {
+    "id": "n3-v-1816",
+    "word": "批評",
+    "reading": "ひひょう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "criticism",
+      "critique",
+      "review"
+    ],
+    "hint": "criticism, review, commentary"
+  },
+  {
+    "id": "n3-v-1817",
+    "word": "秘密",
+    "reading": "ひみつ",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "secret",
+      "secrecy",
+      "confidentiality"
+    ],
+    "hint": "secret, secrecy"
+  },
+  {
+    "id": "n3-v-1818",
+    "word": "微妙",
+    "reading": "びみょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "subtle",
+      "delicate",
+      "fine"
+    ],
+    "hint": "delicate, subtle"
+  },
+  {
+    "id": "n3-v-1819",
+    "word": "ひも",
+    "reading": "ひも",
+    "alt": [
+      "紐"
+    ],
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "string",
+      "cord"
+    ],
+    "hint": "string, cord"
+  },
+  {
+    "id": "n3-v-1820",
+    "word": "冷やす",
+    "reading": "ひやす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cool",
+      "to chill",
+      "to refrigerate"
+    ],
+    "hint": "to cool, to refrigerate"
+  },
+  {
+    "id": "n3-v-1821",
+    "word": "費用",
+    "reading": "ひよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cost",
+      "expense"
+    ],
+    "hint": "cost, expense"
+  },
+  {
+    "id": "n3-v-1822",
+    "word": "表",
+    "reading": "ひょう",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "table",
+      "chart",
+      "list"
+    ],
+    "hint": "table (e.g., Tab 1), chart, list"
+  },
+  {
+    "id": "n3-v-1823",
+    "word": "秒",
+    "reading": "びょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "second (unit of time)",
+      "arc second"
+    ],
+    "hint": "second (60th min)"
+  },
+  {
+    "id": "n3-v-1824",
+    "word": "評価",
+    "reading": "ひょうか",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "valuation",
+      "appraisal",
+      "evaluation"
+    ],
+    "hint": "assessment, evaluation"
+  },
+  {
+    "id": "n3-v-1825",
+    "word": "表現",
+    "reading": "ひょうげん",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "expression",
+      "representation",
+      "description"
+    ],
+    "hint": "expression, presentation"
+  },
+  {
+    "id": "n3-v-1826",
+    "word": "表情",
+    "reading": "ひょうじょう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "facial expression",
+      "countenance"
+    ],
+    "hint": "facial expression"
+  },
+  {
+    "id": "n3-v-1827",
+    "word": "平等",
+    "reading": "びょうどう",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "equality",
+      "impartiality",
+      "evenness"
+    ],
+    "hint": "equality, impartiality, evenness"
+  },
+  {
+    "id": "n3-v-1828",
+    "word": "評判",
+    "reading": "ひょうばん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "reputation",
+      "(public) estimation",
+      "popularity",
+      "fame"
+    ],
+    "hint": "fame, reputation"
+  },
+  {
+    "id": "n3-v-1829",
+    "word": "表面",
+    "reading": "ひょうめん",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "surface",
+      "face"
+    ],
+    "hint": "surface, outside, face"
+  },
+  {
+    "id": "n3-v-1830",
+    "word": "広がる",
+    "reading": "ひろがる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to spread (out)",
+      "to extend",
+      "to stretch"
+    ],
+    "hint": "to spread (out), to extend, to stretch, to reach to, to get around"
+  },
+  {
+    "id": "n3-v-1831",
+    "word": "広げる",
+    "reading": "ひろげる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to spread",
+      "to extend",
+      "to expand"
+    ],
+    "hint": "to spread, to extend, to expand, to enlarge"
+  },
+  {
+    "id": "n3-v-1832",
+    "word": "広める",
+    "reading": "ひろめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to spread",
+      "to propagate",
+      "to popularize",
+      "to broaden"
+    ],
+    "hint": "to broaden, to propagate"
+  },
+  {
+    "id": "n3-v-1833",
+    "word": "品",
+    "reading": "ひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "elegance",
+      "grace",
+      "refinement"
+    ],
+    "hint": "goods; taste, elegance"
+  },
+  {
+    "id": "n3-v-1834",
+    "word": "瓶",
+    "reading": "びん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bottle",
+      "jar",
+      "decanter"
+    ],
+    "hint": "bottle"
+  },
+  {
+    "id": "n3-v-1835",
+    "word": "便",
+    "reading": "びん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "flight (e.g. airline flight)",
+      "trip (e.g. train trip)",
+      "sailing (e.g. ferry voyage)"
+    ],
+    "hint": "way, means; flight"
+  },
+  {
+    "id": "n3-v-1836",
+    "word": "ピン",
+    "reading": "ピン",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pin (e.g. hairpin, safety pin)",
+      "(bowling) pin"
+    ],
+    "hint": "pin"
+  },
+  {
+    "id": "n3-v-1837",
+    "word": "不",
+    "reading": "ふ",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "un-",
+      "non-"
+    ],
+    "hint": "un(~), non(~), negative prefix"
+  },
+  {
+    "id": "n3-v-1838",
+    "word": "不",
+    "reading": "ぶ",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "un-",
+      "non-"
+    ],
+    "hint": "un(~), non(~), negative prefix"
+  },
+  {
+    "id": "n3-v-1839",
+    "word": "無",
+    "reading": "ぶ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nothing",
+      "naught",
+      "nought"
+    ],
+    "hint": "nothing, naught, nil, zero"
+  },
+  {
+    "id": "n3-v-1840",
+    "word": "分",
+    "reading": "ぶ",
+    "pos": [
+      "num"
+    ],
+    "en": [
+      "one-tenth",
+      "one percent (one-tenth of a wari)",
+      "3 mm (one-tenth of a sun)"
+    ],
+    "hint": "dividing, part"
+  },
+  {
+    "id": "n3-v-1841",
+    "word": "不安",
+    "reading": "ふあん",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "anxiety",
+      "uneasiness",
+      "worry"
+    ],
+    "hint": "anxiety, uneasiness"
+  },
+  {
+    "id": "n3-v-1842",
+    "word": "風景",
+    "reading": "ふうけい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "scenery",
+      "scene",
+      "landscape"
+    ],
+    "hint": "scenery"
+  },
+  {
+    "id": "n3-v-1843",
+    "word": "夫婦",
+    "reading": "ふうふ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "married couple",
+      "husband and wife",
+      "man and wife"
+    ],
+    "hint": "married couple, husband and wife"
+  },
+  {
+    "id": "n3-v-1844",
+    "word": "笛",
+    "reading": "ふえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "flute",
+      "fife",
+      "pipe",
+      "whistle"
+    ],
+    "hint": "flute, whistle"
+  },
+  {
+    "id": "n3-v-1845",
+    "word": "不可",
+    "reading": "ふか",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no",
+      "suf"
+    ],
+    "en": [
+      "wrong",
+      "bad",
+      "improper"
+    ],
+    "hint": "wrong, bad, impossible"
+  },
+  {
+    "id": "n3-v-1846",
+    "word": "深まる",
+    "reading": "ふかまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to deepen",
+      "to heighten",
+      "to intensify"
+    ],
+    "hint": "to deepen"
+  },
+  {
+    "id": "n3-v-1847",
+    "word": "武器",
+    "reading": "ぶき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "weapon",
+      "arms",
+      "ordnance"
+    ],
+    "hint": "weapon, arms"
+  },
+  {
+    "id": "n3-v-1848",
+    "word": "拭く",
+    "reading": "ふく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to wipe",
+      "to dry"
+    ],
+    "hint": "to wipe, to dry"
+  },
+  {
+    "id": "n3-v-1849",
+    "word": "服装",
+    "reading": "ふくそう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "attire",
+      "dress",
+      "clothes"
+    ],
+    "hint": "clothes, attire"
+  },
+  {
+    "id": "n3-v-1850",
+    "word": "含む",
+    "reading": "ふくむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to contain",
+      "to comprise",
+      "to have"
+    ],
+    "hint": "to contain, to include"
+  },
+  {
+    "id": "n3-v-1851",
+    "word": "含める",
+    "reading": "ふくめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to include (in a group or scope)",
+      "to include (a nuance)",
+      "to put in (an implication)"
+    ],
+    "hint": "to include"
+  },
+  {
+    "id": "n3-v-1852",
+    "word": "袋",
+    "reading": "ふくろ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bag",
+      "sack",
+      "pouch"
+    ],
+    "hint": "bag, sack"
+  },
+  {
+    "id": "n3-v-1853",
+    "word": "不幸",
+    "reading": "ふこう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "unhappiness",
+      "sorrow",
+      "misfortune"
+    ],
+    "hint": "unhappiness, sorrow, misfortune"
+  },
+  {
+    "id": "n3-v-1854",
+    "word": "節",
+    "reading": "ふし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tune",
+      "melody",
+      "node (of a plant stem)",
+      "joint"
+    ],
+    "hint": "tune, tone, knob"
+  },
+  {
+    "id": "n3-v-1855",
+    "word": "無事",
+    "reading": "ぶじ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "safety",
+      "security",
+      "peace"
+    ],
+    "hint": "safety, peace"
+  },
+  {
+    "id": "n3-v-1856",
+    "word": "不思議",
+    "reading": "ふしぎ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "wonderful",
+      "marvelous",
+      "strange"
+    ],
+    "hint": "mystery, curiosity"
+  },
+  {
+    "id": "n3-v-1857",
+    "word": "不自由",
+    "reading": "ふじゆう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na"
+    ],
+    "en": [
+      "discomfort",
+      "inconvenience"
+    ],
+    "hint": "discomfort, disability, inconvenience"
+  },
+  {
+    "id": "n3-v-1858",
+    "word": "夫人",
+    "reading": "ふじん",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "wife",
+      "Mrs",
+      "Madam"
+    ],
+    "hint": "wife, Mrs, madam"
+  },
+  {
+    "id": "n3-v-1859",
+    "word": "婦人",
+    "reading": "ふじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "woman",
+      "lady",
+      "adult female"
+    ],
+    "hint": "woman (same as 女性 (じょせい)、女の人 (おんなのひと))"
+  },
+  {
+    "id": "n3-v-1860",
+    "word": "不正",
+    "reading": "ふせい",
+    "pos": [
+      "n",
+      "adj-na",
+      "adj-no"
+    ],
+    "en": [
+      "injustice",
+      "unfairness",
+      "wrongdoing"
+    ],
+    "hint": "injustice, unfairness"
+  }
+]

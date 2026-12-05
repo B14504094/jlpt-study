@@ -1,0 +1,838 @@
+[
+  {
+    "id": "n2-v-1021",
+    "word": "大木",
+    "reading": "たいぼく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "large tree"
+    ],
+    "hint": "large tree"
+  },
+  {
+    "id": "n2-v-1022",
+    "word": "代名詞",
+    "reading": "だいめいし",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "pronoun"
+    ],
+    "hint": "pronoun"
+  },
+  {
+    "id": "n2-v-1023",
+    "word": "ダイヤグラム",
+    "reading": "ダイヤグラム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diagram"
+    ],
+    "hint": "diagram"
+  },
+  {
+    "id": "n2-v-1024",
+    "word": "ダイヤモンド",
+    "reading": "ダイヤモンド",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "diamond"
+    ],
+    "hint": "diamond"
+  },
+  {
+    "id": "n2-v-1025",
+    "word": "ダイヤル",
+    "reading": "ダイヤル",
+    "pos": [
+      "n",
+      "vs"
+    ],
+    "en": [
+      "dial (e.g. telephone, radio, clock, gauge)"
+    ],
+    "hint": "dial"
+  },
+  {
+    "id": "n2-v-1026",
+    "word": "対立",
+    "reading": "たいりつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-no"
+    ],
+    "en": [
+      "confrontation",
+      "opposition",
+      "antagonism"
+    ],
+    "hint": "confrontation, opposition, antagonism"
+  },
+  {
+    "id": "n2-v-1027",
+    "word": "田植え",
+    "reading": "たうえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rice planting"
+    ],
+    "hint": "rice planting"
+  },
+  {
+    "id": "n2-v-1028",
+    "word": "絶えず",
+    "reading": "たえず",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "constantly",
+      "always",
+      "continually"
+    ],
+    "hint": "constantly"
+  },
+  {
+    "id": "n2-v-1029",
+    "word": "楕円",
+    "reading": "だえん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "ellipse",
+      "oval"
+    ],
+    "hint": "ellipse"
+  },
+  {
+    "id": "n2-v-1030",
+    "word": "耕す",
+    "reading": "たがやす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to till",
+      "to plow",
+      "to plough"
+    ],
+    "hint": "to till, to plow, to cultivate"
+  },
+  {
+    "id": "n2-v-1031",
+    "word": "滝",
+    "reading": "たき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "waterfall"
+    ],
+    "hint": "waterfall"
+  },
+  {
+    "id": "n2-v-1032",
+    "word": "蓄える",
+    "reading": "たくわえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to store",
+      "to save up",
+      "to stock up on"
+    ],
+    "hint": "to save, to store, to lay in stock"
+  },
+  {
+    "id": "n2-v-1033",
+    "word": "竹",
+    "reading": "たけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bamboo (any grass of subfamily Bambusoideae)"
+    ],
+    "hint": "bamboo"
+  },
+  {
+    "id": "n2-v-1034",
+    "word": "ただいま",
+    "reading": "ただいま",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "I'm home!",
+      "I'm back!",
+      "it's me!"
+    ],
+    "hint": "Here I am, I'm home!"
+  },
+  {
+    "id": "n2-v-1035",
+    "word": "ただし",
+    "reading": "ただし",
+    "alt": [
+      "但し"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "en": [
+      "but",
+      "however",
+      "provided that"
+    ],
+    "hint": "but, however, provided that"
+  },
+  {
+    "id": "n2-v-1036",
+    "word": "立ち止まる",
+    "reading": "たちどまる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stop (in one's tracks)",
+      "to come to a stop",
+      "to halt"
+    ],
+    "hint": "to stop, to halt, to stand still"
+  },
+  {
+    "id": "n2-v-1037",
+    "word": "たちまち",
+    "reading": "たちまち",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "suddenly",
+      "all of a sudden",
+      "all at once"
+    ],
+    "hint": "instantly, suddenly, all at once"
+  },
+  {
+    "id": "n2-v-1038",
+    "word": "脱線",
+    "reading": "だっせん",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "derailment",
+      "digression",
+      "deviation"
+    ],
+    "hint": "derailment, digression"
+  },
+  {
+    "id": "n2-v-1039",
+    "word": "妥当",
+    "reading": "だとう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "adj-na"
+    ],
+    "en": [
+      "valid",
+      "proper",
+      "right"
+    ],
+    "hint": "proper, appropriate"
+  },
+  {
+    "id": "n2-v-1040",
+    "word": "例える",
+    "reading": "たとえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to compare (something) to",
+      "to liken",
+      "to speak figuratively"
+    ],
+    "hint": "to compare, to liken"
+  },
+  {
+    "id": "n2-v-1041",
+    "word": "頼もしい",
+    "reading": "たのもしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "reliable",
+      "dependable",
+      "trustworthy",
+      "hopeful"
+    ],
+    "hint": "reliable, promising"
+  },
+  {
+    "id": "n2-v-1042",
+    "word": "ダブル",
+    "reading": "ダブル",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "double",
+      "double bed",
+      "hotel room with a double bed"
+    ],
+    "hint": "double"
+  },
+  {
+    "id": "n2-v-1043",
+    "word": "ダム",
+    "reading": "ダム",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "dam"
+    ],
+    "hint": "dam"
+  },
+  {
+    "id": "n2-v-1044",
+    "word": "溜息",
+    "reading": "ためいき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sigh"
+    ],
+    "hint": "a sigh"
+  },
+  {
+    "id": "n2-v-1045",
+    "word": "ためらう",
+    "reading": "ためらう",
+    "pos": [
+      "v5",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to hesitate to",
+      "to waver",
+      "to be hesitant about"
+    ],
+    "hint": "to be hesitant"
+  },
+  {
+    "id": "n2-v-1046",
+    "word": "だらしない",
+    "reading": "だらしない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "slovenly (appearance, work, etc.)",
+      "sloppy",
+      "untidy"
+    ],
+    "hint": "slovenly, loose, a slut"
+  },
+  {
+    "id": "n2-v-1047",
+    "word": "足る",
+    "reading": "たる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be sufficient",
+      "to be enough"
+    ],
+    "hint": "to be sufficient, to be enough"
+  },
+  {
+    "id": "n2-v-1048",
+    "word": "短〜",
+    "reading": "たん",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "short"
+    ],
+    "hint": "short ~"
+  },
+  {
+    "id": "n2-v-1049",
+    "word": "段階",
+    "reading": "だんかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "level",
+      "rank",
+      "grade"
+    ],
+    "hint": "gradation, grade, stage"
+  },
+  {
+    "id": "n2-v-1050",
+    "word": "短期",
+    "reading": "たんき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "short-term"
+    ],
+    "hint": "short term"
+  },
+  {
+    "id": "n2-v-1051",
+    "word": "炭鉱",
+    "reading": "たんこう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "coal mine",
+      "(coal) pit",
+      "colliery"
+    ],
+    "hint": "coal mine, coal pit"
+  },
+  {
+    "id": "n2-v-1052",
+    "word": "短所",
+    "reading": "たんしょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "defect",
+      "demerit",
+      "weak point"
+    ],
+    "hint": "defect, weak point; disadvantage"
+  },
+  {
+    "id": "n2-v-1053",
+    "word": "たんす",
+    "reading": "たんす",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chest of drawers",
+      "bureau",
+      "cabinet"
+    ],
+    "hint": "chest of drawers"
+  },
+  {
+    "id": "n2-v-1054",
+    "word": "淡水",
+    "reading": "たんすい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "fresh water (i.e. not salt water)"
+    ],
+    "hint": "fresh water"
+  },
+  {
+    "id": "n2-v-1055",
+    "word": "断水",
+    "reading": "だんすい",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "suspension of water supply",
+      "water outage"
+    ],
+    "hint": "water outage"
+  },
+  {
+    "id": "n2-v-1056",
+    "word": "単数",
+    "reading": "たんすう",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "single",
+      "one"
+    ],
+    "hint": "singular (number)"
+  },
+  {
+    "id": "n2-v-1057",
+    "word": "団地",
+    "reading": "だんち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "multi-unit apartments",
+      "apartment complex"
+    ],
+    "hint": "housing complex"
+  },
+  {
+    "id": "n2-v-1058",
+    "word": "断定",
+    "reading": "だんてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "conclusion",
+      "decision",
+      "judgement"
+    ],
+    "hint": "conclusion, decision"
+  },
+  {
+    "id": "n2-v-1059",
+    "word": "短編",
+    "reading": "たんぺん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "short story",
+      "short film",
+      "short poem"
+    ],
+    "hint": "short (e.g., story, film)"
+  },
+  {
+    "id": "n2-v-1060",
+    "word": "田ぼ",
+    "reading": "たんぼ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "rice field",
+      "rice paddy",
+      "paddy field"
+    ],
+    "hint": "paddy field, farm"
+  },
+  {
+    "id": "n2-v-1061",
+    "word": "誓う",
+    "reading": "ちかう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to swear",
+      "to vow",
+      "to take an oath"
+    ],
+    "hint": "to swear, to vow"
+  },
+  {
+    "id": "n2-v-1062",
+    "word": "地下水",
+    "reading": "ちかすい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "groundwater",
+      "underground water"
+    ],
+    "hint": "underground water"
+  },
+  {
+    "id": "n2-v-1063",
+    "word": "近々",
+    "reading": "ちかぢか",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "soon",
+      "before long",
+      "shortly"
+    ],
+    "hint": "soon, before long"
+  },
+  {
+    "id": "n2-v-1064",
+    "word": "近付ける",
+    "reading": "ちかづける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to bring near",
+      "to bring close",
+      "to let go near",
+      "to associate with"
+    ],
+    "hint": "to bring near, to put close, to let come near"
+  },
+  {
+    "id": "n2-v-1065",
+    "word": "近寄る",
+    "reading": "ちかよる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to approach",
+      "to draw near"
+    ],
+    "hint": "to approach, to draw near"
+  },
+  {
+    "id": "n2-v-1066",
+    "word": "力強い",
+    "reading": "ちからづよい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "powerful",
+      "strong",
+      "forceful"
+    ],
+    "hint": "powerful, strong, vigorous"
+  },
+  {
+    "id": "n2-v-1067",
+    "word": "ちぎる",
+    "reading": "ちぎる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pick (e.g. fruit)",
+      "to pluck",
+      "to tear off"
+    ],
+    "hint": "to cut up fine, to pick (fruit)"
+  },
+  {
+    "id": "n2-v-1068",
+    "word": "地質",
+    "reading": "ちしつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "geological features"
+    ],
+    "hint": "geological features"
+  },
+  {
+    "id": "n2-v-1069",
+    "word": "知人",
+    "reading": "ちじん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "friend",
+      "acquaintance"
+    ],
+    "hint": "friend, acquaintance"
+  },
+  {
+    "id": "n2-v-1070",
+    "word": "地帯",
+    "reading": "ちたい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "zone",
+      "area",
+      "belt"
+    ],
+    "hint": "area, zone"
+  },
+  {
+    "id": "n2-v-1071",
+    "word": "縮む",
+    "reading": "ちぢむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to shrink",
+      "to contract",
+      "to diminish (in size)"
+    ],
+    "hint": "to shrink, to be contracted"
+  },
+  {
+    "id": "n2-v-1072",
+    "word": "縮める",
+    "reading": "ちぢめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to shorten",
+      "to reduce",
+      "to condense"
+    ],
+    "hint": "to shorten, to reduce, to shrink"
+  },
+  {
+    "id": "n2-v-1073",
+    "word": "縮れる",
+    "reading": "ちぢれる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to be wavy",
+      "to be curled",
+      "to be frizzled"
+    ],
+    "hint": "to be wavy, to be curled"
+  },
+  {
+    "id": "n2-v-1074",
+    "word": "チップ",
+    "reading": "チップ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "tip",
+      "gratuity"
+    ],
+    "hint": "gratuity, tip; chip"
+  },
+  {
+    "id": "n2-v-1075",
+    "word": "地点",
+    "reading": "ちてん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spot",
+      "point",
+      "place"
+    ],
+    "hint": "site, point on a map"
+  },
+  {
+    "id": "n2-v-1076",
+    "word": "地名",
+    "reading": "ちめい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "place name",
+      "toponym"
+    ],
+    "hint": "place name"
+  },
+  {
+    "id": "n2-v-1077",
+    "word": "茶色い",
+    "reading": "ちゃいろい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "light brown",
+      "tawny"
+    ],
+    "hint": "brown"
+  },
+  {
+    "id": "n2-v-1078",
+    "word": "着々",
+    "reading": "ちゃくちゃく",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "steadily"
+    ],
+    "hint": "steadily"
+  },
+  {
+    "id": "n2-v-1079",
+    "word": "中間",
+    "reading": "ちゅうかん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "middle",
+      "midway",
+      "halfway"
+    ],
+    "hint": "middle, midway, interim"
+  },
+  {
+    "id": "n2-v-1080",
+    "word": "中旬",
+    "reading": "ちゅうじゅん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "middle ten days of a month",
+      "11th to 20th day of a month"
+    ],
+    "hint": "second third of a month"
+  }
+]

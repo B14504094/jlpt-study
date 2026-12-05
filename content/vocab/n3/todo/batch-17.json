@@ -1,0 +1,876 @@
+[
+  {
+    "id": "n3-v-0961",
+    "word": "幸い",
+    "reading": "さいわい",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "luckily",
+      "fortunately"
+    ],
+    "hint": "fortunately; luckily"
+  },
+  {
+    "id": "n3-v-0962",
+    "word": "サイン",
+    "reading": "サイン",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "autograph",
+      "signature",
+      "sign",
+      "signal"
+    ],
+    "hint": "autograph; sign; sine"
+  },
+  {
+    "id": "n3-v-0963",
+    "word": "境",
+    "reading": "さかい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "border",
+      "boundary",
+      "psychological state",
+      "mental state"
+    ],
+    "hint": "border, boundary, mental state"
+  },
+  {
+    "id": "n3-v-0964",
+    "word": "逆らう",
+    "reading": "さからう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to go against",
+      "to oppose",
+      "to disobey"
+    ],
+    "hint": "to go against, to oppose, to disobey"
+  },
+  {
+    "id": "n3-v-0965",
+    "word": "盛り",
+    "reading": "さかり",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "height (e.g. of summer)",
+      "peak (e.g. of cherry blossom season)",
+      "(in) season"
+    ],
+    "hint": "helping, serving"
+  },
+  {
+    "id": "n3-v-0966",
+    "word": "作業",
+    "reading": "さぎょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "work",
+      "operation",
+      "task"
+    ],
+    "hint": "work, operation, manufacturing"
+  },
+  {
+    "id": "n3-v-0967",
+    "word": "裂く",
+    "reading": "さく",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to tear",
+      "to rip up"
+    ],
+    "hint": "to tear, to split"
+  },
+  {
+    "id": "n3-v-0968",
+    "word": "昨",
+    "reading": "さく",
+    "pos": [
+      "pref"
+    ],
+    "en": [
+      "last (year)",
+      "yesterday"
+    ],
+    "hint": "last (year), yesterday"
+  },
+  {
+    "id": "n3-v-0969",
+    "word": "作品",
+    "reading": "さくひん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "work (e.g. book, film, painting, composition)",
+      "piece",
+      "production"
+    ],
+    "hint": "work, opus, production"
+  },
+  {
+    "id": "n3-v-0970",
+    "word": "作物",
+    "reading": "さくもつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "crop",
+      "crops",
+      "(agricultural) produce"
+    ],
+    "hint": "produce (e.g., agricultural), crops"
+  },
+  {
+    "id": "n3-v-0971",
+    "word": "桜",
+    "reading": "さくら",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "cherry tree",
+      "cherry blossom",
+      "sakura"
+    ],
+    "hint": "cherry blossom, cherry tree"
+  },
+  {
+    "id": "n3-v-0972",
+    "word": "酒",
+    "reading": "さけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "alcohol",
+      "sake"
+    ],
+    "hint": "alcohol, sake"
+  },
+  {
+    "id": "n3-v-0973",
+    "word": "叫ぶ",
+    "reading": "さけぶ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to shout",
+      "to cry (out)",
+      "to scream"
+    ],
+    "hint": "to shout, to cry"
+  },
+  {
+    "id": "n3-v-0974",
+    "word": "避ける",
+    "reading": "さける",
+    "pos": [
+      "v1",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "to ward off",
+      "to avert"
+    ],
+    "hint": "to avoid (physical contact); to ward off, to avert"
+  },
+  {
+    "id": "n3-v-0975",
+    "word": "支える",
+    "reading": "ささえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to support",
+      "to prop",
+      "to sustain"
+    ],
+    "hint": "support, hold, sustain"
+  },
+  {
+    "id": "n3-v-0976",
+    "word": "刺さる",
+    "reading": "ささる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to stick into (of something with a sharp point)",
+      "to prick",
+      "to pierce"
+    ],
+    "hint": "to stick, to be stuck"
+  },
+  {
+    "id": "n3-v-0977",
+    "word": "刺す",
+    "reading": "さす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pierce",
+      "to stab",
+      "to prick",
+      "to sting"
+    ],
+    "hint": "to sting, to bite (e.g., bug), to prick, to stab"
+  },
+  {
+    "id": "n3-v-0978",
+    "word": "指す",
+    "reading": "さす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to point",
+      "to identify",
+      "to indicate"
+    ],
+    "hint": "to point,"
+  },
+  {
+    "id": "n3-v-0979",
+    "word": "挿す",
+    "reading": "さす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to insert",
+      "to put in"
+    ],
+    "hint": "to insert, to put in, to graft"
+  },
+  {
+    "id": "n3-v-0980",
+    "word": "さす",
+    "reading": "さす",
+    "alt": [
+      "注す"
+    ],
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pour",
+      "to add (liquid)",
+      "to serve (drinks)"
+    ],
+    "hint": "to pour (drink), to serve (drinks)"
+  },
+  {
+    "id": "n3-v-0981",
+    "word": "射す",
+    "reading": "さす",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to shine"
+    ],
+    "hint": "to shine, to strike"
+  },
+  {
+    "id": "n3-v-0982",
+    "word": "座席",
+    "reading": "ざせき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seat (esp. in public places or places with assigned seating)",
+      "seating"
+    ],
+    "hint": "seat"
+  },
+  {
+    "id": "n3-v-0983",
+    "word": "誘う",
+    "reading": "さそう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to invite",
+      "to ask (someone to do)",
+      "to call (for)",
+      "to tempt"
+    ],
+    "hint": "to invite (someone to do something with you); to tempt, to lure"
+  },
+  {
+    "id": "n3-v-0984",
+    "word": "札",
+    "reading": "さつ",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "banknote",
+      "bill",
+      "note"
+    ],
+    "hint": "bill, note"
+  },
+  {
+    "id": "n3-v-0985",
+    "word": "作家",
+    "reading": "さっか",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "author",
+      "writer",
+      "novelist"
+    ],
+    "hint": "author, writer, novelist"
+  },
+  {
+    "id": "n3-v-0986",
+    "word": "作曲",
+    "reading": "さっきょく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "composition (of music)",
+      "setting",
+      "writing music"
+    ],
+    "hint": "composition (of music)"
+  },
+  {
+    "id": "n3-v-0987",
+    "word": "ざっと",
+    "reading": "ざっと",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "roughly",
+      "approximately",
+      "round about"
+    ],
+    "hint": "roughly, in round numbers"
+  },
+  {
+    "id": "n3-v-0988",
+    "word": "さっぱり",
+    "reading": "さっぱり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "feeling refreshed",
+      "feeling relieved"
+    ],
+    "hint": "feeling refreshed, neat"
+  },
+  {
+    "id": "n3-v-0989",
+    "word": "さて",
+    "reading": "さて",
+    "pos": [
+      "conj",
+      "int"
+    ],
+    "en": [
+      "well",
+      "now",
+      "then"
+    ],
+    "hint": "well; now (typically used when switching to a new, usually more important topic)"
+  },
+  {
+    "id": "n3-v-0990",
+    "word": "砂漠",
+    "reading": "さばく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "desert"
+    ],
+    "hint": "desert"
+  },
+  {
+    "id": "n3-v-0991",
+    "word": "差別",
+    "reading": "さべつ",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "distinction",
+      "differentiation",
+      "discrimination"
+    ],
+    "hint": "discrimination, differentiation"
+  },
+  {
+    "id": "n3-v-0992",
+    "word": "ママ",
+    "reading": "ママ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "mom",
+      "mommy",
+      "mum"
+    ],
+    "hint": "Mama"
+  },
+  {
+    "id": "n3-v-0993",
+    "word": "豆",
+    "reading": "まめ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "legume (esp. edible legumes or their seeds, e.g. beans, peas, pulses)",
+      "bean",
+      "pea"
+    ],
+    "hint": "beans, peas"
+  },
+  {
+    "id": "n3-v-0994",
+    "word": "守る",
+    "reading": "まもる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to keep (i.e. a promise)",
+      "to abide (by the rules)",
+      "to observe"
+    ],
+    "hint": "to protect; to abide (by the rules)"
+  },
+  {
+    "id": "n3-v-0995",
+    "word": "迷う",
+    "reading": "まよう",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to waver",
+      "to hesitate",
+      "to vacillate"
+    ],
+    "hint": "to be puzzled, to be perplexed, to lose one's way"
+  },
+  {
+    "id": "n3-v-0996",
+    "word": "丸",
+    "reading": "まる",
+    "pos": [
+      "n",
+      "pref"
+    ],
+    "en": [
+      "circle",
+      "entirety",
+      "whole"
+    ],
+    "hint": "circle, full (month)"
+  },
+  {
+    "id": "n3-v-0997",
+    "word": "円",
+    "reading": "まる",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "circle"
+    ],
+    "hint": "circle"
+  },
+  {
+    "id": "n3-v-0998",
+    "word": "まるで",
+    "reading": "まるで",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "as if",
+      "as though",
+      "just like"
+    ],
+    "hint": "just like"
+  },
+  {
+    "id": "n3-v-0999",
+    "word": "万一",
+    "reading": "まんいち",
+    "pos": [
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "(if) by some chance",
+      "by some possibility",
+      "in the unlikely event that"
+    ],
+    "hint": "by some chance, if by any chance"
+  },
+  {
+    "id": "n3-v-1000",
+    "word": "満足",
+    "reading": "まんぞく",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt",
+      "adj-na"
+    ],
+    "en": [
+      "satisfaction",
+      "contentment",
+      "gratification"
+    ],
+    "hint": "satisfaction"
+  },
+  {
+    "id": "n3-v-1001",
+    "word": "身",
+    "reading": "み",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "main part",
+      "meat (as opposed to bone, skin, etc.)",
+      "wood (as opposed to bark)"
+    ],
+    "hint": "body, main part"
+  },
+  {
+    "id": "n3-v-1002",
+    "word": "実",
+    "reading": "み",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "fruit",
+      "nut",
+      "seed"
+    ],
+    "hint": "fruit, seed, good result"
+  },
+  {
+    "id": "n3-v-1003",
+    "word": "見送り",
+    "reading": "みおくり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "seeing (someone) off",
+      "send-off"
+    ],
+    "hint": "seeing one off"
+  },
+  {
+    "id": "n3-v-1004",
+    "word": "味方",
+    "reading": "みかた",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "friend",
+      "ally",
+      "supporter"
+    ],
+    "hint": "ally, supporter"
+  },
+  {
+    "id": "n3-v-1005",
+    "word": "見事",
+    "reading": "みごと",
+    "pos": [
+      "adj-na",
+      "adv"
+    ],
+    "en": [
+      "splendid",
+      "magnificent",
+      "excellent"
+    ],
+    "hint": "splendid, magnificent"
+  },
+  {
+    "id": "n3-v-1006",
+    "word": "ミス",
+    "reading": "ミス",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "mistake",
+      "error",
+      "blunder"
+    ],
+    "hint": "miss (mistake, error, failure), Miss"
+  },
+  {
+    "id": "n3-v-1007",
+    "word": "満ちる",
+    "reading": "みちる",
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "en": [
+      "to fill",
+      "to become full (of)",
+      "to be filled (with)"
+    ],
+    "hint": "to be full, to mature"
+  },
+  {
+    "id": "n3-v-1008",
+    "word": "密",
+    "reading": "みつ",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "dense",
+      "thick",
+      "crowded",
+      "close (relationship)"
+    ],
+    "hint": "thick, close"
+  },
+  {
+    "id": "n3-v-1009",
+    "word": "認める",
+    "reading": "みとめる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to recognize",
+      "to recognise",
+      "to observe"
+    ],
+    "hint": "to recognize, to notice; to approve"
+  },
+  {
+    "id": "n3-v-1010",
+    "word": "見舞い",
+    "reading": "みまい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "visit (to someone affected by illness or misfortune)",
+      "call",
+      "inquiry (about someone's health)"
+    ],
+    "hint": "expression of sympathy, expression of concern"
+  },
+  {
+    "id": "n3-v-1011",
+    "word": "土産",
+    "reading": "みやげ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "local specialty or souvenir bought as a gift while travelling"
+    ],
+    "hint": "souvenir"
+  },
+  {
+    "id": "n3-v-1012",
+    "word": "都",
+    "reading": "みやこ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "capital (of music, fashion, etc.)",
+      "city (e.g. of light)"
+    ],
+    "hint": "city; capital"
+  },
+  {
+    "id": "n3-v-1013",
+    "word": "妙",
+    "reading": "みょう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "strange",
+      "weird",
+      "odd"
+    ],
+    "hint": "strange, unusual"
+  },
+  {
+    "id": "n3-v-1014",
+    "word": "明後日",
+    "reading": "みょうごにち",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "day after tomorrow"
+    ],
+    "hint": "day after tomorrow"
+  },
+  {
+    "id": "n3-v-1015",
+    "word": "未来",
+    "reading": "みらい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(distant) future"
+    ],
+    "hint": "future (life tense)"
+  },
+  {
+    "id": "n3-v-1016",
+    "word": "魅力",
+    "reading": "みりょく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "charm",
+      "fascination",
+      "glamour"
+    ],
+    "hint": "charm, fascination, appeal"
+  },
+  {
+    "id": "n3-v-1017",
+    "word": "診る",
+    "reading": "みる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to examine (medically)",
+      "to have a look at",
+      "to check (a patient's pulse)"
+    ],
+    "hint": "to examine (a patient)"
+  },
+  {
+    "id": "n3-v-1018",
+    "word": "ミルク",
+    "reading": "ミルク",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "milk",
+      "infant formula",
+      "formula"
+    ],
+    "hint": "milk"
+  },
+  {
+    "id": "n3-v-1019",
+    "word": "無",
+    "reading": "む",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "nothing",
+      "naught",
+      "nought"
+    ],
+    "hint": "nothing, naught, zero"
+  },
+  {
+    "id": "n3-v-1020",
+    "word": "向かい",
+    "reading": "むかい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "facing",
+      "opposite",
+      "across the street"
+    ],
+    "hint": "facing, opposite, across"
+  }
+]

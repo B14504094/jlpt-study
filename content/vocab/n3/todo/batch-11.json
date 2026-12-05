@@ -1,0 +1,858 @@
+[
+  {
+    "id": "n3-v-0601",
+    "word": "家事",
+    "reading": "かじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "family affairs",
+      "household matters"
+    ],
+    "hint": "household matters; housework (same as 家の仕事 (いえのしごと))"
+  },
+  {
+    "id": "n3-v-0602",
+    "word": "賢い",
+    "reading": "かしこい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "wise",
+      "clever",
+      "smart"
+    ],
+    "hint": "wise, clever, smart"
+  },
+  {
+    "id": "n3-v-0603",
+    "word": "歌手",
+    "reading": "かしゅ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "singer"
+    ],
+    "hint": "singer"
+  },
+  {
+    "id": "n3-v-0604",
+    "word": "数",
+    "reading": "かず",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "number",
+      "amount"
+    ],
+    "hint": "number, figure, amount"
+  },
+  {
+    "id": "n3-v-0605",
+    "word": "稼ぐ",
+    "reading": "かせぐ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to earn (income)",
+      "to make (money)"
+    ],
+    "hint": "to earn income, to labor"
+  },
+  {
+    "id": "n3-v-0606",
+    "word": "数える",
+    "reading": "かぞえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to count",
+      "to enumerate",
+      "to count as",
+      "to include among"
+    ],
+    "hint": "to count"
+  },
+  {
+    "id": "n3-v-0607",
+    "word": "型",
+    "reading": "かた",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "type",
+      "style",
+      "model",
+      "mold"
+    ],
+    "hint": "mold, model, style"
+  },
+  {
+    "id": "n3-v-0608",
+    "word": "肩",
+    "reading": "かた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shoulder",
+      "shoulder (road, terrain)"
+    ],
+    "hint": "shoulder"
+  },
+  {
+    "id": "n3-v-0609",
+    "word": "堅い",
+    "reading": "かたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "hard",
+      "solid",
+      "tough"
+    ],
+    "hint": "hard, firm, solid"
+  },
+  {
+    "id": "n3-v-0610",
+    "word": "硬い",
+    "reading": "かたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "hard",
+      "solid",
+      "tough"
+    ],
+    "hint": "hard, firm, solid"
+  },
+  {
+    "id": "n3-v-0611",
+    "word": "方々",
+    "reading": "かたがた",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "people",
+      "(all) persons",
+      "everyone"
+    ],
+    "hint": "persons"
+  },
+  {
+    "id": "n3-v-0612",
+    "word": "片付く",
+    "reading": "かたづく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be put in order",
+      "to be put to rights"
+    ],
+    "hint": "to put in order, to solve"
+  },
+  {
+    "id": "n3-v-0613",
+    "word": "刀",
+    "reading": "かたな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "sword (esp. Japanese single-edged)",
+      "katana"
+    ],
+    "hint": "sword, saber"
+  },
+  {
+    "id": "n3-v-0614",
+    "word": "語る",
+    "reading": "かたる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to talk about",
+      "to speak of",
+      "to tell"
+    ],
+    "hint": "to talk, to tell, to recite"
+  },
+  {
+    "id": "n3-v-0615",
+    "word": "勝ち",
+    "reading": "かち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "win",
+      "victory"
+    ],
+    "hint": "win, victory"
+  },
+  {
+    "id": "n3-v-0616",
+    "word": "価値",
+    "reading": "かち",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "value",
+      "worth",
+      "merit"
+    ],
+    "hint": "value, worth, merit"
+  },
+  {
+    "id": "n3-v-0617",
+    "word": "がっかり",
+    "reading": "がっかり",
+    "pos": [
+      "vs",
+      "adv"
+    ],
+    "en": [
+      "to be disappointed",
+      "to be dejected",
+      "to be downhearted"
+    ],
+    "hint": "feel disappointed, be dejected, lose heart"
+  },
+  {
+    "id": "n3-v-0618",
+    "word": "活気",
+    "reading": "かっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "energy",
+      "vigour",
+      "vigor"
+    ],
+    "hint": "vigor; liveliness; vitality; energy"
+  },
+  {
+    "id": "n3-v-0619",
+    "word": "楽器",
+    "reading": "がっき",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "musical instrument"
+    ],
+    "hint": "musical instrument"
+  },
+  {
+    "id": "n3-v-0620",
+    "word": "学期",
+    "reading": "がっき",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "school term",
+      "semester"
+    ],
+    "hint": "term (school)"
+  },
+  {
+    "id": "n3-v-0621",
+    "word": "活動",
+    "reading": "かつどう",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "activity (of a person, organization, animal, volcano, etc.)",
+      "action",
+      "operation"
+    ],
+    "hint": "action, activity"
+  },
+  {
+    "id": "n3-v-0622",
+    "word": "活躍",
+    "reading": "かつやく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "activity (esp. energetic or successful)",
+      "great efforts",
+      "active participation"
+    ],
+    "hint": "activity"
+  },
+  {
+    "id": "n3-v-0623",
+    "word": "活用",
+    "reading": "かつよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "practical use",
+      "application",
+      "making good use of"
+    ],
+    "hint": "conjugation; practical use"
+  },
+  {
+    "id": "n3-v-0624",
+    "word": "仮定",
+    "reading": "かてい",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "assumption",
+      "supposition",
+      "hypothesis"
+    ],
+    "hint": "assumption, supposition, hypothesis"
+  },
+  {
+    "id": "n3-v-0625",
+    "word": "過程",
+    "reading": "かてい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "process",
+      "course",
+      "mechanism"
+    ],
+    "hint": "process"
+  },
+  {
+    "id": "n3-v-0626",
+    "word": "課程",
+    "reading": "かてい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "course",
+      "curriculum"
+    ],
+    "hint": "course, curriculum"
+  },
+  {
+    "id": "n3-v-0627",
+    "word": "悲しむ",
+    "reading": "かなしむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to be sad",
+      "to mourn for",
+      "to regret"
+    ],
+    "hint": "to be sad, to mourn for, to regret"
+  },
+  {
+    "id": "n3-v-0628",
+    "word": "必ずしも",
+    "reading": "かならずしも",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "(not) always",
+      "(not) necessarily",
+      "(not) entirely"
+    ],
+    "hint": "(not) always, (not) necessarily"
+  },
+  {
+    "id": "n3-v-0629",
+    "word": "かなり",
+    "reading": "かなり",
+    "pos": [
+      "adj-na",
+      "adj-no",
+      "adv"
+    ],
+    "en": [
+      "considerably",
+      "fairly",
+      "quite"
+    ],
+    "hint": "considerably, fairly, quite"
+  },
+  {
+    "id": "n3-v-0630",
+    "word": "金",
+    "reading": "かね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "money",
+      "metal"
+    ],
+    "hint": "gold, metal; money"
+  },
+  {
+    "id": "n3-v-0631",
+    "word": "鐘",
+    "reading": "かね",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "bell (often a large hanging bell)",
+      "chime"
+    ],
+    "hint": "bell, chime"
+  },
+  {
+    "id": "n3-v-0632",
+    "word": "可能",
+    "reading": "かのう",
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "possible",
+      "potential",
+      "practicable"
+    ],
+    "hint": "possible, practicable, feasible"
+  },
+  {
+    "id": "n3-v-0633",
+    "word": "株",
+    "reading": "かぶ",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "stock",
+      "share",
+      "stump"
+    ],
+    "hint": "stock; stump (of tree)"
+  },
+  {
+    "id": "n3-v-0634",
+    "word": "我慢",
+    "reading": "がまん",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "endurance",
+      "patience",
+      "perseverance"
+    ],
+    "hint": "patience, endurance, perseverance"
+  },
+  {
+    "id": "n3-v-0635",
+    "word": "上",
+    "reading": "かみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "beginning",
+      "first"
+    ],
+    "hint": "first volume; superior quality; governmental"
+  },
+  {
+    "id": "n3-v-0636",
+    "word": "神",
+    "reading": "かみ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "god",
+      "deity",
+      "divinity"
+    ],
+    "hint": "god"
+  },
+  {
+    "id": "n3-v-0637",
+    "word": "雷",
+    "reading": "かみなり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lightning",
+      "thunder",
+      "thunderbolt",
+      "god of thunder"
+    ],
+    "hint": "thunder"
+  },
+  {
+    "id": "n3-v-0638",
+    "word": "髪の毛",
+    "reading": "かみのけ",
+    "pos": [
+      "n",
+      "exp"
+    ],
+    "en": [
+      "hair (on the head)",
+      "(a) hair"
+    ],
+    "hint": "hair (head)"
+  },
+  {
+    "id": "n3-v-0639",
+    "word": "科目",
+    "reading": "かもく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "(school) subject",
+      "curriculum",
+      "course"
+    ],
+    "hint": "(school) subject, curriculum, course"
+  },
+  {
+    "id": "n3-v-0640",
+    "word": "かもしれない",
+    "reading": "かもしれない",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "may",
+      "might",
+      "perhaps"
+    ],
+    "hint": "maybe, perhaps"
+  },
+  {
+    "id": "n3-v-0641",
+    "word": "かゆい",
+    "reading": "かゆい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "itchy"
+    ],
+    "hint": "itchy, itching"
+  },
+  {
+    "id": "n3-v-0642",
+    "word": "歌謡",
+    "reading": "かよう",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "song",
+      "ballad"
+    ],
+    "hint": "song, ballad"
+  },
+  {
+    "id": "n3-v-0643",
+    "word": "空",
+    "reading": "から",
+    "pos": [
+      "n",
+      "adj-no",
+      "pref"
+    ],
+    "en": [
+      "emptiness",
+      "being empty",
+      "not carrying anything",
+      "unburdened"
+    ],
+    "hint": "empty"
+  },
+  {
+    "id": "n3-v-0644",
+    "word": "殻",
+    "reading": "から",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "shell",
+      "husk",
+      "hull"
+    ],
+    "hint": "shell, husk, hull"
+  },
+  {
+    "id": "n3-v-0645",
+    "word": "柄",
+    "reading": "がら",
+    "pos": [
+      "n",
+      "suf"
+    ],
+    "en": [
+      "pattern",
+      "design",
+      "body build",
+      "figure"
+    ],
+    "hint": "pattern; build; character"
+  },
+  {
+    "id": "n3-v-0646",
+    "word": "刈る",
+    "reading": "かる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to cut (grass, hair, etc.)",
+      "to mow",
+      "to clip"
+    ],
+    "hint": "to cut (hair), to mow (grass), to harvest"
+  },
+  {
+    "id": "n3-v-0647",
+    "word": "河",
+    "reading": "かわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "river",
+      "stream"
+    ],
+    "hint": "river, stream"
+  },
+  {
+    "id": "n3-v-0648",
+    "word": "皮",
+    "reading": "かわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "skin",
+      "hide",
+      "pelt"
+    ],
+    "hint": "skin, hide, leather"
+  },
+  {
+    "id": "n3-v-0649",
+    "word": "革",
+    "reading": "かわ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "leather"
+    ],
+    "hint": "leather"
+  },
+  {
+    "id": "n3-v-0650",
+    "word": "かわいそう",
+    "reading": "かわいそう",
+    "alt": [
+      "可愛そう"
+    ],
+    "pos": [
+      "n",
+      "adj-na"
+    ],
+    "en": [
+      "poor",
+      "pitiable",
+      "pathetic"
+    ],
+    "hint": "poor, pitiable, pathetic"
+  },
+  {
+    "id": "n3-v-0651",
+    "word": "可愛らしい",
+    "reading": "かわいらしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "lovely",
+      "sweet",
+      "pretty"
+    ],
+    "hint": "lovely, sweet"
+  },
+  {
+    "id": "n3-v-0652",
+    "word": "乾かす",
+    "reading": "かわかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to dry (clothes, etc.)",
+      "to desiccate"
+    ],
+    "hint": "to dry"
+  },
+  {
+    "id": "n3-v-0653",
+    "word": "渇く",
+    "reading": "かわく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be thirsty",
+      "to feel thirsty"
+    ],
+    "hint": "to be thirsty"
+  },
+  {
+    "id": "n3-v-0654",
+    "word": "代る",
+    "reading": "かわる",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to take the place of",
+      "to substitute for",
+      "to take over for",
+      "to be exchanged"
+    ],
+    "hint": "to take the place of, to relieve, to be substituted for"
+  },
+  {
+    "id": "n3-v-0655",
+    "word": "缶",
+    "reading": "かん",
+    "pos": [
+      "n",
+      "ctr"
+    ],
+    "en": [
+      "can",
+      "tin"
+    ],
+    "hint": "can, tin"
+  },
+  {
+    "id": "n3-v-0656",
+    "word": "勘",
+    "reading": "かん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "perception",
+      "intuition",
+      "the sixth sense"
+    ],
+    "hint": "perception, intuition, the sixth sense"
+  },
+  {
+    "id": "n3-v-0657",
+    "word": "考え",
+    "reading": "かんがえ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "thinking",
+      "thought",
+      "view"
+    ],
+    "hint": "thinking, thought, ideas"
+  },
+  {
+    "id": "n3-v-0658",
+    "word": "感覚",
+    "reading": "かんかく",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "sense",
+      "sensation",
+      "feeling"
+    ],
+    "hint": "sense, sensation"
+  },
+  {
+    "id": "n3-v-0659",
+    "word": "間隔",
+    "reading": "かんかく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "space",
+      "interval"
+    ],
+    "hint": "space, interval, SPC"
+  },
+  {
+    "id": "n3-v-0660",
+    "word": "観客",
+    "reading": "かんきゃく",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "spectator",
+      "audience"
+    ],
+    "hint": "audience, spectator(s)"
+  }
+]

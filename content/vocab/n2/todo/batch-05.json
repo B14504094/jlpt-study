@@ -1,0 +1,839 @@
+[
+  {
+    "id": "n2-v-0241",
+    "word": "遠足",
+    "reading": "えんそく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "school trip",
+      "field trip",
+      "excursion"
+    ],
+    "hint": "trip, hike, picnic"
+  },
+  {
+    "id": "n2-v-0242",
+    "word": "延長",
+    "reading": "えんちょう",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "extension",
+      "elongation",
+      "prolongation"
+    ],
+    "hint": "extension, prolongation"
+  },
+  {
+    "id": "n2-v-0243",
+    "word": "煙突",
+    "reading": "えんとつ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "chimney",
+      "smokestack",
+      "funnel (of a ship)"
+    ],
+    "hint": "chimney"
+  },
+  {
+    "id": "n2-v-0244",
+    "word": "オーケストラ",
+    "reading": "オーケストラ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "orchestra"
+    ],
+    "hint": "orchestra"
+  },
+  {
+    "id": "n2-v-0245",
+    "word": "オートメーション",
+    "reading": "オートメーション",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "automation"
+    ],
+    "hint": "automation"
+  },
+  {
+    "id": "n2-v-0246",
+    "word": "追いかける",
+    "reading": "おいかける",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to chase",
+      "to run after",
+      "to pursue"
+    ],
+    "hint": "to chase or run after someone"
+  },
+  {
+    "id": "n2-v-0247",
+    "word": "追い越す",
+    "reading": "おいこす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to pass (e.g. car)",
+      "to overtake",
+      "to surpass",
+      "to outstrip"
+    ],
+    "hint": "to pass (e.g., car), to outdistance, to outstrip"
+  },
+  {
+    "id": "n2-v-0248",
+    "word": "オイル",
+    "reading": "オイル",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "oil",
+      "petroleum",
+      "lubricant"
+    ],
+    "hint": "oil"
+  },
+  {
+    "id": "n2-v-0249",
+    "word": "王女",
+    "reading": "おうじょ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "princess"
+    ],
+    "hint": "princess"
+  },
+  {
+    "id": "n2-v-0250",
+    "word": "応ずる",
+    "reading": "おうずる",
+    "pos": [
+      "vi"
+    ],
+    "en": [
+      "to answer",
+      "to respond",
+      "to meet"
+    ],
+    "hint": "to respond, to comply with"
+  },
+  {
+    "id": "n2-v-0251",
+    "word": "応接",
+    "reading": "おうせつ",
+    "pos": [
+      "n",
+      "vs",
+      "vi",
+      "vt"
+    ],
+    "en": [
+      "reception (e.g. of visitors)",
+      "dealing with"
+    ],
+    "hint": "reception"
+  },
+  {
+    "id": "n2-v-0252",
+    "word": "応対",
+    "reading": "おうたい",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "dealing with (people, customers, complaints, etc.)",
+      "receiving (callers, visitors, etc.)",
+      "attending to"
+    ],
+    "hint": "receiving, dealing with"
+  },
+  {
+    "id": "n2-v-0253",
+    "word": "往復",
+    "reading": "おうふく",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "making a round trip",
+      "going and returning",
+      "coming and going",
+      "round-trip ticket"
+    ],
+    "hint": "(col) round trip, coming and going, return ticket"
+  },
+  {
+    "id": "n2-v-0254",
+    "word": "欧米",
+    "reading": "おうべい",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "Europe and the United States",
+      "Europe and America",
+      "the West"
+    ],
+    "hint": "Europe and America, the West"
+  },
+  {
+    "id": "n2-v-0255",
+    "word": "応用",
+    "reading": "おうよう",
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "(practical) application",
+      "putting to practical use"
+    ],
+    "hint": "application, put to practical use"
+  },
+  {
+    "id": "n2-v-0256",
+    "word": "おおざっぱ",
+    "reading": "おおざっぱ",
+    "pos": [
+      "adj-na"
+    ],
+    "en": [
+      "rough (estimate, summary, etc.)",
+      "broad",
+      "general"
+    ],
+    "hint": "rough (not precise), broad, sketchy"
+  },
+  {
+    "id": "n2-v-0257",
+    "word": "大通り",
+    "reading": "おおどおり",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "main street",
+      "avenue",
+      "boulevard"
+    ],
+    "hint": "main street"
+  },
+  {
+    "id": "n2-v-0258",
+    "word": "おおよそ",
+    "reading": "おおよそ",
+    "alt": [
+      "大凡"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "about",
+      "roughly",
+      "approximately"
+    ],
+    "hint": "about, approximately"
+  },
+  {
+    "id": "n2-v-0259",
+    "word": "お帰り",
+    "reading": "おかえり",
+    "pos": [
+      "n",
+      "int"
+    ],
+    "en": [
+      "return",
+      "welcome home"
+    ],
+    "hint": "return, welcome"
+  },
+  {
+    "id": "n2-v-0260",
+    "word": "おかけください",
+    "reading": "おかけください",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "please sit down",
+      "please have a seat"
+    ],
+    "hint": "please sit down"
+  },
+  {
+    "id": "n2-v-0261",
+    "word": "おかげさまで",
+    "reading": "おかげさまで",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "thankfully",
+      "fortunately",
+      "luckily",
+      "thanks to your (his, their, everyone's, etc.) kindness"
+    ],
+    "hint": "Thanks to god, thanks to you"
+  },
+  {
+    "id": "n2-v-0262",
+    "word": "おかず",
+    "reading": "おかず",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "small dish (usu. one of several accompanying rice)",
+      "side dish"
+    ],
+    "hint": "side dish, accompaniment for rice dishes"
+  },
+  {
+    "id": "n2-v-0263",
+    "word": "おかまいなく",
+    "reading": "おかまいなく",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "please don't fuss over me",
+      "don't go to any trouble",
+      "don't bother"
+    ],
+    "hint": "please don't fuss over me"
+  },
+  {
+    "id": "n2-v-0264",
+    "word": "拝む",
+    "reading": "おがむ",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to assume the posture of praying",
+      "to press the palms and fingers of both hands together",
+      "to do reverence (e.g. before a statue of the Buddha)"
+    ],
+    "hint": "to worship, to pray"
+  },
+  {
+    "id": "n2-v-0265",
+    "word": "おかわり",
+    "reading": "おかわり",
+    "alt": [
+      "お代わり"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ],
+    "en": [
+      "another helping",
+      "second helping",
+      "seconds"
+    ],
+    "hint": "second helping, another cup"
+  },
+  {
+    "id": "n2-v-0266",
+    "word": "補う",
+    "reading": "おぎなう",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to supplement",
+      "to make up for",
+      "to compensate for"
+    ],
+    "hint": "to compensate for"
+  },
+  {
+    "id": "n2-v-0267",
+    "word": "お気の毒に",
+    "reading": "おきのどくに",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "my sympathies",
+      "that's too bad",
+      "my condolences"
+    ],
+    "hint": "I'm sorry to hear that…"
+  },
+  {
+    "id": "n2-v-0268",
+    "word": "屋外",
+    "reading": "おくがい",
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "en": [
+      "outdoors",
+      "outside"
+    ],
+    "hint": "outdoors"
+  },
+  {
+    "id": "n2-v-0269",
+    "word": "送り仮名",
+    "reading": "おくりがな",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "kana written after a kanji to complete the full (usually kun) reading of the word",
+      "declensional kana ending"
+    ],
+    "hint": "part of word written in kana"
+  },
+  {
+    "id": "n2-v-0270",
+    "word": "お元気で",
+    "reading": "おげんきで",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "take care",
+      "all the best (when parting)"
+    ],
+    "hint": "Take care'"
+  },
+  {
+    "id": "n2-v-0271",
+    "word": "怠る",
+    "reading": "おこたる",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to neglect",
+      "to be negligent in",
+      "to be neglectful of"
+    ],
+    "hint": "to neglect, to fail"
+  },
+  {
+    "id": "n2-v-0272",
+    "word": "押さえる",
+    "reading": "おさえる",
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "en": [
+      "to cover (esp. a part of one's body with one's hand)",
+      "to clutch (a body part in pain)",
+      "to press (a body part)"
+    ],
+    "hint": "to pin down, to hold down, to press down, to hold in place, to hold steady to cover (esp. a part of one's body with one's hand), to clutch (a body part in pain), to press (a body part) to get a hold of, to obtain, to seize, to catch, to arrest"
+  },
+  {
+    "id": "n2-v-0273",
+    "word": "お先に",
+    "reading": "おさきに",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "pardon me for leaving (before you)"
+    ],
+    "hint": "before, after you"
+  },
+  {
+    "id": "n2-v-0274",
+    "word": "伯父",
+    "reading": "おじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "uncle"
+    ],
+    "hint": "(humble) uncle (older than one's parent)"
+  },
+  {
+    "id": "n2-v-0275",
+    "word": "叔父",
+    "reading": "おじ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "uncle"
+    ],
+    "hint": "uncle (younger than one's parent)"
+  },
+  {
+    "id": "n2-v-0276",
+    "word": "惜しい",
+    "reading": "おしい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "regrettable",
+      "disappointing",
+      "unfortunate"
+    ],
+    "hint": "regrettable, disappointing"
+  },
+  {
+    "id": "n2-v-0277",
+    "word": "お邪魔します",
+    "reading": "おじゃまします",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "please excuse the intrusion",
+      "I'm coming in"
+    ],
+    "hint": "Excuse me for disturbing you"
+  },
+  {
+    "id": "n2-v-0278",
+    "word": "お世話になりました",
+    "reading": "おせわになりました",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "thank you for all your help",
+      "I have been in your care"
+    ],
+    "hint": "I've been in your care"
+  },
+  {
+    "id": "n2-v-0279",
+    "word": "お大事に",
+    "reading": "おだいじに",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "take care of yourself",
+      "get well soon"
+    ],
+    "hint": "Take care of yourself, Take care!, Get well soon"
+  },
+  {
+    "id": "n2-v-0280",
+    "word": "落着く",
+    "reading": "おちつく",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to calm down",
+      "to settle down",
+      "to die down"
+    ],
+    "hint": "to calm down, to settle down"
+  },
+  {
+    "id": "n2-v-0281",
+    "word": "お出掛け",
+    "reading": "おでかけ",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "outing",
+      "trip"
+    ],
+    "hint": "outing"
+  },
+  {
+    "id": "n2-v-0282",
+    "word": "お手伝いさん",
+    "reading": "おてつだいさん",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "maid"
+    ],
+    "hint": "maid"
+  },
+  {
+    "id": "n2-v-0283",
+    "word": "脅かす",
+    "reading": "おどかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to threaten",
+      "to menace",
+      "to intimidate"
+    ],
+    "hint": "to threaten, to coerce"
+  },
+  {
+    "id": "n2-v-0284",
+    "word": "落し物",
+    "reading": "おとしもの",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "lost property",
+      "something dropped and left behind"
+    ],
+    "hint": "lost property"
+  },
+  {
+    "id": "n2-v-0285",
+    "word": "驚かす",
+    "reading": "おどろかす",
+    "pos": [
+      "v5",
+      "vt"
+    ],
+    "en": [
+      "to surprise",
+      "to frighten",
+      "to create a stir"
+    ],
+    "hint": "to surprise, to frighten"
+  },
+  {
+    "id": "n2-v-0286",
+    "word": "お願いします",
+    "reading": "おねがいします",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "please"
+    ],
+    "hint": "Please (lit., I request)"
+  },
+  {
+    "id": "n2-v-0287",
+    "word": "各々",
+    "reading": "おのおの",
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "en": [
+      "each"
+    ],
+    "hint": "each, every, either"
+  },
+  {
+    "id": "n2-v-0288",
+    "word": "伯母",
+    "reading": "おば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aunt"
+    ],
+    "hint": "(humble) aunt (older than one's parent)"
+  },
+  {
+    "id": "n2-v-0289",
+    "word": "叔母",
+    "reading": "おば",
+    "pos": [
+      "n"
+    ],
+    "en": [
+      "aunt"
+    ],
+    "hint": "aunt (younger than one's parent)"
+  },
+  {
+    "id": "n2-v-0290",
+    "word": "おはよう",
+    "reading": "おはよう",
+    "pos": [
+      "int"
+    ],
+    "en": [
+      "good morning"
+    ],
+    "hint": "(abbr.) Good morning"
+  },
+  {
+    "id": "n2-v-0291",
+    "word": "お参り",
+    "reading": "おまいり",
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ],
+    "en": [
+      "visit (to a shrine, grave, etc.)",
+      "worship"
+    ],
+    "hint": "worship, shrine visit"
+  },
+  {
+    "id": "n2-v-0292",
+    "word": "お待たせしました",
+    "reading": "おまたせしました",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "thank you for waiting",
+      "sorry to have kept you waiting"
+    ],
+    "hint": "Sorry to have kept you waiting"
+  },
+  {
+    "id": "n2-v-0293",
+    "word": "お待ちください",
+    "reading": "おまちください",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "please wait a moment"
+    ],
+    "hint": "Please wait a moment"
+  },
+  {
+    "id": "n2-v-0294",
+    "word": "おまちどおさま",
+    "reading": "おまちどおさま",
+    "pos": [
+      "exp"
+    ],
+    "en": [
+      "I'm sorry to have kept you waiting"
+    ],
+    "hint": "Sorry to have kept you waiting"
+  },
+  {
+    "id": "n2-v-0295",
+    "word": "おめでたい",
+    "reading": "おめでたい",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "(matter) for congratulations",
+      "worthy of celebration",
+      "happy (occasion, ending, etc.)"
+    ],
+    "hint": "happy event, matter for congratulation"
+  },
+  {
+    "id": "n2-v-0296",
+    "word": "思い掛けない",
+    "reading": "おもいがけない",
+    "pos": [
+      "adj-i"
+    ],
+    "en": [
+      "unexpected",
+      "contrary to expectations",
+      "by chance"
+    ],
+    "hint": "unexpected, casual"
+  },
+  {
+    "id": "n2-v-0297",
+    "word": "思い切り",
+    "reading": "おもいきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "to one's heart's content",
+      "as much as one wants",
+      "as hard as one can"
+    ],
+    "hint": "with all one's strength (heart), resignation, resolution"
+  },
+  {
+    "id": "n2-v-0298",
+    "word": "思い込む",
+    "reading": "おもいこむ",
+    "pos": [
+      "v5",
+      "vi"
+    ],
+    "en": [
+      "to be convinced (that)",
+      "to be under the impression (that)",
+      "to feel sure (that)"
+    ],
+    "hint": "to be under impression that, to be convinced that"
+  },
+  {
+    "id": "n2-v-0299",
+    "word": "思いっ切り",
+    "reading": "おもいっきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "to one's heart's content",
+      "as much as one wants",
+      "as hard as one can"
+    ],
+    "hint": "very, much, fully"
+  },
+  {
+    "id": "n2-v-0300",
+    "word": "思いっきり",
+    "reading": "おもいっきり",
+    "pos": [
+      "adv"
+    ],
+    "en": [
+      "to one's heart's content",
+      "as much as one wants",
+      "as hard as one can"
+    ],
+    "hint": "to the best of one's ability"
+  }
+]
