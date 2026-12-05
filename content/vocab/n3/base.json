@@ -15836,19 +15836,6 @@
     "jmdictId": "1216250"
   },
   {
-    "id": "n3-v-0997",
-    "word": "円",
-    "reading": "まる",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "circle"
-    ],
-    "hint": "circle",
-    "jmdictId": "1216250"
-  },
-  {
     "id": "n3-v-0998",
     "word": "まるで",
     "reading": "まるで",
@@ -16816,20 +16803,6 @@
     "id": "n3-v-1059",
     "word": "文字",
     "reading": "もじ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "letter (of an alphabet)",
-      "character"
-    ],
-    "hint": "letter (of alphabet), character",
-    "jmdictId": "1505390"
-  },
-  {
-    "id": "n3-v-1060",
-    "word": "文字",
-    "reading": "もんじ",
     "pos": [
       "n"
     ],
@@ -18139,11 +18112,14 @@
     "word": "より",
     "reading": "より",
     "pos": [
-      "n"
+      "adv",
+      "prt"
     ],
     "en": [
-      "twist",
-      "ply"
+      "more",
+      "-er (comparison)",
+      "than",
+      "from"
     ],
     "hint": "twist, ply",
     "jmdictId": "1955670"
@@ -19044,7 +19020,7 @@
   },
   {
     "id": "n3-v-1201",
-    "word": "当り",
+    "word": "当たり",
     "reading": "あたり",
     "pos": [
       "n"
@@ -19054,7 +19030,10 @@
       "success"
     ],
     "hint": "hit, success, reaching the mark",
-    "jmdictId": "1448780"
+    "jmdictId": "1448780",
+    "alt": [
+      "当り"
+    ]
   },
   {
     "id": "n3-v-1202",
@@ -22256,10 +22235,7 @@
       "just"
     ],
     "hint": "only, just",
-    "alt": [
-      "唯"
-    ],
-    "jmdictId": "1538900"
+    "jmdictId": "1007230"
   },
   {
     "id": "n3-v-1404",
@@ -23723,7 +23699,7 @@
   },
   {
     "id": "n3-v-1495",
-    "word": "付合う",
+    "word": "付き合う",
     "reading": "つきあう",
     "pos": [
       "v5",
@@ -23736,7 +23712,10 @@
       "to get on with"
     ],
     "hint": "to associate with, to keep company with, to get on with",
-    "jmdictId": "1597790"
+    "jmdictId": "1597790",
+    "alt": [
+      "付合う"
+    ]
   },
   {
     "id": "n3-v-1496",
@@ -24136,7 +24115,7 @@
   },
   {
     "id": "n3-v-1520",
-    "word": "釣",
+    "word": "釣り",
     "reading": "つり",
     "pos": [
       "n"
@@ -24146,7 +24125,10 @@
       "angling"
     ],
     "hint": "fishing",
-    "jmdictId": "1434040"
+    "jmdictId": "1434040",
+    "alt": [
+      "釣"
+    ]
   },
   {
     "id": "n3-v-1521",
@@ -25369,7 +25351,7 @@
   },
   {
     "id": "n3-v-1599",
-    "word": "年寄",
+    "word": "年寄り",
     "reading": "としより",
     "pos": [
       "n",
@@ -25381,7 +25363,10 @@
       "senior citizen"
     ],
     "hint": "old people, the aged",
-    "jmdictId": "1598750"
+    "jmdictId": "1598750",
+    "alt": [
+      "年寄"
+    ]
   },
   {
     "id": "n3-v-1600",
@@ -26451,19 +26436,6 @@
     "jmdictId": "1632320"
   },
   {
-    "id": "n3-v-1669",
-    "word": "日本",
-    "reading": "にっぽん",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "Japan"
-    ],
-    "hint": "Japan",
-    "jmdictId": "1582710"
-  },
-  {
     "id": "n3-v-1670",
     "word": "日本",
     "reading": "にほん",
@@ -26729,19 +26701,6 @@
     ],
     "hint": "year",
     "jmdictId": "1468380"
-  },
-  {
-    "id": "n3-v-1687",
-    "word": "年月",
-    "reading": "ねんげつ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "months and years"
-    ],
-    "hint": "months and years",
-    "jmdictId": "1582870"
   },
   {
     "id": "n3-v-1688",
@@ -27279,20 +27238,6 @@
     ],
     "hint": "ash",
     "jmdictId": "1201860"
-  },
-  {
-    "id": "n3-v-1722",
-    "word": "梅雨",
-    "reading": "ばいう",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "(East Asian) rainy season (in Japan, usu. from early June to mid-July)",
-      "rain during the rainy season"
-    ],
-    "hint": "rainy season",
-    "jmdictId": "1582960"
   },
   {
     "id": "n3-v-1723",
@@ -28577,7 +28522,7 @@
   },
   {
     "id": "n3-v-1804",
-    "word": "引越し",
+    "word": "引っ越し",
     "reading": "ひっこし",
     "pos": [
       "n",
@@ -28590,7 +28535,10 @@
       "changing residence"
     ],
     "hint": "moving, changing residence",
-    "jmdictId": "1601880"
+    "jmdictId": "1601880",
+    "alt": [
+      "引越し"
+    ]
   },
   {
     "id": "n3-v-1805",
@@ -28699,7 +28647,7 @@
   },
   {
     "id": "n3-v-1811",
-    "word": "人込み",
+    "word": "人混み",
     "reading": "ひとごみ",
     "pos": [
       "n"
@@ -28708,7 +28656,10 @@
       "crowd of people"
     ],
     "hint": "crowd of people",
-    "jmdictId": "1367680"
+    "jmdictId": "1367680",
+    "alt": [
+      "人込み"
+    ]
   },
   {
     "id": "n3-v-1812",
@@ -29132,35 +29083,6 @@
     ],
     "hint": "un(~), non(~), negative prefix",
     "jmdictId": "1922780"
-  },
-  {
-    "id": "n3-v-1838",
-    "word": "不",
-    "reading": "ぶ",
-    "pos": [
-      "pref"
-    ],
-    "en": [
-      "un-",
-      "non-"
-    ],
-    "hint": "un(~), non(~), negative prefix",
-    "jmdictId": "2423740"
-  },
-  {
-    "id": "n3-v-1839",
-    "word": "無",
-    "reading": "ぶ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "nothing",
-      "naught",
-      "nought"
-    ],
-    "hint": "nothing, naught, nil, zero",
-    "jmdictId": "1956960"
   },
   {
     "id": "n3-v-1840",
@@ -30690,19 +30612,6 @@
     "jmdictId": "1177070"
   },
   {
-    "id": "n3-v-1935",
-    "word": "頬",
-    "reading": "ほほ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "cheek (of the face)"
-    ],
-    "hint": "cheek (of face)",
-    "jmdictId": "1584160"
-  },
-  {
     "id": "n3-v-1936",
     "word": "頬",
     "reading": "ほお",
@@ -31302,7 +31211,7 @@
   },
   {
     "id": "n3-v-1975",
-    "word": "祭",
+    "word": "祭り",
     "reading": "まつり",
     "pos": [
       "n"
@@ -31313,7 +31222,10 @@
       "matsuri"
     ],
     "hint": "festival, feast",
-    "jmdictId": "1604130"
+    "jmdictId": "1604130",
+    "alt": [
+      "祭"
+    ]
   },
   {
     "id": "n3-v-1976",
@@ -33128,6 +33040,8 @@
       "suf"
     ],
     "en": [
+      "seal",
+      "stamp",
       "size (of paper or books)"
     ],
     "hint": "size (of paper or books)",
@@ -33439,7 +33353,7 @@
   },
   {
     "id": "n3-v-2109",
-    "word": "見掛ける",
+    "word": "見かける",
     "reading": "みかける",
     "pos": [
       "v1",
@@ -33452,7 +33366,10 @@
       "to catch sight of"
     ],
     "hint": "to (happen to see), to notice, to catch sight of",
-    "jmdictId": "1604430"
+    "jmdictId": "1604430",
+    "alt": [
+      "見掛ける"
+    ]
   },
   {
     "id": "n3-v-2110",

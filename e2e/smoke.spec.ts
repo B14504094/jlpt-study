@@ -144,7 +144,9 @@ test('typing a reading in romaji converts to kana and is accepted', async ({ pag
     expect(item, `word on screen: ${word}`).toBeTruthy()
     const input = page.getByTestId('reading-input')
     await input.pressSequentially(toRomaji(item!.reading))
-    await expect(input).toHaveValue(item!.reading)
+    // The IME keeps a final n as typed until the next key; the answer check reads it as ん.
+    const shown = item!.reading.endsWith('ん') ? `${item!.reading.slice(0, -1)}n` : item!.reading
+    await expect(input).toHaveValue(shown)
     await input.press('Enter')
     await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'true')
     return
