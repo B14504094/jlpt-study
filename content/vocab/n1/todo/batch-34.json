@@ -176,22 +176,6 @@
     "hint": "crossroads"
   },
   {
-    "id": "n1-v-1993",
-    "word": "執着",
-    "reading": "しゅうじゃく",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "en": [
-      "attachment",
-      "adhesion",
-      "insistence"
-    ],
-    "hint": "attachment, adhesion, tenacity"
-  },
-  {
     "id": "n1-v-1994",
     "word": "執着",
     "reading": "しゅうちゃく",
@@ -863,15 +847,18 @@
   },
   {
     "id": "n1-v-2039",
-    "word": "フィルタ",
-    "reading": "フィルタ",
+    "word": "フィルター",
+    "reading": "フィルター",
     "pos": [
       "n"
     ],
     "en": [
       "filter"
     ],
-    "hint": "filter"
+    "hint": "filter",
+    "alt": [
+      "フィルタ"
+    ]
   },
   {
     "id": "n1-v-2040",

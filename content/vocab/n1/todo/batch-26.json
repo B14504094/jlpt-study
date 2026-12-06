@@ -544,7 +544,7 @@
     "word": "相対",
     "reading": "そうたい",
     "pos": [
-      "exp"
+      "n"
     ],
     "en": [
       "relative"
@@ -746,7 +746,7 @@
   },
   {
     "id": "n1-v-1551",
-    "word": "損う",
+    "word": "損なう",
     "reading": "そこなう",
     "pos": [
       "v5",
@@ -757,7 +757,10 @@
       "to hurt",
       "to injure"
     ],
-    "hint": "to harm, to hurt"
+    "hint": "to harm, to hurt",
+    "alt": [
+      "損う"
+    ]
   },
   {
     "id": "n1-v-1552",

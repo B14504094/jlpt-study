@@ -1,7 +1,10 @@
 [
   {
     "id": "n1-v-0841",
-    "zh": ["（失望得）垂頭喪氣、洩氣", "突然無力"],
+    "zh": [
+      "（失望得）垂頭喪氣、洩氣",
+      "突然無力"
+    ],
     "ex": {
       "ja": "第一志望の大学に落ちて、彼はがっくりと肩を落とした。",
       "furigana": "{第一|だいいち}{志望|しぼう}の{大学|だいがく}に{落|お}ちて、{彼|かれ}はがっくりと{肩|かた}を{落|お}とした。",
@@ -9,12 +12,16 @@
       "en": "He failed to get into his first-choice university, and his shoulders slumped in disappointment.",
       "zh": "沒考上第一志願的大學，他垂頭喪氣地垂下了肩膀。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0842",
-    "zh": ["合唱"],
+    "zh": [
+      "合唱"
+    ],
     "ex": {
       "ja": "卒業式で、全校生徒が校歌を合唱した。",
       "furigana": "{卒業|そつぎょう}{式|しき}で、{全校|ぜんこう}{生徒|せいと}が{校歌|こうか}を{合唱|がっしょう}した。",
@@ -22,12 +29,18 @@
       "en": "At the graduation ceremony, the whole school sang the school song together.",
       "zh": "在畢業典禮上，全校學生一起合唱校歌。"
     },
-    "tags": ["hobbies", "school"],
+    "tags": [
+      "hobbies",
+      "school"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0843",
-    "zh": ["結實、健壯", "牢固、堅固"],
+    "zh": [
+      "結實、健壯",
+      "牢固、堅固"
+    ],
     "ex": {
       "ja": "祖父はがっしりした体格で、八十歳を過ぎても畑仕事を続けている。",
       "furigana": "{祖父|そふ}はがっしりした{体格|たいかく}で、{八十歳|はちじゅっさい}を{過|す}ぎても{畑|はたけ}{仕事|しごと}を{続|つづ}けている。",
@@ -35,12 +48,18 @@
       "en": "My grandfather has a sturdy build and still works in the fields even past eighty.",
       "zh": "爺爺體格健壯，過了八十歲仍持續下田工作。"
     },
-    "tags": ["describing", "body"],
+    "tags": [
+      "describing",
+      "body"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0844",
-    "zh": ["符合、一致", "吻合"],
+    "zh": [
+      "符合、一致",
+      "吻合"
+    ],
     "ex": {
       "ja": "彼の証言は、防犯カメラの映像と合致している。",
       "furigana": "{彼|かれ}の{証言|しょうげん}は、{防犯|ぼうはん}カメラの{映像|えいぞう}と{合致|がっち}している。",
@@ -48,12 +67,18 @@
       "en": "His testimony matches the security camera footage.",
       "zh": "他的證詞與監視器的畫面吻合。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0845",
-    "zh": ["健壯、結實", "牢牢地、緊緊地", "（做事）精明、牢靠"],
+    "zh": [
+      "健壯、結實",
+      "牢牢地、緊緊地",
+      "（做事）精明、牢靠"
+    ],
     "ex": {
       "ja": "二人の首脳は、がっちりと握手を交わした。",
       "furigana": "{二人|ふたり}の{首脳|しゅのう}は、がっちりと{握手|あくしゅ}を{交|か}わした。",
@@ -61,12 +86,17 @@
       "en": "The two leaders exchanged a firm handshake.",
       "zh": "兩位領袖緊緊地握了手。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0846",
-    "zh": ["曾經、以前", "從前"],
+    "zh": [
+      "曾經、以前",
+      "從前"
+    ],
     "ex": {
       "ja": "この辺りは、かつて大きな港町として栄えていた。",
       "furigana": "この{辺|あた}りは、かつて{大|おお}きな{港町|みなとまち}として{栄|さか}えていた。",
@@ -74,12 +104,18 @@
       "en": "This area once flourished as a large port town.",
       "zh": "這一帶過去曾是繁榮的大港口城鎮。"
     },
-    "tags": ["time"],
+    "tags": [
+      "time"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0847",
-    "zh": ["任意、隨便、擅自", "自私、任性", "（使用的）方便程度、情況"],
+    "zh": [
+      "任意、隨便、擅自",
+      "自私、任性",
+      "（使用的）方便程度、情況"
+    ],
     "ex": {
       "ja": "相談もなしに勝手に話を進められては困る。",
       "furigana": "{相談|そうだん}もなしに{勝手|かって}に{話|はなし}を{進|すす}められては{困|こま}る。",
@@ -87,13 +123,20 @@
       "en": "I can't have you pushing ahead with things on your own without consulting me.",
       "zh": "沒跟我商量就擅自把事情推進下去，我會很困擾。"
     },
-    "tags": ["describing", "people"],
+    "tags": [
+      "describing",
+      "people"
+    ],
     "freq": 1,
     "note": "The hint's 'kitchen' (お勝手) is dated; the example shows the main sense, 勝手に 'as one pleases, without permission'. Everyday word that learners meet before N1; it is not in the N5–N2 lists."
   },
   {
     "id": "n1-v-0848",
-    "zh": ["剪、切", "剪髮", "刪減、刪除"],
+    "zh": [
+      "剪、切",
+      "剪髮",
+      "刪減、刪除"
+    ],
     "ex": {
       "ja": "経費削減のため、今年は社員のボーナスが一部カットされた。",
       "furigana": "{経費|けいひ}{削減|さくげん}のため、{今年|ことし}は{社員|しゃいん}のボーナスが{一部|いちぶ}カットされた。",
@@ -101,12 +144,18 @@
       "en": "To cut costs, part of the employees' bonuses was cut this year.",
       "zh": "為了削減經費，今年員工的獎金被砍了一部分。"
     },
-    "tags": ["work", "daily"],
+    "tags": [
+      "work",
+      "daily"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0849",
-    "zh": ["活潑", "活躍、熱烈"],
+    "zh": [
+      "活潑",
+      "活躍、熱烈"
+    ],
     "ex": {
       "ja": "会議では、若手社員からも活発に意見が出された。",
       "furigana": "{会議|かいぎ}では、{若手|わかて}{社員|しゃいん}からも{活発|かっぱつ}に{意見|いけん}が{出|だ}された。",
@@ -114,12 +163,17 @@
       "en": "At the meeting, even the younger employees actively put forward their views.",
       "zh": "會議上，年輕員工也踴躍發表意見。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0850",
-    "zh": ["合併", "併購"],
+    "zh": [
+      "合併",
+      "併購"
+    ],
     "ex": {
       "ja": "二つの銀行が合併して、国内最大の銀行が誕生した。",
       "furigana": "{二|ふた}つの{銀行|ぎんこう}が{合併|がっぺい}して、{国内|こくない}{最大|さいだい}の{銀行|ぎんこう}が{誕生|たんじょう}した。",
@@ -127,12 +181,18 @@
       "en": "Two banks merged, creating the largest bank in the country.",
       "zh": "兩家銀行合併，誕生了國內最大的銀行。"
     },
-    "tags": ["society", "work"],
+    "tags": [
+      "society",
+      "work"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0851",
-    "zh": ["類別、範疇", "分類"],
+    "zh": [
+      "類別、範疇",
+      "分類"
+    ],
     "ex": {
       "ja": "このサイトでは、商品をカテゴリーごとに検索できる。",
       "furigana": "このサイトでは、{商品|しょうひん}をカテゴリーごとに{検索|けんさく}できる。",
@@ -140,12 +200,18 @@
       "en": "On this site, you can search for products by category.",
       "zh": "在這個網站上可以依類別搜尋商品。"
     },
-    "tags": ["abstract", "technology"],
+    "tags": [
+      "abstract",
+      "technology"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0852",
-    "zh": ["（願望）實現", "如願"],
+    "zh": [
+      "（願望）實現",
+      "如願"
+    ],
     "ex": {
       "ja": "子どものころからの夢が叶い、ついにパイロットになった。",
       "furigana": "{子|こ}どものころからの{夢|ゆめ}が{叶|かな}い、ついにパイロットになった。",
@@ -153,13 +219,18 @@
       "en": "My childhood dream came true, and I finally became a pilot.",
       "zh": "從小的夢想實現了，我終於成為飛行員。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 1,
     "note": "叶 is not a jōyō kanji; newspapers write かなう, though 叶う is common elsewhere."
   },
   {
     "id": "n1-v-0853",
-    "zh": ["實現（願望）", "滿足（要求）"],
+    "zh": [
+      "實現（願望）",
+      "滿足（要求）"
+    ],
     "ex": {
       "ja": "両親の願いを叶えるため、彼は医者を目指した。",
       "furigana": "{両親|りょうしん}の{願|ねが}いを{叶|かな}えるため、{彼|かれ}は{医者|いしゃ}を{目指|めざ}した。",
@@ -167,12 +238,17 @@
       "en": "To fulfill his parents' wish, he set out to become a doctor.",
       "zh": "為了實現父母的心願，他立志成為醫生。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0854",
-    "zh": ["鐵鎚、榔頭", "旱鴨子（不會游泳的人）"],
+    "zh": [
+      "鐵鎚、榔頭",
+      "旱鴨子（不會游泳的人）"
+    ],
     "ex": {
       "ja": "金槌で釘を打っていたら、うっかり指をたたいてしまった。",
       "furigana": "{金槌|かなづち}で{釘|くぎ}を{打|う}っていたら、うっかり{指|ゆび}をたたいてしまった。",
@@ -180,13 +256,18 @@
       "en": "While I was hammering a nail, I accidentally hit my finger.",
       "zh": "我用鐵鎚釘釘子時，不小心敲到了手指。"
     },
-    "tags": ["home"],
+    "tags": [
+      "home"
+    ],
     "freq": 3,
     "note": "槌 is not a jōyō kanji; also written かなづち. Also used for a person who cannot swim (私は金槌だ)."
   },
   {
     "id": "n1-v-0855",
-    "zh": ["比不上、敵不過", "受不了、吃不消"],
+    "zh": [
+      "比不上、敵不過",
+      "受不了、吃不消"
+    ],
     "ex": {
       "ja": "料理の腕では、どうしても母にかなわない。",
       "furigana": "{料理|りょうり}の{腕|うで}では、どうしても{母|はは}にかなわない。",
@@ -194,13 +275,19 @@
       "en": "When it comes to cooking, I just can't measure up to my mother.",
       "zh": "論廚藝，我怎麼也比不上媽媽。"
     },
-    "tags": ["describing", "feelings"],
+    "tags": [
+      "describing",
+      "feelings"
+    ],
     "freq": 2,
     "note": "Negative form of かなう (敵う); related to the N1 grammar point 〜てかなわない (n1-g-100), the 'unbearable' sense."
   },
   {
     "id": "n1-v-0856",
-    "zh": ["加入、參加", "投保（保險）"],
+    "zh": [
+      "加入、參加",
+      "投保（保險）"
+    ],
     "ex": {
       "ja": "万一に備えて、医療保険に加入することにした。",
       "furigana": "{万一|まんいち}に{備|そな}えて、{医療|いりょう}{保険|ほけん}に{加入|かにゅう}することにした。",
@@ -208,12 +295,17 @@
       "en": "Just in case, I decided to take out medical insurance.",
       "zh": "為了以防萬一，我決定投保醫療保險。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0857",
-    "zh": ["以前、早先", "老早、事先"],
+    "zh": [
+      "以前、早先",
+      "老早、事先"
+    ],
     "ex": {
       "ja": "かねてから行きたいと思っていた美術館に、ようやく行くことができた。",
       "furigana": "かねてから{行|い}きたいと{思|おも}っていた{美術館|びじゅつかん}に、ようやく{行|い}くことができた。",
@@ -221,12 +313,18 @@
       "en": "I was finally able to visit an art museum I'd long been wanting to go to.",
       "zh": "我終於去了那間早就想去的美術館。"
     },
-    "tags": ["time"],
+    "tags": [
+      "time"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0858",
-    "zh": ["袒護、庇護", "保護", "（受傷部位）小心護著"],
+    "zh": [
+      "袒護、庇護",
+      "保護",
+      "（受傷部位）小心護著"
+    ],
     "ex": {
       "ja": "弟をかばって、兄は「僕が割りました」と嘘をついた。",
       "furigana": "{弟|おとうと}をかばって、{兄|あに}は「{僕|ぼく}が{割|わ}りました」と{嘘|うそ}をついた。",
@@ -234,12 +332,18 @@
       "en": "To protect his little brother, the older boy lied, saying, \"I'm the one who broke it.\"",
       "zh": "哥哥為了袒護弟弟，撒謊說「是我打破的」。"
     },
-    "tags": ["people", "family"],
+    "tags": [
+      "people",
+      "family"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0859",
-    "zh": ["股份", "股票"],
+    "zh": [
+      "股份",
+      "股票"
+    ],
     "ex": {
       "ja": "その会社は来年、株式を上場する予定だ。",
       "furigana": "その{会社|かいしゃ}は{来年|らいねん}、{株式|かぶしき}を{上場|じょうじょう}する{予定|よてい}だ。",
@@ -247,13 +351,22 @@
       "en": "That company plans to list its shares on the stock exchange next year.",
       "zh": "那家公司預計明年股票上市。"
     },
-    "tags": ["society", "work"],
+    "tags": [
+      "society",
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0860",
-    "zh": ["（皮膚）起疹子、過敏發炎", "受（不良）影響、盲目崇拜"],
-    "en": ["to get a rash (from)", "to be strongly influenced by"],
+    "zh": [
+      "（皮膚）起疹子、過敏發炎",
+      "受（不良）影響、盲目崇拜"
+    ],
+    "en": [
+      "to get a rash (from)",
+      "to be strongly influenced by"
+    ],
     "ex": {
       "ja": "新しい化粧品を使ったら、顔がかぶれてしまった。",
       "furigana": "{新|あたら}しい{化粧品|けしょうひん}を{使|つか}ったら、{顔|かお}がかぶれてしまった。",
@@ -261,13 +374,18 @@
       "en": "I used a new cosmetic and broke out in a rash on my face.",
       "zh": "用了新的化妝品後，臉上起了疹子。"
     },
-    "tags": ["health", "body"],
+    "tags": [
+      "health",
+      "body"
+    ],
     "freq": 3,
     "note": "The glosses only give 'to be strongly influenced'; the skin-rash sense (漆にかぶれる, 肌がかぶれる) is at least as common, and the hint 'to react to' points to it. en was adjusted."
   },
   {
     "id": "n1-v-0861",
-    "zh": ["花粉"],
+    "zh": [
+      "花粉"
+    ],
     "ex": {
       "ja": "毎年春になると、花粉のせいで目がかゆくなる。",
       "furigana": "{毎年|まいとし}{春|はる}になると、{花粉|かふん}のせいで{目|め}がかゆくなる。",
@@ -275,12 +393,18 @@
       "en": "Every spring, pollen makes my eyes itchy.",
       "zh": "每年一到春天，就會因為花粉而眼睛發癢。"
     },
-    "tags": ["health", "nature"],
+    "tags": [
+      "health",
+      "nature"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0862",
-    "zh": ["貨幣", "錢幣"],
+    "zh": [
+      "貨幣",
+      "錢幣"
+    ],
     "ex": {
       "ja": "貨幣が生まれる前は、物と物とを交換して暮らしていた。",
       "furigana": "{貨幣|かへい}が{生|う}まれる{前|まえ}は、{物|もの}と{物|もの}とを{交換|こうかん}して{暮|く}らしていた。",
@@ -288,12 +412,19 @@
       "en": "Before money came into existence, people lived by bartering goods.",
       "zh": "在貨幣出現以前，人們以物易物過生活。"
     },
-    "tags": ["society", "shopping"],
+    "tags": [
+      "society",
+      "shopping"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0863",
-    "zh": ["修建、開設（房屋、店鋪）", "擺出（姿勢）", "準備好、做好架勢"],
+    "zh": [
+      "修建、開設（房屋、店鋪）",
+      "擺出（姿勢）",
+      "準備好、做好架勢"
+    ],
     "ex": {
       "ja": "祖父は、駅前に小さな和菓子の店を構えていた。",
       "furigana": "{祖父|そふ}は、{駅前|えきまえ}に{小|ちい}さな{和菓子|わがし}の{店|みせ}を{構|かま}えていた。",
@@ -301,12 +432,18 @@
       "en": "My grandfather had his own small Japanese sweets shop in front of the station.",
       "zh": "爺爺以前在車站前開了一家小小的日式點心店。"
     },
-    "tags": ["work", "home"],
+    "tags": [
+      "work",
+      "home"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0864",
-    "zh": ["過度密集、擁擠", "（行程）過於緊湊"],
+    "zh": [
+      "過度密集、擁擠",
+      "（行程）過於緊湊"
+    ],
     "ex": {
       "ja": "過密なスケジュールが続き、さすがに疲れがたまってきた。",
       "furigana": "{過密|かみつ}なスケジュールが{続|つづ}き、さすがに{疲|つか}れがたまってきた。",
@@ -314,12 +451,18 @@
       "en": "After a long run of packed schedules, the fatigue is finally catching up with me.",
       "zh": "連續的緊湊行程讓我也開始累積疲勞了。"
     },
-    "tags": ["describing", "society"],
+    "tags": [
+      "describing",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0865",
-    "zh": ["咬斷", "咬破"],
+    "zh": [
+      "咬斷",
+      "咬破"
+    ],
     "ex": {
       "ja": "このステーキは硬くて、なかなか噛み切れない。",
       "furigana": "このステーキは{硬|かた}くて、なかなか{噛|か}み{切|き}れない。",
@@ -327,13 +470,18 @@
       "en": "This steak is so tough I can barely bite through it.",
       "zh": "這塊牛排很硬，怎麼咬都咬不斷。"
     },
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "freq": 3,
     "note": "噛 is not a jōyō kanji; also written かみ切る. Kept the list form in the sentence."
   },
   {
     "id": "n1-v-0866",
-    "zh": ["東山再起、復出", "重返"],
+    "zh": [
+      "東山再起、復出",
+      "重返"
+    ],
     "ex": {
       "ja": "けがで一年間休んでいた選手が、見事にカムバックを果たした。",
       "furigana": "けがで{一年|いちねん}{間|かん}{休|やす}んでいた{選手|せんしゅ}が、{見事|みごと}にカムバックを{果|は}たした。",
@@ -341,12 +489,17 @@
       "en": "The athlete who'd been out for a year with an injury made a splendid comeback.",
       "zh": "因傷休養一年的選手，漂亮地重返賽場。"
     },
-    "tags": ["hobbies"],
+    "tags": [
+      "hobbies"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0867",
-    "zh": ["攝影師", "攝影記者"],
+    "zh": [
+      "攝影師",
+      "攝影記者"
+    ],
     "ex": {
       "ja": "結婚式では、プロのカメラマンに写真を撮ってもらった。",
       "furigana": "{結婚|けっこん}{式|しき}では、プロのカメラマンに{写真|しゃしん}を{撮|と}ってもらった。",
@@ -354,12 +507,18 @@
       "en": "We had a professional photographer take pictures at our wedding.",
       "zh": "婚禮時，我們請了專業攝影師來拍照。"
     },
-    "tags": ["work", "people"],
+    "tags": [
+      "work",
+      "people"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0868",
-    "zh": ["粥", "稀飯"],
+    "zh": [
+      "粥",
+      "稀飯"
+    ],
     "ex": {
       "ja": "熱が下がらない娘のために、卵入りのお粥を作った。",
       "furigana": "{熱|ねつ}が{下|さ}がらない{娘|むすめ}のために、{卵|たまご}{入|い}りのお{粥|かゆ}を{作|つく}った。",
@@ -367,27 +526,39 @@
       "en": "I made rice porridge with egg for my daughter, whose fever wouldn't go down.",
       "zh": "為了一直沒退燒的女兒，我煮了加蛋的稀飯。"
     },
-    "tags": ["food", "health"],
+    "tags": [
+      "food",
+      "health"
+    ],
     "freq": 3,
     "note": "Normally said お粥 / おかゆ; 粥 is not a jōyō kanji."
   },
   {
     "id": "n1-v-0869",
-    "zh": ["體格、體型", "身材"],
+    "zh": [
+      "體格、體型",
+      "身材"
+    ],
     "ex": {
-      "ja": "水泳を続けている彼は、引き締まった体付きをしている。",
-      "furigana": "{水泳|すいえい}を{続|つづ}けている{彼|かれ}は、{引|ひ}き{締|し}まった{体付|からだつ}きをしている。",
-      "target": "体付き",
+      "ja": "水泳を続けている彼は、引き締まった体つきをしている。",
+      "furigana": "{水泳|すいえい}を{続|つづ}けている{彼|かれ}は、{引|ひ}き{締|し}まった{体|からだ}つきをしている。",
+      "target": "体つき",
       "en": "He keeps up his swimming and has a toned physique.",
       "zh": "持續游泳的他，身材很結實。"
     },
-    "tags": ["body", "describing"],
-    "freq": 2,
-    "note": "Usually written 体つき today."
+    "tags": [
+      "body",
+      "describing"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-0870",
-    "zh": ["纏繞、纏住", "牽涉、有關聯", "糾纏、找碴"],
+    "zh": [
+      "纏繞、纏住",
+      "牽涉、有關聯",
+      "糾纏、找碴"
+    ],
     "ex": {
       "ja": "この事件の裏には、多額のお金が絡んでいるらしい。",
       "furigana": "この{事件|じけん}の{裏|うら}には、{多額|たがく}のお{金|かね}が{絡|から}んでいるらしい。",
@@ -395,26 +566,36 @@
       "en": "Apparently a large sum of money is involved behind this case.",
       "zh": "這起事件的背後，似乎牽涉到大筆金錢。"
     },
-    "tags": ["abstract", "society"],
+    "tags": [
+      "abstract",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0871",
-    "zh": ["假如、假設", "暫時、臨時"],
+    "zh": [
+      "假如、假設",
+      "暫時、臨時"
+    ],
     "ex": {
-      "ja": "かりに試験に落ちたとしても、来年また挑戦すればいい。",
-      "furigana": "かりに{試験|しけん}に{落|お}ちたとしても、{来年|らいねん}また{挑戦|ちょうせん}すればいい。",
-      "target": "かりに",
+      "ja": "仮に試験に落ちたとしても、来年また挑戦すればいい。",
+      "furigana": "{仮|かり}に{試験|しけん}に{落|お}ちたとしても、{来年|らいねん}また{挑戦|ちょうせん}すればいい。",
+      "target": "仮に",
       "en": "Even supposing you fail the exam, you can just try again next year.",
       "zh": "就算考試沒考過，明年再挑戰就好了。"
     },
-    "tags": ["basic", "abstract"],
-    "freq": 1,
-    "note": "Usually written 仮に; the list gives only the kana form, so the sentence uses kana."
+    "tags": [
+      "basic",
+      "abstract"
+    ],
+    "freq": 1
   },
   {
     "id": "n1-v-0872",
-    "zh": ["病歷"],
+    "zh": [
+      "病歷"
+    ],
     "ex": {
       "ja": "医師は、パソコンの画面で患者のカルテを確認した。",
       "furigana": "{医師|いし}は、パソコンの{画面|がめん}で{患者|かんじゃ}のカルテを{確認|かくにん}した。",
@@ -422,12 +603,16 @@
       "en": "The doctor checked the patient's medical record on the computer screen.",
       "zh": "醫師在電腦螢幕上確認病人的病歷。"
     },
-    "tags": ["health"],
+    "tags": [
+      "health"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0873",
-    "zh": ["車庫"],
+    "zh": [
+      "車庫"
+    ],
     "ex": {
       "ja": "週末は、自宅のガレージで車の手入れをしている。",
       "furigana": "{週末|しゅうまつ}は、{自宅|じたく}のガレージで{車|くるま}の{手入|てい}れをしている。",
@@ -435,12 +620,17 @@
       "en": "On weekends I look after my car in our garage at home.",
       "zh": "週末我會在自家車庫保養車子。"
     },
-    "tags": ["home", "transport"],
+    "tags": [
+      "home",
+      "transport"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0874",
-    "zh": ["過勞、過度勞累"],
+    "zh": [
+      "過勞、過度勞累"
+    ],
     "ex": {
       "ja": "彼は過労で倒れ、一週間入院することになった。",
       "furigana": "{彼|かれ}は{過労|かろう}で{倒|たお}れ、{一週|いっしゅう}{間|かん}{入院|にゅういん}することになった。",
@@ -448,12 +638,18 @@
       "en": "He collapsed from overwork and ended up in the hospital for a week.",
       "zh": "他因過勞倒下，住院了一個星期。"
     },
-    "tags": ["health", "work"],
+    "tags": [
+      "health",
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0875",
-    "zh": ["好不容易、勉強", "差一點就不…"],
+    "zh": [
+      "好不容易、勉強",
+      "差一點就不…"
+    ],
     "ex": {
       "ja": "全力で走って、かろうじて終電に間に合った。",
       "furigana": "{全力|ぜんりょく}で{走|はし}って、かろうじて{終電|しゅうでん}に{間|ま}に{合|あ}った。",
@@ -461,40 +657,54 @@
       "en": "I ran as fast as I could and only just made the last train.",
       "zh": "我拚命跑，好不容易才趕上末班車。"
     },
-    "tags": ["describing", "time"],
+    "tags": [
+      "describing",
+      "time"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0876",
-    "zh": ["交換、互相（問候、意見等）", "交談"],
+    "zh": [
+      "交換、互相（問候、意見等）",
+      "交談"
+    ],
     "ex": {
-      "ja": "朝、近所の人と挨拶を交すのが日課になっている。",
-      "furigana": "{朝|あさ}、{近所|きんじょ}の{人|ひと}と{挨拶|あいさつ}を{交|かわ}すのが{日課|にっか}になっている。",
-      "target": "交す",
+      "ja": "朝、近所の人と挨拶を交わすのが日課になっている。",
+      "furigana": "{朝|あさ}、{近所|きんじょ}の{人|ひと}と{挨拶|あいさつ}を{交|か}わすのが{日課|にっか}になっている。",
+      "target": "交わす",
       "en": "Exchanging greetings with my neighbors in the morning has become part of my daily routine.",
       "zh": "早上和鄰居互相打招呼，已經成了我每天的習慣。"
     },
-    "tags": ["communication"],
-    "freq": 2,
-    "note": "List spelling 交す is an old variant without わ; the standard spelling is 交わす. Kept the list form in the sentence."
+    "tags": [
+      "communication"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-0877",
-    "zh": ["輪流、交替"],
+    "zh": [
+      "輪流、交替"
+    ],
     "ex": {
-      "ja": "入院中の祖母のもとへ、家族が代る代る見舞いに訪れた。",
-      "furigana": "{入院|にゅういん}{中|ちゅう}の{祖母|そぼ}のもとへ、{家族|かぞく}が{代|かわ}る{代|がわ}る{見舞|みま}いに{訪|おとず}れた。",
-      "target": "代る代る",
+      "ja": "入院中の祖母のもとへ、家族が代わる代わる見舞いに訪れた。",
+      "furigana": "{入院|にゅういん}{中|ちゅう}の{祖母|そぼ}のもとへ、{家族|かぞく}が{代|か}わる{代|が}わる{見舞|みま}いに{訪|おとず}れた。",
+      "target": "代わる代わる",
       "en": "Family members took turns visiting my grandmother in the hospital.",
       "zh": "家人輪流到住院的奶奶那裡探望。"
     },
-    "tags": ["time", "people"],
-    "freq": 3,
-    "note": "Old spelling; today 代わる代わる or kana かわるがわる. Kept the list form in the sentence."
+    "tags": [
+      "time",
+      "people"
+    ],
+    "freq": 3
   },
   {
     "id": "n1-v-0878",
-    "zh": ["簡易、簡便", "簡單"],
+    "zh": [
+      "簡易、簡便",
+      "簡單"
+    ],
     "ex": {
       "ja": "災害時に備えて、簡易トイレを用意しておくと安心だ。",
       "furigana": "{災害|さいがい}{時|じ}に{備|そな}えて、{簡易|かんい}トイレを{用意|ようい}しておくと{安心|あんしん}だ。",
@@ -502,12 +712,17 @@
       "en": "It's reassuring to keep a portable toilet on hand in case of a disaster.",
       "zh": "事先準備好簡易廁所以備災害之需，會比較安心。"
     },
-    "tags": ["describing", "daily"],
+    "tags": [
+      "describing",
+      "daily"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0879",
-    "zh": ["灌溉"],
+    "zh": [
+      "灌溉"
+    ],
     "ex": {
       "ja": "この地域では、川から水を引いて灌漑に利用している。",
       "furigana": "この{地域|ちいき}では、{川|かわ}から{水|みず}を{引|ひ}いて{灌漑|かんがい}に{利用|りよう}している。",
@@ -515,13 +730,18 @@
       "en": "In this region, water is drawn from the river and used for irrigation.",
       "zh": "這個地區從河川引水用於灌溉。"
     },
-    "tags": ["nature", "society"],
+    "tags": [
+      "nature",
+      "society"
+    ],
     "freq": 3,
     "note": "Neither kanji is jōyō; newspapers write かんがい."
   },
   {
     "id": "n1-v-0880",
-    "zh": ["眼科"],
+    "zh": [
+      "眼科"
+    ],
     "ex": {
       "ja": "目の充血がひどいので、眼科で診てもらった。",
       "furigana": "{目|め}の{充血|じゅうけつ}がひどいので、{眼科|がんか}で{診|み}てもらった。",
@@ -529,12 +749,16 @@
       "en": "My eyes were badly bloodshot, so I had them checked at an eye clinic.",
       "zh": "眼睛充血得很嚴重，所以去眼科看了醫生。"
     },
-    "tags": ["health"],
+    "tags": [
+      "health"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0881",
-    "zh": ["眼球"],
+    "zh": [
+      "眼球"
+    ],
     "ex": {
       "ja": "長時間画面を見続けると、眼球が乾燥しやすくなる。",
       "furigana": "{長時間|ちょうじかん}{画面|がめん}を{見|み}{続|つづ}けると、{眼球|がんきゅう}が{乾燥|かんそう}しやすくなる。",
@@ -542,12 +766,17 @@
       "en": "If you keep looking at a screen for a long time, your eyeballs tend to dry out.",
       "zh": "長時間盯著螢幕，眼球容易變得乾燥。"
     },
-    "tags": ["body", "health"],
+    "tags": [
+      "body",
+      "health"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0882",
-    "zh": ["玩具"],
+    "zh": [
+      "玩具"
+    ],
     "ex": {
       "ja": "この博物館には、江戸時代の子どもたちが遊んだ玩具が展示されている。",
       "furigana": "この{博物館|はくぶつかん}には、{江戸|えど}{時代|じだい}の{子|こ}どもたちが{遊|あそ}んだ{玩具|がんぐ}が{展示|てんじ}されている。",
@@ -555,13 +784,18 @@
       "en": "This museum displays toys that children played with in the Edo period.",
       "zh": "這間博物館展示了江戶時代孩子們玩過的玩具。"
     },
-    "tags": ["hobbies", "culture"],
+    "tags": [
+      "hobbies",
+      "culture"
+    ],
     "freq": 3,
     "note": "Formal, written word; the everyday word is おもちゃ (n4-v-0354), which is sometimes also written 玩具."
   },
   {
     "id": "n1-v-0883",
-    "zh": ["簡潔、簡明扼要"],
+    "zh": [
+      "簡潔、簡明扼要"
+    ],
     "ex": {
       "ja": "報告書は、要点をまとめて簡潔に書いてください。",
       "furigana": "{報告|ほうこく}{書|しょ}は、{要点|ようてん}をまとめて{簡潔|かんけつ}に{書|か}いてください。",
@@ -569,12 +803,18 @@
       "en": "Please write the report concisely, summarizing the key points.",
       "zh": "報告請整理重點，寫得簡潔扼要。"
     },
-    "tags": ["describing", "communication"],
+    "tags": [
+      "describing",
+      "communication"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0884",
-    "zh": ["回饋、歸還", "還原（化學）"],
+    "zh": [
+      "回饋、歸還",
+      "還原（化學）"
+    ],
     "ex": {
       "ja": "企業は、得た利益の一部を社会に還元するべきだ。",
       "furigana": "{企業|きぎょう}は、{得|え}た{利益|りえき}の{一部|いちぶ}を{社会|しゃかい}に{還元|かんげん}するべきだ。",
@@ -582,12 +822,18 @@
       "en": "Companies should give back part of their profits to society.",
       "zh": "企業應該把部分獲利回饋給社會。"
     },
-    "tags": ["society", "abstract"],
+    "tags": [
+      "society",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0885",
-    "zh": ["護理、看護", "照顧（病人）"],
+    "zh": [
+      "護理、看護",
+      "照顧（病人）"
+    ],
     "ex": {
       "ja": "彼女は看護の仕事に就いて、もう二十年になる。",
       "furigana": "{彼女|かのじょ}は{看護|かんご}の{仕事|しごと}に{就|つ}いて、もう{二十年|にじゅうねん}になる。",
@@ -595,12 +841,18 @@
       "en": "It's been twenty years since she started working in nursing.",
       "zh": "她從事護理工作已經二十年了。"
     },
-    "tags": ["health", "work"],
+    "tags": [
+      "health",
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0886",
-    "zh": ["漢語詞（源自中文的日語詞彙）", "音讀詞"],
+    "zh": [
+      "漢語詞（源自中文的日語詞彙）",
+      "音讀詞"
+    ],
     "ex": {
       "ja": "日常会話では、漢語より和語のほうが柔らかい印象を与える。",
       "furigana": "{日常|にちじょう}{会話|かいわ}では、{漢語|かんご}より{和語|わご}のほうが{柔|やわ}らかい{印象|いんしょう}を{与|あた}える。",
@@ -608,13 +860,19 @@
       "en": "In everyday conversation, native Japanese words sound softer than Sino-Japanese words.",
       "zh": "在日常對話中，和語詞比漢語詞給人更柔和的印象。"
     },
-    "tags": ["communication", "culture"],
+    "tags": [
+      "communication",
+      "culture"
+    ],
     "freq": 3,
     "note": "False friend for Chinese speakers: not 'the Chinese language' (that is 中国語), but a Sino-Japanese word (on-reading compound) as opposed to 和語 and 外来語."
   },
   {
     "id": "n1-v-0887",
-    "zh": ["頑固、固執", "（病）頑強難治"],
+    "zh": [
+      "頑固、固執",
+      "（病）頑強難治"
+    ],
     "ex": {
       "ja": "祖父は頑固で、一度言い出したら誰の意見も聞かない。",
       "furigana": "{祖父|そふ}は{頑固|がんこ}で、{一度|いちど}{言|い}い{出|だ}したら{誰|だれ}の{意見|いけん}も{聞|き}かない。",
@@ -622,12 +880,18 @@
       "en": "My grandfather is stubborn; once he's said something, he won't listen to anyone.",
       "zh": "爺爺很頑固，一旦說出口就不聽任何人的意見。"
     },
-    "tags": ["describing", "people"],
+    "tags": [
+      "describing",
+      "people"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0888",
-    "zh": ["勸告", "建議"],
+    "zh": [
+      "勸告",
+      "建議"
+    ],
     "ex": {
       "ja": "市は、川の近くに住む住民に避難を勧告した。",
       "furigana": "{市|し}は、{川|かわ}の{近|ちか}くに{住|す}む{住民|じゅうみん}に{避難|ひなん}を{勧告|かんこく}した。",
@@ -635,12 +899,17 @@
       "en": "The city advised residents living near the river to evacuate.",
       "zh": "市政府勸告住在河川附近的居民撤離。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0889",
-    "zh": ["換算", "折合"],
+    "zh": [
+      "換算",
+      "折合"
+    ],
     "ex": {
       "ja": "旅行中は、値段を日本円に換算しながら買い物をした。",
       "furigana": "{旅行|りょこう}{中|ちゅう}は、{値段|ねだん}を{日本|にほん}{円|えん}に{換算|かんさん}しながら{買|か}い{物|もの}をした。",
@@ -648,12 +917,18 @@
       "en": "During my trip, I shopped while converting prices into Japanese yen.",
       "zh": "旅行期間，我一邊把價格換算成日圓一邊購物。"
     },
-    "tags": ["shopping", "numbers"],
+    "tags": [
+      "shopping",
+      "numbers"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0890",
-    "zh": ["監視", "監控"],
+    "zh": [
+      "監視",
+      "監控"
+    ],
     "ex": {
       "ja": "駅の構内では、防犯カメラが二十四時間監視している。",
       "furigana": "{駅|えき}の{構内|こうない}では、{防犯|ぼうはん}カメラが{二十四時間|にじゅうよじかん}{監視|かんし}している。",
@@ -661,12 +936,18 @@
       "en": "Security cameras keep watch around the clock inside the station.",
       "zh": "車站內有監視器二十四小時監控。"
     },
-    "tags": ["society", "technology"],
+    "tags": [
+      "society",
+      "technology"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0891",
-    "zh": ["慣例、習俗", "習慣"],
+    "zh": [
+      "慣例、習俗",
+      "習慣"
+    ],
     "ex": {
       "ja": "お中元やお歳暮を贈る慣習は、若い世代では薄れつつある。",
       "furigana": "お{中元|ちゅうげん}やお{歳暮|せいぼ}を{贈|おく}る{慣習|かんしゅう}は、{若|わか}い{世代|せだい}では{薄|うす}れつつある。",
@@ -674,12 +955,17 @@
       "en": "The custom of sending midsummer and year-end gifts is fading among the younger generation.",
       "zh": "贈送中元節禮和年終禮品的習俗，在年輕世代中逐漸淡薄。"
     },
-    "tags": ["culture", "society"],
+    "tags": [
+      "culture",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0892",
-    "zh": ["觀眾"],
+    "zh": [
+      "觀眾"
+    ],
     "ex": {
       "ja": "決勝戦には五万人の観衆が詰めかけた。",
       "furigana": "{決勝|けっしょう}{戦|せん}には{五万人|ごまんにん}の{観衆|かんしゅう}が{詰|つ}めかけた。",
@@ -687,12 +973,18 @@
       "en": "Fifty thousand spectators packed into the final.",
       "zh": "決賽湧入了五萬名觀眾。"
     },
-    "tags": ["hobbies", "people"],
+    "tags": [
+      "hobbies",
+      "people"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0893",
-    "zh": ["申請書", "報名表"],
+    "zh": [
+      "申請書",
+      "報名表"
+    ],
     "ex": {
       "ja": "大学の入学願書の締め切りは、今週の金曜日だ。",
       "furigana": "{大学|だいがく}の{入学|にゅうがく}{願書|がんしょ}の{締|し}め{切|き}りは、{今週|こんしゅう}の{金曜日|きんようび}だ。",
@@ -700,12 +992,17 @@
       "en": "The deadline for university applications is this Friday.",
       "zh": "大學入學申請書的截止日是這個星期五。"
     },
-    "tags": ["school"],
+    "tags": [
+      "school"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0894",
-    "zh": ["干涉", "干預"],
+    "zh": [
+      "干涉",
+      "干預"
+    ],
     "ex": {
       "ja": "親があまり子どもの交友関係に干渉するのはよくない。",
       "furigana": "{親|おや}があまり{子|こ}どもの{交友|こうゆう}{関係|かんけい}に{干渉|かんしょう}するのはよくない。",
@@ -713,12 +1010,18 @@
       "en": "It isn't good for parents to interfere too much in their children's friendships.",
       "zh": "父母過度干涉孩子的交友關係並不好。"
     },
-    "tags": ["society", "family"],
+    "tags": [
+      "society",
+      "family"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0895",
-    "zh": ["堅固、結實", "（身體）健壯"],
+    "zh": [
+      "堅固、結實",
+      "（身體）健壯"
+    ],
     "ex": {
       "ja": "この机は頑丈な作りで、子どもが乗っても壊れない。",
       "furigana": "この{机|つくえ}は{頑丈|がんじょう}な{作|つく}りで、{子|こ}どもが{乗|の}っても{壊|こわ}れない。",
@@ -726,12 +1029,17 @@
       "en": "This desk is sturdily built and won't break even if a child climbs on it.",
       "zh": "這張桌子做得很堅固，就算小孩爬上去也不會壞。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0896",
-    "zh": ["觸感、手感", "感覺、印象"],
+    "zh": [
+      "觸感、手感",
+      "感覺、印象"
+    ],
     "ex": {
       "ja": "面接の感触は悪くなかったので、結果に期待している。",
       "furigana": "{面接|めんせつ}の{感触|かんしょく}は{悪|わる}くなかったので、{結果|けっか}に{期待|きたい}している。",
@@ -739,12 +1047,17 @@
       "en": "I had a good feeling about the interview, so I'm hopeful about the result.",
       "zh": "面試的感覺還不錯，所以我很期待結果。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0897",
-    "zh": ["關鍵、最重要", "緊要"],
+    "zh": [
+      "關鍵、最重要",
+      "緊要"
+    ],
     "ex": {
       "ja": "準備は万全だったのに、肝心なときに限ってパソコンが動かなくなった。",
       "furigana": "{準備|じゅんび}は{万全|ばんぜん}だったのに、{肝心|かんじん}なときに{限|かぎ}ってパソコンが{動|うご}かなくなった。",
@@ -752,12 +1065,17 @@
       "en": "I was fully prepared, but my computer stopped working at the most crucial moment.",
       "zh": "明明準備萬全，電腦卻偏偏在最關鍵的時候當機了。"
     },
-    "tags": ["describing", "abstract"],
+    "tags": [
+      "describing",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0898",
-    "zh": ["關稅"],
+    "zh": [
+      "關稅"
+    ],
     "ex": {
       "ja": "政府は、輸入される農産物にかける関税を引き下げた。",
       "furigana": "{政府|せいふ}は、{輸入|ゆにゅう}される{農産物|のうさんぶつ}にかける{関税|かんぜい}を{引|ひ}き{下|さ}げた。",
@@ -765,12 +1083,16 @@
       "en": "The government lowered tariffs on imported agricultural products.",
       "zh": "政府調降了進口農產品的關稅。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0899",
-    "zh": ["岩石"],
+    "zh": [
+      "岩石"
+    ],
     "ex": {
       "ja": "探査機が持ち帰った岩石から、水の痕跡が見つかった。",
       "furigana": "{探査|たんさ}{機|き}が{持|も}ち{帰|かえ}った{岩石|がんせき}から、{水|みず}の{痕跡|こんせき}が{見|み}つかった。",
@@ -778,12 +1100,17 @@
       "en": "Traces of water were found in rocks brought back by the space probe.",
       "zh": "從探測器帶回的岩石中，發現了水的痕跡。"
     },
-    "tags": ["nature"],
+    "tags": [
+      "nature"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0900",
-    "zh": ["感染", "傳染"],
+    "zh": [
+      "感染",
+      "傳染"
+    ],
     "ex": {
       "ja": "手洗いやうがいは、ウイルスの感染を防ぐのに効果がある。",
       "furigana": "{手洗|てあら}いやうがいは、ウイルスの{感染|かんせん}を{防|ふせ}ぐのに{効果|こうか}がある。",
@@ -791,7 +1118,9 @@
       "en": "Washing your hands and gargling are effective in preventing viral infection.",
       "zh": "洗手和漱口能有效預防病毒感染。"
     },
-    "tags": ["health"],
+    "tags": [
+      "health"
+    ],
     "freq": 1
   }
 ]

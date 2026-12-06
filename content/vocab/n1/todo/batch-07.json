@@ -159,7 +159,7 @@
   },
   {
     "id": "n1-v-0372",
-    "word": "取扱",
+    "word": "取り扱い",
     "reading": "とりあつかい",
     "pos": [
       "n"
@@ -169,7 +169,11 @@
       "service",
       "handling"
     ],
-    "hint": "treatment, handling, management"
+    "hint": "treatment, handling, management",
+    "alt": [
+      "取扱",
+      "取扱い"
+    ]
   },
   {
     "id": "n1-v-0373",
@@ -424,9 +428,6 @@
     "id": "n1-v-0390",
     "word": "とりわけ",
     "reading": "とりわけ",
-    "alt": [
-      "副"
-    ],
     "pos": [
       "adv"
     ],
@@ -811,7 +812,7 @@
   },
   {
     "id": "n1-v-0417",
-    "word": "情無い",
+    "word": "情けない",
     "reading": "なさけない",
     "pos": [
       "adj-i"
@@ -821,11 +822,14 @@
       "pitiable",
       "shameful"
     ],
-    "hint": "miserable, pitiable, shameful"
+    "hint": "miserable, pitiable, shameful",
+    "alt": [
+      "情無い"
+    ]
   },
   {
     "id": "n1-v-0418",
-    "word": "情深い",
+    "word": "情け深い",
     "reading": "なさけぶかい",
     "pos": [
       "adj-i"
@@ -835,7 +839,10 @@
       "compassionate",
       "charitable"
     ],
-    "hint": "tender-hearted, compassionate"
+    "hint": "tender-hearted, compassionate",
+    "alt": [
+      "情深い"
+    ]
   },
   {
     "id": "n1-v-0419",

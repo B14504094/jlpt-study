@@ -326,7 +326,7 @@
   },
   {
     "id": "n1-v-0683",
-    "word": "〜おごる",
+    "word": "おごる",
     "reading": "おごる",
     "pos": [
       "v5",
@@ -590,7 +590,7 @@
   },
   {
     "id": "n1-v-0701",
-    "word": "落葉",
+    "word": "落ち葉",
     "reading": "おちば",
     "pos": [
       "n"
@@ -600,7 +600,10 @@
       "leaf litter",
       "falling leaves"
     ],
-    "hint": "fallen leaves"
+    "hint": "fallen leaves",
+    "alt": [
+      "落葉"
+    ]
   },
   {
     "id": "n1-v-0702",
@@ -763,7 +766,7 @@
   },
   {
     "id": "n1-v-0713",
-    "word": "怯える",
+    "word": "おびえる",
     "reading": "おびえる",
     "pos": [
       "v1",
@@ -774,7 +777,10 @@
       "to be frightened (of)",
       "to be scared (of)"
     ],
-    "hint": "to become frightened"
+    "hint": "to become frightened",
+    "alt": [
+      "怯える"
+    ]
   },
   {
     "id": "n1-v-0714",

@@ -16,7 +16,7 @@
   },
   {
     "id": "n1-v-2642",
-    "word": "引取る",
+    "word": "引き取る",
     "reading": "ひきとる",
     "pos": [
       "v5",
@@ -27,7 +27,10 @@
       "to take custody of",
       "to adopt"
     ],
-    "hint": "to take back; to adopt; to leave"
+    "hint": "to take back; to adopt; to leave",
+    "alt": [
+      "引取る"
+    ]
   },
   {
     "id": "n1-v-2643",
@@ -174,7 +177,7 @@
   },
   {
     "id": "n1-v-2653",
-    "word": "密か",
+    "word": "ひそか",
     "reading": "ひそか",
     "pos": [
       "adj-na"
@@ -184,7 +187,10 @@
       "private",
       "surreptitious"
     ],
-    "hint": "secret, private, surreptitious"
+    "hint": "secret, private, surreptitious",
+    "alt": [
+      "密か"
+    ]
   },
   {
     "id": "n1-v-2654",
@@ -233,7 +239,7 @@
   },
   {
     "id": "n1-v-2657",
-    "word": "引っ掻く",
+    "word": "引っかく",
     "reading": "ひっかく",
     "pos": [
       "v5",
@@ -243,7 +249,10 @@
       "to scratch",
       "to claw"
     ],
-    "hint": "to scratch"
+    "hint": "to scratch",
+    "alt": [
+      "引っ掻く"
+    ]
   },
   {
     "id": "n1-v-2658",
@@ -444,7 +453,7 @@
   },
   {
     "id": "n1-v-2672",
-    "word": "雛祭",
+    "word": "ひな祭り",
     "reading": "ひなまつり",
     "pos": [
       "n"
@@ -454,7 +463,11 @@
       "Hina Matsuri",
       "Girls' Festival"
     ],
-    "hint": "Girls' (dolls') Festival"
+    "hint": "Girls' (dolls') Festival",
+    "alt": [
+      "雛祭り",
+      "雛祭"
+    ]
   },
   {
     "id": "n1-v-2673",
@@ -529,7 +542,7 @@
   },
   {
     "id": "n1-v-2678",
-    "word": "〜ひび",
+    "word": "ひび",
     "reading": "ひび",
     "pos": [
       "n"
@@ -632,8 +645,8 @@
   },
   {
     "id": "n1-v-2685",
-    "word": "びら",
-    "reading": "びら",
+    "word": "ビラ",
+    "reading": "ビラ",
     "pos": [
       "n"
     ],

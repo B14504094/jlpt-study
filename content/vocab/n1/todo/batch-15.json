@@ -415,7 +415,7 @@
   },
   {
     "id": "n1-v-0869",
-    "word": "体付き",
+    "word": "体つき",
     "reading": "からだつき",
     "pos": [
       "n"
@@ -424,7 +424,10 @@
       "body build",
       "figure"
     ],
-    "hint": "body build, figure"
+    "hint": "body build, figure",
+    "alt": [
+      "体付き"
+    ]
   },
   {
     "id": "n1-v-0870",
@@ -443,7 +446,7 @@
   },
   {
     "id": "n1-v-0871",
-    "word": "かりに",
+    "word": "仮に",
     "reading": "かりに",
     "pos": [
       "adv"
@@ -510,7 +513,7 @@
   },
   {
     "id": "n1-v-0876",
-    "word": "交す",
+    "word": "交わす",
     "reading": "かわす",
     "pos": [
       "v5",
@@ -519,11 +522,14 @@
     "en": [
       "to exchange (messages, greetings, arguments, etc.)"
     ],
-    "hint": "to exchange"
+    "hint": "to exchange",
+    "alt": [
+      "交す"
+    ]
   },
   {
     "id": "n1-v-0877",
-    "word": "代る代る",
+    "word": "代わる代わる",
     "reading": "かわるがわる",
     "pos": [
       "adv"
@@ -532,7 +538,10 @@
       "alternately",
       "by turns"
     ],
-    "hint": "alternately"
+    "hint": "alternately",
+    "alt": [
+      "代る代る"
+    ]
   },
   {
     "id": "n1-v-0878",

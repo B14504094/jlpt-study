@@ -141,7 +141,9 @@ const add = [
     return [r.key, o]
   }),
 ].filter(([k]) => !(k in parsed))
-ov = ov.replace(/\n}\s*$/, ',\n' + add.map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n')
-JSON.parse(ov)
-fs.writeFileSync(ovFile, ov)
+if (add.length) {
+  ov = ov.replace(/\n}\s*$/, ',\n' + add.map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}\n')
+  JSON.parse(ov)
+  fs.writeFileSync(ovFile, ov)
+}
 console.log(`overrides: +${add.length}`)

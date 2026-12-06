@@ -167,7 +167,7 @@
   },
   {
     "id": "n1-v-1152",
-    "word": "仕組",
+    "word": "仕組み",
     "reading": "しくみ",
     "pos": [
       "n"
@@ -177,7 +177,10 @@
       "construction",
       "arrangement"
     ],
-    "hint": "structure, mechanism"
+    "hint": "structure, mechanism",
+    "alt": [
+      "仕組"
+    ]
   },
   {
     "id": "n1-v-1153",
@@ -197,7 +200,7 @@
     "word": "湿気る",
     "reading": "しける",
     "pos": [
-      "v1",
+      "v5",
       "vi"
     ],
     "en": [
@@ -205,7 +208,8 @@
       "to get moist",
       "to get soggy"
     ],
-    "hint": "to be damp, to be moist"
+    "hint": "to be damp, to be moist",
+    "verbGroup": 1
   },
   {
     "id": "n1-v-1155",

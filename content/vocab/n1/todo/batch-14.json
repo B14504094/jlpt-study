@@ -114,7 +114,7 @@
   },
   {
     "id": "n1-v-0789",
-    "word": "顔付き",
+    "word": "顔つき",
     "reading": "かおつき",
     "pos": [
       "n"
@@ -124,7 +124,10 @@
       "features",
       "face"
     ],
-    "hint": "facial expression"
+    "hint": "facial expression",
+    "alt": [
+      "顔付き"
+    ]
   },
   {
     "id": "n1-v-0790",
@@ -441,7 +444,7 @@
   },
   {
     "id": "n1-v-0812",
-    "word": "賭",
+    "word": "賭け",
     "reading": "かけ",
     "pos": [
       "n"
@@ -451,7 +454,10 @@
       "wager",
       "stake"
     ],
-    "hint": "betting, gambling, a gamble"
+    "hint": "betting, gambling, a gamble",
+    "alt": [
+      "賭"
+    ]
   },
   {
     "id": "n1-v-0813",
@@ -601,7 +607,7 @@
   },
   {
     "id": "n1-v-0823",
-    "word": "箇条書",
+    "word": "箇条書き",
     "reading": "かじょうがき",
     "pos": [
       "n"
@@ -611,7 +617,10 @@
       "itemised form",
       "itemization"
     ],
-    "hint": "itemized form, itemization"
+    "hint": "itemized form, itemization",
+    "alt": [
+      "箇条書"
+    ]
   },
   {
     "id": "n1-v-0824",

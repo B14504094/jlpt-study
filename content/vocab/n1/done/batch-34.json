@@ -1,7 +1,10 @@
 [
   {
     "id": "n1-v-1981",
-    "zh": ["就業、就職", "上班、開始工作"],
+    "zh": [
+      "就業、就職",
+      "上班、開始工作"
+    ],
     "ex": {
       "ja": "当社の就業時間は、午前九時から午後六時までです。",
       "furigana": "{当社|とうしゃ}の{就業|しゅうぎょう}{時間|じかん}は、{午前|ごぜん}{九時|くじ}から{午後|ごご}{六時|ろくじ}までです。",
@@ -9,12 +12,17 @@
       "en": "Our company's working hours are from 9 a.m. to 6 p.m.",
       "zh": "本公司的上班時間是上午九點到下午六點。"
     },
-    "tags": ["work"],
+    "tags": [
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1982",
-    "zh": ["員工", "從業人員"],
+    "zh": [
+      "員工",
+      "從業人員"
+    ],
     "ex": {
       "ja": "この工場では、約三百人の従業員が働いている。",
       "furigana": "この{工場|こうじょう}では、{約|やく}{三百人|さんびゃくにん}の{従業員|じゅうぎょういん}が{働|はたら}いている。",
@@ -22,12 +30,18 @@
       "en": "About 300 employees work at this factory.",
       "zh": "這座工廠約有三百名員工。"
     },
-    "tags": ["work", "people"],
+    "tags": [
+      "work",
+      "people"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-1983",
-    "zh": ["合計、總計", "統計"],
+    "zh": [
+      "合計、總計",
+      "統計"
+    ],
     "ex": {
       "ja": "アンケートの結果を集計して、来週の会議で報告します。",
       "furigana": "アンケートの{結果|けっか}を{集計|しゅうけい}して、{来週|らいしゅう}の{会議|かいぎ}で{報告|ほうこく}します。",
@@ -35,12 +49,18 @@
       "en": "We'll tally the survey results and report them at next week's meeting.",
       "zh": "我們會統計問卷結果，在下週的會議上報告。"
     },
-    "tags": ["work", "numbers"],
+    "tags": [
+      "work",
+      "numbers"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1984",
-    "zh": ["襲擊", "突襲"],
+    "zh": [
+      "襲擊",
+      "突襲"
+    ],
     "ex": {
       "ja": "深夜、銀行の輸送車が何者かに襲撃される事件が起きた。",
       "furigana": "{深夜|しんや}、{銀行|ぎんこう}の{輸送車|ゆそうしゃ}が{何者|なにもの}かに{襲撃|しゅうげき}される{事件|じけん}が{起|お}きた。",
@@ -48,12 +68,16 @@
       "en": "Late at night, a bank's armored van was attacked by unknown assailants.",
       "zh": "深夜發生了銀行運鈔車遭不明人士襲擊的事件。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-1985",
-    "zh": ["收支"],
+    "zh": [
+      "收支"
+    ],
     "ex": {
       "ja": "毎月の収支を記録して、無駄な出費を減らしている。",
       "furigana": "{毎月|まいつき}の{収支|しゅうし}を{記録|きろく}して、{無駄|むだ}な{出費|しゅっぴ}を{減|へ}らしている。",
@@ -61,12 +85,18 @@
       "en": "I keep a record of my monthly income and expenses to cut down on wasteful spending.",
       "zh": "我記錄每個月的收支，藉此減少不必要的開銷。"
     },
-    "tags": ["daily", "society"],
+    "tags": [
+      "daily",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1986",
-    "zh": ["始終、自始至終", "一直、一貫"],
+    "zh": [
+      "始終、自始至終",
+      "一直、一貫"
+    ],
     "ex": {
       "ja": "会議は終始なごやかな雰囲気で進んだ。",
       "furigana": "{会議|かいぎ}は{終始|しゅうし}なごやかな{雰囲気|ふんいき}で{進|すす}んだ。",
@@ -74,12 +104,17 @@
       "en": "The meeting went on in a friendly atmosphere from start to finish.",
       "zh": "會議自始至終都在和樂的氣氛中進行。"
     },
-    "tags": ["time", "abstract"],
+    "tags": [
+      "time",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1987",
-    "zh": ["碩士"],
+    "zh": [
+      "碩士"
+    ],
     "ex": {
       "ja": "彼は修士課程を終えたあと、メーカーの研究所に就職した。",
       "furigana": "{彼|かれ}は{修士|しゅうし}{課程|かてい}を{終|お}えたあと、メーカーの{研究所|けんきゅうじょ}に{就職|しゅうしょく}した。",
@@ -87,12 +122,16 @@
       "en": "After finishing his master's program, he got a job at a manufacturer's research lab.",
       "zh": "他讀完碩士班後，進入一家製造商的研究所工作。"
     },
-    "tags": ["school"],
+    "tags": [
+      "school"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1988",
-    "zh": ["從事"],
+    "zh": [
+      "從事"
+    ],
     "ex": {
       "ja": "父は三十年以上、農業に従事してきた。",
       "furigana": "{父|ちち}は{三十年|さんじゅうねん}{以上|いじょう}、{農業|のうぎょう}に{従事|じゅうじ}してきた。",
@@ -100,12 +139,17 @@
       "en": "My father has worked in farming for over thirty years.",
       "zh": "父親從事農業已經三十多年了。"
     },
-    "tags": ["work"],
+    "tags": [
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1989",
-    "zh": ["整天、一整天", "全天"],
+    "zh": [
+      "整天、一整天",
+      "全天"
+    ],
     "ex": {
       "ja": "台風の影響で、新幹線は終日運転を見合わせた。",
       "furigana": "{台風|たいふう}の{影響|えいきょう}で、{新幹線|しんかんせん}は{終日|しゅうじつ}{運転|うんてん}を{見合|みあ}わせた。",
@@ -113,12 +157,18 @@
       "en": "Because of the typhoon, the shinkansen was suspended for the whole day.",
       "zh": "受颱風影響，新幹線全天停駛。"
     },
-    "tags": ["time", "transport"],
+    "tags": [
+      "time",
+      "transport"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1990",
-    "zh": ["充實", "充足、完善"],
+    "zh": [
+      "充實",
+      "充足、完善"
+    ],
     "ex": {
       "ja": "退職後は、趣味やボランティアで充実した日々を送っている。",
       "furigana": "{退職|たいしょく}{後|ご}は、{趣味|しゅみ}やボランティアで{充実|じゅうじつ}した{日々|ひび}を{送|おく}っている。",
@@ -126,12 +176,18 @@
       "en": "Since retiring, I've been leading a full life with hobbies and volunteer work.",
       "zh": "退休後，我靠著興趣和志工活動過著充實的日子。"
     },
-    "tags": ["describing", "feelings"],
+    "tags": [
+      "describing",
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-1991",
-    "zh": ["收集、蒐集", "收藏"],
+    "zh": [
+      "收集、蒐集",
+      "收藏"
+    ],
     "ex": {
       "ja": "祖父の趣味は古い切手の収集だった。",
       "furigana": "{祖父|そふ}の{趣味|しゅみ}は{古|ふる}い{切手|きって}の{収集|しゅうしゅう}だった。",
@@ -139,12 +195,16 @@
       "en": "My grandfather's hobby was collecting old stamps.",
       "zh": "爺爺的興趣是收集舊郵票。"
     },
-    "tags": ["hobbies"],
+    "tags": [
+      "hobbies"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1992",
-    "zh": ["十字路口"],
+    "zh": [
+      "十字路口"
+    ],
     "ex": {
       "ja": "次の十字路を右に曲がると、郵便局が見えます。",
       "furigana": "{次|つぎ}の{十字路|じゅうじろ}を{右|みぎ}に{曲|ま}がると、{郵便局|ゆうびんきょく}が{見|み}えます。",
@@ -152,26 +212,18 @@
       "en": "Turn right at the next crossroads and you'll see the post office.",
       "zh": "在下一個十字路口右轉，就會看到郵局。"
     },
-    "tags": ["places", "position"],
+    "tags": [
+      "places",
+      "position"
+    ],
     "freq": 3
   },
   {
-    "id": "n1-v-1993",
-    "zh": ["執著、執迷", "（佛教）執念"],
-    "ex": {
-      "ja": "仏教では、物への執着を捨てることが説かれる。",
-      "furigana": "{仏教|ぶっきょう}では、{物|もの}への{執着|しゅうじゃく}を{捨|す}てることが{説|と}かれる。",
-      "target": "執着",
-      "en": "Buddhism teaches letting go of attachment to things.",
-      "zh": "佛教教導人們放下對物質的執著。"
-    },
-    "tags": ["culture", "feelings"],
-    "freq": 3,
-    "note": "Same word as n1-v-1994. しゅうじゃく is the older reading, now mostly heard in Buddhist contexts; the everyday reading is しゅうちゃく. Listed twice."
-  },
-  {
     "id": "n1-v-1994",
-    "zh": ["執著、留戀", "固執"],
+    "zh": [
+      "執著、留戀",
+      "固執"
+    ],
     "ex": {
       "ja": "彼は過去の成功に執着して、新しいやり方を受け入れようとしない。",
       "furigana": "{彼|かれ}は{過去|かこ}の{成功|せいこう}に{執着|しゅうちゃく}して、{新|あたら}しいやり{方|かた}を{受|う}け{入|い}れようとしない。",
@@ -179,13 +231,19 @@
       "en": "He clings to his past successes and won't accept new ways of doing things.",
       "zh": "他執著於過去的成功，不肯接受新的做法。"
     },
-    "tags": ["feelings", "abstract"],
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
     "freq": 2,
     "note": "Same word as n1-v-1993 (しゅうじゃく, the older Buddhist reading). しゅうちゃく is the normal modern reading."
   },
   {
     "id": "n1-v-1995",
-    "zh": ["柔軟", "靈活、有彈性"],
+    "zh": [
+      "柔軟",
+      "靈活、有彈性"
+    ],
     "ex": {
       "ja": "予想外の事態にも、柔軟に対応できる人材が求められている。",
       "furigana": "{予想外|よそうがい}の{事態|じたい}にも、{柔軟|じゅうなん}に{対応|たいおう}できる{人材|じんざい}が{求|もと}められている。",
@@ -193,12 +251,18 @@
       "en": "There is demand for people who can respond flexibly even to unexpected situations.",
       "zh": "現在需要的是即使遇到意外狀況也能靈活應對的人才。"
     },
-    "tags": ["describing", "work"],
+    "tags": [
+      "describing",
+      "work"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-1996",
-    "zh": ["重複", "重疊"],
+    "zh": [
+      "重複",
+      "重疊"
+    ],
     "ex": {
       "ja": "同じメールが重複して届いていたので、一通を削除した。",
       "furigana": "{同|おな}じメールが{重複|じゅうふく}して{届|とど}いていたので、{一通|いっつう}を{削除|さくじょ}した。",
@@ -206,13 +270,19 @@
       "en": "The same email had arrived twice, so I deleted one of them.",
       "zh": "同一封郵件重複寄來，所以我刪掉了一封。"
     },
-    "tags": ["technology", "abstract"],
+    "tags": [
+      "technology",
+      "abstract"
+    ],
     "freq": 2,
     "note": "Same word as n1-v-1730 (ちょうふく, the traditional reading); じゅうふく is now at least as common. Listed twice."
   },
   {
     "id": "n1-v-1997",
-    "zh": ["容納", "收容"],
+    "zh": [
+      "容納",
+      "收容"
+    ],
     "ex": {
       "ja": "この競技場は五万人の観客を収容できる。",
       "furigana": "この{競技場|きょうぎじょう}は{五万人|ごまんにん}の{観客|かんきゃく}を{収容|しゅうよう}できる。",
@@ -220,12 +290,18 @@
       "en": "This stadium can hold 50,000 spectators.",
       "zh": "這座體育場可以容納五萬名觀眾。"
     },
-    "tags": ["places", "society"],
+    "tags": [
+      "places",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-1998",
-    "zh": ["以往、過去", "傳統的、一向的"],
+    "zh": [
+      "以往、過去",
+      "傳統的、一向的"
+    ],
     "ex": {
       "ja": "新しい電池は、従来の製品の二倍長く使える。",
       "furigana": "{新|あたら}しい{電池|でんち}は、{従来|じゅうらい}の{製品|せいひん}の{二倍|にばい}{長|なが}く{使|つか}える。",
@@ -233,12 +309,17 @@
       "en": "The new battery lasts twice as long as earlier products.",
       "zh": "新電池的使用時間是以往產品的兩倍。"
     },
-    "tags": ["time", "abstract"],
+    "tags": [
+      "time",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-1999",
-    "zh": ["警衛、門衛"],
+    "zh": [
+      "警衛、門衛"
+    ],
     "ex": {
       "ja": "会社の正門には守衛が立っていて、出入りする人を確認している。",
       "furigana": "{会社|かいしゃ}の{正門|せいもん}には{守衛|しゅえい}が{立|た}っていて、{出入|でい}りする{人|ひと}を{確認|かくにん}している。",
@@ -246,12 +327,18 @@
       "en": "A guard stands at the company's main gate and checks everyone who comes and goes.",
       "zh": "公司正門有警衛站崗，確認進出的人員。"
     },
-    "tags": ["work", "people"],
+    "tags": [
+      "work",
+      "people"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2000",
-    "zh": ["主演", "擔任主角"],
+    "zh": [
+      "主演",
+      "擔任主角"
+    ],
     "ex": {
       "ja": "彼女が主演した映画は、海外でも高く評価された。",
       "furigana": "{彼女|かのじょ}が{主演|しゅえん}した{映画|えいが}は、{海外|かいがい}でも{高|たか}く{評価|ひょうか}された。",
@@ -259,12 +346,16 @@
       "en": "The film she starred in was highly praised overseas as well.",
       "zh": "她主演的電影在海外也獲得很高的評價。"
     },
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2001",
-    "zh": ["主觀"],
+    "zh": [
+      "主觀"
+    ],
     "ex": {
       "ja": "報告書には主観を交えず、事実だけを書いてください。",
       "furigana": "{報告書|ほうこくしょ}には{主観|しゅかん}を{交|まじ}えず、{事実|じじつ}だけを{書|か}いてください。",
@@ -272,12 +363,17 @@
       "en": "Please write only the facts in the report, without mixing in your personal views.",
       "zh": "報告中請不要摻雜主觀看法，只寫事實。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2002",
-    "zh": ["修行", "（技藝的）磨練、學藝"],
+    "zh": [
+      "修行",
+      "（技藝的）磨練、學藝"
+    ],
     "ex": {
       "ja": "彼は京都の料理店で十年間修行したあと、自分の店を開いた。",
       "furigana": "{彼|かれ}は{京都|きょうと}の{料理店|りょうりてん}で{十年間|じゅうねんかん}{修行|しゅぎょう}したあと、{自分|じぶん}の{店|みせ}を{開|ひら}いた。",
@@ -285,12 +381,17 @@
       "en": "After training for ten years at a restaurant in Kyoto, he opened his own place.",
       "zh": "他在京都的餐廳學藝十年後，開了自己的店。"
     },
-    "tags": ["work", "culture"],
+    "tags": [
+      "work",
+      "culture"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2003",
-    "zh": ["補習班"],
+    "zh": [
+      "補習班"
+    ],
     "ex": {
       "ja": "息子は週に三回、駅前の塾に通っている。",
       "furigana": "{息子|むすこ}は{週|しゅう}に{三回|さんかい}、{駅前|えきまえ}の{塾|じゅく}に{通|かよ}っている。",
@@ -298,12 +399,16 @@
       "en": "My son goes to a cram school by the station three times a week.",
       "zh": "我兒子每週三次去車站前的補習班上課。"
     },
-    "tags": ["school"],
+    "tags": [
+      "school"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2004",
-    "zh": ["祝賀、慶祝"],
+    "zh": [
+      "祝賀、慶祝"
+    ],
     "ex": {
       "ja": "創立百周年を記念して、ホテルで祝賀会が開かれた。",
       "furigana": "{創立|そうりつ}{百|ひゃく}{周年|しゅうねん}を{記念|きねん}して、ホテルで{祝賀|しゅくが}{会|かい}が{開|ひら}かれた。",
@@ -311,12 +416,17 @@
       "en": "A celebration was held at a hotel to mark the 100th anniversary of the founding.",
       "zh": "為了紀念創立一百週年，在飯店舉辦了慶祝會。"
     },
-    "tags": ["society", "culture"],
+    "tags": [
+      "society",
+      "culture"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2005",
-    "zh": ["宿命、命運"],
+    "zh": [
+      "宿命、命運"
+    ],
     "ex": {
       "ja": "二人は宿命のライバルとして、何度も決勝で戦ってきた。",
       "furigana": "{二人|ふたり}は{宿命|しゅくめい}のライバルとして、{何度|なんど}も{決勝|けっしょう}で{戦|たたか}ってきた。",
@@ -324,12 +434,17 @@
       "en": "Fated rivals, the two have faced each other in the final many times.",
       "zh": "兩人是命中注定的對手，已經在決賽中交手過好幾次。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2006",
-    "zh": ["手工藝", "手工（編織、刺繡等）"],
+    "zh": [
+      "手工藝",
+      "手工（編織、刺繡等）"
+    ],
     "ex": {
       "ja": "母は手芸が得意で、私の服もよく作ってくれた。",
       "furigana": "{母|はは}は{手芸|しゅげい}が{得意|とくい}で、{私|わたし}の{服|ふく}もよく{作|つく}ってくれた。",
@@ -337,12 +452,16 @@
       "en": "My mother is good at handicrafts and often made clothes for me, too.",
       "zh": "媽媽很擅長手工藝，也常幫我做衣服。"
     },
-    "tags": ["hobbies"],
+    "tags": [
+      "hobbies"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2007",
-    "zh": ["主權"],
+    "zh": [
+      "主權"
+    ],
     "ex": {
       "ja": "日本国憲法では、主権は国民にあると定められている。",
       "furigana": "{日本国|にほんこく}{憲法|けんぽう}では、{主権|しゅけん}は{国民|こくみん}にあると{定|さだ}められている。",
@@ -350,12 +469,16 @@
       "en": "The Constitution of Japan states that sovereignty rests with the people.",
       "zh": "日本國憲法規定主權屬於國民。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2008",
-    "zh": ["主辦"],
+    "zh": [
+      "主辦"
+    ],
     "ex": {
       "ja": "このマラソン大会は、市と地元の新聞社が主催している。",
       "furigana": "このマラソン{大会|たいかい}は、{市|し}と{地元|じもと}の{新聞社|しんぶんしゃ}が{主催|しゅさい}している。",
@@ -363,12 +486,17 @@
       "en": "This marathon is organized by the city and the local newspaper.",
       "zh": "這場馬拉松比賽是由市政府和當地報社主辦的。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2009",
-    "zh": ["採訪", "收集素材"],
+    "zh": [
+      "採訪",
+      "收集素材"
+    ],
     "ex": {
       "ja": "記者は被災地で住民に取材し、その声を記事にまとめた。",
       "furigana": "{記者|きしゃ}は{被災地|ひさいち}で{住民|じゅうみん}に{取材|しゅざい}し、その{声|こえ}を{記事|きじ}にまとめた。",
@@ -376,12 +504,18 @@
       "en": "The reporter interviewed residents in the disaster area and wrote up what they said in an article.",
       "zh": "記者在災區採訪居民，把他們的心聲寫成報導。"
     },
-    "tags": ["communication", "society"],
+    "tags": [
+      "communication",
+      "society"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2010",
-    "zh": ["宗旨、主旨", "用意、目的"],
+    "zh": [
+      "宗旨、主旨",
+      "用意、目的"
+    ],
     "ex": {
       "ja": "会の趣旨に賛同していただける方は、どなたでも参加できます。",
       "furigana": "{会|かい}の{趣旨|しゅし}に{賛同|さんどう}していただける{方|かた}は、どなたでも{参加|さんか}できます。",
@@ -389,12 +523,16 @@
       "en": "Anyone who supports the aims of the association is welcome to join.",
       "zh": "凡是認同本會宗旨的人，都可以參加。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2011",
-    "zh": ["種種、各種"],
+    "zh": [
+      "種種、各種"
+    ],
     "ex": {
       "ja": "この病気には、種々の原因が考えられる。",
       "furigana": "この{病気|びょうき}には、{種々|しゅじゅ}の{原因|げんいん}が{考|かんが}えられる。",
@@ -402,12 +540,17 @@
       "en": "This illness could have various causes.",
       "zh": "這種疾病可能有各種原因。"
     },
-    "tags": ["describing", "abstract"],
+    "tags": [
+      "describing",
+      "abstract"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2012",
-    "zh": ["主食"],
+    "zh": [
+      "主食"
+    ],
     "ex": {
       "ja": "日本人の主食は米だが、最近はパンを食べる人も多い。",
       "furigana": "{日本人|にほんじん}の{主食|しゅしょく}は{米|こめ}だが、{最近|さいきん}はパンを{食|た}べる{人|ひと}も{多|おお}い。",
@@ -415,12 +558,16 @@
       "en": "Rice is the staple food of the Japanese, but these days many people eat bread, too.",
       "zh": "日本人的主食是米飯，不過最近吃麵包的人也很多。"
     },
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2013",
-    "zh": ["主角、主人翁"],
+    "zh": [
+      "主角、主人翁"
+    ],
     "ex": {
       "ja": "この小説の主人公は、記憶を失った若い画家だ。",
       "furigana": "この{小説|しょうせつ}の{主人公|しゅじんこう}は、{記憶|きおく}を{失|うしな}った{若|わか}い{画家|がか}だ。",
@@ -428,13 +575,22 @@
       "en": "The main character of this novel is a young painter who has lost his memory.",
       "zh": "這本小說的主角是一位失去記憶的年輕畫家。"
     },
-    "tags": ["culture", "people"],
+    "tags": [
+      "culture",
+      "people"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2014",
-    "en": ["subject (the one who acts)", "main part; core"],
-    "zh": ["主體", "核心、主導者"],
+    "en": [
+      "subject (the one who acts)",
+      "main part; core"
+    ],
+    "zh": [
+      "主體",
+      "核心、主導者"
+    ],
     "ex": {
       "ja": "この祭りは、地元の若者が主体となって運営している。",
       "furigana": "この{祭|まつ}りは、{地元|じもと}の{若者|わかもの}が{主体|しゅたい}となって{運営|うんえい}している。",
@@ -442,13 +598,19 @@
       "en": "This festival is run mainly by young people from the area.",
       "zh": "這個祭典是由當地年輕人主導經營的。"
     },
-    "tags": ["abstract", "society"],
+    "tags": [
+      "abstract",
+      "society"
+    ],
     "freq": 2,
     "note": "The imported glosses only give 'main constituent; core'. The most common use is 'the acting party, subject' (住民が主体となる, 主体的に)."
   },
   {
     "id": "n1-v-2015",
-    "zh": ["主題", "題材"],
+    "zh": [
+      "主題",
+      "題材"
+    ],
     "ex": {
       "ja": "この映画の主題は、家族のきずなだと言える。",
       "furigana": "この{映画|えいが}の{主題|しゅだい}は、{家族|かぞく}のきずなだと{言|い}える。",
@@ -456,12 +618,18 @@
       "en": "You could say the theme of this film is the bond between family members.",
       "zh": "這部電影的主題可以說是家人之間的羈絆。"
     },
-    "tags": ["culture", "abstract"],
+    "tags": [
+      "culture",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2016",
-    "zh": ["演出、登台", "上節目"],
+    "zh": [
+      "演出、登台",
+      "上節目"
+    ],
     "ex": {
       "ja": "彼女は来月から、朝のテレビ番組に出演することになった。",
       "furigana": "{彼女|かのじょ}は{来月|らいげつ}から、{朝|あさ}のテレビ{番組|ばんぐみ}に{出演|しゅつえん}することになった。",
@@ -469,12 +637,17 @@
       "en": "Starting next month, she'll be appearing on a morning TV show.",
       "zh": "她從下個月開始要上一個早晨的電視節目。"
     },
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2017",
-    "zh": ["出血", "（比喻）虧損、犧牲"],
+    "zh": [
+      "出血",
+      "（比喻）虧損、犧牲"
+    ],
     "ex": {
       "ja": "けがをした部分を強く押さえて、出血を止めた。",
       "furigana": "けがをした{部分|ぶぶん}を{強|つよ}く{押|お}さえて、{出血|しゅっけつ}を{止|と}めた。",
@@ -482,12 +655,18 @@
       "en": "I pressed hard on the wound to stop the bleeding.",
       "zh": "我用力按住受傷的部位止血。"
     },
-    "tags": ["health", "body"],
+    "tags": [
+      "health",
+      "body"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2018",
-    "zh": ["出現", "問世"],
+    "zh": [
+      "出現",
+      "問世"
+    ],
     "ex": {
       "ja": "スマートフォンの出現によって、人々の生活は大きく変わった。",
       "furigana": "スマートフォンの{出現|しゅつげん}によって、{人々|ひとびと}の{生活|せいかつ}は{大|おお}きく{変|か}わった。",
@@ -495,12 +674,18 @@
       "en": "The arrival of smartphones changed people's lives dramatically.",
       "zh": "智慧型手機的出現，大大改變了人們的生活。"
     },
-    "tags": ["technology", "abstract"],
+    "tags": [
+      "technology",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2019",
-    "zh": ["分娩、生產", "生小孩"],
+    "zh": [
+      "分娩、生產",
+      "生小孩"
+    ],
     "ex": {
       "ja": "姉は先月、無事に女の子を出産した。",
       "furigana": "{姉|あね}は{先月|せんげつ}、{無事|ぶじ}に{女|おんな}の{子|こ}を{出産|しゅっさん}した。",
@@ -508,12 +693,17 @@
       "en": "Last month my sister safely gave birth to a baby girl.",
       "zh": "姊姊上個月平安生下了一個女兒。"
     },
-    "tags": ["family", "health"],
+    "tags": [
+      "family",
+      "health"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2020",
-    "zh": ["到公司上班"],
+    "zh": [
+      "到公司上班"
+    ],
     "ex": {
       "ja": "在宅勤務が増え、出社するのは週に一度だけになった。",
       "furigana": "{在宅|ざいたく}{勤務|きんむ}が{増|ふ}え、{出社|しゅっしゃ}するのは{週|しゅう}に{一度|いちど}だけになった。",
@@ -521,12 +711,16 @@
       "en": "Now that I work from home more, I only go into the office once a week.",
       "zh": "居家上班的日子變多，現在一週只進公司一次。"
     },
-    "tags": ["work"],
+    "tags": [
+      "work"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2021",
-    "zh": ["出生"],
+    "zh": [
+      "出生"
+    ],
     "ex": {
       "ja": "子どもが生まれたので、市役所に出生届を出した。",
       "furigana": "{子|こ}どもが{生|う}まれたので、{市役所|しやくしょ}に{出生|しゅっしょう}{届|とどけ}を{出|だ}した。",
@@ -534,13 +728,19 @@
       "en": "Our child was born, so we filed the birth registration at city hall.",
       "zh": "孩子出生了，所以我們到市公所辦理出生登記。"
     },
-    "tags": ["family", "society"],
+    "tags": [
+      "family",
+      "society"
+    ],
     "freq": 2,
     "note": "Same word as n1-v-2022. しゅっしょう is the reading used in law and official documents (出生届, 出生率 in government statistics); しゅっせい is common in speech. Listed twice."
   },
   {
     "id": "n1-v-2022",
-    "zh": ["出生", "出身"],
+    "zh": [
+      "出生",
+      "出身"
+    ],
     "ex": {
       "ja": "このドラマは、主人公が自分の出生の秘密を知るところから始まる。",
       "furigana": "このドラマは、{主人公|しゅじんこう}が{自分|じぶん}の{出生|しゅっせい}の{秘密|ひみつ}を{知|し}るところから{始|はじ}まる。",
@@ -548,13 +748,18 @@
       "en": "This drama begins with the main character learning the secret of his birth.",
       "zh": "這部連續劇從主角得知自己出生的祕密開始。"
     },
-    "tags": ["culture", "family"],
+    "tags": [
+      "culture",
+      "family"
+    ],
     "freq": 2,
     "note": "Same word as n1-v-2021 (しゅっしょう); see the note there."
   },
   {
     "id": "n1-v-2023",
-    "zh": ["微量、極少量"],
+    "zh": [
+      "微量、極少量"
+    ],
     "ex": {
       "ja": "井戸の水から、ごく微量の有害物質が検出された。",
       "furigana": "{井戸|いど}の{水|みず}から、ごく{微量|びりょう}の{有害|ゆうがい}{物質|ぶっしつ}が{検出|けんしゅつ}された。",
@@ -562,12 +767,17 @@
       "en": "A tiny amount of a harmful substance was detected in the well water.",
       "zh": "從井水中檢測出極微量的有害物質。"
     },
-    "tags": ["describing", "nature"],
+    "tags": [
+      "describing",
+      "nature"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2024",
-    "zh": ["午飯、午餐"],
+    "zh": [
+      "午飯、午餐"
+    ],
     "ex": {
       "ja": "忙しくて、今日はまだ昼飯を食ってないんだ。",
       "furigana": "{忙|いそが}しくて、{今日|きょう}はまだ{昼飯|ひるめし}を{食|く}ってないんだ。",
@@ -575,13 +785,19 @@
       "en": "I've been so busy I still haven't had lunch today.",
       "zh": "今天忙到現在還沒吃午飯。"
     },
-    "tags": ["food", "daily"],
+    "tags": [
+      "food",
+      "daily"
+    ],
     "freq": 2,
     "note": "Casual, mostly male word for 昼ご飯 (N5, n5-v-0570); 昼食 (N3) is the neutral written word."
   },
   {
     "id": "n1-v-2025",
-    "zh": ["比例", "成正比"],
+    "zh": [
+      "比例",
+      "成正比"
+    ],
     "ex": {
       "ja": "収入に比例して、納める税金の額も増える。",
       "furigana": "{収入|しゅうにゅう}に{比例|ひれい}して、{納|おさ}める{税金|ぜいきん}の{額|がく}も{増|ふ}える。",
@@ -589,12 +805,17 @@
       "en": "The amount of tax you pay rises in proportion to your income.",
       "zh": "繳納的稅額會隨著收入成比例增加。"
     },
-    "tags": ["numbers", "abstract"],
+    "tags": [
+      "numbers",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2026",
-    "zh": ["疲勞"],
+    "zh": [
+      "疲勞"
+    ],
     "ex": {
       "ja": "連日の残業で疲労がたまり、週末は一日中寝ていた。",
       "furigana": "{連日|れんじつ}の{残業|ざんぎょう}で{疲労|ひろう}がたまり、{週末|しゅうまつ}は{一日中|いちにちじゅう}{寝|ね}ていた。",
@@ -602,12 +823,17 @@
       "en": "Fatigue from working overtime day after day built up, and I slept all day on the weekend.",
       "zh": "連日加班累積了疲勞，週末整天都在睡覺。"
     },
-    "tags": ["health"],
+    "tags": [
+      "health"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2027",
-    "zh": ["敏感", "靈敏"],
+    "zh": [
+      "敏感",
+      "靈敏"
+    ],
     "ex": {
       "ja": "若者は流行に敏感で、新しい商品をすぐに試す。",
       "furigana": "{若者|わかもの}は{流行|りゅうこう}に{敏感|びんかん}で、{新|あたら}しい{商品|しょうひん}をすぐに{試|ため}す。",
@@ -615,12 +841,18 @@
       "en": "Young people are quick to pick up on trends and try new products right away.",
       "zh": "年輕人對流行很敏感，馬上就會嘗試新商品。"
     },
-    "tags": ["describing", "feelings"],
+    "tags": [
+      "describing",
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2028",
-    "zh": ["貧困、貧窮", "（內容）貧乏、缺乏"],
+    "zh": [
+      "貧困、貧窮",
+      "（內容）貧乏、缺乏"
+    ],
     "ex": {
       "ja": "子どもの貧困は、日本でも深刻な問題になっている。",
       "furigana": "{子|こ}どもの{貧困|ひんこん}は、{日本|にほん}でも{深刻|しんこく}な{問題|もんだい}になっている。",
@@ -628,12 +860,16 @@
       "en": "Child poverty has become a serious problem in Japan, too.",
       "zh": "兒童貧窮在日本也成了嚴重的問題。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2029",
-    "zh": ["品質"],
+    "zh": [
+      "品質"
+    ],
     "ex": {
       "ja": "この会社は、価格よりも品質を重視している。",
       "furigana": "この{会社|かいしゃ}は、{価格|かかく}よりも{品質|ひんしつ}を{重視|じゅうし}している。",
@@ -641,12 +877,19 @@
       "en": "This company puts quality ahead of price.",
       "zh": "這家公司重視品質勝過價格。"
     },
-    "tags": ["work", "shopping"],
+    "tags": [
+      "work",
+      "shopping"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2030",
-    "zh": ["貧乏、不足", "瘦弱", "寒酸"],
+    "zh": [
+      "貧乏、不足",
+      "瘦弱",
+      "寒酸"
+    ],
     "ex": {
       "ja": "この地域は、人口のわりに医療体制が貧弱だ。",
       "furigana": "この{地域|ちいき}は、{人口|じんこう}のわりに{医療|いりょう}{体制|たいせい}が{貧弱|ひんじゃく}だ。",
@@ -654,12 +897,16 @@
       "en": "For its population, this area has a poor health care system.",
       "zh": "這個地區相對於人口而言，醫療體系相當薄弱。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2031",
-    "zh": ["品種"],
+    "zh": [
+      "品種"
+    ],
     "ex": {
       "ja": "この地方では、寒さに強い米の品種が開発された。",
       "furigana": "この{地方|ちほう}では、{寒|さむ}さに{強|つよ}い{米|こめ}の{品種|ひんしゅ}が{開発|かいはつ}された。",
@@ -667,12 +914,18 @@
       "en": "A rice variety that stands up well to cold was developed in this region.",
       "zh": "這個地區培育出了耐寒的稻米品種。"
     },
-    "tags": ["nature", "food"],
+    "tags": [
+      "nature",
+      "food"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2032",
-    "zh": ["提示", "線索、啟發"],
+    "zh": [
+      "提示",
+      "線索、啟發"
+    ],
     "ex": {
       "ja": "日常のささいな会話が、新商品のヒントになることもある。",
       "furigana": "{日常|にちじょう}のささいな{会話|かいわ}が、{新|しん}{商品|しょうひん}のヒントになることもある。",
@@ -680,13 +933,18 @@
       "en": "Sometimes a trivial everyday conversation gives you the idea for a new product.",
       "zh": "日常的閒聊有時也能成為新商品的靈感。"
     },
-    "tags": ["communication", "abstract"],
+    "tags": [
+      "communication",
+      "abstract"
+    ],
     "freq": 1,
     "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
   },
   {
     "id": "n1-v-2033",
-    "zh": ["頻繁"],
+    "zh": [
+      "頻繁"
+    ],
     "ex": {
       "ja": "この交差点では、事故が頻繁に起きている。",
       "furigana": "この{交差点|こうさてん}では、{事故|じこ}が{頻繁|ひんぱん}に{起|お}きている。",
@@ -694,12 +952,17 @@
       "en": "Accidents happen frequently at this intersection.",
       "zh": "這個路口經常發生事故。"
     },
-    "tags": ["describing", "time"],
+    "tags": [
+      "describing",
+      "time"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2034",
-    "zh": ["貧窮、窮"],
+    "zh": [
+      "貧窮、窮"
+    ],
     "ex": {
       "ja": "学生時代は貧乏で、毎日インスタントラーメンばかり食べていた。",
       "furigana": "{学生|がくせい}{時代|じだい}は{貧乏|びんぼう}で、{毎日|まいにち}インスタントラーメンばかり{食|た}べていた。",
@@ -707,12 +970,19 @@
       "en": "I was broke as a student and ate nothing but instant noodles every day.",
       "zh": "學生時代很窮，每天都只吃泡麵。"
     },
-    "tags": ["describing", "daily"],
+    "tags": [
+      "describing",
+      "daily"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2035",
-    "zh": ["鬥志", "加油（打氣聲）", "打鬥、比賽"],
+    "zh": [
+      "鬥志",
+      "加油（打氣聲）",
+      "打鬥、比賽"
+    ],
     "ex": {
       "ja": "マラソンのコース沿いから「ファイト！」と声援が飛んだ。",
       "furigana": "マラソンのコース{沿|ぞ}いから「ファイト！」と{声援|せいえん}が{飛|と}んだ。",
@@ -720,12 +990,18 @@
       "en": "Cries of \"Keep going!\" rang out along the marathon course.",
       "zh": "馬拉松路線旁傳來「加油！」的聲援。"
     },
-    "tags": ["hobbies", "communication"],
+    "tags": [
+      "hobbies",
+      "communication"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2036",
-    "zh": ["文件夾、資料夾", "（電腦）檔案"],
+    "zh": [
+      "文件夾、資料夾",
+      "（電腦）檔案"
+    ],
     "ex": {
       "ja": "添付ファイルが開けないので、もう一度送ってもらえますか。",
       "furigana": "{添付|てんぷ}ファイルが{開|ひら}けないので、もう{一度|いちど}{送|おく}ってもらえますか。",
@@ -733,13 +1009,19 @@
       "en": "I can't open the attachment. Could you send it again?",
       "zh": "附件檔案打不開，可以請你再寄一次嗎？"
     },
-    "tags": ["technology", "work"],
+    "tags": [
+      "technology",
+      "work"
+    ],
     "freq": 1,
     "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
   },
   {
     "id": "n1-v-2037",
-    "zh": ["粉絲、愛好者", "電扇、風扇"],
+    "zh": [
+      "粉絲、愛好者",
+      "電扇、風扇"
+    ],
     "ex": {
       "ja": "彼は子どものころから、地元の野球チームの熱心なファンだ。",
       "furigana": "{彼|かれ}は{子|こ}どものころから、{地元|じもと}の{野球|やきゅう}チームの{熱心|ねっしん}なファンだ。",
@@ -747,13 +1029,19 @@
       "en": "He's been a devoted fan of the local baseball team since he was a kid.",
       "zh": "他從小就是當地棒球隊的忠實球迷。"
     },
-    "tags": ["hobbies", "people"],
+    "tags": [
+      "hobbies",
+      "people"
+    ],
     "freq": 1,
     "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
   },
   {
     "id": "n1-v-2038",
-    "zh": ["突然、冷不防", "出乎意料"],
+    "zh": [
+      "突然、冷不防",
+      "出乎意料"
+    ],
     "ex": {
       "ja": "後ろから不意に名前を呼ばれて、驚いて振り向いた。",
       "furigana": "{後|うし}ろから{不意|ふい}に{名前|なまえ}を{呼|よ}ばれて、{驚|おどろ}いて{振|ふ}り{向|む}いた。",
@@ -761,26 +1049,37 @@
       "en": "Someone suddenly called my name from behind, and I turned around in surprise.",
       "zh": "突然有人從背後叫我的名字，我嚇了一跳，回過頭去。"
     },
-    "tags": ["describing", "time"],
+    "tags": [
+      "describing",
+      "time"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2039",
-    "zh": ["過濾器、濾網", "（攝影、軟體）濾鏡"],
+    "zh": [
+      "過濾器、濾網",
+      "（攝影、軟體）濾鏡"
+    ],
     "ex": {
-      "ja": "エアコンのフィルタは、二週間に一度は掃除したほうがいい。",
-      "furigana": "エアコンのフィルタは、{二週間|にしゅうかん}に{一度|いちど}は{掃除|そうじ}したほうがいい。",
-      "target": "フィルタ",
+      "ja": "エアコンのフィルターは、二週間に一度は掃除したほうがいい。",
+      "furigana": "エアコンのフィルターは、{二週間|にしゅうかん}に{一度|いちど}は{掃除|そうじ}したほうがいい。",
+      "target": "フィルター",
       "en": "You should clean the air conditioner filter at least once every two weeks.",
       "zh": "冷氣的濾網最好每兩週清理一次。"
     },
-    "tags": ["home", "technology"],
-    "freq": 2,
-    "note": "Everyday spelling is フィルター; フィルタ without the long vowel is the engineering/IT spelling. Kept the list form."
+    "tags": [
+      "home",
+      "technology"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-2040",
-    "zh": ["封口", "封條、封印"],
+    "zh": [
+      "封口",
+      "封條、封印"
+    ],
     "ex": {
       "ja": "届いた手紙の封を切ると、中から古い写真が出てきた。",
       "furigana": "{届|とど}いた{手紙|てがみ}の{封|ふう}を{切|き}ると、{中|なか}から{古|ふる}い{写真|しゃしん}が{出|で}てきた。",
@@ -788,7 +1087,10 @@
       "en": "When I opened the letter that had come, an old photo fell out.",
       "zh": "我拆開寄來的信，裡面掉出一張舊照片。"
     },
-    "tags": ["communication", "daily"],
+    "tags": [
+      "communication",
+      "daily"
+    ],
     "freq": 3
   }
 ]

@@ -401,20 +401,8 @@
     "hint": "to disagree, to dispute"
   },
   {
-    "id": "n1-v-2429",
-    "word": "股",
-    "reading": "もも",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "thigh"
-    ],
-    "hint": "thigh, femur"
-  },
-  {
     "id": "n1-v-2430",
-    "word": "腿",
+    "word": "もも",
     "reading": "もも",
     "pos": [
       "n"
@@ -422,7 +410,11 @@
     "en": [
       "thigh"
     ],
-    "hint": "thigh, femur"
+    "hint": "thigh, femur",
+    "alt": [
+      "腿",
+      "股"
+    ]
   },
   {
     "id": "n1-v-2431",
@@ -561,7 +553,7 @@
     "word": "〜薬",
     "reading": "やく",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "dope",
@@ -834,7 +826,7 @@
     "word": "〜油",
     "reading": "ゆ",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "oil"

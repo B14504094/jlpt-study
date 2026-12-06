@@ -282,7 +282,7 @@
   },
   {
     "id": "n1-v-0320",
-    "word": "とぎれる",
+    "word": "途切れる",
     "reading": "とぎれる",
     "pos": [
       "v1",
@@ -519,7 +519,7 @@
   },
   {
     "id": "n1-v-0336",
-    "word": "戸締り",
+    "word": "戸締まり",
     "reading": "とじまり",
     "pos": [
       "n",
@@ -531,7 +531,10 @@
       "locking up (doors and windows)",
       "fastening the doors"
     ],
-    "hint": "closing up, locking the doors"
+    "hint": "closing up, locking the doors",
+    "alt": [
+      "戸締り"
+    ]
   },
   {
     "id": "n1-v-0337",
@@ -634,7 +637,7 @@
   },
   {
     "id": "n1-v-0344",
-    "word": "とって",
+    "word": "取っ手",
     "reading": "とって",
     "pos": [
       "n"

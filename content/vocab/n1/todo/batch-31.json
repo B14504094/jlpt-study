@@ -18,8 +18,8 @@
   },
   {
     "id": "n1-v-1802",
-    "word": "ティシュペーパー",
-    "reading": "ティシュペーパー",
+    "word": "ティッシュペーパー",
+    "reading": "ティッシュペーパー",
     "pos": [
       "n"
     ],
@@ -28,7 +28,10 @@
       "tissue",
       "facial tissue"
     ],
-    "hint": "tissue"
+    "hint": "tissue",
+    "alt": [
+      "ティシュペーパー"
+    ]
   },
   {
     "id": "n1-v-1803",
@@ -502,7 +505,7 @@
   },
   {
     "id": "n1-v-1836",
-    "word": "手引",
+    "word": "手引き",
     "reading": "てびき",
     "pos": [
       "n",
@@ -514,7 +517,10 @@
       "lead",
       "acting as guide"
     ],
-    "hint": "guidance, guide, introduction"
+    "hint": "guidance, guide, introduction",
+    "alt": [
+      "手引"
+    ]
   },
   {
     "id": "n1-v-1837",

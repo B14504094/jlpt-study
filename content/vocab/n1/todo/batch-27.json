@@ -122,7 +122,7 @@
   },
   {
     "id": "n1-v-1569",
-    "word": "〜そり",
+    "word": "そり",
     "reading": "そり",
     "pos": [
       "n"
@@ -858,7 +858,7 @@
   },
   {
     "id": "n1-v-1619",
-    "word": "焚火",
+    "word": "たき火",
     "reading": "たきび",
     "pos": [
       "n",
@@ -871,7 +871,11 @@
       "campfire",
       "open fire (e.g. in a kitchen)"
     ],
-    "hint": "(open) fire"
+    "hint": "(open) fire",
+    "alt": [
+      "焚き火",
+      "焚火"
+    ]
   },
   {
     "id": "n1-v-1620",

@@ -100,7 +100,7 @@
   },
   {
     "id": "n1-v-0908",
-    "word": "完ぺき",
+    "word": "完璧",
     "reading": "かんぺき",
     "pos": [
       "n",
@@ -111,7 +111,10 @@
       "complete",
       "flawless"
     ],
-    "hint": "perfection, completeness, flawless"
+    "hint": "perfection, completeness, flawless",
+    "alt": [
+      "完ぺき"
+    ]
   },
   {
     "id": "n1-v-0909",
@@ -552,7 +555,7 @@
   },
   {
     "id": "n1-v-0939",
-    "word": "兆",
+    "word": "兆し",
     "reading": "きざし",
     "pos": [
       "n"
@@ -562,7 +565,10 @@
       "indication",
       "omen"
     ],
-    "hint": "sign, omen, indication"
+    "hint": "sign, omen, indication",
+    "alt": [
+      "兆"
+    ]
   },
   {
     "id": "n1-v-0940",
@@ -651,7 +657,7 @@
   },
   {
     "id": "n1-v-0946",
-    "word": "傷付く",
+    "word": "傷つく",
     "reading": "きずつく",
     "pos": [
       "v5",
@@ -661,11 +667,14 @@
       "to be wounded",
       "to get injured"
     ],
-    "hint": "to be hurt, to be wounded, to get injured"
+    "hint": "to be hurt, to be wounded, to get injured",
+    "alt": [
+      "傷付く"
+    ]
   },
   {
     "id": "n1-v-0947",
-    "word": "傷付ける",
+    "word": "傷つける",
     "reading": "きずつける",
     "pos": [
       "v1",
@@ -674,7 +683,10 @@
     "en": [
       "to hurt someone's feelings (pride, etc.)"
     ],
-    "hint": "to wound, to hurt someone's feelings"
+    "hint": "to wound, to hurt someone's feelings",
+    "alt": [
+      "傷付ける"
+    ]
   },
   {
     "id": "n1-v-0948",

@@ -250,7 +250,7 @@
   },
   {
     "id": "n1-v-1038",
-    "word": "切替",
+    "word": "切り替え",
     "reading": "きりかえ",
     "pos": [
       "n"
@@ -260,7 +260,10 @@
       "conversion",
       "replacement"
     ],
-    "hint": "exchange, conversion, switchover"
+    "hint": "exchange, conversion, switchover",
+    "alt": [
+      "切替"
+    ]
   },
   {
     "id": "n1-v-1039",
@@ -603,7 +606,7 @@
   },
   {
     "id": "n1-v-1062",
-    "word": "〜くじ",
+    "word": "くじ",
     "reading": "くじ",
     "pos": [
       "n"
@@ -617,7 +620,7 @@
   },
   {
     "id": "n1-v-1063",
-    "word": "くじびき",
+    "word": "くじ引き",
     "reading": "くじびき",
     "pos": [
       "n",
@@ -657,7 +660,7 @@
   },
   {
     "id": "n1-v-1066",
-    "word": "口吟む",
+    "word": "口ずさむ",
     "reading": "くちずさむ",
     "pos": [
       "v5",
@@ -668,7 +671,11 @@
       "to sing to oneself",
       "to croon"
     ],
-    "hint": "to humble"
+    "hint": "to humble",
+    "alt": [
+      "口遊む",
+      "口吟む"
+    ]
   },
   {
     "id": "n1-v-1067",

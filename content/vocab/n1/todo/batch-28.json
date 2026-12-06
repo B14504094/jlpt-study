@@ -18,6 +18,7 @@
     "word": "巧み",
     "reading": "たくみ",
     "pos": [
+      "adj-na",
       "n"
     ],
     "en": [
@@ -359,7 +360,7 @@
   },
   {
     "id": "n1-v-1646",
-    "word": "辿り着く",
+    "word": "たどり着く",
     "reading": "たどりつく",
     "pos": [
       "v5",
@@ -370,7 +371,10 @@
       "to reach (at last)",
       "to (manage to) get to"
     ],
-    "hint": "to reach, to make it somehow"
+    "hint": "to reach, to make it somehow",
+    "alt": [
+      "辿り着く"
+    ]
   },
   {
     "id": "n1-v-1647",
@@ -483,7 +487,7 @@
   },
   {
     "id": "n1-v-1654",
-    "word": "溜まり",
+    "word": "たまり",
     "reading": "たまり",
     "pos": [
       "n"
@@ -491,7 +495,10 @@
     "en": [
       "gathering spot"
     ],
-    "hint": "collected things, gathering place, arrears"
+    "hint": "collected things, gathering place, arrears",
+    "alt": [
+      "溜まり"
+    ]
   },
   {
     "id": "n1-v-1655",
@@ -858,7 +865,7 @@
   },
   {
     "id": "n1-v-1680",
-    "word": "蛋白質",
+    "word": "たんぱく質",
     "reading": "たんぱくしつ",
     "pos": [
       "n"
@@ -866,6 +873,9 @@
     "en": [
       "protein"
     ],
-    "hint": "protein"
+    "hint": "protein",
+    "alt": [
+      "蛋白質"
+    ]
   }
 ]

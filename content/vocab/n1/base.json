@@ -1380,7 +1380,7 @@
   },
   {
     "id": "n1-v-0087",
-    "word": "心掛け",
+    "word": "心がけ",
     "reading": "こころがけ",
     "pos": [
       "n"
@@ -1391,11 +1391,14 @@
       "attention"
     ],
     "hint": "readiness, intention, aim",
-    "jmdictId": "1360500"
+    "jmdictId": "1360500",
+    "alt": [
+      "心掛け"
+    ]
   },
   {
     "id": "n1-v-0088",
-    "word": "心掛ける",
+    "word": "心がける",
     "reading": "こころがける",
     "pos": [
       "v1",
@@ -1408,7 +1411,10 @@
       "to try"
     ],
     "hint": "to bear in mind, to aim to do",
-    "jmdictId": "1360610"
+    "jmdictId": "1360610",
+    "alt": [
+      "心掛ける"
+    ]
   },
   {
     "id": "n1-v-0089",
@@ -1569,7 +1575,7 @@
   },
   {
     "id": "n1-v-0099",
-    "word": "〜こす",
+    "word": "こす",
     "reading": "こす",
     "pos": [
       "v5",
@@ -3304,7 +3310,7 @@
   },
   {
     "id": "n1-v-0208",
-    "word": "〜さらう",
+    "word": "さらう",
     "reading": "さらう",
     "pos": [
       "v5",
@@ -3635,7 +3641,7 @@
   },
   {
     "id": "n1-v-0230",
-    "word": "仕上",
+    "word": "仕上げ",
     "reading": "しあげ",
     "pos": [
       "n"
@@ -3646,7 +3652,10 @@
       "finishing touches"
     ],
     "hint": "end, finishing touches",
-    "jmdictId": "1594040"
+    "jmdictId": "1594040",
+    "alt": [
+      "仕上"
+    ]
   },
   {
     "id": "n1-v-0231",
@@ -3818,7 +3827,7 @@
   },
   {
     "id": "n1-v-0242",
-    "word": "仕掛",
+    "word": "仕掛け",
     "reading": "しかけ",
     "pos": [
       "n"
@@ -3829,7 +3838,10 @@
       "mechanism"
     ],
     "hint": "device, trick, mechanism",
-    "jmdictId": "1594100"
+    "jmdictId": "1594100",
+    "alt": [
+      "仕掛"
+    ]
   },
   {
     "id": "n1-v-0243",
@@ -5066,7 +5078,7 @@
   },
   {
     "id": "n1-v-0320",
-    "word": "とぎれる",
+    "word": "途切れる",
     "reading": "とぎれる",
     "pos": [
       "v1",
@@ -5331,7 +5343,7 @@
   },
   {
     "id": "n1-v-0336",
-    "word": "戸締り",
+    "word": "戸締まり",
     "reading": "とじまり",
     "pos": [
       "n",
@@ -5345,7 +5357,10 @@
       "fastening the doors"
     ],
     "hint": "closing up, locking the doors",
-    "jmdictId": "1267060"
+    "jmdictId": "1267060",
+    "alt": [
+      "戸締り"
+    ]
   },
   {
     "id": "n1-v-0337",
@@ -5456,7 +5471,7 @@
   },
   {
     "id": "n1-v-0344",
-    "word": "とって",
+    "word": "取っ手",
     "reading": "とって",
     "pos": [
       "n"
@@ -5899,7 +5914,7 @@
   },
   {
     "id": "n1-v-0372",
-    "word": "取扱",
+    "word": "取り扱い",
     "reading": "とりあつかい",
     "pos": [
       "n"
@@ -5910,7 +5925,11 @@
       "handling"
     ],
     "hint": "treatment, handling, management",
-    "jmdictId": "1598990"
+    "jmdictId": "1598990",
+    "alt": [
+      "取扱",
+      "取扱い"
+    ]
   },
   {
     "id": "n1-v-0373",
@@ -6205,9 +6224,6 @@
       "above all"
     ],
     "hint": "especially, above all",
-    "alt": [
-      "副"
-    ],
     "jmdictId": "1599150"
   },
   {
@@ -6617,7 +6633,7 @@
   },
   {
     "id": "n1-v-0417",
-    "word": "情無い",
+    "word": "情けない",
     "reading": "なさけない",
     "pos": [
       "adj-i"
@@ -6629,11 +6645,14 @@
       "shameful"
     ],
     "hint": "miserable, pitiable, shameful",
-    "jmdictId": "1599480"
+    "jmdictId": "1599480",
+    "alt": [
+      "情無い"
+    ]
   },
   {
     "id": "n1-v-0418",
-    "word": "情深い",
+    "word": "情け深い",
     "reading": "なさけぶかい",
     "pos": [
       "adj-i"
@@ -6645,7 +6664,10 @@
       "charitable"
     ],
     "hint": "tender-hearted, compassionate",
-    "jmdictId": "1599490"
+    "jmdictId": "1599490",
+    "alt": [
+      "情深い"
+    ]
   },
   {
     "id": "n1-v-0419",
@@ -6892,7 +6914,7 @@
   },
   {
     "id": "n1-v-0434",
-    "word": "嘗める",
+    "word": "なめる",
     "reading": "なめる",
     "pos": [
       "v1",
@@ -6906,7 +6928,11 @@
       "to experience (esp. a hardship)"
     ],
     "hint": "to lick; to experience; to make fun of",
-    "jmdictId": "1571320"
+    "jmdictId": "1571320",
+    "alt": [
+      "嘗める",
+      "舐める"
+    ]
   },
   {
     "id": "n1-v-0435",
@@ -7020,7 +7046,7 @@
   },
   {
     "id": "n1-v-0442",
-    "word": "馴々しい",
+    "word": "なれなれしい",
     "reading": "なれなれしい",
     "pos": [
       "adj-i"
@@ -7032,7 +7058,11 @@
       "too friendly"
     ],
     "hint": "familiar, make free with",
-    "jmdictId": "1459780"
+    "jmdictId": "1459780",
+    "alt": [
+      "馴れ馴れしい",
+      "馴々しい"
+    ]
   },
   {
     "id": "n1-v-0443",
@@ -7268,7 +7298,7 @@
   },
   {
     "id": "n1-v-0458",
-    "word": "にせ物",
+    "word": "偽物",
     "reading": "にせもの",
     "pos": [
       "n"
@@ -7279,7 +7309,10 @@
       "counterfeit"
     ],
     "hint": "imitation, counterfeit",
-    "jmdictId": "1577800"
+    "jmdictId": "1577800",
+    "alt": [
+      "にせ物"
+    ]
   },
   {
     "id": "n1-v-0459",
@@ -7661,7 +7694,7 @@
   },
   {
     "id": "n1-v-0482",
-    "word": "ねじまわし",
+    "word": "ねじ回し",
     "reading": "ねじまわし",
     "pos": [
       "n"
@@ -8098,7 +8131,7 @@
   },
   {
     "id": "n1-v-0510",
-    "word": "軒並",
+    "word": "軒並み",
     "reading": "のきなみ",
     "pos": [
       "n"
@@ -8107,7 +8140,10 @@
       "row of houses"
     ],
     "hint": "row of houses; uniformly",
-    "jmdictId": "1260380"
+    "jmdictId": "1260380",
+    "alt": [
+      "軒並"
+    ]
   },
   {
     "id": "n1-v-0511",
@@ -9286,8 +9322,8 @@
   },
   {
     "id": "n1-v-0584",
-    "word": "インターフォン",
-    "reading": "インターフォン",
+    "word": "インターホン",
+    "reading": "インターホン",
     "pos": [
       "n"
     ],
@@ -9295,7 +9331,10 @@
       "intercom"
     ],
     "hint": "entry phone, intercom",
-    "jmdictId": "1022990"
+    "jmdictId": "1022990",
+    "alt": [
+      "インターフォン"
+    ]
   },
   {
     "id": "n1-v-0585",
@@ -9436,7 +9475,7 @@
   },
   {
     "id": "n1-v-0594",
-    "word": "受身",
+    "word": "受け身",
     "reading": "うけみ",
     "pos": [
       "n",
@@ -9450,11 +9489,14 @@
       "passiveness"
     ],
     "hint": "passive, passive voice",
-    "jmdictId": "1329860"
+    "jmdictId": "1329860",
+    "alt": [
+      "受身"
+    ]
   },
   {
     "id": "n1-v-0595",
-    "word": "受持ち",
+    "word": "受け持ち",
     "reading": "うけもち",
     "pos": [
       "n",
@@ -9466,7 +9508,10 @@
       "(one's) assignment"
     ],
     "hint": "charge (of something), matter in one's charge",
-    "jmdictId": "1588070"
+    "jmdictId": "1588070",
+    "alt": [
+      "受持ち"
+    ]
   },
   {
     "id": "n1-v-0596",
@@ -9695,7 +9740,7 @@
   },
   {
     "id": "n1-v-0610",
-    "word": "空ろ",
+    "word": "うつろ",
     "reading": "うつろ",
     "pos": [
       "adj-na"
@@ -9707,7 +9752,11 @@
       "vacant (expression, stare, etc.)"
     ],
     "hint": "blank, hollow, empty",
-    "jmdictId": "1588340"
+    "jmdictId": "1588340",
+    "alt": [
+      "虚ろ",
+      "空ろ"
+    ]
   },
   {
     "id": "n1-v-0611",
@@ -10476,24 +10525,6 @@
     "jmdictId": "1432350"
   },
   {
-    "id": "n1-v-0660",
-    "word": "おいて",
-    "reading": "おいて",
-    "pos": [
-      "exp"
-    ],
-    "en": [
-      "at (a time or place)",
-      "in",
-      "on"
-    ],
-    "hint": "at, in, on",
-    "alt": [
-      "於いて"
-    ],
-    "jmdictId": "1178920"
-  },
-  {
     "id": "n1-v-0661",
     "word": "老いる",
     "reading": "おいる",
@@ -10855,7 +10886,7 @@
   },
   {
     "id": "n1-v-0683",
-    "word": "〜おごる",
+    "word": "おごる",
     "reading": "おごる",
     "pos": [
       "v5",
@@ -11149,7 +11180,7 @@
   },
   {
     "id": "n1-v-0701",
-    "word": "落葉",
+    "word": "落ち葉",
     "reading": "おちば",
     "pos": [
       "n"
@@ -11160,7 +11191,10 @@
       "falling leaves"
     ],
     "hint": "fallen leaves",
-    "jmdictId": "1585070"
+    "jmdictId": "1585070",
+    "alt": [
+      "落葉"
+    ]
   },
   {
     "id": "n1-v-0702",
@@ -11340,7 +11374,7 @@
   },
   {
     "id": "n1-v-0713",
-    "word": "怯える",
+    "word": "おびえる",
     "reading": "おびえる",
     "pos": [
       "v1",
@@ -11353,7 +11387,10 @@
       "to be scared (of)"
     ],
     "hint": "to become frightened",
-    "jmdictId": "1236630"
+    "jmdictId": "1236630",
+    "alt": [
+      "怯える"
+    ]
   },
   {
     "id": "n1-v-0714",
@@ -11483,7 +11520,7 @@
   },
   {
     "id": "n1-v-0722",
-    "word": "思い付き",
+    "word": "思いつき",
     "reading": "おもいつき",
     "pos": [
       "n"
@@ -11494,7 +11531,10 @@
       "fancy"
     ],
     "hint": "plan, idea, suggestion",
-    "jmdictId": "1309380"
+    "jmdictId": "1309380",
+    "alt": [
+      "思い付き"
+    ]
   },
   {
     "id": "n1-v-0723",
@@ -12554,7 +12594,7 @@
   },
   {
     "id": "n1-v-0789",
-    "word": "顔付き",
+    "word": "顔つき",
     "reading": "かおつき",
     "pos": [
       "n"
@@ -12565,7 +12605,10 @@
       "face"
     ],
     "hint": "facial expression",
-    "jmdictId": "1217850"
+    "jmdictId": "1217850",
+    "alt": [
+      "顔付き"
+    ]
   },
   {
     "id": "n1-v-0790",
@@ -12914,7 +12957,7 @@
   },
   {
     "id": "n1-v-0812",
-    "word": "賭",
+    "word": "賭け",
     "reading": "かけ",
     "pos": [
       "n"
@@ -12925,7 +12968,10 @@
       "stake"
     ],
     "hint": "betting, gambling, a gamble",
-    "jmdictId": "1590040"
+    "jmdictId": "1590040",
+    "alt": [
+      "賭"
+    ]
   },
   {
     "id": "n1-v-0813",
@@ -13090,7 +13136,7 @@
   },
   {
     "id": "n1-v-0823",
-    "word": "箇条書",
+    "word": "箇条書き",
     "reading": "かじょうがき",
     "pos": [
       "n"
@@ -13101,7 +13147,10 @@
       "itemization"
     ],
     "hint": "itemized form, itemization",
-    "jmdictId": "1590280"
+    "jmdictId": "1590280",
+    "alt": [
+      "箇条書"
+    ]
   },
   {
     "id": "n1-v-0824",
@@ -13842,7 +13891,7 @@
   },
   {
     "id": "n1-v-0869",
-    "word": "体付き",
+    "word": "体つき",
     "reading": "からだつき",
     "pos": [
       "n"
@@ -13852,7 +13901,10 @@
       "figure"
     ],
     "hint": "body build, figure",
-    "jmdictId": "1409680"
+    "jmdictId": "1409680",
+    "alt": [
+      "体付き"
+    ]
   },
   {
     "id": "n1-v-0870",
@@ -13873,7 +13925,7 @@
   },
   {
     "id": "n1-v-0871",
-    "word": "かりに",
+    "word": "仮に",
     "reading": "かりに",
     "pos": [
       "adv"
@@ -13945,7 +13997,7 @@
   },
   {
     "id": "n1-v-0876",
-    "word": "交す",
+    "word": "交わす",
     "reading": "かわす",
     "pos": [
       "v5",
@@ -13956,11 +14008,14 @@
       "to exchange (messages, greetings, arguments, etc.)"
     ],
     "hint": "to exchange",
-    "jmdictId": "1590750"
+    "jmdictId": "1590750",
+    "alt": [
+      "交す"
+    ]
   },
   {
     "id": "n1-v-0877",
-    "word": "代る代る",
+    "word": "代わる代わる",
     "reading": "かわるがわる",
     "pos": [
       "adv"
@@ -13970,7 +14025,10 @@
       "by turns"
     ],
     "hint": "alternately",
-    "jmdictId": "1590830"
+    "jmdictId": "1590830",
+    "alt": [
+      "代る代る"
+    ]
   },
   {
     "id": "n1-v-0878",
@@ -14454,7 +14512,7 @@
   },
   {
     "id": "n1-v-0908",
-    "word": "完ぺき",
+    "word": "完璧",
     "reading": "かんぺき",
     "pos": [
       "n",
@@ -14467,7 +14525,10 @@
       "flawless"
     ],
     "hint": "perfection, completeness, flawless",
-    "jmdictId": "1590970"
+    "jmdictId": "1590970",
+    "alt": [
+      "完ぺき"
+    ]
   },
   {
     "id": "n1-v-0909",
@@ -14955,7 +15016,7 @@
   },
   {
     "id": "n1-v-0939",
-    "word": "兆",
+    "word": "兆し",
     "reading": "きざし",
     "pos": [
       "n"
@@ -14966,7 +15027,10 @@
       "omen"
     ],
     "hint": "sign, omen, indication",
-    "jmdictId": "1591160"
+    "jmdictId": "1591160",
+    "alt": [
+      "兆"
+    ]
   },
   {
     "id": "n1-v-0940",
@@ -15063,7 +15127,7 @@
   },
   {
     "id": "n1-v-0946",
-    "word": "傷付く",
+    "word": "傷つく",
     "reading": "きずつく",
     "pos": [
       "v5",
@@ -15075,11 +15139,14 @@
       "to get injured"
     ],
     "hint": "to be hurt, to be wounded, to get injured",
-    "jmdictId": "1591240"
+    "jmdictId": "1591240",
+    "alt": [
+      "傷付く"
+    ]
   },
   {
     "id": "n1-v-0947",
-    "word": "傷付ける",
+    "word": "傷つける",
     "reading": "きずつける",
     "pos": [
       "v1",
@@ -15090,7 +15157,10 @@
       "to hurt someone's feelings (pride, etc.)"
     ],
     "hint": "to wound, to hurt someone's feelings",
-    "jmdictId": "1345930"
+    "jmdictId": "1345930",
+    "alt": [
+      "傷付ける"
+    ]
   },
   {
     "id": "n1-v-0948",
@@ -15505,7 +15575,7 @@
   },
   {
     "id": "n1-v-0974",
-    "word": "きまりわるい",
+    "word": "きまり悪い",
     "reading": "きまりわるい",
     "pos": [
       "adj-i"
@@ -15516,7 +15586,10 @@
       "ashamed"
     ],
     "hint": "feeling awkward, being ashamed",
-    "jmdictId": "1254160"
+    "jmdictId": "1254160",
+    "alt": [
+      "決まり悪い"
+    ]
   },
   {
     "id": "n1-v-0975",
@@ -16539,7 +16612,7 @@
   },
   {
     "id": "n1-v-1038",
-    "word": "切替",
+    "word": "切り替え",
     "reading": "きりかえ",
     "pos": [
       "n"
@@ -16550,7 +16623,10 @@
       "replacement"
     ],
     "hint": "exchange, conversion, switchover",
-    "jmdictId": "1591760"
+    "jmdictId": "1591760",
+    "alt": [
+      "切替"
+    ]
   },
   {
     "id": "n1-v-1039",
@@ -16928,7 +17004,7 @@
   },
   {
     "id": "n1-v-1062",
-    "word": "〜くじ",
+    "word": "くじ",
     "reading": "くじ",
     "pos": [
       "n"
@@ -16943,7 +17019,7 @@
   },
   {
     "id": "n1-v-1063",
-    "word": "くじびき",
+    "word": "くじ引き",
     "reading": "くじびき",
     "pos": [
       "n",
@@ -16988,7 +17064,7 @@
   },
   {
     "id": "n1-v-1066",
-    "word": "口吟む",
+    "word": "口ずさむ",
     "reading": "くちずさむ",
     "pos": [
       "v5",
@@ -17001,7 +17077,11 @@
       "to croon"
     ],
     "hint": "to humble",
-    "jmdictId": "1275720"
+    "jmdictId": "1275720",
+    "alt": [
+      "口遊む",
+      "口吟む"
+    ]
   },
   {
     "id": "n1-v-1067",
@@ -18387,7 +18467,7 @@
   },
   {
     "id": "n1-v-1152",
-    "word": "仕組",
+    "word": "仕組み",
     "reading": "しくみ",
     "pos": [
       "n"
@@ -18398,7 +18478,10 @@
       "arrangement"
     ],
     "hint": "structure, mechanism",
-    "jmdictId": "1594180"
+    "jmdictId": "1594180",
+    "alt": [
+      "仕組"
+    ]
   },
   {
     "id": "n1-v-1153",
@@ -18419,10 +18502,10 @@
     "word": "湿気る",
     "reading": "しける",
     "pos": [
-      "v1",
+      "v5",
       "vi"
     ],
-    "verbGroup": 2,
+    "verbGroup": 1,
     "en": [
       "to get damp",
       "to get moist",
@@ -19302,7 +19385,7 @@
   },
   {
     "id": "n1-v-1209",
-    "word": "〜あせる",
+    "word": "あせる",
     "reading": "あせる",
     "pos": [
       "v1",
@@ -19315,7 +19398,10 @@
       "to discolour"
     ],
     "hint": "to fade, to discolor",
-    "jmdictId": "1572410"
+    "jmdictId": "1572410",
+    "alt": [
+      "褪せる"
+    ]
   },
   {
     "id": "n1-v-1210",
@@ -20042,7 +20128,7 @@
   },
   {
     "id": "n1-v-1255",
-    "word": "〜合せ",
+    "word": "〜合わせ",
     "reading": "あわせ",
     "pos": [
       "n",
@@ -20055,7 +20141,10 @@
       "facing"
     ],
     "hint": "in all",
-    "jmdictId": "1284470"
+    "jmdictId": "1284470",
+    "alt": [
+      "〜合せ"
+    ]
   },
   {
     "id": "n1-v-1256",
@@ -20209,8 +20298,8 @@
   },
   {
     "id": "n1-v-1265",
-    "word": "イェス",
-    "reading": "イェス",
+    "word": "イエス",
+    "reading": "イエス",
     "pos": [
       "int"
     ],
@@ -20218,7 +20307,10 @@
       "yes"
     ],
     "hint": "yes; Jesus",
-    "jmdictId": "2843921"
+    "jmdictId": "2843921",
+    "alt": [
+      "イェス"
+    ]
   },
   {
     "id": "n1-v-1266",
@@ -20301,7 +20393,7 @@
   },
   {
     "id": "n1-v-1271",
-    "word": "生き甲斐",
+    "word": "生きがい",
     "reading": "いきがい",
     "pos": [
       "n"
@@ -20312,7 +20404,10 @@
       "purpose in life"
     ],
     "hint": "something one lives for, very important",
-    "jmdictId": "1378550"
+    "jmdictId": "1378550",
+    "alt": [
+      "生き甲斐"
+    ]
   },
   {
     "id": "n1-v-1272",
@@ -20382,7 +20477,7 @@
   },
   {
     "id": "n1-v-1276",
-    "word": "〜生ける, 活ける",
+    "word": "生ける",
     "reading": "いける",
     "pos": [
       "v1",
@@ -20394,7 +20489,10 @@
       "to plant"
     ],
     "hint": "to arrange (flowers)",
-    "jmdictId": "1587190"
+    "jmdictId": "1587190",
+    "alt": [
+      "活ける"
+    ]
   },
   {
     "id": "n1-v-1277",
@@ -21164,21 +21262,6 @@
     "jmdictId": "1580510"
   },
   {
-    "id": "n1-v-1324",
-    "word": "情緒",
-    "reading": "じょうしょ",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "emotion",
-      "feeling"
-    ],
-    "hint": "emotion, feeling",
-    "jmdictId": "1580510"
-  },
-  {
     "id": "n1-v-1325",
     "word": "象徴",
     "reading": "しょうちょう",
@@ -21311,7 +21394,7 @@
   },
   {
     "id": "n1-v-1333",
-    "word": "蒸溜",
+    "word": "蒸留",
     "reading": "じょうりゅう",
     "pos": [
       "n",
@@ -21323,7 +21406,10 @@
       "distillation"
     ],
     "hint": "distillation",
-    "jmdictId": "1356970"
+    "jmdictId": "1356970",
+    "alt": [
+      "蒸溜"
+    ]
   },
   {
     "id": "n1-v-1334",
@@ -21764,7 +21850,7 @@
     "word": "〜心",
     "reading": "しん",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "heart",
@@ -22405,8 +22491,11 @@
     "word": "推理",
     "reading": "すいり",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vt"
     ],
+    "verbGroup": 3,
     "en": [
       "mystery genre",
       "detective genre"
@@ -22512,7 +22601,7 @@
   },
   {
     "id": "n1-v-1408",
-    "word": "〜すくう",
+    "word": "すくう",
     "reading": "すくう",
     "pos": [
       "v5",
@@ -22524,7 +22613,10 @@
       "to ladle out"
     ],
     "hint": "to scoop",
-    "jmdictId": "1226200"
+    "jmdictId": "1226200",
+    "alt": [
+      "掬う"
+    ]
   },
   {
     "id": "n1-v-1409",
@@ -22816,7 +22908,7 @@
   },
   {
     "id": "n1-v-1428",
-    "word": "すみやか",
+    "word": "速やか",
     "reading": "すみやか",
     "pos": [
       "adj-na"
@@ -22888,7 +22980,7 @@
   },
   {
     "id": "n1-v-1433",
-    "word": "すれちがい",
+    "word": "すれ違い",
     "reading": "すれちがい",
     "pos": [
       "n"
@@ -23577,20 +23669,6 @@
     ],
     "hint": "section",
     "jmdictId": "1074490"
-  },
-  {
-    "id": "n1-v-1477",
-    "word": "世辞",
-    "reading": "せじ",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "flattery",
-      "compliment"
-    ],
-    "hint": "flattery, compliment",
-    "jmdictId": "1374060"
   },
   {
     "id": "n1-v-1478",
@@ -24565,7 +24643,7 @@
     "word": "相対",
     "reading": "そうたい",
     "pos": [
-      "exp"
+      "n"
     ],
     "en": [
       "relative"
@@ -24790,7 +24868,7 @@
   },
   {
     "id": "n1-v-1551",
-    "word": "損う",
+    "word": "損なう",
     "reading": "そこなう",
     "pos": [
       "v5",
@@ -24803,7 +24881,10 @@
       "to injure"
     ],
     "hint": "to harm, to hurt",
-    "jmdictId": "1596510"
+    "jmdictId": "1596510",
+    "alt": [
+      "損う"
+    ]
   },
   {
     "id": "n1-v-1552",
@@ -25090,7 +25171,7 @@
   },
   {
     "id": "n1-v-1569",
-    "word": "〜そり",
+    "word": "そり",
     "reading": "そり",
     "pos": [
       "n"
@@ -25905,7 +25986,7 @@
   },
   {
     "id": "n1-v-1619",
-    "word": "焚火",
+    "word": "たき火",
     "reading": "たきび",
     "pos": [
       "n",
@@ -25920,7 +26001,11 @@
       "open fire (e.g. in a kitchen)"
     ],
     "hint": "(open) fire",
-    "jmdictId": "1504680"
+    "jmdictId": "1504680",
+    "alt": [
+      "焚き火",
+      "焚火"
+    ]
   },
   {
     "id": "n1-v-1620",
@@ -25960,8 +26045,10 @@
     "word": "巧み",
     "reading": "たくみ",
     "pos": [
+      "adj-na",
       "n"
     ],
+    "adjType": "na",
     "en": [
       "craft",
       "craftsmanship",
@@ -26338,7 +26425,7 @@
   },
   {
     "id": "n1-v-1646",
-    "word": "辿り着く",
+    "word": "たどり着く",
     "reading": "たどりつく",
     "pos": [
       "v5",
@@ -26351,7 +26438,10 @@
       "to (manage to) get to"
     ],
     "hint": "to reach, to make it somehow",
-    "jmdictId": "1416680"
+    "jmdictId": "1416680",
+    "alt": [
+      "辿り着く"
+    ]
   },
   {
     "id": "n1-v-1647",
@@ -26477,7 +26567,7 @@
   },
   {
     "id": "n1-v-1654",
-    "word": "溜まり",
+    "word": "たまり",
     "reading": "たまり",
     "pos": [
       "n"
@@ -26486,7 +26576,10 @@
       "gathering spot"
     ],
     "hint": "collected things, gathering place, arrears",
-    "jmdictId": "1552620"
+    "jmdictId": "1552620",
+    "alt": [
+      "溜まり"
+    ]
   },
   {
     "id": "n1-v-1655",
@@ -26893,7 +26986,7 @@
   },
   {
     "id": "n1-v-1680",
-    "word": "蛋白質",
+    "word": "たんぱく質",
     "reading": "たんぱくしつ",
     "pos": [
       "n"
@@ -26902,7 +26995,10 @@
       "protein"
     ],
     "hint": "protein",
-    "jmdictId": "1419070"
+    "jmdictId": "1419070",
+    "alt": [
+      "蛋白質"
+    ]
   },
   {
     "id": "n1-v-1681",
@@ -27790,8 +27886,11 @@
     "word": "直面",
     "reading": "ちょくめん",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vi"
     ],
+    "verbGroup": 3,
     "en": [
       "confrontation"
     ],
@@ -28217,7 +28316,7 @@
   },
   {
     "id": "n1-v-1762",
-    "word": "月並",
+    "word": "月並み",
     "reading": "つきなみ",
     "pos": [
       "n",
@@ -28230,11 +28329,14 @@
       "conventional"
     ],
     "hint": "conventional, trite, common",
-    "jmdictId": "1255810"
+    "jmdictId": "1255810",
+    "alt": [
+      "月並"
+    ]
   },
   {
     "id": "n1-v-1763",
-    "word": "継目",
+    "word": "継ぎ目",
     "reading": "つぎめ",
     "pos": [
       "n"
@@ -28245,7 +28347,10 @@
       "joining point"
     ],
     "hint": "joint, seam",
-    "jmdictId": "1251860"
+    "jmdictId": "1251860",
+    "alt": [
+      "継目"
+    ]
   },
   {
     "id": "n1-v-1764",
@@ -28380,7 +28485,7 @@
   },
   {
     "id": "n1-v-1772",
-    "word": "〜つじつま",
+    "word": "つじつま",
     "reading": "つじつま",
     "pos": [
       "n"
@@ -28421,9 +28526,6 @@
       "to nudge"
     ],
     "hint": "to thrust, to strike, to attack; to poke, to nudge, to pick at",
-    "alt": [
-      "突く"
-    ],
     "jmdictId": "1456895"
   },
   {
@@ -28574,7 +28676,8 @@
     "reading": "つのる",
     "pos": [
       "v5",
-      "vt"
+      "vt",
+      "vi"
     ],
     "verbGroup": 1,
     "en": [
@@ -28637,7 +28740,7 @@
   },
   {
     "id": "n1-v-1788",
-    "word": "〜つぶる",
+    "word": "つぶる",
     "reading": "つぶる",
     "pos": [
       "v5",
@@ -28653,7 +28756,7 @@
   },
   {
     "id": "n1-v-1789",
-    "word": "壷",
+    "word": "つぼ",
     "reading": "つぼ",
     "pos": [
       "n"
@@ -28664,11 +28767,15 @@
       "vase"
     ],
     "hint": "jar, pot, vase",
-    "jmdictId": "1433870"
+    "jmdictId": "1433870",
+    "alt": [
+      "壺",
+      "壷"
+    ]
   },
   {
     "id": "n1-v-1790",
-    "word": "蕾",
+    "word": "つぼみ",
     "reading": "つぼみ",
     "pos": [
       "n"
@@ -28677,7 +28784,10 @@
       "(flower) bud"
     ],
     "hint": "bud, flower bud",
-    "jmdictId": "1571800"
+    "jmdictId": "1571800",
+    "alt": [
+      "蕾"
+    ]
   },
   {
     "id": "n1-v-1791",
@@ -28747,7 +28857,7 @@
   },
   {
     "id": "n1-v-1795",
-    "word": "吊り革",
+    "word": "つり革",
     "reading": "つりかわ",
     "pos": [
       "n"
@@ -28757,7 +28867,10 @@
       "hanging strap"
     ],
     "hint": "strap",
-    "jmdictId": "1773770"
+    "jmdictId": "1773770",
+    "alt": [
+      "吊り革"
+    ]
   },
   {
     "id": "n1-v-1796",
@@ -28864,8 +28977,8 @@
   },
   {
     "id": "n1-v-1802",
-    "word": "ティシュペーパー",
-    "reading": "ティシュペーパー",
+    "word": "ティッシュペーパー",
+    "reading": "ティッシュペーパー",
     "pos": [
       "n"
     ],
@@ -28875,7 +28988,10 @@
       "facial tissue"
     ],
     "hint": "tissue",
-    "jmdictId": "1079110"
+    "jmdictId": "1079110",
+    "alt": [
+      "ティシュペーパー"
+    ]
   },
   {
     "id": "n1-v-1803",
@@ -29396,7 +29512,7 @@
   },
   {
     "id": "n1-v-1836",
-    "word": "手引",
+    "word": "手引き",
     "reading": "てびき",
     "pos": [
       "n",
@@ -29410,7 +29526,10 @@
       "acting as guide"
     ],
     "hint": "guidance, guide, introduction",
-    "jmdictId": "1598410"
+    "jmdictId": "1598410",
+    "alt": [
+      "手引"
+    ]
   },
   {
     "id": "n1-v-1837",
@@ -29785,8 +29904,8 @@
   },
   {
     "id": "n1-v-1861",
-    "word": "ロープウエイ",
-    "reading": "ロープウエイ",
+    "word": "ロープウェイ",
+    "reading": "ロープウェイ",
     "pos": [
       "n"
     ],
@@ -29796,7 +29915,10 @@
       "aerial lift"
     ],
     "hint": "ropeway, aerial tram",
-    "jmdictId": "1146760"
+    "jmdictId": "1146760",
+    "alt": [
+      "ロープウエイ"
+    ]
   },
   {
     "id": "n1-v-1862",
@@ -30036,7 +30158,7 @@
   },
   {
     "id": "n1-v-1878",
-    "word": "割当",
+    "word": "割り当て",
     "reading": "わりあて",
     "pos": [
       "n"
@@ -30047,15 +30169,18 @@
       "allocation"
     ],
     "hint": "allotment, allocation, quota",
-    "jmdictId": "1606820"
+    "jmdictId": "1606820",
+    "alt": [
+      "割当"
+    ]
   },
   {
     "id": "n1-v-1879",
-    "word": "割込む",
+    "word": "割り込む",
     "reading": "わりこむ",
     "pos": [
       "v5",
-      "vt"
+      "vi"
     ],
     "verbGroup": 1,
     "en": [
@@ -30064,7 +30189,10 @@
       "to wedge oneself into"
     ],
     "hint": "to cut in, to disturb",
-    "jmdictId": "1606870"
+    "jmdictId": "1606870",
+    "alt": [
+      "割込む"
+    ]
   },
   {
     "id": "n1-v-1880",
@@ -31888,24 +32016,6 @@
     "jmdictId": "1334750"
   },
   {
-    "id": "n1-v-1993",
-    "word": "執着",
-    "reading": "しゅうじゃく",
-    "pos": [
-      "n",
-      "vs",
-      "vi"
-    ],
-    "verbGroup": 3,
-    "en": [
-      "attachment",
-      "adhesion",
-      "insistence"
-    ],
-    "hint": "attachment, adhesion, tenacity",
-    "jmdictId": "1594740"
-  },
-  {
     "id": "n1-v-1994",
     "word": "執着",
     "reading": "しゅうちゃく",
@@ -32650,8 +32760,8 @@
   },
   {
     "id": "n1-v-2039",
-    "word": "フィルタ",
-    "reading": "フィルタ",
+    "word": "フィルター",
+    "reading": "フィルター",
     "pos": [
       "n"
     ],
@@ -32659,7 +32769,10 @@
       "filter"
     ],
     "hint": "filter",
-    "jmdictId": "1109330"
+    "jmdictId": "1109330",
+    "alt": [
+      "フィルタ"
+    ]
   },
   {
     "id": "n1-v-2040",
@@ -36105,7 +36218,7 @@
   },
   {
     "id": "n1-v-2253",
-    "word": "前売",
+    "word": "前売り",
     "reading": "まえうり",
     "pos": [
       "n",
@@ -36118,7 +36231,10 @@
       "booking"
     ],
     "hint": "advance sale, booking",
-    "jmdictId": "1603780"
+    "jmdictId": "1603780",
+    "alt": [
+      "前売"
+    ]
   },
   {
     "id": "n1-v-2254",
@@ -36414,7 +36530,7 @@
   },
   {
     "id": "n1-v-2272",
-    "word": "〜またがる",
+    "word": "またがる",
     "reading": "またがる",
     "pos": [
       "v5",
@@ -36522,7 +36638,7 @@
   },
   {
     "id": "n1-v-2279",
-    "word": "まと",
+    "word": "的",
     "reading": "まと",
     "pos": [
       "n"
@@ -37068,7 +37184,7 @@
   },
   {
     "id": "n1-v-2314",
-    "word": "見せ物",
+    "word": "見世物",
     "reading": "みせもの",
     "pos": [
       "n"
@@ -37079,7 +37195,10 @@
       "spectacle"
     ],
     "hint": "show, exhibition",
-    "jmdictId": "1259240"
+    "jmdictId": "1259240",
+    "alt": [
+      "見せ物"
+    ]
   },
   {
     "id": "n1-v-2315",
@@ -38195,7 +38314,7 @@
   },
   {
     "id": "n1-v-2384",
-    "word": "目覚しい",
+    "word": "目覚ましい",
     "reading": "めざましい",
     "pos": [
       "adj-i"
@@ -38207,7 +38326,10 @@
       "brilliant"
     ],
     "hint": "brilliant, remarkable",
-    "jmdictId": "1604930"
+    "jmdictId": "1604930",
+    "alt": [
+      "目覚しい"
+    ]
   },
   {
     "id": "n1-v-2385",
@@ -38261,7 +38383,7 @@
   },
   {
     "id": "n1-v-2388",
-    "word": "目付き",
+    "word": "目つき",
     "reading": "めつき",
     "pos": [
       "n"
@@ -38272,7 +38394,10 @@
       "eyes"
     ],
     "hint": "look, expression of the eyes, eyes",
-    "jmdictId": "1535670"
+    "jmdictId": "1535670",
+    "alt": [
+      "目付き"
+    ]
   },
   {
     "id": "n1-v-2389",
@@ -38327,7 +38452,7 @@
   },
   {
     "id": "n1-v-2392",
-    "word": "目盛",
+    "word": "目盛り",
     "reading": "めもり",
     "pos": [
       "n"
@@ -38338,7 +38463,10 @@
       "division"
     ],
     "hint": "scale, gradations",
-    "jmdictId": "1605030"
+    "jmdictId": "1605030",
+    "alt": [
+      "目盛"
+    ]
   },
   {
     "id": "n1-v-2393",
@@ -38410,21 +38538,6 @@
     "id": "n1-v-2397",
     "word": "面目",
     "reading": "めんぼく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "face",
-      "honour",
-      "honor"
-    ],
-    "hint": "face, honor, reputation",
-    "jmdictId": "1533590"
-  },
-  {
-    "id": "n1-v-2398",
-    "word": "面目",
-    "reading": "めんもく",
     "pos": [
       "n"
     ],
@@ -38908,21 +39021,8 @@
     "jmdictId": "1567630"
   },
   {
-    "id": "n1-v-2429",
-    "word": "股",
-    "reading": "もも",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "thigh"
-    ],
-    "hint": "thigh, femur",
-    "jmdictId": "1605310"
-  },
-  {
     "id": "n1-v-2430",
-    "word": "腿",
+    "word": "もも",
     "reading": "もも",
     "pos": [
       "n"
@@ -38931,7 +39031,11 @@
       "thigh"
     ],
     "hint": "thigh, femur",
-    "jmdictId": "1605310"
+    "jmdictId": "1605310",
+    "alt": [
+      "腿",
+      "股"
+    ]
   },
   {
     "id": "n1-v-2431",
@@ -39085,7 +39189,7 @@
     "word": "〜薬",
     "reading": "やく",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "dope",
@@ -39386,7 +39490,7 @@
     "word": "〜油",
     "reading": "ゆ",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "oil"
@@ -40397,7 +40501,7 @@
   },
   {
     "id": "n1-v-2522",
-    "word": "余所見",
+    "word": "よそ見",
     "reading": "よそみ",
     "pos": [
       "n",
@@ -40410,7 +40514,10 @@
       "looking aside"
     ],
     "hint": "looking away, looking aside",
-    "jmdictId": "1544190"
+    "jmdictId": "1544190",
+    "alt": [
+      "余所見"
+    ]
   },
   {
     "id": "n1-v-2523",
@@ -40476,7 +40583,7 @@
   },
   {
     "id": "n1-v-2527",
-    "word": "夜更し",
+    "word": "夜更かし",
     "reading": "よふかし",
     "pos": [
       "n",
@@ -40490,7 +40597,10 @@
       "keeping late hours"
     ],
     "hint": "staying up late, keeping late hours",
-    "jmdictId": "1606000"
+    "jmdictId": "1606000",
+    "alt": [
+      "夜更し"
+    ]
   },
   {
     "id": "n1-v-2528",
@@ -40560,7 +40670,7 @@
   },
   {
     "id": "n1-v-2532",
-    "word": "寄り掛かる",
+    "word": "寄りかかる",
     "reading": "よりかかる",
     "pos": [
       "v5",
@@ -40573,7 +40683,10 @@
       "to lean on"
     ],
     "hint": "to lean against, to recline on, to lean on, to rely on",
-    "jmdictId": "1606110"
+    "jmdictId": "1606110",
+    "alt": [
+      "寄り掛かる"
+    ]
   },
   {
     "id": "n1-v-2533",
@@ -40700,7 +40813,7 @@
   },
   {
     "id": "n1-v-2541",
-    "word": "濫用",
+    "word": "乱用",
     "reading": "らんよう",
     "pos": [
       "n",
@@ -40714,7 +40827,10 @@
       "misappropriation"
     ],
     "hint": "abuse, misuse, using to excess",
-    "jmdictId": "1549120"
+    "jmdictId": "1549120",
+    "alt": [
+      "濫用"
+    ]
   },
   {
     "id": "n1-v-2542",
@@ -42269,7 +42385,7 @@
   },
   {
     "id": "n1-v-2640",
-    "word": "引下げる",
+    "word": "引き下げる",
     "reading": "ひきさげる",
     "pos": [
       "v1",
@@ -42282,7 +42398,10 @@
       "to reduce"
     ],
     "hint": "to pull down, to lower, to reduce, to withdraw",
-    "jmdictId": "1601600"
+    "jmdictId": "1601600",
+    "alt": [
+      "引下げる"
+    ]
   },
   {
     "id": "n1-v-2641",
@@ -42303,7 +42422,7 @@
   },
   {
     "id": "n1-v-2642",
-    "word": "引取る",
+    "word": "引き取る",
     "reading": "ひきとる",
     "pos": [
       "v5",
@@ -42316,7 +42435,10 @@
       "to adopt"
     ],
     "hint": "to take back; to adopt; to leave",
-    "jmdictId": "1168960"
+    "jmdictId": "1168960",
+    "alt": [
+      "引取る"
+    ]
   },
   {
     "id": "n1-v-2643",
@@ -42478,7 +42600,7 @@
   },
   {
     "id": "n1-v-2653",
-    "word": "密か",
+    "word": "ひそか",
     "reading": "ひそか",
     "pos": [
       "adj-na"
@@ -42490,7 +42612,10 @@
       "surreptitious"
     ],
     "hint": "secret, private, surreptitious",
-    "jmdictId": "1612520"
+    "jmdictId": "1612520",
+    "alt": [
+      "密か"
+    ]
   },
   {
     "id": "n1-v-2654",
@@ -42544,7 +42669,7 @@
   },
   {
     "id": "n1-v-2657",
-    "word": "引っ掻く",
+    "word": "引っかく",
     "reading": "ひっかく",
     "pos": [
       "v5",
@@ -42556,7 +42681,10 @@
       "to claw"
     ],
     "hint": "to scratch",
-    "jmdictId": "1169430"
+    "jmdictId": "1169430",
+    "alt": [
+      "引っ掻く"
+    ]
   },
   {
     "id": "n1-v-2658",
@@ -42775,7 +42903,7 @@
   },
   {
     "id": "n1-v-2672",
-    "word": "雛祭",
+    "word": "ひな祭り",
     "reading": "ひなまつり",
     "pos": [
       "n"
@@ -42786,7 +42914,11 @@
       "Girls' Festival"
     ],
     "hint": "Girls' (dolls') Festival",
-    "jmdictId": "1373440"
+    "jmdictId": "1373440",
+    "alt": [
+      "雛祭り",
+      "雛祭"
+    ]
   },
   {
     "id": "n1-v-2673",
@@ -42868,7 +43000,7 @@
   },
   {
     "id": "n1-v-2678",
-    "word": "〜ひび",
+    "word": "ひび",
     "reading": "ひび",
     "pos": [
       "n"
@@ -42982,8 +43114,8 @@
   },
   {
     "id": "n1-v-2685",
-    "word": "びら",
-    "reading": "びら",
+    "word": "ビラ",
+    "reading": "ビラ",
     "pos": [
       "n"
     ],

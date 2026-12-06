@@ -300,13 +300,16 @@
     "word": "推理",
     "reading": "すいり",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vt"
     ],
     "en": [
       "mystery genre",
       "detective genre"
     ],
-    "hint": "reasoning, inference, mystery or detective genre"
+    "hint": "reasoning, inference, mystery or detective genre",
+    "verbGroup": 3
   },
   {
     "id": "n1-v-1402",
@@ -396,7 +399,7 @@
   },
   {
     "id": "n1-v-1408",
-    "word": "〜すくう",
+    "word": "すくう",
     "reading": "すくう",
     "pos": [
       "v5",
@@ -406,7 +409,10 @@
       "to scoop",
       "to ladle out"
     ],
-    "hint": "to scoop"
+    "hint": "to scoop",
+    "alt": [
+      "掬う"
+    ]
   },
   {
     "id": "n1-v-1409",
@@ -672,7 +678,7 @@
   },
   {
     "id": "n1-v-1428",
-    "word": "すみやか",
+    "word": "速やか",
     "reading": "すみやか",
     "pos": [
       "adj-na"
@@ -738,7 +744,7 @@
   },
   {
     "id": "n1-v-1433",
-    "word": "すれちがい",
+    "word": "すれ違い",
     "reading": "すれちがい",
     "pos": [
       "n"

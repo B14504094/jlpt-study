@@ -130,7 +130,7 @@
   },
   {
     "id": "n1-v-0610",
-    "word": "空ろ",
+    "word": "うつろ",
     "reading": "うつろ",
     "pos": [
       "adj-na"
@@ -140,7 +140,11 @@
       "blank (eyes, look, etc.)",
       "vacant (expression, stare, etc.)"
     ],
-    "hint": "blank, hollow, empty"
+    "hint": "blank, hollow, empty",
+    "alt": [
+      "虚ろ",
+      "空ろ"
+    ]
   },
   {
     "id": "n1-v-0611",
@@ -833,22 +837,5 @@
       "to drive out"
     ],
     "hint": "to expel, to drive out"
-  },
-  {
-    "id": "n1-v-0660",
-    "word": "おいて",
-    "reading": "おいて",
-    "alt": [
-      "於いて"
-    ],
-    "pos": [
-      "exp"
-    ],
-    "en": [
-      "at (a time or place)",
-      "in",
-      "on"
-    ],
-    "hint": "at, in, on"
   }
 ]

@@ -60,15 +60,18 @@
   },
   {
     "id": "n1-v-1265",
-    "word": "イェス",
-    "reading": "イェス",
+    "word": "イエス",
+    "reading": "イエス",
     "pos": [
       "int"
     ],
     "en": [
       "yes"
     ],
-    "hint": "yes; Jesus"
+    "hint": "yes; Jesus",
+    "alt": [
+      "イェス"
+    ]
   },
   {
     "id": "n1-v-1266",
@@ -144,7 +147,7 @@
   },
   {
     "id": "n1-v-1271",
-    "word": "生き甲斐",
+    "word": "生きがい",
     "reading": "いきがい",
     "pos": [
       "n"
@@ -154,7 +157,10 @@
       "something one lives for",
       "purpose in life"
     ],
-    "hint": "something one lives for, very important"
+    "hint": "something one lives for, very important",
+    "alt": [
+      "生き甲斐"
+    ]
   },
   {
     "id": "n1-v-1272",
@@ -218,7 +224,7 @@
   },
   {
     "id": "n1-v-1276",
-    "word": "〜生ける, 活ける",
+    "word": "生ける",
     "reading": "いける",
     "pos": [
       "v1",
@@ -228,7 +234,10 @@
       "to arrange (flowers)",
       "to plant"
     ],
-    "hint": "to arrange (flowers)"
+    "hint": "to arrange (flowers)",
+    "alt": [
+      "活ける"
+    ]
   },
   {
     "id": "n1-v-1277",

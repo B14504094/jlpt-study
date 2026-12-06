@@ -317,7 +317,7 @@
   },
   {
     "id": "n1-v-1762",
-    "word": "月並",
+    "word": "月並み",
     "reading": "つきなみ",
     "pos": [
       "n",
@@ -328,11 +328,14 @@
       "commonplace",
       "conventional"
     ],
-    "hint": "conventional, trite, common"
+    "hint": "conventional, trite, common",
+    "alt": [
+      "月並"
+    ]
   },
   {
     "id": "n1-v-1763",
-    "word": "継目",
+    "word": "継ぎ目",
     "reading": "つぎめ",
     "pos": [
       "n"
@@ -342,7 +345,10 @@
       "seam",
       "joining point"
     ],
-    "hint": "joint, seam"
+    "hint": "joint, seam",
+    "alt": [
+      "継目"
+    ]
   },
   {
     "id": "n1-v-1764",
@@ -464,7 +470,7 @@
   },
   {
     "id": "n1-v-1772",
-    "word": "〜つじつま",
+    "word": "つじつま",
     "reading": "つじつま",
     "pos": [
       "n"
@@ -493,9 +499,6 @@
     "id": "n1-v-1774",
     "word": "つつく",
     "reading": "つつく",
-    "alt": [
-      "突く"
-    ],
     "pos": [
       "v5",
       "vt"
@@ -640,7 +643,8 @@
     "reading": "つのる",
     "pos": [
       "v5",
-      "vt"
+      "vt",
+      "vi"
     ],
     "en": [
       "to invite contributions, etc.",
@@ -696,7 +700,7 @@
   },
   {
     "id": "n1-v-1788",
-    "word": "〜つぶる",
+    "word": "つぶる",
     "reading": "つぶる",
     "pos": [
       "v5",
@@ -710,7 +714,7 @@
   },
   {
     "id": "n1-v-1789",
-    "word": "壷",
+    "word": "つぼ",
     "reading": "つぼ",
     "pos": [
       "n"
@@ -720,11 +724,15 @@
       "jar",
       "vase"
     ],
-    "hint": "jar, pot, vase"
+    "hint": "jar, pot, vase",
+    "alt": [
+      "壺",
+      "壷"
+    ]
   },
   {
     "id": "n1-v-1790",
-    "word": "蕾",
+    "word": "つぼみ",
     "reading": "つぼみ",
     "pos": [
       "n"
@@ -732,7 +740,10 @@
     "en": [
       "(flower) bud"
     ],
-    "hint": "bud, flower bud"
+    "hint": "bud, flower bud",
+    "alt": [
+      "蕾"
+    ]
   },
   {
     "id": "n1-v-1791",
@@ -795,7 +806,7 @@
   },
   {
     "id": "n1-v-1795",
-    "word": "吊り革",
+    "word": "つり革",
     "reading": "つりかわ",
     "pos": [
       "n"
@@ -804,7 +815,10 @@
       "strap (to hang onto)",
       "hanging strap"
     ],
-    "hint": "strap"
+    "hint": "strap",
+    "alt": [
+      "吊り革"
+    ]
   },
   {
     "id": "n1-v-1796",

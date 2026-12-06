@@ -1,7 +1,10 @@
 [
   {
     "id": "n1-v-2221",
-    "zh": ["熱水瓶", "（茶、咖啡）壺"],
+    "zh": [
+      "熱水瓶",
+      "（茶、咖啡）壺"
+    ],
     "ex": {
       "ja": "ポットのお湯で、インスタントコーヒーをいれた。",
       "furigana": "ポットのお{湯|ゆ}で、インスタントコーヒーをいれた。",
@@ -9,13 +12,19 @@
       "en": "I made instant coffee with hot water from the hot-water pot.",
       "zh": "我用熱水瓶裡的熱水泡了即溶咖啡。"
     },
-    "tags": ["home", "daily"],
+    "tags": [
+      "home",
+      "daily"
+    ],
     "freq": 3,
     "note": "In Japanese homes and offices ポット usually means an (electric) hot-water pot or thermos (電気ポット, 魔法瓶); a teapot is ティーポット or 急須."
   },
   {
     "id": "n1-v-2222",
-    "zh": ["臉頰", "臉蛋"],
+    "zh": [
+      "臉頰",
+      "臉蛋"
+    ],
     "ex": {
       "ja": "このケーキ、ほっぺたが落ちそうなくらいおいしい！",
       "furigana": "このケーキ、ほっぺたが{落|お}ちそうなくらいおいしい！",
@@ -23,13 +32,19 @@
       "en": "This cake is so good my cheeks are about to fall off!",
       "zh": "這個蛋糕好吃得不得了！"
     },
-    "tags": ["body"],
+    "tags": [
+      "body"
+    ],
     "freq": 2,
     "note": "Colloquial word for 頬 (ほお, N3 n3-v-1936); ほっぺたが落ちる 'to be delicious' is a set phrase."
   },
   {
     "id": "n1-v-2223",
-    "zh": ["漸漸、陸陸續續", "差不多該…了", "（小顆粒）點點、疙瘩"],
+    "zh": [
+      "漸漸、陸陸續續",
+      "差不多該…了",
+      "（小顆粒）點點、疙瘩"
+    ],
     "ex": {
       "ja": "開店から一時間ほどすると、ぼつぼつ客が入り始めた。",
       "furigana": "{開店|かいてん}から{一時間|いちじかん}ほどすると、ぼつぼつ{客|きゃく}が{入|はい}り{始|はじ}めた。",
@@ -37,14 +52,25 @@
       "en": "About an hour after opening, customers began to trickle in.",
       "zh": "開店大約一小時後，客人開始陸陸續續上門。"
     },
-    "tags": ["describing", "time"],
+    "tags": [
+      "describing",
+      "time"
+    ],
     "freq": 3,
-    "en": ["little by little", "here and there", "it's about time (to)", "spots"],
+    "en": [
+      "little by little",
+      "here and there",
+      "it's about time (to)",
+      "spots"
+    ],
     "note": "The glosses give only 'here and there; scattered'; the hint's 'gradually' is the main use (客がぼつぼつ来る), and ぼつぼつ帰ろうか 'it's about time to go' = そろそろ. Same as ぼちぼち."
   },
   {
     "id": "n1-v-2224",
-    "zh": ["沒落", "衰敗"],
+    "zh": [
+      "沒落",
+      "衰敗"
+    ],
     "ex": {
       "ja": "かつて栄えた名家も、戦後の改革で没落していった。",
       "furigana": "かつて{栄|さか}えた{名家|めいか}も、{戦後|せんご}の{改革|かいかく}で{没落|ぼつらく}していった。",
@@ -52,12 +78,17 @@
       "en": "Even once-prosperous old families fell into decline because of the postwar reforms.",
       "zh": "曾經顯赫一時的名門望族，也因戰後的改革而逐漸沒落。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2225",
-    "zh": ["（繩結）鬆開、解開", "（緊張）緩和"],
+    "zh": [
+      "（繩結）鬆開、解開",
+      "（緊張）緩和"
+    ],
     "ex": {
       "ja": "歩いているうちに、靴ひもがほどけてしまった。",
       "furigana": "{歩|ある}いているうちに、{靴|くつ}ひもがほどけてしまった。",
@@ -65,13 +96,20 @@
       "en": "My shoelace came undone while I was walking.",
       "zh": "走著走著，鞋帶就鬆開了。"
     },
-    "tags": ["daily", "clothing"],
+    "tags": [
+      "daily",
+      "clothing"
+    ],
     "freq": 2,
     "note": "The alt spelling 解ける is identical to N3 解ける (とける, n3-v-1591), which the list also glosses 'to come loose', so the kanji form is ambiguous; ほどける is usually written in kana, as in the sentence. Intransitive partner of N2 ほどく (n2-v-1506)."
   },
   {
     "id": "n1-v-2226",
-    "zh": ["施行、實施（治療、措施等）", "施加（裝飾、加工）", "施捨"],
+    "zh": [
+      "施行、實施（治療、措施等）",
+      "施加（裝飾、加工）",
+      "施捨"
+    ],
     "ex": {
       "ja": "医師たちは、考えられるあらゆる治療を施した。",
       "furigana": "{医師|いし}たちは、{考|かんが}えられるあらゆる{治療|ちりょう}を{施|ほどこ}した。",
@@ -79,12 +117,18 @@
       "en": "The doctors gave every treatment they could think of.",
       "zh": "醫師們施行了所有能想到的治療。"
     },
-    "tags": ["abstract", "health"],
+    "tags": [
+      "abstract",
+      "health"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2227",
-    "zh": ["（河、湖等的）岸邊", "畔"],
+    "zh": [
+      "（河、湖等的）岸邊",
+      "畔"
+    ],
     "ex": {
       "ja": "湖のほとりに、小さなカフェがひっそりと建っている。",
       "furigana": "{湖|みずうみ}のほとりに、{小|ちい}さなカフェがひっそりと{建|た}っている。",
@@ -92,12 +136,18 @@
       "en": "A small café stands quietly on the shore of the lake.",
       "zh": "湖畔靜靜地座落著一間小咖啡館。"
     },
-    "tags": ["nature", "position"],
+    "tags": [
+      "nature",
+      "position"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2228",
-    "zh": ["發牢騷", "抱怨、嘀咕"],
+    "zh": [
+      "發牢騷",
+      "抱怨、嘀咕"
+    ],
     "ex": {
       "ja": "父は、最近は物価が上がる一方だとぼやいている。",
       "furigana": "{父|ちち}は、{最近|さいきん}は{物価|ぶっか}が{上|あ}がる{一方|いっぽう}だとぼやいている。",
@@ -105,12 +155,18 @@
       "en": "My father grumbles that prices just keep going up these days.",
       "zh": "爸爸老是抱怨最近物價一直漲。"
     },
-    "tags": ["communication", "feelings"],
+    "tags": [
+      "communication",
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2229",
-    "zh": ["變模糊", "朦朧不清"],
+    "zh": [
+      "變模糊",
+      "朦朧不清"
+    ],
     "ex": {
       "ja": "涙で目の前の景色がぼやけて見えた。",
       "furigana": "{涙|なみだ}で{目|め}の{前|まえ}の{景色|けしき}がぼやけて{見|み}えた。",
@@ -118,12 +174,17 @@
       "en": "Through my tears, the scenery in front of me looked blurred.",
       "zh": "淚水讓眼前的景色變得模糊。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2230",
-    "zh": ["休養、療養", "保養身體"],
+    "zh": [
+      "休養、療養",
+      "保養身體"
+    ],
     "ex": {
       "ja": "退院後、父はしばらく海辺の保養地で過ごした。",
       "furigana": "{退院|たいいん}{後|ご}、{父|ちち}はしばらく{海辺|うみべ}の{保養|ほよう}{地|ち}で{過|す}ごした。",
@@ -131,12 +192,18 @@
       "en": "After leaving the hospital, my father spent some time recuperating at a seaside resort.",
       "zh": "出院後，父親在海邊的療養勝地待了一段時間。"
     },
-    "tags": ["health", "travel"],
+    "tags": [
+      "health",
+      "travel"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2231",
-    "zh": ["俘虜", "戰俘"],
+    "zh": [
+      "俘虜",
+      "戰俘"
+    ],
     "ex": {
       "ja": "戦争が終わると、捕虜たちはようやく故郷へ帰ることができた。",
       "furigana": "{戦争|せんそう}が{終|お}わると、{捕虜|ほりょ}たちはようやく{故郷|こきょう}へ{帰|かえ}ることができた。",
@@ -144,12 +211,18 @@
       "en": "When the war ended, the prisoners of war were finally able to return home.",
       "zh": "戰爭結束後，戰俘們終於得以返回故鄉。"
     },
-    "tags": ["society", "people"],
+    "tags": [
+      "society",
+      "people"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2232",
-    "zh": ["伏特（電壓單位）", "螺栓"],
+    "zh": [
+      "伏特（電壓單位）",
+      "螺栓"
+    ],
     "ex": {
       "ja": "日本の家庭用コンセントの電圧は、100ボルトだ。",
       "furigana": "{日本|にほん}の{家庭|かてい}{用|よう}コンセントの{電圧|でんあつ}は、100ボルトだ。",
@@ -157,14 +230,23 @@
       "en": "Household outlets in Japan supply 100 volts.",
       "zh": "日本家用插座的電壓是一百伏特。"
     },
-    "tags": ["technology"],
+    "tags": [
+      "technology"
+    ],
     "freq": 3,
-    "en": ["volt", "bolt"],
+    "en": [
+      "volt",
+      "bolt"
+    ],
     "note": "Two loanwords share this spelling: volt and bolt (ボルトとナット 'nuts and bolts'). The glosses give only volt, the hint both."
   },
   {
     "id": "n1-v-2233",
-    "zh": ["滅亡", "滅絕", "衰亡"],
+    "zh": [
+      "滅亡",
+      "滅絕",
+      "衰亡"
+    ],
     "ex": {
       "ja": "恐竜が滅びた原因については、さまざまな説がある。",
       "furigana": "{恐竜|きょうりゅう}が{滅|ほろ}びた{原因|げんいん}については、さまざまな{説|せつ}がある。",
@@ -172,12 +254,19 @@
       "en": "There are various theories about why the dinosaurs died out.",
       "zh": "關於恐龍滅絕的原因，有各種不同的說法。"
     },
-    "tags": ["nature", "abstract"],
+    "tags": [
+      "nature",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2234",
-    "zh": ["消滅", "使…滅亡", "毀掉"],
+    "zh": [
+      "消滅",
+      "使…滅亡",
+      "毀掉"
+    ],
     "ex": {
       "ja": "彼は酒とギャンブルで身を滅ぼした。",
       "furigana": "{彼|かれ}は{酒|さけ}とギャンブルで{身|み}を{滅|ほろ}ぼした。",
@@ -185,12 +274,19 @@
       "en": "He ruined himself with drink and gambling.",
       "zh": "他因為酗酒和賭博而毀了自己。"
     },
-    "tags": ["society", "abstract"],
+    "tags": [
+      "society",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2235",
-    "zh": ["正式、正規", "道地", "全面（展開）"],
+    "zh": [
+      "正式、正規",
+      "道地",
+      "全面（展開）"
+    ],
     "ex": {
       "ja": "梅雨が明け、海水浴のシーズンが本格的に始まった。",
       "furigana": "{梅雨|つゆ}が{明|あ}け、{海水浴|かいすいよく}のシーズンが{本格|ほんかく}{的|てき}に{始|はじ}まった。",
@@ -198,13 +294,19 @@
       "en": "The rainy season is over, and the beach season has begun in earnest.",
       "zh": "梅雨季結束，海水浴的季節正式展開。"
     },
-    "tags": ["describing", "abstract"],
+    "tags": [
+      "describing",
+      "abstract"
+    ],
     "freq": 1,
     "note": "Rare on its own; mostly met as 本格的 (な／に) 'full-scale, authentic' and 本格化 'get into full swing'."
   },
   {
     "id": "n1-v-2236",
-    "zh": ["主建築", "主樓"],
+    "zh": [
+      "主建築",
+      "主樓"
+    ],
     "ex": {
       "ja": "受付は本館の一階にございますので、そちらへお越しください。",
       "furigana": "{受付|うけつけ}は{本館|ほんかん}の{一階|いっかい}にございますので、そちらへお{越|こ}しください。",
@@ -212,12 +314,18 @@
       "en": "Reception is on the first floor of the main building, so please go there.",
       "zh": "櫃檯位於主樓一樓，請您前往該處。"
     },
-    "tags": ["places"],
+    "tags": [
+      "places"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2237",
-    "zh": ["認真", "當真", "真心"],
+    "zh": [
+      "認真",
+      "當真",
+      "真心"
+    ],
     "ex": {
       "ja": "冗談だと思っていたら、彼は本気で会社を辞めるつもりらしい。",
       "furigana": "{冗談|じょうだん}だと{思|おも}っていたら、{彼|かれ}は{本気|ほんき}で{会社|かいしゃ}を{辞|や}めるつもりらしい。",
@@ -225,12 +333,17 @@
       "en": "I thought he was joking, but apparently he's serious about quitting the company.",
       "zh": "我還以為他在開玩笑，看來他是真的打算辭職。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2238",
-    "zh": ["本國", "祖國"],
+    "zh": [
+      "本國",
+      "祖國"
+    ],
     "ex": {
       "ja": "不法に滞在していた外国人が、本国へ送還された。",
       "furigana": "{不法|ふほう}に{滞在|たいざい}していた{外国|がいこく}{人|じん}が、{本国|ほんごく}へ{送還|そうかん}された。",
@@ -238,12 +351,16 @@
       "en": "Foreign nationals who had been staying illegally were sent back to their home countries.",
       "zh": "非法居留的外國人被遣返回國。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2239",
-    "zh": ["本質"],
+    "zh": [
+      "本質"
+    ],
     "ex": {
       "ja": "議論が細かい点にばかり集中し、問題の本質が見えなくなっている。",
       "furigana": "{議論|ぎろん}が{細|こま}かい{点|てん}にばかり{集中|しゅうちゅう}し、{問題|もんだい}の{本質|ほんしつ}が{見|み}えなくなっている。",
@@ -251,12 +368,17 @@
       "en": "The discussion has focused only on minor points, and the heart of the problem has been lost sight of.",
       "zh": "討論只集中在細枝末節上，反而看不清問題的本質。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2240",
-    "zh": ["（機器的）主體、主機", "本體、真面目"],
+    "zh": [
+      "（機器的）主體、主機",
+      "本體、真面目"
+    ],
     "ex": {
       "ja": "充電器は本体とは別売りになっております。",
       "furigana": "{充電|じゅうでん}{器|き}は{本体|ほんたい}とは{別売|べつう}りになっております。",
@@ -264,12 +386,18 @@
       "en": "The charger is sold separately from the main unit.",
       "zh": "充電器與主機分開販售。"
     },
-    "tags": ["technology", "shopping"],
+    "tags": [
+      "technology",
+      "shopping"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2241",
-    "zh": ["真心話", "真正的想法"],
+    "zh": [
+      "真心話",
+      "真正的想法"
+    ],
     "ex": {
       "ja": "お酒の席で、部長はようやく本音を漏らした。",
       "furigana": "お{酒|さけ}の{席|せき}で、{部長|ぶちょう}はようやく{本音|ほんね}を{漏|も}らした。",
@@ -277,12 +405,17 @@
       "en": "Over drinks, the department manager finally let slip what he really thought.",
       "zh": "在酒席上，部長終於說出了真心話。"
     },
-    "tags": ["communication", "feelings"],
+    "tags": [
+      "communication",
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2242",
-    "zh": ["本能"],
+    "zh": [
+      "本能"
+    ],
     "ex": {
       "ja": "危険を察知して逃げるのは、生き物の本能だ。",
       "furigana": "{危険|きけん}を{察知|さっち}して{逃|に}げるのは、{生|い}き{物|もの}の{本能|ほんのう}だ。",
@@ -290,12 +423,18 @@
       "en": "Sensing danger and running away is an instinct of all living things.",
       "zh": "察覺危險就逃跑，是生物的本能。"
     },
-    "tags": ["abstract", "animals"],
+    "tags": [
+      "abstract",
+      "animals"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2243",
-    "zh": ["發源地、原產地", "道地"],
+    "zh": [
+      "發源地、原產地",
+      "道地"
+    ],
     "ex": {
       "ja": "本場のイタリアで食べたピザは、日本のものとは全然違った。",
       "furigana": "{本場|ほんば}のイタリアで{食|た}べたピザは、{日本|にほん}のものとは{全然|ぜんぜん}{違|ちが}った。",
@@ -303,12 +442,18 @@
       "en": "The pizza I ate in Italy, its true home, was completely different from the pizza in Japan.",
       "zh": "在披薩的發源地義大利吃到的披薩，和日本的完全不同。"
     },
-    "tags": ["food", "culture"],
+    "tags": [
+      "food",
+      "culture"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2244",
-    "zh": ["幫浦", "抽水機"],
+    "zh": [
+      "幫浦",
+      "抽水機"
+    ],
     "ex": {
       "ja": "大雨で地下室にたまった水を、ポンプでくみ出した。",
       "furigana": "{大雨|おおあめ}で{地下|ちか}{室|しつ}にたまった{水|みず}を、ポンプでくみ{出|だ}した。",
@@ -316,12 +461,17 @@
       "en": "We used a pump to get out the water that had collected in the basement after the heavy rain.",
       "zh": "我們用抽水機把大雨後積在地下室的水抽了出來。"
     },
-    "tags": ["technology"],
+    "tags": [
+      "technology"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2245",
-    "zh": ["正文", "內文"],
+    "zh": [
+      "正文",
+      "內文"
+    ],
     "ex": {
       "ja": "件名を見ただけで、本文を読まずに削除してしまった。",
       "furigana": "{件名|けんめい}を{見|み}ただけで、{本文|ほんぶん}を{読|よ}まずに{削除|さくじょ}してしまった。",
@@ -329,12 +479,17 @@
       "en": "I deleted the email after seeing only the subject line, without reading the body.",
       "zh": "我只看了主旨，沒讀內文就刪掉了。"
     },
-    "tags": ["communication"],
+    "tags": [
+      "communication"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2246",
-    "zh": ["本名", "真名"],
+    "zh": [
+      "本名",
+      "真名"
+    ],
     "ex": {
       "ja": "その作家は、本名を明かさずにペンネームで活動している。",
       "furigana": "その{作家|さっか}は、{本名|ほんみょう}を{明|あ}かさずにペンネームで{活動|かつどう}している。",
@@ -342,12 +497,18 @@
       "en": "That author writes under a pen name and has never revealed their real name.",
       "zh": "那位作家不公開本名，以筆名從事創作。"
     },
-    "tags": ["people"],
+    "tags": [
+      "people"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2247",
-    "zh": ["記號、標誌", "做記號", "（比賽中）創下（紀錄）"],
+    "zh": [
+      "記號、標誌",
+      "做記號",
+      "（比賽中）創下（紀錄）"
+    ],
     "ex": {
       "ja": "彼女は決勝で、日本記録を上回るタイムをマークした。",
       "furigana": "{彼女|かのじょ}は{決勝|けっしょう}で、{日本|にほん}{記録|きろく}を{上回|うわまわ}るタイムをマークした。",
@@ -355,12 +516,16 @@
       "en": "In the final, she clocked a time that beat the Japanese record.",
       "zh": "她在決賽中創下了超越日本紀錄的成績。"
     },
-    "tags": ["hobbies"],
+    "tags": [
+      "hobbies"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2248",
-    "zh": ["（接頭）我的、自己的"],
+    "zh": [
+      "（接頭）我的、自己的"
+    ],
     "ex": {
       "ja": "レジ袋が有料になってから、マイバッグを持ち歩く人が増えた。",
       "furigana": "レジ{袋|ぶくろ}が{有料|ゆうりょう}になってから、マイバッグを{持|も}ち{歩|ある}く{人|ひと}が{増|ふ}えた。",
@@ -368,12 +533,17 @@
       "en": "Since stores started charging for plastic bags, more people carry their own shopping bags.",
       "zh": "自從塑膠袋開始收費後，隨身攜帶購物袋的人變多了。"
     },
-    "tags": ["daily", "shopping"],
+    "tags": [
+      "daily",
+      "shopping"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2249",
-    "zh": ["麥克風"],
+    "zh": [
+      "麥克風"
+    ],
     "ex": {
       "ja": "会見場には、各社のマイクロフォンがずらりと並べられていた。",
       "furigana": "{会見|かいけん}{場|じょう}には、{各社|かくしゃ}のマイクロフォンがずらりと{並|なら}べられていた。",
@@ -381,13 +551,18 @@
       "en": "Microphones from every news outlet were lined up at the press conference venue.",
       "zh": "記者會現場整齊排列著各家媒體的麥克風。"
     },
-    "tags": ["technology"],
+    "tags": [
+      "technology"
+    ],
     "freq": 3,
     "note": "Full form of N3 マイク (n3-v-1948); in speech and most writing マイク is used."
   },
   {
     "id": "n1-v-2250",
-    "zh": ["埋藏", "蘊藏"],
+    "zh": [
+      "埋藏",
+      "蘊藏"
+    ],
     "ex": {
       "ja": "この海域には、大量の天然ガスが埋蔵されているという。",
       "furigana": "この{海域|かいいき}には、{大量|たいりょう}の{天然|てんねん}ガスが{埋蔵|まいぞう}されているという。",
@@ -395,12 +570,17 @@
       "en": "Large amounts of natural gas are said to lie beneath these waters.",
       "zh": "據說這片海域蘊藏著大量的天然氣。"
     },
-    "tags": ["nature"],
+    "tags": [
+      "nature"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2251",
-    "zh": ["飛舞、飄舞", "舞蹈、跳舞"],
+    "zh": [
+      "飛舞、飄舞",
+      "舞蹈、跳舞"
+    ],
     "ex": {
       "ja": "風が吹くたびに、桜の花びらがひらひらと舞った。",
       "furigana": "{風|かぜ}が{吹|ふ}くたびに、{桜|さくら}の{花|はな}びらがひらひらと{舞|ま}った。",
@@ -408,12 +588,16 @@
       "en": "Every time the wind blew, cherry blossom petals fluttered through the air.",
       "zh": "每當風一吹，櫻花花瓣便輕輕飛舞。"
     },
-    "tags": ["nature"],
+    "tags": [
+      "nature"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2252",
-    "zh": ["正上方"],
+    "zh": [
+      "正上方"
+    ],
     "ex": {
       "ja": "正午には、太陽がほぼ真上に来る。",
       "furigana": "{正午|しょうご}には、{太陽|たいよう}がほぼ{真上|まうえ}に{来|く}る。",
@@ -421,12 +605,16 @@
       "en": "At noon, the sun is almost directly overhead.",
       "zh": "正午時，太陽幾乎就在正上方。"
     },
-    "tags": ["position"],
+    "tags": [
+      "position"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2253",
-    "zh": ["預售"],
+    "zh": [
+      "預售"
+    ],
     "ex": {
       "ja": "前売り券は、当日券より五百円安い。",
       "furigana": "{前売|まえう}り{券|けん}は、{当日|とうじつ}{券|けん}より{五百円|ごひゃくえん}{安|やす}い。",
@@ -434,13 +622,18 @@
       "en": "Advance tickets are 500 yen cheaper than tickets bought on the day.",
       "zh": "預售票比當日票便宜五百日圓。"
     },
-    "tags": ["shopping", "hobbies"],
-    "freq": 2,
-    "note": "List spelling 前売 drops the okurigana; the usual spelling is 前売り (used in the sentence), mostly in 前売り券."
+    "tags": [
+      "shopping",
+      "hobbies"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-2254",
-    "zh": ["開場白", "前言、引言"],
+    "zh": [
+      "開場白",
+      "前言、引言"
+    ],
     "ex": {
       "ja": "前置きはこのくらいにして、早速本題に入りましょう。",
       "furigana": "{前置|まえお}きはこのくらいにして、{早速|さっそく}{本題|ほんだい}に{入|はい}りましょう。",
@@ -448,12 +641,17 @@
       "en": "That's enough of an introduction; let's get straight to the main topic.",
       "zh": "開場白就說到這裡，我們馬上進入正題吧。"
     },
-    "tags": ["communication"],
+    "tags": [
+      "communication"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2255",
-    "zh": ["委託", "交給（某人）處理"],
+    "zh": [
+      "委託",
+      "交給（某人）處理"
+    ],
     "ex": {
       "ja": "この件は君に任すから、好きなようにやってくれ。",
       "furigana": "この{件|けん}は{君|きみ}に{任|まか}すから、{好|す}きなようにやってくれ。",
@@ -461,13 +659,18 @@
       "en": "I'm leaving this matter to you, so handle it however you like.",
       "zh": "這件事就交給你了，你就照自己的想法去做吧。"
     },
-    "tags": ["work"],
+    "tags": [
+      "work"
+    ],
     "freq": 3,
     "note": "Variant of the far more common N3 任せる (n3-v-1951); 任す sounds a little brusque and is heard mostly in men's speech."
   },
   {
     "id": "n1-v-2256",
-    "zh": ["打敗", "擊敗"],
+    "zh": [
+      "打敗",
+      "擊敗"
+    ],
     "ex": {
       "ja": "小学生の息子に、将棋で負かされてしまった。",
       "furigana": "{小学生|しょうがくせい}の{息子|むすこ}に、{将棋|しょうぎ}で{負|ま}かされてしまった。",
@@ -475,12 +678,17 @@
       "en": "I got beaten at shogi by my son, who is still in elementary school.",
       "zh": "我下將棋竟然輸給了念小學的兒子。"
     },
-    "tags": ["hobbies"],
+    "tags": [
+      "hobbies"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2257",
-    "zh": ["籌措（費用）、支應", "供餐、提供伙食"],
+    "zh": [
+      "籌措（費用）、支應",
+      "供餐、提供伙食"
+    ],
     "ex": {
       "ja": "活動に必要な費用は、すべて会員の会費で賄っている。",
       "furigana": "{活動|かつどう}に{必要|ひつよう}な{費用|ひよう}は、すべて{会員|かいいん}の{会費|かいひ}で{賄|まかな}っている。",
@@ -488,14 +696,24 @@
       "en": "All the costs of our activities are covered by members' dues.",
       "zh": "活動所需的經費，全部由會員繳交的會費支應。"
     },
-    "tags": ["work", "society"],
+    "tags": [
+      "work",
+      "society"
+    ],
     "freq": 2,
-    "en": ["to cover (costs)", "to finance", "to provide meals"],
+    "en": [
+      "to cover (costs)",
+      "to finance",
+      "to provide meals"
+    ],
     "note": "The glosses give only the older sense 'to provide meals'; today the main use is 'to cover costs, to finance' (費用を賄う), the hint's 'to pay'. Newspapers write 賄う (the alt form, used in the sentence)."
   },
   {
     "id": "n1-v-2258",
-    "zh": ["容易混淆的", "令人誤會的"],
+    "zh": [
+      "容易混淆的",
+      "令人誤會的"
+    ],
     "ex": {
       "ja": "この二つの薬は名前が紛らわしいので、取り違えないよう注意してください。",
       "furigana": "この{二|ふた}つの{薬|くすり}は{名前|なまえ}が{紛|まぎ}らわしいので、{取|と}り{違|ちが}えないよう{注意|ちゅうい}してください。",
@@ -503,12 +721,17 @@
       "en": "These two medicines have confusingly similar names, so be careful not to mix them up.",
       "zh": "這兩種藥的名字很容易混淆，請小心不要拿錯。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2259",
-    "zh": ["混入、混雜", "（注意力）被分散、排遣"],
+    "zh": [
+      "混入、混雜",
+      "（注意力）被分散、排遣"
+    ],
     "ex": {
       "ja": "犯人は祭りの人混みに紛れて、姿を消した。",
       "furigana": "{犯人|はんにん}は{祭|まつ}りの{人混|ひとご}みに{紛|まぎ}れて、{姿|すがた}を{消|け}した。",
@@ -516,12 +739,17 @@
       "en": "The culprit slipped into the festival crowd and vanished.",
       "zh": "犯人混進祭典的人潮中，消失得無影無蹤。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2260",
-    "zh": ["真心", "誠意"],
+    "zh": [
+      "真心",
+      "誠意"
+    ],
     "ex": {
       "ja": "高価な物でなくても、真心のこもった贈り物はうれしいものだ。",
       "furigana": "{高価|こうか}な{物|もの}でなくても、{真心|まごころ}のこもった{贈|おく}り{物|もの}はうれしいものだ。",
@@ -529,12 +757,17 @@
       "en": "Even if it isn't expensive, a heartfelt gift always makes people happy.",
       "zh": "即使不是昂貴的東西，充滿真心的禮物還是令人開心。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2261",
-    "zh": ["不知所措", "慌張、手忙腳亂"],
+    "zh": [
+      "不知所措",
+      "慌張、手忙腳亂"
+    ],
     "ex": {
       "ja": "初めての海外出張で、空港の手続きにまごついてしまった。",
       "furigana": "{初|はじ}めての{海外|かいがい}{出張|しゅっちょう}で、{空港|くうこう}の{手続|てつづ}きにまごついてしまった。",
@@ -542,12 +775,17 @@
       "en": "On my first overseas business trip, I got flustered by the procedures at the airport.",
       "zh": "第一次到國外出差，在機場辦手續時手忙腳亂。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2262",
-    "zh": ["真實、事實", "真誠、誠意"],
+    "zh": [
+      "真實、事實",
+      "真誠、誠意"
+    ],
     "ex": {
       "ja": "彼は誠を尽くして説明し、ようやく取引先の信頼を取り戻した。",
       "furigana": "{彼|かれ}は{誠|まこと}を{尽|つ}くして{説明|せつめい}し、ようやく{取引|とりひき}{先|さき}の{信頼|しんらい}を{取|と}り{戻|もど}した。",
@@ -555,13 +793,19 @@
       "en": "He explained things with complete sincerity and finally won back the client's trust.",
       "zh": "他誠心誠意地說明，終於重新贏得了客戶的信任。"
     },
-    "tags": ["abstract", "feelings"],
+    "tags": [
+      "abstract",
+      "feelings"
+    ],
     "freq": 3,
     "note": "Literary on its own; everyday speech uses 誠意 or 本当. Common in 嘘から出た誠 'a lie that turns out true' and the adverb 誠に (n1-v-2263)."
   },
   {
     "id": "n1-v-2263",
-    "zh": ["實在、真的", "非常、誠然"],
+    "zh": [
+      "實在、真的",
+      "非常、誠然"
+    ],
     "ex": {
       "ja": "このたびはご迷惑をおかけし、誠に申し訳ございません。",
       "furigana": "このたびはご{迷惑|めいわく}をおかけし、{誠|まこと}に{申|もう}し{訳|わけ}ございません。",
@@ -569,12 +813,18 @@
       "en": "We sincerely apologize for the trouble we have caused you.",
       "zh": "這次給您添了麻煩，真的非常抱歉。"
     },
-    "tags": ["communication", "describing"],
+    "tags": [
+      "communication",
+      "describing"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2264",
-    "zh": ["的確、確實", "正是、無疑"],
+    "zh": [
+      "的確、確實",
+      "正是、無疑"
+    ],
     "ex": {
       "ja": "筆跡を見る限り、これはまさしく祖父が書いた手紙だ。",
       "furigana": "{筆跡|ひっせき}を{見|み}る{限|かぎ}り、これはまさしく{祖父|そふ}が{書|か}いた{手紙|てがみ}だ。",
@@ -582,12 +832,18 @@
       "en": "Judging from the handwriting, this is without a doubt a letter my grandfather wrote.",
       "zh": "從筆跡來看，這無疑是祖父寫的信。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2265",
-    "zh": ["勝過", "優於", "超過"],
+    "zh": [
+      "勝過",
+      "優於",
+      "超過"
+    ],
     "ex": {
       "ja": "いくらお金があっても、健康に勝る財産はないと思う。",
       "furigana": "いくらお{金|かね}があっても、{健康|けんこう}に{勝|まさ}る{財産|ざいさん}はないと{思|おも}う。",
@@ -595,12 +851,17 @@
       "en": "No matter how much money you have, I think no treasure is greater than good health.",
       "zh": "我認為不管有多少錢，都沒有比健康更寶貴的財產。"
     },
-    "tags": ["abstract", "describing"],
+    "tags": [
+      "abstract",
+      "describing"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2266",
-    "zh": ["（接尾）增加…、加成"],
+    "zh": [
+      "（接尾）增加…、加成"
+    ],
     "ex": {
       "ja": "深夜のタクシーは、料金が二割増しになる。",
       "furigana": "{深夜|しんや}のタクシーは、{料金|りょうきん}が{二割|にわり}{増|ま}しになる。",
@@ -608,12 +869,18 @@
       "en": "Late at night, taxi fares go up by 20 percent.",
       "zh": "深夜搭計程車，車資會加收兩成。"
     },
-    "tags": ["numbers", "shopping"],
+    "tags": [
+      "numbers",
+      "shopping"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-2267",
-    "zh": ["夾雜、穿插", "交換、交叉"],
+    "zh": [
+      "夾雜、穿插",
+      "交換、交叉"
+    ],
     "ex": {
       "ja": "先生は身近な例を交えながら、難しい理論を分かりやすく説明した。",
       "furigana": "{先生|せんせい}は{身近|みぢか}な{例|れい}を{交|まじ}えながら、{難|むずか}しい{理論|りろん}を{分|わ}かりやすく{説明|せつめい}した。",
@@ -621,12 +888,16 @@
       "en": "The teacher explained the difficult theory clearly, mixing in familiar examples.",
       "zh": "老師穿插身邊常見的例子，把艱深的理論解釋得淺顯易懂。"
     },
-    "tags": ["communication"],
+    "tags": [
+      "communication"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2268",
-    "zh": ["正下方"],
+    "zh": [
+      "正下方"
+    ],
     "ex": {
       "ja": "私の部屋の真下には、小さなパン屋がある。",
       "furigana": "{私|わたし}の{部屋|へや}の{真下|ました}には、{小|ちい}さなパン{屋|や}がある。",
@@ -634,12 +905,17 @@
       "en": "Right below my apartment there's a small bakery.",
       "zh": "我房間的正下方有一間小麵包店。"
     },
-    "tags": ["position"],
+    "tags": [
+      "position"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2269",
-    "zh": ["何況", "更不用說"],
+    "zh": [
+      "何況",
+      "更不用說"
+    ],
     "ex": {
       "ja": "専門家でも難しいのだから、まして素人に分かるはずがない。",
       "furigana": "{専門|せんもん}{家|か}でも{難|むずか}しいのだから、まして{素人|しろうと}に{分|わ}かるはずがない。",
@@ -647,12 +923,18 @@
       "en": "Even experts find it hard, so there's no way an amateur could understand it.",
       "zh": "連專家都覺得困難了，更何況是外行人，怎麼可能懂。"
     },
-    "tags": ["basic", "abstract"],
+    "tags": [
+      "basic",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2270",
-    "zh": ["交叉、相交", "交往、來往"],
+    "zh": [
+      "交叉、相交",
+      "交往、來往"
+    ],
     "ex": {
       "ja": "二本の国道が交わる地点に、道の駅がある。",
       "furigana": "{二本|にほん}の{国道|こくどう}が{交|まじ}わる{地点|ちてん}に、{道|みち}の{駅|えき}がある。",
@@ -660,12 +942,17 @@
       "en": "There's a roadside rest stop where the two national highways meet.",
       "zh": "兩條國道交會的地方有一座公路休息站。"
     },
-    "tags": ["position", "transport"],
+    "tags": [
+      "position",
+      "transport"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2271",
-    "zh": ["麻醉"],
+    "zh": [
+      "麻醉"
+    ],
     "ex": {
       "ja": "手術は全身麻酔で行われるので、痛みはまったく感じません。",
       "furigana": "{手術|しゅじゅつ}は{全身|ぜんしん}{麻酔|ますい}で{行|おこな}われるので、{痛|いた}みはまったく{感|かん}じません。",
@@ -673,12 +960,17 @@
       "en": "The operation is done under general anesthesia, so you won't feel any pain at all.",
       "zh": "手術是在全身麻醉下進行，所以完全不會感到疼痛。"
     },
-    "tags": ["health"],
+    "tags": [
+      "health"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2272",
-    "zh": ["跨坐", "橫跨、跨越（多個地區、領域）"],
+    "zh": [
+      "跨坐",
+      "橫跨、跨越（多個地區、領域）"
+    ],
     "ex": {
       "ja": "少年は自転車にまたがると、坂道を勢いよく下っていった。",
       "furigana": "{少年|しょうねん}は{自転車|じてんしゃ}にまたがると、{坂道|さかみち}を{勢|いきお}いよく{下|くだ}っていった。",
@@ -686,13 +978,18 @@
       "en": "The boy swung onto his bike and sped off down the hill.",
       "zh": "少年一跨上腳踏車，就飛快地衝下坡道。"
     },
-    "tags": ["daily", "transport"],
-    "freq": 2,
-    "note": "Listed as 〜またがる, but this is the independent verb 跨る, not a suffix; the 〜 looks like an error. Usually written in kana. Also common: 'to span' (三県にまたがる山地, 複数の分野にまたがる)."
+    "tags": [
+      "daily",
+      "transport"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-2273",
-    "zh": ["約好碰面", "會合、碰頭"],
+    "zh": [
+      "約好碰面",
+      "會合、碰頭"
+    ],
     "ex": {
       "ja": "待ち合わせの場所は、駅の改札口の前にしよう。",
       "furigana": "{待|ま}ち{合|あ}わせの{場所|ばしょ}は、{駅|えき}の{改札|かいさつ}{口|ぐち}の{前|まえ}にしよう。",
@@ -700,14 +997,23 @@
       "en": "Let's meet in front of the ticket gates at the station.",
       "zh": "碰面的地點就約在車站的剪票口前面吧。"
     },
-    "tags": ["daily", "communication"],
+    "tags": [
+      "daily",
+      "communication"
+    ],
     "freq": 1,
-    "en": ["meeting up (at a set time and place)", "rendezvous"],
+    "en": [
+      "meeting up (at a set time and place)",
+      "rendezvous"
+    ],
     "note": "The gloss 'appointment' is misleading: 待ち合わせ is arranging to meet someone at a set time and place; a doctor's or salon appointment is 予約. Noun of N2 待ち合わせる (n2-v-1526)."
   },
   {
     "id": "n1-v-2274",
-    "zh": ["盼望已久", "等不及、望眼欲穿"],
+    "zh": [
+      "盼望已久",
+      "等不及、望眼欲穿"
+    ],
     "ex": {
       "ja": "孫が遊びに来る日が、待ち遠しくてたまらない。",
       "furigana": "{孫|まご}が{遊|あそ}びに{来|く}る{日|ひ}が、{待|ま}ち{遠|どお}しくてたまらない。",
@@ -715,12 +1021,18 @@
       "en": "I can hardly wait for the day my grandchildren come to visit.",
       "zh": "我迫不及待地盼著孫子來玩的那一天。"
     },
-    "tags": ["feelings", "time"],
+    "tags": [
+      "feelings",
+      "time"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2275",
-    "zh": ["期盼", "殷切等待"],
+    "zh": [
+      "期盼",
+      "殷切等待"
+    ],
     "ex": {
       "ja": "地元の人々が長年待ち望んでいた新しい橋が、ついに完成した。",
       "furigana": "{地元|じもと}の{人々|ひとびと}が{長年|ながねん}{待|ま}ち{望|のぞ}んでいた{新|あたら}しい{橋|はし}が、ついに{完成|かんせい}した。",
@@ -728,12 +1040,17 @@
       "en": "The new bridge that local people had been longing for for years was finally completed.",
       "zh": "當地居民期盼多年的新橋終於完工了。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2276",
-    "zh": ["各式各樣、形形色色", "不一致、各不相同"],
+    "zh": [
+      "各式各樣、形形色色",
+      "不一致、各不相同"
+    ],
     "ex": {
       "ja": "この問題については、専門家の間でも意見がまちまちだ。",
       "furigana": "この{問題|もんだい}については、{専門|せんもん}{家|か}の{間|あいだ}でも{意見|いけん}がまちまちだ。",
@@ -741,12 +1058,17 @@
       "en": "Even among experts, opinions on this issue vary.",
       "zh": "關於這個問題，就連專家之間的意見也不一致。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-2277",
-    "zh": ["末期", "晚期、最後階段"],
+    "zh": [
+      "末期",
+      "晚期、最後階段"
+    ],
     "ex": {
       "ja": "江戸時代の末期には、外国船がたびたび日本の近海に現れた。",
       "furigana": "{江戸|えど}{時代|じだい}の{末期|まっき}には、{外国|がいこく}{船|せん}がたびたび{日本|にほん}の{近海|きんかい}に{現|あらわ}れた。",
@@ -754,13 +1076,18 @@
       "en": "Toward the end of the Edo period, foreign ships often appeared in the waters around Japan.",
       "zh": "江戶時代末期，外國船隻屢屢出現在日本近海。"
     },
-    "tags": ["time"],
+    "tags": [
+      "time"
+    ],
     "freq": 2,
     "note": "The hint 'deathbed, hour of death' is the sense of the reading まつご (末期の水). With the list reading まっき the word means 'final stage, last years' (江戸時代末期, 末期がん), as in the glosses."
   },
   {
     "id": "n1-v-2278",
-    "zh": ["分成兩半", "一分為二"],
+    "zh": [
+      "分成兩半",
+      "一分為二"
+    ],
     "ex": {
       "ja": "その法案をめぐって、世論は真っ二つに割れている。",
       "furigana": "その{法案|ほうあん}をめぐって、{世論|よろん}は{真|ま}っ{二|ぷた}つに{割|わ}れている。",
@@ -768,26 +1095,37 @@
       "en": "Public opinion is split right down the middle over the bill.",
       "zh": "圍繞那項法案，輿論分裂成兩派。"
     },
-    "tags": ["numbers", "describing"],
+    "tags": [
+      "numbers",
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-2279",
-    "zh": ["靶子", "（注意、批評的）目標、對象"],
+    "zh": [
+      "靶子",
+      "（注意、批評的）目標、對象"
+    ],
     "ex": {
-      "ja": "社長の不用意な発言は、世間の批判のまとになった。",
-      "furigana": "{社長|しゃちょう}の{不用意|ふようい}な{発言|はつげん}は、{世間|せけん}の{批判|ひはん}のまとになった。",
-      "target": "まと",
+      "ja": "社長の不用意な発言は、世間の批判の的になった。",
+      "furigana": "{社長|しゃちょう}の{不用意|ふようい}な{発言|はつげん}は、{世間|せけん}の{批判|ひはん}の{的|まと}になった。",
+      "target": "的",
       "en": "The company president's careless remark became a target of public criticism.",
       "zh": "總經理那番欠缺考慮的發言，成了眾人批評的對象。"
     },
-    "tags": ["abstract"],
-    "freq": 2,
-    "note": "Normally written 的 (批判の的, 注目の的, 的を射る); the list gives only kana, so the sentence uses kana. 的 is also the N3 suffix 〜的 (てき), so learners may misread the kanji form."
+    "tags": [
+      "abstract"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-2280",
-    "zh": ["統一、團結", "條理、連貫性", "（事情的）解決"],
+    "zh": [
+      "統一、團結",
+      "條理、連貫性",
+      "（事情的）解決"
+    ],
     "ex": {
       "ja": "今年のチームは、去年に比べてまとまりがある。",
       "furigana": "{今年|ことし}のチームは、{去年|きょねん}に{比|くら}べてまとまりがある。",
@@ -795,9 +1133,15 @@
       "en": "This year's team is more united than last year's.",
       "zh": "今年的隊伍比去年更團結。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 2,
-    "en": ["unity", "coherence", "settlement"],
+    "en": [
+      "unity",
+      "coherence",
+      "settlement"
+    ],
     "note": "The glosses ('settlement; conclusion; closure') miss the most common sense, unity or coherence (チームのまとまり, 文章にまとまりがない), which the hint's 'consistency' points to. Noun of N3 まとまる (n3-v-1976)."
   }
 ]

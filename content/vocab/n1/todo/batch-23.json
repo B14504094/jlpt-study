@@ -44,20 +44,6 @@
     "hint": "emotion, feeling"
   },
   {
-    "id": "n1-v-1324",
-    "word": "情緒",
-    "reading": "じょうしょ",
-    "pos": [
-      "n",
-      "adj-no"
-    ],
-    "en": [
-      "emotion",
-      "feeling"
-    ],
-    "hint": "emotion, feeling"
-  },
-  {
     "id": "n1-v-1325",
     "word": "象徴",
     "reading": "しょうちょう",
@@ -178,7 +164,7 @@
   },
   {
     "id": "n1-v-1333",
-    "word": "蒸溜",
+    "word": "蒸留",
     "reading": "じょうりゅう",
     "pos": [
       "n",
@@ -188,7 +174,10 @@
     "en": [
       "distillation"
     ],
-    "hint": "distillation"
+    "hint": "distillation",
+    "alt": [
+      "蒸溜"
+    ]
   },
   {
     "id": "n1-v-1334",
@@ -588,7 +577,7 @@
     "word": "〜心",
     "reading": "しん",
     "pos": [
-      "n"
+      "suf"
     ],
     "en": [
       "heart",

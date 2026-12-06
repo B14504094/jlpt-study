@@ -1,7 +1,10 @@
 [
   {
     "id": "n1-v-0061",
-    "zh": ["正式認可、官方認證", "（政黨的）正式提名"],
+    "zh": [
+      "正式認可、官方認證",
+      "（政黨的）正式提名"
+    ],
     "ex": {
       "ja": "次の選挙で、彼は党の公認を得て立候補する。",
       "furigana": "{次|つぎ}の{選挙|せんきょ}で、{彼|かれ}は{党|とう}の{公認|こうにん}を{得|え}て{立候補|りっこうほ}する。",
@@ -9,13 +12,18 @@
       "en": "In the next election, he will run with his party's official endorsement.",
       "zh": "下次選舉，他將獲得黨的正式提名參選。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2,
     "note": "Partial false friend: Chinese 公認 means 'generally acknowledged'; Japanese 公認 is official approval (公認候補, 公認会計士, 公認記録)."
   },
   {
     "id": "n1-v-0062",
-    "zh": ["電費和瓦斯費", "能源費用"],
+    "zh": [
+      "電費和瓦斯費",
+      "能源費用"
+    ],
     "ex": {
       "ja": "冬は暖房を使うので、光熱費がいつもより高くなる。",
       "furigana": "{冬|ふゆ}は{暖房|だんぼう}を{使|つか}うので、{光熱費|こうねつひ}がいつもより{高|たか}くなる。",
@@ -23,12 +31,18 @@
       "en": "In winter I use the heating, so my energy bills are higher than usual.",
       "zh": "冬天會開暖氣，所以電費和瓦斯費比平常高。"
     },
-    "tags": ["home", "daily"],
+    "tags": [
+      "home",
+      "daily"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0063",
-    "zh": ["購買", "採購"],
+    "zh": [
+      "購買",
+      "採購"
+    ],
     "ex": {
       "ja": "物価が上がり続け、消費者の購買意欲が落ちている。",
       "furigana": "{物価|ぶっか}が{上|あ}がり{続|つづ}け、{消費者|しょうひしゃ}の{購買|こうばい}{意欲|いよく}が{落|お}ちている。",
@@ -36,12 +50,18 @@
       "en": "With prices continuing to rise, consumers are less willing to buy.",
       "zh": "物價持續上漲，消費者的購買意願正在下降。"
     },
-    "tags": ["shopping", "society"],
+    "tags": [
+      "shopping",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0064",
-    "zh": ["好評", "廣受歡迎"],
+    "zh": [
+      "好評",
+      "廣受歡迎"
+    ],
     "ex": {
       "ja": "先月発売された新しいゲームは、若者を中心に好評だ。",
       "furigana": "{先月|せんげつ}{発売|はつばい}された{新|あたら}しいゲームは、{若者|わかもの}を{中心|ちゅうしん}に{好評|こうひょう}だ。",
@@ -49,12 +69,18 @@
       "en": "The new game released last month is popular, especially among young people.",
       "zh": "上個月發售的新遊戲，在年輕人之間大受好評。"
     },
-    "tags": ["describing", "shopping"],
+    "tags": [
+      "describing",
+      "shopping"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0065",
-    "zh": ["發給、核發", "交付"],
+    "zh": [
+      "發給、核發",
+      "交付"
+    ],
     "ex": {
       "ja": "パスポートは、申請してから一週間ほどで交付されます。",
       "furigana": "パスポートは、{申請|しんせい}してから{一週間|いっしゅうかん}ほどで{交付|こうふ}されます。",
@@ -62,12 +88,18 @@
       "en": "Passports are issued about a week after you apply.",
       "zh": "護照在申請後大約一週就會核發。"
     },
-    "tags": ["society", "travel"],
+    "tags": [
+      "society",
+      "travel"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0066",
-    "zh": ["公開招募", "公開徵求"],
+    "zh": [
+      "公開招募",
+      "公開徵求"
+    ],
     "ex": {
       "ja": "市は、新しい図書館の名前を市民から公募している。",
       "furigana": "{市|し}は、{新|あたら}しい{図書館|としょかん}の{名前|なまえ}を{市民|しみん}から{公募|こうぼ}している。",
@@ -75,12 +107,17 @@
       "en": "The city is inviting residents to suggest a name for the new library.",
       "zh": "市政府正在向市民公開徵求新圖書館的名稱。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0067",
-    "zh": ["巧妙", "高明、精巧"],
+    "zh": [
+      "巧妙",
+      "高明、精巧"
+    ],
     "ex": {
       "ja": "最近の偽メールは本物そっくりで、手口がますます巧妙になっている。",
       "furigana": "{最近|さいきん}の{偽|にせ}メールは{本物|ほんもの}そっくりで、{手口|てぐち}がますます{巧妙|こうみょう}になっている。",
@@ -88,12 +125,17 @@
       "en": "Fake emails these days look just like the real thing; the tricks keep getting more sophisticated.",
       "zh": "最近的詐騙郵件和真的一模一樣，手法越來越巧妙。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0068",
-    "zh": ["公務、公事", "公用"],
+    "zh": [
+      "公務、公事",
+      "公用"
+    ],
     "ex": {
       "ja": "スイスには、ドイツ語やフランス語など四つの公用語がある。",
       "furigana": "スイスには、ドイツ{語|ご}やフランス{語|ご}など{四|よっ}つの{公用|こうよう}{語|ご}がある。",
@@ -101,13 +143,18 @@
       "en": "Switzerland has four official languages, including German and French.",
       "zh": "瑞士有德語、法語等四種官方語言。"
     },
-    "tags": ["society", "communication"],
+    "tags": [
+      "society",
+      "communication"
+    ],
     "freq": 3,
     "note": "Rare on its own; mostly met in compounds such as 公用語 'official language' and 公用車 'official car'."
   },
   {
     "id": "n1-v-0069",
-    "zh": ["零售"],
+    "zh": [
+      "零售"
+    ],
     "ex": {
       "ja": "ネット通販が広がり、町の小売店の経営は苦しくなっている。",
       "furigana": "ネット{通販|つうはん}が{広|ひろ}がり、{町|まち}の{小売|こうり}{店|てん}の{経営|けいえい}は{苦|くる}しくなっている。",
@@ -115,12 +162,17 @@
       "en": "As online shopping spreads, local retail stores are finding it harder to stay in business.",
       "zh": "隨著網購普及，街上零售商店的經營越來越艱難。"
     },
-    "tags": ["shopping", "work"],
+    "tags": [
+      "shopping",
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0070",
-    "zh": ["效率"],
+    "zh": [
+      "效率"
+    ],
     "ex": {
       "ja": "作業の手順を見直したら、仕事の効率がずっと良くなった。",
       "furigana": "{作業|さぎょう}の{手順|てじゅん}を{見直|みなお}したら、{仕事|しごと}の{効率|こうりつ}がずっと{良|よ}くなった。",
@@ -128,12 +180,17 @@
       "en": "When I reviewed my work procedures, my efficiency improved a lot.",
       "zh": "重新檢視作業流程後，工作效率提高了很多。"
     },
-    "tags": ["work", "abstract"],
+    "tags": [
+      "work",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0071",
-    "zh": ["公立"],
+    "zh": [
+      "公立"
+    ],
     "ex": {
       "ja": "うちの子は、近所の公立の小学校に通っている。",
       "furigana": "うちの{子|こ}は、{近所|きんじょ}の{公立|こうりつ}の{小学校|しょうがっこう}に{通|かよ}っている。",
@@ -141,12 +198,17 @@
       "en": "Our child goes to the local public elementary school.",
       "zh": "我家孩子在附近的公立小學上學。"
     },
-    "tags": ["school"],
+    "tags": [
+      "school"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0072",
-    "zh": ["護衛、保鑣", "護送"],
+    "zh": [
+      "護衛、保鑣",
+      "護送"
+    ],
     "ex": {
       "ja": "大統領は、大勢の護衛に囲まれて会場に入った。",
       "furigana": "{大統領|だいとうりょう}は、{大勢|おおぜい}の{護衛|ごえい}に{囲|かこ}まれて{会場|かいじょう}に{入|はい}った。",
@@ -154,12 +216,19 @@
       "en": "The president entered the venue surrounded by a large security detail.",
       "zh": "總統在眾多護衛的簇擁下進入會場。"
     },
-    "tags": ["people", "society"],
+    "tags": [
+      "people",
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0073",
-    "zh": ["（賣場的）專區", "（節目的）單元", "轉角、彎道"],
+    "zh": [
+      "（賣場的）專區",
+      "（節目的）單元",
+      "轉角、彎道"
+    ],
     "ex": {
       "ja": "本屋の旅行コーナーで、京都のガイドブックを探した。",
       "furigana": "{本屋|ほんや}の{旅行|りょこう}コーナーで、{京都|きょうと}のガイドブックを{探|さが}した。",
@@ -167,14 +236,24 @@
       "en": "I looked for a Kyoto guidebook in the travel section of the bookstore.",
       "zh": "我在書店的旅遊專區找京都的旅遊指南。"
     },
-    "tags": ["shopping", "places"],
+    "tags": [
+      "shopping",
+      "places"
+    ],
     "freq": 2,
-    "en": ["section (of a store)", "segment (of a TV or radio program)", "corner, bend (of a track or road)"],
+    "en": [
+      "section (of a store)",
+      "segment (of a TV or radio program)",
+      "corner, bend (of a track or road)"
+    ],
     "note": "The imported glosses only give 'corner; bend; turn'. In Japanese コーナー most often means a section of a shop or a segment of a program; the corner of a room or street is 隅 / 角."
   },
   {
     "id": "n1-v-0074",
-    "zh": ["身材嬌小", "（花紋）細小"],
+    "zh": [
+      "身材嬌小",
+      "（花紋）細小"
+    ],
     "ex": {
       "ja": "彼女は小柄だが、驚くほど力が強い。",
       "furigana": "{彼女|かのじょ}は{小柄|こがら}だが、{驚|おどろ}くほど{力|ちから}が{強|つよ}い。",
@@ -182,12 +261,17 @@
       "en": "She's petite, but she's surprisingly strong.",
       "zh": "她個子嬌小，力氣卻大得驚人。"
     },
-    "tags": ["people", "body"],
+    "tags": [
+      "people",
+      "body"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0075",
-    "zh": ["支票"],
+    "zh": [
+      "支票"
+    ],
     "ex": {
       "ja": "日本では、個人が小切手を使うことはほとんどない。",
       "furigana": "{日本|にほん}では、{個人|こじん}が{小切手|こぎって}を{使|つか}うことはほとんどない。",
@@ -195,12 +279,18 @@
       "en": "In Japan, individuals hardly ever use checks.",
       "zh": "在日本，個人幾乎不會使用支票。"
     },
-    "tags": ["shopping", "work"],
+    "tags": [
+      "shopping",
+      "work"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0076",
-    "zh": ["國產", "本國生產"],
+    "zh": [
+      "國產",
+      "本國生產"
+    ],
     "ex": {
       "ja": "値段は少し高いが、安心できる国産の野菜を選ぶようにしている。",
       "furigana": "{値段|ねだん}は{少|すこ}し{高|たか}いが、{安心|あんしん}できる{国産|こくさん}の{野菜|やさい}を{選|えら}ぶようにしている。",
@@ -208,12 +298,18 @@
       "en": "They cost a little more, but I make a point of choosing domestic vegetables I can trust.",
       "zh": "雖然價格貴了一點，但我盡量選擇讓人安心的國產蔬菜。"
     },
-    "tags": ["food", "shopping"],
+    "tags": [
+      "food",
+      "shopping"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0077",
-    "zh": ["國家制定的", "國定"],
+    "zh": [
+      "國家制定的",
+      "國定"
+    ],
     "ex": {
       "ja": "この湖の周りは、国定公園に指定されている。",
       "furigana": "この{湖|みずうみ}の{周|まわ}りは、{国定|こくてい}{公園|こうえん}に{指定|してい}されている。",
@@ -221,12 +317,18 @@
       "en": "The area around this lake has been designated a quasi-national park.",
       "zh": "這座湖的周邊被指定為國定公園。"
     },
-    "tags": ["nature", "society"],
+    "tags": [
+      "nature",
+      "society"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0078",
-    "zh": ["坦白、自白", "（愛意的）告白"],
+    "zh": [
+      "坦白、自白",
+      "（愛意的）告白"
+    ],
     "ex": {
       "ja": "彼は長年隠してきた過去を、ついに家族に告白した。",
       "furigana": "{彼|かれ}は{長年|ながねん}{隠|かく}してきた{過去|かこ}を、ついに{家族|かぞく}に{告白|こくはく}した。",
@@ -234,12 +336,17 @@
       "en": "He finally confessed to his family the past he had hidden for years.",
       "zh": "他終於向家人坦白了隱瞞多年的過去。"
     },
-    "tags": ["communication", "feelings"],
+    "tags": [
+      "communication",
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0079",
-    "zh": ["國防"],
+    "zh": [
+      "國防"
+    ],
     "ex": {
       "ja": "国防の予算をどこまで増やすべきか、国会で議論が続いている。",
       "furigana": "{国防|こくぼう}の{予算|よさん}をどこまで{増|ふ}やすべきか、{国会|こっかい}で{議論|ぎろん}が{続|つづ}いている。",
@@ -247,12 +354,16 @@
       "en": "The Diet is still debating how far the defense budget should be increased.",
       "zh": "國防預算應該增加到什麼程度，國會仍持續討論中。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0080",
-    "zh": ["國有"],
+    "zh": [
+      "國有"
+    ],
     "ex": {
       "ja": "この山の森は国有林で、許可なく木を切ることはできない。",
       "furigana": "この{山|やま}の{森|もり}は{国有|こくゆう}{林|りん}で、{許可|きょか}なく{木|き}を{切|き}ることはできない。",
@@ -260,12 +371,18 @@
       "en": "The forest on this mountain is state-owned, so you can't cut down trees without permission.",
       "zh": "這座山的森林是國有林，未經許可不得砍伐樹木。"
     },
-    "tags": ["society", "nature"],
+    "tags": [
+      "society",
+      "nature"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0081",
-    "zh": ["極樂世界", "天堂般的享受"],
+    "zh": [
+      "極樂世界",
+      "天堂般的享受"
+    ],
     "ex": {
       "ja": "仕事の後に温泉に入るのは、まさに極楽だ。",
       "furigana": "{仕事|しごと}の{後|あと}に{温泉|おんせん}に{入|はい}るのは、まさに{極楽|ごくらく}だ。",
@@ -273,12 +390,17 @@
       "en": "Soaking in a hot spring after work is pure heaven.",
       "zh": "工作之後泡個溫泉，簡直就是天堂。"
     },
-    "tags": ["feelings", "culture"],
+    "tags": [
+      "feelings",
+      "culture"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0082",
-    "zh": ["聯合國"],
+    "zh": [
+      "聯合國"
+    ],
     "ex": {
       "ja": "国連は、紛争地域の子どもたちへの支援を呼びかけた。",
       "furigana": "{国連|こくれん}は、{紛争|ふんそう}{地域|ちいき}の{子|こ}どもたちへの{支援|しえん}を{呼|よ}びかけた。",
@@ -286,12 +408,17 @@
       "en": "The UN called for support for children in conflict zones.",
       "zh": "聯合國呼籲援助衝突地區的兒童。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0083",
-    "zh": ["深褐色", "咖啡色"],
+    "zh": [
+      "深褐色",
+      "咖啡色"
+    ],
     "ex": {
       "ja": "焦げ茶の革靴は、どんな色のスーツにも合わせやすい。",
       "furigana": "{焦|こ}げ{茶|ちゃ}の{革靴|かわぐつ}は、どんな{色|いろ}のスーツにも{合|あ}わせやすい。",
@@ -299,12 +426,17 @@
       "en": "Dark brown leather shoes go well with a suit of any color.",
       "zh": "深褐色的皮鞋跟任何顏色的西裝都很好搭配。"
     },
-    "tags": ["colors", "clothing"],
+    "tags": [
+      "colors",
+      "clothing"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0084",
-    "zh": ["語源、詞源"],
+    "zh": [
+      "語源、詞源"
+    ],
     "ex": {
       "ja": "普段何気なく使っている言葉の語源を調べてみると、意外な発見がある。",
       "furigana": "{普段|ふだん}{何気|なにげ}なく{使|つか}っている{言葉|ことば}の{語源|ごげん}を{調|しら}べてみると、{意外|いがい}な{発見|はっけん}がある。",
@@ -312,12 +444,18 @@
       "en": "Look up the origins of words you use every day without thinking, and you'll find some surprises.",
       "zh": "查一查平常隨口使用的詞語的語源，常會有意外的發現。"
     },
-    "tags": ["communication", "culture"],
+    "tags": [
+      "communication",
+      "culture"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0085",
-    "zh": ["感覺、心情", "（接在動詞後）…起來的感覺"],
+    "zh": [
+      "感覺、心情",
+      "（接在動詞後）…起來的感覺"
+    ],
     "ex": {
       "ja": "この椅子は座り心地がよくて、長時間座っていても疲れない。",
       "furigana": "この{椅子|いす}は{座|すわ}り{心地|ごこち}がよくて、{長時間|ちょうじかん}{座|すわ}っていても{疲|つか}れない。",
@@ -325,13 +463,19 @@
       "en": "This chair is so comfortable that I don't get tired even after sitting for a long time.",
       "zh": "這張椅子坐起來很舒服，坐很久也不會累。"
     },
-    "tags": ["feelings", "describing"],
+    "tags": [
+      "feelings",
+      "describing"
+    ],
     "freq": 1,
     "note": "After a verb stem it is read ごこち (座り心地, 住み心地, 着心地); on its own ここち (生きた心地がしない)."
   },
   {
     "id": "n1-v-0086",
-    "zh": ["（技藝的）素養、經驗", "須知、守則"],
+    "zh": [
+      "（技藝的）素養、經驗",
+      "須知、守則"
+    ],
     "ex": {
       "ja": "父は若いころに茶道を習っていたので、作法の心得がある。",
       "furigana": "{父|ちち}は{若|わか}いころに{茶道|さどう}を{習|なら}っていたので、{作法|さほう}の{心得|こころえ}がある。",
@@ -339,41 +483,57 @@
       "en": "My father studied the tea ceremony when he was young, so he knows the etiquette.",
       "zh": "我父親年輕時學過茶道，所以對禮法頗有素養。"
     },
-    "tags": ["culture", "abstract"],
+    "tags": [
+      "culture",
+      "abstract"
+    ],
     "freq": 2,
     "note": "False friend: Chinese 心得 means 'what one has learned, takeaways'; Japanese 心得 is knowledge of a skill (茶道の心得がある) or rules to keep in mind (社会人の心得)."
   },
   {
     "id": "n1-v-0087",
-    "zh": ["用心、留意", "平時的態度、努力"],
+    "zh": [
+      "用心、留意",
+      "平時的態度、努力"
+    ],
     "ex": {
-      "ja": "健康でいられるかどうかは、日ごろの心掛け次第だ。",
-      "furigana": "{健康|けんこう}でいられるかどうかは、{日|ひ}ごろの{心掛|こころが}け{次第|しだい}だ。",
-      "target": "心掛け",
+      "ja": "健康でいられるかどうかは、日ごろの心がけ次第だ。",
+      "furigana": "{健康|けんこう}でいられるかどうかは、{日|ひ}ごろの{心|こころ}がけ{次第|しだい}だ。",
+      "target": "心がけ",
       "en": "Whether you stay healthy depends on the care you take every day.",
       "zh": "能不能保持健康，全看平時是否用心。"
     },
-    "tags": ["abstract", "health"],
-    "freq": 2,
-    "note": "Usually written 心がけ today; 心掛け is the older spelling, kept as in the list."
+    "tags": [
+      "abstract",
+      "health"
+    ],
+    "freq": 2
   },
   {
     "id": "n1-v-0088",
-    "zh": ["留心、注意", "努力做到"],
+    "zh": [
+      "留心、注意",
+      "努力做到"
+    ],
     "ex": {
-      "ja": "毎日、野菜を多めに食べるように心掛けています。",
-      "furigana": "{毎日|まいにち}、{野菜|やさい}を{多|おお}めに{食|た}べるように{心掛|こころが}けています。",
-      "target": "心掛けています",
+      "ja": "毎日、野菜を多めに食べるように心がけています。",
+      "furigana": "{毎日|まいにち}、{野菜|やさい}を{多|おお}めに{食|た}べるように{心|こころ}がけています。",
+      "target": "心がけています",
       "en": "I make a point of eating plenty of vegetables every day.",
       "zh": "我每天都會盡量多吃蔬菜。"
     },
-    "tags": ["daily", "health"],
-    "freq": 1,
-    "note": "Usually written 心がける today; 心掛ける is the older spelling, kept as in the list."
+    "tags": [
+      "daily",
+      "health"
+    ],
+    "freq": 1
   },
   {
     "id": "n1-v-0089",
-    "zh": ["志向、抱負", "心意"],
+    "zh": [
+      "志向、抱負",
+      "心意"
+    ],
     "ex": {
       "ja": "医者になるという志を胸に、彼は故郷を離れた。",
       "furigana": "{医者|いしゃ}になるという{志|こころざし}を{胸|むね}に、{彼|かれ}は{故郷|こきょう}を{離|はな}れた。",
@@ -381,12 +541,18 @@
       "en": "With his heart set on becoming a doctor, he left his hometown.",
       "zh": "他懷著成為醫生的志向，離開了故鄉。"
     },
-    "tags": ["feelings", "abstract"],
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0090",
-    "zh": ["立志", "以…為目標"],
+    "zh": [
+      "立志",
+      "以…為目標"
+    ],
     "ex": {
       "ja": "彼女は高校生のときに、弁護士を志すようになった。",
       "furigana": "{彼女|かのじょ}は{高校生|こうこうせい}のときに、{弁護士|べんごし}を{志|こころざ}すようになった。",
@@ -394,12 +560,18 @@
       "en": "She set her sights on becoming a lawyer when she was in high school.",
       "zh": "她在高中時立志成為律師。"
     },
-    "tags": ["work", "feelings"],
+    "tags": [
+      "work",
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0091",
-    "zh": ["放心、安心", "有依靠、膽子壯"],
+    "zh": [
+      "放心、安心",
+      "有依靠、膽子壯"
+    ],
     "ex": {
       "ja": "初めての海外出張だったが、先輩が一緒だったので心強かった。",
       "furigana": "{初|はじ}めての{海外|かいがい}{出張|しゅっちょう}だったが、{先輩|せんぱい}が{一緒|いっしょ}だったので{心強|こころづよ}かった。",
@@ -407,12 +579,17 @@
       "en": "It was my first business trip abroad, but having a senior colleague with me was reassuring.",
       "zh": "雖然是第一次出國出差，但有前輩同行，讓我安心不少。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0092",
-    "zh": ["心裡不安", "無依無靠、膽怯"],
+    "zh": [
+      "心裡不安",
+      "無依無靠、膽怯"
+    ],
     "ex": {
       "ja": "知らない町で日が暮れてしまい、とても心細かった。",
       "furigana": "{知|し}らない{町|まち}で{日|ひ}が{暮|く}れてしまい、とても{心細|こころぼそ}かった。",
@@ -420,12 +597,17 @@
       "en": "Night fell while I was in an unfamiliar town, and I felt very uneasy.",
       "zh": "在陌生的城鎮天黑了，讓我覺得非常不安。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0093",
-    "zh": ["嘗試", "試驗"],
+    "zh": [
+      "嘗試",
+      "試驗"
+    ],
     "ex": {
       "ja": "駅前の商店街で、車の通行を止めて歩行者天国にする試みが始まった。",
       "furigana": "{駅前|えきまえ}の{商店街|しょうてんがい}で、{車|くるま}の{通行|つうこう}を{止|と}めて{歩行者|ほこうしゃ}{天国|てんごく}にする{試|こころ}みが{始|はじ}まった。",
@@ -433,12 +615,18 @@
       "en": "A trial has begun to close the shopping street by the station to cars and make it pedestrian-only.",
       "zh": "車站前的商店街開始嘗試禁止車輛通行，改為行人徒步區。"
     },
-    "tags": ["society", "abstract"],
+    "tags": [
+      "society",
+      "abstract"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0094",
-    "zh": ["嘗試", "試圖"],
+    "zh": [
+      "嘗試",
+      "試圖"
+    ],
     "ex": {
       "ja": "研究チームは、これまでにない新しい方法で実験を試みた。",
       "furigana": "{研究|けんきゅう}チームは、これまでにない{新|あたら}しい{方法|ほうほう}で{実験|じっけん}を{試|こころ}みた。",
@@ -446,12 +634,17 @@
       "en": "The research team attempted the experiment with an entirely new method.",
       "zh": "研究團隊嘗試以前所未有的新方法進行實驗。"
     },
-    "tags": ["abstract"],
+    "tags": [
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0095",
-    "zh": ["舒服、愉快", "（用作副詞）欣然、爽快地"],
+    "zh": [
+      "舒服、愉快",
+      "（用作副詞）欣然、爽快地"
+    ],
     "ex": {
       "ja": "急なお願いだったにもかかわらず、彼は快く引き受けてくれた。",
       "furigana": "{急|きゅう}なお{願|ねが}いだったにもかかわらず、{彼|かれ}は{快|こころよ}く{引|ひ}き{受|う}けてくれた。",
@@ -459,14 +652,22 @@
       "en": "Even though it was a last-minute request, he gladly agreed to take it on.",
       "zh": "雖然是臨時的請求，他還是爽快地答應了。"
     },
-    "tags": ["feelings", "describing"],
+    "tags": [
+      "feelings",
+      "describing"
+    ],
     "freq": 2,
-    "en": ["pleasant, agreeable", "willingly, gladly (as 快く)"],
+    "en": [
+      "pleasant, agreeable",
+      "willingly, gladly (as 快く)"
+    ],
     "note": "The imported glosses miss the most frequent use, the adverb 快く 'willingly' (快く引き受ける, 快く許す)."
   },
   {
     "id": "n1-v-0096",
-    "zh": ["誤差"],
+    "zh": [
+      "誤差"
+    ],
     "ex": {
       "ja": "この程度の違いは、測定の誤差の範囲内だ。",
       "furigana": "この{程度|ていど}の{違|ちが}いは、{測定|そくてい}の{誤差|ごさ}の{範囲|はんい}{内|ない}だ。",
@@ -474,12 +675,17 @@
       "en": "A difference this small is within the margin of measurement error.",
       "zh": "這種程度的差異，還在測量誤差的範圍內。"
     },
-    "tags": ["numbers", "technology"],
+    "tags": [
+      "numbers",
+      "technology"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0097",
-    "zh": ["孤兒"],
+    "zh": [
+      "孤兒"
+    ],
     "ex": {
       "ja": "彼は戦争で両親を失い、孤児として施設で育った。",
       "furigana": "{彼|かれ}は{戦争|せんそう}で{両親|りょうしん}を{失|うしな}い、{孤児|こじ}として{施設|しせつ}で{育|そだ}った。",
@@ -487,12 +693,18 @@
       "en": "He lost both parents in the war and grew up in an orphanage.",
       "zh": "他在戰爭中失去雙親，以孤兒身分在育幼院長大。"
     },
-    "tags": ["people", "family"],
+    "tags": [
+      "people",
+      "family"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0098",
-    "zh": ["（事情）變複雜、惡化", "（病）拖延不癒"],
+    "zh": [
+      "（事情）變複雜、惡化",
+      "（病）拖延不癒"
+    ],
     "ex": {
       "ja": "最初にきちんと謝らなかったせいで、話がこじれてしまった。",
       "furigana": "{最初|さいしょ}にきちんと{謝|あやま}らなかったせいで、{話|はなし}がこじれてしまった。",
@@ -500,12 +712,17 @@
       "en": "Because I didn't apologize properly at the start, things got messy.",
       "zh": "因為一開始沒有好好道歉，事情就變得複雜了。"
     },
-    "tags": ["communication"],
+    "tags": [
+      "communication"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0099",
-    "zh": ["過濾", "濾"],
+    "zh": [
+      "過濾",
+      "濾"
+    ],
     "ex": {
       "ja": "スープを目の細かいざるでこして、なめらかに仕上げる。",
       "furigana": "スープを{目|め}の{細|こま}かいざるでこして、なめらかに{仕上|しあ}げる。",
@@ -513,13 +730,16 @@
       "en": "Strain the soup through a fine sieve to give it a smooth finish.",
       "zh": "用細網篩過濾湯汁，讓口感更滑順。"
     },
-    "tags": ["food"],
-    "freq": 3,
-    "note": "Listed as 〜こす, but this is the independent verb 漉す / 濾す 'to strain', not a suffix; the 〜 looks like an error. The sentence uses kana because the kanji forms are not in the list."
+    "tags": [
+      "food"
+    ],
+    "freq": 3
   },
   {
     "id": "n1-v-0100",
-    "zh": ["樹梢"],
+    "zh": [
+      "樹梢"
+    ],
     "ex": {
       "ja": "高い木の梢で、小鳥が楽しそうに鳴いていた。",
       "furigana": "{高|たか}い{木|き}の{梢|こずえ}で、{小鳥|ことり}が{楽|たの}しそうに{鳴|な}いていた。",
@@ -527,12 +747,17 @@
       "en": "Little birds were singing happily at the top of a tall tree.",
       "zh": "小鳥在高高的樹梢上愉快地啼叫著。"
     },
-    "tags": ["nature"],
+    "tags": [
+      "nature"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0101",
-    "zh": ["個性", "特色"],
+    "zh": [
+      "個性",
+      "特色"
+    ],
     "ex": {
       "ja": "この学校では、生徒一人一人の個性を大切にしている。",
       "furigana": "この{学校|がっこう}では、{生徒|せいと}{一人|ひとり}{一人|ひとり}の{個性|こせい}を{大切|たいせつ}にしている。",
@@ -540,12 +765,17 @@
       "en": "This school values each student's individuality.",
       "zh": "這所學校重視每位學生的個性。"
     },
-    "tags": ["people", "abstract"],
+    "tags": [
+      "people",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0102",
-    "zh": ["戶籍"],
+    "zh": [
+      "戶籍"
+    ],
     "ex": {
       "ja": "結婚したので、役所で戸籍の手続きをしてきた。",
       "furigana": "{結婚|けっこん}したので、{役所|やくしょ}で{戸籍|こせき}の{手続|てつづ}きをしてきた。",
@@ -553,12 +783,17 @@
       "en": "I got married, so I went to the government office to take care of the family register paperwork.",
       "zh": "因為結婚了，所以去區公所辦了戶籍手續。"
     },
-    "tags": ["society", "family"],
+    "tags": [
+      "society",
+      "family"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0103",
-    "zh": ["古代"],
+    "zh": [
+      "古代"
+    ],
     "ex": {
       "ja": "この博物館では、古代ローマの暮らしを紹介している。",
       "furigana": "この{博物館|はくぶつかん}では、{古代|こだい}ローマの{暮|く}らしを{紹介|しょうかい}している。",
@@ -566,12 +801,17 @@
       "en": "This museum shows what daily life was like in ancient Rome.",
       "zh": "這間博物館介紹古羅馬時代的生活。"
     },
-    "tags": ["culture", "time"],
+    "tags": [
+      "culture",
+      "time"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0104",
-    "zh": ["被爐（日式暖桌）"],
+    "zh": [
+      "被爐（日式暖桌）"
+    ],
     "ex": {
       "ja": "寒い夜は、家族でこたつに入ってみかんを食べるのが楽しみだ。",
       "furigana": "{寒|さむ}い{夜|よる}は、{家族|かぞく}でこたつに{入|はい}ってみかんを{食|た}べるのが{楽|たの}しみだ。",
@@ -579,12 +819,18 @@
       "en": "On cold nights, I look forward to sitting under the kotatsu with my family and eating mandarin oranges.",
       "zh": "寒冷的夜晚，我很期待和家人窩在被爐裡吃橘子。"
     },
-    "tags": ["home", "culture"],
+    "tags": [
+      "home",
+      "culture"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0105",
-    "zh": ["講究、堅持", "拘泥"],
+    "zh": [
+      "講究、堅持",
+      "拘泥"
+    ],
     "ex": {
       "ja": "この店の主人は、素材にこだわって料理を作っている。",
       "furigana": "この{店|みせ}の{主人|しゅじん}は、{素材|そざい}にこだわって{料理|りょうり}を{作|つく}っている。",
@@ -592,12 +838,17 @@
       "en": "The owner of this restaurant is very particular about his ingredients.",
       "zh": "這家店的老闆對食材非常講究。"
     },
-    "tags": ["food", "abstract"],
+    "tags": [
+      "food",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0106",
-    "zh": ["誇張、誇大"],
+    "zh": [
+      "誇張、誇大"
+    ],
     "ex": {
       "ja": "その記事は事実を誇張して書いており、読者の誤解を招いた。",
       "furigana": "その{記事|きじ}は{事実|じじつ}を{誇張|こちょう}して{書|か}いており、{読者|どくしゃ}の{誤解|ごかい}を{招|まね}いた。",
@@ -605,12 +856,16 @@
       "en": "The article exaggerated the facts and misled its readers.",
       "zh": "那篇報導誇大了事實，造成讀者誤解。"
     },
-    "tags": ["communication"],
+    "tags": [
+      "communication"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0107",
-    "zh": ["訣竅、竅門"],
+    "zh": [
+      "訣竅、竅門"
+    ],
     "ex": {
       "ja": "天ぷらをからりと揚げるこつは、油の温度にある。",
       "furigana": "{天|てん}ぷらをからりと{揚|あ}げるこつは、{油|あぶら}の{温度|おんど}にある。",
@@ -618,13 +873,18 @@
       "en": "The secret to crispy tempura lies in the oil temperature.",
       "zh": "炸出酥脆天婦羅的訣竅在於油溫。"
     },
-    "tags": ["abstract", "daily"],
+    "tags": [
+      "abstract",
+      "daily"
+    ],
     "freq": 1,
     "note": "Very often written in katakana: コツ."
   },
   {
     "id": "n1-v-0108",
-    "zh": ["滑稽、可笑"],
+    "zh": [
+      "滑稽、可笑"
+    ],
     "ex": {
       "ja": "大人たちが真剣に小さなことで言い争う姿は、どこか滑稽だった。",
       "furigana": "{大人|おとな}たちが{真剣|しんけん}に{小|ちい}さなことで{言|い}い{争|あらそ}う{姿|すがた}は、どこか{滑稽|こっけい}だった。",
@@ -632,12 +892,17 @@
       "en": "There was something comical about grown-ups arguing so seriously over such a small thing.",
       "zh": "大人們為了小事認真爭吵的樣子，總覺得有點滑稽。"
     },
-    "tags": ["describing", "feelings"],
+    "tags": [
+      "describing",
+      "feelings"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0109",
-    "zh": ["邦交"],
+    "zh": [
+      "邦交"
+    ],
     "ex": {
       "ja": "両国が国交を結んでから、今年で五十年になる。",
       "furigana": "{両国|りょうこく}が{国交|こっこう}を{結|むす}んでから、{今年|ことし}で{五十年|ごじゅうねん}になる。",
@@ -645,12 +910,17 @@
       "en": "This year marks fifty years since the two countries established diplomatic relations.",
       "zh": "兩國建立邦交至今已滿五十年。"
     },
-    "tags": ["society"],
+    "tags": [
+      "society"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0110",
-    "zh": ["古董", "古玩"],
+    "zh": [
+      "古董",
+      "古玩"
+    ],
     "ex": {
       "ja": "祖父の家の蔵から、価値のありそうな骨董品がいくつも見つかった。",
       "furigana": "{祖父|そふ}の{家|いえ}の{蔵|くら}から、{価値|かち}のありそうな{骨董品|こっとうひん}がいくつも{見|み}つかった。",
@@ -658,12 +928,17 @@
       "en": "Several antiques that look valuable turned up in the storehouse at my grandfather's house.",
       "zh": "從祖父家的倉庫裡，找到了好幾件看起來很值錢的古董。"
     },
-    "tags": ["culture", "hobbies"],
+    "tags": [
+      "culture",
+      "hobbies"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0111",
-    "zh": ["固定"],
+    "zh": [
+      "固定"
+    ],
     "ex": {
       "ja": "地震に備えて、本棚を壁に固定しておいた。",
       "furigana": "{地震|じしん}に{備|そな}えて、{本棚|ほんだな}を{壁|かべ}に{固定|こてい}しておいた。",
@@ -671,12 +946,18 @@
       "en": "To prepare for earthquakes, I fastened the bookshelf to the wall.",
       "zh": "為了防範地震，我先把書架固定在牆上了。"
     },
-    "tags": ["home", "daily"],
+    "tags": [
+      "home",
+      "daily"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0112",
-    "zh": ["事情、事項", "情況"],
+    "zh": [
+      "事情、事項",
+      "情況"
+    ],
     "ex": {
       "ja": "会議で決まった事柄は、必ず議事録に残してください。",
       "furigana": "{会議|かいぎ}で{決|き}まった{事柄|ことがら}は、{必|かなら}ず{議事録|ぎじろく}に{残|のこ}してください。",
@@ -684,12 +965,18 @@
       "en": "Please be sure to record the matters decided at the meeting in the minutes.",
       "zh": "會議上決定的事項，請務必記錄在會議紀錄中。"
     },
-    "tags": ["abstract", "work"],
+    "tags": [
+      "abstract",
+      "work"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0113",
-    "zh": ["孤獨", "孤單、寂寞"],
+    "zh": [
+      "孤獨",
+      "孤單、寂寞"
+    ],
     "ex": {
       "ja": "都会で一人暮らしをしていると、ふと孤独を感じることがある。",
       "furigana": "{都会|とかい}で{一人|ひとり}{暮|ぐ}らしをしていると、ふと{孤独|こどく}を{感|かん}じることがある。",
@@ -697,12 +984,17 @@
       "en": "Living alone in the city, I sometimes suddenly feel lonely.",
       "zh": "在都市獨自生活，有時會突然感到孤獨。"
     },
-    "tags": ["feelings"],
+    "tags": [
+      "feelings"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0114",
-    "zh": ["全部、一切", "統統、無一例外"],
+    "zh": [
+      "全部、一切",
+      "統統、無一例外"
+    ],
     "ex": {
       "ja": "予想はことごとく外れ、試合は思わぬ結果に終わった。",
       "furigana": "{予想|よそう}はことごとく{外|はず}れ、{試合|しあい}は{思|おも}わぬ{結果|けっか}に{終|お}わった。",
@@ -710,12 +1002,17 @@
       "en": "Every single prediction was wrong, and the match ended with an unexpected result.",
       "zh": "所有預測全部落空，比賽以出乎意料的結果收場。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0115",
-    "zh": ["口信、留言", "託人傳話"],
+    "zh": [
+      "口信、留言",
+      "託人傳話"
+    ],
     "ex": {
       "ja": "課長は外出中ですが、何か言付けがあればお伝えします。",
       "furigana": "{課長|かちょう}は{外出|がいしゅつ}{中|ちゅう}ですが、{何|なに}か{言付|ことづ}けがあればお{伝|つた}えします。",
@@ -723,13 +1020,19 @@
       "en": "The section manager is out right now, but if you'd like to leave a message, I'll pass it on.",
       "zh": "課長目前外出，如果有什麼口信，我會代為轉達。"
     },
-    "tags": ["communication", "work"],
+    "tags": [
+      "communication",
+      "work"
+    ],
     "freq": 3,
     "note": "The hint gives a verb ('to leave a message'), but the word is a noun; the verb is 言付ける. Also written 言づけ / ことづけ; in offices 伝言 is far more common."
   },
   {
     "id": "n1-v-0116",
-    "zh": ["特別、尤其", "格外"],
+    "zh": [
+      "特別、尤其",
+      "格外"
+    ],
     "ex": {
       "ja": "今年の夏は、殊に暑さが厳しかった。",
       "furigana": "{今年|ことし}の{夏|なつ}は、{殊|こと}に{暑|あつ}さが{厳|きび}しかった。",
@@ -737,12 +1040,16 @@
       "en": "The heat this summer was especially severe.",
       "zh": "今年夏天特別炎熱。"
     },
-    "tags": ["describing"],
+    "tags": [
+      "describing"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0117",
-    "zh": ["粉碎、稀巴爛"],
+    "zh": [
+      "粉碎、稀巴爛"
+    ],
     "ex": {
       "ja": "手を滑らせて、お気に入りのグラスが粉々に割れてしまった。",
       "furigana": "{手|て}を{滑|すべ}らせて、お{気|き}に{入|い}りのグラスが{粉々|こなごな}に{割|わ}れてしまった。",
@@ -750,12 +1057,18 @@
       "en": "My hand slipped, and my favorite glass shattered into tiny pieces.",
       "zh": "我手一滑，心愛的玻璃杯摔得粉碎。"
     },
-    "tags": ["describing", "daily"],
+    "tags": [
+      "describing",
+      "daily"
+    ],
     "freq": 2
   },
   {
     "id": "n1-v-0118",
-    "zh": ["令人滿意的、理想的", "討人喜歡的"],
+    "zh": [
+      "令人滿意的、理想的",
+      "討人喜歡的"
+    ],
     "ex": {
       "ja": "夜遅くまでスマホを見続けるのは、健康のためにあまり好ましくない。",
       "furigana": "{夜|よる}{遅|おそ}くまでスマホを{見|み}{続|つづ}けるのは、{健康|けんこう}のためにあまり{好|この}ましくない。",
@@ -763,12 +1076,17 @@
       "en": "Staring at your phone until late at night isn't very good for your health.",
       "zh": "一直滑手機到深夜，對健康不太好。"
     },
-    "tags": ["describing", "abstract"],
+    "tags": [
+      "describing",
+      "abstract"
+    ],
     "freq": 1
   },
   {
     "id": "n1-v-0119",
-    "zh": ["圍棋盤"],
+    "zh": [
+      "圍棋盤"
+    ],
     "ex": {
       "ja": "京都の中心部は、碁盤の目のように道がまっすぐ通っている。",
       "furigana": "{京都|きょうと}の{中心部|ちゅうしんぶ}は、{碁盤|ごばん}の{目|め}のように{道|みち}がまっすぐ{通|とお}っている。",
@@ -776,12 +1094,18 @@
       "en": "In central Kyoto, the streets run straight like the grid of a Go board.",
       "zh": "京都市中心的道路筆直交錯，就像圍棋盤的格子一樣。"
     },
-    "tags": ["culture", "places"],
+    "tags": [
+      "culture",
+      "places"
+    ],
     "freq": 3
   },
   {
     "id": "n1-v-0120",
-    "zh": ["個別", "分別、逐一"],
+    "zh": [
+      "個別",
+      "分別、逐一"
+    ],
     "ex": {
       "ja": "詳しいことは、後ほど個別にご連絡いたします。",
       "furigana": "{詳|くわ}しいことは、{後|のち}ほど{個別|こべつ}にご{連絡|れんらく}いたします。",
@@ -789,7 +1113,10 @@
       "en": "We will contact each of you individually later with the details.",
       "zh": "詳細內容稍後會個別與您聯絡。"
     },
-    "tags": ["describing", "communication"],
+    "tags": [
+      "describing",
+      "communication"
+    ],
     "freq": 1
   }
 ]

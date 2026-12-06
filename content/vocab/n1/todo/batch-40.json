@@ -630,7 +630,7 @@
   },
   {
     "id": "n1-v-2384",
-    "word": "目覚しい",
+    "word": "目覚ましい",
     "reading": "めざましい",
     "pos": [
       "adj-i"
@@ -640,7 +640,10 @@
       "striking",
       "brilliant"
     ],
-    "hint": "brilliant, remarkable"
+    "hint": "brilliant, remarkable",
+    "alt": [
+      "目覚しい"
+    ]
   },
   {
     "id": "n1-v-2385",
@@ -689,7 +692,7 @@
   },
   {
     "id": "n1-v-2388",
-    "word": "目付き",
+    "word": "目つき",
     "reading": "めつき",
     "pos": [
       "n"
@@ -699,7 +702,10 @@
       "expression (of the eyes)",
       "eyes"
     ],
-    "hint": "look, expression of the eyes, eyes"
+    "hint": "look, expression of the eyes, eyes",
+    "alt": [
+      "目付き"
+    ]
   },
   {
     "id": "n1-v-2389",
@@ -750,7 +756,7 @@
   },
   {
     "id": "n1-v-2392",
-    "word": "目盛",
+    "word": "目盛り",
     "reading": "めもり",
     "pos": [
       "n"
@@ -760,7 +766,10 @@
       "gradations",
       "division"
     ],
-    "hint": "scale, gradations"
+    "hint": "scale, gradations",
+    "alt": [
+      "目盛"
+    ]
   },
   {
     "id": "n1-v-2393",
@@ -825,20 +834,6 @@
     "id": "n1-v-2397",
     "word": "面目",
     "reading": "めんぼく",
-    "pos": [
-      "n"
-    ],
-    "en": [
-      "face",
-      "honour",
-      "honor"
-    ],
-    "hint": "face, honor, reputation"
-  },
-  {
-    "id": "n1-v-2398",
-    "word": "面目",
-    "reading": "めんもく",
     "pos": [
       "n"
     ],

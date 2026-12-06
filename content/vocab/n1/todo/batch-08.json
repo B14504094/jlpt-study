@@ -189,7 +189,7 @@
   },
   {
     "id": "n1-v-0434",
-    "word": "嘗める",
+    "word": "なめる",
     "reading": "なめる",
     "pos": [
       "v1",
@@ -201,7 +201,11 @@
       "to suck",
       "to experience (esp. a hardship)"
     ],
-    "hint": "to lick; to experience; to make fun of"
+    "hint": "to lick; to experience; to make fun of",
+    "alt": [
+      "嘗める",
+      "舐める"
+    ]
   },
   {
     "id": "n1-v-0435",
@@ -305,7 +309,7 @@
   },
   {
     "id": "n1-v-0442",
-    "word": "馴々しい",
+    "word": "なれなれしい",
     "reading": "なれなれしい",
     "pos": [
       "adj-i"
@@ -315,7 +319,11 @@
       "overfamiliar",
       "too friendly"
     ],
-    "hint": "familiar, make free with"
+    "hint": "familiar, make free with",
+    "alt": [
+      "馴れ馴れしい",
+      "馴々しい"
+    ]
   },
   {
     "id": "n1-v-0443",
@@ -531,7 +539,7 @@
   },
   {
     "id": "n1-v-0458",
-    "word": "にせ物",
+    "word": "偽物",
     "reading": "にせもの",
     "pos": [
       "n"
@@ -541,7 +549,10 @@
       "forgery",
       "counterfeit"
     ],
-    "hint": "imitation, counterfeit"
+    "hint": "imitation, counterfeit",
+    "alt": [
+      "にせ物"
+    ]
   },
   {
     "id": "n1-v-0459",

@@ -1,8 +1,8 @@
 [
   {
     "id": "n1-v-1861",
-    "word": "ロープウエイ",
-    "reading": "ロープウエイ",
+    "word": "ロープウェイ",
+    "reading": "ロープウェイ",
     "pos": [
       "n"
     ],
@@ -11,7 +11,10 @@
       "cableway",
       "aerial lift"
     ],
-    "hint": "ropeway, aerial tram"
+    "hint": "ropeway, aerial tram",
+    "alt": [
+      "ロープウエイ"
+    ]
   },
   {
     "id": "n1-v-1862",
@@ -231,7 +234,7 @@
   },
   {
     "id": "n1-v-1878",
-    "word": "割当",
+    "word": "割り当て",
     "reading": "わりあて",
     "pos": [
       "n"
@@ -241,22 +244,28 @@
       "assignment",
       "allocation"
     ],
-    "hint": "allotment, allocation, quota"
+    "hint": "allotment, allocation, quota",
+    "alt": [
+      "割当"
+    ]
   },
   {
     "id": "n1-v-1879",
-    "word": "割込む",
+    "word": "割り込む",
     "reading": "わりこむ",
     "pos": [
       "v5",
-      "vt"
+      "vi"
     ],
     "en": [
       "to cut into (a line, conversation, etc.)",
       "to force oneself into (e.g. a crowd)",
       "to wedge oneself into"
     ],
-    "hint": "to cut in, to disturb"
+    "hint": "to cut in, to disturb",
+    "alt": [
+      "割込む"
+    ]
   },
   {
     "id": "n1-v-1880",
