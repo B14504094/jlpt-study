@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n1-g-126",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜ったって",
+    "formation": "普通形（V辞書形・い形容詞・N）／V意向形／V命令形 + ったって",
+    "meaning": {
+      "en": "even if (you say) …; … you say, but (casual)",
+      "zhHant": "就算（說）…也…；說是…，其實…（口語）"
+    },
+    "explanation": {
+      "en": "ったって is a casual contraction of といったって (= と言っても). Attached to a plain form, it picks up what someone says, wants or claims and answers 'even so, …': 今から行くったって、もう店は閉まってるよ ('Go now? The shop will be shut by now'). After a noun or adjective it often means 'it may be called A, but it's not much of one' (休みったって一日だけ), after the volitional form 'even if you try to' (逃げようったって), and after an imperative 'even if you tell me to' (早く寝ろったって).",
+      "zhHant": "「ったって」是「といったって」（＝「と言っても」）的隨意縮略說法。接在普通形後面，接住某人說的話、想做的事或主張，回應『就算這樣，也…』：「今から行くったって、もう店は閉まってるよ」（你說現在去？店早就關了啦）。接名詞或形容詞時常表示『說是A，其實也沒多A』（「休みったって一日だけ」）；接意向形表示『就算想…也…』（「逃げようったって」）；接命令形表示『就算叫我…也…』（「早く寝ろったって」）。"
+    },
+    "notes": {
+      "en": "Very casual: friends and family only, never at work or in writing. The trap is N3 たって, which attaches to the た-form and simply means ても: 行ったって ('even if I go') vs 行くったって ('go, you say? even so …'), 高くたって ('even if it's expensive') vs 高いったって ('expensive, you say, but …'). ても is the neutral 'even if', and といっても (N2) is the neutral version of the 'A, but not really' use. にしたって (lesson 6) attaches with に to nouns and clauses and means 'even for …, … too'.",
+      "zhHant": "非常隨意，只用於朋友和家人之間，不用於職場或書面。容易混淆的是 N3 的「たって」，它接在「た」形後面，意思就是「ても」：「行ったって」（就算去了也…）和「行くったって」（你說要去？可是…）不同；「高くたって」（就算貴也…）和「高いったって」（說是貴，其實…）也不同。「ても」是中性的『即使』；N2 的「といっても」則是『說是A，其實不怎麼A』這個用法的中性說法。第6課的「にしたって」是加「に」接在名詞或子句後面，意思是『就連…也』。"
+    },
+    "keys": ["(?<=[うくぐすつぬぶむるろれけせてえ])ったって", "(?<=[^と]い)ったって", "(?<=[ァ-ヴー])ったって"],
+    "examples": [
+      {
+        "ja": "今から行くったって、もう店閉まってるんじゃない？明日にしようよ。",
+        "furigana": "{今|いま}から{行|い}くったって、もう{店|みせ}{閉|し}まってるんじゃない？{明日|あした}にしようよ。",
+        "en": "Go now? The shop's probably shut by now, isn't it? Let's go tomorrow.",
+        "zhHant": "你說現在去？店應該早就關了吧？明天再去啦。"
+      },
+      {
+        "ja": "ダイエットったって、寝る前のアイスをやめただけでしょ。",
+        "furigana": "ダイエットったって、{寝|ね}る{前|まえ}のアイスをやめただけでしょ。",
+        "en": "A diet? All you've done is stop having ice cream before bed.",
+        "zhHant": "說是減肥，你也只是不再睡前吃冰淇淋而已吧。"
+      },
+      {
+        "ja": "早く寝ろったって、宿題がまだ終わってないんだもん。",
+        "furigana": "{早|はや}く{寝|ね}ろったって、{宿題|しゅくだい}がまだ{終|お}わってないんだもん。",
+        "en": "You can tell me to go to bed all you like, but I haven't finished my homework yet!",
+        "zhHant": "就算你叫我早點睡，我功課還沒寫完嘛。"
+      },
+      {
+        "ja": "逃げようったって、そうはいかないからね。片付けは最後まで手伝ってもらうよ。",
+        "furigana": "{逃|に}げようったって、そうはいかないからね。{片付|かたづ}けは{最後|さいご}まで{手伝|てつだ}ってもらうよ。",
+        "en": "Don't think you can sneak off. You're helping me clean up right to the end.",
+        "zhHant": "想溜？門都沒有。你得幫我收拾到最後喔。"
+      }
+    ],
+    "similar": ["n3-g-021", "n2-g-042", "n1-g-047", "n4-g-020"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「新しい部屋、広いんでしょ？」「広い（　）、六畳しかないよ。」",
+        "furigana": "「{新|あたら}しい{部屋|へや}、{広|ひろ}いんでしょ？」「{広|ひろ}い（　）、{六畳|ろくじょう}しかないよ。」",
+        "options": ["からには", "ばかりに", "ったって", "ことに"],
+        "answer": 2,
+        "en": "\"Your new room is big, right?\" \"Big? It's only six tatami mats.\"",
+        "zhHant": "「你的新房間很大吧？」「說是大，也才六張榻榻米而已。」"
+      },
+      {
+        "kind": "form",
+        "ja": "今さら謝ろう（　）、もう遅いよ。彼女、完全に怒っちゃってるから。",
+        "furigana": "{今|いま}さら{謝|あやま}ろう（　）、もう{遅|おそ}いよ。{彼女|かのじょ}、{完全|かんぜん}に{怒|おこ}っちゃってるから。",
+        "options": ["ったって", "からって", "ものの", "ことか"],
+        "answer": 0,
+        "en": "It's too late to try apologising now. She's absolutely furious.",
+        "zhHant": "現在才想道歉也太遲了啦，她已經氣炸了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "そんなに{急|いそ}げ",
+        "pieces": ["ったって", "{道|みち}が", "{混|こ}んでる", "んだから"],
+        "suffix": "しょうがないでしょ。",
+        "en": "You can tell me to hurry all you like, but the roads are jammed, so there's nothing I can do.",
+        "zhHant": "就算你一直叫我快一點，路上塞車我也沒辦法啊。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-127",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜ときている",
+    "formation": "普通形（N・な形容詞は「だ」なし）+ ときている（口語では「ときてる」；「〜ときているから」「〜ときては」の形も多い）",
+    "meaning": {
+      "en": "and on top of that, it's …; what's more, … (so no wonder)",
+      "zhHant": "而且還…；偏偏又…（難怪…）"
+    },
+    "explanation": {
+      "en": "ときている adds the clinching feature after one or more others, presenting it as the thing that pushes the situation to an extreme: あの店は安くてうまいときてるから、いつも行列だ ('That place is cheap and good on top of it, so there's always a queue'). The sentence usually goes on to a natural consequence or the speaker's reaction (exasperation, envy, admiration), often linked with から, のに or ときては. It follows the plain form; nouns and な-adjectives take no だ (駅から三分ときてる).",
+      "zhHant": "「ときている」用在列舉了一兩個特點之後，再補上最關鍵的一項，表示情況因此到了極點：「あの店は安くてうまいときてるから、いつも行列だ」（那家店便宜又好吃，難怪總是大排長龍）。後面通常接著自然的結果或說話者的反應（受不了、羨慕、佩服），常用「から」「のに」「ときては」連接。接普通形，名詞和「な」形容詞不加「だ」（「駅から三分ときてる」）。"
+    },
+    "notes": {
+      "en": "Conversational and a little slangy (ときてる is the usual spoken form), also found in chatty writing such as blogs; it can be a complaint or a compliment. Don't mix it up with ときたら (N2), which comes first and picks out a person or thing to complain about (うちの部長ときたら…); ときている comes at the end of the description as the final straw or the final selling point. 上に (N2) and ばかりか (N2) simply add information without the 'no wonder' feeling. Chinese 『偏偏又…』 (complaint) or 『而且還…』 (praise) captures the tone.",
+      "zhHant": "屬口語，有點俚俗（口語多說「ときてる」），在部落格等輕鬆的文章中也看得到；可以是抱怨，也可以是稱讚。不要和 N2 的「ときたら」搞混：「ときたら」放在前面，點出要抱怨的人或事物（「うちの部長ときたら…」）；「ときている」則放在描述的最後，補上壓垮駱駝的最後一根稻草，或是最後一個賣點。N2 的「上に」和「ばかりか」只是單純追加資訊，沒有『難怪』的感覺。中文的『偏偏又…』（抱怨）或『而且還…』（稱讚）可以傳達這種語氣。"
+    },
+    "keys": ["ときて(?:いる|いた|る|た|は)", "ときちゃ"],
+    "examples": [
+      {
+        "ja": "あの店は安くてうまいときてるから、昼どきはいつも行列なんだよ。",
+        "furigana": "あの{店|みせ}は{安|やす}くてうまいときてるから、{昼|ひる}どきはいつも{行列|ぎょうれつ}なんだよ。",
+        "en": "That place is cheap and tasty on top of it, so there's always a queue at lunchtime.",
+        "zhHant": "那家店便宜又好吃，難怪中午總是大排長龍。"
+      },
+      {
+        "ja": "うちの課長は自分では何もしないうえに、手柄だけは自分のものにするときている。やってられないよ。",
+        "furigana": "うちの{課長|かちょう}は{自分|じぶん}では{何|なに}もしないうえに、{手柄|てがら}だけは{自分|じぶん}のものにするときている。やってられないよ。",
+        "en": "My section chief does nothing himself, and on top of that he takes all the credit. I've had enough.",
+        "zhHant": "我們課長自己什麼都不做，偏偏功勞還全攬在自己身上，真是受不了。"
+      },
+      {
+        "ja": "給料は安い、残業は多い、おまけに休みも取れないときては、辞めたくなるのも当然だよ。",
+        "furigana": "{給料|きゅうりょう}は{安|やす}い、{残業|ざんぎょう}は{多|おお}い、おまけに{休|やす}みも{取|と}れないときては、{辞|や}めたくなるのも{当然|とうぜん}だよ。",
+        "en": "Low pay, loads of overtime, and on top of that you can't even take time off? No wonder you want to quit.",
+        "zhHant": "薪水低、加班多，偏偏連假都請不了，會想辭職也是理所當然的。"
+      },
+      {
+        "ja": "家賃が安くて、駅まで歩いて三分ときてるのに、まだ迷ってるの？",
+        "furigana": "{家賃|やちん}が{安|やす}くて、{駅|えき}まで{歩|ある}いて{三分|さんぷん}ときてるのに、まだ{迷|まよ}ってるの？",
+        "en": "The rent's cheap and it's a three-minute walk to the station, and you still can't decide?",
+        "zhHant": "房租便宜，走到車站還只要三分鐘，你居然還在猶豫？"
+      }
+    ],
+    "similar": ["n2-g-065", "n2-g-025", "n2-g-024"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この車は燃費がいい上に、値段も手頃（　）、売れないはずがない。",
+        "furigana": "この{車|くるま}は{燃費|ねんぴ}がいい{上|うえ}に、{値段|ねだん}も{手頃|てごろ}（　）、{売|う}れないはずがない。",
+        "options": ["とはいえ", "ともなく", "ものの", "ときているから"],
+        "answer": 3,
+        "en": "This car is fuel-efficient and reasonably priced on top of that, so there's no way it won't sell.",
+        "zhHant": "這台車省油，價格又實惠，不可能賣不好。"
+      },
+      {
+        "kind": "form",
+        "ja": "この店のラーメンはうまいし、量も多いし、しかも一杯五百円（　）。",
+        "furigana": "この{店|みせ}のラーメンはうまいし、{量|りょう}も{多|おお}いし、しかも{一杯|いっぱい}{五百円|ごひゃくえん}（　）。",
+        "options": ["だときている", "ときている", "のときている", "なときている"],
+        "answer": 1,
+        "en": "The ramen here is tasty, the portions are big, and on top of that it's only 500 yen a bowl.",
+        "zhHant": "這家店的拉麵好吃、份量又大，而且一碗才五百日圓。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{兄|あに}は{背|せ}が{高|たか}くて",
+        "pieces": ["{顔|かお}も", "いい", "ときてる", "から"],
+        "suffix": "、{昔|むかし}からよくモテた。",
+        "en": "My brother is tall and good-looking to boot, so he's always been popular.",
+        "zhHant": "我哥個子高，長得又帥，所以從以前就很受歡迎。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-128",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜もいいところだ",
+    "formation": "N（な形容詞語幹）+ もいいところだ",
+    "meaning": {
+      "en": "utterly …; the height of …; about as … as it gets (criticism)",
+      "zhHant": "簡直…透頂；…到了極點"
+    },
+    "explanation": {
+      "en": "Nもいいところだ says that something is an extreme example of N, where N is a negative label: 夜中に電話してくるなんて、迷惑もいいところだ ('Calling in the middle of the night is the height of inconsiderateness'). Despite the いい, the phrase is sarcastic: 'about as N as it gets'. It typically follows a description of someone's behaviour, often with なんて, and takes nouns such as 迷惑, 勘違い, 時代遅れ, 非常識, 期待外れ and 見当違い.",
+      "zhHant": "「Nもいいところだ」表示某事是N的極端例子，N是負面的評價：「夜中に電話してくるなんて、迷惑もいいところだ」（半夜打電話來，簡直擾人到了極點）。雖然有「いい」，其實是反諷，意思是『要說N，沒有比這更N的了』。通常接在描述某人行為的句子之後，常和「なんて」一起用，常見的名詞有「迷惑」「勘違い」「時代遅れ」「非常識」「期待外れ」「見当違い」等。"
+    },
+    "notes": {
+      "en": "Spoken and casual, also used in opinion columns for a sharp tone. Because of いい, learners sometimes read it as praise, but it never takes a positive noun (✗ 親切もいいところだ). It attaches only to nouns (and な-adjective stems); with verbs and い-adjectives use にもほどがある (lesson 15): ふざけるにもほどがある. The formal relatives の極み and の至り (lesson 4) can also be positive (光栄の至り). Chinese 『簡直…透頂』 or 『…到家了』 matches the sarcasm.",
+      "zhHant": "屬口語、語氣隨意，評論專欄為了語氣犀利也會使用。因為有「いい」，學習者有時會誤以為是稱讚，但前面絕不接正面的名詞（✗「親切もいいところだ」）。只接名詞（和「な」形容詞語幹）；動詞和「い」形容詞要用第15課的「にもほどがある」：「ふざけるにもほどがある」。第4課較正式的「の極み」「の至り」也可用於正面（「光栄の至り」）。中文的『簡直…透頂』或『…到家了』很能傳達這種反諷。"
+    },
+    "keys": ["もいいところ"],
+    "examples": [
+      {
+        "ja": "夜中の二時に電話してきて一時間も愚痴を聞かせるなんて、迷惑もいいところだよ。",
+        "furigana": "{夜中|よなか}の{二時|にじ}に{電話|でんわ}してきて{一時間|いちじかん}も{愚痴|ぐち}を{聞|き}かせるなんて、{迷惑|めいわく}もいいところだよ。",
+        "en": "Calling at two in the morning and making me listen to an hour of moaning? Talk about inconsiderate.",
+        "zhHant": "半夜兩點打電話來，還讓我聽他抱怨了一個小時，真是擾人到了極點。"
+      },
+      {
+        "ja": "あれで褒められたと思ってるの？勘違いもいいところだね。",
+        "furigana": "あれで{褒|ほ}められたと{思|おも}ってるの？{勘違|かんちが}いもいいところだね。",
+        "en": "You think that was a compliment? You couldn't be more wrong.",
+        "zhHant": "你以為那是在誇你？真是誤會大了。"
+      },
+      {
+        "ja": "今どきファックスでしか注文を受け付けないなんて、時代遅れもいいところだ。",
+        "furigana": "{今|いま}どきファックスでしか{注文|ちゅうもん}を{受|う}け{付|つ}けないなんて、{時代|じだい}{遅|おく}れもいいところだ。",
+        "en": "Only taking orders by fax these days? That's about as behind the times as you can get.",
+        "zhHant": "這年頭居然只接受傳真訂購，真是落伍透頂。"
+      },
+      {
+        "ja": "三時間も並んで出てきたのがぬるいラーメンなんて、期待外れもいいところだったよ。",
+        "furigana": "{三時間|さんじかん}も{並|なら}んで{出|で}てきたのがぬるいラーメンなんて、{期待|きたい}{外|はず}れもいいところだったよ。",
+        "en": "We queued for three hours and got lukewarm ramen. Talk about a letdown.",
+        "zhHant": "排了三個小時，端上來的卻是溫溫的拉麵，真是令人失望透頂。"
+      }
+    ],
+    "similar": ["n1-g-115", "n1-g-029", "n1-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人の家に来て勝手に冷蔵庫を開けるなんて、非常識（　）。",
+        "furigana": "{人|ひと}の{家|いえ}に{来|き}て{勝手|かって}に{冷蔵庫|れいぞうこ}を{開|あ}けるなんて、{非常識|ひじょうしき}（　）。",
+        "options": ["のおかげだ", "もいいところだ", "に{越|こ}したことはない", "ならではだ"],
+        "answer": 1,
+        "en": "Coming to someone's house and opening their fridge without asking is the height of bad manners.",
+        "zhHant": "到別人家裡擅自打開冰箱，真是沒常識到了極點。"
+      },
+      {
+        "kind": "form",
+        "ja": "三年ぶりの新作だというのに、話は前作とほとんど同じで、（　）もいいところだった。",
+        "furigana": "{三年|さんねん}ぶりの{新作|しんさく}だというのに、{話|はなし}は{前作|ぜんさく}とほとんど{同|おな}じで、（　）もいいところだった。",
+        "options": ["{傑作|けっさく}", "{見事|みごと}", "{手抜|てぬ}き", "{感動的|かんどうてき}"],
+        "answer": 2,
+        "en": "It was their first new work in three years, yet the story was almost the same as the last one. It was as lazy as it gets.",
+        "zhHant": "明明是睽違三年的新作，故事卻和前作幾乎一樣，簡直偷工減料到了極點。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}の{中|なか}、{二時間|にじかん}も{待|ま}たせて",
+        "pieces": ["{謝|あやま}りも", "しない", "なんて", "{失礼|しつれい}も"],
+        "suffix": "いいところだ。",
+        "en": "Keeping me waiting two hours in the rain and not even apologising? How rude can you get?",
+        "zhHant": "讓我在雨中等了兩個小時，連句道歉都沒有，真是失禮透頂。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-129",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜てもともとだ",
+    "formation": "Vて形 + もともとだ（「だめでもともと」→ 略して「ダメもと」）",
+    "meaning": {
+      "en": "nothing to lose (even if it fails); no worse off than before",
+      "zhHant": "（就算…）也不吃虧；反正本來就沒指望"
+    },
+    "explanation": {
+      "en": "Aてもともとだ says that even if the bad outcome A happens, you are only back where you started, so there is nothing to lose: 断られてもともとだ ('If they say no, I've lost nothing'). The verb names the failure (断られる, 落ちる, 負ける, 失敗する), not the attempt, and the sentence usually goes on to encourage trying: 〜んだから、やってみよう. だめでもともと is so common that it has become the slang word ダメもと ('a long shot').",
+      "zhHant": "「Aてもともとだ」表示就算出現A這種不好的結果，也只是回到原點而已，沒有任何損失：「断られてもともとだ」（就算被拒絕也不吃虧）。動詞是失敗的結果（「断られる」「落ちる」「負ける」「失敗する」），而不是嘗試的行為本身；後面常接鼓勵嘗試的話：「〜んだから、やってみよう」。「だめでもともと」非常常用，甚至變成了俚語「ダメもと」（姑且一試）。"
+    },
+    "notes": {
+      "en": "Casual and spoken, the kind of thing friends say to cheer each other on. The trap is もともと, which normally means 'originally' (もともと好きじゃなかった); here it means 'the same as at the start'. Make the verb the bad result, not the action: ✗ 応募してもともと → 落ちてもともと. Compare たところで (N2) and ても始まらない, which are discouraging ('it would be no use'), whereas てもともと is encouraging ('it can't hurt to try'). Chinese 『姑且一試，反正也不會損失什麼』 carries the same spirit.",
+      "zhHant": "屬口語、語氣隨意，常是朋友之間互相打氣的話。容易誤解的是「もともと」，它平常是『原本』的意思（「もともと好きじゃなかった」），這裡則是『和一開始一樣』。動詞要用不好的結果，而不是行為本身：✗「応募してもともと」→「落ちてもともと」。請和 N2 的「たところで」以及「ても始まらない」比較：後兩者是潑冷水（『做了也沒用』），「てもともと」則是打氣（『試試也無妨』）。中文的『姑且一試，反正也不會損失什麼』很能傳達這種精神。"
+    },
+    "keys": ["[てで]もともと"],
+    "examples": [
+      {
+        "ja": "断られてもともとなんだから、思い切って先輩を食事に誘ってみなよ。",
+        "furigana": "{断|ことわ}られてもともとなんだから、{思|おも}い{切|き}って{先輩|せんぱい}を{食事|しょくじ}に{誘|さそ}ってみなよ。",
+        "en": "You've got nothing to lose if she says no, so just go for it and ask her out to dinner.",
+        "zhHant": "反正被拒絕也不吃虧，就鼓起勇氣約學姊吃飯看看嘛。"
+      },
+      {
+        "ja": "倍率は百倍以上らしいけど、だめでもともとだと思って応募してみた。",
+        "furigana": "{倍率|ばいりつ}は{百倍|ひゃくばい}{以上|いじょう}らしいけど、だめでもともとだと{思|おも}って{応募|おうぼ}してみた。",
+        "en": "Apparently there are over a hundred applicants per place, but I figured I had nothing to lose and applied anyway.",
+        "zhHant": "聽說錄取率不到百分之一，不過我想反正沒上也不吃虧，就去報名看看了。"
+      },
+      {
+        "ja": "どうせ捨てるつもりのパソコンだし、自分で直してみるよ。壊れてもともとだしね。",
+        "furigana": "どうせ{捨|す}てるつもりのパソコンだし、{自分|じぶん}で{直|なお}してみるよ。{壊|こわ}れてもともとだしね。",
+        "en": "I was going to throw this computer out anyway, so I'll try fixing it myself. If it breaks, so what?",
+        "zhHant": "反正這台電腦本來就打算丟了，我自己修修看。弄壞了也沒差嘛。"
+      },
+      {
+        "ja": "落ちてもともとの気持ちで受けたら、まさかの一次試験合格だったんだ。",
+        "furigana": "{落|お}ちてもともとの{気持|きも}ちで{受|う}けたら、まさかの{一次|いちじ}{試験|しけん}{合格|ごうかく}だったんだ。",
+        "en": "I took it thinking I had nothing to lose if I failed, and to my amazement I passed the first round.",
+        "zhHant": "我抱著沒考上也無所謂的心情去考，沒想到竟然通過了第一階段考試。"
+      }
+    ],
+    "similar": ["n2-g-044", "n2-g-097", "n1-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あの有名な先生に講演を頼むなんて無理だと思うけど、（　）もともとだから、一度メールを送ってみよう。",
+        "furigana": "あの{有名|ゆうめい}な{先生|せんせい}に{講演|こうえん}を{頼|たの}むなんて{無理|むり}だと{思|おも}うけど、（　）もともとだから、{一度|いちど}メールを{送|おく}ってみよう。",
+        "options": ["{引|ひ}き{受|う}けて", "{喜|よろこ}ばれて", "{断|ことわ}られて", "{感謝|かんしゃ}されて"],
+        "answer": 2,
+        "en": "I doubt that famous professor will agree to give a talk, but we've nothing to lose if he says no, so let's send him an email.",
+        "zhHant": "要請那位知名教授來演講應該不太可能，不過反正被拒絕也不吃虧，先寄封電子郵件看看吧。"
+      },
+      {
+        "kind": "particle",
+        "ja": "だめ（　）もともとだと思って、社長に直接企画書を出してみた。",
+        "furigana": "だめ（　）もともとだと{思|おも}って、{社長|しゃちょう}に{直接|ちょくせつ}{企画書|きかくしょ}を{出|だ}してみた。",
+        "options": ["で", "に", "と", "を"],
+        "answer": 0,
+        "en": "Thinking I had nothing to lose, I handed my proposal straight to the company president.",
+        "zhHant": "我想反正失敗了也不吃虧，就直接把企劃書交給了社長。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{負|ま}けて",
+        "pieces": ["もともと", "なんだから", "{思|おも}い{切|き}り", "ぶつかって"],
+        "suffix": "いこう。",
+        "en": "We've got nothing to lose even if we're beaten, so let's give it everything.",
+        "zhHant": "反正輸了也不吃虧，我們就放手一搏吧。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-130",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜だの〜だの",
+    "formation": "N／普通形（N・な形容詞は「だ」なし）+ だの、N／普通形 + だの（「〜だの何だの」も）",
+    "meaning": {
+      "en": "… and … and so on (listing, usually with irritation)",
+      "zhHant": "又是…又是…；什麼…啦、…啦（多帶不滿）"
+    },
+    "explanation": {
+      "en": "AだのBだの lists a few typical examples, usually of things someone keeps saying or demanding, in an irritated tone: 暑いだの疲れただの、文句ばかり言っている ('It's too hot, I'm tired — all he does is complain'). It can follow nouns, verbs and adjectives, and the list is often wrapped up with と言う or 文句を言う. だの何だの means 'and what have you', and Vるだの Vないだの describes an argument going back and forth.",
+      "zhHant": "「AだのBだの」舉出幾個代表性的例子，通常是某人一直在說或一直在要求的事，帶有不耐煩的語氣：「暑いだの疲れただの、文句ばかり言っている」（又是嫌熱又是喊累，整天只會抱怨）。可以接名詞、動詞、形容詞，後面常接「と言う」「文句を言う」等來總結。「だの何だの」意思是『…之類有的沒的』，「Vるだの Vないだの」則描述雙方爭執不下。"
+    },
+    "notes": {
+      "en": "Casual and spoken, with a critical tone. Compare its neighbours: とか〜とか (N4) is the everyday neutral list and fits anything (趣味は映画とか料理とか); やら〜やら (N2) describes a hectic or mixed situation, often one's own (泣くやら笑うやら); だの〜だの typically reports other people's words or demands with annoyance. So a neutral list with だの sounds like a complaint (✗ 趣味は読書だの映画だのです). Chinese 『又是…又是…』 or 『什麼…啦、…啦』 captures the grumbling.",
+      "zhHant": "屬口語，帶批評的語氣。請和相近句型比較：N4 的「とか〜とか」是日常中性的列舉，什麼都能用（「趣味は映画とか料理とか」）；N2 的「やら〜やら」描述忙亂或悲喜交加的情況，常是說話者自己的處境（「泣くやら笑うやら」）；「だの〜だの」則多半帶著不耐煩轉述別人的話或要求。所以用「だの」做中性的列舉，聽起來會像在抱怨（✗「趣味は読書だの映画だのです」）。中文的『又是…又是…』或『什麼…啦、…啦』能傳達這種嘀咕的語氣。"
+    },
+    "keys": ["だの(?=[^。]*だの)"],
+    "examples": [
+      {
+        "ja": "弟は、宿題が多いだの先生が厳しいだの、毎日文句ばかり言ってるよ。",
+        "furigana": "{弟|おとうと}は、{宿題|しゅくだい}が{多|おお}いだの{先生|せんせい}が{厳|きび}しいだの、{毎日|まいにち}{文句|もんく}ばかり{言|い}ってるよ。",
+        "en": "My little brother complains every single day: too much homework, the teacher's too strict, and so on.",
+        "zhHant": "我弟每天都在抱怨，又是作業太多、又是老師太嚴。"
+      },
+      {
+        "ja": "引っ越しの前って、役所の手続きだの荷造りだの、やることが山ほどあるんだよね。",
+        "furigana": "{引|ひ}っ{越|こ}しの{前|まえ}って、{役所|やくしょ}の{手続|てつづ}きだの{荷造|にづく}りだの、やることが{山|やま}ほどあるんだよね。",
+        "en": "Before a move there's a mountain of stuff to do: paperwork at the city office, packing, you name it.",
+        "zhHant": "搬家前又是要去公所辦手續、又是要打包，要做的事多得不得了。"
+      },
+      {
+        "ja": "母は会うたびに、早く結婚しろだの何だのとうるさいんだ。",
+        "furigana": "{母|はは}は{会|あ}うたびに、{早|はや}く{結婚|けっこん}しろだの{何|なん}だのとうるさいんだ。",
+        "en": "Every time I see my mum, she nags me about hurrying up and getting married and all that.",
+        "zhHant": "每次見到我媽，她就一直唸什麼快點結婚之類的，煩死了。"
+      },
+      {
+        "ja": "結婚式に誰を呼ぶだの呼ばないだので、朝から彼ともめてるの。",
+        "furigana": "{結婚式|けっこんしき}に{誰|だれ}を{呼|よ}ぶだの{呼|よ}ばないだので、{朝|あさ}から{彼|かれ}ともめてるの。",
+        "en": "My boyfriend and I have been arguing since this morning about who to invite to the wedding and who not to.",
+        "zhHant": "我和男朋友從早上就在為婚禮要請誰、不請誰吵個不停。"
+      }
+    ],
+    "similar": ["n2-g-137", "n4-g-071", "n1-g-077", "n1-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "夫は、味が薄いだの量が少ない（　）、私の料理に文句ばかり言う。",
+        "furigana": "{夫|おっと}は、{味|あじ}が{薄|うす}いだの{量|りょう}が{少|すく}ない（　）、{私|わたし}の{料理|りょうり}に{文句|もんく}ばかり{言|い}う。",
+        "options": ["ものの", "ばかりか", "だの", "からこそ"],
+        "answer": 2,
+        "en": "My husband is always finding fault with my cooking: it's too bland, there isn't enough, and so on.",
+        "zhHant": "我老公老是對我做的菜挑三揀四，又是嫌味道太淡、又是嫌份量太少。"
+      },
+      {
+        "kind": "form",
+        "ja": "子どもたちは、お菓子が欲しいだのゲームがしたいだの、（　）。",
+        "furigana": "{子|こ}どもたちは、お{菓子|かし}が{欲|ほ}しいだのゲームがしたいだの、（　）。",
+        "options": ["{静|しず}かに{本|ほん}を{読|よ}んでいる", "{素直|すなお}に{言|い}うことを{聞|き}く", "{行儀|ぎょうぎ}よく{座|すわ}っている", "わがままばかり{言|い}っている"],
+        "answer": 3,
+        "en": "The kids keep making demands: they want sweets, they want to play games, and on and on.",
+        "zhHant": "孩子們一下說要吃零食、一下說想打電動，盡是在耍任性。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{妹|いもうと}は{朝|あさ}から、{着|き}ていく",
+        "pieces": ["{服|ふく}が", "ない", "だの", "{髪|かみ}が"],
+        "suffix": "まとまらないだのと{騒|さわ}いでいる。",
+        "en": "Since this morning my sister has been making a fuss: she has nothing to wear, her hair won't behave, and so on.",
+        "zhHant": "我妹從早上就在吵，一下說沒衣服可穿，一下說頭髮弄不好。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-131",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜もなにも",
+    "formation": "N／V辞書形／い形容詞 + もなにも（相手の言葉をくり返して答える；「〜もなにもない」とも）",
+    "meaning": {
+      "en": "(A?) far more than A; A doesn't even come into it",
+      "zhHant": "何止…；什麼…不…的（根本談不上）"
+    },
+    "explanation": {
+      "en": "もなにも is used in a reply: you repeat a word from the other person's question and brush it aside, because the truth goes far beyond it or the question doesn't even arise: 「あの映画、面白かった？」「面白いもなにも、三回も見たよ」 ('Was the film good?' 'Good? I've seen it three times!'). What follows gives the real situation, which is either much stronger than the question suggests or makes the question pointless (賛成もなにも、まだ聞いてもいない, 'Agree? I haven't even heard about it').",
+      "zhHant": "「もなにも」用在回答中：重複對方問題裡的詞語，把它撥到一邊，因為實際情況遠遠超過這個程度，或者這個問題根本不成立：「あの映画、面白かった？」「面白いもなにも、三回も見たよ」（『那部電影好看嗎？』『何止好看，我都看三遍了！』）。後面說出真正的情況：不是比問題所說的強烈得多，就是讓問題本身失去意義（「賛成もなにも、まだ聞いてもいない」，『什麼贊不贊成的，我根本還沒聽說』）。"
+    },
+    "notes": {
+      "en": "Conversational, casual to neutral. Don't parse it as も + 何も…ない ('nothing'); it is a fixed reply pattern that normally opens the answer. どころか (N2) says 'far from A, actually the opposite' (暇どころか忙しい), while もなにも waves the question away as beside the point, whether the real answer is 'even more so' or 'that's not even the issue'. はもちろん (N3) is a neutral 'of course'. Chinese has a perfect match in 『什麼A不A的』 or 『何止A』.",
+      "zhHant": "屬口語，語氣隨意到中性。不要把它拆成「も」＋「何も…ない」（什麼都沒有）來理解；這是固定的回答句型，通常放在回答的開頭。N2 的「どころか」是『別說A了，實際上正好相反』（「暇どころか忙しい」）；「もなにも」則是把問題當作不得要領而撥開，不論真正的答案是『遠不只如此』還是『根本不是這個問題』。N3 的「はもちろん」是中性的『當然』。中文的『什麼A不A的』或『何止A』正好對應。"
+    },
+    "keys": ["もなにも(?=、|ない|あり)"],
+    "examples": [
+      {
+        "ja": "「あの映画、面白かった？」「面白いもなにも、もう三回も見に行っちゃったよ。」",
+        "furigana": "「あの{映画|えいが}、{面白|おもしろ}かった？」「{面白|おもしろ}いもなにも、もう{三回|さんかい}も{見|み}に{行|い}っちゃったよ。」",
+        "en": "\"Was that film any good?\" \"Good? I've already been to see it three times!\"",
+        "zhHant": "「那部電影好看嗎？」「何止好看，我都已經去看三次了！」"
+      },
+      {
+        "ja": "「お母さん、まだ怒ってた？」「怒るもなにも、口もきいてくれないよ。」",
+        "furigana": "「お{母|かあ}さん、まだ{怒|おこ}ってた？」「{怒|おこ}るもなにも、{口|くち}もきいてくれないよ。」",
+        "en": "\"Was Mum still angry?\" \"Angry? She won't even speak to me!\"",
+        "zhHant": "「媽媽還在生氣嗎？」「何止生氣，她連話都不跟我說了。」"
+      },
+      {
+        "ja": "「僕も一緒に行っていいかな？」「いいもなにも、最初から君の分も予約してあるよ。」",
+        "furigana": "「{僕|ぼく}も{一緒|いっしょ}に{行|い}っていいかな？」「いいもなにも、{最初|さいしょ}から{君|きみ}の{分|ぶん}も{予約|よやく}してあるよ。」",
+        "en": "\"Is it OK if I come along too?\" \"OK? I booked a place for you from the start!\"",
+        "zhHant": "「我也可以一起去嗎？」「什麼可不可以的，我一開始就幫你訂好位子了。」"
+      },
+      {
+        "ja": "「部長、その案に賛成なんですか？」「賛成もなにも、そんな話、まだ聞いてもいないよ。」",
+        "furigana": "「{部長|ぶちょう}、その{案|あん}に{賛成|さんせい}なんですか？」「{賛成|さんせい}もなにも、そんな{話|はなし}、まだ{聞|き}いてもいないよ。」",
+        "en": "\"Are you in favour of that proposal?\" \"In favour? I haven't even heard about it yet.\"",
+        "zhHant": "「部長，您贊成那個提案嗎？」「什麼贊不贊成的，我根本還沒聽說這件事。」"
+      }
+    ],
+    "similar": ["n2-g-046", "n3-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「新しい仕事、もう慣れた？」「慣れる（　）、まだ初日だよ。」",
+        "furigana": "「{新|あたら}しい{仕事|しごと}、もう{慣|な}れた？」「{慣|な}れる（　）、まだ{初日|しょにち}だよ。」",
+        "options": ["からには", "もなにも", "ものの", "とあって"],
+        "answer": 1,
+        "en": "\"Used to your new job yet?\" \"Used to it? It's only my first day!\"",
+        "zhHant": "「新工作已經習慣了嗎？」「什麼習不習慣的，今天才第一天耶。」"
+      },
+      {
+        "kind": "form",
+        "ja": "「あの二人、付き合ってるの？」「（　）もなにも、来月結婚するんだって。」",
+        "furigana": "「あの{二人|ふたり}、{付|つ}き{合|あ}ってるの？」「（　）もなにも、{来月|らいげつ}{結婚|けっこん}するんだって。」",
+        "options": ["{付|つ}き{合|あ}って", "{付|つ}き{合|あ}えば", "{付|つ}き{合|あ}おう", "{付|つ}き{合|あ}う"],
+        "answer": 3,
+        "en": "\"Are those two going out?\" \"Going out? Apparently they're getting married next month!\"",
+        "zhHant": "「那兩個人在交往嗎？」「何止交往，聽說下個月就要結婚了。」"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{英語|えいご}？{話|はな}せる",
+        "pieces": ["もなにも", "{通訳|つうやく}", "として", "{働|はたら}いて"],
+        "suffix": "もう{十年|じゅうねん}になる{人|ひと}だよ。",
+        "en": "English? Speak it? She's been working as an interpreter for ten years!",
+        "zhHant": "英語？何止會說，人家當口譯已經十年了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-132",
+    "level": "N1",
+    "lesson": 17,
+    "pattern": "〜からいいようなものの",
+    "formation": "普通形（N・な形容詞は「だから」）+ からいいようなものの（「〜からよかったようなものの」とも）",
+    "meaning": {
+      "en": "it's a good thing that … (but otherwise it could have been bad); luckily …, but",
+      "zhHant": "幸好…才沒事，（否則…）"
+    },
+    "explanation": {
+      "en": "AからいいようなもののB says that circumstance A happened to save the day, while B points out what could have gone wrong or criticises the behaviour that caused the risk: 誰もいなかったからいいようなものの、一歩間違えば大事故だった ('It's a good thing nobody was there, but one slip and it would have been a serious accident'). A is usually in the past tense, and B is a warning, a scolding or a 'what if' (〜ところだった, 〜たらどうするの). The past version からよかったようなものの is also common.",
+      "zhHant": "「AからいいようなもののB」表示幸好碰巧有A這個情況才沒出事，B則指出可能發生的嚴重後果，或批評造成風險的行為：「誰もいなかったからいいようなものの、一歩間違えば大事故だった」（幸好當時沒有人在，否則一個不小心就是重大事故）。A多用過去式，B是警告、責備或『萬一…怎麼辦』（「〜ところだった」「〜たらどうするの」）。過去形的「からよかったようなものの」也很常見。"
+    },
+    "notes": {
+      "en": "Mostly spoken, typical of a parent, teacher or boss telling someone off; it sounds a little old-fashioned but is very much alive. B must be negative or critical, never a happy follow-up (✗ 晴れたからいいようなものの、楽しかった). ものの (N2) on its own is a neutral 'although'; here ようなもの softens it to 'it's as if things are fine, but'. ところだった (N2, 'almost …') is close in spirit and often appears in B. Chinese 『幸好…，不然…』 and English 'it's just as well …, but' are the natural equivalents.",
+      "zhHant": "多用於口語，典型情境是父母、老師或上司在訓人；說法稍嫌老派，但現在仍很常用。B必須是負面或帶批評的內容，不能接開心的結果（✗「晴れたからいいようなものの、楽しかった」）。N2 的「ものの」單獨使用時是中性的『雖然』；這裡加上「ようなもの」，語氣變成『看起來好像沒事，但是…』。N2 的「ところだった」（差一點就…）意思相近，B中也常出現。中文的『幸好…，不然…』最為貼切。"
+    },
+    "keys": ["からいいようなものの", "からよかったようなものの"],
+    "examples": [
+      {
+        "ja": "誰もいなかったからいいようなものの、一歩間違えたら大けがをするところだったんだよ。",
+        "furigana": "{誰|だれ}もいなかったからいいようなものの、{一歩|いっぽ}{間違|まちが}えたら{大|おお}けがをするところだったんだよ。",
+        "en": "It's lucky nobody was around, but one wrong move and someone could have been badly hurt, you know.",
+        "zhHant": "幸好當時沒有人在，不然一個不小心就會有人受重傷了。"
+      },
+      {
+        "ja": "今回は締め切りに間に合ったからいいようなものの、次からはもっと早めに準備しなさい。",
+        "furigana": "{今回|こんかい}は{締|し}め{切|き}りに{間|ま}に{合|あ}ったからいいようなものの、{次|つぎ}からはもっと{早|はや}めに{準備|じゅんび}しなさい。",
+        "en": "You made the deadline this time, which is just as well, but from now on get started earlier.",
+        "zhHant": "這次幸好趕上了截止日期，下次開始要早點準備。"
+      },
+      {
+        "ja": "保険に入ってたからよかったようなものの、そうじゃなかったら修理代だけで何十万円もかかってたよ。",
+        "furigana": "{保険|ほけん}に{入|はい}ってたからよかったようなものの、そうじゃなかったら{修理|しゅうり}{代|だい}だけで{何十万円|なんじゅうまんえん}もかかってたよ。",
+        "en": "Good thing you had insurance. Otherwise the repairs alone would have cost hundreds of thousands of yen.",
+        "zhHant": "幸好你有保險，不然光修理費就要花上幾十萬日圓了。"
+      },
+      {
+        "ja": "財布が戻ってきたからいいようなものの、どうして自転車のかごに入れっぱなしにしたの？",
+        "furigana": "{財布|さいふ}が{戻|もど}ってきたからいいようなものの、どうして{自転車|じてんしゃ}のかごに{入|い}れっぱなしにしたの？",
+        "en": "It's lucky your wallet came back, but why on earth did you leave it sitting in your bike basket?",
+        "zhHant": "幸好錢包找回來了，可是你為什麼把它丟在腳踏車的籃子裡不管呢？"
+      }
+    ],
+    "similar": ["n2-g-040", "n2-g-106", "n3-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "けが人が出なかった（　）、ガス漏れに気づかずに料理を続けていたなんて危なすぎるよ。",
+        "furigana": "けが{人|にん}が{出|で}なかった（　）、ガス{漏|も}れに{気|き}づかずに{料理|りょうり}を{続|つづ}けていたなんて{危|あぶ}なすぎるよ。",
+        "options": ["からいいようなものの", "からには", "からこそ", "からして"],
+        "answer": 0,
+        "en": "It's a good thing nobody was hurt, but carrying on cooking without noticing a gas leak is far too dangerous.",
+        "zhHant": "幸好沒有人受傷，但沒發現瓦斯外洩還繼續煮飯，實在太危險了。"
+      },
+      {
+        "kind": "form",
+        "ja": "家を出るのが遅すぎたよ。道が空いていたからいいようなものの、（　）。",
+        "furigana": "{家|いえ}を{出|で}るのが{遅|おそ}すぎたよ。{道|みち}が{空|す}いていたからいいようなものの、（　）。",
+        "options": ["{今日|きょう}は{天気|てんき}もよくて{最高|さいこう}だったね", "あと{十分|じっぷん}{遅|おそ}かったら{飛行機|ひこうき}に{乗|の}り{遅|おく}れていたよ", "おかげでゆっくり{買|か}い{物|もの}ができて{楽|たの}しかったね", "{空港|くうこう}までは{思|おも}ったより{近|ちか}かったね"],
+        "answer": 1,
+        "en": "We left home far too late. It's lucky the roads were clear; another ten minutes and we'd have missed the plane.",
+        "zhHant": "我們太晚出門了。幸好路上不塞車，不然再晚十分鐘就趕不上飛機了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今回|こんかい}は{上司|じょうし}が",
+        "pieces": ["{気|き}づいて", "くれた", "からいい", "ようなものの"],
+        "suffix": "、{大事|だいじ}な{取引先|とりひきさき}を{失|うしな}うところだったよ。",
+        "en": "Luckily my boss noticed this time, but we nearly lost an important client.",
+        "zhHant": "這次幸好上司發現了，不然差點就失去重要的客戶了。"
+      }
+    ]
+  }
+]

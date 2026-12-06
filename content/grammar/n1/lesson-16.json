@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-118",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜に照らして",
+    "formation": "N + に照らして／に照らし（結論を導くときは「に照らすと」「に照らせば」；N + に照らした + N も可）",
+    "meaning": {
+      "en": "in light of; measured against (a law, rule or standard)",
+      "zhHant": "對照…；依照…（的標準）來看"
+    },
+    "explanation": {
+      "en": "Aに照らしてB means that something is held up against a yardstick A (a law, a regulation, judging criteria, past experience, common sense or one's conscience) and judged by it: 法律に照らして判断する ('judge it in light of the law'). 照らす means 'to shine a light on', so the image is examining something under the light of a standard. B is usually a judgment or an evaluation (判断する, 処分する, 明らかだ, 問題がある), and に照らすと／に照らせば lead to a conclusion: 'measured against …, it turns out that …'.",
+      "zhHant": "「Aに照らしてB」表示拿A（法律、規定、審查標準、過去的經驗、常識或良心等）當作尺度來衡量、判斷某件事：「法律に照らして判断する」（依照法律來判斷）。「照らす」原意是『照亮』，意象是把事情放在標準的光底下檢視。B通常是判斷或評價（「判断する」「処分する」「明らかだ」「問題がある」等）；用「に照らすと」「に照らせば」時則引出結論：『對照…來看，可知…』。"
+    },
+    "notes": {
+      "en": "Formal and written: court rulings, disciplinary notices, screening criteria and reports. A must be a standard or a body of precedent you can measure against, and that is what sets it apart from its neighbours: に鑑みて (next point) weighs a situation as grounds for a decision (事態の深刻さに鑑みて), を踏まえて (lesson 9) builds on results or discussion to move forward, and に即して (lesson 9) fits concrete reality. Chinese 『依照』 can also mean simply following instructions, but に照らして is about judging, so ✗ 説明書に照らして組み立てる → 説明書に従って.",
+      "zhHant": "語氣正式，屬書面語，常見於判決、懲處公告、審查標準和報告。A必須是可以拿來比對的標準或前例，這也是它和相近句型的區別：下一個句型「に鑑みて」是把某種情勢當作做決定的依據（「事態の深刻さに鑑みて」）；第9課的「を踏まえて」是以結果或討論內容為基礎往下推進；第9課的「に即して」則是貼合具體的實際情況。中文的『依照』也可以只是『按照指示去做』，但「に照らして」是用來判斷是非，所以✗「説明書に照らして組み立てる」→「説明書に従って」。"
+    },
+    "keys": ["に照らし"],
+    "examples": [
+      {
+        "ja": "今回の社員の行為は、社内規定に照らして処分の対象になると判断された。",
+        "furigana": "{今回|こんかい}の{社員|しゃいん}の{行為|こうい}は、{社内|しゃない}{規定|きてい}に{照|て}らして{処分|しょぶん}の{対象|たいしょう}になると{判断|はんだん}された。",
+        "en": "In light of company regulations, the employee's conduct in this case was judged to be subject to disciplinary action.",
+        "zhHant": "這次該名員工的行為，經對照公司內部規定，被判定為應受懲處。"
+      },
+      {
+        "ja": "過去の事例に照らしてみても、これほど急激な物価上昇が長く続くとは考えにくい。",
+        "furigana": "{過去|かこ}の{事例|じれい}に{照|て}らしてみても、これほど{急激|きゅうげき}な{物価|ぶっか}{上昇|じょうしょう}が{長|なが}く{続|つづ}くとは{考|かんが}えにくい。",
+        "en": "Even judging by past cases, it is hard to imagine such a sharp rise in prices continuing for long.",
+        "zhHant": "即使對照過去的案例來看，也很難想像物價如此急遽上漲的情況會長期持續。"
+      },
+      {
+        "ja": "応募作品は、下記の審査基準に照らし、公正に評価いたします。",
+        "furigana": "{応募|おうぼ}{作品|さくひん}は、{下記|かき}の{審査|しんさ}{基準|きじゅん}に{照|て}らし、{公正|こうせい}に{評価|ひょうか}いたします。",
+        "en": "All entries will be evaluated fairly against the judging criteria below.",
+        "zhHant": "參賽作品將依照下列評審標準進行公正的評選。"
+      },
+      {
+        "ja": "市長は記者会見で、自らの良心に照らして恥じるようなことは何一つしていないと述べた。",
+        "furigana": "{市長|しちょう}は{記者|きしゃ}{会見|かいけん}で、{自|みずか}らの{良心|りょうしん}に{照|て}らして{恥|は}じるようなことは{何|なに}{一|ひと}つしていないと{述|の}べた。",
+        "en": "At the press conference, the mayor stated that, in all conscience, he had done nothing to be ashamed of.",
+        "zhHant": "市長在記者會上表示，自己捫心自問，沒有做過任何一件愧對良心的事。"
+      }
+    ],
+    "similar": ["n1-g-119", "n1-g-066", "n1-g-064", "n2-g-071"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "提出された書類は、法律（　）照らして問題がないか確認する必要がある。",
+        "furigana": "{提出|ていしゅつ}された{書類|しょるい}は、{法律|ほうりつ}（　）{照|て}らして{問題|もんだい}がないか{確認|かくにん}する{必要|ひつよう}がある。",
+        "options": ["を", "で", "に", "が"],
+        "answer": 2,
+        "en": "The submitted documents need to be checked against the law for any problems.",
+        "zhHant": "提交的文件必須對照法律，確認是否有問題。"
+      },
+      {
+        "kind": "form",
+        "ja": "今回の処分が妥当かどうかは、これまでの前例に（　）判断すべきだ。",
+        "furigana": "{今回|こんかい}の{処分|しょぶん}が{妥当|だとう}かどうかは、これまでの{前例|ぜんれい}に（　）{判断|はんだん}すべきだ。",
+        "options": ["{照|て}らして", "{先駆|さきが}けて", "{相|あい}まって", "かかって"],
+        "answer": 0,
+        "en": "Whether this disciplinary measure is appropriate should be judged against past precedents.",
+        "zhHant": "這次的懲處是否妥當，應該對照以往的前例來判斷。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "これまでの",
+        "pieces": ["{経験|けいけん}に", "{照|て}らして", "{考|かんが}える", "と"],
+        "suffix": "、この{計画|けいかく}にはかなり{無理|むり}がある。",
+        "en": "Judging by past experience, this plan is quite unrealistic.",
+        "zhHant": "根據以往的經驗來看，這個計畫相當勉強。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-119",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜に鑑みて／〜に鑑み",
+    "formation": "N + に鑑みて／に鑑み（「〜ことに鑑み」、結論を導く「に鑑みると」「に鑑みれば」も可）",
+    "meaning": {
+      "en": "in view of; considering (the situation)",
+      "zhHant": "鑑於…；有鑑於…"
+    },
+    "explanation": {
+      "en": "Aに鑑みてB gives a situation or circumstance A as the grounds for a decision or measure B: 事態の深刻さに鑑みて、政府は緊急会議を開いた ('In view of the seriousness of the situation, the government held an emergency meeting'). 鑑みる (かんがみる) originally meant 'to look at something as in a mirror', that is, to take it as a model and reflect on it. A is typically 現状, 状況, 情勢, 事態, 経緯 or a clause + こと, and B is a decision such as 中止する, 延期する, 強化する or 見直す. に鑑み is the stiffer form used mid-sentence in documents.",
+      "zhHant": "「Aに鑑みてB」以情勢或狀況A作為做出決定或採取措施B的依據：「事態の深刻さに鑑みて、政府は緊急会議を開いた」（鑑於事態嚴重，政府召開了緊急會議）。「鑑みる（かんがみる）」原意是『以…為鏡子來對照』，也就是拿它當作參考、加以反省。A常是「現状」「状況」「情勢」「事態」「経緯」或子句加「こと」；B是「中止する」「延期する」「強化する」「見直す」等決定。「に鑑み」更生硬，常用於公文的句中。"
+    },
+    "notes": {
+      "en": "Very formal: official announcements, government documents, corporate statements and apologies; in daily life it sounds pompous (✗ 雨が降りそうなことに鑑みて傘を持っていく). Chinese speakers have it easy, because 『鑑於』 matches it almost one to one, but remember that 鑑みる is a verb taking に: を鑑みて is heard a lot, yet careful writing still treats it as an error. Compare に照らして (judging against a standard, often right or wrong), を踏まえて (lesson 9, building on results or discussion) and を受けて (this lesson, reacting to a specific event that has just happened).",
+      "zhHant": "非常正式，見於官方公告、政府文件、企業聲明和道歉啟事；日常生活中使用會顯得小題大作（✗「雨が降りそうなことに鑑みて傘を持っていく」）。對中文母語者來說很好懂，因為和中文的『鑑於』幾乎一一對應；但要記得「鑑みる」是動詞，助詞用「に」：「を鑑みて」雖然常聽到，在正式文章中仍被視為錯誤。請和以下句型比較：「に照らして」是拿標準來衡量（多半判斷是非）；第9課的「を踏まえて」是以結果或討論為基礎；本課的「を受けて」則是對剛發生的具體事件做出反應。"
+    },
+    "keys": ["に鑑み"],
+    "examples": [
+      {
+        "ja": "台風の接近に鑑み、明日の花火大会は延期することといたしました。",
+        "furigana": "{台風|たいふう}の{接近|せっきん}に{鑑|かんが}み、{明日|あす}の{花火|はなび}{大会|たいかい}は{延期|えんき}することといたしました。",
+        "en": "In view of the approaching typhoon, we have decided to postpone tomorrow's fireworks festival.",
+        "zhHant": "鑑於颱風逼近，我們決定將明天的煙火大會延期舉行。"
+      },
+      {
+        "ja": "事態の深刻さに鑑みて、政府は今夜にも緊急の対策会議を開く方針だ。",
+        "furigana": "{事態|じたい}の{深刻|しんこく}さに{鑑|かんが}みて、{政府|せいふ}は{今夜|こんや}にも{緊急|きんきゅう}の{対策|たいさく}{会議|かいぎ}を{開|ひら}く{方針|ほうしん}だ。",
+        "en": "In view of the seriousness of the situation, the government plans to hold an emergency meeting on countermeasures as early as tonight.",
+        "zhHant": "鑑於事態嚴重，政府打算最快今晚召開緊急對策會議。"
+      },
+      {
+        "ja": "施設の老朽化が進んでいることに鑑み、当面の間、展望台への立ち入りを禁止いたします。",
+        "furigana": "{施設|しせつ}の{老朽化|ろうきゅうか}が{進|すす}んでいることに{鑑|かんが}み、{当面|とうめん}の{間|あいだ}、{展望台|てんぼうだい}への{立|た}ち{入|い}りを{禁止|きんし}いたします。",
+        "en": "As the facility is deteriorating with age, entry to the observation deck is prohibited for the time being.",
+        "zhHant": "鑑於設施老化日益嚴重，暫時禁止進入展望台。"
+      },
+      {
+        "ja": "昨年度の販売実績に鑑みて、今期は広告費の配分を見直すべきではないでしょうか。",
+        "furigana": "{昨年度|さくねんど}の{販売|はんばい}{実績|じっせき}に{鑑|かんが}みて、{今期|こんき}は{広告費|こうこくひ}の{配分|はいぶん}を{見直|みなお}すべきではないでしょうか。",
+        "en": "In view of last year's sales results, shouldn't we review how the advertising budget is allocated this term?",
+        "zhHant": "鑑於上年度的銷售業績，本期是否應該重新檢討廣告費的分配呢？"
+      }
+    ],
+    "similar": ["n1-g-118", "n1-g-066", "n1-g-124"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "事故が相次いでいる現状に（　）、市は通学路の安全対策を強化することを決めた。",
+        "furigana": "{事故|じこ}が{相次|あいつ}いでいる{現状|げんじょう}に（　）、{市|し}は{通学路|つうがくろ}の{安全|あんぜん}{対策|たいさく}を{強化|きょうか}することを{決|き}めた。",
+        "options": ["{先駆|さきが}け", "{鑑|かんが}み", "{相|あい}まって", "かかって"],
+        "answer": 1,
+        "en": "In view of the recent series of accidents, the city decided to strengthen safety measures on school routes.",
+        "zhHant": "鑑於事故接連發生的現況，市政府決定加強學童上下學路線的安全措施。"
+      },
+      {
+        "kind": "form",
+        "ja": "これまでの経緯に（　）と、今回の決定はやむを得なかったと言える。",
+        "furigana": "これまでの{経緯|けいい}に（　）と、{今回|こんかい}の{決定|けってい}はやむを{得|え}なかったと{言|い}える。",
+        "options": ["{鑑|かんが}みて", "{鑑|かんが}み", "{鑑|かんが}みた", "{鑑|かんが}みる"],
+        "answer": 3,
+        "en": "Considering how things have developed so far, this decision can be said to have been unavoidable.",
+        "zhHant": "考量到至今的來龍去脈，這次的決定可說是不得已的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{社会|しゃかい}{情勢|じょうせい}の",
+        "pieces": ["{急激|きゅうげき}な", "{変化|へんか}", "に", "{鑑|かんが}み"],
+        "suffix": "、{制度|せいど}の{見直|みなお}しが{検討|けんとう}されている。",
+        "en": "In view of the rapid changes in society, a review of the system is under consideration.",
+        "zhHant": "鑑於社會情勢急遽變化，目前正在研議重新檢討這項制度。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-120",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜と相まって",
+    "formation": "N + と相まって（「AとBが相まって」「Aも相まって」の形も多い）",
+    "meaning": {
+      "en": "combined with; coupled with (one factor reinforcing another)",
+      "zhHant": "與…相結合；加上…（相互作用）"
+    },
+    "explanation": {
+      "en": "Aと相まってB says that A combines with another factor and the two together produce, or strengthen, result B: 好天と連休が相まって、行楽地は大変なにぎわいだった ('Fine weather coupled with the long weekend made holiday spots extremely busy'). It appears as XがAと相まって, AとBが相まって or Aも相まって ('with A also playing a part'). 相まって comes from 相まつ, 'to work together', and the result can be good or bad.",
+      "zhHant": "「Aと相まってB」表示A和另一個因素結合，兩者共同造成或加強了B這個結果：「好天と連休が相まって、行楽地は大変なにぎわいだった」（好天氣加上連假，遊樂景點熱鬧非凡）。常見形式有「XがAと相まって」「AとBが相まって」以及「Aも相まって」（A也起了作用）。「相まって」來自「相まつ」，意思是『相互配合』；結果可好可壞。"
+    },
+    "notes": {
+      "en": "Written and formal (news, reviews, reports, product descriptions), though it also turns up in careful speech. Unlike に加えて (N3), which just adds one more item, と相まって says the two factors interact and amplify each other, so it is wrong for things that merely coexist (✗ 英語と相まって中国語も話せる → 英語に加えて). とともに (N3) means 'together with' or 'as … changes', with no idea of a combined effect. Chinese speakers may reach for 『相輔相成』, but that is only positive, whereas と相まって is just as natural with bad results (円安と相まって物価が上がる); English 'coupled with' is a closer fit.",
+      "zhHant": "屬書面語、語氣正式（新聞、評論、報告、商品介紹），在較正式的談話中也會出現。N3 的「に加えて」只是再加上一項，「と相まって」則表示兩個因素互相作用、彼此加乘，所以只是並存的事物不能用（✗「英語と相まって中国語も話せる」→「英語に加えて」）。N3 的「とともに」是『和…一起』或『隨著…』，沒有共同造成效果的意思。中文母語者容易聯想到『相輔相成』，但『相輔相成』只用於正面，「と相まって」用於負面結果也很自然（「円安と相まって物価が上がる」）；英文的 coupled with 更接近。"
+    },
+    "keys": ["[とがも]相まっ"],
+    "examples": [
+      {
+        "ja": "好天と三連休が相まって、各地の行楽地は朝から大勢の人でにぎわった。",
+        "furigana": "{好天|こうてん}と{三連休|さんれんきゅう}が{相|あい}まって、{各地|かくち}の{行楽地|こうらくち}は{朝|あさ}から{大勢|おおぜい}の{人|ひと}でにぎわった。",
+        "en": "With fine weather coupled with a three-day weekend, holiday spots around the country were crowded from the morning.",
+        "zhHant": "好天氣加上三連假，各地的遊樂景點從早上就擠滿了人潮。"
+      },
+      {
+        "ja": "原材料価格の上昇が円安と相まって、輸入食品の値上げは今後も続く見通しだ。",
+        "furigana": "{原材料|げんざいりょう}{価格|かかく}の{上昇|じょうしょう}が{円安|えんやす}と{相|あい}まって、{輸入|ゆにゅう}{食品|しょくひん}の{値上|ねあ}げは{今後|こんご}も{続|つづ}く{見通|みとお}しだ。",
+        "en": "With rising raw material prices compounded by the weak yen, price rises for imported food are expected to continue.",
+        "zhHant": "原物料價格上漲，再加上日圓貶值，進口食品的漲價潮預計今後仍將持續。"
+      },
+      {
+        "ja": "彼女の澄んだ歌声は、幻想的な照明と相まって、観客を物語の世界へと引き込んだ。",
+        "furigana": "{彼女|かのじょ}の{澄|す}んだ{歌声|うたごえ}は、{幻想的|げんそうてき}な{照明|しょうめい}と{相|あい}まって、{観客|かんきゃく}を{物語|ものがたり}の{世界|せかい}へと{引|ひ}き{込|こ}んだ。",
+        "en": "Her clear voice, combined with the dreamlike lighting, drew the audience into the world of the story.",
+        "zhHant": "她清澈的歌聲搭配夢幻的燈光，將觀眾帶進了故事的世界。"
+      },
+      {
+        "ja": "景気回復への期待も相まって、株価は三日連続で上昇した。",
+        "furigana": "{景気|けいき}{回復|かいふく}への{期待|きたい}も{相|あい}まって、{株価|かぶか}は{三日|みっか}{連続|れんぞく}で{上昇|じょうしょう}した。",
+        "en": "With hopes of an economic recovery also playing a part, share prices rose for the third day in a row.",
+        "zhHant": "再加上市場對景氣復甦的期待，股價連續三天上漲。"
+      }
+    ],
+    "similar": ["n3-g-048", "n3-g-100", "n2-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "おしゃれなデザインが手頃な価格と（　）、新製品は若者の間で爆発的に売れている。",
+        "furigana": "おしゃれなデザインが{手頃|てごろ}な{価格|かかく}と（　）、{新製品|しんせいひん}は{若者|わかもの}の{間|あいだ}で{爆発的|ばくはつてき}に{売|う}れている。",
+        "options": ["あれば", "いえども", "したって", "{相|あい}まって"],
+        "answer": 3,
+        "en": "With its stylish design combined with a reasonable price, the new product is selling explosively among young people.",
+        "zhHant": "時尚的設計加上實惠的價格，新產品在年輕人之間大賣。"
+      },
+      {
+        "kind": "form",
+        "ja": "地元の人々の温かさと美しい景色が（　）、今回の旅は忘れられないものになった。",
+        "furigana": "{地元|じもと}の{人々|ひとびと}の{温|あたた}かさと{美|うつく}しい{景色|けしき}が（　）、{今回|こんかい}の{旅|たび}は{忘|わす}れられないものになった。",
+        "options": ["{相|あい}まって", "{先駆|さきが}けて", "{照|て}らして", "{鑑|かんが}みて"],
+        "answer": 0,
+        "en": "The warmth of the local people combined with the beautiful scenery made this trip unforgettable.",
+        "zhHant": "當地人的熱情加上美麗的景色，讓這趟旅行令人難以忘懷。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{美|うつく}しい{紅葉|こうよう}と",
+        "pieces": ["{澄|す}んだ", "{空気|くうき}", "が", "{相|あい}まって"],
+        "suffix": "、{散策|さんさく}にはまさに{最高|さいこう}の{季節|きせつ}です。",
+        "en": "With the beautiful autumn leaves and the clear air together, this is the perfect season for a stroll.",
+        "zhHant": "美麗的紅葉加上清新的空氣，現在正是最適合散步的季節。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-121",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜に先駆けて",
+    "formation": "N + に先駆けて／に先駆け（N + に先駆けた + N も可）",
+    "meaning": {
+      "en": "ahead of; before (others); leading the way",
+      "zhHant": "率先於…；搶先在…之前"
+    },
+    "explanation": {
+      "en": "Aに先駆けてB says that B happens before A, getting there first and leading the way: 他社に先駆けて新技術を導入した ('introduced the new technology ahead of its competitors'). A is either the others who come later (他社, 他国, 全国, 世界) or a main event that B goes ahead of (一般発売, 本格的な夏). 先駆け means 'pioneer, forerunner', so the phrase carries a positive sense of being first.",
+      "zhHant": "「Aに先駆けてB」表示B搶在A之前發生，率先一步、帶頭領先：「他社に先駆けて新技術を導入した」（領先其他公司導入新技術）。A可以是後來才跟進的對象（「他社」「他国」「全国」「世界」），也可以是B所搶先的主要活動（「一般発売」「本格的な夏」）。「先駆け」是『先驅、先鋒』的意思，所以帶有『搶先一步』的正面語感。"
+    },
+    "notes": {
+      "en": "Formal: news, press releases, company and local-government announcements. Compare に先立って (N2), which simply says B comes before A, usually as preparation (開会に先立って黙祷を行う), with no sense of beating anyone; に先駆けて stresses being first or pioneering. For an everyday sequence, 前に is enough (✗ 食事に先駆けて手を洗う). を皮切りに (lesson 2) is different again: A is the first in a series that follows. Chinese 『率先』 and English 'ahead of' share the image; the thing you get ahead of takes に.",
+      "zhHant": "語氣正式，用於新聞、新聞稿、企業與地方政府的公告。請和 N2 的「に先立って」比較：「に先立って」只是說B在A之前進行，多半是事前準備（「開会に先立って黙祷を行う」），沒有『領先別人』的意思；「に先駆けて」則強調搶先、開先河。日常的先後順序用「前に」就好（✗「食事に先駆けて手を洗う」）。第2課的「を皮切りに」又不同：A是接下來一連串事情的第一個。中文的『率先』和英文的 ahead of 意象相同；被搶先的對象要用助詞「に」。"
+    },
+    "keys": ["に先駆け"],
+    "examples": [
+      {
+        "ja": "同社は他社に先駆けて、自動運転バスの実用化に成功した。",
+        "furigana": "{同社|どうしゃ}は{他社|たしゃ}に{先駆|さきが}けて、{自動|じどう}{運転|うんてん}バスの{実用化|じつようか}に{成功|せいこう}した。",
+        "en": "The company succeeded in putting self-driving buses into practical use ahead of its competitors.",
+        "zhHant": "該公司領先其他業者，成功將自動駕駛公車投入實際營運。"
+      },
+      {
+        "ja": "本市では全国に先駆け、すべての市立小学校に専門の相談員を配置しております。",
+        "furigana": "{本市|ほんし}では{全国|ぜんこく}に{先駆|さきが}け、すべての{市立|しりつ}{小学校|しょうがっこう}に{専門|せんもん}の{相談員|そうだんいん}を{配置|はいち}しております。",
+        "en": "Ahead of the rest of the country, our city has placed a specialist counsellor in every municipal elementary school.",
+        "zhHant": "本市率先全國，在所有市立國小都配置了專業的輔導人員。"
+      },
+      {
+        "ja": "一般発売に先駆けて、会員の皆様を対象とした先行予約を受け付けております。",
+        "furigana": "{一般|いっぱん}{発売|はつばい}に{先駆|さきが}けて、{会員|かいいん}の{皆様|みなさま}を{対象|たいしょう}とした{先行|せんこう}{予約|よやく}を{受|う}け{付|つ}けております。",
+        "en": "Ahead of the general release, we are accepting advance reservations from our members.",
+        "zhHant": "在正式開賣之前，我們搶先開放會員優先預約。"
+      },
+      {
+        "ja": "春の訪れに先駆けて咲く梅の花は、昔から多くの人々に愛されてきた。",
+        "furigana": "{春|はる}の{訪|おとず}れに{先駆|さきが}けて{咲|さ}く{梅|うめ}の{花|はな}は、{昔|むかし}から{多|おお}くの{人々|ひとびと}に{愛|あい}されてきた。",
+        "en": "Plum blossoms, which bloom ahead of the arrival of spring, have been loved by many people since ancient times.",
+        "zhHant": "搶在春天到來之前綻放的梅花，自古以來就深受許多人喜愛。"
+      }
+    ],
+    "similar": ["n2-g-004", "n1-g-009"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "当社は業界に（　）、すべての製品で再生素材の使用を始めました。",
+        "furigana": "{当社|とうしゃ}は{業界|ぎょうかい}に（　）、すべての{製品|せいひん}で{再生|さいせい}{素材|そざい}の{使用|しよう}を{始|はじ}めました。",
+        "options": ["{負|お}って", "{先駆|さきが}けて", "{相|あい}まって", "かかって"],
+        "answer": 1,
+        "en": "Ahead of the rest of the industry, our company has begun using recycled materials in all its products.",
+        "zhHant": "本公司領先業界，已在所有產品中開始使用再生材料。"
+      },
+      {
+        "kind": "form",
+        "ja": "映画の一般公開に（　）、主演俳優の舞台あいさつ付きの試写会が開かれた。",
+        "furigana": "{映画|えいが}の{一般|いっぱん}{公開|こうかい}に（　）、{主演|しゅえん}{俳優|はいゆう}の{舞台|ぶたい}あいさつ{付|つ}きの{試写会|ししゃかい}が{開|ひら}かれた。",
+        "options": ["ひきかえ", "{照|て}らして", "{即|そく}して", "{先駆|さきが}けて"],
+        "answer": 3,
+        "en": "Ahead of the film's general release, a preview screening with a stage greeting by the lead actor was held.",
+        "zhHant": "在電影正式上映之前，舉辦了主演演員登台致詞的試映會。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{当社|とうしゃ}は",
+        "pieces": ["{他社|たしゃ}に", "{先駆|さきが}けて", "{新|あたら}しい", "サービス"],
+        "suffix": "の{提供|ていきょう}を{開始|かいし}いたしました。",
+        "en": "Ahead of other companies, we have begun offering a new service.",
+        "zhHant": "本公司領先同業，開始提供新的服務。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-122",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜を前提として／〜を前提に",
+    "formation": "N + を前提として／を前提に（して）；普通形 + ことを前提に；N + を前提とした + N",
+    "meaning": {
+      "en": "on the premise that; on the assumption of; with … as a given",
+      "zhHant": "以…為前提；在…的前提下"
+    },
+    "explanation": {
+      "en": "Aを前提としてB says that B is planned, done or judged on the assumption that A is or will be the case: 結婚を前提に付き合う ('to date with a view to marriage'). A can be a noun or a clause + こと, and を前提とした links to a following noun (返済を前提とした融資, 'a loan on the premise that it will be repaid'). If A turns out not to hold, B loses its basis.",
+      "zhHant": "「Aを前提としてB」表示在假定A成立（或將會成立）的前提下，規劃、進行或判斷B：「結婚を前提に付き合う」（以結婚為前提交往）。A可以是名詞，也可以是子句加「こと」；後接名詞時用「を前提とした」（「返済を前提とした融資」，以還款為前提的融資）。一旦A不成立，B也就失去了根據。"
+    },
+    "notes": {
+      "en": "Formal but widely used, from contracts and policy documents to serious personal talk (結婚を前提に…). Chinese 『以…為前提』 maps neatly onto it; just watch the particle を (✗ 結婚に前提として). を踏まえて (lesson 9) builds on something that has already happened (results, discussion), whereas を前提に rests on an assumption about how things are or will be. をもとに (N3) uses A as material to make something, and を条件に makes A an explicit condition of a deal.",
+      "zhHant": "語氣正式但用途很廣，從契約、政策文件到認真的私人談話（「結婚を前提に…」）都會用到。中文的『以…為前提』可以直接對應，只要注意助詞是「を」（✗「結婚に前提として」）。第9課的「を踏まえて」是以已經發生的事（結果、討論）為基礎，「を前提に」則是建立在對現狀或未來的假設上。N3 的「をもとに」是把A當作素材來製作東西，「を条件に」則是把A當作交易的明確條件。"
+    },
+    "keys": ["を前提"],
+    "examples": [
+      {
+        "ja": "本プランは、二年間の継続利用を前提とした料金設定となっております。",
+        "furigana": "{本|ほん}プランは、{二年間|にねんかん}の{継続|けいぞく}{利用|りよう}を{前提|ぜんてい}とした{料金|りょうきん}{設定|せってい}となっております。",
+        "en": "The fees for this plan are set on the premise of two years' continuous use.",
+        "zhHant": "本方案的費率是以連續使用兩年為前提所制定的。"
+      },
+      {
+        "ja": "結婚を前提に、私とお付き合いしていただけませんか。",
+        "furigana": "{結婚|けっこん}を{前提|ぜんてい}に、{私|わたし}とお{付|つ}き{合|あ}いしていただけませんか。",
+        "en": "Would you go out with me, with a view to marriage?",
+        "zhHant": "能不能請你以結婚為前提和我交往呢？"
+      },
+      {
+        "ja": "新しい制度は、全社員がパソコンを使えることを前提として作られているが、現場の実態はそうではない。",
+        "furigana": "{新|あたら}しい{制度|せいど}は、{全|ぜん}{社員|しゃいん}がパソコンを{使|つか}えることを{前提|ぜんてい}として{作|つく}られているが、{現場|げんば}の{実態|じったい}はそうではない。",
+        "en": "The new system was designed on the assumption that every employee can use a computer, but that is not the reality on the ground.",
+        "zhHant": "新制度是以全體員工都會使用電腦為前提而設計的，但第一線的實際情況並非如此。"
+      },
+      {
+        "ja": "将来の人口減少を前提に、市は公共施設の数を段階的に減らす方針を固めた。",
+        "furigana": "{将来|しょうらい}の{人口|じんこう}{減少|げんしょう}を{前提|ぜんてい}に、{市|し}は{公共|こうきょう}{施設|しせつ}の{数|かず}を{段階的|だんかいてき}に{減|へ}らす{方針|ほうしん}を{固|かた}めた。",
+        "en": "Assuming the population will shrink, the city has settled on a policy of gradually reducing the number of public facilities.",
+        "zhHant": "市政府以未來人口將會減少為前提，確定了分階段減少公共設施數量的方針。"
+      }
+    ],
+    "similar": ["n1-g-066", "n3-g-102", "n2-g-071"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "正社員としての採用を（　）、まずは半年間の試用期間を設けております。",
+        "furigana": "{正社員|せいしゃいん}としての{採用|さいよう}を（　）、まずは{半年間|はんとしかん}の{試用|しよう}{期間|きかん}を{設|もう}けております。",
+        "options": ["{皮切|かわき}りに", "よそに", "{前提|ぜんてい}に", "{限|かぎ}りに"],
+        "answer": 2,
+        "en": "With a view to hiring you as a full-time employee, we first set a six-month probation period.",
+        "zhHant": "我們以錄用為正式員工為前提，首先設有半年的試用期。"
+      },
+      {
+        "kind": "particle",
+        "ja": "このローンは、毎月の安定した収入があること（　）前提としています。",
+        "furigana": "このローンは、{毎月|まいつき}の{安定|あんてい}した{収入|しゅうにゅう}があること（　）{前提|ぜんてい}としています。",
+        "options": ["に", "を", "が", "で"],
+        "answer": 1,
+        "en": "This loan is premised on your having a stable monthly income.",
+        "zhHant": "這項貸款是以每月有穩定收入為前提。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{計画|けいかく}は、{国|くに}の",
+        "pieces": ["{補助金|ほじょきん}が", "{出|で}る", "ことを", "{前提|ぜんてい}に"],
+        "suffix": "{立|た}てられている。",
+        "en": "This plan was drawn up on the assumption that government subsidies will be provided.",
+        "zhHant": "這項計畫是以政府會發放補助金為前提而擬定的。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-123",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜に負うところが大きい",
+    "formation": "N + に負うところが大きい（「〜に負うところが多い」「〜に負うところ大である」とも）",
+    "meaning": {
+      "en": "owe much to; is largely thanks to",
+      "zhHant": "很大程度上歸功於…；得力於…"
+    },
+    "explanation": {
+      "en": "BはAに負うところが大きい says that A contributed a great deal to B, so B owes much of its success or existence to A: 今回の成功は、スタッフの努力に負うところが大きい ('This success owes a great deal to the staff's hard work'). 負う here means 'to owe, to be indebted to', and ところ is 'the part (that is owed)'. It is used to acknowledge help or to name the main factor behind a result.",
+      "zhHant": "「BはAに負うところが大きい」表示A對B貢獻很大，B的成功或存在有很大一部分要歸功於A：「今回の成功は、スタッフの努力に負うところが大きい」（這次的成功很大程度上要歸功於工作人員的努力）。這裡的「負う」是『有賴於、受惠於』的意思，「ところ」指『（受惠的）部分』。用於表達感謝，或指出造成某結果的主要因素。"
+    },
+    "notes": {
+      "en": "Formal: speeches, acknowledgements, reports and essays. おかげだ (N3) is the everyday way to give credit; に負うところが大きい is weightier and more modest, because it says 'a large part' rather than 'entirely'. A is normally a positive or neutral contributor, not something to blame (for a bad cause use せいだ or が原因だ). Compare にかかっている (this lesson), which looks ahead to an outcome that depends on A, whereas 負うところが大きい looks back at what A has already contributed. Chinese 『歸功於』 is the natural match.",
+      "zhHant": "語氣正式，用於演講、致謝詞、報告和論說文。日常表達功勞時用 N3 的「おかげだ」；「に負うところが大きい」更莊重也更謙虛，因為它說的是『很大一部分』而非『全部』。A通常是正面或中性的貢獻者，不用來追究責任（不好的原因用「せいだ」或「が原因だ」）。請和本課的「にかかっている」比較：「にかかっている」是展望未來，結果取決於A；「に負うところが大きい」則是回顧A已經做出的貢獻。中文的『歸功於』最為貼切。"
+    },
+    "keys": ["に負うところ"],
+    "examples": [
+      {
+        "ja": "今回のプロジェクトの成功は、現場スタッフの日々の努力に負うところが大きい。",
+        "furigana": "{今回|こんかい}のプロジェクトの{成功|せいこう}は、{現場|げんば}スタッフの{日々|ひび}の{努力|どりょく}に{負|お}うところが{大|おお}きい。",
+        "en": "The success of this project owes a great deal to the day-to-day efforts of the on-site staff.",
+        "zhHant": "這次專案的成功，很大程度上要歸功於第一線工作人員每天的努力。"
+      },
+      {
+        "ja": "同社の業績回復は、海外での売り上げの伸びに負うところが大きいと分析されている。",
+        "furigana": "{同社|どうしゃ}の{業績|ぎょうせき}{回復|かいふく}は、{海外|かいがい}での{売|う}り{上|あ}げの{伸|の}びに{負|お}うところが{大|おお}きいと{分析|ぶんせき}されている。",
+        "en": "Analysts say the company's recovery in earnings is largely thanks to growth in overseas sales.",
+        "zhHant": "分析指出，該公司業績回升，主要得力於海外銷售的成長。"
+      },
+      {
+        "ja": "私が研究者として今日あるのは、恩師のご指導に負うところが大きいと感じております。",
+        "furigana": "{私|わたし}が{研究者|けんきゅうしゃ}として{今日|こんにち}あるのは、{恩師|おんし}のご{指導|しどう}に{負|お}うところが{大|おお}きいと{感|かん}じております。",
+        "en": "I feel that I owe much of where I am today as a researcher to the guidance of my mentor.",
+        "zhHant": "我能有今天作為研究者的成就，深感很大程度上要歸功於恩師的指導。"
+      },
+      {
+        "ja": "この町の発展は観光業に負うところが大きいと思われがちだが、実は製造業の存在も欠かせない。",
+        "furigana": "この{町|まち}の{発展|はってん}は{観光業|かんこうぎょう}に{負|お}うところが{大|おお}きいと{思|おも}われがちだが、{実|じつ}は{製造業|せいぞうぎょう}の{存在|そんざい}も{欠|か}かせない。",
+        "en": "People tend to think this town's development is largely thanks to tourism, but in fact its manufacturing industry is just as essential.",
+        "zhHant": "人們往往認為這個小鎮的發展主要歸功於觀光業，但其實製造業的存在也不可或缺。"
+      }
+    ],
+    "similar": ["n3-g-023", "n1-g-125"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この賞をいただけたのは、チーム全員の協力に（　）ところが大きいと思っています。",
+        "furigana": "この{賞|しょう}をいただけたのは、チーム{全員|ぜんいん}の{協力|きょうりょく}に（　）ところが{大|おお}きいと{思|おも}っています。",
+        "options": ["{負|お}う", "{負|お}って", "{負|お}われる", "{負|お}わせる"],
+        "answer": 0,
+        "en": "I believe I owe this award largely to the cooperation of the whole team.",
+        "zhHant": "我認為能得到這個獎，很大程度上要歸功於全隊成員的合作。"
+      },
+      {
+        "kind": "form",
+        "ja": "地域経済の発展は、新幹線の開通に負うところが（　）。",
+        "furigana": "{地域|ちいき}{経済|けいざい}の{発展|はってん}は、{新幹線|しんかんせん}の{開通|かいつう}に{負|お}うところが（　）。",
+        "options": ["{高|たか}い", "{大|おお}きい", "{重|おも}い", "{深|ふか}い"],
+        "answer": 1,
+        "en": "The development of the regional economy owes a great deal to the opening of the Shinkansen line.",
+        "zhHant": "地方經濟的發展，很大程度上要歸功於新幹線的通車。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{町|まち}の{観光業|かんこうぎょう}の{発展|はってん}は、{地元|じもと}の",
+        "pieces": ["{若者|わかもの}たちの", "{活動|かつどう}に", "{負|お}う", "ところが"],
+        "suffix": "{大|おお}きい。",
+        "en": "The growth of the town's tourism owes a great deal to the activities of local young people.",
+        "zhHant": "小鎮觀光業的發展，很大程度上要歸功於當地年輕人的各項活動。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-124",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜を受けて",
+    "formation": "N + を受けて／を受け（N + を受けた + N も可）",
+    "meaning": {
+      "en": "in response to; following; in the wake of",
+      "zhHant": "因應…；針對…；在…之後（隨即）"
+    },
+    "explanation": {
+      "en": "Aを受けてB says that B is a reaction to event A, which has just happened: 判決を受けて、会社は記者会見を開いた ('Following the ruling, the company held a press conference'). A is a concrete event or piece of information (a decision, report, result, request or disaster), and B is what someone did, or what happened, because of it. を受け is the stiffer form, and を受けた + N describes a noun (地震を受けた対策).",
+      "zhHant": "「Aを受けてB」表示B是對剛發生的事件A所做出的反應：「判決を受けて、会社は記者会見を開いた」（判決出爐後，公司隨即召開了記者會）。A是具體的事件或訊息（決定、報告、結果、請求、災害等），B是有人因此採取的行動或因此發生的事。「を受け」語氣更生硬，修飾名詞時用「を受けた＋N」（「地震を受けた対策」）。"
+    },
+    "notes": {
+      "en": "Formal and neutral, and extremely common in news reports and business writing. Compare に鑑みて, which weighs a whole situation as grounds for a decision; を受けて reports a chain of events: A happened, then B followed. を踏まえて (lesson 9) takes the content of A into account when moving forward, and にこたえて (N2) means meeting someone's hopes or requests. Don't confuse it with literal 受ける 'receive, take': 試験を受けて means 'take an exam and …'. Chinese speakers should not read 『受』 as passively suffering something; 『因應』 or 『在…之後隨即』 is the sense.",
+      "zhHant": "語氣正式而中性，在新聞報導和商務文書中極為常見。請和「に鑑みて」比較：「に鑑みて」是綜合考量整體情勢作為決策依據；「を受けて」則是在敘述事件的連鎖：A發生之後，接著有了B。第9課的「を踏まえて」是把A的內容納入考量再往下推進；N2 的「にこたえて」則是回應別人的期待或要求。不要和字面上『接受、參加』的「受ける」混淆：「試験を受けて」是『參加考試之後…』。中文母語者不要把『受』理解成被動地蒙受，這裡是『因應』『隨即』的意思。"
+    },
+    "keys": ["を受け"],
+    "examples": [
+      {
+        "ja": "大雨による被害の拡大を受けて、政府は被災地に自衛隊を派遣した。",
+        "furigana": "{大雨|おおあめ}による{被害|ひがい}の{拡大|かくだい}を{受|う}けて、{政府|せいふ}は{被災地|ひさいち}に{自衛隊|じえいたい}を{派遣|はけん}した。",
+        "en": "In response to the spreading damage from the heavy rain, the government dispatched the Self-Defense Forces to the affected areas.",
+        "zhHant": "因應豪雨災情擴大，政府派遣自衛隊前往災區。"
+      },
+      {
+        "ja": "前回の会議でのご指摘を受け、資料の内容を一部修正いたしました。",
+        "furigana": "{前回|ぜんかい}の{会議|かいぎ}でのご{指摘|してき}を{受|う}け、{資料|しりょう}の{内容|ないよう}を{一部|いちぶ}{修正|しゅうせい}いたしました。",
+        "en": "Following the points you raised at the last meeting, we have revised part of the materials.",
+        "zhHant": "針對上次會議中您提出的意見，我們已修正了部分資料內容。"
+      },
+      {
+        "ja": "利用者アンケートの結果を受けて、図書館の開館時間が夜九時まで延長されることになった。",
+        "furigana": "{利用者|りようしゃ}アンケートの{結果|けっか}を{受|う}けて、{図書館|としょかん}の{開館|かいかん}{時間|じかん}が{夜|よる}{九時|くじ}まで{延長|えんちょう}されることになった。",
+        "en": "Following the results of a user survey, the library's opening hours are to be extended until 9 p.m.",
+        "zhHant": "因應使用者問卷調查的結果，圖書館的開放時間將延長至晚上九點。"
+      },
+      {
+        "ja": "今回の判決を受けて、会社側はどのような対応を取るのでしょうか。",
+        "furigana": "{今回|こんかい}の{判決|はんけつ}を{受|う}けて、{会社|かいしゃ}{側|がわ}はどのような{対応|たいおう}を{取|と}るのでしょうか。",
+        "en": "How will the company respond to this ruling?",
+        "zhHant": "這次判決出爐後，公司方面會採取什麼樣的對策呢？"
+      }
+    ],
+    "similar": ["n1-g-119", "n1-g-066", "n2-g-083", "n3-g-028"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風の接近を（　）、多くの航空会社が明日の便の欠航を決めた。",
+        "furigana": "{台風|たいふう}の{接近|せっきん}を（　）、{多|おお}くの{航空|こうくう}{会社|がいしゃ}が{明日|あす}の{便|びん}の{欠航|けっこう}を{決|き}めた。",
+        "options": ["{皮切|かわき}りに", "よそに", "{限|かぎ}りに", "{受|う}けて"],
+        "answer": 3,
+        "en": "In response to the approaching typhoon, many airlines decided to cancel tomorrow's flights.",
+        "zhHant": "因應颱風逼近，許多航空公司決定取消明天的航班。"
+      },
+      {
+        "kind": "form",
+        "ja": "地震の発生を（　）緊急会議が、午後三時から開かれた。",
+        "furigana": "{地震|じしん}の{発生|はっせい}を（　）{緊急|きんきゅう}{会議|かいぎ}が、{午後|ごご}{三時|さんじ}から{開|ひら}かれた。",
+        "options": ["{受|う}けない", "{受|う}けよう", "{受|う}けた", "{受|う}けられる"],
+        "answer": 2,
+        "en": "An emergency meeting in response to the earthquake was held from 3 p.m.",
+        "zhHant": "針對地震發生而召開的緊急會議，於下午三點開始舉行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{専門家|せんもんか}による{調査|ちょうさ}",
+        "pieces": ["{結果|けっか}を", "{受|う}けて", "{工事|こうじ}の", "{計画|けいかく}が"],
+        "suffix": "{見直|みなお}されることになった。",
+        "en": "Following the results of an expert survey, the construction plan is to be reviewed.",
+        "zhHant": "因應專家的調查結果，工程計畫將重新檢討。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-125",
+    "level": "N1",
+    "lesson": 16,
+    "pattern": "〜にかかっている",
+    "formation": "N + にかかっている；〜か（どうか）+ にかかっている",
+    "meaning": {
+      "en": "depends on; rests on; hinges on",
+      "zhHant": "取決於…；全看…；關鍵在於…"
+    },
+    "explanation": {
+      "en": "AはBにかかっている says that outcome A depends entirely on B, B being the deciding factor: 会社の将来は新製品の売れ行きにかかっている ('The company's future hinges on how the new product sells'). A is usually a result still to come (成功, 将来, 勝敗, or a clause + かどうか), and B can be a noun or a question clause such as いかに〜か or 〜かどうか. It is normally written in kana; the kanji is 掛かる.",
+      "zhHant": "「AはBにかかっている」表示結果A完全取決於B，B是決定性的關鍵：「会社の将来は新製品の売れ行きにかかっている」（公司的未來全看新產品賣得好不好）。A通常是尚未確定的結果（「成功」「将来」「勝敗」或子句加「かどうか」），B可以是名詞，也可以是「いかに〜か」「〜かどうか」等疑問子句。一般用假名書寫，漢字是「掛かる」。"
+    },
+    "notes": {
+      "en": "Neutral to formal, used in speeches, editorials, sports commentary and serious conversation. 次第だ (N2) also means 'depends on', but more lightly, and the outcome can go either way (天気次第); にかかっている stresses that everything rests on B, often with a sense of responsibility or pressure (君の肩にかかっている). いかんで (lesson 9) is the stiff written relative. Don't confuse it with Nがかかっている ('… is at stake': 命がかかっている) or with 病気にかかる ('catch an illness'). Chinese 『取決於』 or 『全看』 fits well.",
+      "zhHant": "語氣中性到正式，用於演講、社論、體育評論和嚴肅的談話。N2 的「次第だ」也表示『取決於』，但語氣較輕，結果可好可壞（「天気次第」）；「にかかっている」則強調一切都繫於B，常帶有責任或壓力的意味（「君の肩にかかっている」）。第9課的「いかんで」是生硬的書面說法。不要和「Nがかかっている」（攸關…、賭上了…：「命がかかっている」）或「病気にかかる」（得病）混淆。中文的『取決於』『全看』很貼切。"
+    },
+    "keys": ["にかかって"],
+    "examples": [
+      {
+        "ja": "この新薬が承認されるかどうかは、最終段階の試験の結果にかかっている。",
+        "furigana": "この{新薬|しんやく}が{承認|しょうにん}されるかどうかは、{最終|さいしゅう}{段階|だんかい}の{試験|しけん}の{結果|けっか}にかかっている。",
+        "en": "Whether this new drug is approved depends on the results of the final stage of testing.",
+        "zhHant": "這種新藥能否獲得核准，取決於最後階段的試驗結果。"
+      },
+      {
+        "ja": "地域の将来は、若い世代をいかに呼び戻せるかにかかっていると言っても過言ではない。",
+        "furigana": "{地域|ちいき}の{将来|しょうらい}は、{若|わか}い{世代|せだい}をいかに{呼|よ}び{戻|もど}せるかにかかっていると{言|い}っても{過言|かごん}ではない。",
+        "en": "It is no exaggeration to say that the region's future hinges on how well it can bring the younger generation back.",
+        "zhHant": "說地方的未來取決於能否把年輕世代吸引回來，一點也不為過。"
+      },
+      {
+        "ja": "決勝に進めるかどうかは、明日の一戦にかかっています。全力で戦いましょう。",
+        "furigana": "{決勝|けっしょう}に{進|すす}めるかどうかは、{明日|あした}の{一戦|いっせん}にかかっています。{全力|ぜんりょく}で{戦|たたか}いましょう。",
+        "en": "Whether we go through to the final depends on tomorrow's match. Let's give it everything we've got.",
+        "zhHant": "能不能晉級決賽，就看明天這一戰了。大家全力以赴吧！"
+      },
+      {
+        "ja": "計画の成否は、資金よりもむしろ人材にかかっているのではないでしょうか。",
+        "furigana": "{計画|けいかく}の{成否|せいひ}は、{資金|しきん}よりもむしろ{人材|じんざい}にかかっているのではないでしょうか。",
+        "en": "Doesn't the success or failure of the plan depend on people rather than money?",
+        "zhHant": "計畫的成敗，與其說取決於資金，不如說取決於人才，不是嗎？"
+      }
+    ],
+    "similar": ["n2-g-012", "n1-g-067", "n1-g-123"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "合格できるかどうかは、これからの君の努力（　）かかっている。",
+        "furigana": "{合格|ごうかく}できるかどうかは、これからの{君|きみ}の{努力|どりょく}（　）かかっている。",
+        "options": ["で", "が", "に", "を"],
+        "answer": 2,
+        "en": "Whether you pass depends on the effort you put in from now on.",
+        "zhHant": "能不能考上，全看你接下來的努力。"
+      },
+      {
+        "kind": "form",
+        "ja": "会社が生き残れる（　）は、新製品の売れ行きにかかっている。",
+        "furigana": "{会社|かいしゃ}が{生|い}き{残|のこ}れる（　）は、{新製品|しんせいひん}の{売|う}れ{行|ゆ}きにかかっている。",
+        "options": ["かどうか", "ことか", "ものか", "ばかりか"],
+        "answer": 0,
+        "en": "Whether the company can survive depends on how well the new product sells.",
+        "zhHant": "公司能否存活下去，全看新產品的銷售狀況。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{計画|けいかく}が{成功|せいこう}する",
+        "pieces": ["かどうかは", "{住民|じゅうみん}の", "{協力|きょうりょく}に", "かかって"],
+        "suffix": "いる。",
+        "en": "Whether this plan succeeds depends on the cooperation of local residents.",
+        "zhHant": "這項計畫能否成功，取決於居民的配合。"
+      }
+    ]
+  }
+]
