@@ -37,13 +37,19 @@ interface SettingsActions {
 
 export const SETTINGS_KEY = 'jlpt.settings.v1'
 
+/** Loads saved settings; a saved language we do not have (an old or edited save) counts as not chosen, so the picker shows again. */
+export function mergeSaved<S extends SettingsState>(saved: unknown, current: S): S {
+  const s = (saved ?? {}) as Partial<SettingsState>
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null }
+}
+
 export const useSettings = create<SettingsState & SettingsActions>()(
   persist(
     (set) => ({
       ...DEFAULT_SETTINGS,
       set: (patch) => set(patch),
     }),
-    { name: SETTINGS_KEY, version: 1 },
+    { name: SETTINGS_KEY, version: 1, merge: mergeSaved },
   ),
 )
 

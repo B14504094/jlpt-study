@@ -10,7 +10,7 @@ export type Vars = Record<string, string | number>
 const tables: Record<Lang, Record<string, string>> = { en, 'zh-Hant': zhHant }
 
 export function translate(lang: Lang, key: Key, vars?: Vars): string {
-  const template = tables[lang][key] ?? en[key] ?? key
+  const template = tables[lang]?.[key] ?? en[key] ?? key
   if (!vars) return template
   return template.replace(/\{(\w+)\}/g, (_, name: string) => (name in vars ? String(vars[name]) : `{${name}}`))
 }

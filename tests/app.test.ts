@@ -8,7 +8,7 @@ import { SECTIONS } from '../src/lib/types.ts'
 import { buildSearchIndex, search } from '../src/lib/search.ts'
 import { review } from '../src/lib/srs.ts'
 import { EMPTY_PROGRESS, type ProgressState } from '../src/store/progress.ts'
-import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
+import { DEFAULT_SETTINGS, mergeSaved } from '../src/store/settings.ts'
 import { nonTraditionalChars } from '../scripts/lib/hanzi.ts'
 import { n5 } from './helpers.ts'
 
@@ -64,6 +64,14 @@ describe('interface strings', () => {
     expect(detectLang(['en-GB', 'zh-TW'])).toBe('en')
     expect(detectLang(['ja-JP'])).toBe('en')
     expect(detectLang([])).toBe('en')
+  })
+
+  it('treats a saved language it does not have as not chosen, and never fails to translate', () => {
+    const current = DEFAULT_SETTINGS
+    expect(mergeSaved({ lang: 'zhHant', furigana: 'hidden' }, current)).toMatchObject({ lang: null, furigana: 'hidden' })
+    expect(mergeSaved({ lang: 'zh-Hant' }, current)).toMatchObject({ lang: 'zh-Hant' })
+    expect(mergeSaved(undefined, current)).toMatchObject({ lang: null })
+    expect(translate('zhHant' as 'en', 'common.lesson', { n: 2 })).toBe('Lesson 2')
   })
 })
 
