@@ -1,0 +1,790 @@
+[
+  {
+    "id": "n1-v-1681",
+    "zh": ["傾卸車、砂石車"],
+    "ex": {
+      "ja": "工事現場の前を、砂を積んだダンプが何台も通っていく。",
+      "furigana": "{工事|こうじ}{現場|げんば}の{前|まえ}を、{砂|すな}を{積|つ}んだダンプが{何台|なんだい}も{通|とお}っていく。",
+      "target": "ダンプ",
+      "en": "Dump trucks loaded with sand keep passing in front of the construction site.",
+      "zh": "一輛又一輛載著沙子的砂石車從工地前開過。"
+    },
+    "tags": ["transport"],
+    "freq": 3,
+    "note": "Short for ダンプカー (made-in-Japan English)."
+  },
+  {
+    "id": "n1-v-1682",
+    "zh": ["斷面、剖面", "（事物的）一面"],
+    "ex": {
+      "ja": "木の幹の断面には、年輪がくっきりと見える。",
+      "furigana": "{木|き}の{幹|みき}の{断面|だんめん}には、{年輪|ねんりん}がくっきりと{見|み}える。",
+      "target": "断面",
+      "en": "The growth rings are clearly visible in the cross section of the tree trunk.",
+      "zh": "樹幹的斷面上，年輪清晰可見。"
+    },
+    "tags": ["nature", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1683",
+    "zh": ["彈力、彈性", "靈活性"],
+    "ex": {
+      "ja": "この枕は弾力があって、首が疲れにくい。",
+      "furigana": "この{枕|まくら}は{弾力|だんりょく}があって、{首|くび}が{疲|つか}れにくい。",
+      "target": "弾力",
+      "en": "This pillow is springy, so my neck doesn't get tired easily.",
+      "zh": "這個枕頭很有彈性，脖子比較不容易痠。"
+    },
+    "tags": ["describing", "home"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1684",
+    "zh": ["治安"],
+    "ex": {
+      "ja": "この辺りは治安がいいので、夜でも安心して歩ける。",
+      "furigana": "この{辺|あた}りは{治安|ちあん}がいいので、{夜|よる}でも{安心|あんしん}して{歩|ある}ける。",
+      "target": "治安",
+      "en": "This area is safe, so you can walk around without worry even at night.",
+      "zh": "這一帶治安很好，晚上走在路上也很安心。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1685",
+    "zh": ["團隊合作", "團隊默契"],
+    "ex": {
+      "ja": "この勝利は、選手たちのチームワークの成果だ。",
+      "furigana": "この{勝利|しょうり}は、{選手|せんしゅ}たちのチームワークの{成果|せいか}だ。",
+      "target": "チームワーク",
+      "en": "This victory is the result of the players' teamwork.",
+      "zh": "這場勝利是選手們團隊合作的成果。"
+    },
+    "tags": ["work", "hobbies"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1686",
+    "zh": ["改變、更換", "（棒球）攻守交換"],
+    "ex": {
+      "ja": "髪を短く切って、思い切ってイメージチェンジした。",
+      "furigana": "{髪|かみ}を{短|みじか}く{切|き}って、{思|おも}い{切|き}ってイメージチェンジした。",
+      "target": "チェンジした",
+      "en": "I cut my hair short and boldly changed my look.",
+      "zh": "我把頭髮剪短，大膽地改變了形象。"
+    },
+    "tags": ["daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1687",
+    "zh": ["使…不同、改變", "（筋骨）扭傷"],
+    "en": ["to make different", "to change", "to sprain (a muscle)"],
+    "ex": {
+      "ja": "分かりやすいように、項目ごとにペンの色を違えて書いた。",
+      "furigana": "{分|わ}かりやすいように、{項目|こうもく}ごとにペンの{色|いろ}を{違|ちが}えて{書|か}いた。",
+      "target": "違えて",
+      "en": "To make it easy to follow, I wrote each item in a different color of pen.",
+      "zh": "為了一目了然，我每個項目都換了不同顏色的筆來寫。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "Means 'to make different' (色を違える) or 'to sprain' (筋を違える, cf. 寝違える). Not to be confused with 間違える (n4-v-0159), which is far more common. In 約束を違える 'to break a promise' the usual reading is たがえる."
+  },
+  {
+    "id": "n1-v-1688",
+    "zh": ["畜牧業", "畜產"],
+    "ex": {
+      "ja": "この地方では、牛や豚を育てる畜産が盛んだ。",
+      "furigana": "この{地方|ちほう}では、{牛|うし}や{豚|ぶた}を{育|そだ}てる{畜産|ちくさん}が{盛|さか}んだ。",
+      "target": "畜産",
+      "en": "Livestock farming, raising cattle and pigs, is thriving in this region.",
+      "zh": "這個地區飼養牛和豬的畜牧業很興盛。"
+    },
+    "tags": ["work", "animals"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1689",
+    "zh": ["可惡、該死", "畜生"],
+    "ex": {
+      "ja": "ちくしょう、あと一歩で優勝だったのに。",
+      "furigana": "ちくしょう、あと{一歩|いっぽ}で{優勝|ゆうしょう}だったのに。",
+      "target": "ちくしょう",
+      "en": "Damn it, we were just one step away from winning!",
+      "zh": "可惡，只差一步就奪冠了。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1690",
+    "zh": ["積累、累積", "儲存"],
+    "ex": {
+      "ja": "疲労が蓄積すると、判断力が落ちて事故につながりやすい。",
+      "furigana": "{疲労|ひろう}が{蓄積|ちくせき}すると、{判断力|はんだんりょく}が{落|お}ちて{事故|じこ}につながりやすい。",
+      "target": "蓄積する",
+      "en": "When fatigue builds up, your judgment suffers and accidents become more likely.",
+      "zh": "疲勞一旦累積，判斷力就會下降，容易導致事故。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1691",
+    "zh": ["地形", "地勢"],
+    "ex": {
+      "ja": "この地域は地形が複雑で、天気が変わりやすい。",
+      "furigana": "この{地域|ちいき}は{地形|ちけい}が{複雑|ふくざつ}で、{天気|てんき}が{変|か}わりやすい。",
+      "target": "地形",
+      "en": "This region has complex terrain, so the weather changes easily.",
+      "zh": "這個地區地形複雜，天氣容易變化。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1692",
+    "zh": ["智慧、才智", "知性"],
+    "ex": {
+      "ja": "彼女の落ち着いた話し方からは、知性が感じられる。",
+      "furigana": "{彼女|かのじょ}の{落|お}ち{着|つ}いた{話|はな}し{方|かた}からは、{知性|ちせい}が{感|かん}じられる。",
+      "target": "知性",
+      "en": "You can sense her intelligence from her calm way of speaking.",
+      "zh": "從她沉穩的說話方式，可以感受到她的才智。"
+    },
+    "tags": ["people", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1693",
+    "zh": ["乳汁、奶", "乳房"],
+    "ex": {
+      "ja": "牧場で、生まれて初めて牛の乳を搾った。",
+      "furigana": "{牧場|ぼくじょう}で、{生|う}まれて{初|はじ}めて{牛|うし}の{乳|ちち}を{搾|しぼ}った。",
+      "target": "乳",
+      "en": "At the farm, I milked a cow for the first time in my life.",
+      "zh": "我在牧場生平第一次擠牛奶。"
+    },
+    "tags": ["animals", "body"],
+    "freq": 3,
+    "note": "The hint's 'loop' belongs to the reading ち (乳, the loops on a banner or curtain), not to ちち."
+  },
+  {
+    "id": "n1-v-1694",
+    "zh": ["縮短、縮小", "（距離、差距）拉近"],
+    "ex": {
+      "ja": "一緒に旅行したことで、二人の距離が一気に縮まった。",
+      "furigana": "{一緒|いっしょ}に{旅行|りょこう}したことで、{二人|ふたり}の{距離|きょり}が{一気|いっき}に{縮|ちぢ}まった。",
+      "target": "縮まった",
+      "en": "Traveling together brought the two of them much closer all at once.",
+      "zh": "一起去旅行之後，兩人的距離一下子拉近了。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1695",
+    "zh": ["秩序"],
+    "ex": {
+      "ja": "災害の直後でも、人々は秩序を守って配給の列に並んだ。",
+      "furigana": "{災害|さいがい}の{直後|ちょくご}でも、{人々|ひとびと}は{秩序|ちつじょ}を{守|まも}って{配給|はいきゅう}の{列|れつ}に{並|なら}んだ。",
+      "target": "秩序",
+      "en": "Even right after the disaster, people stayed orderly and lined up for the rations.",
+      "zh": "即使在災害剛發生後，人們依然遵守秩序，排隊領取配給。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1696",
+    "zh": ["窒息"],
+    "ex": {
+      "ja": "お年寄りは、餅をのどに詰まらせて窒息することがあるので注意が必要だ。",
+      "furigana": "お{年寄|としよ}りは、{餅|もち}をのどに{詰|つ}まらせて{窒息|ちっそく}することがあるので{注意|ちゅうい}が{必要|ひつよう}だ。",
+      "target": "窒息する",
+      "en": "Elderly people can choke on rice cakes stuck in their throats, so care is needed.",
+      "zh": "老年人有時會被年糕噎住而窒息，必須特別注意。"
+    },
+    "tags": ["health"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1697",
+    "zh": ["智力的、知性的", "有知識修養的"],
+    "ex": {
+      "ja": "パズルは、子どもの知的な好奇心を刺激する。",
+      "furigana": "パズルは、{子|こ}どもの{知的|ちてき}な{好奇心|こうきしん}を{刺激|しげき}する。",
+      "target": "知的な",
+      "en": "Puzzles stimulate children's intellectual curiosity.",
+      "zh": "拼圖能激發孩子的求知好奇心。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1698",
+    "zh": ["著手、開始（做）"],
+    "ex": {
+      "ja": "新しい市長は、就任後すぐに財政の立て直しに着手した。",
+      "furigana": "{新|あたら}しい{市長|しちょう}は、{就任後|しゅうにんご}すぐに{財政|ざいせい}の{立|た}て{直|なお}しに{着手|ちゃくしゅ}した。",
+      "target": "着手した",
+      "en": "Right after taking office, the new mayor set about rebuilding the city's finances.",
+      "zh": "新市長一上任，就立刻著手重整財政。"
+    },
+    "tags": ["work", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1699",
+    "zh": ["著色、上色", "染色"],
+    "ex": {
+      "ja": "このお菓子には、合成着色料が使われていない。",
+      "furigana": "このお{菓子|かし}には、{合成|ごうせい}{着色料|ちゃくしょくりょう}が{使|つか}われていない。",
+      "target": "着色",
+      "en": "No artificial coloring is used in these sweets.",
+      "zh": "這款點心沒有使用人工色素。"
+    },
+    "tags": ["food"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1700",
+    "zh": ["就座、入座"],
+    "ex": {
+      "ja": "まもなく開演いたしますので、ご着席ください。",
+      "furigana": "まもなく{開演|かいえん}いたしますので、ご{着席|ちゃくせき}ください。",
+      "target": "着席",
+      "en": "The performance will begin shortly, so please take your seats.",
+      "zh": "演出即將開始，請各位入座。"
+    },
+    "tags": ["daily", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1701",
+    "zh": ["著眼、注意", "關注"],
+    "ex": {
+      "ja": "研究チームは、海藻に含まれる成分に着目した。",
+      "furigana": "{研究|けんきゅう}チームは、{海藻|かいそう}に{含|ふく}まれる{成分|せいぶん}に{着目|ちゃくもく}した。",
+      "target": "着目した",
+      "en": "The research team focused on a compound found in seaweed.",
+      "zh": "研究團隊把焦點放在海藻所含的成分上。"
+    },
+    "tags": ["abstract", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1702",
+    "zh": ["著陸", "降落"],
+    "ex": {
+      "ja": "霧の影響で、飛行機は予定より三十分遅れて着陸した。",
+      "furigana": "{霧|きり}の{影響|えいきょう}で、{飛行機|ひこうき}は{予定|よてい}より{三十分|さんじゅっぷん}{遅|おく}れて{着陸|ちゃくりく}した。",
+      "target": "着陸した",
+      "en": "Because of the fog, the plane landed thirty minutes behind schedule.",
+      "zh": "受到霧的影響，飛機比預定晚了三十分鐘降落。"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1703",
+    "zh": ["開工、動工"],
+    "ex": {
+      "ja": "新しい図書館は、来年の春に着工する予定だ。",
+      "furigana": "{新|あたら}しい{図書館|としょかん}は、{来年|らいねん}の{春|はる}に{着工|ちゃっこう}する{予定|よてい}だ。",
+      "target": "着工する",
+      "en": "Construction on the new library is scheduled to begin next spring.",
+      "zh": "新圖書館預定明年春天動工。"
+    },
+    "tags": ["work", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1704",
+    "zh": ["（日式）起居室、客廳"],
+    "ex": {
+      "ja": "昔は、家族全員が茶の間に集まってテレビを見たものだ。",
+      "furigana": "{昔|むかし}は、{家族|かぞく}{全員|ぜんいん}が{茶|ちゃ}の{間|ま}に{集|あつ}まってテレビを{見|み}たものだ。",
+      "target": "茶の間",
+      "en": "In the old days, the whole family would gather in the living room to watch TV.",
+      "zh": "以前全家人常常聚在起居室一起看電視。"
+    },
+    "tags": ["home", "family"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1705",
+    "zh": ["茶道", "茶會"],
+    "ex": {
+      "ja": "茶の湯では、季節に合わせて道具や菓子を選ぶ。",
+      "furigana": "{茶|ちゃ}の{湯|ゆ}では、{季節|きせつ}に{合|あ}わせて{道具|どうぐ}や{菓子|かし}を{選|えら}ぶ。",
+      "target": "茶の湯",
+      "en": "In the tea ceremony, the utensils and sweets are chosen to suit the season.",
+      "zh": "在茶道中，會配合季節挑選茶具和點心。"
+    },
+    "tags": ["culture"],
+    "freq": 3,
+    "note": "The same thing as 茶道, which is the more common word today."
+  },
+  {
+    "id": "n1-v-1706",
+    "zh": ["捧、奉承", "嬌寵"],
+    "ex": {
+      "ja": "人気が出てちやほやされるうちに、彼はすっかり天狗になった。",
+      "furigana": "{人気|にんき}が{出|で}てちやほやされるうちに、{彼|かれ}はすっかり{天狗|てんぐ}になった。",
+      "target": "ちやほやされる",
+      "en": "As he became popular and everyone fawned over him, he grew completely conceited.",
+      "zh": "走紅後被大家捧著捧著，他就變得十分自大。"
+    },
+    "tags": ["people", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1707",
+    "zh": ["頻道", "管道"],
+    "ex": {
+      "ja": "夫はリモコンを握ったまま、次々とチャンネルを変えている。",
+      "furigana": "{夫|おっと}はリモコンを{握|にぎ}ったまま、{次々|つぎつぎ}とチャンネルを{変|か}えている。",
+      "target": "チャンネル",
+      "en": "My husband keeps flipping through the channels, remote held tight in his hand.",
+      "zh": "我老公手裡握著遙控器，一直轉台。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1708",
+    "zh": ["翻筋斗、空翻"],
+    "ex": {
+      "ja": "体操選手が、空中で見事な宙返りを決めた。",
+      "furigana": "{体操|たいそう}{選手|せんしゅ}が、{空中|くうちゅう}で{見事|みごと}な{宙返|ちゅうがえ}りを{決|き}めた。",
+      "target": "宙返り",
+      "en": "The gymnast nailed a perfect somersault in midair.",
+      "zh": "體操選手在空中完成了漂亮的空翻。"
+    },
+    "tags": ["hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1709",
+    "zh": ["轉播", "中繼、轉接"],
+    "ex": {
+      "ja": "決勝戦は、テレビで全国に生中継される。",
+      "furigana": "{決勝戦|けっしょうせん}は、テレビで{全国|ぜんこく}に{生中継|なまちゅうけい}される。",
+      "target": "中継",
+      "en": "The final will be broadcast live on TV nationwide.",
+      "zh": "冠軍賽將透過電視向全國現場直播。"
+    },
+    "tags": ["technology", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1710",
+    "zh": ["忠告、勸告"],
+    "ex": {
+      "ja": "友人の忠告を聞かずに投資して、大損してしまった。",
+      "furigana": "{友人|ゆうじん}の{忠告|ちゅうこく}を{聞|き}かずに{投資|とうし}して、{大損|おおぞん}してしまった。",
+      "target": "忠告",
+      "en": "I ignored my friend's advice, invested anyway, and lost a lot of money.",
+      "zh": "我沒聽朋友的勸告就去投資，結果虧了一大筆錢。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1711",
+    "zh": ["中傷、毀謗"],
+    "ex": {
+      "ja": "ネット上の心ない中傷に苦しむ人が増えている。",
+      "furigana": "ネット{上|じょう}の{心|こころ}ない{中傷|ちゅうしょう}に{苦|くる}しむ{人|ひと}が{増|ふ}えている。",
+      "target": "中傷",
+      "en": "More and more people are suffering from heartless slander online.",
+      "zh": "受網路上無情毀謗所苦的人越來越多。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1712",
+    "zh": ["中樞、中心"],
+    "ex": {
+      "ja": "東京には、政治と経済の中枢機能が集中している。",
+      "furigana": "{東京|とうきょう}には、{政治|せいじ}と{経済|けいざい}の{中枢|ちゅうすう}{機能|きのう}が{集中|しゅうちゅう}している。",
+      "target": "中枢",
+      "en": "The core political and economic functions of the country are concentrated in Tokyo.",
+      "zh": "政治和經濟的中樞功能都集中在東京。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1713",
+    "zh": ["抽籤", "抽獎"],
+    "ex": {
+      "ja": "応募者が多い場合は、抽選で当選者を決めます。",
+      "furigana": "{応募者|おうぼしゃ}が{多|おお}い{場合|ばあい}は、{抽選|ちゅうせん}で{当選者|とうせんしゃ}を{決|き}めます。",
+      "target": "抽選",
+      "en": "If there are many applicants, the winners will be decided by lottery.",
+      "zh": "報名人數眾多時，將以抽籤方式決定中選者。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1714",
+    "zh": ["中斷", "暫停"],
+    "ex": {
+      "ja": "雷のため、試合は一時中断された。",
+      "furigana": "{雷|かみなり}のため、{試合|しあい}は{一時|いちじ}{中断|ちゅうだん}された。",
+      "target": "中断された",
+      "en": "The game was temporarily suspended because of lightning.",
+      "zh": "因為打雷，比賽一度中斷。"
+    },
+    "tags": ["daily", "weather"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1715",
+    "zh": ["中毒", "成癮、上癮"],
+    "ex": {
+      "ja": "夏場は食中毒が起きやすいので、食品の管理に気をつけたい。",
+      "furigana": "{夏場|なつば}は{食中毒|しょくちゅうどく}が{起|お}きやすいので、{食品|しょくひん}の{管理|かんり}に{気|き}をつけたい。",
+      "target": "中毒",
+      "en": "Food poisoning is common in summer, so we should be careful about how we handle food.",
+      "zh": "夏天容易發生食物中毒，處理食品時要多加小心。"
+    },
+    "tags": ["health", "food"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1716",
+    "zh": ["山腰"],
+    "ex": {
+      "ja": "山の中腹にある温泉宿から、町が一望できる。",
+      "furigana": "{山|やま}の{中腹|ちゅうふく}にある{温泉宿|おんせんやど}から、{町|まち}が{一望|いちぼう}できる。",
+      "target": "中腹",
+      "en": "From the hot-spring inn halfway up the mountain, you can see the whole town.",
+      "zh": "從位於山腰的溫泉旅館，可以將整個城鎮盡收眼底。"
+    },
+    "tags": ["nature", "travel"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1717",
+    "zh": ["中立"],
+    "ex": {
+      "ja": "報道機関には、中立の立場から事実を伝えることが求められる。",
+      "furigana": "{報道|ほうどう}{機関|きかん}には、{中立|ちゅうりつ}の{立場|たちば}から{事実|じじつ}を{伝|つた}えることが{求|もと}められる。",
+      "target": "中立",
+      "en": "News organizations are expected to report the facts from a neutral standpoint.",
+      "zh": "新聞媒體必須站在中立的立場報導事實。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1718",
+    "zh": ["中和"],
+    "ex": {
+      "ja": "酸性の土に石灰をまくと、酸が中和される。",
+      "furigana": "{酸性|さんせい}の{土|つち}に{石灰|せっかい}をまくと、{酸|さん}が{中和|ちゅうわ}される。",
+      "target": "中和される",
+      "en": "Spreading lime on acidic soil neutralizes the acid.",
+      "zh": "在酸性土壤撒上石灰，就能中和酸性。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1719",
+    "zh": ["（接在人名後）…著、…所著"],
+    "ex": {
+      "ja": "レポートの参考文献に、田中一郎著『日本の森林』を挙げた。",
+      "furigana": "レポートの{参考|さんこう}{文献|ぶんけん}に、{田中|たなか}{一郎|いちろう}{著|ちょ}『{日本|にほん}の{森林|しんりん}』を{挙|あ}げた。",
+      "target": "著",
+      "en": "I listed 'Forests of Japan' by Ichiro Tanaka among the references in my report.",
+      "zh": "我在報告的參考文獻中列入了田中一郎所著的《日本的森林》。"
+    },
+    "tags": ["culture", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1720",
+    "zh": ["腸"],
+    "ex": {
+      "ja": "ヨーグルトには、腸の働きを整える効果があると言われる。",
+      "furigana": "ヨーグルトには、{腸|ちょう}の{働|はたら}きを{整|ととの}える{効果|こうか}があると{言|い}われる。",
+      "target": "腸",
+      "en": "Yogurt is said to help keep the intestines working well.",
+      "zh": "據說優格有調整腸道功能的效果。"
+    },
+    "tags": ["body", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1721",
+    "zh": ["蝴蝶"],
+    "ex": {
+      "ja": "春の花畑の上を、白い蝶がひらひらと舞っている。",
+      "furigana": "{春|はる}の{花畑|はなばたけ}の{上|うえ}を、{白|しろ}い{蝶|ちょう}がひらひらと{舞|ま}っている。",
+      "target": "蝶",
+      "en": "A white butterfly flutters above the spring flower field.",
+      "zh": "白色的蝴蝶在春天的花田上翩翩飛舞。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 2,
+    "note": "In everyday speech often ちょうちょ / ちょうちょう."
+  },
+  {
+    "id": "n1-v-1722",
+    "zh": ["（前綴）超、極度", "超越"],
+    "ex": {
+      "ja": "日本は、世界でも例のない超高齢社会を迎えている。",
+      "furigana": "{日本|にほん}は、{世界|せかい}でも{例|れい}のない{超|ちょう}{高齢|こうれい}{社会|しゃかい}を{迎|むか}えている。",
+      "target": "超",
+      "en": "Japan has become a super-aged society unlike any other in the world.",
+      "zh": "日本正面臨全球前所未有的超高齡社會。"
+    },
+    "tags": ["society", "describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1723",
+    "zh": ["簽字、簽署", "蓋章"],
+    "ex": {
+      "ja": "両国の首脳が、平和条約に調印した。",
+      "furigana": "{両国|りょうこく}の{首脳|しゅのう}が、{平和|へいわ}{条約|じょうやく}に{調印|ちょういん}した。",
+      "target": "調印した",
+      "en": "The leaders of the two countries signed the peace treaty.",
+      "zh": "兩國領袖簽署了和平條約。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1724",
+    "zh": ["聽覺"],
+    "ex": {
+      "ja": "犬は人間よりも聴覚がはるかに優れている。",
+      "furigana": "{犬|いぬ}は{人間|にんげん}よりも{聴覚|ちょうかく}がはるかに{優|すぐ}れている。",
+      "target": "聴覚",
+      "en": "Dogs have far better hearing than humans.",
+      "zh": "狗的聽覺遠比人類敏銳。"
+    },
+    "tags": ["body", "animals"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1725",
+    "zh": ["長官", "（政府機關的）首長"],
+    "ex": {
+      "ja": "警察庁長官が、記者会見で事件について説明した。",
+      "furigana": "{警察庁|けいさつちょう}{長官|ちょうかん}が、{記者|きしゃ}{会見|かいけん}で{事件|じけん}について{説明|せつめい}した。",
+      "target": "長官",
+      "en": "The head of the National Police Agency explained the case at a press conference.",
+      "zh": "警察廳長官在記者會上說明了這起案件。"
+    },
+    "tags": ["society", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1726",
+    "zh": ["聽講、聽課", "旁聽"],
+    "ex": {
+      "ja": "退職後、大学で歴史の講義を聴講している。",
+      "furigana": "{退職後|たいしょくご}、{大学|だいがく}で{歴史|れきし}の{講義|こうぎ}を{聴講|ちょうこう}している。",
+      "target": "聴講して",
+      "en": "Since retiring, I've been auditing history lectures at a university.",
+      "zh": "退休後，我在大學旁聽歷史課。"
+    },
+    "tags": ["school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1727",
+    "zh": ["徵收", "收取（費用）"],
+    "ex": {
+      "ja": "町内会費は、毎年四月にまとめて徴収されます。",
+      "furigana": "{町内会費|ちょうないかいひ}は、{毎年|まいとし}{四月|しがつ}にまとめて{徴収|ちょうしゅう}されます。",
+      "target": "徴収されます",
+      "en": "Neighborhood association fees are collected all at once every April.",
+      "zh": "社區自治會的會費每年四月一次收取。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1728",
+    "zh": ["聽診器"],
+    "ex": {
+      "ja": "医者は聴診器を胸に当てて、心臓の音を聞いた。",
+      "furigana": "{医者|いしゃ}は{聴診器|ちょうしんき}を{胸|むね}に{当|あ}てて、{心臓|しんぞう}の{音|おと}を{聞|き}いた。",
+      "target": "聴診器",
+      "en": "The doctor placed the stethoscope on my chest and listened to my heart.",
+      "zh": "醫生把聽診器貼在胸口，聽了心跳聲。"
+    },
+    "tags": ["health"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1729",
+    "zh": ["調停、調解", "仲裁"],
+    "ex": {
+      "ja": "離婚をめぐる話し合いがまとまらず、家庭裁判所に調停を申し立てた。",
+      "furigana": "{離婚|りこん}をめぐる{話|はな}し{合|あ}いがまとまらず、{家庭|かてい}{裁判所|さいばんしょ}に{調停|ちょうてい}を{申|もう}し{立|た}てた。",
+      "target": "調停",
+      "en": "Unable to agree on the terms of the divorce, they applied to the family court for mediation.",
+      "zh": "有關離婚的協商談不攏，於是向家事法院申請調解。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1730",
+    "zh": ["重複", "重疊"],
+    "ex": {
+      "ja": "名簿に同じ人の名前が重複して載っていた。",
+      "furigana": "{名簿|めいぼ}に{同|おな}じ{人|ひと}の{名前|なまえ}が{重複|ちょうふく}して{載|の}っていた。",
+      "target": "重複して",
+      "en": "The same person's name appeared twice on the list.",
+      "zh": "名冊上重複登記了同一個人的名字。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Same word as 重複 じゅうふく (n1-v-1996): ちょうふく is the traditional reading, じゅうふく is now just as common. The hint's 'restoration' does not belong to this word."
+  },
+  {
+    "id": "n1-v-1731",
+    "zh": ["長篇（作品）", "長篇小說"],
+    "ex": {
+      "ja": "その作家は、十年をかけて三千ページの長編小説を書き上げた。",
+      "furigana": "その{作家|さっか}は、{十年|じゅうねん}をかけて{三千|さんぜん}ページの{長編|ちょうへん}{小説|しょうせつ}を{書|か}き{上|あ}げた。",
+      "target": "長編",
+      "en": "The writer spent ten years finishing a three-thousand-page novel.",
+      "zh": "那位作家花了十年，寫完一部三千頁的長篇小說。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1732",
+    "zh": ["方便、好用", "珍視、愛用"],
+    "ex": {
+      "ja": "この小さな鍋は、一人分の料理を作るのに重宝している。",
+      "furigana": "この{小|ちい}さな{鍋|なべ}は、{一人分|ひとりぶん}の{料理|りょうり}を{作|つく}るのに{重宝|ちょうほう}している。",
+      "target": "重宝して",
+      "en": "This small pot comes in really handy for cooking for one.",
+      "zh": "這個小鍋子用來煮一人份的料理非常方便。"
+    },
+    "tags": ["daily", "home"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1733",
+    "zh": ["烹調、烹飪", "料理（食材）"],
+    "ex": {
+      "ja": "この魚は、調理する前に内臓を取り除いてください。",
+      "furigana": "この{魚|さかな}は、{調理|ちょうり}する{前|まえ}に{内臓|ないぞう}を{取|と}り{除|のぞ}いてください。",
+      "target": "調理する",
+      "en": "Please remove the guts from this fish before cooking it.",
+      "zh": "這條魚在烹調前請先去除內臟。"
+    },
+    "tags": ["food"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1734",
+    "zh": ["調和、和諧", "協調"],
+    "ex": {
+      "ja": "この建物は、周りの自然と見事に調和している。",
+      "furigana": "この{建物|たてもの}は、{周|まわ}りの{自然|しぜん}と{見事|みごと}に{調和|ちょうわ}している。",
+      "target": "調和して",
+      "en": "This building blends beautifully with the surrounding nature.",
+      "zh": "這棟建築和周圍的自然景觀非常協調。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1735",
+    "zh": ["時常、常常", "不時"],
+    "ex": {
+      "ja": "近所に住む姉が、ちょくちょく子どもを連れて遊びに来る。",
+      "furigana": "{近所|きんじょ}に{住|す}む{姉|あね}が、ちょくちょく{子|こ}どもを{連|つ}れて{遊|あそ}びに{来|く}る。",
+      "target": "ちょくちょく",
+      "en": "My older sister, who lives nearby, often drops by with her kids.",
+      "zh": "住在附近的姊姊常常帶著孩子來玩。"
+    },
+    "tags": ["time", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1736",
+    "zh": ["面臨、面對"],
+    "ex": {
+      "ja": "多くの地方都市が、人口減少という問題に直面している。",
+      "furigana": "{多|おお}くの{地方|ちほう}{都市|とし}が、{人口|じんこう}{減少|げんしょう}という{問題|もんだい}に{直面|ちょくめん}している。",
+      "target": "直面して",
+      "en": "Many regional cities are facing the problem of a shrinking population.",
+      "zh": "許多地方城市正面臨人口減少的問題。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1,
+    "note": "Listed as a noun only; it is mostly used as a する verb (問題に直面する)."
+  },
+  {
+    "id": "n1-v-1737",
+    "zh": ["著作", "所寫的書"],
+    "ex": {
+      "ja": "その学者は、生涯で五十冊以上の著書を残した。",
+      "furigana": "その{学者|がくしゃ}は、{生涯|しょうがい}で{五十冊|ごじゅっさつ}{以上|いじょう}の{著書|ちょしょ}を{残|のこ}した。",
+      "target": "著書",
+      "en": "That scholar left behind more than fifty books over his lifetime.",
+      "zh": "那位學者一生留下了五十多本著作。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1738",
+    "zh": ["儲蓄", "存款"],
+    "ex": {
+      "ja": "老後に備えて、収入の一部を貯蓄に回している。",
+      "furigana": "{老後|ろうご}に{備|そな}えて、{収入|しゅうにゅう}の{一部|いちぶ}を{貯蓄|ちょちく}に{回|まわ}している。",
+      "target": "貯蓄",
+      "en": "I put part of my income into savings to prepare for retirement.",
+      "zh": "為了養老，我把部分收入存起來。"
+    },
+    "tags": ["daily", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1739",
+    "zh": ["直覺", "憑直覺感到"],
+    "ex": {
+      "ja": "初めて会ったとき、この人とならうまくやれると直感した。",
+      "furigana": "{初|はじ}めて{会|あ}ったとき、この{人|ひと}とならうまくやれると{直感|ちょっかん}した。",
+      "target": "直感した",
+      "en": "When I first met this person, I knew instinctively that we would get along.",
+      "zh": "第一次見面時，我就直覺跟這個人一定合得來。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1740",
+    "zh": ["著名、知名"],
+    "ex": {
+      "ja": "式典には、各界の著名な人々が招かれた。",
+      "furigana": "{式典|しきてん}には、{各界|かっかい}の{著名|ちょめい}な{人々|ひとびと}が{招|まね}かれた。",
+      "target": "著名な",
+      "en": "Prominent figures from all walks of life were invited to the ceremony.",
+      "zh": "典禮邀請了各界知名人士。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 1
+  }
+]
