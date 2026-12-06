@@ -1,0 +1,991 @@
+[
+  {
+    "id": "n2-v-1681",
+    "zh": [
+      "呼喚",
+      "打招呼",
+      "呼籲"
+    ],
+    "ex": {
+      "ja": "市は、ごみを減らすよう住民に呼び掛けている。",
+      "furigana": "{市|し}は、ごみを{減|へ}らすよう{住民|じゅうみん}に{呼|よ}び{掛|か}けている。",
+      "target": "呼び掛けている",
+      "en": "The city is calling on residents to cut down on garbage.",
+      "zh": "市政府正在呼籲居民減少垃圾。"
+    },
+    "tags": [
+      "society",
+      "communication"
+    ],
+    "freq": 2,
+    "note": "Also written 呼びかける. Noun: 呼び掛け (an appeal)."
+  },
+  {
+    "id": "n2-v-1682",
+    "zh": [
+      "叫出來",
+      "傳喚",
+      "（打電話）叫"
+    ],
+    "ex": {
+      "ja": "仕事でミスをして、部長に呼び出された。",
+      "furigana": "{仕事|しごと}でミスをして、{部長|ぶちょう}に{呼|よ}び{出|だ}された。",
+      "target": "呼び出された",
+      "en": "I made a mistake at work and got called in by the department manager.",
+      "zh": "我工作出了差錯，被部長叫了過去。"
+    },
+    "tags": [
+      "work",
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1683",
+    "zh": [
+      "復活",
+      "甦醒",
+      "（記憶等）重新浮現"
+    ],
+    "ex": {
+      "ja": "古い写真を見ていると、子どものころの記憶が蘇ってきた。",
+      "furigana": "{古|ふる}い{写真|しゃしん}を{見|み}ていると、{子|こ}どものころの{記憶|きおく}が{蘇|よみがえ}ってきた。",
+      "target": "蘇って",
+      "en": "As I looked at old photos, memories of my childhood came back to me.",
+      "zh": "看著舊照片，兒時的回憶又浮現了出來。"
+    },
+    "tags": [
+      "feelings",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Also written 甦る or よみがえる."
+  },
+  {
+    "id": "n2-v-1684",
+    "zh": [
+      "來日本",
+      "訪日"
+    ],
+    "ex": {
+      "ja": "人気の歌手が、来月コンサートのために来日する。",
+      "furigana": "{人気|にんき}の{歌手|かしゅ}が、{来月|らいげつ}コンサートのために{来日|らいにち}する。",
+      "target": "来日する",
+      "en": "A popular singer is coming to Japan next month for a concert.",
+      "zh": "知名歌手下個月將為了開演唱會來日本。"
+    },
+    "tags": [
+      "travel",
+      "society"
+    ],
+    "freq": 2,
+    "note": "False friend for Chinese speakers: Chinese 來日 means 'the days to come'."
+  },
+  {
+    "id": "n2-v-1685",
+    "zh": [
+      "（考試）不及格",
+      "留級"
+    ],
+    "ex": {
+      "ja": "出席日数が足りないと、落第することもある。",
+      "furigana": "{出席|しゅっせき}{日数|にっすう}が{足|た}りないと、{落第|らくだい}することもある。",
+      "target": "落第する",
+      "en": "If you don't attend enough days, you may be held back a year.",
+      "zh": "出席天數不夠的話，也有可能留級。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1686",
+    "zh": [
+      "尖峰時段",
+      "上下班尖峰時間"
+    ],
+    "ex": {
+      "ja": "ラッシュアワーを避けて、毎朝一時間早く家を出ている。",
+      "furigana": "ラッシュアワーを{避|さ}けて、{毎朝|まいあさ}{一時間|いちじかん}{早|はや}く{家|いえ}を{出|で}ている。",
+      "target": "ラッシュアワー",
+      "en": "To avoid rush hour, I leave home an hour early every morning.",
+      "zh": "為了避開尖峰時段，我每天早上提早一小時出門。"
+    },
+    "tags": [
+      "transport",
+      "time"
+    ],
+    "freq": 2,
+    "note": "Often shortened to ラッシュ (朝のラッシュ)."
+  },
+  {
+    "id": "n2-v-1687",
+    "zh": [
+      "欄位",
+      "（報紙的）欄、專欄"
+    ],
+    "ex": {
+      "ja": "書類のこの欄には、何も記入しないでください。",
+      "furigana": "{書類|しょるい}のこの{欄|らん}には、{何|なに}も{記入|きにゅう}しないでください。",
+      "target": "欄",
+      "en": "Please don't write anything in this box on the form.",
+      "zh": "文件上的這一欄請不要填寫任何內容。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2,
+    "note": "As a suffix: 投書欄 (letters column), 備考欄 (remarks box)."
+  },
+  {
+    "id": "n2-v-1688",
+    "zh": [
+      "午餐",
+      "午間套餐"
+    ],
+    "ex": {
+      "ja": "この店のランチは、サラダとコーヒーが付いて千円だ。",
+      "furigana": "この{店|みせ}のランチは、サラダとコーヒーが{付|つ}いて{千円|せんえん}だ。",
+      "target": "ランチ",
+      "en": "The lunch set at this restaurant comes with salad and coffee for 1,000 yen.",
+      "zh": "這家店的午間套餐附沙拉和咖啡，只要一千日圓。"
+    },
+    "tags": [
+      "food"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1689",
+    "zh": [
+      "跑步",
+      "（運動用）背心"
+    ],
+    "ex": {
+      "ja": "健康のために、毎朝三十分ランニングをしている。",
+      "furigana": "{健康|けんこう}のために、{毎朝|まいあさ}{三十分|さんじゅっぷん}ランニングをしている。",
+      "target": "ランニング",
+      "en": "I go running for thirty minutes every morning for my health.",
+      "zh": "為了健康，我每天早上跑步三十分鐘。"
+    },
+    "tags": [
+      "hobbies",
+      "health"
+    ],
+    "freq": 2,
+    "en": [
+      "running",
+      "jogging",
+      "tank top, sleeveless undershirt"
+    ],
+    "note": "The imported glosses only give the 'tank top' sense (short for ランニングシャツ); the hint and everyday use are 'running' (毎朝ランニングする, ランニングシューズ)."
+  },
+  {
+    "id": "n2-v-1690",
+    "zh": [
+      "粗暴",
+      "粗魯",
+      "蠻橫"
+    ],
+    "ex": {
+      "ja": "壊れやすい物が入っているので、乱暴に扱わないでください。",
+      "furigana": "{壊|こわ}れやすい{物|もの}が{入|はい}っているので、{乱暴|らんぼう}に{扱|あつか}わないでください。",
+      "target": "乱暴に",
+      "en": "There are fragile items inside, so please don't handle it roughly.",
+      "zh": "裡面裝有易碎物品，搬運時請不要太粗魯。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also 乱暴な言葉 (rough language) and violence: 乱暴する."
+  },
+  {
+    "id": "n2-v-1691",
+    "zh": [
+      "自然科",
+      "理科"
+    ],
+    "ex": {
+      "ja": "子どものころから理科が好きで、実験の時間が楽しみだった。",
+      "furigana": "{子|こ}どものころから{理科|りか}が{好|す}きで、{実験|じっけん}の{時間|じかん}が{楽|たの}しみだった。",
+      "target": "理科",
+      "en": "I've liked science since I was a kid, and I always looked forward to doing experiments.",
+      "zh": "我從小就喜歡自然科，總是很期待上實驗課。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 2,
+    "en": [
+      "science (school subject)",
+      "natural sciences"
+    ],
+    "note": "The imported gloss lists mathematics, engineering and medicine; in everyday use 理科 is the school subject (physics, chemistry, biology, earth science) and the 'science' side as opposed to 文科."
+  },
+  {
+    "id": "n2-v-1692",
+    "zh": [
+      "利害",
+      "利益",
+      "得失"
+    ],
+    "ex": {
+      "ja": "各国の利害が対立して、話し合いはまとまらなかった。",
+      "furigana": "{各国|かっこく}の{利害|りがい}が{対立|たいりつ}して、{話|はな}し{合|あ}いはまとまらなかった。",
+      "target": "利害",
+      "en": "The interests of the countries clashed, and the talks failed to reach an agreement.",
+      "zh": "各國利害衝突，會談沒能達成共識。"
+    },
+    "tags": [
+      "society",
+      "abstract"
+    ],
+    "freq": 3,
+    "note": "Common: 利害関係 (conflict of interest / stake)."
+  },
+  {
+    "id": "n2-v-1693",
+    "zh": [
+      "節奏",
+      "規律"
+    ],
+    "ex": {
+      "ja": "夜ふかしが続いて、生活のリズムが崩れてしまった。",
+      "furigana": "{夜|よ}ふかしが{続|つづ}いて、{生活|せいかつ}のリズムが{崩|くず}れてしまった。",
+      "target": "リズム",
+      "en": "I kept staying up late, and my daily rhythm got thrown off.",
+      "zh": "一直熬夜，結果生活作息都亂了。"
+    },
+    "tags": [
+      "daily",
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1694",
+    "zh": [
+      "公升"
+    ],
+    "ex": {
+      "ja": "暑い日は、一日に2リットル以上の水を飲むようにしている。",
+      "furigana": "{暑|あつ}い{日|ひ}は、{一日|いちにち}に2リットル{以上|いじょう}の{水|みず}を{飲|の}むようにしている。",
+      "target": "リットル",
+      "en": "On hot days, I make a point of drinking over two liters of water.",
+      "zh": "天氣熱的時候，我會盡量一天喝兩公升以上的水。"
+    },
+    "tags": [
+      "numbers"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1695",
+    "zh": [
+      "報導",
+      "報告"
+    ],
+    "ex": {
+      "ja": "現地の記者が、台風の被害の様子をリポートした。",
+      "furigana": "{現地|げんち}の{記者|きしゃ}が、{台風|たいふう}の{被害|ひがい}の{様子|ようす}をリポートした。",
+      "target": "リポートした",
+      "en": "A reporter on the scene reported on the typhoon damage.",
+      "zh": "當地記者報導了颱風造成的災情。"
+    },
+    "tags": [
+      "communication",
+      "society"
+    ],
+    "freq": 3,
+    "note": "Variant of レポート (N4 n4-v-0079). リポート is usual for news reports on TV or radio (リポーター); a school or work paper is normally レポート."
+  },
+  {
+    "id": "n2-v-1696",
+    "zh": [
+      "緞帶",
+      "絲帶"
+    ],
+    "ex": {
+      "ja": "プレゼントの箱に、赤いリボンをかけてもらった。",
+      "furigana": "プレゼントの{箱|はこ}に、{赤|あか}いリボンをかけてもらった。",
+      "target": "リボン",
+      "en": "I had the gift box tied with a red ribbon.",
+      "zh": "我請店家在禮物盒上綁了紅色緞帶。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1697",
+    "zh": [
+      "省略",
+      "簡稱",
+      "縮寫"
+    ],
+    "ex": {
+      "ja": "時間がないので、細かい説明は略します。",
+      "furigana": "{時間|じかん}がないので、{細|こま}かい{説明|せつめい}は{略|りゃく}します。",
+      "target": "略します",
+      "en": "We're short on time, so I'll skip the detailed explanation.",
+      "zh": "因為時間不夠，詳細的說明就省略了。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2,
+    "note": "Also 'to abbreviate': パーソナルコンピューターを略してパソコン. Same meaning as 略する."
+  },
+  {
+    "id": "n2-v-1698",
+    "zh": [
+      "流域"
+    ],
+    "ex": {
+      "ja": "この川の流域では、昔から米作りが盛んに行われてきた。",
+      "furigana": "この{川|かわ}の{流域|りゅういき}では、{昔|むかし}から{米|こめ}{作|づく}りが{盛|さか}んに{行|おこな}われてきた。",
+      "target": "流域",
+      "en": "Rice farming has flourished in this river basin since long ago.",
+      "zh": "這條河的流域自古以來稻作就很興盛。"
+    },
+    "tags": [
+      "nature",
+      "society"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1699",
+    "zh": [
+      "（接頭詞）兩…、雙…"
+    ],
+    "ex": {
+      "ja": "両社の代表が集まり、新しい計画について話し合った。",
+      "furigana": "{両|りょう}{社|しゃ}の{代表|だいひょう}が{集|あつ}まり、{新|あたら}しい{計画|けいかく}について{話|はな}し{合|あ}った。",
+      "target": "両",
+      "en": "Representatives of both companies met to discuss the new plan.",
+      "zh": "兩家公司的代表齊聚一堂，討論了新的計畫。"
+    },
+    "tags": [
+      "numbers",
+      "basic"
+    ],
+    "freq": 2,
+    "note": "Common: 両手, 両親, 両国, 両者, 両方."
+  },
+  {
+    "id": "n2-v-1700",
+    "zh": [
+      "兩側",
+      "兩邊"
+    ],
+    "ex": {
+      "ja": "道の両側に、桜の木がずっと並んでいる。",
+      "furigana": "{道|みち}の{両側|りょうがわ}に、{桜|さくら}の{木|き}がずっと{並|なら}んでいる。",
+      "target": "両側",
+      "en": "Cherry trees line both sides of the road all the way along.",
+      "zh": "道路兩側種了一整排櫻花樹。"
+    },
+    "tags": [
+      "position"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1701",
+    "zh": [
+      "漁夫",
+      "漁民"
+    ],
+    "ex": {
+      "ja": "祖父は、この町で五十年間漁師として働いてきた。",
+      "furigana": "{祖父|そふ}は、この{町|まち}で{五十年間|ごじゅうねんかん}{漁師|りょうし}として{働|はたら}いてきた。",
+      "target": "漁師",
+      "en": "My grandfather has worked as a fisherman in this town for fifty years.",
+      "zh": "爺爺在這個小鎮當了五十年的漁夫。"
+    },
+    "tags": [
+      "work",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1702",
+    "zh": [
+      "領事"
+    ],
+    "ex": {
+      "ja": "旅行中にパスポートをなくし、領事館に相談に行った。",
+      "furigana": "{旅行中|りょこうちゅう}にパスポートをなくし、{領事館|りょうじかん}に{相談|そうだん}に{行|い}った。",
+      "target": "領事",
+      "en": "I lost my passport while traveling and went to the consulate for help.",
+      "zh": "我在旅行途中弄丟了護照，於是去領事館求助。"
+    },
+    "tags": [
+      "society",
+      "travel"
+    ],
+    "freq": 3,
+    "note": "Mostly met in 領事館 (consulate) and 総領事 (consul general)."
+  },
+  {
+    "id": "n2-v-1703",
+    "zh": [
+      "收到（款項）",
+      "收款"
+    ],
+    "ex": {
+      "ja": "タクシーに乗ったら、必ず領収書をもらってください。",
+      "furigana": "タクシーに{乗|の}ったら、{必|かなら}ず{領収書|りょうしゅうしょ}をもらってください。",
+      "target": "領収",
+      "en": "When you take a taxi, be sure to get a receipt.",
+      "zh": "搭計程車時，請務必索取收據。"
+    },
+    "tags": [
+      "shopping",
+      "work"
+    ],
+    "freq": 2,
+    "note": "Almost always met in 領収書 (receipt) and 領収証."
+  },
+  {
+    "id": "n2-v-1704",
+    "zh": [
+      "臨時",
+      "特別",
+      "暫時"
+    ],
+    "ex": {
+      "ja": "年末の忙しい時期だけ、臨時のアルバイトを雇っている。",
+      "furigana": "{年末|ねんまつ}の{忙|いそが}しい{時期|じき}だけ、{臨時|りんじ}のアルバイトを{雇|やと}っている。",
+      "target": "臨時",
+      "en": "We hire temporary part-timers only during the busy year-end period.",
+      "zh": "我們只在年底忙碌的時期雇用臨時工讀生。"
+    },
+    "tags": [
+      "work",
+      "time"
+    ],
+    "freq": 2,
+    "note": "Also 臨時休業 (closed today), 臨時列車 (extra train), 臨時ニュース."
+  },
+  {
+    "id": "n2-v-1705",
+    "zh": [
+      "看家",
+      "看家的人"
+    ],
+    "ex": {
+      "ja": "両親が出かけている間、一人で留守番をした。",
+      "furigana": "{両親|りょうしん}が{出|で}かけている{間|あいだ}、{一人|ひとり}で{留守番|るすばん}をした。",
+      "target": "留守番",
+      "en": "I stayed home alone and looked after the house while my parents were out.",
+      "zh": "爸媽出門的時候，我一個人看家。"
+    },
+    "tags": [
+      "home",
+      "family"
+    ],
+    "freq": 2,
+    "note": "留守番電話 = answering machine / voicemail."
+  },
+  {
+    "id": "n2-v-1706",
+    "zh": [
+      "零分"
+    ],
+    "ex": {
+      "ja": "名前を書き忘れて、テストが零点になってしまった。",
+      "furigana": "{名前|なまえ}を{書|か}き{忘|わす}れて、テストが{零点|れいてん}になってしまった。",
+      "target": "零点",
+      "en": "I forgot to write my name, so I got a zero on the test.",
+      "zh": "我忘了寫名字，結果考試變成零分。"
+    },
+    "tags": [
+      "school",
+      "numbers"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1707",
+    "zh": [
+      "冷凍"
+    ],
+    "ex": {
+      "ja": "作りすぎたカレーは、冷凍しておけば一か月はもつ。",
+      "furigana": "{作|つく}りすぎたカレーは、{冷凍|れいとう}しておけば{一|いっ}か{月|げつ}はもつ。",
+      "target": "冷凍して",
+      "en": "If you freeze leftover curry, it'll keep for a month.",
+      "zh": "煮太多的咖哩只要冷凍起來，可以放上一個月。"
+    },
+    "tags": [
+      "food",
+      "home"
+    ],
+    "freq": 1,
+    "note": "Common: 冷凍食品 (frozen food), 冷凍庫 (freezer)."
+  },
+  {
+    "id": "n2-v-1708",
+    "zh": [
+      "雨衣"
+    ],
+    "ex": {
+      "ja": "雨の日に自転車に乗るときは、レインコートを着ている。",
+      "furigana": "{雨|あめ}の{日|ひ}に{自転車|じてんしゃ}に{乗|の}るときは、レインコートを{着|き}ている。",
+      "target": "レインコート",
+      "en": "When I ride my bike on rainy days, I wear a raincoat.",
+      "zh": "下雨天騎腳踏車時，我都會穿雨衣。"
+    },
+    "tags": [
+      "clothing",
+      "weather"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1709",
+    "zh": [
+      "休閒娛樂",
+      "團康活動"
+    ],
+    "ex": {
+      "ja": "社員旅行では、夜にみんなでレクリエーションを楽しんだ。",
+      "furigana": "{社員|しゃいん}{旅行|りょこう}では、{夜|よる}にみんなでレクリエーションを{楽|たの}しんだ。",
+      "target": "レクリエーション",
+      "en": "On the company trip, we all enjoyed some group activities in the evening.",
+      "zh": "員工旅遊時，大家晚上一起玩了團康活動。"
+    },
+    "tags": [
+      "hobbies"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1710",
+    "zh": [
+      "休閒",
+      "休閒活動"
+    ],
+    "ex": {
+      "ja": "連休には、海や山へレジャーに出かける人が多い。",
+      "furigana": "{連休|れんきゅう}には、{海|うみ}や{山|やま}へレジャーに{出|で}かける{人|ひと}が{多|おお}い。",
+      "target": "レジャー",
+      "en": "During long holidays, many people head to the sea or the mountains for some fun.",
+      "zh": "連假期間，很多人會去海邊或山上遊玩。"
+    },
+    "tags": [
+      "hobbies",
+      "travel"
+    ],
+    "freq": 2,
+    "note": "Means leisure activities and outings (レジャー施設, レジャーシート), not free time in general."
+  },
+  {
+    "id": "n2-v-1711",
+    "zh": [
+      "列島",
+      "群島"
+    ],
+    "ex": {
+      "ja": "週末にかけて、日本列島の広い範囲で雨が降るでしょう。",
+      "furigana": "{週末|しゅうまつ}にかけて、{日本|にほん}{列島|れっとう}の{広|ひろ}い{範囲|はんい}で{雨|あめ}が{降|ふ}るでしょう。",
+      "target": "列島",
+      "en": "Rain is expected over a wide area of the Japanese archipelago through the weekend.",
+      "zh": "預計到週末，日本列島將有大範圍地區降雨。"
+    },
+    "tags": [
+      "nature",
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1712",
+    "zh": [
+      "磚",
+      "紅磚"
+    ],
+    "ex": {
+      "ja": "駅前に、百年前に建てられたれんがの建物が残っている。",
+      "furigana": "{駅前|えきまえ}に、{百年|ひゃくねん}{前|まえ}に{建|た}てられたれんがの{建物|たてもの}が{残|のこ}っている。",
+      "target": "れんが",
+      "en": "A brick building put up a hundred years ago still stands in front of the station.",
+      "zh": "車站前還保留著一棟百年前蓋的紅磚建築。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 3,
+    "note": "Also written 煉瓦; often レンガ in katakana."
+  },
+  {
+    "id": "n2-v-1713",
+    "zh": [
+      "聯合",
+      "聯盟"
+    ],
+    "ex": {
+      "ja": "地元の商店が連合して、新しいイベントを計画した。",
+      "furigana": "{地元|じもと}の{商店|しょうてん}が{連合|れんごう}して、{新|あたら}しいイベントを{計画|けいかく}した。",
+      "target": "連合して",
+      "en": "Local shops joined together to plan a new event.",
+      "zh": "當地商家聯合起來，策劃了一場新活動。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 3,
+    "note": "Also in names: 国際連合 (the United Nations)."
+  },
+  {
+    "id": "n2-v-1714",
+    "zh": [
+      "鏡片",
+      "鏡頭"
+    ],
+    "ex": {
+      "ja": "めがねのレンズが汚れていて、よく見えない。",
+      "furigana": "めがねのレンズが{汚|よご}れていて、よく{見|み}えない。",
+      "target": "レンズ",
+      "en": "My glasses are dirty, so I can't see well.",
+      "zh": "眼鏡的鏡片髒了，看不太清楚。"
+    },
+    "tags": [
+      "daily",
+      "technology"
+    ],
+    "freq": 2,
+    "note": "Also カメラのレンズ (camera lens), コンタクトレンズ."
+  },
+  {
+    "id": "n2-v-1715",
+    "zh": [
+      "羅馬字",
+      "羅馬拼音"
+    ],
+    "ex": {
+      "ja": "パスポートの名前は、ローマ字で書かれている。",
+      "furigana": "パスポートの{名前|なまえ}は、ローマ{字|じ}で{書|か}かれている。",
+      "target": "ローマ字",
+      "en": "The name in a passport is written in roman letters.",
+      "zh": "護照上的名字是用羅馬拼音寫的。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1716",
+    "zh": [
+      "蠟燭"
+    ],
+    "ex": {
+      "ja": "誕生日のケーキに、ろうそくを三十本立てた。",
+      "furigana": "{誕生日|たんじょうび}のケーキに、ろうそくを{三十本|さんじゅっぽん}{立|た}てた。",
+      "target": "ろうそく",
+      "en": "We put thirty candles on the birthday cake.",
+      "zh": "我們在生日蛋糕上插了三十根蠟燭。"
+    },
+    "tags": [
+      "daily",
+      "home"
+    ],
+    "freq": 2,
+    "note": "Also written 蝋燭."
+  },
+  {
+    "id": "n2-v-1717",
+    "zh": [
+      "錄音"
+    ],
+    "ex": {
+      "ja": "後で聞き直せるように、講義を録音した。",
+      "furigana": "{後|あと}で{聞|き}き{直|なお}せるように、{講義|こうぎ}を{録音|ろくおん}した。",
+      "target": "録音した",
+      "en": "I recorded the lecture so that I could listen to it again later.",
+      "zh": "為了之後可以再聽一次，我把課堂內容錄了下來。"
+    },
+    "tags": [
+      "technology",
+      "school"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1718",
+    "zh": [
+      "置物櫃",
+      "寄物櫃"
+    ],
+    "ex": {
+      "ja": "大きな荷物を駅のロッカーに預けてから、観光に出かけた。",
+      "furigana": "{大|おお}きな{荷物|にもつ}を{駅|えき}のロッカーに{預|あず}けてから、{観光|かんこう}に{出|で}かけた。",
+      "target": "ロッカー",
+      "en": "I left my big bag in a locker at the station and then went sightseeing.",
+      "zh": "我把大件行李寄放在車站的寄物櫃，然後出門觀光。"
+    },
+    "tags": [
+      "travel",
+      "places"
+    ],
+    "freq": 2,
+    "note": "Station lockers are コインロッカー."
+  },
+  {
+    "id": "n2-v-1719",
+    "zh": [
+      "大廳"
+    ],
+    "ex": {
+      "ja": "明日の朝八時に、ホテルのロビーに集合してください。",
+      "furigana": "{明日|あした}の{朝|あさ}{八時|はちじ}に、ホテルのロビーに{集合|しゅうごう}してください。",
+      "target": "ロビー",
+      "en": "Please meet in the hotel lobby at eight tomorrow morning.",
+      "zh": "明天早上八點請在飯店大廳集合。"
+    },
+    "tags": [
+      "travel",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1720",
+    "zh": [
+      "論述",
+      "討論",
+      "議論"
+    ],
+    "ex": {
+      "ja": "この問題は、費用の面だけから論ずることはできない。",
+      "furigana": "この{問題|もんだい}は、{費用|ひよう}の{面|めん}だけから{論|ろん}ずることはできない。",
+      "target": "論ずる",
+      "en": "This issue can't be discussed in terms of cost alone.",
+      "zh": "這個問題不能只從費用的角度來討論。"
+    },
+    "tags": [
+      "communication",
+      "abstract"
+    ],
+    "freq": 3,
+    "note": "Formal; 論じる is the more common everyday form (論じた, 論じている)."
+  },
+  {
+    "id": "n2-v-1721",
+    "zh": [
+      "（接頭詞）日式…、日本…"
+    ],
+    "ex": {
+      "ja": "旅館では、和室に布団を敷いて寝た。",
+      "furigana": "{旅館|りょかん}では、{和|わ}{室|しつ}に{布団|ふとん}を{敷|し}いて{寝|ね}た。",
+      "target": "和",
+      "en": "At the inn, we slept on futons laid out in a Japanese-style room.",
+      "zh": "在日式旅館，我們在和室裡鋪了被褥睡覺。"
+    },
+    "tags": [
+      "culture",
+      "home"
+    ],
+    "freq": 2,
+    "note": "Common: 和食, 和室, 和服, 和菓子, 和風. Opposite prefix: 洋〜."
+  },
+  {
+    "id": "n2-v-1722",
+    "zh": [
+      "日英",
+      "日英辭典"
+    ],
+    "ex": {
+      "ja": "英語でメールを書くときは、いつも和英辞典を使っている。",
+      "furigana": "{英語|えいご}でメールを{書|か}くときは、いつも{和英|わえい}{辞典|じてん}を{使|つか}っている。",
+      "target": "和英",
+      "en": "When I write emails in English, I always use a Japanese-English dictionary.",
+      "zh": "用英文寫電子郵件時，我總是會用日英辭典。"
+    },
+    "tags": [
+      "communication",
+      "school"
+    ],
+    "freq": 3,
+    "note": "Opposite: 英和 (English-Japanese)."
+  },
+  {
+    "id": "n2-v-1723",
+    "zh": [
+      "我的",
+      "我們的"
+    ],
+    "ex": {
+      "ja": "我が社の新製品が、ついに来月発売される。",
+      "furigana": "{我|わ}が{社|しゃ}の{新製品|しんせいひん}が、ついに{来月|らいげつ}{発売|はつばい}される。",
+      "target": "我が",
+      "en": "Our company's new product finally goes on sale next month.",
+      "zh": "本公司的新產品終於要在下個月上市了。"
+    },
+    "tags": [
+      "work",
+      "basic"
+    ],
+    "freq": 2,
+    "note": "Formal or set phrases: 我が社, 我が家, 我が国. Also written わが."
+  },
+  {
+    "id": "n2-v-1724",
+    "zh": [
+      "年輕",
+      "朝氣蓬勃",
+      "顯得年輕"
+    ],
+    "ex": {
+      "ja": "部長は、六十歳とは思えないほど若々しい。",
+      "furigana": "{部長|ぶちょう}は、{六十歳|ろくじゅっさい}とは{思|おも}えないほど{若々|わかわか}しい。",
+      "target": "若々しい",
+      "en": "Our department head looks so youthful you'd never guess he's sixty.",
+      "zh": "部長看起來很年輕，完全不像六十歲的人。"
+    },
+    "tags": [
+      "describing",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1725",
+    "zh": [
+      "道歉",
+      "賠罪"
+    ],
+    "ex": {
+      "ja": "社長は記者たちの前で、事故について深く詫びた。",
+      "furigana": "{社長|しゃちょう}は{記者|きしゃ}たちの{前|まえ}で、{事故|じこ}について{深|ふか}く{詫|わ}びた。",
+      "target": "詫びた",
+      "en": "In front of the reporters, the company president deeply apologized for the accident.",
+      "zh": "總經理在記者面前為這起事故深表歉意。"
+    },
+    "tags": [
+      "communication",
+      "society"
+    ],
+    "freq": 2,
+    "note": "More formal than 謝る. Also お詫び (an apology): お詫び申し上げます."
+  },
+  {
+    "id": "n2-v-1726",
+    "zh": [
+      "和服"
+    ],
+    "ex": {
+      "ja": "祖母は、お正月になると必ず和服を着る。",
+      "furigana": "{祖母|そぼ}は、お{正月|しょうがつ}になると{必|かなら}ず{和服|わふく}を{着|き}る。",
+      "target": "和服",
+      "en": "My grandmother always wears a kimono at New Year's.",
+      "zh": "每到過年，奶奶一定會穿和服。"
+    },
+    "tags": [
+      "clothing",
+      "culture"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1727",
+    "zh": [
+      "比較",
+      "相對地"
+    ],
+    "ex": {
+      "ja": "今年の冬は、割合に暖かい日が多かった。",
+      "furigana": "{今年|ことし}の{冬|ふゆ}は、{割合|わりあい}に{暖|あたた}かい{日|ひ}が{多|おお}かった。",
+      "target": "割合に",
+      "en": "This winter there were comparatively many warm days.",
+      "zh": "今年冬天暖和的日子比較多。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Same meaning as 割と (n2-v-1729), slightly more formal."
+  },
+  {
+    "id": "n2-v-1728",
+    "zh": [
+      "除法"
+    ],
+    "ex": {
+      "ja": "小学生の息子に、割り算の宿題を手伝ってほしいと頼まれた。",
+      "furigana": "{小学生|しょうがくせい}の{息子|むすこ}に、{割|わ}り{算|ざん}の{宿題|しゅくだい}を{手伝|てつだ}ってほしいと{頼|たの}まれた。",
+      "target": "割り算",
+      "en": "My son, who's in elementary school, asked me to help him with his division homework.",
+      "zh": "讀小學的兒子拜託我幫他寫除法作業。"
+    },
+    "tags": [
+      "school",
+      "numbers"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1729",
+    "zh": [
+      "比較",
+      "相當",
+      "還算"
+    ],
+    "ex": {
+      "ja": "初めて作った料理だが、割とうまくできた。",
+      "furigana": "{初|はじ}めて{作|つく}った{料理|りょうり}だが、{割|わり}とうまくできた。",
+      "target": "割と",
+      "en": "It was the first time I'd made the dish, but it turned out fairly well.",
+      "zh": "雖然是第一次做的菜，但做得還算不錯。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Casual; also 割に."
+  },
+  {
+    "id": "n2-v-1730",
+    "zh": [
+      "折扣",
+      "打折"
+    ],
+    "ex": {
+      "ja": "学生証を見せれば、入場料の割引が受けられます。",
+      "furigana": "{学生証|がくせいしょう}を{見|み}せれば、{入場料|にゅうじょうりょう}の{割引|わりびき}が{受|う}けられます。",
+      "target": "割引",
+      "en": "If you show your student ID, you can get a discount on admission.",
+      "zh": "出示學生證就能享有門票折扣。"
+    },
+    "tags": [
+      "shopping"
+    ],
+    "freq": 1,
+    "note": "With a number: 二割引 = 20% off; 学割 = student discount."
+  },
+  {
+    "id": "n2-v-1731",
+    "zh": [
+      "連身裙",
+      "洋裝"
+    ],
+    "ex": {
+      "ja": "友人の結婚式に、新しく買ったワンピースを着ていった。",
+      "furigana": "{友人|ゆうじん}の{結婚式|けっこんしき}に、{新|あたら}しく{買|か}ったワンピースを{着|き}ていった。",
+      "target": "ワンピース",
+      "en": "I wore a dress I'd just bought to my friend's wedding.",
+      "zh": "我穿著新買的洋裝去參加朋友的婚禮。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 2
+  }
+]

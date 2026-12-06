@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "n2-v-1501",
+    "zh": [
+      "招募",
+      "徵求"
+    ],
+    "ex": {
+      "ja": "駅前のコンビニで、夜のアルバイトを募集している。",
+      "furigana": "{駅前|えきまえ}のコンビニで、{夜|よる}のアルバイトを{募集|ぼしゅう}している。",
+      "target": "募集",
+      "en": "The convenience store in front of the station is looking for night-shift part-timers.",
+      "zh": "車站前的便利商店正在招募晚班工讀生。"
+    },
+    "tags": [
+      "work"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1502",
+    "zh": [
+      "曬（乾）",
+      "晾",
+      "喝乾"
+    ],
+    "ex": {
+      "ja": "天気がいいので、布団を外に干しました。",
+      "furigana": "{天気|てんき}がいいので、{布団|ふとん}を{外|そと}に{干|ほ}しました。",
+      "target": "干しました",
+      "en": "The weather was nice, so I hung the futon outside to air.",
+      "zh": "天氣很好，所以我把棉被拿到外面曬。"
+    },
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "freq": 1,
+    "note": "'To drink up' is mostly in the compound 飲み干す."
+  },
+  {
+    "id": "n2-v-1503",
+    "zh": [
+      "海報"
+    ],
+    "ex": {
+      "ja": "駅の壁に、新しい映画のポスターが貼ってある。",
+      "furigana": "{駅|えき}の{壁|かべ}に、{新|あたら}しい{映画|えいが}のポスターが{貼|は}ってある。",
+      "target": "ポスター",
+      "en": "There's a poster for a new movie on the station wall.",
+      "zh": "車站的牆上貼著新電影的海報。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1504",
+    "zh": [
+      "北極"
+    ],
+    "ex": {
+      "ja": "気温が上がった影響で、北極の氷が毎年少しずつ減っている。",
+      "furigana": "{気温|きおん}が{上|あ}がった{影響|えいきょう}で、{北極|ほっきょく}の{氷|こおり}が{毎年|まいとし}{少|すこ}しずつ{減|へ}っている。",
+      "target": "北極",
+      "en": "Because temperatures have risen, the Arctic ice is shrinking a little every year.",
+      "zh": "受到氣溫上升的影響，北極的冰每年都在一點一點減少。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3,
+    "note": "The South Pole is 南極."
+  },
+  {
+    "id": "n2-v-1505",
+    "zh": [
+      "（尊稱別人的兒子）令郎",
+      "少爺",
+      "不知世事的公子哥"
+    ],
+    "ex": {
+      "ja": "お宅の坊ちゃんは、もう大学生になられたんですか。",
+      "furigana": "お{宅|たく}の{坊|ぼっ}ちゃんは、もう{大学生|だいがくせい}になられたんですか。",
+      "target": "坊ちゃん",
+      "en": "Has your son already become a university student?",
+      "zh": "令郎已經上大學了嗎？"
+    },
+    "tags": [
+      "family",
+      "people"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1506",
+    "zh": [
+      "解開",
+      "鬆開"
+    ],
+    "ex": {
+      "ja": "荷物のひもをほどいて、中身を確認した。",
+      "furigana": "{荷物|にもつ}のひもをほどいて、{中身|なかみ}を{確認|かくにん}した。",
+      "target": "ほどいて",
+      "en": "I untied the string on the package and checked what was inside.",
+      "zh": "我解開包裹上的繩子，確認了裡面的東西。"
+    },
+    "tags": [
+      "daily"
+    ],
+    "freq": 2,
+    "note": "Also written 解く, which as とく (N3, n3-v-1580) means 'to solve'. Intransitive partner: ほどける (靴ひもがほどける)."
+  },
+  {
+    "id": "n2-v-1507",
+    "zh": [
+      "挖",
+      "挖掘"
+    ],
+    "ex": {
+      "ja": "庭に穴を掘って、木を植えました。",
+      "furigana": "{庭|にわ}に{穴|あな}を{掘|ほ}って、{木|き}を{植|う}えました。",
+      "target": "掘って",
+      "en": "I dug a hole in the yard and planted a tree.",
+      "zh": "我在院子裡挖了個洞，種了一棵樹。"
+    },
+    "tags": [
+      "daily",
+      "nature"
+    ],
+    "freq": 2,
+    "note": "Same reading as 彫る (to carve), the next word."
+  },
+  {
+    "id": "n2-v-1508",
+    "zh": [
+      "雕刻",
+      "刻"
+    ],
+    "ex": {
+      "ja": "卒業記念に、木の板にみんなの名前を彫った。",
+      "furigana": "{卒業|そつぎょう}{記念|きねん}に、{木|き}の{板|いた}にみんなの{名前|なまえ}を{彫|ほ}った。",
+      "target": "彫った",
+      "en": "As a graduation keepsake, we carved everyone's names into a wooden board.",
+      "zh": "為了紀念畢業，我們在木板上刻下了大家的名字。"
+    },
+    "tags": [
+      "hobbies",
+      "culture"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1509",
+    "zh": [
+      "破布、破衣服",
+      "破舊（的東西）"
+    ],
+    "ex": {
+      "ja": "学生時代は、駅から遠いぼろアパートに住んでいた。",
+      "furigana": "{学生|がくせい}{時代|じだい}は、{駅|えき}から{遠|とお}いぼろアパートに{住|す}んでいた。",
+      "target": "ぼろ",
+      "en": "When I was a student, I lived in a run-down apartment far from the station.",
+      "zh": "學生時代我住在離車站很遠的破舊公寓。"
+    },
+    "tags": [
+      "describing",
+      "clothing"
+    ],
+    "freq": 3,
+    "note": "Basic sense is rags (ぼろを着る); in front of a noun it means shabby (ぼろ家, ぼろ車). Idiom: ぼろが出る 'one's faults show'."
+  },
+  {
+    "id": "n2-v-1510",
+    "zh": [
+      "盂蘭盆節",
+      "托盤"
+    ],
+    "ex": {
+      "ja": "お盆休みには、毎年家族で田舎の祖父母の家に帰ります。",
+      "furigana": "お{盆|ぼん}{休|やす}みには、{毎年|まいとし}{家族|かぞく}で{田舎|いなか}の{祖父母|そふぼ}の{家|いえ}に{帰|かえ}ります。",
+      "target": "盆",
+      "en": "Every year during the Obon holidays, my family goes back to my grandparents' house in the countryside.",
+      "zh": "每年盂蘭盆節假期，我們全家都會回鄉下的祖父母家。"
+    },
+    "tags": [
+      "culture",
+      "time"
+    ],
+    "freq": 2,
+    "en": [
+      "Obon, Bon Festival",
+      "tray"
+    ],
+    "note": "Usually お盆, the mid-August holidays when families visit graves. As 'tray' also お盆: お盆にお茶をのせる."
+  },
+  {
+    "id": "n2-v-1511",
+    "zh": [
+      "盆地"
+    ],
+    "ex": {
+      "ja": "京都は盆地なので、夏は暑く冬は寒い。",
+      "furigana": "{京都|きょうと}は{盆地|ぼんち}なので、{夏|なつ}は{暑|あつ}く{冬|ふゆ}は{寒|さむ}い。",
+      "target": "盆地",
+      "en": "Kyoto is in a basin, so it's hot in summer and cold in winter.",
+      "zh": "京都位於盆地，所以夏天熱、冬天冷。"
+    },
+    "tags": [
+      "nature",
+      "weather"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1512",
+    "zh": [
+      "僅僅、只不過",
+      "一點點"
+    ],
+    "ex": {
+      "ja": "ほんの気持ちですが、どうぞ受け取ってください。",
+      "furigana": "ほんの{気持|きも}ちですが、どうぞ{受|う}け{取|と}ってください。",
+      "target": "ほんの",
+      "en": "It's just a small token of my thanks, but please accept it.",
+      "zh": "只是一點小心意，請您收下。"
+    },
+    "tags": [
+      "basic",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "Always before a noun or amount: ほんの少し, ほんの一部, ほんの冗談."
+  },
+  {
+    "id": "n2-v-1513",
+    "zh": [
+      "總部",
+      "本部"
+    ],
+    "ex": {
+      "ja": "この会社の本部は東京にあり、全国に支店がある。",
+      "furigana": "この{会社|かいしゃ}の{本部|ほんぶ}は{東京|とうきょう}にあり、{全国|ぜんこく}に{支店|してん}がある。",
+      "target": "本部",
+      "en": "The company's headquarters are in Tokyo, and it has branches all over the country.",
+      "zh": "這家公司總部設在東京，全國各地都有分店。"
+    },
+    "tags": [
+      "work",
+      "places"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1514",
+    "zh": [
+      "本來",
+      "原本",
+      "按理說"
+    ],
+    "ex": {
+      "ja": "この建物は、本来は学校として建てられたものだ。",
+      "furigana": "この{建物|たてもの}は、{本来|ほんらい}は{学校|がっこう}として{建|た}てられたものだ。",
+      "target": "本来",
+      "en": "This building was originally built as a school.",
+      "zh": "這棟建築原本是作為學校而建造的。"
+    },
+    "tags": [
+      "abstract"
+    ],
+    "freq": 1,
+    "note": "本来なら / 本来は also mean 'by rights, normally': 本来なら社長が来るべきだ."
+  },
+  {
+    "id": "n2-v-1515",
+    "zh": [
+      "還可以",
+      "普普通通",
+      "馬馬虎虎"
+    ],
+    "ex": {
+      "ja": "初めて作ったにしては、まあまあおいしくできたと思う。",
+      "furigana": "{初|はじ}めて{作|つく}ったにしては、まあまあおいしくできたと{思|おも}う。",
+      "target": "まあまあ",
+      "en": "For my first time making it, I think it turned out pretty well.",
+      "zh": "以第一次做來說，我覺得還算滿好吃的。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 1,
+    "note": "Also an interjection for calming someone: まあまあ、落ち着いて."
+  },
+  {
+    "id": "n2-v-1516",
+    "zh": [
+      "（接頭詞）每…"
+    ],
+    "ex": {
+      "ja": "毎回同じ間違いをするので、ノートに書いておくことにした。",
+      "furigana": "{毎|まい}{回|かい}{同|おな}じ{間違|まちが}いをするので、ノートに{書|か}いておくことにした。",
+      "target": "毎",
+      "en": "I keep making the same mistake every time, so I decided to write it down in my notebook.",
+      "zh": "我每次都犯同樣的錯，所以決定寫在筆記本上。"
+    },
+    "tags": [
+      "time",
+      "basic"
+    ],
+    "freq": 1,
+    "note": "Common words: 毎回, 毎食, 毎試合, 毎週末. Compare 〜ごと (日曜ごと), which attaches after the noun."
+  },
+  {
+    "id": "n2-v-1517",
+    "zh": [
+      "張數",
+      "（扁平物的）數量"
+    ],
+    "ex": {
+      "ja": "印刷する前に、コピーの枚数をもう一度確認してください。",
+      "furigana": "{印刷|いんさつ}する{前|まえ}に、コピーの{枚数|まいすう}をもう{一度|いちど}{確認|かくにん}してください。",
+      "target": "枚数",
+      "en": "Before printing, please double-check the number of copies.",
+      "zh": "列印之前，請再確認一次影印張數。"
+    },
+    "tags": [
+      "numbers",
+      "work"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1518",
+    "zh": [
+      "每次",
+      "（商家招呼語）感謝您經常光顧"
+    ],
+    "ex": {
+      "ja": "毎度ご利用いただき、ありがとうございます。",
+      "furigana": "{毎度|まいど}ご{利用|りよう}いただき、ありがとうございます。",
+      "target": "毎度",
+      "en": "Thank you for always using our services.",
+      "zh": "感謝您一直以來的惠顧。"
+    },
+    "tags": [
+      "shopping",
+      "greetings"
+    ],
+    "freq": 2,
+    "note": "A fixed phrase in shops, stations and announcements. In Kansai, shopkeepers greet regulars with just まいど!"
+  },
+  {
+    "id": "n2-v-1519",
+    "zh": [
+      "枕頭"
+    ],
+    "ex": {
+      "ja": "枕が変わると、なかなか眠れないタイプです。",
+      "furigana": "{枕|まくら}が{変|か}わると、なかなか{眠|ねむ}れないタイプです。",
+      "target": "枕",
+      "en": "I'm the type who can't sleep well with a different pillow.",
+      "zh": "我是換了枕頭就很難入睡的那種人。"
+    },
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "freq": 2,
+    "note": "枕が変わると眠れない is a set way of saying one sleeps badly away from home."
+  },
+  {
+    "id": "n2-v-1520",
+    "zh": [
+      "弄彎、彎曲",
+      "（主張）改變、歪曲"
+    ],
+    "ex": {
+      "ja": "ひざを曲げると痛いので、病院で診てもらった。",
+      "furigana": "ひざを{曲|ま}げると{痛|いた}いので、{病院|びょういん}で{診|み}てもらった。",
+      "target": "曲げる",
+      "en": "It hurts when I bend my knee, so I had it checked at the hospital.",
+      "zh": "膝蓋一彎就痛，所以去醫院看了。"
+    },
+    "tags": [
+      "body",
+      "health"
+    ],
+    "freq": 1,
+    "note": "Transitive partner of 曲がる. Figurative: 意見を曲げない 'not budge from one's opinion'."
+  },
+  {
+    "id": "n2-v-1521",
+    "zh": [
+      "不知所措",
+      "手忙腳亂",
+      "慌張"
+    ],
+    "ex": {
+      "ja": "初めての駅で乗り換えがわからず、まごまごしてしまった。",
+      "furigana": "{初|はじ}めての{駅|えき}で{乗|の}り{換|か}えがわからず、まごまごしてしまった。",
+      "target": "まごまご",
+      "en": "At a station I'd never been to, I couldn't figure out the transfer and got all flustered.",
+      "zh": "第一次到那個車站，搞不懂怎麼轉車，弄得手足無措。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1522",
+    "zh": [
+      "摩擦",
+      "（人際、國家間的）衝突、不和"
+    ],
+    "ex": {
+      "ja": "隣の国との間で、貿易をめぐる摩擦が強まっている。",
+      "furigana": "{隣|となり}の{国|くに}との{間|あいだ}で、{貿易|ぼうえき}をめぐる{摩擦|まさつ}が{強|つよ}まっている。",
+      "target": "摩擦",
+      "en": "Trade friction with the neighboring country is intensifying.",
+      "zh": "與鄰國之間的貿易摩擦日益加劇。"
+    },
+    "tags": [
+      "society"
+    ],
+    "freq": 2,
+    "note": "Also physical friction: 手をこすると摩擦で温かくなる."
+  },
+  {
+    "id": "n2-v-1523",
+    "zh": [
+      "口罩",
+      "面具"
+    ],
+    "ex": {
+      "ja": "風邪をひいているときは、マスクをして出かけるようにしている。",
+      "furigana": "{風邪|かぜ}をひいているときは、マスクをして{出|で}かけるようにしている。",
+      "target": "マスク",
+      "en": "When I have a cold, I make sure to wear a mask when I go out.",
+      "zh": "感冒的時候，我都會戴口罩出門。"
+    },
+    "tags": [
+      "health",
+      "clothing"
+    ],
+    "freq": 1,
+    "note": "Wearing one is マスクをする or マスクをつける."
+  },
+  {
+    "id": "n2-v-1524",
+    "zh": [
+      "跨過",
+      "橫跨"
+    ],
+    "ex": {
+      "ja": "道に倒れている木をまたいで、先へ進んだ。",
+      "furigana": "{道|みち}に{倒|たお}れている{木|き}をまたいで、{先|さき}へ{進|すす}んだ。",
+      "target": "またいで",
+      "en": "I stepped over the tree lying across the path and kept going.",
+      "zh": "我跨過倒在路上的樹，繼續往前走。"
+    },
+    "tags": [
+      "position",
+      "daily"
+    ],
+    "freq": 3,
+    "note": "Also 'to span, to cross over': 県をまたいで移動する, 年をまたぐ."
+  },
+  {
+    "id": "n2-v-1525",
+    "zh": [
+      "候診室",
+      "候車室"
+    ],
+    "ex": {
+      "ja": "病院の待合室は、診察を待つ人でいっぱいだった。",
+      "furigana": "{病院|びょういん}の{待合室|まちあいしつ}は、{診察|しんさつ}を{待|ま}つ{人|ひと}でいっぱいだった。",
+      "target": "待合室",
+      "en": "The hospital waiting room was full of people waiting to be seen.",
+      "zh": "醫院的候診室擠滿了等候看診的人。"
+    },
+    "tags": [
+      "places",
+      "health"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1526",
+    "zh": [
+      "（事先約好）碰面、會合"
+    ],
+    "ex": {
+      "ja": "友達とは、駅の改札で六時に待ち合わせています。",
+      "furigana": "{友達|ともだち}とは、{駅|えき}の{改札|かいさつ}で{六時|ろくじ}に{待|ま}ち{合|あ}わせています。",
+      "target": "待ち合わせて",
+      "en": "I've arranged to meet my friend at the station ticket gates at six.",
+      "zh": "我跟朋友約好六點在車站剪票口碰面。"
+    },
+    "tags": [
+      "daily",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "The noun 待ち合わせ is just as common: 待ち合わせの場所 (meeting place)."
+  },
+  {
+    "id": "n2-v-1527",
+    "zh": [
+      "街角",
+      "街頭"
+    ],
+    "ex": {
+      "ja": "街角で、テレビ局の人にインタビューされた。",
+      "furigana": "{街角|まちかど}で、テレビ{局|きょく}の{人|ひと}にインタビューされた。",
+      "target": "街角",
+      "en": "I was interviewed on the street by someone from a TV station.",
+      "zh": "我在街頭被電視台的人採訪了。"
+    },
+    "tags": [
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1528",
+    "zh": [
+      "漆黑",
+      "一片黑暗",
+      "（前途）黯淡"
+    ],
+    "ex": {
+      "ja": "突然停電して、部屋の中が真っ暗になった。",
+      "furigana": "{突然|とつぜん}{停電|ていでん}して、{部屋|へや}の{中|なか}が{真|ま}っ{暗|くら}になった。",
+      "target": "真っ暗",
+      "en": "There was a sudden blackout, and the room went pitch dark.",
+      "zh": "突然停電，房間裡變得一片漆黑。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1529",
+    "zh": [
+      "漆黑",
+      "烏黑",
+      "（曬得）黝黑"
+    ],
+    "ex": {
+      "ja": "夏休みに毎日海で泳いでいたら、真っ黒に焼けた。",
+      "furigana": "{夏休|なつやす}みに{毎日|まいにち}{海|うみ}で{泳|およ}いでいたら、{真|ま}っ{黒|くろ}に{焼|や}けた。",
+      "target": "真っ黒",
+      "en": "I swam in the sea every day over summer break and got deeply tanned.",
+      "zh": "暑假每天在海邊游泳，結果曬得黑黝黝的。"
+    },
+    "tags": [
+      "colors",
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also 'burnt black' (パンが真っ黒に焦げた) and 'covered in dirt' (服が真っ黒だ)."
+  },
+  {
+    "id": "n2-v-1530",
+    "zh": [
+      "深藍、蔚藍",
+      "（臉色）蒼白、鐵青"
+    ],
+    "ex": {
+      "ja": "財布をなくしたことに気づいて、彼の顔は真っ青になった。",
+      "furigana": "{財布|さいふ}をなくしたことに{気|き}づいて、{彼|かれ}の{顔|かお}は{真|ま}っ{青|さお}になった。",
+      "target": "真っ青",
+      "en": "When he realized he'd lost his wallet, his face went white.",
+      "zh": "發現錢包不見時，他的臉色變得一片慘白。"
+    },
+    "tags": [
+      "colors",
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Also a deep blue sky or sea: 真っ青な空. Note the reading まっさお, not まっあお."
+  },
+  {
+    "id": "n2-v-1531",
+    "zh": [
+      "最先",
+      "首先",
+      "最前面"
+    ],
+    "ex": {
+      "ja": "家に帰ると、犬が真っ先に玄関まで迎えに来てくれる。",
+      "furigana": "{家|いえ}に{帰|かえ}ると、{犬|いぬ}が{真|ま}っ{先|さき}に{玄関|げんかん}まで{迎|むか}えに{来|き}てくれる。",
+      "target": "真っ先",
+      "en": "When I get home, the dog is always the first to come and greet me at the door.",
+      "zh": "每次回到家，狗狗總是第一個跑到玄關迎接我。"
+    },
+    "tags": [
+      "time",
+      "position"
+    ],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1532",
+    "zh": [
+      "雪白",
+      "純白",
+      "（腦中）一片空白"
+    ],
+    "ex": {
+      "ja": "面接で緊張して、頭の中が真っ白になった。",
+      "furigana": "{面接|めんせつ}で{緊張|きんちょう}して、{頭|あたま}の{中|なか}が{真|ま}っ{白|しろ}になった。",
+      "target": "真っ白",
+      "en": "I was so nervous in the interview that my mind went blank.",
+      "zh": "面試時太緊張，腦袋一片空白。"
+    },
+    "tags": [
+      "colors",
+      "feelings"
+    ],
+    "freq": 2,
+    "note": "Literal sense: 雪で外が真っ白だ (everything is white with snow)."
+  },
+  {
+    "id": "n2-v-1533",
+    "zh": [
+      "祭祀",
+      "供奉"
+    ],
+    "ex": {
+      "ja": "この神社には、学問の神様が祭られている。",
+      "furigana": "この{神社|じんじゃ}には、{学問|がくもん}の{神様|かみさま}が{祭|まつ}られている。",
+      "target": "祭られて",
+      "en": "This shrine is dedicated to the god of learning.",
+      "zh": "這座神社供奉著學問之神。"
+    },
+    "tags": [
+      "culture"
+    ],
+    "freq": 3,
+    "note": "Mostly met in the passive 〜が祭られている. Also written 祀る."
+  },
+  {
+    "id": "n2-v-1534",
+    "zh": [
+      "窗口",
+      "櫃檯",
+      "（聯絡）窗口"
+    ],
+    "ex": {
+      "ja": "住所の変更は、市役所の二番窓口で手続きしてください。",
+      "furigana": "{住所|じゅうしょ}の{変更|へんこう}は、{市役所|しやくしょ}の{二番|にばん}{窓口|まどぐち}で{手続|てつづ}きしてください。",
+      "target": "窓口",
+      "en": "For a change of address, please go to window 2 at city hall.",
+      "zh": "變更地址請到市公所二號窗口辦理。"
+    },
+    "tags": [
+      "places",
+      "society"
+    ],
+    "freq": 1,
+    "note": "Also a contact person or department: この件の窓口は営業部です."
+  },
+  {
+    "id": "n2-v-1535",
+    "zh": [
+      "模仿",
+      "仿效"
+    ],
+    "ex": {
+      "ja": "子どもは、親の話し方を自然に真似るものだ。",
+      "furigana": "{子|こ}どもは、{親|おや}の{話|はな}し{方|かた}を{自然|しぜん}に{真似|まね}るものだ。",
+      "target": "真似る",
+      "en": "Children naturally imitate the way their parents talk.",
+      "zh": "孩子自然會模仿父母說話的方式。"
+    },
+    "tags": [
+      "people"
+    ],
+    "freq": 2,
+    "note": "In speech 真似をする is more common than 真似る."
+  },
+  {
+    "id": "n2-v-1536",
+    "zh": [
+      "眼皮",
+      "眼瞼"
+    ],
+    "ex": {
+      "ja": "昨日あまり寝ていないので、まぶたが重くて仕方がない。",
+      "furigana": "{昨日|きのう}あまり{寝|ね}ていないので、まぶたが{重|おも}くて{仕方|しかた}がない。",
+      "target": "まぶた",
+      "en": "I barely slept last night, and my eyelids feel so heavy.",
+      "zh": "昨天沒怎麼睡，眼皮重得不得了。"
+    },
+    "tags": [
+      "body"
+    ],
+    "freq": 3,
+    "note": "Also written 瞼."
+  },
+  {
+    "id": "n2-v-1537",
+    "zh": [
+      "圍巾"
+    ],
+    "ex": {
+      "ja": "寒くなってきたので、毛糸のマフラーを巻いて出かけた。",
+      "furigana": "{寒|さむ}くなってきたので、{毛糸|けいと}のマフラーを{巻|ま}いて{出|で}かけた。",
+      "target": "マフラー",
+      "en": "It was getting cold, so I wrapped a wool scarf around my neck and went out.",
+      "zh": "天氣變冷了，我圍上毛線圍巾出門。"
+    },
+    "tags": [
+      "clothing"
+    ],
+    "freq": 2,
+    "note": "A thin fashion scarf is スカーフ. マフラー is also a car muffler."
+  },
+  {
+    "id": "n2-v-1538",
+    "zh": [
+      "不久",
+      "馬上、即將"
+    ],
+    "ex": {
+      "ja": "まもなく二番線に、東京行きの電車が参ります。",
+      "furigana": "まもなく{二番線|にばんせん}に、{東京|とうきょう}{行|ゆ}きの{電車|でんしゃ}が{参|まい}ります。",
+      "target": "まもなく",
+      "en": "A train bound for Tokyo will shortly arrive at platform 2.",
+      "zh": "開往東京的電車即將進站，停靠第二月台。"
+    },
+    "tags": [
+      "time",
+      "transport"
+    ],
+    "freq": 1,
+    "note": "More formal than もうすぐ; typical of announcements."
+  },
+  {
+    "id": "n2-v-1539",
+    "zh": [
+      "馬拉松"
+    ],
+    "ex": {
+      "ja": "来月の市民マラソンに向けて、毎朝走っています。",
+      "furigana": "{来月|らいげつ}の{市民|しみん}マラソンに{向|む}けて、{毎朝|まいあさ}{走|はし}っています。",
+      "target": "マラソン",
+      "en": "I'm running every morning to get ready for next month's city marathon.",
+      "zh": "為了下個月的市民馬拉松，我每天早上都在跑步。"
+    },
+    "tags": [
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1540",
+    "zh": [
+      "稀少",
+      "罕見"
+    ],
+    "ex": {
+      "ja": "この地方で雪が降るのは、非常にまれなことだ。",
+      "furigana": "この{地方|ちほう}で{雪|ゆき}が{降|ふ}るのは、{非常|ひじょう}にまれなことだ。",
+      "target": "まれ",
+      "en": "It's extremely rare for snow to fall in this region.",
+      "zh": "這個地區下雪是非常罕見的事。"
+    },
+    "tags": [
+      "describing"
+    ],
+    "freq": 2,
+    "note": "Also adverbial: まれに (rarely, once in a while)."
+  },
+  {
+    "id": "n2-v-1541",
+    "zh": [
+      "繞路",
+      "繞遠路"
+    ],
+    "ex": {
+      "ja": "道路工事をしていたので、少し回り道をして帰った。",
+      "furigana": "{道路|どうろ}{工事|こうじ}をしていたので、{少|すこ}し{回|まわ}り{道|みち}をして{帰|かえ}った。",
+      "target": "回り道",
+      "en": "There was road work, so I took a short detour home.",
+      "zh": "因為在修路，我稍微繞了點路回家。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1542",
+    "zh": [
+      "客滿",
+      "擠滿人",
+      "額滿"
+    ],
+    "ex": {
+      "ja": "毎朝、満員の電車に乗って会社に通っている。",
+      "furigana": "{毎朝|まいあさ}、{満員|まんいん}の{電車|でんしゃ}に{乗|の}って{会社|かいしゃ}に{通|かよ}っている。",
+      "target": "満員",
+      "en": "Every morning I commute to work on a packed train.",
+      "zh": "我每天早上都搭擠滿人的電車去上班。"
+    },
+    "tags": [
+      "transport"
+    ],
+    "freq": 1,
+    "note": "満員電車 (packed commuter train) is a set expression."
+  },
+  {
+    "id": "n2-v-1543",
+    "zh": [
+      "公寓大樓",
+      "大廈（住宅）"
+    ],
+    "ex": {
+      "ja": "駅の近くに、15階建てのマンションが建つ予定だ。",
+      "furigana": "{駅|えき}の{近|ちか}くに、15{階|かい}{建|だ}てのマンションが{建|た}つ{予定|よてい}だ。",
+      "target": "マンション",
+      "en": "A fifteen-story apartment building is going to be built near the station.",
+      "zh": "車站附近預計要蓋一棟十五層樓的大廈。"
+    },
+    "tags": [
+      "home"
+    ],
+    "freq": 1,
+    "note": "Not a mansion: a mid- or high-rise block of (usually owned) flats. アパート is a smaller, cheaper building, typically rented."
+  },
+  {
+    "id": "n2-v-1544",
+    "zh": [
+      "滿分",
+      "（評價）完美"
+    ],
+    "ex": {
+      "ja": "数学のテストで、初めて満点を取った。",
+      "furigana": "{数学|すうがく}のテストで、{初|はじ}めて{満点|まんてん}を{取|と}った。",
+      "target": "満点",
+      "en": "I got full marks on a math test for the first time.",
+      "zh": "我第一次在數學考試拿到滿分。"
+    },
+    "tags": [
+      "school"
+    ],
+    "freq": 2,
+    "note": "Also figurative: サービス満点の店 (a shop with perfect service)."
+  },
+  {
+    "id": "n2-v-1545",
+    "zh": [
+      "（接頭詞）未…",
+      "尚未…"
+    ],
+    "ex": {
+      "ja": "未経験の方でも丁寧に指導しますので、安心してください。",
+      "furigana": "{未|み}{経験|けいけん}の{方|かた}でも{丁寧|ていねい}に{指導|しどう}しますので、{安心|あんしん}してください。",
+      "target": "未",
+      "en": "Even if you have no experience, we'll train you carefully, so don't worry.",
+      "zh": "即使沒有經驗，我們也會細心指導，請放心。"
+    },
+    "tags": [
+      "work",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Common: 未経験, 未成年, 未使用, 未完成, 未定. 未〜 means 'not yet'; compare 不〜, 無〜, 非〜."
+  },
+  {
+    "id": "n2-v-1546",
+    "zh": [
+      "抬頭看、仰望",
+      "敬仰、欽佩"
+    ],
+    "ex": {
+      "ja": "夜空を見上げると、星がたくさん光っていた。",
+      "furigana": "{夜空|よぞら}を{見上|みあ}げると、{星|ほし}がたくさん{光|ひか}っていた。",
+      "target": "見上げる",
+      "en": "When I looked up at the night sky, lots of stars were shining.",
+      "zh": "抬頭望向夜空，滿天星星閃閃發亮。"
+    },
+    "tags": [
+      "nature",
+      "daily"
+    ],
+    "freq": 2,
+    "en": [
+      "to look up at",
+      "to look up to, to admire"
+    ],
+    "note": "The imported glosses miss the literal 'look up at'. Admiring sense: 見上げた人だ (a person to look up to)."
+  },
+  {
+    "id": "n2-v-1547",
+    "zh": [
+      "送行",
+      "暫緩、擱置",
+      "目送"
+    ],
+    "ex": {
+      "ja": "留学する友人を見送りに、空港まで行った。",
+      "furigana": "{留学|りゅうがく}する{友人|ゆうじん}を{見送|みおく}りに、{空港|くうこう}まで{行|い}った。",
+      "target": "見送り",
+      "en": "I went to the airport to see off a friend who's going abroad to study.",
+      "zh": "我到機場為要去留學的朋友送行。"
+    },
+    "tags": [
+      "travel",
+      "communication"
+    ],
+    "freq": 1,
+    "note": "Also 'to put off, to pass on' in business and news: 計画の実施を見送る."
+  },
+  {
+    "id": "n2-v-1548",
+    "zh": [
+      "俯視",
+      "往下看"
+    ],
+    "ex": {
+      "ja": "山の上から見下ろすと、町全体がよく見えた。",
+      "furigana": "{山|やま}の{上|うえ}から{見下|みお}ろすと、{町|まち}{全体|ぜんたい}がよく{見|み}えた。",
+      "target": "見下ろす",
+      "en": "Looking down from the top of the mountain, I could see the whole town clearly.",
+      "zh": "從山頂往下看，整個城鎮一覽無遺。"
+    },
+    "tags": [
+      "position",
+      "nature"
+    ],
+    "freq": 2,
+    "note": "'To look down on someone' (contempt) is usually 見下す (みくだす)."
+  },
+  {
+    "id": "n2-v-1549",
+    "zh": [
+      "外表",
+      "外觀"
+    ],
+    "ex": {
+      "ja": "怖そうに見えるけど、彼は見かけによらず優しい人だ。",
+      "furigana": "{怖|こわ}そうに{見|み}えるけど、{彼|かれ}は{見|み}かけによらず{優|やさ}しい{人|ひと}だ。",
+      "target": "見かけ",
+      "en": "He looks scary, but despite appearances he's a kind person.",
+      "zh": "他看起來很兇，但人不可貌相，其實是個很溫柔的人。"
+    },
+    "tags": [
+      "describing",
+      "people"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1550",
+    "zh": [
+      "月牙",
+      "眉月"
+    ],
+    "ex": {
+      "ja": "西の空に、細い三日月が浮かんでいた。",
+      "furigana": "{西|にし}の{空|そら}に、{細|ほそ}い{三日月|みかづき}が{浮|う}かんでいた。",
+      "target": "三日月",
+      "en": "A thin crescent moon hung in the western sky.",
+      "zh": "西邊的天空掛著一彎細細的月牙。"
+    },
+    "tags": [
+      "nature"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1551",
+    "zh": [
+      "岬角",
+      "海角"
+    ],
+    "ex": {
+      "ja": "岬の先には、白い灯台が立っている。",
+      "furigana": "{岬|みさき}の{先|さき}には、{白|しろ}い{灯台|とうだい}が{立|た}っている。",
+      "target": "岬",
+      "en": "A white lighthouse stands at the tip of the cape.",
+      "zh": "岬角的尖端矗立著一座白色燈塔。"
+    },
+    "tags": [
+      "nature",
+      "places"
+    ],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1552",
+    "zh": [
+      "悲慘",
+      "淒慘",
+      "可憐"
+    ],
+    "ex": {
+      "ja": "みんなの前で失敗して、とても惨めな気持ちになった。",
+      "furigana": "みんなの{前|まえ}で{失敗|しっぱい}して、とても{惨|みじ}めな{気持|きも}ちになった。",
+      "target": "惨め",
+      "en": "I messed up in front of everyone and felt utterly miserable.",
+      "zh": "我在大家面前出了錯，心裡覺得好悲慘。"
+    },
+    "tags": [
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1553",
+    "zh": [
+      "縫紉機"
+    ],
+    "ex": {
+      "ja": "母は古いミシンで、子どもの服をよく作ってくれた。",
+      "furigana": "{母|はは}は{古|ふる}いミシンで、{子|こ}どもの{服|ふく}をよく{作|つく}ってくれた。",
+      "target": "ミシン",
+      "en": "My mother often made clothes for us kids on her old sewing machine.",
+      "zh": "媽媽以前常用舊縫紉機幫我們做衣服。"
+    },
+    "tags": [
+      "home",
+      "hobbies"
+    ],
+    "freq": 3,
+    "note": "From English 'machine' (sewing machine); it never means a machine in general."
+  },
+  {
+    "id": "n2-v-1554",
+    "zh": [
+      "親自",
+      "自己"
+    ],
+    "ex": {
+      "ja": "社長自ら、お客様のところへ謝りに行った。",
+      "furigana": "{社長|しゃちょう}{自|みずか}ら、お{客様|きゃくさま}のところへ{謝|あやま}りに{行|い}った。",
+      "target": "自ら",
+      "en": "The company president went to the customer to apologize in person.",
+      "zh": "社長親自到客戶那裡道歉。"
+    },
+    "tags": [
+      "people",
+      "abstract"
+    ],
+    "freq": 2,
+    "note": "Also a noun: 自らの手で (with one's own hands), 自らを責める (blame oneself)."
+  },
+  {
+    "id": "n2-v-1555",
+    "zh": [
+      "泳衣"
+    ],
+    "ex": {
+      "ja": "海に行く前に、新しい水着を買いに行った。",
+      "furigana": "{海|うみ}に{行|い}く{前|まえ}に、{新|あたら}しい{水着|みずぎ}を{買|か}いに{行|い}った。",
+      "target": "水着",
+      "en": "Before going to the beach, I went to buy a new swimsuit.",
+      "zh": "去海邊之前，我去買了新泳衣。"
+    },
+    "tags": [
+      "clothing",
+      "hobbies"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1556",
+    "zh": [
+      "商店",
+      "店鋪"
+    ],
+    "ex": {
+      "ja": "この通りには、昔からの小さな店屋が並んでいる。",
+      "furigana": "この{通|とお}りには、{昔|むかし}からの{小|ちい}さな{店屋|みせや}が{並|なら}んでいる。",
+      "target": "店屋",
+      "en": "Small shops that have been here for years line this street.",
+      "zh": "這條街上林立著從以前就有的小店鋪。"
+    },
+    "tags": [
+      "places",
+      "shopping"
+    ],
+    "freq": 3,
+    "note": "A bit old-fashioned; 店 or お店 is usual. 店屋物 = food ordered in from a restaurant."
+  },
+  {
+    "id": "n2-v-1557",
+    "zh": [
+      "（報紙等的）標題",
+      "索引、詞條"
+    ],
+    "ex": {
+      "ja": "忙しい朝は、新聞の見出しだけを読んで出かける。",
+      "furigana": "{忙|いそが}しい{朝|あさ}は、{新聞|しんぶん}の{見出|みだ}しだけを{読|よ}んで{出|で}かける。",
+      "target": "見出し",
+      "en": "On busy mornings, I just read the newspaper headlines and head out.",
+      "zh": "忙碌的早晨，我只看報紙標題就出門了。"
+    },
+    "tags": [
+      "communication"
+    ],
+    "freq": 2,
+    "note": "Also a dictionary headword (見出し語)."
+  },
+  {
+    "id": "n2-v-1558",
+    "zh": [
+      "路線",
+      "（行走的）路徑"
+    ],
+    "ex": {
+      "ja": "駅から会場までの道順を、地図で確認しておいた。",
+      "furigana": "{駅|えき}から{会場|かいじょう}までの{道順|みちじゅん}を、{地図|ちず}で{確認|かくにん}しておいた。",
+      "target": "道順",
+      "en": "I checked the route from the station to the venue on a map beforehand.",
+      "zh": "我事先在地圖上確認了從車站到會場的路線。"
+    },
+    "tags": [
+      "travel",
+      "position"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1559",
+    "zh": [
+      "不像樣",
+      "丟臉",
+      "難看"
+    ],
+    "ex": {
+      "ja": "大人が電車の中で大きな声でけんかするなんて、みっともない。",
+      "furigana": "{大人|おとな}が{電車|でんしゃ}の{中|なか}で{大|おお}きな{声|こえ}でけんかするなんて、みっともない。",
+      "target": "みっともない",
+      "en": "Grown adults having a loud fight on the train — how embarrassing.",
+      "zh": "大人在電車裡大聲吵架，真是太難看了。"
+    },
+    "tags": [
+      "describing",
+      "feelings"
+    ],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1560",
+    "zh": [
+      "凝視",
+      "注視",
+      "盯著看"
+    ],
+    "ex": {
+      "ja": "彼女は窓の外をじっと見つめたまま、何も言わなかった。",
+      "furigana": "{彼女|かのじょ}は{窓|まど}の{外|そと}をじっと{見|み}つめたまま、{何|なに}も{言|い}わなかった。",
+      "target": "見つめた",
+      "en": "She kept staring out the window and didn't say a word.",
+      "zh": "她一直凝視著窗外，什麼也沒說。"
+    },
+    "tags": [
+      "daily",
+      "feelings"
+    ],
+    "freq": 2
+  }
+]

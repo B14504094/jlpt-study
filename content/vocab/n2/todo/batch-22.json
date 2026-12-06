@@ -780,7 +780,7 @@
   },
   {
     "id": "n2-v-1315",
-    "word": "話し掛ける",
+    "word": "話しかける",
     "reading": "はなしかける",
     "pos": [
       "v1",
@@ -791,11 +791,14 @@
       "to accost a person",
       "to talk (to someone)"
     ],
-    "hint": "to accost a person, to talk (to someone)"
+    "hint": "to accost a person, to talk (to someone)",
+    "alt": [
+      "話し掛ける"
+    ]
   },
   {
     "id": "n2-v-1316",
-    "word": "話中",
+    "word": "話し中",
     "reading": "はなしちゅう",
     "pos": [
       "adj-no"
@@ -803,7 +806,10 @@
     "en": [
       "busy (phone)"
     ],
-    "hint": "while talking, the line is busy"
+    "hint": "while talking, the line is busy",
+    "alt": [
+      "話中"
+    ]
   },
   {
     "id": "n2-v-1317",

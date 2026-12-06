@@ -365,7 +365,7 @@
   },
   {
     "id": "n2-v-1347",
-    "word": "引受る",
+    "word": "引き受ける",
     "reading": "ひきうける",
     "pos": [
       "v1",
@@ -377,7 +377,11 @@
       "to accept",
       "to take over"
     ],
-    "hint": "to undertake, to take up, to take over"
+    "hint": "to undertake, to take up, to take over",
+    "alt": [
+      "引受る",
+      "引受ける"
+    ]
   },
   {
     "id": "n2-v-1348",
@@ -396,7 +400,7 @@
   },
   {
     "id": "n2-v-1349",
-    "word": "引算",
+    "word": "引き算",
     "reading": "ひきざん",
     "pos": [
       "n",
@@ -406,7 +410,10 @@
     "en": [
       "subtraction"
     ],
-    "hint": "subtraction"
+    "hint": "subtraction",
+    "alt": [
+      "引算"
+    ]
   },
   {
     "id": "n2-v-1350",
@@ -566,7 +573,7 @@
   },
   {
     "id": "n2-v-1361",
-    "word": "引っ繰り返す",
+    "word": "ひっくり返す",
     "reading": "ひっくりかえす",
     "pos": [
       "v5",
@@ -578,11 +585,14 @@
       "to turn up",
       "to knock over"
     ],
-    "hint": "to turn over, to overturn, to knock over"
+    "hint": "to turn over, to overturn, to knock over",
+    "alt": [
+      "引っ繰り返す"
+    ]
   },
   {
     "id": "n2-v-1362",
-    "word": "引っ繰り返る",
+    "word": "ひっくり返る",
     "reading": "ひっくりかえる",
     "pos": [
       "v5",
@@ -593,7 +603,10 @@
       "to be reversed",
       "to turn over"
     ],
-    "hint": "to be overturned, to be upset, to topple over, to be reversed"
+    "hint": "to be overturned, to be upset, to topple over, to be reversed",
+    "alt": [
+      "引っ繰り返る"
+    ]
   },
   {
     "id": "n2-v-1363",
@@ -651,7 +664,7 @@
   },
   {
     "id": "n2-v-1367",
-    "word": "人差指",
+    "word": "人差し指",
     "reading": "ひとさしゆび",
     "pos": [
       "n"
@@ -661,7 +674,10 @@
       "forefinger",
       "first (occ. second) finger"
     ],
-    "hint": "index finger"
+    "hint": "index finger",
+    "alt": [
+      "人差指"
+    ]
   },
   {
     "id": "n2-v-1368",

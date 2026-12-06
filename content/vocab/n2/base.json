@@ -12587,13 +12587,15 @@
     "reading": "しょうぶ",
     "pos": [
       "n",
-      "vs"
+      "vs",
+      "vi"
     ],
     "en": [
       "victory or defeat"
     ],
     "hint": "victory or defeat, game",
-    "jmdictId": "1346230"
+    "jmdictId": "1346230",
+    "verbGroup": 3
   },
   {
     "id": "n2-v-0812",
@@ -16881,7 +16883,7 @@
   },
   {
     "id": "n2-v-1091",
-    "word": "塵紙",
+    "word": "ちり紙",
     "reading": "ちりがみ",
     "pos": [
       "n"
@@ -16891,7 +16893,10 @@
       "toilet paper"
     ],
     "hint": "tissue paper, toilet paper",
-    "jmdictId": "1612710"
+    "jmdictId": "1612710",
+    "alt": [
+      "塵紙"
+    ]
   },
   {
     "id": "n2-v-1092",
@@ -17312,7 +17317,7 @@
   },
   {
     "id": "n2-v-1117",
-    "word": "吊す",
+    "word": "吊るす",
     "reading": "つるす",
     "pos": [
       "v5",
@@ -17324,7 +17329,10 @@
       "to hang up"
     ],
     "hint": "to hang",
-    "jmdictId": "1433980"
+    "jmdictId": "1433980",
+    "alt": [
+      "吊す"
+    ]
   },
   {
     "id": "n2-v-1118",
@@ -17567,23 +17575,6 @@
   {
     "id": "n2-v-1133",
     "word": "的確",
-    "reading": "てきかく",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "adjType": "na",
-    "en": [
-      "accurate",
-      "precise",
-      "exact"
-    ],
-    "hint": "precise, accurate",
-    "jmdictId": "1437290"
-  },
-  {
-    "id": "n2-v-1134",
-    "word": "適確",
     "reading": "てきかく",
     "pos": [
       "n",
@@ -18382,7 +18373,7 @@
   },
   {
     "id": "n2-v-1186",
-    "word": "通り掛かる",
+    "word": "通りかかる",
     "reading": "とおりかかる",
     "pos": [
       "v5",
@@ -18394,7 +18385,10 @@
       "to happen to pass by"
     ],
     "hint": "to happen to pass by",
-    "jmdictId": "1432940"
+    "jmdictId": "1432940",
+    "alt": [
+      "通り掛かる"
+    ]
   },
   {
     "id": "n2-v-1187",
@@ -18531,7 +18525,7 @@
   },
   {
     "id": "n2-v-1195",
-    "word": "退ける",
+    "word": "どける",
     "reading": "どける",
     "pos": [
       "v1",
@@ -18543,7 +18537,10 @@
       "to move (something, someone) aside"
     ],
     "hint": "to dislodge, to put something out of the way",
-    "jmdictId": "2850084"
+    "jmdictId": "2850084",
+    "alt": [
+      "退ける"
+    ]
   },
   {
     "id": "n2-v-1196",
@@ -18755,7 +18752,7 @@
   },
   {
     "id": "n2-v-1209",
-    "word": "捕える",
+    "word": "捕らえる",
     "reading": "とらえる",
     "pos": [
       "v1",
@@ -18768,7 +18765,10 @@
       "to seize"
     ],
     "hint": "to seize, to capture, to arrest",
-    "jmdictId": "1598960"
+    "jmdictId": "1598960",
+    "alt": [
+      "捕える"
+    ]
   },
   {
     "id": "n2-v-1210",
@@ -19049,7 +19049,7 @@
   },
   {
     "id": "n2-v-1227",
-    "word": "傾らか",
+    "word": "なだらか",
     "reading": "なだらか",
     "pos": [
       "adj-na"
@@ -19061,7 +19061,10 @@
       "gradual"
     ],
     "hint": "gradual, gentle",
-    "jmdictId": "1632290"
+    "jmdictId": "1632290",
+    "alt": [
+      "傾らか"
+    ]
   },
   {
     "id": "n2-v-1228",
@@ -20437,7 +20440,7 @@
   },
   {
     "id": "n2-v-1315",
-    "word": "話し掛ける",
+    "word": "話しかける",
     "reading": "はなしかける",
     "pos": [
       "v1",
@@ -20450,11 +20453,14 @@
       "to talk (to someone)"
     ],
     "hint": "to accost a person, to talk (to someone)",
-    "jmdictId": "1562300"
+    "jmdictId": "1562300",
+    "alt": [
+      "話し掛ける"
+    ]
   },
   {
     "id": "n2-v-1316",
-    "word": "話中",
+    "word": "話し中",
     "reading": "はなしちゅう",
     "pos": [
       "adj-no"
@@ -20463,7 +20469,10 @@
       "busy (phone)"
     ],
     "hint": "while talking, the line is busy",
-    "jmdictId": "1600920"
+    "jmdictId": "1600920",
+    "alt": [
+      "話中"
+    ]
   },
   {
     "id": "n2-v-1317",
@@ -20924,7 +20933,7 @@
   },
   {
     "id": "n2-v-1347",
-    "word": "引受る",
+    "word": "引き受ける",
     "reading": "ひきうける",
     "pos": [
       "v1",
@@ -20938,7 +20947,11 @@
       "to take over"
     ],
     "hint": "to undertake, to take up, to take over",
-    "jmdictId": "1601520"
+    "jmdictId": "1601520",
+    "alt": [
+      "引受る",
+      "引受ける"
+    ]
   },
   {
     "id": "n2-v-1348",
@@ -20959,7 +20972,7 @@
   },
   {
     "id": "n2-v-1349",
-    "word": "引算",
+    "word": "引き算",
     "reading": "ひきざん",
     "pos": [
       "n",
@@ -20971,7 +20984,10 @@
       "subtraction"
     ],
     "hint": "subtraction",
-    "jmdictId": "1601610"
+    "jmdictId": "1601610",
+    "alt": [
+      "引算"
+    ]
   },
   {
     "id": "n2-v-1350",
@@ -21148,7 +21164,7 @@
   },
   {
     "id": "n2-v-1361",
-    "word": "引っ繰り返す",
+    "word": "ひっくり返す",
     "reading": "ひっくりかえす",
     "pos": [
       "v5",
@@ -21162,11 +21178,14 @@
       "to knock over"
     ],
     "hint": "to turn over, to overturn, to knock over",
-    "jmdictId": "1601870"
+    "jmdictId": "1601870",
+    "alt": [
+      "引っ繰り返す"
+    ]
   },
   {
     "id": "n2-v-1362",
-    "word": "引っ繰り返る",
+    "word": "ひっくり返る",
     "reading": "ひっくりかえる",
     "pos": [
       "v5",
@@ -21179,7 +21198,10 @@
       "to turn over"
     ],
     "hint": "to be overturned, to be upset, to topple over, to be reversed",
-    "jmdictId": "1169320"
+    "jmdictId": "1169320",
+    "alt": [
+      "引っ繰り返る"
+    ]
   },
   {
     "id": "n2-v-1363",
@@ -21242,7 +21264,7 @@
   },
   {
     "id": "n2-v-1367",
-    "word": "人差指",
+    "word": "人差し指",
     "reading": "ひとさしゆび",
     "pos": [
       "n"
@@ -21253,7 +21275,10 @@
       "first (occ. second) finger"
     ],
     "hint": "index finger",
-    "jmdictId": "1601940"
+    "jmdictId": "1601940",
+    "alt": [
+      "人差指"
+    ]
   },
   {
     "id": "n2-v-1368",
@@ -22093,22 +22118,6 @@
     "jmdictId": "1499400"
   },
   {
-    "id": "n2-v-1421",
-    "word": "蒸す",
-    "reading": "ふす",
-    "pos": [
-      "v5",
-      "vi"
-    ],
-    "verbGroup": 1,
-    "en": [
-      "to be hot and humid",
-      "to be sultry"
-    ],
-    "hint": "to steam (food, towel, etc.) to be hot and humid, to be sultry",
-    "jmdictId": "1356900"
-  },
-  {
     "id": "n2-v-1422",
     "word": "襖",
     "reading": "ふすま",
@@ -22471,7 +22480,7 @@
   },
   {
     "id": "n2-v-1445",
-    "word": "振舞う",
+    "word": "振る舞う",
     "reading": "ふるまう",
     "pos": [
       "v5",
@@ -22484,7 +22493,10 @@
       "to act"
     ],
     "hint": "to behave, to conduct",
-    "jmdictId": "1603090"
+    "jmdictId": "1603090",
+    "alt": [
+      "振舞う"
+    ]
   },
   {
     "id": "n2-v-1446",
@@ -23402,7 +23414,7 @@
   },
   {
     "id": "n2-v-1505",
-    "word": "坊っちゃん",
+    "word": "坊ちゃん",
     "reading": "ぼっちゃん",
     "pos": [
       "n"
@@ -23413,7 +23425,10 @@
       "young master"
     ],
     "hint": "son (of others)",
-    "jmdictId": "1603720"
+    "jmdictId": "1603720",
+    "alt": [
+      "坊っちゃん"
+    ]
   },
   {
     "id": "n2-v-1506",
@@ -24101,7 +24116,7 @@
   },
   {
     "id": "n2-v-1549",
-    "word": "見掛け",
+    "word": "見かけ",
     "reading": "みかけ",
     "pos": [
       "n"
@@ -24110,7 +24125,10 @@
       "outward appearance"
     ],
     "hint": "outward appearance",
-    "jmdictId": "1604420"
+    "jmdictId": "1604420",
+    "alt": [
+      "見掛け"
+    ]
   },
   {
     "id": "n2-v-1550",
@@ -24261,7 +24279,7 @@
   },
   {
     "id": "n2-v-1560",
-    "word": "見詰める",
+    "word": "見つめる",
     "reading": "みつめる",
     "pos": [
       "v1",
@@ -24274,7 +24292,10 @@
       "to look hard (at)"
     ],
     "hint": "to stare at, to gaze at",
-    "jmdictId": "1604580"
+    "jmdictId": "1604580",
+    "alt": [
+      "見詰める"
+    ]
   },
   {
     "id": "n2-v-1561",
@@ -24733,7 +24754,7 @@
   },
   {
     "id": "n2-v-1590",
-    "word": "目覚し",
+    "word": "目覚まし",
     "reading": "めざまし",
     "pos": [
       "n"
@@ -24742,7 +24763,10 @@
       "alarm clock"
     ],
     "hint": "alarm-clock",
-    "jmdictId": "1535340"
+    "jmdictId": "1535340",
+    "alt": [
+      "目覚し"
+    ]
   },
   {
     "id": "n2-v-1591",
@@ -26578,8 +26602,8 @@
   },
   {
     "id": "n2-v-1709",
-    "word": "レクリェーション",
-    "reading": "レクリェーション",
+    "word": "レクリエーション",
+    "reading": "レクリエーション",
     "pos": [
       "n"
     ],
@@ -26587,7 +26611,10 @@
       "recreation"
     ],
     "hint": "recreation",
-    "jmdictId": "1144860"
+    "jmdictId": "1144860",
+    "alt": [
+      "レクリェーション"
+    ]
   },
   {
     "id": "n2-v-1710",
@@ -26858,7 +26885,7 @@
   },
   {
     "id": "n2-v-1728",
-    "word": "割算",
+    "word": "割り算",
     "reading": "わりざん",
     "pos": [
       "n",
@@ -26870,7 +26897,10 @@
       "division"
     ],
     "hint": "division (math)",
-    "jmdictId": "1606880"
+    "jmdictId": "1606880",
+    "alt": [
+      "割算"
+    ]
   },
   {
     "id": "n2-v-1729",

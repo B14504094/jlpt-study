@@ -392,15 +392,18 @@
   },
   {
     "id": "n2-v-1709",
-    "word": "レクリェーション",
-    "reading": "レクリェーション",
+    "word": "レクリエーション",
+    "reading": "レクリエーション",
     "pos": [
       "n"
     ],
     "en": [
       "recreation"
     ],
-    "hint": "recreation"
+    "hint": "recreation",
+    "alt": [
+      "レクリェーション"
+    ]
   },
   {
     "id": "n2-v-1710",
@@ -647,7 +650,7 @@
   },
   {
     "id": "n2-v-1728",
-    "word": "割算",
+    "word": "割り算",
     "reading": "わりざん",
     "pos": [
       "n",
@@ -657,7 +660,10 @@
     "en": [
       "division"
     ],
-    "hint": "division (math)"
+    "hint": "division (math)",
+    "alt": [
+      "割算"
+    ]
   },
   {
     "id": "n2-v-1729",

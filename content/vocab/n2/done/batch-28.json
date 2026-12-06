@@ -1,0 +1,811 @@
+[
+  {
+    "id": "n2-v-1621",
+    "zh": ["楓樹", "楓葉", "紅葉"],
+    "ex": {
+      "ja": "十一月に入り、庭の紅葉の葉が真っ赤になりました。",
+      "furigana": "{十一月|じゅういちがつ}に{入|はい}り、{庭|にわ}の{紅葉|もみじ}の{葉|は}が{真|ま}っ{赤|か}になりました。",
+      "target": "紅葉",
+      "en": "Now that it's November, the maple leaves in the garden have turned bright red.",
+      "zh": "進入十一月，院子裡的楓葉變得一片火紅。"
+    },
+    "tags": ["nature"],
+    "freq": 2,
+    "note": "Read もみじ here (maple; red autumn leaves). The same kanji read こうよう is n2-v-0583 (leaves turning red); both appear at N2, so learners may confuse the readings."
+  },
+  {
+    "id": "n2-v-1622",
+    "zh": ["揉", "搓", "按摩"],
+    "ex": {
+      "ja": "仕事で疲れた父の肩をもんであげた。",
+      "furigana": "{仕事|しごと}で{疲|つか}れた{父|ちち}の{肩|かた}をもんであげた。",
+      "target": "もんで",
+      "en": "I gave my father a shoulder rub because he was tired from work.",
+      "zh": "我幫工作累了的爸爸揉揉肩膀。"
+    },
+    "tags": ["body", "daily"],
+    "freq": 2,
+    "note": "Also 揉む. Other common uses: 紙をもむ (crumple), 気をもむ (to worry)."
+  },
+  {
+    "id": "n2-v-1623",
+    "zh": ["活動", "集會", "（舉辦的）節目"],
+    "ex": {
+      "ja": "週末、駅前の広場でさまざまな催しが行われます。",
+      "furigana": "{週末|しゅうまつ}、{駅前|えきまえ}の{広場|ひろば}でさまざまな{催|もよお}しが{行|おこな}われます。",
+      "target": "催し",
+      "en": "Various events will be held in the square in front of the station this weekend.",
+      "zh": "週末在車站前的廣場會舉辦各式各樣的活動。"
+    },
+    "tags": ["society", "hobbies"],
+    "freq": 2,
+    "note": "Often 催し物 (an event, an attraction)."
+  },
+  {
+    "id": "n2-v-1624",
+    "zh": ["盛（飯菜）", "裝滿", "堆高"],
+    "ex": {
+      "ja": "カレーをお皿に盛って、テーブルに運んだ。",
+      "furigana": "カレーをお{皿|さら}に{盛|も}って、テーブルに{運|はこ}んだ。",
+      "target": "盛って",
+      "en": "I dished the curry onto plates and carried them to the table.",
+      "zh": "我把咖哩盛到盤子裡，端上餐桌。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1625",
+    "zh": ["問答", "一問一答", "爭辯"],
+    "ex": {
+      "ja": "説明会では、住民と市の担当者の間で長い問答が続いた。",
+      "furigana": "{説明会|せつめいかい}では、{住民|じゅうみん}と{市|し}の{担当者|たんとうしゃ}の{間|あいだ}で{長|なが}い{問答|もんどう}が{続|つづ}いた。",
+      "target": "問答",
+      "en": "At the briefing, residents and city officials went back and forth with questions and answers for a long time.",
+      "zh": "在說明會上，居民和市府承辦人員之間你問我答，持續了很久。"
+    },
+    "tags": ["communication"],
+    "freq": 3,
+    "note": "Set phrases: 押し問答 (arguing back and forth), 問答無用 (no more discussion)."
+  },
+  {
+    "id": "n2-v-1626",
+    "zh": ["吵鬧", "囉嗦、挑剔", "（要求）嚴格"],
+    "ex": {
+      "ja": "父は食事のマナーにやかましい人だった。",
+      "furigana": "{父|ちち}は{食事|しょくじ}のマナーにやかましい{人|ひと}だった。",
+      "target": "やかましい",
+      "en": "My father was very fussy about table manners.",
+      "zh": "我爸爸對餐桌禮儀要求很嚴格。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2,
+    "note": "Also 'noisy': 工事の音がやかましい. 〜にやかましい = fussy/strict about something."
+  },
+  {
+    "id": "n2-v-1627",
+    "zh": ["夜間", "夜裡"],
+    "ex": {
+      "ja": "工事のため、夜間はこの道を通行できません。",
+      "furigana": "{工事|こうじ}のため、{夜間|やかん}はこの{道|みち}を{通行|つうこう}できません。",
+      "target": "夜間",
+      "en": "Due to construction work, this road is closed to traffic at night.",
+      "zh": "因為施工，夜間這條路禁止通行。"
+    },
+    "tags": ["time"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1628",
+    "zh": ["水壺", "燒水壺"],
+    "ex": {
+      "ja": "やかんでお湯を沸かして、お茶をいれた。",
+      "furigana": "やかんでお{湯|ゆ}を{沸|わ}かして、お{茶|ちゃ}をいれた。",
+      "target": "やかん",
+      "en": "I boiled water in the kettle and made some tea.",
+      "zh": "我用水壺燒了開水，泡了茶。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 2,
+    "note": "Homophone of 夜間 (n2-v-1627)."
+  },
+  {
+    "id": "n2-v-1629",
+    "zh": ["演員"],
+    "ex": {
+      "ja": "彼は舞台でも映画でも活躍している役者だ。",
+      "furigana": "{彼|かれ}は{舞台|ぶたい}でも{映画|えいが}でも{活躍|かつやく}している{役者|やくしゃ}だ。",
+      "target": "役者",
+      "en": "He's an actor who is active on both stage and screen.",
+      "zh": "他是在舞台劇和電影中都很活躍的演員。"
+    },
+    "tags": ["culture", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1630",
+    "zh": ["政府機關", "公家機關", "區公所、市公所"],
+    "ex": {
+      "ja": "引っ越したら、二週間以内に役所に届けを出してください。",
+      "furigana": "{引|ひ}っ{越|こ}したら、{二週間|にしゅうかん}{以内|いない}に{役所|やくしょ}に{届|とど}けを{出|だ}してください。",
+      "target": "役所",
+      "en": "After you move, please file a notice at the municipal office within two weeks.",
+      "zh": "搬家之後，請在兩週內到公所申報。"
+    },
+    "tags": ["society", "places"],
+    "freq": 1,
+    "note": "Everyday word for the city/ward office (市役所, 区役所)."
+  },
+  {
+    "id": "n2-v-1631",
+    "zh": ["官員", "公務員"],
+    "ex": {
+      "ja": "役人の不正が明らかになり、国民の怒りが高まった。",
+      "furigana": "{役人|やくにん}の{不正|ふせい}が{明|あき}らかになり、{国民|こくみん}の{怒|いか}りが{高|たか}まった。",
+      "target": "役人",
+      "en": "Wrongdoing by officials came to light, and public anger grew.",
+      "zh": "官員的不法行為被揭發，民眾的怒火日益高漲。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1632",
+    "zh": ["藥品", "化學藥劑"],
+    "ex": {
+      "ja": "実験で使う薬品は、必ず決められた場所に戻すこと。",
+      "furigana": "{実験|じっけん}で{使|つか}う{薬品|やくひん}は、{必|かなら}ず{決|き}められた{場所|ばしょ}に{戻|もど}すこと。",
+      "target": "薬品",
+      "en": "Chemicals used in experiments must always be put back in the designated place.",
+      "zh": "實驗用的藥品務必放回指定的地方。"
+    },
+    "tags": ["health", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1633",
+    "zh": ["任務", "職責", "作用"],
+    "ex": {
+      "ja": "リーダーとしての役目を、最後まで果たすつもりだ。",
+      "furigana": "リーダーとしての{役目|やくめ}を、{最後|さいご}まで{果|は}たすつもりだ。",
+      "target": "役目",
+      "en": "I intend to fulfill my role as leader to the very end.",
+      "zh": "我打算把身為隊長的職責盡到最後。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1634",
+    "zh": ["燙傷", "燒傷"],
+    "ex": {
+      "ja": "熱いなべに触って、指にやけどをしてしまった。",
+      "furigana": "{熱|あつ}いなべに{触|さわ}って、{指|ゆび}にやけどをしてしまった。",
+      "target": "やけど",
+      "en": "I touched a hot pot and burned my finger.",
+      "zh": "我碰到很燙的鍋子，手指燙傷了。"
+    },
+    "tags": ["health", "body"],
+    "freq": 2,
+    "note": "Also written 火傷."
+  },
+  {
+    "id": "n2-v-1635",
+    "zh": ["夜間行駛", "夜車", "夜間行動"],
+    "ex": {
+      "ja": "夜行バスで行けば、ホテル代が節約できる。",
+      "furigana": "{夜行|やこう}バスで{行|い}けば、ホテル{代|だい}が{節約|せつやく}できる。",
+      "target": "夜行",
+      "en": "If you go by overnight bus, you can save on hotel costs.",
+      "zh": "搭夜間巴士去的話，就能省下住宿費。"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 3,
+    "note": "Mostly in compounds: 夜行バス, 夜行列車; 夜行性 (nocturnal)."
+  },
+  {
+    "id": "n2-v-1636",
+    "zh": ["箭頭", "箭頭符號"],
+    "ex": {
+      "ja": "矢印に従って進むと、出口に着きます。",
+      "furigana": "{矢印|やじるし}に{従|したが}って{進|すす}むと、{出口|でぐち}に{着|つ}きます。",
+      "target": "矢印",
+      "en": "Follow the arrows and you'll reach the exit.",
+      "zh": "順著箭頭走，就能到達出口。"
+    },
+    "tags": ["position", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1637",
+    "zh": ["胡亂", "隨便", "過分"],
+    "ex": {
+      "ja": "知らない人からのメールのリンクを、やたらにクリックしてはいけない。",
+      "furigana": "{知|し}らない{人|ひと}からのメールのリンクを、やたらにクリックしてはいけない。",
+      "target": "やたらに",
+      "en": "You shouldn't carelessly click on links in emails from people you don't know.",
+      "zh": "不可以隨便點開陌生人寄來的電子郵件裡的連結。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "In casual speech also 'awfully, excessively': やたら（と）高い, 最近やたら忙しい."
+  },
+  {
+    "id": "n2-v-1638",
+    "zh": ["藥局", "藥房"],
+    "ex": {
+      "ja": "風邪薬を買いに、駅前の薬局に寄った。",
+      "furigana": "{風邪薬|かぜぐすり}を{買|か}いに、{駅前|えきまえ}の{薬局|やっきょく}に{寄|よ}った。",
+      "target": "薬局",
+      "en": "I stopped by the pharmacy in front of the station to buy some cold medicine.",
+      "zh": "我順路去車站前的藥局買感冒藥。"
+    },
+    "tags": ["health", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1639",
+    "zh": ["打敗", "擊敗", "（草草）做完"],
+    "ex": {
+      "ja": "今日の試合で、去年負けた相手をやっつけた。",
+      "furigana": "{今日|きょう}の{試合|しあい}で、{去年|きょねん}{負|ま}けた{相手|あいて}をやっつけた。",
+      "target": "やっつけた",
+      "en": "In today's game, we beat the team that had defeated us last year.",
+      "zh": "我們在今天的比賽中，打敗了去年贏過我們的隊伍。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2,
+    "note": "Colloquial. Also 'to knock off (a job) quickly': 宿題を一晩でやっつける."
+  },
+  {
+    "id": "n2-v-1640",
+    "zh": ["果然", "還是", "畢竟"],
+    "ex": {
+      "ja": "いろいろ迷ったけど、やっぱり最初に見たかばんを買うことにした。",
+      "furigana": "いろいろ{迷|まよ}ったけど、やっぱり{最初|さいしょ}に{見|み}たかばんを{買|か}うことにした。",
+      "target": "やっぱり",
+      "en": "I went back and forth, but in the end I decided to buy the first bag I'd looked at.",
+      "zh": "猶豫了很久，最後還是決定買一開始看到的那個包包。"
+    },
+    "tags": ["basic"],
+    "freq": 1,
+    "note": "Colloquial form of やはり (N4 n4-v-0014)."
+  },
+  {
+    "id": "n2-v-1641",
+    "zh": ["房東", "屋主"],
+    "ex": {
+      "ja": "家主に相談して、壊れたエアコンを交換してもらった。",
+      "furigana": "{家主|やぬし}に{相談|そうだん}して、{壊|こわ}れたエアコンを{交換|こうかん}してもらった。",
+      "target": "家主",
+      "en": "I talked to my landlord and had the broken air conditioner replaced.",
+      "zh": "我跟房東商量後，請他把壞掉的冷氣換掉了。"
+    },
+    "tags": ["home", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1642",
+    "zh": ["撕破", "弄破"],
+    "ex": {
+      "ja": "子どもが大事な書類を破いてしまった。",
+      "furigana": "{子|こ}どもが{大事|だいじ}な{書類|しょるい}を{破|やぶ}いてしまった。",
+      "target": "破いて",
+      "en": "My child tore up an important document.",
+      "zh": "孩子把重要的文件撕破了。"
+    },
+    "tags": ["daily"],
+    "freq": 2,
+    "note": "Colloquial near-synonym of 破る, used only for tearing paper or cloth (not for breaking rules or promises)."
+  },
+  {
+    "id": "n2-v-1643",
+    "zh": ["不得已", "沒辦法", "無可奈何"],
+    "ex": {
+      "ja": "やむをえない理由がない限り、遅刻は認めません。",
+      "furigana": "やむをえない{理由|りゆう}がない{限|かぎ}り、{遅刻|ちこく}は{認|みと}めません。",
+      "target": "やむをえない",
+      "en": "Lateness won't be accepted unless there's an unavoidable reason.",
+      "zh": "除非有不得已的理由，否則不允許遲到。"
+    },
+    "tags": ["abstract"],
+    "freq": 1,
+    "note": "Usually written やむを得ない."
+  },
+  {
+    "id": "n2-v-1644",
+    "zh": ["軟", "柔軟", "（肉等）嫩"],
+    "ex": {
+      "ja": "この肉は軟らかくて、お年寄りにも食べやすい。",
+      "furigana": "この{肉|にく}は{軟|やわ}らかくて、お{年寄|としよ}りにも{食|た}べやすい。",
+      "target": "軟らかくて",
+      "en": "This meat is tender, so it's easy even for elderly people to eat.",
+      "zh": "這塊肉很嫩，連老人家也容易入口。"
+    },
+    "tags": ["food", "describing"],
+    "freq": 3,
+    "note": "Another spelling of 柔らかい (N4 n4-v-0041). 軟らかい tends to be used for things that are not hard (food, soil), 柔らかい for supple or gentle things."
+  },
+  {
+    "id": "n2-v-1645",
+    "zh": ["遊樂園"],
+    "ex": {
+      "ja": "休みの日に、子どもを連れて遊園地へ行った。",
+      "furigana": "{休|やす}みの{日|ひ}に、{子|こ}どもを{連|つ}れて{遊園地|ゆうえんち}へ{行|い}った。",
+      "target": "遊園地",
+      "en": "On my day off, I took the kids to an amusement park.",
+      "zh": "放假那天，我帶孩子去了遊樂園。"
+    },
+    "tags": ["places", "hobbies"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1646",
+    "zh": ["晚報"],
+    "ex": {
+      "ja": "その事件は、今日の夕刊に大きく載っていた。",
+      "furigana": "その{事件|じけん}は、{今日|きょう}の{夕刊|ゆうかん}に{大|おお}きく{載|の}っていた。",
+      "target": "夕刊",
+      "en": "The incident was covered prominently in today's evening paper.",
+      "zh": "那起事件大篇幅刊登在今天的晚報上。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1647",
+    "zh": ["郵寄", "寄送"],
+    "ex": {
+      "ja": "書類は、今月末までに郵送してください。",
+      "furigana": "{書類|しょるい}は、{今月末|こんげつまつ}までに{郵送|ゆうそう}してください。",
+      "target": "郵送して",
+      "en": "Please mail the documents by the end of this month.",
+      "zh": "請在本月底前郵寄文件。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1648",
+    "zh": ["（夏天傍晚的）陣雨", "西北雨"],
+    "ex": {
+      "ja": "帰り道で急に夕立が降ってきて、服がぬれてしまった。",
+      "furigana": "{帰|かえ}り{道|みち}で{急|きゅう}に{夕立|ゆうだち}が{降|ふ}ってきて、{服|ふく}がぬれてしまった。",
+      "target": "夕立",
+      "en": "A sudden evening shower started on my way home, and my clothes got wet.",
+      "zh": "回家路上突然下起了西北雨，衣服都淋濕了。"
+    },
+    "tags": ["weather"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1649",
+    "zh": ["夕陽", "落日"],
+    "ex": {
+      "ja": "山の向こうに沈んでいく夕日がとてもきれいだった。",
+      "furigana": "{山|やま}の{向|む}こうに{沈|しず}んでいく{夕日|ゆうひ}がとてもきれいだった。",
+      "target": "夕日",
+      "en": "The sun setting behind the mountains was beautiful.",
+      "zh": "沉入山的另一頭的夕陽非常美。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1650",
+    "zh": ["從容不迫", "悠閒", "綽綽有餘"],
+    "ex": {
+      "ja": "仕事を引退した父は、今は田舎で悠々と暮らしている。",
+      "furigana": "{仕事|しごと}を{引退|いんたい}した{父|ちち}は、{今|いま}は{田舎|いなか}で{悠々|ゆうゆう}と{暮|く}らしている。",
+      "target": "悠々",
+      "en": "Since retiring, my father has been living a leisurely life in the countryside.",
+      "zh": "退休的爸爸現在在鄉下過著悠閒的生活。"
+    },
+    "tags": ["describing"],
+    "freq": 3,
+    "note": "Also 'with room to spare': 悠々間に合う. Set phrase 悠々自適 (a leisurely retired life)."
+  },
+  {
+    "id": "n2-v-1651",
+    "zh": ["收費", "付費"],
+    "ex": {
+      "ja": "この駐車場は、土日だけ有料になります。",
+      "furigana": "この{駐車場|ちゅうしゃじょう}は、{土日|どにち}だけ{有料|ゆうりょう}になります。",
+      "target": "有料",
+      "en": "This parking lot charges a fee only on weekends.",
+      "zh": "這個停車場只有週末要收費。"
+    },
+    "tags": ["shopping"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1652",
+    "zh": ["浴衣", "（夏季穿的）棉質和服"],
+    "ex": {
+      "ja": "友達と浴衣を着て、近所の夏祭りに出かけた。",
+      "furigana": "{友達|ともだち}と{浴衣|ゆかた}を{着|き}て、{近所|きんじょ}の{夏祭|なつまつ}りに{出|で}かけた。",
+      "target": "浴衣",
+      "en": "My friend and I put on yukata and went to the local summer festival.",
+      "zh": "我和朋友穿上浴衣，去參加了附近的夏日祭典。"
+    },
+    "tags": ["clothing", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1653",
+    "zh": ["去向", "下落", "行蹤"],
+    "ex": {
+      "ja": "警察は、事件の後に姿を消した男の行方を追っている。",
+      "furigana": "{警察|けいさつ}は、{事件|じけん}の{後|あと}に{姿|すがた}を{消|け}した{男|おとこ}の{行方|ゆくえ}を{追|お}っている。",
+      "target": "行方",
+      "en": "The police are searching for the man who disappeared after the incident.",
+      "zh": "警方正在追查案發後失蹤男子的下落。"
+    },
+    "tags": ["society"],
+    "freq": 2,
+    "note": "Common compound: 行方不明 (missing)."
+  },
+  {
+    "id": "n2-v-1654",
+    "zh": ["熱氣", "水蒸氣"],
+    "ex": {
+      "ja": "できたてのスープから、白い湯気が上がっている。",
+      "furigana": "できたてのスープから、{白|しろ}い{湯気|ゆげ}が{上|あ}がっている。",
+      "target": "湯気",
+      "en": "White steam is rising from the freshly made soup.",
+      "zh": "剛煮好的湯正冒著白色的熱氣。"
+    },
+    "tags": ["food", "home"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1655",
+    "zh": ["輸血"],
+    "ex": {
+      "ja": "事故でけがをした人には、すぐに輸血が必要だった。",
+      "furigana": "{事故|じこ}でけがをした{人|ひと}には、すぐに{輸血|ゆけつ}が{必要|ひつよう}だった。",
+      "target": "輸血",
+      "en": "The person injured in the accident needed a blood transfusion right away.",
+      "zh": "在事故中受傷的人需要立刻輸血。"
+    },
+    "tags": ["health"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1656",
+    "zh": ["運輸", "運送"],
+    "ex": {
+      "ja": "大雪の影響で、荷物の輸送に遅れが出ている。",
+      "furigana": "{大雪|おおゆき}の{影響|えいきょう}で、{荷物|にもつ}の{輸送|ゆそう}に{遅|おく}れが{出|で}ている。",
+      "target": "輸送",
+      "en": "Because of the heavy snow, deliveries of goods are being delayed.",
+      "zh": "受大雪影響，貨物運送出現延誤。"
+    },
+    "tags": ["transport", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1657",
+    "zh": ["疏忽大意", "掉以輕心"],
+    "ex": {
+      "ja": "少しの油断が、大きな事故につながることがある。",
+      "furigana": "{少|すこ}しの{油断|ゆだん}が、{大|おお}きな{事故|じこ}につながることがある。",
+      "target": "油断",
+      "en": "A moment's carelessness can lead to a serious accident.",
+      "zh": "一時的疏忽，有可能釀成重大事故。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1658",
+    "zh": ["（日式）茶杯"],
+    "ex": {
+      "ja": "祖母は、毎朝同じ湯飲みでお茶を飲んでいる。",
+      "furigana": "{祖母|そぼ}は、{毎朝|まいあさ}{同|おな}じ{湯飲|ゆの}みでお{茶|ちゃ}を{飲|の}んでいる。",
+      "target": "湯飲み",
+      "en": "My grandmother drinks her tea from the same teacup every morning.",
+      "zh": "奶奶每天早上都用同一個茶杯喝茶。"
+    },
+    "tags": ["home", "food"],
+    "freq": 3,
+    "note": "Also written 湯呑み. A handleless cup for green tea."
+  },
+  {
+    "id": "n2-v-1659",
+    "zh": ["鬆", "寬鬆、不嚴格", "（坡度）平緩"],
+    "ex": {
+      "ja": "この靴は少し緩いので、ひもをしっかり結んだ。",
+      "furigana": "この{靴|くつ}は{少|すこ}し{緩|ゆる}いので、ひもをしっかり{結|むす}んだ。",
+      "target": "緩い",
+      "en": "These shoes are a little loose, so I tied the laces tightly.",
+      "zh": "這雙鞋有點鬆，所以我把鞋帶綁緊了。"
+    },
+    "tags": ["describing", "clothing"],
+    "freq": 2,
+    "note": "Also 規則が緩い (lenient rules), 緩い坂 (gentle slope)."
+  },
+  {
+    "id": "n2-v-1660",
+    "zh": ["熔岩"],
+    "ex": {
+      "ja": "噴火した山から、溶岩が流れ出している。",
+      "furigana": "{噴火|ふんか}した{山|やま}から、{溶岩|ようがん}が{流|なが}れ{出|だ}している。",
+      "target": "溶岩",
+      "en": "Lava is flowing out of the erupting mountain.",
+      "zh": "熔岩正從噴發的火山流出來。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1661",
+    "zh": ["用語", "術語"],
+    "ex": {
+      "ja": "専門用語が多くて、説明がよくわからなかった。",
+      "furigana": "{専門|せんもん}{用語|ようご}が{多|おお}くて、{説明|せつめい}がよくわからなかった。",
+      "target": "用語",
+      "en": "There were so many technical terms that I couldn't really follow the explanation.",
+      "zh": "專業術語太多，我聽不太懂那個說明。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1662",
+    "zh": ["要點", "大意", "摘要"],
+    "ex": {
+      "ja": "講演の要旨は、ホームページで読むことができます。",
+      "furigana": "{講演|こうえん}の{要旨|ようし}は、ホームページで{読|よ}むことができます。",
+      "target": "要旨",
+      "en": "A summary of the lecture's main points can be read on the website.",
+      "zh": "演講的摘要可以在網站上閱讀。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1663",
+    "zh": ["幼兒", "幼童"],
+    "ex": {
+      "ja": "この薬は、幼児の手の届かない所に置いてください。",
+      "furigana": "この{薬|くすり}は、{幼児|ようじ}の{手|て}の{届|とど}かない{所|ところ}に{置|お}いてください。",
+      "target": "幼児",
+      "en": "Please keep this medicine out of the reach of small children.",
+      "zh": "請將這個藥放在幼兒拿不到的地方。"
+    },
+    "tags": ["people", "family"],
+    "freq": 2,
+    "note": "Homophone of 用事 (N4). Usually a child of about one to six."
+  },
+  {
+    "id": "n2-v-1664",
+    "zh": ["容積", "容量"],
+    "ex": {
+      "ja": "この冷蔵庫は、見た目より容積が大きい。",
+      "furigana": "この{冷蔵庫|れいぞうこ}は、{見|み}た{目|め}より{容積|ようせき}が{大|おお}きい。",
+      "target": "容積",
+      "en": "This refrigerator has a larger capacity than it looks.",
+      "zh": "這台冰箱的容量比外表看起來大。"
+    },
+    "tags": ["describing", "numbers"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1665",
+    "zh": ["幼稚", "不成熟"],
+    "ex": {
+      "ja": "大人なのに、そんな幼稚なことを言うのはやめなさい。",
+      "furigana": "{大人|おとな}なのに、そんな{幼稚|ようち}なことを{言|い}うのはやめなさい。",
+      "target": "幼稚な",
+      "en": "You're an adult, so stop saying such childish things.",
+      "zh": "都已經是大人了，別再說那種幼稚的話。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1666",
+    "zh": ["幼兒園", "幼稚園"],
+    "ex": {
+      "ja": "毎朝、娘を幼稚園に送ってから会社へ行く。",
+      "furigana": "{毎朝|まいあさ}、{娘|むすめ}を{幼稚園|ようちえん}に{送|おく}ってから{会社|かいしゃ}へ{行|い}く。",
+      "target": "幼稚園",
+      "en": "Every morning I drop my daughter off at kindergarten before going to work.",
+      "zh": "我每天早上先送女兒去幼兒園，再去公司。"
+    },
+    "tags": ["school", "family"],
+    "freq": 1
+  },
+  {
+    "id": "n2-v-1667",
+    "zh": ["用途", "用處"],
+    "ex": {
+      "ja": "このかばんは、仕事にも旅行にも使えて用途が広い。",
+      "furigana": "このかばんは、{仕事|しごと}にも{旅行|りょこう}にも{使|つか}えて{用途|ようと}が{広|ひろ}い。",
+      "target": "用途",
+      "en": "This bag works for both business and travel, so it has many uses.",
+      "zh": "這個包包上班和旅行都能用，用途很廣。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1668",
+    "zh": ["服飾店", "洋裝店"],
+    "ex": {
+      "ja": "商店街の小さな洋品店で、セーターを買った。",
+      "furigana": "{商店街|しょうてんがい}の{小|ちい}さな{洋品店|ようひんてん}で、セーターを{買|か}った。",
+      "target": "洋品店",
+      "en": "I bought a sweater at a small clothing store in the shopping street.",
+      "zh": "我在商店街的一家小服飾店買了毛衣。"
+    },
+    "tags": ["shopping", "clothing"],
+    "freq": 3,
+    "note": "Somewhat old-fashioned; younger speakers say 洋服屋 or just the shop name."
+  },
+  {
+    "id": "n2-v-1669",
+    "zh": ["養分", "營養"],
+    "ex": {
+      "ja": "植物は、根から水と養分を吸収する。",
+      "furigana": "{植物|しょくぶつ}は、{根|ね}から{水|みず}と{養分|ようぶん}を{吸収|きゅうしゅう}する。",
+      "target": "養分",
+      "en": "Plants take in water and nutrients through their roots.",
+      "zh": "植物從根部吸收水分和養分。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1670",
+    "zh": ["羊毛"],
+    "ex": {
+      "ja": "このセーターは羊毛でできているので、とても暖かい。",
+      "furigana": "このセーターは{羊毛|ようもう}でできているので、とても{暖|あたた}かい。",
+      "target": "羊毛",
+      "en": "This sweater is made of wool, so it's very warm.",
+      "zh": "這件毛衣是羊毛做的，所以非常保暖。"
+    },
+    "tags": ["clothing"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1671",
+    "zh": ["終於", "好不容易"],
+    "ex": {
+      "ja": "三か月かかって、ようやく新しい仕事に慣れてきた。",
+      "furigana": "{三|さん}か{月|げつ}かかって、ようやく{新|あたら}しい{仕事|しごと}に{慣|な}れてきた。",
+      "target": "ようやく",
+      "en": "It took three months, but I've finally gotten used to my new job.",
+      "zh": "花了三個月，我終於漸漸習慣新工作了。"
+    },
+    "tags": ["time"],
+    "freq": 1,
+    "note": "Also written 漸く."
+  },
+  {
+    "id": "n2-v-1672",
+    "zh": ["要領", "訣竅", "要點"],
+    "ex": {
+      "ja": "初めは時間がかかったが、だんだん要領がわかってきた。",
+      "furigana": "{初|はじ}めは{時間|じかん}がかかったが、だんだん{要領|ようりょう}がわかってきた。",
+      "target": "要領",
+      "en": "It took me a while at first, but I gradually got the hang of it.",
+      "zh": "一開始很花時間，但漸漸抓到訣竅了。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2,
+    "note": "Set phrases: 要領がいい (good at getting things done efficiently), 要領を得ない (not to the point)."
+  },
+  {
+    "id": "n2-v-1673",
+    "zh": ["（接頭詞）翌…、次…", "隔（天、週、年）"],
+    "ex": {
+      "ja": "出張から戻った翌週に、報告書を提出した。",
+      "furigana": "{出張|しゅっちょう}から{戻|もど}った{翌|よく}{週|しゅう}に、{報告書|ほうこくしょ}を{提出|ていしゅつ}した。",
+      "target": "翌",
+      "en": "I handed in my report the week after I got back from the business trip.",
+      "zh": "出差回來的隔週，我交出了報告。"
+    },
+    "tags": ["time"],
+    "freq": 2,
+    "note": "Common: 翌日, 翌朝, 翌週, 翌月, 翌年."
+  },
+  {
+    "id": "n2-v-1674",
+    "zh": ["貪心", "貪婪", "貪心的人"],
+    "ex": {
+      "ja": "全部ほしいなんて、ずいぶん欲張りだね。",
+      "furigana": "{全部|ぜんぶ}ほしいなんて、ずいぶん{欲張|よくば}りだね。",
+      "target": "欲張り",
+      "en": "You want all of them? That's pretty greedy of you.",
+      "zh": "全部都想要，你也太貪心了吧。"
+    },
+    "tags": ["people", "describing"],
+    "freq": 2,
+    "en": ["greedy", "greed", "greedy person"]
+  },
+  {
+    "id": "n2-v-1675",
+    "zh": ["多餘", "不必要", "更加"],
+    "ex": {
+      "ja": "余計なことを言って、彼女を怒らせてしまった。",
+      "furigana": "{余計|よけい}なことを{言|い}って、{彼女|かのじょ}を{怒|おこ}らせてしまった。",
+      "target": "余計な",
+      "en": "I said something I shouldn't have and made her angry.",
+      "zh": "我說了多餘的話，惹她生氣了。"
+    },
+    "tags": ["describing"],
+    "freq": 1,
+    "note": "Also adverb 余計（に） = all the more: 見るなと言われると余計見たくなる."
+  },
+  {
+    "id": "n2-v-1676",
+    "zh": ["寄來", "交給（我）", "派來"],
+    "ex": {
+      "ja": "息子は、留学してから一度も手紙をよこさない。",
+      "furigana": "{息子|むすこ}は、{留学|りゅうがく}してから{一度|いちど}も{手紙|てがみ}をよこさない。",
+      "target": "よこさない",
+      "en": "My son hasn't sent us a single letter since he went abroad to study.",
+      "zh": "兒子出國留學後，一封信也沒寄回來過。"
+    },
+    "tags": ["communication"],
+    "freq": 2,
+    "en": ["to send (to me / us)", "to hand over (to me)"],
+    "note": "The imported gloss only has 'to hand over'; the main sense is something sent or given toward the speaker (手紙をよこす, 電話をよこす, 人をよこす)."
+  },
+  {
+    "id": "n2-v-1677",
+    "zh": ["別處", "別人家", "外人"],
+    "ex": {
+      "ja": "よその家の庭に、勝手に入ってはいけません。",
+      "furigana": "よその{家|いえ}の{庭|にわ}に、{勝手|かって}に{入|はい}ってはいけません。",
+      "target": "よそ",
+      "en": "You mustn't go into other people's gardens without permission.",
+      "zh": "不可以擅自進入別人家的院子。"
+    },
+    "tags": ["position", "people"],
+    "freq": 2,
+    "note": "Also written 余所. よそ見 = looking away (e.g. while driving)."
+  },
+  {
+    "id": "n2-v-1678",
+    "zh": ["十字路口", "四個角"],
+    "ex": {
+      "ja": "次の四つ角を右に曲がると、郵便局があります。",
+      "furigana": "{次|つぎ}の{四|よ}つ{角|かど}を{右|みぎ}に{曲|ま}がると、{郵便局|ゆうびんきょく}があります。",
+      "target": "四つ角",
+      "en": "Turn right at the next intersection and you'll find the post office.",
+      "zh": "在下一個十字路口右轉，就有郵局。"
+    },
+    "tags": ["position", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n2-v-1679",
+    "zh": ["醉漢", "醉鬼"],
+    "ex": {
+      "ja": "夜の電車の中で、酔っ払いが大きな声で歌っていた。",
+      "furigana": "{夜|よる}の{電車|でんしゃ}の{中|なか}で、{酔|よ}っ{払|ぱら}いが{大|おお}きな{声|こえ}で{歌|うた}っていた。",
+      "target": "酔っ払い",
+      "en": "A drunk was singing loudly on the train one night.",
+      "zh": "晚上的電車裡，有個醉漢在大聲唱歌。"
+    },
+    "tags": ["people", "transport"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1680",
+    "zh": ["預備", "備用", "準備"],
+    "ex": {
+      "ja": "念のため、予備の電池をかばんに入れておいた。",
+      "furigana": "{念|ねん}のため、{予備|よび}の{電池|でんち}をかばんに{入|い}れておいた。",
+      "target": "予備",
+      "en": "Just in case, I put some spare batteries in my bag.",
+      "zh": "以防萬一，我在包包裡放了備用電池。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  }
+]

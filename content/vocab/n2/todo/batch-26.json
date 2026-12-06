@@ -57,7 +57,7 @@
   },
   {
     "id": "n2-v-1505",
-    "word": "坊っちゃん",
+    "word": "坊ちゃん",
     "reading": "ぼっちゃん",
     "pos": [
       "n"
@@ -67,7 +67,10 @@
       "boy",
       "young master"
     ],
-    "hint": "son (of others)"
+    "hint": "son (of others)",
+    "alt": [
+      "坊っちゃん"
+    ]
   },
   {
     "id": "n2-v-1506",
@@ -692,7 +695,7 @@
   },
   {
     "id": "n2-v-1549",
-    "word": "見掛け",
+    "word": "見かけ",
     "reading": "みかけ",
     "pos": [
       "n"
@@ -700,7 +703,10 @@
     "en": [
       "outward appearance"
     ],
-    "hint": "outward appearance"
+    "hint": "outward appearance",
+    "alt": [
+      "見掛け"
+    ]
   },
   {
     "id": "n2-v-1550",
@@ -839,7 +845,7 @@
   },
   {
     "id": "n2-v-1560",
-    "word": "見詰める",
+    "word": "見つめる",
     "reading": "みつめる",
     "pos": [
       "v1",
@@ -850,6 +856,9 @@
       "to gaze (at)",
       "to look hard (at)"
     ],
-    "hint": "to stare at, to gaze at"
+    "hint": "to stare at, to gaze at",
+    "alt": [
+      "見詰める"
+    ]
   }
 ]

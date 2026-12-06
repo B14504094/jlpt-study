@@ -142,7 +142,7 @@
   },
   {
     "id": "n2-v-1091",
-    "word": "塵紙",
+    "word": "ちり紙",
     "reading": "ちりがみ",
     "pos": [
       "n"
@@ -151,7 +151,10 @@
       "tissue paper",
       "toilet paper"
     ],
-    "hint": "tissue paper, toilet paper"
+    "hint": "tissue paper, toilet paper",
+    "alt": [
+      "塵紙"
+    ]
   },
   {
     "id": "n2-v-1092",
@@ -531,7 +534,7 @@
   },
   {
     "id": "n2-v-1117",
-    "word": "吊す",
+    "word": "吊るす",
     "reading": "つるす",
     "pos": [
       "v5",
@@ -541,7 +544,10 @@
       "to hang",
       "to hang up"
     ],
-    "hint": "to hang"
+    "hint": "to hang",
+    "alt": [
+      "吊す"
+    ]
   },
   {
     "id": "n2-v-1118",
@@ -763,21 +769,6 @@
   {
     "id": "n2-v-1133",
     "word": "的確",
-    "reading": "てきかく",
-    "pos": [
-      "n",
-      "adj-na"
-    ],
-    "en": [
-      "accurate",
-      "precise",
-      "exact"
-    ],
-    "hint": "precise, accurate"
-  },
-  {
-    "id": "n2-v-1134",
-    "word": "適確",
     "reading": "てきかく",
     "pos": [
       "n",
