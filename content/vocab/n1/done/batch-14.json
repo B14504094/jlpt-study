@@ -1,0 +1,793 @@
+[
+  {
+    "id": "n1-v-0781",
+    "zh": ["傳閱", "輪流閱覽"],
+    "ex": {
+      "ja": "会議の資料は部内で回覧したあと、総務に返してください。",
+      "furigana": "{会議|かいぎ}の{資料|しりょう}は{部内|ぶない}で{回覧|かいらん}したあと、{総務|そうむ}に{返|かえ}してください。",
+      "target": "回覧した",
+      "en": "After circulating the meeting materials within the department, please return them to General Affairs.",
+      "zh": "會議資料在部門內傳閱後，請交還給總務。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0782",
+    "zh": ["概要、大略", "梗概"],
+    "ex": {
+      "ja": "まず計画の概略を説明し、その後で詳しい日程をお話しします。",
+      "furigana": "まず{計画|けいかく}の{概略|がいりゃく}を{説明|せつめい}し、その{後|あと}で{詳|くわ}しい{日程|にってい}をお{話|はな}しします。",
+      "target": "概略",
+      "en": "I'll first explain the outline of the plan, then go over the detailed schedule.",
+      "zh": "我先說明計畫的概要，之後再談詳細的日程。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0783",
+    "zh": ["洋流", "海流"],
+    "ex": {
+      "ja": "暖かい海流の影響で、この地域は冬でも比較的温暖だ。",
+      "furigana": "{暖|あたた}かい{海流|かいりゅう}の{影響|えいきょう}で、この{地域|ちいき}は{冬|ふゆ}でも{比較的|ひかくてき}{温暖|おんだん}だ。",
+      "target": "海流",
+      "en": "Thanks to a warm ocean current, this region is relatively mild even in winter.",
+      "zh": "受暖流影響，這個地區即使冬天也相對溫暖。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0784",
+    "zh": ["改良", "改善"],
+    "ex": {
+      "ja": "品種改良を重ねて、寒さに強い米が生まれた。",
+      "furigana": "{品種|ひんしゅ}{改良|かいりょう}を{重|かさ}ねて、{寒|さむ}さに{強|つよ}い{米|こめ}が{生|う}まれた。",
+      "target": "改良",
+      "en": "Repeated selective breeding produced a rice variety that resists cold.",
+      "zh": "經過多次品種改良，培育出耐寒的稻米。"
+    },
+    "tags": ["technology", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0785",
+    "zh": ["電路", "迴路"],
+    "ex": {
+      "ja": "回路の一部がショートして、機械が動かなくなった。",
+      "furigana": "{回路|かいろ}の{一部|いちぶ}がショートして、{機械|きかい}が{動|うご}かなくなった。",
+      "target": "回路",
+      "en": "Part of the circuit shorted out and the machine stopped working.",
+      "zh": "電路有一部分短路，機器就無法運作了。"
+    },
+    "tags": ["technology"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0786",
+    "zh": ["海路", "海上航線"],
+    "ex": {
+      "ja": "昔は、この島へ行くには海路しかなかった。",
+      "furigana": "{昔|むかし}は、この{島|しま}へ{行|い}くには{海路|かいろ}しかなかった。",
+      "target": "海路",
+      "en": "In the old days, the only way to get to this island was by sea.",
+      "zh": "以前要到這座島，只能走海路。"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0787",
+    "zh": ["反省、自省"],
+    "ex": {
+      "ja": "人を批判する前に、まず自分の行いを省みるべきだ。",
+      "furigana": "{人|ひと}を{批判|ひはん}する{前|まえ}に、まず{自分|じぶん}の{行|おこな}いを{省|かえり}みるべきだ。",
+      "target": "省みる",
+      "en": "Before criticizing others, you should first reflect on your own conduct.",
+      "zh": "批評別人之前，應該先反省自己的行為。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0788",
+    "zh": ["回顧、回首", "顧及、考慮（多用否定）"],
+    "ex": {
+      "ja": "創業からの五十年を顧みて、社長は社員への感謝を述べた。",
+      "furigana": "{創業|そうぎょう}からの{五十年|ごじゅうねん}を{顧|かえり}みて、{社長|しゃちょう}は{社員|しゃいん}への{感謝|かんしゃ}を{述|の}べた。",
+      "target": "顧みて",
+      "en": "Looking back on the fifty years since the company's founding, the president expressed his gratitude to the employees.",
+      "zh": "回顧創業以來的五十年，總經理向員工表達感謝。"
+    },
+    "tags": ["abstract", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0789",
+    "zh": ["表情、神色", "長相、相貌"],
+    "ex": {
+      "ja": "結果を聞いた彼は、急に真剣な顔付きになった。",
+      "furigana": "{結果|けっか}を{聞|き}いた{彼|かれ}は、{急|きゅう}に{真剣|しんけん}な{顔付|かおつ}きになった。",
+      "target": "顔付き",
+      "en": "When he heard the results, his expression suddenly turned serious.",
+      "zh": "他聽到結果後，表情突然變得嚴肅起來。"
+    },
+    "tags": ["body", "feelings"],
+    "freq": 2,
+    "note": "Usually written 顔つき today."
+  },
+  {
+    "id": "n1-v-0790",
+    "zh": ["課外"],
+    "ex": {
+      "ja": "課外活動を通じて、学年を越えた友人ができた。",
+      "furigana": "{課外|かがい}{活動|かつどう}を{通|つう}じて、{学年|がくねん}を{越|こ}えた{友人|ゆうじん}ができた。",
+      "target": "課外",
+      "en": "Through extracurricular activities, I made friends across different years.",
+      "zh": "透過課外活動，我交到了不同年級的朋友。"
+    },
+    "tags": ["school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0791",
+    "zh": ["懸掛、升起（旗子等）", "揭示、標舉（目標、口號）", "刊登"],
+    "ex": {
+      "ja": "新しい市長は、「子育てしやすい町」を目標に掲げた。",
+      "furigana": "{新|あたら}しい{市長|しちょう}は、「{子育|こそだ}てしやすい{町|まち}」を{目標|もくひょう}に{掲|かか}げた。",
+      "target": "掲げた",
+      "en": "The new mayor set \"a town where it's easy to raise children\" as the goal.",
+      "zh": "新市長以「容易養育孩子的城鎮」為目標。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0792",
+    "zh": ["腳跟", "鞋跟"],
+    "ex": {
+      "ja": "新しい靴が合わなくて、かかとに靴ずれができた。",
+      "furigana": "{新|あたら}しい{靴|くつ}が{合|あ}わなくて、かかとに{靴|くつ}ずれができた。",
+      "target": "かかと",
+      "en": "My new shoes didn't fit, and I got a blister on my heel.",
+      "zh": "新鞋不合腳，腳跟磨出了水泡。"
+    },
+    "tags": ["body", "clothing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0793",
+    "zh": ["記下、抄下", "聽寫"],
+    "ex": {
+      "ja": "電話で聞いた住所を、急いでメモに書き取った。",
+      "furigana": "{電話|でんわ}で{聞|き}いた{住所|じゅうしょ}を、{急|いそ}いでメモに{書|か}き{取|と}った。",
+      "target": "書き取った",
+      "en": "I quickly wrote down the address I'd been given over the phone.",
+      "zh": "我趕緊把電話裡聽到的地址記在便條紙上。"
+    },
+    "tags": ["communication", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0794",
+    "zh": ["攪拌、攪動", "亂翻", "攪亂、擾亂"],
+    "ex": {
+      "ja": "鍋の底が焦げないように、ときどき木べらで掻き回してください。",
+      "furigana": "{鍋|なべ}の{底|そこ}が{焦|こ}げないように、ときどき{木|き}べらで{掻|か}き{回|まわ}してください。",
+      "target": "掻き回して",
+      "en": "Stir it now and then with a wooden spatula so the bottom of the pot doesn't burn.",
+      "zh": "請不時用木鏟攪拌，以免鍋底燒焦。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 2,
+    "note": "掻 is not a jōyō kanji; usually written かき回す. Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-0795",
+    "zh": ["（計算漢字筆畫的量詞）畫"],
+    "ex": {
+      "ja": "「左」と「右」は、どちらも5画だが、書き順が違う。",
+      "furigana": "「{左|ひだり}」と「{右|みぎ}」は、どちらも5{画|かく}だが、{書|か}き{順|じゅん}が{違|ちが}う。",
+      "target": "画",
+      "en": "The characters for \"left\" and \"right\" both have five strokes, but their stroke order is different.",
+      "zh": "「左」和「右」都是五畫，但筆順不同。"
+    },
+    "tags": ["basic", "school"],
+    "freq": 3,
+    "note": "Same spelling as N2 〜画 (が, n2-v-0010, 'picture'); here it is the stroke counter read かく."
+  },
+  {
+    "id": "n1-v-0796",
+    "zh": ["學術與藝術", "學藝、文藝"],
+    "ex": {
+      "ja": "小学校の学芸会で、娘は主役を演じた。",
+      "furigana": "{小学校|しょうがっこう}の{学芸|がくげい}{会|かい}で、{娘|むすめ}は{主役|しゅやく}を{演|えん}じた。",
+      "target": "学芸",
+      "en": "At the elementary school's arts festival, my daughter played the lead role.",
+      "zh": "在小學的學藝成果發表會上，女兒演了主角。"
+    },
+    "tags": ["school", "culture"],
+    "freq": 3,
+    "note": "Mostly met in compounds: 学芸会 (school arts festival), 学芸員 (museum curator), 学芸欄."
+  },
+  {
+    "id": "n1-v-0797",
+    "zh": ["差距、落差", "貧富差距"],
+    "ex": {
+      "ja": "都市と地方の所得格差は、年々広がっている。",
+      "furigana": "{都市|とし}と{地方|ちほう}の{所得|しょとく}{格差|かくさ}は、{年々|ねんねん}{広|ひろ}がっている。",
+      "target": "格差",
+      "en": "The income gap between cities and rural areas widens year by year.",
+      "zh": "都市與地方的所得差距逐年擴大。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0798",
+    "zh": ["擴散", "（資訊）散播、轉傳"],
+    "ex": {
+      "ja": "根拠のないうわさが、SNSであっという間に拡散した。",
+      "furigana": "{根拠|こんきょ}のないうわさが、SNSであっという{間|ま}に{拡散|かくさん}した。",
+      "target": "拡散した",
+      "en": "A baseless rumor spread across social media in no time.",
+      "zh": "毫無根據的謠言在社群網站上一下子就擴散開來。"
+    },
+    "tags": ["technology", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0799",
+    "zh": ["學士"],
+    "ex": {
+      "ja": "彼女は文学部で学士号を取得したあと、大学院に進んだ。",
+      "furigana": "{彼女|かのじょ}は{文学|ぶんがく}{部|ぶ}で{学士|がくし}{号|ごう}を{取得|しゅとく}したあと、{大学院|だいがくいん}に{進|すす}んだ。",
+      "target": "学士",
+      "en": "After earning her bachelor's degree in literature, she went on to graduate school.",
+      "zh": "她在文學院取得學士學位後，進入了研究所。"
+    },
+    "tags": ["school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0800",
+    "zh": ["各種、各式各樣"],
+    "ex": {
+      "ja": "当店では、各種クレジットカードがご利用いただけます。",
+      "furigana": "{当店|とうてん}では、{各種|かくしゅ}クレジットカードがご{利用|りよう}いただけます。",
+      "target": "各種",
+      "en": "We accept all major credit cards.",
+      "zh": "本店可使用各種信用卡。"
+    },
+    "tags": ["describing", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0801",
+    "zh": ["隔週、每隔一週"],
+    "ex": {
+      "ja": "この雑誌は隔週の水曜日に発売される。",
+      "furigana": "この{雑誌|ざっし}は{隔週|かくしゅう}の{水曜日|すいようび}に{発売|はつばい}される。",
+      "target": "隔週",
+      "en": "This magazine comes out every other Wednesday.",
+      "zh": "這本雜誌每隔一週的星期三發行。"
+    },
+    "tags": ["time"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0802",
+    "zh": ["確信、堅信", "把握、信心"],
+    "ex": {
+      "ja": "証拠がそろい、刑事は彼が犯人だと確信した。",
+      "furigana": "{証拠|しょうこ}がそろい、{刑事|けいじ}は{彼|かれ}が{犯人|はんにん}だと{確信|かくしん}した。",
+      "target": "確信した",
+      "en": "With all the evidence in place, the detective was convinced he was the culprit.",
+      "zh": "證據齊全後，刑警確信他就是犯人。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0803",
+    "zh": ["革新", "創新"],
+    "ex": {
+      "ja": "技術の革新によって、私たちの働き方は大きく変わった。",
+      "furigana": "{技術|ぎじゅつ}の{革新|かくしん}によって、{私|わたし}たちの{働|はたら}き{方|かた}は{大|おお}きく{変|か}わった。",
+      "target": "革新",
+      "en": "Technological innovation has greatly changed the way we work.",
+      "zh": "技術革新大大改變了我們的工作方式。"
+    },
+    "tags": ["technology", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0804",
+    "zh": ["學說", "理論"],
+    "ex": {
+      "ja": "恐竜の絶滅については、いくつかの学説がある。",
+      "furigana": "{恐竜|きょうりゅう}の{絶滅|ぜつめつ}については、いくつかの{学説|がくせつ}がある。",
+      "target": "学説",
+      "en": "There are several theories about the extinction of the dinosaurs.",
+      "zh": "關於恐龍的滅絕，有幾種學說。"
+    },
+    "tags": ["abstract", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0805",
+    "zh": ["確定", "決定、定案"],
+    "ex": {
+      "ja": "開票の結果、彼の当選が確定した。",
+      "furigana": "{開票|かいひょう}の{結果|けっか}、{彼|かれ}の{当選|とうせん}が{確定|かくてい}した。",
+      "target": "確定した",
+      "en": "When the votes were counted, his election was confirmed.",
+      "zh": "開票結果出爐，他確定當選。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0806",
+    "zh": ["雞尾酒"],
+    "ex": {
+      "ja": "バーテンダーに、甘くて飲みやすいカクテルを作ってもらった。",
+      "furigana": "バーテンダーに、{甘|あま}くて{飲|の}みやすいカクテルを{作|つく}ってもらった。",
+      "target": "カクテル",
+      "en": "I had the bartender make me a sweet, easy-to-drink cocktail.",
+      "zh": "我請調酒師幫我調了一杯甜甜的、容易入口的雞尾酒。"
+    },
+    "tags": ["food", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0807",
+    "zh": ["獲得、取得", "爭取到"],
+    "ex": {
+      "ja": "日本代表は、この大会で金メダルを三つ獲得した。",
+      "furigana": "{日本|にほん}{代表|だいひょう}は、この{大会|たいかい}で{金|きん}メダルを{三|みっ}つ{獲得|かくとく}した。",
+      "target": "獲得した",
+      "en": "The Japanese team won three gold medals at this tournament.",
+      "zh": "日本代表隊在這次比賽中獲得了三面金牌。"
+    },
+    "tags": ["society", "hobbies"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0808",
+    "zh": ["樂譜", "譜"],
+    "ex": {
+      "ja": "彼は楽譜が読めないのに、一度聞いた曲をすぐにピアノで弾ける。",
+      "furigana": "{彼|かれ}は{楽譜|がくふ}が{読|よ}めないのに、{一度|いちど}{聞|き}いた{曲|きょく}をすぐにピアノで{弾|ひ}ける。",
+      "target": "楽譜",
+      "en": "He can't read music, yet he can play a tune on the piano right after hearing it once.",
+      "zh": "他雖然看不懂樂譜，但聽過一次的曲子馬上就能用鋼琴彈出來。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0809",
+    "zh": ["確保", "取得、保住"],
+    "ex": {
+      "ja": "災害に備えて、三日分の飲み水を確保しておきましょう。",
+      "furigana": "{災害|さいがい}に{備|そな}えて、{三日|みっか}{分|ぶん}の{飲|の}み{水|みず}を{確保|かくほ}しておきましょう。",
+      "target": "確保して",
+      "en": "To prepare for disasters, make sure you have three days' worth of drinking water.",
+      "zh": "為了防範災害，先準備好三天份的飲用水吧。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0810",
+    "zh": ["革命"],
+    "ex": {
+      "ja": "スマートフォンの登場は、人々の生活に革命をもたらした。",
+      "furigana": "スマートフォンの{登場|とうじょう}は、{人々|ひとびと}の{生活|せいかつ}に{革命|かくめい}をもたらした。",
+      "target": "革命",
+      "en": "The arrival of the smartphone brought a revolution to people's lives.",
+      "zh": "智慧型手機的問世為人們的生活帶來了革命。"
+    },
+    "tags": ["society", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0811",
+    "zh": ["確立、建立"],
+    "ex": {
+      "ja": "彼は長年の研究の末、新しい治療法を確立した。",
+      "furigana": "{彼|かれ}は{長年|ながねん}の{研究|けんきゅう}の{末|すえ}、{新|あたら}しい{治療|ちりょう}{法|ほう}を{確立|かくりつ}した。",
+      "target": "確立した",
+      "en": "After years of research, he established a new method of treatment.",
+      "zh": "他經過多年研究，終於確立了新的治療方法。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0812",
+    "zh": ["賭、打賭", "賭博", "冒險的嘗試、賭注"],
+    "ex": {
+      "ja": "貯金をすべてつぎ込んで店を開くのは、大きな賭けだった。",
+      "furigana": "{貯金|ちょきん}をすべてつぎ{込|こ}んで{店|みせ}を{開|ひら}くのは、{大|おお}きな{賭|か}けだった。",
+      "target": "賭け",
+      "en": "Pouring all my savings into opening a shop was a big gamble.",
+      "zh": "把所有存款都投入開店，是一場很大的賭注。"
+    },
+    "tags": ["abstract", "hobbies"],
+    "freq": 2,
+    "note": "List spelling 賭 drops the okurigana; the usual spelling is 賭け (used in the sentence)."
+  },
+  {
+    "id": "n1-v-0813",
+    "zh": ["賒帳、賒欠", "（接頭）賒…"],
+    "en": ["credit (selling or buying on account)", "on credit"],
+    "ex": {
+      "ja": "この問屋では、長年の取引先に限って掛け売りをしている。",
+      "furigana": "この{問屋|とんや}では、{長年|ながねん}の{取引先|とりひきさき}に{限|かぎ}って{掛|か}け{売|う}りをしている。",
+      "target": "掛け",
+      "en": "This wholesaler sells on credit only to longtime business partners.",
+      "zh": "這家批發商只對長期往來的客戶賒帳銷售。"
+    },
+    "tags": ["shopping", "work"],
+    "freq": 3,
+    "note": "List shows 掛〜 with the hint 'credit', but the imported glosses (hanger, holder, in the middle of) belong to the suffix 〜掛け (n1-v-0814). The credit sense is 掛け (かけ): 掛け売り, 掛けで買う; in accounting 売掛金 / 買掛金. Somewhat dated in daily life; overlaps with n1-v-0814, consider merging or dropping."
+  },
+  {
+    "id": "n1-v-0814",
+    "zh": ["（接尾）…架、…掛鉤"],
+    "ex": {
+      "ja": "玄関にコート掛けを置いたら、部屋がすっきりした。",
+      "furigana": "{玄関|げんかん}にコート{掛|か}けを{置|お}いたら、{部屋|へや}がすっきりした。",
+      "target": "掛け",
+      "en": "After I put a coat rack in the entryway, the place looked much tidier.",
+      "zh": "在玄關放了衣帽架之後，屋裡變得清爽多了。"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0815",
+    "zh": ["懸崖", "峭壁"],
+    "ex": {
+      "ja": "大雨で崖が崩れ、道路が通行止めになった。",
+      "furigana": "{大雨|おおあめ}で{崖|がけ}が{崩|くず}れ、{道路|どうろ}が{通行止|つうこうど}めになった。",
+      "target": "崖",
+      "en": "The heavy rain brought down part of a cliff, and the road was closed.",
+      "zh": "大雨造成山崖坍塌，道路封閉了。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0816",
+    "zh": ["快跑、跑步", "匆匆忙忙"],
+    "ex": {
+      "ja": "発車のベルが鳴り、駆け足でホームに向かった。",
+      "furigana": "{発車|はっしゃ}のベルが{鳴|な}り、{駆|か}け{足|あし}でホームに{向|む}かった。",
+      "target": "駆け足",
+      "en": "The departure bell rang, and I ran to the platform.",
+      "zh": "發車鈴聲響起，我快步跑向月台。"
+    },
+    "tags": ["daily", "transport"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0817",
+    "zh": ["家計、家庭收支", "家庭經濟"],
+    "ex": {
+      "ja": "物価の上昇が、多くの家庭の家計を圧迫している。",
+      "furigana": "{物価|ぶっか}の{上昇|じょうしょう}が、{多|おお}くの{家庭|かてい}の{家計|かけい}を{圧迫|あっぱく}している。",
+      "target": "家計",
+      "en": "Rising prices are squeezing the budgets of many households.",
+      "zh": "物價上漲正壓迫著許多家庭的家計。"
+    },
+    "tags": ["family", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0818",
+    "zh": ["賽跑"],
+    "ex": {
+      "ja": "運動会のかけっこで、息子は一等になって大喜びだった。",
+      "furigana": "{運動会|うんどうかい}のかけっこで、{息子|むすこ}は{一等|いっとう}になって{大喜|おおよろこ}びだった。",
+      "target": "かけっこ",
+      "en": "My son came first in the footrace at sports day and was overjoyed.",
+      "zh": "兒子在運動會的賽跑中得了第一名，高興得不得了。"
+    },
+    "tags": ["hobbies", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0819",
+    "zh": ["加工", "處理"],
+    "ex": {
+      "ja": "この工場では、地元でとれた魚を缶詰に加工している。",
+      "furigana": "この{工場|こうじょう}では、{地元|じもと}でとれた{魚|さかな}を{缶詰|かんづめ}に{加工|かこう}している。",
+      "target": "加工している",
+      "en": "This factory processes locally caught fish into canned goods.",
+      "zh": "這間工廠把當地捕獲的魚加工製成罐頭。"
+    },
+    "tags": ["work", "food"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0820",
+    "zh": ["化合", "化學結合"],
+    "ex": {
+      "ja": "水は、水素と酸素が化合してできる。",
+      "furigana": "{水|みず}は、{水素|すいそ}と{酸素|さんそ}が{化合|かごう}してできる。",
+      "target": "化合して",
+      "en": "Water is formed when hydrogen and oxygen combine chemically.",
+      "zh": "水是由氫和氧化合而成的。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0821",
+    "zh": ["體積大、佔空間", "笨重"],
+    "ex": {
+      "ja": "冬服はかさばるので、旅行のときは荷物が多くなる。",
+      "furigana": "{冬服|ふゆふく}はかさばるので、{旅行|りょこう}のときは{荷物|にもつ}が{多|おお}くなる。",
+      "target": "かさばる",
+      "en": "Winter clothes are bulky, so I end up with a lot of luggage when traveling.",
+      "zh": "冬天的衣服很佔空間，所以旅行時行李會變多。"
+    },
+    "tags": ["describing", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0822",
+    "zh": ["（費用等）增加、增多", "（金額）膨脹"],
+    "ex": {
+      "ja": "引っ越しや家具の購入で、今月は出費がかさんだ。",
+      "furigana": "{引|ひ}っ{越|こ}しや{家具|かぐ}の{購入|こうにゅう}で、{今月|こんげつ}は{出費|しゅっぴ}がかさんだ。",
+      "target": "かさんだ",
+      "en": "With the move and buying furniture, my expenses piled up this month.",
+      "zh": "因為搬家和買家具，這個月開銷變大了。"
+    },
+    "tags": ["shopping", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0823",
+    "zh": ["條列式", "逐條列出"],
+    "ex": {
+      "ja": "会議で決まったことを、箇条書きにしてメールで共有した。",
+      "furigana": "{会議|かいぎ}で{決|き}まったことを、{箇条|かじょう}{書|が}きにしてメールで{共有|きょうゆう}した。",
+      "target": "箇条書き",
+      "en": "I put the decisions from the meeting into bullet points and shared them by email.",
+      "zh": "我把會議上決定的事項條列出來，用電子郵件分享給大家。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 2,
+    "note": "List spelling 箇条書 drops the okurigana; the usual spelling is 箇条書き (used in the sentence)."
+  },
+  {
+    "id": "n1-v-0824",
+    "zh": ["頭、頭部", "首領、頭目", "排在最前面的（人）"],
+    "ex": {
+      "ja": "長男の十歳を頭に、彼女には三人の子どもがいる。",
+      "furigana": "{長男|ちょうなん}の{十歳|じゅっさい}を{頭|かしら}に、{彼女|かのじょ}には{三人|さんにん}の{子|こ}どもがいる。",
+      "target": "頭",
+      "en": "She has three children, the eldest being her ten-year-old son.",
+      "zh": "她有三個孩子，最大的是十歲的長子。"
+    },
+    "tags": ["people", "body"],
+    "freq": 3,
+    "note": "Same spelling as N5 頭 (あたま, n5-v-0020); learners will read あたま. かしら is mostly met in set uses: 〜を頭に 'with … as the eldest / first', 頭文字, 尾頭付き, お頭 'boss'."
+  },
+  {
+    "id": "n1-v-0825",
+    "zh": ["微弱、隱約", "模糊、些微"],
+    "ex": {
+      "ja": "遠くから、かすかに波の音が聞こえてくる。",
+      "furigana": "{遠|とお}くから、かすかに{波|なみ}の{音|おと}が{聞|き}こえてくる。",
+      "target": "かすかに",
+      "en": "The faint sound of waves drifts over from far away.",
+      "zh": "遠處隱約傳來海浪的聲音。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0826",
+    "zh": ["起霧、朦朧", "（視線）模糊"],
+    "ex": {
+      "ja": "春の日差しの中、遠くの山がかすんで見える。",
+      "furigana": "{春|はる}の{日差|ひざ}しの{中|なか}、{遠|とお}くの{山|やま}がかすんで{見|み}える。",
+      "target": "かすんで",
+      "en": "In the spring sunshine, the distant mountains look hazy.",
+      "zh": "在春日陽光中，遠方的山看起來朦朦朧朧的。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0827",
+    "zh": ["擦過、掠過", "輕輕碰到"],
+    "ex": {
+      "ja": "車のドアを電柱にかすって、小さな傷がついた。",
+      "furigana": "{車|くるま}のドアを{電柱|でんちゅう}にかすって、{小|ちい}さな{傷|きず}がついた。",
+      "target": "かすって",
+      "en": "I grazed the car door against a utility pole and it got a small scratch.",
+      "zh": "車門擦到電線桿，留下了一道小刮痕。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "alt 擦る is also the spelling of する (n3-v-2018) and こする (n2-v-0600); かする is usually written in kana (rarely 掠る)."
+  },
+  {
+    "id": "n1-v-0828",
+    "zh": ["火星"],
+    "ex": {
+      "ja": "火星に人類が住める日は、本当に来るのだろうか。",
+      "furigana": "{火星|かせい}に{人類|じんるい}が{住|す}める{日|ひ}は、{本当|ほんとう}に{来|く}るのだろうか。",
+      "target": "火星",
+      "en": "Will the day really come when humans can live on Mars?",
+      "zh": "人類能住在火星上的那一天，真的會到來嗎？"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0829",
+    "zh": ["化石", "石化"],
+    "ex": {
+      "ja": "この地層からは、約一億年前の恐竜の化石が見つかっている。",
+      "furigana": "この{地層|ちそう}からは、{約|やく}{一億年|いちおくねん}{前|まえ}の{恐竜|きょうりゅう}の{化石|かせき}が{見|み}つかっている。",
+      "target": "化石",
+      "en": "Dinosaur fossils from about 100 million years ago have been found in this rock layer.",
+      "zh": "在這個地層中發現了大約一億年前的恐龍化石。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0830",
+    "zh": ["河川", "河流"],
+    "ex": {
+      "ja": "台風の接近に伴い、河川の増水に十分注意してください。",
+      "furigana": "{台風|たいふう}の{接近|せっきん}に{伴|ともな}い、{河川|かせん}の{増水|ぞうすい}に{十分|じゅうぶん}{注意|ちゅうい}してください。",
+      "target": "河川",
+      "en": "As the typhoon approaches, please be very careful of rising river levels.",
+      "zh": "隨著颱風接近，請嚴加注意河川水位上漲。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0831",
+    "zh": ["化學纖維", "化纖"],
+    "ex": {
+      "ja": "このシャツは化繊なので、洗ってもすぐに乾く。",
+      "furigana": "このシャツは{化繊|かせん}なので、{洗|あら}ってもすぐに{乾|かわ}く。",
+      "target": "化繊",
+      "en": "This shirt is synthetic, so it dries quickly after washing.",
+      "zh": "這件襯衫是化纖材質，所以洗了很快就乾。"
+    },
+    "tags": ["clothing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0832",
+    "zh": ["人口稀少、人口外流", "過疏"],
+    "ex": {
+      "ja": "過疎化が進む村では、小学校の閉校が相次いでいる。",
+      "furigana": "{過疎|かそ}{化|か}が{進|すす}む{村|むら}では、{小学校|しょうがっこう}の{閉校|へいこう}が{相次|あいつ}いでいる。",
+      "target": "過疎",
+      "en": "In villages where depopulation is advancing, elementary schools are closing one after another.",
+      "zh": "在人口外流日益嚴重的村莊，小學接連廢校。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0833",
+    "zh": ["（接頭）單、一邊的（成對中的一個）", "不完全、些許"],
+    "ex": {
+      "ja": "片手でスマホを操作しながら自転車に乗るのは危険だ。",
+      "furigana": "{片手|かたて}でスマホを{操作|そうさ}しながら{自転車|じてんしゃ}に{乗|の}るのは{危険|きけん}だ。",
+      "target": "片",
+      "en": "Riding a bike while using your phone with one hand is dangerous.",
+      "zh": "一邊單手操作手機一邊騎腳踏車很危險。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0834",
+    "zh": ["隻字片語", "（語言）不流利、結結巴巴"],
+    "ex": {
+      "ja": "留学したばかりのころは、片言の英語で何とか買い物をしていた。",
+      "furigana": "{留学|りゅうがく}したばかりのころは、{片言|かたこと}の{英語|えいご}で{何|なん}とか{買|か}い{物|もの}をしていた。",
+      "target": "片言",
+      "en": "When I'd just started studying abroad, I got by shopping in broken English.",
+      "zh": "剛去留學時，我用結結巴巴的英語勉強買東西。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0835",
+    "zh": ["使傾斜、傾倒", "傾注（心力）", "專心（傾聽）"],
+    "ex": {
+      "ja": "社長は、若手社員の意見にも熱心に耳を傾ける。",
+      "furigana": "{社長|しゃちょう}は、{若手|わかて}{社員|しゃいん}の{意見|いけん}にも{熱心|ねっしん}に{耳|みみ}を{傾|かたむ}ける。",
+      "target": "傾ける",
+      "en": "The president listens closely even to the opinions of young employees.",
+      "zh": "總經理對年輕員工的意見也會認真傾聽。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0836",
+    "zh": ["使凝固、使變硬", "鞏固、加強", "確定（決心、方針）"],
+    "ex": {
+      "ja": "彼は悩んだ末、会社を辞めて独立する決意を固めた。",
+      "furigana": "{彼|かれ}は{悩|なや}んだ{末|すえ}、{会社|かいしゃ}を{辞|や}めて{独立|どくりつ}する{決意|けつい}を{固|かた}めた。",
+      "target": "固めた",
+      "en": "After much agonizing, he made up his mind to quit the company and go independent.",
+      "zh": "他苦惱許久，終於下定決心辭職自行創業。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0837",
+    "zh": ["旁邊、身旁", "（在做某事的）同時、之餘"],
+    "ex": {
+      "ja": "彼女は会社勤めの傍ら、週末は小説を書いている。",
+      "furigana": "{彼女|かのじょ}は{会社|かいしゃ}{勤|づと}めの{傍|かたわ}ら、{週末|しゅうまつ}は{小説|しょうせつ}を{書|か}いている。",
+      "target": "傍ら",
+      "en": "Alongside her office job, she writes novels on weekends.",
+      "zh": "她在公司上班之餘，週末也寫小說。"
+    },
+    "tags": ["position", "abstract"],
+    "freq": 2,
+    "note": "Overlaps with the N1 grammar point 〜かたわら (n1-g-012)."
+  },
+  {
+    "id": "n1-v-0838",
+    "zh": ["花壇", "花圃"],
+    "ex": {
+      "ja": "校庭の花壇には、生徒たちが植えたチューリップが咲いている。",
+      "furigana": "{校庭|こうてい}の{花壇|かだん}には、{生徒|せいと}たちが{植|う}えたチューリップが{咲|さ}いている。",
+      "target": "花壇",
+      "en": "Tulips planted by the students are blooming in the flower bed in the schoolyard.",
+      "zh": "校園的花圃裡，學生們種的鬱金香開花了。"
+    },
+    "tags": ["nature", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0839",
+    "zh": ["家畜", "牲畜"],
+    "ex": {
+      "ja": "この地域では、昔から牛や馬などの家畜を育ててきた。",
+      "furigana": "この{地域|ちいき}では、{昔|むかし}から{牛|うし}や{馬|うま}などの{家畜|かちく}を{育|そだ}ててきた。",
+      "target": "家畜",
+      "en": "In this area, people have long raised livestock such as cattle and horses.",
+      "zh": "這個地區自古以來就飼養牛、馬等家畜。"
+    },
+    "tags": ["animals"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0840",
+    "zh": ["而且、並且", "同時"],
+    "ex": {
+      "ja": "この仕事には、迅速かつ正確な判断が求められる。",
+      "furigana": "この{仕事|しごと}には、{迅速|じんそく}かつ{正確|せいかく}な{判断|はんだん}が{求|もと}められる。",
+      "target": "かつ",
+      "en": "This job demands judgment that is both quick and accurate.",
+      "zh": "這份工作需要迅速而且正確的判斷。"
+    },
+    "tags": ["basic"],
+    "freq": 1
+  }
+]
