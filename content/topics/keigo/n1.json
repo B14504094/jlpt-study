@@ -1,0 +1,536 @@
+{
+  "topic": "keigo",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "honorific-prefixes",
+      "title": { "en": "Kanji that raise and lower: {貴|き}, {高|こう}, {芳|ほう}, {令|れい} and {拙|せつ}, {粗|そ}, {愚|ぐ}, {小|しょう}", "zhHant": "抬高對方、壓低自己的漢字：「{貴|き}」「{高|こう}」「{芳|ほう}」「{令|れい}」與「{拙|せつ}」「{粗|そ}」「{愚|ぐ}」「{小|しょう}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Formal writing raises the other side and lowers your own not only with お and ご but also with a single kanji at the front of a word. N3 introduced {御社|おんしゃ}, {貴社|きしゃ} and {弊社|へいしゃ}; letters, speeches and greetings at N1 level use a whole family of these. The respectful ones always go with the other person's people and things, and the humble ones only with your own.",
+            "zhHant": "正式的書面語抬高對方、壓低自己，不只靠「お」「ご」，也靠放在詞前面的單一漢字。N3 學過「{御社|おんしゃ}」「{貴社|きしゃ}」「{弊社|へいしゃ}」；N1 程度的書信、致詞和問候會用到這一整個家族。表示尊敬的字一定用在對方的人和事物上，表示謙虛的字只用在自己這邊。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Kanji", "zhHant": "漢字" },
+            { "en": "Words", "zhHant": "詞例" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Whose side", "zhHant": "用於" }
+          ],
+          "rows": [
+            ["{貴|き}", "{貴社|きしゃ}、{貴校|きこう}、{貴殿|きでん}", { "en": "your company, your school; you (formal letters)", "zhHant": "貴公司、貴校；您（正式書信）" }, { "en": "theirs", "zhHant": "對方" }],
+            ["{高|こう}", "ご{高配|こうはい}、ご{高覧|こうらん}、ご{高説|こうせつ}", { "en": "your kind consideration, your looking at something, your valued opinion", "zhHant": "您的關照、您的閱覽、您的高見" }, { "en": "theirs", "zhHant": "對方" }],
+            ["{芳|ほう}", "ご{芳名|ほうめい}", { "en": "your name (guest books, reply cards)", "zhHant": "您的大名（簽名簿、回函）" }, { "en": "theirs", "zhHant": "對方" }],
+            ["{令|れい}", "ご{令嬢|れいじょう}、ご{令息|れいそく}", { "en": "your daughter, your son", "zhHant": "令嬡、令郎" }, { "en": "theirs", "zhHant": "對方" }],
+            ["{拙|せつ}", "{拙著|せっちょ}、{拙宅|せったく}", { "en": "my (humble) book, my (humble) home", "zhHant": "拙作、寒舍" }, { "en": "yours", "zhHant": "自己" }],
+            ["{粗|そ}", "{粗品|そしな}、{粗茶|そちゃ}", { "en": "a small gift; (humble) tea", "zhHant": "薄禮；粗茶" }, { "en": "yours", "zhHant": "自己" }],
+            ["{愚|ぐ}", "{愚見|ぐけん}、{愚息|ぐそく}", { "en": "my humble opinion; my son", "zhHant": "愚見；犬子" }, { "en": "yours", "zhHant": "自己" }],
+            ["{小|しょう}", "{小社|しょうしゃ}、{小生|しょうせい}", { "en": "our company; I (men, in letters)", "zhHant": "敝公司；在下（男性，用於書信）" }, { "en": "yours", "zhHant": "自己" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two cautions. First, these words belong to letters, speeches and set phrases; {小生|しょうせい} or {愚息|ぐそく} in conversation sounds old-fashioned or even comic. Second, never put them on the wrong side. On a wedding reply card, the printed ご{芳名|ほうめい} and ご{出席|しゅっせき} are respectful, so the guest strikes out ご{芳|ほう} and ご before writing their own name and circling {出席|しゅっせき}: a small, everyday example of keigo at work.",
+            "zhHant": "有兩點要注意。第一，這些詞屬於書信、致詞和固定說法；在日常對話裡說「{小生|しょうせい}」或「{愚息|ぐそく}」，聽起來很老派，甚至有點滑稽。第二，千萬不要用錯邊。婚禮回函上印著的「ご{芳名|ほうめい}」「ご{出席|しゅっせき}」是尊敬語，所以賓客要先劃掉「ご{芳|ほう}」和「ご」，再寫上自己的名字、圈選「{出席|しゅっせき}」：這是敬語在日常生活中運作的一個小例子。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-01",
+          "ja": "{本日|ほんじつ}ご{来店|らいてん}の{皆様|みなさま}に、ささやかながら（　）を{差|さ}し{上|あ}げております。",
+          "options": ["{粗品|そしな}", "ご{高配|こうはい}", "ご{芳名|ほうめい}", "ご{令嬢|れいじょう}"],
+          "answer": 0,
+          "translation": { "en": "We are giving a small gift to every customer who visits us today.", "zhHant": "本店今天準備了一份薄禮，送給每位光臨的顧客。" },
+          "explain": {
+            "en": "{粗品|そしな} is the humble word for a small gift from your side, exactly what a shop hands out. ご{高配|こうはい} is the customer's kind consideration, ご{芳名|ほうめい} their name, and ご{令嬢|れいじょう} someone's daughter; none of these can be given away.",
+            "zhHant": "「{粗品|そしな}」是自己這邊送出的小禮物的謙稱，正是商店會發送的東西。「ご{高配|こうはい}」是顧客的關照，「ご{芳名|ほうめい}」是顧客的大名，「ご{令嬢|れいじょう}」是別人的女兒；這些都不能拿來送人。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-02",
+          "ask": { "en": "You are writing to a professor and sending your own book. Which sentence is correct?", "zhHant": "你寫信給教授，並寄上自己寫的書。哪一句是正確的？" },
+          "options": [
+            "{拙著|せっちょ}をお{送|おく}りいたしますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。",
+            "ご{高著|こうちょ}をお{送|おく}りいたしますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。",
+            "{拙著|せっちょ}をお{送|おく}りいたしますので、{拝見|はいけん}していただければ{幸|さいわ}いです。",
+            "{拙著|せっちょ}をお{送|おく}りになりますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Your own book is {拙著|せっちょ}, and the professor's reading is ご{高覧|こうらん}. ご{高著|こうちょ} is the professor's book, not yours; {拝見|はいけん} is humble and cannot describe the professor's reading; and お{送|おく}りになる raises your own action.",
+            "zhHant": "自己的書是「{拙著|せっちょ}」，教授的閱讀是「ご{高覧|こうらん}」。「ご{高著|こうちょ}」是教授的著作，不是你的；「{拝見|はいけん}」是謙讓語，不能用來描述教授的閱讀；「お{送|おく}りになる」則把自己的動作抬高了。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "written-keigo-words",
+      "title": { "en": "Written keigo: {賜|たまわ}る, {拝受|はいじゅ}, {拝察|はいさつ}, {恐縮|きょうしゅく}, ご{笑納|しょうのう}", "zhHant": "書面敬語：「{賜|たまわ}る」「{拝受|はいじゅ}」「{拝察|はいさつ}」「{恐縮|きょうしゅく}」「ご{笑納|しょうのう}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Formal letters, business e-mails and speeches use a layer of keigo you rarely hear in conversation. Many of the words are kanji compounds, and those built on {拝|はい} (\"bow\") are humble actions directed at the other person. N2 gave you {拝借|はいしゃく} and {拝読|はいどく}, and ご{査収|さしゅう} in e-mails; the table adds the next group. Learn each one inside the phrase it usually appears in.",
+            "zhHant": "正式書信、商業電子郵件和致詞會用到一層平常對話很少聽到的敬語。其中很多是漢字詞，以「{拝|はい}」（鞠躬）構成的詞表示朝向對方的謙讓動作。N2 學過「{拝借|はいしゃく}」「{拝読|はいどく}」，以及電子郵件裡的「ご{査収|さしゅう}」；這張表再加上下一批。每個詞都要連同它常出現的整句一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見說法" },
+            { "en": "Translation", "zhHant": "翻譯" }
+          ],
+          "rows": [
+            [
+              "{賜|たまわ}る",
+              { "en": "to receive (from a superior); to be granted", "zhHant": "（從上位者）領受；蒙賜" },
+              "{皆様|みなさま}のご{支援|しえん}を{賜|たまわ}り、{無事|ぶじ}{開催|かいさい}することができました。",
+              { "en": "Thanks to your generous support, the event went ahead without a hitch.", "zhHant": "承蒙各位鼎力支持，活動得以順利舉行。" }
+            ],
+            [
+              "{拝受|はいじゅ}する",
+              { "en": "to receive (a letter, a document)", "zhHant": "收到（信件、文件）" },
+              "お{手紙|てがみ}、{確|たし}かに{拝受|はいじゅ}いたしました。",
+              { "en": "I have duly received your letter.", "zhHant": "您的來信已確實收到。" }
+            ],
+            [
+              "{拝察|はいさつ}する",
+              { "en": "to (humbly) imagine someone's situation or feelings", "zhHant": "揣想（對方的情況或心情）" },
+              "ご{多忙|たぼう}のことと{拝察|はいさつ}いたします。",
+              { "en": "I imagine you must be extremely busy.", "zhHant": "想必您十分忙碌。" }
+            ],
+            [
+              "{拝聴|はいちょう}する",
+              { "en": "to listen (to someone you respect)", "zhHant": "恭聽" },
+              "{先生|せんせい}のご{講演|こうえん}を{拝聴|はいちょう}いたしました。",
+              { "en": "I listened to your lecture, Professor.", "zhHant": "我聆聽了老師的演講。" }
+            ],
+            [
+              "{恐縮|きょうしゅく}する",
+              { "en": "to feel humbly grateful, or sorry", "zhHant": "（謙虛地）感激、過意不去" },
+              "お{気遣|きづか}いいただき、{恐縮|きょうしゅく}です。",
+              { "en": "It's very kind of you to think of me.", "zhHant": "讓您費心了，真是過意不去。" }
+            ],
+            [
+              "ご{笑納|しょうのう}ください",
+              { "en": "please accept (my small gift)", "zhHant": "敬請笑納" },
+              "ささやかな{品|しな}ですが、ご{笑納|しょうのう}ください。",
+              { "en": "It's only a small gift, but I hope you will accept it.", "zhHant": "一點小東西，敬請笑納。" }
+            ],
+            [
+              "ご{愛顧|あいこ}",
+              { "en": "(customers') patronage", "zhHant": "（顧客的）惠顧" },
+              "{長年|ながねん}のご{愛顧|あいこ}に、{心|こころ}より{感謝|かんしゃ}{申|もう}し{上|あ}げます。",
+              { "en": "We sincerely thank you for your patronage over many years.", "zhHant": "衷心感謝各位多年來的惠顧。" }
+            ],
+            [
+              "ご{自愛|じあい}ください",
+              { "en": "please take care of yourself", "zhHant": "請多保重" },
+              "{寒|さむ}さ{厳|きび}しき{折|おり}、どうぞご{自愛|じあい}ください。",
+              { "en": "In this bitter cold, please take good care of yourself.", "zhHant": "時值嚴寒，請多保重。" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A few points trip learners up. ご{笑納|しょうのう} literally means \"accept with a smile (at how modest it is)\", so it is only for your own gift, never for one you receive and never for documents, which take ご{査収|さしゅう}. {拝察|はいさつ} is for guessing the other person's situation; for your own opinion, use {存|ぞん}じます. ご{自愛|じあい} already means \"take care of your health\", so ✗ お{体|からだ}をご{自愛|じあい}ください says it twice; write just ご{自愛|じあい}ください. And {恐縮|きょうしゅく}です does double duty as thanks and as an apology, which makes it a handy reply when someone goes out of their way for you.",
+            "zhHant": "有幾點容易出錯。「ご{笑納|しょうのう}」字面上是『（笑它微薄而）收下』，所以只用於自己送的禮，不能用於收到的禮，也不能用於文件（文件用「ご{査収|さしゅう}」）。「{拝察|はいさつ}」用來揣想對方的情況；說自己的意見要用「{存|ぞん}じます」。「ご{自愛|じあい}」本身就是『保重身體』，所以 ✗「お{体|からだ}をご{自愛|じあい}ください」重複了；只要寫「ご{自愛|じあい}ください」。另外，「{恐縮|きょうしゅく}です」同時可以表示感謝和道歉，別人特地為你費心時，用它回應很方便。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-03",
+          "ja": "{季節|きせつ}の{変|か}わり{目|め}ですので、どうぞご（　）ください。",
+          "options": ["{自愛|じあい}", "{笑納|しょうのう}", "{査収|さしゅう}", "{拝察|はいさつ}"],
+          "answer": 0,
+          "translation": { "en": "As the seasons are changing, please take good care of yourself.", "zhHant": "正值季節交替之際，請多保重。" },
+          "explain": {
+            "en": "The closing wish for the reader's health is ご{自愛|じあい}ください. ご{笑納|しょうのう}ください offers a gift, ご{査収|さしゅう}ください asks the reader to check something you sent, and {拝察|はいさつ} is your own humble guess, so ご{拝察|はいさつ}ください is impossible.",
+            "zhHant": "祝福對方身體健康的結尾語是「ご{自愛|じあい}ください」。「ご{笑納|しょうのう}ください」用於送禮，「ご{査収|さしゅう}ください」請對方查收寄去的東西，「{拝察|はいさつ}」是自己謙虛的揣想，所以不可能說「ご{拝察|はいさつ}ください」。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-04",
+          "ask": { "en": "Which sentence uses ご{笑納|しょうのう} correctly?", "zhHant": "哪一句的「ご{笑納|しょうのう}」用得正確？" },
+          "options": [
+            "{心|こころ}ばかりの{品|しな}をお{送|おく}りしました。ご{笑納|しょうのう}いただければ{幸|さいわ}いです。",
+            "{結構|けっこう}なお{品|しな}をいただき、{喜|よろこ}んでご{笑納|しょうのう}いたしました。",
+            "{見積書|みつもりしょ}を{添付|てんぷ}いたしましたので、ご{笑納|しょうのう}ください。",
+            "{先日|せんじつ}お{借|か}りした{本|ほん}を、ご{笑納|しょうのう}いたします。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ご{笑納|しょうのう} asks the other person to accept your own modest gift. The second uses it for a gift you received (say ありがたく{頂戴|ちょうだい}いたしました); the third uses it for a document, which takes ご{査収|さしゅう}ください; and the fourth uses it for returning a borrowed book, which is not a gift at all.",
+            "zhHant": "「ご{笑納|しょうのう}」是請對方收下自己送的薄禮。第二句用在收到的禮物上（應說「ありがたく{頂戴|ちょうだい}いたしました」）；第三句用在文件上，文件要用「ご{査収|さしゅう}ください」；第四句用在歸還借來的書，那根本不是禮物。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "respectful-verbs-range",
+      "title": { "en": "Respectful verbs used precisely: お{越|こ}しになる, お{見|み}えになる, {召|め}す", "zhHant": "正確使用尊敬語動詞：「お{越|こ}しになる」「お{見|み}えになる」「{召|め}す」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N2 introduced お{越|こ}しになる, お{見|み}えになる and お{召|め}しになる. At N1 you need their exact range, because test sentences put them in slightly wrong places. お{越|こ}しになる covers both \"come\" and \"go\": {会場|かいじょう}へお{越|こ}しの{際|さい}は, \"when you go to the venue\". お{見|み}えになる is only \"come\", to where the speaker is. {見|み}える on its own is already a respectful \"come\" ({先生|せんせい}が{見|み}えました), so お{見|み}えになる is a doubled form that custom has accepted; adding られる on top, ✗ お{見|み}えになられる, is a mistake.",
+            "zhHant": "N2 學過「お{越|こ}しになる」「お{見|み}えになる」「お{召|め}しになる」。到了 N1，必須掌握它們確切的使用範圍，因為考題會把它們放在稍微不對的地方。「お{越|こ}しになる」包含『來』和『去』：「{会場|かいじょう}へお{越|こ}しの{際|さい}は」（前往會場時）。「お{見|み}えになる」只表示『來』（來到說話者所在的地方）。「{見|み}える」本身就已經是『來』的尊敬語（「{先生|せんせい}が{見|み}えました」），所以「お{見|み}えになる」是約定俗成而被接受的雙重形式；再加上「られる」變成 ✗「お{見|み}えになられる」就錯了。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{召|め}す is an old respectful verb with many meanings, and today it lives in set combinations: {召|め}し{上|あ}がる \"eat, drink\", お{召|め}しになる \"wear\", お{気|き}に{召|め}す \"like\", お{風邪|かぜ}を{召|め}す \"catch a cold\", お{年|とし}を{召|め}す \"grow old\". お{召|め}し{上|あ}がりになる and お{召|め}し{上|あ}がりください add one more layer to a word that is already respectful, but they too are accepted through long use, while {召|め}し{上|あ}がられる is generally listed as double keigo.",
+            "zhHant": "「{召|め}す」是意思很多的古老尊敬語動詞，現在保留在固定組合裡：「{召|め}し{上|あ}がる」（吃、喝）、「お{召|め}しになる」（穿）、「お{気|き}に{召|め}す」（喜歡）、「お{風邪|かぜ}を{召|め}す」（感冒）、「お{年|とし}を{召|め}す」（上了年紀）。「お{召|め}し{上|あ}がりになる」「お{召|め}し{上|あ}がりください」是在本來就是尊敬語的詞上再加一層，但同樣因長期使用而被接受；「{召|め}し{上|あ}がられる」則一般被列為雙重敬語。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Expression", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["お{越|こ}しになる", { "en": "come; go", "zhHant": "來；去" }, "{本日|ほんじつ}は{遠|とお}いところをお{越|こ}しいただき、ありがとうございます。"],
+            ["お{見|み}えになる", { "en": "come (only)", "zhHant": "來（只有這個意思）" }, "{先方|せんぽう}の{部長|ぶちょう}が{三時|さんじ}にお{見|み}えになります。"],
+            ["お{召|め}しになる", { "en": "wear", "zhHant": "穿" }, "{素敵|すてき}なお{着物|きもの}をお{召|め}しですね。"],
+            ["お{年|とし}を{召|め}す", { "en": "grow old (of someone you respect)", "zhHant": "上了年紀（用於尊敬的人）" }, "お{年|とし}を{召|め}した{方|かた}にも{読|よ}みやすいよう、{文字|もじ}を{大|おお}きくしました。"],
+            ["お{風邪|かぜ}を{召|め}す", { "en": "catch a cold", "zhHant": "感冒" }, "お{風邪|かぜ}を{召|め}したと{伺|うかが}いましたが、その{後|ご}いかがですか。"],
+            ["お{召|め}し{上|あ}がりください", { "en": "please eat or drink (accepted)", "zhHant": "請享用（已被接受的說法）" }, "{温|あたた}かいうちにお{召|め}し{上|あ}がりください。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-05",
+          "ask": { "en": "Which sentence is correct keigo?", "zhHant": "哪一句是正確的敬語？" },
+          "options": [
+            "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えになりますか。",
+            "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えになられますか。",
+            "{明日|あした}、{私|わたし}が{御社|おんしゃ}へお{見|み}えになります。",
+            "{社長|しゃちょう}はもうご{自宅|じたく}へお{見|み}えになりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "お{見|み}えになる is the accepted respectful \"come\". Adding られる piles on one layer too many, using it for your own visit raises yourself, and it can only mean \"come\": for someone who has gone home, say お{帰|かえ}りになりました.",
+            "zhHant": "「お{見|み}えになる」是被接受的『來』的尊敬語。再加「られる」就多了一層；用在自己的拜訪上是抬高自己；而且它只能表示『來』：對已經回家的人要說「お{帰|かえ}りになりました」。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-06",
+          "ja": "お{風邪|かぜ}など（　）よう、くれぐれもお{気|き}をつけください。",
+          "options": ["{召|め}しません", "{召|め}し{上|あ}がりません", "お{越|こ}しになりません", "{拝察|はいさつ}しません"],
+          "answer": 0,
+          "translation": { "en": "Please take good care not to catch a cold.", "zhHant": "請務必小心，別感冒了。" },
+          "explain": {
+            "en": "\"Catch a cold\", said of someone you respect, is お{風邪|かぜ}を{召|め}す, and お{風邪|かぜ}など{召|め}しませんよう is a standard closing line in letters. {召|め}し{上|あ}がる means eat or drink, お{越|こ}しになる means come or go, and {拝察|はいさつ}する is your own humble guess; none of them goes with a cold.",
+            "zhHant": "對尊敬的人說『感冒』是「お{風邪|かぜ}を{召|め}す」，「お{風邪|かぜ}など{召|め}しませんよう」是書信結尾的固定說法。「{召|め}し{上|あ}がる」是吃喝，「お{越|こ}しになる」是來去，「{拝察|はいさつ}する」是自己謙虛的揣想；都不能和感冒搭配。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "formal-letters",
+      "title": { "en": "Formal letters: {拝啓|はいけい} and {敬具|けいぐ}, {前略|ぜんりゃく} and {草々|そうそう}, seasonal greetings", "zhHant": "正式書信：「{拝啓|はいけい}」與「{敬具|けいぐ}」、「{前略|ぜんりゃく}」與「{草々|そうそう}」、季節問候" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A formal Japanese letter follows a fixed order, and N1 reading includes letters and notices written this way. It opens with an opening word and closes with the matching closing word; between them come a seasonal greeting, a wish for the reader's well-being, thanks, the business itself introduced by さて, and a closing formula. The opening and closing words come in fixed pairs.",
+            "zhHant": "日本的正式書信有固定的順序，N1 閱讀也會出現以這種格式寫成的書信和通知。開頭是起首語，結尾是與之對應的結尾語；中間依序是季節問候、祝福對方安好、致謝、以「さて」帶出的正題，以及結尾的客套話。起首語和結尾語是固定搭配的。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Opening", "zhHant": "起首語" },
+            { "en": "Closing", "zhHant": "結尾語" },
+            { "en": "When", "zhHant": "使用時機" }
+          ],
+          "rows": [
+            ["{拝啓|はいけい}", "{敬具|けいぐ}", { "en": "the standard pair for formal letters", "zhHant": "正式書信的標準組合" }],
+            ["{謹啓|きんけい}", "{謹白|きんぱく}、{敬白|けいはく}", { "en": "more formal still: to a superior, or for a ceremonial letter", "zhHant": "更加正式：寫給上位者，或典禮性質的書信" }],
+            ["{拝復|はいふく}", "{敬具|けいぐ}", { "en": "a reply to a letter", "zhHant": "回信" }],
+            ["{前略|ぜんりゃく}", "{草々|そうそう}", { "en": "skips the preliminaries: urgent letters or close relationships; not to superiors", "zhHant": "省略客套：急件或關係親近的人；不可用於上位者" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The seasonal greeting comes right after {拝啓|はいけい}. The most formal type is a kanji phrase ending in の{候|こう}, \"the season of…\", followed by a wish for the reader's prosperity; a softer type describes the season in a full sentence. {前略|ぜんりゃく} means \"omitting the preliminaries\", so after it you go straight to the business, with no seasonal greeting at all.",
+            "zhHant": "季節問候緊接在「{拝啓|はいけい}」之後。最正式的是以「の{候|こう}」（…時節）結尾的漢字詞組，後面接祝福對方興盛的話；比較柔和的則用完整的句子描寫季節。「{前略|ぜんりゃく}」的意思是『省略前文』，所以後面直接進入正題，完全不寫季節問候。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Month", "zhHant": "月份" },
+            { "en": "Formal (〜の{候|こう})", "zhHant": "正式（「〜の{候|こう}」）" },
+            { "en": "Softer", "zhHant": "較柔和" }
+          ],
+          "rows": [
+            [{ "en": "January", "zhHant": "一月" }, "{厳寒|げんかん}の{候|こう}", "{厳|きび}しい{寒|さむ}さが{続|つづ}いておりますが、いかがお{過|す}ごしでしょうか。"],
+            [{ "en": "April", "zhHant": "四月" }, "{陽春|ようしゅん}の{候|こう}", "{桜|さくら}の{便|たよ}りが{聞|き}かれる{季節|きせつ}となりました。"],
+            [{ "en": "July", "zhHant": "七月" }, "{盛夏|せいか}の{候|こう}", "{暑|あつ}さ{厳|きび}しい{日|ひ}が{続|つづ}いております。"],
+            [{ "en": "October", "zhHant": "十月" }, "{秋冷|しゅうれい}の{候|こう}", "{朝夕|あさゆう}はめっきり{涼|すず}しくなりました。"],
+            [{ "en": "December", "zhHant": "十二月" }, "{師走|しわす}の{候|こう}", "{今年|ことし}も{残|のこ}りわずかとなりました。"]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "A business letter from start to finish", "zhHant": "一封商業書信的完整結構" },
+          "head": [
+            { "en": "Part", "zhHant": "部分" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            [{ "en": "Opening word", "zhHant": "起首語" }, "{拝啓|はいけい}"],
+            [{ "en": "Seasonal greeting and wish for the reader's prosperity", "zhHant": "季節問候與祝福" }, "{陽春|ようしゅん}の{候|こう}、{貴社|きしゃ}ますますご{清栄|せいえい}のこととお{慶|よろこ}び{申|もう}し{上|あ}げます。"],
+            [{ "en": "Thanks", "zhHant": "致謝" }, "{平素|へいそ}は{格別|かくべつ}のご{高配|こうはい}を{賜|たまわ}り、{厚|あつ}く{御礼|おんれい}{申|もう}し{上|あ}げます。"],
+            [{ "en": "The business, introduced by さて", "zhHant": "以「さて」帶出正題" }, "さて、このたび{弊社|へいしゃ}は{事務所|じむしょ}を{下記|かき}の{住所|じゅうしょ}へ{移転|いてん}いたしました。"],
+            [{ "en": "Closing formula", "zhHant": "結尾客套話" }, "まずは{略儀|りゃくぎ}ながら{書中|しょちゅう}にてご{案内|あんない}{申|もう}し{上|あ}げます。"],
+            [{ "en": "Closing word", "zhHant": "結尾語" }, "{敬具|けいぐ}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A business e-mail is lighter: it drops {拝啓|はいけい}, the seasonal greeting and {敬具|けいぐ}, and opens with お{世話|せわ}になっております instead. In the wish for prosperity, ご{清栄|せいえい} suits both companies and individuals, while ご{健勝|けんしょう} is used only for people, since it wishes them good health.",
+            "zhHant": "商業電子郵件比較輕便：省略「{拝啓|はいけい}」、季節問候和「{敬具|けいぐ}」，改以「お{世話|せわ}になっております」開頭。祝福對方興盛時，「ご{清栄|せいえい}」對公司和個人都適用，「ご{健勝|けんしょう}」則是祝福身體健康，只用於個人。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-07",
+          "ask": { "en": "A letter opens with {拝啓|はいけい}. Which word should close it?", "zhHant": "一封信以「{拝啓|はいけい}」開頭。應該用哪個詞結尾？" },
+          "options": ["{敬具|けいぐ}", "{草々|そうそう}", "{前略|ぜんりゃく}", "{謹啓|きんけい}"],
+          "answer": 0,
+          "explain": {
+            "en": "{拝啓|はいけい} pairs with {敬具|けいぐ}. {草々|そうそう} closes a letter that opened with {前略|ぜんりゃく}, and {前略|ぜんりゃく} and {謹啓|きんけい} are themselves opening words.",
+            "zhHant": "「{拝啓|はいけい}」和「{敬具|けいぐ}」是一組。「{草々|そうそう}」用來結束以「{前略|ぜんりゃく}」開頭的信；「{前略|ぜんりゃく}」和「{謹啓|きんけい}」本身都是起首語。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-08",
+          "ask": { "en": "Which statement about formal letters is wrong?", "zhHant": "下列有關正式書信的敘述，哪一項是錯的？" },
+          "options": [
+            { "en": "After {前略|ぜんりゃく}, you write a seasonal greeting such as {陽春|ようしゅん}の{候|こう}.", "zhHant": "寫了「{前略|ぜんりゃく}」之後，要接「{陽春|ようしゅん}の{候|こう}」之類的季節問候。" },
+            { "en": "A letter that opens with {前略|ぜんりゃく} closes with {草々|そうそう}.", "zhHant": "以「{前略|ぜんりゃく}」開頭的信，以「{草々|そうそう}」結尾。" },
+            { "en": "A reply to a letter may open with {拝復|はいふく}.", "zhHant": "回信可以用「{拝復|はいふく}」開頭。" },
+            { "en": "{謹啓|きんけい} is more formal than {拝啓|はいけい}.", "zhHant": "「{謹啓|きんけい}」比「{拝啓|はいけい}」更正式。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{前略|ぜんりゃく} means \"omitting the preliminaries\", so no seasonal greeting follows it: you go straight to the business. The other three statements are correct.",
+            "zhHant": "「{前略|ぜんりゃく}」的意思是『省略前文』，所以後面不接季節問候，而是直接進入正題。其他三項敘述都正確。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "announcements-speeches",
+      "title": { "en": "Announcements and speeches: ご{来場|らいじょう}の{皆様|みなさま}, 〜でございます, 〜いたしかねます", "zhHant": "廣播與致詞：「ご{来場|らいじょう}の{皆様|みなさま}」「〜でございます」「〜いたしかねます」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Public announcements and formal speeches use keigo at its most elaborate, and N1 listening includes both. Three features stand out. The audience is addressed by what they are doing: ご{来場|らいじょう}の{皆様|みなさま} (\"everyone who has come today\"), ご{乗車|じょうしゃ}の{皆様|みなさま}, ご{出席|しゅっせき}の{皆様|みなさま}. でございます replaces です throughout. And refusals are wrapped in 〜かねる: いたしかねます (\"we are unable to\") sounds gentler than できません while still meaning a firm no.",
+            "zhHant": "公共廣播和正式致詞使用的是最繁複的敬語，N1 聽解兩種都會出現。有三個明顯的特點。稱呼聽眾時用他們正在做的事：「ご{来場|らいじょう}の{皆様|みなさま}」（今天蒞臨的各位）、「ご{乗車|じょうしゃ}の{皆様|みなさま}」、「ご{出席|しゅっせき}の{皆様|みなさま}」。「でございます」全面取代「です」。拒絕時用「〜かねる」包裝：「いたしかねます」（恕難辦到）聽起來比「できません」溫和，但意思仍是明確的拒絕。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ご{来場|らいじょう}の{皆様|みなさま}にご{案内|あんない}{申|もう}し{上|あ}げます。",
+              "meaning": { "en": "An announcement for everyone at the venue.", "zhHant": "敬告各位來賓。" }
+            },
+            {
+              "ja": "{館内|かんない}での{撮影|さつえい}はご{遠慮|えんりょ}ください。",
+              "meaning": { "en": "Please refrain from taking photographs inside the building.", "zhHant": "館內請勿拍照。" },
+              "note": { "en": "ご{遠慮|えんりょ}ください is a polite \"do not\", not a mild suggestion.", "zhHant": "「ご{遠慮|えんりょ}ください」是禮貌的『請勿』，不是委婉的建議。" }
+            },
+            {
+              "ja": "{当日|とうじつ}のキャンセルによる{返金|へんきん}はいたしかねます。",
+              "meaning": { "en": "We cannot give refunds for same-day cancellations.", "zhHant": "當日取消恕不退款。" }
+            },
+            {
+              "ja": "お{足元|あしもと}にご{注意|ちゅうい}くださいますよう、お{願|ねが}い{申|もう}し{上|あ}げます。",
+              "meaning": { "en": "Please mind your step.", "zhHant": "請留意腳步。" }
+            },
+            {
+              "ja": "ご{多用|たよう}の{中|なか}、ご{臨席|りんせき}を{賜|たまわ}り、{誠|まこと}にありがとうございます。",
+              "meaning": { "en": "Thank you very much for honouring us with your presence despite your busy schedules.", "zhHant": "承蒙各位在百忙之中蒞臨，誠摯感謝。" }
+            },
+            {
+              "ja": "{僭越|せんえつ}ながら、{一言|ひとこと}ご{挨拶|あいさつ}{申|もう}し{上|あ}げます。",
+              "meaning": { "en": "If I may be so bold, I would like to say a few words.", "zhHant": "恕我僭越，容我簡單致詞。" }
+            },
+            {
+              "ja": "{甚|はなは}だ{簡単|かんたん}ではございますが、これをもちましてご{挨拶|あいさつ}とさせていただきます。",
+              "meaning": { "en": "Though very brief, I will conclude my remarks here.", "zhHant": "以上簡短致詞，到此結束。" }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜かねる is a refusal, not a possibility: いたしかねます means \"we cannot\", not \"we might\". Do not confuse it with the N2 pattern 〜かねない, which means \"could well (happen)\". In speeches, {僭越|せんえつ}ながら (\"if I may presume\") opens remarks made in front of people senior to you, and {甚|はなは}だ{簡単|かんたん}ではございますが is the standard modest way to close them.",
+            "zhHant": "「〜かねる」表示拒絕，不是可能性：「いたしかねます」是『無法辦到』，不是『也許會』。不要和 N2 的「〜かねない」（很可能會…）搞混。致詞時，「{僭越|せんえつ}ながら」（恕我僭越）用在比自己資深的人面前開口時，「{甚|はなは}だ{簡単|かんたん}ではございますが」則是結束致詞時標準的謙虛說法。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-09",
+          "ja": "{申|もう}し{訳|わけ}ございませんが、{個人|こじん}{情報|じょうほう}に{関|かか}わるご{質問|しつもん}にはお{答|こた}え（　）。",
+          "options": ["いたしかねます", "しかねません", "なさいかねます", "いただきかねます"],
+          "answer": 0,
+          "translation": { "en": "We apologise, but we are unable to answer questions that involve personal information.", "zhHant": "非常抱歉，涉及個人資料的問題恕難回答。" },
+          "explain": {
+            "en": "お〜いたしかねます is the polite way to refuse your own action: \"we are unable to answer\". しかねません means \"might well do\", the opposite of a refusal; なさる raises your own action; and いただきかねます does not fit after お{答|こた}え, since the staff are not receiving anything.",
+            "zhHant": "「お〜いたしかねます」是禮貌地拒絕自己做某事：『恕難回答』。「しかねません」是『很可能會做』，和拒絕正好相反；「なさる」把自己的動作抬高了；「いただきかねます」接在「お{答|こた}え」後面不通，因為工作人員並沒有領受什麼。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-10",
+          "ask": { "en": "You are asked to speak at a colleague's wedding, in front of many senior guests. Which opening line is appropriate?", "zhHant": "你受邀在同事的婚禮上致詞，台下有許多長輩來賓。哪一句開場白是恰當的？" },
+          "options": [
+            "{僭越|せんえつ}ながら、{一言|ひとこと}ご{挨拶|あいさつ}{申|もう}し{上|あ}げます。",
+            "{僭越|せんえつ}ながら、{一言|ひとこと}ご{挨拶|あいさつ}なさいます。",
+            "{恐縮|きょうしゅく}ながら、{一言|ひとこと}ご{挨拶|あいさつ}をいたしかねます。",
+            "{僭越|せんえつ}ながら、{一言|ひとこと}ご{挨拶|あいさつ}をお{申|もう}しになります。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{僭越|せんえつ}ながら with the humble {申|もう}し{上|あ}げます is the standard opening. なさる raises your own action, いたしかねます refuses to speak at all, and お{申|もう}しになる wraps a humble verb in a respectful pattern.",
+            "zhHant": "「{僭越|せんえつ}ながら」加上謙讓語「{申|もう}し{上|あ}げます」是標準的開場白。「なさる」把自己的動作抬高了，「いたしかねます」等於拒絕致詞，「お{申|もう}しになる」則是把謙讓語動詞套進尊敬語句型。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keigo-judgement",
+      "title": { "en": "Writing or speech, and how polite? Judging keigo", "zhHant": "書面還是口頭、禮貌到什麼程度？判斷敬語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some keigo belongs to writing. The clearest case is \"your company\": {貴社|きしゃ} in letters and e-mails, {御社|おんしゃ} when speaking, for example in a job interview. Spoken aloud, きしゃ is easily heard as {記者|きしゃ} (\"reporter\") or {汽車|きしゃ} (\"steam train\"). Many other written words have a spoken partner that is just as polite.",
+            "zhHant": "有些敬語只屬於書面語。最明顯的例子是『貴公司』：書信和電子郵件用「{貴社|きしゃ}」，說話時（例如面試）用「{御社|おんしゃ}」。說出口的「きしゃ」很容易被聽成「{記者|きしゃ}」或「{汽車|きしゃ}」。很多書面用語都有一個同樣禮貌的口語說法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Writing", "zhHant": "書面" },
+            { "en": "Speech", "zhHant": "口頭" }
+          ],
+          "rows": [
+            [{ "en": "your company", "zhHant": "貴公司" }, "{貴社|きしゃ}", "{御社|おんしゃ}"],
+            [{ "en": "I have received it", "zhHant": "已收到" }, "{拝受|はいじゅ}いたしました", "{頂戴|ちょうだい}いたしました"],
+            [{ "en": "please check it (on receipt)", "zhHant": "請查收" }, "ご{査収|さしゅう}ください", "ご{確認|かくにん}ください"],
+            [{ "en": "I hear that…", "zhHant": "聽說…" }, "〜の{由|よし}", "〜と{伺|うかが}いました"],
+            [{ "en": "while you are busy", "zhHant": "在您忙碌之時" }, "ご{多忙|たぼう}の{折|おり}", "お{忙|いそが}しいところ"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "N1 questions often show four sentences and ask which one is correct keigo. Check them in this order. Whose action is it? Respectful forms for theirs, humble forms for yours. Is there only one layer? Are a humble base and a respectful ending mixed? Does the word suit the situation: a written word in speech, a gift phrase for documents, a refusal where a request is needed? The wrong options usually fail exactly one of these tests.",
+            "zhHant": "N1 題目常常列出四個句子，問哪一句是正確的敬語。請依序檢查：這是誰的動作？對方的動作用尊敬語，自己的動作用謙讓語。敬語是否只有一層？是否把謙讓語的基礎和尊敬語的結尾混在一起？用詞是否符合場合：口頭說了書面語、把送禮的說法用在文件上、該請求的地方卻用了拒絕？錯誤的選項通常剛好在其中一項不合格。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "The top of the scale of requests", "zhHant": "請求說法中最高的幾級" },
+          "head": [
+            { "en": "Request", "zhHant": "請求" },
+            { "en": "Level", "zhHant": "程度" }
+          ],
+          "rows": [
+            ["ご{協力|きょうりょく}ください。", { "en": "a polite instruction; fine on a sign", "zhHant": "禮貌的指示；用在告示上沒問題" }],
+            ["ご{協力|きょうりょく}をお{願|ねが}いいたします。", { "en": "a polite request; announcements", "zhHant": "禮貌的請求；廣播" }],
+            ["ご{協力|きょうりょく}くださいますよう、お{願|ねが}い{申|もう}し{上|あ}げます。", { "en": "formal; letters and notices", "zhHant": "正式；書信和通知" }],
+            ["ご{協力|きょうりょく}を{賜|たまわ}りますよう、お{願|ねが}い{申|もう}し{上|あ}げます。", { "en": "most formal; official letters, ceremonies", "zhHant": "最正式；公函、典禮" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-keigo-11",
+          "ask": { "en": "In a job interview, which sentence is natural?", "zhHant": "在面試中，哪一句是自然的說法？" },
+          "options": [
+            "{御社|おんしゃ}の{製品|せいひん}には、{学生|がくせい}の{頃|ころ}から{関心|かんしん}を{持|も}っておりました。",
+            "{貴社|きしゃ}の{製品|せいひん}には、{学生|がくせい}の{頃|ころ}から{関心|かんしん}を{持|も}っておりました。",
+            "{弊社|へいしゃ}の{製品|せいひん}には、{学生|がくせい}の{頃|ころ}から{関心|かんしん}を{持|も}っておりました。",
+            "{御社|おんしゃ}の{製品|せいひん}には、{学生|がくせい}の{頃|ころ}から{関心|かんしん}をお{持|も}ちになっておりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In speech, \"your company\" is {御社|おんしゃ}. {貴社|きしゃ} is the written form, {弊社|へいしゃ} means your own company (which an applicant does not have yet), and お{持|も}ちになる raises your own action.",
+            "zhHant": "說話時，『貴公司』要說「{御社|おんしゃ}」。「{貴社|きしゃ}」是書面用語，「{弊社|へいしゃ}」指自己的公司（應徵者還沒有進那家公司），「お{持|も}ちになる」則把自己的動作抬高了。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-12",
+          "ask": { "en": "You are writing to congratulate a former boss on a promotion. Which sentence is correct?", "zhHant": "你寫信恭喜以前的上司升遷。哪一句是正確的？" },
+          "options": [
+            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
+            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}いなさいます。",
+            "ご{栄転|えいてん}と{拝聴|はいちょう}し、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
+            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}いになります。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜の{由|よし} is the written \"I hear that\", and your congratulating is humble: お{祝|いわ}い{申|もう}し{上|あ}げます. なさる and お〜になる raise your own action, and {拝聴|はいちょう} means listening to someone speak, such as a lecture, not hearing a piece of news.",
+            "zhHant": "「〜の{由|よし}」是書面語的『聽說』，自己的祝賀要用謙讓語：「お{祝|いわ}い{申|もう}し{上|あ}げます」。「なさる」和「お〜になる」把自己的動作抬高了；「{拝聴|はいちょう}」是聆聽別人說話（例如演講），不是得知消息。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-13",
+          "ask": { "en": "Which is the most formal way to close a written request to clients?", "zhHant": "寫給客戶的請求，哪一句結尾最正式？" },
+          "options": [
+            "ご{協力|きょうりょく}を{賜|たまわ}りますよう、お{願|ねが}い{申|もう}し{上|あ}げます。",
+            "ご{協力|きょうりょく}をお{願|ねが}いいたします。",
+            "ご{協力|きょうりょく}ください。",
+            "ご{協力|きょうりょく}してくださいますよう、お{願|ねが}いします。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{賜|たまわ}りますよう、お{願|ねが}い{申|もう}し{上|あ}げます is the top of the scale, used in official letters. お{願|ねが}いいたします is polite but plainer, ご{協力|きょうりょく}ください is an instruction, and ご{協力|きょうりょく}して mixes the humble ご〜する into a request to the reader.",
+            "zhHant": "「{賜|たまわ}りますよう、お{願|ねが}い{申|もう}し{上|あ}げます」是最高的一級，用於公函。「お{願|ねが}いいたします」雖然禮貌但較平實，「ご{協力|きょうりょく}ください」是指示，「ご{協力|きょうりょく}して」則把謙讓語「ご〜する」混進了請對方做的事。"
+          }
+        },
+        {
+          "id": "n1-q-keigo-14",
+          "ask": { "en": "A client has sent you some documents. Which reply is correct?", "zhHant": "客戶寄來了一些資料。哪一句回覆是正確的？" },
+          "options": [
+            "{資料|しりょう}、{確|たし}かに{拝受|はいじゅ}いたしました。",
+            "{資料|しりょう}、{確|たし}かにご{査収|さしゅう}いたしました。",
+            "{資料|しりょう}、{確|たし}かに{拝受|はいじゅ}なさいました。",
+            "{資料|しりょう}、{確|たし}かにお{受|う}け{取|と}りになりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Your own receiving is {拝受|はいじゅ}いたしました. ご{査収|さしゅう} describes the reader's checking (ご{査収|さしゅう}ください), not yours; なさる raises your own action; and お{受|う}け{取|と}りになる is respectful, for the other person's action.",
+            "zhHant": "自己收到要說「{拝受|はいじゅ}いたしました」。「ご{査収|さしゅう}」描述的是對方的查收（「ご{査収|さしゅう}ください」），不是自己的；「なさる」把自己的動作抬高了；「お{受|う}け{取|と}りになる」是尊敬語，用於對方的動作。"
+          }
+        }
+      ]
+    }
+  ]
+}

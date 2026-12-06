@@ -1,0 +1,567 @@
+{
+  "topic": "conjunctions",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "escalating-additions",
+      "title": { "en": "Piling it on: そのうえ, しかも, おまけに, そればかりか, ひいては", "zhHant": "層層加碼：「そのうえ」「しかも」「おまけに」「そればかりか」「ひいては」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N3 introduced そのうえ and しかも for adding a point. N1 passages draw finer lines between the words that add, and questions test them. Ask two things about the new point: does it go further than the first one, and is it more of the same kind, or a wider consequence?",
+            "zhHant": "N3 學過用「そのうえ」「しかも」補充一點。N1 的文章對這些表示補充的詞分得更細，題目也會考。看到新補充的內容時，問自己兩件事：它是否比前一點更進一步？它是同一類的事情，還是範圍更廣的結果？"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Nuance", "zhHant": "語感" },
+            { "en": "Style", "zhHant": "語體" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "そのうえ",
+              { "en": "one more thing of the same kind; things pile up", "zhHant": "再加一件同類的事；事情越堆越多" },
+              { "en": "neutral", "zhHant": "中性" },
+              "{締|し}め{切|き}りが{早|はや}まった。そのうえ、{担当者|たんとうしゃ}が{一人|ひとり}{減|へ}った。"
+            ],
+            [
+              "しかも",
+              { "en": "a point that makes the first more striking; can also join two qualities", "zhHant": "讓前一點更突出的補充；也能連接兩個特質" },
+              { "en": "neutral", "zhHant": "中性" },
+              "この{店|みせ}は{材料|ざいりょう}にこだわっている。しかも、{値段|ねだん}は{手頃|てごろ}だ。"
+            ],
+            [
+              "おまけに",
+              { "en": "one more thing, often one too many; frequently a complaint", "zhHant": "再加一件，常有雪上加霜的感覺；多用來抱怨" },
+              { "en": "conversation, casual writing", "zhHant": "口語、輕鬆的文章" },
+              "{道|みち}は{混|こ}んでいるし、おまけに{雨|あめ}まで{降|ふ}ってきた。"
+            ],
+            [
+              "そればかりか",
+              { "en": "not only that, but something more serious or surprising", "zhHant": "不僅如此，還有更嚴重或更驚人的事" },
+              { "en": "writing, careful speech", "zhHant": "書面語、正式口語" },
+              "{彼|かれ}は{謝|あやま}らなかった。そればかりか、{責任|せきにん}を{部下|ぶか}に{押|お}し{付|つ}けた。"
+            ],
+            [
+              "ひいては",
+              { "en": "and by extension: from a smaller effect to a larger one", "zhHant": "進而：從較小的影響推到更大的結果" },
+              { "en": "writing", "zhHant": "書面語" },
+              "{社員|しゃいん}の{健康|けんこう}を{守|まも}ることは、{会社|かいしゃ}の{成長|せいちょう}、ひいては{地域|ちいき}の{活性化|かっせいか}にもつながる。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "そればかりか and ひいては both go further, but in different ways. そればかりか adds a second fact at the same level that is worse or more surprising than the first: he didn't apologise; worse still, he blamed his staff. ひいては follows a chain of consequences to a bigger, more general result, and it usually sits inside one sentence between two nouns: A、ひいてはB. おまけに comes from おまけ, a free extra, and sounds casual and often grumbling, so it is out of place in a report; in an essay, use そのうえ or さらに.",
+            "zhHant": "「そればかりか」和「ひいては」都是更進一步，但方向不同。「そればかりか」補充一件同層次、但比前一件更糟或更驚人的事：他不但沒道歉，更糟的是還把責任推給部下。「ひいては」則順著因果鏈推到更大、更普遍的結果，通常放在同一句裡的兩個名詞之間：「A、ひいてはB」。「おまけに」來自「おまけ」（贈品），聽起來輕鬆，常帶抱怨的語氣，所以不適合用在報告裡；寫論說文時要用「そのうえ」或「さらに」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-01",
+          "ja": "{彼|かれ}は{約束|やくそく}の{時間|じかん}に{一時間|いちじかん}も{遅|おく}れてきた。（　）、{謝|あやま}るどころか{言|い}い{訳|わけ}ばかりしていた。",
+          "options": ["そればかりか", "ひいては", "ただし", "いわば"],
+          "answer": 0,
+          "translation": { "en": "He turned up a whole hour late. Not only that, but far from apologising, he did nothing but make excuses.", "zhHant": "他足足遲到了一個小時。不僅如此，他非但沒道歉，還一直找藉口。" },
+          "explain": {
+            "en": "The second fact is worse than the first and at the same level, which is what そればかりか adds. ひいては leads to a broader consequence, usually between two nouns; ただし adds a condition or an exception to a rule; いわば introduces an image or a comparison.",
+            "zhHant": "第二件事和第一件同層次，而且更糟，這正是「そればかりか」的功能。「ひいては」推到更廣的結果，通常放在兩個名詞之間；「ただし」為規則補充條件或例外；「いわば」帶出比喻或類比。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-02",
+          "ja": "{教育|きょういく}への{投資|とうし}は{個人|こじん}の{生活|せいかつ}を{豊|ゆた}かにし、（　）{社会|しゃかい}{全体|ぜんたい}の{発展|はってん}にもつながる。",
+          "options": ["ひいては", "かといって", "もっとも", "すなわち"],
+          "answer": 0,
+          "translation": { "en": "Investment in education enriches individual lives and, by extension, contributes to the development of society as a whole.", "zhHant": "對教育的投資能讓個人的生活更充實，進而促進整個社會的發展。" },
+          "explain": {
+            "en": "The sentence moves from a smaller effect (individual lives) to a larger one (society as a whole), which is ひいては. かといって rejects an alternative, もっとも adds a reservation to one's own statement, and すなわち would claim the two are the same thing, which the も in にも contradicts.",
+            "zhHant": "句子從較小的影響（個人生活）推到更大的結果（整個社會），這是「ひいては」。「かといって」否定另一個選項，「もっとも」為自己的說法加上保留，「すなわち」則表示兩者是同一件事，和「にも」的「も」互相矛盾。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literary-contrast",
+      "title": { "en": "Literary and formal \"but\": しかるに, さりとて, かといって, それでいて, ただ", "zhHant": "文言與正式的轉折：「しかるに」「さりとて」「かといって」「それでいて」「ただ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N2 covered とはいえ, もっとも and しかしながら. N1 adds several more, each with its own shape. しかるに is a stiff, literary \"and yet, whereas\": it sets what should be against what actually is, often to criticise. さりとて and its everyday equivalent かといって both say \"but that doesn't make the other choice any better\": they appear when the writer is stuck between two unsatisfactory options. それでいて joins two qualities of one person or thing that seem not to go together: \"and at the same time\".",
+            "zhHant": "N2 學過「とはいえ」「もっとも」「しかしながら」。N1 再加上幾個，各有各的句型。「しかるに」是生硬的文言『然而、可是』：把應該如此的情況和實際的情況對照，常用來批評。「さりとて」和它的日常說法「かといって」，都表示『但另一個選擇也好不到哪裡去』：作者在兩個都不理想的選項之間進退兩難時使用。「それでいて」連接同一個人或事物身上看似矛盾的兩個特質：『然而同時又…』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Shape", "zhHant": "句型特點" },
+            { "en": "Style", "zhHant": "語體" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "しかるに",
+              { "en": "what should be ↔ what is; often critical", "zhHant": "應該如此 ↔ 實際如此；常帶批評" },
+              { "en": "literary; editorials, legal writing", "zhHant": "文言；社論、法律文書" },
+              "{法律|ほうりつ}では{全員|ぜんいん}に{説明|せつめい}する{義務|ぎむ}がある。しかるに、{会社|かいしゃ}は{一部|いちぶ}の{社員|しゃいん}にしか{知|し}らせなかった。"
+            ],
+            [
+              "さりとて",
+              { "en": "neither choice works", "zhHant": "兩個選擇都行不通" },
+              { "en": "literary", "zhHant": "文言" },
+              "{今|いま}の{仕事|しごと}に{不満|ふまん}はある。さりとて、{辞|や}める{勇気|ゆうき}もない。"
+            ],
+            [
+              "かといって",
+              { "en": "the same as さりとて, in everyday language", "zhHant": "和「さりとて」相同，日常用語" },
+              { "en": "speech and writing", "zhHant": "口語、書面皆可" },
+              "{外食|がいしょく}は{高|たか}くつく。かといって、{毎日|まいにち}{料理|りょうり}をする{時間|じかん}もない。"
+            ],
+            [
+              "それでいて",
+              { "en": "two qualities that seem to clash", "zhHant": "看似矛盾的兩個特質" },
+              { "en": "neutral", "zhHant": "中性" },
+              "{彼|かれ}の{文章|ぶんしょう}は{短|みじか}い。それでいて、{言|い}いたいことはすべて{伝|つた}わってくる。"
+            ],
+            [
+              "ただ",
+              { "en": "a light reservation: \"only, though\"", "zhHant": "輕微的保留：『只是』" },
+              { "en": "speech and writing", "zhHant": "口語、書面皆可" },
+              "{計画|けいかく}には{賛成|さんせい}です。ただ、{予算|よさん}が{少|すこ}し{心配|しんぱい}です。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "かといって overlaps with だからといって from N2, but its typical use differs. だからといって usually rejects a conclusion someone might draw from the first sentence (\"he's rich; that doesn't mean he's happy\"), while かといって shows the writer caught between two poor choices (\"eating out is expensive; but I don't have time to cook every day either\"). ただ is the lightest of the reservation words: ただし (N3) attaches a rule-like condition or exception, and もっとも (N2) takes back part of your own statement, while ただ simply mentions one remaining concern, so it suits meetings and essays alike.",
+            "zhHant": "「かといって」和 N2 學過的「だからといって」有重疊的地方，但典型用法不同。「だからといって」通常否定從前一句可能推出的結論（『他很有錢，但不代表他幸福』）；「かといって」則表示作者夾在兩個都不好的選擇之間（『外食很貴，但也沒時間每天自己煮』）。「ただ」是表示保留的詞裡最輕的一個：「ただし」（N3）附加像規則一樣的條件或例外，「もっとも」（N2）收回自己說法的一部分，「ただ」則只是提出一個剩下的顧慮，所以在會議和論說文裡都適用。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-03",
+          "ja": "{会社|かいしゃ}を{辞|や}めたいと{思|おも}うことはある。（　）、{次|つぎ}の{仕事|しごと}のあてがあるわけでもない。",
+          "options": ["かといって", "しかるに", "そればかりか", "ひいては"],
+          "answer": 0,
+          "translation": { "en": "Sometimes I feel like quitting my job. But then again, it's not as if I have another one lined up.", "zhHant": "我有時會想辭職。可是，也不是已經有下一份工作的著落。" },
+          "explain": {
+            "en": "The writer is stuck: quitting is tempting, but no alternative is ready. かといって expresses exactly this. しかるに sets what should be against what is and sounds literary and critical, そればかりか adds a worse fact, and ひいては leads to a broader consequence.",
+            "zhHant": "作者進退兩難：想辭職，但沒有退路。「かといって」正是表達這種情況。「しかるに」把應然和實然對照，語氣文言而帶批評；「そればかりか」補充更糟的事；「ひいては」推到更廣的結果。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-04",
+          "ja": "{新|あたら}しい{部長|ぶちょう}は{仕事|しごと}に{厳|きび}しい。（　）、{部下|ぶか}の{話|はなし}にはいつも{耳|みみ}を{傾|かたむ}けてくれる。",
+          "options": ["それでいて", "かといって", "ひいては", "すなわち"],
+          "answer": 0,
+          "translation": { "en": "The new manager is strict about work, and yet he always listens to what his staff have to say.", "zhHant": "新來的部長對工作很嚴格，然而同時又總是願意傾聽部下的意見。" },
+          "explain": {
+            "en": "Strictness and a willingness to listen seem not to go together, and それでいて joins two such qualities of the same person. かといって rejects an alternative choice, ひいては leads to a wider consequence, and すなわち would say the two are the same thing.",
+            "zhHant": "嚴格和願意傾聽看似不相容，「それでいて」正是連接同一個人身上這類特質的詞。「かといって」否定另一個選擇，「ひいては」推到更廣的結果，「すなわち」則表示兩者是同一件事。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-05",
+          "ja": "その{企画|きかく}は{面白|おもしろ}いと{思|おも}います。（　）、{準備|じゅんび}の{期間|きかん}が{少|すこ}し{短|みじか}いかもしれません。",
+          "options": ["ただ", "しかるに", "さりとて", "それでいて"],
+          "answer": 0,
+          "translation": { "en": "I think the project is interesting. It's just that the preparation period may be a little short.", "zhHant": "我覺得那個企劃很有趣。只是準備期間可能有點短。" },
+          "explain": {
+            "en": "The speaker agrees and then mentions one concern, which is the job of ただ. しかるに is literary and contrasts what should be with what is, さりとて says that neither choice works, and それでいて joins two clashing qualities of the same thing; none of them fits a light reservation in a meeting.",
+            "zhHant": "說話者先表示贊同，再提出一個顧慮，這是「ただ」的功能。「しかるに」是文言，對照應然和實然；「さりとて」表示兩個選擇都不行；「それでいて」連接同一事物上看似矛盾的特質；這些都不適合在會議中表達輕微的保留。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restating-analogy",
+      "title": { "en": "Saying it another way: いわば, {言|い}い{換|か}えれば, {要|よう}は, {裏|うら}を{返|かえ}せば", "zhHant": "換個說法：「いわば」「{言|い}い{換|か}えれば」「{要|よう}は」「{裏|うら}を{返|かえ}せば」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N3 gave you つまり, すなわち and {要|よう}するに. N1 passages add words that restate in a particular way, and a question about what the writer means often depends on them. いわば (\"so to speak, as it were\") introduces an image or a comparison, not an exact equivalent. {言|い}い{換|か}えれば and its stiff written form {換言|かんげん}すれば (\"in other words\") put the same idea in different terms, often more abstract or more precise. {要|よう}は is a crisper {要|よう}するに that goes straight to the essential point. {裏|うら}を{返|かえ}せば and {逆|ぎゃく}に{言|い}えば (\"conversely, put the other way round\") state the same fact from the opposite side.",
+            "zhHant": "N3 學過「つまり」「すなわち」「{要|よう}するに」。N1 的文章還會用一些以特定方式換句話說的詞，有關『作者想表達什麼』的題目常常取決於它們。「いわば」（可以說、說起來就像）帶出的是比喻或類比，不是完全相等的說法。「{言|い}い{換|か}えれば」和它生硬的書面形式「{換言|かんげん}すれば」（換句話說）用不同的詞重述同一個想法，往往更抽象或更精確。「{要|よう}は」是更俐落的「{要|よう}するに」，直接點出重點。「{裏|うら}を{返|かえ}せば」和「{逆|ぎゃく}に{言|い}えば」（反過來說）則從相反的一面陳述同一個事實。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "What follows", "zhHant": "後面接什麼" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "いわば",
+              { "en": "an image or a comparison", "zhHant": "比喻或類比" },
+              "この{市場|いちば}は、いわば{町|まち}の{台所|だいどころ}だ。"
+            ],
+            [
+              "すなわち",
+              { "en": "an exact equivalent (N3)", "zhHant": "完全相等的說法（N3）" },
+              "{国|くに}の{最高法規|さいこうほうき}、すなわち{憲法|けんぽう}は、{簡単|かんたん}には{改正|かいせい}できない。"
+            ],
+            [
+              "{言|い}い{換|か}えれば",
+              { "en": "the same idea in other, often more abstract, terms", "zhHant": "用其他（常較抽象的）說法重述同一想法" },
+              "{彼|かれ}は{失敗|しっぱい}を{恐|おそ}れない。{言|い}い{換|か}えれば、{挑戦|ちょうせん}し{続|つづ}けられる{人|ひと}なのだ。"
+            ],
+            [
+              "{要|よう}は",
+              { "en": "the essential point, briefly", "zhHant": "簡短點出重點" },
+              "{方法|ほうほう}はいろいろあるが、{要|よう}は{続|つづ}けられるかどうかだ。"
+            ],
+            [
+              "{裏|うら}を{返|かえ}せば",
+              { "en": "the same fact seen from the other side", "zhHant": "從另一面看同一個事實" },
+              "{競争|きょうそう}が{激|はげ}しいということは、{裏|うら}を{返|かえ}せば、それだけ{需要|じゅよう}があるということだ。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In reading questions, いわば warns you that the next words are figurative: an option that takes the image literally is a trap. {裏|うら}を{返|かえ}せば often leads to the writer's real point, because the writer turns a fact that looks negative into a positive one, or the reverse, and the second half is what the passage goes on to argue.",
+            "zhHant": "在閱讀題裡，「いわば」是提醒你後面是比喻：把比喻照字面理解的選項就是陷阱。「{裏|うら}を{返|かえ}せば」常常引出作者真正的論點，因為作者會把看似負面的事實翻成正面的，或反過來，而後半部分正是文章接下來要論證的內容。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-06",
+          "ja": "{祖母|そぼ}の{家|いえ}は{古|ふる}い{道具|どうぐ}であふれていて、（　）{小|ちい}さな{博物館|はくぶつかん}のようだ。",
+          "options": ["いわば", "すなわち", "{要|よう}は", "{裏|うら}を{返|かえ}せば"],
+          "answer": 0,
+          "translation": { "en": "My grandmother's house is overflowing with old tools; it's a small museum, so to speak.", "zhHant": "祖母家裡堆滿了老舊的器具，可以說就像一座小型博物館。" },
+          "explain": {
+            "en": "The house is compared to a museum (〜のようだ), and いわば introduces exactly this kind of image. すなわち needs an exact equivalent, {要|よう}は sums up the essential point of an argument, and {裏|うら}を{返|かえ}せば looks at a fact from the opposite side.",
+            "zhHant": "句子把房子比喻成博物館（「〜のようだ」），「いわば」正是帶出這類比喻的詞。「すなわち」需要完全相等的說法，「{要|よう}は」概括論點的重點，「{裏|うら}を{返|かえ}せば」則從相反的一面看事實。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-07",
+          "ja": "この{仕事|しごと}は{残業|ざんぎょう}が{多|おお}い。（　）、それだけ{多|おお}くの{経験|けいけん}が{積|つ}めるということでもある。",
+          "options": ["{裏|うら}を{返|かえ}せば", "いわば", "ないしは", "さりとて"],
+          "answer": 0,
+          "translation": { "en": "This job involves a lot of overtime. Looked at the other way, that also means you can gain that much more experience.", "zhHant": "這份工作經常加班。反過來說，這也代表能累積更多的經驗。" },
+          "explain": {
+            "en": "The writer turns a negative fact (lots of overtime) into a positive one (more experience), which is what {裏|うら}を{返|かえ}せば does. いわば introduces an image, ないしは joins alternatives (\"or\"), and さりとて says that neither choice works.",
+            "zhHant": "作者把負面的事實（經常加班）翻成正面的（累積更多經驗），這正是「{裏|うら}を{返|かえ}せば」的功能。「いわば」帶出比喻，「ないしは」連接選項（或），「さりとて」表示兩個選擇都不行。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-job-words",
+      "title": { "en": "Words with two jobs: なお, ことに, ないし, かつ and かつて", "zhHant": "身兼二職的詞：「なお」「ことに」「ないし」「かつ」與「かつて」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Several connectives have a second life as adverbs, and N1 reading expects you to tell which one you are looking at. Position is the clue: at the start of a sentence, followed by a comma, the word is usually a conjunction; inside the sentence, right before a verb, an adjective or a number, it is usually doing another job.",
+            "zhHant": "有幾個接續詞也可以當副詞用，N1 閱讀要求你分辨眼前的是哪一種。位置就是線索：放在句首、後面接逗號的，通常是接續詞；放在句子中間、緊接在動詞、形容詞或數字前面的，通常是另一種用法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "なお",
+              { "en": "conjunction", "zhHant": "接續詞" },
+              { "en": "a further note: \"please also note\" (N3)", "zhHant": "補充說明：『另外請注意』（N3）" },
+              "なお、{詳|くわ}しい{日程|にってい}は{後日|ごじつ}お{知|し}らせします。"
+            ],
+            [
+              "なお",
+              { "en": "adverb", "zhHant": "副詞" },
+              { "en": "still; even more", "zhHant": "仍然；更加" },
+              "{完成|かんせい}から{百年|ひゃくねん}たった{今|いま}もなお、この{橋|はし}は{使|つか}われている。"
+            ],
+            [
+              "ことに",
+              { "en": "adverb", "zhHant": "副詞" },
+              { "en": "especially; a written {特|とく}に, also spelt {殊|こと}に", "zhHant": "尤其；書面語的「{特|とく}に」，也寫作「{殊|こと}に」" },
+              "{今年|ことし}の{夏|なつ}は、ことに{雨|あめ}が{多|おお}かった。"
+            ],
+            [
+              "〜ことに",
+              { "en": "after a feeling word", "zhHant": "接在表示情感的詞後面" },
+              { "en": "\"to my ~\" (the N2 grammar point)", "zhHant": "『令人…的是』（N2 文法）" },
+              "{驚|おどろ}いたことに、{彼|かれ}はその{話|はなし}をすでに{知|し}っていた。"
+            ],
+            [
+              "ないし",
+              { "en": "between numbers", "zhHant": "數字之間" },
+              { "en": "from ~ to ~", "zhHant": "從…到…" },
+              "{完成|かんせい}までには、{三|さん}ないし{五年|ごねん}かかる{見込|みこ}みだ。"
+            ],
+            [
+              "ないし（は）",
+              { "en": "between nouns", "zhHant": "名詞之間" },
+              { "en": "or (formal)", "zhHant": "或（正式）" },
+              "{本人|ほんにん}ないしは{代理人|だいりにん}が{手続|てつづ}きを{行|おこな}うこと。"
+            ],
+            [
+              "かつ",
+              { "en": "conjunction", "zhHant": "接續詞" },
+              { "en": "and also (N2)", "zhHant": "並且（N2）" },
+              "{迅速|じんそく}かつ{正確|せいかく}な{対応|たいおう}が{求|もと}められる。"
+            ],
+            [
+              "かつて",
+              { "en": "adverb", "zhHant": "副詞" },
+              { "en": "once, in the past", "zhHant": "曾經、以前" },
+              "この{辺|あた}りには、かつて{大|おお}きな{工場|こうじょう}があった。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ことに is easy to misread. As an adverb it is a stiff {特|とく}に and modifies the word after it. After a feeling word ({残念|ざんねん}なことに, {驚|おどろ}いたことに) it is the N2 grammar point, \"to my disappointment, to my surprise\", and it opens the sentence. ないし between numbers gives a range, not a choice: {三|さん}ないし{五年|ごねん} is \"three to five years\". Between nouns it is a formal \"or\", much like もしくは. And かつ, \"and also\", has nothing to do with かつて, \"once, formerly\", though the two look alike at a glance.",
+            "zhHant": "「ことに」很容易看錯。當副詞時，它是生硬的「{特|とく}に」，修飾後面的詞。接在表示情感的詞後面（「{残念|ざんねん}なことに」「{驚|おどろ}いたことに」）時，則是 N2 文法『令人遺憾的是、令人驚訝的是』，放在句首。「ないし」在數字之間表示範圍，不是選擇：「{三|さん}ないし{五年|ごねん}」是『三到五年』；在名詞之間則是正式的『或』，和「もしくは」很像。另外，「かつ」（並且）和「かつて」（曾經）一點關係也沒有，只是乍看很像。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-08",
+          "ask": { "en": "In which sentence is なお an adverb meaning \"still\"?", "zhHant": "哪一句的「なお」是副詞，意思是『仍然』？" },
+          "options": [
+            "{引退|いんたい}して{十年|じゅうねん}になるが、{彼|かれ}の{人気|にんき}は{今|いま}もなお{衰|おとろ}えない。",
+            "なお、{会場|かいじょう}には{駐車場|ちゅうしゃじょう}がございません。",
+            "なお、{締|し}め{切|き}り{後|ご}の{変更|へんこう}はできませんので、ご{注意|ちゅうい}ください。",
+            "{説明|せつめい}は{以上|いじょう}です。なお、ご{質問|しつもん}は{後|のち}ほどお{受|う}けします。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In the first sentence なお sits inside the clause, after {今|いま}も and before the verb, and means \"still\": ten years after retiring, his popularity still hasn't faded. In the other three it opens a sentence with a comma and adds a further note, the conjunction from N3.",
+            "zhHant": "第一句的「なお」在子句中間，位於「{今|いま}も」之後、動詞之前，意思是『仍然』：引退十年了，他的人氣仍然不減。其他三句的「なお」都放在句首、後面接逗號，用來補充說明，是 N3 學過的接續詞。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-09",
+          "ask": { "en": "What does ないし mean in this sentence?", "zhHant": "這句話的「ないし」是什麼意思？" },
+          "ja": "{工事|こうじ}には{二|に}ないし{三|さん}か{月|げつ}かかる{見込|みこ}みです。",
+          "options": [
+            { "en": "from two to three months", "zhHant": "兩到三個月" },
+            { "en": "two months, or three months if the client prefers", "zhHant": "兩個月，或依客戶要求改為三個月" },
+            { "en": "two months plus another three months", "zhHant": "兩個月再加三個月" },
+            { "en": "not two months but three", "zhHant": "不是兩個月而是三個月" }
+          ],
+          "answer": 0,
+          "translation": { "en": "The construction work is expected to take two to three months.", "zhHant": "工程預計需要兩到三個月。" },
+          "explain": {
+            "en": "Between numbers, ないし gives a range: \"two to three months\". It does not offer anyone a choice, does not add the numbers together, and does not correct one number to another.",
+            "zhHant": "在數字之間，「ないし」表示範圍：『兩到三個月』。它不是讓人選擇，不是把數字相加，也不是把一個數字更正為另一個。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "essay-claim",
+      "title": { "en": "Finding the writer's claim: {確|たし}かに〜しかし, むしろ, ゆえに, {他方|たほう}", "zhHant": "找出作者的主張：「{確|たし}かに〜しかし」「むしろ」「ゆえに」「{他方|たほう}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Editorials and essays rarely state their claim head-on. The most common shape is concession, then claim: the writer first grants the opposing view with {確|たし}かに, もちろん or なるほど, then turns with しかし, だが or とはいえ, and what follows the turn is the writer's own position. When a question asks what the writer thinks, find this turn and read what comes after it.",
+            "zhHant": "社論和論說文很少直接說出主張。最常見的結構是先讓步、後主張：作者先用「{確|たし}かに」「もちろん」「なるほど」承認反方的看法，再用「しかし」「だが」「とはいえ」轉折，轉折之後才是作者自己的立場。題目問作者的想法時，先找出這個轉折，再讀它後面的內容。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Move", "zhHant": "步驟" },
+            { "en": "Signals", "zhHant": "標誌詞" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              { "en": "Grant the other side", "zhHant": "承認反方" },
+              "{確|たし}かに、もちろん、なるほど",
+              "{確|たし}かに{在宅勤務|ざいたくきんむ}は{通勤|つうきん}の{負担|ふたん}を{減|へ}らす。"
+            ],
+            [
+              { "en": "Turn: the claim follows", "zhHant": "轉折：主張在後" },
+              "しかし、だが、とはいえ",
+              "しかし、{同僚|どうりょう}との{何気|なにげ}ない{会話|かいわ}から{生|う}まれる{発想|はっそう}もあるはずだ。"
+            ],
+            [
+              { "en": "Reject the expected view and replace it", "zhHant": "否定預期的看法並取而代之" },
+              "むしろ",
+              "{失敗|しっぱい}は{避|さ}けるべきものではない。むしろ、{成長|せいちょう}の{機会|きかい}と{考|かんが}えるべきだ。"
+            ],
+            [
+              { "en": "Weigh two sides evenly", "zhHant": "平衡地陳述兩面" },
+              "{一方|いっぽう}で〜、{他方|たほう}で〜",
+              "{技術|ぎじゅつ}の{進歩|しんぽ}は、{一方|いっぽう}で{生活|せいかつ}を{便利|べんり}にし、{他方|たほう}で{新|あら}たな{格差|かくさ}を{生|う}んでいる。"
+            ],
+            [
+              { "en": "Draw a strict conclusion", "zhHant": "推出嚴謹的結論" },
+              "ゆえに、それゆえ",
+              "{二|ふた}つの{前提|ぜんてい}はどちらも{正|ただ}しい。ゆえに、{結論|けつろん}も{正|ただ}しい。"
+            ],
+            [
+              { "en": "Raise the question the writer will answer", "zhHant": "提出作者接下來要回答的問題" },
+              "では",
+              "では、なぜ{若者|わかもの}は{地方|ちほう}を{離|はな}れるのだろうか。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "むしろ is a strong signal: it rejects the view the reader expects and puts the writer's own in its place, so the sentence after it is very often the answer to \"what does the writer think?\". ゆえに is the barest and stiffest \"therefore\", at home in logic, mathematics and philosophy; in an ordinary essay それゆえ or したがって are more usual. {一方|いっぽう}で〜{他方|たほう}で presents both sides without choosing; if a passage ends there, the writer's point is often that both must be weighed. And では at the head of a paragraph raises the question the writer is about to answer, so the answer to the test question usually follows within a few lines.",
+            "zhHant": "「むしろ」是很強的訊號：它否定讀者預期的看法，換上作者自己的看法，所以它後面的句子常常就是『作者怎麼想』的答案。「ゆえに」是最簡短、最生硬的『因此』，常見於邏輯、數學和哲學；一般論說文比較常用「それゆえ」或「したがって」。「{一方|いっぽう}で〜{他方|たほう}で」平衡地呈現兩面而不選邊；如果文章停在這裡，作者的重點往往是兩者都必須考量。段落開頭的「では」則提出作者接下來要回答的問題，所以題目的答案通常就在後面幾行。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-10",
+          "ask": { "en": "Where is the writer's own opinion in this passage?", "zhHant": "這段文字裡，作者自己的意見在哪裡？" },
+          "ja": "{確|たし}かに{紙|かみ}の{辞書|じしょ}は{重|おも}くて{不便|ふべん}だ。しかし、{調|しら}べる{途中|とちゅう}で{思|おも}いがけない{言葉|ことば}に{出会|であ}える{楽|たの}しさは、{電子|でんし}{辞書|じしょ}にはない。",
+          "options": [
+            { "en": "After しかし: paper dictionaries offer a pleasure that electronic ones lack.", "zhHant": "在「しかし」後面：紙本辭典有電子辭典所沒有的樂趣。" },
+            { "en": "After {確|たし}かに: paper dictionaries are heavy and inconvenient.", "zhHant": "在「{確|たし}かに」後面：紙本辭典又重又不方便。" },
+            { "en": "In both sentences equally: the writer takes no side.", "zhHant": "兩句的份量相同：作者沒有選邊。" },
+            { "en": "Nowhere: the writer only reports what other people say.", "zhHant": "沒有：作者只是轉述別人的說法。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Admittedly, paper dictionaries are heavy and inconvenient. But the pleasure of stumbling on unexpected words while you look something up is something electronic dictionaries don't offer.", "zhHant": "紙本辭典確實又重又不方便。但是查找途中偶然遇見意想不到的詞語的那種樂趣，是電子辭典所沒有的。" },
+          "explain": {
+            "en": "{確|たし}かに grants the opposing view, and しかし turns to the writer's own claim. The first sentence is a point the writer accepts but does not argue for, and the writer clearly takes a side rather than merely reporting.",
+            "zhHant": "「{確|たし}かに」承認反方的看法，「しかし」轉到作者自己的主張。第一句是作者接受但並不主張的論點；作者明顯有選邊，而不只是轉述。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-11",
+          "ja": "{苦手|にがて}な{分野|ぶんや}を{避|さ}けてばかりいてはいけない。（　）、{苦手|にがて}だからこそ{挑戦|ちょうせん}する{価値|かち}があるのだ。",
+          "options": ["むしろ", "ないしは", "ちなみに", "さりとて"],
+          "answer": 0,
+          "translation": { "en": "You mustn't keep avoiding the areas you're weak in. On the contrary, it is precisely because you're weak in them that they're worth taking on.", "zhHant": "不能老是逃避自己不擅長的領域。反倒正因為不擅長，才值得挑戰。" },
+          "explain": {
+            "en": "The writer rejects the expected attitude (avoiding weak areas) and puts a stronger view in its place, which is the job of むしろ. ないしは joins alternatives, ちなみに adds a side detail, and さりとて says that neither choice works.",
+            "zhHant": "作者否定預期的態度（逃避不擅長的領域），換上更強烈的看法，這是「むしろ」的功能。「ないしは」連接選項，「ちなみに」補充附帶的細節，「さりとて」表示兩個選擇都不行。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reading-blank-strategy",
+      "title": { "en": "Conjunction questions in the N1 reading section", "zhHant": "N1 閱讀測驗裡的接續詞題" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In N1 text-grammar and reading questions, the blank is often a conjunction, and two of the four options usually look possible. Work in three steps. First, decide the relation between the two sentences without looking at the options: same direction, opposite direction, restatement, example, reason, or a move to a new point. Second, look at the end of the sentence after the blank, which often confirms the relation. Third, check the register: a literary word in a chatty text, or a casual word in an editorial, is wrong even if the meaning fits.",
+            "zhHant": "N1 的文章文法題和閱讀題裡，空格常常是接續詞，四個選項中通常有兩個看起來都可以。請分三步：第一，先不看選項，判斷前後兩句的關係：順接、逆接、換句話說、舉例、說明理由，還是轉到新的論點。第二，看空格後那個句子的結尾，它常能確認前後的關係。第三，檢查語體：輕鬆的文章裡出現文言詞，或社論裡出現口語詞，即使意思通也是錯的。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "The sentence after the blank ends in…", "zhHant": "空格後的句子以…結尾" },
+            { "en": "Likely connectives", "zhHant": "可能的接續詞" },
+            { "en": "Relation", "zhHant": "關係" }
+          ],
+          "rows": [
+            ["〜からだ／〜ためだ", "なぜなら、というのも", { "en": "the reason, after the result", "zhHant": "先說結果，再說理由" }],
+            ["〜わけではない", "かといって、だからといって", { "en": "a conclusion or an alternative rejected", "zhHant": "否定某個結論或另一個選項" }],
+            ["〜ということだ／〜のだ", "つまり、{要|よう}するに、{言|い}い{換|か}えれば", { "en": "restatement", "zhHant": "換句話說" }],
+            ["〜べきだ／〜のではないか", "むしろ、しかし", { "en": "the writer's claim", "zhHant": "作者的主張" }],
+            ["〜だろうか", "では", { "en": "a question the writer will answer", "zhHant": "作者接下來要回答的問題" }],
+            ["〜も〜", "そのうえ、しかも、そればかりか", { "en": "a further point added", "zhHant": "補充更進一步的論點" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "というのも, in the first row, is new at this level: it is a softer なぜなら, common in essays and careful speech, and like なぜなら it is followed by a sentence ending in 〜からだ or 〜のだ.",
+            "zhHant": "第一列的「というのも」是這個級數的新詞：它是比較柔和的「なぜなら」，常見於論說文和正式口語；和「なぜなら」一樣，後面的句子以「〜からだ」或「〜のだ」結尾。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{新製品|しんせいひん}の{売|う}り{上|あ}げは{予想|よそう}を{下回|したまわ}った。というのも、{発売|はつばい}の{時期|じき}が{他社|たしゃ}の{人気|にんき}{商品|しょうひん}と{重|かさ}なったからだ。",
+              "en": "Sales of the new product fell short of forecasts. That's because the launch coincided with a popular product from another company.",
+              "zhHant": "新產品的銷售額低於預期。這是因為上市時間和其他公司的熱門商品撞期了。",
+              "note": { "en": "からだ at the end confirms that the connective gives a reason.", "zhHant": "句尾的「からだ」確認這個接續詞是在說明理由。" }
+            },
+            {
+              "ja": "{日本|にほん}の{出生率|しゅっせいりつ}は{下|さ}がり{続|つづ}けている。では、{子育|こそだ}てを{支|ささ}える{仕組|しく}みは{十分|じゅうぶん}なのだろうか。",
+              "en": "Japan's birth rate keeps falling. So, are the systems that support raising children good enough?",
+              "zhHant": "日本的出生率持續下降。那麼，支援育兒的制度是否足夠呢？",
+              "note": { "en": "では raises a question; the next paragraph answers it, and that answer is usually what the test asks about.", "zhHant": "「では」提出問題；下一段會回答它，而那個答案通常就是題目要問的。" }
+            },
+            {
+              "ja": "{値段|ねだん}が{高|たか}ければ{品質|ひんしつ}もいいというわけではない。かといって、{安|やす}い{物|もの}ばかり{選|えら}ぶのも{考|かんが}えものだ。",
+              "en": "A higher price doesn't necessarily mean better quality. Then again, always choosing the cheapest thing isn't wise either.",
+              "zhHant": "價格高不代表品質就一定好。但是，總是只挑便宜的東西也值得商榷。",
+              "note": { "en": "The writer rejects both extremes; the claim is somewhere in between.", "zhHant": "作者否定了兩個極端，主張落在兩者之間。" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-conjunctions-12",
+          "ja": "この{町|まち}では、{若|わか}い{人|ひと}が{仕事|しごと}を{求|もと}めて{都会|とかい}へ{出|で}ていく。（　）、{町|まち}には{働|はたら}く{場所|ばしょ}がほとんどないからだ。",
+          "options": ["というのも", "かといって", "いわば", "それでいて"],
+          "answer": 0,
+          "translation": { "en": "In this town, young people leave for the city in search of work. That's because there are hardly any places to work in the town.", "zhHant": "這個小鎮的年輕人為了找工作而前往都市。這是因為鎮上幾乎沒有工作的地方。" },
+          "explain": {
+            "en": "The sentence after the blank ends in からだ and gives the reason for the first, so the connective is というのも, a softer なぜなら. かといって rejects an alternative, いわば introduces an image, and それでいて joins two clashing qualities.",
+            "zhHant": "空格後的句子以「からだ」結尾，說明前一句的理由，所以接續詞是比較柔和的「なぜなら」，也就是「というのも」。「かといって」否定另一個選項，「いわば」帶出比喻，「それでいて」連接看似矛盾的兩個特質。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-13",
+          "ja": "{家電|かでん}の{進歩|しんぽ}で、{家事|かじ}にかかる{時間|じかん}は{大幅|おおはば}に{減|へ}った。（　）、そのぶん{私|わたし}たちの{自由|じゆう}な{時間|じかん}は{増|ふ}えたのだろうか。",
+          "options": ["では", "ゆえに", "しかも", "いわば"],
+          "answer": 0,
+          "translation": { "en": "Thanks to better home appliances, the time spent on housework has fallen sharply. So, has our free time grown by the same amount?", "zhHant": "由於家電的進步，花在家事上的時間大幅減少了。那麼，我們的自由時間是否也相應增加了呢？" },
+          "explain": {
+            "en": "The sentence after the blank ends in 〜のだろうか: the writer raises a question to answer next, and では opens it. ゆえに would present a firm conclusion, which clashes with a question; しかも adds a further fact; いわば introduces an image.",
+            "zhHant": "空格後的句子以「〜のだろうか」結尾：作者提出一個接下來要回答的問題，用「では」帶出。「ゆえに」表示確定的結論，和問句互相矛盾；「しかも」補充進一步的事實；「いわば」帶出比喻。"
+          }
+        },
+        {
+          "id": "n1-q-conjunctions-14",
+          "ask": { "en": "Which passage would fit a newspaper editorial?", "zhHant": "哪一段適合用在報紙社論裡？" },
+          "options": [
+            "{物価|ぶっか}が{上|あ}がり{続|つづ}けている。そのうえ、{賃金|ちんぎん}は{横|よこ}ばいのままだ。",
+            "{物価|ぶっか}が{上|あ}がり{続|つづ}けている。おまけに、{給料|きゅうりょう}は{全然|ぜんぜん}{上|あ}がんないし。",
+            "{物価|ぶっか}が{上|あ}がり{続|つづ}けている。いわば、{賃金|ちんぎん}は{横|よこ}ばいのままだ。",
+            "{物価|ぶっか}が{上|あ}がり{続|つづ}けている。かといって、{賃金|ちんぎん}は{横|よこ}ばいのままだ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "そのうえ adds a further point in neutral written style: prices keep rising, and on top of that wages are flat. The second passage means the same but is chatty (おまけに, {上|あ}がんないし). いわば would introduce an image, and かといって rejects an alternative; neither fits a second fact that simply adds to the first.",
+            "zhHant": "「そのうえ」以中性的書面語補充一點：物價持續上漲，而且薪資停滯不前。第二段意思相同，但太口語（「おまけに」「{上|あ}がんないし」）。「いわば」會帶出比喻，「かといって」否定另一個選項；兩者都不適合用來單純補充第二個事實。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "topic": "particles",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "classical-survivals",
+      "title": { "en": "Classical particles in set phrases: ぞ, こそ, や, が", "zhHant": "固定說法裡的文言助詞：「ぞ」「こそ」「や」「が」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Written Japanese still carries a handful of particles from the classical language, frozen inside set phrases. You will not build new sentences with them, but editorials, speeches, novels and headlines use the phrases all the time, so at N1 you need to read them at sight. Most of them add emphasis or a literary tone rather than a new meaning.",
+            "zhHant": "現代書面語裡仍保留著少數文言助詞，它們凍結在固定說法之中。你不需要用它們造新句子，但社論、致詞、小說和新聞標題經常出現這些說法，所以到了 N1 必須一看就懂。它們大多只是增加強調或文言的語氣，而不是增加新的意思。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Set phrases", "zhHant": "固定說法" },
+            { "en": "What it adds", "zhHant": "作用" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "ぞ",
+              "これぞ、よくぞ、{何卒|なにとぞ}",
+              { "en": "strong emphasis: \"this, if anything, is…\", \"you really managed to…\"; also frozen inside {何卒|なにとぞ}, \"please\"", "zhHant": "強烈的強調：『這才真正是…』『竟然能…』；也凍結在「{何卒|なにとぞ}」（務請）裡" },
+              "これぞ{職人|しょくにん}の{技|わざ}と{言|い}うべき{仕上|しあ}がりだ。"
+            ],
+            [
+              "こそ",
+              "〜こそあれ、〜こそすれ",
+              { "en": "grants one point so that the main point after it stands out", "zhHant": "先承認一點，讓後面的重點更突出" },
+              "{程度|ていど}の{差|さ}こそあれ、{誰|だれ}にでも{不安|ふあん}はある。"
+            ],
+            [
+              "や",
+              "{今|いま}や、またもや、よもや",
+              { "en": "emphasis on time or surprise: \"now (unlike before)\", \"yet again\", \"surely not\"", "zhHant": "強調時間或意外：『如今』『又一次』『萬萬沒想到』" },
+              "{今|いま}や{電子|でんし}マネーは{当|あ}たり{前|まえ}の{支払|しはら}い{方法|ほうほう}だ。"
+            ],
+            [
+              "が",
+              "{我|わ}が〜",
+              { "en": "the old possessive, the same as の: \"our, my\"", "zhHant": "古語的所有格，等於「の」：『我們的、我的』" },
+              "{我|わ}が{社|しゃ}の{強|つよ}みは{技術力|ぎじゅつりょく}にあります。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two こそ phrases twist the sentence and are worth learning whole. 〜こそあれ means \"there may be X, but…\": {違|ちが}いこそあれ, \"though there are differences\". 〜こそすれ〜ない means \"one might well do X, but never the opposite\": {感謝|かんしゃ}こそすれ、{恨|うら}むことはない, \"if anything I am grateful; I bear no grudge\". In both, the part with こそ is only granted, and the writer's real point comes after the comma. This differs from the ordinary こそ of N3, which simply puts the spotlight on one word.",
+            "zhHant": "有兩個「こそ」的說法會讓句子轉折，值得整句記住。「〜こそあれ」意思是『雖然有…，但是…』：「{違|ちが}いこそあれ」（雖然有差異）。「〜こそすれ〜ない」意思是『只會…，絕不會相反』：「{感謝|かんしゃ}こそすれ、{恨|うら}むことはない」（感謝都來不及，絕不會怨恨）。兩者帶「こそ」的部分都只是先承認的內容，作者真正的重點在逗號後面。這和 N3 學過的一般「こそ」不同，一般的「こそ」只是把焦點放在某個詞上。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "が once did the work of の, and it survives in {我|わ}が, \"our, my\": {我|わ}が{国|くに} \"our country\", {我|わ}が{家|や} \"our home\", {我|わ}が{子|こ} \"one's own child\". Place names keep it too, often written with a small ヶ that is still read が: {霞|かすみ}が{関|せき}, 〜ヶ{丘|おか}. It is the mirror image of the N2 point where の took over from が: in the classical language the two particles overlapped in both directions.",
+            "zhHant": "「が」以前也有「の」的功能，這個用法保留在「{我|わ}が」（我們的、我的）裡：「{我|わ}が{国|くに}」（我國）、「{我|わ}が{家|や}」（我家）、「{我|わ}が{子|こ}」（自己的孩子）。地名裡也有，常寫成小字的「ヶ」，但仍然唸「が」：「{霞|かすみ}が{関|せき}」「〜ヶ{丘|おか}」。這正好和 N2 學過的『用「の」代替「が」』相反：在文言裡，這兩個助詞的功能是雙向重疊的。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "よくぞこの{厳|きび}しい{状況|じょうきょう}で{結果|けっか}を{出|だ}してくれた。",
+              "en": "You really delivered results in such a tough situation.",
+              "zhHant": "在這麼艱困的情況下，你們竟然還做出了成績。"
+            },
+            {
+              "ja": "{彼|かれ}はまたもや{約束|やくそく}の{時間|じかん}に{遅|おく}れてきた。",
+              "en": "He turned up late for our appointment yet again.",
+              "zhHant": "他又一次在約好的時間遲到了。"
+            },
+            {
+              "ja": "よもや{自分|じぶん}が{選|えら}ばれるとは{思|おも}ってもみなかった。",
+              "en": "I never for a moment imagined that I would be the one chosen.",
+              "zhHant": "我萬萬沒想到自己會被選上。"
+            },
+            {
+              "ja": "{厳|きび}しい{指摘|してき}には{感謝|かんしゃ}こそすれ、{腹|はら}を{立|た}てる{理由|りゆう}はない。",
+              "en": "If anything, I am grateful for sharp criticism; I have no reason to be angry.",
+              "zhHant": "對於嚴厲的指正，我只有感謝，沒有理由生氣。"
+            },
+            {
+              "ja": "{我|わ}が{家|や}では、{夕食|ゆうしょく}は{家族|かぞく}そろって{食|た}べることにしている。",
+              "en": "In our home, we make a point of having dinner together.",
+              "zhHant": "我們家習慣全家人一起吃晚餐。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-01",
+          "ja": "{規模|きぼ}の{違|ちが}い（　）あれ、どの{企業|きぎょう}も{人手不足|ひとでぶそく}に{悩|なや}んでいる。",
+          "options": ["こそ", "さえ", "すら", "ぞ"],
+          "answer": 0,
+          "translation": { "en": "Whatever their size, all companies are struggling with a shortage of workers.", "zhHant": "雖然規模各有不同，但每家企業都苦於人手不足。" },
+          "explain": {
+            "en": "〜こそあれ is a fixed phrase: it grants a difference (\"there may be differences in size\") before the main point, that every company is struggling. さえ and すら mark an extreme example and do not form a phrase with あれ, and ぞ survives only in set words such as これぞ and よくぞ.",
+            "zhHant": "「〜こそあれ」是固定說法：先承認有差異（『雖然規模不同』），再帶出重點『每家企業都苦於人手不足』。「さえ」「すら」表示極端的例子，不和「あれ」組成這種說法；「ぞ」只保留在「これぞ」「よくぞ」等固定詞語裡。"
+          }
+        },
+        {
+          "id": "n1-q-particles-02",
+          "ja": "{十年前|じゅうねんまえ}には{珍|めずら}しかったこの{機械|きかい}も、（　）どの{家庭|かてい}にもある。",
+          "options": ["{今|いま}や", "よもや", "またもや", "これぞ"],
+          "answer": 0,
+          "translation": { "en": "This machine, rare ten years ago, can now be found in every home.", "zhHant": "這種十年前還很少見的機器，如今每個家庭都有。" },
+          "explain": {
+            "en": "{今|いま}や sets the present against the past: \"now, unlike before\". よもや introduces a guess that something surely will not happen and needs a negative, またもや is \"yet again\" for a repeated event, and これぞ points at a perfect example and must be followed by a noun.",
+            "zhHant": "「{今|いま}や」把現在和過去對比：『如今（和以前不同）』。「よもや」表示『萬萬不會』的推測，後面要接否定；「またもや」是『又一次』，用於重複發生的事；「これぞ」指出最典型的例子，後面必須接名詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literary-lists",
+      "title": { "en": "Choices and lists in writing: か{否|いな}か, なり〜なり, といわず", "zhHant": "書面語的選擇與列舉：「か{否|いな}か」「なり〜なり」「といわず」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "When written Japanese sets alternatives side by side, the frame tells you what the writer is doing with them: asking whether something is so, suggesting what someone could do, or saying that the difference does not matter. N1 questions often turn on choosing the frame that fits the situation. The N1 grammar lessons explain なり〜なり and であれ〜であれ in detail; the table lines up the whole family.",
+            "zhHant": "書面語把幾個選項並列時，用哪一種句型就表示作者想做什麼：問是不是如此、建議對方可以怎麼做，或是表示差別無關緊要。N1 的題目常常考哪一種句型符合情境。「なり〜なり」和「であれ〜であれ」在 N1 文法課裡有詳細說明；這張表把整個家族排在一起比較。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Frame", "zhHant": "句型" },
+            { "en": "What it does", "zhHant": "作用" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "〜か{否|いな}か",
+              { "en": "the written かどうか: \"whether or not\"", "zhHant": "「かどうか」的書面說法：『是否』" },
+              "{参加|さんか}するか{否|いな}かを、{今週中|こんしゅうちゅう}にお{知|し}らせください。"
+            ],
+            [
+              "AかBか",
+              { "en": "a stark choice between two, often before a word of deciding", "zhHant": "二選一的抉擇，後面常接『決定』之類的詞" },
+              "{続|つづ}けるかやめるか、{今日中|きょうじゅう}に{決|き}めなければならない。"
+            ],
+            [
+              "AなりBなり",
+              { "en": "\"A or B, or something like that\": options for what to do", "zhHant": "『A 或 B 之類的』：提出可以採取的做法" },
+              "{困|こま}ったときは、{上司|じょうし}に{聞|き}くなり{資料|しりょう}を{調|しら}べるなりすればいい。"
+            ],
+            [
+              "AであれBであれ",
+              { "en": "\"whether A or B, it makes no difference\"", "zhHant": "『不論是 A 還是 B，都一樣』" },
+              "{正社員|せいしゃいん}であれアルバイトであれ、{安全|あんぜん}の{規則|きそく}は{同|おな}じだ。"
+            ],
+            [
+              "AといわずBといわず",
+              { "en": "\"A, B, everywhere alike\": no place or part is spared", "zhHant": "『不論 A 還是 B，到處都…』：沒有例外" },
+              "{机|つくえ}の{上|うえ}といわず{床|ゆか}といわず、{書類|しょるい}が{散|ち}らばっている。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch out for three things. なり〜なり offers choices, so the sentence ends in a suggestion, a request or an order; it cannot report what actually happened (✗ {昨日|きのう}は{本|ほん}を{読|よ}むなりテレビを{見|み}るなりした). か{否|いな}か belongs to writing and formal speech; in conversation, say かどうか. And a dictionary-form verb followed by や is not a list at all: it is the literary \"no sooner had…\" pattern, which has its own grammar lesson.",
+            "zhHant": "有三點要注意。「なり〜なり」是提出選項，所以句尾是建議、請求或命令，不能用來敘述實際發生的事（✗「{昨日|きのう}は{本|ほん}を{読|よ}むなりテレビを{見|み}るなりした」）。「か{否|いな}か」屬於書面語和正式場合，平常說話要用「かどうか」。另外，動詞辭書形後面接「や」時根本不是列舉，而是文言的『一…就…』句型，文法課裡另有說明。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-03",
+          "ja": "{分|わ}からない{点|てん}があれば、メールで{問|と}い{合|あ}わせるなり、{窓口|まどぐち}に{直接|ちょくせつ}{来|く}る（　）してください。",
+          "options": ["なり", "やら", "だの", "といわず"],
+          "answer": 0,
+          "translation": { "en": "If anything is unclear, please either send an e-mail or come to the counter in person.", "zhHant": "如有不清楚的地方，請寫電子郵件詢問，或是直接到櫃台來。" },
+          "explain": {
+            "en": "The first choice already ends in なり, and the pair must match: AなりBなりする offers ways of doing something, which suits a request. やら〜やら describes a jumble of things that actually exist or happened, だの〜だの lists things with irritation, and といわず needs nouns and means \"everywhere alike\".",
+            "zhHant": "第一個選項已經以「なり」結尾，前後必須成對：「AなりBなりする」提出可行的做法，適合用在請求句。「やら〜やら」描述實際存在或發生的一堆雜亂事物，「だの〜だの」帶著不滿列舉，「といわず」要接名詞，意思是『到處都…』。"
+          }
+        },
+        {
+          "id": "n1-q-particles-04",
+          "ask": { "en": "Which sentence uses 〜なり〜なり correctly?", "zhHant": "哪一句的「〜なり〜なり」用得正確？" },
+          "options": [
+            "{疲|つか}れたら、{休|やす}むなり{散歩|さんぽ}するなりして{気分|きぶん}を{変|か}えるといい。",
+            "{昨日|きのう}は{休|やす}むなり{散歩|さんぽ}するなりして{気分|きぶん}を{変|か}えた。",
+            "{彼|かれ}は{背|せ}が{高|たか}いなり{足|あし}が{速|はや}いなりだ。",
+            "{会議|かいぎ}は{三時|さんじ}なり{四時|よじ}なりに{始|はじ}まった。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "なり〜なり offers options, so it fits advice: \"when you're tired, it's good to rest or take a walk\". The second and fourth sentences report what actually happened, which なり〜なり cannot do, and the third lists two qualities a person has, which needs し instead ({背|せ}が{高|たか}いし、{足|あし}も{速|はや}い).",
+            "zhHant": "「なり〜なり」是提出選項，所以適合用在建議：『累了的話，可以休息或散散步』。第二句和第四句敘述實際發生的事，「なり〜なり」不能這樣用；第三句列舉一個人的兩個特點，要用「し」（「{背|せ}が{高|たか}いし、{足|あし}も{速|はや}い」）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "even-not-even",
+      "title": { "en": "Even, not even: さえ, すら, まで, だに, たりとも", "zhHant": "『連…都』的五種說法：「さえ」「すら」「まで」「だに」「たりとも」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "You met さえ at N3, and すら and the extreme まで at N2; the N1 grammar lessons add だに and たりとも. All five pick out one extreme case so that the rest goes without saying, and in a reading passage they tell you how strongly the writer feels. They differ in three ways: how formal they are, whether the sentence must be negative, and which way the extreme points.",
+            "zhHant": "N3 學過「さえ」，N2 學過「すら」和表示極端的「まで」，N1 文法課再加上「だに」和「たりとも」。這五個都是挑出一個極端的例子，暗示其他的就不用說了；在閱讀文章裡，它們透露出作者的感受有多強烈。差別在三方面：正式程度、句子是否必須是否定，以及極端指向哪一邊。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Style", "zhHant": "語體" },
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "さえ",
+              { "en": "all styles", "zhHant": "各種場合" },
+              { "en": "positive or negative; also さえ〜ば, \"as long as\"", "zhHant": "肯定、否定皆可；還有「さえ〜ば」『只要』的用法" },
+              "{名前|なまえ}さえ{書|か}けば{申|もう}し{込|こ}めます。"
+            ],
+            [
+              "すら",
+              { "en": "written, stiff", "zhHant": "書面語，較生硬" },
+              { "en": "mostly negative, or a negative feeling", "zhHant": "多用於否定，或帶負面感受的句子" },
+              "{専門家|せんもんか}ですら{原因|げんいん}が{分|わ}からない。"
+            ],
+            [
+              "まで",
+              { "en": "all styles", "zhHant": "各種場合" },
+              { "en": "usually positive: one more thing on top of the rest", "zhHant": "多為肯定句：在其他事情之上再加一件" },
+              "{雨|あめ}に{加|くわ}えて{雷|かみなり}まで{鳴|な}り{出|だ}した。"
+            ],
+            [
+              "だに",
+              { "en": "literary; a few fixed phrases", "zhHant": "文言；只用於少數固定說法" },
+              { "en": "mostly negative ({想像|そうぞう}だにしない); positive after a verb ({考|かんが}えるだに)", "zhHant": "多為否定（「{想像|そうぞう}だにしない」）；接在動詞後可用於肯定（「{考|かんが}えるだに」）" },
+              "{結果|けっか}は{誰|だれ}も{想像|そうぞう}だにしないものだった。"
+            ],
+            [
+              "たりとも",
+              { "en": "formal", "zhHant": "正式" },
+              { "en": "always negative, after \"one\" + a counter", "zhHant": "一定是否定句，接在『一＋量詞』後面" },
+              "{一瞬|いっしゅん}たりとも{油断|ゆだん}できない。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The direction matters most. まで adds something beyond what you would expect, at the far end of a growing list: {親友|しんゆう}にまで{裏切|うらぎ}られた, \"even my best friend betrayed me (on top of everyone else)\". さえ and すら point to the bottom of the scale, the case that should have been easiest: {親友|しんゆう}にさえ{言|い}えない, \"I can't tell even my best friend\". Only さえ has the conditional use: {住所|じゅうしょ}さえ{分|わ}かれば is \"as long as I know the address\", and すら or まで cannot replace it there. Treat だに as fixed to a few verbs ({想像|そうぞう}だにしない, {微動|びどう}だにしない, {考|かんが}えるだに{恐|おそ}ろしい) rather than something to attach freely.",
+            "zhHant": "最重要的是方向。「まで」是在預期之外再往上加，位於不斷增加的清單最遠端：「{親友|しんゆう}にまで{裏切|うらぎ}られた」（連最好的朋友都背叛了我，而且不只他）。「さえ」和「すら」則指向量表的最底端，也就是本來最容易的情況：「{親友|しんゆう}にさえ{言|い}えない」（連最好的朋友都不能說）。只有「さえ」有條件用法：「{住所|じゅうしょ}さえ{分|わ}かれば」是『只要知道地址』，這裡不能換成「すら」或「まで」。「だに」要當成只跟少數動詞搭配的固定說法（「{想像|そうぞう}だにしない」「{微動|びどう}だにしない」「{考|かんが}えるだに{恐|おそ}ろしい」），不要自己隨便接。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{試験|しけん}の{前日|ぜんじつ}は、{食事|しょくじ}をする{時間|じかん}さえ{惜|お}しかった。",
+              "en": "The day before the exam, I begrudged even the time it took to eat.",
+              "zhHant": "考試前一天，我連吃飯的時間都捨不得花。"
+            },
+            {
+              "ja": "この{地方|ちほう}の{方言|ほうげん}は、{隣|となり}の{町|まち}の{人|ひと}ですら{聞|き}き{取|と}れないことがある。",
+              "en": "This area's dialect is sometimes hard to catch even for people from the next town.",
+              "zhHant": "這個地區的方言，有時連隔壁鎮的人都聽不懂。"
+            },
+            {
+              "ja": "{警報|けいほう}が{鳴|な}っても、{彼|かれ}は{微動|びどう}だにしなかった。",
+              "en": "Even when the alarm went off, he didn't move a muscle.",
+              "zhHant": "即使警報響了，他也一動也不動。"
+            },
+            {
+              "ja": "{彼女|かのじょ}は{入院中|にゅういんちゅう}も、{一日|いちにち}たりとも{日記|にっき}を{欠|か}かさなかった。",
+              "en": "Even in hospital, she never missed a single day of her diary.",
+              "zhHant": "她住院期間也一天都沒有漏寫日記。"
+            },
+            {
+              "ja": "{寝坊|ねぼう}したうえに、{電車|でんしゃ}まで{止|と}まってしまった。",
+              "en": "I overslept, and on top of that the trains stopped running.",
+              "zhHant": "我睡過頭，而且連電車都停駛了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-05",
+          "ja": "{住所|じゅうしょ}（　）{分|わ}かれば、{地図|ちず}で{場所|ばしょ}を{調|しら}べられます。",
+          "options": ["さえ", "すら", "まで", "だに"],
+          "answer": 0,
+          "translation": { "en": "As long as I know the address, I can look the place up on a map.", "zhHant": "只要知道地址，就能用地圖查出地點。" },
+          "explain": {
+            "en": "Only さえ has the conditional use さえ〜ば, \"as long as, if only\". すら and だに pick out an extreme in a mostly negative statement and never pair with ば, and まで adds one more thing on top of others, which makes no sense with a condition.",
+            "zhHant": "只有「さえ」有「さえ〜ば」（只要）的條件用法。「すら」「だに」是在多半為否定的句子裡挑出極端的例子，不和「ば」搭配；「まで」是在其他事情之上再加一件，和條件句搭不起來。"
+          }
+        },
+        {
+          "id": "n1-q-particles-06",
+          "ja": "{道|みち}に{迷|まよ}い、{雨|あめ}に{降|ふ}られ、{最後|さいご}には{財布|さいふ}（　）なくしてしまった。",
+          "options": ["まで", "だに", "たりとも", "なり"],
+          "answer": 0,
+          "translation": { "en": "I got lost, got caught in the rain, and in the end I even lost my wallet.", "zhHant": "我迷了路、又淋了雨，最後連錢包都弄丟了。" },
+          "explain": {
+            "en": "The bad things pile up, and the wallet is one more on top of the rest: that is the job of まで in a positive sentence. だに lives in a few fixed phrases such as {想像|そうぞう}だにしない, たりとも needs \"one\" plus a counter and a negative, and なり offers choices.",
+            "zhHant": "倒楣的事一件接一件，錢包是在這些之上再加的一件：這正是肯定句裡「まで」的功能。「だに」只用於「{想像|そうぞう}だにしない」等少數固定說法；「たりとも」要接『一＋量詞』並搭配否定；「なり」是提出選項。"
+          }
+        },
+        {
+          "id": "n1-q-particles-07",
+          "ask": { "en": "Which sentence uses たりとも correctly?", "zhHant": "哪一句的「たりとも」用得正確？" },
+          "options": [
+            "{本番|ほんばん}まで、{一日|いちにち}たりとも{練習|れんしゅう}を{休|やす}むつもりはない。",
+            "{本番|ほんばん}まで、{一日|いちにち}たりとも{練習|れんしゅう}を{休|やす}んだ。",
+            "{本番|ほんばん}まで、{五日|いつか}たりとも{練習|れんしゅう}を{休|やす}まない。",
+            "{本番|ほんばん}まで、{練習|れんしゅう}たりとも{休|やす}まない。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "たりとも follows \"one\" plus a counter and needs a negative: \"Until the performance, I have no intention of skipping practice for even a single day.\" The second sentence is positive, the third uses five days, which is not a minimum, and the fourth attaches たりとも to a noun with no number at all.",
+            "zhHant": "「たりとも」接在『一＋量詞』後面，並且要搭配否定：『在正式上場前，我連一天都不打算停止練習。』第二句是肯定句；第三句用的是五天，不是最小單位；第四句把「たりとも」接在沒有數量的名詞後面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-koto-prose",
+      "title": { "en": "の or こと in formal prose", "zhHant": "正式文章裡的「の」與「こと」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned the basic split: の with verbs of seeing and hearing and with {待|ま}つ or {手伝|てつだ}う, こと before です and in set patterns. Formal prose sharpens the line. こと turns a clause into a fact or an idea, something that can be stated, reported, requested or judged; の turns it into an event that happens before someone's eyes, or into the subject of a sentence that points to what matters. That is why こと is far more frequent in reports and editorials.",
+            "zhHant": "N4 學過基本的分工：看、聽之類的動詞以及「{待|ま}つ」「{手伝|てつだ}う」用「の」，「です」前面和固定句型用「こと」。正式文章把這條界線劃得更清楚。「こと」把子句變成一個事實或想法，也就是可以陳述、報告、要求或判斷的內容；「の」則把子句變成在某人眼前發生的事件，或是變成指出重點的句子的主語。因此在報告和社論裡，「こと」出現得多得多。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Where", "zhHant": "使用位置" },
+            { "en": "Use", "zhHant": "用" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              { "en": "verbs of telling, requesting, ordering and promising: {伝|つた}える, {求|もと}める, {命|めい}じる, {約束|やくそく}する", "zhHant": "表示傳達、要求、命令、約定的動詞：「{伝|つた}える」「{求|もと}める」「{命|めい}じる」「{約束|やくそく}する」" },
+              "こと",
+              "{市|し}は{住民|じゅうみん}に{水|みず}を{節約|せつやく}することを{求|もと}めた。"
+            ],
+            [
+              { "en": "verbs that report a finding or what something shows: {判明|はんめい}する, {示|しめ}す, {意味|いみ}する", "zhHant": "表示查明結果或顯示意義的動詞：「{判明|はんめい}する」「{示|しめ}す」「{意味|いみ}する」" },
+              "こと",
+              "{調査|ちょうさ}の{結果|けっか}、{部品|ぶひん}に{欠陥|けっかん}があったことが{判明|はんめい}した。"
+            ],
+            [
+              { "en": "the subject of \"X is Y\" when it names the cause, the problem or the important point (〜のは〜だ)", "zhHant": "『X 是 Y』句型中，指出原因、問題或重點的主語（「〜のは〜だ」）" },
+              "の",
+              "{計画|けいかく}が{遅|おく}れたのは、{資金|しきん}が{不足|ふそく}したためである。"
+            ],
+            [
+              { "en": "the predicate of such a sentence, when it is an action (〜ことだ, 〜ことである)", "zhHant": "這類句子的述語是動作時（「〜ことだ」「〜ことである」）" },
+              "こと",
+              "{大切|たいせつ}なのは、{失敗|しっぱい}から{学|まな}ぶことである。"
+            ],
+            [
+              { "en": "an event someone sees, hears, waits for or stops (N4)", "zhHant": "某人看到、聽到、等待或阻止的事件（N4）" },
+              "の",
+              "{誰|だれ}かが{階段|かいだん}を{上|のぼ}ってくるのが{聞|き}こえた。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The fourth row is a favourite of N1 reading, because one sentence uses both: the subject {大切|たいせつ}なのは (or {大切|たいせつ}なことは) and an answer wrapped in こと. ✗ {大切|たいせつ}なのは、{失敗|しっぱい}から{学|まな}ぶのである does not work, because the answer must be a noun. In the same way, a cause after 〜のは is closed by 〜ためである or 〜からだ, and ✗ {計画|けいかく}が{遅|おく}れたことは〜ためである sounds wrong. With {判明|はんめい}する and similar verbs you may hear の in speech, but こと is the standard in writing.",
+            "zhHant": "第四列是 N1 閱讀的常客，因為同一個句子兩者都用：主語是「{大切|たいせつ}なのは」（也可以說「{大切|たいせつ}なことは」），答案則用「こと」包起來。✗「{大切|たいせつ}なのは、{失敗|しっぱい}から{学|まな}ぶのである」不成立，因為答案必須是名詞。同樣地，「〜のは」後面說明原因時，以「〜ためである」或「〜からだ」收尾，✗「{計画|けいかく}が{遅|おく}れたことは〜ためである」聽起來不對。「{判明|はんめい}する」這類動詞，口語裡也聽得到「の」，但書面語的標準是「こと」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-08",
+          "ja": "{県|けん}は{住民|じゅうみん}に、{早|はや}めに{避難|ひなん}する（　）を{求|もと}めた。",
+          "options": ["こと", "の", "もの", "ところ"],
+          "answer": 0,
+          "translation": { "en": "The prefecture asked residents to evacuate early.", "zhHant": "縣政府要求居民及早避難。" },
+          "explain": {
+            "en": "{求|もと}める is a verb of requesting, and what is requested is an idea, so the clause takes こと. の is for events someone perceives and sounds wrong with {求|もと}める; もの and ところ do not turn a clause into the content of a request.",
+            "zhHant": "「{求|もと}める」是表示要求的動詞，要求的內容是一個想法，所以子句用「こと」。「の」用於某人感知到的事件，和「{求|もと}める」搭配不自然；「もの」「ところ」也不能把子句變成要求的內容。"
+          }
+        },
+        {
+          "id": "n1-q-particles-09",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句是正確的？" },
+          "options": [
+            "{事故|じこ}が{起|お}きたのは、{確認|かくにん}が{不十分|ふじゅうぶん}だったからである。",
+            "{事故|じこ}が{起|お}きたことは、{確認|かくにん}が{不十分|ふじゅうぶん}だったからである。",
+            "{大切|たいせつ}なのは、{毎日|まいにち}{続|つづ}けるのである。",
+            "{窓|まど}の{外|そと}を{鳥|とり}が{飛|と}んでいくことが{見|み}えた。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A sentence that names a cause takes の in the subject: 〜のは〜からである. The second puts こと there instead; the third ends in の where the answer must be こと ({続|つづ}けることである); and the fourth describes something seen, which needs の ({飛|と}んでいくのが{見|み}えた).",
+            "zhHant": "說明原因的句子，主語用「の」：「〜のは〜からである」。第二句在主語用了「こと」；第三句的答案部分必須用「こと」（「{続|つづ}けることである」），卻用了「の」；第四句描述看到的情景，要用「の」（「{飛|と}んでいくのが{見|み}えた」）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "particle-stacking",
+      "title": { "en": "Stacked particles, and questions that turn on one particle", "zhHant": "助詞的疊用，以及只差一個助詞的題目" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Particles stack in a fixed order. The particle that shows the role (に, で, と, から, へ) comes first, and the one that adds focus or attitude (は, も, こそ, さえ, すら, まで) follows: にこそ, でさえ, からこそ, にまで, とすら. が always disappears before a focus particle ({彼|かれ}こそ, never {彼|かれ}がこそ), and を usually does too; it survives mainly in the stiff をも, \"even, as well\".",
+            "zhHant": "助詞疊用有固定順序。表示格關係的助詞（「に」「で」「と」「から」「へ」）在前，增加焦點或態度的助詞（「は」「も」「こそ」「さえ」「すら」「まで」）在後：「にこそ」「でさえ」「からこそ」「にまで」「とすら」。「が」碰到焦點助詞一定消失（說「{彼|かれ}こそ」，絕不說「{彼|かれ}がこそ」），「を」通常也會消失，主要只保留在生硬的「をも」（連…也）裡。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Stack", "zhHant": "疊用" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "にこそ",
+              { "en": "precisely in, precisely to", "zhHant": "正是在…、正是對…" },
+              "{問題|もんだい}の{本質|ほんしつ}は、{確認|かくにん}を{怠|おこた}った{点|てん}にこそある。"
+            ],
+            [
+              "からこそ",
+              { "en": "precisely because (the N3 grammar point, seen as から + こそ)", "zhHant": "正因為（N3 文法，可看成「から」＋「こそ」）" },
+              "{期待|きたい}しているからこそ、{厳|きび}しいことを{言|い}うのだ。"
+            ],
+            [
+              "でさえ",
+              { "en": "even in, even at; even someone who is…", "zhHant": "連在…、連…這樣的人都" },
+              "{経験|けいけん}{豊富|ほうふ}な{医師|いし}でさえ{判断|はんだん}に{迷|まよ}うケースだ。"
+            ],
+            [
+              "にまで",
+              { "en": "even as far as, even to", "zhHant": "甚至到…、甚至對…" },
+              "{騒|さわ}ぎは{海外|かいがい}のメディアにまで{広|ひろ}がった。"
+            ],
+            [
+              "をも",
+              { "en": "even (the object); written", "zhHant": "連（受詞）也；書面語" },
+              "{彼|かれ}は{自分|じぶん}の{命|いのち}をも{顧|かえり}みず、{子|こ}どもを{助|たす}けた。"
+            ],
+            [
+              "とは〜ない",
+              { "en": "the quoted content singled out, then denied", "zhHant": "挑出引用的內容再加以否定" },
+              "とても{一晩|ひとばん}で{書|か}いたとは{思|おも}えない{出来|でき}だ。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The order is not free. までに is まで + に and means \"by\" a deadline ({金曜|きんよう}までに{提出|ていしゅつ}する), while にまで is に + まで and means \"even to\" ({社長|しゃちょう}にまで{報告|ほうこく}が{行|い}った). And とても followed by 〜とは{思|おも}えない or 〜とは{言|い}えない means \"one can hardly think, or say, that…\": the writer is denying it, so the sentence is a negative judgement, however positive the quoted part sounds.",
+            "zhHant": "順序不能隨便換。「までに」是「まで」＋「に」，表示期限『在…之前』（「{金曜|きんよう}までに{提出|ていしゅつ}する」）；「にまで」是「に」＋「まで」，表示『甚至到…』（「{社長|しゃちょう}にまで{報告|ほうこく}が{行|い}った」）。「とても」後面接「〜とは{思|おも}えない」或「〜とは{言|い}えない」，意思是『實在難以認為、難以說是…』：作者在否定，所以不管引用的部分聽起來多正面，整句都是負面的判斷。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "N1 reading questions often turn on one small particle like these. Before you choose an answer about what the writer thinks, check the particles after numbers and names.",
+            "zhHant": "N1 閱讀題常常就取決於這樣一個小小的助詞。在選擇有關作者想法的答案之前，先看清楚數字和人名後面的助詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "What the particle tells you", "zhHant": "助詞透露的訊息" }
+          ],
+          "rows": [
+            ["{完成|かんせい}までに{三年|さんねん}もかかった。", { "en": "も: the writer feels that three years was a long time", "zhHant": "「も」：作者覺得三年很長" }],
+            ["{完成|かんせい}までに{三年|さんねん}はかかる。", { "en": "は: at least three years, probably more", "zhHant": "「は」：至少三年，可能更久" }],
+            ["{完成|かんせい}までに{三年|さんねん}しかかからなかった。", { "en": "しか: only three years, less than expected", "zhHant": "「しか」：只花了三年，比預期短" }],
+            ["{彼|かれ}にも{責任|せきにん}がある。", { "en": "にも: he shares the blame with others", "zhHant": "「にも」：他和其他人一樣也有責任" }],
+            ["{彼|かれ}にこそ{責任|せきにん}がある。", { "en": "にこそ: he, and no one else, is the one to blame", "zhHant": "「にこそ」：該負責的正是他，不是別人" }],
+            ["{成功|せいこう}したとは{言|い}えない。", { "en": "とは〜ない: the writer judges that it was not a success", "zhHant": "「とは〜ない」：作者認為不算成功" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-10",
+          "ask": { "en": "What does {二時間|にじかん}は tell you?", "zhHant": "「{二時間|にじかん}は」表示什麼？" },
+          "ja": "{駅|えき}から{会場|かいじょう}までは、{歩|ある}くと{二時間|にじかん}はかかる。",
+          "options": [
+            { "en": "It takes at least two hours.", "zhHant": "至少要花兩個小時。" },
+            { "en": "It takes only two hours.", "zhHant": "只要兩個小時。" },
+            { "en": "It takes two hours, which the speaker finds surprisingly long.", "zhHant": "要花兩個小時，說話者覺得出乎意料地久。" },
+            { "en": "It takes exactly two hours.", "zhHant": "剛好兩個小時。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "On foot, it takes at least two hours from the station to the venue.", "zhHant": "從車站走到會場，至少要花兩個小時。" },
+          "explain": {
+            "en": "は after a number gives a minimum: \"at least two hours, maybe more\". \"Only\" would be しか with a negative ({二時間|にじかん}しかかからない), and the feeling that it is surprisingly long is も ({二時間|にじかん}もかかる). Nothing in the sentence says \"exactly\".",
+            "zhHant": "數字後面的「は」表示最低限度：『至少兩小時，可能更久』。『只要』是「しか」加否定（「{二時間|にじかん}しかかからない」），覺得出乎意料地久則是「も」（「{二時間|にじかん}もかかる」）。句子裡沒有任何表示『剛好』的詞。"
+          }
+        },
+        {
+          "id": "n1-q-particles-11",
+          "ja": "これほどの{作品|さくひん}を{高校生|こうこうせい}が{一人|ひとり}で{仕上|しあ}げた（　）、とても{信|しん}じられない。",
+          "options": ["とは", "とも", "には", "では"],
+          "answer": 0,
+          "translation": { "en": "I can hardly believe that a high-school student finished a work like this alone.", "zhHant": "這樣的作品竟是高中生獨自完成的，實在令人難以置信。" },
+          "explain": {
+            "en": "とは picks out the quoted fact (that a high-school student finished it alone) as the thing being judged, and とても〜ない denies it: \"I can hardly believe it\". とも does not quote a fact for judgement (after a verb it means \"of course\", after a volitional form \"even if\"), には after a verb needs the dictionary form and means \"in order to\", and では cannot follow a past verb here.",
+            "zhHant": "「とは」把引用的事實（高中生獨自完成）挑出來作為判斷的對象，「とても〜ない」再加以否定：『實在難以相信』。「とも」不能引用事實來判斷（接在動詞後是『當然』，接在意向形後是『即使』）；「には」接動詞時要用辭書形，意思是『為了』；「では」不能接在這裡的過去式動詞後面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "headline-legal-particles",
+      "title": { "en": "Headlines and official texts: か, も, にも, に, をもって", "zhHant": "新聞標題與公文：「か」「も」「にも」「に」「をもって」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The N2 page showed how headlines drop particles and end in へ. At N1, the particle left at the end of a headline often carries the whole message, and missing it means misreading the news. か at the end marks something reported or expected but not confirmed. も at the end adds a possibility to keep in mind, usually after {恐|おそ}れ or {可能性|かのうせい}. A time followed by にも means \"as early as\". に in a headline about a post names the person who takes it, and で before {合意|ごうい} gives what was agreed on.",
+            "zhHant": "N2 學過新聞標題會省略助詞、以「へ」結尾。到了 N1，標題最後留下的那個助詞往往承載了整則訊息，看漏了就會誤解新聞。結尾的「か」表示消息是傳聞或預測，尚未證實；結尾的「も」補充一個需要留意的可能性，通常接在「{恐|おそ}れ」或「{可能性|かのうせい}」後面；時間後面接「にも」表示『最快…就』；有關人事的標題裡，「に」帶出擔任該職位的人；「{合意|ごうい}」前面的「で」表示達成共識的內容。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Headline", "zhHant": "標題" },
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{大手|おおて}{二社|にしゃ}、{来春|らいしゅん}{統合|とうごう}か", "か", { "en": "Two major firms reportedly set to merge next spring (not yet confirmed)", "zhHant": "兩大企業傳出明年春天合併（尚未證實）" }],
+            ["{台風|たいふう}{接近|せっきん}、{週末|しゅうまつ}は{大雨|おおあめ}の{恐|おそ}れも", "も", { "en": "Typhoon approaching; heavy rain also possible at the weekend", "zhHant": "颱風接近，週末也可能下大雨" }],
+            ["{新制度|しんせいど}、{早|はや}ければ{来月|らいげつ}にも{開始|かいし}", "にも", { "en": "New system could start as early as next month", "zhHant": "新制度最快下個月就可能開始" }],
+            ["{新社長|しんしゃちょう}に{山田|やまだ}{副社長|ふくしゃちょう}", "に", { "en": "Vice-president Yamada named new president", "zhHant": "副社長山田出任新社長" }],
+            ["{両国|りょうこく}、{技術|ぎじゅつ}{協力|きょうりょく}で{合意|ごうい}", "で", { "en": "The two countries agree on technical cooperation", "zhHant": "兩國就技術合作達成共識" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Laws, contracts and terms of use have particle habits of their own. の stands for が in relative clauses, as in older prose ({法令|ほうれい}の{定|さだ}める{手続|てつづ}き, \"the procedure laid down by law\"). に{係|かか}る means \"relating to\". にあっては singles out one case among several, \"in the case of\". And をもって, which marked a closing date in the N2 notices, also marks the means, or the event that counts as something: 〜をもって〜とする, \"X shall be taken as Y\".",
+            "zhHant": "法律、契約和使用條款也有自己的助詞習慣。關係子句裡用「の」代替「が」，和古文一樣（「{法令|ほうれい}の{定|さだ}める{手続|てつづ}き」，法令所規定的程序）。「に{係|かか}る」表示『有關…的』。「にあっては」從幾種情況中挑出一種，表示『在…的情況下』。N2 公告裡表示截止時間的「をもって」，也可以表示手段，或表示『以某件事作為…』：「〜をもって〜とする」，『以 X 視為 Y』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Phrase", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["〜の{定|さだ}める", { "en": "laid down by ~ (の = が)", "zhHant": "由…所規定的（「の」＝「が」）" }, "{法令|ほうれい}の{定|さだ}めるところにより、{届|とど}け{出|で}を{行|おこな}う。"],
+            ["〜に{係|かか}る", { "en": "relating to, concerning", "zhHant": "有關…的" }, "{本件|ほんけん}に{係|かか}る{費用|ひよう}は、{当社|とうしゃ}が{負担|ふたん}する。"],
+            ["〜にあっては", { "en": "in the case of", "zhHant": "在…的情況下" }, "{未成年者|みせいねんしゃ}にあっては、{保護者|ほごしゃ}の{同意|どうい}を{必要|ひつよう}とする。"],
+            ["〜をもって〜とする", { "en": "X shall be taken as Y", "zhHant": "以 X 視為 Y" }, "{代金|だいきん}の{入金|にゅうきん}をもって、{契約|けいやく}の{成立|せいりつ}とする。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-particles-12",
+          "ask": { "en": "What does this headline mean?", "zhHant": "這個標題是什麼意思？" },
+          "ja": "{新|あたら}しい{料金|りょうきん}{制度|せいど}、{早|はや}ければ{来月|らいげつ}にも{導入|どうにゅう}",
+          "options": [
+            { "en": "The new pricing system could be introduced as early as next month.", "zhHant": "新的收費制度最快下個月就可能實施。" },
+            { "en": "The new pricing system will be introduced by next month at the latest.", "zhHant": "新的收費制度最晚下個月一定會實施。" },
+            { "en": "The new pricing system will not be introduced until next month.", "zhHant": "新的收費制度要到下個月才會實施。" },
+            { "en": "The new pricing system will be introduced next month along with other changes.", "zhHant": "新的收費制度將在下個月和其他變更一起實施。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{早|はや}ければ〜にも means \"as early as\": next month is the earliest possible date, not a deadline and not a promise. The にも here has nothing to do with \"also\", and nothing in the headline mentions other changes.",
+            "zhHant": "「{早|はや}ければ〜にも」表示『最快…就』：下個月是最早的可能時間，不是期限，也不是保證。這裡的「にも」和『也』無關，標題裡也沒有提到其他變更。"
+          }
+        },
+        {
+          "id": "n1-q-particles-13",
+          "ask": { "en": "What does the か at the end of this headline tell the reader?", "zhHant": "標題結尾的「か」告訴讀者什麼？" },
+          "ja": "{人気|にんき}{作家|さっか}の{新作|しんさく}、{年内|ねんない}{発売|はつばい}か",
+          "options": [
+            { "en": "The release is expected or rumoured, but not confirmed.", "zhHant": "發售是預測或傳聞，尚未證實。" },
+            { "en": "The release has been officially announced.", "zhHant": "發售已正式宣布。" },
+            { "en": "The newspaper is asking readers whether they want the book.", "zhHant": "報紙在問讀者想不想要這本書。" },
+            { "en": "The author is choosing between two release dates.", "zhHant": "作家正在兩個發售日期之間做選擇。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A headline ending in か reports something likely but unconfirmed: \"popular author's new book may come out this year\". An official announcement would end in a plain noun or へ, and the か is neither a question to readers nor a choice between two options.",
+            "zhHant": "以「か」結尾的標題報導的是可能但尚未證實的消息：『人氣作家的新作可能在年內發售』。如果已正式宣布，標題會以名詞或「へ」結尾；這個「か」既不是問讀者，也不是在兩個選項之間做選擇。"
+          }
+        },
+        {
+          "id": "n1-q-particles-14",
+          "ja": "{本規約|ほんきやく}は、{会員|かいいん}{登録|とうろく}の{完了|かんりょう}（　）{効力|こうりょく}を{生|しょう}じるものとする。",
+          "options": ["をもって", "をめぐって", "にわたって", "に{反|はん}して"],
+          "answer": 0,
+          "translation": { "en": "These terms take effect upon completion of membership registration.", "zhHant": "本條款自會員註冊完成時起生效。" },
+          "explain": {
+            "en": "をもって marks the event from which the terms count as in force, a standard line in contracts. をめぐって means \"over (a dispute)\", にわたって \"across a period or an area\", and に{反|はん}して \"contrary to\"; none of them can mark the point at which something takes effect.",
+            "zhHant": "「をもって」表示條款以哪件事為起點開始生效，是契約裡的固定寫法。「をめぐって」是『圍繞（爭議）』，「にわたって」是『在某段期間或範圍內』，「に{反|はん}して」是『與…相反』，都不能表示生效的時間點。"
+          }
+        }
+      ]
+    }
+  ]
+}
