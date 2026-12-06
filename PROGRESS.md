@@ -67,7 +67,8 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 - A saved language code the app does not know no longer blanks the page; the language picker shows again (`mergeSaved` in `src/store/settings.ts`).
 - For native review: some fill-in distractors are wrong only in context; 統合理解 listening uses one printed question per conversation (the test's two-question form is not modelled).
 
-**In progress: Phase 5 (N1).** Grammar outline done (132 points in 17 lessons, `content/grammar/n1/outline.json`); next the lessons, vocabulary (45 batches, 2688 words), 1232 kanji notes, 9 topics, reading (short, medium, long, integrated, thematic, info, cloze), listening (task, point, summary, quick, integrated) and the checkpoint.
+**In progress: Phase 5 (N1).** All content is written and committed: 132 grammar points in 17 lessons, 45 vocabulary batches, 1232 kanji notes, 9 topics, reading, listening and the checkpoint. Next: clean the word list, merge, path, release.
+- N1 word-list fixes live in `scripts/n1-fixes/`: `n1-list-notes.md` records the list problems each vocabulary writer reported, and `n1-fix-1.cjs`, `n1-fix-2.cjs` and `n1-fix-3.cjs` apply them (batches 01–18, 19–36, 37–45): usual spellings with the list form as `alt`, stray 〜 on plain words, parts of speech, duplicates dropped, example sentences rewritten to the new spelling. Each script edits `content/vocab/n1/base.json`, `todo/` and `done/` and adds the same changes to `content/vocab/overrides.json`, so a re-import keeps them. Run from the repository root (`node scripts/n1-fixes/n1-fix-1.cjs`); running one again changes nothing.
 
 **Phases 2–5: N4, N3, N2, N1**, one level per phase, each with **every module**. Follow "Workflow for one level" in
 `content/README.md`. A phase is done when the level is in `content/levels.json` and `npm run check` and `npm run e2e` pass;
