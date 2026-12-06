@@ -1,0 +1,789 @@
+[
+  {
+    "id": "n1-v-2041",
+    "en": ["blockade", "sealing off (a road, area, etc.)", "freezing (funds)"],
+    "zh": ["封鎖", "凍結（資金）"],
+    "ex": {
+      "ja": "事故の影響で、高速道路の一部が封鎖された。",
+      "furigana": "{事故|じこ}の{影響|えいきょう}で、{高速|こうそく}{道路|どうろ}の{一部|いちぶ}が{封鎖|ふうさ}された。",
+      "target": "封鎖された",
+      "en": "Part of the expressway was closed off because of the accident.",
+      "zh": "受事故影響，部分高速公路遭到封鎖。"
+    },
+    "tags": ["society", "transport"],
+    "freq": 2,
+    "note": "The imported glosses only give 'freezing (funds)'. The main sense is blocking off a road, area or port (道路封鎖, 海上封鎖); added en."
+  },
+  {
+    "id": "n1-v-2042",
+    "zh": ["風車", "風力發電機"],
+    "ex": {
+      "ja": "丘の上には、発電用の大きな風車がいくつも並んでいる。",
+      "furigana": "{丘|おか}の{上|うえ}には、{発電|はつでん}{用|よう}の{大|おお}きな{風車|ふうしゃ}がいくつも{並|なら}んでいる。",
+      "target": "風車",
+      "en": "A row of large wind turbines for generating power stands on the hill.",
+      "zh": "山丘上並排著好幾座發電用的大風車。"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2043",
+    "zh": ["風俗習慣、習俗"],
+    "ex": {
+      "ja": "この村には、正月に餅を神社に供える古い風習が残っている。",
+      "furigana": "この{村|むら}には、{正月|しょうがつ}に{餅|もち}を{神社|じんじゃ}に{供|そな}える{古|ふる}い{風習|ふうしゅう}が{残|のこ}っている。",
+      "target": "風習",
+      "en": "This village still keeps the old custom of offering rice cakes at the shrine at New Year.",
+      "zh": "這個村子仍保留著過年時把年糕供奉在神社的古老習俗。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2044",
+    "zh": ["風俗、習俗", "（委婉說法）色情行業"],
+    "ex": {
+      "ja": "この本は、江戸時代の庶民の風俗を詳しく描いている。",
+      "furigana": "この{本|ほん}は、{江戸|えど}{時代|じだい}の{庶民|しょみん}の{風俗|ふうぞく}を{詳|くわ}しく{描|えが}いている。",
+      "target": "風俗",
+      "en": "This book describes in detail the customs of ordinary people in the Edo period.",
+      "zh": "這本書詳細描寫了江戶時代平民百姓的風俗。"
+    },
+    "tags": ["culture", "society"],
+    "freq": 2,
+    "note": "In everyday modern Japanese 風俗 on its own usually means the sex industry (風俗店); the 'manners and customs' sense is mostly written style (風俗習慣, 江戸の風俗)."
+  },
+  {
+    "id": "n1-v-2045",
+    "zh": ["靴子、長靴"],
+    "ex": {
+      "ja": "雪の日は、底が滑りにくいブーツを履いて出かける。",
+      "furigana": "{雪|ゆき}の{日|ひ}は、{底|そこ}が{滑|すべ}りにくいブーツを{履|は}いて{出|で}かける。",
+      "target": "ブーツ",
+      "en": "On snowy days I go out in boots with non-slip soles.",
+      "zh": "下雪天我會穿鞋底防滑的靴子出門。"
+    },
+    "tags": ["clothing"],
+    "freq": 2,
+    "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
+  },
+  {
+    "id": "n1-v-2046",
+    "zh": ["風土、水土", "（組織的）風氣、文化"],
+    "ex": {
+      "ja": "その土地の風土に合った作物を育てることが大切だ。",
+      "furigana": "その{土地|とち}の{風土|ふうど}に{合|あ}った{作物|さくもつ}を{育|そだ}てることが{大切|たいせつ}だ。",
+      "target": "風土",
+      "en": "It's important to grow crops that suit the local land and climate.",
+      "zh": "種植適合當地風土的作物是很重要的。"
+    },
+    "tags": ["nature", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2047",
+    "zh": ["熱潮、風潮", "（經濟）景氣繁榮"],
+    "ex": {
+      "ja": "健康ブームで、ジョギングを始める人が増えている。",
+      "furigana": "{健康|けんこう}ブームで、ジョギングを{始|はじ}める{人|ひと}が{増|ふ}えている。",
+      "target": "ブーム",
+      "en": "With the health boom, more and more people are taking up jogging.",
+      "zh": "在健康熱潮下，開始慢跑的人越來越多。"
+    },
+    "tags": ["society", "hobbies"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2048",
+    "zh": ["（運動時的）姿勢、動作", "表單、格式"],
+    "ex": {
+      "ja": "コーチの助言でバッティングフォームを直したら、打率が上がった。",
+      "furigana": "コーチの{助言|じょげん}でバッティングフォームを{直|なお}したら、{打率|だりつ}が{上|あ}がった。",
+      "target": "フォーム",
+      "en": "After I fixed my batting form on my coach's advice, my batting average went up.",
+      "zh": "依照教練的建議調整打擊姿勢後，打擊率提高了。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2,
+    "note": "The hint says 'foam; form'. In Japanese フォーム is mostly 'form' (a player's form, a web form); foam is also フォーム (シェービングフォーム) but rarely stands alone."
+  },
+  {
+    "id": "n1-v-2049",
+    "zh": ["部下、下屬"],
+    "ex": {
+      "ja": "彼は部下の意見にもきちんと耳を傾ける上司だ。",
+      "furigana": "{彼|かれ}は{部下|ぶか}の{意見|いけん}にもきちんと{耳|みみ}を{傾|かたむ}ける{上司|じょうし}だ。",
+      "target": "部下",
+      "en": "He's a boss who really listens to his subordinates' opinions, too.",
+      "zh": "他是個也會認真傾聽部屬意見的上司。"
+    },
+    "tags": ["work", "people"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2050",
+    "zh": ["不可或缺", "必不可少"],
+    "ex": {
+      "ja": "地域の協力は、この計画の成功に不可欠だ。",
+      "furigana": "{地域|ちいき}の{協力|きょうりょく}は、この{計画|けいかく}の{成功|せいこう}に{不可欠|ふかけつ}だ。",
+      "target": "不可欠",
+      "en": "The cooperation of the local community is essential to the success of this plan.",
+      "zh": "地方的合作是這項計畫成功不可或缺的。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2051",
+    "zh": ["（衣物）太大、鬆垮垮"],
+    "ex": {
+      "ja": "兄のお下がりのズボンは、ぶかぶかで歩きにくい。",
+      "furigana": "{兄|あに}のお{下|さ}がりのズボンは、ぶかぶかで{歩|ある}きにくい。",
+      "target": "ぶかぶか",
+      "en": "The trousers I got handed down from my brother are so baggy they're hard to walk in.",
+      "zh": "哥哥穿過留給我的褲子太鬆垮，走起路來很不方便。"
+    },
+    "tags": ["clothing", "describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2052",
+    "zh": ["不吉利、不祥"],
+    "ex": {
+      "ja": "黒い猫が前を横切るのは不吉だと言う人もいる。",
+      "furigana": "{黒|くろ}い{猫|ねこ}が{前|まえ}を{横切|よこぎ}るのは{不吉|ふきつ}だと{言|い}う{人|ひと}もいる。",
+      "target": "不吉",
+      "en": "Some people say it's bad luck for a black cat to cross in front of you.",
+      "zh": "有人說黑貓從面前經過是不吉利的。"
+    },
+    "tags": ["culture", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2053",
+    "zh": ["不景氣、經濟蕭條"],
+    "ex": {
+      "ja": "長引く不況で、閉店する商店が相次いでいる。",
+      "furigana": "{長引|ながび}く{不況|ふきょう}で、{閉店|へいてん}する{商店|しょうてん}が{相次|あいつ}いでいる。",
+      "target": "不況",
+      "en": "With the recession dragging on, one shop after another is closing down.",
+      "zh": "由於景氣持續低迷，商店接連關門。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2054",
+    "zh": ["抹布（擦碗盤、桌子用）"],
+    "ex": {
+      "ja": "洗った食器を、乾いた布巾で丁寧にふいた。",
+      "furigana": "{洗|あら}った{食器|しょっき}を、{乾|かわ}いた{布巾|ふきん}で{丁寧|ていねい}にふいた。",
+      "target": "布巾",
+      "en": "I carefully dried the washed dishes with a dry dish towel.",
+      "zh": "我用乾的抹布仔細擦乾洗好的碗盤。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2055",
+    "zh": ["複合、合成"],
+    "ex": {
+      "ja": "駅前に、映画館や店が入った複合施設がオープンした。",
+      "furigana": "{駅前|えきまえ}に、{映画館|えいがかん}や{店|みせ}が{入|はい}った{複合|ふくごう}{施設|しせつ}がオープンした。",
+      "target": "複合",
+      "en": "A complex with a cinema and shops has opened in front of the station.",
+      "zh": "車站前開了一座有電影院和商店進駐的複合式設施。"
+    },
+    "tags": ["places", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2056",
+    "zh": ["福利", "社會福利"],
+    "ex": {
+      "ja": "大学で福祉を学び、高齢者施設で働きたいと考えている。",
+      "furigana": "{大学|だいがく}で{福祉|ふくし}を{学|まな}び、{高齢者|こうれいしゃ}{施設|しせつ}で{働|はたら}きたいと{考|かんが}えている。",
+      "target": "福祉",
+      "en": "I want to study social welfare at university and then work at a facility for the elderly.",
+      "zh": "我想在大學學習社會福利，之後到老人照護機構工作。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2057",
+    "zh": ["蒙面", "面罩", "隱藏身分"],
+    "ex": {
+      "ja": "覆面をした男が店に押し入り、現金を奪って逃げた。",
+      "furigana": "{覆面|ふくめん}をした{男|おとこ}が{店|みせ}に{押|お}し{入|い}り、{現金|げんきん}を{奪|うば}って{逃|に}げた。",
+      "target": "覆面",
+      "en": "A masked man broke into the shop, grabbed the cash and ran.",
+      "zh": "一名蒙面男子闖進店裡，搶走現金後逃逸。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2058",
+    "zh": ["膨脹、鼓起", "（不高興）噘嘴、鼓起臉"],
+    "ex": {
+      "ja": "焼いた餅が大きく膨れて、表面が割れた。",
+      "furigana": "{焼|や}いた{餅|もち}が{大|おお}きく{膨|ふく}れて、{表面|ひょうめん}が{割|わ}れた。",
+      "target": "膨れて",
+      "en": "The grilled rice cake puffed up and its surface split open.",
+      "zh": "烤年糕膨脹得很大，表面都裂開了。"
+    },
+    "tags": ["describing", "food"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2059",
+    "zh": ["不景氣", "（生意）冷清"],
+    "ex": {
+      "ja": "不景気のせいか、今年はボーナスが出なかった。",
+      "furigana": "{不景気|ふけいき}のせいか、{今年|ことし}はボーナスが{出|で}なかった。",
+      "target": "不景気",
+      "en": "Maybe it's the bad economy, but we didn't get a bonus this year.",
+      "zh": "或許是因為不景氣，今年沒有發獎金。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2060",
+    "zh": ["沉溺於、熱衷於", "沉浸於"],
+    "ex": {
+      "ja": "彼は休日になると、一日中読書にふけっている。",
+      "furigana": "{彼|かれ}は{休日|きゅうじつ}になると、{一日中|いちにちじゅう}{読書|どくしょ}にふけっている。",
+      "target": "ふけって",
+      "en": "On his days off, he spends the whole day absorbed in books.",
+      "zh": "他一到假日，就整天沉浸在書本裡。"
+    },
+    "tags": ["hobbies", "feelings"],
+    "freq": 2,
+    "note": "Usually written 耽る in print; the list gives kana, kept in the sentence."
+  },
+  {
+    "id": "n1-v-2061",
+    "zh": ["變老、顯老"],
+    "ex": {
+      "ja": "久しぶりに会った友人は、苦労したのか、ずいぶん老けて見えた。",
+      "furigana": "{久|ひさ}しぶりに{会|あ}った{友人|ゆうじん}は、{苦労|くろう}したのか、ずいぶん{老|ふ}けて{見|み}えた。",
+      "target": "老けて",
+      "en": "The friend I hadn't seen in ages looked a lot older; maybe life had been hard on him.",
+      "zh": "好久不見的朋友，大概是吃了不少苦，看起來老了很多。"
+    },
+    "tags": ["people", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2062",
+    "zh": ["富豪、大富翁"],
+    "ex": {
+      "ja": "その富豪は、全財産を慈善団体に寄付すると発表した。",
+      "furigana": "その{富豪|ふごう}は、{全|ぜん}{財産|ざいさん}を{慈善|じぜん}{団体|だんたい}に{寄付|きふ}すると{発表|はっぴょう}した。",
+      "target": "富豪",
+      "en": "The millionaire announced that he would give his entire fortune to charity.",
+      "zh": "那位富豪宣布將全部財產捐給慈善團體。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2063",
+    "zh": ["布告、公告", "宣告"],
+    "ex": {
+      "ja": "両国の対立は深まり、ついに一方が宣戦を布告した。",
+      "furigana": "{両国|りょうこく}の{対立|たいりつ}は{深|ふか}まり、ついに{一方|いっぽう}が{宣戦|せんせん}を{布告|ふこく}した。",
+      "target": "布告した",
+      "en": "The conflict between the two countries deepened until one of them finally declared war.",
+      "zh": "兩國的對立日益加深，最後其中一方宣戰了。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2064",
+    "zh": ["蜂鳴器", "警報器、電鈴"],
+    "ex": {
+      "ja": "娘には、登下校のときに防犯ブザーを持たせている。",
+      "furigana": "{娘|むすめ}には、{登下校|とうげこう}のときに{防犯|ぼうはん}ブザーを{持|も}たせている。",
+      "target": "ブザー",
+      "en": "I have my daughter carry a personal safety alarm on her way to and from school.",
+      "zh": "我讓女兒上下學時隨身攜帶防身警報器。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2065",
+    "zh": ["負債、債務"],
+    "ex": {
+      "ja": "その会社は多額の負債を抱えて倒産した。",
+      "furigana": "その{会社|かいしゃ}は{多額|たがく}の{負債|ふさい}を{抱|かか}えて{倒産|とうさん}した。",
+      "target": "負債",
+      "en": "The company went bankrupt with huge debts.",
+      "zh": "那家公司背負龐大的債務而倒閉了。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2066",
+    "zh": ["不在、外出", "缺席、缺乏"],
+    "ex": {
+      "ja": "荷物が届いたとき不在だったので、再配達を頼んだ。",
+      "furigana": "{荷物|にもつ}が{届|とど}いたとき{不在|ふざい}だったので、{再|さい}{配達|はいたつ}を{頼|たの}んだ。",
+      "target": "不在",
+      "en": "I wasn't home when the package came, so I asked for it to be redelivered.",
+      "zh": "包裹送來時我不在家，所以請他們再送一次。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2067",
+    "zh": ["適合、相稱", "恰當"],
+    "ex": {
+      "ja": "結婚式にふさわしい服装が分からず、友人に相談した。",
+      "furigana": "{結婚式|けっこんしき}にふさわしい{服装|ふくそう}が{分|わ}からず、{友人|ゆうじん}に{相談|そうだん}した。",
+      "target": "ふさわしい",
+      "en": "I wasn't sure what clothes would be right for a wedding, so I asked a friend.",
+      "zh": "我不知道參加婚禮穿什麼才合適，於是找朋友商量。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2068",
+    "zh": ["不順、反常", "不規律"],
+    "ex": {
+      "ja": "今年は天候不順で、野菜の値段が上がっている。",
+      "furigana": "{今年|ことし}は{天候|てんこう}{不順|ふじゅん}で、{野菜|やさい}の{値段|ねだん}が{上|あ}がっている。",
+      "target": "不順",
+      "en": "The unseasonable weather this year has pushed up vegetable prices.",
+      "zh": "今年天候反常，蔬菜價格上漲。"
+    },
+    "tags": ["weather", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2069",
+    "zh": ["負傷、受傷"],
+    "ex": {
+      "ja": "高速道路で玉突き事故があり、十人が負傷した。",
+      "furigana": "{高速|こうそく}{道路|どうろ}で{玉突|たまつ}き{事故|じこ}があり、{十人|じゅうにん}が{負傷|ふしょう}した。",
+      "target": "負傷した",
+      "en": "There was a pile-up on the expressway, and ten people were injured.",
+      "zh": "高速公路上發生連環車禍，造成十人受傷。"
+    },
+    "tags": ["health", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2070",
+    "zh": ["侮辱、羞辱"],
+    "ex": {
+      "ja": "人前で侮辱されたことが、どうしても許せなかった。",
+      "furigana": "{人前|ひとまえ}で{侮辱|ぶじょく}されたことが、どうしても{許|ゆる}せなかった。",
+      "target": "侮辱された",
+      "en": "I just couldn't forgive being insulted in front of other people.",
+      "zh": "在眾人面前遭到羞辱這件事，我怎麼樣都無法原諒。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2071",
+    "zh": ["可疑", "疑問、不明白"],
+    "ex": {
+      "ja": "マンションの周りを不審な男がうろついていると、住民から通報があった。",
+      "furigana": "マンションの{周|まわ}りを{不審|ふしん}な{男|おとこ}がうろついていると、{住民|じゅうみん}から{通報|つうほう}があった。",
+      "target": "不審",
+      "en": "Residents reported a suspicious man hanging around the apartment building.",
+      "zh": "有住戶報案說，有可疑男子在公寓附近徘徊。"
+    },
+    "tags": ["society", "describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2072",
+    "zh": ["不振、低迷", "（業績、狀態）不好"],
+    "ex": {
+      "ja": "業績不振が続き、会社は工場の一つを閉鎖することにした。",
+      "furigana": "{業績|ぎょうせき}{不振|ふしん}が{続|つづ}き、{会社|かいしゃ}は{工場|こうじょう}の{一|ひと}つを{閉鎖|へいさ}することにした。",
+      "target": "不振",
+      "en": "With poor results continuing, the company decided to close one of its factories.",
+      "zh": "由於業績持續低迷，公司決定關閉其中一座工廠。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2073",
+    "zh": ["武裝"],
+    "ex": {
+      "ja": "武装した兵士が、国境の検問所を警備している。",
+      "furigana": "{武装|ぶそう}した{兵士|へいし}が、{国境|こっきょう}の{検問所|けんもんじょ}を{警備|けいび}している。",
+      "target": "武装した",
+      "en": "Armed soldiers are guarding the border checkpoint.",
+      "zh": "武裝士兵在邊境檢查站戒備。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2074",
+    "zh": ["牌子、標籤", "號碼牌、票", "護身符"],
+    "ex": {
+      "ja": "店の入り口に「準備中」の札が掛かっていた。",
+      "furigana": "{店|みせ}の{入|い}り{口|ぐち}に「{準備中|じゅんびちゅう}」の{札|ふだ}が{掛|か}かっていた。",
+      "target": "札",
+      "en": "A \"Not open yet\" sign was hanging at the shop entrance.",
+      "zh": "店門口掛著「準備中」的牌子。"
+    },
+    "tags": ["daily", "shopping"],
+    "freq": 2,
+    "note": "Different word from N3 札 (さつ, banknote, n3-v-0984), written with the same kanji."
+  },
+  {
+    "id": "n1-v-2075",
+    "zh": ["負擔"],
+    "ex": {
+      "ja": "送料はお客様のご負担となります。",
+      "furigana": "{送料|そうりょう}はお{客様|きゃくさま}のご{負担|ふたん}となります。",
+      "target": "負担",
+      "en": "Shipping costs are to be paid by the customer.",
+      "zh": "運費由顧客負擔。"
+    },
+    "tags": ["shopping", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2076",
+    "zh": ["（狀況）不佳、失常", "故障", "（談判）破裂"],
+    "ex": {
+      "ja": "パソコンの不調で、朝から仕事が進まない。",
+      "furigana": "パソコンの{不調|ふちょう}で、{朝|あさ}から{仕事|しごと}が{進|すす}まない。",
+      "target": "不調",
+      "en": "My computer has been acting up, so I've gotten nothing done since this morning.",
+      "zh": "電腦狀況不好，從早上開始工作就毫無進展。"
+    },
+    "tags": ["technology", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2077",
+    "zh": ["復活、復興", "恢復"],
+    "ex": {
+      "ja": "一度は廃止された夜行列車が、観光用として復活した。",
+      "furigana": "{一度|いちど}は{廃止|はいし}された{夜行|やこう}{列車|れっしゃ}が、{観光|かんこう}{用|よう}として{復活|ふっかつ}した。",
+      "target": "復活した",
+      "en": "The night train, once discontinued, has been brought back for tourists.",
+      "zh": "一度停駛的夜行列車，以觀光列車的形式復活了。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2078",
+    "zh": ["議論、爭議"],
+    "ex": {
+      "ja": "大臣の不用意な発言が物議を醸している。",
+      "furigana": "{大臣|だいじん}の{不用意|ふようい}な{発言|はつげん}が{物議|ぶつぎ}を{醸|かも}している。",
+      "target": "物議",
+      "en": "The minister's careless remark has stirred up controversy.",
+      "zh": "部長輕率的發言引發了爭議。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2079",
+    "zh": ["修復、恢復原狀"],
+    "ex": {
+      "ja": "大雨で不通になっていた路線が、三日ぶりに復旧した。",
+      "furigana": "{大雨|おおあめ}で{不通|ふつう}になっていた{路線|ろせん}が、{三日|みっか}ぶりに{復旧|ふっきゅう}した。",
+      "target": "復旧した",
+      "en": "The line that had been cut by heavy rain was back in service after three days.",
+      "zh": "因豪雨而中斷的路線，在三天後恢復通車。"
+    },
+    "tags": ["transport", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2080",
+    "zh": ["復興、重建"],
+    "ex": {
+      "ja": "震災から十年がたち、町の復興は着実に進んでいる。",
+      "furigana": "{震災|しんさい}から{十年|じゅうねん}がたち、{町|まち}の{復興|ふっこう}は{着実|ちゃくじつ}に{進|すす}んでいる。",
+      "target": "復興",
+      "en": "Ten years after the earthquake, the town's reconstruction is moving steadily forward.",
+      "zh": "震災至今已經十年，城鎮的重建工作穩定推進中。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2081",
+    "zh": ["物資"],
+    "ex": {
+      "ja": "被災地に、水や食料などの救援物資が届けられた。",
+      "furigana": "{被災地|ひさいち}に、{水|みず}や{食料|しょくりょう}などの{救援|きゅうえん}{物資|ぶっし}が{届|とど}けられた。",
+      "target": "物資",
+      "en": "Relief supplies such as water and food were delivered to the disaster area.",
+      "zh": "飲水、糧食等救援物資已送達災區。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2082",
+    "zh": ["佛像"],
+    "ex": {
+      "ja": "この寺には、千年以上前に作られた仏像が残っている。",
+      "furigana": "この{寺|てら}には、{千年|せんねん}{以上|いじょう}{前|まえ}に{作|つく}られた{仏像|ぶつぞう}が{残|のこ}っている。",
+      "target": "仏像",
+      "en": "This temple still has a Buddhist statue made more than a thousand years ago.",
+      "zh": "這座寺廟裡保存著一千多年前雕造的佛像。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2083",
+    "zh": ["物體"],
+    "ex": {
+      "ja": "夜空に光る謎の物体を見たという通報が相次いだ。",
+      "furigana": "{夜空|よぞら}に{光|ひか}る{謎|なぞ}の{物体|ぶったい}を{見|み}たという{通報|つうほう}が{相次|あいつ}いだ。",
+      "target": "物体",
+      "en": "There was a string of reports of a mysterious glowing object in the night sky.",
+      "zh": "接連有人通報在夜空中看到發光的不明物體。"
+    },
+    "tags": ["abstract", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2084",
+    "zh": ["沸騰、煮滾", "（輿論等）沸騰、高漲"],
+    "ex": {
+      "ja": "お湯が沸騰したら、火を弱めてパスタを入れてください。",
+      "furigana": "お{湯|ゆ}が{沸騰|ふっとう}したら、{火|ひ}を{弱|よわ}めてパスタを{入|い}れてください。",
+      "target": "沸騰したら",
+      "en": "Once the water boils, turn down the heat and add the pasta.",
+      "zh": "水煮滾後，請把火轉小，再放入義大利麵。"
+    },
+    "tags": ["food", "home"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2085",
+    "zh": ["不當、不正當", "不合理"],
+    "ex": {
+      "ja": "会社に不当に解雇されたとして、元社員が裁判を起こした。",
+      "furigana": "{会社|かいしゃ}に{不当|ふとう}に{解雇|かいこ}されたとして、{元|もと}{社員|しゃいん}が{裁判|さいばん}を{起|お}こした。",
+      "target": "不当に",
+      "en": "A former employee has sued the company, claiming he was unfairly dismissed.",
+      "zh": "一名前員工主張自己遭公司不當解僱，因而提起訴訟。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2086",
+    "zh": ["不動產、房地產"],
+    "ex": {
+      "ja": "駅の近くで部屋を探すため、不動産屋に行った。",
+      "furigana": "{駅|えき}の{近|ちか}くで{部屋|へや}を{探|さが}すため、{不動産|ふどうさん}{屋|や}に{行|い}った。",
+      "target": "不動産",
+      "en": "I went to a real estate agent to look for an apartment near the station.",
+      "zh": "為了在車站附近找房子，我去了房屋仲介。"
+    },
+    "tags": ["home", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2087",
+    "zh": ["保險、穩當", "不出錯、還過得去"],
+    "ex": {
+      "ja": "迷ったときは、無難な色のスーツを選んでおけば間違いない。",
+      "furigana": "{迷|まよ}ったときは、{無難|ぶなん}な{色|いろ}のスーツを{選|えら}んでおけば{間違|まちが}いない。",
+      "target": "無難",
+      "en": "When in doubt, you can't go wrong with a suit in a safe color.",
+      "zh": "猶豫不決時，選一套顏色保守的西裝就不會出錯。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2088",
+    "zh": ["（因工作調派）赴任、到任"],
+    "ex": {
+      "ja": "来月から三年間、シンガポールに単身赴任することになった。",
+      "furigana": "{来月|らいげつ}から{三年間|さんねんかん}、シンガポールに{単身|たんしん}{赴任|ふにん}することになった。",
+      "target": "赴任する",
+      "en": "From next month, I'll be posted to Singapore for three years without my family.",
+      "zh": "我下個月起要隻身外派新加坡三年。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2089",
+    "zh": ["腐爛、腐壞", "腐敗、墮落"],
+    "ex": {
+      "ja": "政治の腐敗に対する国民の怒りが高まっている。",
+      "furigana": "{政治|せいじ}の{腐敗|ふはい}に{対|たい}する{国民|こくみん}の{怒|いか}りが{高|たか}まっている。",
+      "target": "腐敗",
+      "en": "Public anger over political corruption is growing.",
+      "zh": "民眾對政治腐敗的憤怒日益高漲。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2090",
+    "zh": ["評價不好、風評差", "不受歡迎"],
+    "ex": {
+      "ja": "新しいデザインは利用者に不評で、すぐに元に戻された。",
+      "furigana": "{新|あたら}しいデザインは{利用者|りようしゃ}に{不評|ふひょう}で、すぐに{元|もと}に{戻|もど}された。",
+      "target": "不評",
+      "en": "The new design went down badly with users and was quickly changed back.",
+      "zh": "新設計在使用者之間評價很差，很快就被改回原樣了。"
+    },
+    "tags": ["describing", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2091",
+    "zh": ["不服、不滿", "異議"],
+    "ex": {
+      "ja": "彼は審判の判定に不服そうな顔をしていた。",
+      "furigana": "{彼|かれ}は{審判|しんぱん}の{判定|はんてい}に{不服|ふふく}そうな{顔|かお}をしていた。",
+      "target": "不服",
+      "en": "He looked unhappy with the referee's call.",
+      "zh": "他對裁判的判決一臉不服的樣子。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2092",
+    "zh": ["普遍", "普世、共通"],
+    "ex": {
+      "ja": "この作品は、愛と孤独という普遍的なテーマを描いている。",
+      "furigana": "この{作品|さくひん}は、{愛|あい}と{孤独|こどく}という{普遍|ふへん}{的|てき}なテーマを{描|えが}いている。",
+      "target": "普遍",
+      "en": "This work deals with the universal themes of love and loneliness.",
+      "zh": "這部作品描寫了愛與孤獨這類普世的主題。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2093",
+    "zh": ["根據、依據", "考慮到、立足於"],
+    "ex": {
+      "ja": "前回の反省を踏まえて、今年は準備を早めに始めた。",
+      "furigana": "{前回|ぜんかい}の{反省|はんせい}を{踏|ふ}まえて、{今年|ことし}は{準備|じゅんび}を{早|はや}めに{始|はじ}めた。",
+      "target": "踏まえて",
+      "en": "Building on the lessons of last time, we started preparing earlier this year.",
+      "zh": "記取上次的教訓，今年提早開始準備。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2094",
+    "zh": ["踏進、闖入", "深入（探討）", "（警方）突擊搜查"],
+    "ex": {
+      "ja": "この記事は、問題の背景にまで踏み込んで分析している。",
+      "furigana": "この{記事|きじ}は、{問題|もんだい}の{背景|はいけい}にまで{踏|ふ}み{込|こ}んで{分析|ぶんせき}している。",
+      "target": "踏み込んで",
+      "en": "This article digs right into the background of the problem in its analysis.",
+      "zh": "這篇報導深入分析到問題的背景。"
+    },
+    "tags": ["abstract", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2095",
+    "zh": ["不明、不清楚", "下落不明"],
+    "ex": {
+      "ja": "山で行方不明になっていた男性が、三日ぶりに無事発見された。",
+      "furigana": "{山|やま}で{行方|ゆくえ}{不明|ふめい}になっていた{男性|だんせい}が、{三日|みっか}ぶりに{無事|ぶじ}{発見|はっけん}された。",
+      "target": "不明",
+      "en": "A man who had gone missing in the mountains was found safe after three days.",
+      "zh": "在山上失蹤的男子，三天後被平安尋獲。"
+    },
+    "tags": ["society", "describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2096",
+    "zh": ["部門", "類別、項目"],
+    "ex": {
+      "ja": "彼の作品は、コンクールの写真部門で一位に選ばれた。",
+      "furigana": "{彼|かれ}の{作品|さくひん}は、コンクールの{写真|しゃしん}{部門|ぶもん}で{一位|いちい}に{選|えら}ばれた。",
+      "target": "部門",
+      "en": "His work took first place in the photography category of the competition.",
+      "zh": "他的作品在比賽的攝影類中獲選第一名。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2097",
+    "zh": ["扶養、撫養"],
+    "ex": {
+      "ja": "彼は両親と三人の子どもを扶養している。",
+      "furigana": "{彼|かれ}は{両親|りょうしん}と{三人|さんにん}の{子|こ}どもを{扶養|ふよう}している。",
+      "target": "扶養して",
+      "en": "He supports his parents and his three children.",
+      "zh": "他扶養父母和三個孩子。"
+    },
+    "tags": ["family", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2098",
+    "zh": ["搖搖晃晃、頭暈", "漫無目的地閒晃", "猶豫不定"],
+    "ex": {
+      "ja": "高い熱が出て、ふらふらしながら病院に行った。",
+      "furigana": "{高|たか}い{熱|ねつ}が{出|で}て、ふらふらしながら{病院|びょういん}に{行|い}った。",
+      "target": "ふらふら",
+      "en": "I had a high fever and went to the hospital unsteady on my feet.",
+      "zh": "我發高燒，頭暈腳軟地去了醫院。"
+    },
+    "tags": ["health", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2099",
+    "zh": ["閒逛、溜達", "游手好閒", "（懸垂物）晃來晃去"],
+    "ex": {
+      "ja": "日曜日は、目的もなく商店街をぶらぶらするのが好きだ。",
+      "furigana": "{日曜日|にちようび}は、{目的|もくてき}もなく{商店街|しょうてんがい}をぶらぶらするのが{好|す}きだ。",
+      "target": "ぶらぶら",
+      "en": "On Sundays I like to wander aimlessly around the shopping street.",
+      "zh": "星期天我喜歡漫無目的地在商店街閒逛。"
+    },
+    "tags": ["daily", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2100",
+    "zh": ["回頭看", "回顧"],
+    "ex": {
+      "ja": "一年を振り返って、心に残った出来事を手帳に書き出した。",
+      "furigana": "{一年|いちねん}を{振|ふ}り{返|かえ}って、{心|こころ}に{残|のこ}った{出来事|できごと}を{手帳|てちょう}に{書|か}き{出|だ}した。",
+      "target": "振り返って",
+      "en": "Looking back on the year, I wrote down in my planner the things that stayed with me.",
+      "zh": "回顧這一年，我把印象深刻的事情寫在記事本上。"
+    },
+    "tags": ["time", "abstract"],
+    "freq": 1
+  }
+]

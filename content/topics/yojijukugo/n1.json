@@ -1,0 +1,786 @@
+{
+  "topic": "yojijukugo",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "yoji-criticism",
+      "title": { "en": "Criticism in editorials and debates", "zhHant": "社論與辯論中的批評用語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Editorials, reports on parliamentary debates and opinion columns use {四字熟語|よじじゅくご} to pass judgement in a few characters. All of the ones below are criticisms, so as you read, notice who is being criticised and for what. Several exist in Chinese too, but the Japanese meaning is often narrower or harsher.",
+            "zhHant": "社論、國會辯論的報導和評論專欄，常用「{四字熟語|よじじゅくご}」以短短幾個字下評語。下面這些都是批評用語，閱讀時要留意是誰被批評、為了什麼被批評。其中有幾個中文也有，但日語的意思往往比較狹窄，或語氣更重。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{傍若無人|ぼうじゃくぶじん}",
+              "meaning": { "en": "behaving as you please with no thought for the people around you", "zhHant": "目中無人、只顧自己不管旁人" },
+              "note": {
+                "en": "Note the reading ぶじん. The Chinese idiom, written with a different first character, can simply describe someone relaxed and unselfconscious; in Japanese it is always a criticism: {傍若無人|ぼうじゃくぶじん}な{振|ふ}る{舞|ま}い.",
+                "zhHant": "注意讀作「ぶじん」。中文寫作『旁若無人』，有時只是形容人從容自在、不在意旁人眼光；日語則一定是批評，例如「{傍若無人|ぼうじゃくぶじん}な{振|ふ}る{舞|ま}い」。"
+              }
+            },
+            {
+              "ja": "{厚顔無恥|こうがんむち}",
+              "meaning": { "en": "shameless, brazen", "zhHant": "厚顏無恥" },
+              "note": {
+                "en": "The same as in Chinese. Write {無恥|むち} (no shame), not {無知|むち} (ignorance), which sounds the same.",
+                "zhHant": "和中文一樣。要寫「{無恥|むち}」（不知羞恥），不要寫成同音的「{無知|むち}」（沒有知識）。"
+              }
+            },
+            {
+              "ja": "{付和雷同|ふわらいどう}",
+              "meaning": { "en": "going along with others without any opinion of your own", "zhHant": "隨聲附和、人云亦云" },
+              "note": {
+                "en": "Today the first character is normally written {付|ふ}. Chinese usually expresses this with other idioms, such as \"echoing what others say\".",
+                "zhHant": "現在第一個字通常寫「{付|ふ}」。中文一般用『隨聲附和』或『人云亦云』來表達。"
+              }
+            },
+            {
+              "ja": "{支離滅裂|しりめつれつ}",
+              "meaning": { "en": "incoherent, falling apart, making no sense", "zhHant": "支離破碎、語無倫次" },
+              "note": {
+                "en": "Used for arguments, speech and plans: {話|はなし}が{支離滅裂|しりめつれつ}だ. Chinese usually says \"broken into pieces\" for the second half.",
+                "zhHant": "用來形容論點、言談或計畫：「{話|はなし}が{支離滅裂|しりめつれつ}だ」。中文通常說『支離破碎』。"
+              }
+            },
+            {
+              "ja": "{有名無実|ゆうめいむじつ}",
+              "meaning": { "en": "existing in name only", "zhHant": "有名無實" },
+              "note": {
+                "en": "The same as in Chinese. Common for rules that nobody follows: その{規則|きそく}は{有名無実化|ゆうめいむじつか}している.",
+                "zhHant": "和中文一樣。常用來形容沒人遵守的規定：「その{規則|きそく}は{有名無実化|ゆうめいむじつか}している」。"
+              }
+            },
+            {
+              "ja": "{馬耳東風|ばじとうふう}",
+              "meaning": { "en": "letting advice go in one ear and out the other", "zhHant": "當耳邊風、充耳不聞" },
+              "note": {
+                "en": "From a Tang poem: the east wind blows past a horse's ear and the horse feels nothing. Usually {何|なに}を{言|い}っても{馬耳東風|ばじとうふう}だ.",
+                "zhHant": "源自唐詩：東風吹過馬耳，馬卻毫無感覺。常說「{何|なに}を{言|い}っても{馬耳東風|ばじとうふう}だ」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{電車|でんしゃ}の{中|なか}で{騒|さわ}ぐ{若者|わかもの}たちの{傍若無人|ぼうじゃくぶじん}な{態度|たいど}に、{乗客|じょうきゃく}は{眉|まゆ}をひそめた。",
+              "en": "The passengers frowned at the inconsiderate behaviour of the young people making a racket on the train.",
+              "zhHant": "年輕人在電車上喧鬧、旁若無人，乘客們都皺起了眉頭。"
+            },
+            {
+              "ja": "{不祥事|ふしょうじ}を{起|お}こしておきながら{辞任|じにん}を{拒|こば}むとは、{厚顔無恥|こうがんむち}も{甚|はなは}だしい。",
+              "en": "Causing a scandal and then refusing to resign is the height of shamelessness.",
+              "zhHant": "鬧出醜聞卻拒絕辭職，真是厚顏無恥到了極點。"
+            },
+            {
+              "ja": "{自分|じぶん}の{考|かんが}えを{持|も}たずに{付和雷同|ふわらいどう}するだけでは、{議論|ぎろん}は{深|ふか}まらない。",
+              "en": "If people just go along with others and have no views of their own, the discussion will never go deeper.",
+              "zhHant": "如果只是人云亦云、沒有自己的想法，討論就不會深入。"
+            },
+            {
+              "ja": "{被告|ひこく}の{説明|せつめい}は{支離滅裂|しりめつれつ}で、{誰|だれ}も{納得|なっとく}しなかった。",
+              "en": "The defendant's explanation made no sense at all, and nobody was convinced.",
+              "zhHant": "被告的說明支離破碎，沒有人被說服。"
+            },
+            {
+              "ja": "{部下|ぶか}に{何度|なんど}{注意|ちゅうい}しても{馬耳東風|ばじとうふう}で、{同|おな}じミスが{続|つづ}いている。",
+              "en": "However often I warn my staff, it goes in one ear and out the other, and the same mistakes keep happening.",
+              "zhHant": "不管提醒部下多少次，他們都當耳邊風，同樣的錯誤一再發生。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-yojijukugo-01",
+          "ja": "{会議|かいぎ}で{部長|ぶちょう}が{反対|はんたい}すると、{全員|ぜんいん}が（　）して{同|おな}じ{意見|いけん}を{言|い}い{出|だ}した。",
+          "options": ["{付和雷同|ふわらいどう}", "{傍若無人|ぼうじゃくぶじん}", "{有名無実|ゆうめいむじつ}", "{馬耳東風|ばじとうふう}"],
+          "answer": 0,
+          "translation": {
+            "en": "When the department head objected at the meeting, everyone went along with him and started saying the same thing.",
+            "zhHant": "會議上部長一反對，所有人就隨聲附和，說起同樣的意見。"
+          },
+          "explain": {
+            "en": "Taking up someone else's view with no opinion of your own is {付和雷同|ふわらいどう}する. {傍若無人|ぼうじゃくぶじん} is ignoring the people around you, {有名無実|ゆうめいむじつ} is existing in name only, and {馬耳東風|ばじとうふう} is ignoring advice; none of them describes copying the boss, and none takes する like this.",
+            "zhHant": "沒有自己的主見、跟著別人的意見走，是「{付和雷同|ふわらいどう}する」。「{傍若無人|ぼうじゃくぶじん}」是目中無人，「{有名無実|ゆうめいむじつ}」是有名無實，「{馬耳東風|ばじとうふう}」是把忠告當耳邊風，都不是跟著上司表態的意思，也不能這樣接「する」。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-02",
+          "ask": {
+            "en": "A columnist writes この{法律|ほうりつ}は{罰則|ばっそく}がないため、{有名無実|ゆうめいむじつ}になっている。 What is the columnist's point?",
+            "zhHant": "專欄作家寫道：「この{法律|ほうりつ}は{罰則|ばっそく}がないため、{有名無実|ゆうめいむじつ}になっている。」作者想表達什麼？"
+          },
+          "options": [
+            { "en": "The law exists, but in practice it has no effect.", "zhHant": "這條法律雖然存在，實際上卻毫無作用。" },
+            { "en": "The law is famous, but few people know what it says.", "zhHant": "這條法律很有名，但很少人知道內容。" },
+            { "en": "The law is new and has not come into force yet.", "zhHant": "這條法律剛制定，還沒有生效。" },
+            { "en": "The law has no penalties, but everyone obeys it.", "zhHant": "這條法律沒有罰則，但大家都遵守。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{有名無実|ゆうめいむじつ} means \"in name only\": with no penalties, the law exists on paper but does nothing. {有名|ゆうめい} here is not \"famous\", nothing is said about the law being new, and the point is that people do not obey it.",
+            "zhHant": "「{有名無実|ゆうめいむじつ}」是『有名無實』：因為沒有罰則，法律只存在於紙上，毫無作用。這裡的「{有名|ゆうめい}」不是『有名氣』；句中也沒提到法律是新的；而作者的重點正是大家不遵守。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-03",
+          "ja": "{彼|かれ}の{言|い}い{訳|わけ}は{前後|ぜんご}で{話|はなし}が{矛盾|むじゅん}していて、まさに（　）だった。",
+          "options": ["{支離滅裂|しりめつれつ}", "{厚顔無恥|こうがんむち}", "{付和雷同|ふわらいどう}", "{馬耳東風|ばじとうふう}"],
+          "answer": 0,
+          "translation": {
+            "en": "His excuse contradicted itself from start to finish; it made no sense at all.",
+            "zhHant": "他的藉口前後矛盾，簡直是語無倫次。"
+          },
+          "explain": {
+            "en": "An excuse that contradicts itself is incoherent: {支離滅裂|しりめつれつ}. {厚顔無恥|こうがんむち} is about having no shame, not about contradictions; {付和雷同|ふわらいどう} is following the crowd and {馬耳東風|ばじとうふう} is ignoring advice.",
+            "zhHant": "前後矛盾的藉口就是「{支離滅裂|しりめつれつ}」。「{厚顔無恥|こうがんむち}」講的是不知羞恥，不是矛盾；「{付和雷同|ふわらいどう}」是隨聲附和，「{馬耳東風|ばじとうふう}」是把忠告當耳邊風。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoji-praise-and-effort",
+      "title": { "en": "Praise and effort in speeches and profiles", "zhHant": "演講與人物介紹中的讚美與努力" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Ceremony speeches, interviews and company profiles praise people with {四字熟語|よじじゅくご}, and new managers or politicians use them when they promise to work hard. These are mostly positive. Notice which ones describe a person and which describe a way of working.",
+            "zhHant": "典禮致詞、訪談和公司的人物介紹，常用「{四字熟語|よじじゅくご}」來稱讚人；新上任的主管或政治人物宣示要努力時，也常用到。這些大多是正面的詞，但要注意哪些是形容人，哪些是形容做事的方式。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{用意周到|よういしゅうとう}",
+              "meaning": { "en": "thoroughly prepared, leaving nothing to chance", "zhHant": "準備周全、萬無一失" },
+              "note": {
+                "en": "{用意|ようい} is Japanese for preparation; in Chinese the same characters mean \"intention\", so do not read it as \"well-meant\". Used with な and に: {用意周到|よういしゅうとう}な{計画|けいかく}.",
+                "zhHant": "日語的「{用意|ようい}」是『準備』，中文的『用意』卻是『意圖』，所以不要理解成『用心良苦』。接「な」或「に」：「{用意周到|よういしゅうとう}な{計画|けいかく}」。"
+              }
+            },
+            {
+              "ja": "{不言実行|ふげんじっこう}",
+              "meaning": { "en": "quietly doing what needs doing without talking about it", "zhHant": "默默實踐、少說多做" },
+              "note": {
+                "en": "A later Japanese twist, {有言実行|ゆうげんじっこう}, means announcing what you will do and then doing it. Politicians are fond of it.",
+                "zhHant": "日本後來又仿照它造出「{有言実行|ゆうげんじっこう}」，意思是先說出目標，再確實做到。政治人物很愛用。"
+              }
+            },
+            {
+              "ja": "{東奔西走|とうほんせいそう}",
+              "meaning": { "en": "rushing about here and there to get something done", "zhHant": "東奔西走、四處奔走" },
+              "note": {
+                "en": "The same as in Chinese, and usually with a purpose: {資金集|しきんあつ}めに{東奔西走|とうほんせいそう}する.",
+                "zhHant": "和中文一樣，通常帶有目的：「{資金集|しきんあつ}めに{東奔西走|とうほんせいそう}する」。"
+              }
+            },
+            {
+              "ja": "{初志貫徹|しょしかんてつ}",
+              "meaning": { "en": "sticking to your original aim right to the end", "zhHant": "貫徹初衷、堅持到底" },
+              "note": {
+                "en": "Common in graduation speeches and athletes' interviews: {初志貫徹|しょしかんてつ}で{頑張|がんば}ります.",
+                "zhHant": "畢業致詞和運動員訪談很常見：「{初志貫徹|しょしかんてつ}で{頑張|がんば}ります」。"
+              }
+            },
+            {
+              "ja": "{誠心誠意|せいしんせいい}",
+              "meaning": { "en": "sincerely, with all your heart", "zhHant": "誠心誠意" },
+              "note": {
+                "en": "The same as in Chinese, and a fixed part of formal apologies and promises: {誠心誠意|せいしんせいい}{対応|たいおう}いたします.",
+                "zhHant": "和中文一樣，是正式道歉或承諾時的固定說法：「{誠心誠意|せいしんせいい}{対応|たいおう}いたします」。"
+              }
+            },
+            {
+              "ja": "{大器晩成|たいきばんせい}",
+              "meaning": { "en": "great talents mature late", "zhHant": "大器晚成" },
+              "note": {
+                "en": "From Laozi, the same as in Chinese. Said kindly of someone who succeeds late, or to encourage someone: {彼|かれ}は{大器晩成型|たいきばんせいがた}だ.",
+                "zhHant": "出自《老子》，和中文一樣。用來善意地形容較晚成功的人，或鼓勵別人：「{彼|かれ}は{大器晩成型|たいきばんせいがた}だ」。"
+              }
+            },
+            {
+              "ja": "{温故知新|おんこちしん}",
+              "meaning": { "en": "learning new things by studying the old", "zhHant": "溫故知新" },
+              "note": {
+                "en": "From the Analects of Confucius, the same as in Chinese apart from the Japanese form {温|おん}. A favourite in speeches about history and tradition.",
+                "zhHant": "出自《論語》，和中文一樣，只是要寫日本字形「{温|おん}」。談歷史或傳統的演講很愛用。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{雨|あめ}に{備|そな}えて{会場|かいじょう}を{二|ふた}つ{押|お}さえておくとは、さすが{用意周到|よういしゅうとう}な{幹事|かんじ}だ。",
+              "en": "Booking two venues in case of rain: that's our organiser, always prepared for anything.",
+              "zhHant": "為了防範下雨，事先訂好兩個場地，真不愧是準備周全的召集人。"
+            },
+            {
+              "ja": "{新|あたら}しい{市長|しちょう}は、{公約|こうやく}を{必|かなら}ず{守|まも}ると{有言実行|ゆうげんじっこう}を{誓|ちか}った。",
+              "en": "The new mayor vowed to do what he had said and keep every campaign promise.",
+              "zhHant": "新市長宣誓會說到做到，一定遵守競選承諾。"
+            },
+            {
+              "ja": "{彼|かれ}は{被災地|ひさいち}の{復興|ふっこう}のために、{何年|なんねん}も{東奔西走|とうほんせいそう}してきた。",
+              "en": "He has spent years rushing from place to place to help the disaster area recover.",
+              "zhHant": "為了災區的重建，他多年來四處奔走。"
+            },
+            {
+              "ja": "40{歳|さい}で{初|はじ}めて{賞|しょう}を{取|と}った{彼女|かのじょ}は、まさに{大器晩成|たいきばんせい}だ。",
+              "en": "She won her first prize at forty: a true late bloomer.",
+              "zhHant": "她四十歲才第一次得獎，真可說是大器晚成。"
+            },
+            {
+              "ja": "{先人|せんじん}の{知恵|ちえ}から{新|あたら}しい{発想|はっそう}を{得|え}る、{温故知新|おんこちしん}の{姿勢|しせい}が{大切|たいせつ}だ。",
+              "en": "What matters is the attitude of finding new ideas in the wisdom of those who came before us.",
+              "zhHant": "從前人的智慧中獲得新的想法，這種溫故知新的態度很重要。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-yojijukugo-04",
+          "ja": "{彼女|かのじょ}は{目標|もくひょう}を{口|くち}にすることはないが、やるべきことは{黙|だま}ってやり{遂|と}げる（　）の{人|ひと}だ。",
+          "options": ["{不言実行|ふげんじっこう}", "{有言実行|ゆうげんじっこう}", "{東奔西走|とうほんせいそう}", "{温故知新|おんこちしん}"],
+          "answer": 0,
+          "translation": {
+            "en": "She never talks about her goals, but she quietly gets done whatever needs doing.",
+            "zhHant": "她從不把目標掛在嘴上，該做的事卻都默默完成。"
+          },
+          "explain": {
+            "en": "Doing things without announcing them is {不言実行|ふげんじっこう}. {有言実行|ゆうげんじっこう} is the opposite: you announce your aim first. {東奔西走|とうほんせいそう} is rushing about, and {温故知新|おんこちしん} is learning from the past.",
+            "zhHant": "不說出口、默默做到，是「{不言実行|ふげんじっこう}」。「{有言実行|ゆうげんじっこう}」正好相反，是先說出目標再做到。「{東奔西走|とうほんせいそう}」是四處奔走，「{温故知新|おんこちしん}」是溫故知新。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-05",
+          "ask": { "en": "Which sentence uses {用意周到|よういしゅうとう} correctly?", "zhHant": "哪一個句子的「{用意周到|よういしゅうとう}」用得正確？" },
+          "options": [
+            "{彼|かれ}は{用意周到|よういしゅうとう}で、{旅行|りょこう}には{必|かなら}ず{予備|よび}の{電池|でんち}と{地図|ちず}を{持|も}っていく。",
+            "{用意周到|よういしゅうとう}な{彼|かれ}は、いつも{忘|わす}れ{物|もの}ばかりしている。",
+            "{急|きゅう}に{決|き}まった{旅行|りょこう}なので、{用意周到|よういしゅうとう}に{何|なに}も{持|も}たずに{出|で}かけた。",
+            "{用意周到|よういしゅうとう}な{雨|あめ}が{一日中|いちにちじゅう}{降|ふ}り{続|つづ}いた。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{用意周到|よういしゅうとう} describes a person or plan that is thoroughly prepared, like someone who always packs spare batteries and a map. A prepared person does not forget things all the time, setting off with nothing is the opposite of being prepared, and rain cannot prepare anything.",
+            "zhHant": "「{用意周到|よういしゅうとう}」形容人或計畫準備周全，例如旅行時一定帶備用電池和地圖的人。準備周全的人不會老是忘東忘西；什麼都沒帶就出門，正好是沒準備；雨也不會做準備。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-06",
+          "ja": "{記者|きしゃ}{会見|かいけん}で{社長|しゃちょう}は「{被害|ひがい}に{遭|あ}われた{皆様|みなさま}には（　）{対応|たいおう}いたします」と{頭|あたま}を{下|さ}げた。",
+          "options": ["{誠心誠意|せいしんせいい}", "{大器晩成|たいきばんせい}", "{初志貫徹|しょしかんてつ}", "{東奔西走|とうほんせいそう}"],
+          "answer": 0,
+          "translation": {
+            "en": "At the press conference the president bowed and said, \"We will deal with everyone affected sincerely and wholeheartedly.\"",
+            "zhHant": "社長在記者會上低頭致歉，表示『對所有受害的各位，我們將誠心誠意處理』。"
+          },
+          "explain": {
+            "en": "In a formal apology a company promises to respond {誠心誠意|せいしんせいい}, \"with complete sincerity\", and it can sit directly before {対応|たいおう}いたします. {大器晩成|たいきばんせい} is about late success, {初志貫徹|しょしかんてつ} about keeping to your first aim, and {東奔西走|とうほんせいそう} about rushing around; none of them describes how a company handles victims.",
+            "zhHant": "正式道歉時，公司會承諾「{誠心誠意|せいしんせいい}」處理，而且可以直接放在「{対応|たいおう}いたします」前面。「{大器晩成|たいきばんせい}」是大器晚成，「{初志貫徹|しょしかんてつ}」是貫徹初衷，「{東奔西走|とうほんせいそう}」是四處奔走，都不能形容公司如何對待受害者。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoji-turns-of-events",
+      "title": { "en": "Situations and turns of events in news and novels", "zhHant": "新聞與小說中的局勢與轉折" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "News reports and novels need words for how a situation develops: a long and winding road, a sudden reversal, a crisis about to break out. These {四字熟語|よじじゅくご} are common in headlines, where four characters can sum up a whole story.",
+            "zhHant": "新聞報導和小說需要描寫事態如何發展：漫長曲折的過程、突然的逆轉、一觸即發的危機。這些「{四字熟語|よじじゅくご}」常出現在標題裡，四個字就能概括整件事。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{紆余曲折|うよきょくせつ}",
+              "meaning": { "en": "twists and turns; many complications along the way", "zhHant": "幾經波折、迂迴曲折" },
+              "note": {
+                "en": "Usually {紆余曲折|うよきょくせつ}を{経|へ}て, \"after many twists and turns\". Chinese would say \"one wave, three turns\" or \"winding and twisting\".",
+                "zhHant": "常說「{紆余曲折|うよきょくせつ}を{経|へ}て」（幾經波折之後）。中文會說『一波三折』或『迂迴曲折』。"
+              }
+            },
+            {
+              "ja": "{千載一遇|せんざいいちぐう}",
+              "meaning": { "en": "a once-in-a-lifetime chance", "zhHant": "千載難逢" },
+              "note": {
+                "en": "Almost always {千載一遇|せんざいいちぐう}のチャンス or {千載一遇|せんざいいちぐう}の{好機|こうき}. Modern Chinese prefers \"hard to meet in a thousand years\". {遇|ぐう} means to meet, as in {遭遇|そうぐう}.",
+                "zhHant": "幾乎都說「{千載一遇|せんざいいちぐう}のチャンス」或「{千載一遇|せんざいいちぐう}の{好機|こうき}」。現代中文多說『千載難逢』。「{遇|ぐう}」是『遇到』，和「{遭遇|そうぐう}」的「{遇|ぐう}」一樣。"
+              }
+            },
+            {
+              "ja": "{一触即発|いっしょくそくはつ}",
+              "meaning": { "en": "explosive; a crisis that could break out at the slightest touch", "zhHant": "一觸即發" },
+              "note": {
+                "en": "The same as in Chinese. Common in international news: {両国|りょうこく}は{一触即発|いっしょくそくはつ}の{状態|じょうたい}にある.",
+                "zhHant": "和中文一樣。國際新聞常見：「{両国|りょうこく}は{一触即発|いっしょくそくはつ}の{状態|じょうたい}にある」。"
+              }
+            },
+            {
+              "ja": "{急転直下|きゅうてんちょっか}",
+              "meaning": { "en": "a sudden turn, after which the matter is quickly settled", "zhHant": "事態突然轉變，很快就有了結果" },
+              "note": {
+                "en": "Japanese stresses that the matter is quickly resolved: {交渉|こうしょう}は{急転直下|きゅうてんちょっか}、{合意|ごうい}に{至|いた}った. The Chinese idiom with the same characters often describes a sudden turn for the worse.",
+                "zhHant": "日語著重於事情因突然的轉變而很快有了結果：「{交渉|こうしょう}は{急転直下|きゅうてんちょっか}、{合意|ごうい}に{至|いた}った」。中文的『急轉直下』則常用來形容情勢突然惡化。"
+              }
+            },
+            {
+              "ja": "{起死回生|きしかいせい}",
+              "meaning": { "en": "a dramatic comeback from a hopeless position", "zhHant": "起死回生、扭轉劣勢" },
+              "note": {
+                "en": "The same as in Chinese. In Japanese news it is common for a team or a business that turns things round: {起死回生|きしかいせい}の{逆転|ぎゃくてん}ホームラン.",
+                "zhHant": "和中文一樣。日本新聞常用來形容球隊或企業扭轉頹勢：「{起死回生|きしかいせい}の{逆転|ぎゃくてん}ホームラン」。"
+              }
+            },
+            {
+              "ja": "{波瀾万丈|はらんばんじょう}",
+              "meaning": { "en": "full of drama and ups and downs (a life or a story)", "zhHant": "波瀾壯闊、跌宕起伏" },
+              "note": {
+                "en": "Used for lives and careers: {波瀾万丈|はらんばんじょう}の{人生|じんせい}. The second kanji is rare, so you will also see the everyday spelling {波乱万丈|はらんばんじょう}.",
+                "zhHant": "用來形容人生或經歷：「{波瀾万丈|はらんばんじょう}の{人生|じんせい}」。第二個字較少見，所以也常寫成一般的「{波乱万丈|はらんばんじょう}」。"
+              }
+            },
+            {
+              "ja": "{右往左往|うおうさおう}",
+              "meaning": { "en": "running about in confusion, not knowing what to do", "zhHant": "驚慌失措、亂成一團" },
+              "note": {
+                "en": "Not a purposeful rush like {東奔西走|とうほんせいそう}, but panic: {突然|とつぜん}の{停電|ていでん}に{客|きゃく}が{右往左往|うおうさおう}する.",
+                "zhHant": "和有目的地奔走的「{東奔西走|とうほんせいそう}」不同，這是慌亂：「{突然|とつぜん}の{停電|ていでん}に{客|きゃく}が{右往左往|うおうさおう}する」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{新駅|しんえき}の{建設|けんせつ}{計画|けいかく}は、{紆余曲折|うよきょくせつ}を{経|へ}て、ようやく{実現|じつげん}にこぎつけた。",
+              "en": "After many twists and turns, the plan to build the new station has finally been carried through.",
+              "zhHant": "新車站的興建計畫幾經波折，終於得以實現。"
+            },
+            {
+              "ja": "{国境|こっきょう}{付近|ふきん}では{両軍|りょうぐん}がにらみ{合|あ}い、{一触即発|いっしょくそくはつ}の{緊張|きんちょう}が{続|つづ}いている。",
+              "en": "Near the border the two armies are facing each other, and the tension could explode at any moment.",
+              "zhHant": "國境附近兩軍對峙，一觸即發的緊張情勢持續著。"
+            },
+            {
+              "ja": "{長引|ながび}いていた{労使|ろうし}{交渉|こうしょう}は、{社長|しゃちょう}の{一言|ひとこと}で{急転直下|きゅうてんちょっか}{決着|けっちゃく}した。",
+              "en": "The drawn-out labour talks were suddenly settled after a single remark from the company president.",
+              "zhHant": "拖延已久的勞資協商，因為社長的一句話情勢急轉，迅速落幕。"
+            },
+            {
+              "ja": "{彼|かれ}の{自伝|じでん}には、{戦争|せんそう}と{貧困|ひんこん}を{生|い}き{抜|ぬ}いた{波瀾万丈|はらんばんじょう}の{人生|じんせい}が{描|えが}かれている。",
+              "en": "His autobiography describes an eventful life in which he survived war and poverty.",
+              "zhHant": "他的自傳描寫了熬過戰爭與貧困、跌宕起伏的一生。"
+            },
+            {
+              "ja": "{地震|じしん}の{直後|ちょくご}、{駅|えき}では{情報|じょうほう}がないまま{多|おお}くの{人|ひと}が{右往左往|うおうさおう}していた。",
+              "en": "Right after the earthquake, crowds at the station were milling about in confusion with no information.",
+              "zhHant": "地震剛發生後，車站裡許多人在沒有任何資訊的情況下亂成一團。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-yojijukugo-07",
+          "ja": "{憧|あこが}れの{監督|かんとく}の{映画|えいが}に{出演|しゅつえん}できるなんて、（　）のチャンスだ。",
+          "options": ["{千載一遇|せんざいいちぐう}", "{一触即発|いっしょくそくはつ}", "{右往左往|うおうさおう}", "{紆余曲折|うよきょくせつ}"],
+          "answer": 0,
+          "translation": {
+            "en": "A part in a film by the director I've always admired: this is the chance of a lifetime.",
+            "zhHant": "竟然能演出崇拜已久的導演的電影，真是千載難逢的機會。"
+          },
+          "explain": {
+            "en": "A rare opportunity is {千載一遇|せんざいいちぐう}のチャンス, a fixed phrase. {一触即発|いっしょくそくはつ} is a crisis about to explode, {右往左往|うおうさおう} is running about in confusion, and {紆余曲折|うよきょくせつ} is a winding process; none of them describes a chance.",
+            "zhHant": "難得的機會是「{千載一遇|せんざいいちぐう}のチャンス」，這是固定搭配。「{一触即発|いっしょくそくはつ}」是一觸即發的危機，「{右往左往|うおうさおう}」是驚慌失措，「{紆余曲折|うよきょくせつ}」是曲折的過程，都不能形容機會。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-08",
+          "ask": { "en": "Which is the correct way to write せんざいいちぐう?", "zhHant": "「せんざいいちぐう」的正確寫法是哪一個？" },
+          "options": ["{千載一遇|せんざいいちぐう}", "{千載一偶|せんざいいちぐう}", "{千載一隅|せんざいいちぐう}", "{千再一遇|せんさいいちぐう}"],
+          "answer": 0,
+          "explain": {
+            "en": "The idiom means meeting (\"{遇|ぐう}\") a chance once in a thousand years ({千載|せんざい}). {偶|ぐう} is the kanji of {偶然|ぐうぜん} and {偶数|ぐうすう}, and {隅|ぐう} means a corner; {再|さい} (again) makes no sense for \"a thousand years\".",
+            "zhHant": "意思是一千年（「{千載|せんざい}」）才遇到（「{遇|ぐう}」）一次。「{偶|ぐう}」是「{偶然|ぐうぜん}」「{偶数|ぐうすう}」的字，「{隅|ぐう}」是角落；「{再|さい}」（再次）也無法表示『一千年』。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-09",
+          "ja": "{大雨|おおあめ}で{電車|でんしゃ}が{突然|とつぜん}{止|と}まり、{駅|えき}の{利用客|りようきゃく}は（　）するばかりだった。",
+          "options": ["{右往左往|うおうさおう}", "{東奔西走|とうほんせいそう}", "{急転直下|きゅうてんちょっか}", "{起死回生|きしかいせい}"],
+          "answer": 0,
+          "translation": {
+            "en": "Heavy rain suddenly stopped the trains, and the passengers at the station could do nothing but mill about in confusion.",
+            "zhHant": "大雨讓電車突然停駛，車站裡的乘客只能驚慌失措、不知如何是好。"
+          },
+          "explain": {
+            "en": "Stranded passengers who do not know what to do are {右往左往|うおうさおう}する. {東奔西走|とうほんせいそう} is rushing around with a purpose, usually over days or weeks; {急転直下|きゅうてんちょっか} is a sudden settlement and {起死回生|きしかいせい} a comeback, which do not fit stranded passengers.",
+            "zhHant": "受困、不知所措的乘客是「{右往左往|うおうさおう}する」。「{東奔西走|とうほんせいそう}」是為了某個目的四處奔走，通常持續好幾天甚至好幾週；「{急転直下|きゅうてんちょっか}」是情勢突變而迅速解決，「{起死回生|きしかいせい}」是扭轉劣勢，都不適合形容受困的乘客。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoji-chinese-differences",
+      "title": { "en": "Close to Chinese, but not the same", "zhHant": "和中文很像，卻不一樣" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N2 you met {四字熟語|よじじゅくご} that change one character of a Chinese idiom. The N1 ones below go further: some change a character, one reverses the order, and one keeps the Chinese characters but changes the meaning. Learn them as Japanese words, and do not let the Chinese form slip into your writing.",
+            "zhHant": "N2 學過一些和中文成語只差一個字的「{四字熟語|よじじゅくご}」。下面這些 N1 的更進一步：有的換了字，有一個換了順序，還有一個字面和中文一樣，意思卻不同。請把它們當成日語詞來記，不要讓中文的寫法混進日文裡。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Chinese idiom", "zhHant": "中文成語" },
+            { "en": "What is different", "zhHant": "不同之處" }
+          ],
+          "rows": [
+            [
+              "{本末転倒|ほんまつてんとう}",
+              { "en": "\"root and branch placed upside down\"", "zhHant": "『本末倒置』" },
+              {
+                "en": "Japanese ends in {転倒|てんとう} (falling over) instead of \"placed upside down\". The meaning is the same, putting the unimportant before the important: {健康|けんこう}のための{運動|うんどう}でけがをしては{本末転倒|ほんまつてんとう}だ.",
+                "zhHant": "日語後半是「{転倒|てんとう}」，中文是『倒置』。意思相同，指輕重顛倒：「{健康|けんこう}のための{運動|うんどう}でけがをしては{本末転倒|ほんまつてんとう}だ」。"
+              }
+            ],
+            [
+              "{朝令暮改|ちょうれいぼかい}",
+              { "en": "\"order in the morning, change in the evening\"", "zhHant": "『朝令夕改』" },
+              {
+                "en": "Japanese has {暮|ぼ} (dusk) where Chinese usually has a different character for \"evening\". A favourite criticism of governments: {朝令暮改|ちょうれいぼかい}の{政策|せいさく}.",
+                "zhHant": "日語用「{暮|ぼ}」，中文多用『夕』。常用來批評政府：「{朝令暮改|ちょうれいぼかい}の{政策|せいさく}」。"
+              }
+            ],
+            [
+              "{公明正大|こうめいせいだい}",
+              { "en": "\"bright, upright and great\"", "zhHant": "『光明正大』" },
+              {
+                "en": "Japanese starts with {公明|こうめい} (fair, open to all) where Chinese has \"bright\". It describes fair conduct with nothing hidden: {公明正大|こうめいせいだい}な{選挙|せんきょ}.",
+                "zhHant": "日語開頭是「{公明|こうめい}」（公正、公開），中文是『光明』。形容公正無私、毫無隱瞞的做法：「{公明正大|こうめいせいだい}な{選挙|せんきょ}」。"
+              }
+            ],
+            [
+              "{日進月歩|にっしんげっぽ}",
+              { "en": "\"new every day, different every month\"", "zhHant": "『日新月異』" },
+              {
+                "en": "Japanese says \"advancing by the day, stepping forward by the month\". Used for fields that move fast: {医療|いりょう}{技術|ぎじゅつ}は{日進月歩|にっしんげっぽ}だ.",
+                "zhHant": "日語字面是『每天前進、每月邁步』。用來形容進步飛快的領域：「{医療|いりょう}{技術|ぎじゅつ}は{日進月歩|にっしんげっぽ}だ」。"
+              }
+            ],
+            [
+              "{粉骨砕身|ふんこつさいしん}",
+              { "en": "\"body ground to powder, bones smashed\"", "zhHant": "『粉身碎骨』" },
+              {
+                "en": "The order is different, and so is the use. Japanese uses it in pledges to work as hard as you possibly can ({粉骨砕身|ふんこつさいしん}{努力|どりょく}いたします); the Chinese idiom is usually about being ready to die for something.",
+                "zhHant": "順序不同，用法也不同。日語用於宣示要竭盡全力（「{粉骨砕身|ふんこつさいしん}{努力|どりょく}いたします」）；中文的『粉身碎骨』多指不惜犧牲生命。"
+              }
+            ],
+            [
+              "{八面六臂|はちめんろっぴ}",
+              { "en": "\"three heads, six arms\"", "zhHant": "『三頭六臂』" },
+              {
+                "en": "Japanese has eight faces instead of three heads. {八面六臂|はちめんろっぴ}の{活躍|かつやく} praises someone who does the work of several people or shines in many fields at once.",
+                "zhHant": "日語是『八面』，中文是『三頭』。「{八面六臂|はちめんろっぴ}の{活躍|かつやく}」用來稱讚一個人身兼數職、在多方面同時大顯身手。"
+              }
+            ],
+            [
+              "{一刀両断|いっとうりょうだん}",
+              { "en": "\"one cut, two pieces\" (the same characters)", "zhHant": "『一刀兩斷』" },
+              {
+                "en": "Same characters, different use. The Chinese idiom means cutting off a relationship for good; Japanese means dealing with a problem swiftly and decisively: {難問|なんもん}を{一刀両断|いっとうりょうだん}に{解決|かいけつ}する.",
+                "zhHant": "字面相同，用法不同。中文指堅決斷絕關係；日語則指當機立斷、乾脆俐落地處理問題：「{難問|なんもん}を{一刀両断|いっとうりょうだん}に{解決|かいけつ}する」。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The next three have no Chinese source at all. They were built in Japan from Japanese sayings or from the Japanese meanings of the kanji, so the characters alone can mislead a Chinese reader.",
+            "zhHant": "下面三個則完全沒有中文出處，是日本根據日語的說法，或漢字在日語裡的意思造出來的。只看字面的話，懂中文的人反而容易誤解。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{我田引水|がでんいんすい}",
+              "meaning": { "en": "arguing or acting only for your own benefit", "zhHant": "只顧自己的利益、自說自話" },
+              "note": {
+                "en": "From \"drawing water into your own rice field\". Common in editorials: {我田引水|がでんいんすい}の{議論|ぎろん}.",
+                "zhHant": "源自『只把水引進自己的田裡』。社論常見：「{我田引水|がでんいんすい}の{議論|ぎろん}」。"
+              }
+            },
+            {
+              "ja": "{針小棒大|しんしょうぼうだい}",
+              "meaning": { "en": "blowing something up out of all proportion", "zhHant": "誇大其詞、小題大作" },
+              "note": {
+                "en": "From describing something as small as a needle as if it were as big as a pole. Often used about the media: {針小棒大|しんしょうぼうだい}に{報|ほう}じる.",
+                "zhHant": "源自把針一樣小的事說成棍子一樣大。常用來批評媒體：「{針小棒大|しんしょうぼうだい}に{報|ほう}じる」。"
+              }
+            },
+            {
+              "ja": "{慇懃無礼|いんぎんぶれい}",
+              "meaning": { "en": "outwardly polite but actually rude or condescending", "zhHant": "表面客氣有禮，實則傲慢無禮" },
+              "note": {
+                "en": "{慇懃|いんぎん} is Japanese for \"very polite\"; Chinese writes its word for \"attentive, eager to please\" with different characters. The idea is that too much politeness can itself show contempt. Note the reading {無礼|ぶれい}.",
+                "zhHant": "日語的「{慇懃|いんぎん}」是『非常有禮貌』；中文一般寫作『殷勤』，意思是熱情周到。這個詞是說過度的客氣反而透露出輕視。注意「{無礼|ぶれい}」的讀音。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{売|う}り{上|あ}げを{気|き}にするあまり{品質|ひんしつ}を{落|お}としては、{本末転倒|ほんまつてんとう}だ。",
+              "en": "Letting quality slip because you are so worried about sales is putting the cart before the horse.",
+              "zhHant": "太在意營業額而降低品質，就是本末倒置。"
+            },
+            {
+              "ja": "{方針|ほうしん}が{毎月|まいつき}のように{変|か}わる{朝令暮改|ちょうれいぼかい}ぶりに、{現場|げんば}は{振|ふ}り{回|まわ}されている。",
+              "en": "The policy changes almost every month, and the people doing the actual work are being pulled this way and that.",
+              "zhHant": "方針幾乎每個月都在變，這種朝令夕改的作風讓第一線人員疲於奔命。"
+            },
+            {
+              "ja": "{新人|しんじん}ながら、{彼女|かのじょ}は{営業|えいぎょう}から{企画|きかく}まで{八面六臂|はちめんろっぴ}の{活躍|かつやく}を{見|み}せている。",
+              "en": "Although she is new, she is excelling at everything from sales to planning.",
+              "zhHant": "她雖然是新人，卻從業務到企劃都大顯身手。"
+            },
+            {
+              "ja": "{自社|じしゃ}に{都合|つごう}のいいデータばかり{並|なら}べた{我田引水|がでんいんすい}の{説明|せつめい}では、{誰|だれ}も{納得|なっとく}しない。",
+              "en": "A self-serving explanation that lists only the data that suits your own company will convince nobody.",
+              "zhHant": "只列出對自家公司有利的數據、自說自話的說明，是無法說服任何人的。"
+            },
+            {
+              "ja": "{店員|てんいん}の{言葉遣|ことばづか}いは{丁寧|ていねい}だったが、どこか{慇懃無礼|いんぎんぶれい}で{感|かん}じが{悪|わる}かった。",
+              "en": "The clerk's language was polite, but there was something condescending about it that left a bad impression.",
+              "zhHant": "店員的措辭雖然很有禮貌，卻總有種表面客氣、實則瞧不起人的感覺，讓人不舒服。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-yojijukugo-10",
+          "ja": "{手段|しゅだん}にすぎない{会議|かいぎ}を{開|ひら}くこと{自体|じたい}が{目的|もくてき}になってしまっては、（　）だ。",
+          "options": ["{本末転倒|ほんまつてんとう}", "{公明正大|こうめいせいだい}", "{日進月歩|にっしんげっぽ}", "{八面六臂|はちめんろっぴ}"],
+          "answer": 0,
+          "translation": {
+            "en": "Meetings are only a means; if holding them becomes the goal in itself, that is putting the cart before the horse.",
+            "zhHant": "會議只是手段，如果開會本身變成了目的，那就本末倒置了。"
+          },
+          "explain": {
+            "en": "When a means turns into the goal, the important and the unimportant have swapped places: {本末転倒|ほんまつてんとう}. {公明正大|こうめいせいだい} is fair and open, {日進月歩|にっしんげっぽ} is rapid progress, and {八面六臂|はちめんろっぴ} is doing the work of several people.",
+            "zhHant": "手段變成目的，就是輕重顛倒的「{本末転倒|ほんまつてんとう}」。「{公明正大|こうめいせいだい}」是公正無私，「{日進月歩|にっしんげっぽ}」是日新月異，「{八面六臂|はちめんろっぴ}」是身兼數職、大顯身手。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-11",
+          "ask": {
+            "en": "In Japanese, what does {新|あたら}しい{部長|ぶちょう}は{長年|ながねん}の{問題|もんだい}を{一刀両断|いっとうりょうだん}に{解決|かいけつ}した mean?",
+            "zhHant": "在日語裡，「{新|あたら}しい{部長|ぶちょう}は{長年|ながねん}の{問題|もんだい}を{一刀両断|いっとうりょうだん}に{解決|かいけつ}した」是什麼意思？"
+          },
+          "options": [
+            { "en": "The new manager settled a long-standing problem swiftly and decisively.", "zhHant": "新部長當機立斷，乾脆俐落地解決了多年的問題。" },
+            { "en": "The new manager cut off all relations with the people behind the problem.", "zhHant": "新部長和造成問題的人斷絕了一切關係。" },
+            { "en": "The new manager solved half of the problem and left the rest.", "zhHant": "新部長只解決了一半的問題，其餘的放著不管。" },
+            { "en": "The new manager took a long time to solve the problem step by step.", "zhHant": "新部長花了很長的時間，一步一步解決問題。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In Japanese {一刀両断|いっとうりょうだん} is dealing with something boldly and at once. Cutting off a relationship is the Chinese meaning, and the two \"pieces\" do not mean half the problem. Taking a long time step by step is the opposite.",
+            "zhHant": "日語的「{一刀両断|いっとうりょうだん}」是果斷、一口氣處理事情。『斷絕關係』是中文的意思；字面的『兩斷』也不是只解決一半。花很長時間一步一步處理，則正好相反。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-12",
+          "ja": "{小|ちい}さなミスを（　）に{報道|ほうどう}するメディアの{姿勢|しせい}にも{問題|もんだい}がある。",
+          "options": ["{針小棒大|しんしょうぼうだい}", "{慇懃無礼|いんぎんぶれい}", "{八面六臂|はちめんろっぴ}", "{日進月歩|にっしんげっぽ}"],
+          "answer": 0,
+          "translation": {
+            "en": "The media are also to blame for reporting a small mistake as if it were a huge scandal.",
+            "zhHant": "把小小的失誤誇大報導，媒體的這種作風也有問題。"
+          },
+          "explain": {
+            "en": "Making a small mistake sound huge is {針小棒大|しんしょうぼうだい}, and it often takes に with verbs like {報道|ほうどう}する. {慇懃無礼|いんぎんぶれい} is politeness that hides contempt, {八面六臂|はちめんろっぴ} is praise for an all-rounder, and {日進月歩|にっしんげっぽ} is rapid progress.",
+            "zhHant": "把小失誤說得很嚴重，就是「{針小棒大|しんしょうぼうだい}」，常接「に」再接「{報道|ほうどう}する」之類的動詞。「{慇懃無礼|いんぎんぶれい}」是表面客氣、實則無禮，「{八面六臂|はちめんろっぴ}」是稱讚多才多藝的人，「{日進月歩|にっしんげっぽ}」是日新月異。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoji-writing-traps",
+      "title": { "en": "Writing and reading them correctly", "zhHant": "正確的寫法與讀法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many {四字熟語|よじじゅくご} contain a character that sounds like a more familiar one, and even native speakers write the wrong one. You met two of these traps at N2; here are five more. The exam asks for the right kanji, and the meaning of each character usually gives the answer.",
+            "zhHant": "許多「{四字熟語|よじじゅくご}」裡都有一個字和更常見的字同音，連母語者也常寫錯。N2 學過兩個這樣的陷阱，這裡再介紹五個。考試會要你選出正確的漢字，通常看字義就能找到答案。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Correct", "zhHant": "正確寫法" },
+            { "en": "Common mistake", "zhHant": "常見錯誤" },
+            { "en": "Why", "zhHant": "原因" }
+          ],
+          "rows": [
+            [
+              "{五里霧中|ごりむちゅう}",
+              "×{五里夢中|ごりむちゅう}",
+              {
+                "en": "Lost in a fog five {里|り} wide: having no idea what to do. It is {霧|む} (fog), not {夢|む} (dream). Chinese has the same picture in a longer saying about falling into this fog.",
+                "zhHant": "身處方圓五里的濃霧之中，比喻摸不著頭緒。是「{霧|む}」（霧），不是「{夢|む}」（夢）。中文也有『如墮五里霧中』的說法。"
+              }
+            ],
+            [
+              "{無我夢中|むがむちゅう}",
+              "×{無我霧中|むがむちゅう}",
+              {
+                "en": "So absorbed that you forget yourself, as if in a dream: {夢|む}, not {霧|む}. It is the mirror image of the trap above.",
+                "zhHant": "專注到忘我，就像在夢中一樣：是「{夢|む}」，不是「{霧|む}」。和上一個陷阱正好相反。"
+              }
+            ],
+            [
+              "{興味津々|きょうみしんしん}",
+              "×{興味深々|きょうみしんしん}",
+              {
+                "en": "{津々|しんしん} means welling up without end, as in the Chinese phrase for eating with great relish. {深|しん} (deep) is a very common slip because \"deep interest\" seems to make sense.",
+                "zhHant": "「{津々|しんしん}」是源源不絕地湧出，和中文『津津有味』的『津津』一樣。因為『興趣很深』好像也說得通，所以很多人誤寫成「{深|しん}」。"
+              }
+            ],
+            [
+              "{責任転嫁|せきにんてんか}",
+              "×{責任転化|せきにんてんか}",
+              {
+                "en": "{転嫁|てんか} is passing something on to someone else ({嫁|か} is the kanji for marrying into another family). {転化|てんか} is a different word meaning \"to change into\".",
+                "zhHant": "「{転嫁|てんか}」是轉嫁給別人（「{嫁|か}」就是嫁到別人家）。「{転化|てんか}」是另一個詞，意思是『轉變成』。"
+              }
+            ],
+            [
+              "{自画自賛|じがじさん}",
+              "×{自我自賛|じがじさん}",
+              {
+                "en": "Originally writing words of praise ({賛|さん}) on your own painting ({自画|じが}), so praising your own work. {自我|じが} (the self) is a different word.",
+                "zhHant": "原本是在自己的畫（「{自画|じが}」）上題寫讚語（「{賛|さん}」），引申為自吹自擂。「{自我|じが}」是另一個詞。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch the readings too. Some {四字熟語|よじじゅくご} keep old readings that you will rarely meet anywhere else.",
+            "zhHant": "讀音也要注意。有些「{四字熟語|よじじゅくご}」保留了在其他地方很少見到的古老讀音。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{老若男女|ろうにゃくなんにょ}",
+              "meaning": { "en": "people of all ages and both sexes; everyone", "zhHant": "男女老少" },
+              "note": {
+                "en": "Read にゃく and にょ, not じゃく and じょ. Often {老若男女|ろうにゃくなんにょ}を{問|と}わず.",
+                "zhHant": "讀作「にゃく」和「にょ」，不是「じゃく」和「じょ」。常說「{老若男女|ろうにゃくなんにょ}を{問|と}わず」。"
+              }
+            },
+            {
+              "ja": "{一朝一夕|いっちょういっせき}",
+              "meaning": { "en": "in a short time, overnight (almost always with a negative)", "zhHant": "一朝一夕（幾乎都接否定）" },
+              "note": {
+                "en": "{夕|せき} is a rare reading. Typical: {一朝一夕|いっちょういっせき}にはできない.",
+                "zhHant": "「{夕|せき}」是少見的讀音。典型說法：「{一朝一夕|いっちょういっせき}にはできない」。"
+              }
+            },
+            {
+              "ja": "{大言壮語|たいげんそうご}",
+              "meaning": { "en": "big talk; boasting about what you will do", "zhHant": "說大話、誇下海口" },
+              "note": {
+                "en": "{大言|たいげん} starts with たい, not だい, and {言|げん} is read げん, not ごん.",
+                "zhHant": "「{大言|たいげん}」讀「たい」，不讀「だい」；「{言|げん}」讀「げん」，不讀「ごん」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{転職|てんしょく}したばかりの{頃|ころ}は、{何|なに}から{手|て}をつければいいのか{分|わ}からず{五里霧中|ごりむちゅう}だった。",
+              "en": "When I had just changed jobs, I had no idea where to begin; I was completely lost.",
+              "zhHant": "剛換工作的時候，完全不知道該從哪裡著手，就像墜入五里霧中。"
+            },
+            {
+              "ja": "{子供|こども}たちは{初|はじ}めて{見|み}るロボットに{興味津々|きょうみしんしん}だった。",
+              "en": "The children were fascinated by the robot, which they were seeing for the first time.",
+              "zhHant": "孩子們對第一次看到的機器人充滿了好奇。"
+            },
+            {
+              "ja": "{失敗|しっぱい}を{部下|ぶか}のせいにするのは、{責任転嫁|せきにんてんか}にほかならない。",
+              "en": "Blaming your staff for a failure is nothing other than shifting the responsibility.",
+              "zhHant": "把失敗怪到部下頭上，無非就是推卸責任。"
+            },
+            {
+              "ja": "{語学|ごがく}の{力|ちから}は、{一朝一夕|いっちょういっせき}に{身|み}につくものではない。",
+              "en": "Language skills are not something you pick up overnight.",
+              "zhHant": "語言能力不是一朝一夕就能學會的。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-yojijukugo-13",
+          "ask": { "en": "Which one is written correctly?", "zhHant": "哪一個寫法正確？" },
+          "options": ["{興味津々|きょうみしんしん}", "{五里夢中|ごりむちゅう}", "{責任転化|せきにんてんか}", "{自我自賛|じがじさん}"],
+          "answer": 0,
+          "explain": {
+            "en": "{興味津々|きょうみしんしん} is right: interest welling up without end. The others should be {五里霧中|ごりむちゅう} (fog, not dream), {責任転嫁|せきにんてんか} (passing on, not changing) and {自画自賛|じがじさん} (your own painting, not the self).",
+            "zhHant": "「{興味津々|きょうみしんしん}」正確，意思是興趣源源不絕。其他的應該寫成「{五里霧中|ごりむちゅう}」（是霧，不是夢）、「{責任転嫁|せきにんてんか}」（是轉嫁，不是轉化）、「{自画自賛|じがじさん}」（是自己的畫，不是自我）。"
+          }
+        },
+        {
+          "id": "n1-q-yojijukugo-14",
+          "ja": "{取引先|とりひきさき}との{信頼|しんらい}{関係|かんけい}は、（　）には{築|きず}けない。",
+          "options": ["{一朝一夕|いっちょういっせき}", "{老若男女|ろうにゃくなんにょ}", "{大言壮語|たいげんそうご}", "{興味津々|きょうみしんしん}"],
+          "answer": 0,
+          "translation": {
+            "en": "Trust with business partners cannot be built overnight.",
+            "zhHant": "和客戶之間的信任關係，不是一朝一夕就能建立的。"
+          },
+          "explain": {
+            "en": "{一朝一夕|いっちょういっせき}には〜ない means something cannot be done in a short time, which suits building trust. {老若男女|ろうにゃくなんにょ} means people of every age, {大言壮語|たいげんそうご} is boasting, and {興味津々|きょうみしんしん} is being fascinated; none of them fits before には{築|きず}けない.",
+            "zhHant": "「{一朝一夕|いっちょういっせき}には〜ない」表示不是短時間就能做到，正適合用在建立信任上。「{老若男女|ろうにゃくなんにょ}」是男女老少，「{大言壮語|たいげんそうご}」是說大話，「{興味津々|きょうみしんしん}」是充滿興趣，都不能放在「には{築|きず}けない」前面。"
+          }
+        }
+      ]
+    }
+  ]
+}

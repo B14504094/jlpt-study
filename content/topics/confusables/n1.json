@@ -1,0 +1,638 @@
+{
+  "topic": "confusables",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "tsuikyuu-and-hoshou",
+      "title": { "en": "Three ways to pursue, three ways to guarantee", "zhHant": "三種「ついきゅう」與三種「ほしょう」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These two sets of three are among the most tested same-sound words at N1. In each set the first kanji is the same, so the second kanji decides the meaning. Look at what comes before を: a goal, a person's responsibility or the truth; a right, a product or a loss.",
+            "zhHant": "這兩組三個一組的詞，是 N1 最常考的同音詞之一。每組的第一個字都相同，所以由第二個字決定意思。請看「を」前面接的是什麼：目標、別人的責任，還是真相；權利、商品，還是損失。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{追求|ついきゅう}", { "en": "pursuing something you want: profit, happiness, an ideal", "zhHant": "追求（想得到的目標）" }, "{利益|りえき}を{追求|ついきゅう}する"],
+            ["{追及|ついきゅう}", { "en": "pressing someone about their responsibility or wrongdoing", "zhHant": "追問、追究（責任或過錯）" }, "{責任|せきにん}を{追及|ついきゅう}する"],
+            ["{追究|ついきゅう}", { "en": "investigating deeply to find the truth or the essence", "zhHant": "探究（真相、本質）" }, "{真理|しんり}を{追究|ついきゅう}する"],
+            ["{保障|ほしょう}", { "en": "protecting a right or a state from harm; security", "zhHant": "保障（權利、安全、生活）" }, "{安全|あんぜん}{保障|ほしょう}・{社会|しゃかい}{保障|ほしょう}"],
+            ["{保証|ほしょう}", { "en": "vouching for something; a guarantee or warranty", "zhHant": "保證、擔保" }, "{品質|ひんしつ}を{保証|ほしょう}する・{保証書|ほしょうしょ}"],
+            ["{補償|ほしょう}", { "en": "making up for a loss or damage; compensation", "zhHant": "補償、賠償" }, "{損害|そんがい}を{補償|ほしょう}する"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Rules of thumb: {求|きゅう} seeks what you want, {及|きゅう} reaches the person responsible, and {究|きゅう} digs to the bottom, as in {研究|けんきゅう}. {障|しょう} guards against obstacles, {証|しょう} is proof, and {償|しょう} makes amends, as in {償|つぐな}う. One trap for Chinese readers: Chinese pursues responsibility with the character of {追究|ついきゅう}, but Japanese uses {追及|ついきゅう} for responsibility. The three ほしょう words are used much as in Chinese; just write the Japanese form {証|しょう}.",
+            "zhHant": "記憶訣竅：「{求|きゅう}」是求取想要的東西，「{及|きゅう}」是追到負責的人身上，「{究|きゅう}」是像「{研究|けんきゅう}」一樣追根究柢。「{障|しょう}」是防止障礙、守護，「{証|しょう}」是證明，「{償|しょう}」是像「{償|つぐな}う」一樣彌補。對懂中文的人有一個陷阱：中文說『追究責任』，日語的責任卻要用「{追及|ついきゅう}」。三個「ほしょう」的用法則和中文的『保障』『保證』『補償』差不多，只是要寫日本字形「{証|しょう}」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{企業|きぎょう}は{利益|りえき}を{追求|ついきゅう}するだけでなく、{社会|しゃかい}への{責任|せきにん}も{果|は}たすべきだ。",
+              "en": "Companies should not only pursue profit but also meet their responsibilities to society.",
+              "zhHant": "企業不應只追求利潤，也應善盡社會責任。"
+            },
+            {
+              "ja": "{野党|やとう}は{国会|こっかい}で{大臣|だいじん}の{責任|せきにん}を{厳|きび}しく{追及|ついきゅう}した。",
+              "en": "The opposition grilled the minister in the Diet over his responsibility.",
+              "zhHant": "在野黨在國會上嚴厲追究部長的責任。"
+            },
+            {
+              "ja": "{人間|にんげん}とは{何|なに}かという{問|と}いを{追究|ついきゅう}するのが{哲学|てつがく}だ。",
+              "en": "Philosophy is the pursuit of the question of what it means to be human.",
+              "zhHant": "探究『人是什麼』這個問題，就是哲學。"
+            },
+            {
+              "ja": "{憲法|けんぽう}は{言論|げんろん}の{自由|じゆう}を{保障|ほしょう}している。",
+              "en": "The constitution guarantees freedom of speech.",
+              "zhHant": "憲法保障言論自由。"
+            },
+            {
+              "ja": "この{製品|せいひん}は、{購入|こうにゅう}から3{年間|ねんかん}{無料|むりょう}で{修理|しゅうり}することを{保証|ほしょう}します。",
+              "en": "We guarantee free repairs on this product for three years from purchase.",
+              "zhHant": "本產品自購買起三年內保證免費維修。"
+            },
+            {
+              "ja": "{工事|こうじ}で{営業|えいぎょう}できなかった{分|ぶん}は、{市|し}が{店|みせ}に{補償|ほしょう}することになった。",
+              "en": "The city has agreed to compensate the shop for the business it lost during the construction work.",
+              "zhHant": "因施工而無法營業的損失，決定由市政府補償給店家。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-01",
+          "ja": "{記者|きしゃ}たちは{会見|かいけん}で、{社長|しゃちょう}の{経営|けいえい}{責任|せきにん}を{次々|つぎつぎ}と（　）した。",
+          "options": ["{追及|ついきゅう}", "{追求|ついきゅう}", "{追究|ついきゅう}"],
+          "answer": 0,
+          "translation": {
+            "en": "At the press conference, one reporter after another pressed the president on his responsibility as head of the company.",
+            "zhHant": "記者們在記者會上接二連三地追問社長的經營責任。"
+          },
+          "explain": {
+            "en": "Pressing a person about their responsibility is {責任|せきにん}を{追及|ついきゅう}する. {追求|ついきゅう} is pursuing something you want, such as profit, and {追究|ついきゅう} is investigating the truth; Chinese uses the character of {追究|ついきゅう} here, but Japanese does not.",
+            "zhHant": "追問某人的責任是「{責任|せきにん}を{追及|ついきゅう}する」。「{追求|ついきゅう}」是追求利潤等想要的東西，「{追究|ついきゅう}」是探究真相；中文在這裡用『追究』，但日語不用「{追究|ついきゅう}」。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-02",
+          "ja": "{目先|めさき}の{利益|りえき}ばかりを（　）すると、{客|きゃく}の{信頼|しんらい}を{失|うしな}いかねない。",
+          "options": ["{追求|ついきゅう}", "{追及|ついきゅう}", "{追究|ついきゅう}"],
+          "answer": 0,
+          "translation": {
+            "en": "If you chase nothing but short-term profit, you may well lose your customers' trust.",
+            "zhHant": "如果只追求眼前的利益，很可能會失去顧客的信任。"
+          },
+          "explain": {
+            "en": "Profit is something you want to get, so you {追求|ついきゅう}する it. {追及|ついきゅう} presses a person about blame, and {追究|ついきゅう} digs for the truth; neither works with {利益|りえき}.",
+            "zhHant": "利益是想得到的東西，所以用「{追求|ついきゅう}する」。「{追及|ついきゅう}」是追問別人的責任，「{追究|ついきゅう}」是探究真相，都不能和「{利益|りえき}」搭配。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-03",
+          "ja": "{工事|こうじ}の{騒音|そうおん}で{被害|ひがい}を{受|う}けた{住民|じゅうみん}に、{会社|かいしゃ}は{損害|そんがい}を（　）した。",
+          "options": ["{補償|ほしょう}", "{保障|ほしょう}", "{保証|ほしょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "The company compensated the residents who had suffered from the construction noise.",
+            "zhHant": "公司對因施工噪音而受害的居民賠償了損失。"
+          },
+          "explain": {
+            "en": "Making up for damage already done is {補償|ほしょう}: {損害|そんがい}を{補償|ほしょう}する. {保障|ほしょう} protects rights or safety in advance, and {保証|ほしょう} vouches for quality or a person; neither pays for a loss.",
+            "zhHant": "彌補已經造成的損害是「{補償|ほしょう}」：「{損害|そんがい}を{補償|ほしょう}する」。「{保障|ほしょう}」是事先守護權利或安全，「{保証|ほしょう}」是擔保品質或人，都不是賠償損失。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rules-and-objections",
+      "title": { "en": "Rules, revisions and objections", "zhHant": "規定、修訂與異議" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Contracts, company documents and news about laws use the pairs below. They share a reading and look alike, but each word has its own clear territory.",
+            "zhHant": "合約、公司文件和法律相關新聞常用到下面這幾組詞。它們讀音相同、長得也像，但各有明確的使用範圍。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{規定|きてい}", { "en": "a provision, a rule laid down; to stipulate", "zhHant": "規定（個別條文；也可當動詞）" }, "{法律|ほうりつ}の{規定|きてい}により"],
+            ["{規程|きてい}", { "en": "a whole set of internal rules of an organisation", "zhHant": "（機關或公司內部的）整套規章、辦法" }, "{旅費|りょひ}{規程|きてい}"],
+            ["{改定|かいてい}", { "en": "revising a fixed figure or rule: prices, fares, a system", "zhHant": "調整、修改（價格、費用、制度）" }, "{運賃|うんちん}の{改定|かいてい}"],
+            ["{改訂|かいてい}", { "en": "revising the content of a book or text", "zhHant": "修訂（書籍、文件的內容）" }, "{改訂版|かいていばん}"],
+            ["{意義|いぎ}", { "en": "significance, value", "zhHant": "意義、價值" }, "{意義|いぎ}のある{活動|かつどう}"],
+            ["{異議|いぎ}", { "en": "an objection", "zhHant": "異議、反對意見" }, "{異議|いぎ}を{唱|とな}える"],
+            ["{異義|いぎ}", { "en": "a different meaning (almost only in {同音異義語|どうおんいぎご})", "zhHant": "不同的意思（幾乎只用在「{同音異義語|どうおんいぎご}」）" }, "{同音異義語|どうおんいぎご}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{規定|きてい} is one provision and can be a verb ({規定|きてい}する); {規程|きてい} is the name of a whole document and never takes する. {訂|てい} corrects a text, as in {訂正|ていせい}, so books are {改訂|かいてい}; {定|てい} sets something, as in {定|さだ}める, so prices and rules are {改定|かいてい}. {意義|いぎ} and {異議|いぎ} mean the same as in Chinese, and {同音異義語|どうおんいぎご} is exactly what this page is about.",
+            "zhHant": "「{規定|きてい}」指個別條文，也可以當動詞（「{規定|きてい}する」）；「{規程|きてい}」是整套規章的名稱，不能接「する」。「{訂|てい}」是像「{訂正|ていせい}」那樣修正文字，所以書用「{改訂|かいてい}」；「{定|てい}」是像「{定|さだ}める」那樣訂定，所以價格和規則用「{改定|かいてい}」。「{意義|いぎ}」和「{異議|いぎ}」的意思和中文一樣；而「{同音異義語|どうおんいぎご}」正是這一頁的主題。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{契約書|けいやくしょ}の{規定|きてい}により、{解約|かいやく}は1か{月前|げつまえ}までに{申|もう}し{出|で}る{必要|ひつよう}がある。",
+              "en": "Under the terms of the contract, notice of cancellation must be given at least a month in advance.",
+              "zhHant": "依照合約規定，解約必須在一個月前提出。"
+            },
+            {
+              "ja": "{出張|しゅっちょう}の{日当|にっとう}は、{社内|しゃない}の{旅費|りょひ}{規程|きてい}で{決|き}められている。",
+              "en": "The daily allowance for business trips is set out in the company's travel expense regulations.",
+              "zhHant": "出差的每日津貼，由公司內部的差旅費辦法規定。"
+            },
+            {
+              "ja": "4{月|がつ}から{電気|でんき}{料金|りょうきん}が{改定|かいてい}される。",
+              "en": "Electricity rates will be revised from April.",
+              "zhHant": "電費將從四月起調整。"
+            },
+            {
+              "ja": "{辞書|じしょ}の{改訂版|かいていばん}には、{新|あたら}しい{言葉|ことば}が{数多|かずおお}く{加|くわ}えられた。",
+              "en": "A great many new words have been added to the revised edition of the dictionary.",
+              "zhHant": "辭典的修訂版加入了許多新詞。"
+            },
+            {
+              "ja": "{会議|かいぎ}で{一人|ひとり}だけ{異議|いぎ}を{唱|とな}えたが、{案|あん}はそのまま{可決|かけつ}された。",
+              "en": "Only one person raised an objection at the meeting, and the proposal was passed unchanged.",
+              "zhHant": "會議上只有一個人提出異議，提案還是照原案通過了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-04",
+          "ja": "{教科書|きょうかしょ}の{内容|ないよう}が{古|ふる}くなったので、（　）{版|ばん}を{出|だ}すことになった。",
+          "options": ["{改訂|かいてい}", "{改定|かいてい}"],
+          "answer": 0,
+          "translation": {
+            "en": "The content of the textbook had become out of date, so it was decided to publish a revised edition.",
+            "zhHant": "教科書的內容已經過時，所以決定出版修訂版。"
+          },
+          "explain": {
+            "en": "Revising the text of a book is {改訂|かいてい}, and a revised edition is an {改訂版|かいていばん}. {改定|かいてい} is for prices, fares and rules, which are set rather than written.",
+            "zhHant": "修訂書的內容是「{改訂|かいてい}」，修訂版是「{改訂版|かいていばん}」。「{改定|かいてい}」用在價格、費用和規則這類『訂定』出來的東西，不是文字內容。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-05",
+          "ja": "この{案|あん}に（　）のある{方|かた}は、{挙手|きょしゅ}をお{願|ねが}いします。",
+          "options": ["{異議|いぎ}", "{意義|いぎ}", "{異義|いぎ}"],
+          "answer": 0,
+          "translation": {
+            "en": "Would anyone who objects to this proposal please raise their hand?",
+            "zhHant": "對這個提案有異議的人，請舉手。"
+          },
+          "explain": {
+            "en": "Someone who disagrees with a proposal has an objection, {異議|いぎ}. {意義|いぎ} is significance, which a person does not \"have\" about a proposal, and {異義|いぎ} (a different meaning) is used almost only in {同音異義語|どうおんいぎご}.",
+            "zhHant": "不贊成提案就是有「{異議|いぎ}」。「{意義|いぎ}」是意義、價值，不能說人對提案『有意義』；「{異義|いぎ}」（不同的意思）幾乎只用在「{同音異義語|どうおんいぎご}」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "systems-and-readiness",
+      "title": { "en": "Systems and readiness, controlling and collecting", "zhHant": "體制與態勢、收拾與收集" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Each set below has one common word and a rarer partner that N1 likes to test. First ask what the word is about: an organisation, a situation or a body; a mess or a collection; a person or a price; extra information or a target.",
+            "zhHant": "下面每一組都有一個常用詞，搭配一個 N1 愛考、較少見的同音詞。請先想想這個詞講的是什麼：組織、狀況還是身體？收拾殘局還是收集東西？人還是價格？補充說明還是捕捉目標？"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{体制|たいせい}", { "en": "a lasting system or structure of an organisation or society", "zhHant": "體制、組織架構" }, "{管理|かんり}{体制|たいせい}を{見直|みなお}す"],
+            ["{態勢|たいせい}", { "en": "readiness to deal with a particular situation", "zhHant": "（因應某狀況的）準備狀態" }, "{受|う}け{入|い}れ{態勢|たいせい}を{整|ととの}える"],
+            ["{体勢|たいせい}", { "en": "the position or balance of the body", "zhHant": "身體的姿勢、平衡" }, "{体勢|たいせい}を{崩|くず}す"],
+            ["{収拾|しゅうしゅう}", { "en": "bringing a confused situation under control", "zhHant": "控制、平息（混亂的局面）" }, "{事態|じたい}を{収拾|しゅうしゅう}する"],
+            ["{収集|しゅうしゅう}", { "en": "collecting information, items or rubbish", "zhHant": "收集、蒐集" }, "{情報|じょうほう}{収集|しゅうしゅう}"],
+            ["{適性|てきせい}", { "en": "aptitude: how well a person suits something", "zhHant": "適性、資質" }, "{適性|てきせい}{検査|けんさ}"],
+            ["{適正|てきせい}", { "en": "appropriate, proper (an amount, a price, a procedure)", "zhHant": "適當、合理" }, "{適正|てきせい}な{価格|かかく}"],
+            ["{補足|ほそく}", { "en": "adding something to fill a gap; a supplement", "zhHant": "補充" }, "{補足|ほそく}{説明|せつめい}"],
+            ["{捕捉|ほそく}", { "en": "catching or detecting a target", "zhHant": "捕捉、偵測到" }, "レーダーで{捕捉|ほそく}する"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{体制|たいせい} is the lasting structure, {態勢|たいせい} the readiness for one event, {体勢|たいせい} the body. {収拾|しゅうしゅう} never means tidying a room, as the Chinese word can; Japanese uses it for getting a situation under control, often in {収拾|しゅうしゅう}がつかない (out of control). {性|せい} is a person's nature, {正|せい} is correctness. {捕|ほ} is the kanji of {捕|と}らえる, to catch.",
+            "zhHant": "「{体制|たいせい}」是長期的結構，「{態勢|たいせい}」是為了某件事所做的準備，「{体勢|たいせい}」是身體的姿勢。「{収拾|しゅうしゅう}」不像中文的『收拾』可以指整理房間；日語只用在控制局面，常見「{収拾|しゅうしゅう}がつかない」（一發不可收拾）。「{性|せい}」是人的特質，「{正|せい}」是正確、適當。「{捕|ほ}」就是「{捕|と}らえる」（抓住）的「{捕|ほ}」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{大会|たいかい}に{向|む}けて、{市|し}は{観光客|かんこうきゃく}の{受|う}け{入|い}れ{態勢|たいせい}を{整|ととの}えている。",
+              "en": "Ahead of the tournament, the city is getting ready to receive tourists.",
+              "zhHant": "為了迎接大賽，市政府正在做好接待觀光客的準備。"
+            },
+            {
+              "ja": "{相手|あいて}に{押|お}されて{体勢|たいせい}を{崩|くず}し、{転|ころ}んでしまった。",
+              "en": "My opponent pushed me, I lost my balance and fell over.",
+              "zhHant": "被對手一推，身體失去平衡，跌倒了。"
+            },
+            {
+              "ja": "{議論|ぎろん}が{白熱|はくねつ}して{収拾|しゅうしゅう}がつかなくなり、{会議|かいぎ}は{中断|ちゅうだん}された。",
+              "en": "The argument got so heated that it went out of control, and the meeting was suspended.",
+              "zhHant": "討論越來越激烈，一發不可收拾，會議只好中斷。"
+            },
+            {
+              "ja": "{不当|ふとう}に{高|たか}い{料金|りょうきん}ではなく、{適正|てきせい}な{価格|かかく}で{販売|はんばい}すべきだ。",
+              "en": "They should sell at a fair price, not an unreasonably high one.",
+              "zhHant": "不應收取不合理的高價，而應以合理的價格販售。"
+            },
+            {
+              "ja": "{先|さき}ほどの{説明|せつめい}について、{少|すこ}し{補足|ほそく}させていただきます。",
+              "en": "Allow me to add a little to the explanation I gave earlier.",
+              "zhHant": "關於剛才的說明，請容我稍作補充。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-06",
+          "ja": "{凍|こお}った{道|みち}で{足|あし}が{滑|すべ}り、（　）を{崩|くず}して{転|ころ}んだ。",
+          "options": ["{体勢|たいせい}", "{体制|たいせい}", "{態勢|たいせい}"],
+          "answer": 0,
+          "translation": {
+            "en": "My foot slipped on the icy road, I lost my balance and fell.",
+            "zhHant": "在結冰的路上腳一滑，失去平衡跌倒了。"
+          },
+          "explain": {
+            "en": "Losing your balance is about the body, so it is {体勢|たいせい}を{崩|くず}す. {体制|たいせい} is the structure of an organisation or society, and {態勢|たいせい} is readiness for an event; neither falls over on ice.",
+            "zhHant": "失去平衡講的是身體，所以是「{体勢|たいせい}を{崩|くず}す」。「{体制|たいせい}」是組織或社會的結構，「{態勢|たいせい}」是因應某件事的準備，都不會在冰上滑倒。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-07",
+          "ja": "SNSで{批判|ひはん}が{次々|つぎつぎ}に{広|ひろ}がり、{会社|かいしゃ}は{事態|じたい}の（　）に{追|お}われた。",
+          "options": ["{収拾|しゅうしゅう}", "{収集|しゅうしゅう}"],
+          "answer": 0,
+          "translation": {
+            "en": "Criticism spread rapidly on social media, and the company was kept busy trying to get the situation under control.",
+            "zhHant": "批評在社群網站上接連擴散，公司忙著平息事態。"
+          },
+          "explain": {
+            "en": "Getting a confused situation under control is {事態|じたい}の{収拾|しゅうしゅう}. {収集|しゅうしゅう} is collecting things such as information or stamps; you do not collect a situation.",
+            "zhHant": "控制混亂的局面是「{事態|じたい}の{収拾|しゅうしゅう}」。「{収集|しゅうしゅう}」是收集資訊或郵票之類的東西，局面是不能『收集』的。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-08",
+          "ja": "{税金|ぜいきん}が（　）に{使|つか}われているかどうか、{市民|しみん}も{関心|かんしん}を{持|も}つべきだ。",
+          "options": ["{適正|てきせい}", "{適性|てきせい}"],
+          "answer": 0,
+          "translation": {
+            "en": "Citizens too should take an interest in whether their taxes are being spent properly.",
+            "zhHant": "稅金是否被適當地使用，市民也應該關心。"
+          },
+          "explain": {
+            "en": "Spending money in a proper, correct way is {適正|てきせい}に{使|つか}う. {適性|てきせい} is a person's aptitude, as in {適性|てきせい}{検査|けんさ}, and does not describe how money is used.",
+            "zhHant": "正確、適當地使用金錢是「{適正|てきせい}に{使|つか}う」。「{適性|てきせい}」是人的資質，例如「{適性|てきせい}{検査|けんさ}」，不能形容錢的用法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "money-building-outcomes",
+      "title": { "en": "Money, construction and what is bound to happen", "zhHant": "金錢、工程與必然發生的事" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These pairs come up in news about money, public works and politics. {徴収|ちょうしゅう} and {聴取|ちょうしゅ} are not quite homophones, and {着工|ちゃっこう} and {竣工|しゅんこう} are opposites, but all of them are easy to mix up when you read fast.",
+            "zhHant": "這幾組常出現在金錢、公共工程和政治新聞裡。「{徴収|ちょうしゅう}」和「{聴取|ちょうしゅ}」的讀音並不完全相同，「{着工|ちゃっこう}」和「{竣工|しゅんこう}」則是反義詞，但讀得快的時候都很容易搞混。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{精算|せいさん}", { "en": "working out the exact amount and paying the difference", "zhHant": "（精確計算後）結算、補差額" }, "{交通費|こうつうひ}を{精算|せいさん}する"],
+            ["{清算|せいさん}", { "en": "settling and closing: debts, a relationship, the past; winding up a company", "zhHant": "清償、了結；（公司）清算" }, "{借金|しゃっきん}を{清算|せいさん}する"],
+            ["{徴収|ちょうしゅう}", { "en": "collecting money such as taxes or fees from people", "zhHant": "徵收（稅金、費用）" }, "{会費|かいひ}を{徴収|ちょうしゅう}する"],
+            ["{聴取|ちょうしゅ}", { "en": "officially hearing what someone has to say", "zhHant": "聽取（陳述、意見）" }, "{事情|じじょう}{聴取|ちょうしゅ}"],
+            ["{着工|ちゃっこう}", { "en": "starting construction", "zhHant": "動工、開工" }, "{来春|らいしゅん}{着工|ちゃっこう}の{予定|よてい}"],
+            ["{竣工|しゅんこう}", { "en": "completing construction", "zhHant": "竣工、完工" }, "{竣工式|しゅんこうしき}"],
+            ["{必至|ひっし}", { "en": "certain to happen, unavoidable", "zhHant": "勢必發生、無法避免" }, "{値上|ねあ}げは{必至|ひっし}だ"],
+            ["{必死|ひっし}", { "en": "desperate, with all your might", "zhHant": "拚命" }, "{必死|ひっし}に{走|はし}る"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{精|せい} is precise: you {精算|せいさん} an extra fare at the machine by the ticket gates. {清|せい} is clean: you {清算|せいさん} when you wipe the slate clean. {徴|ちょう} demands payment, {聴|ちょう} listens. {必至|ひっし} names an outcome and usually ends in だ; {必死|ひっし} describes effort and takes に or の. Chinese readers know the {必至|ひっし} idea from the four-character phrase meaning \"the trend makes it inevitable\".",
+            "zhHant": "「{精|せい}」是精確：在剪票口旁的機器補車資差額叫「{精算|せいさん}」。「{清|せい}」是清除：把過去一筆勾銷叫「{清算|せいさん}」。「{徴|ちょう}」是要求繳納，「{聴|ちょう}」是聽。「{必至|ひっし}」是表示結果的名詞，通常接「だ」；「{必死|ひっし}」形容努力的樣子，接「に」或「の」。懂中文的人可以聯想『勢所必至』的『必至』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{乗|の}り{越|こ}した{分|ぶん}の{運賃|うんちん}は、{改札|かいさつ}の{横|よこ}の{精算機|せいさんき}で{精算|せいさん}してください。",
+              "en": "If you have gone past your station, please pay the extra fare at the fare adjustment machine beside the ticket gates.",
+              "zhHant": "坐過站的車資，請在剪票口旁的補票機補足差額。"
+            },
+            {
+              "ja": "{彼|かれ}は{家|いえ}を{売|う}って{借金|しゃっきん}を{清算|せいさん}した。",
+              "en": "He sold his house and cleared all his debts.",
+              "zhHant": "他賣掉房子，還清了所有債務。"
+            },
+            {
+              "ja": "{警察|けいさつ}は{目撃者|もくげきしゃ}から{事情|じじょう}を{聴取|ちょうしゅ}している。",
+              "en": "The police are hearing from witnesses about what happened.",
+              "zhHant": "警方正在向目擊者了解案情。"
+            },
+            {
+              "ja": "{新|あたら}しい{図書館|としょかん}は{来年|らいねん}{着工|ちゃっこう}し、2{年後|ねんご}に{竣工|しゅんこう}する{予定|よてい}だ。",
+              "en": "Work on the new library will begin next year, and it is due to be completed two years later.",
+              "zhHant": "新圖書館預計明年動工，兩年後完工。"
+            },
+            {
+              "ja": "{原料|げんりょう}の{価格|かかく}がこれだけ{上|あ}がれば、{商品|しょうひん}の{値上|ねあ}げは{必至|ひっし}だ。",
+              "en": "With raw material prices up this much, a rise in product prices is inevitable.",
+              "zhHant": "原料價格漲了這麼多，商品勢必要漲價。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-09",
+          "ja": "{離婚|りこん}をきっかけに、{彼女|かのじょ}は{過去|かこ}を（　）して{新|あたら}しい{人生|じんせい}を{歩|ある}み{始|はじ}めた。",
+          "options": ["{清算|せいさん}", "{精算|せいさん}"],
+          "answer": 0,
+          "translation": {
+            "en": "Her divorce prompted her to put the past behind her and start a new life.",
+            "zhHant": "以離婚為契機，她和過去做了了斷，開始走上新的人生。"
+          },
+          "explain": {
+            "en": "Closing the account on your past is {過去|かこ}を{清算|せいさん}する, from {清|せい}, clean. {精算|せいさん} is working out an exact amount of money, such as a fare or expenses, and cannot be used for the past.",
+            "zhHant": "和過去一筆勾銷是「{過去|かこ}を{清算|せいさん}する」，來自『清除』的「{清|せい}」。「{精算|せいさん}」是精確計算車資或費用等金額，不能用在過去。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-10",
+          "ja": "{与党|よとう}が{選挙|せんきょ}で{過半数|かはんすう}を{割|わ}れば、{政権|せいけん}{交代|こうたい}は（　）だ。",
+          "options": ["{必至|ひっし}", "{必死|ひっし}"],
+          "answer": 0,
+          "translation": {
+            "en": "If the ruling party falls short of a majority in the election, a change of government is inevitable.",
+            "zhHant": "如果執政黨在選舉中席次未過半，政黨輪替勢必發生。"
+          },
+          "explain": {
+            "en": "A result that is bound to happen is {必至|ひっし}だ. {必死|ひっし} describes desperate effort (〜に{必死|ひっし}だ, {必死|ひっし}に〜する), and a change of government is not making an effort.",
+            "zhHant": "必然會發生的結果是「{必至|ひっし}だ」。「{必死|ひっし}」形容拚命的樣子（「〜に{必死|ひっし}だ」「{必死|ひっし}に〜する」），而政黨輪替不是在拚命。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kaihou-fushin-shikou",
+      "title": { "en": "Sets read かいほう, ふしん, しこう and へんざい", "zhHant": "讀作「かいほう」「ふしん」「しこう」「へんざい」的詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Each set below shares a reading. The kanji usually tell you the meaning, but some of these words do not mean what the same characters mean in Chinese.",
+            "zhHant": "下面每一組讀音都相同。通常看漢字就能猜出意思，但其中有些詞和中文同樣的字意思並不一樣。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{開放|かいほう}", { "en": "opening a door, a place or a market to people", "zhHant": "開放" }, "{校庭|こうてい}を{開放|かいほう}する"],
+            ["{解放|かいほう}", { "en": "setting free, releasing from restraint", "zhHant": "解放、釋放" }, "{人質|ひとじち}を{解放|かいほう}する"],
+            ["{介抱|かいほう}", { "en": "looking after someone who is ill, injured or drunk", "zhHant": "照顧（病人、傷者或喝醉的人）" }, "{酔|よ}った{友人|ゆうじん}を{介抱|かいほう}する"],
+            ["{不審|ふしん}", { "en": "suspicious; doubtful", "zhHant": "可疑" }, "{不審|ふしん}な{人物|じんぶつ}"],
+            ["{不振|ふしん}", { "en": "a slump, poor results", "zhHant": "不振、低迷" }, "{業績|ぎょうせき}{不振|ふしん}・{食欲|しょくよく}{不振|ふしん}"],
+            ["{不信|ふしん}", { "en": "distrust", "zhHant": "不信任" }, "{政治|せいじ}{不信|ふしん}・{不信感|ふしんかん}"],
+            ["{志向|しこう}", { "en": "a leaning toward something; a preference or trend", "zhHant": "（對某方向的）偏好、取向" }, "{健康|けんこう}{志向|しこう}・{上昇|じょうしょう}{志向|しこう}"],
+            ["{嗜好|しこう}", { "en": "personal taste, especially in food and drink", "zhHant": "嗜好、口味" }, "{嗜好品|しこうひん}"],
+            ["{偏在|へんざい}", { "en": "being unevenly spread, concentrated in some places", "zhHant": "分布不均、偏集於某處" }, "{富|とみ}の{偏在|へんざい}"],
+            ["{遍在|へんざい}", { "en": "being everywhere, omnipresent", "zhHant": "無所不在、普遍存在" }, "{世界中|せかいじゅう}に{遍在|へんざい}する"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Chinese readers should watch {介抱|かいほう}, which Chinese does not have, and {不審|ふしん}, which in Japanese means \"suspicious\". {志向|しこう} is a trap too: in Chinese the same characters are a person's ambition, but Japanese 〜{志向|しこう} says what people lean toward, as in {健康|けんこう}{志向|しこう} (health-conscious). A third しこう, {指向|しこう}, is technical: {指向性|しこうせい}マイク is a directional microphone. {偏|へん} is one-sided, while {遍|へん} is everywhere, as in {普遍|ふへん}.",
+            "zhHant": "懂中文的人要注意：中文沒有「{介抱|かいほう}」這個詞，而「{不審|ふしん}」在日語裡是『可疑』。「{志向|しこう}」也是陷阱：中文的『志向』是一個人的抱負，日語的「〜{志向|しこう}」則表示人們偏好的方向，例如「{健康|けんこう}{志向|しこう}」（注重健康）。還有第三個「しこう」：「{指向|しこう}」是技術用語，「{指向性|しこうせい}マイク」就是指向性麥克風。「{偏|へん}」是偏向一邊，「{遍|へん}」則像「{普遍|ふへん}」一樣遍及各處。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{夏休|なつやす}みの{間|あいだ}、{小学校|しょうがっこう}のプールが{地域|ちいき}の{子供|こども}たちに{開放|かいほう}される。",
+              "en": "During the summer holidays, the primary school pool is opened to local children.",
+              "zhHant": "暑假期間，小學的游泳池會開放給社區的孩子們使用。"
+            },
+            {
+              "ja": "{試験|しけん}が{終|お}わって、やっと{勉強|べんきょう}から{解放|かいほう}された。",
+              "en": "The exams are over, and I'm finally free from studying.",
+              "zhHant": "考試結束，終於從讀書中解脫了。"
+            },
+            {
+              "ja": "{駅|えき}で{気分|きぶん}が{悪|わる}くなった{女性|じょせい}を、{通|とお}りがかりの{人|ひと}が{介抱|かいほう}した。",
+              "en": "A passer-by looked after a woman who had been taken ill at the station.",
+              "zhHant": "一位在車站身體不適的女子，由路過的人照顧了她。"
+            },
+            {
+              "ja": "{主力|しゅりょく}{商品|しょうひん}の{販売|はんばい}{不振|ふしん}で、{会社|かいしゃ}は{赤字|あかじ}に{転落|てんらく}した。",
+              "en": "Poor sales of its main product pushed the company into the red.",
+              "zhHant": "主力商品銷售不振，公司因此轉為虧損。"
+            },
+            {
+              "ja": "{健康|けんこう}{志向|しこう}の{高|たか}まりで、{砂糖|さとう}を{使|つか}わない{商品|しょうひん}が{増|ふ}えている。",
+              "en": "As people grow more health-conscious, more and more products are made without sugar.",
+              "zhHant": "隨著注重健康的風氣興起，不使用砂糖的商品越來越多。"
+            },
+            {
+              "ja": "{医師|いし}が{都市部|としぶ}に{偏在|へんざい}し、{地方|ちほう}では{医師|いし}{不足|ぶそく}が{深刻|しんこく}だ。",
+              "en": "Doctors are concentrated in the cities, and the shortage of doctors in rural areas is serious.",
+              "zhHant": "醫師集中在都市地區，鄉下的醫師短缺問題很嚴重。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-11",
+          "ja": "{長|なが}い{打撃|だげき}（　）に{苦|くる}しんでいた{選手|せんしゅ}が、{久|ひさ}しぶりにホームランを{打|う}った。",
+          "options": ["{不振|ふしん}", "{不審|ふしん}", "{不信|ふしん}"],
+          "answer": 0,
+          "translation": {
+            "en": "The player, who had been struggling through a long batting slump, hit his first home run in ages.",
+            "zhHant": "長期打擊低迷的選手，久違地擊出了全壘打。"
+          },
+          "explain": {
+            "en": "A long run of poor results is a {不振|ふしん}: {打撃|だげき}{不振|ふしん}, {業績|ぎょうせき}{不振|ふしん}. {不審|ふしん} means suspicious and {不信|ふしん} means distrust; neither describes a batter who cannot hit.",
+            "zhHant": "長期表現不佳是「{不振|ふしん}」：「{打撃|だげき}{不振|ふしん}」「{業績|ぎょうせき}{不振|ふしん}」。「{不審|ふしん}」是可疑，「{不信|ふしん}」是不信任，都不能形容打不出安打的打者。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-12",
+          "ja": "{彼|かれ}は{上昇|じょうしょう}（　）が{強|つよ}く、いつも{出世|しゅっせ}のことばかり{考|かんが}えている。",
+          "options": ["{志向|しこう}", "{嗜好|しこう}", "{指向|しこう}"],
+          "answer": 0,
+          "translation": {
+            "en": "He is very ambitious and thinks of nothing but getting ahead.",
+            "zhHant": "他一心想往上爬，腦子裡總是只想著升官。"
+          },
+          "explain": {
+            "en": "Leaning strongly toward success and promotion is {上昇|じょうしょう}{志向|しこう}, a fixed phrase. {嗜好|しこう} is a taste in food or drink, and {指向|しこう} is a technical word for pointing in a direction, as in {指向性|しこうせい}マイク.",
+            "zhHant": "強烈想要往上爬、追求升遷，是固定說法「{上昇|じょうしょう}{志向|しこう}」。「{嗜好|しこう}」是飲食上的喜好，「{指向|しこう}」是表示指向某方向的技術用語，例如「{指向性|しこうせい}マイク」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manner-will-making",
+      "title": {
+        "en": "{慎重|しんちょう} and {丁重|ていちょう}, {意志|いし} and {意思|いし}, {制作|せいさく} and {製作|せいさく}",
+        "zhHant": "「{慎重|しんちょう}」與「{丁重|ていちょう}」、「{意志|いし}」與「{意思|いし}」、「{制作|せいさく}」與「{製作|せいさく}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The last three pairs are about manner, will and making. The first pair does not share a sound, but it shares a kanji and a feeling of care; the other two are true homophones that formal writing keeps apart.",
+            "zhHant": "最後三組和態度、意志與製作有關。第一組讀音不同，但有一個字相同，也都帶有『用心』的感覺；後兩組則是正式文章會嚴格區分的同音詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{慎重|しんちょう}", { "en": "careful, cautious, avoiding risk", "zhHant": "慎重、謹慎" }, "{慎重|しんちょう}に{検討|けんとう}する"],
+            ["{丁重|ていちょう}", { "en": "polite and courteous in how you treat people", "zhHant": "恭敬有禮、周到" }, "{丁重|ていちょう}にお{断|ことわ}りする"],
+            ["{意志|いし}", { "en": "will, determination", "zhHant": "意志" }, "{意志|いし}が{強|つよ}い"],
+            ["{意思|いし}", { "en": "intention, what someone wants (often in legal or official use)", "zhHant": "意願、意向" }, "{本人|ほんにん}の{意思|いし}・{意思|いし}{表示|ひょうじ}"],
+            ["{制作|せいさく}", { "en": "creating artistic or creative works: art, TV programmes, websites", "zhHant": "（藝術或創意作品的）創作、製作" }, "{番組|ばんぐみ}を{制作|せいさく}する"],
+            ["{製作|せいさく}", { "en": "making practical things: machines, parts, furniture", "zhHant": "（機器、零件、家具等實用物品的）製造" }, "{部品|ぶひん}を{製作|せいさく}する"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{慎重|しんちょう} is about avoiding mistakes; {丁重|ていちょう} is about treating the other person well. Chinese has a word written with a different first character that often means \"solemn, formal\", so do not read {丁重|ていちょう} that way. The biggest trap is {意思|いし}: in Chinese these characters mean \"meaning\", but in Japanese they mean intention, as in {意思|いし}{疎通|そつう} (understanding each other). For films both {制作|せいさく} and {製作|せいさく} are seen, so the exam tests clear cases.",
+            "zhHant": "「{慎重|しんちょう}」是為了避免出錯而小心；「{丁重|ていちょう}」是待人恭敬周到。中文的『鄭重』常帶有『嚴肅、正式』的意思，日語的「{丁重|ていちょう}」則是『有禮貌』。最大的陷阱是「{意思|いし}」：中文的『意思』是『含義』，日語卻是『意願』，例如「{意思|いし}{疎通|そつう}」（彼此溝通、相互理解）。電影兩種寫法都看得到，所以考試只會考區分明確的情況。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{重要|じゅうよう}な{問題|もんだい}なので、{結論|けつろん}を{出|だ}す{前|まえ}に{慎重|しんちょう}に{検討|けんとう}したい。",
+              "en": "It's an important matter, so I'd like to consider it carefully before reaching a conclusion.",
+              "zhHant": "這是重要的問題，所以在下結論之前想慎重地研究一下。"
+            },
+            {
+              "ja": "{先方|せんぽう}からの{依頼|いらい}を、{丁重|ていちょう}にお{断|ことわ}りした。",
+              "en": "We politely declined the other company's request.",
+              "zhHant": "我們有禮貌地婉拒了對方的委託。"
+            },
+            {
+              "ja": "{彼女|かのじょ}は{強|つよ}い{意志|いし}で{病気|びょうき}を{乗|の}り{越|こ}えた。",
+              "en": "She overcame her illness through sheer willpower.",
+              "zhHant": "她憑著堅強的意志戰勝了病魔。"
+            },
+            {
+              "ja": "{治療|ちりょう}の{方針|ほうしん}は、{患者|かんじゃ}{本人|ほんにん}の{意思|いし}を{尊重|そんちょう}して{決|き}める。",
+              "en": "The course of treatment is decided with respect for the patient's own wishes.",
+              "zhHant": "治療方針是尊重患者本人的意願來決定的。"
+            },
+            {
+              "ja": "この{会社|かいしゃ}は{子供|こども}{向|む}けのテレビ{番組|ばんぐみ}を{制作|せいさく}している。",
+              "en": "This company makes television programmes for children.",
+              "zhHant": "這家公司製作兒童電視節目。"
+            },
+            {
+              "ja": "{工場|こうじょう}では、{注文|ちゅうもん}に{応|おう}じて{機械|きかい}の{部品|ぶひん}を{製作|せいさく}している。",
+              "en": "The factory makes machine parts to order.",
+              "zhHant": "工廠依照訂單製造機械零件。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-confusables-13",
+          "ja": "{社長|しゃちょう}{自|みずか}ら{空港|くうこう}まで{出迎|でむか}えるなど、{取引先|とりひきさき}の{一行|いっこう}は（　）にもてなされた。",
+          "options": ["{丁重|ていちょう}", "{慎重|しんちょう}", "{貴重|きちょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "The visitors from the client company were received with great courtesy; the president even met them at the airport himself.",
+            "zhHant": "社長甚至親自到機場迎接，客戶一行人受到了恭敬周到的款待。"
+          },
+          "explain": {
+            "en": "Treating guests with great courtesy is {丁重|ていちょう}にもてなす. {慎重|しんちょう} is being careful to avoid risk, which is not how you welcome guests, and {貴重|きちょう} (precious) describes things, not the way people are treated.",
+            "zhHant": "恭敬周到地款待客人是「{丁重|ていちょう}にもてなす」。「{慎重|しんちょう}」是為了避免風險而小心，不是迎接客人的方式；「{貴重|きちょう}」（貴重）是形容東西，不能形容待人的方式。"
+          }
+        },
+        {
+          "id": "n1-q-confusables-14",
+          "ask": { "en": "In which sentence is {意思|いし} used correctly?", "zhHant": "哪一個句子的「{意思|いし}」用得正確？" },
+          "options": [
+            "{契約|けいやく}を{続|つづ}けるかどうか、{本人|ほんにん}の{意思|いし}を{確認|かくにん}する。",
+            "この{単語|たんご}の{意思|いし}が{分|わ}からないので、{辞書|じしょ}で{調|しら}べた。",
+            "{先生|せんせい}の{話|はなし}はとても{意思|いし}があって、みんな{笑|わら}っていた。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In Japanese {意思|いし} is a person's intention, so checking whether someone wants to renew a contract is right. The meaning of a word is {意味|いみ}, and a talk that makes everyone laugh is {面白|おもしろ}い; both wrong sentences copy Chinese uses of the same characters.",
+            "zhHant": "日語的「{意思|いし}」是人的意願，所以確認本人是否要續約是正確的用法。單字的含義是「{意味|いみ}」，讓大家笑的有趣談話要說「{面白|おもしろ}い」；兩個錯誤的句子都是照搬中文『意思』『有意思』的用法。"
+          }
+        }
+      ]
+    }
+  ]
+}

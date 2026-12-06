@@ -1,0 +1,794 @@
+[
+  {
+    "id": "n1-v-2101",
+    "zh": ["起點、出發點", "原點", "（票據）開出"],
+    "ex": {
+      "ja": "交渉は最後の段階で決裂し、振り出しに戻った。",
+      "furigana": "{交渉|こうしょう}は{最後|さいご}の{段階|だんかい}で{決裂|けつれつ}し、{振|ふ}り{出|だ}しに{戻|もど}った。",
+      "target": "振り出し",
+      "en": "The negotiations broke down at the final stage and went back to square one.",
+      "zh": "談判在最後階段破裂，又回到了原點。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2102",
+    "en": ["bad; poor (quality, condition)", "defective", "delinquent"],
+    "zh": ["不良、不好", "（產品）有瑕疵", "（青少年）不良、太保"],
+    "ex": {
+      "ja": "検査で部品の不良が見つかり、製品の出荷が延期された。",
+      "furigana": "{検査|けんさ}で{部品|ぶひん}の{不良|ふりょう}が{見|み}つかり、{製品|せいひん}の{出荷|しゅっか}が{延期|えんき}された。",
+      "target": "不良",
+      "en": "A defect was found in a part during inspection, and shipment of the product was postponed.",
+      "zh": "檢查時發現零件有瑕疵，產品延後出貨。"
+    },
+    "tags": ["describing", "work"],
+    "freq": 2,
+    "note": "The imported glosses only give 'delinquent; hoodlum'. 不良 is at least as common for 'bad, defective' (不良品, 体調不良, 消化不良); added en."
+  },
+  {
+    "id": "n1-v-2103",
+    "zh": ["浮力"],
+    "ex": {
+      "ja": "海水は真水より浮力が大きいので、体が浮きやすい。",
+      "furigana": "{海水|かいすい}は{真水|まみず}より{浮力|ふりょく}が{大|おお}きいので、{体|からだ}が{浮|う}きやすい。",
+      "target": "浮力",
+      "en": "Seawater is more buoyant than fresh water, so your body floats more easily in it.",
+      "zh": "海水的浮力比淡水大，所以身體比較容易浮起來。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2104",
+    "zh": ["武力、兵力"],
+    "ex": {
+      "ja": "国際紛争を武力で解決してはならない。",
+      "furigana": "{国際|こくさい}{紛争|ふんそう}を{武力|ぶりょく}で{解決|かいけつ}してはならない。",
+      "target": "武力",
+      "en": "International disputes must not be settled by force.",
+      "zh": "國際紛爭不可以用武力解決。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2105",
+    "zh": ["公牛", "（股市）多頭、看漲"],
+    "ex": {
+      "ja": "投資の世界では、相場が上がると予想する人を「ブル」と呼ぶ。",
+      "furigana": "{投資|とうし}の{世界|せかい}では、{相場|そうば}が{上|あ}がると{予想|よそう}する{人|ひと}を「ブル」と{呼|よ}ぶ。",
+      "target": "ブル",
+      "en": "In investing, people who expect the market to rise are called \"bulls.\"",
+      "zh": "在投資界，預期行情會上漲的人被稱為「多頭」。"
+    },
+    "tags": ["society"],
+    "freq": 3,
+    "note": "Low value at N1: for the animal Japanese says 雄牛 / 牡牛. ブル on its own is mostly finance jargon (ブル相場 'bull market', the opposite of ベア) or short for ブルドッグ / ブルドーザー."
+  },
+  {
+    "id": "n1-v-2106",
+    "zh": ["使顫抖、使震動"],
+    "ex": {
+      "ja": "彼女は肩を震わせながら、事故の様子を語った。",
+      "furigana": "{彼女|かのじょ}は{肩|かた}を{震|ふる}わせながら、{事故|じこ}の{様子|ようす}を{語|かた}った。",
+      "target": "震わせ",
+      "en": "Her shoulders trembling, she described what had happened in the accident.",
+      "zh": "她肩膀顫抖著，述說事故的經過。"
+    },
+    "tags": ["feelings", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2107",
+    "zh": ["無禮、沒禮貌"],
+    "ex": {
+      "ja": "初対面の相手に年齢を聞くのは無礼だと思う人もいる。",
+      "furigana": "{初対面|しょたいめん}の{相手|あいて}に{年齢|ねんれい}を{聞|き}くのは{無礼|ぶれい}だと{思|おも}う{人|ひと}もいる。",
+      "target": "無礼",
+      "en": "Some people think it's rude to ask someone's age when you first meet them.",
+      "zh": "有些人認為初次見面就問對方年齡很沒禮貌。"
+    },
+    "tags": ["communication", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2108",
+    "zh": ["附錄", "（雜誌的）贈品"],
+    "ex": {
+      "ja": "今月号の雑誌には、かわいいポーチが付録として付いている。",
+      "furigana": "{今月|こんげつ}{号|ごう}の{雑誌|ざっし}には、かわいいポーチが{付録|ふろく}として{付|つ}いている。",
+      "target": "付録",
+      "en": "This month's issue of the magazine comes with a cute pouch as a free gift.",
+      "zh": "這個月號的雜誌附贈一個可愛的小包。"
+    },
+    "tags": ["shopping", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2109",
+    "zh": ["（飯店）櫃台", "前面、正面"],
+    "ex": {
+      "ja": "チェックアウトの際は、鍵をフロントにお返しください。",
+      "furigana": "チェックアウトの{際|さい}は、{鍵|かぎ}をフロントにお{返|かえ}しください。",
+      "target": "フロント",
+      "en": "When you check out, please return your key to the front desk.",
+      "zh": "退房時，請將鑰匙交還櫃台。"
+    },
+    "tags": ["travel"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2110",
+    "zh": ["憤慨、氣憤"],
+    "ex": {
+      "ja": "相次ぐ値上げに、多くの消費者が憤慨している。",
+      "furigana": "{相次|あいつ}ぐ{値上|ねあ}げに、{多|おお}くの{消費者|しょうひしゃ}が{憤慨|ふんがい}している。",
+      "target": "憤慨して",
+      "en": "Many consumers are indignant at the string of price hikes.",
+      "zh": "接二連三的漲價讓許多消費者憤慨不已。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2111",
+    "zh": ["文化資產、文物"],
+    "ex": {
+      "ja": "この寺の本堂は、国の重要文化財に指定されている。",
+      "furigana": "この{寺|てら}の{本堂|ほんどう}は、{国|くに}の{重要|じゅうよう}{文化財|ぶんかざい}に{指定|してい}されている。",
+      "target": "文化財",
+      "en": "The main hall of this temple has been designated a national Important Cultural Property.",
+      "zh": "這座寺廟的正殿被指定為國家重要文化資產。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2112",
+    "zh": ["分工"],
+    "ex": {
+      "ja": "この工房では、作業を細かく分業して効率を上げている。",
+      "furigana": "この{工房|こうぼう}では、{作業|さぎょう}を{細|こま}かく{分業|ぶんぎょう}して{効率|こうりつ}を{上|あ}げている。",
+      "target": "分業して",
+      "en": "This workshop splits the work into small specialized tasks to raise efficiency.",
+      "zh": "這間工坊將作業細密分工，藉此提高效率。"
+    },
+    "tags": ["work"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2113",
+    "zh": ["文言、書面語", "（日語的）文語"],
+    "ex": {
+      "ja": "明治時代の法律は文語で書かれていて、今の人には読みにくい。",
+      "furigana": "{明治|めいじ}{時代|じだい}の{法律|ほうりつ}は{文語|ぶんご}で{書|か}かれていて、{今|いま}の{人|ひと}には{読|よ}みにくい。",
+      "target": "文語",
+      "en": "Meiji-era laws were written in literary Japanese, which is hard for people today to read.",
+      "zh": "明治時代的法律是用文言寫的，現代人讀起來很吃力。"
+    },
+    "tags": ["culture", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2114",
+    "zh": ["分散", "疏散、散開"],
+    "ex": {
+      "ja": "リスクを分散するために、複数の会社の株を持っている。",
+      "furigana": "リスクを{分散|ぶんさん}するために、{複数|ふくすう}の{会社|かいしゃ}の{株|かぶ}を{持|も}っている。",
+      "target": "分散する",
+      "en": "I hold shares in several companies to spread the risk.",
+      "zh": "為了分散風險，我持有好幾家公司的股票。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2115",
+    "en": ["molecule", "numerator (of a fraction)"],
+    "zh": ["分子", "（分數的）分子"],
+    "ex": {
+      "ja": "水の分子は、水素原子二つと酸素原子一つからできている。",
+      "furigana": "{水|みず}の{分子|ぶんし}は、{水素|すいそ}{原子|げんし}{二|ふた}つと{酸素|さんそ}{原子|げんし}{一|ひと}つからできている。",
+      "target": "分子",
+      "en": "A water molecule is made up of two hydrogen atoms and one oxygen atom.",
+      "zh": "水分子是由兩個氫原子和一個氧原子組成的。"
+    },
+    "tags": ["nature"],
+    "freq": 2,
+    "note": "The imported glosses only give 'molecule'; the hint also gives 'numerator' (the opposite of 分母, n1-v-2124); added en."
+  },
+  {
+    "id": "n1-v-2116",
+    "zh": ["遺失、丟失"],
+    "ex": {
+      "ja": "クレジットカードを紛失したら、すぐにカード会社に連絡してください。",
+      "furigana": "クレジットカードを{紛失|ふんしつ}したら、すぐにカード{会社|がいしゃ}に{連絡|れんらく}してください。",
+      "target": "紛失したら",
+      "en": "If you lose your credit card, contact the card company right away.",
+      "zh": "如果遺失信用卡，請立即聯絡發卡公司。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2117",
+    "zh": ["噴出、湧出", "（不滿等）爆發"],
+    "ex": {
+      "ja": "工事中に地下の水道管が破れ、道路に水が噴出した。",
+      "furigana": "{工事|こうじ}{中|ちゅう}に{地下|ちか}の{水道管|すいどうかん}が{破|やぶ}れ、{道路|どうろ}に{水|みず}が{噴出|ふんしゅつ}した。",
+      "target": "噴出した",
+      "en": "An underground water pipe burst during construction work, and water gushed out onto the road.",
+      "zh": "施工時地下水管破裂，水噴到了馬路上。"
+    },
+    "tags": ["nature", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2118",
+    "zh": ["文件、公文", "書面"],
+    "ex": {
+      "ja": "重要な決定は、必ず文書で残すようにしている。",
+      "furigana": "{重要|じゅうよう}な{決定|けってい}は、{必|かなら}ず{文書|ぶんしょ}で{残|のこ}すようにしている。",
+      "target": "文書",
+      "en": "I make a point of always putting important decisions in writing.",
+      "zh": "重要的決定，我一定會留下書面紀錄。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2119",
+    "zh": ["紛爭、糾紛", "衝突"],
+    "ex": {
+      "ja": "長年続いた地域紛争が、ようやく終結に向かっている。",
+      "furigana": "{長年|ながねん}{続|つづ}いた{地域|ちいき}{紛争|ふんそう}が、ようやく{終結|しゅうけつ}に{向|む}かっている。",
+      "target": "紛争",
+      "en": "The regional conflict that dragged on for years is finally coming to an end.",
+      "zh": "持續多年的地區衝突終於逐漸平息。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2120",
+    "zh": ["大量、豐富", "充分"],
+    "ex": {
+      "ja": "この店の料理は、地元の新鮮な野菜をふんだんに使っている。",
+      "furigana": "この{店|みせ}の{料理|りょうり}は、{地元|じもと}の{新鮮|しんせん}な{野菜|やさい}をふんだんに{使|つか}っている。",
+      "target": "ふんだんに",
+      "en": "The dishes at this restaurant use plenty of fresh local vegetables.",
+      "zh": "這家店的料理大量使用當地的新鮮蔬菜。"
+    },
+    "tags": ["describing", "food"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2121",
+    "zh": ["分擔"],
+    "ex": {
+      "ja": "共働きの夫婦なので、家事は二人で分担している。",
+      "furigana": "{共働|ともばたら}きの{夫婦|ふうふ}なので、{家事|かじ}は{二人|ふたり}で{分担|ぶんたん}している。",
+      "target": "分担して",
+      "en": "We're a two-income couple, so we split the housework between us.",
+      "zh": "我們是雙薪夫妻，所以家事由兩人分擔。"
+    },
+    "tags": ["family", "home"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2122",
+    "zh": ["奮鬥", "奮戰"],
+    "ex": {
+      "ja": "新人ながら、彼女は人手不足の店を支えようと奮闘している。",
+      "furigana": "{新人|しんじん}ながら、{彼女|かのじょ}は{人手|ひとで}{不足|ぶそく}の{店|みせ}を{支|ささ}えようと{奮闘|ふんとう}している。",
+      "target": "奮闘して",
+      "en": "Though she's new, she's working hard to keep the short-staffed shop going.",
+      "zh": "她雖然是新人，卻努力撐起人手不足的店。"
+    },
+    "tags": ["work", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2123",
+    "zh": ["分配"],
+    "ex": {
+      "ja": "会社の利益を社員に公平に分配する仕組みを作った。",
+      "furigana": "{会社|かいしゃ}の{利益|りえき}を{社員|しゃいん}に{公平|こうへい}に{分配|ぶんぱい}する{仕組|しく}みを{作|つく}った。",
+      "target": "分配する",
+      "en": "We set up a system for sharing the company's profits fairly among the staff.",
+      "zh": "我們建立了一套將公司利潤公平分配給員工的制度。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2124",
+    "zh": ["分母"],
+    "ex": {
+      "ja": "分数の足し算では、まず分母をそろえる必要がある。",
+      "furigana": "{分数|ぶんすう}の{足|た}し{算|ざん}では、まず{分母|ぶんぼ}をそろえる{必要|ひつよう}がある。",
+      "target": "分母",
+      "en": "When adding fractions, you first have to make the denominators the same.",
+      "zh": "分數相加時，首先要讓分母相同。"
+    },
+    "tags": ["numbers", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2125",
+    "zh": ["粉末"],
+    "ex": {
+      "ja": "この薬は粉末なので、水に溶かして飲んでください。",
+      "furigana": "この{薬|くすり}は{粉末|ふんまつ}なので、{水|みず}に{溶|と}かして{飲|の}んでください。",
+      "target": "粉末",
+      "en": "This medicine is a powder, so please dissolve it in water before taking it.",
+      "zh": "這個藥是粉末狀的，請溶在水裡服用。"
+    },
+    "tags": ["health", "describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2126",
+    "zh": ["分離、分開"],
+    "ex": {
+      "ja": "この装置を使えば、油と水を簡単に分離できる。",
+      "furigana": "この{装置|そうち}を{使|つか}えば、{油|あぶら}と{水|みず}を{簡単|かんたん}に{分離|ぶんり}できる。",
+      "target": "分離できる",
+      "en": "With this device, you can easily separate oil from water.",
+      "zh": "使用這個裝置，就能輕鬆將油和水分離。"
+    },
+    "tags": ["technology", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2127",
+    "zh": ["分裂"],
+    "ex": {
+      "ja": "方針をめぐる対立から、党は二つに分裂した。",
+      "furigana": "{方針|ほうしん}をめぐる{対立|たいりつ}から、{党|とう}は{二|ふた}つに{分裂|ぶんれつ}した。",
+      "target": "分裂した",
+      "en": "A clash over policy split the party in two.",
+      "zh": "因路線上的對立，該黨分裂成兩派。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2128",
+    "zh": ["一對、一雙", "（兩人）一組、搭檔"],
+    "ex": {
+      "ja": "授業では、二人ずつペアになって会話の練習をした。",
+      "furigana": "{授業|じゅぎょう}では、{二人|ふたり}ずつペアになって{会話|かいわ}の{練習|れんしゅう}をした。",
+      "target": "ペア",
+      "en": "In class, we got into pairs and practiced conversation.",
+      "zh": "上課時，我們兩人一組練習會話。"
+    },
+    "tags": ["school", "numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2129",
+    "zh": ["武器、兵器"],
+    "ex": {
+      "ja": "核兵器をなくすことを訴える集会が、広島で開かれた。",
+      "furigana": "{核|かく}{兵器|へいき}をなくすことを{訴|うった}える{集会|しゅうかい}が、{広島|ひろしま}で{開|ひら}かれた。",
+      "target": "兵器",
+      "en": "A rally calling for the abolition of nuclear weapons was held in Hiroshima.",
+      "zh": "在廣島舉行了呼籲廢除核武的集會。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2130",
+    "en": ["to be fed up (with)", "to be at a loss", "to be at one's wits' end"],
+    "zh": ["吃不消、受不了", "束手無策、為難"],
+    "ex": {
+      "ja": "部長の自慢話の長さには、みんな閉口している。",
+      "furigana": "{部長|ぶちょう}の{自慢|じまん}{話|ばなし}の{長|なが}さには、みんな{閉口|へいこう}している。",
+      "target": "閉口して",
+      "en": "Everyone is fed up with how long the department head goes on bragging.",
+      "zh": "經理吹噓起來沒完沒了，大家都吃不消。"
+    },
+    "tags": ["feelings"],
+    "freq": 3,
+    "note": "The imported glosses ('to be stumped; to be at a loss') miss the most common modern use, being fed up or annoyed (長話に閉口する, 暑さに閉口する); added en."
+  },
+  {
+    "id": "n1-v-2131",
+    "zh": ["關閉、封閉"],
+    "ex": {
+      "ja": "利用者の減少により、町のプールは今月末で閉鎖される。",
+      "furigana": "{利用者|りようしゃ}の{減少|げんしょう}により、{町|まち}のプールは{今月|こんげつ}{末|まつ}で{閉鎖|へいさ}される。",
+      "target": "閉鎖される",
+      "en": "Because fewer people use it, the town pool will close at the end of this month.",
+      "zh": "由於使用人數減少，鎮上的游泳池將於本月底關閉。"
+    },
+    "tags": ["society", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2132",
+    "zh": ["士兵、軍人"],
+    "ex": {
+      "ja": "戦場から帰ってきた兵士たちを、家族が出迎えた。",
+      "furigana": "{戦場|せんじょう}から{帰|かえ}ってきた{兵士|へいし}たちを、{家族|かぞく}が{出迎|でむか}えた。",
+      "target": "兵士",
+      "en": "Families welcomed the soldiers back from the battlefield.",
+      "zh": "家人迎接從戰場歸來的士兵們。"
+    },
+    "tags": ["people", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2133",
+    "zh": ["平常、平時", "正常"],
+    "ex": {
+      "ja": "台風が過ぎ、電車は昼過ぎから平常どおり運転している。",
+      "furigana": "{台風|たいふう}が{過|す}ぎ、{電車|でんしゃ}は{昼過|ひるす}ぎから{平常|へいじょう}どおり{運転|うんてん}している。",
+      "target": "平常",
+      "en": "The typhoon has passed, and trains have been running normally since early afternoon.",
+      "zh": "颱風過後，電車從中午過後就恢復正常行駛。"
+    },
+    "tags": ["time", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2134",
+    "zh": ["平方"],
+    "ex": {
+      "ja": "この部屋の広さは、約二十平方メートルです。",
+      "furigana": "この{部屋|へや}の{広|ひろ}さは、{約|やく}{二十|にじゅう}{平方|へいほう}メートルです。",
+      "target": "平方",
+      "en": "This room is about 20 square meters.",
+      "zh": "這個房間的面積大約二十平方公尺。"
+    },
+    "tags": ["numbers"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2135",
+    "zh": ["並列", "（電路）並聯"],
+    "ex": {
+      "ja": "電池を並列につなぐと、長い時間使うことができる。",
+      "furigana": "{電池|でんち}を{並列|へいれつ}につなぐと、{長|なが}い{時間|じかん}{使|つか}うことができる。",
+      "target": "並列",
+      "en": "If you connect batteries in parallel, you can use them for longer.",
+      "zh": "把電池並聯起來，就能使用比較長的時間。"
+    },
+    "tags": ["technology"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2136",
+    "zh": ["基礎、基本", "基地", "（樂器）貝斯"],
+    "ex": {
+      "ja": "この料理は、和風のだしをベースにしたスープが特徴だ。",
+      "furigana": "この{料理|りょうり}は、{和風|わふう}のだしをベースにしたスープが{特徴|とくちょう}だ。",
+      "target": "ベース",
+      "en": "What makes this dish special is its soup, built on a Japanese-style dashi base.",
+      "zh": "這道料理的特色是以日式高湯為基底的湯頭。"
+    },
+    "tags": ["food", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2137",
+    "en": ["to be fed up (with)", "to be sick of", "to shrink back"],
+    "zh": ["厭煩、受不了", "退縮、畏懼"],
+    "ex": {
+      "ja": "毎日同じ説教を聞かされて、正直辟易している。",
+      "furigana": "{毎日|まいにち}{同|おな}じ{説教|せっきょう}を{聞|き}かされて、{正直|しょうじき}{辟易|へきえき}している。",
+      "target": "辟易して",
+      "en": "Honestly, I'm sick of being given the same lecture every day.",
+      "zh": "每天都被迫聽同樣的說教，老實說真的很煩。"
+    },
+    "tags": ["feelings"],
+    "freq": 3,
+    "note": "The imported glosses ('to wince; to shrink back') give the older sense; today 辟易する almost always means 'to be fed up with' (長話に辟易する); added en."
+  },
+  {
+    "id": "n1-v-2138",
+    "zh": ["肚子很餓", "點頭哈腰、卑躬屈膝"],
+    "ex": {
+      "ja": "朝から何も食べていないので、おなかがぺこぺこだ。",
+      "furigana": "{朝|あさ}から{何|なに}も{食|た}べていないので、おなかがぺこぺこだ。",
+      "target": "ぺこぺこ",
+      "en": "I haven't eaten anything since this morning, so I'm starving.",
+      "zh": "我從早上就什麼都沒吃，肚子餓扁了。"
+    },
+    "tags": ["food", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2139",
+    "zh": ["最好、最佳", "背心"],
+    "ex": {
+      "ja": "結果はどうであれ、ベストを尽くせば後悔はしない。",
+      "furigana": "{結果|けっか}はどうであれ、ベストを{尽|つ}くせば{後悔|こうかい}はしない。",
+      "target": "ベスト",
+      "en": "Whatever the result, if you do your best, you won't have any regrets.",
+      "zh": "不管結果如何，只要盡了全力就不會後悔。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1,
+    "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
+  },
+  {
+    "id": "n1-v-2140",
+    "zh": ["暢銷書", "暢銷商品"],
+    "ex": {
+      "ja": "彼女の初めての小説は、発売一か月でベストセラーになった。",
+      "furigana": "{彼女|かのじょ}の{初|はじ}めての{小説|しょうせつ}は、{発売|はつばい}{一|いっ}か{月|げつ}でベストセラーになった。",
+      "target": "ベストセラー",
+      "en": "Her first novel became a bestseller within a month of its release.",
+      "zh": "她的第一本小說上市一個月就成了暢銷書。"
+    },
+    "tags": ["culture", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2141",
+    "zh": ["相隔、距離遠", "（意見等）有差距"],
+    "ex": {
+      "ja": "労使の主張は大きく隔たっており、合意は難しそうだ。",
+      "furigana": "{労使|ろうし}の{主張|しゅちょう}は{大|おお}きく{隔|へだ}たっており、{合意|ごうい}は{難|むずか}しそうだ。",
+      "target": "隔たって",
+      "en": "Labor and management are far apart in their positions, so an agreement looks difficult.",
+      "zh": "勞資雙方的主張差距很大，看來很難達成共識。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2142",
+    "zh": ["邊緣、邊", "（布、榻榻米的）滾邊"],
+    "ex": {
+      "ja": "和室では、畳のへりを踏まないのが礼儀とされている。",
+      "furigana": "{和室|わしつ}では、{畳|たたみ}のへりを{踏|ふ}まないのが{礼儀|れいぎ}とされている。",
+      "target": "へり",
+      "en": "In a Japanese-style room, it's considered good manners not to step on the edges of the tatami mats.",
+      "zh": "在和室裡，不踩榻榻米的邊緣被視為一種禮節。"
+    },
+    "tags": ["home", "culture"],
+    "freq": 3,
+    "note": "Usually written 縁, which at N3 is listed as ふち 'edge, rim' (n3-v-1867) with nearly the same meaning; へり is used mainly for the edges of cloth and tatami, riverbanks and road shoulders. The sentence uses kana as in the list."
+  },
+  {
+    "id": "n1-v-2143",
+    "zh": ["謙虛、謙卑", "自謙"],
+    "ex": {
+      "ja": "謙譲語は、自分をへりくだることで相手への敬意を表す言葉だ。",
+      "furigana": "{謙譲語|けんじょうご}は、{自分|じぶん}をへりくだることで{相手|あいて}への{敬意|けいい}を{表|あらわ}す{言葉|ことば}だ。",
+      "target": "へりくだる",
+      "en": "Humble language shows respect for the other person by lowering yourself.",
+      "zh": "謙讓語是透過自謙來表達對對方敬意的說法。"
+    },
+    "tags": ["communication", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2144",
+    "zh": ["辯解、辯白", "解釋"],
+    "ex": {
+      "ja": "遅刻の理由をいくら弁解しても、上司は聞いてくれなかった。",
+      "furigana": "{遅刻|ちこく}の{理由|りゆう}をいくら{弁解|べんかい}しても、{上司|じょうし}は{聞|き}いてくれなかった。",
+      "target": "弁解しても",
+      "en": "No matter how I tried to explain why I was late, my boss wouldn't listen.",
+      "zh": "不管我怎麼辯解遲到的理由，上司都聽不進去。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2145",
+    "zh": ["變革、改革"],
+    "ex": {
+      "ja": "時代の変化に合わせて、組織を根本から変革する必要がある。",
+      "furigana": "{時代|じだい}の{変化|へんか}に{合|あ}わせて、{組織|そしき}を{根本|こんぽん}から{変革|へんかく}する{必要|ひつよう}がある。",
+      "target": "変革する",
+      "en": "To keep up with the times, the organization needs to be transformed from the ground up.",
+      "zh": "必須配合時代的變化，從根本改革組織。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2146",
+    "zh": ["歸還、返還"],
+    "ex": {
+      "ja": "沖縄がアメリカから日本に返還されたのは、1972年のことだ。",
+      "furigana": "{沖縄|おきなわ}がアメリカから{日本|にほん}に{返還|へんかん}されたのは、1972{年|ねん}のことだ。",
+      "target": "返還された",
+      "en": "It was in 1972 that the United States returned Okinawa to Japan.",
+      "zh": "沖繩是在一九七二年由美國歸還日本的。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2147",
+    "zh": ["方便、便利", "（給人的）好處、通融"],
+    "ex": {
+      "ja": "取引先に特別な便宜を図ったとして、社員が処分された。",
+      "furigana": "{取引先|とりひきさき}に{特別|とくべつ}な{便宜|べんぎ}を{図|はか}ったとして、{社員|しゃいん}が{処分|しょぶん}された。",
+      "target": "便宜",
+      "en": "An employee was disciplined for doing special favors for a client.",
+      "zh": "一名員工被認定為客戶提供特殊優待，因而受到懲處。"
+    },
+    "tags": ["work", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2148",
+    "zh": ["偏見"],
+    "ex": {
+      "ja": "外見だけで人を判断するのは、偏見にほかならない。",
+      "furigana": "{外見|がいけん}だけで{人|ひと}を{判断|はんだん}するのは、{偏見|へんけん}にほかならない。",
+      "target": "偏見",
+      "en": "Judging people by their looks alone is nothing but prejudice.",
+      "zh": "只憑外表判斷一個人，無非就是偏見。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2149",
+    "zh": ["辯護", "替人說話"],
+    "ex": {
+      "ja": "友人がみんなに責められたとき、私だけは彼を弁護した。",
+      "furigana": "{友人|ゆうじん}がみんなに{責|せ}められたとき、{私|わたし}だけは{彼|かれ}を{弁護|べんご}した。",
+      "target": "弁護した",
+      "en": "When everyone was blaming my friend, I was the only one who stood up for him.",
+      "zh": "朋友被大家指責時，只有我替他辯護。"
+    },
+    "tags": ["communication", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2150",
+    "zh": ["償還、還款"],
+    "ex": {
+      "ja": "住宅ローンの返済は、あと十五年残っている。",
+      "furigana": "{住宅|じゅうたく}ローンの{返済|へんさい}は、あと{十五年|じゅうごねん}{残|のこ}っている。",
+      "target": "返済",
+      "en": "I still have fifteen years of mortgage payments left.",
+      "zh": "房貸還要再繳十五年才還得完。"
+    },
+    "tags": ["home", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2151",
+    "zh": ["賠償、賠錢"],
+    "ex": {
+      "ja": "借りた本を汚してしまったので、図書館に弁償した。",
+      "furigana": "{借|か}りた{本|ほん}を{汚|よご}してしまったので、{図書館|としょかん}に{弁償|べんしょう}した。",
+      "target": "弁償した",
+      "en": "I got a borrowed book dirty, so I paid the library for it.",
+      "zh": "我把借來的書弄髒了，所以賠錢給圖書館。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2152",
+    "zh": ["變遷、演變"],
+    "ex": {
+      "ja": "この博物館では、日本人の服装の変遷を紹介している。",
+      "furigana": "この{博物館|はくぶつかん}では、{日本人|にほんじん}の{服装|ふくそう}の{変遷|へんせん}を{紹介|しょうかい}している。",
+      "target": "変遷",
+      "en": "This museum shows how Japanese clothing has changed over time.",
+      "zh": "這座博物館介紹日本人服裝的演變。"
+    },
+    "tags": ["culture", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2153",
+    "zh": ["回答、答覆"],
+    "ex": {
+      "ja": "先方からの返答を待ってから、正式に契約を結ぶ予定です。",
+      "furigana": "{先方|せんぽう}からの{返答|へんとう}を{待|ま}ってから、{正式|せいしき}に{契約|けいやく}を{結|むす}ぶ{予定|よてい}です。",
+      "target": "返答",
+      "en": "We plan to sign the contract formally once we hear back from the other party.",
+      "zh": "我們預計等對方答覆後，再正式簽約。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2154",
+    "zh": ["變動、波動"],
+    "ex": {
+      "ja": "為替レートの変動が、輸出企業の業績に大きく影響している。",
+      "furigana": "{為替|かわせ}レートの{変動|へんどう}が、{輸出|ゆしゅつ}{企業|きぎょう}の{業績|ぎょうせき}に{大|おお}きく{影響|えいきょう}している。",
+      "target": "変動",
+      "en": "Exchange rate swings are having a big effect on exporters' earnings.",
+      "zh": "匯率的波動對出口企業的業績影響很大。"
+    },
+    "tags": ["society", "numbers"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2155",
+    "zh": ["辯論", "演講"],
+    "ex": {
+      "ja": "高校生の弁論大会で、彼女は環境問題について熱く語った。",
+      "furigana": "{高校生|こうこうせい}の{弁論|べんろん}{大会|たいかい}で、{彼女|かのじょ}は{環境|かんきょう}{問題|もんだい}について{熱|あつ}く{語|かた}った。",
+      "target": "弁論",
+      "en": "At the high school speech contest, she spoke passionately about environmental issues.",
+      "zh": "在高中生演講比賽上，她熱情地談論環境問題。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2156",
+    "zh": ["穗"],
+    "ex": {
+      "ja": "秋になると、田んぼの稲の穂が黄金色に実る。",
+      "furigana": "{秋|あき}になると、{田|た}んぼの{稲|いね}の{穂|ほ}が{黄金色|こがねいろ}に{実|みの}る。",
+      "target": "穂",
+      "en": "In autumn, the ears of rice in the paddies ripen to a golden color.",
+      "zh": "一到秋天，稻田裡的稻穗便結實成熟，一片金黃。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2157",
+    "zh": ["保育、托育", "照顧幼兒"],
+    "ex": {
+      "ja": "毎朝、娘を保育園に預けてから会社に向かう。",
+      "furigana": "{毎朝|まいあさ}、{娘|むすめ}を{保育|ほいく}{園|えん}に{預|あず}けてから{会社|かいしゃ}に{向|む}かう。",
+      "target": "保育",
+      "en": "Every morning I drop my daughter off at daycare and then head to work.",
+      "zh": "我每天早上把女兒送到托兒所後再去公司。"
+    },
+    "tags": ["family", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2158",
+    "zh": ["抵制", "杯葛、聯合拒絕"],
+    "ex": {
+      "ja": "労働条件に抗議して、選手たちは試合をボイコットした。",
+      "furigana": "{労働|ろうどう}{条件|じょうけん}に{抗議|こうぎ}して、{選手|せんしゅ}たちは{試合|しあい}をボイコットした。",
+      "target": "ボイコットした",
+      "en": "The players boycotted the game in protest at their working conditions.",
+      "zh": "選手們為了抗議勞動條件而拒絕出賽。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2159",
+    "zh": ["要點、重點", "點數、積分"],
+    "ex": {
+      "ja": "説明が長すぎて、何がポイントなのか分からなかった。",
+      "furigana": "{説明|せつめい}が{長|なが}すぎて、{何|なに}がポイントなのか{分|わ}からなかった。",
+      "target": "ポイント",
+      "en": "The explanation was so long that I couldn't tell what the main point was.",
+      "zh": "說明太冗長，讓人搞不清楚重點在哪裡。"
+    },
+    "tags": ["communication", "abstract"],
+    "freq": 1,
+    "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
+  },
+  {
+    "id": "n1-v-2160",
+    "zh": ["法案"],
+    "ex": {
+      "ja": "その法案は、野党の反対を押し切って可決された。",
+      "furigana": "その{法案|ほうあん}は、{野党|やとう}の{反対|はんたい}を{押|お}し{切|き}って{可決|かけつ}された。",
+      "target": "法案",
+      "en": "The bill was passed over the objections of the opposition parties.",
+      "zh": "那項法案不顧在野黨的反對，強行通過了。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  }
+]

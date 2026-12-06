@@ -1,0 +1,752 @@
+{
+  "topic": "loanwords",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "management-katakana",
+      "title": { "en": "Katakana in management and meetings", "zhHant": "經營管理與會議中的片假名詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Company reports, business news and meetings are full of katakana taken straight from management English. Most keep their English meaning, but they live in fixed phrases, and some are used more narrowly than in English. Learn each one with the verb that goes with it.",
+            "zhHant": "公司報告、財經新聞和會議裡，充滿直接來自管理英語的片假名詞。大多保留英語的意思，但有固定的搭配，有些用法也比英語狹窄。請連同搭配的動詞一起記。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "コンプライアンス",
+              "meaning": { "en": "a company's obedience to laws and rules; legal and ethical compliance", "zhHant": "法令遵循、企業守法" },
+              "note": {
+                "en": "In Japanese it almost always means a company keeping to the law and to social rules: コンプライアンスを{徹底|てってい}する, コンプライアンス{違反|いはん}. English uses \"compliance\" far more widely. The casual short form is コンプラ.",
+                "zhHant": "日語幾乎只用來指企業遵守法令與社會規範：「コンプライアンスを{徹底|てってい}する」「コンプライアンス{違反|いはん}」。英語 compliance 的用法廣得多。口語縮寫是「コンプラ」。"
+              }
+            },
+            {
+              "ja": "ガバナンス",
+              "meaning": { "en": "governance: how an organisation is run, controlled and checked", "zhHant": "治理（特別是公司治理）" },
+              "note": {
+                "en": "Often コーポレートガバナンス, also written {企業統治|きぎょうとうち}. Typical: ガバナンスを{強化|きょうか}する.",
+                "zhHant": "常說「コーポレートガバナンス」，也寫作「{企業統治|きぎょうとうち}」。典型說法：「ガバナンスを{強化|きょうか}する」。"
+              }
+            },
+            {
+              "ja": "コンセンサス",
+              "meaning": { "en": "consensus, agreement among everyone concerned", "zhHant": "共識" },
+              "note": {
+                "en": "コンセンサスを{得|え}る, {取|と}る or {形成|けいせい}する. News reports often use {合意|ごうい} instead.",
+                "zhHant": "「コンセンサスを{得|え}る」「{取|と}る」「{形成|けいせい}する」。新聞常改用「{合意|ごうい}」。"
+              }
+            },
+            {
+              "ja": "エビデンス",
+              "meaning": { "en": "evidence: data or documents that back up a claim", "zhHant": "根據、證據（數據或文件）" },
+              "note": {
+                "en": "It spread from medicine and is now common in business: エビデンスはありますか asks what a claim is based on. It also means a record kept as proof: メールをエビデンスとして{残|のこ}す.",
+                "zhHant": "從醫學領域擴散開來，現在在商場上也很常見：「エビデンスはありますか」就是問『有什麼根據？』。也指留下紀錄作為憑證：「メールをエビデンスとして{残|のこ}す」。"
+              }
+            },
+            {
+              "ja": "ブレーンストーミング",
+              "meaning": { "en": "brainstorming: a meeting where everyone throws out ideas freely", "zhHant": "腦力激盪" },
+              "note": {
+                "en": "At work people usually shorten it to ブレスト: {企画|きかく}のブレストをする. ブレーン on its own means a leader's team of advisers: {首相|しゅしょう}のブレーン.",
+                "zhHant": "職場上通常縮寫成「ブレスト」：「{企画|きかく}のブレストをする」。單獨說「ブレーン」則是指領導人身邊的智囊：「{首相|しゅしょう}のブレーン」。"
+              }
+            },
+            {
+              "ja": "キャパ",
+              "meaning": { "en": "capacity: how many people a place holds, or how much a person can cope with", "zhHant": "容量、負荷能力（場地可容納的人數，或個人能處理的量）" },
+              "note": {
+                "en": "Short for キャパシティー: {会場|かいじょう}のキャパは500{人|にん}だ. キャパオーバー, made in Japan, means having more on your plate than you can handle.",
+                "zhHant": "「キャパシティー」的縮寫：「{会場|かいじょう}のキャパは500{人|にん}だ」。日本自創的「キャパオーバー」是指要處理的事超出自己的負荷。"
+              }
+            },
+            {
+              "ja": "コミット",
+              "meaning": { "en": "to commit to a result and take responsibility for achieving it", "zhHant": "承諾、保證達成" },
+              "note": {
+                "en": "In business Japanese, {結果|けっか}にコミットする means promising to deliver a result. The noun is コミットメント.",
+                "zhHant": "商務日語裡「{結果|けっか}にコミットする」是保證交出成果。名詞是「コミットメント」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{取引先|とりひきさき}の{信頼|しんらい}を{失|うしな}わないよう、{全社|ぜんしゃ}でコンプライアンスを{徹底|てってい}している。",
+              "en": "The whole company is strict about compliance so that we do not lose our clients' trust.",
+              "zhHant": "為了不失去客戶的信任，全公司徹底落實法令遵循。"
+            },
+            {
+              "ja": "{新|あたら}しい{制度|せいど}を{導入|どうにゅう}するには、まず{社員|しゃいん}のコンセンサスを{得|え}る{必要|ひつよう}がある。",
+              "en": "Before we bring in the new system, we first need a consensus among the staff.",
+              "zhHant": "要導入新制度，首先必須取得員工的共識。"
+            },
+            {
+              "ja": "その{数字|すうじ}にエビデンスはあるのかと{部長|ぶちょう}に{聞|き}かれて、{答|こた}えられなかった。",
+              "en": "The department head asked whether there was any evidence behind those figures, and I couldn't answer.",
+              "zhHant": "部長問我那個數字有什麼根據，我答不出來。"
+            },
+            {
+              "ja": "{今日|きょう}は{結論|けつろん}を{出|だ}さずに、{自由|じゆう}にブレストしましょう。",
+              "en": "Let's not try to reach a conclusion today; let's just brainstorm freely.",
+              "zhHant": "今天先不做結論，大家自由地腦力激盪吧。"
+            },
+            {
+              "ja": "{仕事|しごと}を{引|ひ}き{受|う}けすぎて、{完全|かんぜん}にキャパオーバーだ。",
+              "en": "I've taken on too much work, and I'm completely overloaded.",
+              "zhHant": "我接了太多工作，已經完全超出負荷了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-loanwords-01",
+          "ja": "{不正|ふせい}{会計|かいけい}が{発覚|はっかく}し、その{会社|かいしゃ}は（　）{違反|いはん}で{厳|きび}しく{批判|ひはん}された。",
+          "options": ["コンプライアンス", "コンセンサス", "ブレーンストーミング", "キャパシティー"],
+          "answer": 0,
+          "translation": {
+            "en": "Fraudulent accounting came to light, and the company was harshly criticised for breaking the rules.",
+            "zhHant": "做假帳的事被揭發，那家公司因為違反法令遵循而受到嚴厲批評。"
+          },
+          "explain": {
+            "en": "A company breaking laws and rules is guilty of コンプライアンス{違反|いはん}, a set phrase. You cannot \"break\" a consensus, a brainstorming session or a capacity with {違反|いはん}.",
+            "zhHant": "企業違反法令與規範，就是固定說法「コンプライアンス{違反|いはん}」。共識、腦力激盪或容量都不能和「{違反|いはん}」搭配。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-02",
+          "ja": "{会議|かいぎ}で{正式|せいしき}に{決|き}める{前|まえ}に、{関係|かんけい}{部署|ぶしょ}の（　）を{取|と}っておいたほうがいい。",
+          "options": ["コンセンサス", "コンプライアンス", "ガバナンス", "キャパ"],
+          "answer": 0,
+          "translation": {
+            "en": "Before we make a formal decision at the meeting, we had better get the agreement of the departments concerned.",
+            "zhHant": "在會議上正式決定之前，最好先取得相關部門的共識。"
+          },
+          "explain": {
+            "en": "Getting the agreement of the people involved is コンセンサスを{取|と}る. コンプライアンス (obeying the law), ガバナンス (how an organisation is controlled) and キャパ (capacity) are not things you \"get\" from other departments.",
+            "zhHant": "取得相關人員的同意是「コンセンサスを{取|と}る」。「コンプライアンス」（法令遵循）、「ガバナンス」（治理）、「キャパ」（容量）都不是能向其他部門『取得』的東西。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-03",
+          "ask": {
+            "en": "A colleague sighs and says {今月|こんげつ}はもうキャパオーバーです。 What does she mean?",
+            "zhHant": "同事嘆了口氣說：「{今月|こんげつ}はもうキャパオーバーです。」她的意思是什麼？"
+          },
+          "options": [
+            { "en": "She has more work this month than she can handle.", "zhHant": "她這個月的工作已經多到應付不來了。" },
+            { "en": "She has already beaten her sales target for the month.", "zhHant": "她已經超過這個月的業績目標了。" },
+            { "en": "She is taking the rest of the month off.", "zhHant": "她這個月剩下的日子要休假。" },
+            { "en": "She has finished all her work for the month.", "zhHant": "她已經做完這個月所有的工作了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "キャパオーバー is made-in-Japan English for going over your capacity: there is more than she can cope with, hence the sigh. Beating a target would be ノルマ{達成|たっせい}, and the word says nothing about holidays or having finished.",
+            "zhHant": "「キャパオーバー」是日本自創的說法，指超出自己的負荷：事情多到應付不來，所以她才嘆氣。超過業績目標是「ノルマ{達成|たっせい}」；這個詞也和休假或工作做完無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "politics-academia-katakana",
+      "title": { "en": "Katakana in politics, academia and IT", "zhHant": "政治、學術與資訊科技中的片假名詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Editorials, academic essays and IT news use katakana for abstract ideas. N1 reading passages use these words without explaining them, so you need to know both the word and the phrases it usually appears in.",
+            "zhHant": "社論、學術文章和科技新聞常用片假名表達抽象概念。N1 的閱讀文章不會解釋這些詞，所以要同時認得這個詞和它常見的搭配。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "パラダイム",
+              "meaning": { "en": "a paradigm: the basic way of thinking in a field or an era", "zhHant": "典範、思考框架" },
+              "note": {
+                "en": "Usually パラダイムシフト or パラダイムの{転換|てんかん}: a fundamental change in how people think.",
+                "zhHant": "常說「パラダイムシフト」或「パラダイムの{転換|てんかん}」，指思考方式的根本轉變。"
+              }
+            },
+            {
+              "ja": "ジレンマ",
+              "meaning": { "en": "a dilemma: being caught between two choices that both have drawbacks", "zhHant": "兩難、進退兩難" },
+              "note": {
+                "en": "ジレンマに{陥|おちい}る, ジレンマを{抱|かか}える. Japanese keeps the older sound ジ; the spelling ディレンマ is rare.",
+                "zhHant": "「ジレンマに{陥|おちい}る」「ジレンマを{抱|かか}える」。日語沿用較早的「ジ」音，寫成「ディレンマ」的很少見。"
+              }
+            },
+            {
+              "ja": "ニュアンス",
+              "meaning": { "en": "nuance; the subtle feeling or shade of meaning of a word or remark", "zhHant": "語感、細微的含義" },
+              "note": {
+                "en": "{微妙|びみょう}なニュアンス, ニュアンスが{伝|つた}わらない. Japanese uses it a lot for the tone or feeling of a word, not only for fine differences.",
+                "zhHant": "「{微妙|びみょう}なニュアンス」「ニュアンスが{伝|つた}わらない」。日語常用來指一個詞的語氣或感覺，不只是細微的差別。"
+              }
+            },
+            {
+              "ja": "インフラ",
+              "meaning": { "en": "infrastructure: roads, water, power, networks", "zhHant": "基礎建設、基礎設施" },
+              "note": {
+                "en": "Short for インフラストラクチャー. インフラ{整備|せいび} is building infrastructure and インフラの{老朽化|ろうきゅうか} is its ageing. In IT it also means servers and networks.",
+                "zhHant": "「インフラストラクチャー」的縮寫。「インフラ{整備|せいび}」是基礎建設，「インフラの{老朽化|ろうきゅうか}」是基礎設施老舊。在資訊領域也指伺服器和網路等基礎設備。"
+              }
+            },
+            {
+              "ja": "マニフェスト",
+              "meaning": { "en": "(in Japanese politics) a party's concrete election pledges, with targets and deadlines", "zhHant": "（日本政治）政黨提出的具體競選政見" },
+              "note": {
+                "en": "English \"manifesto\" is a general statement of beliefs. In Japan, since the early 2000s, マニフェスト has meant a list of specific promises with figures and dates, also called {政権公約|せいけんこうやく}.",
+                "zhHant": "英語 manifesto 是一般的理念宣言。在日本，從二〇〇〇年代初期起，「マニフェスト」專指附有數字與期限的具體政見，也叫「{政権公約|せいけんこうやく}」。"
+              }
+            },
+            {
+              "ja": "プラットフォーム",
+              "meaning": { "en": "a platform: a base system or service that others build on", "zhHant": "平台（資訊科技、商業）" },
+              "note": {
+                "en": "One English word became two Japanese words. A station platform is ホーム (in full, プラットホーム), while the IT and business sense is usually written プラットフォーム.",
+                "zhHant": "同一個英文字變成了兩個日語詞。車站月台是「ホーム」（全稱「プラットホーム」），資訊科技和商業上的意思則通常寫成「プラットフォーム」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{在宅|ざいたく}{勤務|きんむ}の{広|ひろ}がりは、{働|はたら}き{方|かた}のパラダイムシフトと{言|い}える。",
+              "en": "The spread of working from home can be called a paradigm shift in the way we work.",
+              "zhHant": "居家辦公的普及，可以說是工作方式的典範轉移。"
+            },
+            {
+              "ja": "{環境|かんきょう}は{守|まも}りたいが{経済|けいざい}{成長|せいちょう}も{止|と}めたくないというジレンマを、{多|おお}くの{国|くに}が{抱|かか}えている。",
+              "en": "Many countries face the dilemma of wanting to protect the environment without halting economic growth.",
+              "zhHant": "想保護環境、又不想讓經濟停止成長，許多國家都面臨這樣的兩難。"
+            },
+            {
+              "ja": "{翻訳|ほんやく}では、{原文|げんぶん}の{微妙|びみょう}なニュアンスまで{伝|つた}えるのが{難|むずか}しい。",
+              "en": "In translation, it is hard to carry over even the subtle nuances of the original.",
+              "zhHant": "翻譯時，要連原文細微的語感都傳達出來很困難。"
+            },
+            {
+              "ja": "{高度|こうど}{成長期|せいちょうき}に{造|つく}られたインフラの{老朽化|ろうきゅうか}が{問題|もんだい}になっている。",
+              "en": "The ageing of infrastructure built in the years of rapid economic growth has become a problem.",
+              "zhHant": "高度經濟成長期興建的基礎設施日漸老舊，已成為問題。"
+            },
+            {
+              "ja": "{各党|かくとう}のマニフェストを{比|くら}べてから{投票|とうひょう}するつもりだ。",
+              "en": "I plan to compare each party's election pledges before I vote.",
+              "zhHant": "我打算比較各黨的政見之後再去投票。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-loanwords-04",
+          "ja": "{親|おや}の{介護|かいご}と{仕事|しごと}のどちらも{諦|あきら}められず、{彼女|かのじょ}は（　）に{陥|おちい}っている。",
+          "options": ["ジレンマ", "パラダイム", "ニュアンス", "インフラ"],
+          "answer": 0,
+          "translation": {
+            "en": "She can give up neither caring for her parents nor her job, and she is caught in a dilemma.",
+            "zhHant": "照顧父母和工作她都無法放棄，陷入了兩難。"
+          },
+          "explain": {
+            "en": "Being unable to give up either of two things is a dilemma: ジレンマに{陥|おちい}る. パラダイム is a way of thinking, ニュアンス a shade of meaning and インフラ infrastructure; you do not fall into any of them.",
+            "zhHant": "兩件事都無法放棄，就是陷入兩難：「ジレンマに{陥|おちい}る」。「パラダイム」是思考框架，「ニュアンス」是語感，「インフラ」是基礎建設，都不能說『陷入』。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-05",
+          "ja": "{売|う}り{手|て}と{買|か}い{手|て}をネットでつなぐ（　）を{運営|うんえい}する{企業|きぎょう}が{急成長|きゅうせいちょう}している。",
+          "options": ["プラットフォーム", "ホーム", "マニフェスト", "ジレンマ"],
+          "answer": 0,
+          "translation": {
+            "en": "Companies that run online platforms connecting sellers and buyers are growing fast.",
+            "zhHant": "經營網路平台、連結賣家與買家的企業正在快速成長。"
+          },
+          "explain": {
+            "en": "An online service that others use as a base is a プラットフォーム. ホーム, from the same English word, is a station platform; a マニフェスト is a party's election pledges and a ジレンマ a dilemma, which nobody runs.",
+            "zhHant": "讓其他人在上面進行交易的網路服務是「プラットフォーム」。來自同一個英文字的「ホーム」是車站月台；「マニフェスト」是政黨的政見，「ジレンマ」是兩難，都不能『經營』。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-06",
+          "ask": { "en": "In Japanese political news, what is a マニフェスト?", "zhHant": "在日本的政治新聞裡，「マニフェスト」是什麼？" },
+          "options": [
+            { "en": "A party's list of concrete election pledges with targets and deadlines", "zhHant": "政黨列出的具體競選政見，附有目標與期限" },
+            { "en": "A general essay on a party's philosophy with no specific promises", "zhHant": "闡述政黨理念、沒有具體承諾的一般文章" },
+            { "en": "A protest march against the government", "zhHant": "反對政府的抗議遊行" },
+            { "en": "The list of candidates a party is putting up", "zhHant": "政黨推出的候選人名單" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In Japanese politics a マニフェスト is a set of specific, checkable promises. A general statement of beliefs is what the English word means, and the word has nothing to do with protest marches or lists of candidates.",
+            "zhHant": "在日本政治裡，「マニフェスト」是一套具體、可檢驗的承諾。一般的理念宣言是英語原本的意思；這個詞也和抗議遊行或候選人名單無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "narrowed-and-shifted",
+      "title": { "en": "Meanings that narrowed or shifted", "zhHant": "意思變窄或轉變的詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you met クレーム and スマート. The words below are harder cases: some kept only one corner of the English meaning, and some moved somewhere English never went. They are common in news and essays, where a wrong reading changes the whole sentence.",
+            "zhHant": "N3 學過「クレーム」和「スマート」。下面這些更難：有的只保留了英語意思的一小部分，有的則轉到英語沒有的方向。它們常出現在新聞和文章裡，理解錯了，整句的意思也會跟著錯。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning in Japanese", "zhHant": "日語的意思" },
+            { "en": "Compared with English", "zhHant": "和英語比較" }
+          ],
+          "rows": [
+            [
+              "モラル",
+              { "en": "morals, ethics, a sense of right and wrong", "zhHant": "道德、倫理觀" },
+              {
+                "en": "Close to English \"morals\". {情報|じょうほう}モラル is ethics online, and モラルハザード is often used loosely for a collapse of ethics.",
+                "zhHant": "接近英語的 morals。「{情報|じょうほう}モラル」是網路倫理；「モラルハザード」常被廣泛地用來指道德淪喪。"
+              }
+            ],
+            [
+              "モラール",
+              { "en": "morale: how motivated workers or a team feel", "zhHant": "士氣、工作熱忱" },
+              {
+                "en": "From English \"morale\", and very easy to confuse with モラル: {社員|しゃいん}のモラールが{下|さ}がる is about motivation, not ethics. Many writers avoid it and say {士気|しき} or やる{気|き}.",
+                "zhHant": "來自英語 morale，非常容易和「モラル」混淆：「{社員|しゃいん}のモラールが{下|さ}がる」講的是工作熱忱，不是道德。很多人乾脆改說「{士気|しき}」或「やる{気|き}」。"
+              }
+            ],
+            [
+              "インバウンド",
+              { "en": "foreign tourists coming to Japan, and their spending", "zhHant": "訪日外國旅客（及其消費）" },
+              {
+                "en": "English \"inbound\" just means coming in. In Japanese news it nearly always means visitors from abroad: インバウンド{需要|じゅよう}, インバウンド{消費|しょうひ}.",
+                "zhHant": "英語 inbound 只是『進來的』。日本新聞裡幾乎都指外國來的旅客：「インバウンド{需要|じゅよう}」「インバウンド{消費|しょうひ}」。"
+              }
+            ],
+            [
+              "ライフライン",
+              { "en": "essential utilities: electricity, gas, water, phone lines", "zhHant": "維生管線（水、電、瓦斯、通訊）" },
+              {
+                "en": "In English a lifeline is a rope, or anything that saves you. In Japanese it means the utility networks, above all in disaster news: ライフラインが{復旧|ふっきゅう}する.",
+                "zhHant": "英語 lifeline 是救生索或任何救命的東西；日語則指水、電、瓦斯等維生系統，特別常見於災害新聞：「ライフラインが{復旧|ふっきゅう}する」。"
+              }
+            ],
+            [
+              "リテラシー",
+              { "en": "the ability to understand and use something properly", "zhHant": "（某領域的）理解與運用能力、素養" },
+              {
+                "en": "English \"literacy\" first means being able to read and write. Japanese uses it almost only with a field in front: ITリテラシー, メディアリテラシー, {金融|きんゆう}リテラシー.",
+                "zhHant": "英語 literacy 首先是『識字能力』；日語則幾乎都在前面加上領域：「ITリテラシー」「メディアリテラシー」「{金融|きんゆう}リテラシー」。"
+              }
+            ],
+            [
+              "ユニーク",
+              { "en": "unusual in an interesting or funny way; quirky", "zhHant": "獨特有趣、別出心裁" },
+              {
+                "en": "English \"unique\" means the only one of its kind. A ユニークな{人|ひと} is an amusing, original person, and a ユニークな{答|こた}え may simply be a funny answer.",
+                "zhHant": "英語 unique 是『獨一無二』。日語的「ユニークな{人|ひと}」是有趣、與眾不同的人，「ユニークな{答|こた}え」則可能只是很好笑的回答。"
+              }
+            ],
+            [
+              "マンネリ",
+              { "en": "being in a rut; staleness from always doing the same thing", "zhHant": "一成不變、老套" },
+              {
+                "en": "From English \"mannerism\", which is a personal habit or a style in art. In Japanese it is boredom with sameness: {番組|ばんぐみ}がマンネリ{化|か}する.",
+                "zhHant": "來自英語 mannerism（個人的習慣性小動作，或藝術上的一種風格）。日語則指千篇一律的乏味：「{番組|ばんぐみ}がマンネリ{化|か}する」。"
+              }
+            ],
+            [
+              "リベンジ",
+              { "en": "(casual) another try after a failure; a rematch", "zhHant": "（口語）再挑戰、雪恥" },
+              {
+                "en": "English \"revenge\" is getting back at someone. In casual Japanese, {来年|らいねん}リベンジする just means having another go next year.",
+                "zhHant": "英語 revenge 是報復別人。日語口語的「{来年|らいねん}リベンジする」只是『明年再挑戰一次』。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{職場|しょくば}のモラールを{高|たか}めるには、{公平|こうへい}な{評価|ひょうか}が{欠|か}かせない。",
+              "en": "Fair evaluation is essential for raising morale in the workplace.",
+              "zhHant": "想提高職場士氣，公平的考核不可或缺。"
+            },
+            {
+              "ja": "{円安|えんやす}の{影響|えいきょう}で、インバウンド{需要|じゅよう}が{回復|かいふく}している。",
+              "en": "Helped by the weak yen, demand from foreign tourists is recovering.",
+              "zhHant": "受到日圓貶值的影響，訪日旅客的需求正在回升。"
+            },
+            {
+              "ja": "{地震|じしん}から{一週間|いっしゅうかん}たっても、{電気|でんき}やガスなどのライフラインは{復旧|ふっきゅう}していない。",
+              "en": "A week after the earthquake, utilities such as electricity and gas have still not been restored.",
+              "zhHant": "地震過了一個星期，電力和瓦斯等維生管線仍未恢復。"
+            },
+            {
+              "ja": "ネットの{情報|じょうほう}をうのみにしないためには、メディアリテラシーが{必要|ひつよう}だ。",
+              "en": "To avoid swallowing everything you read online, you need media literacy.",
+              "zhHant": "為了不對網路資訊照單全收，需要具備媒體素養。"
+            },
+            {
+              "ja": "{毎年|まいとし}{同|おな}じ{企画|きかく}ばかりで、イベントがマンネリ{化|か}してきた。",
+              "en": "We have run the same plans every year, and the event is getting stale.",
+              "zhHant": "每年都是同樣的企劃，活動越來越老套了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-loanwords-07",
+          "ask": {
+            "en": "A management book has a chapter called {社員|しゃいん}のモラールを{高|たか}める. What is the chapter about?",
+            "zhHant": "一本管理書籍有一章叫「{社員|しゃいん}のモラールを{高|たか}める」。這一章在講什麼？"
+          },
+          "options": [
+            { "en": "Raising staff motivation and team spirit", "zhHant": "提高員工的士氣與團隊精神" },
+            { "en": "Making staff more honest and ethical", "zhHant": "讓員工更誠實、更有道德" },
+            { "en": "Raising staff salaries", "zhHant": "提高員工的薪水" },
+            { "en": "Teaching staff better manners", "zhHant": "教員工更好的禮儀" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "モラール (with a long ー) is morale: motivation and team spirit. Honesty and ethics would be モラル, the word it is so often confused with. Salaries and manners are not what either word means.",
+            "zhHant": "「モラール」（有長音「ー」）是士氣，也就是工作熱忱與團隊精神。誠實與道德是「モラル」，兩者很常被混淆。薪水和禮儀則不是這兩個詞的意思。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-08",
+          "ja": "{台風|たいふう}で{停電|ていでん}や{断水|だんすい}が{起|お}き、（　）の{復旧|ふっきゅう}に{三日|みっか}かかった。",
+          "options": ["ライフライン", "インバウンド", "リテラシー", "マンネリ"],
+          "answer": 0,
+          "translation": {
+            "en": "The typhoon caused power cuts and water outages, and it took three days to restore the utilities.",
+            "zhHant": "颱風造成停電和停水，維生管線花了三天才恢復。"
+          },
+          "explain": {
+            "en": "Electricity and water supplies are ライフライン in Japanese, and their repair after a disaster is {復旧|ふっきゅう}. インバウンド is foreign tourism, リテラシー is the ability to use something, and マンネリ is being in a rut; none of them can be restored after a typhoon.",
+            "zhHant": "電力和自來水在日語裡就是「ライフライン」，災後修復則是「{復旧|ふっきゅう}」。「インバウンド」是訪日觀光，「リテラシー」是運用能力，「マンネリ」是一成不變，都不是颱風後需要修復的東西。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-09",
+          "ask": {
+            "en": "A Japanese friend says {彼|かれ}はユニークな{人|ひと}だね。 What does she most likely mean?",
+            "zhHant": "日本朋友說：「{彼|かれ}はユニークな{人|ひと}だね。」她最可能是什麼意思？"
+          },
+          "options": [
+            { "en": "He's an amusing, original sort of person.", "zhHant": "他是個有趣、與眾不同的人。" },
+            { "en": "He's the only person who can do this job.", "zhHant": "他是唯一能做這份工作的人。" },
+            { "en": "He's lonely and has no friends.", "zhHant": "他很孤單，沒有朋友。" },
+            { "en": "He's a very serious, strict person.", "zhHant": "他是個非常嚴肅、嚴格的人。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In everyday Japanese ユニーク means unusual in an interesting or funny way. \"The only one\" is the English meaning of \"unique\", which ユニークな{人|ひと} does not usually carry; loneliness and strictness have nothing to do with the word.",
+            "zhHant": "日常日語的「ユニーク」是有趣、與眾不同的意思。『唯一』是英語 unique 的意思，「ユニークな{人|ひと}」通常沒有這層意思；孤單或嚴格也都和這個詞無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "office-wasei-eigo",
+      "title": { "en": "{和製英語|わせいえいご} at work and in the news", "zhHant": "職場與新聞中的「{和製英語|わせいえいご}」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "You have already met サラリーマン, ペーパードライバー and other {和製英語|わせいえいご}. The ones below belong to working life and the news. An English speaker would not understand them, and some name things that exist mainly in Japan.",
+            "zhHant": "你已經學過「サラリーマン」「ペーパードライバー」等「{和製英語|わせいえいご}」。下面這些屬於職場和新聞用語。英語母語者聽不懂，其中有些指的還是主要存在於日本的事物。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ワンマン",
+              "meaning": { "en": "(1) an autocratic boss who decides everything alone; (2) run by the driver alone (a bus or train)", "zhHant": "①獨斷獨行的老闆　②只有司機一人駕駛的（公車或電車）" },
+              "note": {
+                "en": "ワンマン{社長|しゃちょう} is a criticism. A ワンマンバス has no conductor, so you pay the driver. This is not the same idea as English \"one-man show\".",
+                "zhHant": "「ワンマン{社長|しゃちょう}」是批評。「ワンマンバス」沒有車掌，車資直接付給司機。和英語的 one-man show 意思不同。"
+              }
+            },
+            {
+              "ja": "ベースアップ",
+              "meaning": { "en": "raising the basic pay scale for all employees", "zhHant": "調高全體員工的基本薪資（調高底薪）" },
+              "note": {
+                "en": "Usually shortened to ベア, a key word in the spring wage talks every year: ベアを{実施|じっし}する. A normal individual pay rise is {昇給|しょうきゅう}.",
+                "zhHant": "通常縮寫成「ベア」，是每年春季勞資談判的關鍵詞：「ベアを{実施|じっし}する」。個人依年資或考績的加薪則是「{昇給|しょうきゅう}」。"
+              }
+            },
+            {
+              "ja": "サービス{残業|ざんぎょう}",
+              "meaning": { "en": "unpaid overtime", "zhHant": "無薪加班" },
+              "note": {
+                "en": "サービス here means \"free of charge\", as it does in shops. It is illegal, yet the word comes up again and again in news about working conditions.",
+                "zhHant": "這裡的「サービス」是『免費』的意思，和商店說的「サービス」一樣。這是違法的，卻經常出現在勞動條件的新聞裡。"
+              }
+            },
+            {
+              "ja": "アフターサービス",
+              "meaning": { "en": "after-sales service: repairs and support after you buy something", "zhHant": "售後服務" },
+              "note": {
+                "en": "English says \"after-sales service\" or \"customer support\". アフターサービスが{充実|じゅうじつ}している is a common selling point.",
+                "zhHant": "英語說 after-sales service 或 customer support。「アフターサービスが{充実|じゅうじつ}している」是常見的賣點。"
+              }
+            },
+            {
+              "ja": "キャッチコピー",
+              "meaning": { "en": "an advertising slogan, a tagline", "zhHant": "廣告標語" },
+              "note": {
+                "en": "Built from \"catch\" and \"copy\" (advertising text). English says \"slogan\" or \"tagline\".",
+                "zhHant": "由 catch 和 copy（廣告文案）組成。英語說 slogan 或 tagline。"
+              }
+            },
+            {
+              "ja": "ホームページ",
+              "meaning": { "en": "a website (the whole site)", "zhHant": "網站、官方網站" },
+              "note": {
+                "en": "In English a homepage is only the front page of a site; Japanese uses the word for the whole website: {詳|くわ}しくは{当社|とうしゃ}ホームページをご{覧|らん}ください.",
+                "zhHant": "英語 homepage 只是網站的首頁；日語則指整個網站：「{詳|くわ}しくは{当社|とうしゃ}ホームページをご{覧|らん}ください」。"
+              }
+            },
+            {
+              "ja": "クールビズ",
+              "meaning": { "en": "the summer campaign for light office clothes (no jacket or tie) to save energy", "zhHant": "夏季輕便服裝運動（不穿西裝外套、不打領帶以節省能源）" },
+              "note": {
+                "en": "Coined by the Ministry of the Environment in 2005. Offices set the air conditioning higher and staff dress lightly.",
+                "zhHant": "二〇〇五年由日本環境省提出。辦公室把冷氣溫度設定得高一些，員工穿著輕便的服裝上班。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "ワンマン{社長|しゃちょう}の{一声|ひとこえ}で、{会議|かいぎ}の{結論|けつろん}がひっくり{返|かえ}された。",
+              "en": "A single word from the autocratic president overturned the conclusion of the meeting.",
+              "zhHant": "獨斷獨行的社長一句話，就推翻了會議的結論。"
+            },
+            {
+              "ja": "{今年|ことし}の{春闘|しゅんとう}では、{多|おお}くの{大企業|だいきぎょう}がベアに{踏|ふ}み{切|き}った。",
+              "en": "In this year's spring wage talks, many large companies went ahead with raising their basic pay scales.",
+              "zhHant": "在今年的春季勞資談判中，許多大企業決定調高底薪。"
+            },
+            {
+              "ja": "サービス{残業|ざんぎょう}をなくすため、{勤務|きんむ}{時間|じかん}を{正確|せいかく}に{記録|きろく}する{会社|かいしゃ}が{増|ふ}えた。",
+              "en": "More companies now keep exact records of working hours to stamp out unpaid overtime.",
+              "zhHant": "為了杜絕無薪加班，越來越多公司精確記錄工作時數。"
+            },
+            {
+              "ja": "{値段|ねだん}は{少|すこ}し{高|たか}いが、アフターサービスが{充実|じゅうじつ}しているので、この{店|みせ}で{買|か}うことにした。",
+              "en": "It's a little more expensive, but the after-sales service is good, so I decided to buy it at this shop.",
+              "zhHant": "價格稍微貴一點，但售後服務很完善，所以我決定在這家店買。"
+            },
+            {
+              "ja": "{新商品|しんしょうひん}のキャッチコピーを{考|かんが}えるのに、{一週間|いっしゅうかん}もかかった。",
+              "en": "It took a whole week to come up with the slogan for the new product.",
+              "zhHant": "光是想新商品的廣告標語，就花了整整一個星期。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-loanwords-10",
+          "ja": "{社員|しゃいん}{全員|ぜんいん}の{基本給|きほんきゅう}を{一律|いちりつ}に{引|ひ}き{上|あ}げることを、（　）という。",
+          "options": ["ベースアップ", "サービス{残業|ざんぎょう}", "アフターサービス", "ワンマン"],
+          "answer": 0,
+          "translation": {
+            "en": "Raising the basic pay of every employee across the board is called a pay-scale raise.",
+            "zhHant": "將全體員工的基本薪資一律調高，就叫做調高底薪。"
+          },
+          "explain": {
+            "en": "Raising the whole pay scale is ベースアップ, or ベア. サービス{残業|ざんぎょう} is unpaid overtime, the opposite of more pay; アフターサービス is support after a sale, and ワンマン describes an autocratic boss or a driver-only bus.",
+            "zhHant": "調高整體薪資水準是「ベースアップ」，簡稱「ベア」。「サービス{残業|ざんぎょう}」是無薪加班，和加薪正好相反；「アフターサービス」是售後服務；「ワンマン」是形容獨斷的老闆或只有司機的公車。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-11",
+          "ask": {
+            "en": "An English-speaking colleague asks you what サービス{残業|ざんぎょう} is. Which explanation is right?",
+            "zhHant": "說英語的同事問你「サービス{残業|ざんぎょう}」是什麼。哪一個解釋正確？"
+          },
+          "options": [
+            { "en": "Overtime that the company does not pay for", "zhHant": "公司不支付加班費的加班" },
+            { "en": "Overtime spent serving customers", "zhHant": "為了服務顧客而加班" },
+            { "en": "Overtime paid at a higher rate", "zhHant": "以較高費率計薪的加班" },
+            { "en": "Volunteer work for the community after hours", "zhHant": "下班後為社區做的志工服務" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "サービス here means \"free\", as in これはサービスです in a shop: the employee works extra hours for nothing. It has nothing to do with serving customers, it is the opposite of higher pay, and it is not volunteering.",
+            "zhHant": "這裡的「サービス」是『免費』的意思，就像商店說「これはサービスです」一樣：員工白白多工作。它和服務顧客無關，和加給更多錢正好相反，也不是志工服務。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-12",
+          "ja": "{夏|なつ}の{間|あいだ}、{当社|とうしゃ}では（　）を{実施|じっし}しておりますので、ネクタイの{着用|ちゃくよう}は{不要|ふよう}です。",
+          "options": ["クールビズ", "ベースアップ", "アフターサービス", "キャッチコピー"],
+          "answer": 0,
+          "translation": {
+            "en": "During the summer our company is running the Cool Biz campaign, so there is no need to wear a tie.",
+            "zhHant": "夏季期間本公司實施輕便服裝運動，所以不需要打領帶。"
+          },
+          "explain": {
+            "en": "Going without a tie in summer is part of クールビズ. ベースアップ is a pay-scale raise, アフターサービス is after-sales support and キャッチコピー is a slogan; none of them explains why ties are not needed.",
+            "zhHant": "夏天不打領帶，正是「クールビズ」的內容。「ベースアップ」是調高底薪，「アフターサービス」是售後服務，「キャッチコピー」是廣告標語，都無法說明為什麼不必打領帶。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanji-or-katakana-official",
+      "title": { "en": "Kanji word or katakana word: what news and officials choose", "zhHant": "用漢字詞還是片假名詞：新聞與公家機關的選擇" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you compared loanwords with older Japanese words. At N1 the question is who prefers which. Newspapers and government offices write for everyone, so they often replace a hard loanword with a kanji word; in the 2000s the National Institute for Japanese Language and Linguistics even published suggestions for doing this. Headlines like kanji words for another reason as well: they are short.",
+            "zhHant": "N3 比較過外來語和傳統日語詞。到了 N1，要看的是誰偏好用哪一種。報紙和公家機關的文章是寫給所有人看的，所以常把難懂的外來語換成漢字詞；二〇〇〇年代，日本的國立國語研究所甚至發表過這類替換建議。標題偏好漢字詞還有另一個原因：字數少。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Katakana word", "zhHant": "片假名詞" },
+            { "en": "Kanji word", "zhHant": "漢字詞" },
+            { "en": "Who uses which", "zhHant": "誰用哪一個" }
+          ],
+          "rows": [
+            [
+              "アカウンタビリティ",
+              "{説明責任|せつめいせきにん}",
+              {
+                "en": "News and politicians almost always say {説明責任|せつめいせきにん}: {説明責任|せつめいせきにん}を{果|は}たす. The katakana word is mostly left to specialist writing.",
+                "zhHant": "新聞和政治人物幾乎都說「{説明責任|せつめいせきにん}」：「{説明責任|せつめいせきにん}を{果|は}たす」。片假名詞大多只出現在專業文章裡。"
+              }
+            ],
+            [
+              "ガイドライン",
+              "{指針|ししん}",
+              {
+                "en": "Both appear in the titles of official documents, but headlines prefer the shorter {指針|ししん}.",
+                "zhHant": "兩者都會出現在公文的標題裡，但新聞標題偏好較短的「{指針|ししん}」。"
+              }
+            ],
+            [
+              "スキーム",
+              "{枠組|わくぐ}み・{仕組|しく}み",
+              {
+                "en": "スキーム is business jargon for a plan or framework; news reports usually write {枠組|わくぐ}み or {仕組|しく}み.",
+                "zhHant": "「スキーム」是商場術語，指計畫或架構；新聞報導通常寫「{枠組|わくぐ}み」或「{仕組|しく}み」。"
+              }
+            ],
+            [
+              "ストライキ",
+              "{同盟罷業|どうめいひぎょう}",
+              {
+                "en": "The other way round: the kanji term survives in legal texts, while news reports and everyone else say ストライキ or スト.",
+                "zhHant": "情況正好相反：漢字詞只留在法律條文裡，新聞報導和一般人都說「ストライキ」或「スト」。"
+              }
+            ],
+            [
+              "コンピューター",
+              "{電子計算機|でんしけいさんき}",
+              {
+                "en": "Laws still say {電子計算機|でんしけいさんき}, but nobody uses it in conversation.",
+                "zhHant": "法律條文至今仍寫「{電子計算機|でんしけいさんき}」，但日常對話中沒有人這樣說。"
+              }
+            ],
+            [
+              "パブリックコメント",
+              "{意見公募手続|いけんこうぼてつづき}",
+              {
+                "en": "The law calls it {意見公募手続|いけんこうぼてつづき}, but ministry websites and the news say パブリックコメント or パブコメ.",
+                "zhHant": "法律上叫「{意見公募手続|いけんこうぼてつづき}」，但各部會的網站和新聞都說「パブリックコメント」或「パブコメ」。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "So the rule is not \"kanji is always more formal\". A kanji word wins when it is shorter and clear to everyone; a katakana word wins when the kanji word sounds old or legal, or when there is no good kanji word at all, as with ワクチン.",
+            "zhHant": "所以規則並不是『漢字詞一定比較正式』。漢字詞較短、人人都看得懂時，就用漢字詞；漢字詞聽起來老派或像法律用語，或根本沒有合適的漢字詞時（例如「ワクチン」），就用片假名詞。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{首相|しゅしょう}は{疑惑|ぎわく}について{説明責任|せつめいせきにん}を{果|は}たすべきだ。",
+              "en": "The prime minister should fully account for himself over the allegations.",
+              "zhHant": "首相應該針對這起疑雲，善盡向大眾說明的責任。"
+            },
+            {
+              "ja": "{鉄道|てつどう}の{労働|ろうどう}{組合|くみあい}が、{賃上|ちんあ}げを{求|もと}めてストに{突入|とつにゅう}した。",
+              "en": "The railway workers' union went on strike to demand higher wages.",
+              "zhHant": "鐵路工會為了要求加薪，展開了罷工。"
+            },
+            {
+              "ja": "{新|あたら}しい{規則|きそく}の{案|あん}について、{国|くに}がパブリックコメントを{募集|ぼしゅう}している。",
+              "en": "The government is inviting public comments on the draft of the new regulations.",
+              "zhHant": "政府正針對新規定的草案，公開徵求民眾意見。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-loanwords-13",
+          "ja": "{不祥事|ふしょうじ}を{起|お}こした{議員|ぎいん}は、{記者|きしゃ}{会見|かいけん}を{開|ひら}いて（　）を{果|は}たすべきだ。",
+          "options": ["{説明責任|せつめいせきにん}", "{意見公募|いけんこうぼ}", "{電子計算機|でんしけいさんき}", "{同盟罷業|どうめいひぎょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "The politician involved in the scandal should hold a press conference and account for himself.",
+            "zhHant": "鬧出醜聞的議員應該召開記者會，善盡說明的責任。"
+          },
+          "explain": {
+            "en": "Explaining yourself to the public is {説明責任|せつめいせきにん}を{果|は}たす, the news word for アカウンタビリティ. {意見公募|いけんこうぼ} is a call for public comments, {電子計算機|でんしけいさんき} is the legal word for a computer and {同盟罷業|どうめいひぎょう} the legal word for a strike; none of them is something a politician \"fulfils\".",
+            "zhHant": "向大眾說明清楚是「{説明責任|せつめいせきにん}を{果|は}たす」，也就是新聞對「アカウンタビリティ」的說法。「{意見公募|いけんこうぼ}」是公開徵求意見，「{電子計算機|でんしけいさんき}」是法律上的『電腦』，「{同盟罷業|どうめいひぎょう}」是法律上的『罷工』，都不是議員要『履行』的東西。"
+          }
+        },
+        {
+          "id": "n1-q-loanwords-14",
+          "ask": {
+            "en": "Which statement about kanji words and katakana words in Japanese news and official writing is true?",
+            "zhHant": "關於日本新聞和公文裡的漢字詞與片假名詞，哪一個說法正確？"
+          },
+          "options": [
+            { "en": "A kanji word is preferred when it is short and clear, but katakana wins when the kanji word sounds old or legal.", "zhHant": "漢字詞較短又清楚時會優先使用，但漢字詞聽起來老派或像法律用語時，就改用片假名詞。" },
+            { "en": "Newspapers never use katakana loanwords.", "zhHant": "報紙從來不用片假名外來語。" },
+            { "en": "Laws are always written with the newest katakana words.", "zhHant": "法律條文一定使用最新的片假名詞。" },
+            { "en": "A kanji word is always more formal than a katakana word.", "zhHant": "漢字詞一定比片假名詞正式。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "News prefers {説明責任|せつめいせきにん} to アカウンタビリティ, but says スト rather than the legal {同盟罷業|どうめいひぎょう}. Newspapers use plenty of katakana, laws keep old kanji terms like {電子計算機|でんしけいさんき}, and kanji is not automatically the more formal choice.",
+            "zhHant": "新聞偏好「{説明責任|せつめいせきにん}」而不用「アカウンタビリティ」，卻說「スト」而不用法律上的「{同盟罷業|どうめいひぎょう}」。報紙其實用很多片假名；法律保留了「{電子計算機|でんしけいさんき}」這類舊的漢字詞；漢字詞也不一定比較正式。"
+          }
+        }
+      ]
+    }
+  ]
+}
