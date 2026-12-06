@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n1-g-111",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜しまつだ",
+    "formation": "V辞書形（Vない形も）+ しまつだ（始末だ）；この／あの + しまつだ",
+    "meaning": {
+      "en": "end up (doing something bad); and now it has come to …",
+      "zhHant": "（落到）…的地步；最後竟然…"
+    },
+    "explanation": {
+      "en": "After describing how things went from bad to worse, しまつだ presents the final, worst result with exasperation: 遅刻を繰り返し、ついには無断で欠勤する始末だ ('He kept coming in late, and now he even skips work without notice'). 始末 means 'how things turned out (badly)'. It follows the dictionary form and often comes with とうとう, ついには or まで; この始末だ means 'and look how it has ended up'.",
+      "zhHant": "「しまつだ」先描述事情每況愈下，最後帶著無奈或不滿說出最糟的結果：「遅刻を繰り返し、ついには無断で欠勤する始末だ」（一再遲到，最後甚至無故曠職）。「始末」是『（不好的）結局』的意思。接在動詞辭書形後面，常和「とうとう」「ついには」「まで」一起用；「この始末だ」意思是『結果搞成這副德性』。"
+    },
+    "notes": {
+      "en": "It expresses the speaker's criticism or exasperation and is used in both speech and writing; it is never used for a good outcome. Compare あげく (N2) and 末 (N2): AあげくB and A末(に)B join a long process A to its result B, and 末 can be neutral or positive (悩んだ末に決めた), while しまつだ ends the sentence and labels the latest development as shameful. Write it 始末だ or しまつだ, and don't confuse it with 始末する ('deal with, dispose of') or 後始末 ('clearing up afterwards').",
+      "zhHant": "表達說話者的批評或無奈，口語和書面都用；絕不用於好的結果。請比較 N2 的「あげく」和「末」：「AあげくB」「A末（に）B」把漫長的過程A和結果B連接起來，而且「末」可以是中性或正面的（「悩んだ末に決めた」）；「しまつだ」則放在句尾，把最新的發展評為不像話。可寫成「始末だ」或「しまつだ」，不要和「始末する」（處理、收拾）或「後始末」（善後）混淆。"
+    },
+    "keys": ["(始末|しまつ)(だ|です|である|か)"],
+    "examples": [
+      {
+        "ja": "息子は毎晩遅くまでゲームをして、とうとう学校まで休む始末だ。",
+        "furigana": "{息子|むすこ}は{毎晩|まいばん}{遅|おそ}くまでゲームをして、とうとう{学校|がっこう}まで{休|やす}む{始末|しまつ}だ。",
+        "en": "My son plays video games until late every night, and now he's even started skipping school.",
+        "zhHant": "兒子每天晚上都打電動打到很晚，最後竟然連學校都不去了。"
+      },
+      {
+        "ja": "彼は何度注意しても書類の誤りが直らず、最近では取引先の名前まで間違える始末です。",
+        "furigana": "{彼|かれ}は{何度|なんど}{注意|ちゅうい}しても{書類|しょるい}の{誤|あやま}りが{直|なお}らず、{最近|さいきん}では{取引先|とりひきさき}の{名前|なまえ}まで{間違|まちが}える{始末|しまつ}です。",
+        "en": "No matter how often I warn him, the mistakes in his documents don't stop. Lately he's even been getting clients' names wrong.",
+        "zhHant": "不管提醒他多少次，文件裡的錯誤都改不掉，最近甚至連客戶的名字都寫錯了。"
+      },
+      {
+        "ja": "新しいシステムは操作が複雑すぎて、導入から一か月たった今でも、マニュアルなしでは誰も使えない始末である。",
+        "furigana": "{新|あたら}しいシステムは{操作|そうさ}が{複雑|ふくざつ}すぎて、{導入|どうにゅう}から{一|いっ}か{月|げつ}たった{今|いま}でも、マニュアルなしでは{誰|だれ}も{使|つか}えない{始末|しまつ}である。",
+        "en": "The new system is so complicated that even now, a month after it was introduced, nobody can use it without the manual.",
+        "zhHant": "新系統操作太複雜，導入一個月後的現在，沒有說明書還是沒人會用。"
+      },
+      {
+        "ja": "あれだけ自信満々だったのに、結局この始末か。",
+        "furigana": "あれだけ{自信|じしん}{満々|まんまん}だったのに、{結局|けっきょく}この{始末|しまつ}か。",
+        "en": "You were so full of confidence, and this is how it ends up?",
+        "zhHant": "之前那麼信心滿滿，結果就搞成這副德性？"
+      }
+    ],
+    "similar": ["n2-g-131", "n2-g-132", "n2-g-134"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "兄は借金を重ねたあげく、とうとう親の家まで（　）始末だ。",
+        "furigana": "{兄|あに}は{借金|しゃっきん}を{重|かさ}ねたあげく、とうとう{親|おや}の{家|いえ}まで（　）{始末|しまつ}だ。",
+        "options": ["{売|う}り{払|はら}い", "{売|う}り{払|はら}って", "{売|う}り{払|はら}う", "{売|う}り{払|はら}おう"],
+        "answer": 2,
+        "en": "My brother kept piling up debts, and in the end he even sold off our parents' house.",
+        "zhHant": "哥哥債台高築，最後竟然連父母的房子都賣掉了。"
+      },
+      {
+        "kind": "form",
+        "ja": "部下は報告を怠ったうえに、ミスを指摘されると逆に（　）。",
+        "furigana": "{部下|ぶか}は{報告|ほうこく}を{怠|おこた}ったうえに、ミスを{指摘|してき}されると{逆|ぎゃく}に（　）。",
+        "options": ["{開|ひら}き{直|なお}る{始末|しまつ}だ", "{開|ひら}き{直|なお}るにかたくない", "{開|ひら}き{直|なお}るばかりになっている", "{開|ひら}き{直|なお}るに{足|た}る"],
+        "answer": 0,
+        "en": "My subordinate failed to report, and when I pointed out his mistake, he actually turned defiant.",
+        "zhHant": "部屬不但沒有報告，被指出錯誤時反而理直氣壯起來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{遅刻|ちこく}が{多|おお}いうえに、{最近|さいきん}では{会議|かいぎ}の{最中|さいちゅう}に",
+        "pieces": ["{居眠|いねむ}り", "まで", "する", "{始末|しまつ}"],
+        "suffix": "だ。",
+        "en": "He's often late, and lately he's even been dozing off in the middle of meetings.",
+        "zhHant": "他不但常遲到，最近甚至在開會時打起瞌睡來了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-112",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜でなくてなんだろう",
+    "formation": "N + でなくてなんだろう（か）／でなくてなんであろう（か）",
+    "meaning": {
+      "en": "if this isn't …, what is?; this is nothing other than …",
+      "zhHant": "這不是…又是什麼呢；這正是…"
+    },
+    "explanation": {
+      "en": "This rhetorical question insists that something can only be called N: これが愛でなくてなんだろう ('If this isn't love, what is?'). It expresses the speaker's strong, emotional conviction, usually in the frame これ／それが N でなくてなんだろう(か). でなくてなんであろうか is a more literary version, and the second half can also be rephrased: これが無謀でなくて、何を無謀と言うのか.",
+      "zhHant": "這個反問句強調某事只能稱為N：「これが愛でなくてなんだろう」（這不是愛又是什麼呢）。表達說話者強烈而帶有情感的確信，通常用「これ／それが N でなくてなんだろう（か）」的句型。「でなくてなんであろうか」是更文言的說法，後半句也可以換個說法：「これが無謀でなくて、何を無謀と言うのか」。"
+    },
+    "notes": {
+      "en": "It is literary and emphatic, found in essays, speeches, novels and editorials; in everyday conversation it sounds theatrical. N is usually a weighty word such as 運命, 奇跡, 愛, 勇気, 犯罪 or 裏切り. Compare にほかならない (N2), which also means 'nothing but' but is a calm, logical statement (成功は努力の結果にほかならない), and ことか (N2), an exclamation of degree (どれほど心配したことか). Chinese 『這不是…是什麼』 works the same way.",
+      "zhHant": "屬於文學性、強調的說法，見於隨筆、演講、小說和社論；在日常對話中使用會顯得很戲劇化。N通常是「運命」「奇跡」「愛」「勇気」「犯罪」「裏切り」等分量很重的詞。請比較：N2 的「にほかならない」也是『正是…』，但屬於冷靜、合乎邏輯的斷定（「成功は努力の結果にほかならない」）；N2 的「ことか」則是感嘆程度之深（「どれほど心配したことか」）。中文的『這不是…是什麼』用法相同。"
+    },
+    "keys": ["でなくて(なん|何)(だろう|であろう)"],
+    "examples": [
+      {
+        "ja": "見ず知らずの子どものために、ためらわず川に飛び込む。これが勇気でなくてなんだろう。",
+        "furigana": "{見|み}ず{知|し}らずの{子|こ}どものために、ためらわず{川|かわ}に{飛|と}び{込|こ}む。これが{勇気|ゆうき}でなくてなんだろう。",
+        "en": "To leap into a river without hesitation for a child you've never met—if that isn't courage, what is?",
+        "zhHant": "為了素不相識的孩子毫不猶豫地跳進河裡。這不是勇氣又是什麼呢？"
+      },
+      {
+        "ja": "絶望的と言われた状況から、乗員全員が無事に救出された。これが奇跡でなくてなんであろうか。",
+        "furigana": "{絶望的|ぜつぼうてき}と{言|い}われた{状況|じょうきょう}から、{乗員|じょういん}{全員|ぜんいん}が{無事|ぶじ}に{救出|きゅうしゅつ}された。これが{奇跡|きせき}でなくてなんであろうか。",
+        "en": "Every crew member was rescued safely from a situation everyone called hopeless. If this is not a miracle, what is?",
+        "zhHant": "在被認為毫無希望的情況下，全體機組人員都平安獲救。這不是奇蹟又是什麼呢？"
+      },
+      {
+        "ja": "弱い立場にある高齢者から老後の資金をだまし取るなど、卑劣な犯罪でなくてなんだろうか。",
+        "furigana": "{弱|よわ}い{立場|たちば}にある{高齢者|こうれいしゃ}から{老後|ろうご}の{資金|しきん}をだまし{取|と}るなど、{卑劣|ひれつ}な{犯罪|はんざい}でなくてなんだろうか。",
+        "en": "Swindling vulnerable elderly people out of their retirement savings—what is that if not a despicable crime?",
+        "zhHant": "從處於弱勢的老人手中騙走養老金，這不是卑劣的犯罪又是什麼呢？"
+      },
+      {
+        "ja": "二十年ぶりに旅先の小さな駅で再会するなんて、運命でなくてなんだろう。",
+        "furigana": "{二十年|にじゅうねん}ぶりに{旅先|たびさき}の{小|ちい}さな{駅|えき}で{再会|さいかい}するなんて、{運命|うんめい}でなくてなんだろう。",
+        "en": "Meeting again after twenty years at a small station on a trip—if that isn't fate, what is?",
+        "zhHant": "睽違二十年，竟在旅途中的小車站重逢，這不是命運又是什麼呢？"
+      }
+    ],
+    "similar": ["n2-g-090", "n2-g-101", "n2-g-091"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は三十年間、無報酬で地域の子どもたちに勉強を教え続けてきた。これが献身（　）なんだろう。",
+        "furigana": "{彼女|かのじょ}は{三十年間|さんじゅうねんかん}、{無報酬|むほうしゅう}で{地域|ちいき}の{子|こ}どもたちに{勉強|べんきょう}を{教|おし}え{続|つづ}けてきた。これが{献身|けんしん}（　）なんだろう。",
+        "options": ["ばかりで", "どころか", "でなくて", "にしては"],
+        "answer": 2,
+        "en": "For thirty years she has taught the local children without pay. If this isn't devotion, what is?",
+        "zhHant": "三十年來，她不求回報地持續教導社區的孩子們讀書。這不是奉獻又是什麼呢？"
+      },
+      {
+        "kind": "form",
+        "ja": "家族の反対を押し切り、全財産を一つの事業につぎ込んだ。これが無謀（　）、何を無謀と言うのだろう。",
+        "furigana": "{家族|かぞく}の{反対|はんたい}を{押|お}し{切|き}り、{全財産|ぜんざいさん}を{一|ひと}つの{事業|じぎょう}につぎ{込|こ}んだ。これが{無謀|むぼう}（　）、{何|なに}を{無謀|むぼう}と{言|い}うのだろう。",
+        "options": ["であって", "でなくて", "でこそ", "なれば"],
+        "answer": 1,
+        "en": "He overrode his family's objections and sank his entire fortune into one business. If this isn't reckless, what could you call reckless?",
+        "zhHant": "他不顧家人反對，把全部財產都投入一項事業。這不叫魯莽，什麼才叫魯莽？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一瞬|いっしゅん}の{判断|はんだん}で{乗客|じょうきゃく}{全員|ぜんいん}の{命|いのち}を{救|すく}った{彼|かれ}の{行動|こうどう}。",
+        "pieces": ["これが", "{英雄的|えいゆうてき}{行為|こうい}で", "なくて", "なん"],
+        "suffix": "だろう。",
+        "en": "His split-second decision saved the lives of every passenger. If that isn't heroism, what is?",
+        "zhHant": "他在一瞬間做出判斷，救了全體乘客的性命。這不是英雄之舉又是什麼呢？"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-113",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜にかたくない",
+    "formation": "N（想像・理解）+ にかたくない；V辞書形（想像する・察する）+ にかたくない（「に難くない」とも書く）",
+    "meaning": {
+      "en": "it is not hard to (imagine/understand) …",
+      "zhHant": "不難（想像／理解）…"
+    },
+    "explanation": {
+      "en": "にかたくない says that, given the situation, something is easy to imagine or understand: 遺族の悲しみは想像にかたくない ('It isn't hard to imagine the grief of the bereaved'). かたい is 難い ('difficult'), so the phrase literally means 'not difficult to …'. It is used with a small set of words: 想像にかたくない, 察するにかたくない, 理解にかたくない.",
+      "zhHant": "「にかたくない」表示從當時的情況來看，某事很容易想像或理解：「遺族の悲しみは想像にかたくない」（不難想像遺族的悲痛）。「かたい」就是「難い」（困難），所以字面上是『不難…』。只搭配少數幾個詞：「想像にかたくない」「察するにかたくない」「理解にかたくない」。"
+    },
+    "notes": {
+      "en": "It is formal and written, common in news commentary, essays and reports; in conversation say 簡単に想像できる or 容易に想像がつく. It only goes with words of imagining and understanding, never with actions (✗ 作るにかたくない, ✗ 説明にかたくない). Don't confuse it with がたい (N2, 'hard to': 信じがたい), which means the opposite and attaches to the ます-stem. What is imagined is usually someone else's feelings or hardship, or a likely consequence.",
+      "zhHant": "屬於正式的書面用語，常見於新聞評論、論說文和報告；日常對話說「簡単に想像できる」或「容易に想像がつく」。只能搭配表示想像、理解的詞，不能接動作（✗「作るにかたくない」、✗「説明にかたくない」）。不要和 N2 的「がたい」（難以…：「信じがたい」）混淆，它的意思正好相反，而且接在「ます」形語幹後面。想像的內容通常是別人的心情、辛苦，或可能出現的後果。"
+    },
+    "keys": ["に(かた|難)くな(い|かった)"],
+    "examples": [
+      {
+        "ja": "住み慣れた家を突然失った被災者の不安がどれほど大きいかは、想像にかたくない。",
+        "furigana": "{住|す}み{慣|な}れた{家|いえ}を{突然|とつぜん}{失|うしな}った{被災者|ひさいしゃ}の{不安|ふあん}がどれほど{大|おお}きいかは、{想像|そうぞう}にかたくない。",
+        "en": "It isn't hard to imagine how anxious the victims must be, having suddenly lost the homes they had lived in for so long.",
+        "zhHant": "不難想像，突然失去住慣了的家的受災者們心中有多麼不安。"
+      },
+      {
+        "ja": "十年もの間、たった一人で親の介護を続けてきた彼女の苦労は、察するにかたくない。",
+        "furigana": "{十年|じゅうねん}もの{間|あいだ}、たった{一人|ひとり}で{親|おや}の{介護|かいご}を{続|つづ}けてきた{彼女|かのじょ}の{苦労|くろう}は、{察|さっ}するにかたくない。",
+        "en": "It is easy to sense the hardship she has endured, caring for her parent all by herself for ten years.",
+        "zhHant": "她獨自一人照顧父母長達十年，其中的辛苦不難體會。"
+      },
+      {
+        "ja": "物価の上昇がこのまま続けば、個人消費が冷え込むであろうことは想像に難くない。",
+        "furigana": "{物価|ぶっか}の{上昇|じょうしょう}がこのまま{続|つづ}けば、{個人|こじん}{消費|しょうひ}が{冷|ひ}え{込|こ}むであろうことは{想像|そうぞう}に{難|かた}くない。",
+        "en": "It is not hard to imagine that if prices keep rising like this, consumer spending will cool.",
+        "zhHant": "不難想像，物價若持續上漲，個人消費將會萎縮。"
+      },
+      {
+        "ja": "職場の環境を見れば、彼が転職を決意した理由も理解にかたくない。",
+        "furigana": "{職場|しょくば}の{環境|かんきょう}を{見|み}れば、{彼|かれ}が{転職|てんしょく}を{決意|けつい}した{理由|りゆう}も{理解|りかい}にかたくない。",
+        "en": "Once you see what his workplace is like, it isn't hard to understand why he decided to change jobs.",
+        "zhHant": "看看他職場的環境，就不難理解他決定換工作的理由。"
+      }
+    ],
+    "similar": ["n2-g-109", "n1-g-081", "n2-g-096"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "初めての海外赴任で、彼がどれほど心細かったかは想像（　）かたくない。",
+        "furigana": "{初|はじ}めての{海外|かいがい}{赴任|ふにん}で、{彼|かれ}がどれほど{心細|こころぼそ}かったかは{想像|そうぞう}（　）かたくない。",
+        "options": ["が", "を", "で", "に"],
+        "answer": 3,
+        "en": "It isn't hard to imagine how lonely and uneasy he must have felt on his first posting abroad.",
+        "zhHant": "不難想像他第一次被派駐海外時有多麼徬徨無助。"
+      },
+      {
+        "kind": "form",
+        "ja": "長年勤めた会社を突然解雇された彼の無念さは、（　）にかたくない。",
+        "furigana": "{長年|ながねん}{勤|つと}めた{会社|かいしゃ}を{突然|とつぜん}{解雇|かいこ}された{彼|かれ}の{無念|むねん}さは、（　）にかたくない。",
+        "options": ["{察|さっ}する", "{察|さっ}して", "{察|さっ}した", "{察|さっ}しよう"],
+        "answer": 0,
+        "en": "It's easy to sense his bitterness at being suddenly fired from the company he had worked at for years.",
+        "zhHant": "不難體會他突然被服務多年的公司解僱時的不甘。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{長年|ながねん}の{夢|ゆめ}を{絶|た}たれた{選手|せんしゅ}の",
+        "pieces": ["{悔|くや}しさは", "{想像|そうぞう}", "に", "かたく"],
+        "suffix": "ない。",
+        "en": "It isn't hard to imagine the frustration of an athlete whose long-held dream has been crushed.",
+        "zhHant": "不難想像長年的夢想被斷送的選手有多麼不甘心。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-114",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜（よ）うにも〜ない",
+    "formation": "V意向形 + にも + V可能形の否定（同じ動詞を繰り返すことが多い）：行こうにも行けない；する → しようにもできない",
+    "meaning": {
+      "en": "even if one wants to …, one can't; try as one might, one can't",
+      "zhHant": "想…也沒辦法…；即使想…也…不了"
+    },
+    "explanation": {
+      "en": "AようにもAない says that someone wants or tries to do something, but circumstances make it impossible: 電車が止まっていて、帰ろうにも帰れない ('The trains have stopped, so I can't get home even though I want to'). Put the verb in the volitional form plus にも and usually repeat it in the negative potential; する becomes しようにもできない. The reason is often given first, and ようがない can also follow (連絡しようにも連絡のしようがない).",
+      "zhHant": "「AようにもAない」表示想做或試著做某事，卻因為情況所限而做不到：「電車が止まっていて、帰ろうにも帰れない」（電車停駛了，想回家也回不去）。動詞用意向形加「にも」，後面通常重複同一個動詞的可能形否定；「する」則變成「しようにもできない」。前面常先說明原因，後面也可以接「ようがない」（「連絡しようにも連絡のしようがない」）。"
+    },
+    "notes": {
+      "en": "It is used in both speech and writing. The obstacle is an outside circumstance, not lack of will: compare わけにはいかない (N3), where you can't because of social or moral reasons, and ようがない (N2), which simply says there is no means, without the idea of wanting to. Remember the volitional form (行こう, 食べよう); the related idiom 行くに行けない uses the dictionary form + に, without も. English 'try as I might, I couldn't …' and Chinese 『想…也…不了』 are close matches.",
+      "zhHant": "口語和書面都會用。阻礙來自外在情況，而不是缺乏意願：請比較 N3 的「わけにはいかない」，那是因為社會或道德上的理由而不能做；N2 的「ようがない」只是單純表示沒有方法，沒有『想做』的意思。記得要用意向形（「行こう」「食べよう」）；意思相近的慣用說法「行くに行けない」則是辭書形加「に」，沒有「も」。中文的『想…也…不了』非常貼切。"
+    },
+    "keys": ["(ろう|おう|こう|ごう|そう|とう|のう|ぼう|もう|よう)にも(?!な)"],
+    "examples": [
+      {
+        "ja": "台風で飛行機が全便欠航となり、東京に戻ろうにも戻れない。",
+        "furigana": "{台風|たいふう}で{飛行機|ひこうき}が{全便|ぜんびん}{欠航|けっこう}となり、{東京|とうきょう}に{戻|もど}ろうにも{戻|もど}れない。",
+        "en": "Every flight has been cancelled because of the typhoon, so I can't get back to Tokyo even though I want to.",
+        "zhHant": "因為颱風，所有航班都停飛了，想回東京也回不去。"
+      },
+      {
+        "ja": "本人の連絡先がわからないので、謝ろうにも謝りようがない。",
+        "furigana": "{本人|ほんにん}の{連絡先|れんらくさき}がわからないので、{謝|あやま}ろうにも{謝|あやま}りようがない。",
+        "en": "I don't know how to contact him, so even though I want to apologise, I have no way of doing so.",
+        "zhHant": "不知道他本人的聯絡方式，想道歉也無從道歉。"
+      },
+      {
+        "ja": "会議の雰囲気が重苦しくて、反対意見を言おうにも言い出せなかった。",
+        "furigana": "{会議|かいぎ}の{雰囲気|ふんいき}が{重苦|おもくる}しくて、{反対|はんたい}{意見|いけん}を{言|い}おうにも{言|い}い{出|だ}せなかった。",
+        "en": "The atmosphere in the meeting was so oppressive that, although I wanted to object, I couldn't bring myself to speak up.",
+        "zhHant": "會議的氣氛很沉重，想提出反對意見也說不出口。"
+      },
+      {
+        "ja": "締め切りが迫っているのに資料が届かず、作業を進めようにも進められない。",
+        "furigana": "{締|し}め{切|き}りが{迫|せま}っているのに{資料|しりょう}が{届|とど}かず、{作業|さぎょう}を{進|すす}めようにも{進|すす}められない。",
+        "en": "The deadline is approaching, but the materials haven't arrived, so I can't get on with the work even if I want to.",
+        "zhHant": "截止日期迫在眉睫，資料卻還沒送到，想推進工作也沒辦法。"
+      }
+    ],
+    "similar": ["n2-g-112", "n3-g-032", "n2-g-111"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "足を骨折してしまい、（　）にも歩けない。",
+        "furigana": "{足|あし}を{骨折|こっせつ}してしまい、（　）にも{歩|ある}けない。",
+        "options": ["{歩|ある}いて", "{歩|ある}け", "{歩|ある}かず", "{歩|ある}こう"],
+        "answer": 3,
+        "en": "I've broken my leg, so I can't walk even if I want to.",
+        "zhHant": "我腳骨折了，想走也走不了。"
+      },
+      {
+        "kind": "particle",
+        "ja": "パスワードを忘れてしまったので、ログインしよう（　）できない。",
+        "furigana": "パスワードを{忘|わす}れてしまったので、ログインしよう（　）できない。",
+        "options": ["では", "にも", "なら", "から"],
+        "answer": 1,
+        "en": "I've forgotten my password, so I can't log in even though I want to.",
+        "zhHant": "我忘了密碼，想登入也登入不了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会議中|かいぎちゅう}で、{家族|かぞく}からの{電話|でんわ}に",
+        "pieces": ["{出|で}よう", "にも", "{出|で}られ", "なかった"],
+        "suffix": "。",
+        "en": "I was in a meeting, so I couldn't answer the call from my family even though I wanted to.",
+        "zhHant": "因為在開會，家人打來的電話我想接也沒辦法接。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-115",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜にもほどがある",
+    "formation": "N／な形容詞語幹／い形容詞辞書形／V辞書形 + にもほどがある（「にも程がある」とも書く）",
+    "meaning": {
+      "en": "there's a limit to …; that's going too far",
+      "zhHant": "…也該有個限度；太過分了"
+    },
+    "explanation": {
+      "en": "にもほどがある criticises something as having gone far beyond acceptable limits: 冗談にもほどがある ('That's taking a joke too far'). ほど here means 'limit, proper degree', so the phrase literally says 'even … has its limits'. It attaches to nouns, adjectives and verbs: 失礼にもほどがある, ずうずうしいにもほどがある, 人をばかにするにもほどがある.",
+      "zhHant": "「にもほどがある」批評某事已遠遠超過可以接受的限度：「冗談にもほどがある」（開玩笑也要有個限度）。這裡的「ほど」是『限度、分寸』的意思，所以字面上是『…也有個限度』。可接名詞、形容詞、動詞：「失礼にもほどがある」「ずうずうしいにもほどがある」「人をばかにするにもほどがある」。"
+    },
+    "notes": {
+      "en": "It is spoken and emotional (also common in columns and online comments), and said to someone's face it is a strong rebuke. It is often preceded by なんて or とは, which point to the outrageous act. Compare すぎる, a neutral 'too much', 極まりない (N1), which is formal and written (失礼極まりない), and もいいところだ (N1), a casual 'utterly' (迷惑もいいところだ).",
+      "zhHant": "這是帶有情緒的口語說法（專欄或網路留言中也很常見），當面對人說時是很重的責備。前面常有「なんて」或「とは」，指出那件離譜的事。請比較：「すぎる」是中性的『太…』；N1 的「極まりない」是正式的書面用語（「失礼極まりない」）；N1 的「もいいところだ」則是口語的『簡直…透了』（「迷惑もいいところだ」）。"
+    },
+    "keys": ["にも(ほど|程)がある"],
+    "examples": [
+      {
+        "ja": "人の失敗を会議の場で笑いものにするなんて、悪ふざけにもほどがある。",
+        "furigana": "{人|ひと}の{失敗|しっぱい}を{会議|かいぎ}の{場|ば}で{笑|わら}いものにするなんて、{悪|わる}ふざけにもほどがある。",
+        "en": "Making fun of someone's mistake in front of a meeting is taking a joke way too far.",
+        "zhHant": "在會議上拿別人的失敗當笑柄，惡作劇也該有個限度。"
+      },
+      {
+        "ja": "約束の時間に二時間も遅れてきて謝りもしないとは、失礼にもほどがある。",
+        "furigana": "{約束|やくそく}の{時間|じかん}に{二時間|にじかん}も{遅|おく}れてきて{謝|あやま}りもしないとは、{失礼|しつれい}にもほどがある。",
+        "en": "Turning up two hours late and not even apologising—that's beyond rude.",
+        "zhHant": "約好的時間遲到了兩個小時還不道歉，真是太失禮了。"
+      },
+      {
+        "ja": "一度会っただけの人に百万円貸してくれだなんて、ずうずうしいにもほどがある。",
+        "furigana": "{一度|いちど}{会|あ}っただけの{人|ひと}に{百万円|ひゃくまんえん}{貸|か}してくれだなんて、ずうずうしいにもほどがある。",
+        "en": "Asking someone you've met only once to lend you a million yen? The nerve of it!",
+        "zhHant": "竟然向只見過一次面的人借一百萬日圓，臉皮厚也該有個限度。"
+      },
+      {
+        "ja": "締め切り前日になって企画の全面変更を求めるとは、人をばかにするにもほどがあるのではないか。",
+        "furigana": "{締|し}め{切|き}り{前日|ぜんじつ}になって{企画|きかく}の{全面|ぜんめん}{変更|へんこう}を{求|もと}めるとは、{人|ひと}をばかにするにもほどがあるのではないか。",
+        "en": "Demanding a complete overhaul of the project the day before the deadline—isn't that treating us with utter contempt?",
+        "zhHant": "截止前一天才要求企畫全面修改，這不是太瞧不起人了嗎？"
+      }
+    ],
+    "similar": ["n1-g-027", "n1-g-128", "n1-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "財布を三回もなくすなんて、（　）にもほどがあるよ。",
+        "furigana": "{財布|さいふ}を{三回|さんかい}もなくすなんて、（　）にもほどがあるよ。",
+        "options": ["{不注意|ふちゅうい}な", "{不注意|ふちゅうい}だ", "{不注意|ふちゅうい}", "{不注意|ふちゅうい}で"],
+        "answer": 2,
+        "en": "Losing your wallet three times? That's way too careless.",
+        "zhHant": "錢包竟然掉了三次，粗心也該有個限度吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "店員に土下座を強要するなんて、横暴（　）。",
+        "furigana": "{店員|てんいん}に{土下座|どげざ}を{強要|きょうよう}するなんて、{横暴|おうぼう}（　）。",
+        "options": ["にかたくない", "べくもない", "ずにはすまない", "にもほどがある"],
+        "answer": 3,
+        "en": "Forcing a shop assistant to kneel and bow to the floor? That's outrageously high-handed.",
+        "zhHant": "竟然強迫店員下跪道歉，蠻橫也該有個限度。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{人|ひと}の{日記|にっき}を{勝手|かって}に{読|よ}んで",
+        "pieces": ["ネットに", "{載|の}せる", "なんて", "{非常識|ひじょうしき}にも"],
+        "suffix": "ほどがある。",
+        "en": "Reading someone's diary without permission and posting it online is beyond outrageous.",
+        "zhHant": "擅自偷看別人的日記還貼到網路上，沒常識也該有個限度。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-116",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜とみえる",
+    "formation": "普通形（N・な形容詞は「だ」なしも可）+ とみえる（と見える）；〜とみえて／とみえ、…",
+    "meaning": {
+      "en": "apparently; it seems (judging from what one sees) that …",
+      "zhHant": "看來…；似乎…"
+    },
+    "explanation": {
+      "en": "とみえる gives the speaker's conclusion drawn from something visible: 部屋の電気が消えている。もう寝たとみえる ('The light in the room is off. He seems to have gone to bed already'). The evidence can be stated before or after it; とみえて／とみえ links the conclusion to what follows: よほど疲れていたとみえて、すぐに眠ってしまった ('He must have been exhausted, because he fell asleep at once').",
+      "zhHant": "「とみえる」表示說話者根據看到的事物所做的推斷：「部屋の電気が消えている。もう寝たとみえる」（房間的燈關了，看來他已經睡了）。依據放在前面或後面都可以；「とみえて／とみえ」則把推斷和後面的內容連接起來：「よほど疲れていたとみえて、すぐに眠ってしまった」（看來是累壞了，一下子就睡著了）。"
+    },
+    "notes": {
+      "en": "It is a little old-fashioned and written, typical of narration, essays and commentary; in conversation らしい or ようだ is normal. It describes other people or situations, not one's own state (✗ 私は疲れているとみえる). Compare とみられる (N2), an impersonal 'is believed to' used in news reports (犯人は北へ逃げたとみられる), whereas とみえる is the speaker's own inference from what he sees. Don't confuse it with the literal はっきりと見える ('can be seen clearly').",
+      "zhHant": "語氣稍微老派，屬於書面用語，常見於敘述、隨筆和評論；日常對話一般用「らしい」或「ようだ」。用來描述別人或情況，不用於自己的狀態（✗「私は疲れているとみえる」）。請比較 N2 的「とみられる」：那是新聞報導中客觀的『據信…』（「犯人は北へ逃げたとみられる」），「とみえる」則是說話者根據親眼所見做出的推斷。不要和字面意思的「はっきりと見える」（看得很清楚）混淆。"
+    },
+    "keys": ["と(み|見)え(る|て|ます)", "と(み|見)え(?=、)"],
+    "examples": [
+      {
+        "ja": "隣の家は朝から雨戸が閉まったままだ。家族で旅行にでも出かけたとみえる。",
+        "furigana": "{隣|となり}の{家|いえ}は{朝|あさ}から{雨戸|あまど}が{閉|し}まったままだ。{家族|かぞく}で{旅行|りょこう}にでも{出|で}かけたとみえる。",
+        "en": "The shutters next door have stayed closed since morning. The family seems to have gone off on a trip or something.",
+        "zhHant": "隔壁人家從早上起防雨板就一直關著。看來是全家出去旅行了吧。"
+      },
+      {
+        "ja": "子どもたちはその遊びがよほど気に入ったとみえて、日が暮れるまで夢中になっていた。",
+        "furigana": "{子|こ}どもたちはその{遊|あそ}びがよほど{気|き}に{入|い}ったとみえて、{日|ひ}が{暮|く}れるまで{夢中|むちゅう}になっていた。",
+        "en": "The children must have really loved that game, because they were absorbed in it until the sun went down.",
+        "zhHant": "孩子們似乎非常喜歡那個遊戲，一直玩到天黑都還樂此不疲。"
+      },
+      {
+        "ja": "新製品の評判は上々とみえ、発売初日から店の前に長い行列ができている。",
+        "furigana": "{新製品|しんせいひん}の{評判|ひょうばん}は{上々|じょうじょう}とみえ、{発売|はつばい}{初日|しょにち}から{店|みせ}の{前|まえ}に{長|なが}い{行列|ぎょうれつ}ができている。",
+        "en": "The new product seems to be very well received; there have been long queues in front of the shop since the first day of sales.",
+        "zhHant": "新產品的口碑看來相當好，從開賣第一天起店門前就大排長龍。"
+      },
+      {
+        "ja": "部長はまだ怒っているとみえて、朝から誰とも口をきこうとしない。",
+        "furigana": "{部長|ぶちょう}はまだ{怒|おこ}っているとみえて、{朝|あさ}から{誰|だれ}とも{口|くち}をきこうとしない。",
+        "en": "The department head still seems to be angry; he hasn't spoken to anyone since this morning.",
+        "zhHant": "部長似乎還在生氣，從早上到現在都不跟任何人說話。"
+      }
+    ],
+    "similar": ["n2-g-124", "n2-g-123", "n2-g-125"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "犯人は裏口から逃げた（　）、裏口の窓ガラスが割られていた。",
+        "furigana": "{犯人|はんにん}は{裏口|うらぐち}から{逃|に}げた（　）、{裏口|うらぐち}の{窓|まど}ガラスが{割|わ}られていた。",
+        "options": ["とあって", "ともなく", "とみえて", "ものを"],
+        "answer": 2,
+        "en": "The culprit seems to have escaped through the back door—its glass had been smashed.",
+        "zhHant": "犯人看來是從後門逃走的，後門的玻璃被打破了。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼女は朝から何度も時計を見ている。誰かを（　）とみえる。",
+        "furigana": "{彼女|かのじょ}は{朝|あさ}から{何度|なんど}も{時計|とけい}を{見|み}ている。{誰|だれ}かを（　）とみえる。",
+        "options": ["{待|ま}って", "{待|ま}ち", "{待|ま}とう", "{待|ま}っている"],
+        "answer": 3,
+        "en": "She has been looking at the clock again and again since morning. She seems to be waiting for someone.",
+        "zhHant": "她從早上就一直看時鐘，看來是在等人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{試験|しけん}の{結果|けっか}が",
+        "pieces": ["よほど", "よかった", "と", "みえて"],
+        "suffix": "、{弟|おとうと}は{一日中|いちにちじゅう}にこにこしていた。",
+        "en": "My younger brother's exam results must have been really good—he was all smiles the whole day.",
+        "zhHant": "弟弟的考試成績看來非常好，他一整天都笑嘻嘻的。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-117",
+    "level": "N1",
+    "lesson": 15,
+    "pattern": "〜ばかりになっている",
+    "formation": "V辞書形 + ばかりになっている（受身形も多い：〜されるばかりになっている）；「あとは〜ばかりだ」とも",
+    "meaning": {
+      "en": "be all ready to …; just waiting to be …",
+      "zhHant": "只等…；萬事俱備，只差…"
+    },
+    "explanation": {
+      "en": "ばかりになっている says that all the preparations are finished and only the last step remains: 料理はテーブルに並び、あとは客を待つばかりになっている ('The food is on the table; all that's left is to wait for the guests'). It often comes with あとは or もう, and when the subject is a thing the passive is common: 出荷されるばかりになっている ('just waiting to be shipped').",
+      "zhHant": "「ばかりになっている」表示準備工作全部完成，只剩下最後一個步驟：「料理はテーブルに並び、あとは客を待つばかりになっている」（菜都擺上桌了，只等客人到來）。常和「あとは」「もう」一起用；主語是物品時多用被動形：「出荷されるばかりになっている」（只等出貨）。"
+    },
+    "notes": {
+      "en": "It is neutral to written, used in narration, reports and explanations. Don't confuse it with ばかりだ (N3), a change that keeps going in one direction (悪くなるばかりだ, 'just keeps getting worse'), with たばかり ('have just done'), or with んばかりに (N1), 'as if about to' (泣かんばかりに). The point is that nothing else needs doing; the sentence often goes on to say that the last step is still being held up.",
+      "zhHant": "語氣中性偏書面，用於敘述、報告和說明。不要和以下句型混淆：N3 的「ばかりだ」表示變化朝一個方向持續（「悪くなるばかりだ」，越來越糟）；「たばかり」表示剛剛做完；N1 的「んばかりに」表示『幾乎要…似的』（「泣かんばかりに」）。重點在於其他事都不必再做了；句子後面也常接著說最後一步卻遲遲沒有進展。"
+    },
+    "keys": ["ばかりになって(いる|いた|います)"],
+    "examples": [
+      {
+        "ja": "式場の準備はすべて整い、あとは新郎新婦の到着を待つばかりになっている。",
+        "furigana": "{式場|しきじょう}の{準備|じゅんび}はすべて{整|ととの}い、あとは{新郎|しんろう}{新婦|しんぷ}の{到着|とうちゃく}を{待|ま}つばかりになっている。",
+        "en": "Everything at the wedding venue is ready; now we're just waiting for the bride and groom to arrive.",
+        "zhHant": "婚禮會場已準備就緒，只等新郎新娘到場。"
+      },
+      {
+        "ja": "引っ越しの荷物はすべて箱に詰め終わり、あとはトラックに積むばかりになっていた。",
+        "furigana": "{引|ひ}っ{越|こ}しの{荷物|にもつ}はすべて{箱|はこ}に{詰|つ}め{終|お}わり、あとはトラックに{積|つ}むばかりになっていた。",
+        "en": "All our belongings had been packed into boxes and were just waiting to be loaded onto the truck.",
+        "zhHant": "搬家的東西全都裝箱了，只等搬上卡車。"
+      },
+      {
+        "ja": "申請書類はもう提出するばかりになっていますか。",
+        "furigana": "{申請|しんせい}{書類|しょるい}はもう{提出|ていしゅつ}するばかりになっていますか。",
+        "en": "Are the application documents all ready to be submitted?",
+        "zhHant": "申請文件是否已經準備好，隨時可以提交了？"
+      },
+      {
+        "ja": "原稿は完成し、あとは印刷に回すばかりになっているのに、肝心の社長の承認がまだ下りない。",
+        "furigana": "{原稿|げんこう}は{完成|かんせい}し、あとは{印刷|いんさつ}に{回|まわ}すばかりになっているのに、{肝心|かんじん}の{社長|しゃちょう}の{承認|しょうにん}がまだ{下|お}りない。",
+        "en": "The manuscript is finished and ready to go to the printer, but the crucial approval from the president still hasn't come through.",
+        "zhHant": "稿子已經完成，只差送印，關鍵的社長核准卻遲遲沒有下來。"
+      }
+    ],
+    "similar": ["n3-g-010", "n1-g-059"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "夕食の支度はすっかりできて、あとは父の帰りを（　）ばかりになっている。",
+        "furigana": "{夕食|ゆうしょく}の{支度|したく}はすっかりできて、あとは{父|ちち}の{帰|かえ}りを（　）ばかりになっている。",
+        "options": ["{待|ま}った", "{待|ま}つ", "{待|ま}って", "{待|ま}ち"],
+        "answer": 1,
+        "en": "Dinner is all ready; all that's left is to wait for Dad to come home.",
+        "zhHant": "晚餐已經準備好了，只等爸爸回來。"
+      },
+      {
+        "kind": "form",
+        "ja": "旅行の準備はすべて終わり、あとは明日の朝出発する（　）。",
+        "furigana": "{旅行|りょこう}の{準備|じゅんび}はすべて{終|お}わり、あとは{明日|あした}の{朝|あさ}{出発|しゅっぱつ}する（　）。",
+        "options": ["ばかりになっている", "にかたくない", "しまつだ", "べくもない"],
+        "answer": 0,
+        "en": "All the preparations for the trip are done; all that's left is to set off tomorrow morning.",
+        "zhHant": "旅行的準備全部完成了，只等明天早上出發。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{会場|かいじょう}の{飾|かざ}り{付|つ}けも{終|お}わり、あとは",
+        "pieces": ["{客|きゃく}を", "{迎|むか}える", "ばかりに", "なって"],
+        "suffix": "いる。",
+        "en": "The decorations at the venue are finished too; all that's left is to welcome the guests.",
+        "zhHant": "會場也布置完畢，只等迎接客人了。"
+      }
+    ]
+  }
+]

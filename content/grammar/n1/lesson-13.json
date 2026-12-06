@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n1-g-096",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜てやまない",
+    "formation": "Vて形 + やまない（丁寧形：〜てやみません）；名詞修飾：〜てやまない + N",
+    "meaning": {
+      "en": "never cease to …; … with all one's heart",
+      "zhHant": "衷心…；始終…；…不已"
+    },
+    "explanation": {
+      "en": "てやまない says that a feeling is strong and lasting and never stops: 皆様のご健康を願ってやみません ('I sincerely wish you all good health'). It goes with verbs of wishing, hoping, loving and respecting: 願う, 祈る, 望む, 期待する, 愛する, 尊敬する. やまない is the negative of やむ ('to stop'), so it literally means 'does not stop …-ing'. Before a noun it describes something that keeps moving people: 人々を魅了してやまない名曲 ('a masterpiece that never ceases to enchant people').",
+      "zhHant": "「てやまない」表示某種感情強烈而持久，從未停止：「皆様のご健康を願ってやみません」（衷心祝福各位身體健康）。搭配表示願望、期待、愛慕、尊敬的動詞：「願う」「祈る」「望む」「期待する」「愛する」「尊敬する」。「やまない」是「やむ」（停止）的否定，所以字面意思是『不停地…』。放在名詞前面時，描述始終打動人心的事物：「人々を魅了してやまない名曲」（始終讓人們著迷的名曲）。"
+    },
+    "notes": {
+      "en": "It is formal and written: speeches, greetings, letters, messages of congratulation and literary praise; in conversation people just say 心から願っています. Sentence-finally it usually expresses the speaker's own feeling; a third person's feeling is mostly described with it before a noun (父が愛してやまなかった故郷). Compare てならない (N2), a feeling that wells up by itself, often worry or regret, in everyday speech (心配でならない, 気がしてならない); てやまない is a lasting, wholehearted wish or devotion and is almost always positive. It does not attach to adjectives or physical sensations (✗ 痛くてやまない); that is the job of てたまらない (N3).",
+      "zhHant": "語氣正式，屬於書面用語，多見於演講、致詞、書信、祝賀詞或文學性的讚美；日常對話一般說「心から願っています」。放在句尾時通常表達說話者自己的感情；描述第三者的感情時，多放在名詞前面修飾（「父が愛してやまなかった故郷」）。請和 N2 的「てならない」比較：「てならない」是自然湧現、無法控制的感情，多為擔心或遺憾，用於日常說話（「心配でならない」「気がしてならない」）；「てやまない」則是長久而真心的願望或愛慕，幾乎都是正面的。它不接形容詞或身體感覺（✗「痛くてやまない」），那是 N3「てたまらない」的用法。"
+    },
+    "keys": ["てやまな(い|かった)", "てやまぬ", "てやみません"],
+    "examples": [
+      {
+        "ja": "皆様のご健康とご多幸を心よりお祈りしてやみません。",
+        "furigana": "{皆様|みなさま}のご{健康|けんこう}とご{多幸|たこう}を{心|こころ}よりお{祈|いの}りしてやみません。",
+        "en": "I wish you all good health and every happiness from the bottom of my heart.",
+        "zhHant": "衷心祝福各位身體健康、幸福美滿。"
+      },
+      {
+        "ja": "この小説は、発表から百年以上たった今もなお、世界中の読者を魅了してやまない。",
+        "furigana": "この{小説|しょうせつ}は、{発表|はっぴょう}から{百年|ひゃくねん}{以上|いじょう}たった{今|いま}もなお、{世界中|せかいじゅう}の{読者|どくしゃ}を{魅了|みりょう}してやまない。",
+        "en": "More than a hundred years after it was published, this novel still never ceases to captivate readers around the world.",
+        "zhHant": "這部小說發表至今已超過一百年，依然令全世界的讀者為之著迷。"
+      },
+      {
+        "ja": "被災地の一日も早い復興を願ってやまない。",
+        "furigana": "{被災地|ひさいち}の{一日|いちにち}も{早|はや}い{復興|ふっこう}を{願|ねが}ってやまない。",
+        "en": "I sincerely hope for the swift recovery of the disaster-stricken areas.",
+        "zhHant": "衷心期盼災區能早日重建。"
+      },
+      {
+        "ja": "父が生涯愛してやまなかった故郷の海を、いつか子どもたちにも見せてやりたい。",
+        "furigana": "{父|ちち}が{生涯|しょうがい}{愛|あい}してやまなかった{故郷|こきょう}の{海|うみ}を、いつか{子|こ}どもたちにも{見|み}せてやりたい。",
+        "en": "Someday I want to show my children the sea of the hometown my father loved all his life.",
+        "zhHant": "總有一天，我想讓孩子們也看看父親一生深愛的故鄉的海。"
+      }
+    ],
+    "similar": ["n2-g-030", "n3-g-112", "n2-g-116"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "新しい環境での皆さんのご活躍を、教職員一同、心から期待して（　）。",
+        "furigana": "{新|あたら}しい{環境|かんきょう}での{皆|みな}さんのご{活躍|かつやく}を、{教職員|きょうしょくいん}{一同|いちどう}、{心|こころ}から{期待|きたい}して（　）。",
+        "options": ["やめません", "やみます", "やまれません", "やみません"],
+        "answer": 3,
+        "en": "All of us on the staff sincerely look forward to your success in your new surroundings.",
+        "zhHant": "全體教職員衷心期待各位在新環境中大放異彩。"
+      },
+      {
+        "kind": "form",
+        "ja": "これは、多くのファンが再演を望んで（　）伝説の舞台だ。",
+        "furigana": "これは、{多|おお}くのファンが{再演|さいえん}を{望|のぞ}んで（　）{伝説|でんせつ}の{舞台|ぶたい}だ。",
+        "options": ["やまない", "やめない", "ならない", "やむ"],
+        "answer": 0,
+        "en": "This is a legendary production that many fans have long been yearning to see staged again.",
+        "zhHant": "這是許多戲迷殷切盼望能再次上演的傳奇舞台劇。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}たちは、{一日|いちにち}も{早|はや}い",
+        "pieces": ["{紛争|ふんそう}の", "{終結|しゅうけつ}を", "{願|ねが}って", "やみません"],
+        "suffix": "。",
+        "en": "We sincerely hope for an end to the conflict as soon as possible.",
+        "zhHant": "我們衷心期盼衝突能早日結束。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-097",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜を禁じ得ない",
+    "formation": "N（感情を表す名詞：涙・怒り・憤り・同情・驚き・失望など）+ を禁じ得ない",
+    "meaning": {
+      "en": "cannot help feeling …; cannot hold back …",
+      "zhHant": "不禁…；難掩…；忍不住感到…"
+    },
+    "explanation": {
+      "en": "を禁じ得ない says that a situation stirs a feeling so strong that one cannot hold it back: その知らせには驚きを禁じ得なかった ('I could not hide my surprise at the news'). Literally it means 'cannot forbid (the feeling)'. It attaches to nouns of emotion such as 涙, 怒り, 憤り, 同情, 驚き, 失望 and 戸惑い, and it is a reaction to something seen, heard or read.",
+      "zhHant": "「を禁じ得ない」表示面對某個情況，湧起的感情強烈到無法壓抑：「その知らせには驚きを禁じ得なかった」（聽到那個消息，我難掩驚訝）。字面意思是『無法禁止（那種感情）』。接在表示感情的名詞後面，例如「涙」「怒り」「憤り」「同情」「驚き」「失望」「戸惑い」，是對所見、所聞、所讀之事的反應。"
+    },
+    "notes": {
+      "en": "It is very formal and written: editorials, official statements, commentary and formal speeches. In conversation say 思わず泣いてしまった or use ずにはいられない (N3). Only a noun comes before it (✗ 泣くを禁じ得ない), and it describes an emotion, not an urge to act (✗ 買い物を禁じ得ない). Compare ずにはいられない, which takes a verb and works in speech (笑わずにはいられない), and ずにはおかない (N1), where something inevitably provokes a reaction in others. Chinese 『不禁』 is close in meaning, but Japanese needs the emotion as a noun with を.",
+      "zhHant": "語氣非常正式，屬於書面用語，用於社論、官方聲明、評論和正式演講。日常對話說「思わず泣いてしまった」或用 N3 的「ずにはいられない」。前面只能接名詞（✗「泣くを禁じ得ない」），而且表達的是情緒，不是想做某事的衝動（✗「買い物を禁じ得ない」）。請比較：「ずにはいられない」接動詞，口語也能用（「笑わずにはいられない」）；N1 的「ずにはおかない」則表示某事必然引起他人的反應。中文的『不禁』意思很接近，但日語必須把情緒變成名詞，再加上「を」。"
+    },
+    "keys": ["を禁じ得(ない|なかった|ません)"],
+    "examples": [
+      {
+        "ja": "罪のない子どもたちが犠牲になったという報道に、激しい憤りを禁じ得ない。",
+        "furigana": "{罪|つみ}のない{子|こ}どもたちが{犠牲|ぎせい}になったという{報道|ほうどう}に、{激|はげ}しい{憤|いきどお}りを{禁|きん}じ{得|え}ない。",
+        "en": "I cannot contain my fury at the reports that innocent children were among the victims.",
+        "zhHant": "看到無辜孩童罹難的報導，我難掩強烈的憤慨。"
+      },
+      {
+        "ja": "長年守ってきた店をたたむことになった店主の話には、同情を禁じ得なかった。",
+        "furigana": "{長年|ながねん}{守|まも}ってきた{店|みせ}をたたむことになった{店主|てんしゅ}の{話|はなし}には、{同情|どうじょう}を{禁|きん}じ{得|え}なかった。",
+        "en": "I couldn't help feeling sympathy as the owner told us he had to close the shop he had kept going for so many years.",
+        "zhHant": "聽了店主不得不結束經營多年的店的經過，我不禁深感同情。"
+      },
+      {
+        "ja": "再三の指摘にもかかわらず同じ不祥事を繰り返す企業の体質には、驚きと失望を禁じ得ません。",
+        "furigana": "{再三|さいさん}の{指摘|してき}にもかかわらず{同|おな}じ{不祥事|ふしょうじ}を{繰|く}り{返|かえ}す{企業|きぎょう}の{体質|たいしつ}には、{驚|おどろ}きと{失望|しつぼう}を{禁|きん}じ{得|え}ません。",
+        "en": "I cannot hide my astonishment and disappointment at the culture of a company that repeats the same scandal despite repeated warnings.",
+        "zhHant": "儘管一再被指出問題，這家企業仍重蹈覆轍，對其體質我難掩驚訝與失望。"
+      },
+      {
+        "ja": "半世紀ぶりに再会した兄弟が抱き合う姿に、会場の誰もが涙を禁じ得なかった。",
+        "furigana": "{半世紀|はんせいき}ぶりに{再会|さいかい}した{兄弟|きょうだい}が{抱|だ}き{合|あ}う{姿|すがた}に、{会場|かいじょう}の{誰|だれ}もが{涙|なみだ}を{禁|きん}じ{得|え}なかった。",
+        "en": "Seeing the brothers embrace after half a century apart, no one in the hall could hold back their tears.",
+        "zhHant": "看到睽違半世紀重逢的兄弟相擁，全場每個人都忍不住流下眼淚。"
+      }
+    ],
+    "similar": ["n3-g-115", "n1-g-088", "n2-g-030"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "被害者の悲痛な訴えを聞き、（　）を禁じ得なかった。",
+        "furigana": "{被害者|ひがいしゃ}の{悲痛|ひつう}な{訴|うった}えを{聞|き}き、（　）を{禁|きん}じ{得|え}なかった。",
+        "options": ["{泣|な}く", "{泣|な}いて", "{涙|なみだ}", "{泣|な}こう"],
+        "answer": 2,
+        "en": "Hearing the victims' anguished appeals, I could not hold back my tears.",
+        "zhHant": "聽到受害者悲痛的控訴，我忍不住流下了眼淚。"
+      },
+      {
+        "kind": "particle",
+        "ja": "あまりに無責任な大臣の発言に、失望の念（　）禁じ得ない。",
+        "furigana": "あまりに{無責任|むせきにん}な{大臣|だいじん}の{発言|はつげん}に、{失望|しつぼう}の{念|ねん}（　）{禁|きん}じ{得|え}ない。",
+        "options": ["が", "を", "に", "で"],
+        "answer": 1,
+        "en": "I cannot help feeling disappointed at the minister's utterly irresponsible remarks.",
+        "zhHant": "對於大臣極不負責任的發言，我不禁深感失望。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{被災者|ひさいしゃ}を{置|お}き{去|ざ}りにした{政府|せいふ}の{対応|たいおう}には、",
+        "pieces": ["{強|つよ}い", "{憤|いきどお}りを", "{禁|きん}じ", "{得|え}ない"],
+        "suffix": "。",
+        "en": "I cannot help feeling strong indignation at the government's response, which left the disaster victims behind.",
+        "zhHant": "對於政府棄災民於不顧的處置，我難掩強烈的憤慨。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-098",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜といったらありゃしない",
+    "formation": "N／い形容詞（辞書形）／な形容詞（語幹）／V辞書形 + といったらありゃしない（くだけて：〜ったらありゃしない）",
+    "meaning": {
+      "en": "so … you can't believe it; terribly … (casual, complaining)",
+      "zhHant": "…得要命；…到不行；真是…透了"
+    },
+    "explanation": {
+      "en": "といったらありゃしない stresses that something is more … than words can say, usually something annoying or unpleasant: うるさいといったらありゃしない ('It's unbelievably noisy'). ありゃしない is a casual contraction of ありはしない, so the phrase literally means 'if you try to describe it, there's nothing (that matches)'. In speech it is often shortened to ったらありゃしない: 腹が立つったらありゃしない.",
+      "zhHant": "「といったらありゃしない」強調某事的程度超乎言語所能形容，多半是令人厭煩或不愉快的事：「うるさいといったらありゃしない」（吵得要命）。「ありゃしない」是「ありはしない」的口語縮約，所以字面上是『要說起來，根本沒有（可以形容的話）』。口語中常縮短成「ったらありゃしない」：「腹が立つったらありゃしない」。"
+    },
+    "notes": {
+      "en": "It is casual spoken Japanese with a slightly old-fashioned, grumbling tone, used to vent annoyance; don't use it in writing or to superiors. It ends the sentence and is almost always negative. Compare といったらない (N2), which can praise as well as complain (景色の美しさといったらない) and sounds more neutral, and 極まりない (N1), which is formal and written (失礼極まりない). The feeling is like Chinese 『…得要命』 or 『煩死了』.",
+      "zhHant": "這是口語，帶點老派、發牢騷的語氣，用來宣洩不滿；不用於書面，也不對長輩或上司使用。放在句尾，而且幾乎都是負面的。請比較：N2 的「といったらない」既可以稱讚也可以抱怨（「景色の美しさといったらない」），語氣也比較中性；N1 的「極まりない」則是正式的書面用語（「失礼極まりない」）。語感接近中文的『…得要命』『煩死了』。"
+    },
+    "keys": ["(といった|った)らありゃしない", "といったらありはしない"],
+    "examples": [
+      {
+        "ja": "隣の部屋の工事が朝から続いていて、やかましいといったらありゃしない。",
+        "furigana": "{隣|となり}の{部屋|へや}の{工事|こうじ}が{朝|あさ}から{続|つづ}いていて、やかましいといったらありゃしない。",
+        "en": "The construction work next door has been going on since morning. The racket is unbelievable.",
+        "zhHant": "隔壁房間從早上就一直在施工，吵得要命。"
+      },
+      {
+        "ja": "締め切り直前になって全部やり直せだなんて、腹が立つったらありゃしない。",
+        "furigana": "{締|し}め{切|き}り{直前|ちょくぜん}になって{全部|ぜんぶ}やり{直|なお}せだなんて、{腹|はら}が{立|た}つったらありゃしない。",
+        "en": "Telling me to redo the whole thing right before the deadline? It makes me so mad I can't stand it.",
+        "zhHant": "都快截止了才叫我全部重做，真是氣死人了。"
+      },
+      {
+        "ja": "あの店員の態度の悪さといったらありゃしない。二度とあの店には行くもんか。",
+        "furigana": "あの{店員|てんいん}の{態度|たいど}の{悪|わる}さといったらありゃしない。{二度|にど}とあの{店|みせ}には{行|い}くもんか。",
+        "en": "That clerk's attitude was unbelievably rude. I'm never going to that shop again.",
+        "zhHant": "那個店員的態度真是差到極點。我再也不去那家店了。"
+      },
+      {
+        "ja": "夜中の二時に間違い電話で起こされるなんて、迷惑といったらありゃしない。",
+        "furigana": "{夜中|よなか}の{二時|にじ}に{間違|まちが}い{電話|でんわ}で{起|お}こされるなんて、{迷惑|めいわく}といったらありゃしない。",
+        "en": "Being woken up at two in the morning by a wrong number—what a nuisance!",
+        "zhHant": "半夜兩點被打錯的電話吵醒，真是煩死人了。"
+      }
+    ],
+    "similar": ["n2-g-032", "n1-g-027", "n1-g-102"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "毎晩遅くまで隣の家の犬が吠えていて、（　）といったらありゃしない。",
+        "furigana": "{毎晩|まいばん}{遅|おそ}くまで{隣|となり}の{家|いえ}の{犬|いぬ}が{吠|ほ}えていて、（　）といったらありゃしない。",
+        "options": ["うるさく", "うるさくて", "うるさければ", "うるさい"],
+        "answer": 3,
+        "en": "The neighbours' dog barks until late every night. It's so noisy I can hardly stand it.",
+        "zhHant": "隔壁家的狗每天晚上都叫到很晚，吵得要命。"
+      },
+      {
+        "kind": "form",
+        "ja": "新人のくせに上司にため口をきくなんて、生意気（　）ありゃしない。",
+        "furigana": "{新人|しんじん}のくせに{上司|じょうし}にため{口|ぐち}をきくなんて、{生意気|なまいき}（　）ありゃしない。",
+        "options": ["といったら", "というより", "といえども", "とあって"],
+        "answer": 0,
+        "en": "A newcomer talking to his boss as if they were equals? He's cheeky beyond words.",
+        "zhHant": "明明是新人，卻對上司說話沒大沒小，真是狂妄到不行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{書類|しょるい}{一枚|いちまい}{出|だ}すのに{三回|さんかい}も{窓口|まどぐち}に{並|なら}ばされるなんて、",
+        "pieces": ["{面倒|めんどう}", "くさい", "ったら", "ありゃ"],
+        "suffix": "しない。",
+        "en": "Having to queue at the counter three times just to hand in one form—what a pain!",
+        "zhHant": "只是交一張文件，就要在窗口排三次隊，真是麻煩透了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-099",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜てはばからない",
+    "formation": "Vて形 + はばからない（言う・公言する・断言する・豪語する・称するなど）",
+    "meaning": {
+      "en": "not hesitate to …; openly …",
+      "zhHant": "毫不避諱地…；公然…；毫無顧忌地…"
+    },
+    "explanation": {
+      "en": "てはばからない says that someone says or does something openly, with no concern for how others will react, usually something others would think bold, arrogant or improper: 彼は自分が天才だと公言してはばからない ('He openly declares himself a genius'). はばかる means 'to hold back out of consideration for others', so the phrase literally means 'does not hold back'. It mostly goes with verbs of speaking such as 言う, 公言する, 断言する and 豪語する.",
+      "zhHant": "「てはばからない」表示某人毫不在意別人的反應，公然說出或做出一般人會認為大膽、傲慢或不妥的事：「彼は自分が天才だと公言してはばからない」（他毫不避諱地宣稱自己是天才）。「はばかる」是『顧忌他人而有所保留』的意思，所以字面上是『毫無顧忌』。多搭配表示說話的動詞，例如「言う」「公言する」「断言する」「豪語する」。"
+    },
+    "notes": {
+      "en": "It is written and formal, typical of news commentary and essays, and it usually carries criticism or astonishment, so it describes other people rather than yourself. Don't confuse it with てやまない (N1), which expresses one's own lasting wish or feeling (平和を願ってやまない); てはばからない is about a public statement or attitude. English 'make no secret of …' or 'openly declare' and Chinese 『毫不避諱』, or 『大言不慚』 when someone is boasting, are good matches.",
+      "zhHant": "屬於書面、正式的說法，常見於新聞評論和論說文，通常帶有批評或驚訝的語氣，所以多用來描述別人，而不是自己。不要和 N1 的「てやまない」混淆：「てやまない」表達自己持續的願望或感情（「平和を願ってやまない」），「てはばからない」則是公開的言論或態度。中文的『毫不避諱』，以及吹噓時的『大言不慚』，都很貼切。"
+    },
+    "keys": ["[てで]はばから(ない|なかった|ず)"],
+    "examples": [
+      {
+        "ja": "彼は、この業界で自分にできない仕事はないと公言してはばからない。",
+        "furigana": "{彼|かれ}は、この{業界|ぎょうかい}で{自分|じぶん}にできない{仕事|しごと}はないと{公言|こうげん}してはばからない。",
+        "en": "He openly declares that there is no job in this industry he can't do.",
+        "zhHant": "他毫不避諱地宣稱，在這個業界沒有他做不到的工作。"
+      },
+      {
+        "ja": "その政治家は、失言を繰り返しながらも、自らを庶民の味方だと称してはばからなかった。",
+        "furigana": "その{政治家|せいじか}は、{失言|しつげん}を{繰|く}り{返|かえ}しながらも、{自|みずか}らを{庶民|しょみん}の{味方|みかた}だと{称|しょう}してはばからなかった。",
+        "en": "Despite his repeated gaffes, the politician never hesitated to call himself a friend of the common people.",
+        "zhHant": "那位政治人物儘管失言不斷，仍毫不避諱地自稱是庶民的朋友。"
+      },
+      {
+        "ja": "社長は、利益を出せない部署は不要だと言ってはばからず、社内の反発を招いている。",
+        "furigana": "{社長|しゃちょう}は、{利益|りえき}を{出|だ}せない{部署|ぶしょ}は{不要|ふよう}だと{言|い}ってはばからず、{社内|しゃない}の{反発|はんぱつ}を{招|まね}いている。",
+        "en": "The president openly says that departments that can't turn a profit are unnecessary, which has provoked a backlash within the company.",
+        "zhHant": "社長毫無顧忌地說無法獲利的部門沒有存在必要，在公司內部引起反彈。"
+      },
+      {
+        "ja": "若い頃は自分こそ天才だと豪語してはばからなかった彼も、今ではすっかり謙虚になった。",
+        "furigana": "{若|わか}い{頃|ころ}は{自分|じぶん}こそ{天才|てんさい}だと{豪語|ごうご}してはばからなかった{彼|かれ}も、{今|いま}ではすっかり{謙虚|けんきょ}になった。",
+        "en": "When he was young he used to boast openly that he was a genius, but now he has become thoroughly modest.",
+        "zhHant": "年輕時大言不慚地自誇是天才的他，如今也變得十分謙虛了。"
+      }
+    ],
+    "similar": ["n1-g-096", "n2-g-081", "n1-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は、自分こそがこのプロジェクトの真の功労者だと言って（　）。",
+        "furigana": "{彼女|かのじょ}は、{自分|じぶん}こそがこのプロジェクトの{真|しん}の{功労者|こうろうしゃ}だと{言|い}って（　）。",
+        "options": ["やまない", "はばからない", "かなわない", "たまらない"],
+        "answer": 1,
+        "en": "She openly claims that she is the one who really deserves the credit for this project.",
+        "zhHant": "她毫不避諱地說，自己才是這個專案真正的功臣。"
+      },
+      {
+        "kind": "form",
+        "ja": "その経営者は、経費削減のためなら人員整理も辞さないと公言して（　）、労働組合と対立している。",
+        "furigana": "その{経営者|けいえいしゃ}は、{経費|けいひ}{削減|さくげん}のためなら{人員|じんいん}{整理|せいり}も{辞|じ}さないと{公言|こうげん}して（　）、{労働|ろうどう}{組合|くみあい}と{対立|たいりつ}している。",
+        "options": ["はばかって", "はばかれば", "はばからず", "はばかろう"],
+        "answer": 2,
+        "en": "That executive openly declares that he is prepared to cut jobs to reduce costs, and he is at odds with the labour union.",
+        "zhHant": "那位經營者毫不避諱地表示，為了削減經費不惜裁員，因而與工會對立。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{周囲|しゅうい}の{批判|ひはん}をよそに、",
+        "pieces": ["{自分|じぶん}の", "{方針|ほうしん}こそ", "{正|ただ}しいと", "{言|い}って"],
+        "suffix": "はばからない。",
+        "en": "Ignoring the criticism around him, he openly insists that his own policy is the right one.",
+        "zhHant": "他不顧周遭的批評，毫不避諱地說只有自己的方針才是對的。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-100",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜てかなわない",
+    "formation": "Vて形／い形容詞くて／な形容詞で + かなわない（くだけて：〜てかなわん）",
+    "meaning": {
+      "en": "unbearably …; … and I can't stand it",
+      "zhHant": "…得受不了；…得吃不消"
+    },
+    "explanation": {
+      "en": "てかなわない says that something is so unpleasant that the speaker can't put up with it: 駅前の工事がうるさくてかなわない ('The construction work in front of the station is unbearably noisy'). かなう here means 'to be able to bear it', so the phrase literally means '… and I can't bear it'. It follows the て-form: 暑くて, 面倒で, 文句を言われて.",
+      "zhHant": "「てかなわない」表示某事令人不快到說話者無法忍受：「駅前の工事がうるさくてかなわない」（車站前的工程吵得受不了）。這裡的「かなう」是『承受得了』的意思，所以字面上是『…而承受不了』。接在「て」形後面：「暑くて」「面倒で」「文句を言われて」。"
+    },
+    "notes": {
+      "en": "It is spoken and a bit old-fashioned, used for the speaker's complaints about heat, noise, pain, hassle or nagging. It is only for unpleasant things (✗ うれしくてかなわない), and it doesn't go with たい (✗ 会いたくてかなわない). Compare てたまらない and てしかたがない (N3), which work for any strong feeling or desire, happy ones included (会いたくてたまらない), and てならない (N2), a feeling that wells up by itself (気がしてならない). Don't confuse it with かなわない meaning 'be no match for' (彼にはかなわない).",
+      "zhHant": "這是口語，帶點老派，用於說話者抱怨炎熱、噪音、疼痛、麻煩或嘮叨等。只能用於不愉快的事（✗「うれしくてかなわない」），也不接「たい」（✗「会いたくてかなわない」）。請比較：N3 的「てたまらない」「てしかたがない」可用於任何強烈的感情或願望，包括開心的事（「会いたくてたまらない」）；N2 的「てならない」則是自然湧現的感情（「気がしてならない」）。不要和表示『比不上』的「かなわない」（「彼にはかなわない」）混淆。"
+    },
+    "keys": ["[てで]かなわ(ない|ん|なかった)"],
+    "examples": [
+      {
+        "ja": "この部屋は西日がまともに入るので、夏の午後は暑くてかなわない。",
+        "furigana": "この{部屋|へや}は{西日|にしび}がまともに{入|はい}るので、{夏|なつ}の{午後|ごご}は{暑|あつ}くてかなわない。",
+        "en": "The afternoon sun shines straight into this room, so summer afternoons are unbearably hot.",
+        "zhHant": "這個房間正對西曬，夏天的下午熱得受不了。"
+      },
+      {
+        "ja": "年を取ると、ちょっとした坂道でも膝が痛くてかなわない。",
+        "furigana": "{年|とし}を{取|と}ると、ちょっとした{坂道|さかみち}でも{膝|ひざ}が{痛|いた}くてかなわない。",
+        "en": "As you get older, your knees hurt terribly on even a gentle slope.",
+        "zhHant": "上了年紀，就連小小的坡道也讓膝蓋痛得吃不消。"
+      },
+      {
+        "ja": "新しい上司は細かいことにいちいち口を出してくるので、面倒でかなわない。",
+        "furigana": "{新|あたら}しい{上司|じょうし}は{細|こま}かいことにいちいち{口|くち}を{出|だ}してくるので、{面倒|めんどう}でかなわない。",
+        "en": "My new boss sticks his nose into every little thing, and it's an unbearable hassle.",
+        "zhHant": "新上司連小事都要一一插嘴，真是煩得受不了。"
+      },
+      {
+        "ja": "母に会うたびに「早く結婚しろ」と言われてかなわないよ。",
+        "furigana": "{母|はは}に{会|あ}うたびに「{早|はや}く{結婚|けっこん}しろ」と{言|い}われてかなわないよ。",
+        "en": "Every time I see my mother she tells me to hurry up and get married. I can't take it.",
+        "zhHant": "每次見到媽媽都被催婚，真讓人吃不消。"
+      }
+    ],
+    "similar": ["n3-g-112", "n3-g-113", "n2-g-030", "n1-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "引っ越してきたアパートは駅から遠くて、毎日の通勤が（　）かなわない。",
+        "furigana": "{引|ひ}っ{越|こ}してきたアパートは{駅|えき}から{遠|とお}くて、{毎日|まいにち}の{通勤|つうきん}が（　）かなわない。",
+        "options": ["{不便|ふべん}な", "{不便|ふべん}だ", "{不便|ふべん}に", "{不便|ふべん}で"],
+        "answer": 3,
+        "en": "The flat I moved into is far from the station, so commuting every day is a real pain.",
+        "zhHant": "搬來的公寓離車站很遠，每天通勤不方便得受不了。"
+      },
+      {
+        "kind": "form",
+        "ja": "上の階の子どもたちが一日中走り回っていて、（　）。",
+        "furigana": "{上|うえ}の{階|かい}の{子|こ}どもたちが{一日中|いちにちじゅう}{走|はし}り{回|まわ}っていて、（　）。",
+        "options": ["うるさくてかなわない", "うるさいにかたくない", "うるさくてはばからない", "うるさくてやまない"],
+        "answer": 0,
+        "en": "The children upstairs run around all day, and the noise is unbearable.",
+        "zhHant": "樓上的小孩整天跑來跑去，吵得受不了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{別|わか}れた{恋人|こいびと}が{今|いま}でも{毎晩|まいばん}",
+        "pieces": ["{電話|でんわ}を", "かけて", "くるので", "うっとうしくて"],
+        "suffix": "かなわない。",
+        "en": "My ex still calls me every night, and it's driving me up the wall.",
+        "zhHant": "分手的前任到現在每天晚上都還打電話來，煩得我受不了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-101",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜とは（驚き）",
+    "formation": "普通形 + とは（N・な形容詞は「だ」があってもなくてもよい）；文末で言いさすか、「思わなかった」「驚いた」「情けない」などが続く",
+    "meaning": {
+      "en": "to think that …!; I'm amazed that …",
+      "zhHant": "竟然…；沒想到…"
+    },
+    "explanation": {
+      "en": "Placed after a clause, とは shows that the speaker is surprised, shocked, impressed or indignant at an unexpected fact: あの真面目な彼が嘘をつくとは ('To think that someone as honest as him would lie!'). The sentence is often cut off after とは as an exclamation, or it continues with words such as 思わなかった, 驚いた, 信じられない or 情けない. まさか often comes first.",
+      "zhHant": "「とは」接在子句後面，表示說話者對出乎意料的事實感到驚訝、震驚、佩服或憤慨：「あの真面目な彼が嘘をつくとは」（那麼老實的他竟然會說謊）。句子常在「とは」處打住，成為感嘆句，或接「思わなかった」「驚いた」「信じられない」「情けない」等詞。前面常有「まさか」。"
+    },
+    "notes": {
+      "en": "It sounds rather formal or dramatic and is common in writing and serious speech; in casual talk なんて (N3) does the same job (彼が嘘をつくなんて), though なんて can also belittle something (勉強なんて嫌いだ) while とは only expresses surprise. Don't confuse it with the とは of definitions (N3: AとはBのことだ). Compare と思いきや (N1), which says that the opposite of what one expected happened and is never cut off in mid-sentence.",
+      "zhHant": "語氣比較正式或戲劇化，常見於書面和嚴肅的談話；輕鬆的對話中用 N3 的「なんて」（「彼が嘘をつくなんて」）。不過「なんて」也能表示輕視（「勉強なんて嫌いだ」），「とは」則只表達驚訝。不要和 N3 下定義的「とは」（「AとはBのことだ」）混淆。請比較 N1 的「と思いきや」：它表示結果和預料的相反，句子不會在中途打住。"
+    },
+    "keys": ["とは(?=[、。！]|夢|思|驚|信|情)"],
+    "examples": [
+      {
+        "ja": "あの温厚な田中さんが会議で声を荒らげるとは、よほど腹に据えかねたのだろう。",
+        "furigana": "あの{温厚|おんこう}な{田中|たなか}さんが{会議|かいぎ}で{声|こえ}を{荒|あら}らげるとは、よほど{腹|はら}に{据|す}えかねたのだろう。",
+        "en": "For someone as mild-mannered as Mr Tanaka to raise his voice in a meeting, he must have been truly fed up.",
+        "zhHant": "個性那麼溫和的田中先生竟然會在會議上大聲說話，想必是忍無可忍了吧。"
+      },
+      {
+        "ja": "十年かけて準備してきた計画が、たった一度の失敗で白紙に戻されるとは。",
+        "furigana": "{十年|じゅうねん}かけて{準備|じゅんび}してきた{計画|けいかく}が、たった{一度|いちど}の{失敗|しっぱい}で{白紙|はくし}に{戻|もど}されるとは。",
+        "en": "To think that a plan we spent ten years preparing would be scrapped after a single failure!",
+        "zhHant": "花了十年準備的計畫，竟然因為一次失敗就被打回原點。"
+      },
+      {
+        "ja": "あれほど慎重な彼女が、契約書も読まずに判を押したとは信じがたい。",
+        "furigana": "あれほど{慎重|しんちょう}な{彼女|かのじょ}が、{契約書|けいやくしょ}も{読|よ}まずに{判|はん}を{押|お}したとは{信|しん}じがたい。",
+        "en": "It's hard to believe that someone as careful as her stamped the contract without even reading it.",
+        "zhHant": "那麼謹慎的她，竟然沒看合約就蓋了章，真讓人難以相信。"
+      },
+      {
+        "ja": "いい大人がこんな簡単なルールも守れないとは、情けない限りだ。",
+        "furigana": "いい{大人|おとな}がこんな{簡単|かんたん}なルールも{守|まも}れないとは、{情|なさ}けない{限|かぎ}りだ。",
+        "en": "It's truly pathetic that grown adults can't even keep such a simple rule.",
+        "zhHant": "都已經是大人了，竟然連這麼簡單的規則都遵守不了，真是太丟臉了。"
+      }
+    ],
+    "similar": ["n3-g-050", "n3-g-054", "n1-g-042"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "まさか彼が会社の金に手をつける（　）夢にも思わなかった。",
+        "furigana": "まさか{彼|かれ}が{会社|かいしゃ}の{金|かね}に{手|て}をつける（　）{夢|ゆめ}にも{思|おも}わなかった。",
+        "options": ["ほど", "ばかりに", "とは", "ゆえ"],
+        "answer": 2,
+        "en": "I never dreamed he would help himself to the company's money.",
+        "zhHant": "我做夢也沒想到他竟然會動用公司的錢。"
+      },
+      {
+        "kind": "form",
+        "ja": "長年連れ添った夫婦が、こんな些細なことで離婚する（　）、誰が予想しただろうか。",
+        "furigana": "{長年|ながねん}{連|つ}れ{添|そ}った{夫婦|ふうふ}が、こんな{些細|ささい}なことで{離婚|りこん}する（　）、{誰|だれ}が{予想|よそう}しただろうか。",
+        "options": ["ことには", "とは", "ことから", "からには"],
+        "answer": 1,
+        "en": "Who would have guessed that a couple who had been together for so many years would divorce over such a trivial matter?",
+        "zhHant": "誰料想得到，相伴多年的夫妻竟然會為了這種小事離婚呢？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{三十年|さんじゅうねん}も",
+        "pieces": ["{続|つづ}いた", "{老舗|しにせ}が", "{閉店|へいてん}する", "とは"],
+        "suffix": "{思|おも}いもしなかった。",
+        "en": "I never imagined that a long-established shop that had been in business for thirty years would close.",
+        "zhHant": "沒想到經營了三十年的老店竟然會關門。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-102",
+    "level": "N1",
+    "lesson": 13,
+    "pattern": "〜（の）なんのって",
+    "formation": "V・い形容詞の普通形／な形容詞な + の + なんのって（「の」を省くこともある）",
+    "meaning": {
+      "en": "incredibly …; you wouldn't believe how … (casual)",
+      "zhHant": "…得不得了；別提有多…了"
+    },
+    "explanation": {
+      "en": "In conversation, のなんのって stresses that something was extreme, beyond words: 痛いのなんのって ('You wouldn't believe how much it hurt'). The sentence is often cut off there, or it goes on to say what happened as a result: 驚いたのなんのって、声も出なかった ('I was so shocked I couldn't make a sound'). It is mostly used when telling others about one's own experience.",
+      "zhHant": "「のなんのって」用於對話，強調某事的程度非常極端，超過言語所能形容：「痛いのなんのって」（別提有多痛了）。句子常在這裡打住，或接著說明因此發生的結果：「驚いたのなんのって、声も出なかった」（嚇得我連聲音都發不出來）。多用於向別人描述自己的親身經歷。"
+    },
+    "notes": {
+      "en": "It is casual spoken Japanese and has no place in writing or formal speech. It works for good and bad experiences alike (きれいなのなんのって), unlike といったらありゃしない (N1), which is mostly a complaint. といったらない (N2) has a similar meaning but is more neutral and is also used in writing. Chinese 『別提有多…了』 is an almost perfect match, right down to breaking off the sentence.",
+      "zhHant": "這是輕鬆的口語，不用於書面或正式談話。好的、壞的經驗都能用（「きれいなのなんのって」），這點和多半用來抱怨的 N1「といったらありゃしない」不同。N2 的「といったらない」意思相近，但語氣較中性，也可用於書面。中文的『別提有多…了』幾乎完全對應，連句子說到一半就打住的習慣也一樣。"
+    },
+    "keys": ["のなんのって", "なんのって"],
+    "examples": [
+      {
+        "ja": "初めてスカイダイビングをしたんだけど、怖いのなんのって、足の震えが止まらなかったよ。",
+        "furigana": "{初|はじ}めてスカイダイビングをしたんだけど、{怖|こわ}いのなんのって、{足|あし}の{震|ふる}えが{止|と}まらなかったよ。",
+        "en": "I went skydiving for the first time—you wouldn't believe how scary it was. My legs wouldn't stop shaking.",
+        "zhHant": "我第一次去跳傘，別提有多可怕了，腳一直抖個不停。"
+      },
+      {
+        "ja": "夜中に急に歯が痛み出して、痛いのなんのって。結局一睡もできなかった。",
+        "furigana": "{夜中|よなか}に{急|きゅう}に{歯|は}が{痛|いた}み{出|だ}して、{痛|いた}いのなんのって。{結局|けっきょく}{一睡|いっすい}もできなかった。",
+        "en": "My tooth suddenly started aching in the middle of the night, and it hurt like crazy. In the end I didn't sleep a wink.",
+        "zhHant": "半夜牙齒突然痛起來，痛得不得了，結果一整晚都沒睡。"
+      },
+      {
+        "ja": "山頂から見た朝日がきれいなのなんのって、みんな言葉を失っていたわ。",
+        "furigana": "{山頂|さんちょう}から{見|み}た{朝日|あさひ}がきれいなのなんのって、みんな{言葉|ことば}を{失|うしな}っていたわ。",
+        "en": "The sunrise we saw from the summit was so beautiful that everyone was lost for words.",
+        "zhHant": "從山頂看到的日出別提有多美了，大家都看得說不出話來。"
+      },
+      {
+        "ja": "十年ぶりに会った同級生がすっかり有名人になっていて、驚いたのなんのって。",
+        "furigana": "{十年|じゅうねん}ぶりに{会|あ}った{同級生|どうきゅうせい}がすっかり{有名人|ゆうめいじん}になっていて、{驚|おどろ}いたのなんのって。",
+        "en": "A classmate I met for the first time in ten years had become a celebrity. You can't imagine how surprised I was.",
+        "zhHant": "十年沒見的同學竟然成了名人，別提我有多驚訝了。"
+      }
+    ],
+    "similar": ["n2-g-032", "n1-g-098", "n3-g-112"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あのレストランのステーキが（　）なんのって、口の中でとろけるようだったよ。",
+        "furigana": "あのレストランのステーキが（　）なんのって、{口|くち}の{中|なか}でとろけるようだったよ。",
+        "options": ["{柔|やわ}らかくて", "{柔|やわ}らかな", "{柔|やわ}らかいの", "{柔|やわ}らかく"],
+        "answer": 2,
+        "en": "That restaurant's steak was unbelievably tender. It practically melted in my mouth.",
+        "zhHant": "那家餐廳的牛排別提有多嫩了，簡直入口即化。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日の夜は寒い（　）。部屋の中でも息が白くなるほどだった。",
+        "furigana": "{昨日|きのう}の{夜|よる}は{寒|さむ}い（　）。{部屋|へや}の{中|なか}でも{息|いき}が{白|しろ}くなるほどだった。",
+        "options": ["にかたくない", "のなんのって", "ずにはすまない", "べくもない"],
+        "answer": 1,
+        "en": "Last night was freezing—you could even see your breath indoors.",
+        "zhHant": "昨晚別提有多冷了，連在房間裡呼氣都會變白。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{本場|ほんば}のカレーが",
+        "pieces": ["{辛|から}い", "の", "なんの", "って"],
+        "suffix": "、{涙|なみだ}が{止|と}まらなかったよ。",
+        "en": "The authentic curry was so hot that I couldn't stop my eyes watering.",
+        "zhHant": "道地的咖哩別提有多辣了，辣得我眼淚流個不停。"
+      }
+    ]
+  }
+]
