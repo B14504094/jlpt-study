@@ -1,0 +1,796 @@
+[
+  {
+    "id": "n1-v-1861",
+    "zh": ["空中纜車", "纜車"],
+    "ex": {
+      "ja": "山頂までは、ロープウエイで10分ほどで行ける。",
+      "furigana": "{山頂|さんちょう}までは、ロープウエイで10{分|ぷん}ほどで{行|い}ける。",
+      "target": "ロープウエイ",
+      "en": "You can get to the summit in about ten minutes by ropeway.",
+      "zh": "搭空中纜車大約十分鐘就能到山頂。"
+    },
+    "tags": ["transport", "travel"],
+    "freq": 3,
+    "note": "ロープウェイ (small ェ) is the more common spelling today, also ロープウェー. Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-1862",
+    "zh": ["繩子", "纜繩"],
+    "ex": {
+      "ja": "立ち入り禁止の場所には、ロープが張られている。",
+      "furigana": "{立|た}ち{入|い}り{禁止|きんし}の{場所|ばしょ}には、ロープが{張|は}られている。",
+      "target": "ロープ",
+      "en": "Ropes have been put up around the off-limits areas.",
+      "zh": "禁止進入的地方都拉起了繩子。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1863",
+    "zh": ["（後接否定）像樣的、正經的", "令人滿意的"],
+    "ex": {
+      "ja": "最近忙しくて、ろくな食事をとっていない。",
+      "furigana": "{最近|さいきん}{忙|いそが}しくて、ろくな{食事|しょくじ}をとっていない。",
+      "target": "ろくな",
+      "en": "I've been so busy lately that I haven't been eating proper meals.",
+      "zh": "最近太忙，都沒有好好吃頓像樣的飯。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "Always followed by a negative (ろくな〜ない)."
+  },
+  {
+    "id": "n1-v-1864",
+    "zh": ["露骨、毫不掩飾", "（言詞）赤裸裸、下流"],
+    "en": ["blatant", "undisguised", "blunt", "indecent"],
+    "ex": {
+      "ja": "彼は不満を露骨に顔に出すので、周りが気を遣ってしまう。",
+      "furigana": "{彼|かれ}は{不満|ふまん}を{露骨|ろこつ}に{顔|かお}に{出|だ}すので、{周|まわ}りが{気|き}を{遣|つか}ってしまう。",
+      "target": "露骨に",
+      "en": "He shows his displeasure so openly on his face that the people around him end up walking on eggshells.",
+      "zh": "他總是把不滿毫不掩飾地寫在臉上，讓周圍的人不得不處處顧慮他。"
+    },
+    "tags": ["feelings", "describing"],
+    "freq": 2,
+    "note": "The glosses only give the 'lewd, indecent' sense; the main use is 'blatant, undisguised' (露骨に嫌な顔をする), as in the hint."
+  },
+  {
+    "id": "n1-v-1865",
+    "zh": ["浪漫"],
+    "ex": {
+      "ja": "夜景の見えるレストランでプロポーズなんて、ロマンチックだね。",
+      "furigana": "{夜景|やけい}の{見|み}えるレストランでプロポーズなんて、ロマンチックだね。",
+      "target": "ロマンチック",
+      "en": "Proposing at a restaurant with a view of the city lights? How romantic.",
+      "zh": "在看得到夜景的餐廳求婚，真浪漫呢。"
+    },
+    "tags": ["feelings", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1866",
+    "zh": ["議論、討論", "爭論"],
+    "ex": {
+      "ja": "消費税の引き上げをめぐって、国会で論議が続いている。",
+      "furigana": "{消費税|しょうひぜい}の{引|ひ}き{上|あ}げをめぐって、{国会|こっかい}で{論議|ろんぎ}が{続|つづ}いている。",
+      "target": "論議",
+      "en": "Debate continues in the Diet over raising the consumption tax.",
+      "zh": "針對調漲消費稅一事，國會的討論仍在持續。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1867",
+    "zh": ["邏輯", "道理、條理"],
+    "ex": {
+      "ja": "彼の主張は論理が一貫していて、反論の余地がない。",
+      "furigana": "{彼|かれ}の{主張|しゅちょう}は{論理|ろんり}が{一貫|いっかん}していて、{反論|はんろん}の{余地|よち}がない。",
+      "target": "論理",
+      "en": "His argument is logically consistent and leaves no room for rebuttal.",
+      "zh": "他的主張邏輯一貫，沒有反駁的餘地。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1868",
+    "zh": ["行星"],
+    "ex": {
+      "ja": "太陽系の外にも、生命が存在する可能性のある惑星が見つかっている。",
+      "furigana": "{太陽系|たいようけい}の{外|そと}にも、{生命|せいめい}が{存在|そんざい}する{可能性|かのうせい}のある{惑星|わくせい}が{見|み}つかっている。",
+      "target": "惑星",
+      "en": "Planets that might support life have been found outside the solar system too.",
+      "zh": "在太陽系之外，也發現了可能存在生命的行星。"
+    },
+    "tags": ["nature", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1869",
+    "zh": ["技術、技藝", "（柔道、相撲等的）招式"],
+    "ex": {
+      "ja": "この器は、何十年も修業を積んだ職人の技によって作られている。",
+      "furigana": "この{器|うつわ}は、{何十年|なんじゅうねん}も{修業|しゅぎょう}を{積|つ}んだ{職人|しょくにん}の{技|わざ}によって{作|つく}られている。",
+      "target": "技",
+      "en": "This bowl was made with the skill of a craftsman who trained for decades.",
+      "zh": "這件器皿是由苦練數十年的職人以精湛技藝製作而成的。"
+    },
+    "tags": ["culture", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1870",
+    "zh": ["特地、特意", "（不必要地）故意"],
+    "ex": {
+      "ja": "雨の中、わざわざ駅まで迎えに来てくれてありがとう。",
+      "furigana": "{雨|あめ}の{中|なか}、わざわざ{駅|えき}まで{迎|むか}えに{来|き}てくれてありがとう。",
+      "target": "わざわざ",
+      "en": "Thanks for going to the trouble of coming to pick me up at the station in the rain.",
+      "zh": "下雨天還特地到車站來接我，謝謝你。"
+    },
+    "tags": ["daily", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1871",
+    "zh": ["麻煩、繁瑣", "令人厭煩"],
+    "ex": {
+      "ja": "引っ越しのたびに、役所の手続きが煩わしく感じる。",
+      "furigana": "{引|ひ}っ{越|こ}しのたびに、{役所|やくしょ}の{手続|てつづ}きが{煩|わずら}わしく{感|かん}じる。",
+      "target": "煩わしく",
+      "en": "Every time I move, the paperwork at the local government office feels like such a hassle.",
+      "zh": "每次搬家，都覺得公所的手續很繁瑣。"
+    },
+    "tags": ["feelings", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1872",
+    "zh": ["候鳥"],
+    "ex": {
+      "ja": "冬になると、この湖には北から多くの渡り鳥がやってくる。",
+      "furigana": "{冬|ふゆ}になると、この{湖|みずうみ}には{北|きた}から{多|おお}くの{渡|わた}り{鳥|どり}がやってくる。",
+      "target": "渡り鳥",
+      "en": "In winter, many migratory birds come to this lake from the north.",
+      "zh": "一到冬天，就有許多候鳥從北方飛來這座湖。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1873",
+    "zh": ["瓦特", "瓦"],
+    "ex": {
+      "ja": "600ワットの電子レンジで、2分ほど温めてください。",
+      "furigana": "600ワットの{電子|でんし}レンジで、2{分|ふん}ほど{温|あたた}めてください。",
+      "target": "ワット",
+      "en": "Heat it for about two minutes in a 600-watt microwave.",
+      "zh": "請用600瓦的微波爐加熱約兩分鐘。"
+    },
+    "tags": ["technology", "numbers"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1874",
+    "zh": ["道歉", "賠罪"],
+    "ex": {
+      "ja": "ご迷惑をおかけしたことを、心よりお詫び申し上げます。",
+      "furigana": "ご{迷惑|めいわく}をおかけしたことを、{心|こころ}よりお{詫|わ}び{申|もう}し{上|あ}げます。",
+      "target": "詫び",
+      "en": "We sincerely apologize for the trouble we have caused.",
+      "zh": "造成您的困擾，我們致上由衷的歉意。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 1,
+    "note": "Almost always お詫び (お詫び申し上げます, お詫びの品); also written おわび."
+  },
+  {
+    "id": "n1-v-1875",
+    "zh": ["日文（文章）", "日語文句"],
+    "ex": {
+      "ja": "論文には、英文の要旨に加えて和文の要旨も付けること。",
+      "furigana": "{論文|ろんぶん}には、{英文|えいぶん}の{要旨|ようし}に{加|くわ}えて{和文|わぶん}の{要旨|ようし}も{付|つ}けること。",
+      "target": "和文",
+      "en": "Attach a Japanese abstract to the thesis in addition to the English one.",
+      "zh": "論文除了英文摘要之外，也必須附上日文摘要。"
+    },
+    "tags": ["communication", "school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1876",
+    "zh": ["稻草", "麥稈"],
+    "ex": {
+      "ja": "収穫が終わった田んぼでは、わらを束ねて乾かしている。",
+      "furigana": "{収穫|しゅうかく}が{終|お}わった{田|た}んぼでは、わらを{束|たば}ねて{乾|かわ}かしている。",
+      "target": "わら",
+      "en": "In the harvested rice paddies, the straw is being tied into bundles and left to dry.",
+      "zh": "收割完的稻田裡，人們正把稻草捆成束晾乾。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1877",
+    "zh": ["（比率）成、一成", "比例"],
+    "ex": {
+      "ja": "調査によると、回答者の約七割が現状に満足していると答えた。",
+      "furigana": "{調査|ちょうさ}によると、{回答者|かいとうしゃ}の{約|やく}{七割|ななわり}が{現状|げんじょう}に{満足|まんぞく}していると{答|こた}えた。",
+      "target": "割",
+      "en": "According to the survey, about 70 percent of respondents said they were satisfied with the current situation.",
+      "zh": "根據調查，約有七成的受訪者表示對現狀感到滿意。"
+    },
+    "tags": ["numbers"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1878",
+    "zh": ["分配、分派", "配額"],
+    "ex": {
+      "ja": "各部署への予算の割当額は、来月の会議で正式に決まる。",
+      "furigana": "{各|かく}{部署|ぶしょ}への{予算|よさん}の{割当額|わりあてがく}は、{来月|らいげつ}の{会議|かいぎ}で{正式|せいしき}に{決|き}まる。",
+      "target": "割当",
+      "en": "The amount of budget allocated to each department will be officially decided at next month's meeting.",
+      "zh": "分配給各部門的預算金額，將在下個月的會議上正式決定。"
+    },
+    "tags": ["work"],
+    "freq": 2,
+    "note": "Usually written 割り当て (or 割当て); 割当 without okurigana appears mainly in compounds such as 割当額 / 割当量, which the sentence uses."
+  },
+  {
+    "id": "n1-v-1879",
+    "zh": ["插隊、擠進", "插嘴、打斷"],
+    "ex": {
+      "ja": "レジの列に割込んできた男性に、店員が丁寧に注意した。",
+      "furigana": "レジの{列|れつ}に{割込|わりこ}んできた{男性|だんせい}に、{店員|てんいん}が{丁寧|ていねい}に{注意|ちゅうい}した。",
+      "target": "割込んで",
+      "en": "A clerk politely spoke to a man who had cut into the line at the register.",
+      "zh": "店員客氣地提醒了插隊到收銀台隊伍裡的男子。"
+    },
+    "tags": ["daily", "society"],
+    "freq": 2,
+    "note": "Usually written 割り込む; 割込む without okurigana is rare outside computing terms (割込み処理). Kept the list form in the sentence. Mostly used with に (列に割り込む, 話に割り込む), so it behaves as intransitive despite pos vt."
+  },
+  {
+    "id": "n1-v-1880",
+    "zh": ["壞人、惡棍", "（被當成）壞人"],
+    "ex": {
+      "ja": "自分だけが悪者にされて、どうしても納得がいかない。",
+      "furigana": "{自分|じぶん}だけが{悪者|わるもの}にされて、どうしても{納得|なっとく}がいかない。",
+      "target": "悪者",
+      "en": "I just can't accept being made out to be the only bad guy.",
+      "zh": "只有我一個人被當成壞人，我怎麼樣都無法接受。"
+    },
+    "tags": ["people", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1881",
+    "zh": ["我、自己", "自我"],
+    "ex": {
+      "ja": "美しい景色に、我を忘れて見入ってしまった。",
+      "furigana": "{美|うつく}しい{景色|けしき}に、{我|われ}を{忘|わす}れて{見入|みい}ってしまった。",
+      "target": "我",
+      "en": "I was so captivated by the beautiful scenery that I forgot myself.",
+      "zh": "美麗的景色讓我看得出神，渾然忘我。"
+    },
+    "tags": ["people", "abstract"],
+    "freq": 2,
+    "note": "Same kanji as n1-v-0741 我 (が, 'ego', 我が強い) and N2 我が〜 (わが, n2-v-1723). Typical set phrases: 我を忘れる, 我に返る."
+  },
+  {
+    "id": "n1-v-1882",
+    "zh": ["（工作等）進展順利", "有進度"],
+    "ex": {
+      "ja": "静かな図書館だと、家にいるときより勉強がはかどる。",
+      "furigana": "{静|しず}かな{図書館|としょかん}だと、{家|いえ}にいるときより{勉強|べんきょう}がはかどる。",
+      "target": "はかどる",
+      "en": "My studying goes much better in a quiet library than at home.",
+      "zh": "在安靜的圖書館裡，讀書比在家裡更有進度。"
+    },
+    "tags": ["daily", "school"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1883",
+    "zh": ["短暫、轉瞬即逝", "虛幻、無常"],
+    "ex": {
+      "ja": "花火は一瞬で消えてしまう、はかない芸術だ。",
+      "furigana": "{花火|はなび}は{一瞬|いっしゅん}で{消|き}えてしまう、はかない{芸術|げいじゅつ}だ。",
+      "target": "はかない",
+      "en": "Fireworks are a fleeting art that vanishes in an instant.",
+      "zh": "煙火是一瞬間就消失無蹤的短暫藝術。"
+    },
+    "tags": ["feelings", "culture"],
+    "freq": 2,
+    "note": "Also written 儚い."
+  },
+  {
+    "id": "n1-v-1884",
+    "zh": ["愚蠢、荒唐", "無聊、不值一提"],
+    "ex": {
+      "ja": "そんなばかばかしい理由で会議が中止になるなんて、信じられない。",
+      "furigana": "そんなばかばかしい{理由|りゆう}で{会議|かいぎ}が{中止|ちゅうし}になるなんて、{信|しん}じられない。",
+      "target": "ばかばかしい",
+      "en": "I can't believe the meeting was called off for such a ridiculous reason.",
+      "zh": "竟然因為那麼荒唐的理由取消會議，真令人難以置信。"
+    },
+    "tags": ["feelings", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1885",
+    "zh": ["作廢、廢除", "撕毀（契約等）", "（法院）撤銷原判"],
+    "ex": {
+      "ja": "相手の会社が条件を守らなかったため、契約を破棄した。",
+      "furigana": "{相手|あいて}の{会社|かいしゃ}が{条件|じょうけん}を{守|まも}らなかったため、{契約|けいやく}を{破棄|はき}した。",
+      "target": "破棄した",
+      "en": "We canceled the contract because the other company did not honor its terms.",
+      "zh": "因為對方公司沒有遵守條件，我們便解除了契約。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1886",
+    "zh": ["剝下、撕下", "剝奪"],
+    "ex": {
+      "ja": "古い壁紙を剥いで、新しいものに張り替えた。",
+      "furigana": "{古|ふる}い{壁紙|かべがみ}を{剥|は}いで、{新|あたら}しいものに{張|は}り{替|か}えた。",
+      "target": "剥いで",
+      "en": "We tore off the old wallpaper and put up new paper.",
+      "zh": "我們把舊壁紙撕下來，換貼了新的。"
+    },
+    "tags": ["home"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1887",
+    "zh": ["迫害"],
+    "ex": {
+      "ja": "彼らは宗教上の迫害を逃れて、この国に移り住んだ。",
+      "furigana": "{彼|かれ}らは{宗教|しゅうきょう}{上|じょう}の{迫害|はくがい}を{逃|のが}れて、この{国|くに}に{移|うつ}り{住|す}んだ。",
+      "target": "迫害",
+      "en": "They fled religious persecution and settled in this country.",
+      "zh": "他們為了逃離宗教迫害，移居到這個國家。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1888",
+    "zh": ["薄弱", "（根據）不足、不充分"],
+    "ex": {
+      "ja": "その主張は根拠が薄弱で、説得力に欠ける。",
+      "furigana": "その{主張|しゅちょう}は{根拠|こんきょ}が{薄弱|はくじゃく}で、{説得力|せっとくりょく}に{欠|か}ける。",
+      "target": "薄弱",
+      "en": "That claim rests on weak grounds and is not very convincing.",
+      "zh": "那個主張的根據薄弱，缺乏說服力。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1889",
+    "zh": ["坦白、招供", "承認"],
+    "ex": {
+      "ja": "冷蔵庫のケーキを食べたのは自分だと、弟がやっと白状した。",
+      "furigana": "{冷蔵庫|れいぞうこ}のケーキを{食|た}べたのは{自分|じぶん}だと、{弟|おとうと}がやっと{白状|はくじょう}した。",
+      "target": "白状した",
+      "en": "My little brother finally confessed that he was the one who ate the cake in the fridge.",
+      "zh": "弟弟終於招認，冰箱裡的蛋糕是他吃掉的。"
+    },
+    "tags": ["communication", "family"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1890",
+    "zh": ["模糊、籠統", "含糊不清"],
+    "ex": {
+      "ja": "将来に対して漠然とした不安を抱えている若者は多い。",
+      "furigana": "{将来|しょうらい}に{対|たい}して{漠然|ばくぜん}とした{不安|ふあん}を{抱|かか}えている{若者|わかもの}は{多|おお}い。",
+      "target": "漠然とした",
+      "en": "Many young people have a vague sense of anxiety about the future.",
+      "zh": "許多年輕人對未來懷抱著模糊的不安。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1891",
+    "zh": ["炸彈"],
+    "ex": {
+      "ja": "戦争中、この町にも爆弾が落とされ、多くの家が焼けた。",
+      "furigana": "{戦争中|せんそうちゅう}、この{町|まち}にも{爆弾|ばくだん}が{落|お}とされ、{多|おお}くの{家|いえ}が{焼|や}けた。",
+      "target": "爆弾",
+      "en": "During the war, bombs were dropped on this town too, and many houses burned down.",
+      "zh": "戰爭期間這座城鎮也被投下炸彈，許多房屋都燒毀了。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1892",
+    "zh": ["爆破", "炸毀"],
+    "ex": {
+      "ja": "トンネル工事では、固い岩を爆破しながら掘り進めていく。",
+      "furigana": "トンネル{工事|こうじ}では、{固|かた}い{岩|いわ}を{爆破|ばくは}しながら{掘|ほ}り{進|すす}めていく。",
+      "target": "爆破し",
+      "en": "In tunnel construction, workers dig their way forward by blasting through hard rock.",
+      "zh": "隧道工程是一邊爆破堅硬的岩石，一邊往前挖掘。"
+    },
+    "tags": ["technology", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1893",
+    "zh": ["揭露、曝光", "暴露"],
+    "ex": {
+      "ja": "元社員の告発によって、会社の不正が暴露された。",
+      "furigana": "{元|もと}{社員|しゃいん}の{告発|こくはつ}によって、{会社|かいしゃ}の{不正|ふせい}が{暴露|ばくろ}された。",
+      "target": "暴露された",
+      "en": "The company's wrongdoing was exposed when a former employee blew the whistle.",
+      "zh": "在前員工的檢舉下，公司的不法行為被揭發了。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1894",
+    "zh": ["鼓勵", "激勵、打氣"],
+    "ex": {
+      "ja": "試験に落ちて落ち込んでいたとき、友人が励ましてくれた。",
+      "furigana": "{試験|しけん}に{落|お}ちて{落|お}ち{込|こ}んでいたとき、{友人|ゆうじん}が{励|はげ}ましてくれた。",
+      "target": "励まして",
+      "en": "When I was feeling down after failing the exam, a friend cheered me up.",
+      "zh": "考試落榜而沮喪的時候，朋友鼓勵了我。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1895",
+    "zh": ["努力、勤奮", "致力於"],
+    "ex": {
+      "ja": "選手たちは、大会に向けて日々練習に励んでいる。",
+      "furigana": "{選手|せんしゅ}たちは、{大会|たいかい}に{向|む}けて{日々|ひび}{練習|れんしゅう}に{励|はげ}んでいる。",
+      "target": "励んで",
+      "en": "The athletes are working hard at practice every day in preparation for the tournament.",
+      "zh": "選手們為了比賽，每天都在努力練習。"
+    },
+    "tags": ["hobbies", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1896",
+    "zh": ["剝落、脫落", "褪色"],
+    "ex": {
+      "ja": "長年使ってきた机は、ところどころ塗装がはげている。",
+      "furigana": "{長年|ながねん}{使|つか}ってきた{机|つくえ}は、ところどころ{塗装|とそう}がはげている。",
+      "target": "はげて",
+      "en": "The desk I've used for years has paint peeling off in places.",
+      "zh": "用了多年的書桌，油漆已經處處剝落。"
+    },
+    "tags": ["home", "describing"],
+    "freq": 3,
+    "note": "Not to be confused with 禿げる (はげる, 'to go bald'), a different word with the same reading."
+  },
+  {
+    "id": "n1-v-1897",
+    "zh": ["變成、化身", "喬裝、假扮"],
+    "ex": {
+      "ja": "昔話では、キツネが美しい女性に化けて人をだますことがある。",
+      "furigana": "{昔話|むかしばなし}では、キツネが{美|うつく}しい{女性|じょせい}に{化|ば}けて{人|ひと}をだますことがある。",
+      "target": "化けて",
+      "en": "In old folk tales, foxes sometimes turn themselves into beautiful women to trick people.",
+      "zh": "在民間故事裡，狐狸有時會化身為美女來騙人。"
+    },
+    "tags": ["culture", "animals"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1898",
+    "zh": ["派遣、派出", "（勞動）派遣"],
+    "ex": {
+      "ja": "被災地に、全国から医師や看護師が派遣された。",
+      "furigana": "{被災地|ひさいち}に、{全国|ぜんこく}から{医師|いし}や{看護師|かんごし}が{派遣|はけん}された。",
+      "target": "派遣された",
+      "en": "Doctors and nurses were dispatched to the disaster area from all over the country.",
+      "zh": "全國各地的醫師和護理師被派往災區。"
+    },
+    "tags": ["work", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1899",
+    "zh": ["羞恥、恥辱", "丟臉"],
+    "ex": {
+      "ja": "知らないことを人に聞くのは、決して恥ではない。",
+      "furigana": "{知|し}らないことを{人|ひと}に{聞|き}くのは、{決|けっ}して{恥|はじ}ではない。",
+      "target": "恥",
+      "en": "Asking someone about something you don't know is nothing to be ashamed of.",
+      "zh": "向別人請教自己不懂的事，絕不是什麼丟臉的事。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1900",
+    "zh": ["彈、彈開", "排斥（水等）、不沾", "撥（弦）"],
+    "en": ["to flick", "to repel (water, etc.)", "to pluck (strings)"],
+    "ex": {
+      "ja": "このジャケットは水をはじく素材なので、小雨なら傘がいらない。",
+      "furigana": "このジャケットは{水|みず}をはじく{素材|そざい}なので、{小雨|こさめ}なら{傘|かさ}がいらない。",
+      "target": "はじく",
+      "en": "This jacket is made of water-repellent material, so you don't need an umbrella in light rain.",
+      "zh": "這件夾克的材質防潑水，下小雨的話不用撐傘。"
+    },
+    "tags": ["clothing", "daily"],
+    "freq": 2,
+    "note": "The hint 'to play (piano, guitar)' belongs to 弾く read ひく (N5 n5-v-0556). はじく is to flick, to repel (水をはじく), or to pluck a string; the sentence uses kana because the alt 弾く is normally read ひく."
+  },
+  {
+    "id": "n1-v-1901",
+    "zh": ["睡衣"],
+    "ex": {
+      "ja": "休みの日は、つい昼までパジャマのまま過ごしてしまう。",
+      "furigana": "{休|やす}みの{日|ひ}は、つい{昼|ひる}までパジャマのまま{過|す}ごしてしまう。",
+      "target": "パジャマ",
+      "en": "On my days off, I often end up staying in my pajamas until noon.",
+      "zh": "放假的日子，我常常不知不覺穿著睡衣待到中午。"
+    },
+    "tags": ["clothing", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1902",
+    "zh": ["害羞、靦腆", "羞澀"],
+    "ex": {
+      "ja": "名前を呼ばれた少女は、恥じらうように下を向いた。",
+      "furigana": "{名前|なまえ}を{呼|よ}ばれた{少女|しょうじょ}は、{恥|は}じらうように{下|した}を{向|む}いた。",
+      "target": "恥じらう",
+      "en": "When her name was called, the girl looked down shyly.",
+      "zh": "被叫到名字的少女，害羞似地低下了頭。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1903",
+    "zh": ["感到羞愧", "慚愧"],
+    "ex": {
+      "ja": "彼は若いころの軽率な行動を、今では深く恥じている。",
+      "furigana": "{彼|かれ}は{若|わか}いころの{軽率|けいそつ}な{行動|こうどう}を、{今|いま}では{深|ふか}く{恥|は}じている。",
+      "target": "恥じて",
+      "en": "He is now deeply ashamed of the careless things he did when he was young.",
+      "zh": "他現在對年輕時輕率的行為深感羞愧。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1904",
+    "zh": ["搭橋、牽線", "居中斡旋、仲介"],
+    "ex": {
+      "ja": "彼女は通訳として、両国の企業の橋渡し役を務めている。",
+      "furigana": "{彼女|かのじょ}は{通訳|つうやく}として、{両国|りょうこく}の{企業|きぎょう}の{橋渡|はしわた}し{役|やく}を{務|つと}めている。",
+      "target": "橋渡し",
+      "en": "As an interpreter, she acts as a bridge between companies in the two countries.",
+      "zh": "她以口譯員的身分，在兩國企業之間擔任橋梁。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1905",
+    "zh": ["（球等）彈跳", "（心情、談話）熱烈起來", "（一狠心）多給（錢）"],
+    "ex": {
+      "ja": "久しぶりに会った友人と、昔の話で会話が弾んだ。",
+      "furigana": "{久|ひさ}しぶりに{会|あ}った{友人|ゆうじん}と、{昔|むかし}の{話|はなし}で{会話|かいわ}が{弾|はず}んだ。",
+      "target": "弾んだ",
+      "en": "With a friend I hadn't seen in ages, the conversation really took off as we talked about old times.",
+      "zh": "和久違的朋友聊起往事，越聊越起勁。"
+    },
+    "tags": ["communication", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1906",
+    "zh": ["破損、損壞"],
+    "ex": {
+      "ja": "配送中に商品が破損した場合は、すぐにご連絡ください。",
+      "furigana": "{配送中|はいそうちゅう}に{商品|しょうひん}が{破損|はそん}した{場合|ばあい}は、すぐにご{連絡|れんらく}ください。",
+      "target": "破損した",
+      "en": "If the item is damaged in transit, please contact us right away.",
+      "zh": "若商品在配送過程中破損，請立即與我們聯絡。"
+    },
+    "tags": ["shopping", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1907",
+    "zh": ["拍打、撣（灰塵）", "打（臉、頭等）", "花光（錢）"],
+    "ex": {
+      "ja": "家に入る前に、コートに積もった雪を手ではたいた。",
+      "furigana": "{家|いえ}に{入|はい}る{前|まえ}に、コートに{積|つ}もった{雪|ゆき}を{手|て}ではたいた。",
+      "target": "はたいた",
+      "en": "Before going into the house, I brushed the snow off my coat with my hand.",
+      "zh": "進屋前，我用手拍掉了大衣上的積雪。"
+    },
+    "tags": ["daily"],
+    "freq": 3,
+    "note": "The alt 叩く is normally read たたく (N3 n3-v-1395), so はたく is usually written in kana. Also common: 貯金をはたいて 'spending all one's savings'."
+  },
+  {
+    "id": "n1-v-1908",
+    "zh": ["赤腳、光腳"],
+    "ex": {
+      "ja": "子どもたちは、裸足で砂浜を走り回っていた。",
+      "furigana": "{子|こ}どもたちは、{裸足|はだし}で{砂浜|すなはま}を{走|はし}り{回|まわ}っていた。",
+      "target": "裸足",
+      "en": "The children were running around barefoot on the beach.",
+      "zh": "孩子們光著腳在沙灘上跑來跑去。"
+    },
+    "tags": ["body", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1909",
+    "zh": ["完成、實現", "履行、盡到（責任等）", "發揮（作用）"],
+    "ex": {
+      "ja": "地域の図書館は、住民の交流の場としての役割も果たしている。",
+      "furigana": "{地域|ちいき}の{図書館|としょかん}は、{住民|じゅうみん}の{交流|こうりゅう}の{場|ば}としての{役割|やくわり}も{果|は}たしている。",
+      "target": "果たして",
+      "en": "Local libraries also serve as places where residents can meet and interact.",
+      "zh": "地方圖書館也發揮著居民交流場所的作用。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1910",
+    "zh": ["蜂蜜"],
+    "ex": {
+      "ja": "のどが痛いときは、お湯にはちみつとレモンを入れて飲む。",
+      "furigana": "のどが{痛|いた}いときは、お{湯|ゆ}にはちみつとレモンを{入|い}れて{飲|の}む。",
+      "target": "はちみつ",
+      "en": "When my throat hurts, I drink hot water with honey and lemon.",
+      "zh": "喉嚨痛的時候，我會在熱水裡加蜂蜜和檸檬來喝。"
+    },
+    "tags": ["food", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1911",
+    "zh": ["柏青哥", "小鋼珠"],
+    "ex": {
+      "ja": "駅前のパチンコ店は、平日の朝から客でにぎわっている。",
+      "furigana": "{駅前|えきまえ}のパチンコ{店|てん}は、{平日|へいじつ}の{朝|あさ}から{客|きゃく}でにぎわっている。",
+      "target": "パチンコ",
+      "en": "The pachinko parlor in front of the station is busy with customers even on weekday mornings.",
+      "zh": "車站前的柏青哥店，連平日早上都擠滿了客人。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1912",
+    "zh": ["懲罰、處罰", "報應"],
+    "ex": {
+      "ja": "宿題を忘れた罰として、教室の掃除をさせられた。",
+      "furigana": "{宿題|しゅくだい}を{忘|わす}れた{罰|ばつ}として、{教室|きょうしつ}の{掃除|そうじ}をさせられた。",
+      "target": "罰",
+      "en": "As punishment for forgetting my homework, I was made to clean the classroom.",
+      "zh": "因為忘了寫作業，我被罰打掃教室。"
+    },
+    "tags": ["school"],
+    "freq": 2,
+    "note": "Also read ばち in 罰が当たる 'to get one's comeuppance'."
+  },
+  {
+    "id": "n1-v-1913",
+    "zh": ["發育", "成長"],
+    "ex": {
+      "ja": "子どもの発育には、十分な睡眠とバランスのよい食事が欠かせない。",
+      "furigana": "{子|こ}どもの{発育|はついく}には、{十分|じゅうぶん}な{睡眠|すいみん}とバランスのよい{食事|しょくじ}が{欠|か}かせない。",
+      "target": "発育",
+      "en": "Enough sleep and a balanced diet are essential for children's growth.",
+      "zh": "充足的睡眠和均衡的飲食，對孩子的發育不可或缺。"
+    },
+    "tags": ["health", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1914",
+    "zh": ["發芽"],
+    "ex": {
+      "ja": "この種は、気温が20度を超えると発芽しやすくなる。",
+      "furigana": "この{種|たね}は、{気温|きおん}が20{度|ど}を{超|こ}えると{発芽|はつが}しやすくなる。",
+      "target": "発芽し",
+      "en": "These seeds sprout more easily once the temperature goes above 20 degrees.",
+      "zh": "這種種子在氣溫超過二十度時比較容易發芽。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1915",
+    "zh": ["挖掘、發掘", "發掘（人才等）"],
+    "ex": {
+      "ja": "この遺跡からは、二千年前の土器が数多く発掘された。",
+      "furigana": "この{遺跡|いせき}からは、{二千年|にせんねん}{前|まえ}の{土器|どき}が{数多|かずおお}く{発掘|はっくつ}された。",
+      "target": "発掘された",
+      "en": "Many pieces of pottery from two thousand years ago were excavated at this site.",
+      "zh": "這個遺址出土了許多兩千年前的陶器。"
+    },
+    "tags": ["culture", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1916",
+    "zh": ["發言", "言論"],
+    "ex": {
+      "ja": "大臣の不用意な発言が、国内外で批判を浴びた。",
+      "furigana": "{大臣|だいじん}の{不用意|ふようい}な{発言|はつげん}が、{国内外|こくないがい}で{批判|ひはん}を{浴|あ}びた。",
+      "target": "発言",
+      "en": "The minister's careless remark drew criticism both at home and abroad.",
+      "zh": "大臣一番輕率的發言，在國內外都招致批評。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1917",
+    "zh": ["徽章", "胸章"],
+    "ex": {
+      "ja": "会場では、名前の入ったバッジを胸につけてください。",
+      "furigana": "{会場|かいじょう}では、{名前|なまえ}の{入|はい}ったバッジを{胸|むね}につけてください。",
+      "target": "バッジ",
+      "en": "Inside the venue, please wear the badge with your name on your chest.",
+      "zh": "在會場內，請將寫有姓名的徽章別在胸前。"
+    },
+    "tags": ["clothing", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1918",
+    "zh": ["發生", "產生、出現"],
+    "ex": {
+      "ja": "今朝早く、高速道路で車十台が絡む事故が発生した。",
+      "furigana": "{今朝|けさ}{早|はや}く、{高速|こうそく}{道路|どうろ}で{車|くるま}{十台|じゅうだい}が{絡|から}む{事故|じこ}が{発生|はっせい}した。",
+      "target": "発生した",
+      "en": "Early this morning, an accident involving ten cars occurred on the expressway.",
+      "zh": "今天清晨，高速公路上發生了一起十輛車相撞的事故。"
+    },
+    "tags": ["society", "transport"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1919",
+    "zh": ["縫製、訂做（衣服）", "培養、塑造（成…）", "改編（成…）"],
+    "ex": {
+      "ja": "就職祝いに、父が行きつけの店で初めてのスーツを仕立ててくれた。",
+      "furigana": "{就職|しゅうしょく}{祝|いわ}いに、{父|ちち}が{行|い}きつけの{店|みせ}で{初|はじ}めてのスーツを{仕立|した}ててくれた。",
+      "target": "仕立てて",
+      "en": "To celebrate my new job, my father had my first suit made at the tailor he always goes to.",
+      "zh": "為了慶祝我找到工作，父親在他常去的店幫我訂做了人生第一套西裝。"
+    },
+    "tags": ["clothing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1920",
+    "zh": ["（以舊換新時）折價收購", "舊品抵價"],
+    "ex": {
+      "ja": "新しい車を買うとき、古い車を下取りに出した。",
+      "furigana": "{新|あたら}しい{車|くるま}を{買|か}うとき、{古|ふる}い{車|くるま}を{下取|したど}りに{出|だ}した。",
+      "target": "下取り",
+      "en": "When I bought a new car, I traded in my old one.",
+      "zh": "買新車的時候，我把舊車拿去折價換新了。"
+    },
+    "tags": ["shopping", "transport"],
+    "freq": 3
+  }
+]

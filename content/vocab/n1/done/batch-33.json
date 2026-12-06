@@ -1,0 +1,800 @@
+[
+  {
+    "id": "n1-v-1921",
+    "zh": ["（流行、勢頭）衰退、減弱", "火勢減弱"],
+    "ex": {
+      "ja": "一時はブームになったそのゲームも、今ではすっかり下火になった。",
+      "furigana": "{一時|いちじ}はブームになったそのゲームも、{今|いま}ではすっかり{下火|したび}になった。",
+      "target": "下火",
+      "en": "That game was a craze for a while, but its popularity has completely faded now.",
+      "zh": "那款遊戲一度蔚為風潮，如今熱潮已完全退燒。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1922",
+    "zh": ["真實、實際", "實質、內容", "成果、實效"],
+    "en": ["truth", "reality", "substance", "(good) result"],
+    "ex": {
+      "ja": "改革の実を挙げるには、まだ時間がかかりそうだ。",
+      "furigana": "{改革|かいかく}の{実|じつ}を{挙|あ}げるには、まだ{時間|じかん}がかかりそうだ。",
+      "target": "実",
+      "en": "It looks like it will take more time before the reforms produce real results.",
+      "zh": "改革要做出實際成果，看來還需要一段時間。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "The hint's 'fruit' is 実 read み (N3 n3-v-1002). Read じつ, the word means truth, substance or real results: 実の親 'one's real parent', 実を言うと 'to tell the truth', 実を挙げる 'to produce results' (used in the sentence)."
+  },
+  {
+    "id": "n1-v-1923",
+    "zh": ["老家、父母家", "娘家"],
+    "ex": {
+      "ja": "お正月は毎年、家族で妻の実家に帰っている。",
+      "furigana": "お{正月|しょうがつ}は{毎年|まいとし}、{家族|かぞく}で{妻|つま}の{実家|じっか}に{帰|かえ}っている。",
+      "target": "実家",
+      "en": "Every New Year, our family goes back to my wife's parents' home.",
+      "zh": "每年過年，我們全家都會回妻子的娘家。"
+    },
+    "tags": ["family", "home"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1924",
+    "zh": ["失去資格、取消資格", "不夠格、不稱職"],
+    "ex": {
+      "ja": "その選手は、スタートの合図より早く飛び出して失格となった。",
+      "furigana": "その{選手|せんしゅ}は、スタートの{合図|あいず}より{早|はや}く{飛|と}び{出|だ}して{失格|しっかく}となった。",
+      "target": "失格",
+      "en": "That athlete was disqualified for leaving the blocks before the starting signal.",
+      "zh": "那名選手在起跑信號前就搶先衝出，因此被取消資格。"
+    },
+    "tags": ["hobbies", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1925",
+    "zh": ["提問、詢問", "質詢"],
+    "ex": {
+      "ja": "講演の後に、30分ほど質疑応答の時間を設けます。",
+      "furigana": "{講演|こうえん}の{後|あと}に、30{分|ぷん}ほど{質疑|しつぎ}{応答|おうとう}の{時間|じかん}を{設|もう}けます。",
+      "target": "質疑",
+      "en": "After the lecture, there will be about thirty minutes for questions and answers.",
+      "zh": "演講結束後，將安排約三十分鐘的問答時間。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 2,
+    "note": "Partial false friend: Chinese 質疑 means 'to call into question, doubt'; Japanese 質疑 is simply asking questions, mostly in 質疑応答 'Q&A' and Diet questioning (国会の質疑)."
+  },
+  {
+    "id": "n1-v-1926",
+    "zh": ["下台、失勢", "垮台"],
+    "ex": {
+      "ja": "汚職事件が明らかになり、その政治家は失脚した。",
+      "furigana": "{汚職|おしょく}{事件|じけん}が{明|あき}らかになり、その{政治家|せいじか}は{失脚|しっきゃく}した。",
+      "target": "失脚した",
+      "en": "When the corruption scandal came to light, the politician fell from power.",
+      "zh": "貪汙案曝光後，那位政治人物就此下台。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1927",
+    "zh": ["實業家、企業家"],
+    "ex": {
+      "ja": "彼は一代で大企業を築いた実業家として知られている。",
+      "furigana": "{彼|かれ}は{一代|いちだい}で{大企業|だいきぎょう}を{築|きず}いた{実業家|じつぎょうか}として{知|し}られている。",
+      "target": "実業家",
+      "en": "He is known as a businessman who built a major company from scratch in a single generation.",
+      "zh": "他以白手起家、一手打造大企業的實業家而聞名。"
+    },
+    "tags": ["work", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1928",
+    "zh": ["時髦、雅致", "別緻、有品味"],
+    "ex": {
+      "ja": "黒を基調にしたシックな店内で、落ち着いて食事ができる。",
+      "furigana": "{黒|くろ}を{基調|きちょう}にしたシックな{店内|てんない}で、{落|お}ち{着|つ}いて{食事|しょくじ}ができる。",
+      "target": "シックな",
+      "en": "In the chic, black-themed interior, you can enjoy a relaxed meal.",
+      "zh": "店內以黑色為主調，風格雅致，可以安安靜靜地用餐。"
+    },
+    "tags": ["describing", "clothing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1929",
+    "zh": ["慢慢地、仔細地", "從容不迫地"],
+    "ex": {
+      "ja": "大事なことなので、一晩じっくり考えてから返事をします。",
+      "furigana": "{大事|だいじ}なことなので、{一晩|ひとばん}じっくり{考|かんが}えてから{返事|へんじ}をします。",
+      "target": "じっくり",
+      "en": "It's an important matter, so I'll think it over carefully tonight before I give you my answer.",
+      "zh": "這是件大事，我會花一個晚上好好想清楚再回覆你。"
+    },
+    "tags": ["describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1930",
+    "zh": ["管教、教養", "（禮儀的）訓練"],
+    "ex": {
+      "ja": "あの家の子どもたちはあいさつがきちんとできて、しつけが行き届いている。",
+      "furigana": "あの{家|いえ}の{子|こ}どもたちはあいさつがきちんとできて、しつけが{行|い}き{届|とど}いている。",
+      "target": "しつけ",
+      "en": "The children in that family always greet people properly; they've clearly been well brought up.",
+      "zh": "那家的孩子都會好好打招呼，家教很好。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1931",
+    "zh": ["管教、教導（禮儀）", "訓練（動物）"],
+    "ex": {
+      "ja": "子犬のうちに、トイレの場所をしっかりしつけておこう。",
+      "furigana": "{子犬|こいぬ}のうちに、トイレの{場所|ばしょ}をしっかりしつけておこう。",
+      "target": "しつけて",
+      "en": "Let's properly house-train the dog while it's still a puppy.",
+      "zh": "趁小狗還小的時候，好好教牠在固定的地方上廁所吧。"
+    },
+    "tags": ["animals", "family"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1932",
+    "zh": ["實踐", "實際執行"],
+    "ex": {
+      "ja": "セミナーで学んだことを、さっそく職場で実践してみた。",
+      "furigana": "セミナーで{学|まな}んだことを、さっそく{職場|しょくば}で{実践|じっせん}してみた。",
+      "target": "実践して",
+      "en": "I tried putting what I learned at the seminar into practice at work right away.",
+      "zh": "我立刻在職場上實踐了在研討會學到的東西。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1933",
+    "zh": ["樸素、簡樸", "節儉"],
+    "ex": {
+      "ja": "祖父母は、ぜいたくをせず質素に暮らしている。",
+      "furigana": "{祖父母|そふぼ}は、ぜいたくをせず{質素|しっそ}に{暮|く}らしている。",
+      "target": "質素に",
+      "en": "My grandparents live simply, without any luxuries.",
+      "zh": "祖父母不追求奢華，過著簡樸的生活。"
+    },
+    "tags": ["describing", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1934",
+    "zh": ["實際狀況、實情", "真相"],
+    "ex": {
+      "ja": "政府は、若者の働き方の実態を調査することにした。",
+      "furigana": "{政府|せいふ}は、{若者|わかもの}の{働|はたら}き{方|かた}の{実態|じったい}を{調査|ちょうさ}することにした。",
+      "target": "実態",
+      "en": "The government decided to look into how young people actually work.",
+      "zh": "政府決定針對年輕人工作方式的實際狀況進行調查。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1935",
+    "zh": ["失調、不協調", "（身體機能）失衡"],
+    "ex": {
+      "ja": "その地域では、多くの子どもたちが栄養失調に苦しんでいる。",
+      "furigana": "その{地域|ちいき}では、{多|おお}くの{子|こ}どもたちが{栄養|えいよう}{失調|しっちょう}に{苦|くる}しんでいる。",
+      "target": "失調",
+      "en": "In that region, many children suffer from malnutrition.",
+      "zh": "那個地區有許多孩子飽受營養不良之苦。"
+    },
+    "tags": ["health"],
+    "freq": 3,
+    "note": "Almost only in compounds: 栄養失調 'malnutrition', 自律神経失調症 'autonomic imbalance'."
+  },
+  {
+    "id": "n1-v-1936",
+    "zh": ["嫉妒", "忌妒"],
+    "ex": {
+      "ja": "同期が先に昇進したことに、少し嫉妬を覚えた。",
+      "furigana": "{同期|どうき}が{先|さき}に{昇進|しょうしん}したことに、{少|すこ}し{嫉妬|しっと}を{覚|おぼ}えた。",
+      "target": "嫉妬",
+      "en": "I felt a little jealous when a colleague who joined the company with me got promoted first.",
+      "zh": "同期進公司的同事比我先升遷，讓我有點嫉妒。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1937",
+    "zh": ["實際費用", "成本價"],
+    "ex": {
+      "ja": "参加費は無料ですが、材料費は実費をご負担いただきます。",
+      "furigana": "{参加費|さんかひ}は{無料|むりょう}ですが、{材料費|ざいりょうひ}は{実費|じっぴ}をご{負担|ふたん}いただきます。",
+      "target": "実費",
+      "en": "Participation is free, but we ask you to cover the actual cost of materials.",
+      "zh": "參加費用全免，但材料費需依實際花費自行負擔。"
+    },
+    "tags": ["shopping", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1938",
+    "zh": ["指出", "指正"],
+    "ex": {
+      "ja": "上司に書類の間違いを指摘され、すぐに直した。",
+      "furigana": "{上司|じょうし}に{書類|しょるい}の{間違|まちが}いを{指摘|してき}され、すぐに{直|なお}した。",
+      "target": "指摘され",
+      "en": "My boss pointed out a mistake in the documents, and I fixed it right away.",
+      "zh": "上司指出了文件中的錯誤，我立刻就修正了。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1939",
+    "zh": ["自轉"],
+    "ex": {
+      "ja": "地球が一日に一回自転することで、昼と夜が生まれる。",
+      "furigana": "{地球|ちきゅう}が{一日|いちにち}に{一回|いっかい}{自転|じてん}することで、{昼|ひる}と{夜|よる}が{生|う}まれる。",
+      "target": "自転する",
+      "en": "Day and night come about because the Earth rotates once a day.",
+      "zh": "由於地球一天自轉一圈，才有了白天與黑夜。"
+    },
+    "tags": ["nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1940",
+    "zh": ["助動詞"],
+    "ex": {
+      "ja": "国語の授業で、助動詞の活用を覚えるのに苦労した。",
+      "furigana": "{国語|こくご}の{授業|じゅぎょう}で、{助動詞|じょどうし}の{活用|かつよう}を{覚|おぼ}えるのに{苦労|くろう}した。",
+      "target": "助動詞",
+      "en": "In Japanese class at school, I had a hard time memorizing how auxiliary verbs conjugate.",
+      "zh": "以前上國語課時，我為了背助動詞的活用變化吃了不少苦頭。"
+    },
+    "tags": ["school", "communication"],
+    "freq": 3,
+    "note": "In Japanese school grammar 助動詞 covers inflecting endings such as れる・られる, ない, た and だ, which is wider than the English 'auxiliary verb'."
+  },
+  {
+    "id": "n1-v-1941",
+    "zh": ["端莊、文靜", "嫻雅"],
+    "ex": {
+      "ja": "彼女は着物姿で、しとやかにお辞儀をした。",
+      "furigana": "{彼女|かのじょ}は{着物|きもの}{姿|すがた}で、しとやかにお{辞儀|じぎ}をした。",
+      "target": "しとやかに",
+      "en": "Dressed in a kimono, she bowed gracefully.",
+      "zh": "她穿著和服，端莊地行了個禮。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1942",
+    "zh": ["枯萎、乾癟", "（皮膚）起皺"],
+    "ex": {
+      "ja": "冷蔵庫に入れ忘れた野菜が、すっかりしなびてしまった。",
+      "furigana": "{冷蔵庫|れいぞうこ}に{入|い}れ{忘|わす}れた{野菜|やさい}が、すっかりしなびてしまった。",
+      "target": "しなびて",
+      "en": "The vegetables I forgot to put in the fridge have completely wilted.",
+      "zh": "忘了放進冰箱的蔬菜已經完全乾癟了。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1943",
+    "zh": ["劇本", "（預想的）情境、方案"],
+    "ex": {
+      "ja": "最悪のシナリオも想定して、対策を考えておく必要がある。",
+      "furigana": "{最悪|さいあく}のシナリオも{想定|そうてい}して、{対策|たいさく}を{考|かんが}えておく{必要|ひつよう}がある。",
+      "target": "シナリオ",
+      "en": "We need to work out countermeasures with the worst-case scenario in mind as well.",
+      "zh": "我們也必須設想最壞的情況，事先擬好對策。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1944",
+    "zh": ["柔軟、有彈性", "（動作）優美輕盈"],
+    "ex": {
+      "ja": "バレリーナのしなやかな動きに、観客は息をのんだ。",
+      "furigana": "バレリーナのしなやかな{動|うご}きに、{観客|かんきゃく}は{息|いき}をのんだ。",
+      "target": "しなやかな",
+      "en": "The audience held their breath at the ballerina's supple, graceful movements.",
+      "zh": "芭蕾舞者柔美輕盈的動作，讓觀眾看得屏住了呼吸。"
+    },
+    "tags": ["describing", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1945",
+    "zh": ["糞便和尿液", "排泄物"],
+    "ex": {
+      "ja": "災害時には、避難所での屎尿の処理が大きな課題になる。",
+      "furigana": "{災害時|さいがいじ}には、{避難所|ひなんじょ}での{屎尿|しにょう}の{処理|しょり}が{大|おお}きな{課題|かだい}になる。",
+      "target": "屎尿",
+      "en": "In a disaster, disposing of human waste at evacuation shelters becomes a major issue.",
+      "zh": "發生災害時，避難所排泄物的處理會成為一大課題。"
+    },
+    "tags": ["society", "health"],
+    "freq": 3,
+    "note": "屎 is not a jōyō kanji; official texts usually write し尿 (し尿処理). Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-1946",
+    "zh": ["地主"],
+    "ex": {
+      "ja": "この辺りの土地は、ほとんどが一人の地主のものだった。",
+      "furigana": "この{辺|あた}りの{土地|とち}は、ほとんどが{一人|ひとり}の{地主|じぬし}のものだった。",
+      "target": "地主",
+      "en": "Almost all the land around here used to belong to a single landowner.",
+      "zh": "這一帶的土地，以前幾乎都屬於同一位地主。"
+    },
+    "tags": ["society", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1947",
+    "zh": ["超越、勝過", "忍耐、度過（難關）", "抵禦（風雨等）"],
+    "ex": {
+      "ja": "新人ながら、彼の実力はベテランを凌ぐほどだ。",
+      "furigana": "{新人|しんじん}ながら、{彼|かれ}の{実力|じつりょく}はベテランを{凌|しの}ぐほどだ。",
+      "target": "凌ぐ",
+      "en": "He may be a newcomer, but his ability is good enough to outdo the veterans.",
+      "zh": "他雖然是新人，實力卻足以超越資深前輩。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "The 'endure, get through' sense (暑さをしのぐ, 雨露をしのぐ) is just as common and is usually written in kana."
+  },
+  {
+    "id": "n1-v-1948",
+    "zh": ["草坪", "草皮"],
+    "ex": {
+      "ja": "週末に庭の芝を刈るのが、父の楽しみだ。",
+      "furigana": "{週末|しゅうまつ}に{庭|にわ}の{芝|しば}を{刈|か}るのが、{父|ちち}の{楽|たの}しみだ。",
+      "target": "芝",
+      "en": "Mowing the lawn in the yard on weekends is something my father enjoys.",
+      "zh": "週末修剪院子裡的草坪是父親的樂趣。"
+    },
+    "tags": ["nature", "home"],
+    "freq": 3,
+    "note": "A lawn as a place is usually 芝生; 芝 is the grass itself (芝を刈る, 天然芝, 人工芝)."
+  },
+  {
+    "id": "n1-v-1949",
+    "zh": ["首班車", "（從起點站）發車"],
+    "ex": {
+      "ja": "終電を逃して、駅前で始発を待つことになった。",
+      "furigana": "{終電|しゅうでん}を{逃|のが}して、{駅前|えきまえ}で{始発|しはつ}を{待|ま}つことになった。",
+      "target": "始発",
+      "en": "I missed the last train and ended up waiting near the station for the first one in the morning.",
+      "zh": "錯過了末班車，只好在車站前等首班車。"
+    },
+    "tags": ["transport"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1950",
+    "zh": ["耳鼻喉科"],
+    "ex": {
+      "ja": "鼻づまりがひどいので、近くの耳鼻科を受診した。",
+      "furigana": "{鼻|はな}づまりがひどいので、{近|ちか}くの{耳鼻科|じびか}を{受診|じゅしん}した。",
+      "target": "耳鼻科",
+      "en": "My nose was badly stuffed up, so I went to see a doctor at a nearby ENT clinic.",
+      "zh": "鼻塞很嚴重，所以去附近的耳鼻喉科看診。"
+    },
+    "tags": ["health"],
+    "freq": 3,
+    "note": "Short for 耳鼻咽喉科."
+  },
+  {
+    "id": "n1-v-1951",
+    "zh": ["私人物品", "個人財物"],
+    "ex": {
+      "ja": "私物のパソコンを会社のネットワークにつなぐことは禁止されている。",
+      "furigana": "{私物|しぶつ}のパソコンを{会社|かいしゃ}のネットワークにつなぐことは{禁止|きんし}されている。",
+      "target": "私物",
+      "en": "Connecting your own personal computer to the company network is prohibited.",
+      "zh": "禁止將私人電腦連上公司網路。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1952",
+    "zh": ["頑強、不屈不撓", "倔強、難纏"],
+    "ex": {
+      "ja": "何度負けても立ち上がる、しぶといチームだ。",
+      "furigana": "{何度|なんど}{負|ま}けても{立|た}ち{上|あ}がる、しぶといチームだ。",
+      "target": "しぶとい",
+      "en": "They're a tenacious team that gets back up no matter how many times they lose.",
+      "zh": "這是一支無論輸幾次都會重新站起來的頑強隊伍。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1953",
+    "zh": ["司法"],
+    "ex": {
+      "ja": "司法の判断が出るまで、工事は中断されることになった。",
+      "furigana": "{司法|しほう}の{判断|はんだん}が{出|で}るまで、{工事|こうじ}は{中断|ちゅうだん}されることになった。",
+      "target": "司法",
+      "en": "Construction will be suspended until the courts reach a decision.",
+      "zh": "在司法做出判決之前，工程將暫停進行。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1954",
+    "zh": ["處理、收拾", "（事情的）始末、經過", "（不好的）下場、地步"],
+    "ex": {
+      "ja": "キャンプ場では、火の始末をしっかりしてから帰りましょう。",
+      "furigana": "キャンプ{場|じょう}では、{火|ひ}の{始末|しまつ}をしっかりしてから{帰|かえ}りましょう。",
+      "target": "始末",
+      "en": "At the campsite, make sure the fire is properly put out before you leave.",
+      "zh": "在露營區，離開前務必確實把火熄滅。"
+    },
+    "tags": ["daily"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1955",
+    "zh": ["滲入、浸透", "刺痛", "深深感受到"],
+    "ex": {
+      "ja": "傷口に消毒液がしみて、思わず声を上げた。",
+      "furigana": "{傷口|きずぐち}に{消毒液|しょうどくえき}がしみて、{思|おも}わず{声|こえ}を{上|あ}げた。",
+      "target": "しみて",
+      "en": "The disinfectant stung the wound so much that I cried out.",
+      "zh": "消毒液滲進傷口，痛得我忍不住叫出聲來。"
+    },
+    "tags": ["health", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1956",
+    "zh": ["使命", "任務"],
+    "ex": {
+      "ja": "正確な情報を伝えることが、報道機関の使命だ。",
+      "furigana": "{正確|せいかく}な{情報|じょうほう}を{伝|つた}えることが、{報道|ほうどう}{機関|きかん}の{使命|しめい}だ。",
+      "target": "使命",
+      "en": "The mission of news organizations is to report accurate information.",
+      "zh": "傳達正確的資訊是新聞媒體的使命。"
+    },
+    "tags": ["society", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1957",
+    "zh": ["當地、本地", "家鄉"],
+    "ex": {
+      "ja": "この店では、地元でとれた野菜を使った料理が味わえる。",
+      "furigana": "この{店|みせ}では、{地元|じもと}でとれた{野菜|やさい}を{使|つか}った{料理|りょうり}が{味|あじ}わえる。",
+      "target": "地元",
+      "en": "At this restaurant, you can enjoy dishes made with locally grown vegetables.",
+      "zh": "在這家店可以品嚐到用當地蔬菜做的料理。"
+    },
+    "tags": ["places", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1958",
+    "zh": ["視野", "眼界"],
+    "ex": {
+      "ja": "留学をきっかけに、視野が大きく広がった。",
+      "furigana": "{留学|りゅうがく}をきっかけに、{視野|しや}が{大|おお}きく{広|ひろ}がった。",
+      "target": "視野",
+      "en": "Studying abroad greatly broadened my horizons.",
+      "zh": "留學讓我的視野大為開闊。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1959",
+    "zh": ["（接在數字後）不到…、略少於…"],
+    "ex": {
+      "ja": "駅から会場までは、歩いて10分弱です。",
+      "furigana": "{駅|えき}から{会場|かいじょう}までは、{歩|ある}いて10{分|ぷん}{弱|じゃく}です。",
+      "target": "弱",
+      "en": "It's a little under ten minutes' walk from the station to the venue.",
+      "zh": "從車站走到會場不到十分鐘。"
+    },
+    "tags": ["numbers"],
+    "freq": 2,
+    "note": "The hint 'delicate, supple' does not fit; as a suffix 弱 means 'a little under' (1万円弱, 3割弱), the opposite of 〜強, as in the glosses."
+  },
+  {
+    "id": "n1-v-1960",
+    "zh": ["社交", "交際"],
+    "ex": {
+      "ja": "姉は社交的な性格で、初対面の人ともすぐに打ち解ける。",
+      "furigana": "{姉|あね}は{社交的|しゃこうてき}な{性格|せいかく}で、{初対面|しょたいめん}の{人|ひと}ともすぐに{打|う}ち{解|と}ける。",
+      "target": "社交",
+      "en": "My older sister is outgoing and quickly opens up even to people she has just met.",
+      "zh": "姊姊個性很擅長交際，跟初次見面的人也能很快熟絡起來。"
+    },
+    "tags": ["people", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1961",
+    "zh": ["爵士樂"],
+    "ex": {
+      "ja": "週末の夜は、ジャズの生演奏が聴けるバーで過ごすことが多い。",
+      "furigana": "{週末|しゅうまつ}の{夜|よる}は、ジャズの{生演奏|なまえんそう}が{聴|き}けるバーで{過|す}ごすことが{多|おお}い。",
+      "target": "ジャズ",
+      "en": "On weekend nights, I often spend time at a bar where you can hear live jazz.",
+      "zh": "週末晚上，我常常待在可以聽到爵士樂現場演奏的酒吧。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1962",
+    "zh": ["謝絕", "拒絕"],
+    "ex": {
+      "ja": "父は手術の後、しばらく面会謝絶の状態が続いた。",
+      "furigana": "{父|ちち}は{手術|しゅじゅつ}の{後|あと}、しばらく{面会|めんかい}{謝絶|しゃぜつ}の{状態|じょうたい}が{続|つづ}いた。",
+      "target": "謝絶",
+      "en": "After his surgery, my father was not allowed any visitors for a while.",
+      "zh": "父親手術後，有一段時間謝絕探視。"
+    },
+    "tags": ["health", "communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1963",
+    "zh": ["公司宿舍", "員工宿舍"],
+    "ex": {
+      "ja": "入社してから三年間は、家賃の安い社宅に住んでいた。",
+      "furigana": "{入社|にゅうしゃ}してから{三年間|さんねんかん}は、{家賃|やちん}の{安|やす}い{社宅|しゃたく}に{住|す}んでいた。",
+      "target": "社宅",
+      "en": "For three years after joining the company, I lived in cheap company housing.",
+      "zh": "進公司後的三年間，我都住在房租便宜的員工宿舍。"
+    },
+    "tags": ["work", "home"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1964",
+    "zh": ["若干、少許", "稍微"],
+    "ex": {
+      "ja": "新しい制度には、まだ若干の問題が残っている。",
+      "furigana": "{新|あたら}しい{制度|せいど}には、まだ{若干|じゃっかん}の{問題|もんだい}が{残|のこ}っている。",
+      "target": "若干",
+      "en": "There are still a few problems left with the new system.",
+      "zh": "新制度仍存在一些問題。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1965",
+    "zh": ["三味線", "三弦琴"],
+    "ex": {
+      "ja": "祖母は若いころから三味線を習っていて、今でも毎日弾いている。",
+      "furigana": "{祖母|そぼ}は{若|わか}いころから{三味線|しゃみせん}を{習|なら}っていて、{今|いま}でも{毎日|まいにち}{弾|ひ}いている。",
+      "target": "三味線",
+      "en": "My grandmother has been learning the shamisen since she was young, and she still plays it every day.",
+      "zh": "奶奶年輕時就開始學三味線，至今仍每天彈奏。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1966",
+    "zh": ["斜面、斜坡", "坡面"],
+    "ex": {
+      "ja": "山の斜面には、茶畑が一面に広がっている。",
+      "furigana": "{山|やま}の{斜面|しゃめん}には、{茶畑|ちゃばたけ}が{一面|いちめん}に{広|ひろ}がっている。",
+      "target": "斜面",
+      "en": "Tea fields stretch all across the mountainside.",
+      "zh": "山坡上滿是一片片茶園。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1967",
+    "zh": ["碎石、沙礫", "小石子"],
+    "ex": {
+      "ja": "神社の参道には砂利が敷かれていて、歩くたびに音がする。",
+      "furigana": "{神社|じんじゃ}の{参道|さんどう}には{砂利|じゃり}が{敷|し}かれていて、{歩|ある}くたびに{音|おと}がする。",
+      "target": "砂利",
+      "en": "The approach to the shrine is covered with gravel that crunches with every step.",
+      "zh": "神社的參道上鋪著碎石，每走一步都會發出聲響。"
+    },
+    "tags": ["nature", "places"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1968",
+    "zh": ["（打扮、設計）時髦、別緻", "說俏皮話、開玩笑"],
+    "en": ["to be stylish", "to dress up", "to joke"],
+    "ex": {
+      "ja": "駅の裏に、洒落たカフェが新しくできた。",
+      "furigana": "{駅|えき}の{裏|うら}に、{洒落|しゃれ}たカフェが{新|あたら}しくできた。",
+      "target": "洒落た",
+      "en": "A stylish new café has opened behind the station.",
+      "zh": "車站後面新開了一家時髦的咖啡廳。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "The glosses only give 'to joke'; the verb is mostly used as 洒落た / 洒落ている 'stylish, fancy', as the hint suggests. Often written in kana (しゃれた); 'a joke' is usually the noun 洒落 (洒落を言う)."
+  },
+  {
+    "id": "n1-v-1969",
+    "zh": ["夾克", "外套"],
+    "ex": {
+      "ja": "寒くなってきたので、厚手のジャンパーを着て出かけた。",
+      "furigana": "{寒|さむ}くなってきたので、{厚手|あつで}のジャンパーを{着|き}て{出|で}かけた。",
+      "target": "ジャンパー",
+      "en": "It was getting cold, so I put on a thick jacket before going out.",
+      "zh": "天氣變冷了，所以我穿上厚夾克出門。"
+    },
+    "tags": ["clothing"],
+    "freq": 3,
+    "note": "A casual zip-up jacket, not a British 'jumper' (that is セーター)."
+  },
+  {
+    "id": "n1-v-1970",
+    "zh": ["跳、跳躍", "（價格等）暴漲"],
+    "ex": {
+      "ja": "スキーのジャンプ競技で、日本の選手が金メダルを取った。",
+      "furigana": "スキーのジャンプ{競技|きょうぎ}で、{日本|にほん}の{選手|せんしゅ}が{金|きん}メダルを{取|と}った。",
+      "target": "ジャンプ",
+      "en": "A Japanese athlete won the gold medal in ski jumping.",
+      "zh": "日本選手在跳台滑雪項目中奪得金牌。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1971",
+    "zh": ["巨型、特大", "巨無霸客機"],
+    "ex": {
+      "ja": "この店の名物は、普通の三倍もあるジャンボギョーザだ。",
+      "furigana": "この{店|みせ}の{名物|めいぶつ}は、{普通|ふつう}の{三倍|さんばい}もあるジャンボギョーザだ。",
+      "target": "ジャンボ",
+      "en": "This shop's specialty is jumbo dumplings, three times the usual size.",
+      "zh": "這家店的招牌是比一般大三倍的特大號餃子。"
+    },
+    "tags": ["food", "describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1972",
+    "zh": ["類型、體裁", "領域、種類"],
+    "ex": {
+      "ja": "彼はジャンルを問わず、さまざまな音楽を聴く。",
+      "furigana": "{彼|かれ}はジャンルを{問|と}わず、さまざまな{音楽|おんがく}を{聴|き}く。",
+      "target": "ジャンル",
+      "en": "He listens to all kinds of music, regardless of genre.",
+      "zh": "他不分類型，什麼音樂都聽。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1973",
+    "zh": ["主人、主君", "（基督教的）主、上帝", "主要、為主"],
+    "en": ["master", "lord", "God, the Lord", "main part, chief element"],
+    "ex": {
+      "ja": "この地方の郷土料理は、魚を主とした素朴なものが多い。",
+      "furigana": "この{地方|ちほう}の{郷土|きょうど}{料理|りょうり}は、{魚|さかな}を{主|しゅ}とした{素朴|そぼく}なものが{多|おお}い。",
+      "target": "主",
+      "en": "The traditional dishes of this region are mostly simple ones based on fish.",
+      "zh": "這個地方的鄉土料理大多是以魚為主的樸素菜色。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Read ぬし it is n1-v-0476. On its own しゅ means 'master' or, in Christianity, 'the Lord' (主の祈り), but by far the most frequent use is 'main' in 主として and 〜を主とする (used in the sentence); the glosses miss that sense."
+  },
+  {
+    "id": "n1-v-1974",
+    "zh": ["種類", "（生物分類的）種、物種"],
+    "en": ["kind", "type", "species"],
+    "ex": {
+      "ja": "この種の詐欺は、高齢者が被害にあうケースが多い。",
+      "furigana": "この{種|しゅ}の{詐欺|さぎ}は、{高齢者|こうれいしゃ}が{被害|ひがい}にあうケースが{多|おお}い。",
+      "target": "種",
+      "en": "Elderly people are often the victims of this kind of fraud.",
+      "zh": "這類詐騙的受害者多半是高齡者。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 2,
+    "note": "The hint's 'seed' is 種 read たね (N3 n3-v-1409). Read しゅ it means 'kind' (この種の〜) or a biological species (絶滅危惧種, 新種)."
+  },
+  {
+    "id": "n1-v-1975",
+    "zh": ["私有"],
+    "ex": {
+      "ja": "この先は私有地のため、関係者以外は立ち入りできません。",
+      "furigana": "この{先|さき}は{私有地|しゆうち}のため、{関係者|かんけいしゃ}{以外|いがい}は{立|た}ち{入|い}りできません。",
+      "target": "私有",
+      "en": "The land beyond this point is private property, so only authorized persons may enter.",
+      "zh": "前方為私人土地，非相關人員禁止進入。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1976",
+    "zh": ["（佛教的）…宗、宗派"],
+    "ex": {
+      "ja": "祖父の葬儀の準備で、葬儀社の人に家が何宗かを聞かれた。",
+      "furigana": "{祖父|そふ}の{葬儀|そうぎ}の{準備|じゅんび}で、{葬儀社|そうぎしゃ}の{人|ひと}に{家|うち}が{何宗|なにしゅう}かを{聞|き}かれた。",
+      "target": "宗",
+      "en": "While we were preparing for my grandfather's funeral, the funeral home staff asked which Buddhist sect our family belongs to.",
+      "zh": "在準備祖父的喪禮時，葬儀社的人問我們家是屬於哪個宗派。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1977",
+    "zh": ["收益", "收入、利潤"],
+    "ex": {
+      "ja": "チャリティーコンサートの収益は、すべて被災地に寄付される。",
+      "furigana": "チャリティーコンサートの{収益|しゅうえき}は、すべて{被災地|ひさいち}に{寄付|きふ}される。",
+      "target": "収益",
+      "en": "All proceeds from the charity concert will be donated to the disaster area.",
+      "zh": "慈善音樂會的收益將全數捐給災區。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1978",
+    "zh": ["修習學業、求學"],
+    "ex": {
+      "ja": "中学の修学旅行で、初めて京都を訪れた。",
+      "furigana": "{中学|ちゅうがく}の{修学|しゅうがく}{旅行|りょこう}で、{初|はじ}めて{京都|きょうと}を{訪|おとず}れた。",
+      "target": "修学",
+      "en": "I visited Kyoto for the first time on my junior high school trip.",
+      "zh": "我在國中畢業旅行時第一次造訪京都。"
+    },
+    "tags": ["school", "travel"],
+    "freq": 2,
+    "note": "Almost only met in 修学旅行 'school trip'; on its own it is rare and formal (修学資金)."
+  },
+  {
+    "id": "n1-v-1979",
+    "zh": ["週期"],
+    "ex": {
+      "ja": "ハレー彗星は、約76年の周期で地球に近づく。",
+      "furigana": "ハレー{彗星|すいせい}は、{約|やく}76{年|ねん}の{周期|しゅうき}で{地球|ちきゅう}に{近|ちか}づく。",
+      "target": "周期",
+      "en": "Halley's Comet comes close to Earth on a cycle of about 76 years.",
+      "zh": "哈雷彗星大約每七十六年接近地球一次。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1980",
+    "zh": ["（日本）眾議院"],
+    "ex": {
+      "ja": "衆議院が解散され、来月総選挙が行われることになった。",
+      "furigana": "{衆議院|しゅうぎいん}が{解散|かいさん}され、{来月|らいげつ}{総選挙|そうせんきょ}が{行|おこな}われることになった。",
+      "target": "衆議院",
+      "en": "The House of Representatives has been dissolved, and a general election will be held next month.",
+      "zh": "眾議院解散，下個月將舉行大選。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  }
+]
