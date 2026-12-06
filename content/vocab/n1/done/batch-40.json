@@ -1,0 +1,794 @@
+[
+  {
+    "id": "n1-v-2341",
+    "zh": ["留戀、依戀", "不捨、遺憾"],
+    "ex": {
+      "ja": "十年勤めた会社だが、辞めることに未練はない。",
+      "furigana": "{十年|じゅうねん}{勤|つと}めた{会社|かいしゃ}だが、{辞|や}めることに{未練|みれん}はない。",
+      "target": "未練",
+      "en": "I worked at the company for ten years, but I have no regrets about leaving.",
+      "zh": "雖然是待了十年的公司，但我對離職毫無留戀。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2342",
+    "zh": ["眺望、放眼望去", "環視、綜觀"],
+    "ex": {
+      "ja": "丘の上に立つと、町全体を見渡すことができる。",
+      "furigana": "{丘|おか}の{上|うえ}に{立|た}つと、{町|まち}{全体|ぜんたい}を{見渡|みわた}すことができる。",
+      "target": "見渡す",
+      "en": "Standing on top of the hill, you can look out over the whole town.",
+      "zh": "站在山丘上，可以眺望整個城鎮。"
+    },
+    "tags": ["daily", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2343",
+    "zh": ["民宿"],
+    "ex": {
+      "ja": "夏休みに、海辺の民宿に三泊した。",
+      "furigana": "{夏休|なつやす}みに、{海辺|うみべ}の{民宿|みんしゅく}に{三泊|さんぱく}した。",
+      "target": "民宿",
+      "en": "During summer vacation, I stayed three nights at a guest house by the sea.",
+      "zh": "暑假時，我在海邊的民宿住了三晚。"
+    },
+    "tags": ["travel"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2344",
+    "zh": ["民族"],
+    "ex": {
+      "ja": "この国には、言葉や文化の異なる多くの民族が暮らしている。",
+      "furigana": "この{国|くに}には、{言葉|ことば}や{文化|ぶんか}の{異|こと}なる{多|おお}くの{民族|みんぞく}が{暮|く}らしている。",
+      "target": "民族",
+      "en": "Many peoples with different languages and cultures live in this country.",
+      "zh": "這個國家住著許多語言和文化各不相同的民族。"
+    },
+    "tags": ["society", "culture"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2345",
+    "zh": ["民俗、民間風俗"],
+    "ex": {
+      "ja": "祖父は、この地方に伝わる民俗行事を長年研究してきた。",
+      "furigana": "{祖父|そふ}は、この{地方|ちほう}に{伝|つた}わる{民俗|みんぞく}{行事|ぎょうじ}を{長年|ながねん}{研究|けんきゅう}してきた。",
+      "target": "民俗",
+      "en": "My grandfather has spent many years studying the folk events handed down in this region.",
+      "zh": "祖父多年來一直在研究這個地區流傳下來的民俗活動。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2346",
+    "zh": ["無意義、沒有意義"],
+    "ex": {
+      "ja": "結論の出ない会議を何時間続けても無意味だ。",
+      "furigana": "{結論|けつろん}の{出|で}ない{会議|かいぎ}を{何時間|なんじかん}{続|つづ}けても{無意味|むいみ}だ。",
+      "target": "無意味",
+      "en": "There's no point in continuing a meeting for hours if it never reaches a conclusion.",
+      "zh": "得不出結論的會議，開再多小時也沒有意義。"
+    },
+    "tags": ["abstract", "describing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2347",
+    "zh": ["氣氛、氛圍", "情緒"],
+    "ex": {
+      "ja": "試合に勝って、チームには明るいムードが広がった。",
+      "furigana": "{試合|しあい}に{勝|か}って、チームには{明|あか}るいムードが{広|ひろ}がった。",
+      "target": "ムード",
+      "en": "After winning the match, a cheerful mood spread through the team.",
+      "zh": "贏了比賽之後，隊上瀰漫著開朗的氣氛。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2348",
+    "zh": ["沉默寡言、話少"],
+    "ex": {
+      "ja": "父は無口な人で、家ではほとんど話をしなかった。",
+      "furigana": "{父|ちち}は{無口|むくち}な{人|ひと}で、{家|いえ}ではほとんど{話|はなし}をしなかった。",
+      "target": "無口",
+      "en": "My father was a man of few words and hardly talked at home.",
+      "zh": "父親是個沉默寡言的人，在家幾乎不說話。"
+    },
+    "tags": ["people", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2349",
+    "zh": ["女婿"],
+    "ex": {
+      "ja": "長女の婿は、週末になるとよく家の手伝いに来てくれる。",
+      "furigana": "{長女|ちょうじょ}の{婿|むこ}は、{週末|しゅうまつ}になるとよく{家|いえ}の{手伝|てつだ}いに{来|き}てくれる。",
+      "target": "婿",
+      "en": "My eldest daughter's husband often comes over on weekends to help around the house.",
+      "zh": "大女婿週末常常來家裡幫忙。"
+    },
+    "tags": ["family"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2350",
+    "zh": ["無效", "失效"],
+    "ex": {
+      "ja": "期限を過ぎたチケットは無効になります。",
+      "furigana": "{期限|きげん}を{過|す}ぎたチケットは{無効|むこう}になります。",
+      "target": "無効",
+      "en": "Tickets become invalid once they have expired.",
+      "zh": "過了期限的票券將會失效。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2351",
+    "zh": ["無言、沉默"],
+    "ex": {
+      "ja": "彼女は手紙を読み終えると、しばらく無言で窓の外を見ていた。",
+      "furigana": "{彼女|かのじょ}は{手紙|てがみ}を{読|よ}み{終|お}えると、しばらく{無言|むごん}で{窓|まど}の{外|そと}を{見|み}ていた。",
+      "target": "無言",
+      "en": "After she finished reading the letter, she stared out the window in silence for a while.",
+      "zh": "她讀完信後，默默地望著窗外好一陣子。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2352",
+    "zh": ["天真無邪", "單純、天真"],
+    "ex": {
+      "ja": "公園で無邪気に遊ぶ子どもたちを見ていると、ほっとする。",
+      "furigana": "{公園|こうえん}で{無邪気|むじゃき}に{遊|あそ}ぶ{子|こ}どもたちを{見|み}ていると、ほっとする。",
+      "target": "無邪気に",
+      "en": "Watching children playing innocently in the park puts me at ease.",
+      "zh": "看著在公園裡天真玩耍的孩子們，心情就放鬆下來。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2,
+    "en": ["innocent", "artless", "naive", "childlike"],
+    "note": "The imported glosses (thoughtless, lacking consideration) are misleading; the main sense is 'innocent, artless, childlike' (無邪気な笑顔, 無邪気に遊ぶ), as the hint 'innocence' shows. en was adjusted."
+  },
+  {
+    "id": "n1-v-2353",
+    "zh": ["拔、揪（草、毛等）", "撕、剝（魚肉等）"],
+    "ex": {
+      "ja": "週末は庭に出て、伸びた雑草をむしった。",
+      "furigana": "{週末|しゅうまつ}は{庭|にわ}に{出|で}て、{伸|の}びた{雑草|ざっそう}をむしった。",
+      "target": "むしった",
+      "en": "On the weekend I went out into the garden and pulled up the overgrown weeds.",
+      "zh": "週末我到院子裡，把長高的雜草拔掉。"
+    },
+    "tags": ["daily", "home"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2354",
+    "zh": ["結尾、結語", "連結、結合"],
+    "ex": {
+      "ja": "校長先生は、卒業生への励ましの言葉でスピーチの結びとした。",
+      "furigana": "{校長|こうちょう}{先生|せんせい}は、{卒業生|そつぎょうせい}への{励|はげ}ましの{言葉|ことば}でスピーチの{結|むす}びとした。",
+      "target": "結び",
+      "en": "The principal closed the speech with words of encouragement for the graduates.",
+      "zh": "校長以勉勵畢業生的話作為演講的結尾。"
+    },
+    "tags": ["communication"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2355",
+    "zh": ["連結、關聯", "關係、聯繫"],
+    "ex": {
+      "ja": "この町は、昔から港との結び付きが強い。",
+      "furigana": "この{町|まち}は、{昔|むかし}から{港|みなと}との{結|むす}び{付|つ}きが{強|つよ}い。",
+      "target": "結び付き",
+      "en": "This town has long had strong ties to the port.",
+      "zh": "這座城鎮自古以來就和港口有著密切的關係。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2356",
+    "zh": ["相關聯、有關係", "結合、連結在一起"],
+    "ex": {
+      "ja": "小さな油断が、大きな事故に結び付くこともある。",
+      "furigana": "{小|ちい}さな{油断|ゆだん}が、{大|おお}きな{事故|じこ}に{結|むす}び{付|つ}くこともある。",
+      "target": "結び付く",
+      "en": "A small moment of carelessness can lead to a serious accident.",
+      "zh": "一時的小小疏忽，也可能釀成重大事故。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2357",
+    "zh": ["綁上、繫上", "結合、聯繫起來"],
+    "ex": {
+      "ja": "研究の成果を新しい製品の開発に結び付けたい。",
+      "furigana": "{研究|けんきゅう}の{成果|せいか}を{新|あたら}しい{製品|せいひん}の{開発|かいはつ}に{結|むす}び{付|つ}けたい。",
+      "target": "結び付けたい",
+      "en": "We want to turn the results of our research into the development of new products.",
+      "zh": "我們希望把研究成果運用在新產品的開發上。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2358",
+    "zh": ["無線", "無線電"],
+    "ex": {
+      "ja": "この店では、無線でインターネットに接続できます。",
+      "furigana": "この{店|みせ}では、{無線|むせん}でインターネットに{接続|せつぞく}できます。",
+      "target": "無線",
+      "en": "In this shop, you can connect to the internet wirelessly.",
+      "zh": "在這家店可以用無線網路上網。"
+    },
+    "tags": ["technology"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2359",
+    "zh": ["浪費、亂花錢"],
+    "ex": {
+      "ja": "無駄遣いをやめて、毎月少しずつ貯金することにした。",
+      "furigana": "{無駄遣|むだづか}いをやめて、{毎月|まいつき}{少|すこ}しずつ{貯金|ちょきん}することにした。",
+      "target": "無駄遣い",
+      "en": "I decided to stop wasting money and save a little each month.",
+      "zh": "我決定不再亂花錢，每個月存一點錢。"
+    },
+    "tags": ["shopping", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2360",
+    "zh": ["擅自、未經許可", "事先未通知"],
+    "ex": {
+      "ja": "この写真を無断で使用することは禁止されています。",
+      "furigana": "この{写真|しゃしん}を{無断|むだん}で{使用|しよう}することは{禁止|きんし}されています。",
+      "target": "無断",
+      "en": "Using these photos without permission is prohibited.",
+      "zh": "禁止擅自使用這些照片。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2361",
+    "zh": ["無知", "愚昧"],
+    "ex": {
+      "ja": "自分の無知を認めることから、学びは始まる。",
+      "furigana": "{自分|じぶん}の{無知|むち}を{認|みと}めることから、{学|まな}びは{始|はじ}まる。",
+      "target": "無知",
+      "en": "Learning begins with admitting your own ignorance.",
+      "zh": "學習始於承認自己的無知。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2362",
+    "zh": ["胡來、亂來", "不合理、過分"],
+    "ex": {
+      "ja": "熱があるのに山に登るなんて、無茶なことはやめなさい。",
+      "furigana": "{熱|ねつ}があるのに{山|やま}に{登|のぼ}るなんて、{無茶|むちゃ}なことはやめなさい。",
+      "target": "無茶",
+      "en": "Climbing a mountain with a fever? Stop being so reckless.",
+      "zh": "發著燒還要去爬山，別這樣亂來。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2363",
+    "zh": ["亂七八糟、一團糟", "毫無道理", "非常、極度"],
+    "ex": {
+      "ja": "台風のせいで、庭の植木がむちゃくちゃになった。",
+      "furigana": "{台風|たいふう}のせいで、{庭|にわ}の{植木|うえき}がむちゃくちゃになった。",
+      "target": "むちゃくちゃ",
+      "en": "The typhoon left the plants in our garden in a total mess.",
+      "zh": "因為颱風，院子裡的花木被弄得一團糟。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2364",
+    "zh": ["空虛", "徒勞、白費"],
+    "ex": {
+      "ja": "必死の説得も空しく、彼は会社を去っていった。",
+      "furigana": "{必死|ひっし}の{説得|せっとく}も{空|むな}しく、{彼|かれ}は{会社|かいしゃ}を{去|さ}っていった。",
+      "target": "空しく",
+      "en": "Despite our desperate efforts to persuade him, he left the company.",
+      "zh": "我們拚命勸說也是白費，他還是離開了公司。"
+    },
+    "tags": ["feelings"],
+    "freq": 2,
+    "note": "Also written 虚しい, which is at least as common today; 空しい is the jōyō spelling. Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-2365",
+    "zh": ["遺憾、懊悔", "不甘心"],
+    "ex": {
+      "ja": "決勝で敗れた選手たちは、無念の涙を流した。",
+      "furigana": "{決勝|けっしょう}で{敗|やぶ}れた{選手|せんしゅ}たちは、{無念|むねん}の{涙|なみだ}を{流|なが}した。",
+      "target": "無念",
+      "en": "The players who lost in the final shed tears of bitter disappointment.",
+      "zh": "在決賽中落敗的選手們流下了不甘心的眼淚。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2366",
+    "zh": ["無能、沒有能力"],
+    "ex": {
+      "ja": "一度の失敗で、彼を無能だと決めつけるのは早すぎる。",
+      "furigana": "{一度|いちど}の{失敗|しっぱい}で、{彼|かれ}を{無能|むのう}だと{決|き}めつけるのは{早|はや}すぎる。",
+      "target": "無能",
+      "en": "It's too early to write him off as incompetent after a single mistake.",
+      "zh": "只因一次失敗就斷定他無能，未免太早了。"
+    },
+    "tags": ["describing", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2367",
+    "zh": ["胡亂、隨便", "過度、過分"],
+    "ex": {
+      "ja": "知らない人のメールに書かれたリンクを、むやみに開いてはいけない。",
+      "furigana": "{知|し}らない{人|ひと}のメールに{書|か}かれたリンクを、むやみに{開|ひら}いてはいけない。",
+      "target": "むやみに",
+      "en": "You shouldn't carelessly open links in emails from people you don't know.",
+      "zh": "不可以隨便點開陌生人寄來的郵件中的連結。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2368",
+    "zh": ["無用、沒有用處", "不需要", "（告示）不得、禁止"],
+    "ex": {
+      "ja": "この機械は自動で止まるので、心配は無用です。",
+      "furigana": "この{機械|きかい}は{自動|じどう}で{止|と}まるので、{心配|しんぱい}は{無用|むよう}です。",
+      "target": "無用",
+      "en": "This machine stops automatically, so there's no need to worry.",
+      "zh": "這台機器會自動停止，所以不必擔心。"
+    },
+    "tags": ["abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2369",
+    "zh": ["（顏色等）不均勻、斑駁", "（品質、情緒等）不穩定、忽好忽壞"],
+    "ex": {
+      "ja": "彼は実力はあるが、成績にむらがあるのが欠点だ。",
+      "furigana": "{彼|かれ}は{実力|じつりょく}はあるが、{成績|せいせき}にむらがあるのが{欠点|けってん}だ。",
+      "target": "むら",
+      "en": "He has real ability, but his weakness is that his results are inconsistent.",
+      "zh": "他雖然有實力，但缺點是成績時好時壞。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2370",
+    "zh": ["群聚、聚集", "成群"],
+    "ex": {
+      "ja": "落ちたお菓子に、たくさんのアリが群がっていた。",
+      "furigana": "{落|お}ちたお{菓子|かし}に、たくさんのアリが{群|むら}がっていた。",
+      "target": "群がっていた",
+      "en": "A swarm of ants had gathered on the sweets that had fallen.",
+      "zh": "掉在地上的零食聚集了一大群螞蟻。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2371",
+    "zh": ["當然、不用說"],
+    "ex": {
+      "ja": "無論、費用はすべて会社が負担します。",
+      "furigana": "{無論|むろん}、{費用|ひよう}はすべて{会社|かいしゃ}が{負担|ふたん}します。",
+      "target": "無論",
+      "en": "Of course, the company will cover all the expenses.",
+      "zh": "當然，所有費用都由公司負擔。"
+    },
+    "tags": ["basic"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2372",
+    "zh": ["名產、特產"],
+    "ex": {
+      "ja": "このあたりの名産といえば、何といってもりんごだ。",
+      "furigana": "このあたりの{名産|めいさん}といえば、{何|なん}といってもりんごだ。",
+      "target": "名産",
+      "en": "When it comes to this area's local specialty, it has to be apples.",
+      "zh": "說到這一帶的名產，首推蘋果。"
+    },
+    "tags": ["food", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2373",
+    "zh": ["名稱"],
+    "ex": {
+      "ja": "新しい駅の名称は、市民の投票で決められた。",
+      "furigana": "{新|あたら}しい{駅|えき}の{名称|めいしょう}は、{市民|しみん}の{投票|とうひょう}で{決|き}められた。",
+      "target": "名称",
+      "en": "The name of the new station was decided by a vote of the city's residents.",
+      "zh": "新車站的名稱是由市民投票決定的。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2374",
+    "zh": ["命中、擊中"],
+    "ex": {
+      "ja": "投げたボールが、見事に的の真ん中に命中した。",
+      "furigana": "{投|な}げたボールが、{見事|みごと}に{的|まと}の{真|ま}ん{中|なか}に{命中|めいちゅう}した。",
+      "target": "命中した",
+      "en": "The ball I threw hit the very center of the target.",
+      "zh": "我丟出的球漂亮地命中了靶心。"
+    },
+    "tags": ["hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2375",
+    "zh": ["明白、明顯", "顯而易見"],
+    "ex": {
+      "ja": "調査の結果、事故の原因が整備の不足にあることは明白だ。",
+      "furigana": "{調査|ちょうさ}の{結果|けっか}、{事故|じこ}の{原因|げんいん}が{整備|せいび}の{不足|ふそく}にあることは{明白|めいはく}だ。",
+      "target": "明白",
+      "en": "The investigation made it clear that the accident was caused by insufficient maintenance.",
+      "zh": "調查結果顯示，事故原因明顯出在維修保養不足。"
+    },
+    "tags": ["describing", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2376",
+    "zh": ["名冊、名單"],
+    "ex": {
+      "ja": "参加者の名簿を作って、受付に置いておいてください。",
+      "furigana": "{参加者|さんかしゃ}の{名簿|めいぼ}を{作|つく}って、{受付|うけつけ}に{置|お}いておいてください。",
+      "target": "名簿",
+      "en": "Please make a list of participants and leave it at the reception desk.",
+      "zh": "請製作參加者名冊，放在報到處。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2377",
+    "zh": ["名譽、榮譽", "光榮"],
+    "ex": {
+      "ja": "この賞をいただけたことは、私にとって大変な名誉です。",
+      "furigana": "この{賞|しょう}をいただけたことは、{私|わたし}にとって{大変|たいへん}な{名誉|めいよ}です。",
+      "target": "名誉",
+      "en": "Receiving this award is a great honor for me.",
+      "zh": "能獲得這個獎，對我來說是莫大的榮譽。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2378",
+    "zh": ["明瞭、清楚", "明確"],
+    "ex": {
+      "ja": "彼の説明は簡潔で明瞭なので、誰にでもすぐ理解できる。",
+      "furigana": "{彼|かれ}の{説明|せつめい}は{簡潔|かんけつ}で{明瞭|めいりょう}なので、{誰|だれ}にでもすぐ{理解|りかい}できる。",
+      "target": "明瞭",
+      "en": "His explanations are concise and clear, so anyone can understand them right away.",
+      "zh": "他的說明簡潔明瞭，任何人都能馬上理解。"
+    },
+    "tags": ["describing", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2379",
+    "zh": ["開朗、爽朗", "（帳目等）清楚透明"],
+    "ex": {
+      "ja": "あの店は明朗会計で、追加料金を取られる心配がない。",
+      "furigana": "あの{店|みせ}は{明朗|めいろう}{会計|かいけい}で、{追加|ついか}{料金|りょうきん}を{取|と}られる{心配|しんぱい}がない。",
+      "target": "明朗",
+      "en": "That place has transparent pricing, so there's no worry about being charged extra.",
+      "zh": "那家店收費清楚透明，不必擔心被加收費用。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2380",
+    "zh": ["製造商、廠商"],
+    "ex": {
+      "ja": "この部品は、国内の大手メーカーが製造している。",
+      "furigana": "この{部品|ぶひん}は、{国内|こくない}の{大手|おおて}メーカーが{製造|せいぞう}している。",
+      "target": "メーカー",
+      "en": "This part is made by a major domestic manufacturer.",
+      "zh": "這個零件是由國內的大廠商製造的。"
+    },
+    "tags": ["work", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2381",
+    "zh": ["重量、分量"],
+    "ex": {
+      "ja": "魚は目方で値段が決まるので、まず重さを量る。",
+      "furigana": "{魚|さかな}は{目方|めかた}で{値段|ねだん}が{決|き}まるので、まず{重|おも}さを{量|はか}る。",
+      "target": "目方",
+      "en": "Fish are priced by weight, so they're weighed first.",
+      "zh": "魚是按重量定價的，所以先秤重。"
+    },
+    "tags": ["shopping", "numbers"],
+    "freq": 3,
+    "note": "Somewhat dated; today 重さ or 重量 is more common."
+  },
+  {
+    "id": "n1-v-2382",
+    "zh": ["恩惠、恩賜"],
+    "ex": {
+      "ja": "長い日照りの後の雨は、農家にとってまさに恵みの雨だった。",
+      "furigana": "{長|なが}い{日照|ひで}りの{後|あと}の{雨|あめ}は、{農家|のうか}にとってまさに{恵|めぐ}みの{雨|あめ}だった。",
+      "target": "恵み",
+      "en": "After the long drought, the rain was truly a blessing for the farmers.",
+      "zh": "經過長期乾旱後下的雨，對農民來說真是一場及時雨。"
+    },
+    "tags": ["nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2383",
+    "zh": ["施捨", "恩賜、賞賜"],
+    "ex": {
+      "ja": "駅前で、お金を恵んでほしいと声をかけられた。",
+      "furigana": "{駅前|えきまえ}で、お{金|かね}を{恵|めぐ}んでほしいと{声|こえ}をかけられた。",
+      "target": "恵んで",
+      "en": "In front of the station, someone came up and asked me to spare some money.",
+      "zh": "有人在車站前叫住我，請我施捨一點錢。"
+    },
+    "tags": ["society"],
+    "freq": 3,
+    "note": "Active 恵む (to give out of charity) is uncommon; the passive 恵まれる (n2-v-1587) is far more frequent."
+  },
+  {
+    "id": "n1-v-2384",
+    "zh": ["驚人的、顯著的", "出色的"],
+    "ex": {
+      "ja": "この十年で、この国の経済は目覚しい発展を遂げた。",
+      "furigana": "この{十年|じゅうねん}で、この{国|くに}の{経済|けいざい}は{目覚|めざま}しい{発展|はってん}を{遂|と}げた。",
+      "target": "目覚しい",
+      "en": "Over the past ten years, this country's economy has developed remarkably.",
+      "zh": "這十年來，這個國家的經濟有了驚人的發展。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "List spelling 目覚しい drops the ま; the standard spelling is 目覚ましい (often めざましい in kana). Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-2385",
+    "zh": ["醒來", "覺醒、意識到"],
+    "ex": {
+      "ja": "鳥の声で目覚める朝は、とても気持ちがいい。",
+      "furigana": "{鳥|とり}の{声|こえ}で{目覚|めざ}める{朝|あさ}は、とても{気持|きも}ちがいい。",
+      "target": "目覚める",
+      "en": "Mornings when I wake up to birdsong feel wonderful.",
+      "zh": "被鳥叫聲喚醒的早晨，感覺非常舒服。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2386",
+    "zh": ["（尊敬語）穿；吃、喝", "（尊敬語）中意、喜歡", "召見、召喚"],
+    "ex": {
+      "ja": "このデザインがお気に召さなければ、別のものをご用意いたします。",
+      "furigana": "このデザインがお{気|き}に{召|め}さなければ、{別|べつ}のものをご{用意|ようい}いたします。",
+      "target": "召さなければ",
+      "en": "If this design is not to your liking, we will prepare a different one.",
+      "zh": "如果您不喜歡這個設計，我們會為您準備別款。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2387",
+    "zh": ["（動物的）雌性、母的"],
+    "ex": {
+      "ja": "このカブトムシは雌なので、角がない。",
+      "furigana": "このカブトムシは{雌|めす}なので、{角|つの}がない。",
+      "target": "雌",
+      "en": "This beetle is a female, so it has no horn.",
+      "zh": "這隻獨角仙是母的，所以沒有角。"
+    },
+    "tags": ["animals"],
+    "freq": 2,
+    "note": "Usually written 雌 or katakana メス; the sentence uses the alt spelling 雌."
+  },
+  {
+    "id": "n1-v-2388",
+    "zh": ["眼神、目光"],
+    "ex": {
+      "ja": "その男は鋭い目付きで、周りの人をじっと見ていた。",
+      "furigana": "その{男|おとこ}は{鋭|するど}い{目付|めつ}きで、{周|まわ}りの{人|ひと}をじっと{見|み}ていた。",
+      "target": "目付き",
+      "en": "The man was staring at the people around him with a sharp look in his eyes.",
+      "zh": "那個男人用銳利的眼神盯著周圍的人。"
+    },
+    "tags": ["body", "describing"],
+    "freq": 2,
+    "note": "Usually written 目つき today. Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-2389",
+    "zh": ["滅亡"],
+    "ex": {
+      "ja": "この遺跡からは、王国が滅亡した理由を知る手がかりが見つかった。",
+      "furigana": "この{遺跡|いせき}からは、{王国|おうこく}が{滅亡|めつぼう}した{理由|りゆう}を{知|し}る{手|て}がかりが{見|み}つかった。",
+      "target": "滅亡した",
+      "en": "Clues to why the kingdom fell were found at these ruins.",
+      "zh": "從這座遺跡中找到了得知王國滅亡原因的線索。"
+    },
+    "tags": ["society", "culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2390",
+    "zh": ["媒體", "（儲存資料的）媒介"],
+    "ex": {
+      "ja": "その事件は、多くのメディアで大きく取り上げられた。",
+      "furigana": "その{事件|じけん}は、{多|おお}くのメディアで{大|おお}きく{取|と}り{上|あ}げられた。",
+      "target": "メディア",
+      "en": "The incident was widely covered by many media outlets.",
+      "zh": "那起事件被許多媒體大幅報導。"
+    },
+    "tags": ["society", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2391",
+    "zh": ["目標、大致的預定", "頭緒、眉目"],
+    "ex": {
+      "ja": "工事は、来年三月の完成をめどに進められている。",
+      "furigana": "{工事|こうじ}は、{来年|らいねん}{三月|さんがつ}の{完成|かんせい}をめどに{進|すす}められている。",
+      "target": "めど",
+      "en": "Construction is proceeding with the aim of completion next March.",
+      "zh": "工程正以明年三月完工為目標進行中。"
+    },
+    "tags": ["work", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2392",
+    "zh": ["刻度"],
+    "ex": {
+      "ja": "計量カップの目盛りを見ながら、水を二百ミリリットル入れる。",
+      "furigana": "{計量|けいりょう}カップの{目盛|めも}りを{見|み}ながら、{水|みず}を{二百|にひゃく}ミリリットル{入|い}れる。",
+      "target": "目盛り",
+      "en": "Watching the marks on the measuring cup, pour in 200 milliliters of water.",
+      "zh": "一邊看量杯上的刻度，一邊倒入兩百毫升的水。"
+    },
+    "tags": ["daily", "numbers"],
+    "freq": 3,
+    "note": "List spelling 目盛 drops the okurigana; the usual spelling is 目盛り (used in the sentence)."
+  },
+  {
+    "id": "n1-v-2393",
+    "zh": ["旋律、曲調"],
+    "ex": {
+      "ja": "どこかで聞いたことのあるメロディーが、ラジオから流れてきた。",
+      "furigana": "どこかで{聞|き}いたことのあるメロディーが、ラジオから{流|なが}れてきた。",
+      "target": "メロディー",
+      "en": "A melody I'd heard somewhere before came on the radio.",
+      "zh": "收音機裡傳來一段似曾聽過的旋律。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2394",
+    "zh": ["會面、會見", "探望、探視"],
+    "ex": {
+      "ja": "入院中の祖母に面会できるのは、午後二時から七時までだ。",
+      "furigana": "{入院中|にゅういんちゅう}の{祖母|そぼ}に{面会|めんかい}できるのは、{午後|ごご}{二時|にじ}から{七時|しちじ}までだ。",
+      "target": "面会",
+      "en": "Visiting hours for my grandmother in the hospital are from 2 to 7 p.m.",
+      "zh": "住院中的奶奶，探病時間是下午兩點到七點。"
+    },
+    "tags": ["health", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2395",
+    "zh": ["免除、豁免"],
+    "ex": {
+      "ja": "成績が優秀な学生は、授業料が免除される。",
+      "furigana": "{成績|せいせき}が{優秀|ゆうしゅう}な{学生|がくせい}は、{授業料|じゅぎょうりょう}が{免除|めんじょ}される。",
+      "target": "免除される",
+      "en": "Students with excellent grades are exempted from tuition fees.",
+      "zh": "成績優秀的學生可以免繳學費。"
+    },
+    "tags": ["school", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2396",
+    "zh": ["面向、面對", "面臨（問題等）"],
+    "ex": {
+      "ja": "このホテルの部屋は、すべて海に面している。",
+      "furigana": "このホテルの{部屋|へや}は、すべて{海|うみ}に{面|めん}している。",
+      "target": "面している",
+      "en": "All the rooms in this hotel face the sea.",
+      "zh": "這家飯店的房間全都面向大海。"
+    },
+    "tags": ["position", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2397",
+    "zh": ["面子、顏面", "名譽、體面"],
+    "ex": {
+      "ja": "部下の大きなミスで、課長の面目は丸つぶれになった。",
+      "furigana": "{部下|ぶか}の{大|おお}きなミスで、{課長|かちょう}の{面目|めんぼく}は{丸|まる}つぶれになった。",
+      "target": "面目",
+      "en": "His subordinate's big blunder caused the section chief to completely lose face.",
+      "zh": "因為部下的重大失誤，課長顏面盡失。"
+    },
+    "tags": ["society", "feelings"],
+    "freq": 2,
+    "note": "Same word as 面目 read めんもく (n1-v-2398); めんぼく is the usual reading (面目ない, 面目を保つ, 面目丸つぶれ). Consider merging."
+  },
+  {
+    "id": "n1-v-2398",
+    "zh": ["面貌、樣子", "面子、名譽"],
+    "ex": {
+      "ja": "駅前は再開発によって面目を一新した。",
+      "furigana": "{駅前|えきまえ}は{再開発|さいかいはつ}によって{面目|めんもく}を{一新|いっしん}した。",
+      "target": "面目",
+      "en": "Thanks to redevelopment, the area in front of the station has taken on a completely new look.",
+      "zh": "車站前經過都市更新後，面貌煥然一新。"
+    },
+    "tags": ["abstract"],
+    "freq": 3,
+    "note": "Duplicate of 面目 read めんぼく (n1-v-2397), which is the usual reading; めんもく mostly survives in set phrases such as 面目を一新する and 面目躍如, as in the sentence. Consider merging."
+  },
+  {
+    "id": "n1-v-2399",
+    "zh": ["（接尾）…網、網路"],
+    "ex": {
+      "ja": "この地域は鉄道網が発達していて、車がなくても困らない。",
+      "furigana": "この{地域|ちいき}は{鉄道|てつどう}{網|もう}が{発達|はったつ}していて、{車|くるま}がなくても{困|こま}らない。",
+      "target": "網",
+      "en": "This area has a well-developed rail network, so you can get by without a car.",
+      "zh": "這個地區的鐵路網很發達，沒有車也不會不方便。"
+    },
+    "tags": ["transport", "society"],
+    "freq": 3,
+    "note": "Suffix read もう (鉄道網, 通信網, 情報網); on its own the word is 網 (あみ, n1-v-1233)."
+  },
+  {
+    "id": "n1-v-2400",
+    "zh": ["設置、設立", "制定、準備"],
+    "ex": {
+      "ja": "市は、駅の近くに新しい相談窓口を設けた。",
+      "furigana": "{市|し}は、{駅|えき}の{近|ちか}くに{新|あたら}しい{相談|そうだん}{窓口|まどぐち}を{設|もう}けた。",
+      "target": "設けた",
+      "en": "The city set up a new advice counter near the station.",
+      "zh": "市政府在車站附近設立了新的諮詢窗口。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  }
+]

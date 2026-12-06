@@ -1,0 +1,789 @@
+[
+  {
+    "id": "n1-v-2461",
+    "zh": ["憂鬱、鬱悶", "心情沉重"],
+    "ex": {
+      "ja": "雨の日の月曜日は、会社に行くのが憂鬱だ。",
+      "furigana": "{雨|あめ}の{日|ひ}の{月曜日|げつようび}は、{会社|かいしゃ}に{行|い}くのが{憂鬱|ゆううつ}だ。",
+      "target": "憂鬱",
+      "en": "Going to work on a rainy Monday is depressing.",
+      "zh": "下雨的星期一，去上班總讓人心情鬱悶。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2462",
+    "zh": ["有益、有用"],
+    "ex": {
+      "ja": "今日のセミナーでは、仕事に役立つ有益な情報が得られた。",
+      "furigana": "{今日|きょう}のセミナーでは、{仕事|しごと}に{役立|やくだ}つ{有益|ゆうえき}な{情報|じょうほう}が{得|え}られた。",
+      "target": "有益",
+      "en": "At today's seminar, I got useful information that will help with my work.",
+      "zh": "在今天的研討會上，得到了對工作有幫助的寶貴資訊。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2463",
+    "zh": ["優越、勝過"],
+    "ex": {
+      "ja": "他人を見下して優越感に浸るのは、みっともない。",
+      "furigana": "{他人|たにん}を{見下|みくだ}して{優越|ゆうえつ}{感|かん}に{浸|ひた}るのは、みっともない。",
+      "target": "優越",
+      "en": "Looking down on others and basking in a sense of superiority is unbecoming.",
+      "zh": "瞧不起別人、沉浸在優越感中，是很難看的。"
+    },
+    "tags": ["feelings"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2464",
+    "zh": ["勇敢", "英勇"],
+    "ex": {
+      "ja": "川に落ちた子どもを勇敢に助けた高校生が、警察から表彰された。",
+      "furigana": "{川|かわ}に{落|お}ちた{子|こ}どもを{勇敢|ゆうかん}に{助|たす}けた{高校生|こうこうせい}が、{警察|けいさつ}から{表彰|ひょうしょう}された。",
+      "target": "勇敢に",
+      "en": "A high school student who bravely rescued a child who had fallen into the river was honored by the police.",
+      "zh": "英勇救起落水孩童的高中生，獲得了警方表揚。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2465",
+    "zh": ["黃昏、傍晚"],
+    "ex": {
+      "ja": "夕暮れの海辺を、二人は黙って歩いた。",
+      "furigana": "{夕暮|ゆうぐ}れの{海辺|うみべ}を、{二人|ふたり}は{黙|だま}って{歩|ある}いた。",
+      "target": "夕暮れ",
+      "en": "The two of them walked silently along the beach at dusk.",
+      "zh": "黃昏時分，兩人默默地走在海邊。"
+    },
+    "tags": ["time", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2466",
+    "zh": ["融資、貸款"],
+    "ex": {
+      "ja": "銀行から融資を受けて、新しい工場を建てた。",
+      "furigana": "{銀行|ぎんこう}から{融資|ゆうし}を{受|う}けて、{新|あたら}しい{工場|こうじょう}を{建|た}てた。",
+      "target": "融資",
+      "en": "We got a loan from the bank and built a new factory.",
+      "zh": "我們向銀行取得融資，蓋了一座新工廠。"
+    },
+    "tags": ["work", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2467",
+    "zh": ["有、擁有", "具有"],
+    "ex": {
+      "ja": "この大学は、国内最大規模の図書館を有している。",
+      "furigana": "この{大学|だいがく}は、{国内|こくない}{最大|さいだい}{規模|きぼ}の{図書館|としょかん}を{有|ゆう}している。",
+      "target": "有している",
+      "en": "This university has the largest library in the country.",
+      "zh": "這所大學擁有國內規模最大的圖書館。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2468",
+    "zh": ["優勢", "佔上風"],
+    "ex": {
+      "ja": "前半は相手チームが優勢だったが、後半に逆転した。",
+      "furigana": "{前半|ぜんはん}は{相手|あいて}チームが{優勢|ゆうせい}だったが、{後半|こうはん}に{逆転|ぎゃくてん}した。",
+      "target": "優勢",
+      "en": "The other team had the upper hand in the first half, but we turned it around in the second.",
+      "zh": "上半場對手佔上風，但下半場我們逆轉了局勢。"
+    },
+    "tags": ["hobbies", "describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2469",
+    "zh": ["優先"],
+    "ex": {
+      "ja": "今は何よりも、けが人の救助を優先すべきだ。",
+      "furigana": "{今|いま}は{何|なに}よりも、けが{人|にん}の{救助|きゅうじょ}を{優先|ゆうせん}すべきだ。",
+      "target": "優先",
+      "en": "Right now, rescuing the injured should come before anything else.",
+      "zh": "現在最應該優先救助傷患。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2470",
+    "zh": ["引導、誘導", "疏導"],
+    "ex": {
+      "ja": "係員の誘導に従って、落ち着いて避難してください。",
+      "furigana": "{係員|かかりいん}の{誘導|ゆうどう}に{従|したが}って、{落|お}ち{着|つ}いて{避難|ひなん}してください。",
+      "target": "誘導",
+      "en": "Please follow the staff's directions and evacuate calmly.",
+      "zh": "請依照工作人員的引導，冷靜地避難。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2471",
+    "zh": ["通融、靈活變通", "（資金的）融通、借貸"],
+    "ex": {
+      "ja": "規則ばかりにこだわらず、もう少し融通を利かせてほしい。",
+      "furigana": "{規則|きそく}ばかりにこだわらず、もう{少|すこ}し{融通|ゆうずう}を{利|き}かせてほしい。",
+      "target": "融通",
+      "en": "I wish you'd be a little more flexible instead of sticking so rigidly to the rules.",
+      "zh": "希望你別只拘泥於規定，稍微通融一下。"
+    },
+    "tags": ["describing", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2472",
+    "zh": ["優美、優雅"],
+    "ex": {
+      "ja": "白鳥が優美な姿で湖を泳いでいる。",
+      "furigana": "{白鳥|はくちょう}が{優美|ゆうび}な{姿|すがた}で{湖|みずうみ}を{泳|およ}いでいる。",
+      "target": "優美",
+      "en": "A swan is gliding gracefully across the lake.",
+      "zh": "天鵝以優美的姿態在湖面上游著。"
+    },
+    "tags": ["describing", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2473",
+    "zh": ["有希望、有前途"],
+    "ex": {
+      "ja": "彼は将来有望な若手選手として、注目を集めている。",
+      "furigana": "{彼|かれ}は{将来|しょうらい}{有望|ゆうぼう}な{若手|わかて}{選手|せんしゅ}として、{注目|ちゅうもく}を{集|あつ}めている。",
+      "target": "有望",
+      "en": "He is attracting attention as a promising young athlete.",
+      "zh": "他作為前途看好的年輕選手，備受矚目。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2474",
+    "zh": ["遊牧"],
+    "ex": {
+      "ja": "この草原では、今も遊牧の生活を続ける人々がいる。",
+      "furigana": "この{草原|そうげん}では、{今|いま}も{遊牧|ゆうぼく}の{生活|せいかつ}を{続|つづ}ける{人々|ひとびと}がいる。",
+      "target": "遊牧",
+      "en": "On this grassland, there are still people who live as nomads.",
+      "zh": "在這片草原上，至今仍有人過著遊牧生活。"
+    },
+    "tags": ["culture", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2475",
+    "zh": ["晚霞、夕陽"],
+    "ex": {
+      "ja": "西の空が夕焼けで真っ赤に染まっている。",
+      "furigana": "{西|にし}の{空|そら}が{夕焼|ゆうや}けで{真|ま}っ{赤|か}に{染|そ}まっている。",
+      "target": "夕焼け",
+      "en": "The western sky is dyed deep red by the sunset.",
+      "zh": "西邊的天空被晚霞染得一片通紅。"
+    },
+    "tags": ["nature", "weather"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2476",
+    "zh": ["有力、有影響力", "有希望、可能性大"],
+    "ex": {
+      "ja": "警察は、事件解決につながる有力な手がかりをつかんだ。",
+      "furigana": "{警察|けいさつ}は、{事件|じけん}{解決|かいけつ}につながる{有力|ゆうりょく}な{手|て}がかりをつかんだ。",
+      "target": "有力",
+      "en": "The police have found a strong lead that could help solve the case.",
+      "zh": "警方掌握了有助於破案的有力線索。"
+    },
+    "tags": ["describing", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2477",
+    "zh": ["幽靈、鬼魂"],
+    "ex": {
+      "ja": "あの古い洋館には幽霊が出るといううわさがある。",
+      "furigana": "あの{古|ふる}い{洋館|ようかん}には{幽霊|ゆうれい}が{出|で}るといううわさがある。",
+      "target": "幽霊",
+      "en": "There's a rumor that the old Western-style house is haunted.",
+      "zh": "傳聞那棟老舊洋房裡會鬧鬼。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2478",
+    "zh": ["誘惑、引誘"],
+    "ex": {
+      "ja": "ダイエット中なので、甘いものの誘惑に負けないようにしている。",
+      "furigana": "ダイエット{中|ちゅう}なので、{甘|あま}いものの{誘惑|ゆうわく}に{負|ま}けないようにしている。",
+      "target": "誘惑",
+      "en": "I'm on a diet, so I'm trying not to give in to the temptation of sweets.",
+      "zh": "我正在減肥，所以努力不向甜食的誘惑屈服。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2479",
+    "zh": ["緣故、原因", "（書面語）因為…"],
+    "ex": {
+      "ja": "若さゆえの過ちだと、彼は当時を振り返った。",
+      "furigana": "{若|わか}さゆえの{過|あやま}ちだと、{彼|かれ}は{当時|とうじ}を{振|ふ}り{返|かえ}った。",
+      "target": "ゆえ",
+      "en": "Looking back on those days, he said it was a mistake born of youth.",
+      "zh": "他回顧當年，說那是年少輕狂所犯的錯。"
+    },
+    "tags": ["basic", "abstract"],
+    "freq": 2,
+    "note": "Overlaps with the N1 grammar point 〜ゆえ（に）／〜がゆえに (n1-g-050)."
+  },
+  {
+    "id": "n1-v-2480",
+    "zh": ["歪斜、變形", "（心理、看法）扭曲"],
+    "ex": {
+      "ja": "地震の揺れで、窓の枠が歪んでしまった。",
+      "furigana": "{地震|じしん}の{揺|ゆ}れで、{窓|まど}の{枠|わく}が{歪|ゆが}んでしまった。",
+      "target": "歪んで",
+      "en": "The window frame got warped from the shaking of the earthquake.",
+      "zh": "因為地震搖晃，窗框變形了。"
+    },
+    "tags": ["describing"],
+    "freq": 2,
+    "note": "歪 is not a jōyō kanji; newspapers write ゆがむ. Same spelling as ひずむ (n1-v-2652)."
+  },
+  {
+    "id": "n1-v-2481",
+    "zh": ["搖晃、搖動", "震撼、動搖（人心）"],
+    "ex": {
+      "ja": "彼女の歌声は、聴く人の心を強く揺さぶった。",
+      "furigana": "{彼女|かのじょ}の{歌声|うたごえ}は、{聴|き}く{人|ひと}の{心|こころ}を{強|つよ}く{揺|ゆ}さぶった。",
+      "target": "揺さぶった",
+      "en": "Her singing deeply moved the hearts of those who listened.",
+      "zh": "她的歌聲深深撼動了聽眾的心。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2482",
+    "zh": ["漱、沖洗", "漂洗"],
+    "ex": {
+      "ja": "歯を磨いたら、水で口をよくゆすいでください。",
+      "furigana": "{歯|は}を{磨|みが}いたら、{水|みず}で{口|くち}をよくゆすいでください。",
+      "target": "ゆすいで",
+      "en": "After brushing your teeth, rinse your mouth well with water.",
+      "zh": "刷完牙後，請用水把嘴巴漱乾淨。"
+    },
+    "tags": ["daily", "health"],
+    "freq": 3,
+    "note": "alt 濯ぐ is also the spelling of すすぐ (n1-v-1410), which means the same; usually written in kana."
+  },
+  {
+    "id": "n1-v-2483",
+    "zh": ["餘裕、寬裕", "從容"],
+    "ex": {
+      "ja": "時間にゆとりを持って、早めに家を出た。",
+      "furigana": "{時間|じかん}にゆとりを{持|も}って、{早|はや}めに{家|いえ}を{出|で}た。",
+      "target": "ゆとり",
+      "en": "I left home early to give myself plenty of time.",
+      "zh": "為了讓時間充裕一點，我提早出門了。"
+    },
+    "tags": ["daily", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2484",
+    "zh": ["獨特、別具一格", "有趣、與眾不同"],
+    "ex": {
+      "ja": "この会社は、社員のユニークな発想を大切にしている。",
+      "furigana": "この{会社|かいしゃ}は、{社員|しゃいん}のユニークな{発想|はっそう}を{大切|たいせつ}にしている。",
+      "target": "ユニーク",
+      "en": "This company values the original ideas of its employees.",
+      "zh": "這家公司很重視員工獨特的構想。"
+    },
+    "tags": ["describing"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2485",
+    "zh": ["制服", "（運動）隊服"],
+    "ex": {
+      "ja": "選手たちは、新しいユニフォームを着て試合に臨んだ。",
+      "furigana": "{選手|せんしゅ}たちは、{新|あたら}しいユニフォームを{着|き}て{試合|しあい}に{臨|のぞ}んだ。",
+      "target": "ユニフォーム",
+      "en": "The players took to the field wearing their new uniforms.",
+      "zh": "選手們穿上新隊服出賽。"
+    },
+    "tags": ["clothing", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2486",
+    "zh": ["用手指指、指向"],
+    "ex": {
+      "ja": "子どもは、空に浮かぶ虹を指差して大きな声を上げた。",
+      "furigana": "{子|こ}どもは、{空|そら}に{浮|う}かぶ{虹|にじ}を{指差|ゆびさ}して{大|おお}きな{声|こえ}を{上|あ}げた。",
+      "target": "指差して",
+      "en": "The child pointed at the rainbow in the sky and cried out.",
+      "zh": "孩子指著天上的彩虹大聲叫了起來。"
+    },
+    "tags": ["body", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2487",
+    "zh": ["弓", "（提琴等的）琴弓"],
+    "ex": {
+      "ja": "彼は高校時代、弓道部で毎日弓を引いていた。",
+      "furigana": "{彼|かれ}は{高校|こうこう}{時代|じだい}、{弓道部|きゅうどうぶ}で{毎日|まいにち}{弓|ゆみ}を{引|ひ}いていた。",
+      "target": "弓",
+      "en": "In high school, he drew the bow every day in the archery club.",
+      "zh": "他高中時參加弓道社，每天都在拉弓練習。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2488",
+    "zh": ["搖晃、搖曳", "動搖"],
+    "ex": {
+      "ja": "相次ぐ不祥事で、会社への信頼が大きく揺らいでいる。",
+      "furigana": "{相次|あいつ}ぐ{不祥事|ふしょうじ}で、{会社|かいしゃ}への{信頼|しんらい}が{大|おお}きく{揺|ゆ}らいでいる。",
+      "target": "揺らいで",
+      "en": "A series of scandals has badly shaken trust in the company.",
+      "zh": "接二連三的醜聞，讓人們對公司的信任大大動搖。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2489",
+    "zh": ["鬆弛、鬆動", "緩和、鬆懈"],
+    "ex": {
+      "ja": "試験が終わって気が緩んだのか、風邪をひいてしまった。",
+      "furigana": "{試験|しけん}が{終|お}わって{気|き}が{緩|ゆる}んだのか、{風邪|かぜ}をひいてしまった。",
+      "target": "緩んだ",
+      "en": "Maybe because I relaxed after the exams ended, I caught a cold.",
+      "zh": "也許是考試結束後鬆懈下來，我感冒了。"
+    },
+    "tags": ["describing", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2490",
+    "zh": ["放鬆、鬆開", "放慢（速度）", "放寬"],
+    "ex": {
+      "ja": "カーブの手前で、スピードを緩めてください。",
+      "furigana": "カーブの{手前|てまえ}で、スピードを{緩|ゆる}めてください。",
+      "target": "緩めて",
+      "en": "Please slow down before the curve.",
+      "zh": "請在彎道前放慢速度。"
+    },
+    "tags": ["transport"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2491",
+    "zh": ["緩慢、平緩", "寬鬆"],
+    "ex": {
+      "ja": "専門家によると、景気は緩やかに回復しつつあるという。",
+      "furigana": "{専門家|せんもんか}によると、{景気|けいき}は{緩|ゆる}やかに{回復|かいふく}しつつあるという。",
+      "target": "緩やかに",
+      "en": "According to experts, the economy is gradually recovering.",
+      "zh": "據專家表示，景氣正在緩慢復甦。"
+    },
+    "tags": ["describing"],
+    "freq": 1,
+    "en": ["gentle (slope, curve)", "slow, gradual", "lenient"],
+    "note": "The glosses give only 'lenient'; 緩やか is at least as often 'gentle, gradual' (緩やかな坂, 緩やかに回復する), shown in the sentence. en was adjusted."
+  },
+  {
+    "id": "n1-v-2492",
+    "zh": ["主要原因、因素"],
+    "ex": {
+      "ja": "売上が落ちた要因の一つは、若い客が減ったことだ。",
+      "furigana": "{売上|うりあげ}が{落|お}ちた{要因|よういん}の{一|ひと}つは、{若|わか}い{客|きゃく}が{減|へ}ったことだ。",
+      "target": "要因",
+      "en": "One of the main reasons sales fell is that there are fewer young customers.",
+      "zh": "營業額下滑的主因之一，是年輕客人減少了。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2493",
+    "zh": ["溶液"],
+    "ex": {
+      "ja": "実験では、まず食塩を水に溶かして溶液を作った。",
+      "furigana": "{実験|じっけん}では、まず{食塩|しょくえん}を{水|みず}に{溶|と}かして{溶液|ようえき}を{作|つく}った。",
+      "target": "溶液",
+      "en": "In the experiment, we first dissolved salt in water to make a solution.",
+      "zh": "在實驗中，我們先把食鹽溶於水中製成溶液。"
+    },
+    "tags": ["school", "technology"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2494",
+    "zh": ["事情、要辦的事"],
+    "ex": {
+      "ja": "お忙しいようなので、用件だけ手短にお伝えします。",
+      "furigana": "お{忙|いそが}しいようなので、{用件|ようけん}だけ{手短|てみじか}にお{伝|つた}えします。",
+      "target": "用件",
+      "en": "You seem busy, so I'll just tell you briefly what I'm calling about.",
+      "zh": "您似乎很忙，我就簡短說明要事。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2495",
+    "zh": ["養護、照護", "保護"],
+    "ex": {
+      "ja": "祖母は、近くの養護老人ホームで穏やかに暮らしている。",
+      "furigana": "{祖母|そぼ}は、{近|ちか}くの{養護|ようご}{老人|ろうじん}ホームで{穏|おだ}やかに{暮|く}らしている。",
+      "target": "養護",
+      "en": "My grandmother lives peacefully in a nursing home nearby.",
+      "zh": "奶奶在附近的安養院裡過著平靜的生活。"
+    },
+    "tags": ["health", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2496",
+    "zh": ["（特定用途的）紙張、表格"],
+    "ex": {
+      "ja": "申込用紙に必要事項を記入して、窓口に出してください。",
+      "furigana": "{申込|もうしこみ}{用紙|ようし}に{必要|ひつよう}{事項|じこう}を{記入|きにゅう}して、{窓口|まどぐち}に{出|だ}してください。",
+      "target": "用紙",
+      "en": "Fill in the required information on the application form and hand it in at the counter.",
+      "zh": "請在申請表上填寫必要事項，再交給窗口。"
+    },
+    "tags": ["daily", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2497",
+    "zh": ["樣式、形式", "格式", "（建築等的）風格"],
+    "ex": {
+      "ja": "この寺は、鎌倉時代の建築様式をよく残している。",
+      "furigana": "この{寺|てら}は、{鎌倉|かまくら}{時代|じだい}の{建築|けんちく}{様式|ようしき}をよく{残|のこ}している。",
+      "target": "様式",
+      "en": "This temple preserves the architectural style of the Kamakura period well.",
+      "zh": "這座寺廟完好保留了鎌倉時代的建築風格。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2498",
+    "zh": ["需要", "要求"],
+    "ex": {
+      "ja": "この工事の完成には、少なくとも三年を要する。",
+      "furigana": "この{工事|こうじ}の{完成|かんせい}には、{少|すく}なくとも{三年|さんねん}を{要|よう}する。",
+      "target": "要する",
+      "en": "This construction will take at least three years to complete.",
+      "zh": "這項工程至少需要三年才能完工。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2499",
+    "zh": ["請求、要求", "呼籲"],
+    "ex": {
+      "ja": "県は、国に対して災害支援を要請した。",
+      "furigana": "{県|けん}は、{国|くに}に{対|たい}して{災害|さいがい}{支援|しえん}を{要請|ようせい}した。",
+      "target": "要請した",
+      "en": "The prefecture asked the national government for disaster relief.",
+      "zh": "縣政府向中央政府請求災害支援。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2500",
+    "zh": ["樣貌、情況", "局面"],
+    "ex": {
+      "ja": "選挙戦は、終盤になって激しい争いの様相を見せ始めた。",
+      "furigana": "{選挙戦|せんきょせん}は、{終盤|しゅうばん}になって{激|はげ}しい{争|あらそ}いの{様相|ようそう}を{見|み}せ{始|はじ}めた。",
+      "target": "様相",
+      "en": "In its final stage, the election campaign began to look like a fierce battle.",
+      "zh": "選戰到了最後階段，開始呈現激烈競爭的局面。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2501",
+    "zh": ["用品、用具"],
+    "ex": {
+      "ja": "キャンプ用品は、駅前の店でまとめて買える。",
+      "furigana": "キャンプ{用品|ようひん}は、{駅前|えきまえ}の{店|みせ}でまとめて{買|か}える。",
+      "target": "用品",
+      "en": "You can buy all your camping gear at the shop in front of the station.",
+      "zh": "露營用品可以在車站前的店裡一次買齊。"
+    },
+    "tags": ["shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2502",
+    "zh": ["西式、洋式"],
+    "ex": {
+      "ja": "祖父母の家は和室ばかりだったが、建て替えて洋風になった。",
+      "furigana": "{祖父母|そふぼ}の{家|いえ}は{和室|わしつ}ばかりだったが、{建|た}て{替|か}えて{洋風|ようふう}になった。",
+      "target": "洋風",
+      "en": "My grandparents' house had only Japanese-style rooms, but it became Western-style after it was rebuilt.",
+      "zh": "爺爺奶奶家原本全是和室，改建後變成了西式風格。"
+    },
+    "tags": ["home", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2503",
+    "zh": ["用法、使用方法"],
+    "ex": {
+      "ja": "薬は、用法と用量を守って正しく飲んでください。",
+      "furigana": "{薬|くすり}は、{用法|ようほう}と{用量|ようりょう}を{守|まも}って{正|ただ}しく{飲|の}んでください。",
+      "target": "用法",
+      "en": "Please take the medicine correctly, following the directions and dosage.",
+      "zh": "請遵守用法與用量，正確服藥。"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2504",
+    "zh": ["要求、期望", "希望"],
+    "ex": {
+      "ja": "利用者の要望に応えて、図書館の開館時間が延長された。",
+      "furigana": "{利用者|りようしゃ}の{要望|ようぼう}に{応|こた}えて、{図書館|としょかん}の{開館|かいかん}{時間|じかん}が{延長|えんちょう}された。",
+      "target": "要望",
+      "en": "In response to users' requests, the library's opening hours were extended.",
+      "zh": "為了回應使用者的要求，圖書館延長了開館時間。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2505",
+    "zh": ["閒暇、空閒時間", "業餘時間"],
+    "ex": {
+      "ja": "定年後は、余暇を利用して絵を習いたい。",
+      "furigana": "{定年|ていねん}{後|ご}は、{余暇|よか}を{利用|りよう}して{絵|え}を{習|なら}いたい。",
+      "target": "余暇",
+      "en": "After I retire, I want to use my free time to learn painting.",
+      "zh": "退休後，我想利用閒暇時間學畫畫。"
+    },
+    "tags": ["hobbies", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2506",
+    "zh": ["預感"],
+    "ex": {
+      "ja": "朝から嫌な予感がしていたが、やはり電車が止まってしまった。",
+      "furigana": "{朝|あさ}から{嫌|いや}な{予感|よかん}がしていたが、やはり{電車|でんしゃ}が{止|と}まってしまった。",
+      "target": "予感",
+      "en": "I'd had a bad feeling since morning, and sure enough, the trains stopped.",
+      "zh": "從早上就有不好的預感，結果電車果然停駛了。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2507",
+    "zh": ["（宴會上的）餘興表演、助興節目"],
+    "ex": {
+      "ja": "忘年会の余興で、新入社員たちがダンスを披露した。",
+      "furigana": "{忘年会|ぼうねんかい}の{余興|よきょう}で、{新入|しんにゅう}{社員|しゃいん}たちがダンスを{披露|ひろう}した。",
+      "target": "余興",
+      "en": "As entertainment at the year-end party, the new employees performed a dance.",
+      "zh": "在尾牙的餘興節目中，新進員工們表演了舞蹈。"
+    },
+    "tags": ["work", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2508",
+    "zh": ["存款", "存錢"],
+    "ex": {
+      "ja": "毎月の給料の一部を、銀行に預金している。",
+      "furigana": "{毎月|まいつき}の{給料|きゅうりょう}の{一部|いちぶ}を、{銀行|ぎんこう}に{預金|よきん}している。",
+      "target": "預金して",
+      "en": "I put part of my salary in the bank every month.",
+      "zh": "我每個月把薪水的一部分存進銀行。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2509",
+    "zh": ["慾望", "貪心、貪念"],
+    "ex": {
+      "ja": "欲を出しすぎて、結局すべてを失ってしまった。",
+      "furigana": "{欲|よく}を{出|だ}しすぎて、{結局|けっきょく}すべてを{失|うしな}ってしまった。",
+      "target": "欲",
+      "en": "I got too greedy and ended up losing everything.",
+      "zh": "因為太貪心，結果失去了一切。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2510",
+    "zh": ["壓制、壓迫", "抑制"],
+    "ex": {
+      "ja": "長い間抑圧されてきた人々が、ついに声を上げ始めた。",
+      "furigana": "{長|なが}い{間|あいだ}{抑圧|よくあつ}されてきた{人々|ひとびと}が、ついに{声|こえ}を{上|あ}げ{始|はじ}めた。",
+      "target": "抑圧されて",
+      "en": "People who had long been oppressed finally began to speak out.",
+      "zh": "長期遭受壓迫的人們終於開始發聲。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2511",
+    "zh": ["浴室"],
+    "ex": {
+      "ja": "この部屋は浴室とトイレが別になっている。",
+      "furigana": "この{部屋|へや}は{浴室|よくしつ}とトイレが{別|べつ}になっている。",
+      "target": "浴室",
+      "en": "This apartment has a separate bathroom and toilet.",
+      "zh": "這間房子的浴室和廁所是分開的。"
+    },
+    "tags": ["home"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2512",
+    "zh": ["抑制、控制"],
+    "ex": {
+      "ja": "適度な運動は、血圧の上昇を抑制する効果がある。",
+      "furigana": "{適度|てきど}な{運動|うんどう}は、{血圧|けつあつ}の{上昇|じょうしょう}を{抑制|よくせい}する{効果|こうか}がある。",
+      "target": "抑制する",
+      "en": "Moderate exercise helps keep blood pressure from rising.",
+      "zh": "適度運動具有抑制血壓上升的效果。"
+    },
+    "tags": ["health", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2513",
+    "zh": ["貪心、貪婪"],
+    "ex": {
+      "ja": "あの欲深い社長は、社員の給料を上げようとしない。",
+      "furigana": "あの{欲深|よくふか}い{社長|しゃちょう}は、{社員|しゃいん}の{給料|きゅうりょう}を{上|あ}げようとしない。",
+      "target": "欲深い",
+      "en": "That greedy company president refuses to raise his employees' pay.",
+      "zh": "那個貪心的社長不肯幫員工加薪。"
+    },
+    "tags": ["describing", "people"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2514",
+    "zh": ["慾望", "欲求"],
+    "ex": {
+      "ja": "便利さを求める人間の欲望には、限りがないようだ。",
+      "furigana": "{便利|べんり}さを{求|もと}める{人間|にんげん}の{欲望|よくぼう}には、{限|かぎ}りがないようだ。",
+      "target": "欲望",
+      "en": "Human desire for convenience seems to know no bounds.",
+      "zh": "人類追求便利的慾望似乎永無止境。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2515",
+    "zh": ["躲開、避開", "防止"],
+    "ex": {
+      "ja": "道の水たまりを避けながら、駅まで歩いた。",
+      "furigana": "{道|みち}の{水|みず}たまりを{避|よ}けながら、{駅|えき}まで{歩|ある}いた。",
+      "target": "避けながら",
+      "en": "I walked to the station, stepping around the puddles on the road.",
+      "zh": "我一路避開路上的水窪，走到了車站。"
+    },
+    "tags": ["daily"],
+    "freq": 2,
+    "note": "Same spelling as N3 避ける (さける, n3-v-0974); learners will read さける. よける (dodging something physically) is usually written in kana. Kept the list form in the sentence."
+  },
+  {
+    "id": "n1-v-2516",
+    "zh": ["預言", "預測"],
+    "ex": {
+      "ja": "その小説家は、五十年前にすでにインターネットの登場を予言していた。",
+      "furigana": "その{小説家|しょうせつか}は、{五十年前|ごじゅうねんまえ}にすでにインターネットの{登場|とうじょう}を{予言|よげん}していた。",
+      "target": "予言していた",
+      "en": "That novelist had already predicted the arrival of the internet fifty years ago.",
+      "zh": "那位小說家早在五十年前就預言了網際網路的出現。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2517",
+    "zh": ["（相撲）橫綱、最高等級力士", "（同類中）首屈一指者"],
+    "ex": {
+      "ja": "横綱は、最終日に勝って三場所連続の優勝を決めた。",
+      "furigana": "{横綱|よこづな}は、{最終日|さいしゅうび}に{勝|か}って{三場所|さんばしょ}{連続|れんぞく}の{優勝|ゆうしょう}を{決|き}めた。",
+      "target": "横綱",
+      "en": "The grand champion won on the final day to clinch his third straight tournament title.",
+      "zh": "橫綱在最後一天獲勝，確定連續三場賽事奪冠。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-2518",
+    "zh": ["污垢、髒污", "污漬"],
+    "ex": {
+      "ja": "このシャツの汚れは、普通に洗ってもなかなか落ちない。",
+      "furigana": "このシャツの{汚|よご}れは、{普通|ふつう}に{洗|あら}ってもなかなか{落|お}ちない。",
+      "target": "汚れ",
+      "en": "The stains on this shirt won't come out with a normal wash.",
+      "zh": "這件襯衫上的污漬，用一般方式洗也很難洗掉。"
+    },
+    "tags": ["daily", "clothing"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2519",
+    "zh": ["好、好吧", "行、可以"],
+    "ex": {
+      "ja": "よし、今日はここまでにして、続きは明日やろう。",
+      "furigana": "よし、{今日|きょう}はここまでにして、{続|つづ}きは{明日|あした}やろう。",
+      "target": "よし",
+      "en": "All right, let's stop here for today and continue tomorrow.",
+      "zh": "好，今天就到這裡，剩下的明天再做吧。"
+    },
+    "tags": ["basic", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-2520",
+    "zh": ["好、可以", "（認為）不錯、行"],
+    "ex": {
+      "ja": "多少の失敗はあっても、最後に成功すれば良しとしよう。",
+      "furigana": "{多少|たしょう}の{失敗|しっぱい}はあっても、{最後|さいご}に{成功|せいこう}すれば{良|よ}しとしよう。",
+      "target": "良し",
+      "en": "Even if there are a few failures along the way, let's call it good as long as we succeed in the end.",
+      "zh": "即使途中有些小失敗，只要最後成功就算不錯了。"
+    },
+    "tags": ["basic"],
+    "freq": 3,
+    "note": "Same word as the interjection よし (n1-v-2519), whose hint is also 'all right!'. Written 良し it is the literary form of よい, mostly in set phrases (〜を良しとする, 終わり良ければすべて良し); the sentence shows 良しとする. Consider merging."
+  }
+]
