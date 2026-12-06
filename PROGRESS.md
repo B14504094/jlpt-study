@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-06. **Phases 1–3 (N5, N4, N3) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items) and the study path. Next: Phase 4 (N2), being written now.
+Last updated: 2026-12-06. **Phases 1–4 (N5, N4, N3, N2) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. Next: Phase 5 (N1), being written now.
 
 ## Counts
 
@@ -12,7 +12,8 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 | N5 | 234 | 79 (8 lessons) | 712 (36 lessons) | 84 (14 lessons) | 127 verbs · 87 adj. + noun + だ | 17 pages · 265 quiz | 9 passages + 2 cloze | 29 scripts | 14 item types | 88 steps |
 | N4 | – | 166 (17 lessons) | 659 (33 lessons) | 111 (16 lessons) | 244 verbs · 60 adj. | 15 pages · 196 quiz | 10 passages + 2 cloze | 32 scripts | 15 item types (+ 用法) | 93 steps |
 | N3 | – | 367 (37 lessons) | 2107 (105 lessons) | 116 (17 lessons) | 773 verbs · 165 adj. | 14 pages · 184 quiz | 14 passages + 2 cloze | 39 scripts | 17 item types | 187 steps |
-| N2–N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| N2 | – | 367 (37 lessons) | 1724 (86 lessons) | 138 (18 lessons) | 497 verbs · 136 adj. | 10 pages · 135 quiz | 16 passages + 2 cloze | 38 scripts | 19 item types (+ 語形成) | 166 steps |
+| N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Done
 
@@ -45,7 +46,7 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
   19. *Coverage* `npm run coverage` (`scripts/coverage.ts`).
   - *Navigation:* a Learn tab (`/learn`) lists the path, foundations, conjugation, topics and exam skills; the level page has Vocabulary, Grammar, Kanji, Reading and Listening tabs.
 - **Credits** for KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0, © Ulrich Apel), the kanji level lists (Jonathan Waller, CC BY, via davidluzgouveia/kanji-data, MIT) and jlpt.jp are on the About page, in `LICENSE-DATA.md` and in `README.md`.
-- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (214 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
+- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (224 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
 - **Deploy workflow:** `.github/workflows/deploy.yml` (validate, coverage, test, build, publish to GitHub Pages on push to `main`).
 
 ## Next
@@ -59,7 +60,14 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 - Conjugation: 愛する → 愛さない / 愛せる / 愛そう (exception `kanjiSuru`); other one-kanji する verbs (達する, 関する) have no できる potential.
 - For native review: 働 and 込 are Japanese-made kanji; their `tw` field gives the nearest Chinese words (動, 入). Some N3 distractors are only wrong in context; the casual and ending-particle pages overlap and link to each other.
 
-**In progress: Phase 4 (N2).** 語形成 (word formation) generator, then vocabulary (29 batches, 1731 words), grammar, 367 kanji notes, 10 topics including 四字熟語, reading (short, medium, integrated, thematic, info, cloze), listening (task, point, summary, quick, integrated) and the checkpoint. N2 brings 〜ずる verbs (応ずる, 信ずる …) that need a verb group and conjugation rule.
+**Phase 4 (N2) done (2026-12-06).** 1724 words in 29 batches, 138 grammar points in 18 lessons, 367 kanji with notes (16 false friends), 10 topic pages including the new 四字熟語 page, reading (short 6, medium 4, integrated 2, thematic 2, info 2, cloze 2), listening (task 7, point 8, summary 6, quick 13, integrated 4), a checkpoint with 16 paraphrase items, 4 passages, 16 用法 and 53 語形成 items, and a 166-step path (conjunctions moved next to the reason and cause lesson). Also:
+- 語形成 (word formation): `npm run data:wordform -- <level>` drafts items from the affixes in `content/word-formation/affixes.json`, using only common JMdict compounds; wrong options are checked against JMdict and a list of real words JMdict lacks. Items live in `content/word-formation/<level>.json` and appear in the checkpoint and the mock.
+- 〜ずる verbs conjugate like 〜じる verbs (応じない, 応ずれば / 応じれば; exception note `zuru`).
+- The N2 list now uses the usual spellings (落ち着く, 関わる, 引き受ける, ひっくり返す, 田んぼ, タイヤ …) with the list form as `alt`, and drops seven duplicates of easier words (`content/vocab/overrides.json`).
+- A saved language code the app does not know no longer blanks the page; the language picker shows again (`mergeSaved` in `src/store/settings.ts`).
+- For native review: some fill-in distractors are wrong only in context; 統合理解 listening uses one printed question per conversation (the test's two-question form is not modelled).
+
+**In progress: Phase 5 (N1).** Grammar outline done (132 points in 17 lessons, `content/grammar/n1/outline.json`); next the lessons, vocabulary (45 batches, 2688 words), 1232 kanji notes, 9 topics, reading (short, medium, long, integrated, thematic, info, cloze), listening (task, point, summary, quick, integrated) and the checkpoint.
 
 **Phases 2–5: N4, N3, N2, N1**, one level per phase, each with **every module**. Follow "Workflow for one level" in
 `content/README.md`. A phase is done when the level is in `content/levels.json` and `npm run check` and `npm run e2e` pass;

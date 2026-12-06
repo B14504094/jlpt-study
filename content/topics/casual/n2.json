@@ -1,0 +1,567 @@
+{
+  "topic": "casual",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "stacked-contractions",
+      "title": { "en": "Stacked contractions: 〜とかなきゃ, 〜ちゃってる, 〜ちゃおう, 〜ちまう", "zhHant": "疊加的縮約形：「〜とかなきゃ」「〜ちゃってる」「〜ちゃおう」「〜ちまう」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you learned the single contractions: 〜てる, 〜とく, 〜ちゃう, 〜なきゃ. In fast speech they pile up, and N2 listening expects you to unpack them. Work from left to right: {言|い}っとかなきゃ is {言|い}って + おか + なきゃ, that is {言|い}っておかなければ (ならない), \"I'd better tell them in advance\".",
+            "zhHant": "N4 學過單一的縮約形：「〜てる」「〜とく」「〜ちゃう」「〜なきゃ」。說話快的時候，這些縮約形會疊在一起，N2 的聽力要求你能把它們拆開。從左往右拆：「{言|い}っとかなきゃ」是「{言|い}って」＋「おか」＋「なきゃ」，也就是「{言|い}っておかなければ（ならない）」，意思是『得先說一聲才行』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Casual", "zhHant": "口語" },
+            { "en": "Full form", "zhHant": "完整形式" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜とかなきゃ", "〜ておかなければ", "{明日|あした}までに{予約|よやく}しとかなきゃ。", { "en": "I need to book it by tomorrow.", "zhHant": "明天之前得先預約才行。" }],
+            ["〜ちゃってる", "〜てしまっている", "やばい、{牛乳|ぎゅうにゅう}、{期限|きげん}{切|き}れちゃってる。", { "en": "Oh no, the milk's past its date.", "zhHant": "糟了，牛奶過期了。" }],
+            ["〜とけば", "〜ておけば", "もっと{早|はや}く{準備|じゅんび}しとけばよかった。", { "en": "I should have got ready earlier.", "zhHant": "早知道就早點準備了。" }],
+            ["〜ちゃおう", "〜てしまおう", "もう{遅|おそ}いし、{今日|きょう}は{寝|ね}ちゃおう。", { "en": "It's late, so I'll just go to bed.", "zhHant": "已經很晚了，今天乾脆睡了吧。" }],
+            ["〜ちゃえ", "〜てしまえ", "{言|い}っちゃえ、{言|い}っちゃえ！", { "en": "Go on, just say it!", "zhHant": "說吧，乾脆說出來吧！" }],
+            ["〜てらんない", "〜ていられない", "もう{待|ま}ってらんないよ。", { "en": "I can't wait any longer.", "zhHant": "我再也等不下去了。" }],
+            ["〜ちまう、〜ちまった", "〜てしまう、〜てしまった", "{財布|さいふ}、{落|お}としちまった。", { "en": "Damn, I've dropped my wallet. (rough)", "zhHant": "可惡，錢包掉了。（粗魯）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ちまう (じまう after ん, as in {飲|の}んじまう) is an older, rougher version of ちゃう. You hear it from middle-aged and older men and in dramas, rarely from young people. 〜ちゃおう and 〜ちゃえ add the feeling \"just do it and be done with it\": 〜ちゃおう decides or invites ({全部|ぜんぶ}{食|た}べちゃおう, \"let's just eat the lot\"), and 〜ちゃえ pushes someone, or yourself, to go ahead.",
+            "zhHant": "「ちまう」（接在「ん」後面變成「じまう」，例如「{飲|の}んじまう」）是「ちゃう」比較老派、粗魯的說法。多半是中年以上的男性和連續劇裡的角色在說，年輕人很少用。「〜ちゃおう」和「〜ちゃえ」帶有『乾脆做完算了』的感覺：「〜ちゃおう」表示決定或邀約（「{全部|ぜんぶ}{食|た}べちゃおう」，乾脆全部吃掉吧），「〜ちゃえ」則是催促別人或自己放手去做。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "{明日|あした}の{発表|はっぴょう}の{資料|しりょう}、もうできた？",
+              "en": "Have you finished the slides for tomorrow's presentation?",
+              "zhHant": "明天報告的資料做好了嗎？"
+            },
+            {
+              "speaker": "B",
+              "ja": "まだ。{今日中|きょうじゅう}にやっちゃわなきゃ。",
+              "en": "Not yet. I've got to get them done today.",
+              "zhHant": "還沒。今天之內得把它做完才行。"
+            },
+            {
+              "speaker": "A",
+              "ja": "{先生|せんせい}にも{送|おく}っとかなきゃだめだよ。",
+              "en": "You'll need to send them to the teacher beforehand too, you know.",
+              "zhHant": "也要先寄給老師才行喔。"
+            },
+            {
+              "speaker": "B",
+              "ja": "わかってる。あー、もっと{早|はや}くやっとけばよかった。",
+              "en": "I know. Argh, I should have done them sooner.",
+              "zhHant": "我知道啦。唉，早知道就早點做了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-01",
+          "ask": { "en": "Which is the full form of this sentence?", "zhHant": "這句話的完整形式是哪一個？" },
+          "ja": "{部長|ぶちょう}に{言|い}っとかなきゃ。",
+          "options": [
+            "{部長|ぶちょう}に{言|い}っておかなければ。",
+            "{部長|ぶちょう}に{言|い}ってしまわなければ。",
+            "{部長|ぶちょう}に{言|い}っていかなければ。",
+            "{部長|ぶちょう}に{言|い}ってはいけない。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜とか comes from 〜ておか (〜ておく, \"do in advance\"), and なきゃ from なければ: \"I'd better tell the department head.\" 〜てしまわなければ would be 〜ちゃわなきゃ, 〜ていかなければ would be 〜てかなきゃ, and 〜てはいけない would be 〜ちゃいけない.",
+            "zhHant": "「〜とか」來自「〜ておか」（「〜ておく」，事先做好），「なきゃ」來自「なければ」：『得先跟部長說一聲。』「〜てしまわなければ」會縮成「〜ちゃわなきゃ」，「〜ていかなければ」會縮成「〜てかなきゃ」，「〜てはいけない」則會縮成「〜ちゃいけない」。"
+          }
+        },
+        {
+          "id": "n2-q-casual-02",
+          "ask": { "en": "What does this mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{冷蔵庫|れいぞうこ}のケーキ、{全部|ぜんぶ}{食|た}べちゃおう。",
+          "options": [
+            { "en": "Let's just eat up all the cake in the fridge.", "zhHant": "乾脆把冰箱裡的蛋糕全吃掉吧。" },
+            { "en": "I accidentally ate all the cake in the fridge.", "zhHant": "我不小心把冰箱裡的蛋糕全吃掉了。" },
+            { "en": "You mustn't eat the cake in the fridge.", "zhHant": "不可以吃冰箱裡的蛋糕。" },
+            { "en": "I've already eaten all the cake in the fridge.", "zhHant": "我已經把冰箱裡的蛋糕全吃完了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜ちゃおう is the volitional of 〜ちゃう (〜てしまおう): \"let's just do it and be done\". \"I accidentally ate it\" and \"I've already eaten it\" would be past, {食|た}べちゃった, and \"you mustn't eat it\" would be {食|た}べちゃだめ.",
+            "zhHant": "「〜ちゃおう」是「〜ちゃう」的意向形（「〜てしまおう」）：『乾脆做完算了』。『不小心吃掉了』和『已經吃完了』是過去式「{食|た}べちゃった」；『不可以吃』則是「{食|た}べちゃだめ」。"
+          }
+        },
+        {
+          "id": "n2-q-casual-03",
+          "ask": { "en": "What does {忘|わす}れてきちまった mean, and how does it sound?", "zhHant": "「{忘|わす}れてきちまった」是什麼意思？聽起來給人什麼感覺？" },
+          "ja": "{財布|さいふ}を{家|いえ}に{忘|わす}れてきちまった。",
+          "options": [
+            { "en": "\"I've gone and left it at home\"; rough and a bit old-fashioned", "zhHant": "『我把它忘在家裡了』；粗魯又有點老派" },
+            { "en": "\"I mustn't leave it at home\"; polite", "zhHant": "『不能把它忘在家裡』；有禮貌" },
+            { "en": "\"I'll leave it at home on purpose\"; childish", "zhHant": "『我要故意把它留在家裡』；孩子氣" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜ちまった is a rough form of 〜ちゃった (〜てしまった), typical of older men: \"I've gone and left my wallet at home.\" It is neither a prohibition nor polite, and it does not mean doing something on purpose.",
+            "zhHant": "「〜ちまった」是「〜ちゃった」（「〜てしまった」）的粗魯說法，常見於年紀較大的男性：『我把錢包忘在家裡了。』它不是禁止，也不禮貌，更沒有故意的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tte-more-uses",
+      "title": { "en": "More jobs for って: 〜たって, 〜って + noun, 〜っていうか, 〜ってこと？", "zhHant": "「って」的更多用法：「〜たって」「〜って＋名詞」「〜っていうか」「〜ってこと？」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 and N3 showed って for quoting, hearsay, topics and insisting. In fast speech it does even more, and each use goes back to と, という or ても. The past form + って (〜たって, 〜だって) is a casual 〜ても, \"even if\": {今|いま}から{走|はし}ったって{間|ま}に{合|あ}わない \"Even if we run now, we won't make it\". Before a noun, って replaces という: {山田|やまだ}って{人|ひと} \"someone called Yamada\".",
+            "zhHant": "N4 和 N3 學過「って」表示引用、傳聞、主題和堅持。說話快的時候，它還有更多用法，而且每一種都來自「と」「という」或「ても」。過去形＋「って」（「〜たって」「〜だって」）是口語的「〜ても」，表示『即使』：「{今|いま}から{走|はし}ったって{間|ま}に{合|あ}わない」（就算現在跑也來不及）。放在名詞前面時，「って」代替「という」：「{山田|やまだ}って{人|ひと}」（一個叫山田的人）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜っていうか (also ていうか) means \"or rather, I mean\": it corrects or rewords what was just said, and young people even start sentences with it. 〜ってこと？ checks that you have understood: {明日|あした}は{休|やす}みってこと？ \"So you mean tomorrow's a day off?\". And だって after a noun means \"even\": {子供|こども}だって{知|し}ってるよ \"Even a child knows that\".",
+            "zhHant": "「〜っていうか」（也說「ていうか」）表示『應該說、我是說』，用來修正或改口，年輕人甚至用它當句子的開頭。「〜ってこと？」用來確認自己有沒有聽懂：「{明日|あした}は{休|やす}みってこと？」（你的意思是明天放假？）。接在名詞後面的「だって」表示『連……都』：「{子供|こども}だって{知|し}ってるよ」（連小孩都知道）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Form", "zhHant": "形式" },
+            { "en": "Comes from", "zhHant": "來源" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["〜たって、〜だって", "〜ても", "{今|いま}から{走|はし}ったって、{間|ま}に{合|あ}わないよ。", { "en": "Even if we run now, we won't make it.", "zhHant": "就算現在跑也來不及了。" }],
+            ["〜くたって", "〜くても", "{高|たか}くたって、{必要|ひつよう}なものは{買|か}うよ。", { "en": "Even if it's expensive, I'll buy what I need.", "zhHant": "就算貴，需要的東西還是要買。" }],
+            ["〜って＋{名詞|めいし}", "〜という", "{佐藤|さとう}って{人|ひと}から{電話|でんわ}があったよ。", { "en": "Someone called Sato phoned for you.", "zhHant": "有個叫佐藤的人打電話找你。" }],
+            ["〜っていうか", "〜というか", "{好|す}きっていうか、ちょっと{気|き}になるだけ。", { "en": "I wouldn't say I like him; I'm just a bit curious about him.", "zhHant": "與其說喜歡，不如說只是有點在意而已。" }],
+            ["〜ってこと？", "〜ということ？", "つまり、{来|こ}られないってこと？", { "en": "So you mean you can't come?", "zhHant": "也就是說，你不能來？" }],
+            ["{名詞|めいし}＋だって", "〜でも", "そんなこと、{子供|こども}だって{知|し}ってるよ。", { "en": "Even a child knows that.", "zhHant": "那種事連小孩都知道。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-04",
+          "ask": { "en": "What does {頼|たの}んだって mean here?", "zhHant": "這裡的「{頼|たの}んだって」是什麼意思？" },
+          "ja": "いくら{頼|たの}んだって、{父|ちち}は{許|ゆる}してくれないよ。",
+          "options": [
+            { "en": "even if I ask", "zhHant": "即使拜託" },
+            { "en": "because I asked", "zhHant": "因為拜託了" },
+            { "en": "I heard that someone asked", "zhHant": "聽說有人拜託了" },
+            { "en": "after I asked", "zhHant": "拜託之後" }
+          ],
+          "answer": 0,
+          "translation": { "en": "No matter how much I ask, my father won't let me.", "zhHant": "不管再怎麼拜託，我爸都不會答應的。" },
+          "explain": {
+            "en": "いくら〜たって is a casual いくら〜ても, \"no matter how much\". The って here comes from ても, not from the hearsay って, which would follow a complete sentence ({頼|たの}んだんだって).",
+            "zhHant": "「いくら〜たって」是「いくら〜ても」的口語說法，表示『不管再怎麼……』。這裡的「って」來自「ても」，不是表示傳聞的「って」；傳聞的「って」會接在完整的句子後面（「{頼|たの}んだんだって」）。"
+          }
+        },
+        {
+          "id": "n2-q-casual-05",
+          "ja": "{部長|ぶちょう}が{来|こ}られないなら、{会議|かいぎ}は{延期|えんき}（　）？",
+          "options": ["ってこと", "っていうか", "ったって"],
+          "answer": 0,
+          "translation": { "en": "If the department head can't come, does that mean the meeting's postponed?", "zhHant": "如果部長不能來，意思是會議要延期嗎？" },
+          "explain": {
+            "en": "The speaker is checking a conclusion, \"so you mean …?\", which is 〜ってこと？. っていうか rewords what came before and cannot end a question like this, and ったって (\"even if\") needs a second half.",
+            "zhHant": "說話者在確認結論『你的意思是……？』，所以用「〜ってこと？」。「っていうか」是用來改口，不能這樣放在問句結尾；「ったって」（即使）後面還需要接另一半句子。"
+          }
+        },
+        {
+          "id": "n2-q-casual-06",
+          "ja": "その{話|はなし}なら、{小学生|しょうがくせい}（　）{知|し}ってるよ。",
+          "options": ["だって", "っていうか", "ってば"],
+          "answer": 0,
+          "translation": { "en": "Oh, that story? Even primary school kids know it.", "zhHant": "那件事啊，連小學生都知道。" },
+          "explain": {
+            "en": "Noun + だって means \"even\", the casual でも: even primary school children know. っていうか rewords what came before, and ってば after a noun calls someone impatiently (お{母|かあ}さんってば！); neither fits before {知|し}ってる.",
+            "zhHant": "名詞＋「だって」表示『連……都』，是「でも」的口語說法：連小學生都知道。「っていうか」是改口；名詞後面的「ってば」是不耐煩地叫人（「お{母|かあ}さんってば！」），兩者都不能接在「{知|し}ってる」前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fillers-corrections",
+      "title": { "en": "Fillers, afterthoughts and changes of mind", "zhHant": "填充詞、補述和改變主意" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Real speech is full of small words that buy time: えっと and あのう while thinking, まあ to soften (\"well, more or less\"), and なんか (\"like, sort of\") or その before a word you are searching for. They carry little meaning, so in a listening test you can let them pass. What you must not miss are the words that change the content.",
+            "zhHant": "真實的口語充滿了爭取時間的小詞：思考時說「えっと」「あのう」，想緩和語氣時說「まあ」（嗯、大致上），找詞時說「なんか」（好像、有點）或「その」。這些詞幾乎沒有意思，聽力考試時可以略過。真正不能漏聽的，是會改變內容的詞。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Spoken Japanese often moves part of a sentence to the end as an afterthought: {行|い}こうよ、{一緒|いっしょ}に \"Let's go, together\"; おいしかったよ、あの{店|みせ} \"It was good, that restaurant\". The main point comes first and the detail follows. Speakers also correct themselves mid-sentence, and N2 listening questions are often built on exactly that: the first plan is replaced by a second one after やっぱり, 〜じゃなくて or あ、{違|ちが}う.",
+            "zhHant": "日語口語常把句子的一部分移到最後當補述：「{行|い}こうよ、{一緒|いっしょ}に」（走吧，一起）、「おいしかったよ、あの{店|みせ}」（很好吃喔，那家店）。重點先說，細節後補。說話者也常在句子中途修正自己，N2 的聽力題常常就是考這一點：在「やっぱり」「〜じゃなくて」「あ、{違|ちが}う」之後，第一個方案被第二個方案取代。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Signal", "zhHant": "訊號" },
+            { "en": "What it does", "zhHant": "作用" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["やっぱり", { "en": "a change of mind: \"on second thought\"", "zhHant": "改變主意：『還是……好了』" }, "{水曜|すいよう}でいいよ。あ、やっぱり{木曜|もくよう}にしよう。"],
+            ["〜じゃなくて", { "en": "corrects a detail", "zhHant": "修正細節" }, "{三時|さんじ}、じゃなくて{四時|よじ}に{来|き}て。"],
+            ["あ、{違|ちが}う", { "en": "catches your own mistake", "zhHant": "發現自己說錯" }, "{二階|にかい}の…あ、{違|ちが}う、{三階|さんがい}の{会議室|かいぎしつ}。"],
+            ["っていうか", { "en": "rewords: \"or rather\"", "zhHant": "改口：『應該說』" }, "{今日|きょう}は{忙|いそが}しい、っていうか、もう{無理|むり}。"],
+            ["まあ", { "en": "softens: \"well, more or less\"", "zhHant": "緩和語氣：『嗯，大致上』" }, "まあ、{悪|わる}くはなかったけどね。"]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "女",
+              "ja": "{来週|らいしゅう}の{打|う}ち{上|あ}げ、{駅前|えきまえ}の{居酒屋|いざかや}でいいかな。",
+              "en": "For next week's party, is the izakaya in front of the station OK?",
+              "zhHant": "下週的慶功宴，訂車站前的居酒屋可以嗎？"
+            },
+            {
+              "speaker": "男",
+              "ja": "うん、いいと{思|おも}う。あ、でも、あそこ{狭|せま}くない？{十五人|じゅうごにん}だよね。",
+              "en": "Yeah, I think so. Oh, but isn't it a bit small? We're fifteen people, right?",
+              "zhHant": "嗯，我覺得可以。啊，可是那家店不是很小嗎？我們有十五個人吧。"
+            },
+            {
+              "speaker": "女",
+              "ja": "そっか。じゃあ、えっと…{去年|きょねん}{使|つか}ったホテルのレストラン？",
+              "en": "True. Then, um… the hotel restaurant we used last year?",
+              "zhHant": "也對。那麼，嗯……去年用過的那家飯店餐廳？"
+            },
+            {
+              "speaker": "男",
+              "ja": "あそこは{高|たか}いよ。っていうか、{会社|かいしゃ}の{近|ちか}くの{中華料理屋|ちゅうかりょうりや}は？{個室|こしつ}もあるし。",
+              "en": "That place is expensive. Actually, what about the Chinese restaurant near the office? It has private rooms, too.",
+              "zhHant": "那家很貴耶。應該說，公司附近的中華料理店怎麼樣？還有包廂。"
+            },
+            {
+              "speaker": "女",
+              "ja": "あ、いいね。やっぱりそこにしよう。",
+              "en": "Oh, good idea. Let's go with that one.",
+              "zhHant": "啊，不錯耶。還是訂那家好了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-07",
+          "ask": { "en": "Two colleagues are choosing a place for a party. Where have they decided to hold it?", "zhHant": "兩位同事正在選慶功宴的地點。他們最後決定在哪裡辦？" },
+          "ja": "{駅前|えきまえ}の{居酒屋|いざかや}は{狭|せま}いし、ホテルのレストランは{高|たか}いよね。っていうか、{会社|かいしゃ}の{近|ちか}くの{中華料理屋|ちゅうかりょうりや}は？…うん、やっぱりそこにしよう。",
+          "options": [
+            { "en": "At the Chinese restaurant near the office", "zhHant": "公司附近的中華料理店" },
+            { "en": "At the izakaya in front of the station", "zhHant": "車站前的居酒屋" },
+            { "en": "At the hotel restaurant", "zhHant": "飯店的餐廳" }
+          ],
+          "answer": 0,
+          "translation": { "en": "The izakaya by the station is small, and the hotel restaurant is expensive, isn't it? Actually, what about the Chinese restaurant near the office? … Yeah, let's go with that one.", "zhHant": "車站前的居酒屋很小，飯店的餐廳又很貴吧。應該說，公司附近的中華料理店怎麼樣？……嗯，還是訂那家好了。" },
+          "explain": {
+            "en": "The izakaya is too small and the hotel restaurant too expensive. っていうか introduces a new idea, the Chinese restaurant, and やっぱりそこにしよう settles on it. In listening questions, the final decision, not the first place mentioned, is the answer.",
+            "zhHant": "居酒屋太小，飯店餐廳太貴。「っていうか」引出新提議：中華料理店，最後的「やっぱりそこにしよう」確定了這個選擇。聽力題中，答案是最後的決定，不是最先提到的地點。"
+          }
+        },
+        {
+          "id": "n2-q-casual-08",
+          "ask": { "en": "What time does the meeting start?", "zhHant": "會議幾點開始？" },
+          "ja": "{会議|かいぎ}は{三時|さんじ}から、じゃなくて{二時|にじ}からです。",
+          "options": [
+            { "en": "At two", "zhHant": "兩點" },
+            { "en": "At three", "zhHant": "三點" },
+            { "en": "It hasn't been decided yet", "zhHant": "還沒決定" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜じゃなくて corrects what came before it: the speaker first says three o'clock, then replaces it with two. In listening questions, the corrected detail is the one that counts.",
+            "zhHant": "「〜じゃなくて」修正前面說的內容：說話者先說三點，接著改成兩點。聽力題中，以修正後的細節為準。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "speaker-voices",
+      "title": { "en": "Who is talking? っす and other voice clues", "zhHant": "是誰在說話？「っす」和其他說話者線索" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In N2 listening you often have to work out who is talking to whom, and the way people speak gives it away. One form you will hear a lot is っす, a squeezed です. It is typical of young men talking to someone a little senior, such as an older member of a sports club or a senior coworker at a part-time job. It shows some respect, but it is not keigo: never use it with a boss, a teacher or a customer.",
+            "zhHant": "N2 的聽力常要判斷是誰在對誰說話，而說話方式就是線索。常聽到的一個形式是「っす」，也就是縮短的「です」。它典型的使用者是年輕男性，對象是稍微資深一點的人，例如社團的學長或打工地方的前輩。它帶有一點敬意，但不是敬語：絕不能對上司、老師或客人用。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "そうっす", "meaning": { "en": "Yes, that's right. (そうです)", "zhHant": "對，沒錯。（「そうです」）" } },
+            { "ja": "いいっすね", "meaning": { "en": "Sounds good. (いいですね)", "zhHant": "不錯耶。（「いいですね」）" } },
+            { "ja": "マジっすか", "meaning": { "en": "Seriously? (very casual {本当|ほんとう}ですか)", "zhHant": "真的假的？（很隨便的「{本当|ほんとう}ですか」）" } },
+            { "ja": "お{疲|つか}れっす", "meaning": { "en": "Good work today. (お{疲|つか}れさまです)", "zhHant": "辛苦了。（「お{疲|つか}れさまです」）" } },
+            { "ja": "あざっす", "meaning": { "en": "Thanks! (very casual ありがとうございます, mostly young men)", "zhHant": "謝啦！（很隨便的「ありがとうございます」，多為年輕男性使用）" } }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Other clues add up to a picture: the pronoun (おれ, {僕|ぼく}, あたし, わたくし), the ending (ぞ and ぜ sound male and rough; わね and のよ sound feminine and often older), and the level of politeness each speaker uses with the other. When one person uses plain forms and the other uses です／ます, the plain speaker is usually the senior one: a boss, a teacher, an older relative.",
+            "zhHant": "其他線索合起來就能拼出全貌：人稱代名詞（「おれ」「{僕|ぼく}」「あたし」「わたくし」）、句尾（「ぞ」「ぜ」聽起來是粗獷的男性說法；「わね」「のよ」聽起來女性化，說話者常常年紀較大），以及雙方彼此使用的禮貌程度。一方用普通形、另一方用「です／ます」時，用普通形的通常是地位較高的人：上司、老師或長輩。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "One message, five speakers: \"I'm hungry, shall we go and eat?\"", "zhHant": "同一句話，五種說話者：『肚子餓了，要不要去吃東西？』" },
+          "head": [
+            { "en": "Speaker", "zhHant": "說話者" },
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Clue", "zhHant": "線索" }
+          ],
+          "rows": [
+            [{ "en": "young man to a friend", "zhHant": "年輕男性對朋友" }, "{腹|はら}{減|へ}ったな。なんか{食|く}いに{行|い}こうぜ。", { "en": "{腹|はら}, {食|く}う and ぜ: rough male speech", "zhHant": "「{腹|はら}」「{食|く}う」「ぜ」：粗獷的男性說法" }],
+            [{ "en": "young man to an older club member", "zhHant": "年輕男性對社團學長" }, "{腹|はら}{減|へ}ったっす。なんか{食|た}べに{行|い}きません？", { "en": "っす and a polite question: respectful but casual", "zhHant": "「っす」加上禮貌的問句：有敬意但很隨意" }],
+            [{ "en": "anyone to a close friend", "zhHant": "任何人對好朋友" }, "おなかすいたね。なんか{食|た}べに{行|い}かない？", { "en": "neutral casual speech, used by everyone", "zhHant": "中性的口語，誰都會用" }],
+            [{ "en": "older woman, speaking softly", "zhHant": "年紀較大的女性，語氣柔和" }, "おなかがすいたわね。{何|なに}か{食|た}べに{行|い}きましょうか。", { "en": "わね: soft, feminine, a little old-fashioned", "zhHant": "「わね」：柔和、女性化、有點老派" }],
+            [{ "en": "employee to a boss", "zhHant": "員工對上司" }, "そろそろお{昼|ひる}になさいませんか。", { "en": "keigo: なさる for the boss's action", "zhHant": "敬語：上司的動作用「なさる」" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-09",
+          "ask": { "en": "Who is most likely speaking, and to whom?", "zhHant": "最有可能是誰在對誰說話？" },
+          "ja": "{先輩|せんぱい}、{明日|あした}の{練習|れんしゅう}、{何時|なんじ}からっすか。",
+          "options": [
+            { "en": "A young club member to an older member of the club", "zhHant": "年輕的社員對社團學長" },
+            { "en": "A teacher to a student", "zhHant": "老師對學生" },
+            { "en": "A shop assistant to a customer", "zhHant": "店員對客人" },
+            { "en": "A company president to an employee", "zhHant": "社長對員工" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{先輩|せんぱい} and っす point to a younger club member talking to a senior one: some respect, but casual. A teacher or a company president would speak in plain forms to those below them, and a shop assistant would use proper keigo with a customer.",
+            "zhHant": "「{先輩|せんぱい}」和「っす」表示是年輕社員在對學長說話：有些敬意，但很隨意。老師或社長對下面的人會用普通形；店員對客人則會用正式的敬語。"
+          }
+        },
+        {
+          "id": "n2-q-casual-10",
+          "ask": { "en": "You are a new employee. Your section chief asks whether you can stay late today. Which reply is appropriate?", "zhHant": "你是新進員工。課長問你今天能不能加班。哪一個回答恰當？" },
+          "options": [
+            "はい、{大丈夫|だいじょうぶ}です。",
+            "はい、{大丈夫|だいじょうぶ}っす。",
+            "うん、{大丈夫|だいじょうぶ}。",
+            "おう、いいぜ。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With a boss, use plain です／ます. っす is for senpai in clubs or at part-time jobs, not for a section chief; うん and plain forms are for friends, and おう … ぜ is rough male speech among friends.",
+            "zhHant": "對上司要用一般的「です／ます」。「っす」是對社團或打工的前輩用的，不能對課長用；「うん」和普通形是對朋友說的；「おう……ぜ」則是男性朋友之間的粗獷說法。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kansai-basics",
+      "title": { "en": "Recognising Kansai speech", "zhHant": "認識關西腔" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Kansai dialect, the speech of the Osaka and Kyoto area, is the regional Japanese you will hear most on TV, in comedy, in films and in anime. You don't need to speak it, but you should recognise the basics. A few rules cover most of it: だ becomes や, the negative 〜ない becomes 〜へん (or 〜ん), じゃん becomes やん, and よ at the end often becomes で.",
+            "zhHant": "關西腔是大阪、京都一帶的方言，也是在電視、搞笑節目、電影和動畫裡最常聽到的地方腔調。不需要會說，但應該認得基本的說法。幾條規則就能涵蓋大部分：「だ」變成「や」，否定的「〜ない」變成「〜へん」（或「〜ん」），「じゃん」變成「やん」，句尾的「よ」常常變成「で」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Standard", "zhHant": "標準語" },
+            { "en": "Kansai", "zhHant": "關西腔" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["そうだね。", "そうやね。", { "en": "That's right.", "zhHant": "對啊。" }],
+            ["{行|い}かない。", "{行|い}かへん。", { "en": "I'm not going.", "zhHant": "我不去。" }],
+            ["{知|し}らない。", "{知|し}らん。", { "en": "I don't know.", "zhHant": "不知道。" }],
+            ["いいじゃん。", "ええやん。", { "en": "That's nice!", "zhHant": "不錯嘛！" }],
+            ["{本当|ほんとう}？", "ほんま？", { "en": "Really?", "zhHant": "真的嗎？" }],
+            ["だめだよ。", "あかんで。", { "en": "No, you can't. That's no good.", "zhHant": "不行啦。" }],
+            ["とてもおいしい。", "めっちゃおいしい。", { "en": "It's really good.", "zhHant": "超好吃。" }],
+            ["{違|ちが}うよ。", "ちゃうで。", { "en": "No, that's wrong.", "zhHant": "不對啦。" }],
+            ["いくら？", "なんぼ？", { "en": "How much?", "zhHant": "多少錢？" }],
+            ["しかたない。", "しゃあない。", { "en": "It can't be helped.", "zhHant": "沒辦法。" }],
+            ["ありがとう。", "おおきに。", { "en": "Thanks. (mostly older people and shops)", "zhHant": "謝謝。（多為長輩和店家使用）" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Watch out for two look-alikes. Kansai ちゃう means {違|ちが}う, \"that's not right\"; it is not the 〜ちゃう of {食|た}べちゃう. And the negative 〜へん has nothing to do with {変|へん}, \"strange\": {分|わ}からへん simply means \"I don't understand\". めっちゃ, which you met at N3 as a young people's word, spread from Kansai to the whole country.",
+            "zhHant": "要注意兩組長得很像的說法。關西腔的「ちゃう」是「{違|ちが}う」，意思是『不對』，不是「{食|た}べちゃう」的「〜ちゃう」。否定的「〜へん」也和「{変|へん}」（奇怪）無關：「{分|わ}からへん」只是『不懂』。N3 學過的年輕人用語「めっちゃ」，就是從關西傳到全國的。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "{昨日|きのう}の{試合|しあい}、{見|み}た？",
+              "en": "Did you watch the game yesterday?",
+              "zhHant": "昨天的比賽你看了嗎？"
+            },
+            {
+              "speaker": "B",
+              "ja": "{見|み}てへんわ。{仕事|しごと}やったから。",
+              "en": "No, I didn't. I was working.",
+              "zhHant": "沒看耶，因為要上班。"
+            },
+            {
+              "speaker": "A",
+              "ja": "めっちゃよかったで。{最後|さいご}に{逆転|ぎゃくてん}したんや。",
+              "en": "It was brilliant. They came from behind right at the end.",
+              "zhHant": "超精彩的。最後逆轉了。"
+            },
+            {
+              "speaker": "B",
+              "ja": "ほんま？あー、{見|み}たかったなあ。",
+              "en": "Really? Oh, I wish I'd seen it.",
+              "zhHant": "真的假的？唉，好想看喔。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-11",
+          "ask": { "en": "What does the speaker mean?", "zhHant": "說話者是什麼意思？" },
+          "ja": "あかん、もう{間|ま}に{合|あ}わへん。",
+          "options": [
+            { "en": "Oh no, we're not going to make it now.", "zhHant": "糟了，已經來不及了。" },
+            { "en": "Great, we'll make it in time.", "zhHant": "太好了，來得及。" },
+            { "en": "We have to get there on time.", "zhHant": "我們一定要準時到。" },
+            { "en": "Don't worry, there's still time.", "zhHant": "別擔心，還有時間。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "あかん is Kansai for だめ, and {間|ま}に{合|あ}わへん is {間|ま}に{合|あ}わない with the Kansai negative へん: \"It's no good, we won't make it now.\" The other choices all read the sentence as positive.",
+            "zhHant": "「あかん」是關西腔的「だめ」，「{間|ま}に{合|あ}わへん」是把「{間|ま}に{合|あ}わない」換成關西腔否定「へん」：『不行了，已經來不及了。』其他選項都把這句話理解成肯定的意思。"
+          }
+        },
+        {
+          "id": "n2-q-casual-12",
+          "ask": { "en": "What does ちゃう mean here?", "zhHant": "這裡的「ちゃう」是什麼意思？" },
+          "ja": "ちゃうちゃう、{集合|しゅうごう}は{駅|えき}やなくて{公園|こうえん}やで。",
+          "options": [
+            { "en": "No, that's wrong ({違|ちが}う)", "zhHant": "不對（「{違|ちが}う」）" },
+            { "en": "end up doing (〜てしまう)", "zhHant": "做完、不小心做了（「〜てしまう」）" },
+            { "en": "Wait a moment ({待|ま}って)", "zhHant": "等一下（「{待|ま}って」）" }
+          ],
+          "answer": 0,
+          "translation": { "en": "No, no, we're meeting at the park, not the station.", "zhHant": "不對不對，集合地點不是車站，是公園啦。" },
+          "explain": {
+            "en": "Standing alone, ちゃう is Kansai for {違|ちが}う, and it is often doubled: ちゃうちゃう \"no, no\". The 〜ちゃう from 〜てしまう always follows a verb in the て-form, as in {食|た}べちゃう. Notice also やなくて (じゃなくて) and the final で (よ).",
+            "zhHant": "單獨使用的「ちゃう」是關西腔的「{違|ちが}う」，而且常重複說成「ちゃうちゃう」（不對不對）。來自「〜てしまう」的「〜ちゃう」一定接在動詞「て」形的位置，例如「{食|た}べちゃう」。也請注意「やなくて」（「じゃなくて」）和句尾的「で」（「よ」）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "casual-at-work",
+      "title": { "en": "Words to change at work: さっき → {先|さき}ほど, {了解|りょうかい}です → {承知|しょうち}しました", "zhHant": "在職場要換掉的說法：「さっき」→「{先|さき}ほど」、「{了解|りょうかい}です」→「{承知|しょうち}しました」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Casual words can hide inside polite sentences. Many everyday words have a more formal partner used at work, in announcements and with customers. Swapping them is the quickest way to sound professional, and the formal ones are exactly what you hear in N2 listening scenes set in an office or a shop.",
+            "zhHant": "口語詞也可能藏在禮貌的句子裡。很多日常用詞都有比較正式的對應說法，用於職場、廣播和接待客人。把它們換掉是聽起來專業的最快方法，而且 N2 聽力中在公司或商店的場景，聽到的正是這些正式說法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Everyday", "zhHant": "日常說法" },
+            { "en": "At work", "zhHant": "職場說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["さっき", "{先|さき}ほど", { "en": "a little while ago", "zhHant": "剛才" }],
+            ["あとで", "{後|のち}ほど", { "en": "later", "zhHant": "稍後" }],
+            ["{今|いま}", "ただいま", { "en": "right now; at the moment", "zhHant": "現在、此刻" }],
+            ["{今日|きょう}", "{本日|ほんじつ}", { "en": "today", "zhHant": "今天" }],
+            ["{明日|あした}", "{明日|みょうにち}", { "en": "tomorrow", "zhHant": "明天" }],
+            ["{昨日|きのう}", "{昨日|さくじつ}", { "en": "yesterday", "zhHant": "昨天" }],
+            ["この{前|まえ}", "{先日|せんじつ}", { "en": "the other day", "zhHant": "前幾天" }],
+            ["やっぱり", "やはり", { "en": "as expected; after all", "zhHant": "果然、終究" }],
+            ["すごく", "{大変|たいへん}、{非常|ひじょう}に", { "en": "very", "zhHant": "非常" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Some replies that feel polite still sound wrong to a superior. {了解|りょうかい}です is common between colleagues, but many people feel it is not polite enough for a boss or a client; {承知|しょうち}しました or かしこまりました is safe. なるほど (\"I see\") can sound as if you are judging what the other person said, so to a superior say そうなんですね or おっしゃるとおりです. And {参考|さんこう}になりました (\"That was useful\") can sound like a grade you are giving; {勉強|べんきょう}になりました thanks someone humbly for what you learned.",
+            "zhHant": "有些回答感覺很禮貌，對上司說卻不太對。「{了解|りょうかい}です」在同事之間很常用，但很多人覺得對上司或客戶不夠禮貌，說「{承知|しょうち}しました」或「かしこまりました」比較保險。「なるほど」（原來如此）聽起來像在評價對方的話，所以對上司要說「そうなんですね」或「おっしゃるとおりです」。「{参考|さんこう}になりました」（很有參考價值）也可能聽起來像在打分數；「{勉強|べんきょう}になりました」才是謙虛地感謝對方讓自己學到東西。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Risky with a superior", "zhHant": "對上司有風險" },
+            { "en": "Safer", "zhHant": "比較保險" }
+          ],
+          "rows": [
+            ["{了解|りょうかい}です。", "{承知|しょうち}しました。"],
+            ["なるほどですね。", "おっしゃるとおりです。"],
+            ["{参考|さんこう}になりました。", "{大変|たいへん}{勉強|べんきょう}になりました。"],
+            ["すいません、{遅|おく}れました。", "{申|もう}し{訳|わけ}ありません、{遅|おく}れてしまいました。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-casual-13",
+          "ask": { "en": "You are speaking to a customer. Which word fits best?", "zhHant": "你正在跟客人說話。哪個詞最合適？" },
+          "ja": "{担当|たんとう}の{者|もの}が（　）{参|まい}りますので、こちらでお{待|ま}ちください。",
+          "options": ["{後|のち}ほど", "あとで", "{先|さき}ほど"],
+          "answer": 0,
+          "translation": { "en": "The person in charge will be with you shortly, so please wait here.", "zhHant": "負責人稍後就到，請在這裡稍候。" },
+          "explain": {
+            "en": "{後|のち}ほど is the work word for \"later\" and matches the keigo of {参|まい}ります and お{待|ま}ちください. あとで means the same but is everyday speech, and {先|さき}ほど means \"a little while ago\", which does not fit a future action.",
+            "zhHant": "「{後|のち}ほど」是職場用的『稍後』，和「{参|まい}ります」「お{待|ま}ちください」的敬語搭配。「あとで」意思相同，但屬於日常口語；「{先|さき}ほど」是『剛才』，不能用在未來的動作上。"
+          }
+        },
+        {
+          "id": "n2-q-casual-14",
+          "ask": { "en": "Your boss asks you to send the documents by three o'clock. Which reply is the safest?", "zhHant": "上司請你三點前把文件寄出去。哪個回答最保險？" },
+          "options": [
+            "{承知|しょうち}しました。",
+            "{了解|りょうかい}っす。",
+            "なるほどですね。",
+            "オッケーです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{承知|しょうち}しました is the standard way to accept an instruction from a superior. {了解|りょうかい}っす mixes a word some find too casual for a boss with っす, なるほどですね does not accept anything and sounds like a comment, and オッケーです is casual.",
+            "zhHant": "「{承知|しょうち}しました」是接受上司指示的標準說法。「{了解|りょうかい}っす」把有些人覺得對上司太隨便的詞和「っす」放在一起；「なるほどですね」沒有表示接受，聽起來像在評論；「オッケーです」則是口語。"
+          }
+        }
+      ]
+    }
+  ]
+}

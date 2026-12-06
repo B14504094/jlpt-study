@@ -1,0 +1,499 @@
+{
+  "topic": "confusables",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "surprise-and-for-now",
+      "title": {
+        "en": "{意外|いがい} and {案外|あんがい}, {一応|いちおう} and {一旦|いったん}, {一斉|いっせい}に and {一度|いちど}に",
+        "zhHant": "「{意外|いがい}」和「{案外|あんがい}」、「{一応|いちおう}」和「{一旦|いったん}」、「{一斉|いっせい}に」和「{一度|いちど}に」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{意外|いがい} and {案外|あんがい} both say that something turned out differently from what you expected. {意外|いがい} is the stronger, wider word, and it works as a noun and a な-adjective: {意外|いがい}な{結果|けっか}, {意外|いがい}にも, それは{意外|いがい}だった. {案外|あんがい} is lighter and more conversational, and it is used mostly as an adverb: {案外|あんがい}{簡単|かんたん}だった. Rule: before a noun or for a real surprise, use {意外|いがい}; for \"easier or better than I thought\", both work.",
+            "zhHant": "「{意外|いがい}」和「{案外|あんがい}」都表示結果和預期不同。「{意外|いがい}」語氣較強、用法較廣，可以當名詞和「な」形容詞：「{意外|いがい}な{結果|けっか}」「{意外|いがい}にも」「それは{意外|いがい}だった」。「{案外|あんがい}」語氣較輕、較口語，主要當副詞用：「{案外|あんがい}{簡単|かんたん}だった」。規則：接名詞或真的很驚訝時用「{意外|いがい}」；表示『比想像中容易、好』時兩個都可以。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "いつも{厳|きび}しい{部長|ぶちょう}が{泣|な}いているのを{見|み}て、{意外|いがい}な{一面|いちめん}を{知|し}った。",
+              "en": "Seeing our usually strict manager in tears, I discovered an unexpected side of him.",
+              "zhHant": "看到平常很嚴格的經理在哭，我發現了他意想不到的一面。"
+            },
+            {
+              "ja": "{難|むずか}しそうに{見|み}えたが、やってみたら{案外|あんがい}{簡単|かんたん}だった。",
+              "en": "It looked hard, but when I tried it, it was easier than I'd thought.",
+              "zhHant": "看起來好像很難，試了之後才發現其實沒那麼難。",
+              "note": { "en": "{意外|いがい}と{簡単|かんたん}だった works here too.", "zhHant": "這裡說「{意外|いがい}と{簡単|かんたん}だった」也可以。" }
+            },
+            {
+              "ja": "{意外|いがい}にも、{優勝|ゆうしょう}したのは{一番|いちばん}{若|わか}い{選手|せんしゅ}だった。",
+              "en": "Surprisingly, the winner was the youngest player.",
+              "zhHant": "出乎意料的是，奪冠的是最年輕的選手。",
+              "note": { "en": "{意外|いがい}にも is a set expression; use {意外|いがい} here.", "zhHant": "「{意外|いがい}にも」是固定說法，這裡要用「{意外|いがい}」。" }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{一応|いちおう} means \"just in case\" or \"more or less, at a basic level\": {一応|いちおう}{確認|かくにん}します, {一応|いちおう}できました. {一旦|いったん} means \"once\" or \"for a moment\": you stop or leave something and come back to it later ({一旦|いったん}{休憩|きゅうけい}する), and {一旦|いったん}〜たら means \"once you have done ~\". とりあえず is \"for now, first of all\", a quick step before the real thing: とりあえず{座|すわ}ってください.",
+            "zhHant": "「{一応|いちおう}」是『以防萬一』或『大致上、基本上算是』：「{一応|いちおう}{確認|かくにん}します」「{一応|いちおう}できました」。「{一旦|いったん}」是『一度、暫時』，先停下或離開，之後再回來（「{一旦|いったん}{休憩|きゅうけい}する」）；「{一旦|いったん}〜たら」則是『一旦……就……』。「とりあえず」是『先、暫且』，在正式做某件事之前先做的一步：「とりあえず{座|すわ}ってください」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{大丈夫|だいじょうぶ}だと{思|おも}いますが、{一応|いちおう}{確認|かくにん}しておきます。",
+              "en": "I think it's fine, but I'll check just in case.",
+              "zhHant": "我想應該沒問題，不過還是先確認一下。"
+            },
+            {
+              "ja": "{一旦|いったん}{引|ひ}き{受|う}けたら、{最後|さいご}まで{責任|せきにん}を{持|も}ってください。",
+              "en": "Once you've taken it on, please see it through to the end.",
+              "zhHant": "一旦接下了，就請負責到最後。"
+            },
+            {
+              "ja": "{書類|しょるい}を{取|と}りに、{一旦|いったん}{会社|かいしゃ}に{戻|もど}ります。",
+              "en": "I'll go back to the office for a moment to pick up the documents.",
+              "zhHant": "我先回公司一趟拿文件。"
+            },
+            {
+              "ja": "{料理|りょうり}が{来|く}るまで、とりあえず{飲|の}み{物|もの}を{頼|たの}もう。",
+              "en": "Let's order some drinks for now, until the food comes.",
+              "zhHant": "在菜上來之前，我們先點個飲料吧。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{一斉|いっせい}に is many people or things doing the same thing at the same moment, like runners at the start or flowers opening together. {一度|いちど}に is \"in one go, all at once\", and one person can be the subject: {一度|いちど}にたくさん{食|た}べる. If only one person is acting, {一斉|いっせい}に is impossible.",
+            "zhHant": "「{一斉|いっせい}に」是許多人或東西在同一時間做同一件事，例如跑者同時起跑、花同時盛開。「{一度|いちど}に」是『一次、一口氣』，主語可以只有一個人：「{一度|いちど}にたくさん{食|た}べる」。只有一個人在做的時候，不能用「{一斉|いっせい}に」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "スタートの{合図|あいず}で、ランナーが{一斉|いっせい}に{走|はし}り{出|だ}した。",
+              "en": "At the starting signal, the runners all set off together.",
+              "zhHant": "起跑信號一響，跑者們同時衝了出去。"
+            },
+            {
+              "ja": "{薬|くすり}を{一度|いちど}にたくさん{飲|の}まないでください。",
+              "en": "Please don't take a lot of medicine at one time.",
+              "zhHant": "藥請不要一次吃太多。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-confusables-01",
+          "ja": "いつも{厳|きび}しい{課長|かちょう}が、{子猫|こねこ}の{写真|しゃしん}を{見|み}てにこにこしていた。（　）な{一面|いちめん}があるんだな。",
+          "options": ["{意外|いがい}", "{一応|いちおう}", "{一旦|いったん}", "{一斉|いっせい}"],
+          "answer": 0,
+          "translation": {
+            "en": "Our usually strict section chief was smiling at photos of kittens. So he has an unexpected side.",
+            "zhHant": "平常很嚴格的課長，看著小貓的照片笑咪咪的。原來他也有意想不到的一面啊。"
+          },
+          "explain": {
+            "en": "Before a noun with な you need a word that works as a な-adjective, and {意外|いがい}な{一面|いちめん} (an unexpected side) is the set phrase. {一応|いちおう} and {一旦|いったん} are adverbs, and {一斉|いっせい} is used as {一斉|いっせい}に, so none of them can take な here.",
+            "zhHant": "接「な」修飾名詞，要用能當「な」形容詞的詞，「{意外|いがい}な{一面|いちめん}」（意想不到的一面）是固定搭配。「{一応|いちおう}」「{一旦|いったん}」是副詞，「{一斉|いっせい}」要說「{一斉|いっせい}に」，在這裡都不能接「な」。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-02",
+          "ja": "（　）{始|はじ}めたら、{途中|とちゅう}でやめないで{最後|さいご}までやりなさい。",
+          "options": ["{一旦|いったん}", "{一応|いちおう}", "{案外|あんがい}", "{一斉|いっせい}に"],
+          "answer": 0,
+          "translation": {
+            "en": "Once you've started, don't stop halfway; see it through to the end.",
+            "zhHant": "一旦開始了，就不要半途而廢，要做到最後。"
+          },
+          "explain": {
+            "en": "{一旦|いったん}〜たら means \"once you have done ~\", which fits a rule about finishing what you start. {一応|いちおう} (just in case) and {案外|あんがい} (unexpectedly) do not fit 〜たら here, and {一斉|いっせい}に needs many people acting together.",
+            "zhHant": "「{一旦|いったん}〜たら」是『一旦……就……』，正適合『開始了就要做完』的意思。「{一応|いちおう}」（以防萬一）和「{案外|あんがい}」（出乎意料）放在這裡的「〜たら」前面都不通，「{一斉|いっせい}に」則需要很多人同時行動。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-03",
+          "ja": "{雨|あめ}は{降|ふ}らないと{思|おも}うけど、（　）{傘|かさ}を{持|も}っていこう。",
+          "options": ["{一応|いちおう}", "{一旦|いったん}", "{意外|いがい}に", "{一斉|いっせい}に"],
+          "answer": 0,
+          "translation": {
+            "en": "I don't think it'll rain, but I'll take an umbrella just in case.",
+            "zhHant": "我想應該不會下雨，不過還是帶把傘以防萬一吧。"
+          },
+          "explain": {
+            "en": "Taking an umbrella when you do not expect rain is a precaution: {一応|いちおう}, \"just in case\". {一旦|いったん} is for stopping now and coming back later, {意外|いがい}に describes a surprising result, and {一斉|いっせい}に needs many people at once.",
+            "zhHant": "不覺得會下雨卻帶傘，是以防萬一：「{一応|いちおう}」。「{一旦|いったん}」是先停下、之後再繼續，「{意外|いがい}に」形容出乎意料的結果，「{一斉|いっせい}に」需要很多人同時行動。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-04",
+          "ja": "そんなにたくさんの{単語|たんご}を（　）{覚|おぼ}えるのは{無理|むり}だよ。",
+          "options": ["{一度|いちど}に", "{一斉|いっせい}に", "{一旦|いったん}", "{一応|いちおう}"],
+          "answer": 0,
+          "translation": {
+            "en": "You can't learn that many words all at once.",
+            "zhHant": "要一次背那麼多單字是不可能的啦。"
+          },
+          "explain": {
+            "en": "One person learning many words in one go is {一度|いちど}に. {一斉|いっせい}に needs many people acting at the same moment, {一旦|いったん} is for pausing and coming back, and {一応|いちおう} (just in case) makes no sense with {無理|むり}.",
+            "zhHant": "一個人一口氣背很多單字，要用「{一度|いちど}に」。「{一斉|いっせい}に」需要很多人同時行動，「{一旦|いったん}」是暫停之後再回來，「{一応|いちおう}」（以防萬一）和「{無理|むり}」搭不起來。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "interest-and-caution",
+      "title": {
+        "en": "{関心|かんしん} and {興味|きょうみ}, {用心|ようじん} and {注意|ちゅうい}",
+        "zhHant": "「{関心|かんしん}」和「{興味|きょうみ}」、「{用心|ようじん}」和「{注意|ちゅうい}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{興味|きょうみ} is personal curiosity: something attracts you and you want to know more or try it. {関心|かんしん} is concern or attention, often for society, news and problems, and it is the word for how much the public cares: {関心|かんしん}が{高|たか}い, {関心|かんしん}を{集|あつ}める, {無関心|むかんしん}. For hobbies, use {興味|きょうみ}; for elections or the environment, {関心|かんしん} sounds right. {興味深|きょうみぶか}い (fascinating) has no {関心|かんしん} version.",
+            "zhHant": "「{興味|きょうみ}」是個人的好奇心：某樣東西吸引你，讓你想多了解或想試試看。「{関心|かんしん}」是關心、關注，常用在社會、新聞和各種問題上，也是談大眾關注程度的詞：「{関心|かんしん}が{高|たか}い」「{関心|かんしん}を{集|あつ}める」「{無関心|むかんしん}」。談嗜好用「{興味|きょうみ}」，談選舉或環境用「{関心|かんしん}」比較自然。「{興味深|きょうみぶか}い」（很有意思）沒有用「{関心|かんしん}」的說法。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{注意|ちゅうい} is paying attention and being careful, and {注意|ちゅうい}する can also mean warning someone: {先生|せんせい}に{注意|ちゅうい}された means the teacher told you off. {用心|ようじん} is taking precautions in advance against a danger such as fire, theft or illness: {火|ひ}の{用心|ようじん}, {用心|ようじん}のため, {用心深|ようじんぶか}い. {用心|ようじん}する never means warning another person.",
+            "zhHant": "「{注意|ちゅうい}」是注意、小心，「{注意|ちゅうい}する」也可以表示提醒、警告別人：「{先生|せんせい}に{注意|ちゅうい}された」就是被老師唸了。「{用心|ようじん}」是事先防範火災、竊盜、生病等危險：「{火|ひ}の{用心|ようじん}」「{用心|ようじん}のため」「{用心深|ようじんぶか}い」。「{用心|ようじん}する」沒有警告別人的意思。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Typical phrases", "zhHant": "常見搭配" },
+            { "en": "Used for", "zhHant": "用在" }
+          ],
+          "rows": [
+            [
+              "{興味|きょうみ}",
+              "{興味|きょうみ}がある・{興味|きょうみ}を{持|も}つ・{興味深|きょうみぶか}い",
+              { "en": "personal curiosity and liking", "zhHant": "個人的好奇心、喜好" }
+            ],
+            [
+              "{関心|かんしん}",
+              "{関心|かんしん}が{高|たか}い・{関心|かんしん}を{集|あつ}める・{無関心|むかんしん}",
+              { "en": "concern and attention, often for society and the news", "zhHant": "關心、關注，常用在社會議題和新聞" }
+            ],
+            [
+              "{注意|ちゅうい}",
+              "{注意|ちゅうい}する・{注意|ちゅうい}を{払|はら}う・{不注意|ふちゅうい}",
+              { "en": "attention, care; warning someone", "zhHant": "注意、小心；提醒、警告別人" }
+            ],
+            [
+              "{用心|ようじん}",
+              "{火|ひ}の{用心|ようじん}・{用心|ようじん}のため・{用心深|ようじんぶか}い",
+              { "en": "precautions taken in advance against danger", "zhHant": "事先防範危險" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{子供|こども}のころから{宇宙|うちゅう}に{興味|きょうみ}があります。",
+              "en": "I've been interested in space since I was a child.",
+              "zhHant": "我從小就對宇宙很有興趣。"
+            },
+            {
+              "ja": "{環境|かんきょう}{問題|もんだい}への{関心|かんしん}が{年々|ねんねん}{高|たか}まっている。",
+              "en": "Concern about environmental problems is growing year by year.",
+              "zhHant": "大眾對環境問題的關注逐年升高。"
+            },
+            {
+              "ja": "{会議|かいぎ}に{遅|おく}れて、{部長|ぶちょう}に{注意|ちゅうい}された。",
+              "en": "I was late for the meeting and got told off by the department head.",
+              "zhHant": "我開會遲到，被經理唸了一頓。"
+            },
+            {
+              "ja": "{用心|ようじん}のため、{二階|にかい}の{窓|まど}にも{鍵|かぎ}をかけた。",
+              "en": "To be on the safe side, I locked the upstairs windows too.",
+              "zhHant": "為了以防萬一，我連二樓的窗戶也上了鎖。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-confusables-05",
+          "ja": "{最近|さいきん}は{政治|せいじ}に（　）な{若者|わかもの}が{増|ふ}えていると{言|い}われる。",
+          "options": ["{無関心|むかんしん}", "{不用心|ぶようじん}", "{不注意|ふちゅうい}"],
+          "answer": 0,
+          "translation": {
+            "en": "It is said that more and more young people have no interest in politics.",
+            "zhHant": "據說最近對政治漠不關心的年輕人越來越多了。"
+          },
+          "explain": {
+            "en": "Not caring about a social issue such as politics is {無関心|むかんしん}. {不用心|ぶようじん} is being careless about safety, like leaving a door unlocked, and {不注意|ふちゅうい} is not paying attention, which leads to mistakes; neither takes {政治|せいじ}に.",
+            "zhHant": "對政治這類社會議題漠不關心是「{無関心|むかんしん}」。「{不用心|ぶようじん}」是防範不周，例如門沒鎖；「{不注意|ふちゅうい}」是不小心而出錯，兩者都不能接「{政治|せいじ}に」。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-06",
+          "ja": "{先生|せんせい}の{留学|りゅうがく}{時代|じだい}の{話|はなし}は、とても（　）{深|ぶか}かった。",
+          "options": ["{興味|きょうみ}", "{関心|かんしん}", "{用心|ようじん}", "{注意|ちゅうい}"],
+          "answer": 0,
+          "translation": {
+            "en": "Our teacher's stories about studying abroad were fascinating.",
+            "zhHant": "老師留學時期的故事非常有意思。"
+          },
+          "explain": {
+            "en": "A fascinating story is {興味深|きょうみぶか}い. There is no {関心|かんしん} version of this adjective. {用心深|ようじんぶか}い (cautious) and {注意深|ちゅういぶか}い (careful) exist, but they describe people, not stories.",
+            "zhHant": "很有意思的故事是「{興味深|きょうみぶか}い」，這個形容詞沒有用「{関心|かんしん}」的說法。「{用心深|ようじんぶか}い」（謹慎）和「{注意深|ちゅういぶか}い」（細心）雖然存在，但是用來形容人，不能形容故事。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-07",
+          "ja": "{授業中|じゅぎょうちゅう}にスマホを{使|つか}っていたら、{先生|せんせい}に（　）された。",
+          "options": ["{注意|ちゅうい}", "{用心|ようじん}", "{関心|かんしん}", "{興味|きょうみ}"],
+          "answer": 0,
+          "translation": {
+            "en": "I was using my phone in class and the teacher told me off.",
+            "zhHant": "我上課時在用手機，結果被老師唸了。"
+          },
+          "explain": {
+            "en": "Being warned or told off by someone is {注意|ちゅうい}される. {用心|ようじん} is your own precaution against danger and cannot be done to another person, and {関心|かんしん} and {興味|きょうみ} are about interest.",
+            "zhHant": "被別人提醒、唸了一頓是「{注意|ちゅうい}される」。「{用心|ようじん}」是自己防範危險，不能對別人做；「{関心|かんしん}」和「{興味|きょうみ}」則和興趣、關心有關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "same-sound-kanji-words",
+      "title": { "en": "Same sound, different kanji", "zhHant": "讀音相同、漢字不同的詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The N2 exam often gives a word in kana and asks for the kanji. These sets share a reading, so only the meaning can decide. The second kanji usually tells you which one you need.",
+            "zhHant": "N2 考試常給假名、要你選出正確的漢字。下面這幾組讀音相同，只能靠意思判斷。通常看第二個字就知道該選哪一個。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{対象|たいしょう}", { "en": "target; the people or things something is aimed at", "zhHant": "對象（針對的人或事物）" }, "{子供|こども}を{対象|たいしょう}にした{本|ほん}"],
+            ["{対照|たいしょう}", { "en": "contrast; comparing side by side", "zhHant": "對照、對比" }, "{対照的|たいしょうてき}な{二人|ふたり}"],
+            ["{対称|たいしょう}", { "en": "symmetry", "zhHant": "對稱" }, "{左右対称|さゆうたいしょう}の{建物|たてもの}"],
+            ["{移動|いどう}", { "en": "moving from one place to another", "zhHant": "移動、移到別處" }, "バスで{移動|いどう}する"],
+            ["{異動|いどう}", { "en": "a change of post or department at work", "zhHant": "（人事）調動" }, "{人事|じんじ}{異動|いどう}"],
+            ["{回答|かいとう}", { "en": "a reply to a question, request or survey", "zhHant": "回覆、答覆" }, "アンケートに{回答|かいとう}する"],
+            ["{解答|かいとう}", { "en": "the solution to a problem that has a right answer", "zhHant": "（題目的）解答" }, "{試験|しけん}の{解答|かいとう}{用紙|ようし}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Chinese readers can lean on the kanji: {対象|たいしょう}, {対照|たいしょう} and {対称|たいしょう} mean what they look like, except that {対象|たいしょう} never means a boyfriend or girlfriend as it can in Chinese. {回答|かいとう} answers a person; {解答|かいとう} solves a problem. {異動|いどう} is only for jobs; when people or things physically move, it is {移動|いどう}.",
+            "zhHant": "懂中文的人可以靠漢字判斷：「{対象|たいしょう}」「{対照|たいしょう}」「{対称|たいしょう}」的意思就和字面一樣，只是日語的「{対象|たいしょう}」沒有中文『交往對象』的意思。「{回答|かいとう}」是回覆別人，「{解答|かいとう}」是解題。「{異動|いどう}」只用在工作上的調動；人或東西實際移到別處是「{移動|いどう}」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "このセミナーは{新入社員|しんにゅうしゃいん}を{対象|たいしょう}に{行|おこな}われます。",
+              "en": "This seminar is held for new employees.",
+              "zhHant": "這場研討會是以新進員工為對象舉辦的。"
+            },
+            {
+              "ja": "この{建物|たてもの}は{左右対称|さゆうたいしょう}に{作|つく}られている。",
+              "en": "This building is built to be symmetrical from left to right.",
+              "zhHant": "這棟建築是左右對稱設計的。"
+            },
+            {
+              "ja": "{会議|かいぎ}は{三階|さんがい}で{行|おこな}いますので、{会議室|かいぎしつ}に{移動|いどう}してください。",
+              "en": "The meeting is on the third floor, so please move to the meeting room.",
+              "zhHant": "會議在三樓舉行，請移動到會議室。"
+            },
+            {
+              "ja": "{質問|しつもん}への{回答|かいとう}は、{来週|らいしゅう}までにお{送|おく}りします。",
+              "en": "We will send our reply to your question by next week.",
+              "zhHant": "對您的提問，我們會在下週之前回覆。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-confusables-08",
+          "ja": "この{講座|こうざ}は{初心者|しょしんしゃ}を（　）にしています。",
+          "options": ["{対象|たいしょう}", "{対照|たいしょう}", "{対称|たいしょう}"],
+          "answer": 0,
+          "translation": { "en": "This course is aimed at beginners.", "zhHant": "這個課程是以初學者為對象。" },
+          "explain": {
+            "en": "The people a course is aimed at are its {対象|たいしょう}: 〜を{対象|たいしょう}にする. {対照|たいしょう} is a contrast and {対称|たいしょう} is symmetry; neither can describe who a course is for.",
+            "zhHant": "課程針對的人就是「{対象|たいしょう}」：「〜を{対象|たいしょう}にする」。「{対照|たいしょう}」是對比，「{対称|たいしょう}」是對稱，都不能表示課程是為誰開的。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-09",
+          "ja": "{明|あか}るい{夫|おっと}と{無口|むくち}な{妻|つま}は、（　）{的|てき}な{夫婦|ふうふ}だ。",
+          "options": ["{対照|たいしょう}", "{対象|たいしょう}", "{対称|たいしょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "The cheerful husband and the quiet wife are a couple of opposites.",
+            "zhHant": "開朗的丈夫和沉默寡言的妻子，是一對個性形成強烈對比的夫妻。"
+          },
+          "explain": {
+            "en": "Two people who are complete opposites are {対照的|たいしょうてき}, from {対照|たいしょう} (contrast). {対象|たいしょう} is a target, and {対称的|たいしょうてき} would mean symmetrical, which is for shapes, not personalities.",
+            "zhHant": "兩個人個性完全相反，是「{対照的|たいしょうてき}」，來自「{対照|たいしょう}」（對比）。「{対象|たいしょう}」是對象；「{対称的|たいしょうてき}」是對稱的，用在形狀上，不用在個性上。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-10",
+          "ja": "{来月|らいげつ}の{人事|じんじ}（　）で、{名古屋|なごや}{支店|してん}に{行|い}くことになった。",
+          "options": ["{異動|いどう}", "{移動|いどう}"],
+          "answer": 0,
+          "translation": {
+            "en": "In next month's staff reshuffle, I'm being sent to the Nagoya branch.",
+            "zhHant": "在下個月的人事調動中，我被調到名古屋分店。"
+          },
+          "explain": {
+            "en": "A change of post decided by the company is {人事|じんじ}{異動|いどう}, a fixed compound. {移動|いどう} is simply moving from one place to another, such as changing seats or travelling by bus.",
+            "zhHant": "公司決定的職務調動是「{人事|じんじ}{異動|いどう}」，這是固定的複合詞。「{移動|いどう}」只是從一個地方移到另一個地方，例如換座位或搭公車移動。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-11",
+          "ja": "{試験|しけん}の（　）{用紙|ようし}に{名前|なまえ}を{書|か}くのを{忘|わす}れてしまった。",
+          "options": ["{解答|かいとう}", "{回答|かいとう}"],
+          "answer": 0,
+          "translation": { "en": "I forgot to write my name on the exam answer sheet.", "zhHant": "我忘了在考試的答案卷上寫名字。" },
+          "explain": {
+            "en": "Exam questions have right answers, so the answer sheet is a {解答|かいとう}{用紙|ようし}. {回答|かいとう} is a reply to a question or survey with no single right answer, as in アンケートに{回答|かいとう}する.",
+            "zhHant": "考試題目有正確答案，所以答案卷是「{解答|かいとう}{用紙|ようし}」。「{回答|かいとう}」是回覆沒有標準答案的提問或問卷，例如「アンケートに{回答|かいとう}する」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shared-kanji-pairs",
+      "title": {
+        "en": "{改正|かいせい}, {改善|かいぜん} and {改良|かいりょう}; {保存|ほぞん} and {保管|ほかん}",
+        "zhHant": "「{改正|かいせい}」「{改善|かいぜん}」「{改良|かいりょう}」；「{保存|ほぞん}」和「{保管|ほかん}」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These words share a kanji, so choose by what is being changed or kept. {改正|かいせい} is for rules: laws, regulations, timetables and fares. {改善|かいぜん} is for a bad situation that gets better: working conditions, habits, service. {改良|かいりょう} is for a thing or a technique made better: a product, a machine, a crop. Careful: in Chinese, the characters of {改正|かいせい} mean correcting a mistake; in Japanese that is {訂正|ていせい} or {直|なお}す.",
+            "zhHant": "這些詞有共同的漢字，要看改變或保存的是什麼來選。「{改正|かいせい}」用在規則：法律、規定、時刻表、費用。「{改善|かいぜん}」用在把不好的狀況變好：工作條件、習慣、服務。「{改良|かいりょう}」用在把東西或技術變得更好：產品、機器、農作物。注意：中文的『改正』是改正錯誤，日語則要說「{訂正|ていせい}」或「{直|なお}す」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{保存|ほぞん} is keeping something in good condition over time so that it does not go bad or get lost: food in the fridge, old buildings, and saving a file on a computer. {保管|ほかん} is keeping something safe in a place, often for someone else: valuables in a safe, luggage, lost property, documents.",
+            "zhHant": "「{保存|ほぞん}」是長時間保持良好的狀態，不讓它壞掉或消失：冰箱裡的食物、古老的建築，以及在電腦上儲存檔案。「{保管|ほかん}」是把東西安全地放在某個地方，常常是替別人保管：保險箱裡的貴重物品、行李、失物、文件。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Used for", "zhHant": "用在" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{改正|かいせい}", { "en": "laws, rules, timetables, fares", "zhHant": "法律、規定、時刻表、費用" }, "{法律|ほうりつ}を{改正|かいせい}する"],
+            ["{改善|かいぜん}", { "en": "a bad situation or habit", "zhHant": "不好的狀況、習慣" }, "{生活|せいかつ}{習慣|しゅうかん}を{改善|かいぜん}する"],
+            ["{改良|かいりょう}", { "en": "a product, a machine, a crop", "zhHant": "產品、機器、農作物" }, "{品種|ひんしゅ}{改良|かいりょう}"],
+            ["{保存|ほぞん}", { "en": "keeping something in good condition; saving data", "zhHant": "保持良好的狀態；儲存資料" }, "{冷蔵庫|れいぞうこ}で{保存|ほぞん}する"],
+            ["{保管|ほかん}", { "en": "keeping something safe in a place", "zhHant": "把東西安全地存放、保管" }, "{貴重品|きちょうひん}を{金庫|きんこ}に{保管|ほかん}する"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{法律|ほうりつ}が{改正|かいせい}されて、{来年|らいねん}から{新|あたら}しいルールになる。",
+              "en": "The law has been revised, and new rules start next year.",
+              "zhHant": "法律修正了，明年開始實施新規定。"
+            },
+            {
+              "ja": "{社員|しゃいん}の{待遇|たいぐう}を{改善|かいぜん}するよう、{会社|かいしゃ}に{求|もと}めた。",
+              "en": "We asked the company to improve the staff's working conditions.",
+              "zhHant": "我們要求公司改善員工的待遇。"
+            },
+            {
+              "ja": "この{掃除機|そうじき}は{改良|かいりょう}されて、{音|おと}が{静|しず}かになった。",
+              "en": "This vacuum cleaner has been improved and is quieter now.",
+              "zhHant": "這台吸塵器經過改良，聲音變小了。"
+            },
+            {
+              "ja": "お{預|あず}かりしたお{荷物|にもつ}は、{受付|うけつけ}で{保管|ほかん}しております。",
+              "en": "The luggage you left with us is being kept at reception.",
+              "zhHant": "您寄放的行李由櫃台代為保管。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-confusables-12",
+          "ja": "{来月|らいげつ}のダイヤ（　）で、{終電|しゅうでん}が{今|いま}より{遅|おそ}くなるそうだ。",
+          "options": ["{改正|かいせい}", "{改善|かいぜん}", "{改良|かいりょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "I hear that with next month's timetable revision, the last train will leave later than now.",
+            "zhHant": "聽說下個月時刻表修訂之後，末班車會比現在晚。"
+          },
+          "explain": {
+            "en": "ダイヤ is a train timetable, and changing it is ダイヤ{改正|かいせい}: a timetable is a set of rules. {改善|かいぜん} is for fixing a bad situation and {改良|かいりょう} for improving a product, so neither goes with ダイヤ.",
+            "zhHant": "「ダイヤ」是電車的時刻表，修改時刻表叫「ダイヤ{改正|かいせい}」，因為時刻表屬於規則。「{改善|かいぜん}」用在改善不好的狀況，「{改良|かいりょう}」用在改良產品，都不和「ダイヤ」搭配。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-13",
+          "ja": "{睡眠|すいみん}{不足|ぶそく}を（　）するために、{寝|ね}る{前|まえ}にスマホを{見|み}ないことにした。",
+          "options": ["{改善|かいぜん}", "{改正|かいせい}", "{改良|かいりょう}"],
+          "answer": 0,
+          "translation": {
+            "en": "To fix my lack of sleep, I decided not to look at my phone before bed.",
+            "zhHant": "為了改善睡眠不足，我決定睡前不看手機。"
+          },
+          "explain": {
+            "en": "Lack of sleep is a bad situation, and making it better is {改善|かいぜん}. {改正|かいせい} is for laws and rules, and {改良|かいりょう} is for products and techniques.",
+            "zhHant": "睡眠不足是不好的狀況，讓它變好是「{改善|かいぜん}」。「{改正|かいせい}」用在法律和規定，「{改良|かいりょう}」用在產品和技術。"
+          }
+        },
+        {
+          "id": "n2-q-confusables-14",
+          "ja": "{作|つく}った{文書|ぶんしょ}は、{忘|わす}れずに（　）してからパソコンの{電源|でんげん}を{切|き}ってください。",
+          "options": ["{保存|ほぞん}", "{保管|ほかん}"],
+          "answer": 0,
+          "translation": {
+            "en": "Please don't forget to save the document you made before you turn off the computer.",
+            "zhHant": "做好的文件請記得先存檔，再關掉電腦電源。"
+          },
+          "explain": {
+            "en": "Saving a file on a computer is always {保存|ほぞん}. {保管|ほかん} is keeping a physical object safe in a place, such as papers in a safe or luggage at reception.",
+            "zhHant": "在電腦上存檔一定用「{保存|ほぞん}」。「{保管|ほかん}」是把實際的東西安全地放在某處，例如把文件放進保險箱、把行李寄放在櫃台。"
+          }
+        }
+      ]
+    }
+  ]
+}

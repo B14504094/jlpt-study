@@ -1,0 +1,462 @@
+{
+  "topic": "keigo",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "business-special-verbs",
+      "title": { "en": "More special verbs for business", "zhHant": "更多商務用的特殊敬語動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N4 gave you the core special verbs, from いらっしゃる to {拝見|はいけん}する and {伺|うかが}う. Business Japanese uses a second set, most of them humble. You will hear them in offices, in shops and on the phone, and see them in almost every formal e-mail. The humble ones are for your own actions, or your side's, directed at the person you respect.",
+            "zhHant": "N4 學過最核心的特殊敬語動詞，從「いらっしゃる」到「{拝見|はいけん}する」「{伺|うかが}う」。商務日語還會用到第二批，大多是謙讓語。在公司、商店和電話中都聽得到，正式的電子郵件裡也幾乎一定會出現。謙讓語用在自己或自己這一方的動作上，對象是你要尊敬的人。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Plain verb", "zhHant": "一般動詞" },
+            { "en": "Humble", "zhHant": "謙讓語" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{借|か}りる", "{拝借|はいしゃく}する", "このペン、{少|すこ}し{拝借|はいしゃく}してもよろしいですか。", { "en": "May I borrow this pen for a moment?", "zhHant": "這支筆可以借我用一下嗎？" }],
+            ["{引|ひ}き{受|う}ける、{聞|き}く", "{承|うけたまわ}る", "ご{注文|ちゅうもん}を{承|うけたまわ}りました。", { "en": "We have received your order.", "zhHant": "已收到您的訂單。" }],
+            ["（{人|ひと}を）{知|し}っている", "{存|ぞん}じ{上|あ}げる", "{山田様|やまださま}のお{名前|なまえ}は{存|ぞん}じ{上|あ}げております。", { "en": "I know of Mr Yamada.", "zhHant": "久仰山田先生的大名。" }],
+            ["{思|おも}う", "{存|ぞん}じる", "ご{協力|きょうりょく}いただければ{幸|さいわ}いに{存|ぞん}じます。", { "en": "I would be grateful for your cooperation.", "zhHant": "若能得到您的協助，將不勝感激。" }],
+            ["{会|あ}う", "お{目|め}にかかる", "{一度|いちど}お{目|め}にかかりたいと{思|おも}っておりました。", { "en": "I have been hoping to meet you.", "zhHant": "我一直希望能見您一面。" }],
+            ["{見|み}せる", "ご{覧|らん}に{入|い}れる、お{目|め}にかける", "{新|あたら}しいデザインをご{覧|らん}に{入|い}れます。", { "en": "Let me show you the new design.", "zhHant": "請您看看新的設計。" }],
+            ["{読|よ}む", "{拝読|はいどく}する", "{先生|せんせい}の{論文|ろんぶん}を{拝読|はいどく}しました。", { "en": "I have read your paper, Professor.", "zhHant": "我拜讀了老師的論文。" }],
+            ["もらう", "{頂戴|ちょうだい}する", "{結構|けっこう}なお{品|しな}を{頂戴|ちょうだい}し、ありがとうございます。", { "en": "Thank you for the lovely gift.", "zhHant": "收到這麼好的禮物，非常感謝。" }],
+            ["{伝|つた}える", "{申|もう}し{伝|つた}える", "{戻|もど}りましたら、{田中|たなか}に{申|もう}し{伝|つた}えます。", { "en": "I'll pass that on to Tanaka when he's back.", "zhHant": "等他回來，我會轉告田中。" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{存|ぞん}じる and {存|ぞん}じ{上|あ}げる both mean \"know\", but {存|ぞん}じ{上|あ}げる is only for a person you respect, or that person's name: お{名前|なまえ}は{存|ぞん}じ{上|あ}げております. For facts and things, use {存|ぞん}じておる: その{件|けん}は{存|ぞん}じております. In e-mails {存|ぞん}じます also replaces {思|おも}います: ありがたく{存|ぞん}じます \"I am most grateful\".",
+            "zhHant": "「{存|ぞん}じる」和「{存|ぞん}じ{上|あ}げる」都表示『知道』，但「{存|ぞん}じ{上|あ}げる」只用於你尊敬的人或對方的名字：「お{名前|なまえ}は{存|ぞん}じ{上|あ}げております」。事情或東西則用「{存|ぞん}じておる」：「その{件|けん}は{存|ぞん}じております」。在電子郵件中，「{存|ぞん}じます」也用來代替「{思|おも}います」：「ありがたく{存|ぞん}じます」（深表感謝）。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "And on the respectful side", "zhHant": "尊敬語方面" },
+          "head": [
+            { "en": "Plain verb", "zhHant": "一般動詞" },
+            { "en": "Respectful", "zhHant": "尊敬語" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{来|く}る", "お{越|こ}しになる、お{見|み}えになる", "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えになりますか。", { "en": "What time will the president arrive?", "zhHant": "社長大約幾點會到？" }],
+            ["{着|き}る", "お{召|め}しになる", "{先生|せんせい}はいつも{着物|きもの}をお{召|め}しになっています。", { "en": "The teacher always wears a kimono.", "zhHant": "老師總是穿著和服。" }],
+            ["{気|き}に{入|い}る", "お{気|き}に{召|め}す", "お{気|き}に{召|め}しましたか。", { "en": "Did you like it?", "zhHant": "您還喜歡嗎？" }],
+            ["{買|か}う", "お{求|もと}めになる", "{切符|きっぷ}は{駅|えき}の{窓口|まどぐち}でお{求|もと}めください。", { "en": "Please buy your ticket at the station ticket office.", "zhHant": "車票請在車站售票窗口購買。" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-keigo-01",
+          "ja": "{書|か}くものを{忘|わす}れてしまいました。{恐|おそ}れ{入|い}りますが、ペンを{少|すこ}し（　）してもよろしいでしょうか。",
+          "options": ["{拝借|はいしゃく}", "{拝見|はいけん}", "{拝読|はいどく}"],
+          "answer": 0,
+          "translation": { "en": "I've forgotten something to write with. Excuse me, may I borrow a pen for a moment?", "zhHant": "我忘了帶筆。不好意思，可以借我用一下筆嗎？" },
+          "explain": {
+            "en": "You need a pen to write with, so you ask to borrow one: {拝借|はいしゃく}する is the humble {借|か}りる. {拝見|はいけん}する is the humble \"look at\" and {拝読|はいどく}する the humble \"read\"; neither solves the problem.",
+            "zhHant": "你需要筆來寫字，所以要借：「{拝借|はいしゃく}する」是「{借|か}りる」的謙讓語。「{拝見|はいけん}する」是『看』的謙讓語，「{拝読|はいどく}する」是『讀』的謙讓語，都解決不了問題。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-02",
+          "ask": { "en": "You want to tell a client that you know Mr Kimura, a person you respect, well. Which sentence is correct?", "zhHant": "你想告訴客戶，你很熟悉你所尊敬的木村先生。哪一句正確？" },
+          "options": [
+            "{木村様|きむらさま}のことは、よく{存|ぞん}じ{上|あ}げております。",
+            "{木村様|きむらさま}のことは、よくご{存|ぞん}じです。",
+            "{木村様|きむらさま}のことは、よく{拝見|はいけん}しております。",
+            "{木村様|きむらさま}のことは、よく{存|ぞん}じ{上|あ}げになります。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{存|ぞん}じ{上|あ}げる is the humble \"know\" for a person you respect. ご{存|ぞん}じ is respectful, so it cannot describe what you know. {拝見|はいけん}する means \"see\", not \"know\", and {存|ぞん}じ{上|あ}げになる mixes a humble verb with the respectful お〜になる pattern and is not a word.",
+            "zhHant": "「{存|ぞん}じ{上|あ}げる」是『知道』的謙讓語，用於尊敬的人。「ご{存|ぞん}じ」是尊敬語，不能描述自己知道的事。「{拝見|はいけん}する」是『看』，不是『知道』；「{存|ぞん}じ{上|あ}げになる」把謙讓動詞和尊敬語的「お〜になる」混在一起，根本不是正確的說法。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-03",
+          "ja": "{来週|らいしゅう}、ぜひ{一度|いちど}お{目|め}に（　）たいと{存|ぞん}じます。",
+          "options": ["かかり", "かけ", "なり", "{入|い}れ"],
+          "answer": 0,
+          "translation": { "en": "I would very much like to meet you sometime next week.", "zhHant": "下週很希望能與您見上一面。" },
+          "explain": {
+            "en": "お{目|め}にかかる is the humble {会|あ}う. お{目|め}にかける means \"show\" and needs a thing to show; お{目|め}になる and お{目|め}に{入|い}れる are not set expressions (the \"show\" verb is ご{覧|らん}に{入|い}れる).",
+            "zhHant": "「お{目|め}にかかる」是「{会|あ}う」的謙讓語。「お{目|め}にかける」是『給您看』，需要有要給人看的東西；「お{目|め}になる」「お{目|め}に{入|い}れる」都不是固定說法（表示『給您看』的是「ご{覧|らん}に{入|い}れる」）。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-04",
+          "ja": "こちらの{色|いろ}は、お{気|き}に（　）か。",
+          "options": ["{召|め}しました", "いたしました", "{存|ぞん}じました"],
+          "answer": 0,
+          "translation": { "en": "Did you like this colour?", "zhHant": "這個顏色您還喜歡嗎？" },
+          "explain": {
+            "en": "お{気|き}に{召|め}す is the respectful {気|き}に{入|い}る, used for the customer's taste. いたす and {存|ぞん}じる are humble verbs for your own actions, so they cannot describe what the customer likes.",
+            "zhHant": "「お{気|き}に{召|め}す」是「{気|き}に{入|い}る」的尊敬語，用來詢問客人的喜好。「いたす」「{存|ぞん}じる」是用於自己動作的謙讓動詞，不能描述客人喜不喜歡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cushion-words",
+      "title": { "en": "Cushion words: {恐|おそ}れ{入|い}りますが, あいにく, お{手数|てすう}ですが", "zhHant": "緩衝用語：「{恐|おそ}れ{入|い}りますが」「あいにく」「お{手数|てすう}ですが」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Business Japanese rarely starts a request, a refusal or a personal question head-on. A short phrase in front, called a クッション{言葉|ことば} (\"cushion word\"), softens what follows. Each cushion has its own job, so choosing the right one matters as much as the keigo after it.",
+            "zhHant": "商務日語很少直接提出請求、拒絕或私人問題，而是在前面加一句短短的話，稱為「クッション{言葉|ことば}」（緩衝用語），讓後面的內容聽起來柔和一些。每個緩衝用語各有用途，選對緩衝用語和後面的敬語一樣重要。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Situation", "zhHant": "情境" },
+            { "en": "Cushion", "zhHant": "緩衝用語" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [{ "en": "asking a favour", "zhHant": "拜託別人" }, "{恐|おそ}れ{入|い}りますが", "{恐|おそ}れ{入|い}りますが、こちらにお{名前|なまえ}をお{書|か}きいただけますか。", { "en": "Excuse me, could you write your name here?", "zhHant": "不好意思，可以請您在這裡寫上大名嗎？" }],
+            [{ "en": "asking for extra effort", "zhHant": "請對方多費工夫" }, "お{手数|てすう}ですが", "お{手数|てすう}ですが、{書類|しょるい}をご{返送|へんそう}いただけますでしょうか。", { "en": "Sorry for the trouble, but could you send the form back?", "zhHant": "麻煩您了，可以請您把文件寄回來嗎？" }],
+            [{ "en": "giving bad news", "zhHant": "告知壞消息" }, "あいにく", "あいにく、{本日|ほんじつ}は{満席|まんせき}となっております。", { "en": "I'm afraid we're fully booked today.", "zhHant": "很不巧，今天已經客滿了。" }],
+            [{ "en": "turning down an offer", "zhHant": "婉拒對方的好意" }, "せっかくですが", "せっかくですが、その{日|ひ}は{先約|せんやく}がございまして…。", { "en": "It's very kind of you, but I already have plans that day…", "zhHant": "難得您邀請，可是那天我已經有約了……" }],
+            [{ "en": "asking something personal", "zhHant": "詢問私人資訊" }, "{差|さ}し{支|つか}えなければ", "{差|さ}し{支|つか}えなければ、ご{連絡先|れんらくさき}を{教|おし}えていただけますか。", { "en": "If you don't mind, could you tell me how to contact you?", "zhHant": "如果方便的話，可以告訴我您的聯絡方式嗎？" }],
+            [{ "en": "contradicting or asking who someone is", "zhHant": "提出不同意見或詢問對方身分" }, "{失礼|しつれい}ですが", "{失礼|しつれい}ですが、{田中様|たなかさま}でいらっしゃいますか。", { "en": "Excuse me, but would you be Mr Tanaka?", "zhHant": "冒昧請問，您是田中先生嗎？" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "あいにく is only for bad news that is nobody's fault, such as being sold out or someone being away; it never introduces your own request. せっかくですが thanks the person for an offer while turning it down. The request itself can be softened step by step, too:",
+            "zhHant": "「あいにく」只用於不是任何人的錯的壞消息，例如賣完了或某人不在；絕不用來引出自己的請求。「せっかくですが」是一邊感謝對方的好意、一邊婉拒。請求本身也可以一步一步變得更委婉："
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Request", "zhHant": "請求" },
+            { "en": "How it sounds", "zhHant": "聽起來的感覺" }
+          ],
+          "rows": [
+            ["{確認|かくにん}してください。", { "en": "an instruction; fine from a boss, too direct to a client", "zhHant": "指示；上司對下屬可以，對客戶太直接" }],
+            ["{確認|かくにん}していただけますか。", { "en": "a polite request", "zhHant": "禮貌的請求" }],
+            ["{確認|かくにん}していただけませんか。", { "en": "softer: the negative leaves room to say no", "zhHant": "更委婉：否定形給對方留下拒絕的餘地" }],
+            ["ご{確認|かくにん}いただけますでしょうか。", { "en": "very polite; common in business", "zhHant": "非常有禮貌；商務上常用" }],
+            ["ご{確認|かくにん}いただけますと{幸|さいわ}いです。", { "en": "most indirect, \"I would be grateful if…\"; e-mails", "zhHant": "最委婉，『若能……將不勝感激』；用於電子郵件" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-keigo-05",
+          "ja": "（　）、{担当|たんとう}の{者|もの}はただいま{外出|がいしゅつ}しております。",
+          "options": ["あいにく", "お{手数|てすう}ですが", "せっかくですが", "{差|さ}し{支|つか}えなければ"],
+          "answer": 0,
+          "translation": { "en": "I'm afraid the person in charge is out at the moment.", "zhHant": "很不巧，負責人現在外出了。" },
+          "explain": {
+            "en": "The person being out is bad news that is nobody's fault, which is what あいにく introduces. お{手数|てすう}ですが comes before a request, せっかくですが before turning down an offer, and {差|さ}し{支|つか}えなければ before a personal question.",
+            "zhHant": "負責人不在是不能怪任何人的壞消息，正是「あいにく」的用法。「お{手数|てすう}ですが」放在請求前，「せっかくですが」放在婉拒好意前，「{差|さ}し{支|つか}えなければ」放在私人問題前。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-06",
+          "ja": "お{誘|さそ}いいただき、ありがとうございます。（　）、その{日|ひ}は{出張|しゅっちょう}が{入|はい}っておりまして…。",
+          "options": ["せっかくですが", "お{手数|てすう}ですが", "{差|さ}し{支|つか}えなければ", "{失礼|しつれい}ですが"],
+          "answer": 0,
+          "translation": { "en": "Thank you for inviting me. It's very kind of you, but I have a business trip that day…", "zhHant": "謝謝您的邀請。難得您邀我，可是那天我要出差……" },
+          "explain": {
+            "en": "You are turning down an invitation while thanking the person for it: せっかくですが. お{手数|てすう}ですが asks someone to go to some trouble, {差|さ}し{支|つか}えなければ opens a personal question, and {失礼|しつれい}ですが prepares a contradiction or a question about who someone is.",
+            "zhHant": "這是在感謝對方邀請的同時婉拒，所以用「せっかくですが」。「お{手数|てすう}ですが」是請對方多費工夫，「{差|さ}し{支|つか}えなければ」引出私人問題，「{失礼|しつれい}ですが」則用於提出不同意見或詢問對方身分。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-07",
+          "ask": { "en": "Which request is the most polite, suitable for an e-mail to a client?", "zhHant": "哪一句請求最有禮貌，適合寫在給客戶的電子郵件裡？" },
+          "options": [
+            "ご{確認|かくにん}いただけますと{幸|さいわ}いです。",
+            "{確認|かくにん}してください。",
+            "{確認|かくにん}してくれませんか。",
+            "{確認|かくにん}してもらえる？"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "〜いただけますと{幸|さいわ}いです (\"I would be grateful if you could …\") is the most indirect request and a standard e-mail phrase. 〜てください is an instruction, 〜てくれませんか is polite only to equals, and 〜てもらえる？ is casual.",
+            "zhHant": "「〜いただけますと{幸|さいわ}いです」（若能……將不勝感激）是最委婉的請求，也是電子郵件的固定說法。「〜てください」是指示；「〜てくれませんか」只對平輩算有禮貌；「〜てもらえる？」則是口語。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-keigo",
+      "title": { "en": "Shop-counter keigo that sounds wrong: 〜のほうになります, よろしかったでしょうか", "zhHant": "聽起來不對勁的打工敬語：「〜のほうになります」「よろしかったでしょうか」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "In convenience stores, fast-food chains and restaurants you will hear phrases that sound polite but are often criticised as incorrect. People call them バイト{敬語|けいご} (\"part-timer keigo\") or マニュアル{敬語|けいご} (\"manual keigo\"). Understand them, because you will hear them every day, but in a job interview or with a client, use the standard forms.",
+            "zhHant": "在便利商店、速食店和餐廳裡，常會聽到一些聽起來很有禮貌、卻常被批評為不正確的說法。人們稱之為「バイト{敬語|けいご}」（打工敬語）或「マニュアル{敬語|けいご}」（手冊敬語）。這些說法每天都聽得到，所以要聽得懂；但在面試或面對客戶時，要使用標準的說法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Heard in shops", "zhHant": "店裡常聽到的" },
+            { "en": "Standard", "zhHant": "標準說法" },
+            { "en": "Why it sounds wrong", "zhHant": "為什麼聽起來不對" }
+          ],
+          "rows": [
+            ["こちら、コーヒーになります。", "こちら、コーヒーでございます。", { "en": "なる means \"become\", but nothing is turning into coffee", "zhHant": "「なる」是『變成』，但並沒有什麼東西變成咖啡" }],
+            ["お{箸|はし}のほうはお{付|つ}けしますか。", "お{箸|はし}はお{付|つ}けしますか。", { "en": "ほう (\"side, direction\") adds nothing when there is nothing to compare", "zhHant": "「ほう」（方面）在沒有比較對象時是多餘的" }],
+            ["1{万円|まんえん}からお{預|あず}かりします。", "1{万円|まんえん}お{預|あず}かりします。", { "en": "から is not needed; the customer simply hands over 10,000 yen", "zhHant": "不需要「から」；客人只是交出一萬日圓" }],
+            ["ご{注文|ちゅうもん}は{以上|いじょう}でよろしかったでしょうか。", "ご{注文|ちゅうもん}は{以上|いじょう}でよろしいでしょうか。", { "en": "the past tense is used for an order that is happening now", "zhHant": "正在點餐，卻用了過去式" }],
+            ["レシートは{大丈夫|だいじょうぶ}ですか。", "レシートはいかがなさいますか。", { "en": "{大丈夫|だいじょうぶ} is unclear: the customer cannot tell whether yes means \"I want it\" or \"I don't need it\"", "zhHant": "「{大丈夫|だいじょうぶ}」意思不清楚：客人不知道回答『是』代表要還是不要" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "These forms spread because they feel softer: ほう and になります make a statement less direct, and the past tense in よろしかった is meant to sound modest. Some people defend them, and you will hear them from native speakers all the time. Still, keigo guides and job-interview books list them as mistakes, so it is safest not to use them yourself. The overuse of 〜させていただく, from N3, belongs to the same family.",
+            "zhHant": "這些說法之所以流行，是因為感覺比較柔和：「ほう」和「になります」讓說法不那麼直接，「よろしかった」的過去式則是想表現謙虛。有些人為這些說法辯護，母語人士也天天在說。不過，敬語指南和求職面試書都把它們列為錯誤，所以自己最好不要用。N3 學過的濫用「〜させていただく」也屬於同一類。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-keigo-08",
+          "ask": { "en": "A waiter brings your pasta. Which is the standard keigo?", "zhHant": "服務生送上義大利麵。哪一句是標準的敬語？" },
+          "options": [
+            "お{待|ま}たせいたしました。パスタでございます。",
+            "お{待|ま}たせいたしました。パスタになります。",
+            "お{待|ま}たせいたしました。パスタのほうになります。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "でございます is the very polite です, which is all the waiter needs. になります (\"becomes\") and のほうになります are the typical part-timer keigo that guides mark as wrong: nothing is becoming pasta, and there is no other side to compare.",
+            "zhHant": "「でございます」是非常有禮貌的「です」，服務生這樣說就對了。「になります」（變成）和「のほうになります」是典型被指南列為錯誤的打工敬語：並沒有東西變成義大利麵，也沒有其他可比較的選項。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-09",
+          "ask": { "en": "Why do keigo guides criticise this sentence?", "zhHant": "敬語指南為什麼批評這句話？" },
+          "ja": "ご{注文|ちゅうもん}は{以上|いじょう}でよろしかったでしょうか。",
+          "options": [
+            { "en": "It uses the past tense for an order that is happening now.", "zhHant": "正在點餐，卻用了過去式。" },
+            { "en": "よろしい is not a keigo word.", "zhHant": "「よろしい」不是敬語。" },
+            { "en": "ご cannot be added to {注文|ちゅうもん}.", "zhHant": "「{注文|ちゅうもん}」前面不能加「ご」。" },
+            { "en": "でしょうか is too casual for a customer.", "zhHant": "「でしょうか」對客人來說太隨便。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The order is being taken right now, so the past tense よろしかった sounds odd; the standard question is よろしいでしょうか. よろしい is the polite いい, ご{注文|ちゅうもん} is correct, and でしょうか is polite.",
+            "zhHant": "現在正在點餐，用過去式「よろしかった」聽起來很奇怪；標準的問法是「よろしいでしょうか」。「よろしい」是「いい」的禮貌說法，「ご{注文|ちゅうもん}」是正確的，「でしょうか」也很有禮貌。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mixed-up-keigo",
+      "title": { "en": "Respectful or humble? ご{利用|りよう}できます, {拝見|はいけん}されましたか", "zhHant": "尊敬還是謙讓？「ご{利用|りよう}できます」「{拝見|はいけん}されましたか」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N3 covered double keigo (おっしゃられる) and words used in the wrong direction. A subtler mistake builds a respectful sentence on a humble base. The humble pattern お／ご〜する has a potential form, お／ご〜できる, meaning \"I can (humbly) do\". So ご{利用|りよう}できます, said about a customer, lowers the customer. For the customer's action, say ご{利用|りよう}になれます or ご{利用|りよう}いただけます.",
+            "zhHant": "N3 學過雙重敬語（「おっしゃられる」）和用錯方向的敬語。還有一種更不容易察覺的錯誤：在謙讓語的基礎上造尊敬的句子。謙讓語句型「お／ご〜する」的可能形是「お／ご〜できる」，意思是『我（謙恭地）能做』。所以對客人說「ご{利用|りよう}できます」，反而貶低了客人。客人的動作要說「ご{利用|りよう}になれます」或「ご{利用|りよう}いただけます」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Adding the respectful 〜れる／〜られる to a humble verb fails for the same reason: {拝見|はいけん}される, {申|もう}される and {参|まい}られる still lower the person you mean to raise. Use the respectful verb instead: ご{覧|らん}になる, おっしゃる, いらっしゃる. Requests have the same trap: ご{記入|きにゅう}してください mixes the humble ご〜する with ください, while the respectful request is ご{記入|きにゅう}ください.",
+            "zhHant": "在謙讓動詞後面加上尊敬的「〜れる／〜られる」也是同樣的錯誤：「{拝見|はいけん}される」「{申|もう}される」「{参|まい}られる」仍然貶低了你想抬高的人。應該直接用尊敬動詞：「ご{覧|らん}になる」「おっしゃる」「いらっしゃる」。請求也有同樣的陷阱：「ご{記入|きにゅう}してください」把謙讓的「ご〜する」和「ください」混在一起，尊敬的請求是「ご{記入|きにゅう}ください」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Mistake", "zhHant": "錯誤" },
+            { "en": "Correct", "zhHant": "正確" },
+            { "en": "Why", "zhHant": "原因" }
+          ],
+          "rows": [
+            ["こちらのカードはご{利用|りよう}できません。", "こちらのカードはご{利用|りよう}になれません。", { "en": "ご〜できる is humble, but the customer is the one using the card", "zhHant": "「ご〜できる」是謙讓語，但使用卡片的是客人" }],
+            ["{資料|しりょう}はもう{拝見|はいけん}されましたか。", "{資料|しりょう}はもうご{覧|らん}になりましたか。", { "en": "{拝見|はいけん}する is humble; adding される does not make it respectful", "zhHant": "「{拝見|はいけん}する」是謙讓語，加上「される」也不會變成尊敬語" }],
+            ["{先生|せんせい}が{申|もう}されたとおりです。", "{先生|せんせい}がおっしゃったとおりです。", { "en": "{申|もう}す is humble", "zhHant": "「{申|もう}す」是謙讓語" }],
+            ["{社長|しゃちょう}は{何時|なんじ}に{参|まい}られますか。", "{社長|しゃちょう}は{何時|なんじ}にいらっしゃいますか。", { "en": "{参|まい}る is humble", "zhHant": "「{参|まい}る」是謙讓語" }],
+            ["こちらにご{記入|きにゅう}してください。", "こちらにご{記入|きにゅう}ください。", { "en": "ご〜する is humble; the respectful request is ご〜ください", "zhHant": "「ご〜する」是謙讓語；尊敬的請求是「ご〜ください」" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "A few forms that look doubled are accepted by custom, so don't \"correct\" them: お{伺|うかが}いする (お〜する added to {伺|うかが}う) and お{召|め}し{上|あ}がりになる are in everyday business use and are treated as acceptable in official guidelines on keigo.",
+            "zhHant": "有幾個看起來像雙重敬語的說法已經約定俗成，不必去『糾正』：「お{伺|うかが}いする」（在「{伺|うかが}う」上再加「お〜する」）和「お{召|め}し{上|あ}がりになる」在商務場合天天使用，官方的敬語指引也認為可以接受。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-keigo-10",
+          "ja": "{恐|おそ}れ{入|い}りますが、こちらのクーポンは{本日|ほんじつ}（　）。",
+          "options": ["ご{利用|りよう}になれません", "ご{利用|りよう}できません", "{利用|りよう}なさいません"],
+          "answer": 0,
+          "translation": { "en": "I'm sorry, but this coupon cannot be used today.", "zhHant": "不好意思，這張優惠券今天無法使用。" },
+          "explain": {
+            "en": "The customer is the one who would use the coupon, so the respectful potential ご{利用|りよう}になれません is right. ご{利用|りよう}できません is the humble potential and lowers the customer, and {利用|りよう}なさいません means \"you do not use it\", not \"you cannot\".",
+            "zhHant": "使用優惠券的是客人，所以要用尊敬語的可能形「ご{利用|りよう}になれません」。「ご{利用|りよう}できません」是謙讓語的可能形，會貶低客人；「{利用|りよう}なさいません」是『您不使用』，不是『無法使用』。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-11",
+          "ask": { "en": "Which question to a client is correct keigo?", "zhHant": "對客戶提問時，哪一句敬語正確？" },
+          "options": [
+            "{資料|しりょう}はもうご{覧|らん}になりましたか。",
+            "{資料|しりょう}はもう{拝見|はいけん}されましたか。",
+            "{資料|しりょう}はもう{拝見|はいけん}しましたか。",
+            "{資料|しりょう}はもうご{覧|らん}になられましたか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ご{覧|らん}になる is the respectful \"see\". {拝見|はいけん}する is humble, with or without される, so it lowers the client. ご{覧|らん}になられる adds 〜られる to a form that is already respectful, which is double keigo.",
+            "zhHant": "「ご{覧|らん}になる」是『看』的尊敬語。「{拝見|はいけん}する」是謙讓語，不管加不加「される」都會貶低客戶。「ご{覧|らん}になられる」在已經是尊敬語的形式上再加「〜られる」，是雙重敬語。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-12",
+          "ja": "お{手数|てすう}ですが、こちらの{用紙|ようし}にご（　）。",
+          "options": ["{記入|きにゅう}ください", "{記入|きにゅう}してください", "{記入|きにゅう}いたしてください"],
+          "answer": 0,
+          "translation": { "en": "Sorry for the trouble, but please fill in this form.", "zhHant": "麻煩您填寫這張表格。" },
+          "explain": {
+            "en": "The respectful request is ご〜ください: ご{記入|きにゅう}ください. ご{記入|きにゅう}してください mixes the humble ご〜する with ください, and ご{記入|きにゅう}いたしてください asks the customer to act humbly, which is worse.",
+            "zhHant": "尊敬的請求是「ご〜ください」：「ご{記入|きにゅう}ください」。「ご{記入|きにゅう}してください」把謙讓的「ご〜する」和「ください」混在一起；「ご{記入|きにゅう}いたしてください」更是要客人用謙讓的方式做事，錯得更離譜。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mail-phone-advanced",
+      "title": { "en": "E-mail and phone: the next step", "zhHant": "電子郵件和電話：進階說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "N3 gave you the basic blocks of business e-mails and calls, such as お{世話|せわ}になっております. At N2 you need to follow a whole e-mail or call in which phrases like these come one after another. Learn them as whole units; they are almost never changed.",
+            "zhHant": "N3 學過商務郵件和電話的基本句，例如「お{世話|せわ}になっております」。到了 N2，要能聽懂、讀懂這類說法一句接一句出現的整封郵件或整通電話。請把它們當成整句來記，這些說法幾乎不會改動。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "{突然|とつぜん}のご{連絡|れんらく}、{失礼|しつれい}いたします。", "meaning": { "en": "Please excuse this sudden message. (first contact)", "zhHant": "冒昧來信，敬請見諒。（第一次聯絡時）" } },
+            { "ja": "{見積書|みつもりしょ}をお{送|おく}りしますので、ご{査収|さしゅう}ください。", "meaning": { "en": "I am sending the quotation; please check it on receipt.", "zhHant": "寄上估價單，請查收。" } },
+            { "ja": "ご{確認|かくにん}のほど、よろしくお{願|ねが}いいたします。", "meaning": { "en": "Thank you in advance for checking.", "zhHant": "敬請確認，麻煩您了。" } },
+            { "ja": "ご{多忙|たぼう}のところ{恐縮|きょうしゅく}ですが、…", "meaning": { "en": "I am sorry to trouble you when you are so busy, but …", "zhHant": "百忙之中打擾，十分抱歉，……" } },
+            { "ja": "{何卒|なにとぞ}よろしくお{願|ねが}い{申|もう}し{上|あ}げます。", "meaning": { "en": "Thank you very much for your kind attention. (very formal closing)", "zhHant": "懇請多多指教。（非常正式的結尾）" } },
+            {
+              "ja": "{取|と}り{急|いそ}ぎ、ご{連絡|れんらく}まで。",
+              "meaning": { "en": "Just a quick note for now.", "zhHant": "先簡單通知一聲。" },
+              "note": { "en": "Fine with colleagues; some people find it too brief for a client or a superior.", "zhHant": "對同事可以用；有些人覺得對客戶或上司來說太簡略。" }
+            },
+            { "ja": "{引|ひ}き{続|つづ}きよろしくお{願|ねが}いいたします。", "meaning": { "en": "I look forward to continuing to work with you.", "zhHant": "今後也請繼續多多指教。" } }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            { "ja": "お{電話|でんわ}{代|か}わりました。{営業部|えいぎょうぶ}の{林|はやし}です。", "meaning": { "en": "Hello, this is Hayashi from Sales. (after a call is transferred to you)", "zhHant": "電話換人接了，我是業務部的林。（轉接後接起電話時）" } },
+            { "ja": "{念|ねん}のため、お{名前|なまえ}をもう{一度|いちど}お{伺|うかが}いしてもよろしいでしょうか。", "meaning": { "en": "Just to be sure, may I ask your name once more?", "zhHant": "為了保險起見，可以再請教一次您的大名嗎？" } },
+            { "ja": "{田中|たなか}はただいま{別|べつ}の{電話|でんわ}に{出|で}ております。", "meaning": { "en": "Tanaka is on another line at the moment.", "zhHant": "田中現在正在接聽另一通電話。" } },
+            { "ja": "{確|たし}かに{申|もう}し{伝|つた}えます。", "meaning": { "en": "I'll be sure to pass that on.", "zhHant": "我一定會轉達。" } },
+            { "ja": "{改|あらた}めてこちらからお{電話|でんわ}いたします。", "meaning": { "en": "I'll call you again later.", "zhHant": "我稍後再打電話給您。" } }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "受付",
+              "ja": "お{電話|でんわ}ありがとうございます。ひかり{商事|しょうじ}でございます。",
+              "en": "Thank you for calling. Hikari Trading.",
+              "zhHant": "感謝您的來電，這裡是光商事。"
+            },
+            {
+              "speaker": "陳",
+              "ja": "わたくし、あおば{電機|でんき}の{陳|ちん}と{申|もう}します。{営業部|えいぎょうぶ}の{田中様|たなかさま}をお{願|ねが}いできますでしょうか。",
+              "en": "My name is Chen, from Aoba Electric. Could I speak to Mr Tanaka in Sales, please?",
+              "zhHant": "我是青葉電機的陳。可以麻煩您請業務部的田中先生聽電話嗎？"
+            },
+            {
+              "speaker": "受付",
+              "ja": "{申|もう}し{訳|わけ}ございません。{田中|たなか}はただいま{別|べつ}の{電話|でんわ}に{出|で}ております。",
+              "en": "I'm very sorry. Tanaka is on another line at the moment.",
+              "zhHant": "非常抱歉，田中現在正在接聽另一通電話。"
+            },
+            {
+              "speaker": "陳",
+              "ja": "では、{明日|あす}の{打|う}ち{合|あ}わせを{三時|さんじ}に{変更|へんこう}していただけないかと、お{伝|つた}えいただけますか。",
+              "en": "In that case, could you ask him whether tomorrow's meeting could be moved to three o'clock?",
+              "zhHant": "那麼，可以麻煩您轉告他，明天的會議能否改到三點嗎？"
+            },
+            {
+              "speaker": "受付",
+              "ja": "かしこまりました。{明日|あす}の{打|う}ち{合|あ}わせを{三時|さんじ}に、ということですね。{確|たし}かに{申|もう}し{伝|つた}えます。",
+              "en": "Certainly. Tomorrow's meeting at three o'clock, then. I'll be sure to pass that on.",
+              "zhHant": "好的。是明天的會議改到三點，對吧？我一定會轉達。"
+            },
+            {
+              "speaker": "陳",
+              "ja": "よろしくお{願|ねが}いいたします。{失礼|しつれい}いたします。",
+              "en": "Thank you very much. Goodbye.",
+              "zhHant": "麻煩您了。再見。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-keigo-13",
+          "ask": { "en": "You are e-mailing a quotation to a client. Which line fits?", "zhHant": "你要用電子郵件寄估價單給客戶。哪一句合適？" },
+          "options": [
+            "{見積書|みつもりしょ}をお{送|おく}りしますので、ご{査収|さしゅう}ください。",
+            "{見積書|みつもりしょ}を{送|おく}るから、{見|み}ておいてね。",
+            "{見積書|みつもりしょ}を{拝見|はいけん}しますので、ご{査収|さしゅう}ください。",
+            "{見積書|みつもりしょ}をお{送|おく}りになりますので、ご{査収|さしゅう}ください。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "お{送|おく}りする is the humble \"send\" for your own action, and ご{査収|さしゅう}ください asks the client to check what you sent. The second line is casual, {拝見|はいけん}する means that you will look at it, and お{送|おく}りになる raises your own action.",
+            "zhHant": "「お{送|おく}りする」是用於自己動作的謙讓語『寄送』，「ご{査収|さしゅう}ください」請客戶查收寄去的東西。第二句是口語；「{拝見|はいけん}する」變成你要看估價單；「お{送|おく}りになる」則是抬高自己的動作。"
+          }
+        },
+        {
+          "id": "n2-q-keigo-14",
+          "ask": { "en": "A caller asks you to give a message to your colleague Tanaka. What do you say at the end?", "zhHant": "來電者請你轉告同事田中一件事。最後你該怎麼說？" },
+          "options": [
+            "{確|たし}かに{申|もう}し{伝|つた}えます。",
+            "{確|たし}かにお{伝|つた}えになります。",
+            "{確|たし}かに{田中様|たなかさま}にお{伝|つた}えします。",
+            "{確|たし}かに{伝|つた}えておくね。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{申|もう}し{伝|つた}える is the humble \"pass on\", used when you relay a message to someone on your own side. お{伝|つた}えになる is respectful, so it cannot describe your own action. {田中様|たなかさま} raises your own colleague in front of an outsider, and the last line is casual.",
+            "zhHant": "「{申|もう}し{伝|つた}える」是『轉達』的謙讓語，用於把話轉告給自己這一方的人。「お{伝|つた}えになる」是尊敬語，不能描述自己的動作。「{田中様|たなかさま}」在外人面前抬高了自己的同事；最後一句則是口語。"
+          }
+        }
+      ]
+    }
+  ]
+}

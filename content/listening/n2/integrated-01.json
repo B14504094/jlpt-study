@@ -1,0 +1,366 @@
+[
+  {
+    "id": "n2-ls-035",
+    "format": "integrated",
+    "title": {
+      "en": "Choosing a summer trip",
+      "zhHant": "選擇暑假旅行"
+    },
+    "setup": "{父親|ちちおや}と{母親|ははおや}と{娘|むすめ}が、パンフレットを{見|み}ながら{夏休|なつやす}みの{旅行|りょこう}について{話|はな}しています。",
+    "question": "{家族|かぞく}はどのプランを{選|えら}びますか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "ねえ、{夏休|なつやす}みの{旅行|りょこう}、そろそろ{決|き}めない？パンフレットをもらってきたの。{四|よっ}つのプランから{選|えら}べるみたいよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "どれどれ。お、この{山|やま}の{温泉|おんせん}{旅館|りょかん}、いいじゃないか。{一泊|いっぱく}だけど、{料理|りょうり}がおいしそうだし、{値段|ねだん}も{手頃|てごろ}だ。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "えー、{温泉|おんせん}？{去年|きょねん}も{山|やま}だったじゃない。{今年|ことし}は{絶対|ぜったい}{海|うみ}がいい。{海|うみ}で{泳|およ}ぎたいの。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうねえ。わたしも{温泉|おんせん}は{好|す}きだけど、{去年|きょねん}は{山|やま}にしたし、{今年|ことし}はこの{子|こ}に{合|あ}わせてあげましょうか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "まあ、そうだな。じゃあ、{海|うみ}だと……この{海辺|うみべ}のキャンプ{場|じょう}はどうだ？{安|やす}いし、バーベキューもできるぞ。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "キャンプ、{楽|たの}しそう！テントで{寝|ね}てみたい。"
+      },
+      {
+        "speaker": "F",
+        "ja": "うーん、キャンプねえ。{結局|けっきょく}、ご{飯|はん}の{支度|したく}も{片付|かたづ}けも、わたしがやることになるでしょう？せっかくの{休|やす}みなんだから、{家事|かじ}はしたくないわ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "たしかに、いつもそうなるからなあ。じゃあ、キャンプはやめておこう。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "じゃあ、この{島|しま}のプランは？ダイビングの{体験|たいけん}ができるんだって。{海|うみ}もすごくきれい！"
+      },
+      {
+        "speaker": "M",
+        "ja": "どれ……{三泊四日|さんぱくよっか}か。{島|しま}までフェリーで{半日|はんにち}かかるから、どうしても{三泊|さんぱく}になるんだな。{悪|わる}いけど、{今年|ことし}は{仕事|しごと}が{忙|いそが}しくて、{二泊|にはく}が{限界|げんかい}なんだ。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "そっかあ……。じゃあ、{残|のこ}りはこの{海|うみ}の{見|み}えるホテル？"
+      },
+      {
+        "speaker": "F",
+        "ja": "{二泊三日|にはくみっか}で、{朝|あさ}と{夜|よる}のご{飯|はん}もついてるのね。{目|め}の{前|まえ}がすぐ{海|うみ}だから、{泳|およ}ぎにも{行|い}けるし。でも、ちょっと{高|たか}いわね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ああ、お{盆|ぼん}の{時期|じき}は{特|とく}に{高|たか}いな。でも、ほら、ここに「{八月|はちがつ}の{最後|さいご}の{週|しゅう}は{二割引|にわりびき}」って{書|か}いてあるぞ。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{最後|さいご}の{週|しゅう}なら、{部活|ぶかつ}の{合宿|がっしゅく}も{終|お}わってるから{大丈夫|だいじょうぶ}だよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それなら、{思|おも}ったほど{高|たか}くならないわね。{家事|かじ}もしなくていいし。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よし、じゃあ{決|き}まりだな。{明日|あした}、{旅行|りょこう}{会社|がいしゃ}に{電話|でんわ}して{予約|よやく}しておくよ。"
+      }
+    ],
+    "options": [
+      "{山|やま}の{温泉|おんせん}{旅館|りょかん}に{泊|と}まるプラン",
+      "{海辺|うみべ}でキャンプをするプラン",
+      "{島|しま}でダイビングを{体験|たいけん}するプラン",
+      "{海|うみ}の{見|み}えるホテルに{泊|と}まるプラン"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "A father, a mother and their daughter are talking about their summer vacation trip while looking at a brochure.\nWhich plan will the family choose?\nMother: Hey, shall we decide on our summer trip soon? I picked up a brochure. It looks like we can choose from four plans.\nFather: Let's see. Oh, this hot spring inn in the mountains looks nice. It's only one night, but the food looks good and the price is reasonable.\nDaughter: Ugh, a hot spring? We went to the mountains last year too. This year it has to be the sea. I want to swim in the sea.\nMother: Hmm. I like hot springs too, but we did the mountains last year, so shall we go along with her this year?\nFather: Well, I suppose so. So for the sea... how about this campsite by the sea? It's cheap, and we can have a barbecue.\nDaughter: Camping sounds fun! I want to try sleeping in a tent.\nMother: Hmm, camping... In the end I'd be the one making the meals and cleaning up, wouldn't I? It's my vacation too, so I don't want to do housework.\nFather: True, that's how it always ends up. All right, let's skip camping.\nDaughter: Then what about this island plan? You can try diving. And the sea is really beautiful!\nFather: Let's see... four days and three nights, huh. It takes half a day by ferry to get to the island, so it has to be three nights. Sorry, but work is busy this year, and two nights is the most I can manage.\nDaughter: Oh... So that leaves this hotel with a view of the sea?\nMother: Three days and two nights, with breakfast and dinner included. The sea is right in front of it, so we can go swimming too. But it's a bit expensive.\nFather: Yes, it's especially expensive around Obon. But look, it says here, '20% off in the last week of August.'\nDaughter: If it's the last week, my club's training camp will be over, so that's fine.\nMother: Then it won't cost as much as I thought. And I won't have to do any housework.\nFather: Right, it's settled then. I'll call the travel agency tomorrow and book it.",
+      "zhHant": "父親、母親和女兒一邊看著旅遊簡介，一邊討論暑假的旅行。\n這家人會選哪一個方案？\n母：欸，暑假的旅行差不多該決定了吧？我拿了簡介回來，好像可以從四個方案裡選。\n父：我看看。喔，這個山上的溫泉旅館不錯嘛。雖然只住一晚，但料理看起來很好吃，價錢也很實惠。\n女兒：咦～溫泉？去年也是去山上啊。今年一定要去海邊。我想在海裡游泳。\n母：說得也是。我雖然也喜歡溫泉，不過去年選了山上，今年就配合這孩子吧。\n父：嗯，也對。那海邊的話……這個海邊的露營區怎麼樣？很便宜，還可以烤肉喔。\n女兒：露營，好像很好玩！我想睡睡看帳篷。\n母：嗯……露營啊。到頭來，煮飯和收拾還不都是我在做？難得放假，我不想做家事。\n父：的確，每次都會變成那樣。好吧，露營就算了。\n女兒：那這個島上的方案呢？聽說可以體驗潛水喔。海也超漂亮的！\n父：我看看……四天三夜啊。到島上搭渡輪要花半天，所以一定得住三晚。不好意思，今年工作很忙，最多只能住兩晚。\n女兒：這樣啊……那剩下的就是這個看得到海的飯店囉？\n母：三天兩夜，附早餐和晚餐呢。飯店前面就是海，也可以去游泳。不過有點貴。\n父：是啊，盂蘭盆節期間特別貴。不過你看，這裡寫著『八月最後一週打八折』。\n女兒：最後一週的話，社團的集訓也結束了，沒問題喔。\n母：那就不會像我想的那麼貴了。而且也不用做家事。\n父：好，那就這麼決定了。我明天打電話給旅行社預約。"
+    },
+    "explain": {
+      "en": "Each person rules out one plan. The daughter wants to swim in the sea, so the mountain hot spring inn is out. The mother does not want to cook and clean on holiday, so the campsite is out. The father says {二泊|にはく}が{限界|げんかい} (two nights is the limit), so the three-night island trip is out. The seaside hotel is only expensive around Obon; in the last week of August it is 20% off, and by then the daughter's training camp is over.",
+      "zhHant": "每個人各刪掉了一個方案。女兒想在海裡游泳，所以山上的溫泉旅館不行；母親放假時不想煮飯、收拾，所以露營不行；父親說「{二泊|にはく}が{限界|げんかい}」（最多只能住兩晚），所以要住三晚的島上方案也不行。看得到海的飯店只有盂蘭盆節期間比較貴，八月最後一週打八折，而且那時女兒的集訓也已經結束了。"
+    }
+  },
+  {
+    "id": "n2-ls-036",
+    "format": "integrated",
+    "title": {
+      "en": "Hiring a part-timer",
+      "zhHant": "錄用打工人員"
+    },
+    "setup": "カフェで、{店長|てんちょう}と{二人|ふたり}の{店員|てんいん}が、アルバイトに{応募|おうぼ}してきた{人|ひと}について{話|はな}しています。",
+    "question": "{三人|さんにん}は、だれを{採用|さいよう}することにしましたか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "アルバイトの{募集|ぼしゅう}に{四人|よにん}{応募|おうぼ}があったんだけど、{二人|ふたり}の{意見|いけん}も{聞|き}きたくてね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{田中|たなか}さんはどうですか。ほかのカフェで{三年|さんねん}{働|はたら}いていたそうなので、すぐに{仕事|しごと}ができると{思|おも}います。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{経験|けいけん}は{十分|じゅうぶん}なんだけどね。ただ、{平日|へいじつ}の{午前中|ごぜんちゅう}しか{働|はたら}けないそうなんだ。うちは{土日|どにち}が{一番|いちばん}{忙|いそが}しいから、{土日|どにち}に{入|はい}れる{人|ひと}じゃないと{困|こま}るんだよ。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "じゃあ、{鈴木|すずき}さんはどうですか。{大学生|だいがくせい}で、{土日|どにち}も{大丈夫|だいじょうぶ}だそうです。{英語|えいご}も{話|はな}せるそうですよ。{最近|さいきん}、{外国|がいこく}からのお{客|きゃく}さん、{増|ふ}えてますし。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{英語|えいご}ができるのは{魅力|みりょく}ね。でも、{面接|めんせつ}のとき、{来年|らいねん}の{春|はる}から{一年間|いちねんかん}{留学|りゅうがく}するって{言|い}ってなかった？"
+      },
+      {
+        "speaker": "M",
+        "ja": "ああ、そうだった。{仕事|しごと}をひととおり{覚|おぼ}えてもらうのに{三か月|さんかげつ}はかかるから、{半年|はんとし}でやめられてしまうのはちょっとなあ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "できれば、{長|なが}く{続|つづ}けてくれる{人|ひと}がいいですよね。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "それなら、{高橋|たかはし}さんは？{近所|きんじょ}に{住|す}んでいて、{何年|なんねん}でも{続|つづ}けたいって{言|い}ってましたよね。{土日|どにち}も{入|はい}れるそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{高橋|たかはし}さんか。{熱心|ねっしん}だったね。ただ、{土日|どにち}は{夕方|ゆうがた}からしか{来|こ}られないって{言|い}ってなかったか？"
+      },
+      {
+        "speaker": "M2",
+        "ja": "あ、そうでした。{午前中|ごぜんちゅう}は{別|べつ}の{仕事|しごと}をしているそうです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "うちの{場合|ばあい}、{土日|どにち}は{朝|あさ}から{昼過|ひるす}ぎまでが{一番|いちばん}{混|こ}むんですよね。{夕方|ゆうがた}からだと、ちょっと……。"
+      },
+      {
+        "speaker": "M",
+        "ja": "そうなんだよ。{人|ひと}が{一番|いちばん}{足|た}りないのは、{土日|どにち}の{午前中|ごぜんちゅう}なんだ。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "じゃあ、{林|はやし}さんですね。カフェで{働|はたら}いたことはないそうですけど。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{経験|けいけん}がなくても、{仕事|しごと}はわたしが{教|おし}えますから{大丈夫|だいじょうぶ}です。スーパーでレジを{担当|たんとう}していたなら、お{客|きゃく}さんの{相手|あいて}にも{慣|な}れているでしょうし。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{林|はやし}さんは{土日|どにち}の{朝|あさ}から{入|はい}れるし、{長|なが}く{働|はたら}きたいとも{言|い}っていたね。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "それに、{林|はやし}さんも{少|すこ}しなら{英語|えいご}ができるって{言|い}ってましたよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よし、じゃあ{林|はやし}さんにお{願|ねが}いしよう。{今日中|きょうじゅう}に{連絡|れんらく}しておくよ。"
+      }
+    ],
+    "options": [
+      "{田中|たなか}さん",
+      "{林|はやし}さん",
+      "{鈴木|すずき}さん",
+      "{高橋|たかはし}さん"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a café, the manager and two staff members are talking about the people who applied for a part-time job.\nWho did the three decide to hire?\nManager: Four people applied for the part-time job, and I wanted to hear what you two think.\nWoman: How about Tanaka-san? Tanaka-san worked at another café for three years, so I think they could start working right away.\nManager: The experience is more than enough. But apparently Tanaka-san can only work on weekday mornings. We're busiest on weekends, so we need someone who can work on Saturdays and Sundays.\nMan: Then how about Suzuki-san? A university student, and weekends are fine too, apparently. Suzuki-san can speak English, too. We've been getting more customers from abroad lately.\nWoman: Being able to speak English is a real plus. But at the interview, didn't Suzuki-san say they're going to study abroad for a year from next spring?\nManager: Ah, that's right. It takes at least three months to learn the job properly, so having someone quit after half a year is a bit of a problem.\nWoman: If possible, we want someone who'll stay with us for a long time.\nMan: In that case, what about Takahashi-san? Takahashi-san lives nearby and said they'd like to keep working here for years. They can work weekends too, apparently.\nManager: Takahashi-san, huh. Very keen. But didn't Takahashi-san say they can only come from the evening on weekends?\nMan: Oh, that's right. Takahashi-san has another job in the mornings.\nWoman: In our case, weekends are most crowded from the morning until early afternoon. If they can only come from the evening, that's a bit...\nManager: Exactly. We're most short-handed on weekend mornings.\nMan: Then it's Hayashi-san. Though apparently Hayashi-san has never worked at a café.\nWoman: Even without experience, it's fine, because I'll teach them the job. If Hayashi-san worked the register at a supermarket, they're probably used to dealing with customers, too.\nManager: Hayashi-san can work from the morning on weekends, and also said they want to work here for a long time.\nMan: And Hayashi-san said they can speak a little English, too.\nManager: All right, let's ask Hayashi-san then. I'll get in touch today.",
+      "zhHant": "咖啡店裡，店長和兩名店員正在討論應徵打工的人。\n三個人決定錄用誰？\n店長：打工的徵人有四個人來應徵，我想聽聽你們兩個的意見。\n女店員：田中怎麼樣？聽說在別的咖啡店做了三年，我想馬上就能上手。\n店長：經驗是很夠啦。不過聽說只能在平日上午上班。我們店週末最忙，不是週末能排班的人就傷腦筋了。\n男店員：那鈴木呢？是大學生，聽說週末也沒問題，而且會說英文喔。最近外國客人也變多了。\n女店員：會英文是一大優點呢。不過，面試的時候，不是說明年春天開始要去留學一年嗎？\n店長：啊，對喔。要把工作大致學會至少要三個月，做半年就離職的話，有點傷腦筋啊。\n女店員：可以的話，還是找能做得久的人比較好吧。\n男店員：那高橋呢？住在附近，說想一直做下去，做幾年都可以。聽說週末也能排班。\n店長：高橋啊，很有熱忱呢。不過，不是說週末只能從傍晚開始來嗎？\n男店員：啊，對耶。聽說上午在做別的工作。\n女店員：我們店週末從早上到過中午最擠。從傍晚才來的話，就有點……\n店長：就是啊。最缺人手的就是週末上午。\n男店員：那就是林了。不過聽說沒在咖啡店工作過。\n女店員：沒經驗也沒關係，工作我會教。在超市做過收銀的話，應該也很習慣應對客人了。\n店長：林週末早上就能來，也說想長期做下去。\n男店員：而且林也說過會一點英文喔。\n店長：好，那就請林來吧。我今天之內會跟對方聯絡。"
+    },
+    "explain": {
+      "en": "Each of the other applicants fails one condition. The manager needs someone on weekends, so Tanaka-san, who can only work weekday mornings, is out. The woman wants someone who will stay a long time, so Suzuki-san, who is leaving to study abroad next spring, is out. Takahashi-san can work weekends but only from the evening ({夕方|ゆうがた}からしか), while the shop is most short-handed on weekend mornings. Hayashi-san has no café experience, but the woman will teach the job, and Hayashi-san can work weekend mornings and wants to stay long.",
+      "zhHant": "其他應徵者都各有一個條件不符合。店長需要週末能上班的人，所以只能平日上午上班的田中不行；女店員希望找能做得久的人，所以明年春天要去留學的鈴木不行；高橋週末雖然能來，但「{夕方|ゆうがた}からしか」（只能從傍晚開始），而店裡最缺人的是週末上午。林雖然沒有咖啡店的經驗，但女店員會教，而且林週末早上能來，也想長期做下去。"
+    }
+  },
+  {
+    "id": "n2-ls-037",
+    "format": "integrated",
+    "title": {
+      "en": "A venue for the year-end party",
+      "zhHant": "尾牙的場地"
+    },
+    "setup": "{会社|かいしゃ}で、{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{忘年会|ぼうねんかい}の{会場|かいじょう}について{話|はな}しています。",
+    "question": "{二人|ふたり}はどこを{予約|よやく}しますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{忘年会|ぼうねんかい}の{会場|かいじょう}、そろそろ{決|き}めないとね。{候補|こうほ}を{四|よっ}つに{絞|しぼ}ってくれたんだって？"
+      },
+      {
+        "speaker": "F",
+        "ja": "はい。{参加|さんか}する{人|ひと}は{六十人|ろくじゅうにん}ぐらいになりそうです。まず、{駅前|えきまえ}のホテルです。{料理|りょうり}もおいしいし、{広|ひろ}さも{十分|じゅうぶん}なんですが、{一人|ひとり}{八千円|はっせんえん}かかるんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{八千円|はっせんえん}か。{会社|かいしゃ}から{出|で}るのは{一人|ひとり}{五千円|ごせんえん}までだから、{残|のこ}りはみんなに{払|はら}ってもらうことになるね。それはできれば{避|さ}けたいなあ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうですよね。{次|つぎ}はイタリア{料理|りょうり}のお{店|みせ}です。{一人|ひとり}{四千円|よんせんえん}で{評判|ひょうばん}もいいんですけど、{席|せき}が{四十|よんじゅう}しかなくて。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{四十|よんじゅう}じゃ、{全員|ぜんいん}は{座|すわ}れないな。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ええ。{立|た}ったままのパーティーにすれば{六十人|ろくじゅうにん}{入|はい}れるとは{言|い}われたんですが、{年配|ねんぱい}の{社員|しゃいん}も{多|おお}いので……。"
+      },
+      {
+        "speaker": "M",
+        "ja": "うん、{二時間|にじかん}も{立|た}ったままはつらいよね。ほかは？"
+      },
+      {
+        "speaker": "F",
+        "ja": "{三|みっ}つ{目|め}は、{船|ふね}の{上|うえ}でパーティーができるプランです。{川|かわ}から{夜|よる}の{町|まち}の{景色|けしき}が{楽|たの}しめて、{一人|ひとり}{五千円|ごせんえん}です。{若|わか}い{人|ひと}たちには{喜|よろこ}ばれそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "おもしろそうだね。{値段|ねだん}もちょうどいいし。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ただ、{船|ふね}が{出|で}るのが{港|みなと}からで、{駅|えき}から{歩|ある}くと{二十分|にじゅっぷん}{以上|いじょう}かかるんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "うーん。{今年|ことし}は{大阪|おおさか}{支社|ししゃ}の{人|ひと}たちも{新幹線|しんかんせん}で{来|く}るからなあ。{終|お}わったらすぐ{駅|えき}に{向|む}かわないといけないし、{船|ふね}だと{途中|とちゅう}で{帰|かえ}ることもできないよね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうですね。それで、{最後|さいご}が、{駅|えき}の{隣|となり}のビルにある{和食|わしょく}のお{店|みせ}です。{大|おお}きな{部屋|へや}があって、{七十人|ななじゅうにん}まで{入|はい}れます。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{値段|ねだん}は？"
+      },
+      {
+        "speaker": "F",
+        "ja": "{一人|ひとり}{五千五百円|ごせんごひゃくえん}なんです。ただ、{飲|の}み{物|もの}の{種類|しゅるい}を{減|へ}らせば、{五千円|ごせんえん}にしてもらえるそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それなら{予算|よさん}どおりだね。{駅|えき}からも{近|ちか}いし、{支社|ししゃ}の{人|ひと}たちも{安心|あんしん}だ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{料理|りょうり}は、ホテルほどではないかもしれませんが……。"
+      },
+      {
+        "speaker": "M",
+        "ja": "いや、{十分|じゅうぶん}だよ。じゃあ、そこで{予約|よやく}を{進|すす}めてくれる？"
+      }
+    ],
+    "options": [
+      "{駅|えき}の{隣|となり}のビルにある{和食|わしょく}の{店|みせ}",
+      "{駅前|えきまえ}のホテル",
+      "イタリア{料理|りょうり}の{店|みせ}",
+      "{船|ふね}の{上|うえ}でパーティーができるプラン"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "At a company, a man and a woman are talking about the venue for the year-end party.\nWhich place will they book?\nMan: We need to decide on the venue for the year-end party soon. I hear you narrowed the candidates down to four?\nWoman: Yes. It looks like about sixty people will come. First, there's the hotel in front of the station. The food is good and there's plenty of space, but it costs 8,000 yen per person.\nMan: 8,000 yen, huh. The company only pays up to 5,000 yen per person, so everyone would have to pay the rest themselves. I'd like to avoid that if possible.\nWoman: That's true. Next is an Italian restaurant. It's 4,000 yen per person and has a good reputation, but it only has forty seats.\nMan: With forty, not everyone can sit down.\nWoman: Right. They told us sixty people could fit if we made it a standing party, but many of our staff are older...\nMan: Yes, standing for two whole hours would be hard. What else?\nWoman: The third one is a plan where we can have the party on a boat. You can enjoy the night view of the city from the river, and it's 5,000 yen per person. The younger people would probably love it.\nMan: Sounds interesting. And the price is just right.\nWoman: The thing is, the boat leaves from the port, and it's more than twenty minutes' walk from the station.\nMan: Hmm. This year the people from the Osaka branch are coming by Shinkansen too. They'll have to head straight to the station when it's over, and on a boat they can't leave partway through, can they?\nWoman: That's right. And the last one is a Japanese restaurant in the building next to the station. It has a large room that holds up to seventy people.\nMan: What about the price?\nWoman: It's 5,500 yen per person. But they say they can make it 5,000 yen if we cut down the kinds of drinks.\nMan: Then it fits the budget. It's close to the station, too, so the branch people won't have to worry.\nWoman: The food might not be as good as the hotel's, though...\nMan: No, it's plenty. So could you go ahead and book it?",
+      "zhHant": "公司裡，男人和女人正在討論尾牙的場地。\n兩個人要預約哪裡？\n男：尾牙的場地差不多該決定了。聽說妳把候選地點縮小到四個了？\n女：是的。參加的人大概會有六十個左右。首先是車站前的飯店。料理好吃，空間也夠大，不過每個人要八千日圓。\n男：八千日圓啊。公司每人最多只出五千日圓，剩下的就得請大家自己付了。可以的話，我想避免這樣。\n女：說得也是。再來是一家義大利餐廳。每人四千日圓，評價也不錯，但只有四十個座位。\n男：四十個的話，沒辦法讓所有人都坐下。\n女：對。店家說如果改成站著的派對，可以容納六十個人，不過年紀比較大的同事也很多……\n男：嗯，站兩個小時太累了。還有呢？\n女：第三個是可以在船上辦派對的方案。可以從河上欣賞城市的夜景，每人五千日圓。年輕人應該會很喜歡。\n男：好像很有意思。價錢也剛剛好。\n女：不過，船是從港口出發，從車站走過去要二十分鐘以上。\n男：嗯……今年大阪分公司的人也會搭新幹線過來。結束後得馬上趕去車站，而且在船上也沒辦法中途離開吧。\n女：是啊。然後最後一個，是車站隔壁大樓裡的日本料理店。有大房間，最多可以容納七十個人。\n男：價錢呢？\n女：每人五千五百日圓。不過聽說只要減少飲料的種類，就能算我們五千日圓。\n男：那就符合預算了。離車站也近，分公司的人也能放心。\n女：料理可能比不上飯店就是了……\n男：不會，這樣就夠了。那妳可以幫忙進行預約嗎？"
+    },
+    "explain": {
+      "en": "Every place but the last fails a condition. The hotel costs 8,000 yen, over the company's limit of 5,000 yen. The Italian restaurant has only forty seats for sixty people, and standing for two hours is too hard for older staff. The boat costs 5,000 yen, but it is over twenty minutes from the station, and the Osaka branch staff must catch the Shinkansen and cannot leave a boat early. The Japanese restaurant next to the station holds seventy and comes down to 5,000 yen with fewer kinds of drinks ({飲|の}み{物|もの}の{種類|しゅるい}を{減|へ}らせば).",
+      "zhHant": "除了最後一個，每個場地都有條件不符合。飯店每人八千日圓，超過公司的五千日圓上限；義大利餐廳只有四十個座位，但有六十個人，站兩個小時對年長的同事又太累；船上派對雖然是五千日圓，但離車站要走二十分鐘以上，大阪分公司的人要趕新幹線，在船上也不能中途離開。車站隔壁的日本料理店能容納七十人，而且「{飲|の}み{物|もの}の{種類|しゅるい}を{減|へ}らせば」（減少飲料種類）就是五千日圓。"
+    }
+  },
+  {
+    "id": "n2-ls-038",
+    "format": "integrated",
+    "title": {
+      "en": "Choosing a course together",
+      "zhHant": "一起選課程"
+    },
+    "setup": "カルチャーセンターの{受付|うけつけ}で、{係|かかり}の{人|ひと}が{新|あたら}しいコースについて{説明|せつめい}しています。それを{聞|き}いて、{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{二人|ふたり}はどのコースに{申|もう}し{込|こ}みますか。",
+    "script": [
+      {
+        "speaker": "F2",
+        "ja": "こちらのセンターでは、{来月|らいげつ}から{新|あたら}しく{四|よっ}つのコースが{始|はじ}まります。まず、{料理|りょうり}のコースは{毎週|まいしゅう}{火曜日|かようび}の{夜|よる}{七時|しちじ}からで、{作|つく}った{料理|りょうり}はその{場|ば}で{召|め}し{上|あ}がっていただけます。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{写真|しゃしん}のコースは{土曜日|どようび}の{午前中|ごぜんちゅう}です。{公園|こうえん}や{町|まち}を{歩|ある}きながら、きれいに{撮|と}るコツを{学|まな}びます。カメラは、こちらでお{貸|か}しすることもできます。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{英会話|えいかいわ}のコースは{水曜日|すいようび}の{夜|よる}で、{旅行|りょこう}で{使|つか}える{表現|ひょうげん}を{中心|ちゅうしん}に{練習|れんしゅう}します。それから、ヨガのコースは{日曜日|にちようび}の{朝|あさ}{九時|くじ}からです。{初|はじ}めての{人|ひと}でも{安心|あんしん}して{参加|さんか}できますよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "どれにする？{僕|ぼく}は{料理|りょうり}がいいなあ。{一人暮|ひとりぐ}らしだから、ちゃんと{自分|じぶん}で{作|つく}れるようになりたいんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{料理|りょうり}かあ。でも、わたし、{平日|へいじつ}の{夜|よる}はほとんど{残業|ざんぎょう}なのよ。{七時|しちじ}に{間|ま}に{合|あ}う{日|ひ}なんて、{月|つき}に{一回|いっかい}あるかないかだもん。"
+      },
+      {
+        "speaker": "M",
+        "ja": "そっか。じゃあ、{英会話|えいかいわ}も{夜|よる}だから{無理|むり}だね。{来年|らいねん}、{海外|かいがい}{旅行|りょこう}に{行|い}くとき{役|やく}に{立|た}ちそうだったんだけど。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ごめんね。{週末|しゅうまつ}なら{大丈夫|だいじょうぶ}なんだけど。ヨガはどう？{最近|さいきん}{運動|うんどう}{不足|ぶそく}だし、{朝|あさ}から{体|からだ}を{動|うご}かしたら{気持|きも}ちよさそう。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ヨガは{興味|きょうみ}あるけど、{日曜|にちよう}の{朝|あさ}は、サッカーチームの{練習|れんしゅう}があるんだよなあ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "あ、そうだった。{毎週|まいしゅう}だっけ？"
+      },
+      {
+        "speaker": "M",
+        "ja": "うん。{僕|ぼく}、キャプテンだから、{休|やす}むわけにはいかないんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "じゃあ、{残|のこ}るのは{写真|しゃしん}ね。でも、カメラ{持|も}ってないって{言|い}ってなかった？"
+      },
+      {
+        "speaker": "M",
+        "ja": "うん。でも、さっき{貸|か}してもらえるって{言|い}ってたよね。それに、{写真|しゃしん}がうまく{撮|と}れるようになったら、{旅行|りょこう}のときにも{楽|たの}しいし。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{土曜|どよう}の{午前中|ごぜんちゅう}なら、わたしも{行|い}けるわ。{外|そと}を{歩|ある}くから、{運動|うんどう}にもなりそうだし。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よし、じゃあ{決|き}まりだね。{申込書|もうしこみしょ}をもらおう。"
+      }
+    ],
+    "options": [
+      "{料理|りょうり}のコース",
+      "{英会話|えいかいわ}のコース",
+      "{写真|しゃしん}のコース",
+      "ヨガのコース"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "At the reception desk of a culture center, a staff member is explaining the new courses. After hearing it, a man and a woman are talking.\nWhich course will the two sign up for?\nStaff: Starting next month, four new courses will begin here at our center. First, the cooking course is every Tuesday from 7 p.m., and you can eat the dishes you make right there.\nStaff: The photography course is on Saturday mornings. You'll learn tips for taking good pictures while walking around parks and the town. We can also lend you a camera.\nStaff: The English conversation course is on Wednesday evenings, and you'll mainly practice expressions you can use when traveling. And the yoga course is on Sunday mornings from 9 o'clock. Even beginners can join without worry.\nMan: Which one shall we do? I'd like cooking. I live alone, so I want to be able to cook properly for myself.\nWoman: Cooking, huh. But I work overtime almost every weekday evening. There's maybe one day a month when I could make it by seven.\nMan: I see. Then English conversation is out too, since it's in the evening. It looked like it would be useful when I go abroad next year, though.\nWoman: Sorry. Weekends are fine for me, though. How about yoga? I haven't been getting enough exercise lately, and moving my body in the morning sounds nice.\nMan: I'm interested in yoga, but on Sunday mornings I have practice with my soccer team.\nWoman: Oh, right. Is that every week?\nMan: Yeah. I'm the captain, so I can't really skip it.\nWoman: Then that leaves photography. But didn't you say you don't have a camera?\nMan: Right. But she just said they can lend us one, didn't she? Besides, if I learn to take good photos, trips will be more fun too.\nWoman: Saturday mornings work for me too. And since we'll be walking outside, it'll be some exercise as well.\nMan: Great, it's settled then. Let's get the application forms.",
+      "zhHant": "在文化中心的櫃檯，工作人員正在說明新的課程。聽完之後，男人和女人正在說話。\n兩個人要報名哪一個課程？\n工作人員：本中心從下個月起，將新開四個課程。首先，烹飪課是每週二晚上七點開始，做好的料理可以當場享用。\n工作人員：攝影課在星期六上午。會一邊在公園和街上散步，一邊學習拍出好照片的訣竅。相機也可以由我們出借。\n工作人員：英語會話課在星期三晚上，主要練習旅行時用得到的說法。還有，瑜伽課是星期日早上九點開始。第一次參加的人也可以放心參加喔。\n男：要選哪個？我想上烹飪課耶。我一個人住，想學會好好自己做飯。\n女：烹飪啊。可是，我平日晚上幾乎都在加班。能趕得上七點的日子，一個月也不知道有沒有一天。\n男：這樣啊。那英語會話也是晚上，也不行了。本來覺得明年出國旅行的時候應該會派上用場的。\n女：抱歉喔。週末的話就沒問題。瑜伽怎麼樣？最近運動不足，早上活動一下身體好像很舒服。\n男：瑜伽我是有興趣啦，可是星期日早上有足球隊的練習。\n女：啊，對喔。每個禮拜都有嗎？\n男：嗯。我是隊長，總不能缺席。\n女：那剩下的就是攝影了。可是你不是說過你沒有相機嗎？\n男：對。不過剛才她說可以借我們吧？而且如果能拍出好照片，旅行的時候也會更好玩。\n女：星期六上午的話，我也可以去。因為要在外面走，好像也能當作運動。\n男：好，那就這麼決定了。我們去拿報名表吧。"
+    },
+    "explain": {
+      "en": "The woman works overtime on almost every weekday evening, so cooking (Tuesday at seven) and English conversation (Wednesday evening) are out. The man has soccer practice every Sunday morning and, as captain, cannot miss it ({休|やす}むわけにはいかない), so yoga is out. That leaves photography on Saturday mornings: the center lends cameras, so his not having one is no problem, and it suits both his interest in travel and her wish for exercise.",
+      "zhHant": "女人平日晚上幾乎都在加班，所以烹飪課（星期二晚上七點）和英語會話課（星期三晚上）都不行；男人每個星期日早上有足球隊的練習，身為隊長「{休|やす}むわけにはいかない」（總不能缺席），所以瑜伽也不行。剩下的是星期六上午的攝影課：中心可以出借相機，所以他沒有相機也沒關係，而且也符合他對旅行的興趣和她想運動的希望。"
+    }
+  }
+]

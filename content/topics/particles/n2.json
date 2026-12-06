@@ -1,0 +1,585 @@
+{
+  "topic": "particles",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "formal-notice-particles",
+      "title": { "en": "Particles in notices: より, にて, をもって, まで", "zhHant": "公告裡的助詞：「より」「にて」「をもって」「まで」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Notices, formal e-mails, announcements and speeches swap several everyday particles for stiffer ones. The meaning stays the same; only the tone changes. N2 reading passages about events, shops and offices are full of them, so you need to recognise them at a glance. The grammar lessons on において, にて and をもって explain each of those in detail; this section lines them up with the everyday particle they replace.",
+            "zhHant": "公告、正式的電子郵件、廣播和致詞，會把好幾個日常助詞換成比較生硬的說法。意思不變，只有語氣改變。N2 閱讀中有關活動、商店和公司的文章常常出現這些說法，所以必須一眼就認得。「において」「にて」「をもって」在文法課裡各有詳細說明；這一節把它們和所取代的日常助詞放在一起比較。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Everyday", "zhHant": "日常說法" },
+            { "en": "Formal", "zhHant": "正式說法" },
+            { "en": "Job", "zhHant": "功能" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "から",
+              "より",
+              { "en": "a starting time or place; the person something comes from", "zhHant": "時間或地點的起點；東西或話語的來源" },
+              "{説明会|せつめいかい}は{午後|ごご}2{時|じ}より{始|はじ}まります。"
+            ],
+            [
+              "で",
+              "にて",
+              { "en": "where something is held; the medium used (e-mail, a website)", "zhHant": "舉辦的地點；使用的媒介（電子郵件、網站）" },
+              "{結果|けっか}はメールにてお{知|し}らせします。"
+            ],
+            [
+              "で",
+              "において",
+              { "en": "the place, time or field where something happens (written)", "zhHant": "事情發生的地點、時代或領域（書面語）" },
+              "{会議|かいぎ}は{本社|ほんしゃ}において{行|おこな}われた。"
+            ],
+            [
+              "で",
+              "をもって",
+              { "en": "the point where something ends (very formal)", "zhHant": "事情結束的時間點（非常正式）" },
+              "{本日|ほんじつ}をもって{受付|うけつけ}を{終了|しゅうりょう}いたします。"
+            ],
+            [
+              "に",
+              "まで",
+              { "en": "the person or office to contact", "zhHant": "聯絡的對象或窗口" },
+              "お{問|と}い{合|あ}わせは{受付|うけつけ}までお{願|ねが}いします。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "より now has two meanings. In a comparison, as at N5, it means \"than\"; in a notice it means \"from\". Look at what follows: a start, an event or a speaker ({社長|しゃちょう}より{一言|ひとこと}, \"a few words from the president\") points to \"from\", while an adjective such as {高|たか}い or {早|はや}い points to \"than\". Keep から for \"from\" in conversation: {九時|くじ}より{始|はじ}めようか sounds like someone reading out a notice.",
+            "zhHant": "「より」現在有兩個意思。在比較句裡，和 N5 學的一樣表示『比』；在公告裡則表示『從』。看後面接什麼：接開始、活動或說話者（「{社長|しゃちょう}より{一言|ひとこと}」，社長致詞）就是『從』；接「{高|たか}い」「{早|はや}い」這類形容詞就是『比』。平常說話時，『從』還是用「から」：「{九時|くじ}より{始|はじ}めようか」聽起來像在唸公告。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The formal words replace only some uses. にて and において take the place of the で that marks where something is held, not the で of a tool in everyday sentences: write {箸|はし}で{食|た}べる. And において never replaces the に of existence: {大阪|おおさか}に{住|す}んでいる, never {大阪|おおさか}において{住|す}んでいる.",
+            "zhHant": "這些正式說法只取代部分用法。「にて」和「において」取代的是表示舉辦地點的「で」，不是日常句子裡表示工具的「で」：要寫「{箸|はし}で{食|た}べる」。「において」也絕不取代表示存在場所的「に」：要說「{大阪|おおさか}に{住|す}んでいる」，不能說「{大阪|おおさか}において{住|す}んでいる」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{本日|ほんじつ}の{説明会|せつめいかい}は、{午後|ごご}1{時|じ}より{三階|さんがい}の{会議室|かいぎしつ}にて{行|おこな}います。",
+              "en": "Today's information session will be held from 1 p.m. in the meeting room on the third floor.",
+              "zhHant": "今天的說明會將於下午一點起在三樓會議室舉行。"
+            },
+            {
+              "ja": "{参加|さんか}を{希望|きぼう}する{方|かた}は、{今月|こんげつ}15{日|にち}までにメールにてお{申|もう}し{込|こ}みください。",
+              "en": "Anyone who would like to take part, please apply by e-mail by the 15th of this month.",
+              "zhHant": "希望參加的人，請在本月十五日前以電子郵件報名。"
+            },
+            {
+              "ja": "それでは、{社長|しゃちょう}より{新年|しんねん}のご{挨拶|あいさつ}を{申|もう}し{上|あ}げます。",
+              "en": "We will now hear a New Year's greeting from our president.",
+              "zhHant": "接下來由社長向各位致新年問候。"
+            },
+            {
+              "ja": "{当店|とうてん}は、{今月末|こんげつまつ}をもって{閉店|へいてん}いたします。",
+              "en": "This shop will close for good at the end of this month.",
+              "zhHant": "本店將於本月底結束營業。"
+            },
+            {
+              "ja": "ご{不明|ふめい}な{点|てん}は、{総務課|そうむか}の{田中|たなか}までお{問|と}い{合|あ}わせください。",
+              "en": "If anything is unclear, please contact Tanaka in General Affairs.",
+              "zhHant": "如有不清楚的地方，請洽總務課的田中。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-particles-01",
+          "ja": "{会議|かいぎ}は{午前|ごぜん}10{時|じ}（　）{本社|ほんしゃ}{五階|ごかい}にて{行|おこな}います。",
+          "options": ["より", "にて", "における", "を"],
+          "answer": 0,
+          "translation": { "en": "The meeting will be held from 10 a.m. on the fifth floor of the head office.", "zhHant": "會議將於上午十點起在總公司五樓舉行。" },
+          "explain": {
+            "en": "In a notice, より after a time means \"from\", the formal から. にて marks a place or a medium, not a time (and the sentence already has one にて). における must be followed by a noun, and を does not fit after a time here.",
+            "zhHant": "在公告裡，接在時間後面的「より」表示『從』，是「から」的正式說法。「にて」表示地點或媒介，不表示時間（而且句子裡已經有一個「にて」）。「における」後面必須接名詞；「を」也不能接在這裡的時間後面。"
+          }
+        },
+        {
+          "id": "n2-q-particles-02",
+          "ask": { "en": "In which sentence does より mean \"from\", not \"than\"?", "zhHant": "哪一句的「より」是『從』的意思，而不是『比』？" },
+          "options": [
+            "{部長|ぶちょう}より{皆様|みなさま}にご{報告|ほうこく}があります。",
+            "{今年|ことし}は{去年|きょねん}より{雪|ゆき}が{多|おお}いです。",
+            "{思|おも}っていたより{簡単|かんたん}でした。",
+            "バスより{電車|でんしゃ}のほうが{速|はや}いです。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In the first sentence より marks the person the report comes from: \"The department head has an announcement for you all.\" In the other three, より is followed by a comparison (more snow, easier, faster), so it means \"than\".",
+            "zhHant": "第一句的「より」表示報告來自誰：『部長要向各位報告。』其他三句的「より」後面接的是比較（雪比較多、比較簡單、比較快），所以是『比』的意思。"
+          }
+        },
+        {
+          "id": "n2-q-particles-03",
+          "ask": { "en": "Which sentence uses において correctly?", "zhHant": "哪一句的「において」用得正確？" },
+          "options": [
+            "{国際会議|こくさいかいぎ}は{京都|きょうと}において{開|ひら}かれた。",
+            "{兄|あに}は{大阪|おおさか}において{住|す}んでいる。",
+            "ペンにおいて{名前|なまえ}を{書|か}いてください。",
+            "{駅|えき}において{行|い}くバスはどれですか。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "において is a formal で for the place where something is held, so it fits a conference in Kyoto. Where someone lives takes に ({大阪|おおさか}に{住|す}んでいる), a tool takes で (ペンで), and a destination takes に or へ ({駅|えき}へ{行|い}くバス).",
+            "zhHant": "「において」是表示舉辦地點的「で」的正式說法，所以適合用在『在京都舉行國際會議』。住的地方用「に」（「{大阪|おおさか}に{住|す}んでいる」），工具用「で」（「ペンで」），目的地用「に」或「へ」（「{駅|えき}へ{行|い}くバス」）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "particle-before-noun",
+      "title": { "en": "Particles before a noun: への, での, からの, との", "zhHant": "接在名詞前的助詞：「への」「での」「からの」「との」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "When a phrase with a particle describes a noun, add の after the particle: {友達|ともだち}からのメール \"an e-mail from a friend\", {海外|かいがい}での{生活|せいかつ} \"life abroad\", {家族|かぞく}との{時間|じかん} \"time with the family\". N2 texts use this constantly, above all in titles and headlines, because it packs a whole clause into one noun phrase: {駅|えき}までの{道|みち} is a short way of saying {駅|えき}まで{行|い}く{道|みち}.",
+            "zhHant": "帶助詞的片語要修飾名詞時，在助詞後面加「の」：「{友達|ともだち}からのメール」（朋友寄來的郵件）、「{海外|かいがい}での{生活|せいかつ}」（在國外的生活）、「{家族|かぞく}との{時間|じかん}」（和家人相處的時間）。N2 的文章經常這樣用，標題和新聞標題尤其多，因為它能把整個子句濃縮成一個名詞片語：「{駅|えき}までの{道|みち}」就是「{駅|えき}まで{行|い}く{道|みち}」的簡短說法。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Before a noun", "zhHant": "接名詞時" },
+            { "en": "Example", "zhHant": "例子" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["へ、に", "への", "{両親|りょうしん}への{手紙|てがみ}", { "en": "a letter to my parents", "zhHant": "給父母的信" }],
+            ["で", "での", "{日本|にほん}での{生活|せいかつ}", { "en": "life in Japan", "zhHant": "在日本的生活" }],
+            ["から", "からの", "{会社|かいしゃ}からの{連絡|れんらく}", { "en": "a message from the company", "zhHant": "公司來的聯絡" }],
+            ["と", "との", "{友達|ともだち}との{約束|やくそく}", { "en": "a promise made with a friend", "zhHant": "和朋友的約定" }],
+            ["まで", "までの", "{空港|くうこう}までの{時間|じかん}", { "en": "the time it takes to get to the airport", "zhHant": "到機場所需的時間" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Three particles never take の. There is no にの: に changes to へ, giving への ({将来|しょうらい}への{不安|ふあん}, \"worries about the future\"), or, with a time, simply drops out ({三時|さんじ}の{約束|やくそく}). が and を cannot take の either; the phrase is rebuilt around a noun instead: {日本語|にほんご}を{勉強|べんきょう}する becomes {日本語|にほんご}の{勉強|べんきょう}.",
+            "zhHant": "有三個助詞絕不能加「の」。沒有「にの」這種說法：「に」要換成「へ」變成「への」（「{将来|しょうらい}への{不安|ふあん}」，對未來的不安），表示時間時則直接拿掉（「{三時|さんじ}の{約束|やくそく}」）。「が」和「を」也不能加「の」，要改成以名詞為中心的說法：「{日本語|にほんご}を{勉強|べんきょう}する」變成「{日本語|にほんご}の{勉強|べんきょう}」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Particles also stack with は to set one place, time or person against another, just as も stacked at N5 (にも, でも). には, では, とは and からは keep the first particle and add the contrast: {京都|きょうと}には{行|い}ったが、{奈良|なら}には{行|い}っていない. を and が are the exception: they disappear and leave only は. There is no をは or がは.",
+            "zhHant": "助詞也可以和「は」疊用，用來對比地點、時間或人，就像 N5 學過的「も」的疊用（「にも」「でも」）。「には」「では」「とは」「からは」保留前面的助詞，再加上對比的意思：「{京都|きょうと}には{行|い}ったが、{奈良|なら}には{行|い}っていない」。「を」和「が」是例外：它們會消失，只留下「は」。沒有「をは」或「がは」的說法。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{部長|ぶちょう}からの{返事|へんじ}を{待|ま}っています。",
+              "en": "I'm waiting for a reply from the department head.",
+              "zhHant": "我在等部長的回覆。"
+            },
+            {
+              "ja": "{社員|しゃいん}への{説明|せつめい}は、{来週|らいしゅう}{行|おこな}う{予定|よてい}です。",
+              "en": "The briefing for staff is planned for next week.",
+              "zhHant": "預定下週向員工說明。"
+            },
+            {
+              "ja": "{留学生|りゅうがくせい}との{交流会|こうりゅうかい}に{参加|さんか}しました。",
+              "en": "I took part in a get-together with international students.",
+              "zhHant": "我參加了和留學生的交流會。"
+            },
+            {
+              "ja": "この{店|みせ}では、{現金|げんきん}は{使|つか}えますが、カードは{使|つか}えません。",
+              "en": "At this shop you can pay in cash, but not by card.",
+              "zhHant": "這家店可以用現金，但不能刷卡。",
+              "note": { "en": "が before {使|つか}える has turned into は twice, to contrast cash and cards.", "zhHant": "「{使|つか}える」前面的「が」兩次都變成「は」，用來對比現金和信用卡。" }
+            },
+            {
+              "ja": "{兄|あに}とはよく{話|はな}すけど、{父|ちち}とはあまり{話|はな}さない。",
+              "en": "I talk with my brother a lot, but not much with my father.",
+              "zhHant": "我常跟哥哥聊天，但不太跟爸爸聊。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-particles-04",
+          "ja": "{先生|せんせい}（　）お{礼|れい}の{手紙|てがみ}を{書|か}きました。",
+          "options": ["への", "にの", "での", "との"],
+          "answer": 0,
+          "translation": { "en": "I wrote a thank-you letter to my teacher.", "zhHant": "我寫了一封感謝信給老師。" },
+          "explain": {
+            "en": "The letter goes to the teacher, so the particle is へ, and before a noun it becomes への. にの does not exist. での marks where something happens, and との means \"with\", as in something done together, which makes no sense for a thank-you letter.",
+            "zhHant": "信是寫給老師的，所以用「へ」，接名詞時變成「への」。沒有「にの」這種說法。「での」表示事情發生的地點；「との」表示『和……一起』，用在感謝信上說不通。"
+          }
+        },
+        {
+          "id": "n2-q-particles-05",
+          "ja": "{海外|かいがい}（　）{経験|けいけん}を{生|い}かして、{通訳|つうやく}の{仕事|しごと}をしています。",
+          "options": ["での", "にの", "への", "をの"],
+          "answer": 0,
+          "translation": { "en": "I work as an interpreter, making use of my experience abroad.", "zhHant": "我活用在國外的經驗，從事口譯工作。" },
+          "explain": {
+            "en": "The experience happened abroad, so the place takes で, and before the noun {経験|けいけん} it becomes での. にの and をの are never possible, and への would mean experience directed toward a foreign country.",
+            "zhHant": "經驗是在國外累積的，地點用「で」，接名詞「{経験|けいけん}」時變成「での」。「にの」和「をの」都不存在；「への」則變成『朝向國外的經驗』，意思不通。"
+          }
+        },
+        {
+          "id": "n2-q-particles-06",
+          "ask": { "en": "Which sentence is wrong?", "zhHant": "哪一句是錯的？" },
+          "options": [
+            "{日本語|にほんご}をは{少|すこ}し{話|はな}せます。",
+            "{京都|きょうと}には{三回|さんかい}{行|い}きました。",
+            "{弟|おとうと}とは{毎日|まいにち}{電話|でんわ}で{話|はな}します。",
+            "ここからは{歩|ある}いて{行|い}きましょう。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "When は is added, を disappears: {日本語|にほんご}は{少|すこ}し{話|はな}せます. に, と and から stay in front of は, so には, とは and からは are all correct.",
+            "zhHant": "加上「は」時，「を」會消失：「{日本語|にほんご}は{少|すこ}し{話|はな}せます」。「に」「と」「から」則留在「は」前面，所以「には」「とは」「からは」都是正確的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-subject-limits",
+      "title": { "en": "の in place of が: where it works", "zhHant": "用「の」代替「が」：什麼時候可以" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you saw that in a clause describing a noun, が can become の: {母|はは}が{作|つく}った{料理|りょうり} or {母|はは}の{作|つく}った{料理|りょうり}. Written Japanese uses the の version a lot, and some everyday phrases almost always take it: {背|せ}の{高|たか}い{人|ひと} \"a tall person\", {雨|あめ}の{降|ふ}る{夜|よる} \"a rainy night\", {私|わたし}の{知|し}らない{話|はなし} \"a story I didn't know\". The meaning is the same as with が; の just sounds softer and a little more written.",
+            "zhHant": "N3 學過：在修飾名詞的子句裡，「が」可以換成「の」：「{母|はは}が{作|つく}った{料理|りょうり}」也可以說「{母|はは}の{作|つく}った{料理|りょうり}」。書面語很常用「の」的說法，有些日常說法幾乎都用「の」：「{背|せ}の{高|たか}い{人|ひと}」（個子高的人）、「{雨|あめ}の{降|ふ}る{夜|よる}」（下雨的夜晚）、「{私|わたし}の{知|し}らない{話|はなし}」（我不知道的事）。意思和用「が」一樣，「の」只是聽起來比較柔和，也稍微偏書面。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The swap has limits. First, の works only when the clause ends right before a noun, and that includes nouns such as とき and ところ ({雨|あめ}の{降|ふ}るとき). It cannot mark the subject of a main sentence, or of a clause ending in から, けど, たら or ば. Second, keep が when the clause has an object with を: {父|ちち}が{車|くるま}を{買|か}った{店|みせ} is \"the shop where my father bought a car\", but with の the reader takes {父|ちち}の{車|くるま} together as \"my father's car\". Third, の sounds best when the subject sits close to its verb; in a long clause, が is clearer.",
+            "zhHant": "這種替換有限制。第一，只有子句直接接名詞時才能用「の」，「とき」「ところ」這類名詞也算（「{雨|あめ}の{降|ふ}るとき」）。主要句子的主語，或以「から」「けど」「たら」「ば」結尾的子句的主語，都不能用「の」。第二，子句裡有「を」帶的受詞時，要保留「が」：「{父|ちち}が{車|くるま}を{買|か}った{店|みせ}」是『爸爸買車的那家店』，換成「の」的話，讀者會把「{父|ちち}の{車|くるま}」看成『爸爸的車』。第三，主語離動詞很近時用「の」最自然；子句很長時，用「が」比較清楚。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "With が", "zhHant": "用「が」" },
+            { "en": "Can が become の?", "zhHant": "「が」能換成「の」嗎？" },
+            { "en": "Why", "zhHant": "原因" }
+          ],
+          "rows": [
+            [
+              "{妹|いもうと}が{描|か}いた{絵|え}",
+              { "en": "Yes: {妹|いもうと}の{描|か}いた{絵|え}", "zhHant": "可以：「{妹|いもうと}の{描|か}いた{絵|え}」" },
+              { "en": "the clause describes a noun", "zhHant": "子句修飾名詞" }
+            ],
+            [
+              "{目|め}が{大|おお}きい{猫|ねこ}",
+              { "en": "Yes: {目|め}の{大|おお}きい{猫|ねこ}", "zhHant": "可以：「{目|め}の{大|おお}きい{猫|ねこ}」" },
+              { "en": "the clause describes a noun", "zhHant": "子句修飾名詞" }
+            ],
+            [
+              "{雨|あめ}が{降|ふ}ったら、{中止|ちゅうし}です。",
+              { "en": "No", "zhHant": "不行" },
+              { "en": "the clause ends in たら, not a noun", "zhHant": "子句以「たら」結尾，後面不是名詞" }
+            ],
+            [
+              "{父|ちち}が{車|くるま}を{買|か}った{店|みせ}",
+              { "en": "No", "zhHant": "不行" },
+              { "en": "there is an object with を; の would read as \"my father's car\"", "zhHant": "子句裡有「を」帶的受詞；用「の」會被讀成『爸爸的車』" }
+            ],
+            [
+              "{弟|おとうと}が{試合|しあい}に{勝|か}った。",
+              { "en": "No", "zhHant": "不行" },
+              { "en": "a main sentence, not a clause", "zhHant": "這是主要句子，不是修飾名詞的子句" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "これは{祖父|そふ}の{建|た}てた{家|いえ}です。",
+              "en": "This is the house my grandfather built.",
+              "zhHant": "這是我爺爺蓋的房子。"
+            },
+            {
+              "ja": "{結果|けっか}は、{田中|たなか}さんの{言|い}ったとおりになりました。",
+              "en": "Things turned out just as Tanaka-san said they would.",
+              "zhHant": "結果就像田中先生說的那樣。"
+            },
+            {
+              "ja": "{雪|ゆき}の{降|ふ}る{日|ひ}は、{電車|でんしゃ}がよく{遅|おく}れます。",
+              "en": "On snowy days, the trains are often late.",
+              "zhHant": "下雪的日子，電車常常誤點。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-particles-07",
+          "ask": { "en": "In which sentence can the が be changed to の?", "zhHant": "哪一句的「が」可以換成「の」？" },
+          "options": [
+            "{兄|あに}が{撮|と}った{写真|しゃしん}を{見|み}せてもらった。",
+            "{兄|あに}が{来|く}れば、{手伝|てつだ}ってくれるよ。",
+            "{兄|あに}が{帰|かえ}ってきたから、{出|で}かけよう。",
+            "{兄|あに}が{写真|しゃしん}を{撮|と}った。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Only in the first sentence does {兄|あに}が belong to a clause that describes a noun ({写真|しゃしん}), so {兄|あに}の{撮|と}った{写真|しゃしん} is fine. The clauses ending in ば and から are not followed by a noun, and the last sentence is a main sentence.",
+            "zhHant": "只有第一句的「{兄|あに}が」屬於修飾名詞（「{写真|しゃしん}」）的子句，所以可以說「{兄|あに}の{撮|と}った{写真|しゃしん}」。以「ば」和「から」結尾的子句後面沒有接名詞；最後一句則是主要句子。"
+          }
+        },
+        {
+          "id": "n2-q-particles-08",
+          "ask": { "en": "What does this phrase mean?", "zhHant": "這個片語是什麼意思？" },
+          "ja": "{父|ちち}の{車|くるま}を{買|か}った{店|みせ}",
+          "options": [
+            { "en": "the shop that bought my father's car", "zhHant": "買下爸爸的車的那家店" },
+            { "en": "the shop where my father bought a car", "zhHant": "爸爸買車的那家店" },
+            { "en": "the car shop my father runs", "zhHant": "爸爸經營的汽車店" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With an object marked by を in the clause, の is read as joining the next noun: {父|ちち}の{車|くるま}, \"my father's car\". The shop is the one that bought it. To say \"the shop where my father bought a car\", keep が: {父|ちち}が{車|くるま}を{買|か}った{店|みせ}.",
+            "zhHant": "子句裡有「を」帶的受詞時，「の」會被看成連接後面的名詞：「{父|ちち}の{車|くるま}」（爸爸的車）。買車的是那家店。要說『爸爸買車的那家店』，必須保留「が」：「{父|ちち}が{車|くるま}を{買|か}った{店|みせ}」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "to-or-ni-partner",
+      "title": { "en": "と or に with another person", "zhHant": "對象用「と」還是「に」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some verbs need a partner: meet, consult, resemble, bump into. Many of them take either と or に, and the choice changes the picture. と shows two sides taking part equally, doing it together or to each other. に shows a one-way action: one side moves toward the other, which is only the target.",
+            "zhHant": "有些動詞需要一個對象：見面、商量、相像、相撞。其中很多動詞可以用「と」也可以用「に」，選哪一個會改變畫面。「と」表示雙方對等參與，一起做或彼此互相；「に」表示單方向的動作：一方朝另一方行動，另一方只是對象。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "と: both sides", "zhHant": "「と」：雙方" },
+            { "en": "に: one way", "zhHant": "「に」：單方向" },
+            { "en": "Difference", "zhHant": "差別" }
+          ],
+          "rows": [
+            [
+              "{会|あ}う",
+              "{友達|ともだち}と{会|あ}う",
+              "{社長|しゃちょう}に{会|あ}う",
+              { "en": "と: two people meet as equals; に: you go to see someone, or run into them by chance", "zhHant": "「と」：兩人對等地見面；「に」：主動去見某人，或偶然遇到某人" }
+            ],
+            [
+              "{相談|そうだん}する",
+              "{家族|かぞく}と{相談|そうだん}する",
+              "{先生|せんせい}に{相談|そうだん}する",
+              { "en": "と: talk it over together; に: ask someone for advice", "zhHant": "「と」：一起商量；「に」：向某人請教" }
+            ],
+            [
+              "{似|に}る",
+              "{兄|あに}と{似|に}ている",
+              "{父|ちち}に{似|に}ている",
+              { "en": "と: the two look alike; に: one takes after the other, usually a child after a parent", "zhHant": "「と」：兩人長得像；「に」：一方像另一方，通常是孩子像父母" }
+            ],
+            [
+              "ぶつかる",
+              "{車|くるま}とぶつかる",
+              "{壁|かべ}にぶつかる",
+              { "en": "と: two moving things collide; に: something hits a target that does not move", "zhHant": "「と」：兩個移動中的東西相撞；「に」：撞上不會動的東西" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Verbs that need two equal sides take only と: {結婚|けっこん}する, けんかする, {別|わか}れる. Verbs aimed at one target take に for that target: {頼|たの}む, {話|はな}しかける, {質問|しつもん}する. Remember that と also means \"together with\" for any action, so ask yourself: is the partner doing it too, or receiving it?",
+            "zhHant": "需要對等雙方的動詞只能用「と」：「{結婚|けっこん}する」「けんかする」「{別|わか}れる」。以單一對象為目標的動詞，對象用「に」：「{頼|たの}む」「{話|はな}しかける」「{質問|しつもん}する」。別忘了「と」也能表示任何動作的『和……一起』，所以要問自己：對方也在做這件事，還是只是接受動作的一方？"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{明日|あした}、{部長|ぶちょう}に{会|あ}って{話|はなし}をするつもりです。",
+              "en": "Tomorrow I'm going to go and see the department head to talk to him.",
+              "zhHant": "明天我打算去見部長，跟他談一談。"
+            },
+            {
+              "ja": "{旅行|りょこう}の{行|い}き{先|さき}は、{家族|かぞく}と{相談|そうだん}して{決|き}めます。",
+              "en": "We'll decide where to go on our trip after talking it over as a family.",
+              "zhHant": "旅行的目的地，我們會跟家人商量後再決定。"
+            },
+            {
+              "ja": "{進路|しんろ}のことで、{担任|たんにん}の{先生|せんせい}に{相談|そうだん}しました。",
+              "en": "I asked my homeroom teacher for advice about what to do after school.",
+              "zhHant": "我為了升學方向的事，去請教了班導師。"
+            },
+            {
+              "ja": "{娘|むすめ}は{父親|ちちおや}によく{似|に}ています。",
+              "en": "My daughter takes after her father.",
+              "zhHant": "我女兒長得很像她爸爸。"
+            },
+            {
+              "ja": "{交差点|こうさてん}で{車|くるま}とバイクがぶつかりました。",
+              "en": "A car and a motorbike collided at the intersection.",
+              "zhHant": "汽車和機車在十字路口相撞了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-particles-09",
+          "ja": "{自転車|じてんしゃ}が{壁|かべ}（　）ぶつかって、{倒|たお}れました。",
+          "options": ["に", "と", "を", "で"],
+          "answer": 0,
+          "translation": { "en": "The bicycle hit the wall and fell over.", "zhHant": "腳踏車撞到牆倒下了。" },
+          "explain": {
+            "en": "A wall does not move toward the bicycle; it is only the target, so ぶつかる takes に. と is for two moving things that collide, such as two cars. ぶつかる does not take を for what it hits, and で would mark a place.",
+            "zhHant": "牆不會朝腳踏車移動，只是被撞的對象，所以「ぶつかる」用「に」。「と」用在兩個移動中的東西相撞，例如兩輛車。「ぶつかる」撞到的東西不用「を」，「で」則表示地點。"
+          }
+        },
+        {
+          "id": "n2-q-particles-10",
+          "ja": "{兄|あに}は{大学|だいがく}の{同級生|どうきゅうせい}（　）{結婚|けっこん}しました。",
+          "options": ["と", "に", "を", "へ"],
+          "answer": 0,
+          "translation": { "en": "My brother married a classmate from university.", "zhHant": "我哥哥和大學同學結婚了。" },
+          "explain": {
+            "en": "Marriage takes two equal sides, so {結婚|けっこん}する takes only と. English \"married to\" makes に tempting, but {同級生|どうきゅうせい}に{結婚|けっこん}する is wrong; を and へ do not fit either.",
+            "zhHant": "結婚需要對等的雙方，所以「{結婚|けっこん}する」只能用「と」。英文說 married to，容易讓人想用「に」，但「{同級生|どうきゅうせい}に{結婚|けっこん}する」是錯的；「を」和「へ」也不對。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "headline-omission",
+      "title": { "en": "Missing particles: news headlines and fast speech", "zhHant": "省略助詞：新聞標題和口語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "News headlines leave out particles to save space, and you have to put them back as you read. A comma usually stands for は or が, を often simply disappears, and the line ends in a noun where a sentence would end in a verb. A headline ending in へ means \"is heading for, is expected to\": {新駅|しんえき}、{来春|らいしゅん}{開業|かいぎょう}へ, \"New station set to open next spring\".",
+            "zhHant": "新聞標題為了節省空間會省略助詞，閱讀時必須自己補回去。逗號通常代替「は」或「が」，「を」常常直接消失，句子本該以動詞結尾的地方則以名詞結尾。以「へ」結尾的標題表示『朝……發展、預計會……』：「{新駅|しんえき}、{来春|らいしゅん}{開業|かいぎょう}へ」（新車站預計明年春天啟用）。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Headline", "zhHant": "標題" },
+            { "en": "Full sentence", "zhHant": "完整句子" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "{大雨|おおあめ}で{新幹線|しんかんせん}{運休|うんきゅう}",
+              "{大雨|おおあめ}で{新幹線|しんかんせん}が{運休|うんきゅう}した。",
+              { "en": "Shinkansen services were cancelled because of heavy rain.", "zhHant": "新幹線因大雨停駛。" }
+            ],
+            [
+              "{首相|しゅしょう}、{来月|らいげつ}{中国|ちゅうごく}{訪問|ほうもん}へ",
+              "{首相|しゅしょう}は{来月|らいげつ}、{中国|ちゅうごく}を{訪問|ほうもん}する{予定|よてい}だ。",
+              { "en": "The prime minister is set to visit China next month.", "zhHant": "首相預計下個月訪問中國。" }
+            ],
+            [
+              "{駅前|えきまえ}で{火事|かじ}、{二人|ふたり}けが",
+              "{駅前|えきまえ}で{火事|かじ}があり、{二人|ふたり}がけがをした。",
+              { "en": "A fire near the station injured two people.", "zhHant": "車站前發生火災，兩人受傷。" }
+            ],
+            [
+              "{物価|ぶっか}{上昇|じょうしょう}、{家計|かけい}に{影響|えいきょう}",
+              "{物価|ぶっか}の{上昇|じょうしょう}が{家計|かけい}に{影響|えいきょう}を{与|あた}えている。",
+              { "en": "Rising prices are hitting household budgets.", "zhHant": "物價上漲影響到家庭開銷。" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Fast speech drops particles too; the N5 page showed は, を and が going missing between friends, and the に of direction often goes as well ({学校|がっこう}{行|い}く？). What carries meaning stays: で, から, まで, と and も are kept, and so is a は that sets two things against each other. A short pause takes the place of the missing particle. When you listen, rebuild the sentence from the verb: who would do this, and to whom?",
+            "zhHant": "說話快的時候也會省略助詞。N5 學過朋友之間常省略「は」「を」「が」，表示方向的「に」也常省略（「{学校|がっこう}{行|い}く？」）。帶有意思的助詞則會保留：「で」「から」「まで」「と」「も」不省略，表示對比的「は」也不省略。被省略的助詞位置通常會有短暫的停頓。聽的時候，從動詞往回推：誰會做這個動作？對誰做？"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "{例|れい}の{資料|しりょう}、もう{課長|かちょう}に{渡|わた}した？",
+              "en": "Have you given the section chief those documents yet?",
+              "zhHant": "那份資料已經交給課長了嗎？"
+            },
+            {
+              "speaker": "B",
+              "ja": "うん、さっき{渡|わた}した。あ、{会議室|かいぎしつ}の{予約|よやく}、まだだ。",
+              "en": "Yes, I gave them to him a moment ago. Oh, I still haven't booked the meeting room.",
+              "zhHant": "嗯，剛才交了。啊，會議室還沒預約。"
+            },
+            {
+              "speaker": "A",
+              "ja": "じゃあ、それ{私|わたし}やっとくよ。",
+              "en": "OK, I'll take care of that.",
+              "zhHant": "那我來處理吧。"
+            },
+            {
+              "speaker": "B",
+              "ja": "ありがとう。{助|たす}かる。",
+              "en": "Thanks. That's a big help.",
+              "zhHant": "謝謝，幫了大忙。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-particles-11",
+          "ask": { "en": "What does this headline mean?", "zhHant": "這個標題是什麼意思？" },
+          "ja": "{新|あたら}しい{図書館|としょかん}、{来年|らいねん}{四月|しがつ}{開館|かいかん}へ",
+          "options": [
+            { "en": "The new library is set to open next April.", "zhHant": "新圖書館預計明年四月開館。" },
+            { "en": "The new library opened last April.", "zhHant": "新圖書館去年四月開館了。" },
+            { "en": "People are heading to the new library in April.", "zhHant": "四月時人們紛紛前往新圖書館。" },
+            { "en": "The new library will close next April.", "zhHant": "新圖書館將在明年四月關閉。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The comma stands for は or が, and へ at the end of a headline means the event is planned or expected: \"is heading for opening next April\". It does not mean people are going somewhere, and {開館|かいかん} is opening, not closing.",
+            "zhHant": "逗號代替「は」或「が」，標題結尾的「へ」表示預計或計畫中的事：『朝明年四月開館的方向進行』。不是指人們前往某處；「{開館|かいかん}」是開館，不是關閉。"
+          }
+        },
+        {
+          "id": "n2-q-particles-12",
+          "ask": { "en": "Between friends, which particle in this sentence would normally stay?", "zhHant": "朋友之間說這句話時，哪個助詞通常會保留？" },
+          "ja": "{私|わたし}は{昨日|きのう}、{図書館|としょかん}で{本|ほん}を{借|か}りた。",
+          "options": ["で", "は", "を"],
+          "answer": 0,
+          "translation": { "en": "I borrowed a book at the library yesterday.", "zhHant": "我昨天在圖書館借了書。" },
+          "explain": {
+            "en": "で carries meaning (where it happened), so it stays: {私|わたし}、{昨日|きのう}{図書館|としょかん}で{本|ほん}{借|か}りた. は and を are exactly the particles friends drop when the meaning is clear.",
+            "zhHant": "「で」帶有意思（在哪裡發生），所以會保留：「{私|わたし}、{昨日|きのう}{図書館|としょかん}で{本|ほん}{借|か}りた」。「は」和「を」正是朋友之間在意思清楚時會省略的助詞。"
+          }
+        }
+      ]
+    }
+  ]
+}

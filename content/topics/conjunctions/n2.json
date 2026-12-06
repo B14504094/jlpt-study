@@ -1,0 +1,502 @@
+{
+  "topic": "conjunctions",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "results-conclusions",
+      "title": { "en": "Results and conclusions: その{結果|けっか}, それゆえ, よって, だからといって", "zhHant": "結果與結論：「その{結果|けっか}」「それゆえ」「よって」「だからといって」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3, そのため and したがって gave results in writing. N2 texts add more. その{結果|けっか} (\"as a result\") reports what an action or a process led to, so it is at home in reports and the news. それゆえ (\"for that reason\") draws a logical conclusion like したがって, but it sounds even stiffer, almost academic. よって is the \"therefore\" of official decisions, rules and certificates: it states what follows from the facts just laid out.",
+            "zhHant": "N3 學過書面語用「そのため」「したがって」表示結果。N2 的文章還會出現更多說法。「その{結果|けっか}」（結果）報告某個行動或過程帶來了什麼，常見於報告和新聞。「それゆえ」（因此）和「したがって」一樣表示邏輯上的結論，但更生硬，接近學術文章。「よって」是正式決定、規則和獎狀上的『因此』：根據前面列出的事實，說出由此得出的結論。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "だからといって makes the opposite move. It accepts the first fact, then rejects a conclusion someone might draw from it: \"that doesn't mean …\". The sentence after it usually ends in 〜わけではない or 〜とは{限|かぎ}らない, or in a judgement such as よくない.",
+            "zhHant": "「だからといって」的方向正好相反。它先承認前面的事實，再否定別人可能由此推出的結論：『但這不代表……』。後面的句子通常以「〜わけではない」或「〜とは{限|かぎ}らない」結尾，或接「よくない」這類判斷。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "What follows", "zhHant": "後面接什麼" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "その{結果|けっか}",
+              { "en": "the outcome of an action or a process; reports, news", "zhHant": "行動或過程的結果；報告、新聞" },
+              "{新|あたら}しい{機械|きかい}を{入|い}れた。その{結果|けっか}、{作業|さぎょう}の{時間|じかん}が{半分|はんぶん}になった。",
+              { "en": "We brought in a new machine. As a result, the work now takes half the time.", "zhHant": "引進了新機器，結果作業時間減少了一半。" }
+            ],
+            [
+              "それゆえ",
+              { "en": "a logical conclusion; very stiff, academic writing", "zhHant": "邏輯上的結論；非常生硬，學術文章" },
+              "{彼|かれ}は{誰|だれ}よりも{努力|どりょく}してきた。それゆえ、{周|まわ}りから{信頼|しんらい}されている。",
+              { "en": "He has worked harder than anyone. For that reason, the people around him trust him.", "zhHant": "他比任何人都努力，因此受到周圍的人信賴。" }
+            ],
+            [
+              "よって",
+              { "en": "a decision based on the facts above; official documents, certificates", "zhHant": "根據前述事實做出的決定；正式文件、獎狀" },
+              "{調査|ちょうさ}の{結果|けっか}、{問題|もんだい}は{見|み}つからなかった。よって、{工事|こうじ}を{予定|よてい}どおり{進|すす}める。",
+              { "en": "The inspection found no problems. Therefore, construction will go ahead as planned.", "zhHant": "調查結果沒有發現問題，因此工程將按照預定進行。" }
+            ],
+            [
+              "だからといって",
+              { "en": "a conclusion that does not follow; speech and writing", "zhHant": "推不出的結論；口語和書面語都用" },
+              "{忙|いそが}しいのはわかる。だからといって、{連絡|れんらく}しなくていいわけではない。",
+              { "en": "I understand you're busy. That doesn't mean you don't need to get in touch.", "zhHant": "我知道你很忙，但這不代表你可以不聯絡。" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{駅前|えきまえ}に{大型|おおがた}スーパーができた。その{結果|けっか}、{商店街|しょうてんがい}の{客|きゃく}が{減|へ}ってしまった。",
+              "en": "A big supermarket opened in front of the station. As a result, the shopping street has lost customers.",
+              "zhHant": "車站前開了一家大型超市，結果商店街的客人變少了。"
+            },
+            {
+              "ja": "この{店|みせ}の{料理|りょうり}は{値段|ねだん}が{高|たか}い。だからといって、{味|あじ}がいいとは{限|かぎ}らない。",
+              "en": "The food at this restaurant is expensive. That doesn't necessarily mean it tastes good.",
+              "zhHant": "這家店的菜很貴，但不見得就好吃。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-conjunctions-01",
+          "ja": "{雨|あめ}の{日|ひ}が{続|つづ}き、{野菜|やさい}がよく{育|そだ}たなかった。（　）、{野菜|やさい}の{値段|ねだん}が{上|あ}がっている。",
+          "options": ["その{結果|けっか}", "だからといって", "ところが", "もっとも"],
+          "answer": 0,
+          "translation": { "en": "It rained day after day and vegetables didn't grow well. As a result, vegetable prices are going up.", "zhHant": "連日下雨，蔬菜長得不好，結果蔬菜價格正在上漲。" },
+          "explain": {
+            "en": "Higher prices are the outcome of the poor harvest, so その{結果|けっか} fits. ところが would introduce something unexpected, もっとも a reservation about what was just said, and だからといって a conclusion that does not follow.",
+            "zhHant": "價格上漲是收成不好造成的結果，所以用「その{結果|けっか}」。「ところが」引出出乎意料的事，「もっとも」對前面的話加以保留，「だからといって」則否定推出的結論，都不合適。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-02",
+          "ja": "{彼|かれ}は{有名|ゆうめい}な{大学|だいがく}を{出|で}ている。（　）、{仕事|しごと}ができるとは{限|かぎ}らない。",
+          "options": ["だからといって", "その{結果|けっか}", "よって", "それゆえ"],
+          "answer": 0,
+          "translation": { "en": "He graduated from a famous university. That doesn't necessarily mean he's good at his job.", "zhHant": "他畢業於名校，但這不代表他工作能力就好。" },
+          "explain": {
+            "en": "The second sentence denies what you might expect from the first (〜とは{限|かぎ}らない), which is exactly what だからといって does. その{結果|けっか}, よって and それゆえ all lead to a conclusion that follows, so they clash with \"not necessarily\".",
+            "zhHant": "第二句否定了從第一句可能推出的想法（「〜とは{限|かぎ}らない」），這正是「だからといって」的功能。「その{結果|けっか}」「よって」「それゆえ」都引出順理成章的結論，和『不一定』互相矛盾。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-03",
+          "ask": { "en": "Choose the word that fits this certificate.", "zhHant": "請選出適合這張獎狀的詞。" },
+          "ja": "あなたは{本年度|ほんねんど}の{大会|たいかい}で{優勝|ゆうしょう}されました。（　）、ここに{賞状|しょうじょう}を{贈|おく}ります。",
+          "options": ["よって", "だからといって", "それでも", "ところが"],
+          "answer": 0,
+          "translation": { "en": "You won this year's tournament. We therefore present you with this certificate.", "zhHant": "您在本年度的比賽中獲得冠軍，特頒此獎狀。" },
+          "explain": {
+            "en": "よって is the set \"therefore\" of certificates and official decisions: the award follows from the win. だからといって denies a conclusion, それでも means \"even so\", and ところが introduces a surprise; none of them leads from the win to the award.",
+            "zhHant": "「よって」是獎狀和正式決定上固定使用的『因此』：因為獲勝，所以頒獎。「だからといって」否定結論，「それでも」是『即使如此』，「ところが」引出意外的事，都無法從獲勝順接到頒獎。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "granting-a-point",
+      "title": { "en": "Granting a point: とはいえ, もっとも, にもかかわらず, しかしながら", "zhHant": "先承認再轉折：「とはいえ」「もっとも」「にもかかわらず」「しかしながら」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "All four are kinds of \"but\", yet each frames the contrast differently. とはいえ (\"that said\") admits that the first sentence is true, then says it is not the whole story; the grammar lesson on 〜とはいえ shows it attached to the end of a clause, and here it starts a new sentence. にもかかわらず (\"despite this\", also それにもかかわらず) stresses that the result is surprising given the first fact; it is formal and common in news and reports. しかしながら is simply a more formal しかし, for speeches, letters and essays.",
+            "zhHant": "這四個詞都是某種『但是』，但各自建立對比的方式不同。「とはいえ」（話雖如此）先承認前一句是事實，再說那不是全部；文法課的「〜とはいえ」接在子句後面，這裡則放在新句子的開頭。「にもかかわらず」（儘管如此，也說「それにもかかわらず」）強調就前面的事實來看，結果令人意外；語氣正式，常見於新聞和報告。「しかしながら」就是更正式的「しかし」，用於致詞、書信和論說文。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "もっとも (\"mind you, though\") comes after you have said something and adds a reservation to your own statement, often ending in が or けど. It looks like ただし (N3), but ただし states the condition or exception of a rule, while もっとも adds a personal afterthought. Don't confuse it with the adverb もっとも, written {最|もっと}も, which means \"most\" and is followed by an adjective.",
+            "zhHant": "「もっとも」（不過）放在說完一件事之後，為自己的說法加上保留，句尾常接「が」或「けど」。它看起來像「ただし」（N3），但「ただし」說明規則的條件或例外，「もっとも」則是個人的補充想法。別和副詞「もっとも」搞混：副詞寫成「{最|もっと}も」，意思是『最』，後面接形容詞。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Job and style", "zhHant": "功能與語體" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "とはいえ",
+              { "en": "true, but not the whole story; writing, careful speech", "zhHant": "雖是事實，但不是全部；書面語、正式口語" },
+              "{春|はる}になった。とはいえ、{朝晩|あさばん}はまだ{寒|さむ}い。",
+              { "en": "Spring is here. That said, mornings and evenings are still cold.", "zhHant": "春天到了。話雖如此，早晚還是很冷。" }
+            ],
+            [
+              "にもかかわらず",
+              { "en": "a result that goes against the first fact; news, reports", "zhHant": "結果和前面的事實相反；新聞、報告" },
+              "{大雨|おおあめ}の{警報|けいほう}が{出|で}ていた。にもかかわらず、{川|かわ}に{近|ちか}づいた{人|ひと}がいた。",
+              { "en": "A heavy-rain warning had been issued. Despite this, some people went near the river.", "zhHant": "當時已經發布了大雨警報，儘管如此，還是有人靠近河邊。" }
+            ],
+            [
+              "しかしながら",
+              { "en": "a formal \"however\"; speeches, letters, essays", "zhHant": "正式的『然而』；致詞、書信、論說文" },
+              "ご{提案|ていあん}の{内容|ないよう}はよくわかりました。しかしながら、{今回|こんかい}はお{受|う}けできません。",
+              { "en": "We understand your proposal well. However, we cannot accept it this time.", "zhHant": "您提案的內容我們已充分了解。然而，這次無法接受。" }
+            ],
+            [
+              "もっとも",
+              { "en": "a reservation added to your own statement; speech and writing", "zhHant": "為自己的說法加上保留；口語和書面語都用" },
+              "この{店|みせ}のラーメンは{日本一|にっぽんいち}だと{思|おも}う。もっとも、{全国|ぜんこく}の{店|みせ}を{回|まわ}ったわけではないけど。",
+              { "en": "I think this shop's ramen is the best in Japan. Mind you, I haven't been round every shop in the country.", "zhHant": "我覺得這家店的拉麵是日本第一。不過，我也沒有吃遍全國的店就是了。" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{今年|ことし}の{夏|なつ}は{去年|きょねん}より{涼|すず}しかった。とはいえ、{昼間|ひるま}はやはり{暑|あつ}かった。",
+              "en": "This summer was cooler than last year. That said, the daytime was still hot.",
+              "zhHant": "今年夏天比去年涼爽。話雖如此，白天還是很熱。"
+            },
+            {
+              "ja": "{何度|なんど}も{注意|ちゅうい}された。それにもかかわらず、{彼|かれ}は{同|おな}じミスを{繰|く}り{返|かえ}した。",
+              "en": "He was warned again and again. Despite this, he made the same mistake once more.",
+              "zhHant": "他被提醒了好幾次，儘管如此，還是犯了同樣的錯。"
+            },
+            {
+              "ja": "この{方法|ほうほう}なら、{一|いっ}か{月|げつ}で3キロやせられます。もっとも、{毎日|まいにち}{続|つづ}けられればの{話|はなし}ですが。",
+              "en": "With this method you can lose three kilos in a month. Mind you, that's only if you can keep it up every day.",
+              "zhHant": "用這個方法，一個月可以瘦三公斤。不過，前提是每天都能持續下去。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-conjunctions-04",
+          "ja": "{彼|かれ}はひどい{熱|ねつ}があった。（　）、{最後|さいご}まで{試合|しあい}に{出|で}{続|つづ}けた。",
+          "options": ["にもかかわらず", "したがって", "その{結果|けっか}", "すなわち"],
+          "answer": 0,
+          "translation": { "en": "He had a high fever. Despite this, he kept playing until the end of the match.", "zhHant": "他發高燒，儘管如此，還是一直比賽到最後。" },
+          "explain": {
+            "en": "Playing on is the opposite of what a high fever would suggest, so the surprising result takes にもかかわらず. したがって and その{結果|けっか} would present playing on as the natural outcome of the fever, and すなわち restates the same thing in other words.",
+            "zhHant": "繼續比賽和發高燒應有的結果相反，所以用表示意外結果的「にもかかわらず」。「したがって」「その{結果|けっか}」會把繼續比賽說成發燒的必然結果，「すなわち」則是換句話說。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-05",
+          "ask": { "en": "The speaker adds a reservation to her own opinion. Which word fits?", "zhHant": "說話者為自己的意見加上保留。應該用哪個詞？" },
+          "ja": "この{映画|えいが}は{今年|ことし}{一番|いちばん}の{作品|さくひん}だと{思|おも}う。（　）、{今年|ことし}の{映画|えいが}を{全部|ぜんぶ}{見|み}たわけではないけど。",
+          "options": ["もっとも", "したがって", "なぜなら", "その{結果|けっか}"],
+          "answer": 0,
+          "translation": { "en": "I think this is the best film of the year. Mind you, I haven't seen every film that came out this year.", "zhHant": "我覺得這是今年最好的電影。不過，我也沒有看過今年所有的電影就是了。" },
+          "explain": {
+            "en": "The second sentence limits the speaker's own opinion and ends in けど, the typical shape after もっとも. したがって and その{結果|けっか} would treat it as a result, and なぜなら needs a reason ending in 〜からだ.",
+            "zhHant": "第二句限縮了說話者自己的意見，並以「けど」結尾，這是「もっとも」後面典型的句型。「したがって」「その{結果|けっか}」會把它當成結果；「なぜなら」後面要接以「〜からだ」結尾的理由。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-06",
+          "ask": { "en": "Which sentence uses とはいえ correctly?", "zhHant": "哪一句的「とはいえ」用得正確？" },
+          "options": [
+            "{仕事|しごと}には{慣|な}れてきた。とはいえ、まだわからないことも{多|おお}い。",
+            "{仕事|しごと}には{慣|な}れてきた。とはいえ、{毎日|まいにち}が{楽|たの}しい。",
+            "{雨|あめ}が{降|ふ}ってきた。とはいえ、コンビニで{傘|かさ}を{買|か}った。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "とはいえ admits the first fact and then limits it: \"I'm used to the job; that said, there's still a lot I don't know.\" In the other two, the second sentence does not go against the first at all, so there is no contrast for とはいえ to make.",
+            "zhHant": "「とはいえ」先承認前面的事實，再加以限縮：『工作已經習慣了，話雖如此，還是有很多不懂的地方。』另外兩句的後半完全沒有和前半相反，所以「とはいえ」沒有可以對比的內容。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "formal-and-or",
+      "title": { "en": "Formal \"and\" and \"or\": および, ならびに, かつ, もしくは, あるいは", "zhHant": "正式的『和』與『或』：「および」「ならびに」「かつ」「もしくは」「あるいは」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Forms, rules and official notices have their own words for \"and\" and \"or\". At N4 you met または; N2 adds および and ならびに (\"and\") and もしくは and あるいは (\"or\"). They mostly join nouns, and they sound heavy in conversation, where と, や and か do the same job.",
+            "zhHant": "表格、規則和正式公告有專用的『和』與『或』。N4 學過「または」；N2 要再學「および」「ならびに」（和）以及「もしくは」「あるいは」（或）。它們多半連接名詞，在對話中聽起來很生硬，口語用「と」「や」「か」就可以了。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Meaning and place", "zhHant": "意思與使用場合" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            ["および", { "en": "and; forms, rules, notices", "zhHant": "和；表格、規則、公告" }, "{氏名|しめい}および{住所|じゅうしょ}をご{記入|きにゅう}ください。"],
+            ["ならびに", { "en": "and (joins larger groups); laws, ceremonies, formal speeches", "zhHant": "和（連接較大的組）；法律、典禮、正式致詞" }, "{先生方|せんせいがた}、ならびに{保護者|ほごしゃ}の{皆様|みなさま}"],
+            ["かつ", { "en": "and also: both qualities or conditions at once", "zhHant": "而且：兩個性質或條件同時成立" }, "{作業|さぎょう}は{安全|あんぜん}かつ{丁寧|ていねい}に{行|おこな}ってください。"],
+            ["または", { "en": "or; forms, instructions (N4)", "zhHant": "或；表格、說明（N4）" }, "{電話|でんわ}またはメールでお{申|もう}し{込|こ}みください。"],
+            ["もしくは", { "en": "or (joins smaller choices); rules, contracts", "zhHant": "或（連接較小的選項）；規則、契約" }, "ご{本人|ほんにん}もしくはご{家族|かぞく}の{方|かた}がお{越|こ}しください。"],
+            ["あるいは", { "en": "or; also \"perhaps\"; writing, careful speech", "zhHant": "或；也可表示『或許』；書面語、正式口語" }, "{電車|でんしゃ}あるいはバスをご{利用|りよう}ください。"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "かつ joins two qualities or conditions that must both hold: {速|はや}くかつ{正確|せいかく}に \"quickly and accurately\", {必要|ひつよう}かつ{十分|じゅうぶん} \"necessary and sufficient\". It does not join two things such as names and addresses; that is the job of および. あるいは can also be an adverb meaning \"perhaps\": あるいは{彼|かれ}の{言|い}うとおりかもしれない \"Perhaps he's right\".",
+            "zhHant": "「かつ」連接兩個必須同時成立的性質或條件：「{速|はや}くかつ{正確|せいかく}に」（又快又準確）、「{必要|ひつよう}かつ{十分|じゅうぶん}」（必要且充分）。它不連接姓名和地址這類事物，那是「および」的工作。「あるいは」也可以當副詞，表示『或許』：「あるいは{彼|かれ}の{言|い}うとおりかもしれない」（或許他說得對）。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "In laws and contracts these words even show grouping. When \"and\" appears twice, および joins the smaller group and ならびに the larger: AおよびB、ならびにC means (A and B) and C. For \"or\" the order is reversed: もしくは joins the smaller group and または the larger: AもしくはB、またはC means (A or B) or C. Everyday notices are not this strict; there, および and または are simply the most common choices.",
+            "zhHant": "在法律和契約裡，這些詞甚至能表示分組。『和』出現兩次時，「および」連接較小的組，「ならびに」連接較大的組：「AおよびB、ならびにC」是『（A和B）和C』。『或』則相反：「もしくは」連接較小的組，「または」連接較大的組：「AもしくはB、またはC」是『（A或B）或C』。日常的公告沒有這麼嚴格，最常用的就是「および」和「または」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{会員|かいいん}およびその{家族|かぞく}、ならびに{当社|とうしゃ}の{社員|しゃいん}は、この{施設|しせつ}を{無料|むりょう}で{利用|りよう}できる。",
+              "en": "Members and their families, as well as our company's staff, may use this facility free of charge.",
+              "zhHant": "會員及其家人，以及本公司員工，可以免費使用這項設施。",
+              "note": { "en": "および groups members with their families; ならびに adds the staff as a second group.", "zhHant": "「および」把會員和家人歸為一組；「ならびに」再加上員工這一組。" }
+            },
+            {
+              "ja": "{書類|しょるい}は{郵送|ゆうそう}もしくはファクス、またはメールで{送|おく}ってください。",
+              "en": "Please send the documents by post or fax, or else by e-mail.",
+              "zhHant": "文件請以郵寄或傳真寄送，或者以電子郵件寄送。",
+              "note": { "en": "もしくは groups the two paper options; または sets them against e-mail.", "zhHant": "「もしくは」把兩種紙本方式歸為一組；「または」再和電子郵件並列。" }
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-conjunctions-07",
+          "ja": "この{仕事|しごと}では、{速|はや}く（　）{正確|せいかく}に{入力|にゅうりょく}することが{求|もと}められる。",
+          "options": ["かつ", "もしくは", "あるいは", "ならびに"],
+          "answer": 0,
+          "translation": { "en": "This job requires you to type data in quickly and accurately.", "zhHant": "這份工作要求輸入資料又快又準確。" },
+          "explain": {
+            "en": "The job needs both qualities at once, which is what かつ joins. もしくは and あるいは mean \"or\", as if either one would do, and ならびに joins nouns, not adverbs like {速|はや}く.",
+            "zhHant": "這份工作同時需要兩種特質，這正是「かつ」所連接的。「もしくは」「あるいは」是『或』，好像只要其中一項就好；「ならびに」連接名詞，不能連接「{速|はや}く」這類副詞。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-08",
+          "ja": "{申込書|もうしこみしょ}には、{氏名|しめい}（　）{連絡先|れんらくさき}の{両方|りょうほう}を{書|か}いてください。",
+          "options": ["および", "もしくは", "あるいは", "かつ"],
+          "answer": 0,
+          "translation": { "en": "On the application form, please write both your name and your contact details.", "zhHant": "申請書上請填寫姓名和聯絡方式兩項。" },
+          "explain": {
+            "en": "{両方|りょうほう} (\"both\") shows that the two nouns are added together, so the formal \"and\", および, fits. もしくは and あるいは mean \"or\", which clashes with \"both\". かつ links qualities or conditions, not two items like a name and contact details.",
+            "zhHant": "「{両方|りょうほう}」（兩者）表示兩個名詞都要，所以用正式的『和』：「および」。「もしくは」「あるいは」是『或』，和『兩者』矛盾。「かつ」連接性質或條件，不連接姓名、聯絡方式這類項目。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-09",
+          "ask": { "en": "Which question sounds natural in a chat with a friend?", "zhHant": "和朋友聊天時，哪一句聽起來自然？" },
+          "options": [
+            "{明日|あした}か{明後日|あさって}、{会|あ}える？",
+            "{明日|あした}もしくは{明後日|あさって}、{会|あ}える？",
+            "{明日|あした}ならびに{明後日|あさって}、{会|あ}える？"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Between friends, \"or\" is simply か. もしくは belongs to rules and forms, so it sounds oddly stiff in a casual question, and ならびに means \"and\" and belongs to laws and ceremonies.",
+            "zhHant": "朋友之間說『或』，用「か」就好。「もしくは」屬於規則和表格用語，放在隨意的問句裡顯得很生硬；「ならびに」則是『和』的意思，用於法律和典禮。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "side-notes",
+      "title": { "en": "ちなみに and other side notes", "zhHant": "「ちなみに」與其他補充用語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "ちなみに (\"incidentally, for your information\") adds a related detail that is not essential but may interest the listener. It is very common in conversation, presentations and online writing: この{店|みせ}のパンはおいしいよ。ちなみに、{一番|いちばん}{人気|にんき}はカレーパン. Compare it with words you already know: なお (N3) adds separate practical information in notices and e-mails, ところで (N4) leaves the topic for a new one, and それはそうと (\"anyway\") does the same as ところで in conversation, often after a pause.",
+            "zhHant": "「ちなみに」（順帶一提）補充一個相關的細節，不是重點，但聽的人可能會感興趣。它在對話、簡報和網路文章中非常常見：「この{店|みせ}のパンはおいしいよ。ちなみに、{一番|いちばん}{人気|にんき}はカレーパン」。和已學過的詞比較：「なお」（N3）在公告和郵件中補充另一項實用資訊；「ところで」（N4）離開目前的話題，開啟新話題；「それはそうと」（對了）在對話中的作用和「ところで」相同，前面常有短暫的停頓。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Link to what came before", "zhHant": "和前文的關係" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["ちなみに", { "en": "same subject; a bonus detail", "zhHant": "同一話題；額外的小知識" }, "{会議|かいぎ}は{三時|さんじ}からです。ちなみに、{部長|ぶちょう}も{出席|しゅっせき}されます。"],
+            ["なお", { "en": "separate practical information; notices, e-mails", "zhHant": "另一項實用資訊；公告、郵件" }, "{申|もう}し{込|こ}みは{今週中|こんしゅうちゅう}です。なお、{費用|ひよう}は{当日|とうじつ}お{支払|しはら}いください。"],
+            ["ところで", { "en": "a new topic", "zhHant": "新的話題" }, "ところで、{来週|らいしゅう}のご{予定|よてい}はいかがですか。"],
+            ["それはそうと", { "en": "a new topic, in conversation", "zhHant": "新的話題，用於對話" }, "それはそうと、{田中|たなか}さんの{話|はなし}、{聞|き}いた？"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The key difference: ちなみに stays on the same subject and its detail is a bonus, so it cannot open a new topic. It also sounds light, so in a formal notice a rule or a deadline after the main message takes なお: なお、{締|し}め{切|き}りは{金曜日|きんようび}です.",
+            "zhHant": "關鍵差別：「ちなみに」停留在同一個話題上，補充的細節只是額外的，所以不能用來開啟新話題。它的語氣也比較輕鬆，因此在正式公告裡，主要內容之後補充規則或截止日期時要用「なお」：「なお、{締|し}め{切|き}りは{金曜日|きんようび}です」。"
+          }
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "この{近|ちか}くに、おいしいそば{屋|や}があるんですよ。",
+              "en": "There's a great soba restaurant near here.",
+              "zhHant": "這附近有一家很好吃的蕎麥麵店喔。"
+            },
+            {
+              "speaker": "B",
+              "ja": "へえ、{行|い}ってみたいです。",
+              "en": "Oh, I'd like to try it.",
+              "zhHant": "是喔，我想去吃吃看。"
+            },
+            {
+              "speaker": "A",
+              "ja": "ちなみに、そこの{店長|てんちょう}は{大学|だいがく}の{先輩|せんぱい}なんです。",
+              "en": "Incidentally, the manager there was a year ahead of me at university.",
+              "zhHant": "順帶一提，那家店的店長是我大學的學長。"
+            },
+            {
+              "speaker": "B",
+              "ja": "そうなんですか。ところで、{明日|あした}の{会議|かいぎ}は{何時|なんじ}からでしたっけ。",
+              "en": "Really? By the way, what time does tomorrow's meeting start again?",
+              "zhHant": "原來如此。對了，明天的會議是幾點開始來著？"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-conjunctions-10",
+          "ja": "{新|あたら}しいオフィスは{駅|えき}から{歩|ある}いて5{分|ふん}です。（　）、{前|まえ}のオフィスは15{分|ふん}かかりました。",
+          "options": ["ちなみに", "ところで", "すると", "したがって"],
+          "answer": 0,
+          "translation": { "en": "The new office is a five-minute walk from the station. Incidentally, the old office took fifteen minutes.", "zhHant": "新辦公室從車站走路五分鐘。順帶一提，以前的辦公室要走十五分鐘。" },
+          "explain": {
+            "en": "The second sentence stays on the same subject and adds an interesting extra detail, which is the job of ちなみに. ところで would start a new topic, すると reports what happened next, and したがって gives a logical result.",
+            "zhHant": "第二句停留在同一個話題上，補充一個有趣的細節，這正是「ちなみに」的功能。「ところで」會開啟新話題，「すると」敘述接著發生的事，「したがって」則表示邏輯上的結果。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-11",
+          "ask": { "en": "Which word best starts the last sentence of this notice?", "zhHant": "這則公告的最後一句，用哪個詞開頭最恰當？" },
+          "ja": "{書類|しょるい}は{金曜日|きんようび}までに{提出|ていしゅつ}してください。（　）、{提出|ていしゅつ}された{書類|しょるい}はお{返|かえ}しできませんので、ご{了承|りょうしょう}ください。",
+          "options": ["なお", "ちなみに", "それはそうと", "ところで"],
+          "answer": 0,
+          "translation": { "en": "Please hand in the documents by Friday. Please note that documents cannot be returned once submitted.", "zhHant": "文件請於星期五前繳交。另外，繳交後的文件恕不退還，敬請見諒。" },
+          "explain": {
+            "en": "A formal notice adds a practical rule with なお. ちなみに sounds too light for a rule the reader must accept, and それはそうと and ところで would announce a new topic, which this is not.",
+            "zhHant": "正式公告補充讀者必須遵守的規定時用「なお」。「ちなみに」對規定來說語氣太輕鬆；「それはそうと」「ところで」表示轉換到新話題，但這裡並不是新話題。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "genre-connectives",
+      "title": { "en": "Choosing connectives: essays, e-mails and the news", "zhHant": "依文體選接續詞：論說文、電子郵件和新聞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Each kind of text has favourite connectives, and recognising the pattern helps you follow N2 reading passages. An opinion essay builds its argument step by step: まず or {第一|だいいち}に for the first point, {次|つぎ}に and さらに for the next, {一方|いっぽう} for the other side, and このように or {以上|いじょう}のことから to sum up before the conclusion.",
+            "zhHant": "每種文章都有慣用的接續詞，認得這些模式有助於讀懂 N2 的閱讀文章。論說文一步一步建立論點：第一點用「まず」或「{第一|だいいち}に」，接下來用「{次|つぎ}に」「さらに」，另一方面用「{一方|いっぽう}」，結論前用「このように」或「{以上|いじょう}のことから」來歸納。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Business e-mails have their own set. さて moves from the opening greeting to the business, つきましては (\"accordingly, in connection with this\") turns the situation just described into a request or an announcement, and なお adds a final note. つきましては is a polite したがって for letters, and it is almost always followed by something the reader is asked to do.",
+            "zhHant": "商務郵件也有一套固定用語。「さて」從開頭的問候轉入正題，「つきましては」（因此、關於此事）把前面說明的情況轉成請求或通知，「なお」則在最後補充說明。「つきましては」是書信中禮貌版的「したがって」，後面幾乎都接請對方做的事。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "News reports keep the facts moving: また adds another fact, {一方|いっぽう} switches to another place or side, これに{対|たい}し introduces a response or an opposing view, and これを{受|う}けて (\"in response to this\") tells what someone did after an event.",
+            "zhHant": "新聞報導讓事實一件接一件推進：「また」補充另一項事實，「{一方|いっぽう}」轉到另一個地方或另一方，「これに{対|たい}し」引出回應或反對意見，「これを{受|う}けて」（對此）說明某人在事件發生後採取的行動。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Text", "zhHant": "文體" },
+            { "en": "Connectives", "zhHant": "接續詞" },
+            { "en": "Job", "zhHant": "功能" }
+          ],
+          "rows": [
+            [{ "en": "Essay", "zhHant": "論說文" }, "まず、{第一|だいいち}に、{次|つぎ}に、さらに", { "en": "list points in order", "zhHant": "依序列出論點" }],
+            [{ "en": "Essay", "zhHant": "論說文" }, "{一方|いっぽう}、それに{対|たい}して", { "en": "the other side", "zhHant": "另一方面" }],
+            [{ "en": "Essay", "zhHant": "論說文" }, "このように、{以上|いじょう}のことから", { "en": "sum up before the conclusion", "zhHant": "結論前的歸納" }],
+            [{ "en": "E-mail", "zhHant": "電子郵件" }, "さて", { "en": "from the greeting to the business", "zhHant": "從問候轉入正題" }],
+            [{ "en": "E-mail", "zhHant": "電子郵件" }, "つきましては", { "en": "from the situation to a request", "zhHant": "從情況說明轉到請求" }],
+            [{ "en": "E-mail", "zhHant": "電子郵件" }, "なお", { "en": "a final extra note", "zhHant": "最後的補充說明" }],
+            [{ "en": "News", "zhHant": "新聞" }, "また", { "en": "another fact", "zhHant": "另一項事實" }],
+            [{ "en": "News", "zhHant": "新聞" }, "これに{対|たい}し", { "en": "a response or an opposing view", "zhHant": "回應或反對意見" }],
+            [{ "en": "News", "zhHant": "新聞" }, "これを{受|う}けて", { "en": "what was done after an event", "zhHant": "事件後採取的行動" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "さて、{来月|らいげつ}{十日|とおか}に{新製品|しんせいひん}の{説明会|せつめいかい}を{開|ひら}くことになりました。つきましては、ぜひご{出席|しゅっせき}くださいますよう、お{願|ねが}い{申|もう}し{上|あ}げます。",
+              "en": "We will be holding a presentation of our new products on the 10th of next month. We would therefore be delighted if you could attend.",
+              "zhHant": "本公司將於下個月十日舉辦新產品說明會。因此，誠摯邀請您蒞臨參加。"
+            },
+            {
+              "ja": "{政府|せいふ}は{来年|らいねん}から{電気代|でんきだい}の{補助|ほじょ}を{終|お}えると{発表|はっぴょう}した。これに{対|たい}し、{企業|きぎょう}からは{反対|はんたい}の{声|こえ}が{上|あ}がっている。",
+              "en": "The government announced that it will stop helping with electricity bills from next year. Businesses have spoken out against this.",
+              "zhHant": "政府宣布明年起停止補助電費，對此，企業界出現了反對的聲音。"
+            },
+            {
+              "ja": "このように、{在宅勤務|ざいたくきんむ}には{良|よ}い{点|てん}も{問題点|もんだいてん}もある。",
+              "en": "As we have seen, working from home has both advantages and problems.",
+              "zhHant": "由此可知，在家工作有優點也有問題。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-conjunctions-12",
+          "ja": "{来月|らいげつ}、{事務所|じむしょ}を{移転|いてん}することになりました。（　）、{新|あたら}しい{住所|じゅうしょ}を{下記|かき}のとおりお{知|し}らせいたします。",
+          "options": ["つきましては", "ちなみに", "にもかかわらず", "それはそうと"],
+          "answer": 0,
+          "translation": { "en": "We will be moving our office next month. Accordingly, we would like to inform you of our new address below.", "zhHant": "本公司將於下個月遷移辦公室，特此將新地址通知如下。" },
+          "explain": {
+            "en": "In a business letter, つきましては turns the situation (the move) into the announcement that follows from it. ちなみに would make the new address sound like a bonus detail, にもかかわらず signals a contrast, and それはそうと changes the topic.",
+            "zhHant": "在商務書信中，「つきましては」把前面的情況（搬遷）轉成由此而來的通知。用「ちなみに」會讓新地址聽起來像額外的小知識，「にもかかわらず」表示轉折，「それはそうと」則是轉換話題。"
+          }
+        },
+        {
+          "id": "n2-q-conjunctions-13",
+          "ja": "{大雪|おおゆき}で{高速道路|こうそくどうろ}が{通行止|つうこうど}めになった。（　）、{市|し}は{臨時|りんじ}のバスを{運行|うんこう}している。",
+          "options": ["これを{受|う}けて", "ちなみに", "もっとも", "とはいえ"],
+          "answer": 0,
+          "translation": { "en": "The expressway was closed because of heavy snow. In response, the city is running extra buses.", "zhHant": "高速公路因大雪封閉，對此，市政府正在加開臨時公車。" },
+          "explain": {
+            "en": "The city's action is a response to the road closure, which is what これを{受|う}けて introduces in the news. ちなみに adds a bonus detail, and もっとも and とはいえ limit or contrast with what came before.",
+            "zhHant": "市政府的行動是針對道路封閉的回應，新聞中用「これを{受|う}けて」來引出。「ちなみに」補充額外的小知識，「もっとも」「とはいえ」則是對前文加以保留或轉折。"
+          }
+        }
+      ]
+    }
+  ]
+}

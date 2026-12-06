@@ -1,0 +1,251 @@
+[
+  {
+    "id": "n2-ls-008",
+    "format": "point",
+    "title": { "en": "Turning down a job abroad", "zhHant": "拒絕去海外工作" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はどうしてシンガポールで{働|はたら}く{話|はなし}を{断|ことわ}りましたか。",
+    "script": [
+      { "speaker": "F", "ja": "{聞|き}いたよ。シンガポールの{支社|ししゃ}に{行|い}く{話|はなし}、{断|ことわ}ったんだって？もったいない。" },
+      { "speaker": "M", "ja": "うん、まあね。" },
+      { "speaker": "F", "ja": "やっぱり{英語|えいご}が{心配|しんぱい}だったとか？" },
+      { "speaker": "M", "ja": "いや、{英語|えいご}は{学生|がくせい}のころ{留学|りゅうがく}してたし、そんなに{不安|ふあん}はないんだ。" },
+      { "speaker": "F", "ja": "じゃあ、{家族|かぞく}のこと？{奥|おく}さん、こっちで{仕事|しごと}してるもんね。" },
+      { "speaker": "M", "ja": "それが、{妻|つま}はむしろ{行|い}こうって{言|い}ってくれたんだよ。{家|いえ}でできる{仕事|しごと}だから、{向|む}こうでも{続|つづ}けられるって。" },
+      { "speaker": "F", "ja": "へえ。じゃあ、{向|む}こうの{生活|せいかつ}？{物価|ぶっか}がすごく{高|たか}いって{聞|き}くけど。" },
+      { "speaker": "M", "ja": "{家賃|やちん}は{会社|かいしゃ}が{出|だ}してくれるから、それも{問題|もんだい}ないんだ。" },
+      { "speaker": "F", "ja": "じゃあ、なんで？" },
+      { "speaker": "M", "ja": "{今|いま}、{新|あたら}しい{予約|よやく}システムを{作|つく}ってるだろう？あれ、{最初|さいしょ}から{僕|ぼく}が{担当|たんとう}してて、{来年|らいねん}の{春|はる}にやっと{完成|かんせい}するんだ。" },
+      { "speaker": "F", "ja": "ああ、あのプロジェクトね。" },
+      { "speaker": "M", "ja": "{途中|とちゅう}で{人|ひと}に{任|まか}せるのは、どうしてもいやでさ。{最後|さいご}までやり{抜|ぬ}きたいんだよ。{海外|かいがい}は、{終|お}わってからでもチャンスはあると{思|おも}うし。" },
+      { "speaker": "F", "ja": "そっか。{中村|なかむら}さんらしいね。" }
+    ],
+    "options": ["{英語|えいご}に{自信|じしん}がないから", "{今|いま}の{仕事|しごと}を{最後|さいご}までやりたいから", "{奥|おく}さんが{反対|はんたい}したから", "{向|む}こうは{生活|せいかつ}にお{金|かね}がかかるから"],
+    "answer": 1,
+    "translation": {
+      "en": "At a company, a woman and a man are talking.\nWhy did the man turn down the offer to work in Singapore?\nWoman: I heard you turned down the offer to go to the Singapore branch. What a waste.\nMan: Yeah, well.\nWoman: Were you worried about your English after all?\nMan: No, I studied abroad when I was a student, so I'm not that worried about English.\nWoman: Then was it your family? Your wife works here, doesn't she?\nMan: Actually, my wife was the one who said we should go. Her work is something she can do from home, so she could keep doing it there.\nWoman: Huh. Then was it life over there? I hear things are really expensive.\nMan: The company would pay the rent, so that's not a problem either.\nWoman: Then why?\nMan: You know I'm building the new booking system right now? I've been in charge of it from the start, and it's finally going to be finished next spring.\nWoman: Oh, that project.\nMan: I really don't want to hand it over to someone halfway through. I want to see it through to the end. And I think there'll still be chances to go abroad after it's done.\nWoman: I see. That's so like you, Nakamura-san.",
+      "zhHant": "公司裡，女人和男人正在說話。\n男人為什麼拒絕了去新加坡工作的機會？\n女：我聽說了，你拒絕了去新加坡分公司的機會？好可惜。\n男：嗯，算是吧。\n女：果然是擔心英文嗎？\n男：不是，英文的話，我學生時代留學過，沒有那麼擔心。\n女：那是家人的關係？你太太在這邊有工作嘛。\n男：其實我太太反而說我們去吧。她的工作在家就能做，所以到那邊也能繼續。\n女：喔？那是那邊的生活嗎？聽說物價非常高。\n男：房租公司會出，所以那也沒問題。\n女：那到底是為什麼？\n男：我現在不是在做新的預約系統嗎？那個從一開始就是我負責的，明年春天終於要完成了。\n女：啊，那個專案啊。\n男：做到一半交給別人，我實在不願意。我想堅持做到最後。去海外的話，我想等做完之後還是會有機會的。\n女：這樣啊。真像你中村的作風。"
+    },
+    "explain": {
+      "en": "The woman suggests several reasons, and he rejects each one: his English is fine because he studied abroad, his wife actually wanted to go, and the company would pay the rent. The real reason is the booking system he has been in charge of from the start, which will be finished next spring: he does not want to hand it over halfway and wants to see it through (やり{抜|ぬ}きたい).",
+      "zhHant": "女人猜了好幾個原因，他都一一否定：他留學過，英文沒問題；太太反而想去；房租公司會出。真正的原因是他從一開始就負責、明年春天就要完成的預約系統，他不想做到一半交給別人，想「やり{抜|ぬ}きたい」（堅持做到最後）。"
+    }
+  },
+  {
+    "id": "n2-ls-009",
+    "format": "point",
+    "title": { "en": "Why the new lunch isn't selling", "zhHant": "新便當為什麼賣不好" },
+    "setup": "{会社|かいしゃ}で{課長|かちょう}と{女|おんな}の{社員|しゃいん}が{新|あたら}しいお{弁当|べんとう}の{売|う}り{上|あ}げについて{話|はな}しています。",
+    "question": "{女|おんな}の{社員|しゃいん}は、{売|う}り{上|あ}げが{伸|の}びない{一番|いちばん}の{原因|げんいん}は{何|なん}だと{言|い}っていますか。",
+    "script": [
+      { "speaker": "M", "ja": "{先月|せんげつ}{出|だ}した{新|あたら}しいお{弁当|べんとう}、{売|う}り{上|あ}げが{目標|もくひょう}の{半分|はんぶん}ぐらいだね。やっぱり{値段|ねだん}が{高|たか}すぎたのかな。" },
+      { "speaker": "F", "ja": "{私|わたし}も{最初|さいしょ}はそう{思|おも}ったんですが、ほかの{店|みせ}の{似|に}たようなお{弁当|べんとう}と{比|くら}べても、それほど{高|たか}くはないんです。" },
+      { "speaker": "M", "ja": "そうか。じゃあ、{味|あじ}かな。" },
+      { "speaker": "F", "ja": "それが、アンケートでは、{味|あじ}の{評価|ひょうか}はむしろ{高|たか}いんです。「また{食|た}べたい」という{声|こえ}もたくさんありました。" },
+      { "speaker": "M", "ja": "じゃあ、どうして{売|う}れないんだろう。{宣伝|せんでん}が{足|た}りなかったのかな。" },
+      { "speaker": "F", "ja": "コマーシャルも{流|なが}しましたし、{知|し}っている{人|ひと}は{多|おお}いと{思|おも}います。{問題|もんだい}は、お{店|みせ}に{並|なら}ぶ{時間|じかん}なんです。" },
+      { "speaker": "M", "ja": "{時間|じかん}？" },
+      { "speaker": "F", "ja": "はい。{工場|こうじょう}から{届|とど}くのが{毎日|まいにち}1{時|じ}{過|す}ぎで、お{昼|ひる}に{買|か}いに{来|く}るお{客|きゃく}さんに{間|ま}に{合|あ}っていないんです。" },
+      { "speaker": "M", "ja": "なるほど。{昼休|ひるやす}みに{買|か}えないんじゃ、{売|う}れるわけがないね。" },
+      { "speaker": "F", "ja": "ええ。{夕方|ゆうがた}には{売|う}り{切|き}れるお{店|みせ}も{多|おお}いので、{商品|しょうひん}そのものに{問題|もんだい}があるわけではないと{思|おも}います。" },
+      { "speaker": "M", "ja": "わかった。じゃあ、{工場|こうじょう}と{届|とど}ける{時間|じかん}について{相談|そうだん}してみよう。" }
+    ],
+    "options": ["{値段|ねだん}が{高|たか}いこと", "{味|あじ}の{評価|ひょうか}が{低|ひく}いこと", "{宣伝|せんでん}が{足|た}りないこと", "お{昼|ひる}に{店|みせ}に{並|なら}んでいないこと"],
+    "answer": 3,
+    "translation": {
+      "en": "At a company, a section chief and a female employee are talking about sales of a new boxed lunch.\nWhat does the employee say is the main reason sales are not growing?\nMan: The new boxed lunch we launched last month: sales are only about half of the target. I guess the price was too high after all.\nWoman: I thought so too at first, but even compared with similar lunches at other shops, it isn't that expensive.\nMan: I see. Then is it the taste?\nWoman: Actually, in the survey, the taste was rated rather highly. Lots of people said they'd like to eat it again.\nMan: Then why isn't it selling? Wasn't there enough advertising?\nWoman: We ran commercials too, and I think plenty of people know about it. The problem is the time it reaches the shelves.\nMan: The time?\nWoman: Yes. It arrives from the factory after one o'clock every day, so it's too late for customers who come to buy at lunchtime.\nMan: I see. If people can't buy it during their lunch break, of course it won't sell.\nWoman: Right. Many shops sell out by the evening, so I don't think there's a problem with the product itself.\nMan: Got it. Then let's talk to the factory about the delivery time.",
+      "zhHant": "公司裡，課長和女職員正在談新便當的銷售額。\n女職員說銷售額成長不起來的最大原因是什麼？\n男：上個月推出的新便當，銷售額只有目標的一半左右呢。果然是價格太高了嗎？\n女：我一開始也這麼想，但跟其他店類似的便當比起來，其實並沒有那麼貴。\n男：這樣啊。那是味道嗎？\n女：其實問卷調查裡，味道的評價反而很高。也有很多人說『還想再吃』。\n男：那為什麼賣不好呢？是宣傳不夠嗎？\n女：我們也播了廣告，我想知道的人很多。問題在於擺上店裡貨架的時間。\n男：時間？\n女：是的。從工廠送到店裡每天都是一點多，趕不上中午來買的客人。\n男：原來如此。午休時間買不到的話，當然賣不出去。\n女：對。很多店到了傍晚就賣完了，所以我認為商品本身並沒有問題。\n男：我知道了。那我們跟工廠商量一下送貨時間吧。"
+    },
+    "explain": {
+      "en": "The chief guesses the price, the taste and the advertising, and the employee rejects each: it is no more expensive than similar lunches, the taste is rated highly, and many people know it from the commercials. The problem is timing: the lunches arrive after one o'clock (1{時|じ}{過|す}ぎ), too late for lunchtime shoppers. Selling out by the evening shows that the product itself is fine.",
+      "zhHant": "課長猜了價格、味道和宣傳，女職員一一否定：價格和類似的便當差不多，味道評價很高，看過廣告的人也很多。問題在時間：便當「1{時|じ}{過|す}ぎ」（一點多）才送到，趕不上中午來買的客人。傍晚就賣完，也說明商品本身沒有問題。"
+    }
+  },
+  {
+    "id": "n2-ls-010",
+    "format": "point",
+    "title": { "en": "Before studying in Germany", "zhHant": "去德國留學之前" },
+    "setup": "{大学|だいがく}で{男|おとこ}の{学生|がくせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}が{一番|いちばん}{心配|しんぱい}していることは{何|なん}ですか。",
+    "script": [
+      { "speaker": "M", "ja": "{来月|らいげつ}からドイツだよね。{準備|じゅんび}は{進|すす}んでる？" },
+      { "speaker": "F", "ja": "うん、ビザも{取|と}れたし、{飛行機|ひこうき}のチケットも{予約|よやく}したよ。" },
+      { "speaker": "M", "ja": "すごいじゃん。でも、ドイツ{語|ご}は{大丈夫|だいじょうぶ}なの？" },
+      { "speaker": "F", "ja": "{授業|じゅぎょう}は{英語|えいご}だから、そっちはなんとかなると{思|おも}う。{生活|せいかつ}に{困|こま}らない{程度|ていど}のドイツ{語|ご}は、こっちで{勉強|べんきょう}してきたし。" },
+      { "speaker": "M", "ja": "じゃあ、{住|す}むところ？もう{決|き}まってるの？" },
+      { "speaker": "F", "ja": "うん、{大学|だいがく}の{寮|りょう}に{住|す}めることになったんだ。" },
+      { "speaker": "M", "ja": "じゃあ、{何|なに}も{心配|しんぱい}ないじゃん。" },
+      { "speaker": "F", "ja": "それがね、{向|む}こうの{大学|だいがく}で{取|と}った{単位|たんい}が、こっちで{認|みと}めてもらえるかどうか、まだはっきりしないの。" },
+      { "speaker": "M", "ja": "え、そうなの？" },
+      { "speaker": "F", "ja": "うん。もし{認|みと}められなかったら、{卒業|そつぎょう}が{一年|いちねん}{遅|おく}れちゃう。{就職|しゅうしょく}のこともあるし、それだけは{避|さ}けたいんだよね。" },
+      { "speaker": "M", "ja": "{学部|がくぶ}の{事務室|じむしつ}には{聞|き}いてみた？" },
+      { "speaker": "F", "ja": "{事務室|じむしつ}では{先生|せんせい}に{聞|き}いてって{言|い}われて。{来週|らいしゅう}、{留学|りゅうがく}の{担当|たんとう}の{先生|せんせい}に{相談|そうだん}できることになってるから、そこで{確認|かくにん}するつもり。" }
+    ],
+    "options": ["{留学先|りゅうがくさき}で{取|と}った{単位|たんい}が{認|みと}められるか", "ドイツ{語|ご}で{生活|せいかつ}できるか", "{英語|えいご}の{授業|じゅぎょう}についていけるか", "{大学|だいがく}の{寮|りょう}に{住|す}めるか"],
+    "answer": 0,
+    "translation": {
+      "en": "At a university, a male student and a female student are talking.\nWhat is the female student most worried about?\nMan: You're off to Germany next month, right? How are the preparations going?\nWoman: Good. I got my visa, and I've booked my plane ticket too.\nMan: That's great. But is your German OK?\nWoman: The classes are in English, so I think that part will be fine. And I've studied enough German here to get by in daily life.\nMan: Then is it where you'll live? Is that decided already?\nWoman: Yes, I got a place in the university dormitory.\nMan: Then there's nothing to worry about.\nWoman: Well, actually, it's still not clear whether the credits I earn at the university there will be recognized here.\nMan: Oh, really?\nWoman: Yeah. If they aren't recognized, I'll graduate a year late. I also have job hunting to think about, so that's the one thing I want to avoid.\nMan: Have you asked the faculty office?\nWoman: The office told me to ask a professor. Next week I get to talk with the professor in charge of study abroad, so I plan to check then.",
+      "zhHant": "大學裡，男學生和女學生正在說話。\n女學生最擔心的是什麼？\n男：妳下個月就要去德國了吧？準備得怎麼樣了？\n女：嗯，簽證也拿到了，機票也訂好了。\n男：很厲害嘛。不過德文沒問題嗎？\n女：上課是用英文，所以那部分應該還應付得來。日常生活夠用的德文，我也在這邊學過了。\n男：那是住的地方嗎？已經決定了嗎？\n女：嗯，確定可以住學校的宿舍了。\n男：那不就什麼都不用擔心了嘛。\n女：問題是，我在那邊大學修的學分，回來能不能被承認，現在還不確定。\n男：咦，是這樣嗎？\n女：嗯。萬一不被承認，就會晚一年畢業。還有找工作的事，所以只有這個我絕對想避免。\n男：妳問過系辦了嗎？\n女：系辦叫我去問老師。下週我可以跟負責留學的老師商量，打算到時候確認。"
+    },
+    "explain": {
+      "en": "The male student asks about her German and where she will live, but she has those covered: the classes are in English, she has studied everyday German, and she has a dormitory place. What she is really worried about comes after それがね: whether the credits from the German university will be recognized at home ({単位|たんい}が…{認|みと}めてもらえるかどうか). If not, she will graduate a year late.",
+      "zhHant": "男學生問了德文和住的地方，但這些她都已經準備好了：上課用英文，日常德文也學過，宿舍也確定了。她真正擔心的事在「それがね」之後：在德國修的學分回來能不能被承認（「{単位|たんい}が…{認|みと}めてもらえるかどうか」）。如果不被承認，就會晚一年畢業。"
+    }
+  },
+  {
+    "id": "n2-ls-011",
+    "format": "point",
+    "title": { "en": "Deciding not to move", "zhHant": "決定不搬家" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}が{引|ひ}っ{越|こ}しをやめた{一番|いちばん}の{理由|りゆう}は{何|なん}ですか。",
+    "script": [
+      { "speaker": "M", "ja": "{田中|たなか}さん、{引|ひ}っ{越|こ}すって{言|い}ってなかった？もう{新|あたら}しい{部屋|へや}、{決|き}まったの？" },
+      { "speaker": "F", "ja": "ううん、{結局|けっきょく}やめたの。" },
+      { "speaker": "M", "ja": "え、どうして？{会社|かいしゃ}から{遠|とお}いのがいやだって{言|い}ってたじゃない。" },
+      { "speaker": "F", "ja": "うん。でも、{来月|らいげつ}から{週|しゅう}に{三日|みっか}は{家|いえ}で{仕事|しごと}できることになったでしょう？{通|かよ}う{日|ひ}が{減|へ}るなら、まあいいかなって。" },
+      { "speaker": "M", "ja": "ああ、なるほど。それでやめたんだ。" },
+      { "speaker": "F", "ja": "うーん、それだけだったら、まだ{迷|まよ}ってたと{思|おも}う。おおやさんが、{来年|らいねん}から{家賃|やちん}を{少|すこ}し{下|さ}げてくれるって{言|い}ってくれたのもあるけど。" },
+      { "speaker": "M", "ja": "へえ、{珍|めずら}しいね。" },
+      { "speaker": "F", "ja": "でしょう？{長|なが}く{住|す}んでるから、このまま{住|す}み{続|つづ}けてほしいんだって。でも、{一番|いちばん}{大|おお}きかったのは、{駅前|えきまえ}に{大|おお}きな{病院|びょういん}ができることなの。" },
+      { "speaker": "M", "ja": "{病院|びょういん}？" },
+      { "speaker": "F", "ja": "うちの{母|はは}が{近|ちか}くに{住|す}んでて、{足|あし}が{悪|わる}いのよ。{今|いま}までは{隣|となり}の{町|まち}の{病院|びょういん}まで{私|わたし}が{車|くるま}で{連|つ}れて{行|い}ってたんだけど、これからは{母|はは}が{一人|ひとり}で{歩|ある}いて{通|かよ}えるようになるから。" },
+      { "speaker": "M", "ja": "そうか。お{母|かあ}さんのことを{考|かんが}えたら、{今|いま}のところが{一番|いちばん}ってわけだ。" },
+      { "speaker": "F", "ja": "そういうこと。" }
+    ],
+    "options": ["{会社|かいしゃ}に{通|かよ}う{日|ひ}が{減|へ}るから", "{家賃|やちん}が{安|やす}くなるから", "{母親|ははおや}が{病院|びょういん}に{通|かよ}いやすくなるから", "おおやさんに{頼|たの}まれたから"],
+    "answer": 2,
+    "translation": {
+      "en": "At a company, a man and a woman are talking.\nWhat is the main reason the woman decided not to move?\nMan: Tanaka-san, didn't you say you were moving? Have you found a new place yet?\nWoman: No, in the end I decided not to.\nMan: What? Why? You said you hated being so far from the office.\nWoman: Yeah. But from next month we can work from home three days a week, remember? If I'm commuting on fewer days, I thought, well, it's OK.\nMan: Oh, I see. So that's why you gave up the idea.\nWoman: Hmm, if that were all, I'd probably still be undecided. There's also the fact that my landlord said the rent would go down a little from next year.\nMan: Wow, that's unusual.\nWoman: Isn't it? Because I've lived there a long time, the landlord wants me to stay on. But the biggest thing is that a big hospital is opening in front of the station.\nMan: A hospital?\nWoman: My mother lives nearby, and she has bad legs. Until now I've been driving her to a hospital in the next town, but from now on she'll be able to walk there on her own.\nMan: I see. When you think about your mother, where you live now is the best place.\nWoman: Exactly.",
+      "zhHant": "公司裡，男人和女人正在說話。\n女人不搬家的最大理由是什麼？\n男：田中，妳不是說要搬家嗎？新房子已經決定了嗎？\n女：沒有，結果不搬了。\n男：咦，為什麼？妳不是說離公司太遠很討厭嗎？\n女：嗯。不過下個月開始，一週有三天可以在家工作了，對吧？既然通勤的天數變少，我就想，那也還好啦。\n男：啊，原來如此。所以才不搬了啊。\n女：嗯……如果只是這樣，我應該還在猶豫吧。房東說明年開始會稍微降房租，也是原因之一。\n男：喔，真少見。\n女：對吧？因為我住很久了，房東希望我繼續住下去。不過，影響最大的是車站前要開一家大醫院。\n男：醫院？\n女：我媽媽住在附近，她的腳不好。以前都是我開車載她去隔壁鎮的醫院，以後她就可以自己走路去看病了。\n男：這樣啊。考慮到妳媽媽的話，現在住的地方是最好的。\n女：就是這樣。"
+    },
+    "explain": {
+      "en": "Working from home three days a week and the lower rent both play a part, but she says the first alone would have left her undecided, and the rent is mentioned only as an extra. The deciding point comes after {一番|いちばん}{大|おお}きかったのは: a big hospital is opening by the station, so her mother, who lives nearby and has bad legs, will be able to walk there on her own. The landlord wanting her to stay only explains the rent cut; it is not her reason.",
+      "zhHant": "一週三天在家工作和降房租都有影響，但她說如果只有前者她還會猶豫，降房租也只是附帶的原因。決定性的理由在「{一番|いちばん}{大|おお}きかったのは」之後：車站前要開大醫院，住在附近、腳不好的媽媽以後可以自己走路去看病。房東希望她續住只是降房租的原因，不是她不搬家的理由。"
+    }
+  },
+  {
+    "id": "n2-ls-012",
+    "format": "point",
+    "title": { "en": "Feedback on a report", "zhHant": "報告的講評" },
+    "setup": "{大学|だいがく}で{先生|せんせい}と{男|おとこ}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{先生|せんせい}は、{学生|がくせい}のレポートの{一番|いちばん}の{問題|もんだい}は{何|なん}だと{言|い}っていますか。",
+    "script": [
+      { "speaker": "M", "ja": "{先生|せんせい}、{先週|せんしゅう}{出|だ}したレポートのことで{伺|うかが}ったんですが。{評価|ひょうか}が{思|おも}ったより{低|ひく}くて…。" },
+      { "speaker": "F", "ja": "ああ、{山下|やました}くんね。どうぞ、{座|すわ}って。{長|なが}さが{足|た}りなかったと{思|おも}ったんですか。" },
+      { "speaker": "M", "ja": "はい。ほかの{人|ひと}より{短|みじか}かったので、それかなと。" },
+      { "speaker": "F", "ja": "{長|なが}さは{決|き}められた{分量|ぶんりょう}を{超|こ}えていたので、{問題|もんだい}ありませんよ。" },
+      { "speaker": "M", "ja": "じゃあ、{漢字|かんじ}の{間違|まちが}いが{多|おお}かったとか…。" },
+      { "speaker": "F", "ja": "たしかにいくつかありましたけど、それで{点|てん}を{引|ひ}いたりはしていません。" },
+      { "speaker": "M", "ja": "そうですか…。" },
+      { "speaker": "F", "ja": "{一番|いちばん}{気|き}になったのはね、{自分|じぶん}の{意見|いけん}と、{本|ほん}に{書|か}いてあったことの{区別|くべつ}がついていないところです。どこからが{山下|やました}くんの{考|かんが}えなのか、{読|よ}んでいてわからないんです。" },
+      { "speaker": "M", "ja": "あ…。{引用|いんよう}の{書|か}き{方|かた}、ですか。" },
+      { "speaker": "F", "ja": "そう。よく{調|しら}べてあるだけに、もったいなかったですね。{次|つぎ}からは、どの{本|ほん}のどこに{書|か}いてあったか、きちんと{示|しめ}すこと。" },
+      { "speaker": "M", "ja": "わかりました。{気|き}をつけます。" },
+      { "speaker": "F", "ja": "それから、{結論|けつろん}がちょっと{短|みじか}いかな。でも、それは{大|おお}きな{問題|もんだい}じゃありません。" }
+    ],
+    "options": ["レポートが{短|みじか}いこと", "{漢字|かんじ}の{間違|まちが}いが{多|おお}いこと", "{結論|けつろん}が{短|みじか}いこと", "{自分|じぶん}の{考|かんが}えと{本|ほん}の{内容|ないよう}の{区別|くべつ}がないこと"],
+    "answer": 3,
+    "translation": {
+      "en": "At a university, a professor and a male student are talking.\nWhat does the professor say is the biggest problem with the student's report?\nMan: Professor, I came to ask about the report I handed in last week. The grade was lower than I expected...\nWoman: Ah, Yamashita-kun. Please, have a seat. Did you think it wasn't long enough?\nMan: Yes. It was shorter than other people's, so I thought maybe that was it.\nWoman: It was over the required length, so the length is no problem.\nMan: Then maybe I made a lot of kanji mistakes...\nWoman: There were certainly a few, but I didn't take off points for them.\nMan: I see...\nWoman: What bothered me most is that you don't separate your own opinions from what was written in books. Reading it, I can't tell where your own thinking begins.\nMan: Oh... You mean the way I quoted sources?\nWoman: Yes. It's a shame, especially since you researched it so well. From now on, show clearly which book and where in it something was written.\nMan: I understand. I'll be careful.\nWoman: Also, the conclusion is a little short. But that's not a big problem.",
+      "zhHant": "大學裡，老師和男學生正在說話。\n老師說學生報告最大的問題是什麼？\n男：老師，我是來請教上週交的報告的事。分數比我想的低……\n女：啊，山下啊。請坐。你以為是長度不夠嗎？\n男：是的。因為比別人短，我想是不是這個原因。\n女：長度已經超過規定的分量了，所以沒有問題喔。\n男：那是漢字錯太多……\n女：的確有幾個錯字，但我沒有因此扣分。\n男：這樣啊……\n女：我最在意的是，你自己的意見和書上寫的內容沒有區分開來。讀的時候，我看不出從哪裡開始是你自己的想法。\n男：啊……是引用的寫法嗎？\n女：對。正因為你資料查得很充分，所以更可惜了。下次開始，要清楚標明是哪本書的哪裡寫的。\n男：我知道了。我會注意的。\n女：還有，結論有點短。不過那不是什麼大問題。"
+    },
+    "explain": {
+      "en": "The student guesses the length and the kanji mistakes, but the report was over the required length and no points were taken off for the mistakes. The short conclusion comes up at the end, but it is {大|おお}きな{問題|もんだい}じゃありません (not a big problem). What bothered the professor most ({一番|いちばん}{気|き}になったのは) is that the student's own opinions cannot be told apart from what he read in books.",
+      "zhHant": "學生猜是長度和漢字錯誤，但報告已超過規定的分量，錯字也沒有扣分。最後提到的結論太短則「{大|おお}きな{問題|もんだい}じゃありません」（不是大問題）。老師「{一番|いちばん}{気|き}になったのは」（最在意的）是學生自己的意見和書上的內容分不清楚。"
+    }
+  },
+  {
+    "id": "n2-ls-013",
+    "format": "point",
+    "title": { "en": "A new place for the meeting", "zhHant": "更換會議地點" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{話|はな}しています。",
+    "question": "{男|おとこ}の{人|ひと}はどうして{会議|かいぎ}の{場所|ばしょ}を{変|か}えましたか。",
+    "script": [
+      { "speaker": "F", "ja": "{佐藤|さとう}くん、{来週|らいしゅう}の{取引先|とりひきさき}との{会議|かいぎ}、{場所|ばしょ}を{変|か}えたんだって？" },
+      { "speaker": "M", "ja": "はい。{本社|ほんしゃ}の{大会議室|だいかいぎしつ}の{予定|よてい}だったんですが、{駅前|えきまえ}のホテルの{会議室|かいぎしつ}を{借|か}りることにしました。" },
+      { "speaker": "F", "ja": "{大会議室|だいかいぎしつ}、ほかの{部|ぶ}に{取|と}られちゃったの？" },
+      { "speaker": "M", "ja": "いえ、{予約|よやく}はちゃんと{取|と}れていたんです。" },
+      { "speaker": "F", "ja": "じゃあ、{人数|にんずう}が{増|ふ}えて、{入|はい}りきらなくなったとか？" },
+      { "speaker": "M", "ja": "それも{違|ちが}うんです。{二十人|にじゅうにん}ぐらいなので、{大会議室|だいかいぎしつ}でじゅうぶんなんですが。" },
+      { "speaker": "F", "ja": "じゃあ、どうして？ホテルだと、お{金|かね}もかかるでしょう。" },
+      { "speaker": "M", "ja": "ええ。{実|じつ}は、{取引先|とりひきさき}の{社長|しゃちょう}もいらっしゃることになりまして。" },
+      { "speaker": "F", "ja": "{社長|しゃちょう}が{来|く}るから、{立派|りっぱ}な{場所|ばしょ}にしたってこと？" },
+      { "speaker": "M", "ja": "いえ、そういうわけじゃないんです。{社長|しゃちょう}は{今|いま}、{足|あし}のけがで{車|くるま}いすを{使|つか}っていらっしゃるそうで。うちのビルは{古|ふる}くて、エレベーターがないじゃないですか。" },
+      { "speaker": "F", "ja": "ああ、そうか。{大会議室|だいかいぎしつ}は{四階|よんかい}で、{階段|かいだん}しかないもんね。" },
+      { "speaker": "M", "ja": "はい。ホテルなら、{入|い}り{口|ぐち}から{会議室|かいぎしつ}まで{車|くるま}いすのまま{行|い}けるので。" },
+      { "speaker": "F", "ja": "なるほど、いい{判断|はんだん}だね。{費用|ひよう}のことは、{私|わたし}から{部長|ぶちょう}に{話|はな}しておくよ。" }
+    ],
+    "options": ["{参加者|さんかしゃ}が{増|ふ}えて{入|はい}りきらないから", "{取引先|とりひきさき}の{社長|しゃちょう}が{階段|かいだん}を{上|あ}がれないから", "{大会議室|だいかいぎしつ}が{予約|よやく}できなかったから", "{立派|りっぱ}な{場所|ばしょ}で{社長|しゃちょう}を{迎|むか}えたいから"],
+    "answer": 1,
+    "translation": {
+      "en": "At a company, a woman and a man are talking.\nWhy did the man change the place of the meeting?\nWoman: Sato-kun, I heard you changed the place for next week's meeting with our client?\nMan: Yes. It was going to be in the large meeting room at head office, but I've decided to rent a meeting room at the hotel in front of the station.\nWoman: Did another department take the large meeting room?\nMan: No, the booking was properly made.\nWoman: Then did the number of people grow so that it won't fit everyone?\nMan: That's not it either. It's about twenty people, so the large meeting room is big enough.\nWoman: Then why? A hotel costs money, you know.\nMan: Yes. Actually, it turns out the client's president will be coming too.\nWoman: You mean you picked a fancy place because the president is coming?\nMan: No, it's not that. Apparently the president is using a wheelchair right now because of a leg injury. And our building is old and has no elevator, right?\nWoman: Oh, I see. The large meeting room is on the fourth floor, and there are only stairs.\nMan: Yes. At the hotel, the president can go from the entrance to the meeting room without leaving the wheelchair.\nWoman: I see, good call. I'll talk to the department manager about the cost.",
+      "zhHant": "公司裡，女人和男人正在說話。\n男人為什麼改了會議的地點？\n女：佐藤，聽說你把下週跟客戶開會的地點改了？\n男：是的。本來預定在總公司的大會議室，但我決定改租車站前飯店的會議室。\n女：大會議室被其他部門搶走了嗎？\n男：不是，預約有確實訂到。\n女：那是人數增加，坐不下了嗎？\n男：也不是。大約二十個人，大會議室就很夠了。\n女：那是為什麼？在飯店的話也要花錢吧。\n男：是的。其實是客戶的社長也決定要來。\n女：意思是因為社長要來，所以選了比較氣派的地方？\n男：不，不是那樣的。聽說社長現在因為腳受傷，正在坐輪椅。我們的大樓很舊，又沒有電梯不是嗎？\n女：啊，原來如此。大會議室在四樓，只有樓梯嘛。\n男：是的。在飯店的話，從入口到會議室都可以坐著輪椅直接過去。\n女：原來如此，判斷得很好。費用的事我會跟部長說。"
+    },
+    "explain": {
+      "en": "The booking was fine and twenty people fit in the large room, so neither of those is the reason. The woman then guesses he wanted a grander place for the president, but he denies it (そういうわけじゃないんです). The president is using a wheelchair, and the large room is on the fourth floor of a building with no elevator, so the president could not get up the stairs; at the hotel the president can reach the room in the wheelchair.",
+      "zhHant": "大會議室有訂到，二十個人也坐得下，所以都不是原因。女人接著以為是社長要來所以選氣派的地方，但他否定了（「そういうわけじゃないんです」）。客戶的社長正在坐輪椅，而大會議室在沒有電梯的大樓四樓，社長沒辦法爬樓梯；在飯店的話，社長可以坐著輪椅直接到會議室。"
+    }
+  },
+  {
+    "id": "n2-ls-014",
+    "format": "point",
+    "title": { "en": "Training for new employees", "zhHant": "新進員工研習" },
+    "setup": "{会社|かいしゃ}で{部長|ぶちょう}と{女|おんな}の{社員|しゃいん}が{新入社員|しんにゅうしゃいん}の{研修|けんしゅう}について{話|はな}しています。",
+    "question": "{部長|ぶちょう}が{一番|いちばん}{心配|しんぱい}していることは{何|なん}ですか。",
+    "script": [
+      { "speaker": "F", "ja": "{部長|ぶちょう}、{来月|らいげつ}の{新入社員|しんにゅうしゃいん}{研修|けんしゅう}のスケジュールなんですが、こちらでよろしいでしょうか。" },
+      { "speaker": "M", "ja": "ありがとう。うん、よくできてるね。{今年|ことし}は{人数|にんずう}が{去年|きょねん}の{倍|ばい}だけど、{会場|かいじょう}は{大丈夫|だいじょうぶ}？" },
+      { "speaker": "F", "ja": "はい。{研修|けんしゅう}センターの{一番|いちばん}{大|おお}きい{部屋|へや}を、{三日間|みっかかん}{押|お}さえてあります。" },
+      { "speaker": "M", "ja": "そう。{講師|こうし}のほうは？" },
+      { "speaker": "F", "ja": "{各部|かくぶ}の{課長|かちょう}に{一時間|いちじかん}ずつお{願|ねが}いして、{皆|みな}さんに{引|ひ}き{受|う}けていただきました。" },
+      { "speaker": "M", "ja": "さすがだね。ただ、ちょっと{気|き}になっているのは、{最後|さいご}の{日|ひ}のグループ{発表|はっぴょう}なんだ。" },
+      { "speaker": "F", "ja": "{時間|じかん}が{足|た}りない、ということでしょうか。" },
+      { "speaker": "M", "ja": "いや、{時間|じかん}はこれでじゅうぶんだと{思|おも}う。そうじゃなくて、{去年|きょねん}は、テーマを{当日|とうじつ}の{朝|あさ}に{伝|つた}えたら、{準備|じゅんび}する{時間|じかん}がなくて、ほとんどのグループがネットで{調|しら}べたことをそのまま{読|よ}むだけになってしまってね。" },
+      { "speaker": "F", "ja": "ああ、そうだったんですか。" },
+      { "speaker": "M", "ja": "せっかくの{研修|けんしゅう}なのに、{自分|じぶん}たちで{考|かんが}える{機会|きかい}にならないんじゃ{意味|いみ}がないだろう。{今年|ことし}も{同|おな}じことにならないか、それが{心配|しんぱい}でね。" },
+      { "speaker": "F", "ja": "でしたら、テーマを{一日目|いちにちめ}に{伝|つた}えて、{三日|みっか}かけて{準備|じゅんび}してもらうのはいかがでしょうか。" },
+      { "speaker": "M", "ja": "うん、それがいい。じゃあ、{一日目|いちにちめ}の{最後|さいご}に{説明|せつめい}の{時間|じかん}を{入|い}れておいてくれる？" },
+      { "speaker": "F", "ja": "かしこまりました。" }
+    ],
+    "options": ["{会場|かいじょう}が{狭|せま}いこと", "{講師|こうし}が{集|あつ}まらないこと", "{新入社員|しんにゅうしゃいん}が{自分|じぶん}で{考|かんが}えずに{発表|はっぴょう}すること", "{発表|はっぴょう}の{時間|じかん}が{足|た}りないこと"],
+    "answer": 2,
+    "translation": {
+      "en": "At a company, a department manager and a female employee are talking about training for new employees.\nWhat is the manager most worried about?\nWoman: About the schedule for next month's new-employee training: is this all right?\nMan: Thanks. Yes, it's well done. This year there are twice as many people as last year. Is the venue OK?\nWoman: Yes. I've booked the largest room at the training center for three days.\nMan: Good. And the instructors?\nWoman: I asked the section chiefs of each department for one hour each, and all of them agreed.\nMan: Impressive. But what bothers me a little is the group presentations on the last day.\nWoman: Do you mean there isn't enough time?\nMan: No, I think the time is enough. It's not that. Last year we gave them the topic on the morning of the day, so they had no time to prepare, and most groups ended up just reading out what they'd looked up online.\nWoman: Oh, I didn't know that.\nMan: It's a training program, after all. If it doesn't give them a chance to think for themselves, there's no point. I'm worried the same thing will happen this year.\nWoman: In that case, how about giving them the topic on the first day and letting them prepare over the three days?\nMan: Yes, that's good. Then could you put some time for explaining it at the end of the first day?\nWoman: Certainly.",
+      "zhHant": "公司裡，部長和女職員正在談新進員工的研習。\n部長最擔心的是什麼？\n女：部長，下個月新進員工研習的行程，這樣可以嗎？\n男：謝謝。嗯，做得很好。今年人數是去年的兩倍，場地沒問題嗎？\n女：是的。我已經訂下研習中心最大的房間三天。\n男：這樣啊。講師呢？\n女：我請各部門的課長各講一個小時，大家都答應了。\n男：真不愧是妳。不過，我有點在意的是最後一天的分組報告。\n女：您是說時間不夠嗎？\n男：不，時間我覺得這樣就夠了。不是那個問題。去年我們當天早上才公布題目，結果大家沒時間準備，大部分的組都只是把在網路上查到的東西照著唸而已。\n女：啊，原來是這樣。\n男：難得的研習，如果不能成為讓他們自己思考的機會，那就沒有意義了吧。我擔心今年會不會又變成那樣。\n女：那麼，第一天就公布題目，讓他們花三天準備，您覺得怎麼樣？\n男：嗯，這樣很好。那可以在第一天的最後排一段說明的時間嗎？\n女：好的。"
+    },
+    "explain": {
+      "en": "The venue and the instructors are already arranged, and when the employee asks whether time is short, the manager says the time is enough. What worries him (それが{心配|しんぱい}でね) is that, as happened last year, the new employees will just read out what they found online instead of thinking for themselves, because they get the topic too late.",
+      "zhHant": "場地和講師都已經安排好了；女職員問是不是時間不夠，部長也說時間夠了。他擔心的（「それが{心配|しんぱい}でね」）是新進員工會像去年一樣，因為太晚拿到題目，只把網路上查到的東西照著唸，而不是自己思考。"
+    }
+  },
+  {
+    "id": "n2-ls-015",
+    "format": "point",
+    "title": { "en": "The festival is postponed", "zhHant": "祭典延期" },
+    "setup": "{女|おんな}の{人|ひと}と{男|おとこ}の{人|ひと}が{町|まち}のお{祭|まつ}りについて{話|はな}しています。",
+    "question": "お{祭|まつ}りはどうして{延期|えんき}になりましたか。",
+    "script": [
+      { "speaker": "F", "ja": "{斉藤|さいとう}さん、{聞|き}きました？{来月|らいげつ}の{公園|こうえん}のお{祭|まつ}り、{秋|あき}に{延期|えんき}になったそうですよ。" },
+      { "speaker": "M", "ja": "えっ、そうなんですか。もしかして、{台風|たいふう}が{多|おお}い{時期|じき}だからですか。" },
+      { "speaker": "F", "ja": "{私|わたし}もそう{思|おも}ったんですけど、{天気|てんき}は{関係|かんけい}ないそうです。" },
+      { "speaker": "M", "ja": "じゃあ、{手伝|てつだ}ってくれる{人|ひと}が{集|あつ}まらなかったとか。{毎年|まいとし}、{人|ひと}が{足|た}りないって{言|い}ってましたよね。" },
+      { "speaker": "F", "ja": "それが、{今年|ことし}は{大学生|だいがくせい}のボランティアがたくさん{申|もう}し{込|こ}んでくれて、むしろ{多|おお}すぎるくらいなんですって。" },
+      { "speaker": "M", "ja": "へえ。じゃあ、{何|なに}が{問題|もんだい}なんですか。" },
+      { "speaker": "F", "ja": "{公園|こうえん}の{池|いけ}の{周|まわ}りで、{工事|こうじ}が{始|はじ}まるらしいんです。{古|ふる}くなったフェンスを{新|あたら}しくするとかで。" },
+      { "speaker": "M", "ja": "ああ、あそこ、たしかに{危|あぶ}なかったですもんね。" },
+      { "speaker": "F", "ja": "ええ。{工事|こうじ}のあいだは{公園|こうえん}の{半分|はんぶん}が{使|つか}えなくなるので、お{店|みせ}を{出|だ}す{場所|ばしょ}が{足|た}りなくなるそうなんです。" },
+      { "speaker": "M", "ja": "なるほど。それじゃ、しかたないですね。{秋|あき}なら、{工事|こうじ}も{終|お}わっているでしょうし。" },
+      { "speaker": "F", "ja": "ええ。ボランティアの{学生|がくせい}さんたちにも、{秋|あき}の{予定|よてい}をもう{一度|いちど}{聞|き}かなきゃいけないみたいです。" }
+    ],
+    "options": ["{工事|こうじ}で{公園|こうえん}の{一部|いちぶ}が{使|つか}えないから", "{台風|たいふう}が{多|おお}い{時期|じき}だから", "{手伝|てつだ}う{人|ひと}が{集|あつ}まらないから", "ボランティアの{予定|よてい}が{合|あ}わないから"],
+    "answer": 0,
+    "translation": {
+      "en": "A woman and a man are talking about a local festival.\nWhy has the festival been postponed?\nWoman: Saito-san, have you heard? Next month's festival in the park has been postponed to the autumn.\nMan: What, really? Is it because it's the season with lots of typhoons?\nWoman: I thought so too, but apparently it has nothing to do with the weather.\nMan: Then maybe they couldn't get enough helpers. They say they're short of people every year, don't they?\nWoman: Actually, this year lots of university students signed up as volunteers. If anything, there are almost too many.\nMan: Huh. Then what's the problem?\nWoman: It seems construction work is starting around the pond in the park. Something about replacing the old fence.\nMan: Ah, that spot really was dangerous.\nWoman: Yes. While the work is going on, half the park can't be used, so apparently there won't be enough room to set up the stalls.\nMan: I see. Then it can't be helped. By autumn the work will probably be finished, too.\nWoman: Yes. It seems they'll have to ask the student volunteers about their autumn plans again too.",
+      "zhHant": "女人和男人正在談鎮上的祭典。\n祭典為什麼延期了？\n女：齊藤先生，您聽說了嗎？下個月在公園辦的祭典，聽說延到秋天了。\n男：咦，是這樣嗎？該不會是因為那是颱風多的時期吧？\n女：我也是這麼想，不過聽說跟天氣沒有關係。\n男：那是找不到來幫忙的人嗎？每年都說人手不夠，對吧？\n女：其實今年有很多大學生報名當志工，反而多到有點太多了。\n男：喔？那問題出在哪裡呢？\n女：聽說公園的池塘周圍要開始施工。好像是要把舊的圍欄換新。\n男：啊，那裡確實很危險。\n女：對啊。施工期間公園有一半不能用，所以擺攤的地方會不夠。\n男：原來如此。那也沒辦法了。到了秋天，工程應該也結束了吧。\n女：對。好像還得再問一次志工學生們秋天的時間。"
+    },
+    "explain": {
+      "en": "The man first guesses typhoons and a lack of helpers, but the woman says the weather has nothing to do with it and that there are even too many volunteers this year. The real reason is the construction around the pond: while it goes on, half the park cannot be used, so there is not enough space for the stalls. Asking the volunteers about the autumn is a result of the postponement, not its cause.",
+      "zhHant": "男人先猜是颱風和人手不足，但女人說跟天氣無關，今年志工甚至多到有點太多。真正的原因是池塘周圍的工程：施工期間公園有一半不能用，擺攤的空間不夠。要重新詢問志工秋天的時間，是延期的結果，不是原因。"
+    }
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "id": "n2-ls-016",
+    "format": "summary",
+    "title": {
+      "en": "Limited time only",
+      "zhHant": "期間限定"
+    },
+    "setup": "{大学|だいがく}の{講義|こうぎ}で{先生|せんせい}が{話|はな}しています。",
+    "question": "{先生|せんせい}は{何|なに}について{話|はな}していますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "みなさんは、コンビニで「{期間限定|きかんげんてい}」と{書|か}かれたお{菓子|かし}を{見|み}かけると、つい{手|て}に{取|と}ってしまうことはありませんか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{実|じつ}は、わたしもその{一人|ひとり}です。{先週|せんしゅう}も、{特|とく}に{食|た}べたかったわけでもないのに、{買|か}ってしまいました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{人|ひと}は、「{今|いま}しか{手|て}に{入|はい}らない」と{言|い}われると、それだけで{価値|かち}が{高|たか}いように{感|かん}じてしまうものなんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "お{店|みせ}のほうも、もちろんそのことをよく{知|し}っています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから、{中身|なかみ}はいつもの{商品|しょうひん}とほとんど{変|か}わらなくても、{袋|ふくろ}のデザインを{変|か}えて「{期間限定|きかんげんてい}」と{書|か}くだけで、{売|う}り{上|あ}げが{大|おお}きく{伸|の}びることがあるそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "つまり、わたしたちは{商品|しょうひん}そのものではなく、「{限定|げんてい}」という{言葉|ことば}にお{金|かね}を{払|はら}っているのかもしれません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "もちろん、{期間限定|きかんげんてい}の{商品|しょうひん}が{悪|わる}いと{言|い}っているわけではありません。{季節|きせつ}の{果物|くだもの}を{使|つか}った、その{時期|じき}にしか{作|つく}れないものもありますからね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{大切|たいせつ}なのは、{買|か}う{前|まえ}に{一度|いちど}、「これがいつでも{買|か}えるとしても、{自分|じぶん}は{欲|ほ}しいだろうか」と{考|かんが}えてみることです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{今日|きょう}の{授業|じゅぎょう}では、こうした{言葉|ことば}が、わたしたちの{買|か}い{物|もの}の{判断|はんだん}にどれほど{影響|えいきょう}しているのかを、もう{少|すこ}し{詳|くわ}しく{見|み}ていきましょう。"
+      }
+    ],
+    "options": [
+      "{期間限定|きかんげんてい}の{商品|しょうひん}がおいしく{作|つく}られている{理由|りゆう}",
+      "{店|みせ}が{袋|ふくろ}のデザインを{決|き}めるときの{工夫|くふう}",
+      "「{限定|げんてい}」という{言葉|ことば}が{買|か}い{物|もの}に{与|あた}える{影響|えいきょう}",
+      "{季節|きせつ}の{果物|くだもの}を{使|つか}ったお{菓子|かし}の{作|つく}り{方|かた}"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "At a university lecture, a teacher is talking.\nTeacher: When you see snacks marked 'limited time only' at a convenience store, do you ever find yourself picking them up without thinking?\nTeacher: Actually, I'm one of those people. Just last week I bought some, even though I didn't especially want to eat them.\nTeacher: When people are told 'you can only get this now', that alone tends to make the thing feel more valuable.\nTeacher: Of course, stores know this very well.\nTeacher: So I hear that even when the contents are almost the same as the usual product, sales can rise sharply just by changing the package design and writing 'limited time only' on it.\nTeacher: In other words, we may be paying not for the product itself but for the word 'limited'.\nTeacher: Of course, I'm not saying limited-time products are bad. Some of them use seasonal fruit and can only be made at that time of year.\nTeacher: What matters is to stop once before buying and ask yourself, 'Would I still want this if I could buy it any time?'\nTeacher: In today's class, let's look a little more closely at how much words like this influence our shopping decisions.\nWhat is the teacher talking about?\n1. Why limited-time products are made to taste good\n2. The ideas stores use when they decide on package designs\n3. The influence the word 'limited' has on shopping\n4. How to make sweets with seasonal fruit",
+      "zhHant": "大學的課堂上，老師正在說話。\n老師：大家在便利商店看到寫著『期間限定』的零食時，會不會不知不覺就拿起來呢？\n老師：其實我也是其中之一。上禮拜也是，明明沒有特別想吃，還是買了。\n老師：人一聽到『只有現在才買得到』，光是這樣就會覺得東西好像比較有價值。\n老師：店家當然也很清楚這一點。\n老師：所以聽說，就算內容物和平常的商品幾乎一樣，只要換個包裝設計、寫上『期間限定』，銷售額有時就會大幅成長。\n老師：也就是說，我們付錢買的或許不是商品本身，而是『限定』這兩個字。\n老師：當然，我並不是說期間限定的商品不好。有些商品用了當季的水果，只有那個時期才做得出來。\n老師：重要的是，買之前先想一想：『如果這個隨時都買得到，我還會想要嗎？』\n老師：今天的課，我們就來更仔細地看看，這樣的字眼對我們購物時的判斷有多大的影響。\n老師在談論什麼？\n1. 期間限定的商品做得很好吃的原因\n2. 店家決定包裝設計時下的工夫\n3. 『限定』這個字眼對購物的影響\n4. 用當季水果做點心的方法"
+    },
+    "explain": {
+      "en": "The whole talk is about how the word 'limited' changes the way we shop: hearing 'only now' makes things feel more valuable, stores use this just by relabelling the usual product, and the teacher advises asking whether you would still want it if it were always on sale. The package design is only an example of how stores use the label, and seasonal fruit comes up only to show that not every limited product is bad. He also says the contents are almost the same as usual (ほとんど{変|か}わらなくても), so option 1 is wrong too.",
+      "zhHant": "整段話都在說『限定』這個字眼如何改變我們購物的方式：聽到『只有現在』就覺得比較有價值，店家只要換個標示就能利用這一點，所以老師建議買之前先問自己：如果隨時都買得到，還會想要嗎？包裝設計只是店家利用這個標示的例子；當季水果只是用來說明並非所有限定商品都不好。他還說內容物「ほとんど{変|か}わらなくても」（幾乎沒變），所以選項1也不對。"
+    }
+  },
+  {
+    "id": "n2-ls-017",
+    "format": "summary",
+    "title": {
+      "en": "Letters written by hand",
+      "zhHant": "親手寫的信"
+    },
+    "setup": "ラジオで{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}は、{手|て}で{書|か}く{手紙|てがみ}についてどう{考|かんが}えていますか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "{最近|さいきん}、{年賀状|ねんがじょう}をやめたという{話|はなし}をよく{聞|き}きます。メールやメッセージで{済|す}ませる{人|ひと}が{増|ふ}えているんですね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "わたしも、{仕事|しごと}の{連絡|れんらく}はほとんどパソコンです。{速|はや}いし、{記録|きろく}も{残|のこ}るし、とても{便利|べんり}だと{思|おも}います。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ですから、「なんでも{手|て}で{書|か}くべきだ」なんて{言|い}うつもりは、まったくありません。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ただ、{去年|きょねん}、{入院|にゅういん}していたときに、{昔|むかし}の{同僚|どうりょう}から{一枚|いちまい}のはがきが{届|とど}いたんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{短|みじか}いメッセージでしたし、{正直|しょうじき}、{字|じ}もあまり{上手|じょうず}ではありませんでした。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それでも、わたしのために{時間|じかん}をかけて{書|か}いてくれたんだと{思|おも}うと、{何度|なんど}も{読|よ}み{返|かえ}してしまいました。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{同|おな}じ{言葉|ことば}でも、メールだったら、あそこまで{心|こころ}に{残|のこ}らなかったと{思|おも}います。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{字|じ}がきれいかどうかは、{関係|かんけい}ないんですよね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ですから、{普段|ふだん}の{連絡|れんらく}は{便利|べんり}な{方法|ほうほう}で{十分|じゅうぶん}ですが、お{礼|れい}やお{見舞|みま}いのように、{特別|とくべつ}な{気持|きも}ちを{伝|つた}えたいときぐらいは、ペンを{持|も}ってみてもいいんじゃないでしょうか。"
+      }
+    ],
+    "options": [
+      "{仕事|しごと}の{連絡|れんらく}も、できるだけ{手|て}で{書|か}いたほうがいい。",
+      "{字|じ}が{上手|じょうず}でなければ、{気持|きも}ちは{伝|つた}わらない。",
+      "メールのほうが{便利|べんり}なので、{手紙|てがみ}はもう{必要|ひつよう}ない。",
+      "{特別|とくべつ}な{気持|きも}ちを{伝|つた}えるときは、{手|て}で{書|か}く{意味|いみ}がある。"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "A woman is talking on the radio.\nWoman: Lately I often hear of people who have stopped sending New Year's cards. More and more people just make do with email or messages.\nWoman: I do almost all my work communication on the computer, too. It's fast, it leaves a record, and I think it's very convenient.\nWoman: So I have no intention at all of saying that you should write everything by hand.\nWoman: But last year, while I was in hospital, a postcard arrived from a former colleague.\nWoman: It was a short message, and to be honest, the handwriting wasn't very good.\nWoman: Even so, when I thought about how this person had taken the time to write it for me, I read it again and again.\nWoman: Even with the same words, I don't think an email would have stayed with me that much.\nWoman: Whether the handwriting is neat or not has nothing to do with it.\nWoman: So for everyday contact, convenient methods are perfectly fine, but at least when you want to convey special feelings, like thanks or get-well wishes, why not try picking up a pen?\nWhat does the woman think about letters written by hand?\n1. Work communication should also be written by hand as much as possible.\n2. If your handwriting isn't good, your feelings won't come across.\n3. Email is more convenient, so letters are no longer needed.\n4. When you convey special feelings, writing by hand has meaning.",
+      "zhHant": "女人在廣播節目中說話。\n女：最近常聽到有人不再寄賀年卡了。用電子郵件或訊息解決的人越來越多了呢。\n女：我工作上的聯絡也幾乎都用電腦。又快又能留下紀錄，我覺得非常方便。\n女：所以，我完全沒有要說『什麼都應該用手寫』的意思。\n女：不過，去年我住院的時候，收到了以前同事寄來的一張明信片。\n女：內容很短，老實說，字也不怎麼好看。\n女：即使如此，一想到對方是為了我花時間寫的，我就忍不住讀了好幾遍。\n女：同樣的話，如果是電子郵件，我想應該不會讓我那麼難忘。\n女：字寫得漂不漂亮，其實沒有關係呢。\n女：所以，平常的聯絡用方便的方式就夠了，但至少在想表達謝意或慰問這類特別的心意時，不妨拿起筆試試看吧？\n女人對親手寫的信有什麼看法？\n1. 工作上的聯絡也最好盡量用手寫。\n2. 字寫得不好的話，心意就傳達不出去。\n3. 電子郵件比較方便，所以已經不需要寫信了。\n4. 表達特別的心意時，親手寫是有意義的。"
+    },
+    "explain": {
+      "en": "She begins by agreeing that email is fast and convenient and says she is not claiming everything should be handwritten. Her point comes from the postcard she got in hospital: because someone took the time to write it, it meant far more than an email would have, and neat writing does not matter. So she suggests writing by hand at least for special feelings such as thanks or get-well wishes. Option 1 is exactly what she says she is not claiming, option 2 contradicts {字|じ}がきれいかどうかは{関係|かんけい}ない, and option 3 takes only the first part of the talk.",
+      "zhHant": "她一開始同意電子郵件又快又方便，也說自己並不是主張什麼都要手寫。她的重點來自住院時收到的明信片：因為對方花了時間寫，比電子郵件更讓她感動，而且字漂不漂亮沒有關係。所以她建議至少在表達謝意或慰問這類特別的心意時親手寫。選項1正是她說自己沒有要主張的事；選項2和「{字|じ}がきれいかどうかは{関係|かんけい}ない」相反；選項3只抓住了前面的內容。"
+    }
+  },
+  {
+    "id": "n2-ls-018",
+    "format": "summary",
+    "title": {
+      "en": "Bring bad news early",
+      "zhHant": "壞消息要早點說"
+    },
+    "setup": "{会社|かいしゃ}で{社長|しゃちょう}が{社員|しゃいん}に{話|はな}しています。",
+    "question": "{社長|しゃちょう}が{一番|いちばん}{伝|つた}えたいことは{何|なん}ですか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "みなさん、おはようございます。{今日|きょう}は{少|すこ}し、{先月|せんげつ}のことについてお{話|はなし}しておきたいと{思|おも}います。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ご{存知|ぞんじ}のとおり、{先月|せんげつ}、{新|あたら}しく{発売|はつばい}した{掃除機|そうじき}の{部品|ぶひん}に{問題|もんだい}が{見|み}つかり、{多|おお}くのお{客様|きゃくさま}にご{迷惑|めいわく}をおかけしました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{原因|げんいん}を{調|しら}べてみると、{工場|こうじょう}の{若|わか}い{社員|しゃいん}が、{発売|はつばい}の{二か月|にかげつ}{前|まえ}に、{小|ちい}さな{異常|いじょう}に{気|き}づいていたことがわかりました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ところが、「{気|き}のせいかもしれない」「{忙|いそが}しい{時期|じき}に{上司|じょうし}に{迷惑|めいわく}をかけたくない」と{思|おも}って、{誰|だれ}にも{言|い}えなかったそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "わたしは、その{社員|しゃいん}を{責|せ}めるつもりはありません。{言|い}いにくい{雰囲気|ふんいき}を{作|つく}ってしまったのは、わたしたち{経営者|けいえいしゃ}の{責任|せきにん}です。"
+      },
+      {
+        "speaker": "M",
+        "ja": "もしあのとき{報告|ほうこく}があれば、{問題|もんだい}は{発売|はつばい}の{前|まえ}に{解決|かいけつ}できたはずです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから、これからは、どんなに{小|ちい}さなことでも、「おかしいな」と{思|おも}ったら、すぐに{知|し}らせてください。{間違|まちが}いだったら、それでいいんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{悪|わる}い{知|し}らせを{早|はや}く{持|も}ってきた{人|ひと}が{評価|ひょうか}される、そういう{会社|かいしゃ}にしていきたいと{思|おも}っています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{課長|かちょう}のみなさんも、{部下|ぶか}から{相談|そうだん}を{受|う}けたら、まず「{言|い}ってくれてありがとう」と{答|こた}えるようにしてください。"
+      }
+    ],
+    "options": [
+      "{新|あたら}しい{商品|しょうひん}の{問題|もんだい}の{原因|げんいん}を{調|しら}べること",
+      "{問題|もんだい}に{気|き}づいたら、すぐに{報告|ほうこく}してほしいということ",
+      "{問題|もんだい}に{気|き}づいた{社員|しゃいん}に{責任|せきにん}を{取|と}らせること",
+      "{課長|かちょう}が{部下|ぶか}の{仕事|しごと}をよく{確認|かくにん}すること"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a company, the president is talking to the staff.\nPresident: Good morning, everyone. Today I'd like to talk a little about what happened last month.\nPresident: As you know, last month a problem was found in a part of our newly released vacuum cleaner, and we caused trouble for many customers.\nPresident: When we looked into the cause, we found that a young employee at the factory had noticed a small abnormality two months before the release.\nPresident: However, thinking 'maybe I'm just imagining it' and 'I don't want to trouble my boss in such a busy period', the employee couldn't tell anyone.\nPresident: I have no intention of blaming that employee. Creating an atmosphere in which it was hard to speak up is the responsibility of us, the managers.\nPresident: If it had been reported back then, we should have been able to solve the problem before the release.\nPresident: So from now on, no matter how small it is, if you think 'that's strange', please let us know right away. If you turn out to be wrong, that's fine.\nPresident: I want to make this a company where the person who brings bad news early is the one who gets credit.\nPresident: I'd also ask all the section managers: when your staff come to you with something, first answer, 'Thank you for telling me.'\nWhat does the president most want to convey?\n1. Investigating the cause of the problem with the new product\n2. That he wants people to report a problem as soon as they notice it\n3. Making the employee who noticed the problem take responsibility\n4. That section managers should check their staff's work carefully",
+      "zhHant": "公司裡，社長正在對員工說話。\n社長：各位早安。今天我想稍微談一下上個月的事。\n社長：大家都知道，上個月我們新推出的吸塵器被發現零件有問題，給很多顧客添了麻煩。\n社長：調查原因之後發現，工廠裡一位年輕員工在上市前兩個月，就已經注意到一個小小的異常。\n社長：可是，那位員工想著『也許是我想太多』、『不想在忙碌的時期給上司添麻煩』，所以沒能告訴任何人。\n社長：我並不打算責怪那位員工。營造出讓人難以開口的氣氛，是我們經營者的責任。\n社長：如果那時候有人報告，問題應該在上市前就能解決了。\n社長：所以從今以後，不管多小的事，只要覺得『怪怪的』，請馬上通知我們。就算是誤會也沒關係。\n社長：我希望把公司打造成一個及早帶來壞消息的人會受到肯定的地方。\n社長：也請各位課長，在部屬來找你們商量時，先回答一句『謝謝你告訴我』。\n社長最想傳達的是什麼？\n1. 調查新商品問題的原因\n2. 希望大家一注意到問題就馬上報告\n3. 讓注意到問題的員工負起責任\n4. 課長要仔細確認部屬的工作"
+    },
+    "explain": {
+      "en": "The vacuum cleaner problem is only the starting point. The president's message is about speaking up: the employee who noticed something wrong said nothing, so he wants everyone to report even small things right away ({小|ちい}さなことでも…すぐに{知|し}らせてください), even if they turn out to be wrong. He says he will not blame the employee, so option 3 is the opposite, and his request to section managers is about how to answer their staff, not about checking their work.",
+      "zhHant": "吸塵器的問題只是開場。社長真正要說的是『有問題要說出來』：注意到異常的員工什麼都沒說，所以他希望大家就算是小事也要馬上報告（「{小|ちい}さなことでも…すぐに{知|し}らせてください」），即使弄錯了也沒關係。他說不會責怪那位員工，所以選項3正好相反；他對課長的要求是怎麼回應部屬，而不是檢查部屬的工作。"
+    }
+  },
+  {
+    "id": "n2-ls-019",
+    "format": "summary",
+    "title": {
+      "en": "A message from a client",
+      "zhHant": "客戶的留言"
+    },
+    "setup": "{会社|かいしゃ}の{留守番電話|るすばんでんわ}に、{取引先|とりひきさき}の{人|ひと}からメッセージが{入|はい}っています。",
+    "question": "{男|おとこ}の{人|ひと}は{何|なん}のために{電話|でんわ}をしましたか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "もしもし、さくら{食品|しょくひん}の{森|もり}です。いつもお{世話|せわ}になっております。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{昨日|きのう}はお{見積|みつ}もりをお{送|おく}りいただき、ありがとうございました。{金額|きんがく}については{社内|しゃない}で{確認|かくにん}しまして、{問題|もんだい}ないということになりました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それで、{正式|せいしき}に{注文|ちゅうもん}させていただく{前|まえ}に、{一|ひと}つご{相談|そうだん}したいことがありまして、お{電話|でんわ}いたしました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{実|じつ}は、{商品|しょうひん}を{使|つか}う{予定|よてい}だった{店|みせ}のイベントが、{急|きゅう}に{一週間|いっしゅうかん}{早|はや}まることになったんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "お{見積|みつ}もりでは、{商品|しょうひん}のお{届|とど}けが{来月|らいげつ}の{十五日|じゅうごにち}となっていましたが、これを{八日|ようか}までに{早|はや}めていただくことは{可能|かのう}でしょうか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "もちろん、{急|きゅう}なお{願|ねが}いですので、{難|むずか}しいようでしたら、{遠慮|えんりょ}なくおっしゃってください。"
+      },
+      {
+        "speaker": "M",
+        "ja": "その{場合|ばあい}は、{数|かず}を{半分|はんぶん}にして{先|さき}にお{届|とど}けいただけないかなど、こちらでもほかの{方法|ほうほう}を{考|かんが}えてみます。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{大変|たいへん}{申|もう}し{訳|わけ}ないのですが、{今週中|こんしゅうちゅう}にお{返事|へんじ}をいただけますと{助|たす}かります。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それでは、お{忙|いそが}しいところ{失礼|しつれい}いたしました。よろしくお{願|ねが}いいたします。"
+      }
+    ],
+    "options": [
+      "{商品|しょうひん}を{届|とど}ける{日|ひ}を{早|はや}められるか{相談|そうだん}するため",
+      "{見積|みつ}もりの{金額|きんがく}を{下|さ}げてほしいと{頼|たの}むため",
+      "{注文|ちゅうもん}する{数|かず}を{半分|はんぶん}に{減|へ}らすと{伝|つた}えるため",
+      "イベントの{日|ひ}が{変|か}わったことを{謝|あやま}るため"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "A message from a business client has been left on a company's answering machine.\nMan: Hello, this is Mori from Sakura Foods. Thank you for your continued business.\nMan: Thank you for sending the estimate yesterday. We checked the amount within the company and decided there's no problem with it.\nMan: So, before placing the official order, there's one thing I'd like to discuss with you, which is why I'm calling.\nMan: The fact is, the event at our store where we were planning to use the products has suddenly been moved up by a week.\nMan: The estimate says the products will be delivered on the 15th of next month. Would it be possible to move that up to the 8th?\nMan: Of course, since this is a sudden request, if it looks difficult, please don't hesitate to tell us.\nMan: In that case, we'll think about other options on our side too, such as asking you to deliver half the quantity first.\nMan: I'm very sorry, but it would help us if we could hear back from you within this week.\nMan: Well then, sorry to bother you when you're busy. Thank you very much.\nWhat did the man call for?\n1. To discuss whether the delivery date can be moved earlier\n2. To ask for the amount in the estimate to be lowered\n3. To say they will cut the order quantity in half\n4. To apologize that the event date has changed",
+      "zhHant": "公司的電話答錄機裡，有一則客戶留下的留言。\n男：喂，我是櫻花食品的森。一直以來承蒙您關照。\n男：謝謝您昨天寄來估價單。金額的部分我們公司內部確認過了，認為沒有問題。\n男：所以，在正式下訂之前，有一件事想跟您商量，才打了這通電話。\n男：其實，原本要用這些商品的店內活動，突然提前了一個禮拜。\n男：估價單上寫的交貨日是下個月十五號，請問有沒有可能提前到八號以前呢？\n男：當然，這是很臨時的請求，如果有困難，請不用客氣，直接告訴我們。\n男：那樣的話，我們這邊也會考慮其他辦法，例如請您先送一半的數量過來。\n男：非常不好意思，如果能在這個禮拜內給我們回覆，就太感謝了。\n男：那麼，百忙之中打擾了。麻煩您了。\n男人為了什麼打電話？\n1. 為了商量能不能提前交貨的日期\n2. 為了請對方降低估價單上的金額\n3. 為了告知要把訂購數量減少一半\n4. 為了活動日期改變而道歉"
+    },
+    "explain": {
+      "en": "He says the price is fine ({問題|もんだい}ないということになりました), so option 2 is wrong. The reason for the call comes after それで: the store event has moved a week earlier, so he asks whether delivery can be moved from the 15th to the 8th. Halving the quantity is only something they might consider if that is difficult, and he mentions the event change to explain his request, not to apologize for it.",
+      "zhHant": "他說金額「{問題|もんだい}ないということになりました」，所以選項2不對。打電話的目的在「それで」之後：店內活動提前了一個禮拜，所以想問交貨日能不能從十五號提前到八號。減少一半數量只是做不到時才會考慮的辦法；提到活動改期是為了說明請求的理由，並不是為了道歉。"
+    }
+  },
+  {
+    "id": "n2-ls-020",
+    "format": "summary",
+    "title": {
+      "en": "A good umbrella",
+      "zhHant": "好的雨傘"
+    },
+    "setup": "テレビで、{傘|かさ}を{作|つく}る{職人|しょくにん}がインタビューに{答|こた}えています。",
+    "question": "{職人|しょくにん}は、いい{傘|かさ}とはどんなものだと{考|かんが}えていますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "うちでは、{一本一本|いっぽんいっぽん}、{手|て}で{傘|かさ}を{作|つく}っています。{朝|あさ}から{晩|ばん}まで{作業|さぎょう}しても、できるのは{五本|ごほん}ぐらいですね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よく、「{手作|てづく}りだから{丈夫|じょうぶ}で、{壊|こわ}れないんでしょう」と{言|い}われるんですが、そんなことはありません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{傘|かさ}は{雨|あめ}や{風|かぜ}の{中|なか}で{使|つか}うものですから、どんなに{丁寧|ていねい}に{作|つく}っても、いつかは{骨|ほね}が{折|お}れたり、{布|ぬの}が{破|やぶ}れたりします。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから、うちでは{作|つく}るときに、あとで{直|なお}しやすいように{工夫|くふう}しているんです。{骨|ほね}が{一本|いっぽん}だけ{折|お}れても、そこだけ{取|と}り{替|か}えられるようにね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{最近|さいきん}は{安|やす}い{傘|かさ}がどこでも{買|か}えますから、{壊|こわ}れたら{捨|す}てて{新|あたら}しいのを{買|か}う{人|ひと}がほとんどでしょう。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それを{悪|わる}いとは{言|い}いません。でも、{直|なお}しながら{使|つか}っていると、だんだん{手|て}になじんできて、{持|も}つ{人|ひと}の{一部|いちぶ}みたいになるんですよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{先日|せんじつ}も、{二十年前|にじゅうねんまえ}にうちで{買|か}った{傘|かさ}を、{四回目|よんかいめ}の{修理|しゅうり}に{持|も}ってきてくださったお{客|きゃく}さんがいました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{見|み}た{目|め}がきれいなことも{大事|だいじ}ですが、{何年|なんねん}も{直|なお}して{使|つか}い{続|つづ}けてもらえる{傘|かさ}こそが、{本当|ほんとう}にいい{傘|かさ}だと{思|おも}っています。"
+      }
+    ],
+    "options": [
+      "{丈夫|じょうぶ}で、{何|なに}があっても{壊|こわ}れない{傘|かさ}",
+      "{見|み}た{目|め}が{美|うつく}しく、{飾|かざ}っておきたくなる{傘|かさ}",
+      "{直|なお}しながら、{長|なが}く{使|つか}い{続|つづ}けられる{傘|かさ}",
+      "{安|やす}くて、どこでも{簡単|かんたん}に{買|か}える{傘|かさ}"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "On TV, a craftsman who makes umbrellas is answering questions in an interview.\nMan: Here we make every umbrella by hand, one by one. Even if I work from morning till night, I can only make about five.\nMan: People often say to me, 'They're handmade, so they must be strong and never break,' but that isn't true.\nMan: Umbrellas are used in the rain and wind, so no matter how carefully you make them, sooner or later a rib will break or the fabric will tear.\nMan: That's why, when we make them, we design them to be easy to repair later. So that even if just one rib breaks, you can replace only that one.\nMan: These days you can buy cheap umbrellas anywhere, so I suppose most people throw them away when they break and buy a new one.\nMan: I won't say that's wrong. But if you keep using one while repairing it, it gradually comes to fit your hand and becomes almost a part of the person who carries it.\nMan: Just the other day, a customer brought in an umbrella they had bought from us twenty years ago, for its fourth repair.\nMan: Looking beautiful matters too, but I believe a truly good umbrella is one that people keep repairing and using for years.\nWhat does the craftsman think a good umbrella is?\n1. An umbrella that is strong and never breaks, whatever happens\n2. An umbrella that looks beautiful and that you want to put on display\n3. An umbrella you can keep using for a long time while repairing it\n4. An umbrella that is cheap and easy to buy anywhere",
+      "zhHant": "電視上，一位製作雨傘的師傅正在接受訪問。\n男：我們這裡的傘，每一把都是手工做的。就算從早做到晚，也只能做出五把左右。\n男：常常有人說：『因為是手工做的，所以很耐用，不會壞吧？』其實沒有這回事。\n男：雨傘是在風雨中使用的東西，所以不管做得多仔細，總有一天傘骨會斷，或是傘布會破。\n男：所以我們在製作時，就下工夫讓傘之後容易修理。像是就算只斷了一根傘骨，也可以只換那一根。\n男：最近到處都買得到便宜的傘，所以大部分的人應該都是壞了就丟掉，再買新的吧。\n男：我不會說那樣不好。不過，一邊修理一邊使用，傘會慢慢變得順手，就像拿傘的人身體的一部分一樣。\n男：前幾天也有一位客人，把二十年前在我們店買的傘，拿來做第四次修理。\n男：外觀漂亮當然也很重要，但我認為，能讓人修了又修、用上好幾年的傘，才是真正的好傘。\n師傅認為好的雨傘是什麼樣的傘？\n1. 很耐用、不管發生什麼事都不會壞的傘\n2. 外觀很美、讓人想擺起來裝飾的傘\n3. 可以一邊修理、一邊長久使用的傘\n4. 便宜、到處都能輕鬆買到的傘"
+    },
+    "explain": {
+      "en": "He denies that handmade umbrellas never break (そんなことはありません) and explains that his are designed to be easy to repair. He ends with his main point: an umbrella that people keep repairing and using for years is the truly good one (〜こそが、{本当|ほんとう}にいい{傘|かさ}). He says looks matter too (〜も{大事|だいじ}ですが), but not most, and cheap umbrellas are what most people buy, not his ideal.",
+      "zhHant": "他否定了『手工傘不會壞』的說法（「そんなことはありません」），並說明他的傘設計成容易修理。最後他說出重點：能讓人修了又修、用上好幾年的傘「〜こそが、{本当|ほんとう}にいい{傘|かさ}」。他說外觀「〜も{大事|だいじ}ですが」，表示重要但不是最重要；便宜的傘是一般人會買的，不是他心中的好傘。"
+    }
+  },
+  {
+    "id": "n2-ls-021",
+    "format": "summary",
+    "title": {
+      "en": "Preparing for disasters",
+      "zhHant": "防範災害"
+    },
+    "setup": "{市|し}のイベントで、{災害|さいがい}{対策|たいさく}の{専門家|せんもんか}が{話|はな}しています。",
+    "question": "{専門家|せんもんか}が{一番|いちばん}{言|い}いたいことは{何|なん}ですか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "{地震|じしん}などの{災害|さいがい}に{備|そな}えて、{水|みず}や{食料|しょくりょう}を{用意|ようい}している{人|ひと}は{多|おお}いと{思|おも}います。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それはもちろん{大切|たいせつ}なことです。ただ、{今日|きょう}はそれとは{別|べつ}に、ぜひ{考|かんが}えていただきたいことがあります。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{以前|いぜん}、{大|おお}きな{地震|じしん}があった{町|まち}で、{住民|じゅうみん}のみなさんにお{話|はなし}を{聞|き}いたことがあります。"
+      },
+      {
+        "speaker": "F",
+        "ja": "その{町|まち}では、{倒|たお}れた{家|いえ}から{助|たす}け{出|だ}された{人|ひと}の{多|おお}くが、{消防|しょうぼう}や{警察|けいさつ}ではなく、{近所|きんじょ}の{人|ひと}に{助|たす}けられていたんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "「あそこのおばあさんは、{一人|ひとり}で{二階|にかい}に{寝|ね}ているはずだ」というように、{普段|ふだん}からお{互|たが}いの{生活|せいかつ}を{知|し}っていたからこそ、すぐに{動|うご}けたんですね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{災害|さいがい}のときは、{電話|でんわ}もつながりにくくなりますし、{助|たす}けが{来|く}るまでに{時間|じかん}がかかることもあります。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そんなときに{本当|ほんとう}に{頼|たよ}りになるのは、{道具|どうぐ}よりも、すぐそばにいる{人|ひと}なんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ですから、{会|あ}ったらあいさつをする、{町|まち}の{行事|ぎょうじ}に{顔|かお}を{出|だ}してみる、そんな{小|ちい}さなことから{始|はじ}めてみてください。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{高|たか}い{道具|どうぐ}をそろえる{前|まえ}に、まず{近所|きんじょ}の{人|ひと}と{顔|かお}の{見|み}える{関係|かんけい}を{作|つく}っておくことが、{何|なに}よりの{備|そな}えになると{思|おも}います。"
+      }
+    ],
+    "options": [
+      "{水|みず}や{食料|しょくりょう}を{十分|じゅうぶん}に{用意|ようい}しておくこと",
+      "{普段|ふだん}から{近所|きんじょ}の{人|ひと}と{関係|かんけい}を{作|つく}っておくこと",
+      "{災害|さいがい}のときは{電話|でんわ}で{助|たす}けを{呼|よ}ぶこと",
+      "{高|たか}い{道具|どうぐ}をそろえて{災害|さいがい}に{備|そな}えること"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At an event held by the city, an expert on disaster preparedness is talking.\nWoman: I think many of you keep water and food ready in case of disasters such as earthquakes.\nWoman: That is of course important. But today, apart from that, there's something I'd really like you to think about.\nWoman: Some time ago, I talked with the residents of a town that had been hit by a big earthquake.\nWoman: In that town, many of the people rescued from collapsed houses were saved not by firefighters or the police, but by their neighbors.\nWoman: It was precisely because they knew about each other's daily lives, like 'That old woman should be sleeping alone on the second floor', that they could act right away.\nWoman: In a disaster, phone calls become hard to get through, and it can take time for help to arrive.\nWoman: At times like that, what you can really rely on is not equipment but the people right next to you.\nWoman: So please start with small things, like greeting people when you meet them or showing up at neighborhood events.\nWoman: Before buying expensive equipment, I think getting to know your neighbors face to face is the best preparation of all.\nWhat does the expert most want to say?\n1. Keeping enough water and food ready\n2. Building relationships with your neighbors in everyday life\n3. Calling for help by phone in a disaster\n4. Buying expensive equipment to prepare for disasters",
+      "zhHant": "在市政府舉辦的活動上，一位防災專家正在說話。\n女：我想，有很多人為了防範地震等災害，準備了水和食物。\n女：那當然很重要。不過今天，除此之外，有一件事想請大家務必想一想。\n女：以前，我曾經向一個發生過大地震的城鎮的居民請教過。\n女：在那個城鎮，從倒塌的房子裡被救出來的人，很多都不是被消防隊或警察救的，而是被鄰居救的。\n女：正因為平常就知道彼此的生活，像是『那邊的老奶奶應該是一個人睡在二樓』，所以才能馬上行動。\n女：發生災害時，電話也很難打通，救援到來之前也可能要花不少時間。\n女：在那種時候，真正可靠的不是工具，而是就在身邊的人。\n女：所以，請從見面時打招呼、試著參加社區活動這些小事開始做起。\n女：在買齊昂貴的工具之前，先和鄰居建立彼此認識的關係，我認為這才是最好的防範。\n專家最想說的是什麼？\n1. 事先準備足夠的水和食物\n2. 平常就和鄰居建立關係\n3. 發生災害時打電話求救\n4. 買齊昂貴的工具來防範災害"
+    },
+    "explain": {
+      "en": "Water and food come first, but she turns to her real topic with ただ (but). The story of the earthquake town shows that neighbors who knew each other's lives saved many people, and she ends by saying that knowing your neighbors face to face is the best preparation of all ({何|なに}よりの{備|そな}え). Phones come up only as something that is hard to use in a disaster, and she puts relationships before buying expensive equipment.",
+      "zhHant": "一開始提到了水和食物，但她用「ただ」轉到真正的主題。大地震城鎮的例子說明，平常就知道彼此生活的鄰居救了很多人。最後她說，和鄰居建立彼此認識的關係是「{何|なに}よりの{備|そな}え」（最好的防範）。電話只是用來說明災害時很難打通；而且她認為人際關係比買昂貴的工具更優先。"
+    }
+  }
+]

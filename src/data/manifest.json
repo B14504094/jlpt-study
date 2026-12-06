@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05",
+  "generatedAt": "2026-12-06",
   "sources": {
     "jmdictVersion": "3.6.2",
     "jmdictDate": "2026-11-30",
@@ -10,7 +10,8 @@
   "done": [
     "N5",
     "N4",
-    "N3"
+    "N3",
+    "N2"
   ],
   "levels": [
     {
@@ -276,17 +277,71 @@
     },
     {
       "level": "N2",
-      "vocab": 0,
-      "vocabLessons": 0,
-      "grammar": 0,
-      "grammarLessons": 0,
-      "checkpoint": false,
-      "kanji": 0,
-      "kanjiLessons": 0,
-      "reading": {},
-      "listening": {},
-      "topics": {},
-      "path": 0
+      "vocab": 1724,
+      "vocabLessons": 86,
+      "grammar": 138,
+      "grammarLessons": 18,
+      "checkpoint": true,
+      "kanji": 367,
+      "kanjiLessons": 37,
+      "reading": {
+        "short": 6,
+        "medium": 4,
+        "integrated": 2,
+        "thematic": 2,
+        "info": 2,
+        "cloze": 2
+      },
+      "listening": {
+        "task": 7,
+        "point": 8,
+        "summary": 6,
+        "quick": 13,
+        "integrated": 4
+      },
+      "topics": {
+        "particles": {
+          "sections": 5,
+          "quiz": 12
+        },
+        "conjunctions": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "keigo": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "casual": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "onomatopoeia": {
+          "sections": 6,
+          "quiz": 13
+        },
+        "idioms": {
+          "sections": 6,
+          "quiz": 13
+        },
+        "proverbs": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "yojijukugo": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "loanwords": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "confusables": {
+          "sections": 4,
+          "quiz": 14
+        }
+      },
+      "path": 166
     },
     {
       "level": "N1",

@@ -1,0 +1,651 @@
+{
+  "topic": "loanwords",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "business-collocations",
+      "title": { "en": "Business katakana and the words they go with", "zhHant": "職場片假名詞和常見搭配" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Offices and business news are full of katakana. Most of these words keep their English meaning, so the hard part is the Japanese words that go with them. Learn each one as a phrase: you {応|こた}える to a ニーズ, {身|み}につける a スキル and {積|つ}む a キャリア. Two of them, アピール and マニュアル, are also used in ways English does not use them.",
+            "zhHant": "辦公室和財經新聞裡到處都是片假名。這些詞大多保留了英語的意思，難的是要搭配哪些日語詞。請以片語來記：「ニーズに{応|こた}える」「スキルを{身|み}につける」「キャリアを{積|つ}む」。其中「アピール」和「マニュアル」還有英語沒有的用法。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ニーズ",
+              "meaning": { "en": "what customers or society need; demand", "zhHant": "需求" },
+              "note": {
+                "en": "Always ニーズ, from the English plural. {顧客|こきゃく}のニーズに{応|こた}える: to meet customers' needs.",
+                "zhHant": "來自英語的複數形，一定說「ニーズ」。「{顧客|こきゃく}のニーズに{応|こた}える」：滿足顧客的需求。"
+              }
+            },
+            {
+              "ja": "リスク",
+              "meaning": { "en": "risk", "zhHant": "風險" },
+              "note": {
+                "en": "リスクがある, リスクを{避|さ}ける, リスクを{減|へ}らす. Taking a risk is リスクを{負|お}う or リスクを{取|と}る.",
+                "zhHant": "「リスクがある」「リスクを{避|さ}ける」「リスクを{減|へ}らす」。承擔風險說「リスクを{負|お}う」或「リスクを{取|と}る」。"
+              }
+            },
+            {
+              "ja": "スキル",
+              "meaning": { "en": "a skill, especially one used at work", "zhHant": "技能（特別是工作上的）" },
+              "note": {
+                "en": "スキルを{身|み}につける (to acquire a skill), スキルを{磨|みが}く (to sharpen it). スキルアップ, improving your skills, was made in Japan.",
+                "zhHant": "「スキルを{身|み}につける」（學會技能）、「スキルを{磨|みが}く」（精進技能）。「スキルアップ」（提升技能）是日本自創的說法。"
+              }
+            },
+            {
+              "ja": "ノウハウ",
+              "meaning": { "en": "know-how; practical knowledge of how to do something", "zhHant": "專業知識、實務經驗、訣竅" },
+              "note": {
+                "en": "From English know-how. ノウハウを{生|い}かす (to put it to use), ノウハウを{学|まな}ぶ.",
+                "zhHant": "來自英語 know-how。「ノウハウを{生|い}かす」（活用經驗）、「ノウハウを{学|まな}ぶ」。"
+              }
+            },
+            {
+              "ja": "キャリア",
+              "meaning": { "en": "a career; work experience", "zhHant": "職涯、工作經歷" },
+              "note": {
+                "en": "キャリアを{積|つ}む: to build up experience. The same katakana also means a mobile phone carrier, from a different English word.",
+                "zhHant": "「キャリアを{積|つ}む」：累積經歷。同樣的片假名也指電信業者，那是來自另一個英語單字 carrier。"
+              }
+            },
+            {
+              "ja": "アピール",
+              "meaning": { "en": "showing off your strengths; promoting yourself or a product", "zhHant": "展現、宣傳（自己或商品的優點）" },
+              "note": {
+                "en": "{長所|ちょうしょ}をアピールする, {自己|じこ}アピール (selling yourself in a job interview). In English an appeal is usually a request or a charm; in Japanese it is presenting yourself well.",
+                "zhHant": "「{長所|ちょうしょ}をアピールする」、「{自己|じこ}アピール」（求職面試時的自我推銷）。英語的 appeal 多半是『呼籲、請求』或『吸引力』，日語則是『積極展現自己』。"
+              }
+            },
+            {
+              "ja": "マニュアル",
+              "meaning": { "en": "an instruction manual; a fixed set of procedures", "zhHant": "使用說明書；作業手冊、標準流程" },
+              "note": {
+                "en": "マニュアル{通|どお}り (exactly by the book) often criticises someone who cannot think for themselves. A car with a gear stick is a マニュアル{車|しゃ}.",
+                "zhHant": "「マニュアル{通|どお}り」（完全照手冊來）常帶有批評，暗指不懂得變通。手排車叫「マニュアル{車|しゃ}」。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{若|わか}い{世代|せだい}のニーズに{合|あ}った{商品|しょうひん}を{開発|かいはつ}しています。",
+              "en": "We're developing products that suit the needs of the younger generation.",
+              "zhHant": "我們正在開發符合年輕世代需求的商品。"
+            },
+            {
+              "ja": "{転職|てんしょく}にはリスクもあるが、{新|あたら}しいスキルを{身|み}につけるチャンスでもある。",
+              "en": "Changing jobs carries risks, but it's also a chance to pick up new skills.",
+              "zhHant": "換工作有風險，但也是學習新技能的機會。"
+            },
+            {
+              "ja": "{前|まえ}の{会社|かいしゃ}で{学|まな}んだノウハウを{生|い}かして、{自分|じぶん}の{店|みせ}を{開|ひら}いた。",
+              "en": "Putting the know-how from my old company to use, I opened my own shop.",
+              "zhHant": "我活用在前公司學到的實務經驗，開了自己的店。"
+            },
+            {
+              "ja": "{面接|めんせつ}では、{海外|かいがい}で{働|はたら}いた{経験|けいけん}をアピールしました。",
+              "en": "In the interview I highlighted my experience of working abroad.",
+              "zhHant": "面試時，我強調了自己在國外工作的經驗。"
+            },
+            {
+              "ja": "マニュアル{通|どお}りの{接客|せっきゃく}では、お{客様|きゃくさま}の{心|こころ}はつかめない。",
+              "en": "Serving customers strictly by the book won't win their hearts.",
+              "zhHant": "只會照著手冊接待客人，是抓不住客人的心的。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-loanwords-01",
+          "ja": "お{客様|きゃくさま}の（　）に{応|こた}えるために、{新|あたら}しいサービスを{始|はじ}めた。",
+          "options": ["ニーズ", "スキル", "ノウハウ", "マニュアル"],
+          "answer": 0,
+          "translation": {
+            "en": "We started a new service to meet our customers' needs.",
+            "zhHant": "為了滿足顧客的需求，我們推出了新的服務。"
+          },
+          "explain": {
+            "en": "You {応|こた}える to what customers need: ニーズに{応|こた}える. A スキル is your own ability, ノウハウ is practical knowledge and a マニュアル is a set of instructions; customers do not have any of these for you to respond to.",
+            "zhHant": "回應顧客的需要是「ニーズに{応|こた}える」。「スキル」是自己的技能，「ノウハウ」是實務經驗，「マニュアル」是作業手冊，都不是顧客提出、需要你去回應的東西。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-02",
+          "ja": "{面接|めんせつ}では、{自分|じぶん}の{長所|ちょうしょ}をしっかり（　）してください。",
+          "options": ["アピール", "リスク", "キャリア", "ニーズ"],
+          "answer": 0,
+          "translation": {
+            "en": "In the interview, make sure you show off your strengths.",
+            "zhHant": "面試時，請好好展現自己的優點。"
+          },
+          "explain": {
+            "en": "Presenting your strengths to an interviewer is アピールする. リスク, キャリア and ニーズ are nouns that do not become verbs with する, and none of them means showing something off.",
+            "zhHant": "向面試官展現自己的優點是「アピールする」。「リスク」「キャリア」「ニーズ」都是不能接「する」的名詞，也沒有『展現』的意思。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-03",
+          "ask": {
+            "en": "A customer writes {店員|てんいん}の{対応|たいおう}がマニュアル{通|どお}りで、{冷|つめ}たく{感|かん}じた。 What is she complaining about?",
+            "zhHant": "一位顧客寫道「{店員|てんいん}の{対応|たいおう}がマニュアル{通|どお}りで、{冷|つめ}たく{感|かん}じた。」她在抱怨什麼？"
+          },
+          "options": [
+            { "en": "The staff just followed the set procedure and did not respond to her as a person.", "zhHant": "店員只會照手冊做事，沒有真正針對她的狀況應對。" },
+            { "en": "The staff gave her the wrong instruction booklet.", "zhHant": "店員給錯了使用說明書。" },
+            { "en": "The staff were too friendly.", "zhHant": "店員太熱情了。" },
+            { "en": "The air conditioning in the shop was too cold.", "zhHant": "店裡的冷氣太冷了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "マニュアル{通|どお}り is \"exactly by the book\", and here it criticises staff who follow the procedure without real care, which felt cold. It is not about a booklet, the staff were not too friendly, and {冷|つめ}たい describes their manner, not the temperature.",
+            "zhHant": "「マニュアル{通|どお}り」是『完全照手冊來』，這裡是批評店員只照流程、沒有用心，讓人覺得冷淡。和說明書無關，也不是太熱情，「{冷|つめ}たい」是形容態度，不是溫度。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "news-shortenings",
+      "title": { "en": "Shortened words at work and in the news", "zhHant": "職場和新聞裡的縮略語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you saw how long loanwords are cut down. Here are shortened words you will meet at work and in the news. Some changed their meaning as well as their length: リストラ comes from \"restructuring\", but it usually means cutting jobs.",
+            "zhHant": "N3 學過長的外來語怎麼縮短。下面是在職場和新聞上會遇到的縮略語。有些不只變短，連意思也變了：「リストラ」來自 restructuring（重組），但通常是指裁員。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Short form", "zhHant": "縮略的說法" },
+            { "en": "Full form", "zhHant": "完整的說法" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "アポ",
+              "アポイントメント",
+              { "en": "an appointment to meet someone, mainly for business: アポを{取|と}る", "zhHant": "（主要是商務上的）會面約定：「アポを{取|と}る」" }
+            ],
+            ["プレゼン", "プレゼンテーション", { "en": "a presentation: プレゼンする", "zhHant": "簡報、提案發表：「プレゼンする」" }],
+            [
+              "リストラ",
+              "リストラクチャリング",
+              { "en": "cutting jobs, laying off staff: リストラされる is to be laid off", "zhHant": "裁員：「リストラされる」是被裁員" }
+            ],
+            ["インフレ／デフレ", "インフレーション／デフレーション", { "en": "inflation / deflation", "zhHant": "通貨膨脹／通貨緊縮" }],
+            [
+              "マスコミ",
+              "マスコミュニケーション",
+              { "en": "the mass media: newspapers, TV and the journalists who work for them", "zhHant": "大眾媒體：報紙、電視以及在那裡工作的記者" }
+            ],
+            ["セクハラ", "セクシャルハラスメント", { "en": "sexual harassment", "zhHant": "性騷擾" }],
+            [
+              "パワハラ",
+              "パワーハラスメント",
+              { "en": "bullying by a boss who abuses their position; even the full form was made in Japan", "zhHant": "上司濫用職權的霸凌；連完整的說法都是日本自創的" }
+            ],
+            [
+              "ドタキャン",
+              "{土壇場|どたんば}＋キャンセル",
+              { "en": "cancelling at the very last minute (casual)", "zhHant": "到最後一刻才取消（口語）" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "アポ is for business visits and meetings; for a doctor, a hair salon or a restaurant, Japanese says {予約|よやく}. ドタキャン joins a Japanese word, {土壇場|どたんば} (the very last moment), to キャンセル, and it is too casual for a work email.",
+            "zhHant": "「アポ」用在商務拜訪和會面；看醫生、上美容院或訂餐廳，日語要說「{予約|よやく}」。「ドタキャン」是把日語的「{土壇場|どたんば}」（最後關頭）和「キャンセル」接在一起的詞，太口語，不適合用在工作的電子郵件裡。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{来週|らいしゅう}、{取引先|とりひきさき}の{部長|ぶちょう}にアポを{取|と}りました。",
+              "en": "I've made an appointment with the department head at our client for next week.",
+              "zhHant": "我約好下週和客戶公司的經理見面。"
+            },
+            {
+              "ja": "{明日|あした}の{会議|かいぎ}で、{新|あたら}しい{企画|きかく}のプレゼンをします。",
+              "en": "I'm presenting a new project at tomorrow's meeting.",
+              "zhHant": "我要在明天的會議上做新企劃的簡報。"
+            },
+            {
+              "ja": "{不景気|ふけいき}で、{多|おお}くの{会社|かいしゃ}がリストラを{進|すす}めている。",
+              "en": "Because of the recession, many companies are cutting jobs.",
+              "zhHant": "因為不景氣，很多公司都在裁員。"
+            },
+            {
+              "ja": "{旅行|りょこう}の{前日|ぜんじつ}に{友達|ともだち}にドタキャンされて、{本当|ほんとう}に{困|こま}った。",
+              "en": "My friend cancelled the day before our trip, which really left me in a mess.",
+              "zhHant": "朋友在旅行前一天臨時取消，讓我非常困擾。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-loanwords-04",
+          "ja": "{来週|らいしゅう}{伺|うかが}いたいので、{取引先|とりひきさき}に{電話|でんわ}して（　）を{取|と}った。",
+          "options": ["アポ", "リストラ", "ドタキャン", "マスコミ"],
+          "answer": 0,
+          "translation": {
+            "en": "I wanted to visit our client next week, so I phoned them and made an appointment.",
+            "zhHant": "我下週想去拜訪客戶，所以打電話約好了時間。"
+          },
+          "explain": {
+            "en": "Arranging a business visit is アポを{取|と}る. リストラ is cutting jobs, ドタキャン is a last-minute cancellation and マスコミ is the media; none of them goes with {取|と}る for a visit.",
+            "zhHant": "約好商務拜訪的時間是「アポを{取|と}る」。「リストラ」是裁員，「ドタキャン」是臨時取消，「マスコミ」是媒體，都不能和「{取|と}る」搭配來表示約拜訪。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-05",
+          "ask": {
+            "en": "A friend says {父|ちち}の{会社|かいしゃ}でリストラがあった。 What most probably happened?",
+            "zhHant": "朋友說「{父|ちち}の{会社|かいしゃ}でリストラがあった。」最可能發生了什麼事？"
+          },
+          "options": [
+            { "en": "Some employees lost their jobs.", "zhHant": "有些員工被裁員了。" },
+            { "en": "The office building was rebuilt.", "zhHant": "辦公大樓重新蓋過了。" },
+            { "en": "Everyone got a pay rise.", "zhHant": "大家都加薪了。" },
+            { "en": "The company took on a lot of new staff.", "zhHant": "公司招了很多新員工。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "リストラ comes from \"restructuring\", but in everyday Japanese it means cutting staff. It has nothing to do with buildings, and it is the opposite of pay rises and hiring.",
+            "zhHant": "「リストラ」來自 restructuring（重組），但在日常日語裡是裁員的意思。它和大樓無關，也和加薪、招募新人正好相反。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-06",
+          "ja": "{約束|やくそく}の{直前|ちょくぜん}になって{急|きゅう}に{取|と}り{消|け}すことを、くだけた{言葉|ことば}で（　）と{言|い}う。",
+          "options": ["ドタキャン", "プレゼン", "インフレ", "マスコミ"],
+          "answer": 0,
+          "translation": {
+            "en": "Suddenly cancelling a plan just before it happens is called dotakyan in casual speech.",
+            "zhHant": "在約定前一刻才突然取消，口語有專門的說法，意思是『最後一刻取消』。"
+          },
+          "explain": {
+            "en": "ドタキャン joins {土壇場|どたんば} (the very last moment) and キャンセル, so it is a last-minute cancellation. プレゼン is a presentation, インフレ is inflation and マスコミ is the media.",
+            "zhHant": "「ドタキャン」是「{土壇場|どたんば}」（最後關頭）加上「キャンセル」，也就是臨時取消。「プレゼン」是簡報，「インフレ」是通貨膨脹，「マスコミ」是媒體。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people-and-places",
+      "title": { "en": "Describing people, work and places", "zhHant": "形容人、工作和場所的片假名詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "These katakana words describe people, jobs and atmospheres, and each has drifted away from its English meaning. Most work as な-adjectives (シビアな{評価|ひょうか}) or as nouns with が (センスがいい).",
+            "zhHant": "下面這些片假名詞用來形容人、工作和氣氛，意思都和英語原意有些不同。大多當「な」形容詞用（「シビアな{評価|ひょうか}」），或當名詞接「が」（「センスがいい」）。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "シビア",
+              "meaning": { "en": "strict, harsh, unsparing", "zhHant": "嚴格、嚴峻、毫不留情" },
+              "note": {
+                "en": "シビアな{評価|ひょうか} (a harsh assessment), お{金|かね}にシビアな{人|ひと} (someone very strict about money). English \"severe\" is used more for weather, illness or punishment.",
+                "zhHant": "「シビアな{評価|ひょうか}」（嚴格的評價）、「お{金|かね}にシビアな{人|ひと}」（對錢很精打細算的人）。英語的 severe 多用在天氣、疾病或處罰。"
+              }
+            },
+            {
+              "ja": "ドライ",
+              "meaning": { "en": "unsentimental, businesslike, cool about relationships", "zhHant": "理性、公事公辦、不講人情" },
+              "note": {
+                "en": "ドライな{性格|せいかく}, {人間|にんげん}{関係|かんけい}がドライだ. The opposite, ウェット, describes someone emotional and sentimental.",
+                "zhHant": "「ドライな{性格|せいかく}」、「{人間|にんげん}{関係|かんけい}がドライだ」。相反的「ウェット」是形容人重感情、多愁善感。"
+              }
+            },
+            {
+              "ja": "ハード",
+              "meaning": { "en": "physically or mentally demanding, tough", "zhHant": "（工作、行程）很操、很累人" },
+              "note": {
+                "en": "ハードな{仕事|しごと}, ハードスケジュール (a packed schedule, made in Japan). On its own, ハード can also mean computer hardware.",
+                "zhHant": "「ハードな{仕事|しごと}」、「ハードスケジュール」（行程排得很滿，日本自創）。單說「ハード」也可以指電腦硬體。"
+              }
+            },
+            {
+              "ja": "アットホーム",
+              "meaning": { "en": "homely, warm and friendly (a place or atmosphere)", "zhHant": "像家一樣溫馨、氣氛融洽" },
+              "note": {
+                "en": "アットホームな{職場|しょくば}, アットホームな{雰囲気|ふんいき}. In Japanese it is a な-adjective; in English \"at home\" is a phrase about where you are or how relaxed you feel.",
+                "zhHant": "「アットホームな{職場|しょくば}」、「アットホームな{雰囲気|ふんいき}」。在日語裡是「な」形容詞；英語的 at home 則是說人在家或感到自在。"
+              }
+            },
+            {
+              "ja": "センス",
+              "meaning": { "en": "taste, a feel for something", "zhHant": "品味、天分、感覺" },
+              "note": {
+                "en": "{服|ふく}のセンスがいい (good taste in clothes), {言葉|ことば}のセンスがある. Not \"sense\" as in meaning, and not common sense, which is {常識|じょうしき}.",
+                "zhHant": "「{服|ふく}のセンスがいい」（穿衣品味好）、「{言葉|ことば}のセンスがある」。不是『意義』，也不是『常識』，常識是「{常識|じょうしき}」。"
+              }
+            },
+            {
+              "ja": "ムード",
+              "meaning": { "en": "the atmosphere of a place or a group", "zhHant": "氣氛、情調" },
+              "note": {
+                "en": "ムードのあるレストラン is a romantic restaurant. A ムードメーカー (made in Japan) is someone who lifts a team's spirits.",
+                "zhHant": "「ムードのあるレストラン」是很有情調的餐廳。「ムードメーカー」（日本自創）是能帶動團隊氣氛的人。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{社長|しゃちょう}は{数字|すうじ}にシビアなので、{報告|ほうこく}は{正確|せいかく}にしてください。",
+              "en": "The president is strict about figures, so make sure your report is accurate.",
+              "zhHant": "社長對數字很嚴格，所以報告請務必正確。"
+            },
+            {
+              "ja": "{姉|あね}はドライな{性格|せいかく}で、{失敗|しっぱい}してもすぐに{気持|きも}ちを{切|き}り{替|か}える。",
+              "en": "My older sister is very unsentimental; even when she fails, she moves on straight away.",
+              "zhHant": "我姊姊個性很理性，就算失敗了也能馬上轉換心情。"
+            },
+            {
+              "ja": "{今週|こんしゅう}は{出張|しゅっちょう}が{三|みっ}つもあって、かなりハードだった。",
+              "en": "I had three business trips this week, so it was pretty tough.",
+              "zhHant": "這週出差了三次，相當操。"
+            },
+            {
+              "ja": "{彼|かれ}はチームのムードメーカーで、{彼|かれ}がいるとみんな{明|あか}るくなる。",
+              "en": "He's the one who lifts the team's mood; when he's around, everyone cheers up.",
+              "zhHant": "他是團隊的開心果，只要有他在，大家都會開朗起來。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-loanwords-07",
+          "ja": "{社員|しゃいん}が{十人|じゅうにん}ほどの{小|ちい}さな{会社|かいしゃ}で、{家族|かぞく}のように（　）な{雰囲気|ふんいき}です。",
+          "options": ["アットホーム", "シビア", "ドライ", "センス"],
+          "answer": 0,
+          "translation": {
+            "en": "It's a small company of about ten people, with a warm, family-like atmosphere.",
+            "zhHant": "這是一家只有十名左右員工的小公司，氣氛像家人一樣溫馨。"
+          },
+          "explain": {
+            "en": "\"Like a family\" calls for a warm, friendly atmosphere: アットホームな{雰囲気|ふんいき}. シビア (harsh) and ドライ (unsentimental) are the opposite of family-like, and センス is a noun that cannot take な.",
+            "zhHant": "『像家人一樣』要配溫馨融洽的氣氛：「アットホームな{雰囲気|ふんいき}」。「シビア」（嚴厲）和「ドライ」（不講人情）都和像家人一樣的氣氛相反，「センス」則是名詞，不能接「な」。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-08",
+          "ask": {
+            "en": "{彼女|かのじょ}は{服|ふく}のセンスがいい。 What does this say about her?",
+            "zhHant": "「{彼女|かのじょ}は{服|ふく}のセンスがいい。」這句話是在說她怎麼樣？"
+          },
+          "options": [
+            { "en": "She has good taste in clothes.", "zhHant": "她穿衣服很有品味。" },
+            { "en": "She is sensitive about what people say about her clothes.", "zhHant": "別人評論她的衣服時，她很敏感。" },
+            { "en": "She knows the meaning of every fashion word.", "zhHant": "她知道每個時尚用語的意思。" },
+            { "en": "She always buys expensive clothes.", "zhHant": "她總是買很貴的衣服。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "センスがいい means having good taste or a natural feel for something, here for clothes. It is not about being sensitive, knowing meanings, or spending a lot of money.",
+            "zhHant": "「センスがいい」是有品味、有天分，這裡是說穿衣服的品味。和敏感、懂得字義或花很多錢都無關。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-09",
+          "ja": "{毎日|まいにち}{残業|ざんぎょう}があって、{週末|しゅうまつ}も{出勤|しゅっきん}する（　）な{仕事|しごと}だ。",
+          "options": ["ハード", "アットホーム", "センス", "ムード"],
+          "answer": 0,
+          "translation": {
+            "en": "It's a tough job, with overtime every day and work at weekends too.",
+            "zhHant": "這份工作每天都要加班，週末也要上班，非常操。"
+          },
+          "explain": {
+            "en": "Overtime every day and weekend work make a demanding job: ハードな{仕事|しごと}. アットホーム describes a warm atmosphere, not a heavy workload, and センス and ムード are nouns that cannot take な.",
+            "zhHant": "每天加班、週末也上班，就是很操的「ハードな{仕事|しごと}」。「アットホーム」是形容溫馨的氣氛，不是工作量大；「センス」和「ムード」是名詞，不能接「な」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv-katakana",
+      "title": { "en": "Katakana on TV", "zhHant": "電視上的片假名詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese television has its own katakana vocabulary, and much of it was made in Japan. You will see these words in TV guides and entertainment news, and hear them whenever people talk about programmes.",
+            "zhHant": "日本的電視有一套自己的片假名詞彙，很多是日本自創的。這些詞常出現在節目表和娛樂新聞裡，大家聊節目的時候也常聽到。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "タレント",
+              "meaning": { "en": "a TV personality who appears on variety and quiz shows", "zhHant": "藝人（常上綜藝、益智節目的電視名人）" },
+              "note": { "en": "Not \"talent\" as an ability, which is {才能|さいのう}.", "zhHant": "不是『才能』的意思，才能是「{才能|さいのう}」。" }
+            },
+            {
+              "ja": "キャスター",
+              "meaning": { "en": "a news presenter, an anchor", "zhHant": "新聞主播" },
+              "note": {
+                "en": "Short for ニュースキャスター. The same word also means the small wheels on a chair or a suitcase.",
+                "zhHant": "「ニュースキャスター」的簡稱。同一個詞也指椅子或行李箱下面的小輪子。"
+              }
+            },
+            {
+              "ja": "ワイドショー",
+              "meaning": {
+                "en": "a morning or afternoon programme mixing news, celebrity gossip and lifestyle topics",
+                "zhHant": "（早上或下午的）資訊談話節目，混合新聞、名人八卦和生活話題"
+              },
+              "note": { "en": "Made in Japan; English has no \"wide show\".", "zhHant": "日本自創的詞，英語沒有 wide show 這種說法。" }
+            },
+            {
+              "ja": "ゴールデンタイム",
+              "meaning": { "en": "prime time, roughly 7 to 10 in the evening", "zhHant": "黃金時段（大約晚上七點到十點）" },
+              "note": { "en": "Made in Japan; English says \"prime time\".", "zhHant": "日本自創的說法，英語說 prime time。" }
+            },
+            {
+              "ja": "テロップ",
+              "meaning": { "en": "text shown on the screen, such as captions or a news flash", "zhHant": "電視畫面上的字幕、快訊文字" },
+              "note": {
+                "en": "Originally the name of a machine that projected text and pictures onto the TV screen.",
+                "zhHant": "原本是把文字、圖片投射到電視畫面上的機器名稱。"
+              }
+            },
+            {
+              "ja": "ロケ",
+              "meaning": { "en": "filming on location, away from the studio", "zhHant": "出外景、外景拍攝" },
+              "note": {
+                "en": "Short for ロケーション. ロケ{地|ち} is the place where a film or drama was shot.",
+                "zhHant": "「ロケーション」的簡稱。「ロケ{地|ち}」是電影或連續劇的拍攝地點。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "あのタレントは、{最近|さいきん}どの{番組|ばんぐみ}にも{出|で}ている。",
+              "en": "That TV personality seems to be on every programme these days.",
+              "zhHant": "那個藝人最近每個節目都看得到。"
+            },
+            {
+              "ja": "{朝|あさ}のニュースのキャスターが{新|あたら}しい{人|ひと}に{変|か}わった。",
+              "en": "The morning news has a new presenter.",
+              "zhHant": "早上新聞的主播換人了。"
+            },
+            {
+              "ja": "{大|おお}きな{地震|じしん}があると、{画面|がめん}の{上|うえ}にテロップが{流|なが}れる。",
+              "en": "When there's a big earthquake, a news flash runs across the top of the screen.",
+              "zhHant": "一發生大地震，畫面上方就會跑出快訊字幕。"
+            },
+            {
+              "ja": "このドラマのロケ{地|ち}には、{今|いま}も{多|おお}くのファンが{訪|おとず}れている。",
+              "en": "Many fans still visit the places where this drama was filmed.",
+              "zhHant": "這部連續劇的拍攝地點，至今仍有許多粉絲造訪。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-loanwords-10",
+          "ask": {
+            "en": "Which word means a TV personality who appears on variety and quiz shows?",
+            "zhHant": "哪一個詞是指常上綜藝節目和益智節目的電視藝人？"
+          },
+          "options": ["タレント", "キャスター", "テロップ", "ロケ"],
+          "answer": 0,
+          "explain": {
+            "en": "In Japanese a タレント is a TV personality, not an ability. A キャスター presents the news, テロップ is text on the screen and ロケ is filming on location.",
+            "zhHant": "日語的「タレント」是電視藝人，不是才能。「キャスター」是新聞主播，「テロップ」是畫面上的字幕，「ロケ」是出外景。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-11",
+          "ja": "{人気|にんき}のドラマは、{夜|よる}7{時|じ}から10{時|じ}ごろの（　）に{放送|ほうそう}されることが{多|おお}い。",
+          "options": ["ゴールデンタイム", "ワイドショー", "テロップ", "ロケ"],
+          "answer": 0,
+          "translation": {
+            "en": "Popular dramas are often broadcast in prime time, from about 7 to 10 in the evening.",
+            "zhHant": "受歡迎的連續劇大多在晚上七點到十點左右的黃金時段播出。"
+          },
+          "explain": {
+            "en": "The evening hours when most people watch TV are ゴールデンタイム, prime time. A ワイドショー is a kind of programme, not a time of day; テロップ is on-screen text and ロケ is location filming.",
+            "zhHant": "大多數人看電視的晚間時段是「ゴールデンタイム」（黃金時段）。「ワイドショー」是一種節目，不是時段；「テロップ」是畫面上的字幕，「ロケ」是出外景。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "german-russian-loans",
+      "title": { "en": "Words from German, Latin and Russian", "zhHant": "來自德語、拉丁語和俄語的外來語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N4 you met アレルギー and エネルギー from German. For a long time German was the language of medicine and university study in Japan, so many words in those fields came from it. They often sound nothing like their English relatives.",
+            "zhHant": "N4 學過來自德語的「アレルギー」和「エネルギー」。德語在日本長期是醫學和大學學術的語言，所以這些領域有很多詞來自德語，聽起來常常和英語裡的同源詞完全不同。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "From", "zhHant": "來源" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["テーマ", { "en": "German Thema", "zhHant": "德語 Thema" }, { "en": "a theme or topic (of a talk, an essay or a study)", "zhHant": "主題、題目" }],
+            [
+              "ゼミ",
+              { "en": "German Seminar, through ゼミナール", "zhHant": "德語 Seminar，由「ゼミナール」縮短而來" },
+              { "en": "a small university class where students do research and discuss it with a professor", "zhHant": "大學的專題討論課（學生跟著教授做研究、討論）" }
+            ],
+            ["カルテ", { "en": "German Karte", "zhHant": "德語 Karte" }, { "en": "a patient's medical record", "zhHant": "病歷" }],
+            ["ギプス", { "en": "German Gips", "zhHant": "德語 Gips" }, { "en": "a plaster cast for a broken bone", "zhHant": "（骨折時打的）石膏" }],
+            ["ウイルス", { "en": "Latin virus", "zhHant": "拉丁語 virus" }, { "en": "a virus (also a computer virus)", "zhHant": "病毒（也指電腦病毒）" }],
+            ["ノルマ", { "en": "Russian norma", "zhHant": "俄語 norma" }, { "en": "a quota you must reach, such as a monthly sales target", "zhHant": "必須達成的業績目標、配額" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "テーマ follows the German pronunciation, not English \"theme\". ウイルス is read the way the Latin is spelt, which is why it sounds so different from English \"virus\"; the spelling ウィルス is also seen. ノルマ came from Russian and is common in talk about sales targets: ノルマを{達成|たっせい}する, ノルマがきつい.",
+            "zhHant": "「テーマ」照德語發音，和英語 theme 不同。「ウイルス」是照拉丁語的拼法唸的，所以和英語 virus 的發音差很多；也看得到「ウィルス」的寫法。「ノルマ」來自俄語，常在談業績目標時出現：「ノルマを{達成|たっせい}する」、「ノルマがきつい」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{卒業|そつぎょう}{論文|ろんぶん}のテーマがなかなか{決|き}まらない。",
+              "en": "I just can't settle on a topic for my graduation thesis.",
+              "zhHant": "畢業論文的題目一直定不下來。"
+            },
+            {
+              "ja": "{田中|たなか}{先生|せんせい}のゼミでは、{毎週|まいしゅう}{学生|がくせい}が{研究|けんきゅう}の{発表|はっぴょう}をします。",
+              "en": "In Professor Tanaka's seminar, students present their research every week.",
+              "zhHant": "在田中教授的專題討論課上，學生每週都要發表研究。"
+            },
+            {
+              "ja": "スキーで{足|あし}の{骨|ほね}を{折|お}って、{一|いっ}か{月|げつ}ギプスをしていた。",
+              "en": "I broke a bone in my leg skiing and had it in a cast for a month.",
+              "zhHant": "我滑雪時摔斷了腿骨，打了一個月的石膏。"
+            },
+            {
+              "ja": "{営業部|えいぎょうぶ}は{毎月|まいつき}のノルマがきつい。",
+              "en": "The sales department has tough monthly targets.",
+              "zhHant": "業務部每個月的業績目標都很重。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-loanwords-12",
+          "ja": "{大学|だいがく}3{年生|ねんせい}から、{興味|きょうみ}のある{分野|ぶんや}の{先生|せんせい}の（　）に{入|はい}って{研究|けんきゅう}をします。",
+          "options": ["ゼミ", "カルテ", "ギプス", "ノルマ"],
+          "answer": 0,
+          "translation": {
+            "en": "From the third year of university, you join the seminar of a professor in a field that interests you and do research.",
+            "zhHant": "從大學三年級開始，要加入自己有興趣領域的教授的專題討論課做研究。"
+          },
+          "explain": {
+            "en": "A professor's small research class is a ゼミ, from German Seminar. カルテ is a medical record, ギプス a plaster cast and ノルマ a quota; you cannot join any of them to do research.",
+            "zhHant": "教授帶的專題研究課是「ゼミ」，來自德語 Seminar。「カルテ」是病歷，「ギプス」是石膏，「ノルマ」是業績目標，都不是能加入去做研究的地方。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-13",
+          "ja": "{営業部|えいぎょうぶ}では、{毎月|まいつき}の（　）を{達成|たっせい}しないと{上司|じょうし}に{叱|しか}られる。",
+          "options": ["ノルマ", "テーマ", "カルテ", "ウイルス"],
+          "answer": 0,
+          "translation": {
+            "en": "In the sales department, if you don't reach your monthly quota, the boss tells you off.",
+            "zhHant": "在業務部，要是沒達成每個月的業績目標，就會被上司罵。"
+          },
+          "explain": {
+            "en": "A target you must reach every month is a ノルマ, from Russian, and it goes with {達成|たっせい}する. A テーマ is a topic, a カルテ a medical record and a ウイルス a virus; none of them is something you achieve.",
+            "zhHant": "每個月必須達成的目標是「ノルマ」，來自俄語，和「{達成|たっせい}する」搭配。「テーマ」是主題，「カルテ」是病歷，「ウイルス」是病毒，都不是可以『達成』的東西。"
+          }
+        },
+        {
+          "id": "n2-q-loanwords-14",
+          "ja": "{医者|いしゃ}は{患者|かんじゃ}の（　）を{見|み}ながら、{前回|ぜんかい}の{検査|けんさ}{結果|けっか}を{説明|せつめい}した。",
+          "options": ["カルテ", "ゼミ", "テロップ", "ノルマ"],
+          "answer": 0,
+          "translation": {
+            "en": "Looking at the patient's medical record, the doctor explained the results of the last tests.",
+            "zhHant": "醫生一邊看著病人的病歷，一邊說明上次的檢查結果。"
+          },
+          "explain": {
+            "en": "A doctor checks a patient's カルテ, the medical record, from German Karte. A ゼミ is a university class, テロップ is text on a TV screen and a ノルマ is a sales quota.",
+            "zhHant": "醫生查看的是病人的「カルテ」（病歷），來自德語 Karte。「ゼミ」是大學的專題討論課，「テロップ」是電視畫面上的字幕，「ノルマ」是業績目標。"
+          }
+        }
+      ]
+    }
+  ]
+}
