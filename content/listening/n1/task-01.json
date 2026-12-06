@@ -1,0 +1,272 @@
+[
+  {
+    "id": "n1-ls-001",
+    "format": "task",
+    "title": { "en": "Reworking a proposal", "zhHant": "修改企劃案" },
+    "setup": "{会社|かいしゃ}で{女|おんな}の{課長|かちょう}と{男|おとこ}の{社員|しゃいん}が{企画書|きかくしょ}について{話|はな}しています。",
+    "question": "{男|おとこ}の{社員|しゃいん}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{山下|やました}さん、{例|れい}の{企画書|きかくしょ}、{部長|ぶちょう}に{見|み}ていただいたよ。" },
+      { "speaker": "M", "ja": "ありがとうございます。いかがでしたか。" },
+      { "speaker": "F", "ja": "{方向性|ほうこうせい}は{悪|わる}くないって。ただ、{誰|だれ}に{売|う}りたいのかが{今|いま}ひとつ{見|み}えてこない、とおっしゃってた。" },
+      { "speaker": "M", "ja": "やっぱりそこですか…。あと、{費用|ひよう}の{見積|みつ}もりも{少|すこ}し{甘|あま}かった{気|き}がするので、{今日中|きょうじゅう}に{洗|あら}い{直|なお}そうと{思|おも}ってたんですが。" },
+      { "speaker": "F", "ja": "{見積|みつ}もりなら、{経理|けいり}の{森|もり}さんが{目|め}を{通|とお}してくれて、{妥当|だとう}な{線|せん}だろうって。だから、そこはいじらなくていいよ。" },
+      { "speaker": "M", "ja": "そうですか。じゃあ、ターゲットを{絞|しぼ}り{込|こ}むのに、{営業部|えいぎょうぶ}から{地域別|ちいきべつ}の{販売|はんばい}データをもらって…。" },
+      { "speaker": "F", "ja": "ああ、それなら{私|わたし}がもう{頼|たの}んであるの。{週明|しゅうあ}けには{届|とど}くはず。" },
+      { "speaker": "M", "ja": "{助|たす}かります。じゃあ、それまでにスライドを{作|つく}り{直|なお}しておきます。{部長|ぶちょう}は{資料|しりょう}の{見|み}やすさに{厳|きび}しいですから。" },
+      { "speaker": "F", "ja": "うーん、{見|み}た{目|め}を{整|ととの}えるのは、{中身|なかみ}が{固|かた}まってからでも{遅|おそ}くないんじゃない？" },
+      { "speaker": "M", "ja": "それもそうですね。" },
+      { "speaker": "F", "ja": "それより、{去年|きょねん}{取|と}った{利用者|りようしゃ}アンケート、{年代別|ねんだいべつ}に{見|み}たことある？" },
+      { "speaker": "M", "ja": "いえ、{全体|ぜんたい}の{数字|すうじ}しか{見|み}ていません。" },
+      { "speaker": "F", "ja": "データが{届|とど}いてから{慌|あわ}てて{突|つ}き{合|あ}わせるより、{手元|てもと}にあるものから{当|あ}たっておくのが{筋|すじ}だと{思|おも}うけどな。" },
+      { "speaker": "M", "ja": "おっしゃるとおりです。" },
+      { "speaker": "F", "ja": "{部長|ぶちょう}も、そのへんを{踏|ふ}まえた{話|はなし}が{聞|き}きたいんだと{思|おも}うよ。" },
+      { "speaker": "M", "ja": "わかりました。さっそく{取|と}りかかります。" }
+    ],
+    "options": [
+      "{費用|ひよう}の{見積|みつ}もりを{見直|みなお}す",
+      "{営業部|えいぎょうぶ}に{販売|はんばい}データを{頼|たの}む",
+      "スライドを{作|つく}り{直|なお}す",
+      "アンケートの{結果|けっか}を{年代別|ねんだいべつ}に{分析|ぶんせき}する"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "At a company, a female section chief and a male employee are talking about a proposal.\nWhat will the employee do first?\nWoman: Yamashita-san, I had the department head look at that proposal of yours.\nMan: Thank you. What did he think?\nWoman: He said the direction isn't bad. But he said he can't quite see who you want to sell it to.\nMan: I thought that might be it... Also, I feel the cost estimate was a bit optimistic, so I was going to go over it again today.\nWoman: As for the estimate, Mori-san in Accounting looked it over and said it's within reason. So you don't need to touch that.\nMan: I see. Then, to narrow down the target, I'll get sales data by region from the Sales Department and...\nWoman: Oh, I've already asked them for that. It should arrive early next week.\nMan: That helps. Then I'll redo the slides before it comes. The department head is strict about how easy materials are to read.\nWoman: Hmm, wouldn't it be soon enough to polish the look once the content is settled?\nMan: That's true.\nWoman: More importantly, have you ever looked at last year's user survey by age group?\nMan: No, I've only looked at the overall figures.\nWoman: Rather than rushing to compare everything after the data arrives, I'd think the proper way is to start with what you already have at hand.\nMan: You're quite right.\nWoman: I think that's the kind of thing the department head wants to hear about, too.\nMan: Understood. I'll get started right away.",
+      "zhHant": "公司裡，女課長和男職員正在談企劃案。\n男職員接下來首先要做什麼？\n女：山下，你那份企劃案，我請部長看過了。\n男：謝謝您。部長覺得怎麼樣？\n女：他說方向不錯。只是，他說看不太出來你想賣給誰。\n男：果然是那裡啊……還有，我覺得費用估價好像也有點太樂觀，所以本來打算今天之內重新核算一遍。\n女：估價的話，會計部的森已經看過了，說應該算合理。所以那部分不用動。\n男：這樣啊。那為了鎖定目標客群，我去跟業務部要各地區的銷售資料……\n女：啊，那個我已經請他們提供了。下週初應該就會送來。\n男：幫了大忙。那在那之前，我先把投影片重做。部長對資料好不好讀要求很嚴格。\n女：嗯……外觀的部分，等內容確定了再整理也不遲吧？\n男：說得也是。\n女：比起那個，去年做的使用者問卷，你有按年齡層看過嗎？\n男：沒有，我只看了整體的數字。\n女：與其等資料送來再手忙腳亂地對照，我覺得先從手邊現有的東西著手才是正確的做法。\n男：您說得對。\n女：我想部長也是想聽以這些為基礎的內容吧。\n男：我知道了。我馬上著手。"
+    },
+    "explain": {
+      "en": "The chief never says outright that he should analyze the survey. The estimate has already been checked by Mori-san (そこはいじらなくていい), she has already asked Sales for the data, and she puts off the slides until the content is settled ({中身|なかみ}が{固|かた}まってからでも{遅|おそ}くない). Her real instruction comes indirectly: instead of waiting for the sales data, the proper way (〜のが{筋|すじ}だ) is to start with what is already at hand, last year's user survey looked at by age group. Redoing the slides is tempting because he plans to do it next, but she postpones it.",
+      "zhHant": "課長沒有直接說『去分析問卷』。估價已經由森看過（「そこはいじらなくていい」），業務部的資料課長也已經請人提供，投影片則被她以「{中身|なかみ}が{固|かた}まってからでも{遅|おそ}くない」（等內容確定再做也不遲）延後。她真正的指示是間接說出的：與其等銷售資料，不如先從手邊現有的去年使用者問卷著手，按年齡層去看，這才是「{筋|すじ}」（正確的做法）。男職員本來打算接著重做投影片，所以容易誤選，但被課長延後了。"
+    }
+  },
+  {
+    "id": "n1-ls-002",
+    "format": "task",
+    "title": { "en": "A supplier raises its prices", "zhHant": "供應商要漲價" },
+    "setup": "{会社|かいしゃ}で{男|おとこ}の{課長|かちょう}と{女|おんな}の{社員|しゃいん}が{話|はな}しています。",
+    "question": "{女|おんな}の{社員|しゃいん}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{課長|かちょう}、{今|いま}よろしいでしょうか。{丸山|まるやま}{製作所|せいさくしょ}から、{来月|らいげつ}の{納品|のうひん}から{部品|ぶひん}の{単価|たんか}を{一割|いちわり}{上|あ}げたいと{連絡|れんらく}がありまして。" },
+      { "speaker": "M", "ja": "{一割|いちわり}？ずいぶん{急|きゅう}な{話|はなし}だね。{理由|りゆう}は？" },
+      { "speaker": "F", "ja": "{原材料|げんざいりょう}の{高騰|こうとう}だそうです。それで、ほかの{会社|かいしゃ}にも{見積|みつ}もりを{出|だ}してもらおうかと{思|おも}っているんですが。" },
+      { "speaker": "M", "ja": "うーん、{相見積|あいみつ}もりは{取|と}っておいて{損|そん}はないけど、{丸山|まるやま}さんとは{長|なが}い{付|つ}き{合|あ}いだからね。よそに{声|こえ}をかけたのが{先方|せんぽう}の{耳|みみ}に{入|はい}ったら、こじれかねないよ。" },
+      { "speaker": "F", "ja": "そうですね…。では、まずは{丸山|まるやま}{製作所|せいさくしょ}と{交渉|こうしょう}してみます。{上|あ}げ{幅|はば}を{半分|はんぶん}にしてもらえないか、とか。" },
+      { "speaker": "M", "ja": "{交渉|こうしょう}はもちろんしてもらうんだけど、{材料|ざいりょう}が{上|あ}がってるって{言|い}われたら、こっちは{返|かえ}す{言葉|ことば}がないでしょう。" },
+      { "speaker": "F", "ja": "はい…。" },
+      { "speaker": "M", "ja": "{確|たし}か、{今|いま}の{契約|けいやく}では、{価格|かかく}を{変|か}えるときは{三|さん}か{月|げつ}{前|まえ}までに{知|し}らせる、ってことになってたと{思|おも}うんだよね。" },
+      { "speaker": "F", "ja": "え、そうでしたか。" },
+      { "speaker": "M", "ja": "{僕|ぼく}の{記憶|きおく}{違|ちが}いかもしれないけど、もしそうなら、{来月|らいげつ}からっていうのは{話|はなし}が{違|ちが}う。それが{一番|いちばん}の{交渉|こうしょう}{材料|ざいりょう}になるよ。{先方|せんぽう}に{電話|でんわ}するのは、そこをはっきりさせてからだね。" },
+      { "speaker": "F", "ja": "わかりました。あの、{部長|ぶちょう}へのご{報告|ほうこく}はどうしましょうか。" },
+      { "speaker": "M", "ja": "それは{僕|ぼく}から{上|あ}げておく。{数字|すうじ}が{固|かた}まらないうちに{大騒|おおさわ}ぎにしたくないし。" },
+      { "speaker": "F", "ja": "{承知|しょうち}しました。では、さっそく{確|たし}かめてみます。" }
+    ],
+    "options": [
+      "ほかの{会社|かいしゃ}に{見積|みつ}もりを{頼|たの}む",
+      "{今|いま}の{契約|けいやく}の{内容|ないよう}を{確|たし}かめる",
+      "{丸山|まるやま}{製作所|せいさくしょ}と{値段|ねだん}の{交渉|こうしょう}をする",
+      "{部長|ぶちょう}に{報告|ほうこく}する"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a company, a male section chief and a female employee are talking.\nWhat will the employee do first?\nWoman: Chief, do you have a moment? Maruyama Manufacturing contacted us saying they want to raise the unit price of the parts by ten percent, starting with next month's delivery.\nMan: Ten percent? That's very sudden. What's the reason?\nWoman: Apparently it's the soaring cost of raw materials. So I was thinking of asking other companies for quotes as well.\nMan: Hmm, it doesn't hurt to get competing quotes, but we've worked with Maruyama for a long time. If it reached their ears that we'd approached someone else, things could get messy.\nWoman: That's true... Then first I'll try negotiating with Maruyama Manufacturing. Maybe ask whether they could halve the increase.\nMan: Of course I want you to negotiate, but if they tell us materials have gone up, we'll have nothing to say back.\nWoman: Right...\nMan: If I remember correctly, our current contract says that a price change has to be announced at least three months in advance.\nWoman: Oh, is that so?\nMan: I might be remembering wrong, but if that's the case, starting next month isn't what we agreed. That would be our strongest bargaining chip. Calling them should wait until that's clear.\nWoman: Understood. Um, what about reporting to the department head?\nMan: I'll take that up with him myself. I don't want to make a big fuss before the numbers are settled.\nWoman: Certainly. Then I'll check right away.",
+      "zhHant": "公司裡，男課長和女職員正在說話。\n女職員接下來首先要做什麼？\n女：課長，現在方便嗎？丸山製作所來聯絡，說從下個月的交貨開始，想把零件單價調漲一成。\n男：一成？還真突然。理由是什麼？\n女：說是原物料價格飆漲。所以，我在想要不要也請其他公司報價。\n男：嗯……多找幾家比價是沒什麼損失，可是我們跟丸山合作很久了。要是我們去找別家的事傳到對方耳裡，事情可能會變得很難收拾喔。\n女：說得也是……那我先試著跟丸山製作所交涉。看能不能請他們把漲幅減半之類的。\n男：交涉當然要麻煩妳去，可是對方要是說材料漲價了，我們也無話可說吧。\n女：是……\n男：我記得現在的合約規定，要調整價格的時候，必須在三個月前通知。\n女：咦，是這樣嗎？\n男：也可能是我記錯了，不過如果真是這樣，說從下個月開始就和約定不符了。那會是最有力的談判籌碼。打電話給對方，要等把這點弄清楚之後。\n女：我知道了。那個，向部長報告的部分該怎麼辦？\n男：那個我來報告。數字還沒確定之前，我不想把事情鬧大。\n女：好的。那我馬上去確認。"
+    },
+    "explain": {
+      "en": "She first wants quotes from other companies, but the chief warns that this could sour a long relationship. She then plans to negotiate with Maruyama, and he agrees she will, but only after one point is cleared up: he remembers that the contract requires three months' notice of a price change, and he says calling them should wait until that is clear (そこをはっきりさせてからだね). So she checks the contract first. Negotiating is tempting because it does happen, just later, and the report to the department head is something the chief will do himself.",
+      "zhHant": "她原本想先請其他公司報價，但課長提醒這可能破壞長年的合作關係。接著她打算和丸山交涉，課長雖然同意由她去，卻要她先弄清楚一件事：他記得合約規定調價要在三個月前通知，並說打電話要等「そこをはっきりさせてからだね」（把這點弄清楚之後）。所以她首先要確認合約內容。交涉確實會進行，只是在那之後，所以容易誤選；向部長報告則由課長自己處理。"
+    }
+  },
+  {
+    "id": "n1-ls-003",
+    "format": "task",
+    "title": { "en": "A complaint about a damaged table", "zhHant": "桌子刮傷的客訴" },
+    "setup": "{通信販売|つうしんはんばい}の{会社|かいしゃ}で{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{主任|しゅにん}、{昨日|きのう}{届|とど}いたお{客|きゃく}さまのメール、ご{覧|らん}になりましたか。テーブルの{表面|ひょうめん}に{傷|きず}があったという。" },
+      { "speaker": "M", "ja": "うん、{読|よ}んだ。{電話|でんわ}で{問|と}い{合|あ}わせたら20{分|ぷん}も{待|ま}たされた、ってずいぶんお{怒|いか}りだったね。" },
+      { "speaker": "F", "ja": "はい。ですので、まずはお{電話|でんわ}で{直接|ちょくせつ}おわびしようと{思|おも}うんですが。" },
+      { "speaker": "M", "ja": "{気持|きも}ちはわかるけど、メールの{最後|さいご}まで{読|よ}んだ？" },
+      { "speaker": "F", "ja": "{最後|さいご}、ですか。" },
+      { "speaker": "M", "ja": "{日中|にっちゅう}は{仕事|しごと}で{電話|でんわ}に{出|で}られないので、{連絡|れんらく}はメールでお{願|ねが}いします、って。そこへ{電話|でんわ}なんかしたら、{火|ひ}に{油|あぶら}を{注|そそ}ぐようなものだよ。" },
+      { "speaker": "F", "ja": "あ…{失礼|しつれい}しました。では、すぐにおわびのメールを…。" },
+      { "speaker": "M", "ja": "うん。ただ、{代|か}わりの{品|しな}をいつお{届|とど}けできるのか{書|か}けなかったら、{謝|あやま}るだけのメールになっちゃうでしょう。それじゃ、かえってがっかりさせるんじゃないかな。" },
+      { "speaker": "F", "ja": "そうですね。あのテーブル、{人気|にんき}の{色|いろ}なので、{在庫|ざいこ}が{残|のこ}っているかどうか…。" },
+      { "speaker": "M", "ja": "そこなんだよ。" },
+      { "speaker": "F", "ja": "それから、{電話|でんわ}で{待|ま}たされた{件|けん}は、コールセンターに{事情|じじょう}を{聞|き}いておいたほうがいいでしょうか。" },
+      { "speaker": "M", "ja": "ああ、それは{僕|ぼく}のほうからセンター{長|ちょう}に{話|はなし}を{通|とお}しておくよ。{配送|はいそう}{業者|ぎょうしゃ}への{確認|かくにん}も、{交換|こうかん}の{手配|てはい}が{済|す}んでからでいい。" },
+      { "speaker": "F", "ja": "{承知|しょうち}しました。では、すぐ{確|たし}かめてみます。" }
+    ],
+    "options": [
+      "{在庫|ざいこ}があるかどうか{調|しら}べる",
+      "お{客|きゃく}さまに{電話|でんわ}でおわびする",
+      "おわびのメールを{送|おく}る",
+      "コールセンターに{事情|じじょう}を{聞|き}く"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "At a mail-order company, a man and a woman are talking.\nWhat will the woman do first?\nWoman: Chief, did you see the customer's email that arrived yesterday? The one saying there was a scratch on the surface of the table.\nMan: Yes, I read it. She was quite angry that she was kept waiting twenty minutes when she phoned us.\nWoman: Yes. So I was thinking of first calling her to apologize directly.\nMan: I understand how you feel, but did you read the email to the end?\nWoman: To the end?\nMan: She says she can't take calls during the day because of work, so please contact her by email. Calling her now would be like pouring oil on the fire.\nWoman: Oh... I'm sorry. Then I'll send an apology email right away...\nMan: Yes. But if you can't write when we can deliver a replacement, it'll be an email that only apologizes. Wouldn't that just disappoint her more?\nWoman: That's true. That table is in a popular color, so whether there's any stock left...\nMan: That's exactly the point.\nWoman: Also, about her being kept waiting on the phone, should I ask the call center what happened?\nMan: Oh, I'll take that up with the center manager myself. And checking with the delivery company can wait until the exchange is arranged.\nWoman: Certainly. Then I'll check right away.",
+      "zhHant": "郵購公司裡，男人和女人正在說話。\n女人接下來首先要做什麼？\n女：主任，昨天收到的客人來信，您看過了嗎？說桌子表面有刮痕的那封。\n男：嗯，看了。她說打電話詢問的時候被晾了二十分鐘，非常生氣呢。\n女：是的。所以，我想先打電話直接向她道歉。\n男：妳的心情我懂，不過信有看到最後嗎？\n女：最後嗎？\n男：她寫說白天要上班不能接電話，所以請用電子郵件聯絡。這時候打電話過去，簡直是火上加油。\n女：啊……是我疏忽了。那我馬上寄道歉信……\n男：嗯。不過，如果寫不出什麼時候能送去替換的商品，那封信就只是在道歉而已吧。那樣的話，反而會讓她更失望不是嗎？\n女：說得也是。那張桌子是熱門的顏色，不知道還有沒有庫存……\n男：問題就在這裡。\n女：還有，在電話裡讓客人等的事，是不是該先問問客服中心是怎麼回事？\n男：啊，那個我會去跟中心主任說。跟貨運業者確認的事，也等安排好換貨之後再做就好。\n女：好的。那我馬上去確認。"
+    },
+    "explain": {
+      "en": "Her first idea, phoning the customer, is rejected: the email asks for contact by email, so a call would make things worse ({火|ひ}に{油|あぶら}を{注|そそ}ぐ). An apology email is the right channel, but the chief points out that it should say when a replacement can arrive, and she realizes the popular table may be out of stock; he answers そこなんだよ (that is exactly the point). So before writing the email she checks the stock. The email is tempting, but it comes after the stock check; the call center is left to the chief, and the delivery company waits until the exchange is arranged.",
+      "zhHant": "她最先想打電話給客人，但被否定了：客人在信中要求用電子郵件聯絡，打電話只會「{火|ひ}に{油|あぶら}を{注|そそ}ぐ」（火上加油）。道歉信才是對的方式，但主任指出信裡應該寫明什麼時候能送到替換品，她也想到熱門顏色的桌子可能沒有庫存，主任回答「そこなんだよ」（問題就在這裡）。所以寫信之前，她要先確認庫存。道歉信容易誤選，但要在確認庫存之後才寄；客服中心的事由主任處理，貨運業者則等換貨安排好再說。"
+    }
+  },
+  {
+    "id": "n1-ls-004",
+    "format": "task",
+    "title": { "en": "A presentation for the board", "zhHant": "向董事會簡報" },
+    "setup": "{会社|かいしゃ}で{部長|ぶちょう}と{女|おんな}の{社員|しゃいん}が{話|はな}しています。",
+    "question": "{女|おんな}の{社員|しゃいん}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{部長|ぶちょう}、{来週|らいしゅう}の{役員会|やくいんかい}の{資料|しりょう}、ひととおりできました。{明日|あした}、リハーサルにお{付|つ}き{合|あ}いいただけないでしょうか。" },
+      { "speaker": "M", "ja": "ああ、お{疲|つか}れさま。それなんだけどね、{持|も}ち{時間|じかん}が30{分|ぷん}から15{分|ふん}に{減|へ}らされちゃったんだよ。" },
+      { "speaker": "F", "ja": "15{分|ふん}ですか。スライドが30{枚|まい}{近|ちか}くあるんですが…。" },
+      { "speaker": "M", "ja": "{半分|はんぶん}にしたところで、まだ{多|おお}いだろうね。{役員|やくいん}のみなさんは、{前置|まえお}きが{長|なが}いと{露骨|ろこつ}に{嫌|いや}な{顔|かお}をなさるから。" },
+      { "speaker": "F", "ja": "では、{枚数|まいすう}を{絞|しぼ}って、{結論|けつろん}を{最初|さいしょ}に{持|も}ってくる{構成|こうせい}に{変|か}えます。" },
+      { "speaker": "M", "ja": "うん、それがいい。それと、{海外|かいがい}{進出|しんしゅつ}のリスク、{補足|ほそく}{資料|しりょう}に{回|まわ}してたよね。" },
+      { "speaker": "F", "ja": "はい、{為替|かわせ}の{影響|えいきょう}などは{巻末|かんまつ}にまとめました。" },
+      { "speaker": "M", "ja": "{専務|せんむ}はリスクの{説明|せつめい}がないと{首|くび}を{縦|たて}に{振|ふ}らない{人|ひと}だから、あれは{本編|ほんぺん}に{入|い}れたほうがいい。" },
+      { "speaker": "F", "ja": "わかりました。" },
+      { "speaker": "M", "ja": "ただ、{構成|こうせい}をいじる{前|まえ}に、{一|ひと}つ{気|き}になってることがあってね。{市場|しじょう}{規模|きぼ}のグラフ、あれ{去年|きょねん}の{調査|ちょうさ}の{数字|すうじ}でしょう。" },
+      { "speaker": "F", "ja": "はい。{今年|ことし}の{調査|ちょうさ}はまだ{出|で}ていないと{思|おも}っていたので…。" },
+      { "speaker": "M", "ja": "{先週|せんしゅう}{出|で}たらしいよ。{調査|ちょうさ}{会社|がいしゃ}から{経営|けいえい}{企画|きかく}{室|しつ}に{届|とど}いてるはずだ。{数字|すうじ}が{変|か}われば、どこを{強調|きょうちょう}するかも{変|か}わってくる。それに、{古|ふる}いデータだと{突|つ}っ{込|こ}まれたら、それまでだからね。" },
+      { "speaker": "F", "ja": "おっしゃるとおりです。では、リハーサルは…。" },
+      { "speaker": "M", "ja": "{中身|なかみ}が{固|かた}まってからにしよう。{木曜|もくよう}あたりでどう？" },
+      { "speaker": "F", "ja": "はい、よろしくお{願|ねが}いします。" }
+    ],
+    "options": [
+      "スライドの{枚数|まいすう}を{減|へ}らす",
+      "リスクの{説明|せつめい}を{本編|ほんぺん}に{入|い}れる",
+      "{今年|ことし}の{調査|ちょうさ}{結果|けっか}を{手|て}に{入|い}れる",
+      "{部長|ぶちょう}とリハーサルをする"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "At a company, a department head and a female employee are talking.\nWhat will the employee do first?\nWoman: Sir, I've finished a full draft of the materials for next week's board meeting. Could you possibly sit in on a rehearsal tomorrow?\nMan: Ah, good work. About that, though: our time slot has been cut from thirty minutes to fifteen.\nWoman: Fifteen minutes? I have nearly thirty slides...\nMan: Even if you cut them in half, that would probably still be too many. The executives openly make a face when the introduction drags on.\nWoman: Then I'll cut down the number of slides and restructure it so the conclusion comes first.\nMan: Yes, that's good. Also, you put the risks of expanding overseas in the supplementary materials, didn't you?\nWoman: Yes, I put things like the effect of exchange rates at the very end.\nMan: The senior managing director won't nod yes without an explanation of the risks, so that should go in the main part.\nWoman: Understood.\nMan: But before you touch the structure, there's one thing on my mind. That graph of the market size uses figures from last year's survey, doesn't it?\nWoman: Yes. I thought this year's survey hadn't come out yet...\nMan: Apparently it came out last week. The research firm should have sent it to the Corporate Planning Office. If the figures change, what you emphasize will change too. And if they point out that the data is old, that's the end of it.\nWoman: You're absolutely right. Then about the rehearsal...\nMan: Let's do it once the content is settled. How about around Thursday?\nWoman: Yes, thank you very much.",
+      "zhHant": "公司裡，部長和女職員正在說話。\n女職員接下來首先要做什麼？\n女：部長，下週董事會的資料大致完成了。明天能不能請您陪我彩排一下？\n男：啊，辛苦了。關於這個啊，我們的報告時間從三十分鐘被砍成十五分鐘了。\n女：十五分鐘嗎？投影片有將近三十張……\n男：就算砍成一半，大概還是太多吧。董事們只要開場白一長，就會毫不掩飾地露出不耐煩的表情。\n女：那我把張數精簡，改成一開始就先講結論的架構。\n男：嗯，這樣很好。還有，進軍海外的風險，妳是放到補充資料裡了吧？\n女：是的，匯率的影響等等，我整理在最後面了。\n男：專務是那種沒有風險說明就不會點頭的人，所以那部分最好放進正文。\n女：我知道了。\n男：不過，在動架構之前，有一件事我很在意。市場規模的那張圖表，用的是去年調查的數字吧？\n女：是的。我以為今年的調查還沒出來……\n男：好像上週就出來了。調查公司應該已經送到經營企劃室了。數字一變，要強調的重點也會跟著變。而且，要是被挑出資料太舊，那就全完了。\n女：您說得是。那彩排……\n男：等內容確定了再說吧。週四左右怎麼樣？\n女：好的，麻煩您了。"
+    },
+    "explain": {
+      "en": "Several jobs come up: cutting the slides, putting the conclusion first, moving the risks into the main part, and the rehearsal. But the department head says that before she touches the structure ({構成|こうせい}をいじる{前|まえ}に), the market-size graph must be brought up to date: this year's survey came out last week, and new figures will change what she emphasizes. So she first gets this year's survey results from the Corporate Planning Office. Cutting the slides is tempting because she suggests it herself, but what to keep depends on the new figures, and the rehearsal is put off until the content is settled.",
+      "zhHant": "對話中提到好幾件事：精簡投影片、把結論放前面、把風險放進正文，以及彩排。但部長說「{構成|こうせい}をいじる{前|まえ}に」（在動架構之前），得先更新市場規模的圖表：今年的調查上週已經出來，新數字會改變要強調的重點。所以她首先要向經營企劃室取得今年的調查結果。精簡投影片是她自己提出的，容易誤選，但要保留哪些內容得看新數字；彩排則延到內容確定之後。"
+    }
+  },
+  {
+    "id": "n1-ls-005",
+    "format": "task",
+    "title": { "en": "Interviews for a master's thesis", "zhHant": "碩士論文的訪談" },
+    "setup": "{大学|だいがく}で{先生|せんせい}と{女|おんな}の{大学院生|だいがくいんせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{大学院生|だいがくいんせい}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{先生|せんせい}、{修士|しゅうし}{論文|ろんぶん}のことで{少|すこ}しよろしいでしょうか。" },
+      { "speaker": "M", "ja": "どうぞ。{中間|ちゅうかん}{発表|はっぴょう}は{来月|らいげつ}だったね。" },
+      { "speaker": "F", "ja": "はい。それで、{発表|はっぴょう}までに{介護|かいご}{施設|しせつ}の{職員|しょくいん}のかたに、もう{何人|なんにん}かインタビューしたいと{思|おも}っていまして。{来週|らいしゅう}にでも{伺|うかが}うつもりなんです。" },
+      { "speaker": "M", "ja": "{前回|ぜんかい}とは{別|べつ}の{施設|しせつ}？" },
+      { "speaker": "F", "ja": "はい、{新|あたら}しく{協力|きょうりょく}してくださるところが{見|み}つかったんです。" },
+      { "speaker": "M", "ja": "それはよかった。でも、{対象|たいしょう}が{変|か}わるなら、{倫理|りんり}{審査|しんさ}を{通|とお}し{直|なお}さないといけないよ。{前|まえ}の{承認|しょうにん}は、{最初|さいしょ}の{施設|しせつ}{限|かぎ}りだったはずだから。" },
+      { "speaker": "F", "ja": "あ…そうでした。" },
+      { "speaker": "M", "ja": "{承認|しょうにん}が{出|で}ないうちに{話|はなし}を{聞|き}いても、そのデータは{論文|ろんぶん}には{使|つか}えないからね。" },
+      { "speaker": "F", "ja": "はい。では、インタビューは{延|の}ばして、その{間|あいだ}に{第二章|だいにしょう}の{先行|せんこう}{研究|けんきゅう}を{書|か}き{直|なお}します。{先生|せんせい}にご{指摘|してき}いただいたところも{気|き}になっていたので。" },
+      { "speaker": "M", "ja": "うん、あれは{発表|はっぴょう}が{終|お}わってからでもじゅうぶん{間|ま}に{合|あ}う。それより、{審査|しんさ}{委員会|いいんかい}は{月|つき}に{一度|いちど}しか{開|ひら}かれなくて、{次|つぎ}の{締|し}め{切|き}りが{今週|こんしゅう}の{金曜|きんよう}なんだ。" },
+      { "speaker": "F", "ja": "{今週|こんしゅう}ですか。" },
+      { "speaker": "M", "ja": "それを{逃|のが}したら、{次|つぎ}は{来月|らいげつ}の{末|すえ}。そうなったら{発表|はっぴょう}がどうなるかは、{言|い}うまでもないよね。" },
+      { "speaker": "F", "ja": "はい…。あ、それから、{発表|はっぴょう}の{要旨|ようし}も{事務室|じむしつ}に{出|だ}さなければいけないんでしたよね。" },
+      { "speaker": "M", "ja": "ああ、{題目|だいもく}だけは{僕|ぼく}から{事務|じむ}に{伝|つた}えてあるから、{要旨|ようし}は{来週|らいしゅう}でかまわないよ。" },
+      { "speaker": "F", "ja": "わかりました。ありがとうございます。じゃあ、さっそく{書類|しょるい}の{準備|じゅんび}に{取|と}りかかります。" }
+    ],
+    "options": [
+      "{新|あたら}しい{施設|しせつ}でインタビューをする",
+      "{倫理|りんり}{審査|しんさ}の{申請|しんせい}{書類|しょるい}を{作|つく}る",
+      "{第二章|だいにしょう}を{書|か}き{直|なお}す",
+      "{発表|はっぴょう}の{要旨|ようし}を{事務室|じむしつ}に{出|だ}す"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a university, a professor and a female graduate student are talking.\nWhat will the graduate student do first?\nWoman: Professor, may I talk to you briefly about my master's thesis?\nMan: Go ahead. Your interim presentation is next month, isn't it?\nWoman: Yes. So, before the presentation I'd like to interview a few more staff members at nursing-care facilities. I'm planning to visit as early as next week.\nMan: A different facility from last time?\nWoman: Yes, I found a new place that's willing to cooperate.\nMan: That's good. But if your subjects change, you have to go through the ethics review again. The previous approval should have been limited to the first facility.\nWoman: Oh... that's right.\nMan: Even if you interview people before approval comes through, you can't use that data in your thesis.\nWoman: Yes. Then I'll put off the interviews and rewrite the literature review in Chapter 2 in the meantime. I've been concerned about the parts you pointed out, too.\nMan: Well, that can easily wait until after the presentation. More importantly, the review committee meets only once a month, and the next deadline is this Friday.\nWoman: This week?\nMan: If you miss it, the next one is at the end of next month. I don't need to tell you what would happen to your presentation then.\nWoman: Yes... Oh, and I also have to submit the abstract of my presentation to the office, don't I?\nMan: Oh, I've already given the office your title, so the abstract can wait until next week.\nWoman: I see. Thank you. Then I'll start preparing the paperwork right away.",
+      "zhHant": "大學裡，教授和女研究生正在說話。\n女研究生接下來首先要做什麼？\n女：老師，關於碩士論文的事，可以耽誤您一點時間嗎？\n男：請說。期中發表是下個月吧。\n女：是的。所以，在發表之前，我想再訪談幾位照護機構的工作人員。我打算最快下週就去拜訪。\n男：跟上次是不同的機構嗎？\n女：是的，我找到新的願意協助的機構了。\n男：那很好。不過，如果對象改變了，就必須重新通過倫理審查喔。之前的核准應該只限於第一個機構。\n女：啊……對喔。\n男：在核准下來之前就去訪談的話，那些資料是不能用在論文裡的。\n女：是的。那訪談就延後，趁這段時間重寫第二章的文獻回顧。老師之前指出的地方我也一直很在意。\n男：嗯，那個等發表結束之後再弄也完全來得及。比起那個，審查委員會一個月只開一次，下一次的截止日是這週五。\n女：這週嗎？\n男：錯過的話，下一次就是下個月底了。到時候發表會怎麼樣，不用我說妳也知道吧。\n女：是……啊，還有，發表的摘要也得交到辦公室，對吧？\n男：啊，題目我已經先告訴辦公室了，摘要下週再交也沒關係。\n女：我知道了。謝謝老師。那我馬上開始準備文件。"
+    },
+    "explain": {
+      "en": "The professor never tells her in so many words to write the application now, but everything points to it. Interviews held before a new ethics approval cannot be used, rewriting Chapter 2 can wait until after the presentation, and the abstract can be handed in next week because he has already given the office her title. What cannot wait is the review committee's deadline this Friday: missing it would push approval to the end of next month, and {言|い}うまでもない (needless to say) hints that the presentation would then be in trouble. The interviews are tempting because she planned them first, but they must come after approval.",
+      "zhHant": "教授沒有明說『現在就去寫申請書』，但所有線索都指向這件事。新的倫理審查核准下來之前，訪談資料不能用；第二章等發表後再改也來得及；摘要因為教授已經把題目告訴辦公室，下週再交即可。唯一不能等的是這週五審查委員會的截止日：錯過的話核准要拖到下個月底，教授用「{言|い}うまでもない」（不用說也知道）暗示發表會趕不上。訪談是她最先打算做的事，容易誤選，但必須等核准之後。"
+    }
+  },
+  {
+    "id": "n1-ls-006",
+    "format": "task",
+    "title": { "en": "Checking a news story", "zhHant": "查證新聞" },
+    "setup": "{新聞社|しんぶんしゃ}で{女|おんな}のデスクと{男|おとこ}の{記者|きしゃ}が{話|はな}しています。",
+    "question": "{男|おとこ}の{記者|きしゃ}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "F", "ja": "{石井|いしい}くん、{市民|しみん}{病院|びょういん}の{産婦人科|さんふじんか}がなくなるって{記事|きじ}、{読|よ}んだよ。" },
+      { "speaker": "M", "ja": "ありがとうございます。{明日|あした}の{朝刊|ちょうかん}に{載|の}せていただけそうですか。" },
+      { "speaker": "F", "ja": "うーん、このままじゃ{厳|きび}しいね。なくなるって{話|はなし}、{情報源|じょうほうげん}は{病院|びょういん}の{関係者|かんけいしゃ}{一人|ひとり}だけでしょう。" },
+      { "speaker": "M", "ja": "はい。ただ、かなり{確|たし}かな{筋|すじ}なんです。" },
+      { "speaker": "F", "ja": "それはわかってる。でも、{一人|ひとり}の{証言|しょうげん}だけで{書|か}いて、もし{誤報|ごほう}だったら、うちの{信用|しんよう}に{関|かか}わるからね。" },
+      { "speaker": "M", "ja": "{病院|びょういん}の{広報|こうほう}にはもう{当|あ}たったんですが、「お{答|こた}えできません」の{一点張|いってんば}りでして。" },
+      { "speaker": "F", "ja": "そう。{市|し}のコメントは？" },
+      { "speaker": "M", "ja": "それは{今|いま}、{市役所|しやくしょ}{担当|たんとう}の{佐藤|さとう}さんが{取|と}りに{行|い}ってくれています。" },
+      { "speaker": "F", "ja": "じゃあ、{石井|いしい}くんはこれからどうするつもり？" },
+      { "speaker": "M", "ja": "{地元|じもと}の{人|ひと}たちの{声|こえ}を、もう{少|すこ}し{集|あつ}めようかと。{妊婦|にんぷ}さんとか。" },
+      { "speaker": "F", "ja": "{住民|じゅうみん}の{声|こえ}は、もうじゅうぶん{入|はい}ってるよ。{足|た}りないのは{裏付|うらづ}けのほう。{診療|しんりょう}をやめるとなると、{県|けん}に{届|とど}け{出|で}を{出|だ}さなきゃいけないはずだよね。" },
+      { "speaker": "M", "ja": "あ、{確|たし}かに。" },
+      { "speaker": "F", "ja": "{県|けん}の{医療|いりょう}{政策|せいさく}{課|か}あたりで、その{届|とど}け{出|で}が{出|で}てるかどうか{確|たし}かめられれば、{関係者|かんけいしゃ}の{話|はなし}と{合|あ}わせて、{裏|うら}が{取|と}れたと{言|い}えるんじゃない？" },
+      { "speaker": "M", "ja": "なるほど。{載|の}せられるかどうかは、そこにかかっているということですね。" },
+      { "speaker": "F", "ja": "そういうこと。{締|し}め{切|き}りまであと{三時間|さんじかん}だよ。" },
+      { "speaker": "M", "ja": "わかりました。すぐ{電話|でんわ}してみます。" }
+    ],
+    "options": [
+      "{住民|じゅうみん}の{声|こえ}をもっと{集|あつ}める",
+      "{病院|びょういん}の{広報|こうほう}にもう{一度|いちど}{取材|しゅざい}を{申|もう}し{込|こ}む",
+      "{市役所|しやくしょ}にコメントを{求|もと}める",
+      "{県|けん}に{届|とど}け{出|で}が{出|で}ているか{確認|かくにん}する"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "At a newspaper office, a female desk editor and a male reporter are talking.\nWhat will the reporter do first?\nWoman: Ishii-kun, I read your article about the city hospital's obstetrics department closing.\nMan: Thank you. Do you think it can run in tomorrow's morning edition?\nWoman: Hmm, it's tough as it stands. Your source for the closure is just one person connected to the hospital, isn't it?\nMan: Yes. But it's a very reliable source.\nWoman: I know that. But if we write it based on one person's word and it turns out to be false, our credibility is at stake.\nMan: I already approached the hospital's PR office, but all they would say was that they couldn't answer.\nWoman: I see. What about a comment from the city?\nMan: Sato-san, who covers City Hall, has gone to get one right now.\nWoman: Then what are you planning to do next?\nMan: I thought I'd gather a few more voices from local people. Pregnant women, for example.\nWoman: There are already plenty of residents' voices in it. What's missing is confirmation. If they're going to stop providing care, they should have to file a notice with the prefecture, right?\nMan: Oh, that's true.\nWoman: If you can confirm with someone like the prefecture's Medical Policy Division whether that notice has been filed, then together with your source's account, couldn't we say the story has been confirmed?\nMan: I see. So whether it can run depends on that.\nWoman: Exactly. There are three hours left until the deadline.\nMan: Understood. I'll call right away.",
+      "zhHant": "報社裡，女編輯台主管和男記者正在說話。\n男記者接下來首先要做什麼？\n女：石井，你那篇市立醫院婦產科要裁撤的報導，我看了。\n男：謝謝。明天的早報能刊登嗎？\n女：嗯……照現在這樣很難。要裁撤這件事，消息來源只有一位醫院的相關人士吧。\n男：是的。不過，這個消息來源相當可靠。\n女：這我知道。可是光憑一個人的說法就寫，萬一是誤報，會影響我們報社的信譽。\n男：我已經找過醫院的公關了，可是對方一直堅持「無法回答」。\n女：這樣啊。市政府的說法呢？\n男：那個現在由跑市政府的佐藤去問了。\n女：那你接下來打算怎麼做？\n男：我想再多蒐集一些當地居民的聲音。像是孕婦之類的。\n女：居民的聲音已經放得夠多了。不夠的是佐證。要停止看診的話，應該必須向縣政府申報吧。\n男：啊，確實。\n女：如果能向縣政府醫療政策課之類的單位確認有沒有提出申報，再加上相關人士的說法，不就可以說已經查證了嗎？\n男：原來如此。能不能刊登，就看這一點了。\n女：沒錯。離截稿只剩三個小時喔。\n男：我知道了。我馬上打電話。"
+    },
+    "explain": {
+      "en": "The reporter's own plan is to collect more voices from local people, but the editor says there are already enough (もうじゅうぶん{入|はい}ってる); what is missing is confirmation ({裏付|うらづ}け). The hospital's PR office has refused to comment, and Sato-san is getting the city's comment. The editor's hint is that a hospital that stops providing care must file a notice with the prefecture, so checking with the prefecture whether it has been filed would confirm the story. He agrees that whether the article runs depends on that (そこにかかっている) and calls right away. Collecting residents' voices is tempting because it is his own idea, but the editor turns it down.",
+      "zhHant": "記者原本打算再蒐集當地居民的聲音，但主管說居民的聲音「もうじゅうぶん{入|はい}ってる」（已經夠多了），缺少的是「{裏付|うらづ}け」（佐證）。醫院公關拒絕回答，市政府的說法由佐藤負責。主管的提示是：醫院停止看診必須向縣政府申報，只要向縣政府確認有沒有申報，就能佐證這則消息。記者也說能不能刊登「そこにかかっている」（就看這一點），所以他要馬上打電話向縣政府確認。蒐集居民的聲音是他自己的想法，容易誤選，但被主管否定了。"
+    }
+  },
+  {
+    "id": "n1-ls-007",
+    "format": "task",
+    "title": { "en": "Before knee surgery", "zhHant": "膝蓋手術之前" },
+    "setup": "{病院|びょういん}で{医者|いしゃ}と{女|おんな}の{人|ひと}が{話|はな}しています。",
+    "question": "{女|おんな}の{人|ひと}はこのあとまず{何|なに}をしますか。",
+    "script": [
+      { "speaker": "M", "ja": "{検査|けんさ}の{結果|けっか}ですが、やはり{膝|ひざ}の{手術|しゅじゅつ}をお{勧|すす}めします。{内視鏡|ないしきょう}を{使|つか}いますので、{傷|きず}も{小|ちい}さくて{済|す}みますよ。" },
+      { "speaker": "F", "ja": "そうですか…。わかりました。お{願|ねが}いします。{仕事|しごと}の{都合|つごう}もあるので、できれば{来月|らいげつ}の{中旬|ちゅうじゅん}ごろにしていただけると{助|たす}かるんですが。" },
+      { "speaker": "M", "ja": "{日程|にってい}を{決|き}める{前|まえ}に、{一|ひと}つ{確認|かくにん}させてください。{問診票|もんしんひょう}に、{血|ち}をさらさらにするお{薬|くすり}を{飲|の}んでいらっしゃると{書|か}いてありましたね。" },
+      { "speaker": "F", "ja": "はい。{近所|きんじょ}のクリニックで、{心臓|しんぞう}のほうのお{薬|くすり}を{出|だ}してもらっています。" },
+      { "speaker": "M", "ja": "その{種類|しゅるい}のお{薬|くすり}は、{手術|しゅじゅつ}の{一週間|いっしゅうかん}ほど{前|まえ}から{中止|ちゅうし}していただくことが{多|おお}いんです。{出血|しゅっけつ}が{止|と}まりにくくなりますので。" },
+      { "speaker": "F", "ja": "じゃあ、{来週|らいしゅう}あたりから{飲|の}むのをやめればいいですね。" },
+      { "speaker": "M", "ja": "いえ、ご{自分|じぶん}の{判断|はんだん}でやめるのは{絶対|ぜったい}になさらないでください。{心臓|しんぞう}の{状態|じょうたい}によっては、やめるほうがかえって{危|あぶ}ないこともありますから。" },
+      { "speaker": "F", "ja": "そうなんですか。" },
+      { "speaker": "M", "ja": "やめてもいいのか、やめるとしたら{何日|なんにち}{前|まえ}からか。それを{判断|はんだん}できるのは、お{薬|くすり}を{出|だ}している{先生|せんせい}だけです。{今|いま}お{手紙|てがみ}を{書|か}きますので、それを{持|も}っていってください。" },
+      { "speaker": "F", "ja": "はい。あの、{入院|にゅういん}の{手続|てつづ}きは、{今日|きょう}のうちに{済|す}ませておいたほうがいいですか。" },
+      { "speaker": "M", "ja": "{手術|しゅじゅつ}の{日|ひ}が{決|き}まらないことには{手続|てつづ}きもできませんので、それはあちらのお{返事|へんじ}をいただいてからで{結構|けっこう}です。" },
+      { "speaker": "F", "ja": "わかりました。{血液|けつえき}{検査|けんさ}は、もう{一度|いちど}{受|う}けるんでしょうか。" },
+      { "speaker": "M", "ja": "{先週|せんしゅう}の{結果|けっか}に{問題|もんだい}はありませんでしたから、{入院|にゅういん}の{当日|とうじつ}で{大丈夫|だいじょうぶ}ですよ。" },
+      { "speaker": "F", "ja": "そうですか。では、これをいただいたら、{明日|あした}さっそく{行|い}ってきます。" }
+    ],
+    "options": [
+      "クリニックの{医者|いしゃ}に{薬|くすり}のことを{相談|そうだん}する",
+      "{薬|くすり}を{飲|の}むのをやめる",
+      "{入院|にゅういん}の{手続|てつづ}きをする",
+      "{血液|けつえき}{検査|けんさ}を{受|う}ける"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "At a hospital, a doctor and a woman are talking.\nWhat will the woman do first?\nMan: Looking at your test results, I do recommend surgery on your knee. We'll use an endoscope, so the incision will be small.\nWoman: I see... All right. Please go ahead. Because of my work, it would help if we could do it around the middle of next month.\nMan: Before we set a date, let me check one thing. On your questionnaire you wrote that you're taking medicine to thin your blood.\nWoman: Yes. A clinic near my home prescribes medicine for my heart.\nMan: With that kind of medicine, we often ask patients to stop it about a week before surgery, because it makes bleeding harder to stop.\nWoman: Then I just need to stop taking it from around next week, right?\nMan: No, please never stop it on your own. Depending on the condition of your heart, stopping it can actually be more dangerous.\nWoman: Is that so?\nMan: Whether you can stop it, and if so, how many days before: only the doctor who prescribes it can judge that. I'll write a letter now, so please take it with you.\nWoman: Yes. Um, should I take care of the hospital admission paperwork today?\nMan: We can't do the paperwork until the surgery date is set, so that's fine after we hear back from them.\nWoman: I see. Will I need another blood test?\nMan: Last week's results showed no problems, so doing it on the day you're admitted will be fine.\nWoman: I see. Then once I have this, I'll go there first thing tomorrow.",
+      "zhHant": "醫院裡，醫生和女人正在說話。\n女人接下來首先要做什麼？\n男：從檢查結果來看，我還是建議您做膝蓋手術。因為會用內視鏡，傷口也會比較小。\n女：這樣啊……我知道了。麻煩您了。因為工作的關係，如果能安排在下個月中旬左右，就幫了我大忙。\n男：在決定日期之前，請讓我確認一件事。您在問診單上寫了有在吃讓血液不易凝固的藥。\n女：是的。我在附近的診所拿心臟方面的藥。\n男：那類的藥，很多時候會請患者在手術前一週左右停用。因為會讓血比較難止住。\n女：那我從下週左右開始停藥就可以了吧。\n男：不，請千萬不要自己決定停藥。依心臟的狀況，有時停藥反而更危險。\n女：是這樣啊。\n男：能不能停，要停的話從幾天前開始停，能做判斷的只有開藥給您的醫生。我現在就寫一封信，請您帶過去。\n女：好的。那個，住院手續要不要今天先辦好？\n男：手術日期沒決定就沒辦法辦手續，所以等那邊回覆之後再辦就可以了。\n女：我知道了。血液檢查還要再做一次嗎？\n男：上週的結果沒有問題，所以住院當天再做就行了。\n女：這樣啊。那拿到這封信之後，我明天就去一趟。"
+    },
+    "explain": {
+      "en": "The woman suggests simply stopping her blood-thinning medicine from next week, but the doctor firmly rejects this: stopping it on her own can be dangerous, and only the doctor who prescribes it can decide whether and when to stop. He writes a letter for her to take to that clinic. The admission paperwork cannot be done until the surgery date is set ({決|き}まらないことには), and the date depends on the clinic's answer; the blood test will be on the day of admission. So she first goes to consult the clinic doctor. Stopping the medicine is tempting because it is her own idea, but the doctor forbids it.",
+      "zhHant": "她提議從下週開始自己停藥，但醫生明確否定：自行停藥可能有危險，能不能停、何時停，只有開藥的醫生能判斷，所以寫了一封信讓她帶去診所。住院手續要等手術日期確定才能辦（「{決|き}まらないことには」），而日期又要看診所的回覆；血液檢查則在住院當天做。所以她首先要去找診所的醫生商量藥的事。停藥是她自己的想法，容易誤選，但被醫生禁止了。"
+    }
+  }
+]
