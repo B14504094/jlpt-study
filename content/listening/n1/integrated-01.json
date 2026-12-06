@@ -1,0 +1,390 @@
+[
+  {
+    "id": "n1-ls-035",
+    "format": "integrated",
+    "title": {
+      "en": "Moving the office",
+      "zhHant": "事務所搬遷"
+    },
+    "setup": "デザイン{事務所|じむしょ}で、{社長|しゃちょう}と{社員|しゃいん}{二人|ふたり}が、{事務所|じむしょ}の{移転先|いてんさき}について{話|はな}しています。",
+    "question": "{三人|さんにん}は、どの{物件|ぶっけん}に{移転|いてん}することにしましたか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "じゃあ、{移転先|いてんさき}の{候補|こうほ}をそろそろ{絞|しぼ}り{込|こ}もうか。{不動産屋|ふどうさんや}さんから{四|よっ}つ{紹介|しょうかい}されてるけど、まずは{駅前|えきまえ}のビルの{部屋|へや}。{駅|えき}を{出|で}てすぐだから、{通勤|つうきん}にもお{客|きゃく}さんにも{文句|もんく}なしだろう。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{立地|りっち}は{申|もう}し{分|ぶん}ないんですけど、{今|いま}の{事務所|じむしょ}より{狭|せま}いんですよね。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "{狭|せま}いのは{困|こま}りますね。あの{大型|おおがた}のプリンターだけで、ちょっとした{部屋|へや}{一|ひと}つ{分|ぶん}の{場所|ばしょ}を{取|と}りますから。{素材|そざい}の{見本|みほん}を{置|お}く{棚|たな}だって{要|い}りますし。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それに、{家賃|やちん}も{今|いま}より{二割|にわり}{近|ちか}く{上|あ}がるんだ。{去年|きょねん}{人|ひと}を{二人|ふたり}{増|ふ}やしたばかりだし、{正直|しょうじき}、{家賃|やちん}が{今|いま}より{上|あ}がるのは{避|さ}けたい。{駅前|えきまえ}はなしにしよう。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "じゃあ、シェアオフィスはどうですか。{個室|こしつ}を{借|か}りれば{家賃|やちん}は{今|いま}よりずっと{安|やす}いし、{受付|うけつけ}もあるから、お{客|きゃく}さんの{対応|たいおう}も{任|まか}せられますよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "うーん。でも、{打|う}ち{合|あ}わせ{室|しつ}はほかの{会社|かいしゃ}と{共用|きょうよう}でしょう？うちは{発表前|はっぴょうまえ}の{商品|しょうひん}のデザインを{扱|あつか}うことが{多|おお}いから、よその{会社|かいしゃ}の{人|ひと}の{目|め}に{触|ふ}れかねない{場所|ばしょ}で{打|う}ち{合|あ}わせをするのは、ちょっと……。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{確|たし}かに。{取引先|とりひきさき}との{守秘|しゅひ}{義務|ぎむ}を{考|かんが}えたら、それは{致命的|ちめいてき}だな。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "そうか……。それに{個室|こしつ}じゃ、どのみちプリンターは{入|はい}りませんね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "じゃあ、{残|のこ}りは{二|ふた}つか。{今|いま}のビルの{上|うえ}の{階|かい}が{空|あ}くっていう{話|はなし}もあったよね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ええ。{広|ひろ}さは{今|いま}の{倍|ばい}{近|ちか}くあります。{引|ひ}っ{越|こ}しも{楽|らく}ですし、{住所|じゅうしょ}もほとんど{変|か}わらないので、{名刺|めいし}を{全部|ぜんぶ}{作|つく}り{直|なお}さなくて{済|す}みます。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "それ、いいじゃないですか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ただ、{上|うえ}の{階|かい}は{眺|なが}めがいいぶん、{家賃|やちん}が{三割|さんわり}{増|ま}しなんだよ。{広|ひろ}くなるのはありがたいけど、さっきも{言|い}ったとおり、{今|いま}より{上|あ}がるのはね……。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{交渉|こうしょう}の{余地|よち}はないんでしょうか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{一応|いちおう}{聞|き}いてはみたんだけど、ほかにも{借|か}りたいという{会社|かいしゃ}があるらしくて、{値下|ねさ}げは{難|むずか}しいそうだ。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "じゃあ、{最後|さいご}の{郊外|こうがい}の{一軒家|いっけんや}ですね。{広|ひろ}さはたっぷりあるし、{家賃|やちん}は{今|いま}より{安|やす}い。{持|も}ち{主|ぬし}の{方|かた}が、{中|なか}を{自由|じゆう}に{改装|かいそう}していいって{言|い}ってくれてるんですよね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{改装|かいそう}できるのは{魅力的|みりょくてき}ですね。ただ、{駅|えき}から{歩|ある}いて{二十分|にじゅっぷん}というのが{気|き}になります。お{客|きゃく}さんに{来|き}ていただくのに、{申|もう}し{訳|わけ}ないような……。"
+      },
+      {
+        "speaker": "M",
+        "ja": "いや、それなら{心配|しんぱい}いらないよ。うちのお{客|きゃく}さんはほとんど{車|くるま}で{来|く}るし、あそこには{三台|さんだい}{分|ぶん}の{駐車場|ちゅうしゃじょう}がついてるんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それなら、むしろ{今|いま}より{来|き}ていただきやすくなるかもしれませんね。"
+      },
+      {
+        "speaker": "M2",
+        "ja": "プリンターも{見本|みほん}も{全部|ぜんぶ}{置|お}けますし、{打|う}ち{合|あ}わせ{用|よう}の{部屋|へや}も{別|べつ}に{作|つく}れますね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よし、{決|き}まりだ。{来週|らいしゅう}、{持|も}ち{主|ぬし}の{方|かた}に{正式|せいしき}に{申|もう}し{込|こ}むよ。"
+      }
+    ],
+    "options": [
+      "{駅前|えきまえ}のビルの{部屋|へや}",
+      "シェアオフィスの{個室|こしつ}",
+      "{今|いま}のビルの{上|うえ}の{階|かい}",
+      "{郊外|こうがい}の{一軒家|いっけんや}"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "At a design office, the president and two employees are talking about where to move the office.\nWhich property did the three decide to move to?\nPresident: So, shall we start narrowing down the candidates for the new office? The real estate agent has shown us four, but first, the room in the building in front of the station. It's right outside the station, so it's perfect both for commuting and for clients.\nWoman: The location couldn't be better, but it's smaller than our current office.\nMan: Being smaller is a problem. That large printer alone takes up as much space as a small room. And we need shelves for the material samples, too.\nPresident: Besides, the rent goes up by nearly 20 percent. We only just took on two more people last year, so honestly, I want to avoid paying more rent than we do now. Let's rule out the station building.\nMan: Then how about a shared office? If we rent a private room, the rent is much cheaper than now, and there's a reception desk, so we could leave dealing with clients to them.\nWoman: Hmm. But the meeting rooms are shared with other companies, aren't they? We often handle designs for products that haven't been announced yet, so holding meetings where people from other companies might see them is a bit...\nPresident: True. Considering our duty of confidentiality to our clients, that would be fatal.\nMan: I see... And a private room couldn't fit the printer anyway.\nPresident: So that leaves two. There was talk of the floor above us in this building becoming free, wasn't there?\nWoman: Yes. It's nearly twice the size of what we have now. Moving would be easy, and since the address hardly changes, we wouldn't have to reprint all our business cards.\nMan: That sounds great.\nPresident: But because the upper floor has a nice view, the rent is 30 percent higher. Having more space would be welcome, but as I said, paying more than now is...\nWoman: Is there no room for negotiation?\nPresident: I did ask, but apparently another company wants to rent it too, so they say a reduction would be difficult.\nMan: Then that leaves the last one, the house in the suburbs. There's plenty of space, and the rent is lower than now. And the owner said we can renovate the inside however we like, didn't they?\nWoman: Being able to renovate is attractive. But I'm worried that it's a 20-minute walk from the station. I'd feel bad asking clients to come all that way...\nPresident: No, there's no need to worry about that. Most of our clients come by car, and the place has parking for three cars.\nWoman: In that case, it might actually be easier for them to come than now.\nMan: We could fit the printer and all the samples, and we could make a separate room for meetings, too.\nPresident: Right, it's decided. Next week I'll apply to the owner officially.",
+      "zhHant": "在設計事務所裡，社長和兩名員工正在討論事務所要搬到哪裡。\n三個人決定搬到哪一個物件？\n社長：那麼，差不多該把搬遷地點的候選縮小範圍了吧。房仲介紹了四個，首先是車站前大樓的房間。一出車站就到了，不管是通勤還是客人來訪都無可挑剔吧。\n女：地點是沒話說，可是比現在的事務所還小呢。\n男：小的話就傷腦筋了。光是那台大型印表機，就要佔掉差不多一個小房間的空間。而且也需要放素材樣品的架子。\n社長：再說，房租也會比現在漲將近兩成。去年才剛多請了兩個人，老實說，我想避免房租比現在高。車站前的就不考慮了。\n男：那共享辦公室怎麼樣？租個人包廂的話，房租比現在便宜得多，而且有櫃檯，接待客人的事也可以交給他們。\n女：嗯……可是會議室是和其他公司共用的吧？我們常處理還沒發表的商品設計，在可能被其他公司的人看到的地方開會，有點……\n社長：的確。考慮到和客戶之間的保密義務，那可是致命傷。\n男：這樣啊……而且包廂的話，反正印表機也放不進去。\n社長：那剩下兩個了。之前不是說現在這棟大樓的樓上會空出來嗎？\n女：是的。面積將近現在的兩倍。搬家也輕鬆，地址也幾乎不變，名片不用全部重印。\n男：那不是很好嗎？\n社長：只是樓上因為景觀好，房租貴了三成。變寬敞是很好，但就像我剛才說的，比現在貴的話……\n女：沒有議價的空間嗎？\n社長：我是有問過啦，可是好像還有其他公司也想租，所以說很難降價。\n男：那就是最後的郊外獨棟房子了。空間很充足，房租也比現在便宜。屋主還說裡面可以隨意改裝，對吧？\n女：可以改裝很吸引人呢。只是，從車站走路要二十分鐘，這點讓我有點在意。請客人過來，好像有點過意不去……\n社長：不，這點不用擔心。我們的客人大多是開車來的，而且那裡附有三個車位的停車場。\n女：那樣的話，說不定反而比現在更方便客人過來呢。\n男：印表機和樣品全都放得下，還可以另外隔出一間開會用的房間。\n社長：好，就這麼決定了。下週我會正式向屋主提出申請。"
+    },
+    "explain": {
+      "en": "Each option is ruled out by a different person. The station building is too small for the large printer and the samples (the man), and its rent is nearly 20% higher, while the president does not want any rent increase. In the shared office the meeting rooms are shared, which the woman rejects because they handle designs that have not been announced, and the printer would not fit either. The upper floor costs 30% more and the price cannot be lowered. The suburban house is cheaper and spacious, and the woman's worry about the 20-minute walk disappears because most clients come by car and there is parking.",
+      "zhHant": "每個選項都被不同的人刪掉。車站前的房間太小，放不下大型印表機和樣品（男員工），房租也要漲將近兩成，而社長不想讓房租變高。共享辦公室的會議室是共用的，女員工因為要處理尚未發表的設計而反對，而且印表機也放不進去。樓上的房租貴三成，也沒辦法降價。郊外的獨棟房子比較便宜又寬敞；女員工擔心從車站要走二十分鐘，但客人大多開車來，而且那裡有停車場，所以這個顧慮也解決了。"
+    }
+  },
+  {
+    "id": "n1-ls-036",
+    "format": "integrated",
+    "title": {
+      "en": "Choosing a book cover",
+      "zhHant": "選擇書的封面"
+    },
+    "setup": "{出版社|しゅっぱんしゃ}で、{編集長|へんしゅうちょう}と{編集者|へんしゅうしゃ}と{営業|えいぎょう}{担当|たんとう}の{社員|しゃいん}が、{新|あたら}しく{出|だ}す{本|ほん}の{表紙|ひょうし}について{話|はな}しています。",
+    "question": "{三人|さんにん}は、どの{案|あん}を{選|えら}びましたか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "さて、{例|れい}の{微生物|びせいぶつ}の{本|ほん}の{表紙|ひょうし}だけど、デザイナーさんから{案|あん}が{四|よっ}つ{届|とど}いてる。{今日中|きょうじゅう}に{一|ひと}つに{決|き}めてしまいたいんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "まず、{顕微鏡|けんびきょう}で{撮|と}った{写真|しゃしん}を{大|おお}きく{使|つか}った{案|あん}ですね。{色|いろ}がとてもきれいで、わたしは{結構|けっこう}{好|す}きなんですけど。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{営業|えいぎょう}の{立場|たちば}から{言|い}わせていただくと、これはちょっと{厳|きび}しいですね。{微生物|びせいぶつ}の{写真|しゃしん}って、{苦手|にがて}な{人|ひと}には{気味|きみ}が{悪|わる}く{見|み}えるんですよ。この{本|ほん}は、{普段|ふだん}{科学|かがく}の{本|ほん}を{読|よ}まない{人|ひと}にこそ{手|て}に{取|と}ってほしいわけですから。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{確|たし}かに、{書店|しょてん}で{目|め}をそらされたら、それまでだな。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{二|ふた}つ{目|め}は、{昔|むかし}の{図鑑|ずかん}のように、{細|こま}かく{描|か}き{込|こ}んだ{絵|え}の{案|あん}です。{上品|じょうひん}で、{思|おも}わず{見入|みい}ってしまいますね。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "これ、いいですね。{科学|かがく}に{興味|きょうみ}がない{人|ひと}でも、{絵|え}として{楽|たの}しめそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ただ、これだと{画家|がか}に{一|いち}から{描|か}いてもらうことになるだろう。{発売日|はつばいび}はもう{動|うご}かせないし、{正直|しょうじき}、{間|ま}に{合|あ}うとは{思|おも}えないな。いったん{保留|ほりゅう}にしよう。"
+      },
+      {
+        "speaker": "F",
+        "ja": "では、{三|みっ}つ{目|め}のイラストの{案|あん}はどうでしょう。{微生物|びせいぶつ}をかわいいキャラクターにしていて、{親|した}しみやすいと{思|おも}います。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "これなら、{手|て}に{取|と}ってはもらえそうですね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ただ、{自分|じぶん}で{言|い}っておいてなんですが、この{本|ほん}の{中身|なかみ}はかなり{本格的|ほんかくてき}なんです。{著者|ちょしゃ}の{先生|せんせい}も、{大人|おとな}が{読|よ}んで{驚|おどろ}くような{本|ほん}にしたいとおっしゃっていて。この{表紙|ひょうし}だと、{子|こ}ども{向|む}けの{本|ほん}と{間違|まちが}えられかねません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{児童書|じどうしょ}の{棚|たな}に{置|お}かれでもしたら、{本来|ほんらい}の{読者|どくしゃ}には{届|とど}かないな。{著者|ちょしゃ}の{意向|いこう}もあるし、これは{外|はず}そう。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{四|よっ}つ{目|め}は、タイトルの{文字|もじ}だけを{大|おお}きく{配置|はいち}した{案|あん}ですね。すっきりしていて、{大人|おとな}っぽいです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "うーん、{悪|わる}くはないんだが、{最近|さいきん}こういう{文字|もじ}だけの{表紙|ひょうし}が{増|ふ}えていて、{書店|しょてん}で{並|なら}べられると、ほかの{本|ほん}に{埋|う}もれてしまうんだよ。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{言|い}われてみれば、{先月|せんげつ}{出|で}たうちの{新刊|しんかん}も、{似|に}たような{感|かん}じでしたね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "あの、さっきの{図鑑|ずかん}のような{案|あん}なんですが、{実|じつ}はこの{画家|がか}さん、{本|ほん}の{中|なか}の{挿絵|さしえ}も{担当|たんとう}してくださっているんです。すでに{描|か}いてある{絵|え}を{組|く}み{合|あ}わせれば、{二週間|にしゅうかん}もあれば{仕上|しあ}がるそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "なんだ、それを{早|はや}く{言|い}ってくれよ。それなら{日程|にってい}は{問題|もんだい}ないし、{中身|なかみ}との{統一感|とういつかん}も{出|で}る。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{書店|しょてん}に{配|くば}るポスターにも{使|つか}えますね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "よし、これで{行|い}こう。デザイナーさんに{連絡|れんらく}しておいてくれるかな。"
+      }
+    ],
+    "options": [
+      "{顕微鏡|けんびきょう}で{撮|と}った{写真|しゃしん}を{使|つか}った{案|あん}",
+      "{昔|むかし}の{図鑑|ずかん}のような{絵|え}を{使|つか}った{案|あん}",
+      "かわいいキャラクターのイラストを{使|つか}った{案|あん}",
+      "タイトルの{文字|もじ}だけを{配置|はいち}した{案|あん}"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At a publishing company, the chief editor, an editor and a member of the sales staff are talking about the cover of a book they are about to publish.\nWhich design did the three choose?\nChief editor: Now, about the cover for that book on microbes. Four designs have come in from the designer. I'd like to settle on one today.\nEditor: First, there's the design that uses a large photo taken through a microscope. The colors are really beautiful, and I quite like it.\nSales: Speaking from the sales side, this one is a bit difficult. Some people find photos of microbes creepy. And this book is meant above all for people who don't usually read science books.\nChief editor: True. If people look away in the bookstore, that's the end of it.\nEditor: The second is a design with a finely detailed drawing, like in an old illustrated encyclopedia. It's elegant, and you can't help gazing at it.\nSales: I like this one. Even people who aren't interested in science could enjoy it as a picture.\nChief editor: But with this, we'd have to have an artist draw it from scratch. We can't move the release date anymore, and honestly, I don't think it would be ready in time. Let's put it on hold for now.\nEditor: Then how about the third, the illustration design? It turns the microbes into cute characters, so I think it feels friendly.\nSales: With this one, people would probably at least pick it up.\nEditor: But, though I'm the one who suggested it, the content of this book is quite serious. The author also says they want it to be a book that surprises adult readers. With this cover, it might be mistaken for a children's book.\nChief editor: If it ended up on the children's shelf, it wouldn't reach the readers it's really meant for. And there are the author's wishes too, so let's drop this one.\nSales: The fourth is the design with just the title in large letters. It's clean and grown-up.\nChief editor: Hmm, it's not bad, but text-only covers like this have been increasing lately, and when they're lined up in a bookstore, it gets buried among the other books.\nSales: Now that you mention it, our new release last month looked similar too.\nEditor: Um, about the encyclopedia-style design earlier: actually, this artist is also doing the illustrations inside the book. Apparently, if we combine drawings that are already done, it can be finished in two weeks or so.\nChief editor: Well, why didn't you say so sooner? Then the schedule is no problem, and it will match the content, too.\nSales: We could use it for the posters we send to bookstores, too.\nChief editor: All right, let's go with this. Could you get in touch with the designer?",
+      "zhHant": "在出版社，總編輯、編輯和業務人員正在討論即將出版的新書封面。\n三個人選了哪一個方案？\n總編輯：好，關於那本微生物的書的封面，設計師寄來了四個方案。我希望今天之內就決定好一個。\n編輯：首先是大幅使用顯微鏡照片的方案。顏色非常漂亮，我還滿喜歡的。\n業務：從業務的立場來說，這個有點難。微生物的照片，在不喜歡的人眼裡看起來很噁心。而且這本書，正是希望平常不看科學書的人也能拿起來看。\n總編輯：的確，要是在書店被人別過頭去，那就完了。\n編輯：第二個是像古早圖鑑那樣，描繪得很細緻的畫的方案。很典雅，讓人忍不住看得入迷。\n業務：這個不錯耶。就算是對科學沒興趣的人，也能當成一幅畫來欣賞。\n總編輯：只是，這樣就得請畫家從頭畫起了吧。發售日已經不能改了，老實說，我不覺得來得及。先暫時保留吧。\n編輯：那麼第三個插畫的方案怎麼樣？把微生物畫成可愛的角色，我覺得很有親切感。\n業務：這個的話，應該至少會有人願意拿起來看。\n編輯：不過，雖然是我自己提的，這本書的內容其實相當專業。作者也說，希望做成一本讓大人讀了會驚豔的書。用這個封面的話，可能會被誤認為兒童書。\n總編輯：要是被放到兒童書的書架上，就傳達不到原本設定的讀者了。也有作者的意願在，這個就刪掉吧。\n業務：第四個是只把書名文字放大排版的方案。很簡潔，感覺很成熟。\n總編輯：嗯……是不差啦，可是最近這種只有文字的封面越來越多，在書店排在一起，就會被其他書淹沒了。\n業務：您這麼一說，我們上個月出的新書也是類似的感覺呢。\n編輯：那個，關於剛才那個像圖鑑的方案，其實這位畫家也負責書裡的插圖。聽說把已經畫好的圖組合起來，大概兩個星期就能完成。\n總編輯：什麼嘛，那妳早說啊。這樣的話，時程就沒問題了，也能和內容有一致感。\n業務：還可以用在發給書店的海報上呢。\n總編輯：好，就決定這個了。可以幫我聯絡設計師嗎？"
+    },
+    "explain": {
+      "en": "The sales staff rule out the photo: some people find microbe photos creepy, and the book is aimed at people who don't usually read science. The cute illustration could be mistaken for a children's book, which goes against the serious content and the author's wishes (the editor and the chief editor). The text-only cover would be buried among similar books (the chief editor). The encyclopedia-style drawing was only put on hold because of the schedule, and the editor later explains that the artist has already drawn the book's illustrations, so it can be finished in two weeks.",
+      "zhHant": "業務人員刪掉了照片方案：有些人覺得微生物照片很噁心，而這本書的目標是平常不看科學書的讀者。可愛的插畫可能被誤認為兒童書，不符合專業的內容和作者的意願（編輯和總編輯）。只有文字的封面會被類似的書淹沒（總編輯）。像圖鑑的畫只是因為時程而暫時保留，後來編輯說明畫家已經畫了書中的插圖，兩週左右就能完成，所以問題解決了。"
+    }
+  },
+  {
+    "id": "n1-ls-037",
+    "format": "integrated",
+    "title": {
+      "en": "Summer internships",
+      "zhHant": "暑期實習"
+    },
+    "setup": "{大学|だいがく}の{就職|しゅうしょく}{支援|しえん}センターで、{職員|しょくいん}が{夏|なつ}のインターンシップについて{説明|せつめい}しています。それを{聞|き}いて、{男|おとこ}の{学生|がくせい}と{女|おんな}の{学生|がくせい}が{話|はな}しています。",
+    "question": "{女|おんな}の{学生|がくせい}は、どのプログラムに{申|もう}し{込|こ}みますか。",
+    "script": [
+      {
+        "speaker": "F2",
+        "ja": "{今年|ことし}の{夏|なつ}は、{四|よっ}つの{企業|きぎょう}や{団体|だんたい}からインターンシップの{募集|ぼしゅう}が{来|き}ています。{一|ひと}つ{目|め}は{大手|おおて}の{商社|しょうしゃ}です。{期間|きかん}は{八月|はちがつ}の{二週間|にしゅうかん}で、{後半|こうはん}の{一週間|いっしゅうかん}は{海外|かいがい}の{支社|ししゃ}で{研修|けんしゅう}を{受|う}けられます。ただし、{選考|せんこう}には{英語|えいご}での{面接|めんせつ}があります。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{二|ふた}つ{目|め}はIT{関係|かんけい}の{新|あたら}しい{会社|かいしゃ}です。こちらは{九月|くがつ}から{三|さん}か{月間|げつかん}の{長期|ちょうき}のもので、{週|しゅう}に{三日|みっか}、{社員|しゃいん}と{同|おな}じように{開発|かいはつ}の{仕事|しごと}に{関|かか}わります。お{給料|きゅうりょう}も{出|で}ます。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{三|みっ}つ{目|め}は{県|けん}の{観光課|かんこうか}です。{期間|きかん}は{八月|はちがつ}の{一週間|いっしゅうかん}と{短|みじか}めですが、{実際|じっさい}に{観光客|かんこうきゃく}{向|む}けの{企画|きかく}を{考|かんが}えて、{最終日|さいしゅうび}に{職員|しょくいん}の{前|まえ}で{発表|はっぴょう}します。{日|ひ}によっては、{自宅|じたく}からオンラインで{参加|さんか}することもできます。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{四|よっ}つ{目|め}は{出版社|しゅっぱんしゃ}で、{九月|くがつ}の{初|はじ}めの{五日間|いつかかん}です。{雑誌|ざっし}の{編集部|へんしゅうぶ}で、{取材|しゅざい}に{同行|どうこう}したり、{記事|きじ}の{下書|したが}きをしたりします。{定員|ていいん}が{三名|さんめい}と{少|すく}ないので、{希望|きぼう}する{人|ひと}は{早|はや}めに{申|もう}し{込|こ}んでください。"
+      },
+      {
+        "speaker": "M",
+        "ja": "どれにする？ぼくは{断然|だんぜん}、{商社|しょうしゃ}だな。{海外|かいがい}の{支社|ししゃ}で{研修|けんしゅう}なんて、{学生|がくせい}のうちにはなかなかできない{経験|けいけん}だし。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{英語|えいご}の{面接|めんせつ}もあるのに、ずいぶん{強気|つよき}ね。わたしも{海外|かいがい}には{興味|きょうみ}があるけど、{八月|はちがつ}は{留学|りゅうがく}の{準備|じゅんび}で{手|て}いっぱいなの。{書類|しょるい}やビザの{手続|てつづ}きもあるし、{二週間|にしゅうかん}も{毎日|まいにち}{通|かよ}うなんて、とても{無理|むり}。"
+      },
+      {
+        "speaker": "M",
+        "ja": "そっか、{九月|くがつ}の{半|なか}ばには{出発|しゅっぱつ}するんだったよね。じゃあ、{三|さん}か{月|げつ}もあるIT{企業|きぎょう}のは{論外|ろんがい}か。"
+      },
+      {
+        "speaker": "F",
+        "ja": "うん。お{給料|きゅうりょう}が{出|で}るのは{魅力|みりょく}なんだけどね。{途中|とちゅう}でいなくなるわけにはいかないし。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{出版社|しゅっぱんしゃ}はどう？{前|まえ}から{雑誌|ざっし}の{仕事|しごと}に{興味|きょうみ}があるって{言|い}ってたじゃない。{九月|くがつ}の{初|はじ}めなら、{出発|しゅっぱつ}{前|まえ}に{終|お}わるし。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうなのよ。{日程的|にっていてき}にもちょうどいいし、{倍率|ばいりつ}は{高|たか}そうだけど、{思|おも}い{切|き}って{申|もう}し{込|こ}んでみようかな。"
+      },
+      {
+        "speaker": "M",
+        "ja": "あれ、でも{待|ま}って。{九月|くがつ}の{最初|さいしょ}の{週|しゅう}って、{留学先|りゅうがくさき}の{大学|だいがく}のオリエンテーションがオンラインであるって{言|い}ってなかった？"
+      },
+      {
+        "speaker": "F",
+        "ja": "あっ、そうだった。しかも{毎日|まいにち}、こっちの{時間|じかん}で{朝|あさ}から{昼過|ひるす}ぎまで。それじゃ、{取材|しゅざい}に{同行|どうこう}するどころじゃないわね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{残念|ざんねん}だけど、しかたないね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "となると、{県|けん}の{観光課|かんこうか}ね。{一週間|いっしゅうかん}なら{準備|じゅんび}の{合間|あいま}に{何|なん}とかなるし、{家|いえ}から{参加|さんか}できる{日|ひ}があるのも{助|たす}かる。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それに、{留学先|りゅうがくさき}では{観光|かんこう}の{勉強|べんきょう}をするんだろう？ちょうどいいんじゃない？"
+      },
+      {
+        "speaker": "F",
+        "ja": "そうね。{留学|りゅうがく}する{前|まえ}に、{日本|にほん}の{観光|かんこう}の{現場|げんば}を{見|み}ておくいい{機会|きかい}になりそう。さっそく{申込書|もうしこみしょ}を{出|だ}してくるわ。"
+      }
+    ],
+    "options": [
+      "{商社|しょうしゃ}のプログラム",
+      "IT{企業|きぎょう}のプログラム",
+      "{県|けん}の{観光課|かんこうか}のプログラム",
+      "{出版社|しゅっぱんしゃ}のプログラム"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "At a university career support center, a staff member is explaining summer internships. After hearing it, a male student and a female student are talking.\nWhich program will the female student apply for?\nStaff: This summer, we have internship openings from four companies and organizations. The first is a major trading company. It runs for two weeks in August, and in the second week you can train at an overseas branch. However, the selection includes an interview in English.\nStaff: The second is a new IT company. This one is long-term, for three months from September; three days a week, you'll take part in development work just like the employees. It's also paid.\nStaff: The third is the prefectural tourism division. It's fairly short, one week in August, but you'll actually plan something for tourists and present it to the staff on the last day. On some days you can also take part online from home.\nStaff: The fourth is a publisher, for five days at the beginning of September. In a magazine's editorial department, you'll go along on interviews and write drafts of articles. There are only three places, so if you're interested, please apply early.\nMale student: Which one will you do? For me, it's definitely the trading company. Training at an overseas branch is an experience you rarely get as a student.\nFemale student: You're pretty confident, considering there's an English interview. I'm interested in going abroad too, but August is all taken up with preparing for my study abroad. There's paperwork and visa procedures too, so commuting every day for two weeks is out of the question.\nMale student: Right, you're leaving in mid-September, aren't you? Then the IT company's three-month one is completely out.\nFemale student: Yeah. Being paid is attractive, though. But I can't just disappear halfway through.\nMale student: What about the publisher? You've always said you're interested in working on magazines. And if it's at the beginning of September, it'll be over before you leave.\nFemale student: That's right. The dates fit perfectly, and although lots of people will probably apply, maybe I'll just go for it.\nMale student: Wait, though. Didn't you say there's an online orientation for the university you're going to in the first week of September?\nFemale student: Oh, that's right. And it's every day, from morning to early afternoon our time. Then going along on interviews is out of the question.\nMale student: It's a pity, but it can't be helped.\nFemale student: So that leaves the prefectural tourism division. A week is manageable in between my preparations, and it helps that I can take part from home on some days.\nMale student: Besides, you're going to study tourism abroad, aren't you? Isn't it perfect?\nFemale student: True. It'll be a good chance to see tourism in Japan up close before I go abroad. I'll go and hand in the application form right away.",
+      "zhHant": "在大學的就業輔導中心，職員正在說明暑期實習。聽完之後，男學生和女學生正在討論。\n女學生要申請哪一個方案？\n職員：今年夏天，有四個企業和團體來招募實習生。第一個是大型貿易公司。期間是八月的兩個星期，後半週可以在海外分公司接受培訓。不過，甄選時有英語面試。\n職員：第二個是一家新的資訊科技公司。這是從九月開始、為期三個月的長期實習，每週三天，和員工一樣參與開發工作。也有薪水。\n職員：第三個是縣政府的觀光課。期間是八月的一週，比較短，但要實際構思給觀光客的企劃，並在最後一天向職員發表。有些日子也可以在家裡線上參加。\n職員：第四個是出版社，在九月初的五天。會在雜誌編輯部跟著去採訪，或撰寫報導的草稿。名額只有三名，比較少，有興趣的人請盡早申請。\n男學生：妳要選哪個？我絕對是貿易公司。在海外分公司培訓，是學生時代很難得的經驗。\n女學生：明明還有英語面試，你還真有自信呢。我也對海外有興趣，可是八月光是準備留學就忙不過來了。還有文件和簽證的手續，要連續兩個星期每天去，根本不可能。\n男學生：對喔，妳九月中就要出發了吧。那為期三個月的資訊科技公司就更不用說了。\n女學生：嗯。雖然有薪水很吸引人就是了。總不能做到一半就走人。\n男學生：出版社呢？妳不是一直說對雜誌的工作有興趣嗎？九月初的話，出發前就結束了。\n女學生：就是說啊。日期也剛剛好，雖然競爭應該很激烈，乾脆鼓起勇氣申請看看好了。\n男學生：咦，等等。妳不是說過九月第一週，留學那邊的大學有線上說明會嗎？\n女學生：啊，對耶。而且是每天，這邊時間從早上到過中午。那樣的話，根本沒辦法跟去採訪了。\n男學生：雖然可惜，但也沒辦法。\n女學生：這麼一來，就是縣政府的觀光課了。一個星期的話，可以利用準備的空檔想辦法，而且有幾天能在家參加也很有幫助。\n男學生：而且，妳去留學要學觀光吧？不是剛好嗎？\n女學生：說得也是。出國留學前，正好是近距離了解日本觀光現場的好機會。我馬上去交申請表。"
+    },
+    "explain": {
+      "en": "The woman is busy preparing to study abroad in August and cannot commute every day for two weeks, so the trading company is out; she leaves in mid-September, so the three-month IT internship is out. She wanted the publisher, whose dates seemed to fit, but the man reminds her of the online orientation every morning in the first week of September, which clashes with going along on interviews. The tourism division (from the staff's explanation) lasts only a week, can partly be done from home, and also suits her plan to study tourism.",
+      "zhHant": "女學生八月忙著準備留學，沒辦法連續兩週每天通勤，所以貿易公司不行；她九月中就要出發，所以三個月的資訊科技公司也不行。她本來想申請日期看似剛好的出版社，但男學生提醒她九月第一週每天早上有線上說明會，和跟去採訪衝突。根據職員的說明，縣政府觀光課只有一週，有些日子能在家參加，而且也符合她要去學觀光的計畫。"
+    }
+  },
+  {
+    "id": "n1-ls-038",
+    "format": "integrated",
+    "title": {
+      "en": "Activities at the inn",
+      "zhHant": "旅館的體驗活動"
+    },
+    "setup": "{温泉|おんせん}{旅館|りょかん}で、{係|かかり}の{人|ひと}が{翌朝|よくあさ}の{体験|たいけん}プログラムについて{説明|せつめい}しています。それを{聞|き}いて、{夫|おっと}と{妻|つま}が{話|はな}しています。",
+    "question": "{夫|おっと}は、どのプログラムに{参加|さんか}しますか。",
+    "script": [
+      {
+        "speaker": "F2",
+        "ja": "{明日|あした}の{午前中|ごぜんちゅう}にご{参加|さんか}いただける{体験|たいけん}プログラムを、{四|よっ}つご{紹介|しょうかい}いたします。まず、{陶芸|とうげい}{教室|きょうしつ}です。{十時|じゅうじ}から{二時間|にじかん}ほど、{地元|じもと}の{土|つち}を{使|つか}って、お{皿|さら}や{湯飲|ゆの}みを{作|つく}っていただけます。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{初|はじ}めての{方|かた}でも、{職人|しょくにん}が{丁寧|ていねい}にお{教|おし}えしますので、どうぞご{安心|あんしん}ください。{焼|や}き{上|あ}がった{作品|さくひん}は、{一|いっ}か{月|げつ}ほどでご{自宅|じたく}にお{送|おく}りいたします。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{次|つぎ}に、{渓谷|けいこく}でのカヌー{下|くだ}りです。{九時|くじ}に{出発|しゅっぱつ}して、お{昼|ひる}ごろお{戻|もど}りになります。ただ、{前|まえ}の{晩|ばん}に{雨|あめ}が{降|ふ}りますと、{川|かわ}の{水|みず}かさが{増|ま}して{危険|きけん}ですので、{中止|ちゅうし}とさせていただいております。"
+      },
+      {
+        "speaker": "F2",
+        "ja": "{三|みっ}つ{目|め}は、{近|ちか}くのお{寺|てら}での{座禅|ざぜん}{体験|たいけん}です。{朝|あさ}{六時|ろくじ}からの{一時間|いちじかん}で、ご{宿泊|しゅくはく}のお{客様|きゃくさま}は{無料|むりょう}でご{参加|さんか}いただけます。{最後|さいご}に、{町|まち}の{酒蔵|さかぐら}の{見学|けんがく}です。{十時半|じゅうじはん}から、{酒造|さけづく}りの{工程|こうてい}をご{覧|らん}いただいたあと、しぼりたてのお{酒|さけ}の{試飲|しいん}もございます。"
+      },
+      {
+        "speaker": "M",
+        "ja": "どれも{面白|おもしろ}そうだな。カヌーはぜひやりたい。{学生|がくせい}のころは、よく{川|かわ}でこいでたんだ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "でも、{天気|てんき}{予報|よほう}で、{今夜|こんや}{遅|おそ}くから{雨|あめ}だって{言|い}ってたわよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "えっ、そうなの？{前|まえ}の{晩|ばん}に{雨|あめ}だと{中止|ちゅうし}って{言|い}ってたよな……。じゃあ、{望|のぞ}みは{薄|うす}いか。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{残念|ざんねん}だけど、{無理|むり}でしょうね。わたしは{陶芸|とうげい}がやりたいな。{一緒|いっしょ}にどう？"
+      },
+      {
+        "speaker": "M",
+        "ja": "いや、ぼくはこういう{細|こま}かい{作業|さぎょう}ときたら、からきしだめでさ。それより{酒蔵|さかぐら}がいいな。しぼりたての{酒|さけ}なんて、めったに{飲|の}めないぞ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{何|なに}{言|い}ってるの。{明日|あした}の{帰|かえ}りは、あなたが{運転|うんてん}する{番|ばん}でしょう？"
+      },
+      {
+        "speaker": "M",
+        "ja": "あっ……そうだった。{試飲|しいん}できない{酒蔵|さかぐら}{見学|けんがく}なんて、{蛇|へび}の{生殺|なまごろ}しだよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "じゃあ、{座禅|ざぜん}は？{無料|むりょう}だし、{心|こころ}も{落|お}ち{着|つ}きそうよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{朝|あさ}{六時|ろくじ}か……。せっかくの{休|やす}みくらい、ゆっくり{寝|ね}ていたいんだよなあ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "そう{言|い}うと{思|おも}った。だったら{陶芸|とうげい}にしなさいよ。{初|はじ}めてでも、{職人|しょくにん}さんが{丁寧|ていねい}に{教|おし}えてくれるって{言|い}ってたじゃない。"
+      },
+      {
+        "speaker": "M",
+        "ja": "まあ、それなら{何|なん}とかなるか。へたでも、{旅|たび}の{記念|きねん}にはなるしな。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{届|とど}くのが{楽|たの}しみね。じゃあ、{二人|ふたり}{分|ぶん}{申|もう}し{込|こ}んでくるわね。"
+      }
+    ],
+    "options": [
+      "{陶芸|とうげい}{教室|きょうしつ}",
+      "{渓谷|けいこく}でのカヌー{下|くだ}り",
+      "お{寺|てら}での{座禅|ざぜん}{体験|たいけん}",
+      "{酒蔵|さかぐら}の{見学|けんがく}"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "At a hot spring inn, a staff member is explaining the activity programs for the next morning. After hearing it, a husband and wife are talking.\nWhich program will the husband take part in?\nStaff: I'd like to introduce four activity programs you can join tomorrow morning. First, the pottery class. From ten o'clock, for about two hours, you can make plates or teacups using local clay.\nStaff: Even if it's your first time, a craftsman will teach you carefully, so please don't worry. Your fired pieces will be sent to your home in about a month.\nStaff: Next is canoeing down the gorge. You'll leave at nine and be back around noon. However, if it rains the night before, the river rises and it becomes dangerous, so we cancel it.\nStaff: The third is a Zen meditation experience at a nearby temple. It lasts one hour from six in the morning, and guests staying with us can join free of charge. Lastly, a tour of the town's sake brewery. From half past ten, after you see the sake-making process, there's also a tasting of freshly pressed sake.\nHusband: They all sound interesting. I'd love to do the canoeing. I used to paddle on rivers a lot when I was a student.\nWife: But the weather forecast said it'll rain from late tonight.\nHusband: What, really? She said it's canceled if it rains the night before... So there's not much hope, then.\nWife: It's a shame, but probably not. I'd like to do pottery. Want to join me?\nHusband: No, when it comes to fiddly work like that, I'm completely hopeless. I'd rather do the sake brewery. You hardly ever get to drink freshly pressed sake.\nWife: What are you talking about? It's your turn to drive home tomorrow, isn't it?\nHusband: Oh... right. A sake brewery tour where I can't taste anything would be pure torture.\nWife: Then how about meditation? It's free, and it would calm your mind.\nHusband: Six in the morning, huh... On my days off, at least, I want to sleep in.\nWife: I knew you'd say that. Then do pottery. She said a craftsman will teach you carefully even if it's your first time, didn't she?\nHusband: Well, in that case I suppose I can manage. Even if it's clumsy, it'll be a souvenir of the trip.\nWife: I can't wait for them to arrive. I'll go and sign us both up, then.",
+      "zhHant": "在溫泉旅館，服務人員正在說明隔天早上的體驗活動。聽完之後，丈夫和妻子正在討論。\n丈夫要參加哪一個活動？\n服務人員：為各位介紹四個明天上午可以參加的體驗活動。首先是陶藝教室。從十點開始約兩個小時，可以用當地的土製作盤子或茶杯。\n服務人員：即使是第一次參加，也有師傅細心指導，請放心。燒好的作品大約一個月後會寄到府上。\n服務人員：接下來是溪谷划獨木舟。九點出發，中午左右回來。不過，如果前一晚下雨，河水會上漲，非常危險，所以會取消。\n服務人員：第三個是在附近寺廟的坐禪體驗。從早上六點開始一個小時，住宿的客人可以免費參加。最後是參觀鎮上的酒廠。從十點半開始，參觀釀酒的過程之後，還可以試喝剛榨好的酒。\n丈夫：每個看起來都很有趣耶。我很想去划獨木舟。學生時代我常在河裡划船。\n妻子：可是，天氣預報說今天深夜開始會下雨喔。\n丈夫：咦，真的嗎？她說前一晚下雨就會取消吧……那希望很渺茫了。\n妻子：可惜，應該不行吧。我想去做陶藝。要不要一起？\n丈夫：不了，說到這種細活，我完全不行。我比較想去酒廠。剛榨好的酒可是很難得喝到的喔。\n妻子：你在說什麼啊。明天回程不是輪到你開車嗎？\n丈夫：啊……對喔。不能試喝的酒廠參觀，根本是折磨嘛。\n妻子：那坐禪呢？免費，而且好像能讓心情平靜下來喔。\n丈夫：早上六點啊……難得放假，至少想好好睡個懶覺啊。\n妻子：我就知道你會這麼說。那就選陶藝吧。人家不是說，就算是第一次，師傅也會細心教嗎？\n丈夫：嗯，那樣的話應該還應付得來吧。就算做得不好，也能當作旅行的紀念。\n妻子：好期待作品寄來喔。那我去幫我們兩個報名囉。"
+    },
+    "explain": {
+      "en": "The canoe trip is canceled if it rains the night before (the staff), and the wife says rain is forecast from late tonight. The sake brewery tour is mainly about the tasting, but the wife reminds him he has to drive home. He rejects meditation himself because it starts at six and he wants to sleep in. That leaves pottery: he first said he was hopeless at fiddly work ({細|こま}かい{作業|さぎょう}ときたら、からきしだめ), but the staff said a craftsman teaches beginners carefully, so he agrees.",
+      "zhHant": "服務人員說前一晚下雨，獨木舟就會取消，而妻子說預報今晚深夜開始下雨。參觀酒廠的重點是試喝，但妻子提醒他回程要開車。坐禪從早上六點開始，他自己說想睡懶覺而拒絕了。剩下的是陶藝：他一開始說自己「{細|こま}かい{作業|さぎょう}ときたら、からきしだめ」（說到細活就完全不行），但服務人員說過師傅會細心教導初學者，所以他就答應了。"
+    }
+  }
+]

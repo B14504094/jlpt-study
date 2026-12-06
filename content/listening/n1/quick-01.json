@@ -1,0 +1,366 @@
+[
+  {
+    "id": "n1-ls-022",
+    "format": "quick",
+    "title": {
+      "en": "Sorry to trouble you",
+      "zhHant": "麻煩您了"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "お{忙|いそが}しいところ、お{手|て}を{煩|わずら}わせてしまって、{恐縮|きょうしゅく}です。"
+      }
+    ],
+    "options": [
+      "いえいえ、こちらこそ、{手伝|てつだ}っていただいて{助|たす}かりました。",
+      "いえ、これくらいのこと、いつでもおっしゃってください。",
+      "そうですか。では、また{別|べつ}の{機会|きかい}にお{願|ねが}いします。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "Man: I'm so sorry to have troubled you when you're busy.\n1. Not at all. I should thank you for helping me; it was a big help.\n2. Not at all. For something like this, just ask any time.\n3. I see. Then I'll ask you another time.",
+      "zhHant": "男：在您百忙之中還麻煩您，真是過意不去。\n1. 哪裡哪裡，我才要謝謝您幫忙，真是幫了大忙。\n2. 不會，這點小事，隨時都可以跟我說。\n3. 這樣啊。那就下次有機會再麻煩您。"
+    },
+    "explain": {
+      "en": "お{手|て}を{煩|わずら}わせる is a humble way to say 'to trouble someone', and {恐縮|きょうしゅく}です means 'I feel very sorry (and grateful)'. The man is the one who was helped, so the natural reply is that it was nothing. Option 1 mixes up the roles and thanks him as if he had helped you. Option 3 hears the line as a refusal, but he is thanking you for something already done.",
+      "zhHant": "「お{手|て}を{煩|わずら}わせる」是謙讓地表示『麻煩對方』，「{恐縮|きょうしゅく}です」是『過意不去、不敢當』。受到幫助的是這位男士，所以自然的回答是表示『這沒什麼』。選項1把立場弄反了，好像是對方幫了你；選項3把這句話聽成拒絕，但他其實是在為已經完成的事道謝。"
+    }
+  },
+  {
+    "id": "n1-ls-023",
+    "format": "quick",
+    "title": {
+      "en": "Not my decision alone",
+      "zhHant": "無法獨自決定"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "ありがたいお{話|はなし}なんですが、わたくしの{一存|いちぞん}では、ちょっと{決|き}めかねまして……。"
+      }
+    ],
+    "options": [
+      "そうですか。お{断|ことわ}りになるのでしたら、しかたありませんね。",
+      "ありがとうございます。では、さっそく{契約|けいやく}の{準備|じゅんび}を{進|すす}めます。",
+      "わかりました。では、{社内|しゃない}でご{相談|そうだん}のうえ、{改|あらた}めてお{返事|へんじ}をいただけますか。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: It's a very kind offer, but it's not something I can really decide on my own...\n1. I see. If you're turning it down, there's nothing I can do.\n2. Thank you. Then I'll start preparing the contract right away.\n3. I understand. Then could you discuss it within your company and get back to me?",
+      "zhHant": "女：這是很難得的提議，不過，憑我一個人實在無法做決定……\n1. 這樣啊。既然您要拒絕，那也沒辦法了。\n2. 謝謝您。那我馬上著手準備合約。\n3. 我明白了。那麼可以請您在公司內部商量之後，再給我答覆嗎？"
+    },
+    "explain": {
+      "en": "{一存|いちぞん} means 'one's own judgement', and {決|き}めかねる means 'cannot decide'. She is not refusing; she has to consult others first. So asking her to discuss it and reply later fits. Option 1 hears only the polite ですが and takes it as a refusal, and option 2 takes it as a yes.",
+      "zhHant": "「{一存|いちぞん}」是『個人的判斷』，「{決|き}めかねる」是『難以決定、無法決定』。她並不是拒絕，而是必須先和別人商量。所以請她商量後再答覆最恰當。選項1只聽到客氣的「ですが」，就以為是拒絕；選項2則以為她答應了。"
+    }
+  },
+  {
+    "id": "n1-ls-024",
+    "format": "quick",
+    "title": {
+      "en": "Not out of the question",
+      "zhHant": "也不是不能接"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "まあ、{条件|じょうけん}{次第|しだい}では、{引|ひ}き{受|う}けないものでもないけどね。"
+      }
+    ],
+    "options": [
+      "{本当|ほんとう}ですか。では、どんな{条件|じょうけん}なら{引|ひ}き{受|う}けていただけますか。",
+      "そうですか。それなら、ほかの{人|ひと}に{頼|たの}むことにします。",
+      "{引|ひ}き{受|う}けてくださって、{本当|ほんとう}にありがとうございました。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "Man: Well, depending on the conditions, it's not that I wouldn't take it on.\n1. Really? Then under what conditions would you take it on?\n2. I see. In that case, I'll ask someone else.\n3. Thank you so much for taking it on.",
+      "zhHant": "男：嗯，看條件的話，也不是不能接啦。\n1. 真的嗎？那要什麼樣的條件，您才願意接呢？\n2. 這樣啊。那我就去拜託別人。\n3. 真的很謝謝您接下這份工作。"
+    },
+    "explain": {
+      "en": "〜ないものでもない is a double negative: 'it's not that I won't'. He might accept if the conditions are right, so you ask what the conditions are. Option 2 hears only the negative ない and gives up, and option 3 thanks him as if he had already accepted, but he has only said it is possible.",
+      "zhHant": "「〜ないものでもない」是雙重否定，意思是『也不是不…』。他表示條件合適的話可能會接，所以要問他是什麼條件。選項2只聽到否定的「ない」就放棄了；選項3好像他已經答應了一樣向他道謝，但他只是說有可能而已。"
+    }
+  },
+  {
+    "id": "n1-ls-025",
+    "format": "quick",
+    "title": {
+      "en": "Needless to say",
+      "zhHant": "不用多說"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "{言|い}うまでもないことだけど、この{件|けん}は、まだ{社外|しゃがい}には{漏|も}らさないようにね。"
+      }
+    ],
+    "options": [
+      "えっ、もう{外|そと}に{漏|も}れてしまったんですか。",
+      "わかりました。では、{取引先|とりひきさき}にもさっそく{伝|つた}えておきます。",
+      "はい、{心得|こころえ}ております。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: It goes without saying, but don't let this matter out of the company yet.\n1. What, has it already leaked out?\n2. All right. Then I'll let our clients know right away, too.\n3. Yes, I'm well aware of that.",
+      "zhHant": "女：這不用我多說，不過這件事還不要洩漏到公司外面喔。\n1. 咦，已經洩漏出去了嗎？\n2. 好的。那我馬上也通知客戶。\n3. 是，我明白。"
+    },
+    "explain": {
+      "en": "{言|い}うまでもないことだけど ('it goes without saying, but…') is a set preface to a reminder: she is telling you to keep the matter confidential. {心得|こころえ}ております ('I'm well aware') is the right answer. Option 1 thinks it has already leaked, but she is warning about the future, and option 2 does exactly what she has just told you not to do.",
+      "zhHant": "「{言|い}うまでもないことだけど」（不用多說…）是提醒前常用的開場白：她是在叮嚀你要保密。回答「{心得|こころえ}ております」（我明白）最恰當。選項1以為已經洩漏了，但她是在提醒今後的事；選項2則正好做了她剛剛叫你不要做的事。"
+    }
+  },
+  {
+    "id": "n1-ls-026",
+    "format": "quick",
+    "title": {
+      "en": "You'll have to apologize",
+      "zhHant": "非道歉不可"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{先方|せんぽう}にあれだけ{迷惑|めいわく}をかけたんだから、{君|きみ}が{直接|ちょくせつ}{謝|あやま}りに{行|い}かずにはすまないだろうね。"
+      }
+    ],
+    "options": [
+      "はい。{明日|あした}の{朝|あさ}いちばんに{伺|うかが}って、お{詫|わ}びしてきます。",
+      "そうですね。{謝|あやま}りに{行|い}かなくて{済|す}みそうで、ほっとしました。",
+      "ええ。{先方|せんぽう}がわざわざ{謝|あやま}りに{来|き}てくださいました。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "Man: After causing them that much trouble, you'll have no choice but to go and apologize to them in person.\n1. Yes. I'll go first thing tomorrow morning and apologize.\n2. Right. I'm relieved it looks like I won't have to go and apologize.\n3. Yes. They kindly came all the way here to apologize.",
+      "zhHant": "男：給對方添了那麼大的麻煩，你不親自去道歉是說不過去的吧。\n1. 是。我明天一早就去拜訪對方道歉。\n2. 是啊。看來不用去道歉了，真是鬆了一口氣。\n3. 是的。對方特地過來道歉了。"
+    },
+    "explain": {
+      "en": "〜ずにはすまない means 'it won't do not to…': you have to go and apologize. Option 2 hears 'not go' and misses the double negative, and option 3 reverses who apologizes (and talks about the past), but it is you who caused the trouble.",
+      "zhHant": "「〜ずにはすまない」意思是『不…是說不過去的』，也就是必須去道歉。選項2只聽到『不去』，沒聽出雙重否定；選項3把道歉的人弄反了（而且說的是已經發生的事），但添麻煩的是你自己。"
+    }
+  },
+  {
+    "id": "n1-ls-027",
+    "format": "quick",
+    "title": {
+      "en": "Of all people",
+      "zhHant": "沒想到竟然是他"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "まさか、あの{慎重|しんちょう}な{田中|たなか}さんが、こんな{初歩的|しょほてき}なミスをするとはね。"
+      }
+    ],
+    "options": [
+      "ええ、いかにも{田中|たなか}さんらしいミスですよね。",
+      "じゃあ、{田中|たなか}さんには、ミスをしないように{言|い}っておきます。",
+      "{本当|ほんとう}に。よっぽど{疲|つか}れていたんでしょうか。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: Who would have thought that Mr. Tanaka, careful as he is, would make such a basic mistake?\n1. Yes, it's just the kind of mistake Mr. Tanaka would make.\n2. Then I'll tell Mr. Tanaka to be careful not to make mistakes.\n3. Really. He must have been very tired.",
+      "zhHant": "女：真沒想到，那麼謹慎的田中先生，竟然會犯這麼基本的錯誤。\n1. 是啊，真像田中先生會犯的錯。\n2. 那我會提醒田中先生不要犯錯。\n3. 真的。他是不是累壞了啊。"
+    },
+    "explain": {
+      "en": "まさか…とは expresses surprise at something that has already happened: she can't believe careful Tanaka made such a basic mistake. Agreeing and guessing why fits. Option 1 says the mistake is typical of him, which contradicts her calling him careful, and option 2 treats the mistake as something that might happen in the future.",
+      "zhHant": "「まさか…とは」表示對已經發生的事感到意外：她不敢相信那麼謹慎的田中先生會犯這麼基本的錯。附和並推測原因最自然。選項1說『很像他會犯的錯』，和她說田中先生很謹慎矛盾；選項2則把錯誤當成將來可能發生的事。"
+    }
+  },
+  {
+    "id": "n1-ls-028",
+    "format": "quick",
+    "title": {
+      "en": "Strict because I care",
+      "zhHant": "正因為期待"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{君|きみ}にばかり{厳|きび}しいことを{言|い}うのも、{期待|きたい}していればこそなんだよ。"
+      }
+    ],
+    "options": [
+      "そうですか。{期待|きたい}されていないなら、しかたないですね。",
+      "ありがとうございます。ご{期待|きたい}に{添|そ}えるよう、{頑張|がんば}ります。",
+      "いえ、わたしのほうこそ、{先輩|せんぱい}には{期待|きたい}していますから。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "Man: The reason I say harsh things only to you is precisely that I have high hopes for you.\n1. I see. If you don't expect anything of me, it can't be helped.\n2. Thank you. I'll do my best to live up to your expectations.\n3. No, I'm the one who has high hopes for you.",
+      "zhHant": "男：我只對你說些嚴厲的話，正是因為對你有所期待啊。\n1. 這樣啊。既然不被期待，那也沒辦法。\n2. 謝謝您。我會努力不辜負您的期待。\n3. 不，我才是對前輩有所期待呢。"
+    },
+    "explain": {
+      "en": "〜ばこそ means 'precisely because': he is strict with you because he expects a lot from you. Thanking him and promising to meet his expectations fits. Option 1 takes it the opposite way, and option 3 reverses the roles: it is the senior who has expectations of you.",
+      "zhHant": "「〜ばこそ」意思是『正因為…』：他對你嚴格，正是因為對你期望很高。道謝並表示會努力回應期待最恰當。選項1理解成相反的意思；選項3把立場顛倒了，對你有所期待的是前輩。"
+    }
+  },
+  {
+    "id": "n1-ls-029",
+    "format": "quick",
+    "title": {
+      "en": "About to walk out",
+      "zhHant": "隨時要離席"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "{部長|ぶちょう}ったら、わたしの{発表|はっぴょう}の{間|あいだ}じゅう、{今|いま}にも{席|せき}を{立|た}たんばかりの{顔|かお}をしてたのよ。"
+      }
+    ],
+    "options": [
+      "えっ、{部長|ぶちょう}、{途中|とちゅう}で{出|で}ていっちゃったの？",
+      "よかったじゃない。よっぽど{気|き}に{入|い}ってもらえたんだね。",
+      "そうか……。{内容|ないよう}を{少|すこ}し{見直|みなお}したほうがいいかもね。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Woman: Honestly, all through my presentation, the department head looked as if he was about to get up and leave at any moment.\n1. What, he walked out in the middle?\n2. Well, that's great. He must have really liked it.\n3. I see... Maybe you should revise the content a bit.",
+      "zhHant": "女：我們部長真是的，我報告的時候，他從頭到尾都一副隨時要起身離席的表情。\n1. 咦，部長中途離開了？\n2. 那不是很好嗎？看來他非常喜歡呢。\n3. 這樣啊……也許內容稍微重新檢討一下比較好。"
+    },
+    "explain": {
+      "en": "〜んばかり means 'as if about to': the boss looked as if he would walk out at any moment, but he did not actually leave. He was clearly unhappy or bored, so suggesting she revise the content fits. Option 1 thinks he really left, and option 2 misreads his reaction as approval.",
+      "zhHant": "「〜んばかり」意思是『幾乎就要…』：部長一副隨時要離席的樣子，但其實並沒有離開。他顯然不滿或覺得無聊，所以建議她重新檢討內容最恰當。選項1以為他真的離開了；選項2則把他的反應誤解成讚賞。"
+    }
+  },
+  {
+    "id": "n1-ls-030",
+    "format": "quick",
+    "title": {
+      "en": "A mountain of papers",
+      "zhHant": "文件堆成山"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "あら、ずいぶん{立派|りっぱ}な{書類|しょるい}の{山|やま}ね。{机|つくえ}の{上|うえ}で{山登|やまのぼ}りでもするつもり？"
+      }
+    ],
+    "options": [
+      "ごめん、{今日中|きょうじゅう}に{必|かなら}ず{片付|かたづ}けるよ。",
+      "{山登|やまのぼ}り？いいね、{今度|こんど}の{週末|しゅうまつ}、{一緒|いっしょ}に{行|い}こうか。",
+      "ありがとう。{毎日|まいにち}こつこつ{積|つ}み{上|あ}げてきたんだ。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "Woman: My, what an impressive mountain of papers. Are you planning to go mountain climbing on your desk?\n1. Sorry, I'll definitely clear it up today.\n2. Mountain climbing? Sounds good. Shall we go together this weekend?\n3. Thanks. I've been piling it up steadily every day.",
+      "zhHant": "女：哎呀，好壯觀的一座文件山啊。你是打算在桌上爬山嗎？\n1. 抱歉，我今天之內一定收拾好。\n2. 爬山？好啊，這個週末一起去吧？\n3. 謝謝。這可是我每天一點一滴堆起來的。"
+    },
+    "explain": {
+      "en": "This is irony: {立派|りっぱ}な ('impressive') and the joke about mountain climbing are a sarcastic way of saying 'your desk is a mess'. Apologizing and promising to tidy up is the right response. Option 2 takes the mountain climbing literally, and option 3 takes {立派|りっぱ} as real praise.",
+      "zhHant": "這是反話：「{立派|りっぱ}な」（壯觀的）和『在桌上爬山』的玩笑，是在諷刺『你的桌子太亂了』。道歉並保證收拾才是正確的回應。選項2把爬山當真了；選項3把「{立派|りっぱ}」當成真的稱讚。"
+    }
+  },
+  {
+    "id": "n1-ls-031",
+    "format": "quick",
+    "title": {
+      "en": "Hard to hear",
+      "zhHant": "聽了刺耳"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "さっきの{部長|ぶちょう}の{話|はなし}、わたしにはちょっと{耳|みみ}が{痛|いた}かったな。"
+      }
+    ],
+    "options": [
+      "{大丈夫|だいじょうぶ}？{一度|いちど}、{病院|びょういん}で{診|み}てもらったほうがいいんじゃない？",
+      "{締|し}め{切|き}りを{守|まも}れっていう{話|はなし}？まあ、ぼくも{人|ひと}のことは{言|い}えないけどね。",
+      "マイクの{音|おと}、{大|おお}きすぎたよね。{次|つぎ}は{下|さ}げてもらおうか。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: What the department head said just now was a bit painful for me to hear.\n1. Are you all right? Shouldn't you get it checked at a hospital?\n2. You mean the part about meeting deadlines? Well, I'm not one to talk either.\n3. The microphone was too loud, wasn't it? Let's ask them to turn it down next time.",
+      "zhHant": "女：剛才部長說的話，我聽了有點刺耳呢。\n1. 妳還好嗎？要不要去醫院檢查一下？\n2. 是說要遵守截止期限的事嗎？唉，我也沒資格說別人就是了。\n3. 麥克風的聲音太大了吧。下次請他們調小一點吧。"
+    },
+    "explain": {
+      "en": "{耳|みみ}が{痛|いた}い is an idiom: what someone said hit a sore spot because it was true of you. The natural reply guesses which point hurt and admits to the same fault. Options 1 and 3 take the idiom literally, as real pain in the ears or a microphone that was too loud.",
+      "zhHant": "「{耳|みみ}が{痛|いた}い」是慣用語，意思是別人說的話正中自己的弱點，聽了很刺耳。自然的回答是猜出是哪一點，並承認自己也一樣。選項1和選項3都按字面理解，以為是耳朵真的痛或麥克風太大聲。"
+    }
+  },
+  {
+    "id": "n1-ls-032",
+    "format": "quick",
+    "title": {
+      "en": "No need to be formal",
+      "zhHant": "不必拘束的交情"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "あの{人|ひと}とは{気|き}の{置|お}けない{仲|なか}だから、そんなに{遠慮|えんりょ}しなくていいよ。"
+      }
+    ],
+    "options": [
+      "そうなんだ。じゃあ、{言葉|ことば}に{気|き}をつけて{話|はな}さないとね。",
+      "えっ、そんなに{仲|なか}が{悪|わる}かったの？{知|し}らなかった。",
+      "じゃあ、お{言葉|ことば}に{甘|あま}えて、{気軽|きがる}にお{願|ねが}いしてみるね。"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "Man: That person and I are on easy terms with no need for formality, so you don't have to hold back like that.\n1. Oh, I see. Then I'd better be careful what I say.\n2. What, you two get along that badly? I didn't know.\n3. Then I'll take you at your word and just ask them.",
+      "zhHant": "男：我跟那個人是不用拘束的交情，所以你不用那麼客氣啦。\n1. 這樣啊。那說話得小心一點才行。\n2. 咦，你們感情那麼差喔？我都不知道。\n3. 那我就恭敬不如從命，輕鬆地拜託看看囉。"
+    },
+    "explain": {
+      "en": "{気|き}の{置|お}けない means 'someone you can relax with, no need for formality'; it is often misunderstood as 'someone you can't relax with'. He is saying you can ask freely, so option 3 fits. Option 1 makes exactly that common mistake, and option 2 hears the negative 〜ない and thinks they get along badly.",
+      "zhHant": "「{気|き}の{置|お}けない」意思是『不必拘束、可以放鬆相處的』，常被誤解成『不能放鬆的』。他是說你可以輕鬆地拜託，所以選項3最恰當。選項1正好犯了這個常見的誤解；選項2聽到否定的「〜ない」，就以為他們感情不好。"
+    }
+  },
+  {
+    "id": "n1-ls-033",
+    "format": "quick",
+    "title": {
+      "en": "Taking it back to the office",
+      "zhHant": "帶回公司研究"
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{恐縮|きょうしゅく}ですが、この{件|けん}はいったん{社|しゃ}に{持|も}ち{帰|かえ}らせていただけますか。"
+      }
+    ],
+    "options": [
+      "{承知|しょうち}しました。では、ご{検討|けんとう}のうえ、ご{連絡|れんらく}をお{待|ま}ちしております。",
+      "どうぞ。{袋|ふくろ}にお{入|い}れしましょうか。",
+      "ありがとうございます。では、{本日|ほんじつ}ご{契約|けいやく}ということで、よろしいですね。"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "Man: I'm sorry, but could I take this matter back to my company for now?\n1. Certainly. Then we'll look forward to hearing from you once you've considered it.\n2. Of course. Shall I put it in a bag for you?\n3. Thank you. So we're agreed on signing the contract today, then?",
+      "zhHant": "男：不好意思，這件事可以讓我先帶回公司研究一下嗎？\n1. 我明白了。那麼等您研究過後，靜候您的聯絡。\n2. 請。要幫您裝進袋子裡嗎？\n3. 謝謝您。那麼今天就簽約，這樣可以吧？"
+    },
+    "explain": {
+      "en": "In business, {持|も}ち{帰|かえ}らせていただけますか means 'may I take this back to discuss it at my company before deciding?'. It is a request for time, so you agree and wait for his answer. Option 2 takes {持|も}ち{帰|かえ}る literally, as carrying an item home, and option 3 treats it as a yes, but he has not decided anything.",
+      "zhHant": "在商務場合，「{持|も}ち{帰|かえ}らせていただけますか」意思是『可以讓我帶回公司討論後再決定嗎？』，是在要求一些時間，所以要答應並等他回覆。選項2把「{持|も}ち{帰|かえ}る」按字面理解成把東西帶回家；選項3當成他已經答應了，但他什麼都還沒決定。"
+    }
+  },
+  {
+    "id": "n1-ls-034",
+    "format": "quick",
+    "title": {
+      "en": "Nothing to lose",
+      "zhHant": "反正沒損失"
+    },
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "だめでもともとなんだから、{思|おも}い{切|き}って{社長|しゃちょう}に{直接|ちょくせつ}{提案|ていあん}してみたら？"
+      }
+    ],
+    "options": [
+      "えっ、もう{社長|しゃちょう}に{断|ことわ}られちゃったの？",
+      "そうだね。{断|ことわ}られても{失|うしな}うものはないし、やってみるよ。",
+      "うん、だめなら{最初|さいしょ}から{提案|ていあん}しないほうがいいよね。"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "Woman: You've got nothing to lose, so why not take the plunge and propose it directly to the president?\n1. What, the president already turned you down?\n2. You're right. I've got nothing to lose even if I'm turned down, so I'll give it a try.\n3. Yeah, if it's no good, it's better not to propose it in the first place.",
+      "zhHant": "女：反正失敗了也沒損失，乾脆直接向社長提案看看怎麼樣？\n1. 咦，已經被社長拒絕了嗎？\n2. 說得也是。就算被拒絕也沒什麼損失，我就試試看吧。\n3. 嗯，不行的話，一開始就不要提案比較好吧。"
+    },
+    "explain": {
+      "en": "だめでもともと (often shortened to だめもと) means 'even if it fails, you're no worse off than before'. She is encouraging you to try, so option 2 fits. Option 1 hears だめ and thinks the proposal has already been rejected, and option 3 takes だめ as a reason not to try at all.",
+      "zhHant": "「だめでもともと」（常簡稱為「だめもと」）意思是『就算失敗，也只是回到原點，沒有損失』。她是在鼓勵你試試看，所以選項2最恰當。選項1聽到「だめ」就以為提案已經被拒絕了；選項3則把「だめ」當成乾脆不要嘗試的理由。"
+    }
+  }
+]

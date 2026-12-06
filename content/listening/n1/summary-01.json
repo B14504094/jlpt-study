@@ -1,0 +1,412 @@
+[
+  {
+    "id": "n1-ls-016",
+    "format": "summary",
+    "title": {
+      "en": "Why we forget",
+      "zhHant": "為什麼會忘記"
+    },
+    "setup": "{大学|だいがく}の{講義|こうぎ}で、{先生|せんせい}が{話|はな}しています。",
+    "question": "{先生|せんせい}は{何|なに}について{話|はな}していますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "わたしたちは{普通|ふつう}、{忘|わす}れることを{記憶|きおく}の{失敗|しっぱい}だと{考|かんが}えがちです。テストの{前|まえ}に{覚|おぼ}えたことを{忘|わす}れてしまって、{自分|じぶん}は{頭|あたま}が{悪|わる}いんだと{落|お}ち{込|こ}む{人|ひと}もいるでしょう。"
+      },
+      {
+        "speaker": "M",
+        "ja": "しかし{最近|さいきん}では、{忘|わす}れるという{働|はたら}きは、{脳|のう}にとって{欠|か}かせないものだと{考|かんが}えられるようになってきました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{考|かんが}えてみてください。もし、{見|み}たことや{聞|き}いたことをすべて、{細|こま}かいところまで{覚|おぼ}えていたとしたら、どうなるでしょうか。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{実際|じっさい}、そういう{能力|のうりょく}を{持|も}った{人|ひと}の{記録|きろく}が{残|のこ}っています。その{人|ひと}は、どんな{数字|すうじ}や{会話|かいわ}でも{正確|せいかく}に{思|おも}い{出|だ}せた{一方|いっぽう}で、{話|はなし}の{要点|ようてん}をつかんだり、たとえ{話|ばなし}を{理解|りかい}したりするのが、ひどく{苦手|にがて}だったそうです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{一|ひと}つひとつの{出来事|できごと}を{細部|さいぶ}まで{覚|おぼ}えているがゆえに、それらに{共通|きょうつう}するものを{取|と}り{出|だ}せなかったんですね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "つまり、わたしたちが{物事|ものごと}を{一般化|いっぱんか}したり、{抽象的|ちゅうしょうてき}に{考|かんが}えたりできるのは、{細|こま}かい{情報|じょうほう}をほどよく{忘|わす}れているからこそ、なんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "「{犬|いぬ}」という{一|ひと}つの{言葉|ことば}で、{色|いろ}も{大|おお}きさも{違|ちが}う{無数|むすう}の{犬|いぬ}をまとめてとらえられるのも、{一匹|いっぴき}{一匹|いっぴき}の{違|ちが}いを、ある{程度|ていど}{捨|す}てているからです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "もちろん、だからといって、{勉強|べんきょう}したことは{忘|わす}れてもかまわない、と{言|い}いたいわけではありませんよ。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{大事|だいじ}なのは、{忘|わす}れることを{単|たん}なる{欠点|けってん}として{見|み}るのではなく、{考|かんが}えるという{営|いとな}みを{支|ささ}える{仕組|しく}みの{一|ひと}つとして、とらえ{直|なお}すことです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{次回|じかい}は、{脳|のう}が{何|なに}を{残|のこ}し、{何|なに}を{捨|す}てるのかを、どのように{選|えら}んでいるのかについて{見|み}ていきましょう。"
+      }
+    ],
+    "options": [
+      "{記憶力|きおくりょく}を{高|たか}めるための{効果的|こうかてき}な{方法|ほうほう}",
+      "すべてを{覚|おぼ}えている{人|ひと}が{持|も}つ{特別|とくべつ}な{能力|のうりょく}",
+      "{忘|わす}れることが、{考|かんが}える{力|ちから}を{支|ささ}えているということ",
+      "{勉強|べんきょう}したことを{忘|わす}れないための{工夫|くふう}"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "At a university lecture, a teacher is talking.\nTeacher: We usually tend to think of forgetting as a failure of memory. Some of you probably feel down when you forget what you learned before a test, thinking it's because you're not clever.\nTeacher: Recently, however, forgetting has come to be seen as something the brain cannot do without.\nTeacher: Think about it. What would happen if you remembered everything you saw and heard, down to the smallest detail?\nTeacher: In fact, there are records of a person who had that ability. This person could recall any number or conversation exactly, but was reportedly very bad at grasping the main point of a story or understanding a parable.\nTeacher: Precisely because they remembered each event in every detail, they couldn't pull out what the events had in common.\nTeacher: In other words, the reason we can generalize and think abstractly is precisely that we forget fine details to just the right degree.\nTeacher: That we can grasp countless dogs of different colors and sizes with the single word 'dog' is also because we throw away, to some degree, the differences between each one.\nTeacher: Of course, I'm not saying that it's fine to forget what you've studied.\nTeacher: What matters is to stop seeing forgetting as a mere defect, and to see it instead as one of the mechanisms that support the activity of thinking.\nTeacher: Next time, let's look at how the brain chooses what to keep and what to throw away.\nWhat is the teacher talking about?\n1. Effective ways to improve your memory\n2. The special ability of people who remember everything\n3. That forgetting supports our ability to think\n4. Ways to avoid forgetting what you have studied",
+      "zhHant": "大學的課堂上，老師正在說話。\n老師：我們通常容易把忘記當成記憶的失敗。有些人在考試前把背過的東西忘了，就會很沮喪，覺得是自己腦筋不好吧。\n老師：但是最近，忘記這個作用，開始被認為是大腦不可或缺的功能。\n老師：請想想看。如果看到的、聽到的一切，連細節都全部記得，會怎麼樣呢？\n老師：事實上，留有擁有這種能力的人的紀錄。據說那個人無論什麼數字或對話都能準確地想起來，但另一方面，卻非常不擅長抓住話語的重點，或是理解比喻。\n老師：正因為每一件事都記得鉅細靡遺，所以才無法從中找出共同點。\n老師：也就是說，我們之所以能把事物一般化、抽象地思考，正是因為我們恰到好處地忘掉了細微的資訊。\n老師：我們能用『狗』這一個詞，把顏色、大小都不同的無數隻狗歸納在一起理解，也是因為在某種程度上捨棄了每一隻狗之間的差異。\n老師：當然，我並不是要說，學過的東西忘掉也無所謂喔。\n老師：重要的是，不要把忘記只看成一種缺點，而是要重新把它看作支撐思考這項活動的機制之一。\n老師：下一次，我們來看看大腦是如何選擇要留下什麼、捨棄什麼的。\n老師在談論什麼？\n1. 提升記憶力的有效方法\n2. 什麼都記得的人所擁有的特殊能力\n3. 忘記支撐著思考能力這件事\n4. 為了不忘記學過的東西所下的工夫"
+    },
+    "explain": {
+      "en": "The message of the lecture is that forgetting is not just a failure but helps us think: the person who remembered everything could not grasp main points, and we can use one word like 'dog' only because we drop small differences. So option 3 matches the whole talk. Option 2 picks up the example of the person with perfect memory, but that story only supports the main point, and the teacher does not praise the ability. Option 4 picks up the remark about studying, which the teacher adds only to avoid a misunderstanding (〜と{言|い}いたいわけではありません, 'I'm not saying that…'). Nothing is said about ways to improve memory.",
+      "zhHant": "這段課的主旨是：忘記不只是失敗，反而有助於思考。什麼都記得的人抓不住重點；我們能用『狗』一個詞統稱所有的狗，也是因為捨棄了細微的差異。所以選項3符合整段話。選項2取自那位記憶力超強的人的例子，但那只是用來佐證主旨的事例，老師並沒有稱讚這種能力。選項4取自關於學習的那句話，但老師說「〜と{言|い}いたいわけではありません」（並不是要說…），只是為了避免誤會。至於提升記憶力的方法，則完全沒有提到。"
+    }
+  },
+  {
+    "id": "n1-ls-017",
+    "format": "summary",
+    "title": {
+      "en": "Unstaffed stations",
+      "zhHant": "無人化的車站"
+    },
+    "setup": "ラジオで、{解説者|かいせつしゃ}が{話|はな}しています。",
+    "question": "{解説者|かいせつしゃ}が{最|もっと}も{言|い}いたいことは{何|なん}ですか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "{最近|さいきん}、{駅|えき}の{窓口|まどぐち}やスーパーのレジの{無人化|むじんか}が、{急速|きゅうそく}に{進|すす}んでいます。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{人手不足|ひとでぶそく}が{深刻|しんこく}になる{中|なか}、こうした{流|なが}れは{避|さ}けられないでしょうし、{待|ま}ち{時間|じかん}が{減|へ}って{助|たす}かるという{声|こえ}も、{多|おお}く{聞|き}かれます。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ただ、{先日|せんじつ}、ある{地方|ちほう}の{町|まち}を{取材|しゅざい}した{際|さい}に、{考|かんが}えさせられることがありました。"
+      },
+      {
+        "speaker": "F",
+        "ja": "その{町|まち}では、{駅|えき}が{無人|むじん}になってから、{一人暮|ひとりぐ}らしのお{年寄|としよ}りの{異変|いへん}に{気|き}づく{人|ひと}がいなくなった、というんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{以前|いぜん}は{駅員|えきいん}さんが、「きょうは{顔色|かおいろ}が{悪|わる}いですね」と{声|こえ}をかけたり、{何日|なんにち}も{姿|すがた}を{見|み}かけないと{近所|きんじょ}の{人|ひと}に{知|し}らせたりしていたそうです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "もちろん、それは{駅員|えきいん}の{本来|ほんらい}の{仕事|しごと}ではありません。けれども、そうした{何気|なにげ}ないやり{取|と}りが、{結果|けっか}として{地域|ちいき}の{見守|みまも}りの{役割|やくわり}を{果|は}たしていたわけです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{効率化|こうりつか}によって{失|うしな}われるのは、{単|たん}に{人|ひと}の{手間|てま}だけではない。こうした{目|め}に{見|み}えない{小|ちい}さなつながりも、{一緒|いっしょ}に{消|き}えていくのです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "だからといって、{無人化|むじんか}をやめるべきだと{言|い}うつもりはありません。{時代|じだい}の{流|なが}れに{逆|さか}らったところで、{問題|もんだい}は{解決|かいけつ}しませんから。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{必要|ひつよう}なのは、これまで{自然|しぜん}に{生|う}まれていた{人|ひと}と{人|ひと}との{接点|せってん}を、これからは{意識|いしき}して{作|つく}り{出|だ}していくことではないでしょうか。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{実際|じっさい}、{使|つか}われなくなった{駅舎|えきしゃ}を、{地域|ちいき}の{人|ひと}が{集|あつ}まる{場所|ばしょ}として{生|い}かしている{町|まち}もあります。{効率|こうりつ}と{引|ひ}き{換|か}えに{何|なに}を{失|うしな}うのか、{一度|いちど}{立|た}ち{止|ど}まって{考|かんが}えてみる{必要|ひつよう}がありそうです。"
+      }
+    ],
+    "options": [
+      "{人手不足|ひとでぶそく}を{解消|かいしょう}するために、{無人化|むじんか}をもっと{急|いそ}ぐべきだ",
+      "{駅員|えきいん}は、お{年寄|としよ}りの{見守|みまも}りも{仕事|しごと}として{担|にな}うべきだ",
+      "{無人化|むじんか}をやめて、{駅|えき}や{店|みせ}に{人|ひと}を{戻|もど}すべきだ",
+      "{効率化|こうりつか}で{失|うしな}われる{人|ひと}とのつながりを、{意識|いしき}して{補|おぎな}う{必要|ひつよう}がある"
+    ],
+    "answer": 3,
+    "translation": {
+      "en": "On the radio, a commentator is talking.\nCommentator: Recently, station ticket windows and supermarket checkouts have been rapidly becoming unstaffed.\nCommentator: With the labor shortage getting serious, this trend is probably unavoidable, and we also hear many people say it helps because waiting times are shorter.\nCommentator: However, when I was reporting in a small country town the other day, something made me stop and think.\nCommentator: In that town, since the station became unstaffed, there is apparently no one left who notices when something is wrong with elderly people living alone.\nCommentator: The station staff used to say things like 'You look pale today', and if they didn't see someone for several days, they would let the neighbors know.\nCommentator: Of course, that isn't really a station worker's job. But such casual exchanges were, as a result, playing a part in looking after the community.\nCommentator: What efficiency takes away is not just human labor. These small, invisible connections disappear along with it.\nCommentator: That said, I don't mean that we should stop going unstaffed. Going against the times won't solve the problem.\nCommentator: What we need, surely, is to consciously create from now on the points of contact between people that used to arise naturally.\nCommentator: In fact, some towns are making use of station buildings that are no longer used as places where local people gather. It seems we need to stop for a moment and think about what we lose in exchange for efficiency.\nWhat does the commentator most want to say?\n1. We should go unstaffed even faster to solve the labor shortage.\n2. Station staff should also take on looking after elderly people as part of their job.\n3. We should stop going unstaffed and bring people back to stations and shops.\n4. We need to consciously make up for the connections between people that efficiency takes away.",
+      "zhHant": "廣播中，評論員正在說話。\n評論員：最近，車站售票窗口和超市收銀台的無人化正快速推進。\n評論員：在人手不足日益嚴重的情況下，這樣的趨勢恐怕是無法避免的，也常聽到有人說等待時間變短了，很方便。\n評論員：不過，前幾天我到某個地方小鎮採訪時，遇到了一件讓我深思的事。\n評論員：據說在那個小鎮，自從車站變成無人站之後，就再也沒有人會察覺獨居長者的異狀了。\n評論員：聽說以前站務員會跟長者說『今天臉色不太好喔』，要是好幾天沒看到人，還會通知附近的鄰居。\n評論員：當然，那並不是站務員原本的工作。但是，那樣不經意的互動，結果卻發揮了守護地方的作用。\n評論員：效率化所失去的，不單是人力而已。這些看不見的小小連結，也會跟著一起消失。\n評論員：話雖如此，我並不打算說應該停止無人化。就算違逆時代的潮流，問題也不會解決。\n評論員：我們需要的，難道不是把過去自然產生的人與人之間的接點，今後有意識地創造出來嗎？\n評論員：事實上，也有小鎮把不再使用的車站站房，活用為當地居民聚會的場所。看來我們有必要停下腳步，想一想用效率換來便利的同時，我們失去了什麼。\n評論員最想說的是什麼？\n1. 為了解決人手不足，應該更加快無人化的腳步\n2. 站務員也應該把守護長者當成工作的一部分\n3. 應該停止無人化，讓車站和商店重新配置人員\n4. 有必要有意識地彌補因效率化而失去的人際連結"
+    },
+    "explain": {
+      "en": "The commentator accepts that unstaffed stations and checkouts are unavoidable, but warns that they remove the small contacts that used to look after elderly people, and says we must now create such contacts on purpose ({意識|いしき}して{作|つく}り{出|だ}していく). That is option 4. Option 3 is exactly what she rejects ({無人化|むじんか}をやめるべきだと{言|い}うつもりはありません, 'I don't mean we should stop'). Option 2 goes against her remark that this was not really the staff's job, and option 1 picks up the labor shortage, which is only the background.",
+      "zhHant": "評論員承認無人化難以避免，但提醒我們，無人化也讓過去自然守護著長者的小小接觸消失了，所以今後必須「{意識|いしき}して{作|つく}り{出|だ}していく」（有意識地創造）這樣的接點。這就是選項4。選項3正是她明確否定的說法（「{無人化|むじんか}をやめるべきだと{言|い}うつもりはありません」，並不打算說應該停止無人化）。選項2和她說『那並不是站務員原本的工作』不符；選項1取自人手不足，但那只是背景說明。"
+    }
+  },
+  {
+    "id": "n1-ls-018",
+    "format": "summary",
+    "title": {
+      "en": "A hundred years of change",
+      "zhHant": "百年的改變"
+    },
+    "setup": "{創立|そうりつ}{百周年|ひゃくしゅうねん}の{式典|しきてん}で、{社長|しゃちょう}が{社員|しゃいん}に{話|はな}しています。",
+    "question": "{社長|しゃちょう}が{社員|しゃいん}に{最|もっと}も{伝|つた}えたいことは{何|なん}ですか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{本日|ほんじつ}、わが{社|しゃ}は{創立|そうりつ}{百周年|ひゃくしゅうねん}という{節目|ふしめ}を{迎|むか}えることができました。これもひとえに、お{客様|きゃくさま}と、{日々|ひび}{現場|げんば}を{支|ささ}えてくださっている{皆|みな}さんのおかげです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{百年|ひゃくねん}{続|つづ}く{会社|かいしゃ}と{聞|き}くと、{創業|そうぎょう}{以来|いらい}の{伝統|でんとう}をかたくなに{守|まも}ってきた{会社|かいしゃ}を{思|おも}い{浮|う}かべる{方|かた}が{多|おお}いかもしれません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですが、わが{社|しゃ}の{歴史|れきし}を{振|ふ}り{返|かえ}ってみると、{実|じつ}は、{守|まも}ることよりも{変|か}えることの{連続|れんぞく}でした。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{創業|そうぎょう}{当時|とうじ}、わが{社|しゃ}が{作|つく}っていたのは{自転車|じてんしゃ}の{部品|ぶひん}です。それが{戦後|せんご}には{家庭用|かていよう}のミシンになり、{今|いま}では{医療|いりょう}{機器|きき}が{売|う}り{上|あ}げの{半分|はんぶん}を{占|し}めています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "そのたびに、{社内|しゃない}では「{本業|ほんぎょう}を{捨|す}てるのか」という{激|はげ}しい{反対|はんたい}があったと{聞|き}いています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "それでも{先輩|せんぱい}{方|がた}は、{時代|じだい}が{求|もと}めるものに{合|あ}わせて、{自|みずか}らを{作|つく}り{変|か}えることをためらいませんでした。"
+      },
+      {
+        "speaker": "M",
+        "ja": "もし、あのとき{昔|むかし}のやり{方|かた}にこだわっていたら、わが{社|しゃ}がきょうという{日|ひ}を{迎|むか}えることはなかったでしょう。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{変|か}わらずにいることは、{一見|いっけん}{安全|あんぜん}なようでいて、{実|じつ}はいちばん{危|あや}うい{選択|せんたく}なのかもしれません。"
+      },
+      {
+        "speaker": "M",
+        "ja": "つまり、わが{社|しゃ}にとっての{伝統|でんとう}とは、{何|なに}かを{変|か}えずに{受|う}け{継|つ}ぐことではなく、{変|か}わり{続|つづ}けようとする{姿勢|しせい}そのものだと、わたしは{考|かんが}えています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{次|つぎ}の{百年|ひゃくねん}に{向|む}けて、{皆|みな}さんにも、これまでの{常識|じょうしき}を{疑|うたが}い、{新|あたら}しいことに{挑|いど}む{勇気|ゆうき}を{持|も}ち{続|つづ}けていただきたい。{失敗|しっぱい}を{恐|おそ}れて{立|た}ち{止|ど}まるより、{変化|へんか}を{楽|たの}しめる{会社|かいしゃ}でありたいと{思|おも}います。"
+      }
+    ],
+    "options": [
+      "{創業|そうぎょう}{以来|いらい}の{伝統|でんとう}を、これからも{大切|たいせつ}に{守|まも}っていってほしい",
+      "{変化|へんか}を{恐|おそ}れない{姿勢|しせい}こそを、{受|う}け{継|つ}いでいってほしい",
+      "{医療|いりょう}{機器|きき}の{分野|ぶんや}に、さらに{力|ちから}を{入|い}れていくつもりだ",
+      "{反対|はんたい}{意見|いけん}にも{耳|みみ}を{傾|かたむ}け、{慎重|しんちょう}に{判断|はんだん}してほしい"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "At the ceremony for the company's 100th anniversary, the president is talking to the employees.\nPresident: Today our company has reached the milestone of its 100th anniversary. This is entirely thanks to our customers and to all of you who keep our work going on the front lines every day.\nPresident: When people hear of a company that has lasted 100 years, many may picture a company that has stubbornly protected the traditions it has kept since its founding.\nPresident: But when I look back on our history, it has in fact been one change after another, rather than a matter of protecting things.\nPresident: When the company was founded, what we made was bicycle parts. After the war that became household sewing machines, and today medical equipment makes up half of our sales.\nPresident: I hear that each time there was fierce opposition within the company: 'Are we throwing away our core business?'\nPresident: Even so, those who came before us did not hesitate to remake themselves to fit what the times demanded.\nPresident: If they had clung to the old ways back then, our company would never have reached this day.\nPresident: Staying the same may look safe at first glance, but it may actually be the most dangerous choice.\nPresident: In other words, I believe that tradition for our company is not handing something down unchanged, but the very attitude of trying to keep changing.\nPresident: Looking toward the next 100 years, I want all of you, too, to keep the courage to question what we've taken for granted and to take on new challenges. Rather than standing still for fear of failure, I want us to be a company that can enjoy change.\nWhat does the president most want to tell the employees?\n1. He wants them to keep protecting the traditions the company has had since its founding.\n2. He wants them to carry on, above all, the attitude of not fearing change.\n3. He intends to put even more effort into medical equipment.\n4. He wants them to listen to opposing opinions and judge carefully.",
+      "zhHant": "在創立一百週年的典禮上，社長正在對員工說話。\n社長：今天，本公司得以迎接創立一百週年這個重要的里程碑。這完全要歸功於各位顧客，以及每天在第一線支撐著公司的各位。\n社長：一聽到延續百年的公司，或許很多人腦中浮現的，是一家固執地守護著創業以來傳統的公司。\n社長：但是回顧本公司的歷史，其實與其說是守護，不如說是一連串的改變。\n社長：創業當時，本公司製造的是腳踏車的零件。戰後變成了家用縫紉機，如今醫療器材則占了營業額的一半。\n社長：聽說每一次，公司內部都有『難道要拋棄本業嗎』這樣激烈的反對聲浪。\n社長：即使如此，前輩們仍毫不猶豫地配合時代的需求，改造自己。\n社長：如果當時執著於過去的做法，本公司就不會有今天了吧。\n社長：維持不變，乍看之下好像很安全，其實或許是最危險的選擇。\n社長：也就是說，我認為對本公司而言，所謂的傳統，不是原封不動地繼承什麼，而是持續求變的態度本身。\n社長：迎向下一個一百年，希望各位也能持續保有質疑既有常識、挑戰新事物的勇氣。與其害怕失敗而停下腳步，我希望我們是一家能享受變化的公司。\n社長最想告訴員工的是什麼？\n1. 希望大家今後也繼續珍惜並守護創業以來的傳統\n2. 希望大家傳承的，正是不畏懼變化的態度\n3. 打算今後更加投入醫療器材領域\n4. 希望大家也傾聽反對意見，審慎判斷"
+    },
+    "explain": {
+      "en": "The president says the company's history has been one change after another, and that its real tradition is the attitude of continuing to change ({変|か}わり{続|つづ}けようとする{姿勢|しせい}そのもの); he asks everyone to keep questioning the usual way and to take on new things. So option 2 is right. Option 1 uses the word 'tradition' but means the opposite: he says tradition is not keeping things unchanged. Medical equipment is only one example of past changes (option 3), and the opposition inside the company is mentioned to show that earlier staff changed anyway, not to ask for caution (option 4).",
+      "zhHant": "社長說公司的歷史就是一連串的改變，真正的傳統是「{変|か}わり{続|つづ}けようとする{姿勢|しせい}そのもの」（持續求變的態度本身），並希望大家持續質疑常識、挑戰新事物。所以選項2正確。選項1雖然用了『傳統』這個詞，意思卻完全相反：社長說傳統不是原封不動地繼承。醫療器材只是過去改變的一個例子（選項3）；提到公司內部的反對，是為了說明前輩們仍然選擇改變，並不是要大家謹慎行事（選項4）。"
+    }
+  },
+  {
+    "id": "n1-ls-019",
+    "format": "summary",
+    "title": {
+      "en": "Space with no purpose",
+      "zhHant": "沒有用途的空間"
+    },
+    "setup": "テレビで、{建築家|けんちくか}がインタビューに{答|こた}えています。",
+    "question": "{建築家|けんちくか}は、{建物|たてもの}の{設計|せっけい}についてどう{考|かんが}えていますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "わたしが{公共|こうきょう}の{建物|たてもの}を{設計|せっけい}するときに、{必|かなら}ず{心|こころ}がけていることがあります。それは、あえて{使|つか}い{道|みち}を{決|き}めない{空間|くうかん}を{残|のこ}しておく、ということです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{設計|せっけい}の{依頼|いらい}を{受|う}けると、たいていは「ここは{会議室|かいぎしつ}、ここは{展示室|てんじしつ}」というように、{部屋|へや}ごとの{用途|ようと}が{細|こま}かく{決|き}められています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{限|かぎ}られた{予算|よさん}と{面積|めんせき}の{中|なか}で、{無駄|むだ}をなくしたいというお{気持|きも}ちは、もちろんよくわかります。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ただ、すべての{場所|ばしょ}の{使|つか}い{方|かた}を{設計者|せっけいしゃ}が{決|き}めてしまうと、{建物|たてもの}はそれ{以上|いじょう}、{育|そだ}たなくなってしまうんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{以前|いぜん}、ある{図書館|としょかん}で、{廊下|ろうか}を{少|すこ}し{広|ひろ}げただけの、{何|なに}もないスペースを{作|つく}ったことがあります。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{当初|とうしょ}は「もったいない」と{言|い}われました。ところが、{完成|かんせい}してしばらくすると、そこで{高校生|こうこうせい}が{勉強会|べんきょうかい}を{開|ひら}いたり、お{年寄|としよ}りが{将棋|しょうぎ}を{指|さ}したりするようになったんです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{近所|きんじょ}の{人|ひと}たちが、{小|ちい}さな{演奏会|えんそうかい}を{開|ひら}くようになったと{聞|き}いたときには、さすがに{驚|おどろ}きました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "わたし{一人|ひとり}では、とても{思|おも}いつかない{使|つか}い{方|かた}です。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{建物|たてもの}というのは、{完成|かんせい}した{時点|じてん}で{終|お}わりではありません。{使|つか}う{人|ひと}がそれぞれのやり{方|かた}で{手|て}を{加|くわ}えていくことで、{初|はじ}めて{本当|ほんとう}の{姿|すがた}になる、とわたしは{思|おも}っています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですから{設計者|せっけいしゃ}の{役目|やくめ}は、すべてを{決|き}めてしまうことではなく、{使|つか}う{人|ひと}が{入|はい}り{込|こ}める{余地|よち}を{残|のこ}しておくことなんじゃないでしょうか。"
+      }
+    ],
+    "options": [
+      "{用途|ようと}を{決|き}めない{場所|ばしょ}を{残|のこ}し、{使|つか}い{方|かた}を{利用者|りようしゃ}に{委|ゆだ}ねるべきだ",
+      "{限|かぎ}られた{予算|よさん}の{中|なか}で、{無駄|むだ}な{空間|くうかん}をできるだけなくすべきだ",
+      "{図書館|としょかん}には、{勉強会|べんきょうかい}や{演奏会|えんそうかい}のための{部屋|へや}を{設|もう}けるべきだ",
+      "{設計|せっけい}の{前|まえ}に、{利用者|りようしゃ}の{意見|いけん}をできるだけ{多|おお}く{聞|き}いておくべきだ"
+    ],
+    "answer": 0,
+    "translation": {
+      "en": "On TV, an architect is being interviewed.\nArchitect: When I design public buildings, there's something I always keep in mind. That is to deliberately leave spaces whose use is not decided.\nArchitect: When I'm asked to design something, the use of each room has usually been decided in detail, like 'this is a meeting room, this is an exhibition room'.\nArchitect: Of course I understand very well the wish to cut waste within a limited budget and floor area.\nArchitect: But if the designer decides how every place is to be used, the building stops growing any further.\nArchitect: Once, in a library, I made an empty space just by widening a corridor a little.\nArchitect: At first people said it was a waste. But some time after it was finished, high school students began holding study groups there, and elderly people began playing shogi.\nArchitect: When I heard that people from the neighborhood had started holding small concerts there, I really was surprised.\nArchitect: That's a use I could never have thought of on my own.\nArchitect: A building is not finished at the moment it is completed. I believe it only takes its true shape when the people who use it add their own touches in their own ways.\nArchitect: So isn't the designer's role not to decide everything, but to leave room for the users to step in?\nWhat does the architect think about designing buildings?\n1. We should leave places with no set purpose and let the users decide how to use them.\n2. We should get rid of wasted space as much as possible within a limited budget.\n3. Libraries should have rooms for study groups and concerts.\n4. We should hear as many users' opinions as possible before designing.",
+      "zhHant": "電視上，建築師正在接受訪問。\n建築師：我在設計公共建築時，有一件事一定會放在心上，那就是刻意留下不決定用途的空間。\n建築師：接到設計委託時，通常每個房間的用途都已經規定得很細，像是『這裡是會議室，這裡是展覽室』。\n建築師：在有限的預算和面積中想要消除浪費，這種心情我當然非常理解。\n建築師：只是，如果每個地方的使用方式都由設計者決定好，建築物就不會再成長了。\n建築師：以前，我曾在某座圖書館，只把走廊稍微加寬，做出一個什麼都沒有的空間。\n建築師：起初大家說『太浪費了』。沒想到完工一陣子之後，高中生開始在那裡辦讀書會，長者也開始在那裡下將棋。\n建築師：聽說附近的居民開始在那裡舉辦小型演奏會時，連我都嚇了一跳。\n建築師：那是我一個人怎麼也想不到的用法。\n建築師：建築物並不是完工的那一刻就結束了。我認為，要經過使用的人各自用自己的方式加以改造，才會成為它真正的樣子。\n建築師：所以，設計者的職責不是把一切都決定好，而是保留讓使用者能參與進來的餘地，不是嗎？\n建築師對建築物的設計有什麼看法？\n1. 應該保留不決定用途的地方，把使用方式交給使用者\n2. 應該在有限的預算中，盡量消除浪費的空間\n3. 圖書館應該設置舉辦讀書會和演奏會用的房間\n4. 設計之前，應該盡可能多聽取使用者的意見"
+    },
+    "explain": {
+      "en": "The architect's point is that designers should leave space whose use is not fixed, because users find uses no designer could imagine, and a building only becomes complete through them; the designer's role is to leave room ({余地|よち}) for the users. That is option 1. He understands the wish to cut waste, but argues against fixing every space (option 2). The study groups and concerts appeared in an empty space nobody had planned, so building special rooms for them (option 3) misses his point, and he never talks about asking users before the design (option 4).",
+      "zhHant": "建築師的重點是：設計者應該保留不決定用途的空間，因為使用者會想出設計者想不到的用法，建築物要經由使用者才算完成；設計者的職責是保留「{余地|よち}」（餘地）給使用者。這就是選項1。他雖然理解想消除浪費的心情，但反對把所有空間都規定好（選項2）。讀書會和演奏會是在沒有人規劃的空地上自然出現的，所以為它們設置專用房間（選項3）並不是他的意思；設計前先聽取使用者意見（選項4）他也完全沒提到。"
+    }
+  },
+  {
+    "id": "n1-ls-020",
+    "format": "summary",
+    "title": {
+      "en": "Language that changes",
+      "zhHant": "會變化的語言"
+    },
+    "setup": "テレビで、{言葉|ことば}を{研究|けんきゅう}している{学者|がくしゃ}が{話|はな}しています。",
+    "question": "{学者|がくしゃ}は、{言葉|ことば}の{変化|へんか}についてどう{考|かんが}えていますか。",
+    "script": [
+      {
+        "speaker": "F",
+        "ja": "「{最近|さいきん}の{若|わか}い{人|ひと}の{日本語|にほんご}は{乱|みだ}れている」という{声|こえ}は、いつの{時代|じだい}にもあります。この{番組|ばんぐみ}にも、{視聴者|しちょうしゃ}の{方|かた}からそうしたご{意見|いけん}がよく{届|とど}くそうです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{実|じつ}は、{何百年|なんびゃくねん}も{前|まえ}に{書|か}かれた{随筆|ずいひつ}にも、「{近|ちか}ごろの{言葉|ことば}づかいはなっていない」と{嘆|なげ}く{文章|ぶんしょう}が{出|で}てくるくらいなんですよ。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{言葉|ことば}というのは、{生|い}き{物|もの}のように、{常|つね}に{変|か}わり{続|つづ}けるものです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{今|いま}では{誰|だれ}もが{当|あ}たり{前|まえ}に{使|つか}っている{言|い}い{方|かた}の{中|なか}にも、{生|う}まれたばかりのころは「{間違|まちが}いだ」と{批判|ひはん}されたものが、{少|すく}なくありません。"
+      },
+      {
+        "speaker": "F",
+        "ja": "ですから、{耳慣|みみな}れない{言|い}い{方|かた}を{聞|き}いただけで、すぐに「{乱|みだ}れ」だと{決|き}めつけてしまうのは、{少|すこ}し{早|はや}いのではないかと{思|おも}います。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{中|なか}には、そうした{新|あたら}しい{言|い}い{方|かた}のほうが、{気持|きも}ちをよりこまやかに{表|あらわ}せる{場合|ばあい}さえあるんです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "とはいえ、{何|なん}でも{自由|じゆう}に{使|つか}えばいい、というわけではありません。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{友達|ともだち}{同士|どうし}で{通|つう}じる{言葉|ことば}が、{就職|しゅうしょく}の{面接|めんせつ}や{目上|めうえ}の{人|ひと}との{会話|かいわ}でも、そのまま{通|つう}じるとは{限|かぎ}らないからです。"
+      },
+      {
+        "speaker": "F",
+        "ja": "{問題|もんだい}は、{新|あたら}しい{言葉|ことば}を{使|つか}うこと{自体|じたい}ではなく、{相手|あいて}や{場面|ばめん}に{応|おう}じて{言葉|ことば}を{選|えら}べるかどうか、なんですね。"
+      },
+      {
+        "speaker": "F",
+        "ja": "それは、{正|ただ}しい{言|い}い{方|かた}を{一|ひと}つだけ{覚|おぼ}えることとは、また{別|べつ}の{力|ちから}です。"
+      },
+      {
+        "speaker": "F",
+        "ja": "わたしは、{言葉|ことば}の{変化|へんか}を{嘆|なげ}くよりも、いくつもの{言|い}い{方|かた}を{使|つか}い{分|わ}けられる{力|ちから}をこそ、{育|そだ}てていくべきだと{考|かんが}えています。"
+      }
+    ],
+    "options": [
+      "{若|わか}い{人|ひと}の{言葉|ことば}の{乱|みだ}れは、{学校|がっこう}{教育|きょういく}で{正|ただ}していくべきだ",
+      "{新|あたら}しい{言葉|ことば}は{気持|きも}ちをこまやかに{表|あらわ}せるので、{積極的|せっきょくてき}に{使|つか}うべきだ",
+      "{変化|へんか}を{乱|みだ}れと{決|き}めつけず、{場面|ばめん}に{応|おう}じて{言葉|ことば}を{選|えら}ぶ{力|ちから}を{育|そだ}てるべきだ",
+      "{昔|むかし}からある{正|ただ}しい{言葉|ことば}を、{次|つぎ}の{世代|せだい}に{残|のこ}していくべきだ"
+    ],
+    "answer": 2,
+    "translation": {
+      "en": "On TV, a scholar who studies language is talking.\nScholar: In every era, people say that 'young people's Japanese these days is a mess'. I hear this program also often gets comments like that from viewers.\nScholar: In fact, even an essay written hundreds of years ago contains a passage lamenting that 'the way people speak these days is unacceptable'.\nScholar: Language, like a living thing, keeps changing all the time.\nScholar: Among the expressions everyone now uses as a matter of course, quite a few were criticized as 'wrong' when they first appeared.\nScholar: So I think it's a bit hasty to decide something is a 'corruption' just because you hear an unfamiliar expression.\nScholar: In some cases, the new expressions can even express feelings more delicately.\nScholar: That said, it doesn't mean you can use anything you like.\nScholar: That's because words that work between friends won't necessarily work as they are in a job interview or in conversation with someone senior.\nScholar: The problem is not using new words in itself, but whether you can choose your words to suit the person and the situation.\nScholar: That's a different ability from memorizing just one correct way of saying things.\nScholar: Rather than lamenting changes in language, I believe we should develop the ability to switch between several ways of saying things.\nWhat does the scholar think about changes in language?\n1. Young people's misuse of language should be corrected through school education.\n2. New words can express feelings delicately, so we should use them actively.\n3. We should not dismiss changes as corruption, and should develop the ability to choose words to suit the situation.\n4. We should pass on correct, traditional words to the next generation.",
+      "zhHant": "電視上，研究語言的學者正在說話。\n學者：『最近年輕人的日語很混亂』這樣的聲音，在任何時代都有。聽說這個節目也常收到觀眾這類的意見。\n學者：其實，就連好幾百年前寫的隨筆裡，都有感嘆『最近的用詞實在不像話』的文章呢。\n學者：語言就像生物一樣，是不斷在變化的。\n學者：現在大家理所當然在用的說法中，也有不少在剛出現的時候，被批評是『錯的』。\n學者：所以我認為，只是聽到不熟悉的說法，就馬上斷定是『混亂』，未免有點太早下結論了。\n學者：其中，甚至有些新的說法更能細膩地表達心情。\n學者：話雖如此，也不是說什麼都可以隨便用。\n學者：因為朋友之間說得通的話，到了求職面試，或是和長輩、上司說話時，不一定照樣說得通。\n學者：問題不在於使用新詞本身，而在於能不能依對象和場合來選擇用詞。\n學者：這和只記住一種正確的說法，是另一種不同的能力。\n學者：我認為，與其感嘆語言的變化，更應該培養的，是能夠靈活切換多種說法的能力。\n學者對語言的變化有什麼看法？\n1. 年輕人用詞的混亂，應該靠學校教育來導正\n2. 新的詞語能細膩地表達心情，所以應該積極使用\n3. 不要把變化斷定為混亂，應該培養依場合選擇用詞的能力\n4. 應該把自古以來正確的語言傳給下一代"
+    },
+    "explain": {
+      "en": "The scholar says language always changes, so we should not call new expressions a 'corruption' too quickly; but she also says not everything works everywhere: the real issue is choosing words for the person and the situation, and we should develop the ability to switch between ways of speaking. Option 3 covers both halves. Option 2 takes only the first half: she says new expressions can sometimes be more delicate, but then turns with とはいえ ('that said') and warns against using them everywhere. Options 1 and 4 are the 'language is a mess' view she argues against.",
+      "zhHant": "學者說語言總是在變，所以不該太快把新說法當成『混亂』；但她也說，並不是什麼場合都說得通，真正的問題在於能否依對象和場合選擇用詞，應該培養切換說法的能力。選項3涵蓋了前後兩半的內容。選項2只取了前半：她雖然說新說法有時更細膩，但接著用「とはいえ」（話雖如此）轉折，提醒不能在所有場合都使用。選項1和選項4則是她所反駁的『語言混亂』的觀點。"
+    }
+  },
+  {
+    "id": "n1-ls-021",
+    "format": "summary",
+    "title": {
+      "en": "A bold adaptation",
+      "zhHant": "大膽的改編"
+    },
+    "setup": "ラジオで、{映画|えいが}{評論家|ひょうろんか}が、ある{小説|しょうせつ}を{映画化|えいがか}した{作品|さくひん}について{話|はな}しています。",
+    "question": "{評論家|ひょうろんか}は、この{映画|えいが}をどのように{評価|ひょうか}していますか。",
+    "script": [
+      {
+        "speaker": "M",
+        "ja": "{先週|せんしゅう}{公開|こうかい}されたこの{映画|えいが}は、ご{存|ぞん}じのとおり、{三年前|さんねんまえ}に{大|おお}きな{話題|わだい}となった{長編|ちょうへん}{小説|しょうせつ}が{原作|げんさく}です。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{公開|こうかい}{直後|ちょくご}から、{原作|げんさく}のファンの{間|あいだ}では、「あの{場面|ばめん}がない」「{登場|とうじょう}{人物|じんぶつ}の{設定|せってい}が{違|ちが}う」といった{不満|ふまん}の{声|こえ}が{上|あ}がっています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{確|たし}かに、{上下|じょうげ}{二巻|にかん}にわたる{原作|げんさく}のうち、{映画|えいが}で{描|えが}かれているのは、{半分|はんぶん}にも{満|み}たないでしょう。{主人公|しゅじんこう}の{少年|しょうねん}{時代|じだい}にいたっては、ほぼまるごと{削|けず}られています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "ですが、わたしはむしろ、そこにこの{映画|えいが}の{誠実|せいじつ}さを{感|かん}じました。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{小説|しょうせつ}を{二時間|にじかん}の{映画|えいが}にする{以上|いじょう}、すべてを{詰|つ}め{込|こ}もうとすれば、どの{場面|ばめん}も{駆|か}け{足|あし}になって、{結局|けっきょく}は{筋|すじ}を{追|お}うだけの{作品|さくひん}になってしまいます。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{原作|げんさく}に{忠実|ちゅうじつ}であろうとした{映画|えいが}ほど、かえって{退屈|たいくつ}になりがちなのは、そのためです。"
+      },
+      {
+        "speaker": "M",
+        "ja": "この{監督|かんとく}は、{原作|げんさく}の{出来事|できごと}をなぞることよりも、{原作|げんさく}が{一貫|いっかん}して{問|と}いかけていたもの、つまり「{人|ひと}は{自分|じぶん}の{過去|かこ}を{許|ゆる}せるのか」という{問|と}いを{描|えが}くことを{選|えら}んだんですね。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{実際|じっさい}、{少年|しょうねん}{時代|じだい}を{描|えが}かない{代|か}わりに、{主人公|しゅじんこう}が{古|ふる}い{写真|しゃしん}を{見|み}つめる、わずか{数秒|すうびょう}の{場面|ばめん}に、その{重|おも}みがすべて{込|こ}められています。"
+      },
+      {
+        "speaker": "M",
+        "ja": "せりふで{説明|せつめい}しないぶん、{観客|かんきゃく}は{自分|じぶん}{自身|じしん}の{記憶|きおく}と{重|かさ}ね{合|あ}わせながら、あの{沈黙|ちんもく}を{受|う}け{止|と}めることになります。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{原作|げんさく}とは{違|ちが}う{道|みち}を{通|とお}りながら、たどり{着|つ}いた{場所|ばしょ}は{同|おな}じ。これこそ、{映画化|えいがか}の{一|ひと}つの{理想|りそう}の{形|かたち}ではないかと、わたしは{思|おも}います。"
+      },
+      {
+        "speaker": "M",
+        "ja": "{原作|げんさく}を{愛|あい}する{人|ひと}にこそ、ぜひ{劇場|げきじょう}で{確|たし}かめていただきたい{作品|さくひん}です。"
+      }
+    ],
+    "options": [
+      "{原作|げんさく}を{大|おお}きく{削|けず}ったために、{作品|さくひん}の{魅力|みりょく}が{損|そこ}なわれている",
+      "{原作|げんさく}から{離|はな}れながらも、{原作|げんさく}の{核心|かくしん}をしっかりととらえている",
+      "{原作|げんさく}の{場面|ばめん}を{忠実|ちゅうじつ}に{再現|さいげん}した{点|てん}が、{高|たか}く{評価|ひょうか}できる",
+      "{主人公|しゅじんこう}の{少年|しょうねん}{時代|じだい}がないので、{原作|げんさく}を{読|よ}んでいない{人|ひと}にはわかりにくい"
+    ],
+    "answer": 1,
+    "translation": {
+      "en": "On the radio, a film critic is talking about a movie made from a novel.\nCritic: As you know, this film, released last week, is based on a long novel that caused a big stir three years ago.\nCritic: Ever since its release, fans of the novel have been complaining: 'That scene isn't there', 'The characters are set up differently'.\nCritic: It's true that the film covers less than half of the two-volume novel. As for the hero's boyhood, it has been cut almost entirely.\nCritic: But that is exactly where I felt the film's sincerity.\nCritic: As long as you're turning a novel into a two-hour film, if you try to cram everything in, every scene gets rushed and in the end you have a work that just follows the plot.\nCritic: That's why films that try to stay faithful to the original so often end up boring.\nCritic: Rather than tracing the events of the novel, this director chose to portray the question the novel kept asking: can a person forgive their own past?\nCritic: In fact, instead of showing his boyhood, the film puts all of that weight into a scene of just a few seconds in which the hero gazes at an old photograph.\nCritic: Because nothing is explained in the dialogue, the audience takes in that silence while overlaying it with their own memories.\nCritic: It takes a different road from the novel, yet arrives at the same place. I think this is one ideal form of adaptation.\nCritic: It's a film I'd especially like people who love the novel to go and see for themselves in the theater.\nHow does the critic evaluate this film?\n1. Cutting so much of the novel has spoiled the film's appeal.\n2. Though it departs from the novel, it firmly captures the novel's core.\n3. It deserves high praise for faithfully recreating the novel's scenes.\n4. Without the hero's boyhood, it is hard to follow for people who haven't read the novel.",
+      "zhHant": "廣播中，影評人正在談論一部由小說改編的電影。\n影評人：上週上映的這部電影，大家都知道，原著是三年前引起熱烈討論的長篇小說。\n影評人：上映之後，原著的書迷之間馬上出現了『那一幕沒有拍』、『角色設定不一樣』之類的不滿聲音。\n影評人：的確，上下兩冊的原著中，電影描寫的恐怕連一半都不到。至於主角的少年時期，更是幾乎整段被刪掉了。\n影評人：不過，我反而從這一點感受到了這部電影的誠意。\n影評人：既然要把小說拍成兩個小時的電影，如果想把所有內容都塞進去，每一幕都會變得匆匆忙忙，最後只會成為一部光是在交代情節的作品。\n影評人：越是想忠於原著的電影，反而越容易變得無聊，原因就在這裡。\n影評人：這位導演選擇的不是照著原著的事件走，而是去描寫原著從頭到尾一直在追問的東西，也就是『人能不能原諒自己的過去』這個問題。\n影評人：事實上，電影沒有描寫少年時期，取而代之的是主角凝視一張舊照片、短短幾秒的畫面，所有的重量都凝聚在那裡。\n影評人：正因為沒有用台詞說明，觀眾會一邊和自己的記憶重疊，一邊去承受那段沉默。\n影評人：走的路和原著不同，抵達的地方卻是一樣的。我認為，這正是電影改編的一種理想形式。\n影評人：這是一部我特別希望喜愛原著的人，務必到電影院親自確認的作品。\n影評人如何評價這部電影？\n1. 因為大幅刪減原著，損害了作品的魅力\n2. 雖然偏離原著，卻牢牢抓住了原著的核心\n3. 忠實重現原著的場景這一點值得高度評價\n4. 因為沒有主角的少年時期，沒讀過原著的人很難看懂"
+    },
+    "explain": {
+      "en": "The critic admits the film cuts more than half of the novel, but sees this as its strength: instead of tracing events, the director captured the novel's central question, so the film 'takes a different road but arrives at the same place'. That is option 2. Option 1 repeats the fans' complaint, which the critic turns around with ですが…むしろ ('but actually'); option 3 is the opposite of what he says, since films that try to be faithful tend to be boring. He never suggests the film is hard to follow without reading the novel (option 4).",
+      "zhHant": "影評人承認電影刪掉了原著一半以上的內容，但認為這正是優點：導演不是照著事件走，而是抓住了原著核心的問題，所以電影『走的路不同，抵達的地方卻相同』。這就是選項2。選項1是書迷的不滿，影評人用「ですが…むしろ」（不過…反而）把它翻轉過來；選項3則和他說的正好相反，因為他說越想忠於原著的電影越容易無聊。至於沒讀過原著就看不懂（選項4），他完全沒有這樣說。"
+    }
+  }
+]
