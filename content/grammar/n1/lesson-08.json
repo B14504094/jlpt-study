@@ -1,0 +1,534 @@
+[
+  {
+    "id": "n1-g-057",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜べく",
+    "formation": "V辞書形 + べく（する → すべく／するべく）",
+    "meaning": {
+      "en": "in order to; with the aim of (formal, written)",
+      "zhHant": "為了…；以求…"
+    },
+    "explanation": {
+      "en": "AべくB states the purpose A for which the subject deliberately does B: 新たな市場を開拓すべく、海外に拠点を設けた ('In order to open up new markets, they set up bases overseas'). It attaches to the dictionary form; with する both するべく and the more classical すべく are used. べく comes from the classical auxiliary べし ('should, ought to'), which is why it sounds stiff.",
+      "zhHant": "「AべくB」表示主語為了達成A這個目的，刻意去做B：「新たな市場を開拓すべく、海外に拠点を設けた」（為了開拓新市場，在海外設立了據點）。接動詞辭書形；「する」可以說「するべく」，也可以說更文言的「すべく」。「べく」源自古語助動詞「べし」（應該），所以聽起來很生硬。"
+    },
+    "notes": {
+      "en": "It is written and formal (news, reports, speeches); in ordinary speech use ために (N4). A must be something the subject intends, and B is the subject's own action, not a request or order to someone else (✗ 合格すべく、勉強しなさい). んがため (next point) is even more literary and stresses desperate determination. Keep apart the look-alikes べくもない (lesson 11, 'there is no way'), べくして ('as was bound to happen': 起こるべくして起きた事故) and なるべく ('as … as possible').",
+      "zhHant": "屬於書面、正式用語（新聞、報告、演講）；日常對話用 N4 的「ために」。A必須是主語有意圖要做的事，B是主語自己的行動，不能是對別人的請求或命令（✗「合格すべく、勉強しなさい」）。下一個句型「んがため」更文言，強調不顧一切的決心。要和外形相似的說法區分：第11課的「べくもない」（不可能）、「べくして」（必然：「起こるべくして起きた事故」），以及「なるべく」（盡量）。"
+    },
+    "keys": ["(?<!なる)べく(?!もな|して)"],
+    "examples": [
+      {
+        "ja": "新たな市場を開拓すべく、同社はアジア各国に営業拠点を設けた。",
+        "furigana": "{新|あら}たな{市場|しじょう}を{開拓|かいたく}すべく、{同社|どうしゃ}はアジア{各国|かっこく}に{営業|えいぎょう}{拠点|きょてん}を{設|もう}けた。",
+        "en": "In order to open up new markets, the company set up sales offices across Asia.",
+        "zhHant": "為了開拓新市場，該公司在亞洲各國設立了營業據點。"
+      },
+      {
+        "ja": "被災地の復興を支援するべく、全国から大勢のボランティアが駆けつけた。",
+        "furigana": "{被災地|ひさいち}の{復興|ふっこう}を{支援|しえん}するべく、{全国|ぜんこく}から{大勢|おおぜい}のボランティアが{駆|か}けつけた。",
+        "en": "Large numbers of volunteers rushed in from all over the country to help rebuild the disaster-hit area.",
+        "zhHant": "為了支援災區重建，大批志工從全國各地趕來。"
+      },
+      {
+        "ja": "事故の原因を突き止めるべく、専門家による調査委員会が設置された。",
+        "furigana": "{事故|じこ}の{原因|げんいん}を{突|つ}き{止|と}めるべく、{専門家|せんもんか}による{調査|ちょうさ}{委員会|いいんかい}が{設置|せっち}された。",
+        "en": "An investigative committee of experts was set up to pin down the cause of the accident.",
+        "zhHant": "為了查明事故原因，成立了由專家組成的調查委員會。"
+      },
+      {
+        "ja": "締め切りに間に合わせるべく徹夜で作業したが、結局間に合わなかった。",
+        "furigana": "{締|し}め{切|き}りに{間|ま}に{合|あ}わせるべく{徹夜|てつや}で{作業|さぎょう}したが、{結局|けっきょく}{間|ま}に{合|あ}わなかった。",
+        "en": "I worked through the night to meet the deadline, but in the end I didn't make it.",
+        "zhHant": "為了趕上截止期限而通宵趕工，結果還是沒趕上。"
+      }
+    ],
+    "similar": ["n4-g-006", "n1-g-058", "n1-g-085"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "顧客の信頼を取り戻す（　）、社長自らが記者会見に臨んだ。",
+        "furigana": "{顧客|こきゃく}の{信頼|しんらい}を{取|と}り{戻|もど}す（　）、{社長|しゃちょう}{自|みずか}らが{記者|きしゃ}{会見|かいけん}に{臨|のぞ}んだ。",
+        "options": ["べき", "べく", "べからず", "べし"],
+        "answer": 1,
+        "en": "In order to win back customers' trust, the president himself faced the press conference.",
+        "zhHant": "為了挽回顧客的信任，社長親自出席記者會。"
+      },
+      {
+        "kind": "form",
+        "ja": "原因を（　）べく、現在も調査が続けられている。",
+        "furigana": "{原因|げんいん}を（　）べく、{現在|げんざい}も{調査|ちょうさ}が{続|つづ}けられている。",
+        "options": ["{解明|かいめい}さ", "{解明|かいめい}し", "{解明|かいめい}せ", "{解明|かいめい}す"],
+        "answer": 3,
+        "en": "Investigations are still continuing in order to uncover the cause.",
+        "zhHant": "為了查明原因，調查目前仍在持續進行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{同社|どうしゃ}は{海外|かいがい}{市場|しじょう}に",
+        "pieces": ["{進出|しんしゅつ}", "す", "べく", "{現地|げんち}{企業|きぎょう}との"],
+        "suffix": "{提携|ていけい}を{進|すす}めている。",
+        "en": "In order to expand into overseas markets, the company is pursuing partnerships with local firms.",
+        "zhHant": "為了進軍海外市場，該公司正積極推動與當地企業的合作。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-058",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜んがため（に）",
+    "formation": "Vない形（ないを取る）+ んがため（に）／んがための + N（する → せんがため）",
+    "meaning": {
+      "en": "in order to; for the sake of (strong will, formal)",
+      "zhHant": "為了…（無論如何都要）"
+    },
+    "explanation": {
+      "en": "AんがためにB expresses a purpose A that the subject is determined to achieve at all costs: 勝たんがために、手段を選ばなかった ('Determined to win, he would stop at nothing'). Take the ない-form without ない and add んがため: 生きんがため, 言わんがため; する becomes せんがため. The ん is the classical volitional ending む, so the phrase literally means 'for the sake of trying to do'.",
+      "zhHant": "「AんがためにB」表示主語無論如何都要達成A這個目的：「勝たんがために、手段を選ばなかった」（為了獲勝不擇手段）。把動詞「ない」形去掉「ない」再加「んがため」：「生きんがため」「言わんがため」；「する」變成「せんがため」。「ん」是古語表示意志的「む」，所以字面意思是『為了想要做…』。"
+    },
+    "notes": {
+      "en": "It is literary and rare in speech; you meet it in essays, speeches and serious commentary. Compared with ために (neutral) and べく (formal but matter-of-fact), んがため carries strong, even desperate determination, and it is sometimes critical: 売らんがための広告 ('ads made purely to sell'). Common combinations are 生きんがため, 勝たんがため and 売らんがため. Don't confuse it with んばかりに (next point), which uses the same ない-stem + ん but means 'as if about to'.",
+      "zhHant": "屬於文言用語，口語中很少見，多出現在論說文、演講或嚴肅的評論中。和語氣中性的「ために」、正式但平實的「べく」相比，「んがため」帶有強烈甚至不顧一切的決心，有時也帶批評的意味：「売らんがための広告」（一心只為了賣東西的廣告）。常見的組合有「生きんがため」「勝たんがため」「売らんがため」。不要和下一個句型「んばかりに」混淆，它同樣是「ない」形語幹加「ん」，意思卻是『幾乎要…』。"
+    },
+    "keys": ["んがため"],
+    "examples": [
+      {
+        "ja": "生きんがために、彼らは故郷を離れ、見知らぬ土地へ渡った。",
+        "furigana": "{生|い}きんがために、{彼|かれ}らは{故郷|こきょう}を{離|はな}れ、{見知|みし}らぬ{土地|とち}へ{渡|わた}った。",
+        "en": "Simply in order to survive, they left their homeland and crossed over to an unfamiliar land.",
+        "zhHant": "為了活下去，他們離開故鄉，遠渡到陌生的土地。"
+      },
+      {
+        "ja": "売らんがための過剰な広告に、消費者はうんざりしている。",
+        "furigana": "{売|う}らんがための{過剰|かじょう}な{広告|こうこく}に、{消費者|しょうひしゃ}はうんざりしている。",
+        "en": "Consumers are fed up with excessive advertising that exists only to sell.",
+        "zhHant": "消費者對那些一心只為賣東西的過度廣告感到厭煩。"
+      },
+      {
+        "ja": "自説を通さんがため、彼は都合の悪いデータを無視した。",
+        "furigana": "{自説|じせつ}を{通|とお}さんがため、{彼|かれ}は{都合|つごう}の{悪|わる}いデータを{無視|むし}した。",
+        "en": "In his determination to push his own theory through, he ignored the inconvenient data.",
+        "zhHant": "為了堅持自己的主張，他無視那些對自己不利的數據。"
+      },
+      {
+        "ja": "夢を実現せんがため、彼女は十年間一日も休まず稽古を続けてきた。",
+        "furigana": "{夢|ゆめ}を{実現|じつげん}せんがため、{彼女|かのじょ}は{十年間|じゅうねんかん}{一日|いちにち}も{休|やす}まず{稽古|けいこ}を{続|つづ}けてきた。",
+        "en": "Determined to make her dream come true, she has kept up her training for ten years without missing a single day.",
+        "zhHant": "為了實現夢想，她十年來一天也沒休息，持續苦練。"
+      }
+    ],
+    "similar": ["n1-g-057", "n4-g-006", "n1-g-059"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "真実を（　）んがため、記者は危険を顧みず現地に入った。",
+        "furigana": "{真実|しんじつ}を（　）んがため、{記者|きしゃ}は{危険|きけん}を{顧|かえり}みず{現地|げんち}に{入|はい}った。",
+        "options": ["{伝|つた}えよ", "{伝|つた}えた", "{伝|つた}え", "{伝|つた}える"],
+        "answer": 2,
+        "en": "Determined to report the truth, the journalist went into the area heedless of the danger.",
+        "zhHant": "為了傳達真相，記者不顧危險深入當地。"
+      },
+      {
+        "kind": "form",
+        "ja": "自分の地位を守ら（　）、平気で部下に責任を押しつける上司もいる。",
+        "furigana": "{自分|じぶん}の{地位|ちい}を{守|まも}ら（　）、{平気|へいき}で{部下|ぶか}に{責任|せきにん}を{押|お}しつける{上司|じょうし}もいる。",
+        "options": ["んがために", "んばかりに", "ずとも", "ねば"],
+        "answer": 0,
+        "en": "Some bosses will think nothing of pinning the blame on their subordinates just to protect their own position.",
+        "zhHant": "有些上司為了保住自己的地位，會若無其事地把責任推給部屬。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は",
+        "pieces": ["{試合|しあい}に", "{勝|か}た", "んが", "ため"],
+        "suffix": "には{手段|しゅだん}を{選|えら}ばなかった。",
+        "en": "He would stop at nothing in order to win the match.",
+        "zhHant": "他為了贏得比賽不擇手段。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-059",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜んばかりに／〜んばかりの",
+    "formation": "Vない形（ないを取る）+ んばかりに／んばかりの + N／んばかりだ（する → せんばかり）",
+    "meaning": {
+      "en": "as if about to …; almost …",
+      "zhHant": "幾乎要…似地；簡直快要…"
+    },
+    "explanation": {
+      "en": "AんばかりにB describes a state so intense that A looks as if it is about to happen, though it doesn't quite: 彼は泣かんばかりに頼んだ ('He begged, almost in tears'). Take the ない-form without ない and add んばかり; it modifies a verb with に and a noun with の: 割れんばかりの拍手 ('thunderous applause', literally 'applause fit to split the hall'). と言わんばかりに means 'as if to say'.",
+      "zhHant": "「AんばかりにB」描述程度強烈到看起來A就快要發生的樣子，但實際上並沒有發生：「彼は泣かんばかりに頼んだ」（他幾乎要哭出來似地拜託）。把「ない」形去掉「ない」再加「んばかり」；修飾動詞用「に」，修飾名詞用「の」：「割れんばかりの拍手」（如雷的掌聲，字面意思是快把會場震裂的掌聲）。「と言わんばかりに」意思是『彷彿在說…』。"
+    },
+    "notes": {
+      "en": "It is written and descriptive, used in novels, news and essays, and like とばかりに (lesson 7) it describes other people or things, not yourself. Many uses are set phrases: 割れんばかりの拍手, あふれんばかりの笑顔, 泣き出さんばかり, 飛び上がらんばかりに喜ぶ, 今にも〜んばかり. The difference: とばかりに reads a message into an action, while んばかりに shows how extreme a state is; と言わんばかりに sits between the two. かのように (N2) is the neutral 'as if' and can compare with something unreal (夢を見ているかのように).",
+      "zhHant": "屬於書面、描寫性的說法，用於小說、新聞和散文；和第7課的「とばかりに」一樣，用來描述他人或事物，不描述自己。很多是固定搭配：「割れんばかりの拍手」「あふれんばかりの笑顔」「泣き出さんばかり」「飛び上がらんばかりに喜ぶ」「今にも〜んばかり」。兩者的差別在於：「とばかりに」是從舉動讀出某種訊息，「んばかりに」則表示狀態極端到什麼程度，「と言わんばかりに」介於兩者之間。N2 的「かのように」是中性的『好像』，也能拿不真實的事來比喻（「夢を見ているかのように」）。"
+    },
+    "keys": ["んばかり"],
+    "examples": [
+      {
+        "ja": "優勝が決まった瞬間、スタジアムは割れんばかりの拍手に包まれた。",
+        "furigana": "{優勝|ゆうしょう}が{決|き}まった{瞬間|しゅんかん}、スタジアムは{割|わ}れんばかりの{拍手|はくしゅ}に{包|つつ}まれた。",
+        "en": "The moment the championship was decided, the stadium erupted in thunderous applause.",
+        "zhHant": "冠軍底定的那一刻，整座體育場響起如雷的掌聲。"
+      },
+      {
+        "ja": "彼は床に頭がつかんばかりに、深々と頭を下げた。",
+        "furigana": "{彼|かれ}は{床|ゆか}に{頭|あたま}がつかんばかりに、{深々|ふかぶか}と{頭|あたま}を{下|さ}げた。",
+        "en": "He bowed deeply, his head almost touching the floor.",
+        "zhHant": "他深深地鞠躬，頭幾乎要碰到地板。"
+      },
+      {
+        "ja": "母は今にも泣き出さんばかりの顔で、私の帰りを待っていた。",
+        "furigana": "{母|はは}は{今|いま}にも{泣|な}き{出|だ}さんばかりの{顔|かお}で、{私|わたし}の{帰|かえ}りを{待|ま}っていた。",
+        "en": "My mother was waiting for me to come home, looking as if she might burst into tears at any moment.",
+        "zhHant": "母親一臉快要哭出來的樣子，等著我回家。"
+      },
+      {
+        "ja": "店主はもう来るなと言わんばかりに、私たちをにらみつけた。",
+        "furigana": "{店主|てんしゅ}はもう{来|く}るなと{言|い}わんばかりに、{私|わたし}たちをにらみつけた。",
+        "en": "The shop owner glared at us as if to say 'Don't ever come back.'",
+        "zhHant": "店老闆狠狠瞪著我們，彷彿在說「別再來了」。"
+      }
+    ],
+    "similar": ["n1-g-056", "n2-g-125", "n1-g-058"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は今にも（　）んばかりの勢いで、相手に詰め寄った。",
+        "furigana": "{彼|かれ}は{今|いま}にも（　）んばかりの{勢|いきお}いで、{相手|あいて}に{詰|つ}め{寄|よ}った。",
+        "options": ["{殴|なぐ}りかから", "{殴|なぐ}りかかる", "{殴|なぐ}りかかり", "{殴|なぐ}りかかろ"],
+        "answer": 0,
+        "en": "He closed in on the other man, looking ready to start throwing punches at any moment.",
+        "zhHant": "他一副隨時要動手打人的架勢，逼近對方。"
+      },
+      {
+        "kind": "form",
+        "ja": "合格の知らせを聞いて、弟は飛び上がら（　）喜んだ。",
+        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、{弟|おとうと}は{飛|と}び{上|あ}がら（　）{喜|よろこ}んだ。",
+        "options": ["んがために", "んばかりに", "ずとも", "んとも"],
+        "answer": 1,
+        "en": "When he heard he'd passed, my younger brother was so happy he practically jumped for joy.",
+        "zhHant": "聽到錄取的消息，弟弟高興得幾乎要跳起來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は「お{前|まえ}のせいだ」と",
+        "pieces": ["{言|い}わ", "ん", "ばかりの", "{目|め}つきで"],
+        "suffix": "{私|わたし}をにらんだ。",
+        "en": "He glared at me with a look that said 'This is your fault.'",
+        "zhHant": "他用一副「都是你害的」的眼神瞪著我。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-060",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜ともなく／〜ともなしに",
+    "formation": "V辞書形 + ともなく／ともなしに（後に同じ動詞や似た動詞が続くことが多い）；疑問詞（＋助詞）+ ともなく（どこからともなく・誰からともなく・いつからともなく）",
+    "meaning": {
+      "en": "without really meaning to; idly; from no one knows where, who or when",
+      "zhHant": "不經意地…；漫無目的地…；不知從何處（由誰、從何時）…"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. (1) After a verb, it means doing something idly, without any particular intention: 見るともなくテレビを見ていた ('I was half-watching TV without really meaning to'). The same or a similar verb often follows (聞くともなく聞いていた). (2) After a question word, it means that who, where or when is unclear: どこからともなく音楽が聞こえてきた ('Music drifted in from somewhere'), 誰からともなく ('without anyone in particular starting it').",
+      "zhHant": "這個句型有兩種用法。（1）接在動詞後面，表示漫不經心、沒有特定意圖地做某事：「見るともなくテレビを見ていた」（有一搭沒一搭地看著電視）。後面常接同一個或意思相近的動詞（「聞くともなく聞いていた」）。（2）接在疑問詞後面，表示不清楚是誰、在哪裡、什麼時候：「どこからともなく音楽が聞こえてきた」（不知從哪裡傳來了音樂）、「誰からともなく」（不知由誰先開始）。"
+    },
+    "notes": {
+      "en": "It is literary, common in novels and essays; ともなしに is slightly more old-fashioned. In use (1) the verbs are limited to ones like 見る, 聞く, 眺める, 言う, 考える and 待つ. Note the difference from ずに or ないで ('without doing'): with ともなく the action does happen, just without intention. ことなく (N2) means 'without (ever) doing' and says that something did not happen (休むことなく働いた). Don't confuse it with ともなると (N1, 'when it comes to').",
+      "zhHant": "屬於文學性的說法，常見於小說和散文；「ともなしに」稍微更古典一些。用法（1）的動詞限於「見る」「聞く」「眺める」「言う」「考える」「待つ」等。要注意和「ずに」「ないで」（沒有做…）的差別：用「ともなく」時動作其實有發生，只是沒有刻意。N2 的「ことなく」是『從未…、毫不…』，表示動作沒有發生（「休むことなく働いた」）。不要和 N1 的「ともなると」（一旦到了…的程度）混淆。"
+    },
+    "keys": ["ともなく", "ともなしに"],
+    "examples": [
+      {
+        "ja": "電車の中で、隣の人たちの会話を聞くともなく聞いていた。",
+        "furigana": "{電車|でんしゃ}の{中|なか}で、{隣|となり}の{人|ひと}たちの{会話|かいわ}を{聞|き}くともなく{聞|き}いていた。",
+        "en": "On the train, I found myself half-listening to the conversation of the people next to me.",
+        "zhHant": "在電車上，我不經意地聽著旁邊的人聊天。"
+      },
+      {
+        "ja": "窓の外を見るともなしに眺めていると、雪がちらつき始めた。",
+        "furigana": "{窓|まど}の{外|そと}を{見|み}るともなしに{眺|なが}めていると、{雪|ゆき}がちらつき{始|はじ}めた。",
+        "en": "As I was gazing idly out of the window, a few flakes of snow began to fall.",
+        "zhHant": "正漫無目的地望著窗外時，雪花開始零星飄落。"
+      },
+      {
+        "ja": "夕暮れの路地を歩いていると、どこからともなく焼き魚のいい匂いが漂ってきた。",
+        "furigana": "{夕暮|ゆうぐ}れの{路地|ろじ}を{歩|ある}いていると、どこからともなく{焼|や}き{魚|ざかな}のいい{匂|にお}いが{漂|ただよ}ってきた。",
+        "en": "Walking down a back street at dusk, I caught the delicious smell of grilled fish drifting from somewhere.",
+        "zhHant": "傍晚走在巷弄裡，不知從哪裡飄來烤魚的香味。"
+      },
+      {
+        "ja": "誰からともなく拍手が起こり、やがて会場全体に広がった。",
+        "furigana": "{誰|だれ}からともなく{拍手|はくしゅ}が{起|お}こり、やがて{会場|かいじょう}{全体|ぜんたい}に{広|ひろ}がった。",
+        "en": "Applause started up without anyone in particular leading it, and soon spread throughout the hall.",
+        "zhHant": "不知是誰先開始鼓掌，掌聲很快就傳遍了整個會場。"
+      }
+    ],
+    "similar": ["n2-g-103", "n1-g-040"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "休日の午後、ラジオを聞く（　）聞いていたら、懐かしい曲が流れてきた。",
+        "furigana": "{休日|きゅうじつ}の{午後|ごご}、ラジオを{聞|き}く（　）{聞|き}いていたら、{懐|なつ}かしい{曲|きょく}が{流|なが}れてきた。",
+        "options": ["ことなく", "ともなく", "ともなると", "までもなく"],
+        "answer": 1,
+        "en": "One afternoon on my day off, while I was half-listening to the radio, a song I hadn't heard in years came on.",
+        "zhHant": "假日午後，正有一搭沒一搭地聽著收音機時，傳來了一首令人懷念的歌。"
+      },
+      {
+        "kind": "form",
+        "ja": "（　）ともなく、甘い花の香りが漂ってきた。",
+        "furigana": "（　）ともなく、{甘|あま}い{花|はな}の{香|かお}りが{漂|ただよ}ってきた。",
+        "options": ["どこまで", "どこで", "どこから", "どこへ"],
+        "answer": 2,
+        "en": "The sweet scent of flowers drifted over from somewhere.",
+        "zhHant": "不知從哪裡飄來了甜甜的花香。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{駅|えき}のベンチに{座|すわ}り、{行|い}き{交|か}う{人々|ひとびと}を",
+        "pieces": ["{見|み}る", "とも", "なく", "{眺|なが}めて"],
+        "suffix": "いた。",
+        "en": "Sitting on a bench at the station, I idly watched the people coming and going.",
+        "zhHant": "我坐在車站的長椅上，漫無目的地望著來來往往的人群。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-061",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜ずくめ",
+    "formation": "N + ずくめ（だ）／ずくめの + N",
+    "meaning": {
+      "en": "nothing but …; entirely …; full of …",
+      "zhHant": "全是…；清一色…；淨是…"
+    },
+    "explanation": {
+      "en": "Nずくめ says that something is filled with N from top to bottom, with nothing else mixed in: 黒ずくめの服 ('dressed all in black'), いいことずくめの一年 ('a year of nothing but good things'). It is used for the colour of clothing and for events, rules or circumstances, and links to a following noun with の.",
+      "zhHant": "「Nずくめ」表示某事物從頭到尾都是N，沒有摻雜其他東西：「黒ずくめの服」（一身黑的打扮）、「いいことずくめの一年」（淨是好事的一年）。用於衣服的顏色，以及事情、規定或狀況，後面接名詞時加「の」。"
+    },
+    "notes": {
+      "en": "It is neutral and used in both speech and writing, but it works mainly with set nouns: 黒ずくめ, 白ずくめ, いいことずくめ, 結構ずくめ, ごちそうずくめ, 規則ずくめ, 異例ずくめ. Compare だらけ (N3), 'covered with' something unwanted (ほこりだらけ, 間違いだらけ), and まみれ (N2), 'smeared all over' with a liquid or dirt (泥まみれ). ずくめ is about what something consists of and can be positive, so ✗ ほこりずくめ and ✗ 汗ずくめ are wrong. Chinese 『清一色』 or 『全是』 fits well.",
+      "zhHant": "語氣中性，口語、書面都能用，但主要搭配固定的名詞：「黒ずくめ」「白ずくめ」「いいことずくめ」「結構ずくめ」「ごちそうずくめ」「規則ずくめ」「異例ずくめ」。請和 N3 的「だらけ」比較，它表示沾滿不想要的東西（「ほこりだらけ」「間違いだらけ」）；N2 的「まみれ」則是全身沾滿液體或髒污（「泥まみれ」）。「ずくめ」講的是內容組成，也可以是正面的，所以不說✗「ほこりずくめ」、✗「汗ずくめ」。中文的『清一色』『全是』很貼切。"
+    },
+    "keys": ["ずくめ"],
+    "examples": [
+      {
+        "ja": "防犯カメラには、黒ずくめの服装をした男が映っていた。",
+        "furigana": "{防犯|ぼうはん}カメラには、{黒|くろ}ずくめの{服装|ふくそう}をした{男|おとこ}が{映|うつ}っていた。",
+        "en": "The security camera had caught a man dressed all in black.",
+        "zhHant": "監視器拍到了一名全身黑衣的男子。"
+      },
+      {
+        "ja": "今年は昇進に結婚にと、いいことずくめの一年だった。",
+        "furigana": "{今年|ことし}は{昇進|しょうしん}に{結婚|けっこん}にと、いいことずくめの{一年|いちねん}だった。",
+        "en": "With a promotion and a wedding, this year was nothing but good news.",
+        "zhHant": "今年又升職又結婚，真是好事連連的一年。"
+      },
+      {
+        "ja": "規則ずくめの寮生活に、新入生たちは早くも息苦しさを感じている。",
+        "furigana": "{規則|きそく}ずくめの{寮|りょう}{生活|せいかつ}に、{新入生|しんにゅうせい}たちは{早|はや}くも{息苦|いきぐる}しさを{感|かん}じている。",
+        "en": "The new students are already feeling stifled by dormitory life, which is nothing but rules.",
+        "zhHant": "滿是規矩的宿舍生活，讓新生們很快就感到喘不過氣。"
+      },
+      {
+        "ja": "新しい制度は一見結構ずくめだが、本当に問題はないのだろうか。",
+        "furigana": "{新|あたら}しい{制度|せいど}は{一見|いっけん}{結構|けっこう}ずくめだが、{本当|ほんとう}に{問題|もんだい}はないのだろうか。",
+        "en": "At first glance the new system looks all good, but is there really nothing wrong with it?",
+        "zhHant": "新制度乍看之下全是好處，但真的沒有問題嗎？"
+      }
+    ],
+    "similar": ["n3-g-089", "n2-g-114"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "誕生日の夜、テーブルの上は母の手作りの（　）ずくめだった。",
+        "furigana": "{誕生日|たんじょうび}の{夜|よる}、テーブルの{上|うえ}は{母|はは}の{手作|てづく}りの（　）ずくめだった。",
+        "options": ["ごちそう", "ほこり", "{傷|きず}", "{間違|まちが}い"],
+        "answer": 0,
+        "en": "On the night of my birthday, the table was laden with nothing but my mother's home cooking.",
+        "zhHant": "生日那天晚上，餐桌上擺滿了媽媽親手做的大餐。"
+      },
+      {
+        "kind": "form",
+        "ja": "パーティーに全身白（　）の服装で現れた彼女は、ひときわ目立っていた。",
+        "furigana": "パーティーに{全身|ぜんしん}{白|しろ}（　）の{服装|ふくそう}で{現|あらわ}れた{彼女|かのじょ}は、ひときわ{目立|めだ}っていた。",
+        "options": ["まみれ", "だらけ", "ずくめ", "ぶり"],
+        "answer": 2,
+        "en": "Showing up at the party dressed all in white, she stood out from everyone else.",
+        "zhHant": "她一身白衣出現在派對上，格外引人注目。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今年|ことし}は{就職|しゅうしょく}も{決|き}まり、{恋人|こいびと}もできて、",
+        "pieces": ["いい", "こと", "ずくめの", "{一年|いちねん}"],
+        "suffix": "だった。",
+        "en": "This year I landed a job and found a partner; it was a year of nothing but good things.",
+        "zhHant": "今年工作有了著落，也有了另一半，真是好事連連的一年。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-062",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜なりに／〜なりの",
+    "formation": "N／普通形（N・な形容詞は「だ」なし）+ なりに／なりの + N；それなりに",
+    "meaning": {
+      "en": "in one's own way; as far as one's limits allow",
+      "zhHant": "以…自己的方式；在…的能力範圍內；…有…的（道理、想法）"
+    },
+    "explanation": {
+      "en": "AなりにB means doing or having B in a way that fits A, while accepting that A has its limits: 子どもは子どもなりに考えている ('Children think about things in their own way'). なりの comes before a noun: 安い店には安いなりの理由がある ('A cheap shop has its own reasons for being cheap'). それなりに means 'reasonably, to a fair degree', and 私なりに means 'in my own (modest) way'.",
+      "zhHant": "「AなりにB」表示以符合A身分、能力的方式做B，同時承認A有其限度：「子どもは子どもなりに考えている」（小孩也有小孩自己的想法）。後面接名詞時用「なりの」：「安い店には安いなりの理由がある」（便宜的店自有便宜的道理）。「それなりに」意思是『相當程度地、還算…』，「私なりに」則是『以我自己（有限）的方式』。"
+    },
+    "notes": {
+      "en": "It is neutral and common in both speech and writing. Because it implies limits, it is often used humbly about yourself (私なりに努力しました) and would be rude about a superior (✗ 部長なりにがんばっていますね). Compare として (N3), which simply states a role (親として), and らしい, 'typical of'. Don't confuse it with なり (lesson 1, 'as soon as'), なり〜なり (lesson 10, 'either … or') or なりとも (lesson 14, 'even a little').",
+      "zhHant": "語氣中性，口語、書面都很常用。因為隱含『有限度』的意思，常用來謙虛地說自己（「私なりに努力しました」），用在上司身上就很失禮（✗「部長なりにがんばっていますね」）。請和 N3 的「として」比較，它只是單純說明身分（「親として」）；「らしい」則是『像…的樣子』。不要和第1課的「なり」（一…就…）、第10課的「なり〜なり」（或…或…）、第14課的「なりとも」（哪怕一點也好）混淆。"
+    },
+    "keys": ["(?<![とか])なり[にの]"],
+    "examples": [
+      {
+        "ja": "子どもは子どもなりに、親に心配をかけまいと気を遣っているのだ。",
+        "furigana": "{子|こ}どもは{子|こ}どもなりに、{親|おや}に{心配|しんぱい}をかけまいと{気|き}を{遣|つか}っているのだ。",
+        "en": "Children, in their own way, are careful not to worry their parents.",
+        "zhHant": "孩子也以孩子自己的方式，努力不讓父母擔心。"
+      },
+      {
+        "ja": "十分とは言えないかもしれませんが、私なりに精一杯努力したつもりです。",
+        "furigana": "{十分|じゅうぶん}とは{言|い}えないかもしれませんが、{私|わたし}なりに{精一杯|せいいっぱい}{努力|どりょく}したつもりです。",
+        "en": "It may not be enough, but I believe I did my very best in my own way.",
+        "zhHant": "也許還稱不上完美，但我自認已經盡了自己最大的努力。"
+      },
+      {
+        "ja": "安い店には安いなりの理由があるものだ。",
+        "furigana": "{安|やす}い{店|みせ}には{安|やす}いなりの{理由|りゆう}があるものだ。",
+        "en": "A cheap shop is cheap for a reason.",
+        "zhHant": "便宜的店自有便宜的道理。"
+      },
+      {
+        "ja": "経験が浅くても、浅いなりにできることがあるのではないだろうか。",
+        "furigana": "{経験|けいけん}が{浅|あさ}くても、{浅|あさ}いなりにできることがあるのではないだろうか。",
+        "en": "Even with little experience, isn't there something you can do in your own way?",
+        "zhHant": "就算經驗尚淺，應該也有經驗淺的人能做的事吧？"
+      }
+    ],
+    "similar": ["n3-g-046", "n1-g-003", "n1-g-110"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "専門家ではありませんが、私（　）この問題について調べてみました。",
+        "furigana": "{専門家|せんもんか}ではありませんが、{私|わたし}（　）この{問題|もんだい}について{調|しら}べてみました。",
+        "options": ["ならでは", "なりに", "ながらに", "なくして"],
+        "answer": 1,
+        "en": "I'm not an expert, but I've looked into this issue in my own way.",
+        "zhHant": "我雖然不是專家，但也以自己的方式研究了這個問題。"
+      },
+      {
+        "kind": "form",
+        "ja": "年をとったら、年をとった（　）の楽しみ方があるものだ。",
+        "furigana": "{年|とし}をとったら、{年|とし}をとった（　）の{楽|たの}しみ{方|かた}があるものだ。",
+        "options": ["まま", "きり", "ほど", "なり"],
+        "answer": 3,
+        "en": "When you get older, there are ways of enjoying life that suit your age.",
+        "zhHant": "上了年紀，自有上了年紀的享受方式。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{彼|かれ}",
+        "pieces": ["なりに", "{一生懸命|いっしょうけんめい}", "やって", "いる"],
+        "suffix": "のだから、あまり{責|せ}めないであげて。",
+        "en": "He's doing his best in his own way, so don't be too hard on him.",
+        "zhHant": "他已經用他自己的方式拚命努力了，別太責怪他。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-063",
+    "level": "N1",
+    "lesson": 8,
+    "pattern": "〜をして〜させる",
+    "formation": "N（人）+ をして + V使役形（〜させる／〜せる；文語：〜しめる）",
+    "meaning": {
+      "en": "to make (someone) do …; to move or lead (someone) to … (written)",
+      "zhHant": "使（某人）…；令（某人）…"
+    },
+    "explanation": {
+      "en": "In AはBをしてCさせる, the person made to act (B) is marked with をして instead of the usual に or を: 彼女の演技は観客をして涙を流させた ('Her performance moved the audience to tears'). The causer A is usually not a person giving orders but a thing, event or quality whose power produces a strong reaction. It often appears with the classical causative しめる: 彼をして天才と言わしめた ('it made even him call it genius').",
+      "zhHant": "在「AはBをしてCさせる」中，被使喚去做某事的人B用「をして」標示，而不是一般的「に」或「を」：「彼女の演技は観客をして涙を流させた」（她的演技令觀眾落淚）。使役者A通常不是下命令的人，而是某件事物、事件或特質，以其力量引發強烈的反應。常和文言的使役「しめる」一起出現：「彼をして天才と言わしめた」（就連他都不得不稱之為天才）。"
+    },
+    "notes": {
+      "en": "It is strictly written and literary (essays, reviews, history writing); in ordinary Japanese you would just say 観客を泣かせた or 彼に言わせた. The verb is typically one of feeling, speech or decision: 驚かせる, 感動させる, 思わせる, 決意させる, 言わしめる. B is often an authority or someone hard to impress (専門家をして, 名人をして), which emphasises how remarkable A is. Chinese speakers will find it close to classical 『使…』 or 『令…』.",
+      "zhHant": "完全屬於書面、文學性的用法（評論、論說文、歷史敘述）；一般日語直接說「観客を泣かせた」或「彼に言わせた」即可。動詞多半與情感、言語或決定有關：「驚かせる」「感動させる」「思わせる」「決意させる」「言わしめる」。B常是權威人士或不容易被打動的人（「専門家をして」「名人をして」），藉此強調A有多麼了不起。中文文言的『使…』『令…』和它很接近。"
+    },
+    "keys": ["をして(?=[^。、]*(せ|しめ))"],
+    "examples": [
+      {
+        "ja": "彼女の圧倒的な演技は、辛口の批評家をして「十年に一人の逸材」と言わしめた。",
+        "furigana": "{彼女|かのじょ}の{圧倒的|あっとうてき}な{演技|えんぎ}は、{辛口|からくち}の{批評家|ひひょうか}をして「{十年|じゅうねん}に{一人|ひとり}の{逸材|いつざい}」と{言|い}わしめた。",
+        "en": "Her overwhelming performance led even a harsh critic to call her 'a talent who comes along once in a decade.'",
+        "zhHant": "她壓倒性的演技，讓一向毒舌的評論家都稱她為「十年難得一見的人才」。"
+      },
+      {
+        "ja": "被災者の切実な訴えは、多くの若者をしてボランティア活動へと向かわせた。",
+        "furigana": "{被災者|ひさいしゃ}の{切実|せつじつ}な{訴|うった}えは、{多|おお}くの{若者|わかもの}をしてボランティア{活動|かつどう}へと{向|む}かわせた。",
+        "en": "The heartfelt appeals of the disaster victims drove many young people to take up volunteer work.",
+        "zhHant": "災民懇切的呼籲，促使許多年輕人投身志工活動。"
+      },
+      {
+        "ja": "何が彼をしてそのような犯行に走らせたのか、今も謎のままである。",
+        "furigana": "{何|なに}が{彼|かれ}をしてそのような{犯行|はんこう}に{走|はし}らせたのか、{今|いま}も{謎|なぞ}のままである。",
+        "en": "What drove him to commit such a crime remains a mystery to this day.",
+        "zhHant": "究竟是什麼驅使他犯下那樣的罪行，至今仍是個謎。"
+      },
+      {
+        "ja": "長引く不況は、多くの経営者をして事業の縮小を決断させた。",
+        "furigana": "{長引|ながび}く{不況|ふきょう}は、{多|おお}くの{経営者|けいえいしゃ}をして{事業|じぎょう}の{縮小|しゅくしょう}を{決断|けつだん}させた。",
+        "en": "The prolonged recession forced many business owners to decide to scale back their operations.",
+        "zhHant": "長期的不景氣，使許多經營者不得不決定縮小事業規模。"
+      }
+    ],
+    "similar": ["n4-g-053", "n1-g-090", "n1-g-088"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "その絵の美しさは、見る者（　）言葉を失わせるほどだった。",
+        "furigana": "その{絵|え}の{美|うつく}しさは、{見|み}る{者|もの}（　）{言葉|ことば}を{失|うしな}わせるほどだった。",
+        "options": ["をして", "にして", "として", "をもって"],
+        "answer": 0,
+        "en": "The beauty of that painting was enough to leave anyone who saw it speechless.",
+        "zhHant": "那幅畫美得令觀者說不出話來。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼の熱意は、最後まで反対していた両親をしてついに留学を（　）。",
+        "furigana": "{彼|かれ}の{熱意|ねつい}は、{最後|さいご}まで{反対|はんたい}していた{両親|りょうしん}をしてついに{留学|りゅうがく}を（　）。",
+        "options": ["{認|みと}めた", "{認|みと}められた", "{認|みと}めている", "{認|みと}めさせた"],
+        "answer": 3,
+        "en": "His enthusiasm finally made his parents, who had opposed it to the end, agree to let him study abroad.",
+        "zhHant": "他的熱忱終於讓堅決反對到底的父母同意他出國留學。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}の{発見|はっけん}は、{多|おお}くの{科学者|かがくしゃ}",
+        "pieces": ["をして", "{世紀|せいき}の", "{大発見|だいはっけん}と", "{言|い}わしめた"],
+        "suffix": "のである。",
+        "en": "His discovery led many scientists to call it the discovery of the century.",
+        "zhHant": "他的發現，讓許多科學家都稱之為世紀大發現。"
+      }
+    ]
+  }
+]

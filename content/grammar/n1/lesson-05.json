@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-033",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜とあれば",
+    "formation": "N／普通形（N・な形容詞は「だ」なし）+ とあれば（文語：とあらば）",
+    "meaning": {
+      "en": "if it's (for) …; if it is the case that …",
+      "zhHant": "如果是（為了）…的話；只要是…"
+    },
+    "explanation": {
+      "en": "AとあればB means 'if the situation is A, then B', where A is a special reason or circumstance that makes the speaker ready to do something they normally wouldn't: 子どものためとあれば、どんな苦労もいとわない ('If it's for my children, I'll put up with any hardship'). It often follows ため, 頼み, 命令, 必要 or ご要望. The literary form とあらば is also used.",
+      "zhHant": "「AとあればB」表示『如果是A這種情況，就B』——A是特殊的理由或情況，使說話者願意做平常不會做的事：「子どものためとあれば、どんな苦労もいとわない」（只要是為了孩子，再辛苦也在所不惜）。常接在「ため」「頼み」「命令」「必要」「ご要望」等後面。也有文言形式「とあらば」。"
+    },
+    "notes": {
+      "en": "Somewhat formal: used in writing and in careful speech, especially in business (お客様のご要望とあれば). N2 となると／となれば simply states what follows once a situation arises, while とあれば stresses that A is reason enough to go to unusual lengths — B is typically willingness, effort or 'then there's no choice'. Don't confuse it with とあって (next lesson), which gives a real, actual cause: 連休とあって混んでいる. Chinese 『只要是為了…』 is often the best translation.",
+      "zhHant": "語氣略為正式，用於書面和慎重的口語，尤其是商務場合（「お客様のご要望とあれば」）。N2的「となると」「となれば」只是陳述某情況出現時隨之而來的結果，「とあれば」則強調A是足以讓人破例的理由——B多半是願意、努力或『那就只好如此』。不要和下一課的「とあって」混淆，後者表示實際存在的原因：「連休とあって混んでいる」。中文常譯為『只要是為了…』。"
+    },
+    "keys": ["とあれば", "とあらば"],
+    "examples": [
+      {
+        "ja": "子どもの将来のためとあれば、親はどんな苦労もいとわないものだ。",
+        "furigana": "{子|こ}どもの{将来|しょうらい}のためとあれば、{親|おや}はどんな{苦労|くろう}もいとわないものだ。",
+        "en": "Parents will put up with any hardship if it's for their children's future.",
+        "zhHant": "只要是為了孩子的將來，父母再辛苦也在所不惜。"
+      },
+      {
+        "ja": "お客様のご要望とあれば、営業時間外でも対応いたします。",
+        "furigana": "お{客様|きゃくさま}のご{要望|ようぼう}とあれば、{営業|えいぎょう}{時間外|じかんがい}でも{対応|たいおう}いたします。",
+        "en": "If a customer requests it, we will help them even outside business hours.",
+        "zhHant": "只要是顧客的要求，即使在營業時間外我們也會處理。"
+      },
+      {
+        "ja": "社長直々の頼みとあれば、断るわけにはいかないな。",
+        "furigana": "{社長|しゃちょう}{直々|じきじき}の{頼|たの}みとあれば、{断|ことわ}るわけにはいかないな。",
+        "en": "If the request comes from the president himself, I can hardly say no.",
+        "zhHant": "既然是社長親自拜託，總不能拒絕吧。"
+      },
+      {
+        "ja": "必要とあれば、私が直接先方に出向いて事情を説明します。",
+        "furigana": "{必要|ひつよう}とあれば、{私|わたし}が{直接|ちょくせつ}{先方|せんぽう}に{出向|でむ}いて{事情|じじょう}を{説明|せつめい}します。",
+        "en": "If necessary, I will go to the other party in person and explain the situation.",
+        "zhHant": "如有必要，我會親自前往對方那裡說明情況。"
+      }
+    ],
+    "similar": ["n2-g-039", "n1-g-040", "n1-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "家族の命がかかっている（　）、どんなに危険な場所へでも行くつもりだ。",
+        "furigana": "{家族|かぞく}の{命|いのち}がかかっている（　）、どんなに{危険|きけん}な{場所|ばしょ}へでも{行|い}くつもりだ。",
+        "options": ["とはいえ", "どころか", "とあれば", "ばかりに"],
+        "answer": 2,
+        "en": "If my family's lives are at stake, I'm prepared to go anywhere, however dangerous.",
+        "zhHant": "如果攸關家人的性命，再危險的地方我都願意去。"
+      },
+      {
+        "kind": "form",
+        "ja": "大好きな歌手のコンサート（　）、多少高くてもチケットを手に入れたい。",
+        "furigana": "{大好|だいす}きな{歌手|かしゅ}のコンサート（　）、{多少|たしょう}{高|たか}くてもチケットを{手|て}に{入|い}れたい。",
+        "options": ["とあれば", "にしては", "からして", "なりに"],
+        "answer": 0,
+        "en": "If it's a concert by my favourite singer, I want to get a ticket even if it's a bit expensive.",
+        "zhHant": "只要是我最喜歡的歌手的演唱會，就算貴一點也想弄到票。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{恩師|おんし}の{頼|たの}み",
+        "pieces": ["と", "あれば", "{断|ことわ}る", "わけには"],
+        "suffix": "いかない。",
+        "en": "If it's a request from my old teacher, I can't very well refuse.",
+        "zhHant": "既然是恩師的請託，我總不能拒絕。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-034",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜ようでは",
+    "formation": "V普通形／Vない形／Vている + ようでは（口語：ようじゃ）+ 否定的な結果",
+    "meaning": {
+      "en": "if (someone is the kind who) …, then (it's no good)",
+      "zhHant": "如果（連）…的話，（那就不行／沒希望）"
+    },
+    "explanation": {
+      "en": "AようではB criticizes a present state or habit A and warns that, as long as it continues, a bad result B will follow: この程度で音を上げるようでは、プロにはなれない ('If you whine at this, you'll never turn professional'). B is always negative: だめだ, 困る, a negative verb, 先が思いやられる and so on.",
+      "zhHant": "「AようではB」批評目前的狀態或習慣A，並警告只要它持續下去，就會出現不好的結果B：「この程度で音を上げるようでは、プロにはなれない」（這點程度就叫苦的話，是當不了職業選手的）。B一定是負面的：「だめだ」「困る」、否定形動詞、「先が思いやられる」等。"
+    },
+    "notes": {
+      "en": "Used in both speech and writing, typically by someone in a position to judge — teachers, bosses, editorial writers; in speech it often becomes ようじゃ. Plain ては／では just states a condition, while よう adds 'judging by how things look now', so it sounds like a scolding. ようなら／ようだったら is a neutral 'if it turns out that' and can lead to advice (熱が下がらないようなら病院へ). Note that B can never be a good result: ✗ 毎日練習するようでは上手になる.",
+      "zhHant": "口語和書面都用，通常出自有立場評斷的人——老師、上司、社論作者；口語中常說成「ようじゃ」。單純的「ては」「では」只表示條件，「よう」則加上『從目前的樣子看來』的意思，所以聽起來像在訓誡。「ようなら」「ようだったら」是中性的『如果…的話』，後面可以接建議（「熱が下がらないようなら病院へ」）。要注意B絕不能是好的結果：✗「毎日練習するようでは上手になる」。"
+    },
+    "keys": ["ようでは(?!ないか)", "ようじゃ(?!ないか)"],
+    "examples": [
+      {
+        "ja": "この程度の練習で音を上げるようでは、プロになるなど夢のまた夢だ。",
+        "furigana": "この{程度|ていど}の{練習|れんしゅう}で{音|ね}を{上|あ}げるようでは、プロになるなど{夢|ゆめ}のまた{夢|ゆめ}だ。",
+        "en": "If you're going to give up at this level of training, becoming a professional is nothing but a pipe dream.",
+        "zhHant": "這點程度的練習就叫苦連天的話，想當職業選手根本是痴人說夢。"
+      },
+      {
+        "ja": "挨拶もろくにできないようでは、社会人として信用されない。",
+        "furigana": "{挨拶|あいさつ}もろくにできないようでは、{社会人|しゃかいじん}として{信用|しんよう}されない。",
+        "en": "If you can't even greet people properly, no one will trust you as a working adult.",
+        "zhHant": "連招呼都打不好的話，身為社會人士是得不到信任的。"
+      },
+      {
+        "ja": "締め切りの前日になって慌てているようじゃ、いい論文は書けないよ。",
+        "furigana": "{締|し}め{切|き}りの{前日|ぜんじつ}になって{慌|あわ}てているようじゃ、いい{論文|ろんぶん}は{書|か}けないよ。",
+        "en": "If you're still panicking the day before the deadline, you won't write a good paper.",
+        "zhHant": "如果到了截止前一天才手忙腳亂，是寫不出好論文的。"
+      },
+      {
+        "ja": "政府が国民の不安に耳を傾けないようでは、改革への支持は広がるまい。",
+        "furigana": "{政府|せいふ}が{国民|こくみん}の{不安|ふあん}に{耳|みみ}を{傾|かたむ}けないようでは、{改革|かいかく}への{支持|しじ}は{広|ひろ}がるまい。",
+        "en": "As long as the government refuses to listen to people's concerns, support for reform is unlikely to grow.",
+        "zhHant": "政府若不傾聽國民的不安，改革恐怕難以獲得更廣泛的支持。"
+      }
+    ],
+    "similar": ["n2-g-034", "n2-g-037", "n1-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "こんな基本的なミスを繰り返す（　）、大事な仕事は任せられない。",
+        "furigana": "こんな{基本的|きほんてき}なミスを{繰|く}り{返|かえ}す（　）、{大事|だいじ}な{仕事|しごと}は{任|まか}せられない。",
+        "options": ["ように", "ようと", "ようにも", "ようでは"],
+        "answer": 3,
+        "en": "If you keep repeating such basic mistakes, I can't trust you with important work.",
+        "zhHant": "一再犯這種基本錯誤的話，重要的工作就不能交給你。"
+      },
+      {
+        "kind": "form",
+        "ja": "人の話を最後まで聞けないようでは、（　）。",
+        "furigana": "{人|ひと}の{話|はなし}を{最後|さいご}まで{聞|き}けないようでは、（　）。",
+        "options": ["{信頼|しんらい}される", "{信頼|しんらい}は{得|え}られない", "{信頼|しんらい}が{深|ふか}まる", "{信頼|しんらい}されるに{違|ちが}いない"],
+        "answer": 1,
+        "en": "If you can't listen to people until they've finished, you won't earn their trust.",
+        "zhHant": "連聽別人把話說完都做不到的話，是無法獲得信賴的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{少|すこ}し{寒|さむ}いぐらいで",
+        "pieces": ["{弱音|よわね}を", "{吐|は}く", "ようでは", "{冬山|ふゆやま}に"],
+        "suffix": "は{登|のぼ}れない。",
+        "en": "If you complain just because it's a bit cold, you'll never manage to climb mountains in winter.",
+        "zhHant": "才有點冷就叫苦的話，是爬不了冬天的山的。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-035",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜ないとも限らない",
+    "formation": "Vない形 + ないとも限らない（N + でないとも限らない）",
+    "meaning": {
+      "en": "it's not impossible that …; … just might happen",
+      "zhHant": "也不見得不會…；難保不會…；說不定會…"
+    },
+    "explanation": {
+      "en": "Literally 'it is not certain that A will not happen', so it means A might happen, even if it's unlikely: 事故が起きないとも限らない ('An accident could happen'). It usually comes with advice to take precautions: 念のため, 備えておく, 気をつける.",
+      "zhHant": "字面意思是『不能保證A不會發生』，也就是A雖然不太可能，但還是有可能發生：「事故が起きないとも限らない」（難保不會發生事故）。前後通常伴隨要人預防的建議：「念のため」「備えておく」「気をつける」等。"
+    },
+    "notes": {
+      "en": "Used in speech and writing; slightly formal. Because of the double negative, the possibility it suggests is small — weaker than かもしれない — and the tone is cautionary. Keep it apart from とは限らない ('not necessarily'), which denies a general rule (高いものがいいとは限らない). N2 かねない and おそれがある also warn of bad outcomes, but かねない points at a cause and おそれがある sounds official; ないとも限らない just refuses to rule something out. English speakers can think 'you never know, it might …'.",
+      "zhHant": "口語和書面都用，略為正式。因為是雙重否定，所暗示的可能性很小——比「かもしれない」更弱——語氣在於提醒小心。要和「とは限らない」（不一定）區分，後者是否定一般常理（「高いものがいいとは限らない」）。N2的「かねない」「おそれがある」也提醒壞結果，但「かねない」帶有指出原因的語氣，「おそれがある」聽起來像官方說法；「ないとも限らない」只是表示不能排除可能性。中文可以想成『難保不會…』。"
+    },
+    "keys": ["ないとも限らな(い|かった)", "ないとも限りません"],
+    "examples": [
+      {
+        "ja": "いつ何が起こらないとも限らないので、非常用の水と食料は常に備えておくべきだ。",
+        "furigana": "いつ{何|なに}が{起|お}こらないとも{限|かぎ}らないので、{非常用|ひじょうよう}の{水|みず}と{食料|しょくりょう}は{常|つね}に{備|そな}えておくべきだ。",
+        "en": "You never know what might happen or when, so you should always keep emergency water and food on hand.",
+        "zhHant": "難保什麼時候會發生什麼事，所以平常就應該備好緊急用水和糧食。"
+      },
+      {
+        "ja": "どこで誰に聞かれていないとも限らない。人の噂話は控えたほうがいい。",
+        "furigana": "どこで{誰|だれ}に{聞|き}かれていないとも{限|かぎ}らない。{人|ひと}の{噂話|うわさばなし}は{控|ひか}えたほうがいい。",
+        "en": "You never know who might be listening, or where. It's best to avoid gossiping about people.",
+        "zhHant": "難保不會在哪裡被誰聽到，還是少說別人的閒話比較好。"
+      },
+      {
+        "ja": "傘、持っていったほうがいいよ。午後から降らないとも限らないし。",
+        "furigana": "{傘|かさ}、{持|も}っていったほうがいいよ。{午後|ごご}から{降|ふ}らないとも{限|かぎ}らないし。",
+        "en": "You'd better take an umbrella. It might start raining in the afternoon, you never know.",
+        "zhHant": "還是帶把傘比較好喔，說不定下午會下雨。"
+      },
+      {
+        "ja": "パスワードを使い回していると、ほかのサービスまで不正に利用されないとも限りません。",
+        "furigana": "パスワードを{使|つか}い{回|まわ}していると、ほかのサービスまで{不正|ふせい}に{利用|りよう}されないとも{限|かぎ}りません。",
+        "en": "If you reuse passwords, your other accounts could end up being misused as well.",
+        "zhHant": "如果重複使用同一組密碼，難保其他服務的帳號不會也遭到盜用。"
+      }
+    ],
+    "similar": ["n2-g-086", "n2-g-087", "n3-g-034"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼がまた同じ失敗をし（　）限らないから、もう一度確認しておこう。",
+        "furigana": "{彼|かれ}がまた{同|おな}じ{失敗|しっぱい}をし（　）{限|かぎ}らないから、もう{一度|いちど}{確認|かくにん}しておこう。",
+        "options": ["たとも", "ないとも", "ようとも", "ずとも"],
+        "answer": 1,
+        "en": "He might make the same mistake again, so let's check once more.",
+        "zhHant": "難保他不會再犯同樣的錯，我們再確認一次吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "念のため予備の電池も持っていこう。途中で切れ（　）。",
+        "furigana": "{念|ねん}のため{予備|よび}の{電池|でんち}も{持|も}っていこう。{途中|とちゅう}で{切|き}れ（　）。",
+        "options": ["ないに{限|かぎ}る", "ないことにする", "ないではいられない", "ないとも{限|かぎ}らない"],
+        "answer": 3,
+        "en": "Let's take spare batteries just in case. They might run out on the way.",
+        "zhHant": "保險起見，也帶上備用電池吧。說不定途中會沒電。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{知|し}らない{人|ひと}が",
+        "pieces": ["{訪|たず}ねて", "こない", "とも", "{限|かぎ}らない"],
+        "suffix": "から、{玄関|げんかん}の{鍵|かぎ}はかけておきなさい。",
+        "en": "A stranger might come calling, so keep the front door locked.",
+        "zhHant": "難保不會有陌生人上門，所以玄關要上鎖。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-036",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜たら〜で／〜ば〜で",
+    "formation": "Vたら + Vた + で／Vば + Vた・V辞書形 + で（同じ語を繰り返す）；い形容詞：〜ければ〜いで；な形容詞：〜なら〜で",
+    "meaning": {
+      "en": "if (it happens), then (that brings its own …); if so, so be it",
+      "zhHant": "…了也有…的（問題）；真…的話，也就…"
+    },
+    "explanation": {
+      "en": "Repeat the same word: AたらAたで or AばAで. It says that even if A happens — often the very thing one wished for — it brings different problems of its own: お金はなければ困るが、あればあったで悩みが増える ('Without money you're in trouble, but with it come new worries'). It can also show acceptance: 'if it happens, fine, we'll deal with it' (降ったら降ったで、家で映画を見よう). With ば, the second verb is often in the た-form (あればあったで).",
+      "zhHant": "重複同一個詞：「AたらAたで」或「AばAで」。表示即使A發生了（往往正是自己所希望的事），也會帶來另一種問題：「お金はなければ困るが、あればあったで悩みが増える」（沒錢固然困擾，有了錢也會有新的煩惱）。也可以表示坦然接受：『真發生了也無所謂，到時再說』（「降ったら降ったで、家で映画を見よう」）。用「ば」時，第二個動詞也常用「た」形（「あればあったで」）。"
+    },
+    "notes": {
+      "en": "Mainly spoken, and common in essays. The same word must be repeated (✗ 降ったら止んだで). There are two uses: a new, different problem appears once A is solved (子どもが大きくなったらなったで、別の心配が出てくる), or a shrug of acceptance (失敗したらしたで、また考えればいい). It differs from N2 たところで ('even if, it's pointless'), which denies that A will help at all; たら〜で admits A changes things but says the trouble doesn't end there.",
+      "zhHant": "主要用於口語，隨筆中也常見。前後必須重複同一個詞（✗「降ったら止んだで」）。有兩種用法：A解決後又出現另一種問題（「子どもが大きくなったらなったで、別の心配が出てくる」），或是聳聳肩坦然接受（「失敗したらしたで、また考えればいい」）。和N2的「たところで」（即使…也沒用）不同，後者否定A有任何幫助；「たら〜で」承認A會改變情況，只是說麻煩並不會就此結束。"
+    },
+    "keys": ["([一-龯ぁ-ゖ])[ぁ-ゖ]*(ば|たら|だら|なら)\\1[ぁ-ゖ]*で"],
+    "examples": [
+      {
+        "ja": "お金はなければ困るが、あればあったで、使い道に悩んだり人間関係がこじれたりするものだ。",
+        "furigana": "お{金|かね}はなければ{困|こま}るが、あればあったで、{使|つか}い{道|みち}に{悩|なや}んだり{人間|にんげん}{関係|かんけい}がこじれたりするものだ。",
+        "en": "You're in trouble without money, but with it come new worries — how to spend it, strained relationships and so on.",
+        "zhHant": "沒錢固然傷腦筋，但有了錢也有有錢的煩惱，例如不知道該怎麼用，或是人際關係出現裂痕。"
+      },
+      {
+        "ja": "子どもが小さいうちは手がかかって大変だが、大きくなったらなったで、また別の心配が出てくる。",
+        "furigana": "{子|こ}どもが{小|ちい}さいうちは{手|て}がかかって{大変|たいへん}だが、{大|おお}きくなったらなったで、また{別|べつ}の{心配|しんぱい}が{出|で}てくる。",
+        "en": "When children are small they take a lot of looking after, but once they grow up, a different set of worries appears.",
+        "zhHant": "孩子小的時候很費心力，但長大了也有長大的煩惱。"
+      },
+      {
+        "ja": "「明日、雨だったらどうする？」「降ったら降ったで、家でゆっくり映画でも見ようよ。」",
+        "furigana": "「{明日|あした}、{雨|あめ}だったらどうする？」「{降|ふ}ったら{降|ふ}ったで、{家|いえ}でゆっくり{映画|えいが}でも{見|み}ようよ。」",
+        "en": "\"What shall we do if it rains tomorrow?\" \"If it rains, it rains — let's just relax at home and watch a film or something.\"",
+        "zhHant": "「明天如果下雨怎麼辦？」「下雨就下雨嘛，在家悠閒地看部電影吧。」"
+      },
+      {
+        "ja": "家は広ければ広いで、掃除に手間がかかるうえ、冷暖房費もかさむ。",
+        "furigana": "{家|いえ}は{広|ひろ}ければ{広|ひろ}いで、{掃除|そうじ}に{手間|てま}がかかるうえ、{冷暖房費|れいだんぼうひ}もかさむ。",
+        "en": "A big house has its own drawbacks: it takes more effort to clean, and heating and cooling costs pile up.",
+        "zhHant": "房子大也有大的麻煩，不僅打掃費工夫，冷暖氣費用也會增加。"
+      }
+    ],
+    "similar": ["n2-g-044", "n3-g-020", "n3-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "仕事が忙しいと休みが欲しくなるが、暇なら（　）で退屈してしまう。",
+        "furigana": "{仕事|しごと}が{忙|いそが}しいと{休|やす}みが{欲|ほ}しくなるが、{暇|ひま}なら（　）で{退屈|たいくつ}してしまう。",
+        "options": ["{暇|ひま}", "{暇|ひま}さ", "{暇|ひま}だ", "{暇|ひま}に"],
+        "answer": 0,
+        "en": "When work is busy I long for time off, but when I'm free, I just get bored.",
+        "zhHant": "工作忙的時候就想休假，可是一閒下來又覺得無聊。"
+      },
+      {
+        "kind": "form",
+        "ja": "車は便利だけど、（　）持ったで、駐車場代や保険料がかかる。",
+        "furigana": "{車|くるま}は{便利|べんり}だけど、（　）{持|も}ったで、{駐車場|ちゅうしゃじょう}{代|だい}や{保険料|ほけんりょう}がかかる。",
+        "options": ["{持|も}っても", "{持|も}つと", "{持|も}ったら", "{持|も}って"],
+        "answer": 2,
+        "en": "Cars are convenient, but once you own one, there's parking and insurance to pay for.",
+        "zhHant": "車子雖然方便，但真的買了，也要付停車費和保險費。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{有名|ゆうめい}に",
+        "pieces": ["なったら", "なった", "で", "{周囲|しゅうい}の{目|め}が"],
+        "suffix": "{気|き}になるものだ。",
+        "en": "Once you become famous, you start worrying about how others see you.",
+        "zhHant": "出名了也有出名的煩惱，會開始在意旁人的眼光。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-037",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜でもしたら",
+    "formation": "Vます形 + でもしたら（する動詞：N + でもしたら）",
+    "meaning": {
+      "en": "if (something bad) were to happen …",
+      "zhHant": "萬一…的話（可就糟了）"
+    },
+    "explanation": {
+      "en": "Put でもしたら after the ます-stem of a verb (or after the noun part of a する verb) to raise an unwanted possibility and warn of its bad consequence: パスポートをなくしでもしたら、帰国できなくなる ('If you were to lose your passport, you couldn't get home'). The second half is a bad result or a worried question: 大変だ, どうするの, 取り返しがつかない.",
+      "zhHant": "在動詞「ます」形（或「する」動詞的名詞部分）後面加「でもしたら」，提出不希望發生的可能性，並警告其不良後果：「パスポートをなくしでもしたら、帰国できなくなる」（萬一弄丟護照，就回不了國了）。後半句是不好的結果或擔心的疑問：「大変だ」「どうするの」「取り返しがつかない」等。"
+    },
+    "notes": {
+      "en": "Mainly spoken, and also common in essays; it sounds caring or anxious, as when parents warn children. でも softens it to 'something like that', so the speaker doesn't think it very likely. Learners often miss the structure: the ます-stem works like a noun here (落としでもしたら, not ✗ 落としてもしたら). N2 (よ)うものなら also leads to a bad result, but it is more dramatic ('if you dare to …') and usually about a deliberate act.",
+      "zhHant": "主要用於口語，隨筆中也常見；聽起來帶有關心或擔憂，例如父母提醒孩子時。「でも」把語氣緩和成『之類的事』，表示說話者並不認為很可能發生。學習者常搞不清結構：這裡的「ます」形當名詞用（「落としでもしたら」，不是✗「落としてもしたら」）。N2的「（よ）うものなら」也引出壞結果，但語氣更誇張（『要是敢…』），而且多半指有意的行為。"
+    },
+    "keys": ["でもしたら", "でもされたら"],
+    "examples": [
+      {
+        "ja": "万一、旅先でパスポートをなくしでもしたら、帰国の手続きに何日もかかってしまう。",
+        "furigana": "{万一|まんいち}、{旅先|たびさき}でパスポートをなくしでもしたら、{帰国|きこく}の{手続|てつづ}きに{何日|なんにち}もかかってしまう。",
+        "en": "If you were ever to lose your passport while travelling, sorting out the paperwork to get home would take days.",
+        "zhHant": "萬一在旅途中弄丟護照，辦理回國手續就得花上好幾天。"
+      },
+      {
+        "ja": "そんな高い所に登って、落ちでもしたらどうするの？",
+        "furigana": "そんな{高|たか}い{所|ところ}に{登|のぼ}って、{落|お}ちでもしたらどうするの？",
+        "en": "Climbing up somewhere that high — what if you fell?",
+        "zhHant": "爬到那麼高的地方，萬一摔下來怎麼辦？"
+      },
+      {
+        "ja": "この書類は原本なので、汚しでもしたら取り返しがつかない。",
+        "furigana": "この{書類|しょるい}は{原本|げんぽん}なので、{汚|よご}しでもしたら{取|と}り{返|かえ}しがつかない。",
+        "en": "This document is the original, so if it got dirty, there'd be no undoing it.",
+        "zhHant": "這份文件是正本，萬一弄髒了就無法挽回。"
+      },
+      {
+        "ja": "大会直前に怪我でもしたら、これまでの努力が水の泡だ。",
+        "furigana": "{大会|たいかい}{直前|ちょくぜん}に{怪我|けが}でもしたら、これまでの{努力|どりょく}が{水|みず}の{泡|あわ}だ。",
+        "en": "If you got injured right before the tournament, all your hard work would go down the drain.",
+        "zhHant": "萬一在比賽前夕受傷，之前的努力就全都白費了。"
+      }
+    ],
+    "similar": ["n2-g-034", "n2-g-033", "n1-g-007"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "こんな高価な花瓶を（　）でもしたら、弁償なんてとてもできない。",
+        "furigana": "こんな{高価|こうか}な{花瓶|かびん}を（　）でもしたら、{弁償|べんしょう}なんてとてもできない。",
+        "options": ["{割|わ}り", "{割|わ}る", "{割|わ}って", "{割|わ}った"],
+        "answer": 0,
+        "en": "If I were to break such an expensive vase, there's no way I could pay for it.",
+        "zhHant": "萬一打破這麼貴的花瓶，我根本賠不起。"
+      },
+      {
+        "kind": "form",
+        "ja": "運転中にスマホを見るなんて、事故を起こし（　）どうするんだ。",
+        "furigana": "{運転|うんてん}{中|ちゅう}にスマホを{見|み}るなんて、{事故|じこ}を{起|お}こし（　）どうするんだ。",
+        "options": ["てもしたら", "さえすれば", "でもしたら", "こそしたら"],
+        "answer": 2,
+        "en": "Looking at your phone while driving — what are you going to do if you cause an accident?",
+        "zhHant": "開車時看手機，萬一出了車禍怎麼辦？"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大事|だいじ}な{面接|めんせつ}の{日|ひ}に",
+        "pieces": ["{寝坊|ねぼう}", "でも", "したら", "{大変|たいへん}な"],
+        "suffix": "ことになる。",
+        "en": "If I were to oversleep on the day of an important interview, I'd be in serious trouble.",
+        "zhHant": "萬一在重要的面試當天睡過頭，可就麻煩大了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-038",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜ばそれまでだ",
+    "formation": "Vば（Vてしまえば）+ それまでだ",
+    "meaning": {
+      "en": "if …, that's the end of it; once …, it's all over",
+      "zhHant": "如果…就完了；一旦…就一切都白費了"
+    },
+    "explanation": {
+      "en": "AばそれまでだB says that if A happens, everything stops there — all the effort, value or possibility is lost: どんなにいい薬も、飲まなければそれまでだ ('Even the best medicine is useless if you don't take it'). It often appears as てしまえばそれまでだ. The fixed phrase と言ってしまえばそれまでだ means 'you could simply say that, but it explains nothing'.",
+      "zhHant": "「Aばそれまでだ」表示一旦發生A，一切就到此為止——所有的努力、價值或可能性都將化為烏有：「どんなにいい薬も、飲まなければそれまでだ」（再好的藥，不吃也沒用）。常以「てしまえばそれまでだ」的形式出現。固定說法「と言ってしまえばそれまでだ」意思是『這麼說固然也沒錯，但等於什麼都沒解釋』。"
+    },
+    "notes": {
+      "en": "Used in speech and writing, in advice, warnings and resigned reflections. それまで here means 'that is the limit; nothing comes after'. Keep it apart from N2 までだ／までのことだ ('I'll simply …', 'it's only that'), which shows resolve or plays something down. The A part is usually a negative or a final event (なければ, 壊れてしまえば, 死んでしまえば).",
+      "zhHant": "口語和書面都會用，多見於忠告、警告或帶著無奈的感想。這裡的「それまで」意思是『到此為止，後面什麼都沒有』。要和N2的「までだ」「までのことだ」（大不了就…；只不過是…）區分，後者表示決心或輕描淡寫。A的部分通常是否定或具有終結性的事件（「なければ」「壊れてしまえば」「死んでしまえば」）。"
+    },
+    "keys": ["ばそれまで"],
+    "examples": [
+      {
+        "ja": "どんなに立派な計画を立てても、実行しなければそれまでだ。",
+        "furigana": "どんなに{立派|りっぱ}な{計画|けいかく}を{立|た}てても、{実行|じっこう}しなければそれまでだ。",
+        "en": "However splendid a plan you draw up, it's worthless if you don't put it into action.",
+        "zhHant": "計畫擬得再好，不付諸實行也是白搭。"
+      },
+      {
+        "ja": "高価な機械も、使い方を誤って壊してしまえばそれまでだ。",
+        "furigana": "{高価|こうか}な{機械|きかい}も、{使|つか}い{方|かた}を{誤|あやま}って{壊|こわ}してしまえばそれまでだ。",
+        "en": "Even an expensive machine is finished once you misuse it and break it.",
+        "zhHant": "再昂貴的機器，一旦用錯方法弄壞了，也就完了。"
+      },
+      {
+        "ja": "運が悪かったと言ってしまえばそれまでですが、防げた事故だったと私は考えています。",
+        "furigana": "{運|うん}が{悪|わる}かったと{言|い}ってしまえばそれまでですが、{防|ふせ}げた{事故|じこ}だったと{私|わたし}は{考|かんが}えています。",
+        "en": "You could simply call it bad luck, but I believe it was an accident that could have been prevented.",
+        "zhHant": "說是運氣不好固然也沒錯，但我認為這是一場本來可以避免的事故。"
+      },
+      {
+        "ja": "体を壊してしまえばそれまでなのだから、無理は禁物だ。",
+        "furigana": "{体|からだ}を{壊|こわ}してしまえばそれまでなのだから、{無理|むり}は{禁物|きんもつ}だ。",
+        "en": "If you ruin your health, that's the end of everything, so don't overdo it.",
+        "zhHant": "一旦把身體搞壞就什麼都完了，所以千萬不可勉強。"
+      }
+    ],
+    "similar": ["n2-g-097", "n2-g-044", "n1-g-007"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "せっかく資格を取っても、活かす場がなければ（　）。",
+        "furigana": "せっかく{資格|しかく}を{取|と}っても、{活|い}かす{場|ば}がなければ（　）。",
+        "options": ["それからだ", "それまでだ", "それほどだ", "それなりだ"],
+        "answer": 1,
+        "en": "Even if you go to the trouble of getting a qualification, it's meaningless if you have nowhere to use it.",
+        "zhHant": "好不容易考到證照，若沒有發揮的地方也是白搭。"
+      },
+      {
+        "kind": "form",
+        "ja": "どんなに優れた論文でも、締め切りに（　）それまでだ。",
+        "furigana": "どんなに{優|すぐ}れた{論文|ろんぶん}でも、{締|し}め{切|き}りに（　）それまでだ。",
+        "options": ["{間|ま}に{合|あ}えば", "{間|ま}に{合|あ}ったから", "{間|ま}に{合|あ}っても", "{間|ま}に{合|あ}わなければ"],
+        "answer": 3,
+        "en": "However excellent a paper is, it counts for nothing if it misses the deadline.",
+        "zhHant": "論文寫得再好，趕不上截止日期也就完了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "どんなに{証拠|しょうこ}を{集|あつ}めても、{裁判|さいばん}で",
+        "pieces": ["{認|みと}められ", "なければ", "それ", "まで"],
+        "suffix": "だ。",
+        "en": "However much evidence you gather, it's all for nothing if the court doesn't accept it.",
+        "zhHant": "無論蒐集了多少證據，在法庭上不被採納也是白費。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-039",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜ならいざしらず／〜はいざしらず",
+    "formation": "N／普通形 + ならいざしらず；N + はいざしらず",
+    "meaning": {
+      "en": "… may be one thing, but …; I can't speak for …, but …",
+      "zhHant": "…的話姑且不論（還情有可原），但…"
+    },
+    "explanation": {
+      "en": "AならいざしらずB means 'if it were A, that might be understandable, but B is another matter'. A is an exceptional or excusable case, and B is the actual case, about which the speaker is critical or surprised: 子どもならいざしらず、大人がそんなことを言うなんて. With は, it often sets aside a time or place the speaker can't judge: 昔はいざしらず、今は… ('I don't know about the old days, but now …').",
+      "zhHant": "「AならいざしらずB」表示『如果是A，或許還可以理解，但B就另當別論了』。A是特殊的、情有可原的情況，B才是實際情形，說話者對此表示批評或驚訝：「子どもならいざしらず、大人がそんなことを言うなんて」。用「は」時，常是把說話者無法評論的時代或地點擱在一邊：「昔はいざしらず、今は…」（以前姑且不論，現在…）。"
+    },
+    "notes": {
+      "en": "Formal and rather literary (いざ知らず = 'I don't know about'); in conversation ならともかく is more common. N2 はともかく／はさておき just put a topic aside for now, while いざしらず contrasts an excusable case with an inexcusable one. ならまだしも (next lesson) is very close but more conversational, and suggests A itself would only barely be acceptable. B usually criticizes, so it rarely ends in praise.",
+      "zhHant": "正式而偏文言（「いざ知らず」意思是『不得而知』）；對話中多用「ならともかく」。N2的「はともかく」「はさておき」只是暫時把話題擱在一邊，「いざしらず」則是把情有可原的情況和不可原諒的情況做對比。下一課的「ならまだしも」意思很接近，但比較口語，並暗示A本身也只是勉強可以接受。B通常是批評，很少用於稱讚。"
+    },
+    "keys": ["(なら|は)いざ(しらず|知らず)"],
+    "examples": [
+      {
+        "ja": "新入社員ならいざしらず、入社十年目の君がこんな初歩的なミスをするとは。",
+        "furigana": "{新入|しんにゅう}{社員|しゃいん}ならいざしらず、{入社|にゅうしゃ}{十年目|じゅうねんめ}の{君|きみ}がこんな{初歩的|しょほてき}なミスをするとは。",
+        "en": "A new recruit might be excused, but for you, ten years into the job, to make such a basic mistake…",
+        "zhHant": "如果是新進員工也就算了，進公司第十年的你竟然會犯這種初級錯誤。"
+      },
+      {
+        "ja": "昔はいざしらず、今の時代、ネットで調べれば大抵のことは分かる。",
+        "furigana": "{昔|むかし}はいざしらず、{今|いま}の{時代|じだい}、ネットで{調|しら}べれば{大抵|たいてい}のことは{分|わ}かる。",
+        "en": "I can't speak for the old days, but nowadays you can find out most things by searching online.",
+        "zhHant": "以前姑且不論，在現今這個時代，上網查一查大部分的事都能知道。"
+      },
+      {
+        "ja": "一度や二度ならいざしらず、毎回遅刻されては、こちらも黙ってはいられない。",
+        "furigana": "{一度|いちど}や{二度|にど}ならいざしらず、{毎回|まいかい}{遅刻|ちこく}されては、こちらも{黙|だま}ってはいられない。",
+        "en": "Once or twice would be one thing, but when you're late every single time, I can't keep quiet.",
+        "zhHant": "一兩次也就罷了，每次都遲到的話，我也沒辦法再沉默下去。"
+      },
+      {
+        "ja": "専門家ならいざしらず、一般の読者にこの論文を理解しろというのは無理な話だ。",
+        "furigana": "{専門家|せんもんか}ならいざしらず、{一般|いっぱん}の{読者|どくしゃ}にこの{論文|ろんぶん}を{理解|りかい}しろというのは{無理|むり}な{話|はなし}だ。",
+        "en": "Specialists might manage it, but expecting ordinary readers to understand this paper is asking too much.",
+        "zhHant": "如果是專家也就罷了，要一般讀者看懂這篇論文是強人所難。"
+      }
+    ],
+    "similar": ["n1-g-048", "n2-g-066", "n2-g-067"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "子ども（　）いざしらず、大人がそんな言い訳をするのは恥ずかしい。",
+        "furigana": "{子|こ}ども（　）いざしらず、{大人|おとな}がそんな{言|い}い{訳|わけ}をするのは{恥|は}ずかしい。",
+        "options": ["では", "なら", "でも", "こそ"],
+        "answer": 1,
+        "en": "A child might get away with it, but it's embarrassing for an adult to make excuses like that.",
+        "zhHant": "小孩子也就算了，大人還找這種藉口真丟臉。"
+      },
+      {
+        "kind": "form",
+        "ja": "プロの選手ならいざしらず、趣味で走っている人がそこまで（　）。",
+        "furigana": "プロの{選手|せんしゅ}ならいざしらず、{趣味|しゅみ}で{走|はし}っている{人|ひと}がそこまで（　）。",
+        "options": ["{無理|むり}をするべきだ", "{無理|むり}をして{当然|とうぜん}だ", "{無理|むり}をするに{越|こ}したことはない", "{無理|むり}をする{必要|ひつよう}はない"],
+        "answer": 3,
+        "en": "It might be different for professional athletes, but people who run as a hobby don't need to push themselves that hard.",
+        "zhHant": "職業選手也就罷了，把跑步當興趣的人沒必要勉強到那種地步。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{素人|しろうと}",
+        "pieces": ["なら", "いざしらず", "プロの", "{料理人|りょうりにん}が"],
+        "suffix": "{塩|しお}と{砂糖|さとう}を{間違|まちが}えるとは。",
+        "en": "An amateur might be forgiven, but for a professional chef to mix up salt and sugar…",
+        "zhHant": "外行人也就算了，職業廚師竟然會把鹽和糖弄錯。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-040",
+    "level": "N1",
+    "lesson": 5,
+    "pattern": "〜ともなると／〜ともなれば",
+    "formation": "N／V辞書形 + ともなると／ともなれば",
+    "meaning": {
+      "en": "when it comes to (a higher level or stage) …; once one becomes …",
+      "zhHant": "一旦到了…（的程度、地位），就…"
+    },
+    "explanation": {
+      "en": "AともなるとB: once things reach A — a high position, an age, a season or a special occasion — B, which is natural at that level, is the case: 社長ともなると、自由な時間はほとんどない ('Once you're the company president, you have almost no free time'). The も stresses that A is a step above the ordinary.",
+      "zhHant": "「AともなるとB」表示一旦到了A的程度——較高的地位、年齡、季節或特別的場合——就會出現在那個層次自然會有的B：「社長ともなると、自由な時間はほとんどない」（一旦當上社長，就幾乎沒有自由時間）。「も」強調A比一般情況高了一個層次。"
+    },
+    "notes": {
+      "en": "Used in speech and writing; a little formal. It is a stronger version of N2 となると／となれば: those mean 'when it comes to', while ともなると highlights that A is a special or higher level, so B describes what is expected there. B is a general fact or natural consequence, not the speaker's will or a request (✗ 大学生ともなれば、一人暮らしをしよう). Compare とあれば, where A is a reason that makes someone willing to act.",
+      "zhHant": "口語和書面都用，略為正式。它是N2「となると」「となれば」的加強版：後者只是『說到…』，「ともなると」則凸顯A是特殊或更高的層次，B描述在那個層次被預期的情形。B是一般事實或自然結果，不能是說話者的意志或請求（✗「大学生ともなれば、一人暮らしをしよう」）。可比較「とあれば」，那裡的A是讓人願意行動的理由。"
+    },
+    "keys": ["ともなると", "ともなれば"],
+    "examples": [
+      {
+        "ja": "一国の首相ともなると、一言一言が世界中から注目される。",
+        "furigana": "{一国|いっこく}の{首相|しゅしょう}ともなると、{一言|ひとこと}{一言|ひとこと}が{世界中|せかいじゅう}から{注目|ちゅうもく}される。",
+        "en": "Once you are a country's prime minister, your every word is watched by the whole world.",
+        "zhHant": "一旦身為一國首相，一字一句都會受到全世界矚目。"
+      },
+      {
+        "ja": "十二月ともなれば、街はクリスマスの飾りで華やかになる。",
+        "furigana": "{十二月|じゅうにがつ}ともなれば、{街|まち}はクリスマスの{飾|かざ}りで{華|はな}やかになる。",
+        "en": "Come December, the streets are bright with Christmas decorations.",
+        "zhHant": "一到十二月，街上就因聖誕裝飾而熱鬧繽紛。"
+      },
+      {
+        "ja": "普段は静かな町なんですが、祭りの日ともなると、人であふれかえるんですよ。",
+        "furigana": "{普段|ふだん}は{静|しず}かな{町|まち}なんですが、{祭|まつ}りの{日|ひ}ともなると、{人|ひと}であふれかえるんですよ。",
+        "en": "It's usually a quiet town, but on festival days it's absolutely packed with people.",
+        "zhHant": "平常是個安靜的小鎮，但一到祭典那天就人山人海喔。"
+      },
+      {
+        "ja": "子どもも中学生ともなると、親の言うことを素直に聞かなくなるものだ。",
+        "furigana": "{子|こ}どもも{中学生|ちゅうがくせい}ともなると、{親|おや}の{言|い}うことを{素直|すなお}に{聞|き}かなくなるものだ。",
+        "en": "Once children reach junior high, they tend to stop doing what their parents say without argument.",
+        "zhHant": "孩子一旦上了國中，往往就不再乖乖聽父母的話了。"
+      }
+    ],
+    "similar": ["n2-g-039", "n1-g-033", "n1-g-109"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "プロの選手（　）、日々の体調管理も仕事のうちだ。",
+        "furigana": "プロの{選手|せんしゅ}（　）、{日々|ひび}の{体調|たいちょう}{管理|かんり}も{仕事|しごと}のうちだ。",
+        "options": ["ならでは", "ばかりに", "ともなれば", "ながらも"],
+        "answer": 2,
+        "en": "When you're a professional athlete, looking after your condition every day is part of the job.",
+        "zhHant": "一旦成為職業選手，每天的身體管理也是工作的一部分。"
+      },
+      {
+        "kind": "form",
+        "ja": "入社十年目ともなると、後輩の指導も（　）。",
+        "furigana": "{入社|にゅうしゃ}{十年目|じゅうねんめ}ともなると、{後輩|こうはい}の{指導|しどう}も（　）。",
+        "options": ["{任|まか}されるはずがない", "{任|まか}されるようになる", "{任|まか}されたことがない", "{任|まか}されずに{済|す}む"],
+        "answer": 1,
+        "en": "Once you've been with the company ten years, you start being put in charge of training junior staff.",
+        "zhHant": "進公司到了第十年，也會開始被交付指導後進的工作。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{真夏|まなつ}",
+        "pieces": ["とも", "なると", "{気温|きおん}が", "{四十度|よんじゅうど}"],
+        "suffix": "{近|ちか}くまで{上|あ}がる。",
+        "en": "In midsummer, the temperature climbs to nearly forty degrees.",
+        "zhHant": "一到盛夏，氣溫就會攀升到將近四十度。"
+      }
+    ]
+  }
+]

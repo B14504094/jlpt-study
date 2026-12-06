@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-049",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜とあって",
+    "formation": "普通形（N・な形容詞は「だ」なし）+ とあって（「〜とあってか」も可）",
+    "meaning": {
+      "en": "because (it is the special occasion or situation that) …; it being …",
+      "zhHant": "因為是…（特殊情況），所以…；正值…"
+    },
+    "explanation": {
+      "en": "AとあってB says that because of a special, noteworthy circumstance A, a natural result B can be seen: 三連休の初日とあって、高速道路は朝から渋滞している ('It being the first day of a three-day weekend, the expressways have been jammed since morning'). A is something out of the ordinary (a holiday, a rare event, a famous person's visit), and B describes what actually happened or what people did as a result. It follows the plain form; nouns and な-adjectives drop だ.",
+      "zhHant": "「AとあってB」表示因為A是特別、值得一提的情況，所以自然出現了B這樣的結果：「三連休の初日とあって、高速道路は朝から渋滞している」（因為是三連假的第一天，高速公路從早上就開始塞車）。A是不同於平常的狀況（假日、難得的活動、名人來訪等），B描述實際發生的情形或人們因此採取的行動。接普通形，名詞和「な」形容詞不加「だ」。"
+    },
+    "notes": {
+      "en": "This is the language of news reports and journalistic writing; in conversation people simply say ので or から. B reports an observed situation, so it can't be the speaker's own will, request or command (✗ 連休とあって、早めに出かけよう), and it isn't used for private, everyday reasons (✗ 熱があるとあって、休みます). Compare だけに (N2), which adds 'all the more, as you'd expect' and often evaluates (年末だけに忙しい), and とあれば (N1), which is a condition: 'if it is for …' (子どものためとあれば). News-style Chinese 『正值…，因此…』 is very close.",
+      "zhHant": "這是新聞報導或報章雜誌常用的說法，日常對話一般直接說「ので」或「から」。B是在報導觀察到的情形，所以不能是說話者自己的意志、請求或命令（✗「連休とあって、早めに出かけよう」），也不用於個人日常的理由（✗「熱があるとあって、休みます」）。請和 N2 的「だけに」比較：「だけに」多了『正因為…所以更加…』的評價語氣（「年末だけに忙しい」）；N1 的「とあれば」則是條件，表示『如果是為了…』（「子どものためとあれば」）。中文新聞用語的『正值…，因此…』很接近。"
+    },
+    "keys": ["とあって"],
+    "examples": [
+      {
+        "ja": "三連休の初日とあって、高速道路は朝から各地で渋滞が続いている。",
+        "furigana": "{三連休|さんれんきゅう}の{初日|しょにち}とあって、{高速|こうそく}{道路|どうろ}は{朝|あさ}から{各地|かくち}で{渋滞|じゅうたい}が{続|つづ}いている。",
+        "en": "With today being the first day of a three-day weekend, there have been traffic jams on expressways all over the country since morning.",
+        "zhHant": "由於正值三連假第一天，各地高速公路從早上就持續塞車。"
+      },
+      {
+        "ja": "人気俳優が来日するとあって、空港には早朝から大勢のファンが詰めかけた。",
+        "furigana": "{人気|にんき}{俳優|はいゆう}が{来日|らいにち}するとあって、{空港|くうこう}には{早朝|そうちょう}から{大勢|おおぜい}のファンが{詰|つ}めかけた。",
+        "en": "Because a popular actor was coming to Japan, crowds of fans packed the airport from early morning.",
+        "zhHant": "因為人氣演員要來日本，大批粉絲從一大早就湧進機場。"
+      },
+      {
+        "ja": "めったにない機会とあって、説明会には欠席者が一人もいなかった。",
+        "furigana": "めったにない{機会|きかい}とあって、{説明会|せつめいかい}には{欠席者|けっせきしゃ}が{一人|ひとり}もいなかった。",
+        "en": "Since it was such a rare opportunity, not a single person missed the briefing.",
+        "zhHant": "因為是難得的機會，說明會上一個缺席的人也沒有。"
+      },
+      {
+        "ja": "初めての海外公演とあって、団員たちはいつになく緊張した表情を見せていた。",
+        "furigana": "{初|はじ}めての{海外|かいがい}{公演|こうえん}とあって、{団員|だんいん}たちはいつになく{緊張|きんちょう}した{表情|ひょうじょう}を{見|み}せていた。",
+        "en": "It being their first performance abroad, the members of the troupe looked unusually tense.",
+        "zhHant": "因為是第一次海外公演，團員們露出了比平常更緊張的神情。"
+      }
+    ],
+    "similar": ["n2-g-055", "n2-g-056", "n1-g-033", "n1-g-050"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "年末（　）、デパートは朝から買い物客で大変な混雑だった。",
+        "furigana": "{年末|ねんまつ}（　）、デパートは{朝|あさ}から{買|か}い{物|もの}{客|きゃく}で{大変|たいへん}な{混雑|こんざつ}だった。",
+        "options": ["とあれば", "ともなく", "とあって", "ものを"],
+        "answer": 2,
+        "en": "It being the end of the year, the department store was terribly crowded with shoppers from the morning.",
+        "zhHant": "因為正值年底，百貨公司從早上就擠滿了購物的人。"
+      },
+      {
+        "kind": "form",
+        "ja": "人気グループの最後の公演と（　）、チケットは発売からわずか数分で売り切れた。",
+        "furigana": "{人気|にんき}グループの{最後|さいご}の{公演|こうえん}と（　）、チケットは{発売|はつばい}からわずか{数分|すうふん}で{売|う}り{切|き}れた。",
+        "options": ["あれば", "あって", "ばかりに", "あろうと"],
+        "answer": 1,
+        "en": "Because it was the popular group's last concert, the tickets sold out just minutes after going on sale.",
+        "zhHant": "因為是人氣團體的最後一場公演，門票開賣短短幾分鐘就賣光了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{選手|せんしゅ}たちは{決勝戦|けっしょうせん}",
+        "pieces": ["とあって", "いつになく", "{硬|かた}い", "{表情|ひょうじょう}"],
+        "suffix": "をしていた。",
+        "en": "It being the final, the players wore unusually stiff expressions.",
+        "zhHant": "因為是決賽，選手們的表情比平常僵硬。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-050",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜ゆえ（に）／〜がゆえに",
+    "formation": "N（の）+ ゆえ（に）／ゆえの + N；普通形 + （が）ゆえに（N・な形容詞は「である」+ がゆえに）；文頭：それゆえ（に）",
+    "meaning": {
+      "en": "because of; owing to; therefore (formal, written)",
+      "zhHant": "因為…；由於…之故；因此"
+    },
+    "explanation": {
+      "en": "ゆえ means 'reason, cause', so AゆえにB states A as the cause of B in a stiff, classical-sounding way: 若さゆえの過ち ('a mistake born of youth'). A noun can take ゆえ(に) directly or with の, and ゆえの links to a following noun; clauses usually take がゆえに, with nouns and な-adjectives using であるがゆえに (便利であるがゆえに). At the start of a sentence, それゆえ(に) means 'therefore'.",
+      "zhHant": "「ゆえ」是『原因、緣故』的意思，「AゆえにB」以生硬、帶有古文色彩的方式說明A是B的原因：「若さゆえの過ち」（年輕所犯下的錯）。名詞可以直接接「ゆえ（に）」或加「の」，後面接名詞時用「ゆえの」；子句通常接「がゆえに」，名詞和「な」形容詞則用「であるがゆえに」（「便利であるがゆえに」）。放在句首的「それゆえ（に）」意思是『因此』。"
+    },
+    "notes": {
+      "en": "It belongs to essays, legal and academic writing and formal speeches; in conversation it sounds dramatic or bookish, and ので or から is normal. ため (N3) is formal too but neutral, whereas ゆえに has a weightier, literary feel, and がゆえに often points out an irony: 愛するがゆえに苦しむ ('to suffer precisely because one loves'). だけに (N2) adds 'all the more, as you'd expect'. Chinese speakers will recognise classical 『故』 and 『…之故』, which feel very much the same.",
+      "zhHant": "用於論說文、法律與學術文章或正式演講；在日常對話中使用會顯得誇張或文謅謅，一般說「ので」「から」即可。N3 的「ため」雖然也正式，但語氣中性，「ゆえに」則更莊重、更有文言色彩，「がゆえに」還常用來點出一種矛盾：「愛するがゆえに苦しむ」（正因為愛才痛苦）。N2 的「だけに」則多了『正因為…所以更加…』的意味。中文文言的『故』『…之故』和它的感覺非常接近。"
+    },
+    "keys": ["がゆえ", "ゆえ"],
+    "examples": [
+      {
+        "ja": "若さゆえの過ちとはいえ、彼の軽率な行動が多くの人を傷つけたことに変わりはない。",
+        "furigana": "{若|わか}さゆえの{過|あやま}ちとはいえ、{彼|かれ}の{軽率|けいそつ}な{行動|こうどう}が{多|おお}くの{人|ひと}を{傷|きず}つけたことに{変|か}わりはない。",
+        "en": "It may have been a mistake born of youth, but that doesn't change the fact that his rash behaviour hurt a lot of people.",
+        "zhHant": "雖說是年輕氣盛犯下的錯，但他輕率的行為傷害了許多人，這一點是不會改變的。"
+      },
+      {
+        "ja": "情報があふれているがゆえに、かえって何が正しいのか見極めにくくなっている。",
+        "furigana": "{情報|じょうほう}があふれているがゆえに、かえって{何|なに}が{正|ただ}しいのか{見極|みきわ}めにくくなっている。",
+        "en": "Precisely because we are flooded with information, it has become harder to tell what is true.",
+        "zhHant": "正因為資訊氾濫，反而越來越難判斷什麼才是正確的。"
+      },
+      {
+        "ja": "彼女は誰よりも誠実であるがゆえに、嘘がつけず、損な役回りばかり引き受けてしまう。",
+        "furigana": "{彼女|かのじょ}は{誰|だれ}よりも{誠実|せいじつ}であるがゆえに、{嘘|うそ}がつけず、{損|そん}な{役回|やくまわ}りばかり{引|ひ}き{受|う}けてしまう。",
+        "en": "Because she is more sincere than anyone, she can't tell a lie and always ends up taking on the thankless roles.",
+        "zhHant": "正因為她比誰都真誠，不會說謊，總是攬下吃力不討好的差事。"
+      },
+      {
+        "ja": "人は一人では生きていけない。それゆえに、互いに支え合う仕組みとして社会が生まれたのである。",
+        "furigana": "{人|ひと}は{一人|ひとり}では{生|い}きていけない。それゆえに、{互|たが}いに{支|ささ}え{合|あ}う{仕組|しく}みとして{社会|しゃかい}が{生|う}まれたのである。",
+        "en": "People cannot live alone. Therefore society came into being as a system for supporting one another.",
+        "zhHant": "人無法獨自生存。因此，社會作為互相扶持的機制而誕生了。"
+      }
+    ],
+    "similar": ["n3-g-022", "n2-g-055", "n1-g-049", "n1-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この地域は交通が不便で（　）がゆえに、若い世代の流出が止まらない。",
+        "furigana": "この{地域|ちいき}は{交通|こうつう}が{不便|ふべん}で（　）がゆえに、{若|わか}い{世代|せだい}の{流出|りゅうしゅつ}が{止|と}まらない。",
+        "options": ["ある", "あり", "あって", "あれ"],
+        "answer": 0,
+        "en": "Because this area has poor transport links, young people keep moving away.",
+        "zhHant": "這個地區因為交通不便，年輕世代的人口外流始終止不住。"
+      },
+      {
+        "kind": "form",
+        "ja": "人を疑うことを知らない性格（　）、彼は何度も詐欺の被害に遭ってきた。",
+        "furigana": "{人|ひと}を{疑|うたが}うことを{知|し}らない{性格|せいかく}（　）、{彼|かれ}は{何度|なんど}も{詐欺|さぎ}の{被害|ひがい}に{遭|あ}ってきた。",
+        "options": ["ならでは", "にひきかえ", "とあれば", "ゆえに"],
+        "answer": 3,
+        "en": "Because he has such a trusting nature, he has fallen victim to fraud many times.",
+        "zhHant": "因為他天生不懂得懷疑別人，已經被詐騙過好幾次了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼女|かのじょ}は{才能|さいのう}が",
+        "pieces": ["ありすぎる", "がゆえに", "{周囲|しゅうい}の", "{理解|りかい}を"],
+        "suffix": "{得|え}られなかった。",
+        "en": "Precisely because she was so gifted, she couldn't win the understanding of those around her.",
+        "zhHant": "她正因為才華太過出眾，反而得不到周遭的理解。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-051",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜こととて",
+    "formation": "V普通形（否定は「〜ぬ」も）／な形容詞な／N の + こととて",
+    "meaning": {
+      "en": "because; since (given as an apology or excuse, formal)",
+      "zhHant": "因為…（所以請見諒）；由於…"
+    },
+    "explanation": {
+      "en": "AこととてB gives A as a reason or excuse, and B is usually an apology or a request for understanding: 不慣れなこととて、ご迷惑をおかけしました ('As I was unused to it, I caused you trouble'). A is typically inexperience, suddenness or ignorance, something that makes a lapse forgivable. Fixed expressions include 知らぬこととて ('since I did not know'), 何分(にも)〜こととて and 急なこととて.",
+      "zhHant": "「AこととてB」把A當作理由或藉口，B通常是道歉或請求對方諒解：「不慣れなこととて、ご迷惑をおかけしました」（由於還不熟悉，給您添麻煩了）。A多半是經驗不足、事出突然、不知情等可以被原諒的原因。常見的固定說法有「知らぬこととて」（因為不知情）、「何分（にも）〜こととて」、「急なこととて」。"
+    },
+    "notes": {
+      "en": "It is old-fashioned and very formal, found in letters, formal apologies and greetings; you will hardly hear it in conversation, where ものですから (N2) does the job of explaining yourself politely. Don't confuse it with とて (N1, 'even'): 子どもとて許されない means 'even a child is not forgiven', while 子どものこととて means 'since it is (only) a child'. It is not used for positive or neutral causes (✗ 天気がいいこととて、散歩した).",
+      "zhHant": "語氣古典且非常正式，見於書信、正式的道歉和問候；日常對話幾乎聽不到，口語中禮貌地解釋原因時用 N2 的「ものですから」。不要和 N1 的「とて」（即使）混淆：「子どもとて許されない」是『即使是小孩也不能原諒』，「子どものこととて」則是『因為只是小孩』。不用於正面或中性的原因（✗「天気がいいこととて、散歩した」）。"
+    },
+    "keys": ["こととて"],
+    "examples": [
+      {
+        "ja": "何分にも初めてのこととて、至らない点も多々あるかと存じますが、どうぞよろしくお願いいたします。",
+        "furigana": "{何分|なにぶん}にも{初|はじ}めてのこととて、{至|いた}らない{点|てん}も{多々|たた}あるかと{存|ぞん}じますが、どうぞよろしくお{願|ねが}いいたします。",
+        "en": "As this is my very first time, I'm sure there will be many shortcomings, but I humbly ask for your kind support.",
+        "zhHant": "畢竟是第一次，想必有許多不周之處，還請各位多多指教。"
+      },
+      {
+        "ja": "子どものしたこととて、どうか大目に見てはいただけないでしょうか。",
+        "furigana": "{子|こ}どものしたこととて、どうか{大目|おおめ}に{見|み}てはいただけないでしょうか。",
+        "en": "Since it was only a child who did it, couldn't you please overlook it?",
+        "zhHant": "畢竟是小孩子做的事，能不能請您高抬貴手呢？"
+      },
+      {
+        "ja": "急なこととて、十分なおもてなしもできず、大変失礼いたしました。",
+        "furigana": "{急|きゅう}なこととて、{十分|じゅうぶん}なおもてなしもできず、{大変|たいへん}{失礼|しつれい}いたしました。",
+        "en": "As it was so sudden, I wasn't able to entertain you properly. Please forgive me.",
+        "zhHant": "由於事出突然，未能好好招待，實在失禮了。"
+      },
+      {
+        "ja": "事情を知らぬこととて、ご遺族の方に無神経な質問をしてしまい、申し訳なく思っております。",
+        "furigana": "{事情|じじょう}を{知|し}らぬこととて、ご{遺族|いぞく}の{方|かた}に{無神経|むしんけい}な{質問|しつもん}をしてしまい、{申|もう}し{訳|わけ}なく{思|おも}っております。",
+        "en": "Not knowing the circumstances, I asked the bereaved family a thoughtless question, and I am truly sorry.",
+        "zhHant": "因為不知道其中的緣由，向家屬問了很不得體的問題，我深感抱歉。"
+      }
+    ],
+    "similar": ["n2-g-053", "n1-g-024", "n1-g-050"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "何分年末の（　）、ご注文の品の発送が遅れておりますことをお詫び申し上げます。",
+        "furigana": "{何分|なにぶん}{年末|ねんまつ}の（　）、ご{注文|ちゅうもん}の{品|しな}の{発送|はっそう}が{遅|おく}れておりますことをお{詫|わ}び{申|もう}し{上|あ}げます。",
+        "options": ["ことなく", "ことか", "こととて", "ことに"],
+        "answer": 2,
+        "en": "As it is the year-end rush, shipping of your order has been delayed, for which we sincerely apologise.",
+        "zhHant": "由於適逢年底，您訂購的商品延遲出貨，謹此致歉。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい職場にまだ不慣れなこととて、（　）。",
+        "furigana": "{新|あたら}しい{職場|しょくば}にまだ{不慣|ふな}れなこととて、（　）。",
+        "options": ["ご{迷惑|めいわく}をおかけするかもしれませんが、お{許|ゆる}しください", "{必|かなら}ず{成功|せいこう}させてみせます", "{自信|じしん}を{持|も}って{進|すす}めてまいります", "{大変|たいへん}{楽|たの}しみにしております"],
+        "answer": 0,
+        "en": "As I'm not yet used to my new workplace, I may cause you some trouble; please forgive me.",
+        "zhHant": "由於對新職場還不熟悉，可能會給您添麻煩，還請見諒。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{田舎|いなか}の",
+        "pieces": ["こととて", "{何|なん}の", "おもてなしも", "できません"],
+        "suffix": "が、どうぞごゆっくりなさってください。",
+        "en": "Living out in the country as we do, we can't offer you much hospitality, but please make yourself at home.",
+        "zhHant": "鄉下地方，沒什麼好招待的，請您慢慢坐。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-052",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜ばこそ",
+    "formation": "V・い形容詞の仮定形（〜ば）+ こそ；N・な形容詞 + であればこそ；文末：〜ばこそだ",
+    "meaning": {
+      "en": "precisely because; it is only because …",
+      "zhHant": "正因為…才…"
+    },
+    "explanation": {
+      "en": "AばこそB stresses that A, and nothing else, is the real reason for B: 君の将来を思えばこそ、厳しいことを言うのだ ('It's precisely because I care about your future that I'm being hard on you'). It is often used when B might look strange or unwelcome at first, and the sentence usually ends in のだ or のである. Make it from the ば-form; nouns and な-adjectives take であればこそ.",
+      "zhHant": "「AばこそB」強調A正是B的真正原因，而不是別的：「君の将来を思えばこそ、厳しいことを言うのだ」（正因為替你的將來著想，我才說得這麼嚴厲）。常用在B乍看之下令人意外或不受歡迎的情況，句尾多半是「のだ」或「のである」。用「ば」形來接；名詞和「な」形容詞用「であればこそ」。"
+    },
+    "notes": {
+      "en": "Despite the ば, it is not a condition: A is a real fact. It is written or formal and sounds a little literary; in conversation からこそ (N3) says the same thing and is far more common. Don't mix it up with てこそ (N2), which states the condition needed for something to be achieved or have value (努力してこそ成功する, 'only by working hard do you succeed'), whereas ばこそ explains why something is the way it is. B is normally a statement or judgment, not a request.",
+      "zhHant": "雖然有「ば」，卻不是條件：A是實際的事實。屬於書面或正式用語，帶點文言色彩；日常對話用 N3 的「からこそ」表達同樣的意思，常用得多。不要和 N2 的「てこそ」混淆：「てこそ」說的是要達成某事或讓某事有價值所需的條件（「努力してこそ成功する」，只有努力才會成功），「ばこそ」則是在解釋事情為什麼會這樣。後半句通常是陳述或判斷，不接請求。"
+    },
+    "keys": ["ばこそ"],
+    "examples": [
+      {
+        "ja": "君の将来を思えばこそ、あえて厳しいことを言っているのだ。",
+        "furigana": "{君|きみ}の{将来|しょうらい}を{思|おも}えばこそ、あえて{厳|きび}しいことを{言|い}っているのだ。",
+        "en": "It's precisely because I'm thinking of your future that I'm deliberately being hard on you.",
+        "zhHant": "正因為替你的將來著想，我才故意說這些嚴厲的話。"
+      },
+      {
+        "ja": "健康であればこそ、好きな仕事にも思う存分打ち込めるというものだ。",
+        "furigana": "{健康|けんこう}であればこそ、{好|す}きな{仕事|しごと}にも{思|おも}う{存分|ぞんぶん}{打|う}ち{込|こ}めるというものだ。",
+        "en": "It's only because you're healthy that you can throw yourself fully into the work you love.",
+        "zhHant": "正因為身體健康，才能盡情投入自己喜歡的工作。"
+      },
+      {
+        "ja": "多くの方々の支えがあればこそ、この研究を二十年も続けてこられたのです。",
+        "furigana": "{多|おお}くの{方々|かたがた}の{支|ささ}えがあればこそ、この{研究|けんきゅう}を{二十年|にじゅうねん}も{続|つづ}けてこられたのです。",
+        "en": "It's only thanks to the support of so many people that I've been able to continue this research for twenty years.",
+        "zhHant": "正因為有許多人的支持，我才能把這項研究持續了二十年。"
+      },
+      {
+        "ja": "部下を信頼していればこそ、細かい指示を出さずに任せているのではありませんか。",
+        "furigana": "{部下|ぶか}を{信頼|しんらい}していればこそ、{細|こま}かい{指示|しじ}を{出|だ}さずに{任|まか}せているのではありませんか。",
+        "en": "Isn't it precisely because he trusts his staff that he leaves things to them without giving detailed instructions?",
+        "zhHant": "他正是因為信任部屬，才不下細部指示、放手讓他們去做，不是嗎？"
+      }
+    ],
+    "similar": ["n3-g-026", "n2-g-038", "n1-g-050"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "家族の理解が（　）こそ、私はこの仕事を三十年も続けてこられたのです。",
+        "furigana": "{家族|かぞく}の{理解|りかい}が（　）こそ、{私|わたし}はこの{仕事|しごと}を{三十年|さんじゅうねん}も{続|つづ}けてこられたのです。",
+        "options": ["あるなら", "あれば", "あろう", "あっては"],
+        "answer": 1,
+        "en": "It's only because my family understood me that I've been able to keep doing this job for thirty years.",
+        "zhHant": "正因為有家人的體諒，我才能把這份工作做了三十年。"
+      },
+      {
+        "kind": "form",
+        "ja": "親が子どもを厳しく叱るのは、子どもを愛して（　）。",
+        "furigana": "{親|おや}が{子|こ}どもを{厳|きび}しく{叱|しか}るのは、{子|こ}どもを{愛|あい}して（　）。",
+        "options": ["いるどころだ", "いるばかりだ", "いるまでもない", "いればこそだ"],
+        "answer": 3,
+        "en": "Parents scold their children strictly precisely because they love them.",
+        "zhHant": "父母嚴厲責罵孩子，正是因為愛孩子。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{厳|きび}しいことを{言|い}うのも、",
+        "pieces": ["{君|きみ}に", "{期待|きたい}して", "いれば", "こそ"],
+        "suffix": "なのだ。",
+        "en": "The reason I say harsh things is precisely that I have high hopes for you.",
+        "zhHant": "我之所以說重話，正是因為對你有所期待。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-053",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜ではあるまいし／〜じゃあるまいし",
+    "formation": "N + ではあるまいし／じゃあるまいし；V普通形 + わけではあるまいし／のではあるまいし（話し言葉：わけじゃあるまいし／んじゃあるまいし）",
+    "meaning": {
+      "en": "it's not as if …, so …",
+      "zhHant": "又不是…，（所以）…"
+    },
+    "explanation": {
+      "en": "AではあるまいしB first dismisses A as obviously not the case, and then gives a criticism, piece of advice or reassurance B that follows from that: 子どもじゃあるまいし、自分のことは自分でしなさい ('You're not a child, so take care of yourself'). A is often an exaggerated comparison (a child, a god, a final farewell). With verbs, add わけ or の: 一生会えないわけじゃあるまいし ('It's not as if we'll never see each other again').",
+      "zhHant": "「AではあるまいしB」先否定A（顯然不是那樣），再說出由此而來的批評、勸告或安慰B：「子どもじゃあるまいし、自分のことは自分でしなさい」（又不是小孩子，自己的事自己做）。A常是誇張的比喻（小孩、神明、永別等）。接動詞時要加「わけ」或「の」：「一生会えないわけじゃあるまいし」（又不是一輩子見不到面）。"
+    },
+    "notes": {
+      "en": "It is a spoken expression, used to scold, tease or calm someone down; じゃあるまいし is the everyday form and ではあるまいし is a little stiffer. A more modern equivalent is 〜じゃないんだから. Chinese 『又不是…』 is an exact match, so it is easy to use, but remember that B is the speaker's judgment, advice or command, not a neutral statement of fact. まい here is the negative conjecture of N2 (〜まい), so the phrase literally means 'it surely isn't A'.",
+      "zhHant": "這是口語說法，多用來責備、調侃或安撫對方；「じゃあるまいし」是日常的形式，「ではあるまいし」稍微生硬一些。比較現代的同義說法是「〜じゃないんだから」。中文的『又不是…』完全對應，所以很好用，但要記得B是說話者的判斷、建議或命令，而不是中性地陳述事實。這裡的「まい」是 N2 學過的否定推量，所以字面意思是『想必不是A』。"
+    },
+    "keys": ["ではあるまいし", "じゃあるまいし"],
+    "examples": [
+      {
+        "ja": "子どもじゃあるまいし、それくらい自分で考えなさい。",
+        "furigana": "{子|こ}どもじゃあるまいし、それくらい{自分|じぶん}で{考|かんが}えなさい。",
+        "en": "You're not a child. Think that much through for yourself.",
+        "zhHant": "又不是小孩子，這點小事自己想。"
+      },
+      {
+        "ja": "一生会えなくなるわけじゃあるまいし、そんなに泣かないでよ。",
+        "furigana": "{一生|いっしょう}{会|あ}えなくなるわけじゃあるまいし、そんなに{泣|な}かないでよ。",
+        "en": "It's not as if we'll never see each other again, so don't cry like that.",
+        "zhHant": "又不是一輩子見不到面了，別哭成這樣嘛。"
+      },
+      {
+        "ja": "神様ではあるまいし、十年後のことなど誰にも分かるはずがない。",
+        "furigana": "{神様|かみさま}ではあるまいし、{十年後|じゅうねんご}のことなど{誰|だれ}にも{分|わ}かるはずがない。",
+        "en": "None of us are gods; nobody could possibly know what things will be like in ten years.",
+        "zhHant": "又不是神，十年後的事誰也不可能知道。"
+      },
+      {
+        "ja": "新人じゃあるまいし、いつまで同じミスを繰り返すつもりなんだ？",
+        "furigana": "{新人|しんじん}じゃあるまいし、いつまで{同|おな}じミスを{繰|く}り{返|かえ}すつもりなんだ？",
+        "en": "You're not a new hire anymore. How long are you going to keep making the same mistake?",
+        "zhHant": "你又不是新人了，同樣的錯誤到底要犯到什麼時候？"
+      }
+    ],
+    "similar": ["n2-g-085", "n1-g-048", "n1-g-039"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）じゃあるまいし、病院くらい一人で行けるでしょう。",
+        "furigana": "（　）じゃあるまいし、{病院|びょういん}くらい{一人|ひとり}で{行|い}けるでしょう。",
+        "options": ["{子|こ}ども", "{大人|おとな}", "{医者|いしゃ}", "{元気|げんき}"],
+        "answer": 0,
+        "en": "You're not a child; surely you can go to the hospital on your own.",
+        "zhHant": "又不是小孩子，去醫院這種事自己去就行了吧。"
+      },
+      {
+        "kind": "form",
+        "ja": "世界が終わる（　）、一度失敗したくらいでそんなに落ち込むなよ。",
+        "furigana": "{世界|せかい}が{終|お}わる（　）、{一度|いちど}{失敗|しっぱい}したくらいでそんなに{落|お}ち{込|こ}むなよ。",
+        "options": ["ばかりか", "ものなら", "わけじゃあるまいし", "わけにはいかないし"],
+        "answer": 2,
+        "en": "It's not as if the world is ending. Don't get so down just because you failed once.",
+        "zhHant": "又不是世界末日，才失敗一次而已，別那麼沮喪啦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{遠足|えんそく}の{前|まえ}の{日|ひ}の{子|こ}ども",
+        "pieces": ["じゃ", "あるまいし", "{興奮|こうふん}して", "{眠|ねむ}れない"],
+        "suffix": "なんておかしいよ。",
+        "en": "You're not a kid on the night before a school outing. It's silly to be too excited to sleep.",
+        "zhHant": "又不是遠足前一天的小孩，興奮到睡不著也太好笑了吧。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-054",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜手前",
+    "formation": "V辞書形／Vた形／Vている + 手前；N（人）+ の + 手前",
+    "meaning": {
+      "en": "since (I have said or done …), I can't back down; out of concern for how it looks in front of …",
+      "zhHant": "既然（在人前）…了，就…；礙於…的面子"
+    },
+    "explanation": {
+      "en": "A手前B means that because of what you have said or done (A), or because of who is watching (Nの手前), you feel you must act consistently (B) to save face: 大丈夫だと言った手前、今さら助けてくれとは言えない ('Having said I'd be fine, I can't ask for help now'). With a noun it means 'in front of, out of consideration for': 子どもの手前、夫婦げんかはできない ('We can't argue in front of the kids'). B usually expresses being unable to do something, or feeling obliged to.",
+      "zhHant": "「A手前B」表示因為自己已經說了或做了A，或因為有某人在看（「Nの手前」），為了顧全面子，只好採取一致的行動B：「大丈夫だと言った手前、今さら助けてくれとは言えない」（既然說了沒問題，現在也不好開口求救）。接名詞時表示『在…面前、顧慮到…』：「子どもの手前、夫婦げんかはできない」（當著孩子的面，夫妻不能吵架）。B通常表示不能做某事，或覺得不得不做。"
+    },
+    "notes": {
+      "en": "It is used in both speech and writing and is all about appearances: B is typically わけにはいかない, とは言えない, しかない or ざるを得ない. Compare 以上 (N2) and からには (N2), which state a logical obligation ('since you decided, you must see it through'); 手前 adds embarrassment and face before others. Remember that 手前 also simply means 'just before (a place)', as in 駅の手前; the 'reason' use always follows a verb or a noun for the people watching (子どもの手前, 世間の手前).",
+      "zhHant": "口語、書面都能用，重點在於『面子』：B多半是「わけにはいかない」「とは言えない」「しかない」「ざるを得ない」。請和 N2 的「以上」「からには」比較，它們表示邏輯上的義務（既然決定了就得做到底），「手前」則多了在他人面前的難堪與顧忌。要記得「手前」本身也有『（某地點）前面一點』的意思，例如「駅の手前」；表示理由時，前面一定是動詞，或是「子どもの手前」「世間の手前」這類指旁觀者的名詞。中文的『礙於面子』『既然話都說出口了』很接近。"
+    },
+    "keys": ["(?<=[たるの])手前"],
+    "examples": [
+      {
+        "ja": "自分から言い出した手前、今さらやめたいとは言えない。",
+        "furigana": "{自分|じぶん}から{言|い}い{出|だ}した{手前|てまえ}、{今|いま}さらやめたいとは{言|い}えない。",
+        "en": "Since I was the one who suggested it, I can't say I want to quit now.",
+        "zhHant": "既然是我自己提出來的，事到如今也不好說想放棄。"
+      },
+      {
+        "ja": "子どもたちの手前、親としてみっともない姿は見せられない。",
+        "furigana": "{子|こ}どもたちの{手前|てまえ}、{親|おや}としてみっともない{姿|すがた}は{見|み}せられない。",
+        "en": "With the children watching, I can't let them see me behaving disgracefully as a parent.",
+        "zhHant": "當著孩子們的面，身為父母不能表現出難看的樣子。"
+      },
+      {
+        "ja": "部下に残業を減らせと言っている手前、自分が毎晩遅くまで残るわけにはいかない。",
+        "furigana": "{部下|ぶか}に{残業|ざんぎょう}を{減|へ}らせと{言|い}っている{手前|てまえ}、{自分|じぶん}が{毎晩|まいばん}{遅|おそ}くまで{残|のこ}るわけにはいかない。",
+        "en": "Since I keep telling my staff to cut down on overtime, I can't very well stay late every night myself.",
+        "zhHant": "既然一直要求部屬減少加班，我自己就不能每天晚上待到很晚。"
+      },
+      {
+        "ja": "絶対に勝つと大口をたたいた手前、引くに引けなくなったんじゃないの？",
+        "furigana": "{絶対|ぜったい}に{勝|か}つと{大口|おおぐち}をたたいた{手前|てまえ}、{引|ひ}くに{引|ひ}けなくなったんじゃないの？",
+        "en": "He boasted he'd definitely win, so now he can't back down, can he?",
+        "zhHant": "他誇下海口說一定會贏，所以現在騎虎難下了吧？"
+      }
+    ],
+    "similar": ["n2-g-049", "n2-g-050", "n3-g-032"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「任せてください」と（　）手前、できませんでしたとは言いにくい。",
+        "furigana": "「{任|まか}せてください」と（　）{手前|てまえ}、できませんでしたとは{言|い}いにくい。",
+        "options": ["{言|い}おう", "{言|い}って", "{言|い}えば", "{言|い}った"],
+        "answer": 3,
+        "en": "Having said 'Leave it to me', it's hard to admit I couldn't do it.",
+        "zhHant": "既然說了「交給我吧」，就很難開口說自己沒做到。"
+      },
+      {
+        "kind": "form",
+        "ja": "後輩の（　）、先輩の私が弱音を吐くわけにはいかない。",
+        "furigana": "{後輩|こうはい}の（　）、{先輩|せんぱい}の{私|わたし}が{弱音|よわね}を{吐|は}くわけにはいかない。",
+        "options": ["{矢先|やさき}", "{手前|てまえ}", "ゆえん", "かたわら"],
+        "answer": 1,
+        "en": "With my juniors watching, I, their senior, can't start whining.",
+        "zhHant": "當著後輩的面，身為前輩的我不能示弱。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{大丈夫|だいじょうぶ}だと",
+        "pieces": ["{言|い}って", "しまった", "{手前|てまえ}", "{助|たす}けて"],
+        "suffix": "とは{言|い}い{出|だ}しにくい。",
+        "en": "Having said I'd be fine, it's hard to bring myself to ask for help.",
+        "zhHant": "既然已經說了沒問題，現在很難開口求救。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-055",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜につけ（て）／〜につけ〜につけ",
+    "formation": "V辞書形（見る・聞く・思う・考えるなど）+ につけ（て）；AにつけBにつけ（A・B：い形容詞・V辞書形・N）；何かにつけ（て）",
+    "meaning": {
+      "en": "whenever …; whether … or …",
+      "zhHant": "每當…就…；無論…還是…"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. (1) With verbs of seeing, hearing or thinking, AにつけB means that every time A happens, a feeling or thought B comes to mind: この写真を見るにつけ、故郷を思い出す ('Whenever I look at this photo, I remember my hometown'). (2) AにつけBにつけ, with a pair of opposites, means 'whether A or B, in either case': いいにつけ悪いにつけ ('for better or worse'). The set phrase 何かにつけて means 'at every opportunity'.",
+      "zhHant": "這個句型有兩種用法。（1）接在『看、聽、想』等動詞後面，「AにつけB」表示每當A發生，心裡就自然浮現B這種感受或想法：「この写真を見るにつけ、故郷を思い出す」（每當看到這張照片，就會想起故鄉）。（2）「AにつけBにつけ」接一組相反的詞，表示『無論A還是B，都…』：「いいにつけ悪いにつけ」（不論好壞）。固定說法「何かにつけて」意思是『動不動就…、一有機會就…』。"
+    },
+    "notes": {
+      "en": "Use (1) is formal and written, and is limited to verbs like 見る, 聞く, 思う, 考える; B is a spontaneous feeling (思い出される, 胸が痛む), not a deliberate action. たびに (N3) is the neutral 'every time' and can be followed by any event (行くたびに雨が降る), which につけ cannot. Use (2) and 何かにつけて are common in speech too. For 'whether … or …' in general, にしろ〜にしろ (N2) is more flexible; につけ〜につけ works mainly with fixed pairs such as いい／悪い, うれしい／悲しい and 雨／風.",
+      "zhHant": "用法（1）偏正式、書面，只限於「見る」「聞く」「思う」「考える」等動詞；B是自然湧現的感受（「思い出される」「胸が痛む」），不是刻意的行動。N3 的「たびに」是中性的『每次』，後面可以接任何事件（「行くたびに雨が降る」），「につけ」則不行。用法（2）和「何かにつけて」在口語中也很常用。一般的『無論…還是…』用 N2 的「にしろ〜にしろ」比較靈活，「につけ〜につけ」主要用於「いい／悪い」「うれしい／悲しい」「雨／風」這類固定的組合。"
+    },
+    "keys": ["につけ(?![たらりるれろまな])"],
+    "examples": [
+      {
+        "ja": "古いアルバムを見るにつけ、亡くなった祖父のことが思い出される。",
+        "furigana": "{古|ふる}いアルバムを{見|み}るにつけ、{亡|な}くなった{祖父|そふ}のことが{思|おも}い{出|だ}される。",
+        "en": "Whenever I look at the old albums, I'm reminded of my late grandfather.",
+        "zhHant": "每當翻開舊相簿，就會想起過世的祖父。"
+      },
+      {
+        "ja": "紛争地域のニュースを聞くにつけ、平和のありがたさを感じずにはいられない。",
+        "furigana": "{紛争|ふんそう}{地域|ちいき}のニュースを{聞|き}くにつけ、{平和|へいわ}のありがたさを{感|かん}じずにはいられない。",
+        "en": "Whenever I hear news from conflict zones, I can't help feeling how precious peace is.",
+        "zhHant": "每當聽到戰亂地區的新聞，就不禁感受到和平的可貴。"
+      },
+      {
+        "ja": "いいにつけ悪いにつけ、インターネットは私たちの暮らしを大きく変えた。",
+        "furigana": "いいにつけ{悪|わる}いにつけ、インターネットは{私|わたし}たちの{暮|く}らしを{大|おお}きく{変|か}えた。",
+        "en": "For better or for worse, the internet has changed our lives enormously.",
+        "zhHant": "無論是好是壞，網路都大幅改變了我們的生活。"
+      },
+      {
+        "ja": "母は何かにつけて、早く結婚しろと言ってくる。",
+        "furigana": "{母|はは}は{何|なに}かにつけて、{早|はや}く{結婚|けっこん}しろと{言|い}ってくる。",
+        "en": "My mother tells me to hurry up and get married at every opportunity.",
+        "zhHant": "我媽動不動就叫我趕快結婚。"
+      }
+    ],
+    "similar": ["n3-g-004", "n2-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "後輩たちの活躍を（　）につけ、自分ももっと頑張らなければと思う。",
+        "furigana": "{後輩|こうはい}たちの{活躍|かつやく}を（　）につけ、{自分|じぶん}ももっと{頑張|がんば}らなければと{思|おも}う。",
+        "options": ["{聞|き}く", "{聞|き}いた", "{聞|き}いて", "{聞|き}こう"],
+        "answer": 0,
+        "en": "Whenever I hear about my juniors' successes, I feel I need to work harder too.",
+        "zhHant": "每當聽到後輩們表現亮眼，就覺得自己也得更加努力才行。"
+      },
+      {
+        "kind": "form",
+        "ja": "うれしい（　）悲しいにつけ、真っ先に思い浮かぶのは故郷の母の顔だ。",
+        "furigana": "うれしい（　）{悲|かな}しいにつけ、{真|ま}っ{先|さき}に{思|おも}い{浮|う}かぶのは{故郷|こきょう}の{母|はは}の{顔|かお}だ。",
+        "options": ["にしても", "とあって", "につけ", "ばこそ"],
+        "answer": 2,
+        "en": "Whether I'm happy or sad, the first thing that comes to mind is my mother's face back home.",
+        "zhHant": "無論開心還是難過，第一個浮現在腦海的總是故鄉母親的臉。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{曲|きょく}を",
+        "pieces": ["{聞|き}く", "につけ", "{学生|がくせい}{時代|じだい}の", "ことが"],
+        "suffix": "{思|おも}い{出|だ}される。",
+        "en": "Whenever I hear this song, I'm reminded of my student days.",
+        "zhHant": "每當聽到這首歌，就會想起學生時代。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-056",
+    "level": "N1",
+    "lesson": 7,
+    "pattern": "〜とばかりに",
+    "formation": "普通形・命令形・意向形・引用句 + とばかりに；〜とばかりの + N",
+    "meaning": {
+      "en": "as if to say …",
+      "zhHant": "彷彿在說…似地；一副…的樣子"
+    },
+    "explanation": {
+      "en": "AとばかりにB describes someone doing B in a way that clearly says A without actually saying it: 店員は早く帰れとばかりに片付け始めた ('The staff started clearing up as if to say \"Go home already\"'). A is often worded like a line of speech: a command (帰れ), a cry (今だ), or a set phrase such as ここぞとばかりに ('seizing the moment'). It describes other people's visible behaviour, as an observer sees it.",
+      "zhHant": "「AとばかりにB」描述某人做B的樣子，明明沒說出口，卻清楚表現出A的意思：「店員は早く帰れとばかりに片付け始めた」（店員開始收拾，彷彿在說『快點回去』）。A常是像說出口的話一樣的說法：命令（「帰れ」）、呼喊（「今だ」），或「ここぞとばかりに」（逮到機會似地）這類固定說法。用於從旁觀察別人表現在外的舉動。"
+    },
+    "notes": {
+      "en": "It is a written, narrative expression, common in novels and reportage, and is not used for your own actions (✗ 私は帰れとばかりに…). Compare んばかりに (lesson 8), which attaches to the ない-stem and shows that something is almost happening (泣かんばかりに, 'nearly crying'); と言わんばかりに overlaps with とばかりに in meaning. かのように (N2) is a general 'as if' for any comparison, while とばかりに always reads a message into someone's action. Don't confuse it with ばかりに (N2, 'just because').",
+      "zhHant": "屬於書面、敘事性的說法，常見於小說和報導；不用於描述自己的動作（✗「私は帰れとばかりに…」）。請和第8課的「んばかりに」比較：「んばかりに」接在「ない」形語幹後，表示幾乎就要發生某事（「泣かんばかりに」，幾乎要哭出來），其中「と言わんばかりに」的意思和「とばかりに」重疊。N2 的「かのように」是泛指任何比喻的『好像』，「とばかりに」則一定是從某人的舉動讀出某種訊息。不要和 N2 的「ばかりに」（只因為）混淆。"
+    },
+    "keys": ["とばかりに", "とばかりの"],
+    "examples": [
+      {
+        "ja": "店員は早く帰れとばかりに、私たちのテーブルの皿を片付け始めた。",
+        "furigana": "{店員|てんいん}は{早|はや}く{帰|かえ}れとばかりに、{私|わたし}たちのテーブルの{皿|さら}を{片付|かたづ}け{始|はじ}めた。",
+        "en": "The waiter started clearing the plates from our table as if to say 'Hurry up and leave.'",
+        "zhHant": "店員開始收拾我們桌上的盤子，彷彿在說「快點走吧」。"
+      },
+      {
+        "ja": "閉店セールが始まると、客はここぞとばかりに売り場へ押し寄せた。",
+        "furigana": "{閉店|へいてん}セールが{始|はじ}まると、{客|きゃく}はここぞとばかりに{売|う}り{場|ば}へ{押|お}し{寄|よ}せた。",
+        "en": "When the closing-down sale began, customers surged onto the sales floor, determined not to miss their chance.",
+        "zhHant": "清倉拍賣一開始，顧客便抓緊機會似地湧向賣場。"
+      },
+      {
+        "ja": "彼女はもう話すことはないとばかりに、黙って席を立った。",
+        "furigana": "{彼女|かのじょ}はもう{話|はな}すことはないとばかりに、{黙|だま}って{席|せき}を{立|た}った。",
+        "en": "She silently got up from her seat, as if to say there was nothing more to discuss.",
+        "zhHant": "她默默起身離座，一副已經沒什麼好說的樣子。"
+      },
+      {
+        "ja": "待ってましたとばかりに、子どもたちは配られたケーキに飛びついた。",
+        "furigana": "{待|ま}ってましたとばかりに、{子|こ}どもたちは{配|くば}られたケーキに{飛|と}びついた。",
+        "en": "The children pounced on the cake the moment it was handed out, as if they'd been waiting for this all along.",
+        "zhHant": "孩子們一副「就等這一刻」的樣子，撲向分到手的蛋糕。"
+      }
+    ],
+    "similar": ["n1-g-059", "n2-g-125", "n2-g-052"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "相手のミスを見て、彼はチャンスは今だ（　）、一気にゴールへ走り出した。",
+        "furigana": "{相手|あいて}のミスを{見|み}て、{彼|かれ}はチャンスは{今|いま}だ（　）、{一気|いっき}にゴールへ{走|はし}り{出|だ}した。",
+        "options": ["ばかりに", "とばかりに", "んばかりに", "ばかりか"],
+        "answer": 1,
+        "en": "Seeing his opponent's mistake, he dashed toward the goal as if to say 'Now's my chance!'",
+        "zhHant": "看到對手失誤，他彷彿在說「機會就是現在」，一口氣衝向球門。"
+      },
+      {
+        "kind": "form",
+        "ja": "部長は、文句があるなら（　）とばかりに、こちらをにらみつけた。",
+        "furigana": "{部長|ぶちょう}は、{文句|もんく}があるなら（　）とばかりに、こちらをにらみつけた。",
+        "options": ["{言|い}ってみた", "{言|い}ってみると", "{言|い}ってみたい", "{言|い}ってみろ"],
+        "answer": 3,
+        "en": "The manager glared at us as if to say 'If you've got a complaint, let's hear it.'",
+        "zhHant": "部長狠狠瞪著我們，彷彿在說「有意見就說說看啊」。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{客|きゃく}はいらいらした{様子|ようす}で、{早|はや}くしろ",
+        "pieces": ["と", "ばかりに", "{腕時計|うでどけい}に", "{目|め}を"],
+        "suffix": "やった。",
+        "en": "The customer, clearly irritated, glanced at his watch as if to say 'Hurry up.'",
+        "zhHant": "客人一臉不耐煩，看了看手錶，彷彿在說「快一點」。"
+      }
+    ]
+  }
+]

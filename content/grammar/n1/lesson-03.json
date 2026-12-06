@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-017",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜はおろか",
+    "formation": "N + はおろか（〜も／さえ／すら／まで）",
+    "meaning": {
+      "en": "let alone …; not to mention …",
+      "zhHant": "別說…了，連…也…；…就更不用說了"
+    },
+    "explanation": {
+      "en": "XはおろかY(も)… says that X is the obvious case and that even Y, a more extreme case, is also true; it is most often negative: 私は海外はおろか、隣の県にさえ行ったことがない ('I've never even been to the next prefecture, let alone abroad'). Y is followed by も, さえ, すら or まで. おろか originally means 'foolish (even to mention)'.",
+      "zhHant": "「XはおろかY（も）…」表示X是理所當然的情況，連更極端的Y也是如此；多用於否定：「私は海外はおろか、隣の県にさえ行ったことがない」（別說國外了，我連隔壁縣都沒去過）。Y後面接「も」「さえ」「すら」或「まで」。「おろか」原本是『（連提都）愚蠢』的意思。"
+    },
+    "notes": {
+      "en": "Written and formal, but also heard in serious conversation; it carries surprise or criticism, so it is used mainly for negative or undesirable situations and never for requests or intentions. Compare どころか (N2), which can also flip an expectation (安いどころか高い), while はおろか only escalates in the same direction; はもちろん (N3) and はもとより (N2) are neutral and also work for positive things. もさることながら (next point) praises both items and stresses the second. Chinese 『別說…了，連…都…』 matches well; note that X, the obvious case, comes first in Japanese too.",
+      "zhHant": "屬於書面、正式的說法，在嚴肅的對話中也聽得到；帶有驚訝或批評的語氣，所以主要用於否定或不樂見的情況，不能用於請求或意志。和 N2 的「どころか」比較：「どころか」還能推翻預期（「安いどころか高い」），「はおろか」只能朝同一方向加強；N3 的「はもちろん」、N2 的「はもとより」語氣中性，也能用在正面的事。下一個句型「もさることながら」是肯定兩者、並強調後者。中文的『別說…了，連…都…』很對應，而且日文也是把理所當然的X放在前面。"
+    },
+    "keys": ["はおろか"],
+    "examples": [
+      {
+        "ja": "祖母は携帯電話はおろか、テレビのリモコンさえうまく使えない。",
+        "furigana": "{祖母|そぼ}は{携帯|けいたい}{電話|でんわ}はおろか、テレビのリモコンさえうまく{使|つか}えない。",
+        "en": "My grandmother can't even use the TV remote properly, let alone a mobile phone.",
+        "zhHant": "我奶奶別說手機了，連電視遙控器都不太會用。"
+      },
+      {
+        "ja": "忙しすぎて、休日はおろか、昼食をとる時間すらない。",
+        "furigana": "{忙|いそが}しすぎて、{休日|きゅうじつ}はおろか、{昼食|ちゅうしょく}をとる{時間|じかん}すらない。",
+        "en": "I'm so busy I don't even have time for lunch, let alone a day off.",
+        "zhHant": "忙到別說休假了，連吃午餐的時間都沒有。"
+      },
+      {
+        "ja": "その事故で、彼は財産はおろか、家族までも失ってしまった。",
+        "furigana": "その{事故|じこ}で、{彼|かれ}は{財産|ざいさん}はおろか、{家族|かぞく}までも{失|うしな}ってしまった。",
+        "en": "In that accident he lost not only his fortune but even his family.",
+        "zhHant": "在那場事故中，他不但失去了財產，甚至連家人都失去了。"
+      },
+      {
+        "ja": "この村には病院はおろか、コンビニの一軒もない。",
+        "furigana": "この{村|むら}には{病院|びょういん}はおろか、コンビニの{一軒|いっけん}もない。",
+        "en": "This village doesn't have a single convenience store, let alone a hospital.",
+        "zhHant": "這個村子別說醫院了，連一家便利商店都沒有。"
+      }
+    ],
+    "similar": ["n2-g-046", "n2-g-026", "n1-g-018", "n2-g-027", "n3-g-049"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は英語（　）、日本語の手紙さえまともに書けない。",
+        "furigana": "{彼|かれ}は{英語|えいご}（　）、{日本語|にほんご}の{手紙|てがみ}さえまともに{書|か}けない。",
+        "options": ["ばかりに", "とあって", "はおろか", "というより"],
+        "answer": 2,
+        "en": "He can't even write a proper letter in Japanese, let alone in English.",
+        "zhHant": "他別說英文了，連日文的信都寫不好。"
+      },
+      {
+        "kind": "particle",
+        "ja": "彼女は料理はおろか、お湯（　）沸かしたことがないそうだ。",
+        "furigana": "{彼女|かのじょ}は{料理|りょうり}はおろか、お{湯|ゆ}（　）{沸|わ}かしたことがないそうだ。",
+        "options": ["こそ", "さえ", "ほど", "なら"],
+        "answer": 1,
+        "en": "I hear she has never even boiled water, let alone cooked.",
+        "zhHant": "聽說她別說做菜了，連熱水都沒燒過。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "スケート{初心者|しょしんしゃ}の{私|わたし}は、",
+        "pieces": ["{滑|すべ}る", "こと", "はおろか", "{氷|こおり}の{上|うえ}に"],
+        "suffix": "{立|た}つことさえできなかった。",
+        "en": "As a complete beginner at skating, I couldn't even stand on the ice, let alone skate.",
+        "zhHant": "我是滑冰新手，別說滑了，連在冰上站都站不起來。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-018",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜もさることながら",
+    "formation": "N + もさることながら",
+    "meaning": {
+      "en": "X is (of course) notable, but even more so …; not only X but (above all) Y",
+      "zhHant": "…固然（不錯／重要），…更是…"
+    },
+    "explanation": {
+      "en": "XもさることながらY says that X certainly deserves mention, but Y deserves even more attention: このホテルは立地もさることながら、窓からの眺めが素晴らしい ('This hotel's location is great, of course, but the view from the windows is wonderful'). It is used to evaluate, usually positively, and puts the weight on the second item. さる is an old word for 'such', so it literally means 'X is such as it is, but …'.",
+      "zhHant": "「XもさることながらY」表示X固然值得一提，但Y更值得注意：「このホテルは立地もさることながら、窓からの眺めが素晴らしい」（這家飯店的地點固然好，從窗戶望出去的景色更是迷人）。用於評價，多半是正面的，重點放在後面的Y。「さる」是古語『那樣的』，字面意思是『X固然如此，但…』。"
+    },
+    "notes": {
+      "en": "Formal; found in reviews, speeches, essays and polite conversation. Unlike はおろか and どころか, which escalate a negative point, もさることながら gives a positive or neutral evaluation and stresses Y. Compare はもちろん (N3) and はもとより (N2): they say 'of course X, and also Y' with equal weight, whereas もさることながら makes Y the main point. It follows nouns only (✗ おいしいもさることながら → 味もさることながら).",
+      "zhHant": "語氣正式，常見於評論、致詞、文章和禮貌的對話。和用來加強負面情況的「はおろか」「どころか」不同，「もさることながら」是正面或中性的評價，並強調Y。和 N3 的「はもちろん」、N2 的「はもとより」比較：它們表示『X當然，Y也是』，兩者份量相同；「もさることながら」則把Y當作重點。前面只能接名詞（✗「おいしいもさることながら」→「味もさることながら」）。"
+    },
+    "keys": ["もさることながら"],
+    "examples": [
+      {
+        "ja": "この旅館は料理もさることながら、従業員の細やかな心配りが印象に残った。",
+        "furigana": "この{旅館|りょかん}は{料理|りょうり}もさることながら、{従業員|じゅうぎょういん}の{細|こま}やかな{心配|こころくば}りが{印象|いんしょう}に{残|のこ}った。",
+        "en": "The food at this inn was excellent, but what stayed with me even more was the staff's attentiveness.",
+        "zhHant": "這家旅館的料理固然美味，但員工細心周到的服務更令人印象深刻。"
+      },
+      {
+        "ja": "彼の作品は、技術の高さもさることながら、その独創的な発想が高く評価されている。",
+        "furigana": "{彼|かれ}の{作品|さくひん}は、{技術|ぎじゅつ}の{高|たか}さもさることながら、その{独創的|どくそうてき}な{発想|はっそう}が{高|たか}く{評価|ひょうか}されている。",
+        "en": "His work is highly regarded for its technical skill, of course, but above all for its original ideas.",
+        "zhHant": "他的作品技術固然精湛，但其獨創的構想更是備受好評。"
+      },
+      {
+        "ja": "就職先を選ぶ際は、給与もさることながら、職場の人間関係や働きやすさも重要だ。",
+        "furigana": "{就職先|しゅうしょくさき}を{選|えら}ぶ{際|さい}は、{給与|きゅうよ}もさることながら、{職場|しょくば}の{人間|にんげん}{関係|かんけい}や{働|はたら}きやすさも{重要|じゅうよう}だ。",
+        "en": "When choosing where to work, salary matters, of course, but relationships at work and how easy the place is to work in are just as important.",
+        "zhHant": "選擇工作時，薪資固然重要，職場人際關係和工作環境是否友善也同樣重要。"
+      },
+      {
+        "ja": "優勝した選手の努力もさることながら、それを支え続けた家族の存在も忘れてはならない。",
+        "furigana": "{優勝|ゆうしょう}した{選手|せんしゅ}の{努力|どりょく}もさることながら、それを{支|ささ}え{続|つづ}けた{家族|かぞく}の{存在|そんざい}も{忘|わす}れてはならない。",
+        "en": "The champion's own efforts speak for themselves, but we must not forget the family who supported them all along.",
+        "zhHant": "奪冠選手的努力固然可貴，一路支持他的家人也同樣不能忘記。"
+      }
+    ],
+    "similar": ["n1-g-017", "n2-g-026", "n3-g-049", "n2-g-023"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "このスマートフォンは、性能（　）、デザインの美しさで若者に人気がある。",
+        "furigana": "このスマートフォンは、{性能|せいのう}（　）、デザインの{美|うつく}しさで{若者|わかもの}に{人気|にんき}がある。",
+        "options": ["はおろか", "どころか", "ならでは", "もさることながら"],
+        "answer": 3,
+        "en": "This smartphone is popular with young people for its performance, of course, but above all for its beautiful design.",
+        "zhHant": "這款智慧型手機的性能固然出色，但更以美麗的設計受到年輕人喜愛。"
+      },
+      {
+        "kind": "particle",
+        "ja": "試験に合格するには、知識（　）さることながら、当日の体調管理も大切だ。",
+        "furigana": "{試験|しけん}に{合格|ごうかく}するには、{知識|ちしき}（　）さることながら、{当日|とうじつ}の{体調|たいちょう}{管理|かんり}も{大切|たいせつ}だ。",
+        "options": ["も", "は", "を", "が"],
+        "answer": 0,
+        "en": "To pass the exam, knowledge matters, of course, but managing your physical condition on the day is just as important.",
+        "zhHant": "要通過考試，知識固然重要，考試當天的身體狀況管理也很重要。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{映画|えいが}は",
+        "pieces": ["ストーリー", "も", "さることながら", "{音楽|おんがく}の"],
+        "suffix": "{美|うつく}しさが{際立|きわだ}っている。",
+        "en": "This film has a good story, of course, but the beauty of its music really stands out.",
+        "zhHant": "這部電影的劇情固然精彩，音樂之美更是出色。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-019",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜だに",
+    "formation": "V辞書形（想像する・考える・聞く・思う）+ だに；N + だに + 〜ない",
+    "meaning": {
+      "en": "even just (thinking or hearing); not even …",
+      "zhHant": "光是…就…；連…都（不）…"
+    },
+    "explanation": {
+      "en": "だに is a literary 'even' with two uses. (1) After a few verbs of thinking or hearing, it means 'just doing this alone already causes a feeling': 考えるだに恐ろしい ('Just thinking about it is terrifying'). (2) After a noun, with a negative, it means 'not even': 微動だにしない ('not move a muscle'), 夢にだに思わなかった ('never even dreamed').",
+      "zhHant": "「だに」是文言的『連、甚至』，有兩種用法。(1) 接在少數表示思考或聽聞的動詞後面，表示『光是這樣做就已經引起某種感受』：「考えるだに恐ろしい」（光是想就覺得可怕）。(2) 接在名詞後面、搭配否定，表示『連…都不』：「微動だにしない」（紋風不動）、「夢にだに思わなかった」（連做夢都沒想到）。"
+    },
+    "notes": {
+      "en": "Literary and stiff; outside a handful of fixed phrases (考えるだに, 想像するだに, 聞くだに, 思うだに, 微動だにしない, 一顧だにしない, 夢にだに) it is hardly used. The feeling in use (1) is almost always negative: 恐ろしい, ぞっとする, 胸が痛む. すら (N2) and さえ (N3) are the general words for 'even' and work with any noun; だに is limited to these set phrases. English 'the mere thought of it …' fits use (1) well.",
+      "zhHant": "屬於文言、生硬的說法；除了少數固定說法（「考えるだに」「想像するだに」「聞くだに」「思うだに」「微動だにしない」「一顧だにしない」「夢にだに」）之外幾乎不用。用法(1)的感受幾乎都是負面的：「恐ろしい」「ぞっとする」「胸が痛む」。N2 的「すら」、N3 的「さえ」是一般表示『連』的詞，可以接任何名詞；「だに」只限於這些固定說法。用法(1)可以聯想中文的『光是想到就…』。"
+    },
+    "keys": ["(?<=[るくう動顧に])だに"],
+    "examples": [
+      {
+        "ja": "あの大地震がもし真夜中に起きていたらと、想像するだに恐ろしい。",
+        "furigana": "あの{大地震|だいじしん}がもし{真夜中|まよなか}に{起|お}きていたらと、{想像|そうぞう}するだに{恐|おそ}ろしい。",
+        "en": "Just imagining what would have happened if that big earthquake had struck in the middle of the night is terrifying.",
+        "zhHant": "光是想像那場大地震如果發生在半夜會怎樣，就令人不寒而慄。"
+      },
+      {
+        "ja": "衛兵は観光客にどれだけ話しかけられても、微動だにしなかった。",
+        "furigana": "{衛兵|えいへい}は{観光客|かんこうきゃく}にどれだけ{話|はな}しかけられても、{微動|びどう}だにしなかった。",
+        "en": "No matter how many tourists spoke to him, the guard didn't move a muscle.",
+        "zhHant": "不管遊客怎麼跟他搭話，衛兵都紋風不動。"
+      },
+      {
+        "ja": "自分の書いた小説が映画化されるなど、夢にだに思わなかった。",
+        "furigana": "{自分|じぶん}の{書|か}いた{小説|しょうせつ}が{映画化|えいがか}されるなど、{夢|ゆめ}にだに{思|おも}わなかった。",
+        "en": "I never even dreamed that a novel I wrote would be made into a film.",
+        "zhHant": "我連做夢都沒想到，自己寫的小說會被拍成電影。"
+      },
+      {
+        "ja": "戦争で子どもたちが犠牲になっていると聞くだに、胸が締め付けられる思いがする。",
+        "furigana": "{戦争|せんそう}で{子|こ}どもたちが{犠牲|ぎせい}になっていると{聞|き}くだに、{胸|むね}が{締|し}め{付|つ}けられる{思|おも}いがする。",
+        "en": "Just hearing that children are falling victim to the war makes my heart ache.",
+        "zhHant": "光是聽到孩子們在戰爭中犧牲，就讓我心如刀割。"
+      }
+    ],
+    "similar": ["n2-g-027", "n3-g-060", "n1-g-020"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "会社側は、社員たちの切実な訴えを一顧（　）しなかった。",
+        "furigana": "{会社|かいしゃ}{側|がわ}は、{社員|しゃいん}たちの{切実|せつじつ}な{訴|うった}えを{一顧|いっこ}（　）しなかった。",
+        "options": ["ほど", "こそ", "まで", "だに"],
+        "answer": 3,
+        "en": "The company didn't give the employees' urgent appeals a moment's consideration.",
+        "zhHant": "公司方面對員工們迫切的訴求完全置之不理。"
+      },
+      {
+        "kind": "form",
+        "ja": "この計画が失敗したら会社がどうなるか、（　）だに恐ろしい。",
+        "furigana": "この{計画|けいかく}が{失敗|しっぱい}したら{会社|かいしゃ}がどうなるか、（　）だに{恐|おそ}ろしい。",
+        "options": ["{考|かんが}えて", "{考|かんが}える", "{考|かんが}え", "{考|かんが}えた"],
+        "answer": 1,
+        "en": "Just thinking about what would happen to the company if this plan failed is frightening.",
+        "zhHant": "光是想到這個計畫失敗的話公司會變成怎樣，就令人害怕。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一人|ひとり}で{冬山|ふゆやま}に{取|と}り{残|のこ}される",
+        "pieces": ["など", "{想像|そうぞう}", "する", "だに"],
+        "suffix": "ぞっとする。",
+        "en": "The mere thought of being stranded alone on a mountain in winter makes me shudder.",
+        "zhHant": "光是想像自己一個人被困在冬天的山上，就讓人毛骨悚然。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-020",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜たりとも〜ない",
+    "formation": "一 + 助数詞（一日・一円・一瞬・一人など）+ たりとも + 〜ない",
+    "meaning": {
+      "en": "not even one …; not a single …",
+      "zhHant": "即使一…也不…；連一…都不…"
+    },
+    "explanation": {
+      "en": "一 + counter + たりとも + negative says firmly that not even the smallest unit is allowed or exists: 一秒たりとも無駄にできない ('We can't waste even a single second'). It is used with 一日, 一秒, 一瞬, 一人, 一円, 一滴, 一歩, 一言 and so on. The ending is usually a prohibition or a strong negative such as 〜てはならない, 〜わけにはいかない or 〜ない.",
+      "zhHant": "「一＋量詞＋たりとも＋否定」語氣堅決地表示連最小的單位都不允許或不存在：「一秒たりとも無駄にできない」（連一秒都不能浪費）。常和「一日」「一秒」「一瞬」「一人」「一円」「一滴」「一歩」「一言」等搭配。句尾通常是禁止或強烈否定，例如「〜てはならない」「〜わけにはいかない」「〜ない」。"
+    },
+    "notes": {
+      "en": "Formal and emphatic: speeches, resolutions, dramatic writing and warnings. It is stronger than plain 一〜も〜ない (一日も休まない). In notices you will also see 何人（なんぴと）たりとも 'no one whatsoever'. Compare すら／さえ (general 'even') and だに (literary set phrases). It only works with 'one' of something: ✗ 十円たりとも.",
+      "zhHant": "語氣正式而強烈，用於致詞、決心、戲劇性的文章和警告。比一般的「一〜も〜ない」（「一日も休まない」）更強烈。告示中還會看到「何人（なんぴと）たりとも」（任何人都不得…）。可以和「すら／さえ」（一般的『連』）、「だに」（文言的固定說法）比較。只能和『一』個單位搭配：✗「十円たりとも」。"
+    },
+    "keys": ["たりとも"],
+    "examples": [
+      {
+        "ja": "本番まであと一週間だ。一日たりとも練習を休むわけにはいかない。",
+        "furigana": "{本番|ほんばん}まであと{一週間|いっしゅうかん}だ。{一日|いちにち}たりとも{練習|れんしゅう}を{休|やす}むわけにはいかない。",
+        "en": "There's only a week to go until the performance. I can't afford to skip practice for even a single day.",
+        "zhHant": "離正式演出只剩一週了，連一天都不能停止練習。"
+      },
+      {
+        "ja": "皆様からお預かりした大切な寄付金は、一円たりとも無駄にはいたしません。",
+        "furigana": "{皆様|みなさま}からお{預|あず}かりした{大切|たいせつ}な{寄付金|きふきん}は、{一円|いちえん}たりとも{無駄|むだ}にはいたしません。",
+        "en": "We will not waste a single yen of the precious donations you have entrusted to us.",
+        "zhHant": "各位託付給我們的寶貴捐款，我們連一塊錢都不會浪費。"
+      },
+      {
+        "ja": "手術中は、一瞬たりとも気を抜くことは許されない。",
+        "furigana": "{手術中|しゅじゅつちゅう}は、{一瞬|いっしゅん}たりとも{気|き}を{抜|ぬ}くことは{許|ゆる}されない。",
+        "en": "During an operation, you can't let your guard down for even a moment.",
+        "zhHant": "手術進行中，連一瞬間都不能鬆懈。"
+      },
+      {
+        "ja": "ここから先は、何人たりとも立ち入ることを禁ずる。",
+        "furigana": "ここから{先|さき}は、{何人|なんぴと}たりとも{立|た}ち{入|い}ることを{禁|きん}ずる。",
+        "en": "Beyond this point, entry is forbidden to all persons without exception.",
+        "zhHant": "此處以後，任何人一律禁止進入。"
+      }
+    ],
+    "similar": ["n1-g-019", "n2-g-027", "n3-g-060"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "次の災害では、一人（　）犠牲者を出してはならない。",
+        "furigana": "{次|つぎ}の{災害|さいがい}では、{一人|ひとり}（　）{犠牲者|ぎせいしゃ}を{出|だ}してはならない。",
+        "options": ["たりとも", "ばかりか", "ずつ", "ならでは"],
+        "answer": 0,
+        "en": "In the next disaster, we must not lose a single life.",
+        "zhHant": "下一次災害中，絕不能再有任何一個人犧牲。"
+      },
+      {
+        "kind": "form",
+        "ja": "小さな子どもがプールで遊んでいる間は、（　）たりとも目を離さないでください。",
+        "furigana": "{小|ちい}さな{子|こ}どもがプールで{遊|あそ}んでいる{間|あいだ}は、（　）たりとも{目|め}を{離|はな}さないでください。",
+        "options": ["{少|すこ}し", "しばらく", "{一瞬|いっしゅん}", "ちょっと"],
+        "answer": 2,
+        "en": "While small children are playing in the pool, please don't take your eyes off them for even a moment.",
+        "zhHant": "小孩在泳池玩耍時，請一刻也不要把視線移開。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{試合|しあい}で{相手|あいて}に",
+        "pieces": ["{一点|いってん}", "たりとも", "{与|あた}える", "わけには"],
+        "suffix": "いかない。",
+        "en": "In this match, we can't give our opponents even a single point.",
+        "zhHant": "這場比賽，連一分都不能讓給對手。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-021",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜にして",
+    "formation": "N + にして",
+    "meaning": {
+      "en": "only at (that stage); only someone like …; being … (and at the same time)",
+      "zhHant": "到了…才…；正因為是…才…；既是…又…"
+    },
+    "explanation": {
+      "en": "にして has several literary uses. (1) After an age, a point in time or a number of attempts, it means 'only at that point did …': 三度目の受験にして、ようやく合格した ('I finally passed on my third attempt'). (2) After a person, often with 初めて, it means 'only someone like that could …': 彼にして初めてできることだ. (3) It joins two descriptions of one thing: 'being X and at the same time Y'. Set phrases include 一瞬にして ('in an instant') and 一夜にして ('overnight').",
+      "zhHant": "「にして」有幾種文言用法。(1) 接在年齡、時間點或次數後面，表示『到了那時才…』：「三度目の受験にして、ようやく合格した」（考到第三次才終於考上）。(2) 接在人後面，常和「初めて」連用，表示『正因為是那樣的人才能…』：「彼にして初めてできることだ」。(3) 把同一事物的兩種身分連起來，表示『既是X，同時也是Y』。固定說法有「一瞬にして」（轉眼之間）、「一夜にして」（一夜之間）。"
+    },
+    "notes": {
+      "en": "Written and formal; in speech you would say になってやっと, だからこそ or でありながら. Use (1) usually comes with 初めて, ようやく or ついに. Don't confuse it with にしては (N3, 'for a …, surprisingly'): 七十歳にしては若い means 'young for seventy', while 七十歳にして初めて means 'only at seventy for the first time'. Also don't mix it up with ordinary にして 'make it …' (静かにして).",
+      "zhHant": "屬於書面、正式的說法；口語會說「になってやっと」「だからこそ」或「でありながら」。用法(1)通常和「初めて」「ようやく」「ついに」一起出現。不要和 N3 的「にしては」（以…來說算是…）混淆：「七十歳にしては若い」是『以七十歲來說很年輕』，「七十歳にして初めて」則是『到了七十歲才第一次』。也不要和一般的「にして」（弄成…：「静かにして」）搞混。"
+    },
+    "keys": ["(?<=[一-龯ァ-ヶー])にして"],
+    "examples": [
+      {
+        "ja": "彼女は五度目の挑戦にして、ついに念願の金メダルを手にした。",
+        "furigana": "{彼女|かのじょ}は{五度目|ごどめ}の{挑戦|ちょうせん}にして、ついに{念願|ねんがん}の{金|きん}メダルを{手|て}にした。",
+        "en": "On her fifth attempt, she finally won the gold medal she had long dreamed of.",
+        "zhHant": "她在第五次挑戰時，終於拿到了夢寐以求的金牌。"
+      },
+      {
+        "ja": "長年築き上げてきた信頼も、一つの不祥事で一瞬にして崩れ去った。",
+        "furigana": "{長年|ながねん}{築|きず}き{上|あ}げてきた{信頼|しんらい}も、{一|ひと}つの{不祥事|ふしょうじ}で{一瞬|いっしゅん}にして{崩|くず}れ{去|さ}った。",
+        "en": "The trust built up over many years crumbled in an instant because of a single scandal.",
+        "zhHant": "多年累積的信任，也因為一件醜聞在轉瞬間崩塌。"
+      },
+      {
+        "ja": "この難しい手術は、経験豊富な彼にして初めて成功させることができたのだ。",
+        "furigana": "この{難|むずか}しい{手術|しゅじゅつ}は、{経験|けいけん}{豊富|ほうふ}な{彼|かれ}にして{初|はじ}めて{成功|せいこう}させることができたのだ。",
+        "en": "Only someone as experienced as him could have pulled off this difficult operation.",
+        "zhHant": "這台困難的手術，正因為是經驗豐富的他，才得以成功。"
+      },
+      {
+        "ja": "この寺は千年の歴史を持つ文化財にして、今なお人々が日々祈りをささげる信仰の場でもある。",
+        "furigana": "この{寺|てら}は{千年|せんねん}の{歴史|れきし}を{持|も}つ{文化財|ぶんかざい}にして、{今|いま}なお{人々|ひとびと}が{日々|ひび}{祈|いの}りをささげる{信仰|しんこう}の{場|ば}でもある。",
+        "en": "This temple is a cultural treasure with a thousand years of history and, at the same time, still a place of worship where people pray every day.",
+        "zhHant": "這座寺廟既是擁有千年歷史的文化資產，至今也仍是人們每天祈禱的信仰之地。"
+      }
+    ],
+    "similar": ["n3-g-042", "n3-g-007", "n1-g-015"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は七十歳（　）初めて小説を書き、いきなり文学賞を受賞した。",
+        "furigana": "{彼|かれ}は{七十歳|ななじゅっさい}（　）{初|はじ}めて{小説|しょうせつ}を{書|か}き、いきなり{文学賞|ぶんがくしょう}を{受賞|じゅしょう}した。",
+        "options": ["にとって", "にしては", "にして", "にかけて"],
+        "answer": 2,
+        "en": "He wrote his first novel at the age of seventy and won a literary prize right away.",
+        "zhHant": "他到了七十歲才第一次寫小說，結果一舉拿下文學獎。"
+      },
+      {
+        "kind": "form",
+        "ja": "何十年もかけて築かれた美しい街並みが、大火によって一夜（　）灰になった。",
+        "furigana": "{何十年|なんじゅうねん}もかけて{築|きず}かれた{美|うつく}しい{街並|まちな}みが、{大火|たいか}によって{一夜|いちや}（　）{灰|はい}になった。",
+        "options": ["として", "にしても", "とすれば", "にして"],
+        "answer": 3,
+        "en": "A beautiful townscape built up over decades was reduced to ashes overnight by a great fire.",
+        "zhHant": "花了數十年打造的美麗街景，一夜之間就被大火燒成灰燼。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{結婚|けっこん}",
+        "pieces": ["{十年目|じゅうねんめ}", "にして", "{待望|たいぼう}の", "{第一子|だいいっし}が"],
+        "suffix": "{誕生|たんじょう}した。",
+        "en": "Ten years into their marriage, their long-awaited first child was finally born.",
+        "zhHant": "結婚第十年，他們期盼已久的第一個孩子終於誕生了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-022",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜ならでは（の）",
+    "formation": "N + ならではの + N／N + ならではだ",
+    "meaning": {
+      "en": "unique to …; that only … could have or do",
+      "zhHant": "…特有的；只有…才（有／能）…"
+    },
+    "explanation": {
+      "en": "XならではのY says that Y is something only X has or can produce, a characteristic and usually positive quality: この温泉街ならではの風情 ('a charm you only find in this hot-spring town'). It normally appears as ならではの + noun, or ならではだ at the end of a sentence.",
+      "zhHant": "「XならではのY」表示Y是只有X才有、或只有X才做得出來的特色，通常是正面的特質：「この温泉街ならではの風情」（只有這個溫泉街才有的風情）。一般用「ならではの＋名詞」的形式，或放在句尾說「ならではだ」。"
+    },
+    "notes": {
+      "en": "Common in advertising, travel writing and reviews, and also natural in conversation. It is a compliment, so it is rarely used for negative traits. Compare らしい ('typical of', neutral and general): ならでは stresses that nobody else could offer it. Compared with だけあって (N2, 'as you'd expect from'), ならでは describes the unique thing itself rather than a result. Don't drop the の before a noun (✗ 地元ならでは料理).",
+      "zhHant": "常見於廣告、旅遊文章和評論，日常對話中也很自然。它是一種稱讚，所以很少用於負面特質。和語氣中性、意思較廣的「らしい」（很有…的樣子）比較，「ならでは」強調的是『別處沒有』。和 N2 的「だけあって」（不愧是…）比較，「ならでは」描述的是那獨特的事物本身，而不是結果。接名詞時不能省略「の」（✗「地元ならでは料理」）。"
+    },
+    "keys": ["ならでは"],
+    "examples": [
+      {
+        "ja": "地元の市場では、この季節ならではの新鮮な魚介類が手に入る。",
+        "furigana": "{地元|じもと}の{市場|いちば}では、この{季節|きせつ}ならではの{新鮮|しんせん}な{魚介類|ぎょかいるい}が{手|て}に{入|はい}る。",
+        "en": "At the local market, you can get fresh seafood that's only available at this time of year.",
+        "zhHant": "在當地市場，可以買到這個季節才有的新鮮海產。"
+      },
+      {
+        "ja": "この緻密な描写は、長年現場で取材を続けてきた記者ならではのものだ。",
+        "furigana": "この{緻密|ちみつ}な{描写|びょうしゃ}は、{長年|ながねん}{現場|げんば}で{取材|しゅざい}を{続|つづ}けてきた{記者|きしゃ}ならではのものだ。",
+        "en": "Such meticulous description could only come from a journalist who has spent many years reporting in the field.",
+        "zhHant": "如此細膩的描寫，只有長年在第一線採訪的記者才寫得出來。"
+      },
+      {
+        "ja": "子どもならではの自由な発想に、大人たちは驚かされた。",
+        "furigana": "{子|こ}どもならではの{自由|じゆう}な{発想|はっそう}に、{大人|おとな}たちは{驚|おどろ}かされた。",
+        "en": "The adults were amazed by the kind of free thinking only a child could come up with.",
+        "zhHant": "大人們對孩子特有的自由想像力感到驚訝。"
+      },
+      {
+        "ja": "せっかく沖縄まで来たんだから、ここならではの料理を食べてみない？",
+        "furigana": "せっかく{沖縄|おきなわ}まで{来|き}たんだから、ここならではの{料理|りょうり}を{食|た}べてみない？",
+        "en": "Since we've come all the way to Okinawa, why don't we try some food you can only get here?",
+        "zhHant": "難得都來到沖繩了，要不要吃吃看這裡才有的料理？"
+      }
+    ],
+    "similar": ["n1-g-023", "n2-g-056"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "この繊細な仕上がりは、熟練の職人ならでは（　）技と言えるだろう。",
+        "furigana": "この{繊細|せんさい}な{仕上|しあ}がりは、{熟練|じゅくれん}の{職人|しょくにん}ならでは（　）{技|わざ}と{言|い}えるだろう。",
+        "options": ["な", "の", "に", "が"],
+        "answer": 1,
+        "en": "This delicate finish is surely a skill that only a seasoned craftsman could have.",
+        "zhHant": "如此細膩的成品，可說是只有老練工匠才有的技藝。"
+      },
+      {
+        "kind": "form",
+        "ja": "旅行中は、海辺の町（　）新鮮な刺身を思う存分味わった。",
+        "furigana": "{旅行中|りょこうちゅう}は、{海辺|うみべ}の{町|まち}（　）{新鮮|しんせん}な{刺身|さしみ}を{思|おも}う{存分|ぞんぶん}{味|あじ}わった。",
+        "options": ["ならではの", "にしては", "はおろか", "をおいて"],
+        "answer": 0,
+        "en": "During the trip, I enjoyed to my heart's content the fresh sashimi you can only get in a seaside town.",
+        "zhHant": "旅行期間，我盡情享用了海邊小鎮才有的新鮮生魚片。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{展示|てんじ}されているのは、",
+        "pieces": ["{手作|てづく}り", "ならではの", "{温|あたた}かみが", "{感|かん}じられる"],
+        "suffix": "{作品|さくひん}ばかりだ。",
+        "en": "Everything on display has the kind of warmth only handmade things have.",
+        "zhHant": "展出的全是能感受到手工特有溫度的作品。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-023",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜をおいて〜ない",
+    "formation": "N + をおいて（ほかに）+ 〜ない",
+    "meaning": {
+      "en": "no one / nothing but …; apart from …, there is no …",
+      "zhHant": "除了…之外，沒有（別的）…；非…莫屬"
+    },
+    "explanation": {
+      "en": "XをおいてY(は)ない says that X is the only possible choice for Y and nothing or nobody else will do: この仕事を任せられるのは、彼をおいてほかにいない ('There is no one but him we can trust with this job'). It expresses high regard for X. おいて comes from 置く: 'putting X aside, there is no other'.",
+      "zhHant": "「XをおいてY（は）ない」表示X是Y唯一可能的人選或選擇，其他人事物都不行：「この仕事を任せられるのは、彼をおいてほかにいない」（能託付這份工作的，除了他再無別人）。表示對X的高度評價。「おいて」來自「置く」，意思是『把X放到一邊，就沒有別的了』。"
+    },
+    "notes": {
+      "en": "Formal; used in speeches, recommendations and essays. It always needs a negative (いない, ない, 考えられない) and usually ほかに. Unlike 以外に〜ない, which is a neutral 'except', をおいて praises X as the one and only candidate. Don't confuse it with において (N2, 'in, at'): 会議において vs 彼をおいて have different particles and meanings. Chinese 『非…莫屬』 is a perfect match.",
+      "zhHant": "語氣正式，用於致詞、推薦和評論文章。後面一定要接否定（「いない」「ない」「考えられない」），通常還會加上「ほかに」。和中性表示『除了…以外』的「以外に〜ない」不同，「をおいて」是在稱讚X是唯一的最佳人選。不要和 N2 的「において」（在…）混淆：「会議において」和「彼をおいて」助詞不同、意思也不同。中文的『非…莫屬』完全對應。"
+    },
+    "keys": ["をおいて"],
+    "examples": [
+      {
+        "ja": "この難局を乗り切れるリーダーは、彼女をおいてほかにいない。",
+        "furigana": "この{難局|なんきょく}を{乗|の}り{切|き}れるリーダーは、{彼女|かのじょ}をおいてほかにいない。",
+        "en": "There is no leader but her who can steer us through this crisis.",
+        "zhHant": "能帶領大家度過這個難關的領導者，非她莫屬。"
+      },
+      {
+        "ja": "日本の伝統工芸を学ぶなら、京都をおいてほかに適した場所はないだろう。",
+        "furigana": "{日本|にほん}の{伝統|でんとう}{工芸|こうげい}を{学|まな}ぶなら、{京都|きょうと}をおいてほかに{適|てき}した{場所|ばしょ}はないだろう。",
+        "en": "If you want to study traditional Japanese crafts, there's probably no better place than Kyoto.",
+        "zhHant": "如果要學習日本傳統工藝，大概沒有比京都更合適的地方了。"
+      },
+      {
+        "ja": "両国の関係を改善するには、対話をおいてほかに道はない。",
+        "furigana": "{両国|りょうこく}の{関係|かんけい}を{改善|かいぜん}するには、{対話|たいわ}をおいてほかに{道|みち}はない。",
+        "en": "Dialogue is the only way to improve relations between the two countries.",
+        "zhHant": "要改善兩國關係，除了對話之外別無他途。"
+      },
+      {
+        "ja": "今をおいて、新しいことに挑戦する機会はないのではないか。",
+        "furigana": "{今|いま}をおいて、{新|あたら}しいことに{挑戦|ちょうせん}する{機会|きかい}はないのではないか。",
+        "en": "Isn't now the only chance we'll ever get to try something new?",
+        "zhHant": "若不是現在，恐怕再也沒有挑戰新事物的機會了吧？"
+      }
+    ],
+    "similar": ["n1-g-022", "n2-g-126", "n3-g-063"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "次期社長にふさわしい人物は、田中さん（　）ほかにいないと思います。",
+        "furigana": "{次期|じき}{社長|しゃちょう}にふさわしい{人物|じんぶつ}は、{田中|たなか}さん（　）ほかにいないと{思|おも}います。",
+        "options": ["において", "にとって", "をおいて", "によって"],
+        "answer": 2,
+        "en": "I believe there is no one but Mr. Tanaka suited to be the next president.",
+        "zhHant": "我認為最適合擔任下一任社長的人，非田中先生莫屬。"
+      },
+      {
+        "kind": "form",
+        "ja": "この難しい病気を治せる医師は、世界中でも彼をおいて（　）と言われている。",
+        "furigana": "この{難|むずか}しい{病気|びょうき}を{治|なお}せる{医師|いし}は、{世界中|せかいじゅう}でも{彼|かれ}をおいて（　）と{言|い}われている。",
+        "options": ["{大勢|おおぜい}いる", "ほかにいる", "{少|すく}なくない", "ほかにいない"],
+        "answer": 3,
+        "en": "It is said that no doctor in the world but him can cure this difficult disease.",
+        "zhHant": "據說能治好這種難治之症的醫師，全世界除了他之外再無別人。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{役|やく}を{演|えん}じられる{俳優|はいゆう}は、",
+        "pieces": ["{彼|かれ}を", "おいて", "ほかに", "{考|かんが}えられ"],
+        "suffix": "ない。",
+        "en": "I can't think of any actor but him who could play this role.",
+        "zhHant": "能演這個角色的演員，除了他之外想不到別人。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-024",
+    "level": "N1",
+    "lesson": 3,
+    "pattern": "〜とて",
+    "formation": "N + とて／N + だとて；Vた形 + とて",
+    "meaning": {
+      "en": "even (X); even if …",
+      "zhHant": "即使…也…；就算是…也…"
+    },
+    "explanation": {
+      "en": "とて is a literary 'even' or 'even if'. (1) After a noun, it means 'even X (is no exception)': 教師とて、知らないことはある ('Even teachers don't know everything'); it often leads to 〜とて例外ではない. (2) After a past form, it means 'even if you did …, it would be no use': 今さら急いだとて、もう間に合うまい.",
+      "zhHant": "「とて」是文言的『即使、就算』。(1) 接在名詞後面，表示『就算是X也（不例外）』：「教師とて、知らないことはある」（就算是老師，也有不知道的事）；常接成「〜とて例外ではない」。(2) 接在動詞「た」形後面，表示『就算做了…也沒用』：「今さら急いだとて、もう間に合うまい」。"
+    },
+    "notes": {
+      "en": "Written and slightly old-fashioned, but 〜とて例外ではない and 私とて are common in essays, editorials and formal speech. The everyday equivalents are でも and だって (N3); use (2) is close to たところで (N2, 'even if … it's no use') and としても (N3). The second half is usually negative or says 'no exception'. Don't confuse it with として ('as') or とても ('very').",
+      "zhHant": "屬於書面、略帶古風的說法，不過「〜とて例外ではない」「私とて」在評論文章、社論和正式演說中很常見。日常的對應說法是「でも」和 N3 的「だって」；用法(2)和 N2 的「たところで」（就算…也沒用）、N3 的「としても」很接近。後半句通常是否定，或表示『不例外』。不要和「として」（作為）或「とても」（非常）混淆。"
+    },
+    "keys": ["とて(?![もつ])"],
+    "examples": [
+      {
+        "ja": "私とて人間だ。疲れれば弱音を吐きたくなることもある。",
+        "furigana": "{私|わたし}とて{人間|にんげん}だ。{疲|つか}れれば{弱音|よわね}を{吐|は}きたくなることもある。",
+        "en": "I'm only human too. When I'm tired, there are times I feel like complaining.",
+        "zhHant": "我也是人啊，累的時候也會想發發牢騷。"
+      },
+      {
+        "ja": "少子化の影響は深刻で、名門大学とて例外ではない。",
+        "furigana": "{少子化|しょうしか}の{影響|えいきょう}は{深刻|しんこく}で、{名門|めいもん}{大学|だいがく}とて{例外|れいがい}ではない。",
+        "en": "The impact of the falling birth rate is serious, and even prestigious universities are no exception.",
+        "zhHant": "少子化的影響十分嚴重，就連名校也不例外。"
+      },
+      {
+        "ja": "今さら後悔したとて、失った時間は戻ってこない。",
+        "furigana": "{今|いま}さら{後悔|こうかい}したとて、{失|うしな}った{時間|じかん}は{戻|もど}ってこない。",
+        "en": "Even if you regret it now, the time you've lost won't come back.",
+        "zhHant": "事到如今就算後悔，失去的時間也回不來了。"
+      },
+      {
+        "ja": "親だとて、子どもの人生を勝手に決めてよいわけではない。",
+        "furigana": "{親|おや}だとて、{子|こ}どもの{人生|じんせい}を{勝手|かって}に{決|き}めてよいわけではない。",
+        "en": "Even parents have no right to decide their children's lives for them.",
+        "zhHant": "即使是父母，也不能擅自決定孩子的人生。"
+      }
+    ],
+    "similar": ["n2-g-044", "n3-g-019", "n3-g-021", "n1-g-041"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "ベテランの彼（　）、初めて扱う分野では失敗することもある。",
+        "furigana": "ベテランの{彼|かれ}（　）、{初|はじ}めて{扱|あつか}う{分野|ぶんや}では{失敗|しっぱい}することもある。",
+        "options": ["とて", "ほど", "ので", "より"],
+        "answer": 0,
+        "en": "Even a veteran like him sometimes slips up in a field he's dealing with for the first time.",
+        "zhHant": "就算是老手如他，在初次接觸的領域也難免會失敗。"
+      },
+      {
+        "kind": "form",
+        "ja": "今から駅まで（　）とて、もう終電には間に合わないだろう。",
+        "furigana": "{今|いま}から{駅|えき}まで（　）とて、もう{終電|しゅうでん}には{間|ま}に{合|あ}わないだろう。",
+        "options": ["{走|はし}る", "{走|はし}った", "{走|はし}って", "{走|はし}ろう"],
+        "answer": 1,
+        "en": "Even if we ran to the station now, we probably wouldn't make the last train.",
+        "zhHant": "就算現在跑去車站，大概也趕不上末班車了。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{不況|ふきょう}では、",
+        "pieces": ["{大手|おおて}", "{企業|きぎょう}", "とて", "{安泰|あんたい}"],
+        "suffix": "ではない。",
+        "en": "In this recession, even big companies aren't safe.",
+        "zhHant": "在這波不景氣中，就連大企業也不是高枕無憂。"
+      }
+    ]
+  }
+]

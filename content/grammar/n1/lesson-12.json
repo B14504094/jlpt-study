@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-088",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜ずにはおかない／〜ないではおかない",
+    "formation": "Vない形（ないを取る）+ ずにはおかない（する → せずにはおかない）；Vない形 + ないではおかない",
+    "meaning": {
+      "en": "cannot fail to (make someone feel or do); will definitely (do)",
+      "zhHant": "必然會…；勢必…；不…絕不罷休"
+    },
+    "explanation": {
+      "en": "This pattern has two uses. (1) With a thing or event as subject, often with a causative verb of feeling: it inevitably produces a reaction in people: この映画は見る人を感動させずにはおかない ('This film cannot fail to move those who see it'). (2) With a person as subject: a fierce determination to do something no matter what: 犯人を必ず捕まえずにはおかない ('I won't rest until I catch the culprit'). The literal sense is 'will not leave things without doing'.",
+      "zhHant": "這個句型有兩種用法。（1）主語是事物或事件，常搭配表示情感的使役動詞：必然會引起人們的某種反應：「この映画は見る人を感動させずにはおかない」（這部電影必定讓看的人深受感動）。（2）主語是人：無論如何都要做到的強烈決心：「犯人を必ず捕まえずにはおかない」（不抓到犯人絕不罷休）。字面意思是『不做就不會罷手』。"
+    },
+    "notes": {
+      "en": "Written and formal; use (2) sounds dramatic, as in novels or declarations. Contrast ずにはいられない (N3): an urge the speaker cannot hold back (笑わずにはいられない), where the subject is the person who feels it; with ずにはおかない (1), the subject is the cause, and the feeling arises in others, so the verb is usually causative (人を感動させずにはおかない, not ✗ 人を感動せずにはおかない). ずにはすまない (next point) is an obligation imposed by the situation: you won't be let off without doing it. する becomes せずにはおかない (✗ しずには).",
+      "zhHant": "書面、正式；用法（2）聽起來很有戲劇性，像小說或宣言。對比N3的「ずにはいられない」：說話者忍不住的衝動（「笑わずにはいられない」），主語是有那種感受的人；「ずにはおかない」用法（1）的主語則是原因，情感是在別人身上引發的，所以動詞通常用使役形（「人を感動させずにはおかない」，不說✗「人を感動せずにはおかない」）。下一個句型「ずにはすまない」是情勢所加的義務：不做就交代不過去。「する」要變成「せずにはおかない」（✗「しずには」）。"
+    },
+    "keys": ["ずにはおかない", "ないではおかない"],
+    "examples": [
+      {
+        "ja": "彼の力強いスピーチは、聴く者の心を揺さぶらずにはおかない。",
+        "furigana": "{彼|かれ}の{力強|ちからづよ}いスピーチは、{聴|き}く{者|もの}の{心|こころ}を{揺|ゆ}さぶらずにはおかない。",
+        "en": "His powerful speech cannot fail to stir the hearts of those who hear it.",
+        "zhHant": "他鏗鏘有力的演說，必定撼動每一位聽眾的心。"
+      },
+      {
+        "ja": "今回の大幅な値上げは、家計に深刻な影響を与えずにはおかないだろう。",
+        "furigana": "{今回|こんかい}の{大幅|おおはば}な{値上|ねあ}げは、{家計|かけい}に{深刻|しんこく}な{影響|えいきょう}を{与|あた}えずにはおかないだろう。",
+        "en": "This steep price rise is bound to have a serious impact on household budgets.",
+        "zhHant": "這次的大幅漲價，勢必會對家庭開支造成嚴重影響。"
+      },
+      {
+        "ja": "この作家の描く戦争の場面は、読む者に平和の尊さを考えさせずにはおかない。",
+        "furigana": "この{作家|さっか}の{描|えが}く{戦争|せんそう}の{場面|ばめん}は、{読|よ}む{者|もの}に{平和|へいわ}の{尊|とうと}さを{考|かんが}えさせずにはおかない。",
+        "en": "The war scenes this author depicts cannot fail to make readers reflect on how precious peace is.",
+        "zhHant": "這位作家筆下的戰爭場景，必定讓讀者思考和平的可貴。"
+      },
+      {
+        "ja": "主人公は、父を陥れた者たちに必ず罪を償わせないではおかないと心に誓った。",
+        "furigana": "{主人公|しゅじんこう}は、{父|ちち}を{陥|おとしい}れた{者|もの}たちに{必|かなら}ず{罪|つみ}を{償|つぐな}わせないではおかないと{心|こころ}に{誓|ちか}った。",
+        "en": "The hero swore to himself that he would make those who had framed his father pay for their crimes, whatever it took.",
+        "zhHant": "主角在心中發誓，一定要讓陷害父親的人付出代價，絕不罷休。"
+      }
+    ],
+    "similar": ["n3-g-115", "n1-g-089", "n1-g-097"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女の歌声は、聴く人を（　）ずにはおかない。",
+        "furigana": "{彼女|かのじょ}の{歌声|うたごえ}は、{聴|き}く{人|ひと}を（　）ずにはおかない。",
+        "options": ["{感動|かんどう}させ", "{感動|かんどう}し", "{感動|かんどう}せ", "{感動|かんどう}する"],
+        "answer": 0,
+        "en": "Her singing voice cannot fail to move those who hear it.",
+        "zhHant": "她的歌聲必定讓聽的人深受感動。"
+      },
+      {
+        "kind": "particle",
+        "ja": "これほどの環境破壊は、将来の世代に深刻な影響を及ぼさず（　）おかないだろう。",
+        "furigana": "これほどの{環境|かんきょう}{破壊|はかい}は、{将来|しょうらい}の{世代|せだい}に{深刻|しんこく}な{影響|えいきょう}を{及|およ}ぼさず（　）おかないだろう。",
+        "options": ["にも", "では", "には", "とは"],
+        "answer": 2,
+        "en": "Environmental destruction on this scale is bound to have serious effects on future generations.",
+        "zhHant": "如此嚴重的環境破壞，勢必會對未來的世代造成深遠的影響。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "その{写真|しゃしん}は、{見|み}る{者|もの}に",
+        "pieces": ["{戦争|せんそう}の", "{悲惨|ひさん}さを", "{感|かん}じさせ", "ずには"],
+        "suffix": "おかない。",
+        "en": "That photograph cannot fail to make those who see it feel the horror of war.",
+        "zhHant": "那張照片必定讓看到的人感受到戰爭的悲慘。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-089",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜ずにはすまない／〜ないではすまない",
+    "formation": "Vない形（ないを取る）+ ずにはすまない（する → せずにはすまない）；Vない形 + ないではすまない",
+    "meaning": {
+      "en": "cannot get away without …; will have to …",
+      "zhHant": "不…不行；非…不可（否則交代不過去）"
+    },
+    "explanation": {
+      "en": "Aずにはすまない says that, given the situation, social expectations or one's own conscience, you will not be let off without doing A: 謝らずにはすまない ('I'll have to apologize'). A is typically apologizing, compensating, explaining or taking responsibility. すまない here is the negative of 済む, 'to be settled', so the literal sense is 'things won't be settled without doing A'.",
+      "zhHant": "「Aずにはすまない」表示依當時的情況、社會的期待或自己的良心，不做A就交代不過去：「謝らずにはすまない」（不道歉不行）。A通常是道歉、賠償、說明或負起責任。這裡的「すまない」是「済む」（了結）的否定，字面意思是『不做A事情就了結不了』。"
+    },
+    "notes": {
+      "en": "Formal; ないではすまない is a little softer and more common in speech. It is the flip side of ずに済む (N3), 'get by without doing' (謝らずに済んだ, 'I got away without apologizing'). Compare ずにはおかない (previous point), a cause that inevitably produces an effect or a person's fierce resolve, and ざるを得ない (N2), being forced by circumstances against your will; ずにはすまない stresses that society or the people involved will not accept anything less. With nouns, ではすまない is used: 謝罪だけではすまない ('an apology alone won't do').",
+      "zhHant": "正式；「ないではすまない」語氣稍軟，口語中較常用。它是N3「ずに済む」（不做也能過關）的反面（「謝らずに済んだ」是『沒道歉就過關了』）。比較上一個句型「ずにはおかない」（某個原因必然引起結果，或人的強烈決心），以及N2的「ざるを得ない」（被情勢所迫、違背意願）；「ずにはすまない」強調的是社會或相關的人不會接受其他做法。接名詞時用「ではすまない」：「謝罪だけではすまない」（光道歉是不夠的）。"
+    },
+    "keys": ["ずにはすまない", "ないではすまない"],
+    "examples": [
+      {
+        "ja": "大切な会議を無断で欠席したのだから、上司に謝らずにはすまないだろう。",
+        "furigana": "{大切|たいせつ}な{会議|かいぎ}を{無断|むだん}で{欠席|けっせき}したのだから、{上司|じょうし}に{謝|あやま}らずにはすまないだろう。",
+        "en": "Since I skipped an important meeting without telling anyone, I'll have to apologize to my boss.",
+        "zhHant": "無故缺席了重要的會議，不向上司道歉恐怕說不過去吧。"
+      },
+      {
+        "ja": "これほどの損害を出した以上、会社として何らかの補償をせずにはすまない。",
+        "furigana": "これほどの{損害|そんがい}を{出|だ}した{以上|いじょう}、{会社|かいしゃ}として{何|なん}らかの{補償|ほしょう}をせずにはすまない。",
+        "en": "Having caused this much damage, the company can't get away without offering some kind of compensation.",
+        "zhHant": "既然造成了這麼大的損失，公司勢必得做出某種賠償。"
+      },
+      {
+        "ja": "借りた本を汚してしまったので、新しいものを買って返さないではすまない。",
+        "furigana": "{借|か}りた{本|ほん}を{汚|よご}してしまったので、{新|あたら}しいものを{買|か}って{返|かえ}さないではすまない。",
+        "en": "I got the book I borrowed dirty, so I'll have to buy a new copy to return.",
+        "zhHant": "我把借來的書弄髒了，非得買一本新的還回去不可。"
+      },
+      {
+        "ja": "事実が明らかになった以上、大臣も国会で説明せずにはすまないのではないか。",
+        "furigana": "{事実|じじつ}が{明|あき}らかになった{以上|いじょう}、{大臣|だいじん}も{国会|こっかい}で{説明|せつめい}せずにはすまないのではないか。",
+        "en": "Now that the facts have come out, surely the minister will have to explain himself in the Diet too?",
+        "zhHant": "既然事實已經曝光，大臣恐怕也非得在國會說明不可了吧？"
+      }
+    ],
+    "similar": ["n1-g-088", "n3-g-075", "n2-g-092"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人の車を傷つけてしまった以上、修理代を（　）ずにはすまない。",
+        "furigana": "{人|ひと}の{車|くるま}を{傷|きず}つけてしまった{以上|いじょう}、{修理|しゅうり}{代|だい}を（　）ずにはすまない。",
+        "options": ["{払|はら}い", "{払|はら}う", "{払|はら}え", "{払|はら}わ"],
+        "answer": 3,
+        "en": "Having damaged someone else's car, I can't get away without paying for the repairs.",
+        "zhHant": "既然刮傷了別人的車，不賠修理費是說不過去的。"
+      },
+      {
+        "kind": "particle",
+        "ja": "約束を破ったのだから、きちんと説明しないで（　）すまないだろう。",
+        "furigana": "{約束|やくそく}を{破|やぶ}ったのだから、きちんと{説明|せつめい}しないで（　）すまないだろう。",
+        "options": ["も", "は", "が", "を"],
+        "answer": 1,
+        "en": "You broke your promise, so you'll have to explain yourself properly.",
+        "zhHant": "既然違背了約定，不好好解釋是說不過去的吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{部下|ぶか}のミスとはいえ、{上司|じょうし}として{何|なん}らかの",
+        "pieces": ["{責任|せきにん}を", "{取|と}ら", "ずには", "すまない"],
+        "suffix": "だろう。",
+        "en": "It may have been a subordinate's mistake, but as their boss, he'll have to take some kind of responsibility.",
+        "zhHant": "雖說是部下的失誤，身為上司恐怕也得負起某種責任吧。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-090",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜を余儀なくされる／〜を余儀なくさせる",
+    "formation": "N + を余儀なくされる（人・組織が主語）；N + を余儀なくさせる（原因が主語）",
+    "meaning": {
+      "en": "be forced to … (by circumstances) / force (someone) to …",
+      "zhHant": "被迫…；不得不… ／ 迫使…"
+    },
+    "explanation": {
+      "en": "余儀ない means 'unavoidable, leaving no other way'. Aを余儀なくされる says that circumstances beyond someone's control forced them into A: 台風のため、多くの便が欠航を余儀なくされた ('Because of the typhoon, many flights had to be cancelled'). Aを余儀なくさせる has the cause as its subject: 不況は多くの企業に人員削減を余儀なくさせた ('The recession forced many companies to cut staff'). A is a noun of action, usually something unwelcome: 中止, 延期, 撤退, 変更, 入院, 避難, 休業.",
+      "zhHant": "「余儀ない」是『不得已、別無他法』的意思。「Aを余儀なくされる」表示因為無法控制的情況，被迫做A：「台風のため、多くの便が欠航を余儀なくされた」（因為颱風，許多航班被迫停飛）。「Aを余儀なくさせる」則以原因為主語：「不況は多くの企業に人員削減を余儀なくさせた」（不景氣迫使許多企業裁員）。A是表示行為的名詞，通常是不樂見的事：「中止」「延期」「撤退」「変更」「入院」「避難」「休業」。"
+    },
+    "notes": {
+      "en": "Formal; typical of news and reports. It takes a noun, usually a する-noun (中止を余儀なくされる, not ✗ 中止するを余儀なくされる). The される form is far more common; the させる form appears mainly in writing. Compare ざるを得ない (N2), the speaker's own reluctant decision, used with verbs; を余儀なくされる reports objectively that an outside force left no choice. It is not used for welcome outcomes (✗ 昇進を余儀なくされた, unless the promotion was unwanted).",
+      "zhHant": "正式，常見於新聞和報告。前面接名詞，通常是「する」名詞（「中止を余儀なくされる」，不說✗「中止するを余儀なくされる」）。「される」形比「させる」形常用得多，「させる」形主要出現在書面。比較N2的「ざるを得ない」：那是說話者本人心不甘情不願的決定，接動詞；「を余儀なくされる」則是客觀報導外力使人別無選擇。不用於令人高興的結果（✗「昇進を余儀なくされた」，除非那次升遷是不情願的）。"
+    },
+    "keys": ["を余儀なく"],
+    "examples": [
+      {
+        "ja": "大雪の影響で、多くの列車が運休を余儀なくされた。",
+        "furigana": "{大雪|おおゆき}の{影響|えいきょう}で、{多|おお}くの{列車|れっしゃ}が{運休|うんきゅう}を{余儀|よぎ}なくされた。",
+        "en": "Because of the heavy snow, many trains had to be taken out of service.",
+        "zhHant": "受到大雪影響，許多列車被迫停駛。"
+      },
+      {
+        "ja": "主力選手の怪我により、チームは戦略の大幅な見直しを余儀なくされた。",
+        "furigana": "{主力|しゅりょく}{選手|せんしゅ}の{怪我|けが}により、チームは{戦略|せんりゃく}の{大幅|おおはば}な{見直|みなお}しを{余儀|よぎ}なくされた。",
+        "en": "Injuries to key players forced the team to drastically rethink its strategy.",
+        "zhHant": "由於主力球員受傷，球隊不得不大幅調整戰略。"
+      },
+      {
+        "ja": "長引く不況は、多くの中小企業に事業の縮小を余儀なくさせた。",
+        "furigana": "{長引|ながび}く{不況|ふきょう}は、{多|おお}くの{中小|ちゅうしょう}{企業|きぎょう}に{事業|じぎょう}の{縮小|しゅくしょう}を{余儀|よぎ}なくさせた。",
+        "en": "The prolonged recession forced many small and medium-sized companies to scale back their business.",
+        "zhHant": "長期的不景氣迫使許多中小企業縮小事業規模。"
+      },
+      {
+        "ja": "工場の建設が、地元の反対で中断を余儀なくされたというのは本当ですか。",
+        "furigana": "{工場|こうじょう}の{建設|けんせつ}が、{地元|じもと}の{反対|はんたい}で{中断|ちゅうだん}を{余儀|よぎ}なくされたというのは{本当|ほんとう}ですか。",
+        "en": "Is it true that construction of the factory had to be halted because of local opposition?",
+        "zhHant": "聽說工廠的興建因為當地居民反對而被迫中斷，是真的嗎？"
+      }
+    ],
+    "similar": ["n2-g-092", "n2-g-093", "n1-g-089"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "台風の接近により、野外コンサートは中止を（　）。",
+        "furigana": "{台風|たいふう}の{接近|せっきん}により、{野外|やがい}コンサートは{中止|ちゅうし}を（　）。",
+        "options": ["{余儀|よぎ}なくさせた", "{余儀|よぎ}なかった", "{余儀|よぎ}なくされた", "{余儀|よぎ}なくした"],
+        "answer": 2,
+        "en": "With a typhoon approaching, the open-air concert had to be cancelled.",
+        "zhHant": "由於颱風逼近，戶外演唱會被迫取消。"
+      },
+      {
+        "kind": "particle",
+        "ja": "円安と原材料費の高騰が、メーカー各社に値上げ（　）余儀なくさせている。",
+        "furigana": "{円安|えんやす}と{原材料|げんざいりょう}{費|ひ}の{高騰|こうとう}が、メーカー{各社|かくしゃ}に{値上|ねあ}げ（　）{余儀|よぎ}なくさせている。",
+        "options": ["を", "が", "に", "で"],
+        "answer": 0,
+        "en": "The weak yen and soaring raw material costs are forcing manufacturers to raise their prices.",
+        "zhHant": "日圓貶值和原料成本飆漲，正迫使各家廠商漲價。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{病気|びょうき}のため、{長年|ながねん}{営|いとな}んできた",
+        "pieces": ["{食堂|しょくどう}の", "{休業|きゅうぎょう}を", "{余儀|よぎ}なく", "された"],
+        "suffix": "のだった。",
+        "en": "Because of his illness, my father was forced to close the diner he had run for many years.",
+        "zhHant": "父親因為生病，不得不讓經營多年的食堂停業。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-091",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜べからず／〜べからざる",
+    "formation": "V辞書形 + べからず（する → すべからず）；V辞書形 + べからざる + N",
+    "meaning": {
+      "en": "must not; do not (on signs and notices) / that must not be …; indispensable (欠くべからざる)",
+      "zhHant": "不得…；禁止… ／ 不可…的"
+    },
+    "explanation": {
+      "en": "べからず is the classical negative of べし and expresses a strong prohibition, typically on signs and notices and in maxims: 芝生に入るべからず ('Keep off the grass'). べからざる is the form used before a noun: 許すべからざる行為 ('an act that must not be forgiven'), 欠くべからざる存在 ('an indispensable presence'). The saying 働かざる者食うべからず ('those who do not work shall not eat') is well known.",
+      "zhHant": "「べからず」是「べし」的古語否定，表示強烈的禁止，常見於告示牌、通知和格言：「芝生に入るべからず」（禁止進入草坪）。「べからざる」是放在名詞前面的形式：「許すべからざる行為」（不可饒恕的行為）、「欠くべからざる存在」（不可或缺的存在）。俗語「働かざる者食うべからず」（不勞動者不得食）非常有名。"
+    },
+    "notes": {
+      "en": "Very formal and old-fashioned written style: signs, rules and maxims, and in editorials for effect. Modern equivalents are 〜てはいけない, 〜しないこと and 〜禁止. する becomes すべからず / すべからざる. Compare べきではない (N3), mild advice; まじき (n1-g-093), which condemns behaviour unbecoming of a particular role (教師にあるまじき行為), whereas べからざる says something must not be done by anyone; and べし (next point), the positive 'should'. Don't confuse it with すべからく ('as a matter of course'), a different word.",
+      "zhHant": "非常正式、古風的書面語，用於告示、規則和格言，社論中也會為了加強語氣而使用。現代的說法是「〜てはいけない」「〜しないこと」「〜禁止」。「する」要變成「すべからず」「すべからざる」。比較N3的「べきではない」（溫和的建議）；n1-g-093的「まじき」是譴責不符合某種身分的行為（「教師にあるまじき行為」），「べからざる」則是說任何人都不可以做；下一個句型「べし」是肯定的『應當』。不要和「すべからく」（理應）這個不同的詞混淆。"
+    },
+    "keys": ["べから(ず|ざる)"],
+    "examples": [
+      {
+        "ja": "門の前には「関係者以外立ち入るべからず」と書かれた札が掛かっていた。",
+        "furigana": "{門|もん}の{前|まえ}には「{関係者|かんけいしゃ}{以外|いがい}{立|た}ち{入|い}るべからず」と{書|か}かれた{札|ふだ}が{掛|か}かっていた。",
+        "en": "A sign hung in front of the gate that read 'No entry except for authorized persons'.",
+        "zhHant": "門前掛著一塊寫著『非相關人員禁止進入』的牌子。"
+      },
+      {
+        "ja": "弱い立場の人を脅して金を奪うなど、許すべからざる行為だ。",
+        "furigana": "{弱|よわ}い{立場|たちば}の{人|ひと}を{脅|おど}して{金|かね}を{奪|うば}うなど、{許|ゆる}すべからざる{行為|こうい}だ。",
+        "en": "Threatening vulnerable people and taking their money is an unforgivable act.",
+        "zhHant": "威脅弱勢者並奪取錢財，是不可饒恕的行為。"
+      },
+      {
+        "ja": "水と空気は、人間の生活にとって欠くべからざるものである。",
+        "furigana": "{水|みず}と{空気|くうき}は、{人間|にんげん}の{生活|せいかつ}にとって{欠|か}くべからざるものである。",
+        "en": "Water and air are indispensable to human life.",
+        "zhHant": "水和空氣是人類生活中不可或缺的東西。"
+      },
+      {
+        "ja": "祖父の口癖は「働かざる者食うべからず」で、孫の私たちにもよく家事を手伝わせた。",
+        "furigana": "{祖父|そふ}の{口癖|くちぐせ}は「{働|はたら}かざる{者|もの}{食|く}うべからず」で、{孫|まご}の{私|わたし}たちにもよく{家事|かじ}を{手伝|てつだ}わせた。",
+        "en": "My grandfather's favourite saying was 'Those who do not work shall not eat', and he often made us grandchildren help with the housework.",
+        "zhHant": "祖父的口頭禪是『不勞動者不得食』，常叫我們這些孫子幫忙做家事。"
+      }
+    ],
+    "similar": ["n1-g-092", "n1-g-093", "n3-g-066"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "公園の入り口には「ゴミを（　）べからず」という看板が立っている。",
+        "furigana": "{公園|こうえん}の{入|い}り{口|ぐち}には「ゴミを（　）べからず」という{看板|かんばん}が{立|た}っている。",
+        "options": ["{捨|す}て", "{捨|す}てない", "{捨|す}てる", "{捨|す}てて"],
+        "answer": 2,
+        "en": "At the park entrance there's a sign that says 'Do not leave litter'.",
+        "zhHant": "公園入口立著一塊『禁止亂丟垃圾』的告示牌。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼の協力は、このプロジェクトの成功に欠く（　）ものだった。",
+        "furigana": "{彼|かれ}の{協力|きょうりょく}は、このプロジェクトの{成功|せいこう}に{欠|か}く（　）ものだった。",
+        "options": ["べからざる", "べからず", "べき", "べく"],
+        "answer": 0,
+        "en": "His cooperation was indispensable to the success of this project.",
+        "zhHant": "他的協助是這個計畫成功不可或缺的。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{時間|じかん}を{守|まも}ることは、{社会人|しゃかいじん}として",
+        "pieces": ["{欠|か}く", "べから", "ざる", "{心得|こころえ}"],
+        "suffix": "の{一|ひと}つである。",
+        "en": "Being punctual is one of the indispensable principles for a working adult.",
+        "zhHant": "守時是身為社會人士不可或缺的基本素養之一。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-092",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜べし",
+    "formation": "V辞書形 + べし（する → すべし）；名詞の前では「べき」、禁止は「べからず」",
+    "meaning": {
+      "en": "should; must (classical, written)",
+      "zhHant": "應當…；務必…"
+    },
+    "explanation": {
+      "en": "べし is the classical form behind modern べきだ; it ends a sentence with a firm 'should' or 'must', especially in instructions, notices, maxims and deliberately old-style writing: 申込書は期日までに提出すべし ('Application forms must be submitted by the deadline'). It also survives in set expressions: 推して知るべし ('you can guess the rest'), 恐るべし ('formidable; to be feared').",
+      "zhHant": "「べし」是現代「べきだ」的古語形式，用在句尾表示堅定的『應當』『務必』，特別常見於指示、告示、格言和刻意仿古的文章：「申込書は期日までに提出すべし」（申請書務必於期限前提交）。也保留在一些固定說法中：「推して知るべし」（可想而知）、「恐るべし」（可怕、了不起）。"
+    },
+    "notes": {
+      "en": "Old-fashioned written style. In modern use it appears in notices and club rules, and jokingly or for emphasis in speech and online (新人でこの実力とは、恐るべし). It stands at the end of a sentence; before a noun use べき (N3), and for a prohibition べからず (previous point). Related forms are べく (N1, 'in order to') and べくもない (N1, 'there's no way to'). Compare ねばならない (N2), which is formal but modern.",
+      "zhHant": "古風的書面語。現代多見於告示和社團規則，在口語或網路上也會開玩笑或為了強調而使用（「新人でこの実力とは、恐るべし」）。放在句尾；修飾名詞時用N3的「べき」，表示禁止則用上一個句型「べからず」。相關的形式有N1的「べく」（為了）和「べくもない」（無從…）。比較N2的「ねばならない」，雖然正式，但屬於現代用法。"
+    },
+    "keys": ["べし(?=[。、！だ」])"],
+    "examples": [
+      {
+        "ja": "参加希望者は、今月末までに事務局へ申し込むべし。",
+        "furigana": "{参加|さんか}{希望者|きぼうしゃ}は、{今月末|こんげつまつ}までに{事務局|じむきょく}へ{申|もう}し{込|こ}むべし。",
+        "en": "Those wishing to take part must apply to the secretariat by the end of this month.",
+        "zhHant": "有意參加者，務必於本月底前向事務局報名。"
+      },
+      {
+        "ja": "部員は試合の前日には十分な睡眠をとり、体調を整えるべし。",
+        "furigana": "{部員|ぶいん}は{試合|しあい}の{前日|ぜんじつ}には{十分|じゅうぶん}な{睡眠|すいみん}をとり、{体調|たいちょう}を{整|ととの}えるべし。",
+        "en": "Club members shall get plenty of sleep the day before a match and be in good condition.",
+        "zhHant": "社員在比賽前一天應充分睡眠，調整好身體狀況。"
+      },
+      {
+        "ja": "入部したばかりの一年生でこの実力とは、恐るべし。",
+        "furigana": "{入部|にゅうぶ}したばかりの{一年生|いちねんせい}でこの{実力|じつりょく}とは、{恐|おそ}るべし。",
+        "en": "A first-year who has only just joined the club, and already this good? Formidable.",
+        "zhHant": "剛加入社團的一年級生就有這種實力，真是可怕。"
+      },
+      {
+        "ja": "一年生でさえこれほど厳しく鍛えられるのだから、上級生の練習量は推して知るべしだ。",
+        "furigana": "{一年生|いちねんせい}でさえこれほど{厳|きび}しく{鍛|きた}えられるのだから、{上級生|じょうきゅうせい}の{練習量|れんしゅうりょう}は{推|お}して{知|し}るべしだ。",
+        "en": "If even the first-years are trained this hard, you can imagine how much the senior students practise.",
+        "zhHant": "連一年級生都被操練得這麼嚴格，高年級生的練習量就可想而知了。"
+      }
+    ],
+    "similar": ["n1-g-091", "n1-g-057", "n3-g-066", "n2-g-098"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "集合時間に遅れた者は、各自で会場へ（　）べし。",
+        "furigana": "{集合|しゅうごう}{時間|じかん}に{遅|おく}れた{者|もの}は、{各自|かくじ}で{会場|かいじょう}へ（　）べし。",
+        "options": ["{向|む}かい", "{向|む}かう", "{向|む}かって", "{向|む}かわ"],
+        "answer": 1,
+        "en": "Anyone who misses the meeting time must make their own way to the venue.",
+        "zhHant": "錯過集合時間者，須自行前往會場。"
+      },
+      {
+        "kind": "form",
+        "ja": "書類は期限までに提出（　）べし。",
+        "furigana": "{書類|しょるい}は{期限|きげん}までに{提出|ていしゅつ}（　）べし。",
+        "options": ["し", "さ", "せ", "す"],
+        "answer": 3,
+        "en": "Documents must be submitted by the deadline.",
+        "zhHant": "文件務必於期限前提交。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{当日|とうじつ}は{雨|あめ}が{予想|よそう}されるため、{各自|かくじ}",
+        "pieces": ["{雨具|あまぐ}を", "{持参|じさん}", "す", "べし"],
+        "suffix": "。",
+        "en": "Rain is expected on the day, so everyone must bring their own rain gear.",
+        "zhHant": "當天預計會下雨，請各自攜帶雨具。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-093",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜まじき",
+    "formation": "N（立場）+ にあるまじき + N；V辞書形 + まじき + N（する → すまじき）",
+    "meaning": {
+      "en": "unbecoming of; that should not be (done by someone in that position)",
+      "zhHant": "不應有的…；身為…不該有的…"
+    },
+    "explanation": {
+      "en": "まじき is the classical negative counterpart of べき: 'should not'. It is almost always used as Nにあるまじき + noun, 'conduct unbecoming of N', where N is a role with high standards (教師, 医師, 政治家, 社会人, プロ): 教師にあるまじき行為 ('conduct unbecoming of a teacher'). It also follows a few verbs directly, as in 許すまじき ('unforgivable').",
+      "zhHant": "「まじき」是「べき」的古語否定，意思是『不應該』。幾乎都以「Nにあるまじき＋名詞」的形式出現，表示『與N的身分不相稱的…』，N是應有高標準的身分（「教師」「医師」「政治家」「社会人」「プロ」）：「教師にあるまじき行為」（身為教師不該有的行為）。也可以直接接在少數動詞後面，例如「許すまじき」（不可饒恕的）。"
+    },
+    "notes": {
+      "en": "Formal and written: news, editorials and public criticism. It is always a strong moral condemnation, so it is never used lightly. Compare べからざる (n1-g-091): べからざる says something must not be done by anyone, while まじき says it violates the standards of a particular role. It often goes together with ともあろう (N1, 'of all people'): 医師ともあろう者が…. Compare たる (N1), 'as someone who is N' (教師たる者), which states the standard positively. Chinese 『身為…不該有的』 matches well.",
+      "zhHant": "正式、偏書面，多見於新聞、社論和公開批評。一定是強烈的道德譴責，不會輕易使用。比較n1-g-091的「べからざる」：「べからざる」是說任何人都不可以做，「まじき」則是說違反了某種身分應有的標準。常和N1的「ともあろう」（堂堂…竟然）一起出現：「医師ともあろう者が…」。比較N1的「たる」（身為N的人），它是從正面陳述應有的標準（「教師たる者」）。中文的『身為…不該有的』很貼切。"
+    },
+    "keys": ["あるまじき", "まじき"],
+    "examples": [
+      {
+        "ja": "患者の個人情報を外部に漏らすなど、医師にあるまじき行為だ。",
+        "furigana": "{患者|かんじゃ}の{個人|こじん}{情報|じょうほう}を{外部|がいぶ}に{漏|も}らすなど、{医師|いし}にあるまじき{行為|こうい}だ。",
+        "en": "Leaking patients' personal information to outsiders is conduct unbecoming of a doctor.",
+        "zhHant": "將病患的個人資料洩漏給外界，是身為醫師不該有的行為。"
+      },
+      {
+        "ja": "試合中に審判を侮辱するとは、プロの選手としてあるまじき態度である。",
+        "furigana": "{試合|しあい}{中|ちゅう}に{審判|しんぱん}を{侮辱|ぶじょく}するとは、プロの{選手|せんしゅ}としてあるまじき{態度|たいど}である。",
+        "en": "Insulting the referee during a match is an attitude unbecoming of a professional athlete.",
+        "zhHant": "比賽中侮辱裁判，是職業選手不該有的態度。"
+      },
+      {
+        "ja": "公の場であのような差別的な発言をするのは、政治家にあるまじきことではないでしょうか。",
+        "furigana": "{公|おおやけ}の{場|ば}であのような{差別的|さべつてき}な{発言|はつげん}をするのは、{政治家|せいじか}にあるまじきことではないでしょうか。",
+        "en": "Isn't making discriminatory remarks like that in public something no politician should ever do?",
+        "zhHant": "在公開場合發表那樣的歧視言論，難道不是身為政治家不該有的事嗎？"
+      },
+      {
+        "ja": "子どもたちの命を危険にさらした今回の手抜き工事は、断じて許すまじき行為だ。",
+        "furigana": "{子|こ}どもたちの{命|いのち}を{危険|きけん}にさらした{今回|こんかい}の{手抜|てぬ}き{工事|こうじ}は、{断|だん}じて{許|ゆる}すまじき{行為|こうい}だ。",
+        "en": "This shoddy construction work, which put children's lives at risk, is absolutely unforgivable.",
+        "zhHant": "這次的偷工減料讓孩子們的生命暴露在危險中，是絕對不可饒恕的行為。"
+      }
+    ],
+    "similar": ["n1-g-091", "n1-g-109", "n1-g-108"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "生徒の前で酒に酔って暴れるなど、教師に（　）まじき行為だ。",
+        "furigana": "{生徒|せいと}の{前|まえ}で{酒|さけ}に{酔|よ}って{暴|あば}れるなど、{教師|きょうし}に（　）まじき{行為|こうい}だ。",
+        "options": ["あった", "あり", "あれ", "ある"],
+        "answer": 3,
+        "en": "Getting drunk and causing a scene in front of students is conduct unbecoming of a teacher.",
+        "zhHant": "在學生面前喝醉鬧事，是身為教師不該有的行為。"
+      },
+      {
+        "kind": "particle",
+        "ja": "届けられた落とし物の財布から金を抜き取るとは、警察官（　）あるまじき行為だ。",
+        "furigana": "{届|とど}けられた{落|お}とし{物|もの}の{財布|さいふ}から{金|かね}を{抜|ぬ}き{取|と}るとは、{警察官|けいさつかん}（　）あるまじき{行為|こうい}だ。",
+        "options": ["を", "に", "が", "へ"],
+        "answer": 1,
+        "en": "Taking money out of a wallet handed in as lost property is conduct unbecoming of a police officer.",
+        "zhHant": "竟然從民眾送來的失物錢包裡抽走錢，是身為警察不該有的行為。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{部下|ぶか}の{手柄|てがら}を{自分|じぶん}のものにするなど、",
+        "pieces": ["{上司|じょうし}", "に", "ある", "まじき"],
+        "suffix": "{振|ふ}る{舞|ま}いだ。",
+        "en": "Taking credit for a subordinate's achievement is behaviour unbecoming of a boss.",
+        "zhHant": "把部下的功勞據為己有，是身為上司不該有的行為。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-094",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜ないものでもない／〜ないでもない",
+    "formation": "Vない形 + ないものでもない；Vない形 + ないでもない（N + がないでもない）",
+    "meaning": {
+      "en": "it is not that … not; might …; could … (under some condition)",
+      "zhHant": "也不是不…；未必不…；並非不可能…"
+    },
+    "explanation": {
+      "en": "Aないものでもない and Aないでもない are double negatives saying that A is possible, or partly true, though only weakly or under some condition: 条件次第では引き受けないものでもない ('Depending on the terms, I might take it on'). ないでもない is also used for a slight, half-admitted feeling: 気持ちはわからないでもない ('I can sort of understand how you feel'). A condition such as 〜ば, 〜なら or 次第では often comes first.",
+      "zhHant": "「Aないものでもない」「Aないでもない」是雙重否定，表示A有可能或部分成立，但程度很弱，或需要某種條件：「条件次第では引き受けないものでもない」（看條件，也不是不能接）。「ないでもない」也用來表示輕微、半承認的感受：「気持ちはわからないでもない」（你的心情我也不是不能理解）。前面常有「〜ば」「〜なら」「次第では」等條件。"
+    },
+    "notes": {
+      "en": "ないものでもない is formal and can sound grudging or a little condescending; ないでもない is more neutral and common in conversation, and なくもない is its casual form. Compare ないことはない (N3), which is similar but more direct ('it's not that I can't'), and ないとも限らない (N1), which says something, usually undesirable, might happen; ないものでもない is about the speaker's willingness or a weak possibility, often with a condition. English 'not entirely un-' or 'I wouldn't say no' captures the feel.",
+      "zhHant": "「ないものでもない」語氣正式，聽起來可能有點勉強或高高在上；「ないでもない」較中性，對話中也常用，「なくもない」則是更口語的說法。比較N3的「ないことはない」：意思相近但更直接（也不是不能）；N1的「ないとも限らない」是說某事（多半是不好的事）有可能發生；「ないものでもない」談的是說話者的意願或微弱的可能性，常附帶條件。"
+    },
+    "keys": ["ないものでもない", "ないでもない"],
+    "examples": [
+      {
+        "ja": "報酬次第では、その仕事を引き受けないものでもない。",
+        "furigana": "{報酬|ほうしゅう}{次第|しだい}では、その{仕事|しごと}を{引|ひ}き{受|う}けないものでもない。",
+        "en": "Depending on the fee, I might be willing to take on that job.",
+        "zhHant": "看報酬多少，那份工作我也不是不能接。"
+      },
+      {
+        "ja": "彼が怒る気持ちもわからないでもないが、あの言い方はよくなかった。",
+        "furigana": "{彼|かれ}が{怒|おこ}る{気持|きも}ちもわからないでもないが、あの{言|い}い{方|かた}はよくなかった。",
+        "en": "I can sort of understand why he got angry, but the way he said it wasn't good.",
+        "zhHant": "他會生氣的心情我也不是不能理解，但那種說法不太好。"
+      },
+      {
+        "ja": "急げば最終の新幹線に間に合わないものでもないが、かなり厳しいだろう。",
+        "furigana": "{急|いそ}げば{最終|さいしゅう}の{新幹線|しんかんせん}に{間|ま}に{合|あ}わないものでもないが、かなり{厳|きび}しいだろう。",
+        "en": "If we hurry, it's not impossible that we'll make the last bullet train, but it'll be very tight.",
+        "zhHant": "趕一點的話，也不是趕不上末班新幹線，但應該相當勉強。"
+      },
+      {
+        "ja": "「この計画、本当に実現できると思う？」「予算さえ確保できれば、できないでもないよ。」",
+        "furigana": "「この{計画|けいかく}、{本当|ほんとう}に{実現|じつげん}できると{思|おも}う？」「{予算|よさん}さえ{確保|かくほ}できれば、できないでもないよ。」",
+        "en": "\"Do you think this plan can really be carried out?\" \"If we can just secure the budget, it's not out of the question.\"",
+        "zhHant": "「你覺得這個計畫真的能實現嗎？」「只要能確保預算，也不是做不到。」"
+      }
+    ],
+    "similar": ["n3-g-034", "n1-g-035"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "条件によっては、お引き受け（　）ものでもありません。",
+        "furigana": "{条件|じょうけん}によっては、お{引|ひ}き{受|う}け（　）ものでもありません。",
+        "options": ["した", "しない", "しなく", "しないで"],
+        "answer": 1,
+        "en": "Depending on the conditions, it's not out of the question that we could accept.",
+        "zhHant": "視條件而定，我們也不是不能接受。"
+      },
+      {
+        "kind": "form",
+        "ja": "一人暮らしの寂しさは、わから（　）でもない。",
+        "furigana": "{一人|ひとり}{暮|ぐ}らしの{寂|さび}しさは、わから（　）でもない。",
+        "options": ["なく", "ず", "なくて", "ない"],
+        "answer": 3,
+        "en": "I can sort of understand the loneliness of living alone.",
+        "zhHant": "一個人住的寂寞，我也不是不能體會。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{娘|むすめ}がどうしても{欲|ほ}しいと{言|い}うなら、",
+        "pieces": ["{買|か}って", "やら", "ない", "ものでもない"],
+        "suffix": "。",
+        "en": "If my daughter really wants it that badly, I suppose I might buy it for her.",
+        "zhHant": "如果女兒真的那麼想要，買給她也不是不行。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-095",
+    "level": "N1",
+    "lesson": 12,
+    "pattern": "〜ずとも",
+    "formation": "Vない形（ないを取る）+ ずとも（する → せずとも）",
+    "meaning": {
+      "en": "even without …; even if one does not …",
+      "zhHant": "即使不…也…；不…也（可以）"
+    },
+    "explanation": {
+      "en": "AずともB means 'even without doing A, B (still holds)'; it is the written equivalent of 〜なくても: 言わずとも分かる ('you understand without being told'), 急がずとも間に合う ('you'll make it even without hurrying'). With よい it gives a stiff, old-fashioned permission: 来ずともよい ('you need not come').",
+      "zhHant": "「AずともB」表示『即使不做A，B也成立』，是「〜なくても」的書面說法：「言わずとも分かる」（不說也明白）、「急がずとも間に合う」（不用趕也來得及）。後面接「よい」時，是生硬、古風的許可：「来ずともよい」（不必來）。"
+    },
+    "notes": {
+      "en": "Written and literary, or formal speech; in daily conversation use なくても. It is especially common in set phrases such as 言わずとも, 聞かずとも and 見ずとも. Don't confuse it with ずに ('without doing', a plain manner: 何も言わずに出ていった), or with ずにはいられない / ずにはすまない; ずとも is concessive, 'even if not'. Related written 'even' patterns are たりとも (N1, 'not even one') and とて (N1, 'even').",
+      "zhHant": "書面、文言或正式談話；日常對話用「なくても」。特別常出現在「言わずとも」「聞かずとも」「見ずとも」等固定說法中。不要和「ずに」（沒做…就…，單純表示方式，例如「何も言わずに出ていった」）或「ずにはいられない」「ずにはすまない」混淆；「ずとも」是讓步，意思是『即使不…』。相關的書面『連…也』句型有N1的「たりとも」（連一個也不）和「とて」（即使…）。"
+    },
+    "keys": ["ずとも"],
+    "examples": [
+      {
+        "ja": "長年連れ添った夫婦ともなれば、言わずとも相手の考えていることが分かるものだ。",
+        "furigana": "{長年|ながねん}{連|つ}れ{添|そ}った{夫婦|ふうふ}ともなれば、{言|い}わずとも{相手|あいて}の{考|かんが}えていることが{分|わ}かるものだ。",
+        "en": "When a couple has been together for many years, each knows what the other is thinking without a word being said.",
+        "zhHant": "相伴多年的夫妻，即使不說也知道對方在想什麼。"
+      },
+      {
+        "ja": "この程度の距離なら、急がずとも約束の時間には十分間に合う。",
+        "furigana": "この{程度|ていど}の{距離|きょり}なら、{急|いそ}がずとも{約束|やくそく}の{時間|じかん}には{十分|じゅうぶん}{間|ま}に{合|あ}う。",
+        "en": "At this distance, we'll easily make it in time for the appointment even without hurrying.",
+        "zhHant": "這點距離的話，就算不趕也完全來得及赴約。"
+      },
+      {
+        "ja": "わざわざ専門家に聞かずとも、少し調べればすぐに分かることだ。",
+        "furigana": "わざわざ{専門家|せんもんか}に{聞|き}かずとも、{少|すこ}し{調|しら}べればすぐに{分|わ}かることだ。",
+        "en": "It's something you could find out quickly with a little research, without going to the trouble of asking an expert.",
+        "zhHant": "這種事不必特地去問專家，稍微查一下馬上就知道了。"
+      },
+      {
+        "ja": "体調が優れないのなら、無理に出席せずともよい。",
+        "furigana": "{体調|たいちょう}が{優|すぐ}れないのなら、{無理|むり}に{出席|しゅっせき}せずともよい。",
+        "en": "If you're not feeling well, you need not force yourself to attend.",
+        "zhHant": "如果身體不適，不必勉強出席。"
+      }
+    ],
+    "similar": ["n1-g-024", "n1-g-020", "n3-g-017"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "本当の友達なら、何も（　）ずとも分かってくれるはずだ。",
+        "furigana": "{本当|ほんとう}の{友達|ともだち}なら、{何|なに}も（　）ずとも{分|わ}かってくれるはずだ。",
+        "options": ["{言|い}い", "{言|い}う", "{言|い}わ", "{言|い}え"],
+        "answer": 2,
+        "en": "A true friend should understand you even if you don't say anything.",
+        "zhHant": "真正的朋友，就算什麼都不說也應該能理解。"
+      },
+      {
+        "kind": "form",
+        "ja": "経験がなくてもできる仕事ですので、ご心配（　）ずとも大丈夫です。",
+        "furigana": "{経験|けいけん}がなくてもできる{仕事|しごと}ですので、ご{心配|しんぱい}（　）ずとも{大丈夫|だいじょうぶ}です。",
+        "options": ["なさら", "なさい", "なさる", "なさって"],
+        "answer": 0,
+        "en": "This is work you can do without experience, so there's no need to worry.",
+        "zhHant": "這是沒有經驗也能做的工作，不必擔心。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "そんなことは、わざわざ",
+        "pieces": ["{説明|せつめい}", "せず", "とも", "{分|わ}かる"],
+        "suffix": "はずだ。",
+        "en": "Something like that should be understood without having to explain it.",
+        "zhHant": "那種事不用特地說明也應該明白。"
+      }
+    ]
+  }
+]

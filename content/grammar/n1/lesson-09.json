@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-064",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜に即して／〜に即した",
+    "formation": "N + に即して／に即し／に即した + N（法・規則については「に則して」とも書く）",
+    "meaning": {
+      "en": "in accordance with; in line with (facts, reality, rules)",
+      "zhHant": "依照…；切合（事實、實際情況）"
+    },
+    "explanation": {
+      "en": "Aに即してB means doing B in a way that closely matches A without departing from it, where A is typically facts, reality or the actual situation: 事実に即して報告する ('report in line with the facts'), 実情に即した対策 ('measures suited to the actual circumstances'). 即する means 'to conform closely'. Before a noun use に即した; に即し links clauses in writing.",
+      "zhHant": "「Aに即してB」表示做B時緊貼著A、不偏離A，A多半是事實、現實或實際情況：「事実に即して報告する」（依照事實報告）、「実情に即した対策」（切合實際情況的對策）。「即する」是『緊密符合』的意思。修飾名詞時用「に即した」，書面上連接子句時用「に即し」。"
+    },
+    "notes": {
+      "en": "It is formal and written (reports, policies, official documents). Compare its neighbours: に基づいて (N2) names the basis a judgment comes from (データに基づいて); に沿って (N2) follows a line, plan or wish (方針に沿って); に即して stresses fitting concrete reality without deviating (現実に即して); にのっとって (next point) follows an established rule or tradition as a model. Typical nouns are 事実, 現実, 実態, 実情, 状況 and 時代. 即 is read そく; the 『即』 of Chinese 『若即若離』 has the same sense of 'staying close'.",
+      "zhHant": "屬於正式、書面用語（報告、政策、公文）。和相近的句型比較：N2 的「に基づいて」指出判斷所依據的根據（「データに基づいて」）；N2 的「に沿って」是順著某條線、計畫或期望進行（「方針に沿って」）；「に即して」強調緊貼具體的現實、不偏離（「現実に即して」）；下一個句型「にのっとって」則是以既定的規則或傳統為準則。常搭配「事実」「現実」「実態」「実情」「状況」「時代」等名詞。「即」唸「そく」；中文『若即若離』的『即』也有『貼近』的意思，可以幫助記憶。"
+    },
+    "keys": ["に即"],
+    "examples": [
+      {
+        "ja": "報告書は推測を交えず、事実に即して書いてください。",
+        "furigana": "{報告書|ほうこくしょ}は{推測|すいそく}を{交|まじ}えず、{事実|じじつ}に{即|そく}して{書|か}いてください。",
+        "en": "Please write the report strictly in line with the facts, without mixing in speculation.",
+        "zhHant": "請依照事實撰寫報告，不要摻雜臆測。"
+      },
+      {
+        "ja": "国には、地域の実情に即した支援策を講じてもらいたい。",
+        "furigana": "{国|くに}には、{地域|ちいき}の{実情|じつじょう}に{即|そく}した{支援策|しえんさく}を{講|こう}じてもらいたい。",
+        "en": "We want the national government to take support measures suited to the actual situation in each region.",
+        "zhHant": "希望國家能採取切合各地實際情況的支援措施。"
+      },
+      {
+        "ja": "抽象的な理論ばかりでなく、具体的な事例に即して説明していただけますか。",
+        "furigana": "{抽象的|ちゅうしょうてき}な{理論|りろん}ばかりでなく、{具体的|ぐたいてき}な{事例|じれい}に{即|そく}して{説明|せつめい}していただけますか。",
+        "en": "Could you explain it with reference to concrete cases, rather than just abstract theory?",
+        "zhHant": "能否不要只講抽象的理論，而是結合具體案例來說明呢？"
+      },
+      {
+        "ja": "三十年前に作られた規則が、今の時代に即していないのは明らかだ。",
+        "furigana": "{三十年前|さんじゅうねんまえ}に{作|つく}られた{規則|きそく}が、{今|いま}の{時代|じだい}に{即|そく}していないのは{明|あき}らかだ。",
+        "en": "It's clear that rules made thirty years ago are out of step with the present day.",
+        "zhHant": "三十年前訂定的規則，顯然已經不符合現今的時代。"
+      }
+    ],
+    "similar": ["n2-g-071", "n2-g-072", "n1-g-065", "n1-g-118"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "計画は、現場の状況（　）柔軟に見直していく必要がある。",
+        "furigana": "{計画|けいかく}は、{現場|げんば}の{状況|じょうきょう}（　）{柔軟|じゅうなん}に{見直|みなお}していく{必要|ひつよう}がある。",
+        "options": ["に{至|いた}っては", "に{即|そく}して", "に{先立|さきだ}って", "にひきかえ"],
+        "answer": 1,
+        "en": "The plan needs to be reviewed flexibly in line with the situation on site.",
+        "zhHant": "計畫需要依照現場的狀況靈活地重新檢討。"
+      },
+      {
+        "kind": "form",
+        "ja": "この映画は史実に（　）作られているので、歴史の勉強にもなる。",
+        "furigana": "この{映画|えいが}は{史実|しじつ}に（　）{作|つく}られているので、{歴史|れきし}の{勉強|べんきょう}にもなる。",
+        "options": ["{即|そく}した", "{即|そく}する", "{即|そく}しよう", "{即|そく}して"],
+        "answer": 3,
+        "en": "This film was made faithfully to historical fact, so you can learn history from it too.",
+        "zhHant": "這部電影忠於史實，所以也能用來學歷史。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{利用者|りようしゃ}の",
+        "pieces": ["ニーズに", "{即|そく}した", "サービスを", "{提供|ていきょう}する"],
+        "suffix": "ことが{求|もと}められている。",
+        "en": "There is a demand for services that match users' needs.",
+        "zhHant": "社會要求提供切合使用者需求的服務。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-065",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜にのっとって／〜にのっとった",
+    "formation": "N + にのっとって／にのっとり／にのっとった + N（漢字：に則って）",
+    "meaning": {
+      "en": "in accordance with; following (rules, traditions, procedures)",
+      "zhHant": "遵照…；依循（規則、傳統、程序）"
+    },
+    "explanation": {
+      "en": "AにのっとってB means doing B by following A as an established model or standard, where A is a law, rule, tradition, ceremony or procedure: 古式にのっとって儀式が行われた ('The ceremony was held according to ancient custom'). Before a noun use にのっとった (ルールにのっとった試合); にのっとり is the written linking form. The kanji is 則る.",
+      "zhHant": "「AにのっとってB」表示把A當成既定的準則或規範，遵照它去做B，A多半是法律、規則、傳統、儀式或程序：「古式にのっとって儀式が行われた」（儀式依循古禮舉行）。修飾名詞時用「にのっとった」（「ルールにのっとった試合」），書面上連接子句時用「にのっとり」。漢字寫作「則る」。"
+    },
+    "notes": {
+      "en": "It is formal and written, typical of ceremonies, sports, law and official procedures; the oath phrase スポーツマンシップにのっとり is familiar to every Japanese. に即して (previous point) fits reality and facts, while にのっとって follows something fixed that serves as a model. に基づいて (N2) gives the basis or evidence, and に従って is the everyday 'following (orders, rules)'. Note the homophone 乗っ取る ('to hijack, take over'), which has nothing to do with this pattern. Chinese 『則』 ('rule, model') helps you remember the meaning.",
+      "zhHant": "屬於正式、書面用語，常見於典禮、運動、法律和正式程序；選手宣誓時的「スポーツマンシップにのっとり」是日本人都很熟悉的說法。上一個句型「に即して」是切合現實和事實，「にのっとって」則是遵循作為準則、已經固定下來的東西。N2 的「に基づいて」說明依據或證據，「に従って」則是日常的『遵從（命令、規則）』。注意同音的「乗っ取る」（劫持、奪取），和這個句型毫無關係。中文『則』有『規則、法則』的意思，可以幫助記憶。"
+    },
+    "keys": ["にのっと", "に則"],
+    "examples": [
+      {
+        "ja": "式典は古くからのしきたりにのっとって、厳かに執り行われた。",
+        "furigana": "{式典|しきてん}は{古|ふる}くからのしきたりにのっとって、{厳|おごそ}かに{執|と}り{行|おこな}われた。",
+        "en": "The ceremony was solemnly conducted in accordance with long-standing custom.",
+        "zhHant": "典禮依循自古以來的慣例，莊嚴地舉行。"
+      },
+      {
+        "ja": "選手一同、スポーツマンシップにのっとり、最後まで全力で戦い抜くことを誓います。",
+        "furigana": "{選手|せんしゅ}{一同|いちどう}、スポーツマンシップにのっとり、{最後|さいご}まで{全力|ぜんりょく}で{戦|たたか}い{抜|ぬ}くことを{誓|ちか}います。",
+        "en": "We, the athletes, swear to fight with all our might to the very end, in the spirit of sportsmanship.",
+        "zhHant": "全體選手宣誓：秉持運動家精神，全力奮戰到最後一刻。"
+      },
+      {
+        "ja": "本件につきましては、社内規定にのっとって処理いたしますので、ご了承ください。",
+        "furigana": "{本件|ほんけん}につきましては、{社内|しゃない}{規定|きてい}にのっとって{処理|しょり}いたしますので、ご{了承|りょうしょう}ください。",
+        "en": "Please note that this matter will be handled in accordance with company regulations.",
+        "zhHant": "關於本案，我們將依照公司內部規定處理，敬請見諒。"
+      },
+      {
+        "ja": "法にのっとった手続きを経ずに決定がなされたのは、問題ではないか。",
+        "furigana": "{法|ほう}にのっとった{手続|てつづ}きを{経|へ}ずに{決定|けってい}がなされたのは、{問題|もんだい}ではないか。",
+        "en": "Isn't it a problem that the decision was made without going through the proper legal procedures?",
+        "zhHant": "未經依法進行的程序就做出決定，難道不是問題嗎？"
+      }
+    ],
+    "similar": ["n1-g-064", "n2-g-071", "n2-g-072"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "結婚式は、神社の伝統（　）厳かに行われた。",
+        "furigana": "{結婚式|けっこんしき}は、{神社|じんじゃ}の{伝統|でんとう}（　）{厳|おごそ}かに{行|おこな}われた。",
+        "options": ["にひきかえ", "に{至|いた}っては", "にのっとって", "を{皮切|かわき}りに"],
+        "answer": 2,
+        "en": "The wedding was solemnly held in accordance with the shrine's traditions.",
+        "zhHant": "婚禮依循神社的傳統莊嚴地舉行。"
+      },
+      {
+        "kind": "form",
+        "ja": "国際ルールに（　）た公正な審判が求められている。",
+        "furigana": "{国際|こくさい}ルールに（　）た{公正|こうせい}な{審判|しんぱん}が{求|もと}められている。",
+        "options": ["のっとっ", "のっとら", "のっとり", "のっとれ"],
+        "answer": 0,
+        "en": "Fair refereeing in accordance with international rules is being called for.",
+        "zhHant": "外界要求依照國際規則進行公正的裁判。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{両国|りょうこく}の{交渉|こうしょう}は、",
+        "pieces": ["{国際法|こくさいほう}に", "のっとって", "{進|すす}められる", "べき"],
+        "suffix": "だ。",
+        "en": "Negotiations between the two countries should be conducted in accordance with international law.",
+        "zhHant": "兩國的交涉應該依照國際法進行。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-066",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜を踏まえて",
+    "formation": "N + を踏まえて／を踏まえ／を踏まえた + N；〜を踏まえた上で",
+    "meaning": {
+      "en": "based on; taking into account; in light of",
+      "zhHant": "根據…；考量到…；在…的基礎上"
+    },
+    "explanation": {
+      "en": "Aを踏まえてB means taking A (results, a discussion, past experience, the present situation) as a firm premise and building the next step B on it: 前回の反省を踏まえて、計画を見直した ('Taking into account what went wrong last time, we revised the plan'). 踏まえる literally means 'to plant one's feet firmly on'. Before a noun use を踏まえた, and を踏まえた上で ('after taking … into account') is very common.",
+      "zhHant": "「Aを踏まえてB」表示把A（結果、討論、過去的經驗、現況等）當作穩固的前提，在此基礎上進行下一步B：「前回の反省を踏まえて、計画を見直した」（記取上次的教訓，重新檢討了計畫）。「踏まえる」字面意思是『穩穩踩住』。修飾名詞時用「を踏まえた」，「を踏まえた上で」（在考量…之後）也非常常用。"
+    },
+    "notes": {
+      "en": "It is formal but extremely common in business, government and academic Japanese, both in writing and in meetings. に基づいて (N2) treats A as the direct source or evidence of something (データに基づいて判断する), while を踏まえて means keeping A in mind and moving forward from it, so its nouns are typically 結果, 議論, 経験, 反省, 現状 and 意見. をもとに (N3) uses A as material to make something new, and を受けて (lesson 16) is a reaction to an event that has just happened.",
+      "zhHant": "雖然正式，但在商務、行政和學術日語中極為常用，書面和會議中都很常聽到。N2 的「に基づいて」把A當作某事的直接依據或證據（「データに基づいて判断する」），「を踏まえて」則是把A放在心上、以此為基礎往前推進，所以常搭配「結果」「議論」「経験」「反省」「現状」「意見」等名詞。N3 的「をもとに」是把A當作素材來創造新東西，第16課的「を受けて」則是對剛發生的事件做出回應。"
+    },
+    "keys": ["を踏まえ"],
+    "examples": [
+      {
+        "ja": "アンケートの結果を踏まえて、来年度のサービス内容を見直すことにした。",
+        "furigana": "アンケートの{結果|けっか}を{踏|ふ}まえて、{来年度|らいねんど}のサービス{内容|ないよう}を{見直|みなお}すことにした。",
+        "en": "Based on the survey results, we decided to review the services we will offer next fiscal year.",
+        "zhHant": "根據問卷調查的結果，我們決定重新檢討下一年度的服務內容。"
+      },
+      {
+        "ja": "前回の失敗を踏まえ、今回は準備に十分な時間をかけた。",
+        "furigana": "{前回|ぜんかい}の{失敗|しっぱい}を{踏|ふ}まえ、{今回|こんかい}は{準備|じゅんび}に{十分|じゅうぶん}な{時間|じかん}をかけた。",
+        "en": "Learning from last time's failure, we spent plenty of time preparing this time.",
+        "zhHant": "記取上次失敗的教訓，這次花了充足的時間準備。"
+      },
+      {
+        "ja": "本日の議論を踏まえた上で、次回までに具体的な案をまとめてください。",
+        "furigana": "{本日|ほんじつ}の{議論|ぎろん}を{踏|ふ}まえた{上|うえ}で、{次回|じかい}までに{具体的|ぐたいてき}な{案|あん}をまとめてください。",
+        "en": "Taking today's discussion into account, please put together a concrete proposal by next time.",
+        "zhHant": "請在考量今天討論內容的基礎上，於下次會議前整理出具體方案。"
+      },
+      {
+        "ja": "現状を踏まえない計画は、絵に描いた餅にすぎない。",
+        "furigana": "{現状|げんじょう}を{踏|ふ}まえない{計画|けいかく}は、{絵|え}に{描|か}いた{餅|もち}にすぎない。",
+        "en": "A plan that doesn't take the current situation into account is just pie in the sky.",
+        "zhHant": "不考量現況的計畫，不過是畫餅充飢罷了。"
+      }
+    ],
+    "similar": ["n2-g-071", "n3-g-102", "n1-g-124"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "専門家の意見（　）、市は新たな防災計画を策定した。",
+        "furigana": "{専門家|せんもんか}の{意見|いけん}（　）、{市|し}は{新|あら}たな{防災|ぼうさい}{計画|けいかく}を{策定|さくてい}した。",
+        "options": ["を{限|かぎ}りに", "をおいて", "を{踏|ふ}まえて", "もさることながら"],
+        "answer": 2,
+        "en": "Taking experts' opinions into account, the city drew up a new disaster-prevention plan.",
+        "zhHant": "市政府參考專家的意見，擬定了新的防災計畫。"
+      },
+      {
+        "kind": "form",
+        "ja": "これまでの経緯を（　）上で、今後の対応を検討します。",
+        "furigana": "これまでの{経緯|けいい}を（　）{上|うえ}で、{今後|こんご}の{対応|たいおう}を{検討|けんとう}します。",
+        "options": ["{踏|ふ}まえた", "{踏|ふ}まえて", "{踏|ふ}まえ", "{踏|ふ}まえよう"],
+        "answer": 0,
+        "en": "We will consider how to respond from now on after taking into account how things have developed so far.",
+        "zhHant": "我們會在考量至今經過的基礎上，研擬今後的因應方式。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{前回|ぜんかい}の{調査|ちょうさ}{結果|けっか}を",
+        "pieces": ["{踏|ふ}まえ", "た", "{新|あら}たな", "{仮説|かせつ}"],
+        "suffix": "を{立|た}てた。",
+        "en": "We formed a new hypothesis based on the results of the previous survey.",
+        "zhHant": "我們根據上次的調查結果，提出了新的假說。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-067",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜いかんで／〜いかんによって（は）",
+    "formation": "N（の）+ いかんで／いかんでは／いかんによって（は）；文末：N（の）+ いかんだ",
+    "meaning": {
+      "en": "depending on",
+      "zhHant": "取決於…；視…而定"
+    },
+    "explanation": {
+      "en": "AいかんでB says that B changes depending on what A turns out to be: 試験の結果いかんで、奨学金の額が決まる ('The amount of the scholarship is decided depending on the exam results'). いかん (如何) means 'how, in what way', so A is something whose content or quality is still open: 結果, 成績, 対応, 努力, 天候. With は (いかんでは／いかんによっては) it often hints at a possible bad outcome, and AはBいかんだ ends a sentence: 成功するかどうかは努力いかんだ.",
+      "zhHant": "「AいかんでB」表示B會隨著A的情況而改變：「試験の結果いかんで、奨学金の額が決まる」（獎學金的金額依考試成績而定）。「いかん」（如何）是『怎麼樣』的意思，所以A是內容或好壞尚未確定的事物：「結果」「成績」「対応」「努力」「天候」。加上「は」（「いかんでは」「いかんによっては」）時常暗示可能出現不好的結果；也可以放在句尾，說「AはBいかんだ」：「成功するかどうかは努力いかんだ」。"
+    },
+    "notes": {
+      "en": "It is very formal and written (official notices, contracts, business letters, news). 次第で (N2) means exactly the same and is the usual choice in ordinary formal speech, while によって／によっては (N3, N2) is neutral. The noun can take いかん directly or with の (結果いかん／結果のいかん). Chinese speakers can link it to classical 『如何』. The next point, いかんにかかわらず, is its opposite ('regardless of').",
+      "zhHant": "語氣非常正式、偏書面（公告、契約、商業書信、新聞）。N2 的「次第で」意思完全相同，是一般正式口語中較常用的說法；N3、N2 學過的「によって」「によっては」則是中性的說法。名詞可以直接接「いかん」，也可以加「の」（「結果いかん」「結果のいかん」）。中文文言的『如何』可以幫助理解。下一個句型「いかんにかかわらず」意思正好相反（不論…如何）。"
+    },
+    "keys": ["いかんで", "いかんによって", "いかんだ"],
+    "examples": [
+      {
+        "ja": "試験の結果いかんで、来年度の奨学金の額が決まる。",
+        "furigana": "{試験|しけん}の{結果|けっか}いかんで、{来年度|らいねんど}の{奨学金|しょうがくきん}の{額|がく}が{決|き}まる。",
+        "en": "The amount of next year's scholarship will be decided depending on the exam results.",
+        "zhHant": "下一年度的獎學金金額，將視考試成績而定。"
+      },
+      {
+        "ja": "今後の対応いかんによっては、取引の停止も検討せざるを得ません。",
+        "furigana": "{今後|こんご}の{対応|たいおう}いかんによっては、{取引|とりひき}の{停止|ていし}も{検討|けんとう}せざるを{得|え}ません。",
+        "en": "Depending on how you respond from here on, we may have no choice but to consider suspending business with you.",
+        "zhHant": "視貴公司今後的處理方式，我們可能不得不考慮停止交易。"
+      },
+      {
+        "ja": "この計画が成功するかどうかは、地元住民の協力いかんだ。",
+        "furigana": "この{計画|けいかく}が{成功|せいこう}するかどうかは、{地元|じもと}{住民|じゅうみん}の{協力|きょうりょく}いかんだ。",
+        "en": "Whether this plan succeeds depends on the cooperation of the local residents.",
+        "zhHant": "這項計畫能否成功，取決於當地居民的配合。"
+      },
+      {
+        "ja": "天候のいかんによっては、大会を延期することもございます。",
+        "furigana": "{天候|てんこう}のいかんによっては、{大会|たいかい}を{延期|えんき}することもございます。",
+        "en": "Depending on the weather, the tournament may be postponed.",
+        "zhHant": "視天候狀況，比賽也有可能延期。"
+      }
+    ],
+    "similar": ["n2-g-012", "n2-g-013", "n3-g-025", "n1-g-068"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "交渉の結果（　）、工場の建設計画は白紙に戻る可能性もある。",
+        "furigana": "{交渉|こうしょう}の{結果|けっか}（　）、{工場|こうじょう}の{建設|けんせつ}{計画|けいかく}は{白紙|はくし}に{戻|もど}る{可能性|かのうせい}もある。",
+        "options": ["いかにも", "いかなる", "いかんでは", "いかほど"],
+        "answer": 2,
+        "en": "Depending on the outcome of the negotiations, the plan to build the factory could be scrapped.",
+        "zhHant": "視交涉結果而定，工廠的興建計畫也有可能化為泡影。"
+      },
+      {
+        "kind": "form",
+        "ja": "合格できるかどうかは、面接での受け答え（　）だ。",
+        "furigana": "{合格|ごうかく}できるかどうかは、{面接|めんせつ}での{受|う}け{答|こた}え（　）だ。",
+        "options": ["ならでは", "いかん", "ずくめ", "かたわら"],
+        "answer": 1,
+        "en": "Whether you pass depends on how you answer in the interview.",
+        "zhHant": "能否錄取，取決於面試時的應答。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今後|こんご}の{売|う}り{上|あ}げ",
+        "pieces": ["いかん", "によっては", "{店舗|てんぽ}の", "{閉鎖|へいさ}も"],
+        "suffix": "あり{得|え}る。",
+        "en": "Depending on future sales, the store may even be closed.",
+        "zhHant": "視今後的營業額而定，店面也有可能關閉。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-068",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜いかんにかかわらず／〜いかんによらず",
+    "formation": "N（の）+ いかんにかかわらず／いかんによらず（「いかんを問わず」も同じ意味）",
+    "meaning": {
+      "en": "regardless of; irrespective of",
+      "zhHant": "不論…如何；無論…"
+    },
+    "explanation": {
+      "en": "AいかんにかかわらずB says that B holds no matter what A is or how it turns out: 理由のいかんにかかわらず、無断欠勤は認めない ('Unauthorised absence will not be accepted, whatever the reason'). いかんによらず and いかんを問わず mean the same. A is a noun whose content can vary: 理由, 結果, 事情, 国籍, 金額.",
+      "zhHant": "「AいかんにかかわらずB」表示不管A是什麼、結果如何，B都成立：「理由のいかんにかかわらず、無断欠勤は認めない」（不論理由為何，一律不允許無故缺勤）。「いかんによらず」「いかんを問わず」意思相同。A是內容可能有所不同的名詞：「理由」「結果」「事情」「国籍」「金額」。"
+    },
+    "notes": {
+      "en": "It is very formal: rules, contracts, terms and conditions, official notices. にかかわらず (N2) follows nouns like 天候 or 年齢 or a pair of opposites (参加するしないにかかわらず), while いかんにかかわらず focuses on 'however A turns out' and sounds even stiffer. を問わず (N2) is similar but suits categories (年齢を問わず). B is usually a fixed rule or decision, often a refusal (返金いたしかねます).",
+      "zhHant": "語氣非常正式，用於規章、契約、使用條款、正式公告。N2 的「にかかわらず」接在「天候」「年齢」等名詞或一組相反的詞後面（「参加するしないにかかわらず」），「いかんにかかわらず」則著重於『不論A結果如何』，聽起來更生硬。N2 的「を問わず」也很接近，但較適合用於類別（「年齢を問わず」）。B通常是固定的規定或決定，常是拒絕（「返金いたしかねます」）。"
+    },
+    "keys": ["いかんにかかわらず", "いかんによらず", "いかんを問わず"],
+    "examples": [
+      {
+        "ja": "理由のいかんにかかわらず、無断欠勤は一切認められない。",
+        "furigana": "{理由|りゆう}のいかんにかかわらず、{無断|むだん}{欠勤|けっきん}は{一切|いっさい}{認|みと}められない。",
+        "en": "Unauthorised absence from work will not be accepted under any circumstances, whatever the reason.",
+        "zhHant": "不論理由為何，一律不允許無故缺勤。"
+      },
+      {
+        "ja": "一度お支払いいただいた料金は、事情のいかんによらず返金いたしかねます。",
+        "furigana": "{一度|いちど}お{支払|しはら}いいただいた{料金|りょうきん}は、{事情|じじょう}のいかんによらず{返金|へんきん}いたしかねます。",
+        "en": "Once paid, fees cannot be refunded, whatever the circumstances.",
+        "zhHant": "費用一經支付，無論任何情況，恕不退還。"
+      },
+      {
+        "ja": "選考結果のいかんにかかわらず、応募書類はお返しできませんのでご了承ください。",
+        "furigana": "{選考|せんこう}{結果|けっか}のいかんにかかわらず、{応募|おうぼ}{書類|しょるい}はお{返|かえ}しできませんのでご{了承|りょうしょう}ください。",
+        "en": "Please note that application documents cannot be returned, regardless of the outcome of the selection.",
+        "zhHant": "無論甄選結果如何，應徵資料恕不退還，敬請見諒。"
+      },
+      {
+        "ja": "国籍のいかんを問わず、誰でもこの奨学金に応募できる。",
+        "furigana": "{国籍|こくせき}のいかんを{問|と}わず、{誰|だれ}でもこの{奨学金|しょうがくきん}に{応募|おうぼ}できる。",
+        "en": "Anyone can apply for this scholarship, regardless of nationality.",
+        "zhHant": "不論國籍，任何人都可以申請這項獎學金。"
+      }
+    ],
+    "similar": ["n2-g-079", "n2-g-080", "n1-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試合の結果の（　）、最後まで全力を尽くした選手たちに大きな拍手を送りたい。",
+        "furigana": "{試合|しあい}の{結果|けっか}の（　）、{最後|さいご}まで{全力|ぜんりょく}を{尽|つ}くした{選手|せんしゅ}たちに{大|おお}きな{拍手|はくしゅ}を{送|おく}りたい。",
+        "options": ["いかにも", "いかんにかかわらず", "いざしらず", "いかばかり"],
+        "answer": 1,
+        "en": "Whatever the result of the match, I want to give a big round of applause to the players who gave it their all to the end.",
+        "zhHant": "無論比賽結果如何，我都想為奮戰到最後一刻的選手們獻上熱烈的掌聲。"
+      },
+      {
+        "kind": "form",
+        "ja": "理由のいかん（　）、期限後の提出は一切受け付けません。",
+        "furigana": "{理由|りゆう}のいかん（　）、{期限|きげん}{後|ご}の{提出|ていしゅつ}は{一切|いっさい}{受|う}け{付|つ}けません。",
+        "options": ["を{踏|ふ}まえて", "に{即|そく}して", "をもって", "を{問|と}わず"],
+        "answer": 3,
+        "en": "Whatever the reason, submissions after the deadline will not be accepted.",
+        "zhHant": "不論理由為何，逾期繳交一律不受理。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{提出|ていしゅつ}された{書類|しょるい}は、{審査|しんさ}",
+        "pieces": ["{結果|けっか}の", "いかんに", "かかわらず", "{一切|いっさい}"],
+        "suffix": "{返却|へんきゃく}いたしません。",
+        "en": "Submitted documents will not be returned under any circumstances, regardless of the outcome of the review.",
+        "zhHant": "已提交的文件，無論審查結果如何，一律不會退還。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-069",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜をもってすれば／〜をもってしても",
+    "formation": "N + をもってすれば（＝N を使えば）；N + をもってしても（＝N を使っても）",
+    "meaning": {
+      "en": "with (this ability or means), …; even with …",
+      "zhHant": "只要憑藉…就…；即使憑藉…也…"
+    },
+    "explanation": {
+      "en": "をもって means 'by means of', and these two forms put that means into a condition. Nをもってすれば says that with N, an outstanding ability or resource, even something difficult becomes possible: 彼の技術をもってすれば、直せないものはない ('With his skill, there is nothing he can't fix'). Nをもってしても says that even N cannot achieve it: 最新の科学をもってしても、地震は予知できない ('Even with the latest science, earthquakes can't be predicted').",
+      "zhHant": "「をもって」是『用、以』的意思，這兩種形式把這個手段放進條件句裡。「Nをもってすれば」表示只要憑藉N這種卓越的能力或資源，再難的事也能辦到：「彼の技術をもってすれば、直せないものはない」（憑他的技術，沒有修不好的東西）。「Nをもってしても」則表示即使憑藉N也辦不到：「最新の科学をもってしても、地震は予知できない」（即使憑藉最新的科學，也無法預測地震）。"
+    },
+    "notes": {
+      "en": "Both are formal and written, typical of commentary, speeches and praise. N is something impressive (技術, 実力, 才能, 経験, 最新の医学), so the sentence also praises N. After をもってすれば comes something possible or positive; after をもってしても comes something impossible or difficult (〜ない, 難しい, 不可能だ). Plain をもって (N2) simply means 'by means of' or 'as of (a date)'. In speech, でも or があれば is enough: 彼の腕があれば.",
+      "zhHant": "兩者都是正式、書面的說法，常用於評論、演講和讚美。N是令人佩服的東西（「技術」「実力」「才能」「経験」「最新の医学」），所以句子同時也在稱讚N。「をもってすれば」後面接可能或正面的結果；「をもってしても」後面接不可能或困難的結果（「〜ない」「難しい」「不可能だ」）。N2 的「をもって」單純表示『以…（手段）』或『於…（日期）』。口語中說「でも」或「があれば」就可以了：「彼の腕があれば」。"
+    },
+    "keys": ["をもってすれば", "をもってしても"],
+    "examples": [
+      {
+        "ja": "彼女の語学力をもってすれば、この程度の通訳は何の問題もないだろう。",
+        "furigana": "{彼女|かのじょ}の{語学力|ごがくりょく}をもってすれば、この{程度|ていど}の{通訳|つうやく}は{何|なん}の{問題|もんだい}もないだろう。",
+        "en": "With her language skills, interpreting at this level should pose no problem at all.",
+        "zhHant": "憑她的語言能力，這種程度的口譯應該完全不成問題。"
+      },
+      {
+        "ja": "現代の科学技術をもってしても、地震を正確に予知することはできない。",
+        "furigana": "{現代|げんだい}の{科学|かがく}{技術|ぎじゅつ}をもってしても、{地震|じしん}を{正確|せいかく}に{予知|よち}することはできない。",
+        "en": "Even with modern science and technology, earthquakes cannot be predicted accurately.",
+        "zhHant": "即使憑藉現代科學技術，也無法準確預測地震。"
+      },
+      {
+        "ja": "あのチームの総合力をもってすれば、優勝も決して夢ではない。",
+        "furigana": "あのチームの{総合力|そうごうりょく}をもってすれば、{優勝|ゆうしょう}も{決|けっ}して{夢|ゆめ}ではない。",
+        "en": "With that team's all-round strength, winning the championship is by no means a dream.",
+        "zhHant": "憑那支隊伍的整體實力，奪冠絕非夢想。"
+      },
+      {
+        "ja": "熟練の職人の腕をもってしても、この器を元通りに直すのは難しいそうだ。",
+        "furigana": "{熟練|じゅくれん}の{職人|しょくにん}の{腕|うで}をもってしても、この{器|うつわ}を{元通|もとどお}りに{直|なお}すのは{難|むずか}しいそうだ。",
+        "en": "Apparently even a skilled craftsman would find it hard to restore this bowl to its original state.",
+        "zhHant": "聽說即使憑熟練工匠的手藝，也很難把這個器皿修復如初。"
+      }
+    ],
+    "similar": ["n2-g-073", "n3-g-025"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "最新の医療技術（　）、この病気を完全に治すことはまだできない。",
+        "furigana": "{最新|さいしん}の{医療|いりょう}{技術|ぎじゅつ}（　）、この{病気|びょうき}を{完全|かんぜん}に{治|なお}すことはまだできない。",
+        "options": ["をもってすれば", "をめぐって", "をもってしても", "を{限|かぎ}りに"],
+        "answer": 2,
+        "en": "Even with the latest medical technology, this disease still can't be completely cured.",
+        "zhHant": "即使憑藉最新的醫療技術，這種疾病目前仍無法根治。"
+      },
+      {
+        "kind": "form",
+        "ja": "あの監督の手腕（　）、低迷するこのチームを立て直すことも可能だろう。",
+        "furigana": "あの{監督|かんとく}の{手腕|しゅわん}（　）、{低迷|ていめい}するこのチームを{立|た}て{直|なお}すことも{可能|かのう}だろう。",
+        "options": ["をもってすれば", "をもってしても", "をめぐって", "を{限|かぎ}りに"],
+        "answer": 0,
+        "en": "With that manager's skill, it should be possible to turn this struggling team around.",
+        "zhHant": "憑那位教練的手腕，應該也能讓這支低迷的球隊重新振作。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{世界|せかい}{最高|さいこう}の",
+        "pieces": ["{技術|ぎじゅつ}を", "もって", "しても", "{完全|かんぜん}な"],
+        "suffix": "{再現|さいげん}は{不可能|ふかのう}だ。",
+        "en": "Even with the world's best technology, a perfect reproduction is impossible.",
+        "zhHant": "即使憑藉世界頂尖的技術，也不可能完全重現。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-070",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜にあって",
+    "formation": "N + にあって（は／も）",
+    "meaning": {
+      "en": "in (a situation, position or era); being in …",
+      "zhHant": "處在…之中；身為…（的立場）"
+    },
+    "explanation": {
+      "en": "AにあってB says that B happens or holds while one is in a particular, usually special or difficult, situation, position or era A: 厳しい経済状況にあって ('in a harsh economic climate'), 責任ある立場にあって ('being in a position of responsibility'). にあっては implies 'in such a situation, naturally B', and にあっても means 'even in such a situation, B'.",
+      "zhHant": "「AにあってB」表示身處A這種特定（通常是特殊或艱難）的情況、地位或時代之中，B發生或成立：「厳しい経済状況にあって」（在嚴峻的經濟情勢下）、「責任ある立場にあって」（身處責任重大的位置）。「にあっては」隱含『在這種情況下，自然…』，「にあっても」則是『即使在這種情況下，也…』。"
+    },
+    "notes": {
+      "en": "It is formal and written, found in speeches, editorials and essays. It works like において (N2) or で, but adds the feeling that A is a special circumstance, so it is not used for an ordinary place (✗ 東京にあって会議を開く → 東京で). Typical nouns: 時代, 状況, 立場, 地位, 逆境, 異国, 極限状態. Don't confuse it with にあたって (N2), which means 'on the occasion of doing', or with the plain verb in 駅の近くにあって便利だ ('it's near the station, so it's handy').",
+      "zhHant": "屬於正式、書面用語，見於演講、社論和散文。用法類似 N2 的「において」或「で」，但多了『A是特殊情況』的意味，所以不用於普通的地點（✗「東京にあって会議を開く」→「東京で」）。常搭配「時代」「状況」「立場」「地位」「逆境」「異国」「極限状態」等名詞。不要和 N2 的「にあたって」（在…之際）混淆，也不要和「駅の近くにあって便利だ」（在車站附近很方便）這種單純表示存在的動詞用法搞混。"
+    },
+    "keys": ["にあって"],
+    "examples": [
+      {
+        "ja": "少子高齢化が急速に進む今の日本にあって、人手の確保は多くの企業にとって切実な課題だ。",
+        "furigana": "{少子|しょうし}{高齢化|こうれいか}が{急速|きゅうそく}に{進|すす}む{今|いま}の{日本|にほん}にあって、{人手|ひとで}の{確保|かくほ}は{多|おお}くの{企業|きぎょう}にとって{切実|せつじつ}な{課題|かだい}だ。",
+        "en": "In today's Japan, where the birth rate is falling and the population is rapidly ageing, securing enough staff is a pressing issue for many companies.",
+        "zhHant": "在少子高齡化急速發展的現今日本，確保人力對許多企業而言是迫切的課題。"
+      },
+      {
+        "ja": "彼はどんな逆境にあっても、決して笑顔を絶やさなかった。",
+        "furigana": "{彼|かれ}はどんな{逆境|ぎゃっきょう}にあっても、{決|けっ}して{笑顔|えがお}を{絶|た}やさなかった。",
+        "en": "No matter what adversity he faced, he never once stopped smiling.",
+        "zhHant": "無論身處何種逆境，他始終面帶笑容。"
+      },
+      {
+        "ja": "責任ある立場にあっては、軽はずみな発言は慎むべきだ。",
+        "furigana": "{責任|せきにん}ある{立場|たちば}にあっては、{軽|かる}はずみな{発言|はつげん}は{慎|つつし}むべきだ。",
+        "en": "When you are in a position of responsibility, you should refrain from careless remarks.",
+        "zhHant": "身處責任重大的位置，就應該謹言慎行，避免輕率的發言。"
+      },
+      {
+        "ja": "異国にあって、家族からの手紙は何よりの心の支えだった。",
+        "furigana": "{異国|いこく}にあって、{家族|かぞく}からの{手紙|てがみ}は{何|なに}よりの{心|こころ}の{支|ささ}えだった。",
+        "en": "Living in a foreign land, letters from my family were my greatest emotional support.",
+        "zhHant": "身在異鄉，家人寄來的信是我最大的精神支柱。"
+      }
+    ],
+    "similar": ["n2-g-126", "n2-g-003", "n1-g-021"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "戦争の時代（　）、人々は明日の命さえ分からない日々を送っていた。",
+        "furigana": "{戦争|せんそう}の{時代|じだい}（　）、{人々|ひとびと}は{明日|あす}の{命|いのち}さえ{分|わ}からない{日々|ひび}を{送|おく}っていた。",
+        "options": ["にあたって", "に{先立|さきだ}って", "に{即|そく}して", "にあって"],
+        "answer": 3,
+        "en": "In that age of war, people lived from day to day, not knowing whether they would even be alive tomorrow.",
+        "zhHant": "在那個戰爭的時代，人們過著連明天能否活命都不知道的日子。"
+      },
+      {
+        "kind": "form",
+        "ja": "非常時に（　）は、個人の自由もある程度制限されることがある。",
+        "furigana": "{非常時|ひじょうじ}に（　）は、{個人|こじん}の{自由|じゆう}もある{程度|ていど}{制限|せいげん}されることがある。",
+        "options": ["あって", "あった", "あろう", "あり"],
+        "answer": 0,
+        "en": "In an emergency, individual freedom may be restricted to some extent.",
+        "zhHant": "在非常時期，個人的自由有時也會受到某種程度的限制。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{厳|きび}しい{経営|けいえい}{環境|かんきょう}",
+        "pieces": ["に", "あって", "{同社|どうしゃ}は", "{過去|かこ}{最高|さいこう}の"],
+        "suffix": "{利益|りえき}を{上|あ}げた。",
+        "en": "Despite the harsh business environment, the company posted record profits.",
+        "zhHant": "在嚴峻的經營環境中，該公司仍創下了史上最高的獲利。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-071",
+    "level": "N1",
+    "lesson": 9,
+    "pattern": "〜ようによっては",
+    "formation": "Vます形（ますを取る）+ ようによっては（考えよう・見よう・言いよう・やりよう・使いよう）",
+    "meaning": {
+      "en": "depending on how one (sees or does) it",
+      "zhHant": "看（做）法不同，…；換個角度來看，…"
+    },
+    "explanation": {
+      "en": "Vようによっては says that depending on the way you do V, usually how you look at or handle something, the result or evaluation can change, even to the opposite: 考えようによっては、今回の失敗もいい経験だ ('Depending on how you look at it, this failure was a good experience too'). よう here is a noun meaning 'way, manner' attached to the ます-stem, so the common forms are 考えよう, 見よう, 言いよう, やりよう and 使いよう.",
+      "zhHant": "「Vようによっては」表示根據做V的方式不同（通常是看待或處理事情的方式），結果或評價也會跟著改變，甚至完全相反：「考えようによっては、今回の失敗もいい経験だ」（換個角度想，這次的失敗也是很好的經驗）。這裡的「よう」是表示『方式』的名詞，接在動詞「ます」形語幹後面，常見的有「考えよう」「見よう」「言いよう」「やりよう」「使いよう」。"
+    },
+    "notes": {
+      "en": "It is neutral and used in both conversation and writing. It often introduces a less obvious, frequently more positive reading of something, like the saying 物は考えよう ('it's all in how you look at it'). によっては (N2) depends on a case or a noun (人によっては), while ようによっては depends on the way an action is done. Don't confuse it with ようがない (N2, 'there is no way to'), and remember the ます-stem (✗ 考えるようによっては).",
+      "zhHant": "語氣中性，口語、書面都能用。常用來提出一種不那麼明顯、而且多半比較正面的看法，就像俗語「物は考えよう」（凡事端看你怎麼想）。N2 的「によっては」是依情況或名詞而定（「人によっては」），「ようによっては」則是依做法而定。不要和 N2 的「ようがない」（沒辦法…）混淆，也要記得接「ます」形語幹（✗「考えるようによっては」）。"
+    },
+    "keys": ["ようによっては"],
+    "examples": [
+      {
+        "ja": "考えようによっては、今回の失敗もいい経験になったと言える。",
+        "furigana": "{考|かんが}えようによっては、{今回|こんかい}の{失敗|しっぱい}もいい{経験|けいけん}になったと{言|い}える。",
+        "en": "Depending on how you look at it, you could say this failure turned out to be a good experience.",
+        "zhHant": "換個角度想，這次的失敗也可以說是一次很好的經驗。"
+      },
+      {
+        "ja": "この雲の形は、見ようによっては人の横顔にも見える。",
+        "furigana": "この{雲|くも}の{形|かたち}は、{見|み}ようによっては{人|ひと}の{横顔|よこがお}にも{見|み}える。",
+        "en": "Depending on how you look at it, the shape of this cloud even looks like a person's profile.",
+        "zhHant": "這朵雲的形狀，換個角度看也像人的側臉。"
+      },
+      {
+        "ja": "言いようによっては、相手を傷つけずに断ることもできたはずだ。",
+        "furigana": "{言|い}いようによっては、{相手|あいて}を{傷|きず}つけずに{断|ことわ}ることもできたはずだ。",
+        "en": "If you'd phrased it differently, you could have turned him down without hurting his feelings.",
+        "zhHant": "如果換個說法，應該也能拒絕對方而不傷害他。"
+      },
+      {
+        "ja": "狭い部屋でも、使いようによっては快適に暮らせるのではないでしょうか。",
+        "furigana": "{狭|せま}い{部屋|へや}でも、{使|つか}いようによっては{快適|かいてき}に{暮|く}らせるのではないでしょうか。",
+        "en": "Even a small room can be comfortable to live in, depending on how you use it, don't you think?",
+        "zhHant": "就算房間很小，只要善加利用，應該也能住得很舒適吧？"
+      }
+    ],
+    "similar": ["n2-g-013", "n2-g-112", "n1-g-067"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "（　）ようによっては、不便な田舎暮らしもかえって楽しいものだ。",
+        "furigana": "（　）ようによっては、{不便|ふべん}な{田舎|いなか}{暮|ぐ}らしもかえって{楽|たの}しいものだ。",
+        "options": ["{考|かんが}える", "{考|かんが}え", "{考|かんが}えた", "{考|かんが}えて"],
+        "answer": 1,
+        "en": "Depending on how you look at it, inconvenient country life can actually be fun.",
+        "zhHant": "換個角度想，不方便的鄉下生活反而也很有樂趣。"
+      },
+      {
+        "kind": "form",
+        "ja": "この薬は、使い（　）、かえって体に害を及ぼすこともある。",
+        "furigana": "この{薬|くすり}は、{使|つか}い（　）、かえって{体|からだ}に{害|がい}を{及|およ}ぼすこともある。",
+        "options": ["ようものなら", "ようにも", "ようとして", "ようによっては"],
+        "answer": 3,
+        "en": "Depending on how it is used, this medicine can actually do the body harm.",
+        "zhHant": "這種藥若使用方式不當，反而可能危害身體。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{同|おな}じ{内容|ないよう}でも",
+        "pieces": ["{言|い}い", "よう", "によっては", "{相手|あいて}を"],
+        "suffix": "{怒|おこ}らせてしまう。",
+        "en": "Even if the content is the same, depending on how you put it, you can end up making the other person angry.",
+        "zhHant": "即使內容相同，說法不對也可能惹對方生氣。"
+      }
+    ]
+  }
+]

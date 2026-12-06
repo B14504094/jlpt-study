@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-009",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜を皮切りに（して）",
+    "formation": "N + を皮切りに（して）／を皮切りとして",
+    "meaning": {
+      "en": "starting with …; with … as the first (of a series)",
+      "zhHant": "以…為開端；從…開始（接連…）"
+    },
+    "explanation": {
+      "en": "Xを皮切りにB presents X as the first in a series of similar events, and B says that more followed or that things spread from there: 福岡店を皮切りに、全国に店舗を広げていった ('Starting with the Fukuoka store, they expanded across the country'). It is typical for tours, launches, campaigns and a chain of incidents. を皮切りにして and を皮切りとして mean the same.",
+      "zhHant": "「Xを皮切りにB」把X當作一連串同類事件的第一個，B則說明之後接連發生、或從此擴展開來：「福岡店を皮切りに、全国に店舗を広げていった」（以福岡店為起點，把店鋪拓展到全國）。常用於巡迴演出、新產品上市、宣傳活動，或接連發生的事件。「を皮切りにして」「を皮切りとして」意思相同。"
+    },
+    "notes": {
+      "en": "Formal; common in news, business and announcements; in conversation people say から始まって. Compare をはじめ（として）(N2): it names a representative member of a group (社長をはじめ社員全員), not the first step in time, while を皮切りに is about a chronological start that then expands. Because B must be a series, a single follow-up event sounds wrong. The opposite idea is を限りに ('as the last time').",
+      "zhHant": "語氣正式，常見於新聞、商務和公告；口語多說「から始まって」。和 N2 的「をはじめ（として）」比較：「をはじめ」是舉出一個群體中的代表（「社長をはじめ社員全員」），不表示時間上的先後；「を皮切りに」則表示時間上的開端，之後再擴展開來。B必須是一連串的事，所以後面只接單一事件會不自然。意思相反的是「を限りに」（以…為最後一次）。"
+    },
+    "keys": ["を皮切り(に|として)"],
+    "examples": [
+      {
+        "ja": "人気バンドの全国ツアーは、来月の札幌公演を皮切りに、全国二十都市を回る予定だ。",
+        "furigana": "{人気|にんき}バンドの{全国|ぜんこく}ツアーは、{来月|らいげつ}の{札幌|さっぽろ}{公演|こうえん}を{皮切|かわき}りに、{全国|ぜんこく}{二十|にじゅう}{都市|とし}を{回|まわ}る{予定|よてい}だ。",
+        "en": "Starting with a show in Sapporo next month, the popular band's nationwide tour will take in twenty cities.",
+        "zhHant": "那支人氣樂團的全國巡演將從下個月的札幌場揭開序幕，預計走遍全國二十個城市。"
+      },
+      {
+        "ja": "一社の値上げ発表を皮切りに、各社が相次いで価格改定に踏み切った。",
+        "furigana": "{一社|いっしゃ}の{値上|ねあ}げ{発表|はっぴょう}を{皮切|かわき}りに、{各社|かくしゃ}が{相次|あいつ}いで{価格|かかく}{改定|かいてい}に{踏|ふ}み{切|き}った。",
+        "en": "Beginning with one company's announcement of a price rise, one firm after another went ahead with price revisions.",
+        "zhHant": "自從一家公司宣布漲價後，各家公司便接連調整價格。"
+      },
+      {
+        "ja": "彼女は地元の小さなコンクールでの入賞を皮切りにして、次々と国際的な賞を獲得していった。",
+        "furigana": "{彼女|かのじょ}は{地元|じもと}の{小|ちい}さなコンクールでの{入賞|にゅうしょう}を{皮切|かわき}りにして、{次々|つぎつぎ}と{国際的|こくさいてき}な{賞|しょう}を{獲得|かくとく}していった。",
+        "en": "Starting with a prize at a small local competition, she went on to win one international award after another.",
+        "zhHant": "她以在家鄉小型比賽中得獎為起點，接連拿下國際大獎。"
+      },
+      {
+        "ja": "部長の発言を皮切りに、会議では若手社員からも次々と反対意見が出された。",
+        "furigana": "{部長|ぶちょう}の{発言|はつげん}を{皮切|かわき}りに、{会議|かいぎ}では{若手|わかて}{社員|しゃいん}からも{次々|つぎつぎ}と{反対|はんたい}{意見|いけん}が{出|だ}された。",
+        "en": "Once the department manager spoke up, objections came one after another at the meeting, even from the younger staff.",
+        "zhHant": "在部長率先發言之後，會議上連年輕員工也接二連三地提出反對意見。"
+      }
+    ],
+    "similar": ["n2-g-016", "n1-g-008", "n3-g-028"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "来週の大阪店のオープン（　）、同社は関西地方に次々と新店舗を出していく計画だ。",
+        "furigana": "{来週|らいしゅう}の{大阪|おおさか}{店|てん}のオープン（　）、{同社|どうしゃ}は{関西|かんさい}{地方|ちほう}に{次々|つぎつぎ}と{新|しん}{店舗|てんぽ}を{出|だ}していく{計画|けいかく}だ。",
+        "options": ["を{限|かぎ}りに", "をこめて", "に{反|はん}して", "を{皮切|かわき}りに"],
+        "answer": 3,
+        "en": "Starting with the opening of its Osaka store next week, the company plans to open one new store after another in the Kansai region.",
+        "zhHant": "該公司計畫從下週大阪分店開幕開始，在關西地區陸續開設新店。"
+      },
+      {
+        "kind": "particle",
+        "ja": "横浜での展示会を皮切り（　）、全国各地で同様のイベントが開かれた。",
+        "furigana": "{横浜|よこはま}での{展示会|てんじかい}を{皮切|かわき}り（　）、{全国|ぜんこく}{各地|かくち}で{同様|どうよう}のイベントが{開|ひら}かれた。",
+        "options": ["を", "で", "に", "が"],
+        "answer": 2,
+        "en": "Starting with the exhibition in Yokohama, similar events were held all over the country.",
+        "zhHant": "以橫濱的展覽會為開端，全國各地陸續舉辦了類似的活動。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今回|こんかい}の{事件|じけん}",
+        "pieces": ["を", "{皮切|かわき}りに", "{同様|どうよう}の", "{被害|ひがい}が"],
+        "suffix": "{各地|かくち}で{相次|あいつ}いだ。",
+        "en": "Starting with this incident, similar cases of damage occurred one after another in various places.",
+        "zhHant": "從這次事件開始，各地接連發生類似的受害案件。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-010",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜てこのかた",
+    "formation": "Vて形 + このかた（時間を表すN + このかた も可）",
+    "meaning": {
+      "en": "ever since …; in all the time since …",
+      "zhHant": "自從…以來（一直）"
+    },
+    "explanation": {
+      "en": "AてこのかたB says that ever since A, B has been the case right up to now; B is often a negative ('never once') or a long-lasting state: この町に越してきてこのかた、一度も雪を見ていない ('I haven't seen snow once since moving to this town'). このかた here means 'from then until now'. Attach it to the て-form; it also follows some time nouns (十年このかた).",
+      "zhHant": "「AてこのかたB」表示自從A以來，一直到現在都是B的狀態；B多半是否定（『一次也沒有』）或長期持續的狀態：「この町に越してきてこのかた、一度も雪を見ていない」（搬來這個鎮以來，一次雪都沒看過）。這裡的「このかた」是『從那時到現在』的意思。接在動詞「て」形後面，也可以接部分時間名詞（「十年このかた」）。"
+    },
+    "notes": {
+      "en": "Formal and somewhat old-fashioned; by far the most common use is the set phrase 生まれてこのかた ('in all my life'). Compared with て以来 (N3, the neutral 'since') and てからというもの (N2, which stresses a big change after A), てこのかた focuses on the long stretch of time up to now, often with 一度も〜ない. B can't be a single event (✗ 卒業してこのかた、一度会った). English 'ever since' or 'in all my life' are good equivalents.",
+      "zhHant": "語氣正式、略帶古風；最常見的是固定說法「生まれてこのかた」（有生以來）。和 N3 的「て以来」（中性的『自從…以來』）、N2 的「てからというもの」（強調A之後發生了很大的變化）比較，「てこのかた」著重於直到現在的漫長時間，常和「一度も〜ない」一起用。B不能是單一事件（✗「卒業してこのかた、一度会った」）。中文的『有生以來』『自從…以來一直…』很貼切。"
+    },
+    "keys": ["[てで]このかた", "このかた"],
+    "examples": [
+      {
+        "ja": "生まれてこのかた、私は一度も海外に行ったことがない。",
+        "furigana": "{生|う}まれてこのかた、{私|わたし}は{一度|いちど}も{海外|かいがい}に{行|い}ったことがない。",
+        "en": "I've never once been abroad in my whole life.",
+        "zhHant": "我有生以來，一次都沒出過國。"
+      },
+      {
+        "ja": "祖父は戦後この町に移り住んでこのかた、六十年以上同じ店で靴を作り続けている。",
+        "furigana": "{祖父|そふ}は{戦後|せんご}この{町|まち}に{移|うつ}り{住|す}んでこのかた、{六十年|ろくじゅうねん}{以上|いじょう}{同|おな}じ{店|みせ}で{靴|くつ}を{作|つく}り{続|つづ}けている。",
+        "en": "Ever since my grandfather moved to this town after the war, he has gone on making shoes in the same shop for over sixty years.",
+        "zhHant": "祖父戰後搬到這個小鎮以來，六十多年來一直在同一家店做鞋。"
+      },
+      {
+        "ja": "会社を辞めて独立してこのかた、休日らしい休日を過ごした覚えがない。",
+        "furigana": "{会社|かいしゃ}を{辞|や}めて{独立|どくりつ}してこのかた、{休日|きゅうじつ}らしい{休日|きゅうじつ}を{過|す}ごした{覚|おぼ}えがない。",
+        "en": "Since I quit my company and went independent, I can't remember having a proper day off.",
+        "zhHant": "自從辭掉工作自立門戶以來，我不記得自己有過像樣的休假。"
+      },
+      {
+        "ja": "彼女とは学生時代に知り合ってこのかた、何でも相談し合える仲だ。",
+        "furigana": "{彼女|かのじょ}とは{学生|がくせい}{時代|じだい}に{知|し}り{合|あ}ってこのかた、{何|なん}でも{相談|そうだん}し{合|あ}える{仲|なか}だ。",
+        "en": "Ever since we met as students, she and I have been able to talk to each other about anything.",
+        "zhHant": "我和她從學生時代認識以來，一直是無話不談的好朋友。"
+      }
+    ],
+    "similar": ["n3-g-006", "n2-g-008"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "この仕事に（　）このかた、彼は一日も休んだことがないそうだ。",
+        "furigana": "この{仕事|しごと}に（　）このかた、{彼|かれ}は{一日|いちにち}も{休|やす}んだことがないそうだ。",
+        "options": ["{就|つ}いた", "{就|つ}いて", "{就|つ}く", "{就|つ}き"],
+        "answer": 1,
+        "en": "I hear that since he took up this job, he hasn't taken a single day off.",
+        "zhHant": "聽說他從事這份工作以來，一天都沒請過假。"
+      },
+      {
+        "kind": "form",
+        "ja": "ここに引っ越して（　）、近所の人とはほとんど話したことがない。",
+        "furigana": "ここに{引|ひ}っ{越|こ}して（　）、{近所|きんじょ}の{人|ひと}とはほとんど{話|はな}したことがない。",
+        "options": ["このかた", "ばかりに", "ならでは", "やまない"],
+        "answer": 0,
+        "en": "Since I moved here, I've hardly ever spoken to my neighbours.",
+        "zhHant": "自從搬來這裡以來，我幾乎沒和鄰居說過話。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は{東京|とうきょう}に",
+        "pieces": ["{来|き}て", "このかた", "{一度|いちど}も", "{帰|かえ}って"],
+        "suffix": "いないそうだ。",
+        "en": "I hear he hasn't been back home even once since he came to Tokyo.",
+        "zhHant": "聽說他來東京以來，一次都沒回去過。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-011",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜を経て",
+    "formation": "N + を経て（否定：N + を経ずに）",
+    "meaning": {
+      "en": "via …; after going through …",
+      "zhHant": "經過…；經由…"
+    },
+    "explanation": {
+      "en": "Xを経てB says that B came about after passing through X: a place on the way, a period of time, or a stage or procedure: 十年の歳月を経て、ようやく橋が完成した ('After ten years, the bridge was finally completed'). 経て is the て-form of 経る (へる, 'to pass through'). The negative is を経ずに ('without going through').",
+      "zhHant": "「Xを経てB」表示經過X之後才有B；X可以是途經的地點、一段時間，或某個階段、程序：「十年の歳月を経て、ようやく橋が完成した」（歷經十年歲月，橋終於完工了）。「経て」是「経る」（唸「へる」，意思是『經過』）的「て」形。否定說法是「を経ずに」（未經…）。"
+    },
+    "notes": {
+      "en": "Formal and written; common in news, official procedures and career histories (課長、部長を経て社長に). In conversation use を通って for places or のあとで for stages. Compare を通じて (N3, 'through a medium; throughout a period') and 末に (N2, 'after a long struggle, finally'): を経て simply lists the stage passed before B. Watch the reading: 経る is へる, while the similar-looking 経つ (時間が経つ) is たつ. Chinese 『經過、經由』 is a close match.",
+      "zhHant": "語氣正式、偏書面，常見於新聞、行政程序和經歷介紹（「課長、部長を経て社長に」）。口語中，地點多用「を通って」，階段則用「のあとで」。和 N3 的「を通じて」（透過某種媒介；在整段期間內）、N2 的「末に」（經過一番辛苦後終於…）比較，「を経て」只是交代B之前經過的階段。注意讀音：「経る」唸「へる」，長得很像的「経つ」（「時間が経つ」）則唸「たつ」。中文的『經過、經由』很接近。"
+    },
+    "keys": ["を経(て|ず)"],
+    "examples": [
+      {
+        "ja": "三年間の試行錯誤を経て、ようやく新製品が完成した。",
+        "furigana": "{三年間|さんねんかん}の{試行錯誤|しこうさくご}を{経|へ}て、ようやく{新製品|しんせいひん}が{完成|かんせい}した。",
+        "en": "After three years of trial and error, the new product was finally completed.",
+        "zhHant": "經過三年的反覆摸索，新產品終於完成了。"
+      },
+      {
+        "ja": "この便はシンガポールを経てシドニーに向かいます。",
+        "furigana": "この{便|びん}はシンガポールを{経|へ}てシドニーに{向|む}かいます。",
+        "en": "This flight goes to Sydney via Singapore.",
+        "zhHant": "本班機經新加坡飛往雪梨。"
+      },
+      {
+        "ja": "計画は住民への説明を経ずに進められ、強い反発を招いた。",
+        "furigana": "{計画|けいかく}は{住民|じゅうみん}への{説明|せつめい}を{経|へ}ずに{進|すす}められ、{強|つよ}い{反発|はんぱつ}を{招|まね}いた。",
+        "en": "The plan went ahead without first being explained to residents, which provoked strong opposition.",
+        "zhHant": "該計畫未經向居民說明就逕行推動，引發強烈反彈。"
+      },
+      {
+        "ja": "彼は営業部長、副社長を経て、昨年社長に就任した。",
+        "furigana": "{彼|かれ}は{営業|えいぎょう}{部長|ぶちょう}、{副社長|ふくしゃちょう}を{経|へ}て、{昨年|さくねん}{社長|しゃちょう}に{就任|しゅうにん}した。",
+        "en": "After serving as sales director and then vice-president, he became president last year.",
+        "zhHant": "他歷任業務部長、副社長，去年就任社長。"
+      }
+    ],
+    "similar": ["n3-g-101", "n2-g-132", "n1-g-009"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "長く厳しい冬（　）経て、ようやく春が訪れた。",
+        "furigana": "{長|なが}く{厳|きび}しい{冬|ふゆ}（　）{経|へ}て、ようやく{春|はる}が{訪|おとず}れた。",
+        "options": ["を", "で", "が", "に"],
+        "answer": 0,
+        "en": "After a long, harsh winter, spring finally arrived.",
+        "zhHant": "經過漫長嚴酷的冬天，春天終於來臨了。"
+      },
+      {
+        "kind": "form",
+        "ja": "二度の延期（　）、大会はようやく開催にこぎつけた。",
+        "furigana": "{二度|にど}の{延期|えんき}（　）、{大会|たいかい}はようやく{開催|かいさい}にこぎつけた。",
+        "options": ["をこめて", "を{経|へ}て", "を{限|かぎ}りに", "に{先立|さきだ}って"],
+        "answer": 1,
+        "en": "After two postponements, the tournament finally managed to go ahead.",
+        "zhHant": "經過兩度延期，大會終於得以舉行。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{両社|りょうしゃ}は{半年|はんとし}に",
+        "pieces": ["わたる", "{交渉|こうしょう}を", "{経|へ}て", "{合併|がっぺい}に"],
+        "suffix": "{合意|ごうい}した。",
+        "en": "After six months of negotiations, the two companies agreed to merge.",
+        "zhHant": "兩家公司經過長達半年的協商，同意合併。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-012",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜かたわら",
+    "formation": "V辞書形 + かたわら／N + の + かたわら",
+    "meaning": {
+      "en": "while (also doing …); alongside one's main work",
+      "zhHant": "在…之餘（還兼做…）；一面…一面…"
+    },
+    "explanation": {
+      "en": "AかたわらB says that alongside A, a person's main job or role, they also do B as a second activity over a long period: 彼女は看護師として働くかたわら、絵本を書いている ('Besides working as a nurse, she writes picture books'). Attach it to the dictionary form or N+の. かたわら literally means 'beside'.",
+      "zhHant": "「AかたわらB」表示某人在從事A（本業或主要身分）的同時，長期兼做B這項活動：「彼女は看護師として働くかたわら、絵本を書いている」（她在當護理師之餘，還創作繪本）。接在動詞辭書形或「名詞＋の」後面。「かたわら」字面意思是『旁邊』。"
+    },
+    "notes": {
+      "en": "Written and formal; typical of biographies, profiles and news features. A and B are long-term activities such as jobs, studies or volunteer work, not one-off actions; to combine two things on a single outing, use がてら or ついでに (N3). It also differs from ながら (two actions at the same moment) and 一方で (N3, contrast). Don't confuse it with the noun かたわら 'beside' (ベッドのかたわらで).",
+      "zhHant": "屬於書面、正式的說法，常見於人物傳記、人物介紹和新聞專題。A和B都是工作、學業、志工等長期活動，而不是一次性的動作；如果是出門一趟順便做兩件事，要用「がてら」或 N3 的「ついでに」。它也不同於表示同一時刻兩個動作並行的「ながら」，以及表示對比的 N3「一方で」。不要和表示『旁邊』的名詞「かたわら」（「ベッドのかたわらで」）混淆。"
+    },
+    "keys": ["かたわら"],
+    "examples": [
+      {
+        "ja": "彼は銀行に勤めるかたわら、週末は地元の子どもたちにサッカーを教えている。",
+        "furigana": "{彼|かれ}は{銀行|ぎんこう}に{勤|つと}めるかたわら、{週末|しゅうまつ}は{地元|じもと}の{子|こ}どもたちにサッカーを{教|おし}えている。",
+        "en": "Besides working at a bank, he teaches soccer to local children on weekends.",
+        "zhHant": "他在銀行上班之餘，週末還教當地的孩子踢足球。"
+      },
+      {
+        "ja": "母は家業を手伝うかたわら、四十代で大学に入り直して心理学を学んだ。",
+        "furigana": "{母|はは}は{家業|かぎょう}を{手伝|てつだ}うかたわら、{四十代|よんじゅうだい}で{大学|だいがく}に{入|はい}り{直|なお}して{心理学|しんりがく}を{学|まな}んだ。",
+        "en": "While helping with the family business, my mother went back to university in her forties to study psychology.",
+        "zhHant": "母親在幫忙家業之餘，四十多歲時重新進大學攻讀心理學。"
+      },
+      {
+        "ja": "氏は医師としての診療のかたわら、医療問題に関する執筆活動も精力的に行っている。",
+        "furigana": "{氏|し}は{医師|いし}としての{診療|しんりょう}のかたわら、{医療|いりょう}{問題|もんだい}に{関|かん}する{執筆|しっぴつ}{活動|かつどう}も{精力的|せいりょくてき}に{行|おこな}っている。",
+        "en": "Alongside his medical practice, he also writes energetically about healthcare issues.",
+        "zhHant": "他在行醫看診之餘，也積極從事醫療議題的寫作。"
+      },
+      {
+        "ja": "学業のかたわらアルバイトを三つも掛け持ちしていては、体を壊さないか心配だ。",
+        "furigana": "{学業|がくぎょう}のかたわらアルバイトを{三|みっ}つも{掛|か}け{持|も}ちしていては、{体|からだ}を{壊|こわ}さないか{心配|しんぱい}だ。",
+        "en": "Juggling three part-time jobs on top of your studies? I'm worried you'll ruin your health.",
+        "zhHant": "在課業之外還同時兼三份打工，真擔心會把身體搞壞。"
+      }
+    ],
+    "similar": ["n1-g-013", "n1-g-014", "n3-g-039", "n3-g-014"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は通訳の仕事を（　）かたわら、翻訳家としても活躍している。",
+        "furigana": "{彼女|かのじょ}は{通訳|つうやく}の{仕事|しごと}を（　）かたわら、{翻訳家|ほんやくか}としても{活躍|かつやく}している。",
+        "options": ["して", "しよう", "する", "し"],
+        "answer": 2,
+        "en": "Besides working as an interpreter, she is also active as a translator.",
+        "zhHant": "她除了從事口譯工作，也以翻譯家的身分活躍。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼は大学で教える（　）、作曲家としても数多くの作品を発表してきた。",
+        "furigana": "{彼|かれ}は{大学|だいがく}で{教|おし}える（　）、{作曲家|さっきょくか}としても{数多|かずおお}くの{作品|さくひん}を{発表|はっぴょう}してきた。",
+        "options": ["あまり", "{矢先|やさき}に", "そばから", "かたわら"],
+        "answer": 3,
+        "en": "While teaching at a university, he has also released a great many works as a composer.",
+        "zhHant": "他在大學任教之餘，也以作曲家的身分發表了許多作品。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{父|ちち}は{会社|かいしゃ}を{経営|けいえい}する",
+        "pieces": ["かたわら", "{地域|ちいき}の", "ボランティア", "{活動|かつどう}にも"],
+        "suffix": "{熱心|ねっしん}に{取|と}り{組|く}んでいる。",
+        "en": "Besides running a company, my father is also actively involved in local volunteer work.",
+        "zhHant": "父親在經營公司之餘，也熱心參與地方上的志工活動。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-013",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜がてら",
+    "formation": "N（動作を表す名詞）+ がてら／Vます形 + がてら",
+    "meaning": {
+      "en": "while (doing A), also …; combining A with B",
+      "zhHant": "順便…；趁著…（兼做…）"
+    },
+    "explanation": {
+      "en": "AがてらB says that you do B and use the occasion to accomplish A at the same time, typically on an outing: 買い物がてら、新しくできた公園を見てきた ('I went shopping and took a look at the new park while I was at it'). A is often a walk, an errand, sightseeing or seeing someone off; attach it to a noun of action or the ます-stem (駅まで送りがてら). B is usually a verb of movement such as 行く, 寄る or 歩く.",
+      "zhHant": "「AがてらB」表示做B的時候，順便也達成A這個目的，多半是出門的場合：「買い物がてら、新しくできた公園を見てきた」（去買東西，順便去看了新開的公園）。A常是散步、辦事、觀光、送人等；接在表示動作的名詞或動詞「ます」形後面（「駅まで送りがてら」）。B通常是「行く」「寄る」「歩く」等移動動詞。"
+    },
+    "notes": {
+      "en": "Neutral to conversational and very common in everyday speech and casual writing. Close to ついでに (N3), but がてら sounds like a planned two-in-one outing, while ついでに can be an afterthought. Compare かたわら (a long-term side activity, written) and かたがた (very formal, for visits and letters: お礼かたがた). Both A and B are done by the same person on the same occasion.",
+      "zhHant": "語氣中性偏口語，在日常對話和輕鬆的文章中很常見。和 N3 的「ついでに」很接近，但「がてら」聽起來是事先打算好『一舉兩得』地出門，「ついでに」則可以是臨時起意。可以和「かたわら」（長期的副業活動，書面語）、「かたがた」（非常正式，用於拜訪與書信：「お礼かたがた」）比較。A和B都是同一個人在同一個場合做的事。"
+    },
+    "keys": ["がてら"],
+    "examples": [
+      {
+        "ja": "天気がいいので、散歩がてら駅前の本屋まで行ってきます。",
+        "furigana": "{天気|てんき}がいいので、{散歩|さんぽ}がてら{駅前|えきまえ}の{本屋|ほんや}まで{行|い}ってきます。",
+        "en": "The weather's nice, so I'll take a walk and pop over to the bookshop by the station.",
+        "zhHant": "天氣很好，我去散個步，順便到車站前的書店逛逛。"
+      },
+      {
+        "ja": "出張がてら、学生時代を過ごした街を久しぶりに歩いてみた。",
+        "furigana": "{出張|しゅっちょう}がてら、{学生|がくせい}{時代|じだい}を{過|す}ごした{街|まち}を{久|ひさ}しぶりに{歩|ある}いてみた。",
+        "en": "While on a business trip, I took the chance to stroll around the town where I spent my student days, for the first time in years.",
+        "zhHant": "趁著出差，我順便去學生時代住過的城市走了走，好久沒去了。"
+      },
+      {
+        "ja": "お客様を駅まで送りがてら、郵便局に寄って書類を出してきた。",
+        "furigana": "お{客様|きゃくさま}を{駅|えき}まで{送|おく}りがてら、{郵便局|ゆうびんきょく}に{寄|よ}って{書類|しょるい}を{出|だ}してきた。",
+        "en": "When I saw our guest off at the station, I stopped by the post office on the way and sent off the documents.",
+        "zhHant": "送客人去車站的時候，順道去郵局把文件寄出去了。"
+      },
+      {
+        "ja": "今度の週末、気分転換がてら、少し遠くの温泉まで足を延ばしてみませんか。",
+        "furigana": "{今度|こんど}の{週末|しゅうまつ}、{気分|きぶん}{転換|てんかん}がてら、{少|すこ}し{遠|とお}くの{温泉|おんせん}まで{足|あし}を{延|の}ばしてみませんか。",
+        "en": "How about going a bit further afield to a hot spring this weekend, for a change of pace?",
+        "zhHant": "這個週末要不要去遠一點的溫泉，順便轉換一下心情？"
+      }
+    ],
+    "similar": ["n3-g-014", "n1-g-014", "n1-g-012"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "運動（　）、毎朝一駅手前で電車を降りて、会社まで歩くようにしている。",
+        "furigana": "{運動|うんどう}（　）、{毎朝|まいあさ}{一駅|ひとえき}{手前|てまえ}で{電車|でんしゃ}を{降|お}りて、{会社|かいしゃ}まで{歩|ある}くようにしている。",
+        "options": ["がてら", "かたわら", "ばかりに", "どころか"],
+        "answer": 0,
+        "en": "To get some exercise as well, I make a point of getting off the train one stop early every morning and walking to the office.",
+        "zhHant": "為了順便運動，我每天早上都提早一站下車，走路去公司。"
+      },
+      {
+        "kind": "form",
+        "ja": "友人を空港まで（　）がてら、新しくできたショッピングモールに寄ってみた。",
+        "furigana": "{友人|ゆうじん}を{空港|くうこう}まで（　）がてら、{新|あたら}しくできたショッピングモールに{寄|よ}ってみた。",
+        "options": ["{送|おく}る", "{送|おく}って", "{送|おく}った", "{送|おく}り"],
+        "answer": 3,
+        "en": "When I took my friend to the airport, I stopped by the newly opened shopping mall on the way.",
+        "zhHant": "送朋友去機場時，順便去了新開的購物中心看看。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{買|か}い{物|もの}",
+        "pieces": ["がてら", "{近所|きんじょ}に", "できた", "カフェに"],
+        "suffix": "{寄|よ}ってみた。",
+        "en": "While out shopping, I dropped in at the café that recently opened in the neighbourhood.",
+        "zhHant": "出門買東西時，順便去了附近新開的咖啡店。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-014",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜かたがた",
+    "formation": "N（お礼・ご挨拶・お見舞い・ご報告など）+ かたがた",
+    "meaning": {
+      "en": "partly to …, and also …; while (paying a visit for …)",
+      "zhHant": "順便…；兼…（拜訪、致意）"
+    },
+    "explanation": {
+      "en": "AかたがたB says that by doing B you also accomplish A; A is usually a courtesy such as お礼, ご挨拶, お見舞い or ご報告, and B is a visit or a letter: 合格のご報告かたがた、先生のお宅に伺った ('I visited my teacher's home, partly to report that I had passed'). Attach it to nouns of action, usually with お／ご.",
+      "zhHant": "「AかたがたB」表示藉著做B，同時也達成A；A通常是「お礼」「ご挨拶」「お見舞い」「ご報告」等禮節性的事，B則是拜訪或寫信：「合格のご報告かたがた、先生のお宅に伺った」（我去老師家拜訪，順便報告考上的消息）。接在表示動作的名詞後面，通常帶有「お／ご」。"
+    },
+    "notes": {
+      "en": "Very formal: business letters, speeches and courtesy visits, almost never casual chat. Compare がてら (everyday outings: 散歩がてら) and ついでに (neutral). B is almost always 伺う, 訪ねる, 参る, 申し上げる or お知らせする. A typical letter closing is 略儀ながら書中にてお礼かたがたご報告申し上げます.",
+      "zhHant": "非常正式，用於商業書信、致詞和禮節性拜訪，日常閒聊幾乎不用。可以和「がてら」（日常出門：「散歩がてら」）、「ついでに」（語氣中性）比較。B幾乎都是「伺う」「訪ねる」「参る」「申し上げる」「お知らせする」等。書信結尾常見的說法是「略儀ながら書中にてお礼かたがたご報告申し上げます」。"
+    },
+    "keys": ["かたがた"],
+    "examples": [
+      {
+        "ja": "先日のお礼かたがた、近いうちにご挨拶に伺いたいと存じます。",
+        "furigana": "{先日|せんじつ}のお{礼|れい}かたがた、{近|ちか}いうちにご{挨拶|あいさつ}に{伺|うかが}いたいと{存|ぞん}じます。",
+        "en": "I would like to call on you soon, both to thank you for the other day and to pay my respects.",
+        "zhHant": "為了答謝前幾天的關照，我想近日登門拜訪致意。"
+      },
+      {
+        "ja": "部長の入院を聞き、お見舞いかたがた今後の業務について相談しに病院を訪ねた。",
+        "furigana": "{部長|ぶちょう}の{入院|にゅういん}を{聞|き}き、お{見舞|みま}いかたがた{今後|こんご}の{業務|ぎょうむ}について{相談|そうだん}しに{病院|びょういん}を{訪|たず}ねた。",
+        "en": "Hearing that the department head was in hospital, I visited him there, both to wish him well and to consult him about work going forward.",
+        "zhHant": "聽說部長住院了，我便去醫院探望他，順便商量今後的業務。"
+      },
+      {
+        "ja": "就職のご報告かたがた、お世話になった高校の先生に手紙を書いた。",
+        "furigana": "{就職|しゅうしょく}のご{報告|ほうこく}かたがた、お{世話|せわ}になった{高校|こうこう}の{先生|せんせい}に{手紙|てがみ}を{書|か}いた。",
+        "en": "I wrote to a high school teacher who had done so much for me, partly to let them know I'd found a job.",
+        "zhHant": "為了報告找到工作的消息，我寫了封信給以前很照顧我的高中老師。"
+      },
+      {
+        "ja": "略儀ながら、書中をもちましてお礼かたがたご報告申し上げます。",
+        "furigana": "{略儀|りゃくぎ}ながら、{書中|しょちゅう}をもちましてお{礼|れい}かたがたご{報告|ほうこく}{申|もう}し{上|あ}げます。",
+        "en": "Though a letter is an informal way to do so, I write both to thank you and to inform you.",
+        "zhHant": "謹以書面致謝並報告近況，禮數不周，敬請見諒。"
+      }
+    ],
+    "similar": ["n1-g-013", "n1-g-012", "n3-g-014"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "転勤のご挨拶（　）、後任の者を連れて御社に伺いました。",
+        "furigana": "{転勤|てんきん}のご{挨拶|あいさつ}（　）、{後任|こうにん}の{者|もの}を{連|つ}れて{御社|おんしゃ}に{伺|うかが}いました。",
+        "options": ["ながらも", "かたがた", "ばかりか", "どころか"],
+        "answer": 1,
+        "en": "I have come to your company with my successor, partly to say goodbye before my transfer.",
+        "zhHant": "我帶著接任的同事來拜訪貴公司，順便向您辭行，告知調職一事。"
+      },
+      {
+        "kind": "form",
+        "ja": "ご無沙汰のお詫び（　）、近況をお知らせいたします。",
+        "furigana": "ご{無沙汰|ぶさた}のお{詫|わ}び（　）、{近況|きんきょう}をお{知|し}らせいたします。",
+        "options": ["あげく", "ものの", "かたがた", "ならでは"],
+        "answer": 2,
+        "en": "I write to apologize for my long silence and to let you know how I have been.",
+        "zhHant": "久疏問候，謹此致歉，並向您報告近況。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{着任|ちゃくにん}の",
+        "pieces": ["ご{挨拶|あいさつ}", "かたがた", "{新製品|しんせいひん}の", "ご{案内|あんない}に"],
+        "suffix": "{伺|うかが}いました。",
+        "en": "I have come to introduce myself as the new representative and also to tell you about our new product.",
+        "zhHant": "我是來向您報到致意的，同時也來介紹我們的新產品。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-015",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜ながらに／〜ながらの",
+    "formation": "N・Vます形 + ながらに（+ V）／ながらの（+ N）",
+    "meaning": {
+      "en": "as (it has always been); while still; in the state of …",
+      "zhHant": "保持…的狀態；一如…；含著…"
+    },
+    "explanation": {
+      "en": "Here ながら means 'in that state, unchanged': 生まれながらに 'from birth, innately', 昔ながらの 'just as in the old days, traditional', 涙ながらに 'in tears', いながらにして 'without leaving where one is'. It combines only with a limited set of nouns and verb stems, so learn it as fixed phrases: ながらに + verb, ながらの + noun.",
+      "zhHant": "這裡的「ながら」表示『保持那個狀態不變』：「生まれながらに」（與生俱來）、「昔ながらの」（一如往昔的、傳統的）、「涙ながらに」（含著淚）、「いながらにして」（足不出戶就…）。它只能和少數名詞、動詞「ます」形搭配，最好當作固定說法來記：「ながらに＋動詞」、「ながらの＋名詞」。"
+    },
+    "notes": {
+      "en": "Mostly written and in set phrases, though 昔ながらの and 生まれながらの are everyday words in speech and advertising. Don't confuse it with ながら 'while doing' (two actions at once) or ながら（も）'although' (N3): this ながら describes a state that stays the same. Useful set: 昔ながら, 生まれながら, 涙ながら, いつもながら, 居ながらにして, 今さらながら. Chinese speakers can think of 『一如往昔』 for 昔ながらの and 『與生俱來』 for 生まれながらの.",
+      "zhHant": "多用於書面和固定說法，不過「昔ながらの」「生まれながらの」在日常口語和廣告中也很常見。不要和表示『一邊…一邊…』的「ながら」，或 N3 表示『雖然』的「ながら（も）」混淆：這裡的「ながら」描述的是維持不變的狀態。常用組合有：「昔ながら」「生まれながら」「涙ながら」「いつもながら」「居ながらにして」「今さらながら」。華語母語者可以把「昔ながらの」聯想成『一如往昔』，「生まれながらの」聯想成『與生俱來』。"
+    },
+    "keys": ["ながら(に|の)"],
+    "examples": [
+      {
+        "ja": "この店では、昔ながらの製法で、今も一丁ずつ手作業で豆腐を作っている。",
+        "furigana": "この{店|みせ}では、{昔|むかし}ながらの{製法|せいほう}で、{今|いま}も{一丁|いっちょう}ずつ{手作業|てさぎょう}で{豆腐|とうふ}を{作|つく}っている。",
+        "en": "This shop still makes its tofu by hand, one block at a time, using the traditional method.",
+        "zhHant": "這家店至今仍沿用傳統做法，一塊一塊地手工製作豆腐。"
+      },
+      {
+        "ja": "被害者の母親は、事件当日の様子を涙ながらに語った。",
+        "furigana": "{被害者|ひがいしゃ}の{母親|ははおや}は、{事件|じけん}{当日|とうじつ}の{様子|ようす}を{涙|なみだ}ながらに{語|かた}った。",
+        "en": "The victim's mother, in tears, described what happened on the day of the incident.",
+        "zhHant": "受害者的母親含淚講述了事發當天的情形。"
+      },
+      {
+        "ja": "人は誰もが生まれながらに等しい権利を持っている。",
+        "furigana": "{人|ひと}は{誰|だれ}もが{生|う}まれながらに{等|ひと}しい{権利|けんり}を{持|も}っている。",
+        "en": "Every person is born with equal rights.",
+        "zhHant": "每個人生來就擁有平等的權利。"
+      },
+      {
+        "ja": "インターネットのおかげで、今や家にいながらにして世界中の美術館を見学できる。",
+        "furigana": "インターネットのおかげで、{今|いま}や{家|いえ}にいながらにして{世界中|せかいじゅう}の{美術館|びじゅつかん}を{見学|けんがく}できる。",
+        "en": "Thanks to the internet, you can now tour museums all over the world without leaving home.",
+        "zhHant": "多虧了網路，現在足不出戶就能參觀世界各地的美術館。"
+      }
+    ],
+    "similar": ["n3-g-037"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "駅前の商店街には、（　）ながらの八百屋や魚屋が今も残っている。",
+        "furigana": "{駅前|えきまえ}の{商店街|しょうてんがい}には、（　）ながらの{八百屋|やおや}や{魚屋|さかなや}が{今|いま}も{残|のこ}っている。",
+        "options": ["{古|ふる}い", "{以前|いぜん}", "{昔|むかし}", "{過去|かこ}"],
+        "answer": 2,
+        "en": "The shopping street in front of the station still has old-fashioned greengrocers and fishmongers.",
+        "zhHant": "車站前的商店街至今仍保留著傳統的蔬果店和魚店。"
+      },
+      {
+        "kind": "particle",
+        "ja": "彼のあの明るさは、生まれながら（　）ものだろう。",
+        "furigana": "{彼|かれ}のあの{明|あか}るさは、{生|う}まれながら（　）ものだろう。",
+        "options": ["に", "の", "で", "を"],
+        "answer": 1,
+        "en": "That cheerfulness of his must be something he was born with.",
+        "zhHant": "他那份開朗，應該是與生俱來的吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{旅館|りょかん}では",
+        "pieces": ["{昔|むかし}", "ながらの", "{雰囲気|ふんいき}を", "{味|あじ}わう"],
+        "suffix": "ことができる。",
+        "en": "At this inn, you can enjoy an atmosphere unchanged from the old days.",
+        "zhHant": "在這家旅館，可以感受到一如往昔的氛圍。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-016",
+    "level": "N1",
+    "lesson": 2,
+    "pattern": "〜つ〜つ",
+    "formation": "Vます形 + つ + Vます形 + つ（反対の意味の動詞、または同じ動詞の能動形と受身形）",
+    "meaning": {
+      "en": "(doing) A and B by turns; back and forth; mutually",
+      "zhHant": "時而…時而…；…來…去；互相…"
+    },
+    "explanation": {
+      "en": "AつBつ pairs two contrasting or reciprocal actions that keep alternating: 抜きつ抜かれつ ('overtaking and being overtaken'), 持ちつ持たれつ ('give and take, mutual support'), 行きつ戻りつ ('pacing back and forth'). Add つ to the ます-stem of both verbs; the two verbs are opposites (行く／戻る) or the same verb in active and passive form (追う／追われる). The phrase is usually followed by の + noun or by する.",
+      "zhHant": "「AつBつ」把兩個相反或互相對應的動作配成一組，表示兩者不斷交替：「抜きつ抜かれつ」（你超我、我超你）、「持ちつ持たれつ」（互相扶持）、「行きつ戻りつ」（走來走去）。在兩個動詞的「ます」形後面各加上「つ」；兩個動詞要不是意思相反（「行く／戻る」），就是同一個動詞的主動形和被動形（「追う／追われる」）。後面通常接「の＋名詞」或「する」。"
+    },
+    "notes": {
+      "en": "A literary form that survives in fixed phrases, but those phrases are common in both writing and speech (持ちつ持たれつの関係). You can't freely invent new pairs, so learn the set: 持ちつ持たれつ, 抜きつ抜かれつ, 追いつ追われつ, 行きつ戻りつ, 浮きつ沈みつ, 差しつ差されつ. Don't confuse it with つつ (N2, 'while'), and compare 〜合う (N3), the everyday way to say 'each other'. Chinese 『你來我往』『載浮載沉』 often match.",
+      "zhHant": "這是殘留在固定說法中的文言形式，不過這些說法在書面和口語中都很常見（「持ちつ持たれつの関係」）。不能自由創造新的組合，要記住這些固定說法：「持ちつ持たれつ」「抜きつ抜かれつ」「追いつ追われつ」「行きつ戻りつ」「浮きつ沈みつ」「差しつ差されつ」。不要和 N2 的「つつ」（一邊…）混淆，也可以和 N3 的「〜合う」（日常表示『互相』的說法）比較。中文的『你來我往』『載浮載沉』常常能對應。"
+    },
+    "keys": ["[一-龯][ぁ-ん]?つ[一-龯][ぁ-ん]{0,3}つ"],
+    "examples": [
+      {
+        "ja": "地元の商店街と大型スーパーは、競争相手であると同時に、持ちつ持たれつの関係でもある。",
+        "furigana": "{地元|じもと}の{商店街|しょうてんがい}と{大型|おおがた}スーパーは、{競争|きょうそう}{相手|あいて}であると{同時|どうじ}に、{持|も}ちつ{持|も}たれつの{関係|かんけい}でもある。",
+        "en": "The local shopping street and the big supermarket are rivals, but at the same time they depend on each other.",
+        "zhHant": "當地商店街和大型超市既是競爭對手，同時也是互相依存的關係。"
+      },
+      {
+        "ja": "レースは最終周まで抜きつ抜かれつの大接戦となった。",
+        "furigana": "レースは{最終|さいしゅう}{周|しゅう}まで{抜|ぬ}きつ{抜|ぬ}かれつの{大接戦|だいせっせん}となった。",
+        "en": "The race was neck and neck right up to the final lap, with the lead changing hands again and again.",
+        "zhHant": "比賽直到最後一圈都你追我趕，戰況十分激烈。"
+      },
+      {
+        "ja": "彼は言うべきか迷って、彼女の家の前を行きつ戻りつしていた。",
+        "furigana": "{彼|かれ}は{言|い}うべきか{迷|まよ}って、{彼女|かのじょ}の{家|いえ}の{前|まえ}を{行|い}きつ{戻|もど}りつしていた。",
+        "en": "Unsure whether to tell her, he kept pacing back and forth in front of her house.",
+        "zhHant": "他猶豫著該不該說出口，在她家門前走來走去。"
+      },
+      {
+        "ja": "二人は学生時代から追いつ追われつ、互いに成績を競い合ってきた。",
+        "furigana": "{二人|ふたり}は{学生|がくせい}{時代|じだい}から{追|お}いつ{追|お}われつ、{互|たが}いに{成績|せいせき}を{競|きそ}い{合|あ}ってきた。",
+        "en": "Since their student days, the two have competed for grades, each in turn chasing and being chased by the other.",
+        "zhHant": "兩人從學生時代起就你追我趕，互相較量成績。"
+      }
+    ],
+    "similar": ["n2-g-009", "n3-g-086"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "子育て世代と高齢者が支え合う、持ちつ（　）の地域づくりを目指している。",
+        "furigana": "{子育|こそだ}て{世代|せだい}と{高齢者|こうれいしゃ}が{支|ささ}え{合|あ}う、{持|も}ちつ（　）の{地域|ちいき}づくりを{目指|めざ}している。",
+        "options": ["{持|も}たれつ", "{持|も}たせつ", "{持|も}ちつ", "{持|も}ってつ"],
+        "answer": 0,
+        "en": "We aim to build a community of give and take, where families raising children and older people support each other.",
+        "zhHant": "我們的目標是打造一個育兒世代與高齡者互相扶持、彼此依存的社區。"
+      },
+      {
+        "kind": "form",
+        "ja": "小さな船は荒波にもまれ、浮きつ（　）しながら、どうにか港にたどり着いた。",
+        "furigana": "{小|ちい}さな{船|ふね}は{荒波|あらなみ}にもまれ、{浮|う}きつ（　）しながら、どうにか{港|みなと}にたどり{着|つ}いた。",
+        "options": ["{沈|しず}むつ", "{沈|しず}んで", "{沈|しず}み", "{沈|しず}みつ"],
+        "answer": 3,
+        "en": "Tossed about by rough waves, now riding high, now sinking low, the small boat somehow made it to the harbour.",
+        "zhHant": "小船在驚濤駭浪中載浮載沉，好不容易才抵達港口。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{近所|きんじょ}{同士|どうし}は",
+        "pieces": ["{持|も}ちつ", "{持|も}たれつ", "の", "{関係|かんけい}が"],
+        "suffix": "{大切|たいせつ}だ。",
+        "en": "Between neighbours, a relationship of give and take is important.",
+        "zhHant": "鄰居之間，互相扶持的關係很重要。"
+      }
+    ]
+  }
+]

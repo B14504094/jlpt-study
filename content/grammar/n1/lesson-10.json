@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-072",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜をよそに",
+    "formation": "N + をよそに",
+    "meaning": {
+      "en": "ignoring; paying no heed to; unaffected by",
+      "zhHant": "不顧…；無視…；把…置之度外"
+    },
+    "explanation": {
+      "en": "AをよそにB says that B goes on as if A had nothing to do with the subject. A is usually other people's feelings (心配, 期待, 反対, 批判) or the surrounding situation (不景気, 騒ぎ), and B is what the subject does, or how things are, regardless: 親の心配をよそに、息子は一人で海外へ旅立った ('Ignoring his parents' worries, the son set off abroad alone'). よそ means 'somewhere else', so the phrase literally means 'treating A as someone else's business'. Attach it directly to a noun.",
+      "zhHant": "「AをよそにB」表示B照常進行，彷彿A和主語毫無關係。A通常是別人的感受（「心配」「期待」「反対」「批判」）或周遭的狀況（「不景気」「騒ぎ」），B則是主語不受影響所做的事或呈現的狀態：「親の心配をよそに、息子は一人で海外へ旅立った」（兒子不顧父母的擔心，獨自出國了）。「よそ」是『別處、別人家』的意思，字面上就是『把A當成別人的事』。直接接在名詞後面。"
+    },
+    "notes": {
+      "en": "Formal and written: news, essays and narration. It describes someone else's behaviour from the outside, often with a hint of criticism or irony, and is hardly ever used about yourself. Compare: もかまわず (N2) is more everyday and means not minding something, typically manners or appearance (人目もかまわず); をものともせず (next point) admires someone for overcoming a hardship, while をよそに simply ignores other people's feelings or the situation around. With an obstacle such as rain or an injury, をものともせず is the natural choice.",
+      "zhHant": "語氣正式、偏書面，多見於新聞、評論和敘事文。它是從旁描述別人的行為，常帶有批評或諷刺的意味，幾乎不用來說自己。比較：N2的「もかまわず」比較口語，指不在乎某事，多半是禮儀或外表（「人目もかまわず」）；下一個句型「をものともせず」是讚賞某人克服困難，「をよそに」則只是無視他人的感受或周遭的狀況。如果對象是雨、受傷之類的困難，用「をものともせず」才自然。"
+    },
+    "keys": ["をよそに"],
+    "examples": [
+      {
+        "ja": "家族の心配をよそに、彼は安定した仕事を辞めて、一人で世界一周の旅に出た。",
+        "furigana": "{家族|かぞく}の{心配|しんぱい}をよそに、{彼|かれ}は{安定|あんてい}した{仕事|しごと}を{辞|や}めて、{一人|ひとり}で{世界|せかい}{一周|いっしゅう}の{旅|たび}に{出|で}た。",
+        "en": "Ignoring his family's worries, he quit his stable job and set off alone on a trip around the world.",
+        "zhHant": "他不顧家人的擔心，辭掉了穩定的工作，獨自出發環遊世界。"
+      },
+      {
+        "ja": "住民の強い反対をよそに、市は高層ビルの建設計画を着々と進めている。",
+        "furigana": "{住民|じゅうみん}の{強|つよ}い{反対|はんたい}をよそに、{市|し}は{高層|こうそう}ビルの{建設|けんせつ}{計画|けいかく}を{着々|ちゃくちゃく}と{進|すす}めている。",
+        "en": "In disregard of strong opposition from residents, the city is steadily pushing ahead with its plan to build a high-rise.",
+        "zhHant": "市政府無視居民的強烈反對，正按部就班地推動高樓興建計畫。"
+      },
+      {
+        "ja": "世間の不景気をよそに、この老舗の和菓子店には連日長い行列ができている。",
+        "furigana": "{世間|せけん}の{不景気|ふけいき}をよそに、この{老舗|しにせ}の{和菓子|わがし}{店|てん}には{連日|れんじつ}{長|なが}い{行列|ぎょうれつ}ができている。",
+        "en": "Untouched by the recession everyone else is feeling, this long-established Japanese sweets shop has long queues every day.",
+        "zhHant": "這家老字號和菓子店彷彿不受景氣低迷影響，天天大排長龍。"
+      },
+      {
+        "ja": "なぜ政府は専門家の警告をよそに、規制の緩和をこれほど急ぐのだろうか。",
+        "furigana": "なぜ{政府|せいふ}は{専門家|せんもんか}の{警告|けいこく}をよそに、{規制|きせい}の{緩和|かんわ}をこれほど{急|いそ}ぐのだろうか。",
+        "en": "Why is the government in such a hurry to relax the regulations, ignoring the experts' warnings?",
+        "zhHant": "政府為什麼要無視專家的警告，如此急著放寬管制呢？"
+      }
+    ],
+    "similar": ["n1-g-073", "n2-g-081", "n3-g-038", "n2-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "周囲の心配（　）、祖父は八十歳を過ぎた今も毎朝一人で山に登っている。",
+        "furigana": "{周囲|しゅうい}の{心配|しんぱい}（　）、{祖父|そふ}は{八十歳|はちじゅっさい}を{過|す}ぎた{今|いま}も{毎朝|まいあさ}{一人|ひとり}で{山|やま}に{登|のぼ}っている。",
+        "options": ["を{踏|ふ}まえて", "をめぐって", "をよそに", "に{応|おう}じて"],
+        "answer": 2,
+        "en": "Paying no attention to the worries of those around him, my grandfather, now past eighty, still climbs the mountain alone every morning.",
+        "zhHant": "祖父不顧周遭的擔心，年過八十的他至今仍每天早上獨自去爬山。"
+      },
+      {
+        "kind": "particle",
+        "ja": "子どもたちは大人の心配（　）よそに、雪の中を元気に走り回っている。",
+        "furigana": "{子|こ}どもたちは{大人|おとな}の{心配|しんぱい}（　）よそに、{雪|ゆき}の{中|なか}を{元気|げんき}に{走|はし}り{回|まわ}っている。",
+        "options": ["に", "を", "が", "で"],
+        "answer": 1,
+        "en": "Paying no heed to the adults' worries, the children are running around happily in the snow.",
+        "zhHant": "孩子們全然不管大人的擔心，在雪地裡活蹦亂跳地跑來跑去。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{世間|せけん}の",
+        "pieces": ["{騒|さわ}ぎ", "をよそに", "{当|とう}の", "{本人|ほんにん}は"],
+        "suffix": "{涼|すず}しい{顔|かお}で{休暇|きゅうか}を{楽|たの}しんでいた。",
+        "en": "Paying no attention to the public uproar, the person at the centre of it all was calmly enjoying a holiday.",
+        "zhHant": "不顧外界一片譁然，當事人本人卻若無其事地享受著假期。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-073",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜をものともせず（に）",
+    "formation": "N + をものともせず（に）",
+    "meaning": {
+      "en": "undaunted by; in defiance of; making light of (a hardship)",
+      "zhHant": "不把…放在眼裡；不畏…；不顧（困難）"
+    },
+    "explanation": {
+      "en": "AをものともせずB praises someone for doing B without being stopped by A, a hardship or obstacle such as 悪天候, 怪我, 逆境, 困難 or 周囲の反対: 彼は大けがをものともせず、試合に出場した ('Undaunted by a serious injury, he played in the match'). It comes from 物ともしない, 'not count something as anything at all'. B is usually a brave action or a success, and the に after せず is optional.",
+      "zhHant": "「AをものともせずB」用來讚賞某人不被A阻擋，仍然做到B。A是困難或阻礙，例如「悪天候」「怪我」「逆境」「困難」「周囲の反対」：「彼は大けがをものともせず、試合に出場した」（他不把重傷當一回事，照樣上場比賽）。來自「物ともしない」（完全不當一回事）。B通常是勇敢的行動或成功的結果，「せず」後面的「に」可有可無。"
+    },
+    "notes": {
+      "en": "Written and formal, typical of sports reports, news and biographies, and always admiring. Because it praises, it is not used about yourself, and B cannot be a command, wish or plan (✗ 雨をものともせずに出かけよう). Compare: をよそに (previous point) ignores other people's feelings, often critically; もかまわず (N2) means not minding something, often bad manners; にもかかわらず (N3) is a neutral 'despite' with no praise in it.",
+      "zhHant": "書面、正式，常見於體育報導、新聞和人物傳記，一定帶有讚賞的語氣。正因為是讚美，不用來說自己，B也不能是命令、願望或打算（✗「雨をものともせずに出かけよう」）。比較：上一個句型「をよそに」是無視他人的感受，常帶批評；N2的「もかまわず」是不在乎某事，多指沒禮貌的行為；N3的「にもかかわらず」是中性的『儘管』，不含讚賞。"
+    },
+    "keys": ["をものともせず"],
+    "examples": [
+      {
+        "ja": "選手たちは激しい雨をものともせず、最後まで全力で走り抜いた。",
+        "furigana": "{選手|せんしゅ}たちは{激|はげ}しい{雨|あめ}をものともせず、{最後|さいご}まで{全力|ぜんりょく}で{走|はし}り{抜|ぬ}いた。",
+        "en": "Undaunted by the heavy rain, the athletes ran all out right to the finish.",
+        "zhHant": "選手們不畏滂沱大雨，全力跑完了全程。"
+      },
+      {
+        "ja": "彼女は度重なる怪我をものともせずに練習を続け、ついに世界の頂点に立った。",
+        "furigana": "{彼女|かのじょ}は{度重|たびかさ}なる{怪我|けが}をものともせずに{練習|れんしゅう}を{続|つづ}け、ついに{世界|せかい}の{頂点|ちょうてん}に{立|た}った。",
+        "en": "Refusing to let repeated injuries stop her, she kept training and finally reached the top of the world.",
+        "zhHant": "她不把接二連三的傷勢放在眼裡，持續苦練，終於站上了世界頂峰。"
+      },
+      {
+        "ja": "創業者は周囲の冷ややかな視線をものともせず、誰も手をつけなかった分野に挑んだ。",
+        "furigana": "{創業者|そうぎょうしゃ}は{周囲|しゅうい}の{冷|ひ}ややかな{視線|しせん}をものともせず、{誰|だれ}も{手|て}をつけなかった{分野|ぶんや}に{挑|いど}んだ。",
+        "en": "Undeterred by the cold looks of those around him, the founder took on a field no one else had touched.",
+        "zhHant": "創辦人不畏周遭冷淡的眼光，挑戰了一個沒有人涉足過的領域。"
+      },
+      {
+        "ja": "救助隊は余震の危険をものともせず、崩れた建物から住民を次々と救い出した。",
+        "furigana": "{救助隊|きゅうじょたい}は{余震|よしん}の{危険|きけん}をものともせず、{崩|くず}れた{建物|たてもの}から{住民|じゅうみん}を{次々|つぎつぎ}と{救|すく}い{出|だ}した。",
+        "en": "Braving the danger of aftershocks, the rescue team pulled residents out of the collapsed buildings one after another.",
+        "zhHant": "救難隊不顧餘震的危險，從倒塌的建築物中一個接一個救出居民。"
+      }
+    ],
+    "similar": ["n1-g-072", "n2-g-081", "n3-g-038"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼は足の痛み（　）、四十二キロを最後まで走りきった。",
+        "furigana": "{彼|かれ}は{足|あし}の{痛|いた}み（　）、{四十二|よんじゅうに}キロを{最後|さいご}まで{走|はし}りきった。",
+        "options": ["をものともせず", "にもまして", "を{限|かぎ}りに", "をおいて"],
+        "answer": 0,
+        "en": "Undaunted by the pain in his leg, he ran the full forty-two kilometres to the end.",
+        "zhHant": "他不顧腳痛，硬是把四十二公里跑完了。"
+      },
+      {
+        "kind": "form",
+        "ja": "登山隊は激しい吹雪をものとも（　）、山頂を目指して進んだ。",
+        "furigana": "{登山隊|とざんたい}は{激|はげ}しい{吹雪|ふぶき}をものとも（　）、{山頂|さんちょう}を{目指|めざ}して{進|すす}んだ。",
+        "options": ["されず", "させず", "せず", "しなく"],
+        "answer": 2,
+        "en": "Undaunted by the fierce blizzard, the climbing party pressed on toward the summit.",
+        "zhHant": "登山隊不畏猛烈的暴風雪，朝著山頂前進。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}は",
+        "pieces": ["{周囲|しゅうい}の", "{批判|ひはん}を", "ものとも", "せずに"],
+        "suffix": "{自分|じぶん}の{信念|しんねん}を{貫|つらぬ}いた。",
+        "en": "Undaunted by the criticism around him, he stuck to his convictions.",
+        "zhHant": "他不畏周遭的批評，堅持了自己的信念。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-074",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜にもまして",
+    "formation": "N + にもまして；疑問詞 + にもまして（何にもまして・誰にもまして・いつにもまして）",
+    "meaning": {
+      "en": "even more than; more than anything (with question words)",
+      "zhHant": "比…更加…；比任何…都…"
+    },
+    "explanation": {
+      "en": "AにもましてB says that B is even greater than A, where A is itself already considerable: 今年の夏は例年にもまして暑い ('This summer is even hotter than usual', and usual summers are hot too). A is often an earlier time (以前, 昨年, 例年) or another matter of concern. With question words it makes a superlative: 何にもまして ('above all'), 誰にもまして ('more than anyone'), いつにもまして ('more than ever'). At the start of a sentence, それにもまして means 'even more than that'.",
+      "zhHant": "「AにもましてB」表示B比A還要更甚，而A本身就已經相當可觀：「今年の夏は例年にもまして暑い」（今年夏天比往年更熱，而往年本來就熱）。A常是過去的時間（「以前」「昨年」「例年」）或另一件令人在意的事。接疑問詞時表示最高級：「何にもまして」（比什麼都…）、「誰にもまして」（比誰都…）、「いつにもまして」（比以往任何時候都…）。放在句首的「それにもまして」則是『比那更…』。"
+    },
+    "notes": {
+      "en": "Formal: common in writing, speeches and news, and いつにもまして / 何にもまして are also heard in careful conversation. The も matters: unlike より or に比べて (N3), にもまして assumes A is already high in degree, so it does not fit a neutral comparison like 'my brother is taller than me'. Compare はおろか (N1, 'let alone'), which treats A as too obvious to mention and stresses an even more basic B, usually in a negative sentence, and に至っては (N2), which picks out the most extreme example in a list.",
+      "zhHant": "語氣正式，多見於書面、演講和新聞，「いつにもまして」「何にもまして」在較正式的對話中也聽得到。關鍵在「も」：和「より」或N3的「に比べて」不同，「にもまして」預設A本身程度就很高，所以不適合用在『哥哥比我高』這種中性比較。比較N1的「はおろか」（更不用說）：把A當作理所當然、不值一提，強調連更基本的B也…，多用於否定句；N2的「に至っては」則是在列舉中舉出最極端的例子。"
+    },
+    "keys": ["にもまして"],
+    "examples": [
+      {
+        "ja": "今年の夏は例年にもまして暑く、各地で記録的な気温が観測された。",
+        "furigana": "{今年|ことし}の{夏|なつ}は{例年|れいねん}にもまして{暑|あつ}く、{各地|かくち}で{記録的|きろくてき}な{気温|きおん}が{観測|かんそく}された。",
+        "en": "This summer was even hotter than usual, and record temperatures were observed in many places.",
+        "zhHant": "今年夏天比往年更熱，各地都觀測到破紀錄的氣溫。"
+      },
+      {
+        "ja": "何にもまして心配なのは、一人で暮らしている母の健康だ。",
+        "furigana": "{何|なに}にもまして{心配|しんぱい}なのは、{一人|ひとり}で{暮|く}らしている{母|はは}の{健康|けんこう}だ。",
+        "en": "What worries me more than anything is the health of my mother, who lives alone.",
+        "zhHant": "比什麼都讓我擔心的，是獨自生活的母親的健康。"
+      },
+      {
+        "ja": "決勝戦を前に、選手たちの表情はいつにもまして引き締まって見えた。",
+        "furigana": "{決勝戦|けっしょうせん}を{前|まえ}に、{選手|せんしゅ}たちの{表情|ひょうじょう}はいつにもまして{引|ひ}き{締|し}まって{見|み}えた。",
+        "en": "With the final ahead of them, the players' faces looked more focused than ever.",
+        "zhHant": "決賽在即，選手們的表情看起來比以往更加緊繃。"
+      },
+      {
+        "ja": "今回の企画書は、前回にもましてよくできていますね。",
+        "furigana": "{今回|こんかい}の{企画書|きかくしょ}は、{前回|ぜんかい}にもましてよくできていますね。",
+        "en": "This proposal is even better put together than the last one, isn't it?",
+        "zhHant": "這次的企畫書做得比上次更好呢。"
+      }
+    ],
+    "similar": ["n3-g-047", "n1-g-017", "n2-g-070", "n2-g-026"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "今日の部長は、いつ（　）機嫌がいい。",
+        "furigana": "{今日|きょう}の{部長|ぶちょう}は、いつ（　）{機嫌|きげん}がいい。",
+        "options": ["にかけて", "に{至|いた}って", "をもって", "にもまして"],
+        "answer": 3,
+        "en": "The department manager is in a better mood today than ever.",
+        "zhHant": "今天部長的心情比平常都好。"
+      },
+      {
+        "kind": "particle",
+        "ja": "何（　）まして大切なのは、毎日の睡眠だ。",
+        "furigana": "{何|なに}（　）まして{大切|たいせつ}なのは、{毎日|まいにち}の{睡眠|すいみん}だ。",
+        "options": ["とも", "にも", "でも", "には"],
+        "answer": 1,
+        "en": "What matters more than anything is getting enough sleep every day.",
+        "zhHant": "比什麼都重要的，是每天的睡眠。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{今年|ことし}の{冬|ふゆ}の{寒|さむ}さは、",
+        "pieces": ["{例年|れいねん}", "にも", "まして", "{厳|きび}しい"],
+        "suffix": "ものだった。",
+        "en": "The cold this winter was even harsher than usual.",
+        "zhHant": "今年冬天的寒冷比往年更加嚴峻。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-075",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜といい〜といい",
+    "formation": "N1 + といい + N2 + といい",
+    "meaning": {
+      "en": "both A and B; in every respect, whether A or B",
+      "zhHant": "無論是…還是…（都）；…也好，…也好"
+    },
+    "explanation": {
+      "en": "AといいBといい picks out two aspects of one thing or person as examples and says that, whichever you look at, the same evaluation holds: この店は味といい雰囲気といい申し分ない ('Both the food and the atmosphere here are perfect'). A and B are nouns naming aspects (色, 形, 値段, 態度, 話し方) or two cases that serve as evidence, and the second half is the speaker's judgment of the whole, whether praise, criticism or surprise.",
+      "zhHant": "「AといいBといい」從一個人或一件事物中挑出兩個面向作為例子，表示不管看哪一點，評價都一樣：「この店は味といい雰囲気といい申し分ない」（這家店無論是味道還是氣氛都無可挑剔）。A、B是表示面向的名詞（「色」「形」「値段」「態度」「話し方」），或是作為根據的兩件事，後半句是說話者對整體的評價，可以是稱讚、批評或驚訝。"
+    },
+    "notes": {
+      "en": "Used in both speech and writing, slightly formal. The second half must be an evaluation, not an action, request or plan (✗ 色といい形といい、これを買おう). Compare: であれ〜であれ (next point) means 'whether A or B, it makes no difference', for rules that apply to every case; にしろ〜にしろ (N2) is close to であれ〜であれ; やら〜やら (N2) lists a jumble of things or feelings; というか〜というか (later in this lesson) gropes for the right word instead of giving a firm verdict. Don't confuse it with といい (N3), 'I hope that …'.",
+      "zhHant": "口語和書面都用，語氣略正式。後半句必須是評價，不能是行動、請求或打算（✗「色といい形といい、これを買おう」）。比較：下一個句型「であれ〜であれ」是『不論A或B都一樣』，用於適用所有情況的規則；N2的「にしろ〜にしろ」和「であれ〜であれ」相近；N2的「やら〜やら」是列舉一堆雜亂的事物或情緒；本課後面的「というか〜というか」是在摸索恰當的說法，而不是下明確的判斷。不要和N3表示願望的「といい」（要是…就好了）混淆。"
+    },
+    "keys": ["といい(?=[^。]*といい)"],
+    "examples": [
+      {
+        "ja": "この旅館は、料理といいサービスといい、文句のつけようがない。",
+        "furigana": "この{旅館|りょかん}は、{料理|りょうり}といいサービスといい、{文句|もんく}のつけようがない。",
+        "en": "This inn is faultless, in both its food and its service.",
+        "zhHant": "這家旅館無論是料理還是服務，都無可挑剔。"
+      },
+      {
+        "ja": "色といい形といい、この器は祖母が使っていたものにそっくりだ。",
+        "furigana": "{色|いろ}といい{形|かたち}といい、この{器|うつわ}は{祖母|そぼ}が{使|つか}っていたものにそっくりだ。",
+        "en": "In both colour and shape, this bowl is exactly like the one my grandmother used.",
+        "zhHant": "不論是顏色還是形狀，這個器皿都和祖母以前用的一模一樣。"
+      },
+      {
+        "ja": "今回の不祥事といい先月の情報流出といい、あの会社の管理体制には問題があると言わざるを得ない。",
+        "furigana": "{今回|こんかい}の{不祥事|ふしょうじ}といい{先月|せんげつ}の{情報|じょうほう}{流出|りゅうしゅつ}といい、あの{会社|かいしゃ}の{管理|かんり}{体制|たいせい}には{問題|もんだい}があると{言|い}わざるを{得|え}ない。",
+        "en": "What with this latest scandal and last month's data leak, one has to say that company's management has problems.",
+        "zhHant": "不論是這次的醜聞還是上個月的資料外洩，都不得不說那家公司的管理體制有問題。"
+      },
+      {
+        "ja": "新しく来た課長は、話し方といい服装といい、どこか昔の映画俳優のようだね。",
+        "furigana": "{新|あたら}しく{来|き}た{課長|かちょう}は、{話|はな}し{方|かた}といい{服装|ふくそう}といい、どこか{昔|むかし}の{映画|えいが}{俳優|はいゆう}のようだね。",
+        "en": "Between the way he talks and the way he dresses, the new section chief is somehow like an old-time film star, isn't he?",
+        "zhHant": "新來的課長不管是說話方式還是穿著打扮，都有點像以前的電影明星呢。"
+      }
+    ],
+    "similar": ["n1-g-076", "n2-g-137", "n2-g-043", "n1-g-079"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "味（　）値段といい、この店は学生にとってありがたい存在だ。",
+        "furigana": "{味|あじ}（　）{値段|ねだん}といい、この{店|みせ}は{学生|がくせい}にとってありがたい{存在|そんざい}だ。",
+        "options": ["とか", "やら", "にしろ", "といい"],
+        "answer": 3,
+        "en": "With both its food and its prices, this restaurant is a godsend for students.",
+        "zhHant": "不論是味道還是價格，這家店對學生來說都是很難得的存在。"
+      },
+      {
+        "kind": "form",
+        "ja": "彼の新作は、構成といい表現といい、（　）。",
+        "furigana": "{彼|かれ}の{新作|しんさく}は、{構成|こうせい}といい{表現|ひょうげん}といい、（　）。",
+        "options": ["ぜひ{読|よ}んでみてください", "{実|じつ}に{見事|みごと}だ", "{来月|らいげつ}{出版|しゅっぱん}される", "{私|わたし}も{読|よ}むつもりだ"],
+        "answer": 1,
+        "en": "His new work is truly superb, in both its structure and its expression.",
+        "zhHant": "他的新作無論是結構還是表現手法，都非常出色。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{店|みせ}の{料理|りょうり}は、{味|あじ}",
+        "pieces": ["といい", "{見|み}た{目|め}といい", "まさに", "{一流|いちりゅう}"],
+        "suffix": "だ。",
+        "en": "The dishes at this restaurant are truly first-class, in both taste and appearance.",
+        "zhHant": "這家店的料理無論味道還是外觀，都稱得上一流。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-076",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜であれ〜であれ",
+    "formation": "N1 + であれ + N2 + であれ",
+    "meaning": {
+      "en": "whether A or B; be it A or B",
+      "zhHant": "不論是…還是…；無論…或…"
+    },
+    "explanation": {
+      "en": "AであれBであれC says that C holds equally whether it is A or B. A and B are usually a pair of opposites or two typical cases standing for the whole range (大人であれ子どもであれ, 国内であれ海外であれ), and C is a rule, duty or judgment that applies to all of them: 正社員であれアルバイトであれ、お客様から見れば同じ店員だ ('Full-timer or part-timer, to the customer you're all shop staff'). であれ is the imperative of である, so the phrase literally means 'let it be A, let it be B'.",
+      "zhHant": "「AであれBであれC」表示不論是A還是B，C都同樣成立。A、B通常是一組相對的詞，或是代表整個範圍的兩個典型例子（「大人であれ子どもであれ」「国内であれ海外であれ」），C是適用於所有情況的規則、義務或判斷：「正社員であれアルバイトであれ、お客様から見れば同じ店員だ」（不論是正職員工還是工讀生，在客人眼中都是店員）。「であれ」是「である」的命令形，字面上就是『是A也罷，是B也罷』。"
+    },
+    "notes": {
+      "en": "Formal and written (speeches, editorials, rules and regulations); in conversation でも〜でも or だろうと〜だろうと is more usual. It takes nouns (and な-adjective stems); for verbs use にしろ〜にしろ / にせよ〜にせよ (N2), which work with verbs too (行くにせよ行かないにせよ), or (よ)うが〜まいが (N1). The single であれ with a question word (何であれ, 誰であれ) is n1-g-044. Unlike といい〜といい (previous point), which praises or criticizes one thing, であれ〜であれ says the difference between A and B does not matter.",
+      "zhHant": "正式、偏書面（演講、社論、規章）；日常對話多說「でも〜でも」或「だろうと〜だろうと」。前面接名詞（以及「な」形容詞語幹）；動詞要用N2的「にしろ〜にしろ」「にせよ〜にせよ」（也可以接動詞：「行くにせよ行かないにせよ」）或N1的「（よ）うが〜まいが」。只用一個「であれ」、搭配疑問詞的用法（「何であれ」「誰であれ」）見n1-g-044。和上一個句型「といい〜といい」不同：「といい〜といい」是稱讚或批評同一件事物，「であれ〜であれ」則是說A和B的差別無關緊要。"
+    },
+    "keys": ["であれ(?=[^。]*であれ)"],
+    "examples": [
+      {
+        "ja": "大人であれ子どもであれ、交通ルールを守らなければならないことに変わりはない。",
+        "furigana": "{大人|おとな}であれ{子|こ}どもであれ、{交通|こうつう}ルールを{守|まも}らなければならないことに{変|か}わりはない。",
+        "en": "Adult or child, everyone has to obey the traffic rules all the same.",
+        "zhHant": "不論是大人還是小孩，都必須遵守交通規則，這一點沒有不同。"
+      },
+      {
+        "ja": "国内であれ海外であれ、出張の際は必ず事前に上司の許可を得ること。",
+        "furigana": "{国内|こくない}であれ{海外|かいがい}であれ、{出張|しゅっちょう}の{際|さい}は{必|かなら}ず{事前|じぜん}に{上司|じょうし}の{許可|きょか}を{得|え}ること。",
+        "en": "Whether in Japan or abroad, business trips must always be approved by your manager in advance.",
+        "zhHant": "不論是國內還是國外出差，都必須事先取得上司的許可。"
+      },
+      {
+        "ja": "正社員であれアルバイトであれ、お客様から見れば同じ店の人間です。",
+        "furigana": "{正社員|せいしゃいん}であれアルバイトであれ、お{客様|きゃくさま}から{見|み}れば{同|おな}じ{店|みせ}の{人間|にんげん}です。",
+        "en": "Whether you're full-time staff or part-timers, to the customer you're all people from the same shop.",
+        "zhHant": "不論是正職員工還是工讀生，在客人眼中都是同一家店的人。"
+      },
+      {
+        "ja": "賛成であれ反対であれ、自分の意見を根拠とともに述べてもらいたい。",
+        "furigana": "{賛成|さんせい}であれ{反対|はんたい}であれ、{自分|じぶん}の{意見|いけん}を{根拠|こんきょ}とともに{述|の}べてもらいたい。",
+        "en": "Whether you're for or against it, I'd like you to state your opinion along with your reasons.",
+        "zhHant": "不論贊成還是反對，都希望各位說出自己的意見並附上理由。"
+      }
+    ],
+    "similar": ["n1-g-044", "n2-g-043", "n1-g-046", "n1-g-075", "n1-g-077"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "晴れ（　）雨であれ、試合は予定どおり行われる。",
+        "furigana": "{晴|は}れ（　）{雨|あめ}であれ、{試合|しあい}は{予定|よてい}どおり{行|おこな}われる。",
+        "options": ["であれ", "にしては", "ながら", "ばかりか"],
+        "answer": 0,
+        "en": "Rain or shine, the match will go ahead as scheduled.",
+        "zhHant": "不論晴天還是下雨，比賽都會照預定舉行。"
+      },
+      {
+        "kind": "form",
+        "ja": "経験者であれ未経験者であれ、（　）。",
+        "furigana": "{経験者|けいけんしゃ}であれ{未経験者|みけいけんしゃ}であれ、（　）。",
+        "options": ["{経験者|けいけんしゃ}のほうが{有利|ゆうり}だ", "{未経験者|みけいけんしゃ}は{採用|さいよう}しない", "{入社後|にゅうしゃご}の{研修|けんしゅう}は{全員|ぜんいん}{同|おな}じだ", "{経験者|けいけんしゃ}だけが{応募|おうぼ}できる"],
+        "answer": 2,
+        "en": "Whether experienced or not, everyone gets the same training after joining the company.",
+        "zhHant": "不論有沒有經驗，進公司後的研修內容大家都一樣。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{相手|あいて}が{社長|しゃちょう}であれ",
+        "pieces": ["{入|はい}った", "ばかりの", "{新人|しんじん}", "であれ"],
+        "suffix": "、{接|せっ}し{方|かた}を{変|か}えるべきではない。",
+        "en": "Whether the person is the company president or a newcomer who has just joined, you shouldn't change how you treat them.",
+        "zhHant": "不論對方是社長還是剛進公司的新人，都不該改變對待的態度。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-077",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜なり〜なり",
+    "formation": "V辞書形 + なり + V辞書形 + なり（する）；N + なり + N + なり",
+    "meaning": {
+      "en": "either A or B (or something like that); A, B, whatever",
+      "zhHant": "或是…或是…；…也好…也好（總之做點什麼）"
+    },
+    "explanation": {
+      "en": "AなりBなり suggests a couple of possible ways to deal with something, meaning 'do A or B, or anything of that sort': 分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい ('If there's something you don't understand, ask your teacher or look it up or something'). A and B are just examples; the speaker doesn't care which, as long as something is done. After verbs, する usually follows (〜なり〜なりする); after nouns, often で (電話なりメールなりで).",
+      "zhHant": "「AなりBなり」提出幾個可行的辦法，意思是『做A或B，或其他類似的事都行』：「分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい」（有不懂的地方，問老師也好、查字典也好，總之想辦法）。A、B只是舉例，說話者不在乎選哪個，只要有所行動就好。接動詞時後面通常接「する」（「〜なり〜なりする」），接名詞時常接「で」（「電話なりメールなりで」）。"
+    },
+    "notes": {
+      "en": "Used in conversation as well as writing, for advice, suggestions, requests and instructions; said to someone of equal or lower status it can sound a little impatient ('just do something!'). It is about what should be done, so it cannot describe past facts (✗ 昨日は本を読むなり映画を見るなりした; use たり〜たり). Compare やら〜やら (N2), which lists things that actually happened, and であれ〜であれ, which says a rule applies to every case. Don't confuse it with the single なり of n1-g-003 (帰るなり寝てしまった, 'as soon as').",
+      "zhHant": "口語和書面都用，用於建議、提議、請求和指示；對平輩或晚輩說時，聽起來可能有點不耐煩（『總之做點什麼吧！』）。因為談的是『應該怎麼做』，所以不能描述過去的事實（✗「昨日は本を読むなり映画を見るなりした」，這時要用「たり〜たり」）。比較N2的「やら〜やら」，是列舉實際發生的事；「であれ〜であれ」則表示規則適用於所有情況。不要和n1-g-003單用的「なり」（「帰るなり寝てしまった」，一…就…）混淆。"
+    },
+    "keys": ["なり(?=[^、。]{1,20}なり[しすで、])"],
+    "examples": [
+      {
+        "ja": "気分が悪いなら、少し横になるなり早退するなりしたほうがいい。",
+        "furigana": "{気分|きぶん}が{悪|わる}いなら、{少|すこ}し{横|よこ}になるなり{早退|そうたい}するなりしたほうがいい。",
+        "en": "If you're feeling unwell, you should lie down for a bit or go home early or something.",
+        "zhHant": "如果身體不舒服，最好躺一下或是提早回家。"
+      },
+      {
+        "ja": "欠席する場合は、電話なりメールなりで必ず事前に連絡してください。",
+        "furigana": "{欠席|けっせき}する{場合|ばあい}は、{電話|でんわ}なりメールなりで{必|かなら}ず{事前|じぜん}に{連絡|れんらく}してください。",
+        "en": "If you are going to be absent, be sure to let us know in advance, by phone, email or whatever.",
+        "zhHant": "如果要缺席，請務必事先以電話或電子郵件等方式聯絡。"
+      },
+      {
+        "ja": "文句があるなら、陰で言わずに、本人に直接言うなり上司に相談するなりすればいいじゃないか。",
+        "furigana": "{文句|もんく}があるなら、{陰|かげ}で{言|い}わずに、{本人|ほんにん}に{直接|ちょくせつ}{言|い}うなり{上司|じょうし}に{相談|そうだん}するなりすればいいじゃないか。",
+        "en": "If you have a complaint, instead of grumbling behind their back, why not tell them directly or talk to your boss about it?",
+        "zhHant": "有不滿的話，與其在背後說，直接跟本人講或找上司商量不就好了嗎？"
+      },
+      {
+        "ja": "余った料理は、持ち帰るなり冷凍するなり、好きにしていいよ。",
+        "furigana": "{余|あま}った{料理|りょうり}は、{持|も}ち{帰|かえ}るなり{冷凍|れいとう}するなり、{好|す}きにしていいよ。",
+        "en": "Do whatever you like with the leftover food: take it home, freeze it, whatever.",
+        "zhHant": "剩下的菜看你是要帶回去還是冷凍，隨你處理。"
+      }
+    ],
+    "similar": ["n2-g-137", "n1-g-076", "n1-g-003"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "わからない言葉があったら、辞書を引く（　）ネットで調べるなりしなさい。",
+        "furigana": "わからない{言葉|ことば}があったら、{辞書|じしょ}を{引|ひ}く（　）ネットで{調|しら}べるなりしなさい。",
+        "options": ["なら", "ので", "やら", "なり"],
+        "answer": 3,
+        "en": "If you come across a word you don't know, look it up in a dictionary or online or something.",
+        "zhHant": "遇到不懂的詞，查字典也好、上網查也好，自己想辦法。"
+      },
+      {
+        "kind": "particle",
+        "ja": "遅れるなら、電話なりメールなり（　）一言知らせてくれればよかったのに。",
+        "furigana": "{遅|おく}れるなら、{電話|でんわ}なりメールなり（　）{一言|ひとこと}{知|し}らせてくれればよかったのに。",
+        "options": ["で", "を", "が", "に"],
+        "answer": 0,
+        "en": "If you were going to be late, you could at least have let me know by phone or email.",
+        "zhHant": "要遲到的話，打個電話或傳封郵件說一聲就好了嘛。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{興味|きょうみ}があるなら、{説明会|せつめいかい}に",
+        "pieces": ["{行|い}くなり", "{資料|しりょう}を", "{取|と}り{寄|よ}せる", "なり"],
+        "suffix": "してみたらどうですか。",
+        "en": "If you're interested, why not go to an information session or send for some materials?",
+        "zhHant": "如果有興趣，何不去參加說明會，或是索取一些資料看看呢？"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-078",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜かれ〜かれ",
+    "formation": "い形容詞語幹 + かれ + 反対の意味のい形容詞語幹 + かれ（遅かれ早かれ・多かれ少なかれ・良かれ悪しかれ）",
+    "meaning": {
+      "en": "whether A or B: sooner or later, more or less, for better or worse",
+      "zhHant": "或…或…；遲早、或多或少、無論好壞"
+    },
+    "explanation": {
+      "en": "〜かれ is an old form of an い-adjective (from 〜くあれ, 'let it be …'). Today it survives only in a few fixed pairs of opposites, which say that the outcome is the same either way: 遅かれ早かれ ('sooner or later'), 多かれ少なかれ ('more or less, to some degree'), 良かれ悪しかれ ('for better or worse'). Learn them as set phrases; they usually stand at the start of a clause.",
+      "zhHant": "「〜かれ」是「い」形容詞的古老形式（來自「〜くあれ」，『就算是…』）。現在只保留在少數幾個由反義詞組成的固定說法裡，表示不論哪一種，結果都一樣：「遅かれ早かれ」（遲早）、「多かれ少なかれ」（或多或少）、「良かれ悪しかれ」（無論好壞）。請當作固定片語記，通常放在子句的開頭。"
+    },
+    "notes": {
+      "en": "You cannot make new pairs freely (✗ 高かれ安かれ, ✗ 暑かれ寒かれ). 遅かれ早かれ and 多かれ少なかれ are common in everyday speech as well as writing; 良かれ悪しかれ (with the classical 悪し) is more written. The standard order is fixed: 遅かれ早かれ, 多かれ少なかれ. Don't confuse it with 良かれと思って ('meaning well'), a different expression. For nouns, 'whether A or B' is であれ〜であれ, and for verbs (よ)うが〜まいが (N1).",
+      "zhHant": "不能自由造出新的組合（✗「高かれ安かれ」、✗「暑かれ寒かれ」）。「遅かれ早かれ」「多かれ少なかれ」在日常對話和書面中都很常用；「良かれ悪しかれ」（用古語的「悪し」）較偏書面。標準的順序是固定的：「遅かれ早かれ」「多かれ少なかれ」。不要和「良かれと思って」（出於好意）這個不同的說法混淆。名詞的『不論A或B』用「であれ〜であれ」，動詞則用N1的「（よ）うが〜まいが」。"
+    },
+    "keys": ["遅かれ早かれ|多かれ少なかれ|良かれ悪しかれ"],
+    "examples": [
+      {
+        "ja": "嘘はいつか必ずばれるものだ。遅かれ早かれ、本当のことを話さなければならなくなるだろう。",
+        "furigana": "{嘘|うそ}はいつか{必|かなら}ずばれるものだ。{遅|おそ}かれ{早|はや}かれ、{本当|ほんとう}のことを{話|はな}さなければならなくなるだろう。",
+        "en": "Lies always come out in the end. Sooner or later, you'll have to tell the truth.",
+        "zhHant": "謊言總有一天會被拆穿。你遲早得說出真相。"
+      },
+      {
+        "ja": "誰でも多かれ少なかれ、人には言えない悩みを抱えているものです。",
+        "furigana": "{誰|だれ}でも{多|おお}かれ{少|すく}なかれ、{人|ひと}には{言|い}えない{悩|なや}みを{抱|かか}えているものです。",
+        "en": "Everyone has worries they can't tell others about, to a greater or lesser degree.",
+        "zhHant": "每個人或多或少都有無法對人說的煩惱。"
+      },
+      {
+        "ja": "良かれ悪しかれ、インターネットは私たちの生活のあり方を大きく変えた。",
+        "furigana": "{良|よ}かれ{悪|あ}しかれ、インターネットは{私|わたし}たちの{生活|せいかつ}のあり{方|かた}を{大|おお}きく{変|か}えた。",
+        "en": "For better or worse, the internet has greatly changed the way we live.",
+        "zhHant": "無論好壞，網路都大大改變了我們的生活方式。"
+      },
+      {
+        "ja": "あの二人、このままだと遅かれ早かれ別れることになるんじゃないかな。",
+        "furigana": "あの{二人|ふたり}、このままだと{遅|おそ}かれ{早|はや}かれ{別|わか}れることになるんじゃないかな。",
+        "en": "If things carry on like this, I think those two will end up breaking up sooner or later.",
+        "zhHant": "那兩個人再這樣下去，遲早會分手吧。"
+      }
+    ],
+    "similar": ["n1-g-076", "n1-g-046"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "人は誰でも、（　）少なかれ、周りの人の影響を受けて生きている。",
+        "furigana": "{人|ひと}は{誰|だれ}でも、（　）{少|すく}なかれ、{周|まわ}りの{人|ひと}の{影響|えいきょう}を{受|う}けて{生|い}きている。",
+        "options": ["{多|おお}くて", "{多|おお}ければ", "{多|おお}かれ", "{多|おお}くも"],
+        "answer": 2,
+        "en": "Everyone lives under the influence of the people around them, to a greater or lesser extent.",
+        "zhHant": "每個人或多或少都受到周遭的人的影響而活著。"
+      },
+      {
+        "kind": "form",
+        "ja": "このまま赤字が続けば、遅かれ（　）、店を閉めることになるだろう。",
+        "furigana": "このまま{赤字|あかじ}が{続|つづ}けば、{遅|おそ}かれ（　）、{店|みせ}を{閉|し}めることになるだろう。",
+        "options": ["{早|はや}かれ", "{早|はや}く", "{遅|おそ}かれ", "{早|はや}ければ"],
+        "answer": 0,
+        "en": "If the losses continue like this, sooner or later we'll have to close the shop.",
+        "zhHant": "再這樣虧損下去，遲早得關店吧。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{私|わたし}たちは{皆|みな}、{親|おや}の{価値観|かちかん}の{影響|えいきょう}を",
+        "pieces": ["{多|おお}かれ", "{少|すく}なかれ", "{受|う}けて", "いる"],
+        "suffix": "ものだ。",
+        "en": "We are all influenced by our parents' values, to a greater or lesser degree.",
+        "zhHant": "我們每個人或多或少都受到父母價值觀的影響。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-079",
+    "level": "N1",
+    "lesson": 10,
+    "pattern": "〜というか〜というか",
+    "formation": "普通形（N・な形容詞は「だ」なし）+ というか + 普通形 + というか",
+    "meaning": {
+      "en": "… or rather …; … or should I say …",
+      "zhHant": "該說是…還是…；說是…也好，說是…也好"
+    },
+    "explanation": {
+      "en": "AというかBというか offers two ways of describing an impression and implies that neither word quite captures it: 彼の行動は大胆というか無謀というか、見ていてはらはらする ('His behaviour is bold, or reckless, or whatever you call it; it's nerve-racking to watch'). It is used for the speaker's impressions of people, things and events, and the sentence usually goes on with a comment or reaction (言葉が出なかった, とにかく〜).",
+      "zhHant": "「AというかBというか」提出兩種描述印象的說法，暗示哪一個詞都不太貼切：「彼の行動は大胆というか無謀というか、見ていてはらはらする」（他的行為該說是大膽還是魯莽呢，看得人提心吊膽）。用於說話者對人、事物或事件的印象，後面通常接著評論或反應（「言葉が出なかった」「とにかく〜」）。"
+    },
+    "notes": {
+      "en": "Mainly spoken and in essays; it sounds casual to neutral and is out of place in formal reports. The second word is often franker or stronger than the first (真面目 → 融通が利かない). Compare: といい〜といい gives a firm verdict based on two aspects, while というか〜というか hesitates over the right word; というより (N2) corrects the first word in favour of a more accurate one ('rather than A, B'). A single というか is also used in speech to correct yourself: 'or rather, …'.",
+      "zhHant": "主要用於口語和隨筆，語氣介於隨意和中性之間，不適合正式報告。第二個詞常比第一個更直白或更強烈（「真面目」→「融通が利かない」）。比較：「といい〜といい」是根據兩個面向下明確的評價，「というか〜というか」則是在猶豫該怎麼形容；N2的「というより」是把第一個詞修正為更準確的說法（與其說A，不如說B）。單獨一個「というか」在口語中也用來修正自己的話：『應該說…』。"
+    },
+    "keys": ["というか(?=[^。]*というか)"],
+    "examples": [
+      {
+        "ja": "彼の決断は大胆というか無謀というか、周りの人間はみんなはらはらしていた。",
+        "furigana": "{彼|かれ}の{決断|けつだん}は{大胆|だいたん}というか{無謀|むぼう}というか、{周|まわ}りの{人間|にんげん}はみんなはらはらしていた。",
+        "en": "His decision was bold, or perhaps reckless; everyone around him was on edge.",
+        "zhHant": "他的決定該說是大膽還是魯莽呢，周圍的人都替他捏了一把冷汗。"
+      },
+      {
+        "ja": "初めて彼女の歌を聴いたときは、感動したというか圧倒されたというか、しばらく言葉が出なかった。",
+        "furigana": "{初|はじ}めて{彼女|かのじょ}の{歌|うた}を{聴|き}いたときは、{感動|かんどう}したというか{圧倒|あっとう}されたというか、しばらく{言葉|ことば}が{出|で}なかった。",
+        "en": "When I first heard her sing, I was moved, or overwhelmed rather; for a while I couldn't say a word.",
+        "zhHant": "第一次聽到她唱歌時，該說是感動還是被震懾住了呢，好一陣子說不出話來。"
+      },
+      {
+        "ja": "「新しい部長、どんな人？」「真面目というか融通が利かないというか、とにかく規則にうるさい人だよ。」",
+        "furigana": "「{新|あたら}しい{部長|ぶちょう}、どんな{人|ひと}？」「{真面目|まじめ}というか{融通|ゆうずう}が{利|き}かないというか、とにかく{規則|きそく}にうるさい{人|ひと}だよ。」",
+        "en": "\"What's the new department head like?\" \"Serious, or maybe just inflexible. Anyway, a real stickler for the rules.\"",
+        "zhHant": "「新來的部長是個怎樣的人？」「該說是認真還是死板呢，總之是個對規定很囉唆的人。」"
+      },
+      {
+        "ja": "この小説の結末は、意外というか皮肉というか、読み終えたあとも妙に心に残る。",
+        "furigana": "この{小説|しょうせつ}の{結末|けつまつ}は、{意外|いがい}というか{皮肉|ひにく}というか、{読|よ}み{終|お}えたあとも{妙|みょう}に{心|こころ}に{残|のこ}る。",
+        "en": "The ending of this novel is unexpected, or ironic perhaps; it stays with you strangely even after you've finished it.",
+        "zhHant": "這部小說的結局該說是出人意料還是諷刺呢，讀完之後仍莫名地留在心裡。"
+      }
+    ],
+    "similar": ["n2-g-135", "n1-g-075", "n2-g-137"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女は素直（　）単純というか、人の話をすぐに信じてしまう。",
+        "furigana": "{彼女|かのじょ}は{素直|すなお}（　）{単純|たんじゅん}というか、{人|ひと}の{話|はなし}をすぐに{信|しん}じてしまう。",
+        "options": ["といい", "というか", "であれ", "なり"],
+        "answer": 1,
+        "en": "She's trusting, or should I say naive; she believes whatever people tell her right away.",
+        "zhHant": "她該說是老實還是頭腦簡單呢，別人說什麼她馬上就相信。"
+      },
+      {
+        "kind": "form",
+        "ja": "一人で全部片づけてしまうなんて、すごいというかあきれるというか、（　）。",
+        "furigana": "{一人|ひとり}で{全部|ぜんぶ}{片|かた}づけてしまうなんて、すごいというかあきれるというか、（　）。",
+        "options": ["{明日|あした}もお{願|ねが}いします", "{私|わたし}も{手伝|てつだ}うつもりだ", "{来週|らいしゅう}{片|かた}づける{予定|よてい}だ", "{何|なん}と{言|い}ったらいいかわからない"],
+        "answer": 3,
+        "en": "Clearing it all up by yourself! It's amazing, or astonishing; I don't know what to say.",
+        "zhHant": "竟然一個人全部收拾完，該說厲害還是讓人傻眼呢，真不知道該說什麼。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "あの{人|ひと}は{優|やさ}しいというか",
+        "pieces": ["{気|き}が", "{弱|よわ}い", "というか", "{人|ひと}の"],
+        "suffix": "{頼|たの}みを{断|ことわ}れないタイプだ。",
+        "en": "He's kind, or perhaps just timid; he's the type who can't turn down a request.",
+        "zhHant": "那個人該說是溫柔還是軟弱呢，是那種無法拒絕別人請託的類型。"
+      }
+    ]
+  }
+]

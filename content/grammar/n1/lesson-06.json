@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-041",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜といえども",
+    "formation": "N／普通形 + といえども（いかに／たとえ〜といえども）",
+    "meaning": {
+      "en": "even though; even (if it is) …",
+      "zhHant": "即使是…也…；雖說…但…"
+    },
+    "explanation": {
+      "en": "AといえどもB: even A, which one might expect to be an exception, is subject to B: プロといえども、ミスをすることはある ('Even professionals make mistakes'). It is often strengthened with いかに or たとえ. After a small amount it means 'not even': 一円といえども無駄にはできない ('We can't waste a single yen').",
+      "zhHant": "「AといえどもB」表示即使是本以為可以例外的A，也適用B：「プロといえども、ミスをすることはある」（即使是專家也會失誤）。常加上「いかに」「たとえ」加強語氣。接在少量之後表示『即使只有…也』：「一円といえども無駄にはできない」（即使一塊錢也不能浪費）。"
+    },
+    "notes": {
+      "en": "Very formal and written: speeches, editorials, legal and official texts. N2 とはいえ concedes a fact ('true, A, but …') and is less stiff; N2 にしても is neutral and common in speech; N1 にしたって is the casual end of the scale. といえども typically follows a noun of status, size or amount (大企業, 子ども, 一日), and B states a rule or fact that still applies — often a 'must' or 'must not'. Despite いう, it has nothing to do with saying anything.",
+      "zhHant": "非常正式、偏書面：致詞、社論、法律及公文。N2的「とはいえ」是承認事實（『A固然沒錯，但…』），比較不生硬；N2的「にしても」語氣中性，口語常用；N1的「にしたって」則是最口語的一端。「といえども」常接表示身分、規模或數量的名詞（「大企業」「子ども」「一日」），B是仍然適用的規則或事實，常為『必須』或『不得』。雖然有「いう」，但和『說』毫無關係。"
+    },
+    "keys": ["といえども", "と言えども"],
+    "examples": [
+      {
+        "ja": "大企業といえども、時代の変化に対応できなければ生き残れない。",
+        "furigana": "{大企業|だいきぎょう}といえども、{時代|じだい}の{変化|へんか}に{対応|たいおう}できなければ{生|い}き{残|のこ}れない。",
+        "en": "Even a large corporation cannot survive if it fails to keep up with the times.",
+        "zhHant": "即使是大企業，跟不上時代的變化也無法生存。"
+      },
+      {
+        "ja": "いかに優れた技術者といえども、一人でできることには限りがある。",
+        "furigana": "いかに{優|すぐ}れた{技術者|ぎじゅつしゃ}といえども、{一人|ひとり}でできることには{限|かぎ}りがある。",
+        "en": "However brilliant an engineer may be, there is a limit to what one person can do.",
+        "zhHant": "無論多麼優秀的技術人員，一個人能做的事終究有限。"
+      },
+      {
+        "ja": "法の下では、国会議員といえども特別扱いされることはない。",
+        "furigana": "{法|ほう}の{下|もと}では、{国会|こっかい}{議員|ぎいん}といえども{特別|とくべつ}{扱|あつか}いされることはない。",
+        "en": "Under the law, even members of parliament receive no special treatment.",
+        "zhHant": "在法律之下，即使是國會議員也不會受到特殊待遇。"
+      },
+      {
+        "ja": "一円といえども、会社の金を私的に使うことは許されない。",
+        "furigana": "{一円|いちえん}といえども、{会社|かいしゃ}の{金|かね}を{私的|してき}に{使|つか}うことは{許|ゆる}されない。",
+        "en": "Using company money for private purposes is not allowed — not even a single yen.",
+        "zhHant": "即使只是一塊錢，也不允許把公司的錢挪作私用。"
+      }
+    ],
+    "similar": ["n2-g-041", "n2-g-043", "n1-g-024", "n1-g-047"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "たとえ親友（　）、他人の手紙を勝手に読むべきではない。",
+        "furigana": "たとえ{親友|しんゆう}（　）、{他人|たにん}の{手紙|てがみ}を{勝手|かって}に{読|よ}むべきではない。",
+        "options": ["ともなると", "とあれば", "ならでは", "といえども"],
+        "answer": 3,
+        "en": "Even if it's your best friend, you shouldn't read someone else's letters without permission.",
+        "zhHant": "即使是好朋友，也不應該擅自看別人的信。"
+      },
+      {
+        "kind": "form",
+        "ja": "いかに（　）といえども、規則は守らなければならない。",
+        "furigana": "いかに（　）といえども、{規則|きそく}は{守|まも}らなければならない。",
+        "options": ["{社長|しゃちょう}な", "{社長|しゃちょう}", "{社長|しゃちょう}の", "{社長|しゃちょう}に"],
+        "answer": 1,
+        "en": "Even the company president must follow the rules.",
+        "zhHant": "即使貴為社長，也必須遵守規定。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{未成年|みせいねん}",
+        "pieces": ["と", "いえども", "{罪|つみ}を", "{犯|おか}せば"],
+        "suffix": "{責任|せきにん}を{問|と}われる。",
+        "en": "Even minors are held responsible if they commit a crime.",
+        "zhHant": "即使是未成年人，犯了罪也要被追究責任。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-042",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜と思いきや",
+    "formation": "普通形 + と思いきや（〜かと思いきや）",
+    "meaning": {
+      "en": "I thought …, but (unexpectedly) …",
+      "zhHant": "原以為…，沒想到…"
+    },
+    "explanation": {
+      "en": "Aと思いきやB: the speaker expected A, but the unexpected B happened instead: 簡単な試験だと思いきや、最後の問題で手が止まった ('I thought the exam would be easy, but I got stuck on the last question'). かと思いきや is also common. B is a real outcome, usually in the past.",
+      "zhHant": "「Aと思いきやB」表示說話者原本預料A，實際上卻發生了出乎意料的B：「簡単な試験だと思いきや、最後の問題で手が止まった」（原以為考試很簡單，沒想到最後一題卡住了）。也常說「かと思いきや」。B是實際的結果，通常是過去式。"
+    },
+    "notes": {
+      "en": "Written, with a slightly literary or playful flavour — common in essays, columns, blogs and headlines; in conversation と思ったら or と思ってたら is more natural. N2 かと思うと／かと思ったら mainly means 'no sooner had … than'; と思いきや is only about a wrong expectation. B must be a fact, not a plan or request (✗ 晴れると思いきや、傘を持っていこう). いきや is a classical form, so it never conjugates.",
+      "zhHant": "書面語，帶點文言或俏皮的味道，常見於隨筆、專欄、部落格和標題；對話中說「と思ったら」「と思ってたら」比較自然。N2的「かと思うと」「かと思ったら」主要是『剛…就…』，「と思いきや」則只表示預料落空。B必須是事實，不能是打算或請求（✗「晴れると思いきや、傘を持っていこう」）。「いきや」是文言形式，不會活用。"
+    },
+    "keys": ["かと思いきや", "と思いきや"],
+    "examples": [
+      {
+        "ja": "今年の冬は暖冬だと思いきや、二月に入って記録的な大雪に見舞われた。",
+        "furigana": "{今年|ことし}の{冬|ふゆ}は{暖冬|だんとう}だと{思|おも}いきや、{二月|にがつ}に{入|はい}って{記録的|きろくてき}な{大雪|おおゆき}に{見舞|みま}われた。",
+        "en": "Just when we thought this would be a mild winter, February arrived with record snowfall.",
+        "zhHant": "原以為今年是暖冬，沒想到進入二月後竟遭逢破紀錄的大雪。"
+      },
+      {
+        "ja": "平日の朝だから空いていると思いきや、会場は開場前から長蛇の列だった。",
+        "furigana": "{平日|へいじつ}の{朝|あさ}だから{空|す}いていると{思|おも}いきや、{会場|かいじょう}は{開場|かいじょう}{前|まえ}から{長蛇|ちょうだ}の{列|れつ}だった。",
+        "en": "I assumed it would be quiet on a weekday morning, but there was a long queue at the venue even before the doors opened.",
+        "zhHant": "原以為平日早上人會很少，沒想到會場還沒開門就大排長龍。"
+      },
+      {
+        "ja": "試合は一方的な展開になるかと思いきや、終盤にまさかの逆転劇が待っていた。",
+        "furigana": "{試合|しあい}は{一方的|いっぽうてき}な{展開|てんかい}になるかと{思|おも}いきや、{終盤|しゅうばん}にまさかの{逆転劇|ぎゃくてんげき}が{待|ま}っていた。",
+        "en": "The match looked set to be one-sided, but an incredible comeback was waiting at the end.",
+        "zhHant": "原以為比賽會一面倒，沒想到終盤竟上演了驚人的逆轉。"
+      },
+      {
+        "ja": "てっきり怒られると思いきや、部長は笑って許してくれた。",
+        "furigana": "てっきり{怒|おこ}られると{思|おも}いきや、{部長|ぶちょう}は{笑|わら}って{許|ゆる}してくれた。",
+        "en": "I was sure I'd get told off, but the manager just laughed and let it go.",
+        "zhHant": "原以為一定會挨罵，沒想到部長笑著原諒了我。"
+      }
+    ],
+    "similar": ["n2-g-007", "n1-g-043", "n2-g-040"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "簡単に終わる仕事だと（　）、思ったより時間がかかってしまった。",
+        "furigana": "{簡単|かんたん}に{終|お}わる{仕事|しごと}だと（　）、{思|おも}ったより{時間|じかん}がかかってしまった。",
+        "options": ["{思|おも}いきや", "{思|おも}うなり", "{思|おも}うべく", "{思|おも}いがてら"],
+        "answer": 0,
+        "en": "I thought it would be a quick job, but it took longer than expected.",
+        "zhHant": "原以為是很快就能做完的工作，沒想到比預期花了更多時間。"
+      },
+      {
+        "kind": "form",
+        "ja": "新しい店は客が来なくて困っているかと思いきや、（　）。",
+        "furigana": "{新|あたら}しい{店|みせ}は{客|きゃく}が{来|こ}なくて{困|こま}っているかと{思|おも}いきや、（　）。",
+        "options": ["やはり{客|きゃく}は{一人|ひとり}もいなかった", "{案|あん}の{定|じょう}、すぐに{閉店|へいてん}した", "{予想|よそう}どおりがらがらだった", "{連日|れんじつ}{長|なが}い{行列|ぎょうれつ}ができていた"],
+        "answer": 3,
+        "en": "I thought the new shop would be struggling for customers, but there were long queues every day.",
+        "zhHant": "原以為那家新店會因為沒客人而苦惱，沒想到天天大排長龍。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{雨|あめ}で{試合|しあい}は{中止|ちゅうし}",
+        "pieces": ["かと", "{思|おも}いきや", "{予定|よてい}どおり", "{行|おこな}われた"],
+        "suffix": "。",
+        "en": "I thought the match would be called off because of the rain, but it went ahead as planned.",
+        "zhHant": "原以為比賽會因雨取消，沒想到照常舉行了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-043",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜ものを",
+    "formation": "普通形（な形容詞＋な）+ ものを（〜ばいい／〜ばよかったものを が多い）",
+    "meaning": {
+      "en": "if only … (but); when …, yet …",
+      "zhHant": "本來…就好了，卻…；明明…，卻…"
+    },
+    "explanation": {
+      "en": "AものをB expresses regret, reproach or pity: A would have been possible or better, yet things turned out otherwise: 一言相談してくれれば力になれたものを ('If only you'd talked to me, I could have helped'). It typically follows a ば-clause and often ends the sentence, leaving the complaint unsaid: 早く言えばいいものを。 It can also mean 'although (I did A for you), (you …)': せっかく忠告してやったものを.",
+      "zhHant": "「AものをB」表示遺憾、責備或惋惜：本來可以做到A（或A比較好），事情卻不是那樣：「一言相談してくれれば力になれたものを」（要是你跟我商量一聲，我本來可以幫上忙的）。通常接在「ば」子句之後，也常放在句尾，把抱怨留在言外：「早く言えばいいものを。」也可以表示『明明（我為你做了A），（你卻…）』：「せっかく忠告してやったものを」。"
+    },
+    "notes": {
+      "en": "Literary and somewhat old-fashioned; in everyday speech のに does the same job. It carries strong emotion, mostly about things that can no longer be changed. Don't confuse it with N2 ものの ('although'), which calmly admits a fact with no feeling, or with an ordinary もの + を (好きなものを選ぶ). Typical frames are 〜ばいいものを, 〜ばよかったものを and 〜ば済んだものを.",
+      "zhHant": "偏文言，有點老派；日常口語中用「のに」表達同樣的意思。它帶有強烈的情感，多半是針對已經無法挽回的事。不要和N2的「ものの」（雖然）混淆，後者平靜地承認事實，不帶情緒；也不要和一般的「もの＋を」（「好きなものを選ぶ」）搞混。常見的句型有「〜ばいいものを」「〜ばよかったものを」「〜ば済んだものを」。"
+    },
+    "keys": ["ものを(?=[、。])"],
+    "examples": [
+      {
+        "ja": "一言相談してくれれば力になれたものを、彼は誰にも打ち明けずに会社を辞めてしまった。",
+        "furigana": "{一言|ひとこと}{相談|そうだん}してくれれば{力|ちから}になれたものを、{彼|かれ}は{誰|だれ}にも{打|う}ち{明|あ}けずに{会社|かいしゃ}を{辞|や}めてしまった。",
+        "en": "If only he'd talked it over with me, I could have helped — but he quit the company without confiding in anyone.",
+        "zhHant": "他要是跟我商量一聲，我本來可以幫忙的，他卻沒向任何人透露就辭職了。"
+      },
+      {
+        "ja": "素直に謝ればすぐに済んだものを、言い訳を重ねたせいで事態はかえってこじれた。",
+        "furigana": "{素直|すなお}に{謝|あやま}ればすぐに{済|す}んだものを、{言|い}い{訳|わけ}を{重|かさ}ねたせいで{事態|じたい}はかえってこじれた。",
+        "en": "A simple apology would have settled it at once, but piling up excuses only made things worse.",
+        "zhHant": "老實道歉的話馬上就沒事了，卻因為一再找藉口，事情反而更加複雜。"
+      },
+      {
+        "ja": "だから早めに予約しておけばよかったものを。",
+        "furigana": "だから{早|はや}めに{予約|よやく}しておけばよかったものを。",
+        "en": "That's exactly why you should have booked early.",
+        "zhHant": "所以說早點預約不就好了。"
+      },
+      {
+        "ja": "せっかく忠告してやったものを、彼は聞く耳を持たなかった。",
+        "furigana": "せっかく{忠告|ちゅうこく}してやったものを、{彼|かれ}は{聞|き}く{耳|みみ}を{持|も}たなかった。",
+        "en": "I went out of my way to warn him, yet he simply wouldn't listen.",
+        "zhHant": "我特地好心提醒他，他卻充耳不聞。"
+      }
+    ],
+    "similar": ["n2-g-040", "n3-g-081", "n3-g-116"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "もう少し早く家を（　）ものを、渋滞に巻き込まれて飛行機に乗り遅れてしまった。",
+        "furigana": "もう{少|すこ}し{早|はや}く{家|いえ}を（　）ものを、{渋滞|じゅうたい}に{巻|ま}き{込|こ}まれて{飛行機|ひこうき}に{乗|の}り{遅|おく}れてしまった。",
+        "options": ["{出|で}たからには", "{出|で}るまいと", "{出|で}ればよかった", "{出|で}ようとも"],
+        "answer": 2,
+        "en": "If only I'd left home a little earlier — I got caught in traffic and missed my flight.",
+        "zhHant": "早一點出門就好了，結果遇上塞車，沒趕上飛機。"
+      },
+      {
+        "kind": "form",
+        "ja": "黙っていれば誰にも気づかれなかった（　）、彼は自分から失敗を打ち明けてしまった。",
+        "furigana": "{黙|だま}っていれば{誰|だれ}にも{気|き}づかれなかった（　）、{彼|かれ}は{自分|じぶん}から{失敗|しっぱい}を{打|う}ち{明|あ}けてしまった。",
+        "options": ["ものなら", "ものを", "ものとして", "ものか"],
+        "answer": 1,
+        "en": "No one would have noticed if he'd kept quiet, yet he confessed his mistake of his own accord.",
+        "zhHant": "他要是不說，根本不會有人發現，他卻主動把失誤說了出來。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{最初|さいしょ}から{正直|しょうじき}に",
+        "pieces": ["{話|はな}して", "くれれば", "よかった", "ものを"],
+        "suffix": "。",
+        "en": "If only you'd been honest with me from the start.",
+        "zhHant": "你要是一開始就老實告訴我就好了。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-044",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜であれ／〜であろうと",
+    "formation": "N／疑問詞 + であれ／であろうと（であろうが）",
+    "meaning": {
+      "en": "whether it is …; even if it is …; whatever …",
+      "zhHant": "不管是…；即使是…也"
+    },
+    "explanation": {
+      "en": "Aであれ／AであろうとB means 'even if it is A, B still holds': たとえ冗談であれ、言っていいことと悪いことがある ('Even as a joke, some things shouldn't be said'). With question words it means 'no matter what / who': 理由が何であれ、暴力は許されない; 相手が誰であろうと.",
+      "zhHant": "「Aであれ」「AであろうとB」表示『即使是A，B也成立』：「たとえ冗談であれ、言っていいことと悪いことがある」（即使是開玩笑，也有該說和不該說的話）。和疑問詞連用時表示『不管是什麼／誰』：「理由が何であれ、暴力は許されない」、「相手が誰であろうと」。"
+    },
+    "notes": {
+      "en": "Formal and written (speeches, editorials, official statements); in speech でも or にしても is usual. It is the である version of (よ)うと, so it is closely related to the next point, and 〜であれ〜であれ (a later lesson) lists two alternatives ('whether A or B'). といえども concedes one specific high-status case (大企業といえども), whereas であれ shines with question words — 何であれ, 誰であれ, どこであれ — and with たとえ. Don't confuse であれ with であれば ('if it is').",
+      "zhHant": "正式、偏書面（致詞、社論、官方聲明）；口語多用「でも」或「にしても」。它是「である」的「（よ）うと」形，所以和下一個句型關係密切；之後會學的「〜であれ〜であれ」則是列舉兩個選項（『不管是A還是B』）。「といえども」是讓步於某個特定的高身分情況（「大企業といえども」），「であれ」則特別常和疑問詞（「何であれ」「誰であれ」「どこであれ」）及「たとえ」連用。不要把「であれ」和「であれば」（如果是）搞混。"
+    },
+    "keys": ["であれ(?!ば)", "であろうと", "であろうが"],
+    "examples": [
+      {
+        "ja": "理由が何であれ、人を傷つけるような発言は許されない。",
+        "furigana": "{理由|りゆう}が{何|なん}であれ、{人|ひと}を{傷|きず}つけるような{発言|はつげん}は{許|ゆる}されない。",
+        "en": "Whatever the reason, remarks that hurt others cannot be tolerated.",
+        "zhHant": "不管理由是什麼，傷害他人的言論都不可原諒。"
+      },
+      {
+        "ja": "たとえ小さな約束であれ、一度交わした以上は守るべきだ。",
+        "furigana": "たとえ{小|ちい}さな{約束|やくそく}であれ、{一度|いちど}{交|か}わした{以上|いじょう}は{守|まも}るべきだ。",
+        "en": "Even if it's only a small promise, once you've made it, you should keep it.",
+        "zhHant": "即使只是小小的約定，既然答應了就應該遵守。"
+      },
+      {
+        "ja": "相手が上司であろうと、間違っていることには間違っていると言うべきだ。",
+        "furigana": "{相手|あいて}が{上司|じょうし}であろうと、{間違|まちが}っていることには{間違|まちが}っていると{言|い}うべきだ。",
+        "en": "Even if it's your boss, you should say so when something is wrong.",
+        "zhHant": "即使對方是上司，錯的事情也應該直說是錯的。"
+      },
+      {
+        "ja": "どんな形であれ、この仕事に関われるのは光栄なことです。",
+        "furigana": "どんな{形|かたち}であれ、この{仕事|しごと}に{関|かか}われるのは{光栄|こうえい}なことです。",
+        "en": "In whatever form, it's an honour to be involved in this work.",
+        "zhHant": "不管以什麼形式，能參與這項工作都是我的榮幸。"
+      }
+    ],
+    "similar": ["n1-g-045", "n1-g-076", "n1-g-041", "n2-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "相手が誰（　）、規則は規則だ。",
+        "furigana": "{相手|あいて}が{誰|だれ}（　）、{規則|きそく}は{規則|きそく}だ。",
+        "options": ["であって", "であると", "であるか", "であれ"],
+        "answer": 3,
+        "en": "Whoever it is, rules are rules.",
+        "zhHant": "不管對方是誰，規定就是規定。"
+      },
+      {
+        "kind": "form",
+        "ja": "たとえ首相（　）、国民の声を無視することは許されない。",
+        "furigana": "たとえ{首相|しゅしょう}（　）、{国民|こくみん}の{声|こえ}を{無視|むし}することは{許|ゆる}されない。",
+        "options": ["であるから", "であろうと", "であるべく", "であるまい"],
+        "answer": 1,
+        "en": "Not even the prime minister is allowed to ignore the voice of the people.",
+        "zhHant": "即使是首相，也不容許無視國民的聲音。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{結果|けっか}が",
+        "pieces": ["どう", "であれ", "{全力|ぜんりょく}を", "{尽|つ}くした"],
+        "suffix": "ことに{悔|く}いはない。",
+        "en": "Whatever the result, I have no regrets, because I gave it everything.",
+        "zhHant": "不管結果如何，我已全力以赴，沒有遺憾。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-045",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜（よ）うが／〜（よ）うと",
+    "formation": "V意向形 + が／と；い形容詞：〜かろうが・〜かろうと；な形容詞・N：〜だろうが・〜であろうと（疑問詞・どんなに と共に）",
+    "meaning": {
+      "en": "no matter (how / what) …; even if …",
+      "zhHant": "不管…；無論…都…"
+    },
+    "explanation": {
+      "en": "AようがB / AようとB: even if A, B is not affected — A doesn't matter at all: 誰に何を言われようと、自分の道を行く ('Whatever anyone says, I'll go my own way'). It is often used with question words or どんなに, and B expresses determination, indifference (構わない, 関係ない, 自由だ) or a fact that won't change.",
+      "zhHant": "「AようがB」「AようとB」表示即使A，B也不受影響——A一點都不重要：「誰に何を言われようと、自分の道を行く」（不管別人說什麼，我都要走自己的路）。常和疑問詞或「どんなに」連用，B表示決心、不在乎（「構わない」「関係ない」「自由だ」）或不會改變的事實。"
+    },
+    "notes": {
+      "en": "Formal in writing and emphatic in speech. It is stronger than ても: it shows the speaker brushing A aside. The volitional form here does not mean 'let's' or 'I'll', which often confuses learners. い-adjectives use the old かろう form (高かろうが), and nouns and な-adjectives use だろう／であろう (the previous point, であろうと, is this pattern applied to である). For 'whether … or not', the next point pairs it with まい.",
+      "zhHant": "書面中語氣正式，口語中則帶強調。比「ても」語氣更強，表示說話者完全不把A當一回事。這裡的意向形不是『…吧』或『我要…』的意思，學習者常會誤解。「い」形容詞用古老的「かろう」形（「高かろうが」），名詞和「な」形容詞用「だろう」「であろう」（上一個句型「であろうと」就是這個句型套在「である」上）。表示『不管…還是不…』時，下一個句型會把它和「まい」配對。"
+    },
+    "keys": ["かろうが", "かろうと", "ようが", "ようと", "ろうが", "ろうと"],
+    "examples": [
+      {
+        "ja": "周りに何と言われようと、自分が正しいと信じた道を進むつもりだ。",
+        "furigana": "{周|まわ}りに{何|なん}と{言|い}われようと、{自分|じぶん}が{正|ただ}しいと{信|しん}じた{道|みち}を{進|すす}むつもりだ。",
+        "en": "Whatever people around me say, I intend to follow the path I believe is right.",
+        "zhHant": "不管周遭的人怎麼說，我都打算走自己認為正確的路。"
+      },
+      {
+        "ja": "どんなに反対されようが、この計画は最後までやり遂げてみせる。",
+        "furigana": "どんなに{反対|はんたい}されようが、この{計画|けいかく}は{最後|さいご}までやり{遂|と}げてみせる。",
+        "en": "However much opposition I face, I'll see this plan through to the end.",
+        "zhHant": "無論遭到多大的反對，我一定要把這個計畫完成給大家看。"
+      },
+      {
+        "ja": "給料が安かろうが、やりがいのある仕事を選びたい。",
+        "furigana": "{給料|きゅうりょう}が{安|やす}かろうが、やりがいのある{仕事|しごと}を{選|えら}びたい。",
+        "en": "Even if the pay is low, I want to choose work that's worth doing.",
+        "zhHant": "就算薪水低，我也想選擇有成就感的工作。"
+      },
+      {
+        "ja": "休みの日に何をしようと、私の勝手でしょう。",
+        "furigana": "{休|やす}みの{日|ひ}に{何|なに}をしようと、{私|わたし}の{勝手|かって}でしょう。",
+        "en": "What I do on my day off is my own business, isn't it?",
+        "zhHant": "假日要做什麼是我的自由吧。"
+      }
+    ],
+    "similar": ["n1-g-046", "n1-g-044", "n3-g-017", "n2-g-043"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "どんなに（　）が、一度決めたことは最後までやる。",
+        "furigana": "どんなに（　）が、{一度|いちど}{決|き}めたことは{最後|さいご}までやる。",
+        "options": ["{苦|くる}しい", "{苦|くる}しく", "{苦|くる}しかろう", "{苦|くる}しければ"],
+        "answer": 2,
+        "en": "No matter how hard it gets, I'll see through what I've decided to do.",
+        "zhHant": "不管多麼辛苦，決定了的事我就會做到最後。"
+      },
+      {
+        "kind": "form",
+        "ja": "他人に何を（　）、気にすることはない。",
+        "furigana": "{他人|たにん}に{何|なに}を（　）、{気|き}にすることはない。",
+        "options": ["{言|い}われるので", "{言|い}われれば", "{言|い}われるなら", "{言|い}われようと"],
+        "answer": 3,
+        "en": "Whatever other people say to you, there's no need to worry about it.",
+        "zhHant": "不管別人說你什麼，都不必放在心上。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{誰|だれ}が",
+        "pieces": ["{何|なん}と", "{言|い}おう", "と", "{私|わたし}の"],
+        "suffix": "{決心|けっしん}は{変|か}わらない。",
+        "en": "Whatever anyone says, my mind is made up.",
+        "zhHant": "不管誰說什麼，我的決心都不會改變。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-046",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜（よ）うが〜まいが／〜（よ）うと〜まいと",
+    "formation": "V意向形 + が + V辞書形（Ⅱグループは語幹も可）+ まいが；V意向形 + と + 〜まいと（する→するまい・すまい、来る→来るまい・こまい）",
+    "meaning": {
+      "en": "whether … or not",
+      "zhHant": "不管…還是不…；…也好，不…也好"
+    },
+    "explanation": {
+      "en": "Put the volitional form and the まい form of the same verb side by side: AようがAまいが / AようとAまいと means 'whether A happens or not, B': 君が来ようが来るまいが、会議は予定どおり始める ('Whether you come or not, the meeting starts as planned'). B is unaffected either way and often states the speaker's decision or a fact that can't be changed.",
+      "zhHant": "把同一個動詞的意向形和「まい」形並列：「AようがAまいが」「AようとAまいと」表示『不管A還是不A，B都…』：「君が来ようが来るまいが、会議は予定どおり始める」（不管你來不來，會議都照預定開始）。無論哪種情況B都不受影響，常是說話者的決定或無法改變的事實。"
+    },
+    "notes": {
+      "en": "Formal and emphatic; in ordinary speech 〜ても〜なくても is more usual, and N2 にかかわらず does the same job after nouns (天候にかかわらず). The まい form is tricky: Group 1 verbs use the dictionary form (行くまい), Group 2 the stem or the dictionary form (食べまい／食べるまい), and する／来る become するまい／すまい and 来るまい／こまい. Keep the pair consistent — が with が, と with と.",
+      "zhHant": "語氣正式而帶強調；一般口語多用「〜ても〜なくても」，N2的「にかかわらず」則接在名詞後表達同樣意思（「天候にかかわらず」）。「まい」形比較難：第一類動詞接辭書形（「行くまい」），第二類接語幹或辭書形（「食べまい」「食べるまい」），「する」「来る」則是「するまい／すまい」「来るまい／こまい」。前後要一致——「が」配「が」，「と」配「と」。"
+    },
+    "keys": ["[ぁ-ゖ]う(が|と)[^、。]{1,8}?まい(が|と)"],
+    "examples": [
+      {
+        "ja": "君が賛成しようがしまいが、この計画はもう動き出している。",
+        "furigana": "{君|きみ}が{賛成|さんせい}しようがしまいが、この{計画|けいかく}はもう{動|うご}き{出|だ}している。",
+        "en": "Whether you agree or not, this plan is already under way.",
+        "zhHant": "不管你贊不贊成，這個計畫都已經開始進行了。"
+      },
+      {
+        "ja": "雨が降ろうと降るまいと、大会は予定どおり開催される。",
+        "furigana": "{雨|あめ}が{降|ふ}ろうと{降|ふ}るまいと、{大会|たいかい}は{予定|よてい}どおり{開催|かいさい}される。",
+        "en": "Rain or no rain, the competition will be held as scheduled.",
+        "zhHant": "不管下不下雨，比賽都會照預定舉行。"
+      },
+      {
+        "ja": "信じようが信じまいが、これは本当にあった話なんだ。",
+        "furigana": "{信|しん}じようが{信|しん}じまいが、これは{本当|ほんとう}にあった{話|はなし}なんだ。",
+        "en": "Believe it or not, this really happened.",
+        "zhHant": "信不信由你，這是真實發生過的事。"
+      },
+      {
+        "ja": "本人が自覚していようがいまいが、その言動は周囲を傷つけている。",
+        "furigana": "{本人|ほんにん}が{自覚|じかく}していようがいまいが、その{言動|げんどう}は{周囲|しゅうい}を{傷|きず}つけている。",
+        "en": "Whether he realizes it or not, his words and behaviour are hurting the people around him.",
+        "zhHant": "不管他本人有沒有自覺，他的言行都在傷害周遭的人。"
+      }
+    ],
+    "similar": ["n1-g-045", "n2-g-079", "n2-g-085"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "あなたが来ようが（　）が、私は一人でも行きます。",
+        "furigana": "あなたが{来|こ}ようが（　）が、{私|わたし}は{一人|ひとり}でも{行|い}きます。",
+        "options": ["{来|く}るまい", "{来|こ}なく", "{来|こ}よう", "{来|き}まいと"],
+        "answer": 0,
+        "en": "Whether you come or not, I'm going, even if it's on my own.",
+        "zhHant": "不管你來不來，我一個人也要去。"
+      },
+      {
+        "kind": "form",
+        "ja": "売れようが売れまいが、（　）。",
+        "furigana": "{売|う}れようが{売|う}れまいが、（　）。",
+        "options": ["{売|う}れるかどうか{心配|しんぱい}でならない", "{売|う}れるに{越|こ}したことはない", "{私|わたし}はこの{作品|さくひん}を{書|か}き{続|つづ}ける", "{売|う}れた{理由|りゆう}を{知|し}りたい"],
+        "answer": 2,
+        "en": "Whether it sells or not, I'll keep writing this work.",
+        "zhHant": "不管賣不賣得出去，我都會繼續寫這部作品。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{上司|じょうし}に",
+        "pieces": ["{褒|ほ}められようが", "{褒|ほ}められ", "まいが", "{自分|じぶん}の"],
+        "suffix": "{仕事|しごと}をきちんとこなすだけだ。",
+        "en": "Whether my boss praises me or not, I'll just do my job properly.",
+        "zhHant": "不管上司稱不稱讚，我只管把自己的工作做好。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-047",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜にしたって",
+    "formation": "N／普通形 + にしたって（疑問詞 + にしたって）",
+    "meaning": {
+      "en": "even (if / for) …; even so (casual)",
+      "zhHant": "就算…也；即使是…也（口語）"
+    },
+    "explanation": {
+      "en": "The casual spoken form of にしても. After a noun it means 'X too, X is no different' (私にしたって, 'I'm no different'); after a verb or adjective it means 'even granting that': 忙しいにしたって、電話くらいできるでしょう ('Even if you're busy, you could at least phone'). With question words: どっちにしたって, いずれにしたって ('either way').",
+      "zhHant": "「にしても」的隨意口語形式。接名詞時表示『X也一樣』（「私にしたって」，『我也一樣』）；接動詞或形容詞時表示『就算…』：「忙しいにしたって、電話くらいできるでしょう」（就算忙，打個電話總可以吧）。和疑問詞連用：「どっちにしたって」「いずれにしたって」（反正不管怎樣）。"
+    },
+    "notes": {
+      "en": "Spoken and casual, often with a complaining or defensive tone. The ladder of formality runs にしたって (casual) → にしても (neutral) → にしろ／にせよ (formal) → といえども (very formal, written). Don't confuse it with N3 たって／だって after verbs (行ったって, 'even if I go'): here it is に + したって, following a noun or a whole clause. It is also different from N2 にしたら, 'from the point of view of'.",
+      "zhHant": "口語、隨意，常帶抱怨或辯解的語氣。正式程度由低到高依序是：「にしたって」（隨意）→「にしても」（中性）→「にしろ」「にせよ」（正式）→「といえども」（非常正式、書面）。不要和N3接在動詞後的「たって」「だって」（「行ったって」，『就算去了』）混淆：這裡是「に＋したって」，接在名詞或整個子句後面。也要和N2的「にしたら」（從…的立場來看）區分。"
+    },
+    "keys": ["にしたって"],
+    "examples": [
+      {
+        "ja": "部長にしたって、好きでこんな厳しいことを言っているわけじゃないと思うよ。",
+        "furigana": "{部長|ぶちょう}にしたって、{好|す}きでこんな{厳|きび}しいことを{言|い}っているわけじゃないと{思|おも}うよ。",
+        "en": "I don't think the manager enjoys saying such harsh things either, you know.",
+        "zhHant": "我想部長也不是喜歡才說這麼嚴厲的話的。"
+      },
+      {
+        "ja": "いくら忙しいにしたって、電話一本くらいかけられるでしょう。",
+        "furigana": "いくら{忙|いそが}しいにしたって、{電話|でんわ}{一本|いっぽん}くらいかけられるでしょう。",
+        "en": "However busy you are, you could at least make one phone call.",
+        "zhHant": "再怎麼忙，打通電話總可以吧。"
+      },
+      {
+        "ja": "どっちにしたって明日までに決めなきゃいけないんだから、早く話し合おうよ。",
+        "furigana": "どっちにしたって{明日|あした}までに{決|き}めなきゃいけないんだから、{早|はや}く{話|はな}し{合|あ}おうよ。",
+        "en": "Either way, we have to decide by tomorrow, so let's talk it over soon.",
+        "zhHant": "反正不管怎樣明天前都得決定，我們快點討論吧。"
+      },
+      {
+        "ja": "値上げするにしたって、もう少し前もって知らせてほしかった。",
+        "furigana": "{値上|ねあ}げするにしたって、もう{少|すこ}し{前|まえ}もって{知|し}らせてほしかった。",
+        "en": "Even if they had to raise prices, I wish they'd told us a bit further in advance.",
+        "zhHant": "就算要漲價，也希望能早一點通知。"
+      }
+    ],
+    "similar": ["n2-g-043", "n3-g-021", "n1-g-041", "n2-g-059"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "遅れるに（　）、連絡ぐらいしてくれればいいのに。",
+        "furigana": "{遅|おく}れるに（　）、{連絡|れんらく}ぐらいしてくれればいいのに。",
+        "options": ["しては", "したって", "とって", "よって"],
+        "answer": 1,
+        "en": "Even if you're going to be late, you could at least let me know.",
+        "zhHant": "就算會遲到，至少也聯絡一下嘛。"
+      },
+      {
+        "kind": "form",
+        "ja": "私（　）、この結果には納得していないんだよ。",
+        "furigana": "{私|わたし}（　）、この{結果|けっか}には{納得|なっとく}していないんだよ。",
+        "options": ["にしたって", "をおいて", "にとどまらず", "たりとも"],
+        "answer": 0,
+        "en": "I'm not happy with this result either, you know.",
+        "zhHant": "我也一樣，並不接受這個結果啊。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "いくら{家賃|やちん}が{安|やす}い",
+        "pieces": ["に", "したって", "こんなに", "{古|ふる}い"],
+        "suffix": "{部屋|へや}には{住|す}みたくない。",
+        "en": "However cheap the rent, I don't want to live in a flat this old.",
+        "zhHant": "房租再便宜，我也不想住這麼舊的房間。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-048",
+    "level": "N1",
+    "lesson": 6,
+    "pattern": "〜ならまだしも",
+    "formation": "N／普通形 + ならまだしも（N + はまだしも）",
+    "meaning": {
+      "en": "… would be one thing, but …; … might be acceptable, but …",
+      "zhHant": "如果是…還說得過去，但…；…也就罷了，竟然…"
+    },
+    "explanation": {
+      "en": "AならまだしもB: 'A would still be (barely) acceptable, but B — the actual situation — is not': 一度ならまだしも、三度も同じミスをするとは ('Once would be one thing, but making the same mistake three times…'). B expresses criticism, complaint or disbelief.",
+      "zhHant": "「AならまだしもB」表示『如果是A還勉強可以接受，但實際情況B就不行了』：「一度ならまだしも、三度も同じミスをするとは」（一次也就罷了，竟然同樣的錯犯了三次）。B表示批評、抱怨或難以置信。"
+    },
+    "notes": {
+      "en": "Used in speech and writing. It is very close to ならいざしらず (more literary) and ならともかく (the most neutral). まだしも means 'would still be better', so it implies that A isn't good either — just less bad than B. A is typically a smaller or more forgivable case (一度, 少し, 子ども) and B a bigger or less forgivable one (何度も, 全部, 大人). B is never praise.",
+      "zhHant": "口語和書面都用。和「ならいざしらず」（較文言）、「ならともかく」（最中性）非常接近。「まだしも」意思是『還算好一點』，所以暗示A本身也不好，只是比B好一些。A通常是程度較輕、較可原諒的情況（「一度」「少し」「子ども」），B是較嚴重、較不可原諒的情況（「何度も」「全部」「大人」）。B絕不會是稱讚。"
+    },
+    "keys": ["(なら|は)まだしも"],
+    "examples": [
+      {
+        "ja": "一度ならまだしも、三度も同じミスを繰り返すとは、注意が足りないと言わざるを得ない。",
+        "furigana": "{一度|いちど}ならまだしも、{三度|さんど}も{同|おな}じミスを{繰|く}り{返|かえ}すとは、{注意|ちゅうい}が{足|た}りないと{言|い}わざるを{得|え}ない。",
+        "en": "Once would be one thing, but repeating the same mistake three times — I have to say you're not paying enough attention.",
+        "zhHant": "一次也就罷了，同樣的錯竟犯了三次，只能說是不夠用心。"
+      },
+      {
+        "ja": "学生ならまだしも、社会人がこんな言葉遣いをするのはいかがなものか。",
+        "furigana": "{学生|がくせい}ならまだしも、{社会人|しゃかいじん}がこんな{言葉|ことば}{遣|づか}いをするのはいかがなものか。",
+        "en": "It might pass for a student, but is it really appropriate for a working adult to talk like that?",
+        "zhHant": "學生也就算了，社會人士用這種措辭恐怕不太妥當吧。"
+      },
+      {
+        "ja": "少し遅れるならまだしも、連絡もなしに二時間も待たせるなんてひどいよ。",
+        "furigana": "{少|すこ}し{遅|おく}れるならまだしも、{連絡|れんらく}もなしに{二時間|にじかん}も{待|ま}たせるなんてひどいよ。",
+        "en": "Being a little late would be one thing, but making me wait two hours without a word is awful.",
+        "zhHant": "稍微遲到也就算了，連聯絡都沒有就讓人等了兩個小時，太過分了。"
+      },
+      {
+        "ja": "見るだけならまだしも、展示品に勝手に触るのはやめていただきたい。",
+        "furigana": "{見|み}るだけならまだしも、{展示品|てんじひん}に{勝手|かって}に{触|さわ}るのはやめていただきたい。",
+        "en": "Just looking would be one thing, but I must ask you not to touch the exhibits without permission.",
+        "zhHant": "光是看看也就罷了，請不要擅自觸摸展示品。"
+      }
+    ],
+    "similar": ["n1-g-039", "n2-g-066", "n2-g-068"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "冗談（　）、本気でそんなことを言っているのなら許せない。",
+        "furigana": "{冗談|じょうだん}（　）、{本気|ほんき}でそんなことを{言|い}っているのなら{許|ゆる}せない。",
+        "options": ["ならではの", "ばかりか", "ならまだしも", "ともなると"],
+        "answer": 2,
+        "en": "If it were a joke, fine, but if you seriously mean that, I can't forgive it.",
+        "zhHant": "開玩笑也就罷了，如果你是認真這麼說的，我可不能原諒。"
+      },
+      {
+        "kind": "form",
+        "ja": "少しなら（　）、全部一人で食べてしまうなんて。",
+        "furigana": "{少|すこ}しなら（　）、{全部|ぜんぶ}{一人|ひとり}で{食|た}べてしまうなんて。",
+        "options": ["まだしも", "まだまだ", "なおさら", "ましてや"],
+        "answer": 0,
+        "en": "A little would be one thing, but to eat the whole lot by yourself…",
+        "zhHant": "吃一點也就算了，竟然一個人全部吃光。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{子|こ}ども",
+        "pieces": ["なら", "まだしも", "いい{大人|おとな}", "が"],
+        "suffix": "{列|れつ}に{割|わ}り{込|こ}むなんて。",
+        "en": "A child might be excused, but for a grown adult to push into the queue…",
+        "zhHant": "小孩子也就算了，都這麼大的人了竟然還插隊。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "id": "n1-g-080",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜に値する",
+    "formation": "N（する動詞の名詞）+ に値する；V辞書形 + に値する；否定：〜に値しない",
+    "meaning": {
+      "en": "worth …; deserving of …",
+      "zhHant": "值得…；配得上…"
+    },
+    "explanation": {
+      "en": "Aに値する says that something has enough value to deserve A: 一読に値する本 ('a book worth reading'), 尊敬に値する人物 ('a person who deserves respect'). A is usually a noun of evaluation or attention (称賛, 注目, 検討, 一見, 尊敬, 信頼) or a dictionary-form verb (読むに値する). The negative に値しない means 'not worth; does not deserve'.",
+      "zhHant": "「Aに値する」表示某事物有足夠的價值，配得上A：「一読に値する本」（值得一讀的書）、「尊敬に値する人物」（值得尊敬的人）。A通常是表示評價或關注的名詞（「称賛」「注目」「検討」「一見」「尊敬」「信頼」），或動詞辭書形（「読むに値する」）。否定形「に値しない」是『不值得、配不上』。"
+    },
+    "notes": {
+      "en": "Formal and written (reviews, editorials, speeches); in conversation 〜する価値がある or 〜甲斐がある is more natural. Chinese speakers should note that 值得 is far wider: everyday 『這個值得買』 or 『值得一去』 sounds stiff with に値する, so say 買う価値がある, 行ってみる価値がある. Compare its neighbours: に足る (next point) says something is sufficient to meet a standard (信頼するに足る証拠), and に堪える says something is good enough to stand up to scrutiny (鑑賞に堪える); に値する is the general 'deserves'.",
+      "zhHant": "正式、偏書面（評論、社論、演講）；日常對話用「〜する価値がある」或「〜甲斐がある」比較自然。中文的『值得』用途廣得多，像『這個值得買』『值得一去』這種日常說法，用「に値する」會顯得生硬，要說「買う価値がある」「行ってみる価値がある」。和相近句型比較：下一個句型「に足る」是說足以達到某個標準（「信頼するに足る証拠」），「に堪える」是說品質經得起檢視（「鑑賞に堪える」）；「に値する」則是最一般的『值得、配得上』。"
+    },
+    "keys": ["に値(する|しない)"],
+    "examples": [
+      {
+        "ja": "十年もかけて地域の歴史をまとめた彼の努力は、称賛に値する。",
+        "furigana": "{十年|じゅうねん}もかけて{地域|ちいき}の{歴史|れきし}をまとめた{彼|かれ}の{努力|どりょく}は、{称賛|しょうさん}に{値|あたい}する。",
+        "en": "His effort in spending ten whole years compiling the history of the region deserves praise.",
+        "zhHant": "他花了整整十年整理地方歷史，這份努力值得稱讚。"
+      },
+      {
+        "ja": "この報告書には、検討に値する提案がいくつも含まれている。",
+        "furigana": "この{報告書|ほうこくしょ}には、{検討|けんとう}に{値|あたい}する{提案|ていあん}がいくつも{含|ふく}まれている。",
+        "en": "This report contains several proposals that deserve consideration.",
+        "zhHant": "這份報告中包含了好幾項值得研議的提案。"
+      },
+      {
+        "ja": "彼のような人物が、本当にリーダーとして信頼に値するのだろうか。",
+        "furigana": "{彼|かれ}のような{人物|じんぶつ}が、{本当|ほんとう}にリーダーとして{信頼|しんらい}に{値|あたい}するのだろうか。",
+        "en": "Does someone like him really deserve to be trusted as a leader?",
+        "zhHant": "像他那樣的人，真的值得信賴、能擔任領導者嗎？"
+      },
+      {
+        "ja": "根拠のない噂話など、わざわざ取り上げるに値しない。",
+        "furigana": "{根拠|こんきょ}のない{噂話|うわさばなし}など、わざわざ{取|と}り{上|あ}げるに{値|あたい}しない。",
+        "en": "Groundless gossip isn't worth bothering to take up at all.",
+        "zhHant": "毫無根據的流言蜚語，根本不值得特地拿出來討論。"
+      }
+    ],
+    "similar": ["n1-g-081", "n1-g-082"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼女の勇気ある行動は、称賛に（　）。",
+        "furigana": "{彼女|かのじょ}の{勇気|ゆうき}ある{行動|こうどう}は、{称賛|しょうさん}に（　）。",
+        "options": ["{値|あたい}する", "{越|こ}したことはない", "{限|かぎ}る", "{応|おう}じる"],
+        "answer": 0,
+        "en": "Her courageous action deserves praise.",
+        "zhHant": "她勇敢的行為值得稱讚。"
+      },
+      {
+        "kind": "form",
+        "ja": "この映画は、何度でも（　）に値する名作だ。",
+        "furigana": "この{映画|えいが}は、{何度|なんど}でも（　）に{値|あたい}する{名作|めいさく}だ。",
+        "options": ["{見|み}て", "{見|み}た", "{見|み}る", "{見|み}ない"],
+        "answer": 2,
+        "en": "This film is a masterpiece worth watching again and again.",
+        "zhHant": "這部電影是值得一看再看的經典名作。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "その{提案|ていあん}は、",
+        "pieces": ["{真剣|しんけん}な", "{検討|けんとう}に", "{値|あたい}する", "もの"],
+        "suffix": "だと{思|おも}う。",
+        "en": "I think that proposal deserves serious consideration.",
+        "zhHant": "我認為那項提案值得認真研議。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-081",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜に足る／〜に足りない",
+    "formation": "V辞書形／N（する動詞の名詞）+ に足る + N；V辞書形 + に足りない・に足らない",
+    "meaning": {
+      "en": "worthy of; enough to / not worth; trivial",
+      "zhHant": "足以…；值得… ／ 不足以…；不值得…"
+    },
+    "explanation": {
+      "en": "Aに足るB says that B is good enough, or sufficient, for A: 信頼するに足る人物 ('a person worthy of trust'), 証明するに足る資料 ('material sufficient to prove it'). It is mostly used before a noun. The negative に足りない / に足らない means 'not worth A' and appears mainly in set phrases: 取るに足りない ('trivial, not worth bothering about'), 恐れるに足りない ('nothing to fear'), 論じるに足りない ('not worth discussing').",
+      "zhHant": "「Aに足るB」表示B足夠好、足以做到A：「信頼するに足る人物」（值得信賴的人）、「証明するに足る資料」（足以證明的資料）。多半放在名詞前面修飾。否定形「に足りない」「に足らない」是『不值得A』，主要用在固定說法：「取るに足りない」（微不足道）、「恐れるに足りない」（不足為懼）、「論じるに足りない」（不值一提）。"
+    },
+    "notes": {
+      "en": "Formal and literary; に足る in particular is a written word, while set phrases such as 取るに足りない are also used in conversation. In many cases に値する is also possible (信頼に値する / 信頼に足る), but the nuance differs: に値する says something deserves a reaction, に足る says it meets the standard needed, so it suits evidence and qualifications (根拠, 証拠, 理由, 人物). Typical verbs are 信頼する, 満足する, 証明する, 納得させる. Don't confuse it with ordinary 足りない 'not enough' (お金が足りない).",
+      "zhHant": "正式、偏文言；尤其「に足る」是書面用語，「取るに足りない」等固定說法在對話中也會用。很多情況下也可以用「に値する」（「信頼に値する」／「信頼に足る」），但語感不同：「に値する」是說值得某種反應，「に足る」是說達到所需的標準，所以適合用於證據和資格（「根拠」「証拠」「理由」「人物」）。常搭配的動詞有「信頼する」「満足する」「証明する」「納得させる」。不要和一般的「足りない」（不夠，例如「お金が足りない」）混淆。"
+    },
+    "keys": ["に足(る|りない|らない)"],
+    "examples": [
+      {
+        "ja": "彼は口数こそ少ないが、信頼するに足る人物だ。",
+        "furigana": "{彼|かれ}は{口数|くちかず}こそ{少|すく}ないが、{信頼|しんらい}するに{足|た}る{人物|じんぶつ}だ。",
+        "en": "He may not say much, but he's a person worthy of trust.",
+        "zhHant": "他雖然話不多，卻是值得信賴的人。"
+      },
+      {
+        "ja": "現時点では、その説を裏付けるに足る証拠は見つかっていない。",
+        "furigana": "{現時点|げんじてん}では、その{説|せつ}を{裏付|うらづ}けるに{足|た}る{証拠|しょうこ}は{見|み}つかっていない。",
+        "en": "At this point, no evidence sufficient to support that theory has been found.",
+        "zhHant": "目前還沒有找到足以證實那個說法的證據。"
+      },
+      {
+        "ja": "他人から見れば取るに足りない悩みでも、本人にとっては深刻な問題なのだ。",
+        "furigana": "{他人|たにん}から{見|み}れば{取|と}るに{足|た}りない{悩|なや}みでも、{本人|ほんにん}にとっては{深刻|しんこく}な{問題|もんだい}なのだ。",
+        "en": "A worry that seems trivial to others can be a serious problem for the person themselves.",
+        "zhHant": "在旁人看來微不足道的煩惱，對當事人來說也可能是嚴重的問題。"
+      },
+      {
+        "ja": "相手は主力選手を欠いており、恐れるに足らないと監督は言い切った。",
+        "furigana": "{相手|あいて}は{主力|しゅりょく}{選手|せんしゅ}を{欠|か}いており、{恐|おそ}れるに{足|た}らないと{監督|かんとく}は{言|い}い{切|き}った。",
+        "en": "The coach declared that the opponents were missing their key players and were nothing to fear.",
+        "zhHant": "教練斷言，對手缺少主力球員，不足為懼。"
+      }
+    ],
+    "similar": ["n1-g-080", "n1-g-082"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "彼の説明には、私たちを納得させる（　）根拠がなかった。",
+        "furigana": "{彼|かれ}の{説明|せつめい}には、{私|わたし}たちを{納得|なっとく}させる（　）{根拠|こんきょ}がなかった。",
+        "options": ["に{限|かぎ}る", "に{足|た}る", "に{堪|た}えない", "に{先立|さきだ}つ"],
+        "answer": 1,
+        "en": "His explanation lacked grounds sufficient to convince us.",
+        "zhHant": "他的說明缺乏足以讓我們信服的根據。"
+      },
+      {
+        "kind": "form",
+        "ja": "そんな（　）に足りないことで、いちいち悩む必要はないよ。",
+        "furigana": "そんな（　）に{足|た}りないことで、いちいち{悩|なや}む{必要|ひつよう}はないよ。",
+        "options": ["{取|と}り", "{取|と}って", "{取|と}った", "{取|と}る"],
+        "answer": 3,
+        "en": "There's no need to fret over every trivial little thing like that.",
+        "zhHant": "沒必要為那種微不足道的小事一一煩惱啦。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{実験|じっけん}の{結果|けっか}だけでは、",
+        "pieces": ["{仮説|かせつ}を", "{証明|しょうめい}する", "に{足|た}る", "{根拠|こんきょ}"],
+        "suffix": "とは{言|い}えない。",
+        "en": "The results of this experiment alone can't be called grounds sufficient to prove the hypothesis.",
+        "zhHant": "光憑這次實驗的結果，還稱不上足以證明假說的根據。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-082",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜に堪える／〜に堪えない",
+    "formation": "N（鑑賞・批判・使用など）／V辞書形 + に堪える；V辞書形（見る・聞く・読む）+ に堪えない；N（感謝・遺憾など）+ に堪えない",
+    "meaning": {
+      "en": "good enough to stand up to / unbearable to (see, hear); deeply (grateful, regretful)",
+      "zhHant": "經得起…；值得… ／ 不堪…；不忍… ／ 不勝…"
+    },
+    "explanation": {
+      "en": "There are three uses. (1) Aに堪える: something is of high enough quality to stand up to A: 鑑賞に堪える作品 ('a work that rewards appreciation'), 長期の使用に堪える ('stands up to long use'). (2) 見る / 聞く / 読むに堪えない: so bad or painful that one cannot bear to look, listen or read: 見るに堪えない光景. (3) 感謝 / 遺憾 / 同情の念に堪えない: a ceremonious way of expressing a very strong feeling: 感謝の念に堪えません ('I am more grateful than I can say').",
+      "zhHant": "有三種用法。（1）「Aに堪える」：某事物品質夠好，經得起A：「鑑賞に堪える作品」（值得欣賞的作品）、「長期の使用に堪える」（經得起長期使用）。（2）「見る／聞く／読むに堪えない」：糟糕或悲慘到讓人不忍看、聽不下去、讀不下去：「見るに堪えない光景」（慘不忍睹的景象）。（3）「感謝／遺憾／同情の念に堪えない」：以非常鄭重的方式表達強烈的情感：「感謝の念に堪えません」（不勝感激）。"
+    },
+    "notes": {
+      "en": "Formal and written; use (3) belongs to speeches, letters and official statements. Use (2) is strongly critical: what you see or hear is ugly, vulgar or painful. Use (1) is only about quality standing up to use or scrutiny, so it is not used for people's conduct (✗ 尊敬に堪える; say 尊敬に値する). Plain 'endure' (pain, hardship) is normally written 耐える (痛みに耐える); 堪える in these patterns is fixed. Compare に値する / に足る (positive worth) and を禁じ得ない (N1), which, like use (3), expresses an emotion one cannot hold back but is used more for sympathy, anger or surprise. Chinese 『不堪入耳』 and 『不勝感激』 are close matches.",
+      "zhHant": "正式、偏書面；用法（3）用於演講、書信和官方聲明。用法（2）帶有強烈批評：看到或聽到的東西醜陋、低俗或令人痛心。用法（1）只談品質經不經得起使用或檢視，不用於人的行為（✗「尊敬に堪える」，要說「尊敬に値する」）。一般說『忍耐』（疼痛、困苦）時寫作「耐える」（「痛みに耐える」），這些句型裡的「堪える」則是固定寫法。比較正面評價的「に値する」「に足る」，以及N1的「を禁じ得ない」：它和用法（3）一樣表示抑制不住的情感，但較常用於同情、憤怒或驚訝。中文的『不堪入耳』『不勝感激』很貼切。"
+    },
+    "keys": ["に堪え(る|ない|ません)"],
+    "examples": [
+      {
+        "ja": "子どもの作品とはいえ、どれも大人の鑑賞に堪える出来栄えだ。",
+        "furigana": "{子|こ}どもの{作品|さくひん}とはいえ、どれも{大人|おとな}の{鑑賞|かんしょう}に{堪|た}える{出来栄|できば}えだ。",
+        "en": "They may be children's works, but every one of them is good enough for adults to appreciate.",
+        "zhHant": "雖說是孩子的作品，每一件都有值得大人欣賞的水準。"
+      },
+      {
+        "ja": "ネット上には、読むに堪えないひどい書き込みがあふれている。",
+        "furigana": "ネット{上|じょう}には、{読|よ}むに{堪|た}えないひどい{書|か}き{込|こ}みがあふれている。",
+        "en": "The internet is full of vile posts that are unbearable to read.",
+        "zhHant": "網路上充斥著不堪入目的惡劣留言。"
+      },
+      {
+        "ja": "皆様から温かいご支援を賜り、感謝の念に堪えません。",
+        "furigana": "{皆様|みなさま}から{温|あたた}かいご{支援|しえん}を{賜|たまわ}り、{感謝|かんしゃ}の{念|ねん}に{堪|た}えません。",
+        "en": "I am more grateful than I can say for the warm support we have received from you all.",
+        "zhHant": "承蒙各位熱情支持，不勝感激。"
+      },
+      {
+        "ja": "これほど長期間の使用に堪える製品が、本当にこの価格で作れるのでしょうか。",
+        "furigana": "これほど{長期間|ちょうきかん}の{使用|しよう}に{堪|た}える{製品|せいひん}が、{本当|ほんとう}にこの{価格|かかく}で{作|つく}れるのでしょうか。",
+        "en": "Can a product that stands up to such long use really be made at this price?",
+        "zhHant": "經得起這麼長期使用的產品，真的能用這種價格做出來嗎？"
+      }
+    ],
+    "similar": ["n1-g-080", "n1-g-081", "n1-g-097"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "試合中に飛び交った選手同士の暴言は、聞くに（　）ものだった。",
+        "furigana": "{試合|しあい}{中|ちゅう}に{飛|と}び{交|か}った{選手|せんしゅ}{同士|どうし}の{暴言|ぼうげん}は、{聞|き}くに（　）ものだった。",
+        "options": ["{堪|た}える", "{堪|た}えない", "{値|あたい}する", "{足|た}る"],
+        "answer": 1,
+        "en": "The abuse the players hurled at each other during the match was unbearable to listen to.",
+        "zhHant": "比賽中選手之間互相叫罵的粗話，實在不堪入耳。"
+      },
+      {
+        "kind": "particle",
+        "ja": "先生の温かいお言葉に、感謝の念（　）堪えません。",
+        "furigana": "{先生|せんせい}の{温|あたた}かいお{言葉|ことば}に、{感謝|かんしゃ}の{念|ねん}（　）{堪|た}えません。",
+        "options": ["を", "が", "で", "に"],
+        "answer": 3,
+        "en": "I am more grateful than I can say for your kind words.",
+        "zhHant": "老師溫暖的話語讓我不勝感激。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "この{本|ほん}は{専門家|せんもんか}の",
+        "pieces": ["{批判|ひはん}", "にも", "{十分|じゅうぶん}", "{堪|た}える"],
+        "suffix": "{内容|ないよう}だ。",
+        "en": "The content of this book can fully stand up even to criticism from specialists.",
+        "zhHant": "這本書的內容即使面對專家的批評也完全經得起考驗。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-083",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜には当たらない",
+    "formation": "V辞書形 + には当たらない（驚く・非難する・悲観する・心配する など）；N（する動詞の名詞）+ には当たらない",
+    "meaning": {
+      "en": "there is no need to …; it does not warrant (surprise, criticism)",
+      "zhHant": "不必…；用不著…；談不上…"
+    },
+    "explanation": {
+      "en": "Aには当たらない says that a situation does not deserve the reaction A, usually a strong one such as surprise, praise, criticism or worry: 彼が優勝したのは驚くには当たらない ('It's no surprise that he won'; he was strong enough). It is the speaker's calm judgment that the reaction would be excessive. It mostly follows a few verbs: 驚く, 非難する, 責める, 嘆く, 悲観する, 心配する, 称賛する; する-nouns also appear (非難には当たらない).",
+      "zhHant": "「Aには当たらない」表示某個情況不值得有A這樣的反應，A通常是驚訝、稱讚、責難、擔心等強烈的反應：「彼が優勝したのは驚くには当たらない」（他會奪冠一點也不令人意外，因為他實力夠強）。這是說話者冷靜地判斷那樣的反應太過了。前面多接少數幾個動詞：「驚く」「非難する」「責める」「嘆く」「悲観する」「心配する」「称賛する」；也可以接「する」名詞（「非難には当たらない」）。"
+    },
+    "notes": {
+      "en": "Formal: editorials, commentary and measured speech. It evaluates a fact or event that already exists; it is not used to turn down an offer. That is the job of には及ばない (next point): ご心配には及びません ('please don't trouble yourself'), わざわざ来るには及ばない. Compare ことはない (N3), casual advice ('you don't need to'), and までもない (N2), 'no need, because it's obvious' (言うまでもない).",
+      "zhHant": "正式，多見於社論、評論和措辭穩重的談話。它是在評價已經存在的事實或已發生的事，不用來婉拒對方的好意；婉拒是下一個句型「には及ばない」的工作：「ご心配には及びません」（請不必擔心）、「わざわざ来るには及ばない」。比較N3的「ことはない」，是口語的勸告（不必…）；N2的「までもない」則是『因為太明顯，所以不必』（「言うまでもない」）。"
+    },
+    "keys": ["には当た(らない|りません)"],
+    "examples": [
+      {
+        "ja": "彼ほどの実力者が優勝したのだから、驚くには当たらない。",
+        "furigana": "{彼|かれ}ほどの{実力者|じつりょくしゃ}が{優勝|ゆうしょう}したのだから、{驚|おどろ}くには{当|あ}たらない。",
+        "en": "Someone as able as he is won the title, so it's no surprise.",
+        "zhHant": "像他那樣有實力的人奪冠，一點也不值得驚訝。"
+      },
+      {
+        "ja": "新人が一度失敗したくらいで、そこまで責めるには当たらないでしょう。",
+        "furigana": "{新人|しんじん}が{一度|いちど}{失敗|しっぱい}したくらいで、そこまで{責|せ}めるには{当|あ}たらないでしょう。",
+        "en": "A newcomer making one mistake hardly warrants blaming them that much, does it?",
+        "zhHant": "新人才失敗一次，用不著責備到那種地步吧。"
+      },
+      {
+        "ja": "売り上げは一時的に落ちているが、悲観するには当たらないというのが専門家の見方だ。",
+        "furigana": "{売|う}り{上|あ}げは{一時的|いちじてき}に{落|お}ちているが、{悲観|ひかん}するには{当|あ}たらないというのが{専門家|せんもんか}の{見方|みかた}だ。",
+        "en": "Sales have dropped temporarily, but the experts' view is that there's no cause for pessimism.",
+        "zhHant": "營業額雖然暫時下滑，但專家的看法是不必悲觀。"
+      },
+      {
+        "ja": "子どもが親に反抗するのは成長の証であり、それ自体は嘆くには当たらない。",
+        "furigana": "{子|こ}どもが{親|おや}に{反抗|はんこう}するのは{成長|せいちょう}の{証|あかし}であり、それ{自体|じたい}は{嘆|なげ}くには{当|あ}たらない。",
+        "en": "Children rebelling against their parents is a sign that they're growing up, and in itself it's nothing to lament.",
+        "zhHant": "孩子反抗父母是成長的證明，這件事本身並不值得嘆息。"
+      }
+    ],
+    "similar": ["n1-g-084", "n3-g-033", "n2-g-096"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "一回の試験で悪い点を取ったぐらいで、（　）には当たらない。",
+        "furigana": "{一回|いっかい}の{試験|しけん}で{悪|わる}い{点|てん}を{取|と}ったぐらいで、（　）には{当|あ}たらない。",
+        "options": ["{悲観|ひかん}した", "{悲観|ひかん}して", "{悲観|ひかん}する", "{悲観|ひかん}しよう"],
+        "answer": 2,
+        "en": "Getting a bad mark on one exam is no reason to be pessimistic.",
+        "zhHant": "不過是一次考試考差了，用不著悲觀。"
+      },
+      {
+        "kind": "form",
+        "ja": "この程度の値上がりは、物価全体の動きを考えれば驚く（　）。",
+        "furigana": "この{程度|ていど}の{値上|ねあ}がりは、{物価|ぶっか}{全体|ぜんたい}の{動|うご}きを{考|かんが}えれば{驚|おどろ}く（　）。",
+        "options": ["に{限|かぎ}る", "には{当|あ}たらない", "に{越|こ}したことはない", "にほかならない"],
+        "answer": 1,
+        "en": "Considering how prices are moving overall, a rise of this size is nothing to be surprised at.",
+        "zhHant": "考慮到整體物價的走勢，這種程度的漲價並不值得驚訝。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一度|いちど}{負|ま}けたくらいで、",
+        "pieces": ["そこまで", "{悲観|ひかん}する", "には", "{当|あ}たらない"],
+        "suffix": "と{思|おも}う。",
+        "en": "I don't think losing once is any reason to be that pessimistic.",
+        "zhHant": "我覺得才輸一次，用不著悲觀到那種地步。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-084",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜には及ばない",
+    "formation": "V辞書形 + には及ばない；N（お礼・ご心配など）+ には及ばない（丁寧：〜には及びません）",
+    "meaning": {
+      "en": "there is no need to …; you needn't go to the trouble of …",
+      "zhHant": "不必…；用不著…"
+    },
+    "explanation": {
+      "en": "Aには及ばない tells someone that doing A is unnecessary, typically when politely declining an action someone offers or worries about: わざわざお越しいただくには及びません ('There is no need for you to come all this way'). With nouns it forms set phrases: お礼には及びません ('No need to thank me'), ご心配には及びません ('Please don't worry'). The polite には及びません is the most common form.",
+      "zhHant": "「Aには及ばない」告訴對方不必做A，常用於客氣地婉拒對方主動提出或擔心的事：「わざわざお越しいただくには及びません」（不必勞駕您特地過來）。接名詞時構成固定說法：「お礼には及びません」（不必道謝）、「ご心配には及びません」（請不必擔心）。最常用的是禮貌形「には及びません」。"
+    },
+    "notes": {
+      "en": "Formal; common in business and polite conversation. Don't confuse it with AはBに及ばない 'A is no match for B' (私の実力は彼に遠く及ばない), which compares ability and uses に, not には. Compare には当たらない (previous point): には当たらない judges a reaction such as surprise or criticism as unwarranted, while には及ばない says an action is unnecessary. までもない (N2) means 'no need, because it is obvious', and ことはない (N3) is the casual 'you don't have to'.",
+      "zhHant": "正式，常用於商務和客氣的對話。不要和「AはBに及ばない」（A比不上B，例如「私の実力は彼に遠く及ばない」）混淆，那是比較能力，用「に」而不是「には」。比較上一個句型「には当たらない」：「には当たらない」是判斷驚訝、責難等反應沒有必要，「には及ばない」則是說某個行動沒有必要。N2的「までもない」是『因為很明顯所以不必』，N3的「ことはない」是口語的『用不著』。"
+    },
+    "keys": ["には及(ばない|びません)"],
+    "examples": [
+      {
+        "ja": "資料はメールでお送りしますので、わざわざ取りにいらっしゃるには及びません。",
+        "furigana": "{資料|しりょう}はメールでお{送|おく}りしますので、わざわざ{取|と}りにいらっしゃるには{及|およ}びません。",
+        "en": "We'll send you the documents by email, so there's no need for you to come and collect them.",
+        "zhHant": "資料會用電子郵件寄給您，不必特地過來拿。"
+      },
+      {
+        "ja": "「本当に助かりました。何かお礼を…」「いえいえ、お礼には及びませんよ。」",
+        "furigana": "「{本当|ほんとう}に{助|たす}かりました。{何|なに}かお{礼|れい}を…」「いえいえ、お{礼|れい}には{及|およ}びませんよ。」",
+        "en": "\"You've been a real help. Let me do something to thank you…\" \"Oh no, there's no need to thank me.\"",
+        "zhHant": "「真是幫了大忙。我得好好謝謝您…」「哪裡哪裡，不必客氣。」"
+      },
+      {
+        "ja": "軽い捻挫ですので、ご心配には及びません。",
+        "furigana": "{軽|かる}い{捻挫|ねんざ}ですので、ご{心配|しんぱい}には{及|およ}びません。",
+        "en": "It's only a mild sprain, so please don't worry.",
+        "zhHant": "只是輕微扭傷，請不必擔心。"
+      },
+      {
+        "ja": "この程度の修理なら、専門の業者を呼ぶには及ばないだろう。",
+        "furigana": "この{程度|ていど}の{修理|しゅうり}なら、{専門|せんもん}の{業者|ぎょうしゃ}を{呼|よ}ぶには{及|およ}ばないだろう。",
+        "en": "For a repair this minor, there's probably no need to call in a professional.",
+        "zhHant": "這種程度的修理，應該用不著找專業業者吧。"
+      }
+    ],
+    "similar": ["n1-g-083", "n2-g-096", "n3-g-033"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "「明日、空港までお送りしましょうか。」「いえ、それには（　）。会社の車がありますので。」",
+        "furigana": "「{明日|あした}、{空港|くうこう}までお{送|おく}りしましょうか。」「いえ、それには（　）。{会社|かいしゃ}の{車|くるま}がありますので。」",
+        "options": ["{当|あ}たりません", "{限|かぎ}りません", "{及|およ}びません", "{違|ちが}いありません"],
+        "answer": 2,
+        "en": "\"Shall I take you to the airport tomorrow?\" \"No, there's no need for that. I have a company car.\"",
+        "zhHant": "「明天我送您去機場吧？」「不用了，不必麻煩。公司有車。」"
+      },
+      {
+        "kind": "form",
+        "ja": "簡単な手続きですから、ご本人が（　）には及びません。代理の方でも結構です。",
+        "furigana": "{簡単|かんたん}な{手続|てつづ}きですから、ご{本人|ほんにん}が（　）には{及|およ}びません。{代理|だいり}の{方|かた}でも{結構|けっこう}です。",
+        "options": ["いらっしゃる", "いらっしゃって", "いらっしゃった", "いらっしゃらない"],
+        "answer": 0,
+        "en": "It's a simple procedure, so there's no need for the person to come in themselves. Someone acting on their behalf is fine.",
+        "zhHant": "手續很簡單，本人不必親自前來，由代理人辦理也可以。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{書類|しょるい}は{郵送|ゆうそう}でも{受|う}け{付|つ}けますので、わざわざ",
+        "pieces": ["{窓口|まどぐち}まで", "お{越|こ}し", "いただく", "には"],
+        "suffix": "{及|およ}びません。",
+        "en": "We also accept documents by post, so there's no need for you to come all the way to the counter.",
+        "zhHant": "文件也接受郵寄，不必勞駕您特地到櫃檯來。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-085",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜べくもない",
+    "formation": "V辞書形 + べくもない（する → すべくもない）",
+    "meaning": {
+      "en": "there is no way to …; one cannot possibly …",
+      "zhHant": "無從…；根本不可能…"
+    },
+    "explanation": {
+      "en": "Aべくもない says that A is out of the question in the situation: 知るべくもない ('there's no way of knowing'), 望むべくもない ('cannot even hope for'), 比べるべくもない ('there's no comparison'), 疑うべくもない ('beyond doubt'). It is used with a small set of verbs, mostly 知る, 望む, 比べる, 疑う, 求める, 避ける. 比べるべくもない usually implies that one side is far superior.",
+      "zhHant": "「Aべくもない」表示在當時的情況下，A根本不可能：「知るべくもない」（無從得知）、「望むべくもない」（想都別想）、「比べるべくもない」（根本無法相比）、「疑うべくもない」（毋庸置疑）。只和少數動詞搭配，主要是「知る」「望む」「比べる」「疑う」「求める」「避ける」。「比べるべくもない」通常表示其中一方遠遠勝過另一方。"
+    },
+    "notes": {
+      "en": "Written and literary; in speech people say とても〜できない or 〜はずがない. Because it is limited to a few verbs, don't build it freely (✗ 行くべくもない). Compare ようがない (N2), 'there's no means of doing it' (連絡しようがない, a practical lack of means), and っこない (N2), the casual 'no way'. Keep it apart from the other members of the べく family: べく (N1) 'in order to', べからず (N1) 'must not', べし (N1) 'should'.",
+      "zhHant": "書面、文言；口語會說「とても〜できない」或「〜はずがない」。因為只限少數動詞，不能自由套用（✗「行くべくもない」）。比較N2的「ようがない」（沒有辦法做，例如「連絡しようがない」，指實際上缺乏手段），以及N2的「っこない」（口語的『不可能』）。也要和「べく」家族的其他成員區分：N1的「べく」（為了）、「べからず」（不得）、「べし」（應當）。"
+    },
+    "keys": ["べくもない"],
+    "examples": [
+      {
+        "ja": "当時の人々がどれほどの苦労をしたのか、今となっては知るべくもない。",
+        "furigana": "{当時|とうじ}の{人々|ひとびと}がどれほどの{苦労|くろう}をしたのか、{今|いま}となっては{知|し}るべくもない。",
+        "en": "How much hardship people went through back then, there's now no way of knowing.",
+        "zhHant": "當時的人們吃了多少苦，如今已無從得知。"
+      },
+      {
+        "ja": "小さな町の病院に、都会の大病院並みの設備は望むべくもない。",
+        "furigana": "{小|ちい}さな{町|まち}の{病院|びょういん}に、{都会|とかい}の{大病院|だいびょういん}{並|な}みの{設備|せつび}は{望|のぞ}むべくもない。",
+        "en": "A small-town hospital can't possibly be expected to have facilities on a par with a big city hospital.",
+        "zhHant": "小鎮的醫院，根本不可能奢望有和都市大醫院同等的設備。"
+      },
+      {
+        "ja": "手作りの品と大量生産の品とでは、その質は比べるべくもない。",
+        "furigana": "{手作|てづく}りの{品|しな}と{大量|たいりょう}{生産|せいさん}の{品|しな}とでは、その{質|しつ}は{比|くら}べるべくもない。",
+        "en": "Between handmade goods and mass-produced ones, there's simply no comparison in quality.",
+        "zhHant": "手工製品和大量生產的製品，品質根本無法相提並論。"
+      },
+      {
+        "ja": "彼女の才能は疑うべくもないが、本人にはまだその自覚がないようだ。",
+        "furigana": "{彼女|かのじょ}の{才能|さいのう}は{疑|うたが}うべくもないが、{本人|ほんにん}にはまだその{自覚|じかく}がないようだ。",
+        "en": "Her talent is beyond doubt, but she herself doesn't seem to be aware of it yet.",
+        "zhHant": "她的才華毋庸置疑，但她本人似乎還沒有自覺。"
+      }
+    ],
+    "similar": ["n2-g-112", "n2-g-111", "n1-g-057", "n1-g-092"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "素人の私の作品が、プロの作品と（　）べくもない。",
+        "furigana": "{素人|しろうと}の{私|わたし}の{作品|さくひん}が、プロの{作品|さくひん}と（　）べくもない。",
+        "options": ["{比|くら}べる", "{比|くら}べ", "{比|くら}べて", "{比|くら}べた"],
+        "answer": 0,
+        "en": "My work as an amateur can't possibly be compared with a professional's.",
+        "zhHant": "我這個外行人的作品，根本無法和專業人士的作品相比。"
+      },
+      {
+        "kind": "form",
+        "ja": "予算の限られた小さな劇団に、豪華な舞台装置など（　）。",
+        "furigana": "{予算|よさん}の{限|かぎ}られた{小|ちい}さな{劇団|げきだん}に、{豪華|ごうか}な{舞台|ぶたい}{装置|そうち}など（　）。",
+        "options": ["{望|のぞ}むべきだ", "{望|のぞ}んでしかるべきだ", "{望|のぞ}むに{値|あたい}する", "{望|のぞ}むべくもない"],
+        "answer": 3,
+        "en": "A small theatre company on a tight budget can't possibly hope for lavish stage sets.",
+        "zhHant": "預算有限的小劇團，根本不可能奢望豪華的舞台布景。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{一般|いっぱん}の{家庭|かてい}では、そのような",
+        "pieces": ["{高価|こうか}な", "{品|しな}など", "{望|のぞ}む", "べくも"],
+        "suffix": "ない。",
+        "en": "An ordinary household can't possibly hope for such expensive goods.",
+        "zhHant": "一般家庭根本不可能奢求那麼昂貴的東西。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-086",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜てしかるべきだ",
+    "formation": "Vて形 + しかるべきだ；Vて形 + しかるべき + N",
+    "meaning": {
+      "en": "should naturally …; it is only right that …",
+      "zhHant": "理應…；…是理所當然的"
+    },
+    "explanation": {
+      "en": "Aてしかるべきだ says that A is the proper, natural thing that ought to happen, often implying that it has not happened yet: 被害者には十分な補償がなされてしかるべきだ ('The victims ought by rights to receive full compensation'). しかるべき comes from 然る + べし, 'as it should be'. It often criticizes the present situation, and it can also modify a noun: 評価されてしかるべき人物 ('a person who deserves recognition').",
+      "zhHant": "「Aてしかるべきだ」表示A是理所當然、本來就應該發生的事，常暗示實際上還沒發生：「被害者には十分な補償がなされてしかるべきだ」（受害者理應得到充分的賠償）。「しかるべき」來自「然る＋べし」（理所當然）。常用來批評現狀，也可以修飾名詞：「評価されてしかるべき人物」（理應受到肯定的人）。"
+    },
+    "notes": {
+      "en": "Formal and written: editorials, official opinions, commentary. The verb is often passive or あって (評価されて, 認められて, 改められて, 説明があって). Compared with べきだ (N3), which states the speaker's view of what someone should do, てしかるべきだ sounds more objective: 'by rights, as a matter of course'. Separately, しかるべき on its own is an adjective-like word meaning 'appropriate' (しかるべき機関に相談する); that is not this pattern.",
+      "zhHant": "正式、偏書面，多見於社論、官方意見和評論。動詞常用被動形或「あって」（「評価されて」「認められて」「改められて」「説明があって」）。和N3的「べきだ」比較：「べきだ」是說話者主觀認為某人該做什麼，「てしかるべきだ」聽起來更客觀，帶有『按理說、理所當然』的意味。另外，單獨使用的「しかるべき」是類似形容詞的詞，意思是『適當的』（「しかるべき機関に相談する」），不屬於這個句型。"
+    },
+    "keys": ["てしかるべき"],
+    "examples": [
+      {
+        "ja": "これだけの功績を上げたのだから、彼はもっと評価されてしかるべきだ。",
+        "furigana": "これだけの{功績|こうせき}を{上|あ}げたのだから、{彼|かれ}はもっと{評価|ひょうか}されてしかるべきだ。",
+        "en": "With achievements like these, he ought by rights to be recognized far more.",
+        "zhHant": "他立下了這麼多功績，理應獲得更高的評價。"
+      },
+      {
+        "ja": "事故の原因について、会社側から説明があってしかるべきではないか。",
+        "furigana": "{事故|じこ}の{原因|げんいん}について、{会社|かいしゃ}{側|がわ}から{説明|せつめい}があってしかるべきではないか。",
+        "en": "Surely the company ought to give an explanation of what caused the accident?",
+        "zhHant": "關於事故的原因，公司方面難道不該給個說明嗎？"
+      },
+      {
+        "ja": "長年地域に尽くしてきた人々の声は、政策にもっと反映されてしかるべきだろう。",
+        "furigana": "{長年|ながねん}{地域|ちいき}に{尽|つ}くしてきた{人々|ひとびと}の{声|こえ}は、{政策|せいさく}にもっと{反映|はんえい}されてしかるべきだろう。",
+        "en": "The voices of people who have devoted many years to their community should rightly be reflected more in policy.",
+        "zhHant": "長年為地方付出的人們的心聲，理應更多地反映在政策上。"
+      },
+      {
+        "ja": "本来なら、真っ先に謝罪の言葉があってしかるべき場面だった。",
+        "furigana": "{本来|ほんらい}なら、{真|ま}っ{先|さき}に{謝罪|しゃざい}の{言葉|ことば}があってしかるべき{場面|ばめん}だった。",
+        "en": "By rights, it was a moment that called for an apology before anything else.",
+        "zhHant": "照理說，那是應該第一時間道歉的場合。"
+      }
+    ],
+    "similar": ["n3-g-066", "n1-g-092", "n1-g-080"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "子育て中の社員には、もっと柔軟な働き方が（　）しかるべきだ。",
+        "furigana": "{子育|こそだ}て{中|ちゅう}の{社員|しゃいん}には、もっと{柔軟|じゅうなん}な{働|はたら}き{方|かた}が（　）しかるべきだ。",
+        "options": ["{認|みと}められ", "{認|みと}められる", "{認|みと}められて", "{認|みと}められた"],
+        "answer": 2,
+        "en": "Employees raising children ought to be allowed more flexible ways of working.",
+        "zhHant": "正在育兒的員工，理應獲准採取更有彈性的工作方式。"
+      },
+      {
+        "kind": "form",
+        "ja": "国民の税金を使う以上、その使い道は公開されて（　）。",
+        "furigana": "{国民|こくみん}の{税金|ぜいきん}を{使|つか}う{以上|いじょう}、その{使|つか}い{道|みち}は{公開|こうかい}されて（　）。",
+        "options": ["しかるべきだ", "ならない", "やまない", "たまらない"],
+        "answer": 0,
+        "en": "Since it uses taxpayers' money, how it is spent ought to be made public.",
+        "zhHant": "既然用的是國民的稅金，用途理應公開。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{彼|かれ}の{発見|はっけん}は、もっと{早|はや}く",
+        "pieces": ["{世界|せかい}に", "{認|みと}められて", "しかる", "べき"],
+        "suffix": "だった。",
+        "en": "His discovery should rightly have been recognized by the world much sooner.",
+        "zhHant": "他的發現理應更早獲得世界的肯定。"
+      }
+    ]
+  },
+  {
+    "id": "n1-g-087",
+    "level": "N1",
+    "lesson": 11,
+    "pattern": "〜ても差し支えない",
+    "formation": "Vて形 + も差し支えない；い形容詞（〜くて）+ も差し支えない；N・な形容詞 + でも差し支えない",
+    "meaning": {
+      "en": "it is acceptable to …; there is no problem if …",
+      "zhHant": "…也無妨；…也沒關係"
+    },
+    "explanation": {
+      "en": "Aても差し支えない is a formal way of giving or asking for permission: it says that A causes no problem: 鉛筆で記入しても差し支えありません ('You may fill it in in pencil'). 差し支え means 'hindrance, obstacle'. As a question, 〜ても差し支えないでしょうか is a very polite way to ask whether something is acceptable.",
+      "zhHant": "「Aても差し支えない」是正式地表示許可或徵求許可的說法，意思是A不會造成問題：「鉛筆で記入しても差し支えありません」（用鉛筆填寫也無妨）。「差し支え」是『妨礙、障礙』的意思。疑問句「〜ても差し支えないでしょうか」是非常客氣地詢問某事是否可行的說法。"
+    },
+    "notes": {
+      "en": "Formal: business, official notices and polite conversation, usually as 差し支えありません. It means the same as てもいい (N5) and てもかまわない (N4) but is more formal, and it tends to mean 'acceptable' rather than 'ideal'. A related set phrase is お差し支えなければ ('if you don't mind'), used to soften a request. Don't confuse it with the verb 差し支える 'to interfere with' (仕事に差し支える). Compare には及ばない (N1, 'there is no need to'), which says something is unnecessary rather than allowed.",
+      "zhHant": "正式，用於商務、官方通知和客氣的對話，通常說「差し支えありません」。意思和N5的「てもいい」、N4的「てもかまわない」相同，但更正式，而且語感偏向『可以接受』而非『最理想』。相關的固定說法有「お差し支えなければ」（如果您不介意的話），用來使請求更委婉。不要和動詞「差し支える」（妨礙，例如「仕事に差し支える」）混淆。比較N1的「には及ばない」（不必…），它是說沒有必要，而不是允許。"
+    },
+    "keys": ["[てで]も差し支え"],
+    "examples": [
+      {
+        "ja": "書類の提出は、来週の月曜日になっても差し支えありません。",
+        "furigana": "{書類|しょるい}の{提出|ていしゅつ}は、{来週|らいしゅう}の{月曜日|げつようび}になっても{差|さ}し{支|つか}えありません。",
+        "en": "It's fine if the documents are submitted as late as next Monday.",
+        "zhHant": "文件延到下週一再交也無妨。"
+      },
+      {
+        "ja": "面接の服装は、スーツでなくても差し支えありません。",
+        "furigana": "{面接|めんせつ}の{服装|ふくそう}は、スーツでなくても{差|さ}し{支|つか}えありません。",
+        "en": "You don't have to wear a suit to the interview.",
+        "zhHant": "面試的服裝不穿西裝也沒關係。"
+      },
+      {
+        "ja": "明日の打ち合わせですが、オンラインでの参加でも差し支えないでしょうか。",
+        "furigana": "{明日|あした}の{打|う}ち{合|あ}わせですが、オンラインでの{参加|さんか}でも{差|さ}し{支|つか}えないでしょうか。",
+        "en": "About tomorrow's meeting: would it be acceptable if I joined online?",
+        "zhHant": "關於明天的會議，請問我線上參加可以嗎？"
+      },
+      {
+        "ja": "多少値段が高くても差し支えないので、長く使える丈夫なものを探している。",
+        "furigana": "{多少|たしょう}{値段|ねだん}が{高|たか}くても{差|さ}し{支|つか}えないので、{長|なが}く{使|つか}える{丈夫|じょうぶ}なものを{探|さが}している。",
+        "en": "I don't mind if it's a bit expensive; I'm looking for something sturdy that will last a long time.",
+        "zhHant": "價格稍微貴一點也無妨，我在找能長久使用的耐用產品。"
+      }
+    ],
+    "similar": ["n5-g-041", "n4-g-104", "n1-g-084"],
+    "fill": [
+      {
+        "kind": "particle",
+        "ja": "体調が悪い方は、途中で退席なさって（　）差し支えありません。",
+        "furigana": "{体調|たいちょう}が{悪|わる}い{方|かた}は、{途中|とちゅう}で{退席|たいせき}なさって（　）{差|さ}し{支|つか}えありません。",
+        "options": ["は", "も", "で", "が"],
+        "answer": 1,
+        "en": "Anyone feeling unwell may leave partway through.",
+        "zhHant": "身體不適的人，中途離席也無妨。"
+      },
+      {
+        "kind": "form",
+        "ja": "原稿の締め切りは、多少（　）ても差し支えありません。",
+        "furigana": "{原稿|げんこう}の{締|し}め{切|き}りは、{多少|たしょう}（　）ても{差|さ}し{支|つか}えありません。",
+        "options": ["{遅|おく}れる", "{遅|おく}れた", "{遅|おく}れない", "{遅|おく}れ"],
+        "answer": 3,
+        "en": "It's all right if the manuscript comes in a little after the deadline.",
+        "zhHant": "稿件稍微晚於截稿日交也沒關係。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "お{支払|しはら}いは、",
+        "pieces": ["{来月|らいげつ}", "{末|すえ}に", "なっても", "{差|さ}し{支|つか}え"],
+        "suffix": "ありません。",
+        "en": "It's fine if payment is made as late as the end of next month.",
+        "zhHant": "款項延到下個月底再付也無妨。"
+      }
+    ]
+  }
+]
