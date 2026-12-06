@@ -1,0 +1,799 @@
+[
+  {
+    "id": "n1-v-0121",
+    "zh": ["欺騙、蒙混", "竄改、虛報", "敷衍、掩飾"],
+    "ex": {
+      "ja": "彼は都合の悪い質問をされると、笑ってごまかす癖がある。",
+      "furigana": "{彼|かれ}は{都合|つごう}の{悪|わる}い{質問|しつもん}をされると、{笑|わら}ってごまかす{癖|くせ}がある。",
+      "target": "ごまかす",
+      "en": "Whenever he's asked an awkward question, he tends to laugh it off.",
+      "zh": "他一被問到不方便回答的問題，就習慣笑著敷衍過去。"
+    },
+    "tags": ["communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0122",
+    "zh": ["細膩、周到", "（情意）深厚"],
+    "ex": {
+      "ja": "この旅館は、細やかな心遣いで多くの客に愛されている。",
+      "furigana": "この{旅館|りょかん}は、{細|こま}やかな{心遣|こころづか}いで{多|おお}くの{客|きゃく}に{愛|あい}されている。",
+      "target": "細やかな",
+      "en": "This inn is loved by many guests for its attentive hospitality.",
+      "zh": "這家旅館以細膩周到的貼心服務，深受許多客人喜愛。"
+    },
+    "tags": ["describing", "feelings"],
+    "freq": 2,
+    "note": "The hint 'meager, modest' belongs to ささやか, which can also be written 細やか. With the list reading こまやか the word means attentive, warm or finely detailed (細やかな気配り), as in the glosses."
+  },
+  {
+    "id": "n1-v-0123",
+    "zh": ["（電視、廣播的）廣告"],
+    "ex": {
+      "ja": "あの俳優は、テレビのコマーシャルで一気に有名になった。",
+      "furigana": "あの{俳優|はいゆう}は、テレビのコマーシャルで{一気|いっき}に{有名|ゆうめい}になった。",
+      "target": "コマーシャル",
+      "en": "That actor shot to fame thanks to a TV commercial.",
+      "zh": "那位演員因為電視廣告一夕爆紅。"
+    },
+    "tags": ["communication", "technology"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0124",
+    "zh": ["傾注、包含（心意）", "裝填"],
+    "ex": {
+      "ja": "母の誕生日に、心を込めて手紙を書いた。",
+      "furigana": "{母|はは}の{誕生日|たんじょうび}に、{心|こころ}を{込|こ}めて{手紙|てがみ}を{書|か}いた。",
+      "target": "込めて",
+      "en": "I wrote my mother a heartfelt letter for her birthday.",
+      "zh": "媽媽生日時，我用心寫了一封信給她。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0125",
+    "zh": ["評論、意見", "（網路上的）留言"],
+    "ex": {
+      "ja": "この件について、首相はコメントを避けた。",
+      "furigana": "この{件|けん}について、{首相|しゅしょう}はコメントを{避|さ}けた。",
+      "target": "コメント",
+      "en": "The prime minister declined to comment on this matter.",
+      "zh": "針對這件事，首相避而不談。"
+    },
+    "tags": ["communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0126",
+    "zh": ["閉門不出、待在…裡", "（感情）充滿、蘊含", "（氣味、熱氣）悶住"],
+    "ex": {
+      "ja": "締め切りが近いので、週末はずっと部屋にこもって原稿を書いていた。",
+      "furigana": "{締|し}め{切|き}りが{近|ちか}いので、{週末|しゅうまつ}はずっと{部屋|へや}にこもって{原稿|げんこう}を{書|か}いていた。",
+      "target": "こもって",
+      "en": "My deadline was close, so I shut myself in my room all weekend writing.",
+      "zh": "截稿日快到了，所以整個週末我都關在房間裡寫稿。"
+    },
+    "tags": ["daily", "home"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0127",
+    "zh": ["固有、特有", "本身具有的"],
+    "ex": {
+      "ja": "この島には、ほかでは見られない固有の動物が多く生息している。",
+      "furigana": "この{島|しま}には、ほかでは{見|み}られない{固有|こゆう}の{動物|どうぶつ}が{多|おお}く{生息|せいそく}している。",
+      "target": "固有",
+      "en": "Many animals found nowhere else live on this island.",
+      "zh": "這座島上棲息著許多其他地方見不到的特有動物。"
+    },
+    "tags": ["describing", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0128",
+    "zh": ["曆、曆法", "日曆"],
+    "ex": {
+      "ja": "暦の上ではもう春だが、まだ寒い日が続いている。",
+      "furigana": "{暦|こよみ}の{上|うえ}ではもう{春|はる}だが、まだ{寒|さむ}い{日|ひ}が{続|つづ}いている。",
+      "target": "暦",
+      "en": "According to the calendar it's already spring, but the cold days go on.",
+      "zh": "按照曆法已經是春天了，但寒冷的天氣仍持續著。"
+    },
+    "tags": ["time", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0129",
+    "zh": ["集中（目光、注意力）", "費盡（心思）"],
+    "ex": {
+      "ja": "暗闇の中で目を凝らすと、遠くに小さな明かりが見えた。",
+      "furigana": "{暗闇|くらやみ}の{中|なか}で{目|め}を{凝|こ}らすと、{遠|とお}くに{小|ちい}さな{明|あ}かりが{見|み}えた。",
+      "target": "凝らす",
+      "en": "When I strained my eyes in the darkness, I could see a small light in the distance.",
+      "zh": "在黑暗中定睛一看，遠處有一點微弱的燈光。"
+    },
+    "tags": ["abstract", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0130",
+    "zh": ["（請）看", "（接在動詞後）試試看"],
+    "ex": {
+      "ja": "難しく考えずに、まずは自分でやってごらんなさい。",
+      "furigana": "{難|むずか}しく{考|かんが}えずに、まずは{自分|じぶん}でやってごらんなさい。",
+      "target": "ごらんなさい",
+      "en": "Don't overthink it; just try doing it yourself first.",
+      "zh": "別想得太複雜，先自己試著做做看吧。"
+    },
+    "tags": ["communication", "basic"],
+    "freq": 2,
+    "note": "Polite command form of ご覧になる (also written ご覧なさい), used by parents or teachers to someone younger; after a て-form it means 'try doing'."
+  },
+  {
+    "id": "n1-v-0131",
+    "zh": ["孤立"],
+    "ex": {
+      "ja": "大雨で道路が通れなくなり、山の中の村が孤立した。",
+      "furigana": "{大雨|おおあめ}で{道路|どうろ}が{通|とお}れなくなり、{山|やま}の{中|なか}の{村|むら}が{孤立|こりつ}した。",
+      "target": "孤立した",
+      "en": "Heavy rain made the roads impassable, cutting off a village in the mountains.",
+      "zh": "大雨導致道路無法通行，山中的村落因此對外孤立。"
+    },
+    "tags": ["society", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0132",
+    "zh": ["（吃過苦頭而）不敢再…", "學乖、得到教訓"],
+    "ex": {
+      "ja": "前に飲みすぎて失敗したのに、彼は懲りずにまた朝まで飲んでいた。",
+      "furigana": "{前|まえ}に{飲|の}みすぎて{失敗|しっぱい}したのに、{彼|かれ}は{懲|こ}りずにまた{朝|あさ}まで{飲|の}んでいた。",
+      "target": "懲りずに",
+      "en": "He'd gotten into trouble before by drinking too much, but he didn't learn his lesson and was drinking until morning again.",
+      "zh": "他之前喝太多出過糗，卻還是不學乖，又喝到天亮。"
+    },
+    "tags": ["feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0133",
+    "zh": ["（肌肉）僵硬、痠痛", "熱中、著迷", "講究、精緻"],
+    "ex": {
+      "ja": "一日中パソコンに向かっていたら、肩がすっかり凝ってしまった。",
+      "furigana": "{一日中|いちにちじゅう}パソコンに{向|む}かっていたら、{肩|かた}がすっかり{凝|こ}ってしまった。",
+      "target": "凝って",
+      "en": "After sitting at the computer all day, my shoulders got really stiff.",
+      "zh": "整天對著電腦，肩膀變得非常僵硬痠痛。"
+    },
+    "tags": ["body", "health"],
+    "freq": 1,
+    "en": ["to become stiff (of muscles)", "to be absorbed in, to be into (a hobby)", "to be elaborate (as 凝った)"],
+    "note": "The imported glosses only give 'to become stiff'. 凝る is just as common for 'to be into' (釣りに凝る) and in 凝った 'elaborate, fancy' (凝った料理)."
+  },
+  {
+    "id": "n1-v-0134",
+    "zh": ["耐心、毅力"],
+    "ex": {
+      "ja": "細かい部品を一つずつ組み立てるのは、根気のいる作業だ。",
+      "furigana": "{細|こま}かい{部品|ぶひん}を{一|ひと}つずつ{組|く}み{立|た}てるのは、{根気|こんき}のいる{作業|さぎょう}だ。",
+      "target": "根気",
+      "en": "Assembling tiny parts one by one is work that takes patience.",
+      "zh": "把細小的零件一個一個組裝起來，是需要耐心的工作。"
+    },
+    "tags": ["feelings", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0135",
+    "zh": ["根據、依據"],
+    "ex": {
+      "ja": "根拠のないうわさを、そのまま信じてはいけない。",
+      "furigana": "{根拠|こんきょ}のないうわさを、そのまま{信|しん}じてはいけない。",
+      "target": "根拠",
+      "en": "You shouldn't simply believe groundless rumors.",
+      "zh": "不可以輕信沒有根據的傳聞。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0136",
+    "zh": ["混血"],
+    "ex": {
+      "ja": "彼は日本人とブラジル人の混血で、二つの文化の中で育った。",
+      "furigana": "{彼|かれ}は{日本人|にほんじん}とブラジル{人|じん}の{混血|こんけつ}で、{二|ふた}つの{文化|ぶんか}の{中|なか}で{育|そだ}った。",
+      "target": "混血",
+      "en": "He is of mixed Japanese and Brazilian descent and grew up between two cultures.",
+      "zh": "他是日本人和巴西人的混血兒，在兩種文化中長大。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3,
+    "note": "Formal or somewhat dated for people; in conversation ハーフ / ミックス are more common."
+  },
+  {
+    "id": "n1-v-0137",
+    "zh": ["隱形眼鏡", "接觸、聯繫"],
+    "ex": {
+      "ja": "朝は時間がないので、コンタクトではなく眼鏡で出かけることが多い。",
+      "furigana": "{朝|あさ}は{時間|じかん}がないので、コンタクトではなく{眼鏡|めがね}で{出|で}かけることが{多|おお}い。",
+      "target": "コンタクト",
+      "en": "I'm short on time in the mornings, so I often go out in glasses instead of contacts.",
+      "zh": "早上時間不夠，所以我常常不戴隱形眼鏡，直接戴眼鏡出門。"
+    },
+    "tags": ["body", "daily"],
+    "freq": 2,
+    "en": ["contact lens", "contact (with someone)"]
+  },
+  {
+    "id": "n1-v-0138",
+    "zh": ["昆蟲"],
+    "ex": {
+      "ja": "夏休みになると、息子は毎日のように公園で昆虫を探している。",
+      "furigana": "{夏休|なつやす}みになると、{息子|むすこ}は{毎日|まいにち}のように{公園|こうえん}で{昆虫|こんちゅう}を{探|さが}している。",
+      "target": "昆虫",
+      "en": "Once summer vacation starts, my son is out looking for insects in the park almost every day.",
+      "zh": "一到暑假，我兒子幾乎每天都在公園裡找昆蟲。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0139",
+    "zh": ["根基、根本", "根源"],
+    "ex": {
+      "ja": "今回の事件の根底には、社会の格差の問題がある。",
+      "furigana": "{今回|こんかい}の{事件|じけん}の{根底|こんてい}には、{社会|しゃかい}の{格差|かくさ}の{問題|もんだい}がある。",
+      "target": "根底",
+      "en": "Underlying this incident is the problem of social inequality.",
+      "zh": "這次事件的根源，在於社會貧富差距的問題。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0140",
+    "zh": ["混淆、混為一談"],
+    "ex": {
+      "ja": "仕事の付き合いと友人関係を混同しないようにしている。",
+      "furigana": "{仕事|しごと}の{付|つ}き{合|あ}いと{友人|ゆうじん}{関係|かんけい}を{混同|こんどう}しないようにしている。",
+      "target": "混同しない",
+      "en": "I try not to mix up work relationships and friendships.",
+      "zh": "我盡量不把工作上的往來和朋友關係混為一談。"
+    },
+    "tags": ["abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0141",
+    "zh": ["對比、反差"],
+    "ex": {
+      "ja": "青い海と白い砂浜のコントラストが、とても美しい。",
+      "furigana": "{青|あお}い{海|うみ}と{白|しろ}い{砂浜|すなはま}のコントラストが、とても{美|うつく}しい。",
+      "target": "コントラスト",
+      "en": "The contrast between the blue sea and the white sand is beautiful.",
+      "zh": "蔚藍大海與潔白沙灘的對比非常美麗。"
+    },
+    "tags": ["describing", "colors"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0142",
+    "zh": ["控制、操控", "調節、管理"],
+    "ex": {
+      "ja": "怒りの感情をうまくコントロールするのは、簡単ではない。",
+      "furigana": "{怒|いか}りの{感情|かんじょう}をうまくコントロールするのは、{簡単|かんたん}ではない。",
+      "target": "コントロールする",
+      "en": "Keeping your anger under control isn't easy.",
+      "zh": "要好好控制憤怒的情緒並不容易。"
+    },
+    "tags": ["abstract", "feelings"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0143",
+    "zh": ["圓規", "指南針、羅盤"],
+    "ex": {
+      "ja": "算数の授業で、コンパスを使って円をかいた。",
+      "furigana": "{算数|さんすう}の{授業|じゅぎょう}で、コンパスを{使|つか}って{円|えん}をかいた。",
+      "target": "コンパス",
+      "en": "In math class, we drew circles with a compass.",
+      "zh": "數學課上，我們用圓規畫圓。"
+    },
+    "tags": ["school"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0144",
+    "zh": ["根本、根源", "基礎"],
+    "ex": {
+      "ja": "問題を根本から解決するには、制度そのものを見直す必要がある。",
+      "furigana": "{問題|もんだい}を{根本|こんぽん}から{解決|かいけつ}するには、{制度|せいど}そのものを{見直|みなお}す{必要|ひつよう}がある。",
+      "target": "根本",
+      "en": "To solve the problem at its root, the system itself needs to be reviewed.",
+      "zh": "要從根本解決問題，就必須重新檢討制度本身。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0145",
+    "zh": ["財產、財富", "（接在名詞後）…財、…物資"],
+    "ex": {
+      "ja": "彼は一代で財を成し、故郷に大きな病院を建てた。",
+      "furigana": "{彼|かれ}は{一代|いちだい}で{財|ざい}を{成|な}し、{故郷|こきょう}に{大|おお}きな{病院|びょういん}を{建|た}てた。",
+      "target": "財",
+      "en": "He built a fortune in a single generation and founded a large hospital in his hometown.",
+      "zh": "他白手起家累積了財富，並在故鄉蓋了一間大醫院。"
+    },
+    "tags": ["society", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0146",
+    "zh": ["重逢、再會"],
+    "ex": {
+      "ja": "卒業から二十年ぶりに、高校の友人たちと再会した。",
+      "furigana": "{卒業|そつぎょう}から{二十年|にじゅうねん}ぶりに、{高校|こうこう}の{友人|ゆうじん}たちと{再会|さいかい}した。",
+      "target": "再会した",
+      "en": "Twenty years after graduating, I saw my high school friends again.",
+      "zh": "畢業二十年後，我和高中同學們再次重逢。"
+    },
+    "tags": ["people", "communication"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0147",
+    "zh": ["災害", "災難"],
+    "ex": {
+      "ja": "日頃から、災害に備えて水や食料を用意しておこう。",
+      "furigana": "{日頃|ひごろ}から、{災害|さいがい}に{備|そな}えて{水|みず}や{食料|しょくりょう}を{用意|ようい}しておこう。",
+      "target": "災害",
+      "en": "Let's keep water and food on hand at all times in case of disaster.",
+      "zh": "平時就要準備好水和糧食，以防災害發生。"
+    },
+    "tags": ["nature", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0148",
+    "zh": ["細菌"],
+    "ex": {
+      "ja": "生の肉を切った包丁には細菌がつきやすいので、よく洗ってください。",
+      "furigana": "{生|なま}の{肉|にく}を{切|き}った{包丁|ほうちょう}には{細菌|さいきん}がつきやすいので、よく{洗|あら}ってください。",
+      "target": "細菌",
+      "en": "Bacteria easily get onto a knife used for raw meat, so wash it thoroughly.",
+      "zh": "切過生肉的菜刀容易沾附細菌，請仔細清洗。"
+    },
+    "tags": ["health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0149",
+    "zh": ["精細工藝、手工藝品", "（耍）花招、動手腳"],
+    "ex": {
+      "ja": "ガラス細工の店で、小さな鳥の置物を買った。",
+      "furigana": "ガラス{細工|ざいく}の{店|みせ}で、{小|ちい}さな{鳥|とり}の{置物|おきもの}を{買|か}った。",
+      "target": "細工",
+      "en": "I bought a little bird figurine at a glass craft shop.",
+      "zh": "我在玻璃工藝品店買了一個小鳥擺飾。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0150",
+    "zh": ["開採"],
+    "ex": {
+      "ja": "この地域では、かつて石炭が盛んに採掘されていた。",
+      "furigana": "この{地域|ちいき}では、かつて{石炭|せきたん}が{盛|さか}んに{採掘|さいくつ}されていた。",
+      "target": "採掘されていた",
+      "en": "Coal used to be mined extensively in this region.",
+      "zh": "這個地區過去曾大量開採煤炭。"
+    },
+    "tags": ["work", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0151",
+    "zh": ["週期、循環"],
+    "ex": {
+      "ja": "スマホは二、三年のサイクルで買い替える人が多い。",
+      "furigana": "スマホは{二|に}、{三年|さんねん}のサイクルで{買|か}い{替|か}える{人|ひと}が{多|おお}い。",
+      "target": "サイクル",
+      "en": "Many people replace their smartphones on a two- to three-year cycle.",
+      "zh": "很多人每隔兩、三年就會換一支手機。"
+    },
+    "tags": ["time", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0152",
+    "zh": ["表決"],
+    "ex": {
+      "ja": "議論が尽くされないまま、法案の採決が行われた。",
+      "furigana": "{議論|ぎろん}が{尽|つ}くされないまま、{法案|ほうあん}の{採決|さいけつ}が{行|おこな}われた。",
+      "target": "採決",
+      "en": "The bill was put to a vote before the debate had run its course.",
+      "zh": "在討論尚未充分的情況下，法案就進行了表決。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0153",
+    "zh": ["重建", "重整、重振"],
+    "ex": {
+      "ja": "倒産寸前だった会社を再建するため、新しい社長が招かれた。",
+      "furigana": "{倒産|とうさん}{寸前|すんぜん}だった{会社|かいしゃ}を{再建|さいけん}するため、{新|あたら}しい{社長|しゃちょう}が{招|まね}かれた。",
+      "target": "再建する",
+      "en": "A new president was brought in to rebuild the company, which had been on the verge of bankruptcy.",
+      "zh": "為了重整瀕臨破產的公司，請來了一位新社長。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2,
+    "note": "The hint '(temple or shrine) rebuilding' is the sense of the reading さいこん. With the list reading さいけん the word is general rebuilding or reconstruction (経営再建, 財政再建, 再建された城)."
+  },
+  {
+    "id": "n1-v-0154",
+    "zh": ["重現、再現"],
+    "ex": {
+      "ja": "この映画は、江戸時代の町並みを細部まで忠実に再現している。",
+      "furigana": "この{映画|えいが}は、{江戸|えど}{時代|じだい}の{町並|まちな}みを{細部|さいぶ}まで{忠実|ちゅうじつ}に{再現|さいげん}している。",
+      "target": "再現している",
+      "en": "This film faithfully recreates the streets of the Edo period down to the last detail.",
+      "zh": "這部電影連細節都忠實重現了江戶時代的街景。"
+    },
+    "tags": ["culture", "abstract"],
+    "freq": 2,
+    "en": ["reproduction, re-creation", "reappearance, return"],
+    "note": "The imported glosses ('reappearance; reemergence') and pos vi miss the most common use, transitive 'to reproduce, recreate' (当時の様子を再現する, 再現性)."
+  },
+  {
+    "id": "n1-v-0155",
+    "zh": ["財源", "資金來源"],
+    "ex": {
+      "ja": "新しい福祉政策を実施するには、財源の確保が欠かせない。",
+      "furigana": "{新|あたら}しい{福祉|ふくし}{政策|せいさく}を{実施|じっし}するには、{財源|ざいげん}の{確保|かくほ}が{欠|か}かせない。",
+      "target": "財源",
+      "en": "Securing funding is essential for carrying out the new welfare policy.",
+      "zh": "要實施新的福利政策，確保財源是不可或缺的。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0156",
+    "zh": ["庫存", "存貨"],
+    "ex": {
+      "ja": "あいにくこのサイズは在庫を切らしておりまして、お取り寄せになります。",
+      "furigana": "あいにくこのサイズは{在庫|ざいこ}を{切|き}らしておりまして、お{取|と}り{寄|よ}せになります。",
+      "target": "在庫",
+      "en": "Unfortunately this size is out of stock, so we'll need to order it in for you.",
+      "zh": "不巧這個尺寸目前沒有庫存，需要另外調貨。"
+    },
+    "tags": ["shopping", "work"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0157",
+    "zh": ["收支、盈虧", "划算、有利潤"],
+    "ex": {
+      "ja": "利用者が少なく採算が合わないため、そのバス路線は廃止された。",
+      "furigana": "{利用者|りようしゃ}が{少|すく}なく{採算|さいさん}が{合|あ}わないため、そのバス{路線|ろせん}は{廃止|はいし}された。",
+      "target": "採算",
+      "en": "With too few passengers to make it pay, the bus route was discontinued.",
+      "zh": "由於搭乘人數少、入不敷出，那條公車路線被停駛了。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2,
+    "en": ["profitability", "balance of costs and income"],
+    "note": "Almost always in 採算が合う / 採算が取れる 'to pay, to be profitable'; plain 'profit' is 利益."
+  },
+  {
+    "id": "n1-v-0158",
+    "zh": ["尺寸、大小", "（衣服等的）號碼"],
+    "ex": {
+      "ja": "この靴はデザインは気に入ったが、サイズが合わなかった。",
+      "furigana": "この{靴|くつ}はデザインは{気|き}に{入|い}ったが、サイズが{合|あ}わなかった。",
+      "target": "サイズ",
+      "en": "I liked the design of these shoes, but they weren't my size.",
+      "zh": "我喜歡這雙鞋的設計，但尺寸不合。"
+    },
+    "tags": ["shopping", "clothing"],
+    "freq": 1,
+    "note": "Basic loanword that learners meet long before N1; it is not in the N5–N2 lists, so it lands here."
+  },
+  {
+    "id": "n1-v-0159",
+    "zh": ["播放", "再生、重生", "回收再利用"],
+    "ex": {
+      "ja": "この動画は、公開から一週間で百万回以上再生された。",
+      "furigana": "この{動画|どうが}は、{公開|こうかい}から{一週間|いっしゅうかん}で{百万回|ひゃくまんかい}{以上|いじょう}{再生|さいせい}された。",
+      "target": "再生された",
+      "en": "This video was played more than a million times in the week after it was posted.",
+      "zh": "這支影片上傳一週，播放次數就超過一百萬次。"
+    },
+    "tags": ["technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0160",
+    "zh": ["財政"],
+    "ex": {
+      "ja": "国の財政が厳しい中、税金の使い道が問われている。",
+      "furigana": "{国|くに}の{財政|ざいせい}が{厳|きび}しい{中|なか}、{税金|ぜいきん}の{使|つか}い{道|みち}が{問|と}われている。",
+      "target": "財政",
+      "en": "With national finances under strain, how tax money is spent is being called into question.",
+      "zh": "在國家財政吃緊的情況下，稅金的用途受到質疑。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0161",
+    "zh": ["最好、最佳", "全力"],
+    "ex": {
+      "ja": "結果はどうであれ、最善を尽くしたので悔いはない。",
+      "furigana": "{結果|けっか}はどうであれ、{最善|さいぜん}を{尽|つ}くしたので{悔|く}いはない。",
+      "target": "最善",
+      "en": "Whatever the result, I did my very best, so I have no regrets.",
+      "zh": "無論結果如何，我已經盡了全力，所以沒有遺憾。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0162",
+    "zh": ["採納、通過", "選用"],
+    "ex": {
+      "ja": "国連総会で、気候変動に関する決議が採択された。",
+      "furigana": "{国連|こくれん}{総会|そうかい}で、{気候|きこう}{変動|へんどう}に{関|かん}する{決議|けつぎ}が{採択|さいたく}された。",
+      "target": "採択された",
+      "en": "A resolution on climate change was adopted at the UN General Assembly.",
+      "zh": "聯合國大會通過了一項有關氣候變遷的決議。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0163",
+    "zh": ["栽培、種植"],
+    "ex": {
+      "ja": "ベランダでトマトやハーブを栽培している。",
+      "furigana": "ベランダでトマトやハーブを{栽培|さいばい}している。",
+      "target": "栽培している",
+      "en": "I grow tomatoes and herbs on my balcony.",
+      "zh": "我在陽台種番茄和香草。"
+    },
+    "tags": ["nature", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0164",
+    "zh": ["復發", "再次發生"],
+    "ex": {
+      "ja": "会社は、同じような事故の再発を防ぐための対策を発表した。",
+      "furigana": "{会社|かいしゃ}は、{同|おな}じような{事故|じこ}の{再発|さいはつ}を{防|ふせ}ぐための{対策|たいさく}を{発表|はっぴょう}した。",
+      "target": "再発",
+      "en": "The company announced measures to prevent a similar accident from happening again.",
+      "zh": "公司發表了防止類似事故再次發生的對策。"
+    },
+    "tags": ["society", "health"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0165",
+    "zh": ["細胞"],
+    "ex": {
+      "ja": "人間の体は、数十兆個もの細胞からできている。",
+      "furigana": "{人間|にんげん}の{体|からだ}は、{数十兆|すうじゅっちょう}{個|こ}もの{細胞|さいぼう}からできている。",
+      "target": "細胞",
+      "en": "The human body is made up of tens of trillions of cells.",
+      "zh": "人體是由數十兆個細胞所構成。"
+    },
+    "tags": ["body"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0166",
+    "zh": ["採用、採納", "錄用、僱用"],
+    "ex": {
+      "ja": "今年は、新卒の社員を三十人採用する予定だ。",
+      "furigana": "{今年|ことし}は、{新卒|しんそつ}の{社員|しゃいん}を{三十人|さんじゅうにん}{採用|さいよう}する{予定|よてい}だ。",
+      "target": "採用する",
+      "en": "This year we plan to hire thirty new graduates.",
+      "zh": "今年預計錄用三十名應屆畢業的新進員工。"
+    },
+    "tags": ["work"],
+    "freq": 1,
+    "en": ["adoption (of an idea or method)", "employment, hiring", "use, acceptance"],
+    "note": "The imported glosses miss 'hiring' (社員を採用する, 採用試験), one of the two main senses."
+  },
+  {
+    "id": "n1-v-0167",
+    "zh": ["遮擋、擋住", "打斷（話）"],
+    "ex": {
+      "ja": "彼は私の話を遮って、自分の意見を話し始めた。",
+      "furigana": "{彼|かれ}は{私|わたし}の{話|はなし}を{遮|さえぎ}って、{自分|じぶん}の{意見|いけん}を{話|はな}し{始|はじ}めた。",
+      "target": "遮って",
+      "en": "He cut me off and started giving his own opinion.",
+      "zh": "他打斷我的話，開始講起自己的意見。"
+    },
+    "tags": ["communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0168",
+    "zh": ["（鳥）鳴叫、啁啾"],
+    "ex": {
+      "ja": "春の朝、庭の木で小鳥がさえずる声で目が覚めた。",
+      "furigana": "{春|はる}の{朝|あさ}、{庭|にわ}の{木|き}で{小鳥|ことり}がさえずる{声|こえ}で{目|め}が{覚|さ}めた。",
+      "target": "さえずる",
+      "en": "One spring morning, I woke up to birds singing in a tree in the garden.",
+      "zh": "春天的早晨，我被院子樹上小鳥的啁啾聲喚醒。"
+    },
+    "tags": ["animals", "nature"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0169",
+    "zh": ["清澈、鮮明", "（頭腦）清醒、敏銳", "（技術）高超"],
+    "ex": {
+      "ja": "コーヒーを飲みすぎたせいか、夜中になっても目が冴えて眠れない。",
+      "furigana": "コーヒーを{飲|の}みすぎたせいか、{夜中|よなか}になっても{目|め}が{冴|さ}えて{眠|ねむ}れない。",
+      "target": "冴えて",
+      "en": "Maybe because I drank too much coffee, I'm still wide awake in the middle of the night and can't sleep.",
+      "zh": "大概是咖啡喝太多了，到了半夜還是很清醒，睡不著。"
+    },
+    "tags": ["describing", "body"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0170",
+    "zh": ["竿子、竹竿", "釣竿"],
+    "ex": {
+      "ja": "天気がいいので、布団を物干し竿にかけて干した。",
+      "furigana": "{天気|てんき}がいいので、{布団|ふとん}を{物干|ものほ}し{竿|ざお}にかけて{干|ほ}した。",
+      "target": "竿",
+      "en": "The weather was nice, so I hung the futon over the laundry pole to air out.",
+      "zh": "天氣很好，所以我把棉被掛在曬衣竿上曬。"
+    },
+    "tags": ["home", "daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0171",
+    "zh": ["繁榮、興盛"],
+    "ex": {
+      "ja": "この港町は、江戸時代に貿易で栄えた。",
+      "furigana": "この{港町|みなとまち}は、{江戸|えど}{時代|じだい}に{貿易|ぼうえき}で{栄|さか}えた。",
+      "target": "栄えた",
+      "en": "This port town prospered through trade in the Edo period.",
+      "zh": "這座港口城鎮在江戶時代因貿易而繁榮。"
+    },
+    "tags": ["society", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0172",
+    "zh": ["差額、差價"],
+    "ex": {
+      "ja": "グリーン車に変更する場合は、差額をお支払いいただきます。",
+      "furigana": "グリーン{車|しゃ}に{変更|へんこう}する{場合|ばあい}は、{差額|さがく}をお{支払|しはら}いいただきます。",
+      "target": "差額",
+      "en": "If you change to the Green Car, you'll need to pay the difference.",
+      "zh": "如果要改搭商務車廂，需要補繳差額。"
+    },
+    "tags": ["shopping", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-0173",
+    "zh": ["（日本酒用的）酒杯"],
+    "ex": {
+      "ja": "結婚式で、新郎新婦は杯を交わして夫婦の誓いを立てた。",
+      "furigana": "{結婚式|けっこんしき}で、{新郎|しんろう}{新婦|しんぷ}は{杯|さかずき}を{交|か}わして{夫婦|ふうふ}の{誓|ちか}いを{立|た}てた。",
+      "target": "杯",
+      "en": "At the wedding, the bride and groom exchanged cups of sake and made their vows as husband and wife.",
+      "zh": "在婚禮上，新郎新娘互相交杯，立下夫妻的誓言。"
+    },
+    "tags": ["culture", "food"],
+    "freq": 3,
+    "note": "Also written 盃. Same kanji as the N5 counter 〜杯 (はい, n5-v-0516), so learners may misread it; the reading here is さかずき."
+  },
+  {
+    "id": "n1-v-0174",
+    "zh": ["倒立"],
+    "ex": {
+      "ja": "娘は体操教室に通い始めて、逆立ちができるようになった。",
+      "furigana": "{娘|むすめ}は{体操|たいそう}{教室|きょうしつ}に{通|かよ}い{始|はじ}めて、{逆立|さかだ}ちができるようになった。",
+      "target": "逆立ち",
+      "en": "After she started going to gymnastics class, my daughter learned to do a handstand.",
+      "zh": "女兒開始上體操課後，學會倒立了。"
+    },
+    "tags": ["hobbies", "body"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-0175",
+    "zh": ["先前、之前", "預先"],
+    "ex": {
+      "ja": "さきに述べたとおり、この計画には大きな問題がある。",
+      "furigana": "さきに{述|の}べたとおり、この{計画|けいかく}には{大|おお}きな{問題|もんだい}がある。",
+      "target": "さきに",
+      "en": "As stated earlier, there is a serious problem with this plan.",
+      "zh": "如前所述，這項計畫有很大的問題。"
+    },
+    "tags": ["time"],
+    "freq": 2,
+    "note": "Same word as 先 (さき) + に; usually written 先に. The 'previously' sense listed here is written style (さきに述べたように); 先に 'first, ahead' is everyday and much easier."
+  },
+  {
+    "id": "n1-v-0176",
+    "zh": ["詐欺、詐騙"],
+    "ex": {
+      "ja": "高齢者を狙った特殊詐欺の被害が、あとを絶たない。",
+      "furigana": "{高齢者|こうれいしゃ}を{狙|ねら}った{特殊|とくしゅ}{詐欺|さぎ}の{被害|ひがい}が、あとを{絶|た}たない。",
+      "target": "詐欺",
+      "en": "There is no end to scams targeting elderly people.",
+      "zh": "以高齡者為目標的詐騙案件層出不窮。"
+    },
+    "tags": ["society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0177",
+    "zh": ["削減、刪減", "縮減"],
+    "ex": {
+      "ja": "会社は経費を削減するため、出張を減らすことにした。",
+      "furigana": "{会社|かいしゃ}は{経費|けいひ}を{削減|さくげん}するため、{出張|しゅっちょう}を{減|へ}らすことにした。",
+      "target": "削減する",
+      "en": "To cut costs, the company decided to reduce business trips.",
+      "zh": "公司為了削減開支，決定減少出差。"
+    },
+    "tags": ["work", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0178",
+    "zh": ["錯誤", "（認知上的）差錯"],
+    "ex": {
+      "ja": "試行錯誤を重ねて、ようやく満足のいく味にたどり着いた。",
+      "furigana": "{試行|しこう}{錯誤|さくご}を{重|かさ}ねて、ようやく{満足|まんぞく}のいく{味|あじ}にたどり{着|つ}いた。",
+      "target": "錯誤",
+      "en": "After a lot of trial and error, I finally arrived at a flavor I was happy with.",
+      "zh": "經過反覆嘗試與修正，終於調出令人滿意的味道。"
+    },
+    "tags": ["abstract"],
+    "freq": 2,
+    "note": "Mostly met in compounds: 試行錯誤 'trial and error', 時代錯誤 'anachronism'. On its own the everyday words are 間違い / 誤り."
+  },
+  {
+    "id": "n1-v-0179",
+    "zh": ["作戰", "策略、戰術"],
+    "ex": {
+      "ja": "後半に向けて、監督は作戦を大きく変えた。",
+      "furigana": "{後半|こうはん}に{向|む}けて、{監督|かんとく}は{作戦|さくせん}を{大|おお}きく{変|か}えた。",
+      "target": "作戦",
+      "en": "Heading into the second half, the coach made big changes to the game plan.",
+      "zh": "為了下半場，教練大幅調整了戰術。"
+    },
+    "tags": ["hobbies", "abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-0180",
+    "zh": ["叫喊、吶喊", "呼聲、心聲"],
+    "ex": {
+      "ja": "この小説には、戦争で家族を失った人々の心の叫びが描かれている。",
+      "furigana": "この{小説|しょうせつ}には、{戦争|せんそう}で{家族|かぞく}を{失|うしな}った{人々|ひとびと}の{心|こころ}の{叫|さけ}びが{描|えが}かれている。",
+      "target": "叫び",
+      "en": "This novel portrays the cries from the heart of people who lost their families in the war.",
+      "zh": "這本小說描繪了在戰爭中失去家人的人們內心的吶喊。"
+    },
+    "tags": ["feelings", "communication"],
+    "freq": 2
+  }
+]
