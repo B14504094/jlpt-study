@@ -1,0 +1,502 @@
+[
+  {
+    "id": "n1-rd-001",
+    "format": "short",
+    "title": { "en": "Same-day shipping: a new deadline", "zhHant": "當日出貨截止時間變更" },
+    "text": [
+      "{以下|いか}は、ある{会社|かいしゃ}が{取引先|とりひきさき}に{送|おく}った{文書|ぶんしょ}である。",
+      "{取引先|とりひきさき}{各位|かくい}",
+      "{出荷|しゅっか}{体制|たいせい}{変更|へんこう}のお{知|し}らせ",
+      "{平素|へいそ}は{格別|かくべつ}のご{高配|こうはい}を{賜|たまわ}り、{厚|あつ}く{御礼|おんれい}{申|もう}し{上|あ}げます。",
+      "さて、{弊社|へいしゃ}ではこれまで{正午|しょうご}までのご{注文|ちゅうもん}を{当日中|とうじつちゅう}に{出荷|しゅっか}してまいりましたが、{物流|ぶつりゅう}{業界|ぎょうかい}の{人手|ひとで}{不足|ぶそく}により、この{体制|たいせい}の{維持|いじ}が{難|むずか}しくなりました。つきましては、4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます。それ{以降|いこう}のご{注文|ちゅうもん}は{翌|よく}{営業日|えいぎょうび}の{出荷|しゅっか}となります。",
+      "なお、{送料|そうりょう}に{変更|へんこう}はございません。お{急|いそ}ぎの{際|さい}は、{担当者|たんとうしゃ}までご{相談|そうだん}ください。",
+      "ご{不便|ふべん}をおかけいたしますが、{何|なに}とぞご{理解|りかい}のほどお{願|ねが}い{申|もう}し{上|あ}げます。",
+      "{株式会社|かぶしきがいしゃ}みなと{物産|ぶっさん}{営業部|えいぎょうぶ}"
+    ],
+    "translation": {
+      "en": "The following is a document a company sent to its business partners.\nTo all our business partners\nNotice of a change to our shipping arrangements\nWe are deeply grateful for your continued kind consideration.\nUntil now, we have shipped all orders received by noon on the same day. However, because of the labor shortage in the logistics industry, it has become difficult to keep up this arrangement. Accordingly, from April 1 the deadline for same-day shipping will be 10 a.m. Orders received after that will be shipped on the next business day.\nPlease note that there is no change to shipping charges. If you need an order urgently, please talk to the person in charge of your account.\nWe apologize for the inconvenience and ask for your understanding.\nMinato Bussan Co., Ltd., Sales Department",
+      "zhHant": "以下是某家公司寄給客戶的文件。\n各位客戶\n出貨作業變更通知\n平日承蒙各位特別關照，謹此致上深深的謝意。\n本公司過去都是將中午以前收到的訂單於當天出貨，但由於物流業人力不足，已難以維持這樣的作業方式。因此，自4月1日起，當日出貨的截止時間將改為上午10點。10點以後的訂單，將於下一個營業日出貨。\n此外，運費沒有任何變更。如有急件，請與負責人員商量。\n造成不便，敬請見諒。\n港物產股份有限公司　業務部"
+    },
+    "glossary": [
+      { "ja": "{取引先|とりひきさき}{各位|かくい}", "meaning": { "en": "to all our business partners (heading of a notice)", "zhHant": "各位客戶（通知的稱呼）" } },
+      { "ja": "{平素|へいそ}", "meaning": { "en": "usually, always (formal)", "zhHant": "平日、平時（正式用語）" } },
+      { "ja": "ご{高配|こうはい}", "meaning": { "en": "your kind consideration (formal)", "zhHant": "您的關照（正式用語）" } },
+      { "ja": "{人手|ひとで}{不足|ぶそく}", "meaning": { "en": "labor shortage", "zhHant": "人力不足" } },
+      { "ja": "{締|し}め{切|き}り", "meaning": { "en": "deadline", "zhHant": "截止時間" } },
+      { "ja": "{翌|よく}{営業日|えいぎょうび}", "meaning": { "en": "the next business day", "zhHant": "下一個營業日" } }
+    ],
+    "questions": [
+      {
+        "q": "この{文書|ぶんしょ}で{最|もっと}も{伝|つた}えたいことは{何|なに}か。",
+        "options": [
+          "{人手|ひとで}{不足|ぶそく}のため、4{月|がつ}1{日|ついたち}から{当日|とうじつ}{出荷|しゅっか}をやめることになった。",
+          "4{月|がつ}1{日|ついたち}から、{当日|とうじつ}{出荷|しゅっか}してもらうには{午前|ごぜん}10{時|じ}までに{注文|ちゅうもん}する{必要|ひつよう}がある。",
+          "{物流|ぶつりゅう}の{費用|ひよう}が{上|あ}がったため、4{月|がつ}1{日|ついたち}から{送料|そうりょう}を{見直|みなお}すことになった。",
+          "{急|いそ}ぎの{注文|ちゅうもん}は、4{月|がつ}1{日|ついたち}{以降|いこう}も{正午|しょうご}まで{受|う}け{付|つ}けることになった。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "The main point is the new deadline: 4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます, so a customer who wants same-day shipping must order by 10 a.m. Same-day shipping is not being stopped; only its deadline moves from noon to 10. The letter says {送料|そうりょう}に{変更|へんこう}はございません, so shipping charges are not being revised. For urgent orders it only says to consult the person in charge; it never promises that orders will still be accepted until noon.",
+          "zhHant": "重點是新的截止時間：「4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます」，想當天出貨就必須在上午10點前下單。當日出貨並沒有取消，只是截止時間從中午提前到10點。文中寫著「{送料|そうりょう}に{変更|へんこう}はございません」，所以運費不會調整。關於急件，文中只說請與負責人員商量，並沒有保證仍然接受中午以前的訂單。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-002",
+    "format": "short",
+    "title": { "en": "AI tools and student reports", "zhHant": "學生報告與生成式AI" },
+    "text": [
+      "{以下|いか}は、ある{大学|だいがく}が{学生|がくせい}に{向|む}けて{出|だ}した{通知|つうち}である。",
+      "レポート{等|とう}における{生成|せいせい}AIの{利用|りよう}について",
+      "{本学|ほんがく}では、{生成|せいせい}AIの{利用|りよう}を{一律|いちりつ}に{禁止|きんし}することはしない。ただし、{利用|りよう}を{認|みと}めるか{否|いな}か、また{認|みと}める{範囲|はんい}については、{各|かく}{授業|じゅぎょう}の{担当|たんとう}{教員|きょういん}の{判断|はんだん}に{委|ゆだ}ねるものとする。",
+      "{利用|りよう}が{認|みと}められている{授業|じゅぎょう}であっても、AIが{作成|さくせい}した{文章|ぶんしょう}をそのまま{自分|じぶん}の{文章|ぶんしょう}として{提出|ていしゅつ}することは、{不正|ふせい}{行為|こうい}とみなす。AIを{利用|りよう}した{場合|ばあい}は、どの{部分|ぶぶん}にどのように{用|もち}いたかをレポートの{末尾|まつび}に{明記|めいき}すること。",
+      "なお、{利用|りよう}の{可否|かひ}が{授業|じゅぎょう}の{資料|しりょう}に{示|しめ}されていない{場合|ばあい}は、{必|かなら}ず{事前|じぜん}に{担当|たんとう}{教員|きょういん}に{確認|かくにん}すること。",
+      "{教務課|きょうむか}"
+    ],
+    "translation": {
+      "en": "The following is a notice that a university issued to its students.\nOn the use of generative AI in reports and similar work\nThis university will not impose a blanket ban on the use of generative AI. However, whether to allow it, and to what extent, is left to the judgment of the teacher in charge of each class.\nEven in classes where its use is allowed, submitting text produced by AI, unchanged, as your own writing will be regarded as misconduct. If you use AI, state clearly at the end of the report which parts you used it for and how.\nIf the class materials do not say whether its use is allowed, be sure to check with the teacher in charge beforehand.\nAcademic Affairs Office",
+      "zhHant": "以下是某所大學發給學生的通知。\n關於在報告等作業中使用生成式AI\n本校不會一律禁止使用生成式AI。但是，是否允許使用以及允許的範圍，交由各課程的授課教師判斷。\n即使是允許使用的課程，將AI寫出的文章直接當作自己的文章繳交，也將視為作弊行為。使用AI時，必須在報告最後清楚註明在哪些部分、以什麼方式使用。\n此外，如果課程資料中沒有寫明是否可以使用，請務必事先向授課教師確認。\n教務處"
+    },
+    "glossary": [
+      { "ja": "{一律|いちりつ}に", "meaning": { "en": "uniformly, across the board", "zhHant": "一律、全面地" } },
+      { "ja": "{委|ゆだ}ねる", "meaning": { "en": "to leave (a decision) to", "zhHant": "交由、委託" } },
+      { "ja": "{不正|ふせい}{行為|こうい}", "meaning": { "en": "misconduct, cheating", "zhHant": "不正當行為、作弊" } },
+      { "ja": "{末尾|まつび}", "meaning": { "en": "the end (of a document)", "zhHant": "末尾、最後" } },
+      { "ja": "{明記|めいき}", "meaning": { "en": "stating clearly in writing", "zhHant": "清楚註明" } },
+      { "ja": "{可否|かひ}", "meaning": { "en": "whether something is allowed or not", "zhHant": "可否、是否可以" } }
+    ],
+    "questions": [
+      {
+        "q": "この{通知|つうち}の{内容|ないよう}と{合|あ}っているものはどれか。",
+        "options": [
+          "{大学|だいがく}として{生成|せいせい}AIの{利用|りよう}を{禁止|きんし}したので、どの{授業|じゅぎょう}でも{使|つか}ってはいけない。",
+          "{担当|たんとう}{教員|きょういん}が{認|みと}めた{授業|じゅぎょう}では、AIが{書|か}いた{文章|ぶんしょう}をそのまま{提出|ていしゅつ}してもよい。",
+          "{授業|じゅぎょう}の{資料|しりょう}に{利用|りよう}の{可否|かひ}が{書|か}かれていなければ、{自由|じゆう}に{利用|りよう}してよい。",
+          "AIの{利用|りよう}が{認|みと}められている{授業|じゅぎょう}でも、{使|つか}った{部分|ぶぶん}と{使|つか}い{方|かた}をレポートに{書|か}く{必要|ひつよう}がある。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The notice says that even in classes where AI is allowed, students must state at the end of the report which parts they used it for and how: どの{部分|ぶぶん}にどのように{用|もち}いたかをレポートの{末尾|まつび}に{明記|めいき}すること. The university does not ban AI across the board ({一律|いちりつ}に{禁止|きんし}することはしない). Handing in AI text as it is counts as misconduct even when the teacher allows AI. And if the materials say nothing, students must ask the teacher first; they may not decide for themselves that it is allowed.",
+          "zhHant": "通知寫道，即使是允許使用AI的課程，也必須「どの{部分|ぶぶん}にどのように{用|もち}いたかをレポートの{末尾|まつび}に{明記|めいき}すること」。大學並沒有全面禁止，文中說「{一律|いちりつ}に{禁止|きんし}することはしない」。就算教師允許使用AI，把AI寫的文章直接交出去仍算作弊。如果資料中沒有寫明，學生必須先向教師確認，不能自己認定可以自由使用。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-003",
+    "format": "short",
+    "title": { "en": "A word at the checkout", "zhHant": "收銀台前的一句話" },
+    "text": [
+      "{近所|きんじょ}のスーパーにセルフレジが{導入|どうにゅう}されて{半年|はんとし}になる。{行列|ぎょうれつ}は{短|みじか}くなり、{店|みせ}にとっても{客|きゃく}にとっても{便利|べんり}になったのは{確|たし}かだ。ただ、ひとつ{気|き}になっていることがある。{以前|いぜん}、レジで{毎朝|まいあさ}のように{店員|てんいん}と{言葉|ことば}を{交|か}わしていた{一人暮|ひとりぐ}らしの{年配|ねんぱい}の{客|きゃく}たちの{姿|すがた}を、あまり{見|み}かけなくなったのだ。「{今日|きょう}は{冷|ひ}えますね」という{一言|ひとこと}は、ある{人|ひと}にとっては、その{日|ひ}{交|か}わす{唯一|ゆいいつ}の{会話|かいわ}だったのかもしれない。{効率化|こうりつか}に{反対|はんたい}するつもりはない。しかし、{数字|すうじ}に{表|あらわ}れないものまで{一緒|いっしょ}に{削|けず}ってはいないか、{時|とき}には{立|た}ち{止|ど}まって{考|かんが}えてみる{必要|ひつよう}があるだろう。"
+    ],
+    "translation": {
+      "en": "It has been six months since the supermarket near me introduced self-checkout machines. The lines have become shorter, and it has certainly become more convenient for both the store and its customers. There is one thing that bothers me, though. I rarely see the elderly customers who live alone and who used to chat with the cashiers almost every morning. For some of them, a single remark such as “It's chilly today, isn't it?” may have been the only conversation they had all day. I have no intention of opposing efficiency. Still, now and then we need to stop and ask ourselves whether, along with everything else, we are cutting away things that do not show up in the numbers.",
+      "zhHant": "附近的超市引進自助結帳機已經半年了。排隊的人龍變短了，對店家和顧客來說確實都更方便了。不過，有一件事讓我放心不下。以前幾乎每天早上都會在收銀台跟店員聊上幾句的獨居年長顧客，現在已經不太看得到了。「今天好冷喔」這樣一句話，對某些人來說，也許是那一天唯一的一段對話。我並不打算反對提升效率。但是，我們是不是連數字上看不出來的東西也一起削減掉了？有時候我們有必要停下腳步想一想。"
+    },
+    "glossary": [
+      { "ja": "セルフレジ", "meaning": { "en": "self-checkout machine", "zhHant": "自助結帳機" } },
+      { "ja": "{言葉|ことば}を{交|か}わして", "meaning": { "en": "exchanging a few words", "zhHant": "交談、聊幾句" } },
+      { "ja": "{年配|ねんぱい}", "meaning": { "en": "elderly, older", "zhHant": "年長、上了年紀" } },
+      { "ja": "{唯一|ゆいいつ}", "meaning": { "en": "the only", "zhHant": "唯一" } },
+      { "ja": "{効率化|こうりつか}", "meaning": { "en": "making things more efficient", "zhHant": "提升效率" } },
+      { "ja": "{削|けず}って", "meaning": { "en": "cutting (away)", "zhHant": "削減" } }
+    ],
+    "questions": [
+      {
+        "q": "{筆者|ひっしゃ}が{最|もっと}も{言|い}いたいことは{何|なに}か。",
+        "options": [
+          "{効率化|こうりつか}を{進|すす}める{際|さい}には、{数字|すうじ}では{測|はか}れない{価値|かち}が{失|うしな}われていないか{考|かんが}えるべきだ。",
+          "{一人暮|ひとりぐ}らしの{年配|ねんぱい}の{客|きゃく}のために、セルフレジは{廃止|はいし}したほうがよい。",
+          "セルフレジで{便利|べんり}になったが、{客|きゃく}どうしが{言葉|ことば}を{交|か}わす{機会|きかい}が{減|へ}ったのは{残念|ざんねん}だ。",
+          "{年配|ねんぱい}の{客|きゃく}は{機械|きかい}の{操作|そうさ}が{苦手|にがて}なので、{店員|てんいん}が{手伝|てつだ}うべきだ。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "The writer's point comes at the end: {数字|すうじ}に{表|あらわ}れないものまで{一緒|いっしょ}に{削|けず}ってはいないか…{考|かんが}えてみる{必要|ひつよう}がある. The lost morning chat is an example of such a thing. The writer clearly says {効率化|こうりつか}に{反対|はんたい}するつもりはない, so calling for the machines to be removed goes too far. The conversation the writer misses was with the cashiers ({店員|てんいん}と{言葉|ことば}を{交|か}わしていた), not between customers, and nothing is said about older people finding the machines hard to use.",
+          "zhHant": "作者的主張在最後：「{数字|すうじ}に{表|あらわ}れないものまで{一緒|いっしょ}に{削|けず}ってはいないか…{考|かんが}えてみる{必要|ひつよう}がある」。早上在收銀台的閒聊，就是這種東西的例子。作者明確表示「{効率化|こうりつか}に{反対|はんたい}するつもりはない」，所以主張廢除自助結帳機說得太過頭了。作者惋惜的是「{店員|てんいん}と{言葉|ことば}を{交|か}わしていた」，也就是和店員的對話，不是顧客之間的對話；文中也沒有提到年長者不會操作機器。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-004",
+    "format": "short",
+    "title": { "en": "The vague power of a set phrase", "zhHant": "一句客套話的模糊力量" },
+    "text": [
+      "{日本語|にほんご}を{学|まな}ぶ{留学生|りゅうがくせい}から、「よろしくお{願|ねが}いします」は{結局|けっきょく}{何|なに}をお{願|ねが}いしているのか、と{尋|たず}ねられたことがある。{改|あらた}めて{考|かんが}えると、{答|こた}えに{窮|きゅう}する。この{言葉|ことば}は、{何|なに}を、どのようにしてほしいのかを{一切|いっさい}{語|かた}らない。だが、それこそがこの{言葉|ことば}の{働|はたら}きなのではないか。{内容|ないよう}を{限定|げんてい}しないからこそ、これから{先|さき}に{起|お}こりうるあらゆることを、まとめて{相手|あいて}に{託|たく}すことができる。{言|い}い{換|か}えれば、それは{具体的|ぐたいてき}な{依頼|いらい}というより、{関係|かんけい}を{始|はじ}めようという{意思|いし}{表示|ひょうじ}なのである。{曖昧|あいまい}さは、ここでは{欠点|けってん}ではなく、むしろ{機能|きのう}なのだ。"
+    ],
+    "translation": {
+      "en": "A student from abroad who was learning Japanese once asked me what, in the end, you are asking for when you say “yoroshiku onegai shimasu.” When I thought about it again, I was at a loss for an answer. The phrase says nothing at all about what you want the other person to do, or how. But isn't that precisely what the phrase does? Because it does not limit its content, it lets you entrust to the other person, all at once, everything that may happen from now on. In other words, it is less a concrete request than a declaration that you wish to begin a relationship. Here, vagueness is not a weakness; if anything, it is the phrase's function.",
+      "zhHant": "曾經有位學日文的留學生問我：「yoroshiku onegai shimasu」說到底是在拜託什麼？重新想想，我竟答不上來。這句話完全沒有說明希望對方做什麼、怎麼做。然而，這不正是這句話的作用嗎？正因為不限定內容，才能把今後可能發生的一切，一併託付給對方。換句話說，與其說它是具體的請託，不如說是表示「我們開始建立關係吧」的意思。在這裡，模糊不是缺點，反而是一種功能。"
+    },
+    "glossary": [
+      { "ja": "{答|こた}えに{窮|きゅう}する", "meaning": { "en": "to be at a loss for an answer", "zhHant": "答不上來、無言以對" } },
+      { "ja": "{一切|いっさい}", "meaning": { "en": "(not) at all", "zhHant": "完全（不）、一概（不）" } },
+      { "ja": "{限定|げんてい}", "meaning": { "en": "limiting, restricting", "zhHant": "限定" } },
+      { "ja": "{託|たく}す", "meaning": { "en": "to entrust", "zhHant": "託付" } },
+      { "ja": "{意思|いし}{表示|ひょうじ}", "meaning": { "en": "expression of one's intention", "zhHant": "意思表示、表明意願" } },
+      { "ja": "{曖昧|あいまい}さ", "meaning": { "en": "vagueness", "zhHant": "模糊、曖昧" } }
+    ],
+    "questions": [
+      {
+        "q": "「それこそがこの{言葉|ことば}の{働|はたら}きなのではないか」とあるが、「それ」は{何|なに}を{指|さ}しているか。",
+        "options": [
+          "{留学生|りゅうがくせい}に{意味|いみ}を{尋|たず}ねられても、うまく{答|こた}えられないこと。",
+          "{相手|あいて}と{関係|かんけい}を{始|はじ}めようという{意思|いし}を{示|しめ}すこと。",
+          "{何|なに}をどうしてほしいのかを{具体的|ぐたいてき}に{言|い}わないこと。",
+          "これから{起|お}こりうることを、{一|ひと}つ{一|ひと}つ{相手|あいて}に{依頼|いらい}すること。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "それ points back to the sentence just before it: the phrase says nothing about what you want done or how ({何|なに}を、どのようにしてほしいのかを{一切|いっさい}{語|かた}らない). The writer then argues that this vagueness is its function. Showing a wish to begin a relationship is what the phrase achieves because of that vagueness, explained later in the passage; it is not what それ refers to. Being unable to answer is the writer's own reaction, and the phrase does not ask for anything specific, let alone one thing after another.",
+          "zhHant": "「それ」指的是前一句：這句話「{何|なに}を、どのようにしてほしいのかを{一切|いっさい}{語|かた}らない」，也就是不具體說明想請對方做什麼。作者接著主張，這種模糊正是它的作用。『表示想開始建立關係』是作者後面才說明的、因為模糊而產生的效果，不是「それ」所指的內容。答不出來是作者自己的反應；而這句話根本沒有具體拜託任何事，更不是一件一件地拜託。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-005",
+    "format": "short",
+    "title": { "en": "A review: rethinking boredom", "zhHant": "書評：重新看待無聊" },
+    "text": [
+      "{以下|いか}は、ある{本|ほん}についての{書評|しょひょう}の{一部|いちぶ}である。",
+      "{本書|ほんしょ}の{著者|ちょしゃ}は、{退屈|たいくつ}を、{一刻|いっこく}も{早|はや}く{解消|かいしょう}すべき{不快|ふかい}な{状態|じょうたい}としてではなく、{注意|ちゅうい}が{外|そと}からの{刺激|しげき}を{離|はな}れて{自分|じぶん}の{内側|うちがわ}へと{向|む}かうための「{余白|よはく}」として{捉|とら}え{直|なお}す。{数多|かずおお}くの{実験|じっけん}を{引|ひ}きながら、{退屈|たいくつ}な{時間|じかん}の{後|あと}に{発想|はっそう}が{豊|ゆた}かになることを{示|しめ}す{前半|ぜんはん}は、{実|じつ}に{説得力|せっとくりょく}がある。{惜|お}しむらくは、{後半|こうはん}になると{議論|ぎろん}がスマートフォン{批判|ひはん}に{傾|かたむ}き、やや{結論|けつろん}を{急|いそ}いだ{感|かん}が{否|いな}めないことだ。{退屈|たいくつ}を{擁護|ようご}する{本|ほん}が、{読者|どくしゃ}に{考|かんが}える{余白|よはく}を{与|あた}えないまま{終|お}わってしまうのは、{皮肉|ひにく}と{言|い}うほかない。"
+    ],
+    "translation": {
+      "en": "The following is part of a review of a book.\nThe author of this book reframes boredom not as an unpleasant state to be got rid of as quickly as possible, but as “blank space” in which our attention leaves outside stimulation behind and turns inward. The first half, which draws on a large number of experiments to show that ideas come more richly after a period of boredom, is truly convincing. The pity is that in the second half the argument leans toward criticizing smartphones, and one cannot help feeling that it rushes to its conclusions. It can only be called ironic that a book defending boredom ends without leaving its readers any blank space in which to think.",
+      "zhHant": "以下是某本書書評的一部分。\n本書作者重新詮釋了無聊：無聊不是應該盡快消除的不愉快狀態，而是讓注意力離開外界刺激、轉向自己內在的「留白」。前半部引用了大量實驗，說明經過一段無聊的時間之後，人的想法會變得更豐富，相當有說服力。可惜的是，到了後半部，論述偏向批評智慧型手機，難免讓人覺得有些急於下結論。一本為無聊辯護的書，最後卻沒有留給讀者思考的空白就結束了，只能說是一種諷刺。"
+    },
+    "glossary": [
+      { "ja": "{一刻|いっこく}も{早|はや}く", "meaning": { "en": "as soon as possible", "zhHant": "盡快、刻不容緩地" } },
+      { "ja": "{捉|とら}え{直|なお}す", "meaning": { "en": "to see in a new way, to reframe", "zhHant": "重新看待、重新詮釋" } },
+      { "ja": "{引|ひ}きながら", "meaning": { "en": "citing, drawing on", "zhHant": "一邊引用" } },
+      { "ja": "{惜|お}しむらくは", "meaning": { "en": "the pity is that, unfortunately (written)", "zhHant": "可惜的是（書面語）" } },
+      { "ja": "{否|いな}めない", "meaning": { "en": "cannot be denied", "zhHant": "無法否認、難免" } },
+      { "ja": "{擁護|ようご}する", "meaning": { "en": "to defend, to speak up for", "zhHant": "擁護、辯護" } },
+      { "ja": "{皮肉|ひにく}", "meaning": { "en": "irony", "zhHant": "諷刺" } }
+    ],
+    "questions": [
+      {
+        "q": "{筆者|ひっしゃ}はこの{本|ほん}をどのように{評価|ひょうか}しているか。",
+        "options": [
+          "スマートフォンを{批判|ひはん}した{後半|こうはん}が、{最|もっと}も{説得力|せっとくりょく}があって{優|すぐ}れている。",
+          "{実験|じっけん}の{例|れい}が{少|すく}ないため、{前半|ぜんはん}の{主張|しゅちょう}には{説得力|せっとくりょく}が{欠|か}けている。",
+          "{退屈|たいくつ}を{肯定|こうてい}する{考|かんが}え{方|かた}そのものが{誤|あやま}りなので、{評価|ひょうか}できない。",
+          "{前半|ぜんはん}の{議論|ぎろん}には{説得力|せっとくりょく}があるが、{後半|こうはん}は{結論|けつろん}を{急|いそ}ぎすぎている。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The reviewer praises the first half ({実|じつ}に{説得力|せっとくりょく}がある) and regrets the second: it leans toward criticizing smartphones, and {結論|けつろん}を{急|いそ}いだ{感|かん}が{否|いな}めない. So the smartphone part is the weak point, not the best one. The first half is convincing precisely because it cites {数多|かずおお}くの{実験|じっけん}. The reviewer does not reject the book's view of boredom either; the criticism is only about how the second half argues.",
+          "zhHant": "評者稱讚前半部「{実|じつ}に{説得力|せっとくりょく}がある」，並對後半部感到可惜：議論偏向批評手機，「{結論|けつろん}を{急|いそ}いだ{感|かん}が{否|いな}めない」。所以手機那部分是缺點，不是最好的部分。前半部有說服力，正是因為引用了「{数多|かずおお}くの{実験|じっけん}」。評者也沒有否定書中對無聊的看法，批評的只是後半部的論述方式。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-006",
+    "format": "short",
+    "title": { "en": "Why we don't talk to strangers", "zhHant": "我們為什麼不跟陌生人說話" },
+    "text": [
+      "{人|ひと}は{見知|みし}らぬ{相手|あいて}との{会話|かいわ}を、{実際|じっさい}よりも{気|き}まずく、{楽|たの}しくないものだと{予想|よそう}しがちだという。ある{実験|じっけん}では、{通勤|つうきん}{電車|でんしゃ}で{隣|となり}の{乗客|じょうきゃく}に{話|はな}しかけるよう{求|もと}められた{参加者|さんかしゃ}の{多|おお}くが、{事前|じぜん}には「{相手|あいて}に{迷惑|めいわく}がられるだろう」と{答|こた}えた。ところが{実際|じっさい}には、{嫌|いや}な{顔|かお}をされることはほとんどなく、{降|お}りるときの{気分|きぶん}も、{黙|だま}って{過|す}ごした{参加者|さんかしゃ}よりむしろ{良|よ}かったのである。{私|わたし}たちが{他人|たにん}に{声|こえ}をかけないのは、{話|はな}したくないからというより、{相手|あいて}が{話|はな}したくないはずだと{思|おも}い{込|こ}んでいるからなのかもしれない。"
+    ],
+    "translation": {
+      "en": "People are said to tend to expect conversations with strangers to be more awkward and less enjoyable than they really are. In one experiment, many participants who were asked to talk to the passenger next to them on a commuter train said beforehand that the other person would probably find it a nuisance. In reality, however, they were hardly ever met with an unwelcome look, and when they got off the train they were in a better mood than the participants who had spent the ride in silence. Perhaps the reason we do not speak to other people is not so much that we don't want to talk as that we assume they surely don't.",
+      "zhHant": "據說，人往往會預期和陌生人的對話比實際上更尷尬、更無趣。在某項實驗中，被要求在通勤電車上跟鄰座乘客攀談的參與者，有很多人事前回答：「對方應該會覺得很煩吧。」然而實際上，他們幾乎沒有遭到對方的白眼，下車時的心情反而比一路沉默的參與者更好。我們之所以不主動跟別人說話，與其說是因為自己不想說，或許更是因為我們認定對方一定不想說話。"
+    },
+    "glossary": [
+      { "ja": "{見知|みし}らぬ", "meaning": { "en": "unfamiliar, unknown (person)", "zhHant": "陌生的" } },
+      { "ja": "{気|き}まずく", "meaning": { "en": "awkward", "zhHant": "尷尬" } },
+      { "ja": "{予想|よそう}しがち", "meaning": { "en": "tend to expect", "zhHant": "往往會預期" } },
+      { "ja": "{迷惑|めいわく}がられる", "meaning": { "en": "to be found a nuisance", "zhHant": "被嫌麻煩、讓人覺得煩" } },
+      { "ja": "{思|おも}い{込|こ}んでいる", "meaning": { "en": "to be convinced (often wrongly), to assume", "zhHant": "認定、深信不疑" } }
+    ],
+    "questions": [
+      {
+        "q": "この{文章|ぶんしょう}によると、{人|ひと}が{見知|みし}らぬ{人|ひと}に{話|はな}しかけないのはなぜか。",
+        "options": [
+          "{話|はな}しかけると、たいてい{相手|あいて}に{嫌|いや}な{顔|かお}をされるから。",
+          "{相手|あいて}は{話|はな}しかけられたくないだろうと{思|おも}い{込|こ}んでいるから。",
+          "もともと{他人|たにん}と{話|はな}すこと{自体|じたい}が{好|す}きではないから。",
+          "{話|はな}した{後|あと}のほうが、{黙|だま}っていたときより{気分|きぶん}が{悪|わる}くなるから。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "The last sentence gives the reason: not so much that we don't want to talk ({話|はな}したくないからというより) as that we assume the other person does not want to ({相手|あいて}が{話|はな}したくないはずだと{思|おも}い{込|こ}んでいる). Disliking conversation itself is the explanation the writer sets aside with というより. In the experiment people were hardly ever met with an unwelcome look ({嫌|いや}な{顔|かお}をされることはほとんどなく), and those who talked felt better afterwards, not worse.",
+          "zhHant": "最後一句說明了原因：「{話|はな}したくないからというより」，而是「{相手|あいて}が{話|はな}したくないはずだと{思|おも}い{込|こ}んでいる」。『本來就不喜歡跟人說話』正是作者用「というより」排除的說法。實驗中，參與者「{嫌|いや}な{顔|かお}をされることはほとんどなく」，跟人說話後的心情也比較好，而不是比較差。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-007",
+    "format": "medium",
+    "title": { "en": "Talking honestly about risk", "zhHant": "誠實地談論風險" },
+    "text": [
+      "{食品|しょくひん}や{薬|くすり}の{安全性|あんぜんせい}が{話題|わだい}になるたびに、「{結局|けっきょく}、{安全|あんぜん}なのか、{危険|きけん}なのか」という{問|と}いが{専門家|せんもんか}に{向|む}けられる。だが、{科学|かがく}が{示|しめ}せるのは、{多|おお}くの{場合|ばあい}「この{量|りょう}であれば、{健康|けんこう}への{影響|えいきょう}が{生|しょう}じる{可能性|かのうせい}は{極|きわ}めて{低|ひく}い」という{確率|かくりつ}の{話|はなし}であり、{絶対|ぜったい}に{安全|あんぜん}だという{保証|ほしょう}ではない。{白|しろ}か{黒|くろ}かを{知|し}りたい{人々|ひとびと}と、{灰色|はいいろ}の{濃淡|のうたん}でしか{語|かた}れない{専門家|せんもんか}との{間|あいだ}には、もともと{大|おお}きな{溝|みぞ}があるのだ。",
+      "この{溝|みぞ}を{埋|う}めようとして、{専門家|せんもんか}が「{安全|あんぜん}です」と{言|い}い{切|き}ってしまうことがある。{人々|ひとびと}を{安心|あんしん}させたいという{善意|ぜんい}からであろう。しかし、{後|あと}になって{新|あら}たなデータが{見|み}つかり、{見解|けんかい}を{修正|しゅうせい}せざるを{得|え}なくなったとき、{人々|ひとびと}の{目|め}には「{専門家|せんもんか}はうそをついていた」と{映|うつ}る。{一度|いちど}{失|うしな}われた{信頼|しんらい}を{取|と}り{戻|もど}すのは{容易|ようい}ではない。{皮肉|ひにく}なことに、{安心|あんしん}を{与|あた}えようとした{断言|だんげん}こそが、{不信|ふしん}を{招|まね}く{種|たね}になってしまうのである。",
+      "{必要|ひつよう}なのは、わかっていることとわかっていないことを{分|わ}けて{示|しめ}し、{判断|はんだん}の{根拠|こんきょ}を{開示|かいじ}することだろう。{不確|ふたし}かさを{率直|そっちょく}に{認|みと}める{専門家|せんもんか}は、{一見|いっけん}{頼|たよ}りなく{見|み}えるかもしれない。だが、{人々|ひとびと}は{思|おも}われているほど{不確|ふたし}かさに{耐|た}えられないわけではない。むしろ、わからないことをわからないと{言|い}える{相手|あいて}だからこそ、その{人|ひと}が「{大丈夫|だいじょうぶ}だ」と{言|い}うときの{言葉|ことば}を{信|しん}じることができるのではないだろうか。"
+    ],
+    "translation": {
+      "en": "Every time the safety of a food or a medicine becomes a topic of discussion, experts are asked, “So is it safe or is it dangerous?” But in most cases what science can show is a matter of probability, such as “at this amount, the chance of any effect on health is extremely low,” not a guarantee of absolute safety. Between people who want to know whether something is black or white and experts who can only speak in shades of gray, there is a wide gap from the start.\nIn trying to bridge this gap, experts sometimes flatly declare, “It is safe.” No doubt they do so out of good will, wanting to reassure people. But when new data later turns up and they are forced to revise their view, it looks to people as if the experts had been lying. Once trust is lost, it is not easy to win back. Ironically, the very assertion meant to reassure becomes the seed of distrust.\nWhat is needed, surely, is to show separately what is known and what is not, and to make public the grounds for one's judgment. An expert who frankly admits uncertainty may at first glance seem unreliable. But people are not as unable to bear uncertainty as is often assumed. If anything, isn't it precisely because someone can say they don't know what they don't know that we can believe them when they say “It's all right”?",
+      "zhHant": "每當食品或藥物的安全性成為話題，專家總會被問：「到底是安全還是危險？」但是，科學能夠說明的，多半是「如果是這個份量，對健康造成影響的可能性極低」這種機率上的問題，而不是絕對安全的保證。想知道非黑即白答案的一般人，和只能用深淺不同的灰色來說明的專家之間，本來就存在著很大的鴻溝。\n為了填補這道鴻溝，專家有時會斬釘截鐵地說「很安全」。這大概是出於想讓大家安心的善意吧。可是，日後一旦發現新的數據，不得不修正見解時，在人們眼中看來就成了「專家在說謊」。一度失去的信任，要找回來並不容易。諷刺的是，正是為了讓人安心而下的斷言，反而成了招致不信任的種子。\n真正需要的，應該是把已知和未知的事情分開說明，並公開判斷的根據。坦白承認不確定性的專家，乍看之下也許顯得不可靠。但是，人們並不像一般以為的那樣無法忍受不確定性。倒不如說，正因為對方能夠坦然說出自己不知道的事情，當那個人說「沒問題」時，我們才能相信他的話，不是嗎？"
+    },
+    "glossary": [
+      { "ja": "{濃淡|のうたん}", "meaning": { "en": "shades, light and dark", "zhHant": "濃淡、深淺" } },
+      { "ja": "{溝|みぞ}", "meaning": { "en": "gap, gulf (between people)", "zhHant": "鴻溝、隔閡" } },
+      { "ja": "{言|い}い{切|き}って", "meaning": { "en": "declaring flatly", "zhHant": "斷言、說死" } },
+      { "ja": "{見解|けんかい}", "meaning": { "en": "view, opinion", "zhHant": "見解" } },
+      { "ja": "{修正|しゅうせい}せざるを{得|え}なく", "meaning": { "en": "having no choice but to revise", "zhHant": "不得不修正" } },
+      { "ja": "{断言|だんげん}", "meaning": { "en": "flat assertion", "zhHant": "斷言" } },
+      { "ja": "{招|まね}く", "meaning": { "en": "to bring about, to invite (a result)", "zhHant": "招致、導致" } },
+      { "ja": "{開示|かいじ}する", "meaning": { "en": "to disclose, to make public", "zhHant": "公開、揭露" } },
+      { "ja": "{率直|そっちょく}に", "meaning": { "en": "frankly", "zhHant": "坦率地" } }
+    ],
+    "questions": [
+      {
+        "q": "「もともと{大|おお}きな{溝|みぞ}がある」とあるが、どういうことか。",
+        "options": [
+          "{専門家|せんもんか}の{間|あいだ}でも、{食品|しょくひん}や{薬|くすり}の{安全性|あんぜんせい}について{意見|いけん}が{分|わ}かれているということ。",
+          "{人々|ひとびと}は{専門家|せんもんか}の{説明|せつめい}を{聞|き}こうとせず、{自分|じぶん}の{判断|はんだん}だけを{信|しん}じているということ。",
+          "{人々|ひとびと}が{求|もと}める{明確|めいかく}な{答|こた}えと、{科学|かがく}が{示|しめ}せる{確率的|かくりつてき}な{答|こた}えとが、そもそも{食|く}い{違|ちが}っているということ。",
+          "{専門家|せんもんか}が{安全|あんぜん}だと{言|い}い{切|き}ったために、{人々|ひとびと}との{間|あいだ}に{不信|ふしん}が{生|う}まれたということ。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "The sentences before explain the gap: people want to know whether something is black or white ({白|しろ}か{黒|くろ}かを{知|し}りたい), but experts can only speak in shades of gray, because science shows probabilities, not guarantees. もともと means the gap exists from the start. The distrust caused by flat assertions comes later, in the second paragraph, as a result of trying to close the gap. Nothing is said about experts disagreeing with each other or about people refusing to listen.",
+          "zhHant": "前文說明了這道鴻溝：一般人想知道「{白|しろ}か{黒|くろ}か」，專家卻只能用「{灰色|はいいろ}の{濃淡|のうたん}」來說明，因為科學能提供的是機率，而不是保證。「もともと」表示這道鴻溝原本就存在。專家斷言而引起不信任，是第二段才提到的，是想填補鴻溝所帶來的結果。文中沒有說專家之間意見分歧，也沒有說人們不願意聽專家說明。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}によると、{専門家|せんもんか}の{断言|だんげん}が{不信|ふしん}を{招|まね}くのはなぜか。",
+        "options": [
+          "{後|のち}に{見解|けんかい}を{改|あらた}めることになったとき、{人々|ひとびと}にはだまされていたように{感|かん}じられるから。",
+          "{断言|だんげん}する{専門家|せんもんか}は、{自分|じぶん}の{研究|けんきゅう}の{成果|せいか}を{大|おお}げさに{語|かた}っていると{思|おも}われやすいから。",
+          "{人々|ひとびと}はもともと{専門家|せんもんか}を{信用|しんよう}しておらず、{断言|だんげん}されるとかえって{反発|はんぱつ}するから。",
+          "{専門家|せんもんか}が{人々|ひとびと}を{安心|あんしん}させようとせず、{事実|じじつ}だけを{冷|つめ}たく{伝|つた}えるから。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "Distrust arises when new data appears and the experts have to revise their view ({見解|けんかい}を{修正|しゅうせい}せざるを{得|え}なくなったとき); then it looks to people as if they had been lied to. The experts made the assertion out of good will, wanting to reassure people ({安心|あんしん}させたいという{善意|ぜんい}), so they are not being cold. The text does not say that experts exaggerate their research or that people distrusted them from the beginning; in fact it talks about trust being lost.",
+          "zhHant": "不信任產生於出現新數據、專家「{見解|けんかい}を{修正|しゅうせい}せざるを{得|え}なくなったとき」，這時在人們眼中就像是被騙了。專家斷言是出於「{安心|あんしん}させたいという{善意|ぜんい}」，並不是冷淡地只講事實。文中沒有說專家誇大研究成果，也沒有說人們一開始就不信任專家；文中說的反而是原有的信任「{失|うしな}われた」。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}の{考|かんが}えに{合|あ}うものはどれか。",
+        "options": [
+          "{人々|ひとびと}は{不確|ふたし}かな{情報|じょうほう}に{耐|た}えられないので、{専門家|せんもんか}ははっきりと{結論|けつろん}を{示|しめ}すべきだ。",
+          "{科学|かがく}は{確実|かくじつ}なことを{何|なに}も{示|しめ}せないので、{専門家|せんもんか}の{言葉|ことば}を{信|しん}じるべきではない。",
+          "{専門家|せんもんか}は、{人々|ひとびと}を{不安|ふあん}にさせないよう、わかっていないことには{触|ふ}れないほうがよい。",
+          "わからないことを{率直|そっちょく}に{認|みと}めるほうが、かえって{専門家|せんもんか}への{信頼|しんらい}につながる。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The writer concludes that because an expert can admit what they do not know, people can believe them when they say it is all right ({大丈夫|だいじょうぶ}だ). The writer rejects the idea that people cannot bear uncertainty ({思|おも}われているほど{不確|ふたし}かさに{耐|た}えられないわけではない) and wants experts to show clearly what is not known, not to stay silent about it. The text says science gives probabilities; it does not say science can show nothing certain or that experts should not be believed.",
+          "zhHant": "作者的結論是：正因為專家能坦承自己不知道的事，人們才能相信他說的「{大丈夫|だいじょうぶ}だ」。作者否定了人們無法忍受不確定性的看法：「{思|おも}われているほど{不確|ふたし}かさに{耐|た}えられないわけではない」。他也主張要把未知的部分分開說明，而不是避而不談。文中說科學提供的是機率，並沒有說科學什麼都無法確定，或不應該相信專家。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-008",
+    "format": "medium",
+    "title": { "en": "Look first, read later", "zhHant": "先看畫，再讀解說" },
+    "text": [
+      "{美術館|びじゅつかん}で{人々|ひとびと}の{様子|ようす}を{眺|なが}めていると、{絵|え}の{前|まえ}で{過|す}ごす{時間|じかん}の{大半|たいはん}を、{横|よこ}の{解説文|かいせつぶん}を{読|よ}むことに{費|つい}やしている{人|ひと}が{少|すく}なくないことに{気|き}づく。{作者|さくしゃ}の{生涯|しょうがい}や{制作|せいさく}の{背景|はいけい}を{読|よ}み{終|お}えると、{絵|え}には{数秒|すうびょう}{目|め}をやっただけで、{次|つぎ}の{作品|さくひん}へと{移|うつ}っていく。かく{言|い}う{私|わたし}も、{長|なが}らくそうした{鑑賞者|かんしょうしゃ}の{一人|ひとり}だった。",
+      "ある{日|ひ}、ふと{思|おも}い{立|た}って、{一枚|いちまい}の{風景画|ふうけいが}の{前|まえ}で10{分間|ぷんかん}、{解説|かいせつ}を{読|よ}まずにただ{見|み}{続|つづ}けてみた。{最初|さいしょ}の{数分|すうふん}は{退屈|たいくつ}で、{何|なに}を{見|み}ればよいのかさえわからなかった。ところが、しばらくすると、{遠|とお}くの{木々|きぎ}の{間|あいだ}に{小|ちい}さな{人影|ひとかげ}が{描|か}き{込|こ}まれていることや、{空|そら}の{色|いろ}が{場所|ばしょ}によって{微妙|びみょう}に{異|こと}なっていることが、{次々|つぎつぎ}と{目|め}に{入|はい}ってきたのである。その{後|あと}で{解説|かいせつ}を{読|よ}むと、{書|か}かれている{一文|いちぶん}{一文|いちぶん}が、{自分|じぶん}の{目|め}で{確|たし}かめたこととつながって、{驚|おどろ}くほど{深|ふか}く{頭|あたま}に{入|はい}ってきた。",
+      "{知識|ちしき}は、{作品|さくひん}を{理解|りかい}する{助|たす}けになる。しかし、{先|さき}に{言葉|ことば}を{与|あた}えられると、{人|ひと}はその{言葉|ことば}を{確認|かくにん}するためだけに{作品|さくひん}を{見|み}てしまいがちだ。{解説|かいせつ}を{読|よ}んで{分|わ}かった{気|き}になることと、{作品|さくひん}を{見|み}ることとは、{似|に}ているようでまったく{違|ちが}う。{知識|ちしき}を{捨|す}てる{必要|ひつよう}はない。ただ、まず{自分|じぶん}の{目|め}で{見|み}て、{言葉|ことば}はその{後|あと}で{受|う}け{取|と}る。その{順序|じゅんじょ}を{入|い}れ{替|か}えるだけで、{絵|え}はずっと{多|おお}くのことを{語|かた}りかけてくるのである。"
+    ],
+    "translation": {
+      "en": "Watching people in an art museum, you notice that quite a few of them spend most of their time in front of a painting reading the label beside it. Once they have finished reading about the artist's life and the background of the work, they glance at the painting for a few seconds and move on to the next one. I myself was one of those viewers for a long time.\nOne day, on a sudden impulse, I stood in front of a landscape painting for ten minutes and simply kept looking at it without reading the label. The first few minutes were boring, and I did not even know what I should be looking at. After a while, though, one thing after another caught my eye: a tiny human figure painted in among the distant trees, the color of the sky differing subtly from place to place. When I read the label afterwards, each sentence connected with what I had confirmed with my own eyes and sank in surprisingly deeply.\nKnowledge helps us understand a work. But when we are given words first, we tend to look at the work only to confirm those words. Feeling that you understand because you have read the label and actually looking at the work may seem alike, but they are completely different. There is no need to throw knowledge away. Simply look with your own eyes first, and take in the words after that. Just by switching that order, a painting will have far more to say to you.",
+      "zhHant": "在美術館觀察人們的樣子，會發現有不少人在畫前所花的時間，大半都用在閱讀旁邊的解說文字。讀完畫家的生平和創作背景後，只朝畫看了幾秒，就移往下一件作品。說起來，我自己也長期是這樣的觀眾之一。\n有一天，我心血來潮，在一幅風景畫前站了十分鐘，不看解說，只是一直看著畫。最初幾分鐘很無聊，連該看什麼都不知道。然而過了一陣子，遠方樹林間畫著一個小小的人影、天空的顏色在不同地方有著微妙的差異……這些細節接二連三地映入眼簾。之後再讀解說，上面寫的每一句話都和我親眼確認過的東西連結起來，令人驚訝地深深印在腦海裡。\n知識有助於理解作品。但是，一旦先得到了文字說明，人往往就只是為了確認那些文字而看作品。讀了解說就覺得自己懂了，和真正去看作品，看似相似，其實完全不同。不需要捨棄知識。只要先用自己的眼睛看，之後再接受文字。光是調換這個順序，畫就會向我們訴說更多的事情。"
+    },
+    "glossary": [
+      { "ja": "{費|つい}やして", "meaning": { "en": "spending (time, effort)", "zhHant": "花費、耗費" } },
+      { "ja": "かく{言|い}う", "meaning": { "en": "(I) who say this (I myself am no exception)", "zhHant": "說這話的（我自己也不例外）" } },
+      { "ja": "{思|おも}い{立|た}って", "meaning": { "en": "deciding on a sudden impulse", "zhHant": "心血來潮、突然決定" } },
+      { "ja": "{描|か}き{込|こ}まれて", "meaning": { "en": "painted in (in detail)", "zhHant": "被細細畫進去" } },
+      { "ja": "{微妙|びみょう}に", "meaning": { "en": "subtly", "zhHant": "微妙地" } },
+      { "ja": "{語|かた}りかけて", "meaning": { "en": "speaking to (someone)", "zhHant": "訴說、搭話" } }
+    ],
+    "questions": [
+      {
+        "q": "「かく{言|い}う{私|わたし}も、{長|なが}らくそうした{鑑賞者|かんしょうしゃ}の{一人|ひとり}だった」とあるが、どのような{鑑賞者|かんしょうしゃ}か。",
+        "options": [
+          "{作品|さくひん}をじっくり{見|み}るために、{解説文|かいせつぶん}をまったく{読|よ}まない{鑑賞者|かんしょうしゃ}。",
+          "{解説文|かいせつぶん}を{読|よ}むことに{時間|じかん}を{使|つか}い、{絵|え}そのものはほとんど{見|み}ない{鑑賞者|かんしょうしゃ}。",
+          "{作者|さくしゃ}の{生涯|しょうがい}に{興味|きょうみ}がなく、{制作|せいさく}の{背景|はいけい}を{知|し}ろうとしない{鑑賞者|かんしょうしゃ}。",
+          "{一枚|いちまい}の{絵|え}の{前|まえ}に{長|なが}く{立|た}ち{止|ど}まり、{次|つぎ}の{作品|さくひん}になかなか{進|すす}まない{鑑賞者|かんしょうしゃ}。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "そうした refers to the viewers just described: they spend most of their time reading the label ({解説文|かいせつぶん}を{読|よ}むことに{費|つい}やしている) and then look at the painting for only a few seconds ({数秒|すうびょう}{目|め}をやっただけ). They may stand in front of a painting for a while, but they are reading, not looking, and they move on quickly. Far from ignoring the artist's life, they read all about it.",
+          "zhHant": "「そうした」指的是前面描述的觀眾：他們把大部分時間「{解説文|かいせつぶん}を{読|よ}むことに{費|つい}やしている」，之後只是「{数秒|すうびょう}{目|め}をやっただけ」。他們雖然會在畫前站一段時間，但是在讀解說而不是看畫，而且很快就走向下一件作品。他們也不是對畫家生平沒興趣，反而把那些內容都讀完了。"
+        }
+      },
+      {
+        "q": "{解説|かいせつ}を{読|よ}まずに{絵|え}を{見|み}{続|つづ}けた{結果|けっか}、{筆者|ひっしゃ}はどうなったか。",
+        "options": [
+          "{最後|さいご}まで{何|なに}を{見|み}ればよいかわからず、{解説|かいせつ}の{大切|たいせつ}さを{改|あらた}めて{感|かん}じた。",
+          "{解説|かいせつ}に{書|か}かれていることの{中|なか}に、{誤|あやま}りがあることに{気|き}づいた。",
+          "{絵|え}の{細部|さいぶ}に{気|き}づいたが、その{後|あと}で{読|よ}んだ{解説|かいせつ}はあまり{役|やく}に{立|た}たなかった。",
+          "{絵|え}の{細部|さいぶ}が{見|み}えてきて、{後|あと}で{読|よ}んだ{解説|かいせつ}も{自分|じぶん}の{発見|はっけん}と{結|むす}びついてよく{理解|りかい}できた。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "After the boring first minutes, details such as a small figure among the trees and subtle changes in the color of the sky came into view, and the label read afterwards connected with what the writer had seen and sank in {驚|おどろ}くほど{深|ふか}く. So the label was very helpful, not useless. The writer felt lost only during the first few minutes ({最初|さいしょ}の{数分|すうふん}), not to the end, and nothing suggests that the label contained mistakes.",
+          "zhHant": "最初幾分鐘的無聊過去後，樹間的小人影、天空顏色的微妙差異等細節陸續映入眼簾；之後讀的解說也和自己看到的東西連結起來，「{驚|おどろ}くほど{深|ふか}く」地進入腦海。所以解說非常有幫助，並不是沒有用。作者只有「{最初|さいしょ}の{数分|すうふん}」不知道該看什麼，並不是一直到最後都如此；文中也沒有提到解說有錯誤。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}の{考|かんが}えに{合|あ}うものはどれか。",
+        "options": [
+          "{作品|さくひん}を{見|み}る{前|まえ}に{解説|かいせつ}を{読|よ}むと、{解説|かいせつ}の{内容|ないよう}を{確|たし}かめるだけの{見方|みかた}になりやすい。",
+          "{知識|ちしき}は{作品|さくひん}を{見|み}る{妨|さまた}げになるので、{解説|かいせつ}は{読|よ}まないほうがよい。",
+          "{作品|さくひん}を{正|ただ}しく{理解|りかい}するには、{作者|さくしゃ}の{生涯|しょうがい}や{制作|せいさく}の{背景|はいけい}を{知|し}ることが{最|もっと}も{重要|じゅうよう}だ。",
+          "{一枚|いちまい}の{絵|え}を10{分間|ぷんかん}{見|み}{続|つづ}ければ、{誰|だれ}でも{作品|さくひん}の{価値|かち}がわかるようになる。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "The writer says that when we are given words first, we tend to look at the work only to confirm them ({言葉|ことば}を{確認|かくにん}するためだけに{作品|さくひん}を{見|み}てしまいがちだ). Telling people not to read labels at all goes too far: the writer says knowledge helps and {知識|ちしき}を{捨|す}てる{必要|ひつよう}はない; only the order should change. The writer never calls background knowledge the most important thing, and the ten minutes are the writer's own experience, not a promise that anyone will grasp a work's value.",
+          "zhHant": "作者說，先得到文字說明的話，人往往「{言葉|ことば}を{確認|かくにん}するためだけに{作品|さくひん}を{見|み}てしまいがちだ」。主張完全不讀解說就太過頭了：作者說知識有助於理解，而且「{知識|ちしき}を{捨|す}てる{必要|ひつよう}はない」，要改變的只是順序。作者沒有說背景知識最重要；十分鐘也只是作者自己的經驗，並不是保證任何人都能看懂作品的價值。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-009",
+    "format": "medium",
+    "title": { "en": "Projects that can't be stopped", "zhHant": "停不下來的計畫" },
+    "text": [
+      "つまらない{映画|えいが}だと{途中|とちゅう}で{気|き}づいても、{高|たか}いチケット{代|だい}を{払|はら}ったのだからと、{最後|さいご}まで{席|せき}を{立|た}てない。こうした{経験|けいけん}は{誰|だれ}にでもあるだろう。{経済学|けいざいがく}では、すでに{支払|しはら}ってしまい、もう{取|と}り{戻|もど}せない{費用|ひよう}を「{埋没|まいぼつ}{費用|ひよう}」と{呼|よ}ぶ。{合理的|ごうりてき}に{考|かんが}えれば、これから{何|なに}をするかを{決|き}める{際|さい}に、{過去|かこ}に{払|はら}った{費用|ひよう}を{考慮|こうりょ}に{入|い}れるべきではない。{映画|えいが}を{見|み}{続|つづ}けても、チケット{代|だい}が{戻|もど}ってくるわけではないからだ。",
+      "{個人|こじん}の{場合|ばあい}なら、{失|うしな}うものはせいぜい{二時間|にじかん}{程度|ていど}の{時間|じかん}にすぎない。{厄介|やっかい}なのは、{同|おな}じことが{組織|そしき}や{行政|ぎょうせい}の{規模|きぼ}で{起|お}こる{場合|ばあい}である。{完成|かんせい}しても{利用者|りようしゃ}が{見込|みこ}めないと{分|わ}かった{施設|しせつ}の{建設|けんせつ}が、「すでに{何十億円|なんじゅうおくえん}もつぎ{込|こ}んだのだから」という{理由|りゆう}で{続|つづ}けられる{例|れい}は{珍|めずら}しくない。そこには、{中止|ちゅうし}を{決|き}めれば、これまでの{判断|はんだん}が{誤|あやま}りだったと{認|みと}めることになり、その{責任|せきにん}を{問|と}われるという{事情|じじょう}もある。やめられないのは、{計算|けいさん}ができないからというより、やめることが{失敗|しっぱい}の{告白|こくはく}に{等|ひと}しいからなのだ。",
+      "とすれば、{担当者|たんとうしゃ}の{意志|いし}の{強|つよ}さに{期待|きたい}するだけでは{不十分|ふじゅうぶん}だろう。{計画|けいかく}の{途中|とちゅう}で、{一定|いってい}の{時期|じき}ごとに{続|つづ}けるか{否|いな}かを{改|あらた}めて{判断|はんだん}する{機会|きかい}を{設|もう}けておく。そして、その{時点|じてん}で{中止|ちゅうし}を{決|き}めることを、{失敗|しっぱい}ではなく、{正|ただ}しい{判断|はんだん}として{評価|ひょうか}する。やめる{勇気|ゆうき}を{個人|こじん}に{求|もと}める{前|まえ}に、やめやすい{仕組|しく}みを{作|つく}っておくことが{必要|ひつよう}なのである。"
+    ],
+    "translation": {
+      "en": "Even when you realize partway through that a film is dull, you can't bring yourself to leave your seat before the end, because you paid for an expensive ticket. Most people have probably had this experience. In economics, money that has already been spent and can never be recovered is called a “sunk cost.” Thinking rationally, you should not take money spent in the past into account when deciding what to do from now on. Watching the rest of the film will not get your ticket money back.\nFor an individual, what is lost is at most two hours or so. The trouble comes when the same thing happens on the scale of an organization or a government. It is not unusual for the construction of a facility to go on, even after it has become clear that few people will use it once it is finished, on the grounds that “we have already poured billions of yen into it.” Behind this also lies the fact that deciding to stop would mean admitting that earlier decisions were wrong, and someone would be held responsible. Such projects cannot be stopped not so much because people cannot do the arithmetic as because stopping amounts to a confession of failure.\nIf so, simply relying on the willpower of the people in charge is not enough. Opportunities to decide anew whether to continue should be built into a project at fixed intervals. And a decision to stop at such a point should be valued as a correct judgment, not a failure. Before asking individuals to find the courage to quit, we need to create systems that make quitting easy.",
+      "zhHant": "即使中途發現電影很無聊，也會想著「票價那麼貴」，而無法在結束前離席。這種經驗大概每個人都有吧。在經濟學上，已經支付、再也無法收回的費用稱為「沉沒成本」。理性地思考，在決定接下來要做什麼的時候，不應該把過去付出的費用納入考量。因為就算把電影看完，票錢也不會回來。\n如果是個人，損失的頂多是兩個小時左右的時間。麻煩的是同樣的事情發生在組織或行政機關的規模上。明明已經知道設施完工後也不會有多少人使用，卻以「都已經投入幾十億日圓了」為理由繼續興建，這樣的例子並不少見。這背後還有一個原因：一旦決定中止，就等於承認過去的判斷是錯的，會被追究責任。之所以停不下來，與其說是因為不會計算，不如說是因為停止就等於承認失敗。\n既然如此，光是期待負責人有堅強的意志是不夠的。應該在計畫進行中，每隔一段固定的時間就安排重新判斷是否繼續的機會。並且，把在那個時間點決定中止，評價為正確的判斷，而不是失敗。在要求個人拿出放棄的勇氣之前，必須先建立容易喊停的制度。"
+    },
+    "glossary": [
+      { "ja": "{埋没|まいぼつ}{費用|ひよう}", "meaning": { "en": "sunk cost", "zhHant": "沉沒成本" } },
+      { "ja": "{考慮|こうりょ}に{入|い}れる", "meaning": { "en": "to take into account", "zhHant": "納入考量" } },
+      { "ja": "{厄介|やっかい}", "meaning": { "en": "troublesome", "zhHant": "麻煩、棘手" } },
+      { "ja": "{見込|みこ}めない", "meaning": { "en": "cannot be expected", "zhHant": "無法期待、沒有指望" } },
+      { "ja": "つぎ{込|こ}んだ", "meaning": { "en": "poured (money) into", "zhHant": "投入（資金）" } },
+      { "ja": "{告白|こくはく}", "meaning": { "en": "confession", "zhHant": "坦白、自白" } },
+      { "ja": "{等|ひと}しい", "meaning": { "en": "equal to, amounting to", "zhHant": "等於" } }
+    ],
+    "questions": [
+      {
+        "q": "「{過去|かこ}に{払|はら}った{費用|ひよう}を{考慮|こうりょ}に{入|い}れるべきではない」とあるが、それはなぜか。",
+        "options": [
+          "この{先|さき}どう{行動|こうどう}しても、すでに{払|はら}った{費用|ひよう}が{戻|もど}ってくることはないから。",
+          "{過去|かこ}に{払|はら}った{費用|ひよう}は、{後|あと}になって{正確|せいかく}に{計算|けいさん}することができないから。",
+          "{高|たか}い{費用|ひよう}を{払|はら}ったものほど、{最後|さいご}まで{続|つづ}ける{価値|かち}があるから。",
+          "{費用|ひよう}のことを{考|かんが}えると、{楽|たの}しめるはずのものも{楽|たの}しめなくなるから。"
+        ],
+        "answer": 0,
+        "explain": {
+          "en": "The next sentence gives the reason: {映画|えいが}を{見|み}{続|つづ}けても、チケット{代|だい}が{戻|もど}ってくるわけではないからだ. Money already spent cannot be recovered whatever you do next, so it should not affect the decision. The idea that something you paid a lot for is worth finishing is exactly the irrational feeling the writer describes, not the reason. Nothing is said about past costs being impossible to calculate or about enjoyment.",
+          "zhHant": "下一句說明了原因：「{映画|えいが}を{見|み}{続|つづ}けても、チケット{代|だい}が{戻|もど}ってくるわけではないからだ」。已經付出的錢，不管接下來怎麼做都拿不回來，所以不應該影響判斷。『花了大錢就值得堅持到底』正是作者所描述的不理性感受，而不是原因。文中也沒有說過去的費用無法計算，或與是否享受有關。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}によると、{利用者|りようしゃ}が{見込|みこ}めない{施設|しせつ}の{建設|けんせつ}がやめられないのはなぜか。",
+        "options": [
+          "{担当者|たんとうしゃ}が、{埋没|まいぼつ}{費用|ひよう}という{考|かんが}え{方|かた}を{知|し}らないから。",
+          "{建設|けんせつ}を{中止|ちゅうし}すると、{続|つづ}ける{場合|ばあい}よりも{多|おお}くの{費用|ひよう}がかかるから。",
+          "{中止|ちゅうし}を{決|き}めると、{過去|かこ}の{判断|はんだん}の{誤|あやま}りを{認|みと}めることになり、{責任|せきにん}を{問|と}われるから。",
+          "{利用者|りようしゃ}が{少|すく}なくても、{施設|しせつ}が{完成|かんせい}すれば{高|たか}く{評価|ひょうか}されるから。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "The writer explains that deciding to stop means admitting that earlier decisions were wrong and being held responsible (その{責任|せきにん}を{問|と}われる). The writer explicitly sets aside the idea that people simply cannot calculate: {計算|けいさん}ができないからというより. The text does not say that stopping costs more than continuing, or that an unused facility earns praise once it is finished.",
+          "zhHant": "作者說明，決定中止就等於承認過去的判斷錯誤，而且「その{責任|せきにん}を{問|と}われる」。作者明確排除了『只是不會計算』這個理由：「{計算|けいさん}ができないからというより」。文中沒有說中止比繼續花更多錢，也沒有說沒人用的設施完工後會受到好評。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}の{考|かんが}えに{合|あ}うものはどれか。",
+        "options": [
+          "{計画|けいかく}を{中止|ちゅうし}できるかどうかは、{結局|けっきょく}のところ{担当者|たんとうしゃ}の{意志|いし}の{強|つよ}さで{決|き}まる。",
+          "{計画|けいかく}を{途中|とちゅう}で{見直|みなお}す{機会|きかい}を{設|もう}け、{中止|ちゅうし}を{正|ただ}しい{判断|はんだん}として{認|みと}める{仕組|しく}みが{必要|ひつよう}だ。",
+          "{一度|いちど}{始|はじ}めた{計画|けいかく}は、{失敗|しっぱい}と{思|おも}われないためにも{最後|さいご}までやり{遂|と}げるべきだ。",
+          "{組織|そしき}の{計画|けいかく}では、{過去|かこ}に{支払|しはら}った{費用|ひよう}を{最|もっと}も{重視|じゅうし}して{判断|はんだん}するべきだ。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "The last paragraph proposes fixed points at which to decide again whether to continue, and valuing a decision to stop as a correct judgment rather than a failure. The writer calls relying on the willpower of the people in charge {不十分|ふじゅうぶん}, so willpower is not what should decide. Finishing a project just to avoid looking like a failure, and giving past costs the greatest weight, are the very attitudes the writer criticizes.",
+          "zhHant": "最後一段提出：定期安排重新判斷是否繼續的機會，並把中止評價為正確的判斷，而不是失敗。作者說只期待負責人的意志力是「{不十分|ふじゅうぶん}」的，所以不該靠意志力來決定。為了不被看成失敗而硬撐到底，或最重視過去付出的費用，正是作者批評的態度。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n1-rd-010",
+    "format": "medium",
+    "title": { "en": "The courage to be bad at something", "zhHant": "甘於笨拙的勇氣" },
+    "text": [
+      "{四十歳|よんじゅっさい}を{過|す}ぎてから、ピアノを{習|なら}い{始|はじ}めた。{子|こ}どもの{頃|ころ}からの{憧|あこが}れだったが、{始|はじ}めてみると、{思|おも}っていた{以上|いじょう}に{苦|くる}しかった。{指|ゆび}が{思|おも}うように{動|うご}かないことよりもこたえたのは、{自分|じぶん}より{三十|さんじゅう}も{年下|としした}の{子|こ}どもたちが、あっという{間|ま}に{私|わたし}を{追|お}い{越|こ}していくことだった。{仕事|しごと}ではそれなりに{経験|けいけん}を{積|つ}み、{人|ひと}に{教|おし}える{立場|たちば}にもある。その{私|わたし}が、{簡単|かんたん}な{曲|きょく}{一|ひと}つ{満足|まんぞく}に{弾|ひ}けない。{発表会|はっぴょうかい}の{前夜|ぜんや}には、やめる{理由|りゆう}ばかりを{数|かぞ}えていた。",
+      "{後|あと}になって{気|き}づいたのだが、{大人|おとな}が{新|あたら}しいことを{学|まな}ぶ{際|さい}に{妨|さまた}げとなるのは、{能力|のうりょく}の{衰|おとろ}えより、むしろこの「{下手|へた}な{自分|じぶん}」を{受|う}け{入|い}れられないことなのかもしれない。{子|こ}どもは、できないことが{当|あ}たり{前|まえ}の{世界|せかい}に{生|い}きている。だからこそ、{失敗|しっぱい}しても{平気|へいき}でまた{鍵盤|けんばん}に{向|む}かう。{一方|いっぽう}、{大人|おとな}は「できる{自分|じぶん}」に{慣|な}れすぎていて、できない{状態|じょうたい}に{身|み}を{置|お}くこと{自体|じたい}に{耐|た}えられないのだ。",
+      "{結局|けっきょく}、{私|わたし}は{発表会|はっぴょうかい}で{何度|なんど}もつかえながら、{最後|さいご}まで{弾|ひ}き{終|お}えた。{拍手|はくしゅ}はまばらだったが、{不思議|ふしぎ}と{恥|は}ずかしくはなかった。{上達|じょうたつ}とは、{下手|へた}な{時期|じき}を{飛|と}ばして{手|て}に{入|はい}るものではなく、{下手|へた}な{自分|じぶん}と{付|つ}き{合|あ}い{続|つづ}けた{先|さき}にしかないものなのだろう。{今|いま}も{私|わたし}の{演奏|えんそう}は{上手|じょうず}とは{言|い}いがたい。だが、{下手|へた}でいることを{引|ひ}き{受|う}けられるようになったことは、ピアノが{私|わたし}にくれた{何|なに}よりの{収穫|しゅうかく}である。"
+    ],
+    "translation": {
+      "en": "I started learning the piano after I turned forty. It had been a dream of mine since childhood, but once I began, it was harder than I had imagined. What hit me harder than my fingers not moving the way I wanted was watching children thirty years younger than me overtake me in no time. At work I have built up a fair amount of experience, and I am even in a position to teach others. Yet here I was, unable to play even one simple piece properly. On the night before the recital, I sat counting nothing but reasons to quit.\nI realized only later that what gets in the way when adults learn something new may be not so much declining ability as being unable to accept this ‘clumsy self.’ Children live in a world where not being able to do things is normal. That is exactly why they go back to the keyboard unbothered even after making mistakes. Adults, on the other hand, are so used to their ‘capable selves’ that they cannot bear even to put themselves in a state of not being able to do something.\nIn the end, I played through to the end at the recital, stumbling again and again. The applause was sparse, but strangely, I did not feel ashamed. Progress, I suppose, is not something you get by skipping the clumsy stage; it lies only at the end of continuing to live with your clumsy self. Even now my playing can hardly be called good. But having become able to accept being bad at something is the greatest thing the piano has given me.",
+      "zhHant": "過了四十歲之後，我開始學鋼琴。這是我從小就嚮往的事，但真正開始之後，卻比想像中還要辛苦。比起手指不聽使喚，更讓我難受的是，比我小三十歲的孩子們，一下子就超越了我。在工作上，我也算累積了相當的經驗，還處在指導別人的位置。這樣的我，卻連一首簡單的曲子都彈不好。發表會的前一晚，我滿腦子數的都是放棄的理由。\n後來我才發現，大人學習新事物時的阻礙，與其說是能力的衰退，或許更是無法接受這個「笨拙的自己」。孩子生活在一個做不到是理所當然的世界裡，正因如此，即使失敗了，也能若無其事地再次坐到琴鍵前。另一方面，大人太習慣「能幹的自己」，連讓自己處在做不到的狀態都無法忍受。\n結果，我在發表會上彈得結結巴巴，但還是彈到了最後。掌聲稀稀落落，但說也奇怪，我並不覺得丟臉。所謂進步，大概不是跳過笨拙的階段就能得到的，而是只存在於持續與笨拙的自己相處之後吧。現在我的演奏也還稱不上好。但是，能夠坦然接受自己的笨拙，是鋼琴帶給我最大的收穫。"
+    },
+    "glossary": [
+      { "ja": "こたえた", "meaning": { "en": "hit (someone) hard, was painful", "zhHant": "很難受、吃不消" } },
+      { "ja": "{追|お}い{越|こ}して", "meaning": { "en": "overtaking", "zhHant": "超越、趕過" } },
+      { "ja": "それなりに", "meaning": { "en": "to a reasonable degree, in its own way", "zhHant": "相當地、還算" } },
+      { "ja": "{衰|おとろ}え", "meaning": { "en": "decline, weakening", "zhHant": "衰退" } },
+      { "ja": "{鍵盤|けんばん}", "meaning": { "en": "keyboard (of a piano)", "zhHant": "琴鍵" } },
+      { "ja": "つかえながら", "meaning": { "en": "stumbling, faltering", "zhHant": "結結巴巴、卡住" } },
+      { "ja": "まばら", "meaning": { "en": "sparse, scattered", "zhHant": "稀稀落落" } },
+      { "ja": "{言|い}いがたい", "meaning": { "en": "can hardly be called", "zhHant": "很難說是、稱不上" } },
+      { "ja": "{収穫|しゅうかく}", "meaning": { "en": "harvest, gain", "zhHant": "收穫" } }
+    ],
+    "questions": [
+      {
+        "q": "{筆者|ひっしゃ}がピアノを{習|なら}い{始|はじ}めて、{最|もっと}もつらかったことは{何|なに}か。",
+        "options": [
+          "{指|ゆび}が{思|おも}うように{動|うご}かず、{練習|れんしゅう}してもなかなか{上達|じょうたつ}しなかったこと。",
+          "{仕事|しごと}が{忙|いそが}しく、{練習|れんしゅう}の{時間|じかん}を{十分|じゅうぶん}に{取|と}れなかったこと。",
+          "{発表会|はっぴょうかい}で{何度|なんど}も{間違|まちが}え、{拍手|はくしゅ}がまばらだったこと。",
+          "ずっと{年下|としした}の{子|こ}どもたちに、すぐに{追|お}い{抜|ぬ}かれてしまったこと。"
+        ],
+        "answer": 3,
+        "explain": {
+          "en": "The writer says that what hit harder than clumsy fingers was children thirty years younger overtaking them: …ことよりもこたえたのは、{自分|じぶん}より{三十|さんじゅう}も{年下|としした}の{子|こ}どもたちが…{追|お}い{越|こ}していくことだった. こたえる here means ‘to hit hard, to be painful.’ The fingers are mentioned only as the lesser pain. At the recital the applause was sparse, but the writer did not feel ashamed ({恥|は}ずかしくはなかった), and a busy job is never given as a problem.",
+          "zhHant": "作者說，比手指不聽使喚更難受的是：「{自分|じぶん}より{三十|さんじゅう}も{年下|としした}の{子|こ}どもたちが…{追|お}い{越|こ}していくことだった」。這裡的「こたえる」是『（打擊）很大、令人難受』的意思。手指的問題只是作為比較輕微的痛苦被提到。發表會上雖然掌聲稀落，作者卻「{恥|は}ずかしくはなかった」；文中也沒有說工作忙碌是問題。"
+        }
+      },
+      {
+        "q": "{筆者|ひっしゃ}によると、{大人|おとな}が{新|あたら}しいことを{学|まな}ぶ{際|さい}の{妨|さまた}げになるのは{何|なに}か。",
+        "options": [
+          "{年|とし}を{取|と}って、{新|あたら}しいことを{覚|おぼ}える{能力|のうりょく}が{衰|おとろ}えること。",
+          "できない{状態|じょうたい}にある{自分|じぶん}を{受|う}け{入|い}れられないこと。",
+          "{周|まわ}りの{人|ひと}に{下手|へた}な{演奏|えんそう}を{聞|き}かれて、{笑|わら}われること。",
+          "{人|ひと}に{教|おし}える{立場|たちば}にあるため、{学|まな}ぶ{時間|じかん}が{取|と}れないこと。"
+        ],
+        "answer": 1,
+        "explain": {
+          "en": "The writer says the obstacle is not so much declining ability as being unable to accept the ‘clumsy self’: {能力|のうりょく}の{衰|おとろ}えより、むしろこの「{下手|へた}な{自分|じぶん}」を{受|う}け{入|い}れられないこと. Adults cannot bear being in a state where they cannot do something. Declining ability is the explanation the writer puts aside with より、むしろ. Being laughed at by others is not mentioned; the problem is inside the learner. The writer's teaching role at work shows how used to being capable the writer is; it has nothing to do with a lack of time.",
+          "zhHant": "作者認為，阻礙與其說是能力衰退，不如說是無法接受「{下手|へた}な{自分|じぶん}」，也就是無法忍受讓自己處在做不到的狀態。能力衰退正是作者用「より、むしろ」排除的說法。文中沒有提到被別人嘲笑，問題出在學習者自己的內心。提到在工作上指導別人，是為了說明作者多麼習慣『能幹的自己』，和沒有時間無關。"
+        }
+      },
+      {
+        "q": "「{何|なに}よりの{収穫|しゅうかく}」とあるが、{筆者|ひっしゃ}は{何|なに}を{得|え}たと{考|かんが}えているか。",
+        "options": [
+          "{発表会|はっぴょうかい}で、{一度|いちど}も{間違|まちが}えずに{最後|さいご}まで{弾|ひ}き{終|お}えたこと。",
+          "{子|こ}どもたちに{負|ま}けないほど、ピアノが{上手|じょうず}になったこと。",
+          "{下手|へた}である{自分|じぶん}を{受|う}け{入|い}れられるようになったこと。",
+          "{下手|へた}な{時期|じき}を{経|へ}ずに{上達|じょうたつ}する{方法|ほうほう}を{見|み}つけたこと。"
+        ],
+        "answer": 2,
+        "explain": {
+          "en": "The last sentence says the greatest gain is that the writer has become able to accept being bad at something ({下手|へた}でいることを{引|ひ}き{受|う}けられるようになった). The writer stumbled many times at the recital (つかえながら) and says the playing can still hardly be called good ({上手|じょうず}とは{言|い}いがたい). The writer also says progress cannot be had by skipping the clumsy stage, the opposite of finding a shortcut.",
+          "zhHant": "最後一句說，最大的收穫是「{下手|へた}でいることを{引|ひ}き{受|う}けられるようになった」。作者在發表會上「つかえながら」，彈得結結巴巴，也說自己的演奏至今仍「{上手|じょうず}とは{言|い}いがたい」。作者還說進步不是跳過笨拙的階段就能得到的，這和找到捷徑正好相反。"
+        }
+      }
+    ]
+  }
+]
