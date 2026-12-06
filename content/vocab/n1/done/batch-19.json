@@ -1,0 +1,786 @@
+[
+  {
+    "id": "n1-v-1081",
+    "zh": ["盈餘、賺錢", "（貿易）順差"],
+    "ex": {
+      "ja": "新商品の売れ行きが好調で、会社は三年ぶりに黒字になった。",
+      "furigana": "{新商品|しんしょうひん}の{売|う}れ{行|ゆ}きが{好調|こうちょう}で、{会社|かいしゃ}は{三年|さんねん}ぶりに{黒字|くろじ}になった。",
+      "target": "黒字",
+      "en": "Thanks to strong sales of a new product, the company returned to the black for the first time in three years.",
+      "zh": "新產品銷售亮眼，公司睽違三年再度轉虧為盈。"
+    },
+    "tags": ["work", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1082",
+    "zh": ["軍艦", "戰艦"],
+    "ex": {
+      "ja": "港には、古い軍艦が記念館として保存されている。",
+      "furigana": "{港|みなと}には、{古|ふる}い{軍艦|ぐんかん}が{記念館|きねんかん}として{保存|ほぞん}されている。",
+      "target": "軍艦",
+      "en": "An old warship is preserved in the harbor as a memorial museum.",
+      "zh": "港口保存著一艘老軍艦，作為紀念館供人參觀。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1083",
+    "zh": ["軍事"],
+    "ex": {
+      "ja": "その島は、軍事上の重要な拠点だった。",
+      "furigana": "その{島|しま}は、{軍事|ぐんじ}{上|じょう}の{重要|じゅうよう}な{拠点|きょてん}だった。",
+      "target": "軍事",
+      "en": "The island was an important military base.",
+      "zh": "那座島曾是軍事上的重要據點。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1084",
+    "zh": ["君主", "國王、統治者"],
+    "ex": {
+      "ja": "この国では、君主は政治に直接関わらないことになっている。",
+      "furigana": "この{国|くに}では、{君主|くんしゅ}は{政治|せいじ}に{直接|ちょくせつ}{関|かか}わらないことになっている。",
+      "target": "君主",
+      "en": "In this country, the monarch is not supposed to be directly involved in politics.",
+      "zh": "在這個國家，君主依規定不直接參與政治。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1085",
+    "zh": ["人群、群眾", "群集、聚集"],
+    "ex": {
+      "ja": "群集心理に流されて、普段ならしないような行動をとる人もいる。",
+      "furigana": "{群集|ぐんしゅう}{心理|しんり}に{流|なが}されて、{普段|ふだん}ならしないような{行動|こうどう}をとる{人|ひと}もいる。",
+      "target": "群集",
+      "en": "Some people get swept up in crowd psychology and do things they normally wouldn't.",
+      "zh": "有些人會被群眾心理牽著走，做出平常不會做的舉動。"
+    },
+    "tags": ["society", "people"],
+    "freq": 3,
+    "note": "Same reading and nearly the same meaning as 群衆 (n1-v-1086), which is the usual word for a crowd of people. 群集 is also a verb (群集する 'to flock together'), appears in 群集心理 and is the ecology term for a biological community."
+  },
+  {
+    "id": "n1-v-1086",
+    "zh": ["群眾", "人群"],
+    "ex": {
+      "ja": "広場を埋め尽くした群衆から、大きな歓声が上がった。",
+      "furigana": "{広場|ひろば}を{埋|う}め{尽|つ}くした{群衆|ぐんしゅう}から、{大|おお}きな{歓声|かんせい}が{上|あ}がった。",
+      "target": "群衆",
+      "en": "A great cheer rose from the crowd that filled the square.",
+      "zh": "擠滿廣場的群眾爆出熱烈的歡呼聲。"
+    },
+    "tags": ["people", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1087",
+    "zh": ["軍備", "軍事裝備"],
+    "ex": {
+      "ja": "各国が軍備を拡張すれば、かえって戦争の危険が高まる。",
+      "furigana": "{各国|かっこく}が{軍備|ぐんび}を{拡張|かくちょう}すれば、かえって{戦争|せんそう}の{危険|きけん}が{高|たか}まる。",
+      "target": "軍備",
+      "en": "If every country expands its armaments, the risk of war actually goes up.",
+      "zh": "如果各國都擴充軍備，反而會提高戰爭的風險。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1088",
+    "zh": ["軍服", "軍裝"],
+    "ex": {
+      "ja": "祖父の若いころの写真には、軍服を着た姿が写っていた。",
+      "furigana": "{祖父|そふ}の{若|わか}いころの{写真|しゃしん}には、{軍服|ぐんぷく}を{着|き}た{姿|すがた}が{写|うつ}っていた。",
+      "target": "軍服",
+      "en": "In a photo of my grandfather as a young man, he was wearing a military uniform.",
+      "zh": "爺爺年輕時的照片裡，是他身穿軍服的模樣。"
+    },
+    "tags": ["clothing", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1089",
+    "zh": ["技藝、才藝", "表演"],
+    "ex": {
+      "ja": "芸の道に終わりはないと、ベテランの落語家は語った。",
+      "furigana": "{芸|げい}の{道|みち}に{終|お}わりはないと、ベテランの{落語家|らくごか}は{語|かた}った。",
+      "target": "芸",
+      "en": "There is no end to the path of one's art, the veteran rakugo storyteller said.",
+      "zh": "資深的落語家說，技藝之路永無止境。"
+    },
+    "tags": ["culture", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1090",
+    "zh": ["（時間）經過", "過程、進展"],
+    "ex": {
+      "ja": "手術から一週間が経過し、患者の容体は安定している。",
+      "furigana": "{手術|しゅじゅつ}から{一週間|いっしゅうかん}が{経過|けいか}し、{患者|かんじゃ}の{容体|ようだい}は{安定|あんてい}している。",
+      "target": "経過し",
+      "en": "A week has passed since the operation, and the patient's condition is stable.",
+      "zh": "手術後已經過了一週，病人的狀況很穩定。"
+    },
+    "tags": ["time", "health"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1091",
+    "zh": ["輕快", "輕鬆明快"],
+    "ex": {
+      "ja": "軽快な音楽に合わせて、子どもたちが踊り出した。",
+      "furigana": "{軽快|けいかい}な{音楽|おんがく}に{合|あ}わせて、{子|こ}どもたちが{踊|おど}り{出|だ}した。",
+      "target": "軽快な",
+      "en": "The children started dancing to the light, upbeat music.",
+      "zh": "孩子們隨著輕快的音樂跳起舞來。"
+    },
+    "tags": ["describing", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1092",
+    "zh": ["警戒、戒備", "提防"],
+    "ex": {
+      "ja": "大雨が予想されるため、気象庁は土砂災害への警戒を呼びかけている。",
+      "furigana": "{大雨|おおあめ}が{予想|よそう}されるため、{気象庁|きしょうちょう}は{土砂|どしゃ}{災害|さいがい}への{警戒|けいかい}を{呼|よ}びかけている。",
+      "target": "警戒",
+      "en": "Because heavy rain is expected, the Meteorological Agency is urging people to watch out for landslides.",
+      "zh": "由於預計會下豪雨，氣象廳呼籲民眾嚴加防範土石災害。"
+    },
+    "tags": ["weather", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1093",
+    "zh": ["（書信結尾的客套語）敬上"],
+    "ex": {
+      "ja": "手紙を「拝啓」で始めたら、最後は「敬具」で結ぶのが基本だ。",
+      "furigana": "{手紙|てがみ}を「{拝啓|はいけい}」で{始|はじ}めたら、{最後|さいご}は「{敬具|けいぐ}」で{結|むす}ぶのが{基本|きほん}だ。",
+      "target": "敬具",
+      "en": "If you open a letter with haikei ('Dear Sir or Madam'), the basic rule is to close it with keigu ('Sincerely').",
+      "zh": "書信若以『敬啟者』開頭，結尾基本上就要用『敬上』。"
+    },
+    "tags": ["communication", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1094",
+    "zh": ["減輕", "降低"],
+    "ex": {
+      "ja": "新しい機械の導入で、作業員の負担が大幅に軽減された。",
+      "furigana": "{新|あたら}しい{機械|きかい}の{導入|どうにゅう}で、{作業員|さぎょういん}の{負担|ふたん}が{大幅|おおはば}に{軽減|けいげん}された。",
+      "target": "軽減された",
+      "en": "Introducing the new machines greatly reduced the workers' burden.",
+      "zh": "引進新機器後，作業人員的負擔大幅減輕。"
+    },
+    "tags": ["work"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1095",
+    "zh": ["刊登", "登載"],
+    "ex": {
+      "ja": "私の投書が、今朝の新聞に掲載された。",
+      "furigana": "{私|わたし}の{投書|とうしょ}が、{今朝|けさ}の{新聞|しんぶん}に{掲載|けいさい}された。",
+      "target": "掲載された",
+      "en": "My letter to the editor was published in this morning's paper.",
+      "zh": "我的讀者投書刊登在今天早上的報紙上。"
+    },
+    "tags": ["communication", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1096",
+    "zh": ["傾斜", "坡度"],
+    "ex": {
+      "ja": "この坂は傾斜が急なので、自転車を降りて押して歩いた。",
+      "furigana": "この{坂|さか}は{傾斜|けいしゃ}が{急|きゅう}なので、{自転車|じてんしゃ}を{降|お}りて{押|お}して{歩|ある}いた。",
+      "target": "傾斜",
+      "en": "This hill is so steep that I got off my bike and walked it up.",
+      "zh": "這段坡很陡，所以我下車牽著腳踏車走。"
+    },
+    "tags": ["describing", "places"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1097",
+    "zh": ["形成", "塑造"],
+    "ex": {
+      "ja": "幼いころの体験は、人格の形成に大きな影響を与える。",
+      "furigana": "{幼|おさな}いころの{体験|たいけん}は、{人格|じんかく}の{形成|けいせい}に{大|おお}きな{影響|えいきょう}を{与|あた}える。",
+      "target": "形成",
+      "en": "Childhood experiences have a big influence on the formation of one's character.",
+      "zh": "幼年時期的經驗，對人格的形成有很大的影響。"
+    },
+    "tags": ["abstract"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1098",
+    "zh": ["形勢、局勢", "情勢"],
+    "ex": {
+      "ja": "後半に二点を入れて、形勢は一気に逆転した。",
+      "furigana": "{後半|こうはん}に{二点|にてん}を{入|い}れて、{形勢|けいせい}は{一気|いっき}に{逆転|ぎゃくてん}した。",
+      "target": "形勢",
+      "en": "Two goals in the second half turned the tables in one stroke.",
+      "zh": "下半場連進兩球，局勢一舉逆轉。"
+    },
+    "tags": ["abstract", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1099",
+    "zh": ["輕率", "草率、欠考慮"],
+    "ex": {
+      "ja": "大臣の軽率な発言が、国内外で批判を浴びた。",
+      "furigana": "{大臣|だいじん}の{軽率|けいそつ}な{発言|はつげん}が、{国内外|こくないがい}で{批判|ひはん}を{浴|あ}びた。",
+      "target": "軽率な",
+      "en": "The minister's careless remark drew criticism at home and abroad.",
+      "zh": "部長輕率的發言在國內外都遭到批評。"
+    },
+    "tags": ["describing", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1100",
+    "zh": ["刑罰"],
+    "ex": {
+      "ja": "飲酒運転に対する刑罰は、年々重くなっている。",
+      "furigana": "{飲酒|いんしゅ}{運転|うんてん}に{対|たい}する{刑罰|けいばつ}は、{年々|ねんねん}{重|おも}くなっている。",
+      "target": "刑罰",
+      "en": "Penalties for drunk driving are getting heavier every year.",
+      "zh": "對酒駕的刑罰逐年加重。"
+    },
+    "tags": ["society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1101",
+    "zh": ["經費", "開銷、費用"],
+    "ex": {
+      "ja": "出張の交通費は、経費として会社に請求できます。",
+      "furigana": "{出張|しゅっちょう}の{交通費|こうつうひ}は、{経費|けいひ}として{会社|かいしゃ}に{請求|せいきゅう}できます。",
+      "target": "経費",
+      "en": "You can claim travel costs for business trips from the company as expenses.",
+      "zh": "出差的交通費可以當作經費向公司請款。"
+    },
+    "tags": ["work"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1102",
+    "zh": ["（日本警察職級）警部", "督察"],
+    "ex": {
+      "ja": "事件の捜査は、ベテランの警部が指揮をとることになった。",
+      "furigana": "{事件|じけん}の{捜査|そうさ}は、ベテランの{警部|けいぶ}が{指揮|しき}をとることになった。",
+      "target": "警部",
+      "en": "It was decided that a veteran police inspector would lead the investigation.",
+      "zh": "這起案件決定由一位資深督察指揮偵辦。"
+    },
+    "tags": ["people", "society"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1103",
+    "zh": ["轉換、轉變", "轉型"],
+    "ex": {
+      "ja": "会社は、ガソリン車から電気自動車への転換を急いでいる。",
+      "furigana": "{会社|かいしゃ}は、ガソリン{車|しゃ}から{電気|でんき}{自動車|じどうしゃ}への{転換|てんかん}を{急|いそ}いでいる。",
+      "target": "転換",
+      "en": "The company is hurrying to switch from gasoline cars to electric vehicles.",
+      "zh": "公司正加緊從汽油車轉型為電動車。"
+    },
+    "tags": ["abstract", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1104",
+    "zh": ["搬家", "遷居"],
+    "ex": {
+      "ja": "転居された方は、二週間以内に届け出てください。",
+      "furigana": "{転居|てんきょ}された{方|かた}は、{二週間|にしゅうかん}{以内|いない}に{届|とど}け{出|で}てください。",
+      "target": "転居された",
+      "en": "If you have moved, please file a notification within two weeks.",
+      "zh": "已遷居的民眾，請於兩週內辦理登記。"
+    },
+    "tags": ["home", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1105",
+    "zh": ["調職", "（公司內）調任"],
+    "ex": {
+      "ja": "父の転勤で、小学生のころは三回も引っ越した。",
+      "furigana": "{父|ちち}の{転勤|てんきん}で、{小学生|しょうがくせい}のころは{三回|さんかい}も{引|ひ}っ{越|こ}した。",
+      "target": "転勤",
+      "en": "Because of my father's job transfers, we moved three times when I was in elementary school.",
+      "zh": "因為爸爸調職，我念小學時搬了三次家。"
+    },
+    "tags": ["work", "family"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1106",
+    "zh": ["檢查", "檢修"],
+    "ex": {
+      "ja": "エレベーターは、月に一度専門の業者が点検している。",
+      "furigana": "エレベーターは、{月|つき}に{一度|いちど}{専門|せんもん}の{業者|ぎょうしゃ}が{点検|てんけん}している。",
+      "target": "点検して",
+      "en": "A specialist company inspects the elevator once a month.",
+      "zh": "電梯每個月由專業廠商檢查一次。"
+    },
+    "tags": ["daily", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1107",
+    "zh": ["電源"],
+    "ex": {
+      "ja": "上映中は、携帯電話の電源をお切りください。",
+      "furigana": "{上映|じょうえい}{中|ちゅう}は、{携帯|けいたい}{電話|でんわ}の{電源|でんげん}をお{切|き}りください。",
+      "target": "電源",
+      "en": "Please turn off your mobile phones during the screening.",
+      "zh": "放映期間請關閉手機電源。"
+    },
+    "tags": ["technology"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1108",
+    "zh": ["天堂", "樂園"],
+    "ex": {
+      "ja": "祖母は、先に天国へ行った祖父のことをよく話していた。",
+      "furigana": "{祖母|そぼ}は、{先|さき}に{天国|てんごく}へ{行|い}った{祖父|そふ}のことをよく{話|はな}していた。",
+      "target": "天国",
+      "en": "My grandmother often talked about my grandfather, who had gone to heaven before her.",
+      "zh": "奶奶常常提起比她先上天堂的爺爺。"
+    },
+    "tags": ["culture", "family"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1109",
+    "zh": ["天才"],
+    "ex": {
+      "ja": "彼女は四歳でピアノを弾きこなし、天才と呼ばれた。",
+      "furigana": "{彼女|かのじょ}は{四歳|よんさい}でピアノを{弾|ひ}きこなし、{天才|てんさい}と{呼|よ}ばれた。",
+      "target": "天才",
+      "en": "She had mastered the piano by the age of four and was called a genius.",
+      "zh": "她四歲就能熟練彈奏鋼琴，被稱為天才。"
+    },
+    "tags": ["people"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1110",
+    "zh": ["天災", "自然災害"],
+    "ex": {
+      "ja": "天災は防げなくても、日ごろの備えで被害を減らすことはできる。",
+      "furigana": "{天災|てんさい}は{防|ふせ}げなくても、{日|ひ}ごろの{備|そな}えで{被害|ひがい}を{減|へ}らすことはできる。",
+      "target": "天災",
+      "en": "Even if natural disasters can't be prevented, everyday preparation can reduce the damage.",
+      "zh": "天災雖然無法避免，但平時做好準備就能減少損害。"
+    },
+    "tags": ["nature", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1111",
+    "zh": ["展示", "陳列"],
+    "ex": {
+      "ja": "博物館では、発掘された土器が年代順に展示されている。",
+      "furigana": "{博物館|はくぶつかん}では、{発掘|はっくつ}された{土器|どき}が{年代|ねんだい}{順|じゅん}に{展示|てんじ}されている。",
+      "target": "展示されて",
+      "en": "At the museum, excavated pottery is displayed in chronological order.",
+      "zh": "博物館裡依年代順序展示著出土的陶器。"
+    },
+    "tags": ["culture", "places"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1112",
+    "zh": ["傳說", "傳奇"],
+    "ex": {
+      "ja": "この湖には、竜が住んでいたという伝説が残っている。",
+      "furigana": "この{湖|みずうみ}には、{竜|りゅう}が{住|す}んでいたという{伝説|でんせつ}が{残|のこ}っている。",
+      "target": "伝説",
+      "en": "There is a legend that a dragon once lived in this lake.",
+      "zh": "這座湖流傳著曾有龍棲息的傳說。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1113",
+    "zh": ["虛線", "點線"],
+    "ex": {
+      "ja": "点線に沿って、はさみで切り取ってください。",
+      "furigana": "{点線|てんせん}に{沿|そ}って、はさみで{切|き}り{取|と}ってください。",
+      "target": "点線",
+      "en": "Please cut along the dotted line with scissors.",
+      "zh": "請用剪刀沿著虛線剪下。"
+    },
+    "tags": ["daily"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1114",
+    "zh": ["轉為、轉變", "轉向"],
+    "ex": {
+      "ja": "株価は、午後に入って上昇に転じた。",
+      "furigana": "{株価|かぶか}は、{午後|ごご}に{入|はい}って{上昇|じょうしょう}に{転|てん}じた。",
+      "target": "転じた",
+      "en": "Stock prices turned upward in the afternoon.",
+      "zh": "股價進入下午後轉為上漲。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1115",
+    "zh": ["轉為、轉變", "轉移（目光、方向）"],
+    "ex": {
+      "ja": "国内の需要が伸び悩む中、海外に目を転ずる企業が増えている。",
+      "furigana": "{国内|こくない}の{需要|じゅよう}が{伸|の}び{悩|なや}む{中|なか}、{海外|かいがい}に{目|め}を{転|てん}ずる{企業|きぎょう}が{増|ふ}えている。",
+      "target": "転ずる",
+      "en": "With domestic demand stagnating, more and more companies are turning their eyes overseas.",
+      "zh": "在國內需求成長停滯之際，將目光轉向海外的企業越來越多。"
+    },
+    "tags": ["society", "work"],
+    "freq": 3,
+    "note": "Written-style variant of 転じる (n1-v-1114), same meaning."
+  },
+  {
+    "id": "n1-v-1116",
+    "zh": ["天體", "星體"],
+    "ex": {
+      "ja": "今夜は空が澄んでいて、天体観測にぴったりだ。",
+      "furigana": "{今夜|こんや}は{空|そら}が{澄|す}んでいて、{天体|てんたい}{観測|かんそく}にぴったりだ。",
+      "target": "天体",
+      "en": "The sky is clear tonight, perfect for stargazing.",
+      "zh": "今晚天空清澈，很適合觀測天體。"
+    },
+    "tags": ["nature", "hobbies"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1117",
+    "zh": ["傳達", "傳遞"],
+    "ex": {
+      "ja": "社内の情報伝達をスムーズにするため、新しいシステムを導入した。",
+      "furigana": "{社内|しゃない}の{情報|じょうほう}{伝達|でんたつ}をスムーズにするため、{新|あたら}しいシステムを{導入|どうにゅう}した。",
+      "target": "伝達",
+      "en": "We introduced a new system to make the flow of information within the company smoother.",
+      "zh": "為了讓公司內部的資訊傳達更順暢，我們導入了新系統。"
+    },
+    "tags": ["communication", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1118",
+    "zh": ["天地", "宇宙、世界"],
+    "ex": {
+      "ja": "夜明けの山頂に立つと、天地の広大さに言葉を失った。",
+      "furigana": "{夜明|よあ}けの{山頂|さんちょう}に{立|た}つと、{天地|てんち}の{広大|こうだい}さに{言葉|ことば}を{失|うしな}った。",
+      "target": "天地",
+      "en": "Standing on the summit at dawn, I was left speechless by the vastness of heaven and earth.",
+      "zh": "黎明時分站在山頂上，天地之遼闊令我說不出話來。"
+    },
+    "tags": ["nature", "abstract"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1119",
+    "zh": ["（後接否定）完全、根本", "簡直"],
+    "ex": {
+      "ja": "説明書を読んでみたが、てんで意味がわからなかった。",
+      "furigana": "{説明書|せつめいしょ}を{読|よ}んでみたが、てんで{意味|いみ}がわからなかった。",
+      "target": "てんで",
+      "en": "I tried reading the manual, but I couldn't make head or tail of it.",
+      "zh": "我試著讀了說明書，卻完全看不懂。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1120",
+    "zh": ["調任", "轉任"],
+    "ex": {
+      "ja": "担任の先生が、来月ほかの学校に転任することになった。",
+      "furigana": "{担任|たんにん}の{先生|せんせい}が、{来月|らいげつ}ほかの{学校|がっこう}に{転任|てんにん}することになった。",
+      "target": "転任する",
+      "en": "Our homeroom teacher is being transferred to another school next month.",
+      "zh": "我們的導師下個月要調到別的學校任教。"
+    },
+    "tags": ["school", "work"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1121",
+    "zh": ["眺望", "展望、前景"],
+    "ex": {
+      "ja": "社長は記者会見で、今後の経営の展望を語った。",
+      "furigana": "{社長|しゃちょう}は{記者|きしゃ}{会見|かいけん}で、{今後|こんご}の{経営|けいえい}の{展望|てんぼう}を{語|かた}った。",
+      "target": "展望",
+      "en": "At the press conference, the company president spoke about the outlook for the business.",
+      "zh": "總經理在記者會上談到公司今後的經營展望。"
+    },
+    "tags": ["work", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1122",
+    "zh": ["傳入", "（自古）流傳下來"],
+    "ex": {
+      "ja": "仏教が日本に伝来したのは、六世紀のことだとされている。",
+      "furigana": "{仏教|ぶっきょう}が{日本|にほん}に{伝来|でんらい}したのは、{六世紀|ろくせいき}のことだとされている。",
+      "target": "伝来した",
+      "en": "Buddhism is said to have reached Japan in the sixth century.",
+      "zh": "一般認為佛教是在六世紀傳入日本的。"
+    },
+    "tags": ["culture"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1123",
+    "zh": ["跌落、摔落", "（地位）淪落、下滑"],
+    "ex": {
+      "ja": "連敗が続き、チームは最下位に転落した。",
+      "furigana": "{連敗|れんぱい}が{続|つづ}き、チームは{最下位|さいかい}に{転落|てんらく}した。",
+      "target": "転落した",
+      "en": "After a string of losses, the team fell to last place.",
+      "zh": "球隊連吞敗仗，跌落到最後一名。"
+    },
+    "tags": ["society", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1124",
+    "zh": ["詢問", "查詢、洽詢"],
+    "ex": {
+      "ja": "在庫があるかどうか、メーカーに問い合わせてみます。",
+      "furigana": "{在庫|ざいこ}があるかどうか、メーカーに{問|と}い{合|あ}わせてみます。",
+      "target": "問い合わせて",
+      "en": "I'll check with the manufacturer whether they have it in stock.",
+      "zh": "我向廠商詢問看看有沒有庫存。"
+    },
+    "tags": ["communication", "shopping"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1125",
+    "zh": ["（接頭詞）本、這個", "該"],
+    "ex": {
+      "ja": "当ホテルでは、全館禁煙とさせていただいております。",
+      "furigana": "{当|とう}ホテルでは、{全館|ぜんかん}{禁煙|きんえん}とさせていただいております。",
+      "target": "当",
+      "en": "Smoking is not permitted anywhere in this hotel.",
+      "zh": "本飯店全館禁菸。"
+    },
+    "tags": ["basic", "travel"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1126",
+    "zh": ["軀幹", "身軀"],
+    "ex": {
+      "ja": "この犬は胴が長く、足が短いのが特徴だ。",
+      "furigana": "この{犬|いぬ}は{胴|どう}が{長|なが}く、{足|あし}が{短|みじか}いのが{特徴|とくちょう}だ。",
+      "target": "胴",
+      "en": "This dog is characterized by its long body and short legs.",
+      "zh": "這種狗的特徵是身軀長、腿短。"
+    },
+    "tags": ["body", "animals"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1127",
+    "zh": ["同意、贊成", "同義"],
+    "ex": {
+      "ja": "個人情報の利用には、本人の同意が必要です。",
+      "furigana": "{個人|こじん}{情報|じょうほう}の{利用|りよう}には、{本人|ほんにん}の{同意|どうい}が{必要|ひつよう}です。",
+      "target": "同意",
+      "en": "Using someone's personal information requires their consent.",
+      "zh": "使用個人資料需要經過本人同意。"
+    },
+    "tags": ["communication", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1128",
+    "zh": ["動員", "調動（人力）"],
+    "ex": {
+      "ja": "捜索には、警察や消防など五百人が動員された。",
+      "furigana": "{捜索|そうさく}には、{警察|けいさつ}や{消防|しょうぼう}など{五百人|ごひゃくにん}が{動員|どういん}された。",
+      "target": "動員された",
+      "en": "Five hundred people, including police and firefighters, were mobilized for the search.",
+      "zh": "搜索行動動員了警察、消防人員等五百人。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1129",
+    "zh": ["同感", "有同樣的看法"],
+    "ex": {
+      "ja": "もっと休みを増やすべきだという意見には、私も同感です。",
+      "furigana": "もっと{休|やす}みを{増|ふ}やすべきだという{意見|いけん}には、{私|わたし}も{同感|どうかん}です。",
+      "target": "同感",
+      "en": "I agree with the view that we should have more days off.",
+      "zh": "對於應該增加休假的意見，我也有同感。"
+    },
+    "tags": ["communication", "feelings"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1130",
+    "zh": ["陶器", "陶瓷器"],
+    "ex": {
+      "ja": "この町は昔から陶器の産地として知られている。",
+      "furigana": "この{町|まち}は{昔|むかし}から{陶器|とうき}の{産地|さんち}として{知|し}られている。",
+      "target": "陶器",
+      "en": "This town has long been known for producing pottery.",
+      "zh": "這個小鎮自古以來就以出產陶器聞名。"
+    },
+    "tags": ["culture"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1131",
+    "zh": ["討論", "商討"],
+    "ex": {
+      "ja": "この案については、次回の会議で改めて討議することになった。",
+      "furigana": "この{案|あん}については、{次回|じかい}の{会議|かいぎ}で{改|あらた}めて{討議|とうぎ}することになった。",
+      "target": "討議する",
+      "en": "It was decided to discuss this proposal again at the next meeting.",
+      "zh": "這項提案決定在下次會議重新討論。"
+    },
+    "tags": ["work", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1132",
+    "zh": ["動機"],
+    "ex": {
+      "ja": "警察は、容疑者が犯行に及んだ動機を調べている。",
+      "furigana": "{警察|けいさつ}は、{容疑者|ようぎしゃ}が{犯行|はんこう}に{及|およ}んだ{動機|どうき}を{調|しら}べている。",
+      "target": "動機",
+      "en": "Police are looking into the suspect's motive for the crime.",
+      "zh": "警方正在調查嫌犯的犯案動機。"
+    },
+    "tags": ["abstract", "society"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1133",
+    "zh": ["等級"],
+    "ex": {
+      "ja": "りんごは、大きさや色によっていくつかの等級に分けられている。",
+      "furigana": "りんごは、{大|おお}きさや{色|いろ}によっていくつかの{等級|とうきゅう}に{分|わ}けられている。",
+      "target": "等級",
+      "en": "Apples are sorted into several grades by size and color.",
+      "zh": "蘋果依照大小和顏色分成幾個等級。"
+    },
+    "tags": ["describing"],
+    "freq": 3
+  },
+  {
+    "id": "n1-v-1134",
+    "zh": ["同年級", "同班"],
+    "ex": {
+      "ja": "彼とは小学校で同級だったが、卒業以来一度も会っていない。",
+      "furigana": "{彼|かれ}とは{小学校|しょうがっこう}で{同級|どうきゅう}だったが、{卒業|そつぎょう}{以来|いらい}{一度|いちど}も{会|あ}っていない。",
+      "target": "同級",
+      "en": "He and I were in the same class at elementary school, but I haven't seen him once since graduation.",
+      "zh": "我和他小學時同班，但畢業後就再也沒見過面。"
+    },
+    "tags": ["school", "people"],
+    "freq": 3,
+    "note": "On its own fairly rare; mostly met in 同級生 'classmate'."
+  },
+  {
+    "id": "n1-v-1135",
+    "zh": ["同住", "住在一起"],
+    "ex": {
+      "ja": "結婚後も、しばらくは妻の両親と同居していた。",
+      "furigana": "{結婚|けっこん}{後|ご}も、しばらくは{妻|つま}の{両親|りょうしん}と{同居|どうきょ}していた。",
+      "target": "同居して",
+      "en": "Even after we married, we lived with my wife's parents for a while.",
+      "zh": "婚後有一段時間，我們和太太的父母同住。"
+    },
+    "tags": ["family", "home"],
+    "freq": 2,
+    "note": "Partial false friend: Chinese 同居 often suggests an unmarried couple living together; Japanese 同居 is any sharing of a home, most often with family (親と同居する, 二世帯同居)."
+  },
+  {
+    "id": "n1-v-1136",
+    "zh": ["上學", "到校"],
+    "ex": {
+      "ja": "台風の影響で、今日は登校時間が二時間遅くなった。",
+      "furigana": "{台風|たいふう}の{影響|えいきょう}で、{今日|きょう}は{登校|とうこう}{時間|じかん}が{二時間|にじかん}{遅|おそ}くなった。",
+      "target": "登校",
+      "en": "Because of the typhoon, the time for arriving at school was pushed back two hours today.",
+      "zh": "受颱風影響，今天的到校時間延後兩小時。"
+    },
+    "tags": ["school"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1137",
+    "zh": ["整合", "合併、統一"],
+    "ex": {
+      "ja": "少子化の影響で、近くの二つの小学校が統合された。",
+      "furigana": "{少子化|しょうしか}の{影響|えいきょう}で、{近|ちか}くの{二|ふた}つの{小学校|しょうがっこう}が{統合|とうごう}された。",
+      "target": "統合された",
+      "en": "Due to the falling birthrate, two nearby elementary schools were merged.",
+      "zh": "受少子化影響，附近的兩所小學合併了。"
+    },
+    "tags": ["society", "school"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1138",
+    "zh": ["動向", "趨勢"],
+    "ex": {
+      "ja": "投資家たちは、中央銀行の動向に注目している。",
+      "furigana": "{投資家|とうしか}たちは、{中央|ちゅうおう}{銀行|ぎんこう}の{動向|どうこう}に{注目|ちゅうもく}している。",
+      "target": "動向",
+      "en": "Investors are closely watching the central bank's moves.",
+      "zh": "投資人正密切關注中央銀行的動向。"
+    },
+    "tags": ["society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-1139",
+    "zh": ["投資"],
+    "ex": {
+      "ja": "将来に備えて、少しずつ投資を始める若者が増えている。",
+      "furigana": "{将来|しょうらい}に{備|そな}えて、{少|すこ}しずつ{投資|とうし}を{始|はじ}める{若者|わかもの}が{増|ふ}えている。",
+      "target": "投資",
+      "en": "More and more young people are starting to invest little by little to prepare for the future.",
+      "zh": "為了將來做準備，開始一點一點投資的年輕人越來越多。"
+    },
+    "tags": ["society", "work"],
+    "freq": 1
+  },
+  {
+    "id": "n1-v-1140",
+    "zh": ["同情", "憐憫"],
+    "ex": {
+      "ja": "同情されるより、黙ってそばにいてくれるほうがありがたい。",
+      "furigana": "{同情|どうじょう}されるより、{黙|だま}ってそばにいてくれるほうがありがたい。",
+      "target": "同情される",
+      "en": "Rather than being pitied, I'd be more grateful if someone just stayed by my side quietly.",
+      "zh": "與其被同情，我更希望有人默默陪在身邊。"
+    },
+    "tags": ["feelings"],
+    "freq": 1
+  }
+]
