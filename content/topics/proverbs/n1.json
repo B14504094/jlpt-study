@@ -1,0 +1,725 @@
+{
+  "topic": "proverbs",
+  "level": "N1",
+  "sections": [
+    {
+      "id": "kanbun-classics",
+      "title": { "en": "Chinese classics read the Japanese way", "zhHant": "以日式訓讀呈現的中文典故" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many N1 proverbs are lines from Chinese classics read the Japanese way ({訓読|くんどく}): the words are put into Japanese order and old endings are added. If you can read classical Chinese, the meaning is easy; the hard part is the Japanese wording, which must be quoted exactly. The four old forms in the table below cover most of them.",
+            "zhHant": "很多 N1 程度的諺語，是把中文古籍的句子用日語的方式（「{訓読|くんどく}」）來讀：把字詞改成日語的語序，再加上古語的詞尾。看得懂文言文的話，意思不難；難的是日語的說法，引用時必須一字不差。下表的四種古語形式，可以涵蓋大部分的例子。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Old forms in Chinese-origin proverbs", "zhHant": "源自中文的諺語裡的古語形式" },
+          "head": [
+            { "en": "Old form", "zhHant": "古語形式" },
+            { "en": "Modern Japanese", "zhHant": "現代日語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            ["{入|い}らずんば", "{入|はい}らなければ", { "en": "if (you) do not enter", "zhHant": "如果不進入" }],
+            ["{得|え}ず、{正|ただ}さず", "{得|え}られない、{直|なお}さない", { "en": "cannot get, does not straighten", "zhHant": "得不到、不整理" }],
+            ["〜となるも", "〜になっても", { "en": "even if (you) become", "zhHant": "即使成為" }],
+            ["〜となるなかれ", "〜になってはいけない", { "en": "do not become", "zhHant": "不要成為" }]
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{虎穴|こけつ}に{入|い}らずんば{虎子|こじ}を{得|え}ず",
+              "meaning": { "en": "without entering the tiger's den you cannot take its cub: no great gain without great risk", "zhHant": "不入虎穴，焉得虎子：不冒險就無法得到大成果" },
+              "note": {
+                "en": "From the Book of the Later Han, in the story of the envoy Ban Chao. Used to encourage a bold step.",
+                "zhHant": "出自《後漢書·班超傳》，原文是『不入虎穴，不得虎子』。用來鼓勵人勇敢踏出一步。"
+              }
+            },
+            {
+              "ja": "{背水|はいすい}の{陣|じん}",
+              "meaning": { "en": "a battle line with its back to the river: a position with no retreat", "zhHant": "背水一戰、沒有退路的決心" },
+              "note": {
+                "en": "From the general Han Xin in the Records of the Grand Historian. Japanese says {背水|はいすい}の{陣|じん}を{敷|し}く or {背水|はいすい}の{陣|じん}で{臨|のぞ}む.",
+                "zhHant": "出自《史記·淮陰侯列傳》韓信的故事。中文多說『背水一戰』，日語則說「{背水|はいすい}の{陣|じん}を{敷|し}く」或「{背水|はいすい}の{陣|じん}で{臨|のぞ}む」。"
+              }
+            },
+            {
+              "ja": "{李下|りか}に{冠|かんむり}を{正|ただ}さず",
+              "meaning": { "en": "do not straighten your hat under a plum tree: avoid anything that could make people suspect you", "zhHant": "李下不正冠：避免做出讓人起疑的舉動" },
+              "note": {
+                "en": "From an old Chinese poem that also says not to retie your shoes in a melon field; Japanese has that half too: {瓜田|かでん}に{履|くつ}を{納|い}れず.",
+                "zhHant": "出自古樂府〈君子行〉『瓜田不納履，李下不正冠』。中文常濃縮成『瓜田李下』，日語也有前半句「{瓜田|かでん}に{履|くつ}を{納|い}れず」。"
+              }
+            },
+            {
+              "ja": "{虎|とら}の{威|い}を{借|か}る{狐|きつね}",
+              "meaning": { "en": "the fox that borrows the tiger's authority: someone who throws their weight around using a powerful person's name", "zhHant": "狐假虎威" },
+              "note": {
+                "en": "From the Strategies of the Warring States. Japanese keeps the whole story as a noun phrase about a person: あの{人|ひと}は{虎|とら}の{威|い}を{借|か}る{狐|きつね}だ.",
+                "zhHant": "出自《戰國策·楚策》。日語把整個故事說成一個指人的名詞片語：「あの{人|ひと}は{虎|とら}の{威|い}を{借|か}る{狐|きつね}だ」。"
+              }
+            },
+            {
+              "ja": "{鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ",
+              "meaning": { "en": "be the head of a chicken rather than the tail of an ox: better to lead a small group than follow in a big one", "zhHant": "寧為雞首，不為牛後：寧可在小團體當領袖，也不要在大團體裡當跟班" },
+              "note": {
+                "en": "From the Records of the Grand Historian (the strategist Su Qin). Often used about choosing a small company or school over a big one. Short form: {鶏口牛後|けいこうぎゅうご}.",
+                "zhHant": "出自《史記·蘇秦列傳》『寧為雞口，無為牛後』。常用在選擇小公司或小學校而不選大的時候。簡稱「{鶏口牛後|けいこうぎゅうご}」。"
+              }
+            },
+            {
+              "ja": "{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く",
+              "meaning": { "en": "burnt by hot soup, you blow on a cold dish: being overcautious after one bad experience", "zhHant": "懲羹吹齏：吃過一次虧之後過度小心" },
+              "note": {
+                "en": "From the Songs of Chu. {羹|あつもの} is hot soup and {膾|なます} a cold dish of vinegared fish or vegetables. Chinese more often says that someone bitten by a snake is afraid of a rope for ten years.",
+                "zhHant": "出自《楚辭·九章·惜誦》『懲於羹者而吹齏兮』。「{羹|あつもの}」是熱湯，「{膾|なます}」是涼拌的醋漬魚或蔬菜。中文更常說『一朝被蛇咬，十年怕草繩』。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{危険|きけん}はありますが、{虎穴|こけつ}に{入|い}らずんば{虎子|こじ}を{得|え}ずと{言|い}いますから、{海外|かいがい}{進出|しんしゅつ}に{挑戦|ちょうせん}します。",
+              "en": "There are risks, but nothing ventured, nothing gained, as they say, so we will try expanding overseas.",
+              "zhHant": "雖然有風險，但俗話說不入虎穴焉得虎子，所以我們要挑戰進軍海外。"
+            },
+            {
+              "ja": "{今回|こんかい}{負|ま}ければ{引退|いんたい}すると{決|き}めて、{彼|かれ}は{背水|はいすい}の{陣|じん}で{試合|しあい}に{臨|のぞ}みました。",
+              "en": "Having decided to retire if he lost this time, he went into the match with no way back.",
+              "zhHant": "他決定這次輸了就退休，抱著背水一戰的決心迎接比賽。"
+            },
+            {
+              "ja": "{李下|りか}に{冠|かんむり}を{正|ただ}さずで、{審査員|しんさいん}は{応募者|おうぼしゃ}と{個人的|こじんてき}に{会|あ}わないことになっています。",
+              "en": "To avoid any suspicion, the judges are not allowed to meet entrants privately.",
+              "zhHant": "為了避免瓜田李下之嫌，評審規定不得私下與參賽者見面。"
+            },
+            {
+              "ja": "{社長|しゃちょう}の{息子|むすこ}だからといって{威張|いば}っている{彼|かれ}は、まさに{虎|とら}の{威|い}を{借|か}る{狐|きつね}です。",
+              "en": "He acts high and mighty just because he is the president's son: a real fox borrowing the tiger's authority.",
+              "zhHant": "他只因為是社長的兒子就耀武揚威，簡直是狐假虎威。"
+            },
+            {
+              "ja": "{大企業|だいきぎょう}の{内定|ないてい}を{断|ことわ}って、{社員|しゃいん}{十人|じゅうにん}の{会社|かいしゃ}を{選|えら}びました。{鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれです。",
+              "en": "I turned down a job offer from a big corporation and chose a company with ten employees. Better the head of a chicken than the tail of an ox.",
+              "zhHant": "我回絕了大企業的錄取，選擇了一家只有十名員工的公司。寧為雞首，不為牛後嘛。"
+            },
+            {
+              "ja": "{一度|いちど}{詐欺|さぎ}にあってから、{祖母|そぼ}は{家族|かぞく}からの{電話|でんわ}まで{疑|うたが}うようになりました。{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}くですね。",
+              "en": "Since she was once taken in by a scam, my grandmother has started doubting even calls from the family. Once bitten, twice shy.",
+              "zhHant": "自從被詐騙過一次，祖母連家人打來的電話都會懷疑。真是一朝被蛇咬，十年怕草繩。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-proverbs-01",
+          "ja": "{失敗|しっぱい}を{恐|おそ}れていては{何|なに}も{得|え}られません。{虎穴|こけつ}に（　）{虎子|こじ}を{得|え}ずですよ。",
+          "options": ["{入|い}らずんば", "{入|はい}れば", "{入|い}るなかれ", "{入|はい}っても"],
+          "answer": 0,
+          "translation": {
+            "en": "If you are afraid of failing, you will get nothing. Nothing ventured, nothing gained.",
+            "zhHant": "害怕失敗的話，什麼也得不到。不入虎穴，焉得虎子啊。"
+          },
+          "explain": {
+            "en": "The fixed form is {虎穴|こけつ}に{入|い}らずんば{虎子|こじ}を{得|え}ず: ずんば is the old 'if … not'. {入|はい}れば (if you enter) and {入|はい}っても (even if you enter) give the wrong logic, and なかれ (do not) would forbid the very step the saying encourages.",
+            "zhHant": "固定說法是「{虎穴|こけつ}に{入|い}らずんば{虎子|こじ}を{得|え}ず」，「ずんば」是古語的『如果不……』。「{入|はい}れば」（如果進去）和「{入|はい}っても」（即使進去）邏輯不對，「なかれ」（不要）則是禁止這句諺語所鼓勵的行動。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-02",
+          "ask": {
+            "en": "A friend turned down a job at a big firm to lead a team at a small start-up. Which proverb fits?",
+            "zhHant": "朋友拒絕了大公司的工作，選擇到小型新創公司帶領團隊。哪一句諺語最貼切？"
+          },
+          "options": [
+            "{鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ",
+            "{虎|とら}の{威|い}を{借|か}る{狐|きつね}",
+            "{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く",
+            "{李下|りか}に{冠|かんむり}を{正|ただ}さず"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Choosing to lead in a small place rather than follow in a big one is {鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ. {虎|とら}の{威|い}を{借|か}る{狐|きつね} is showing off with someone else's power, {羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く is overcaution after a bad experience, and {李下|りか}に{冠|かんむり}を{正|ただ}さず is avoiding suspicion.",
+            "zhHant": "寧可在小地方當領袖，也不在大地方當跟班，是「{鶏口|けいこう}となるも{牛後|ぎゅうご}となるなかれ」。「{虎|とら}の{威|い}を{借|か}る{狐|きつね}」是仗勢欺人，「{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く」是吃過虧後過度小心，「{李下|りか}に{冠|かんむり}を{正|ただ}さず」是避免嫌疑。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-03",
+          "ja": "{前|まえ}の{取引先|とりひきさき}に{騙|だま}されてから、{部長|ぶちょう}はどんなに{小|ちい}さな{契約|けいやく}にも{弁護士|べんごし}を{呼|よ}びます。まさに（　）ですね。",
+          "options": [
+            "{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く",
+            "{背水|はいすい}の{陣|じん}",
+            "{虎|とら}の{威|い}を{借|か}る{狐|きつね}",
+            "{虎穴|こけつ}に{入|い}らずんば{虎子|こじ}を{得|え}ず"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Ever since a former client cheated him, our manager calls in a lawyer for even the smallest contract. Once bitten, twice shy.",
+            "zhHant": "自從被以前的客戶騙過，經理連再小的合約都要請律師來。真是一朝被蛇咬，十年怕草繩。"
+          },
+          "explain": {
+            "en": "Being far too careful because of one bad experience is {羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く. {背水|はいすい}の{陣|じん} is having no way back, {虎|とら}の{威|い}を{借|か}る{狐|きつね} is borrowing someone's power, and {虎穴|こけつ}に{入|い}らずんば… encourages taking risks, the opposite of what the manager does.",
+            "zhHant": "因為一次不好的經驗而過度小心，是「{羹|あつもの}に{懲|こ}りて{膾|なます}を{吹|ふ}く」。「{背水|はいすい}の{陣|じん}」是沒有退路，「{虎|とら}の{威|い}を{借|か}る{狐|きつね}」是狐假虎威，「{虎穴|こけつ}に{入|い}らずんば…」是鼓勵冒險，正好和經理的做法相反。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reworded-sayings",
+      "title": { "en": "Same source, Japanese wording", "zhHant": "同一出處，日語另有說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some sayings came from China but changed their words on the way, so a Chinese reader recognises the idea but not the exact phrase. When you write or say them in Japanese, use the Japanese wording, not a translation of the Chinese.",
+            "zhHant": "有些諺語來自中國，但傳到日本後字句改變了，所以中文母語者看得懂意思，卻未必認得出確切的說法。用日語說或寫的時候，要用日語的說法，而不是把中文直接翻成日語。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Chinese", "zhHant": "中文" },
+            { "en": "What changed", "zhHant": "改變了什麼" }
+          ],
+          "rows": [
+            [
+              "{人事|じんじ}を{尽|つ}くして{天命|てんめい}を{待|ま}つ",
+              { "en": "do all that people can, and accept heaven's will", "zhHant": "『盡人事，聽天命』" },
+              {
+                "en": "Chinese accepts heaven's will; Japanese waits for it. Do your very best, then leave the result to fate.",
+                "zhHant": "中文是『聽』天命，日語是「{待|ま}つ」（等待）天命：盡了全力之後，結果交給命運。"
+              }
+            ],
+            [
+              "{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず",
+              { "en": "a defeated general may not speak of courage (Records of the Grand Historian)", "zhHant": "『敗軍之將，不可以言勇』（《史記》）" },
+              {
+                "en": "The original says the loser should not talk of bravery; Japanese says he should not talk about tactics. Often said by a coach after a defeat, meaning 'I will make no excuses.'",
+                "zhHant": "原文是敗將不該談勇氣，日語則說不該談兵法。常由輸球的教練說出口，意思是『我不找藉口』。"
+              }
+            ],
+            [
+              "{衣食|いしょく}{足|た}りて{礼節|れいせつ}を{知|し}る",
+              { "en": "full granaries teach courtesy; enough food and clothing teach honour (Guanzi)", "zhHant": "『倉廩實則知禮節，衣食足則知榮辱』（《管子》）" },
+              {
+                "en": "Japanese joins the food and clothing of the second line to the courtesy of the first: only when people have enough to live on do they learn manners.",
+                "zhHant": "日語把第二句的『衣食』和第一句的『禮節』接在一起：人要生活無虞，才會講究禮節。"
+              }
+            ],
+            [
+              "{虎|とら}は{死|し}して{皮|かわ}を{留|とど}め、{人|ひと}は{死|し}して{名|な}を{残|のこ}す",
+              { "en": "a leopard dies and leaves its skin, a man dies and leaves his name", "zhHant": "『豹死留皮，人死留名』" },
+              {
+                "en": "In Japanese the leopard became a tiger. The lesson is the same: live so that your name is remembered.",
+                "zhHant": "日語把豹換成了老虎。道理相同：活著要做出讓人記住名字的事。"
+              }
+            ],
+            [
+              "{三十六計|さんじゅうろっけい}{逃|に}げるに{如|し}かず",
+              { "en": "of the thirty-six stratagems, running away is the best", "zhHant": "『三十六計，走為上計』" },
+              {
+                "en": "{如|し}かず is the old 'is not as good as' from {百聞|ひゃくぶん}は{一見|いっけん}にしかず (N5): no plan is as good as running away. Often said half jokingly when you leave a bad situation.",
+                "zhHant": "「{如|し}かず」就是 N5「{百聞|ひゃくぶん}は{一見|いっけん}にしかず」裡的古語『不如』：什麼計策都不如逃走。常在想脫離不妙的情況時半開玩笑地說。"
+              }
+            ],
+            [
+              "{玉|たま}{磨|みが}かざれば{光|ひかり}なし",
+              { "en": "jade that is not carved does not become a vessel (Book of Rites)", "zhHant": "『玉不琢，不成器』（《禮記》）" },
+              {
+                "en": "The common Japanese form talks of shine rather than of becoming a vessel: even great talent needs training before it shows.",
+                "zhHant": "日語常見的說法不說『成器』，而是說沒有光澤：再好的天分也要經過磨練才會發光。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{練習|れんしゅう}はすべてやりました。あとは{人事|じんじ}を{尽|つ}くして{天命|てんめい}を{待|ま}つだけです。",
+              "en": "I've done all the practice I can. All that's left is to wait for the result.",
+              "zhHant": "該練的都練了，接下來就是盡人事，聽天命。"
+            },
+            {
+              "ja": "{試合|しあい}の{後|あと}、{監督|かんとく}は{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らずとだけ{言|い}って、{会場|かいじょう}を{後|あと}にしました。",
+              "en": "After the match, the manager said only that a beaten general does not discuss tactics, and left.",
+              "zhHant": "比賽結束後，總教練只說了一句敗軍之將不談戰術，就離開了會場。"
+            },
+            {
+              "ja": "{衣食|いしょく}{足|た}りて{礼節|れいせつ}を{知|し}るで、{生活|せいかつ}が{安定|あんてい}すると{町|まち}の{治安|ちあん}もよくなるものです。",
+              "en": "People learn manners once they have enough to live on: when life becomes stable, a town becomes safer too.",
+              "zhHant": "衣食足而後知禮節，生活安定了，地方治安自然也會變好。"
+            },
+            {
+              "ja": "{才能|さいのう}があっても、{玉|たま}{磨|みが}かざれば{光|ひかり}なしです。{毎日|まいにち}の{練習|れんしゅう}を{続|つづ}けなさい。",
+              "en": "Even if you have talent, an unpolished jewel does not shine. Keep up your daily practice.",
+              "zhHant": "就算有天分，玉不琢也不成器。每天的練習要持續下去。"
+            },
+            {
+              "ja": "{話|はなし}が{怪|あや}しくなってきたので、{三十六計|さんじゅうろっけい}{逃|に}げるに{如|し}かずと、{早|はや}めに{帰|かえ}りました。",
+              "en": "The conversation was getting fishy, so, deciding that running was the best plan, I went home early.",
+              "zhHant": "話題越來越不對勁，我心想三十六計走為上策，就早早回家了。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-proverbs-04",
+          "ja": "{全力|ぜんりょく}で{準備|じゅんび}したので、あとは{人事|じんじ}を{尽|つ}くして{天命|てんめい}を（　）だけです。",
+          "options": ["{待|ま}つ", "{聞|き}く", "{知|し}る", "{尽|つ}くす"],
+          "answer": 0,
+          "translation": {
+            "en": "I prepared with everything I had, so now I've done my part and can only wait for fate to decide.",
+            "zhHant": "我已經全力準備了，接下來就是盡人事，聽天命。"
+          },
+          "explain": {
+            "en": "The Japanese form ends in {天命|てんめい}を{待|ま}つ. A Chinese speaker is tempted by {聞|き}く, a translation of the Chinese word for accepting heaven's will, but Japanese does not say it that way. {知|し}る and {尽|つ}くす are not part of the saying.",
+            "zhHant": "日語的說法結尾是「{天命|てんめい}を{待|ま}つ」。中文母語者容易受『聽天命』影響而選「{聞|き}く」，但日語不這麼說。「{知|し}る」和「{尽|つ}くす」都不是這句諺語的一部分。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-05",
+          "ja": "{試合|しあい}に{負|ま}けた{監督|かんとく}は、{記者|きしゃ}に{何|なに}を{聞|き}かれても（　）と{言|い}うだけで、{言|い}い{訳|わけ}をしませんでした。",
+          "options": [
+            "{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず",
+            "{衣食|いしょく}{足|た}りて{礼節|れいせつ}を{知|し}る",
+            "{玉|たま}{磨|みが}かざれば{光|ひかり}なし",
+            "{人事|じんじ}を{尽|つ}くして{天命|てんめい}を{待|ま}つ"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Whatever the reporters asked, the beaten manager only said that a defeated general does not discuss tactics, and made no excuses.",
+            "zhHant": "輸球的總教練不管記者問什麼，都只說敗軍之將不談戰術，沒有找任何藉口。"
+          },
+          "explain": {
+            "en": "A loser declining to explain or make excuses is {敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず. The others are about manners following a stable life, talent needing training, and leaving the result to fate before it is known, none of which fits after a defeat.",
+            "zhHant": "落敗的人不解釋、不找藉口，是「{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず」。其他三句分別是生活安定才知禮節、天分需要磨練、結果揭曉前聽天由命，都不適合用在輸了之後。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "meanings-that-moved",
+      "title": { "en": "From Chinese sources, with a meaning that moved", "zhHant": "源自中文，意思卻變了" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N2 you met {他山|たざん}の{石|いし} and {好事|こうじ}{魔|ま}{多|おお}し, whose Japanese use differs from Chinese. Here are four more. Each one comes from a Chinese source, but Japanese has taken it somewhere new, so the Chinese meaning can mislead you.",
+            "zhHant": "N2 學過「{他山|たざん}の{石|いし}」和「{好事|こうじ}{魔|ま}{多|おお}し」，它們在日語裡的用法和中文不同。下面再介紹四個。每一個都源自中文典籍，但日語已經把意思帶往新的方向，用中文的意思去理解反而會誤會。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Chinese source and use", "zhHant": "中文出處與用法" },
+            { "en": "Japanese use", "zhHant": "日語的用法" }
+          ],
+          "rows": [
+            [
+              "{病|やまい}{膏肓|こうこう}に{入|い}る",
+              {
+                "en": "From the Zuo Zhuan: an illness has reached the vitals and cannot be cured; Chinese also uses it for a situation beyond saving.",
+                "zhHant": "出自《左傳》『病入膏肓』：病重到無法醫治，也比喻情況嚴重到無法挽救。"
+              },
+              {
+                "en": "Today mostly about a hobby or passion that has got completely out of hand. Read こうこう; こうもう is a common misreading.",
+                "zhHant": "現在多半用來說嗜好或熱衷的事已經沉迷到無可救藥。讀作「こうこう」，常有人誤讀成「こうもう」。"
+              }
+            ],
+            [
+              "{君子|くんし}{豹変|ひょうへん}す",
+              {
+                "en": "From the Book of Changes: a wise person changes for the better as clearly as the spots stand out on a leopard's new coat.",
+                "zhHant": "出自《易經·革卦》『君子豹變』：君子改過遷善，就像豹換毛後花紋變得鮮明一樣。"
+              },
+              {
+                "en": "Mostly for someone who suddenly changes their attitude or position to suit themselves, often said with irony. The original, positive sense survives in careful writing.",
+                "zhHant": "多半用來說某人為了自己方便而突然改變態度或立場，常帶諷刺。講究的文章裡仍保留原本正面的意思。"
+              }
+            ],
+            [
+              "{杞憂|きゆう}",
+              {
+                "en": "From the Liezi: a man of Qi who feared the sky would fall. Chinese uses the four-character idiom to dismiss a needless worry.",
+                "zhHant": "出自《列子·天瑞》『杞人憂天』，中文多用來說人庸人自擾。"
+              },
+              {
+                "en": "A noun for a worry that proved unfounded, usually with relief: {心配|しんぱい}は{杞憂|きゆう}に{終|お}わった.",
+                "zhHant": "名詞，指事後證明是多餘的擔心，通常帶著鬆一口氣的語氣：「{心配|しんぱい}は{杞憂|きゆう}に{終|お}わった」。"
+              }
+            ],
+            [
+              "{天高|てんたか}く{馬肥|うまこ}ゆる{秋|あき}",
+              {
+                "en": "In Chinese sources, autumn was when the northern horsemen's horses grew fat and they rode south to raid, so the image was a warning.",
+                "zhHant": "在中文典籍裡，秋天是北方遊牧民族馬匹肥壯、南下侵擾的時節，原本帶有提高警覺的意味。"
+              },
+              {
+                "en": "Simply praises the clear, high sky and the good appetite of autumn. Common in letters and on posters for autumn events.",
+                "zhHant": "單純讚美秋天天空高遠晴朗、食慾旺盛。常見於書信的季節問候和秋季活動的海報。"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{父|ちち}のカメラ{好|ず}きは{病|やまい}{膏肓|こうこう}に{入|い}って、とうとう{車|くるま}を{売|う}ってレンズを{買|か}いました。",
+              "en": "My father's love of cameras is beyond cure: he finally sold his car to buy a lens.",
+              "zhHant": "父親愛相機已經愛到無可救藥，最後竟然把車賣了去買鏡頭。"
+            },
+            {
+              "ja": "{選挙|せんきょ}の{前|まえ}は{反対|はんたい}していたのに、{当選|とうせん}したとたん{賛成|さんせい}に{回|まわ}るとは、{君子|くんし}{豹変|ひょうへん}すですね。",
+              "en": "He was against it before the election, and the moment he won he came out in favour. Quite a change of face.",
+              "zhHant": "選前還在反對，一當選就轉為贊成，真是說變就變。"
+            },
+            {
+              "ja": "{台風|たいふう}で{飛行機|ひこうき}が{飛|と}ばないかと{心配|しんぱい}しましたが、{杞憂|きゆう}に{終|お}わりました。",
+              "en": "I was worried the typhoon would ground my flight, but the worry came to nothing.",
+              "zhHant": "原本擔心颱風會讓班機停飛，結果是白擔心了。"
+            },
+            {
+              "ja": "{天高|てんたか}く{馬肥|うまこ}ゆる{秋|あき}となりましたが、いかがお{過|す}ごしでしょうか。",
+              "en": "Autumn is here, with its high skies and hearty appetites. How are you keeping?",
+              "zhHant": "秋高氣爽、食慾大開的季節到了，您近來可好？"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-proverbs-06",
+          "ask": {
+            "en": "{兄|あに}のゲーム{好|ず}きは{病|やまい}{膏肓|こうこう}に{入|い}っています。 What does this mean?",
+            "zhHant": "「{兄|あに}のゲーム{好|ず}きは{病|やまい}{膏肓|こうこう}に{入|い}っています。」這句話是什麼意思？"
+          },
+          "options": [
+            { "en": "My brother is hopelessly hooked on games.", "zhHant": "哥哥迷電玩已經迷到無可救藥。" },
+            { "en": "My brother has become seriously ill from playing games.", "zhHant": "哥哥玩電玩玩到生了重病。" },
+            { "en": "My brother gave up games because he was ill.", "zhHant": "哥哥因為生病而不再玩電玩。" },
+            { "en": "My brother's skill at games is at its peak.", "zhHant": "哥哥的電玩技術正處於巔峰。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In modern Japanese, {病|やまい}{膏肓|こうこう}に{入|い}る is mostly about a passion that has gone beyond cure. The subject here is his love of games, not his body, so it is not about real illness, as the Chinese 'illness has reached the vitals' might suggest.",
+            "zhHant": "現代日語的「{病|やまい}{膏肓|こうこう}に{入|い}る」多半指熱衷某事到無可救藥。這裡的主語是對電玩的喜愛，不是身體，所以不像中文『病入膏肓』那樣指真的生病。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-07",
+          "ja": "{試験|しけん}に{落|お}ちるのではないかと{心配|しんぱい}していましたが、それは（　）に{終|お}わりました。",
+          "options": ["{杞憂|きゆう}", "{蛇足|だそく}", "{背水|はいすい}の{陣|じん}", "{他山|たざん}の{石|いし}"],
+          "answer": 0,
+          "translation": {
+            "en": "I was worried that I might fail the exam, but the worry came to nothing.",
+            "zhHant": "我本來擔心考試會不及格，結果是白擔心了。"
+          },
+          "explain": {
+            "en": "A worry that proved unfounded is {杞憂|きゆう}に{終|お}わる. {蛇足|だそく} (N2) is something unnecessary that was added, {背水|はいすい}の{陣|じん} is a position with no retreat, and {他山|たざん}の{石|いし} (N2) is someone else's mistake used as a lesson.",
+            "zhHant": "事後證明是多餘的擔心，是「{杞憂|きゆう}に{終|お}わる」。「{蛇足|だそく}」（N2）是多餘的添加，「{背水|はいすい}の{陣|じん}」是沒有退路，「{他山|たざん}の{石|いし}」（N2）是把別人的失敗當作借鏡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "experts-and-practice",
+      "title": { "en": "Experts, theory and practice", "zhHant": "專家、理論與實踐" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Four Japanese-made sayings about the gap between what people know and what they do. They sound alike, so link each one to its picture: a dyer, a doctor, a reader of Confucius and a master calligrapher.",
+            "zhHant": "四句日本本土的諺語，講的是知道與做到之間的落差。它們聽起來很像，記的時候把每一句連到它的畫面：染布師傅、醫生、讀孔子的人，以及書法大師。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{紺屋|こうや}の{白袴|しろばかま}",
+              "meaning": { "en": "the dyer in undyed white trousers: too busy doing a job for others to do it for yourself", "zhHant": "染坊師傅穿白褲：忙著替別人做，自己的反而顧不上" },
+              "note": {
+                "en": "{紺屋|こうや} (also read こんや) was a dyer. Typical of professionals: a web designer whose own site is out of date.",
+                "zhHant": "「{紺屋|こうや}」（也讀作「こんや」）是染布店。常用來說專業人士：例如網頁設計師自己的網站卻很過時。"
+              }
+            },
+            {
+              "ja": "{医者|いしゃ}の{不養生|ふようじょう}",
+              "meaning": { "en": "the doctor who neglects their own health: not doing what you tell others to do", "zhHant": "醫生不注重自己的養生：勸別人做的事自己卻不做" },
+              "note": {
+                "en": "The Chinese saying that a doctor cannot treat himself sounds close, but it is about being unable to judge your own case; the Japanese is about not following your own advice.",
+                "zhHant": "中文『醫不自醫』看起來很像，但說的是醫生難以替自己看病；日語則是不照自己的建議去做。"
+              }
+            },
+            {
+              "ja": "{論語|ろんご}{読|よ}みの{論語|ろんご}{知|し}らず",
+              "meaning": { "en": "reading the Analects without knowing them: knowing the theory but not living by it", "zhHant": "讀了《論語》卻不懂《論語》：只有書本知識，不能付諸實行" },
+              "note": {
+                "en": "Harsher than {医者|いしゃ}の{不養生|ふようじょう}: it suggests the person never really understood what they learned.",
+                "zhHant": "語氣比「{医者|いしゃ}の{不養生|ふようじょう}」更重，暗指這個人從來沒有真正理解所學的東西。"
+              }
+            },
+            {
+              "ja": "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず",
+              "meaning": { "en": "Kobo Daishi does not choose his brush: a true expert does well with any tool", "zhHant": "弘法大師寫字不挑筆：真正的高手不挑工具" },
+              "note": {
+                "en": "At N2 you met {弘法|こうぼう}も{筆|ふで}の{誤|あやま}り, about the same master making a slip. This one praises skill, and is often used to tease someone who blames their tools.",
+                "zhHant": "N2 學過「{弘法|こうぼう}も{筆|ふで}の{誤|あやま}り」，說的是同一位大師也會失誤。這一句則是稱讚技藝，也常用來調侃怪罪工具的人。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "{木村|きむら}さんの{会社|かいしゃ}、ホームページを{作|つく}る{会社|かいしゃ}なのに、{自分|じぶん}たちのホームページは{十年前|じゅうねんまえ}のままなんですよ。",
+              "en": "Kimura's company builds websites, but its own website hasn't changed in ten years.",
+              "zhHant": "木村先生的公司是做網站的，自己的網站卻還是十年前的樣子。"
+            },
+            {
+              "speaker": "B",
+              "ja": "{紺屋|こうや}の{白袴|しろばかま}ですね。お{客|きゃく}さんの{仕事|しごと}で{手|て}いっぱいなんでしょう。",
+              "en": "The dyer in white trousers. They must be too busy with their clients' work.",
+              "zhHant": "這就是染坊師傅穿白褲吧。大概是忙客戶的案子就忙不完了。"
+            },
+            {
+              "speaker": "A",
+              "ja": "{栄養士|えいようし}の{姉|あね}も、{人|ひと}には{野菜|やさい}を{食|た}べなさいと{言|い}うのに、{自分|じぶん}はカップラーメンばかりです。",
+              "en": "My sister's a nutritionist, and she tells people to eat vegetables, but she lives on instant noodles herself.",
+              "zhHant": "我姊姊是營養師，叫別人要多吃蔬菜，自己卻老是吃泡麵。"
+            },
+            {
+              "speaker": "B",
+              "ja": "それは{医者|いしゃ}の{不養生|ふようじょう}ですね。",
+              "en": "That's the doctor who neglects their own health.",
+              "zhHant": "那就是醫生不養生了。"
+            },
+            {
+              "speaker": "A",
+              "ja": "{私|わたし}も、もっといいカメラがあれば、きれいな{写真|しゃしん}が{撮|と}れるんですけどね。",
+              "en": "If I had a better camera, I could take nice photos too, you know.",
+              "zhHant": "我要是有更好的相機，也能拍出漂亮的照片啊。"
+            },
+            {
+              "speaker": "B",
+              "ja": "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず、ですよ。",
+              "en": "A true master doesn't blame the tools.",
+              "zhHant": "高手是不挑工具的喔。"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{法律|ほうりつ}を{学|まな}んだ{人|ひと}が{平気|へいき}でルールを{破|やぶ}るなんて、{論語|ろんご}{読|よ}みの{論語|ろんご}{知|し}らずです。",
+              "en": "Someone who studied law breaking the rules without a second thought: all theory and no practice.",
+              "zhHant": "學過法律的人竟然若無其事地違規，真是讀了書卻沒讀懂。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-proverbs-08",
+          "ja": "{美容師|びようし}の{姉|あね}は、{客|きゃく}の{髪|かみ}はきれいに{整|ととの}えるのに、{自分|じぶん}の{髪|かみ}はいつもぼさぼさです。まさに（　）ですね。",
+          "options": [
+            "{紺屋|こうや}の{白袴|しろばかま}",
+            "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず",
+            "{虎|とら}の{威|い}を{借|か}る{狐|きつね}",
+            "{背水|はいすい}の{陣|じん}"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "My sister is a hairdresser; she styles her clients' hair beautifully, but her own is always a mess. The dyer in white trousers indeed.",
+            "zhHant": "我姊姊是美髮師，客人的頭髮整理得很漂亮，自己的頭髮卻總是亂糟糟的。真是染坊師傅穿白褲。"
+          },
+          "explain": {
+            "en": "A professional who does for clients what they never do for themselves is {紺屋|こうや}の{白袴|しろばかま}. {弘法|こうぼう}{筆|ふで}を{選|えら}ばず praises an expert who manages with any tool, {虎|とら}の{威|い}を{借|か}る{狐|きつね} is borrowing someone's power, and {背水|はいすい}の{陣|じん} is having no way back.",
+            "zhHant": "專業人士替客人做的事，自己卻從來不做，是「{紺屋|こうや}の{白袴|しろばかま}」。「{弘法|こうぼう}{筆|ふで}を{選|えら}ばず」是稱讚高手用什麼工具都行，「{虎|とら}の{威|い}を{借|か}る{狐|きつね}」是狐假虎威，「{背水|はいすい}の{陣|じん}」是沒有退路。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-09",
+          "ask": {
+            "en": "Your friend says: 'If only I had a better racket, I'd win every match.' Which proverb would you answer with?",
+            "zhHant": "朋友說：『要是我有更好的球拍，每場比賽都會贏。』你會用哪一句諺語回答？"
+          },
+          "options": [
+            "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず",
+            "{紺屋|こうや}の{白袴|しろばかま}",
+            "{医者|いしゃ}の{不養生|ふようじょう}",
+            "{天高|てんたか}く{馬肥|うまこ}ゆる{秋|あき}"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Telling someone that a real expert does not blame the tools is {弘法|こうぼう}{筆|ふで}を{選|えら}ばず. {紺屋|こうや}の{白袴|しろばかま} and {医者|いしゃ}の{不養生|ふようじょう} are about neglecting yourself or your own advice, and {天高|てんたか}く{馬肥|うまこ}ゆる{秋|あき} is about autumn.",
+            "zhHant": "告訴對方真正的高手不怪工具，是「{弘法|こうぼう}{筆|ふで}を{選|えら}ばず」。「{紺屋|こうや}の{白袴|しろばかま}」和「{医者|いしゃ}の{不養生|ふようじょう}」講的是顧不上自己或不照自己的建議做，「{天高|てんたか}く{馬肥|うまこ}ゆる{秋|あき}」則是講秋天。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-10",
+          "ask": {
+            "en": "What is the difference between {医者|いしゃ}の{不養生|ふようじょう} and {紺屋|こうや}の{白袴|しろばかま}?",
+            "zhHant": "「{医者|いしゃ}の{不養生|ふようじょう}」和「{紺屋|こうや}の{白袴|しろばかま}」有什麼不同？"
+          },
+          "options": [
+            {
+              "en": "The first is not doing what you advise others to do; the second is having no time for your own needs because you are busy serving others.",
+              "zhHant": "前者是勸別人做的事自己不做；後者是忙著服務別人，沒空顧自己。"
+            },
+            {
+              "en": "They mean the same, but the first can only be said about doctors.",
+              "zhHant": "兩者意思相同，只是前者只能用在醫生身上。"
+            },
+            {
+              "en": "The first praises hard work; the second criticises laziness.",
+              "zhHant": "前者稱讚努力工作，後者批評懶惰。"
+            },
+            {
+              "en": "The second is about wearing clothes that do not suit your job.",
+              "zhHant": "後者是說穿著不符合自己職業的衣服。"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{医者|いしゃ}の{不養生|ふようじょう} is preaching without practising, and it is used about anyone, like the nutritionist in the dialogue. {紺屋|こうや}の{白袴|しろばかま} is about a professional too busy with clients to do the same work for themselves. Neither is praise, and the white trousers are only the picture.",
+            "zhHant": "「{医者|いしゃ}の{不養生|ふようじょう}」是光說不練，任何人都可以用，例如對話裡的營養師。「{紺屋|こうや}の{白袴|しろばかま}」是專業人士忙於客戶，沒空替自己做同樣的事。兩者都不是稱讚，白褲子也只是比喻的畫面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "traps-and-misreadings",
+      "title": { "en": "Traps: misread words and two readings", "zhHant": "陷阱：誤讀的字與兩種解讀" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you met {情|なさ}けは{人|ひと}のためならず, which many Japanese read the wrong way round. The sayings below are traps of the same kind: a word that looks modern but is not, a saying that is polite only about yourself, a borrowed proverb with two opposite readings, and a classic that is often stretched too far.",
+            "zhHant": "N3 學過「{情|なさ}けは{人|ひと}のためならず」，很多日本人都把它理解反了。下面這些諺語也是同類的陷阱：看起來像現代詞其實不是的字、只能用在自己身上才算禮貌的說法、有兩種相反解讀的外來諺語，以及常被過度引申的古典名句。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{袖|そで}{振|ふ}り{合|あ}うも{多生|たしょう}の{縁|えん}",
+              "meaning": { "en": "even brushing sleeves with a stranger comes from ties in past lives: treasure every chance meeting", "zhHant": "擦肩而過也是前世的緣分：要珍惜每一次相遇" },
+              "note": {
+                "en": "{多生|たしょう} (also written {他生|たしょう}) is a Buddhist word for many lives, not {多少|たしょう} (a little). The saying does not mean 'there is a little fate in it'.",
+                "zhHant": "「{多生|たしょう}」（也寫作「{他生|たしょう}」）是佛教用語，指經歷多次輪迴，並不是「{多少|たしょう}」（一點點）。意思不是『多少有點緣分』。"
+              }
+            },
+            {
+              "ja": "{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい",
+              "meaning": { "en": "even dead trees add life to a mountain: something of little value is better than nothing", "zhHant": "枯木也能為山增添熱鬧：聊勝於無" },
+              "note": {
+                "en": "Use it only about yourself, to be modest. Saying it to invite someone tells them they are worth little.",
+                "zhHant": "只能用在自己身上表示謙虛。用來邀請別人，等於說對方沒什麼價值。"
+              }
+            },
+            {
+              "ja": "{転石|てんせき}{苔|こけ}を{生|しょう}ぜず",
+              "meaning": { "en": "a rolling stone gathers no moss", "zhHant": "滾石不生苔" },
+              "note": {
+                "en": "From the English proverb. In the British reading, people who keep changing jobs or homes never build anything up; in the American reading, people who keep moving never go stale. Japanese dictionaries give both, so the context decides.",
+                "zhHant": "來自英語諺語。英國式的解讀是：經常換工作、搬家的人什麼也累積不了；美國式的解讀是：一直保持活動的人不會落伍。日語辭典兩種都收錄，要看上下文判斷。"
+              }
+            },
+            {
+              "ja": "{過|す}ぎたるは{猶|なお}{及|およ}ばざるが{如|ごと}し",
+              "meaning": { "en": "going too far is just as bad as not going far enough", "zhHant": "過猶不及" },
+              "note": {
+                "en": "From the Analects. It does not say that too little is better: both miss the mark. A line attributed to Tokugawa Ieyasu, {及|およ}ばざるは{過|す}ぎたるより{勝|まさ}れり (falling short is better than going too far), is a different idea.",
+                "zhHant": "出自《論語·先進》『過猶不及』。並不是說『不足比較好』，兩者都不恰當。據傳德川家康說過「{及|およ}ばざるは{過|す}ぎたるより{勝|まさ}れり」（不及勝於太過），那是另一種主張。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{旅先|たびさき}で{隣|となり}の{席|せき}になった{人|ひと}と、{今|いま}も{手紙|てがみ}のやり{取|と}りをしています。{袖|そで}{振|ふ}り{合|あ}うも{多生|たしょう}の{縁|えん}ですね。",
+              "en": "I still exchange letters with someone I sat next to on a trip. Every chance meeting is meant to be, isn't it?",
+              "zhHant": "我到現在還和旅途中鄰座的人通信。擦肩而過也是前世修來的緣分呢。"
+            },
+            {
+              "ja": "{歌|うた}は{下手|へた}ですが、{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わいと{申|もう}しますので、{一曲|いっきょく}{歌|うた}わせていただきます。",
+              "en": "I'm a poor singer, but as they say, even a dead tree livens up a mountain, so allow me to sing one song.",
+              "zhHant": "我歌唱得不好，不過聊勝於無，就容我獻唱一曲。"
+            },
+            {
+              "ja": "{練習|れんしゅう}のしすぎで{体|からだ}を{壊|こわ}しては{意味|いみ}がありません。{過|す}ぎたるは{猶|なお}{及|およ}ばざるが{如|ごと}しです。",
+              "en": "There is no point in practising so hard that you ruin your health. Too much is as bad as too little.",
+              "zhHant": "練習過度把身體搞壞就沒意義了。過猶不及啊。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n1-q-proverbs-11",
+          "ask": { "en": "Which use of {枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい is polite?", "zhHant": "「{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい」的哪一種用法是有禮貌的？" },
+          "options": [
+            "{私|わたし}のような{者|もの}でも{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わいですから、{出席|しゅっせき}させていただきます。",
+            "{先生|せんせい}、{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わいですから、ぜひパーティーにいらしてください。",
+            "{皆様|みなさま}のおかげで、{会場|かいじょう}はまさに{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わいになりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The saying calls something nearly worthless, so it is polite only about yourself: 'even someone like me will add a little life'. Inviting a teacher with it calls the teacher a dead tree, and it does not mean that a place became lively thanks to many people.",
+            "zhHant": "這句諺語把某物說成幾乎沒有價值，所以只有用在自己身上才有禮貌：『像我這樣的人也能湊個熱鬧』。用來邀請老師，等於把老師比作枯木；它也不是『託大家的福，會場很熱鬧』的意思。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-12",
+          "ja": "{袖|そで}{振|ふ}り{合|あ}うも（　）の{縁|えん}",
+          "options": ["{多生|たしょう}", "{多少|たしょう}", "{一生|いっしょう}", "{人生|じんせい}"],
+          "answer": 0,
+          "translation": {
+            "en": "Even brushing sleeves with a stranger comes from ties in past lives.",
+            "zhHant": "擦肩而過也是前世的緣分。"
+          },
+          "explain": {
+            "en": "The word is {多生|たしょう} (also written {他生|たしょう}), the Buddhist idea of many lives: a chance meeting comes from ties in an earlier life. {多少|たしょう} sounds the same but means 'a little', which is the common misreading. {一生|いっしょう} and {人生|じんせい} are not part of the saying.",
+            "zhHant": "正確的是「{多生|たしょう}」（也寫作「{他生|たしょう}」），佛教多次輪迴的概念：偶然的相遇來自前世的緣分。「{多少|たしょう}」讀音相同，意思卻是『一點點』，正是常見的誤解。「{一生|いっしょう}」和「{人生|じんせい}」都不是這句諺語的一部分。"
+          }
+        },
+        {
+          "id": "n1-q-proverbs-13",
+          "ask": {
+            "en": "A manager says to a young employee who keeps changing jobs: {転石|てんせき}{苔|こけ}を{生|しょう}ぜずと{言|い}うでしょう。{一|ひと}つの{会社|かいしゃ}でもう{少|すこ}し{頑張|がんば}ってみたら？ Which reading is the manager using?",
+            "zhHant": "主管對一直換工作的年輕員工說：「{転石|てんせき}{苔|こけ}を{生|しょう}ぜずと{言|い}うでしょう。{一|ひと}つの{会社|かいしゃ}でもう{少|すこ}し{頑張|がんば}ってみたら？」主管採用的是哪一種解讀？"
+          },
+          "options": [
+            { "en": "If you keep moving, you never build anything up.", "zhHant": "一直換來換去，什麼也累積不了。" },
+            { "en": "If you keep moving, you stay fresh and up to date.", "zhHant": "一直保持活動，就不會落伍。" },
+            { "en": "Hard work always brings success in the end.", "zhHant": "努力終究會帶來成功。" },
+            { "en": "Old habits are hard to change.", "zhHant": "老習慣很難改。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The manager wants the employee to stay, so this is the British reading: someone who keeps moving never gathers moss, that is, never builds up skills or trust. The American reading praises staying active, which would encourage more job changes.",
+            "zhHant": "主管希望員工留下來，所以用的是英國式的解讀：一直滾動的石頭長不出苔，也就是累積不了技能和信任。美國式的解讀是稱讚保持活動，反而會鼓勵繼續換工作。"
+          }
+        }
+      ]
+    }
+  ]
+}
