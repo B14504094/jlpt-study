@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-06. **Phases 1–4 (N5, N4, N3, N2) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. Next: Phase 5 (N1), being written now.
+Last updated: 2026-12-06. **Phases 1–5 (N5, N4, N3, N2, N1) are live with every module** at https://b14504094.github.io/jlpt-study/ (repository: https://github.com/B14504094/jlpt-study): foundations (kana, pronunciation, sentence basics), kanji, vocabulary, grammar, conjugation, the core and expression topics, reading, listening, the JLPT guide, a timed mock exam (N4 adds 用法 usage items, N2 adds 語形成 word formation) and the study path. All five levels are done; what is left is native review (see "For native review" under each phase).
 
 ## Counts
 
@@ -13,7 +13,7 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 | N4 | – | 166 (17 lessons) | 659 (33 lessons) | 111 (16 lessons) | 244 verbs · 60 adj. | 15 pages · 196 quiz | 10 passages + 2 cloze | 32 scripts | 15 item types (+ 用法) | 93 steps |
 | N3 | – | 367 (37 lessons) | 2107 (105 lessons) | 116 (17 lessons) | 773 verbs · 165 adj. | 14 pages · 184 quiz | 14 passages + 2 cloze | 39 scripts | 17 item types | 187 steps |
 | N2 | – | 367 (37 lessons) | 1724 (86 lessons) | 138 (18 lessons) | 497 verbs · 136 adj. | 10 pages · 135 quiz | 16 passages + 2 cloze | 38 scripts | 19 item types (+ 語形成) | 166 steps |
-| N1 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| N1 | – | 1232 (123 lessons) | 2682 (134 lessons) | 132 (17 lessons) | 1109 verbs · 279 adj. | 9 pages · 124 quiz | 18 passages + 2 cloze | 38 scripts | 18 item types | 299 steps |
 
 ## Done
 
@@ -46,7 +46,7 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
   19. *Coverage* `npm run coverage` (`scripts/coverage.ts`).
   - *Navigation:* a Learn tab (`/learn`) lists the path, foundations, conjugation, topics and exam skills; the level page has Vocabulary, Grammar, Kanji, Reading and Listening tabs.
 - **Credits** for KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0, © Ulrich Apel), the kanji level lists (Jonathan Waller, CC BY, via davidluzgouveia/kanji-data, MIT) and jlpt.jp are on the About page, in `LICENSE-DATA.md` and in `README.md`.
-- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (224 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
+- **Quality gates.** `npm run validate` ✓, `npm run coverage` ✓, `npm test` ✓ (225 tests in `tests/`), `npm run build` ✓, `npm run e2e` ✓ (four mobile tests, Pixel 7 viewport, `e2e/smoke.spec.ts`).
 - **Deploy workflow:** `.github/workflows/deploy.yml` (validate, coverage, test, build, publish to GitHub Pages on push to `main`).
 
 ## Next
@@ -67,8 +67,10 @@ that must have every module (`npm run coverage` fails otherwise, also in the dep
 - A saved language code the app does not know no longer blanks the page; the language picker shows again (`mergeSaved` in `src/store/settings.ts`).
 - For native review: some fill-in distractors are wrong only in context; 統合理解 listening uses one printed question per conversation (the test's two-question form is not modelled).
 
-**In progress: Phase 5 (N1).** All content is written and committed: 132 grammar points in 17 lessons, 45 vocabulary batches, 1232 kanji notes, 9 topics, reading, listening and the checkpoint. Next: clean the word list, merge, path, release.
-- N1 word-list fixes live in `scripts/n1-fixes/`: `n1-list-notes.md` records the list problems each vocabulary writer reported, and `n1-fix-1.cjs`, `n1-fix-2.cjs` and `n1-fix-3.cjs` apply them (batches 01–18, 19–36, 37–45): usual spellings with the list form as `alt`, stray 〜 on plain words, parts of speech, duplicates dropped, example sentences rewritten to the new spelling. Each script edits `content/vocab/n1/base.json`, `todo/` and `done/` and adds the same changes to `content/vocab/overrides.json`, so a re-import keeps them. Run from the repository root (`node scripts/n1-fixes/n1-fix-1.cjs`); running one again changes nothing.
+**Phase 5 (N1) done (2026-12-06).** 2682 words in 45 batches, 132 grammar points in 17 lessons, 1232 kanji with notes in 123 lessons (24 false friends), 9 topic pages (no casual-speech page at N1), reading (short 6, medium 4, long 2, integrated 2, thematic 2, info 2, cloze 2), listening (task 7, point 8, summary 6, quick 13, integrated 4), a checkpoint with 16 paraphrase items, 4 passages and 16 用法 items, and a 299-step path (keigo moved to the lesson before formal and written expressions, onomatopoeia to the feelings lesson). Also:
+- The kanji notes were written in eight themed parts and joined with whole lessons sorted by the median frequency rank of their kanji, so common kanji come first; the last lesson (12 kanji) holds name kanji such as 亨, 寅 and 鴻.
+- N1 word-list fixes live in `scripts/n1-fixes/`: `n1-list-notes.md` records the list problems each vocabulary writer reported, and `n1-fix-1.cjs`, `n1-fix-2.cjs` and `n1-fix-3.cjs` apply them (batches 01–18, 19–36, 37–45): usual spellings with the list form as `alt`, stray 〜 on plain words, parts of speech, duplicates dropped, example sentences rewritten to the new spelling. Each script edits `content/vocab/n1/base.json`, `todo/` and `done/` and adds the same changes to `content/vocab/overrides.json`, so a re-import keeps them. Run from the repository root (`node scripts/n1-fixes/n1-fix-1.cjs`); running one again changes nothing. The three rounds took the list from 2688 to 2682 words and added 106 overrides; `npm run data:class` was run afterwards.
+- For native review: the N1 glosses and notes for rare kanji (mostly seen in names); words the list keeps although they are grammar-like (〜どころか, にもかかわらず) are taught as vocabulary in lesson 1; kanji-reading distractors can add a long vowel no word has (勧告 → かんこくう).
 
 **Phases 2–5: N4, N3, N2, N1**, one level per phase, each with **every module**. Follow "Workflow for one level" in
 `content/README.md`. A phase is done when the level is in `content/levels.json` and `npm run check` and `npm run e2e` pass;

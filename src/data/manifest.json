@@ -11,7 +11,8 @@
     "N5",
     "N4",
     "N3",
-    "N2"
+    "N2",
+    "N1"
   ],
   "levels": [
     {
@@ -345,17 +346,68 @@
     },
     {
       "level": "N1",
-      "vocab": 0,
-      "vocabLessons": 0,
-      "grammar": 0,
-      "grammarLessons": 0,
-      "checkpoint": false,
-      "kanji": 0,
-      "kanjiLessons": 0,
-      "reading": {},
-      "listening": {},
-      "topics": {},
-      "path": 0
+      "vocab": 2682,
+      "vocabLessons": 134,
+      "grammar": 132,
+      "grammarLessons": 17,
+      "checkpoint": true,
+      "kanji": 1232,
+      "kanjiLessons": 123,
+      "reading": {
+        "short": 6,
+        "medium": 4,
+        "long": 2,
+        "integrated": 2,
+        "thematic": 2,
+        "info": 2,
+        "cloze": 2
+      },
+      "listening": {
+        "task": 7,
+        "point": 8,
+        "summary": 6,
+        "quick": 13,
+        "integrated": 4
+      },
+      "topics": {
+        "particles": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "conjunctions": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "keigo": {
+          "sections": 6,
+          "quiz": 14
+        },
+        "onomatopoeia": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "idioms": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "proverbs": {
+          "sections": 5,
+          "quiz": 13
+        },
+        "yojijukugo": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "loanwords": {
+          "sections": 5,
+          "quiz": 14
+        },
+        "confusables": {
+          "sections": 6,
+          "quiz": 14
+        }
+      },
+      "path": 299
     }
   ]
 }
