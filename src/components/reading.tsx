@@ -7,7 +7,7 @@ import { Loc } from './Loc.tsx'
 /** A notice, timetable or price list for information retrieval. */
 export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notice']> }) {
   return (
-    <div className="rounded-xl border-2 border-slate-300 p-3 dark:border-slate-600" data-testid="notice">
+    <div className="rounded-xl border-2 border-slate-300 p-2 sm:p-3 dark:border-slate-600" data-testid="notice">
       <Ja text={notice.title} block className="mb-2 text-center text-lg font-bold leading-loose" />
       {notice.lines.map((l, i) => (
         <Ja key={i} text={l} block className="leading-loose" />
@@ -18,7 +18,7 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
             <thead>
               <tr>
                 {notice.table.head.map((h, i) => (
-                  <th key={i} className="border border-slate-300 bg-slate-100 px-2 py-1 font-semibold dark:border-slate-600 dark:bg-slate-800">
+                  <th key={i} className="whitespace-nowrap border border-slate-300 bg-slate-100 px-2 py-1 font-semibold dark:border-slate-600 dark:bg-slate-800">
                     <Ja text={h} />
                   </th>
                 ))}
@@ -28,7 +28,7 @@ export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notic
               {notice.table.rows.map((row, i) => (
                 <tr key={i}>
                   {row.map((c, j) => (
-                    <td key={j} className="border border-slate-300 px-2 py-1 align-top dark:border-slate-600">
+                    <td key={j} className="whitespace-nowrap border border-slate-300 px-2 py-1 align-top dark:border-slate-600">
                       <Ja text={c} />
                     </td>
                   ))}

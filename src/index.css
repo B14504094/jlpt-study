@@ -2,12 +2,19 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * System fonts only. The Noto web fonts came first in these lists, so every page downloaded
+ * about 1.5 MB of font subsets before its text settled (LCP 11-21 s on a phone). Phones and
+ * computers all have CJK fonts; with the lang attribute the browser picks the Japanese glyph
+ * forms for Japanese text (Android chooses its Japanese fallback by lang) and Traditional forms
+ * for Chinese.
+ */
 @theme {
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans TC Variable',
-    'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
-  --font-ja: 'Noto Sans JP Variable', 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic',
-    Meiryo, sans-serif;
-  --font-zh: 'Noto Sans TC Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang TC', 'Microsoft JhengHei',
+    'Noto Sans TC', sans-serif;
+  --font-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Yu Gothic', YuGothic, Meiryo, 'Noto Sans JP',
+    'Noto Sans CJK JP', sans-serif;
+  --font-zh: 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
 }
 
 /* Japanese always uses Japanese glyph forms; Chinese always uses Traditional forms. */

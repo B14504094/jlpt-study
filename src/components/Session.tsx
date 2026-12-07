@@ -13,7 +13,7 @@ import { Loc } from './Loc.tsx'
 import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
 import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
-import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence } from './questions.tsx'
+import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence, onControl } from './questions.tsx'
 import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
 export interface SessionProps {
@@ -91,20 +91,21 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
 
   const record = (question: Question, correct: boolean) => {
     const itemIds = track ? question.itemIds : []
+    // The screen state goes first so a failing save below can never stall the session.
+    setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
+    setFeedback(correct)
     // Untracked answers still count towards the day's streak.
     answer(itemIds, gradeFromAnswer(correct), { clearMistake })
     // Conjugation questions also count towards the accuracy of their form.
     const form = conjKeyOf(question)
     if (form) recordConj(form, correct)
-    setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
-    setFeedback(correct)
   }
 
   useEffect(() => {
     if (feedback === null) return
     feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
     const listener = (e: KeyboardEvent) => {
-      if (e.key === 'Enter') {
+      if (e.key === 'Enter' && !onControl(e.target)) {
         e.preventDefault()
         next()
       }

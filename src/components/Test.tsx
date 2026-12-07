@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router'
 import { useT, type Key } from '../i18n/index.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
-import { McView, OrderView } from './questions.tsx'
+import { McView, OrderView, onControl } from './questions.tsx'
 import { Button, ProgressBar } from './ui.tsx'
 
 export type Answers = (number | null)[]
@@ -73,7 +73,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
 
   useEffect(() => {
     const listener = (e: KeyboardEvent) => {
-      if (e.key === 'Enter') {
+      if (e.key === 'Enter' && !onControl(e.target)) {
         e.preventDefault()
         setIndex((i) => Math.min(i + 1, questions.length - 1))
       }

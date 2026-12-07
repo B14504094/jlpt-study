@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { lessonData } from './scripts/vite-lesson-data.ts'
 
 // GitHub Pages serves the site from https://<user>.github.io/jlpt-study/
 export const BASE = '/jlpt-study/'
@@ -11,6 +12,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    // vocabulary, grammar and kanji as one chunk per lesson (fast content pages on a phone)
+    lessonData(import.meta.dirname),
     VitePWA({
       // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
       // never by itself in the middle of a test.
@@ -33,22 +36,11 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // App shell and lesson data are precached; the large CJK font subsets are cached as they are used.
+        // App shell and lesson data are precached (the site uses system fonts, so there are none to cache).
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
-        runtimeCaching: [
-          {
-            urlPattern: ({ url }) => url.pathname.endsWith('.woff2'),
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'fonts',
-              expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 365 },
-              cacheableResponse: { statuses: [0, 200] },
-            },
-          },
-        ],
       },
     }),
   ],

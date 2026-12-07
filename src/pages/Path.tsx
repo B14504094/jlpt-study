@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { Link, useParams } from 'react-router'
-import { parseLevelParam, topicIndex, useLevelData, type LevelData } from '../data/index.ts'
+import { parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { nextStep, pathStepKey, pathTotals, stepLink, stepProgress, type PathInput } from '../lib/path.ts'
@@ -11,7 +11,7 @@ import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
 /** Everything the path needs to know about the learner's progress at a level. */
-export function usePathInput(data: LevelData): PathInput {
+export function usePathInput(data: LevelOutline): PathInput {
   const cards = useProgress((s) => s.cards)
   const done = useProgress((s) => s.done)
   const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
@@ -32,7 +32,7 @@ export function usePathInput(data: LevelData): PathInput {
 }
 
 /** What a step is called: "Vocabulary 3", "Particles", "Reading: short passages"… */
-export function StepTitle({ step, data }: { step: PathStep; data: LevelData }) {
+export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }) {
   const t = useT()
   switch (step.kind) {
     case 'topic':
@@ -62,7 +62,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelData }) {
   }
 }
 
-function StepRow({ step, data, input, current }: { step: PathStep; data: LevelData; input: PathInput; current: boolean }) {
+function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOutline; input: PathInput; current: boolean }) {
   const t = useT()
   const p = stepProgress(step, input)
   return (
@@ -97,7 +97,7 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelDa
 export function PathPage() {
   const t = useT()
   const level = parseLevelParam(useParams().level)
-  const state = useLevelData(level)
+  const state = useOutline(level)
   if (!level) return <NotFound />
   return (
     <div>
@@ -107,7 +107,7 @@ export function PathPage() {
   )
 }
 
-function PathBody({ data, path }: { data: LevelData; path: PathFile }) {
+function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
   const input = usePathInput(data)
   const next = nextStep(path, input)
@@ -126,7 +126,7 @@ function PathBody({ data, path }: { data: LevelData; path: PathFile }) {
           <p className="mt-3 font-semibold text-emerald-600 dark:text-emerald-400">{t('path.complete', { level: data.level })}</p>
         )}
       </Card>
-      <ol className="grid gap-6">
+      <ol className="grid grid-cols-1 gap-6">
         {path.stages.map((stage, si) => {
           const done = stage.steps.filter((s) => stepProgress(s, input).complete).length
           return (
@@ -138,7 +138,7 @@ function PathBody({ data, path }: { data: LevelData; path: PathFile }) {
                 <span className="shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
               </div>
               <Loc text={stage.about} block className="mb-2 text-sm text-slate-600 dark:text-slate-300" />
-              <div className="grid gap-2">
+              <div className="grid grid-cols-1 gap-2">
                 {stage.steps.map((step, ti) => (
                   <StepRow key={pathStepKey(step)} step={step} data={data} input={input} current={next?.stage === si && next.step === ti} />
                 ))}
@@ -153,12 +153,12 @@ function PathBody({ data, path }: { data: LevelData; path: PathFile }) {
 
 /** "Next step" card for the home and level pages. */
 export function NextStepCard({ level }: { level: Level }) {
-  const state = useLevelData(level)
+  const state = useOutline(level)
   if (state.status !== 'ready' || !state.data.path) return null
   return <NextStepBody data={state.data} path={state.data.path} />
 }
 
-function NextStepBody({ data, path }: { data: LevelData; path: PathFile }) {
+function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
   const input = usePathInput(data)
   const next = nextStep(path, input)

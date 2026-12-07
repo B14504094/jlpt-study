@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { lessonData } from 'virtual:lesson-data'
 import manifestJson from './manifest.json'
 import topicIndexJson from './topics.json'
 import {
@@ -6,11 +7,9 @@ import {
   TOPICS,
   type CheckpointData,
   type FalseFriend,
-  type GrammarFile,
   type GrammarPoint,
   type Guide,
   type Kanji,
-  type KanjiFile,
   type KanaNotes,
   type Level,
   type ListeningFile,
@@ -31,16 +30,36 @@ export const manifest = manifestJson as Manifest
 /** Titles of the topic pages and the levels that teach them (small, bundled). */
 export const topicIndex = topicIndexJson as TopicIndex
 
-// Lesson data is split into one lazy chunk per level and type.
-const vocabFiles = import.meta.glob<VocabItem[]>('./vocab/*.json', { import: 'default' })
-const grammarFiles = import.meta.glob<GrammarFile>('./grammar/*.json', { import: 'default' })
+// Vocabulary, grammar and kanji come in one chunk per lesson (scripts/vite-lesson-data.ts), so a
+// lesson or word page does not wait for the whole level (1.3 MB gzip at N1). The other files are
+// one lazy chunk per level and type.
 const checkpointFiles = import.meta.glob<CheckpointData>('./checkpoint/*.json', { import: 'default' })
-const kanjiFiles = import.meta.glob<KanjiFile>('./kanji/*.json', { import: 'default' })
 const readingFiles = import.meta.glob<ReadingFile>('./reading/*.json', { import: 'default' })
 const listeningFiles = import.meta.glob<ListeningFile>('./listening/*.json', { import: 'default' })
 const pathFiles = import.meta.glob<PathFile>('./path/*.json', { import: 'default' })
 const topicFiles = import.meta.glob<TopicFile>('./topics/*.json', { import: 'default' })
-const strokeFiles = import.meta.glob<StrokeFile>('./strokes/*.json', { import: 'default' })
+
+type Code = keyof typeof lessonData.vocab
+const codeOf = (level: Level) => level.toLowerCase() as Code
+
+/**
+ * What a level page and the study path need: every item's id, lesson and headword, without the
+ * meanings, examples and notes (about 5 % of the level's size).
+ */
+export interface LevelOutline {
+  level: Level
+  vocab: Pick<VocabItem, 'id' | 'lesson' | 'word'>[]
+  grammar: Pick<GrammarPoint, 'id' | 'lesson' | 'pattern' | 'meaning'>[]
+  grammarLessons: { lesson: number; title: Localized }[]
+  kanji: Pick<Kanji, 'id' | 'lesson' | 'char'>[]
+  falseFriends: FalseFriend[]
+  reading: {
+    passages: Pick<ReadingFile['passages'][number], 'id' | 'format' | 'title'>[]
+    cloze: Pick<ReadingFile['cloze'][number], 'id' | 'title'>[]
+  } | null
+  listening: Pick<ListeningItem, 'id' | 'format' | 'title'>[]
+  path: PathFile | null
+}
 
 export interface LevelData {
   level: Level
@@ -92,41 +111,131 @@ const load = <T>(files: Record<string, () => Promise<T>>, path: string, fallback
 
 const cache = new Map<Level, Promise<LevelData>>()
 
-export function loadLevel(level: Level): Promise<LevelData> {
-  let p = cache.get(level)
+/** Load once, forget a failed load so that it is tried again. */
+function cached<K, T>(map: Map<K, Promise<T>>, key: K, make: () => Promise<T>): Promise<T> {
+  let p = map.get(key)
   if (!p) {
-    const code = level.toLowerCase()
-    p = Promise.all([
-      load(vocabFiles, `./vocab/${code}.json`, [] as VocabItem[]),
-      load<GrammarFile | null>(grammarFiles, `./grammar/${code}.json`, null),
-      load<CheckpointData | null>(checkpointFiles, `./checkpoint/${code}.json`, null),
-      load<KanjiFile | null>(kanjiFiles, `./kanji/${code}.json`, null),
-      load<ReadingFile | null>(readingFiles, `./reading/${code}.json`, null),
-      load<ListeningFile | null>(listeningFiles, `./listening/${code}.json`, null),
-      load<PathFile | null>(pathFiles, `./path/${code}.json`, null),
-    ]).then(([vocab, grammarFile, checkpoint, kanjiFile, reading, listeningFile, path]) => {
-      const grammar = grammarFile?.points ?? []
-      const kanji = kanjiFile?.kanji ?? []
-      return {
-        level,
-        vocab,
-        grammar,
-        grammarLessons: grammarFile?.lessons ?? [],
-        checkpoint,
-        vocabById: new Map(vocab.map((v) => [v.id, v])),
-        grammarById: new Map(grammar.map((g) => [g.id, g])),
-        kanji,
-        kanjiById: new Map(kanji.map((k) => [k.id, k])),
-        falseFriends: kanjiFile?.falseFriends ?? [],
-        reading,
-        listening: listeningFile?.items ?? [],
-        path,
-      }
-    })
-    cache.set(level, p)
-    p.catch(() => cache.delete(level))
+    p = make()
+    map.set(key, p)
+    p.catch(() => map.delete(key))
   }
   return p
+}
+
+const lessonCache = new Map<string, Promise<unknown>>()
+function lessonOf<T>(kind: 'vocab' | 'grammar' | 'kanji' | 'strokes', level: Level, lesson: number, empty: T): Promise<T> {
+  const loader = (lessonData[kind][codeOf(level)] as Record<number, (() => Promise<T>) | undefined>)[lesson]
+  return cached(lessonCache, `${kind}/${level}/${lesson}`, () => loader?.() ?? Promise.resolve(empty)) as Promise<T>
+}
+
+/** All lessons of a kind, in lesson order (the files are sorted by lesson, so this is the original order). */
+function allLessons<T>(kind: 'vocab' | 'grammar' | 'kanji', level: Level): Promise<T[]> {
+  const lessons = Object.keys(lessonData[kind][codeOf(level)]).map(Number)
+  return Promise.all(lessons.map((n) => lessonOf<T[]>(kind, level, n, []))).then((parts) => parts.flat())
+}
+
+export const loadVocabLesson = (level: Level, lesson: number) => lessonOf<VocabItem[]>('vocab', level, lesson, [])
+export const loadGrammarLesson = (level: Level, lesson: number) => lessonOf<GrammarPoint[]>('grammar', level, lesson, [])
+export const loadKanjiLesson = (level: Level, lesson: number) => lessonOf<Kanji[]>('kanji', level, lesson, [])
+/** Stroke paths of the kanji of one lesson. */
+export const loadKanjiStrokes = (level: Level, lesson: number) => lessonOf<StrokeFile>('strokes', level, lesson, {})
+
+const outlineCache = new Map<Level, Promise<LevelOutline>>()
+export function loadOutline(level: Level): Promise<LevelOutline> {
+  return cached(outlineCache, level, () =>
+    Promise.all([lessonData.outline[codeOf(level)](), load<PathFile | null>(pathFiles, `./path/${codeOf(level)}.json`, null)]).then(
+      ([o, path]): LevelOutline => ({ ...(o as Omit<LevelOutline, 'level' | 'path'>), level, path }),
+    ),
+  )
+}
+
+export function useOutline(level: Level | undefined): Loadable<LevelOutline> {
+  return useLoad(level, () => loadOutline(level!))
+}
+
+/** A level's reading and listening items, for their own pages. */
+export interface SkillData {
+  level: Level
+  reading: ReadingFile | null
+  listening: ListeningItem[]
+}
+const skillCache = new Map<Level, Promise<SkillData>>()
+export function loadSkills(level: Level): Promise<SkillData> {
+  const code = codeOf(level)
+  return cached(skillCache, level, () =>
+    Promise.all([
+      load<ReadingFile | null>(readingFiles, `./reading/${code}.json`, null),
+      load<ListeningFile | null>(listeningFiles, `./listening/${code}.json`, null),
+    ]).then(([reading, listeningFile]) => ({ level, reading, listening: listeningFile?.items ?? [] })),
+  )
+}
+
+export type GrammarIndex = ReadonlyMap<string, LevelOutline['grammar'][number]>
+let grammarIndexPromise: Promise<GrammarIndex> | undefined
+/** Pattern and meaning of every grammar point of every level, from the outlines (for links). */
+export function loadGrammarIndex(): Promise<GrammarIndex> {
+  grammarIndexPromise ??= Promise.all(availableLevels.map(loadOutline)).then((os) => new Map(os.flatMap((o) => o.grammar.map((g) => [g.id, g]))))
+  grammarIndexPromise.catch(() => (grammarIndexPromise = undefined))
+  return grammarIndexPromise
+}
+
+/** The lesson an item is in, from the level outline. */
+async function lessonOfId(kind: 'vocab' | 'grammar' | 'kanji', id: string): Promise<number | undefined> {
+  const outline = await loadOutline(levelOfId(id))
+  return (outline[kind] as { id: string; lesson: number }[]).find((x) => x.id === id)?.lesson
+}
+
+/** One vocabulary item by id, loading only its lesson. */
+export async function loadVocabItem(id: string): Promise<VocabItem | undefined> {
+  const lesson = await lessonOfId('vocab', id)
+  return lesson === undefined ? undefined : (await loadVocabLesson(levelOfId(id), lesson)).find((v) => v.id === id)
+}
+
+/** Vocabulary items by id (any levels), loading only their lessons; unknown ids are left out. */
+export async function loadVocabItems(ids: readonly string[]): Promise<VocabItem[]> {
+  const items = await Promise.all(ids.map(loadVocabItem))
+  return items.filter((v) => v !== undefined)
+}
+
+/** One grammar point by id, loading only its lesson. */
+export async function loadGrammarPoint(id: string): Promise<GrammarPoint | undefined> {
+  const lesson = await lessonOfId('grammar', id)
+  return lesson === undefined ? undefined : (await loadGrammarLesson(levelOfId(id), lesson)).find((g) => g.id === id)
+}
+
+/** One kanji by id, loading only its lesson. */
+export async function loadKanji(id: string): Promise<Kanji | undefined> {
+  const lesson = await lessonOfId('kanji', id)
+  return lesson === undefined ? undefined : (await loadKanjiLesson(levelOfId(id), lesson)).find((k) => k.id === id)
+}
+
+export function loadLevel(level: Level): Promise<LevelData> {
+  const code = codeOf(level)
+  return cached(cache, level, () =>
+    Promise.all([
+      allLessons<VocabItem>('vocab', level),
+      allLessons<GrammarPoint>('grammar', level),
+      load<CheckpointData | null>(checkpointFiles, `./checkpoint/${code}.json`, null),
+      allLessons<Kanji>('kanji', level),
+      load<ReadingFile | null>(readingFiles, `./reading/${code}.json`, null),
+      load<ListeningFile | null>(listeningFiles, `./listening/${code}.json`, null),
+      loadOutline(level),
+    ]).then(([vocab, grammar, checkpoint, kanji, reading, listeningFile, outline]) => ({
+      level,
+      vocab,
+      grammar,
+      grammarLessons: outline.grammarLessons,
+      checkpoint,
+      vocabById: new Map(vocab.map((v) => [v.id, v])),
+      grammarById: new Map(grammar.map((g) => [g.id, g])),
+      kanji,
+      kanjiById: new Map(kanji.map((k) => [k.id, k])),
+      falseFriends: outline.falseFriends,
+      reading,
+      listening: listeningFile?.items ?? [],
+      path: outline.path,
+    })),
+  )
 }
 
 export function loadAll(): Promise<LevelData[]> {
@@ -147,15 +256,9 @@ export function loadTopic(id: TopicId): Promise<TopicFile | null> {
 
 const strokeCache = new Map<string, Promise<StrokeFile>>()
 
-/** Stroke paths for the kanji of a level, or for the kana (`'kana'`). */
-export function loadStrokes(set: Level | 'kana'): Promise<StrokeFile> {
-  let p = strokeCache.get(set)
-  if (!p) {
-    p = load<StrokeFile>(strokeFiles, `./strokes/${set.toLowerCase()}.json`, {})
-    strokeCache.set(set, p)
-    p.catch(() => strokeCache.delete(set))
-  }
-  return p
+/** Stroke paths for the kana (the kanji strokes come per lesson: loadKanjiStrokes). */
+export function loadStrokes(set: 'kana'): Promise<StrokeFile> {
+  return cached(strokeCache, set, () => import('./strokes/kana.json').then((m) => m.default as StrokeFile))
 }
 
 let guidePromise: Promise<Guide> | undefined

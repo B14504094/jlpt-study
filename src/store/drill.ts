@@ -1,7 +1,8 @@
 import { create } from 'zustand'
-import { persist } from 'zustand/middleware'
+import { createJSONStorage, persist } from 'zustand/middleware'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { VERB_FORMS, type AdjForm, type VerbForm } from '../lib/conjugate.ts'
+import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 import { DRILL_ADJ_FORMS, DRILL_KINDS, N5_VERB_FORMS, type DrillKind } from '../lib/conjDrill.ts'
 
 /** What the learner chose for the conjugation drill; remembered between visits. */
@@ -48,7 +49,10 @@ export const useDrill = create<DrillSettings & { set: (patch: Partial<DrillSetti
     {
       name: DRILL_KEY,
       version: 1,
+      storage: createJSONStorage(() => safeStorage),
       merge: (stored, current) => ({ ...current, ...cleanDrill(stored as Partial<DrillSettings> | undefined) }),
     },
   ),
 )
+
+syncAcrossTabs(DRILL_KEY, () => useDrill.persist.rehydrate())

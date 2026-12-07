@@ -1,7 +1,9 @@
 import { create } from 'zustand'
-import { persist } from 'zustand/middleware'
+import { createJSONStorage, persist } from 'zustand/middleware'
 import { LEVELS, type Level } from '../data/schema.ts'
+import { ExportSchema } from '../lib/backup.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
+import { safeStorage, syncAcrossTabs, type SyncStorage } from './safeStorage.ts'
 
 export interface CheckpointRecord {
   best: number
@@ -68,6 +70,64 @@ interface ProgressActions {
 
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
+const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done'] as const
+
+/** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
+function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
+  const src = saved && typeof saved === 'object' ? (saved as Record<string, unknown>) : {}
+  const shape = ExportSchema.shape.progress.shape
+  const good: Record<string, unknown> = {}
+  let bad = typeof saved !== 'object' || saved === null
+  for (const k of FIELDS) {
+    const r = shape[k].safeParse(src[k])
+    if (r.success) good[k] = r.data
+    else if (src[k] !== undefined) {
+      bad = true
+      // A record with one bad entry keeps its good entries: one odd card must not wipe all the others.
+      const value = src[k]
+      if (k !== 'unlocked' && value && typeof value === 'object' && !Array.isArray(value)) {
+        const kept = Object.entries(value).filter(([id, v]) => shape[k].safeParse({ [id]: v }).success)
+        good[k] = Object.fromEntries(kept)
+      } else if (k === 'unlocked' && Array.isArray(value)) {
+        good[k] = value.filter((l) => (LEVELS as readonly unknown[]).includes(l))
+      }
+    }
+  }
+  return { good: good as Partial<ProgressState>, bad }
+}
+
+const backedUp = new Set<string>()
+
+/** Keep the raw text of a save we cannot use, so it is not lost when the store writes over it. */
+function backupRaw(raw: string) {
+  // The store reads the save more than once (load, rehydrate): one copy is enough.
+  if (backedUp.has(raw)) return
+  backedUp.add(raw)
+  try {
+    const key = `${PROGRESS_KEY}.backup-${new Date().toISOString()}`
+    if (safeStorage.getItem(key) === null) safeStorage.setItem(key, raw)
+  } catch {
+    /* nothing more to do */
+  }
+}
+
+// Unreadable or wrong-shape saves are backed up before the store replaces them.
+const guardedStorage: SyncStorage = {
+  ...safeStorage,
+  getItem: (name) => {
+    const raw = safeStorage.getItem(name)
+    if (raw === null) return null
+    try {
+      const parsed = JSON.parse(raw) as { state?: unknown; version?: unknown }
+      if (typeof parsed !== 'object' || parsed === null || validFields(parsed.state).bad) backupRaw(raw)
+    } catch {
+      backupRaw(raw)
+      return null
+    }
+    return raw
+  },
+}
+
 export const useProgress = create<ProgressState & ProgressActions>()(
   persist(
     (set) => ({
@@ -126,9 +186,18 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
-    { name: PROGRESS_KEY, version: 1 },
+    {
+      name: PROGRESS_KEY,
+      version: 1,
+      storage: createJSONStorage(() => guardedStorage),
+      // Version 1 is the only shape so far; a later bump must convert here instead of dropping the save.
+      migrate: (state) => state as ProgressState,
+      merge: (saved, current) => ({ ...current, ...validFields((saved as { cards?: unknown } | null) ?? {}).good }),
+    },
   ),
 )
+
+syncAcrossTabs(PROGRESS_KEY, () => useProgress.persist.rehydrate(), true)
 
 export function pickProgress(s: ProgressState): ProgressState {
   const { cards, mistakes, days, checkpoints, unlocked, conj, done } = s

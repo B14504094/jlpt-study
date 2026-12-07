@@ -1,5 +1,6 @@
 import { create } from 'zustand'
-import { persist } from 'zustand/middleware'
+import { createJSONStorage, persist } from 'zustand/middleware'
+import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
 export type FuriganaMode = 'always' | 'hidden' | 'tap'
 export type Theme = 'system' | 'light' | 'dark'
@@ -49,9 +50,11 @@ export const useSettings = create<SettingsState & SettingsActions>()(
       ...DEFAULT_SETTINGS,
       set: (patch) => set(patch),
     }),
-    { name: SETTINGS_KEY, version: 1, merge: mergeSaved },
+    { name: SETTINGS_KEY, version: 1, merge: mergeSaved, storage: createJSONStorage(() => safeStorage) },
   ),
 )
+
+syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
   const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate } = s

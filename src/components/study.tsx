@@ -135,6 +135,7 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
 
 const cellClass = 'border border-slate-200 px-2 py-1.5 align-top dark:border-slate-700'
 
+
 /** One block of a topic page: text, examples, table, word list, dialogue or pitch accent. */
 export function TopicBlockView({ block }: { block: TopicBlock }) {
   switch (block.type) {
@@ -158,7 +159,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
     case 'table':
       return (
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse text-left text-sm">
+          <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : ''}`}>
             {block.caption && (
               <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
                 <Loc text={block.caption} />
@@ -196,7 +197,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
                 <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(it.ja)} />
               </dt>
-              <dd className="min-w-0 flex-1">
+              <dd className="min-w-0 flex-1 basis-40">
                 <Loc text={it.meaning} />
                 {it.note && <Loc text={it.note} block className="text-sm text-slate-500 dark:text-slate-400" />}
               </dd>

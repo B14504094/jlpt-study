@@ -118,5 +118,69 @@
  "C-027": {
   "fixed": "Batch 3",
   "location": "content/listening/n2/task-01.json › n2-l"
+ },
+ "M-062": {
+  "fixed": "Batch 4",
+  "location": "src/store/progress.ts (zustand persist, "
+ },
+ "M-063": {
+  "fixed": "Batch 4",
+  "location": "src/store/progress.ts persist options ({"
+ },
+ "M-064": {
+  "fixed": "Batch 4",
+  "location": "src/store/progress.ts (persist writes th"
+ },
+ "M-065": {
+  "fixed": "Batch 4",
+  "location": "tests/ (9 files, 225 tests, all passing)"
+ },
+ "M-069": {
+  "fixed": "Batch 4",
+  "location": "#/topic/keigo?level=N1 (tables in sectio"
+ },
+ "M-070": {
+  "fixed": "Batch 4",
+  "location": "#/mock/N5 (information-retrieval questio"
+ },
+ "M-071": {
+  "fixed": "Batch 4",
+  "location": "src/pages/Level.tsx:141, 158, 175 (lesso"
+ },
+ "M-076": {
+  "fixed": "Batch 4",
+  "location": "level data loading (level, lesson, gramm"
+ },
+ "M-077": {
+  "fixed": "Batch 4",
+  "location": "src/store/progress.ts:129 (same in src/s"
+ },
+ "M-078": {
+  "fixed": "Batch 4",
+  "location": "src/store/progress.ts:71-130 and src/sto"
+ },
+ "M-079": {
+  "fixed": "Batch 4",
+  "location": "src/lib/backup.ts:9 (ef: z.number().min("
+ },
+ "M-081": {
+  "fixed": "Batch 4",
+  "location": "src/App.tsx:29"
+ },
+ "M-082": {
+  "fixed": "Batch 4",
+  "location": "src/components/Test.tsx:54"
+ },
+ "M-083": {
+  "fixed": "Batch 4",
+  "location": "src/components/Session.tsx:78"
+ },
+ "M-084": {
+  "fixed": "Batch 4",
+  "location": "src/components/questions.tsx:318"
+ },
+ "M-085": {
+  "fixed": "Batch 4",
+  "location": "src/pages/Skills.tsx:189"
  }
 }

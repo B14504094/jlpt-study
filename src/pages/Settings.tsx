@@ -1,6 +1,6 @@
 import { useRef, useState, type ReactNode } from 'react'
 import { useLang, useT } from '../i18n/index.ts'
-import { buildExport, parseExport } from '../lib/backup.ts'
+import { downloadExport, parseExport } from '../lib/backup.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
@@ -28,29 +28,24 @@ export function SettingsPage() {
   const fileInput = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null)
 
-  const exportFile = () => {
-    const data = buildExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()))
-    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
-    const a = document.createElement('a')
-    a.href = url
-    a.download = `jlpt-study-progress-${dayKey()}.json`
-    document.body.append(a)
-    a.click()
-    a.remove()
-    URL.revokeObjectURL(url)
-  }
+  const exportFile = () => downloadExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()), dayKey())
 
   const importFile = async (file: File) => {
-    const parsed = parseExport(await file.text())
-    if (!parsed) {
-      setMessage({ ok: false, text: t('settings.import.bad') })
-      return
+    try {
+      const parsed = parseExport(await file.text())
+      if (!parsed) {
+        setMessage({ ok: false, text: t('settings.import.bad') })
+        return
+      }
+      if (!window.confirm(t('settings.import.confirm'))) return
+      useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
+      // Display preferences travel with the file; the language in use on this device stays.
+      if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
+      setMessage({ ok: true, text: t('settings.import.ok') })
+    } catch {
+      // e.g. the file cannot be read, or storage refused the write
+      setMessage({ ok: false, text: t('settings.import.failed') })
     }
-    if (!window.confirm(t('settings.import.confirm'))) return
-    useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
-    // Display preferences travel with the file; the language in use on this device stays.
-    if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
-    setMessage({ ok: true, text: t('settings.import.ok') })
   }
 
   return (

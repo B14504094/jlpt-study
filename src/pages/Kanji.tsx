@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
-import { levelInfo, levelOfId, loadLevel, loadStrokes, parseLevelParam, useLevelData, useLoad, type LevelData } from '../data/index.ts'
-import type { FalseFriend, Kanji, StrokeFile } from '../data/schema.ts'
+import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadVocabItems, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
+import type { FalseFriend, Kanji, Level, StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
@@ -64,16 +64,15 @@ export function KanjiLessonPage() {
   const params = useParams()
   const level = parseLevelParam(params.level)
   const lesson = Number(params.lesson)
-  const state = useLevelData(level)
+  // Only this lesson's kanji are loaded, not the whole level.
+  const state = useLoad(level && `${level}/${lesson}`, () => loadKanjiLesson(level!, lesson))
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
-  return <Loaded state={state}>{(data) => <KanjiLesson data={data} lesson={lesson} />}</Loaded>
+  return <Loaded state={state}>{(items) => <KanjiLesson level={level} items={items} lesson={lesson} />}</Loaded>
 }
 
-function KanjiLesson({ data, lesson }: { data: LevelData; lesson: number }) {
+function KanjiLesson({ level, items, lesson }: { level: Level; items: Kanji[]; lesson: number }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
-  const level = data.level
-  const items = data.kanji.filter((k) => k.lesson === lesson)
   if (items.length === 0) return <NotFound />
   const done = learnedCount(
     cards,
@@ -109,23 +108,32 @@ export function KanjiPage() {
   const id = useParams().id ?? ''
   const valid = /^n[1-5]-k-\d+$/.test(id)
   const level = valid ? levelOfId(id) : undefined
-  const state = useLoad(level, () => Promise.all([loadLevel(level!), loadStrokes(level!)]).then(([data, strokes]) => ({ data, strokes })))
+  // The kanji, its lesson's strokes and its compounds only, not the whole level.
+  const state = useLoad(valid ? id : undefined, async () => {
+    const [outline, k] = await Promise.all([loadOutline(level!), loadKanji(id)])
+    if (!k) return { outline, k }
+    const [strokes, compounds] = await Promise.all([loadKanjiStrokes(level!, k.lesson), loadVocabItems(k.compounds)])
+    return { outline, k, strokes, compounds }
+  })
   if (!level) return <NotFound />
-  return <Loaded state={state}>{({ data, strokes }) => <KanjiDetail key={id} data={data} strokes={strokes} id={id} />}</Loaded>
+  return (
+    <Loaded state={state}>
+      {({ outline, k, strokes, compounds }) =>
+        k && strokes && compounds ? <KanjiDetail key={id} outline={outline} k={k} strokes={strokes} compounds={compounds} /> : <NotFound />
+      }
+    </Loaded>
+  )
 }
 
-function KanjiDetail({ data, strokes, id }: { data: LevelData; strokes: StrokeFile; id: string }) {
+function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline; k: Kanji; strokes: StrokeFile; compounds: VocabItem[] }) {
   const t = useT()
-  const k = data.kanjiById.get(id)
-  if (!k) return <NotFound />
-  const index = data.kanji.indexOf(k)
-  const prev = data.kanji[index - 1]
-  const next = data.kanji[index + 1]
+  const index = outline.kanji.findIndex((x) => x.id === k.id)
+  const prev = outline.kanji[index - 1]
+  const next = outline.kanji[index + 1]
   const paths = strokes[k.char]
-  const compounds = k.compounds.map((c) => data.vocabById.get(c)).filter((v) => v !== undefined)
   return (
     <div data-testid="kanji-detail">
-      <PageHeader title={t('kanji.title', { char: k.char })} back={`/level/${data.level}/kanji/${k.lesson}`} />
+      <PageHeader title={t('kanji.title', { char: k.char })} back={`/level/${outline.level}/kanji/${k.lesson}`} />
       <Card>
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-start">
           {paths ? (

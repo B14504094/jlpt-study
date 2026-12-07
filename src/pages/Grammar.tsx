@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router'
-import { levelOfId, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelOfId, loadGrammarPoint, parseLevelParam, useLoad, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type GrammarPoint } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
@@ -13,12 +13,13 @@ export function GrammarLessonPage() {
   const params = useParams()
   const level = parseLevelParam(params.level)
   const lesson = Number(params.lesson)
-  const state = useLevelData(level)
+  // The list needs only patterns and meanings: the level outline, not the point bodies.
+  const state = useOutline(level)
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return <Loaded state={state}>{(data) => <GrammarLessonBody data={data} lesson={lesson} />}</Loaded>
 }
 
-function GrammarLessonBody({ data, lesson }: { data: LevelData; lesson: number }) {
+function GrammarLessonBody({ data, lesson }: { data: LevelOutline; lesson: number }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
   const level = data.level
@@ -61,12 +62,12 @@ export function GrammarPointPage() {
   const t = useT()
   const id = useParams().id ?? ''
   const level = /^n[1-5]-g-\d+$/.test(id) ? levelOfId(id) : undefined
-  const state = useLevelData(level && LEVELS.includes(level) ? level : undefined)
+  // Only the lesson that holds this point is loaded.
+  const state = useLoad(level && LEVELS.includes(level) ? id : undefined, () => loadGrammarPoint(id))
   if (!level) return <NotFound />
   return (
     <Loaded state={state}>
-      {(data) => {
-        const point = data.grammarById.get(id)
+      {(point) => {
         return point ? (
           <GrammarPointBody key={point.id} point={point} />
         ) : (
@@ -82,10 +83,10 @@ export function GrammarPointPage() {
   )
 }
 
-/** A "similar" point may live in another level, so each row loads its own level (cached). */
+/** A "similar" point may live in another level: its row needs only that level's outline (cached). */
 function SimilarRow({ id }: { id: string }) {
-  const state = useLevelData(levelOfId(id))
-  const point = state.status === 'ready' ? state.data.grammarById.get(id) : undefined
+  const state = useOutline(levelOfId(id))
+  const point = state.status === 'ready' ? state.data.grammar.find((g) => g.id === id) : undefined
   return point ? <GrammarRow point={point} /> : null
 }
 

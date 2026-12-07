@@ -1,8 +1,8 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { conjReference as ref } from '../data/conjugation.ts'
-import { useAllData } from '../data/index.ts'
-import type { ConjGlossedWord, ConjWord, GrammarPoint, Localized } from '../data/schema.ts'
+import { loadGrammarIndex, useLoad, type GrammarIndex } from '../data/index.ts'
+import type { ConjGlossedWord, ConjWord, Localized } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import {
   ADJ_FORMS,
@@ -22,7 +22,7 @@ import { LangText, Loc } from '../components/Loc.tsx'
 import { Card, Chip, PageHeader, Segmented, btn } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
 
-type GrammarMap = ReadonlyMap<string, GrammarPoint>
+type GrammarMap = GrammarIndex
 
 const SURU: ConjWord = { word: 'する', reading: 'する' }
 const KURU: ConjWord = { word: '来る', reading: 'くる' }
@@ -204,8 +204,9 @@ type LevelFilter = 'all' | 'N5' | 'N4'
 export function ConjugationPage() {
   const t = useT()
   const lang = useLang()
-  const all = useAllData()
-  const grammar = all.status === 'ready' ? all.data.grammar : undefined
+  // The links need only the patterns: the level outlines, not every level's data.
+  const index = useLoad('grammar-index', loadGrammarIndex)
+  const grammar = index.status === 'ready' ? index.data : undefined
   const [filter, setFilter] = useState<LevelFilter>('all')
   const forms = VERB_FORMS.filter((f) => filter === 'all' || VERB_FORM_LEVEL[f] === filter)
   const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })

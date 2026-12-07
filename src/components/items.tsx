@@ -147,7 +147,7 @@ export function VocabCard({
   )
 }
 
-export function GrammarRow({ point }: { point: GrammarPoint }) {
+export function GrammarRow({ point }: { point: Pick<GrammarPoint, 'id' | 'pattern' | 'meaning'> }) {
   return (
     <Link
       to={`/grammar/${point.id}`}

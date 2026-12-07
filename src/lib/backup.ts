@@ -6,7 +6,8 @@ import type { SettingsState } from '../store/settings.ts'
 
 const levelSchema = z.enum(LEVELS)
 const cardSchema = z.object({
-  ef: z.number().min(1).max(5),
+  // No upper bound: srs.ts never caps the ease, and every Easy answer adds 0.1 (26 of them pass 5).
+  ef: z.number().min(1),
   iv: z.number().min(0),
   reps: z.number().int().min(0),
   due: z.number().int(),
@@ -73,4 +74,17 @@ export function parseExport(textIn: string): ExportFile | undefined {
   } catch {
     return undefined
   }
+}
+
+/** Save the progress and settings as a JSON file download. */
+export function downloadExport(progress: ProgressState, settings: SettingsState, fileDay: string) {
+  const data = buildExport(progress, settings)
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+  const a = document.createElement('a')
+  a.href = url
+  a.download = `jlpt-study-progress-${fileDay}.json`
+  document.body.append(a)
+  a.click()
+  a.remove()
+  URL.revokeObjectURL(url)
 }

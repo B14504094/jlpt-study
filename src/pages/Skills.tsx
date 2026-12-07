@@ -1,7 +1,10 @@
 /** Reading (読解, 文章の文法) and listening (聴解) practice pages. */
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
-import { levelOfId, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelOfId, loadSkills, parseLevelParam, useLoad, type LevelOutline, type SkillData } from '../data/index.ts'
+
+/** What the lists need: the level outline or the full reading and listening files. */
+type SkillLists = Pick<LevelOutline, 'level' | 'reading' | 'listening'>
 import { LISTENING_FORMATS, MANIFEST_READING, type ListeningFormat, type ManifestReading } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
@@ -22,14 +25,14 @@ interface Entry {
   to: string
 }
 
-function readingEntries(data: LevelData, format: ManifestReading): Entry[] {
+function readingEntries(data: SkillLists, format: ManifestReading): Entry[] {
   const r = data.reading
   if (!r) return []
   const list = format === 'cloze' ? r.cloze : r.passages.filter((p) => p.format === format)
   return list.map((p) => ({ id: p.id, title: p.title, to: `/reading/${p.id}` }))
 }
 
-function listeningEntries(data: LevelData, format: ListeningFormat): Entry[] {
+function listeningEntries(data: SkillLists, format: ListeningFormat): Entry[] {
   return data.listening.filter((i) => i.format === format).map((i) => ({ id: i.id, title: i.title, to: `/listening/${i.id}` }))
 }
 
@@ -65,7 +68,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
 }
 
 /** Links to every reading or listening format of a level (used on the level page). */
-export function SkillFormats({ data, skill }: { data: LevelData; skill: 'reading' | 'listening' }) {
+export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'reading' | 'listening' }) {
   const t = useT()
   const done = useProgress((s) => s.done)
   const formats =
@@ -104,7 +107,7 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
   const level = parseLevelParam(params.level)
   const format = params.format ?? ''
   const valid = skill === 'reading' ? (MANIFEST_READING as readonly string[]).includes(format) : (LISTENING_FORMATS as readonly string[]).includes(format)
-  const state = useLevelData(level)
+  const state = useLoad(level, () => loadSkills(level!))
   if (!level || !valid) return <NotFound />
   return (
     <div>
@@ -132,12 +135,12 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
 export function ReadingPage() {
   const id = useParams().id ?? ''
   const valid = /^n[1-5]-(rd|cz)-\d{3}$/.test(id)
-  const state = useLevelData(valid ? levelOfId(id) : undefined)
+  const state = useLoad(valid ? levelOfId(id) : undefined, () => loadSkills(levelOfId(id)))
   if (!valid) return <NotFound />
   return <Loaded state={state}>{(data) => <ReadingRun key={id} data={data} id={id} />}</Loaded>
 }
 
-function ReadingRun({ data, id }: { data: LevelData; id: string }) {
+function ReadingRun({ data, id }: { data: SkillData; id: string }) {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
   const passage = data.reading?.passages.find((p) => p.id === id)
@@ -190,6 +193,7 @@ function ReadingRun({ data, id }: { data: LevelData; id: string }) {
             <p className="mb-1 text-sm font-semibold text-slate-500 dark:text-slate-400">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
             <McView
               q={{ ...q, passage: undefined }}
+              numberKeys={false}
               selected={answers[i]}
               revealed={checked}
               locked={checked}
@@ -249,12 +253,12 @@ function ReadingRun({ data, id }: { data: LevelData; id: string }) {
 export function ListeningPage() {
   const id = useParams().id ?? ''
   const valid = /^n[1-5]-ls-\d{3}$/.test(id)
-  const state = useLevelData(valid ? levelOfId(id) : undefined)
+  const state = useLoad(valid ? levelOfId(id) : undefined, () => loadSkills(levelOfId(id)))
   if (!valid) return <NotFound />
   return <Loaded state={state}>{(data) => <ListeningRun key={id} data={data} id={id} />}</Loaded>
 }
 
-function ListeningRun({ data, id }: { data: LevelData; id: string }) {
+function ListeningRun({ data, id }: { data: SkillData; id: string }) {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
   const item = data.listening.find((i) => i.id === id)

@@ -1,0 +1,69 @@
+import { create } from 'zustand'
+
+/** True while a write to localStorage is failing (full, disabled, private mode): progress then lives in memory only. */
+export const useStorageStatus = create<{ failing: boolean }>()(() => ({ failing: false }))
+const setFailing = (failing: boolean) => {
+  if (useStorageStatus.getState().failing !== failing) useStorageStatus.setState({ failing })
+}
+
+const memory = new Map<string, string>()
+
+// Reading `localStorage` itself can throw (storage blocked), so every access is guarded.
+const ls = (): Storage | undefined => {
+  try {
+    return globalThis.localStorage ?? (globalThis as { window?: Window }).window?.localStorage
+  } catch {
+    return undefined
+  }
+}
+
+/** localStorage that never throws: failures are remembered in memory and raise the warning flag. */
+export interface SyncStorage {
+  getItem: (name: string) => string | null
+  setItem: (name: string, value: string) => void
+  removeItem: (name: string) => void
+}
+export const safeStorage: SyncStorage = {
+  getItem: (name) => {
+    try {
+      const v = ls()?.getItem(name)
+      if (v !== undefined) return v ?? memory.get(name) ?? null
+    } catch {
+      /* fall through to memory */
+    }
+    setFailing(true)
+    return memory.get(name) ?? null
+  },
+  setItem: (name, value) => {
+    memory.set(name, value)
+    try {
+      const s = ls()
+      if (!s) throw new Error('no storage')
+      s.setItem(name, value)
+      setFailing(false)
+    } catch {
+      setFailing(true)
+    }
+  },
+  removeItem: (name) => {
+    memory.delete(name)
+    try {
+      ls()?.removeItem(name)
+    } catch {
+      setFailing(true)
+    }
+  },
+}
+
+/** Re-read a store when another tab writes its key, or when this tab becomes visible again (two tabs must not overwrite each other). */
+export function syncAcrossTabs(key: string, rehydrate: () => unknown, onVisible = false) {
+  if (typeof window === 'undefined') return
+  window.addEventListener('storage', (e) => {
+    if ((e as StorageEvent).key === key) void rehydrate()
+  })
+  if (onVisible && typeof document !== 'undefined') {
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') void rehydrate()
+    })
+  }
+}

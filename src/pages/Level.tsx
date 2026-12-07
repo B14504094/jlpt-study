@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { hasContent, levelInfo, parseLevelParam, topicsAt, useLevelData, type LevelData } from '../data/index.ts'
+import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
@@ -24,7 +24,8 @@ export function LevelPage() {
   const isUnlocked = useIsUnlocked()
   const [openAnyway, setOpenAnyway] = useState(false)
   const ready = level !== undefined && hasContent(level)
-  const state = useLevelData(ready ? level : undefined)
+  // Lesson lists need ids and headwords only: the outline, not the whole level.
+  const state = useOutline(ready ? level : undefined)
   if (!level) return <NotFound />
 
   const header = <PageHeader title={t('level.title', { level })} back="/" />
@@ -70,7 +71,7 @@ export function LevelPage() {
   )
 }
 
-function LevelBody({ data }: { data: LevelData }) {
+function LevelBody({ data }: { data: LevelOutline }) {
   const t = useT()
   const level: Level = data.level
   const cards = useProgress((s) => s.cards)
@@ -138,7 +139,7 @@ function LevelBody({ data }: { data: LevelData }) {
 
       {tab === 'kanji' ? (
         <>
-          <div className="grid gap-2">
+          <div className="grid grid-cols-1 gap-2">
             {Array.from({ length: info.kanjiLessons }, (_, i) => {
               const items = data.kanji.filter((k) => k.lesson === i + 1)
               return row(
@@ -155,7 +156,7 @@ function LevelBody({ data }: { data: LevelData }) {
       ) : tab === 'reading' || tab === 'listening' ? (
         <SkillFormats data={data} skill={tab} />
       ) : tab === 'vocab' ? (
-        <div className="grid gap-2">
+        <div className="grid grid-cols-1 gap-2">
           {vocabLessons.map((items, i) =>
             row(
               `/level/${level}/vocab/${i + 1}`,
@@ -172,7 +173,7 @@ function LevelBody({ data }: { data: LevelData }) {
           )}
         </div>
       ) : (
-        <div className="grid gap-2">
+        <div className="grid grid-cols-1 gap-2">
           {data.grammarLessons.map((l) => {
             const points = data.grammar.filter((p) => p.lesson === l.lesson)
             return row(

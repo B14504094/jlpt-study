@@ -42,11 +42,12 @@ export const doneKey = {
 
 export interface PathInput {
   level: Level
-  vocab: readonly VocabItem[]
-  grammar: readonly GrammarPoint[]
-  kanji: readonly Kanji[]
-  reading: ReadingFile | null
-  listening: readonly ListeningItem[]
+  // ids and lessons are enough (the level outline)
+  vocab: readonly Pick<VocabItem, 'id' | 'lesson'>[]
+  grammar: readonly Pick<GrammarPoint, 'id' | 'lesson'>[]
+  kanji: readonly Pick<Kanji, 'id' | 'lesson'>[]
+  reading: { passages: readonly Pick<ReadingFile['passages'][number], 'id' | 'format'>[]; cloze: readonly Pick<ReadingFile['cloze'][number], 'id'>[] } | null
+  listening: readonly Pick<ListeningItem, 'id' | 'format'>[]
   cards: Readonly<Record<string, Card>>
   done: Readonly<Record<string, unknown>>
   checkpointPassed: boolean

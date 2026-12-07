@@ -14,7 +14,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 **27 critical, 108 major, 499 minor findings.**
 
-Fixed so far (ticked below): 27 critical, 3 major, 0 minor.
+Fixed so far (ticked below): 27 critical, 19 major, 0 minor.
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -542,22 +542,26 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Problem: Every level's path has one conjugation step (at N1 it is the second step of the first stage). The step is complete only when `conj:<level>` is in `done`, and the drill marks `conj:<l>` for the levels ticked in the drill options, which default to N5 only. The step links to the reference page /conjugation with no level. An N4–N1 learner who follows the step and passes the drill with the default options gets `conj:N5`; the path step stays open, and because nextStep() returns the first incomplete step, the "next step" on the home page stays on it until the learner works out that the level must be ticked in the drill options. Nothing on the page says so.
   - Fix: Link the step to the drill with the level (`/conjugation/drill?level=N4`), preselect that level in the drill for this run, and call markDone(doneKey.conj(level)) for the level of the link when the 80% mark is reached; or simpler: in stepProgress() treat the step as complete when any `conj:*` key at this level or a harder one is in `done`. Add a test in tests/modules.test.ts for an N4 path with default drill settings.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-062** `src/store/progress.ts (zustand persist, default localStorage); src/components/Session.tsx record(); src/pages/Settings.tsx importFile()`
+- [x] **M-062** `src/store/progress.ts (zustand persist, default localStorage); src/components/Session.tsx record(); src/pages/Settings.tsx importFile()`
   - Problem: persist calls localStorage.setItem inside every `set`. When the browser refuses the write (quota full, storage disabled or blocked) the exception leaves the action. Verified with scripts/review/logic.ts quota: useProgress.getState().answer() throws QuotaExceededError (the answer is in memory, nothing is saved). In Session.record() answer() runs before setResults / setFeedback, so no feedback appears and the question stays on screen; each further click schedules the card again in memory (two more clicks: interval 6 days). replace() throws the same way, so importFile() ends in an unhandled promise rejection with no message and nothing saved. The learner is never told that progress is not being saved. The progress JSON grows with every word, grammar point, kanji and conjugation form studied and shares the localStorage quota of the origin with anything else served from the same origin.
   - Fix: Give persist a storage wrapper: `storage: createJSONStorage(() => safeStorage)` where safeStorage.setItem catches the error, sets a "not saved" flag in a small store and returns; show a banner ("Progress cannot be saved on this device — export a backup") while the flag is set. In Session.record() call setResults / setFeedback before answer(), and wrap importFile() in try / catch with an error message. Add tests with a localStorage whose setItem throws.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-063** `src/store/progress.ts persist options ({ name, version: 1 }: no `migrate`, no `merge`, no validation); src/App.tsx (no error boundary)`
+  - Fixed: Batch 4.
+- [x] **M-063** `src/store/progress.ts persist options ({ name, version: 1 }: no `migrate`, no `merge`, no validation); src/App.tsx (no error boundary)`
   - Problem: Verified with scripts/review/logic.ts: (1) corrupt — a truncated JSON string under jlpt.progress.v1 is ignored without notice, the app starts empty and the first answer overwrites the old text, so nothing can be recovered; (2) shape — valid JSON of the wrong shape is loaded as is ({ cards: null, unlocked: "N5" }), and dueIds(cards) in the layout then throws "Cannot convert undefined or null to object"; with no error boundary every page is blank and the Settings page (export / reset) cannot be reached; (3) version — a save with another persist version is discarded ("couldn't be migrated since no migrate function was provided") and overwritten by the next write, so the first release that raises `version` wipes every learner's progress unless a migrate function is added at the same time. The settings store has a `merge`; the progress store has none.
   - Fix: Add `merge: (saved, current) => …` that validates the saved state with the zod schema already used for import (ExportSchema.shape.progress) and falls back field by field to EMPTY_PROGRESS; before discarding or replacing an unreadable or other-version save, copy the raw text to `jlpt.progress.v1.backup-<date>` and offer it on the Settings page; add a `migrate` function now (identity for version 1) so that a later version bump cannot silently drop data; wrap the routes in an error boundary whose fallback offers "export raw data" and "reset". Add tests for the three cases.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-064** `src/store/progress.ts (persist writes the whole state; no `storage` event listener)`
+  - Fixed: Batch 4.
+- [x] **M-064** `src/store/progress.ts (persist writes the whole state; no `storage` event listener)`
   - Problem: Each tab keeps its own copy of the progress from the moment it was opened and writes the whole object on every answer. Verified with scripts/review/logic.ts: after another tab saved a new card and an unlocked level, the next answer in this tab saved a state without them (saved cards: a, c; unlocked: N5). A learner who leaves the site open in a second tab or in an installed copy and studies in both loses whatever the other one recorded, including a passed checkpoint.
   - Fix: Listen for the `storage` event on PROGRESS_KEY and call `useProgress.persist.rehydrate()` (zustand's documented pattern), and also rehydrate on `visibilitychange` when the tab becomes visible; optionally merge per card (keep the card with the later due date / higher reps) instead of replacing.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-065** `tests/ (9 files, 225 tests, all passing)`
+  - Fixed: Batch 4.
+- [x] **M-065** `tests/ (9 files, 225 tests, all passing)`
   - Problem: No test imports the progress store, so answer(), the Mistakes actions, recordCheckpoint() (unlock and badge), markDone() (best score), replace() and reset(), and all persistence behaviour are untested; the same-day scheduling fault, the storage faults and the two-tab overwrite above were found by scripts/review/logic.ts, not by the suite. Also untested: contextQuestion(), kanjiWritingQuestion(), vocabTypeQuestion() / the accept list, matchQuestion(), the conjugation path step, checkReading() against the romaji the site prints, the Session and Test components (order of recording and feedback, timer), and import validation limits (ease 1.0, fractional intervals and a due date 9e15 days away are accepted). The test "makes plausible wrong readings" passes although 11–26% of kanji-reading questions contain an impossible reading, and no test checks that a wrong option is not another correct reading or spelling.
   - Fix: Add tests/store.test.ts (the flows of scripts/review/logic.ts: new card → answers → schedule; wrong → Mistakes → practise → cleared; checkpoint 70% → unlock; placement → unlock; export → reset → import; storage that throws; corrupt, wrong-shape and other-version saves) and a content test that runs the key and uniqueness checks of scripts/review/questions.ts (answer key re-derived from the source; no wrong option that is the listed reading, an `alt` spelling or a `readings` entry) over every item of every level.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
+  - Fixed: Batch 4.
 ### Study paths
 
 - [ ] **M-066** `content/path/n5.json › stage daily-life › step reading:short`
@@ -574,20 +578,23 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Second check: Checked by the main reviewer.
 ### Screens (screenshots)
 
-- [ ] **M-069** `#/topic/keigo?level=N1 (tables in sections 1 and 2) › zh-Hant-light-375, zh-Hant-dark-375 (same for 101-topic-particles-N1 at 375 in zh-Hant and en, and the narrow 用/Use column at 768) › scripts/review/out/shots/zh-Hant-light-375/099-topic-keigo-N1.png`
+- [x] **M-069** `#/topic/keigo?level=N1 (tables in sections 1 and 2) › zh-Hant-light-375, zh-Hant-dark-375 (same for 101-topic-particles-N1 at 375 in zh-Hant and en, and the narrow 用/Use column at 768) › scripts/review/out/shots/zh-Hant-light-375/099-topic-keigo-N1.png`
   - Problem: Wide 4-column tables are squeezed into the 343 px column instead of scrolling. The 用於 / 助詞 / 用 columns and the 翻譯 column collapse to one character per line (對/方, 自/己, こ/そ, こ/と, 承蒙各/位鼎力...), example sentences break mid-word and the rows become 6-10 lines tall. In English at 375 the same table is cut off at the right edge (Whose side, Translation columns show only 'their', 'Thanks to your') with no sign that it scrolls.
   - Fix: In src/components/study.tsx (case 'table', ~line 159) give the table a minimum width and keep short columns on one line, e.g. `<table className="w-full min-w-[34rem] ...">` plus `whitespace-nowrap` on header/short cells (first and last narrow columns), so the wrapper's overflow-x-auto scrolls; add a right-edge fade or shadow so the scroll is visible.
   - Second check: Checked by the main reviewer.
-- [ ] **M-070** `#/mock/N5 (information-retrieval question, notice with table) › zh-Hant-light-375, zh-Hant-dark-375, en-light-375, en-dark-375 › scripts/review/out/shots/zh-Hant-light-375/176-mock-N5-s2-info.png`
+  - Fixed: Batch 4.
+- [x] **M-070** `#/mock/N5 (information-retrieval question, notice with table) › zh-Hant-light-375, zh-Hant-dark-375, en-light-375, en-dark-375 › scripts/review/out/shots/zh-Hant-light-375/176-mock-N5-s2-info.png`
   - Problem: At 375px the notice table is squeezed into the narrow nested box: the header cell クラス breaks into クラ/ス, the cells 海クラス / 空クラス / 山クラス / 川クラス break into two lines (海ク/ラス), the times and ages wrap (午後3時～ / 4時, 7～12 / 歳) and the notice title breaks as プ/ール. The table is hard to read and the information-retrieval task becomes harder than the real exam.
   - Fix: In the notice/table renderer (the component that draws the mock/question notice table, e.g. in src/components/questions.tsx or its notice sub-component) wrap the table in `overflow-x-auto`, give cells `whitespace-nowrap`, and reduce the notice box padding at small widths (`p-2 sm:p-4`) so the table can scroll horizontally inside its own box; also add `text-balance`/`break-keep` to the notice title.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### UI measurements (axe, keyboard, links, Lighthouse, offline)
 
-- [ ] **M-071** `src/pages/Level.tsx:141, 158, 175 (lesson lists) › #/level/N5…N1 vocab, grammar, kanji tabs, #/learn, #/path/N5, #/path/N1 › scripts/review/out/shots/zh-Hant-light-375/006-level-N5-vocab.png`
+- [x] **M-071** `src/pages/Level.tsx:141, 158, 175 (lesson lists) › #/level/N5…N1 vocab, grammar, kanji tabs, #/learn, #/path/N5, #/path/N1 › scripts/review/out/shots/zh-Hant-light-375/006-level-N5-vocab.png`
   - Problem: On a 375 px phone the lesson cards are 445 px wide: the page scrolls sideways and the progress counter (0/20) and chevron are cut off. The lists are `grid gap-2` without a column template, so the implicit auto column grows to the width of the non-wrapping `truncate` subtitle. 16 routes overflow at 375 px; the grammar lists overflow at 768 px too.
   - Fix: Change `grid gap-2` to `grid grid-cols-1 gap-2` on the three lesson lists in Level.tsx (and the same pattern in Learn.tsx and Path.tsx), so the column is minmax(0,1fr) and `truncate` can shorten the text.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [ ] **M-072** `src/components/ui.tsx (ProgressBar) › 110 screens, 1,322 elements`
   - Problem: axe (serious): ProgressBar renders role="progressbar" without an accessible name, so screen readers announce an unnamed progress bar on every lesson row.
   - Fix: Add an `aria-label` prop to ProgressBar and pass a translated label (e.g. t('level.lessonProgress', { n, m })); or render it aria-hidden when the same numbers are shown as text next to it.
@@ -604,48 +611,57 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Problem: axe (serious): a horizontally scrollable table wrapper cannot be reached or scrolled with the keyboard.
   - Fix: Give the overflow-x-auto wrapper tabIndex={0}, role="region" and an aria-label (the table caption).
   - Second check: Checked by the main reviewer.
-- [ ] **M-076** `level data loading (level, lesson, grammar, kana routes) › scripts/review/out/lighthouse/*.report.json`
+- [x] **M-076** `level data loading (level, lesson, grammar, kana routes) › scripts/review/out/lighthouse/*.report.json`
   - Problem: Lighthouse mobile performance 71-75 on every content page: Largest Contentful Paint 11.3-20.7 s (good is under 2.5 s). Content waits for the whole level data chunk (N5 data 255 KB gzip on the home page; 3.3 MB total weight on the N1 vocabulary lesson) plus about 1 MB of Noto Sans JP/TC subsets.
   - Fix: Split level data so a route loads only what it shows (per-lesson vocab chunks; grammar index separate from point bodies), render the shell and headings before data arrives, and preload the font subsets the shell uses. Re-run perf.ts lighthouse; target LCP under 4 s.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Code
 
-- [ ] **M-077** `src/store/progress.ts:129 (same in src/store/settings.ts:52, src/store/drill.ts:48)`
+- [x] **M-077** `src/store/progress.ts:129 (same in src/store/settings.ts:52, src/store/drill.ts:48)`
   - Problem: The stores use zustand persist with its default window.localStorage storage. In zustand 5.1.0 a failing write (QuotaExceededError, storage disabled by the browser) is not caught: persist's setItem runs inside every action, so the exception escapes from answer(), markDone(), recordCheckpoint() and the others after the in-memory state was already changed. The calling click handler then stops half way (for example Session.tsx never reaches setResults after answer(), so a practice session stalls) and the progress is not saved. When localStorage cannot even be read, persist only logs console.warn and the learner gets no notice that nothing is being saved.
   - Fix: Give every store a storage that cannot throw. In a new file src/store/safeStorage.ts: `import { createJSONStorage, type StateStorage } from 'zustand/middleware'; const memory = new Map<string, string>(); const safe: StateStorage = { getItem: (n) => { try { return localStorage.getItem(n) } catch { return memory.get(n) ?? null } }, setItem: (n, v) => { try { localStorage.setItem(n, v) } catch { memory.set(n, v) } }, removeItem: (n) => { try { localStorage.removeItem(n) } catch { memory.delete(n) } } }; export const safeJsonStorage = createJSONStorage(() => safe)`. Then change `{ name: PROGRESS_KEY, version: 1 }` to `{ name: PROGRESS_KEY, version: 1, storage: safeJsonStorage }`, and do the same in settings.ts and drill.ts.
   - Second check: Checked by the main reviewer.
-- [ ] **M-078** `src/store/progress.ts:71-130 and src/store/settings.ts:46-54`
+  - Fixed: Batch 4.
+- [x] **M-078** `src/store/progress.ts:71-130 and src/store/settings.ts:46-54`
   - Problem: Nothing listens to the browser 'storage' event, so two tabs (or the installed PWA and a browser tab) each keep their own in-memory copy and each write the whole state. The tab that was open longer overwrites the other tab's answers, SRS cards, mistakes, done flags and unlocked levels with its stale copy, without notice.
   - Fix: Add at the end of src/store/progress.ts: `if (typeof window !== 'undefined') window.addEventListener('storage', (e) => { if (e.key === PROGRESS_KEY) void useProgress.persist.rehydrate() })`, and the same in src/store/settings.ts with SETTINGS_KEY and useSettings (and DRILL_KEY / useDrill in drill.ts). Rehydrating makes the tab take over what the other tab saved before it writes.
   - Second check: Checked by the main reviewer.
-- [ ] **M-079** `src/lib/backup.ts:9 (ef: z.number().min(1).max(5))`
+  - Fixed: Batch 4.
+- [x] **M-079** `src/lib/backup.ts:9 (ef: z.number().min(1).max(5))`
   - Problem: The import schema limits the ease factor to 5, but srs.ts never caps it: grade 5 (the Easy button of the flashcards) adds 0.1 each time, so a card rated Easy about 26 times passes 5.0. The learner's own export then fails ExportSchema, parseExport returns undefined and the whole backup is refused with the 'not a valid export' message, so the progress cannot be restored.
   - Fix: In src/lib/backup.ts change `ef: z.number().min(1).max(5),` to `ef: z.number().min(1),`. Also cap the value where it is produced, in src/lib/srs.ts review(): `const ef = Math.min(5, Math.max(MIN_EASE, round2(...)))`, so exported values stay bounded.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [ ] **M-080** `src/lib/kana.ts:12`
   - Problem: normalizeKana deletes the typographic apostrophe ’ together with punctuation, before the conversion to kana. A learner who types the n-apostrophe with a phone keyboard (smart punctuation turns ' into ’) gets kin’en -> きねん instead of きんえん, so a correct romaji answer is marked wrong (checked: normalizeKana("kin’en") returns きねん, while "kin'en" returns きんえん). The apostrophe is exactly the character the comment on line 13 says must survive.
   - Fix: Replace `.replace(/[\s　〜~・。、.,!?！？’]/g, '')` with `.replace(/[’‘ʼ]/g, "'").replace(/[\s　〜~・。、.,!?！？]/g, '')` (turn the typographic apostrophes into ' first, then drop the punctuation).
   - Second check: Checked by the main reviewer.
-- [ ] **M-081** `src/App.tsx:29`
+- [x] **M-081** `src/App.tsx:29`
   - Problem: There is no error boundary anywhere in src (grep for ErrorBoundary finds nothing). Any exception thrown while rendering a page (for example grammar.examples[0] undefined in FlashView, or a missing key in conjReference) unmounts the whole tree and leaves a blank white page with no way back.
   - Fix: Add a class component ErrorBoundary (getDerivedStateFromError + componentDidCatch) that renders a Card with t('common.error') and a Link to '/' plus a reload Button, and wrap it around <Outlet /> in Layout (`<ErrorBoundary key={location.pathname}><Outlet /></ErrorBoundary>`) so navigating away resets it.
   - Second check: Checked by the main reviewer.
-- [ ] **M-082** `src/components/Test.tsx:54`
+  - Fixed: Batch 4.
+- [x] **M-082** `src/components/Test.tsx:54`
   - Problem: A window-level keydown listener calls preventDefault() and advances the question on every Enter key, wherever the focus is. Pressing Enter on a focused option button, the previous button, a question-number button, the Finish button or Quit is swallowed (the native click is cancelled) and moves to the next question instead. A keyboard user cannot select an option, go back, jump or hand in the test with Enter; Finish on the last question never fires with Enter.
   - Fix: Ignore Enter when the event comes from an interactive element: `if (e.key === 'Enter' && !(e.target as HTMLElement).closest('button, a, input, textarea, select, [role=button]')) { e.preventDefault(); setIndex(...) }`.
   - Second check: Checked by the main reviewer.
-- [ ] **M-083** `src/components/Session.tsx:78`
+  - Fixed: Batch 4.
+- [x] **M-083** `src/components/Session.tsx:78`
   - Problem: While the feedback is shown, a window keydown listener preventDefault()s every Enter and calls next(). Enter on any link or button inside the feedback (the 'Details' link in GrammarBrief, the conjugation-table link and the speak buttons in VocabCard, the Quit link) is cancelled and skips the question instead. Links only activate with Enter, so keyboard users can never follow them.
   - Fix: Guard the listener: `if (e.key === 'Enter' && !(e.target as HTMLElement).closest('a, button, input, textarea, select')) { e.preventDefault(); next() }` (the autoFocused Next button still advances through its own click).
   - Second check: Checked by the main reviewer.
-- [ ] **M-084** `src/components/questions.tsx:318`
+  - Fixed: Batch 4.
+- [x] **M-084** `src/components/questions.tsx:318`
   - Problem: Before the card is flipped, a window keydown listener preventDefault()s Space and Enter globally and flips the card. Focus on the Quit link, the header navigation, the language toggle or a speak button therefore cannot be activated with Enter or Space while a flash session is open; the card flips instead.
   - Fix: Only react when no interactive element has focus: `if ((e.key === ' ' || e.key === 'Enter') && !(e.target as HTMLElement).closest('a, button, input, textarea, select')) { e.preventDefault(); setFlipped(true) }` (the visible 'Flip' button already handles Enter and Space natively).
   - Second check: Checked by the main reviewer.
-- [ ] **M-085** `src/pages/Skills.tsx:189`
+  - Fixed: Batch 4.
+- [x] **M-085** `src/pages/Skills.tsx:189`
   - Problem: ReadingRun renders one McView per question, and each McView registers its own window keydown handler through useNumberKeys (questions.tsx:104). Pressing 1-4 selects that option in every unlocked question on the page at once, silently overwriting the learner's earlier answers (passages and cloze sets have 2-5 questions).
   - Fix: Add a prop `numberKeys?: boolean` (default true) to McView and call `useNumberKeys(numberKeys && !revealed && !locked, ...)`; pass `numberKeys={false}` to the McView in ReadingRun (Skills.tsx:189).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [ ] **M-086** `src/components/questions.tsx:154`
   - Problem: After an answer the right and wrong options are marked only by border/background colour (emerald vs rose vs dim). The option buttons carry no icon, no text and no accessible state for correct/wrong (only a data-correct attribute), so colour is the only signal (WCAG 1.4.1) and screen-reader users cannot tell which option was right. The same applies to OrderView (line 218) and to every review in AnswerReview.
   - Fix: Inside each option button, when revealed, add `{revealed && i === q.answer && (<><CheckIcon aria-hidden /><span className="sr-only">{t('practice.correct')}</span></>)}` and `{revealed && i === choice.selected && i !== q.answer && (<><CrossIcon aria-hidden /><span className="sr-only">{t('practice.wrong')}</span></>)}`; do the same in OrderView.

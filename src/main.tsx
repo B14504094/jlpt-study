@@ -1,7 +1,5 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/noto-sans-jp/wght.css'
-import '@fontsource-variable/noto-sans-tc/wght.css'
 import './index.css'
 import { App } from './App.tsx'
 import { startServiceWorker } from './lib/pwa.ts'

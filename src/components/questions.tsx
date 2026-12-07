@@ -98,10 +98,16 @@ const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill',
 /** Variants whose prompt is one character (kana or kanji), shown very large. */
 const HUGE_PROMPT = new Set(['kanaRead', 'kanaPick', 'kanjiMeaning'])
 
-export function McView({ q, exam = false, ...choice }: { q: McQuestion; exam?: boolean } & ChoiceProps) {
+/** True when a key press landed on something that handles Enter/Space itself (a button, link or field). */
+export function onControl(target: EventTarget | null): boolean {
+  return target instanceof Element && !!target.closest('button, a, input, textarea, select, [role=button], [role=radio]')
+}
+
+/** numberKeys=false when several questions share a page, so 1-4 does not answer all of them. */
+export function McView({ q, exam = false, numberKeys = true, ...choice }: { q: McQuestion; exam?: boolean; numberKeys?: boolean } & ChoiceProps) {
   const t = useT()
   const { revealed, onSelect, locked } = choice
-  useNumberKeys(!revealed && !locked, q.options.length, onSelect)
+  useNumberKeys(numberKeys && !revealed && !locked, q.options.length, onSelect)
   useEffect(() => {
     if (q.audio) speak(q.audio)
   }, [q.qid, q.audio])
@@ -315,7 +321,7 @@ export function FlashView({
   useEffect(() => {
     if (flipped) return
     const listener = (e: KeyboardEvent) => {
-      if (e.key === ' ' || e.key === 'Enter') {
+      if ((e.key === ' ' || e.key === 'Enter') && !onControl(e.target)) {
         e.preventDefault()
         setFlipped(true)
       }

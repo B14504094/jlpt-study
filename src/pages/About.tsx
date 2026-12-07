@@ -53,7 +53,6 @@ export function AboutPage() {
         {manifest.sources.kanjivgRelease && <Para>{t('about.sources.kanjivg', { release: manifest.sources.kanjivgRelease })}</Para>}
         <Para>{t('about.sources.jlpt')}</Para>
         <Para>{t('about.sources.original')}</Para>
-        <Para>{t('about.sources.fonts')}</Para>
         <ul className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
           {LINKS.map(([label, href]) => (
             <li key={href}>

@@ -1,11 +1,14 @@
 import { useEffect, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { useLang, useT, type Key } from '../i18n/index.ts'
+import { downloadExport } from '../lib/backup.ts'
 import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
-import { dayNumber, dueIds } from '../lib/srs.ts'
-import { useProgress } from '../store/progress.ts'
-import { useSettings } from '../store/settings.ts'
+import { dayKey, dayNumber, dueIds } from '../lib/srs.ts'
+import { pickProgress, useProgress } from '../store/progress.ts'
+import { useStorageStatus } from '../store/safeStorage.ts'
+import { pickSettings, useSettings } from '../store/settings.ts'
 import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
+import { ErrorBoundary } from './ErrorBoundary.tsx'
 import { LanguagePicker } from './LanguagePicker.tsx'
 
 function useApplyTheme() {
@@ -41,6 +44,7 @@ export function Layout() {
   const mistakes = useProgress((s) => s.mistakes)
   const location = useLocation()
   const updateAvailable = useUpdateAvailable()
+  const storageFailing = useStorageStatus((s) => s.failing)
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -121,8 +125,29 @@ export function Layout() {
         </div>
       </header>
 
+      {storageFailing && (
+        // In the page flow (not fixed) so it never covers the update banner at the bottom.
+        <div
+          role="alert"
+          data-testid="storage-warning"
+          className="flex flex-wrap items-center gap-3 border-b border-amber-300 bg-amber-100 px-4 py-3 text-sm text-amber-950 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-100"
+        >
+          <p className="min-w-0 flex-1">{t('storage.warning')}</p>
+          <button
+            type="button"
+            data-testid="storage-export"
+            onClick={() => downloadExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()), dayKey())}
+            className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-amber-700 px-4 font-semibold text-white hover:bg-amber-800"
+          >
+            {t('storage.export')}
+          </button>
+        </div>
+      )}
+
       <main className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
-        <Outlet />
+        <ErrorBoundary key={location.pathname}>
+          <Outlet />
+        </ErrorBoundary>
       </main>
 
       {updateAvailable && (

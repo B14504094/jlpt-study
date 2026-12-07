@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import { conjReference as ref } from '../data/conjugation.ts'
-import { levelOfId, useLevelData } from '../data/index.ts'
+import { levelOfId, loadVocabItem, useLoad } from '../data/index.ts'
 import { LEVELS, type VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { isVerbGroup, looksIchidan } from '../lib/conjugate.ts'
@@ -18,12 +18,12 @@ export function WordPage() {
   const t = useT()
   const id = useParams().id ?? ''
   const level = /^n[1-5]-v-\d+$/.test(id) ? levelOfId(id) : undefined
-  const state = useLevelData(level && LEVELS.includes(level) ? level : undefined)
+  // Only the lesson that holds this word is loaded.
+  const state = useLoad(level && LEVELS.includes(level) ? id : undefined, () => loadVocabItem(id))
   if (!level) return <NotFound />
   return (
     <Loaded state={state}>
-      {(data) => {
-        const item = data.vocabById.get(id)
+      {(item) => {
         return item ? (
           <WordBody key={item.id} item={item} />
         ) : (

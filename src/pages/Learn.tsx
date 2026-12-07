@@ -75,7 +75,7 @@ export function LearnPage() {
       <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('learn.intro')}</p>
 
       <SectionTitle>{t('learn.path')}</SectionTitle>
-      <div className="grid gap-2">
+      <div className="grid grid-cols-1 gap-2">
         {availableLevels
           .filter((l) => levelInfo(l).path > 0)
           .map((l) => (
@@ -84,7 +84,7 @@ export function LearnPage() {
       </div>
 
       <SectionTitle>{t('learn.foundations')}</SectionTitle>
-      <div className="grid gap-2">
+      <div className="grid grid-cols-1 gap-2">
         <Row
           to="/kana"
           testid="kana-link"
@@ -113,13 +113,13 @@ export function LearnPage() {
       </Card>
 
       <SectionTitle>{t('learn.core')}</SectionTitle>
-      <div className="grid gap-2">{topicRows('core')}</div>
+      <div className="grid grid-cols-1 gap-2">{topicRows('core')}</div>
 
       <SectionTitle>{t('learn.expressions')}</SectionTitle>
-      <div className="grid gap-2">{topicRows('expressions')}</div>
+      <div className="grid grid-cols-1 gap-2">{topicRows('expressions')}</div>
 
       <SectionTitle>{t('learn.exam')}</SectionTitle>
-      <div className="grid gap-3">
+      <div className="grid grid-cols-1 gap-3">
         {availableLevels.map((l) => (
           <Card key={l}>
             <h3 className="font-semibold">{t('level.title', { level: l })}</h3>

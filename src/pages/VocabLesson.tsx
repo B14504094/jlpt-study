@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router'
-import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelInfo, loadVocabLesson, parseLevelParam, useLoad } from '../data/index.ts'
+import type { Level, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { VocabCard } from '../components/items.tsx'
@@ -10,9 +11,10 @@ export function VocabLessonPage() {
   const params = useParams()
   const level = parseLevelParam(params.level)
   const lesson = Number(params.lesson)
-  const state = useLevelData(level)
+  // Only this lesson's words are loaded, not the whole level.
+  const state = useLoad(level && `${level}/${lesson}`, () => loadVocabLesson(level!, lesson))
   if (!level || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
-  return <Loaded state={state}>{(data) => <VocabLessonBody data={data} lesson={lesson} />}</Loaded>
+  return <Loaded state={state}>{(items) => <VocabLessonBody level={level} items={items} lesson={lesson} />}</Loaded>
 }
 
 /** Previous / next lesson links shared by the vocabulary and grammar lesson pages. */
@@ -36,11 +38,9 @@ export function LessonNav({ base, lesson, count }: { base: string; lesson: numbe
   )
 }
 
-function VocabLessonBody({ data, lesson }: { data: LevelData; lesson: number }) {
+function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabItem[]; lesson: number }) {
   const t = useT()
   const cards = useProgress((s) => s.cards)
-  const level = data.level
-  const items = data.vocab.filter((v) => v.lesson === lesson)
   if (items.length === 0) return <NotFound />
   const done = learnedCount(
     cards,
