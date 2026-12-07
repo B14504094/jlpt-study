@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { useT, type Key } from '../i18n/index.ts'
+import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { McView, OrderView } from './questions.tsx'
 import { Button, ProgressBar } from './ui.tsx'
@@ -15,6 +16,13 @@ interface TestProps {
   quitTo: string
 }
 
+interface SavedTest {
+  qids: string
+  index: number
+  answers: Answers
+  left: number
+}
+
 function clock(seconds: number): string {
   const m = Math.floor(seconds / 60)
   const s = seconds % 60
@@ -25,18 +33,32 @@ function clock(seconds: number): string {
 export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
   const t = useT()
   const navigate = useNavigate()
-  const [index, setIndex] = useState(0)
-  const [answers, setAnswers] = useState<Answers>(() => questions.map(() => null))
-  const [left, setLeft] = useState(minutes ? minutes * 60 : 0)
+  // A reload (for example to apply an update) resumes the test where it was, timer included.
+  const resumeKey = useRouteKey('test')
+  const forgetRoute = useForgetRoute()
+  useForgetOnUnmount(resumeKey)
+  const qids = questions.map((q) => q.qid).join(',')
+  const [saved] = useState(() => {
+    const s = readResume<SavedTest>(resumeKey)
+    return s && s.qids === qids && s.answers.length === questions.length ? s : undefined
+  })
+  const [index, setIndex] = useState(saved?.index ?? 0)
+  const [answers, setAnswers] = useState<Answers>(() => saved?.answers ?? questions.map(() => null))
+  const [left, setLeft] = useState(saved?.left ?? (minutes ? minutes * 60 : 0))
   const latest = useRef(answers)
   latest.current = answers
   const finished = useRef(false)
+
+  useEffect(() => {
+    if (!finished.current) writeResume(resumeKey, { qids, index, answers, left } satisfies SavedTest)
+  }, [resumeKey, qids, index, answers, left])
 
   const finish = (force = false) => {
     if (finished.current) return
     const blank = latest.current.filter((a) => a === null).length
     if (!force && blank > 0 && !window.confirm(t('checkpoint.unanswered', { n: blank }))) return
     finished.current = true
+    writeResume(resumeKey, null)
     onFinish(latest.current)
   }
 
@@ -85,7 +107,11 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
           type="button"
           className="font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
           onClick={() => {
-            if (window.confirm(t('checkpoint.quitConfirm'))) navigate(quitTo)
+            if (window.confirm(t('checkpoint.quitConfirm'))) {
+              finished.current = true
+              forgetRoute()
+              navigate(quitTo)
+            }
           }}
         >
           {t('practice.quit')}

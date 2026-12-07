@@ -8,6 +8,7 @@ import { conjKeyOf } from '../lib/conjDrill.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { useResumable } from '../lib/resume.ts'
 import { SECTIONS, type ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
@@ -63,8 +64,8 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const recordConj = useProgress((s) => s.recordConj)
   const timer = useSettings((s) => s.timer)
   const setSettings = useSettings((s) => s.set)
-  const [run, setRun] = useState<{ seed: number; questions: ChoiceQuestion[] } | null>(null)
-  const [done, setDone] = useState<{ answers: Answers; result: CheckpointResult } | null>(null)
+  const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('run', null)
+  const [done, setDone] = useResumable<{ answers: Answers; result: CheckpointResult } | null>('done', null)
 
   const title = level === 'N1' ? t('checkpoint.titleFinal') : t('checkpoint.title', { level })
   const available = levelInfo(level).checkpoint && data.checkpoint !== null && data.vocab.length > 0 && data.grammar.length > 0

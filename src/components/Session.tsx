@@ -4,6 +4,7 @@ import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { checkReading } from '../lib/kana.ts'
+import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
@@ -36,21 +37,49 @@ interface Result {
   missedIds: string[]
 }
 
+/** What a reload (for example to apply an update) needs to resume the session in the same tab. */
+interface SavedSession {
+  questions: Question[]
+  index: number
+  selected: number | null
+  typed: string
+  feedback: boolean | null
+  results: Result[]
+}
+
 /** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions, vocab, grammar, mode, exitTo, onRestart, track = true, onComplete, renderMissed }: SessionProps) {
+export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed }: SessionProps) {
   const t = useT()
   const answer = useProgress((s) => s.answer)
   const recordConj = useProgress((s) => s.recordConj)
-  const [index, setIndex] = useState(0)
-  const [selected, setSelected] = useState<number | null>(null)
-  const [typed, setTyped] = useState('')
-  const [feedback, setFeedback] = useState<boolean | null>(null)
-  const [results, setResults] = useState<Result[]>([])
+  const resumeKey = useRouteKey('session')
+  const forgetRoute = useForgetRoute()
+  useForgetOnUnmount(resumeKey)
+  const [saved] = useState(() => {
+    const s = readResume<SavedSession>(resumeKey)
+    return s && Array.isArray(s.questions) && s.index < s.questions.length ? s : undefined
+  })
+  // The question list is fixed for the life of the session (the saved one after a reload).
+  const [questions] = useState(() => saved?.questions ?? given)
+  const [index, setIndex] = useState(saved?.index ?? 0)
+  const [selected, setSelected] = useState<number | null>(saved?.selected ?? null)
+  const [typed, setTyped] = useState(saved?.typed ?? '')
+  const [feedback, setFeedback] = useState<boolean | null>(saved?.feedback ?? null)
+  const [results, setResults] = useState<Result[]>(saved?.results ?? [])
   const feedbackRef = useRef<HTMLDivElement>(null)
   const clearMistake = mode === 'mistakes'
 
   const q = questions[index]
   const done = index >= questions.length
+
+  useEffect(() => {
+    writeResume(resumeKey, done || questions.length === 0 ? null : ({ questions, index, selected, typed, feedback, results } satisfies SavedSession))
+  }, [resumeKey, done, questions, index, selected, typed, feedback, results])
+
+  const onRestart = () => {
+    forgetRoute()
+    restart()
+  }
 
   const next = useCallback(() => {
     setSelected(null)
@@ -144,9 +173,10 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart, tr
     )
   }
 
-  const firstId = q.itemIds[0]
-  const v = vocab.get(baseItemId(firstId))
-  const g = grammar.get(firstId)
+  // Kana questions carry no item ids.
+  const firstId: string | undefined = q.itemIds[0]
+  const v = firstId ? vocab.get(baseItemId(firstId)) : undefined
+  const g = firstId ? grammar.get(firstId) : undefined
   const sentence = q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : undefined
 
   return (
@@ -156,7 +186,7 @@ export function Session({ questions, vocab, grammar, mode, exitTo, onRestart, tr
         <span className="shrink-0 text-sm tabular-nums text-slate-500 dark:text-slate-400">
           {t('practice.progress', { a: index + 1, b: questions.length })}
         </span>
-        <Link to={exitTo} className="shrink-0 text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+        <Link to={exitTo} onClick={forgetRoute} className="shrink-0 text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
           {t('practice.quit')}
         </Link>
       </div>

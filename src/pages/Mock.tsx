@@ -7,6 +7,7 @@ import { buildMock, scoreMock, testSectionOf, type GuideLevel, type MockScore, t
 import { doneKey } from '../lib/path.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { useResumable } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
@@ -32,6 +33,15 @@ interface Run {
   pause: boolean
 }
 
+// The answers map is stored as entries so the run can be resumed after a reload.
+const RUN_CODEC = {
+  save: (r: Run | null) => r && { ...r, answers: [...r.answers] },
+  load: (raw: unknown) => {
+    const r = raw as Omit<Run, 'answers'> & { answers: [string, number | null][] }
+    return { ...r, answers: new Map(r.answers) }
+  },
+}
+
 const questionsOf = (s: MockSection): ChoiceQuestion[] => s.parts.flatMap((p) => p.questions)
 
 function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
@@ -40,7 +50,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   const info = guide.levels.find((l) => l.level === level)!
   const markDone = useProgress((s) => s.markDone)
   const best = useProgress((s) => s.done[doneKey.mock(level)])
-  const [run, setRun] = useState<Run | null>(null)
+  const [run, setRun] = useResumable<Run | null>('run', null, RUN_CODEC)
   const title = t('mock.title', { level })
   const back = `/level/${level}`
 

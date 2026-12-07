@@ -567,6 +567,20 @@ async function update(browser: Browser): Promise<void> {
       result.after = await snapshot().catch((e) => ({ error: String(e).slice(0, 200) }))
       result.promptShown = await page.locator('[role="alert"], [role="status"], [data-testid*="update"]').count()
       await page.screenshot({ path: join(PERF, `update-${n}-after.png`) })
+      // Pressing Update applies the new version (one reload) and the test resumes.
+      const apply = page.locator('[data-testid="update-apply"]')
+      if (await apply.count()) {
+        const before = navigations
+        await apply.click()
+        for (let k = 0; k < 40 && navigations === before; k++) await page.waitForTimeout(250)
+        await page.waitForTimeout(1500)
+        result.appliedReload = navigations > before
+        result.afterApply = await snapshot().catch((e) => ({ error: String(e).slice(0, 200) }))
+        result.newVersionActive = await page.evaluate(async () => {
+          const r = await navigator.serviceWorker.getRegistration()
+          return !r?.waiting && !!r?.active
+        })
+      }
     } finally {
       writeFileSync(swFile, original)
       await context.close()

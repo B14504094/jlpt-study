@@ -7,6 +7,7 @@ import { KANA_TABLES, inScript, type KanaCell, type KanaTable, type Script } fro
 import { KANA_MODES, SKIP_PASS, SKIP_TEST_SIZE, buildKanaSession, buildKanaSkipTest, type KanaMode } from '../lib/kanaDrill.ts'
 import { doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { useResumable } from '../lib/resume.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion, Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
@@ -240,7 +241,7 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
   const [groups, setGroups] = useState<KanaGroup[]>(['seion'])
   const [mode, setMode] = useState<KanaMode>('read')
   const [size, setSize] = useState<(typeof SIZES)[number]>('20')
-  const [run, setRun] = useState<{ seed: number; questions: Question[] } | null>(null)
+  const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('drill', null)
   const choosable = KANA_GROUPS.filter((g) => g !== 'sokuon' && g !== 'choon')
 
   const build = () => {
@@ -326,8 +327,8 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
 export function KanaTestPage() {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
-  const [run, setRun] = useState<{ seed: number; questions: ChoiceQuestion[] } | null>(null)
-  const [answers, setAnswers] = useState<Answers | null>(null)
+  const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('skip', null)
+  const [answers, setAnswers] = useResumable<Answers | null>('skip-answers', null)
   const start = () => {
     const seed = randomSeed()
     setAnswers(null)

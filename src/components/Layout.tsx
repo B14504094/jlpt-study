@@ -1,6 +1,7 @@
 import { useEffect, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { useLang, useT, type Key } from '../i18n/index.ts'
+import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
@@ -39,6 +40,7 @@ export function Layout() {
   const cards = useProgress((s) => s.cards)
   const mistakes = useProgress((s) => s.mistakes)
   const location = useLocation()
+  const updateAvailable = useUpdateAvailable()
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -122,6 +124,24 @@ export function Layout() {
       <main className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
         <Outlet />
       </main>
+
+      {updateAvailable && (
+        <div
+          role="status"
+          data-testid="update-available"
+          className="fixed inset-x-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl bg-slate-900 px-4 py-3 text-sm text-white shadow-lg sm:bottom-4 dark:bg-slate-100 dark:text-slate-900"
+        >
+          <p className="flex-1">{t('update.available')}</p>
+          <button
+            type="button"
+            onClick={applyUpdate}
+            data-testid="update-apply"
+            className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-indigo-500 px-4 font-semibold text-white hover:bg-indigo-400 dark:bg-indigo-700 dark:hover:bg-indigo-600"
+          >
+            {t('update.apply')}
+          </button>
+        </div>
+      )}
 
       <nav
         aria-label={t('nav.main')}

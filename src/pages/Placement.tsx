@@ -1,10 +1,10 @@
-import { useState } from 'react'
 import { useNavigate } from 'react-router'
 import { availableLevels, useAllData, type AllData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { PLACEMENT_PER_LEVEL, buildPlacement, scorePlacement, type PlacementResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { useResumable } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Test, type Answers } from '../components/Test.tsx'
@@ -27,8 +27,8 @@ function PlacementBody({ all }: { all: AllData }) {
   const t = useT()
   const navigate = useNavigate()
   const unlock = useProgress((s) => s.unlock)
-  const [run, setRun] = useState<{ seed: number; questions: ChoiceQuestion[] } | null>(null)
-  const [done, setDone] = useState<{ answers: Answers; result: PlacementResult } | null>(null)
+  const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('run', null)
+  const [done, setDone] = useResumable<{ answers: Answers; result: PlacementResult } | null>('done', null)
 
   const start = () => {
     const seed = randomSeed()

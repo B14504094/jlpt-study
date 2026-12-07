@@ -12,7 +12,9 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
+      // never by itself in the middle of a test.
+      registerType: 'prompt',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'JLPT Study · 日本語 N5–N1',
