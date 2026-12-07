@@ -12,7 +12,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 ## Summary
 
-**26 critical, 92 major, 464 minor findings.**
+**27 critical, 108 major, 499 minor findings.**
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -73,6 +73,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 | Code | all | 69 files | 0 critical · 16 major · 41 minor | – | Fix before launch (major only) |
 | Credits and licences | all | 24 sources | 0 critical · 0 major · 5 minor | 0.0 % | Pass |
 | Originality spot check | all | 12 searches | 0 critical · 0 major · 0 minor | 0.0 % | Pass |
+| Second review (REVIEW-antigravity.md), merged | all | 60 findings | 1 critical · 16 major · 35 minor | – | Fix before launch |
 
 Error rate = items with at least one confirmed critical or major finding ÷ items checked. Verdict: *Pass* = nothing critical or major; *Fix before launch* = critical or major findings, at most 3 % of items; *Fail* = more than 3 % of items have a critical or major finding. Severity: **critical** = wrong Japanese, a wrong answer key (or two correct options), or a broken feature; **major** = something a teacher, editor or engineer would insist on fixing; **minor** = polish.
 
@@ -95,7 +96,7 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
 | Kanji data | All 2,211 stroke counts match KANJIDIC2 and the KanjiVG path count. |
 | Links | No broken `similar`, `refs`, usage-word, stem or compound id. |
 
-## Critical findings (26)
+## Critical findings (27)
 
 ### Grammar points · N4
 
@@ -223,8 +224,14 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Problem: When a new version is deployed, the open page reloads by itself about 1.3 s after the update is found, with no prompt. A checkpoint test with 4 answers and a mock exam with 4 answers both restarted from the start page (answered 4 → 0); a practice session restarted at question 1 (scripts/review/out/perf/update.json).
   - Fix: Register the service worker with registerType 'prompt' (vite.config.ts VitePWA) and show an 'Update available, reload' banner via useRegisterSW's needRefresh; never reload automatically while a test or session route is open (or save the in-progress test to sessionStorage and restore it after reload).
   - Second check: Checked by the main reviewer.
+### Second review (REVIEW-antigravity.md), merged
 
-## Major findings (92)
+- [ ] **C-027** `content/listening/n2/task-01.json › n2-ls-001 › script[4]`
+  - Problem: 遅らせる is given the furigana おそらせる; the word is read おくらせる (the TTS reads it correctly, so the text and the audio disagree).
+  - Fix: Change {遅|おそ}らせる to {遅|おく}らせる.
+  - Second check: Checked by the main reviewer against the source.
+
+## Major findings (108)
 
 ### Grammar points · N3
 
@@ -638,8 +645,74 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Problem: The page heading is built as t('kanji.title', { char: k.char }) ("Kanji 直" / "漢字 直") and rendered as plain text in the UI-language context, so the kanji has no lang="ja". In the zh-Hant UI the Chinese glyph forms are used for the very characters whose Japanese form differs (直, 骨, 海, 今, 令 and others), which defeats the purpose of the page.
   - Fix: Split the string: render `<PageHeader title={<>{t('kanji.title.prefix')} <span lang="ja">{k.char}</span></>} .../>`, or post-process the title with LangText, whose withJapanese wraps the kanji only inside 「」; simplest: change the i18n values to "Kanji 「{char}」" / "漢字「{char}」" and render the heading with <LangText lang={lang}>.
   - Second check: Checked by the main reviewer.
+### Second review (REVIEW-antigravity.md), merged
 
-## Minor findings (464)
+- [ ] **M-093** `content/listening/n1/point-01.json › n1-ls-014 › script[12]`
+  - Problem: 先生の顔色が変わってね is used for a professor who becomes excited about unused records; 顔色が変わる means turning pale or angry, not eager interest.
+  - Fix: Use 先生の目の色が変わってね and update zhHant to 老師的眼神馬上就變了 (en likewise).
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-094** `content/reading/n4/passages-01.json › n4-rd-009`
+  - Problem: A club poster says 毎週木曜日の午後4時半から6時まで会います; 会う is for meeting people, a club session is 集まります or 活動します.
+  - Fix: Change {会|あ}います to {集|あつ}まります (or 活動します) and keep the translations.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-095** `src/data/conjugation.json (content/conjugation) › honorific.intro`
+  - Problem: The intro says いらっしゃる, くださる, なさる, おっしゃる are regular in every form except before ます, but their imperative is irregular too (いらっしゃい, ください, なさい, おっしゃい), as the table below it shows.
+  - Fix: Rewrite en and zhHant: they take い instead of り before ます and in the imperative (いらっしゃい, ください); every other form is regular.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-096** `content/reading/n2/cloze-01.json (all 10 blanks answer 0) › src/pages/Skills.tsx ReadingRun (shuffle off)`
+  - Problem: Every blank of both N2 cloze texts has the right answer first, and the reading page shows options unshuffled, so option 1 is always right (n4-cz-002: 4 of 5).
+  - Fix: Shuffle options in ReadingRun with a per-run seed (passageQuestions/clozeQuestions with shuffle on) and rebalance the stored answer positions.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-097** `src/lib/srs.ts review() › src/components/Session.tsx record()`
+  - Problem: Every answer advances the card, even several times on the same day: a new word answered in 3 questions and a matching game in one session jumps to reps 3–4 and a 15–38 day interval.
+  - Fix: Advance reps and interval at most once per card per day (later answers that day only count lapses); add a test.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-098** `src/pages/Mistakes.tsx (list and MistakesRun) › src/pages/Review.tsx`
+  - Problem: Kanji (n*-k-*) and topic-quiz ids are kept in Mistakes and Review, but the list renders nothing for them (an empty row under 錯 1 次) and the session summary shows empty missed cards.
+  - Fix: Render a kanji row and a topic-question row for those ids in the Mistakes list, and pass renderMissed to Session in MistakesRun and ReviewBody.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-099** `src/components/questions.tsx (hideOptions) › src/pages/Mock.tsx listening section`
+  - Problem: Without a Japanese voice the mock exam listening items whose choices are only spoken show numbers with no text, play is disabled and the transcript is hidden: those questions cannot be answered (upgrades the ui-auto minor tts-mock-warning).
+  - Fix: When no voice is available, show the options and the transcript in the mock exam (and warn on the start page).
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-100** `scripts/merge.ts:182 (compounds from the same level only) › src/pages/Kanji.tsx, src/lib/kanjiDrill.ts`
+  - Problem: Kanji compounds are taken only from the same level vocabulary: 994 kanji have none (N4 60, N3 49, N2 154, N1 731), so their pages show no example words and the kanji drill asks only the meaning.
+  - Fix: Take compounds from the vocabulary of that level and the levels below (merge.ts), and resolve them across loaded levels on the kanji page and in the drill.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-101** `src/data/vocab/n3.json, n2.json (17 greetings: おはよう n2-v-0284, こんにちは n3-v-0947, ありがとう n3-v-0346, すみません n3-v-0246 …)`
+  - Problem: The everyday greetings and set phrases (おはよう, こんにちは, こんばんは, さようなら, ありがとう, すみません, ごめんなさい, はじめまして, よろしく, いただきます, ごちそうさま, いってきます, いってらっしゃい, ただいま, おかえり, どういたしまして) are N3/N2 vocabulary, so an N5 learner never drills them.
+  - Fix: Add them to N5 vocabulary (a greetings lesson early in the N5 path) and drop them from N3/N2, keeping progress by mapping the old ids.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-102** `src/data/path/n4.json … n1.json (content/path)`
+  - Problem: In the N4–N1 study paths, reading starts only around lesson 8–9 and listening only at lesson 14+, and listening runs from long items (task, point, summary) to the short ones (quick, utterance) at the end.
+  - Fix: Spread reading and listening from early stages and order listening from short to long.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-103** `content/vocab/n4 › n4-v-0111 親 › meanings.en`
+  - Problem: The English meanings end with "key" (a card-game sense from JMdict) beside parent.
+  - Fix: Remove "key".
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-104** `content/vocab/n2 › n2-v-0471 区切る, n2-v-0933 せりふ › meanings.en`
+  - Problem: 区切る lists only "to punctuate; to mark off (with a comma)" while the Chinese and the example use "divide"; せりふ lists "comment; remark; phrase" while the Chinese and the example use "lines (in a play)".
+  - Fix: 区切る: ["to divide", "to partition", "to punctuate"]; せりふ: ["lines (in a play or film)", "remark", "phrase"].
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-105** `content/vocab/n5 › n5-v-0599 外(ほか) and n5-v-0361 外(そと)`
+  - Problem: Two N5 words are both written 外; the ほか entry is written with kanji while its example uses kana (ほかに質問は…), so kanji-only questions show 外 and accept only one of two right readings.
+  - Fix: Write n5-v-0599 as ほか (alt 他, 外) and drop it from the 外 kanji compounds; see also the second-reading fix for typed answers.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-106** `content/checkpoint/n5.json › explain (25 of 26 items) › scripts/lib/checks.ts checkpointProblems()`
+  - Problem: N5 checkpoint explanations quote Japanese words with kanji but no furigana (面白くない, 両親, 冷蔵庫, 誕生日 …), unlike every other explanation on the site; the validator does not check checkpoint explanations.
+  - Fix: Add {base|rt} furigana to the Japanese in those explanations and run the prose check on checkpoint explain fields.
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-107** `src/data and content: 網絡 (4), 信號 (16), 工資 (14), 複印 (6)`
+  - Problem: Mainland terms in Chinese meanings and translations: 網絡, 信號, 工資, 複印 (Taiwan: 網路, 訊號, 薪水／薪資, 影印).
+  - Fix: Replace with 網路, 訊號, 薪水／薪資, 影印 (check each context).
+  - Second check: Checked by the main reviewer against the source.
+- [ ] **M-108** `src/components/Loc.tsx withJapanese() › about 420 zhHant strings (N5 grammar 121, N3 grammar 55, N1 grammar 36, N1 kanji 34 …)`
+  - Problem: In Chinese text every 「…」 is tagged lang="ja", but about 420 quoted segments are Chinese (「是」, 「明天會去」, 「無法回答」), so screen readers read them as Japanese and the Japanese glyph forms are used. The site convention is 『』 for Chinese.
+  - Fix: Change the Chinese 「…」 to 『…』 in content (scripted, list reviewed by hand) and add a validator check: a 「」 segment in zhHant with no kana and Chinese-only function characters fails.
+  - Second check: Checked by the main reviewer against the source.
+
+## Minor findings (499)
 
 To-do list: these stay open after the critical and major fixes.
 
@@ -2119,6 +2192,113 @@ To-do list: these stay open after the critical and major fixes.
 - [ ] **m-464** `src/i18n/en.json › about.sources.jlpt; src/i18n/zh-Hant.json › about.sources.jlpt`
   - Problem: 'JLPT' is used descriptively, but no sentence says the site is unofficial or not affiliated with the JLPT organisers (Japan Foundation / JEES).
   - Fix: Append to about.sources.jlpt (en): ' This site is independent and is not affiliated with or endorsed by the organisers of the JLPT.' and (zh-Hant): '本站為獨立網站，與 JLPT 主辦單位無關，亦未獲其認可。'
+### Second review (REVIEW-antigravity.md), merged
+
+- [ ] **m-465** `src/pages/Settings.tsx exportFile()`
+  - Problem: The object URL is revoked right after a.click(). Claimed to break export; in Chromium the download completes (checked with Playwright: no failure, file saved), but some browsers need the URL a moment longer.
+  - Fix: Revoke the URL in a setTimeout of a few seconds.
+- [ ] **m-466** `content/word-formation/n2.json › n2-wf-016 真正面`
+  - Problem: Read ましょうめん; まっしょうめん is the more common reading (both are in dictionaries).
+  - Fix: Use {真正面|まっしょうめん}.
+- [ ] **m-467** `n3-v-1461 ちゃんと (vs, adv; verbGroup 3) › src/lib/conjDrill.ts drillable()`
+  - Problem: Adverbs that also take する (ちゃんと, あちこち, だぶだぶ) are drilled as する verbs (ちゃんとしろ).
+  - Fix: Exclude adv-first entries from the conjugation drill unless する is shown.
+- [ ] **m-468** `src/data/path/n4.json … n1.json › lesson-N about`
+  - Problem: Every N4–N1 stage says "Grammar lesson N with the words and kanji that go with it", though the vocabulary and kanji are not chosen to match, and the reading, listening and topic steps are not mentioned.
+  - Fix: Write a short stage-specific description.
+- [ ] **m-469** `src/i18n guide.length, guide.sectionsNote › src/data/guide.json paraphrase`
+  - Problem: Text length shows a bare number (80, 1,000) without a unit; the sections note simplifies how N4/N5 combine language knowledge and reading; the paraphrase description does not mention the underlined word in N4–N1.
+  - Fix: Add the unit (字 / characters), refine the note per level and mention the underlined expression.
+- [ ] **m-470** `src/i18n/zh-Hant.json and content prose (many items)`
+  - Problem: Terms and phrasing such as 點擊顯示, 跟隨系統, 錯題本 vs 錯題清單, 文字稿 vs 逐字稿, 做飯, 部下, 橋樑, 櫃台, plus mixed labels (羅馬字 / 羅馬拼音, 受身形 / 被動形).
+  - Fix: Settle one glossary and replace per the list in REVIEW-antigravity.md.
+- [ ] **m-471** `src/lib/kanjiDrill.ts kanjiFillQuestion (return instead of continue), src/lib/questions.ts pickDistractors (homophones)`
+  - Problem: The kanji fill question gives up on the first compound without 3 distractors; vocabulary distractors can share the right answer's reading (載せる/乗せる).
+  - Fix: Continue to the next compound; exclude distractors with the same reading.
+- [ ] **m-472** `src/lib/checkpoint.ts buildPlacement, src/pages/Placement.tsx`
+  - Problem: The placement test always asks all 50 questions (10 per level) with no early stop.
+  - Fix: Stop or step down when a level falls below the threshold.
+- [ ] **m-473** `content/kanji/n4, n3, n2 notes.json (弟 テイ, 氷 ヒョウ, 薄 ハク, 隅 グウ, 役 エキ …)`
+  - Problem: Some kanji list no on reading, or omit a Jōyō reading.
+  - Fix: Add a reading only where the entry's own words use it.
+- [ ] **m-474** `REVIEW-antigravity.md › LIVE-003`
+  - Problem: Guide archive links keep English titles in zh-Hant; kanji page shows KANJIDIC notation (ひと.つ) and romaji, and compound cards repeat the reading.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-475** `REVIEW-antigravity.md › LIVE-007`
+  - Problem: Fill prompts say 括號 while a blank line is shown; the kanji practice feedback has no kanji card; reading/listening misses are not added to Mistakes; last drill button says 繼續.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-476** `REVIEW-antigravity.md › CONTENT-005`
+  - Problem: 得る(うる) has no verb group, so it has no conjugation table.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-477** `REVIEW-antigravity.md › CONTENT-006`
+  - Problem: 背 is listed as せい and 悪口 as わるくち without the more common せ / わるぐち.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-478** `REVIEW-antigravity.md › CONTENT-007`
+  - Problem: Above-level kanji are common in N5/N4 examples; with furigana hidden they are unreadable.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-479** `REVIEW-antigravity.md › CONTENT-012`
+  - Problem: Several N5/N4 glosses carry JMdict noise or Chinese slips (野 lists 野生 against its own note; 落とす 掉落; 気分 氣氛).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-480** `REVIEW-antigravity.md › CONTENT-017`
+  - Problem: Assorted N3–N1 gloss and transitivity slips (代える, 破れる 撕破, 増やす 增多, 哉 "exclamation mark", 遅刻 10分 read ぷん).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-481** `REVIEW-antigravity.md › CONTENT-020`
+  - Problem: Some topics sit in a stage before the grammar they need; N5 vocabulary lessons bunch up at the end.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-482** `REVIEW-antigravity.md › CONTENT-023`
+  - Problem: N4 reading/listening translation slips (講義 for a handout, bare surnames, 櫃台/櫃檯).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-483** `REVIEW-antigravity.md › CONTENT-024`
+  - Problem: N3 listening slips (スマホを…割れて, 研究室 at a language school, 不嫌棄的話, 來著).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-484** `REVIEW-antigravity.md › CONTENT-026`
+  - Problem: n3-rd-004 repeats the story of n3-rd-011; n3-rd-013 header 時給 with a 日給 row.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-485** `REVIEW-antigravity.md › CONTENT-027`
+  - Problem: N2 reading discourse/translation slips (n2-rd-010, n2-rd-014 loses 普通).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-486** `REVIEW-antigravity.md › CONTENT-028`
+  - Problem: N1 checkpoint slips (n1-r-001 omits 駅で; n1-u-008 headword まかなう vs options 賄う).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-487** `REVIEW-antigravity.md › CONTENT-031`
+  - Problem: Conjugation/kana/guide note slips (fromMasu omits します, ヴ row missing, conj.form.ba and tara share one label).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-488** `REVIEW-antigravity.md › CONTENT-034`
+  - Problem: N2/N1 listening register and translation slips (かしこまりました to a manager, parable for たとえ話).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-489** `REVIEW-antigravity.md › CONTENT-035`
+  - Problem: N5 grammar formation and translation slips (n5-g-008 どこ without か, n5-g-032 走到).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-490** `REVIEW-antigravity.md › CONTENT-037`
+  - Problem: N1 reading segmentation and US/UK spelling drift.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-491** `REVIEW-antigravity.md › ZH-001`
+  - Problem: こんばんは glossed 晚上好 (less natural in Taiwan).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-492** `REVIEW-antigravity.md › ZH-006`
+  - Problem: Mixed Taiwan/mainland everyday terms (空調, 代碼, 智能, 地鐵 vs 捷運, 聯繫).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-493** `REVIEW-antigravity.md › ZH-008`
+  - Problem: Study paths say 檢定測驗 / 模擬試題 instead of 關卡測驗 / 模擬考; 住房, 培訓.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-494** `REVIEW-antigravity.md › ZH-009`
+  - Problem: n2-wf-009 says 失重.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-495** `REVIEW-antigravity.md › ZH-010`
+  - Problem: 來著, 不嫌棄的話, 講義, 櫃台 in N4/N3 listening and reading.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-496** `REVIEW-antigravity.md › ZH-014`
+  - Problem: N1 reading MOE variants (櫃台, 收銀台, 份量) and 市政府/市公所.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-497** `REVIEW-antigravity.md › CODE-010 (timer)`
+  - Problem: The test countdown counts interval ticks, so it runs slow in a background tab.
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-498** `REVIEW-antigravity.md › LIVE-006 (navigation)`
+  - Problem: Leaving a test by a header link discards it without a warning (Quit asks).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+- [ ] **m-499** `REVIEW-antigravity.md › CODE-014`
+  - Problem: Engine and UI edge cases (kana ゆく → ゆいて, 関する passive, hiragana+extended kana drill with 0 questions, mock pause without Quit).
+  - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
 
 ## Limits
 
