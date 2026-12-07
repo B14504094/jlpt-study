@@ -768,6 +768,8 @@
    "id": "C-001",
    "unit": "grammar-N4-5",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N4"
   },
@@ -783,6 +785,8 @@
    "id": "C-002",
    "unit": "grammar-N3-3",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N3"
   },
@@ -798,6 +802,8 @@
    "id": "C-003",
    "unit": "grammar-N2-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N2"
   },
@@ -813,6 +819,8 @@
    "id": "C-004",
    "unit": "grammar-N2-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N2"
   },
@@ -828,6 +836,8 @@
    "id": "C-005",
    "unit": "grammar-N2-3",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N2"
   },
@@ -843,6 +853,8 @@
    "id": "C-006",
    "unit": "grammar-N2-9",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "grammar",
    "level": "N2"
   },
@@ -858,6 +870,8 @@
    "id": "C-007",
    "unit": "topics-N5-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "topics",
    "level": "N5"
   },
@@ -873,6 +887,8 @@
    "id": "C-008",
    "unit": "topics-N4-4",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "topics",
    "level": "N4"
   },
@@ -888,6 +904,8 @@
    "id": "C-009",
    "unit": "topics-N1-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "topics",
    "level": "N1"
   },
@@ -903,6 +921,8 @@
    "id": "C-010",
    "unit": "auto-content",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "automated",
    "level": "all"
   },
@@ -918,6 +938,8 @@
    "id": "C-011",
    "unit": "auto-content",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "automated",
    "level": "all"
   },
@@ -1175,6 +1197,8 @@
    "id": "C-027",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 3",
    "module": "second-review",
    "level": "all"
   },

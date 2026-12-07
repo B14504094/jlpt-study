@@ -262,11 +262,11 @@
         {
           "id": "n4-q-numbers-06",
           "ask": { "en": "How do you say 1.5?", "zhHant": "1.5 怎麼說？" },
-          "options": ["いってんご", "いちてんご", "いってんいつ", "いちぶんのご"],
+          "options": ["いってんご", "ごてんいち", "いってんいつ", "いちぶんのご"],
           "answer": 0,
           "explain": {
-            "en": "Before {点|てん}, 1 becomes いっ, as with 〜{点|てん} for points: いってん. After the point each digit is read with the ordinary numbers, so 5 is ご, not いつ. いちぶんのご would be a fraction, and an impossible one.",
-            "zhHant": "在「{点|てん}」前面，1 變成「いっ」，和量詞「〜{点|てん}」一樣：「いってん」。小數點後面的數字用一般的數字讀法，所以 5 是「ご」，不是「いつ」。「いちぶんのご」是分數的說法，而且不成立。"
+            "en": "Before {点|てん}, 1 usually becomes いっ, as with 〜{点|てん} for points: いってん (いちてんご is also heard). ごてんいち reads the digits the wrong way round. After the point each digit is read with the ordinary numbers, so 5 is ご, not いつ. いちぶんのご would be a fraction, and an impossible one.",
+            "zhHant": "在「{点|てん}」前面，1 通常變成「いっ」，和量詞「〜{点|てん}」一樣：「いってん」（也有人說「いちてんご」）。「ごてんいち」把數字的順序弄反了。小數點後面的數字用一般的數字讀法，所以 5 是「ご」，不是「いつ」。「いちぶんのご」是分數的說法，而且不成立。"
           }
         },
         {

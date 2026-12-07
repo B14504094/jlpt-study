@@ -14,7 +14,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 **27 critical, 108 major, 499 minor findings.**
 
-Fixed so far (ticked below): 15 critical, 3 major, 0 minor.
+Fixed so far (ticked below): 27 critical, 3 major, 0 minor.
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -102,62 +102,73 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
 
 ### Grammar points · N4
 
-- [ ] **C-001** `content/grammar/n4/lesson-13.json › n4-g-087 › order[0]`
+- [x] **C-001** `content/grammar/n4/lesson-13.json › n4-g-087 › order[0]`
   - Problem: The order exercise (prefix 兄は休みの日、/ suffix います。) has a second correct order: 音楽 / ばかり / を / 聞いて gives 兄は休みの日、音楽ばかりを聞いています。, which is grammatical and natural (ばかり + を is fine; only をばかり is wrong). Because を is a separate piece, the learner can place ばかり before it.
   - Fix: Replace pieces ["{音楽|おんがく}", "を", "{聞|き}いて", "ばかり"] with ["{音楽|おんがく}を", "{聞|き}いて", "ばかり", "い"] and set suffix to "ます。" (the sentence stays 兄は休みの日、音楽を聞いてばかりいます。 and only this order works).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Grammar points · N3
 
-- [ ] **C-002** `content/grammar/n3/lesson-07.json › n3-g-046 › order[0]`
+- [x] **C-002** `content/grammar/n3/lesson-07.json › n3-g-046 › order[0]`
   - Problem: The order exercise (prefix この古い建物は、 / suffix 使われています。) has a second correct order: 町の → 図書館 → として → 今は gives この古い建物は、町の図書館として今は使われています。, which is fully natural Japanese. 今は is a freely movable time word, so the exercise does not have a single answer.
   - Fix: Fix 今は into the prefix and make the four pieces non-movable, e.g. prefix "この{古|ふる}い{建物|たてもの}は、{今|いま}は", pieces ["{町|まち}の", "{図書館|としょかん}", "として", "{使|つか}われて"], suffix "います。" (en and zhHant unchanged).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Grammar points · N2
 
-- [ ] **C-003** `content/grammar/n2/lesson-02.json › n2-g-015 › order[0]`
+- [x] **C-003** `content/grammar/n2/lesson-02.json › n2-g-015 › order[0]`
   - Problem: The order exercise has two correct orders. Besides the stored 「五十年｜に｜わたって｜小説を」 (この作家は、五十年にわたって小説を書き続けてきました。), the order 「小説を｜五十年｜に｜わたって」 (この作家は、小説を五十年にわたって書き続けてきました。) is equally natural Japanese, because 小説を and 五十年にわたって are freely movable phrases.
   - Fix: Change prefix to "この{作家|さっか}は、{小説|しょうせつ}を", pieces to ["{五十年|ごじゅうねん}", "に", "わたって", "{書|か}き"], and suffix to "{続|つづ}けてきました。" (en and zhHant stay the same).
   - Second check: Checked by the main reviewer.
-- [ ] **C-004** `content/grammar/n2/lesson-03.json › n2-g-019 › order[0]`
+  - Fixed: Batch 3.
+- [x] **C-004** `content/grammar/n2/lesson-03.json › n2-g-019 › order[0]`
   - Problem: The order exercise (prefix 本人の, pieces 許可が／ない／限り／個人情報は, suffix ほかの人に教えません。) accepts a second order: 個人情報は／許可が／ない／限り gives 本人の個人情報は許可がない限りほかの人に教えません。, which is natural Japanese ('the person's personal information is not shared with others unless there is permission').
   - Fix: Make the pieces unambiguous, e.g. prefix {個人|こじん}{情報|じょうほう}は、 and pieces ["{本人|ほんにん}の", "{許可|きょか}が", "ない", "{限|かぎ}り"] with suffix ほかの{人|ひと}に{教|おし}えません。 (the only order is then 本人の許可がない限り, since 許可が cannot precede 本人の).
   - Second check: Checked by the main reviewer.
-- [ ] **C-005** `content/grammar/n2/lesson-06.json › n2-g-040 › order[0]`
+  - Fixed: Batch 3.
+- [x] **C-005** `content/grammar/n2/lesson-06.json › n2-g-040 › order[0]`
   - Problem: A second order is also correct Japanese: 緊張して｜手を｜挙げた｜ものの gives 「会議で意見を言おうと緊張して手を挙げたものの、何も言えなかった。」 (raised his hand nervously, but could not say anything). 緊張して is a freely movable chunk, so the stored order is not the only valid one.
   - Fix: Fix the position of 緊張して by changing the fields to prefix "{会議|かいぎ}で{意見|いけん}を{言|い}おうと{手|て}を", pieces ["{挙|あ}げた", "ものの", "{緊張|きんちょう}して", "{何|なに}も"], suffix "{言|い}えなかった。".
   - Second check: Checked by the main reviewer.
-- [ ] **C-006** `content/grammar/n2/lesson-18.json › n2-g-131 › order[0]`
+  - Fixed: Batch 3.
+- [x] **C-006** `content/grammar/n2/lesson-18.json › n2-g-131 › order[0]`
   - Problem: A second order is also correct Japanese: 結論を｜出さず｜話した｜あげく + に帰ってしまった gives 部長は会議で一時間も結論を出さず話したあげくに帰ってしまった。 (あげくに with the suffix に帰ってしまった), so the answer is not unique.
   - Fix: Change prefix to {部長|ぶちょう}は{会議|かいぎ}で{一時間|いちじかん}も{話|はな}した, pieces to [あげく, {結論|けつろん}を, {出|だ}さず, に], suffix to {帰|かえ}ってしまった。
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Topic pages · N5
 
-- [ ] **C-007** `content/topics/confusables/n5.json › lookalike-kanji › sections[1].blocks[1].rows[1][0] and rows[1][1].en / rows[1][1].zhHant`
+- [x] **C-007** `content/topics/confusables/n5.json › lookalike-kanji › sections[1].blocks[1].rows[1][0] and rows[1][1].en / rows[1][1].zhHant`
   - Problem: The word 入る (to enter) is given the reading い: {入|い}る. The word is read はいる; い is only the bare kanji/okurigana-less reading used in other words (気に入る), so a learner is taught a wrong reading.
   - Fix: In rows[1][0] change {入|い}る to {入|はい}る (full cell: {人|ひと}／{入|はい}る／{八|はち}); in rows[1][1].en and rows[1][1].zhHant change every {入|い}る to {入|はい}る.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Topic pages · N4
 
-- [ ] **C-008** `content/topics/numbers/n4.json › n4-q-numbers-06 › options[1], explain`
+- [x] **C-008** `content/topics/numbers/n4.json › n4-q-numbers-06 › options[1], explain`
   - Problem: The question marks いちてんご as wrong for 1.5, but いちてんご is the standard, dictionary-style reading of 1.5 and is widely used (いってんご is the other common reading). The quiz therefore has two acceptable options, and the explanation 'Before 点, 1 becomes いっ' presents the doubling as obligatory.
   - Fix: Replace the distractor "いちてんご" with "ごてんいち" so options become ["いってんご", "ごてんいち", "いってんいつ", "いちぶんのご"]. In explain.en change 'Before {点|てん}, 1 becomes いっ, as with 〜{点|てん} for points: いってん.' to 'Before {点|てん}, 1 usually becomes いっ, as with 〜{点|てん} for points: いってん (いちてんご is also heard).' and in explain.zhHant change '在「{点|てん}」前面，1 變成「いっ」，和量詞「〜{点|てん}」一樣：「いってん」。' to '在「{点|てん}」前面，1 通常變成「いっ」，和量詞「〜{点|てん}」一樣：「いってん」（也有人說「いちてんご」）。'. Then the answer key (index 0) stays valid.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Topic pages · N1
 
-- [ ] **C-009** `content/topics/confusables/n1.json › n1-q-confusables-09 › ja`
+- [x] **C-009** `content/topics/confusables/n1.json › n1-q-confusables-09 › ja`
   - Problem: 歩む is read あゆむ, so the ます-stem of 歩み始めた is あゆみ, but the sentence has {歩|ある}み始めた (あるみ), which is not a word.
   - Fix: Change {歩|ある}み{始|はじ}めた to {歩|あゆ}み{始|はじ}めた.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Automated content checks
 
-- [ ] **C-010** `content/reading/n1/passages-02.json › n1-rd-018 (4 places)`
+- [x] **C-010** `content/reading/n1/passages-02.json › n1-rd-018 (4 places)`
   - Problem: 他大学 is given the reading たいがく; the word is read ただいがく.
   - Fix: Change every {他大学|たいがく} to {他大学|ただいがく}.
   - Second check: Checked by the main reviewer.
-- [ ] **C-011** `content/vocab/n4/done › n4-v-0060 › ex.furigana`
+  - Fixed: Batch 3.
+- [x] **C-011** `content/vocab/n4/done › n4-v-0060 › ex.furigana`
   - Problem: 九十点 is written {九十|きゅうじゅう}{点|てん}; before 点 the reading of 十 changes (きゅうじってん／きゅうじゅってん).
   - Fix: Change {九十|きゅうじゅう}{点|てん} to {九十|きゅうじゅっ}{点|てん}.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 3.
 ### Conjugation engine and reference
 
 - [x] **C-012** `src/lib/conjugate.ts › ichidan() / godan() / isUsedForm; vocabulary n5-v-0427 できる, n5-v-0071 要る, n4-v-0415 見える, n4-v-0023 聞こえる, n4-v-0227 くれる, n4-v-0067 いらっしゃる, n4-v-0195 なさる, n4-v-0488 くださる, n4-v-0557 おっしゃる`
@@ -243,10 +254,11 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fixed: Batch 1.
 ### Second review (REVIEW-antigravity.md), merged
 
-- [ ] **C-027** `content/listening/n2/task-01.json › n2-ls-001 › script[4]`
+- [x] **C-027** `content/listening/n2/task-01.json › n2-ls-001 › script[4]`
   - Problem: 遅らせる is given the furigana おそらせる; the word is read おくらせる (the TTS reads it correctly, so the text and the audio disagree).
   - Fix: Change {遅|おそ}らせる to {遅|おく}らせる.
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 3.
 
 ## Major findings (108)
 

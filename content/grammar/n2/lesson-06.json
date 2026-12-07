@@ -67,9 +67,9 @@
     ],
     "order": [
       {
-        "prefix": "{会議|かいぎ}で{意見|いけん}を{言|い}おうと",
-        "pieces": ["{手|て}を", "{挙|あ}げた", "ものの", "{緊張|きんちょう}して"],
-        "suffix": "{何|なに}も{言|い}えなかった。",
+        "prefix": "{会議|かいぎ}で{意見|いけん}を{言|い}おうと{手|て}を",
+        "pieces": ["{挙|あ}げた", "ものの", "{緊張|きんちょう}して", "{何|なに}も"],
+        "suffix": "{言|い}えなかった。",
         "en": "I raised my hand to give my opinion at the meeting, but I got so nervous that I couldn't say anything.",
         "zhHant": "我在會議上舉手想發表意見，卻因為太緊張什麼也說不出來。"
       }

@@ -219,8 +219,8 @@
     ],
     "order": [
       {
-        "prefix": "{本人|ほんにん}の",
-        "pieces": ["{許可|きょか}が", "ない", "{限|かぎ}り", "{個人|こじん}{情報|じょうほう}は"],
+        "prefix": "{個人|こじん}{情報|じょうほう}は、",
+        "pieces": ["{本人|ほんにん}の", "{許可|きょか}が", "ない", "{限|かぎ}り"],
         "suffix": "ほかの{人|ひと}に{教|おし}えません。",
         "en": "We will not share personal information with anyone else without the person's permission.",
         "zhHant": "除非得到本人同意，否則不會把個人資料告訴其他人。"

@@ -67,9 +67,9 @@
     ],
     "order": [
       {
-        "prefix": "{部長|ぶちょう}は{会議|かいぎ}で{一時間|いちじかん}も",
-        "pieces": ["{話|はな}した", "あげく", "{結論|けつろん}を", "{出|だ}さず"],
-        "suffix": "に{帰|かえ}ってしまった。",
+        "prefix": "{部長|ぶちょう}は{会議|かいぎ}で{一時間|いちじかん}も{話|はな}した",
+        "pieces": ["あげく", "{結論|けつろん}を", "{出|だ}さずに", "{帰|かえ}って"],
+        "suffix": "しまった。",
         "en": "The manager talked for a whole hour in the meeting and then went home without reaching any conclusion.",
         "zhHant": "部長在會議上講了整整一個小時，最後卻沒做出結論就回去了。"
       }
