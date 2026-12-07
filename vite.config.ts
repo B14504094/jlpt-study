@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -44,6 +45,8 @@ export default defineConfig({
       },
     }),
   ],
+  // The all-levels tests build every level and take several seconds on CI runners.
+  test: { testTimeout: 60_000 },
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 1500,
