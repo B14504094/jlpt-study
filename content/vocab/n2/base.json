@@ -3789,10 +3789,10 @@
     "word": "応ずる",
     "reading": "おうずる",
     "pos": [
-      "v1",
+      "vz",
       "vi"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to answer",
       "to respond",
@@ -6311,11 +6311,11 @@
     "word": "感ずる",
     "reading": "かんずる",
     "pos": [
-      "v1",
+      "vz",
       "vi",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to feel",
       "to sense",
@@ -7269,8 +7269,9 @@
     ],
     "verbGroup": 1,
     "en": [
-      "to punctuate",
-      "to mark off (with a comma)"
+      "to divide",
+      "to partition",
+      "to punctuate"
     ],
     "hint": "to punctuate, to cut off, to mark off",
     "jmdictId": "1592130"
@@ -7585,8 +7586,11 @@
     "word": "工夫",
     "reading": "くふう",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vt"
     ],
+    "verbGroup": 3,
     "en": [
       "device",
       "design",
@@ -12472,10 +12476,10 @@
     "word": "生ずる",
     "reading": "しょうずる",
     "pos": [
-      "v1",
+      "vz",
       "vi"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to result from",
       "to arise",
@@ -13026,10 +13030,10 @@
     "word": "信ずる",
     "reading": "しんずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to believe",
       "to believe in",
@@ -14432,7 +14436,7 @@
       "n"
     ],
     "en": [
-      "comment",
+      "lines (in a play or film)",
       "remark",
       "phrase"
     ],
@@ -15271,10 +15275,10 @@
     "word": "存ずる",
     "reading": "ぞんずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to know",
       "to be aware (of)",
@@ -16937,10 +16941,10 @@
     "word": "通ずる",
     "reading": "つうずる",
     "pos": [
-      "v1",
+      "vz",
       "vi"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to be open (to traffic)",
       "to lead (to)",
@@ -20571,9 +20575,8 @@
       "n"
     ],
     "en": [
-      "dentifrice",
-      "toothpaste",
-      "tooth powder"
+      "tooth brushing",
+      "toothpaste"
     ],
     "hint": "toothbrushing, toothpaste",
     "jmdictId": "1601040"
@@ -24656,10 +24659,10 @@
     "word": "命ずる",
     "reading": "めいずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to order",
       "to command",
@@ -26766,10 +26769,10 @@
     "word": "論ずる",
     "reading": "ろんずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to discuss",
       "to talk about",

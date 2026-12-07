@@ -120,7 +120,8 @@ export function stepLink(step: PathStep, level: Level): string {
     case 'kanji':
       return `/level/${level}/${step.kind}/${step.lesson}`
     case 'conjugation':
-      return '/conjugation'
+      // The drill with this level ticked, so that passing it finishes this step (not N5's).
+      return `/conjugation/drill?level=${level}`
     case 'reading':
       return `/level/${level}/reading/${step.format}`
     case 'listening':

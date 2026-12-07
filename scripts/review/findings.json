@@ -753,6 +753,19 @@
    "verdict": "Fix before launch",
    "sampled": false,
    "whole": false
+  },
+  {
+   "module": "second-review-2",
+   "level": "all",
+   "checked": 30,
+   "critical": 0,
+   "major": 2,
+   "minor": 19,
+   "errorItems": 2,
+   "rate": 0.06666666666666667,
+   "verdict": "Fix before launch (major only)",
+   "sampled": false,
+   "whole": false
   }
  ],
  "findings": [
@@ -1215,6 +1228,8 @@
    "id": "M-001",
    "unit": "grammar-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N3"
   },
@@ -1231,6 +1246,8 @@
    "id": "M-002",
    "unit": "grammar-N3-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N3"
   },
@@ -1247,6 +1264,8 @@
    "id": "M-003",
    "unit": "grammar-N3-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N3"
   },
@@ -1262,6 +1281,8 @@
    "id": "M-004",
    "unit": "grammar-N3-4",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N3"
   },
@@ -1278,6 +1299,8 @@
    "id": "M-005",
    "unit": "grammar-N2-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N2"
   },
@@ -1294,6 +1317,8 @@
    "id": "M-006",
    "unit": "grammar-N2-3",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N2"
   },
@@ -1309,6 +1334,8 @@
    "id": "M-007",
    "unit": "grammar-N2-4",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N2"
   },
@@ -1325,6 +1352,8 @@
    "id": "M-008",
    "unit": "grammar-N2-5",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N2"
   },
@@ -1341,6 +1370,8 @@
    "id": "M-009",
    "unit": "grammar-N2-8",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N2"
   },
@@ -1357,6 +1388,8 @@
    "id": "M-010",
    "unit": "grammar-N1-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N1"
   },
@@ -1372,6 +1405,8 @@
    "id": "M-011",
    "unit": "grammar-N1-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N1"
   },
@@ -1387,6 +1422,8 @@
    "id": "M-012",
    "unit": "grammar-N1-3",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N1"
   },
@@ -1403,6 +1440,8 @@
    "id": "M-013",
    "unit": "grammar-N1-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N1"
   },
@@ -1418,6 +1457,8 @@
    "id": "M-014",
    "unit": "grammar-N1-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "grammar",
    "level": "N1"
   },
@@ -1433,6 +1474,8 @@
    "id": "M-015",
    "unit": "topics-N5-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1448,6 +1491,8 @@
    "id": "M-016",
    "unit": "topics-N5-5",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1463,6 +1508,8 @@
    "id": "M-017",
    "unit": "topics-N5-5",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1478,6 +1525,8 @@
    "id": "M-018",
    "unit": "topics-N5-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1493,6 +1542,8 @@
    "id": "M-019",
    "unit": "topics-N5-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1508,6 +1559,8 @@
    "id": "M-020",
    "unit": "topics-N5-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1523,6 +1576,8 @@
    "id": "M-021",
    "unit": "topics-N5-7",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N5"
   },
@@ -1538,6 +1593,8 @@
    "id": "M-022",
    "unit": "topics-N4-3",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N4"
   },
@@ -1553,6 +1610,8 @@
    "id": "M-023",
    "unit": "topics-N4-4",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N4"
   },
@@ -1568,6 +1627,8 @@
    "id": "M-024",
    "unit": "topics-N4-6",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N4"
   },
@@ -1583,6 +1644,8 @@
    "id": "M-025",
    "unit": "topics-N4-6",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N4"
   },
@@ -1598,6 +1661,8 @@
    "id": "M-026",
    "unit": "topics-N3-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N3"
   },
@@ -1613,6 +1678,8 @@
    "id": "M-027",
    "unit": "topics-N1-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "topics",
    "level": "N1"
   },
@@ -1628,6 +1695,8 @@
    "id": "M-028",
    "unit": "reading-N5-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "reading",
    "level": "N5"
   },
@@ -1643,6 +1712,8 @@
    "id": "M-029",
    "unit": "listening-N2-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "listening",
    "level": "N2"
   },
@@ -1658,6 +1729,8 @@
    "id": "M-030",
    "unit": "checkpoint-N2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "checkpoint",
    "level": "N2"
   },
@@ -1674,6 +1747,8 @@
    "id": "M-031",
    "unit": "checkpoint-N1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "checkpoint",
    "level": "N1"
   },
@@ -1690,6 +1765,8 @@
    "id": "M-032",
    "unit": "vocab-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "vocab",
    "level": "N3"
   },
@@ -1705,6 +1782,8 @@
    "id": "M-033",
    "unit": "vocab-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "vocab",
    "level": "N3"
   },
@@ -1720,6 +1799,8 @@
    "id": "M-034",
    "unit": "vocab-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "vocab",
    "level": "N3"
   },
@@ -1735,6 +1816,8 @@
    "id": "M-035",
    "unit": "vocab-N2-2",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "vocab",
    "level": "N2"
   },
@@ -1750,6 +1833,8 @@
    "id": "M-036",
    "unit": "kanji-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "kanji",
    "level": "N3"
   },
@@ -1765,6 +1850,8 @@
    "id": "M-037",
    "unit": "kanji-N3-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "kanji",
    "level": "N3"
   },
@@ -1780,6 +1867,8 @@
    "id": "M-038",
    "unit": "kanji-N3-rest-01",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "kanji",
    "level": "N3"
   },
@@ -1795,6 +1884,8 @@
    "id": "M-039",
    "unit": "kanji-N3-rest-03",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "kanji",
    "level": "N3"
   },
@@ -1810,6 +1901,8 @@
    "id": "M-040",
    "unit": "kanji-N2-1",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "kanji",
    "level": "N2"
   },
@@ -1825,6 +1918,8 @@
    "id": "M-041",
    "unit": "auto-content",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "automated",
    "level": "all"
   },
@@ -1855,6 +1950,8 @@
    "id": "M-043",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1869,6 +1966,8 @@
    "id": "M-044",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1883,6 +1982,8 @@
    "id": "M-045",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 2",
    "module": "conjugation",
    "level": "all"
   },
@@ -1897,6 +1998,8 @@
    "id": "M-046",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1911,6 +2014,8 @@
    "id": "M-047",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1925,6 +2030,8 @@
    "id": "M-048",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1939,6 +2046,8 @@
    "id": "M-049",
    "unit": "conjugation",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "conjugation",
    "level": "all"
   },
@@ -1955,6 +2064,8 @@
    "id": "M-050",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -1970,6 +2081,8 @@
    "id": "M-051",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -1985,6 +2098,8 @@
    "id": "M-052",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2000,6 +2115,8 @@
    "id": "M-053",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2014,6 +2131,8 @@
    "id": "M-054",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2028,6 +2147,8 @@
    "id": "M-055",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2042,6 +2163,8 @@
    "id": "M-056",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2056,6 +2179,8 @@
    "id": "M-057",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2070,6 +2195,8 @@
    "id": "M-058",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2084,6 +2211,8 @@
    "id": "M-059",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2098,6 +2227,8 @@
    "id": "M-060",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2112,6 +2243,8 @@
    "id": "M-061",
    "unit": "exercises",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "exercises"
   },
   {
@@ -2190,6 +2323,8 @@
    "id": "M-066",
    "unit": "path",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "path",
    "level": "all"
   },
@@ -2205,6 +2340,8 @@
    "id": "M-067",
    "unit": "path",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "path",
    "level": "all"
   },
@@ -2220,6 +2357,8 @@
    "id": "M-068",
    "unit": "path",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "path",
    "level": "all"
   },
@@ -2286,6 +2425,8 @@
    "id": "M-072",
    "unit": "ui-auto",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "ui-auto",
    "level": "all"
   },
@@ -2301,6 +2442,8 @@
    "id": "M-073",
    "unit": "ui-auto",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "ui-auto",
    "level": "all"
   },
@@ -2316,6 +2459,8 @@
    "id": "M-074",
    "unit": "ui-auto",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "ui-auto",
    "level": "all"
   },
@@ -2331,6 +2476,8 @@
    "id": "M-075",
    "unit": "ui-auto",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "ui-auto",
    "level": "all"
   },
@@ -2414,6 +2561,8 @@
    "id": "M-080",
    "unit": "code-core",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2514,6 +2663,8 @@
    "id": "M-086",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2529,6 +2680,8 @@
    "id": "M-087",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2544,6 +2697,8 @@
    "id": "M-088",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2559,6 +2714,8 @@
    "id": "M-089",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2574,6 +2731,8 @@
    "id": "M-090",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2589,6 +2748,8 @@
    "id": "M-091",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2604,6 +2765,8 @@
    "id": "M-092",
    "unit": "code-ui",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "code",
    "level": "all"
   },
@@ -2619,6 +2782,8 @@
    "id": "M-093",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2634,6 +2799,8 @@
    "id": "M-094",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2683,6 +2850,8 @@
    "id": "M-097",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2698,6 +2867,8 @@
    "id": "M-098",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2713,6 +2884,8 @@
    "id": "M-099",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2728,6 +2901,8 @@
    "id": "M-100",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2758,6 +2933,8 @@
    "id": "M-102",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2773,6 +2950,8 @@
    "id": "M-103",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2788,6 +2967,8 @@
    "id": "M-104",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2820,6 +3001,8 @@
    "id": "M-106",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2835,6 +3018,8 @@
    "id": "M-107",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -2851,6 +3036,40 @@
    "unit": "second-review",
    "unverified": false,
    "module": "second-review",
+   "level": "all"
+  },
+  {
+   "severity": "major",
+   "item": "CONTENT2-011",
+   "location": "content/grammar/n1/lesson-12.json › n1-g-088, n1-g-089, n1-g-094 › formation (also n2/lesson-12.json › n2-g-085)",
+   "category": "content",
+   "problem": "The formulas first write Vない形（ないを取る）, then \"Vない形 + ないではおかない / ないではすまない / ないものでもない / ないでもない\", which doubles ない (*感動させないないではおかない). n2-g-085 writes \"Vない形 + まい\" for Group 2 in the same way.",
+   "fix": "Write Vない形（ないを取る）+ ないではおかない / ないではすまない / ないものでもない / ないでもない, and Vない形（ないを取る）+ まい in n2-g-085.",
+   "verdict": "confirmed",
+   "verifyNote": "Checked by the main reviewer against the source.",
+   "id": "M-109",
+   "unit": "second-review-2",
+   "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "major",
+   "item": "ZH2-001 / ZH2-004",
+   "location": "content/grammar › n3-g-070 (來著); n3-g-006, n3-g-104, n2-g-068, n2-g-137 (做飯) › zhHant",
+   "category": "zh",
+   "problem": "Mainland wording in the Traditional Chinese text: 來著 (n3-g-070, in the meaning, explanation, notes, examples and exercises) and 做飯 (four examples). Taiwan learners say …的啊？／…對吧？ and 煮飯.",
+   "fix": "Rewrite 來著 with Taiwan phrasing (…的啊？／…對吧？, and notes.en accordingly) and change 做飯 to 煮飯. The 一次性 part of ZH2-001 is not taken: it is normal Taiwan usage for \"one-time\".",
+   "verdict": "confirmed",
+   "verifyNote": "Checked by the main reviewer against the source; the 一次性 part was rejected.",
+   "id": "M-110",
+   "unit": "second-review-2",
+   "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
+   "module": "second-review-2",
    "level": "all"
   },
   {
@@ -6331,6 +6550,8 @@
    "id": "m-257",
    "unit": "shots-01",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "ui",
    "level": "all"
   },
@@ -9745,6 +9966,291 @@
    "unit": "second-review",
    "unverified": false,
    "module": "second-review",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-002 / CONTENT2-007 / CONTENT2-014",
+   "location": "content/grammar › n4-g-026, n4-g-029, n4-g-042, n2-g-029, n1-g-013, n1-g-015, n1-g-016, n1-g-037 › notes.zhHant, explanation.zhHant, formation",
+   "category": "content",
+   "problem": "The Chinese notes and some formulas say 「ます」形 for the ます-stem, while other points write 「ます」形去掉「ます」 or Vます形（ますを取る）.",
+   "fix": "Write 「ます」形去掉「ます」 (or Vます形（ますを取る）) in these points for consistency.",
+   "verdict": "downgraded",
+   "verifyNote": "Downgraded from major: 「ます形」 for the stem is the standard textbook notation (Vます形 + たい), and every formation or example shows the stem form; this is a consistency issue.",
+   "id": "m-500",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-009",
+   "location": "content/grammar/n2/lesson-12.json › n2-g-086, n2-g-088, n2-g-089 › formation",
+   "category": "content",
+   "problem": "Vます形 + かねない / 得る / かねる without （ますを取る）.",
+   "fix": "Add （ますを取る） for consistency with other points.",
+   "verdict": "downgraded",
+   "verifyNote": "Downgraded from major for the same reason as CONTENT2-002; the n2-g-085 part is folded into CONTENT2-011.",
+   "id": "m-501",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-012",
+   "location": "content/grammar/n1/lesson-13.json › n1-g-102 › pattern, formation",
+   "category": "content",
+   "problem": "The pattern 〜（の）なんのって marks の as optional; in standard use の is required and the final って is the optional part (痛いのなんの).",
+   "fix": "Use the pattern 〜のなんのって and note that って can be dropped (〜のなんの).",
+   "verdict": "downgraded",
+   "verifyNote": "Downgraded from major: the examples and keys are correct (のなんのって); only the pattern notation is loose.",
+   "id": "m-502",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-007",
+   "location": "content/grammar/n1/lesson-03.json › n1-g-021 › examples[2].zhHant",
+   "category": "zh",
+   "problem": "這台困難的手術 uses the Mainland classifier 台 for an operation.",
+   "fix": "Write 這場困難的手術.",
+   "verdict": "downgraded",
+   "verifyNote": "Downgraded from major: the meaning is clear; the 一次性 part is rejected as normal Taiwan usage. Fixed together with ZH2-001.",
+   "id": "m-503",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "LIVE2-004",
+   "location": "#/kanji/n5-k-002 › src/i18n/en.json kanji.strokes; stroke numbers in dark mode",
+   "category": "ui",
+   "problem": "\"1 strokes\" in English (no singular), and the red stroke-order numbers are dim in dark mode.",
+   "fix": "Use a singular form for 1 and brighten the stroke numbers in dark mode.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-504",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "LIVE2-005",
+   "location": "#/conjugation/drill (verb form chips) › #/placement, #/about (en.json)",
+   "category": "ui",
+   "problem": "Verb form chips show Japanese only while adjective chips also show English; the placement and about pages still say more levels are coming although all five are published.",
+   "fix": "Add short English glosses to the verb chips and remove the stale sentences.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-505",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "LIVE2-009",
+   "location": "src/pages/Settings.tsx",
+   "category": "ui",
+   "problem": "The segmented control flashes mixed colours during fast theme switching; Reset progress does not bring the first-visit language picker back.",
+   "fix": "Drop the colour transition on the active segment; decide whether reset should also reset the picker and say so.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-506",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-001",
+   "location": "content/grammar/n5/lesson-08..14 › n5-g-046, 056, 064, 071, 082",
+   "category": "content",
+   "problem": "普通形 and 普通体 mixed in n5-g-064, an extra space in （ます を取る） in n5-g-082, and some helpful remarks in notes.en missing from notes.zhHant.",
+   "fix": "Align the terms, trim the space and port the missing remarks.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-507",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-003",
+   "location": "content/grammar/n4 › n4-g-001, 003, 005, 008, 010, 011, 015, 018, 027, 050, 053; lessons.json lesson 8",
+   "category": "content",
+   "problem": "Pattern shorthand without the stem vowel, う → わ not stated for 言われる/言わせる, keys that miss the comma-less or kana form, a negative paraphrased as positive (n4-g-005), and a lesson title missing two points.",
+   "fix": "Clarify the patterns, broaden the keys, keep the negative in n4-g-005 and extend the lesson 8 title.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-508",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-006",
+   "location": "content/grammar/n3 › n3-g-008, 023, 028, 043, 046, 048, 067, 077, 080, 092, 096",
+   "category": "content",
+   "problem": "Formation strings that leave out drilled attachments, glosses that lose the nuance of おかげで / をきっかけに, and お〜いただけないでしょうか labelled 尊敬.",
+   "fix": "Refine the formation strings and glosses; call お〜いただく humble.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-509",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-008",
+   "location": "content/grammar/n2 › n2-g-006 examples[2], n2-g-016 examples[3]",
+   "category": "content",
+   "problem": "Train doors opening read {開|ひら}く (あく is usual); ラーメンをはじめ translated 除了拉麵.",
+   "fix": "Use {開|あ}く／{開|あ}かない and 以拉麵為首.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-510",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-010",
+   "location": "content/grammar/n2 › n2-g-079, 081, 085, 091",
+   "category": "content",
+   "problem": "Formation strings leave out attachments used in the examples; 来まい has no reading (こまい).",
+   "fix": "Extend the formation strings and write 来まい（こまい）.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-511",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-013",
+   "location": "content/grammar/n1 › n1-g-080, 107, 110",
+   "category": "content",
+   "problem": "信頼するに足る証拠 (信用 is the usual collocation), the ごとく formation omits かの, and なりとも sounds stiff where 何なりと is natural.",
+   "fix": "Fix the collocation, add かのごとく and consider なりと.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-512",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "CONTENT2-016",
+   "location": "content/grammar/n1 › n1-g-006, 017, 024, 031, 033, 034, 038, 039, 041, 044, 046, 047, 048, 051",
+   "category": "content",
+   "problem": "n1-g-033 says とあって is in the next lesson (it is lesson 7), a stray B in n1-g-038, a literary but valid distractor in n1-g-024, しまい missing in n1-g-046, and formation strings without the noun/な-adjective variants.",
+   "fix": "Fix the lesson reference, the typo and the formation strings; replace the distractor.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-513",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-002",
+   "location": "content/grammar/n4 › n4-g-058, 064, 093, 097",
+   "category": "zh",
+   "problem": "Japanese forms 辞 and 譲 inside Chinese prose (辞書形, 謙譲語).",
+   "fix": "Write 辭書形 and 謙讓語.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-514",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-003",
+   "location": "content/grammar n5–n2 (zhHant)",
+   "category": "zh",
+   "problem": "Chinese glosses inside 「」 (so they are tagged as Japanese), mixed verb-class and register terms, 櫃台, 只占, 部下.",
+   "fix": "Use 『』 for Chinese inside Chinese text, standardise the terms, and use 櫃檯, 只佔, 部屬.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-515",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-005",
+   "location": "content/grammar/n2/lesson-10..18 (zhHant)",
+   "category": "zh",
+   "problem": "MOE orthography (月台, 秘密, 油污, 債台高築), calques (滿員電車, 香菸的火), 第Ⅰ類 numerals and Chinese metalanguage inside 「」.",
+   "fix": "Apply MOE forms, rewrite the calques and unify the terms and brackets.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-516",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-006",
+   "location": "content/grammar/n1/lesson-10..17 (zhHant)",
+   "category": "zh",
+   "problem": "Typos 棉薄之力 and 不再睡前吃, Japanese 研修, 企劃書 vs 企畫書, 『』 at the top level in n1-g-091, and 台 for 臺.",
+   "fix": "Fix the typos and align the terms.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-517",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
+   "level": "all"
+  },
+  {
+   "severity": "minor",
+   "item": "ZH2-008",
+   "location": "content/grammar/n1/lesson-01..06 (zhHant)",
+   "category": "zh",
+   "problem": "話筒 for 受話器, 舞台, 『』 around plain dialogue, and colloquial 一塊錢 in formal text.",
+   "fix": "Use 聽筒, 舞臺, 「」 and 一元.",
+   "verdict": "unverified",
+   "verifyNote": "Listed as reported.",
+   "id": "m-518",
+   "unit": "second-review-2",
+   "unverified": false,
+   "module": "second-review-2",
    "level": "all"
   }
  ]

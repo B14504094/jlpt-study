@@ -1,6 +1,6 @@
-import { useMemo, useState, type ReactNode } from 'react'
-import { Link } from 'react-router'
-import { availableLevels, useAllData, type AllData } from '../data/index.ts'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Link, useSearchParams } from 'react-router'
+import { availableLevels, parseLevelParam, useAllData, type AllData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { FORM_JA, VERB_FORMS, VERB_FORM_LEVEL, type ConjForm } from '../lib/conjugate.ts'
@@ -91,6 +91,12 @@ function Setup({ all }: { all: AllData }) {
   const drill = useDrill()
   const set = drill.set
   const settings = cleanDrill(drill)
+  // A link from the study path (?level=N4) ticks that level, so that passing the drill finishes that level's step.
+  const [params] = useSearchParams()
+  const linked = parseLevelParam(params.get('level') ?? undefined)
+  useEffect(() => {
+    if (linked && availableLevels.includes(linked)) set({ levels: [linked] })
+  }, [linked]) // eslint-disable-line react-hooks/exhaustive-deps
   const pool = useMemo(() => drillPool(drillVocab(all, settings.levels)), [all, settings.levels.join()]) // eslint-disable-line react-hooks/exhaustive-deps
   const ready = canStart(settings)
   const quick = (label: Key, forms: readonly (typeof VERB_FORMS)[number][], testid: string) => (
@@ -126,7 +132,7 @@ function Setup({ all }: { all: AllData }) {
             )
           })}
         </Group>
-        <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+        <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-400">
           {t('conj.drill.words', { verbs: pool.verbs.length, adjs: pool.adjs.length })}
         </p>
 
@@ -166,7 +172,7 @@ function Setup({ all }: { all: AllData }) {
               <span lang="ja" className="font-ja">
                 {FORM_JA[form]}
               </span>
-              <LangText lang={lang} className="text-xs text-slate-500 dark:text-slate-400">
+              <LangText lang={lang} className="text-xs text-slate-600 dark:text-slate-400">
                 {t(`conj.form.${form}` as Key)}
               </LangText>
             </Pick>
@@ -245,7 +251,7 @@ function Accuracy() {
           <div key={r.key} data-testid={`accuracy-${r.key}`}>
             <div className="mb-1 flex items-baseline justify-between gap-2 text-sm">
               {r.key === GROUP_KEY ? <span className="font-semibold">{t('conj.drill.kind.group')}</span> : <FormName form={r.key as ConjForm} />}
-              <span className="shrink-0 tabular-nums text-slate-500 dark:text-slate-400">
+              <span className="shrink-0 tabular-nums text-slate-600 dark:text-slate-400">
                 {t('conj.accuracy.row', { right: r.right, total: r.total })} · {pct}%
               </span>
             </div>

@@ -1034,7 +1034,9 @@
     },
     {
       "char": "割",
-      "on": [],
+      "on": [
+        "カツ"
+      ],
       "kun": [
         "わ.る",
         "わ.れる",
@@ -1672,8 +1674,8 @@
         "滅亡"
       ],
       "note": {
-        "en": "{亡|な}くなる is the polite way to say someone died: {祖父|そふ}が{亡|な}くなりました. {亡|な}くす means to lose a family member, and {死亡|しぼう} is a formal word for death. It does not mean 'to flee' as in Chinese.",
-        "zhHant": "「{亡|な}くなる」是『過世』的委婉說法：「{祖父|そふ}が{亡|な}くなりました」（祖父過世了）。「{亡|な}くす」是失去親人，「{死亡|しぼう}」是死亡的正式說法。沒有中文『逃亡』的意思。"
+        "en": "{亡|な}くなる is the polite way to say someone died: {祖父|そふ}が{亡|な}くなりました. {亡|な}くす means to lose a family member, and {死亡|しぼう} is a formal word for death. On its own it is mostly about death or perishing; the idea of fleeing appears only in words such as {逃亡|とうぼう} and {亡命|ぼうめい}.",
+        "zhHant": "「{亡|な}くなる」是『過世』的委婉說法：「{祖父|そふ}が{亡|な}くなりました」（祖父過世了）。「{亡|な}くす」是失去親人，「{死亡|しぼう}」是死亡的正式說法。單獨使用時主要是死亡、滅亡的意思；逃亡的意思只出現在「{逃亡|とうぼう}」「{亡命|ぼうめい}」等詞裡。"
       }
     },
     {
@@ -2579,8 +2581,8 @@
         "愛好"
       ],
       "note": {
-        "en": "{好|す}き is the everyday way to say you like something: {猫|ねこ}が{好|す}きです. Unlike Chinese, the character never means 'good' or 'very'; 'good' is いい.",
-        "zhHant": "「{好|す}き」是日常說的『喜歡』：「{猫|ねこ}が{好|す}きです」（我喜歡貓）。和中文不同，這個字沒有『好、很』的意思，『好』要說「いい」。"
+        "en": "{好|す}き is the everyday way to say you like something: {猫|ねこ}が{好|す}きです. Unlike Chinese, it is not used on its own as the word for 'good' or 'very'; the everyday word for 'good' is いい ({好|こう} means 'good' only inside words such as {良好|りょうこう}).",
+        "zhHant": "「{好|す}き」是日常說的『喜歡』：「{猫|ねこ}が{好|す}きです」（我喜歡貓）。和中文不同，單獨說『好』『很好』時不用這個字，要說「いい」（「{好|こう}」只出現在「{良好|りょうこう}」等詞裡）。"
       }
     },
     {
@@ -4659,10 +4661,13 @@
     },
     {
       "char": "側",
-      "on": [],
+      "on": [
+        "ソク"
+      ],
       "kun": [
         "がわ",
-        "かわ"
+        "かわ",
+        "そば"
       ],
       "en": [
         "side"

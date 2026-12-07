@@ -102,9 +102,12 @@ test('a checkpoint test, a mock exam and a practice session resume after a reloa
       await page.getByTestId('reading-input').press('Enter')
     } else await page.getByTestId('option-0').click()
     await expect(page.getByTestId('feedback')).toBeVisible()
+    // The answered question (with its right/wrong marks) comes back as it was.
+    const answered = await q.innerText()
+    expect(answered.split(/\r?\n/)[0]).toBe(practiceBefore.split(/\r?\n/)[0])
     await page.reload()
     await expect(page.getByTestId('feedback')).toBeVisible()
-    expect(await q.innerText()).toBe(practiceBefore)
+    expect(await q.innerText()).toBe(answered)
   }
   expect(errors).toEqual([])
 })

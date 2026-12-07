@@ -252,6 +252,10 @@
         {
           "kind": "topic",
           "topic": "conjunctions"
+        },
+        {
+          "kind": "reading",
+          "format": "short"
         }
       ]
     },
@@ -329,6 +333,10 @@
         {
           "kind": "vocab",
           "lesson": 31
+        },
+        {
+          "kind": "listening",
+          "format": "quick"
         }
       ]
     },
@@ -414,6 +422,10 @@
         {
           "kind": "topic",
           "topic": "loanwords"
+        },
+        {
+          "kind": "reading",
+          "format": "medium"
         }
       ]
     },
@@ -491,6 +503,10 @@
         {
           "kind": "vocab",
           "lesson": 47
+        },
+        {
+          "kind": "listening",
+          "format": "task"
         }
       ]
     },
@@ -572,6 +588,10 @@
         {
           "kind": "topic",
           "topic": "yojijukugo"
+        },
+        {
+          "kind": "reading",
+          "format": "long"
         }
       ]
     },
@@ -649,6 +669,10 @@
         {
           "kind": "vocab",
           "lesson": 63
+        },
+        {
+          "kind": "listening",
+          "format": "point"
         }
       ]
     },
@@ -733,7 +757,7 @@
         },
         {
           "kind": "reading",
-          "format": "short"
+          "format": "integrated"
         }
       ]
     },
@@ -813,12 +837,8 @@
           "lesson": 78
         },
         {
-          "kind": "reading",
-          "format": "medium"
-        },
-        {
-          "kind": "reading",
-          "format": "long"
+          "kind": "listening",
+          "format": "summary"
         }
       ]
     },
@@ -903,7 +923,7 @@
         },
         {
           "kind": "reading",
-          "format": "integrated"
+          "format": "thematic"
         }
       ]
     },
@@ -983,8 +1003,8 @@
           "lesson": 94
         },
         {
-          "kind": "reading",
-          "format": "thematic"
+          "kind": "listening",
+          "format": "integrated"
         }
       ]
     },
@@ -1074,10 +1094,6 @@
         {
           "kind": "reading",
           "format": "info"
-        },
-        {
-          "kind": "reading",
-          "format": "cloze"
         }
       ]
     },
@@ -1155,10 +1171,6 @@
         {
           "kind": "vocab",
           "lesson": 110
-        },
-        {
-          "kind": "listening",
-          "format": "task"
         }
       ]
     },
@@ -1242,8 +1254,8 @@
           "topic": "keigo"
         },
         {
-          "kind": "listening",
-          "format": "point"
+          "kind": "reading",
+          "format": "cloze"
         }
       ]
     },
@@ -1321,14 +1333,6 @@
         {
           "kind": "vocab",
           "lesson": 126
-        },
-        {
-          "kind": "listening",
-          "format": "summary"
-        },
-        {
-          "kind": "listening",
-          "format": "quick"
         }
       ]
     },
@@ -1414,10 +1418,6 @@
         {
           "kind": "topic",
           "topic": "confusables"
-        },
-        {
-          "kind": "listening",
-          "format": "integrated"
         }
       ]
     },

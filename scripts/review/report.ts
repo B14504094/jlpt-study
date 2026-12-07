@@ -37,6 +37,7 @@ const ROWS: { key: string; label: string; perLevel: boolean; unitLabel: string }
   { key: 'licensing', label: 'Credits and licences', perLevel: false, unitLabel: 'sources' },
   { key: 'originality', label: 'Originality spot check', perLevel: false, unitLabel: 'searches' },
   { key: 'second-review', label: 'Second review (REVIEW-antigravity.md), merged', perLevel: false, unitLabel: 'findings' },
+  { key: 'second-review-2', label: 'Second review, part 2 (REVIEW-antigravity-2.md), merged', perLevel: false, unitLabel: 'findings' },
 ]
 const rowKey = (file: string, d: UnitFile): string => {
   const u = units.get(file)
@@ -52,11 +53,12 @@ const rowKey = (file: string, d: UnitFile): string => {
 interface Loaded { file: string; row: string; level: string; kind: string; checked: number; verified: boolean; findings: F[]; notes?: string }
 const loaded: Loaded[] = []
 const problems: string[] = []
-// The merged second review is kept in the repository and copied in as an already-checked unit.
-const SECOND = join(OUT, '..', 'second-review.json')
-if (existsSync(SECOND)) {
-  const text = readFileSync(SECOND, 'utf8')
-  for (const dir of ['findings', 'verified']) writeFileSync(join(OUT, dir, 'second-review.json'), text)
+// The merged second reviews are kept in the repository and copied in as already-checked units.
+for (const name of ['second-review', 'second-review-2']) {
+  const file = join(OUT, '..', `${name}.json`)
+  if (!existsSync(file)) continue
+  const text = readFileSync(file, 'utf8')
+  for (const dir of ['findings', 'verified']) writeFileSync(join(OUT, dir, `${name}.json`), text)
 }
 const names = existsSync(join(OUT, 'findings')) ? readdirSync(join(OUT, 'findings')).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '')) : []
 for (const name of names.sort()) {
@@ -134,7 +136,7 @@ for (const r of ROWS) {
     const whole = us.some((u) => u.kind === 'rest')
     const total = us.map((u) => units.get(u.file)?.extra?.total).find(Boolean)
     const what = sampled ? (whole ? `all ${total} ${r.unitLabel} (${checked} checks; whole level, after the sample failed)` : `${checked} of ${total} ${r.unitLabel} (10 % sample)`) : `${checked} ${r.unitLabel}`
-    const countable = !['automated', 'ui', 'ui-auto', 'code', 'exercises', 'conjugation', 'second-review'].includes(r.key)
+    const countable = !['automated', 'ui', 'ui-auto', 'code', 'exercises', 'conjugation', 'second-review', 'second-review-2'].includes(r.key)
     const verdict = c + M === 0 ? 'Pass' : countable && rate > 0.03 ? 'Fail (over 3 %)' : c > 0 ? 'Fix before launch' : 'Fix before launch (major only)'
     tableRows.push(`| ${r.label} | ${r.perLevel ? lv : 'all'} | ${what} | ${c} critical · ${M} major · ${m} minor | ${countable ? pct(errorItems, checked) : '–'} | ${verdict} |`)
     rowStats.push({ module: r.key, level: lv, checked, critical: c, major: M, minor: m, errorItems, rate, verdict, sampled, whole })

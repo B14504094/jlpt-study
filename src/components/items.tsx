@@ -62,7 +62,7 @@ export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; siz
         className={size === 'lg' ? 'text-4xl font-semibold leading-relaxed' : 'text-2xl font-semibold leading-relaxed'}
       />
       {showRomaji && furigana !== 'never' && (
-        <span lang="en" className="text-xs tracking-wide text-slate-500 dark:text-slate-400">
+        <span lang="en" className="text-xs tracking-wide text-slate-600 dark:text-slate-400">
           {romaji(item.reading)}
         </span>
       )}
@@ -105,7 +105,7 @@ export function VocabCard({
         <div className="min-w-0">
           <WordHead item={item} />
           {item.reading !== item.word && (
-            <div lang="ja" className="text-sm text-slate-500 dark:text-slate-400">
+            <div lang="ja" className="text-sm text-slate-600 dark:text-slate-400">
               {item.reading}
             </div>
           )}
@@ -122,7 +122,7 @@ export function VocabCard({
         ))}
       </div>
       {item.alt && item.alt.length > 0 && (
-        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
           {t('lesson.alsoWritten')}: <span lang="ja">{item.alt.join('、')}</span>
         </p>
       )}
@@ -138,7 +138,7 @@ export function VocabCard({
         <Link
           to={`/word/${item.id}`}
           data-testid="word-link"
-          className="mt-2 inline-flex min-h-9 items-center gap-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400"
+          className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400"
         >
           {t('conj.table.link')} <ChevronRight />
         </Link>
@@ -173,7 +173,7 @@ export function GrammarBrief({ point }: { point: GrammarPoint }) {
         {point.pattern}
       </div>
       <Loc text={point.meaning} block className="font-medium" />
-      <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+      <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
         {t('grammar.formation')}: <span lang="ja">{point.formation}</span>
       </p>
       <Loc text={point.explanation} block className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200" />

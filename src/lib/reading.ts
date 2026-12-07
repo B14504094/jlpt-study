@@ -97,3 +97,19 @@ export function transcript(it: Pick<ListeningItem, 'setup' | 'question' | 'scrip
   return lines
 }
 
+
+/**
+ * What a multiple-choice view shows for a listening clip. Choices that are only spoken are hidden
+ * until the answer is revealed, and the transcript is withheld in an exam, but only when a Japanese
+ * voice can play the recording: without one the numbers would stand for nothing.
+ */
+export function listeningView(
+  clip: { spokenOptions: boolean } | undefined,
+  state: { revealed: boolean; exam: boolean; hasVoice: boolean },
+): { hideOptions: boolean; transcript: boolean } {
+  const { revealed, exam, hasVoice } = state
+  return {
+    hideOptions: !!clip?.spokenOptions && !revealed && hasVoice,
+    transcript: !exam || revealed || !hasVoice,
+  }
+}

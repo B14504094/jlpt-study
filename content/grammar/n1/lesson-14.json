@@ -308,14 +308,14 @@
     "level": "N1",
     "lesson": 14,
     "pattern": "〜ごとき／〜ごとく",
-    "formation": "Nの／V普通形（が）+ ごとく（＝ように）／ごとき + N（＝ような）／ごとし（文末）；N + ごとき（謙遜・軽蔑）",
+    "formation": "Nの／V辞書形+が／普通形+かの + ごとく（＝ように）／ごとき + N（＝ような）／ごとし（文末）；N + ごとき（謙遜・軽蔑）",
     "meaning": {
       "en": "like; as (if) (written); the likes of …",
       "zhHant": "如…一般；像…似的；區區…（謙稱或輕蔑）"
     },
     "explanation": {
-      "en": "ごとく, ごとき and ごとし are classical forms of ように, ような and ようだ: ごとく modifies a verb or adjective (雪のごとく白い), ごとき modifies a noun (夢のごとき日々) and ごとし ends a sentence (光陰矢のごとし, 'time flies like an arrow'). They follow Nの or a verb, often with が: 前述のごとく ('as stated above'), 見てきたかのごとく ('as if one had seen it'). ごとき directly after a noun or pronoun, without の, belittles it: 私ごとき ('a humble person like me'), 新人ごとき ('a mere newcomer').",
-      "zhHant": "「ごとく」「ごとき」「ごとし」是「ように」「ような」「ようだ」的文言形式：「ごとく」修飾動詞或形容詞（「雪のごとく白い」），「ごとき」修飾名詞（「夢のごとき日々」），「ごとし」放在句尾（「光陰矢のごとし」，光陰似箭）。前面接「Nの」或動詞，動詞常加「が」：「前述のごとく」（如前所述）、「見てきたかのごとく」（彷彿親眼見過似的）。「ごとき」不加「の」直接接名詞或代名詞時，表示輕視：「私ごとき」（像我這樣微不足道的人）、「新人ごとき」（區區一個新人）。"
+      "en": "ごとく, ごとき and ごとし are classical forms of ように, ような and ようだ: ごとく modifies a verb or adjective (雪のごとく白い), ごとき modifies a noun (夢のごとき日々) and ごとし ends a sentence (光陰矢のごとし, 'time flies like an arrow'). They follow Nの (前述のごとく, 'as stated above'), a dictionary-form verb + が (言うがごとく, 'as one says'), or a plain form + かの for 'as if' (見てきたかのごとく). ごとき directly after a noun or pronoun, without の, belittles it: 私ごとき ('a humble person like me'), 新人ごとき ('a mere newcomer').",
+      "zhHant": "「ごとく」「ごとき」「ごとし」是「ように」「ような」「ようだ」的文言形式：「ごとく」修飾動詞或形容詞（「雪のごとく白い」），「ごとき」修飾名詞（「夢のごとき日々」），「ごとし」放在句尾（「光陰矢のごとし」，光陰似箭）。前面接「Nの」、動詞辭書形加「が」（「言うがごとく」，如所說），或接「か＋の」表示『彷彿』（「見てきたかのごとく」，彷彿親眼見過似的）；「前述のごとく」則是「Nの」的例子（如前所述）。「ごとき」不加「の」直接接名詞或代名詞時，表示輕視：「私ごとき」（像我這樣微不足道的人）、「新人ごとき」（區區一個新人）。"
     },
     "notes": {
       "en": "They are written and literary; in conversation they survive only in set phrases such as 例のごとく ('as usual') and the humble 私ごときが…. かのようだ (N2) is the modern counterpart of かのごとく. The belittling ごとき sounds insulting when used of others (お前ごときに何がわかる), so use it about yourself when being modest. Chinese speakers will find 『如…』, 『猶如』 and 『區區』 close equivalents.",
@@ -599,8 +599,8 @@
     ],
     "order": [
       {
-        "prefix": "{皆様|みなさま}の{研究|けんきゅう}に",
-        "pieces": ["{少|すこ}し", "なりとも", "お{役|やく}に", "{立|た}てれば"],
+        "prefix": "{皆様|みなさま}の{研究|けんきゅう}の",
+        "pieces": ["{少|すこ}し", "なりとも", "お{役|やく}に{立|た}て", "れば"],
         "suffix": "{幸|さいわ}いです。",
         "en": "I would be glad if I could be of even a little help to your research.",
         "zhHant": "若能對各位的研究略有幫助，將是我的榮幸。"

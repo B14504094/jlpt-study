@@ -139,7 +139,10 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           const cards = { ...s.cards }
           const mistakes = { ...s.mistakes }
           for (const id of itemIds) {
-            cards[id] = review(cards[id], grade, today)
+            // A card moves on at most once per due date: a correct answer to a card that is not due
+            // (it was met earlier today, or is not yet due) only counts for the day and the mistakes.
+            const card = cards[id]
+            if (!(grade >= 3 && card && card.due > today)) cards[id] = review(card, grade, today)
             if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now() }
             else if (opts?.clearMistake) delete mistakes[id]
           }

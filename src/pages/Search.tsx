@@ -57,7 +57,7 @@ function Results({ all, query }: { all: AllData; query: string }) {
   }
   return (
     <div data-testid="search-results">
-      {result.more && <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">{t('search.more', { n: LIMIT })}</p>}
+      {result.more && <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('search.more', { n: LIMIT })}</p>}
       {result.grammar.length > 0 && (
         <>
           <SectionTitle>{t('search.grammar')}</SectionTitle>

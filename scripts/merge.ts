@@ -52,7 +52,7 @@ const allowPartial = process.argv.includes('--allow-partial')
 const lv = lower(level)
 const LESSON_SIZE = 20
 const KANJI_LESSON_SIZE = 10
-/** Words of the level shown under each kanji. */
+/** Words shown under each kanji: from the level first, then from the easier levels. */
 const MAX_COMPOUNDS = 6
 let incomplete = false
 
@@ -202,6 +202,13 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
     const notes = readJson<KanjiNotes>(notesFile)
     const vf = join(DATA, 'vocab', `${lv}.json`)
     const words = existsSync(vf) ? readJson<VocabItem[]>(vf) : []
+    // A kanji of this level often appears only in easier words (私 in the N5 word 私): take those too.
+    const easier = LEVELS.slice(0, LEVELS.indexOf(level))
+      .reverse()
+      .flatMap((l) => {
+        const f = join(DATA, 'vocab', `${lower(l)}.json`)
+        return existsSync(f) ? readJson<VocabItem[]>(f) : []
+      })
     const lessonCount = Math.max(1, Math.round(notes.kanji.length / KANJI_LESSON_SIZE))
     const kanji: Kanji[] = notes.kanji.map((n, i) => {
       const b = base.get(n.char)
@@ -216,7 +223,7 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         meanings: { en: n.en, zhHant: n.zh },
         strokes: b.strokes,
         radical: b.radical,
-        compounds: words.filter((w) => w.word.includes(n.char)).slice(0, MAX_COMPOUNDS).map((w) => w.id),
+        compounds: [...words, ...easier].filter((w) => w.word.includes(n.char)).slice(0, MAX_COMPOUNDS).map((w) => w.id),
       }
       if (n.tw) k.tw = n.tw
       if (n.note) k.note = n.note

@@ -5,6 +5,7 @@
  * every conjugated form shown or asked anywhere in the app (reference page,
  * word pages, drill, checkpoints). It is a pure function with no dependencies.
  */
+import { NO_POTENTIAL_BY_READING } from './noPotential.ts'
 
 /** 1 = 五段 (Group 1), 2 = 一段 (Group 2), 3 = する / 来る (Group 3). */
 export type VerbGroup = 1 | 2 | 3
@@ -353,6 +354,8 @@ const SERARERU: ReadonlySet<string> = new Set(['罰する', '達する', '察す
 const SANAI: ReadonlySet<string> = new Set(['適する', '属する', '即する', '反する', '害する', '有する', '要する', '称する', '制する'])
 
 function irregular(p: Written, form: VerbForm): Conjugated | null {
+  // 〜ずる verbs (信ずる) are サ変 verbs: they conjugate like their 〜じる twins, not as 信ずる + する.
+  if (p.word.endsWith('ずる') && p.reading.endsWith('ずる')) return zuru(p, form)
   if (p.reading.endsWith('くる') && (p.word.endsWith('来る') || p.word.endsWith('くる'))) {
     const [ku, tail] = KURU[form]
     const head = p.word.slice(0, -2)
@@ -473,9 +476,15 @@ export function conjugate(word: string, reading: string, group: ConjGroup, form:
   return group === 'i' ? iAdjective(p, form) : naAdjective(p, form)
 }
 
-/** Is this form of the word actually used? (False for the passive of できる, the potential of 分かる …) */
-export function isUsedForm(word: string, form: ConjForm): boolean {
-  return !(isVerbForm(form) && UNUSED_FORMS[word]?.includes(form))
+/**
+ * Is this form of the word actually used? (False for the passive of できる, the potential of 分かる …)
+ * Pass the reading too: the potential of 降る (ふる) is not used, and 開く (あく) has none while
+ * 開く (ひらく) has 開ける.
+ */
+export function isUsedForm(word: string, form: ConjForm, reading?: string): boolean {
+  if (!isVerbForm(form)) return true
+  if (UNUSED_FORMS[word]?.includes(form)) return false
+  return !(form === 'potential' && reading !== undefined && NO_POTENTIAL_BY_READING.has(`${word}|${reading}`))
 }
 
 /** Every form of a word, in teaching order. Forms that do not exist are left out. */

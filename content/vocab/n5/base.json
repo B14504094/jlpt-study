@@ -2124,7 +2124,7 @@
   },
   {
     "id": "n5-v-0137",
-    "word": "終る",
+    "word": "終わる",
     "reading": "おわる",
     "pos": [
       "v5",
@@ -8599,8 +8599,10 @@
     "word": "暇",
     "reading": "ひま",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "spare time",
       "free time",
@@ -9385,7 +9387,7 @@
   },
   {
     "id": "n5-v-0617",
-    "word": "曲る",
+    "word": "曲がる",
     "reading": "まがる",
     "pos": [
       "v5",

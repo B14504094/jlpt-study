@@ -7,6 +7,7 @@ import {
   BLANK,
   type CheckpointData,
   type GrammarPoint,
+  type Kanji,
   type Level,
   type Paraphrase,
   type Usage,
@@ -43,6 +44,8 @@ export interface LevelContent {
   vocab: readonly VocabItem[]
   grammar: readonly GrammarPoint[]
   checkpoint: CheckpointData | null
+  /** Kanji of this level and the easier ones: their readings give kanji-writing questions per-kanji homophones. */
+  kanji?: readonly Kanji[]
 }
 
 export type SectionCounts = Record<Exclude<SectionId, 'reading'>, number> & { reading: number }
@@ -70,10 +73,9 @@ const VOICED: Record<string, string> = {
 const UNVOICED: Record<string, string> = Object.fromEntries(Object.entries(VOICED).map(([a, b]) => [b, a]))
 const LONG_O = 'おこそとのほもよろごぞどぼぽょ'
 const LONG_U = 'うくすつぬふむゆるぐずぶぷゅ'
-const DOUBLES = 'かきくけこさしすせそたちつてとぱぴぷぺぽ'
 const SWAPS: [string, string][] = [['ょ', 'ゅ'], ['ゅ', 'ょ'], ['じ', 'ち'], ['つ', 'す'], ['し', 'ち'], ['え', 'い'], ['ば', 'ま'], ['な', 'ら']]
 
-/** Plausible wrong readings of a kana string: voicing, vowel length, small っ, look-alike kana. */
+/** Plausible wrong readings of a kana string: voicing, vowel length, a missing small っ, look-alike kana. */
 export function mutateReading(reading: string): string[] {
   const out = new Set<string>()
   const chars = [...reading]
@@ -87,13 +89,14 @@ export function mutateReading(reading: string): string[] {
     const prev = chars[i - 1]
     // long vowel removed / added
     if (ch === 'う' && prev && (LONG_O.includes(prev) || LONG_U.includes(prev))) put([...chars.slice(0, i), ...chars.slice(i + 1)])
-    if ((LONG_O.includes(ch) || LONG_U.includes(ch)) && chars[i + 1] !== 'う' && ch !== 'う') {
+    // A long vowel is only added where a reading can really have one: after ゃ / ゅ / ょ, or to a
+    // one-kana reading (こ → こう). Elsewhere it would fall inside a kanji's reading (がつ → がつう).
+    if (chars[i + 1] !== 'う' && ch !== 'う' && ('ゃゅょ'.includes(ch) || (chars.length === 1 && (LONG_O.includes(ch) || LONG_U.includes(ch))))) {
       put([...chars.slice(0, i + 1), 'う', ...chars.slice(i + 1)])
     }
     if (ch === 'い' && prev && 'えけせてねへめれげぜでべ'.includes(prev)) put([...chars.slice(0, i), ...chars.slice(i + 1)])
-    // small っ removed / added
+    // small っ removed (never added: a stray っ makes an impossible shape such as れきっし)
     if (ch === 'っ') put([...chars.slice(0, i), ...chars.slice(i + 1)])
-    if (i > 0 && DOUBLES.includes(ch) && prev !== 'っ' && prev !== 'ん') put([...chars.slice(0, i), 'っ', ...chars.slice(i)])
     if (ch === 'ん' && chars.length > 2) put([...chars.slice(0, i), ...chars.slice(i + 1)])
     for (const [a, b] of SWAPS) if (ch === a) put([...chars.slice(0, i), b, ...chars.slice(i + 1)])
   })
@@ -228,6 +231,86 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
   }
 }
 
+// ---------- readings of single kanji ----------
+
+const VOICE_OF: Record<string, string> = { ...VOICED, ち: 'ぢ', つ: 'づ' }
+
+/** A reading and the forms it takes inside a word: voiced first kana (かい → がい), small っ for つ / く / ち / き. */
+function readingForms(r: string): string[] {
+  const out = new Set<string>([r])
+  const first = VOICE_OF[r[0]]
+  if (first) out.add(first + r.slice(1))
+  if (r.length >= 2 && 'つくちき'.includes(r[r.length - 1])) {
+    const s = r.slice(0, -1) + 'っ'
+    out.add(s)
+    if (first) out.add(first + s.slice(1))
+  }
+  return [...out]
+}
+
+const kata2hira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+
+/** kanji → every form of its on / kun readings in kana (okurigana dropped: た.かい → た, たか). */
+export function kanjiReadingTable(kanji: readonly Kanji[]): Map<string, Set<string>> {
+  const table = new Map<string, Set<string>>()
+  for (const k of kanji) {
+    const set = table.get(k.char) ?? new Set<string>()
+    for (const o of k.on) for (const f of readingForms(kata2hira(o).replace(/-/g, ''))) set.add(f)
+    for (const u of k.kun) {
+      const [stem] = kata2hira(u).replace(/-/g, '').split('.')
+      if (stem) for (const f of readingForms(stem)) set.add(f)
+    }
+    table.set(k.char, set)
+  }
+  return table
+}
+
+/**
+ * Split the reading of a kanji run into the part of each kanji ({宿題|しゅくだい} → しゅく, だい), using
+ * the readings of the kanji table; a kanji that is not in the table takes what is left over.
+ * Undefined when no split fits.
+ */
+export function splitReading(base: string, rt: string, table: ReadonlyMap<string, ReadonlySet<string>>): string[] | undefined {
+  const chars = [...base]
+  const go = (i: number, at: number): string[] | undefined => {
+    if (i === chars.length) return at === rt.length ? [] : undefined
+    const known = table.get(chars[i])
+    const rest = chars.length - i - 1
+    if (known) {
+      for (const form of [...known].sort((a, b) => b.length - a.length)) {
+        if (rt.startsWith(form, at) && rt.length - at - form.length >= rest) {
+          const tail = go(i + 1, at + form.length)
+          if (tail) return [form, ...tail]
+        }
+      }
+      return undefined
+    }
+    for (let len = 1; len <= 4 && at + len + rest <= rt.length; len++) {
+      const tail = go(i + 1, at + len)
+      if (tail) return [rt.slice(at, at + len), ...tail]
+    }
+    return undefined
+  }
+  return go(0, 0)
+}
+
+/** kana reading → kanji of the table that have it. */
+function kanjiByReading(table: ReadonlyMap<string, ReadonlySet<string>>): Map<string, string[]> {
+  const out = new Map<string, string[]>()
+  for (const [char, forms] of table) for (const f of forms) out.set(f, [...(out.get(f) ?? []), char])
+  return out
+}
+
+const tableCache = new WeakMap<readonly Kanji[], { table: Map<string, Set<string>>; byReading: Map<string, string[]> }>()
+function tablesOf(kanji: readonly Kanji[]) {
+  let t = tableCache.get(kanji)
+  if (!t) {
+    const table = kanjiReadingTable(kanji)
+    tableCache.set(kanji, (t = { table, byReading: kanjiByReading(table) }))
+  }
+  return t
+}
+
 /** Different words that sound the same and that the sentence plainly separates (pairs written both ways). */
 const HOMOPHONE_ALLOW = new Set(
   [['橋', '箸'], ['神', '紙'], ['神', '髪'], ['紙', '髪'], ['雨', '飴'], ['花', '鼻'], ['歯', '葉'], ['木', '気'], ['日', '火'], ['目', '芽']].flatMap(
@@ -240,19 +323,31 @@ export function kanjiWritingQuestion(
   kanjiPool: readonly string[],
   sameReading: ReadonlyMap<string, string[]>,
   rng: Rng,
+  kanji?: readonly Kanji[],
+  /** A kanji the question is about (kanji drill): at least two wrong options replace it. */
+  drilled?: string,
 ): McQuestion | undefined {
   const t = findTarget(v)
   if (!t) return undefined
   const surface = segsText(t.mid)
   const positions = [...surface].map((c, i) => (KANJI_RE.test(c) ? i : -1)).filter((i) => i >= 0)
   if (positions.length === 0 || kanjiPool.length < 8) return undefined
-  // Reading of each single-kanji ruby group, so homophone kanji can be offered first.
+  // Reading of each kanji, so homophone kanji can be offered first: a single-kanji ruby group has it
+  // directly, a compound ({宿題|しゅくだい}) is split per kanji with the readings of the kanji table.
   const readingAt = new Map<number, string>()
+  const tables = kanji && kanji.length ? tablesOf(kanji) : undefined
   let offset = 0
   for (const s of t.mid) {
-    if (s.rt !== undefined && [...s.base].length === 1) readingAt.set(offset, s.rt)
-    offset += [...s.base].length
+    const len = [...s.base].length
+    if (s.rt !== undefined && len === 1) readingAt.set(offset, s.rt)
+    else if (s.rt !== undefined && tables) {
+      const parts = splitReading(s.base, s.rt, tables.table)
+      if (parts) parts.forEach((p, j) => readingAt.set(offset + j, p))
+    }
+    offset += len
   }
+  const homophonesOfReading = (r: string): string[] => [...new Set([...(sameReading.get(r) ?? []), ...(tables?.byReading.get(r) ?? [])])]
+  const drilledPositions = drilled ? positions.filter((p) => [...surface][p] === drilled) : []
   // Other spellings of the same word are no mistakes: the item's alt and the spellings of other
   // vocabulary items with the same reading (測る 計る 量る, 初め 始め, 町 街).
   const word = bareOf(v.word)
@@ -269,16 +364,23 @@ export function kanjiWritingQuestion(
   }
   const wrong = new Set<string>()
   let guard = 0
-  while (wrong.size < 3 && guard++ < 200) {
-    const pos = positions[Math.floor(rng() * positions.length)]
+  let onDrilled = 0
+  while (wrong.size < 3 && guard++ < 300) {
+    // The drilled kanji itself is replaced in at least two of the three wrong options.
+    const forced = drilledPositions.length > 0 && onDrilled < 2
+    const pos = forced ? drilledPositions[Math.floor(rng() * drilledPositions.length)] : positions[Math.floor(rng() * positions.length)]
     const chars = [...surface]
-    const homophones = (sameReading.get(readingAt.get(pos) ?? '') ?? []).filter((k) => k !== chars[pos])
-    const source = homophones.length && rng() < 0.7 ? homophones : kanjiPool
+    const homophones = homophonesOfReading(readingAt.get(pos) ?? '').filter((k) => k !== chars[pos])
+    // With three or more kanji of the same reading, never a random kanji (unless they run out).
+    const useHomophones = homophones.length >= 3 ? guard <= 150 : homophones.length > 0 && rng() < 0.7
+    const source = useHomophones ? homophones : kanjiPool
     const replacement = source[Math.floor(rng() * source.length)]
     if (replacement === chars[pos]) continue
     chars[pos] = replacement
     if (isOtherSpelling(chars, pos)) continue
+    const before = wrong.size
     wrong.add(chars.join(''))
+    if (forced && wrong.size > before) onDrilled++
   }
   if (wrong.size < 3) return undefined
   const arranged = arrange(surface, [...wrong], rng)
@@ -319,7 +421,7 @@ export function contextQuestion(v: VocabItem, pool: readonly VocabItem[], rng: R
   if (!t || segsText(t.mid) !== v.example.target) return undefined
   // The sentence must read the word as listed (not 百円玉 だま for 玉 たま), or the option shows the wrong reading.
   if (!acceptedTargetReadings(v, v.example.target).has(segsReading(t.mid))) return undefined
-  const distractors = pickDistractors(v, pool, 3, rng, { differentTopic: true })
+  const distractors = pickDistractors(v, pool, 3, rng, { differentTopic: true, sameClass: true })
   if (distractors.length < 3) return undefined
   const arranged = arrange(v, distractors, rng)
   return {
@@ -427,7 +529,7 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
 
   const kanjiPool = [...kanjiCounts(vocab).keys()]
   const homophones = homophoneKanji(vocab)
-  take(kanjiWords, counts.kanjiWriting, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng))
+  take(kanjiWords, counts.kanjiWriting, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng, content.kanji))
 
   for (const w of sample(checkpoint?.wordFormation ?? [], counts.wordFormation, rng)) out.push(wordFormationQuestion(w, rng))
 

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
-import type { Kanji, TopicBlock, TopicQuiz } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import type { Kanji, Localized, TopicBlock, TopicQuiz } from '../data/schema.ts'
+import { useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { Ja } from './Ja.tsx'
@@ -71,10 +71,10 @@ export function StrokeOrder({ paths, size = 168, label }: { paths: readonly stri
         <button type="button" className="font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setRun((r) => r + 1)} data-testid="stroke-replay">
           {t('stroke.replay')}
         </button>
-        <button type="button" className="text-slate-500 dark:text-slate-400" onClick={() => setNumbers(!numbers)} aria-pressed={numbers}>
+        <button type="button" className="text-slate-600 dark:text-slate-400" onClick={() => setNumbers(!numbers)} aria-pressed={numbers}>
           {t(numbers ? 'stroke.hideNumbers' : 'stroke.showNumbers')}
         </button>
-        <span className="text-slate-500 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>
+        <span className="text-slate-600 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>
       </figcaption>
     </figure>
   )
@@ -138,6 +138,8 @@ const cellClass = 'border border-slate-200 px-2 py-1.5 align-top dark:border-sla
 
 /** One block of a topic page: text, examples, table, word list, dialogue or pitch accent. */
 export function TopicBlockView({ block }: { block: TopicBlock }) {
+  const lang = useLang()
+  const pick = (x: Localized) => (lang === 'en' ? x.en : x.zhHant)
   switch (block.type) {
     case 'text':
       return <Loc text={block.text} block className="whitespace-pre-line leading-relaxed" />
@@ -156,9 +158,11 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
           ))}
         </ul>
       )
-    case 'table':
+    case 'table': {
+      // The wrapper scrolls sideways on a phone, so it must be reachable and named for keyboard users.
+      const tableLabel = block.caption ? pick(block.caption) : block.head.map(pick).join(' / ')
       return (
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={tableLabel}>
           <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : ''}`}>
             {block.caption && (
               <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
@@ -188,6 +192,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
           </table>
         </div>
       )
+    }
     case 'terms':
       return (
         <dl className="grid gap-1.5">
@@ -199,7 +204,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
               </dt>
               <dd className="min-w-0 flex-1 basis-40">
                 <Loc text={it.meaning} />
-                {it.note && <Loc text={it.note} block className="text-sm text-slate-500 dark:text-slate-400" />}
+                {it.note && <Loc text={it.note} block className="text-sm text-slate-600 dark:text-slate-400" />}
               </dd>
             </div>
           ))}
@@ -210,7 +215,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
         <div className="grid gap-2 rounded-xl border border-slate-200 p-3 dark:border-slate-700">
           {block.lines.map((l, i) => (
             <div key={i} className="flex items-start gap-2">
-              <Ja text={l.speaker} className="w-14 shrink-0 pt-1 text-sm font-semibold text-slate-500 dark:text-slate-400" />
+              <Ja text={l.speaker} className="w-14 shrink-0 pt-1 text-sm font-semibold text-slate-600 dark:text-slate-400" />
               <div className="min-w-0 flex-1">
                 <Ja text={l.ja} block className="text-lg leading-loose" />
                 <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
@@ -251,7 +256,7 @@ export function KanjiRow({ kanji }: { kanji: Kanji }) {
       </span>
       <div className="min-w-0 flex-1">
         <Loc text={kanjiMeaning(kanji)} block className="font-semibold" />
-        <div lang="ja" className="truncate text-sm text-slate-500 dark:text-slate-400">
+        <div lang="ja" className="truncate text-sm text-slate-600 dark:text-slate-400">
           {readings}
         </div>
       </div>
@@ -266,7 +271,7 @@ export function QuizRow({ quiz, to, title }: { quiz: TopicQuiz; to: string; titl
       to={to}
       className="block rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
     >
-      <div className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{title}</div>
+      <div className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{title}</div>
       {quiz.ask && <Loc text={quiz.ask} block className="mt-1 font-medium" />}
       {quiz.ja && <Ja text={quiz.ja} block className="mt-1 text-lg leading-loose" />}
       <Loc text={quiz.explain} block className="mt-1 text-sm text-slate-600 dark:text-slate-300" />

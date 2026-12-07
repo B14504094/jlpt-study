@@ -1759,8 +1759,7 @@
     "en": [
       "parent",
       "parents",
-      "mother and father",
-      "key"
+      "mother and father"
     ],
     "hint": "a parent",
     "jmdictId": "1365040"
@@ -4595,8 +4594,11 @@
     "word": "下宿",
     "reading": "げしゅく",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vi"
     ],
+    "verbGroup": 3,
     "en": [
       "boarding house",
       "lodging house",
@@ -4759,7 +4761,7 @@
     "reading": "おる",
     "pos": [
       "v5",
-      "vt"
+      "vi"
     ],
     "verbGroup": 1,
     "en": [

@@ -12,9 +12,9 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 ## Summary
 
-**27 critical, 108 major, 499 minor findings.**
+**27 critical, 110 major, 518 minor findings.**
 
-Fixed so far (ticked below): 27 critical, 19 major, 0 minor.
+Fixed so far (ticked below): 27 critical, 107 major, 1 minor.
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@ Fixed so far (ticked below): 27 critical, 19 major, 0 minor.
 | Credits and licences | all | 24 sources | 0 critical · 0 major · 5 minor | 0.0 % | Pass |
 | Originality spot check | all | 12 searches | 0 critical · 0 major · 0 minor | 0.0 % | Pass |
 | Second review (REVIEW-antigravity.md), merged | all | 60 findings | 1 critical · 16 major · 35 minor | – | Fix before launch |
+| Second review, part 2 (REVIEW-antigravity-2.md), merged | all | 30 findings | 0 critical · 2 major · 19 minor | – | Fix before launch (major only) |
 
 Error rate = items with at least one confirmed critical or major finding ÷ items checked. Verdict: *Pass* = nothing critical or major; *Fix before launch* = critical or major findings, at most 3 % of items; *Fail* = more than 3 % of items have a critical or major finding. Severity: **critical** = wrong Japanese, a wrong answer key (or two correct options), or a broken feature; **major** = something a teacher, editor or engineer would insist on fixing; **minor** = polish.
 
@@ -260,288 +261,348 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 3.
 
-## Major findings (108)
+## Major findings (110)
 
 ### Grammar points · N3
 
-- [ ] **M-001** `content/grammar/n3/lesson-02.json › n3-g-008 › order[0]`
+- [x] **M-001** `content/grammar/n3/lesson-02.json › n3-g-008 › order[0]`
   - Problem: The order exercise (prefix ちょうど晩ご飯を, pieces 食べて／いる／ところへ／父が, suffix 帰ってきました。) has a second correct order: 父が／食べて／いる／ところへ gives ちょうど晩ご飯を父が食べているところへ帰ってきました。, which is grammatical Japanese ('I came home just as Father was eating dinner'). The movable phrase 父が is not locked in place.
   - Fix: Make the last piece unmovable: prefix "ちょうど{晩|ばん}ご{飯|はん}を", pieces ["{食|た}べて", "いる", "ところ", "へ"], suffix "{父|ちち}が{帰|かえ}ってきました。" (en and zhHant unchanged).
   - Second check (was critical): The alternative is grammatical but changes who eats; the translation contradicts it.
-- [ ] **M-002** `content/grammar/n3/lesson-04.json › n3-g-026 › order[0]`
+  - Fixed: Batch 4.
+- [x] **M-002** `content/grammar/n3/lesson-04.json › n3-g-026 › order[0]`
   - Problem: Two orders are correct. With prefix 「一人では無理でも、」 and suffix 「できることがあります。」, the order 協力する／から／こそ／みんなで gives 「一人では無理でも、協力するからこそみんなでできることがあります。」, which is natural Japanese with the same meaning as the stored order みんなで／協力する／から／こそ.
   - Fix: Move みんなで into the prefix so the order is fixed: prefix "{一人|ひとり}では{無理|むり}でも、みんなで", pieces ["{協力|きょうりょく}する", "から", "こそ", "できること"], suffix "があります。".
   - Second check (was critical): The alternative is grammatical but less natural.
-- [ ] **M-003** `content/grammar/n3/lesson-05.json › n3-g-032 › formation`
+  - Fixed: Batch 4.
+- [x] **M-003** `content/grammar/n3/lesson-05.json › n3-g-032 › formation`
   - Problem: The formation says 「Vない形 + ないわけにはいかない」. Vない形 already ends in ない (行かない), so this builds 行かないない. The correct rule is Vない形 + わけにはいかない (行かないわけにはいかない), as the explanation and example 4 show.
   - Fix: Change the formation to 「V辞書形 + わけにはいかない／Vない形 + わけにはいかない」.
   - Second check (was critical): Formation typo; the explanation and examples are correct.
-- [ ] **M-004** `content/grammar/n3/lesson-10.json › n3-g-067 › formation`
+  - Fixed: Batch 4.
+- [x] **M-004** `content/grammar/n3/lesson-10.json › n3-g-067 › formation`
   - Problem: The formation "V辞書形／い形容詞／な形容詞 + な + ものだ（当然）" reads as if な attaches after verbs and い-adjectives too (e.g. 食べるなものだ, which looks like the prohibition 食べるな). Only な-adjectives take な before ものだ.
   - Fix: Change "V辞書形／い形容詞／な形容詞 + な + ものだ（当然）" to "V辞書形／い形容詞 + ものだ；な形容詞 + な + ものだ（当然）".
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Grammar points · N2
 
-- [ ] **M-005** `content/grammar/n2/lesson-04.json › n2-g-031 › fill[1].options`
+- [x] **M-005** `content/grammar/n2/lesson-04.json › n2-g-031 › fill[1].options`
   - Problem: Fill 2 (応援していたチームが…負けてしまい、（　）限りだ。) has two correct options: 残念な (answer) and 残念の. 残念の限りだ is a real, common phrase (like 遺憾の限り) and the point's own formation line allows 'N + の + 限りだ'.
   - Fix: Replace the distractor {残念|ざんねん}の with {残念|ざんねん}で, so options become ["{残念|ざんねん}だ", "{残念|ざんねん}で", "{残念|ざんねん}に", "{残念|ざんねん}な"] (answer stays 3).
   - Second check (was critical): 残念の限り is uncommon but attested and the formation line allows Nの限り; the distractor should be changed.
-- [ ] **M-006** `content/grammar/n2/lesson-06.json › n2-g-044 › order[0]`
+  - Fixed: Batch 4.
+- [x] **M-006** `content/grammar/n2/lesson-06.json › n2-g-044 › order[0]`
   - Problem: A second order is also correct Japanese: 決定は｜文句を｜言った｜ところで gives 「会議が終わってから決定は文句を言ったところで変わらない。」, which is grammatical and natural (決定 as topic, then 文句を言ったところで変わらない). The stored order is therefore not the only possible one.
   - Fix: Move 決定は into the fixed text so only one order remains: prefix "{会議|かいぎ}が{終|お}わってから{文句|もんく}を", pieces ["{言|い}った", "ところで", "{決定|けってい}は", "{変|か}わらない"], suffix "。".
   - Second check (was critical): The alternative order is grammatical but awkward.
-- [ ] **M-007** `content/grammar/n2/lesson-08.json › n2-g-063 › order[0]`
+  - Fixed: Batch 4.
+- [x] **M-007** `content/grammar/n2/lesson-08.json › n2-g-063 › order[0]`
   - Problem: A second order is also acceptable Japanese: 彼は + やる気が + 返事の + 仕方 + からして + 感じられません。 (彼はやる気が返事の仕方からして感じられません。) has the same meaning as the stored order 彼は返事の仕方からしてやる気が感じられません。, so the 'only one order' rule is broken and a correct answer could be marked wrong.
   - Fix: Keep the sentence but change the last piece and suffix so やる気 cannot move: pieces ["{返事|へんじ}の", "{仕方|しかた}", "からして", "やる{気|き}"], suffix "が{感|かん}じられません。" (prefix, en and zhHant unchanged).
   - Second check: Checked by the main reviewer.
-- [ ] **M-008** `content/grammar/n2/lesson-09.json › n2-g-064 › fill[1]`
+  - Fixed: Batch 4.
+- [x] **M-008** `content/grammar/n2/lesson-09.json › n2-g-064 › fill[1]`
   - Problem: The sentence 「給料の引き上げを（　）話し合いは、結局まとまらなかった。」 has no comma after the blank, so めぐって (and also めぐり) gives a grammatical, sensible sentence (「給料の引き上げをめぐって話し合いは、結局まとまらなかった」), not only the keyed めぐる. The question therefore has more than one correct option.
   - Fix: Make the blank a noun modifier only, e.g. change ja to 「これは給料の引き上げを（　）話し合いの記録です。」 (furigana 「これは{給料|きゅうりょう}の{引|ひ}き{上|あ}げを（　）{話|はな}し{合|あ}いの{記録|きろく}です。」, en 'This is a record of the talks over the pay raise.', zhHant 「這是關於調漲薪水的協商紀錄。」), keeping options めぐって／めぐる／めぐり／めぐれ and answer 1.
   - Second check (was critical): めぐって without a comma reads awkwardly; still a second plausible option.
-- [ ] **M-009** `content/grammar/n2/lesson-17.json › n2-g-128 › fill[1].options`
+  - Fixed: Batch 4.
+- [x] **M-009** `content/grammar/n2/lesson-17.json › n2-g-128 › fill[1].options`
   - Problem: In 参加費は、一人（　）千円です。 two options are correct: につき (answer) and について. JMdict lists について with the sense 'per; for every', and 一人について千円 is grammatical and sensible, so the question has two correct answers. The lesson notes even teach について only as 'about'.
   - Fix: Replace the option について (index 2) with a clearly wrong one: options ["によって", "にとって", "にわたって", "につき"], answer stays 3. Optionally add to notes that について can also mean 'per' in some contexts.
   - Second check (was critical): について for 'per' is dated and rare; still a defensible second answer.
+  - Fixed: Batch 4.
 ### Grammar points · N1
 
-- [ ] **M-010** `content/grammar/n1/lesson-01.json › n1-g-004 › order[0]`
+- [x] **M-010** `content/grammar/n1/lesson-01.json › n1-g-004 › order[0]`
   - Problem: The order exercise has a second correct order. With prefix うちの新人は、 and suffix してくる。, the order 同じ / 質問を / 説明した / そばから gives 「うちの新人は、同じ質問を説明したそばからしてくる。」, which is grammatical and means the same thing (the new hire asks the same question right after being given the explanation), because 同じ質問を can be the object of してくる. The stored order is 説明した / そばから / 同じ / 質問を.
   - Fix: Make the pieces non-movable by putting the object in the prefix and splitting inside the verb phrase. Set prefix to 「うちの{新人|しんじん}は、{同|おな}じ{質問|しつもん}を」, pieces to ["{説明|せつめい}した", "そばから", "何度も", "し"] and suffix to 「てくる。」, or otherwise remove the freely movable 「同じ質問を」 piece.
   - Second check (was critical): The alternative order needs a comma to read naturally; less likely to be picked.
-- [ ] **M-011** `content/grammar/n1/lesson-02.json › n1-g-013 › explanation.en / explanation.zhHant`
+  - Fixed: Batch 4.
+- [x] **M-011** `content/grammar/n1/lesson-02.json › n1-g-013 › explanation.en / explanation.zhHant`
   - Problem: The explanation reverses the roles of A and B. It says 'you do B and use the occasion to accomplish A', but its own example (買い物がてら、新しくできた公園を見てきた, glossed 'I went shopping and took a look at the new park while I was at it') and every example translation treat A (散歩, 出張, 送り, 買い物) as the main outing and B as the extra thing done on the way. The Chinese has the same reversal (「表示做B的時候，順便也達成A這個目的」).
   - Fix: In en change 'says that you do B and use the occasion to accomplish A at the same time, typically on an outing' to 'says that while doing A (an outing or errand), you also take the chance to do B'. In zhHant change 「表示做B的時候，順便也達成A這個目的，多半是出門的場合」 to 「表示在做A（出門、辦事）的同時，順便也做B」.
   - Second check: Checked by the main reviewer.
-- [ ] **M-012** `content/grammar/n1/lesson-05.json › n1-g-035 › formation`
+  - Fixed: Batch 4.
+- [x] **M-012** `content/grammar/n1/lesson-05.json › n1-g-035 › formation`
   - Problem: The formation says 「Vない形 + ないとも限らない」. Across the site 「Vない形」 means the complete ない-form (e.g. 起こらない), so this rule would build 起こらないないとも限らない, with ない twice.
   - Fix: Change 「Vない形 + ないとも限らない（N + でないとも限らない）」 to 「Vない形 + とも限らない（N + でないとも限らない）」.
   - Second check: Checked by the main reviewer.
-- [ ] **M-013** `content/grammar/n1/lesson-14.json › n1-g-110 › order[0]`
+  - Fixed: Batch 4.
+- [x] **M-013** `content/grammar/n1/lesson-14.json › n1-g-110 › order[0]`
   - Problem: The order item has two correct orders. Besides [少し, なりとも, お役に, 立てれば], the order [お役に, 少し, なりとも, 立てれば] gives 皆様の研究にお役に少しなりとも立てれば幸いです, which is just as grammatical, because 少しなりとも can stand before 立てれば. The prefix 研究に followed by お役に also reads awkwardly; 研究のお役に立てれば is the natural collocation.
   - Fix: Change prefix to "{皆様|みなさま}の{研究|けんきゅう}の", pieces to ["{少|すこ}し", "なりとも", "お{役|やく}に{立|た}て", "れば"], and keep suffix "{幸|さいわ}いです。". Splitting 立て｜れば leaves only one valid order.
   - Second check (was critical): The alternative order is grammatical but less natural than the keyed one.
-- [ ] **M-014** `content/grammar/n1/lesson-14.json › n1-g-107 › explanation (en, zhHant) and formation`
+  - Fixed: Batch 4.
+- [x] **M-014** `content/grammar/n1/lesson-14.json › n1-g-107 › explanation (en, zhHant) and formation`
   - Problem: The explanation says the forms 'follow Nの or a verb, often with が', but both examples given (前述のごとく, 見てきたかのごとく) contain no verb + が. The real patterns are Nの, dictionary-form verb + が (言うがごとく), and plain form + かの (見てきたかのごとく). The formation 'V普通形（が）' also wrongly suggests a past plain form can take が.
   - Fix: en: replace "They follow Nの or a verb, often with が: 前述のごとく ('as stated above'), 見てきたかのごとく ('as if one had seen it')." with "They follow Nの (前述のごとく, 'as stated above'), a dictionary-form verb + が (言うがごとく, 'as one says'), or a plain form + かの for 'as if' (見てきたかのごとく)." zhHant: replace "前面接「Nの」或動詞，動詞常加「が」：「前述のごとく」（如前所述）、「見てきたかのごとく」（彷彿親眼見過似的）。" with "前面接「Nの」、動詞辭書形加「が」（「言うがごとく」，如所說），或接「か＋の」表示『彷彿』（「見てきたかのごとく」，彷彿親眼見過似的）；「前述のごとく」則是「Nの」的例子（如前所述）。" formation: replace "Nの／V普通形（が）+ ごとく" with "Nの／V辞書形+が／普通形+かの + ごとく".
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Topic pages · N5
 
-- [ ] **M-015** `content/topics/confusables/n5.json › lookalike-kanji › sections[1].blocks[0].text.zhHant`
+- [x] **M-015** `content/topics/confusables/n5.json › lookalike-kanji › sections[1].blocks[0].text.zhHant`
   - Problem: The Chinese ends with 「只要注意「万」就是台灣的『萬』」, which the English does not say (English: the same small details matter in Japanese), and which reads as an unexplained, confusing instruction.
   - Fix: Replace 「懂中文的人對這些字都很熟悉，只要注意「{万|まん}」就是台灣的『萬』。」 with 「懂中文的人對這些字都很熟悉，但同樣的小細節在日語裡也很重要。」
   - Second check: Checked by the main reviewer.
-- [ ] **M-016** `content/topics/pronunciation/n5.json › n › blocks[2].rows[0][3].en`
+  - Fixed: Batch 4.
+- [x] **M-016** `content/topics/pronunciation/n5.json › n › blocks[2].rows[0][3].en`
   - Problem: きねん is glossed "anniversary" in English, but 記念（きねん） means commemoration / remembrance (JMdict and the site's own entry n3-v-0712: "commemoration, celebration, remembrance"); "anniversary" is 記念日. The Chinese cell correctly says 紀念, so the two languages also disagree.
   - Fix: Change the en cell "anniversary" to "commemoration" (zhHant "紀念" stays).
   - Second check: JMdict 記念 = commemoration; anniversary is 記念日. en/zh disagree.
-- [ ] **M-017** `content/topics/pronunciation/n5.json › n5-q-pronunciation-08 › explain.en`
+  - Fixed: Batch 4.
+- [x] **M-017** `content/topics/pronunciation/n5.json › n5-q-pronunciation-08 › explain.en`
   - Problem: The explanation glosses きねん as "anniversary": "With three beats it would be きねん, \"anniversary\"." 記念（きねん） means commemoration; "anniversary" is 記念日. The Chinese explanation correctly says 紀念.
   - Fix: Change "With three beats it would be きねん, \"anniversary\"." to "With three beats it would be きねん, \"commemoration\"."
   - Second check: Same error in the quiz explanation.
-- [ ] **M-018** `content/topics/transitivity/n5.json › n5-q-transitivity-03 › options[1]`
+  - Fixed: Batch 4.
+- [x] **M-018** `content/topics/transitivity/n5.json › n5-q-transitivity-03 › options[1]`
   - Problem: The distractor {開|あ}きましょう is wrong only while its furigana is visible. With the furigana setting on 'hidden' or 'tap' the learner sees 窓を開きましょう, which a reader takes as ひらきましょう; 開く（ひらく） is transitive (JMdict vt; the site's own n4-v-0130 'to open / 打開'), so 暑いですから、窓を開きましょう。 is a correct sentence and the question has two right options, while the explanation says 開く cannot take を.
   - Fix: Write this distractor in kana so that it can only be あく: change options[1] "{開|あ}きましょう" to "あきましょう".
   - Second check: With furigana hidden 開きましょう reads as ひらきましょう (vt), a correct answer; kana fixes it.
-- [ ] **M-019** `content/topics/transitivity/n5.json › choosing › blocks[2].text`
+  - Fixed: Batch 4.
+- [x] **M-019** `content/topics/transitivity/n5.json › choosing › blocks[2].text`
   - Problem: "A request always needs the transitive verb" (請別人做事時一定用他動詞) is false as a rule: requests with intransitive verbs from this page's own table are normal Japanese (入ってください, 並んでください, 止まってください, 出てください). The rule only holds when you ask someone to do something to a thing.
   - Fix: text.en: change "A request always needs the transitive verb, because you are asking someone to act: {窓|まど}を{開|あ}けてください, never {窓|まど}が{開|あ}いてください." to "When you ask someone to do something to a thing, use the transitive verb, because you are asking that person to act: {窓|まど}を{開|あ}けてください, never {窓|まど}が{開|あ}いてください. (Asking a person to move is different: {入|はい}ってください, \"please come in\", uses the intransitive verb.)" text.zhHant: change "請別人做事時一定用他動詞，因為是要對方動手：「{窓|まど}を{開|あ}けてください」，不能說「{窓|まど}が{開|あ}いてください」。" to "請別人對某個東西做動作時，要用他動詞，因為是要對方動手：「{窓|まど}を{開|あ}けてください」，不能說「{窓|まど}が{開|あ}いてください」。（請對方自己移動時則用自動詞：「{入|はい}ってください」，意思是『請進』。）"
   - Second check: 入ってください／止まってください are normal requests; the rule as stated is false.
-- [ ] **M-020** `content/topics/transitivity/n5.json › n5-q-transitivity-09 › explain`
+  - Fixed: Batch 4.
+- [x] **M-020** `content/topics/transitivity/n5.json › n5-q-transitivity-09 › explain`
   - Problem: The explanation says "The last two mix up the verbs and the particles" (後面兩句把動詞和助詞搭配錯了), but the app shuffles the options (src/lib/topicDrill.ts quizQuestion), and the review list (QuizRow in src/components/study.tsx) shows the explanation with no options at all. "The last two" then points at other sentences, including the right answer whenever it is shown third or fourth.
   - Fix: explain.en: change "The last two mix up the verbs and the particles." to "テレビを{消|き}えました and テレビが{消|け}しました mix up the verbs and the particles." explain.zhHant: change "後面兩句把動詞和助詞搭配錯了。" to "「テレビを{消|き}えました」和「テレビが{消|け}しました」把動詞和助詞搭配錯了。"
   - Second check: Options are shuffled in topicDrill.quizQuestion, so positional wording points at the wrong sentences.
-- [ ] **M-021** `content/topics/transitivity/n5.json › state-teimasu › blocks[0].text`
+  - Fixed: Batch 4.
+- [x] **M-021** `content/topics/transitivity/n5.json › state-teimasu › blocks[0].text`
   - Problem: "An intransitive verb + ています describes the state that a change has left behind" (自動詞加「ています」，表示變化之後留下的狀態) is stated as a rule for all intransitive verbs, and the next sentence sets it against transitive verbs. It is true only of verbs of change such as the ones in the table: N5 intransitive verbs like 降る, 歩く and 泳ぐ give an action in progress (雨が降っています = it is raining). A learner would carry the wrong rule to those verbs.
   - Fix: text.en: change "An intransitive verb + ています describes the state that a change has left behind:" to "With the intransitive verbs above, which all describe a change, ています describes the state that the change has left behind:" text.zhHant: change "自動詞加「ています」，表示變化之後留下的狀態：" to "上面這些表示變化的自動詞加「ています」，表示變化之後留下的狀態："
   - Second check: Only verbs of change give a resulting state; 降っています is ongoing action.
+  - Fixed: Batch 4.
 ### Topic pages · N4
 
-- [ ] **M-022** `content/topics/kosoado/n4.json › n4-q-kosoado-02 › explain`
+- [x] **M-022** `content/topics/kosoado/n4.json › n4-q-kosoado-02 › explain`
   - Problem: The explanation gives a false reason for rejecting どんな: 'どんな cannot be followed by は in a question' (zhHant 「どんな」在問句裡後面不能接「は」). The blank is followed by 形, not は, and the real reason is that どんな asks 'what kind of' while the speaker is showing a photo.
   - Fix: en: replace 'and どんな cannot be followed by は in a question.' with 'and どんな asks "what kind of", which does not fit when you are showing the shape yourself.' zhHant: replace '；「どんな」在問句裡後面不能接「は」。' with '；「どんな」是問『什麼樣的』，不適合用在自己拿照片給對方看的時候。'
   - Second check: Checked by the main reviewer.
-- [ ] **M-023** `content/topics/numbers/n4.json › decimals-fractions › blocks[0].text and blocks[2] table row 1.5`
+  - Fixed: Batch 4.
+- [x] **M-023** `content/topics/numbers/n4.json › decimals-fractions › blocks[0].text and blocks[2] table row 1.5`
   - Problem: The text says the number before 点 changes 'just as it does with 〜点' and gives 1.5 only as いってんご, which would make learners think いちてんご is wrong. For a decimal point the doubling is common but not obligatory (いちてんご is standard).
   - Fix: In blocks[0].text.en change 'The number before {点|てん} changes just as it does with 〜{点|てん} for points: 1.5 is いってんご' to 'The number before {点|てん} often changes just as it does with 〜{点|てん} for points: 1.5 is いってんご (いちてんご is also fine)'. In text.zhHant change '「{点|てん}」前面的數字和量詞「〜{点|てん}」一樣會變音：1.5 是「いってんご」' to '「{点|てん}」前面的數字常和量詞「〜{点|てん}」一樣變音：1.5 是「いってんご」（說「いちてんご」也可以）'.
   - Second check: Checked by the main reviewer.
-- [ ] **M-024** `content/topics/transitivity/n4.json › eru-verbs › sections[2].blocks[0].text (en, zhHant)`
+  - Fixed: Batch 4.
+- [x] **M-024** `content/topics/transitivity/n4.json › eru-verbs › sections[2].blocks[0].text (en, zhHant)`
   - Problem: The rule "when the partner is a short -u verb such as 割る or 焼く, the -eru verb is the intransitive one" is contradicted two blocks later: 付く／付ける, 届く／届ける, 続く／続ける also have a short -u partner, but there the -eru verb is transitive. What matters is that the -u partner (割る, 折る, 焼く) is itself transitive, not that it is short, so the rule misleads a learner.
   - Fix: en: replace "when the partner is a short -u verb such as {割|わ}る or {焼|や}く, the -eru verb is the intransitive one." with "when the -u partner is a transitive verb such as {割|わ}る or {焼|や}く, the -eru verb is the intransitive one (the thing breaks or burns by itself)." zhHant: replace "如果另一個動詞是「{割|わ}る」「{焼|や}く」這種短的 -u 動詞，-eru 那一個就是自動詞。" with "如果另一個 -u 動詞本身是他動詞，例如「{割|わ}る」「{焼|や}く」，-eru 那一個就是自動詞（東西自己破掉、烤好）。"
   - Second check: Checked by the main reviewer.
-- [ ] **M-025** `content/topics/transitivity/n4.json › n4-q-transitivity-06 › explain (en, zhHant)`
+  - Fixed: Batch 4.
+- [x] **M-025** `content/topics/transitivity/n4.json › n4-q-transitivity-06 › explain (en, zhHant)`
   - Problem: The explanation says 割れる is intransitive "with the short partner 割る". Being a short -u partner does not decide transitivity (届く, 育つ are short -u verbs whose -eru partners are transitive), so the stated reason is wrong.
   - Fix: en: replace "is a -reru verb with the short partner {割|わ}る, so it is intransitive" with "is a -reru verb whose partner {割|わ}る is transitive, so {割|わ}れる is intransitive". zhHant: replace "是 -reru 動詞，另一個是短的「{割|わ}る」，所以是自動詞" with "是 -reru 動詞，它的另一個動詞「{割|わ}る」是他動詞，所以「{割|わ}れる」是自動詞".
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Topic pages · N3
 
-- [ ] **M-026** `content/topics/giving-receiving/n3.json › favour-or-nuisance › blocks[2].text.en / zhHant`
+- [x] **M-026** `content/topics/giving-receiving/n3.json › favour-or-nuisance › blocks[2].text.en / zhHant`
   - Problem: The text says that with intransitive verbs "there is no favour version at all" (根本沒有『幫忙』的說法), but the table just above contrasts 友だちに来てもらって with 友だちに急に来られて, and 来る is intransitive. Many intransitive verbs do have a favour form (来てくれる, 泣いてくれる in a different sense).
   - Fix: en: replace "and then there is no favour version at all:" with "and then there is often no matching favour version:". zhHant: replace「而且這時根本沒有『幫忙』的說法」with「而且這時往往沒有對應的『幫忙』說法」.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Topic pages · N1
 
-- [ ] **M-027** `content/topics/confusables/n1.json › tsuikyuu-and-hoshou › sections[0].blocks[0].text`
+- [x] **M-027** `content/topics/confusables/n1.json › tsuikyuu-and-hoshou › sections[0].blocks[0].text`
   - Problem: Says 'In each set the first kanji is the same', but 保障/保証/補償 do not share the first kanji (補償 starts with 補). Only the ついきゅう set does.
   - Fix: en: replace 'In each set the first kanji is the same, so the second kanji decides the meaning.' with 'In the ついきゅう set the first kanji is the same, and in the ほしょう set the sound is the same, so the second kanji decides the meaning.' zhHant: replace '每組的第一個字都相同，所以由第二個字決定意思。' with '「ついきゅう」這組的第一個字相同，「ほしょう」這組的讀音相同，所以由第二個字決定意思。'
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Reading · N5
 
-- [ ] **M-028** `content/reading/n5/passages-01.json › n5-rd-009 › questions[0].q`
+- [x] **M-028** `content/reading/n5/passages-01.json › n5-rd-009 › questions[0].q`
   - Problem: 「10時の前に、かもめ公園に着きたいです」 is unnatural: after a clock time 前 attaches directly (10時前に), and の is used only after ordinary nouns (テストの前に). A teacher would correct 「10時の前に」; the site's own N5 numbers topic also writes 「9時前」 without の.
   - Fix: In the question change "10{時|じ}の{前|まえ}に、かもめ{公園|こうえん}に{着|つ}きたいです。" to "10{時|じ}{前|まえ}に、かもめ{公園|こうえん}に{着|つ}きたいです。" (the answer key and both explanations stay as they are).
   - Second check: Checked: after a clock time 前 attaches directly (10時前); 10時の前に is marked usage a teacher would correct.
+  - Fixed: Batch 4.
 ### Listening · N2
 
-- [ ] **M-029** `content/listening/n2/point-01.json › n2-ls-008 › translation.zhHant`
+- [x] **M-029** `content/listening/n2/point-01.json › n2-ls-008 › translation.zhHant`
   - Problem: The last line 「這樣啊。真像你中村的作風。」 is not grammatical Chinese: 「你中村」 puts the pronoun in front of the name, and 「真像…的作風」 does not read as natural Taiwan Mandarin for 「中村さんらしいね」.
   - Fix: Change 「女：這樣啊。真像你中村的作風。」 to 「女：這樣啊。真是很有中村先生的風格呢。」
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Checkpoint and mock-exam items · N2
 
-- [ ] **M-030** `content/checkpoint/n2.json › usage › n2-u-004 › explain.zhHant`
+- [x] **M-030** `content/checkpoint/n2.json › usage › n2-u-004 › explain.zhHant`
   - Problem: A missing comma makes the sentence read as 'the bag is very important': 「包包以大小來說很重要說「ずいぶん重い」」 (the intended meaning is 'very heavy, so say ずいぶん重い').
   - Fix: Change 「包包以大小來說很重要說「ずいぶん重い」」 to 「包包以大小來說很重，要說「ずいぶん重い」」.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Checkpoint and mock-exam items · N1
 
-- [ ] **M-031** `content/checkpoint/n1.json › n1-u-012 › options[2]`
+- [x] **M-031** `content/checkpoint/n1.json › n1-u-012 › options[2]`
   - Problem: In 「三十分ほどで{五品|ごしな}も作ってしまった」 the counter 五品 (dishes) is read ごしな; as a counter for dishes it is read ごひん (一品 is いっぴん/ひとしな, but 五品 as 'five dishes' is ごひん). JMdict has no entry for 五品 with ごしな.
   - Fix: Change {五品|ごしな} to {五品|ごひん}.
   - Second check (was critical): 五品 as a counter for dishes is normally ごひん; ごしな is a non-standard mixed reading rather than an impossible one.
+  - Fixed: Batch 4.
 ### Vocabulary · N3
 
-- [ ] **M-032** `content/vocab/n3/done/batch-11.json › n3-v-0635 › example.furigana`
+- [x] **M-032** `content/vocab/n3/done/batch-11.json › n3-v-0635 › example.furigana`
   - Problem: In 「上は90歳から下は3歳まで」 (ages, 'from 90 down to 3') 上 and 下 are read うえ and した, not かみ and しも. The furigana {上|かみ}は90{歳|さい}から{下|しも}は3{歳|さい} teaches a wrong reading, and the sentence does not use 上 in the sense 'upper reaches / upper part' that the entry teaches.
   - Fix: Replace the example with one that really uses 上(かみ): ja 「川の上に行くほど、水がきれいになる。」, furigana 「{川|かわ}の{上|かみ}に{行|い}くほど、{水|みず}がきれいになる。」, en "The farther upstream you go, the cleaner the water gets.", zhHant 「越往上游走，水就越乾淨。」, target 「上」.
   - Second check (was critical): うえ／した is the usual reading in this age phrase; かみ／しも is formal but attested. The example does not show the sense the entry teaches.
-- [ ] **M-033** `content/vocab/n3/done/batch-06.json › n3-v-0326 › meanings.en`
+  - Fixed: Batch 4.
+- [x] **M-033** `content/vocab/n3/done/batch-06.json › n3-v-0326 › meanings.en`
   - Problem: The English glosses ("to be successful", "to go well", "to be a hit") do not match the Chinese meanings (打中、碰上 / 中（獎）、猜中 / （日光）照射) or the example (自転車が当たりました = won a bicycle in a lottery). The sense actually taught, 'to win a prize', is missing in English.
   - Fix: Change meanings.en from ["to be successful","to go well","to be a hit"] to ["to hit","to win (a prize)","to be exposed to (sunlight)"].
   - Second check: Checked by the main reviewer.
-- [ ] **M-034** `content/vocab/n3/done/batch-07.json › n3-v-0404 › meanings.en`
+  - Fixed: Batch 4.
+- [x] **M-034** `content/vocab/n3/done/batch-07.json › n3-v-0404 › meanings.en`
   - Problem: meanings.en is "cousin (male)" (taken from the 従兄弟 entry), but the word いとこ is gender-neutral and the example 「いとこの家」 does not specify gender. This contradicts the Chinese meaning (堂表兄弟姊妹) and the English example ("my cousin's house").
   - Fix: Change meanings.en from ["cousin (male)"] to ["cousin"].
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Vocabulary · N2
 
-- [ ] **M-035** `content/vocab/n2/done (entry n2-v-1323 歯磨き) › meanings.en`
+- [x] **M-035** `content/vocab/n2/done (entry n2-v-1323 歯磨き) › meanings.en`
   - Problem: meanings.en only gives 'dentifrice; toothpaste; tooth powder', but the example 食後の歯磨き and the zhHant meaning 刷牙 use the sense 'tooth brushing'. The English gloss does not match the sentence or the Chinese.
   - Fix: Change meanings.en to 'tooth brushing; toothpaste' (en list: ["tooth brushing", "toothpaste"]).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Kanji and false friends · N3
 
-- [ ] **M-036** `content/kanji/n3/notes.json › n3-k-123 (割) › on`
+- [x] **M-036** `content/kanji/n3/notes.json › n3-k-123 (割) › on`
   - Problem: 割 has no on reading (on is []), although KANJIDIC2/base.json give カツ and the entry's own meaning list uses 分割 (ぶんかつ), a カツ word.
   - Fix: Change "on": [] to "on": ["カツ"].
   - Second check: Checked by the main reviewer.
-- [ ] **M-037** `content/kanji/n3/notes.json › n3-k-240 (亡) › note`
+  - Fixed: Batch 4.
+- [x] **M-037** `content/kanji/n3/notes.json › n3-k-240 (亡) › note`
   - Problem: The note says 亡 'does not mean to flee as in Chinese' / 沒有中文『逃亡』的意思, but Japanese has 逃亡 (とうぼう) and 亡命 (ぼうめい), where 亡 carries exactly that sense; the denial is misleading.
   - Fix: en: replace "It does not mean 'to flee' as in Chinese." with "On its own it is mostly about death or perishing; the idea of fleeing appears only in words such as {逃亡|とうぼう} and {亡命|ぼうめい}." zhHant: replace "沒有中文『逃亡』的意思。" with "單獨使用時主要是死亡、滅亡的意思；逃亡的意思只出現在「{逃亡|とうぼう}」「{亡命|ぼうめい}」等詞裡。"
   - Second check: Checked by the main reviewer.
-- [ ] **M-038** `content/kanji/n3/notes.json › n3-k-078 › on, kun`
+  - Fixed: Batch 4.
+- [x] **M-038** `content/kanji/n3/notes.json › n3-k-078 › on, kun`
   - Problem: 側 has on: [] and kun: がわ/かわ only. The on-reading ソク (側面, 両側) and the common kun-reading そば (側, in KANJIDIC2 and JMdict) are missing, although the meaning list itself gives 側面.
   - Fix: Set on to ["ソク"] and kun to ["がわ","かわ","そば"].
   - Second check: Checked by the main reviewer.
-- [ ] **M-039** `content/kanji/n3/notes.json › n3-k-166 › note`
+  - Fixed: Batch 4.
+- [x] **M-039** `content/kanji/n3/notes.json › n3-k-166 › note`
   - Problem: The note says 好 'never means good' or 'very', but 好 does carry 'good' in common N3-level words such as 良好, 好調, 好評, 好転 (and 好む means to like).
   - Fix: en: replace "Unlike Chinese, the character never means 'good' or 'very'; 'good' is いい." with "Unlike Chinese, it is not used on its own as the word for 'good' or 'very'; the everyday word for 'good' is いい (好 means 'good' only inside words such as {良好|りょうこう})." zhHant: replace "和中文不同，這個字沒有『好、很』的意思，『好』要說「いい」。" with "和中文不同，單獨說『好』『很好』時不用這個字，要說「いい」（「好」只出現在「{良好|りょうこう}」等詞裡）。"
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Kanji and false friends · N2
 
-- [ ] **M-040** `content/kanji/n2/notes.json › 香 › note`
+- [x] **M-040** `content/kanji/n2/notes.json › 香 › note`
   - Problem: The note says 香り is "not used for food that smells good", but 香り is used normally for food and drink (コーヒーの香り, カレーの香り, お茶の香り). The real difference is that Chinese 香 is also an adjective meaning 'tastes/smells good' (好香), which Japanese does not do.
   - Fix: en: replace "Unlike Chinese, it is not used for food that smells good: say いい{匂|にお}いがする; tasty is おいしい." with "Unlike Chinese, it is a noun and not an adjective: you cannot say 'it is 香い'. Say いい{匂|にお}いがする for a good smell; tasty is おいしい." zhHant: replace "中文說食物『好香』，日文要說「いい{匂|にお}いがする」；好吃是「おいしい」。" with "中文可以說『好香』，日文的「{香|かお}り」是名詞，不能當形容詞用，要說「いい{匂|にお}いがする」；好吃是「おいしい」。"
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Automated content checks
 
-- [ ] **M-041** `content/vocab/n3/done › n3-v-0121 › ex.furigana`
+- [x] **M-041** `content/vocab/n3/done › n3-v-0121 › ex.furigana`
   - Problem: 三十種類 is written {三十|さんじゅう}{種類|しゅるい}; before 種類 the reading is さんじゅっしゅるい／さんじっしゅるい.
   - Fix: Change {三十|さんじゅう}{種類|しゅるい} to {三十|さんじゅっ}{種類|しゅるい}.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [ ] **M-042** `content/ (grammar, topics, conjugation) and src/i18n/zh-Hant.json`
   - Problem: The same grammar terms are written in several ways in Chinese: 第一類動詞 ×18 / 第Ⅰ類動詞 ×15 / 第Ⅰ類 ×8 / 五段動詞 ×5 / 第一組 ×2 / 一類動詞 ×1 (same for groups 2 and 3); 辭書形 113 / 原形 5 / 字典形 2; 普通體 50 / 常體 9; 禮貌體 59 / 禮貌形 21 / 丁寧形 1; 被動形 13 / 受身形 5; 使役被動 5 / 使役受身 1; 「て」形 81 / て形 24 (also た形, ない形, ます形); 他動詞 96 / 及物動詞 4; 閱讀 54 / 讀解 10; 聽力 22 / 聽解 4; 單字 151 / 詞彙 14.
   - Fix: Use one term each: 第Ⅰ類動詞／第Ⅱ類動詞／第Ⅲ類動詞, 辭書形, 普通體, 禮貌體, 被動形, 使役被動形, 「て」形 (with brackets), 他動詞／自動詞, 閱讀, 聽力, 單字. The full list of places is in scripts/review/out/zh.json.
   - Second check: Checked by the main reviewer.
 ### Conjugation engine and reference
 
-- [ ] **M-043** `src/lib/conjugate.ts › NO_POTENTIAL / isUsedForm (used by src/components/conj.tsx ConjTable and src/lib/conjDrill.ts drillAnswer); 293 vocabulary verbs listed in scripts/review/out/conjugation-no-potential.txt`
+- [x] **M-043** `src/lib/conjugate.ts › NO_POTENTIAL / isUsedForm (used by src/components/conj.tsx ConjTable and src/lib/conjDrill.ts drillAnswer); 293 vocabulary verbs listed in scripts/review/out/conjugation-no-potential.txt`
   - Problem: A potential form is built, shown in the word tables and asked in the drills for verbs that describe something that happens by itself, for which no potential form exists in real Japanese. NO_POTENTIAL holds only 7 words (できる, 出来る, わかる, 分かる, 要る, 見える, 聞こえる). Examples the site shows today: N5 降る → 降れる, 咲く → 咲ける, 曇る → 曇れる, 晴れる → 晴れられる, 疲れる → 疲れられる, 困る → 困れる, 始まる → 始まれる, 閉まる → 閉まれる, 消える → 消えられる, 生まれる → 生まれられる, かかる (to take time) → かかれる; N4 壊れる → 壊れられる, 足りる → 足りられる, 見つかる → 見つかれる, 似る → 似られる, 故障する → 故障できる. Many of the built forms are in fact a different verb, the transitive partner, so the learner is taught a false equation: 開く(あく) → 開ける, 続く → 続ける, 込む → 込める, つく → つける, 育つ → 育てる, 届く → 届ける, 片付く → 片付ける, 建つ → 建てる, 揃う → 揃える, 止む → 止める, 空く → 空ける, 傷つく → 傷つける, 叶う → 叶える. Drill evidence (npx tsx scripts/review/conj-ask.ts n5-v-0584 potential): prompt 降る, keyed answer 降れる, explanation 「降る → 降れる」.
   - Fix: 1) NO_POTENTIAL is keyed by the written form only, which cannot tell 開く(あく, no potential) from 開く(ひらく, n4-v-0130, potential 開ける is fine). Add a second set keyed by word and reading and pass the reading in: export function isUsedForm(word: string, form: ConjForm, reading?: string): boolean { return !(form === 'potential' && (NO_POTENTIAL.has(word) || (reading !== undefined && NO_POTENTIAL_BY_READING.has(`${word}|${reading}`)))) } and call it with the reading in ConjTable (src/components/conj.tsx) and drillAnswer (src/lib/conjDrill.ts: isUsedForm(c.word, form, c.reading)). 2) Fill NO_POTENTIAL_BY_READING with the 293 reviewed entries of scripts/review/out/conjugation-no-potential.txt (columns word, reading; 251 verbs + 42 する nouns, each validated against the vocabulary by scripts/review/conj-no-potential.ts). N5 (13): 降る|ふる 生まれる 疲れる 晴れる かかる 困る 開く|あく 閉まる 始まる 違う 咲く 曇る 消える. N4 (33): つく 込む 続く 間に合う 壊れる 足りる なくなる 見つかる 合う 亡くなる 似る 治る 焼ける 割れる 汚れる 止む 冷える 濡れる 過ぎる 増える 驚く 鳴る 乾く 空く|あく 空く|すく 済む 折れる 直る 決まる 沸く 揺れる 暮れる 故障する. N3, N2 and N1: the remaining 247 lines of the file. Verbs whose potential is in real use for people (倒れる, 変わる, 慣れる, 眠る, 負ける, 死ぬ, 終わる …) were deliberately left out of the list.
   - Second check (was critical): The forms are built by the regular rule and exist morphologically (降れる), but are not used for verbs of spontaneous events; shown as drill answers this misleads, yet it is not ungrammatical. The 293-entry list is one teacher's judgement: apply it with a review.
-- [ ] **M-044** `src/lib/conjugate.ts › irregular(); src/data/schema.ts › POS; src/lib/wordClass.ts › verbGroupOf; content/vocab/n2/base.json and n1/base.json › the 12 〜ずる verbs (n2-v-0841 信ずる, n2-v-0408 感ずる, n2-v-0245 応ずる, n2-v-1094 通ずる, n2-v-1584 命ずる, n2-v-1720 論ずる, n2-v-0804 生ずる, n2-v-0987 存ずる, n1-v-2176 報ずる, n1-v-0653 演ずる, n1-v-0726 重んずる, n1-v-1115 転ずる)`
+  - Fixed: Batch 4.
+- [x] **M-044** `src/lib/conjugate.ts › irregular(); src/data/schema.ts › POS; src/lib/wordClass.ts › verbGroupOf; content/vocab/n2/base.json and n1/base.json › the 12 〜ずる verbs (n2-v-0841 信ずる, n2-v-0408 感ずる, n2-v-0245 応ずる, n2-v-1094 通ずる, n2-v-1584 命ずる, n2-v-1720 論ずる, n2-v-0804 生ずる, n2-v-0987 存ずる, n1-v-2176 報ずる, n1-v-0653 演ずる, n1-v-0726 重んずる, n1-v-1115 転ずる)`
   - Problem: 〜ずる verbs are サ行変格 verbs (JMdict class vz; IPADIC サ変・−ズル), but the vocabulary stores them as pos v1 / verbGroup 2 because the POS list has no code for them. Effects: (1) the word page labels 信ずる 'Group 2' although groups[1].about says a Group 2 verb 'Always ends in る, with an い-row or え-row kana before it', and conjGroupQuestion has to skip them ('Group 2 in their own way'); (2) the engine handles ずる only inside ichidan(): asked as Group 3 — the class every dictionary gives — it produces garbage: conjugate('信ずる', 'しんずる', 3, 'masu') → 信ずるします, potential 信ずるできる, passive 信ずるされる (32 hard mismatches in the reference comparison, all from this). As Group 2 the forms are correct (信じます, 信じない, 信ずれば／信じれば, 信じろ／信ぜよ).
   - Fix: Engine guard (required): at the top of irregular() add `if (p.word.endsWith('ずる') && p.reading.endsWith('ずる')) return zuru(p, form)`. Data (to store the true class): add 'vz' to POS in src/data/schema.ts (after 'vs'); in src/lib/wordClass.ts add 'vz' to VERB_POS, change verbGroupOf to `if (pos.includes('vk') || pos.includes('vs') || pos.includes('vz')) return 3` and the `need` map to `3: ['vk', 'vs', 'vz']`; change "v1" to "vz" and verbGroup 2 to 3 in the 12 entries; in conjGroupQuestion replace the skip condition by `if (c.reading.endsWith('ずる')) return undefined`; add the interface label for pos vz ('〜ずる verb (する class)' / 「ずる動詞（サ變）」). Append to identify.group3 — en: ' Written-style verbs in 〜ずる ({信|しん}ずる) also belong here; they conjugate like their 〜じる twins.' zhHant: 「書面語的「〜ずる」動詞（「{信|しん}ずる」）也屬於這一類，變化和對應的「〜じる」動詞相同。」
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
-- [ ] **M-045** `content/conjugation/reference.json › honorific.intro (en, zhHant)`
+  - Fixed: Batch 4.
+- [x] **M-045** `content/conjugation/reference.json › honorific.intro (en, zhHant)`
   - Problem: The text says: 'Five honorific Group 1 verbs ending in る take い instead of り before ます. In every other form they are regular: いらっしゃって, くださらない.' That is false for the imperative, which is also irregular for four of the five (いらっしゃい, ください, なさい, おっしゃい — not いらっしゃれ, くだされ). It contradicts exceptions.honorific in the same file ('their imperative also ends in い (ください, なさい)') and the engine, which shows いらっしゃい as an exception on the same page. The Chinese text has the same error (「其他形態則照規則變化」).
   - Fix: en: "Five honorific Group 1 verbs ending in る take い instead of り before ます. Four of them (all except ござる) also end in い in the imperative: いらっしゃい, ください, なさい, おっしゃい. In every other form they are regular: いらっしゃって, くださらない." zhHant: "有五個以「る」結尾的第Ⅰ類敬語動詞，接「ます」時用「い」而不是「り」。除了「ござる」以外，命令形也以「い」結尾：「いらっしゃい、ください、なさい、おっしゃい」。其他形態則照規則變化：「いらっしゃって、くださらない」。"
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
-- [ ] **M-046** `content/vocab/n4/base.json › n4-v-0301 おる (built into src/data/vocab/n4.json)`
+  - Fixed: Batch 2.
+- [x] **M-046** `content/vocab/n4/base.json › n4-v-0301 おる (built into src/data/vocab/n4.json)`
   - Problem: おる 'to be; to exist (humble)' is tagged pos ["v5", "vt"] (transitive). It is intransitive (JMdict 居る【おる】: v5r, vi), and the entry's example 明日は一日中家におります has no object. This is the only verb in the 2,749 compared whose transitivity is the opposite of JMdict's and wrong (the other 'opposite' case, 割り込む vi, is right in the vocabulary).
   - Fix: Change "pos" of n4-v-0301 to ["v5", "vi"] and rebuild (npm run data:merge).
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
-- [ ] **M-047** `content/vocab › n3-v-1029 蒸す, n1-v-0154 再現, n1-v-1718 中和, n1-v-1643 奉る (base.json of n3 / n1)`
+  - Fixed: Batch 4.
+- [x] **M-047** `content/vocab › n3-v-1029 蒸す, n1-v-0154 再現, n1-v-1718 中和, n1-v-1643 奉る (base.json of n3 / n1)`
   - Problem: Transitive verbs tagged intransitive-only or not tagged at all, against their own meaning and example. 蒸す: pos [v5, vi], first meaning 'to steam (food)', example さつまいもを蒸して (takes を) — the intransitive sense is only the second meaning 'to be hot and humid'. 再現: pos [n, vs, vi], example 町並みを…忠実に再現している (takes を). 中和: pos [n, vs, vi], example 酸が中和される (a passive, which needs a transitive verb). 奉る: pos [v5, aux] with neither vi nor vt, example 米を神に奉る (takes を). JMdict has vt for all four (蒸す v5s,vt,vi; 再現 vs,vi,vt; 中和 vs,vi,vt; 奉る v5r,vt). Because 蒸す is 'intransitive only' it also lands in the automatic list of intransitive verbs.
   - Fix: pos: n3-v-1029 蒸す → ["v5", "vt", "vi"]; n1-v-0154 再現 → ["n", "vs", "vt", "vi"]; n1-v-1718 中和 → ["n", "vs", "vt", "vi"]; n1-v-1643 奉る → ["v5", "vt", "aux"]. Rebuild with npm run data:merge.
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
-- [ ] **M-048** `content/vocab › n5-v-0137 終る, n5-v-0617 曲る (n5/base.json), n3-v-0654 代る (n3/base.json)`
+  - Fixed: Batch 4.
+- [x] **M-048** `content/vocab › n5-v-0137 終る, n5-v-0617 曲る (n5/base.json), n3-v-0654 代る (n3/base.json)`
   - Problem: Three headwords use the reduced okurigana that the official rules only tolerate (許容), while the standard spellings are 終わる, 曲がる, 代わる (JMdict lists 終わる and 曲がる first) and each entry's own example uses the standard one (終わって, 曲がりました, 代わって; the batch note of n5-v-0137 already says so). All generated forms inherit the reduced spelling — tables and drill choices show 終ります, 終って, 曲ります, 曲って, 代って next to an example sentence that writes 終わって — and the typed drill accepts the reduced spelling but rejects the standard one: 終る て-form: typed 終わって → REJECTED; 曲る ます-form: typed 曲がります → REJECTED; 代る て-form: typed 代わって → REJECTED (output of npx tsx scripts/review/conj-okurigana.ts; the kana answers are accepted).
   - Fix: Change "word": n5-v-0137 終る → 終わる, n5-v-0617 曲る → 曲がる, n3-v-0654 代る → 代わる (readings unchanged; no entry with these spellings exists yet), then npm run data:merge.
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
-- [ ] **M-049** `content/vocab › n5-v-0564 暇, n4-v-0291 下宿, n3-v-0051 失業, n2-v-0491 工夫, n3-v-0007 左右, n3-v-0895 公平, n3-v-1118 陽気, n3-v-0851 健康, n3-v-0761 禁煙, n1-v-2075 負担, n1-v-1316 詳細`
+  - Fixed: Batch 4.
+- [x] **M-049** `content/vocab › n5-v-0564 暇, n4-v-0291 下宿, n3-v-0051 失業, n2-v-0491 工夫, n3-v-0007 左右, n3-v-0895 公平, n3-v-1118 陽気, n3-v-0851 健康, n3-v-0761 禁煙, n1-v-2075 負担, n1-v-1316 詳細`
   - Problem: Words that are used as a な-adjective or a する verb at their level are tagged as plain nouns (or 'exp'), so they have no adjType / verbGroup, the part of speech shown is incomplete and they never appear in conjugation tables or drills. Self-evidence in the entries: 下宿 [n] with example 下宿しています; 失業 [n] with 失業しました; 工夫 [n] with 工夫すれば; 左右 [n] whose English gloss says 'influence, control (as a する verb)'; 公平 [n] with 公平に分けました; 陽気 [n] with gloss 'cheerful, lively' and example 陽気な性格. Also 暇 [n] (taught in N5 as the な-adjective 暇な; JMdict n, adj-na), 健康 [n] (健康な), 禁煙 [exp] (禁煙する; JMdict n, vs, vi), 負担 [n] (負担する), 詳細 [n] (詳細な). The JMdict cross-check found 83 words of this kind in total (list: scripts/review/out/conjugation.json › jmdict.missingClass); most of the rest are marginal uses (お茶する, 骨な) and need no change.
   - Fix: pos: n5-v-0564 暇 → ["n", "adj-na"]; n4-v-0291 下宿 → ["n", "vs", "vi"]; n3-v-0051 失業 → ["n", "vs", "vi"]; n2-v-0491 工夫 → ["n", "vs", "vt"]; n3-v-0007 左右 → ["n", "vs", "vt"]; n3-v-0895 公平 → ["n", "adj-na"]; n3-v-1118 陽気 → ["n", "adj-na"]; n3-v-0851 健康 → ["n", "adj-na"]; n3-v-0761 禁煙 → ["n", "vs", "vi"]; n1-v-2075 負担 → ["n", "vs", "vt"]; n1-v-1316 詳細 → ["n", "adj-na"]. Then npm run data:merge (verbGroup / adjType are derived from pos by scripts/set-word-class.ts).
   - Second check: Checked against JMdict and the entry's own example; real and correctly rated.
+  - Fixed: Batch 4.
 ### Exercises, tests, SRS, progress, backup
 
-- [ ] **M-050** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
+- [x] **M-050** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
   - Problem: sharesMeaning() only removes a wrong option when one gloss string is exactly the same ("wife" vs "(my) wife" is not). N4 has 197 ordered word pairs in the same part-of-speech group whose glosses overlap after normalising (48 with a strong overlap; 21 drawn together in the generated questions); most are harmless ("to wear" above / below the waist), but for these 11 a teacher would accept either word for the meaning shown, or either meaning for the word shown, so the question has two right answers when the pair is drawn (for one word the chance is about 3 in the size of its part-of-speech pool per question, so each is rare, but there are many): n4-v-0439 妻（つま） "wife" ↔ n4-v-0655 家内（かない） "(my) wife"; n4-v-0629 娘（むすめ） "daughter" ↔ n4-v-0269 お嬢さん（おじょうさん） "(another's) daughter"; n4-v-0182 夫（おっと） "husband" ↔ n4-v-0265 ご主人（ごしゅじん） "your husband; her husband"; n4-v-0456 あげる（あげる） "to give" ↔ n4-v-0333 差し上げる（さしあげる） "to give (humble); to do for someone (humble)"; n4-v-0333 差し上げる（さしあげる） "to give (humble); to do for someone (humble)" ↔ n4-v-0488 くださる（くださる） "to give; to confer; to bestow"; n4-v-0212 もらう（もらう） "to receive; to take; to accept" ↔ n4-v-0231 いただく（いただく） "to receive (humble); to eat; to drink (humble)"; n4-v-0406 おいでになる（おいでになる） "(honorific) to be; (honorific) to come; (honorific) to go" ↔ n4-v-0067 いらっしゃる（いらっしゃる） "to come; to go; to be (somewhere)"; n4-v-0085 やめる（やめる） "to stop (an activity); to cease; to discontinue" ↔ n4-v-0148 止める（とめる） "to stop; to turn off; to stop (someone from doing something)"; n4-v-0326 引っ越す（ひっこす） "to move (house); to change residence" ↔ n4-v-0572 移る（うつる） "to move (to another place or state); to change (e.g. of state, affiliation, scenery, etc.); to be transferred"; n4-v-0103 アルバイト（アルバイト） "part-time job; side job" ↔ n4-v-0115 パート（パート） "part-time (work)"; n4-v-0459 放送（ほうそう） "broadcasting; broadcast; program" ↔ n4-v-0640 番組（ばんぐみ） "program (e.g. TV); programme".
   - Fix: Add these id pairs to an exclusion list that pickDistractors() and matchQuestion() check in both directions (for example content/n4/confusable.json → [[idA, idB], …]; "never pair these"). General guard to add as well: in sharesMeaning() compare normalised glosses (lower case, text in brackets removed, leading "to " removed) and treat an equal first gloss in English or in Chinese as shared — that rule alone separates 18 N4 pairs (node scripts/review/pairs.mjs N4 first). Candidates for review: out/questions.json → vocabPossiblyAlsoCorrectPairs.N4.
   - Second check (was critical): Real, but only a small share of the overlapping pairs are true synonyms and few are drawn together (21-63 per level in the generated sets); same rating as the N5 version. The exclusion list needs a human pass.
-- [ ] **M-051** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
+  - Fixed: Batch 4.
+- [x] **M-051** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
   - Problem: sharesMeaning() only removes a wrong option when one gloss string is exactly the same ("wife" vs "(my) wife" is not). N3 has 1774 ordered word pairs in the same part-of-speech group whose glosses overlap after normalising (421 with a strong overlap; 63 drawn together in the generated questions); most are harmless ("to wear" above / below the waist), but for these 30 a teacher would accept either word for the meaning shown, or either meaning for the word shown, so the question has two right answers when the pair is drawn (for one word the chance is about 3 in the size of its part-of-speech pool per question, so each is rare, but there are many): n3-v-1501 つぐ（つぐ） "to pour (into a vessel); to fill (a cup, bowl, etc.) with; to dish out (food or drink)" ↔ n3-v-1320 注ぐ（そそぐ） "to pour (into)"; n3-v-0117 首都（しゅと） "(national) capital (city); metropolis" ↔ n3-v-1012 都（みやこ） "capital (city); city, metropolis"; n3-v-0538 温度（おんど） "temperature" ↔ n3-v-0685 気温（きおん） "(air) temperature"; n3-v-0116 出版（しゅっぱん） "publication" ↔ n3-v-1758 発行（はっこう） "publication (of a newspaper, magazine, book, etc.); issue"; n3-v-1333 それでも（それでも） "but (still); and yet; nevertheless" ↔ n3-v-1378 だが（だが） "but; however; (and) yet"; n3-v-1333 それでも（それでも） "but (still); and yet; nevertheless" ↔ n3-v-1386 だけど（だけど） "but; however; although"; n3-v-1830 広がる（ひろがる） "to spread (out); to extend; to stretch" ↔ n3-v-2094 広まる（ひろまる） "to spread; to be propagated"; n3-v-1111 茹でる（ゆでる） "to boil (something in hot water)" ↔ n3-v-1672 煮る（にる） "to boil; to simmer; to stew"; n3-v-0166 食物（しょくもつ） "food; foodstuff" ↔ n3-v-0169 食糧（しょくりょう） "food (esp. staple food such as rice or wheat); provisions; rations"; n3-v-0295 愛（あい） "love; affection; care" ↔ n3-v-0867 恋（こい） "(romantic) love"; n3-v-0297 愛情（あいじょう） "love; affection" ↔ n3-v-0867 恋（こい） "(romantic) love"; n3-v-1385 抱く（だく） "to hold in one's arms (e.g. a baby); to embrace; to hug" ↔ n3-v-0567 抱える（かかえる） "to hold in one's arms; to carry in one's arms; to carry under one's arm"; n3-v-0567 抱える（かかえる） "to hold in one's arms; to carry in one's arms; to carry under one's arm" ↔ n3-v-0380 抱く（いだく） "to hold in one's arms (e.g. a baby); to embrace; to hug"; n3-v-0003 冷ます（さます） "to cool (e.g. from a high temperature to room temperature); to let cool" ↔ n3-v-1820 冷やす（ひやす） "to cool; to chill; to refrigerate"; n3-v-1707 のち（のち） "later; afterwards" ↔ n3-v-0865 後（ご） "after"; n3-v-0440 失う（うしなう） "to lose; to lose (a loved one); to be bereaved of" ↔ n3-v-1641 亡くす（なくす） "to lose (through death; e.g. a wife, child)"; n3-v-1696 能力（のうりょく） "ability; faculty" ↔ n3-v-0063 実力（じつりょく） "(real) ability; true strength; merit"; n3-v-2005 上司（じょうし） "(one's) superior; (one's) boss; the higher-ups" ↔ n3-v-1043 目上（めうえ） "superior; superiors; senior"; n3-v-0801 グループ（グループ） "group (usu. of people)" ↔ n3-v-1260 群（ぐん） "group; bunch; crowd"; n3-v-1188 分ける（わける） "to divide (into); to split (into); to part" ↔ n3-v-1194 割る（わる） "to divide; to break; to crack"; n3-v-1509 つなぐ（つなぐ） "to tie, to fasten; to connect, to link; to hold (hands)" ↔ n3-v-1030 結ぶ（むすぶ） "to tie; to bind; to link"; n3-v-0243 済ませる（すませる） "to finish, to get (something) done; to settle (e.g. a payment); to make do (with)" ↔ n3-v-0490 終える（おえる） "to finish; to get through with; to complete"; n3-v-0141 少々（しょうしょう） "a little while; a short time; a moment" ↔ n3-v-1389 多少（たしょう） "a little; some; somewhat"; n3-v-1480 散らす（ちらす） "to disperse; to distribute; to spread" ↔ n3-v-1954 撒く（まく） "to scatter; to sprinkle; to strew"; n3-v-0816 計（けい） "plan; (in) total; total (of)" ↔ n3-v-0880 合計（ごうけい） "sum total; total amount"; n3-v-0919 越す（こす） "to cross; to go over; to spend (a winter, etc.)" ↔ n3-v-0898 越える（こえる） "to cross over; to cross; to pass through"; n3-v-0453 生まれ（うまれ） "birth; birthplace" ↔ n3-v-1434 誕生（たんじょう） "birth (of a person); nativity; creation"; n3-v-0923 国境（こっきょう） "border (between countries); national border" ↔ n3-v-0963 境（さかい） "border; boundary; psychological state"; n3-v-1332 それぞれ（それぞれ） "each; respectively" ↔ n3-v-1814 一人一人（ひとりひとり） "each (person); individually; one by one"; n3-v-0194 人生（じんせい） "(one's) life" ↔ n3-v-0283 生命（せいめい） "life; existence; (one's) working life".
   - Fix: Add these id pairs to an exclusion list that pickDistractors() and matchQuestion() check in both directions (for example content/n3/confusable.json → [[idA, idB], …]; "never pair these"). General guard to add as well: in sharesMeaning() compare normalised glosses (lower case, text in brackets removed, leading "to " removed) and treat an equal first gloss in English or in Chinese as shared — that rule alone separates 116 N3 pairs (node scripts/review/pairs.mjs N3 first). Candidates for review: out/questions.json → vocabPossiblyAlsoCorrectPairs.N3.
   - Second check (was critical): Real, but only a small share of the overlapping pairs are true synonyms and few are drawn together (21-63 per level in the generated sets); same rating as the N5 version. The exclusion list needs a human pass.
-- [ ] **M-052** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
+  - Fixed: Batch 4.
+- [x] **M-052** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
   - Problem: sharesMeaning() only removes a wrong option when one gloss string is exactly the same ("wife" vs "(my) wife" is not). N2 has 652 ordered word pairs in the same part-of-speech group whose glosses overlap after normalising (176 with a strong overlap; 38 drawn together in the generated questions); most are harmless ("to wear" above / below the waist), but for these 14 a teacher would accept either word for the meaning shown, or either meaning for the word shown, so the question has two right answers when the pair is drawn (for one word the chance is about 3 in the size of its part-of-speech pool per question, so each is rare, but there are many): n2-v-0398 枯れる（かれる） "to wither (of a plant); to be blasted; to die" ↔ n2-v-0728 しぼむ（しぼむ） "to wither (of flowers, dreams, etc.); to wilt; to droop"; n2-v-0765 終了（しゅうりょう） "end; close; conclusion" ↔ n2-v-0004 〜おしまい（おしまい） "the end; closing; being done for"; n2-v-0703 時速（じそく） "speed (per hour)" ↔ n2-v-0972 速力（そくりょく） "speed"; n2-v-0133 あてはまる（あてはまる） "to apply (of a rule); to be applicable (of standards, lessons, ideas, etc.); to hold true (e.g. of a description)" ↔ n2-v-0134 当てはめる（あてはめる） "to apply; to adapt"; n2-v-0211 裏返す（うらがえす） "to turn inside out; to turn the other way; to turn (something) over" ↔ n2-v-1361 ひっくり返す（ひっくりかえす） "to turn over; to turn upside down; to turn up"; n2-v-0333 限り（かぎり） "limit, bounds; as long as …, as far as …; as much as (possible)" ↔ n2-v-0539 限度（げんど） "limit; bounds"; n2-v-1393 広さ（ひろさ） "area; extent; dimensions" ↔ n2-v-1601 面積（めんせき） "area (measurement); square measure; size (of land)"; n2-v-0448 休養（きゅうよう） "rest; relaxation; recreation" ↔ n2-v-1372 一休み（ひとやすみ） "(short) rest; breather; break"; n2-v-1111 詰まる（つまる） "to be packed (with); to be filled; to be full (e.g. of a schedule)" ↔ n2-v-1415 ふさがる（ふさがる） "to be closed; to be blocked; to be healed (e.g. wound)"; n2-v-1130 手入れ（ていれ） "care; looking after; repair" ↔ n2-v-0913 整備（せいび） "maintenance; servicing"; n2-v-0713 実習（じっしゅう） "practice (in the field); training (esp. practical and hands-on); practical exercise" ↔ n2-v-0499 稽古（けいこ） "practice; practising; training"; n2-v-0187 いよいよ（いよいよ） "at last, finally (about to happen); more and more, increasingly" ↔ n2-v-1671 ようやく（ようやく） "finally; at last"; n2-v-0145 荒い（あらい） "rough; wild; violent" ↔ n2-v-1690 乱暴（らんぼう） "rough (handling, language, etc.); reckless; careless"; n2-v-0049 〜集（しゅう） "collection; compilation" ↔ n2-v-0619 コレクション（コレクション） "collection (of art, stamps, etc.); collecting; collection (i.e. a range of new clothes)".
   - Fix: Add these id pairs to an exclusion list that pickDistractors() and matchQuestion() check in both directions (for example content/n2/confusable.json → [[idA, idB], …]; "never pair these"). General guard to add as well: in sharesMeaning() compare normalised glosses (lower case, text in brackets removed, leading "to " removed) and treat an equal first gloss in English or in Chinese as shared — that rule alone separates 54 N2 pairs (node scripts/review/pairs.mjs N2 first). Candidates for review: out/questions.json → vocabPossiblyAlsoCorrectPairs.N2.
   - Second check (was critical): Real, but only a small share of the overlapping pairs are true synonyms and few are drawn together (21-63 per level in the generated sets); same rating as the N5 version. The exclusion list needs a human pass.
-- [ ] **M-053** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
+  - Fixed: Batch 4.
+- [x] **M-053** `src/lib/questions.ts pickDistractors() / sharesMeaning() (word → meaning, meaning → word, listening, mistakes practice, placement); data: the pairs below`
   - Problem: sharesMeaning() only removes a wrong option when one gloss string is exactly the same ("wife" vs "(my) wife" is not). N1 has 1762 ordered word pairs in the same part-of-speech group whose glosses overlap after normalising (474 with a strong overlap; 59 drawn together in the generated questions); most are harmless ("to wear" above / below the waist), but for these 30 a teacher would accept either word for the meaning shown, or either meaning for the word shown, so the question has two right answers when the pair is drawn (for one word the chance is about 3 in the size of its part-of-speech pool per question, so each is rare, but there are many): n1-v-0509 逃れる（のがれる） "to escape" ↔ n1-v-2282 免れる（まぬがれる） "to escape (disaster, death, etc.); to be saved from; to be rescued from"; n1-v-1859 浪費（ろうひ） "waste; extravagance" ↔ n1-v-2359 無駄遣い（むだづかい） "waste (of money, time, etc.); squandering; frittering away"; n1-v-1472 セール（セール） "sale" ↔ n1-v-0620 売り出し（うりだし） "(bargain) sale"; n1-v-1747 沈黙（ちんもく） "silence; being silent; quiet" ↔ n1-v-2351 無言（むごん） "silence (not speaking); muteness"; n1-v-1379 迅速（じんそく） "(very) quick; rapid; swift" ↔ n1-v-1428 速やか（すみやか） "quick; speedy; prompt"; n1-v-0537 配分（はいぶん） "distribution; allotment" ↔ n1-v-0523 配給（はいきゅう） "distribution (e.g. films, rice)"; n1-v-0536 配布（はいふ） "distribution" ↔ n1-v-0523 配給（はいきゅう） "distribution (e.g. films, rice)"; n1-v-1556 育ち（そだち） "growth; breeding" ↔ n1-v-1437 成育（せいいく） "growth (to maturity); being brought up; growing up"; n1-v-1556 育ち（そだち） "growth; breeding" ↔ n1-v-1913 発育（はついく） "(physical) growth; development"; n1-v-0078 告白（こくはく） "confession (to a crime, wrongdoing, etc.); admission" ↔ n1-v-1889 白状（はくじょう） "confession"; n1-v-0793 書き取る（かきとる） "to write down (what someone says); to take down dictation; to take notes (e.g. of a lecture)" ↔ n1-v-1359 記す（しるす） "to write down; to note down; to jot down"; n1-v-0707 脅す（おどす） "to threaten; to menace; to frighten (into doing)" ↔ n1-v-0715 脅かす（おびやかす） "to threaten (e.g. peace); to jeopardize; to endanger"; n1-v-1177 子息（しそく） "(another's) son" ↔ n1-v-1474 せがれ（せがれ） "son"; n1-v-0299 同等（どうとう） "equality; equal; same rights" ↔ n1-v-1595 対等（たいとう） "equality (esp. of status); equal footing; equal terms"; n1-v-2489 緩む（ゆるむ） "to become loose; to slacken (e.g. rope)" ↔ n1-v-1661 たるむ（たるむ） "to slacken; to loosen; to relax"; n1-v-2596 華やか（はなやか） "bright and beautiful; gorgeous; showy" ↔ n1-v-2594 華々しい（はなばなしい） "brilliant; splendid; glorious"; n1-v-0121 ごまかす（ごまかす） "to falsify; to misrepresent; to lie about" ↔ n1-v-1203 欺く（あざむく） "to deceive; to delude; to trick"; n1-v-0318 とがめる（とがめる） "to blame; to reproach; to censure" ↔ n1-v-0419 なじる（なじる） "to rebuke; to scold; to tell off"; n1-v-0412 投げ出す（なげだす） "to throw down; to throw out; to stretch out (one's legs)" ↔ n1-v-2189 放り出す（ほうりだす） "to abandon; to neglect; to leave behind"; n1-v-1260 案じる（あんじる） "to be anxious (about); to be concerned (about); to worry (about)" ↔ n1-v-1235 危ぶむ（あやぶむ） "to fear; to doubt; to have misgivings about"; n1-v-0433 滑らか（なめらか） "smooth (of a surface); glassy; velvety" ↔ n1-v-0646 円滑（えんかつ） "smooth; undisturbed; uninterrupted"; n1-v-2334 見逃す（みのがす） "to miss; to overlook; to fail to notice" ↔ n1-v-0508 逃す（のがす） "to miss (a chance); to let escape; to set free"; n1-v-1302 準じる（じゅんじる） "to follow (a rule, precedent, etc.); to conform to (the law, standards, etc.); to be based on" ↔ n1-v-1548 即する（そくする） "to conform to; to agree with; to be adapted to"; n1-v-1622 巧み（たくみ） "craft; craftsmanship; skill" ↔ n1-v-0067 巧妙（こうみょう） "ingenious; skillful; clever"; n1-v-0415 名残（なごり） "remains; traces; vestiges" ↔ n1-v-1285 遺跡（いせき） "(archeological) remains; ruins; relics"; n1-v-1698 着手（ちゃくしゅ） "starting work (on); setting to work (on); setting about (doing)" ↔ n1-v-1703 着工（ちゃっこう） "starting (construction) work"; n1-v-0687 お産（おさん） "(giving) birth; childbirth; delivery" ↔ n1-v-2021 出生（しゅっしょう） "birth"; n1-v-0756 回収（かいしゅう） "collection; recovery; withdrawal" ↔ n1-v-1727 徴収（ちょうしゅう） "collection (of fees, taxes, etc.); levy"; n1-v-2456 やりとげる（やりとげる） "to accomplish; to finish; to carry through" ↔ n1-v-0231 仕上げる（しあげる） "to finish up; to complete; to finish off"; n1-v-1753 墜落（ついらく） "fall; crash (of an aircraft)" ↔ n1-v-1123 転落（てんらく） "fall (in position, standing, etc.); downfall; descent".
   - Fix: Add these id pairs to an exclusion list that pickDistractors() and matchQuestion() check in both directions (for example content/n1/confusable.json → [[idA, idB], …]; "never pair these"). General guard to add as well: in sharesMeaning() compare normalised glosses (lower case, text in brackets removed, leading "to " removed) and treat an equal first gloss in English or in Chinese as shared — that rule alone separates 128 N1 pairs (node scripts/review/pairs.mjs N1 first). Candidates for review: out/questions.json → vocabPossiblyAlsoCorrectPairs.N1.
   - Second check (was critical): Real, but only a small share of the overlapping pairs are true synonyms and few are drawn together (21-63 per level in the generated sets); same rating as the N5 version. The exclusion list needs a human pass.
-- [ ] **M-054** `src/lib/questions.ts pickDistractors() / sharesMeaning(); data: the pairs below`
+  - Fixed: Batch 4.
+- [x] **M-054** `src/lib/questions.ts pickDistractors() / sharesMeaning(); data: the pairs below`
   - Problem: N5 has 249 ordered pairs with overlapping glosses; nearly all are fine because the brackets separate them (着る / はく, 寒い / 冷たい). For these 3 the meanings shown do not tell the words apart, so a meaning question that draws both is ambiguous: n5-v-0009 開く（あく） "to open (e.g. doors); to open (e.g. business, etc.)" ↔ n5-v-0010 開ける（あける） "to open (a door, etc.); to unwrap (e.g. parcel, package); to unlock"; n5-v-0042 あれ（あれ） "that (over there); that one; that thing" ↔ n5-v-0365 それ（それ） "that; it"; n5-v-0343 生徒（せいと） "pupil; student; schoolchild" ↔ n5-v-0155 学生（がくせい） "student (esp. a university student)". (開く / 開ける: the glosses do not say intransitive / transitive.)
   - Fix: Add the pairs to the same exclusion list as for the other levels (never options of the same question), and say "(something opens)" / "(open something)" in the glosses of 開く / 開ける and similar verb pairs (閉まる / 閉める, 始まる / 始める …).
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-055** `src/store/progress.ts answer() → src/lib/srs.ts review()`
+  - Fixed: Batch 4.
+- [x] **M-055** `src/store/progress.ts answer() → src/lib/srs.ts review()`
   - Problem: answer() calls review() for every tracked answer, whether or not the card is due. Verified with scripts/review/logic.ts: five correct answers to one word on the same day give intervals 1 → 6 → 15 → 38 → 95 days (card due in 95 days, reps 5). This happens in normal use: a grammar session asks one point up to 4 times (1.6–2.0 answers per point on average; the most-asked point of a session gets 2.2–3.0), so a point met for the first time today is next due in 6, 15 or 38 days instead of tomorrow; a vocabulary session asks about a fifth of its words twice, counting the matching exercise (N5 115 of 497 asked words, N1 408 of 1,870; scripts/review/samples.ts), which sends them 6 days out after the first meeting; repeating a lesson, the conjugation drill or Mistakes practice the same evening multiplies again. The review queue then stays empty while the learner has seen the item only on one day. tests/srs.test.ts covers review() only with one answer per day.
   - Fix: In answer(): for a correct answer (grade >= 3) on a card that exists and is not due (`card.due > today`), do not call review(): keep the card as it is (still count the day and clear the mistake when asked). Apply review() only when the card is new or due; a wrong answer should always apply. Add a store test: three correct answers on day 0 leave iv 1, due day 1.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-056** `src/lib/checkpoint.ts mutateReading() (long vowel added, small っ added)`
+  - Fixed: Batch 4.
+- [x] **M-056** `src/lib/checkpoint.ts mutateReading() (long vowel added, small っ added)`
   - Problem: mutateReading() adds う after any o/u-row kana and っ before any k/s/t/p kana, without knowing where one kanji's reading ends. Judged against the per-kanji readings in src/data/kanji: of the long-vowel additions only 9–16% give a possible reading (N5 102 of 1,082; N1 660 of 4,089) and of the っ additions 7–16% (N5 46 of 656; N1 439 of 2,728). Impossible Sino-Japanese shapes are 4.7% (N5), 6.2% (N4), 8.4% (N3), 10.0% (N2), 10.7% (N1) of all wrong options, and 11%, 14%, 20%, 24%, 26% of the kanji-reading questions contain at least one; another 11–20% of the options are native words with a stray long vowel or っ. Examples: 月 がつ → がつう, 音楽 → おんがくう, 外国人 → がいこうくじん, 宿題 → しゅっくだい, 歴史 → れきっし, 文化 → ぶうんか, 手術 → しゅじゅっつ, 電力 → でんりょうく, 子供 → こどうも, 机 → つうくえ, 猫 → ねっこ. A learner can cross these out without knowing the word, so the question tests less than it seems (279 questions had three implausible options). The existing test "makes plausible wrong readings" passes anyway. Lists: out/questions.json → issues["kanjiRead.implausible.impossible"] (3,092), ["kanjiRead.implausible.native-odd"] (2,880), stats.kanjiReadDistractors.
   - Fix: Restrict mutateReading(): keep voicing changes, long-vowel removal, っ removal and the look-alike swaps; add う only directly after ゃ/ゅ/ょ or to a one-kana reading (しゅ → しゅう, きょ → きょう, こ → こう), and never add っ. For compounds, prefer real wrong readings: split the reading per kanji with the on/kun readings in src/data/kanji (scripts/review/lib/seg.ts chunk() does this) and replace one kanji's part by another on-reading of that kanji or by the reading of a similar kanji. Add the plausibility check of scripts/review/lib/seg.ts judge() to the unit tests.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-057** `src/lib/checkpoint.ts kanjiWritingQuestion() (`readingAt` only knows one-kanji ruby groups) and homophoneKanji()`
+  - Fixed: Batch 4.
+- [x] **M-057** `src/lib/checkpoint.ts kanjiWritingQuestion() (`readingAt` only knows one-kanji ruby groups) and homophoneKanji()`
   - Problem: Same-reading kanji are offered only when the kanji has its own furigana group; examples write compounds as one group ({宿題|しゅくだい}), so for compounds the generator falls back to a random kanji of the level. Random kanji are 86–92% of all wrong options (N5 5,745 of 6,408; N1 24,520 of 26,640) and 95–98% for compound words. Real questions (seed 42): 宿題 → 夏題 / 汚題 / 六題; 高校 → 昼校 / 高婦 / 高遊; 場所 → 過所 / 軒所 / 席所; 環境 → 戦境 / 環導 / 環磁; 介護 → 貨護 / 仏護 / 験護. JLPT kanji-writing items use kanji with the same reading or a similar shape; these can be answered by recognising one kanji. In the kanji drill, kanjiInWordWritingQuestion() has the related problem that the drilled kanji is the same in all four options in N5 13 of 79, N4 20 of 106, N3 76 of 318, N2 63 of 213, N1 142 of 501 questions, so the question does not test that kanji.
   - Fix: Split the reading of a compound per kanji (per-kanji ruby in the example data, or the on/kun table in src/data/kanji as scripts/review/lib/seg.ts chunk() does) and build candidates per kanji: kanji of this and easier levels with the same on-reading first, then kanji sharing a component; use a random kanji only when fewer than three such candidates exist. In kanjiInWordWritingQuestion() always replace the drilled kanji in at least two of the three wrong options.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-058** `src/lib/checkpoint.ts contextQuestion() → pickDistractors(…, { differentTopic: true }); posGroup() in src/lib/questions.ts`
+  - Fixed: Batch 4.
+- [x] **M-058** `src/lib/checkpoint.ts contextQuestion() → pickDistractors(…, { differentTopic: true }); posGroup() in src/lib/questions.ts`
   - Problem: The blank is cut out of the word's ordinary example sentence and the wrong options are words of the same broad group from other topics. (1) The group mixes word classes, so many options are ruled out by grammar alone: measured with scripts/review/context.ts, 30.9% of N5 wrong options are another word class than the answer (51% of N5 questions have at least one, 325 of 2,072 have three), N4 9.9%, N3 5.5%, N2 7.7%, N1 4.5%: い-adjective answer with な-adjective or pre-noun options (「日本語の新聞はまだ（　）です」 難しい / どんな; 「（　）なことを言われて」 生意気 / すまない), noun answer with pronouns, numbers and counters (「（　）は二十歳になります」 来年 / 万; 「（　）の高いアルコール」 濃度 / 〜滴), adverb answer with nouns (万一 / 骨 / 地). Affix entries are shown as options with the wave dash (〜滴, 〜着, 〜がち, あくる〜, 〜通). (2) The sentences were not written as test items, so in short N5 sentences another option often fits: in a hand check of 40 N5 questions 6 had a second acceptable option — 「私は歌がとても（　）です」 下手 / 大好き; 「冬の夜は（　）です」 長い / 大好き; 「好きな（　）は何ですか」 食べ物 / かばん; 「すみません、私の（　）を知りませんか」 めがね / レコード; 「今日の（　）は自分で作りました」 お弁当 / かばん; 「（　）は何がいいですか」 飲み物 / かばん (N4 about 2 of 40; N3–N1 none found in 70). Nine words also have the answer printed elsewhere in the sentence (see the minor finding on repeated words). Samples: out/questions.json → contextSamplesForHandReview.
   - Fix: In contextQuestion(): never use an entry containing 〜 as an option; require the same fine word class as the answer (い-adjective / な-adjective / pre-noun adjectival / する-noun when the blank is followed by する・し・さ / plain noun / counter or number / pronoun / adverb) before falling back; prefer options from the SAME topic tag when they are not on the synonym exclusion list, so that they are plausible. For N5 and N4 do not cut blanks from arbitrary examples: mark the examples that are safe as cloze items (a `cloze: true` flag after review) or write dedicated context items in content/<level>/checkpoint as was done for paraphrase and usage, and draw only from those in the checkpoint and mock exam.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-059** `src/lib/kana.ts checkReading() / normalizeKana() (wanakana toHiragana); typed vocabulary and conjugation questions`
+  - Fixed: Batch 4.
+- [x] **M-059** `src/lib/kana.ts checkReading() / normalizeKana() (wanakana toHiragana); typed vocabulary and conjugation questions`
   - Problem: With "show romaji" on, the site prints Hepburn romaji made by wanakana toRomaji(), but typing that romaji back does not give the stored kana. づ / ぢ: 片付ける is shown as "katazukeru", which converts to かたずける and is marked wrong (46 typed vocabulary words: 小包, 三日月, 縮む, 力強い, 金槌 …; 気付く "kizuku", 基づく, 缶詰, 言葉遣い). Small っ before ち: 熱中 "netchuu" → ねtちゅう, 合致 "gatchi" → がtち. Together 442 typed conjugation questions reject the site's own romaji and 256 reject Hepburn zu / ji. 41 words need an apostrophe the learner is never told about (金曜日 "kinyoubi" → きにょうび, 範囲 "hani" → はに, 権威, 田園, 単一), and ローマ字 needs "ro-maji" ("roomaji" is rejected). The answer is counted as a miss (SRS lapse and Mistakes list) although the learner knows the reading. Lists: out/questions.json → issues["typed.vocab.rejectsSiteRomaji"], ["typed.conj.rejectsSiteRomaji"], ["typed.vocab.rejectsHepburnZuJi"], ["typed.conj.rejectsHepburnZuJi"], ["typed.vocab.needsApostrophe"].
   - Fix: In checkReading() also accept the round trip of the site's own romaji: `const viaRomaji = normalizeKana(toRomaji(reading)); if (typed === viaRomaji || typed === normalizeKana(toRomaji(reading).replace(/'/g, ""))) return true` (covers zu / ji for づ / ぢ, "tch", and ん before a vowel or y without the apostrophe), and for katakana words accept a doubled vowel for ー. Show the correct kana in the feedback when the match came through this path, and mention the apostrophe and "du / di" in the typing hint (q.type.hint).
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-060** `src/pages/Mistakes.tsx MistakesList (row renderer: `id.includes("#") ? ConjItemRow : v ? VocabCard : g ? GrammarRow : null`); Session summary of missed items in Review / Mistakes sessions`
+  - Fixed: Batch 4.
+- [x] **M-060** `src/pages/Mistakes.tsx MistakesList (row renderer: `id.includes("#") ? ConjItemRow : v ? VocabCard : g ? GrammarRow : null`); Session summary of missed items in Review / Mistakes sessions`
   - Problem: Wrong answers in the kanji drill and in topic quizzes are recorded under the kanji id / quiz-question id, and the list keeps them (isKnownItem() accepts kanji and quiz ids) and counts them on the "Practise" button, but the row renderer only knows conjugation, vocabulary and grammar ids. Such a mistake appears as a row with only "missed n×" and "Remove" and no content, so the learner cannot see what was missed. The practice session itself works (buildMistakesSession uses lookup.other), and a correct answer there removes the entry.
   - Fix: Render a KanjiRow (character, readings, meaning) when all.kanji has the id and a QuizRow (question prompt with its answer) when all.quiz has it; pass the same renderer as `renderMissed` to the Review and Mistakes sessions. Add a component test with one id of each kind.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
-- [ ] **M-061** `src/lib/path.ts stepProgress() case "conjugation" (`conj:<level>` in done) and stepHref() ("/conjugation"); src/pages/ConjDrill.tsx line 292; src/store/drill.ts DEFAULT_DRILL.levels = ["N5"]`
+  - Fixed: Batch 4.
+- [x] **M-061** `src/lib/path.ts stepProgress() case "conjugation" (`conj:<level>` in done) and stepHref() ("/conjugation"); src/pages/ConjDrill.tsx line 292; src/store/drill.ts DEFAULT_DRILL.levels = ["N5"]`
   - Problem: Every level's path has one conjugation step (at N1 it is the second step of the first stage). The step is complete only when `conj:<level>` is in `done`, and the drill marks `conj:<l>` for the levels ticked in the drill options, which default to N5 only. The step links to the reference page /conjugation with no level. An N4–N1 learner who follows the step and passes the drill with the default options gets `conj:N5`; the path step stays open, and because nextStep() returns the first incomplete step, the "next step" on the home page stays on it until the learner works out that the level must be ticked in the drill options. Nothing on the page says so.
   - Fix: Link the step to the drill with the level (`/conjugation/drill?level=N4`), preselect that level in the drill for this run, and call markDone(doneKey.conj(level)) for the level of the link when the 80% mark is reached; or simpler: in stepProgress() treat the step as complete when any `conj:*` key at this level or a harder one is in `done`. Add a test in tests/modules.test.ts for an N4 path with default drill settings.
   - Second check: Reproduced by scripts/review/logic.ts or the generator audit; correctly rated.
+  - Fixed: Batch 4.
 - [x] **M-062** `src/store/progress.ts (zustand persist, default localStorage); src/components/Session.tsx record(); src/pages/Settings.tsx importFile()`
   - Problem: persist calls localStorage.setItem inside every `set`. When the browser refuses the write (quota full, storage disabled or blocked) the exception leaves the action. Verified with scripts/review/logic.ts quota: useProgress.getState().answer() throws QuotaExceededError (the answer is in memory, nothing is saved). In Session.record() answer() runs before setResults / setFeedback, so no feedback appears and the question stays on screen; each further click schedules the card again in memory (two more clicks: interval 6 days). replace() throws the same way, so importFile() ends in an unhandled promise rejection with no message and nothing saved. The learner is never told that progress is not being saved. The progress JSON grows with every word, grammar point, kanji and conjugation form studied and shares the localStorage quota of the origin with anything else served from the same origin.
   - Fix: Give persist a storage wrapper: `storage: createJSONStorage(() => safeStorage)` where safeStorage.setItem catches the error, sets a "not saved" flag in a small store and returns; show a banner ("Progress cannot be saved on this device — export a backup") while the flag is set. In Session.record() call setResults / setFeedback before answer(), and wrap importFile() in try / catch with an error message. Add tests with a localStorage whose setItem throws.
@@ -564,18 +625,21 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fixed: Batch 4.
 ### Study paths
 
-- [ ] **M-066** `content/path/n5.json › stage daily-life › step reading:short`
+- [x] **M-066** `content/path/n5.json › stage daily-life › step reading:short`
   - Problem: The N5 short passages n5-rd-001..004 are placed after grammar lesson 6 but use grammar taught later: 「テストのあとで」 (lesson 9), 「行くことができません」 (10), 「風邪で…痛いんです」 (14), 「降ったので」 (11), 「辛すぎた」 (12), 「持ってきてください」/「出かけないで」 (7, 8). A beginner at this point cannot read them.
   - Fix: Remove {"kind":"reading","format":"short"} from stage daily-life and put it in stage natural, directly after {"kind":"grammar","lesson":12} (before the cloze step). In the daily-life about text delete 'read your first short notes' / 讀第一篇短文, e.g. en: 'Verbs and adjectives change their form: practise the forms and choose what to say in everyday situations.' zhHant: '動詞和形容詞會變化：練習各種變化形，並練習在日常情境中選擇該說的話。'
   - Second check: Checked by the main reviewer.
-- [ ] **M-067** `content/path/n5.json › stage numbers-questions › step listening:quick`
+  - Fixed: Batch 4.
+- [x] **M-067** `content/path/n5.json › stage numbers-questions › step listening:quick`
   - Problem: listening:quick comes after grammar lesson 4, but the N5 quick items n5-ls-022..029 need later grammar: 「持ちましょうか」 and 「食べませんか」 (lesson 6), 「閉めてください」 and 「撮ってもいいですか」 (7), 「寒いですから」 (11). The stage text promises 'short lines by ear' for a learner who has met only lessons 1-4.
   - Fix: Remove {"kind":"listening","format":"quick"} from stage numbers-questions and add it to stage natural after {"kind":"grammar","lesson":11}. Change the numbers-questions about to en: 'Count things, tell the time and ask questions.' zhHant: '學會數東西、說時間和提問。'
   - Second check: Checked by the main reviewer.
-- [ ] **M-068** `content/path/n5.json › stage linking › step listening:task; stage people › listening:point, reading:medium`
+  - Fixed: Batch 4.
+- [x] **M-068** `content/path/n5.json › stage linking › step listening:task; stage people › listening:point, reading:medium`
   - Problem: The N5 task conversations are placed after grammar lesson 8 but use 「〜んです」 (lesson 14: n5-ls-004, 006, 007), 「〜あとで」 (9), 「ことができる」 (10), 「でしょう」 (10). The key-point items (after lesson 10) use 「んです」 (14) and 「から」 (11); the medium passages (after lesson 10) use 「と思う」 (10), 「とき」 (11), 「一番」 (12), 「つもり」 (10).
   - Fix: Move {"kind":"listening","format":"task"} out of stage linking and {"kind":"listening","format":"point"} out of stage people, and put both in stage wrap-up directly after {"kind":"grammar","lesson":14}; move {"kind":"reading","format":"medium"} out of stage people to stage natural after {"kind":"grammar","lesson":12}. Update the three about texts to drop the mentions of listening/'longer texts' accordingly (linking: remove ', and listen to conversations to decide what someone should do next' / 並練習聽完對話後判斷接下來該做什麼; people: remove 'longer texts about everyday life. Listen for one key point in a conversation.' / 閱讀較長的日常生活短文，並練習在對話中聽出重點).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Screens (screenshots)
 
 - [x] **M-069** `#/topic/keigo?level=N1 (tables in sections 1 and 2) › zh-Hant-light-375, zh-Hant-dark-375 (same for 101-topic-particles-N1 at 375 in zh-Hant and en, and the narrow 用/Use column at 768) › scripts/review/out/shots/zh-Hant-light-375/099-topic-keigo-N1.png`
@@ -595,22 +659,26 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Change `grid gap-2` to `grid grid-cols-1 gap-2` on the three lesson lists in Level.tsx (and the same pattern in Learn.tsx and Path.tsx), so the column is minmax(0,1fr) and `truncate` can shorten the text.
   - Second check: Checked by the main reviewer.
   - Fixed: Batch 4.
-- [ ] **M-072** `src/components/ui.tsx (ProgressBar) › 110 screens, 1,322 elements`
+- [x] **M-072** `src/components/ui.tsx (ProgressBar) › 110 screens, 1,322 elements`
   - Problem: axe (serious): ProgressBar renders role="progressbar" without an accessible name, so screen readers announce an unnamed progress bar on every lesson row.
   - Fix: Add an `aria-label` prop to ProgressBar and pass a translated label (e.g. t('level.lessonProgress', { n, m })); or render it aria-hidden when the same numbers are shown as text next to it.
   - Second check: Checked by the main reviewer.
-- [ ] **M-073** `furigana rt and secondary text (text-slate-500 #62748e on white/indigo-50: 4.26–4.34:1); bottom-nav review badge (white on the badge colour: 3.75:1); `.opacity-70` text (4.18:1) › 27 screens light, 11 dark`
+  - Fixed: Batch 4.
+- [x] **M-073** `furigana rt and secondary text (text-slate-500 #62748e on white/indigo-50: 4.26–4.34:1); bottom-nav review badge (white on the badge colour: 3.75:1); `.opacity-70` text (4.18:1) › 27 screens light, 11 dark`
   - Problem: axe (serious): text below the WCAG AA 4.5:1 ratio. Most nodes are furigana (<rt>) and grey secondary lines; the due-count badge in the bottom navigation is 3.75:1.
   - Fix: Use text-slate-600 (light) for rt and secondary text on tinted backgrounds; darken the badge background one step (e.g. bg-rose-600 → bg-rose-700) or use a dark text colour; replace opacity-70 with a solid colour that meets 4.5:1.
   - Second check: Checked by the main reviewer.
-- [ ] **M-074** `src/components/Layout.tsx (header About link h-10 w-10, language button h-10, back link h-10 w-10), src/components/ui.tsx Segmented (min-h-9), speaker buttons (h-9 w-9), 'End'/'結束' and 'Submit'/'交卷' text buttons (20 px high), kana-test option buttons (h-9 w-9)`
+  - Fixed: Batch 4.
+- [x] **M-074** `src/components/Layout.tsx (header About link h-10 w-10, language button h-10, back link h-10 w-10), src/components/ui.tsx Segmented (min-h-9), speaker buttons (h-9 w-9), 'End'/'結束' and 'Submit'/'交卷' text buttons (20 px high), kana-test option buttons (h-9 w-9)`
   - Problem: Primary controls under 44 px at 375 px: header About and back (40×40) on 159–207 screens, module tabs 36 px, speaker buttons 36×36, the End and Submit text buttons 28×20 in drills and tests, kana-test answer buttons 36×36.
   - Fix: Use h-11 w-11 (44 px) for header icon buttons and the speaker button, min-h-11 for Segmented options, and give the End/Submit text buttons `inline-flex min-h-11 items-center px-2`; kana-test buttons h-11 w-11.
   - Second check: Checked by the main reviewer.
-- [ ] **M-075** `src/pages/Topic.tsx table wrappers (overflow-x-auto) › #/topic/numbers, 096-topic-numbers, 097-topic-numbers-table`
+  - Fixed: Batch 4.
+- [x] **M-075** `src/pages/Topic.tsx table wrappers (overflow-x-auto) › #/topic/numbers, 096-topic-numbers, 097-topic-numbers-table`
   - Problem: axe (serious): a horizontally scrollable table wrapper cannot be reached or scrolled with the keyboard.
   - Fix: Give the overflow-x-auto wrapper tabIndex={0}, role="region" and an aria-label (the table caption).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [x] **M-076** `level data loading (level, lesson, grammar, kana routes) › scripts/review/out/lighthouse/*.report.json`
   - Problem: Lighthouse mobile performance 71-75 on every content page: Largest Contentful Paint 11.3-20.7 s (good is under 2.5 s). Content waits for the whole level data chunk (N5 data 255 KB gzip on the home page; 3.3 MB total weight on the N1 vocabulary lesson) plus about 1 MB of Noto Sans JP/TC subsets.
   - Fix: Split level data so a route loads only what it shows (per-lesson vocab chunks; grammar index separate from point bodies), render the shell and headings before data arrives, and preload the font subsets the shell uses. Re-run perf.ts lighthouse; target LCP under 4 s.
@@ -633,10 +701,11 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: In src/lib/backup.ts change `ef: z.number().min(1).max(5),` to `ef: z.number().min(1),`. Also cap the value where it is produced, in src/lib/srs.ts review(): `const ef = Math.min(5, Math.max(MIN_EASE, round2(...)))`, so exported values stay bounded.
   - Second check: Checked by the main reviewer.
   - Fixed: Batch 4.
-- [ ] **M-080** `src/lib/kana.ts:12`
+- [x] **M-080** `src/lib/kana.ts:12`
   - Problem: normalizeKana deletes the typographic apostrophe ’ together with punctuation, before the conversion to kana. A learner who types the n-apostrophe with a phone keyboard (smart punctuation turns ' into ’) gets kin’en -> きねん instead of きんえん, so a correct romaji answer is marked wrong (checked: normalizeKana("kin’en") returns きねん, while "kin'en" returns きんえん). The apostrophe is exactly the character the comment on line 13 says must survive.
   - Fix: Replace `.replace(/[\s　〜~・。、.,!?！？’]/g, '')` with `.replace(/[’‘ʼ]/g, "'").replace(/[\s　〜~・。、.,!?！？]/g, '')` (turn the typographic apostrophes into ' first, then drop the punctuation).
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 - [x] **M-081** `src/App.tsx:29`
   - Problem: There is no error boundary anywhere in src (grep for ErrorBoundary finds nothing). Any exception thrown while rendering a page (for example grammar.examples[0] undefined in FlashView, or a missing key in conjReference) unmounts the whole tree and leaves a blank white page with no way back.
   - Fix: Add a class component ErrorBoundary (getDerivedStateFromError + componentDidCatch) that renders a Card with t('common.error') and a Link to '/' plus a reload Button, and wrap it around <Outlet /> in Layout (`<ErrorBoundary key={location.pathname}><Outlet /></ErrorBoundary>`) so navigating away resets it.
@@ -662,44 +731,53 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Add a prop `numberKeys?: boolean` (default true) to McView and call `useNumberKeys(numberKeys && !revealed && !locked, ...)`; pass `numberKeys={false}` to the McView in ReadingRun (Skills.tsx:189).
   - Second check: Checked by the main reviewer.
   - Fixed: Batch 4.
-- [ ] **M-086** `src/components/questions.tsx:154`
+- [x] **M-086** `src/components/questions.tsx:154`
   - Problem: After an answer the right and wrong options are marked only by border/background colour (emerald vs rose vs dim). The option buttons carry no icon, no text and no accessible state for correct/wrong (only a data-correct attribute), so colour is the only signal (WCAG 1.4.1) and screen-reader users cannot tell which option was right. The same applies to OrderView (line 218) and to every review in AnswerReview.
   - Fix: Inside each option button, when revealed, add `{revealed && i === q.answer && (<><CheckIcon aria-hidden /><span className="sr-only">{t('practice.correct')}</span></>)}` and `{revealed && i === choice.selected && i !== q.answer && (<><CrossIcon aria-hidden /><span className="sr-only">{t('practice.wrong')}</span></>)}`; do the same in OrderView.
   - Second check: Checked by the main reviewer.
-- [ ] **M-087** `src/components/questions.tsx:469`
+  - Fixed: Batch 4.
+- [x] **M-087** `src/components/questions.tsx:469`
   - Problem: In the matching game the selected cell (indigo border) and the wrong pair (rose border) are shown by colour only, and the buttons have no aria-pressed or other state, so screen-reader users cannot know which item is selected and colour-blind users cannot see a wrong pair.
   - Fix: Add `aria-pressed={isSelected}` to both button lists (pass it from cell()) and, for a wrong pair, add a visible CrossIcon and `<span className="sr-only">{t('practice.wrong')}</span>` inside the button while wrongPair is set.
   - Second check: Checked by the main reviewer.
-- [ ] **M-088** `src/components/Ja.tsx:84`
+  - Fixed: Batch 4.
+- [x] **M-088** `src/components/Ja.tsx:84`
   - Problem: In the 'tap' furigana mode the readings are revealed by an onClick on a plain span/p with no tabIndex, role or key handler, and the readings are hidden with visibility:hidden. Keyboard and screen-reader users have no way to reveal the furigana, so a setting offered to everyone is unusable without a mouse or touch.
   - Fix: When canTap, render the element with `role="button" tabIndex={0} aria-pressed={revealed} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setRevealed((r) => !r) } }}` in addition to onClick (and nothing else changed when tappable is false).
   - Second check: Checked by the main reviewer.
-- [ ] **M-089** `src/pages/Skills.tsx:280`
+  - Fixed: Batch 4.
+- [x] **M-089** `src/pages/Skills.tsx:280`
   - Problem: After the learner picks an option the feedback block (right/wrong, explanation, next link) is inserted with no aria-live, no role=status and no focus move, and the clicked option button becomes disabled so focus falls to the body. Screen-reader users get no announcement of the result. ReadingRun has the same problem for its score card (line 214) after 'Check'.
   - Fix: Add `role="status"` to an always-mounted wrapper `<div aria-live="polite">` around the feedback block (and around the reading score card), or move focus to the feedback heading with tabIndex={-1} and ref.focus() in an effect when revealed becomes true.
   - Second check: Checked by the main reviewer.
-- [ ] **M-090** `src/pages/Kana.tsx:189`
+  - Fixed: Batch 4.
+- [x] **M-090** `src/pages/Kana.tsx:189`
   - Problem: The kana detail modal (role=dialog aria-modal) does not move focus into the dialog, does not trap focus and does not return focus to the tapped kana button when closed. Keyboard users keep tabbing through the chart behind the overlay and Escape returns them to the top of the document.
   - Fix: On mount focus the dialog (`ref.current?.focus()` with tabIndex={-1}) or its close button, trap Tab inside it, set `inert` on the page behind while it is open, and on close restore focus to the button that opened it (store document.activeElement before opening).
   - Second check: Checked by the main reviewer.
-- [ ] **M-091** `src/components/LanguagePicker.tsx:37`
+  - Fixed: Batch 4.
+- [x] **M-091** `src/components/LanguagePicker.tsx:37`
   - Problem: The first-visit language dialog (role=dialog aria-modal) does not receive focus, does not trap it and leaves the whole app behind it tabbable. Every new visitor who uses a keyboard lands on the header links behind the overlay, and the dialog has a second h1 in the page.
   - Fix: Focus the dialog heading or the selected radio on mount (`useEffect(() => ref.current?.focus(), [])` with tabIndex={-1}), trap Tab inside it, and mark the rest of the layout `inert` while chosen === null (in Layout: `<div inert={chosen === null}>` around header, main and nav); change the dialog's h1 to h2.
   - Second check: Checked by the main reviewer.
-- [ ] **M-092** `src/pages/Kanji.tsx:128`
+  - Fixed: Batch 4.
+- [x] **M-092** `src/pages/Kanji.tsx:128`
   - Problem: The page heading is built as t('kanji.title', { char: k.char }) ("Kanji 直" / "漢字 直") and rendered as plain text in the UI-language context, so the kanji has no lang="ja". In the zh-Hant UI the Chinese glyph forms are used for the very characters whose Japanese form differs (直, 骨, 海, 今, 令 and others), which defeats the purpose of the page.
   - Fix: Split the string: render `<PageHeader title={<>{t('kanji.title.prefix')} <span lang="ja">{k.char}</span></>} .../>`, or post-process the title with LangText, whose withJapanese wraps the kanji only inside 「」; simplest: change the i18n values to "Kanji 「{char}」" / "漢字「{char}」" and render the heading with <LangText lang={lang}>.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Second review (REVIEW-antigravity.md), merged
 
-- [ ] **M-093** `content/listening/n1/point-01.json › n1-ls-014 › script[12]`
+- [x] **M-093** `content/listening/n1/point-01.json › n1-ls-014 › script[12]`
   - Problem: 先生の顔色が変わってね is used for a professor who becomes excited about unused records; 顔色が変わる means turning pale or angry, not eager interest.
   - Fix: Use 先生の目の色が変わってね and update zhHant to 老師的眼神馬上就變了 (en likewise).
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-094** `content/reading/n4/passages-01.json › n4-rd-009`
+  - Fixed: Batch 4.
+- [x] **M-094** `content/reading/n4/passages-01.json › n4-rd-009`
   - Problem: A club poster says 毎週木曜日の午後4時半から6時まで会います; 会う is for meeting people, a club session is 集まります or 活動します.
   - Fix: Change {会|あ}います to {集|あつ}まります (or 活動します) and keep the translations.
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 - [x] **M-095** `src/data/conjugation.json (content/conjugation) › honorific.intro`
   - Problem: The intro says いらっしゃる, くださる, なさる, おっしゃる are regular in every form except before ます, but their imperative is irregular too (いらっしゃい, ください, なさい, おっしゃい), as the table below it shows.
   - Fix: Rewrite en and zhHant: they take い instead of り before ます and in the imperative (いらっしゃい, ください); every other form is regular.
@@ -710,57 +788,78 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Shuffle options in ReadingRun with a per-run seed (passageQuestions/clozeQuestions with shuffle on) and rebalance the stored answer positions.
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 2.
-- [ ] **M-097** `src/lib/srs.ts review() › src/components/Session.tsx record()`
+- [x] **M-097** `src/lib/srs.ts review() › src/components/Session.tsx record()`
   - Problem: Every answer advances the card, even several times on the same day: a new word answered in 3 questions and a matching game in one session jumps to reps 3–4 and a 15–38 day interval.
   - Fix: Advance reps and interval at most once per card per day (later answers that day only count lapses); add a test.
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-098** `src/pages/Mistakes.tsx (list and MistakesRun) › src/pages/Review.tsx`
+  - Fixed: Batch 4.
+- [x] **M-098** `src/pages/Mistakes.tsx (list and MistakesRun) › src/pages/Review.tsx`
   - Problem: Kanji (n*-k-*) and topic-quiz ids are kept in Mistakes and Review, but the list renders nothing for them (an empty row under 錯 1 次) and the session summary shows empty missed cards.
   - Fix: Render a kanji row and a topic-question row for those ids in the Mistakes list, and pass renderMissed to Session in MistakesRun and ReviewBody.
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-099** `src/components/questions.tsx (hideOptions) › src/pages/Mock.tsx listening section`
+  - Fixed: Batch 4.
+- [x] **M-099** `src/components/questions.tsx (hideOptions) › src/pages/Mock.tsx listening section`
   - Problem: Without a Japanese voice the mock exam listening items whose choices are only spoken show numbers with no text, play is disabled and the transcript is hidden: those questions cannot be answered (upgrades the ui-auto minor tts-mock-warning).
   - Fix: When no voice is available, show the options and the transcript in the mock exam (and warn on the start page).
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-100** `scripts/merge.ts:182 (compounds from the same level only) › src/pages/Kanji.tsx, src/lib/kanjiDrill.ts`
+  - Fixed: Batch 4.
+- [x] **M-100** `scripts/merge.ts:182 (compounds from the same level only) › src/pages/Kanji.tsx, src/lib/kanjiDrill.ts`
   - Problem: Kanji compounds are taken only from the same level vocabulary: 994 kanji have none (N4 60, N3 49, N2 154, N1 731), so their pages show no example words and the kanji drill asks only the meaning.
   - Fix: Take compounds from the vocabulary of that level and the levels below (merge.ts), and resolve them across loaded levels on the kanji page and in the drill.
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 - [ ] **M-101** `src/data/vocab/n3.json, n2.json (17 greetings: おはよう n2-v-0284, こんにちは n3-v-0947, ありがとう n3-v-0346, すみません n3-v-0246 …)`
   - Problem: The everyday greetings and set phrases (おはよう, こんにちは, こんばんは, さようなら, ありがとう, すみません, ごめんなさい, はじめまして, よろしく, いただきます, ごちそうさま, いってきます, いってらっしゃい, ただいま, おかえり, どういたしまして) are N3/N2 vocabulary, so an N5 learner never drills them.
   - Fix: Add them to N5 vocabulary (a greetings lesson early in the N5 path) and drop them from N3/N2, keeping progress by mapping the old ids.
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-102** `src/data/path/n4.json … n1.json (content/path)`
+- [x] **M-102** `src/data/path/n4.json … n1.json (content/path)`
   - Problem: In the N4–N1 study paths, reading starts only around lesson 8–9 and listening only at lesson 14+, and listening runs from long items (task, point, summary) to the short ones (quick, utterance) at the end.
   - Fix: Spread reading and listening from early stages and order listening from short to long.
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-103** `content/vocab/n4 › n4-v-0111 親 › meanings.en`
+  - Fixed: Batch 4.
+- [x] **M-103** `content/vocab/n4 › n4-v-0111 親 › meanings.en`
   - Problem: The English meanings end with "key" (a card-game sense from JMdict) beside parent.
   - Fix: Remove "key".
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-104** `content/vocab/n2 › n2-v-0471 区切る, n2-v-0933 せりふ › meanings.en`
+  - Fixed: Batch 4.
+- [x] **M-104** `content/vocab/n2 › n2-v-0471 区切る, n2-v-0933 せりふ › meanings.en`
   - Problem: 区切る lists only "to punctuate; to mark off (with a comma)" while the Chinese and the example use "divide"; せりふ lists "comment; remark; phrase" while the Chinese and the example use "lines (in a play)".
   - Fix: 区切る: ["to divide", "to partition", "to punctuate"]; せりふ: ["lines (in a play or film)", "remark", "phrase"].
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 - [x] **M-105** `content/vocab/n5 › n5-v-0599 外(ほか) and n5-v-0361 外(そと)`
   - Problem: Two N5 words are both written 外; the ほか entry is written with kanji while its example uses kana (ほかに質問は…), so kanji-only questions show 外 and accept only one of two right readings.
   - Fix: Write n5-v-0599 as ほか (alt 他, 外) and drop it from the 外 kanji compounds; see also the second-reading fix for typed answers.
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 2.
-- [ ] **M-106** `content/checkpoint/n5.json › explain (25 of 26 items) › scripts/lib/checks.ts checkpointProblems()`
+- [x] **M-106** `content/checkpoint/n5.json › explain (25 of 26 items) › scripts/lib/checks.ts checkpointProblems()`
   - Problem: N5 checkpoint explanations quote Japanese words with kanji but no furigana (面白くない, 両親, 冷蔵庫, 誕生日 …), unlike every other explanation on the site; the validator does not check checkpoint explanations.
   - Fix: Add {base|rt} furigana to the Japanese in those explanations and run the prose check on checkpoint explain fields.
   - Second check: Checked by the main reviewer against the source.
-- [ ] **M-107** `src/data and content: 網絡 (4), 信號 (16), 工資 (14), 複印 (6)`
+  - Fixed: Batch 4.
+- [x] **M-107** `src/data and content: 網絡 (4), 信號 (16), 工資 (14), 複印 (6)`
   - Problem: Mainland terms in Chinese meanings and translations: 網絡, 信號, 工資, 複印 (Taiwan: 網路, 訊號, 薪水／薪資, 影印).
   - Fix: Replace with 網路, 訊號, 薪水／薪資, 影印 (check each context).
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 - [ ] **M-108** `src/components/Loc.tsx withJapanese() › about 420 zhHant strings (N5 grammar 121, N3 grammar 55, N1 grammar 36, N1 kanji 34 …)`
   - Problem: In Chinese text every 「…」 is tagged lang="ja", but about 420 quoted segments are Chinese (「是」, 「明天會去」, 「無法回答」), so screen readers read them as Japanese and the Japanese glyph forms are used. The site convention is 『』 for Chinese.
   - Fix: Change the Chinese 「…」 to 『…』 in content (scripted, list reviewed by hand) and add a validator check: a 「」 segment in zhHant with no kana and Chinese-only function characters fails.
   - Second check: Checked by the main reviewer against the source.
+### Second review, part 2 (REVIEW-antigravity-2.md), merged
 
-## Minor findings (499)
+- [x] **M-109** `content/grammar/n1/lesson-12.json › n1-g-088, n1-g-089, n1-g-094 › formation (also n2/lesson-12.json › n2-g-085)`
+  - Problem: The formulas first write Vない形（ないを取る）, then "Vない形 + ないではおかない / ないではすまない / ないものでもない / ないでもない", which doubles ない (*感動させないないではおかない). n2-g-085 writes "Vない形 + まい" for Group 2 in the same way.
+  - Fix: Write Vない形（ないを取る）+ ないではおかない / ないではすまない / ないものでもない / ないでもない, and Vない形（ないを取る）+ まい in n2-g-085.
+  - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
+- [x] **M-110** `content/grammar › n3-g-070 (來著); n3-g-006, n3-g-104, n2-g-068, n2-g-137 (做飯) › zhHant`
+  - Problem: Mainland wording in the Traditional Chinese text: 來著 (n3-g-070, in the meaning, explanation, notes, examples and exercises) and 做飯 (four examples). Taiwan learners say …的啊？／…對吧？ and 煮飯.
+  - Fix: Rewrite 來著 with Taiwan phrasing (…的啊？／…對吧？, and notes.en accordingly) and change 做飯 to 煮飯. The 一次性 part of ZH2-001 is not taken: it is normal Taiwan usage for "one-time".
+  - Second check: Checked by the main reviewer against the source; the 一次性 part was rejected.
+  - Fixed: Batch 4.
+
+## Minor findings (518)
 
 To-do list: these stay open after the critical and major fixes.
 
@@ -1610,9 +1709,10 @@ To-do list: these stay open after the critical and major fixes.
 - [ ] **m-256** `#/learn (core topics list) › zh-Hant-light-375, zh-Hant-dark-375, en-light-375, en-dark-375 › scripts/review/out/shots/en-light-375/005-learn.png`
   - Problem: In the core-topic rows the N5-N1 level chips take about half of the row width, so the title and description are squeezed into a column of about 8 Chinese characters or 12 English letters. Titles wrap word by word (Keigo / (honorific / language)), furigana wraps away from its word (こそあど split as こそあ/ど, 數字と助數詞 broken over two lines), and the rows become 150-200px tall.
   - Fix: In src/pages/Learn.tsx (Row call around lines 48-68), do not put the chips in the right slot on narrow screens: render them under the description (e.g. wrap the right content in `hidden sm:flex` and add the same chips in a `mt-1 flex gap-1 sm:hidden` line inside `sub`), so the text column gets the full width.
-- [ ] **m-257** `#/ with seeded progress (header nav with due and mistake badges) › zh-Hant-light-768, zh-Hant-light-1280, zh-Hant-dark-768, zh-Hant-dark-1280, en-light-768, en-light-1280, en-dark-768, en-dark-1280 › scripts/review/out/shots/en-light-1280/004-home-progress.png`
+- [x] **m-257** `#/ with seeded progress (header nav with due and mistake badges) › zh-Hant-light-768, zh-Hant-light-1280, zh-Hant-dark-768, zh-Hant-dark-1280, en-light-768, en-light-1280, en-dark-768, en-dark-1280 › scripts/review/out/shots/en-light-1280/004-home-progress.png`
   - Problem: On the top nav (768 and 1280) the red count badges on 複習/錯題 (Review/Mistakes) sit on top of the last letter of the label (習, 題; the w of Review, the s of Mistakes), partly hiding it.
   - Fix: In src/components/Layout.tsx line 65 move the badge off the text: change `-right-2.5 -top-1.5` to `-right-4 -top-2` for the desktop nav and add `pr-3` to the nav link, or place the badge inline (`ml-1` static) instead of absolute.
+  - Fixed: Batch 4.
 - [ ] **m-258** `#/level/N5 › en-light-375, en-dark-375 › scripts/review/out/shots/en-light-375/006-level-N5-vocab.png`
   - Problem: The tab bar (Vocabulary, Grammar, Kanji, Reading, Listening) scrolls sideways at 375 and the last tab is cut in half (Liste) with no hint that more can be scrolled.
   - Fix: In src/pages/Level.tsx (~line 119) add a right-edge fade or reduce tab padding/gap (px-2.5) so all five tabs fit, or at least scroll the active tab into view.
@@ -2347,6 +2447,65 @@ To-do list: these stay open after the critical and major fixes.
 - [ ] **m-499** `REVIEW-antigravity.md › CODE-014`
   - Problem: Engine and UI edge cases (kana ゆく → ゆいて, 関する passive, hiragana+extended kana drill with 0 questions, mock pause without Quit).
   - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
+### Second review, part 2 (REVIEW-antigravity-2.md), merged
+
+- [ ] **m-500** `content/grammar › n4-g-026, n4-g-029, n4-g-042, n2-g-029, n1-g-013, n1-g-015, n1-g-016, n1-g-037 › notes.zhHant, explanation.zhHant, formation`
+  - Problem: The Chinese notes and some formulas say 「ます」形 for the ます-stem, while other points write 「ます」形去掉「ます」 or Vます形（ますを取る）.
+  - Fix: Write 「ます」形去掉「ます」 (or Vます形（ますを取る）) in these points for consistency.
+- [ ] **m-501** `content/grammar/n2/lesson-12.json › n2-g-086, n2-g-088, n2-g-089 › formation`
+  - Problem: Vます形 + かねない / 得る / かねる without （ますを取る）.
+  - Fix: Add （ますを取る） for consistency with other points.
+- [ ] **m-502** `content/grammar/n1/lesson-13.json › n1-g-102 › pattern, formation`
+  - Problem: The pattern 〜（の）なんのって marks の as optional; in standard use の is required and the final って is the optional part (痛いのなんの).
+  - Fix: Use the pattern 〜のなんのって and note that って can be dropped (〜のなんの).
+- [ ] **m-503** `content/grammar/n1/lesson-03.json › n1-g-021 › examples[2].zhHant`
+  - Problem: 這台困難的手術 uses the Mainland classifier 台 for an operation.
+  - Fix: Write 這場困難的手術.
+- [ ] **m-504** `#/kanji/n5-k-002 › src/i18n/en.json kanji.strokes; stroke numbers in dark mode`
+  - Problem: "1 strokes" in English (no singular), and the red stroke-order numbers are dim in dark mode.
+  - Fix: Use a singular form for 1 and brighten the stroke numbers in dark mode.
+- [ ] **m-505** `#/conjugation/drill (verb form chips) › #/placement, #/about (en.json)`
+  - Problem: Verb form chips show Japanese only while adjective chips also show English; the placement and about pages still say more levels are coming although all five are published.
+  - Fix: Add short English glosses to the verb chips and remove the stale sentences.
+- [ ] **m-506** `src/pages/Settings.tsx`
+  - Problem: The segmented control flashes mixed colours during fast theme switching; Reset progress does not bring the first-visit language picker back.
+  - Fix: Drop the colour transition on the active segment; decide whether reset should also reset the picker and say so.
+- [ ] **m-507** `content/grammar/n5/lesson-08..14 › n5-g-046, 056, 064, 071, 082`
+  - Problem: 普通形 and 普通体 mixed in n5-g-064, an extra space in （ます を取る） in n5-g-082, and some helpful remarks in notes.en missing from notes.zhHant.
+  - Fix: Align the terms, trim the space and port the missing remarks.
+- [ ] **m-508** `content/grammar/n4 › n4-g-001, 003, 005, 008, 010, 011, 015, 018, 027, 050, 053; lessons.json lesson 8`
+  - Problem: Pattern shorthand without the stem vowel, う → わ not stated for 言われる/言わせる, keys that miss the comma-less or kana form, a negative paraphrased as positive (n4-g-005), and a lesson title missing two points.
+  - Fix: Clarify the patterns, broaden the keys, keep the negative in n4-g-005 and extend the lesson 8 title.
+- [ ] **m-509** `content/grammar/n3 › n3-g-008, 023, 028, 043, 046, 048, 067, 077, 080, 092, 096`
+  - Problem: Formation strings that leave out drilled attachments, glosses that lose the nuance of おかげで / をきっかけに, and お〜いただけないでしょうか labelled 尊敬.
+  - Fix: Refine the formation strings and glosses; call お〜いただく humble.
+- [ ] **m-510** `content/grammar/n2 › n2-g-006 examples[2], n2-g-016 examples[3]`
+  - Problem: Train doors opening read {開|ひら}く (あく is usual); ラーメンをはじめ translated 除了拉麵.
+  - Fix: Use {開|あ}く／{開|あ}かない and 以拉麵為首.
+- [ ] **m-511** `content/grammar/n2 › n2-g-079, 081, 085, 091`
+  - Problem: Formation strings leave out attachments used in the examples; 来まい has no reading (こまい).
+  - Fix: Extend the formation strings and write 来まい（こまい）.
+- [ ] **m-512** `content/grammar/n1 › n1-g-080, 107, 110`
+  - Problem: 信頼するに足る証拠 (信用 is the usual collocation), the ごとく formation omits かの, and なりとも sounds stiff where 何なりと is natural.
+  - Fix: Fix the collocation, add かのごとく and consider なりと.
+- [ ] **m-513** `content/grammar/n1 › n1-g-006, 017, 024, 031, 033, 034, 038, 039, 041, 044, 046, 047, 048, 051`
+  - Problem: n1-g-033 says とあって is in the next lesson (it is lesson 7), a stray B in n1-g-038, a literary but valid distractor in n1-g-024, しまい missing in n1-g-046, and formation strings without the noun/な-adjective variants.
+  - Fix: Fix the lesson reference, the typo and the formation strings; replace the distractor.
+- [ ] **m-514** `content/grammar/n4 › n4-g-058, 064, 093, 097`
+  - Problem: Japanese forms 辞 and 譲 inside Chinese prose (辞書形, 謙譲語).
+  - Fix: Write 辭書形 and 謙讓語.
+- [ ] **m-515** `content/grammar n5–n2 (zhHant)`
+  - Problem: Chinese glosses inside 「」 (so they are tagged as Japanese), mixed verb-class and register terms, 櫃台, 只占, 部下.
+  - Fix: Use 『』 for Chinese inside Chinese text, standardise the terms, and use 櫃檯, 只佔, 部屬.
+- [ ] **m-516** `content/grammar/n2/lesson-10..18 (zhHant)`
+  - Problem: MOE orthography (月台, 秘密, 油污, 債台高築), calques (滿員電車, 香菸的火), 第Ⅰ類 numerals and Chinese metalanguage inside 「」.
+  - Fix: Apply MOE forms, rewrite the calques and unify the terms and brackets.
+- [ ] **m-517** `content/grammar/n1/lesson-10..17 (zhHant)`
+  - Problem: Typos 棉薄之力 and 不再睡前吃, Japanese 研修, 企劃書 vs 企畫書, 『』 at the top level in n1-g-091, and 台 for 臺.
+  - Fix: Fix the typos and align the terms.
+- [ ] **m-518** `content/grammar/n1/lesson-01..06 (zhHant)`
+  - Problem: 話筒 for 受話器, 舞台, 『』 around plain dialogue, and colloquial 一塊錢 in formal text.
+  - Fix: Use 聽筒, 舞臺, 「」 and 一元.
 
 ## Limits
 

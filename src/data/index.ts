@@ -238,6 +238,12 @@ export function loadLevel(level: Level): Promise<LevelData> {
   )
 }
 
+/** The kanji of a level and of the easier levels with content (readings for questions about compounds). */
+export function loadKanjiUpTo(level: Level): Promise<Kanji[]> {
+  const levels = availableLevels.filter((l) => LEVELS.indexOf(l) <= LEVELS.indexOf(level))
+  return Promise.all(levels.map((l) => allLessons<Kanji>('kanji', l))).then((parts) => parts.flat())
+}
+
 export function loadAll(): Promise<LevelData[]> {
   return Promise.all(availableLevels.map(loadLevel))
 }

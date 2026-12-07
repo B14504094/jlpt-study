@@ -73,7 +73,7 @@ function TopicBody({ file }: { file: TopicFile }) {
         </div>
       )}
       <nav aria-label={t('topic.contents')} className="mb-4 rounded-2xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900">
-        <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{t('topic.contents')}</p>
+        <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t('topic.contents')}</p>
         <ol className="grid gap-0.5 text-sm sm:grid-cols-2">
           {page.sections.map((s, i) => (
             <li key={s.id}>
@@ -141,7 +141,7 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
           return r ? <QuizRow quiz={r.quiz} to={`${back}#${r.section.id}`} title={<Loc text={r.section.title} />} /> : null
         }}
       />
-      <p className="mt-4 text-center text-sm text-slate-500 dark:text-slate-400">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
+      <p className="mt-4 text-center text-sm text-slate-600 dark:text-slate-400">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>
     </div>
   )
 }

@@ -11,6 +11,7 @@ import {
   type Guide,
   type GrammarPoint,
   type ItemType,
+  type Kanji,
   type Level,
   type ListeningFormat,
   type ListeningItem,
@@ -107,6 +108,8 @@ export interface MockContent {
   checkpoint: CheckpointData | null
   reading: ReadingFile | null
   listening: readonly ListeningItem[]
+  /** Kanji of this level and the easier ones (readings for the kanji-writing options). */
+  kanji?: readonly Kanji[]
 }
 
 /**
@@ -185,7 +188,7 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
       case 'kanjiReading':
         return fromWords(kanjiWords, n, (v) => kanjiReadingQuestion(v, vocab, rng))
       case 'orthography':
-        return fromWords(kanjiWords, n, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng))
+        return fromWords(kanjiWords, n, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng, content.kanji))
       case 'context':
         return fromWords(vocab, n, (v) => contextQuestion(v, vocab, rng))
       case 'paraphrase':

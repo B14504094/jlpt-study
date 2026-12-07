@@ -11,6 +11,7 @@ import { useProgress } from '../store/progress.ts'
 import { Session } from '../components/Session.tsx'
 import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf } from './common.tsx'
+import { ItemRow } from './Mistakes.tsx'
 
 export function ReviewPage() {
   const t = useT()
@@ -40,6 +41,7 @@ function ReviewBody({ all }: { all: AllData }) {
         mode="review"
         exitTo="/"
         onRestart={() => setRun(null)}
+        renderMissed={(id) => <ItemRow id={id} all={all} />}
       />
     )
   }

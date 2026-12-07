@@ -116,6 +116,10 @@
         {
           "kind": "topic",
           "topic": "kosoado"
+        },
+        {
+          "kind": "reading",
+          "format": "short"
         }
       ]
     },
@@ -149,6 +153,10 @@
         {
           "kind": "topic",
           "topic": "question-words"
+        },
+        {
+          "kind": "listening",
+          "format": "quick"
         }
       ]
     },
@@ -215,6 +223,10 @@
         {
           "kind": "topic",
           "topic": "giving-receiving"
+        },
+        {
+          "kind": "reading",
+          "format": "medium"
         }
       ]
     },
@@ -248,6 +260,10 @@
         {
           "kind": "topic",
           "topic": "ending-particles"
+        },
+        {
+          "kind": "listening",
+          "format": "utterance"
         }
       ]
     },
@@ -277,10 +293,6 @@
         {
           "kind": "vocab",
           "lesson": 16
-        },
-        {
-          "kind": "reading",
-          "format": "short"
         }
       ]
     },
@@ -317,7 +329,7 @@
         },
         {
           "kind": "reading",
-          "format": "medium"
+          "format": "info"
         }
       ]
     },
@@ -353,8 +365,8 @@
           "topic": "proverbs"
         },
         {
-          "kind": "reading",
-          "format": "info"
+          "kind": "listening",
+          "format": "task"
         }
       ]
     },
@@ -388,10 +400,6 @@
         {
           "kind": "topic",
           "topic": "loanwords"
-        },
-        {
-          "kind": "reading",
-          "format": "cloze"
         }
       ]
     },
@@ -425,6 +433,10 @@
         {
           "kind": "topic",
           "topic": "onomatopoeia"
+        },
+        {
+          "kind": "reading",
+          "format": "cloze"
         }
       ]
     },
@@ -458,10 +470,6 @@
         {
           "kind": "topic",
           "topic": "idioms"
-        },
-        {
-          "kind": "listening",
-          "format": "task"
         }
       ]
     },
@@ -532,10 +540,6 @@
         {
           "kind": "topic",
           "topic": "casual"
-        },
-        {
-          "kind": "listening",
-          "format": "utterance"
         }
       ]
     },
@@ -577,10 +581,6 @@
         {
           "kind": "topic",
           "topic": "confusables"
-        },
-        {
-          "kind": "listening",
-          "format": "quick"
         }
       ]
     },

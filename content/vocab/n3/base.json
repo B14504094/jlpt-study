@@ -101,8 +101,11 @@
     "word": "左右",
     "reading": "さゆう",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vt"
     ],
+    "verbGroup": 3,
     "en": [
       "left and right",
       "right and left"
@@ -792,8 +795,11 @@
     "word": "失業",
     "reading": "しつぎょう",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vi"
     ],
+    "verbGroup": 3,
     "en": [
       "unemployment"
     ],
@@ -5106,9 +5112,9 @@
     ],
     "verbGroup": 1,
     "en": [
-      "to be successful",
-      "to go well",
-      "to be a hit"
+      "to hit",
+      "to win (a prize)",
+      "to be exposed to (sunlight)"
     ],
     "hint": "to be hit, to be successful",
     "jmdictId": "1448810"
@@ -6342,7 +6348,7 @@
       "n"
     ],
     "en": [
-      "cousin (male)"
+      "cousin"
     ],
     "hint": "cousin (male)",
     "alt": [
@@ -10338,7 +10344,7 @@
   },
   {
     "id": "n3-v-0654",
-    "word": "代る",
+    "word": "代わる",
     "reading": "かわる",
     "pos": [
       "v5",
@@ -12091,8 +12097,11 @@
     "word": "禁煙",
     "reading": "きんえん",
     "pos": [
-      "exp"
+      "n",
+      "vs",
+      "vi"
     ],
+    "verbGroup": 3,
     "en": [
       "No Smoking",
       "Smoking Prohibited"
@@ -13508,8 +13517,10 @@
     "word": "健康",
     "reading": "けんこう",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "health"
     ],
@@ -14206,8 +14217,10 @@
     "word": "公平",
     "reading": "こうへい",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "fairness",
       "impartiality",
@@ -16338,6 +16351,7 @@
     "reading": "むす",
     "pos": [
       "v5",
+      "vt",
       "vi"
     ],
     "verbGroup": 1,
@@ -17712,8 +17726,10 @@
     "word": "陽気",
     "reading": "ようき",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "weather",
       "season"

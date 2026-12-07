@@ -1,186 +1,542 @@
 {
- "C-025": {
-  "fixed": "Batch 1",
-  "location": "#/kana/drill (after Start, modes read, p"
- },
- "C-026": {
-  "fixed": "Batch 1",
-  "location": "src/main.tsx (service-worker registratio"
- },
- "C-012": {
-  "fixed": "Batch 2",
-  "location": "src/lib/conjugate.ts › ichidan() / godan"
- },
- "C-013": {
-  "fixed": "Batch 2",
-  "location": "src/lib/conjugate.ts › irregular() (one "
- },
- "C-014": {
-  "fixed": "Batch 2",
-  "location": "content/vocab/n1/base.json › n1-v-0956 来"
- },
- "C-015": {
-  "fixed": "Batch 2",
-  "location": "src/lib/conjDrill.ts › drillAnswer / dri"
- },
- "C-016": {
-  "fixed": "Batch 2",
-  "location": "content/vocab/n3/base.json › n3-v-0532 下"
- },
- "C-017": {
-  "fixed": "Batch 2",
-  "location": "src/lib/conjDrill.ts › wrongForms / conj"
- },
- "C-018": {
-  "fixed": "Batch 2",
-  "location": "src/lib/conjDrill.ts › conjMcQuestion / "
- },
- "C-019": {
-  "fixed": "Batch 2",
-  "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
- },
- "C-020": {
-  "fixed": "Batch 2",
-  "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
- },
- "C-021": {
-  "fixed": "Batch 2",
-  "location": "src/lib/checkpoint.ts kanjiWritingQuesti"
- },
- "C-022": {
-  "fixed": "Batch 2",
-  "location": "src/lib/questions.ts vocabTypeQuestion()"
- },
- "C-023": {
-  "fixed": "Batch 2",
-  "location": "src/lib/questions.ts grammarPatternQuest"
- },
- "C-024": {
-  "fixed": "Batch 2",
-  "location": "src/lib/kanjiDrill.ts kanjiMeaningQuesti"
- },
- "M-095": {
-  "fixed": "Batch 2",
-  "location": "src/data/conjugation.json (content/conju"
- },
- "M-096": {
-  "fixed": "Batch 2",
-  "location": "content/reading/n2/cloze-01.json (all 10"
- },
- "M-105": {
-  "fixed": "Batch 2",
-  "location": "content/vocab/n5 › n5-v-0599 外(ほか) and n"
- },
- "C-001": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n4/lesson-13.json › n4-g"
- },
- "C-002": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n3/lesson-07.json › n3-g"
- },
- "C-003": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n2/lesson-02.json › n2-g"
- },
- "C-004": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n2/lesson-03.json › n2-g"
- },
- "C-005": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n2/lesson-06.json › n2-g"
- },
- "C-006": {
-  "fixed": "Batch 3",
-  "location": "content/grammar/n2/lesson-18.json › n2-g"
- },
- "C-007": {
-  "fixed": "Batch 3",
-  "location": "content/topics/confusables/n5.json › loo"
- },
- "C-008": {
-  "fixed": "Batch 3",
-  "location": "content/topics/numbers/n4.json › n4-q-nu"
- },
- "C-009": {
-  "fixed": "Batch 3",
-  "location": "content/topics/confusables/n1.json › n1-"
- },
- "C-010": {
-  "fixed": "Batch 3",
-  "location": "content/reading/n1/passages-02.json › n1"
- },
- "C-011": {
-  "fixed": "Batch 3",
-  "location": "content/vocab/n4/done › n4-v-0060 › ex.f"
- },
- "C-027": {
-  "fixed": "Batch 3",
-  "location": "content/listening/n2/task-01.json › n2-l"
- },
- "M-062": {
-  "fixed": "Batch 4",
-  "location": "src/store/progress.ts (zustand persist, "
- },
- "M-063": {
-  "fixed": "Batch 4",
-  "location": "src/store/progress.ts persist options ({"
- },
- "M-064": {
-  "fixed": "Batch 4",
-  "location": "src/store/progress.ts (persist writes th"
- },
- "M-065": {
-  "fixed": "Batch 4",
-  "location": "tests/ (9 files, 225 tests, all passing)"
- },
- "M-069": {
-  "fixed": "Batch 4",
-  "location": "#/topic/keigo?level=N1 (tables in sectio"
- },
- "M-070": {
-  "fixed": "Batch 4",
-  "location": "#/mock/N5 (information-retrieval questio"
- },
- "M-071": {
-  "fixed": "Batch 4",
-  "location": "src/pages/Level.tsx:141, 158, 175 (lesso"
- },
- "M-076": {
-  "fixed": "Batch 4",
-  "location": "level data loading (level, lesson, gramm"
- },
- "M-077": {
-  "fixed": "Batch 4",
-  "location": "src/store/progress.ts:129 (same in src/s"
- },
- "M-078": {
-  "fixed": "Batch 4",
-  "location": "src/store/progress.ts:71-130 and src/sto"
- },
- "M-079": {
-  "fixed": "Batch 4",
-  "location": "src/lib/backup.ts:9 (ef: z.number().min("
- },
- "M-081": {
-  "fixed": "Batch 4",
-  "location": "src/App.tsx:29"
- },
- "M-082": {
-  "fixed": "Batch 4",
-  "location": "src/components/Test.tsx:54"
- },
- "M-083": {
-  "fixed": "Batch 4",
-  "location": "src/components/Session.tsx:78"
- },
- "M-084": {
-  "fixed": "Batch 4",
-  "location": "src/components/questions.tsx:318"
- },
- "M-085": {
-  "fixed": "Batch 4",
-  "location": "src/pages/Skills.tsx:189"
- }
+  "C-025": {
+    "fixed": "Batch 1",
+    "location": "#/kana/drill (after Start, modes read, p"
+  },
+  "C-026": {
+    "fixed": "Batch 1",
+    "location": "src/main.tsx (service-worker registratio"
+  },
+  "C-012": {
+    "fixed": "Batch 2",
+    "location": "src/lib/conjugate.ts › ichidan() / godan"
+  },
+  "C-013": {
+    "fixed": "Batch 2",
+    "location": "src/lib/conjugate.ts › irregular() (one "
+  },
+  "C-014": {
+    "fixed": "Batch 2",
+    "location": "content/vocab/n1/base.json › n1-v-0956 来"
+  },
+  "C-015": {
+    "fixed": "Batch 2",
+    "location": "src/lib/conjDrill.ts › drillAnswer / dri"
+  },
+  "C-016": {
+    "fixed": "Batch 2",
+    "location": "content/vocab/n3/base.json › n3-v-0532 下"
+  },
+  "C-017": {
+    "fixed": "Batch 2",
+    "location": "src/lib/conjDrill.ts › wrongForms / conj"
+  },
+  "C-018": {
+    "fixed": "Batch 2",
+    "location": "src/lib/conjDrill.ts › conjMcQuestion / "
+  },
+  "C-019": {
+    "fixed": "Batch 2",
+    "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
+  },
+  "C-020": {
+    "fixed": "Batch 2",
+    "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
+  },
+  "C-021": {
+    "fixed": "Batch 2",
+    "location": "src/lib/checkpoint.ts kanjiWritingQuesti"
+  },
+  "C-022": {
+    "fixed": "Batch 2",
+    "location": "src/lib/questions.ts vocabTypeQuestion()"
+  },
+  "C-023": {
+    "fixed": "Batch 2",
+    "location": "src/lib/questions.ts grammarPatternQuest"
+  },
+  "C-024": {
+    "fixed": "Batch 2",
+    "location": "src/lib/kanjiDrill.ts kanjiMeaningQuesti"
+  },
+  "M-095": {
+    "fixed": "Batch 2",
+    "location": "src/data/conjugation.json (content/conju"
+  },
+  "M-096": {
+    "fixed": "Batch 2",
+    "location": "content/reading/n2/cloze-01.json (all 10"
+  },
+  "M-105": {
+    "fixed": "Batch 2",
+    "location": "content/vocab/n5 › n5-v-0599 外(ほか) and n"
+  },
+  "C-001": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n4/lesson-13.json › n4-g"
+  },
+  "C-002": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n3/lesson-07.json › n3-g"
+  },
+  "C-003": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n2/lesson-02.json › n2-g"
+  },
+  "C-004": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n2/lesson-03.json › n2-g"
+  },
+  "C-005": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n2/lesson-06.json › n2-g"
+  },
+  "C-006": {
+    "fixed": "Batch 3",
+    "location": "content/grammar/n2/lesson-18.json › n2-g"
+  },
+  "C-007": {
+    "fixed": "Batch 3",
+    "location": "content/topics/confusables/n5.json › loo"
+  },
+  "C-008": {
+    "fixed": "Batch 3",
+    "location": "content/topics/numbers/n4.json › n4-q-nu"
+  },
+  "C-009": {
+    "fixed": "Batch 3",
+    "location": "content/topics/confusables/n1.json › n1-"
+  },
+  "C-010": {
+    "fixed": "Batch 3",
+    "location": "content/reading/n1/passages-02.json › n1"
+  },
+  "C-011": {
+    "fixed": "Batch 3",
+    "location": "content/vocab/n4/done › n4-v-0060 › ex.f"
+  },
+  "C-027": {
+    "fixed": "Batch 3",
+    "location": "content/listening/n2/task-01.json › n2-l"
+  },
+  "M-062": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts (zustand persist, "
+  },
+  "M-063": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts persist options ({"
+  },
+  "M-064": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts (persist writes th"
+  },
+  "M-065": {
+    "fixed": "Batch 4",
+    "location": "tests/ (9 files, 225 tests, all passing)"
+  },
+  "M-069": {
+    "fixed": "Batch 4",
+    "location": "#/topic/keigo?level=N1 (tables in sectio"
+  },
+  "M-070": {
+    "fixed": "Batch 4",
+    "location": "#/mock/N5 (information-retrieval questio"
+  },
+  "M-071": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Level.tsx:141, 158, 175 (lesso"
+  },
+  "M-076": {
+    "fixed": "Batch 4",
+    "location": "level data loading (level, lesson, gramm"
+  },
+  "M-077": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts:129 (same in src/s"
+  },
+  "M-078": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts:71-130 and src/sto"
+  },
+  "M-079": {
+    "fixed": "Batch 4",
+    "location": "src/lib/backup.ts:9 (ef: z.number().min("
+  },
+  "M-081": {
+    "fixed": "Batch 4",
+    "location": "src/App.tsx:29"
+  },
+  "M-082": {
+    "fixed": "Batch 4",
+    "location": "src/components/Test.tsx:54"
+  },
+  "M-083": {
+    "fixed": "Batch 4",
+    "location": "src/components/Session.tsx:78"
+  },
+  "M-084": {
+    "fixed": "Batch 4",
+    "location": "src/components/questions.tsx:318"
+  },
+  "M-085": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Skills.tsx:189"
+  },
+  "M-045": {
+    "fixed": "Batch 2",
+    "location": "content/conjugation/reference.json › hon"
+  },
+  "M-001": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n3/lesson-02.json › n3-g"
+  },
+  "M-002": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n3/lesson-04.json › n3-g"
+  },
+  "M-003": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n3/lesson-05.json › n3-g"
+  },
+  "M-004": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n3/lesson-10.json › n3-g"
+  },
+  "M-005": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n2/lesson-04.json › n2-g"
+  },
+  "M-006": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n2/lesson-06.json › n2-g"
+  },
+  "M-007": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n2/lesson-08.json › n2-g"
+  },
+  "M-008": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n2/lesson-09.json › n2-g"
+  },
+  "M-009": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n2/lesson-17.json › n2-g"
+  },
+  "M-010": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-01.json › n1-g"
+  },
+  "M-011": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-02.json › n1-g"
+  },
+  "M-012": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-05.json › n1-g"
+  },
+  "M-013": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-14.json › n1-g"
+  },
+  "M-014": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-14.json › n1-g"
+  },
+  "M-015": {
+    "fixed": "Batch 4",
+    "location": "content/topics/confusables/n5.json › loo"
+  },
+  "M-016": {
+    "fixed": "Batch 4",
+    "location": "content/topics/pronunciation/n5.json › n"
+  },
+  "M-017": {
+    "fixed": "Batch 4",
+    "location": "content/topics/pronunciation/n5.json › n"
+  },
+  "M-018": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "M-019": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n5.json › ch"
+  },
+  "M-020": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "M-021": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n5.json › st"
+  },
+  "M-022": {
+    "fixed": "Batch 4",
+    "location": "content/topics/kosoado/n4.json › n4-q-ko"
+  },
+  "M-023": {
+    "fixed": "Batch 4",
+    "location": "content/topics/numbers/n4.json › decimal"
+  },
+  "M-024": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n4.json › er"
+  },
+  "M-025": {
+    "fixed": "Batch 4",
+    "location": "content/topics/transitivity/n4.json › n4"
+  },
+  "M-026": {
+    "fixed": "Batch 4",
+    "location": "content/topics/giving-receiving/n3.json "
+  },
+  "M-027": {
+    "fixed": "Batch 4",
+    "location": "content/topics/confusables/n1.json › tsu"
+  },
+  "M-028": {
+    "fixed": "Batch 4",
+    "location": "content/reading/n5/passages-01.json › n5"
+  },
+  "M-029": {
+    "fixed": "Batch 4",
+    "location": "content/listening/n2/point-01.json › n2-"
+  },
+  "M-030": {
+    "fixed": "Batch 4",
+    "location": "content/checkpoint/n2.json › usage › n2-"
+  },
+  "M-031": {
+    "fixed": "Batch 4",
+    "location": "content/checkpoint/n1.json › n1-u-012 › "
+  },
+  "M-032": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n3/done/batch-11.json › n3"
+  },
+  "M-033": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n3/done/batch-06.json › n3"
+  },
+  "M-034": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n3/done/batch-07.json › n3"
+  },
+  "M-035": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n2/done (entry n2-v-1323 歯"
+  },
+  "M-036": {
+    "fixed": "Batch 4",
+    "location": "content/kanji/n3/notes.json › n3-k-123 ("
+  },
+  "M-037": {
+    "fixed": "Batch 4",
+    "location": "content/kanji/n3/notes.json › n3-k-240 ("
+  },
+  "M-038": {
+    "fixed": "Batch 4",
+    "location": "content/kanji/n3/notes.json › n3-k-078 ›"
+  },
+  "M-039": {
+    "fixed": "Batch 4",
+    "location": "content/kanji/n3/notes.json › n3-k-166 ›"
+  },
+  "M-040": {
+    "fixed": "Batch 4",
+    "location": "content/kanji/n2/notes.json › 香 › note"
+  },
+  "M-041": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n3/done › n3-v-0121 › ex.f"
+  },
+  "M-043": {
+    "fixed": "Batch 4",
+    "location": "src/lib/conjugate.ts › NO_POTENTIAL / is"
+  },
+  "M-044": {
+    "fixed": "Batch 4",
+    "location": "src/lib/conjugate.ts › irregular(); src/"
+  },
+  "M-046": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n4/base.json › n4-v-0301 お"
+  },
+  "M-047": {
+    "fixed": "Batch 4",
+    "location": "content/vocab › n3-v-1029 蒸す, n1-v-0154 "
+  },
+  "M-048": {
+    "fixed": "Batch 4",
+    "location": "content/vocab › n5-v-0137 終る, n5-v-0617 "
+  },
+  "M-049": {
+    "fixed": "Batch 4",
+    "location": "content/vocab › n5-v-0564 暇, n4-v-0291 下"
+  },
+  "M-050": {
+    "fixed": "Batch 4",
+    "location": "src/lib/questions.ts pickDistractors() /"
+  },
+  "M-051": {
+    "fixed": "Batch 4",
+    "location": "src/lib/questions.ts pickDistractors() /"
+  },
+  "M-052": {
+    "fixed": "Batch 4",
+    "location": "src/lib/questions.ts pickDistractors() /"
+  },
+  "M-053": {
+    "fixed": "Batch 4",
+    "location": "src/lib/questions.ts pickDistractors() /"
+  },
+  "M-054": {
+    "fixed": "Batch 4",
+    "location": "src/lib/questions.ts pickDistractors() /"
+  },
+  "M-055": {
+    "fixed": "Batch 4",
+    "location": "src/store/progress.ts answer() → src/lib"
+  },
+  "M-056": {
+    "fixed": "Batch 4",
+    "location": "src/lib/checkpoint.ts mutateReading() (l"
+  },
+  "M-057": {
+    "fixed": "Batch 4",
+    "location": "src/lib/checkpoint.ts kanjiWritingQuesti"
+  },
+  "M-058": {
+    "fixed": "Batch 4",
+    "location": "src/lib/checkpoint.ts contextQuestion() "
+  },
+  "M-059": {
+    "fixed": "Batch 4",
+    "location": "src/lib/kana.ts checkReading() / normali"
+  },
+  "M-060": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Mistakes.tsx MistakesList (row"
+  },
+  "M-061": {
+    "fixed": "Batch 4",
+    "location": "src/lib/path.ts stepProgress() case \"con"
+  },
+  "M-066": {
+    "fixed": "Batch 4",
+    "location": "content/path/n5.json › stage daily-life "
+  },
+  "M-067": {
+    "fixed": "Batch 4",
+    "location": "content/path/n5.json › stage numbers-que"
+  },
+  "M-068": {
+    "fixed": "Batch 4",
+    "location": "content/path/n5.json › stage linking › s"
+  },
+  "M-072": {
+    "fixed": "Batch 4",
+    "location": "src/components/ui.tsx (ProgressBar) › 11"
+  },
+  "M-073": {
+    "fixed": "Batch 4",
+    "location": "furigana rt and secondary text (text-sla"
+  },
+  "M-074": {
+    "fixed": "Batch 4",
+    "location": "src/components/Layout.tsx (header About "
+  },
+  "M-075": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Topic.tsx table wrappers (over"
+  },
+  "M-080": {
+    "fixed": "Batch 4",
+    "location": "src/lib/kana.ts:12"
+  },
+  "M-086": {
+    "fixed": "Batch 4",
+    "location": "src/components/questions.tsx:154"
+  },
+  "M-087": {
+    "fixed": "Batch 4",
+    "location": "src/components/questions.tsx:469"
+  },
+  "M-088": {
+    "fixed": "Batch 4",
+    "location": "src/components/Ja.tsx:84"
+  },
+  "M-089": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Skills.tsx:280"
+  },
+  "M-090": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Kana.tsx:189"
+  },
+  "M-091": {
+    "fixed": "Batch 4",
+    "location": "src/components/LanguagePicker.tsx:37"
+  },
+  "M-092": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Kanji.tsx:128"
+  },
+  "M-093": {
+    "fixed": "Batch 4",
+    "location": "content/listening/n1/point-01.json › n1-"
+  },
+  "M-094": {
+    "fixed": "Batch 4",
+    "location": "content/reading/n4/passages-01.json › n4"
+  },
+  "M-097": {
+    "fixed": "Batch 4",
+    "location": "src/lib/srs.ts review() › src/components"
+  },
+  "M-098": {
+    "fixed": "Batch 4",
+    "location": "src/pages/Mistakes.tsx (list and Mistake"
+  },
+  "M-099": {
+    "fixed": "Batch 4",
+    "location": "src/components/questions.tsx (hideOption"
+  },
+  "M-100": {
+    "fixed": "Batch 4",
+    "location": "scripts/merge.ts:182 (compounds from the"
+  },
+  "M-102": {
+    "fixed": "Batch 4",
+    "location": "src/data/path/n4.json … n1.json (content"
+  },
+  "M-103": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n4 › n4-v-0111 親 › meaning"
+  },
+  "M-104": {
+    "fixed": "Batch 4",
+    "location": "content/vocab/n2 › n2-v-0471 区切る, n2-v-0"
+  },
+  "M-107": {
+    "fixed": "Batch 4",
+    "location": "src/data and content: 網絡 (4), 信號 (16), 工"
+  },
+  "M-109": {
+    "fixed": "Batch 4",
+    "location": "content/grammar/n1/lesson-12.json › n1-g"
+  },
+  "M-110": {
+    "fixed": "Batch 4",
+    "location": "content/grammar › n3-g-070 (來著); n3-g-00"
+  },
+  "m-257": {
+    "fixed": "Batch 4",
+    "location": "#/ with seeded progress (header nav with"
+  },
+  "M-106": {
+    "fixed": "Batch 4",
+    "location": "content/checkpoint/n5.json › explain (25"
+  }
 }

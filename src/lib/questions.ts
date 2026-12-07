@@ -4,6 +4,7 @@
  */
 import type { GrammarFill, GrammarOrder, GrammarPoint, Localized, Pos, VocabItem } from '../data/schema.ts'
 import { conjQuestionForId, isConjItem } from './conjDrill.ts'
+import { NEVER_PAIRS } from './confusable.ts'
 import { hasKanji, wordFurigana } from './furigana.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
 import {
@@ -29,47 +30,114 @@ export function wordTxt(v: VocabItem): Txt {
 export type PosGroup = 'verb' | 'adj' | 'noun' | 'adv' | 'other'
 
 export function posGroup(pos: readonly Pos[]): PosGroup {
-  if (pos.some((p) => p === 'v1' || p === 'v5' || p === 'vk') || (pos.includes('vs') && !pos.includes('n'))) return 'verb'
+  if (pos.some((p) => p === 'v1' || p === 'v5' || p === 'vk' || p === 'vz') || (pos.includes('vs') && !pos.includes('n'))) return 'verb'
   if (pos.some((p) => p === 'adj-i' || p === 'adj-na' || p === 'adj-pn')) return 'adj'
   if (pos.some((p) => p === 'n' || p === 'pn' || p === 'num' || p === 'ctr' || p === 'adj-no')) return 'noun'
   if (pos.includes('adv')) return 'adv'
   return 'other'
 }
 
-function sharesMeaning(a: VocabItem, b: VocabItem): boolean {
-  return (
-    a.meanings.en.some((m) => b.meanings.en.includes(m)) ||
-    a.meanings.zhHant.some((m) => b.meanings.zhHant.includes(m))
-  )
+/** A gloss without bracketed notes, a leading "to" or article, in lower case: "(my) wife" → "wife". */
+function plainGlosses(glosses: readonly string[]): string[] {
+  const out: string[] = []
+  for (const g of glosses) {
+    const bare = g.toLowerCase().replace(/[(（[［][^)）\]］]*[)）\]］]/g, ' ')
+    for (const part of bare.split(/[;,、；，]/)) {
+      const clean = part.replace(/^\s*(to|the|a|an)\s+/, '').replace(/\s+/g, ' ').trim()
+      if (clean) out.push(clean)
+    }
+  }
+  return out
+}
+
+const glossCache = new WeakMap<VocabItem, { en: string[]; zh: string[] }>()
+function glossesOf(v: VocabItem): { en: string[]; zh: string[] } {
+  let g = glossCache.get(v)
+  if (!g) glossCache.set(v, (g = { en: plainGlosses(v.meanings.en), zh: plainGlosses(v.meanings.zhHant) }))
+  return g
+}
+
+/** Pairs a teacher would accept for each other's meaning that the gloss rule cannot see (M-050 … M-054). */
+const NEVER_PAIR: ReadonlySet<string> = new Set(NEVER_PAIRS.flatMap(([a, b]) => [`${a}|${b}`, `${b}|${a}`]))
+
+/** The old rule: one gloss string is exactly the same. */
+function sharesExactGloss(a: VocabItem, b: VocabItem): boolean {
+  return a.meanings.en.some((m) => b.meanings.en.includes(m)) || a.meanings.zhHant.some((m) => b.meanings.zhHant.includes(m))
+}
+
+/**
+ * Could the meaning of one word also be taken for the other? True when a gloss is the same after
+ * the bracketed notes, "to" and the separators are removed ("wife" and "(my) wife"), in English or
+ * in Chinese, or when the pair is on the reviewed list.
+ */
+export function sharesMeaning(a: VocabItem, b: VocabItem): boolean {
+  if (sharesExactGloss(a, b) || NEVER_PAIR.has(`${a.id}|${b.id}`)) return true
+  const x = glossesOf(a)
+  const y = glossesOf(b)
+  return x.en.some((m) => y.en.includes(m)) || x.zh.some((m) => y.zh.includes(m))
+}
+
+/**
+ * The finer word class of an entry: い-adjective, な-adjective, pre-noun adjective, pronoun, number,
+ * counter, noun, verb, adverb. Fill-in-the-blank options must match the answer in it, or grammar
+ * alone rules them out.
+ */
+export function fineClass(pos: readonly Pos[]): string {
+  const group = posGroup(pos)
+  if (group === 'adj') return pos.includes('adj-i') ? 'adj-i' : pos.includes('adj-na') ? 'adj-na' : 'adj-pn'
+  if (group === 'noun') {
+    if (pos.includes('n')) return 'noun'
+    return pos.includes('pn') ? 'pronoun' : pos.includes('num') ? 'num' : pos.includes('ctr') ? 'counter' : 'adj-no'
+  }
+  return group
 }
 
 /**
  * Wrong choices for a vocabulary question: same level pool, same part-of-speech
- * group, never a synonym or homograph of the answer.
+ * group, never a synonym or homograph of the answer. With `sameClass` (blanks in a sentence) the
+ * options also share the finer word class and are never affixes (〜滴).
  */
 export function pickDistractors(
   item: VocabItem,
   pool: readonly VocabItem[],
   n: number,
   rng: Rng,
-  opts: { differentTopic?: boolean } = {},
+  opts: { differentTopic?: boolean; sameClass?: boolean } = {},
 ): VocabItem[] {
   const group = posGroup(item.pos)
-  const usable = pool.filter(
-    (c) => c.id !== item.id && c.word !== item.word && c.reading !== item.reading && !sharesMeaning(c, item),
+  const base = pool.filter(
+    (c) =>
+      c.id !== item.id &&
+      c.word !== item.word &&
+      c.reading !== item.reading &&
+      (!opts.sameClass || item.word.includes('〜') || !c.word.includes('〜')),
   )
+  const usable = base.filter((c) => !sharesMeaning(c, item))
   const sameGroup = usable.filter((c) => posGroup(c.pos) === group)
+  const otherTopic = (c: VocabItem) => !c.tags.some((t) => item.tags.includes(t))
   const tiers: VocabItem[][] = []
-  if (opts.differentTopic) tiers.push(sameGroup.filter((c) => !c.tags.some((t) => item.tags.includes(t))))
+  if (opts.sameClass) {
+    const cls = fineClass(item.pos)
+    const sameFine = sameGroup.filter((c) => fineClass(c.pos) === cls)
+    if (opts.differentTopic) tiers.push(sameFine.filter(otherTopic))
+    tiers.push(sameFine)
+  }
+  if (opts.differentTopic) tiers.push(sameGroup.filter(otherTopic))
   tiers.push(sameGroup, usable)
   const out: VocabItem[] = []
-  for (const tier of tiers) {
+  const fill = (tier: readonly VocabItem[], clash: (a: VocabItem, b: VocabItem) => boolean) => {
     for (const c of shuffle(tier, rng)) {
       if (out.length >= n) break
-      if (!out.includes(c) && !out.some((o) => sharesMeaning(o, c) || o.word === c.word)) out.push(c)
+      if (!out.includes(c) && !out.some((o) => clash(o, c) || o.word === c.word)) out.push(c)
     }
+  }
+  for (const tier of tiers) {
+    fill(tier, sharesMeaning)
     if (out.length >= n) break
   }
+  // A small pool: better a pair with one shared gloss word than a question with fewer options.
+  if (out.length < n) fill(base.filter((c) => !sharesExactGloss(c, item) && posGroup(c.pos) === group), sharesExactGloss)
+  if (out.length < n) fill(base.filter((c) => !sharesExactGloss(c, item)), sharesExactGloss)
   return out
 }
 

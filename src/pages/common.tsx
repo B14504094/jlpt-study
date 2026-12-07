@@ -64,7 +64,8 @@ export function lookupOf(all: AllData): ItemLookup {
       const k = all.kanji.get(id)
       if (k) {
         const data = all.byLevel.get(k.level)
-        return data ? kanjiQuestionForId(k, data.kanji, data.vocabById, rng) : undefined
+        // the words under a kanji may be from an easier level
+        return data ? kanjiQuestionForId(k, data.kanji, all.vocab, rng) : undefined
       }
       const entry = all.quiz.get(id)
       if (entry) {
@@ -77,5 +78,5 @@ export function lookupOf(all: AllData): ItemLookup {
 }
 
 export function SectionTitle({ children }: { children: ReactNode }) {
-  return <h2 className="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{children}</h2>
+  return <h2 className="mb-2 mt-6 text-sm font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{children}</h2>
 }

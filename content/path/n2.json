@@ -156,6 +156,10 @@
         {
           "kind": "topic",
           "topic": "casual"
+        },
+        {
+          "kind": "reading",
+          "format": "short"
         }
       ]
     },
@@ -201,6 +205,10 @@
         {
           "kind": "vocab",
           "lesson": 19
+        },
+        {
+          "kind": "listening",
+          "format": "quick"
         }
       ]
     },
@@ -291,6 +299,10 @@
         {
           "kind": "vocab",
           "lesson": 28
+        },
+        {
+          "kind": "reading",
+          "format": "medium"
         }
       ]
     },
@@ -340,6 +352,10 @@
         {
           "kind": "topic",
           "topic": "conjunctions"
+        },
+        {
+          "kind": "listening",
+          "format": "task"
         }
       ]
     },
@@ -437,7 +453,7 @@
         },
         {
           "kind": "reading",
-          "format": "short"
+          "format": "integrated"
         }
       ]
     },
@@ -485,8 +501,8 @@
           "topic": "idioms"
         },
         {
-          "kind": "reading",
-          "format": "medium"
+          "kind": "listening",
+          "format": "point"
         }
       ]
     },
@@ -532,10 +548,6 @@
         {
           "kind": "vocab",
           "lesson": 52
-        },
-        {
-          "kind": "reading",
-          "format": "integrated"
         }
       ]
     },
@@ -636,8 +648,8 @@
           "lesson": 62
         },
         {
-          "kind": "reading",
-          "format": "info"
+          "kind": "listening",
+          "format": "summary"
         }
       ]
     },
@@ -683,14 +695,6 @@
         {
           "kind": "topic",
           "topic": "yojijukugo"
-        },
-        {
-          "kind": "reading",
-          "format": "cloze"
-        },
-        {
-          "kind": "listening",
-          "format": "task"
         }
       ]
     },
@@ -738,8 +742,8 @@
           "lesson": 71
         },
         {
-          "kind": "listening",
-          "format": "point"
+          "kind": "reading",
+          "format": "info"
         }
       ]
     },
@@ -792,7 +796,7 @@
         },
         {
           "kind": "listening",
-          "format": "summary"
+          "format": "integrated"
         }
       ]
     },
@@ -840,8 +844,8 @@
           "lesson": 81
         },
         {
-          "kind": "listening",
-          "format": "quick"
+          "kind": "reading",
+          "format": "cloze"
         }
       ]
     },
@@ -895,10 +899,6 @@
         {
           "kind": "topic",
           "topic": "confusables"
-        },
-        {
-          "kind": "listening",
-          "format": "integrated"
         }
       ]
     },

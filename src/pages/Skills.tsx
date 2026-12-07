@@ -58,7 +58,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
               {d ? <CheckIcon /> : i + 1}
             </span>
             <Loc text={e.title} className="min-w-0 flex-1 font-semibold" />
-            {d?.score !== undefined && <span className="text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('skills.score', { n: d.score })}</span>}
+            {d?.score !== undefined && <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('skills.score', { n: d.score })}</span>}
             <ChevronRight className="shrink-0 text-slate-400" />
           </Link>
         )
@@ -90,9 +90,9 @@ export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'readin
             >
               <div className="min-w-0 flex-1">
                 <div className="font-semibold">{t(`${skill}.format.${f}` as Key)}</div>
-                <div className="text-sm text-slate-500 dark:text-slate-400">{t(`${skill}.format.${f}.about` as Key)}</div>
+                <div className="text-sm text-slate-600 dark:text-slate-400">{t(`${skill}.format.${f}.about` as Key)}</div>
               </div>
-              <span className="shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('level.lessonProgress', { n, m: entries.length })}</span>
+              <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n, m: entries.length })}</span>
               <ChevronRight className="shrink-0 text-slate-400" />
             </Link>
           )
@@ -113,7 +113,7 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
     <div>
       <PageHeader title={`${t(`${skill}.format.${format}` as Key)} · ${level}`} back={`/level/${level}?tab=${skill}`} />
       <p className="-mt-2 mb-4 text-sm text-slate-600 dark:text-slate-300">{t(`${skill}.format.${format}.about` as Key)}</p>
-      {skill === 'listening' && <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">{t('listen.ttsNote')}</p>}
+      {skill === 'listening' && <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">{t('listen.ttsNote')}</p>}
       <Loaded state={state}>
         {(data) => {
           const entries = skill === 'reading' ? readingEntries(data, format as ManifestReading) : listeningEntries(data, format as ListeningFormat)
@@ -190,7 +190,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       <div className="grid gap-5">
         {questions.map((q, i) => (
           <Card key={q.qid}>
-            <p className="mb-1 text-sm font-semibold text-slate-500 dark:text-slate-400">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
+            <p className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('checkpoint.q', { a: i + 1, b: questions.length })}</p>
             <McView
               q={{ ...q, passage: undefined }}
               numberKeys={false}
@@ -203,6 +203,10 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
           </Card>
         ))}
       </div>
+      {/* Always mounted so screen readers announce the score when it appears. */}
+      <p role="status" className="sr-only">
+        {checked ? t('practice.summary.score', { correct, total: questions.length }) : ''}
+      </p>
       {!checked ? (
         <Button
           className="mt-5 w-full"
@@ -283,6 +287,9 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
           markDone(id, n === q.answer ? 100 : 0)
         }}
       />
+      <p role="status" className="sr-only">
+        {revealed ? t(selected === q.answer ? 'practice.correct' : 'practice.wrong') : ''}
+      </p>
       {revealed && (
         <div className={`mt-5 rounded-2xl p-4 ${selected === q.answer ? 'bg-emerald-50 dark:bg-emerald-950' : 'bg-rose-50 dark:bg-rose-950'}`} data-testid="feedback">
           <p className="text-lg font-bold">{t(selected === q.answer ? 'practice.correct' : 'practice.wrong')}</p>

@@ -407,9 +407,9 @@
     ],
     "order": [
       {
-        "prefix": "{一人|ひとり}では{無理|むり}でも、",
-        "pieces": ["みんなで", "{協力|きょうりょく}する", "から", "こそ"],
-        "suffix": "できることがあります。",
+        "prefix": "{一人|ひとり}では{無理|むり}でも、みんなで",
+        "pieces": ["{協力|きょうりょく}する", "から", "こそ", "できること"],
+        "suffix": "があります。",
         "en": "Even if it's impossible alone, there are things we can do precisely because we work together.",
         "zhHant": "就算一個人做不到，正因為大家同心協力，才有辦法完成某些事。"
       }

@@ -23,13 +23,13 @@ export function Readings({ kanji, className = '' }: { kanji: Kanji; className?: 
     <dl className={`grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm ${className}`}>
       {kanji.on.length > 0 && (
         <>
-          <dt className="font-semibold text-slate-500 dark:text-slate-400">{t('kanji.on')}</dt>
+          <dt className="font-semibold text-slate-600 dark:text-slate-400">{t('kanji.on')}</dt>
           <dd lang="ja">{kanji.on.join('、')}</dd>
         </>
       )}
       {kanji.kun.length > 0 && (
         <>
-          <dt className="font-semibold text-slate-500 dark:text-slate-400">{t('kanji.kun')}</dt>
+          <dt className="font-semibold text-slate-600 dark:text-slate-400">{t('kanji.kun')}</dt>
           <dd lang="ja">{kanji.kun.join('、')}</dd>
         </>
       )}
@@ -51,7 +51,7 @@ function KanjiCard({ kanji }: { kanji: Kanji }) {
       <div className="min-w-0 flex-1">
         <Loc text={kanjiMeaning(kanji)} block className="text-lg font-semibold" />
         <Readings kanji={kanji} className="mt-1" />
-        <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+        <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
           {t('kanji.strokes', { n: kanji.strokes })}
           {kanji.tw && <> · {t('kanji.tw', { char: kanji.tw })}</>}
         </p>
@@ -89,7 +89,7 @@ function KanjiLesson({ level, items, lesson }: { level: Level; items: Kanji[]; l
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={items.length} />
-          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{t('lesson.learned', { n: done, m: items.length })}</p>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('lesson.learned', { n: done, m: items.length })}</p>
         </div>
         {practice('shrink-0')}
       </div>
@@ -133,7 +133,7 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
   const paths = strokes[k.char]
   return (
     <div data-testid="kanji-detail">
-      <PageHeader title={t('kanji.title', { char: k.char })} back={`/level/${outline.level}/kanji/${k.lesson}`} />
+      <PageHeader title={<KanjiTitle char={k.char} />} back={`/level/${outline.level}/kanji/${k.lesson}`} />
       <Card>
         <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-start">
           {paths ? (
@@ -146,7 +146,7 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
           <div className="w-full min-w-0 flex-1">
             <Loc text={kanjiMeaning(k)} block className="text-2xl font-bold" />
             <Readings kanji={k} className="mt-2 text-base" />
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
               {[...k.on.map((r) => romaji(cleanReading(r))), ...k.kun.map((r) => romaji(cleanReading(r)))].join(', ')}
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">
@@ -173,7 +173,7 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
             <Loc text={k.note} block />
           </div>
         )}
-        <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">{t('stroke.credit')}</p>
+        <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">{t('stroke.credit')}</p>
       </Card>
 
       {compounds.length > 0 && (
@@ -228,5 +228,18 @@ export function FalseFriends({ items }: { items: FalseFriend[] }) {
         ))}
       </ul>
     </details>
+  )
+}
+
+/** "Kanji 直": the character itself in lang="ja" so it gets the Japanese glyph form. */
+function KanjiTitle({ char }: { char: string }) {
+  const t = useT()
+  const [before, after = ''] = t('kanji.title', { char: '%CHAR%' }).split('%CHAR%')
+  return (
+    <>
+      {before}
+      <span lang="ja">{char}</span>
+      {after}
+    </>
   )
 }

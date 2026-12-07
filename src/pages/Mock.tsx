@@ -1,16 +1,18 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
-import { loadGuide, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadGuide, loadKanjiUpTo, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
 import { ITEM_TYPES, type Guide, type Level } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { useLang, useT, type Key } from '../i18n/index.ts'
 import { buildMock, scoreMock, testSectionOf, type GuideLevel, type MockScore, type MockSection } from '../lib/mock.ts'
 import { doneKey } from '../lib/path.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
+import { useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
+import { LangText } from '../components/Loc.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
@@ -53,10 +55,13 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   const [run, setRun] = useResumable<Run | null>('run', null, RUN_CODEC)
   const title = t('mock.title', { level })
   const back = `/level/${level}`
+  const lang = useLang()
+  const hasVoice = useJapaneseVoice()
 
-  const start = () => {
+  const start = async () => {
     const seed = randomSeed()
-    const sections = buildMock(data, info, mulberry32(seed)).filter((s) => s.parts.length > 0)
+    const kanji = await loadKanjiUpTo(level).catch(() => data.kanji)
+    const sections = buildMock({ ...data, kanji }, info, mulberry32(seed)).filter((s) => s.parts.length > 0)
     setRun({ seed, sections, at: 0, answers: new Map(), pause: false })
     window.scrollTo(0, 0)
   }
@@ -130,7 +135,12 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
       <Card>
         <p className="leading-relaxed">{t('mock.intro', { level })}</p>
         <MockPlan info={info} level={level} />
-        <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">{t('mock.note')}</p>
+        <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('mock.note')}</p>
+        {!hasVoice && (
+          <p className="mt-2 text-sm text-amber-700 dark:text-amber-300" data-testid="mock-no-voice">
+            <LangText lang={lang}>{t('listen.noVoice')}</LangText>
+          </p>
+        )}
         {best && <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('mock.best', { n: best.score ?? 0 })}</p>}
         <Button className="mt-4 w-full" onClick={start} data-testid="mock-start">
           {t('mock.start')}
@@ -198,7 +208,7 @@ function MockResult({
           <span className="text-2xl text-slate-400"> / {score.total.max}</span>
         </p>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('mock.passMark', { n: score.total.pass })}</p>
-        <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('mock.estimate')}</p>
+        <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t('mock.estimate')}</p>
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           <Link to={`/level/${level}`} className={btn('primary')}>
             {t('checkpoint.result.toLevel', { level })}
@@ -223,7 +233,7 @@ function MockResult({
               </span>
             </div>
             <ProgressBar value={s.score} max={s.max} />
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{t('practice.summary.score', { correct: s.correct, total: s.total })}</p>
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('practice.summary.score', { correct: s.correct, total: s.total })}</p>
           </div>
         ))}
       </Card>

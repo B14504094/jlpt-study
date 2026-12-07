@@ -228,13 +228,17 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
   const checkRefs = (label: string, refs: string[]) => {
     for (const r of refs) if (!knownIds.has(r)) out.push(`${label}: unknown ref ${r}`)
   }
+  // Explanations quote Japanese, so they need furigana like every other prose. N4–N1 have not been
+  // given it yet (about 330 explanations), so only N5 is held to the stricter check for now.
+  const explainProblems = (label: string, loc: Localized) =>
+    data.level === 'N5' ? proseProblems(label, loc, false) : localizedProblems(label, loc)
   for (const p of data.paraphrase) {
     if (seen.has(p.id)) out.push(`${p.id}: duplicate id`)
     seen.add(p.id)
     out.push(...furiganaProblems(p.ja, p.furigana).map((m) => `${p.id}: ${m}`))
     p.options.forEach((o, j) => out.push(...markupProblems(`${p.id}.options[${j}]`, o)))
     if (new Set(p.options.map(stripFurigana)).size !== 4) out.push(`${p.id}: options are not all different`)
-    out.push(...localizedProblems(`${p.id}.explain`, p.explain))
+    out.push(...explainProblems(`${p.id}.explain`, p.explain))
     checkRefs(p.id, p.refs)
   }
   for (const r of data.passages) {
@@ -247,7 +251,7 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
       out.push(...markupProblems(`${r.id}.questions[${j}].q`, q.q))
       q.options.forEach((o, k) => out.push(...markupProblems(`${r.id}.questions[${j}].options[${k}]`, o)))
       if (new Set(q.options.map(stripFurigana)).size !== 4) out.push(`${r.id}.questions[${j}]: options are not all different`)
-      out.push(...localizedProblems(`${r.id}.questions[${j}].explain`, q.explain))
+      out.push(...explainProblems(`${r.id}.questions[${j}].explain`, q.explain))
     })
     checkRefs(r.id, r.refs)
   }
@@ -275,7 +279,7 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
       })
     }
     out.push(...localizedProblems(`${u.id}.translation`, u.translation))
-    out.push(...localizedProblems(`${u.id}.explain`, u.explain))
+    out.push(...explainProblems(`${u.id}.explain`, u.explain))
   }
   for (const w of data.wordFormation ?? []) {
     if (seen.has(w.id)) out.push(`${w.id}: duplicate id`)

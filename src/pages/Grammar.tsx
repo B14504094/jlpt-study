@@ -43,7 +43,7 @@ function GrammarLessonBody({ data, lesson }: { data: LevelOutline; lesson: numbe
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={points.length} />
-          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{t('lesson.learned', { n: done, m: points.length })}</p>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('lesson.learned', { n: done, m: points.length })}</p>
         </div>
         {practice('shrink-0')}
       </div>

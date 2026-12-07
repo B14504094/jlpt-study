@@ -21,7 +21,7 @@
         {"kind":"topic","topic":"kosoado"}
       ]
     },
-    {"id":"numbers-questions","title":{"en":"Numbers and questions","zhHant":"數字與疑問"},"about":{"en":"Count things, tell the time and ask questions. Start answering short lines by ear.","zhHant":"學會數東西、說時間和提問，並開始練習聽到一句話就馬上回答。"},
+    {"id":"numbers-questions","title":{"en":"Numbers and questions","zhHant":"數字與疑問"},"about":{"en":"Count things, tell the time and ask questions.","zhHant":"學會數東西、說時間和提問。"},
       "steps": [
         {"kind":"vocab","lesson":4},
         {"kind":"vocab","lesson":5},
@@ -30,11 +30,10 @@
         {"kind":"topic","topic":"numbers"},
         {"kind":"vocab","lesson":6},
         {"kind":"grammar","lesson":4},
-        {"kind":"topic","topic":"question-words"},
-        {"kind":"listening","format":"quick"}
+        {"kind":"topic","topic":"question-words"}
       ]
     },
-    {"id":"daily-life","title":{"en":"Daily life and verb forms","zhHant":"日常生活與動詞變化"},"about":{"en":"Verbs and adjectives change their form: practise the forms, read your first short notes and choose what to say in everyday situations.","zhHant":"動詞和形容詞會變化：練習各種變化形，讀第一篇短文，並練習在日常情境中選擇該說的話。"},
+    {"id":"daily-life","title":{"en":"Daily life and verb forms","zhHant":"日常生活與動詞變化"},"about":{"en":"Verbs and adjectives change their form: practise the forms and choose what to say in everyday situations.","zhHant":"動詞和形容詞會變化：練習各種變化形，並練習在日常情境中選擇該說的話。"},
       "steps": [
         {"kind":"vocab","lesson":7},
         {"kind":"vocab","lesson":8},
@@ -44,11 +43,10 @@
         {"kind":"vocab","lesson":9},
         {"kind":"grammar","lesson":6},
         {"kind":"topic","topic":"ending-particles"},
-        {"kind":"reading","format":"short"},
         {"kind":"listening","format":"utterance"}
       ]
     },
-    {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, learn verb pairs such as {開|あ}く and {開|あ}ける, and listen to conversations to decide what someone should do next.","zhHant":"學習用接續詞連接句子、「{開|あ}く」和「{開|あ}ける」這類成對的動詞，並練習聽完對話後判斷接下來該做什麼。"},
+    {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, and learn verb pairs such as {開|あ}く and {開|あ}ける.","zhHant":"學習用接續詞連接句子，以及「{開|あ}く」和「{開|あ}ける」這類成對的動詞。"},
       "steps": [
         {"kind":"vocab","lesson":10},
         {"kind":"vocab","lesson":11},
@@ -59,11 +57,10 @@
         {"kind":"vocab","lesson":13},
         {"kind":"grammar","lesson":8},
         {"kind":"topic","topic":"transitivity"},
-        {"kind":"vocab","lesson":14},
-        {"kind":"listening","format":"task"}
+        {"kind":"vocab","lesson":14}
       ]
     },
-    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Giving and receiving, polite language, and longer texts about everyday life. Listen for one key point in a conversation.","zhHant":"學習授受表現和禮貌的說法，閱讀較長的日常生活短文，並練習在對話中聽出重點。"},
+    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Giving and receiving, and polite language.","zhHant":"學習授受表現和禮貌的說法。"},
       "steps": [
         {"kind":"vocab","lesson":15},
         {"kind":"vocab","lesson":16},
@@ -75,9 +72,7 @@
         {"kind":"vocab","lesson":19},
         {"kind":"grammar","lesson":10},
         {"kind":"topic","topic":"keigo"},
-        {"kind":"vocab","lesson":20},
-        {"kind":"reading","format":"medium"},
-        {"kind":"listening","format":"point"}
+        {"kind":"vocab","lesson":20}
       ]
     },
     {"id":"natural","title":{"en":"Sounding natural","zhHant":"說得更自然"},"about":{"en":"How friends talk, sound words and set phrases, and choosing the right grammar in a whole text.","zhHant":"學習朋友之間的說法、擬聲擬態語和固定搭配，並練習在整篇文章裡選出正確的文法。"},
@@ -87,6 +82,7 @@
         {"kind":"vocab","lesson":23},
         {"kind":"kanji","lesson":6},
         {"kind":"grammar","lesson":11},
+        {"kind":"listening","format":"quick"},
         {"kind":"topic","topic":"casual"},
         {"kind":"vocab","lesson":24},
         {"kind":"vocab","lesson":25},
@@ -96,6 +92,8 @@
         {"kind":"vocab","lesson":26},
         {"kind":"vocab","lesson":27},
         {"kind":"grammar","lesson":12},
+        {"kind":"reading","format":"short"},
+        {"kind":"reading","format":"medium"},
         {"kind":"reading","format":"cloze"}
       ]
     },
@@ -115,6 +113,8 @@
         {"kind":"vocab","lesson":35},
         {"kind":"vocab","lesson":36},
         {"kind":"grammar","lesson":14},
+        {"kind":"listening","format":"task"},
+        {"kind":"listening","format":"point"},
         {"kind":"topic","topic":"confusables"},
         {"kind":"reading","format":"info"}
       ]

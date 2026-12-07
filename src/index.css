@@ -46,7 +46,7 @@ rt {
   font-weight: 400;
   line-height: 1.1;
   user-select: none;
-  @apply text-slate-500 dark:text-slate-400;
+  @apply text-slate-600 dark:text-slate-400;
 }
 .furi-concealed rt {
   visibility: hidden;

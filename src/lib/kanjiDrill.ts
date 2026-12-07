@@ -66,12 +66,13 @@ export function kanjiInWordWritingQuestion(
   k: Kanji,
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
+  kanji?: readonly Kanji[],
 ): McQuestion | undefined {
   const pool = [...vocab.values()]
   const kanjiPool = [...kanjiCounts(pool).keys()]
   const homophones = homophoneKanji(pool)
   for (const v of shuffle(compoundsOf(k, vocab), rng)) {
-    const q = kanjiWritingQuestion(v, kanjiPool, homophones, rng)
+    const q = kanjiWritingQuestion(v, kanjiPool, homophones, rng, kanji, k.char)
     if (q) return { ...q, qid: `kw-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
   }
   return undefined
@@ -125,7 +126,14 @@ export function buildKanjiSession(
   for (const k of lesson) {
     const meaning = kanjiMeaningQuestion(k, pool, rng)
     if (meaning) out.push(meaning)
-    const makers = shuffle([kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, (x: Kanji, v: typeof vocab, r: Rng) => kanjiFillQuestion(x, pool, v, r)], rng)
+    const makers = shuffle(
+      [
+        kanjiInWordReadingQuestion,
+        (x: Kanji, v: typeof vocab, r: Rng) => kanjiInWordWritingQuestion(x, v, r, pool),
+        (x: Kanji, v: typeof vocab, r: Rng) => kanjiFillQuestion(x, pool, v, r),
+      ],
+      rng,
+    )
     for (const make of makers) {
       const q = make(k, vocab, rng)
       if (q) {

@@ -34,12 +34,13 @@ export function Card({ children, className = '' }: { children: ReactNode; classN
   )
 }
 
-export function ProgressBar({ value, max, className = '' }: { value: number; max: number; className?: string }) {
+export function ProgressBar({ value, max, className = '', label }: { value: number; max: number; className?: string; label?: string }) {
   const pct = max > 0 ? Math.min(100, Math.round((value / max) * 100)) : 0
   return (
     <div
       className={`h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700 ${className}`}
       role="progressbar"
+      aria-label={label ?? `${value} / ${max}`}
       aria-valuemin={0}
       aria-valuemax={max}
       aria-valuenow={value}
@@ -65,7 +66,7 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
         <Link
           to={back}
           aria-label={t('common.back')}
-          className="-ml-2 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800"
+          className="-ml-2 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800"
         >
           <ChevronLeft />
         </Link>
@@ -79,7 +80,7 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
 export function Spinner() {
   const t = useT()
   return (
-    <div className="flex items-center justify-center gap-3 py-16 text-slate-500" role="status">
+    <div className="flex items-center justify-center gap-3 py-16 text-slate-600" role="status">
       <span className="h-5 w-5 animate-spin rounded-full border-2 border-slate-300 border-t-indigo-500" />
       {t('common.loading')}
     </div>
@@ -102,7 +103,7 @@ export function SpeakButton({ text, className = '', size = 'md' }: { text: strin
         speak(text)
       }}
       className={`inline-flex shrink-0 items-center justify-center rounded-full text-indigo-600 hover:bg-indigo-50 dark:text-indigo-300 dark:hover:bg-indigo-950 ${
-        size === 'lg' ? 'h-14 w-14 bg-indigo-50 text-2xl dark:bg-indigo-950' : 'h-9 w-9'
+        size === 'lg' ? 'h-14 w-14 bg-indigo-50 text-2xl dark:bg-indigo-950' : 'h-11 w-11'
       } ${className}`}
     >
       <SpeakerIcon />
@@ -148,7 +149,7 @@ export function Segmented<V extends string>({
           aria-checked={o.value === value}
           lang={o.lang}
           onClick={() => onChange(o.value)}
-          className={`min-h-9 rounded-lg px-3 text-sm font-medium transition-colors ${
+          className={`min-h-11 rounded-lg px-3 text-sm font-medium transition-colors ${
             o.value === value
               ? 'bg-white text-indigo-700 shadow-sm dark:bg-slate-950 dark:text-indigo-300'
               : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useAllData, type AllData } from '../data/index.ts'
 import { useT } from '../i18n/index.ts'
@@ -11,8 +11,12 @@ import { ConjItemRow } from '../components/conj.tsx'
 import { CrossIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
+import { KanjiRow, QuizRow } from '../components/study.tsx'
+import { Loc } from '../components/Loc.tsx'
 import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf } from './common.tsx'
+import { topicTitle } from './Topic.tsx'
+import { quizRefs } from '../lib/topicDrill.ts'
 
 export function MistakesPage() {
   const t = useT()
@@ -23,6 +27,32 @@ export function MistakesPage() {
       <Loaded state={state}>{(all) => <MistakesList all={all} />}</Loaded>
     </div>
   )
+}
+
+/** A row for any reviewable item: word, grammar point, conjugation, kanji or topic question. */
+export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
+  if (id.includes('#')) return <ConjItemRow id={id} vocab={all.vocab} />
+  const v = all.vocab.get(id)
+  if (v) return <VocabCard item={v} />
+  const g = all.grammar.get(id)
+  if (g) return <GrammarRow point={g} />
+  const k = all.kanji.get(id)
+  if (k) return <KanjiRow kanji={k} />
+  const q = all.quiz.get(id)
+  const ref = q && quizRefs(q.file, q.level).find((r) => r.quiz.id === id)
+  if (q && ref)
+    return (
+      <QuizRow
+        quiz={ref.quiz}
+        to={`/topic/${q.topic}?level=${q.level}#${ref.section.id}`}
+        title={
+          <>
+            <Loc text={topicTitle(q.topic).title} /> · {q.level}
+          </>
+        }
+      />
+    )
+  return null
 }
 
 function MistakesList({ all }: { all: AllData }) {
@@ -61,17 +91,15 @@ function MistakesList({ all }: { all: AllData }) {
       </div>
       <div className="grid gap-2.5" data-testid="mistakes-list">
         {ids.map((id) => {
-          const v = all.vocab.get(id)
-          const g = all.grammar.get(id)
           return (
             <div key={id}>
-              <div className="mb-1 flex items-center justify-between px-1 text-xs text-slate-500 dark:text-slate-400">
+              <div className="mb-1 flex items-center justify-between px-1 text-xs text-slate-600 dark:text-slate-400">
                 <span>{t('mistakes.count', { n: mistakes[id].n })}</span>
                 <button type="button" onClick={() => remove(id)} className="inline-flex items-center gap-1 font-semibold hover:text-rose-600">
                   <CrossIcon /> {t('mistakes.remove')}
                 </button>
               </div>
-              {id.includes('#') ? <ConjItemRow id={id} vocab={all.vocab} /> : v ? <VocabCard item={v} /> : g ? <GrammarRow point={g} /> : null}
+              <ItemRow id={id} all={all} />
             </div>
           )
         })}
@@ -109,6 +137,7 @@ function MistakesRun({ all }: { all: AllData }) {
       mode="mistakes"
       exitTo="/mistakes"
       onRestart={() => setRun(build())}
+      renderMissed={(id) => <ItemRow id={id} all={all} />}
     />
   )
 }

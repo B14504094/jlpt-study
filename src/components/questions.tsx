@@ -5,7 +5,8 @@ import { useLang, useT, type Key, type T } from '../i18n/index.ts'
 import { FORM_JA, type ConjForm } from '../lib/conjugate.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
-import { speak } from '../lib/speech.ts'
+import { listeningView } from '../lib/reading.ts'
+import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
 import type { MatchQuestion, McQuestion, OrderQuestion, TypeQuestion } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
@@ -15,6 +16,7 @@ import { PassageBlock } from './reading.tsx'
 import { ExampleLine, WordHead, targetMark } from './items.tsx'
 import { meaningText } from '../lib/questions.ts'
 import { Button, SpeakButton } from './ui.tsx'
+import { CheckIcon, CrossIcon } from './icons.tsx'
 
 /** Number keys 1–4 (and numpad) call `onKey(index)`. */
 function useNumberKeys(enabled: boolean, count: number, onKey: (index: number) => void) {
@@ -35,6 +37,27 @@ function useNumberKeys(enabled: boolean, count: number, onKey: (index: number) =
     window.addEventListener('keydown', listener)
     return () => window.removeEventListener('keydown', listener)
   }, [enabled, count])
+}
+
+/** Right and wrong shown by an icon and screen-reader text, not by colour alone. */
+function ResultMark({ i, answer, selected, revealed }: { i: number; answer: number; selected: number | null; revealed: boolean }) {
+  const t = useT()
+  if (!revealed) return null
+  if (i === answer)
+    return (
+      <span className="ml-auto inline-flex shrink-0 items-center text-emerald-700 dark:text-emerald-400">
+        <CheckIcon aria-hidden />
+        <span className="sr-only">{t('practice.correct')}</span>
+      </span>
+    )
+  if (i === selected)
+    return (
+      <span className="ml-auto inline-flex shrink-0 items-center text-rose-700 dark:text-rose-400">
+        <CrossIcon aria-hidden />
+        <span className="sr-only">{t('practice.wrong')}</span>
+      </span>
+    )
+  return null
 }
 
 function optionClass(state: 'idle' | 'selected' | 'correct' | 'wrong' | 'dim'): string {
@@ -113,7 +136,8 @@ export function McView({ q, exam = false, numberKeys = true, ...choice }: { q: M
   }, [q.qid, q.audio])
   const spokenTexts = useMemo(() => q.options.map((o) => (o.t === 'ja' ? o.furi : '')), [q.options])
   // Choices that are only heard in the real test are shown as numbers until the answer is revealed.
-  const hideOptions = !!q.clip?.spokenOptions && !revealed
+  const hasVoice = useJapaneseVoice()
+  const { hideOptions, transcript } = listeningView(q.clip, { revealed, exam, hasVoice })
 
   const huge = HUGE_PROMPT.has(q.variant)
   const bigPrompt = huge || BIG_PROMPT.has(q.variant)
@@ -121,7 +145,7 @@ export function McView({ q, exam = false, numberKeys = true, ...choice }: { q: M
     <div>
       <Instruction>{q.variant === 'conj' && q.form ? formInstruction(t, 'q.conj', q.form) : t(`q.${q.variant}` as Key)}</Instruction>
       {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} translation={revealed} />}
-      {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={!exam || revealed} />}
+      {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
       {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
       {q.audio && (
         <div className="mb-5 flex justify-center">
@@ -167,6 +191,7 @@ export function McView({ q, exam = false, numberKeys = true, ...choice }: { q: M
             ) : (
               <TxtView value={o} className={o.t === 'ja' ? 'text-xl leading-loose' : 'text-base'} tappable={false} />
             )}
+            <ResultMark i={i} answer={q.answer} selected={choice.selected} revealed={revealed} />
           </button>
         ))}
       </div>
@@ -210,7 +235,7 @@ export function OrderView({ q, ...choice }: { q: OrderQuestion } & ChoiceProps) 
         {[0, 1, 2, 3].map(slot)}
         {q.suffix && <Ja text={q.suffix} />}
       </div>
-      {!revealed && <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">{t('q.order.hint')}</p>}
+      {!revealed && <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">{t('q.order.hint')}</p>}
       <div className="grid gap-2.5 sm:grid-cols-2">
         {q.pieces.map((p, i) => (
           <button
@@ -225,6 +250,7 @@ export function OrderView({ q, ...choice }: { q: OrderQuestion } & ChoiceProps) 
           >
             <NumberBadge n={i + 1} />
             <Ja text={p} className="text-xl leading-loose" tappable={false} />
+            <ResultMark i={i} answer={q.answer} selected={choice.selected} revealed={revealed} />
           </button>
         ))}
       </div>
@@ -290,7 +316,7 @@ export function TypeView({
         placeholder={t(romajiInput ? 'q.kanaType.placeholder' : q.form ? 'q.conjType.placeholder' : 'q.type.placeholder')}
         className="mt-3 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 py-3 text-center text-2xl outline-none focus:border-indigo-500 dark:border-slate-600 dark:bg-slate-900"
       />
-      {!romajiInput && <p className="mt-2 text-center text-sm text-slate-500 dark:text-slate-400">{t('q.type.hint')}</p>}
+      {!romajiInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.type.hint')}</p>}
       {!revealed && (
         <Button type="submit" className="mt-4 w-full">
           {t('practice.check')}
@@ -364,7 +390,7 @@ export function FlashView({
             {flipped && (
               <div className="mt-2">
                 <Loc text={grammar.meaning} block className="text-xl font-semibold" />
-                <p lang="ja" className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                <p lang="ja" className="mt-1 text-sm text-slate-600 dark:text-slate-400">
                   {grammar.formation}
                 </p>
                 <ExampleLine
@@ -459,6 +485,14 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
     return `flex min-h-16 w-full items-center justify-center rounded-2xl border-2 px-2 py-2 text-center transition-colors ${cls}`
   }
 
+  const wrongMark = (side: 'left' | 'right', id: string) =>
+    wrongPair !== null && wrongPair[side === 'left' ? 0 : 1] === id ? (
+      <span className="ml-1 inline-flex shrink-0 text-rose-700 dark:text-rose-400">
+        <CrossIcon aria-hidden />
+        <span className="sr-only">{t('practice.wrong')}</span>
+      </span>
+    ) : null
+
   return (
     <div>
       <div className="mb-3 flex items-center justify-between">
@@ -478,9 +512,11 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
               data-testid={`match-left-${p.itemId}`}
               disabled={matched.includes(p.itemId) || over !== null || wrongPair !== null}
               onClick={() => setLeft(p.itemId)}
+              aria-pressed={left === p.itemId}
               className={cell('left', p.itemId)}
             >
               <TxtView value={p.left} className="text-xl leading-loose" tappable={false} />
+              {wrongMark('left', p.itemId)}
             </button>
           ))}
         </div>
@@ -492,9 +528,11 @@ export function MatchView({ q, onDone }: { q: MatchQuestion; onDone: (missed: st
               data-testid={`match-right-${p.itemId}`}
               disabled={matched.includes(p.itemId) || over !== null || wrongPair !== null}
               onClick={() => setRight(p.itemId)}
+              aria-pressed={right === p.itemId}
               className={cell('right', p.itemId)}
             >
               <TxtView value={p.right} className="text-sm" />
+              {wrongMark('right', p.itemId)}
             </button>
           ))}
         </div>

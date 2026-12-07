@@ -8,7 +8,7 @@ export type Level = (typeof LEVELS)[number]
 /** Simplified part-of-speech codes (mapped from JMdict tags at import time). */
 export const POS = [
   'n', 'pn', 'num', 'ctr',
-  'v1', 'v5', 'vk', 'vs', 'vi', 'vt',
+  'v1', 'v5', 'vk', 'vs', 'vz', 'vi', 'vt',
   'adj-i', 'adj-na', 'adj-no', 'adj-pn',
   'adv', 'prt', 'conj', 'int', 'exp', 'aux', 'pref', 'suf',
 ] as const

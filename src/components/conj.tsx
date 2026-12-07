@@ -53,7 +53,7 @@ export function FormName({ form, className = '', gloss = true }: { form: ConjFor
         {FORM_JA[form]}
       </span>
       {gloss && (
-        <LangText lang={lang} className="text-[0.8em] font-normal text-slate-500 dark:text-slate-400">
+        <LangText lang={lang} className="text-[0.8em] font-normal text-slate-600 dark:text-slate-400">
           {t(`conj.form.${form}` as Key)}
         </LangText>
       )}
@@ -90,7 +90,7 @@ export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: 
   const levelOf = (form: ConjForm | undefined) => (byLevel && form && isVerbForm(form) ? VERB_FORM_LEVEL[form] : undefined)
   const rows = formsFor(word.group).map((form, i, all) => ({
     form,
-    result: isUsedForm(word.word, form) ? conjugate(word.word, word.reading, word.group, form) : null,
+    result: isUsedForm(word.word, form, word.reading) ? conjugate(word.word, word.reading, word.group, form) : null,
     // The level is shown once, above the first form taught at that level.
     heading: levelOf(form) !== levelOf(all[i - 1]) ? levelOf(form) : undefined,
   }))
@@ -103,7 +103,7 @@ export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: 
             <Fragment key={form}>
               {heading && (
                 <tr>
-                  <th colSpan={3} scope="colgroup" className={`pb-1.5 text-xs font-normal text-slate-500 dark:text-slate-400 ${i === 0 ? '' : 'pt-4'}`}>
+                  <th colSpan={3} scope="colgroup" className={`pb-1.5 text-xs font-normal text-slate-600 dark:text-slate-400 ${i === 0 ? '' : 'pt-4'}`}>
                     <span className="flex items-center gap-1.5">
                       <LevelChip level={heading} />
                       <LangText lang={lang}>{t('conj.level', { level: heading })}</LangText>
@@ -125,7 +125,7 @@ export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: 
                         </sup>
                       )}
                       {result.alt.length > 0 && (
-                        <div className="text-sm text-slate-500 dark:text-slate-400">
+                        <div className="text-sm text-slate-600 dark:text-slate-400">
                           {t('conj.table.also')}{' '}
                           {result.alt.map((a, k) => (
                             <span key={a.word}>

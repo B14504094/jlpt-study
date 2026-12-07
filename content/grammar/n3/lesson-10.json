@@ -241,7 +241,7 @@
     "level": "N3",
     "lesson": 10,
     "pattern": "〜ものだ（当然・回想）",
-    "formation": "V辞書形／い形容詞／な形容詞 + な + ものだ（当然）；Vた形 + ものだ（回想）（会話：〜もんだ）",
+    "formation": "V辞書形／い形容詞 + ものだ；な形容詞 + な + ものだ（当然）；Vた形 + ものだ（回想）（会話：〜もんだ）",
     "meaning": {
       "en": "that's just how it is; one should; used to (looking back)",
       "zhHant": "本來就是…；就該…；以前常常…（懷念）"
@@ -472,15 +472,15 @@
     "formation": "普通形（過去形が多い）+ っけ；な形容詞・N：〜だっけ／〜だったっけ；丁寧：〜でしたっけ／〜ましたっけ",
     "meaning": {
       "en": "was it …? (trying to remember or checking)",
-      "zhHant": "是…來著？；…對吧？（想不起來、確認）"
+      "zhHant": "…對吧？；是…啊？（想不起來、確認）"
     },
     "explanation": {
       "en": "Ending a question with っけ shows that you once knew the answer, or think you did, and are trying to recall or check it: 会議は何時からでしたっけ ('What time does the meeting start again?'). Nouns and な-adjectives take だっけ or だったっけ, and the past tense is common even for present facts. You can also say it to yourself: あれ、鍵をかけたっけ.",
-      "zhHant": "疑問句句尾加上「っけ」，表示這件事以前知道（或以為知道），現在想不起來，想回想或向人確認：「会議は何時からでしたっけ」（會議是幾點開始來著？）。名詞和「な」形容詞用「だっけ」或「だったっけ」；即使問的是現在的事，也常用過去式。也可以自言自語：「あれ、鍵をかけたっけ」（咦，我鎖門了嗎？）。"
+      "zhHant": "疑問句句尾加上「っけ」，表示這件事以前知道（或以為知道），現在想不起來，想回想或向人確認：「会議は何時からでしたっけ」（會議是幾點開始的啊？）。名詞和「な」形容詞用「だっけ」或「だったっけ」；即使問的是現在的事，也常用過去式。也可以自言自語：「あれ、鍵をかけたっけ」（咦，我鎖門了嗎？）。"
     },
     "notes": {
-      "en": "Use it only for things you should already know; asking a stranger the way with ✗ 駅はどこだっけ sounds odd. It is conversational: でしたっけ and ましたっけ are fine with colleagues, but with customers or in formal writing say 〜でしょうか. Don't add か: ✗ 何時ですかっけ. Chinese 來著 is a very close match.",
-      "zhHant": "只能用在自己本來應該知道的事；向陌生人問路時說「駅はどこだっけ」會很奇怪。這是口語說法：對同事說「でしたっけ」「ましたっけ」沒問題，但對客人或在正式文章中要說「〜でしょうか」。不要再加「か」：✗「何時ですかっけ」。中文的『…來著』意思非常接近。"
+      "en": "Use it only for things you should already know; asking a stranger the way with ✗ 駅はどこだっけ sounds odd. It is conversational: でしたっけ and ましたっけ are fine with colleagues, but with customers or in formal writing say 〜でしょうか. Don't add か: ✗ 何時ですかっけ. A Chinese sentence-final 『…對吧？』 or 『…是什麼啊？』 is a close match.",
+      "zhHant": "只能用在自己本來應該知道的事；向陌生人問路時說「駅はどこだっけ」會很奇怪。這是口語說法：對同事說「でしたっけ」「ましたっけ」沒問題，但對客人或在正式文章中要說「〜でしょうか」。不要再加「か」：✗「何時ですかっけ」。中文句尾的『…對吧？』『…是什麼啊？』語氣非常接近。"
     },
     "keys": ["っけ"],
     "examples": [
@@ -488,13 +488,13 @@
         "ja": "あの映画のタイトル、何だっけ。",
         "furigana": "あの{映画|えいが}のタイトル、{何|なん}だっけ。",
         "en": "What was the title of that movie again?",
-        "zhHant": "那部電影的片名叫什麼來著？"
+        "zhHant": "那部電影的片名叫什麼啊？"
       },
       {
         "ja": "すみません、次の会議は何時からでしたっけ。",
         "furigana": "すみません、{次|つぎ}の{会議|かいぎ}は{何時|なんじ}からでしたっけ。",
         "en": "Sorry, what time does the next meeting start again?",
-        "zhHant": "不好意思，下一場會議是幾點開始來著？"
+        "zhHant": "不好意思，下一場會議是幾點開始的啊？"
       },
       {
         "ja": "あれ、出かける前に鍵をかけたっけ。",
@@ -518,7 +518,7 @@
         "options": ["な", "の", "だった", "か"],
         "answer": 2,
         "en": "Um, what was the name of that station again?",
-        "zhHant": "嗯……那個車站叫什麼名字來著？"
+        "zhHant": "嗯……那個車站叫什麼名字啊？"
       },
       {
         "kind": "form",
@@ -536,7 +536,7 @@
         "pieces": ["どこ", "に", "ある", "ん"],
         "suffix": "だっけ。",
         "en": "Where was that shop we talked about the other day?",
-        "zhHant": "上次說的那家店是在哪裡來著？"
+        "zhHant": "上次說的那家店是在哪裡啊？"
       }
     ]
   }

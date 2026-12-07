@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { loadKanaNotes, loadStrokes, useLoad } from '../data/index.ts'
 import { KANA_GROUPS, type KanaGroup, type KanaNotes, type StrokeFile } from '../data/schema.ts'
@@ -11,6 +11,7 @@ import { useResumable } from '../lib/resume.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion, Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
+import { useDialogFocus } from '../components/dialog.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { Loc } from '../components/Loc.tsx'
@@ -91,7 +92,7 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
               {group.examples.map((ex, i) => (
                 <span key={i} className="inline-flex items-center gap-1 rounded-xl bg-white px-3 py-1.5 shadow-sm dark:bg-slate-900">
                   <Ja text={ex.ja} className="text-lg" />
-                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-slate-500 dark:text-slate-400" />
+                  <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-slate-600 dark:text-slate-400" />
                   <SpeakButton text={ex.ja} />
                 </span>
               ))}
@@ -162,7 +163,7 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
         <span lang="ja" className="text-2xl font-semibold leading-tight">
           {kana}
         </span>
-        <span className="text-xs text-slate-500 dark:text-slate-400">{c.romaji}</span>
+        <span className="text-xs text-slate-600 dark:text-slate-400">{c.romaji}</span>
       </button>
     )
   }
@@ -178,19 +179,18 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
   const cell = KANA_TABLES.flatMap((tb) => tb.rows.flatMap((r) => r.cells)).find(
     (c) => c && (c.kana === kana || inScript(c, 'katakana') === kana),
   )
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+  const dialog = useRef<HTMLDivElement>(null)
+  useDialogFocus(dialog, onClose)
   const chars = [...kana].filter((c) => strokes[c])
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center bg-black/40 sm:items-center" onClick={onClose} role="presentation">
       <div
+        ref={dialog}
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label={kana}
-        className="max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 sm:rounded-3xl dark:bg-slate-900"
+        className="max-h-[90dvh] outline-none w-full max-w-md overflow-y-auto rounded-t-3xl bg-white p-5 sm:rounded-3xl dark:bg-slate-900"
         onClick={(e) => e.stopPropagation()}
         data-testid="kana-detail"
       >
@@ -200,7 +200,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
           </span>
           <div className="flex-1">
             <p className="text-2xl font-semibold">{cell?.romaji}</p>
-            {cell?.sameSound && <p className="text-sm text-slate-500 dark:text-slate-400">{t('kana.sameSound', { kana: cell.sameSound })}</p>}
+            {cell?.sameSound && <p className="text-sm text-slate-600 dark:text-slate-400">{t('kana.sameSound', { kana: cell.sameSound })}</p>}
           </div>
           <SpeakButton text={kana} size="lg" />
         </div>
@@ -209,7 +209,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
             <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} />
           ))}
         </div>
-        <p className="mt-3 text-center text-xs text-slate-500 dark:text-slate-400">{t('stroke.credit')}</p>
+        <p className="mt-3 text-center text-xs text-slate-600 dark:text-slate-400">{t('stroke.credit')}</p>
         <Button variant="secondary" className="mt-4 w-full" onClick={onClose}>
           {t('common.close')}
         </Button>
@@ -308,7 +308,7 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
           onChange={setMode}
           options={KANA_MODES.map((m) => ({ value: m, label: t(`kana.mode.${m}` as Key) }))}
         />
-        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t(`kana.mode.${mode}.about` as Key)}</p>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t(`kana.mode.${mode}.about` as Key)}</p>
         {mode === 'listen' && !voice && <p className="mt-1 text-sm text-amber-700 dark:text-amber-300">{t('listen.noVoice')}</p>}
       </div>
       <div>

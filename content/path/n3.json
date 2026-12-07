@@ -172,6 +172,10 @@
         {
           "kind": "vocab",
           "lesson": 18
+        },
+        {
+          "kind": "reading",
+          "format": "short"
         }
       ]
     },
@@ -225,6 +229,10 @@
         {
           "kind": "topic",
           "topic": "kosoado"
+        },
+        {
+          "kind": "listening",
+          "format": "quick"
         }
       ]
     },
@@ -339,6 +347,10 @@
         {
           "kind": "topic",
           "topic": "ending-particles"
+        },
+        {
+          "kind": "reading",
+          "format": "medium"
         }
       ]
     },
@@ -392,6 +404,10 @@
         {
           "kind": "topic",
           "topic": "giving-receiving"
+        },
+        {
+          "kind": "listening",
+          "format": "utterance"
         }
       ]
     },
@@ -497,7 +513,7 @@
         },
         {
           "kind": "reading",
-          "format": "short"
+          "format": "long"
         }
       ]
     },
@@ -553,8 +569,8 @@
           "topic": "onomatopoeia"
         },
         {
-          "kind": "reading",
-          "format": "medium"
+          "kind": "listening",
+          "format": "task"
         }
       ]
     },
@@ -608,10 +624,6 @@
         {
           "kind": "topic",
           "topic": "casual"
-        },
-        {
-          "kind": "reading",
-          "format": "long"
         }
       ]
     },
@@ -732,12 +744,8 @@
           "topic": "idioms"
         },
         {
-          "kind": "reading",
-          "format": "cloze"
-        },
-        {
           "kind": "listening",
-          "format": "task"
+          "format": "point"
         }
       ]
     },
@@ -791,10 +799,6 @@
         {
           "kind": "topic",
           "topic": "proverbs"
-        },
-        {
-          "kind": "listening",
-          "format": "point"
         }
       ]
     },
@@ -846,8 +850,8 @@
           "lesson": 92
         },
         {
-          "kind": "listening",
-          "format": "summary"
+          "kind": "reading",
+          "format": "cloze"
         }
       ]
     },
@@ -904,7 +908,7 @@
         },
         {
           "kind": "listening",
-          "format": "utterance"
+          "format": "summary"
         }
       ]
     },
@@ -966,10 +970,6 @@
         {
           "kind": "topic",
           "topic": "confusables"
-        },
-        {
-          "kind": "listening",
-          "format": "quick"
         }
       ]
     },

@@ -13,7 +13,7 @@ function Row({ title, desc, children }: { title: string; desc?: string; children
     <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
       <div className="min-w-0 flex-1 basis-48">
         <div className="font-medium">{title}</div>
-        {desc && <div className="text-sm text-slate-500 dark:text-slate-400">{desc}</div>}
+        {desc && <div className="text-sm text-slate-600 dark:text-slate-400">{desc}</div>}
       </div>
       {children}
     </div>

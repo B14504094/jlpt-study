@@ -184,10 +184,10 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     <div>
       <div className="mb-5 flex items-center gap-3">
         <ProgressBar value={index} max={questions.length} />
-        <span className="shrink-0 text-sm tabular-nums text-slate-500 dark:text-slate-400">
+        <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">
           {t('practice.progress', { a: index + 1, b: questions.length })}
         </span>
-        <Link to={exitTo} onClick={forgetRoute} className="shrink-0 text-sm font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+        <Link to={exitTo} onClick={forgetRoute} className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
           {t('practice.quit')}
         </Link>
       </div>
@@ -265,7 +265,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             {q.kind === 'type' && (
               <p className="mt-1">
                 {!feedback && typed && (
-                  <span lang="ja" className="mr-3 line-through opacity-70">
+                  <span lang="ja" className="mr-3 line-through">
                     {typed}
                   </span>
                 )}
@@ -283,7 +283,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             )}
             {sentence && (
               <div className="mt-2">
-                <p className="text-xs font-semibold uppercase tracking-wide opacity-70">{t('practice.fullSentence')}</p>
+                <p className="text-xs font-semibold uppercase tracking-wide">{t('practice.fullSentence')}</p>
                 <Ja text={sentence} block className="text-lg leading-loose" />
               </div>
             )}

@@ -19,7 +19,7 @@ function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number;
         {icon}
         {value}
       </div>
-      <div className="text-xs text-slate-500 dark:text-slate-400">{label}</div>
+      <div className="text-xs text-slate-600 dark:text-slate-400">{label}</div>
     </div>
   )
 }
@@ -63,7 +63,7 @@ export function HomePage() {
         <div className="flex items-center gap-3">
           <span
             className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-lg font-bold ${
-              ready && !locked ? 'bg-indigo-600 text-white' : 'bg-slate-200 text-slate-500 dark:bg-slate-800 dark:text-slate-400'
+              ready && !locked ? 'bg-indigo-600 text-white' : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
             }`}
           >
             {locked ? <LockIcon /> : level}
@@ -84,7 +84,7 @@ export function HomePage() {
         {ready && (
           <div className="mt-3">
             <ProgressBar value={done} max={total} />
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{t('home.progress', { learned: done, total })}</p>
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.progress', { learned: done, total })}</p>
           </div>
         )}
       </Link>

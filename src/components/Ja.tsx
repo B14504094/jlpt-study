@@ -1,4 +1,4 @@
-import { Fragment, useState, type ReactNode } from 'react'
+import { Fragment, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { BLANK } from '../data/schema.ts'
 import { parseFurigana, segsReading, splitAt, type Seg } from '../lib/furigana.ts'
 import type { Mark } from '../lib/types.ts'
@@ -58,6 +58,13 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   const withRt = mode === 'always' || mode === 'tap'
   const concealed = mode === 'tap' && !revealed
   const canTap = mode === 'tap' && tappable && hasRuby
+  // Inside a link or button the text must not become a second control (nested interactive elements).
+  const ref = useRef<HTMLElement>(null)
+  const [nested, setNested] = useState(false)
+  useLayoutEffect(() => {
+    setNested(!!ref.current?.parentElement?.closest('a, button, [role="button"], label'))
+  }, [])
+  const control = canTap && !nested
 
   let body: ReactNode
   if (mark) {
@@ -79,9 +86,23 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   const Tag = block ? 'p' : 'span'
   return (
     <Tag
+      ref={ref as never}
       lang="ja"
       className={`font-ja ${concealed ? 'furi-concealed' : ''} ${canTap ? 'cursor-pointer' : ''} ${className}`}
       onClick={canTap ? () => setRevealed((r) => !r) : undefined}
+      role={control ? 'button' : undefined}
+      tabIndex={control ? 0 : undefined}
+      aria-pressed={control ? revealed : undefined}
+      onKeyDown={
+        control
+          ? (e) => {
+              if (e.key !== 'Enter' && e.key !== ' ') return
+              e.preventDefault()
+              e.stopPropagation()
+              setRevealed((r) => !r)
+            }
+          : undefined
+      }
     >
       {body}
     </Tag>

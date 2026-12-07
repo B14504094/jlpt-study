@@ -91,9 +91,9 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
     <div data-testid="test">
       <div className="mb-2 flex items-center gap-3 text-sm">
         <span className="font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
-        {q.section && <span className="text-slate-500 dark:text-slate-400">· {t(`section.${q.section}` as Key)}</span>}
-        {q.itemType && <span className="text-slate-500 dark:text-slate-400">· {t(`item.${q.itemType}` as Key)}</span>}
-        {q.level && <span className="text-slate-500 dark:text-slate-400">· {q.level}</span>}
+        {q.section && <span className="text-slate-600 dark:text-slate-400">· {t(`section.${q.section}` as Key)}</span>}
+        {q.itemType && <span className="text-slate-600 dark:text-slate-400">· {t(`item.${q.itemType}` as Key)}</span>}
+        {q.level && <span className="text-slate-600 dark:text-slate-400">· {q.level}</span>}
         <span className="ml-auto" />
         {minutes !== undefined && (
           <span
@@ -105,7 +105,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
         )}
         <button
           type="button"
-          className="font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
+          className="-my-2 inline-flex min-h-11 items-center px-2 font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
           onClick={() => {
             if (window.confirm(t('checkpoint.quitConfirm'))) {
               finished.current = true
@@ -149,7 +149,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
             type="button"
             onClick={() => setIndex(i)}
             aria-current={i === index}
-            className={`h-9 w-9 rounded-lg text-sm font-semibold tabular-nums ${
+            className={`h-11 w-11 rounded-lg text-sm font-semibold tabular-nums ${
               i === index
                 ? 'bg-indigo-600 text-white'
                 : answers[i] !== null
@@ -162,7 +162,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
         ))}
       </div>
       {!last && (
-        <button type="button" onClick={() => finish()} className="mt-4 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+        <button type="button" onClick={() => finish()} className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400">
           {t('checkpoint.finish')}
         </button>
       )}

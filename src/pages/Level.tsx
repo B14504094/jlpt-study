@@ -102,10 +102,10 @@ function LevelBody({ data }: { data: LevelOutline }) {
         </span>
         <div className="min-w-0 flex-1">
           <div className="truncate font-semibold">{title}</div>
-          <div className="truncate text-sm text-slate-500 dark:text-slate-400">{sub}</div>
+          <div className="truncate text-sm text-slate-600 dark:text-slate-400">{sub}</div>
           <ProgressBar value={done} max={ids.length} className="mt-1.5 h-1.5" />
         </div>
-        <span className="shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">
+        <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">
           {t('level.lessonProgress', { n: done, m: ids.length })}
         </span>
         <ChevronRight className="shrink-0 text-slate-400" />
@@ -125,7 +125,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
           options={TABS.map((x) => ({ value: x, label: t(`level.${x}`) }))}
         />
       </div>
-      <p className="mb-3 text-sm text-slate-500 dark:text-slate-400">
+      <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">
         {tab === 'vocab'
           ? t('common.words', { n: info.vocab })
           : tab === 'grammar'
@@ -198,7 +198,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
                 className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900"
               >
                 {doneKey.topic(x.id, level) in done && <CheckIcon className="text-emerald-600 dark:text-emerald-400" />}
-                <Loc text={x.title} /> <Ja text={x.ja} className="text-xs text-slate-500 dark:text-slate-400" />
+                <Loc text={x.title} /> <Ja text={x.ja} className="text-xs text-slate-600 dark:text-slate-400" />
               </Link>
             ))}
           </div>
@@ -228,7 +228,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
           )}
         </div>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.checkpointCard', { level })}</p>
-        {record && <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t('checkpoint.best', { n: record.best })}</p>}
+        {record && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t('checkpoint.best', { n: record.best })}</p>}
         <Link to={`/checkpoint/${level}`} className={btn('primary', 'mt-3')} data-testid="checkpoint-link">
           {t('level.checkpoint')}
         </Link>

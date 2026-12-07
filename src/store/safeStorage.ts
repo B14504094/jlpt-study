@@ -57,11 +57,11 @@ export const safeStorage: SyncStorage = {
 
 /** Re-read a store when another tab writes its key, or when this tab becomes visible again (two tabs must not overwrite each other). */
 export function syncAcrossTabs(key: string, rehydrate: () => unknown, onVisible = false) {
-  if (typeof window === 'undefined') return
+  if (typeof window === 'undefined' || typeof window.addEventListener !== 'function') return
   window.addEventListener('storage', (e) => {
     if ((e as StorageEvent).key === key) void rehydrate()
   })
-  if (onVisible && typeof document !== 'undefined') {
+  if (onVisible && typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') void rehydrate()
     })

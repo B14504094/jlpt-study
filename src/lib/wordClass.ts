@@ -15,7 +15,7 @@ export interface Classified {
   adjType?: AdjType
 }
 
-const VERB_POS: readonly Pos[] = ['v5', 'v1', 'vk', 'vs']
+const VERB_POS: readonly Pos[] = ['v5', 'v1', 'vk', 'vs', 'vz']
 const ADJ_POS: readonly Pos[] = ['adj-i', 'adj-na']
 
 export function isVerbPos(pos: readonly Pos[]): boolean {
@@ -26,11 +26,11 @@ export function isAdjPos(pos: readonly Pos[]): boolean {
   return pos.some((p) => ADJ_POS.includes(p))
 }
 
-/** 五段 → 1, 一段 → 2, 来る and する (also nouns that take する) → 3. */
+/** 五段 → 1, 一段 → 2, 来る, する (also nouns that take する) and 〜ずる → 3. */
 export function verbGroupOf(pos: readonly Pos[]): VerbGroup | undefined {
   if (pos.includes('v5')) return 1
   if (pos.includes('v1')) return 2
-  if (pos.includes('vk') || pos.includes('vs')) return 3
+  if (pos.includes('vk') || pos.includes('vs') || pos.includes('vz')) return 3
   return undefined
 }
 
@@ -67,7 +67,7 @@ export function wordClassProblems(w: Classified): string[] {
   if (isVerbPos(w.pos)) {
     if (w.verbGroup === undefined) out.push('verb without verbGroup (1 = 五段, 2 = 一段, 3 = する / 来る)')
     else {
-      const need: Record<VerbGroup, readonly Pos[]> = { 1: ['v5'], 2: ['v1'], 3: ['vk', 'vs'] }
+      const need: Record<VerbGroup, readonly Pos[]> = { 1: ['v5'], 2: ['v1'], 3: ['vk', 'vs', 'vz'] }
       if (!need[w.verbGroup].some((p) => w.pos.includes(p))) {
         out.push(`verbGroup ${w.verbGroup} does not match the part of speech (${w.pos.join(', ')})`)
       } else if (!conjugate(bare.word, bare.reading, w.verbGroup, 'masu')) {

@@ -34,6 +34,33 @@ const ORDER: [string, string, string, string[]][] = [
   ['n2', 'n2-g-015', 'この作家は、小説を五十年にわたって書き続けてきました。', ['この作家は、五十年にわたって小説を書き続けてきました。']],
   ['n2', 'n2-g-019', '個人情報は、本人の許可がない限りほかの人に教えません。', ['本人の個人情報は許可がない限りほかの人に教えません。']],
   ['n2', 'n2-g-040', '会議で意見を言おうと手を挙げたものの緊張して何も言えなかった。', ['会議で意見を言おうと緊張して手を挙げたものの何も言えなかった。']],
+  // M-001, M-002, M-006, M-007, M-010, M-013: the movable phrase is now fixed text
+  ['n3', 'n3-g-008', 'ちょうど晩ご飯を食べているところへ父が帰ってきました。', ['ちょうど晩ご飯を父が食べているところへ帰ってきました。']],
+  [
+    'n3',
+    'n3-g-026',
+    '一人では無理でも、みんなで協力するからこそできることがあります。',
+    ['一人では無理でも、協力するからこそみんなでできることがあります。'],
+  ],
+  [
+    'n2',
+    'n2-g-044',
+    '会議が終わってから文句を言ったところで決定は変わらない。',
+    ['会議が終わってから決定は文句を言ったところで変わらない。'],
+  ],
+  ['n2', 'n2-g-063', '彼は返事の仕方からしてやる気が感じられません。', ['彼はやる気が返事の仕方からして感じられません。']],
+  [
+    'n1',
+    'n1-g-004',
+    'うちの新人は、同じミスを注意したそばから繰り返している。',
+    ['うちの新人は、注意したそばから同じミスを繰り返している。'],
+  ],
+  [
+    'n1',
+    'n1-g-110',
+    '皆様の研究の少しなりともお役に立てれば幸いです。',
+    ['皆様の研究にお役に少しなりとも立てれば幸いです。', '皆様の研究に少しなりともお役に立てれば幸いです。'],
+  ],
   [
     'n2',
     'n2-g-131',
@@ -96,5 +123,23 @@ describe('C-008 1.5 has one right reading among the options', () => {
     const options = /"options":\[([^\]]*)\]/.exec(text.slice(at))?.[1] ?? ''
     expect(options).toContain('いってんご')
     expect(options).not.toContain('いちてんご')
+  })
+})
+
+describe('grammar wording (second review)', () => {
+  const grammar = allText.filter(([p]) => /grammar.n[1-5].json$/.test(p))
+  it('no formation doubles ない after Vない形', () => {
+    expect(grammar.length).toBe(5)
+    for (const [p, text] of grammar) {
+      for (const point of (JSON.parse(text) as { points: { id: string; formation: string }[] }).points) {
+        expect(point.formation, `${p} ${point.id}`).not.toMatch(/Vない形 \+ ない/)
+      }
+    }
+  })
+  it('no mainland 做飯 or 來著 in grammar zhHant', () => {
+    for (const [p, text] of grammar) {
+      expect(text.includes('做飯'), `${p} 做飯`).toBe(false)
+      expect(/(?<!將)來著/.test(text), `${p} 來著`).toBe(false)
+    }
   })
 })

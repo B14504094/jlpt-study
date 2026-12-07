@@ -371,9 +371,9 @@
     ],
     "order": [
       {
-        "prefix": "{会議|かいぎ}が{終|お}わってから",
-        "pieces": ["{文句|もんく}を", "{言|い}った", "ところで", "{決定|けってい}は"],
-        "suffix": "{変|か}わらない。",
+        "prefix": "{会議|かいぎ}が{終|お}わってから{文句|もんく}を",
+        "pieces": ["{言|い}った", "ところで", "{決定|けってい}は", "{変|か}わらない"],
+        "suffix": "。",
         "en": "Complaining after the meeting is over won't change the decision.",
         "zhHant": "會議結束後才抱怨，決定也不會改變。"
       }

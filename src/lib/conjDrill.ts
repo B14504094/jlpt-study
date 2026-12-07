@@ -84,7 +84,7 @@ export function drillAnswer(c: Conjugable, form: ConjForm): Conjugated | undefin
   // 信じます is the ます-form of 信じる as well as of 信ずる, 足ります of 足りる as well as of 足る: two right answers.
   if (form === 'dict' && (c.reading.endsWith('ずる') || AMBIGUOUS_MASU.has(c.word))) return undefined
   const r = conjugate(c.word, c.reading, c.group, form)
-  if (!r || !isUsedForm(c.word, form)) return undefined
+  if (!r || !isUsedForm(c.word, form, c.reading)) return undefined
   // An い-adjective's present form is the word itself.
   if (form !== 'dict' && r.word === c.word) return undefined
   return r
@@ -164,9 +164,9 @@ export function ruleFor(c: Conjugable, form: ConjForm, ref: ConjReference = conj
 
 /** Why a verb belongs to its group. */
 export function groupReason(c: Conjugable, ref: ConjReference = conjReference): Localized {
+  // 〜ずる verbs (サ変) conjugate like their 〜じる twins; the group rules do not explain them.
+  if ((c.group === 3 || c.group === 2) && c.reading.endsWith('ずる') && c.word.endsWith('ずる')) return ref.exceptions.zuru
   if (c.group === 3) return ref.identify.group3
-  // 〜ずる verbs end in ず (u-row), so the い/え-row rule does not apply to them.
-  if (c.group === 2 && c.reading.endsWith('ずる')) return ref.exceptions.zuru
   if (c.group === 2) return ref.identify.ieRu
   if (!c.reading.endsWith('る')) return ref.identify.notRu
   return looksIchidan(c.reading) ? ref.lookalikes.intro : ref.identify.otherRu
@@ -338,8 +338,8 @@ export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng:
 /** "Which group is this verb?" — three fixed choices. */
 export function conjGroupQuestion(v: VocabItem, c: Conjugable, ref: ConjReference = conjReference): McQuestion | undefined {
   if (!isVerbGroup(c.group)) return undefined
-  // 〜ずる verbs (応ずる) are Group 2 in their own way; the group rules do not explain them.
-  if (c.group === 2 && c.reading.endsWith('ずる')) return undefined
+  // 〜ずる verbs (応ずる) are サ変 verbs in their own way; the group rules do not explain them.
+  if (c.reading.endsWith('ずる')) return undefined
   return {
     kind: 'mc',
     qid: qid('conj-group'),

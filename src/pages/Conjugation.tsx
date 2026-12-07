@@ -37,7 +37,7 @@ const EXCEPTION_VERBS: { key: ConjException; verb: Conjugable }[] = [
   { key: 'honorific', verb: { word: 'いらっしゃる', reading: 'いらっしゃる', group: 1 } },
   { key: 'kureru', verb: { word: 'くれる', reading: 'くれる', group: 2 } },
   { key: 'kanjiSuru', verb: { word: '愛する', reading: 'あいする', group: 3 } },
-  { key: 'zuru', verb: { word: '応ずる', reading: 'おうずる', group: 2 } },
+  { key: 'zuru', verb: { word: '応ずる', reading: 'おうずる', group: 3 } },
 ]
 
 function exceptionsFor(form: ConjForm): ConjException[] {
@@ -91,7 +91,7 @@ function FormArrow({ w, group, form }: { w: Written; group: ConjGroup; form: Con
     <span className="inline-flex flex-wrap items-baseline gap-x-1.5">
       {from.word === result.word ? <Furi w={result} className="font-semibold" /> : <Arrow from={from} to={result} />}
       {result.alt.map((a) => (
-        <span key={a.word} className="text-slate-500 dark:text-slate-400">
+        <span key={a.word} className="text-slate-600 dark:text-slate-400">
           ／<Furi w={a} />
         </span>
       ))}
@@ -102,11 +102,11 @@ function FormArrow({ w, group, form }: { w: Written; group: ConjGroup; form: Con
 function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar: GrammarMap | undefined; later?: string }) {
   const t = useT()
   if (ids.length === 0) {
-    return later ? <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">{t('conj.grammar.later', { level: later })}</p> : null
+    return later ? <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('conj.grammar.later', { level: later })}</p> : null
   }
   return (
     <div className="mt-3">
-      <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{t('conj.grammar')}</p>
+      <p className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t('conj.grammar')}</p>
       <div className="mt-1.5 flex flex-wrap gap-1.5">
         {ids.map((id) => {
           const point = grammar?.get(id)
@@ -115,7 +115,7 @@ function GrammarLinks({ ids, grammar, later }: { ids: readonly string[]; grammar
               key={id}
               to={`/grammar/${id}`}
               lang="ja"
-              className="inline-flex min-h-9 items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 text-sm font-medium text-indigo-700 hover:border-indigo-400 dark:border-indigo-800 dark:bg-indigo-950 dark:text-indigo-300"
+              className="inline-flex min-h-11 items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 text-sm font-medium text-indigo-700 hover:border-indigo-400 dark:border-indigo-800 dark:bg-indigo-950 dark:text-indigo-300"
             >
               {point.pattern}
             </Link>
@@ -225,7 +225,7 @@ export function ConjugationPage() {
             key={id}
             type="button"
             onClick={() => jump(`conj-${id}`)}
-            className="min-h-9 rounded-full border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:border-indigo-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
+            className="min-h-11 rounded-full border border-slate-300 bg-white px-3 text-sm font-medium text-slate-700 hover:border-indigo-400 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200"
           >
             <LangText lang={lang}>{t(`conj.toc.${id}` as Key)}</LangText>
           </button>
@@ -265,7 +265,7 @@ export function ConjugationPage() {
             ))}
           </ol>
           <div className="mt-3 rounded-xl bg-slate-50 p-3 dark:bg-slate-800/60">
-            <p className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
               <LangText lang={lang}>{t('conj.identify.masu')}</LangText>
             </p>
             <Prose text={ref.identify.fromMasu} className="mt-1 text-sm" />

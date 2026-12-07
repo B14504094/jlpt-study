@@ -76,19 +76,19 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
     >
       <span
         className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm ${
-          p.complete ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400'
+          p.complete ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
         }`}
       >
         {p.complete ? <CheckIcon /> : null}
       </span>
       <div className="min-w-0 flex-1">
-        <div className="text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{t(`path.kind.${step.kind}` as Key)}</div>
+        <div className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t(`path.kind.${step.kind}` as Key)}</div>
         <div className="truncate font-semibold">
           <StepTitle step={step} data={data} />
         </div>
         {p.total > 1 && <ProgressBar value={p.done} max={p.total} className="mt-1 h-1.5" />}
       </div>
-      {p.total > 1 && <span className="shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('level.lessonProgress', { n: p.done, m: p.total })}</span>}
+      {p.total > 1 && <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: p.done, m: p.total })}</span>}
       <ChevronRight className="shrink-0 text-slate-400" />
     </Link>
   )
@@ -135,7 +135,7 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
                 <h2 className="text-lg font-bold">
                   {si + 1}. <Loc text={stage.title} />
                 </h2>
-                <span className="shrink-0 text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
+                <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
               </div>
               <Loc text={stage.about} block className="mb-2 text-sm text-slate-600 dark:text-slate-300" />
               <div className="grid grid-cols-1 gap-2">
@@ -168,12 +168,12 @@ function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
     <Card className="mt-3" >
       <div className="flex items-center justify-between gap-2">
         <h2 className="font-semibold">{t('path.title', { level: data.level })}</h2>
-        <span className="text-xs tabular-nums text-slate-500 dark:text-slate-400">{t('path.progress', { n: totals.done, m: totals.total })}</span>
+        <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('path.progress', { n: totals.done, m: totals.total })}</span>
       </div>
       <ProgressBar value={totals.done} max={totals.total} className="mt-2" />
       {step && (
         <p className="mt-3 text-sm">
-          <span className="text-slate-500 dark:text-slate-400">{t('path.next')}: </span>
+          <span className="text-slate-600 dark:text-slate-400">{t('path.next')}: </span>
           <span className="font-semibold">
             <StepTitle step={step} data={data} />
           </span>

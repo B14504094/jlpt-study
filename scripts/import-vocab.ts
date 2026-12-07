@@ -92,8 +92,9 @@ function mapPos(tags: string[]): Pos[] {
     else if (t === 'pn') out.add('pn')
     else if (t === 'num') out.add('num')
     else if (t === 'ctr') out.add('ctr')
-    // vz: 〜ずる verbs (応ずる), which conjugate like 〜じる (一段) verbs.
-    else if (t === 'v1' || t === 'v1-s' || t === 'vz') out.add('v1')
+    else if (t === 'v1' || t === 'v1-s') out.add('v1')
+    // vz: 〜ずる verbs (応ずる) are サ変 verbs; they conjugate like 〜じる.
+    else if (t === 'vz') out.add('vz')
     else if (t.startsWith('v5')) out.add('v5')
     else if (t === 'vk') out.add('vk')
     else if (t === 'vs' || t === 'vs-i' || t === 'vs-s') out.add('vs')

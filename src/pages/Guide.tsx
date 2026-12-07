@@ -61,7 +61,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
             </tr>
           </tbody>
         </table>
-        {(level === 'N3' || level === 'N4' || level === 'N5') && <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('guide.sectionsNote')}</p>}
+        {(level === 'N3' || level === 'N4' || level === 'N5') && <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.sectionsNote')}</p>}
       </Card>
 
       <Card className="mt-3">
@@ -89,7 +89,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
             </tr>
           </tbody>
         </table>
-        <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('guide.scoringNote')}</p>
+        <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.scoringNote')}</p>
       </Card>
 
       <SectionTitle>{t('guide.tips')}</SectionTitle>
@@ -116,12 +116,12 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
                     <span className="font-semibold">
                       <Loc text={it.name} />
                     </span>{' '}
-                    <Ja text={it.ja} className="text-slate-500 dark:text-slate-400" />
-                    {info.mock[it.id] && <span className="ml-2 text-xs text-slate-500 dark:text-slate-400">{t('guide.inMock', { n: info.mock[it.id]! })}</span>}
+                    <Ja text={it.ja} className="text-slate-600 dark:text-slate-400" />
+                    {info.mock[it.id] && <span className="ml-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.inMock', { n: info.mock[it.id]! })}</span>}
                   </summary>
                   <div className="px-4 pb-4 text-sm">
                     <Loc text={it.what} block className="leading-relaxed" />
-                    {it.length?.[level] && <p className="mt-1 text-slate-500 dark:text-slate-400">{t('guide.length', { len: it.length[level]! })}</p>}
+                    {it.length?.[level] && <p className="mt-1 text-slate-600 dark:text-slate-400">{t('guide.length', { len: it.length[level]! })}</p>}
                     <p className="mt-3 font-semibold">{t('guide.strategy')}</p>
                     <ul className="mt-1 list-disc space-y-1 pl-5">
                       {it.strategy.map((s, i) => (
@@ -149,7 +149,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
       <Card className="mt-3" >
         <h2 className="font-semibold">{t('guide.source')}</h2>
         <Loc text={guide.source.note} block className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300" />
-        <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{t('guide.retrieved', { date: guide.source.retrieved })}</p>
+        <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.retrieved', { date: guide.source.retrieved })}</p>
         <ul className="mt-2 grid gap-1.5 text-sm" data-testid="guide-sources">
           {guide.source.pages.map((p) => (
             <li key={p.url}>
@@ -159,7 +159,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
               {p.snapshot && (
                 <>
                   {' · '}
-                  <a href={p.snapshot} target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:underline dark:text-slate-400">
+                  <a href={p.snapshot} target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:underline dark:text-slate-400">
                     {t('guide.archive')}
                   </a>
                 </>

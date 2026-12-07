@@ -65,7 +65,7 @@ function PlacementBody({ all }: { all: AllData }) {
               <div key={l.level}>
                 <div className="mb-1 flex justify-between text-sm">
                   <span className="font-semibold">{l.level}</span>
-                  <span className="tabular-nums text-slate-500 dark:text-slate-400">
+                  <span className="tabular-nums text-slate-600 dark:text-slate-400">
                     {t('placement.result.row', { correct: l.correct, total: l.total })}
                   </span>
                 </div>

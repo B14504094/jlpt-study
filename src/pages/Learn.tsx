@@ -20,7 +20,7 @@ function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; 
     >
       <div className="min-w-0 flex-1">
         <div className="font-semibold">{title}</div>
-        {sub && <div className="text-sm text-slate-500 dark:text-slate-400">{sub}</div>}
+        {sub && <div className="text-sm text-slate-600 dark:text-slate-400">{sub}</div>}
       </div>
       {right}
       <ChevronRight className="shrink-0 text-slate-400" />
@@ -51,7 +51,7 @@ export function LearnPage() {
             testid={`topic-link-${x.id}`}
             title={
               <>
-                <Loc text={x.title} /> <Ja text={x.ja} className="ml-1 text-sm font-normal text-slate-500 dark:text-slate-400" />
+                <Loc text={x.title} /> <Ja text={x.ja} className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
               </>
             }
             sub={<Loc text={x.summary} />}
@@ -90,7 +90,7 @@ export function LearnPage() {
           testid="kana-link"
           title={
             <>
-              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-slate-500 dark:text-slate-400" />
+              {t('kana.title')} <Ja text="ひらがな・カタカナ" className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
             </>
           }
           sub={t('learn.kanaAbout')}

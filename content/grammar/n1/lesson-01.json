@@ -295,11 +295,11 @@
     ],
     "order": [
       {
-        "prefix": "うちの{新人|しんじん}は、",
-        "pieces": ["{説明|せつめい}した", "そばから", "{同|おな}じ", "{質問|しつもん}を"],
-        "suffix": "してくる。",
-        "en": "Our new hire asks the same question again right after I've explained it.",
-        "zhHant": "我們的新人總是我才剛解釋完，就又問同樣的問題。"
+        "prefix": "うちの{新人|しんじん}は、{同|おな}じミスを",
+        "pieces": ["{注意|ちゅうい}した", "そばから", "{繰|く}り{返|かえ}して", "いる"],
+        "suffix": "。",
+        "en": "Our new hire repeats the same mistake right after I've pointed it out.",
+        "zhHant": "我們的新人總是我才剛提醒完，就又犯同樣的錯。"
       }
     ]
   },

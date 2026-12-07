@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
-import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelInfo, loadKanjiUpTo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
@@ -37,7 +37,7 @@ export function AnswerReview({ questions, answers }: { questions: ChoiceQuestion
       <div className="divide-y divide-slate-200 dark:divide-slate-800">
         {questions.map((q, i) => (
           <div key={q.qid} className="p-4">
-            <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
+            <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
               {t('checkpoint.q', { a: i + 1, b: questions.length })}
               {answers[i] === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
             </p>
@@ -71,10 +71,12 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const available = levelInfo(level).checkpoint && data.checkpoint !== null && data.vocab.length > 0 && data.grammar.length > 0
   const back = `/level/${level}`
 
-  const start = () => {
+  const start = async () => {
     const seed = randomSeed()
+    // Kanji readings of this and the easier levels give the writing questions per-kanji homophones.
+    const kanji = await loadKanjiUpTo(level).catch(() => data.kanji)
     setDone(null)
-    setRun({ seed, questions: buildCheckpoint(data, mulberry32(seed)) })
+    setRun({ seed, questions: buildCheckpoint({ ...data, kanji }, mulberry32(seed)) })
     window.scrollTo(0, 0)
   }
 
@@ -195,7 +197,7 @@ function ResultView({
         <p className="mt-1 text-slate-600 dark:text-slate-300">
           {t('checkpoint.result.score', { correct: result.correct, total: result.total, pct: result.percent })}
         </p>
-        {!result.passed && <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{t('checkpoint.result.need', { pass: PASS_MARK })}</p>}
+        {!result.passed && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t('checkpoint.result.need', { pass: PASS_MARK })}</p>}
         {result.passed && (
           <div className="mt-3 space-y-1">
             <p className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-800 dark:bg-amber-400/20 dark:text-amber-200">
@@ -226,7 +228,7 @@ function ResultView({
           <div key={s.id}>
             <div className="mb-1 flex justify-between text-sm">
               <span>{t(`section.${s.id}`)}</span>
-              <span className="tabular-nums text-slate-500 dark:text-slate-400">
+              <span className="tabular-nums text-slate-600 dark:text-slate-400">
                 {s.correct} / {s.total}
               </span>
             </div>

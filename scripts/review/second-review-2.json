@@ -1,0 +1,310 @@
+{
+  "unit": "second-review-2",
+  "module": "second-review-2",
+  "level": "all",
+  "checked": 30,
+  "notes": "Independent second review, part 2 (REVIEW-antigravity-2.md, still being written when merged: its topic section was pending). Every critical and major claim was checked against the source or the live site by the main reviewer: 2 confirmed (major), 8 duplicates of findings already in this report, 1 rejected, 4 downgraded to minor. Its minor findings are listed as reported.",
+  "findings": [
+    {
+      "severity": "major",
+      "item": "CONTENT2-011",
+      "location": "content/grammar/n1/lesson-12.json › n1-g-088, n1-g-089, n1-g-094 › formation (also n2/lesson-12.json › n2-g-085)",
+      "category": "content",
+      "problem": "The formulas first write Vない形（ないを取る）, then \"Vない形 + ないではおかない / ないではすまない / ないものでもない / ないでもない\", which doubles ない (*感動させないないではおかない). n2-g-085 writes \"Vない形 + まい\" for Group 2 in the same way.",
+      "fix": "Write Vない形（ないを取る）+ ないではおかない / ないではすまない / ないものでもない / ないでもない, and Vない形（ないを取る）+ まい in n2-g-085.",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source."
+    },
+    {
+      "severity": "major",
+      "item": "ZH2-001 / ZH2-004",
+      "location": "content/grammar › n3-g-070 (來著); n3-g-006, n3-g-104, n2-g-068, n2-g-137 (做飯) › zhHant",
+      "category": "zh",
+      "problem": "Mainland wording in the Traditional Chinese text: 來著 (n3-g-070, in the meaning, explanation, notes, examples and exercises) and 做飯 (four examples). Taiwan learners say …的啊？／…對吧？ and 煮飯.",
+      "fix": "Rewrite 來著 with Taiwan phrasing (…的啊？／…對吧？, and notes.en accordingly) and change 做飯 to 煮飯. The 一次性 part of ZH2-001 is not taken: it is normal Taiwan usage for \"one-time\".",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source; the 一次性 part was rejected."
+    },
+    {
+      "severity": "major",
+      "item": "LIVE2-001",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as m-257 (header badges cover the last letter of Review and Mistakes on 768 and 1280); measured 8 px overlap on the live site."
+    },
+    {
+      "severity": "major",
+      "item": "LIVE2-002",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-060 and M-098 (empty kanji and topic-question rows in Mistakes and Review)."
+    },
+    {
+      "severity": "major",
+      "item": "LIVE2-003",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-044 (〜ずる verbs labelled Group 2) and M-100 (kanji compounds only from the same level; 弟 had none)."
+    },
+    {
+      "severity": "major",
+      "item": "LIVE2-006",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-071 (lesson lists overflowing at 375 px); not reproduced on the live site after Batch 4 (#/level/n5 scrollWidth 375 in both languages)."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-007",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-071; not reproduced after Batch 4 (#/learn scrollWidth 375)."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-008",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-069 / M-070 (tables at 375 px); not reproduced after Batch 4 (#/reading/n2-rd-015 scrollWidth 375)."
+    },
+    {
+      "severity": "major",
+      "item": "CONTENT2-004",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-003 (n3-g-032 formation)."
+    },
+    {
+      "severity": "major",
+      "item": "CONTENT2-015",
+      "location": "REVIEW-antigravity-2.md",
+      "category": "content",
+      "problem": "Duplicate of a finding already in this report.",
+      "fix": "See the referenced finding.",
+      "verdict": "rejected",
+      "verifyNote": "Same as M-012 (n1-g-035 formation)."
+    },
+    {
+      "severity": "major",
+      "item": "CONTENT2-005",
+      "location": "content/grammar/n3/lesson-11.json › n3-g-071 › fill[1]",
+      "category": "content",
+      "problem": "ペットは{入|い}れない is said to need はいれない.",
+      "fix": "None.",
+      "verdict": "rejected",
+      "verifyNote": "Not an error: ペットは is the topic of the object, so 入れない (いれない, \"we do not let pets in\") is natural and matches the Chinese 不能帶進店裡; はいれない would also be possible."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-002 / CONTENT2-007 / CONTENT2-014",
+      "location": "content/grammar › n4-g-026, n4-g-029, n4-g-042, n2-g-029, n1-g-013, n1-g-015, n1-g-016, n1-g-037 › notes.zhHant, explanation.zhHant, formation",
+      "category": "content",
+      "problem": "The Chinese notes and some formulas say 「ます」形 for the ます-stem, while other points write 「ます」形去掉「ます」 or Vます形（ますを取る）.",
+      "fix": "Write 「ます」形去掉「ます」 (or Vます形（ますを取る）) in these points for consistency.",
+      "verdict": "downgraded",
+      "verifyNote": "Downgraded from major: 「ます形」 for the stem is the standard textbook notation (Vます形 + たい), and every formation or example shows the stem form; this is a consistency issue."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-009",
+      "location": "content/grammar/n2/lesson-12.json › n2-g-086, n2-g-088, n2-g-089 › formation",
+      "category": "content",
+      "problem": "Vます形 + かねない / 得る / かねる without （ますを取る）.",
+      "fix": "Add （ますを取る） for consistency with other points.",
+      "verdict": "downgraded",
+      "verifyNote": "Downgraded from major for the same reason as CONTENT2-002; the n2-g-085 part is folded into CONTENT2-011."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-012",
+      "location": "content/grammar/n1/lesson-13.json › n1-g-102 › pattern, formation",
+      "category": "content",
+      "problem": "The pattern 〜（の）なんのって marks の as optional; in standard use の is required and the final って is the optional part (痛いのなんの).",
+      "fix": "Use the pattern 〜のなんのって and note that って can be dropped (〜のなんの).",
+      "verdict": "downgraded",
+      "verifyNote": "Downgraded from major: the examples and keys are correct (のなんのって); only the pattern notation is loose."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-007",
+      "location": "content/grammar/n1/lesson-03.json › n1-g-021 › examples[2].zhHant",
+      "category": "zh",
+      "problem": "這台困難的手術 uses the Mainland classifier 台 for an operation.",
+      "fix": "Write 這場困難的手術.",
+      "verdict": "downgraded",
+      "verifyNote": "Downgraded from major: the meaning is clear; the 一次性 part is rejected as normal Taiwan usage. Fixed together with ZH2-001."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-004",
+      "location": "#/kanji/n5-k-002 › src/i18n/en.json kanji.strokes; stroke numbers in dark mode",
+      "category": "ui",
+      "problem": "\"1 strokes\" in English (no singular), and the red stroke-order numbers are dim in dark mode.",
+      "fix": "Use a singular form for 1 and brighten the stroke numbers in dark mode.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-005",
+      "location": "#/conjugation/drill (verb form chips) › #/placement, #/about (en.json)",
+      "category": "ui",
+      "problem": "Verb form chips show Japanese only while adjective chips also show English; the placement and about pages still say more levels are coming although all five are published.",
+      "fix": "Add short English glosses to the verb chips and remove the stale sentences.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-009",
+      "location": "src/pages/Settings.tsx",
+      "category": "ui",
+      "problem": "The segmented control flashes mixed colours during fast theme switching; Reset progress does not bring the first-visit language picker back.",
+      "fix": "Drop the colour transition on the active segment; decide whether reset should also reset the picker and say so.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-001",
+      "location": "content/grammar/n5/lesson-08..14 › n5-g-046, 056, 064, 071, 082",
+      "category": "content",
+      "problem": "普通形 and 普通体 mixed in n5-g-064, an extra space in （ます を取る） in n5-g-082, and some helpful remarks in notes.en missing from notes.zhHant.",
+      "fix": "Align the terms, trim the space and port the missing remarks.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-003",
+      "location": "content/grammar/n4 › n4-g-001, 003, 005, 008, 010, 011, 015, 018, 027, 050, 053; lessons.json lesson 8",
+      "category": "content",
+      "problem": "Pattern shorthand without the stem vowel, う → わ not stated for 言われる/言わせる, keys that miss the comma-less or kana form, a negative paraphrased as positive (n4-g-005), and a lesson title missing two points.",
+      "fix": "Clarify the patterns, broaden the keys, keep the negative in n4-g-005 and extend the lesson 8 title.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-006",
+      "location": "content/grammar/n3 › n3-g-008, 023, 028, 043, 046, 048, 067, 077, 080, 092, 096",
+      "category": "content",
+      "problem": "Formation strings that leave out drilled attachments, glosses that lose the nuance of おかげで / をきっかけに, and お〜いただけないでしょうか labelled 尊敬.",
+      "fix": "Refine the formation strings and glosses; call お〜いただく humble.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-008",
+      "location": "content/grammar/n2 › n2-g-006 examples[2], n2-g-016 examples[3]",
+      "category": "content",
+      "problem": "Train doors opening read {開|ひら}く (あく is usual); ラーメンをはじめ translated 除了拉麵.",
+      "fix": "Use {開|あ}く／{開|あ}かない and 以拉麵為首.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-010",
+      "location": "content/grammar/n2 › n2-g-079, 081, 085, 091",
+      "category": "content",
+      "problem": "Formation strings leave out attachments used in the examples; 来まい has no reading (こまい).",
+      "fix": "Extend the formation strings and write 来まい（こまい）.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-013",
+      "location": "content/grammar/n1 › n1-g-080, 107, 110",
+      "category": "content",
+      "problem": "信頼するに足る証拠 (信用 is the usual collocation), the ごとく formation omits かの, and なりとも sounds stiff where 何なりと is natural.",
+      "fix": "Fix the collocation, add かのごとく and consider なりと.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-016",
+      "location": "content/grammar/n1 › n1-g-006, 017, 024, 031, 033, 034, 038, 039, 041, 044, 046, 047, 048, 051",
+      "category": "content",
+      "problem": "n1-g-033 says とあって is in the next lesson (it is lesson 7), a stray B in n1-g-038, a literary but valid distractor in n1-g-024, しまい missing in n1-g-046, and formation strings without the noun/な-adjective variants.",
+      "fix": "Fix the lesson reference, the typo and the formation strings; replace the distractor.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-002",
+      "location": "content/grammar/n4 › n4-g-058, 064, 093, 097",
+      "category": "zh",
+      "problem": "Japanese forms 辞 and 譲 inside Chinese prose (辞書形, 謙譲語).",
+      "fix": "Write 辭書形 and 謙讓語.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-003",
+      "location": "content/grammar n5–n2 (zhHant)",
+      "category": "zh",
+      "problem": "Chinese glosses inside 「」 (so they are tagged as Japanese), mixed verb-class and register terms, 櫃台, 只占, 部下.",
+      "fix": "Use 『』 for Chinese inside Chinese text, standardise the terms, and use 櫃檯, 只佔, 部屬.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-005",
+      "location": "content/grammar/n2/lesson-10..18 (zhHant)",
+      "category": "zh",
+      "problem": "MOE orthography (月台, 秘密, 油污, 債台高築), calques (滿員電車, 香菸的火), 第Ⅰ類 numerals and Chinese metalanguage inside 「」.",
+      "fix": "Apply MOE forms, rewrite the calques and unify the terms and brackets.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-006",
+      "location": "content/grammar/n1/lesson-10..17 (zhHant)",
+      "category": "zh",
+      "problem": "Typos 棉薄之力 and 不再睡前吃, Japanese 研修, 企劃書 vs 企畫書, 『』 at the top level in n1-g-091, and 台 for 臺.",
+      "fix": "Fix the typos and align the terms.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-008",
+      "location": "content/grammar/n1/lesson-01..06 (zhHant)",
+      "category": "zh",
+      "problem": "話筒 for 受話器, 舞台, 『』 around plain dialogue, and colloquial 一塊錢 in formal text.",
+      "fix": "Use 聽筒, 舞臺, 「」 and 一元.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    }
+  ],
+  "verifiedBy": "main reviewer"
+}

@@ -66,16 +66,19 @@ export function Layout() {
     { to: '/settings', key: 'nav.settings', icon: <SettingsIcon /> },
   ]
 
-  const badge = (n?: number) =>
+  // Bottom nav: on the icon's corner. Header nav: an inline pill after the label, so it never covers the text.
+  const badge = (n?: number, inline = false) =>
     n ? (
-      <span className="absolute -right-2.5 -top-1.5 min-w-4.5 rounded-full bg-rose-500 px-1 text-center text-[10px] font-bold leading-4.5 text-white">
+      <span
+        className={`${inline ? 'ml-1 inline-block align-text-top' : 'absolute -right-2.5 -top-1.5'} min-w-4.5 rounded-full bg-rose-700 px-1 text-center text-[10px] font-bold leading-4.5 text-white`}
+      >
         {n > 99 ? '99+' : n}
       </span>
     ) : null
 
   return (
     <div lang={lang} className="mx-auto flex min-h-dvh max-w-3xl flex-col">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+      <header inert={chosen === null} className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
         <div className="flex h-14 items-center gap-2 px-4">
           <Link to="/" className="flex items-center gap-2 font-bold">
             <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-base text-white">
@@ -97,9 +100,9 @@ export function Layout() {
                   }`
                 }
               >
-                <span className="relative">
+                <span>
                   {t(it.key)}
-                  {badge(it.badge)}
+                  {badge(it.badge, true)}
                 </span>
               </NavLink>
             ))}
@@ -108,7 +111,7 @@ export function Layout() {
             to="/about"
             aria-label={t('nav.about')}
             title={t('nav.about')}
-            className="ml-auto inline-flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 sm:ml-1 dark:text-slate-300 dark:hover:bg-slate-800"
           >
             <InfoIcon />
           </Link>
@@ -118,7 +121,7 @@ export function Layout() {
             aria-label={t('nav.switchLanguage')}
             title={t('nav.switchLanguage')}
             data-testid="lang-toggle"
-            className="inline-flex h-10 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
+            className="inline-flex h-11 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
           >
             {lang === 'en' ? <span lang="zh-Hant">{t('lang.zh-Hant.short')}</span> : <span lang="en">{t('lang.en.short')}</span>}
           </button>
@@ -144,7 +147,7 @@ export function Layout() {
         </div>
       )}
 
-      <main className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
+      <main inert={chosen === null} className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
         <ErrorBoundary key={location.pathname}>
           <Outlet />
         </ErrorBoundary>
@@ -169,6 +172,7 @@ export function Layout() {
       )}
 
       <nav
+        inert={chosen === null}
         aria-label={t('nav.main')}
         className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden dark:border-slate-800 dark:bg-slate-950/95"
       >
@@ -180,7 +184,7 @@ export function Layout() {
               end={it.end}
               className={({ isActive }) =>
                 `flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
-                  isActive ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-500 dark:text-slate-400'
+                  isActive ? 'text-indigo-600 dark:text-indigo-400' : 'text-slate-600 dark:text-slate-400'
                 }`
               }
             >

@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { useParams } from 'react-router'
-import { parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import type { VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { buildKanjiSession } from '../lib/kanjiDrill.ts'
 import { buildGrammarSession, buildVocabSession } from '../lib/questions.ts'
@@ -20,12 +21,25 @@ export function PracticePage() {
   const level = parseLevelParam(params.level)
   const kind = params.kind
   const lesson = Number(params.lesson)
-  const state = useLevelData(level)
+  const state = useLoad(level ? `practice-${level}-${kind}` : undefined, async () => {
+    const data = await loadLevel(level!)
+    // The words under a kanji may be from an easier level: resolve them by id across levels.
+    const words = new Map<string, VocabItem>(data.vocabById)
+    if (kind === 'kanji') {
+      const missing = [...new Set(data.kanji.flatMap((k) => k.compounds))].filter((id) => !words.has(id))
+      for (const v of await loadVocabItems(missing)) words.set(v.id, v)
+    }
+    return { data, words }
+  })
   if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
-  return <Loaded state={state}>{(data) => <PracticeRun key={`${level}-${kind}-${lesson}`} data={data} kind={kind} lesson={lesson} />}</Loaded>
+  return (
+    <Loaded state={state}>
+      {({ data, words }) => <PracticeRun key={`${level}-${kind}-${lesson}`} data={data} words={words} kind={kind} lesson={lesson} />}
+    </Loaded>
+  )
 }
 
-function PracticeRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson: number }) {
+function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: ReadonlyMap<string, VocabItem>; kind: Kind; lesson: number }) {
   const t = useT()
   const level = data.level
   const [seed, setSeed] = useState(randomSeed)
@@ -42,14 +56,14 @@ function PracticeRun({ data, kind, lesson }: { data: LevelData; kind: Kind; less
       const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
       return buildVocabSession(items, data.vocab, { listen: voiceNow.current, known }, rng)
     }
-    if (kind === 'kanji') return buildKanjiSession(data.kanji.filter((k) => k.lesson === lesson), data.kanji, data.vocabById, rng)
+    if (kind === 'kanji') return buildKanjiSession(data.kanji.filter((k) => k.lesson === lesson), data.kanji, words, rng)
     return buildGrammarSession(
       data.grammar.filter((p) => p.lesson === lesson),
       data.grammar,
       {},
       rng,
     )
-  }, [data, kind, lesson, seed])
+  }, [data, words, kind, lesson, seed])
 
   const exitTo = `/level/${level}/${kind}/${lesson}`
   return (

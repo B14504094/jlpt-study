@@ -2442,6 +2442,7 @@
     "pos": [
       "n",
       "vs",
+      "vt",
       "vi"
     ],
     "verbGroup": 3,
@@ -10420,10 +10421,10 @@
     "word": "演ずる",
     "reading": "えんずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to act (a part)",
       "to play (a role)"
@@ -11589,10 +11590,10 @@
     "word": "重んずる",
     "reading": "おもんずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to honor",
       "to honour",
@@ -17855,11 +17856,11 @@
     "word": "転ずる",
     "reading": "てんずる",
     "pos": [
-      "v1",
+      "vz",
       "vi",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to turn",
       "to shift",
@@ -21133,8 +21134,10 @@
     "word": "詳細",
     "reading": "しょうさい",
     "pos": [
-      "n"
+      "n",
+      "adj-na"
     ],
+    "adjType": "na",
     "en": [
       "details",
       "particulars",
@@ -26385,6 +26388,7 @@
     "reading": "たてまつる",
     "pos": [
       "v5",
+      "vt",
       "aux"
     ],
     "verbGroup": 1,
@@ -27599,6 +27603,7 @@
     "pos": [
       "n",
       "vs",
+      "vt",
       "vi"
     ],
     "verbGroup": 3,
@@ -33340,8 +33345,11 @@
     "word": "負担",
     "reading": "ふたん",
     "pos": [
-      "n"
+      "n",
+      "vs",
+      "vt"
     ],
+    "verbGroup": 3,
     "en": [
       "burden",
       "load",
@@ -35003,10 +35011,10 @@
     "word": "報ずる",
     "reading": "ほうずる",
     "pos": [
-      "v1",
+      "vz",
       "vt"
     ],
-    "verbGroup": 2,
+    "verbGroup": 3,
     "en": [
       "to report",
       "to inform"

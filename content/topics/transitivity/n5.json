@@ -115,7 +115,7 @@
         {
           "id": "n5-q-transitivity-03",
           "ja": "{暑|あつ}いですから、{窓|まど}を（　）。",
-          "options": ["{開|あ}けましょう", "{開|あ}きましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
+          "options": ["{開|あ}けましょう", "あきましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
           "answer": 0,
           "translation": { "en": "It's hot, so let's open the window.", "zhHant": "很熱，我們把窗戶打開吧。" },
           "explain": {
@@ -190,8 +190,8 @@
         {
           "type": "text",
           "text": {
-            "en": "Two more points. A request always needs the transitive verb, because you are asking someone to act: {窓|まど}を{開|あ}けてください, never {窓|まど}が{開|あ}いてください. And verbs of moving, such as {出|で}る, can take を for the place you leave: {家|いえ}を{出|で}ます. This を marks a place, not an object, so {出|で}る is still intransitive.",
-            "zhHant": "還有兩點要注意。請別人做事時一定用他動詞，因為是要對方動手：「{窓|まど}を{開|あ}けてください」，不能說「{窓|まど}が{開|あ}いてください」。另外，「{出|で}る」等表示移動的動詞，可以用「を」表示離開的地方：「{家|いえ}を{出|で}ます」。這個「を」表示地點，不是受詞，所以「{出|で}る」仍然是自動詞。"
+            "en": "Two more points. When you ask someone to do something to a thing, use the transitive verb, because you are asking that person to act: {窓|まど}を{開|あ}けてください, never {窓|まど}が{開|あ}いてください. (Asking a person to move is different: {入|はい}ってください, \"please come in\", uses the intransitive verb.) And verbs of moving, such as {出|で}る, can take を for the place you leave: {家|いえ}を{出|で}ます. This を marks a place, not an object, so {出|で}る is still intransitive.",
+            "zhHant": "還有兩點要注意。請別人對某個東西做動作時，要用他動詞，因為是要對方動手：「{窓|まど}を{開|あ}けてください」，不能說「{窓|まど}が{開|あ}いてください」。（請對方自己移動時則用自動詞：「{入|はい}ってください」，意思是『請進』。）另外，「{出|で}る」等表示移動的動詞，可以用「を」表示離開的地方：「{家|いえ}を{出|で}ます」。這個「を」表示地點，不是受詞，所以「{出|で}る」仍然是自動詞。"
           }
         }
       ],
@@ -213,8 +213,8 @@
           "options": ["テレビを{消|け}しました。", "テレビが{消|き}えました。", "テレビを{消|き}えました。", "テレビが{消|け}しました。"],
           "answer": 0,
           "explain": {
-            "en": "To say what you did, use the transitive {消|け}す with を. テレビが{消|き}えました only says that the TV went off, not who did it. The last two mix up the verbs and the particles.",
-            "zhHant": "要說自己做了什麼，用他動詞「{消|け}す」加「を」。「テレビが{消|き}えました」只說電視關了，沒有說是誰關的。後面兩句把動詞和助詞搭配錯了。"
+            "en": "To say what you did, use the transitive {消|け}す with を. テレビが{消|き}えました only says that the TV went off, not who did it. テレビを{消|き}えました and テレビが{消|け}しました mix up the verbs and the particles.",
+            "zhHant": "要說自己做了什麼，用他動詞「{消|け}す」加「を」。「テレビが{消|き}えました」只說電視關了，沒有說是誰關的。「テレビを{消|き}えました」和「テレビが{消|け}しました」把動詞和助詞搭配錯了。"
           }
         },
         {
@@ -248,8 +248,8 @@
         {
           "type": "text",
           "text": {
-            "en": "An intransitive verb + ています describes the state that a change has left behind: ドアが{開|あ}いています means \"the door is open\", not \"the door is opening\". This is how you say that a light is on, a shop is closed or a car is standing still. With a transitive verb, ています usually describes someone in the middle of doing the action.",
-            "zhHant": "自動詞加「ています」，表示變化之後留下的狀態：「ドアが{開|あ}いています」是『門開著』，不是『門正在打開』。燈開著、店關著、車子停著，都用這個說法。他動詞加「ています」，通常表示某人正在做那個動作。"
+            "en": "With the intransitive verbs above, which all describe a change, ています describes the state that the change has left behind: ドアが{開|あ}いています means \"the door is open\", not \"the door is opening\". This is how you say that a light is on, a shop is closed or a car is standing still. With a transitive verb, ています usually describes someone in the middle of doing the action.",
+            "zhHant": "上面這些表示變化的自動詞加「ています」，表示變化之後留下的狀態：「ドアが{開|あ}いています」是『門開著』，不是『門正在打開』。燈開著、店關著、車子停著，都用這個說法。他動詞加「ています」，通常表示某人正在做那個動作。"
           }
         },
         {
