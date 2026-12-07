@@ -205,7 +205,7 @@
     },
     {
       "id": "wo-object",
-      "title": { "en": "を: the object, and the place you move through", "zhHant": "「を」：受詞，以及經過或離開的地方" },
+      "title": { "en": "を: the object, and the place you move through or leave", "zhHant": "「を」：受詞，以及經過或離開的地方" },
       "blocks": [
         {
           "type": "text",
@@ -288,8 +288,8 @@
         {
           "type": "text",
           "text": {
-            "en": "A time word takes に only when it names a fixed point: {三時|さんじ}に, {日曜日|にちようび}に, {五月|ごがつ}に. Words that count from today, such as {今日|きょう}, {明日|あした}, {来週|らいしゅう}, {毎日|まいにち} and {今|いま}, do not take に.",
-            "zhHant": "時間詞只有在表示固定的時間點時才加「に」：「{三時|さんじ}に」「{日曜日|にちようび}に」「{五月|ごがつ}に」。以今天為基準的詞，例如「{今日|きょう}」「{明日|あした}」「{来週|らいしゅう}」「{毎日|まいにち}」「{今|いま}」，後面不加「に」。"
+            "en": "A time word takes に only when it names a fixed point: {三時|さんじ}に, {日曜日|にちようび}に, {五月|ごがつ}に. Words that count from today, such as {今日|きょう}, {明日|あした}, {来週|らいしゅう} and {今|いま}, and words for \"every …\" such as {毎日|まいにち}, do not take に.",
+            "zhHant": "時間詞只有在表示固定的時間點時才加「に」：「{三時|さんじ}に」「{日曜日|にちようび}に」「{五月|ごがつ}に」。以今天為基準的詞，例如「{今日|きょう}」「{明日|あした}」「{来週|らいしゅう}」「{今|いま}」，以及「{毎日|まいにち}」這類表示『每……』的詞，後面不加「に」。"
           }
         }
       ],
@@ -786,7 +786,7 @@
           "type": "examples",
           "items": [
             { "ja": "{明日|あした}か{明後日|あさって}、{電話|でんわ}します。", "en": "I'll call you tomorrow or the day after.", "zhHant": "我明天或後天打電話給你。" },
-            { "ja": "ペンか{鉛筆|えんぴつ}で{書|か}いてください。", "en": "Please write with a pen or a pencil.", "zhHant": "請用筆或鉛筆寫。" },
+            { "ja": "ペンか{鉛筆|えんぴつ}で{書|か}いてください。", "en": "Please write with a pen or a pencil.", "zhHant": "請用原子筆或鉛筆寫。" },
             { "ja": "{電車|でんしゃ}で{行|い}きますか、バスで{行|い}きますか。", "en": "Are you going by train or by bus?", "zhHant": "你要搭電車去，還是搭公車去？" }
           ]
         }

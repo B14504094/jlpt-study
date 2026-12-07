@@ -52,8 +52,8 @@
             { "en": "Say it to", "zhHant": "對象" }
           ],
           "rows": [
-            ["{約束|やくそく}の{日|ひ}、{変|か}えてくれない？", { "en": "casual", "zhHant": "隨便" }, { "en": "friends, family", "zhHant": "朋友、家人" }],
-            ["{約束|やくそく}の{日|ひ}、{変|か}えてもらえない？", { "en": "casual, softer", "zhHant": "隨便，語氣較委婉" }, { "en": "friends, for a bigger favour", "zhHant": "朋友，請對方幫比較大的忙時" }],
+            ["{約束|やくそく}の{日|ひ}、{変|か}えてくれない？", { "en": "casual", "zhHant": "口語" }, { "en": "friends, family", "zhHant": "朋友、家人" }],
+            ["{約束|やくそく}の{日|ひ}、{変|か}えてもらえない？", { "en": "casual, softer", "zhHant": "口語，語氣較委婉" }, { "en": "friends, for a bigger favour", "zhHant": "朋友，請對方幫比較大的忙時" }],
             ["{約束|やくそく}の{日|ひ}を{変|か}えていただけますか。", { "en": "polite", "zhHant": "禮貌" }, { "en": "people above you, for a small favour", "zhHant": "長輩、上司，請對方幫小忙時" }],
             ["{約束|やくそく}の{日|ひ}を{変|か}えていただけないでしょうか。", { "en": "very polite", "zhHant": "非常禮貌" }, { "en": "teachers, bosses, customers; big favours; e-mails", "zhHant": "老師、上司、客人；請對方幫大忙時；電子郵件" }]
           ]
@@ -99,8 +99,8 @@
           ],
           "answer": 0,
           "explain": {
-            "en": "A cushion phrase plus 〜ていただけないでしょうか is the right level for a big favour from a professor. {悪|わる}いけど…もらえない？ is for friends. 〜てさしあげませんか asks the professor to do a favour for someone else, and 〜ていただきませんか is not a request: いただく has to be in the potential, いただけ-.",
-            "zhHant": "緩衝的話加上「〜ていただけないでしょうか」，最適合向教授提出大的請託。「{悪|わる}いけど…もらえない？」是對朋友說的。「〜てさしあげませんか」是請教授為別人做事，「〜ていただきませんか」則不是請求的說法：「いただく」必須用可能形「いただけ-」。"
+            "en": "A cushion phrase plus 〜ていただけないでしょうか is the right level for a big favour from a professor. {悪|わる}いけど…もらえない？ is for friends. 〜てさしあげませんか asks the professor to do a favour for someone else, and 〜ていただきませんか is not the standard way to ask a favour; the request form uses the potential, いただけ-.",
+            "zhHant": "緩衝的話加上「〜ていただけないでしょうか」，最適合向教授提出大的請託。「{悪|わる}いけど…もらえない？」是對朋友說的。「〜てさしあげませんか」是請教授為別人做事，「〜ていただきませんか」則不是請求的標準說法：請求要用可能形「いただけ-」。"
           }
         },
         {
@@ -197,7 +197,7 @@
           "options": [
             { "en": "The manager let me go home early.", "zhHant": "店長讓我提早回家了。" },
             { "en": "The manager went home early for my sake.", "zhHant": "店長為了我提早回家了。" },
-            { "en": "I made the manager go home early.", "zhHant": "我要求店長提早回家。" },
+            { "en": "I made the manager go home early.", "zhHant": "我叫店長提早回家。" },
             { "en": "I allowed the manager to go home early.", "zhHant": "我允許店長提早回家。" }
           ],
           "answer": 0,
@@ -472,8 +472,8 @@
           "answer": 0,
           "translation": { "en": "Thank you for looking at my documents when you were so busy.", "zhHant": "謝謝您百忙之中幫我看資料。" },
           "explain": {
-            "en": "You received a favour from your boss, so the humble いただいて fits (くださって would also be right). さしあげて and あげて would mean you did the favour for her, and もらわれて is not a real form.",
-            "zhHant": "你接受了上司的幫忙，所以用謙讓的「いただいて」（用「くださって」也對）。「さしあげて」「あげて」表示是你幫上司，「もらわれて」則不是正確的說法。"
+            "en": "You received a favour from your boss, so the humble いただいて fits (くださって would also be right). さしあげて and あげて would mean you did the favour for her, and もらわれて is a passive and does not express receiving a favour.",
+            "zhHant": "你接受了上司的幫忙，所以用謙讓的「いただいて」（用「くださって」也對）。「さしあげて」「あげて」表示是你幫上司，「もらわれて」是被動形，不能表示接受別人的幫忙。"
           }
         }
       ]

@@ -90,7 +90,7 @@
       "zhHant": "意向形加上「ものなら」，假設某人做了某件事，並警告會帶來嚴重、常帶誇張的不良後果：「会議に一分でも遅れようものなら、怒鳴られる」（開會只要遲到一分鐘，就會被吼）。後半句一定是不希望發生的結果，例如「大変なことになる」「怒られる」「〜てしまう」。前半句常和「少しでも」「一度でも」一起出現。"
     },
     "notes": {
-      "en": "Mind the form: volitional (遅れよう, 言おう, しよう), not potential. With a potential verb, ものなら is a wish (previous point); with a volitional verb, it is a warning. It is emotional and often exaggerated, typical of conversation when describing strict people or fragile situations; 〜たら大変だ is a calmer way to say the same thing. Chinese 『要是敢…，就…』 captures the feeling.",
+      "en": "Mind the form: volitional (遅れよう, 言おう, しよう), not potential. With a potential verb, ものなら is a wish (previous point); with a volitional verb, it is a warning. It is emotional and often exaggerated, typical of conversation when describing strict people or fragile situations; 〜たら大変だ is a calmer way to say the same thing.",
       "zhHant": "注意形式：要用意向形（「遅れよう」「言おう」「しよう」），不是可能形。可能形加「ものなら」是願望（上一個句型），意向形加「ものなら」則是警告。語氣帶情緒、常有誇張成分，多在口語中描述嚴格的人或一碰就出問題的狀況；比較平穩的說法是「〜たら大変だ」。中文的『要是敢…，就…』很能表達這種感覺。"
     },
     "keys": ["[ぁ-ゖ]うものなら"],
@@ -318,7 +318,7 @@
       "zhHant": "「AないことにはBない」表示不先讓A發生，B就無法實現：「実際に使ってみないことには、便利かどうか分からない」（不實際用用看，就不知道好不好用）。A是必要的第一步，後半句一定是否定，或表示不可能、困難的說法（「分からない」「始まらない」「何とも言えない」）。"
     },
     "notes": {
-      "en": "The second half must be negative: ✗ 練習しないことには、上手になる. It is close to てからでないと (N3) and ない限り (lesson 3), but ないことには stresses that A is the very first step, and the speaker often sounds a little impatient. ない限り can also describe a lasting condition with a positive result (雨が降らない限り、試合は行う). It is fine in both speech and writing; Chinese 『不先…就…』 is a close match.",
+      "en": "The second half must be negative: ✗ 練習しないことには、上手になる. It is close to てからでないと (N3) and ない限り (lesson 3), but ないことには stresses that A is the very first step, and the speaker often sounds a little impatient. ない限り can also describe a lasting condition with a positive result (雨が降らない限り、試合は行う). It is fine in both speech and writing.",
       "zhHant": "後半句必須是否定：✗「練習しないことには、上手になる」。和N3的「てからでないと」、第3課的「ない限り」很接近，但「ないことには」強調A是第一步，說話者常帶有一點著急的語氣。「ない限り」還能描述持續的條件並接肯定的結果（「雨が降らない限り、試合は行う」）。口語、書面都能用；中文的『不先…就…』很接近。"
     },
     "keys": ["ないことには"],
@@ -470,7 +470,7 @@
       "zhHant": "「となると」承接已經出現、或正在認真考慮的情況，推出隨之而來的結果：「海外で働くとなると、家族とよく相談しなければならない」（如果真要到國外工作，就得好好跟家人商量）。接在名詞後面也可以表示『一說到…』：「料理の話となると、彼は止まらない」（一說到做菜，他就停不下來）。「となれば」意思相近，稍微正式一點；口語中常說「となったら」。"
     },
     "notes": {
-      "en": "Unlike plain なら or たら, となると stresses 'now that this is, or would be, the case', and the second half is the speaker's judgment or a natural consequence (大変だ, 話は別だ, 〜なければならない), not a request or an invitation. Compare としたら／とすれば (N3), which set up a purely imaginary case, and といえば (N3), which simply brings up a topic. It is used in both speech and writing; Chinese 『真要…的話』 fits well.",
+      "en": "Unlike plain なら or たら, となると stresses 'now that this is, or would be, the case', and the second half is the speaker's judgment or a natural consequence (大変だ, 話は別だ, 〜なければならない), not a request or an invitation. Compare としたら／とすれば (N3), which set up a purely imaginary case, and といえば (N3), which simply brings up a topic. It is used in both speech and writing.",
       "zhHant": "和單純的「なら」「たら」不同，「となると」強調『既然（真的）變成這種情況』，後半句是說話者的判斷或自然的結果（「大変だ」「話は別だ」「〜なければならない」），不接請求或邀約。請和N3的「としたら」「とすれば」（純粹假設）以及「といえば」（單純提起話題）比較。口語、書面都能用；中文的『真要…的話』很貼切。"
     },
     "keys": ["となると", "となれば", "となったら"],
@@ -523,9 +523,9 @@
     ],
     "order": [
       {
-        "prefix": "いよいよ{明日|あした}から{一人|ひとり}で",
-        "pieces": ["{全部|ぜんぶ}", "やる", "となると", "{不安|ふあん}に"],
-        "suffix": "なってきた。",
+        "prefix": "いよいよ{明日|あした}から{一人|ひとり}で{全部|ぜんぶ}",
+        "pieces": ["やる", "となると", "{不安|ふあん}に", "なって"],
+        "suffix": "きた。",
         "en": "Now that I'll actually be doing everything on my own starting tomorrow, I'm beginning to feel nervous.",
         "zhHant": "從明天起終於要一個人包辦所有事情，我開始感到不安了。"
       }

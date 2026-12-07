@@ -18,6 +18,8 @@ export interface Card {
 export type Grade = 0 | 1 | 2 | 3 | 4 | 5
 
 export const MIN_EASE = 1.3
+/** A review is never scheduled more than 100 years ahead. */
+export const MAX_INTERVAL = 36_500
 export const DAY_MS = 86_400_000
 
 /** Local calendar day as an integer (days since 1970-01-01 in the user's time zone). */
@@ -55,6 +57,7 @@ export function review(card: Card | undefined, grade: Grade, today: number): Car
   else if (reps === 2) iv = 6
   else iv = Math.max(c.iv + 1, Math.round(c.iv * ef))
   if (grade === 3 && reps > 2) iv = Math.max(c.iv + 1, Math.round(c.iv * 1.2))
+  iv = Math.min(iv, MAX_INTERVAL)
   return { ef, iv, reps, due: today + iv, lapses: c.lapses }
 }
 

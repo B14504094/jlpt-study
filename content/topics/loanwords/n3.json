@@ -94,9 +94,9 @@
               "zhHant": "我有駕照，但幾乎沒開過車，所以很怕開車。"
             },
             {
-              "ja": "{駅|えき}のエレベーターは、ベビーカーを{押|お}している{人|ひと}が{優先|ゆうせん}です。",
-              "en": "The station lift is for people pushing strollers first.",
-              "zhHant": "車站的電梯以推嬰兒車的人優先。"
+              "ja": "{駅|えき}のエレベーターは、ベビーカーを{押|お}している{人|ひと}が{先|さき}に{使|つか}えます。",
+              "en": "At the station, people pushing strollers can use the lift first.",
+              "zhHant": "在車站，推嬰兒車的人可以先使用電梯。"
             },
             {
               "ja": "{大学|だいがく}を{出|で}てから{二年|にねん}ぐらいフリーターをしていました。",
@@ -539,8 +539,8 @@
         {
           "id": "n3-q-loanwords-11",
           "ask": {
-            "en": "You are comparing two apartments and listing the good and bad points of each. What are you comparing?",
-            "zhHant": "你在比較兩間公寓，列出各自的好處和壞處。你在比較的是什麼？"
+            "en": "You are comparing two apartments and listing the good and bad points of each. Which pair of words do you use for these?",
+            "zhHant": "你在比較兩間公寓，列出各自的好處和壞處。這兩種項目該用哪一組詞來說？"
           },
           "options": [
             "メリットとデメリット",

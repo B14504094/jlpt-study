@@ -14,7 +14,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「ながら」，表示同一個人同時做兩件事：「音楽を聞きながら勉強します」（一邊聽音樂一邊讀書）。接「ながら」的是次要、伴隨的動作，主要的動作放在句尾，時態和禮貌程度也由句尾決定。也可以表示在同一段時期裡同時進行兩件事：「アルバイトをしながら大学に通っています」（一邊打工一邊上大學）。"
     },
     "notes": {
-      "en": "Both actions must be done by the same person; for 'while my mother was cooking, I …' use 〜間 (母が料理をしている間に…). Chinese 一邊A一邊B treats both verbs equally, but in Japanese the main action is the last one: 歩きながら食べる focuses on eating, 食べながら歩く on walking. The verb before ながら must be an action that lasts, not a one-moment one (✗ 着きながら).",
+      "en": "Both actions must be done by the same person; for 'while my mother was cooking, I …' use 〜間 (母が料理をしている間に…). The verb before ながら must be an action that lasts, not a one-moment one (✗ 着きながら).",
       "zhHant": "兩個動作必須是同一個人做的；如果是『媽媽在做菜的時候，我…』，要用「〜間」（「母が料理をしている間に…」）。中文『一邊A一邊B』兩個動詞地位相同，日文則是句尾的動作才是重點：「歩きながら食べる」重點是吃，「食べながら歩く」重點是走。「ながら」前面要用可以持續的動作，不能用瞬間完成的動作（✗「着きながら」）。"
     },
     "keys": ["ながら"],
@@ -61,7 +61,7 @@
         "furigana": "{姉|あね}は{働|はたら}き（　）、{夜|よる}は{大学|だいがく}で{勉強|べんきょう}しています。",
         "options": ["ながら", "まで", "あいだ", "ところ"],
         "answer": 0,
-        "en": "My older sister works, and at night she studies at university.",
+        "en": "My older sister studies at university at night while working.",
         "zhHant": "姊姊一邊工作，晚上一邊在大學念書。"
       },
       {
@@ -184,7 +184,7 @@
       "zhHant": "「た形＋ばかりです」表示在說話者的感覺上，事情發生還沒多久：「先月日本に来たばかりです」（我上個月才剛來日本）。實際經過的時間可以是幾分鐘，也可以是幾個月，只要說話者覺得是最近就行。常用來說明某種狀況（「来たばかりなので、まだよくわかりません」），修飾名詞時用「ばかりの」（「買ったばかりの靴」）。"
     },
     "notes": {
-      "en": "Compare 〜たところ: たところ marks the moment right after an action (今、着いたところです), while たばかり is about how recent it feels, so it also works with longer periods (先月結婚したばかりです; ✗ 先月結婚したところです). Don't confuse it with ばかり 'nothing but' after a noun or て-form (ゲームばかりしている), which comes in lesson 13. English 'just' and Chinese 剛 cover both たところ and たばかり, so check the time word: with 先週, 先月 or 去年, use たばかり.",
+      "en": "Compare 〜たところ: たところ marks the moment right after an action (今、着いたところです), while たばかり is about how recent it feels, so it also works with longer periods (先月結婚したばかりです; ✗ 先月結婚したところです). Don't confuse it with ばかり 'nothing but' after a noun or て-form (ゲームばかりしている), which comes in lesson 13. English 'just' covers both たところ and たばかり, so check the time word: with 先週, 先月 or 去年, use たばかり.",
       "zhHant": "請和「〜たところ」比較：「たところ」指動作剛結束的那個時間點（「今、着いたところです」），「たばかり」則是說話者覺得時間還很近，所以也能用在比較長的時間（「先月結婚したばかりです」，不說「先月結婚したところです」）。不要和接在名詞或「て」形後面、表示『淨是、光是』的「ばかり」（「ゲームばかりしている」）搞混，那個用法在第13課學。中文的『剛』兩種情況都能用，所以要看時間詞：有「先週」「先月」「去年」時，用「たばかり」。"
     },
     "keys": ["たばかり", "だばかり"],
@@ -269,7 +269,7 @@
       "zhHant": "「までに」表示期限，動作要在那個時間之前的某個時候完成：「金曜日までにレポートを出してください」（請在星期五之前交報告）。前面接時間名詞或動詞辭書形（「みんなが来るまでに」：在大家來之前）。後面的動詞是一次就完成的動作，例如「出す」「返す」「帰る」「終わる」。"
     },
     "notes": {
-      "en": "まで without に means 'until' and goes with an action or state that continues up to that point: 5時まで働きます 'I work until five' vs 5時までに帰ります 'I'll be home by five'. English speakers mix them because 'until' and 'by' feel close; Chinese 到…為止 matches まで and 在…之前 matches までに. To ask about a deadline, say いつまでに…?",
+      "en": "まで without に means 'until' and goes with an action or state that continues up to that point: 5時まで働きます 'I work until five' vs 5時までに帰ります 'I'll be home by five'. English speakers mix them because 'until' and 'by' feel close. To ask about a deadline, say いつまでに…?",
       "zhHant": "不加「に」的「まで」是『到…為止』，後面接一直持續到那個時間的動作或狀態：「5時まで働きます」（工作到五點），「5時までに帰ります」（五點之前回家）。中文的『到…為止』對應「まで」，『在…之前』對應「までに」，可以用這個方法分辨。問期限時說「いつまでに…？」。"
     },
     "keys": ["までに"],
@@ -354,7 +354,7 @@
       "zhHant": "「間」（唸作「あいだ」）表示一段時間。「〜間」（常說成「〜間は」「〜間、」）表示在整段期間裡一直持續某個狀態或動作：「夏休みの間、ずっと国に帰っていました」（整個暑假都回國了）。「〜間に」表示在那段期間中的某個時候發生了一次某件事：「母が寝ている間に、ケーキを作りました」（趁媽媽睡覺的時候做了蛋糕）。動詞多用「〜ている」形，名詞加「の」，「な」形容詞加「な」。"
     },
     "notes": {
-      "en": "Check the main verb: a continuing action or state (〜ていました, ずっと…) goes with 間, a one-time action (〜ました) with 間に. Unlike ながら, 間 can have two different subjects (子どもが寝ている間に、私は洗濯をしました). Chinese 在…的時候 and English 'while' cover both, so remember the に.",
+      "en": "Check the main verb: a continuing action or state (〜ていました, ずっと…) goes with 間, a one-time action (〜ました) with 間に. Unlike ながら, 間 can have two different subjects (子どもが寝ている間に、私は洗濯をしました).",
       "zhHant": "看句尾的動詞來決定：持續的動作或狀態（「〜ていました」「ずっと…」）用「間」，一次完成的動作（「〜ました」）用「間に」。和「ながら」不同，「間」前後的主語可以不同（「子どもが寝ている間に、私は洗濯をしました」）。中文的『在…的時候』兩種都能用，所以要特別注意有沒有「に」。"
     },
     "keys": ["間に", "間は", "間、"],
@@ -439,7 +439,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「始める」（「はじめる」）、「終わる」（「おわる」）或「続ける」（「つづける」），表示動作進行到哪個階段：「読み始める」（開始讀）、「読み終わる」（讀完）、「読み続ける」（繼續讀）。組合後的動詞照最後一個動詞變化：「書き始めました」「食べ終わったら」「降り続けています」。用在需要一段時間的動作上。"
     },
     "notes": {
-      "en": "Chinese 開始 comes before the verb, but in Japanese 始める follows the stem: 雨が降り始めました (✗ 降る始めました, ✗ 降って始めました). 終わる means completing something that has an end, like reading a book or eating a meal; to quit a habit use やめる (たばこをやめる), and for rain stopping say 雨がやむ, not ✗ 降り終わる. On their own, 始める and 始まる are different verbs: 仕事を始める (transitive) vs 授業が始まる (intransitive).",
+      "en": "終わる means completing something that has an end, like reading a book or eating a meal; to quit a habit use やめる (たばこをやめる), and for rain stopping say 雨がやむ, not ✗ 降り終わる. On their own, 始める and 始まる are different verbs: 仕事を始める (transitive) vs 授業が始まる (intransitive).",
       "zhHant": "中文的『開始』放在動詞前面（開始下雨），日文的「始める」則接在「ます」形語幹後面：「雨が降り始めました」（✗「降る始めました」、✗「降って始めました」）。「終わる」表示把有終點的事做完，例如看完一本書、吃完一餐；戒掉習慣要用「やめる」（「たばこをやめる」），雨停了要說「雨がやむ」，不說「降り終わる」。單獨使用時，他動詞「始める」和自動詞「始まる」不同：「仕事を始める」、「授業が始まる」。"
     },
     "keys": ["始め", "終わ", "続け"],
@@ -524,7 +524,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「出す」（唸作「だす」），表示動作或現象突然、出乎意料地開始：「急に雨が降り出しました」（突然下起雨來了）、「赤ちゃんが泣き出しました」（嬰兒突然哭了起來）。照第Ⅰ類動詞「出す」變化（「降り出した」「笑い出して」），常和「降る」「泣く」「笑う」「怒る」「走る」「歌う」等動詞一起用。"
     },
     "notes": {
-      "en": "〜始める is neutral and fine for planned starts, but 出す stresses suddenness and surprise, so it doesn't suit your own deliberate decisions: ✗ 来月からピアノを習い出します → 習い始めます. It is also unnatural in requests and invitations (✗ 読み出してください). Chinese …起來 (哭起來, 笑起來) is a close match.",
+      "en": "〜始める is neutral and fine for planned starts, but 出す stresses suddenness and surprise, so it doesn't suit your own deliberate decisions: ✗ 来月からピアノを習い出します → 習い始めます. It is also unnatural in requests and invitations (✗ 読み出してください).",
       "zhHant": "「〜始める」語氣中性，也能用在計畫好的開始；「出す」則強調突然、意外，所以不能用在自己刻意決定要做的事：✗「来月からピアノを習い出します」→「習い始めます」。也不用在請求或邀約（✗「読み出してください」）。中文的『…起來』（哭起來、笑起來）和它很接近。"
     },
     "keys": ["出し", "出す"],
@@ -609,7 +609,7 @@
       "zhHant": "「とき」前面動詞的時態，表示的不是過去或現在，而是動作的先後順序。辭書形＋「とき」：主要動作發生在「とき」的動作完成之前（「日本へ行くとき、空港でお土産を買いました」＝去日本的途中，在機場買了伴手禮）。「た形＋とき」：主要動作發生在「とき」的動作完成之後（「日本へ行ったとき、着物を買いました」＝到了日本以後買了和服）。整句的時態只看最後一個動詞。"
     },
     "notes": {
-      "en": "This is a classic trap for English and Chinese speakers, who read 行くとき as 'present' and 行ったとき as 'past'. Everyday pairs make it clear: 寝るとき「おやすみなさい」と言います (before going to bed) but 家に帰ったとき「ただいま」と言います (after getting home); 食べるとき「いただきます」, 食べたとき「ごちそうさま」. With states such as いる, ある and adjectives (子どものとき, 暇なとき) there is no order to show, so simply use the meaning you want.",
+      "en": "This is a classic trap for English speakers, who read 行くとき as 'present' and 行ったとき as 'past'. Everyday pairs make it clear: 寝るとき「おやすみなさい」と言います (before going to bed) but 家に帰ったとき「ただいま」と言います (after getting home); 食べるとき「いただきます」, 食べたとき「ごちそうさま」. With states such as いる, ある and adjectives (子どものとき, 暇なとき) there is no order to show, so simply use the meaning you want.",
       "zhHant": "這是英語和中文母語者最容易犯的錯，常把「行くとき」當成現在式、「行ったとき」當成過去式。用日常生活的例子比較好記：睡覺前說「おやすみなさい」，所以是「寝るとき」；回到家才說「ただいま」，所以是「家に帰ったとき」；吃飯前說「いただきます」用「食べるとき」，吃完說「ごちそうさま」用「食べたとき」。「いる」「ある」或形容詞等表示狀態的詞（「子どものとき」「暇なとき」）沒有先後的問題，照意思使用即可。"
     },
     "keys": ["[うくぐすつぬぶむる]とき", "[ただ]とき"],
@@ -652,12 +652,12 @@
       },
       {
         "kind": "form",
-        "ja": "日本に（　）とき、空港まで友達が迎えに来てくれました。",
-        "furigana": "{日本|にほん}に（　）とき、{空港|くうこう}まで{友達|ともだち}が{迎|むか}えに{来|き}てくれました。",
+        "ja": "日本に（　）とき、最初に食べたのはラーメンでした。",
+        "furigana": "{日本|にほん}に（　）とき、{最初|さいしょ}に{食|た}べたのはラーメンでした。",
         "options": ["{来|く}る", "{来|き}て", "{来|き}ます", "{来|き}た"],
         "answer": 3,
-        "en": "When I arrived in Japan, a friend came to the airport to pick me up.",
-        "zhHant": "我來日本的時候，朋友到機場來接我。"
+        "en": "When I came to Japan, the first thing I ate was ramen.",
+        "zhHant": "我來到日本的時候，第一個吃的是拉麵。"
       },
       {
         "kind": "form",

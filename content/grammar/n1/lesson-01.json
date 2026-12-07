@@ -14,7 +14,7 @@
       "zhHant": "「AやいなやB」表示A一發生，B就緊接著出現，B多半是對A的反應或突然的變化：「扉が開くや否や、客が店に駆け込んできた」（門一開，客人就衝進店裡）。「否」唸「いな」，字面意思是『還來不及分辨A到底發生了沒有』。前面一律接動詞辭書形，即使是過去的事也一樣；只用一個「や」的形式更加文言。"
     },
     "notes": {
-      "en": "Written and literary: it belongs in novels, news reports and essays; in conversation say たとたん or すぐに. B is a fact that already happened, never a request, plan or intention (✗ 着くや否や電話してください — use 着き次第, N2). Compared with its neighbours: が早いか stresses how fast someone moved, なり describes the same person suddenly doing something surprising, and か〜ないかのうちに (N2) is more neutral and less dramatic. Watch the form: ✗ 着いたや否や. Chinese speakers: 否 here is not 『否定』; it is part of the set phrase 「や否や」.",
+      "en": "Written and literary: it belongs in novels, news reports and essays; in conversation say たとたん or すぐに. B is a fact that already happened, never a request, plan or intention (✗ 着くや否や電話してください — use 着き次第, N2). Compared with its neighbours: が早いか stresses how fast someone moved, なり describes the same person suddenly doing something surprising, and か〜ないかのうちに (N2) is more neutral and less dramatic. Watch the form: ✗ 着いたや否や.",
       "zhHant": "屬於書面、文學性的說法，常見於小說、新聞報導和評論；口語要說「たとたん」或「すぐに」。B是已經發生的事實，不能是請求、計畫或意志（✗「着くや否や電話してください」，這時要用 N2 的「着き次第」）。和相近句型比較：「が早いか」強調某人動作之快，「なり」描述同一個人突然做出令人意外的舉動，N2 的「か〜ないかのうちに」則比較中性、沒那麼戲劇化。注意形式：✗「着いたや否や」。華語母語者要留意：這裡的「否」不是『否定』，而是固定說法「や否や」的一部分。"
     },
     "keys": ["や否や", "(?<=[うくぐすつぬぶむる])や(?=、)"],
@@ -35,7 +35,7 @@
         "ja": "彼女は受話器を置くや、コートをつかんで部屋を飛び出した。",
         "furigana": "{彼女|かのじょ}は{受話器|じゅわき}を{置|お}くや、コートをつかんで{部屋|へや}を{飛|と}び{出|だ}した。",
         "en": "The instant she put down the receiver, she grabbed her coat and rushed out of the room.",
-        "zhHant": "她一放下話筒，就抓起大衣衝出了房間。"
+        "zhHant": "她一放下聽筒，就抓起大衣衝出了房間。"
       },
       {
         "ja": "父は帰宅するや否や、ネクタイも外さずにソファに倒れ込んだ。",
@@ -62,7 +62,7 @@
         "options": ["からには", "や{否|いな}や", "ものの", "にしては"],
         "answer": 1,
         "en": "The moment the singer appeared on stage, the venue erupted in deafening cheers.",
-        "zhHant": "那位歌手一出現在舞台上，整個會場便響起震耳欲聾的歡呼聲。"
+        "zhHant": "那位歌手一出現在舞臺上，整個會場便響起震耳欲聾的歡呼聲。"
       }
     ],
     "order": [
@@ -234,7 +234,7 @@
     "pattern": "〜そばから",
     "formation": "V辞書形・Vた形 + そばから",
     "meaning": {
-      "en": "no sooner … than (it is undone again); as fast as …",
+      "en": "no sooner has … than … (again and again); as soon as … (repeatedly)",
       "zhHant": "才剛…就又…；前腳…後腳就…"
     },
     "explanation": {
@@ -242,8 +242,8 @@
       "zhHant": "「AそばからB」表示A才剛做完，B就跟著發生、把A的成果抵消掉，而且同樣的情形一再重複：「洗濯物を畳むそばから、猫がその上で寝てしまう」（衣服才剛摺好，貓就躺上去睡了）。接在動詞辭書形或「た」形後面（「聞いたそばから忘れる」）。「そば」字面意思是『旁邊』。"
     },
     "notes": {
-      "en": "Used in both speech and writing, with a tone of exasperation or resignation; B is nearly always unwelcome. Unlike や否や, が早いか and なり, which describe one past event, そばから describes a repeated cycle, so it usually appears in the present tense. Compare たびに (N3, 'every time', neutral) and かと思うと (N2, one quick change). Chinese 『前腳…後腳就…』 or 『才剛…就又…』 captures the feeling well.",
-      "zhHant": "口語、書面都能用，帶有無奈或氣惱的語氣，B幾乎都是不樂見的事。「や否や」「が早いか」「なり」描述的是一次性的過去事件，「そばから」則描述反覆發生的循環，所以多用現在式。可以和 N3 的「たびに」（每次，語氣中性）、N2 的「かと思うと」（一次性的快速變化）比較。中文的『前腳…後腳就…』或『才剛…就又…』很能表達這種感覺。"
+      "en": "Used in both speech and writing, with a tone of exasperation or resignation; B is nearly always unwelcome. Unlike や否や, が早いか and なり, which describe one past event, そばから describes a repeated cycle, so it usually appears in the present tense. Compare たびに (N3, 'every time', neutral) and かと思うと (N2, one quick change).",
+      "zhHant": "口語、書面都能用，帶有無奈或氣惱的語氣，B幾乎都是不樂見的事。「や否や」「が早いか」「なり」描述的是只發生一次的過去事件，「そばから」則描述反覆發生的循環，所以多用現在式。可以和 N3 的「たびに」（每次，語氣中性）、N2 的「かと思うと」（只發生一次的快速變化）比較。中文的『前腳…後腳就…』或『才剛…就又…』很能表達這種感覺。"
     },
     "keys": ["そばから"],
     "examples": [
@@ -384,9 +384,9 @@
     "level": "N1",
     "lesson": 1,
     "pattern": "〜折（に）／〜折から",
-    "formation": "N + の／V辞書形・Vた形 + 折（に・には）；N + の／普通形 + 折から",
+    "formation": "N + の／V辞書形・Vた形 + 折（に・には）；N + の／い形容詞（文語：〜き） + 折から",
     "meaning": {
-      "en": "on the occasion of; when; (折から) at a time when …, (so)",
+      "en": "on the occasion of …; when …; at a time when …, (so)",
       "zhHant": "…的時候；值此…之際；正值…之時"
     },
     "explanation": {
@@ -394,7 +394,7 @@
       "zhHant": "「折」是表示『時候、場合』的正式說法。「〜折（に）」意思是『…的時候、趁…的機會』，用於愉快或重要的場合：「東京にいらした折には、ぜひご連絡ください」（您來東京的時候，請務必跟我聯絡）。「〜折から」意思是『正值…的時候』，用來交代季節或當下的情況作為背景，後面多接祝福或通知；是書信中的固定用語：「暑さ厳しき折から、くれぐれもご自愛ください」。"
     },
     "notes": {
-      "en": "Both are formal: 折に is common in polite speech and business letters, 折から mostly in letters and notices. In literary narration 折からの + N means 'that happened to be … at that very moment' (折からの雨). Compared with 際 (N2), a neutral, official 'when' that suits rules and emergencies (非常の際は…), 折 sounds softer and more personal, so it isn't used in instructions like that. Chinese 『值此…之際』 matches the letter style of 折から well.",
+      "en": "Both are formal: 折に is common in polite speech and business letters, 折から mostly in letters and notices. In literary narration 折からの + N means 'that happened to be … at that very moment' (折からの雨). Compared with 際 (N2), a neutral, official 'when' that suits rules and emergencies (非常の際は…), 折 sounds softer and more personal, so it isn't used in instructions like that.",
       "zhHant": "兩者都很正式：「折に」常見於禮貌的口語和商業書信，「折から」主要用於書信和公告。在文學性敘述中，「折からの＋名詞」表示『恰好在那時出現的…』（「折からの雨」）。N2 的「際」是中性、公事化的『…時』，適合規定和緊急狀況（「非常の際は…」）；「折」聽起來比較柔和、有人情味，所以不用在這類指示中。書信用的「折から」和中文的『值此…之際』很對應。"
     },
     "keys": ["折から", "折に"],
@@ -491,7 +491,7 @@
         "ja": "あの人に秘密を話したら最後、翌日には社内中に知れ渡っているだろう。",
         "furigana": "あの{人|ひと}に{秘密|ひみつ}を{話|はな}したら{最後|さいご}、{翌日|よくじつ}には{社内中|しゃないじゅう}に{知|し}れ{渡|わた}っているだろう。",
         "en": "Tell that person a secret, and the whole company will know by the next day.",
-        "zhHant": "秘密只要跟那個人說了，隔天就會傳遍整個公司吧。"
+        "zhHant": "祕密只要跟那個人說了，隔天就會傳遍整個公司吧。"
       },
       {
         "ja": "この山道は、霧に包まれたが最後、地元の人でも方向を見失うという。",
@@ -523,9 +523,9 @@
     ],
     "order": [
       {
-        "prefix": "{彼|かれ}は",
-        "pieces": ["ゲームを", "{始|はじ}めた", "が{最後|さいご}", "{何時間|なんじかん}でも"],
-        "suffix": "{画面|がめん}から{離|はな}れない。",
+        "prefix": "{彼|かれ}は{何時間|なんじかん}でも",
+        "pieces": ["ゲームを", "{始|はじ}めた", "が{最後|さいご}", "{画面|がめん}から"],
+        "suffix": "{離|はな}れない。",
         "en": "Once he starts a game, he won't leave the screen for hours on end.",
         "zhHant": "他一旦開始玩遊戲，就會連續好幾個小時都離不開螢幕。"
       }
@@ -594,7 +594,7 @@
         "options": ["を{限|かぎ}りに", "を{皮切|かわき}りに", "をこめて", "を{問|と}わず"],
         "answer": 0,
         "en": "She decided to step down from the stage after this run of performances.",
-        "zhHant": "她決定以這次公演為最後一場，從此退出舞台。"
+        "zhHant": "她決定以這次公演為最後一場，從此退出舞臺。"
       }
     ],
     "order": [

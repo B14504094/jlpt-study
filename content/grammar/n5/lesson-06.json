@@ -111,7 +111,7 @@
       "zhHant": "把「ます」換成「ましょう」，表示提議大家一起做某件事，例如「いきましょう」（走吧）、「やすみましょう」（休息吧）。通常用在說話者認為對方會同意的時候，比如事情已經說好了，或是老師帶著全班一起做。別人邀請你時，也可以用它爽快地答應：「ええ、いきましょう」。"
     },
     "notes": {
-      "en": "ましょう already counts the listener in, so it is more direct than 〜ませんか; if you are not sure the other person wants to join, invite with 〜ませんか first. The speaker is always included: Chinese 吧 can also urge someone else to act (你先去吧), but ましょう cannot be used that way. Build it from the ます-form, not the dictionary form: いきましょう, never ✕いくましょう.",
+      "en": "ましょう already counts the listener in, so it is more direct than 〜ませんか; if you are not sure the other person wants to join, invite with 〜ませんか first. The speaker is always included: ましょう cannot be used to urge only someone else to act. Build it from the ます-form, not the dictionary form: いきましょう, never ✕いくましょう.",
       "zhHant": "「ましょう」是直接提議，預設對方會一起做，語氣比「〜ませんか」強；不確定對方意願，或是對不太熟的人，先用「〜ませんか」邀請比較得體。中文的『…吧』也可以用來催別人去做（『你先去吧』），但「ましょう」一定包含說話者自己，不能這樣用。接續時要把「ます」換掉，不是接在辭書形後面：「いきましょう」，不能說「いくましょう」。"
     },
     "keys": [
@@ -122,7 +122,7 @@
         "ja": "駅までいっしょに行きましょう。",
         "furigana": "{駅|えき}までいっしょに{行|い}きましょう。",
         "en": "Let's go to the station together.",
-        "zhHant": "我們一起走到車站吧。"
+        "zhHant": "我們一起去車站吧。"
       },
       {
         "ja": "あした、10時に学校の前で会いましょう。",
@@ -221,7 +221,7 @@
       "zhHant": "在「ましょう」後面加上「か」變成疑問句，最主要的用法是主動提出要幫對方做某件事，例如「にもつをもちましょうか」（要不要我幫你拿行李？）。接受時說「ええ、おねがいします」，婉拒時說「いいえ、だいじょうぶです」。和「いっしょに」或疑問詞一起用時，則是和對方商量『我們要怎麼做』，例如「なんじにあいましょうか」（我們幾點見面呢？）。"
     },
     "notes": {
-      "en": "Check who does the action: まどをあけましょうか means 'Shall I open the window?' (the speaker acts), while まどをあけませんか asks the listener to open it or to do it together. When someone makes you an offer with 〜ましょうか, accept with おねがいします rather than 〜ましょう. You do not need to add a word for 'for you' (Chinese 幫你): the form itself carries that meaning.",
+      "en": "Check who does the action: まどをあけましょうか means 'Shall I open the window?' (the speaker acts), while まどをあけませんか asks the listener to open it or to do it together. When someone makes you an offer with 〜ましょうか, accept with おねがいします rather than 〜ましょう. You do not need to add a word for 'for you': the form itself carries that meaning.",
       "zhHant": "要分清楚是誰做動作：「まどをあけましょうか」是『要不要我來開窗？』，做動作的是說話者；「まどをあけませんか」則是請對方開，或邀對方一起開。別人用「〜ましょうか」表示要幫忙時，接受要說「おねがいします」，不要回答「〜ましょう」。中文『我幫你…好嗎？』裡的『幫你』不必特別翻出來，「〜ましょうか」本身就帶有這個意思。"
     },
     "keys": [
@@ -442,7 +442,7 @@
       "zhHant": "「ほしい」是「い」形容詞，表示『想要某個東西』。想要的東西用「が」標示，例如「あたらしいくつがほしいです」（我想要新鞋子）。變化和一般的「い」形容詞一樣：否定是「ほしくないです」，過去式是「ほしかったです」。和「たい」相同，只用來說自己的願望，或在疑問句中問對方：「なにがほしいですか」（你想要什麼？）。"
     },
     "notes": {
-      "en": "ほしい goes with nouns only; for actions use a verb + たい (✕かうがほしいです → かいたいです). Because ほしい is an adjective, the particle is が, not を as English 'want' or Chinese 想要 might suggest. Don't use it for a third person's wishes, and avoid asking a superior なにがほしいですか directly.",
+      "en": "ほしい goes with nouns only; for actions use a verb + たい (✕かうがほしいです → かいたいです). Because ほしい is an adjective, the particle is が, not を as English 'want' might suggest. Don't use it for a third person's wishes, and avoid asking a superior なにがほしいですか directly.",
       "zhHant": "中文的『想要』是動詞，容易說成「カメラをほしいです」，但「ほしい」是形容詞，助詞要用「が」。「ほしい」前面只能是名詞（東西、時間、朋友等）；想『做』某件事要用動詞加「たい」，不能說「かうがほしいです」。和「たい」一樣，不能直接用來描述第三者的願望，也不適合直接問長輩或上司「なにがほしいですか」。"
     },
     "keys": [
@@ -553,7 +553,7 @@
       "zhHant": "表示『去或來某個地方做什麼』。目的放在移動動詞的前面，用「に」標示：動詞要去掉「ます」（「かいます」→「かいに」），或是直接用表示活動的名詞，例如「かいもの」（購物）、「さんぽ」（散步）、「りょこう」（旅行）。目的地用「へ」或「に」標示，例如「デパートへくつをかいにいきます」（去百貨公司買鞋子）。「来る（くる）」和「かえる」也可以用同樣的方式造句。"
     },
     "notes": {
-      "en": "Chinese 去買 and English 'go buy' simply put two verbs side by side, but Japanese needs the ます-stem + に, and the purpose comes before 行く: ✕かうにいきます and ✕かいますにいきます are wrong. With activity nouns both かいものにいきます and かいものをしにいきます are fine. The final verb must be a verb of movement, and this に (purpose) is different from the に of time or destination.",
+      "en": "With activity nouns both かいものにいきます and かいものをしにいきます are fine. The final verb must be a verb of movement, and this に (purpose) is different from the に of time or destination.",
       "zhHant": "中文說『去買東西』，是『去』在前、動作在後；日文語順相反，目的在前，「行く（いく）」在最後，而且動詞一定要去掉「ます」再加「に」：「かいにいきます」。常見的錯誤是說成「かうにいきます」或「かいますにいきます」。「かいもの」這類名詞直接加「に」就可以，說「かいものにいきます」或「かいものをしにいきます」都對。這個「に」表示目的，和表示時間、目的地的「に」不同，句尾必須是「行く」「来る」「かえる」這類移動動詞。"
     },
     "keys": [

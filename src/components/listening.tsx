@@ -114,7 +114,7 @@ export function ListeningPlayer({
         <div className="mt-3">
           <button
             type="button"
-            className="text-sm font-semibold text-indigo-600 dark:text-indigo-400"
+            className="inline-flex min-h-11 items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400"
             onClick={() => setShow(!show)}
             aria-expanded={show}
             data-testid="transcript-toggle"
@@ -124,8 +124,8 @@ export function ListeningPlayer({
           {show && (
             <ol className="mt-2 grid gap-1.5" data-testid="transcript">
               {lines.map((l, i) => (
-                <li key={i} className={`flex gap-2 rounded-lg px-2 py-1 ${i === current ? 'bg-indigo-50 dark:bg-indigo-950' : ''}`}>
-                  <span className="w-12 shrink-0 text-xs font-semibold text-slate-600 dark:text-slate-400">{t(`listen.speaker.${l.speaker}` as Key)}</span>
+                <li key={i} className={`-mx-2 flex flex-col rounded-lg px-2 py-1 sm:flex-row sm:gap-2 ${i === current ? 'bg-indigo-50 dark:bg-indigo-950' : ''}`}>
+                  <span className="shrink-0 text-xs sm:w-12 font-semibold text-slate-600 dark:text-slate-400">{t(`listen.speaker.${l.speaker}` as Key)}</span>
                   <Ja text={l.ja} className="leading-loose" />
                 </li>
               ))}

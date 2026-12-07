@@ -250,7 +250,7 @@
             },
             {
               "ja": "{週末|しゅうまつ}、{久|ひさ}しぶりに{祖母|そぼ}に{会|あ}いました。",
-              "en": "At the weekend I saw my grandmother for the first time in a while.",
+              "en": "At the weekend I met up with my grandmother for the first time in a while.",
               "zhHant": "週末我去見了好久不見的奶奶。"
             },
             {
@@ -463,7 +463,7 @@
         {
           "type": "text",
           "text": {
-            "en": "{中|ちゅう} and {中|じゅう} after a word are written the same but mean different things. Read ちゅう, it means \"in the middle of\" an activity, or \"within\" a period: the activity is going on now, or something will happen before the period ends. Read じゅう, it means \"all through\" a time or \"all over\" a place.",
+            "en": "{中|ちゅう} and {中|じゅう} after a word are written the same but mean different things. Read as ちゅう, it means \"in the middle of\" an activity, or \"within\" a period: the activity is going on now, or something will happen before the period ends. Read as じゅう, it means \"all through\" a time or \"all over\" a place.",
             "zhHant": "接在詞後面的「{中|ちゅう}」和「{中|じゅう}」寫法一樣，意思卻不同。讀「ちゅう」時，表示『正在做某件事』或『在某段期間內』：活動正在進行，或是事情會在那段期間結束前發生。讀「じゅう」時，表示『整段時間』或『整個地方』。"
           }
         },
@@ -528,16 +528,16 @@
         },
         {
           "id": "n4-q-confusables-13",
-          "ja": "{母|はは}が{買|か}い{物|もの}に{行|い}っている（　）、{部屋|へや}を{掃除|そうじ}しておきました。",
+          "ja": "{母|はは}が{買|か}い{物|もの}に{行|い}っている（　）、{友達|ともだち}から{電話|でんわ}がありました。",
           "options": ["{間|あいだ}", "まで", "{間|あいだ}に", "{中|じゅう}"],
           "answer": 2,
           "translation": {
-            "en": "While my mother was out shopping, I cleaned the room.",
-            "zhHant": "趁媽媽出去買東西的時候，我先把房間打掃好了。"
+            "en": "While my mother was out shopping, a friend phoned.",
+            "zhHant": "媽媽出去買東西的時候，朋友打了電話來。"
           },
           "explain": {
-            "en": "Cleaning the room was done and finished at some point while she was out, so use {間|あいだ}に. {間|あいだ} needs an action that lasts the whole time, such as テレビを{見|み}ていました, and まで and {中|じゅう} do not follow 〜ている here.",
-            "zhHant": "打掃是在媽媽出門期間的某個時候做完的，所以用「{間|あいだ}に」。「{間|あいだ}」後面要接持續整段時間的動作，例如「テレビを{見|み}ていました」；「まで」和「{中|じゅう}」在這裡不能接在「〜ている」後面。"
+            "en": "The phone call happened once, at some point while she was out, so use {間|あいだ}に. {間|あいだ} needs an action that lasts the whole time, such as テレビを{見|み}ていました, and まで and {中|じゅう} do not follow 〜ている here.",
+            "zhHant": "朋友打電話來是在媽媽出門期間的某個時候發生的一次事件，所以用「{間|あいだ}に」。「{間|あいだ}」後面要接持續整段時間的動作，例如「テレビを{見|み}ていました」；「まで」和「{中|じゅう}」在這裡不能接在「〜ている」後面。"
           }
         },
         {
@@ -554,7 +554,7 @@
           ],
           "answer": 1,
           "explain": {
-            "en": "Read ちゅう, {中|ちゅう} means an activity is going on now: {会議中|かいぎちゅう} is \"in a meeting\". Meetings all day would be {一日中|いちにちじゅう}{会議|かいぎ}, with じゅう.",
+            "en": "When {中|ちゅう} is read ちゅう, it means an activity is going on now: {会議中|かいぎちゅう} is \"in a meeting\". Meetings all day would be {一日中|いちにちじゅう}{会議|かいぎ}, with じゅう.",
             "zhHant": "讀「ちゅう」的「{中|ちゅう}」表示活動正在進行：「{会議中|かいぎちゅう}」是『正在開會』。整天都在開會要說「{一日中|いちにちじゅう}{会議|かいぎ}」，讀「じゅう」。"
           }
         }

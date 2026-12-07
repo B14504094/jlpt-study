@@ -147,7 +147,7 @@
     "answer": 3,
     "translation": {
       "en": "At a university, a professor and a male student are talking.\nWhat does the professor say is the biggest problem with the student's report?\nMan: Professor, I came to ask about the report I handed in last week. The grade was lower than I expected...\nWoman: Ah, Yamashita-kun. Please, have a seat. Did you think it wasn't long enough?\nMan: Yes. It was shorter than other people's, so I thought maybe that was it.\nWoman: It was over the required length, so the length is no problem.\nMan: Then maybe I made a lot of kanji mistakes...\nWoman: There were certainly a few, but I didn't take off points for them.\nMan: I see...\nWoman: What bothered me most is that you don't separate your own opinions from what was written in books. Reading it, I can't tell where your own thinking begins.\nMan: Oh... You mean the way I quoted sources?\nWoman: Yes. It's a shame, especially since you researched it so well. From now on, show clearly which book and where in it something was written.\nMan: I understand. I'll be careful.\nWoman: Also, the conclusion is a little short. But that's not a big problem.",
-      "zhHant": "大學裡，老師和男學生正在說話。\n老師說學生報告最大的問題是什麼？\n男：老師，我是來請教上週交的報告的事。分數比我想的低……\n女：啊，山下啊。請坐。你以為是長度不夠嗎？\n男：是的。因為比別人短，我想是不是這個原因。\n女：長度已經超過規定的分量了，所以沒有問題喔。\n男：那是漢字錯太多……\n女：的確有幾個錯字，但我沒有因此扣分。\n男：這樣啊……\n女：我最在意的是，你自己的意見和書上寫的內容沒有區分開來。讀的時候，我看不出從哪裡開始是你自己的想法。\n男：啊……是引用的寫法嗎？\n女：對。正因為你資料查得很充分，所以更可惜了。下次開始，要清楚標明是哪本書的哪裡寫的。\n男：我知道了。我會注意的。\n女：還有，結論有點短。不過那不是什麼大問題。"
+      "zhHant": "大學裡，老師和男學生正在說話。\n老師說學生報告最大的問題是什麼？\n男：老師，我是來請教上週交的報告的事。分數比我想的低……\n女：啊，山下啊。請坐。你是覺得長度不夠嗎？\n男：是的。因為比別人短，我想是不是這個原因。\n女：長度已經超過規定的分量了，所以沒有問題喔。\n男：那是漢字錯太多……\n女：的確有幾個錯字，但我沒有因此扣分。\n男：這樣啊……\n女：我最在意的是，你自己的意見和書上寫的內容沒有區分開來。讀的時候，我看不出從哪裡開始是你自己的想法。\n男：啊……是引用的寫法嗎？\n女：對。正因為你資料查得很充分，所以更可惜了。下次開始，要清楚標明是哪本書的哪裡寫的。\n男：我知道了。我會注意的。\n女：還有，結論有點短。不過那不是什麼大問題。"
     },
     "explain": {
       "en": "The student guesses the length and the kanji mistakes, but the report was over the required length and no points were taken off for the mistakes. The short conclusion comes up at the end, but it is {大|おお}きな{問題|もんだい}じゃありません (not a big problem). What bothered the professor most ({一番|いちばん}{気|き}になったのは) is that the student's own opinions cannot be told apart from what he read in books.",
@@ -205,7 +205,7 @@
       { "speaker": "M", "ja": "せっかくの{研修|けんしゅう}なのに、{自分|じぶん}たちで{考|かんが}える{機会|きかい}にならないんじゃ{意味|いみ}がないだろう。{今年|ことし}も{同|おな}じことにならないか、それが{心配|しんぱい}でね。" },
       { "speaker": "F", "ja": "でしたら、テーマを{一日目|いちにちめ}に{伝|つた}えて、{三日|みっか}かけて{準備|じゅんび}してもらうのはいかがでしょうか。" },
       { "speaker": "M", "ja": "うん、それがいい。じゃあ、{一日目|いちにちめ}の{最後|さいご}に{説明|せつめい}の{時間|じかん}を{入|い}れておいてくれる？" },
-      { "speaker": "F", "ja": "かしこまりました。" }
+      { "speaker": "F", "ja": "{分|わ}かりました。" }
     ],
     "options": ["{会場|かいじょう}が{狭|せま}いこと", "{講師|こうし}が{集|あつ}まらないこと", "{新入社員|しんにゅうしゃいん}が{自分|じぶん}で{考|かんが}えずに{発表|はっぴょう}すること", "{発表|はっぴょう}の{時間|じかん}が{足|た}りないこと"],
     "answer": 2,

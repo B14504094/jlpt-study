@@ -25,7 +25,10 @@ the property of the
 [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0). The
 vocabulary files here are derived from it and are therefore shared under the
 same licence. The JMdict version used is recorded in
-`content/vocab/sources.json`.
+`content/vocab/sources.json`. Changes: only the words of the JLPT level lists
+were kept; fields were reduced to reading, part of speech and English glosses
+(some glosses shortened or corrected), and Traditional Chinese meanings and
+example sentences were added.
 
 **KANJIDIC2.** Kanji readings (on and kun), English meanings, stroke counts
 and radicals come from the KANJIDIC2 file, via
@@ -33,7 +36,9 @@ and radicals come from the KANJIDIC2 file, via
 is the property of the EDRDG and is used in conformance with the Group's
 [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0). The kanji
 files are derived from it and shared under the same licence. The version used
-is recorded in `content/kanji/sources.json`.
+is recorded in `content/kanji/sources.json`. Changes: only the kanji of the JLPT
+level lists were kept, some readings and meanings were trimmed or corrected,
+and Traditional Chinese meanings, Taiwan forms and notes were added.
 
 **KanjiVG.** Stroke order of kana and kanji comes from
 [KanjiVG](https://kanjivg.tagaini.net/), © Ulrich Apel, licensed under

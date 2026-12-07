@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { loadKanaNotes, loadStrokes, useLoad } from '../data/index.ts'
 import { KANA_GROUPS, type KanaGroup, type KanaNotes, type StrokeFile } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
+import { examplesFor } from '../lib/kanaExamples.ts'
 import { KANA_TABLES, inScript, type KanaCell, type KanaTable, type Script } from '../lib/kanaChart.ts'
 import { KANA_MODES, SKIP_PASS, SKIP_TEST_SIZE, buildKanaSession, buildKanaSkipTest, type KanaMode } from '../lib/kanaDrill.ts'
 import { doneKey } from '../lib/path.ts'
@@ -14,7 +15,7 @@ import { useProgress } from '../store/progress.ts'
 import { useDialogFocus } from '../components/dialog.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Term } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
@@ -83,13 +84,12 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
         return (
           <section key={table.group} className="mt-6" data-testid={`kana-group-${table.group}`}>
             <h2 className="flex flex-wrap items-baseline gap-2 text-lg font-bold">
-              <Ja text={group.ja} />
-              <Loc text={group.title} className="text-base font-semibold text-slate-600 dark:text-slate-300" />
+              <Term title={group.title} ja={group.ja} />
             </h2>
             <Loc text={group.about} block className="mt-1 text-sm leading-relaxed text-slate-700 dark:text-slate-200" />
             {table.symbol ? null : <KanaChart table={table} script={script} onOpen={setOpen} />}
             <div className="mt-3 flex flex-wrap gap-2">
-              {group.examples.map((ex, i) => (
+              {examplesFor(group.id, group.examples, script).map((ex, i) => (
                 <span key={i} className="inline-flex items-center gap-1 rounded-xl bg-white px-3 py-1.5 shadow-sm dark:bg-slate-900">
                   <Ja text={ex.ja} className="text-lg" />
                   <Loc text={{ en: ex.en, zhHant: ex.zhHant }} className="text-sm text-slate-600 dark:text-slate-400" />
@@ -119,15 +119,15 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
           <thead className="bg-slate-100 dark:bg-slate-800">
             <tr>
               <th className="px-3 py-2">{t('kana.typing.keys')}</th>
-              <th className="px-3 py-2">{t('kana.typing.kana')}</th>
-              <th className="px-3 py-2" />
+              <th className="min-w-[5rem] whitespace-nowrap px-3 py-2">{t('kana.typing.kana')}</th>
+              <th className="px-3 py-2">{t('kana.typing.note')}</th>
             </tr>
           </thead>
           <tbody>
             {notes.typing.map((r, i) => (
               <tr key={i} className="border-t border-slate-200 align-top dark:border-slate-800">
                 <td className="px-3 py-2 font-mono">{r.keys}</td>
-                <td lang="ja" className="px-3 py-2 text-lg">
+                <td lang="ja" className="whitespace-nowrap px-3 py-2 text-lg">
                   {r.kana}
                 </td>
                 <td className="px-3 py-2">
@@ -145,7 +145,10 @@ function KanaBody({ notes, strokes }: { notes: KanaNotes; strokes: StrokeFile })
 }
 
 function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script; onOpen: (kana: string) => void }) {
-  const cols = table.columns.length
+  // The katakana-only extras are a scattering of single cells: laid out in the table's columns they
+  // leave holes, so they are packed into a plain grid instead.
+  const packed = table.group === 'extended'
+  const cols = packed ? 5 : table.columns.length
   const cell = (c: KanaCell | null, key: string) => {
     if (!c) return <span key={key} />
     const kana = inScript(c, script)
@@ -169,7 +172,7 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
   }
   return (
     <div className="mt-3 grid gap-1.5" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
-      {table.rows.flatMap((r, ri) => r.cells.map((c, ci) => cell(c, `${ri}-${ci}`)))}
+      {table.rows.flatMap((r, ri) => r.cells.flatMap((c, ci) => (packed && !c ? [] : [cell(c, `${ri}-${ci}`)])))}
     </div>
   )
 }
@@ -206,7 +209,7 @@ function KanaDetail({ kana, strokes, onClose }: { kana: string; strokes: StrokeF
         </div>
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           {chars.map((c) => (
-            <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} />
+            <StrokeOrder key={c} paths={strokes[c]} size={chars.length > 1 ? 140 : 180} label={t('stroke.label', { char: c })} showCount />
           ))}
         </div>
         <p className="mt-3 text-center text-xs text-slate-600 dark:text-slate-400">{t('stroke.credit')}</p>
@@ -291,9 +294,9 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
                 type="button"
                 aria-pressed={on}
                 onClick={() => setGroups(on ? groups.filter((x) => x !== g) : [...groups, g])}
-                className={`rounded-full border px-3 py-1.5 text-sm ${on ? 'border-indigo-600 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950 dark:text-indigo-300' : 'border-slate-300 dark:border-slate-600'}`}
+                className={`min-h-11 rounded-full border px-3 py-2 text-sm ${on ? 'border-indigo-600 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950 dark:text-indigo-300' : 'border-slate-300 dark:border-slate-600'}`}
               >
-                <Ja text={title.ja} /> · <Loc text={title.title} />
+                <Term title={title.title} ja={title.ja} sep=" · " />
               </button>
             )
           })}

@@ -216,7 +216,7 @@
         "ja": "月に一回、国の母に手紙を書きます。",
         "furigana": "{月|つき}に{一回|いっかい}、{国|くに}の{母|はは}に{手紙|てがみ}を{書|か}きます。",
         "en": "Once a month I write a letter to my mother back home.",
-        "zhHant": "我每個月寫一封信給在家鄉的媽媽。"
+        "zhHant": "我一個月寫一次信給在家鄉的媽媽。"
       },
       {
         "ja": "一週間に何回日本語のクラスがありますか。",
@@ -277,7 +277,7 @@
     "level": "N5",
     "lesson": 14,
     "pattern": "〜方",
-    "formation": "Vます形（ます を取る）+ 方／N を V → N の V方",
+    "formation": "Vます形（ますを取る）+ 方／N を V → N の V方",
     "meaning": { "en": "how to …; way of doing", "zhHant": "…的方法；怎麼…" },
     "explanation": {
       "en": "Take ます off the ます-form and add 方 (read かた) to make a noun meaning \"how to do\" or \"the way of doing\": 使います → 使い方 (how to use), 読みます → 読み方 (how to read). Because the result is a noun, the object's を changes to の: 漢字を書きます → 漢字の書き方. With する-verbs, say noun + の + し方: 勉強のし方 (how to study).",
@@ -285,7 +285,7 @@
     },
     "notes": {
       "en": "The most common mistake is keeping を: say 漢字の書き方, not 漢字を書き方. Attach 方 to the ます-stem, not to the dictionary form (not 使う方). For a destination, use までの: 駅までの行き方 (how to get to the station). Here 方 is read かた; in comparisons (〜のほうが) the same kanji is read ほう and means something different.",
-      "zhHant": "最常見的錯誤是保留「を」：要說「漢字の書き方」，不能說「漢字を書き方」。「方」要接在「ます」形去掉「ます」的部分後面，不能接辭書形，所以「使う方」是錯的。中文的『寫法、用法、做法』正好和這個句型對應，可以幫助記憶。這裡的「方」讀「かた」；比較句「〜のほうが」裡的「方」讀「ほう」，意思不同，不要混淆。"
+      "zhHant": "最常見的錯誤是保留「を」：要說「漢字の書き方」，不能說「漢字を書き方」。「方」要接在「ます」形去掉「ます」的部分後面，不能接辭書形，所以「使う方」是錯的。表示目的地時要用「までの」，例如「駅までの行き方」（到車站的走法）。中文的『寫法、用法、做法』正好和這個句型對應，可以幫助記憶。這裡的「方」讀「かた」；比較句「〜のほうが」裡的「方」讀「ほう」，意思不同，不要混淆。"
     },
     "keys": ["[ぁ-ん]方"],
     "examples": [

@@ -18,7 +18,9 @@ export default defineConfig({
       // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
       // never by itself in the middle of a test.
       registerType: 'prompt',
-      includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
+      // The workbox globPatterns below already pick up the icons (and the plugin adds the manifest); listing them here too
+      // put six files in the precache twice.
+      includeManifestIcons: false,
       manifest: {
         name: 'JLPT Study · 日本語 N5–N1',
         short_name: 'JLPT Study',
@@ -37,7 +39,7 @@ export default defineConfig({
       },
       workbox: {
         // App shell and lesson data are precached (the site uses system fonts, so there are none to cache).
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png}'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,

@@ -66,13 +66,13 @@
   {
     "id": "n3-ls-032",
     "format": "quick",
-    "title": { "en": "What time was it again?", "zhHant": "是幾點來著？" },
+    "title": { "en": "What time was it again?", "zhHant": "是幾點啊？" },
     "script": [{ "speaker": "M", "ja": "あれ、{今日|きょう}の{会議|かいぎ}って{何時|なんじ}からだっけ？" }],
     "options": ["{二時|にじ}からだったと{思|おも}うよ。", "{一時間|いちじかん}ぐらいかかったよ。", "{大|おお}きいほうの{会議室|かいぎしつ}でやるんだって。"],
     "answer": 0,
     "translation": {
       "en": "Man: Huh, what time does today's meeting start again?\n1. I think it was from two.\n2. It took about an hour.\n3. I heard it's in the big meeting room.",
-      "zhHant": "男：咦，今天的會議是幾點開始來著？\n1. 我記得是兩點開始喔。\n2. 大概花了一個小時喔。\n3. 聽說是在大的那間會議室開。"
+      "zhHant": "男：咦，今天的會議是幾點開始的啊？\n1. 我記得是兩點開始喔。\n2. 大概花了一個小時喔。\n3. 聽說是在大的那間會議室開。"
     },
     "explain": {
       "en": "〜っけ is used to check something you have forgotten: he is asking what time the meeting starts. Option 2 says how long a meeting took, in the past, and option 3 says where it is held, not when.",

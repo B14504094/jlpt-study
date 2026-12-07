@@ -47,7 +47,7 @@ function Pick({ on, onClick, children, testid }: { on: boolean; onClick: () => v
       aria-checked={on}
       data-testid={testid}
       onClick={onClick}
-      className={`inline-flex min-h-10 items-center gap-1.5 rounded-xl border-2 px-3 py-1 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
+      className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border-2 px-3 py-1 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
         on
           ? 'border-indigo-600 bg-indigo-50 text-indigo-800 dark:border-indigo-400 dark:bg-indigo-950 dark:text-indigo-100'
           : 'border-slate-200 bg-white text-slate-600 hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
@@ -104,7 +104,7 @@ function Setup({ all }: { all: AllData }) {
       type="button"
       data-testid={testid}
       onClick={() => set({ verbForms: [...forms] })}
-      className="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
+      className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400"
     >
       {t(label)}
     </button>
@@ -124,7 +124,7 @@ function Setup({ all }: { all: AllData }) {
             ) : (
               <span
                 key={level}
-                className="inline-flex min-h-10 items-center rounded-xl border-2 border-dashed border-slate-200 px-3 text-sm text-slate-400 dark:border-slate-700 dark:text-slate-500"
+                className="inline-flex min-h-11 items-center rounded-xl border-2 border-dashed border-slate-200 px-3 text-sm text-slate-400 dark:border-slate-700 dark:text-slate-500"
                 title={t('common.comingSoon')}
               >
                 {level}
@@ -156,6 +156,9 @@ function Setup({ all }: { all: AllData }) {
               <span lang="ja" className="font-ja">
                 {FORM_JA[form]}
               </span>
+              <LangText lang={lang} className="text-xs text-slate-600 dark:text-slate-400">
+                {t(`conj.form.${form}` as Key)}
+              </LangText>
               <LevelChip level={VERB_FORM_LEVEL[form]} />
             </Pick>
           ))}

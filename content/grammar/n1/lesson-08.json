@@ -318,7 +318,7 @@
       "zhHant": "「Nずくめ」表示某事物從頭到尾都是N，沒有摻雜其他東西：「黒ずくめの服」（一身黑的打扮）、「いいことずくめの一年」（淨是好事的一年）。用於衣服的顏色，以及事情、規定或狀況，後面接名詞時加「の」。"
     },
     "notes": {
-      "en": "It is neutral and used in both speech and writing, but it works mainly with set nouns: 黒ずくめ, 白ずくめ, いいことずくめ, 結構ずくめ, ごちそうずくめ, 規則ずくめ, 異例ずくめ. Compare だらけ (N3), 'covered with' something unwanted (ほこりだらけ, 間違いだらけ), and まみれ (N2), 'smeared all over' with a liquid or dirt (泥まみれ). ずくめ is about what something consists of and can be positive, so ✗ ほこりずくめ and ✗ 汗ずくめ are wrong. Chinese 『清一色』 or 『全是』 fits well.",
+      "en": "It is neutral and used in both speech and writing, but it works mainly with set nouns: 黒ずくめ, 白ずくめ, いいことずくめ, 結構ずくめ, ごちそうずくめ, 規則ずくめ, 異例ずくめ. Compare だらけ (N3), 'covered with' something unwanted (ほこりだらけ, 間違いだらけ), and まみれ (N2), 'smeared all over' with a liquid or dirt (泥まみれ). ずくめ is about what something consists of and can be positive, so ✗ ほこりずくめ and ✗ 汗ずくめ are wrong.",
       "zhHant": "語氣中性，口語、書面都能用，但主要搭配固定的名詞：「黒ずくめ」「白ずくめ」「いいことずくめ」「結構ずくめ」「ごちそうずくめ」「規則ずくめ」「異例ずくめ」。請和 N3 的「だらけ」比較，它表示沾滿不想要的東西（「ほこりだらけ」「間違いだらけ」）；N2 的「まみれ」則是全身沾滿液體或髒污（「泥まみれ」）。「ずくめ」講的是內容組成，也可以是正面的，所以不說✗「ほこりずくめ」、✗「汗ずくめ」。中文的『清一色』『全是』很貼切。"
     },
     "keys": ["ずくめ"],
@@ -409,7 +409,7 @@
         "ja": "十分とは言えないかもしれませんが、私なりに精一杯努力したつもりです。",
         "furigana": "{十分|じゅうぶん}とは{言|い}えないかもしれませんが、{私|わたし}なりに{精一杯|せいいっぱい}{努力|どりょく}したつもりです。",
         "en": "It may not be enough, but I believe I did my very best in my own way.",
-        "zhHant": "也許還稱不上完美，但我自認已經盡了自己最大的努力。"
+        "zhHant": "也許還不夠充分，但我自認已經盡了自己最大的努力。"
       },
       {
         "ja": "安い店には安いなりの理由があるものだ。",
@@ -470,7 +470,7 @@
       "zhHant": "在「AはBをしてCさせる」中，被使喚去做某事的人B用「をして」標示，而不是一般的「に」或「を」：「彼女の演技は観客をして涙を流させた」（她的演技令觀眾落淚）。使役者A通常不是下命令的人，而是某件事物、事件或特質，以其力量引發強烈的反應。常和文言的使役「しめる」一起出現：「彼をして天才と言わしめた」（就連他都不得不稱之為天才）。"
     },
     "notes": {
-      "en": "It is strictly written and literary (essays, reviews, history writing); in ordinary Japanese you would just say 観客を泣かせた or 彼に言わせた. The verb is typically one of feeling, speech or decision: 驚かせる, 感動させる, 思わせる, 決意させる, 言わしめる. B is often an authority or someone hard to impress (専門家をして, 名人をして), which emphasises how remarkable A is. Chinese speakers will find it close to classical 『使…』 or 『令…』.",
+      "en": "It is strictly written and literary (essays, reviews, history writing); in ordinary Japanese you would just say 観客を泣かせた or 彼に言わせた. The verb is typically one of feeling, speech or decision: 驚かせる, 感動させる, 思わせる, 決意させる, 言わしめる. B is often an authority or someone hard to impress (専門家をして, 名人をして), which emphasises how remarkable A is.",
       "zhHant": "完全屬於書面、文學性的用法（評論、論說文、歷史敘述）；一般日語直接說「観客を泣かせた」或「彼に言わせた」即可。動詞多半與情感、言語或決定有關：「驚かせる」「感動させる」「思わせる」「決意させる」「言わしめる」。B常是權威人士或不容易被打動的人（「専門家をして」「名人をして」），藉此強調A有多麼了不起。中文文言的『使…』『令…』和它很接近。"
     },
     "keys": ["をして(?=[^。、]*(せ|しめ))"],

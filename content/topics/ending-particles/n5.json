@@ -210,7 +210,7 @@
             "zhHant": "朋友以為圖書館今天有開，但你知道星期一休館。空格要填哪一個？"
           },
           "ja": "{図書館|としょかん}は{月曜日|げつようび}は{休|やす}みです（　）。",
-          "options": ["よ", "ね", "か", "わ"],
+          "options": ["よ", "ね", "か", "ぞ"],
           "answer": 0,
           "translation": { "en": "The library is closed on Mondays, you know.", "zhHant": "圖書館星期一休館喔。" },
           "explain": {

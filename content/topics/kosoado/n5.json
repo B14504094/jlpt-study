@@ -242,9 +242,9 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "こちらは{山田|やまだ}{先生|せんせい}です。", "en": "This is Professor Yamada.", "zhHant": "這位是山田老師。" },
+            { "ja": "こちらは{山田|やまだ}{先生|せんせい}です。", "en": "This is Yamada-sensei.", "zhHant": "這位是山田老師。" },
             { "ja": "エレベーターはあちらです。", "en": "The lift is that way.", "zhHant": "電梯在那邊。" },
-            { "ja": "お{国|くに}はどちらですか。", "en": "Which country are you from?", "zhHant": "請問您是哪一國人？" },
+            { "ja": "お{国|くに}はどちらですか。", "en": "Where are you from?", "zhHant": "請問您是哪裡人？" },
             { "ja": "{赤|あか}と{青|あお}、どっちが{好|す}き？", "en": "Red or blue, which do you like? (casual)", "zhHant": "紅色和藍色，你喜歡哪一個？（口語）" }
           ]
         }
@@ -409,8 +409,8 @@
           "answer": 0,
           "translation": { "en": "Are you going to school tomorrow?", "zhHant": "你明天會去學校嗎？" },
           "explain": {
-            "en": "The question ends in a verb, so repeat the verb: はい、{行|い}きます. そうです only answers noun + ですか questions.",
-            "zhHant": "問句以動詞結尾，所以回答時重複動詞：「はい、{行|い}きます」。「そうです」只能回答『名詞＋「ですか」』的問句。"
+            "en": "The question ends in a verb, so repeat the verb: はい、{行|い}きます. そうです is for noun + ですか questions.",
+            "zhHant": "問句以動詞結尾，所以回答時重複動詞：「はい、{行|い}きます」。「そうです」是用來回答『名詞＋「ですか」』的問句。"
           }
         }
       ]

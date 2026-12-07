@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { labelled, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
 import { checkReading } from '../lib/kana.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
@@ -50,6 +50,8 @@ interface SavedSession {
 /** Runs a practice session: one question at a time with feedback, then a summary. */
 export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed }: SessionProps) {
   const t = useT()
+  const lang = useLang()
+  const verdictId = useId()
   const answer = useProgress((s) => s.answer)
   const recordConj = useProgress((s) => s.recordConj)
   const resumeKey = useRouteKey('session')
@@ -149,7 +151,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
           <p className="mt-1 text-slate-600 dark:text-slate-300">
             {t('practice.summary.score', { correct, total: results.length })}
           </p>
-          {missed.length === 0 && <p className="mt-2 font-semibold text-emerald-600 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
+          {missed.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
           <div className="mt-5 grid gap-2 sm:grid-cols-2">
             <Button onClick={onRestart}>{t('practice.summary.again')}</Button>
             <Link to={exitTo} className={btn('secondary')}>
@@ -258,7 +260,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                 : 'bg-rose-50 text-rose-900 dark:bg-rose-950 dark:text-rose-100'
             }`}
           >
-            <p className="flex items-center gap-2 text-lg font-bold">
+            <p id={verdictId} className="flex items-center gap-2 text-lg font-bold">
               {feedback ? <CheckIcon /> : <CrossIcon />}
               {t(feedback ? 'practice.correct' : 'practice.wrong')}
             </p>
@@ -269,7 +271,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                     {typed}
                   </span>
                 )}
-                {t('practice.answer')}:{' '}
+                {labelled(lang, t('practice.answer'))}
                 {q.input === 'romaji' ? (
                   <span className="text-xl font-semibold">{q.accept?.[0]}</span>
                 ) : q.answer ? (
@@ -283,8 +285,8 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             )}
             {sentence && (
               <div className="mt-2">
-                <p className="text-xs font-semibold uppercase tracking-wide">{t('practice.fullSentence')}</p>
-                <Ja text={sentence} block className="text-lg leading-loose" />
+                <p className="mb-1.5 text-xs font-semibold uppercase tracking-wide">{t('practice.fullSentence')}</p>
+                <Ja text={sentence} block className="pt-1 text-lg leading-loose" />
               </div>
             )}
             {(q.kind === 'mc' || q.kind === 'order') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
@@ -293,12 +295,16 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                 <Loc text={q.explain} block />
               </div>
             )}
-            <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus>
-              {index + 1 < questions.length ? t('common.next') : t('common.continue')}
+            <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus aria-describedby={verdictId}>
+              {index + 1 < questions.length ? t('common.next') : t('practice.results')}
             </Button>
-            <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">{t('practice.kbd')}</p>
+            <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
+              {t(q.kind === 'mc' || q.kind === 'order' ? 'practice.kbd' : 'practice.kbdType')}
+            </p>
           </div>
-          <div className="mt-3">{v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : null}</div>
+          <div className="mt-3">
+            {v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : firstId && renderMissed && /-k-/.test(firstId) ? renderMissed(firstId) : null}
+          </div>
         </div>
       )}
     </div>

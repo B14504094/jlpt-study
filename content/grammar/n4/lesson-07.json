@@ -99,7 +99,7 @@
       "zhHant": "在動詞或形容詞的普通形後面加上「そうです」，表示轉述從別人那裡聽到或在哪裡看到的消息，例如「山田さんは来月結婚するそうです」（聽說山田先生下個月要結婚）。名詞和「な」形容詞要先加「だ」：「医者だそうです」「有名だそうです」。消息來源常用「〜によると」或「〜の話では」放在句首：「天気予報によると、明日は雪だそうです」。"
     },
     "notes": {
-      "en": "The そう part never changes: there is no ✗ そうでした or ✗ そうじゃありません, and no そうな／そうに; put the past or the negative in the plain form before it (来なかったそうです). Compare appearance そう: 降るそうです 'I hear it will rain' vs 降りそうです 'it looks like rain'; おいしいそうです 'I hear it's good' vs おいしそうです 'it looks good'. Chinese speakers put 聽說 at the start, but in Japanese the news comes first in plain form and そうです goes at the end (✗ 行きますそうです).",
+      "en": "The そう part never changes: there is no ✗ そうでした or ✗ そうじゃありません, and no そうな／そうに; put the past or the negative in the plain form before it (来なかったそうです). Compare appearance そう: 降るそうです 'I hear it will rain' vs 降りそうです 'it looks like rain'; おいしいそうです 'I hear it's good' vs おいしそうです 'it looks good'.",
       "zhHant": "「そう」本身不變化，沒有「そうでした」「そうじゃありません」，也不能變成「そうな」「そうに」；過去或否定要放在前面的普通形裡（「来なかったそうです」）。請和表示樣態的「そう」比較：「降るそうです」是『聽說會下雨』，「降りそうです」是『看起來快下雨了』；「おいしいそうです」是『聽說好吃』，「おいしそうです」是『看起來好吃』。中文的『聽說』放在句首，日文則是先用普通形說出內容，最後才加「そうです」，不能說「行きますそうです」。"
     },
     "keys": ["そうです", "そうだ"],
@@ -202,10 +202,10 @@
         "zhHant": "那家店的拉麵好像非常好吃喔。"
       },
       {
-        "ja": "あの二人は兄弟らしいです。顔がよく似ていますね。",
-        "furigana": "あの{二人|ふたり}は{兄弟|きょうだい}らしいです。{顔|かお}がよく{似|に}ていますね。",
-        "en": "Those two seem to be brothers. Their faces look really alike.",
-        "zhHant": "那兩個人好像是兄弟，長得真像。"
+        "ja": "あの二人は兄弟らしいです。山田さんが言っていました。",
+        "furigana": "あの{二人|ふたり}は{兄弟|きょうだい}らしいです。{山田|やまだ}さんが{言|い}っていました。",
+        "en": "Those two seem to be brothers. Mr. Yamada said so.",
+        "zhHant": "那兩個人好像是兄弟，山田先生這樣說過。"
       },
       {
         "ja": "みんなの話では、今度の試験は簡単らしいです。",
@@ -269,7 +269,7 @@
       "zhHant": "在普通形後面加上「ようです」，表示說話者根據自己看到、聽到、感覺到或知道的事情所做的判斷：「電気が消えていますね。誰もいないようです」（燈關著，好像沒有人在）。「な」形容詞要留「な」（「静かなようです」），名詞要加「の」（「休みのようです」）。語氣謹慎、稍微正式，適合禮貌的對話、廣播和文章；朋友之間的口語多用「みたいだ」。"
     },
     "notes": {
-      "en": "ようだ rests on your own observation or feeling: ちょっとかぜをひいたようです works because you feel it in your own body, which らしい cannot express. Appearance そうだ is a quick impression of how something looks (降りそう 'looks like it will rain'), while ようだ is a conclusion from evidence (降ったようです 'it seems to have rained', e.g. because the road is wet). Chinese 好像 covers all of these, so think about where your information comes from; ようだ can also mean 'like, as if' (夢のようです), which comes in lesson 16.",
+      "en": "ようだ rests on your own observation or feeling: ちょっとかぜをひいたようです works because you feel it in your own body, which らしい cannot express. Appearance そうだ is a quick impression of how something looks (降りそう 'looks like it will rain'), while ようだ is a conclusion from evidence (降ったようです 'it seems to have rained', e.g. because the road is wet).",
       "zhHant": "「ようだ」根據的是自己的觀察或感覺，像「ちょっとかぜをひいたようです」是自己身體感覺到的，這時不能用「らしい」。樣態的「そうだ」是看到外表的直覺印象（「降りそう」：看起來快下雨），「ようだ」則是根據跡象做出的推論（「降ったようです」：例如看到地面濕了，判斷好像下過雨）。中文的『好像』可以涵蓋這幾種說法，所以要想一想自己的資訊從哪裡來；「ようだ」還有『像…一樣』的比喻用法（「夢のようです」），會在第16課學到。"
     },
     "keys": ["よう(です|だ)"],
@@ -439,7 +439,7 @@
       "zhHant": "在普通形後面加上「かもしれません」，表示有這個可能，但說話者並不確定：「明日は雨かもしれません」（明天也許會下雨）。名詞和「な」形容詞直接接，不加「だ」。普通體是「かもしれない」，非常隨便的口語常縮短成「かも」。推測的把握比「でしょう」低，大約是『一半或更低』的可能性。"
     },
     "notes": {
-      "en": "Two common slips are putting だ before it (✗ 雨だかもしれません) and using the ます-form (✗ 来ますかもしれません). Chinese 可能 can also mean 'able to', but かもしれない is only about possibility; ability is 〜ことができる or the potential form. On a scale of certainty: はずだ (fairly sure, from reasoning) > でしょう (probably) > かもしれない (maybe).",
+      "en": "Two common slips are putting だ before it (✗ 雨だかもしれません) and using the ます-form (✗ 来ますかもしれません). On a scale of certainty: はずだ (fairly sure, from reasoning) > でしょう (probably) > かもしれない (maybe).",
       "zhHant": "常見錯誤有兩個：前面加「だ」（✗「雨だかもしれません」），以及接「ます」形（✗「来ますかもしれません」）。中文的『可能』也有『能夠』的意思，但「かもしれない」只表示可能性；表示能力要用「〜ことができる」或可能形。把握程度由高到低大約是：「はずだ」（根據推理，相當有把握）＞「でしょう」（大概）＞「かもしれない」（說不定）。"
     },
     "keys": ["かもしれ"],
@@ -524,7 +524,7 @@
       "zhHant": "「はずです」表示根據事實或推理，說話者相當確定某件事應該是這樣：「田中さんは九時の電車に乗ったので、もう着いているはずです」（田中先生搭了九點的電車，現在應該已經到了）。「はずがありません」（普通體「はずがない」）表示說話者確信那件事不可能。接在普通形後面，「な」形容詞要加「な」，名詞要加「の」（「好きなはず」「休みのはず」）。接過去式時表示『我確定做過』：「かばんに入れたはずです」（我記得明明放進包包裡了）。"
     },
     "notes": {
-      "en": "はず is about expectation, not duty or advice: 'you should go' is 行ったほうがいい, never ✗ 行くはずです. Chinese 應該 means both 'ought to' and 'is probably', but はず covers only the second. はずがない is much stronger than 〜ないはずだ: 来ないはずです 'as far as I know, he isn't coming' vs 来るはずがありません 'there's no way he'll come'.",
+      "en": "はず is about expectation, not duty or advice: 'you should go' is 行ったほうがいい, never ✗ 行くはずです. はずがない is much stronger than 〜ないはずだ: 来ないはずです 'as far as I know, he isn't coming' vs 来るはずがありません 'there's no way he'll come'.",
       "zhHant": "「はず」是對事情的預期，不是義務或建議：『你應該去一趟』要說「行ったほうがいい」，不能說「行くはずです」。中文的『應該』同時有『理應如此（義務）』和『大概是這樣（推測）』兩種意思，「はず」只有後者。「はずがない」比「〜ないはずだ」強得多：「来ないはずです」是『照理說他不會來』，「来るはずがありません」是『他絕對不可能來』。"
     },
     "keys": ["はず"],

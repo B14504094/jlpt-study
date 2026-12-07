@@ -31,18 +31,20 @@ export function CheckpointPage() {
 /** Every question again with the right answer, the learner's answer and the explanation. */
 export function AnswerReview({ questions, answers }: { questions: ChoiceQuestion[]; answers: Answers }) {
   const t = useT()
+  // The list (a mock exam has over a hundred questions with passages and players) is built only once it is opened.
+  const [open, setOpen] = useState(false)
   return (
-    <details className="mt-6 rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <details onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
       <summary className="cursor-pointer px-4 py-3 font-semibold">{t('checkpoint.result.answers')}</summary>
       <div className="divide-y divide-slate-200 dark:divide-slate-800">
-        {questions.map((q, i) => (
+        {open && questions.map((q, i) => (
           <div key={q.qid} className="p-4">
             <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
               {t('checkpoint.q', { a: i + 1, b: questions.length })}
               {answers[i] === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
             </p>
             {q.kind === 'mc' ? (
-              <McView q={q} selected={answers[i]} revealed locked onSelect={() => {}} />
+              <McView q={q} selected={answers[i]} revealed locked quiet onSelect={() => {}} />
             ) : (
               <OrderView q={q} selected={answers[i]} revealed locked onSelect={() => {}} />
             )}
@@ -164,6 +166,9 @@ function CheckpointBody({ data }: { data: LevelData }) {
   )
 }
 
+/** A long list of weak items makes the result page several screens tall: the first few, then "show all". */
+const WEAK_SHOWN = 8
+
 function ResultView({
   data,
   title,
@@ -182,6 +187,7 @@ function ResultView({
   const t = useT()
   const addMistakes = useProgress((s) => s.addMistakes)
   const [added, setAdded] = useState(false)
+  const [allWeak, setAllWeak] = useState(false)
   const { result, answers } = done
   const level = data.level
   const weak = result.weakIds.filter((id) => isKnownItem(id, { vocab: data.vocabById, grammar: data.grammarById }))
@@ -190,7 +196,7 @@ function ResultView({
     <div data-testid="checkpoint-result" data-passed={result.passed}>
       <PageHeader title={title} back={`/level/${level}`} />
       <Card className="text-center">
-        <h2 className={`text-2xl font-bold ${result.passed ? 'text-emerald-600 dark:text-emerald-400' : ''}`}>
+        <h2 className={`text-2xl font-bold ${result.passed ? 'text-emerald-700 dark:text-emerald-400' : ''}`}>
           {t(result.passed ? 'checkpoint.result.pass' : 'checkpoint.result.fail')}
         </h2>
         <p className="mt-2 text-5xl font-bold tabular-nums text-indigo-600 dark:text-indigo-400">{result.percent}%</p>
@@ -206,19 +212,30 @@ function ResultView({
             {next && <p className="text-sm font-medium">{t('checkpoint.result.unlocked', { level: next })}</p>}
           </div>
         )}
+        {/* After a pass the next level is the main step; after a miss it is another try. */}
         <div className="mt-5 grid gap-2 sm:grid-cols-2">
           {result.passed && next ? (
             <Link to={`/level/${next}`} className={btn('primary')}>
               {t('checkpoint.result.toLevel', { level: next })}
             </Link>
-          ) : (
+          ) : result.passed ? (
             <Link to={`/level/${level}`} className={btn('primary')}>
               {t('checkpoint.result.toLevel', { level })}
             </Link>
+          ) : (
+            <Button onClick={onRetake} data-testid="checkpoint-retake">
+              {t('checkpoint.result.retake')}
+            </Button>
           )}
-          <Button variant="secondary" onClick={onRetake} data-testid="checkpoint-retake">
-            {t('checkpoint.result.retake')}
-          </Button>
+          {result.passed ? (
+            <Button variant="secondary" onClick={onRetake} data-testid="checkpoint-retake">
+              {t('checkpoint.result.retake')}
+            </Button>
+          ) : (
+            <Link to={`/level/${level}`} className={btn('secondary')}>
+              {t('checkpoint.result.toLevel', { level })}
+            </Link>
+          )}
         </div>
       </Card>
 
@@ -262,13 +279,18 @@ function ResultView({
             )}
           </Button>
           <div className="grid gap-2.5">
-            {weak.map((id) => {
+            {(allWeak ? weak : weak.slice(0, WEAK_SHOWN)).map((id) => {
               if (id.includes('#')) return <ConjItemRow key={id} id={id} vocab={data.vocabById} />
               const v = data.vocabById.get(id)
               const g = data.grammarById.get(id)
               return v ? <VocabCard key={id} item={v} showExample={false} /> : g ? <GrammarRow key={id} point={g} /> : null
             })}
           </div>
+          {!allWeak && weak.length > WEAK_SHOWN && (
+            <Button variant="secondary" className="mt-3 w-full" onClick={() => setAllWeak(true)} data-testid="weak-show-all">
+              {t('checkpoint.result.showAll', { n: weak.length })}
+            </Button>
+          )}
         </>
       )}
 

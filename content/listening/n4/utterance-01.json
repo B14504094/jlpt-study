@@ -3,7 +3,7 @@
     "id": "n4-ls-018",
     "format": "utterance",
     "title": { "en": "Leaving a message", "zhHant": "請人轉達" },
-    "setup": "{会社|かいしゃ}に{電話|でんわ}をかけましたが、{田中|たなか}さんはいませんでした。{田中|たなか}さんから、あとで{電話|でんわ}がほしいです。{何|なん}と{言|い}いますか。",
+    "setup": "{会社|かいしゃ}に{電話|でんわ}をかけましたが、{田中|たなか}さんはいませんでした。{田中|たなか}さんに、あとで{電話|でんわ}してほしいです。{何|なん}と{言|い}いますか。",
     "script": [],
     "options": [
       "では、また{明日|あした}お{電話|でんわ}します。",
@@ -118,7 +118,7 @@
     "answer": 0,
     "translation": {
       "en": "A colleague has caught a cold and is going home early. What do you say to that person?\n1. Take care of yourself. (said to someone who is ill)\n2. All the best. (said when you won't meet for a long time)\n3. Thank you for having me. (said when leaving someone's home)",
-      "zhHant": "公司的同事感冒了，要提早回家。這時候要對他說什麼？\n1. 請多保重身體。\n2. 祝你一切順利。（很久不會見面時說的話）\n3. 打擾了。（離開別人家時說的話）"
+      "zhHant": "公司的同事感冒了，要提早回家。這時候要對他說什麼？\n1. 請好好休養，早日康復。\n2. 請保重。（很久不會見面時說的話）\n3. 打擾了。（離開別人家時說的話）"
     },
     "explain": {
       "en": "お{大事|だいじ}に is what you say to someone who is ill or hurt. お{元気|げんき}で is a goodbye to someone you will not see for a long time, and お{邪魔|じゃま}しました is said by a guest leaving someone's home.",

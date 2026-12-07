@@ -358,7 +358,9 @@ export function ConjugationPage() {
           <table className="w-full border-collapse text-left" data-testid="irregular-table">
             <thead>
               <tr className="text-lg">
-                <th />
+                <th scope="col">
+                  <span className="sr-only">{t('conj.table.title')}</span>
+                </th>
                 <th scope="col" className="pb-1 font-semibold">
                   <Furi w={SURU} />
                 </th>
@@ -370,13 +372,13 @@ export function ConjugationPage() {
             <tbody>
               {VERB_FORMS.map((form) => (
                 <tr key={form} className="border-t border-slate-100 align-top dark:border-slate-800">
-                  <th scope="row" className="w-[38%] py-2 pr-2 text-sm font-normal">
+                  <th scope="row" className="w-[7.5rem] py-2 pr-2 text-sm font-normal sm:w-[38%]">
                     <FormName form={form} />
                   </th>
                   {[SURU, KURU].map((w) => {
                     const r = conjugate(w.word, w.reading, 3, form)
                     return (
-                      <td key={w.word} className="py-2 pr-1 text-lg">
+                      <td key={w.word} className="whitespace-nowrap py-2 pr-1 text-lg">
                         {r ? <Furi w={r} /> : '—'}
                       </td>
                     )

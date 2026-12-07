@@ -3,6 +3,7 @@ import { useLang, useT } from '../i18n/index.ts'
 import { downloadExport, parseExport } from '../lib/backup.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
+import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
 import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
@@ -41,6 +42,7 @@ export function SettingsPage() {
       useProgress.getState().replace({ ...parsed.progress, unlocked: [...new Set(['N5' as const, ...parsed.progress.unlocked])] })
       // Display preferences travel with the file; the language in use on this device stays.
       if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
+      if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))
       setMessage({ ok: true, text: t('settings.import.ok') })
     } catch {
       // e.g. the file cannot be read, or storage refused the write
@@ -149,7 +151,7 @@ export function SettingsPage() {
           }}
         />
         {message && (
-          <p role="status" className={`mt-3 text-sm font-medium ${message.ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
+          <p role="status" className={`mt-3 text-sm font-medium ${message.ok ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`}>
             {message.text}
           </p>
         )}

@@ -11,7 +11,7 @@
     },
     "explanation": {
       "en": "AといえどもB: even A, which one might expect to be an exception, is subject to B: プロといえども、ミスをすることはある ('Even professionals make mistakes'). It is often strengthened with いかに or たとえ. After a small amount it means 'not even': 一円といえども無駄にはできない ('We can't waste a single yen').",
-      "zhHant": "「AといえどもB」表示即使是本以為可以例外的A，也適用B：「プロといえども、ミスをすることはある」（即使是專家也會失誤）。常加上「いかに」「たとえ」加強語氣。接在少量之後表示『即使只有…也』：「一円といえども無駄にはできない」（即使一塊錢也不能浪費）。"
+      "zhHant": "「AといえどもB」表示即使是本以為可以例外的A，也適用B：「プロといえども、ミスをすることはある」（即使是專家也會失誤）。常加上「いかに」「たとえ」加強語氣。接在少量之後表示『即使只有…也』：「一円といえども無駄にはできない」（即使一元也不能浪費）。"
     },
     "notes": {
       "en": "Very formal and written: speeches, editorials, legal and official texts. N2 とはいえ concedes a fact ('true, A, but …') and is less stiff; N2 にしても is neutral and common in speech; N1 にしたって is the casual end of the scale. といえども typically follows a noun of status, size or amount (大企業, 子ども, 一日), and B states a rule or fact that still applies — often a 'must' or 'must not'. Despite いう, it has nothing to do with saying anything.",
@@ -41,7 +41,7 @@
         "ja": "一円といえども、会社の金を私的に使うことは許されない。",
         "furigana": "{一円|いちえん}といえども、{会社|かいしゃ}の{金|かね}を{私的|してき}に{使|つか}うことは{許|ゆる}されない。",
         "en": "Using company money for private purposes is not allowed — not even a single yen.",
-        "zhHant": "即使只是一塊錢，也不允許把公司的錢挪作私用。"
+        "zhHant": "即使只是一元，也不允許把公司的錢挪作私用。"
       }
     ],
     "similar": ["n2-g-041", "n2-g-043", "n1-g-024", "n1-g-047"],
@@ -232,7 +232,7 @@
     "level": "N1",
     "lesson": 6,
     "pattern": "〜であれ／〜であろうと",
-    "formation": "N／疑問詞 + であれ／であろうと（であろうが）",
+    "formation": "N・な形容詞語幹／疑問詞 + であれ／であろうと（であろうが）",
     "meaning": {
       "en": "whether it is …; even if it is …; whatever …",
       "zhHant": "不管是…；即使是…也"
@@ -384,7 +384,7 @@
     "level": "N1",
     "lesson": 6,
     "pattern": "〜（よ）うが〜まいが／〜（よ）うと〜まいと",
-    "formation": "V意向形 + が + V辞書形（Ⅱグループは語幹も可）+ まいが；V意向形 + と + 〜まいと（する→するまい・すまい、来る→来るまい・こまい）",
+    "formation": "V意向形 + が + V辞書形（Ⅱグループは語幹も可）+ まいが；V意向形 + と + 〜まいと（する→するまい・すまい・しまい、来る→来るまい・こまい）",
     "meaning": {
       "en": "whether … or not",
       "zhHant": "不管…還是不…；…也好，不…也好"
@@ -394,8 +394,8 @@
       "zhHant": "把同一個動詞的意向形和「まい」形並列：「AようがAまいが」「AようとAまいと」表示『不管A還是不A，B都…』：「君が来ようが来るまいが、会議は予定どおり始める」（不管你來不來，會議都照預定開始）。無論哪種情況B都不受影響，常是說話者的決定或無法改變的事實。"
     },
     "notes": {
-      "en": "Formal and emphatic; in ordinary speech 〜ても〜なくても is more usual, and N2 にかかわらず does the same job after nouns (天候にかかわらず). The まい form is tricky: Group 1 verbs use the dictionary form (行くまい), Group 2 the stem or the dictionary form (食べまい／食べるまい), and する／来る become するまい／すまい and 来るまい／こまい. Keep the pair consistent — が with が, と with と.",
-      "zhHant": "語氣正式而帶強調；一般口語多用「〜ても〜なくても」，N2的「にかかわらず」則接在名詞後表達同樣意思（「天候にかかわらず」）。「まい」形比較難：第Ⅰ類動詞接辭書形（「行くまい」），第Ⅱ類接語幹或辭書形（「食べまい」「食べるまい」），「する」「来る」則是「するまい／すまい」「来るまい／こまい」。前後要一致——「が」配「が」，「と」配「と」。"
+      "en": "Formal and emphatic; in ordinary speech 〜ても〜なくても is more usual, and N2 にかかわらず does the same job after nouns (天候にかかわらず). The まい form is tricky: Group 1 verbs use the dictionary form (行くまい), Group 2 the stem or the dictionary form (食べまい／食べるまい), and する／来る become するまい／すまい／しまい and 来るまい／こまい. Keep the pair consistent — が with が, と with と.",
+      "zhHant": "語氣正式而帶強調；一般口語多用「〜ても〜なくても」，N2的「にかかわらず」則接在名詞後表達同樣意思（「天候にかかわらず」）。「まい」形比較難：第Ⅰ類動詞接辭書形（「行くまい」），第Ⅱ類接語幹或辭書形（「食べまい」「食べるまい」），「する」「来る」則是「するまい／すまい／しまい」「来るまい／こまい」。前後要一致——「が」配「が」，「と」配「と」。"
     },
     "keys": ["[ぁ-ゖ]う(が|と)[^、。]{1,8}?まい(が|と)"],
     "examples": [
@@ -430,7 +430,7 @@
         "kind": "form",
         "ja": "あなたが来ようが（　）が、私は一人でも行きます。",
         "furigana": "あなたが{来|こ}ようが（　）が、{私|わたし}は{一人|ひとり}でも{行|い}きます。",
-        "options": ["{来|く}るまい", "{来|こ}なく", "{来|こ}よう", "{来|き}まいと"],
+        "options": ["{来|く}るまい", "{来|こ}なく", "{来|こ}よう", "{来|こ}まいと"],
         "answer": 0,
         "en": "Whether you come or not, I'm going, even if it's on my own.",
         "zhHant": "不管你來不來，我一個人也要去。"

@@ -6,17 +6,18 @@ import { levelOfId, loadSkills, parseLevelParam, useLoad, type LevelOutline, typ
 /** What the lists need: the level outline or the full reading and listening files. */
 type SkillLists = Pick<LevelOutline, 'level' | 'reading' | 'listening'>
 import { LISTENING_FORMATS, MANIFEST_READING, type ListeningFormat, type ManifestReading } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { useLang, useT, type Key } from '../i18n/index.ts'
+import { itemPassed } from '../lib/path.ts'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { LangText, Loc } from '../components/Loc.tsx'
 import { McView } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
-import { Button, Card, Chip, PageHeader, btn } from '../components/ui.tsx'
+import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
 interface Entry {
@@ -43,6 +44,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
     <div className="grid gap-2">
       {entries.map((e, i) => {
         const d = done[e.id]
+        const passed = itemPassed(d)
         return (
           <Link
             key={e.id}
@@ -52,10 +54,17 @@ function EntryList({ entries }: { entries: Entry[] }) {
           >
             <span
               className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold ${
-                d ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+                passed ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
               }`}
             >
-              {d ? <CheckIcon /> : i + 1}
+              {passed ? (
+                <>
+                  <CheckIcon />
+                  <span className="sr-only">{t('common.done')}</span>
+                </>
+              ) : (
+                i + 1
+              )}
             </span>
             <Loc text={e.title} className="min-w-0 flex-1 font-semibold" />
             {d?.score !== undefined && <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('skills.score', { n: d.score })}</span>}
@@ -112,7 +121,7 @@ export function SkillListPage({ skill }: { skill: 'reading' | 'listening' }) {
   return (
     <div>
       <PageHeader title={`${t(`${skill}.format.${format}` as Key)} · ${level}`} back={`/level/${level}?tab=${skill}`} />
-      <p className="-mt-2 mb-4 text-sm text-slate-600 dark:text-slate-300">{t(`${skill}.format.${format}.about` as Key)}</p>
+      <p className="-mt-1 mb-4 text-sm text-slate-600 dark:text-slate-300">{t(`${skill}.format.${format}.about` as Key)}</p>
       {skill === 'listening' && <p className="mb-4 text-sm text-slate-600 dark:text-slate-400">{t('listen.ttsNote')}</p>}
       <Loaded state={state}>
         {(data) => {
@@ -143,6 +152,7 @@ export function ReadingPage() {
 function ReadingRun({ data, id }: { data: SkillData; id: string }) {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
+  const touchDay = useProgress((s) => s.touchDay)
   const passage = data.reading?.passages.find((p) => p.id === id)
   const cloze = data.reading?.cloze.find((c) => c.id === id)
   const format: ManifestReading | undefined = passage ? passage.format : cloze ? 'cloze' : undefined
@@ -173,9 +183,9 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       {passage && (
         <details className="mb-4 rounded-2xl border border-slate-200 bg-white text-sm dark:border-slate-800 dark:bg-slate-900">
           <summary className="cursor-pointer px-4 py-3 font-semibold">{t('reading.glossary', { n: passage.glossary.length })}</summary>
-          <dl className="grid gap-1 px-4 pb-3">
+          <dl className="grid grid-cols-[minmax(5.5rem,8rem)_1fr] items-baseline gap-x-3 gap-y-1.5 px-4 pb-3">
             {passage.glossary.map((g, i) => (
-              <div key={i} className="flex flex-wrap gap-x-3">
+              <div key={i} className="contents">
                 <dt>
                   <Ja text={g.ja} className="text-base" />
                 </dt>
@@ -215,6 +225,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
           onClick={() => {
             setChecked(true)
             markDone(id, Math.round((correct / questions.length) * 100))
+            touchDay()
           }}
         >
           {t('skills.check')}
@@ -265,6 +276,8 @@ export function ListeningPage() {
 function ListeningRun({ data, id }: { data: SkillData; id: string }) {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
+  const touchDay = useProgress((s) => s.touchDay)
+  const lang = useLang()
   const item = data.listening.find((i) => i.id === id)
   const q = useMemo(() => (item ? listeningQuestion(item) : undefined), [item])
   const [selected, setSelected] = useState<number | null>(null)
@@ -285,6 +298,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
         onSelect={(n) => {
           setSelected(n)
           markDone(id, n === q.answer ? 100 : 0)
+          touchDay()
         }}
       />
       <p role="status" className="sr-only">
@@ -314,7 +328,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
           </div>
         </div>
       )}
-      {!revealed && <Chip className="mt-4">{t('listen.hint')}</Chip>}
+      {!revealed && <p className="mt-4 rounded-xl bg-slate-100 px-3 py-2 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300"><LangText lang={lang}>{t('listen.hint')}</LangText></p>}
     </div>
   )
 }

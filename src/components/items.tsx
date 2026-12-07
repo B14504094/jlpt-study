@@ -1,7 +1,8 @@
+import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
-import { useLang, useT, type Key } from '../i18n/index.ts'
-import { stripFurigana, wordFurigana } from '../lib/furigana.ts'
+import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
+import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
 import { meaningText } from '../lib/questions.ts'
 import { conjugableOf } from '../lib/wordClass.ts'
@@ -47,7 +48,7 @@ export function ExampleLine({
         <Ja text={furigana} mark={mark} block className="text-lg leading-loose" />
         <Loc text={translation} block className="text-sm text-slate-600 dark:text-slate-300" />
       </div>
-      <SpeakButton text={stripFurigana(furigana)} />
+      <SpeakButton text={stripFurigana(furigana)} className="-mr-2" />
     </div>
   )
 }
@@ -90,27 +91,39 @@ export function VocabCard({
   showExample = true,
   id,
   detailLink = true,
+  badge,
 }: {
   item: VocabItem
   showExample?: boolean
   id?: string
   /** Link verbs and adjectives to their page with the full conjugation table. */
   detailLink?: boolean
+  /** Shown beside the speaker button (the level, in search results). */
+  badge?: ReactNode
 }) {
   const t = useT()
+  const lang = useLang()
+  const furiganaMode = useSettings((s) => s.furigana)
+  // With the reading already shown above the word, a second line with the same kana is noise.
+  // The same goes for the romaji under the word (it is the reading in Latin letters).
+  const showRomaji = useSettings((s) => s.romaji)
+  const showReading = item.reading !== item.word && !(furiganaMode === 'always' && hasKanji(item.word)) && !showRomaji
   const conjugates = detailLink && !item.word.includes('〜') && conjugableOf(item) !== undefined
   return (
     <div id={id} className="scroll-mt-20 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
-          {item.reading !== item.word && (
+          {showReading && (
             <div lang="ja" className="text-sm text-slate-600 dark:text-slate-400">
               {item.reading}
             </div>
           )}
         </div>
-        <SpeakButton text={item.reading} />
+        <div className="flex shrink-0 items-center gap-1">
+          {badge}
+          <SpeakButton text={item.reading} />
+        </div>
       </div>
       <Loc text={meaningText(item)} block className="mt-1 text-base font-medium" />
       <div className="mt-2 flex flex-wrap items-center gap-1">
@@ -123,7 +136,7 @@ export function VocabCard({
       </div>
       {item.alt && item.alt.length > 0 && (
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          {t('lesson.alsoWritten')}: <span lang="ja">{item.alt.join('、')}</span>
+          {labelled(lang, t('lesson.alsoWritten'))}<span lang="ja">{item.alt.join('、')}</span>
         </p>
       )}
       {showExample && (
@@ -147,7 +160,7 @@ export function VocabCard({
   )
 }
 
-export function GrammarRow({ point }: { point: Pick<GrammarPoint, 'id' | 'pattern' | 'meaning'> }) {
+export function GrammarRow({ point, badge }: { point: Pick<GrammarPoint, 'id' | 'pattern' | 'meaning'>; badge?: ReactNode }) {
   return (
     <Link
       to={`/grammar/${point.id}`}
@@ -159,6 +172,7 @@ export function GrammarRow({ point }: { point: Pick<GrammarPoint, 'id' | 'patter
         </div>
         <Loc text={point.meaning} block className="text-sm text-slate-600 dark:text-slate-300" />
       </div>
+      {badge}
       <ChevronRight className="shrink-0 text-slate-400" />
     </Link>
   )
@@ -167,6 +181,7 @@ export function GrammarRow({ point }: { point: Pick<GrammarPoint, 'id' | 'patter
 /** Short grammar summary shown in answer feedback. */
 export function GrammarBrief({ point }: { point: GrammarPoint }) {
   const t = useT()
+  const lang = useLang()
   return (
     <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div lang="ja" className="text-xl font-semibold">
@@ -174,10 +189,10 @@ export function GrammarBrief({ point }: { point: GrammarPoint }) {
       </div>
       <Loc text={point.meaning} block className="font-medium" />
       <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-        {t('grammar.formation')}: <span lang="ja">{point.formation}</span>
+        {labelled(lang, t('grammar.formation'))}<span lang="ja">{point.formation}</span>
       </p>
       <Loc text={point.explanation} block className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200" />
-      <Link to={`/grammar/${point.id}`} className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+      <Link to={`/grammar/${point.id}`} className="mt-1 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
         {t('practice.details')} <ChevronRight />
       </Link>
     </div>

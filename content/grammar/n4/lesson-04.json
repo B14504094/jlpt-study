@@ -14,7 +14,7 @@
       "zhHant": "「ほうがいい」用來給建議：動詞「た」形加「ほうがいいです」是『最好做…』，「ない」形加「ほうがいいです」是『最好不要…』。雖然「寝た」看起來是過去式，在這裡說的卻是現在或未來的事。給建議時句尾常加「よ」，或用「と思います」緩和語氣；加上「か」就變成徵求意見：「〜たほうがいいですか」（我是不是最好…？）。"
     },
     "notes": {
-      "en": "This is fairly strong advice, so saying it straight to a superior can sound pushy; add と思います or use the softer 〜たらどうですか. The negative uses the plain ない-form, never the past: ✗ 行かなかったほうがいい → ○ 行かないほうがいい. Chinese 最好 is a close match, but remember that ほう is the same 'side' as in 〜より〜のほうが: you are picking the better of two choices (doing it or not doing it).",
+      "en": "This is fairly strong advice, so saying it straight to a superior can sound pushy; add と思います or use the softer 〜たらどうですか. The negative uses the plain ない-form, never the past: ✗ 行かなかったほうがいい → ○ 行かないほうがいい.",
       "zhHant": "這是相當明確的建議，直接對長輩或上司說可能顯得強勢，可以加「と思います」，或改用語氣較軟的「〜たらどうですか」。否定要用「ない」形，不能用過去式：✗「行かなかったほうがいい」→ ○「行かないほうがいい」。中文的『最好』很接近，不過「ほう」和「〜より〜のほうが」的「ほう」相同，意思是在『做』與『不做』之間選比較好的一邊。"
     },
     "keys": ["たほうがいい", "だほうがいい", "ないほうがいい"],
@@ -184,7 +184,7 @@
       "zhHant": "「〜ばいい」和「〜たらいい」的意思是『只要…就好』，用來詢問或告訴對方該怎麼做。搭配疑問詞就是詢問做法，例如「どうすればいいですか／どうしたらいいですか」（該怎麼辦才好？）、「どこに出せばいいですか」（要交到哪裡？）。回答時說「〜ばいいです」或「〜たらいいです」，表示只要做這件事就可以了。兩者幾乎可以互換，「たら」比較口語。"
     },
     "notes": {
-      "en": "Compare 〜たほうがいい: ほうがいい recommends one choice over another, while ばいい／たらいい simply says what will do the job. To ask 'What should I do?' Chinese speakers often translate 怎麼辦 as ✗ どうしますか, but that asks about someone's plans; ask for advice with どうすればいいですか. Mind the ば-form: Group 1 verbs change the final u-sound to e + ば (行く → 行けば), Group 2 verbs drop る and add れば (見る → 見れば), and する → すれば, 来る → 来れば.",
+      "en": "Compare 〜たほうがいい: ほうがいい recommends one choice over another, while ばいい／たらいい simply says what will do the job. To ask 'What should I do?', ✗ どうしますか is a common mistake, but that asks about someone's plans; ask for advice with どうすればいいですか. Mind the ば-form: Group 1 verbs change the final u-sound to e + ば (行く → 行けば), Group 2 verbs drop る and add れば (見る → 見れば), and する → すれば, 来る → 来れば.",
       "zhHant": "和「〜たほうがいい」比較：「ほうがいい」是在幾個選擇中推薦一個，「ばいい／たらいい」只是說明怎麼做就能解決。中文的『怎麼辦？』如果直接翻成「どうしますか」，意思會變成問對方打算怎麼做；請教別人時要說「どうすればいいですか」。也要注意「ば」形的變法：第Ⅰ類動詞把詞尾的「う」段音改成「え」段音再加「ば」（「行く」→「行けば」），第Ⅱ類動詞去掉「る」加「れば」（「見る」→「見れば」），「する」→「すれば」、「来る」→「来れば」。"
     },
     "keys": ["ばいい", "たらいい", "だらいい"],
@@ -344,7 +344,7 @@
     "level": "N4",
     "lesson": 4,
     "pattern": "〜なさい",
-    "formation": "Vます形（ますを取る）+ なさい",
+    "formation": "Vます形のます抜き（連用形）+ なさい",
     "meaning": {
       "en": "do …! (an instruction from a parent or teacher)",
       "zhHant": "（長輩對晚輩）…！；要…（指示、命令）"
@@ -355,7 +355,7 @@
     },
     "notes": {
       "en": "Never use it to superiors, and adults rarely say it to other adults; to ask an equal or a superior, use 〜てください or 〜ていただけませんか. It attaches to the ます-stem only (✗ 寝るなさい) and has no negative form — to forbid something, a parent says 〜てはいけません or 〜ないで. Everyday greetings such as おやすみなさい and おかえりなさい come from this form.",
-      "zhHant": "絕對不要對長輩或上司使用，大人之間也很少說；請同輩或長輩做事要用「〜てください」或「〜ていただけませんか」。「なさい」只能接在「ます」形後面（✗「寝るなさい」），而且沒有否定形，父母要禁止孩子時會說「〜てはいけません」或「〜ないで」。常見的問候語「おやすみなさい」「おかえりなさい」也是由這個形式來的。"
+      "zhHant": "絕對不要對長輩或上司使用，大人之間也很少說；請同輩或長輩做事要用「〜てください」或「〜ていただけませんか」。「なさい」只能接在「ます」形去掉「ます」後的語幹後面（✗「寝るなさい」），而且沒有否定形，父母要禁止孩子時會說「〜てはいけません」或「〜ないで」。常見的問候語「おやすみなさい」「おかえりなさい」也是由這個形式來的。"
     },
     "keys": ["なさい"],
     "examples": [
@@ -539,7 +539,7 @@
         "ja": "試合の前に、先輩が「負けるな」と言いました。",
         "furigana": "{試合|しあい}の{前|まえ}に、{先輩|せんぱい}が「{負|ま}けるな」と{言|い}いました。",
         "en": "Before the match, my senior said, \"Don't lose!\"",
-        "zhHant": "比賽前，學長對我說：『不准輸！』"
+        "zhHant": "比賽前，學長說：『不准輸！』"
       },
       {
         "ja": "このことは、だれにも言うな。",

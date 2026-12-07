@@ -40,7 +40,7 @@
     "answer": 2,
     "translation": {
       "en": "Man: Sorry I kept you waiting yesterday.\n1. Yeah, you're welcome.\n2. No, sorry I kept you waiting.\n3. No worries, don't think about it.",
-      "zhHant": "男：昨天讓妳等，對不起喔。\n1. 嗯，不客氣。\n2. 不會，讓你等了，對不起喔。\n3. 不會啦，別放在心上。"
+      "zhHant": "男：昨天讓你等了，對不起喔。\n1. 嗯，不客氣。\n2. 不會，讓你等了，對不起喔。\n3. 不會啦，別放在心上。"
     },
     "explain": {
       "en": "To an apology you usually answer ううん、{気|き}にしないで (don't worry about it). Option 2 apologizes for keeping him waiting, but he was the one who was late, and どういたしまして is a reply to thanks, not to an apology.",
@@ -55,12 +55,12 @@
     "options": ["うん、{行|い}けると{思|おも}う。", "うん、{来|こ}られそうだね。", "うん、すごく{楽|たの}しかったよ。"],
     "answer": 0,
     "translation": {
-      "en": "Woman: Do you think you'll be able to come to the party tomorrow?\n1. Yeah, I think I can go.\n2. Yeah, it looks like they can come.\n3. Yeah, it was really fun.",
-      "zhHant": "女：明天的派對，你應該能來吧？\n1. 嗯，我想我可以去。\n2. 嗯，看起來他們能來呢。\n3. 嗯，超好玩的。"
+      "en": "Woman: Do you think you'll be able to come to the party tomorrow?\n1. Yeah, I think I can go.\n2. Yeah, it looks like I can come.\n3. Yeah, it was really fun.",
+      "zhHant": "女：明天的派對，你應該能來吧？\n1. 嗯，我想我可以去。\n2. 嗯，我看起來能來呢。\n3. 嗯，超好玩的。"
     },
     "explain": {
-      "en": "The question asks whether you will be able to come, so you answer about yourself, from your own side: {行|い}けると{思|おも}う (I think I can go). {来|こ}られそうだね comments on someone else coming, as if the question were not about you, and {楽|たの}しかった talks about a party that is already over.",
-      "zhHant": "對方問你能不能來，所以要從自己的角度回答：「{行|い}けると{思|おも}う」（我想我可以去）。「{来|こ}られそうだね」像是在評論別人能不能來，沒有回答自己的情況；「{楽|たの}しかった」說的是已經結束的派對。"
+      "en": "The question asks whether you will be able to come, so you answer about yourself, from your own side: {行|い}けると{思|おも}う (I think I can go). {来|こ}られそうだね sounds like an outside remark (だね) and repeats {来|く}る from the questioner's side instead of answering with {行|い}く from your own, and {楽|たの}しかった talks about a party that is already over.",
+      "zhHant": "對方問你能不能來，所以要從自己的角度回答：「{行|い}けると{思|おも}う」（我想我可以去）。「{来|こ}られそうだね」的「だね」像是旁觀者的評論，而且沿用對方的『來』，沒有改用『去』從自己的角度回答；「{楽|たの}しかった」說的是已經結束的派對。"
     }
   },
   {

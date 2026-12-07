@@ -251,8 +251,8 @@
           "zhHant": "錯誤選項是字形相似或讀音相同的漢字。要一個部件一個部件地確認，不要只看大概的形狀。"
         },
         {
-          "en": "Readers of Chinese: the Japanese form may differ from the Taiwan form, and some choices are characters that do not exist in Japanese. Learn the Japanese shapes on the kanji pages.",
-          "zhHant": "懂中文的學習者要注意：日文的字形可能和台灣的寫法不同，有些選項甚至是日文裡不存在的字。請在漢字頁面把日文的字形記熟。"
+          "en": "Readers of Chinese: the Japanese form may differ from the Taiwan form (for example {学|がく}, which Taiwan writes in its traditional form), and a choice that looks right in Chinese may be a different character in Japanese. Learn the Japanese shapes on the kanji pages.",
+          "zhHant": "懂中文的學習者要注意：日文的字形可能和台灣的寫法不同（例如日文的「{学|がく}」，台灣寫作『學』），而且在中文裡看起來對的選項，在日文裡可能是另一個字。請在漢字頁面把日文的字形記熟。"
         },
         {
           "en": "Read the whole sentence first: words that sound the same are told apart by meaning.",
@@ -313,8 +313,8 @@
       "name": { "en": "Paraphrases", "zhHant": "近義替換" },
       "levels": ["N5", "N4", "N3", "N2", "N1"],
       "what": {
-        "en": "You choose the word or sentence that means the same as the one given.",
-        "zhHant": "選出和題目意思相同的詞或句子。"
+        "en": "You choose the word or sentence that means the same as the one given (from N4 up, the underlined expression in a sentence).",
+        "zhHant": "選出和題目意思相同的詞或句子（N4 以上是句子中畫底線的部分）。"
       },
       "strategy": [
         {

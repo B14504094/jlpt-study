@@ -14,8 +14,8 @@
       "zhHant": "「〜ば〜ほど」表示A的程度越高，B也跟著改變：「練習すればするほど上手になる」（越練習就越厲害）。同一個詞要說兩次：先用「ば」形，再用辭書形加「ほど」（「安ければ安いほど」「便利なら便利なほど」）。也可以省略「ば」的部分，只說「考えるほどわからなくなる」。"
     },
     "notes": {
-      "en": "Chinese 越A越B and English 'the more …' make it easy to understand, but don't forget to repeat the word: ✗ 練習すればほど. For する verbs, 勉強すればするほど is the usual form. The second part describes a gradual change or a degree, not a single action; the pattern works in both speech and writing. Don't confuse it with N4 〜ほど〜ない 'not as … as'.",
-      "zhHant": "中文的『越A越B』和英文的 the more … 都很好理解，但別忘了同一個詞要重複：✗「練習すればほど」。「する」動詞一般說成「勉強すればするほど」。後半句描述的是逐漸的變化或程度，不是一次性的動作；口語和書面語都能用。不要和N4的「〜ほど〜ない」（不如…）搞混。"
+      "en": "For する verbs, 勉強すればするほど is the usual form. The second part describes a gradual change or a degree, not a single action; the pattern works in both speech and writing. Don't confuse it with N4 〜ほど〜ない 'not as … as'.",
+      "zhHant": "中文的『越A越B』和英文的 the more … 都很好理解，但別忘了同一個詞要重複：✗「練習すればほど」。「する」動詞一般說成「勉強すればするほど」。後半句描述的是逐漸的變化或程度，不是只發生一次的動作；口語和書面語都能用。不要和N4的「〜ほど〜ない」（不如…）搞混。"
     },
     "keys": ["ば[^、。]{1,8}?ほど", "なら[^、。]{1,8}?ほど"],
     "examples": [
@@ -260,7 +260,7 @@
       "zhHant": "「〜さえ〜ば」表示只要滿足這一個條件，就會有某個結果，其他都不重要：「時間さえあれば、もっと旅行したい」（只要有時間，我想多去旅行）。接在名詞後面時，「さえ」取代「が」或「を」（「時間さえ」「薬さえ」）。接動詞時用「ます」形＋「さえすれば」（「飲みさえすれば」）或「て」形＋「さえいれば」（「寝てさえいれば」）。"
     },
     "notes": {
-      "en": "Chinese 只要…就… and English 'as long as' are close matches. Don't write ✗ 時間がさえ: が and を drop out, though particles like に and で stay (日本にさえ行けば). On its own, さえ means 'even' (lesson 9); with ば it marks the one condition that is enough. Common in speech and writing.",
+      "en": "Don't write ✗ 時間がさえ: が and を drop out, though particles like に and で stay (日本にさえ行けば). On its own, さえ means 'even' (lesson 9); with ば it marks the one condition that is enough. Common in speech and writing.",
       "zhHant": "意思和中文的『只要…就…』、英文的 as long as 很接近。不要說「時間がさえ」：「が」和「を」要拿掉，但「に」「で」等助詞會留下來（「日本にさえ行けば」）。單獨的「さえ」是『連…都』的意思（第9課）；和「ば」一起用時，則表示唯一且足夠的條件。口語和書面語都常用。"
     },
     "keys": ["さえ"],
@@ -421,7 +421,7 @@
       "zhHant": "重複同一個動詞，例如「洗っても洗っても」，表示不管做了多少次，結果都不變，通常帶有無奈或煩躁的語氣：「このシャツの汚れは洗っても洗っても落ちない」（這件襯衫的污漬怎麼洗都洗不掉）。用兩個相對的說法，例如「雨が降っても雪が降っても」，則表示『不管哪一種情況，結果都一樣』。後半句通常是否定或沒有改變的結果。"
     },
     "notes": {
-      "en": "It is close to N4 いくら〜ても and 何度〜ても, but repeating the verb sounds more emotional and more spoken. Chinese 怎麼…都… and English 'no matter how much I …' give the idea. Since the point is that nothing changes, a happy result sounds odd (✗ 練習しても練習しても上手になった).",
+      "en": "It is close to N4 いくら〜ても and 何度〜ても, but repeating the verb sounds more emotional and more spoken. Since the point is that nothing changes, a happy result sounds odd (✗ 練習しても練習しても上手になった).",
       "zhHant": "意思接近N4的「いくら〜ても」「何度〜ても」，但重複動詞更帶感情，也更口語。可以聯想中文的『怎麼…都…』和英文的 no matter how much I …。因為重點是『結果沒有改變』，所以後面接順利的結果會很奇怪（✗「練習しても練習しても上手になった」）。"
     },
     "keys": ["[^、。]{2}[てで]も[^、。]{1,8}?[てで]も"],
@@ -530,8 +530,8 @@
         "zhHant": "就算貴一點，我還是比較想去好吃的店。"
       },
       {
-        "ja": "明日雨だって、行くんでしょ？",
-        "furigana": "{明日|あした}{雨|あめ}だって、{行|い}くんでしょ？",
+        "ja": "たとえ明日雨だって、行くんでしょ？",
+        "furigana": "たとえ{明日|あした}{雨|あめ}だって、{行|い}くんでしょ？",
         "en": "You're going even if it rains tomorrow, right?",
         "zhHant": "就算明天下雨，你也會去吧？"
       }

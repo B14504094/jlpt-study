@@ -14,7 +14,7 @@
       "zhHant": "辭書形以「い」結尾的形容詞稱為「い」形容詞，例如「おおきい」（大）、「たかい」（貴、高）、「おいしい」（好吃）。禮貌的肯定句直接在後面加「です」，例如「たかいです」；否定句則把字尾的「い」改成「くない」再加「です」，變成「たかくないです」。也可以說「たかくありません」，意思相同，語氣稍微正式一些。「いい」（好）是例外，否定要說「よくないです」。"
     },
     "notes": {
-      "en": "です only adds politeness here; the negative is made inside the adjective itself, so ✕たかいじゃありません is wrong, and いい becomes よくないです, never ✕いくないです. In Chinese an adjective normally needs 很, but Japanese does not: たかいです is complete as it is, and とても is added only when you really mean 'very'. きれい and きらい look like い-adjectives but are な-adjectives.",
+      "en": "です only adds politeness here; the negative is made inside the adjective itself, so ✕たかいじゃありません is wrong, and いい becomes よくないです, never ✕いくないです. An adjective needs no intensifier: たかいです is complete as it is, and とても is added only when you really mean 'very'. きれい and きらい look like い-adjectives but are な-adjectives.",
       "zhHant": "中文說『這個很貴』習慣加『很』，日文只說「たかいです」就完整了，真的要強調『非常』時才加「とても」。否定不能照名詞的方式說成「たかいじゃありません」，一定要讓形容詞自己變化成「たかくないです」；「いい」的否定是「よくないです」，不是「いくないです」。另外，「きれい」「きらい」看起來像「い」形容詞，其實是「な」形容詞。"
     },
     "keys": ["くないです|くありません", "いです"],
@@ -184,7 +184,7 @@
       "zhHant": "描述過去的狀態或感想時使用。「い」形容詞要自己變化：把字尾的「い」換成「かったです」，例如「たのしい」→「たのしかったです」；否定是「〜くなかったです」，例如「たのしくなかったです」。「な」形容詞和名詞一樣，把「です」改成「でした」，例如「しずかでした」；否定是「じゃありませんでした」（較正式的說法是「ではありませんでした」）。「いい」比較特別，過去式是「よかったです」，否定是「よくなかったです」。"
     },
     "notes": {
-      "en": "The classic mistake is ✕たのしいでした: with い-adjectives the past tense goes inside the adjective and です stays as it is. The opposite mistake is giving a な-adjective かった (✕しずかかったです). Chinese adjectives have no tense and English only changes 'is' to 'was', so it is easy to forget the past form when you give your impression of something that is over, such as a trip, a film or a meal.",
+      "en": "The classic mistake is ✕たのしいでした: with い-adjectives the past tense goes inside the adjective and です stays as it is. The opposite mistake is giving a な-adjective かった (✕しずかかったです).",
       "zhHant": "中文的形容詞沒有時態，『昨天很忙』和『今天很忙』說法一樣，所以很容易忘記改成過去式；談已經結束的旅行、電影、餐點的感想時，記得要用過去式。最常見的錯誤是「たのしいでした」：「い」形容詞的過去式要變在形容詞本身，「です」不變。相反地，「な」形容詞不能加「かった」，「しずかかったです」是錯的，要說「しずかでした」。"
     },
     "keys": ["くなかったです|かったです", "(じゃ|では)ありませんでした|でした"],
@@ -276,7 +276,7 @@
       "zhHant": "形容詞放在名詞前面，可以直接修飾那個名詞。「い」形容詞保持原樣直接接名詞，例如「おいしいパン」（好吃的麵包）、「あたらしいカメラ」（新相機）；「な」形容詞則要在中間加上「な」，例如「しずかなホテル」（安靜的飯店）、「きれいなハンカチ」（乾淨的手帕）。修飾之後整體還是一個名詞，後面照樣可以接「は」「が」「を」「です」等。"
     },
     "notes": {
-      "en": "Chinese speakers often add の because of 的 (✕おいしいのパン, ✕きれいのハンカチ), but の joins two nouns, not an adjective and a noun. English speakers tend to drop な (✕しずかホテル) or add it to an い-adjective (✕おいしいなパン). きれい and ゆうめい are な-adjectives even though they end in い: きれいな, ゆうめいな.",
+      "en": "English speakers tend to drop な (✕しずかホテル) or add it to an い-adjective (✕おいしいなパン). きれい and ゆうめい are な-adjectives even though they end in い: きれいな, ゆうめいな.",
       "zhHant": "受到中文『的』的影響，很容易多加一個「の」，說成「おいしいのパン」「きれいのハンカチ」，這是錯的：「の」用來連接兩個名詞，形容詞修飾名詞時，「い」形容詞直接接，「な」形容詞用「な」。反過來，也不要在「い」形容詞後面加「な」，「おいしいなパン」同樣是錯的。「きれい」「ゆうめい」字尾雖然是「い」，卻是「な」形容詞，要說「きれいな」「ゆうめいな」。"
     },
     "keys": ["(有名|静か|きれい|にぎやか)な", "新しい|冷たい"],
@@ -368,7 +368,7 @@
       "zhHant": "「好き（すき）」（喜歡）、「きらい」（討厭）、「上手（じょうず）」（擅長）、「下手（へた）」（不擅長）在日文裡是「な」形容詞，不是動詞，所以喜歡的對象或擅長的事情要用「が」標示，不用「を」。基本句型是「人は＋事物が＋好きです」，例如「わたしはねこが好きです」（我喜歡貓）、「あねはりょうりが上手です」（姊姊很會做菜）。否定和其他「な」形容詞一樣，說「好きじゃありません」。"
     },
     "notes": {
-      "en": "English 'like' and Chinese 喜歡 are verbs, so learners often say ✕ねこを好きです; the particle to use is が. 上手 is for praising other people: about yourself it sounds boastful, while 下手 is fine for yourself but rude about others. For 'like very much' use 大好き (だいすき). Liking or being good at doing something (verb + のが好き) comes in a later lesson.",
+      "en": "English 'like' is a verb, so learners often say ✕ねこを好きです; the particle to use is が. 上手 is for praising other people: about yourself it sounds boastful, while 下手 is fine for yourself but rude about others. For 'like very much' use 大好き (だいすき). Liking or being good at doing something (verb + のが好き) comes in a later lesson.",
       "zhHant": "中文的『喜歡』和英文的 like 都是動詞，所以很容易說成「ねこを好きです」，正確的助詞是「が」。「上手」是用來稱讚別人的，說自己「上手」聽起來像在自誇；相反地，「下手」可以說自己，拿來說別人就失禮了。『非常喜歡』可以說「大好き（だいすき）」。至於喜歡『做某件事』的說法（動詞加「の」），會在後面的課學到。"
     },
     "keys": ["が(大好き|好き|きらい|上手|下手)"],
@@ -452,8 +452,8 @@
     "pattern": "〜は〜が〜",
     "formation": "N1 + は + N2 + が + い形容詞／な形容詞 + です",
     "meaning": {
-      "en": "as for N1, its N2 is … (describing a part or feature of the topic)",
-      "zhHant": "N1 的 N2 …（說明主題的某個部分或特徵）"
+      "en": "as for A, its B is … (describing a part or feature of the topic)",
+      "zhHant": "A 的 B …（說明主題的某個部分或特徵）"
     },
     "explanation": {
       "en": "This pattern first presents a topic with は and then describes one part or feature of it with が. いもうとはめがおおきいです is literally 'As for my little sister, the eyes are big', that is, 'My little sister has big eyes'. The が-noun is usually a body part, a feature, or something that belongs to the topic. It is the natural way to say things like 'I have a headache' (わたしはあたまがいたいです) or 'The bread is good at this shop' (このみせはパンがおいしいです).",

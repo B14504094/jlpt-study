@@ -84,7 +84,7 @@
           "type": "text",
           "text": {
             "en": "こう, そう, ああ and どう describe a way of doing something: \"like this\", \"like that\", \"how\". こう is for something you are about to show or say, そう for what the listener just said or did, ああ for something you can both see or both know, and どう asks how. They come before verbs: こう{書|か}きます \"You write it like this\", そう{思|おも}います \"I think so\".",
-            "zhHant": "「こう、そう、ああ、どう」表示做事的方式：『這樣』『那樣』『怎樣』。「こう」指接下來要示範或要說的方式，「そう」指對方剛說或剛做的，「ああ」指雙方都看得到或都知道的，「どう」則用來問方式。它們放在動詞前面：「こう{書|か}きます」（這樣寫）、「そう{思|おも}います」（我也這麼想）。"
+            "zhHant": "「こう、そう、ああ、どう」表示做事的方式：『這樣』『那樣』『怎樣』。「こう」指接下來要示範或要說的方式，「そう」指對方剛說或剛做的，「ああ」指雙方都看得到或都知道的，「どう」則用來問方式。它們放在動詞前面：「こう{書|か}きます」（這樣寫）、「そう{思|おも}います」（我這麼想）。"
           }
         },
         {
@@ -259,7 +259,7 @@
       "quiz": [
         {
           "id": "n4-q-kosoado-08",
-          "ask": { "en": "Your friend asks how the exam was. What does this reply mean?", "zhHant": "朋友問你考試考得怎麼樣。這個回答是什麼意思？" },
+          "ask": { "en": "Your friend asks whether the exam was difficult. What does this reply mean?", "zhHant": "朋友問你考試是不是很難。這個回答是什麼意思？" },
           "ja": "いいえ、そんなに{難|むずか}しくなかったですよ。",
           "options": [
             { "en": "No, it wasn't that difficult.", "zhHant": "不，沒有那麼難喔。" },

@@ -175,7 +175,7 @@
       "zhHant": "這裡的「が」接在整個句子的後面，把兩個意思相反或形成對比的句子連起來，相當於『…，但是…』。在禮貌體中，前半句以「です／ます」結尾，後面接「が」，再打逗號。另外，「すみませんが、…」這類開場白裡的「が」並沒有轉折的意思，只是在提出問題或請求之前先緩和語氣。"
     },
     "notes": {
-      "en": "が sounds a little formal, so it suits polite speech and writing; in relaxed conversation people mostly say けど. Don't confuse it with the subject particle が, which follows a noun — this one follows a full clause. Where English and Chinese open the second half with 'but' / 但是, Japanese closes the first half with が (…ですが、…), so there is no need to add でも after it. The two things being contrasted are often marked with は: 肉は食べますが、魚は食べません.",
+      "en": "が sounds a little formal, so it suits polite speech and writing; in relaxed conversation people mostly say けど. Don't confuse it with the subject particle が, which follows a noun — this one follows a full clause. Where English opens the second half with 'but', Japanese closes the first half with が (…ですが、…), so there is no need to add でも after it. The two things being contrasted are often marked with は: 肉は食べますが、魚は食べません.",
       "zhHant": "「が」的語氣比較正式，適合禮貌體和書面語；輕鬆的對話大多用「けど」。它和接在名詞後面的主語助詞「が」不一樣，這裡是接在整個句子的後面。中文的『但是』放在後半句的開頭，日文的「が」卻屬於前半句的句尾，要說成「…ですが、…」，後面也不必再加「でも」。表示對比時，被比較的兩項常用「は」來標示，例如「肉は食べますが、魚は食べません」。"
     },
     "keys": ["が(?=、)"],
@@ -250,7 +250,7 @@
     "level": "N5",
     "lesson": 11,
     "pattern": "〜けど／〜けれども",
-    "formation": "普通形／丁寧形 + けど／けれども（普通体の N・な形容詞 + だ + けど）",
+    "formation": "普通形／丁寧形 + けど／けれども（普通形の N・な形容詞 + だ + けど）",
     "meaning": { "en": "but; although", "zhHant": "雖然…但是…；…，不過…" },
     "explanation": {
       "en": "けど does the same job as the 'but' が: it closes the first clause, and a contrasting or unexpected clause follows. It is the everyday spoken choice. けれども is the full form and sounds a little more careful; けれど and けど are shorter and more casual. It can follow plain or polite forms; in plain style, nouns and な-adjectives need だ before it (雨だけど, 好きだけど). Like が, it can also simply lead into a question or request.",

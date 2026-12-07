@@ -2,16 +2,19 @@
 import { z } from 'zod'
 import { migrateMovedIds } from '../data/movedIds.ts'
 import { LEVELS } from '../data/schema.ts'
+import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import type { ProgressState } from '../store/progress.ts'
 import type { SettingsState } from '../store/settings.ts'
+import { MIN_EASE, dayNumber } from './srs.ts'
 
 const levelSchema = z.enum(LEVELS)
 const cardSchema = z.object({
-  // No upper bound: srs.ts never caps the ease, and every Easy answer adds 0.1 (26 of them pass 5).
-  ef: z.number().min(1),
-  iv: z.number().min(0),
+  // No upper bound on the ease: srs.ts never caps it, and every Easy answer adds 0.1 (26 of them pass 5).
+  // The other bounds are the ones srs.ts keeps: ease at least 1.3, whole-day intervals up to 100 years.
+  ef: z.number().min(MIN_EASE),
+  iv: z.number().int().min(0).max(36500),
   reps: z.number().int().min(0),
-  due: z.number().int(),
+  due: z.number().int().min(0).refine((d) => d <= dayNumber() + 36500, 'due date more than 100 years away'),
   lapses: z.number().int().min(0),
 })
 
@@ -32,6 +35,17 @@ export const ExportSchema = z.object({
     })
     .partial()
     .optional(),
+  // The conjugation drill's choices; older exports do not have them.
+  drill: z
+    .object({
+      levels: z.array(z.string()),
+      verbForms: z.array(z.string()),
+      adjForms: z.array(z.string()),
+      kinds: z.array(z.string()),
+      size: z.number(),
+    })
+    .partial()
+    .optional(),
   progress: z.object({
     cards: z.record(z.string(), cardSchema),
     mistakes: z.record(z.string(), z.object({ n: z.number().int().min(1), at: z.number() })),
@@ -49,12 +63,13 @@ export const ExportSchema = z.object({
 })
 export type ExportFile = z.infer<typeof ExportSchema>
 
-export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date()): ExportFile {
+export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings): ExportFile {
   return {
     app: 'jlpt-study',
     version: 1,
     exportedAt: now.toISOString(),
     settings: { ...settings },
+    ...(drill ? { drill: { ...drill } } : {}),
     progress: {
       cards: progress.cards,
       mistakes: progress.mistakes,
@@ -80,7 +95,7 @@ export function parseExport(textIn: string): ExportFile | undefined {
 
 /** Save the progress and settings as a JSON file download. */
 export function downloadExport(progress: ProgressState, settings: SettingsState, fileDay: string) {
-  const data = buildExport(progress, settings)
+  const data = buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState()))
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
   const a = document.createElement('a')
   a.href = url
@@ -88,5 +103,6 @@ export function downloadExport(progress: ProgressState, settings: SettingsState,
   document.body.append(a)
   a.click()
   a.remove()
-  URL.revokeObjectURL(url)
+  // Safari and some Firefox versions start the download after the click returns: keep the URL a while.
+  setTimeout(() => URL.revokeObjectURL(url), 10_000)
 }

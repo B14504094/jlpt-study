@@ -97,7 +97,7 @@ export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: 
   const exceptions = [...new Set(rows.map((r) => r.result?.exception).filter((e): e is ConjException => !!e))]
   return (
     <div data-testid="conj-table">
-      <table className="w-full border-collapse text-left">
+      <table className="w-full max-w-xl border-collapse text-left">
         <tbody>
           {rows.map(({ form, result, heading }, i) => (
             <Fragment key={form}>

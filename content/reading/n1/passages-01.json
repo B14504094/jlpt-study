@@ -8,7 +8,7 @@
       "{取引先|とりひきさき}{各位|かくい}",
       "{出荷|しゅっか}{体制|たいせい}{変更|へんこう}のお{知|し}らせ",
       "{平素|へいそ}は{格別|かくべつ}のご{高配|こうはい}を{賜|たまわ}り、{厚|あつ}く{御礼|おんれい}{申|もう}し{上|あ}げます。",
-      "さて、{弊社|へいしゃ}ではこれまで{正午|しょうご}までのご{注文|ちゅうもん}を{当日中|とうじつちゅう}に{出荷|しゅっか}してまいりましたが、{物流|ぶつりゅう}{業界|ぎょうかい}の{人手|ひとで}{不足|ぶそく}により、この{体制|たいせい}の{維持|いじ}が{難|むずか}しくなりました。つきましては、4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます。それ{以降|いこう}のご{注文|ちゅうもん}は{翌|よく}{営業日|えいぎょうび}の{出荷|しゅっか}となります。",
+      "さて、{弊社|へいしゃ}ではこれまで{正午|しょうご}までのご{注文|ちゅうもん}を{当日中|とうじつちゅう}に{出荷|しゅっか}してまいりましたが、{物流|ぶつりゅう}{業界|ぎょうかい}の{人手不足|ひとでぶそく}により、この{体制|たいせい}の{維持|いじ}が{難|むずか}しくなりました。つきましては、4{月|がつ}{1日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます。それ{以降|いこう}のご{注文|ちゅうもん}は{翌|よく}{営業日|えいぎょうび}の{出荷|しゅっか}となります。",
       "なお、{送料|そうりょう}に{変更|へんこう}はございません。お{急|いそ}ぎの{際|さい}は、{担当者|たんとうしゃ}までご{相談|そうだん}ください。",
       "ご{不便|ふべん}をおかけいたしますが、{何|なに}とぞご{理解|りかい}のほどお{願|ねが}い{申|もう}し{上|あ}げます。",
       "{株式会社|かぶしきがいしゃ}みなと{物産|ぶっさん}{営業部|えいぎょうぶ}"
@@ -21,7 +21,7 @@
       { "ja": "{取引先|とりひきさき}{各位|かくい}", "meaning": { "en": "to all our business partners (heading of a notice)", "zhHant": "各位客戶（通知的稱呼）" } },
       { "ja": "{平素|へいそ}", "meaning": { "en": "usually, always (formal)", "zhHant": "平日、平時（正式用語）" } },
       { "ja": "ご{高配|こうはい}", "meaning": { "en": "your kind consideration (formal)", "zhHant": "您的關照（正式用語）" } },
-      { "ja": "{人手|ひとで}{不足|ぶそく}", "meaning": { "en": "labor shortage", "zhHant": "人力不足" } },
+      { "ja": "{人手不足|ひとでぶそく}", "meaning": { "en": "labor shortage", "zhHant": "人力不足" } },
       { "ja": "{締|し}め{切|き}り", "meaning": { "en": "deadline", "zhHant": "截止時間" } },
       { "ja": "{翌|よく}{営業日|えいぎょうび}", "meaning": { "en": "the next business day", "zhHant": "下一個營業日" } }
     ],
@@ -29,15 +29,15 @@
       {
         "q": "この{文書|ぶんしょ}で{最|もっと}も{伝|つた}えたいことは{何|なに}か。",
         "options": [
-          "{人手|ひとで}{不足|ぶそく}のため、4{月|がつ}1{日|ついたち}から{当日|とうじつ}{出荷|しゅっか}をやめることになった。",
-          "4{月|がつ}1{日|ついたち}から、{当日|とうじつ}{出荷|しゅっか}してもらうには{午前|ごぜん}10{時|じ}までに{注文|ちゅうもん}する{必要|ひつよう}がある。",
-          "{物流|ぶつりゅう}の{費用|ひよう}が{上|あ}がったため、4{月|がつ}1{日|ついたち}から{送料|そうりょう}を{見直|みなお}すことになった。",
-          "{急|いそ}ぎの{注文|ちゅうもん}は、4{月|がつ}1{日|ついたち}{以降|いこう}も{正午|しょうご}まで{受|う}け{付|つ}けることになった。"
+          "{人手不足|ひとでぶそく}のため、4{月|がつ}{1日|ついたち}から{当日|とうじつ}{出荷|しゅっか}をやめることになった。",
+          "4{月|がつ}{1日|ついたち}から、{当日|とうじつ}{出荷|しゅっか}してもらうには{午前|ごぜん}10{時|じ}までに{注文|ちゅうもん}する{必要|ひつよう}がある。",
+          "{物流|ぶつりゅう}の{費用|ひよう}が{上|あ}がったため、4{月|がつ}{1日|ついたち}から{送料|そうりょう}を{見直|みなお}すことになった。",
+          "{急|いそ}ぎの{注文|ちゅうもん}は、4{月|がつ}{1日|ついたち}{以降|いこう}も{正午|しょうご}まで{受|う}け{付|つ}けることになった。"
         ],
         "answer": 1,
         "explain": {
-          "en": "The main point is the new deadline: 4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます, so a customer who wants same-day shipping must order by 10 a.m. Same-day shipping is not being stopped; only its deadline moves from noon to 10. The letter says {送料|そうりょう}に{変更|へんこう}はございません, so shipping charges are not being revised. For urgent orders it only says to consult the person in charge; it never promises that orders will still be accepted until noon.",
-          "zhHant": "重點是新的截止時間：「4{月|がつ}1{日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます」，想當天出貨就必須在上午10點前下單。當日出貨並沒有取消，只是截止時間從中午提前到10點。文中寫著「{送料|そうりょう}に{変更|へんこう}はございません」，所以運費不會調整。關於急件，文中只說請與負責人員商量，並沒有保證仍然接受中午以前的訂單。"
+          "en": "The main point is the new deadline: 4{月|がつ}{1日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます, so a customer who wants same-day shipping must order by 10 a.m. Same-day shipping is not being stopped; only its deadline moves from noon to 10. The letter says {送料|そうりょう}に{変更|へんこう}はございません, so shipping charges are not being revised. For urgent orders it only says to consult the person in charge; it never promises that orders will still be accepted until noon.",
+          "zhHant": "重點是新的截止時間：「4{月|がつ}{1日|ついたち}より{当日|とうじつ}{出荷|しゅっか}の{締|し}め{切|き}りを{午前|ごぜん}10{時|じ}とさせていただきます」，想當天出貨就必須在上午10點前下單。當日出貨並沒有取消，只是截止時間從中午提前到10點。文中寫著「{送料|そうりょう}に{変更|へんこう}はございません」，所以運費不會調整。關於急件，文中只說請與負責人員商量，並沒有保證仍然接受中午以前的訂單。"
         }
       }
     ]
@@ -479,7 +479,7 @@
         ],
         "answer": 1,
         "explain": {
-          "en": "The writer says the obstacle is not so much declining ability as being unable to accept the ‘clumsy self’: {能力|のうりょく}の{衰|おとろ}えより、むしろこの「{下手|へた}な{自分|じぶん}」を{受|う}け{入|い}れられないこと. Adults cannot bear being in a state where they cannot do something. Declining ability is the explanation the writer puts aside with より、むしろ. Being laughed at by others is not mentioned; the problem is inside the learner. The writer's teaching role at work shows how used to being capable the writer is; it has nothing to do with a lack of time.",
+          "en": "The writer says the obstacle is not so much declining ability as being unable to accept the \"clumsy self\": {能力|のうりょく}の{衰|おとろ}えより、むしろこの「{下手|へた}な{自分|じぶん}」を{受|う}け{入|い}れられないこと. Adults cannot bear being in a state where they cannot do something. Declining ability is the explanation the writer puts aside with より、むしろ. Being laughed at by others is not mentioned; the problem is inside the learner. The writer's teaching role at work shows how used to being capable the writer is; it has nothing to do with a lack of time.",
           "zhHant": "作者認為，阻礙與其說是能力衰退，不如說是無法接受「{下手|へた}な{自分|じぶん}」，也就是無法忍受讓自己處在做不到的狀態。能力衰退正是作者用「より、むしろ」排除的說法。文中沒有提到被別人嘲笑，問題出在學習者自己的內心。提到在工作上指導別人，是為了說明作者多麼習慣『能幹的自己』，和沒有時間無關。"
         }
       },

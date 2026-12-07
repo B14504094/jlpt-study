@@ -14,7 +14,7 @@
       "zhHant": "「で」除了表示場所，還可以表示做某件事所用的手段，例如交通工具（「バスで行きます」）、工具（「はしで食べます」）、語言（「日本語で話します」）等。想問『用什麼、怎麼去』時，說「何で」。"
     },
     "notes": {
-      "en": "Chinese adds a verb (搭公車去, 用筷子吃), but in Japanese noun + で is enough: バスで行きます. Walking is not treated as a vehicle, so \"go on foot\" is 歩いて行きます rather than a noun + で, and \"with\" a person is と, not で. 何で read なんで often means \"why\", so say なにで when you mean \"by what means\". The place use of で looks identical; the noun tells you which one it is (公園で = at the park, バスで = by bus).",
+      "en": "Walking is not treated as a vehicle, so \"go on foot\" is 歩いて行きます rather than a noun + で, and \"with\" a person is と, not で. 何で read なんで often means \"why\", so say なにで when you mean \"by what means\". The place use of で looks identical; the noun tells you which one it is (公園で = at the park, バスで = by bus).",
       "zhHant": "中文會說『搭公車去』『用筷子吃』，日語不必另外加動詞，「名詞＋で」就夠了：「バスで行きます」「はしで食べます」。走路不算交通工具，所以『走路去』不用「名詞＋で」，而是說「歩いて行きます」；『和某人一起』則要用「と」，不用「で」。「何で」唸成「なんで」時常被當成『為什麼』，問手段時唸「なにで」比較不會誤會。這個「で」和表示場所的「で」形式相同，要從前面的名詞判斷是場所還是手段。"
     },
     "keys": ["で"],
@@ -181,7 +181,7 @@
     "level": "N5",
     "lesson": 4,
     "pattern": "〜から〜まで",
-    "formation": "N（時間・場所）+ から、N（時間・場所）+ まで",
+    "formation": "N（時間・場所）+ から + N（時間・場所）+ まで",
     "meaning": {
       "en": "from … to … / from … until …",
       "zhHant": "從…到…"
@@ -191,7 +191,7 @@
       "zhHant": "「から」表示起點，「まで」表示終點，時間和地點都可以用：「九時から五時まで働きます」（從九點工作到五點）、「うちから駅まで歩きます」（從家裡走到車站）。兩者可以只用其中一個，也可以直接接「です」來說明營業時間或期間，例如「銀行は三時までです」。"
     },
     "notes": {
-      "en": "Chinese 從 and 到 stand before the word, but から and まで come after it: 九時から, not ✗から九時. に marks a single point in time (九時に始まります) and へ／に a destination, while から and まで mark the two ends of a span; do not add に after まで, because 〜までに means \"by (a deadline)\", a different pattern. The から that follows a whole sentence and means \"because\" is also a separate use.",
+      "en": "に marks a single point in time (九時に始まります) and へ／に a destination, while から and まで mark the two ends of a span; do not add に after まで, because 〜までに means \"by (a deadline)\", a different pattern. The から that follows a whole sentence and means \"because\" is also a separate use.",
       "zhHant": "中文的『從』『到』放在詞的前面，日語的「から」「まで」則接在後面：「九時から」「五時まで」，不能說成「から九時」。「に」表示單一的時間點（「九時に始まります」），「から」「まで」表示一段範圍的兩端，後面不要再加「に」，因為「までに」是『在…之前（期限）』的意思，是另一個句型。另外，接在句子後面表示原因的「から」也是不同的用法。"
     },
     "keys": ["から", "まで"],
@@ -283,7 +283,7 @@
       "zhHant": "「に」接在人的後面，表示動作的對象，也就是接電話、收信、被詢問、被教導的那個人，例如「友達に電話します」（打電話給朋友）、「先生に聞きます」（問老師）。句子裡如果還有『東西』，東西用「を」：「母に手紙を書きます」（寫信給媽媽）。詢問時用「誰に」。"
     },
     "notes": {
-      "en": "English often has no preposition here (call a friend, ask the teacher, meet a friend), so learners reach for を; in Japanese the person takes に: 友達に電話します, 先生に聞きます, 友達に会います. Chinese uses several words (給, 向, 跟) where Japanese uses just に. Compare と: 友達と話します is a two-way chat, while 友達に話します is telling the friend something.",
+      "en": "English often has no preposition here (call a friend, ask the teacher, meet a friend), so learners reach for を; in Japanese the person takes に: 友達に電話します, 先生に聞きます, 友達に会います. Compare と: 友達と話します is a two-way chat, while 友達に話します is telling the friend something.",
       "zhHant": "中文會依動詞說『打電話給朋友』『向老師請教』『寫信給媽媽』，日語一律是「人＋に」。要特別注意『問老師』『見朋友』在中文裡人直接放在動詞後面，但日語要說「先生に聞きます」「友達に会います」，不能用「を」。和「と」比較：「友達と話します」是彼此交談，「友達に話します」則是把事情告訴朋友。"
     },
     "keys": ["に"],
@@ -372,7 +372,7 @@
     },
     "explanation": {
       "en": "が marks the subject of a sentence. Use it (1) when the subject is new information, for example when you report something you have just noticed or answer a who/what question: 田中さんが来ました; (2) after a question word that is the subject (誰が, 何が, どれが, never は), and in the answer to it; (3) with certain verbs such as わかります and あります, where the thing understood or possessed takes が: 日本語がわかります.",
-      "zhHant": "「が」表示句子的主語，主要用在三種情況。(1) 主語是新資訊，例如描述剛發現的事，或回答『誰、什麼』的問題：「田中さんが来ました」。(2) 疑問詞當主語時用「が」，如「誰が」「何が」「どれが」，回答時也用「が」。(3) 和「わかります」「あります」等動詞搭配，表示懂的、擁有的對象：「日本語がわかります」。"
+      "zhHant": "「が」表示句子的主語，主要用在三種情況。（1） 主語是新資訊，例如描述剛發現的事，或回答『誰、什麼』的問題：「田中さんが来ました」。（2） 疑問詞當主語時用「が」，如「誰が」「何が」「どれが」，回答時也用「が」。（3） 和「わかります」「あります」等動詞搭配，表示懂的、擁有的對象：「日本語がわかります」。"
     },
     "notes": {
       "en": "は presents a topic both speakers already have in mind, and the point of the sentence comes after it; が picks out the subject itself as the new or important part. Compare 田中さんは来ました (as for Tanaka, he came) with 田中さんが来ました (it is Tanaka who came). Typical mistakes are ✗誰は来ますか (a question word cannot be a topic) and ✗英語をわかります (correct: 英語がわかります). The が that joins two sentences and means \"but\" is a different use.",
@@ -467,7 +467,7 @@
       "zhHant": "兩者都放在句子的最後，表示說話者認為這個訊息和對方的關係。「ね」用在覺得對方也知道、也有同感的時候，用來徵求同意或確認：「明日は休みですね」（明天放假對吧）。「よ」用在覺得對方不知道或沒注意到的時候，用來告知、提醒或警告：「明日は休みですよ」（明天放假喔）。"
     },
     "notes": {
-      "en": "ね is close to Chinese 吧／呢 and よ to 喔／唷, but they cannot be swapped freely. Do not use ね for things only you can know (✗私は学生ですね when introducing yourself), and go easy on よ with teachers and superiors: said about something they obviously know, it sounds pushy. Unlike the question particle か, ね does not really ask; it expects agreement, as in the reply そうですね.",
+      "en": "ね seeks agreement and よ gives new information, so they cannot be swapped freely. Do not use ね for things only you can know (✗私は学生ですね when introducing yourself), and go easy on よ with teachers and superiors: said about something they obviously know, it sounds pushy. Unlike the question particle か, ね does not really ask; it expects agreement, as in the reply そうですね.",
       "zhHant": "「ね」接近中文的『吧』『呢』，「よ」接近『喔』『唷』，但兩者不能隨意互換。只有自己才知道的事不能用「ね」（自我介紹時不說「私は学生ですね」）；對方明明知道的事卻用「よ」，聽起來像在說教，對老師、上司要少用。和疑問的「か」不同，「ね」並不是真的在發問，而是預期對方會回答「そうですね」表示同意。"
     },
     "keys": ["ね", "よ"],

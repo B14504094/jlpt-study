@@ -16,7 +16,7 @@
         "zhHant": "第Ⅰ類動詞（五段動詞）"
       },
       "about": {
-        "en": "The largest group. The last kana of the dictionary form is always in the う row (う, く, ぐ, す, つ, ぬ, ぶ, む, る) and shifts to another row of the kana chart depending on the form: {書|か}く → {書|か}かない, {書|か}きます, {書|か}けば, {書|か}こう.",
+        "en": "The largest group. The last kana of the dictionary form is always in the う column of the kana chart (う, く, ぐ, す, つ, ぬ, ぶ, む, る) and moves along its row to another column depending on the form: {書|か}く → {書|か}かない, {書|か}きます, {書|か}けば, {書|か}こう.",
         "zhHant": "數量最多的一類。辭書形的最後一個假名一定在「う」段（「う、く、ぐ、す、つ、ぬ、ぶ、む、る」），變化時依形態改成同一行的其他段：「{書|か}く → {書|か}かない、{書|か}きます、{書|か}けば、{書|か}こう」。"
       },
       "examples": [
@@ -58,7 +58,7 @@
         "zhHant": "第Ⅱ類動詞（一段動詞）"
       },
       "about": {
-        "en": "Always ends in る, with an い-row or え-row kana before it. The stem never changes: drop る and attach the ending. {食|た}べる → {食|た}べます, {食|た}べない, {食|た}べて.",
+        "en": "Always ends in る, with an い-column or え-column kana before it. The stem never changes: drop る and attach the ending. {食|た}べる → {食|た}べます, {食|た}べない, {食|た}べて.",
         "zhHant": "一定以「る」結尾，而且「る」前面是「い」段或「え」段的假名。語幹不變，只要去掉「る」再接上語尾：「{食|た}べる → {食|た}べます、{食|た}べない、{食|た}べて」。"
       },
       "examples": [
@@ -125,21 +125,21 @@
       "zhHant": "不是以「る」結尾的動詞，都是第Ⅰ類：「{書|か}く、{飲|の}む、{話|はな}す、{買|か}う、{待|ま}つ」。"
     },
     "otherRu": {
-      "en": "A verb that ends in る with an あ-row, う-row or お-row kana before it is Group 1: {止|と}まる, {作|つく}る, {乗|の}る.",
+      "en": "A verb that ends in る with an あ-column, う-column or お-column kana before it is Group 1: {止|と}まる, {作|つく}る, {乗|の}る.",
       "zhHant": "以「る」結尾，而且「る」前面是「あ」段、「う」段或「お」段假名的動詞，是第Ⅰ類：「{止|と}まる、{作|つく}る、{乗|の}る」。"
     },
     "ieRu": {
-      "en": "A verb that ends in る with an い-row or え-row kana before it is almost always Group 2: {見|み}る, {起|お}きる, {食|た}べる, {寝|ね}る. A small number of Group 1 verbs have the same shape, such as {帰|かえ}る, {入|はい}る and {走|はし}る; they have to be memorised.",
+      "en": "A verb that ends in る with an い-column or え-column kana before it is almost always Group 2: {見|み}る, {起|お}きる, {食|た}べる, {寝|ね}る. A small number of Group 1 verbs have the same shape, such as {帰|かえ}る, {入|はい}る and {走|はし}る; they have to be memorised.",
       "zhHant": "以「る」結尾，而且「る」前面是「い」段或「え」段假名的動詞，幾乎都是第Ⅱ類：「{見|み}る、{起|お}きる、{食|た}べる、{寝|ね}る」。不過有少數第Ⅰ類動詞長得一模一樣，例如「{帰|かえ}る、{入|はい}る、{走|はし}る」，需要個別記住。"
     },
     "fromMasu": {
-      "en": "Starting from the ます-form: an え-row kana before ます means Group 2 ({食|た}べます). An い-row kana usually means Group 1 ({書|か}きます), apart from a few Group 2 verbs such as {見|み}ます, {起|お}きます, {借|か}ります, {着|き}ます, います and できます.",
-      "zhHant": "從「ます」形判斷：「ます」前面是「え」段假名的是第Ⅱ類（「{食|た}べます」）；是「い」段假名的通常是第Ⅰ類（「{書|か}きます」），但「{見|み}ます、{起|お}きます、{借|か}ります、{着|き}ます、います、できます」等少數動詞屬於第Ⅱ類。"
+      "en": "Starting from the ます-form: an え-column kana before ます means Group 2 ({食|た}べます). An い-column kana usually means Group 1 ({書|か}きます), apart from a few Group 2 verbs such as {見|み}ます, {起|お}きます, {借|か}ります, {着|き}ます, います and できます. Group 3 します and {来|き}ます also have an い-column kana before ます, but they are the two irregular verbs.",
+      "zhHant": "從「ます」形判斷：「ます」前面是「え」段假名的是第Ⅱ類（「{食|た}べます」）；是「い」段假名的通常是第Ⅰ類（「{書|か}きます」），但「{見|み}ます、{起|お}きます、{借|か}ります、{着|き}ます、います、できます」等少數動詞屬於第Ⅱ類。「します」和「{来|き}ます」的「ます」前面也是「い」段，但它們是兩個不規則動詞，屬於第Ⅲ類。"
     }
   },
   "lookalikes": {
     "intro": {
-      "en": "Some verbs end in an い-row or え-row kana + る, so they look like Group 2, but they are Group 1. Their ます-form ends in 〜ります and their て-form in 〜って.",
+      "en": "Some verbs end in an い-column or え-column kana + る, so they look like Group 2, but they are Group 1. Their ます-form ends in 〜ります and their て-form in 〜って.",
       "zhHant": "有些動詞以「い」段或「え」段假名加「る」結尾，看起來像第Ⅱ類，其實是第Ⅰ類。它們的「ます」形是「〜ります」，「て」形是「〜って」。"
     },
     "verbs": [
@@ -346,7 +346,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its い-row kana and add ます: く → きます, む → みます, る → ります.",
+          "en": "Change the final う-column kana to its い-column kana and add ます: く → きます, む → みます, る → ります.",
           "zhHant": "把語尾的「う」段假名改成「い」段，再加「ます」：「く → きます」「む → みます」「る → ります」。"
         },
         "g2": {
@@ -394,7 +394,7 @@
       },
       "rules": {
         "g1": {
-          "en": "From the ます-form: change the い-row kana before ます to its う-row kana. きます → く, みます → む, ります → る.",
+          "en": "From the ます-form: change the い-column kana before ます to its う-column kana. きます → く, みます → む, ります → る.",
           "zhHant": "從「ます」形變回來：把「ます」前面的「い」段假名改成「う」段。「きます → く」「みます → む」「ります → る」。"
         },
         "g2": {
@@ -442,7 +442,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its あ-row kana and add ない: く → かない, む → まない. A final う becomes わ: {買|か}う → {買|か}わない.",
+          "en": "Change the final う-column kana to its あ-column kana and add ない: く → かない, む → まない. A final う becomes わ: {買|か}う → {買|か}わない.",
           "zhHant": "把語尾的「う」段假名改成「あ」段，再加「ない」：「く → かない」「む → まない」。語尾是「う」時要改成「わ」：「{買|か}う → {買|か}わない」。"
         },
         "g2": {
@@ -612,7 +612,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its え-row kana and add る: く → ける, む → める, う → える.",
+          "en": "Change the final う-column kana to its え-column kana and add る: く → ける, む → める, う → える.",
           "zhHant": "把語尾的「う」段假名改成「え」段，再加「る」：「く → ける」「む → める」「う → える」。"
         },
         "g2": {
@@ -647,7 +647,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its お-row kana and add う: く → こう, む → もう, う → おう.",
+          "en": "Change the final う-column kana to its お-column kana and add う: く → こう, む → もう, う → おう.",
           "zhHant": "把語尾的「う」段假名改成「お」段，再加「う」：「く → こう」「む → もう」「う → おう」。"
         },
         "g2": {
@@ -683,7 +683,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its え-row kana and add ば: く → けば, む → めば, う → えば.",
+          "en": "Change the final う-column kana to its え-column kana and add ば: く → けば, む → めば, う → えば.",
           "zhHant": "把語尾的「う」段假名改成「え」段，再加「ば」：「く → けば」「む → めば」「う → えば」。"
         },
         "g2": {
@@ -756,7 +756,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its え-row kana: く → け, む → め, る → れ.",
+          "en": "Change the final う-column kana to its え-column kana: く → け, む → め, る → れ.",
           "zhHant": "把語尾的「う」段假名改成「え」段：「く → け」「む → め」「る → れ」。"
         },
         "g2": {
@@ -764,8 +764,8 @@
           "zhHant": "去掉語尾的「る」，加上「ろ」（書面語用「よ」）。"
         },
         "g3": {
-          "en": "Irregular: する → しろ, {来|く}る → {来|こ}い.",
-          "zhHant": "不規則：「する → しろ」、「{来|く}る → {来|こ}い」。"
+          "en": "Irregular: する → しろ (せよ in formal writing), {来|く}る → {来|こ}い.",
+          "zhHant": "不規則：「する → しろ」（書面語用「せよ」）、「{来|く}る → {来|こ}い」。"
         }
       },
       "examples": {
@@ -824,7 +824,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its あ-row kana and add れる: く → かれる, む → まれる. A final う becomes わ: {言|い}う → {言|い}われる.",
+          "en": "Change the final う-column kana to its あ-column kana and add れる: く → かれる, む → まれる. A final う becomes わ: {言|い}う → {言|い}われる.",
           "zhHant": "把語尾的「う」段假名改成「あ」段，再加「れる」：「く → かれる」「む → まれる」。語尾是「う」時要改成「わ」：「{言|い}う → {言|い}われる」。"
         },
         "g2": {
@@ -861,7 +861,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its あ-row kana and add せる: く → かせる, む → ませる. A final う becomes わ: {買|か}う → {買|か}わせる.",
+          "en": "Change the final う-column kana to its あ-column kana and add せる: く → かせる, む → ませる. A final う becomes わ: {買|か}う → {買|か}わせる.",
           "zhHant": "把語尾的「う」段假名改成「あ」段，再加「せる」：「く → かせる」「む → ませる」。語尾是「う」時要改成「わ」：「{買|か}う → {買|か}わせる」。"
         },
         "g2": {
@@ -896,7 +896,7 @@
       },
       "rules": {
         "g1": {
-          "en": "Change the final う-row kana to its あ-row kana and add される (short for せられる): く → かされる, む → まされる. Verbs ending in す keep the long form: {話|はな}す → {話|はな}させられる.",
+          "en": "Change the final う-column kana to its あ-column kana and add される (short for せられる): く → かされる, む → まされる. Verbs ending in す keep the long form: {話|はな}す → {話|はな}させられる.",
           "zhHant": "把語尾的「う」段假名改成「あ」段，再加「される」（「せられる」的縮略）：「く → かされる」「む → まされる」。語尾是「す」的動詞只用長的形態：「{話|はな}す → {話|はな}させられる」。"
         },
         "g2": {
@@ -1144,8 +1144,8 @@
           "zhHant": "「な」形容詞"
         },
         "about": {
-          "en": "Take な before a noun: {静|しず}かな{部屋|へや}. A few end in い but are still な-adjectives: きれい, {嫌|きら}い, {有名|ゆうめい}.",
-          "zhHant": "修飾名詞時加「な」：「{静|しず}かな{部屋|へや}」。有些以「い」結尾，卻仍然是「な」形容詞：「きれい、{嫌|きら}い、{有名|ゆうめい}」。"
+          "en": "Take な before a noun: {静|しず}かな{部屋|へや}. A few end in い but are still な-adjectives: きれい, {嫌|きら}い, {有名|ゆうめい}. One common exception: {同|おな}じ joins a noun directly ({同|おな}じ{本|ほん}).",
+          "zhHant": "修飾名詞時加「な」：「{静|しず}かな{部屋|へや}」。有些以「い」結尾，卻仍然是「な」形容詞：「きれい、{嫌|きら}い、{有名|ゆうめい}」。常見的例外：「{同|おな}じ」直接接名詞（「{同|おな}じ{本|ほん}」），不加「な」。"
         },
         "example": {
           "word": "静か",

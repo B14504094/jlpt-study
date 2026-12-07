@@ -199,7 +199,12 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
         return fromPoints(n, (p) => (p.order.length ? grammarOrderQuestion(p, pick(p.order), rng) : undefined))
       case 'usage': {
         const byId = new Map(vocab.map((v) => [v.id, v]))
-        return sample(checkpoint?.usage ?? [], n, rng).map((u) => usageQuestion(u, byId.get(u.word), rng))
+        // A word that already has a question in this exam is not asked again.
+        const fresh = (checkpoint?.usage ?? []).filter((u) => !usedWords.has(u.word))
+        return sample(fresh, n, rng).map((u) => {
+          usedWords.add(u.word)
+          return usageQuestion(u, byId.get(u.word), rng)
+        })
       }
       case 'wordFormation':
         return sample(checkpoint?.wordFormation ?? [], n, rng).map((w) => wordFormationQuestion(w, rng))

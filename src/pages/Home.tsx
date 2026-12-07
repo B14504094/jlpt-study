@@ -93,6 +93,7 @@ export function HomePage() {
 
   return (
     <div>
+      <h1 className="sr-only">{t('app.name')}</h1>
       <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">{t('app.tagline')}</p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         <Stat testid="stat-streak" icon={<FlameIcon className="text-amber-500" />} value={currentStreak(days)} label={t('home.streak')} />

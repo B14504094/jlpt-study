@@ -93,7 +93,7 @@ const missing = expected.filter((id) => !names.includes(id))
 // ---------- ids and flat list ----------
 const SEV: Sev[] = ['critical', 'major', 'minor']
 const levelRank = (l: string) => (l === 'all' ? 9 : LEVELS.indexOf(l as any))
-interface Flat extends F { id: string; row: string; rowLabel: string; lv: string; unit: string; unverified: boolean; fixedIn?: string }
+interface Flat extends F { id: string; row: string; rowLabel: string; lv: string; unit: string; unverified: boolean; fixedIn?: string; skipped?: string }
 const flat: Flat[] = []
 for (const sev of SEV) {
   const list = loaded
@@ -105,13 +105,17 @@ for (const sev of SEV) {
   })
 }
 // Findings fixed since the review: { id: { fixed: 'Batch 2', location: start of the location, to catch shifted ids } }.
+// A minor finding left open on purpose has { skipped: 'reason' } instead of fixed.
 const fixedFile = join(ROOT, 'scripts/review/fixed.json')
-const fixedList: Record<string, { fixed: string; location: string }> = existsSync(fixedFile) ? readJson(fixedFile) : {}
+const fixedList: Record<string, { fixed?: string; skipped?: string; location: string }> = existsSync(fixedFile) ? readJson(fixedFile) : {}
 for (const [id, fx] of Object.entries(fixedList)) {
   const f = flat.find((x) => x.id === id)
   if (!f || !f.location.startsWith(fx.location)) throw new Error(`fixed.json: ${id} is not ${fx.location} (ids moved?)`)
-  f.status = 'fixed'
-  f.fixedIn = fx.fixed
+  if (fx.skipped) f.skipped = fx.skipped
+  else {
+    f.status = 'fixed'
+    f.fixedIn = fx.fixed
+  }
 }
 const count = (sev: Sev, pred: (f: Flat) => boolean = () => true) => flat.filter((f) => f.severity === sev && pred(f)).length
 
@@ -149,7 +153,8 @@ lines.push(note('intro'))
 lines.push('## Summary', '')
 lines.push(`**${count('critical')} critical, ${count('major')} major, ${count('minor')} minor findings.**`, '')
 const fixedN = (sev: Sev) => count(sev, (f) => f.status === 'fixed')
-if (Object.keys(fixedList).length) lines.push(`Fixed so far (ticked below): ${fixedN('critical')} critical, ${fixedN('major')} major, ${fixedN('minor')} minor.`, '')
+const skippedN = flat.filter((f) => f.skipped).length
+if (Object.keys(fixedList).length) lines.push(`Fixed so far (ticked below): ${fixedN('critical')} critical, ${fixedN('major')} major, ${fixedN('minor')} minor.${skippedN ? ` ${skippedN} minor findings are left open on purpose (reason given).` : ''}`, '')
 const unv = flat.filter((f) => f.unverified).length
 if (unv) lines.push(`${unv} of the critical and major findings have not had their second check (marked ⚠ below).`, '')
 lines.push('| Module | Level | Items checked | Issues found | Error rate | Verdict |', '|---|---|---|---|---|---|', ...tableRows, '')
@@ -177,6 +182,7 @@ for (const sev of SEV) {
     lines.push(`  - Fix: ${esc(f.fix)}`)
     if (sev !== 'minor' && f.verifyNote) lines.push(`  - Second check${f.was ? ` (was ${f.was})` : ''}: ${esc(f.verifyNote)}`)
     if (f.fixedIn) lines.push(`  - Fixed: ${f.fixedIn}.`)
+    if (f.skipped) lines.push(`  - Left open: ${esc(f.skipped)}`)
   }
   lines.push('')
 }

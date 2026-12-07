@@ -550,5 +550,2073 @@
   "M-108": {
     "fixed": "Batch 4",
     "location": "src/components/Loc.tsx withJapanese() › "
+  },
+  "m-001": {
+    "skipped": "Second opinion is wrong: お皿 is N5 vocab (n5-v-0108 in src/data/vocab/n5.json), so the item is fine.",
+    "location": "content/grammar/n5/lesson-06.json › n5-g"
+  },
+  "m-002": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-10.json › n5-g"
+  },
+  "m-003": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-13.json › n5-g"
+  },
+  "m-004": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-13.json › n5-g"
+  },
+  "m-005": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-12.json › n5-g"
+  },
+  "m-006": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-14.json › n5-g"
+  },
+  "m-007": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-14.json › n5-g"
+  },
+  "m-008": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-01.json › n4-g"
+  },
+  "m-009": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-03.json › n4-g"
+  },
+  "m-010": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-05.json › n4-g"
+  },
+  "m-011": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-06.json › n4-g"
+  },
+  "m-012": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-06.json › n4-g"
+  },
+  "m-013": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-04.json › n4-g"
+  },
+  "m-014": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-06.json › n4-g"
+  },
+  "m-015": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-04.json › n4-g"
+  },
+  "m-016": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-07.json › n4-g"
+  },
+  "m-017": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-10.json › n4-g"
+  },
+  "m-018": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-09.json › n4-g"
+  },
+  "m-019": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-09.json › n4-g"
+  },
+  "m-020": {
+    "skipped": "会社を相談せずに is not natural Japanese (相談 takes に/について), so the second order is not a real alternative; changing would also weaken the ずに drill.",
+    "location": "content/grammar/n4/lesson-12.json › n4-g"
+  },
+  "m-021": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-12.json › n4-g"
+  },
+  "m-022": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-15.json › n4-g"
+  },
+  "m-023": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4/lesson-16.json › n4-g"
+  },
+  "m-024": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-03.json › n3-g"
+  },
+  "m-025": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-01.json › n3-g"
+  },
+  "m-026": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-04.json › n3-g"
+  },
+  "m-027": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-06.json › n3-g"
+  },
+  "m-028": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-06.json › n3-g"
+  },
+  "m-029": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-08.json › n3-g"
+  },
+  "m-030": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-08.json › n3-g"
+  },
+  "m-031": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-13.json › n3-g"
+  },
+  "m-032": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-14.json › n3-g"
+  },
+  "m-033": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-14.json › n3-g"
+  },
+  "m-034": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3/lesson-17.json › n3-g"
+  },
+  "m-035": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-01.json › n2-g"
+  },
+  "m-036": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-03.json › n2-g"
+  },
+  "m-037": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-03.json › n2-g"
+  },
+  "m-038": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-03.json › n2-g"
+  },
+  "m-039": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-05.json › n2-g"
+  },
+  "m-040": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-07.json › n2-g"
+  },
+  "m-041": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-07.json › n2-g"
+  },
+  "m-042": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-07.json › n2-g"
+  },
+  "m-043": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-09.json › n2-g"
+  },
+  "m-044": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-09.json › n2-g"
+  },
+  "m-045": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-10.json › n2-g"
+  },
+  "m-046": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-10.json › n2-g"
+  },
+  "m-047": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-10.json › n2-g"
+  },
+  "m-048": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-11.json › n2-g"
+  },
+  "m-049": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-11.json › n2-g"
+  },
+  "m-050": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-11.json › n2-g"
+  },
+  "m-051": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "content/grammar/n2/lesson-12.json › n2-g"
+  },
+  "m-052": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-13.json › n2-g"
+  },
+  "m-053": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-14.json › n2-g"
+  },
+  "m-054": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-14.json › n2-g"
+  },
+  "m-055": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-16.json › n2-g"
+  },
+  "m-056": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-17.json › n2-g"
+  },
+  "m-057": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-17.json › n2-g"
+  },
+  "m-058": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-18.json › n2-g"
+  },
+  "m-059": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-18.json › n2-g"
+  },
+  "m-060": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-01.json › n1-g"
+  },
+  "m-061": {
+    "skipped": "Site rule (and test M-108) writes Chinese quoted inside Chinese with 『』; the existing 『發生什麼事了？』 is correct. Edit reverted.",
+    "location": "content/grammar/n1/lesson-01.json › n1-g"
+  },
+  "m-062": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-03.json › n1-g"
+  },
+  "m-063": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-04.json › n1-g"
+  },
+  "m-064": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-03.json › n1-g"
+  },
+  "m-065": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-03.json › n1-g"
+  },
+  "m-066": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-05.json › n1-g"
+  },
+  "m-067": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-06.json › n1-g"
+  },
+  "m-068": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-08.json › n1-g"
+  },
+  "m-069": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-09.json › n1-g"
+  },
+  "m-070": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-14.json › n1-g"
+  },
+  "m-071": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-13.json › n1-g"
+  },
+  "m-072": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-14.json › n1-g"
+  },
+  "m-073": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-16.json › n1-g"
+  },
+  "m-074": {
+    "fixed": "Step 2",
+    "location": "content/topics/ending-particles/n5.json "
+  },
+  "m-075": {
+    "fixed": "Step 2",
+    "location": "content/topics/keigo/n5.json › family-wo"
+  },
+  "m-076": {
+    "fixed": "Step 2",
+    "location": "content/topics/kosoado/n5.json › kochira"
+  },
+  "m-077": {
+    "fixed": "Step 2",
+    "location": "content/topics/kosoado/n5.json › kochira"
+  },
+  "m-078": {
+    "fixed": "Step 2",
+    "location": "content/topics/kosoado/n5.json › sou-des"
+  },
+  "m-079": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n5.json › ni-us"
+  },
+  "m-080": {
+    "fixed": "Step 2",
+    "location": "content/topics/pronunciation/n5.json › p"
+  },
+  "m-081": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n5.json › ka-or"
+  },
+  "m-082": {
+    "fixed": "Step 2",
+    "location": "content/topics/pronunciation/n5.json › s"
+  },
+  "m-083": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n5.json › wo-ob"
+  },
+  "m-084": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n5.json › time-s"
+  },
+  "m-085": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "m-086": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "m-087": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n5.json › tw"
+  },
+  "m-088": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "m-089": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n5.json › n5"
+  },
+  "m-090": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n4.json › n4-"
+  },
+  "m-091": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n4.json › n4-"
+  },
+  "m-092": {
+    "fixed": "Step 2",
+    "location": "content/topics/conjunctions/n4.json › re"
+  },
+  "m-093": {
+    "fixed": "Step 2",
+    "location": "content/topics/conjunctions/n4.json › n4"
+  },
+  "m-094": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n4.json › mee"
+  },
+  "m-095": {
+    "fixed": "Step 2",
+    "location": "content/topics/kosoado/n4.json › kou-sou"
+  },
+  "m-096": {
+    "fixed": "Step 2",
+    "location": "content/topics/kosoado/n4.json › n4-q-ko"
+  },
+  "m-097": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n4.json › other"
+  },
+  "m-098": {
+    "fixed": "Step 2",
+    "location": "content/topics/onomatopoeia/n4.json › bo"
+  },
+  "m-099": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n4.json › animal"
+  },
+  "m-100": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n4.json › made-"
+  },
+  "m-101": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n4.json › shared"
+  },
+  "m-102": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n4.json › ar"
+  },
+  "m-103": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n3.json › n3-"
+  },
+  "m-104": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n3.json › fin"
+  },
+  "m-105": {
+    "fixed": "Step 2",
+    "location": "content/topics/giving-receiving/n3.json "
+  },
+  "m-106": {
+    "fixed": "Step 2",
+    "location": "content/topics/giving-receiving/n3.json "
+  },
+  "m-107": {
+    "fixed": "Step 2",
+    "location": "content/topics/giving-receiving/n3.json "
+  },
+  "m-108": {
+    "fixed": "Step 2",
+    "location": "content/topics/giving-receiving/n3.json "
+  },
+  "m-109": {
+    "fixed": "Step 2",
+    "location": "content/topics/keigo/n3.json › sasete-it"
+  },
+  "m-110": {
+    "fixed": "Step 2",
+    "location": "content/topics/keigo/n3.json › sasete-it"
+  },
+  "m-111": {
+    "fixed": "Step 2",
+    "location": "content/topics/keigo/n3.json › phone-ema"
+  },
+  "m-112": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n3.json › more-"
+  },
+  "m-113": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n3.json › n3-q-"
+  },
+  "m-114": {
+    "fixed": "Step 2",
+    "location": "content/topics/onomatopoeia/n3.json › n3"
+  },
+  "m-115": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n3.json › nado-"
+  },
+  "m-116": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n3.json › differ"
+  },
+  "m-117": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n3.json › n3-q-p"
+  },
+  "m-118": {
+    "fixed": "Step 2",
+    "location": "content/topics/transitivity/n3.json › en"
+  },
+  "m-119": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n2.json › n2-"
+  },
+  "m-120": {
+    "fixed": "Step 2",
+    "location": "content/topics/casual/n2.json › n2-q-cas"
+  },
+  "m-121": {
+    "fixed": "Step 2",
+    "location": "content/topics/conjunctions/n2.json › si"
+  },
+  "m-122": {
+    "fixed": "Step 2",
+    "location": "content/topics/conjunctions/n2.json › ge"
+  },
+  "m-123": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n2.json › n2-q-"
+  },
+  "m-124": {
+    "fixed": "Step 2",
+    "location": "content/topics/keigo/n2.json › business-"
+  },
+  "m-125": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n2.json › forma"
+  },
+  "m-126": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n2.json › parti"
+  },
+  "m-127": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n2.json › to-or"
+  },
+  "m-128": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n2.json › n2-q-p"
+  },
+  "m-129": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n2.json › people"
+  },
+  "m-130": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n2.json › half-a"
+  },
+  "m-131": {
+    "fixed": "Step 2",
+    "location": "content/topics/confusables/n1.json › sys"
+  },
+  "m-132": {
+    "fixed": "Step 2",
+    "location": "content/topics/onomatopoeia/n1.json › to"
+  },
+  "m-133": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n1.json › n1-q-"
+  },
+  "m-134": {
+    "fixed": "Step 2",
+    "location": "content/topics/loanwords/n1.json › offic"
+  },
+  "m-135": {
+    "fixed": "Step 2",
+    "location": "content/topics/proverbs/n1.json › kanbun"
+  },
+  "m-136": {
+    "fixed": "Step 2",
+    "location": "content/topics/particles/n1.json › class"
+  },
+  "m-137": {
+    "fixed": "Step 2",
+    "location": "content/topics/yojijukugo/n1.json › yoji"
+  },
+  "m-138": {
+    "fixed": "Step 2",
+    "location": "content/topics/yojijukugo/n1.json › yoji"
+  },
+  "m-139": {
+    "fixed": "Step 2",
+    "location": "content/topics/yojijukugo/n1.json › yoji"
+  },
+  "m-140": {
+    "fixed": "Step 2",
+    "location": "content/reading/n5/cloze-01.json › n5-cz"
+  },
+  "m-141": {
+    "fixed": "Step 2",
+    "location": "content/reading/n4/cloze-01.json › n4-cz"
+  },
+  "m-142": {
+    "fixed": "Step 2",
+    "location": "content/reading/n4/passages-01.json › n4"
+  },
+  "m-143": {
+    "fixed": "Step 2",
+    "location": "content/reading/n4/passages-01.json › n4"
+  },
+  "m-144": {
+    "fixed": "Step 2",
+    "location": "content/reading/n4/passages-01.json › n4"
+  },
+  "m-145": {
+    "fixed": "Step 2",
+    "location": "content/reading/n3/passages-02.json › n3"
+  },
+  "m-146": {
+    "fixed": "Step 2",
+    "location": "content/reading/n2/cloze-01.json › n2-cz"
+  },
+  "m-147": {
+    "fixed": "Step 2",
+    "location": "content/reading/n2/passages-02.json › n2"
+  },
+  "m-148": {
+    "fixed": "Step 2",
+    "location": "content/reading/n1/cloze-01.json › n1-cz"
+  },
+  "m-149": {
+    "fixed": "Step 2",
+    "location": "content/reading/n1/passages-02.json › n1"
+  },
+  "m-150": {
+    "fixed": "Step 2",
+    "location": "content/listening/n5/point-01.json › n5-"
+  },
+  "m-151": {
+    "fixed": "Step 2",
+    "location": "content/listening/n5/point-01.json › n5-"
+  },
+  "m-152": {
+    "fixed": "Step 2",
+    "location": "content/listening/n4/quick-01.json › n4-"
+  },
+  "m-153": {
+    "fixed": "Step 2",
+    "location": "content/listening/n4/utterance-01.json ›"
+  },
+  "m-154": {
+    "fixed": "Step 2",
+    "location": "content/listening/n4/utterance-01.json ›"
+  },
+  "m-155": {
+    "fixed": "Step 2",
+    "location": "content/listening/n3/point-01.json › n3-"
+  },
+  "m-156": {
+    "fixed": "Step 2",
+    "location": "content/listening/n3/summary-01.json › n"
+  },
+  "m-157": {
+    "skipped": "Chinese quoted inside Chinese must use 『』 (test M-108), so the existing 『便利商店的歷史』 stays",
+    "location": "content/listening/n3/task-01.json › n3-l"
+  },
+  "m-158": {
+    "fixed": "Step 2",
+    "location": "content/listening/n2/point-01.json › n2-"
+  },
+  "m-159": {
+    "fixed": "Step 2",
+    "location": "content/listening/n2/quick-01.json › n2-"
+  },
+  "m-160": {
+    "fixed": "Step 2",
+    "location": "content/listening/n2/task-01.json › n2-l"
+  },
+  "m-161": {
+    "fixed": "Step 2",
+    "location": "content/listening/n1/integrated-01.json "
+  },
+  "m-162": {
+    "fixed": "Step 2",
+    "location": "content/listening/n1/integrated-01.json "
+  },
+  "m-163": {
+    "fixed": "Step 2",
+    "location": "content/listening/n1/summary-01.json › n"
+  },
+  "m-164": {
+    "fixed": "Step 2",
+    "location": "content/listening/n1/task-01.json › n1-l"
+  },
+  "m-165": {
+    "fixed": "Step 2",
+    "location": "content/listening/n1/task-01.json › n1-l"
+  },
+  "m-166": {
+    "skipped": "remark only: お皿 is a very common beginner word and shown with furigana",
+    "location": "content/checkpoint/n5.json › n5-p-011 › "
+  },
+  "m-167": {
+    "skipped": "remark only: お弁当 is a very common beginner word and shown with furigana",
+    "location": "content/checkpoint/n5.json › n5-r-002 › "
+  },
+  "m-168": {
+    "fixed": "Step 2",
+    "location": "content/checkpoint/n5.json › n5-r-001 › "
+  },
+  "m-169": {
+    "fixed": "Step 2",
+    "location": "content/checkpoint/n4.json › n4-u-013 › "
+  },
+  "m-170": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "content/vocab/n5/done/batch-11.json › n5"
+  },
+  "m-171": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n4/done/batch-01.json › n4"
+  },
+  "m-172": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-07.json › n3"
+  },
+  "m-173": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-05.json › n3"
+  },
+  "m-174": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-15.json › n3"
+  },
+  "m-175": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-17.json › n3"
+  },
+  "m-176": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-16.json › n3"
+  },
+  "m-177": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/done/batch-26.json › n3"
+  },
+  "m-178": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n2/done/batch-01.json › n2"
+  },
+  "m-179": {
+    "skipped": "optional; the entry note already explains 製作 vs 制作",
+    "location": "content/vocab/n2/done/batch-16.json › n2"
+  },
+  "m-180": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-14.json › n1"
+  },
+  "m-181": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-12.json › n1"
+  },
+  "m-182": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-01.json › n1"
+  },
+  "m-183": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-31.json › n1"
+  },
+  "m-184": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-16.json › n1"
+  },
+  "m-185": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n1/done/batch-14.json › n1"
+  },
+  "m-186": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n5/notes.json › n5-k-061 ›"
+  },
+  "m-187": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n5/notes.json › falseFrien"
+  },
+  "m-188": {
+    "skipped": "no word at N3 or easier uses メイ (共鳴 and 悲鳴 are N1), and the notes list only taught readings",
+    "location": "content/kanji/n3/notes.json › n3-k-349 ("
+  },
+  "m-189": {
+    "skipped": "no taught word uses オウ",
+    "location": "content/kanji/n3/notes.json › n3-k-275 ("
+  },
+  "m-190": {
+    "skipped": "only the N1 word 成り立つ uses な.る; taught words use セイ",
+    "location": "content/kanji/n3/notes.json › n3-k-035 ("
+  },
+  "m-191": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-316 ("
+  },
+  "m-192": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-182 ("
+  },
+  "m-193": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › falseFrien"
+  },
+  "m-194": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-095 ›"
+  },
+  "m-195": {
+    "skipped": "晴天 and 快晴 are above N3, so セイ is not taught here",
+    "location": "content/kanji/n3/notes.json › n3-k-322 ›"
+  },
+  "m-196": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-294 ›"
+  },
+  "m-197": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-233 ›"
+  },
+  "m-198": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-227 ›"
+  },
+  "m-199": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-039 ›"
+  },
+  "m-200": {
+    "skipped": "words with キョ (住居 etc.) are N2 or N1, not taught at N3",
+    "location": "content/kanji/n3/notes.json › n3-k-285 ›"
+  },
+  "m-201": {
+    "skipped": "words with ガン (念願, 願書) are N1",
+    "location": "content/kanji/n3/notes.json › n3-k-299 ›"
+  },
+  "m-202": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n3/notes.json › n3-k-069 ›"
+  },
+  "m-203": {
+    "skipped": "words with ハイ (背景, 背後) are N1",
+    "location": "content/kanji/n3/notes.json › n3-k-252 ›"
+  },
+  "m-204": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n2/notes.json › 辛 › note"
+  },
+  "m-205": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n2/notes.json › 肌 › note"
+  },
+  "m-206": {
+    "skipped": "only the N5 word 卵 (たまご) is taught; ラン has no word",
+    "location": "content/kanji/n2/notes.json › 卵 › on"
+  },
+  "m-207": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n2/notes.json › 著 › kun"
+  },
+  "m-208": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n1/notes.json › n1-k-501 ›"
+  },
+  "m-209": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n1/notes.json › falseFrien"
+  },
+  "m-210": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n1/notes.json › n1-k-1117 "
+  },
+  "m-211": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n1/notes.json › n1-k-775 ›"
+  },
+  "m-212": {
+    "fixed": "Step 2",
+    "location": "content/reading/n1 n1-rd-001; content/re"
+  },
+  "m-213": {
+    "fixed": "Step 2",
+    "location": "content/listening/n2 › n2-ls-018 ({二か月|に"
+  },
+  "m-214": {
+    "skipped": "spans topics, grammar and src/i18n outside my files; needs an owner-wide style decision",
+    "location": "content/ and src/i18n/en.json"
+  },
+  "m-215": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1 › n1-g-019, n1-g-021,"
+  },
+  "m-216": {
+    "skipped": "28 groups would need about 50 new example sentences; low learner impact",
+    "location": "28 example sentences used by more than o"
+  },
+  "m-217": {
+    "skipped": "Unused interface strings: no learner sees them (code tidy-up).",
+    "location": "src/i18n/en.json, zh-Hant.json"
+  },
+  "m-218": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json › search.placehold"
+  },
+  "m-219": {
+    "fixed": "Step 2",
+    "location": "content/conjugation/reference.json › Eng"
+  },
+  "m-220": {
+    "fixed": "Step 2",
+    "location": "content/vocab/n3/base.json › n3-v-2073 供"
+  },
+  "m-221": {
+    "fixed": "Step 2",
+    "location": "src/lib/conjDrill.ts › conjTypeQuestion "
+  },
+  "m-222": {
+    "fixed": "Step 2",
+    "location": "src/lib/conjDrill.ts › distractors / wro"
+  },
+  "m-223": {
+    "fixed": "Step 2",
+    "location": "content/conjugation/reference.json › for"
+  },
+  "m-224": {
+    "fixed": "Step 2",
+    "location": "src/i18n/en.json › conj.form.ba, conj.fo"
+  },
+  "m-225": {
+    "fixed": "Step 2",
+    "location": "content/conjugation/reference.json › adj"
+  },
+  "m-226": {
+    "fixed": "Step 2",
+    "location": "src/store/progress.ts answer() is the on"
+  },
+  "m-227": {
+    "skipped": "SRS tuning policy (grade 2 for wrong, no penalty for new cards, grade 5 for typed): existing tests lock grade 4/1 and lapses; left for a deliberate decision.",
+    "location": "src/lib/srs.ts review() / gradeFromAnswe"
+  },
+  "m-228": {
+    "fixed": "Step 2",
+    "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
+  },
+  "m-229": {
+    "fixed": "Step 2",
+    "location": "src/lib/checkpoint.ts buildCheckpoint();"
+  },
+  "m-230": {
+    "fixed": "Step 2",
+    "location": "src/lib/kanjiDrill.ts buildKanjiSession("
+  },
+  "m-231": {
+    "fixed": "Step 2",
+    "location": "src/lib/streak.ts longestStreak() (`Math"
+  },
+  "m-232": {
+    "fixed": "Step 2",
+    "location": "src/lib/path.ts stepProgress() (finished"
+  },
+  "m-233": {
+    "fixed": "Step 2",
+    "location": "src/components/Test.tsx line 45 (`setInt"
+  },
+  "m-234": {
+    "fixed": "Step 2",
+    "location": "src/lib/backup.ts ExportSchema (cardSche"
+  },
+  "m-235": {
+    "fixed": "Step 2",
+    "location": "content/guide/guide.json › itemTypes[ort"
+  },
+  "m-236": {
+    "skipped": "Chinese quoted inside Chinese uses 『』 on this site (rule M-108); 「」 is kept for Japanese.",
+    "location": "content/guide/guide.json › itemTypes[rea"
+  },
+  "m-237": {
+    "skipped": "Chinese quoted inside Chinese uses 『』 on this site (rule M-108); 「」 is kept for Japanese.",
+    "location": "content/guide/guide.json › general[1].bo"
+  },
+  "m-238": {
+    "fixed": "Step 2",
+    "location": "src/i18n/en.json › kana.mode.type.about"
+  },
+  "m-239": {
+    "fixed": "Step 2",
+    "location": "content/path/n5.json › stage daily-life "
+  },
+  "m-240": {
+    "fixed": "Step 2",
+    "location": "content/path/n5.json › stage daily-life "
+  },
+  "m-241": {
+    "fixed": "Step 2",
+    "location": "content/path/n5.json › stages start / nu"
+  },
+  "m-242": {
+    "skipped": "Chinese words quoted in Chinese use 『』 by the site rule (M-108); the current text is correct",
+    "location": "content/path/n5.json › stage first-steps"
+  },
+  "m-243": {
+    "fixed": "Step 2",
+    "location": "content/path/n4.json, n3.json, n2.json, "
+  },
+  "m-244": {
+    "fixed": "Step 2",
+    "location": "content/path/n4.json, n3.json, n2.json, "
+  },
+  "m-245": {
+    "fixed": "Step 2",
+    "location": "content/path/n4.json, n3.json, n2.json, "
+  },
+  "m-246": {
+    "fixed": "Step 2",
+    "location": "content/path/n4.json › stages lesson-3, "
+  },
+  "m-247": {
+    "fixed": "Step 2",
+    "location": "content/path/n4.json › stage lesson-9 › "
+  },
+  "m-248": {
+    "fixed": "Step 2",
+    "location": "content/path/n2.json › stages lesson-3 a"
+  },
+  "m-249": {
+    "fixed": "Step 2",
+    "location": "src/pages/Path.tsx:39"
+  },
+  "m-250": {
+    "fixed": "Step 2",
+    "location": "src/lib/path.ts:70-73 and src/pages/Skil"
+  },
+  "m-251": {
+    "fixed": "Step 2",
+    "location": "src/i18n/en.json:605 (path.complete)"
+  },
+  "m-252": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json › path.complete"
+  },
+  "m-253": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json › q.wordFormation,"
+  },
+  "m-254": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json › kana.mode.pick.a"
+  },
+  "m-255": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json › mock.addMistakes"
+  },
+  "m-256": {
+    "fixed": "Step 2",
+    "location": "#/learn (core topics list) › zh-Hant-lig"
+  },
+  "m-258": {
+    "fixed": "Step 2",
+    "location": "#/level/N5 › en-light-375, en-dark-375 ›"
+  },
+  "m-259": {
+    "skipped": "optional wide-screen redesign",
+    "location": "all main pages › zh-Hant-light-1280, en-"
+  },
+  "m-260": {
+    "fixed": "Step 2",
+    "location": "#/level/N5?tab=listening › en-light-375,"
+  },
+  "m-261": {
+    "fixed": "Step 2",
+    "location": "#/level/N5?tab=kanji (confusable kanji d"
+  },
+  "m-262": {
+    "fixed": "Step 2",
+    "location": "#/level/N4?tab=kanji (same on 014, 015, "
+  },
+  "m-263": {
+    "fixed": "Step 2",
+    "location": "#/level/N3?tab=listening and N2 tabs › e"
+  },
+  "m-264": {
+    "fixed": "Step 2",
+    "location": "#/level/N3?tab=reading and all level pag"
+  },
+  "m-265": {
+    "fixed": "Step 2",
+    "location": "#/level/N3?tab=reading, N3 listening, N2"
+  },
+  "m-266": {
+    "fixed": "Step 2",
+    "location": "#/level/N2?tab=listening, N1 tabs (025-0"
+  },
+  "m-267": {
+    "fixed": "Step 2",
+    "location": "#/level/N1?tab=reading, ?tab=listening, "
+  },
+  "m-268": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/vocab/1 and #/level/N5/vocab/"
+  },
+  "m-269": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/vocab/7 (furigana always) › a"
+  },
+  "m-270": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/vocab/1 and /vocab/7, /level/"
+  },
+  "m-271": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n1-g-001 (example sentences) ›"
+  },
+  "m-272": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n3-g-001 and #/grammar/n1-g-00"
+  },
+  "m-273": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/grammar/1 (first row) › zh-Ha"
+  },
+  "m-274": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/grammar/{1} (bottom 'Next les"
+  },
+  "m-275": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/grammar/n5-g-010, #/grammar/n3-g-001, "
+  },
+  "m-276": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n3-g-001 (Formation box, Expla"
+  },
+  "m-277": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n5-g-010 (third example) › zh-"
+  },
+  "m-278": {
+    "fixed": "Step 2",
+    "location": "#/level/N1/grammar/1 (row 〜そばから) › en-li"
+  },
+  "m-279": {
+    "fixed": "Step 2",
+    "location": "#/kanji/n1-k-010 (stroke order), also 04"
+  },
+  "m-280": {
+    "fixed": "Step 2",
+    "location": "#/kanji/n5-k-021 and #/kanji/n1-k-010 (s"
+  },
+  "m-281": {
+    "fixed": "Step 2",
+    "location": "#/level/N1/kanji/1 (card for 製) › en-lig"
+  },
+  "m-282": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/kanji/1 (and every kanji less"
+  },
+  "m-283": {
+    "fixed": "Step 2",
+    "location": "#/level/N1/kanji/1 (card for 株) › zh-Han"
+  },
+  "m-284": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0048 and #/kanji/n5-k-021 (w"
+  },
+  "m-285": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0048 (conjugation note and e"
+  },
+  "m-286": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0070 and #/word/n5-v-0048 (c"
+  },
+  "m-287": {
+    "skipped": "The site writes the verb classes as 第Ⅰ/Ⅱ/Ⅲ類 everywhere (rule M-042), matching the grammar notes.",
+    "location": "#/word/n5-v-0070 and #/word/n5-v-0048 › "
+  },
+  "m-288": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0048 (conjugation table) › z"
+  },
+  "m-289": {
+    "fixed": "Step 2",
+    "location": "#/kanji/n1-k-010 (Japanese vs Chinese no"
+  },
+  "m-290": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0061 (noun, no conjugation) "
+  },
+  "m-291": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0239 (conjugation table) › z"
+  },
+  "m-292": {
+    "fixed": "Step 2",
+    "location": "#/word/n5-v-0239 and #/word/n5-v-0061 (w"
+  },
+  "m-293": {
+    "fixed": "Step 2",
+    "location": "#/reading/n5-rd-005 (before answering) ›"
+  },
+  "m-294": {
+    "fixed": "Step 2",
+    "location": "#/reading/n5-rd-001 and #/reading/n5-rd-"
+  },
+  "m-295": {
+    "skipped": "Rule M-108 keeps 『』 for Chinese inside Chinese; the Chinese label follows the official JLPT format name.",
+    "location": "#/level/N2/reading/thematic › zh-Hant-li"
+  },
+  "m-296": {
+    "fixed": "Step 2",
+    "location": "#/reading/n5-rd-001 and #/reading/n5-rd-"
+  },
+  "m-297": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/reading/n5-rd-008 (notice table) › zh-"
+  },
+  "m-298": {
+    "fixed": "Step 2",
+    "location": "#/reading/* (question label) › en-light-"
+  },
+  "m-299": {
+    "fixed": "Step 2",
+    "location": "#/reading/n2-rd-011, n3-rd-011, n2-rd-01"
+  },
+  "m-300": {
+    "fixed": "Step 2",
+    "location": "#/reading/n5-rd-001 › zh-Hant-light-375,"
+  },
+  "m-301": {
+    "fixed": "Step 2",
+    "location": "#/reading/n5-rd-001 › zh-Hant-light-375 "
+  },
+  "m-302": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/listening/task › en-light-375"
+  },
+  "m-303": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/listening/quick › zh-Hant-lig"
+  },
+  "m-304": {
+    "fixed": "Step 2",
+    "location": "#/listening/n5-ls-001 (and 075 to 078), "
+  },
+  "m-305": {
+    "fixed": "Step 2",
+    "location": "#/listening/n3-ls-017 (and 077, 078), hi"
+  },
+  "m-306": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N2/listening/integrated › en-lig"
+  },
+  "m-307": {
+    "fixed": "Step 2",
+    "location": "#/kana (detail dialog あ) › all 12 varian"
+  },
+  "m-308": {
+    "fixed": "Step 2",
+    "location": "#/listening/n5-ls-001 (answered) › zh-Ha"
+  },
+  "m-309": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/listening/n5-ls-001 (answered) › zh-Ha"
+  },
+  "m-310": {
+    "fixed": "Step 2",
+    "location": "#/listening/n5-ls-001 (transcript open) "
+  },
+  "m-311": {
+    "fixed": "Step 2",
+    "location": "#/kana (katakana tab) › zh-Hant-light-76"
+  },
+  "m-312": {
+    "fixed": "Step 2",
+    "location": "#/kana (katakana tab) › all 12 variants "
+  },
+  "m-313": {
+    "fixed": "Step 2",
+    "location": "#/kana › zh-Hant-light-768, zh-Hant-dark"
+  },
+  "m-314": {
+    "fixed": "Step 2",
+    "location": "#/kana (detail dialog きゃ) › zh-Hant-ligh"
+  },
+  "m-315": {
+    "fixed": "Step 2",
+    "location": "#/kana/drill (setup) › zh-Hant-light-375"
+  },
+  "m-316": {
+    "fixed": "Step 2",
+    "location": "#/kana/drill (setup) › zh-Hant-light-375"
+  },
+  "m-317": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/kana/test (question 1) › zh-Hant-light"
+  },
+  "m-318": {
+    "fixed": "Step 2",
+    "location": "#/topic/pronunciation?level=N5 (tables i"
+  },
+  "m-319": {
+    "fixed": "Step 2",
+    "location": "#/topic/pronunciation?level=N5 (tables) "
+  },
+  "m-320": {
+    "fixed": "Step 2",
+    "location": "#/topic/numbers?level=N5 (paragraphs wit"
+  },
+  "m-321": {
+    "fixed": "Step 2",
+    "location": "#/topic/pronunciation?level=N5 scrolled "
+  },
+  "m-322": {
+    "fixed": "Step 2",
+    "location": "#/topic/keigo?level=N1 (section 6 phrase"
+  },
+  "m-323": {
+    "fixed": "Step 2",
+    "location": "#/topic/keigo?level=N5 (table 4 family w"
+  },
+  "m-324": {
+    "fixed": "Step 2",
+    "location": "#/topic/particles?level=N5 (section 2 ta"
+  },
+  "m-325": {
+    "fixed": "Step 2",
+    "location": "#/topic/numbers?level=N5 (0 到 10 table) "
+  },
+  "m-326": {
+    "fixed": "Step 2",
+    "location": "#/topic/particles/drill/N5 (answered) › "
+  },
+  "m-327": {
+    "fixed": "Step 2",
+    "location": "#/topic/particles/drill/N5 (answered) › "
+  },
+  "m-328": {
+    "fixed": "Step 2",
+    "location": "#/topic/sentence-basics, 103, 105, 106 ("
+  },
+  "m-329": {
+    "fixed": "Step 2",
+    "location": "#/topic/onomatopoeia?level=N3 (section 6"
+  },
+  "m-330": {
+    "fixed": "Step 2",
+    "location": "#/guide/N2 (also 110-guide-N5, 112-guide"
+  },
+  "m-331": {
+    "fixed": "Step 2",
+    "location": "#/guide/N5 (also 111, 112) › zh-Hant-lig"
+  },
+  "m-332": {
+    "fixed": "Step 2",
+    "location": "#/guide/N1 (also 110, 111) › zh-Hant-lig"
+  },
+  "m-333": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/topic/particles/drill/N5 › en-light-76"
+  },
+  "m-334": {
+    "fixed": "Step 2",
+    "location": "#/topic/particles/drill/N5 › zh-Hant-lig"
+  },
+  "m-335": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/conjugation/drill (with accuracy table"
+  },
+  "m-336": {
+    "fixed": "Step 2",
+    "location": "#/conjugation (irregular verb table) › z"
+  },
+  "m-337": {
+    "fixed": "Step 2",
+    "location": "#/conjugation › en-light-375, en-dark-37"
+  },
+  "m-338": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/conjugation/drill/run (typed question)"
+  },
+  "m-339": {
+    "fixed": "Step 2",
+    "location": "#/conjugation/drill › zh-Hant-light-375,"
+  },
+  "m-340": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/conjugation/drill/run (multiple choice"
+  },
+  "m-341": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 and #/conjugation/"
+  },
+  "m-342": {
+    "skipped": "The site writes the verb classes as 第Ⅰ/Ⅱ/Ⅲ類 everywhere (rule M-042), matching the grammar notes.",
+    "location": "#/conjugation/drill/run (group question,"
+  },
+  "m-343": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (word → meaning) ›"
+  },
+  "m-344": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (word → meaning) ›"
+  },
+  "m-345": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (answered, word ca"
+  },
+  "m-346": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (multiple choice, "
+  },
+  "m-347": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (typed reading, re"
+  },
+  "m-348": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/practice/N5/vocab/7 (multiple choice a"
+  },
+  "m-349": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (matching, two pai"
+  },
+  "m-350": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (answered, explana"
+  },
+  "m-351": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (flashcard back) ›"
+  },
+  "m-352": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "Header navigation at 768 and 1280 › zh-H"
+  },
+  "m-353": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (matching) › en-li"
+  },
+  "m-354": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (matching finished"
+  },
+  "m-355": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/practice/N5/vocab/7, #/practice/N5/gra"
+  },
+  "m-356": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1 (fill the blank)"
+  },
+  "m-357": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (summary) › zh-Han"
+  },
+  "m-358": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/vocab/7 (summary) › en-lig"
+  },
+  "m-359": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1 (answered) › all"
+  },
+  "m-360": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1 (ordering ★ answ"
+  },
+  "m-361": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1 (ordering ★ answ"
+  },
+  "m-362": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1, #/practice/N5/k"
+  },
+  "m-363": {
+    "fixed": "Step 2",
+    "location": "#/practice/N5/grammar/1 › zh-Hant-light-"
+  },
+  "m-364": {
+    "fixed": "Step 2",
+    "location": "#/review (cards due) › en-light-375, en-"
+  },
+  "m-365": {
+    "fixed": "Step 2",
+    "location": "#/mistakes (seeded list) › zh-Hant-light"
+  },
+  "m-366": {
+    "fixed": "Step 2",
+    "location": "#/mistakes (word cards) › zh-Hant-light-"
+  },
+  "m-367": {
+    "fixed": "Step 2",
+    "location": "#/checkpoint/N5 (question 1 answered) › "
+  },
+  "m-368": {
+    "fixed": "Step 2",
+    "location": "#/checkpoint/N5 (result, failed) › zh-Ha"
+  },
+  "m-369": {
+    "fixed": "Step 2",
+    "location": "#/checkpoint/N5 (result, failed) › zh-Ha"
+  },
+  "m-370": {
+    "fixed": "Step 2",
+    "location": "#/placement › all 12 variants › scripts/"
+  },
+  "m-371": {
+    "fixed": "Step 2",
+    "location": "#/checkpoint/N1 and #/placement (questio"
+  },
+  "m-372": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 › en-light-375, en-dark-375 › "
+  },
+  "m-373": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 section 2 (sentence ordering) "
+  },
+  "m-374": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 section 2 header row (also 173"
+  },
+  "m-375": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 all questions (169-174) › zh-H"
+  },
+  "m-376": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 between sections › zh-Hant-lig"
+  },
+  "m-377": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 header › zh-Hant-light-375 › s"
+  },
+  "m-378": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 selected choice › zh-Hant-ligh"
+  },
+  "m-379": {
+    "skipped": "Highlighting the active blank needs the blank number, which is not in the question data; the ruby gaps are covered by the overhang CSS already in place.",
+    "location": "#/mock/N5 section 2 text-grammar › all 1"
+  },
+  "m-380": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 (section 2 reading question) ›"
+  },
+  "m-381": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 (result) › en-light-375, en-da"
+  },
+  "m-382": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N5 (listening player) › all 375 v"
+  },
+  "m-383": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N5 (question navigator) › all 375"
+  },
+  "m-384": {
+    "fixed": "Step 2",
+    "location": "#/mock/N5 (quick-response question) › al"
+  },
+  "m-385": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N5 (result, all answers open, que"
+  },
+  "m-386": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N1 › all 375 variants (also 183, "
+  },
+  "m-387": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N1 (also 184, 185, 186) › all 12 "
+  },
+  "m-388": {
+    "fixed": "Step 2",
+    "location": "#/mock/N1 › en-light-375, en-dark-375 › "
+  },
+  "m-389": {
+    "fixed": "Step 2",
+    "location": "#/mock/N1 (result, per-question-type tab"
+  },
+  "m-390": {
+    "fixed": "Step 2",
+    "location": "#/mock/N1 (result, score by section) › z"
+  },
+  "m-391": {
+    "fixed": "Step 2",
+    "location": "#/mock/N1 (result, per-question-type tab"
+  },
+  "m-392": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N1 (listening question) › zh-Hant"
+  },
+  "m-393": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/mock/N1 (listening options 1 and 4) › "
+  },
+  "m-394": {
+    "fixed": "Step 2",
+    "location": "#/search › zh-Hant-light-375, zh-Hant-da"
+  },
+  "m-395": {
+    "fixed": "Step 2",
+    "location": "#/search?q=... (clear button) › zh-Hant-"
+  },
+  "m-396": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/search?q=食 › all 12 variants › scripts"
+  },
+  "m-397": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/settings (segmented controls: language"
+  },
+  "m-398": {
+    "fixed": "Step 2",
+    "location": "#/search?q=zzqqxx and #/search?q=eat, #/"
+  },
+  "m-399": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N5/vocab/7 (also 203, 204) › all"
+  },
+  "m-400": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N5/vocab/7 and #/grammar/n5-g-01"
+  },
+  "m-401": {
+    "skipped": "In tap mode the reading line is the only visible reading until the ruby is revealed; the romaji duplicate is fixed under m-405.",
+    "location": "#/level/N5/vocab/7 (first word and examp"
+  },
+  "m-402": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/grammar/n5-g-010 › zh-Hant-light-375, "
+  },
+  "m-403": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n5-g-010 › zh-Hant-* (all) › s"
+  },
+  "m-404": {
+    "skipped": "Romanising whole sentences needs particle rules (は/へ/を read wa/e/o); Settings already says romaji is shown next to words.",
+    "location": "#/grammar/n5-g-010 (romaji on) › all 12 "
+  },
+  "m-405": {
+    "fixed": "Step 2",
+    "location": "#/level/N5/vocab/7 (romaji on) › all 12 "
+  },
+  "m-406": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N5/vocab/7 · #/grammar/n5-g-010 "
+  },
+  "m-407": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N5/vocab/7 · #/grammar/n5-g-010 "
+  },
+  "m-408": {
+    "fixed": "Step 2",
+    "location": "#/grammar/n5-g-010 (both languages) › zh"
+  },
+  "m-409": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/level/N5/vocab/7 and #/grammar/n5-g-01"
+  },
+  "m-410": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/topic/particles?level=N5 (section 2 ta"
+  },
+  "m-411": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/topic/particles?level=N5 (section 1 ex"
+  },
+  "m-412": {
+    "fixed": "Step 2",
+    "location": "#/topic/particles?level=N5 (section 2 us"
+  },
+  "m-413": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "vite.config.ts runtimeCaching (fonts) › "
+  },
+  "m-414": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "src/pages/Mock.tsx start page › scripts/"
+  },
+  "m-415": {
+    "fixed": "Step 2",
+    "location": "vite.config.ts › scripts/review/out/perf"
+  },
+  "m-416": {
+    "fixed": "Step 2",
+    "location": "src/pages/Home.tsx"
+  },
+  "m-417": {
+    "fixed": "Step 2",
+    "location": "src/components/Layout.tsx language butto"
+  },
+  "m-418": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "src/pages/Kana.tsx kana chart table"
+  },
+  "m-419": {
+    "skipped": "Code nit: missing unit tests for store actions, nothing a learner sees.",
+    "location": "tests/ (no test calls recordCheckpoint, "
+  },
+  "m-420": {
+    "skipped": "Code nit: a migrate function only matters when the store version changes; it is still 1.",
+    "location": "src/store/progress.ts:129, src/store/set"
+  },
+  "m-421": {
+    "fixed": "Step 2",
+    "location": "src/lib/kana.ts:14"
+  },
+  "m-422": {
+    "fixed": "Step 2",
+    "location": "src/lib/search.ts:96"
+  },
+  "m-423": {
+    "fixed": "Step 2",
+    "location": "src/lib/speech.ts:50-57 and 77"
+  },
+  "m-424": {
+    "fixed": "Step 2",
+    "location": "src/lib/speech.ts:87-100"
+  },
+  "m-425": {
+    "fixed": "Step 2",
+    "location": "src/components/listening.tsx:78-81 (auto"
+  },
+  "m-426": {
+    "fixed": "Step 2",
+    "location": "src/lib/speech.ts:110 (stopSpeaking is n"
+  },
+  "m-427": {
+    "skipped": "Code nit: CI workflow permissions, not part of the site.",
+    "location": ".github/workflows/deploy.yml:7-10"
+  },
+  "m-428": {
+    "skipped": "Code nit: a developer-only validator message.",
+    "location": "scripts/validate.ts:68-132 and 151-207"
+  },
+  "m-429": {
+    "skipped": "Code nit: the advisories are in build tools only; nothing in them ships to learners.",
+    "location": "vite-plugin-pwa > workbox-build > glob >"
+  },
+  "m-430": {
+    "fixed": "Step 2",
+    "location": "src/main.tsx:8 and vite.config.ts:16"
+  },
+  "m-431": {
+    "skipped": "Code nit: missing unit tests, nothing a learner sees.",
+    "location": "tests/ (src/lib/pitch.ts, src/lib/furiga"
+  },
+  "m-432": {
+    "fixed": "Step 2",
+    "location": "src/components/Layout.tsx:45"
+  },
+  "m-433": {
+    "fixed": "Step 2",
+    "location": "src/components/ui.tsx:121"
+  },
+  "m-434": {
+    "fixed": "Step 2",
+    "location": "src/pages/Kanji.tsx:141"
+  },
+  "m-435": {
+    "fixed": "Step 2",
+    "location": "src/components/Session.tsx:122"
+  },
+  "m-436": {
+    "fixed": "Step 2",
+    "location": "src/components/Test.tsx:126"
+  },
+  "m-437": {
+    "skipped": "Code nit: code splitting is a refactor; lesson data is already split per lesson and the app is cached offline after the first visit.",
+    "location": "src/App.tsx:2"
+  },
+  "m-438": {
+    "fixed": "Step 2",
+    "location": "src/components/Layout.tsx:87"
+  },
+  "m-439": {
+    "fixed": "Step 2",
+    "location": "src/pages/Home.tsx:96"
+  },
+  "m-440": {
+    "fixed": "Step 2",
+    "location": "src/components/Session.tsx:222"
+  },
+  "m-441": {
+    "fixed": "Step 2",
+    "location": "src/components/Session.tsx:241"
+  },
+  "m-442": {
+    "fixed": "Step 2",
+    "location": "src/components/Test.tsx:79"
+  },
+  "m-443": {
+    "fixed": "Step 2",
+    "location": "src/components/Test.tsx:45"
+  },
+  "m-444": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "src/components/Session.tsx:160"
+  },
+  "m-445": {
+    "fixed": "Step 2",
+    "location": "src/components/questions.tsx:285"
+  },
+  "m-446": {
+    "fixed": "Step 2",
+    "location": "src/components/questions.tsx:158"
+  },
+  "m-447": {
+    "fixed": "Step 2",
+    "location": "src/components/questions.tsx:376"
+  },
+  "m-448": {
+    "fixed": "Step 2",
+    "location": "src/pages/Checkpoint.tsx:44"
+  },
+  "m-449": {
+    "fixed": "Step 2",
+    "location": "src/components/ui.tsx:93"
+  },
+  "m-450": {
+    "fixed": "Step 2",
+    "location": "src/pages/Level.tsx:199"
+  },
+  "m-451": {
+    "fixed": "Step 2",
+    "location": "src/pages/Learn.tsx:104"
+  },
+  "m-452": {
+    "fixed": "Step 2",
+    "location": "src/pages/Kana.tsx:121"
+  },
+  "m-453": {
+    "fixed": "Step 2",
+    "location": "src/pages/Kanji.tsx:56"
+  },
+  "m-454": {
+    "fixed": "Step 2",
+    "location": "src/components/study.tsx:114"
+  },
+  "m-455": {
+    "fixed": "Step 2",
+    "location": "src/pages/Topic.tsx:141"
+  },
+  "m-456": {
+    "fixed": "Step 2",
+    "location": "src/pages/Settings.tsx:40"
+  },
+  "m-457": {
+    "fixed": "Step 2",
+    "location": "src/pages/Search.tsx:81"
+  },
+  "m-458": {
+    "fixed": "Step 2",
+    "location": "src/pages/Learn.tsx:62"
+  },
+  "m-459": {
+    "skipped": "Code nit: an unused export.",
+    "location": "src/components/questions.tsx:521"
+  },
+  "m-460": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "LICENSE-DATA.md, README.md › Licences, s"
+  },
+  "m-461": {
+    "fixed": "Step 2",
+    "location": "package.json"
+  },
+  "m-462": {
+    "fixed": "Step 2",
+    "location": "src/pages/About.tsx › LINKS"
+  },
+  "m-463": {
+    "fixed": "Step 2",
+    "location": "LICENSE-DATA.md › JMdict / KANJIDIC2; sr"
+  },
+  "m-464": {
+    "fixed": "Step 2",
+    "location": "src/i18n/en.json › about.sources.jlpt; s"
+  },
+  "m-465": {
+    "fixed": "Step 2",
+    "location": "src/pages/Settings.tsx exportFile()"
+  },
+  "m-466": {
+    "skipped": "ましょうめん is a valid dictionary reading; the furigana check ties 真 to ま here.",
+    "location": "content/word-formation/n2.json › n2-wf-0"
+  },
+  "m-467": {
+    "fixed": "Step 2",
+    "location": "n3-v-1461 ちゃんと (vs, adv; verbGroup 3) › "
+  },
+  "m-468": {
+    "fixed": "Step 2",
+    "location": "src/data/path/n4.json … n1.json › lesson"
+  },
+  "m-469": {
+    "fixed": "Step 2",
+    "location": "src/i18n guide.length, guide.sectionsNot"
+  },
+  "m-470": {
+    "fixed": "Step 2",
+    "location": "src/i18n/zh-Hant.json and content prose "
+  },
+  "m-471": {
+    "fixed": "Step 2",
+    "location": "src/lib/kanjiDrill.ts kanjiFillQuestion "
+  },
+  "m-472": {
+    "skipped": "Adaptive placement is a redesign, not a fix.",
+    "location": "src/lib/checkpoint.ts buildPlacement, sr"
+  },
+  "m-473": {
+    "fixed": "Step 2",
+    "location": "content/kanji/n4, n3, n2 notes.json (弟 テ"
+  },
+  "m-474": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › LIVE-003"
+  },
+  "m-475": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › LIVE-007"
+  },
+  "m-476": {
+    "skipped": "うる has no clean verb class (える/うる); marking it a verb would drill うます. Needs engine support",
+    "location": "REVIEW-antigravity.md › CONTENT-005"
+  },
+  "m-477": {
+    "skipped": "both readings are valid and listed in the JLPT word list; no learner error",
+    "location": "REVIEW-antigravity.md › CONTENT-006"
+  },
+  "m-478": {
+    "skipped": "Hidden furigana is the learner's own choice; the default (always) and tap modes show every reading.",
+    "location": "REVIEW-antigravity.md › CONTENT-007"
+  },
+  "m-479": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-012"
+  },
+  "m-480": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-017"
+  },
+  "m-481": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-020"
+  },
+  "m-482": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-023"
+  },
+  "m-483": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-024"
+  },
+  "m-484": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-026"
+  },
+  "m-485": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-027"
+  },
+  "m-486": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-028"
+  },
+  "m-487": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-031"
+  },
+  "m-488": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-034"
+  },
+  "m-489": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-035"
+  },
+  "m-490": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CONTENT-037"
+  },
+  "m-491": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-001"
+  },
+  "m-492": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-006"
+  },
+  "m-493": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-008"
+  },
+  "m-494": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-009"
+  },
+  "m-495": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-010"
+  },
+  "m-496": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › ZH-014"
+  },
+  "m-497": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CODE-010 (timer)"
+  },
+  "m-498": {
+    "skipped": "HashRouter has no useBlocker; a leave warning would need a data router.",
+    "location": "REVIEW-antigravity.md › LIVE-006 (naviga"
+  },
+  "m-499": {
+    "fixed": "Step 2",
+    "location": "REVIEW-antigravity.md › CODE-014"
+  },
+  "m-500": {
+    "fixed": "Step 2",
+    "location": "content/grammar › n4-g-026, n4-g-029, n4"
+  },
+  "m-501": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-12.json › n2-g"
+  },
+  "m-502": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-13.json › n1-g"
+  },
+  "m-503": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "content/grammar/n1/lesson-03.json › n1-g"
+  },
+  "m-504": {
+    "fixed": "Batches 1–4 (found already fixed in step 2)",
+    "location": "#/kanji/n5-k-002 › src/i18n/en.json kanj"
+  },
+  "m-505": {
+    "fixed": "Step 2",
+    "location": "#/conjugation/drill (verb form chips) › "
+  },
+  "m-506": {
+    "fixed": "Step 2",
+    "location": "src/pages/Settings.tsx"
+  },
+  "m-507": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n5/lesson-08..14 › n5-g-"
+  },
+  "m-508": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4 › n4-g-001, 003, 005,"
+  },
+  "m-509": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n3 › n3-g-008, 023, 028,"
+  },
+  "m-510": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2 › n2-g-006 examples[2"
+  },
+  "m-511": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2 › n2-g-079, 081, 085,"
+  },
+  "m-512": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1 › n1-g-080, 107, 110"
+  },
+  "m-513": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1 › n1-g-006, 017, 024,"
+  },
+  "m-514": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n4 › n4-g-058, 064, 093,"
+  },
+  "m-515": {
+    "fixed": "Step 2",
+    "location": "content/grammar n5–n2 (zhHant)"
+  },
+  "m-516": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n2/lesson-10..18 (zhHant"
+  },
+  "m-517": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-10..17 (zhHant"
+  },
+  "m-518": {
+    "fixed": "Step 2",
+    "location": "content/grammar/n1/lesson-01..06 (zhHant"
   }
 }

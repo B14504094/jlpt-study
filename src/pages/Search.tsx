@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router'
 import { useAllData, type AllData } from '../data/index.ts'
 import { useT } from '../i18n/index.ts'
 import { buildSearchIndex, search } from '../lib/search.ts'
-import { SearchIcon } from '../components/icons.tsx'
+import { CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Chip, PageHeader } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
@@ -33,8 +33,20 @@ export function SearchPage() {
           autoCapitalize="none"
           spellCheck={false}
           data-testid="search-input"
-          className="h-12 w-full rounded-2xl border border-slate-300 bg-white pl-11 pr-4 text-lg outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:border-slate-700 dark:bg-slate-900 dark:focus:ring-indigo-900"
+          className="h-12 w-full appearance-none rounded-2xl border border-slate-300 bg-white pl-11 pr-12 text-lg outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:border-slate-700 dark:bg-slate-900 dark:focus:ring-indigo-900 [&::-webkit-search-cancel-button]:appearance-none"
         />
+        {/* Our own clear button: the browser's is tiny and dim on a dark field. */}
+        {query && (
+          <button
+            type="button"
+            onClick={() => setParams({}, { replace: true })}
+            aria-label={t('search.clear')}
+            data-testid="search-clear"
+            className="absolute right-1 top-1/2 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+          >
+            <CrossIcon />
+          </button>
+        )}
       </label>
       <Loaded state={state}>{(all) => <Results all={all} query={query} />}</Loaded>
     </div>
@@ -63,10 +75,7 @@ function Results({ all, query }: { all: AllData; query: string }) {
           <SectionTitle>{t('search.grammar')}</SectionTitle>
           <div className="grid gap-2.5">
             {result.grammar.map((p) => (
-              <div key={p.id} className="relative">
-                <GrammarRow point={p} />
-                <Chip className="absolute right-10 top-3">{p.level}</Chip>
-              </div>
+              <GrammarRow key={p.id} point={p} badge={<Chip>{p.level}</Chip>} />
             ))}
           </div>
         </>
@@ -76,10 +85,7 @@ function Results({ all, query }: { all: AllData; query: string }) {
           <SectionTitle>{t('search.vocab')}</SectionTitle>
           <div className="grid gap-2.5">
             {result.vocab.map((v) => (
-              <div key={v.id} className="relative">
-                <VocabCard item={v} />
-                <Chip className="absolute right-14 top-4">{v.level}</Chip>
-              </div>
+              <VocabCard key={v.id} item={v} badge={<Chip>{v.level}</Chip>} />
             ))}
           </div>
         </>

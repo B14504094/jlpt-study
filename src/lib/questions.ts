@@ -20,7 +20,11 @@ import {
 } from './types.ts'
 
 export function meaningText(v: VocabItem): Localized {
-  return { en: v.meanings.en.join('; '), zhHant: v.meanings.zhHant.join('；') }
+  // A Chinese gloss that is just the Japanese word again (午後: 下午；午後) gives the answer away in a
+  // meaning-to-word question and teaches nothing: leave it out when another gloss remains.
+  const own = new Set([v.word, v.reading, ...(v.alt ?? [])])
+  const zh = v.meanings.zhHant.filter((m) => !own.has(m))
+  return { en: v.meanings.en.join('; '), zhHant: (zh.length > 0 ? zh : v.meanings.zhHant).join('；') }
 }
 
 export function wordTxt(v: VocabItem): Txt {

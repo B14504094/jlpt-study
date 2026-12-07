@@ -5,7 +5,7 @@
     "lesson": 1,
     "pattern": "〜は〜です",
     "formation": "N1 + は + N2 + です",
-    "meaning": { "en": "N1 is N2", "zhHant": "N1 是 N2" },
+    "meaning": { "en": "A is B", "zhHant": "A 是 B" },
     "explanation": {
       "en": "は (read \"wa\" when it is a particle) marks the topic, the person or thing you are talking about, and です ends the sentence politely, doing the job of \"am / is / are\". Put a noun in front of です to say what the topic is: 私は学生です means \"I am a student.\" です never changes with person or number, so the same form works for I, you, she and they.",
       "zhHant": "「は」是提示主題的助詞（當助詞時讀作「わ」），用來點出這句話要談的人或事物；「です」放在句尾，表示禮貌的斷定，相當於中文的『是』。在「です」前面放一個名詞，就能說明主題是什麼，例如「私は学生です」（我是學生）。不管主題是我、你還是他們，「です」的形式都不會改變。"
@@ -67,8 +67,8 @@
         "prefix": "",
         "pieces": ["こちらは", "{山田|やまだ}", "さん", "です"],
         "suffix": "。",
-        "en": "This is Ms. Yamada.",
-        "zhHant": "這位是山田小姐。"
+        "en": "This is Yamada-san.",
+        "zhHant": "這位是山田。"
       },
       {
         "prefix": "",
@@ -352,7 +352,7 @@
     "lesson": 1,
     "pattern": "〜の〜",
     "formation": "N1 + の + N2",
-    "meaning": { "en": "N1's N2; N2 of N1", "zhHant": "N1 的 N2" },
+    "meaning": { "en": "A's B; B of A", "zhHant": "A 的 B" },
     "explanation": {
       "en": "の links two nouns so that the first one tells you more about the second. It can show the owner (私の本, \"my book\"), where something comes from or belongs (日本のカメラ, \"a camera from Japan\"), or what kind of thing it is (日本語の先生, \"a teacher of Japanese\"). The main noun always comes last, which is often the reverse of English \"B of A\".",
       "zhHant": "「の」用來連接兩個名詞，由前面的名詞說明後面的名詞，大致相當於中文的『的』。它可以表示所有者（「私の本」是我的書）、產地或所屬（「日本のカメラ」是日本的相機），也可以說明內容或種類（「日本語の先生」是日文老師）。整個詞組的重心永遠是後面的名詞。"

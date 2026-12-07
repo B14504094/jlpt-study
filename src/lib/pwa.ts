@@ -13,6 +13,10 @@ const listeners = new Set<() => void>()
 export function startServiceWorker(): void {
   updateSW = registerSW({
     immediate: true,
+    // A tab left open for days still looks for a new version once an hour.
+    onRegisteredSW(_url, registration) {
+      if (registration) setInterval(() => void registration.update().catch(() => {}), 60 * 60 * 1000)
+    },
     onNeedRefresh() {
       available = true
       for (const l of listeners) l()

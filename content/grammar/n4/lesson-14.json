@@ -14,8 +14,8 @@
       "zhHant": "「尊敬語」是藉由抬高做動作的人（老師、客人、上司等）來表示敬意。有幾個非常常用的動詞有自己特別的尊敬語形式：「いらっしゃる」（在、去、來）、「召し上がる」（吃、喝）、「おっしゃる」（說）、「なさる」（做）、「ご覧になる」（看）、「ご存じだ」（知道）。這些只能用在別人的動作上，絕對不能用在自己身上。"
     },
     "notes": {
-      "en": "Always ask whose action it is: if the person you respect does it, use 尊敬語 (先生がいらっしゃいました); if you or your side does it, use 謙譲語 (私が参ります). いらっしゃる, おっしゃる and なさる have irregular ます-forms ending in 〜います: いらっしゃいます, not ✗ いらっしゃります. English adds 'sir' and Chinese switches to 您, but Japanese changes the verb itself.",
-      "zhHant": "最重要的是先判斷『這是誰的動作』：受尊敬的人做的動作用「尊敬語」（「先生がいらっしゃいました」），自己或自己這一方做的動作用「謙譲語」（「私が参ります」）。「いらっしゃる」「おっしゃる」「なさる」的「ます」形是特殊的「〜います」，要說「いらっしゃいます」，不能說「いらっしゃります」。中文只要把『你』換成『您』就能表示尊敬，日文卻要換掉動詞本身。"
+      "en": "Always ask whose action it is: if the person you respect does it, use 尊敬語 (先生がいらっしゃいました); if you or your side does it, use 謙譲語 (私が参ります). いらっしゃる, おっしゃる and なさる have irregular ます-forms ending in 〜います: いらっしゃいます, not ✗ いらっしゃります. English adds 'sir' or 'madam', but Japanese changes the verb itself.",
+      "zhHant": "最重要的是先判斷『這是誰的動作』：受尊敬的人做的動作用「尊敬語」（「先生がいらっしゃいました」），自己或自己這一方做的動作用『謙讓語』（「私が参ります」）。「いらっしゃる」「おっしゃる」「なさる」的「ます」形是特殊的「〜います」，要說「いらっしゃいます」，不能說「いらっしゃります」。中文只要把『你』換成『您』就能表示尊敬，日文卻要換掉動詞本身。"
     },
     "keys": ["いらっしゃ", "召し上が", "おっしゃ", "なさ", "ご覧", "ご存じ"],
     "examples": [
@@ -95,7 +95,7 @@
       "zhHant": "（尊敬的對象）做…；您…"
     },
     "explanation": {
-      "en": "This is the regular way to make an honorific verb for the action of someone you respect: put お before the ます-stem and になる after it. 帰る → お帰りになる, 待つ → お待ちになる, 読む → お読みになる. Verbs made from Chinese-origin nouns usually take ご instead (ご利用になる, 'use'). なる then conjugates as usual: お帰りになりました, お待ちになっています.",
+      "en": "This is the regular way to make an honorific verb for the action of someone you respect: put お before the ます-stem and になる after it. 帰る → お帰りになる, 待つ → お待ちになる, 読む → お読みになる. Verbs made from Sino-Japanese (kango) nouns usually take ご instead (ご利用になる, 'use'). なる then conjugates as usual: お帰りになりました, お待ちになっています.",
       "zhHant": "這是替尊敬對象的動作做出尊敬語最基本的規則：在動詞「ます」形的語幹前面加「お」，後面加「になる」。「帰る」→「お帰りになる」、「待つ」→「お待ちになる」、「読む」→「お読みになる」。由漢語名詞構成的動詞通常改用「ご」（「ご利用になる」：使用）。「なる」照常變化，例如「お帰りになりました」「お待ちになっています」。"
     },
     "notes": {
@@ -120,7 +120,7 @@
         "ja": "お客様が受付でお待ちになっています。",
         "furigana": "お{客様|きゃくさま}が{受付|うけつけ}でお{待|ま}ちになっています。",
         "en": "A customer is waiting at the reception desk.",
-        "zhHant": "有一位客人在櫃台等候。"
+        "zhHant": "有一位客人在櫃檯等候。"
       },
       {
         "ja": "部長は来週、京都へお出かけになるそうです。",
@@ -171,7 +171,7 @@
       "zhHant": "請您…（尊敬的請求）"
     },
     "explanation": {
-      "en": "お + ます-stem + ください is a more respectful version of 〜てください: お待ちください ('please wait'), お入りください ('please come in'). With Chinese-origin nouns it becomes ご〜ください: ご注意ください ('please be careful'), ご連絡ください ('please contact us'). You hear it all the time in shops, stations and announcements, where staff speak to customers.",
+      "en": "お + ます-stem + ください is a more respectful version of 〜てください: お待ちください ('please wait'), お入りください ('please come in'). With Sino-Japanese (kango) nouns it becomes ご〜ください: ご注意ください ('please be careful'), ご連絡ください ('please contact us'). You hear it all the time in shops, stations and announcements, where staff speak to customers.",
       "zhHant": "「お＋Vます形＋ください」是比「〜てください」更尊敬的請求：「お待ちください」（請稍候）、「お入りください」（請進）。漢語名詞則用「ご〜ください」：「ご注意ください」（請小心）、「ご連絡ください」（請與我們聯絡）。在商店、車站和廣播中，工作人員對客人說話時經常使用。"
     },
     "notes": {
@@ -333,7 +333,7 @@
     },
     "explanation": {
       "en": "謙譲語 (humble language) shows respect the other way round: you lower your own actions, or those of your family or company, so that the listener ends up higher. Common verbs have special humble forms: 参る (go / come), 申す (say; be called), いたす (do), 拝見する (look at), おる (be), 伺う (visit; ask) and いただく (eat; receive). They describe what I or my side does, for example when you introduce yourself (木村と申します) or speak to a customer.",
-      "zhHant": "「謙譲語」是用相反的方向表示敬意：降低自己（或自己的家人、公司）的動作，讓對方相對地變高。常用動詞有特別的謙讓形式：「参る」（去、來）、「申す」（說、叫做）、「いたす」（做）、「拝見する」（看）、「おる」（在）、「伺う」（拜訪、請教）、「いただく」（吃、收下）。用在自己或自己這一方的動作上，例如自我介紹時說「木村と申します」，或是對客人說話的時候。"
+      "zhHant": "『謙讓語』是用相反的方向表示敬意：降低自己（或自己的家人、公司）的動作，讓對方相對地變高。常用動詞有特別的謙讓形式：「参る」（去、來）、「申す」（說、叫做）、「いたす」（做）、「拝見する」（看）、「おる」（在）、「伺う」（拜訪、請教）、「いただく」（吃、收下）。用在自己或自己這一方的動作上，例如自我介紹時說「木村と申します」，或是對客人說話的時候。"
     },
     "notes": {
       "en": "Never use them for the listener's actions: asking a teacher ✗ 何と申しましたか lowers the teacher; say 何とおっしゃいましたか. Learn them in pairs: おっしゃる／申す, いらっしゃる／参る・おる, 召し上がる／いただく, ご覧になる／拝見する. When you speak to outsiders, your own family counts as your side, so you say 母は今、出かけております, not いらっしゃいます.",
@@ -417,7 +417,7 @@
       "zhHant": "（我）為您做…（謙讓）"
     },
     "explanation": {
-      "en": "お + ます-stem + する is the regular humble pattern for something you do for, or towards, a person you respect: お持ちします ('I'll carry it for you'), お貸しします ('I'll lend it to you'). Chinese-origin nouns take ご instead: ご案内します ('I'll show you the way'), ご連絡します ('I'll get in touch'). Replacing する with いたす (ご連絡いたします) makes it even more polite.",
+      "en": "お + ます-stem + する is the regular humble pattern for something you do for, or towards, a person you respect: お持ちします ('I'll carry it for you'), お貸しします ('I'll lend it to you'). Replacing する with いたす (ご連絡いたします) makes it even more polite.",
       "zhHant": "「お＋Vます形＋する」是一般的謙讓句型，用在自己為受尊敬的人做的事，或是對著對方做的動作上：「お持ちします」（我來幫您拿）、「お貸しします」（借給您）。漢語名詞則用「ご」：「ご案内します」（我來為您帶路）、「ご連絡します」（我會與您聯絡）。把「する」換成「いたす」（「ご連絡いたします」），會更加客氣。"
     },
     "notes": {
@@ -503,7 +503,7 @@
     },
     "explanation": {
       "en": "ございます is the very polite form of あります, and でございます is the very polite form of です. You hear them from shop staff, hotel receptionists and in announcements: お手洗いは二階でございます ('The restroom is on the second floor'), 青いのもございます ('We have blue ones too'). The negative is ございません, as in the set phrase 申し訳ございません ('I'm terribly sorry').",
-      "zhHant": "「ございます」是「あります」非常客氣的說法，「でございます」則是「です」非常客氣的說法。常聽到店員、飯店櫃台人員或廣播使用：「お手洗いは二階でございます」（洗手間在二樓）、「青いのもございます」（也有藍色的）。否定形是「ございません」，例如固定說法「申し訳ございません」（非常抱歉）。"
+      "zhHant": "「ございます」是「あります」非常客氣的說法，「でございます」則是「です」非常客氣的說法。常聽到店員、飯店櫃檯人員或廣播使用：「お手洗いは二階でございます」（洗手間在二樓）、「青いのもございます」（也有藍色的）。否定形是「ございません」，例如固定說法「申し訳ございません」（非常抱歉）。"
     },
     "notes": {
       "en": "でございます is used for things, places and yourself, never to raise another person: ask a customer 山田様でいらっしゃいますか, not ✗ 山田様でございますか. For a person being somewhere, use おります (yourself) or いらっしゃいます (others), not ございます. In everyday conversation it sounds very stiff, so at N4 the main goal is to understand it in shops, hotels and stations.",

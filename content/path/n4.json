@@ -27,8 +27,8 @@
         "zhHant": "能力與目的"
       },
       "about": {
-        "en": "Grammar lesson 1 with the words and kanji that go with it.",
-        "zhHant": "文法第 1 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 1 (Ability and purpose), with vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
+        "zhHant": "文法第 1 課（能力與目的），搭配單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
       },
       "steps": [
         {
@@ -60,8 +60,8 @@
         "zhHant": "意圖與決定"
       },
       "about": {
-        "en": "Grammar lesson 2 with the words and kanji that go with it.",
-        "zhHant": "文法第 2 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 2 (Intentions and decisions), with vocabulary lessons 3–4, kanji lesson 2 and the topic page on numbers and counters.",
+        "zhHant": "文法第 2 課（意圖與決定），搭配單字第 3–4 課，漢字第 2 課，主題頁：數字與量詞。"
       },
       "steps": [
         {
@@ -93,8 +93,8 @@
         "zhHant": "條件句"
       },
       "about": {
-        "en": "Grammar lesson 3 with the words and kanji that go with it.",
-        "zhHant": "文法第 3 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 3 (Conditions), with vocabulary lessons 5–6, kanji lesson 3 and the topic page on こそあど words, and practice in reading (Short passages).",
+        "zhHant": "文法第 3 課（條件句），搭配單字第 5–6 課，漢字第 3 課，主題頁：「こそあど」指示詞，以及閱讀（內容理解（短篇））練習。"
       },
       "steps": [
         {
@@ -130,8 +130,8 @@
         "zhHant": "建議、命令與禁止"
       },
       "about": {
-        "en": "Grammar lesson 4 with the words and kanji that go with it.",
-        "zhHant": "文法第 4 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 4 (Advice, orders and prohibition), with vocabulary lessons 7–8 and kanji lesson 4, and practice in listening (Quick response).",
+        "zhHant": "文法第 4 課（建議、命令與禁止），搭配單字第 7–8 課，漢字第 4 課，以及聽力（即時應答）練習。"
       },
       "steps": [
         {
@@ -151,10 +151,6 @@
           "lesson": 8
         },
         {
-          "kind": "topic",
-          "topic": "question-words"
-        },
-        {
           "kind": "listening",
           "format": "quick"
         }
@@ -167,8 +163,8 @@
         "zhHant": "「て」形補助動詞"
       },
       "about": {
-        "en": "Grammar lesson 5 with the words and kanji that go with it.",
-        "zhHant": "文法第 5 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 5 (Actions with て-form helpers), with vocabulary lessons 9–10 and kanji lesson 5.",
+        "zhHant": "文法第 5 課（「て」形補助動詞），搭配單字第 9–10 課，漢字第 5 課。"
       },
       "steps": [
         {
@@ -186,10 +182,6 @@
         {
           "kind": "vocab",
           "lesson": 10
-        },
-        {
-          "kind": "topic",
-          "topic": "conjunctions"
         }
       ]
     },
@@ -200,8 +192,8 @@
         "zhHant": "授受動作"
       },
       "about": {
-        "en": "Grammar lesson 6 with the words and kanji that go with it.",
-        "zhHant": "文法第 6 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 6 (Giving and receiving actions), with vocabulary lessons 11–12, kanji lesson 6 and the topic page on giving and receiving.",
+        "zhHant": "文法第 6 課（授受動作），搭配單字第 11–12 課，漢字第 6 課，主題頁：授受表現（給與收）。"
       },
       "steps": [
         {
@@ -223,10 +215,6 @@
         {
           "kind": "topic",
           "topic": "giving-receiving"
-        },
-        {
-          "kind": "reading",
-          "format": "medium"
         }
       ]
     },
@@ -237,8 +225,8 @@
         "zhHant": "推測與傳聞"
       },
       "about": {
-        "en": "Grammar lesson 7 with the words and kanji that go with it.",
-        "zhHant": "文法第 7 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 7 (Guessing and hearsay), with vocabulary lessons 13–14, kanji lesson 7 and the topic page on sentence-ending particles, and practice in listening (Verbal expressions).",
+        "zhHant": "文法第 7 課（推測與傳聞），搭配單字第 13–14 課，漢字第 7 課，主題頁：終助詞（句尾語氣詞），以及聽力（發話表現）練習。"
       },
       "steps": [
         {
@@ -270,12 +258,12 @@
     {
       "id": "lesson-8",
       "title": {
-        "en": "Passive and causative",
-        "zhHant": "被動與使役"
+        "en": "Passive, causative, 〜がる and 〜やすい",
+        "zhHant": "被動、使役、「〜がる」與「〜やすい」"
       },
       "about": {
-        "en": "Grammar lesson 8 with the words and kanji that go with it.",
-        "zhHant": "文法第 8 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 8 (Passive, causative, 〜がる and 〜やすい), with vocabulary lessons 15–16 and kanji lesson 8.",
+        "zhHant": "文法第 8 課（被動、使役、「〜がる」與「〜やすい」），搭配單字第 15–16 課，漢字第 8 課。"
       },
       "steps": [
         {
@@ -303,8 +291,8 @@
         "zhHant": "時間與先後"
       },
       "about": {
-        "en": "Grammar lesson 9 with the words and kanji that go with it.",
-        "zhHant": "文法第 9 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 9 (Time and sequence), with vocabulary lessons 17–18, kanji lesson 9 and the topic page on transitive and intransitive verbs, and practice in reading (Information retrieval).",
+        "zhHant": "文法第 9 課（時間與先後），搭配單字第 17–18 課，漢字第 9 課，主題頁：自動詞與他動詞，以及閱讀（資訊檢索）練習。"
       },
       "steps": [
         {
@@ -340,8 +328,8 @@
         "zhHant": "理由與轉折"
       },
       "about": {
-        "en": "Grammar lesson 10 with the words and kanji that go with it.",
-        "zhHant": "文法第 10 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 10 (Reasons and contrast), with vocabulary lessons 19–20, kanji lesson 10 and the topic pages on conjunctions and proverbs, and practice in listening (Task comprehension).",
+        "zhHant": "文法第 10 課（理由與轉折），搭配單字第 19–20 課，漢字第 10 課，主題頁：接續詞、諺語，以及聽力（課題理解）練習。"
       },
       "steps": [
         {
@@ -351,6 +339,10 @@
         {
           "kind": "grammar",
           "lesson": 10
+        },
+        {
+          "kind": "topic",
+          "topic": "conjunctions"
         },
         {
           "kind": "kanji",
@@ -377,8 +369,8 @@
         "zhHant": "間接疑問與引用"
       },
       "about": {
-        "en": "Grammar lesson 11 with the words and kanji that go with it.",
-        "zhHant": "文法第 11 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 11 (Embedded questions and quoting), with vocabulary lessons 21–22, kanji lesson 11 and the topic pages on question words and loanwords that changed meaning.",
+        "zhHant": "文法第 11 課（間接疑問與引用），搭配單字第 21–22 課，漢字第 11 課，主題頁：疑問詞、意思改變的外來語。"
       },
       "steps": [
         {
@@ -388,6 +380,10 @@
         {
           "kind": "grammar",
           "lesson": 11
+        },
+        {
+          "kind": "topic",
+          "topic": "question-words"
         },
         {
           "kind": "kanji",
@@ -410,8 +406,8 @@
         "zhHant": "名詞化與狀態"
       },
       "about": {
-        "en": "Grammar lesson 12 with the words and kanji that go with it.",
-        "zhHant": "文法第 12 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 12 (Turning words into nouns), with vocabulary lessons 23–24, kanji lesson 12 and the topic page on onomatopoeia, and practice in reading (Text grammar).",
+        "zhHant": "文法第 12 課（名詞化與狀態），搭配單字第 23–24 課，漢字第 12 課，主題頁：擬聲語、擬態語，以及閱讀（文章文法）練習。"
       },
       "steps": [
         {
@@ -447,8 +443,8 @@
         "zhHant": "數量與程度"
       },
       "about": {
-        "en": "Grammar lesson 13 with the words and kanji that go with it.",
-        "zhHant": "文法第 13 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 13 (Amount and degree), with vocabulary lessons 25–26, kanji lesson 13 and the topic page on idioms and set phrases.",
+        "zhHant": "文法第 13 課（數量與程度），搭配單字第 25–26 課，漢字第 13 課，主題頁：慣用句與固定搭配。"
       },
       "steps": [
         {
@@ -480,8 +476,8 @@
         "zhHant": "敬語"
       },
       "about": {
-        "en": "Grammar lesson 14 with the words and kanji that go with it.",
-        "zhHant": "文法第 14 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 14 (Keigo), with vocabulary lessons 27–28, kanji lesson 14 and the topic page on keigo (honorific language), and practice in reading (Mid-size passages) and listening (Key points).",
+        "zhHant": "文法第 14 課（敬語），搭配單字第 27–28 課，漢字第 14 課，主題頁：敬語，以及閱讀（內容理解（中篇））和聽力（重點理解）練習。"
       },
       "steps": [
         {
@@ -505,6 +501,10 @@
           "topic": "keigo"
         },
         {
+          "kind": "reading",
+          "format": "medium"
+        },
+        {
           "kind": "listening",
           "format": "point"
         }
@@ -517,8 +517,8 @@
         "zhHant": "願望、請託與口語"
       },
       "about": {
-        "en": "Grammar lesson 15 with the words and kanji that go with it.",
-        "zhHant": "文法第 15 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 15 (Wishes, requests and casual speech), with vocabulary lessons 29–30, kanji lesson 15 and the topic page on casual speech.",
+        "zhHant": "文法第 15 課（願望、請託與口語），搭配單字第 29–30 課，漢字第 15 課，主題頁：口語與縮約形。"
       },
       "steps": [
         {
@@ -550,8 +550,8 @@
         "zhHant": "情況與比喻"
       },
       "about": {
-        "en": "Grammar lesson 16 with the words and kanji that go with it.",
-        "zhHant": "文法第 16 課，以及搭配的單字與漢字。"
+        "en": "Grammar lesson 16 (Situations and comparisons), with vocabulary lessons 31–33, kanji lessons 16–17 and the topic page on easily confused words.",
+        "zhHant": "文法第 16 課（情況與比喻），搭配單字第 31–33 課，漢字第 16–17 課，主題頁：容易混淆的詞。"
       },
       "steps": [
         {
@@ -588,11 +588,11 @@
       "id": "exam",
       "title": {
         "en": "Exam practice",
-        "zhHant": "模擬考與總複習"
+        "zhHant": "考試練習"
       },
       "about": {
         "en": "Take the timed N4 mock exam, review what you missed, then pass the checkpoint to finish N4.",
-        "zhHant": "完成限時的 N4 模擬考並複習錯題，再通過檢定測驗，完成 N4。"
+        "zhHant": "完成限時的 N4 模擬考並複習錯題，再通過關卡測驗，完成 N4。"
       },
       "steps": [
         {

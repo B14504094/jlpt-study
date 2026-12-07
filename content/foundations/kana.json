@@ -93,8 +93,8 @@
       "ja": "{特殊音|とくしゅおん}",
       "title": { "en": "Extended katakana", "zhHant": "外來語的特殊拼法" },
       "about": {
-        "en": "Katakana has extra combinations for sounds in foreign words: a kana followed by a small ァ ィ ゥ ェ ォ. The common ones are ファ フィ フェ フォ (fa fi fe fo), ティ ディ (ti di), トゥ ドゥ (tu du), デュ (dyu), ウィ ウェ ウォ (wi we wo), シェ ジェ チェ (she je che) and ツァ ツェ ツォ (tsa tse tso). ヴ is sometimes used for v.",
-        "zhHant": "片假名另有一些組合，用來表示外來語的發音：假名後面接小寫的「ァ ィ ゥ ェ ォ」。常見的有「ファ フィ フェ フォ」（fa fi fe fo）、「ティ ディ」（ti di）、「トゥ ドゥ」（tu du）、「デュ」（dyu）、「ウィ ウェ ウォ」（wi we wo）、「シェ ジェ チェ」（she je che）和「ツァ ツェ ツォ」（tsa tse tso）。有時也會用「ヴ」來表示 v 音。"
+        "en": "Katakana has extra combinations for sounds in foreign words: a kana followed by a small ァ ィ ゥ ェ ォ (or ュ). The common ones are ファ フィ フェ フォ (fa fi fe fo), ティ ディ (ti di), トゥ ドゥ (tu du), デュ (dyu), ウィ ウェ ウォ (wi we wo), シェ ジェ チェ (she je che) and ツァ ツェ ツォ (tsa tse tso). ヴ is sometimes used for v, as in ヴァ ヴィ ヴェ ヴォ (va vi ve vo).",
+        "zhHant": "片假名另有一些組合，用來表示外來語的發音：假名後面接小寫的「ァ ィ ゥ ェ ォ」（或「ュ」）。常見的有「ファ フィ フェ フォ」（fa fi fe fo）、「ティ ディ」（ti di）、「トゥ ドゥ」（tu du）、「デュ」（dyu）、「ウィ ウェ ウォ」（wi we wo）、「シェ ジェ チェ」（she je che）和「ツァ ツェ ツォ」（tsa tse tso）。有時也會用「ヴ」來表示 v 音，如「ヴァ ヴィ ヴェ ヴォ」（va vi ve vo）。"
       },
       "examples": [
         { "ja": "パーティー", "en": "party", "zhHant": "派對" },

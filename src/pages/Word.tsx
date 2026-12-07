@@ -5,7 +5,6 @@ import { LEVELS, type VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { isVerbGroup, looksIchidan } from '../lib/conjugate.ts'
 import { groupReason } from '../lib/conjDrill.ts'
-import { wordFurigana } from '../lib/furigana.ts'
 import { conjugableOf, type Conjugable } from '../lib/wordClass.ts'
 import { ConjTable } from '../components/conj.tsx'
 import { VocabCard } from '../components/items.tsx'
@@ -68,7 +67,7 @@ function WordBody({ item }: { item: VocabItem }) {
   const lesson = `/level/${item.level}/vocab/${item.lesson}`
   return (
     <article data-testid="word-page">
-      <PageHeader title={<Ja text={wordFurigana(item.word, item.reading)} />} back={lesson} />
+      <PageHeader title={<Ja text={item.word} furigana="never" />} back={lesson} />
       <VocabCard item={item} detailLink={false} />
 
       <SectionTitle>{t('conj.table.title')}</SectionTitle>
@@ -80,14 +79,16 @@ function WordBody({ item }: { item: VocabItem }) {
         </Card>
       )}
 
-      <div className="mt-5 grid gap-2 sm:grid-cols-2">
-        <Link to="/conjugation" className={btn('secondary')}>
-          {t('conj.home.reference')}
-        </Link>
-        <Link to="/conjugation/drill" className={btn('primary')}>
-          {t('conj.drill')}
-        </Link>
-      </div>
+      {(asVerb || asAdj) && (
+        <div className="mt-5 grid gap-2 sm:grid-cols-2">
+          <Link to="/conjugation" className={btn('secondary')}>
+            {t('conj.home.reference')}
+          </Link>
+          <Link to="/conjugation/drill" className={btn('primary')}>
+            {t('conj.drill')}
+          </Link>
+        </div>
+      )}
       <Link to={lesson} className={btn('ghost', 'mt-2 w-full')}>
         ← {t('conj.word.lesson')}
       </Link>

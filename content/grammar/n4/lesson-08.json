@@ -10,11 +10,11 @@
       "zhHant": "被…（被動）"
     },
     "explanation": {
-      "en": "The passive makes the person or thing that receives an action the subject, and marks the doer with に: 先生が私をほめました → 私は先生にほめられました ('I was praised by my teacher'). Group 1 verbs change the final kana to the あ-row and add れる (書く → 書かれる, 言う → 言われる); Group 2 verbs replace る with られる (見る → 見られる); する → される and 来る → 来られる. The result conjugates like a Group 2 verb (ほめられます, ほめられた), and when the doer is unknown or unimportant it is simply left out: 会議は三階で開かれます.",
-      "zhHant": "被動句把承受動作的人或東西當作主語，做動作的人用「に」表示：「先生が私をほめました」→「私は先生にほめられました」（我被老師稱讚了）。第Ⅰ類動詞把語尾改成「あ」段再加「れる」（「書く」→「書かれる」、「言う」→「言われる」）；第Ⅱ類動詞把「る」換成「られる」（「見る」→「見られる」）；「する」→「される」、「来る」→「来られる」。變成被動形之後按照第Ⅱ類動詞變化（「ほめられます」「ほめられた」）；做動作的人不清楚或不重要時可以省略：「会議は三階で開かれます」。"
+      "en": "The passive makes the person or thing that receives an action the subject, and marks the doer with に: 先生が私をほめました → 私は先生にほめられました ('I was praised by my teacher'). Group 1 verbs change the final kana to the あ-row and add れる (書く → 書かれる; う becomes わ, so 言う → 言われる); Group 2 verbs replace る with られる (見る → 見られる); する → される and 来る → 来られる. The result conjugates like a Group 2 verb (ほめられます, ほめられた), and when the doer is unknown or unimportant it is simply left out: 会議は三階で開かれます.",
+      "zhHant": "被動句把承受動作的人或東西當作主語，做動作的人用「に」表示：「先生が私をほめました」→「私は先生にほめられました」（我被老師稱讚了）。第Ⅰ類動詞把語尾改成「あ」段再加「れる」（「書く」→「書かれる」；語尾「う」要變成「わ」，所以「言う」→「言われる」）；第Ⅱ類動詞把「る」換成「られる」（「見る」→「見られる」）；「する」→「される」、「来る」→「来られる」。變成被動形之後按照第Ⅱ類動詞變化（「ほめられます」「ほめられた」）；做動作的人不清楚或不重要時可以省略：「会議は三階で開かれます」。"
     },
     "notes": {
-      "en": "Japanese uses the passive more than English when something is done to you, so 'My teacher praised me' is more naturally 先生にほめられました. Chinese 被 often sounds negative, but this direct passive is neutral and works for good things too (ほめられる 'be praised', 招待される 'be invited'). The Group 2 passive looks exactly like the potential (見られる 'be seen' or 'can see'), so the particles and context decide which one it is.",
+      "en": "Japanese uses the passive more than English when something is done to you, so 'My teacher praised me' is more naturally 先生にほめられました. The Group 2 passive looks exactly like the potential (見られる 'be seen' or 'can see'), so the particles and context decide which one it is.",
       "zhHant": "日文比中文更常用被動句描述別人對自己做的事，例如『老師稱讚了我』，日文通常說「先生にほめられました」。中文的『被』常帶有負面的感覺，但日文這種直接被動是中性的，好事也能用（「ほめられる」『被稱讚』、「招待される」『受邀』）。另外，第Ⅱ類動詞的被動形和可能形長得一樣（「見られる」可以是『被看到』，也可以是『看得到』），要靠助詞和上下文判斷。"
     },
     "keys": ["られ(ます|ました|ません|る|た|て)", "[かがさたなばまわ]れ(ます|ました|ません|る|た|て)"],
@@ -99,7 +99,7 @@
       "zhHant": "日文可以用被動形表示『因為別人的行為而受到困擾』，連沒有受詞的自動詞也能這樣用：「雨に降られました」（被雨淋了）、「赤ちゃんに泣かれて眠れませんでした」（嬰兒一直哭，害我睡不著）。受害的人是主語（常常是省略掉的「私」），造成困擾的人用「に」，被影響到的自己的東西保留「を」：「弟にケーキを食べられました」（我的蛋糕被弟弟吃掉了）。被動形本身就帶有『真是困擾』的語氣。"
     },
     "notes": {
-      "en": "English has almost no equivalent ('got rained on' is close), so English speakers tend to say 弟が私のケーキを食べました, which states the fact but not your annoyance. Chinese 被 can be adversative too, but Chinese cannot say 'I was rained by the rain' or 'I was cried by the baby', so intransitive verbs such as 降る, 泣く, 来る and 騒ぐ need extra practice. When someone does something nice for you, use 〜てもらう or 〜てくれる instead: 友達に傘を貸してもらいました, not ✗ 貸されました.",
+      "en": "English has almost no equivalent ('got rained on' is close), so English speakers tend to say 弟が私のケーキを食べました, which states the fact but not your annoyance. When someone does something nice for you, use 〜てもらう or 〜てくれる instead: 友達に傘を貸してもらいました, not ✗ 貸されました.",
       "zhHant": "中文雖然也有表示受害的『被』，但不能說『我被雨下了』或『我被嬰兒哭了』，所以「降る」「泣く」「来る」「騒ぐ」這類自動詞的受害被動要特別練習。英語母語者常說成「弟が私のケーキを食べました」，這只是陳述事實，聽不出自己的不滿。如果別人為你做了好事，要用「〜てもらう」或「〜てくれる」：「友達に傘を貸してもらいました」，不說「貸されました」。"
     },
     "keys": ["られ(ます|ました|ません|る|た|て)", "[かがさたなばまわ]れ(ます|ました|ません|る|た|て)"],
@@ -184,7 +184,7 @@
       "zhHant": "被動句的主語如果是被創造、發現或決定出來的東西，例如建築、書、規定或發明，做這件事的人要用「によって」，而不用「に」：「この学校の規則は生徒たちによって決められました」（這所學校的校規是由學生們決定的）。語氣客觀、稍微正式，常出現在歷史、新聞和說明文中，常搭配「書く」「建てる」「作る」「決める」等動詞。"
     },
     "notes": {
-      "en": "With verbs of creating, に sounds wrong (✗ この寺は有名な人に建てられました), so use によって. On the other hand, everyday actions done to people take に: 先生にほめられました, not the stiff 先生によってほめられました. English 'by' covers both, so English speakers tend to overuse によって, while Chinese 由 matches it quite well; later you will also meet によって meaning 'depending on' (人によって違う), which is a different use.",
+      "en": "With verbs of creating, に sounds wrong (✗ この寺は有名な人に建てられました), so use によって. On the other hand, everyday actions done to people take に: 先生にほめられました, not the stiff 先生によってほめられました. English 'by' covers both, so English speakers tend to overuse によって; later you will also meet によって meaning 'depending on' (人によって違う), which is a different use.",
       "zhHant": "表示創作的動詞（「書く」「建てる」「作る」等）在被動句中不能用「に」表示作者（✗「この寺は有名な人に建てられました」），要用「によって」。反過來說，對人做的日常動作要用「に」：說「先生にほめられました」，說成「先生によってほめられました」會很生硬。英語的 by 兩種情況都能用，所以英語母語者容易濫用「によって」；中文的『由…』和它很接近。以後還會學到表示『依…而不同』的「によって」（「人によって違う」），那是另一種用法。"
     },
     "keys": ["によって"],
@@ -265,11 +265,11 @@
       "zhHant": "讓…做；叫…做（使役）"
     },
     "explanation": {
-      "en": "The causative says that someone makes or lets another person do something. Group 1 verbs change the final kana to the あ-row and add せる (書く → 書かせる, 言う → 言わせる); Group 2 verbs replace る with させる (食べる → 食べさせる); する → させる and 来る → 来させる. The person made to act takes に when the verb already has an object (弟に牛乳を飲ませる), and usually を when it doesn't (子どもを公園で遊ばせる). Whether it means 'make' or 'let' depends on the situation.",
-      "zhHant": "使役形表示讓別人或叫別人做某件事。第Ⅰ類動詞把語尾改成「あ」段再加「せる」（「書く」→「書かせる」、「言う」→「言わせる」）；第Ⅱ類動詞把「る」換成「させる」（「食べる」→「食べさせる」）；「する」→「させる」、「来る」→「来させる」。被叫去做事的人，如果動詞已經有受詞，用「に」（「弟に牛乳を飲ませる」）；動詞沒有受詞時，通常用「を」（「子どもを公園で遊ばせる」）。是『強迫』還是『允許』，要看情境判斷。"
+      "en": "The causative says that someone makes or lets another person do something. Group 1 verbs change the final kana to the あ-row and add せる (書く → 書かせる; う becomes わ, so 言う → 言わせる); Group 2 verbs replace る with させる (食べる → 食べさせる); する → させる and 来る → 来させる. The person made to act takes に when the verb already has an object (弟に牛乳を飲ませる), and usually を when it doesn't (子どもを公園で遊ばせる). Whether it means 'make' or 'let' depends on the situation.",
+      "zhHant": "使役形表示讓別人或叫別人做某件事。第Ⅰ類動詞把語尾改成「あ」段再加「せる」（「書く」→「書かせる」；語尾「う」要變成「わ」，所以「言う」→「言わせる」）；第Ⅱ類動詞把「る」換成「させる」（「食べる」→「食べさせる」）；「する」→「させる」、「来る」→「来させる」。被叫去做事的人，如果動詞已經有受詞，用「に」（「弟に牛乳を飲ませる」）；動詞沒有受詞時，通常用「を」（「子どもを公園で遊ばせる」）。是『強迫』還是『允許』，要看情境判斷。"
     },
     "notes": {
-      "en": "Because it implies power over the other person, don't use it about superiors (✗ 先生に説明させました); ask them with 〜ていただけませんか instead, and to ask permission for yourself use 〜させてください. Chinese 讓／叫 work much the same way, but remember the particle: に for verbs with an object, を for verbs without one. Compare 〜てもらう, which asks for a favour rather than using authority.",
+      "en": "Because it implies power over the other person, don't use it about superiors (✗ 先生に説明させました); ask them with 〜ていただけませんか instead, and to ask permission for yourself use 〜させてください. Compare 〜てもらう, which asks for a favour rather than using authority.",
       "zhHant": "使役帶有『上對下』的意味，所以不能用在長輩或上司身上（✗「先生に説明させました」），請對方做事時要用「〜ていただけませんか」；想請對方允許自己做某事，則用「〜させてください」。中文的『讓、叫』用法很相似，但要注意助詞：動詞有受詞時用「に」，沒有受詞時用「を」。另外請和「〜てもらう」比較：「〜てもらう」是拜託別人幫忙，不是用權威命令。"
     },
     "keys": ["させ", "[かがさたなばまわら]せ(ます|ました|ません|る|た|て)"],
@@ -524,7 +524,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「やすい」表示容易做或容易發生，加上「にくい」表示不容易做：「このペンは書きやすいです」（這支筆很好寫）、「先生の字は小さくて読みにくいです」（老師的字很小，不好讀）。加上之後變成「い」形容詞，可以照「い」形容詞變化，也可以修飾名詞：「書きやすくない」「読みにくかった」「わかりやすい説明」。「やすい」也能表示容易發生某種情況：「冬はかぜをひきやすいです」（冬天容易感冒）。"
     },
     "notes": {
-      "en": "The subject is the thing, not the person: この本は読みやすいです, not ✗ 私は読みやすいです. Don't confuse 〜やすい with the adjective 安い 'cheap', which sounds the same. Chinese speakers: 好吃 and 好看 mean 'tasty' and 'nice-looking', while 食べやすい and 見やすい mean 'easy to eat' and 'easy to see'; and にくい describes how hard something is by nature (読みにくい字), whereas 'I can't read it' is 読めません.",
+      "en": "The subject is the thing, not the person: この本は読みやすいです, not ✗ 私は読みやすいです. Don't confuse 〜やすい with the adjective 安い 'cheap', which sounds the same.",
       "zhHant": "主語是東西，不是人：說「この本は読みやすいです」，不說「私は読みやすいです」。不要和意思是『便宜』的「安い」搞混，兩者發音相同。中文的『好吃、好看』是『美味、漂亮』的意思，但「食べやすい」「見やすい」是『容易吃、容易看清楚』，意思不同。另外，「にくい」是說東西本身不好做（「読みにくい字」），如果是自己看不懂，要說「読めません」。"
     },
     "keys": ["やす(い|く|かっ)", "にく(い|く|かっ)"],

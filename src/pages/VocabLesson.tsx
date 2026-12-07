@@ -23,14 +23,14 @@ export function LessonNav({ base, lesson, count }: { base: string; lesson: numbe
   return (
     <div className="mt-5 grid grid-cols-2 gap-2">
       {lesson > 1 ? (
-        <Link to={`${base}/${lesson - 1}`} className={btn('ghost')}>
+        <Link to={`${base}/${lesson - 1}`} className={btn('secondary', 'justify-self-start')}>
           ← {t('lesson.prev')}
         </Link>
       ) : (
         <span />
       )}
       {lesson < count && (
-        <Link to={`${base}/${lesson + 1}`} className={btn('ghost')} data-testid="next-lesson">
+        <Link to={`${base}/${lesson + 1}`} className={btn('secondary', 'col-start-2 justify-self-end')} data-testid="next-lesson">
           {t('lesson.next')} →
         </Link>
       )}

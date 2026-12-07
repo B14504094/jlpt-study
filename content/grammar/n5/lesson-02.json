@@ -96,7 +96,7 @@
     "level": "N5",
     "lesson": 2,
     "pattern": "ここ／そこ／あそこ／どこ",
-    "formation": "ここ／そこ／あそこ + は + N + です；N + は + ここ／そこ／あそこ／どこ + です",
+    "formation": "ここ／そこ／あそこ + は + N + です；N + は + ここ／そこ／あそこ／どこ + です（か）",
     "meaning": {
       "en": "here / there (near you) / over there / where",
       "zhHant": "這裡／那裡（靠近對方）／那裡（離雙方都遠）／哪裡"
@@ -189,7 +189,7 @@
     "lesson": 2,
     "pattern": "〜があります／〜がいます",
     "formation": "（場所 + に）+ N + が + あります／います",
-    "meaning": { "en": "there is / there are; have", "zhHant": "有…" },
+    "meaning": { "en": "there is / there are; have", "zhHant": "有（東西／人）" },
     "explanation": {
       "en": "Both verbs say that something exists, and the thing that exists is marked with が. Use あります for lifeless things and plants (本があります, \"There is a book\") and います for people and animals (学生がいます, \"There are students\"). To say where, put the place with に first: 教室に学生がいます, \"There are students in the classroom.\" The negatives are ありません and いません.",
       "zhHant": "這兩個動詞都表示存在，相當於中文的『有』，存在的人或物用「が」標示。沒有生命的東西和植物用「あります」，例如「本があります」（有書）；人和動物用「います」，例如「学生がいます」（有學生）。要說明地點時，把「場所＋に」放在前面，例如「教室に学生がいます」（教室裡有學生）。否定形分別是「ありません」和「いません」。"
@@ -278,7 +278,7 @@
     "lesson": 2,
     "pattern": "〜は〜にあります／います",
     "formation": "N + は + 場所 + に + あります／います",
-    "meaning": { "en": "N is in / at (a place)", "zhHant": "N 在（某個地方）" },
+    "meaning": { "en": "A is in / at (a place)", "zhHant": "A 在（某個地方）" },
     "explanation": {
       "en": "Use this pattern to say where a particular thing or person is. The thing you are talking about becomes the topic with は, the place takes に, and the verb is あります for things or います for people and animals: 鍵はかばんの中にあります, \"The key is in the bag.\" To ask, put どこ in the place slot: エレベーターはどこにありますか.",
       "zhHant": "這個句型用來說明某個特定的人或物在哪裡，相當於中文的『在』。要談的人或物用「は」提示為主題，地點後面加「に」，東西用「あります」，人和動物用「います」，例如「鍵はかばんの中にあります」（鑰匙在包包裡）。詢問位置時，把地點換成「どこ」，例如「エレベーターはどこにありますか」（電梯在哪裡？）。"

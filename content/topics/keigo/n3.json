@@ -198,7 +198,7 @@
           "lines": [
             { "speaker": "受付", "ja": "お{電話|でんわ}ありがとうございます。さくら{旅行|りょこう}でございます。", "en": "Thank you for calling. Sakura Travel.", "zhHant": "感謝您的來電，這裡是櫻花旅行社。" },
             { "speaker": "林", "ja": "わたくし、みどり{銀行|ぎんこう}の{林|はやし}と{申|もう}します。いつもお{世話|せわ}になっております。", "en": "This is Hayashi from Midori Bank. Thank you for your continued support.", "zhHant": "敝姓林，在綠銀行服務。一直以來承蒙關照。" },
-            { "speaker": "受付", "ja": "こちらこそ、お{世話|せわ}になっております。", "en": "Thank you for yours, too.", "zhHant": "我們才是承蒙您的關照。" },
+            { "speaker": "受付", "ja": "こちらこそ、お{世話|せわ}になっております。", "en": "Likewise, thank you for your continued support.", "zhHant": "我們才是承蒙您的關照。" },
             { "speaker": "林", "ja": "{恐|おそ}れ{入|い}りますが、{営業部|えいぎょうぶ}の{田中|たなか}{様|さま}はいらっしゃいますか。", "en": "Excuse me, is Mr Tanaka from the sales department available?", "zhHant": "不好意思，請問業務部的田中先生在嗎？" },
             { "speaker": "受付", "ja": "{申|もう}し{訳|わけ}ございません。{田中|たなか}はただいま{席|せき}を{外|はず}しております。{戻|もど}りましたら、{折|お}り{返|かえ}しお{電話|でんわ}いたしましょうか。", "en": "I'm very sorry, Tanaka is away from his desk at the moment. Shall we call you back when he returns?", "zhHant": "非常抱歉，田中現在不在座位上。等他回來，要不要請他回電給您？" },
             { "speaker": "林", "ja": "はい、お{願|ねが}いいたします。", "en": "Yes, please.", "zhHant": "好的，麻煩您了。" },
@@ -278,7 +278,7 @@
           "items": [
             { "ja": "{体調|たいちょう}が{悪|わる}いので、{今日|きょう}は{早|はや}めに{帰|かえ}らせていただけませんか。", "en": "I'm not feeling well. Could I possibly leave a little early today?", "zhHant": "我身體不太舒服，今天可以讓我早點回去嗎？" },
             { "ja": "それでは、{会議|かいぎ}を{始|はじ}めさせていただきます。", "en": "Well then, let us begin the meeting.", "zhHant": "那麼，會議現在開始。" },
-            { "ja": "こちらの{資料|しりょう}を{使|つか}わせていただきました。", "en": "I made use of these documents of yours.", "zhHant": "我使用了貴方的這份資料。" },
+            { "ja": "こちらの{資料|しりょう}を{使|つか}わせていただきました。", "en": "I made use of these documents of yours.", "zhHant": "我使用了您這邊的這份資料。" },
             { "ja": "{本日|ほんじつ}はこれで{失礼|しつれい}させていただきます。", "en": "If you'll excuse me, I'll be leaving now for today.", "zhHant": "今天就先告辭了。" }
           ]
         },
@@ -292,8 +292,8 @@
         {
           "type": "text",
           "text": {
-            "en": "Watch the form, too. {五段|ごだん} verbs take 〜せていただく: {読|よ}ませて, {休|やす}ませて, {帰|かえ}らせて. Adding an extra さ, as in {読|よ}まさせていただく, is a common mistake known as さ{入|い}れ{言葉|ことば}. Only {一段|いちだん} verbs and する take させて.",
-            "zhHant": "也要注意形式。第Ⅰ類動詞接「〜せていただく」：「{読|よ}ませて」「{休|やす}ませて」「{帰|かえ}らせて」。多加一個「さ」說成「{読|よ}まさせていただく」是常見的錯誤，叫做「さ{入|い}れ{言葉|ことば}」。只有第Ⅱ類動詞和「する」才接「させて」。"
+            "en": "Watch the form, too. {五段|ごだん} verbs take 〜せていただく: {読|よ}ませて, {休|やす}ませて, {帰|かえ}らせて. Adding an extra さ, as in {読|よ}まさせていただく, is a common mistake known as さ{入|い}れ{言葉|ことば}. Only {一段|いちだん} verbs, する and {来|く}る take させて.",
+            "zhHant": "也要注意形式。第Ⅰ類動詞接「〜せていただく」：「{読|よ}ませて」「{休|やす}ませて」「{帰|かえ}らせて」。多加一個「さ」說成「{読|よ}まさせていただく」是常見的錯誤，叫做「さ{入|い}れ{言葉|ことば}」。只有第Ⅱ類動詞、「する」和「{来|く}る」才接「させて」。"
           }
         },
         {

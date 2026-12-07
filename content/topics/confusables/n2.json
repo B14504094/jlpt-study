@@ -377,13 +377,13 @@
         },
         {
           "id": "n2-q-confusables-11",
-          "ja": "{試験|しけん}の（　）{用紙|ようし}に{名前|なまえ}を{書|か}くのを{忘|わす}れてしまった。",
+          "ja": "{数学|すうがく}の{問題集|もんだいしゅう}の（　）を{見|み}て、{答|こた}え{合|あ}わせをした。",
           "options": ["{解答|かいとう}", "{回答|かいとう}"],
           "answer": 0,
-          "translation": { "en": "I forgot to write my name on the exam answer sheet.", "zhHant": "我忘了在考試的答案卷上寫名字。" },
+          "translation": { "en": "I checked my answers against the solutions in the maths workbook.", "zhHant": "我對照數學習題本的解答來核對答案。" },
           "explain": {
-            "en": "Exam questions have right answers, so the answer sheet is a {解答|かいとう}{用紙|ようし}. {回答|かいとう} is a reply to a question or survey with no single right answer, as in アンケートに{回答|かいとう}する.",
-            "zhHant": "考試題目有正確答案，所以答案卷是「{解答|かいとう}{用紙|ようし}」。「{回答|かいとう}」是回覆沒有標準答案的提問或問卷，例如「アンケートに{回答|かいとう}する」。"
+            "en": "Workbook questions have right answers, so the answers you check against are the {解答|かいとう}. {回答|かいとう} is a reply to a question or survey with no single right answer, as in アンケートに{回答|かいとう}する.",
+            "zhHant": "習題本的題目有正確答案，所以用來對照的是「{解答|かいとう}」。「{回答|かいとう}」是回覆沒有標準答案的提問或問卷，例如「アンケートに{回答|かいとう}する」。"
           }
         }
       ]

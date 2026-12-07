@@ -93,6 +93,8 @@ export function search(index: SearchIndex, query: string, limit = 50): SearchRes
   const raw = lower(query)
   if (!raw) return { vocab: [], grammar: [], more: false }
   const q = strip(raw)
+  // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".
+  const rawEn = raw.replace(/^to\s+/, '') || raw
   const ascii = /^[\x20-\x7e]+$/.test(raw)
   const asKana = toHiragana(q, KANA_OPTS)
   const kanaQuery = isKana(asKana) ? asKana : ''
@@ -105,7 +107,7 @@ export function search(index: SearchIndex, query: string, limit = 50): SearchRes
       const score = Math.max(
         best(e.forms.map((f) => rank(f, q))) * 100 + 40,
         rank(e.kana, kanaQuery) * 100 + 30,
-        ascii ? bestGloss(e.en, raw, rankEnglish) + 10 : 0,
+        ascii ? bestGloss(e.en, rawEn, rankEnglish) + 10 : 0,
         ascii ? rank(e.romaji, romajiQuery) * 100 : 0,
         ascii ? 0 : bestGloss(e.zh, q, rank) + 10,
       )
@@ -119,7 +121,7 @@ export function search(index: SearchIndex, query: string, limit = 50): SearchRes
       const score = Math.max(
         rank(e.pattern, q) * 100 + 40,
         rank(e.kana, kanaQuery) * 100 + 30,
-        ascii ? rankEnglish(e.en, raw) * 100 + 10 : 0,
+        ascii ? rankEnglish(e.en, rawEn) * 100 + 10 : 0,
         ascii ? rank(e.romaji, romajiQuery) * 100 : 0,
         ascii ? 0 : rank(e.zh, q) * 100 + 10,
       )

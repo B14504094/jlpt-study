@@ -68,7 +68,7 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
       )}
       {translation && (
         <div className="mt-3 text-sm text-slate-600 dark:text-slate-300">
-          <button type="button" className="font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setOpen(!open)} aria-expanded={open}>
+          <button type="button" className="inline-flex min-h-11 items-center font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setOpen(!open)} aria-expanded={open}>
             {t(open ? 'q.hideTranslation' : 'q.showTranslation')}
           </button>
           {open && <Loc text={passage.translation} block className="mt-2 whitespace-pre-line leading-relaxed" />}

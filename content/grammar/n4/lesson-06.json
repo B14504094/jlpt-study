@@ -14,7 +14,7 @@
       "zhHant": "動詞「て」形加上「あげる」，表示為別人做某件事、給別人好處。做這件事的是自己、自己這邊的人或第三者，受惠的人用「に」標示，例如「妹に本を読んであげました」（我唸書給妹妹聽）。如果幫忙的對象是對方的東西，就用「の」，例如「おばあさんの荷物を持ってあげました」（我幫老奶奶提行李）。對長輩有謙讓的「〜てさしあげる」，對動植物則用「〜てやる」。"
     },
     "notes": {
-      "en": "Because あげる presents your action as a favour, saying 〜てあげます to the person themselves — especially a superior — can sound patronising; to offer help, say 〜ましょうか (持ちましょうか). Chinese 幫 goes with anything, but in Japanese the particle depends on the verb: when you help with someone's things, use の (✗ おばあさんに荷物を持ってあげた). Describing a favour to a third party is fine: 母に料理を作ってあげました.",
+      "en": "Because あげる presents your action as a favour, saying 〜てあげます to the person themselves — especially a superior — can sound patronising; to offer help, say 〜ましょうか (持ちましょうか). Describing a favour to a third party is fine: 母に料理を作ってあげました.",
       "zhHant": "「あげる」會把自己的動作說成是給對方的恩惠，所以直接對本人（特別是長輩）說「〜てあげます」聽起來有施恩的味道；想主動幫忙時要說「〜ましょうか」（例如「持ちましょうか」）。中文的『幫』什麼都能用，日文卻要看動詞決定助詞：幫忙處理對方的東西時要用「の」，不能說「おばあさんに荷物を持ってあげた」。向第三者描述自己為別人做的事則沒有問題，例如「母に料理を作ってあげました」。"
     },
     "keys": ["てあげ", "であげ"],
@@ -99,7 +99,7 @@
       "zhHant": "動詞「て」形加上「くれる」，表示別人為說話者或說話者這一方（家人、同學、同事）做了某件事，例如「友達が引っ越しを手伝ってくれました」（朋友來幫我搬家）。做動作的人用「が」或「は」標示，接受者「私に」通常省略。這個句型帶有感謝的心情。用疑問句「〜てくれない？／〜てくれませんか」就是請對方幫忙。"
     },
     "notes": {
-      "en": "Japanese adds くれる where English and Chinese simply state the fact: 母が作りました is neutral, but 母が作ってくれました shows you are grateful, and leaving it out can sound cold. くれる always points toward me, so it cannot describe your own favours to others (✗ 私が友達に教えてくれました → ○ 教えてあげました). 〜てもらう describes the same event with me as the subject: 友達が手伝ってくれた ＝ 友達に手伝ってもらった.",
+      "en": "Japanese adds くれる where English simply states the fact: 母が作りました is neutral, but 母が作ってくれました shows you are grateful, and leaving it out can sound cold. くれる always points toward me, so it cannot describe your own favours to others (✗ 私が友達に教えてくれました → ○ 教えてあげました). 〜てもらう describes the same event with me as the subject: 友達が手伝ってくれた ＝ 友達に手伝ってもらった.",
       "zhHant": "英文和中文只要陳述事實，日文卻常加上「くれる」：「母が作りました」只是中性的敘述，「母が作ってくれました」才表示感謝，不加有時會顯得冷淡。「くれる」的方向一定是朝向我，自己為別人做的事不能用（✗「私が友達に教えてくれました」→ ○「教えてあげました」）。「〜てもらう」是以我為主語描述同一件事：「友達が手伝ってくれた」＝「友達に手伝ってもらった」。"
     },
     "keys": ["てくれ", "でくれ"],
@@ -184,7 +184,7 @@
       "zhHant": "動詞「て」形加上「もらう」，是從接受者的角度描述受到的幫助：接受者（多半是「私」，通常省略）是主語，做動作的人用「に」標示，例如「友達にカメラの使い方を教えてもらいました」（朋友教了我相機的用法）。常暗示是自己拜託對方的。用可能形「〜てもらえませんか」（能不能幫我…？）就成了禮貌的請託。"
     },
     "notes": {
-      "en": "The trap is the particle: the doer takes に, not が (✗ 友達が教えてもらいました would mean the friend was the one who got taught). English 'have someone do' can sound bossy, but 〜てもらう is about receiving a kindness; Chinese speakers can think of 請…幫我. Compared with 〜てくれる, it puts more weight on your own request: 先生に説明してもらった suggests you asked, while 先生が説明してくれた suggests the teacher offered.",
+      "en": "The trap is the particle: the doer takes に, not が (✗ 友達が教えてもらいました would mean the friend was the one who got taught). English 'have someone do' can sound bossy, but 〜てもらう is about receiving a kindness. Compared with 〜てくれる, it puts more weight on your own request: 先生に説明してもらった suggests you asked, while 先生が説明してくれた suggests the teacher offered.",
       "zhHant": "最容易錯的是助詞：做動作的人要用「に」，不能用「が」（「友達が教えてもらいました」會變成朋友是受教的一方）。英文的 have someone do 有時帶有命令的感覺，「〜てもらう」卻是接受對方的好意，可以想成中文的『請…幫我』。和「〜てくれる」比較，「〜てもらう」較強調是自己拜託的：「先生に説明してもらった」暗示是我請老師說明，「先生が説明してくれた」則比較像老師主動說明。"
     },
     "keys": ["てもら", "でもら"],
@@ -223,7 +223,7 @@
         "options": ["が", "に", "を", "で"],
         "answer": 1,
         "en": "I had my older sister help me with my homework.",
-        "zhHant": "姊姊幫我做了功課。"
+        "zhHant": "姊姊幫我一起做了功課。"
       },
       {
         "kind": "form",
@@ -354,7 +354,7 @@
       "zhHant": "每個授受動詞都有表示敬意的說法：長輩或上司給我東西時，用「くださる」代替「くれる」（「先生が辞書をくださいました」）；我從長輩那裡得到東西時，用「いただく」代替「もらう」（「先生にいただきました」）；我給長輩東西時，用「さしあげる」代替「あげる」（「先生に花をさしあげました」）。「やる」則是比較隨便的說法，用於動植物（「花に水をやる」），口語中也用於弟妹等晚輩。這些動詞也都可以接在「て」形後面，例如「送っていただきました」「教えてくださいました」。"
     },
     "notes": {
-      "en": "First decide the direction (who gives to whom: あげる／くれる／もらう), then choose the polite version; Chinese uses the same 給 whatever the status, so this two-step check helps. くださる is irregular: くださいます, くださいました (✗ くださります). さしあげる is formal and, said straight to the person, can sound pushy, so it is mostly used when telling others about it; やる to people sounds rough, and many people now say あげる even to pets.",
+      "en": "First decide the direction (who gives to whom: あげる／くれる／もらう), then choose the polite version. くださる is irregular: くださいます, くださいました (✗ くださります). さしあげる is formal and, said straight to the person, can sound pushy, so it is mostly used when telling others about it; やる to people sounds rough, and many people now say あげる even to pets.",
       "zhHant": "先決定方向（誰給誰：「あげる／くれる／もらう」），再選擇敬語的版本；中文不管身分都說『給』，所以這兩個步驟很有幫助。「くださる」的變化不規則：「くださいます」「くださいました」（✗「くださります」）。「さしあげる」很正式，當面對長輩說可能顯得強迫，多半用在向別人敘述的時候；對人用「やる」聽起來粗魯，現在也有很多人對寵物說「あげる」。"
     },
     "keys": ["くださ", "いただ", "さしあげ", "やりま", "やる", "やった"],
@@ -411,14 +411,14 @@
         "options": ["くださいました", "くれました", "やってくれました", "さしあげました"],
         "answer": 3,
         "en": "On graduation day, I gave my teacher a letter.",
-        "zhHant": "畢業典禮那天，我寫了一封信送給老師。"
+        "zhHant": "畢業典禮那天，我送了一封信給老師。"
       }
     ],
     "order": [
       {
-        "prefix": "{先生|せんせい}に",
-        "pieces": ["{教|おし}えて", "いただいた", "{歌|うた}を", "{今|いま}でも"],
-        "suffix": "よく{歌|うた}います。",
+        "prefix": "{今|いま}でも{先生|せんせい}に",
+        "pieces": ["{教|おし}えて", "いただいた", "{歌|うた}を", "よく"],
+        "suffix": "{歌|うた}います。",
         "en": "I still often sing the song my teacher taught me.",
         "zhHant": "老師教我的歌，我到現在還常常唱。"
       }
@@ -525,7 +525,7 @@
     },
     "notes": {
       "en": "Compared with 〜てもいいですか, 〜させてください sounds more eager: you are asking to be allowed, often when volunteering or asking a boss for time off. Common mistakes are building it on the ます-stem (✗ 帰りさせてください) and adding an extra さ to Group 1 verbs (✗ 休まさせてください). Be careful with 見る: 見せてください means 'please show me', while 見させてください means 'please let me look'.",
-      "zhHant": "和「〜てもいいですか」比起來，「〜させてください」更積極地表達想做的意願，常用於自告奮勇或向上司請假。常見錯誤是接在「ます」形後面（✗「帰りさせてください」），或在第Ⅰ類動詞多加一個「さ」（✗「休まさせてください」）。「見る」要特別小心：「見せてください」是『請給我看』，「見させてください」是『請讓我看』。"
+      "zhHant": "和「〜てもいいですか」比起來，「〜させてください」更積極地表達想做的意願，常用於自告奮勇或向上司請假。常見錯誤是接在「ます」形去掉「ます」後的語幹後面（✗「帰りさせてください」），或在第Ⅰ類動詞多加一個「さ」（✗「休まさせてください」）。「見る」要特別小心：「見せてください」是『請給我看』，「見させてください」是『請讓我看』。"
     },
     "keys": ["せてください", "せていただ"],
     "examples": [

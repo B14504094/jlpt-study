@@ -64,8 +64,8 @@
         {
           "type": "text",
           "text": {
-            "en": "The formal words replace only some uses. にて and において take the place of the で that marks where something is held, not the で of a tool in everyday sentences: write {箸|はし}で{食|た}べる. And において never replaces the に of existence: {大阪|おおさか}に{住|す}んでいる, never {大阪|おおさか}において{住|す}んでいる.",
-            "zhHant": "這些正式說法只取代部分用法。「にて」和「において」取代的是表示舉辦地點的「で」，不是日常句子裡表示工具的「で」：要寫「{箸|はし}で{食|た}べる」。「において」也絕不取代表示存在場所的「に」：要說「{大阪|おおさか}に{住|す}んでいる」，不能說「{大阪|おおさか}において{住|す}んでいる」。"
+            "en": "The formal words replace only some uses. にて and において take the place of the で that marks where something is held, not the で of an everyday tool or means such as {箸|はし} (write {箸|はし}で{食|た}べる; にて is used only for a medium in notices, like メールにて). And において never replaces the に of existence: {大阪|おおさか}に{住|す}んでいる, never {大阪|おおさか}において{住|す}んでいる.",
+            "zhHant": "這些正式說法只取代部分用法。「にて」和「において」取代的是表示舉辦地點的「で」，不是日常句子裡表示一般工具的「で」（公告裡只有電子郵件、網站這類媒介才用「にて」）：要寫「{箸|はし}で{食|た}べる」。「において」也絕不取代表示存在場所的「に」：要說「{大阪|おおさか}に{住|す}んでいる」，不能說「{大阪|おおさか}において{住|す}んでいる」。"
           }
         },
         {
@@ -165,7 +165,7 @@
           "rows": [
             ["へ、に", "への", "{両親|りょうしん}への{手紙|てがみ}", { "en": "a letter to my parents", "zhHant": "給父母的信" }],
             ["で", "での", "{日本|にほん}での{生活|せいかつ}", { "en": "life in Japan", "zhHant": "在日本的生活" }],
-            ["から", "からの", "{会社|かいしゃ}からの{連絡|れんらく}", { "en": "a message from the company", "zhHant": "公司來的聯絡" }],
+            ["から", "からの", "{会社|かいしゃ}からの{連絡|れんらく}", { "en": "a message from the company", "zhHant": "來自公司的聯絡" }],
             ["と", "との", "{友達|ともだち}との{約束|やくそく}", { "en": "a promise made with a friend", "zhHant": "和朋友的約定" }],
             ["まで", "までの", "{空港|くうこう}までの{時間|じかん}", { "en": "the time it takes to get to the airport", "zhHant": "到機場所需的時間" }]
           ]
@@ -432,7 +432,7 @@
             {
               "ja": "{進路|しんろ}のことで、{担任|たんにん}の{先生|せんせい}に{相談|そうだん}しました。",
               "en": "I asked my homeroom teacher for advice about what to do after school.",
-              "zhHant": "我為了升學方向的事，去請教了班導師。"
+              "zhHant": "我為了畢業後出路的事，去請教了班導師。"
             },
             {
               "ja": "{娘|むすめ}は{父親|ちちおや}によく{似|に}ています。",

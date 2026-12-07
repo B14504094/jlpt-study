@@ -14,7 +14,7 @@
       "zhHant": "動詞「て」形可以把兩個以上的動作依照發生的先後順序連成一句：「Aて、Bます」就是『做A，然後做B』。時態和禮貌程度只由句尾最後一個動詞表示，所以不管是過去、現在還是邀約，前面的「て」形都不變。「て」形的變法要看「ます」前面的音：第Ⅰ類動詞「い・ち・り」→「って」（「買います」→「買って」）、「み・び・に」→「んで」（「飲みます」→「飲んで」）、「き」→「いて」（「書きます」→「書いて」）、「ぎ」→「いで」（「泳ぎます」→「泳いで」）、「し」→「して」（「話します」→「話して」），只有「行きます」例外，變成「行って」。第Ⅱ類動詞直接把「ます」換成「て」（「食べます」→「食べて」、「見ます」→「見て」）；第Ⅲ類（不規則）動詞是「します」→「して」、「来ます」→「来て」，其中「来て」唸作「きて」。"
     },
     "notes": {
-      "en": "The actions are normally done by the same person and are listed in the order they happen; only the last verb carries the tense, so never put ました in the middle (✗ 行きましたて). Don't link verbs with と, which joins nouns only: ✗ 食べますと飲みます → ○ 食べて、飲みます. Chinese can simply line verbs up, but Japanese needs て on every verb except the last; to stress 'only after A' use 〜てから, and to join adjectives or nouns use 〜くて／〜で.",
+      "en": "The actions are normally done by the same person and are listed in the order they happen; only the last verb carries the tense, so never put ました in the middle (✗ 行きましたて). Don't link verbs with と, which joins nouns only: ✗ 食べますと飲みます → ○ 食べて、飲みます.",
       "zhHant": "中文可以直接把動詞排在一起（例如：去超市買東西），但日文除了最後一個動詞以外，每個動詞都要變成「て」形。動詞不能用「と」連接（「と」只能連接名詞），過去式也只能放在句尾，不能說成「行きましたて」。如果想強調做完A才做B，要用「〜てから」；連接形容詞或名詞則用「〜くて／〜で」。"
     },
     "keys": ["て、", "で、"],
@@ -191,7 +191,7 @@
       "zhHant": "動詞「て」形加上「います」，表示動作現在正在進行，相當於中文的『正在…』『在…』：「今、ご飯を食べています」（我現在正在吃飯）。時態和否定都在「います」上變化：「〜ています」（正在做）、「〜ていません」（沒有在做）、「〜ていました」（那時候正在做）。常用於會持續一段時間的動作，例如「食べます」「読みます」「待ちます」，以及「雨が降ります」。"
     },
     "notes": {
-      "en": "English speakers: plain 〜ます means a habit or the future, not 'right now', so 'I'm reading' is 読んでいます, not 読みます. Chinese speakers: 在／正在 comes before the verb, but います follows the て-form, never the ます-stem or the dictionary form (✗ 読みています, ✗ 読むいます). In casual speech い is often dropped (食べてます); with change-of-state verbs such as 結婚します or 知ります the same form describes a state instead, as explained in 〜ている（状態・習慣）.",
+      "en": "English speakers: plain 〜ます means a habit or the future, not 'right now', so 'I'm reading' is 読んでいます, not 読みます. In casual speech い is often dropped (食べてます); with change-of-state verbs such as 結婚します or 知ります the same form describes a state instead, as explained in 〜ている（状態・習慣）.",
       "zhHant": "中文的『在／正在』放在動詞前面，日文則是把動詞變成「て」形之後再接「います」，不能說成「読みています」或「読むいます」。只用「〜ます」表示的是習慣或未來，要說現在正在做，一定要用「〜ています」。口語常省略「い」，說成「食べてます」；另外，「結婚します」「知ります」這類表示瞬間變化的動詞接「〜ています」時，表示的是狀態而不是進行，請看「〜ている（状態・習慣）」。"
     },
     "keys": ["てい(ます|ません|ました)", "でい(ます|ません|ました)"],
@@ -276,7 +276,7 @@
       "zhHant": "「結婚します」「知ります」「住みます」「持ちます」這類動詞接「〜ています」時，不是『正在做』的意思，而是表示某個變化發生之後一直持續到現在的狀態：「結婚しています」是已婚，「知っています」是知道，「東京に住んでいます」是住在東京。另外，同樣的形式也可以表示反覆進行的習慣或職業，例如「銀行で働いています」（在銀行工作）、「毎日、日本語を勉強しています」（每天都在學日語）。"
     },
     "notes": {
-      "en": "English uses simple verbs here (know, live, am married) and Chinese says 結婚了, 知道, 住在…, so both groups tend to forget ています: ✗ 結婚します means 'will get married', and ✗ 東京に住みます is not 'I live in Tokyo'. The negative of 知っています is 知りません, not ✗ 知っていません. Mind the particles: 住んでいます takes に for the place, while 働いています takes で.",
+      "en": "English uses simple verbs here (know, live, am married), so learners tend to forget ています: ✗ 結婚します means 'will get married', and ✗ 東京に住みます is not 'I live in Tokyo'. The negative of 知っています is 知りません, not ✗ 知っていません. Mind the particles: 住んでいます takes に for the place, while 働いています takes で.",
       "zhHant": "中文說結婚了、知道、住在某地時，動詞後面不需要另外加表示狀態的字，所以很容易忘記「ています」；說「結婚します」會變成將來要結婚的意思。「知っています」的否定是「知りません」，不說「知っていません」。助詞也要注意：「住んでいます」的地點用「に」，「働いています」的地點用「で」。"
     },
     "keys": ["てい(ます|ません|ました)", "でい(ます|ません|ました)"],
@@ -361,7 +361,7 @@
       "zhHant": "動詞「て」形加上「もいいです」，表示允許做某件事；句尾加「か」就變成徵求對方同意的問句，例如「入ってもいいですか」（我可以進去嗎？）。字面上的意思是『就算做了也沒關係』。答應時常說「はい、どうぞ」或「ええ、いいですよ」，委婉拒絕時則說「すみません、ちょっと…」。"
     },
     "notes": {
-      "en": "Asking 〜てもいいですか is polite to anyone, but telling a superior 〜てもいいです sounds like granting permission from above, so keep that for rules or for people of equal or lower status. Chinese 可以 covers both ability and permission; for permission use 〜てもいい, not できます. In casual speech も is often dropped (食べていい？); a firm refusal is 〜てはいけません, and 〜なくてもいい means 'don't have to'.",
+      "en": "Asking 〜てもいいですか is polite to anyone, but telling a superior 〜てもいいです sounds like granting permission from above, so keep that for rules or for people of equal or lower status. In casual speech も is often dropped (食べていい？); a firm refusal is 〜てはいけません, and 〜なくてもいい means 'don't have to'.",
       "zhHant": "用「〜てもいいですか」請求許可，對任何人都很禮貌；但直接對長輩或上司說「〜てもいいです」，聽起來像是上對下的准許，要避免。中文的『可以』同時有能力和許可兩種意思，表示許可時要用「〜てもいい」，不要說成「できます」。口語常省略「も」（例如「食べていい？」）；明確禁止用「〜てはいけません」，而「〜なくてもいい」是不做也可以的意思，不要混淆。"
     },
     "keys": ["てもいい", "でもいい"],

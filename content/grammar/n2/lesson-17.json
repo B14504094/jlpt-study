@@ -14,7 +14,7 @@
       "zhHant": "「〜とされる」表示一般公認、官方認定或自古相傳的看法，而不是作者自己的意見：「この寺は八世紀に建てられたとされている」（據說這座寺廟建於八世紀）。名詞和「な」形容詞通常不加「だ」直接接（「原因とされる」「安全とされる」）。屬於正式的書面語，常見於新聞、教科書和報告；「とされてきた」是『長久以來一直被認為…』。"
     },
     "notes": {
-      "en": "と言われている ('people say') is softer and fine in conversation; とされている sounds more official, as if experts or tradition stand behind the view. Compare 〜とみられる, which is an estimate about one specific event, such as a cause or a number. Chinese 被認為 or 一般認為 is a good match; it is not the passive of a real action, just a report of a view.",
+      "en": "と言われている ('people say') is softer and fine in conversation; とされている sounds more official, as if experts or tradition stand behind the view. Compare 〜とみられる, which is an estimate about one specific event, such as a cause or a number.",
       "zhHant": "「と言われている」（大家都說）語氣較輕，口語也能用；「とされている」聽起來較官方，好像有專家或傳統做後盾。請和「〜とみられる」比較，後者是對某件具體事情（原因、數字等）的推測。中文的『被認為』『一般認為』很接近；它並不是某個實際動作的被動，只是轉述一種看法。"
     },
     "keys": ["とされ"],
@@ -99,7 +99,7 @@
         "ja": "警察によると、火事の原因はたばこの火とみられています。",
         "furigana": "{警察|けいさつ}によると、{火事|かじ}の{原因|げんいん}はたばこの{火|ひ}とみられています。",
         "en": "According to the police, the fire is believed to have been caused by a cigarette.",
-        "zhHant": "根據警方的說法，火災原因推測是香菸的火。"
+        "zhHant": "根據警方的說法，火災原因研判是菸蒂引起的。"
       },
       {
         "ja": "今年の夏は、去年より暑くなるとみられる。",
@@ -166,7 +166,7 @@
       "zhHant": "「〜かのようだ」把眼前的情況比喻成實際上並不是那樣的事，使描寫更生動：「彼は何も知らないかのような顔をしていた」（他一副什麼都不知道的樣子——其實他知道）。常和「まるで」一起用。和「ようだ」一樣，接動詞、形容詞時用「かのように」，接名詞時用「かのような」；名詞和「な」形容詞通常加「である」（「夢であるかのよう」）。"
     },
     "notes": {
-      "en": "It always describes something contrary to fact, so it is not for real inference: for 'it looks like rain' say 雨が降りそうだ, not 雨が降るかのようだ. Compared with N4 〜ような and 〜みたいな, it sounds more literary and is common in novels, essays and commentary; in conversation みたいに is more usual. Chinese 彷彿 or 好像…似的 fits well.",
+      "en": "It always describes something contrary to fact, so it is not for real inference: for 'it looks like rain' say 雨が降りそうだ, not 雨が降るかのようだ. Compared with N4 〜ような and 〜みたいな, it sounds more literary and is common in novels, essays and commentary; in conversation みたいに is more usual.",
       "zhHant": "它描述的一定是與事實不符的情況，不能用於真正的推測：『好像要下雨了』要說「雨が降りそうだ」，不說「雨が降るかのようだ」。和N4的「〜ような」「〜みたいな」相比，聽起來較文學，常見於小說、隨筆和評論；日常對話多用「みたいに」。中文的『彷彿』『好像…似的』很貼切。"
     },
     "keys": ["かのよう"],
@@ -318,7 +318,7 @@
       "zhHant": "「にて」是「で」的書面語，非常正式，常見於公告、廣播和商業書信。可以表示場所（「受付は一階にて行っております」）、手段（「結果はメールにてお知らせします」：結果將以電子郵件通知）或結束的時間點：「これにて本日の会議を終わります」（今天的會議到此結束）。"
     },
     "notes": {
-      "en": "You will see it on signs and websites and hear it in announcements, but never use it in casual speech. Unlike において, which is only for where or when something happens, にて can also show a means (電話にて, 書面にて). Don't confuse it with につき, which gives a reason or means 'per'. Chinese 於… or 以… in formal notices is a close match.",
+      "en": "You will see it on signs and websites and hear it in announcements, but never use it in casual speech. Unlike において, which is only for where or when something happens, にて can also show a means (電話にて, 書面にて). Don't confuse it with につき, which gives a reason or means 'per'.",
       "zhHant": "在告示、網站上常會看到，廣播中也常聽到，但日常對話絕對不用。「において」只能表示事情發生的場所或時間，「にて」還能表示手段（「電話にて」「書面にて」）。不要和「につき」搞混，那是表示理由或『每…』。中文公告裡的『於…』『以…』很接近。"
     },
     "keys": ["にて"],
@@ -356,7 +356,7 @@
         "furigana": "お{問|と}い{合|あ}わせは、メールまたはお{電話|でんわ}（　）お{願|ねが}いいたします。",
         "options": ["について", "にとって", "にて", "につき"],
         "answer": 2,
-        "en": "Please send any inquiries by email or telephone.",
+        "en": "Please make any inquiries by email or telephone.",
         "zhHant": "如有疑問，請以電子郵件或電話洽詢。"
       },
       {
@@ -394,7 +394,7 @@
       "zhHant": "「につき」有兩種用法。在告示、正式通知中表示理由，常接在以「中」結尾的名詞後面：「工事中につき、通行止め」（施工中，禁止通行）、「本日は定休日につき、お休みです」（本日公休）。另一種是『每…』：「一人につき三枚まで」（每人限三張）、「一時間につき三百円」（每小時三百日圓）。"
     },
     "notes": {
-      "en": "The 'reason' use is the language of signs, notices and formal letters, not conversation (in speech, say 工事中だから). Don't confuse it with について ('about'): 料金について is 'about the fee', 一時間につき 'per hour'. The 'per' use is also heard in speech, and あたり is a close alternative (一人あたり). Chinese notices say 因… or 施工中 for the first use and 每… for the second.",
+      "en": "The 'reason' use is the language of signs, notices and formal letters, not conversation (in speech, say 工事中だから). Don't confuse it with について ('about'): 料金について is 'about the fee', 一時間につき 'per hour'. The 'per' use is also heard in speech, and あたり is a close alternative (一人あたり).",
       "zhHant": "表示理由的用法是告示、公告和正式書信的語言，不用於對話（口語說「工事中だから」）。不要和「について」（關於）搞混：「料金について」是『關於費用』，「一時間につき」是『每小時』。『每…』的用法在口語中也聽得到，「あたり」（「一人あたり」）意思相近。中文告示第一種用法寫『因…』『施工中』，第二種用法則是『每…』。"
     },
     "keys": ["につき"],
@@ -470,7 +470,7 @@
       "zhHant": "「に至るまで」（「至る」是『到達』）強調範圍一直延伸到極端或意想不到的地方，通常和「から」搭配：「食料品から家具に至るまで」（從食品到家具都…）、「子どもからお年寄りに至るまで」（從小孩到老人）。接時間詞時表示『直到（現在）』：「今日に至るまで」（直到今天）。語氣正式，多用於書面。"
     },
     "notes": {
-      "en": "Plain まで just marks an end point; に至るまで adds 'even that far', so the last item should be the surprising or extreme one (言葉遣いに至るまで注意された, 'even my choice of words was corrected'). Compare N2 〜にわたって, which says something spreads over a whole period or area, and 〜をはじめ, which names a leading example. Chinese 大到…小到… or 從…到…都… is a good match.",
+      "en": "Plain まで just marks an end point; に至るまで adds 'even that far', so the last item should be the surprising or extreme one (言葉遣いに至るまで注意された, 'even my choice of words was corrected'). Compare N2 〜にわたって, which says something spreads over a whole period or area, and 〜をはじめ, which names a leading example.",
       "zhHant": "單純的「まで」只標示終點；「に至るまで」帶有『連這個都…』的意思，所以最後一項應該是令人意外或極端的事物（「言葉遣いに至るまで注意された」：連措辭都被糾正）。請和N2的「〜にわたって」比較，那是表示遍及某段時間或範圍；「〜をはじめ」則是舉出代表性的例子。中文的『大到…小到…』或『從…到…都…』很貼切。"
     },
     "keys": ["に至るまで"],
@@ -546,7 +546,7 @@
       "zhHant": "「ものとする」是規則、章程和合約的用語。接辭書形或「ない」形，規定應該（不）做的事：「会費は毎月末日までに支払うものとする」（會費應於每月最後一天前繳納）。接「た」形則規定某種情況如何處理：「期限までに連絡がない場合は、欠席したものとする」（期限前未聯絡者，視為缺席）。對一般大眾的通知用禮貌的「ものとします」。"
     },
     "notes": {
-      "en": "This is legal and administrative language; never use it in conversation. N3 〜ことになっている describes an existing rule from the outside ('the rule is that …'), whereas ものとする is the text of the rule itself. Don't confuse it with the N3 ものだ of 'that's how one should behave', which is a general moral statement. In Chinese contracts it corresponds to 應, 須 or 視為.",
+      "en": "This is legal and administrative language; never use it in conversation. N3 〜ことになっている describes an existing rule from the outside ('the rule is that …'), whereas ものとする is the text of the rule itself. Don't confuse it with the N3 ものだ of 'that's how one should behave', which is a general moral statement. In contracts it corresponds to English 'shall' or 'is deemed to'.",
       "zhHant": "這是法律、行政上的用語，對話中絕對不用。N3的「〜ことになっている」是從外部描述既有的規定（『規定是…』），「ものとする」則是規定條文本身的寫法。不要和N3表示『理應如此』的「ものだ」搞混，那是一般性的道理。在中文合約裡相當於『應』『須』『視為』。"
     },
     "keys": ["ものと(する|します|し)"],

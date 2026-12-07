@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router'
 import { loadGuide, useLoad } from '../data/index.ts'
 import { parseLevelParam } from '../data/index.ts'
 import { LEVELS, type Guide, type Level } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { useLang, useT, type Key } from '../i18n/index.ts'
 import { ITEM_SKILL } from '../lib/mock.ts'
 import { doneKey } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
@@ -19,11 +19,14 @@ export function GuidePage() {
   return <Loaded state={state}>{(guide) => <GuideBody key={level} guide={guide} level={level} />}</Loaded>
 }
 
-const th = 'border-b border-slate-200 px-3 py-2 text-left font-semibold dark:border-slate-700'
-const td = 'border-b border-slate-100 px-3 py-2 dark:border-slate-800'
+const th = 'border-b border-slate-200 px-2 py-2 text-left font-semibold sm:px-3 dark:border-slate-700'
+const td = 'border-b border-slate-100 px-2 py-2 sm:px-3 dark:border-slate-800'
+// Numbers and their units stay together: "105 分鐘" never breaks after the number.
+const num = 'whitespace-nowrap text-right tabular-nums'
 
 function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
   const t = useT()
+  const lang = useLang()
   const navigate = useNavigate()
   const markDone = useProgress((s) => s.markDone)
   useEffect(() => markDone(doneKey.guide(level)), [level, markDone])
@@ -45,23 +48,23 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
           <thead>
             <tr>
               <th className={th}>{t('guide.section')}</th>
-              <th className={`${th} text-right`}>{t('guide.minutes')}</th>
+              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.minutes')}</th>
             </tr>
           </thead>
           <tbody>
             {info.sections.map((s) => (
               <tr key={s.id}>
                 <td className={td}>{t(`testSection.${s.id}` as Key)}</td>
-                <td className={`${td} text-right tabular-nums`}>{t('guide.min', { n: s.minutes })}</td>
+                <td className={`${td} ${num}`}>{t('guide.min', { n: s.minutes })}</td>
               </tr>
             ))}
             <tr>
               <td className={`${td} font-semibold`}>{t('guide.total')}</td>
-              <td className={`${td} text-right font-semibold tabular-nums`}>{t('guide.min', { n: totalMinutes })}</td>
+              <td className={`${td} ${num} font-semibold`}>{t('guide.min', { n: totalMinutes })}</td>
             </tr>
           </tbody>
         </table>
-        {(level === 'N3' || level === 'N4' || level === 'N5') && <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.sectionsNote')}</p>}
+        {(level === 'N3' || level === 'N4' || level === 'N5') && <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t(level === 'N3' ? 'guide.sectionsNote.n3' : 'guide.sectionsNote')}</p>}
       </Card>
 
       <Card className="mt-3">
@@ -70,22 +73,22 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
           <thead>
             <tr>
               <th className={th}>{t('guide.scoringSection')}</th>
-              <th className={`${th} text-right`}>{t('guide.range')}</th>
-              <th className={`${th} text-right`}>{t('guide.passMark')}</th>
+              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.range')}</th>
+              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.passMark')}</th>
             </tr>
           </thead>
           <tbody>
             {info.scoring.map((s) => (
               <tr key={s.id}>
                 <td className={td}>{t(`scoringSection.${s.id}` as Key)}</td>
-                <td className={`${td} text-right tabular-nums`}>0–{s.max}</td>
-                <td className={`${td} text-right tabular-nums`}>{s.pass}</td>
+                <td className={`${td} ${num}`}>0–{s.max}</td>
+                <td className={`${td} ${num}`}>{s.pass}</td>
               </tr>
             ))}
             <tr>
               <td className={`${td} font-semibold`}>{t('guide.overall')}</td>
-              <td className={`${td} text-right font-semibold tabular-nums`}>0–{info.total.max}</td>
-              <td className={`${td} text-right font-semibold tabular-nums`}>{info.total.pass}</td>
+              <td className={`${td} ${num} font-semibold`}>0–{info.total.max}</td>
+              <td className={`${td} ${num} font-semibold`}>{info.total.pass}</td>
             </tr>
           </tbody>
         </table>
@@ -112,12 +115,15 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
             <div className="grid gap-2">
               {list.map((it) => (
                 <details key={it.id} className="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-testid={`item-${it.id}`}>
-                  <summary className="cursor-pointer px-4 py-3">
-                    <span className="font-semibold">
-                      <Loc text={it.name} />
-                    </span>{' '}
-                    <Ja text={it.ja} className="text-slate-600 dark:text-slate-400" />
-                    {info.mock[it.id] && <span className="ml-2 text-xs text-slate-600 dark:text-slate-400">{t('guide.inMock', { n: info.mock[it.id]! })}</span>}
+                  <summary className="flex cursor-pointer flex-wrap items-baseline gap-x-2 px-4 py-3">
+                    <span className="min-w-0">
+                      <span className="font-semibold">
+                        <Loc text={it.name} />
+                      </span>{' '}
+                      <Ja text={it.ja} className="text-slate-600 dark:text-slate-400" />
+                    </span>
+                    {/* The count moves to the next line as one piece, never split inside. */}
+                    {info.mock[it.id] && <span className="shrink-0 whitespace-nowrap text-xs text-slate-600 dark:text-slate-400">{t('guide.inMock', { n: info.mock[it.id]! })}</span>}
                   </summary>
                   <div className="px-4 pb-4 text-sm">
                     <Loc text={it.what} block className="leading-relaxed" />
@@ -156,6 +162,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
               <a href={p.url} target="_blank" rel="noopener noreferrer" className="font-medium text-indigo-600 hover:underline dark:text-indigo-400" lang="en">
                 {p.title}
               </a>
+              {lang === 'zh-Hant' && <span className="text-slate-600 dark:text-slate-400">{t('guide.english')}</span>}
               {p.snapshot && (
                 <>
                   {' · '}

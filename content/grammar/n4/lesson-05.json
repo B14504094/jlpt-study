@@ -14,8 +14,8 @@
       "zhHant": "動詞「て」形加上「みる」，表示試著做某件事，看看結果或感覺如何，例如「食べてみる」（吃吃看）。「みる」的變化和第Ⅱ類動詞「見る」相同：「〜てみます」「〜てみました」「〜てみたい」（想試試看）、「〜てみてください」（請試試看）、「〜てみませんか」（要不要試試看？）。因為已經沒有『看』的意思，通常寫成平假名。"
     },
     "notes": {
-      "en": "English 'try' can also mean 'attempt something hard', but 〜てみる means you actually do it to see how it goes; for an attempt that may not succeed, use 〜（よ）うとする. Chinese …看看 is a close match (吃吃看 = 食べてみる), but みる must follow the て-form, never the ます-stem: ✗ 食べみる.",
-      "zhHant": "英文的 try 也可以指『努力嘗試做困難的事』，「〜てみる」卻是實際做了，看看結果如何；要表示嘗試做但不一定成功，用「〜（よ）うとする」。中文的『…看看』很接近（吃吃看＝「食べてみる」），但「みる」一定要接在「て」形後面，不能接「ます」形，不能說「食べみる」。"
+      "en": "English 'try' can also mean 'attempt something hard', but 〜てみる means you actually do it to see how it goes; for an attempt that may not succeed, use 〜（よ）うとする.",
+      "zhHant": "英文的 try 也可以指『努力嘗試做困難的事』，「〜てみる」卻是實際做了，看看結果如何；要表示嘗試做但不一定成功，用「〜（よ）うとする」。中文的『…看看』很接近（吃吃看＝「食べてみる」），但「みる」一定要接在「て」形後面，不能接「ます」形去掉「ます」後的語幹，不能說「食べみる」。"
     },
     "keys": ["てみ", "でみ"],
     "examples": [
@@ -99,7 +99,7 @@
       "zhHant": "動詞「て」形加上「おく」主要有兩個用法：一是為了之後的需要而事先做好準備，例如「友達が来る前に、部屋を掃除しておきます」（朋友來之前先把房間打掃好）；二是刻意讓某個狀態維持下去，例如「窓を開けておいてください」（請讓窗戶開著）。口語中「ておく」常說成「とく」，「でおく」說成「どく」，例如「買っとく」「読んどく」。"
     },
     "notes": {
-      "en": "Chinese 先…好 and English 'in advance' are often left unsaid, but in Japanese 〜ておく is what tells the listener it is preparation: 予約しました is just 'I booked', while 予約しておきました is 'I've booked it, so we're all set'. Compare 〜てある: 〜ておく is the action you do for later (and can be a future plan), while 〜てある describes the state that is there now. The て-form of おく is おいて, like 書く → 書いて: ✗ 開けておきて.",
+      "en": "Compare 〜てある: 〜ておく is the action you do for later (and can be a future plan), while 〜てある describes the state that is there now. The て-form of おく is おいて, like 書く → 書いて: ✗ 開けておきて.",
       "zhHant": "中文的『先…好』不一定說出來，但日文要用「〜ておく」才能表示是事前準備：「予約しました」只是『訂了』，「予約しておきました」是『已經先訂好了』。和「〜てある」比較：「〜ておく」是為了之後而做的動作（也可以說未來的打算），「〜てある」描述的是現在已經存在的狀態。「おく」的「て」形是「おいて」（和「書く」→「書いて」相同），不能說「開けておきて」。"
     },
     "keys": ["てお[かきくけい]", "でお[かきくけい]", "っと[くい]", "んど[くい]"],
@@ -162,7 +162,7 @@
     "order": [
       {
         "prefix": "{明日|あした}は{早|はや}く{出|で}かけるので、",
-        "pieces": ["{荷物|にもつ}を", "{準備|じゅんび}して", "おく", "つもり"],
+        "pieces": ["{荷物|にもつ}を", "{準備|じゅんび}し", "ておく", "つもり"],
         "suffix": "です。",
         "en": "I'm leaving early tomorrow, so I plan to get my bags ready in advance.",
         "zhHant": "明天要早點出門，所以我打算先把行李準備好。"
@@ -269,7 +269,7 @@
       "zhHant": "動詞「て」形加上「しまう」有兩個意思：一是強調動作全部完成，例如「この本は一日で読んでしまいました」（這本書我一天就看完了）；二是更常見的用法，表示發生了令人遺憾或不是故意的事，例如「傘を忘れてしまいました」（我把傘忘了）。「しまう」是第Ⅰ類動詞：「しまいます」「しまった」「しまって」。"
     },
     "notes": {
-      "en": "English has no single word for it ('ended up', 'accidentally', 'all'), and Chinese often uses 了, 掉 or 不小心 — but don't add しまう to every past action: 映画を見ました is neutral, while 見てしまいました suggests regret or that you watched it all. The feeling depends on context: 宿題をしてしまいましょう ('Let's get the homework done') has no regret at all. Among friends it contracts to 〜ちゃう／〜じゃう.",
+      "en": "English has no single word for it ('ended up', 'accidentally', 'all'). The feeling depends on context: 宿題をしてしまいましょう ('Let's get the homework done') has no regret at all. Among friends it contracts to 〜ちゃう／〜じゃう.",
       "zhHant": "英文沒有完全對應的詞，中文常用『…了』『…掉』『不小心』；但不要每個過去的動作都加「しまう」：「映画を見ました」是中性的敘述，「見てしまいました」就帶有後悔或全部看完的意思。意思要看上下文決定，例如「宿題をしてしまいましょう」（我們把作業做完吧）就完全沒有後悔的意思。朋友之間常縮成「〜ちゃう／〜じゃう」。"
     },
     "keys": ["てしま", "でしま"],
@@ -439,7 +439,7 @@
       "zhHant": "和表示變化的動詞一起用時，「〜てくる」描述一直發展到現在的變化，或是剛開始出現的變化，例如「だんだん寒くなってきました」（天氣漸漸變冷了）、「雨が降ってきました」（開始下雨了）。「〜ていく」則描述從現在開始往未來持續的變化或動作，例如「人口は増えていくでしょう」（人口應該會繼續增加）。可以想像時間朝自己流過來（「くる」）或從自己這裡流向未來（「いく」）。"
     },
     "notes": {
-      "en": "Chinese 起來 and 下去 are good matches: 冷起來了 = 寒くなってきました, 繼續…下去 = 〜ていきます. Nobody actually moves here, so いく and くる are normally written in hiragana. 〜ています only reports how things are now, while 〜てきました shows the gradual change that led up to now, so it goes well with time words such as だんだん and 最近.",
+      "en": "Nobody actually moves here, so いく and くる are normally written in hiragana. 〜ています only reports how things are now, while 〜てきました shows the gradual change that led up to now, so it goes well with time words such as だんだん and 最近.",
       "zhHant": "中文的『…起來』和『…下去』很接近：『冷起來了』＝「寒くなってきました」，『繼續…下去』＝「〜ていきます」。這裡並沒有實際移動，所以「いく」「くる」通常寫成平假名。「〜ています」只是說明現在的情況，「〜てきました」才能表現到現在為止逐漸變化的過程，所以常和「だんだん」「最近」等詞一起用。"
     },
     "keys": ["てき[たまて]", "てい[くきけっ]", "んでき[たまて]", "んでい[くきけっ]"],
@@ -515,7 +515,7 @@
       "zhHant": "動詞「て」形加上「くる」，可以表示去某處做某件事後再回來，例如「ちょっと飲み物を買ってきます」（我去買個飲料就回來）。用過去式則是報告已經辦完的事：「図書館で本を借りてきました」（我去圖書館借了書回來）。也可以表示來這裡之前先做了某事：「朝ご飯を食べてきました」（我吃過早餐才來的）。出門時說的「行ってきます」就是這個句型。"
     },
     "notes": {
-      "en": "English 'I'll go and buy …' and Chinese 我去買… say nothing about coming back, so learners tend to use 買いに行きます, which sounds like a planned outing; for a quick errand after which you will be right back, 〜てきます is the natural choice. Don't confuse it with the change meaning of 〜てくる (寒くなってきました), where nobody moves. くる changes as usual: きます, きました, きて, こない.",
+      "en": "English 'I'll go and buy …' says nothing about coming back, so learners tend to use 買いに行きます, which sounds like a planned outing; for a quick errand after which you will be right back, 〜てきます is the natural choice. Don't confuse it with the change meaning of 〜てくる (寒くなってきました), where nobody moves. くる changes as usual: きます, きました, きて, こない.",
       "zhHant": "英文的 I'll go and buy 和中文的『我去買』都沒有說到回來，所以學習者常說「買いに行きます」，但這聽起來像是特地出門；如果只是去一下馬上回來，用「〜てきます」最自然。不要和表示變化的「〜てくる」（「寒くなってきました」）搞混，那裡沒有實際移動。「くる」照一般方式變化：「きます」「きました」「きて」「こない」。"
     },
     "keys": ["てき[またて]", "んでき[またて]", "てくる"],

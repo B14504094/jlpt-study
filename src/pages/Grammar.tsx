@@ -100,9 +100,17 @@ function GrammarPointBody({ point }: { point: GrammarPoint }) {
 
       <SectionTitle>{t('grammar.formation')}</SectionTitle>
       <Card>
-        <p lang="ja" className="whitespace-pre-line text-lg leading-relaxed">
-          {point.formation}
-        </p>
+        {/* One pattern per line: "A；B；C" would otherwise wrap in the middle of a pattern. */}
+        <div lang="ja" className="grid gap-1 text-lg leading-relaxed">
+          {point.formation
+            .split(/[；;\n]\s*/)
+            .filter(Boolean)
+            .map((line) => (
+              <p key={line} className="min-w-0">
+                {line}
+              </p>
+            ))}
+        </div>
       </Card>
 
       <SectionTitle>{t('grammar.explanation')}</SectionTitle>

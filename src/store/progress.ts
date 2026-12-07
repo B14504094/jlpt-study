@@ -56,6 +56,8 @@ export const EMPTY_PROGRESS: ProgressState = {
 interface ProgressActions {
   /** Record one answer for each item: updates SRS, the streak and the mistakes list. */
   answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean }) => void
+  /** Count a day of study without touching the cards (a test, a reading or listening item). */
+  touchDay: (n?: number) => void
   addMistakes: (itemIds: string[]) => void
   removeMistake: (id: string) => void
   clearMistakes: () => void
@@ -148,6 +150,11 @@ export const useProgress = create<ProgressState & ProgressActions>()(
             else if (opts?.clearMistake) delete mistakes[id]
           }
           return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 } }
+        }),
+      touchDay: (n = 1) =>
+        set((s) => {
+          const key = dayKey()
+          return { days: { ...s.days, [key]: (s.days[key] ?? 0) + n } }
         }),
       addMistakes: (itemIds) =>
         set((s) => {

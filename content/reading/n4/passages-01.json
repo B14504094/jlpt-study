@@ -123,11 +123,11 @@
     ],
     "translation": {
       "en": "This is a composition written by Wang, an international student.\nI used to be bad at getting up in the morning, and I was often late for class. But for the past six months I have been getting up at six every morning. That's because I started a part-time job at a bakery near my apartment. The work is from seven to nine, so I am no longer late for class either. What's more, I can buy freshly baked bread cheaply, so I now look forward to breakfast too.",
-      "zhHant": "這是留學生王寫的作文。\n我以前很不會早起，上課常常遲到。可是，從半年前開始，我每天早上六點就起床了。因為我開始在公寓附近的麵包店打工。工作時間是七點到九點，所以上課也不再遲到了。而且，可以用便宜的價格買到剛烤好的麵包，所以早餐也變成令人期待的事了。"
+      "zhHant": "這是留學生王同學寫的作文。\n我以前很不會早起，上課常常遲到。可是，從半年前開始，我每天早上六點就起床了。因為我開始在公寓附近的麵包店打工。工作時間是七點到九點，所以上課也不再遲到了。而且，可以用便宜的價格買到剛烤好的麵包，所以早餐也變成令人期待的事了。"
     },
     "glossary": [
       { "ja": "{苦手|にがて}", "meaning": { "en": "bad at, not good at", "zhHant": "不擅長" } },
-      { "ja": "{起|お}きるようになりました", "meaning": { "en": "have started getting up (a change)", "zhHant": "變得會起床了" } },
+      { "ja": "{起|お}きるようになりました", "meaning": { "en": "have started getting up (a change)", "zhHant": "變成每天早起了" } },
       { "ja": "{焼|や}いたばかり", "meaning": { "en": "freshly baked", "zhHant": "剛烤好的" } },
       { "ja": "{楽|たの}しみ", "meaning": { "en": "something to look forward to", "zhHant": "期待的事" } }
     ],
@@ -204,7 +204,7 @@
       { "ja": "{育|そだ}てる", "meaning": { "en": "to grow, to raise", "zhHant": "種植、養育" } },
       { "ja": "{声|こえ}をかけてくれました", "meaning": { "en": "spoke to me", "zhHant": "跟我搭話" } },
       { "ja": "{水|みず}をやりすぎると", "meaning": { "en": "if you give too much water", "zhHant": "澆太多水的話" } },
-      { "ja": "{土|つち}", "meaning": { "en": "soil", "zhHant": "土" } },
+      { "ja": "{土|つち}", "meaning": { "en": "soil", "zhHant": "土壤、泥土" } },
       { "ja": "すると", "meaning": { "en": "and then, as a result", "zhHant": "結果、於是" } }
     ],
     "questions": [
@@ -254,7 +254,7 @@
     ],
     "translation": {
       "en": "Maria, an international student, wrote an e-mail to the family she did a homestay with.\nTo Mr and Mrs Yamada and Yui,\nThank you for everything last week. I got back to my apartment in Tokyo on Sunday night.\nThe three days were really fun. Everything you cooked for me, Mrs Yamada, was delicious. Above all, I will never forget how you taught me to make tempura. After I got back to my apartment, I tried making it right away, but I couldn't do it as well as you. Next time we meet, could you teach me once more?\nAnd Yui, thank you for giving me a letter at the station. I read it on the train and cried a little. The picture you drew for me is up on the wall in front of my desk.\nDuring the spring holidays, I'm thinking of coming to visit you again with friends from university. When we do, please take us to the park with the beautiful cherry blossoms that Mr Yamada told me about.\nIt has got cold, so please all take care not to catch a cold.\nMaria",
-      "zhHant": "留學生瑪麗亞寫了一封電子郵件給她寄宿過的家庭。\n山田爸爸、山田媽媽、結衣：\n上星期承蒙你們多方照顧了。我星期天晚上回到了東京的公寓。\n這三天真的很開心。媽媽為我做的菜，每一道都很好吃。特別是您教我做天婦羅這件事，我一直忘不了。回到公寓以後，我馬上就試著做了，可是沒辦法像媽媽做得那麼好。下次見面的時候，可以再教我一次嗎？\n還有，結衣，謝謝你在車站給我一封信。我在電車上讀了，忍不住哭了一下。結衣畫給我的圖，我貼在書桌前面的牆上了。\n春假的時候，我打算和大學的朋友一起再去你們那裡玩。到時候，請帶我們去爸爸說過的那座櫻花很漂亮的公園。\n天氣變冷了，請大家小心不要感冒。\n瑪麗亞"
+      "zhHant": "留學生瑪麗亞寫了一封電子郵件給她寄宿過的家庭。\n山田爸爸、山田媽媽、結衣：\n上星期承蒙你們多方照顧了。我星期天晚上回到了東京的公寓。\n這三天真的很開心。媽媽為我做的菜，每一道都很好吃。特別是您教我做天婦羅這件事，我一直忘不了。回到公寓以後，我馬上就試著做了，可是沒辦法像媽媽做得那麼好。下次見面的時候，可以再教我一次嗎？\n還有，結衣，謝謝你在車站給我一封信。我在電車上讀了，忍不住哭了一下。結衣畫給我的畫，我貼在書桌前面的牆上了。\n春假的時候，我打算和大學的朋友一起再去你們那裡玩。到時候，請帶我們去爸爸說過的那座櫻花很漂亮的公園。\n天氣變冷了，請大家小心不要感冒。\n瑪麗亞"
     },
     "glossary": [
       { "ja": "お{世話|せわ}になりました", "meaning": { "en": "thank you for taking care of me", "zhHant": "承蒙照顧了" } },
@@ -442,7 +442,7 @@
     },
     "translation": {
       "en": "This was written on a notice from the city.\nMinami Community Centre: autumn classes (October–December)\nPeople who live in Minami City and people who work in Minami City can take part.\nAll classes are taught in a way that is easy to follow, even for beginners.\nEvery class has eight lessons in all. Please pay for all eight lessons together on the first day.\nPeople aged 65 and over pay half.\nApplications are accepted from September 11 to 25. Please apply at the centre's reception desk or by phone.\nIf many people apply, places will be decided by drawing lots.\nClass | Day and time | Fee (8 lessons) | What to bring\nEasy cooking | Tuesday 10:00–12:00 | 4,000 yen | Apron\nPhotos with your smartphone | Wednesday 19:00–20:30 | 3,000 yen | Smartphone\nGuitar | Saturday 14:00–15:30 | 5,000 yen | Guitar (you can also borrow one for 200 yen per lesson)\nJapanese conversation | Sunday 10:00–11:30 | 1,000 yen | Notebook",
-      "zhHant": "市政府的通知單上這樣寫著。\n南市民活動中心的秋季課程（10月～12月）\n住在南市的人和在南市工作的人都可以參加。\n每一門課程都會教得簡單易懂，第一次學的人也沒問題。\n每一門課程總共8次。費用請在第一天一次付清8次的份。\n65歲以上的人費用減半。\n報名時間是9月11日到25日。請到中心的櫃台或打電話報名。\n報名的人很多的時候，會用抽籤決定。\n課程｜星期、時間｜費用（8次）｜攜帶物品\n簡單料理｜星期二10:00～12:00｜4,000日圓｜圍裙\n用智慧型手機拍照｜星期三19:00～20:30｜3,000日圓｜智慧型手機\n吉他｜星期六14:00～15:30｜5,000日圓｜吉他（也可以每次花200日圓借用）\n日語會話｜星期日10:00～11:30｜1,000日圓｜筆記本"
+      "zhHant": "市政府的通知單上這樣寫著。\n南市市民中心的秋季課程（10月～12月）\n住在南市的人和在南市工作的人都可以參加。\n每一門課程都會教得簡單易懂，第一次學的人也沒問題。\n每一門課程總共8次。費用請在第一天一次付清8次的份。\n65歲以上的人費用減半。\n報名時間是9月11日到25日。請到中心的櫃檯或打電話報名。\n報名的人很多的時候，會用抽籤決定。\n課程｜星期、時間｜費用（8次）｜攜帶物品\n簡單料理｜星期二10:00～12:00｜4,000日圓｜圍裙\n用智慧型手機拍照｜星期三19:00～20:30｜3,000日圓｜智慧型手機\n吉他｜星期六14:00～15:30｜5,000日圓｜吉他（也可以每次花200日圓借用）\n日語會話｜星期日10:00～11:30｜1,000日圓｜筆記本"
     },
     "glossary": [
       { "ja": "{参加|さんか}", "meaning": { "en": "taking part", "zhHant": "參加" } },
@@ -477,7 +477,7 @@
         "answer": 3,
         "explain": {
           "en": "If many people apply, places are decided by drawing lots (くじで{決|き}めます), so someone who applies may not get a place. People who work in Minami City can take part even if they live somewhere else, the fee for all eight lessons is paid together on the first day (まとめて), and you can apply by phone as well as at reception.",
-          "zhHant": "報名的人很多時「くじで{決|き}めます」，所以報名了也可能沒辦法參加。在南市工作的人，就算不住在南市也可以參加；費用是第一天一次付清8次的份（「まとめて」）；除了櫃台以外，也可以打電話報名。"
+          "zhHant": "報名的人很多時「くじで{決|き}めます」，所以報名了也可能沒辦法參加。在南市工作的人，就算不住在南市也可以參加；費用是第一天一次付清8次的份（「まとめて」）；除了櫃檯以外，也可以打電話報名。"
         }
       }
     ]

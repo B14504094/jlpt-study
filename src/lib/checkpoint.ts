@@ -133,6 +133,17 @@ function findTarget(v: VocabItem): Target | undefined {
   return undefined
 }
 
+/**
+ * The example says the target again (関西 … 関西弁), or another furigana group has the same kanji as one of
+ * the target's: the second occurrence shows the reading or the word that the question asks for.
+ */
+function repeatsTarget(v: VocabItem, t: Target): boolean {
+  const { ja: text, target } = v.example
+  if (target && text.split(target).length > 2) return true
+  const bases = new Set(t.mid.filter((s) => s.rt !== undefined).map((s) => s.base))
+  return [...t.before, ...t.after].some((s) => s.rt !== undefined && bases.has(s.base))
+}
+
 const bareOf = (s: string) => s.replace(/〜/g, '')
 const KANA_TAIL = /[^㐀-䶿一-鿿豈-﫿々〆]*$/u
 
@@ -179,7 +190,7 @@ export function kanjiCandidates(vocab: readonly VocabItem[]): VocabItem[] {
 
 export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], rng: Rng): McQuestion | undefined {
   const t = findTarget(v)
-  if (!t) return undefined
+  if (!t || repeatsTarget(v, t)) return undefined
   const rubyIndexes = t.mid.map((s, i) => (s.rt !== undefined ? i : -1)).filter((i) => i >= 0)
   if (rubyIndexes.length === 0) return undefined
   const correct = segsReading(t.mid)
@@ -328,7 +339,7 @@ export function kanjiWritingQuestion(
   drilled?: string,
 ): McQuestion | undefined {
   const t = findTarget(v)
-  if (!t) return undefined
+  if (!t || repeatsTarget(v, t)) return undefined
   const surface = segsText(t.mid)
   const positions = [...surface].map((c, i) => (KANJI_RE.test(c) ? i : -1)).filter((i) => i >= 0)
   if (positions.length === 0 || kanjiPool.length < 8) return undefined
@@ -418,7 +429,7 @@ export function contextQuestion(v: VocabItem, pool: readonly VocabItem[], rng: R
   if (group === 'other' || v.word.includes('〜')) return undefined
   const t = findTarget(v)
   // The blank must cover exactly the word: not a larger furigana group such as {三万円|さんまんえん} for 万.
-  if (!t || segsText(t.mid) !== v.example.target) return undefined
+  if (!t || segsText(t.mid) !== v.example.target || repeatsTarget(v, t)) return undefined
   // The sentence must read the word as listed (not 百円玉 だま for 玉 たま), or the option shows the wrong reading.
   if (!acceptedTargetReadings(v, v.example.target).has(segsReading(t.mid))) return undefined
   const distractors = pickDistractors(v, pool, 3, rng, { differentTopic: true, sameClass: true })
@@ -538,7 +549,11 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
   for (const p of sample(checkpoint?.paraphrase ?? [], counts.paraphrase, rng)) out.push(paraphraseQuestion(p, rng))
 
   const byId = new Map(vocab.map((v) => [v.id, v]))
-  for (const u of sample(checkpoint?.usage ?? [], counts.usage, rng)) out.push(usageQuestion(u, byId.get(u.word), rng))
+  // A word asked in one question is not asked again in another (its reading or meaning would be given away).
+  for (const u of sample((checkpoint?.usage ?? []).filter((x) => !used.has(x.word)), counts.usage, rng)) {
+    used.add(u.word)
+    out.push(usageQuestion(u, byId.get(u.word), rng))
+  }
 
   const fills = shuffle(grammar.flatMap((p) => p.fill.map((f) => ({ p, f }))), rng)
   const seenPoints = new Set<string>()
@@ -550,7 +565,7 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
   }
 
   // Conjugation: the basic forms at N5, every form from N4 on.
-  out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng))
+  out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng, used))
 
   const orders = shuffle(grammar.flatMap((p) => p.order.map((o) => ({ p, o }))), rng)
   const orderPoints = new Set<string>()

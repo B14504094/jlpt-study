@@ -119,7 +119,7 @@
       {
         "ja": "約束したのに、どうして来なかったんですか。",
         "furigana": "{約束|やくそく}したのに、どうして{来|こ}なかったんですか。",
-        "en": "You promised, so why didn't you come?",
+        "en": "You promised, yet you didn't come. Why?",
         "zhHant": "明明說好了，你為什麼沒來？"
       }
     ],
@@ -175,7 +175,7 @@
       "zhHant": "「て」形也可以表示原因：前半句說發生了什麼事，後半句說因此產生的心情或結果。動詞用「て」形（「聞いて」「読んで」），「い」形容詞把「い」改成「くて」（「難しくて」），「な」形容詞加「で」（「心配で」）。後半句通常是心情（「うれしい」「驚く」「困る」「安心する」），或不是自己能控制的結果，例如可能形或否定形（「眠れない」「わからない」）。"
     },
     "notes": {
-      "en": "This causal て is weaker than から／ので and cannot lead into a request, invitation, order or your own decision: ✗ 暑くて、窓を開けてください → 暑いので、窓を開けてください. It looks exactly like the て that lists actions in order, so let the second half decide: a feeling or result means 'because', a new action means 'and then'. English and Chinese need a word like 'because' / 因為, but Japanese often shows the cause with the て-form alone.",
+      "en": "This causal て is weaker than から／ので and cannot lead into a request, invitation, order or your own decision: ✗ 暑くて、窓を開けてください → 暑いので、窓を開けてください. It looks exactly like the て that lists actions in order, so let the second half decide: a feeling or result means 'because', a new action means 'and then'. English needs a word like 'because', but Japanese often shows the cause with the て-form alone.",
       "zhHant": "表示原因的「て」語氣比「から／ので」弱，後面不能接請求、邀約、命令或自己的決定：「暑くて、窓を開けてください」是錯的，要說「暑いので、窓を開けてください」。它和依序連接動作的「て」形完全同形，要看後半句判斷：如果是心情或結果，就是『因為』；如果是另一個動作，就是『然後』。中文和英文通常要說出『因為』，日文則常常只靠「て」形就表示了原因。"
     },
     "keys": ["て、", "で、"],
@@ -412,7 +412,7 @@
       "zhHant": "「のは〜だ」把最重要的資訊移到句尾來強調。前半句用普通形，加上「の」變成名詞，表示『…的人／地方／時間』，「は」後面再放要強調的內容，最後加「だ／です」，例如「私が生まれたのは、大阪です」（我出生的地方是大阪）。後面接「〜からです」時，用來強調理由：「遅れたのは、電車が止まったからです」。"
     },
     "notes": {
-      "en": "Inside the の-part, the subject takes が, not は (✗ 私は生まれたのは). Particles like が and を disappear before だ: ✗ 作ったのは母がです → 作ったのは母です. Before の, な-adjectives and nouns take な (好きなのは), and polite forms are not used (✗ 行きましたのは); English 'It was my mother who …' and Chinese 『…的是…』 work in much the same way.",
+      "en": "Inside the の-part, the subject takes が, not は (✗ 私は生まれたのは). Particles like が and を disappear before だ: ✗ 作ったのは母がです → 作ったのは母です. Before の, な-adjectives and nouns take な (好きなのは), and polite forms are not used (✗ 行きましたのは).",
       "zhHant": "「の」前面那一段裡的主語要用「が」，不能用「は」（「私は生まれたのは」是錯的）。「だ／です」前面不留「が」「を」等助詞：「作ったのは母がです」是錯的，要說「作ったのは母です」。「な」形容詞和名詞接「の」時要加「な」（「好きなのは」），「の」前面也不能用禮貌體（「行きましたのは」是錯的）。中文的『…的是…』（例如『做這道菜的是我媽媽』）結構很像，可以對照著記。"
     },
     "keys": ["のは"],

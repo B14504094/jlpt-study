@@ -3,7 +3,7 @@
     "id": "n4-g-001",
     "level": "N4",
     "lesson": 1,
-    "pattern": "可能形（〜られる／〜える）",
+    "pattern": "可能形（〜られる／〜え段＋る）",
     "formation": "1類：う段→え段＋る（書く→書ける）／2類：〜る→〜られる（食べる→食べられる）／する→できる／来る→来られる（こられる）",
     "meaning": {
       "en": "can …; be able to …",
@@ -14,7 +14,7 @@
       "zhHant": "可能形表示某人有能力做某事，或在某種情況下可以做某事。第Ⅰ類動詞把辭書形最後的「う」段音改成「え」段音再加「る」（「書く」→「書ける」、「話す」→「話せる」、「買う」→「買える」）；第Ⅱ類動詞把「る」換成「られる」（「食べる」→「食べられる」、「起きる」→「起きられる」）；第Ⅲ類動詞變成「できる」和「来られる」（唸作「こられる」）。變好的可能形本身就是第Ⅱ類動詞，可以繼續變成「書けます」「書けない」「書けた」。意思和「〜ことができる」相同，但更簡短，在會話中也常用得多。"
     },
     "notes": {
-      "en": "The object usually switches from を to が: 日本語が話せます (を is sometimes heard, but が is the safe choice). In casual speech many people drop the ら of Group 2 verbs and 来る (見れる, 食べれる, 来れる); it is very common but counts as non-standard, so use られる in writing and on the test. Chinese 可以 also means permission, but asking for permission needs 〜てもいいですか, not the potential form; and for things that simply come into view or reach your ears, use 見える／聞こえる instead of 見られる／聞ける.",
+      "en": "The object usually switches from を to が: 日本語が話せます (を is sometimes heard, but が is the safe choice). In casual speech many people drop the ら of Group 2 verbs and 来る (見れる, 食べれる, 来れる); it is very common but counts as non-standard, so use られる in writing and on the test.",
       "zhHant": "受詞的助詞通常由「を」改成「が」，例如「日本語が話せます」（有時也會聽到「を」，但用「が」最保險）。口語中很多人會把第Ⅱ類動詞和「来る」的「ら」省掉，說成「見れる」「食べれる」「来れる」，這種說法很普遍，但不算標準，寫文章和考試時請用「られる」。中文的『可以』也有許可的意思，但請求許可要用「〜てもいいですか」，不能用可能形；景物自然映入眼簾、聲音自然傳進耳朵時，要用「見える／聞こえる」，而不是「見られる／聞ける」。"
     },
     "keys": ["られ(る|ます|ません|ない|た)", "[えけげせてねべめれ](る|ます|ません|ない|た)"],
@@ -99,7 +99,7 @@
       "zhHant": "「見える」和「聞こえる」本身就是獨立的動詞，不是可能形。它們表示不管有沒有刻意去看、去聽，景物自然進入視線、聲音自然傳進耳朵，例如「窓から海が見えます」（從窗戶看得到海）。看到或聽到的東西用「が」表示，從哪裡看到、聽到常用「から」。兩個都是第Ⅱ類動詞，可以變成「見えません」「聞こえました」等形式。"
     },
     "notes": {
-      "en": "Compare 見られる／聞ける, the real potential forms: they mean you are able to see or hear something because there is a chance or a means to do so (この映画は来週から映画館で見られます, あの店ではいい音楽が聞けます). English 'I can see the mountain' and Chinese 看得到 cover both ideas, so learners often say ✗ 山が見られます about scenery; when something is simply in view, use 見えます. Also avoid を: ✗ 富士山を見えます → ○ 富士山が見えます.",
+      "en": "Compare 見られる／聞ける, the real potential forms: they mean you are able to see or hear something because there is a chance or a means to do so (この映画は来週から映画館で見られます, あの店ではいい音楽が聞けます). English 'I can see the mountain' covers both ideas, so learners often say ✗ 山が見られます about scenery; when something is simply in view, use 見えます. Also avoid を: ✗ 富士山を見えます → ○ 富士山が見えます.",
       "zhHant": "要和真正的可能形「見られる／聞ける」區分：可能形表示因為有機會或有條件，所以能看、能聽，例如「この映画は来週から映画館で見られます」「あの店ではいい音楽が聞けます」。中文的『看得到』兩種意思都能用，所以學習者常把看風景說成「山が見られます」；東西自然就在視線裡時，要用「見えます」。也不要用「を」：「富士山を見えます」是錯的，應該說「富士山が見えます」。"
     },
     "keys": ["見え", "聞こえ"],
@@ -184,8 +184,8 @@
       "zhHant": "「〜ようになる」表示能力、習慣或狀況慢慢地改變：以前不是這樣，現在變成這樣了。接可能形時表示『變得會…』，例如「漢字が読めるようになりました」（我現在看得懂漢字了）；接一般動詞時表示『開始養成某個習慣』，例如「毎朝走るようになりました」（我開始每天早上跑步了）。通常用過去式「〜ようになりました」來說明已經發生的變化。"
     },
     "notes": {
-      "en": "Nouns and adjectives change with 〜になる／〜くなる (上手になる, 寒くなる); ようになる is for verbs. Chinese speakers often turn 我會游泳了 into ✗ 泳げました, but the past potential only means 'managed to swim (that time)'; to say 'I can swim now', use 泳げるようになりました. For 'no longer', 〜なくなる is more common than 〜ないようになる: 最近、甘いものを食べなくなりました.",
-      "zhHant": "名詞和形容詞的變化用「〜になる／〜くなる」（「上手になる」「寒くなる」），動詞才用「ようになる」。中文說『我會游泳了』時，很多人直接說成「泳げました」，但這只表示當時那一次游得成；要表示現在學會了，應該說「泳げるようになりました」。表示『變得不再…』時，一般多用「〜なくなる」，例如「最近、甘いものを食べなくなりました」。"
+      "en": "Nouns and adjectives change with 〜になる／〜くなる (上手になる, 寒くなる); ようになる is for verbs. For 'no longer', 〜なくなる is more common than 〜ないようになる: 最近、甘いものを食べなくなりました.",
+      "zhHant": "名詞和形容詞的變化用「〜になる／〜くなる」（「上手になる」「寒くなる」），動詞才用「ようになる」。中文說『我會游泳了』時，很多人直接說成「泳げました」，但這只表示當時那一次游得成；要表示現在學會了，應該說「泳げるようになりました」。表示『變得不再…』時，一般多用「〜なくなる」，比「〜ないようになる」更常見，例如「最近、甘いものを食べなくなりました」。"
     },
     "keys": ["ようにな(る|り|っ)"],
     "examples": [
@@ -269,7 +269,7 @@
       "zhHant": "「〜ようにする」表示有意識地努力去做某件事，或設法讓某種情況發生或不發生。「〜ようにしています」表示平常一直在注意、持續保持的習慣，例如「毎日野菜を食べるようにしています」（我盡量每天吃蔬菜）。接否定形的「〜ないようにする」是『注意不要…』，例如「遅れないようにします」。用「〜ようにしてください」請別人做時，語氣比直接命令委婉。"
     },
     "notes": {
-      "en": "Don't mix it up with 〜ようになる: なる reports a change that has happened, while する shows your own will and effort. Compared with 〜ことにする, which reports a decision, ようにする stresses the care needed to keep doing it. Chinese 盡量 is often できるだけ in Japanese, and the two go well together: できるだけ歩くようにしています.",
+      "en": "Don't mix it up with 〜ようになる: なる reports a change that has happened, while する shows your own will and effort. Compared with 〜ことにする, which reports a decision, ようにする stresses the care needed to keep doing it.",
       "zhHant": "不要和「〜ようになる」混淆：「なる」是報告已經發生的變化，「する」則表示自己的意志和努力。「〜ことにする」是說明做了什麼決定，「ようにする」則強調為了持續做到而時時留意。中文的『盡量』在日文常說「できるだけ」，兩者可以一起用，例如「できるだけ歩くようにしています」。"
     },
     "keys": ["ようにし", "ようにする"],
@@ -354,7 +354,7 @@
       "zhHant": "這個「ように」表示動作的目的：前半句是希望達成的狀態，後半句是為此採取的行動，例如「後ろの人にも聞こえるように、大きい声で話します」（為了讓後面的人也聽得到，我大聲說話）。「ように」前面通常是自己無法直接控制的動詞，例如可能形（「読める」「できる」）、「見える」「聞こえる」「治る」「忘れる」等，以及否定形（「遅れない」「忘れない」）。"
     },
     "notes": {
-      "en": "Choose between ように and ために by the verb in front: a deliberate action you do yourself takes ために (大学に入るために、勉強します), while a potential, non-volitional or negative verb takes ように (大学に入れるように、勉強します). Chinese 為了 and English 'in order to' cover both, which is why learners write ✗ 話せるために; with a negative verb, ように is the usual choice (忘れないように). The two clauses may also have different subjects: 子どもも読めるように、ひらがなで書きました.",
+      "en": "Choose between ように and ために by the verb in front: a deliberate action you do yourself takes ために (大学に入るために、勉強します), while a potential, non-volitional or negative verb takes ように (大学に入れるように、勉強します). The two clauses may also have different subjects: 子どもも読めるように、ひらがなで書きました.",
       "zhHant": "「ように」和「ために」要看前面的動詞來選：自己能刻意去做的動作用「ために」（「大学に入るために、勉強します」），可能形、非意志動詞或否定形則用「ように」（「大学に入れるように、勉強します」）。中文的『為了』兩種情況都能用，所以學習者常寫出「話せるために」這種錯誤；前面是否定形時，一般也用「ように」，例如「忘れないように」。另外，「ように」前後兩句的主語可以不同，例如「子どもも読めるように、ひらがなで書きました」。"
     },
     "keys": ["ように"],
@@ -402,7 +402,7 @@
         "options": ["{遅|おく}れない", "{遅|おく}れません", "{遅|おく}れないで", "{遅|おく}れなくて"],
         "answer": 0,
         "en": "I left home early so that I wouldn't miss the train.",
-        "zhHant": "為了趕上電車，我很早就出門了。"
+        "zhHant": "為了不要錯過電車，我很早就出門了。"
       },
       {
         "kind": "form",
@@ -439,7 +439,7 @@
       "zhHant": "「ために」表示刻意採取的行動的目的，例如「留学するために、アルバイトをしています」（我為了去留學在打工）。前面接自己能決定去做的動詞辭書形，而且前後兩句的主語相同。接名詞時用「名詞＋のために」，可以表示目的，也可以表示『為了某人好』，例如「家族のために」（為了家人）、「体のために」（為了身體）。"
     },
     "notes": {
-      "en": "Use ために with verbs you do on purpose (行く, 買う, 勉強する); with potential forms, non-volitional verbs or negatives, ように is the right choice: ✗ 話せるために → ○ 話せるように. Chinese 為了 opens the clause, but ために closes it, after the verb. Don't put the ます-form in front of it (✗ 買いますために).",
+      "en": "Use ために with verbs you do on purpose (行く, 買う, 勉強する); with potential forms, non-volitional verbs or negatives, ように is the right choice: ✗ 話せるために → ○ 話せるように. Don't put the ます-form in front of it (✗ 買いますために).",
       "zhHant": "「ために」用在自己刻意去做的動作（「行く」「買う」「勉強する」）；可能形、非意志動詞或否定形要用「ように」，「話せるために」是錯的，應該說「話せるように」。中文的『為了』放在句子前面，日文的「ために」則放在目的那一句的最後、動詞後面。前面不能接「ます」形（✗「買いますために」）。"
     },
     "keys": ["ために"],
@@ -493,7 +493,7 @@
         "kind": "form",
         "ja": "大学に（　）、毎晩遅くまで勉強しています。",
         "furigana": "{大学|だいがく}に（　）、{毎晩|まいばん}{遅|おそ}くまで{勉強|べんきょう}しています。",
-        "options": ["{入|はい}れるために", "{入|はい}りために", "{入|はい}ってために", "{入|はい}るために"],
+        "options": ["{入|はい}ろうために", "{入|はい}りために", "{入|はい}ってために", "{入|はい}るために"],
         "answer": 3,
         "en": "I study until late every night in order to get into university.",
         "zhHant": "為了考上大學，我每天晚上都念書念到很晚。"
@@ -524,7 +524,7 @@
       "zhHant": "「動詞辭書形＋のに」表示『用來做…』，後面只接表示用途、方便、需要、時間或費用的詞，例如「使う」「便利だ」「いい」「必要だ」「役に立つ」「かかる」。例如「このナイフはパンを切るのに使います」（這把刀是用來切麵包的）。前面是名詞時只要加「に」就有同樣的作用，例如「料理に使います」「旅行に便利です」。"
     },
     "notes": {
-      "en": "Don't confuse it with the 'even though' のに, which carries surprise or complaint; this のに is always followed by a word of use or need. Unlike ために, it cannot be followed by an ordinary action: ✗ パンを切るのに、ナイフを買いました → ○ パンを切るために、ナイフを買いました. Chinese speakers tend to reach for ために to say 用來…, but before 使う, 便利だ or かかる, のに is the natural choice.",
+      "en": "Don't confuse it with the 'even though' のに, which carries surprise or complaint; this のに is always followed by a word of use or need. Unlike ために, it cannot be followed by an ordinary action: ✗ パンを切るのに、ナイフを買いました → ○ パンを切るために、ナイフを買いました.",
       "zhHant": "不要和表示『明明…卻…』的逆接「のに」搞混：逆接的「のに」帶有意外或不滿的語氣，而這裡的「のに」後面一定是表示用途或需要的詞。和「ために」不同，它後面不能接一般的動作：「パンを切るのに、ナイフを買いました」是錯的，要說「パンを切るために、ナイフを買いました」。中文說『用來…』時，學習者常會用「ために」，但後面是「使う」「便利だ」「かかる」時，用「のに」才自然。"
     },
     "keys": ["のに"],

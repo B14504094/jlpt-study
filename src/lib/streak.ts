@@ -25,7 +25,8 @@ export function longestStreak(days: Record<string, number>): number {
   let prev: number | undefined
   for (const k of keys) {
     const [y, m, d] = k.split('-').map(Number)
-    const t = Math.round(new Date(y, m - 1, d, 12).getTime() / DAY_MS)
+    // A calendar day number that does not depend on the time zone (local noon is not a whole number of days in UTC).
+    const t = Date.UTC(y, m - 1, d) / DAY_MS
     run = prev !== undefined && t - prev === 1 ? run + 1 : 1
     best = Math.max(best, run)
     prev = t

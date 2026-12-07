@@ -21,10 +21,37 @@ function strokeStart(d: string): [number, number] | undefined {
 }
 
 /**
+ * Where to print each stroke number: beside the start of its stroke, and pushed away from any
+ * number already placed close by, so two labels never sit on top of each other.
+ */
+function labelSpots(paths: readonly string[]): ({ x: number; y: number } | null)[] {
+  const placed: { x: number; y: number }[] = []
+  return paths.map((d) => {
+    const at = strokeStart(d)
+    if (!at) return null
+    let x = at[0] - 5
+    let y = at[1] - 3
+    // Candidate offsets around the start, tried in turn until one is clear of earlier labels.
+    const tries: [number, number][] = [[0, 0], [0, -6], [-6, 0], [6, -6], [-6, -6], [0, 6], [6, 0], [-6, 6]]
+    for (const [dx, dy] of tries) {
+      const cx = Math.min(104, Math.max(5, x + dx))
+      const cy = Math.min(104, Math.max(9, y + dy))
+      if (placed.every((p) => Math.hypot(p.x - cx, p.y - cy) >= 8)) {
+        x = cx
+        y = cy
+        break
+      }
+    }
+    placed.push({ x, y })
+    return { x, y }
+  })
+}
+
+/**
  * Animated stroke order from KanjiVG paths (109 × 109 units): the character in grey,
  * then each stroke drawn in turn, with stroke numbers at the start of each stroke.
  */
-export function StrokeOrder({ paths, size = 168, label }: { paths: readonly string[]; size?: number; label: string }) {
+export function StrokeOrder({ paths, size = 168, label, showCount = false }: { paths: readonly string[]; size?: number; label: string; showCount?: boolean }) {
   const t = useT()
   const [run, setRun] = useState(0)
   const [numbers, setNumbers] = useState(true)
@@ -58,23 +85,43 @@ export function StrokeOrder({ paths, size = 168, label }: { paths: readonly stri
           />
         ))}
         {numbers &&
-          paths.map((d, i) => {
-            const at = strokeStart(d)
-            return at ? (
-              <text key={`n${i}`} x={at[0] - 4} y={at[1] - 2} fontSize={7} className="fill-rose-500 font-sans" aria-hidden="true">
+          labelSpots(paths).map((at, i) =>
+            at ? (
+              <text
+                key={`n${i}`}
+                x={at.x}
+                y={at.y}
+                fontSize={9}
+                fontWeight={700}
+                strokeWidth={2.4}
+                paintOrder="stroke"
+                strokeLinejoin="round"
+                className="fill-rose-700 stroke-white font-sans dark:fill-rose-300 dark:stroke-slate-900"
+                aria-hidden="true"
+              >
                 {i + 1}
               </text>
-            ) : null
-          })}
+            ) : null,
+          )}
       </svg>
-      <figcaption className="flex items-center gap-3 text-sm">
-        <button type="button" className="font-semibold text-indigo-600 dark:text-indigo-400" onClick={() => setRun((r) => r + 1)} data-testid="stroke-replay">
+      <figcaption className="flex flex-wrap items-center justify-center gap-x-2 text-sm">
+        <button
+          type="button"
+          className="inline-flex min-h-11 items-center px-2 font-semibold text-indigo-600 dark:text-indigo-400"
+          onClick={() => setRun((r) => r + 1)}
+          data-testid="stroke-replay"
+        >
           {t('stroke.replay')}
         </button>
-        <button type="button" className="text-slate-600 dark:text-slate-400" onClick={() => setNumbers(!numbers)} aria-pressed={numbers}>
+        <button
+          type="button"
+          className="inline-flex min-h-11 items-center px-2 text-slate-600 dark:text-slate-400"
+          onClick={() => setNumbers(!numbers)}
+          aria-pressed={numbers}
+        >
           {t(numbers ? 'stroke.hideNumbers' : 'stroke.showNumbers')}
         </button>
-        <span className="text-slate-600 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>
+        {showCount && <span className="basis-full text-center text-slate-600 dark:text-slate-400">{t('stroke.count', { n: paths.length })}</span>}
       </figcaption>
     </figure>
   )
@@ -111,7 +158,7 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
   const m = morae(reading)
   const highs = pitchPattern(m.length, accent)
   return (
-    <span className="inline-flex items-end" lang="ja" aria-label={t('pitch.label', { reading, n: accent })} data-testid="pitch">
+    <span className="inline-flex items-end" role="img" aria-label={t('pitch.label', { reading, n: accent })} data-testid="pitch">
       {[...m, 'が'].map((mora, i) => {
         const high = highs[i]
         const drop = i < m.length && high && !highs[i + 1]
@@ -119,6 +166,8 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
         return (
           <span
             key={i}
+            lang="ja"
+            aria-hidden="true"
             className={`relative inline-block min-w-7 px-0.5 pb-0.5 pt-1 text-center text-lg leading-tight ${
               high ? 'border-t-2 border-rose-500' : 'border-b-2 border-sky-500'
             } ${drop ? 'border-r-2 border-r-rose-500' : ''} ${particle ? 'text-slate-400 dark:text-slate-500' : ''}`}
@@ -133,7 +182,7 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
 
 // ---------- topic page blocks ----------
 
-const cellClass = 'border border-slate-200 px-2 py-1.5 align-top dark:border-slate-700'
+const cellClass = 'border border-slate-200 px-2 py-1.5 align-middle dark:border-slate-700'
 
 
 /** One block of a topic page: text, examples, table, word list, dialogue or pitch accent. */
@@ -142,7 +191,8 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
   const pick = (x: Localized) => (lang === 'en' ? x.en : x.zhHant)
   switch (block.type) {
     case 'text':
-      return <Loc text={block.text} block className="whitespace-pre-line leading-relaxed" />
+      // Readings above the characters need more room between the lines.
+      return <Loc text={block.text} block className={`whitespace-pre-line ${/\{[^{}|]+\|/.test(block.text.en + block.text.zhHant) ? 'leading-loose' : 'leading-relaxed'}`} />
     case 'examples':
       return (
         <ul className="grid gap-2">
@@ -163,7 +213,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
       const tableLabel = block.caption ? pick(block.caption) : block.head.map(pick).join(' / ')
       return (
         <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={tableLabel}>
-          <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : ''}`}>
+          <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
             {block.caption && (
               <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
                 <Loc text={block.caption} />
@@ -183,7 +233,12 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
                 <tr key={i}>
                   {row.map((c, j) => (
                     <td key={j} className={cellClass}>
-                      {typeof c === 'string' ? <Ja text={c} className="text-base leading-loose" /> : <Loc text={c} />}
+                      {typeof c === 'string' ? (
+                        // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
+                        <Ja text={c} className={`text-base leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'inline-block min-w-[10rem]'}`} />
+                      ) : (
+                        <Loc text={c} />
+                      )}
                     </td>
                   ))}
                 </tr>
@@ -202,7 +257,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
                 <Ja text={it.ja} className="text-lg font-semibold leading-loose" />
                 <SpeakButton text={stripFurigana(it.ja)} />
               </dt>
-              <dd className="min-w-0 flex-1 basis-40">
+              <dd className="min-w-0 flex-1 basis-40 break-words [overflow-wrap:anywhere]">
                 <Loc text={it.meaning} />
                 {it.note && <Loc text={it.note} block className="text-sm text-slate-600 dark:text-slate-400" />}
               </dd>
@@ -215,7 +270,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
         <div className="grid gap-2 rounded-xl border border-slate-200 p-3 dark:border-slate-700">
           {block.lines.map((l, i) => (
             <div key={i} className="flex items-start gap-2">
-              <Ja text={l.speaker} className="w-14 shrink-0 pt-1 text-sm font-semibold text-slate-600 dark:text-slate-400" />
+              <Ja text={l.speaker} className="w-10 shrink-0 pt-1 sm:w-14 text-sm font-semibold text-slate-600 dark:text-slate-400" />
               <div className="min-w-0 flex-1">
                 <Ja text={l.ja} block className="text-lg leading-loose" />
                 <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />

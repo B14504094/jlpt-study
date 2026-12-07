@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { useT, type Key } from '../i18n/index.ts'
+import { useProgress } from '../store/progress.ts'
+import { secondsLeft } from '../lib/clock.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
+import { CheckIcon } from './icons.tsx'
 import { McView, OrderView, onControl } from './questions.tsx'
 import { Button, ProgressBar } from './ui.tsx'
 
@@ -45,6 +48,9 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
   const [index, setIndex] = useState(saved?.index ?? 0)
   const [answers, setAnswers] = useState<Answers>(() => saved?.answers ?? questions.map(() => null))
   const [left, setLeft] = useState(saved?.left ?? (minutes ? minutes * 60 : 0))
+  // The clock follows a deadline, not the number of timer ticks: a hidden tab or a locked phone
+  // throttles timers, and counting ticks would let the section run on past the stated time.
+  const deadline = useRef(Date.now() + left * 1000)
   const latest = useRef(answers)
   latest.current = answers
   const finished = useRef(false)
@@ -59,13 +65,20 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
     if (!force && blank > 0 && !window.confirm(t('checkpoint.unanswered', { n: blank }))) return
     finished.current = true
     writeResume(resumeKey, null)
+    // A test is a day of study for the streak.
+    useProgress.getState().touchDay()
     onFinish(latest.current)
   }
 
   useEffect(() => {
     if (!minutes) return
-    const id = setInterval(() => setLeft((s) => s - 1), 1000)
-    return () => clearInterval(id)
+    const tick = () => setLeft(secondsLeft(deadline.current))
+    const id = setInterval(tick, 1000)
+    document.addEventListener('visibilitychange', tick)
+    return () => {
+      clearInterval(id)
+      document.removeEventListener('visibilitychange', tick)
+    }
   }, [minutes])
   useEffect(() => {
     if (minutes && left <= 0) finish(true)
@@ -89,15 +102,19 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
 
   return (
     <div data-testid="test">
-      <div className="mb-2 flex items-center gap-3 text-sm">
-        <span className="font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
-        {q.section && <span className="text-slate-600 dark:text-slate-400">· {t(`section.${q.section}` as Key)}</span>}
-        {q.itemType && <span className="text-slate-600 dark:text-slate-400">· {t(`item.${q.itemType}` as Key)}</span>}
-        {q.level && <span className="text-slate-600 dark:text-slate-400">· {q.level}</span>}
+      <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+        <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
+        {/* On a phone the section and question type take a row of their own. */}
+        <span className="order-last basis-full text-slate-600 sm:order-none sm:basis-auto dark:text-slate-400">
+          {q.section && <span>· {t(`section.${q.section}` as Key)} </span>}
+          {q.itemType && <span>· {t(`item.${q.itemType}` as Key)} </span>}
+          {q.level && <span>· {q.level}</span>}
+        </span>
         <span className="ml-auto" />
         {minutes !== undefined && (
           <span
-            className={`rounded-full px-3 py-1 font-semibold tabular-nums ${left <= 60 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 dark:bg-slate-800'}`}
+            role="timer"
+            className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 font-semibold tabular-nums ${left <= 60 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 dark:bg-slate-800'}`}
             aria-label={t('checkpoint.timeLeft')}
           >
             {clock(Math.max(left, 0))}
@@ -105,7 +122,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
         )}
         <button
           type="button"
-          className="-my-2 inline-flex min-h-11 items-center px-2 font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
+          className="-my-2 inline-flex min-h-11 shrink-0 items-center whitespace-nowrap px-2 font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
           onClick={() => {
             if (window.confirm(t('checkpoint.quitConfirm'))) {
               finished.current = true
@@ -142,29 +159,32 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
         )}
       </div>
 
-      <div className="mt-5 flex flex-wrap gap-1.5" aria-label={t('checkpoint.sections')}>
+      <p className="mt-5 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.left', { n: questions.length - answered })}</p>
+      <div className="mt-2 flex flex-wrap gap-1.5" role="group" aria-label={t('checkpoint.sections')}>
         {questions.map((x, i) => (
           <button
             key={x.qid}
             type="button"
             onClick={() => setIndex(i)}
-            aria-current={i === index}
-            className={`h-11 w-11 rounded-lg text-sm font-semibold tabular-nums ${
+            aria-current={i === index ? 'step' : undefined}
+            aria-label={answers[i] !== null ? `${t('checkpoint.q', { a: i + 1, b: questions.length })} · ${t('checkpoint.answered')}` : t('checkpoint.q', { a: i + 1, b: questions.length })}
+            className={`relative h-11 w-11 rounded-lg text-sm font-semibold tabular-nums ${
               i === index
                 ? 'bg-indigo-600 text-white'
                 : answers[i] !== null
-                  ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+                  ? 'bg-indigo-100 text-indigo-800 ring-2 ring-inset ring-indigo-500 dark:bg-indigo-950 dark:text-indigo-200 dark:ring-indigo-400'
                   : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
             }`}
           >
             {i + 1}
+            {answers[i] !== null && <CheckIcon className="absolute right-0.5 top-0.5 h-3 w-3" />}
           </button>
         ))}
       </div>
       {!last && (
-        <button type="button" onClick={() => finish()} className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+        <Button variant="secondary" className="mt-4 w-full" onClick={() => finish()}>
           {t('checkpoint.finish')}
-        </button>
+        </Button>
       )}
     </div>
   )

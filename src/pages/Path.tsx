@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { Link, useParams } from 'react-router'
 import { parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
-import { useT, type Key } from '../i18n/index.ts'
+import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { nextStep, pathStepKey, pathTotals, stepLink, stepProgress, type PathInput } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
@@ -36,7 +36,11 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
   const t = useT()
   switch (step.kind) {
     case 'topic':
-      return <Loc text={topicIndex.find((x) => x.id === step.topic)!.title} />
+    {
+      // A topic that was renamed or removed must not crash the page.
+      const topic = topicIndex.find((x) => x.id === step.topic)
+      return topic ? <Loc text={topic.title} /> : <>{step.topic}</>
+    }
     case 'vocab':
     case 'kanji':
       return <>{t(`path.${step.kind}`, { n: step.lesson })}</>
@@ -79,7 +83,12 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
           p.complete ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300' : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
         }`}
       >
-        {p.complete ? <CheckIcon /> : null}
+        {p.complete ? (
+          <>
+            <CheckIcon />
+            <span className="sr-only">{t('common.done')}</span>
+          </>
+        ) : null}
       </span>
       <div className="min-w-0 flex-1">
         <div className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t(`path.kind.${step.kind}` as Key)}</div>
@@ -109,6 +118,7 @@ export function PathPage() {
 
 function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
+  const lang = useLang()
   const input = usePathInput(data)
   const next = nextStep(path, input)
   const totals = pathTotals(path, input)
@@ -120,10 +130,10 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('path.progress', { n: totals.done, m: totals.total })}</p>
         {next ? (
           <Link to={stepLink(path.stages[next.stage].steps[next.step], data.level)} className={btn('primary', 'mt-3 w-full')} data-testid="path-next">
-            {t('path.continue')}: <StepTitle step={path.stages[next.stage].steps[next.step]} data={data} />
+            {labelled(lang, t('path.continue'))}<StepTitle step={path.stages[next.stage].steps[next.step]} data={data} />
           </Link>
         ) : (
-          <p className="mt-3 font-semibold text-emerald-600 dark:text-emerald-400">{t('path.complete', { level: data.level })}</p>
+          <p className="mt-3 font-semibold text-emerald-700 dark:text-emerald-400">{t('path.complete', { level: data.level })}</p>
         )}
       </Card>
       <ol className="grid grid-cols-1 gap-6">
@@ -154,12 +164,15 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
 /** "Next step" card for the home and level pages. */
 export function NextStepCard({ level }: { level: Level }) {
   const state = useOutline(level)
+  // While the outline loads the card's space is kept, so the page below does not jump.
+  if (state.status === 'loading') return <div aria-hidden="true" className="mt-3 min-h-44 sm:min-h-36" />
   if (state.status !== 'ready' || !state.data.path) return null
   return <NextStepBody data={state.data} path={state.data.path} />
 }
 
 function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
+  const lang = useLang()
   const input = usePathInput(data)
   const next = nextStep(path, input)
   const totals = pathTotals(path, input)
@@ -173,7 +186,7 @@ function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
       <ProgressBar value={totals.done} max={totals.total} className="mt-2" />
       {step && (
         <p className="mt-3 text-sm">
-          <span className="text-slate-600 dark:text-slate-400">{t('path.next')}: </span>
+          <span className="text-slate-600 dark:text-slate-400">{labelled(lang, t('path.next'))}</span>
           <span className="font-semibold">
             <StepTitle step={step} data={data} />
           </span>

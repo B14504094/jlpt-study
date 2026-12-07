@@ -1,11 +1,12 @@
 import { Link, useParams } from 'react-router'
 import { levelInfo, levelOfId, loadKanji, loadKanjiLesson, loadKanjiStrokes, loadOutline, loadVocabItems, parseLevelParam, useLoad, type LevelOutline } from '../data/index.ts'
 import type { FalseFriend, Kanji, Level, StrokeFile, VocabItem } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { labelled, useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { romaji } from '../lib/kana.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { Ja } from '../components/Ja.tsx'
 import { Loc } from '../components/Loc.tsx'
 import { VocabCard } from '../components/items.tsx'
@@ -30,7 +31,8 @@ export function Readings({ kanji, className = '' }: { kanji: Kanji; className?: 
       {kanji.kun.length > 0 && (
         <>
           <dt className="font-semibold text-slate-600 dark:text-slate-400">{t('kanji.kun')}</dt>
-          <dd lang="ja">{kanji.kun.join('、')}</dd>
+          {/* The okurigana is set off with a middle dot (ひと・つ), not KANJIDIC2's "." and "-" marks. */}
+          <dd lang="ja">{kanji.kun.map((r) => r.replace(/-/g, '').replace(/\./g, '・')).join('、')}</dd>
         </>
       )}
     </dl>
@@ -53,7 +55,13 @@ function KanjiCard({ kanji }: { kanji: Kanji }) {
         <Readings kanji={kanji} className="mt-1" />
         <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
           {t('kanji.strokes', { n: kanji.strokes })}
-          {kanji.tw && <> · {t('kanji.tw', { char: kanji.tw })}</>}
+          {kanji.tw && (
+            <>
+              {' · '}
+              {t('kanji.tw', { char: '' })}
+              <span lang="zh-Hant">{kanji.tw}</span>
+            </>
+          )}
         </p>
       </div>
     </Link>
@@ -127,6 +135,8 @@ export function KanjiPage() {
 
 function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline; k: Kanji; strokes: StrokeFile; compounds: VocabItem[] }) {
   const t = useT()
+  const lang = useLang()
+  const showRomaji = useSettings((s) => s.romaji)
   const index = outline.kanji.findIndex((x) => x.id === k.id)
   const prev = outline.kanji[index - 1]
   const next = outline.kanji[index + 1]
@@ -146,13 +156,15 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
           <div className="w-full min-w-0 flex-1">
             <Loc text={kanjiMeaning(k)} block className="text-2xl font-bold" />
             <Readings kanji={k} className="mt-2 text-base" />
-            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
-              {[...k.on.map((r) => romaji(cleanReading(r))), ...k.kun.map((r) => romaji(cleanReading(r)))].join(', ')}
-            </p>
+            {showRomaji && (
+              <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                {[...k.on.map((r) => romaji(cleanReading(r))), ...k.kun.map((r) => romaji(cleanReading(r)))].join(', ')}
+              </p>
+            )}
             <div className="mt-3 flex flex-wrap gap-1.5">
               <Chip>{t('kanji.strokes', { n: k.strokes })}</Chip>
               <Chip>
-                {t('kanji.radical')}: <span lang="ja" className="ml-1">{k.radical.char}</span>
+                {labelled(lang, t('kanji.radical'))}<span lang="ja">{k.radical.char}</span>
                 <span className="ml-1">(#{k.radical.number})</span>
               </Chip>
               <Chip>{k.level}</Chip>
@@ -168,7 +180,7 @@ function KanjiDetail({ outline, k, strokes, compounds }: { outline: LevelOutline
           </div>
         </div>
         {k.note && (
-          <div className="mt-4 rounded-xl bg-amber-50 p-3 text-sm leading-relaxed dark:bg-amber-400/10" data-testid="kanji-note">
+          <div className="mt-4 rounded-xl bg-amber-50 p-3 text-sm leading-loose dark:bg-amber-950/40" data-testid="kanji-note">
             <p className="mb-1 font-semibold">{t('kanji.note')}</p>
             <Loc text={k.note} block />
           </div>

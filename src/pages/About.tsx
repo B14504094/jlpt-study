@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { REPO_URL } from '../config.ts'
 import { availableLevels, manifest } from '../data/index.ts'
+import { LEVELS } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { Card, PageHeader } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
@@ -14,6 +15,8 @@ const LINKS = [
   ['KanjiVG', 'https://kanjivg.tagaini.net/'],
   ['kanji-data', 'https://github.com/davidluzgouveia/kanji-data'],
   ['jlpt.jp', 'https://www.jlpt.jp/'],
+  ['tanos.co.uk (Jonathan Waller)', 'https://www.tanos.co.uk/jlpt/'],
+  ['CC BY', 'https://creativecommons.org/licenses/by/4.0/'],
   ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
   ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'],
 ] as const
@@ -29,8 +32,10 @@ export function AboutPage() {
     <div>
       <PageHeader title={t('about.title')} back="/" />
       <Para>{t('about.intro')}</Para>
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.status', { levels: availableLevels.join(', ') })}</p>
-      <p className="text-sm text-slate-600 dark:text-slate-300">{t('about.version', { date: manifest.generatedAt })}</p>
+      {availableLevels.length < LEVELS.length && (
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.status', { levels: availableLevels.join(', ') })}</p>
+      )}
+      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.version', { date: manifest.generatedAt })}</p>
 
       <SectionTitle>{t('about.lists.title')}</SectionTitle>
       <Card className="space-y-2">

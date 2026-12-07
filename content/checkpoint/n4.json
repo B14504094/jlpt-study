@@ -378,7 +378,7 @@
       ],
       "translation": {
         "en": "Notice from the Midori Town Library. The library will be closed from March 1 to March 15 to repair the old parts of the building. If you want to return books while we are closed, please put them in the blue box beside the entrance. Books that are due during the closure can be returned any time up to March 20. However, CDs and DVDs can break if they are put in the box, so please wait until the 16th and bring them to the front desk.",
-        "zhHant": "綠町圖書館公告。為了修理建築物老舊的地方，圖書館從三月一日到十五日休館。休館期間想還書的話，請放進入口旁邊的藍色箱子裡。另外，在休館期間到期的書，只要在三月二十日之前歸還就沒問題。不過，CD和DVD放進箱子裡可能會損壞，所以請等到十六日以後再拿到櫃台。"
+        "zhHant": "綠町圖書館公告。為了修理建築物老舊的地方，圖書館從三月一日到十五日休館。休館期間想還書的話，請放進入口旁邊的藍色箱子裡。另外，在休館期間到期的書，只要在三月二十日之前歸還就沒問題。不過，CD和DVD放進箱子裡可能會損壞，所以請等到十六日以後再拿到櫃檯。"
       },
       "questions": [
         {
@@ -392,7 +392,7 @@
           "answer": 0,
           "explain": {
             "en": "March 10 is during the closure, and {休|やす}みの{間|あいだ}に{本|ほん}を{返|かえ}したい{場合|ばあい}は、{入口|いりぐち}の{横|よこ}にある{青|あお}い{箱|はこ}に{入|い}れてください. The front desk is closed until the 16th.",
-            "zhHant": "三月十日在休館期間，公告寫著「{休|やす}みの{間|あいだ}に{本|ほん}を{返|かえ}したい{場合|ばあい}は、{入口|いりぐち}の{横|よこ}にある{青|あお}い{箱|はこ}に{入|い}れてください」。櫃台要到十六日才開。"
+            "zhHant": "三月十日在休館期間，公告寫著「{休|やす}みの{間|あいだ}に{本|ほん}を{返|かえ}したい{場合|ばあい}は、{入口|いりぐち}の{横|よこ}にある{青|あお}い{箱|はこ}に{入|い}れてください」。櫃檯要到十六日才開。"
           }
         },
         {
@@ -723,7 +723,7 @@
       "options": [
         "{友達|ともだち}から{手紙|てがみ}が{届|とど}けました。",
         "{道|みち}で{財布|さいふ}を{拾|ひろ}ったので、{交番|こうばん}に{届|とど}けました。",
-        "{毎朝|まいあさ}、{子|こ}どもを{学校|がっこう}まで{車|くるま}で{届|とど}けています。",
+        "{背|せ}が{低|ひく}いので、{高|たか}い{棚|たな}に{手|て}が{届|とど}けません。",
         "わからない{言葉|ことば}を{辞書|じしょ}で{届|とど}けました。"
       ],
       "answer": 1,
@@ -732,8 +732,8 @@
         "zhHant": "我在路上撿到錢包，所以送到了派出所。"
       },
       "explain": {
-        "en": "{届|とど}ける means to take a thing to the place or person it should go to, like handing in a lost wallet at a police box. A letter arriving takes the intransitive verb {届|とど}く ({手紙|てがみ}が{届|とど}きました), driving a child somewhere is {送|おく}る ({学校|がっこう}まで{送|おく}っています), and looking up a word is {調|しら}べる ({辞書|じしょ}で{調|しら}べました).",
-        "zhHant": "「{届|とど}ける」是把東西送到應該送去的地方或人手上，例如把撿到的錢包交給派出所。信寄到了要用自動詞「{届|とど}く」（「{手紙|てがみ}が{届|とど}きました」），開車送小孩要用「{送|おく}る」（「{学校|がっこう}まで{送|おく}っています」），查生字要用「{調|しら}べる」（「{辞書|じしょ}で{調|しら}べました」）。"
+        "en": "{届|とど}ける means to take a thing to the place or person it should go to, like handing in a lost wallet at a police box. A letter arriving takes the intransitive verb {届|とど}く ({手紙|てがみ}が{届|とど}きました), reaching something is the intransitive {届|とど}く ({高|たか}い{棚|たな}に{手|て}が{届|とど}きません), and looking up a word is {調|しら}べる ({辞書|じしょ}で{調|しら}べました).",
+        "zhHant": "「{届|とど}ける」是把東西送到應該送去的地方或人手上，例如把撿到的錢包交給派出所。信寄到了要用自動詞「{届|とど}く」（「{手紙|てがみ}が{届|とど}きました」），手搆得到東西要用自動詞「{届|とど}く」（「{高|たか}い{棚|たな}に{手|て}が{届|とど}きません」），查生字要用「{調|しら}べる」（「{辞書|じしょ}で{調|しら}べました」）。"
       }
     },
     {

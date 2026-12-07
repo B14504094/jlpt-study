@@ -2,12 +2,12 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { availableLevels, levelInfo, topicIndex } from '../data/index.ts'
 import { LEVELS, type TopicGroup } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { useLang, useT } from '../i18n/index.ts'
 import { doneKey } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { LangText, Loc, Term } from '../components/Loc.tsx'
 import { Card, Chip, PageHeader, btn } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
 
@@ -28,14 +28,19 @@ function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; 
   )
 }
 
-const DoneMark = () => (
-  <span className="shrink-0 text-emerald-600 dark:text-emerald-400">
-    <CheckIcon />
-  </span>
-)
+function DoneMark() {
+  const t = useT()
+  return (
+    <span className="shrink-0 text-emerald-700 dark:text-emerald-400">
+      <CheckIcon />
+      <span className="sr-only">{t('common.done')}</span>
+    </span>
+  )
+}
 
 export function LearnPage() {
   const t = useT()
+  const lang = useLang()
   const done = useProgress((s) => s.done)
   const topicRows = (group: TopicGroup) =>
     topicIndex
@@ -44,6 +49,10 @@ export function LearnPage() {
         const have = LEVELS.filter((l) => (levelInfo(l).topics[x.id]?.sections ?? 0) > 0)
         const first = have[0]
         const allDone = have.length > 0 && have.every((l) => doneKey.topic(x.id, l) in done)
+        // Levels with nothing on this topic yet are left out, not shown faded.
+        const chips = x.levels
+          .filter((l) => have.includes(l))
+          .map((l) => <Chip key={l}>{l}</Chip>)
         return (
           <Row
             key={x.id}
@@ -51,18 +60,20 @@ export function LearnPage() {
             testid={`topic-link-${x.id}`}
             title={
               <>
-                <Loc text={x.title} /> <Ja text={x.ja} className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
+                <Term title={x.title} ja={x.ja} className="ml-1 text-sm font-normal text-slate-600 dark:text-slate-400" />
               </>
             }
-            sub={<Loc text={x.summary} />}
+            sub={
+              <>
+                <Loc text={x.summary} />
+                {/* On a phone the level chips go under the text, so the title and summary keep the full width. */}
+                <span className="mt-1.5 flex flex-wrap gap-1 sm:hidden">{chips}</span>
+              </>
+            }
             right={
               <span className="flex shrink-0 items-center gap-1">
                 {allDone && <DoneMark />}
-                {x.levels.map((l) => (
-                  <Chip key={l} className={have.includes(l) ? '' : 'opacity-40'}>
-                    {l}
-                  </Chip>
-                ))}
+                <span className="hidden items-center gap-1 sm:flex">{chips}</span>
               </span>
             }
           />
@@ -101,7 +112,9 @@ export function LearnPage() {
 
       <SectionTitle>{t('learn.conjugation')}</SectionTitle>
       <Card>
-        <p className="text-sm text-slate-600 dark:text-slate-300">{t('conj.home.body')}</p>
+        <p className="text-sm text-slate-600 dark:text-slate-300">
+          <LangText lang={lang}>{t('conj.home.body')}</LangText>
+        </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <Link to="/conjugation" className={btn('secondary')} data-testid="conjugation-link">
             {t('conj.home.reference')}

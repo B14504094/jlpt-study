@@ -150,7 +150,7 @@
           "type": "text",
           "text": {
             "en": "A small っ is one silent beat: you stop for a moment, already in position for the next consonant, and then release it. In romaji the consonant is doubled (きって is kitte), which is also how you type it. It comes before k, s, t and p sounds in Japanese words, and before other consonants in loanwords such as ベッド.",
-            "zhHant": "促音「っ」是無聲的一拍：先擺好下一個子音的嘴形，停頓一拍，再把音發出來。羅馬字的寫法是重複子音（「きって」是 kitte），打字時也是這樣輸入。在日語固有的詞裡，它出現在 k、s、t、p 的音前面；外來語則可能出現在其他子音前，例如「ベッド」。"
+            "zhHant": "促音「っ」是無聲的一拍：先擺好下一個子音的嘴形，停頓一拍，再把音發出來。羅馬字的寫法是重複子音（「きって」是 kitte），打字時也是這樣輸入。在外來語以外的詞裡，它出現在 k、s、t、p 的音前面；外來語則可能出現在其他子音前，例如「ベッド」。"
           }
         },
         {
@@ -365,7 +365,7 @@
             ],
             [
               { "en": "Tail ({尾高|おだか})", "zhHant": "尾高型" },
-              { "en": "high to the end; the particle is low", "zhHant": "一直高到最後一拍，後面的助詞變低" },
+              { "en": "rises and stays high to the end; the particle is low", "zhHant": "先升高，一直高到最後一拍，後面的助詞變低" },
               "{花|はな}が"
             ]
           ]

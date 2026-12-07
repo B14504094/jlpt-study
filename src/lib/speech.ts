@@ -56,6 +56,9 @@ export function speak(textIn: string, rate = 0.9): void {
   engine.speak(u)
 }
 
+/** Chrome and Safari may collect an utterance that only the engine refers to, and then onend never fires. */
+const active = new Set<SpeechSynthesisUtterance>()
+
 export interface SpokenLine {
   text: string
   /** Voice pitch, 0–2 (1 = normal); used to tell speakers apart. */
@@ -91,12 +94,26 @@ export function speakSequence(lines: readonly SpokenLine[], rate: number, onLine
     u.pitch = lines[i].pitch ?? 1
     let advanced = false
     const advance = () => {
+      active.delete(u)
       if (advanced) return
       advanced = true
       timer = setTimeout(() => play(i + 1), lines[i].pause ?? 500)
     }
     u.onend = advance
-    u.onerror = advance
+    u.onerror = (e) => {
+      // Cancelled from outside (a word button, another page) or blocked by the browser (iOS wants a tap first):
+      // end the recording instead of running through the rest of it in silence.
+      if (e.error === 'canceled' || e.error === 'interrupted' || e.error === 'not-allowed') {
+        active.delete(u)
+        if (!stopped) {
+          stopped = true
+          onEnd?.()
+        }
+        return
+      }
+      advance()
+    }
+    active.add(u)
     engine.speak(u)
   }
   play(0)

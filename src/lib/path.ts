@@ -64,8 +64,15 @@ function learned(ids: readonly string[], cards: PathInput['cards']): StepProgres
   return { done, total: ids.length, complete: ids.length > 0 && done >= Math.ceil(ids.length * PASS_SHARE) }
 }
 
+/** A reading or listening item counts for the path once its best score reached the pass share (no score: finished). */
+export function itemPassed(record: unknown): boolean {
+  if (!record || typeof record !== 'object') return false
+  const score = (record as { score?: unknown }).score
+  return typeof score !== 'number' || score >= PASS_SHARE * 100
+}
+
 function finished(ids: readonly string[], doneMap: PathInput['done']): StepProgress {
-  const done = ids.filter((id) => id in doneMap).length
+  const done = ids.filter((id) => itemPassed(doneMap[id])).length
   return { done, total: ids.length, complete: ids.length > 0 && done === ids.length }
 }
 

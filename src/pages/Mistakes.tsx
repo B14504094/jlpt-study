@@ -93,9 +93,9 @@ function MistakesList({ all }: { all: AllData }) {
         {ids.map((id) => {
           return (
             <div key={id}>
-              <div className="mb-1 flex items-center justify-between px-1 text-xs text-slate-600 dark:text-slate-400">
+              <div className="flex items-center justify-between px-1 text-xs text-slate-600 dark:text-slate-400">
                 <span>{t('mistakes.count', { n: mistakes[id].n })}</span>
-                <button type="button" onClick={() => remove(id)} className="inline-flex items-center gap-1 font-semibold hover:text-rose-600">
+                <button type="button" onClick={() => remove(id)} className="-mr-2 inline-flex min-h-11 items-center gap-1 px-2 font-semibold hover:text-rose-600">
                   <CrossIcon /> {t('mistakes.remove')}
                 </button>
               </div>

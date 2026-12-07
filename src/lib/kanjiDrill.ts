@@ -42,6 +42,28 @@ export function kanjiMeaningQuestion(k: Kanji, pool: readonly Kanji[], rng: Rng)
   }
 }
 
+/**
+ * One of the kanji's own on / kun readings, for a kanji with no compound to ask about in a word:
+ * without this such a kanji (most of N1) would only ever get a meaning question.
+ */
+export function kanjiOwnReadingQuestion(k: Kanji, pool: readonly Kanji[], rng: Rng): McQuestion | undefined {
+  const own = kanjiReadings(k).filter(Boolean)
+  if (own.length === 0) return undefined
+  const answer = shuffle(own, rng)[0]
+  const wrong = shuffle([...new Set(pool.filter((o) => o.id !== k.id).flatMap(kanjiReadings))].filter((r) => r && !own.includes(r)), rng).slice(0, 3)
+  if (wrong.length < 3) return undefined
+  const a = arrange(answer, wrong, rng)
+  return {
+    kind: 'mc',
+    qid: `ko-${k.id}`,
+    variant: 'kanjiOwnReading',
+    itemIds: [k.id],
+    prompt: ja(k.char),
+    options: a.options.map((o) => ja(o)),
+    answer: a.answer,
+  }
+}
+
 /** Words of the level that contain the kanji (from `compounds`). */
 function compoundsOf(k: Kanji, vocab: ReadonlyMap<string, VocabItem>): VocabItem[] {
   return k.compounds.map((id) => vocab.get(id)).filter((v): v is VocabItem => !!v)
@@ -99,7 +121,8 @@ export function kanjiFillQuestion(
       ),
       rng,
     ).slice(0, 3)
-    if (wrong.length < 3) return undefined
+    // This compound has too few wrong choices: try the next one.
+    if (wrong.length < 3) continue
     const a = arrange(k.char, wrong.map((o) => o.char), rng)
     return {
       kind: 'mc',
@@ -134,12 +157,19 @@ export function buildKanjiSession(
       ],
       rng,
     )
+    // A kanji with no usable compound gets a question on its own readings instead.
+    let asked = false
     for (const make of makers) {
       const q = make(k, vocab, rng)
       if (q) {
         out.push(q)
+        asked = true
         break
       }
+    }
+    if (!asked) {
+      const own = kanjiOwnReadingQuestion(k, pool, rng)
+      if (own) out.push(own)
     }
   }
   return shuffle(out, rng)
@@ -154,6 +184,6 @@ export function kanjiQuestionForId(
 ): McQuestion | undefined {
   const r = rng()
   if (r < 0.4) return kanjiMeaningQuestion(k, pool, rng)
-  if (r < 0.7) return kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiMeaningQuestion(k, pool, rng)
-  return kanjiFillQuestion(k, pool, vocab, rng) ?? kanjiMeaningQuestion(k, pool, rng)
+  if (r < 0.7) return kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, pool, rng) ?? kanjiMeaningQuestion(k, pool, rng)
+  return kanjiFillQuestion(k, pool, vocab, rng) ?? kanjiOwnReadingQuestion(k, pool, rng) ?? kanjiMeaningQuestion(k, pool, rng)
 }

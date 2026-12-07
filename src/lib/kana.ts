@@ -13,7 +13,8 @@ export function normalizeKana(input: string): string {
     .replace(/[’‘ʼ`´]/g, "'")
     .replace(/[\s　〜~・。、.,!?！？]/g, '')
   // The apostrophe stays until after conversion: it separates ん from a vowel (kin'en → きんえん).
-  return toHiragana(cleaned, { convertLongVowelMark: false }).replace(/'/g, '')
+  // A Japanese IME wants a doubled n for a final ん (honn → ほん): at the end of the answer nn means one ん.
+  return toHiragana(cleaned.replace(/nn$/, 'n'), { convertLongVowelMark: false }).replace(/'/g, '')
 }
 
 const VOWEL_OF: [string, string][] = [

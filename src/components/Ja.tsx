@@ -1,6 +1,6 @@
 import { Fragment, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { BLANK } from '../data/schema.ts'
-import { parseFurigana, segsReading, splitAt, type Seg } from '../lib/furigana.ts'
+import { KANJI_RE, parseFurigana, segsReading, splitAt, type Seg } from '../lib/furigana.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings, type FuriganaMode } from '../store/settings.ts'
 
@@ -14,9 +14,11 @@ interface JaProps {
   tappable?: boolean
   className?: string
   block?: boolean
+  /** Text written into the blank of a fill-in sentence once it is answered. */
+  fill?: string
 }
 
-function plain(textIn: string, key: string): ReactNode {
+function plain(textIn: string, key: string, fill?: string): ReactNode {
   if (!textIn.includes(BLANK)) return <Fragment key={key}>{textIn}</Fragment>
   const parts = textIn.split(BLANK)
   return (
@@ -25,8 +27,14 @@ function plain(textIn: string, key: string): ReactNode {
         <Fragment key={i}>
           {p}
           {i < parts.length - 1 && (
-            <span className="mx-1 inline-block min-w-14 border-b-2 border-indigo-500 text-center align-baseline dark:border-indigo-400">
-              {'　'}
+            <span
+              className={`mx-1 inline-block min-w-10 border-b-2 text-center align-baseline ${
+                fill === undefined
+                  ? 'border-indigo-500 dark:border-indigo-400'
+                  : 'border-emerald-600 font-semibold text-emerald-700 dark:border-emerald-400 dark:text-emerald-300'
+              }`}
+            >
+              {fill ?? '　'}
             </span>
           )}
         </Fragment>
@@ -35,25 +43,48 @@ function plain(textIn: string, key: string): ReactNode {
   )
 }
 
-function renderSegs(segs: Seg[], withRt: boolean, prefix: string): ReactNode[] {
+/**
+ * A reading wider than its base would push the neighbouring characters away (a visible gap in
+ * "妹 は"). Where the neighbour is kana, punctuation or the edge of the text, the reading may hang
+ * over it, as printed furigana does: a negative margin on the <rt>, in the rt's own em.
+ */
+function overhangs(segs: Seg[]): Map<Seg, string> {
+  const free = (ch: string | undefined) => ch === undefined || !KANJI_RE.test(ch)
+  const out = new Map<Seg, string>()
+  segs.forEach((s, i) => {
+    if (s.rt === undefined) return
+    const excess = 0.6 * [...s.rt].length - [...s.base].length
+    if (excess <= 0.15) return
+    const prev = segs[i - 1]
+    const next = segs[i + 1]
+    const prevOk = !prev || (prev.rt === undefined && free([...prev.base].pop()))
+    const nextOk = !next || (next.rt === undefined && free([...next.base][0]))
+    if (!prevOk || !nextOk) return
+    out.set(s, `${(-Math.min(excess / 2, 0.5) / 0.6).toFixed(2)}em`)
+  })
+  return out
+}
+
+function renderSegs(segs: Seg[], withRt: boolean, prefix: string, hang: Map<Seg, string>, fill?: string): ReactNode[] {
   return segs.map((s, i) =>
     s.rt !== undefined && withRt ? (
       <ruby key={prefix + i}>
         {s.base}
-        <rt>{s.rt}</rt>
+        <rt style={hang.has(s) ? { marginInline: hang.get(s) } : undefined}>{s.rt}</rt>
       </ruby>
     ) : (
-      plain(s.base, prefix + i)
+      plain(s.base, prefix + i, fill)
     ),
   )
 }
 
 /** Japanese text: always `lang="ja"` (Japanese glyph forms), with optional furigana. */
-export function Ja({ text, mark, furigana, tappable = true, className = '', block = false }: JaProps) {
+export function Ja({ text, mark, furigana, tappable = true, className = '', block = false, fill }: JaProps) {
   const setting = useSettings((s) => s.furigana)
   const mode = furigana ?? setting
   const [revealed, setRevealed] = useState(false)
   const segs = parseFurigana(text)
+  const hang = overhangs(segs)
   const hasRuby = segs.some((s) => s.rt !== undefined)
   const withRt = mode === 'always' || mode === 'tap'
   const concealed = mode === 'tap' && !revealed
@@ -71,17 +102,17 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
     const { before, mid, after } = splitAt(segs, mark.start, mark.end)
     let middle: ReactNode
     if (mark.mode === 'kana') middle = <span className="ja-underline">{segsReading(mid)}</span>
-    else if (mark.mode === 'nofuri') middle = <span className="ja-underline">{renderSegs(mid, false, 'm')}</span>
-    else if (mark.mode === 'highlight') middle = <mark className="ja-highlight">{renderSegs(mid, withRt, 'm')}</mark>
-    else middle = <span className="ja-underline">{renderSegs(mid, withRt, 'm')}</span>
+    else if (mark.mode === 'nofuri') middle = <span className="ja-underline">{renderSegs(mid, false, 'm', hang, fill)}</span>
+    else if (mark.mode === 'highlight') middle = <mark className="ja-highlight">{renderSegs(mid, withRt, 'm', hang, fill)}</mark>
+    else middle = <span className="ja-underline">{renderSegs(mid, withRt, 'm', hang, fill)}</span>
     body = (
       <>
-        {renderSegs(before, withRt, 'b')}
+        {renderSegs(before, withRt, 'b', hang, fill)}
         {middle}
-        {renderSegs(after, withRt, 'a')}
+        {renderSegs(after, withRt, 'a', hang, fill)}
       </>
     )
-  } else body = renderSegs(segs, withRt, 's')
+  } else body = renderSegs(segs, withRt, 's', hang, fill)
 
   const Tag = block ? 'p' : 'span'
   return (

@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
 import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
+import { stopSpeaking } from '../lib/speech.ts'
 import { dayKey, dayNumber, dueIds } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
@@ -48,12 +49,20 @@ export function Layout() {
 
   useEffect(() => {
     document.documentElement.lang = lang
-    document.title = `${t('app.name')} · ${t('app.range')}`
-  }, [lang, t])
+  }, [lang])
+
+  // The tab title names the page (the page's own heading sets it, see PageHeader); the home page and
+  // pages without a heading carry the site name.
+  useEffect(() => {
+    const heading = location.pathname === '/' ? null : document.querySelector('main h1')?.textContent
+    document.title = heading ? `${heading} · ${t('app.name')}` : `${t('app.name')} · ${t('app.range')}`
+  }, [location.pathname, t])
 
   useEffect(() => {
     // 'instant': the page-wide smooth scrolling would be cut short while the new page loads.
     window.scrollTo({ top: 0, behavior: 'instant' })
+    // A word read aloud does not keep playing on the next page.
+    return stopSpeaking
   }, [location.pathname])
 
   const due = dueIds(cards, dayNumber()).length
@@ -77,10 +86,11 @@ export function Layout() {
     ) : null
 
   return (
-    <div lang={lang} className="mx-auto flex min-h-dvh max-w-3xl flex-col">
-      <header inert={chosen === null} className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-        <div className="flex h-14 items-center gap-2 px-4">
-          <Link to="/" className="flex items-center gap-2 font-bold">
+    <div lang={lang} className="flex min-h-dvh flex-col">
+      {/* Opaque and as wide as the page, so text scrolling underneath never shows through. */}
+      <header inert={chosen === null} className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+        <div className="mx-auto flex h-14 max-w-3xl items-center gap-2 px-4">
+          <Link to="/" className="flex min-h-11 items-center gap-2 font-bold">
             <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-base text-white">
               あ
             </span>
@@ -93,7 +103,7 @@ export function Layout() {
                 to={it.to}
                 end={it.end}
                 className={({ isActive }) =>
-                  `rounded-lg px-2.5 py-2 text-sm font-medium ${
+                  `inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium ${
                     isActive
                       ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
                       : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
@@ -118,7 +128,8 @@ export function Layout() {
           <button
             type="button"
             onClick={() => setSettings({ lang: lang === 'en' ? 'zh-Hant' : 'en' })}
-            aria-label={t('nav.switchLanguage')}
+            // The name starts with the visible text, so voice control ("click EN") finds it.
+            aria-label={`${lang === 'en' ? t('lang.zh-Hant.short') : t('lang.en.short')} · ${t('nav.switchLanguage')}`}
             title={t('nav.switchLanguage')}
             data-testid="lang-toggle"
             className="inline-flex h-11 min-w-12 items-center justify-center rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
@@ -147,7 +158,7 @@ export function Layout() {
         </div>
       )}
 
-      <main inert={chosen === null} className="flex-1 px-4 pb-28 pt-5 sm:pb-10">
+      <main inert={chosen === null} className="mx-auto w-full max-w-3xl flex-1 px-4 pb-28 pt-5 sm:pb-10">
         <ErrorBoundary key={location.pathname}>
           <Outlet />
         </ErrorBoundary>

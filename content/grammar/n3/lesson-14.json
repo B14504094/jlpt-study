@@ -14,7 +14,7 @@
       "zhHant": "「気味」（這裡唸作「ぎみ」）表示現在稍微感覺得到某種狀態的跡象，通常是不好的狀態：「風邪気味」（有點感冒）、「疲れ気味」（有點累）、「太り気味」（有點發胖）、「遅れ気味」（進度有點落後）。接在名詞或動詞「ます」形語幹後面，用「〜気味だ」「〜気味で」「〜気味の＋名詞」的形式。"
     },
     "notes": {
-      "en": "Careful, Chinese speakers: 気味 has nothing to do with Chinese 氣味 'smell'. Compare 〜がち: がち is about how often something happens (風邪をひきがち 'I often catch colds'), 気味 about a slight sign now (風邪気味 'I feel a cold coming on'). 風邪っぽい means much the same as 風邪気味 but is more casual; 気味 is fine at work, for example when you call in sick.",
+      "en": "Careful. Compare 〜がち: がち is about how often something happens (風邪をひきがち 'I often catch colds'), 気味 about a slight sign now (風邪気味 'I feel a cold coming on'). 風邪っぽい means much the same as 風邪気味 but is more casual; 気味 is fine at work, for example when you call in sick.",
       "zhHant": "要特別注意，「気味」和中文的『氣味』毫無關係。請和「〜がち」比較：「がち」說的是發生的頻率（「風邪をひきがち」：常常感冒），「気味」說的是現在稍微有點跡象（「風邪気味」：好像有點感冒）。「風邪っぽい」意思差不多，但比較口語；「気味」在職場上也能用，例如打電話請假的時候。"
     },
     "keys": ["気味"],
@@ -80,7 +80,7 @@
     "level": "N3",
     "lesson": 14,
     "pattern": "〜げ",
-    "formation": "い形容詞（〜い）／な形容詞（〜な）+ げ（だ／な N／に V）",
+    "formation": "い形容詞（いを取る）／な形容詞（なを取る）+ げ（だ／な N／に V）",
     "meaning": {
       "en": "looking …; with an air of …",
       "zhHant": "看起來…的樣子；顯得…"
@@ -242,7 +242,7 @@
       "zhHant": "「的」（唸作「てき」）把名詞（通常是漢語詞）變成「な」形容詞：「国際的」（國際性的）、「経済的」（經濟實惠的）、「具体的」（具體的）、「積極的」（積極的）、「個人的」（個人的）。修飾名詞時用「〜的な」（「国際的な会議」），修飾動詞時用「〜的に」（「具体的に説明する」），放在句尾用「〜的だ」。「〜的に（は）」也可以表示『在…方面』：「時間的には無理だ」（時間上來不及）。"
     },
     "notes": {
-      "en": "Chinese 的 is a linking particle (我的書), but Japanese 的 is a suffix, and the adjective it makes still needs な before a noun: ✗ 国際的会議 → 国際的な会議. It attaches mainly to kanji nouns, not to native Japanese words (✗ 春的). Some words differ from Chinese: 経済的 usually means 'cheap to run, money-saving'. Common in news, business and formal writing.",
+      "en": "It attaches mainly to kanji nouns, not to native Japanese words (✗ 春的). Some words have a narrower meaning: 経済的 usually means 'cheap to run, money-saving'. Common in news, business and formal writing.",
       "zhHant": "中文的『的』是連接詞語的助詞（我的書），日文的「的」則是詞尾，變成的形容詞修飾名詞時還要加「な」：✗「国際的会議」→「国際的な会議」。主要接在漢字名詞後面，不接在日本固有的和語詞後面（✗「春的」）。有些詞的意思和中文不同，例如「経済的」通常是『省錢、划算』的意思。常見於新聞、商務和正式的文章。"
     },
     "keys": ["[一-龯]+的"],
@@ -318,7 +318,7 @@
       "zhHant": "「化」（唸作「か」）接在名詞後面，表示變成某種狀態，或使某事物成為那種狀態：「国際化」（國際化）、「少子化」（少子化）、「高齢化」（高齡化）、「機械化」（機械化）。加上「する」就變成動詞：「映画化する」（改編成電影）、「機械化される」（被機械化）。也可以接在片假名詞後面，例如「デジタル化」（數位化）。"
     },
     "notes": {
-      "en": "Chinese uses 化 the same way (現代化, 國際化), which helps, but Japanese has its own fixed words, so check each one. It is read か here, not け or ば. Unlike 的, which makes adjectives (国際的な), 化 makes nouns and する-verbs (国際化する); you can't attach it to adjectives (✗ 高い化). Mostly used in news, reports and formal speech.",
+      "en": "It is read か here, not け or ば. Unlike 的, which makes adjectives (国際的な), 化 makes nouns and する-verbs (国際化する); you can't attach it to adjectives (✗ 高い化). Mostly used in news, reports and formal speech.",
       "zhHant": "中文也有同樣的用法（現代化、國際化），所以很好懂，但日文有自己固定的說法，要一個一個確認。這裡的「化」唸「か」，不是「け」也不是「ば」。和「的」不同：「的」把名詞變成形容詞（「国際的な」），「化」則變成名詞或「する」動詞（「国際化する」）；不能接在形容詞後面（✗「高い化」）。多用在新聞、報告和正式的談話中。"
     },
     "keys": ["化"],
@@ -384,7 +384,7 @@
     "level": "N3",
     "lesson": 14,
     "pattern": "〜っぽい",
-    "formation": "N／Vます形（ますを取る）／い形容詞（〜い）+ っぽい",
+    "formation": "N／Vます形（ますを取る）／い形容詞（いを取る）+ っぽい",
     "meaning": {
       "en": "-ish; -like; easily, tending to",
       "zhHant": "像…一樣；有…的感覺；動不動就…"
@@ -470,7 +470,7 @@
       "zhHant": "接在表示時間長度的詞後面，表示隔了那麼久才又發生某件事：「三年ぶりに国へ帰った」（隔了三年才回國）、「十年ぶりの大雪」（睽違十年的大雪）。日常最常用的是「久しぶり」（好久不見、隔了很久）。接在名詞或動詞「ます」形語幹後面，表示做某件事的樣子或情形：「仕事ぶり」（工作的表現）、「話しぶり」（說話的樣子）；「食べっぷり」（吃相）則發生了音變。"
     },
     "notes": {
-      "en": "The time is the gap since the last time, not how long something lasted: 三年ぶりに会った means 'met again after three years', not 'met for three years'. For something that has never happened before, use 初めて, and for 'later' counted from some point, use 後 (三年後 'three years later'). Chinese 隔了三年才… or 睽違三年 is a good match. The time-gap use is common in everyday talk and the news; the 'manner' use is a little formal and often comments on or praises someone (彼のまじめな仕事ぶり).",
+      "en": "The time is the gap since the last time, not how long something lasted: 三年ぶりに会った means 'met again after three years', not 'met for three years'. For something that has never happened before, use 初めて, and for 'later' counted from some point, use 後 (三年後 'three years later'). The time-gap use is common in everyday talk and the news; the 'manner' use is a little formal and often comments on or praises someone (彼のまじめな仕事ぶり).",
       "zhHant": "前面的時間是『距離上一次多久』，不是持續了多久：「三年ぶりに会った」是『隔了三年才又見面』，不是『見了三年』。從來沒發生過的事要用「初めて」；從某個時間點算起的『…之後』要用「後」（「三年後」：三年後）。中文的『隔了三年才…』『睽違三年』很接近。表示時間間隔的用法在日常會話和新聞都很常見；表示樣子的用法稍微正式，常用來評論或稱讚別人（「彼のまじめな仕事ぶり」）。"
     },
     "keys": ["ぶり"],

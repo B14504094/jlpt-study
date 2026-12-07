@@ -536,7 +536,7 @@
       "quiz": [
         {
           "id": "n2-q-casual-13",
-          "ask": { "en": "You are speaking to a customer. Which word fits best?", "zhHant": "你正在跟客人說話。哪個詞最合適？" },
+          "ask": { "en": "You are speaking to a customer. Which word is the formal work word?", "zhHant": "你正在跟客人說話。哪個是職場上使用的正式說法？" },
           "ja": "{担当|たんとう}の{者|もの}が（　）{参|まい}りますので、こちらでお{待|ま}ちください。",
           "options": ["{後|のち}ほど", "あとで", "{先|さき}ほど"],
           "answer": 0,

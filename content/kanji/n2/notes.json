@@ -1722,8 +1722,7 @@
       "en": [
         "decrease",
         "reduce",
-        "decline",
-        "get hungry"
+        "decline"
       ],
       "zh": [
         "減少",
@@ -1950,8 +1949,8 @@
         "肌膚"
       ],
       "note": {
-        "en": "{肌|はだ} is a person's skin, as in skin care. In Chinese the character means 'muscle'; a muscle in Japanese is {筋肉|きんにく}. {肌着|はだぎ} is underwear worn next to the skin.",
-        "zhHant": "「{肌|はだ}」是人的皮膚，如肌膚保養。中文的『肌』是肌肉，日文的肌肉是「{筋肉|きんにく}」。「{肌着|はだぎ}」是貼身內衣。"
+        "en": "{肌|はだ} is a person's skin, as in skin care. In Chinese the character is mostly known from the word for 'muscle'; a muscle in Japanese is {筋肉|きんにく}. {肌着|はだぎ} is underwear worn next to the skin.",
+        "zhHant": "「{肌|はだ}」是人的皮膚，如肌膚保養。中文的『肌』多見於『肌肉』（也有『肌膚』），日文的肌肉是「{筋肉|きんにく}」。「{肌着|はだぎ}」是貼身內衣。"
       }
     },
     {
@@ -2667,8 +2666,8 @@
         "難受"
       ],
       "note": {
-        "en": "{辛|から}い means spicy hot, like curry. Read {辛|つら}い, the same character means painful or hard to bear, as in a hard job. In Chinese the character means hardship, and spicy is a different character.",
-        "zhHant": "「{辛|から}い」是辣，如咖哩。同一個字讀「{辛|つら}い」時是痛苦、難受，如辛苦的工作。中文的『辛』是辛苦，辣則用『辣』字。"
+        "en": "{辛|から}い means spicy hot, like curry. Read {辛|つら}い, the same character means painful or hard to bear, as in a hard job. In Chinese the character means hardship, and everyday 'spicy' is written with a different character.",
+        "zhHant": "「{辛|から}い」是辣，如咖哩。同一個字讀「{辛|つら}い」時是痛苦、難受，如辛苦的工作。中文的『辛』是辛苦，日常說的辣則用『辣』字。"
       }
     },
     {
@@ -3602,9 +3601,7 @@
         "こおり"
       ],
       "en": [
-        "ice",
-        "icicle",
-        "freeze"
+        "ice"
       ],
       "zh": [
         "冰",
@@ -4085,7 +4082,9 @@
       "on": [
         "チョ"
       ],
-      "kun": [],
+      "kun": [
+        "あらわ.す"
+      ],
       "en": [
         "publish",
         "write",
@@ -7671,7 +7670,7 @@
       "ja": "お{気|き}の{毒|どく}に",
       "meaning": {
         "en": "I'm so sorry to hear that",
-        "zhHant": "真是遺憾、真可憐"
+        "zhHant": "真是遺憾、令人同情"
       },
       "note": {
         "en": "To a Chinese reader the characters look like 'poisonous air'. {気|き}の{毒|どく} means pitiful or unfortunate, and お{気|き}の{毒|どく}に is what you say to show sympathy, for example when you hear that someone is ill.",

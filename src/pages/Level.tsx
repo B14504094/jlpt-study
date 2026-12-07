@@ -1,14 +1,13 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { ChevronRight, LockIcon } from '../components/icons.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Term } from '../components/Loc.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { doneKey } from '../lib/path.ts'
-import { Ja } from '../components/Ja.tsx'
 import { CheckIcon } from '../components/icons.tsx'
 import { Loaded, NotFound, SectionTitle, learnedCount, useIsUnlocked } from './common.tsx'
 import { FalseFriends } from './Kanji.tsx'
@@ -80,6 +79,26 @@ function LevelBody({ data }: { data: LevelOutline }) {
   const [params, setParams] = useSearchParams()
   const tab: Tab = (TABS as readonly string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'vocab'
   const info = levelInfo(level)
+  // The tab bar scrolls sideways on a narrow phone: keep the chosen tab in view.
+  const tabBar = useRef<HTMLDivElement>(null)
+  // Keep the selected tab in view on a narrow screen: on a tab change, and whenever the labels change
+  // width (language switch, fonts loading), which would otherwise leave it cut off at the edge.
+  useEffect(() => {
+    const bar = tabBar.current
+    if (!bar) return
+    const center = () => {
+      const active = bar.querySelector<HTMLElement>('[aria-checked="true"]')
+      if (!active) return
+      const a = active.getBoundingClientRect()
+      const b = bar.getBoundingClientRect()
+      bar.scrollLeft += a.left - b.left - (b.width - a.width) / 2
+    }
+    center()
+    if (typeof ResizeObserver === 'undefined') return
+    const ro = new ResizeObserver(center)
+    if (bar.firstElementChild) ro.observe(bar.firstElementChild)
+    return () => ro.disconnect()
+  }, [tab])
 
   const vocabLessons = Array.from({ length: info.vocabLessons }, (_, i) => data.vocab.filter((v) => v.lesson === i + 1))
   const row = (to: string, n: number, title: React.ReactNode, sub: React.ReactNode, ids: string[]) => {
@@ -117,7 +136,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
     <div>
       {info.path > 0 && <NextStepCard level={level} />}
 
-      <div className="-mx-4 mb-3 mt-5 overflow-x-auto px-4">
+      <div ref={tabBar} className="-mx-4 mb-3 mt-5 overflow-x-auto px-4">
         <Segmented<Tab>
           label={t('level.title', { level })}
           value={tab}
@@ -195,10 +214,15 @@ function LevelBody({ data }: { data: LevelOutline }) {
               <Link
                 key={x.id}
                 to={`/topic/${x.id}?level=${level}`}
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900"
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900"
               >
-                {doneKey.topic(x.id, level) in done && <CheckIcon className="text-emerald-600 dark:text-emerald-400" />}
-                <Loc text={x.title} /> <Ja text={x.ja} className="text-xs text-slate-600 dark:text-slate-400" />
+                {doneKey.topic(x.id, level) in done && (
+                  <>
+                    <CheckIcon className="text-emerald-700 dark:text-emerald-400" />
+                    <span className="sr-only">{t('common.done')}</span>
+                  </>
+                )}
+                <Term title={x.title} ja={x.ja} className="text-xs text-slate-600 dark:text-slate-400" />
               </Link>
             ))}
           </div>
@@ -210,11 +234,21 @@ function LevelBody({ data }: { data: LevelOutline }) {
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.examAbout', { level })}</p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
           <Link to={`/guide/${level}`} className={btn('secondary')} data-testid="guide-link">
-            {doneKey.guide(level) in done && <CheckIcon className="text-emerald-600" />}
+            {doneKey.guide(level) in done && (
+              <>
+                <CheckIcon className="text-emerald-700 dark:text-emerald-400" />
+                <span className="sr-only">{t('common.done')}</span>
+              </>
+            )}
             {t('guide.title', { level })}
           </Link>
           <Link to={`/mock/${level}`} className={btn('secondary')} data-testid="mock-link">
-            {doneKey.mock(level) in done && <CheckIcon className="text-emerald-600" />}
+            {doneKey.mock(level) in done && (
+              <>
+                <CheckIcon className="text-emerald-700 dark:text-emerald-400" />
+                <span className="sr-only">{t('common.done')}</span>
+              </>
+            )}
             {t('mock.title', { level })}
           </Link>
         </div>

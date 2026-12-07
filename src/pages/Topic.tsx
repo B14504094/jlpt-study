@@ -1,5 +1,5 @@
-import { useCallback, useMemo, useState } from 'react'
-import { Link, useParams, useSearchParams } from 'react-router'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { Link, useLocation, useParams, useSearchParams } from 'react-router'
 import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
@@ -37,6 +37,11 @@ function TopicBody({ file }: { file: TopicFile }) {
   const page = file.levels.find((l) => l.level === level) ?? file.levels[0]
   const done = useProgress((s) => s.done[doneKey.topic(file.id, page.level)])
   const quizCount = page.sections.reduce((n, s) => n + s.quiz.length, 0)
+  // A link such as #/topic/particles?level=N5#sec-3 (from a missed drill question) opens at that section.
+  const { hash } = useLocation()
+  useEffect(() => {
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
+  }, [hash, page.level])
 
   const drill = quizCount > 0 && (
     <Card className="mt-6">

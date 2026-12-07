@@ -14,8 +14,8 @@
       "zhHant": "「Aに値する」表示某事物有足夠的價值，配得上A：「一読に値する本」（值得一讀的書）、「尊敬に値する人物」（值得尊敬的人）。A通常是表示評價或關注的名詞（「称賛」「注目」「検討」「一見」「尊敬」「信頼」），或動詞辭書形（「読むに値する」）。否定形「に値しない」是『不值得、配不上』。"
     },
     "notes": {
-      "en": "Formal and written (reviews, editorials, speeches); in conversation 〜する価値がある or 〜甲斐がある is more natural. Chinese speakers should note that 值得 is far wider: everyday 『這個值得買』 or 『值得一去』 sounds stiff with に値する, so say 買う価値がある, 行ってみる価値がある. Compare its neighbours: に足る (next point) says something is sufficient to meet a standard (信頼するに足る証拠), and に堪える says something is good enough to stand up to scrutiny (鑑賞に堪える); に値する is the general 'deserves'.",
-      "zhHant": "正式、偏書面（評論、社論、演講）；日常對話用「〜する価値がある」或「〜甲斐がある」比較自然。中文的『值得』用途廣得多，像『這個值得買』『值得一去』這種日常說法，用「に値する」會顯得生硬，要說「買う価値がある」「行ってみる価値がある」。和相近句型比較：下一個句型「に足る」是說足以達到某個標準（「信頼するに足る証拠」），「に堪える」是說品質經得起檢視（「鑑賞に堪える」）；「に値する」則是最一般的『值得、配得上』。"
+      "en": "Formal and written (reviews, editorials, speeches); in conversation 〜する価値がある or 〜甲斐がある is more natural. Compare its neighbours: に足る (next point) says something is sufficient to meet a standard (信用するに足る証拠), and に堪える says something is good enough to stand up to scrutiny (鑑賞に堪える); に値する is the general 'deserves'.",
+      "zhHant": "正式、偏書面（評論、社論、演講）；日常對話用「〜する価値がある」或「〜甲斐がある」比較自然。中文的『值得』用途廣得多，像『這個值得買』『值得一去』這種日常說法，用「に値する」會顯得生硬，要說「買う価値がある」「行ってみる価値がある」。和相近句型比較：下一個句型「に足る」是說足以達到某個標準（「信用するに足る証拠」），「に堪える」是說品質經得起檢視（「鑑賞に堪える」）；「に値する」則是最一般的『值得、配得上』。"
     },
     "keys": ["に値(する|しない)"],
     "examples": [
@@ -166,7 +166,7 @@
       "zhHant": "有三種用法。（1）「Aに堪える」：某事物品質夠好，經得起A：「鑑賞に堪える作品」（值得欣賞的作品）、「長期の使用に堪える」（經得起長期使用）。（2）「見る／聞く／読むに堪えない」：糟糕或悲慘到讓人不忍看、聽不下去、讀不下去：「見るに堪えない光景」（慘不忍睹的景象）。（3）「感謝／遺憾／同情の念に堪えない」：以非常鄭重的方式表達強烈的情感：「感謝の念に堪えません」（不勝感激）。"
     },
     "notes": {
-      "en": "Formal and written; use (3) belongs to speeches, letters and official statements. Use (2) is strongly critical: what you see or hear is ugly, vulgar or painful. Use (1) is only about quality standing up to use or scrutiny, so it is not used for people's conduct (✗ 尊敬に堪える; say 尊敬に値する). Plain 'endure' (pain, hardship) is normally written 耐える (痛みに耐える); 堪える in these patterns is fixed. Compare に値する / に足る (positive worth) and を禁じ得ない (N1), which, like use (3), expresses an emotion one cannot hold back but is used more for sympathy, anger or surprise. Chinese 『不堪入耳』 and 『不勝感激』 are close matches.",
+      "en": "Formal and written; use (3) belongs to speeches, letters and official statements. Use (2) is strongly critical: what you see or hear is ugly, vulgar or painful. Use (1) is only about quality standing up to use or scrutiny, so it is not used for people's conduct (✗ 尊敬に堪える; say 尊敬に値する). Plain 'endure' (pain, hardship) is normally written 耐える (痛みに耐える); 堪える in these patterns is fixed. Compare に値する / に足る (positive worth) and を禁じ得ない (N1), which, like use (3), expresses an emotion one cannot hold back but is used more for sympathy, anger or surprise.",
       "zhHant": "正式、偏書面；用法（3）用於演講、書信和官方聲明。用法（2）帶有強烈批評：看到或聽到的東西醜陋、低俗或令人痛心。用法（1）只談品質經不經得起使用或檢視，不用於人的行為（✗「尊敬に堪える」，要說「尊敬に値する」）。一般說『忍耐』（疼痛、困苦）時寫作「耐える」（「痛みに耐える」），這些句型裡的「堪える」則是固定寫法。比較正面評價的「に値する」「に足る」，以及N1的「を禁じ得ない」：它和用法（3）一樣表示抑制不住的情感，但較常用於同情、憤怒或驚訝。中文的『不堪入耳』『不勝感激』很貼切。"
     },
     "keys": ["に堪え(る|ない|ません)"],
@@ -442,7 +442,7 @@
         "options": ["{望|のぞ}むべきだ", "{望|のぞ}んでしかるべきだ", "{望|のぞ}むに{値|あたい}する", "{望|のぞ}むべくもない"],
         "answer": 3,
         "en": "A small theatre company on a tight budget can't possibly hope for lavish stage sets.",
-        "zhHant": "預算有限的小劇團，根本不可能奢望豪華的舞台布景。"
+        "zhHant": "預算有限的小劇團，根本不可能奢望豪華的舞臺布景。"
       }
     ],
     "order": [

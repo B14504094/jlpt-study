@@ -206,8 +206,8 @@
         {
           "type": "text",
           "text": {
-            "en": "A reason can sit inside one sentence (〜から, 〜ので) or start the next sentence (だから, ですから, それで). When you apologise, make an excuse or ask a favour, a reason inside one sentence with ので sounds softest: {電車|でんしゃ}が{遅|おく}れたので、{遅|おく}れてしまいました. から is fine too, but it sounds more as if you were insisting on your reason.",
-            "zhHant": "原因可以放在同一句裡（「〜から」「〜ので」），也可以放在下一句的句首（「だから」「ですから」「それで」）。道歉、解釋或拜託別人時，在同一句裡用「ので」最委婉：「{電車|でんしゃ}が{遅|おく}れたので、{遅|おく}れてしまいました」。用「から」也可以，但聽起來比較像在強調自己的理由。"
+            "en": "A reason can sit inside one sentence (〜から, 〜ので) or start the next sentence (だから, ですから, それで). When you apologise, make an excuse or ask a favour, a reason inside one sentence with ので sounds softest: {電車|でんしゃ}が{遅|おく}れたので、{私|わたし}も{遅|おく}れてしまいました. から is fine too, but it sounds more as if you were insisting on your reason.",
+            "zhHant": "原因可以放在同一句裡（「〜から」「〜ので」），也可以放在下一句的句首（「だから」「ですから」「それで」）。道歉、解釋或拜託別人時，在同一句裡用「ので」最委婉：「{電車|でんしゃ}が{遅|おく}れたので、{私|わたし}も{遅|おく}れてしまいました」。用「から」也可以，但聽起來比較像在強調自己的理由。"
           }
         },
         {
@@ -382,7 +382,7 @@
           "ja": "（　）、{山田|やまだ}さんの{引|ひ}っ{越|こ}しはもう{終|お}わりましたか。",
           "options": ["ところで", "それで", "それに", "すると"],
           "answer": 0,
-          "translation": { "en": "By the way, has Yamada-san finished moving house?", "zhHant": "對了，山田先生搬家搬完了嗎？" },
+          "translation": { "en": "By the way, has Yamada-san finished moving house?", "zhHant": "對了，山田搬家搬完了嗎？" },
           "explain": {
             "en": "ところで moves to a new topic. それで would make the question a result of the weather talk, それに adds to the same topic, and すると introduces something that happened.",
             "zhHant": "「ところで」用來轉到新的話題。「それで」會讓這個問題變成聊天氣的結果，「それに」是在同一個話題上補充，「すると」則是帶出發生的事。"

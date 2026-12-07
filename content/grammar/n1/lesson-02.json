@@ -166,7 +166,7 @@
       "zhHant": "「Xを経てB」表示經過X之後才有B；X可以是途經的地點、一段時間，或某個階段、程序：「十年の歳月を経て、ようやく橋が完成した」（歷經十年歲月，橋終於完工了）。「経て」是「経る」（唸「へる」，意思是『經過』）的「て」形。否定說法是「を経ずに」（未經…）。"
     },
     "notes": {
-      "en": "Formal and written; common in news, official procedures and career histories (課長、部長を経て社長に). In conversation use を通って for places or のあとで for stages. Compare を通じて (N3, 'through a medium; throughout a period') and 末に (N2, 'after a long struggle, finally'): を経て simply lists the stage passed before B. Watch the reading: 経る is へる, while the similar-looking 経つ (時間が経つ) is たつ. Chinese 『經過、經由』 is a close match.",
+      "en": "Formal and written; common in news, official procedures and career histories (課長、部長を経て社長に). In conversation use を通って for places or のあとで for stages. Compare を通じて (N3, 'through a medium; throughout a period') and 末に (N2, 'after a long struggle, finally'): を経て simply lists the stage passed before B. Watch the reading: 経る is へる, while the similar-looking 経つ (時間が経つ) is たつ.",
       "zhHant": "語氣正式、偏書面，常見於新聞、行政程序和經歷介紹（「課長、部長を経て社長に」）。口語中，地點多用「を通って」，階段則用「のあとで」。和 N3 的「を通じて」（透過某種媒介；在整段期間內）、N2 的「末に」（經過一番辛苦後終於…）比較，「を経て」只是交代B之前經過的階段。注意讀音：「経る」唸「へる」，長得很像的「経つ」（「時間が経つ」）則唸「たつ」。中文的『經過、經由』很接近。"
     },
     "keys": ["を経(て|ず)"],
@@ -243,7 +243,7 @@
     },
     "notes": {
       "en": "Written and formal; typical of biographies, profiles and news features. A and B are long-term activities such as jobs, studies or volunteer work, not one-off actions; to combine two things on a single outing, use がてら or ついでに (N3). It also differs from ながら (two actions at the same moment) and 一方で (N3, contrast). Don't confuse it with the noun かたわら 'beside' (ベッドのかたわらで).",
-      "zhHant": "屬於書面、正式的說法，常見於人物傳記、人物介紹和新聞專題。A和B都是工作、學業、志工等長期活動，而不是一次性的動作；如果是出門一趟順便做兩件事，要用「がてら」或 N3 的「ついでに」。它也不同於表示同一時刻兩個動作並行的「ながら」，以及表示對比的 N3「一方で」。不要和表示『旁邊』的名詞「かたわら」（「ベッドのかたわらで」）混淆。"
+      "zhHant": "屬於書面、正式的說法，常見於人物傳記、人物介紹和新聞專題。A和B都是工作、學業、志工等長期活動，而不是只發生一次的動作；如果是出門一趟順便做兩件事，要用「がてら」或 N3 的「ついでに」。它也不同於表示同一時刻兩個動作並行的「ながら」，以及表示對比的 N3「一方で」。不要和表示『旁邊』的名詞「かたわら」（「ベッドのかたわらで」）混淆。"
     },
     "keys": ["かたわら"],
     "examples": [
@@ -308,14 +308,14 @@
     "level": "N1",
     "lesson": 2,
     "pattern": "〜がてら",
-    "formation": "N（動作を表す名詞）+ がてら／Vます形 + がてら",
+    "formation": "N（動作を表す名詞）+ がてら／Vます形（ますを取る）+ がてら",
     "meaning": {
       "en": "while (doing A), also …; combining A with B",
       "zhHant": "順便…；趁著…（兼做…）"
     },
     "explanation": {
       "en": "AがてらB says that while doing A (an outing or errand), you also take the chance to do B: 買い物がてら、新しくできた公園を見てきた ('I went shopping and took a look at the new park while I was at it'). A is often a walk, an errand, sightseeing or seeing someone off; attach it to a noun of action or the ます-stem (駅まで送りがてら). B is usually a verb of movement such as 行く, 寄る or 歩く.",
-      "zhHant": "「AがてらB」表示在做A（出門、辦事）的同時，順便也做B：「買い物がてら、新しくできた公園を見てきた」（去買東西，順便去看了新開的公園）。A常是散步、辦事、觀光、送人等；接在表示動作的名詞或動詞「ます」形後面（「駅まで送りがてら」）。B通常是「行く」「寄る」「歩く」等移動動詞。"
+      "zhHant": "「AがてらB」表示在做A（出門、辦事）的同時，順便也做B：「買い物がてら、新しくできた公園を見てきた」（去買東西，順便去看了新開的公園）。A常是散步、辦事、觀光、送人等；接在表示動作的名詞或動詞「ます」形去掉「ます」後面（「駅まで送りがてら」）。B通常是「行く」「寄る」「歩く」等移動動詞。"
     },
     "notes": {
       "en": "Neutral to conversational and very common in everyday speech and casual writing. Close to ついでに (N3), but がてら sounds like a planned two-in-one outing, while ついでに can be an afterthought. Compare かたわら (a long-term side activity, written) and かたがた (very formal, for visits and letters: お礼かたがた). Both A and B are done by the same person on the same occasion.",
@@ -460,17 +460,17 @@
     "level": "N1",
     "lesson": 2,
     "pattern": "〜ながらに／〜ながらの",
-    "formation": "N・Vます形 + ながらに（+ V）／ながらの（+ N）",
+    "formation": "N・Vます形（ますを取る）+ ながらに（+ V）／ながらの（+ N）",
     "meaning": {
       "en": "as (it has always been); while still; in the state of …",
       "zhHant": "保持…的狀態；一如…；含著…"
     },
     "explanation": {
       "en": "Here ながら means 'in that state, unchanged': 生まれながらに 'from birth, innately', 昔ながらの 'just as in the old days, traditional', 涙ながらに 'in tears', いながらにして 'without leaving where one is'. It combines only with a limited set of nouns and verb stems, so learn it as fixed phrases: ながらに + verb, ながらの + noun.",
-      "zhHant": "這裡的「ながら」表示『保持那個狀態不變』：「生まれながらに」（與生俱來）、「昔ながらの」（一如往昔的、傳統的）、「涙ながらに」（含著淚）、「いながらにして」（足不出戶就…）。它只能和少數名詞、動詞「ます」形搭配，最好當作固定說法來記：「ながらに＋動詞」、「ながらの＋名詞」。"
+      "zhHant": "這裡的「ながら」表示『保持那個狀態不變』：「生まれながらに」（與生俱來）、「昔ながらの」（一如往昔的、傳統的）、「涙ながらに」（含著淚）、「いながらにして」（足不出戶就…）。它只能和少數名詞、動詞「ます」形去掉「ます」的語幹搭配，最好當作固定說法來記：「ながらに＋動詞」、「ながらの＋名詞」。"
     },
     "notes": {
-      "en": "Mostly written and in set phrases, though 昔ながらの and 生まれながらの are everyday words in speech and advertising. Don't confuse it with ながら 'while doing' (two actions at once) or ながら（も）'although' (N3): this ながら describes a state that stays the same. Useful set: 昔ながら, 生まれながら, 涙ながら, いつもながら, 居ながらにして, 今さらながら. Chinese speakers can think of 『一如往昔』 for 昔ながらの and 『與生俱來』 for 生まれながらの.",
+      "en": "Mostly written and in set phrases, though 昔ながらの and 生まれながらの are everyday words in speech and advertising. Don't confuse it with ながら 'while doing' (two actions at once) or ながら（も）'although' (N3): this ながら describes a state that stays the same. Useful set: 昔ながら, 生まれながら, 涙ながら, いつもながら, 居ながらにして, 今さらながら.",
       "zhHant": "多用於書面和固定說法，不過「昔ながらの」「生まれながらの」在日常口語和廣告中也很常見。不要和表示『一邊…一邊…』的「ながら」，或 N3 表示『雖然』的「ながら（も）」混淆：這裡的「ながら」描述的是維持不變的狀態。常用組合有：「昔ながら」「生まれながら」「涙ながら」「いつもながら」「居ながらにして」「今さらながら」。華語母語者可以把「昔ながらの」聯想成『一如往昔』，「生まれながらの」聯想成『與生俱來』。"
     },
     "keys": ["ながら(に|の)"],
@@ -536,17 +536,17 @@
     "level": "N1",
     "lesson": 2,
     "pattern": "〜つ〜つ",
-    "formation": "Vます形 + つ + Vます形 + つ（反対の意味の動詞、または同じ動詞の能動形と受身形）",
+    "formation": "Vます形（ますを取る）+ つ + Vます形（ますを取る）+ つ（反対の意味の動詞、または同じ動詞の能動形と受身形）",
     "meaning": {
       "en": "(doing) A and B by turns; back and forth; mutually",
       "zhHant": "時而…時而…；…來…去；互相…"
     },
     "explanation": {
       "en": "AつBつ pairs two contrasting or reciprocal actions that keep alternating: 抜きつ抜かれつ ('overtaking and being overtaken'), 持ちつ持たれつ ('give and take, mutual support'), 行きつ戻りつ ('pacing back and forth'). Add つ to the ます-stem of both verbs; the two verbs are opposites (行く／戻る) or the same verb in active and passive form (追う／追われる). The phrase is usually followed by の + noun or by する.",
-      "zhHant": "「AつBつ」把兩個相反或互相對應的動作配成一組，表示兩者不斷交替：「抜きつ抜かれつ」（你超我、我超你）、「持ちつ持たれつ」（互相扶持）、「行きつ戻りつ」（走來走去）。在兩個動詞的「ます」形後面各加上「つ」；兩個動詞要不是意思相反（「行く／戻る」），就是同一個動詞的主動形和被動形（「追う／追われる」）。後面通常接「の＋名詞」或「する」。"
+      "zhHant": "「AつBつ」把兩個相反或互相對應的動作配成一組，表示兩者不斷交替：「抜きつ抜かれつ」（你超我、我超你）、「持ちつ持たれつ」（互相扶持）、「行きつ戻りつ」（走來走去）。在兩個動詞的「ます」形去掉「ます」之後，各加上「つ」；兩個動詞要不是意思相反（「行く／戻る」），就是同一個動詞的主動形和被動形（「追う／追われる」）。後面通常接「の＋名詞」或「する」。"
     },
     "notes": {
-      "en": "A literary form that survives in fixed phrases, but those phrases are common in both writing and speech (持ちつ持たれつの関係). You can't freely invent new pairs, so learn the set: 持ちつ持たれつ, 抜きつ抜かれつ, 追いつ追われつ, 行きつ戻りつ, 浮きつ沈みつ, 差しつ差されつ. Don't confuse it with つつ (N2, 'while'), and compare 〜合う (N3), the everyday way to say 'each other'. Chinese 『你來我往』『載浮載沉』 often match.",
+      "en": "A literary form that survives in fixed phrases, but those phrases are common in both writing and speech (持ちつ持たれつの関係). You can't freely invent new pairs, so learn the set: 持ちつ持たれつ, 抜きつ抜かれつ, 追いつ追われつ, 行きつ戻りつ, 浮きつ沈みつ, 差しつ差されつ. Don't confuse it with つつ (N2, 'while'), and compare 〜合う (N3), the everyday way to say 'each other'.",
       "zhHant": "這是殘留在固定說法中的文言形式，不過這些說法在書面和口語中都很常見（「持ちつ持たれつの関係」）。不能自由創造新的組合，要記住這些固定說法：「持ちつ持たれつ」「抜きつ抜かれつ」「追いつ追われつ」「行きつ戻りつ」「浮きつ沈みつ」「差しつ差されつ」。不要和 N2 的「つつ」（一邊…）混淆，也可以和 N3 的「〜合う」（日常表示『互相』的說法）比較。中文的『你來我往』『載浮載沉』常常能對應。"
     },
     "keys": ["[一-龯][ぁ-ん]?つ[一-龯][ぁ-ん]{0,3}つ"],

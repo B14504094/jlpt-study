@@ -34,20 +34,18 @@
         {"kind":"topic","topic":"question-words"}
       ]
     },
-    {"id":"daily-life","title":{"en":"Daily life and verb forms","zhHant":"日常生活與動詞變化"},"about":{"en":"Verbs and adjectives change their form: practise the forms and choose what to say in everyday situations.","zhHant":"動詞和形容詞會變化：練習各種變化形，並練習在日常情境中選擇該說的話。"},
+    {"id":"daily-life","title":{"en":"Daily life","zhHant":"日常生活"},"about":{"en":"Adjectives, invitations and wishes, and the sentence-ending particles that make speech sound natural.","zhHant":"學習形容詞、邀請與願望的說法，以及讓說話更自然的句尾助詞。"},
       "steps": [
         {"kind":"vocab","lesson":7},
         {"kind":"vocab","lesson":8},
         {"kind":"kanji","lesson":3},
         {"kind":"grammar","lesson":5},
-        {"kind":"conjugation"},
         {"kind":"vocab","lesson":9},
         {"kind":"grammar","lesson":6},
-        {"kind":"topic","topic":"ending-particles"},
-        {"kind":"listening","format":"utterance"}
+        {"kind":"topic","topic":"ending-particles"}
       ]
     },
-    {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, and learn verb pairs such as {開|あ}く and {開|あ}ける.","zhHant":"學習用接續詞連接句子，以及「{開|あ}く」和「{開|あ}ける」這類成對的動詞。"},
+    {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, learn verb pairs such as {開|あ}く and {開|あ}ける, and choose what to say in everyday situations.","zhHant":"學習用接續詞連接句子，以及「{開|あ}く」和「{開|あ}ける」這類成對的動詞，並練習在日常情境中選擇該說的話。"},
       "steps": [
         {"kind":"vocab","lesson":10},
         {"kind":"vocab","lesson":11},
@@ -57,18 +55,19 @@
         {"kind":"vocab","lesson":12},
         {"kind":"vocab","lesson":13},
         {"kind":"grammar","lesson":8},
+        {"kind":"listening","format":"utterance"},
         {"kind":"topic","topic":"transitivity"},
         {"kind":"vocab","lesson":14}
       ]
     },
-    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Giving and receiving, and polite language.","zhHant":"學習授受表現和禮貌的說法。"},
+    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Plain forms and the た-form, verb-form practice, and polite language.","zhHant":"學習普通形和「た」形，練習動詞變化，以及禮貌的說法。"},
       "steps": [
         {"kind":"vocab","lesson":15},
         {"kind":"vocab","lesson":16},
         {"kind":"vocab","lesson":17},
         {"kind":"kanji","lesson":5},
         {"kind":"grammar","lesson":9},
-        {"kind":"topic","topic":"giving-receiving"},
+        {"kind":"conjugation"},
         {"kind":"vocab","lesson":18},
         {"kind":"vocab","lesson":19},
         {"kind":"grammar","lesson":10},
@@ -98,7 +97,7 @@
         {"kind":"reading","format":"cloze"}
       ]
     },
-    {"id":"wrap-up","title":{"en":"Rounding off N5","zhHant":"完成 N5 的學習"},"about":{"en":"The last words, kanji and grammar, loanwords, proverbs and look-alike words, and finding information in a notice.","zhHant":"學完最後的單字、漢字和文法，認識外來語、諺語和容易混淆的詞，並練習從公告中找出需要的資訊。"},
+    {"id":"wrap-up","title":{"en":"Rounding off N5","zhHant":"完成 N5 的學習"},"about":{"en":"The last words, kanji and grammar, giving and receiving, loanwords, proverbs and look-alike words, and finding information in a notice.","zhHant":"學完最後的單字、漢字和文法，認識授受表現、外來語、諺語和容易混淆的詞，並練習從公告中找出需要的資訊。"},
       "steps": [
         {"kind":"vocab","lesson":28},
         {"kind":"vocab","lesson":29},
@@ -106,14 +105,15 @@
         {"kind":"vocab","lesson":31},
         {"kind":"kanji","lesson":8},
         {"kind":"grammar","lesson":13},
+        {"kind":"topic","topic":"giving-receiving"},
         {"kind":"topic","topic":"loanwords"},
         {"kind":"topic","topic":"proverbs"},
         {"kind":"vocab","lesson":32},
         {"kind":"vocab","lesson":33},
+        {"kind":"grammar","lesson":14},
         {"kind":"vocab","lesson":34},
         {"kind":"vocab","lesson":35},
         {"kind":"vocab","lesson":36},
-        {"kind":"grammar","lesson":14},
         {"kind":"listening","format":"task"},
         {"kind":"listening","format":"point"},
         {"kind":"topic","topic":"confusables"},

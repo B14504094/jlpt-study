@@ -490,7 +490,7 @@
           "answer": 2,
           "translation": {
             "en": "My cousin, whom I hadn't seen for three years, had become quite grown up.",
-            "zhHant": "三年沒見的表弟，已經完全長成大人了。"
+            "zhHant": "三年沒見的表親，已經完全長成大人了。"
           },
           "explain": {
             "en": "すっかり〜になる says a change is complete. さっぱり needs a negative here, うんざり is being fed up, and こっそり means secretly, which makes no sense for growing up.",
@@ -584,7 +584,7 @@
     },
     {
       "id": "voicing-pairs",
-      "title": { "en": "Pairs with and without ゛", "zhHant": "有「゛」和沒有「゛」的成對詞" },
+      "title": { "en": "Pairs with and without the voiced mark ゛", "zhHant": "有濁點「゛」和沒有濁點的成對詞" },
       "blocks": [
         {
           "type": "text",

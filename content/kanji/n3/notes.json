@@ -482,7 +482,7 @@
       ],
       "note": {
         "en": "Besides 'peace' ({平和|へいわ}), {和|わ} often means 'Japanese': {和食|わしょく} (Japanese food), {和室|わしつ} (a tatami room). It never means 'and' as in Chinese.",
-        "zhHant": "除了『和平』（「{平和|へいわ}」），「{和|わ}」也常表示『日式』：「{和食|わしょく}」（日本料理）、「{和室|わしつ}」（和室）。沒有中文『和（與）』的意思。"
+        "zhHant": "除了『和平』（「{平和|へいわ}」），「{和|わ}」也常表示『日式』：「{和食|わしょく}」（日本料理）、「{和室|わしつ}」（鋪榻榻米的日式房間）。沒有中文『和（與）』的意思。"
       }
     },
     {
@@ -562,7 +562,9 @@
       "on": [
         "ハン"
       ],
-      "kun": [],
+      "kun": [
+        "そ.る"
+      ],
       "en": [
         "anti-"
       ],
@@ -1983,7 +1985,7 @@
       "tw": "窗",
       "note": {
         "en": "Under the 'hole' part at the top, Japanese writes a small simple shape over {心|こころ} ('heart'); the Taiwan form has a different part there. {窓口|まどぐち} is a service counter, such as a ticket window at a station or a counter at a bank.",
-        "zhHant": "日文「{窓|まど}」上面『穴』的下方是『厶』和『心』，台灣的『窗』下方是『囪』。「{窓口|まどぐち}」是車站、銀行等處辦理業務的窗口、櫃台。"
+        "zhHant": "日文「{窓|まど}」上面『穴』的下方是『厶』和『心』，台灣的『窗』下方是『囪』。「{窓口|まどぐち}」是車站、銀行等處辦理業務的窗口、櫃檯。"
       }
     },
     {
@@ -3618,7 +3620,7 @@
       ],
       "note": {
         "en": "{犯人|はんにん} is the person who did it, the culprit, even before anyone is caught; in Chinese the word often suggests a prisoner. {犯罪|はんざい} is a crime.",
-        "zhHant": "「{犯人|はんにん}」是犯案的人、兇手，即使還沒抓到也這麼說；中文的『犯人』則常讓人想到被關的囚犯。「{犯罪|はんざい}」是犯罪。"
+        "zhHant": "「{犯人|はんにん}」是犯案的人、嫌犯，即使還沒抓到也這麼說；中文的『犯人』則常讓人想到被關的囚犯。「{犯罪|はんざい}」是犯罪。"
       }
     },
     {
@@ -3978,8 +3980,8 @@
       ],
       "tw": "觀",
       "note": {
-        "en": "The left side is simplified the same way as in {権|けん}: Japanese writes a few short strokes above the 'bird' part, while the Taiwan form has the grass radical and two small 'mouths' there. {観光|かんこう} is sightseeing and {観客|かんきゃく} the audience.",
-        "zhHant": "左半邊的簡化方式和「{権|けん}」相同：日文在『隹』上面只寫幾個短筆畫，台灣的『觀』則是『艹』和兩個『口』。「{観光|かんこう}」是觀光，「{観客|かんきゃく}」是觀眾。"
+        "en": "The left side is simplified the same way as in {権|けん}: Japanese writes {又|また} above the 'bird' part, while the Taiwan form has the grass radical and two small 'mouths' there. {観光|かんこう} is sightseeing and {観客|かんきゃく} the audience.",
+        "zhHant": "左半邊的簡化方式和「{権|けん}」相同：日文在『隹』上面只寫『又』，台灣的『觀』則是『艹』和兩個『口』。「{観光|かんこう}」是觀光，「{観客|かんきゃく}」是觀眾。"
       }
     },
     {
@@ -4061,8 +4063,8 @@
         "供給"
       ],
       "note": {
-        "en": "{給料|きゅうりょう} means salary or wages. The character never means 'to give' as in Chinese; giving is あげる or くれる.",
-        "zhHant": "「{給料|きゅうりょう}」是薪水。日文的「{給|きゅう}」沒有中文『給』的意思，『給別人』要說「あげる」或「くれる」。"
+        "en": "{給料|きゅうりょう} means salary or wages. It is not the everyday verb 'to give' as in Chinese; giving is あげる or くれる.",
+        "zhHant": "「{給料|きゅうりょう}」是薪水。日文的「{給|きゅう}」不像中文的『給』那樣當日常動詞用，『給別人』要說「あげる」或「くれる」。"
       }
     },
     {
@@ -5065,7 +5067,7 @@
         "mental or emotional state"
       ],
       "zh": [
-        "一起",
+        "頭緒",
         "開端",
         "情緒"
       ],
@@ -6148,7 +6150,8 @@
       ],
       "kun": [
         "なお.す",
-        "なお.る"
+        "なお.る",
+        "ただ.ちに"
       ],
       "en": [
         "straightaway",
@@ -7429,7 +7432,6 @@
       ],
       "kun": [],
       "en": [
-        "wherefore",
         "a reason"
       ],
       "zh": [
@@ -7564,7 +7566,7 @@
       ],
       "note": {
         "en": "It cannot be used for 'because' as in Chinese; use から or ので. You will mostly meet it in {原因|げんいん} (cause).",
-        "zhHant": "不能像中文那樣當『因為』用，因為要說「から」或「ので」。主要出現在「{原因|げんいん}」（原因）裡。"
+        "zhHant": "不能像中文那樣單獨當『因為』用；表示原因要說「から」或「ので」。主要出現在「{原因|げんいん}」（原因）裡。"
       }
     },
     {
@@ -7926,7 +7928,7 @@
       },
       "note": {
         "en": "In Chinese these characters suggest backing down or giving in. In Japanese {退屈|たいくつ} means bored or boring: {退屈|たいくつ}な{映画|えいが} (a boring film).",
-        "zhHant": "中文的『退屈』讓人想到退縮、屈服；日文「{退屈|たいくつ}」是無聊、乏味：「{退屈|たいくつ}な{映画|えいが}」（無聊的電影）。"
+        "zhHant": "中文沒有常用的『退屈』一詞，字面上讓人想到退縮、屈服；日文「{退屈|たいくつ}」是無聊、乏味：「{退屈|たいくつ}な{映画|えいが}」（無聊的電影）。"
       }
     },
     {

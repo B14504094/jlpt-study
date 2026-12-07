@@ -2,6 +2,7 @@ import { Fragment, type ReactNode } from 'react'
 import type { Localized } from '../data/schema.ts'
 import type { Txt } from '../lib/types.ts'
 import { useLang } from '../i18n/index.ts'
+import { stripFurigana } from '../lib/furigana.ts'
 import { useSettings } from '../store/settings.ts'
 import { Ja } from './Ja.tsx'
 
@@ -11,10 +12,12 @@ const JA_RUN =
 
 /** Quoted Japanese: with furigana when the text carries furigana markup. */
 function japanese(textIn: string, key: number): ReactNode {
+  // A short word or pattern is kept whole on one line: no 'ま / す-form' or 'うち / に' at a line end.
+  const keep = stripFurigana(textIn).length <= 14 ? 'whitespace-nowrap' : ''
   return textIn.includes('{') ? (
-    <Ja key={key} text={textIn} />
+    <Ja key={key} text={textIn} className={keep} />
   ) : (
-    <span key={key} lang="ja">
+    <span key={key} lang="ja" className={keep}>
       {textIn}
     </span>
   )
@@ -69,11 +72,36 @@ export function Loc({ text, className = '', inline = false, block = false }: Loc
             {value(other)}
           </LangText>
         ) : (
-          <LangText lang={other} className="mt-0.5 block text-[0.9em] text-slate-600 dark:text-slate-400">
+          <LangText lang={other} className="mt-1.5 block text-[0.9em] text-slate-600 dark:text-slate-300">
             {value(other)}
           </LangText>
         ))}
     </Tag>
+  )
+}
+
+/** Old and new forms of the same Chinese character, so 接續詞 and 接続詞 count as the same word. */
+const SAME_CHAR: Record<string, string> = { 續: '続', 來: '来', 聲: '声', 譯: '訳' }
+const normalTerm = (s: string) => s.replace(/[續來聲譯]/g, (c) => SAME_CHAR[c])
+
+/**
+ * A topic or group name: the title in the learner's language, then the Japanese term. In Chinese
+ * the two are often the same word (助詞 助詞), and the second copy is left out.
+ */
+export function Term({ title, ja, className = '', sep = ' ' }: { title: Localized; ja: string; className?: string; sep?: string }) {
+  const lang = useLang()
+  const both = useSettings((s) => s.showBoth)
+  const same = lang === 'zh-Hant' && !both && normalTerm(stripFurigana(ja)) === normalTerm(title.zhHant)
+  return (
+    <>
+      <Loc text={title} />
+      {!same && (
+        <>
+          {sep}
+          <Ja text={ja} className={className} />
+        </>
+      )}
+    </>
   )
 }
 
@@ -83,12 +111,14 @@ export function TxtView({
   className,
   furigana,
   tappable,
+  fill,
 }: {
   value: Txt
   className?: string
   furigana?: 'always' | 'hidden' | 'tap' | 'never'
   tappable?: boolean
+  fill?: string
 }) {
-  if (value.t === 'ja') return <Ja text={value.furi} mark={value.mark} className={className} furigana={furigana} tappable={tappable} />
+  if (value.t === 'ja') return <Ja text={value.furi} mark={value.mark} className={className} furigana={furigana} tappable={tappable} fill={fill} />
   return <Loc text={value.text} className={className} />
 }

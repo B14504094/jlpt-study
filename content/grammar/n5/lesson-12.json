@@ -11,7 +11,7 @@
       "zhHant": "比較兩樣東西時，「より」接在被當作比較基準的那一方後面，相當於『比…』；「のほうが」接在程度比較高的那一方後面。「AよりBのほうが大きいです」的意思是『B比A大』。形容詞本身不必變化，日文沒有比較級。這兩個部分可以對調，說成「BのほうがAより…」；如果B已經是話題，也可以直接說「BはAより大きいです」。"
     },
     "notes": {
-      "en": "Check which side より is on: it follows the 'loser', so A より B のほうが… says that B wins. English speakers used to 'than A' and Chinese speakers used to 比 A often read it backwards. ほう is a noun meaning 'side', so a noun needs の before it (✗ バスほうが → バスのほうが). You do not need もっと unless you mean 'even more'. A dictionary-form verb can also come before より: 歩くよりバスのほうが速いです.",
+      "en": "Check which side より is on: it follows the 'loser', so A より B のほうが… says that B wins. English speakers used to 'than A' often read it backwards. ほう is a noun meaning 'side', so a noun needs の before it (✗ バスほうが → バスのほうが). You do not need もっと unless you mean 'even more'. A dictionary-form verb can also come before より: 歩くよりバスのほうが速いです.",
       "zhHant": "要看清楚「より」跟在誰後面：它接在『比輸』的那一方後面，所以「AよりBのほうが…」是B勝出。中文的『比』放在基準的前面，日文的「より」卻放在基準的後面，很容易把「AよりB」看成『A比B』而理解反了。「ほう」是名詞，意思是『那一邊』，所以名詞後面一定要加「の」，「バスほうが」是錯的，要說「バスのほうが」。除非要表達『更加』，否則不需要加「もっと」。「より」前面也可以放動詞辭書形，例如「歩くよりバスのほうが速いです」。"
     },
     "keys": ["より.+のほうが", "より"],
@@ -129,7 +129,7 @@
         "kind": "form",
         "ja": "肉と魚と、（　）が好きですか。",
         "furigana": "{肉|にく}と{魚|さかな}と、（　）が{好|す}きですか。",
-        "options": ["どれ", "だれ", "どちら", "どこ"],
+        "options": ["いくつ", "だれ", "どちら", "どこ"],
         "answer": 2,
         "en": "Which do you like better, meat or fish?",
         "zhHant": "肉和魚，你比較喜歡哪一個？"
@@ -172,7 +172,7 @@
     "meaning": { "en": "… is the most … of / among …", "zhHant": "在…當中，…最…" },
     "explanation": {
       "en": "This is how Japanese makes a superlative. の中で marks the group you are choosing from, the item that comes out on top takes が, and いちばん ('number one') goes before the adjective: 一年の中で、八月がいちばん暑いです. To ask, replace the item with a suitable question word — 何 for things, だれ for people, どこ for places, いつ for times. When the range is a place or a group such as a class, で alone is enough (日本で, クラスで).",
-      "zhHant": "這是日文表達『最…』的句型。「の中で」表示比較的範圍，「が」的前面是勝出的那一項，「いちばん」（原意是「第一」）放在形容詞前面，例如「一年の中で、八月がいちばん暑いです」。發問時把那一項換成合適的疑問詞：東西用「何」，人用「だれ」，地點用「どこ」，時間用「いつ」。如果範圍是地點或班級這類團體，只用「で」就可以了（「日本で」「クラスで」）。"
+      "zhHant": "這是日文表達『最…』的句型。「の中で」表示比較的範圍，「が」的前面是勝出的那一項，「いちばん」（原意是『第一』）放在形容詞前面，例如「一年の中で、八月がいちばん暑いです」。發問時把那一項換成合適的疑問詞：東西用「何」，人用「だれ」，地點用「どこ」，時間用「いつ」。如果範圍是地點或班級這類團體，只用「で」就可以了（「日本で」「クラスで」）。"
     },
     "notes": {
       "en": "Use this pattern for three or more things; for two, use どちら and 〜のほうが. The adjective keeps its ordinary form — いちばん alone means 'most', and it is not combined with より. Mark the range with で, not に (✗ クラスの中に いちばん…), and follow the question word with が, not は. When you pick from a few items actually listed or in front of you, ask with どれ (この三つの中で、どれがいちばん…); 何 is for an open category such as food. In kanji いちばん is 一番.",
@@ -254,10 +254,10 @@
     "meaning": { "en": "too …; … too much", "zhHant": "太…；過於…；…過頭" },
     "explanation": {
       "en": "すぎる means 'to go past'. Added to another word, it says that an action or a quality goes beyond what is right or comfortable. Attach it to the verb stem (食べます → 食べすぎる), to an い-adjective minus its final い (高い → 高すぎる), or directly to a な-adjective (静か → 静かすぎる). The new word conjugates like an ordinary る-verb: 〜すぎます, 〜すぎました, 〜すぎて.",
-      "zhHant": "「すぎる」原本是「超過」的意思，接在其他詞後面，表示動作或程度超過了適當的範圍，帶有『這樣不太好』的語感。接法是：動詞去掉「ます」（「食べます」→「食べすぎる」），「い」形容詞去掉詞尾的「い」（「高い」→「高すぎる」），「な」形容詞直接接（「静か」→「静かすぎる」）。接上之後，整個詞當作第Ⅱ類動詞來變化：「〜すぎます」「〜すぎました」「〜すぎて」。"
+      "zhHant": "「すぎる」原本是『超過』的意思，接在其他詞後面，表示動作或程度超過了適當的範圍，帶有『這樣不太好』的語感。接法是：動詞去掉「ます」（「食べます」→「食べすぎる」），「い」形容詞去掉詞尾的「い」（「高い」→「高すぎる」），「な」形容詞直接接（「静か」→「静かすぎる」）。接上之後，整個詞當作第Ⅱ類動詞來變化：「〜すぎます」「〜すぎました」「〜すぎて」。"
     },
     "notes": {
-      "en": "すぎる nearly always carries a negative judgement — 'more than is good' — so it does not fit every Chinese 太 or English 'so': to praise food, say とてもおいしいです rather than おいしすぎます. Form mistakes: keeping the い (✗ 高いすぎる), using the dictionary form of a verb (✗ 食べるすぎる), and adding です to the verb (✗ 高すぎるです → 高すぎます). いい becomes よすぎる. For something already done, use the past: 食べすぎました.",
+      "en": "すぎる nearly always carries a negative judgement — 'more than is good' — so it does not fit English 'so': to praise food, say とてもおいしいです rather than おいしすぎます. Form mistakes: keeping the い (✗ 高いすぎる), using the dictionary form of a verb (✗ 食べるすぎる), and adding です to the verb (✗ 高すぎるです → 高すぎます). いい becomes よすぎる. For something already done, use the past: 食べすぎました.",
       "zhHant": "「すぎる」幾乎都帶有負面的評價，表示超過了適當的程度，所以中文用來稱讚的『太好吃了』不能直接套用，要說「とてもおいしいです」，而不是「おいしすぎます」。接續上常見的錯誤是保留「い」（「高いすぎる」）或用動詞辭書形（「食べるすぎる」）。另外「〜すぎる」是動詞，後面不能直接加「です」，「高すぎるです」是錯的，要說「高すぎます」；已經發生的事用過去式，例如「食べすぎました」。「いい」要變成「よすぎる」。"
     },
     "keys": ["すぎ"],
@@ -340,7 +340,7 @@
     },
     "notes": {
       "en": "The predicate must be negative: ✗ あまり高いです cannot mean 'not very expensive'. あまり〜ない is gentler than a flat negative, which makes it a polite way to say you don't care for something (あまり好きじゃありません). For 'not at all' use ぜんぜん〜ない; in affirmative sentences switch to とても (degree) or よく／たくさん (frequency, amount) — ✗ とても食べません. In casual speech you will often hear あんまり. Its opposite in meaning is 〜すぎる, 'too much'.",
-      "zhHant": "後面一定要用否定形，「あまり高いです」不能表示『不太貴』。中文的『不太』是否定詞在前，日文則是「あまり」在前、否定放在最後，所以不要說完「あまり」就忘了否定。它比直接否定委婉，想客氣地表示不喜歡時常說「あまり好きじゃありません」。完全否定用「ぜんぜん〜ない」；肯定句則改用「とても」（程度）或「よく」「たくさん」（次數、數量），不能說「とても食べません」。口語中常說成「あんまり」。"
+      "zhHant": "後面一定要用否定形，「あまり高いです」不能表示『不太貴』。中文的『不太』是否定詞在前，日文則是「あまり」在前、否定放在最後，所以不要說完「あまり」就忘了否定。它比直接否定委婉，想客氣地表示不喜歡時常說「あまり好きじゃありません」。完全否定用「ぜんぜん〜ない」；肯定句則改用「とても」（程度）或「よく」「たくさん」（次數、數量），不能說「とても食べません」。口語中常說成「あんまり」。意思相反的是表示『太…』的「〜すぎる」。"
     },
     "keys": ["あまり"],
     "examples": [
@@ -421,7 +421,7 @@
       "zhHant": "「だけ」緊接在要限定的詞後面，表示『只有這個，沒有別的』。接在名詞後面時，助詞「が」「を」通常可以省略（「水だけ飲みます」）。它也可以接在數量後面（「一つだけ」「少しだけ」），或接在動詞普通形後面（「見るだけです」是『只是看看』的意思）。放在句尾時說「〜だけです」。"
     },
     "notes": {
-      "en": "Word order is the trap: 'only' and Chinese 只 come before the word, but だけ comes after it (✗ だけ水 → 水だけ). だけ simply draws a limit, and the verb stays affirmative. Don't confuse it with あまり〜ない, which says an amount or degree is low rather than limited to one thing: あまり食べません 'I don't eat much' vs パンだけ食べます 'I eat only bread'. Later you will meet しか〜ない, which also means 'only' but needs a negative verb and suggests 'not enough'.",
+      "en": "Word order is the trap: 'only' comes before the word, but だけ comes after it (✗ だけ水 → 水だけ). だけ simply draws a limit, and the verb stays affirmative. Don't confuse it with あまり〜ない, which says an amount or degree is low rather than limited to one thing: あまり食べません 'I don't eat much' vs パンだけ食べます 'I eat only bread'. Later you will meet しか〜ない, which also means 'only' but needs a negative verb and suggests 'not enough'.",
       "zhHant": "要注意語順：中文的『只』放在前面，「だけ」卻要放在被限定的詞後面，所以『只喝水』是「水だけ飲みます」，不能說成「だけ水」。「だけ」只是單純劃出範圍，句尾維持肯定形就可以了。不要和「あまり〜ない」混淆：「あまり食べません」是『吃得不多』，表示數量或程度不高；「パンだけ食べます」是『只吃麵包』，表示沒有別的。以後會學到的「しか〜ない」也是『只』的意思，但句尾必須用否定形，而且帶有『不夠』的語感。"
     },
     "keys": ["だけ"],

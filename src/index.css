@@ -42,7 +42,8 @@ ruby {
   ruby-align: center;
 }
 rt {
-  font-size: 0.55em;
+  /* Never smaller than 10px: phone text is small, and 9px readings cannot be read. */
+  font-size: max(0.55em, 10px);
   font-weight: 400;
   line-height: 1.1;
   user-select: none;
@@ -59,7 +60,10 @@ rt {
   @apply decoration-indigo-600 dark:decoration-indigo-400;
 }
 .ja-highlight {
-  @apply rounded bg-amber-100 px-0.5 text-amber-950 dark:bg-amber-400/20 dark:text-amber-100;
+  padding-inline: 0.1em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  @apply rounded bg-amber-100 text-amber-950 dark:bg-amber-400/20 dark:text-amber-100;
 }
 
 button {
@@ -91,4 +95,17 @@ button {
     animation: none;
     stroke-dashoffset: 0;
   }
+}
+
+/*
+ * Line breaking: Japanese breaks between phrases (not inside 食べま|す), never starts a line with a
+ * small kana or a closing mark, and a paragraph's last line is never a single character.
+ */
+:lang(ja) {
+  line-break: strict;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+body {
+  text-wrap: pretty;
 }

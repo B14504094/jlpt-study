@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import { useEffect, useRef, type ButtonHTMLAttributes, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
@@ -8,7 +8,7 @@ type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
 
 const VARIANTS: Record<Variant, string> = {
   primary:
-    'bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 disabled:bg-slate-300 disabled:text-slate-500 dark:disabled:bg-slate-700 dark:disabled:text-slate-400',
+    'bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 disabled:bg-slate-200 disabled:text-slate-600 dark:disabled:bg-slate-700 dark:disabled:text-slate-300',
   secondary:
     'border border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700 disabled:opacity-50',
   ghost: 'text-slate-700 hover:bg-slate-200/70 dark:text-slate-200 dark:hover:bg-slate-800 disabled:opacity-50',
@@ -60,6 +60,18 @@ export function Chip({ children, className = '' }: { children: ReactNode; classN
 
 export function PageHeader({ title, back, right }: { title: ReactNode; back?: string; right?: ReactNode }) {
   const t = useT()
+  const heading = useRef<HTMLHeadingElement>(null)
+  // The tab title follows the page heading (WCAG 2.4.2).
+  useEffect(() => {
+    const text = heading.current?.textContent?.trim()
+    if (text) document.title = `${text} · ${t('app.name')}`
+  })
+  // A new page puts the keyboard and screen-reader position on its heading, unless a field in the page already has focus.
+  useEffect(() => {
+    const active = document.activeElement
+    if (active && active !== document.body && active.closest('main')) return
+    heading.current?.focus({ preventScroll: true })
+  }, [])
   return (
     <div className="mb-4 flex items-center gap-2">
       {back && (
@@ -71,7 +83,9 @@ export function PageHeader({ title, back, right }: { title: ReactNode; back?: st
           <ChevronLeft />
         </Link>
       )}
-      <h1 className="min-w-0 flex-1 text-xl font-bold leading-tight sm:text-2xl">{title}</h1>
+      <h1 ref={heading} tabIndex={-1} className="min-w-0 flex-1 text-xl font-bold leading-tight outline-none sm:text-2xl">
+        {title}
+      </h1>
       {right}
     </div>
   )
@@ -119,11 +133,12 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
       aria-checked={checked}
       aria-label={label}
       onClick={() => onChange(!checked)}
-      className={`relative h-7 w-12 shrink-0 rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
-        checked ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600'
-      }`}
+      // The hit area is 44 px high; the drawn track inside it is smaller.
+      className="group relative inline-flex h-11 w-14 shrink-0 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
     >
-      <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white shadow transition-[left] ${checked ? 'left-[22px]' : 'left-0.5'}`} />
+      <span className={`relative block h-7 w-12 rounded-full transition-colors ${checked ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600'}`}>
+        <span className={`absolute top-0.5 h-6 w-6 rounded-full bg-white shadow transition-[left] ${checked ? 'left-[22px]' : 'left-0.5'}`} />
+      </span>
     </button>
   )
 }
@@ -149,7 +164,7 @@ export function Segmented<V extends string>({
           aria-checked={o.value === value}
           lang={o.lang}
           onClick={() => onChange(o.value)}
-          className={`min-h-11 rounded-lg px-3 text-sm font-medium transition-colors ${
+          className={`min-h-11 min-w-11 whitespace-nowrap rounded-lg px-2.5 text-sm font-medium sm:px-3 ${
             o.value === value
               ? 'bg-white text-indigo-700 shadow-sm dark:bg-slate-950 dark:text-indigo-300'
               : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'

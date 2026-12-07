@@ -70,7 +70,11 @@ const AMBIGUOUS_MASU: ReadonlySet<string> = new Set(['足る', '足りる', '降
  */
 export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Conjugable | undefined {
   if (v.word.includes('〜') || DUAL_CLASS.has(v.word)) return undefined
-  if (v.verbGroup !== undefined && as !== 'adj') return conjugableOf(v, 'verb')
+  if (v.verbGroup !== undefined && as !== 'adj') {
+    // An adverb that can also take する (ちゃんと, あちこち) is not a verb to conjugate: ちゃんとしろ.
+    if (v.verbGroup === 3 && v.pos.includes('adv')) return undefined
+    return conjugableOf(v, 'verb')
+  }
   if (v.adjType !== undefined && as !== 'verb') {
     const skip = v.adjType === 'i' ? ['aux', 'suf', 'pref'] : ['adv', 'adj-no', 'aux', 'suf', 'pref']
     if (v.pos.some((p) => skip.includes(p))) return undefined
@@ -198,7 +202,8 @@ function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[
     // treated as Group 2: 書ない, 書て
     // (not for a verb written in kana only: the other group's form can be a real verb, いる / 要る)
     const kanji = /\p{Script=Han}/u.test(c.word)
-    if (kanji) out.push(byRule(c, form, 2, 'る'))
+    // (not for the potential of a verb in る: 乗られる is also a possible potential, so 乗りられる stays out too)
+    if (kanji && !(form === 'potential' && last === 'る')) out.push(byRule(c, form, 2, 'る'))
     // Group 2 endings on the ます-stem: 書きない, 書きて
     const masu = conjugate(c.word, c.reading, 1, 'masu')
     if (masu) out.push(withEnding({ word: masu.word.slice(0, -2), reading: masu.reading.slice(0, -2) }, form, 2, 'る'))
@@ -274,7 +279,9 @@ function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng
   // A question on a basic (N5) verb form is not answered by spotting forms that are taught later.
   const basic = isVerbGroup(c.group) && isVerbForm(form) && VERB_FORM_LEVEL[form] === 'N5'
   const sameStage = (f: ConjForm) => !basic || (isVerbForm(f) && VERB_FORM_LEVEL[f] === 'N5')
-  const others = shuffle(forms.filter((f) => f !== form && sameStage(f)), rng)
+  // 未然形 + れる (行かれる) is an older potential of Group 1 verbs: the passive is not a wrong choice there.
+  const notPassive = (f: ConjForm) => !(form === 'potential' && c.group === 1 && f === 'passive')
+  const others = shuffle(forms.filter((f) => f !== form && sameStage(f) && notPassive(f)), rng)
     .map((f) => conjugate(c.word, c.reading, c.group, f))
     .filter((w): w is Conjugated => !!w)
   const wrong = wrongForms(c, form, answer)
@@ -301,7 +308,15 @@ export function conjTypeQuestion(v: VocabItem, c: Conjugable, form: ConjForm): T
     itemIds: [conjId(v.id, form)],
     word: furi(drillPrompt(c, form)),
     reading: answer.reading,
-    accept: [answer.word, ...answer.alt.flatMap((a) => [a.reading, a.word])],
+    accept: [
+      answer.word,
+      ...answer.alt.flatMap((a) => [a.reading, a.word]),
+      // The same form written in the entry's own other spelling (分かって for わかる, 綺麗じゃない for きれい).
+      ...(v.alt ?? []).flatMap((spelling) => {
+        const r = conjugate(spelling, c.reading, c.group, form)
+        return r ? [r.word, ...r.alt.map((x) => x.word)] : []
+      }),
+    ],
     form,
     answer: [answer, ...answer.alt].map(furi).join('／'),
     explain: ruleFor(c, form),
@@ -492,10 +507,17 @@ export function checkpointVerbForms(level: Level): readonly VerbForm[] {
 const CHECKPOINT_ADJ_FORMS: readonly AdjForm[] = ['past', 'negative', 'pastNegative', 'te', 'adverb']
 
 /** `n` multiple-choice conjugation questions for a checkpoint: verbs in different forms, and one adjective. */
-export function conjCheckpointQuestions(vocab: readonly VocabItem[], level: Level, n: number, rng: Rng): McQuestion[] {
+export function conjCheckpointQuestions(
+  vocab: readonly VocabItem[],
+  level: Level,
+  n: number,
+  rng: Rng,
+  /** Words the test already asks about in another question. */
+  avoid: ReadonlySet<string> = new Set(),
+): McQuestion[] {
   const { verbs, adjs } = drillPool(vocab)
   const out: McQuestion[] = []
-  const used = new Set<string>()
+  const used = new Set<string>(avoid)
   const add = (pool: readonly DrillEntry[], forms: readonly ConjForm[], count: number) => {
     let queue: ConjForm[] = []
     for (let guard = 0; count > 0 && guard < 200 && pool.length > 0; guard++) {

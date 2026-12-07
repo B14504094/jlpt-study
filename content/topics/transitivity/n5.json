@@ -10,7 +10,7 @@
           "type": "text",
           "text": {
             "en": "A transitive verb ({他動詞|たどうし}) is something a person does to something, so it has an object marked with を: ドアを{開|あ}けます, \"(someone) opens the door\". An intransitive verb ({自動詞|じどうし}) tells what the thing itself does or how it changes, so the thing is the subject, marked with が: ドアが{開|あ}きます, \"the door opens\". Many everyday verbs come in pairs like this.",
-            "zhHant": "他動詞是某人對某個東西做的動作，所以有用「を」表示的受詞：「ドアを{開|あ}けます」（某人把門打開）。自動詞說的是東西本身的動作或變化，所以那個東西是主語，用「が」表示：「ドアが{開|あ}きます」（門開了）。很多日常動詞都像這樣成對出現。"
+            "zhHant": "他動詞是某人對某個東西做的動作，所以有用「を」表示的受詞：「ドアを{開|あ}けます」（某人把門打開）。自動詞說的是東西本身的動作或變化，所以那個東西是主語，用「が」表示：「ドアが{開|あ}きます」（門會打開）。很多日常動詞都像這樣成對出現。"
           }
         },
         {
@@ -31,7 +31,7 @@
             [{ "en": "The thing takes", "zhHant": "東西用的助詞" }, { "en": "を", "zhHant": "「を」" }, { "en": "が", "zhHant": "「が」" }],
             [{ "en": "Tells you", "zhHant": "說的是" }, { "en": "what someone does", "zhHant": "某人做了什麼" }, { "en": "what happens to the thing", "zhHant": "東西發生了什麼變化" }],
             [{ "en": "Example", "zhHant": "例子" }, "ドアを{開|あ}けます。", "ドアが{開|あ}きます。"],
-            [{ "en": "Meaning", "zhHant": "意思" }, { "en": "(Someone) opens the door.", "zhHant": "（某人）把門打開。" }, { "en": "The door opens.", "zhHant": "門開了。" }]
+            [{ "en": "Meaning", "zhHant": "意思" }, { "en": "(Someone) opens the door.", "zhHant": "（某人）把門打開。" }, { "en": "The door opens.", "zhHant": "門會打開。" }]
           ]
         }
       ],
@@ -69,8 +69,8 @@
         {
           "type": "text",
           "text": {
-            "en": "These pairs are made of N5 words. Learn the two verbs together, with their particles: ドアが{開|あ}く／ドアを{開|あ}ける. Watch the readings: {入|はい}る／{入|い}れる, {出|で}る／{出|だ}す and {消|き}える／{消|け}す share a kanji but are read differently.",
-            "zhHant": "下面是由 N5 單字組成的成對動詞。記的時候兩個一起記，連助詞也一起記：「ドアが{開|あ}く／ドアを{開|あ}ける」。要注意讀音：「{入|はい}る／{入|い}れる」「{出|で}る／{出|だ}す」「{消|き}える／{消|け}す」漢字相同，讀音卻不一樣。"
+            "en": "These pairs are made of N5 words, plus three partners from the N4 list (つく, {始|はじ}める and {止|と}める). Learn the two verbs together, with their particles: ドアが{開|あ}く／ドアを{開|あ}ける. Watch the readings: {入|はい}る／{入|い}れる, {出|で}る／{出|だ}す and {消|き}える／{消|け}す share a kanji but are read differently.",
+            "zhHant": "下面的成對動詞大多由 N5 單字組成，只有「つく」「{始|はじ}める」「{止|と}める」是 N4 單字。記的時候兩個一起記，連助詞也一起記：「ドアが{開|あ}く／ドアを{開|あ}ける」。要注意讀音：「{入|はい}る／{入|い}れる」「{出|で}る／{出|だ}す」「{消|き}える／{消|け}す」漢字相同，讀音卻不一樣。"
           }
         },
         {
@@ -85,7 +85,7 @@
           "rows": [
             ["{開|あ}く", { "en": "(a door, a shop) opens", "zhHant": "（門、店）開" }, "{開|あ}ける", { "en": "open (a door, a box)", "zhHant": "打開（門、箱子）" }],
             ["{閉|し}まる", { "en": "(a door, a shop) closes", "zhHant": "（門、店）關" }, "{閉|し}める", { "en": "close (a door, a window)", "zhHant": "關上（門、窗）" }],
-            ["つく", { "en": "(a light, the TV) comes on", "zhHant": "（燈、電視）亮起來、開著" }, "つける", { "en": "turn on (a light, the TV)", "zhHant": "打開（燈、電視）" }],
+            ["つく", { "en": "(a light, the TV) comes on", "zhHant": "（燈、電視）亮起來" }, "つける", { "en": "turn on (a light, the TV)", "zhHant": "打開（燈、電視）" }],
             ["{消|き}える", { "en": "(a light) goes out; disappears", "zhHant": "（燈）熄滅；消失" }, "{消|け}す", { "en": "turn off; erase", "zhHant": "關掉（燈、電視）；擦掉" }],
             ["{始|はじ}まる", { "en": "(a class, a film) begins", "zhHant": "（課、電影）開始" }, "{始|はじ}める", { "en": "begin, start (something)", "zhHant": "開始（做某事）" }],
             ["{入|はい}る", { "en": "go in, enter; fit inside", "zhHant": "進入；裝得下" }, "{入|い}れる", { "en": "put (something) in", "zhHant": "放進去、裝進去" }],
@@ -203,8 +203,8 @@
           "answer": 0,
           "translation": { "en": "Excuse me, please close the window.", "zhHant": "不好意思，請把窗戶關上。" },
           "explain": {
-            "en": "A request asks someone to act, so it needs the transitive verb with を: {閉|し}めてください. {閉|し}まって comes from the intransitive {閉|し}まる and cannot take を.",
-            "zhHant": "請別人做事，要用他動詞加「を」：「{閉|し}めてください」。「{閉|し}まって」是自動詞「{閉|し}まる」的「て」形，不能接「を」。"
+            "en": "You are asking someone to do something to the window ({窓|まど}を), so the verb must be transitive: {閉|し}めてください. {閉|し}まって comes from the intransitive {閉|し}まる and cannot take を.",
+            "zhHant": "這是請對方對窗戶做動作（「{窓|まど}を」），所以要用他動詞：「{閉|し}めてください」。「{閉|し}まって」是自動詞「{閉|し}まる」的「て」形，不能接「を」。"
           }
         },
         {
@@ -305,7 +305,7 @@
         {
           "id": "n5-q-transitivity-14",
           "ask": { "en": "The window is open. Which sentence describes it?", "zhHant": "窗戶開著。哪一句描述了這個狀態？" },
-          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}を{開|あ}いています。", "{窓|まど}を{開|あ}きます。"],
+          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}をあいています。", "{窓|まど}をあきます。"],
           "answer": 0,
           "explain": {
             "en": "A state left by a change is the intransitive verb + ています, with が: {窓|まど}が{開|あ}いています. {開|あ}ける cannot be used with が for the thing, and {開|あ}く cannot take を.",

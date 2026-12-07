@@ -4,7 +4,7 @@
     "level": "N1",
     "lesson": 3,
     "pattern": "〜はおろか",
-    "formation": "N + はおろか（〜も／さえ／すら／まで）",
+    "formation": "N（V辞書形 + こと）+ はおろか（〜も／さえ／すら／まで）",
     "meaning": {
       "en": "let alone …; not to mention …",
       "zhHant": "別說…了，連…也…；…就更不用說了"
@@ -14,7 +14,7 @@
       "zhHant": "「XはおろかY（も）…」表示X是理所當然的情況，連更極端的Y也是如此；多用於否定：「私は海外はおろか、隣の県にさえ行ったことがない」（別說國外了，我連隔壁縣都沒去過）。Y後面接「も」「さえ」「すら」或「まで」。「おろか」原本是『（連提都）愚蠢』的意思。"
     },
     "notes": {
-      "en": "Written and formal, but also heard in serious conversation; it carries surprise or criticism, so it is used mainly for negative or undesirable situations and never for requests or intentions. Compare どころか (N2), which can also flip an expectation (安いどころか高い), while はおろか only escalates in the same direction; はもちろん (N3) and はもとより (N2) are neutral and also work for positive things. もさることながら (next point) praises both items and stresses the second. Chinese 『別說…了，連…都…』 matches well; note that X, the obvious case, comes first in Japanese too.",
+      "en": "Written and formal, but also heard in serious conversation; it carries surprise or criticism, so it is used mainly for negative or undesirable situations and never for requests or intentions. Compare どころか (N2), which can also flip an expectation (安いどころか高い), while はおろか only escalates in the same direction; はもちろん (N3) and はもとより (N2) are neutral and also work for positive things. もさることながら (next point) praises both items and stresses the second.",
       "zhHant": "屬於書面、正式的說法，在嚴肅的對話中也聽得到；帶有驚訝或批評的語氣，所以主要用於否定或不樂見的情況，不能用於請求或意志。和 N2 的「どころか」比較：「どころか」還能推翻預期（「安いどころか高い」），「はおろか」只能朝同一方向加強；N3 的「はもちろん」、N2 的「はもとより」語氣中性，也能用在正面的事。下一個句型「もさることながら」是肯定兩者、並強調後者。中文的『別說…了，連…都…』很對應，而且日文也是把理所當然的X放在前面。"
     },
     "keys": ["はおろか"],
@@ -90,8 +90,8 @@
       "zhHant": "「XもさることながらY」表示X固然值得一提，但Y更值得注意：「このホテルは立地もさることながら、窓からの眺めが素晴らしい」（這家飯店的地點固然好，從窗戶望出去的景色更是迷人）。用於評價，多半是正面的，重點放在後面的Y。「さる」是古語『那樣的』，字面意思是『X固然如此，但…』。"
     },
     "notes": {
-      "en": "Formal; found in reviews, speeches, essays and polite conversation. Unlike はおろか and どころか, which escalate a negative point, もさることながら gives a positive or neutral evaluation and stresses Y. Compare はもちろん (N3) and はもとより (N2): they say 'of course X, and also Y' with equal weight, whereas もさることながら makes Y the main point. It follows nouns only (✗ おいしいもさることながら → 味もさることながら).",
-      "zhHant": "語氣正式，常見於評論、致詞、文章和禮貌的對話。和用來加強負面情況的「はおろか」「どころか」不同，「もさることながら」是正面或中性的評價，並強調Y。和 N3 的「はもちろん」、N2 的「はもとより」比較：它們表示『X當然，Y也是』，兩者份量相同；「もさることながら」則把Y當作重點。前面只能接名詞（✗「おいしいもさることながら」→「味もさることながら」）。"
+      "en": "Formal; found in reviews, speeches, essays and polite conversation. Unlike はおろか, which escalates a negative point, and どころか, which denies or reverses an expectation, もさることながら gives a positive or neutral evaluation and stresses Y. Compare はもちろん (N3) and はもとより (N2): they say 'of course X, and also Y' with equal weight, whereas もさることながら makes Y the main point. It follows nouns only (✗ おいしいもさることながら → 味もさることながら).",
+      "zhHant": "語氣正式，常見於評論、致詞、文章和禮貌的對話。和用來加強負面情況的「はおろか」、以及用來推翻預期的「どころか」不同，「もさることながら」是正面或中性的評價，並強調Y。和 N3 的「はもちろん」、N2 的「はもとより」比較：它們表示『X當然，Y也是』，兩者份量相同；「もさることながら」則把Y當作重點。前面只能接名詞（✗「おいしいもさることながら」→「味もさることながら」）。"
     },
     "keys": ["もさることながら"],
     "examples": [
@@ -163,11 +163,11 @@
     },
     "explanation": {
       "en": "だに is a literary 'even' with two uses. (1) After a few verbs of thinking or hearing, it means 'just doing this alone already causes a feeling': 考えるだに恐ろしい ('Just thinking about it is terrifying'). (2) After a noun, with a negative, it means 'not even': 微動だにしない ('not move a muscle'), 夢にだに思わなかった ('never even dreamed').",
-      "zhHant": "「だに」是文言的『連、甚至』，有兩種用法。(1) 接在少數表示思考或聽聞的動詞後面，表示『光是這樣做就已經引起某種感受』：「考えるだに恐ろしい」（光是想就覺得可怕）。(2) 接在名詞後面、搭配否定，表示『連…都不』：「微動だにしない」（紋風不動）、「夢にだに思わなかった」（連做夢都沒想到）。"
+      "zhHant": "「だに」是文言的『連、甚至』，有兩種用法。（1） 接在少數表示思考或聽聞的動詞後面，表示『光是這樣做就已經引起某種感受』：「考えるだに恐ろしい」（光是想就覺得可怕）。（2） 接在名詞後面、搭配否定，表示『連…都不』：「微動だにしない」（紋風不動）、「夢にだに思わなかった」（連做夢都沒想到）。"
     },
     "notes": {
       "en": "Literary and stiff; outside a handful of fixed phrases (考えるだに, 想像するだに, 聞くだに, 思うだに, 微動だにしない, 一顧だにしない, 夢にだに) it is hardly used. The feeling in use (1) is almost always negative: 恐ろしい, ぞっとする, 胸が痛む. すら (N2) and さえ (N3) are the general words for 'even' and work with any noun; だに is limited to these set phrases. English 'the mere thought of it …' fits use (1) well.",
-      "zhHant": "屬於文言、生硬的說法；除了少數固定說法（「考えるだに」「想像するだに」「聞くだに」「思うだに」「微動だにしない」「一顧だにしない」「夢にだに」）之外幾乎不用。用法(1)的感受幾乎都是負面的：「恐ろしい」「ぞっとする」「胸が痛む」。N2 的「すら」、N3 的「さえ」是一般表示『連』的詞，可以接任何名詞；「だに」只限於這些固定說法。用法(1)可以聯想中文的『光是想到就…』。"
+      "zhHant": "屬於文言、生硬的說法；除了少數固定說法（「考えるだに」「想像するだに」「聞くだに」「思うだに」「微動だにしない」「一顧だにしない」「夢にだに」）之外幾乎不用。用法（1）的感受幾乎都是負面的：「恐ろしい」「ぞっとする」「胸が痛む」。N2 的「すら」、N3 的「さえ」是一般表示『連』的詞，可以接任何名詞；「だに」只限於這些固定說法。用法（1）可以聯想中文的『光是想到就…』。"
     },
     "keys": ["(?<=[るくう動顧に])だに"],
     "examples": [
@@ -257,7 +257,7 @@
         "ja": "皆様からお預かりした大切な寄付金は、一円たりとも無駄にはいたしません。",
         "furigana": "{皆様|みなさま}からお{預|あず}かりした{大切|たいせつ}な{寄付金|きふきん}は、{一円|いちえん}たりとも{無駄|むだ}にはいたしません。",
         "en": "We will not waste a single yen of the precious donations you have entrusted to us.",
-        "zhHant": "各位託付給我們的寶貴捐款，我們連一塊錢都不會浪費。"
+        "zhHant": "各位託付給我們的寶貴捐款，我們連一元都不會浪費。"
       },
       {
         "ja": "手術中は、一瞬たりとも気を抜くことは許されない。",
@@ -269,7 +269,7 @@
         "ja": "ここから先は、何人たりとも立ち入ることを禁ずる。",
         "furigana": "ここから{先|さき}は、{何人|なんぴと}たりとも{立|た}ち{入|い}ることを{禁|きん}ずる。",
         "en": "Beyond this point, entry is forbidden to all persons without exception.",
-        "zhHant": "此處以後，任何人一律禁止進入。"
+        "zhHant": "從此處起，任何人一律禁止進入。"
       }
     ],
     "similar": ["n1-g-019", "n2-g-027", "n3-g-060"],
@@ -315,11 +315,11 @@
     },
     "explanation": {
       "en": "にして has several literary uses. (1) After an age, a point in time or a number of attempts, it means 'only at that point did …': 三度目の受験にして、ようやく合格した ('I finally passed on my third attempt'). (2) After a person, often with 初めて, it means 'only someone like that could …': 彼にして初めてできることだ. (3) It joins two descriptions of one thing: 'being X and at the same time Y'. Set phrases include 一瞬にして ('in an instant') and 一夜にして ('overnight').",
-      "zhHant": "「にして」有幾種文言用法。(1) 接在年齡、時間點或次數後面，表示『到了那時才…』：「三度目の受験にして、ようやく合格した」（考到第三次才終於考上）。(2) 接在人後面，常和「初めて」連用，表示『正因為是那樣的人才能…』：「彼にして初めてできることだ」。(3) 把同一事物的兩種身分連起來，表示『既是X，同時也是Y』。固定說法有「一瞬にして」（轉眼之間）、「一夜にして」（一夜之間）。"
+      "zhHant": "「にして」有幾種文言用法。（1） 接在年齡、時間點或次數後面，表示『到了那時才…』：「三度目の受験にして、ようやく合格した」（考到第三次才終於考上）。（2） 接在人後面，常和「初めて」連用，表示『正因為是那樣的人才能…』：「彼にして初めてできることだ」。（3） 把同一事物的兩種身分連起來，表示『既是X，同時也是Y』。固定說法有「一瞬にして」（轉眼之間）、「一夜にして」（一夜之間）。"
     },
     "notes": {
       "en": "Written and formal; in speech you would say になってやっと, だからこそ or でありながら. Use (1) usually comes with 初めて, ようやく or ついに. Don't confuse it with にしては (N3, 'for a …, surprisingly'): 七十歳にしては若い means 'young for seventy', while 七十歳にして初めて means 'only at seventy for the first time'. Also don't mix it up with ordinary にして 'make it …' (静かにして).",
-      "zhHant": "屬於書面、正式的說法；口語會說「になってやっと」「だからこそ」或「でありながら」。用法(1)通常和「初めて」「ようやく」「ついに」一起出現。不要和 N3 的「にしては」（以…來說算是…）混淆：「七十歳にしては若い」是『以七十歲來說很年輕』，「七十歳にして初めて」則是『到了七十歲才第一次』。也不要和一般的「にして」（弄成…：「静かにして」）搞混。"
+      "zhHant": "屬於書面、正式的說法；口語會說「になってやっと」「だからこそ」或「でありながら」。用法（1）通常和「初めて」「ようやく」「ついに」一起出現。不要和 N3 的「にしては」（以…來說算是…）混淆：「七十歳にしては若い」是『以七十歲來說很年輕』，「七十歳にして初めて」則是『到了七十歲才第一次』。也不要和一般的「にして」（弄成…：「静かにして」）搞混。"
     },
     "keys": ["(?<=[一-龯ァ-ヶー])にして"],
     "examples": [
@@ -470,7 +470,7 @@
       "zhHant": "「XをおいてY（は）ない」表示X是Y唯一可能的人選或選擇，其他人事物都不行：「この仕事を任せられるのは、彼をおいてほかにいない」（能託付這份工作的，除了他再無別人）。表示對X的高度評價。「おいて」來自「置く」，意思是『把X放到一邊，就沒有別的了』。"
     },
     "notes": {
-      "en": "Formal; used in speeches, recommendations and essays. It always needs a negative (いない, ない, 考えられない) and usually ほかに. Unlike 以外に〜ない, which is a neutral 'except', をおいて praises X as the one and only candidate. Don't confuse it with において (N2, 'in, at'): 会議において vs 彼をおいて have different particles and meanings. Chinese 『非…莫屬』 is a perfect match.",
+      "en": "Formal; used in speeches, recommendations and essays. It always needs a negative (いない, ない, 考えられない) and usually ほかに. Unlike 以外に〜ない, which is a neutral 'except', をおいて praises X as the one and only candidate. Don't confuse it with において (N2, 'in, at'): 会議において vs 彼をおいて have different particles and meanings.",
       "zhHant": "語氣正式，用於致詞、推薦和評論文章。後面一定要接否定（「いない」「ない」「考えられない」），通常還會加上「ほかに」。和中性表示『除了…以外』的「以外に〜ない」不同，「をおいて」是在稱讚X是唯一的最佳人選。不要和 N2 的「において」（在…）混淆：「会議において」和「彼をおいて」助詞不同、意思也不同。中文的『非…莫屬』完全對應。"
     },
     "keys": ["をおいて"],
@@ -543,11 +543,11 @@
     },
     "explanation": {
       "en": "とて is a literary 'even' or 'even if'. (1) After a noun, it means 'even X (is no exception)': 教師とて、知らないことはある ('Even teachers don't know everything'); it often leads to 〜とて例外ではない. (2) After a past form, it means 'even if you did …, it would be no use': 今さら急いだとて、もう間に合うまい.",
-      "zhHant": "「とて」是文言的『即使、就算』。(1) 接在名詞後面，表示『就算是X也（不例外）』：「教師とて、知らないことはある」（就算是老師，也有不知道的事）；常接成「〜とて例外ではない」。(2) 接在動詞「た」形後面，表示『就算做了…也沒用』：「今さら急いだとて、もう間に合うまい」。"
+      "zhHant": "「とて」是文言的『即使、就算』。（1） 接在名詞後面，表示『就算是X也（不例外）』：「教師とて、知らないことはある」（就算是老師，也有不知道的事）；常接成「〜とて例外ではない」。（2） 接在動詞「た」形後面，表示『就算做了…也沒用』：「今さら急いだとて、もう間に合うまい」。"
     },
     "notes": {
       "en": "Written and slightly old-fashioned, but 〜とて例外ではない and 私とて are common in essays, editorials and formal speech. The everyday equivalents are でも and だって (N3); use (2) is close to たところで (N2, 'even if … it's no use') and としても (N3). The second half is usually negative or says 'no exception'. Don't confuse it with として ('as') or とても ('very').",
-      "zhHant": "屬於書面、略帶古風的說法，不過「〜とて例外ではない」「私とて」在評論文章、社論和正式演說中很常見。日常的對應說法是「でも」和 N3 的「だって」；用法(2)和 N2 的「たところで」（就算…也沒用）、N3 的「としても」很接近。後半句通常是否定，或表示『不例外』。不要和「として」（作為）或「とても」（非常）混淆。"
+      "zhHant": "屬於書面、略帶古風的說法，不過「〜とて例外ではない」「私とて」在評論文章、社論和正式演說中很常見。日常的對應說法是「でも」和 N3 的「だって」；用法（2）和 N2 的「たところで」（就算…也沒用）、N3 的「としても」很接近。後半句通常是否定，或表示『不例外』。不要和「として」（作為）或「とても」（非常）混淆。"
     },
     "keys": ["とて(?![もつ])"],
     "examples": [
@@ -591,7 +591,7 @@
         "kind": "form",
         "ja": "今から駅まで（　）とて、もう終電には間に合わないだろう。",
         "furigana": "{今|いま}から{駅|えき}まで（　）とて、もう{終電|しゅうでん}には{間|ま}に{合|あ}わないだろう。",
-        "options": ["{走|はし}る", "{走|はし}った", "{走|はし}って", "{走|はし}ろう"],
+        "options": ["{走|はし}る", "{走|はし}った", "{走|はし}って", "{走|はし}らない"],
         "answer": 1,
         "en": "Even if we ran to the station now, we probably wouldn't make the last train.",
         "zhHant": "就算現在跑去車站，大概也趕不上末班車了。"

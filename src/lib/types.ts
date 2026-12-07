@@ -46,6 +46,7 @@ export type McVariant =
   | 'particle'
   | 'pattern'
   | 'kanjiRead'
+  | 'kanjiOwnReading'
   | 'kanjiWrite'
   | 'context'
   | 'paraphrase'

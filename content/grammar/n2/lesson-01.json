@@ -14,8 +14,8 @@
       "zhHant": "「際」（唸作「さい」）是『時候、時機』的正式說法，用法像比較生硬的「とき」：「ご利用の際は」（使用時）、「来日した際に」（來日本的時候）。還沒發生或正在進行的事用動詞辭書形，已經發生的事用「た」形；名詞要加「の」，而且常加上表示禮貌的「ご」或「お」（「ご注文の際」「お帰りの際」）。公告、廣播和商業書信中隨處可見。"
     },
     "notes": {
-      "en": "It sounds formal, so in everyday talk just use とき. 'When I was a child' is 子どものとき, never 子どもの際, because 際 marks one particular occasion, not a stretch of life. Compared with に際して (a special one-time event), 際 also covers routine situations, which is why notices say ご利用の際は. English 'upon …' or 'when …ing' in a notice is a good match, and so is Chinese …時 or …之際.",
-      "zhHant": "語氣正式，日常會話用「とき」就好。『小時候』要說「子どものとき」，不能說「子どもの際」，因為「際」指的是某個特定的場合，而不是一段人生時期。和「に際して」（特別的、一次性的場合）相比，「際」也能用在日常反覆發生的情況，所以公告上會寫「ご利用の際は」。英文告示中的 upon …、when …ing，以及中文的『…時』『…之際』都很接近。"
+      "en": "It sounds formal, so in everyday talk just use とき. 'When I was a child' is 子どものとき, never 子どもの際, because 際 marks one particular occasion, not a stretch of life. Compared with に際して (a special one-time event), 際 also covers routine situations, which is why notices say ご利用の際は. English 'upon …' or 'when …ing' in a notice is a good match.",
+      "zhHant": "語氣正式，日常會話用「とき」就好。『小時候』要說「子どものとき」，不能說「子どもの際」，因為「際」指的是某個特定的場合，而不是一段人生時期。和「に際して」（特別的、只發生一次的場合）相比，「際」也能用在日常反覆發生的情況，所以公告上會寫「ご利用の際は」。英文告示中的 upon …、when …ing，以及中文的『…時』『…之際』都很接近。"
     },
     "keys": ["際(には|に|は)?"],
     "examples": [
@@ -23,7 +23,7 @@
         "ja": "会議室をご利用の際は、受付でお名前をお書きください。",
         "furigana": "{会議室|かいぎしつ}をご{利用|りよう}の{際|さい}は、{受付|うけつけ}でお{名前|なまえ}をお{書|か}きください。",
         "en": "When using the meeting room, please write your name at reception.",
-        "zhHant": "使用會議室時，請在櫃台寫下您的名字。"
+        "zhHant": "使用會議室時，請在櫃檯寫下您的名字。"
       },
       {
         "ja": "以前この町を訪れた際に、偶然この店を見つけました。",
@@ -87,10 +87,10 @@
     },
     "explanation": {
       "en": "に際して marks a special, one-time event such as joining a company, signing a contract, moving house or opening a shop, and the second half says what is done on that occasion: a greeting, a procedure, a warning. It follows a noun (入社に際して) or a verb in the dictionary form (契約を結ぶに際して). に際し is the stiffer written form, and に際しての links to a noun: 引っ越しに際しての手続き ('the procedures for moving').",
-      "zhHant": "「に際して」用在進公司、簽約、搬家、開店等特別的、一次性的事情上，後半句說明在這個場合要做什麼，例如致詞、辦手續或提醒注意事項。前面接名詞（「入社に際して」）或動詞辭書形（「契約を結ぶに際して」）。「に際し」是更生硬的書面說法；修飾名詞時用「に際しての」：「引っ越しに際しての手続き」（搬家時的手續）。"
+      "zhHant": "「に際して」用在進公司、簽約、搬家、開店等特別的、只發生一次的事情上，後半句說明在這個場合要做什麼，例如致詞、辦手續或提醒注意事項。前面接名詞（「入社に際して」）或動詞辭書形（「契約を結ぶに際して」）。「に際し」是更生硬的書面說法；修飾名詞時用「に際しての」：「引っ越しに際しての手続き」（搬家時的手續）。"
     },
     "notes": {
-      "en": "It is more formal than 際 and is kept for occasions that matter, so it sounds odd with daily routines (✗ 毎朝の食事に際して). It does not follow the た-form: say 卒業するに際して or 卒業に際して, not ✗ 卒業したに際して. にあたって is often interchangeable; に際して looks at the moment itself, while にあたって leans toward getting ready for a task. It belongs to speeches, notices and business writing; Chinese 值此…之際 has the same ring.",
+      "en": "It is more formal than 際 and is kept for occasions that matter, so it sounds odd with daily routines (✗ 毎朝の食事に際して). It does not follow the た-form: say 卒業するに際して or 卒業に際して, not ✗ 卒業したに際して. にあたって is often interchangeable; に際して looks at the moment itself, while にあたって leans toward getting ready for a task. It belongs to speeches, notices and business writing.",
       "zhHant": "比「際」更正式，只用在重要的場合，用在每天的例行公事上會很奇怪（✗「毎朝の食事に際して」）。前面不接「た」形：要說「卒業するに際して」或「卒業に際して」，不說✗「卒業したに際して」。「にあたって」常常可以互換；「に際して」著重在那個時刻本身，「にあたって」則偏向為了做某件事而事先準備。屬於演講、公告和商業文書的用語，和中文『值此…之際』的語感相同。"
     },
     "keys": ["に際し(ての|て)?"],
@@ -242,7 +242,7 @@
       "zhHant": "「Aに先立ってB」（「先立って」唸作「さきだって」）表示在重要的事情A之前，先做B，通常是準備工作或開場的步驟：「工事に先立って、説明会が開かれた」（施工之前先舉辦了說明會）。A是事先安排好的公開活動，例如發售、典禮、比賽或工程。「に先立ち」是更書面的說法，修飾名詞時用「に先立つ」（「試合に先立つ記者会見」，賽前記者會）。"
     },
     "notes": {
-      "en": "It is a formal 前に, typical of news, notices and official speeches; for ordinary things just say 前に (✗ 寝るに先立って歯を磨く). Don't confuse it with に際して and にあたって, which mean 'at the time of' or 'when taking on'; に先立って clearly puts B before A. English 'prior to' and Chinese 在…之前先… are close, but A should be an event worth announcing.",
+      "en": "It is a formal 前に, typical of news, notices and official speeches; for ordinary things just say 前に (✗ 寝るに先立って歯を磨く). Don't confuse it with に際して and にあたって, which mean 'at the time of' or 'when taking on'; に先立って clearly puts B before A. English 'prior to' is close, but A should be an event worth announcing.",
       "zhHant": "這是正式的「前に」，常見於新聞、公告和正式致詞；一般的事情說「前に」就好（✗「寝るに先立って歯を磨く」）。不要和「に際して」「にあたって」混淆，那兩個是『在…的時候、在著手…時』，「に先立って」則清楚表示B發生在A之前。英文的 prior to、中文的『在…之前先…』都很接近，但要記得A應該是值得對外公告的活動。"
     },
     "keys": ["に先立(って|ち|つ)"],
@@ -318,7 +318,7 @@
       "zhHant": "「A次第B」表示A一發生就立刻做B：「分かり次第、ご連絡します」（一知道就跟您聯絡）。A是預期會發生的事，B是說話者打算做的事或請對方做的事。前面接動詞「ます」形去掉「ます」（「届き次第」「終わり次第」）或「する」動詞的名詞（「到着次第」「決定次第」），在商務電話、電子郵件和廣播中非常常見。"
     },
     "notes": {
-      "en": "B must be a plan, promise or request, never something that already happened: for 'As soon as I got home, it started raining', use 家に着いたとたん or 着くとすぐ, not ✗ 着き次第. That is the key difference from N3 たとたん, which describes a past surprise. Don't confuse it with 次第だ／次第で ('depends on', next lesson), which follows a noun: 天気次第. Polite and businesslike; Chinese 一…就… fits, but only for actions still to come.",
+      "en": "B must be a plan, promise or request, never something that already happened: for 'As soon as I got home, it started raining', use 家に着いたとたん or 着くとすぐ, not ✗ 着き次第. That is the key difference from N3 たとたん, which describes a past surprise. Don't confuse it with 次第だ／次第で ('depends on', next lesson), which follows a noun: 天気次第. Polite and businesslike.",
       "zhHant": "B必須是計畫、承諾或請求，不能是已經發生的事：『我一到家就下起雨來』要說「家に着いたとたん」或「着くとすぐ」，不能說✗「着き次第」。這就是它和N3「たとたん」最大的不同，「たとたん」描述的是過去的意外。也不要和下一課表示『取決於』的「次第だ／次第で」混淆，那個前面接名詞：「天気次第」。語氣禮貌、帶有公事的感覺；中文的『一…就…』可以對應，但只能用在還沒做的動作上。"
     },
     "keys": ["次第"],
@@ -413,7 +413,7 @@
       },
       {
         "ja": "電車のドアが開くか開かないかのうちに、たくさんの乗客が降りてきました。",
-        "furigana": "{電車|でんしゃ}のドアが{開|ひら}くか{開|ひら}かないかのうちに、たくさんの{乗客|じょうきゃく}が{降|お}りてきました。",
+        "furigana": "{電車|でんしゃ}のドアが{開|あ}くか{開|あ}かないかのうちに、たくさんの{乗客|じょうきゃく}が{降|お}りてきました。",
         "en": "The train doors had hardly opened when a crowd of passengers came pouring out.",
         "zhHant": "電車的門才剛打開，大批乘客就湧了出來。"
       },
@@ -546,8 +546,8 @@
       "zhHant": "「AてからというものB」表示A是一個轉捩點，從那之後情況就和以前大不相同，一直持續到現在：「犬を飼い始めてからというもの、毎朝散歩するようになった」（自從開始養狗以後，我每天早上都會去散步）。B是一直持續的狀態或習慣，常和「〜ようになった」「〜なくなった」「ずっと」一起用。這個句型帶有說話者對這個巨大變化的感慨。"
     },
     "notes": {
-      "en": "N3 て以来 also means 'ever since', but it simply states that a situation has continued; てからというもの stresses a dramatic change and sounds more emotional and literary. Both need a continuing state in the second half, so a single event is wrong (✗ 日本に来てからというもの、一度京都へ行った). Don't confuse it with plain てから, which only gives the order of events. It is mostly written or used when talking seriously; Chinese 自從…之後就… is a close match.",
-      "zhHant": "N3的「て以来」也是『自從…以來』，但只是陳述某種狀況一直持續；「てからというもの」則強調發生了很大的變化，語氣更感性、更有文學味。兩者的後半句都必須是持續的狀態，所以不能接一次性的事情（✗「日本に来てからというもの、一度京都へ行った」）。也不要和單純表示先後順序的「てから」混淆。多用於書面或比較嚴肅的談話；中文的『自從…之後就…』很接近。"
+      "en": "N3 て以来 also means 'ever since', but it simply states that a situation has continued; てからというもの stresses a dramatic change and sounds more emotional and literary. Both need a continuing state in the second half, so a single event is wrong (✗ 日本に来てからというもの、一度京都へ行った). Don't confuse it with plain てから, which only gives the order of events. It is mostly written or used when talking seriously.",
+      "zhHant": "N3的「て以来」也是『自從…以來』，但只是陳述某種狀況一直持續；「てからというもの」則強調發生了很大的變化，語氣更感性、更有文學味。兩者的後半句都必須是持續的狀態，所以不能接只發生一次的事情（✗「日本に来てからというもの、一度京都へ行った」）。也不要和單純表示先後順序的「てから」混淆。多用於書面或比較嚴肅的談話；中文的『自從…之後就…』很接近。"
     },
     "keys": ["[てで]からというもの"],
     "examples": [

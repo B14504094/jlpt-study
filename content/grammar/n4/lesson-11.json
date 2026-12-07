@@ -11,7 +11,7 @@
       "zhHant": "想把含有疑問詞的問題放進一個較長的句子裡時，把問題改成普通形，再加上「か」，例如「何時に始まるか」「だれが来るか」「どこにあるか」。後面接「わかる」「知る」「覚える」「教える」「聞く」「調べる」「決める」等動詞。名詞和「な」形容詞要拿掉「だ」再接「か」，例如「何曜日か」「どんな人か」。"
     },
     "notes": {
-      "en": "The question inside must be in plain form (✗ どこに住んでいますか知りません → どこに住んでいるか知りません). English changes the word order ('where he lives'), but Japanese keeps the order and just adds か. Chinese can drop a question into a sentence as it is, so learners often forget the か (✗ 何を買った覚えていません → 何を買ったか覚えていません); for a yes/no question with no question word, use かどうか.",
+      "en": "The question inside must be in plain form (✗ どこに住んでいますか知りません → どこに住んでいるか知りません). English changes the word order ('where he lives'), but Japanese keeps the order and just adds か.",
       "zhHant": "放進句子裡的問題要用普通形：「どこに住んでいますか知りません」是錯的，要說「どこに住んでいるか知りません」。中文可以直接把問句放進句子裡（我不知道他住哪裡），所以很多人會漏掉「か」：「何を買った覚えていません」是錯的，要說「何を買ったか覚えていません」。如果是沒有疑問詞的是非問題，就要用「かどうか」。"
     },
     "keys": ["(何|だれ|どこ|いつ|どう|どんな|どれ|どの|いくら|いくつ)[^、。]*?か"],
@@ -93,7 +93,7 @@
       "zhHant": "「かどうか」把一個是非問題變成句子的一部分，例如「明日晴れるかどうか」（明天會不會放晴）。前面接普通形，名詞和「な」形容詞要拿掉「だ」，例如「本当かどうか」「便利かどうか」。後面常接「わかる」「知る」「聞く」「調べる」「決める」「覚える」或「〜てみる」。"
     },
     "notes": {
-      "en": "Never combine it with a question word: ✗ 何を買うかどうか → 何を買うか. English uses 'if' here too, but this is not the conditional 'if', so don't reach for たら or ば ('I don't know if he'll come' is 来るかどうかわかりません). Chinese simply embeds 會不會／是不是, but Japanese needs かどうか at the end of the clause; in casual speech you may also hear 行くか行かないか.",
+      "en": "Never combine it with a question word: ✗ 何を買うかどうか → 何を買うか. English uses 'if' here too, but this is not the conditional 'if', so don't reach for たら or ば ('I don't know if he'll come' is 来るかどうかわかりません).",
       "zhHant": "有疑問詞時不能用「かどうか」：「何を買うかどうか」是錯的，要說「何を買うか」。中文用『會不會』『是不是』這種正反問句就能直接放進句子裡，日文則要在子句最後加上「かどうか」；口語中也常說成「行くか行かないか」。另外，英文的 if 在這裡不是條件，所以不要用「たら」「ば」，『不知道他會不會來』要說「来るかどうかわかりません」。"
     },
     "keys": ["かどうか"],
@@ -175,7 +175,7 @@
       "zhHant": "「N1 という N2」用來介紹對方可能不知道的名稱，例如「みどりという店」（一家名叫「みどり」的店）。N1 是名稱，N2 是它所屬的種類，例如「人」「店」「町」「本」「料理」「花」。想問某樣東西叫什麼名字時，可以說「何という N ですか」。"
     },
     "notes": {
-      "en": "Use it when the name is new to the listener; for well-known people and places just say the name. Watch the order: the name comes first and the category last, the reverse of English 'a shop called Midori' but the same as Chinese 『叫做…的店』; in casual speech という often becomes っていう (田中っていう人). Don't confuse it with と言う 'say' (先生が明日休むと言いました).",
+      "en": "Use it when the name is new to the listener; for well-known people and places just say the name. Watch the order: the name comes first and the category last, the reverse of English 'a shop called Midori'; in casual speech という often becomes っていう (田中っていう人). Don't confuse it with と言う 'say' (先生が明日休むと言いました).",
       "zhHant": "名稱是對方第一次聽到時才用；大家都知道的人或地方直接說名字就好。語序是名稱在前、種類在後，和中文的『叫做…的店』一樣，但和英文的 a shop called … 相反；口語中「という」常說成「っていう」（「田中っていう人」）。另外，它和表示『說』的「と言う」（「先生が明日休むと言いました」）不同。"
     },
     "keys": ["という", "っていう"],
@@ -321,7 +321,7 @@
       "zhHant": "轉述別人說過的話時，把內容改成普通形，再加上「と言っていました」，例如「山田さんは、明日来られないと言っていました」。「と言っていました」的重點在於轉達的內容，所以把消息或口信傳給第三個人時，通常用它而不用「と言いました」。在輕鬆的對話中，「って」可以代替「と」，甚至代替整個「と言っていた」：「山田さん、明日来られないって。」"
     },
     "notes": {
-      "en": "って is casual: use it with friends and family, not with superiors or in writing. At the end of a sentence it means 'they say / I heard' (雨だって), and with a rising tone it asks 'Did they say …?' (来ないって？). Chinese 『他說…』 puts the verb first, but Japanese puts the speaker at the start with は and the verb last: 田中さんは…と言っていました.",
+      "en": "って is casual: use it with friends and family, not with superiors or in writing. At the end of a sentence it means 'they say / I heard' (雨だって), and with a rising tone it asks 'Did they say …?' (来ないって？).",
       "zhHant": "「って」是口語，對朋友、家人可以用，對上司或寫文章時不要用。放在句尾表示『聽說…』『他說…』（「雨だって」），語調上揚則是在確認『他說…嗎？』（「来ないって？」）。中文說『他說…』，動詞在前面；日文則是先用「は」帶出說話的人，最後才說「…と言っていました」。"
     },
     "keys": ["と言ってい(まし)?た", "って言って", "って(?=[。？！])"],
@@ -476,7 +476,7 @@
       "zhHant": "「N について」表示談論、詢問、思考、書寫或學習的主題，例如「日本の歴史について話します」。後面常接「話す」「聞く」「調べる」「考える」「書く」「説明する」「知っている」等動詞。要放在名詞前面修飾名詞時，要加「の」，例如「日本の歴史についての本」（關於日本歷史的書）。"
     },
     "notes": {
-      "en": "English 'about' can also mean 'approximately', but について never does: 'about three hours' is 三時間ぐらい. Before a noun you need の (✗ 歴史について本 → 歴史についての本). Chinese 關於 usually opens the sentence; Japanese can also start with 〜について(は), but the noun always comes before について.",
+      "en": "English 'about' can also mean 'approximately', but について never does: 'about three hours' is 三時間ぐらい. Before a noun you need の (✗ 歴史について本 → 歴史についての本).",
       "zhHant": "英文的 about 也有『大約』的意思，但「について」沒有，『大約三個小時』要說「三時間ぐらい」。放在名詞前面時一定要加「の」：「歴史について本」是錯的，要說「歴史についての本」。中文的『關於』常放在句首，日文也可以用「〜について（は）」放在句首，但名詞一定要放在「について」前面。"
     },
     "keys": ["について"],

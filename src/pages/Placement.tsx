@@ -110,7 +110,9 @@ function PlacementBody({ all }: { all: AllData }) {
   return (
     <Card>
       <p className="leading-relaxed">{t('placement.intro')}</p>
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('placement.coverage', { levels: availableLevels.join(', ') })}</p>
+      {availableLevels.length < LEVELS.length && (
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('placement.coverage', { levels: availableLevels.join(', ') })}</p>
+      )}
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
         {t('placement.count', { n: availableLevels.length * PLACEMENT_PER_LEVEL })}
       </p>

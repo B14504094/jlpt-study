@@ -14,7 +14,7 @@
       "zhHant": "「あまり（に）」表示某種情緒或狀態過了頭，因而造成不尋常的結果，而且多半是當事人不希望的結果：「緊張のあまり、何も言えなかった」（太緊張了，結果什麼都說不出來）。名詞加「の」，特別是「心配」「驚き」「喜び」等表示情緒的名詞，或「うれしさ」「悲しさ」這類由「い」形容詞變成的名詞；動詞用辭書形或「た」形（「急ぐあまり」），「な」形容詞加「な」（「熱心なあまり」）。後半句敘述因此發生的結果，所以不能接請求或說話者的打算。"
     },
     "notes": {
-      "en": "Don't mix it up with N5 あまり〜ない ('not very') or with あまりに before an adjective ('too': あまりに高い); in this pattern あまり comes after the cause. The related set phrase あまりの + noun + に works the same way (あまりの暑さに、倒れそうになった). It is rather written; in conversation 〜すぎて is more usual (緊張しすぎて). Compare ばかりに, which blames one small cause, while あまり blames too much feeling or effort; Chinese 太…以致於… is a close match.",
+      "en": "Don't mix it up with N5 あまり〜ない ('not very') or with あまりに before an adjective ('too': あまりに高い); in this pattern あまり comes after the cause. The related set phrase あまりの + noun + に works the same way (あまりの暑さに、倒れそうになった). It is rather written; in conversation 〜すぎて is more usual (緊張しすぎて). Compare ばかりに, which blames one small cause, while あまり blames too much feeling or effort.",
       "zhHant": "不要和 N5 的「あまり〜ない」（不太…）或放在形容詞前面的「あまりに」（太…：「あまりに高い」）搞混；這個句型的「あまり」放在原因的後面。相關的固定說法「あまりの＋名詞＋に」用法相同（「あまりの暑さに、倒れそうになった」）。語氣偏書面，口語多說「〜すぎて」（「緊張しすぎて」）。請和「ばかりに」比較：「ばかりに」怪罪某個小原因，「あまり」則是情緒或努力過了頭；中文的『太…以致於…』很接近。"
     },
     "keys": ["あまりに|あまり"],
@@ -76,9 +76,9 @@
     ],
     "order": [
       {
-        "prefix": "{父|ちち}は",
-        "pieces": ["{仕事|しごと}に", "{熱心|ねっしん}な", "あまり", "{家族|かぞく}との"],
-        "suffix": "{時間|じかん}を{大切|たいせつ}にしませんでした。",
+        "prefix": "{父|ちち}は{仕事|しごと}に",
+        "pieces": ["{熱心|ねっしん}な", "あまり", "{家族|かぞく}との", "{時間|じかん}を"],
+        "suffix": "{大切|たいせつ}にしませんでした。",
         "en": "My father was so wrapped up in his work that he didn't value time with his family.",
         "zhHant": "爸爸太熱衷於工作，沒有好好珍惜和家人相處的時間。"
       }
@@ -99,7 +99,7 @@
       "zhHant": "「以上（は）」把某個事實或決定當作已成定局，再說出隨之而來的必然結果：「約束した以上、守らなければならない」（既然答應了，就必須遵守）。後半句是義務、決心、建議或肯定的結論，常接「なければならない」「べきだ」「つもりだ」「はずだ」「わけにはいかない」「てください」等。動詞和「い」形容詞用普通形，名詞和「な」形容詞要加「である」（「学生である以上」）。"
     },
     "notes": {
-      "en": "以上, からには and 上は all mean 'now that'; 以上 is the most neutral and sounds logical rather than emotional, a little formal but fine in conversation, business and writing. The second half must be a strong conclusion, so a plain description doesn't work (✗ 日本に来た以上、毎日暑い). Don't confuse it with 以上 meaning 'or more' (三人以上) or 以上です ('that is all'); Chinese 既然…就… is a close match.",
+      "en": "以上, からには and 上は all mean 'now that'; 以上 is the most neutral and sounds logical rather than emotional, a little formal but fine in conversation, business and writing. The second half must be a strong conclusion, so a plain description doesn't work (✗ 日本に来た以上、毎日暑い). Don't confuse it with 以上 meaning 'or more' (三人以上) or 以上です ('that is all').",
       "zhHant": "「以上」「からには」「上は」都表示『既然』，其中「以上」最中性，聽起來偏理性而不是情緒性；語氣稍微正式，但對話、商務、書面都能用。後半句必須是強烈的結論，單純描述事實是不行的（✗「日本に来た以上、毎日暑い」）。不要和表示『…以上』的「以上」（「三人以上」）或表示『報告完畢』的「以上です」搞混；中文的『既然…就…』很接近。"
     },
     "keys": ["以上は|以上"],
@@ -175,7 +175,7 @@
       "zhHant": "「からには」先說出一個事實或決定，再說出隨之而來的強烈意志、義務或願望：「やるからには、優勝を目指したい」（既然要做，就想以冠軍為目標）。後半句常是「つもりだ」「たい」「（よ）う」「なければならない」「べきだ」，或「はずだ」「に違いない」等有把握的推測。動詞和「い」形容詞用普通形，名詞和「な」形容詞要加「である」。"
     },
     "notes": {
-      "en": "からには is very close to 以上 but sounds more personal and emotional, so it is often used to declare your own determination (来たからには, 選ばれたからには); it is common in both speech and writing. Don't mix it up with N3 からこそ ('precisely because') or からといって ('just because … doesn't mean'). Like 以上, it needs a strong second half, not a simple fact; Chinese 既然…就一定… is a good match.",
+      "en": "からには is very close to 以上 but sounds more personal and emotional, so it is often used to declare your own determination (来たからには, 選ばれたからには); it is common in both speech and writing. Don't mix it up with N3 からこそ ('precisely because') or からといって ('just because … doesn't mean'). Like 以上, it needs a strong second half, not a simple fact.",
       "zhHant": "「からには」和「以上」非常接近，但聽起來更個人、更有感情，常用來宣示自己的決心（「来たからには」「選ばれたからには」）；口語、書面都很常用。不要和 N3 的「からこそ」（正因為）或「からといって」（不能因為…就…）搞混。和「以上」一樣，後半句要接強烈的意志或判斷，不能只是單純的事實；中文的『既然…就一定…』很接近。"
     },
     "keys": ["からには"],
@@ -251,7 +251,7 @@
       "zhHant": "「上は」（讀作「うえは」）是「以上」和「からには」的正式書面版本：面對一個重大的決定或局面，後半句說出堅定的決心或唯一的出路：「こうなった上は、社長に直接話すしかない」（事到如今，只能直接去跟社長說了）。前面接動詞，通常是「決める」「引き受ける」「決まる」等分量很重的動作，後半句常接「しかない」「ほかない」「なければならない」「つもりだ」。"
     },
     "notes": {
-      "en": "Of the three 'now that' patterns, 上は is the stiffest: it belongs to formal writing, speeches and solemn declarations, and sounds out of place in casual talk, where 以上 or からには is natural. It follows verbs only, not nouns or adjectives. Don't confuse it with 上に ('on top of', lesson 4) or 上で ('in doing', lesson 8); Chinese 既然…就只能… captures its tone of resolve.",
+      "en": "Of the three 'now that' patterns, 上は is the stiffest: it belongs to formal writing, speeches and solemn declarations, and sounds out of place in casual talk, where 以上 or からには is natural. It follows verbs only, not nouns or adjectives. Don't confuse it with 上に ('on top of', lesson 4) or 上で ('in doing', lesson 8).",
       "zhHant": "三個表示『既然』的句型中，「上は」最生硬，屬於正式文章、演講和鄭重表明決心的場合，在輕鬆的對話裡會顯得突兀，這時用「以上」或「からには」比較自然。前面只接動詞，不接名詞或形容詞。不要和第4課的「上に」（而且）或第8課的「上で」（在…方面）搞混；中文的『既然…就只能…』能表現出它下定決心的語氣。"
     },
     "keys": ["上は"],
@@ -327,7 +327,7 @@
       "zhHant": "「ばかりに」表示只因為某個（往往很小的）原因，就造成了說話者感到後悔的壞結果：「一言多かったばかりに、彼女を怒らせてしまった」（就因為多說了一句話，惹她生氣了）。後半句是不希望發生的結果，常接「てしまった」。接在「たい」後面表示『因為太想…而不惜做出很大的努力』：「彼に会いたいばかりに、毎日駅で待った」。"
     },
     "notes": {
-      "en": "It is never used for good results (✗ 毎日練習したばかりに合格できた → おかげで). Compare N3 せいで: せいで simply blames a cause, while ばかりに adds regret that such a small thing led to so much. Don't confuse it with たばかり ('have just done', N4) or ばかりか ('not only', lesson 3). It sounds a little literary but is used in conversation too; Chinese 就因為…才… is a good match.",
+      "en": "It is never used for good results (✗ 毎日練習したばかりに合格できた → おかげで). Compare N3 せいで: せいで simply blames a cause, while ばかりに adds regret that such a small thing led to so much. Don't confuse it with たばかり ('have just done', N4) or ばかりか ('not only', lesson 3). It sounds a little literary but is used in conversation too.",
       "zhHant": "不能用在好的結果上（✗「毎日練習したばかりに合格できた」→「おかげで」）。請和 N3 的「せいで」比較：「せいで」只是怪罪原因，「ばかりに」還帶有『只為了這麼一點小事就落得這種下場』的懊悔。不要和 N4 的「たばかり」（剛…）或第3課的「ばかりか」（不僅）搞混。語氣稍帶文學色彩，但口語也會用；中文的『就因為…才…』很接近。"
     },
     "keys": ["ばかりに"],
@@ -366,7 +366,7 @@
         "options": ["からには", "ばかりに", "{上|うえ}は", "あまり"],
         "answer": 1,
         "en": "I bought an old car only because it was cheap, and because of that the repairs ended up costing hundreds of thousands of yen.",
-        "zhHant": "就因為只看價格便宜就買了舊車，結果修理花了好幾十萬日圓。"
+        "zhHant": "就因為只看價格便宜而買了舊車，結果修理花了好幾十萬日圓。"
       },
       {
         "kind": "form",
@@ -479,7 +479,7 @@
       "zhHant": "「ことから」把觀察到的事實當作判斷、命名或事情發展的根據：「道路が濡れていることから、夜中に雨が降ったと分かる」（從路面是濕的這一點，可以知道半夜下過雨）。說明名稱的由來時特別常用。後半句常接「と考えられる」「と分かる」「と呼ばれる」「ようになった」等。"
     },
     "notes": {
-      "en": "It is written and objective, typical of news, guidebooks and reports, so it is not used for personal excuses (that is ものだから) and is not followed by requests or intentions. Don't confuse it with ことだから (lesson 14, 'knowing what someone is like'). Nouns take である (医者であることから), and な-adjectives take な or である; Chinese 由於… or 從…來看 is a close match.",
+      "en": "It is written and objective, typical of news, guidebooks and reports, so it is not used for personal excuses (that is ものだから) and is not followed by requests or intentions. Don't confuse it with ことだから (lesson 14, 'knowing what someone is like'). Nouns take である (医者であることから), and な-adjectives take な or である.",
       "zhHant": "語氣書面、客觀，常見於新聞、旅遊介紹和報告，所以不用來替自己辯解（那是「ものだから」），後面也不接請求或意志。不要和第14課的「ことだから」（以某人的個性來看）搞混。名詞要加「である」（「医者であることから」），「な」形容詞加「な」或「である」；中文的『由於…』或『從…來看』很接近。"
     },
     "keys": ["ことから"],
@@ -555,7 +555,7 @@
       "zhHant": "「だけに」表示結果是從前項的特殊性質自然而來的，或是情緒因此更加強烈：「期待していただけに、がっかりした」（正因為很期待，所以更加失望）。也可以單純表示『正因為是…，所以（理所當然）…』：「駅前にあるだけに、いつも混んでいる」。結果可好可壞。"
     },
     "notes": {
-      "en": "Compare だけあって, which is only used for praise that matches expectations; だけに also covers disappointment and is often followed by feelings such as 残念だ, ショックだ or なおさら. It is close to N3 からこそ, but stresses degree ('all the more') rather than pointing out the true reason. Don't read it as だけ 'only'; it works in speech and writing, and Chinese 正因為…才更… is a close match.",
+      "en": "Compare だけあって, which is only used for praise that matches expectations; だけに also covers disappointment and is often followed by feelings such as 残念だ, ショックだ or なおさら. It is close to N3 からこそ, but stresses degree ('all the more') rather than pointing out the true reason. Don't read it as だけ 'only'; it works in speech and writing.",
       "zhHant": "請和「だけあって」比較：「だけあって」只用於符合期待的稱讚；「だけに」也能表達失望，後面常接「残念だ」「ショックだ」「なおさら」等情緒。它和 N3 的「からこそ」很接近，但重點在程度（『更加…』），而不是指出真正的原因。不要把它理解成『只有』的「だけ」；口語、書面都能用，中文的『正因為…才更…』很接近。"
     },
     "keys": ["だけに"],
@@ -576,13 +576,13 @@
         "ja": "彼は十年もアメリカに住んでいただけに、英語の発音がとてもきれいです。",
         "furigana": "{彼|かれ}は{十年|じゅうねん}もアメリカに{住|す}んでいただけに、{英語|えいご}の{発音|はつおん}がとてもきれいです。",
         "en": "Having lived in America for ten years, he has really good English pronunciation.",
-        "zhHant": "他到底在美國住了十年，英文發音非常漂亮。"
+        "zhHant": "他畢竟在美國住了十年，英文發音非常漂亮。"
       },
       {
         "ja": "信頼していた部下だけに、裏切られたときのショックは大きかったです。",
         "furigana": "{信頼|しんらい}していた{部下|ぶか}だけに、{裏切|うらぎ}られたときのショックは{大|おお}きかったです。",
         "en": "He was a subordinate I'd trusted, so being betrayed by him was all the more of a shock.",
-        "zhHant": "正因為是我信任的部下，被背叛的時候打擊才更大。"
+        "zhHant": "正因為是我信任的部屬，被背叛的時候打擊才更大。"
       }
     ],
     "similar": ["n2-g-056", "n3-g-026", "n2-g-052"],
@@ -631,7 +631,7 @@
       "zhHant": "「だけあって」稱讚某事物果然符合其身分、努力或價格所帶來的期待：「高かっただけあって、このかばんは丈夫だ」（不愧是貴的，這個包包很耐用）。前項是名聲、多年的練習、高價等事實，後項是與之相符的正面評價。常和「さすが」一起用；放在句尾的「〜だけのことはある」意思是『果然名不虛傳』。"
     },
     "notes": {
-      "en": "Use it only for positive results that match expectations; for disappointment use だけに, and for a bad result caused by something use ばかりに or せいで. Compare N4 らしい ('typical of'): 学生らしい describes typical behaviour, while 学生だけあって credits a result to that status. Chinese 不愧是… and 難怪… are close matches; it is common in conversation and writing alike.",
+      "en": "Use it only for positive results that match expectations; for disappointment use だけに, and for a bad result caused by something use ばかりに or せいで. Compare N4 らしい ('typical of'): 学生らしい describes typical behaviour, while 学生だけあって credits a result to that status.",
       "zhHant": "只用於符合期待的正面結果；要表達失望用「だけに」，表示某個原因造成壞結果則用「ばかりに」或「せいで」。請和 N4 的「らしい」（像…的樣子）比較：「学生らしい」描述典型的表現，「学生だけあって」則把結果歸功於這個身分。中文的『不愧是…』『難怪…』很接近；口語和書面都很常用。"
     },
     "keys": ["だけあって|だけのことは"],

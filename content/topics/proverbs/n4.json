@@ -78,7 +78,7 @@
               "zhHant": "如果只知道自己住的城鎮，就會變成井底之蛙喔。"
             },
             {
-              "ja": "{地震|じしん}のために、{水|みず}と{食料|しょくりょう}を{用意|ようい}しておきましょう。{備|そな}えあれば{憂|うれ}いなしです。",
+              "ja": "{地震|じしん}が{来|き}たときのために、{水|みず}と{食料|しょくりょう}を{用意|ようい}しておきましょう。{備|そな}えあれば{憂|うれ}いなしです。",
               "en": "Let's keep water and food ready in case of an earthquake. If you're prepared, there's nothing to worry about.",
               "zhHant": "為了防範地震，先把水和食物準備好吧。有備無患。"
             }
@@ -332,9 +332,9 @@
           "type": "examples",
           "items": [
             {
-              "ja": "{料理|りょうり}をしない{私|わたし}に{高|たか}い{包丁|ほうちょう}をくれても、{猫|ねこ}に{小判|こばん}です。",
-              "en": "Giving an expensive kitchen knife to me, when I never cook, is a waste.",
-              "zhHant": "送很貴的菜刀給不做菜的我，根本是浪費。"
+              "ja": "{料理|りょうり}をしない{私|わたし}に{高|たか}いフライパンをくれても、{猫|ねこ}に{小判|こばん}です。",
+              "en": "Giving an expensive frying pan to me, when I never cook, is a waste.",
+              "zhHant": "送很貴的平底鍋給不做菜的我，根本是浪費。"
             },
             {
               "ja": "{弟|おとうと}に{何度|なんど}「{勉強|べんきょう}しなさい」と{言|い}っても、{馬|うま}の{耳|みみ}に{念仏|ねんぶつ}です。",
@@ -375,12 +375,12 @@
         },
         {
           "id": "n4-q-proverbs-08",
-          "ja": "{料理|りょうり}をしない{人|ひと}に{高|たか}い{包丁|ほうちょう}をあげても、{猫|ねこ}に（　）です。",
+          "ja": "{料理|りょうり}をしない{人|ひと}に{高|たか}いフライパンをあげても、{猫|ねこ}に（　）です。",
           "options": ["{小判|こばん}", "{念仏|ねんぶつ}", "{真珠|しんじゅ}", "{棒|ぼう}"],
           "answer": 0,
           "translation": {
-            "en": "Giving an expensive kitchen knife to someone who never cooks is a waste.",
-            "zhHant": "送很貴的菜刀給不做菜的人，根本是浪費。"
+            "en": "Giving an expensive frying pan to someone who never cooks is a waste.",
+            "zhHant": "送很貴的平底鍋給不做菜的人，根本是浪費。"
           },
           "explain": {
             "en": "The saying is {猫|ねこ}に{小判|こばん}, gold coins to a cat. Pearls go to a pig in the other version ({豚|ぶた}に{真珠|しんじゅ}), so {猫|ねこ}に{真珠|しんじゅ} is not a proverb. {念仏|ねんぶつ} goes with the horse, and {棒|ぼう} with the dog.",

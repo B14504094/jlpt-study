@@ -14,7 +14,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「きる」（漢字是「切る」），表示把動作做到最後、一點也不剩：「全部食べきった」（全部吃光了）、「最後まで走りきった」（一路跑到終點）。否定的可能形「きれない」表示數量太多，做不完：「一人では食べきれない」（一個人吃不完）、「数えきれない」（數不清）。和少數動詞搭配時表示『完全、徹底』：「疲れきっている」（累壞了）。"
     },
     "notes": {
-      "en": "Compare N4 〜終わる: 読み終わる just says the reading has ended, while 読みきる stresses getting through all of it, often with effort. For 'can't finish (there's too much)' say 食べきれない, not 食べられない, which means you can't eat it at all (you dislike it, are allergic, or it has gone bad); Chinese 吃不完 is 食べきれない. Usually written in hiragana and fine in both speech and writing.",
+      "en": "Compare N4 〜終わる: 読み終わる just says the reading has ended, while 読みきる stresses getting through all of it, often with effort. For 'can't finish (there's too much)' say 食べきれない, not 食べられない, which means you can't eat it at all (you dislike it, are allergic, or it has gone bad). Usually written in hiragana and fine in both speech and writing.",
       "zhHant": "請和N4的「〜終わる」比較：「読み終わる」只表示讀的動作結束了，「読みきる」則強調全部讀完、一點不剩，常帶有努力撐到最後的感覺。中文的『吃不完』要說「食べきれない」，不能說「食べられない」，後者是『不能吃』（不喜歡、過敏或已經壞掉）。一般寫成平假名，口語、書面都能用。"
     },
     "keys": ["きれ", "きり", "きっ", "きる"],
@@ -126,7 +126,7 @@
         "kind": "form",
         "ja": "計算が間違っていたので、（　）直しました。",
         "furigana": "{計算|けいさん}が{間違|まちが}っていたので、（　）{直|なお}しました。",
-        "options": ["{計算|けいさん}して", "{計算|けいさん}する", "{計算|けいさん}し", "{計算|けいさん}した"],
+        "options": ["{計算|けいさん}できて", "{計算|けいさん}する", "{計算|けいさん}し", "{計算|けいさん}した"],
         "answer": 2,
         "en": "My calculation was wrong, so I did it again.",
         "zhHant": "因為計算錯了，所以我重算了一次。"
@@ -166,7 +166,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「合う」（唸作「あう」），表示兩個以上的人互相做同一個動作，或一起做某件事：「助け合う」（互相幫助）、「話し合う」（商量、討論）、「知り合う」（相識）、「分け合う」（分享）。對象用「と」（「友達と話し合う」），整個團體用「で」（「みんなで話し合う」）。照第Ⅰ類動詞變化，有些「ます」形語幹已經成為常用名詞：「話し合い」（討論）、「知り合い」（認識的人）。"
     },
     "notes": {
-      "en": "Chinese puts 互相 before the verb, but Japanese adds 合う after the stem; お互いに is often added for emphasis (お互いに助け合う). 話し合う is not just 'talk': it means discussing something seriously to reach a decision, so chatting with friends is 話す or しゃべる. Compare N4 〜てあげる and 〜てくれる, which go in one direction only. 似合う, 間に合う and 付き合う are separate words, not this pattern. Neutral and common in speech and writing.",
+      "en": "話し合う is not just 'talk': it means discussing something seriously to reach a decision, so chatting with friends is 話す or しゃべる. Compare N4 〜てあげる and 〜てくれる, which go in one direction only. 似合う, 間に合う and 付き合う are separate words, not this pattern. Neutral and common in speech and writing.",
       "zhHant": "中文的『互相』放在動詞前面，日文則是把「合う」接在動詞後面；也常加上「お互いに」來強調（「お互いに助け合う」）。「話し合う」不是單純的『聊天』，而是為了做決定而認真討論，和朋友閒聊要用「話す」或「しゃべる」。請和N4的「〜てあげる」「〜てくれる」比較，那些只有單一方向。「似合う」「間に合う」「付き合う」是獨立的單字，不屬於這個句型。語氣中性，口語、書面都很常用。"
     },
     "keys": ["合"],
@@ -242,7 +242,7 @@
       "zhHant": "動詞「ます」形去掉「ます」，加上「込む」（唸作「こむ」），會增加兩種意思之一。和移動的動詞搭配時表示『…進去』：「飛び込む」（跳進去）、「駆け込む」（衝進去）、「書き込む」（寫進去、填寫）。和其他動詞搭配時表示深深陷入某個動作或狀態：「考え込む」（陷入沉思）、「黙り込む」（沉默不語）、「落ち込む」（情緒低落）、「思い込む」（深信不疑，常指誤以為）。照第Ⅰ類動詞變化，很多組合最好當成單字來記，例如「申し込む」（報名、申請）。"
     },
     "notes": {
-      "en": "For movement, Chinese 跳進 and 衝進 are good matches: 川に飛び込む = 跳進河裡. 思い込む is not just 'think': it means firmly believing something, usually something untrue (彼は自分が正しいと思い込んでいる). On its own, 込む means 'be crowded' (電車が込んでいる), so read the whole verb. Neutral in register.",
+      "en": "For movement. 思い込む is not just 'think': it means firmly believing something, usually something untrue (彼は自分が正しいと思い込んでいる). On its own, 込む means 'be crowded' (電車が込んでいる), so read the whole verb. Neutral in register.",
       "zhHant": "表示移動時，和中文的『跳進、衝進』很像：「川に飛び込む」＝跳進河裡。「思い込む」不只是『想』，而是深信某件事，通常是錯誤的想法（「彼は自分が正しいと思い込んでいる」）。單獨使用的「込む」是『擁擠』的意思（「電車が込んでいる」），所以要看整個動詞來判斷。語氣中性。"
     },
     "keys": ["込"],

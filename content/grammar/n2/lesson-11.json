@@ -4,7 +4,7 @@
     "level": "N2",
     "lesson": 11,
     "pattern": "〜にかかわらず／〜にかかわりなく",
-    "formation": "N + にかかわらず／にかかわりなく；V辞書形 + Vない形 + にかかわらず；〜かどうか + にかかわらず",
+    "formation": "N + にかかわらず／にかかわりなく；V辞書形 + Vない形 + にかかわらず；い形容詞の対（多い少ない） + にかかわらず；〜かどうか + にかかわらず",
     "meaning": {
       "en": "regardless of; whether … or not",
       "zhHant": "不論…；不管…"
@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "明日の説明会は、天候（　）予定どおり行います。",
-        "furigana": "{明日|あした}の{説明会|せつめいかい}は、{天候|てんこう}（　）{予定|よてい}どおり{行|おこな}います。",
+        "ja": "明日の説明会は、雨が降る降らない（　）予定どおり行います。",
+        "furigana": "{明日|あした}の{説明会|せつめいかい}は、{雨|あめ}が{降|ふ}る{降|ふ}らない（　）{予定|よてい}どおり{行|おこな}います。",
         "options": ["にもかかわらず", "にかかわらず", "に{反|はん}して", "をこめて"],
         "answer": 1,
-        "en": "Tomorrow's information session will be held as planned, whatever the weather.",
-        "zhHant": "明天的說明會不論天氣如何，都會照預定舉行。"
+        "en": "Tomorrow's information session will be held as planned, whether or not it rains.",
+        "zhHant": "明天的說明會不論下不下雨，都會照預定舉行。"
       }
     ],
     "order": [
@@ -90,7 +90,7 @@
       "zhHant": "「を問わず」表示不把某個條件列入考慮：「年齢を問わず、誰でも参加できます」（不論年齡，任何人都能參加）。前面的名詞通常涵蓋一個範圍，如「年齢」「性別」「国籍」「経験」「季節」「曜日」，或是「男女」「昼夜」「国内外」等成對的反義詞。「問う」是『詢問、追究』，所以字面意思是『不追究…』。徵人廣告中也常看到句尾形式「経験は問いません」（不限經驗）。"
     },
     "notes": {
-      "en": "It is close to にかかわらず, but を問わず mostly follows nouns; pairs of verbs and adjectives (行く行かない, 多い少ない) sound more natural with にかかわらず. Like にかかわらず, it needs a word with variety in it: ✗ 雨を問わず → 雨でも. Compare に限らず (lesson 3, 'not only …'), which adds more items, while を問わず ignores the differences. It is formal and written (job ads, notices, the news); Chinese 不分 or 不拘 is a good match.",
+      "en": "It is close to にかかわらず, but を問わず mostly follows nouns; pairs of verbs and adjectives (行く行かない, 多い少ない) sound more natural with にかかわらず. Like にかかわらず, it needs a word with variety in it: ✗ 雨を問わず → 雨でも. Compare に限らず (lesson 3, 'not only …'), which adds more items, while を問わず ignores the differences. It is formal and written (job ads, notices, the news).",
       "zhHant": "和「にかかわらず」很接近，但「を問わず」主要接名詞，成對的動詞或形容詞（「行く行かない」「多い少ない」）接「にかかわらず」比較自然。和「にかかわらず」一樣，前面的詞必須包含差異：✗「雨を問わず」→「雨でも」。請和第3課的「に限らず」（不只…）比較：「に限らず」是追加更多對象，「を問わず」則是不管其中的差別。語氣正式，屬於書面語，常見於徵人廣告、公告和新聞；中文的『不分』『不拘』很接近。"
     },
     "keys": ["を問わず"],
@@ -156,7 +156,7 @@
     "level": "N2",
     "lesson": 11,
     "pattern": "〜もかまわず",
-    "formation": "N + もかまわず；V普通形 + の + もかまわず",
+    "formation": "N + もかまわず；V普通形／い形容詞 + の + もかまわず；N／な形容詞 + なの + もかまわず",
     "meaning": {
       "en": "without caring about; ignoring",
       "zhHant": "不顧…；不在乎…"
@@ -166,7 +166,7 @@
       "zhHant": "「もかまわず」表示某人不顧一般人會在意的事，照樣去做：「人目もかまわず泣いた」（不顧旁人的眼光哭了起來）。被忽略的通常是別人的眼光、周圍的人、弄髒或淋濕、下雨、時間很晚等。前面是動詞時先加「の」：「服が汚れるのもかまわず」（不顧衣服會弄髒）。"
     },
     "notes": {
-      "en": "It is not a neutral 'regardless' like にかかわらず or を問わず: it describes someone's attitude, usually another person's, with surprise or criticism, though it can also praise devotion (服が汚れるのもかまわず、けが人を助けた). It comes from かまう 'to mind', as in てもかまわない (N4) 'I don't mind if …', and 〜もかまわずに is also used. It is neutral in register and common in conversation, novels and news stories; Chinese 不顧… is a close match.",
+      "en": "It is not a neutral 'regardless' like にかかわらず or を問わず: it describes someone's attitude, usually another person's, with surprise or criticism, though it can also praise devotion (服が汚れるのもかまわず、けが人を助けた). It comes from かまう 'to mind', as in てもかまわない (N4) 'I don't mind if …', and 〜もかまわずに is also used. It is neutral in register and common in conversation, novels and news stories.",
       "zhHant": "它不像「にかかわらず」「を問わず」那樣只是中性的『不論』，而是描述某人的態度，通常是別人，帶有驚訝或批評；不過也能用來稱讚某人的投入（「服が汚れるのもかまわず、けが人を助けた」）。來自動詞「かまう」（在意），和 N4 的「てもかまわない」（…也沒關係）同源，也可以說「〜もかまわずに」。語氣中性，常見於對話、小說和新聞報導；中文的『不顧…』很接近。"
     },
     "keys": ["もかまわず"],
@@ -175,7 +175,7 @@
         "ja": "彼女は人目もかまわず、駅のホームで泣いていた。",
         "furigana": "{彼女|かのじょ}は{人目|ひとめ}もかまわず、{駅|えき}のホームで{泣|な}いていた。",
         "en": "She was crying on the station platform, not caring who saw her.",
-        "zhHant": "她不顧旁人的眼光，在車站月台上哭泣。"
+        "zhHant": "她不顧旁人的眼光，在車站月臺上哭泣。"
       },
       {
         "ja": "子どもたちは服が汚れるのもかまわず、泥の中で遊んでいます。",
@@ -242,7 +242,7 @@
       "zhHant": "「にかかわる」表示某件事會嚴重影響到重要的事物：「命にかかわる病気」（攸關性命的疾病）。常見的名詞有「命」「将来」「信用」「評判」「安全」「生活」等。通常用來修飾名詞（「信用にかかわる問題」：攸關信譽的問題），或放在句尾（「これは会社の信用にかかわる」）。"
     },
     "notes": {
-      "en": "It is not a neutral 'about' like に関して (N3) or について: にかかわる means something important is at stake, so ✗ 天気にかかわる話 → 天気に関する話. Don't confuse it with にかかわらず ('regardless of'), which looks almost the same. The verb かかわる also means 'to be involved in' (事件にかかわった人 'the people involved in the case'); in kanji it is 関わる. It is used in both speech and writing, and Chinese 攸關 or 關係到 is a good match.",
+      "en": "It is not a neutral 'about' like に関して (N3) or について: にかかわる means something important is at stake, so ✗ 天気にかかわる話 → 天気に関する話. Don't confuse it with にかかわらず ('regardless of'), which looks almost the same. The verb かかわる also means 'to be involved in' (事件にかかわった人 'the people involved in the case'); in kanji it is 関わる. It is used in both speech and writing.",
       "zhHant": "它不像 N3 的「に関して」或「について」只是中性的『關於』，「にかかわる」表示有重要的東西受到影響，所以不能說「天気にかかわる話」，要說「天気に関する話」。不要和長得幾乎一樣的「にかかわらず」（不論）搞混。動詞「かかわる」也有『牽涉、參與』的意思（「事件にかかわった人」：和案件有關的人），漢字寫作「関わる」。口語和書面都會用，中文的『攸關』『關係到』很接近。"
     },
     "keys": ["にかかわ(る|ります)"],
@@ -318,7 +318,7 @@
       "zhHant": "「にこたえて」表示為了滿足別人的要求、期待或支持而採取行動：「ファンの応援にこたえて、選手が手を振った」（選手揮手回應球迷的加油）。常見的名詞有「期待」「声」「要望」「応援」「希望」「リクエスト」。修飾名詞時用「にこたえる」（「利用者の声にこたえるサービス」），用可能形則是「期待にこたえられなかった」（沒能達到期待）。"
     },
     "notes": {
-      "en": "In kanji it is 応える, not 答える: 答える is answering a question (質問に答える), while 応える is responding to feelings and hopes (期待に応える); writing it in kana avoids the problem. Compare に応じて (lesson 2), which means adjusting to changing conditions (季節に応じて), while にこたえて means doing what people hoped for. It is neutral to formal and common in the news and at work; Chinese 回應 or 不辜負 fits well.",
+      "en": "In kanji it is 応える, not 答える: 答える is answering a question (質問に答える), while 応える is responding to feelings and hopes (期待に応える); writing it in kana avoids the problem. Compare に応じて (lesson 2), which means adjusting to changing conditions (季節に応じて), while にこたえて means doing what people hoped for. It is neutral to formal and common in the news and at work.",
       "zhHant": "漢字寫作「応える」，不是「答える」：「答える」是回答問題（「質問に答える」），「応える」是回應心意或期望（「期待に応える」）；寫成假名就不會弄錯。請和第2課的「に応じて」比較：「に応じて」是配合不同的情況做調整（「季節に応じて」），「にこたえて」則是做到別人所期望的事。語氣中性到正式，常見於新聞和職場；中文的『回應』『不辜負』很接近。"
     },
     "keys": ["にこたえ(て|る|られ)"],
@@ -326,7 +326,7 @@
       {
         "ja": "選手たちはファンの応援にこたえて、最後まで全力で戦いました。",
         "furigana": "{選手|せんしゅ}たちはファンの{応援|おうえん}にこたえて、{最後|さいご}まで{全力|ぜんりょく}で{戦|たたか}いました。",
-        "en": "Answering the fans' support, the players gave everything they had right to the end.",
+        "en": "In response to the fans' support, the players gave everything they had right to the end.",
         "zhHant": "選手們為了回應球迷的加油，全力奮戰到最後一刻。"
       },
       {

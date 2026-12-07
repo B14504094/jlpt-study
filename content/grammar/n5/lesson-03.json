@@ -99,7 +99,7 @@
       "zhHant": "敘述過去發生或已經做完的事，把「ます」改成「ました」。過去否定是在「ません」後面加上「でした」，變成「ませんでした」。常和「昨日」「先週」「今朝」這類表示過去的時間詞一起出現。"
     },
     "notes": {
-      "en": "Chinese verbs do not change for tense, so Chinese speakers tend to leave the verb in the ます form: ✗昨日行きます must be 昨日行きました. The past negative is always 〜ませんでした; ✗〜ませんました and ✗〜ましたません do not exist. Also, Chinese 了 is not always past: 我明天不去了 is about the future, so it is still 行きません.",
+      "en": "The past negative is always 〜ませんでした; ✗〜ませんました and ✗〜ましたません do not exist. Also.",
       "zhHant": "中文的動詞沒有時態變化，只靠『昨天』『了』等詞表示過去，所以很容易說成「昨日行きます」；日語一定要把句尾改成「昨日行きました」。過去否定只有「〜ませんでした」這一種說法，沒有「〜ませんました」或「〜ましたません」。另外，中文的『了』不一定等於過去式，像『我明天不去了』說的是未來的事，仍然用「行きません」。"
     },
     "keys": ["ませんでした", "ました"],
@@ -184,7 +184,7 @@
       "zhHant": "「を」接在名詞後面，表示動作直接作用的對象，也就是受詞，例如「パンを食べます」（吃麵包）。這個假名只當助詞用，發音和「お」相同。想問『吃什麼、買什麼、做什麼』時，用「何を」。"
     },
     "notes": {
-      "en": "The order is the reverse of English and Chinese: object + を + verb, never ✗食べますパン. Chinese has no word like を, so it is easy to leave out; it is often dropped in casual speech, but keep it in polite sentences and in writing. Not every English object takes を: わかります, あります and います take が, and when you add も (also), も replaces を.",
+      "en": "The order is the reverse of English: object + を + verb, never ✗食べますパン. Not every English object takes を: わかります, あります and います take が, and when you add も (also), も replaces を.",
       "zhHant": "中文是『動詞＋受詞』（吃麵包），日語正好相反，要說「受詞＋を＋動詞」。中文裡沒有相當於「を」的字，所以初學者常常漏掉；口語中雖然常省略，但禮貌體和書寫時要寫出來。另外，「わかります」「あります」「います」前面的名詞用「が」不用「を」，加上「も」時則由「も」直接取代「を」。"
     },
     "keys": ["を"],
@@ -269,8 +269,8 @@
       "zhHant": "「に」接在明確的時間點後面，表示動作發生的時間，例如幾點、星期幾、幾月幾日、哪一年：「七時に起きます」「日曜日に行きます」。詢問時用「何時に」「何曜日に」，或直接用「いつ」。"
     },
     "notes": {
-      "en": "Words whose meaning shifts with today's date take no に: 今日, 明日, 昨日, 今週, 来月, 毎日, いつ (✗明日に行きます → 明日行きます); after days of the week に is optional. Chinese puts nothing after a time (三點起床), so remember に after times with numbers. に marks one point in time; for a span use から and まで. The same に after a place tells you where something is or where someone is going.",
-      "zhHant": "中文說『三點起床』『星期天去』，時間後面不加任何字，所以很容易漏掉「に」；有數字的時間（幾點、幾月幾日）原則上都要加。相反地，「今日」「明日」「昨日」「毎日」「来週」「いつ」這類以今天為基準的時間詞不加「に」，不說「明日に行きます」；星期幾後面的「に」則可加可不加。如果要表示『從幾點到幾點』的範圍，用的是「から」和「まで」；接在場所後面的「に」則表示存在的位置或移動的目的地。"
+      "en": "Words that are counted from today take no に: 今日, 明日, 昨日, 今週, 来月 (✗明日に行きます → 明日行きます). 毎日 (every day) and いつ (when) take no に either; after days of the week に is optional. に marks one point in time; for a span use から and まで. The same に after a place tells you where something is or where someone is going.",
+      "zhHant": "中文說『三點起床』『星期天去』，時間後面不加任何字，所以很容易漏掉「に」；有數字的時間（幾點、幾月幾日）原則上都要加。相反地，「今日」「明日」「昨日」「来週」這類以今天為基準的時間詞不加「に」，「毎日」（每天）和「いつ」（何時）也不加「に」，不說「明日に行きます」；星期幾後面的「に」則可加可不加。如果要表示『從幾點到幾點』的範圍，用的是「から」和「まで」；接在場所後面的「に」則表示存在的位置或移動的目的地。"
     },
     "keys": ["[時分半日月年]に"],
     "examples": [
@@ -354,7 +354,7 @@
       "zhHant": "和「行きます」（去）、「来ます」（來）、「帰ります」（回去）這類移動動詞一起使用時，目的地後面接「へ」或「に」。當助詞用的「へ」要唸成「え」。在一般句子裡兩者可以互換，「学校へ行きます」和「学校に行きます」意思相同。詢問時用「どこへ」或「どこに」。"
     },
     "notes": {
-      "en": "へ puts a little more weight on the direction and に on the point of arrival, but at this level either is fine. English drops \"to\" in \"go home\" and \"come here\", and Chinese puts the place straight after the verb (去學校); in Japanese the place comes before the verb and always needs へ or に: うちへ帰ります. Do not use で here: で marks where an action is carried out, not where you are heading (✗学校で行きます).",
+      "en": "へ puts a little more weight on the direction and に on the point of arrival, but at this level either is fine. English drops \"to\" in \"go home\" and \"come here\", but in Japanese the place comes before the verb and always needs へ or に: うちへ帰ります. Do not use で here: で marks where an action is carried out, not where you are heading (✗学校で行きます).",
       "zhHant": "中文說『去學校』『回家』，地點直接放在動詞後面；日語則是「地點＋へ／に＋動詞」，助詞不能省略，例如「うちへ帰ります」。「へ」比較強調方向，「に」比較強調到達點，初級階段不必刻意區分。要注意目的地不能用「で」（不說「学校で行きます」），因為「で」表示的是做某個動作的場所。"
     },
     "keys": ["[へに](行|来|帰)"],
@@ -439,8 +439,8 @@
       "zhHant": "「で」接在場所名詞後面，表示動作在那個地方進行，例如「図書館で勉強します」（在圖書館念書）。「場所＋で」通常放在受詞和動詞的前面，後面接「食べます」「買います」「働きます」這類表示動作的動詞。詢問時用「どこで」。"
     },
     "notes": {
-      "en": "English at/in and Chinese 在 cover both で and に, so choose by the verb: で when something is done at the place, に when something simply exists there (あります, います), and へ or に for the place you move to. Typical mistakes are ✗図書館に勉強します (correct: 図書館で勉強します) and ✗うちで猫がいます (correct: うちに猫がいます).",
-      "zhHant": "中文的『在』同時對應「で」和「に」，要看後面的動詞來決定：在某處『做』某件事用「で」，單純表示人或東西「存在」於某處（「あります」「います」）用「に」，移動的目的地則用「へ」或「に」。常見的錯誤是把『在圖書館念書』說成「図書館に勉強します」，或把『家裡有貓』說成「うちで猫がいます」；正確的說法是「図書館で勉強します」和「うちに猫がいます」。"
+      "en": "English at/in covers both で and に, so choose by the verb: で when something is done at the place, に when something simply exists there (あります, います), and へ or に for the place you move to. Typical mistakes are ✗図書館に勉強します (correct: 図書館で勉強します) and ✗うちで猫がいます (correct: うちに猫がいます).",
+      "zhHant": "中文的『在』同時對應「で」和「に」，要看後面的動詞來決定：在某處『做』某件事用「で」，單純表示人或東西『存在』於某處（「あります」「います」）用「に」，移動的目的地則用「へ」或「に」。常見的錯誤是把『在圖書館念書』說成「図書館に勉強します」，或把『家裡有貓』說成「うちで猫がいます」；正確的說法是「図書館で勉強します」和「うちに猫がいます」。"
     },
     "keys": ["で"],
     "examples": [
