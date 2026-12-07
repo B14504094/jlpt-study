@@ -51,6 +51,13 @@ export interface PathInput {
   cards: Readonly<Record<string, Card>>
   done: Readonly<Record<string, unknown>>
   checkpointPassed: boolean
+  /** Skipped steps (progress store `skipped`), keyed as in skipKey. */
+  skipped?: Readonly<Record<string, unknown>>
+}
+
+/** Key of a skipped step in the progress store: `N5:vocab:3`. */
+export function skipKey(level: Level, step: PathStep): string {
+  return `${level}:${pathStepKey(step)}`
 }
 
 export interface StepProgress {
@@ -115,6 +122,32 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
   }
 }
 
+export interface StepState extends StepProgress {
+  /** Skipped and not finished for real: it counts as complete but was not studied. */
+  skipped: boolean
+}
+
+/** A step's progress as the path counts it: a skipped step is complete. */
+export function stepState(step: PathStep, input: PathInput): StepState {
+  const p = stepProgress(step, input)
+  const skipped = !p.complete && !!input.skipped && skipKey(input.level, step) in input.skipped
+  return { ...p, complete: p.complete || skipped, skipped }
+}
+
+/** Steps that are skipped and not yet finished for real, in path order. */
+export function skippedSteps(path: PathFile, input: PathInput): PathStep[] {
+  return path.stages.flatMap((s) => s.steps).filter((step) => stepState(step, input).skipped)
+}
+
+/** Skip entries of steps the learner has since finished for real: they can be forgotten. */
+export function finishedSkips(path: PathFile, input: PathInput): string[] {
+  if (!input.skipped) return []
+  return path.stages
+    .flatMap((s) => s.steps)
+    .filter((step) => skipKey(input.level, step) in input.skipped! && stepProgress(step, input).complete)
+    .map((step) => skipKey(input.level, step))
+}
+
 /** Where a step is studied. */
 export function stepLink(step: PathStep, level: Level): string {
   switch (step.kind) {
@@ -149,20 +182,20 @@ export interface PathPosition {
   index: number
 }
 
-/** The first step that is not complete, or undefined when the whole path is done. */
+/** The first step that is not complete (a skipped step is), or undefined when the whole path is done. */
 export function nextStep(path: PathFile, input: PathInput): PathPosition | undefined {
   let index = 0
   for (const [si, stage] of path.stages.entries()) {
     for (const [ti, step] of stage.steps.entries()) {
-      if (!stepProgress(step, input).complete) return { stage: si, step: ti, index }
+      if (!stepState(step, input).complete) return { stage: si, step: ti, index }
       index++
     }
   }
   return undefined
 }
 
-/** Completed steps / all steps. */
+/** Completed steps (skipped ones included) / all steps. */
 export function pathTotals(path: PathFile, input: PathInput): { done: number; total: number } {
   const steps = path.stages.flatMap((s) => s.steps)
-  return { done: steps.filter((s) => stepProgress(s, input).complete).length, total: steps.length }
+  return { done: steps.filter((s) => stepState(s, input).complete).length, total: steps.length }
 }
