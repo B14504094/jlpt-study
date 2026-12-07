@@ -18,6 +18,8 @@ export interface Card {
 export type Grade = 0 | 1 | 2 | 3 | 4 | 5
 
 export const MIN_EASE = 1.3
+/** A hand-edited backup may hold any ease; past this it adds nothing (and near 1e308 it overflowed to Infinity / NaN). */
+export const MAX_EASE = 10
 /** A review is never scheduled more than 100 years ahead. */
 export const MAX_INTERVAL = 36_500
 export const DAY_MS = 86_400_000
@@ -47,7 +49,7 @@ export function newCard(today: number): Card {
  */
 export function review(card: Card | undefined, grade: Grade, today: number): Card {
   const c = card ?? newCard(today)
-  const ef = Math.max(MIN_EASE, round2(c.ef + (0.1 - (5 - grade) * (0.08 + (5 - grade) * 0.02))))
+  const ef = Math.max(MIN_EASE, round2(Math.min(c.ef, MAX_EASE) +(0.1 - (5 - grade) * (0.08 + (5 - grade) * 0.02))))
   if (grade < 3) {
     return { ef, iv: 0, reps: 0, due: today, lapses: c.lapses + 1 }
   }

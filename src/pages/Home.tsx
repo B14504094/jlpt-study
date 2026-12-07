@@ -11,6 +11,7 @@ import { LangText } from '../components/Loc.tsx'
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
 import { NextStepCard } from './Path.tsx'
+import { PersistTip } from '../components/PersistTip.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
   return (
@@ -106,6 +107,8 @@ export function HomePage() {
           {t('home.reviewNow')} · {due}
         </Link>
       )}
+
+      <PersistTip />
 
       {pathLevel && <NextStepCard level={pathLevel} />}
 

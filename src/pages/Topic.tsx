@@ -94,7 +94,8 @@ function TopicBody({ file }: { file: TopicFile }) {
           <h2 className="mb-2 text-lg font-bold">
             {i + 1}. <Loc text={s.title} />
           </h2>
-          <div className="grid gap-3">
+          {/* grid-cols-1 (minmax(0, 1fr)): an auto column grew to the widest example line in Firefox, 4 px past a 375 px screen. */}
+          <div className="grid grid-cols-1 gap-3">
             {s.blocks.map((b, j) => (
               <TopicBlockView key={j} block={b} />
             ))}

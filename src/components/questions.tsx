@@ -4,6 +4,7 @@ import { BLANK, type GrammarPoint, type VocabItem } from '../data/schema.ts'
 import { useLang, useT, type Key, type T } from '../i18n/index.ts'
 import { FORM_JA, type ConjForm } from '../lib/conjugate.ts'
 import { hasKanji, stripFurigana } from '../lib/furigana.ts'
+import { normalizeKana } from '../lib/kana.ts'
 import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
@@ -125,7 +126,9 @@ function stateFor(i: number, answer: number, { selected, revealed }: ChoiceProps
 /** Variants whose prompt is a single word or pattern, shown large and centred. */
 const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill', 'usage'])
 /** Variants whose prompt is one character (kana or kanji), shown very large. */
-const HUGE_PROMPT = new Set(['kanaRead', 'kanaPick', 'kanjiMeaning', 'kanjiOwnReading'])
+/** No reading is anywhere near this long; a pasted essay is cut here instead of being checked. */
+const MAX_TYPED = 60
+const HUGE_PROMPT =new Set(['kanaRead', 'kanaPick', 'kanjiMeaning', 'kanjiOwnReading'])
 
 /** True when a key press landed on something that handles Enter/Space itself (a button, link or field). */
 export function onControl(target: EventTarget | null): boolean {
@@ -316,7 +319,8 @@ export function TypeView({
     <form
       onSubmit={(e) => {
         e.preventDefault()
-        if (!revealed && input.current?.value.trim()) onSubmit(input.current.value)
+        // Blank, or only invisible zero-width characters: not an answer.
+        if (!revealed && normalizeKana(input.current?.value ?? '')) onSubmit(input.current!.value)
       }}
     >
       <Instruction>{instruction}</Instruction>
@@ -334,6 +338,7 @@ export function TypeView({
         autoCorrect="off"
         spellCheck={false}
         enterKeyHint="done"
+        maxLength={MAX_TYPED}
         readOnly={revealed}
         data-testid="reading-input"
         aria-label={instruction}
@@ -372,7 +377,10 @@ export function FlashView({
   // The flip button disappears when pressed: keyboard focus moves to the grades (the group, not a grade, so Enter cannot grade by accident).
   const gradeGroup = useRef<HTMLDivElement>(null)
   useEffect(() => {
-    if (flipped) gradeGroup.current?.focus({ preventScroll: true })
+    if (!flipped) return
+    gradeGroup.current?.focus({ preventScroll: true })
+    // On a short phone screen the grades land below the fold or under the fixed bottom bar (scroll-mb-28 keeps them clear of it).
+    gradeGroup.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
   }, [flipped])
   useEffect(() => {
     if (flipped) return
@@ -441,7 +449,7 @@ export function FlashView({
           {t('practice.flip')}
         </Button>
       ) : (
-        <div ref={gradeGroup} tabIndex={-1} role="group" aria-label={t('q.flash')} className="mt-4 grid grid-cols-4 gap-2 outline-none">
+        <div ref={gradeGroup} tabIndex={-1} role="group" aria-label={t('q.flash')} className="mt-4 grid scroll-mb-28 grid-cols-4 gap-2 outline-none">
           {grades.map((g, i) => (
             <button
               key={g.grade}

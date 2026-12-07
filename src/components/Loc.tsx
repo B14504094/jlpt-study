@@ -13,7 +13,9 @@ const JA_RUN =
 /** Quoted Japanese: with furigana when the text carries furigana markup. */
 function japanese(textIn: string, key: number): ReactNode {
   // A short word or pattern is kept whole on one line: no 'ま / す-form' or 'うち / に' at a line end.
-  const keep = stripFurigana(textIn).length <= 14 ? 'whitespace-nowrap' : ''
+  // keep-all, not nowrap: with white-space: nowrap Firefox did not move the word to the next line and it
+  // ran up to 151 px past a 375 px screen (topic pages).
+  const keep = stripFurigana(textIn).length <= 14 ? '[word-break:keep-all]' : ''
   return textIn.includes('{') ? (
     <Ja key={key} text={textIn} className={keep} />
   ) : (

@@ -74,7 +74,8 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
             <tr>
               <th className={th}>{t('guide.scoringSection')}</th>
               <th className={`${th} whitespace-nowrap text-right`}>{t('guide.range')}</th>
-              <th className={`${th} whitespace-nowrap text-right`}>{t('guide.passMark')}</th>
+              {/* May wrap: "Sectional pass mark" on one line made the table 2 px wider than a 320 px screen. */}
+              <th className={`${th} text-right`}>{t('guide.passMark')}</th>
             </tr>
           </thead>
           <tbody>

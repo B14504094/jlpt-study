@@ -48,6 +48,20 @@ interface SavedSession {
   results: Result[]
 }
 
+/** Is a saved session (from this or an older build, or edited by hand) safe to resume? */
+function isSavedSession(s: SavedSession | undefined): s is SavedSession {
+  return (
+    !!s &&
+    typeof s === 'object' &&
+    Array.isArray(s.questions) &&
+    s.questions.every((q) => !!q && typeof q === 'object' && typeof q.kind === 'string' && Array.isArray(q.itemIds)) &&
+    Number.isInteger(s.index) &&
+    s.index >= 0 &&
+    s.index < s.questions.length &&
+    Array.isArray(s.results)
+  )
+}
+
 /** Runs a practice session: one question at a time with feedback, then a summary. */
 export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed }: SessionProps) {
   const t = useT()
@@ -60,7 +74,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   useForgetOnUnmount(resumeKey)
   const [saved] = useState(() => {
     const s = readResume<SavedSession>(resumeKey)
-    return s && Array.isArray(s.questions) && s.index < s.questions.length ? s : undefined
+    return isSavedSession(s) ? s : undefined
   })
   // The question list is fixed for the life of the session (the saved one after a reload).
   const [questions] = useState(() => saved?.questions ?? given)

@@ -1,10 +1,12 @@
-import { useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { checkPersistence, usePersistence } from '../lib/persist.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { downloadExport, parseExport } from '../lib/backup.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
+import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
 import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
@@ -28,6 +30,10 @@ export function SettingsPage() {
   const s = useSettings()
   const voice = useJapaneseVoice()
   const fileInput = useRef<HTMLInputElement>(null)
+  const persistence = usePersistence((x) => x.status)
+  useEffect(() => {
+    if (persistence === 'unknown') void checkPersistence()
+  }, [persistence])
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null)
 
   const exportFile = () => downloadExport(pickProgress(useProgress.getState()), pickSettings(useSettings.getState()), dayKey())
@@ -44,7 +50,9 @@ export function SettingsPage() {
       // Display preferences travel with the file; the language in use on this device stays.
       if (parsed.settings) s.set({ ...parsed.settings, lang: s.lang })
       if (parsed.drill) useDrill.getState().set(cleanDrill(parsed.drill as Partial<DrillSettings>))
-      setMessage({ ok: true, text: t('settings.import.ok') })
+      // The store saves synchronously; a refused write (storage full) leaves the import in memory only.
+      if (useStorageStatus.getState().failing) setMessage({ ok: false, text: t('settings.import.unsaved') })
+      else setMessage({ ok: true, text: t('settings.import.ok') })
     } catch {
       // e.g. the file cannot be read, or storage refused the write
       setMessage({ ok: false, text: t('settings.import.failed') })
@@ -121,6 +129,11 @@ export function SettingsPage() {
       <SectionTitle>{t('settings.data')}</SectionTitle>
       <Card>
         <p className="text-sm text-slate-600 dark:text-slate-300">{t('settings.data.desc')}</p>
+        {persistence !== 'unknown' && (
+          <p className="mt-1 text-sm text-slate-600 dark:text-slate-300" data-testid="persist-status">
+            {t(persistence === 'persisted' ? 'persist.status.persisted' : 'persist.status.maybe')}
+          </p>
+        )}
         <div className="mt-3 grid gap-2 sm:grid-cols-3">
           <Button variant="secondary" onClick={exportFile} data-testid="export">
             {t('settings.export')}

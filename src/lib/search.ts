@@ -89,8 +89,11 @@ function bestGloss(glosses: string[], q: string, rankOf: (gloss: string, q: stri
   return best(glosses.map((g, i) => (rankOf(g, q) > 0 ? rankOf(g, q) * 100 + 9 - Math.min(i, 9) : 0)))
 }
 
+export const MAX_QUERY = 100
+
 export function search(index: SearchIndex, query: string, limit = 50): SearchResult {
-  const raw = lower(query)
+  // No entry is anywhere near this long, and converting thousands of letters to kana overflowed the stack.
+  const raw = lower(query.slice(0, MAX_QUERY))
   if (!raw) return { vocab: [], grammar: [], more: false }
   const q = strip(raw)
   // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".

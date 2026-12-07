@@ -632,7 +632,7 @@ export function scoreCheckpoint(
     sections.set(id, s)
   })
   const total = questions.length
-  const percent = total === 0 ? 0 : Math.floor((correct / total) * 100)
+  const percent = total === 0 ? 0 : Math.floor((100 * correct) / total)
   return {
     total,
     correct,
@@ -699,7 +699,7 @@ export function scorePlacement(
     byLevel.set(q.level, s)
   })
   const levels = [...byLevel].map(([level, s]) => {
-    const percent = Math.floor((s.correct / s.total) * 100)
+    const percent = Math.floor((100 * s.correct) / s.total)
     return { level, ...s, percent, passed: percent >= passMark }
   })
   const firstFail = levels.find((l) => !l.passed)

@@ -2,6 +2,7 @@ import { Component, type ErrorInfo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useT } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
+import { forgetAllResume } from '../lib/resume.ts'
 import { dayKey } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
@@ -36,11 +37,18 @@ function Fallback() {
 /** Catches a crash in a page so the layout and the learner's saved progress stay usable. */
 export class ErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
   state = { failed: false }
+  /** A test or session saved for a reload (src/lib/resume.ts) in a shape this build cannot read crashes the page
+   * again on every visit until the tab is closed: forget it and try once more, starting the page afresh. */
+  private retried = false
   static getDerivedStateFromError() {
     return { failed: true }
   }
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error(error, info.componentStack)
+    if (forgetAllResume() > 0 && !this.retried) {
+      this.retried = true
+      this.setState({ failed: false })
+    }
   }
   render() {
     return this.state.failed ? <Fallback /> : this.props.children

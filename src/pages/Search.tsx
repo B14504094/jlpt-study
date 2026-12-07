@@ -62,7 +62,7 @@ function Results({ all, query }: { all: AllData; query: string }) {
   if (!deferred.trim()) return <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
   if (result.vocab.length === 0 && result.grammar.length === 0) {
     return (
-      <p className="mt-6 text-center text-slate-600 dark:text-slate-300" data-testid="search-none">
+      <p className="mt-6 text-center text-slate-600 [overflow-wrap:anywhere] dark:text-slate-300" data-testid="search-none">
         {t('search.none', { q: deferred.trim() })}
       </p>
     )

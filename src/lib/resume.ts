@@ -50,6 +50,17 @@ export function useForgetRoute(): () => void {
   }
 }
 
+/** Forget every saved test and session in this tab; returns how many there were. Used after a crash, which saved state may have caused. */
+export function forgetAllResume(): number {
+  try {
+    const keys = Object.keys(sessionStorage).filter((k) => k.startsWith(PREFIX))
+    for (const k of keys) sessionStorage.removeItem(k)
+    return keys.length
+  } catch {
+    return 0
+  }
+}
+
 export interface Codec<T> {
   save: (value: T) => unknown
   load: (raw: unknown) => T
