@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
 import { romaji } from '../lib/kana.ts'
@@ -64,7 +65,7 @@ export function WordHead({ item, size = 'md', furigana }: { item: VocabItem; siz
       />
       {showRomaji && furigana !== 'never' && (
         <span lang="en" className="text-xs tracking-wide text-slate-600 dark:text-slate-400">
-          {romaji(item.reading)}
+          {romaji(item.reading, (PARTICLES as Record<string, number[]>)[item.id])}
         </span>
       )}
     </span>

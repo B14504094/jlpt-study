@@ -247,10 +247,12 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
   const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('drill', null)
   const choosable = KANA_GROUPS.filter((g) => g !== 'sokuon' && g !== 'choon')
 
+  const choice = { scripts: (scripts === 'both' ? ['hiragana', 'katakana'] : [scripts]) as Script[], groups, mode, size: Number(size) }
+  // Some choices have no kana at all (hiragana with only the katakana-only extended sounds): Start would open an empty session.
+  const empty = useMemo(() => buildKanaSession(choice, mulberry32(1)).length === 0, [scripts, groups, mode, size]) // eslint-disable-line react-hooks/exhaustive-deps
   const build = () => {
     const seed = randomSeed()
-    const s: Script[] = scripts === 'both' ? ['hiragana', 'katakana'] : [scripts]
-    setRun({ seed, questions: buildKanaSession({ scripts: s, groups, mode, size: Number(size) }, mulberry32(seed)) })
+    setRun({ seed, questions: buildKanaSession(choice, mulberry32(seed)) })
   }
 
   if (run) {
@@ -318,7 +320,12 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
         <p className="mb-1.5 text-sm font-semibold">{t('kana.drill.size')}</p>
         <Segmented label={t('kana.drill.size')} value={size} onChange={setSize} options={SIZES.map((s) => ({ value: s, label: s }))} />
       </div>
-      <Button onClick={build} disabled={groups.length === 0 || (mode === 'listen' && !voice)} data-testid="kana-drill-start">
+      {empty && (
+        <p className="text-sm text-amber-700 dark:text-amber-300" role="status" data-testid="kana-drill-empty">
+          {t(groups.length === 0 ? 'kana.drill.noGroup' : 'kana.drill.empty')}
+        </p>
+      )}
+      <Button onClick={build} disabled={empty || (mode === 'listen' && !voice)} data-testid="kana-drill-start">
         {t('common.start')}
       </Button>
     </Card>

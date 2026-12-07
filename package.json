@@ -20,6 +20,7 @@
     "data:check": "tsx scripts/check-batch.ts",
     "data:class": "tsx scripts/set-word-class.ts",
     "data:merge": "tsx scripts/merge.ts",
+    "data:particles": "tsx scripts/make-particles.ts",
     "icons": "tsx scripts/make-icons.ts",
     "data:kanji": "tsx scripts/import-kanji.ts",
     "data:strokes": "tsx scripts/import-strokes.ts",

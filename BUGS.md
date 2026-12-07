@@ -138,6 +138,21 @@ No critical bugs were found. All major bugs and most minor ones are fixed, each 
   - Settings shows whether storage is persistent (`src/lib/persist.ts`, `src/components/PersistTip.tsx`).
 - **Tests:** `tests/persist.test.ts` and `e2e/persist-tip.spec.ts`.
 
+### B-18 Romaji of particle は / へ / を written as spelled — minor
+- **Where:** the romaji under a word (Settings → Show romaji). The site shows no romaji for sentences.
+- **Steps to reproduce:** turn romaji on and open こんにちは (`#/word/n5-v-0714`). It showed `konnichiha`; Hepburn writes `konnichiwa`. 11 words were affected: こんにちは, こんばんは, では, それでは, または, 実は, あるいは, もしくは, ひいては, それはいけませんね, 気を付ける.
+- **Fix:**
+  - `npm run data:particles` runs the tokenizer of the furigana checks (kuromoji, IPADIC) over every word. It records where a は / へ / を is a particle, or is said わ / え / お inside a set phrase, in `src/data/particles.json`. `npm run validate` fails when that file is stale.
+  - The romaji under a word uses it: konnichiwa, jitsuwa, kiotsukeru.
+  - Search finds the word by either spelling (konnichiwa or konnichiha).
+  - Unchanged: the kana charts still write は as ha, and a typed answer must still be spelled こんにちは, not こんにちわ.
+- **Tests:** `tests/particles.test.ts` and `e2e/particles-kana-drill.spec.ts`.
+
+### B-19 The kana drill could start an empty session — minor
+- **Steps to reproduce:** in `#/kana/drill`, choose Hiragana with only the extended group, or the extended group in Type mode. Start opened an empty session.
+- **Fix:** the page builds the session for the current choices. When it is empty, Start is disabled and a message asks for another group, script or drill type (`src/pages/Kana.tsx`).
+- **Tests:** `tests/particles.test.ts` and `e2e/particles-kana-drill.spec.ts`.
+
 ## Not fixed (minor)
 
 ### B-15 Editing the address bar by hand leaves a test without asking
@@ -156,14 +171,6 @@ No critical bugs were found. All major bugs and most minor ones are fixed, each 
 ### B-17 Two tabs answering in the same millisecond lose answers
 - **Steps to reproduce:** two tabs answer 12 questions each, both inside the same event-loop turn. Only 16–17 of the 24 answers are kept.
 - **Not affected:** tabs 30 ms apart or more lost nothing, so a person cannot trigger this.
-
-### B-18 Romaji of particle は is shown as "ha"
-- **Example:** こんにちは shows `konnichiha`; Hepburn would write `konnichiwa`.
-- **Left as is:** it matches what a Japanese keyboard needs. It is a convention question, not a breakage.
-
-### B-19 The kana drill can start an empty session
-- **Steps to reproduce:** in `#/kana`, choose Hiragana with only the extended group in Type mode. The session is empty, and the page shows the "empty" text.
-- **Possible fix:** disable Start when the pool is empty.
 
 ### B-20 Calendar edge cases
 - **Day skipped by a zone:** zones that skipped a whole date (Kiritimati in 1994, Apia in 2011) can make a past streak count off by one.

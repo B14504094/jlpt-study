@@ -526,6 +526,8 @@
   "kana.done": "Kana test passed",
   "kana.drill": "Kana drill",
   "kana.drill.extendedNote": "Extended combinations exist only in katakana; choose Katakana or Both to practise them.",
+  "kana.drill.empty": "These choices have no kana to practise. Add another group, or change the script or the drill type.",
+  "kana.drill.noGroup": "Choose at least one group to practise.",
   "kana.drill.groups": "Groups",
   "kana.drill.mode": "Drill type",
   "kana.drill.size": "Questions",

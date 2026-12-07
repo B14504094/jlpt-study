@@ -1,13 +1,16 @@
 /** Search over vocabulary and grammar by kanji, kana, romaji, English or Chinese. */
 import { isKana, toHiragana, toRomaji } from 'wanakana'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import PARTICLES from '../data/particles.json'
+import { romaji } from './kana.ts'
 
 interface VocabEntry {
   item: VocabItem
   /** Written forms (headword and alternatives), without the 〜 affix marker. */
   forms: string[]
   kana: string
-  romaji: string
+  /** As spelled (konnichiha, typed with a Japanese keyboard) and, for a particle は / へ / を, as said (konnichiwa, shown on the site). */
+  romaji: string[]
   en: string[]
   zh: string[]
 }
@@ -45,7 +48,7 @@ export function buildSearchIndex(vocab: Iterable<VocabItem>, grammar: Iterable<G
       item,
       forms: [item.word, ...(item.alt ?? [])].map(strip),
       kana: hira(item.reading),
-      romaji: toRomaji(strip(item.reading)).toLowerCase(),
+      romaji: [...new Set([toRomaji(strip(item.reading)), romaji(item.reading, (PARTICLES as Record<string, number[]>)[item.id])].map((r) => r.toLowerCase()))],
       en: item.meanings.en.map((g) => lower(g).replace(/^to /, '')),
       zh: item.meanings.zhHant,
     })
@@ -111,7 +114,7 @@ export function search(index: SearchIndex, query: string, limit = 50): SearchRes
         best(e.forms.map((f) => rank(f, q))) * 100 + 40,
         rank(e.kana, kanaQuery) * 100 + 30,
         ascii ? bestGloss(e.en, rawEn, rankEnglish) + 10 : 0,
-        ascii ? rank(e.romaji, romajiQuery) * 100 : 0,
+        ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
         ascii ? 0 : bestGloss(e.zh, q, rank) + 10,
       )
       return { item: e.item, score }

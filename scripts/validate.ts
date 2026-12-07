@@ -27,6 +27,7 @@ import {
   zodProblems,
 } from './lib/checks.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
+import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   CheckpointDataSchema,
@@ -334,8 +335,13 @@ else {
   else if (!sameCounts(r.data, computeManifest())) problems.push('manifest.json: counts are stale (run npm run data:merge)')
 }
 
+// The romaji of words with a particle は / へ / を (konnichiwa), found by the tokenizer.
+if (!existsSync(PARTICLES_FILE)) problems.push('particles.json is missing (run npm run data:particles)')
+else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computeParticles(await loadTokenizer())))
+  problems.push('particles.json is stale (run npm run data:particles)')
+
 // ---------- report ----------
-const rows = LEVELS.map((level) => {
+const rows =LEVELS.map((level) => {
   const v = vocab.get(level) ?? []
   const g = grammar.get(level)
   const c = checkpoints.get(level)

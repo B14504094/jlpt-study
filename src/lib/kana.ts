@@ -80,8 +80,28 @@ const LOAN_SOUNDS: Record<string, string> = {
 }
 const LOAN_RE = /(っ?)(ふ[ぁぃぇぉゅ]|て[ぃゅ]|で[ぃゅ]|[とど]ぅ|う[ぃぇぉ]|ゔ[ぁぃぇぉ]?)(ー*)/g
 
-/** Hepburn romaji of a reading, as shown on the site. */
-export function romaji(reading: string): string {
+const PARTICLE_ROMAJI: Record<string, string> = { は: 'wa', へ: 'e', を: 'o' }
+
+/**
+ * Hepburn romaji of a reading, as shown on the site. `particles` are the positions in `reading` of a
+ * は / へ / を said as a particle (src/data/particles.json): こんにちは → konnichiwa, 気を付ける → kiotsukeru.
+ * Without them every kana is written as it is spelled, as answer checking and the kana charts need (は → ha).
+ */
+export function romaji(reading: string, particles: readonly number[] = []): string {
+  let out = ''
+  let last = 0
+  for (const at of particles) {
+    const said = PARTICLE_ROMAJI[reading[at]]
+    if (!said || at < last) continue
+    const before = spelledRomaji(reading.slice(last, at))
+    // ほんを → hon'o, not hono
+    out += before + (/n$/.test(before) && /^[aeiou]/.test(said) ? "'" : '') + said
+    last = at + 1
+  }
+  return out + spelledRomaji(reading.slice(last))
+}
+
+function spelledRomaji(reading: string): string {
   const text = reading.replace(/〜/g, '')
   // Katakana → hiragana is one character for one, so positions in `hira` are positions in `text`.
   const hira = toHiragana(text, { passRomaji: true, convertLongVowelMark: false })
