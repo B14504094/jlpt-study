@@ -7,6 +7,7 @@ import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
 import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
+import { BuildInfo } from '../components/BuildInfo.tsx'
 import { SectionTitle } from './common.tsx'
 
 function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
@@ -155,6 +156,11 @@ export function SettingsPage() {
             {message.text}
           </p>
         )}
+      </Card>
+
+      <SectionTitle>{t('build.title')}</SectionTitle>
+      <Card>
+        <BuildInfo />
       </Card>
     </div>
   )

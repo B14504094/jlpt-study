@@ -4,6 +4,7 @@ import { availableLevels, manifest } from '../data/index.ts'
 import { LEVELS } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { Card, PageHeader } from '../components/ui.tsx'
+import { BuildInfo } from '../components/BuildInfo.tsx'
 import { SectionTitle } from './common.tsx'
 
 const LINKS = [
@@ -36,6 +37,7 @@ export function AboutPage() {
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.status', { levels: availableLevels.join(', ') })}</p>
       )}
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('about.version', { date: manifest.generatedAt })}</p>
+      <BuildInfo className="mt-2" />
 
       <SectionTitle>{t('about.lists.title')}</SectionTitle>
       <Card className="space-y-2">

@@ -29,3 +29,57 @@ export function mayApplyUnasked(m: UpdateMoment): boolean {
 export function shouldRecheck(visible: boolean, sinceLastCheck: number): boolean {
   return visible && sinceLastCheck >= RECHECK_MS
 }
+
+/**
+ * What the "Check for updates" button found:
+ * - available: a new version is downloaded and waiting (the update bar shows);
+ * - downloading: a new version is still being saved for offline use after `waitMs`;
+ * - current: the site has not changed;
+ * - offline: the check (or the download) failed, usually no connection;
+ * - unsupported: no service worker (the browser does not keep an offline copy, or blocks it).
+ */
+export type UpdateCheck = 'available' | 'downloading' | 'current' | 'offline' | 'unsupported'
+
+/** The parts of a ServiceWorker / ServiceWorkerRegistration the check uses (fakes in the tests). */
+export interface WorkerLike {
+  state: string
+  addEventListener(type: 'statechange', listener: () => void): void
+  removeEventListener(type: 'statechange', listener: () => void): void
+}
+export interface RegistrationLike {
+  installing: WorkerLike | null
+  waiting: WorkerLike | null
+  update(): Promise<unknown>
+}
+
+/** How long the button waits for a new version to finish downloading before saying it is still downloading. */
+export const INSTALL_WAIT_MS = 60_000
+
+export async function runUpdateCheck(reg: RegistrationLike | undefined, waitMs = INSTALL_WAIT_MS): Promise<UpdateCheck> {
+  if (!reg) return 'unsupported'
+  if (reg.waiting) return 'available'
+  try {
+    // Fetches the service worker script again; a changed script starts installing the new version.
+    await reg.update()
+  } catch {
+    return 'offline'
+  }
+  if (reg.waiting) return 'available'
+  const sw = reg.installing
+  if (!sw) return 'current'
+  return new Promise<UpdateCheck>((resolve) => {
+    const finish = (result: UpdateCheck) => {
+      clearTimeout(timer)
+      sw.removeEventListener('statechange', onChange)
+      resolve(result)
+    }
+    const onChange = () => {
+      if (sw.state === 'installed' || sw.state === 'activating' || sw.state === 'activated') finish('available')
+      // A download that failed half-way (connection lost) discards the new version.
+      else if (sw.state === 'redundant') finish('offline')
+    }
+    const timer = setTimeout(() => finish('downloading'), waitMs)
+    sw.addEventListener('statechange', onChange)
+    onChange()
+  })
+}

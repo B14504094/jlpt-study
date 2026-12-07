@@ -1,3 +1,4 @@
+import { execSync } from 'node:child_process'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -7,8 +8,25 @@ import { lessonData } from './scripts/vite-lesson-data.ts'
 // GitHub Pages serves the site from https://<user>.github.io/jlpt-study/
 export const BASE = '/jlpt-study/'
 
+// The build's commit and time, shown in Settings and About (src/lib/version.ts). On GitHub Actions the
+// checkout is clean and GITHUB_SHA is the deployed commit; a local build with uncommitted changes gets a "+".
+const git = (args: string) => {
+  try {
+    return execSync(`git ${args}`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim()
+  } catch {
+    return ''
+  }
+}
+const commit = (process.env.GITHUB_SHA ?? git('rev-parse HEAD')).slice(0, 7)
+const dirty = !process.env.GITHUB_SHA && git('status --porcelain --untracked-files=no') !== ''
+const BUILD_COMMIT = commit ? commit + (dirty ? '+' : '') : 'dev'
+
 export default defineConfig({
   base: BASE,
+  define: {
+    __BUILD_COMMIT__: JSON.stringify(BUILD_COMMIT),
+    __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+  },
   plugins: [
     react(),
     tailwindcss(),

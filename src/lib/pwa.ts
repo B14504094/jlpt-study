@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { registerSW } from 'virtual:pwa-register'
-import { mayApplyUnasked, shouldRecheck } from './updatePolicy.ts'
+import { mayApplyUnasked, runUpdateCheck, shouldRecheck, type UpdateCheck } from './updatePolicy.ts'
 
 // Offline support. A new version is not applied in the middle of anything: reloading during a checkpoint,
 // mock exam or practice session used to restart it. Instead the app shows an "Update" bar under the header;
@@ -10,6 +10,7 @@ import { mayApplyUnasked, shouldRecheck } from './updatePolicy.ts'
 // version saved on the device.
 
 let updateSW: ((reloadPage?: boolean) => Promise<void>) | undefined
+let registration: ServiceWorkerRegistration | undefined
 let available = false
 const listeners = new Set<() => void>()
 
@@ -34,12 +35,13 @@ export function startServiceWorker(): void {
   }
   updateSW = registerSW({
     immediate: true,
-    onRegisteredSW(_url, registration) {
-      if (!registration) return
+    onRegisteredSW(_url, reg) {
+      if (!reg) return
+      registration = reg
       let lastCheck = Date.now()
       const check = () => {
         lastCheck = Date.now()
-        void registration.update().catch(() => {})
+        void reg.update().catch(() => {})
       }
       // A tab left open for days still looks for a new version once an hour,
       setInterval(check, 60 * 60 * 1000)
@@ -58,10 +60,26 @@ export function startServiceWorker(): void {
         applyUpdate()
         return
       }
-      available = true
-      for (const l of listeners) l()
+      markAvailable()
     },
   })
+}
+
+function markAvailable(): void {
+  if (available) return
+  available = true
+  for (const l of listeners) l()
+}
+
+/**
+ * The "Check for updates" button (Settings, About): looks for a new version now. When one is found and
+ * downloaded, the update bar shows, as it does for an update found by the hourly check.
+ */
+export async function checkForUpdate(): Promise<UpdateCheck> {
+  if (available) return 'available'
+  const result = await runUpdateCheck(registration)
+  if (result === 'available') markAvailable()
+  return result
 }
 
 function subscribe(listener: () => void): () => void {
