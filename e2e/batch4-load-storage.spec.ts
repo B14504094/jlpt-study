@@ -37,7 +37,9 @@ test('a grammar point of N1 loads only its own lesson', async ({ page }) => {
   await page.goto('./#/grammar/n1-g-010')
   await expect(page.locator('h1').first()).toBeVisible()
   await page.waitForLoadState('networkidle')
-  expect(js).toBeLessThan(1_500_000)
+  // December 2026: the app shell is 0.88 MB, the N1, N2 and N3 outlines (for links to grammar at other
+  // levels) 0.53 MB, the lesson 0.05 MB, so 1.50 MB in all. The whole N1 level would add another 5 MB.
+  expect(js).toBeLessThan(1_600_000)
 })
 
 test('when the browser refuses to save, a warning is shown and the page keeps working', async ({ page }) => {
