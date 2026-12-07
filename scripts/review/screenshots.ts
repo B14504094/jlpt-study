@@ -1,6 +1,7 @@
 /**
  * UI audit: screenshots of every route and state in 12 variants (width 375 / 768 / 1280 × light / dark × zh-Hant / en),
- * with automated measurements per shot, axe-core (zh-Hant, 375 px, both themes), a keyboard audit,
+ * with automated measurements per shot, axe-core (zh-Hant, 375 px, both themes; also en for the
+ * "show both languages" shots), a keyboard audit,
  * a link crawl and the text-to-speech fallback check.
  *
  * Needs the production build served at http://localhost:4319/jlpt-study/ :
@@ -488,6 +489,8 @@ simple('guide-N1', '#/guide/N1', 'test guide N1')
 simple('path-N5', '#/path/N5', 'study path N5 (no progress)')
 simple('path-N1', '#/path/N1', 'study path N1')
 simple('path-N5-progress', '#/path/N5', 'study path N5 with seeded progress', { progress: 'seeded' })
+// "Continue" names the next step with a subtitle in the other language, on a filled button (axe in both languages).
+simple('path-N5-both-languages', '#/path/N5', 'study path N5, seeded progress, "show both languages" on', { progress: 'seeded', settings: { showBoth: true } })
 simple('conjugation', '#/conjugation', 'conjugation reference')
 simple('conjugation-tables', '#/conjugation', 'conjugation reference, scrolled to the irregular-verb table', undefined, { scrollTo: '[data-testid="irregular-table"]', mode: 'viewport' })
 simple('conj-drill-setup', '#/conjugation/drill', 'conjugation drill setup (no answers yet)')
@@ -1029,9 +1032,10 @@ async function runVariant(browser: Browser, v: Variant, selected: Scene[], withA
   const file = join(dir, 'measure.json')
   const prev: VariantResult | undefined = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as VariantResult) : undefined
   const result: VariantResult = { variant: v.name, finishedAt: '', shots: prev?.shots ?? {}, errors: [], missing: [] }
-  const axeHere = withAxe && v.lang === 'zh-Hant' && v.width === 375
-
   for (const sc of selected) {
+    // axe runs at 375 px in Chinese, and also in English where "show both languages" adds a subtitle
+    // in the other language (grey on the page, white on a filled button).
+    const axeHere = withAxe && v.width === 375 && (v.lang === 'zh-Hant' || sc.setup?.settings?.showBoth === true)
     const context = await newContext(browser, v, sc.setup ?? {})
     const page = await context.newPage()
     page.setDefaultTimeout(20_000)

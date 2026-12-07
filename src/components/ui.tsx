@@ -6,9 +6,15 @@ import { ChevronLeft, SpeakerIcon } from './icons.tsx'
 
 type Variant = 'primary' | 'secondary' | 'ghost' | 'danger'
 
+/**
+ * For a control filled with a strong colour and white text: the second-language line of a Loc
+ * inside it (grey by default, nearly invisible on indigo) becomes white at 80 %. A disabled
+ * control has a light grey fill, so it keeps the default grey.
+ */
+export const ON_FILL = '[&:not(:disabled)_.loc-other]:text-white/80'
+
 const VARIANTS: Record<Variant, string> = {
-  primary:
-    'bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 disabled:bg-slate-200 disabled:text-slate-600 dark:disabled:bg-slate-700 dark:disabled:text-slate-300',
+  primary: `bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 disabled:bg-slate-200 disabled:text-slate-600 dark:disabled:bg-slate-700 dark:disabled:text-slate-300 ${ON_FILL}`,
   secondary:
     'border border-slate-300 bg-white text-slate-800 hover:bg-slate-100 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700 disabled:opacity-50',
   ghost: 'text-slate-700 hover:bg-slate-200/70 dark:text-slate-200 dark:hover:bg-slate-800 disabled:opacity-50',

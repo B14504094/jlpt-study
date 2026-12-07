@@ -56,6 +56,12 @@ interface LocProps {
   block?: boolean
 }
 
+/**
+ * Class of the second-language line. Grey suits a light or dark page; a filled control (a primary
+ * button) recolours it through `[&_.loc-other]:…`, see ON_FILL in ui.tsx.
+ */
+export const LOC_OTHER = 'loc-other'
+
 /** Meaning / explanation text in the learner's language, or both when "show both" is on. */
 export function Loc({ text, className = '', inline = false, block = false }: LocProps) {
   const lang = useLang()
@@ -68,11 +74,11 @@ export function Loc({ text, className = '', inline = false, block = false }: Loc
       <LangText lang={lang}>{value(lang)}</LangText>
       {both &&
         (inline ? (
-          <LangText lang={other} className="ml-2 text-[0.9em] text-slate-600 dark:text-slate-400">
+          <LangText lang={other} className={`${LOC_OTHER} ml-2 text-[0.9em] text-slate-600 dark:text-slate-400`}>
             {value(other)}
           </LangText>
         ) : (
-          <LangText lang={other} className="mt-1.5 block text-[0.9em] text-slate-600 dark:text-slate-300">
+          <LangText lang={other} className={`${LOC_OTHER} mt-1.5 block text-[0.9em] text-slate-600 dark:text-slate-300`}>
             {value(other)}
           </LangText>
         ))}
