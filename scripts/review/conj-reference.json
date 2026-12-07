@@ -1,0 +1,9175 @@
+[
+ {
+  "word": "買う",
+  "reading": "かう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "買います"
+   ],
+   "dict": [
+    "買う"
+   ],
+   "nai": [
+    "買わない"
+   ],
+   "nakatta": [
+    "買わなかった"
+   ],
+   "te": [
+    "買って"
+   ],
+   "ta": [
+    "買った"
+   ],
+   "potential": [
+    "買える"
+   ],
+   "volitional": [
+    "買おう"
+   ],
+   "ba": [
+    "買えば"
+   ],
+   "tara": [
+    "買ったら"
+   ],
+   "imperative": [
+    "買え"
+   ],
+   "prohibitive": [
+    "買うな"
+   ],
+   "passive": [
+    "買われる"
+   ],
+   "causative": [
+    "買わせる"
+   ],
+   "causativePassive": [
+    "買わされる",
+    "買わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かいます"
+   ],
+   "dict": [
+    "かう"
+   ],
+   "nai": [
+    "かわない"
+   ],
+   "nakatta": [
+    "かわなかった"
+   ],
+   "te": [
+    "かって"
+   ],
+   "ta": [
+    "かった"
+   ],
+   "potential": [
+    "かえる"
+   ],
+   "volitional": [
+    "かおう"
+   ],
+   "ba": [
+    "かえば"
+   ],
+   "tara": [
+    "かったら"
+   ],
+   "imperative": [
+    "かえ"
+   ],
+   "prohibitive": [
+    "かうな"
+   ],
+   "passive": [
+    "かわれる"
+   ],
+   "causative": [
+    "かわせる"
+   ],
+   "causativePassive": [
+    "かわされる",
+    "かわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "買わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "かわす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "会う",
+  "reading": "あう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "会います"
+   ],
+   "dict": [
+    "会う"
+   ],
+   "nai": [
+    "会わない"
+   ],
+   "nakatta": [
+    "会わなかった"
+   ],
+   "te": [
+    "会って"
+   ],
+   "ta": [
+    "会った"
+   ],
+   "potential": [
+    "会える"
+   ],
+   "volitional": [
+    "会おう"
+   ],
+   "ba": [
+    "会えば"
+   ],
+   "tara": [
+    "会ったら"
+   ],
+   "imperative": [
+    "会え"
+   ],
+   "prohibitive": [
+    "会うな"
+   ],
+   "passive": [
+    "会われる"
+   ],
+   "causative": [
+    "会わせる"
+   ],
+   "causativePassive": [
+    "会わされる",
+    "会わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "あいます"
+   ],
+   "dict": [
+    "あう"
+   ],
+   "nai": [
+    "あわない"
+   ],
+   "nakatta": [
+    "あわなかった"
+   ],
+   "te": [
+    "あって"
+   ],
+   "ta": [
+    "あった"
+   ],
+   "potential": [
+    "あえる"
+   ],
+   "volitional": [
+    "あおう"
+   ],
+   "ba": [
+    "あえば"
+   ],
+   "tara": [
+    "あったら"
+   ],
+   "imperative": [
+    "あえ"
+   ],
+   "prohibitive": [
+    "あうな"
+   ],
+   "passive": [
+    "あわれる"
+   ],
+   "causative": [
+    "あわせる"
+   ],
+   "causativePassive": [
+    "あわされる",
+    "あわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "会わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "あわす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "言う",
+  "reading": "いう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "言います"
+   ],
+   "dict": [
+    "言う"
+   ],
+   "nai": [
+    "言わない"
+   ],
+   "nakatta": [
+    "言わなかった"
+   ],
+   "te": [
+    "言って"
+   ],
+   "ta": [
+    "言った"
+   ],
+   "potential": [
+    "言える"
+   ],
+   "volitional": [
+    "言おう"
+   ],
+   "ba": [
+    "言えば"
+   ],
+   "tara": [
+    "言ったら"
+   ],
+   "imperative": [
+    "言え"
+   ],
+   "prohibitive": [
+    "言うな"
+   ],
+   "passive": [
+    "言われる"
+   ],
+   "causative": [
+    "言わせる"
+   ],
+   "causativePassive": [
+    "言わされる",
+    "言わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "いいます"
+   ],
+   "dict": [
+    "いう"
+   ],
+   "nai": [
+    "いわない"
+   ],
+   "nakatta": [
+    "いわなかった"
+   ],
+   "te": [
+    "いって"
+   ],
+   "ta": [
+    "いった"
+   ],
+   "potential": [
+    "いえる"
+   ],
+   "volitional": [
+    "いおう"
+   ],
+   "ba": [
+    "いえば"
+   ],
+   "tara": [
+    "いったら"
+   ],
+   "imperative": [
+    "いえ"
+   ],
+   "prohibitive": [
+    "いうな"
+   ],
+   "passive": [
+    "いわれる"
+   ],
+   "causative": [
+    "いわせる"
+   ],
+   "causativePassive": [
+    "いわされる",
+    "いわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "言わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "いわす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "追う",
+  "reading": "おう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "追います"
+   ],
+   "dict": [
+    "追う"
+   ],
+   "nai": [
+    "追わない"
+   ],
+   "nakatta": [
+    "追わなかった"
+   ],
+   "te": [
+    "追って"
+   ],
+   "ta": [
+    "追った"
+   ],
+   "potential": [
+    "追える"
+   ],
+   "volitional": [
+    "追おう"
+   ],
+   "ba": [
+    "追えば"
+   ],
+   "tara": [
+    "追ったら"
+   ],
+   "imperative": [
+    "追え"
+   ],
+   "prohibitive": [
+    "追うな"
+   ],
+   "passive": [
+    "追われる"
+   ],
+   "causative": [
+    "追わせる"
+   ],
+   "causativePassive": [
+    "追わされる",
+    "追わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "おいます"
+   ],
+   "dict": [
+    "おう"
+   ],
+   "nai": [
+    "おわない"
+   ],
+   "nakatta": [
+    "おわなかった"
+   ],
+   "te": [
+    "おって"
+   ],
+   "ta": [
+    "おった"
+   ],
+   "potential": [
+    "おえる"
+   ],
+   "volitional": [
+    "おおう"
+   ],
+   "ba": [
+    "おえば"
+   ],
+   "tara": [
+    "おったら"
+   ],
+   "imperative": [
+    "おえ"
+   ],
+   "prohibitive": [
+    "おうな"
+   ],
+   "passive": [
+    "おわれる"
+   ],
+   "causative": [
+    "おわせる"
+   ],
+   "causativePassive": [
+    "おわされる",
+    "おわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "追わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "おわす"
+   ]
+  },
+  "nullOk": [],
+  "note": "regular control for 問う / 請う: ordinary う-verbs take って, not うて"
+ },
+ {
+  "word": "問う",
+  "reading": "とう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "問います"
+   ],
+   "dict": [
+    "問う"
+   ],
+   "nai": [
+    "問わない"
+   ],
+   "nakatta": [
+    "問わなかった"
+   ],
+   "te": [
+    "問うて"
+   ],
+   "ta": [
+    "問うた"
+   ],
+   "potential": [
+    "問える"
+   ],
+   "volitional": [
+    "問おう"
+   ],
+   "ba": [
+    "問えば"
+   ],
+   "tara": [
+    "問うたら"
+   ],
+   "imperative": [
+    "問え"
+   ],
+   "prohibitive": [
+    "問うな"
+   ],
+   "passive": [
+    "問われる"
+   ],
+   "causative": [
+    "問わせる"
+   ],
+   "causativePassive": [
+    "問わされる",
+    "問わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "といます"
+   ],
+   "dict": [
+    "とう"
+   ],
+   "nai": [
+    "とわない"
+   ],
+   "nakatta": [
+    "とわなかった"
+   ],
+   "te": [
+    "とうて"
+   ],
+   "ta": [
+    "とうた"
+   ],
+   "potential": [
+    "とえる"
+   ],
+   "volitional": [
+    "とおう"
+   ],
+   "ba": [
+    "とえば"
+   ],
+   "tara": [
+    "とうたら"
+   ],
+   "imperative": [
+    "とえ"
+   ],
+   "prohibitive": [
+    "とうな"
+   ],
+   "passive": [
+    "とわれる"
+   ],
+   "causative": [
+    "とわせる"
+   ],
+   "causativePassive": [
+    "とわされる",
+    "とわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "問わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "とわす"
+   ]
+  },
+  "nullOk": [],
+  "note": "exception: て/た/たら take ウ音便 (問うて, 問うた), not 問って"
+ },
+ {
+  "word": "請う",
+  "reading": "こう",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "請います"
+   ],
+   "dict": [
+    "請う"
+   ],
+   "nai": [
+    "請わない"
+   ],
+   "nakatta": [
+    "請わなかった"
+   ],
+   "te": [
+    "請うて"
+   ],
+   "ta": [
+    "請うた"
+   ],
+   "potential": [
+    "請える"
+   ],
+   "volitional": [
+    "請おう"
+   ],
+   "ba": [
+    "請えば"
+   ],
+   "tara": [
+    "請うたら"
+   ],
+   "imperative": [
+    "請え"
+   ],
+   "prohibitive": [
+    "請うな"
+   ],
+   "passive": [
+    "請われる"
+   ],
+   "causative": [
+    "請わせる"
+   ],
+   "causativePassive": [
+    "請わされる",
+    "請わせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "こいます"
+   ],
+   "dict": [
+    "こう"
+   ],
+   "nai": [
+    "こわない"
+   ],
+   "nakatta": [
+    "こわなかった"
+   ],
+   "te": [
+    "こうて"
+   ],
+   "ta": [
+    "こうた"
+   ],
+   "potential": [
+    "こえる"
+   ],
+   "volitional": [
+    "こおう"
+   ],
+   "ba": [
+    "こえば"
+   ],
+   "tara": [
+    "こうたら"
+   ],
+   "imperative": [
+    "こえ"
+   ],
+   "prohibitive": [
+    "こうな"
+   ],
+   "passive": [
+    "こわれる"
+   ],
+   "causative": [
+    "こわせる"
+   ],
+   "causativePassive": [
+    "こわされる",
+    "こわせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "請わす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "こわす"
+   ]
+  },
+  "nullOk": [],
+  "note": "exception: 請うて, 請うた (same as 問う; also 乞う)"
+ },
+ {
+  "word": "待つ",
+  "reading": "まつ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "待ちます"
+   ],
+   "dict": [
+    "待つ"
+   ],
+   "nai": [
+    "待たない"
+   ],
+   "nakatta": [
+    "待たなかった"
+   ],
+   "te": [
+    "待って"
+   ],
+   "ta": [
+    "待った"
+   ],
+   "potential": [
+    "待てる"
+   ],
+   "volitional": [
+    "待とう"
+   ],
+   "ba": [
+    "待てば"
+   ],
+   "tara": [
+    "待ったら"
+   ],
+   "imperative": [
+    "待て"
+   ],
+   "prohibitive": [
+    "待つな"
+   ],
+   "passive": [
+    "待たれる"
+   ],
+   "causative": [
+    "待たせる"
+   ],
+   "causativePassive": [
+    "待たされる",
+    "待たせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "まちます"
+   ],
+   "dict": [
+    "まつ"
+   ],
+   "nai": [
+    "またない"
+   ],
+   "nakatta": [
+    "またなかった"
+   ],
+   "te": [
+    "まって"
+   ],
+   "ta": [
+    "まった"
+   ],
+   "potential": [
+    "まてる"
+   ],
+   "volitional": [
+    "まとう"
+   ],
+   "ba": [
+    "まてば"
+   ],
+   "tara": [
+    "まったら"
+   ],
+   "imperative": [
+    "まて"
+   ],
+   "prohibitive": [
+    "まつな"
+   ],
+   "passive": [
+    "またれる"
+   ],
+   "causative": [
+    "またせる"
+   ],
+   "causativePassive": [
+    "またされる",
+    "またせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "待たす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "またす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "持つ",
+  "reading": "もつ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "持ちます"
+   ],
+   "dict": [
+    "持つ"
+   ],
+   "nai": [
+    "持たない"
+   ],
+   "nakatta": [
+    "持たなかった"
+   ],
+   "te": [
+    "持って"
+   ],
+   "ta": [
+    "持った"
+   ],
+   "potential": [
+    "持てる"
+   ],
+   "volitional": [
+    "持とう"
+   ],
+   "ba": [
+    "持てば"
+   ],
+   "tara": [
+    "持ったら"
+   ],
+   "imperative": [
+    "持て"
+   ],
+   "prohibitive": [
+    "持つな"
+   ],
+   "passive": [
+    "持たれる"
+   ],
+   "causative": [
+    "持たせる"
+   ],
+   "causativePassive": [
+    "持たされる",
+    "持たせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "もちます"
+   ],
+   "dict": [
+    "もつ"
+   ],
+   "nai": [
+    "もたない"
+   ],
+   "nakatta": [
+    "もたなかった"
+   ],
+   "te": [
+    "もって"
+   ],
+   "ta": [
+    "もった"
+   ],
+   "potential": [
+    "もてる"
+   ],
+   "volitional": [
+    "もとう"
+   ],
+   "ba": [
+    "もてば"
+   ],
+   "tara": [
+    "もったら"
+   ],
+   "imperative": [
+    "もて"
+   ],
+   "prohibitive": [
+    "もつな"
+   ],
+   "passive": [
+    "もたれる"
+   ],
+   "causative": [
+    "もたせる"
+   ],
+   "causativePassive": [
+    "もたされる",
+    "もたせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "持たす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "もたす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "立つ",
+  "reading": "たつ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "立ちます"
+   ],
+   "dict": [
+    "立つ"
+   ],
+   "nai": [
+    "立たない"
+   ],
+   "nakatta": [
+    "立たなかった"
+   ],
+   "te": [
+    "立って"
+   ],
+   "ta": [
+    "立った"
+   ],
+   "potential": [
+    "立てる"
+   ],
+   "volitional": [
+    "立とう"
+   ],
+   "ba": [
+    "立てば"
+   ],
+   "tara": [
+    "立ったら"
+   ],
+   "imperative": [
+    "立て"
+   ],
+   "prohibitive": [
+    "立つな"
+   ],
+   "passive": [
+    "立たれる"
+   ],
+   "causative": [
+    "立たせる"
+   ],
+   "causativePassive": [
+    "立たされる",
+    "立たせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "たちます"
+   ],
+   "dict": [
+    "たつ"
+   ],
+   "nai": [
+    "たたない"
+   ],
+   "nakatta": [
+    "たたなかった"
+   ],
+   "te": [
+    "たって"
+   ],
+   "ta": [
+    "たった"
+   ],
+   "potential": [
+    "たてる"
+   ],
+   "volitional": [
+    "たとう"
+   ],
+   "ba": [
+    "たてば"
+   ],
+   "tara": [
+    "たったら"
+   ],
+   "imperative": [
+    "たて"
+   ],
+   "prohibitive": [
+    "たつな"
+   ],
+   "passive": [
+    "たたれる"
+   ],
+   "causative": [
+    "たたせる"
+   ],
+   "causativePassive": [
+    "たたされる",
+    "たたせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "立たす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "たたす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "帰る",
+  "reading": "かえる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "帰ります"
+   ],
+   "dict": [
+    "帰る"
+   ],
+   "nai": [
+    "帰らない"
+   ],
+   "nakatta": [
+    "帰らなかった"
+   ],
+   "te": [
+    "帰って"
+   ],
+   "ta": [
+    "帰った"
+   ],
+   "potential": [
+    "帰れる"
+   ],
+   "volitional": [
+    "帰ろう"
+   ],
+   "ba": [
+    "帰れば"
+   ],
+   "tara": [
+    "帰ったら"
+   ],
+   "imperative": [
+    "帰れ"
+   ],
+   "prohibitive": [
+    "帰るな"
+   ],
+   "passive": [
+    "帰られる"
+   ],
+   "causative": [
+    "帰らせる"
+   ],
+   "causativePassive": [
+    "帰らされる",
+    "帰らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かえります"
+   ],
+   "dict": [
+    "かえる"
+   ],
+   "nai": [
+    "かえらない"
+   ],
+   "nakatta": [
+    "かえらなかった"
+   ],
+   "te": [
+    "かえって"
+   ],
+   "ta": [
+    "かえった"
+   ],
+   "potential": [
+    "かえれる"
+   ],
+   "volitional": [
+    "かえろう"
+   ],
+   "ba": [
+    "かえれば"
+   ],
+   "tara": [
+    "かえったら"
+   ],
+   "imperative": [
+    "かえれ"
+   ],
+   "prohibitive": [
+    "かえるな"
+   ],
+   "passive": [
+    "かえられる"
+   ],
+   "causative": [
+    "かえらせる"
+   ],
+   "causativePassive": [
+    "かえらされる",
+    "かえらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "帰らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "かえらす"
+   ]
+  },
+  "nullOk": [],
+  "note": "looks like 一段 (-eru) but is 五段"
+ },
+ {
+  "word": "入る",
+  "reading": "はいる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "入ります"
+   ],
+   "dict": [
+    "入る"
+   ],
+   "nai": [
+    "入らない"
+   ],
+   "nakatta": [
+    "入らなかった"
+   ],
+   "te": [
+    "入って"
+   ],
+   "ta": [
+    "入った"
+   ],
+   "potential": [
+    "入れる"
+   ],
+   "volitional": [
+    "入ろう"
+   ],
+   "ba": [
+    "入れば"
+   ],
+   "tara": [
+    "入ったら"
+   ],
+   "imperative": [
+    "入れ"
+   ],
+   "prohibitive": [
+    "入るな"
+   ],
+   "passive": [
+    "入られる"
+   ],
+   "causative": [
+    "入らせる"
+   ],
+   "causativePassive": [
+    "入らされる",
+    "入らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "はいります"
+   ],
+   "dict": [
+    "はいる"
+   ],
+   "nai": [
+    "はいらない"
+   ],
+   "nakatta": [
+    "はいらなかった"
+   ],
+   "te": [
+    "はいって"
+   ],
+   "ta": [
+    "はいった"
+   ],
+   "potential": [
+    "はいれる"
+   ],
+   "volitional": [
+    "はいろう"
+   ],
+   "ba": [
+    "はいれば"
+   ],
+   "tara": [
+    "はいったら"
+   ],
+   "imperative": [
+    "はいれ"
+   ],
+   "prohibitive": [
+    "はいるな"
+   ],
+   "passive": [
+    "はいられる"
+   ],
+   "causative": [
+    "はいらせる"
+   ],
+   "causativePassive": [
+    "はいらされる",
+    "はいらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "入らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "はいらす"
+   ]
+  },
+  "nullOk": [],
+  "note": "looks like 一段 (-iru) but is 五段"
+ },
+ {
+  "word": "走る",
+  "reading": "はしる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "走ります"
+   ],
+   "dict": [
+    "走る"
+   ],
+   "nai": [
+    "走らない"
+   ],
+   "nakatta": [
+    "走らなかった"
+   ],
+   "te": [
+    "走って"
+   ],
+   "ta": [
+    "走った"
+   ],
+   "potential": [
+    "走れる"
+   ],
+   "volitional": [
+    "走ろう"
+   ],
+   "ba": [
+    "走れば"
+   ],
+   "tara": [
+    "走ったら"
+   ],
+   "imperative": [
+    "走れ"
+   ],
+   "prohibitive": [
+    "走るな"
+   ],
+   "passive": [
+    "走られる"
+   ],
+   "causative": [
+    "走らせる"
+   ],
+   "causativePassive": [
+    "走らされる",
+    "走らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "はしります"
+   ],
+   "dict": [
+    "はしる"
+   ],
+   "nai": [
+    "はしらない"
+   ],
+   "nakatta": [
+    "はしらなかった"
+   ],
+   "te": [
+    "はしって"
+   ],
+   "ta": [
+    "はしった"
+   ],
+   "potential": [
+    "はしれる"
+   ],
+   "volitional": [
+    "はしろう"
+   ],
+   "ba": [
+    "はしれば"
+   ],
+   "tara": [
+    "はしったら"
+   ],
+   "imperative": [
+    "はしれ"
+   ],
+   "prohibitive": [
+    "はしるな"
+   ],
+   "passive": [
+    "はしられる"
+   ],
+   "causative": [
+    "はしらせる"
+   ],
+   "causativePassive": [
+    "はしらされる",
+    "はしらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "走らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "はしらす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "知る",
+  "reading": "しる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "知ります"
+   ],
+   "dict": [
+    "知る"
+   ],
+   "nai": [
+    "知らない"
+   ],
+   "nakatta": [
+    "知らなかった"
+   ],
+   "te": [
+    "知って"
+   ],
+   "ta": [
+    "知った"
+   ],
+   "potential": [
+    "知れる"
+   ],
+   "volitional": [
+    "知ろう"
+   ],
+   "ba": [
+    "知れば"
+   ],
+   "tara": [
+    "知ったら"
+   ],
+   "imperative": [
+    "知れ"
+   ],
+   "prohibitive": [
+    "知るな"
+   ],
+   "passive": [
+    "知られる"
+   ],
+   "causative": [
+    "知らせる"
+   ],
+   "causativePassive": [
+    "知らされる",
+    "知らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "しります"
+   ],
+   "dict": [
+    "しる"
+   ],
+   "nai": [
+    "しらない"
+   ],
+   "nakatta": [
+    "しらなかった"
+   ],
+   "te": [
+    "しって"
+   ],
+   "ta": [
+    "しった"
+   ],
+   "potential": [
+    "しれる"
+   ],
+   "volitional": [
+    "しろう"
+   ],
+   "ba": [
+    "しれば"
+   ],
+   "tara": [
+    "しったら"
+   ],
+   "imperative": [
+    "しれ"
+   ],
+   "prohibitive": [
+    "しるな"
+   ],
+   "passive": [
+    "しられる"
+   ],
+   "causative": [
+    "しらせる"
+   ],
+   "causativePassive": [
+    "しらされる",
+    "しらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "知らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "しらす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "切る",
+  "reading": "きる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "切ります"
+   ],
+   "dict": [
+    "切る"
+   ],
+   "nai": [
+    "切らない"
+   ],
+   "nakatta": [
+    "切らなかった"
+   ],
+   "te": [
+    "切って"
+   ],
+   "ta": [
+    "切った"
+   ],
+   "potential": [
+    "切れる"
+   ],
+   "volitional": [
+    "切ろう"
+   ],
+   "ba": [
+    "切れば"
+   ],
+   "tara": [
+    "切ったら"
+   ],
+   "imperative": [
+    "切れ"
+   ],
+   "prohibitive": [
+    "切るな"
+   ],
+   "passive": [
+    "切られる"
+   ],
+   "causative": [
+    "切らせる"
+   ],
+   "causativePassive": [
+    "切らされる",
+    "切らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "きります"
+   ],
+   "dict": [
+    "きる"
+   ],
+   "nai": [
+    "きらない"
+   ],
+   "nakatta": [
+    "きらなかった"
+   ],
+   "te": [
+    "きって"
+   ],
+   "ta": [
+    "きった"
+   ],
+   "potential": [
+    "きれる"
+   ],
+   "volitional": [
+    "きろう"
+   ],
+   "ba": [
+    "きれば"
+   ],
+   "tara": [
+    "きったら"
+   ],
+   "imperative": [
+    "きれ"
+   ],
+   "prohibitive": [
+    "きるな"
+   ],
+   "passive": [
+    "きられる"
+   ],
+   "causative": [
+    "きらせる"
+   ],
+   "causativePassive": [
+    "きらされる",
+    "きらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "切らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "きらす"
+   ]
+  },
+  "nullOk": [],
+  "note": "五段 (compare 着る, 一段)"
+ },
+ {
+  "word": "作る",
+  "reading": "つくる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "作ります"
+   ],
+   "dict": [
+    "作る"
+   ],
+   "nai": [
+    "作らない"
+   ],
+   "nakatta": [
+    "作らなかった"
+   ],
+   "te": [
+    "作って"
+   ],
+   "ta": [
+    "作った"
+   ],
+   "potential": [
+    "作れる"
+   ],
+   "volitional": [
+    "作ろう"
+   ],
+   "ba": [
+    "作れば"
+   ],
+   "tara": [
+    "作ったら"
+   ],
+   "imperative": [
+    "作れ"
+   ],
+   "prohibitive": [
+    "作るな"
+   ],
+   "passive": [
+    "作られる"
+   ],
+   "causative": [
+    "作らせる"
+   ],
+   "causativePassive": [
+    "作らされる",
+    "作らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "つくります"
+   ],
+   "dict": [
+    "つくる"
+   ],
+   "nai": [
+    "つくらない"
+   ],
+   "nakatta": [
+    "つくらなかった"
+   ],
+   "te": [
+    "つくって"
+   ],
+   "ta": [
+    "つくった"
+   ],
+   "potential": [
+    "つくれる"
+   ],
+   "volitional": [
+    "つくろう"
+   ],
+   "ba": [
+    "つくれば"
+   ],
+   "tara": [
+    "つくったら"
+   ],
+   "imperative": [
+    "つくれ"
+   ],
+   "prohibitive": [
+    "つくるな"
+   ],
+   "passive": [
+    "つくられる"
+   ],
+   "causative": [
+    "つくらせる"
+   ],
+   "causativePassive": [
+    "つくらされる",
+    "つくらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "作らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "つくらす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "売る",
+  "reading": "うる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "売ります"
+   ],
+   "dict": [
+    "売る"
+   ],
+   "nai": [
+    "売らない"
+   ],
+   "nakatta": [
+    "売らなかった"
+   ],
+   "te": [
+    "売って"
+   ],
+   "ta": [
+    "売った"
+   ],
+   "potential": [
+    "売れる"
+   ],
+   "volitional": [
+    "売ろう"
+   ],
+   "ba": [
+    "売れば"
+   ],
+   "tara": [
+    "売ったら"
+   ],
+   "imperative": [
+    "売れ"
+   ],
+   "prohibitive": [
+    "売るな"
+   ],
+   "passive": [
+    "売られる"
+   ],
+   "causative": [
+    "売らせる"
+   ],
+   "causativePassive": [
+    "売らされる",
+    "売らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "うります"
+   ],
+   "dict": [
+    "うる"
+   ],
+   "nai": [
+    "うらない"
+   ],
+   "nakatta": [
+    "うらなかった"
+   ],
+   "te": [
+    "うって"
+   ],
+   "ta": [
+    "うった"
+   ],
+   "potential": [
+    "うれる"
+   ],
+   "volitional": [
+    "うろう"
+   ],
+   "ba": [
+    "うれば"
+   ],
+   "tara": [
+    "うったら"
+   ],
+   "imperative": [
+    "うれ"
+   ],
+   "prohibitive": [
+    "うるな"
+   ],
+   "passive": [
+    "うられる"
+   ],
+   "causative": [
+    "うらせる"
+   ],
+   "causativePassive": [
+    "うらされる",
+    "うらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "売らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "うらす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "蹴る",
+  "reading": "ける",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "蹴ります"
+   ],
+   "dict": [
+    "蹴る"
+   ],
+   "nai": [
+    "蹴らない"
+   ],
+   "nakatta": [
+    "蹴らなかった"
+   ],
+   "te": [
+    "蹴って"
+   ],
+   "ta": [
+    "蹴った"
+   ],
+   "potential": [
+    "蹴れる"
+   ],
+   "volitional": [
+    "蹴ろう"
+   ],
+   "ba": [
+    "蹴れば"
+   ],
+   "tara": [
+    "蹴ったら"
+   ],
+   "imperative": [
+    "蹴れ"
+   ],
+   "prohibitive": [
+    "蹴るな"
+   ],
+   "passive": [
+    "蹴られる"
+   ],
+   "causative": [
+    "蹴らせる"
+   ],
+   "causativePassive": [
+    "蹴らされる",
+    "蹴らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "けります"
+   ],
+   "dict": [
+    "ける"
+   ],
+   "nai": [
+    "けらない"
+   ],
+   "nakatta": [
+    "けらなかった"
+   ],
+   "te": [
+    "けって"
+   ],
+   "ta": [
+    "けった"
+   ],
+   "potential": [
+    "けれる"
+   ],
+   "volitional": [
+    "けろう"
+   ],
+   "ba": [
+    "ければ"
+   ],
+   "tara": [
+    "けったら"
+   ],
+   "imperative": [
+    "けれ"
+   ],
+   "prohibitive": [
+    "けるな"
+   ],
+   "passive": [
+    "けられる"
+   ],
+   "causative": [
+    "けらせる"
+   ],
+   "causativePassive": [
+    "けらされる",
+    "けらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "蹴らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "けらす"
+   ]
+  },
+  "nullOk": [],
+  "note": "五段 although it ends in -eru"
+ },
+ {
+  "word": "しゃべる",
+  "reading": "しゃべる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "しゃべります"
+   ],
+   "dict": [
+    "しゃべる"
+   ],
+   "nai": [
+    "しゃべらない"
+   ],
+   "nakatta": [
+    "しゃべらなかった"
+   ],
+   "te": [
+    "しゃべって"
+   ],
+   "ta": [
+    "しゃべった"
+   ],
+   "potential": [
+    "しゃべれる"
+   ],
+   "volitional": [
+    "しゃべろう"
+   ],
+   "ba": [
+    "しゃべれば"
+   ],
+   "tara": [
+    "しゃべったら"
+   ],
+   "imperative": [
+    "しゃべれ"
+   ],
+   "prohibitive": [
+    "しゃべるな"
+   ],
+   "passive": [
+    "しゃべられる"
+   ],
+   "causative": [
+    "しゃべらせる"
+   ],
+   "causativePassive": [
+    "しゃべらされる",
+    "しゃべらせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "しゃべります"
+   ],
+   "dict": [
+    "しゃべる"
+   ],
+   "nai": [
+    "しゃべらない"
+   ],
+   "nakatta": [
+    "しゃべらなかった"
+   ],
+   "te": [
+    "しゃべって"
+   ],
+   "ta": [
+    "しゃべった"
+   ],
+   "potential": [
+    "しゃべれる"
+   ],
+   "volitional": [
+    "しゃべろう"
+   ],
+   "ba": [
+    "しゃべれば"
+   ],
+   "tara": [
+    "しゃべったら"
+   ],
+   "imperative": [
+    "しゃべれ"
+   ],
+   "prohibitive": [
+    "しゃべるな"
+   ],
+   "passive": [
+    "しゃべられる"
+   ],
+   "causative": [
+    "しゃべらせる"
+   ],
+   "causativePassive": [
+    "しゃべらされる",
+    "しゃべらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "しゃべらす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "しゃべらす"
+   ]
+  },
+  "nullOk": [],
+  "note": "kana-only 五段 verb ending in -eru"
+ },
+ {
+  "word": "ある",
+  "reading": "ある",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "あります"
+   ],
+   "dict": [
+    "ある"
+   ],
+   "nai": [
+    "ない"
+   ],
+   "nakatta": [
+    "なかった"
+   ],
+   "te": [
+    "あって"
+   ],
+   "ta": [
+    "あった"
+   ],
+   "potential": null,
+   "volitional": [
+    "あろう"
+   ],
+   "ba": [
+    "あれば"
+   ],
+   "tara": [
+    "あったら"
+   ],
+   "imperative": [
+    "あれ"
+   ],
+   "prohibitive": [
+    "あるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "あります"
+   ],
+   "dict": [
+    "ある"
+   ],
+   "nai": [
+    "ない"
+   ],
+   "nakatta": [
+    "なかった"
+   ],
+   "te": [
+    "あって"
+   ],
+   "ta": [
+    "あった"
+   ],
+   "potential": null,
+   "volitional": [
+    "あろう"
+   ],
+   "ba": [
+    "あれば"
+   ],
+   "tara": [
+    "あったら"
+   ],
+   "imperative": [
+    "あれ"
+   ],
+   "prohibitive": [
+    "あるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "passive": [
+    "あられる"
+   ],
+   "causative": [
+    "あらせる"
+   ],
+   "causativePassive": [
+    "あらされる",
+    "あらせられる"
+   ]
+  },
+  "optionalKana": {
+   "passive": [
+    "あられる"
+   ],
+   "causative": [
+    "あらせる"
+   ],
+   "causativePassive": [
+    "あらされる",
+    "あらせられる"
+   ]
+  },
+  "nullOk": [
+   "prohibitive",
+   "imperative",
+   "volitional"
+  ],
+  "note": "exception: negative is ない / なかった (never あらない); no potential; passive and causative are not in real use"
+ },
+ {
+  "word": "要る",
+  "reading": "いる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "要ります"
+   ],
+   "dict": [
+    "要る"
+   ],
+   "nai": [
+    "要らない"
+   ],
+   "nakatta": [
+    "要らなかった"
+   ],
+   "te": [
+    "要って"
+   ],
+   "ta": [
+    "要った"
+   ],
+   "potential": null,
+   "volitional": [
+    "要ろう"
+   ],
+   "ba": [
+    "要れば"
+   ],
+   "tara": [
+    "要ったら"
+   ],
+   "imperative": [
+    "要れ"
+   ],
+   "prohibitive": [
+    "要るな"
+   ],
+   "passive": [
+    "要られる"
+   ],
+   "causative": [
+    "要らせる"
+   ],
+   "causativePassive": [
+    "要らされる",
+    "要らせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "いります"
+   ],
+   "dict": [
+    "いる"
+   ],
+   "nai": [
+    "いらない"
+   ],
+   "nakatta": [
+    "いらなかった"
+   ],
+   "te": [
+    "いって"
+   ],
+   "ta": [
+    "いった"
+   ],
+   "potential": null,
+   "volitional": [
+    "いろう"
+   ],
+   "ba": [
+    "いれば"
+   ],
+   "tara": [
+    "いったら"
+   ],
+   "imperative": [
+    "いれ"
+   ],
+   "prohibitive": [
+    "いるな"
+   ],
+   "passive": [
+    "いられる"
+   ],
+   "causative": [
+    "いらせる"
+   ],
+   "causativePassive": [
+    "いらされる",
+    "いらせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "要らす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "いらす"
+   ]
+  },
+  "nullOk": [
+   "volitional",
+   "imperative",
+   "prohibitive",
+   "passive",
+   "causative",
+   "causativePassive"
+  ],
+  "note": "五段 (compare いる/居る, 一段); a non-volitional verb: no potential, and volitional / imperative / passive / causative are not in real use"
+ },
+ {
+  "word": "わかる",
+  "reading": "わかる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "わかります"
+   ],
+   "dict": [
+    "わかる"
+   ],
+   "nai": [
+    "わからない"
+   ],
+   "nakatta": [
+    "わからなかった"
+   ],
+   "te": [
+    "わかって"
+   ],
+   "ta": [
+    "わかった"
+   ],
+   "potential": null,
+   "volitional": [
+    "わかろう"
+   ],
+   "ba": [
+    "わかれば"
+   ],
+   "tara": [
+    "わかったら"
+   ],
+   "imperative": [
+    "わかれ"
+   ],
+   "prohibitive": [
+    "わかるな"
+   ],
+   "passive": [
+    "わかられる"
+   ],
+   "causative": [
+    "わからせる"
+   ],
+   "causativePassive": [
+    "わからされる",
+    "わからせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "わかります"
+   ],
+   "dict": [
+    "わかる"
+   ],
+   "nai": [
+    "わからない"
+   ],
+   "nakatta": [
+    "わからなかった"
+   ],
+   "te": [
+    "わかって"
+   ],
+   "ta": [
+    "わかった"
+   ],
+   "potential": null,
+   "volitional": [
+    "わかろう"
+   ],
+   "ba": [
+    "わかれば"
+   ],
+   "tara": [
+    "わかったら"
+   ],
+   "imperative": [
+    "わかれ"
+   ],
+   "prohibitive": [
+    "わかるな"
+   ],
+   "passive": [
+    "わかられる"
+   ],
+   "causative": [
+    "わからせる"
+   ],
+   "causativePassive": [
+    "わからされる",
+    "わからせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "わからす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "わからす"
+   ]
+  },
+  "nullOk": [
+   "imperative",
+   "prohibitive",
+   "passive"
+  ],
+  "note": "no potential form (わかる already means 'can understand'; わかれる is not used)"
+ },
+ {
+  "word": "分かる",
+  "reading": "わかる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "分かります"
+   ],
+   "dict": [
+    "分かる"
+   ],
+   "nai": [
+    "分からない"
+   ],
+   "nakatta": [
+    "分からなかった"
+   ],
+   "te": [
+    "分かって"
+   ],
+   "ta": [
+    "分かった"
+   ],
+   "potential": null,
+   "volitional": [
+    "分かろう"
+   ],
+   "ba": [
+    "分かれば"
+   ],
+   "tara": [
+    "分かったら"
+   ],
+   "imperative": [
+    "分かれ"
+   ],
+   "prohibitive": [
+    "分かるな"
+   ],
+   "passive": [
+    "分かられる"
+   ],
+   "causative": [
+    "分からせる"
+   ],
+   "causativePassive": [
+    "分からされる",
+    "分からせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "わかります"
+   ],
+   "dict": [
+    "わかる"
+   ],
+   "nai": [
+    "わからない"
+   ],
+   "nakatta": [
+    "わからなかった"
+   ],
+   "te": [
+    "わかって"
+   ],
+   "ta": [
+    "わかった"
+   ],
+   "potential": null,
+   "volitional": [
+    "わかろう"
+   ],
+   "ba": [
+    "わかれば"
+   ],
+   "tara": [
+    "わかったら"
+   ],
+   "imperative": [
+    "わかれ"
+   ],
+   "prohibitive": [
+    "わかるな"
+   ],
+   "passive": [
+    "わかられる"
+   ],
+   "causative": [
+    "わからせる"
+   ],
+   "causativePassive": [
+    "わからされる",
+    "わからせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "分からす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "わからす"
+   ]
+  },
+  "nullOk": [
+   "imperative",
+   "prohibitive",
+   "passive"
+  ],
+  "note": "same as わかる, written with kanji"
+ },
+ {
+  "word": "いらっしゃる",
+  "reading": "いらっしゃる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "いらっしゃいます"
+   ],
+   "dict": [
+    "いらっしゃる"
+   ],
+   "nai": [
+    "いらっしゃらない"
+   ],
+   "nakatta": [
+    "いらっしゃらなかった"
+   ],
+   "te": [
+    "いらっしゃって"
+   ],
+   "ta": [
+    "いらっしゃった"
+   ],
+   "potential": [
+    "いらっしゃれる"
+   ],
+   "volitional": [
+    "いらっしゃろう"
+   ],
+   "ba": [
+    "いらっしゃれば"
+   ],
+   "tara": [
+    "いらっしゃったら"
+   ],
+   "imperative": [
+    "いらっしゃい"
+   ],
+   "prohibitive": [
+    "いらっしゃるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "いらっしゃいます"
+   ],
+   "dict": [
+    "いらっしゃる"
+   ],
+   "nai": [
+    "いらっしゃらない"
+   ],
+   "nakatta": [
+    "いらっしゃらなかった"
+   ],
+   "te": [
+    "いらっしゃって"
+   ],
+   "ta": [
+    "いらっしゃった"
+   ],
+   "potential": [
+    "いらっしゃれる"
+   ],
+   "volitional": [
+    "いらっしゃろう"
+   ],
+   "ba": [
+    "いらっしゃれば"
+   ],
+   "tara": [
+    "いらっしゃったら"
+   ],
+   "imperative": [
+    "いらっしゃい"
+   ],
+   "prohibitive": [
+    "いらっしゃるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "te": [
+    "いらして"
+   ],
+   "ta": [
+    "いらした"
+   ],
+   "tara": [
+    "いらしたら"
+   ],
+   "imperative": [
+    "いらっしゃいませ"
+   ],
+   "passive": [
+    "いらっしゃられる"
+   ],
+   "causative": [
+    "いらっしゃらせる",
+    "いらっしゃらす"
+   ],
+   "causativePassive": [
+    "いらっしゃらされる",
+    "いらっしゃらせられる"
+   ]
+  },
+  "optionalKana": {
+   "te": [
+    "いらして"
+   ],
+   "ta": [
+    "いらした"
+   ],
+   "tara": [
+    "いらしたら"
+   ],
+   "imperative": [
+    "いらっしゃいませ"
+   ],
+   "passive": [
+    "いらっしゃられる"
+   ],
+   "causative": [
+    "いらっしゃらせる",
+    "いらっしゃらす"
+   ],
+   "causativePassive": [
+    "いらっしゃらされる",
+    "いらっしゃらせられる"
+   ]
+  },
+  "nullOk": [
+   "potential",
+   "volitional",
+   "prohibitive"
+  ],
+  "note": "honorific 五段: ます-stem and imperative in い (いらっしゃいます, いらっしゃい). Passive / causative are not used."
+ },
+ {
+  "word": "くださる",
+  "reading": "くださる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "くださいます"
+   ],
+   "dict": [
+    "くださる"
+   ],
+   "nai": [
+    "くださらない"
+   ],
+   "nakatta": [
+    "くださらなかった"
+   ],
+   "te": [
+    "くださって"
+   ],
+   "ta": [
+    "くださった"
+   ],
+   "potential": [
+    "くだされる"
+   ],
+   "volitional": [
+    "くださろう"
+   ],
+   "ba": [
+    "くだされば"
+   ],
+   "tara": [
+    "くださったら"
+   ],
+   "imperative": [
+    "ください"
+   ],
+   "prohibitive": [
+    "くださるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "くださいます"
+   ],
+   "dict": [
+    "くださる"
+   ],
+   "nai": [
+    "くださらない"
+   ],
+   "nakatta": [
+    "くださらなかった"
+   ],
+   "te": [
+    "くださって"
+   ],
+   "ta": [
+    "くださった"
+   ],
+   "potential": [
+    "くだされる"
+   ],
+   "volitional": [
+    "くださろう"
+   ],
+   "ba": [
+    "くだされば"
+   ],
+   "tara": [
+    "くださったら"
+   ],
+   "imperative": [
+    "ください"
+   ],
+   "prohibitive": [
+    "くださるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "imperative": [
+    "くださいませ"
+   ],
+   "passive": [
+    "くださられる"
+   ],
+   "causative": [
+    "くださらせる",
+    "くださらす"
+   ],
+   "causativePassive": [
+    "くださらされる",
+    "くださらせられる"
+   ]
+  },
+  "optionalKana": {
+   "imperative": [
+    "くださいませ"
+   ],
+   "passive": [
+    "くださられる"
+   ],
+   "causative": [
+    "くださらせる",
+    "くださらす"
+   ],
+   "causativePassive": [
+    "くださらされる",
+    "くださらせられる"
+   ]
+  },
+  "nullOk": [
+   "potential",
+   "volitional",
+   "prohibitive"
+  ],
+  "note": "honorific 五段: くださいます, imperative ください"
+ },
+ {
+  "word": "なさる",
+  "reading": "なさる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "なさいます"
+   ],
+   "dict": [
+    "なさる"
+   ],
+   "nai": [
+    "なさらない"
+   ],
+   "nakatta": [
+    "なさらなかった"
+   ],
+   "te": [
+    "なさって"
+   ],
+   "ta": [
+    "なさった"
+   ],
+   "potential": [
+    "なされる"
+   ],
+   "volitional": [
+    "なさろう"
+   ],
+   "ba": [
+    "なされば"
+   ],
+   "tara": [
+    "なさったら"
+   ],
+   "imperative": [
+    "なさい"
+   ],
+   "prohibitive": [
+    "なさるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "なさいます"
+   ],
+   "dict": [
+    "なさる"
+   ],
+   "nai": [
+    "なさらない"
+   ],
+   "nakatta": [
+    "なさらなかった"
+   ],
+   "te": [
+    "なさって"
+   ],
+   "ta": [
+    "なさった"
+   ],
+   "potential": [
+    "なされる"
+   ],
+   "volitional": [
+    "なさろう"
+   ],
+   "ba": [
+    "なされば"
+   ],
+   "tara": [
+    "なさったら"
+   ],
+   "imperative": [
+    "なさい"
+   ],
+   "prohibitive": [
+    "なさるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "imperative": [
+    "なさいませ"
+   ],
+   "passive": [
+    "なさられる"
+   ],
+   "causative": [
+    "なさらせる",
+    "なさらす"
+   ],
+   "causativePassive": [
+    "なさらされる",
+    "なさらせられる"
+   ]
+  },
+  "optionalKana": {
+   "imperative": [
+    "なさいませ"
+   ],
+   "passive": [
+    "なさられる"
+   ],
+   "causative": [
+    "なさらせる",
+    "なさらす"
+   ],
+   "causativePassive": [
+    "なさらされる",
+    "なさらせられる"
+   ]
+  },
+  "nullOk": [
+   "potential",
+   "volitional",
+   "prohibitive"
+  ],
+  "note": "honorific 五段: なさいます, imperative なさい"
+ },
+ {
+  "word": "おっしゃる",
+  "reading": "おっしゃる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "おっしゃいます"
+   ],
+   "dict": [
+    "おっしゃる"
+   ],
+   "nai": [
+    "おっしゃらない"
+   ],
+   "nakatta": [
+    "おっしゃらなかった"
+   ],
+   "te": [
+    "おっしゃって"
+   ],
+   "ta": [
+    "おっしゃった"
+   ],
+   "potential": [
+    "おっしゃれる"
+   ],
+   "volitional": [
+    "おっしゃろう"
+   ],
+   "ba": [
+    "おっしゃれば"
+   ],
+   "tara": [
+    "おっしゃったら"
+   ],
+   "imperative": [
+    "おっしゃい"
+   ],
+   "prohibitive": [
+    "おっしゃるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "おっしゃいます"
+   ],
+   "dict": [
+    "おっしゃる"
+   ],
+   "nai": [
+    "おっしゃらない"
+   ],
+   "nakatta": [
+    "おっしゃらなかった"
+   ],
+   "te": [
+    "おっしゃって"
+   ],
+   "ta": [
+    "おっしゃった"
+   ],
+   "potential": [
+    "おっしゃれる"
+   ],
+   "volitional": [
+    "おっしゃろう"
+   ],
+   "ba": [
+    "おっしゃれば"
+   ],
+   "tara": [
+    "おっしゃったら"
+   ],
+   "imperative": [
+    "おっしゃい"
+   ],
+   "prohibitive": [
+    "おっしゃるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "imperative": [
+    "おっしゃいませ"
+   ],
+   "passive": [
+    "おっしゃられる"
+   ],
+   "causative": [
+    "おっしゃらせる",
+    "おっしゃらす"
+   ],
+   "causativePassive": [
+    "おっしゃらされる",
+    "おっしゃらせられる"
+   ]
+  },
+  "optionalKana": {
+   "imperative": [
+    "おっしゃいませ"
+   ],
+   "passive": [
+    "おっしゃられる"
+   ],
+   "causative": [
+    "おっしゃらせる",
+    "おっしゃらす"
+   ],
+   "causativePassive": [
+    "おっしゃらされる",
+    "おっしゃらせられる"
+   ]
+  },
+  "nullOk": [
+   "potential",
+   "volitional",
+   "prohibitive"
+  ],
+  "note": "honorific 五段: おっしゃいます, imperative おっしゃい"
+ },
+ {
+  "word": "ござる",
+  "reading": "ござる",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "ございます"
+   ],
+   "dict": [
+    "ござる"
+   ],
+   "nai": [
+    "ござらない"
+   ],
+   "nakatta": [
+    "ござらなかった"
+   ],
+   "te": [
+    "ござって"
+   ],
+   "ta": [
+    "ござった"
+   ],
+   "potential": null,
+   "volitional": [
+    "ござろう"
+   ],
+   "ba": [
+    "ござれば"
+   ],
+   "tara": [
+    "ござったら"
+   ],
+   "imperative": [
+    "ござれ"
+   ],
+   "prohibitive": [
+    "ござるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "ございます"
+   ],
+   "dict": [
+    "ござる"
+   ],
+   "nai": [
+    "ござらない"
+   ],
+   "nakatta": [
+    "ござらなかった"
+   ],
+   "te": [
+    "ござって"
+   ],
+   "ta": [
+    "ござった"
+   ],
+   "potential": null,
+   "volitional": [
+    "ござろう"
+   ],
+   "ba": [
+    "ござれば"
+   ],
+   "tara": [
+    "ござったら"
+   ],
+   "imperative": [
+    "ござれ"
+   ],
+   "prohibitive": [
+    "ござるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "nai": [
+    "ござらぬ",
+    "ござらん"
+   ],
+   "potential": [
+    "ござれる"
+   ],
+   "imperative": [
+    "ござい"
+   ],
+   "passive": [
+    "ござられる"
+   ],
+   "causative": [
+    "ござらせる",
+    "ござらす"
+   ],
+   "causativePassive": [
+    "ござらされる",
+    "ござらせられる"
+   ]
+  },
+  "optionalKana": {
+   "nai": [
+    "ござらぬ",
+    "ござらん"
+   ],
+   "potential": [
+    "ござれる"
+   ],
+   "imperative": [
+    "ござい"
+   ],
+   "passive": [
+    "ござられる"
+   ],
+   "causative": [
+    "ござらせる",
+    "ござらす"
+   ],
+   "causativePassive": [
+    "ござらされる",
+    "ござらせられる"
+   ]
+  },
+  "nullOk": [
+   "nai",
+   "nakatta",
+   "te",
+   "ta",
+   "volitional",
+   "ba",
+   "tara",
+   "imperative",
+   "prohibitive"
+  ],
+  "note": "honorific 五段, in modern Japanese only ございます; all other forms are archaic (samurai speech), so null is acceptable for them"
+ },
+ {
+  "word": "書く",
+  "reading": "かく",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "書きます"
+   ],
+   "dict": [
+    "書く"
+   ],
+   "nai": [
+    "書かない"
+   ],
+   "nakatta": [
+    "書かなかった"
+   ],
+   "te": [
+    "書いて"
+   ],
+   "ta": [
+    "書いた"
+   ],
+   "potential": [
+    "書ける"
+   ],
+   "volitional": [
+    "書こう"
+   ],
+   "ba": [
+    "書けば"
+   ],
+   "tara": [
+    "書いたら"
+   ],
+   "imperative": [
+    "書け"
+   ],
+   "prohibitive": [
+    "書くな"
+   ],
+   "passive": [
+    "書かれる"
+   ],
+   "causative": [
+    "書かせる"
+   ],
+   "causativePassive": [
+    "書かされる",
+    "書かせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かきます"
+   ],
+   "dict": [
+    "かく"
+   ],
+   "nai": [
+    "かかない"
+   ],
+   "nakatta": [
+    "かかなかった"
+   ],
+   "te": [
+    "かいて"
+   ],
+   "ta": [
+    "かいた"
+   ],
+   "potential": [
+    "かける"
+   ],
+   "volitional": [
+    "かこう"
+   ],
+   "ba": [
+    "かけば"
+   ],
+   "tara": [
+    "かいたら"
+   ],
+   "imperative": [
+    "かけ"
+   ],
+   "prohibitive": [
+    "かくな"
+   ],
+   "passive": [
+    "かかれる"
+   ],
+   "causative": [
+    "かかせる"
+   ],
+   "causativePassive": [
+    "かかされる",
+    "かかせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "書かす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "かかす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "聞く",
+  "reading": "きく",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "聞きます"
+   ],
+   "dict": [
+    "聞く"
+   ],
+   "nai": [
+    "聞かない"
+   ],
+   "nakatta": [
+    "聞かなかった"
+   ],
+   "te": [
+    "聞いて"
+   ],
+   "ta": [
+    "聞いた"
+   ],
+   "potential": [
+    "聞ける"
+   ],
+   "volitional": [
+    "聞こう"
+   ],
+   "ba": [
+    "聞けば"
+   ],
+   "tara": [
+    "聞いたら"
+   ],
+   "imperative": [
+    "聞け"
+   ],
+   "prohibitive": [
+    "聞くな"
+   ],
+   "passive": [
+    "聞かれる"
+   ],
+   "causative": [
+    "聞かせる"
+   ],
+   "causativePassive": [
+    "聞かされる",
+    "聞かせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "ききます"
+   ],
+   "dict": [
+    "きく"
+   ],
+   "nai": [
+    "きかない"
+   ],
+   "nakatta": [
+    "きかなかった"
+   ],
+   "te": [
+    "きいて"
+   ],
+   "ta": [
+    "きいた"
+   ],
+   "potential": [
+    "きける"
+   ],
+   "volitional": [
+    "きこう"
+   ],
+   "ba": [
+    "きけば"
+   ],
+   "tara": [
+    "きいたら"
+   ],
+   "imperative": [
+    "きけ"
+   ],
+   "prohibitive": [
+    "きくな"
+   ],
+   "passive": [
+    "きかれる"
+   ],
+   "causative": [
+    "きかせる"
+   ],
+   "causativePassive": [
+    "きかされる",
+    "きかせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "聞かす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "きかす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "歩く",
+  "reading": "あるく",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "歩きます"
+   ],
+   "dict": [
+    "歩く"
+   ],
+   "nai": [
+    "歩かない"
+   ],
+   "nakatta": [
+    "歩かなかった"
+   ],
+   "te": [
+    "歩いて"
+   ],
+   "ta": [
+    "歩いた"
+   ],
+   "potential": [
+    "歩ける"
+   ],
+   "volitional": [
+    "歩こう"
+   ],
+   "ba": [
+    "歩けば"
+   ],
+   "tara": [
+    "歩いたら"
+   ],
+   "imperative": [
+    "歩け"
+   ],
+   "prohibitive": [
+    "歩くな"
+   ],
+   "passive": [
+    "歩かれる"
+   ],
+   "causative": [
+    "歩かせる"
+   ],
+   "causativePassive": [
+    "歩かされる",
+    "歩かせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "あるきます"
+   ],
+   "dict": [
+    "あるく"
+   ],
+   "nai": [
+    "あるかない"
+   ],
+   "nakatta": [
+    "あるかなかった"
+   ],
+   "te": [
+    "あるいて"
+   ],
+   "ta": [
+    "あるいた"
+   ],
+   "potential": [
+    "あるける"
+   ],
+   "volitional": [
+    "あるこう"
+   ],
+   "ba": [
+    "あるけば"
+   ],
+   "tara": [
+    "あるいたら"
+   ],
+   "imperative": [
+    "あるけ"
+   ],
+   "prohibitive": [
+    "あるくな"
+   ],
+   "passive": [
+    "あるかれる"
+   ],
+   "causative": [
+    "あるかせる"
+   ],
+   "causativePassive": [
+    "あるかされる",
+    "あるかせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "歩かす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "あるかす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "行く",
+  "reading": "いく",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "行きます"
+   ],
+   "dict": [
+    "行く"
+   ],
+   "nai": [
+    "行かない"
+   ],
+   "nakatta": [
+    "行かなかった"
+   ],
+   "te": [
+    "行って"
+   ],
+   "ta": [
+    "行った"
+   ],
+   "potential": [
+    "行ける"
+   ],
+   "volitional": [
+    "行こう"
+   ],
+   "ba": [
+    "行けば"
+   ],
+   "tara": [
+    "行ったら"
+   ],
+   "imperative": [
+    "行け"
+   ],
+   "prohibitive": [
+    "行くな"
+   ],
+   "passive": [
+    "行かれる"
+   ],
+   "causative": [
+    "行かせる"
+   ],
+   "causativePassive": [
+    "行かされる",
+    "行かせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "いきます"
+   ],
+   "dict": [
+    "いく"
+   ],
+   "nai": [
+    "いかない"
+   ],
+   "nakatta": [
+    "いかなかった"
+   ],
+   "te": [
+    "いって"
+   ],
+   "ta": [
+    "いった"
+   ],
+   "potential": [
+    "いける"
+   ],
+   "volitional": [
+    "いこう"
+   ],
+   "ba": [
+    "いけば"
+   ],
+   "tara": [
+    "いったら"
+   ],
+   "imperative": [
+    "いけ"
+   ],
+   "prohibitive": [
+    "いくな"
+   ],
+   "passive": [
+    "いかれる"
+   ],
+   "causative": [
+    "いかせる"
+   ],
+   "causativePassive": [
+    "いかされる",
+    "いかせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "行かれる"
+   ],
+   "causative": [
+    "行かす"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "いかれる"
+   ],
+   "causative": [
+    "いかす"
+   ]
+  },
+  "nullOk": [],
+  "note": "exception: て/た/たら are 行って, 行った, 行ったら (not 行いて)"
+ },
+ {
+  "word": "連れて行く",
+  "reading": "つれていく",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "連れて行きます"
+   ],
+   "dict": [
+    "連れて行く"
+   ],
+   "nai": [
+    "連れて行かない"
+   ],
+   "nakatta": [
+    "連れて行かなかった"
+   ],
+   "te": [
+    "連れて行って"
+   ],
+   "ta": [
+    "連れて行った"
+   ],
+   "potential": [
+    "連れて行ける"
+   ],
+   "volitional": [
+    "連れて行こう"
+   ],
+   "ba": [
+    "連れて行けば"
+   ],
+   "tara": [
+    "連れて行ったら"
+   ],
+   "imperative": [
+    "連れて行け"
+   ],
+   "prohibitive": [
+    "連れて行くな"
+   ],
+   "passive": [
+    "連れて行かれる"
+   ],
+   "causative": [
+    "連れて行かせる"
+   ],
+   "causativePassive": [
+    "連れて行かされる",
+    "連れて行かせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "つれていきます"
+   ],
+   "dict": [
+    "つれていく"
+   ],
+   "nai": [
+    "つれていかない"
+   ],
+   "nakatta": [
+    "つれていかなかった"
+   ],
+   "te": [
+    "つれていって"
+   ],
+   "ta": [
+    "つれていった"
+   ],
+   "potential": [
+    "つれていける"
+   ],
+   "volitional": [
+    "つれていこう"
+   ],
+   "ba": [
+    "つれていけば"
+   ],
+   "tara": [
+    "つれていったら"
+   ],
+   "imperative": [
+    "つれていけ"
+   ],
+   "prohibitive": [
+    "つれていくな"
+   ],
+   "passive": [
+    "つれていかれる"
+   ],
+   "causative": [
+    "つれていかせる"
+   ],
+   "causativePassive": [
+    "つれていかされる",
+    "つれていかせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "連れて行かれる"
+   ],
+   "causative": [
+    "連れて行かす"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "つれていかれる"
+   ],
+   "causative": [
+    "つれていかす"
+   ]
+  },
+  "nullOk": [],
+  "note": "compound of 行く keeps the 行って exception (not in the vocabulary; tests how general the engine is)"
+ },
+ {
+  "word": "泳ぐ",
+  "reading": "およぐ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "泳ぎます"
+   ],
+   "dict": [
+    "泳ぐ"
+   ],
+   "nai": [
+    "泳がない"
+   ],
+   "nakatta": [
+    "泳がなかった"
+   ],
+   "te": [
+    "泳いで"
+   ],
+   "ta": [
+    "泳いだ"
+   ],
+   "potential": [
+    "泳げる"
+   ],
+   "volitional": [
+    "泳ごう"
+   ],
+   "ba": [
+    "泳げば"
+   ],
+   "tara": [
+    "泳いだら"
+   ],
+   "imperative": [
+    "泳げ"
+   ],
+   "prohibitive": [
+    "泳ぐな"
+   ],
+   "passive": [
+    "泳がれる"
+   ],
+   "causative": [
+    "泳がせる"
+   ],
+   "causativePassive": [
+    "泳がされる",
+    "泳がせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "およぎます"
+   ],
+   "dict": [
+    "およぐ"
+   ],
+   "nai": [
+    "およがない"
+   ],
+   "nakatta": [
+    "およがなかった"
+   ],
+   "te": [
+    "およいで"
+   ],
+   "ta": [
+    "およいだ"
+   ],
+   "potential": [
+    "およげる"
+   ],
+   "volitional": [
+    "およごう"
+   ],
+   "ba": [
+    "およげば"
+   ],
+   "tara": [
+    "およいだら"
+   ],
+   "imperative": [
+    "およげ"
+   ],
+   "prohibitive": [
+    "およぐな"
+   ],
+   "passive": [
+    "およがれる"
+   ],
+   "causative": [
+    "およがせる"
+   ],
+   "causativePassive": [
+    "およがされる",
+    "およがせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "泳がす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "およがす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "急ぐ",
+  "reading": "いそぐ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "急ぎます"
+   ],
+   "dict": [
+    "急ぐ"
+   ],
+   "nai": [
+    "急がない"
+   ],
+   "nakatta": [
+    "急がなかった"
+   ],
+   "te": [
+    "急いで"
+   ],
+   "ta": [
+    "急いだ"
+   ],
+   "potential": [
+    "急げる"
+   ],
+   "volitional": [
+    "急ごう"
+   ],
+   "ba": [
+    "急げば"
+   ],
+   "tara": [
+    "急いだら"
+   ],
+   "imperative": [
+    "急げ"
+   ],
+   "prohibitive": [
+    "急ぐな"
+   ],
+   "passive": [
+    "急がれる"
+   ],
+   "causative": [
+    "急がせる"
+   ],
+   "causativePassive": [
+    "急がされる",
+    "急がせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "いそぎます"
+   ],
+   "dict": [
+    "いそぐ"
+   ],
+   "nai": [
+    "いそがない"
+   ],
+   "nakatta": [
+    "いそがなかった"
+   ],
+   "te": [
+    "いそいで"
+   ],
+   "ta": [
+    "いそいだ"
+   ],
+   "potential": [
+    "いそげる"
+   ],
+   "volitional": [
+    "いそごう"
+   ],
+   "ba": [
+    "いそげば"
+   ],
+   "tara": [
+    "いそいだら"
+   ],
+   "imperative": [
+    "いそげ"
+   ],
+   "prohibitive": [
+    "いそぐな"
+   ],
+   "passive": [
+    "いそがれる"
+   ],
+   "causative": [
+    "いそがせる"
+   ],
+   "causativePassive": [
+    "いそがされる",
+    "いそがせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "急がす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "いそがす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "話す",
+  "reading": "はなす",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "話します"
+   ],
+   "dict": [
+    "話す"
+   ],
+   "nai": [
+    "話さない"
+   ],
+   "nakatta": [
+    "話さなかった"
+   ],
+   "te": [
+    "話して"
+   ],
+   "ta": [
+    "話した"
+   ],
+   "potential": [
+    "話せる"
+   ],
+   "volitional": [
+    "話そう"
+   ],
+   "ba": [
+    "話せば"
+   ],
+   "tara": [
+    "話したら"
+   ],
+   "imperative": [
+    "話せ"
+   ],
+   "prohibitive": [
+    "話すな"
+   ],
+   "passive": [
+    "話される"
+   ],
+   "causative": [
+    "話させる"
+   ],
+   "causativePassive": [
+    "話させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "はなします"
+   ],
+   "dict": [
+    "はなす"
+   ],
+   "nai": [
+    "はなさない"
+   ],
+   "nakatta": [
+    "はなさなかった"
+   ],
+   "te": [
+    "はなして"
+   ],
+   "ta": [
+    "はなした"
+   ],
+   "potential": [
+    "はなせる"
+   ],
+   "volitional": [
+    "はなそう"
+   ],
+   "ba": [
+    "はなせば"
+   ],
+   "tara": [
+    "はなしたら"
+   ],
+   "imperative": [
+    "はなせ"
+   ],
+   "prohibitive": [
+    "はなすな"
+   ],
+   "passive": [
+    "はなされる"
+   ],
+   "causative": [
+    "はなさせる"
+   ],
+   "causativePassive": [
+    "はなさせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "話さす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "はなさす"
+   ]
+  },
+  "nullOk": [],
+  "note": "す-verbs have only the long causative-passive (話させられる); 話さされる is not accepted"
+ },
+ {
+  "word": "貸す",
+  "reading": "かす",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "貸します"
+   ],
+   "dict": [
+    "貸す"
+   ],
+   "nai": [
+    "貸さない"
+   ],
+   "nakatta": [
+    "貸さなかった"
+   ],
+   "te": [
+    "貸して"
+   ],
+   "ta": [
+    "貸した"
+   ],
+   "potential": [
+    "貸せる"
+   ],
+   "volitional": [
+    "貸そう"
+   ],
+   "ba": [
+    "貸せば"
+   ],
+   "tara": [
+    "貸したら"
+   ],
+   "imperative": [
+    "貸せ"
+   ],
+   "prohibitive": [
+    "貸すな"
+   ],
+   "passive": [
+    "貸される"
+   ],
+   "causative": [
+    "貸させる"
+   ],
+   "causativePassive": [
+    "貸させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かします"
+   ],
+   "dict": [
+    "かす"
+   ],
+   "nai": [
+    "かさない"
+   ],
+   "nakatta": [
+    "かさなかった"
+   ],
+   "te": [
+    "かして"
+   ],
+   "ta": [
+    "かした"
+   ],
+   "potential": [
+    "かせる"
+   ],
+   "volitional": [
+    "かそう"
+   ],
+   "ba": [
+    "かせば"
+   ],
+   "tara": [
+    "かしたら"
+   ],
+   "imperative": [
+    "かせ"
+   ],
+   "prohibitive": [
+    "かすな"
+   ],
+   "passive": [
+    "かされる"
+   ],
+   "causative": [
+    "かさせる"
+   ],
+   "causativePassive": [
+    "かさせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "貸さす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "かさす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "死ぬ",
+  "reading": "しぬ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "死にます"
+   ],
+   "dict": [
+    "死ぬ"
+   ],
+   "nai": [
+    "死なない"
+   ],
+   "nakatta": [
+    "死ななかった"
+   ],
+   "te": [
+    "死んで"
+   ],
+   "ta": [
+    "死んだ"
+   ],
+   "potential": [
+    "死ねる"
+   ],
+   "volitional": [
+    "死のう"
+   ],
+   "ba": [
+    "死ねば"
+   ],
+   "tara": [
+    "死んだら"
+   ],
+   "imperative": [
+    "死ね"
+   ],
+   "prohibitive": [
+    "死ぬな"
+   ],
+   "passive": [
+    "死なれる"
+   ],
+   "causative": [
+    "死なせる"
+   ],
+   "causativePassive": [
+    "死なされる",
+    "死なせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "しにます"
+   ],
+   "dict": [
+    "しぬ"
+   ],
+   "nai": [
+    "しなない"
+   ],
+   "nakatta": [
+    "しななかった"
+   ],
+   "te": [
+    "しんで"
+   ],
+   "ta": [
+    "しんだ"
+   ],
+   "potential": [
+    "しねる"
+   ],
+   "volitional": [
+    "しのう"
+   ],
+   "ba": [
+    "しねば"
+   ],
+   "tara": [
+    "しんだら"
+   ],
+   "imperative": [
+    "しね"
+   ],
+   "prohibitive": [
+    "しぬな"
+   ],
+   "passive": [
+    "しなれる"
+   ],
+   "causative": [
+    "しなせる"
+   ],
+   "causativePassive": [
+    "しなされる",
+    "しなせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "死なす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "しなす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "遊ぶ",
+  "reading": "あそぶ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "遊びます"
+   ],
+   "dict": [
+    "遊ぶ"
+   ],
+   "nai": [
+    "遊ばない"
+   ],
+   "nakatta": [
+    "遊ばなかった"
+   ],
+   "te": [
+    "遊んで"
+   ],
+   "ta": [
+    "遊んだ"
+   ],
+   "potential": [
+    "遊べる"
+   ],
+   "volitional": [
+    "遊ぼう"
+   ],
+   "ba": [
+    "遊べば"
+   ],
+   "tara": [
+    "遊んだら"
+   ],
+   "imperative": [
+    "遊べ"
+   ],
+   "prohibitive": [
+    "遊ぶな"
+   ],
+   "passive": [
+    "遊ばれる"
+   ],
+   "causative": [
+    "遊ばせる"
+   ],
+   "causativePassive": [
+    "遊ばされる",
+    "遊ばせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "あそびます"
+   ],
+   "dict": [
+    "あそぶ"
+   ],
+   "nai": [
+    "あそばない"
+   ],
+   "nakatta": [
+    "あそばなかった"
+   ],
+   "te": [
+    "あそんで"
+   ],
+   "ta": [
+    "あそんだ"
+   ],
+   "potential": [
+    "あそべる"
+   ],
+   "volitional": [
+    "あそぼう"
+   ],
+   "ba": [
+    "あそべば"
+   ],
+   "tara": [
+    "あそんだら"
+   ],
+   "imperative": [
+    "あそべ"
+   ],
+   "prohibitive": [
+    "あそぶな"
+   ],
+   "passive": [
+    "あそばれる"
+   ],
+   "causative": [
+    "あそばせる"
+   ],
+   "causativePassive": [
+    "あそばされる",
+    "あそばせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "遊ばす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "あそばす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "呼ぶ",
+  "reading": "よぶ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "呼びます"
+   ],
+   "dict": [
+    "呼ぶ"
+   ],
+   "nai": [
+    "呼ばない"
+   ],
+   "nakatta": [
+    "呼ばなかった"
+   ],
+   "te": [
+    "呼んで"
+   ],
+   "ta": [
+    "呼んだ"
+   ],
+   "potential": [
+    "呼べる"
+   ],
+   "volitional": [
+    "呼ぼう"
+   ],
+   "ba": [
+    "呼べば"
+   ],
+   "tara": [
+    "呼んだら"
+   ],
+   "imperative": [
+    "呼べ"
+   ],
+   "prohibitive": [
+    "呼ぶな"
+   ],
+   "passive": [
+    "呼ばれる"
+   ],
+   "causative": [
+    "呼ばせる"
+   ],
+   "causativePassive": [
+    "呼ばされる",
+    "呼ばせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "よびます"
+   ],
+   "dict": [
+    "よぶ"
+   ],
+   "nai": [
+    "よばない"
+   ],
+   "nakatta": [
+    "よばなかった"
+   ],
+   "te": [
+    "よんで"
+   ],
+   "ta": [
+    "よんだ"
+   ],
+   "potential": [
+    "よべる"
+   ],
+   "volitional": [
+    "よぼう"
+   ],
+   "ba": [
+    "よべば"
+   ],
+   "tara": [
+    "よんだら"
+   ],
+   "imperative": [
+    "よべ"
+   ],
+   "prohibitive": [
+    "よぶな"
+   ],
+   "passive": [
+    "よばれる"
+   ],
+   "causative": [
+    "よばせる"
+   ],
+   "causativePassive": [
+    "よばされる",
+    "よばせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "呼ばす"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "よばす"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "飲む",
+  "reading": "のむ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "飲みます"
+   ],
+   "dict": [
+    "飲む"
+   ],
+   "nai": [
+    "飲まない"
+   ],
+   "nakatta": [
+    "飲まなかった"
+   ],
+   "te": [
+    "飲んで"
+   ],
+   "ta": [
+    "飲んだ"
+   ],
+   "potential": [
+    "飲める"
+   ],
+   "volitional": [
+    "飲もう"
+   ],
+   "ba": [
+    "飲めば"
+   ],
+   "tara": [
+    "飲んだら"
+   ],
+   "imperative": [
+    "飲め"
+   ],
+   "prohibitive": [
+    "飲むな"
+   ],
+   "passive": [
+    "飲まれる"
+   ],
+   "causative": [
+    "飲ませる"
+   ],
+   "causativePassive": [
+    "飲まされる",
+    "飲ませられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "のみます"
+   ],
+   "dict": [
+    "のむ"
+   ],
+   "nai": [
+    "のまない"
+   ],
+   "nakatta": [
+    "のまなかった"
+   ],
+   "te": [
+    "のんで"
+   ],
+   "ta": [
+    "のんだ"
+   ],
+   "potential": [
+    "のめる"
+   ],
+   "volitional": [
+    "のもう"
+   ],
+   "ba": [
+    "のめば"
+   ],
+   "tara": [
+    "のんだら"
+   ],
+   "imperative": [
+    "のめ"
+   ],
+   "prohibitive": [
+    "のむな"
+   ],
+   "passive": [
+    "のまれる"
+   ],
+   "causative": [
+    "のませる"
+   ],
+   "causativePassive": [
+    "のまされる",
+    "のませられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "飲ます"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "のます"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "読む",
+  "reading": "よむ",
+  "group": 1,
+  "forms": {
+   "masu": [
+    "読みます"
+   ],
+   "dict": [
+    "読む"
+   ],
+   "nai": [
+    "読まない"
+   ],
+   "nakatta": [
+    "読まなかった"
+   ],
+   "te": [
+    "読んで"
+   ],
+   "ta": [
+    "読んだ"
+   ],
+   "potential": [
+    "読める"
+   ],
+   "volitional": [
+    "読もう"
+   ],
+   "ba": [
+    "読めば"
+   ],
+   "tara": [
+    "読んだら"
+   ],
+   "imperative": [
+    "読め"
+   ],
+   "prohibitive": [
+    "読むな"
+   ],
+   "passive": [
+    "読まれる"
+   ],
+   "causative": [
+    "読ませる"
+   ],
+   "causativePassive": [
+    "読まされる",
+    "読ませられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "よみます"
+   ],
+   "dict": [
+    "よむ"
+   ],
+   "nai": [
+    "よまない"
+   ],
+   "nakatta": [
+    "よまなかった"
+   ],
+   "te": [
+    "よんで"
+   ],
+   "ta": [
+    "よんだ"
+   ],
+   "potential": [
+    "よめる"
+   ],
+   "volitional": [
+    "よもう"
+   ],
+   "ba": [
+    "よめば"
+   ],
+   "tara": [
+    "よんだら"
+   ],
+   "imperative": [
+    "よめ"
+   ],
+   "prohibitive": [
+    "よむな"
+   ],
+   "passive": [
+    "よまれる"
+   ],
+   "causative": [
+    "よませる"
+   ],
+   "causativePassive": [
+    "よまされる",
+    "よませられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "読ます"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "よます"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "食べる",
+  "reading": "たべる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "食べます"
+   ],
+   "dict": [
+    "食べる"
+   ],
+   "nai": [
+    "食べない"
+   ],
+   "nakatta": [
+    "食べなかった"
+   ],
+   "te": [
+    "食べて"
+   ],
+   "ta": [
+    "食べた"
+   ],
+   "potential": [
+    "食べられる"
+   ],
+   "volitional": [
+    "食べよう"
+   ],
+   "ba": [
+    "食べれば"
+   ],
+   "tara": [
+    "食べたら"
+   ],
+   "imperative": [
+    "食べろ",
+    "食べよ"
+   ],
+   "prohibitive": [
+    "食べるな"
+   ],
+   "passive": [
+    "食べられる"
+   ],
+   "causative": [
+    "食べさせる"
+   ],
+   "causativePassive": [
+    "食べさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "たべます"
+   ],
+   "dict": [
+    "たべる"
+   ],
+   "nai": [
+    "たべない"
+   ],
+   "nakatta": [
+    "たべなかった"
+   ],
+   "te": [
+    "たべて"
+   ],
+   "ta": [
+    "たべた"
+   ],
+   "potential": [
+    "たべられる"
+   ],
+   "volitional": [
+    "たべよう"
+   ],
+   "ba": [
+    "たべれば"
+   ],
+   "tara": [
+    "たべたら"
+   ],
+   "imperative": [
+    "たべろ",
+    "たべよ"
+   ],
+   "prohibitive": [
+    "たべるな"
+   ],
+   "passive": [
+    "たべられる"
+   ],
+   "causative": [
+    "たべさせる"
+   ],
+   "causativePassive": [
+    "たべさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "食べれる"
+   ],
+   "causative": [
+    "食べさす"
+   ],
+   "causativePassive": [
+    "食べさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "たべれる"
+   ],
+   "causative": [
+    "たべさす"
+   ],
+   "causativePassive": [
+    "たべさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "ら抜き 食べれる is colloquial (optional, never the standard answer)"
+ },
+ {
+  "word": "見る",
+  "reading": "みる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "見ます"
+   ],
+   "dict": [
+    "見る"
+   ],
+   "nai": [
+    "見ない"
+   ],
+   "nakatta": [
+    "見なかった"
+   ],
+   "te": [
+    "見て"
+   ],
+   "ta": [
+    "見た"
+   ],
+   "potential": [
+    "見られる"
+   ],
+   "volitional": [
+    "見よう"
+   ],
+   "ba": [
+    "見れば"
+   ],
+   "tara": [
+    "見たら"
+   ],
+   "imperative": [
+    "見ろ",
+    "見よ"
+   ],
+   "prohibitive": [
+    "見るな"
+   ],
+   "passive": [
+    "見られる"
+   ],
+   "causative": [
+    "見させる"
+   ],
+   "causativePassive": [
+    "見させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "みます"
+   ],
+   "dict": [
+    "みる"
+   ],
+   "nai": [
+    "みない"
+   ],
+   "nakatta": [
+    "みなかった"
+   ],
+   "te": [
+    "みて"
+   ],
+   "ta": [
+    "みた"
+   ],
+   "potential": [
+    "みられる"
+   ],
+   "volitional": [
+    "みよう"
+   ],
+   "ba": [
+    "みれば"
+   ],
+   "tara": [
+    "みたら"
+   ],
+   "imperative": [
+    "みろ",
+    "みよ"
+   ],
+   "prohibitive": [
+    "みるな"
+   ],
+   "passive": [
+    "みられる"
+   ],
+   "causative": [
+    "みさせる"
+   ],
+   "causativePassive": [
+    "みさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "見れる"
+   ],
+   "causative": [
+    "見さす"
+   ],
+   "causativePassive": [
+    "見さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "みれる"
+   ],
+   "causative": [
+    "みさす"
+   ],
+   "causativePassive": [
+    "みさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "起きる",
+  "reading": "おきる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "起きます"
+   ],
+   "dict": [
+    "起きる"
+   ],
+   "nai": [
+    "起きない"
+   ],
+   "nakatta": [
+    "起きなかった"
+   ],
+   "te": [
+    "起きて"
+   ],
+   "ta": [
+    "起きた"
+   ],
+   "potential": [
+    "起きられる"
+   ],
+   "volitional": [
+    "起きよう"
+   ],
+   "ba": [
+    "起きれば"
+   ],
+   "tara": [
+    "起きたら"
+   ],
+   "imperative": [
+    "起きろ",
+    "起きよ"
+   ],
+   "prohibitive": [
+    "起きるな"
+   ],
+   "passive": [
+    "起きられる"
+   ],
+   "causative": [
+    "起きさせる"
+   ],
+   "causativePassive": [
+    "起きさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "おきます"
+   ],
+   "dict": [
+    "おきる"
+   ],
+   "nai": [
+    "おきない"
+   ],
+   "nakatta": [
+    "おきなかった"
+   ],
+   "te": [
+    "おきて"
+   ],
+   "ta": [
+    "おきた"
+   ],
+   "potential": [
+    "おきられる"
+   ],
+   "volitional": [
+    "おきよう"
+   ],
+   "ba": [
+    "おきれば"
+   ],
+   "tara": [
+    "おきたら"
+   ],
+   "imperative": [
+    "おきろ",
+    "おきよ"
+   ],
+   "prohibitive": [
+    "おきるな"
+   ],
+   "passive": [
+    "おきられる"
+   ],
+   "causative": [
+    "おきさせる"
+   ],
+   "causativePassive": [
+    "おきさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "起きれる"
+   ],
+   "causative": [
+    "起きさす"
+   ],
+   "causativePassive": [
+    "起きさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "おきれる"
+   ],
+   "causative": [
+    "おきさす"
+   ],
+   "causativePassive": [
+    "おきさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "寝る",
+  "reading": "ねる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "寝ます"
+   ],
+   "dict": [
+    "寝る"
+   ],
+   "nai": [
+    "寝ない"
+   ],
+   "nakatta": [
+    "寝なかった"
+   ],
+   "te": [
+    "寝て"
+   ],
+   "ta": [
+    "寝た"
+   ],
+   "potential": [
+    "寝られる"
+   ],
+   "volitional": [
+    "寝よう"
+   ],
+   "ba": [
+    "寝れば"
+   ],
+   "tara": [
+    "寝たら"
+   ],
+   "imperative": [
+    "寝ろ",
+    "寝よ"
+   ],
+   "prohibitive": [
+    "寝るな"
+   ],
+   "passive": [
+    "寝られる"
+   ],
+   "causative": [
+    "寝させる"
+   ],
+   "causativePassive": [
+    "寝させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "ねます"
+   ],
+   "dict": [
+    "ねる"
+   ],
+   "nai": [
+    "ねない"
+   ],
+   "nakatta": [
+    "ねなかった"
+   ],
+   "te": [
+    "ねて"
+   ],
+   "ta": [
+    "ねた"
+   ],
+   "potential": [
+    "ねられる"
+   ],
+   "volitional": [
+    "ねよう"
+   ],
+   "ba": [
+    "ねれば"
+   ],
+   "tara": [
+    "ねたら"
+   ],
+   "imperative": [
+    "ねろ",
+    "ねよ"
+   ],
+   "prohibitive": [
+    "ねるな"
+   ],
+   "passive": [
+    "ねられる"
+   ],
+   "causative": [
+    "ねさせる"
+   ],
+   "causativePassive": [
+    "ねさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "寝れる"
+   ],
+   "causative": [
+    "寝さす"
+   ],
+   "causativePassive": [
+    "寝さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "ねれる"
+   ],
+   "causative": [
+    "ねさす"
+   ],
+   "causativePassive": [
+    "ねさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "着る",
+  "reading": "きる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "着ます"
+   ],
+   "dict": [
+    "着る"
+   ],
+   "nai": [
+    "着ない"
+   ],
+   "nakatta": [
+    "着なかった"
+   ],
+   "te": [
+    "着て"
+   ],
+   "ta": [
+    "着た"
+   ],
+   "potential": [
+    "着られる"
+   ],
+   "volitional": [
+    "着よう"
+   ],
+   "ba": [
+    "着れば"
+   ],
+   "tara": [
+    "着たら"
+   ],
+   "imperative": [
+    "着ろ",
+    "着よ"
+   ],
+   "prohibitive": [
+    "着るな"
+   ],
+   "passive": [
+    "着られる"
+   ],
+   "causative": [
+    "着させる"
+   ],
+   "causativePassive": [
+    "着させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "きます"
+   ],
+   "dict": [
+    "きる"
+   ],
+   "nai": [
+    "きない"
+   ],
+   "nakatta": [
+    "きなかった"
+   ],
+   "te": [
+    "きて"
+   ],
+   "ta": [
+    "きた"
+   ],
+   "potential": [
+    "きられる"
+   ],
+   "volitional": [
+    "きよう"
+   ],
+   "ba": [
+    "きれば"
+   ],
+   "tara": [
+    "きたら"
+   ],
+   "imperative": [
+    "きろ",
+    "きよ"
+   ],
+   "prohibitive": [
+    "きるな"
+   ],
+   "passive": [
+    "きられる"
+   ],
+   "causative": [
+    "きさせる"
+   ],
+   "causativePassive": [
+    "きさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "着れる"
+   ],
+   "causative": [
+    "着さす"
+   ],
+   "causativePassive": [
+    "着さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "きれる"
+   ],
+   "causative": [
+    "きさす"
+   ],
+   "causativePassive": [
+    "きさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "一段 (compare 切る, 五段)"
+ },
+ {
+  "word": "いる",
+  "reading": "いる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "います"
+   ],
+   "dict": [
+    "いる"
+   ],
+   "nai": [
+    "いない"
+   ],
+   "nakatta": [
+    "いなかった"
+   ],
+   "te": [
+    "いて"
+   ],
+   "ta": [
+    "いた"
+   ],
+   "potential": [
+    "いられる"
+   ],
+   "volitional": [
+    "いよう"
+   ],
+   "ba": [
+    "いれば"
+   ],
+   "tara": [
+    "いたら"
+   ],
+   "imperative": [
+    "いろ",
+    "いよ"
+   ],
+   "prohibitive": [
+    "いるな"
+   ],
+   "passive": [
+    "いられる"
+   ],
+   "causative": [
+    "いさせる"
+   ],
+   "causativePassive": [
+    "いさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "います"
+   ],
+   "dict": [
+    "いる"
+   ],
+   "nai": [
+    "いない"
+   ],
+   "nakatta": [
+    "いなかった"
+   ],
+   "te": [
+    "いて"
+   ],
+   "ta": [
+    "いた"
+   ],
+   "potential": [
+    "いられる"
+   ],
+   "volitional": [
+    "いよう"
+   ],
+   "ba": [
+    "いれば"
+   ],
+   "tara": [
+    "いたら"
+   ],
+   "imperative": [
+    "いろ",
+    "いよ"
+   ],
+   "prohibitive": [
+    "いるな"
+   ],
+   "passive": [
+    "いられる"
+   ],
+   "causative": [
+    "いさせる"
+   ],
+   "causativePassive": [
+    "いさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "いれる"
+   ],
+   "causative": [
+    "いさす"
+   ],
+   "causativePassive": [
+    "いさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "いれる"
+   ],
+   "causative": [
+    "いさす"
+   ],
+   "causativePassive": [
+    "いさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "居る, 一段 (compare 要る, 五段)"
+ },
+ {
+  "word": "出る",
+  "reading": "でる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "出ます"
+   ],
+   "dict": [
+    "出る"
+   ],
+   "nai": [
+    "出ない"
+   ],
+   "nakatta": [
+    "出なかった"
+   ],
+   "te": [
+    "出て"
+   ],
+   "ta": [
+    "出た"
+   ],
+   "potential": [
+    "出られる"
+   ],
+   "volitional": [
+    "出よう"
+   ],
+   "ba": [
+    "出れば"
+   ],
+   "tara": [
+    "出たら"
+   ],
+   "imperative": [
+    "出ろ",
+    "出よ"
+   ],
+   "prohibitive": [
+    "出るな"
+   ],
+   "passive": [
+    "出られる"
+   ],
+   "causative": [
+    "出させる"
+   ],
+   "causativePassive": [
+    "出させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "でます"
+   ],
+   "dict": [
+    "でる"
+   ],
+   "nai": [
+    "でない"
+   ],
+   "nakatta": [
+    "でなかった"
+   ],
+   "te": [
+    "でて"
+   ],
+   "ta": [
+    "でた"
+   ],
+   "potential": [
+    "でられる"
+   ],
+   "volitional": [
+    "でよう"
+   ],
+   "ba": [
+    "でれば"
+   ],
+   "tara": [
+    "でたら"
+   ],
+   "imperative": [
+    "でろ",
+    "でよ"
+   ],
+   "prohibitive": [
+    "でるな"
+   ],
+   "passive": [
+    "でられる"
+   ],
+   "causative": [
+    "でさせる"
+   ],
+   "causativePassive": [
+    "でさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "出れる"
+   ],
+   "causative": [
+    "出さす"
+   ],
+   "causativePassive": [
+    "出さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "でれる"
+   ],
+   "causative": [
+    "でさす"
+   ],
+   "causativePassive": [
+    "でさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "借りる",
+  "reading": "かりる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "借ります"
+   ],
+   "dict": [
+    "借りる"
+   ],
+   "nai": [
+    "借りない"
+   ],
+   "nakatta": [
+    "借りなかった"
+   ],
+   "te": [
+    "借りて"
+   ],
+   "ta": [
+    "借りた"
+   ],
+   "potential": [
+    "借りられる"
+   ],
+   "volitional": [
+    "借りよう"
+   ],
+   "ba": [
+    "借りれば"
+   ],
+   "tara": [
+    "借りたら"
+   ],
+   "imperative": [
+    "借りろ",
+    "借りよ"
+   ],
+   "prohibitive": [
+    "借りるな"
+   ],
+   "passive": [
+    "借りられる"
+   ],
+   "causative": [
+    "借りさせる"
+   ],
+   "causativePassive": [
+    "借りさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かります"
+   ],
+   "dict": [
+    "かりる"
+   ],
+   "nai": [
+    "かりない"
+   ],
+   "nakatta": [
+    "かりなかった"
+   ],
+   "te": [
+    "かりて"
+   ],
+   "ta": [
+    "かりた"
+   ],
+   "potential": [
+    "かりられる"
+   ],
+   "volitional": [
+    "かりよう"
+   ],
+   "ba": [
+    "かりれば"
+   ],
+   "tara": [
+    "かりたら"
+   ],
+   "imperative": [
+    "かりろ",
+    "かりよ"
+   ],
+   "prohibitive": [
+    "かりるな"
+   ],
+   "passive": [
+    "かりられる"
+   ],
+   "causative": [
+    "かりさせる"
+   ],
+   "causativePassive": [
+    "かりさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "借りれる"
+   ],
+   "causative": [
+    "借りさす"
+   ],
+   "causativePassive": [
+    "借りさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "かりれる"
+   ],
+   "causative": [
+    "かりさす"
+   ],
+   "causativePassive": [
+    "かりさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "教える",
+  "reading": "おしえる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "教えます"
+   ],
+   "dict": [
+    "教える"
+   ],
+   "nai": [
+    "教えない"
+   ],
+   "nakatta": [
+    "教えなかった"
+   ],
+   "te": [
+    "教えて"
+   ],
+   "ta": [
+    "教えた"
+   ],
+   "potential": [
+    "教えられる"
+   ],
+   "volitional": [
+    "教えよう"
+   ],
+   "ba": [
+    "教えれば"
+   ],
+   "tara": [
+    "教えたら"
+   ],
+   "imperative": [
+    "教えろ",
+    "教えよ"
+   ],
+   "prohibitive": [
+    "教えるな"
+   ],
+   "passive": [
+    "教えられる"
+   ],
+   "causative": [
+    "教えさせる"
+   ],
+   "causativePassive": [
+    "教えさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "おしえます"
+   ],
+   "dict": [
+    "おしえる"
+   ],
+   "nai": [
+    "おしえない"
+   ],
+   "nakatta": [
+    "おしえなかった"
+   ],
+   "te": [
+    "おしえて"
+   ],
+   "ta": [
+    "おしえた"
+   ],
+   "potential": [
+    "おしえられる"
+   ],
+   "volitional": [
+    "おしえよう"
+   ],
+   "ba": [
+    "おしえれば"
+   ],
+   "tara": [
+    "おしえたら"
+   ],
+   "imperative": [
+    "おしえろ",
+    "おしえよ"
+   ],
+   "prohibitive": [
+    "おしえるな"
+   ],
+   "passive": [
+    "おしえられる"
+   ],
+   "causative": [
+    "おしえさせる"
+   ],
+   "causativePassive": [
+    "おしえさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "教えれる"
+   ],
+   "causative": [
+    "教えさす"
+   ],
+   "causativePassive": [
+    "教えさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "おしえれる"
+   ],
+   "causative": [
+    "おしえさす"
+   ],
+   "causativePassive": [
+    "おしえさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "信じる",
+  "reading": "しんじる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "信じます"
+   ],
+   "dict": [
+    "信じる"
+   ],
+   "nai": [
+    "信じない"
+   ],
+   "nakatta": [
+    "信じなかった"
+   ],
+   "te": [
+    "信じて"
+   ],
+   "ta": [
+    "信じた"
+   ],
+   "potential": [
+    "信じられる"
+   ],
+   "volitional": [
+    "信じよう"
+   ],
+   "ba": [
+    "信じれば"
+   ],
+   "tara": [
+    "信じたら"
+   ],
+   "imperative": [
+    "信じろ",
+    "信じよ"
+   ],
+   "prohibitive": [
+    "信じるな"
+   ],
+   "passive": [
+    "信じられる"
+   ],
+   "causative": [
+    "信じさせる"
+   ],
+   "causativePassive": [
+    "信じさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "しんじます"
+   ],
+   "dict": [
+    "しんじる"
+   ],
+   "nai": [
+    "しんじない"
+   ],
+   "nakatta": [
+    "しんじなかった"
+   ],
+   "te": [
+    "しんじて"
+   ],
+   "ta": [
+    "しんじた"
+   ],
+   "potential": [
+    "しんじられる"
+   ],
+   "volitional": [
+    "しんじよう"
+   ],
+   "ba": [
+    "しんじれば"
+   ],
+   "tara": [
+    "しんじたら"
+   ],
+   "imperative": [
+    "しんじろ",
+    "しんじよ"
+   ],
+   "prohibitive": [
+    "しんじるな"
+   ],
+   "passive": [
+    "しんじられる"
+   ],
+   "causative": [
+    "しんじさせる"
+   ],
+   "causativePassive": [
+    "しんじさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "信じれる"
+   ],
+   "causative": [
+    "信じさす"
+   ],
+   "causativePassive": [
+    "信じさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "しんじれる"
+   ],
+   "causative": [
+    "しんじさす"
+   ],
+   "causativePassive": [
+    "しんじさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "感じる",
+  "reading": "かんじる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "感じます"
+   ],
+   "dict": [
+    "感じる"
+   ],
+   "nai": [
+    "感じない"
+   ],
+   "nakatta": [
+    "感じなかった"
+   ],
+   "te": [
+    "感じて"
+   ],
+   "ta": [
+    "感じた"
+   ],
+   "potential": [
+    "感じられる"
+   ],
+   "volitional": [
+    "感じよう"
+   ],
+   "ba": [
+    "感じれば"
+   ],
+   "tara": [
+    "感じたら"
+   ],
+   "imperative": [
+    "感じろ",
+    "感じよ"
+   ],
+   "prohibitive": [
+    "感じるな"
+   ],
+   "passive": [
+    "感じられる"
+   ],
+   "causative": [
+    "感じさせる"
+   ],
+   "causativePassive": [
+    "感じさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かんじます"
+   ],
+   "dict": [
+    "かんじる"
+   ],
+   "nai": [
+    "かんじない"
+   ],
+   "nakatta": [
+    "かんじなかった"
+   ],
+   "te": [
+    "かんじて"
+   ],
+   "ta": [
+    "かんじた"
+   ],
+   "potential": [
+    "かんじられる"
+   ],
+   "volitional": [
+    "かんじよう"
+   ],
+   "ba": [
+    "かんじれば"
+   ],
+   "tara": [
+    "かんじたら"
+   ],
+   "imperative": [
+    "かんじろ",
+    "かんじよ"
+   ],
+   "prohibitive": [
+    "かんじるな"
+   ],
+   "passive": [
+    "かんじられる"
+   ],
+   "causative": [
+    "かんじさせる"
+   ],
+   "causativePassive": [
+    "かんじさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "感じれる"
+   ],
+   "causative": [
+    "感じさす"
+   ],
+   "causativePassive": [
+    "感じさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "かんじれる"
+   ],
+   "causative": [
+    "かんじさす"
+   ],
+   "causativePassive": [
+    "かんじさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "見える",
+  "reading": "みえる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "見えます"
+   ],
+   "dict": [
+    "見える"
+   ],
+   "nai": [
+    "見えない"
+   ],
+   "nakatta": [
+    "見えなかった"
+   ],
+   "te": [
+    "見えて"
+   ],
+   "ta": [
+    "見えた"
+   ],
+   "potential": null,
+   "volitional": [
+    "見えよう"
+   ],
+   "ba": [
+    "見えれば"
+   ],
+   "tara": [
+    "見えたら"
+   ],
+   "imperative": [
+    "見えろ",
+    "見えよ"
+   ],
+   "prohibitive": [
+    "見えるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "みえます"
+   ],
+   "dict": [
+    "みえる"
+   ],
+   "nai": [
+    "みえない"
+   ],
+   "nakatta": [
+    "みえなかった"
+   ],
+   "te": [
+    "みえて"
+   ],
+   "ta": [
+    "みえた"
+   ],
+   "potential": null,
+   "volitional": [
+    "みえよう"
+   ],
+   "ba": [
+    "みえれば"
+   ],
+   "tara": [
+    "みえたら"
+   ],
+   "imperative": [
+    "みえろ",
+    "みえよ"
+   ],
+   "prohibitive": [
+    "みえるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "passive": [
+    "見えられる"
+   ],
+   "causative": [
+    "見えさせる",
+    "見えさす"
+   ],
+   "causativePassive": [
+    "見えさせられる",
+    "見えさされる"
+   ]
+  },
+  "optionalKana": {
+   "passive": [
+    "みえられる"
+   ],
+   "causative": [
+    "みえさせる",
+    "みえさす"
+   ],
+   "causativePassive": [
+    "みえさせられる",
+    "みえさされる"
+   ]
+  },
+  "nullOk": [
+   "volitional",
+   "imperative",
+   "prohibitive"
+  ],
+  "note": "spontaneous verb: no potential (見えられる is not a potential form); imperative / passive / causative are not in real use"
+ },
+ {
+  "word": "聞こえる",
+  "reading": "きこえる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "聞こえます"
+   ],
+   "dict": [
+    "聞こえる"
+   ],
+   "nai": [
+    "聞こえない"
+   ],
+   "nakatta": [
+    "聞こえなかった"
+   ],
+   "te": [
+    "聞こえて"
+   ],
+   "ta": [
+    "聞こえた"
+   ],
+   "potential": null,
+   "volitional": [
+    "聞こえよう"
+   ],
+   "ba": [
+    "聞こえれば"
+   ],
+   "tara": [
+    "聞こえたら"
+   ],
+   "imperative": [
+    "聞こえろ",
+    "聞こえよ"
+   ],
+   "prohibitive": [
+    "聞こえるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "きこえます"
+   ],
+   "dict": [
+    "きこえる"
+   ],
+   "nai": [
+    "きこえない"
+   ],
+   "nakatta": [
+    "きこえなかった"
+   ],
+   "te": [
+    "きこえて"
+   ],
+   "ta": [
+    "きこえた"
+   ],
+   "potential": null,
+   "volitional": [
+    "きこえよう"
+   ],
+   "ba": [
+    "きこえれば"
+   ],
+   "tara": [
+    "きこえたら"
+   ],
+   "imperative": [
+    "きこえろ",
+    "きこえよ"
+   ],
+   "prohibitive": [
+    "きこえるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "passive": [
+    "聞こえられる"
+   ],
+   "causative": [
+    "聞こえさせる",
+    "聞こえさす"
+   ],
+   "causativePassive": [
+    "聞こえさせられる",
+    "聞こえさされる"
+   ]
+  },
+  "optionalKana": {
+   "passive": [
+    "きこえられる"
+   ],
+   "causative": [
+    "きこえさせる",
+    "きこえさす"
+   ],
+   "causativePassive": [
+    "きこえさせられる",
+    "きこえさされる"
+   ]
+  },
+  "nullOk": [
+   "volitional",
+   "imperative",
+   "prohibitive"
+  ],
+  "note": "spontaneous verb: no potential; imperative / passive / causative are not in real use"
+ },
+ {
+  "word": "できる",
+  "reading": "できる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "できます"
+   ],
+   "dict": [
+    "できる"
+   ],
+   "nai": [
+    "できない"
+   ],
+   "nakatta": [
+    "できなかった"
+   ],
+   "te": [
+    "できて"
+   ],
+   "ta": [
+    "できた"
+   ],
+   "potential": null,
+   "volitional": [
+    "できよう"
+   ],
+   "ba": [
+    "できれば"
+   ],
+   "tara": [
+    "できたら"
+   ],
+   "imperative": [
+    "できろ",
+    "できよ"
+   ],
+   "prohibitive": [
+    "できるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "できます"
+   ],
+   "dict": [
+    "できる"
+   ],
+   "nai": [
+    "できない"
+   ],
+   "nakatta": [
+    "できなかった"
+   ],
+   "te": [
+    "できて"
+   ],
+   "ta": [
+    "できた"
+   ],
+   "potential": null,
+   "volitional": [
+    "できよう"
+   ],
+   "ba": [
+    "できれば"
+   ],
+   "tara": [
+    "できたら"
+   ],
+   "imperative": [
+    "できろ",
+    "できよ"
+   ],
+   "prohibitive": [
+    "できるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "passive": [
+    "できられる"
+   ],
+   "causative": [
+    "できさせる",
+    "できさす"
+   ],
+   "causativePassive": [
+    "できさせられる",
+    "できさされる"
+   ]
+  },
+  "optionalKana": {
+   "passive": [
+    "できられる"
+   ],
+   "causative": [
+    "できさせる",
+    "できさす"
+   ],
+   "causativePassive": [
+    "できさせられる",
+    "できさされる"
+   ]
+  },
+  "nullOk": [
+   "volitional",
+   "imperative",
+   "prohibitive"
+  ],
+  "note": "no potential (できられる is wrong: できる is itself the potential of する); imperative / passive / causative are not in real use"
+ },
+ {
+  "word": "くれる",
+  "reading": "くれる",
+  "group": 2,
+  "forms": {
+   "masu": [
+    "くれます"
+   ],
+   "dict": [
+    "くれる"
+   ],
+   "nai": [
+    "くれない"
+   ],
+   "nakatta": [
+    "くれなかった"
+   ],
+   "te": [
+    "くれて"
+   ],
+   "ta": [
+    "くれた"
+   ],
+   "potential": null,
+   "volitional": [
+    "くれよう"
+   ],
+   "ba": [
+    "くれれば"
+   ],
+   "tara": [
+    "くれたら"
+   ],
+   "imperative": [
+    "くれ"
+   ],
+   "prohibitive": [
+    "くれるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "kana": {
+   "masu": [
+    "くれます"
+   ],
+   "dict": [
+    "くれる"
+   ],
+   "nai": [
+    "くれない"
+   ],
+   "nakatta": [
+    "くれなかった"
+   ],
+   "te": [
+    "くれて"
+   ],
+   "ta": [
+    "くれた"
+   ],
+   "potential": null,
+   "volitional": [
+    "くれよう"
+   ],
+   "ba": [
+    "くれれば"
+   ],
+   "tara": [
+    "くれたら"
+   ],
+   "imperative": [
+    "くれ"
+   ],
+   "prohibitive": [
+    "くれるな"
+   ],
+   "passive": null,
+   "causative": null,
+   "causativePassive": null
+  },
+  "optional": {
+   "potential": [
+    "くれられる"
+   ],
+   "passive": [
+    "くれられる"
+   ],
+   "causative": [
+    "くれさせる",
+    "くれさす"
+   ],
+   "causativePassive": [
+    "くれさせられる",
+    "くれさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "くれられる"
+   ],
+   "passive": [
+    "くれられる"
+   ],
+   "causative": [
+    "くれさせる",
+    "くれさす"
+   ],
+   "causativePassive": [
+    "くれさせられる",
+    "くれさされる"
+   ]
+  },
+  "nullOk": [
+   "volitional"
+  ],
+  "note": "exception: imperative is くれ (not くれろ); potential / passive / causative are not in real use"
+ },
+ {
+  "word": "する",
+  "reading": "する",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "します"
+   ],
+   "dict": [
+    "する"
+   ],
+   "nai": [
+    "しない"
+   ],
+   "nakatta": [
+    "しなかった"
+   ],
+   "te": [
+    "して"
+   ],
+   "ta": [
+    "した"
+   ],
+   "potential": [
+    "できる"
+   ],
+   "volitional": [
+    "しよう"
+   ],
+   "ba": [
+    "すれば"
+   ],
+   "tara": [
+    "したら"
+   ],
+   "imperative": [
+    "しろ",
+    "せよ"
+   ],
+   "prohibitive": [
+    "するな"
+   ],
+   "passive": [
+    "される"
+   ],
+   "causative": [
+    "させる"
+   ],
+   "causativePassive": [
+    "させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "します"
+   ],
+   "dict": [
+    "する"
+   ],
+   "nai": [
+    "しない"
+   ],
+   "nakatta": [
+    "しなかった"
+   ],
+   "te": [
+    "して"
+   ],
+   "ta": [
+    "した"
+   ],
+   "potential": [
+    "できる"
+   ],
+   "volitional": [
+    "しよう"
+   ],
+   "ba": [
+    "すれば"
+   ],
+   "tara": [
+    "したら"
+   ],
+   "imperative": [
+    "しろ",
+    "せよ"
+   ],
+   "prohibitive": [
+    "するな"
+   ],
+   "passive": [
+    "される"
+   ],
+   "causative": [
+    "させる"
+   ],
+   "causativePassive": [
+    "させられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "さす"
+   ],
+   "causativePassive": [
+    "さされる"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "さす"
+   ],
+   "causativePassive": [
+    "さされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "来る",
+  "reading": "くる",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "来ます"
+   ],
+   "dict": [
+    "来る"
+   ],
+   "nai": [
+    "来ない"
+   ],
+   "nakatta": [
+    "来なかった"
+   ],
+   "te": [
+    "来て"
+   ],
+   "ta": [
+    "来た"
+   ],
+   "potential": [
+    "来られる"
+   ],
+   "volitional": [
+    "来よう"
+   ],
+   "ba": [
+    "来れば"
+   ],
+   "tara": [
+    "来たら"
+   ],
+   "imperative": [
+    "来い"
+   ],
+   "prohibitive": [
+    "来るな"
+   ],
+   "passive": [
+    "来られる"
+   ],
+   "causative": [
+    "来させる"
+   ],
+   "causativePassive": [
+    "来させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "きます"
+   ],
+   "dict": [
+    "くる"
+   ],
+   "nai": [
+    "こない"
+   ],
+   "nakatta": [
+    "こなかった"
+   ],
+   "te": [
+    "きて"
+   ],
+   "ta": [
+    "きた"
+   ],
+   "potential": [
+    "こられる"
+   ],
+   "volitional": [
+    "こよう"
+   ],
+   "ba": [
+    "くれば"
+   ],
+   "tara": [
+    "きたら"
+   ],
+   "imperative": [
+    "こい"
+   ],
+   "prohibitive": [
+    "くるな"
+   ],
+   "passive": [
+    "こられる"
+   ],
+   "causative": [
+    "こさせる"
+   ],
+   "causativePassive": [
+    "こさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "来れる"
+   ],
+   "causative": [
+    "来さす"
+   ],
+   "causativePassive": [
+    "来さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "これる"
+   ],
+   "causative": [
+    "こさす"
+   ],
+   "causativePassive": [
+    "こさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "kanji stays 来; the reading changes こ / き / く. ら抜き 来れる(これる) is colloquial."
+ },
+ {
+  "word": "持ってくる",
+  "reading": "もってくる",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "持ってきます"
+   ],
+   "dict": [
+    "持ってくる"
+   ],
+   "nai": [
+    "持ってこない"
+   ],
+   "nakatta": [
+    "持ってこなかった"
+   ],
+   "te": [
+    "持ってきて"
+   ],
+   "ta": [
+    "持ってきた"
+   ],
+   "potential": [
+    "持ってこられる"
+   ],
+   "volitional": [
+    "持ってこよう"
+   ],
+   "ba": [
+    "持ってくれば"
+   ],
+   "tara": [
+    "持ってきたら"
+   ],
+   "imperative": [
+    "持ってこい"
+   ],
+   "prohibitive": [
+    "持ってくるな"
+   ],
+   "passive": [
+    "持ってこられる"
+   ],
+   "causative": [
+    "持ってこさせる"
+   ],
+   "causativePassive": [
+    "持ってこさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "もってきます"
+   ],
+   "dict": [
+    "もってくる"
+   ],
+   "nai": [
+    "もってこない"
+   ],
+   "nakatta": [
+    "もってこなかった"
+   ],
+   "te": [
+    "もってきて"
+   ],
+   "ta": [
+    "もってきた"
+   ],
+   "potential": [
+    "もってこられる"
+   ],
+   "volitional": [
+    "もってこよう"
+   ],
+   "ba": [
+    "もってくれば"
+   ],
+   "tara": [
+    "もってきたら"
+   ],
+   "imperative": [
+    "もってこい"
+   ],
+   "prohibitive": [
+    "もってくるな"
+   ],
+   "passive": [
+    "もってこられる"
+   ],
+   "causative": [
+    "もってこさせる"
+   ],
+   "causativePassive": [
+    "もってこさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "持ってこれる"
+   ],
+   "causative": [
+    "持ってこさす"
+   ],
+   "causativePassive": [
+    "持ってこさされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "もってこれる"
+   ],
+   "causative": [
+    "もってこさす"
+   ],
+   "causativePassive": [
+    "もってこさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "compound of くる written in kana (not in the vocabulary; tests how general the engine is)"
+ },
+ {
+  "word": "連れて来る",
+  "reading": "つれてくる",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "連れて来ます"
+   ],
+   "dict": [
+    "連れて来る"
+   ],
+   "nai": [
+    "連れて来ない"
+   ],
+   "nakatta": [
+    "連れて来なかった"
+   ],
+   "te": [
+    "連れて来て"
+   ],
+   "ta": [
+    "連れて来た"
+   ],
+   "potential": [
+    "連れて来られる"
+   ],
+   "volitional": [
+    "連れて来よう"
+   ],
+   "ba": [
+    "連れて来れば"
+   ],
+   "tara": [
+    "連れて来たら"
+   ],
+   "imperative": [
+    "連れて来い"
+   ],
+   "prohibitive": [
+    "連れて来るな"
+   ],
+   "passive": [
+    "連れて来られる"
+   ],
+   "causative": [
+    "連れて来させる"
+   ],
+   "causativePassive": [
+    "連れて来させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "つれてきます"
+   ],
+   "dict": [
+    "つれてくる"
+   ],
+   "nai": [
+    "つれてこない"
+   ],
+   "nakatta": [
+    "つれてこなかった"
+   ],
+   "te": [
+    "つれてきて"
+   ],
+   "ta": [
+    "つれてきた"
+   ],
+   "potential": [
+    "つれてこられる"
+   ],
+   "volitional": [
+    "つれてこよう"
+   ],
+   "ba": [
+    "つれてくれば"
+   ],
+   "tara": [
+    "つれてきたら"
+   ],
+   "imperative": [
+    "つれてこい"
+   ],
+   "prohibitive": [
+    "つれてくるな"
+   ],
+   "passive": [
+    "つれてこられる"
+   ],
+   "causative": [
+    "つれてこさせる"
+   ],
+   "causativePassive": [
+    "つれてこさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "連れて来れる"
+   ],
+   "causative": [
+    "連れて来さす"
+   ],
+   "causativePassive": [
+    "連れて来さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "つれてこれる"
+   ],
+   "causative": [
+    "つれてこさす"
+   ],
+   "causativePassive": [
+    "つれてこさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "compound of 来る written with kanji (not in the vocabulary; tests how general the engine is)"
+ },
+ {
+  "word": "勉強する",
+  "reading": "べんきょうする",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "勉強します"
+   ],
+   "dict": [
+    "勉強する"
+   ],
+   "nai": [
+    "勉強しない"
+   ],
+   "nakatta": [
+    "勉強しなかった"
+   ],
+   "te": [
+    "勉強して"
+   ],
+   "ta": [
+    "勉強した"
+   ],
+   "potential": [
+    "勉強できる"
+   ],
+   "volitional": [
+    "勉強しよう"
+   ],
+   "ba": [
+    "勉強すれば"
+   ],
+   "tara": [
+    "勉強したら"
+   ],
+   "imperative": [
+    "勉強しろ",
+    "勉強せよ"
+   ],
+   "prohibitive": [
+    "勉強するな"
+   ],
+   "passive": [
+    "勉強される"
+   ],
+   "causative": [
+    "勉強させる"
+   ],
+   "causativePassive": [
+    "勉強させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "べんきょうします"
+   ],
+   "dict": [
+    "べんきょうする"
+   ],
+   "nai": [
+    "べんきょうしない"
+   ],
+   "nakatta": [
+    "べんきょうしなかった"
+   ],
+   "te": [
+    "べんきょうして"
+   ],
+   "ta": [
+    "べんきょうした"
+   ],
+   "potential": [
+    "べんきょうできる"
+   ],
+   "volitional": [
+    "べんきょうしよう"
+   ],
+   "ba": [
+    "べんきょうすれば"
+   ],
+   "tara": [
+    "べんきょうしたら"
+   ],
+   "imperative": [
+    "べんきょうしろ",
+    "べんきょうせよ"
+   ],
+   "prohibitive": [
+    "べんきょうするな"
+   ],
+   "passive": [
+    "べんきょうされる"
+   ],
+   "causative": [
+    "べんきょうさせる"
+   ],
+   "causativePassive": [
+    "べんきょうさせられる"
+   ]
+  },
+  "optional": {
+   "causative": [
+    "勉強さす"
+   ],
+   "causativePassive": [
+    "勉強さされる"
+   ]
+  },
+  "optionalKana": {
+   "causative": [
+    "べんきょうさす"
+   ],
+   "causativePassive": [
+    "べんきょうさされる"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "愛する",
+  "reading": "あいする",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "愛します"
+   ],
+   "dict": [
+    "愛する"
+   ],
+   "nai": [
+    "愛さない"
+   ],
+   "nakatta": [
+    "愛さなかった"
+   ],
+   "te": [
+    "愛して"
+   ],
+   "ta": [
+    "愛した"
+   ],
+   "potential": [
+    "愛せる"
+   ],
+   "volitional": [
+    "愛そう"
+   ],
+   "ba": [
+    "愛すれば"
+   ],
+   "tara": [
+    "愛したら"
+   ],
+   "imperative": [
+    "愛せ",
+    "愛せよ"
+   ],
+   "prohibitive": [
+    "愛するな"
+   ],
+   "passive": [
+    "愛される"
+   ],
+   "causative": [
+    "愛させる"
+   ],
+   "causativePassive": [
+    "愛させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "あいします"
+   ],
+   "dict": [
+    "あいする"
+   ],
+   "nai": [
+    "あいさない"
+   ],
+   "nakatta": [
+    "あいさなかった"
+   ],
+   "te": [
+    "あいして"
+   ],
+   "ta": [
+    "あいした"
+   ],
+   "potential": [
+    "あいせる"
+   ],
+   "volitional": [
+    "あいそう"
+   ],
+   "ba": [
+    "あいすれば"
+   ],
+   "tara": [
+    "あいしたら"
+   ],
+   "imperative": [
+    "あいせ",
+    "あいせよ"
+   ],
+   "prohibitive": [
+    "あいするな"
+   ],
+   "passive": [
+    "あいされる"
+   ],
+   "causative": [
+    "あいさせる"
+   ],
+   "causativePassive": [
+    "あいさせられる"
+   ]
+  },
+  "optional": {
+   "volitional": [
+    "愛しよう"
+   ],
+   "ba": [
+    "愛せば"
+   ],
+   "imperative": [
+    "愛しろ"
+   ],
+   "prohibitive": [
+    "愛すな"
+   ],
+   "passive": [
+    "愛せられる"
+   ],
+   "causative": [
+    "愛さす"
+   ],
+   "causativePassive": [
+    "愛さされる"
+   ]
+  },
+  "optionalKana": {
+   "volitional": [
+    "あいしよう"
+   ],
+   "ba": [
+    "あいせば"
+   ],
+   "imperative": [
+    "あいしろ"
+   ],
+   "prohibitive": [
+    "あいすな"
+   ],
+   "passive": [
+    "あいせられる"
+   ],
+   "causative": [
+    "あいさす"
+   ],
+   "causativePassive": [
+    "あいさされる"
+   ]
+  },
+  "nullOk": [],
+  "note": "one-kanji サ変 that follows 五段 愛す in several forms: 愛さない (not 愛しない), 愛せる (not 愛できる), 愛そう, 愛せ"
+ },
+ {
+  "word": "達する",
+  "reading": "たっする",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "達します"
+   ],
+   "dict": [
+    "達する"
+   ],
+   "nai": [
+    "達しない"
+   ],
+   "nakatta": [
+    "達しなかった"
+   ],
+   "te": [
+    "達して"
+   ],
+   "ta": [
+    "達した"
+   ],
+   "potential": [
+    "達せられる",
+    "達せる"
+   ],
+   "volitional": [
+    "達しよう"
+   ],
+   "ba": [
+    "達すれば"
+   ],
+   "tara": [
+    "達したら"
+   ],
+   "imperative": [
+    "達しろ",
+    "達せよ"
+   ],
+   "prohibitive": [
+    "達するな"
+   ],
+   "passive": [
+    "達せられる",
+    "達される"
+   ],
+   "causative": [
+    "達させる"
+   ],
+   "causativePassive": [
+    "達させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "たっします"
+   ],
+   "dict": [
+    "たっする"
+   ],
+   "nai": [
+    "たっしない"
+   ],
+   "nakatta": [
+    "たっしなかった"
+   ],
+   "te": [
+    "たっして"
+   ],
+   "ta": [
+    "たっした"
+   ],
+   "potential": [
+    "たっせられる",
+    "たっせる"
+   ],
+   "volitional": [
+    "たっしよう"
+   ],
+   "ba": [
+    "たっすれば"
+   ],
+   "tara": [
+    "たっしたら"
+   ],
+   "imperative": [
+    "たっしろ",
+    "たっせよ"
+   ],
+   "prohibitive": [
+    "たっするな"
+   ],
+   "passive": [
+    "たっせられる",
+    "たっされる"
+   ],
+   "causative": [
+    "たっさせる"
+   ],
+   "causativePassive": [
+    "たっさせられる"
+   ]
+  },
+  "optional": {
+   "nai": [
+    "達さない"
+   ],
+   "nakatta": [
+    "達さなかった"
+   ],
+   "causative": [
+    "達さす"
+   ],
+   "causativePassive": [
+    "達さされる"
+   ]
+  },
+  "optionalKana": {
+   "nai": [
+    "たっさない"
+   ],
+   "nakatta": [
+    "たっさなかった"
+   ],
+   "causative": [
+    "たっさす"
+   ],
+   "causativePassive": [
+    "たっさされる"
+   ]
+  },
+  "nullOk": [
+   "potential"
+  ],
+  "note": "one-kanji サ変 with っ: 達しない, 達しよう; potential is 達せられる / 達せる (never 達できる); passive 達せられる / 達される; causative 達させる"
+ },
+ {
+  "word": "関する",
+  "reading": "かんする",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "関します"
+   ],
+   "dict": [
+    "関する"
+   ],
+   "nai": [
+    "関しない"
+   ],
+   "nakatta": [
+    "関しなかった"
+   ],
+   "te": [
+    "関して"
+   ],
+   "ta": [
+    "関した"
+   ],
+   "potential": null,
+   "volitional": [
+    "関しよう"
+   ],
+   "ba": [
+    "関すれば"
+   ],
+   "tara": [
+    "関したら"
+   ],
+   "imperative": [
+    "関しろ",
+    "関せよ"
+   ],
+   "prohibitive": [
+    "関するな"
+   ],
+   "passive": [
+    "関される",
+    "関せられる"
+   ],
+   "causative": [
+    "関させる"
+   ],
+   "causativePassive": [
+    "関させられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "かんします"
+   ],
+   "dict": [
+    "かんする"
+   ],
+   "nai": [
+    "かんしない"
+   ],
+   "nakatta": [
+    "かんしなかった"
+   ],
+   "te": [
+    "かんして"
+   ],
+   "ta": [
+    "かんした"
+   ],
+   "potential": null,
+   "volitional": [
+    "かんしよう"
+   ],
+   "ba": [
+    "かんすれば"
+   ],
+   "tara": [
+    "かんしたら"
+   ],
+   "imperative": [
+    "かんしろ",
+    "かんせよ"
+   ],
+   "prohibitive": [
+    "かんするな"
+   ],
+   "passive": [
+    "かんされる",
+    "かんせられる"
+   ],
+   "causative": [
+    "かんさせる"
+   ],
+   "causativePassive": [
+    "かんさせられる"
+   ]
+  },
+  "optional": {
+   "potential": [
+    "関せられる",
+    "関せる"
+   ],
+   "nai": [
+    "関さない"
+   ],
+   "nakatta": [
+    "関さなかった"
+   ],
+   "causative": [
+    "関さす"
+   ],
+   "causativePassive": [
+    "関さされる"
+   ]
+  },
+  "optionalKana": {
+   "potential": [
+    "かんせられる",
+    "かんせる"
+   ],
+   "nai": [
+    "かんさない"
+   ],
+   "nakatta": [
+    "かんさなかった"
+   ],
+   "causative": [
+    "かんさす"
+   ],
+   "causativePassive": [
+    "かんさされる"
+   ]
+  },
+  "nullOk": [
+   "volitional",
+   "imperative",
+   "prohibitive",
+   "passive",
+   "causative",
+   "causativePassive"
+  ],
+  "note": "one-kanji サ変, in practice only 関する / 関して / 関し / 関しない; never 関できる"
+ },
+ {
+  "word": "信ずる",
+  "reading": "しんずる",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "信じます"
+   ],
+   "dict": [
+    "信ずる"
+   ],
+   "nai": [
+    "信じない"
+   ],
+   "nakatta": [
+    "信じなかった"
+   ],
+   "te": [
+    "信じて"
+   ],
+   "ta": [
+    "信じた"
+   ],
+   "potential": [
+    "信じられる"
+   ],
+   "volitional": [
+    "信じよう"
+   ],
+   "ba": [
+    "信ずれば"
+   ],
+   "tara": [
+    "信じたら"
+   ],
+   "imperative": [
+    "信じろ",
+    "信ぜよ"
+   ],
+   "prohibitive": [
+    "信ずるな"
+   ],
+   "passive": [
+    "信じられる"
+   ],
+   "causative": [
+    "信じさせる"
+   ],
+   "causativePassive": [
+    "信じさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "しんじます"
+   ],
+   "dict": [
+    "しんずる"
+   ],
+   "nai": [
+    "しんじない"
+   ],
+   "nakatta": [
+    "しんじなかった"
+   ],
+   "te": [
+    "しんじて"
+   ],
+   "ta": [
+    "しんじた"
+   ],
+   "potential": [
+    "しんじられる"
+   ],
+   "volitional": [
+    "しんじよう"
+   ],
+   "ba": [
+    "しんずれば"
+   ],
+   "tara": [
+    "しんじたら"
+   ],
+   "imperative": [
+    "しんじろ",
+    "しんぜよ"
+   ],
+   "prohibitive": [
+    "しんずるな"
+   ],
+   "passive": [
+    "しんじられる"
+   ],
+   "causative": [
+    "しんじさせる"
+   ],
+   "causativePassive": [
+    "しんじさせられる"
+   ]
+  },
+  "optional": {
+   "nai": [
+    "信ぜず",
+    "信ぜぬ"
+   ],
+   "potential": [
+    "信じれる",
+    "信ぜられる"
+   ],
+   "ba": [
+    "信じれば"
+   ],
+   "imperative": [
+    "信じよ"
+   ],
+   "prohibitive": [
+    "信じるな"
+   ],
+   "passive": [
+    "信ぜられる"
+   ],
+   "causative": [
+    "信じさす",
+    "信ぜさせる"
+   ],
+   "causativePassive": [
+    "信じさされる"
+   ]
+  },
+  "optionalKana": {
+   "nai": [
+    "しんぜず",
+    "しんぜぬ"
+   ],
+   "potential": [
+    "しんじれる",
+    "しんぜられる"
+   ],
+   "ba": [
+    "しんじれば"
+   ],
+   "imperative": [
+    "しんじよ"
+   ],
+   "prohibitive": [
+    "しんじるな"
+   ],
+   "passive": [
+    "しんぜられる"
+   ],
+   "causative": [
+    "しんじさす",
+    "しんぜさせる"
+   ],
+   "causativePassive": [
+    "しんじさされる"
+   ]
+  },
+  "nullOk": [],
+  "alsoGroups": [
+   2
+  ],
+  "note": "ザ変 (〜ずる): conjugates like 信じる except the dictionary form, ば-form 信ずれば, prohibitive 信ずるな and written imperative 信ぜよ. 信ずます / 信ずない / 信ずて are wrong."
+ },
+ {
+  "word": "応ずる",
+  "reading": "おうずる",
+  "group": 3,
+  "forms": {
+   "masu": [
+    "応じます"
+   ],
+   "dict": [
+    "応ずる"
+   ],
+   "nai": [
+    "応じない"
+   ],
+   "nakatta": [
+    "応じなかった"
+   ],
+   "te": [
+    "応じて"
+   ],
+   "ta": [
+    "応じた"
+   ],
+   "potential": [
+    "応じられる"
+   ],
+   "volitional": [
+    "応じよう"
+   ],
+   "ba": [
+    "応ずれば"
+   ],
+   "tara": [
+    "応じたら"
+   ],
+   "imperative": [
+    "応じろ",
+    "応ぜよ"
+   ],
+   "prohibitive": [
+    "応ずるな"
+   ],
+   "passive": [
+    "応じられる"
+   ],
+   "causative": [
+    "応じさせる"
+   ],
+   "causativePassive": [
+    "応じさせられる"
+   ]
+  },
+  "kana": {
+   "masu": [
+    "おうじます"
+   ],
+   "dict": [
+    "おうずる"
+   ],
+   "nai": [
+    "おうじない"
+   ],
+   "nakatta": [
+    "おうじなかった"
+   ],
+   "te": [
+    "おうじて"
+   ],
+   "ta": [
+    "おうじた"
+   ],
+   "potential": [
+    "おうじられる"
+   ],
+   "volitional": [
+    "おうじよう"
+   ],
+   "ba": [
+    "おうずれば"
+   ],
+   "tara": [
+    "おうじたら"
+   ],
+   "imperative": [
+    "おうじろ",
+    "おうぜよ"
+   ],
+   "prohibitive": [
+    "おうずるな"
+   ],
+   "passive": [
+    "おうじられる"
+   ],
+   "causative": [
+    "おうじさせる"
+   ],
+   "causativePassive": [
+    "おうじさせられる"
+   ]
+  },
+  "optional": {
+   "nai": [
+    "応ぜず",
+    "応ぜぬ"
+   ],
+   "potential": [
+    "応じれる",
+    "応ぜられる"
+   ],
+   "ba": [
+    "応じれば"
+   ],
+   "imperative": [
+    "応じよ"
+   ],
+   "prohibitive": [
+    "応じるな"
+   ],
+   "passive": [
+    "応ぜられる"
+   ],
+   "causative": [
+    "応じさす",
+    "応ぜさせる"
+   ],
+   "causativePassive": [
+    "応じさされる"
+   ]
+  },
+  "optionalKana": {
+   "nai": [
+    "おうぜず",
+    "おうぜぬ"
+   ],
+   "potential": [
+    "おうじれる",
+    "おうぜられる"
+   ],
+   "ba": [
+    "おうじれば"
+   ],
+   "imperative": [
+    "おうじよ"
+   ],
+   "prohibitive": [
+    "おうじるな"
+   ],
+   "passive": [
+    "おうぜられる"
+   ],
+   "causative": [
+    "おうじさす",
+    "おうぜさせる"
+   ],
+   "causativePassive": [
+    "おうじさされる"
+   ]
+  },
+  "nullOk": [],
+  "alsoGroups": [
+   2
+  ],
+  "note": "ザ変 (〜ずる), same pattern as 信ずる"
+ },
+ {
+  "word": "高い",
+  "reading": "たかい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "高い"
+   ],
+   "past": [
+    "高かった"
+   ],
+   "negative": [
+    "高くない"
+   ],
+   "pastNegative": [
+    "高くなかった"
+   ],
+   "te": [
+    "高くて"
+   ],
+   "adverb": [
+    "高く"
+   ]
+  },
+  "kana": {
+   "present": [
+    "たかい"
+   ],
+   "past": [
+    "たかかった"
+   ],
+   "negative": [
+    "たかくない"
+   ],
+   "pastNegative": [
+    "たかくなかった"
+   ],
+   "te": [
+    "たかくて"
+   ],
+   "adverb": [
+    "たかく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "大きい",
+  "reading": "おおきい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "大きい"
+   ],
+   "past": [
+    "大きかった"
+   ],
+   "negative": [
+    "大きくない"
+   ],
+   "pastNegative": [
+    "大きくなかった"
+   ],
+   "te": [
+    "大きくて"
+   ],
+   "adverb": [
+    "大きく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "おおきい"
+   ],
+   "past": [
+    "おおきかった"
+   ],
+   "negative": [
+    "おおきくない"
+   ],
+   "pastNegative": [
+    "おおきくなかった"
+   ],
+   "te": [
+    "おおきくて"
+   ],
+   "adverb": [
+    "おおきく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "小さい",
+  "reading": "ちいさい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "小さい"
+   ],
+   "past": [
+    "小さかった"
+   ],
+   "negative": [
+    "小さくない"
+   ],
+   "pastNegative": [
+    "小さくなかった"
+   ],
+   "te": [
+    "小さくて"
+   ],
+   "adverb": [
+    "小さく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "ちいさい"
+   ],
+   "past": [
+    "ちいさかった"
+   ],
+   "negative": [
+    "ちいさくない"
+   ],
+   "pastNegative": [
+    "ちいさくなかった"
+   ],
+   "te": [
+    "ちいさくて"
+   ],
+   "adverb": [
+    "ちいさく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "新しい",
+  "reading": "あたらしい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "新しい"
+   ],
+   "past": [
+    "新しかった"
+   ],
+   "negative": [
+    "新しくない"
+   ],
+   "pastNegative": [
+    "新しくなかった"
+   ],
+   "te": [
+    "新しくて"
+   ],
+   "adverb": [
+    "新しく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "あたらしい"
+   ],
+   "past": [
+    "あたらしかった"
+   ],
+   "negative": [
+    "あたらしくない"
+   ],
+   "pastNegative": [
+    "あたらしくなかった"
+   ],
+   "te": [
+    "あたらしくて"
+   ],
+   "adverb": [
+    "あたらしく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "楽しい",
+  "reading": "たのしい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "楽しい"
+   ],
+   "past": [
+    "楽しかった"
+   ],
+   "negative": [
+    "楽しくない"
+   ],
+   "pastNegative": [
+    "楽しくなかった"
+   ],
+   "te": [
+    "楽しくて"
+   ],
+   "adverb": [
+    "楽しく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "たのしい"
+   ],
+   "past": [
+    "たのしかった"
+   ],
+   "negative": [
+    "たのしくない"
+   ],
+   "pastNegative": [
+    "たのしくなかった"
+   ],
+   "te": [
+    "たのしくて"
+   ],
+   "adverb": [
+    "たのしく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "欲しい",
+  "reading": "ほしい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "欲しい"
+   ],
+   "past": [
+    "欲しかった"
+   ],
+   "negative": [
+    "欲しくない"
+   ],
+   "pastNegative": [
+    "欲しくなかった"
+   ],
+   "te": [
+    "欲しくて"
+   ],
+   "adverb": [
+    "欲しく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "ほしい"
+   ],
+   "past": [
+    "ほしかった"
+   ],
+   "negative": [
+    "ほしくない"
+   ],
+   "pastNegative": [
+    "ほしくなかった"
+   ],
+   "te": [
+    "ほしくて"
+   ],
+   "adverb": [
+    "ほしく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "美しい",
+  "reading": "うつくしい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "美しい"
+   ],
+   "past": [
+    "美しかった"
+   ],
+   "negative": [
+    "美しくない"
+   ],
+   "pastNegative": [
+    "美しくなかった"
+   ],
+   "te": [
+    "美しくて"
+   ],
+   "adverb": [
+    "美しく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "うつくしい"
+   ],
+   "past": [
+    "うつくしかった"
+   ],
+   "negative": [
+    "うつくしくない"
+   ],
+   "pastNegative": [
+    "うつくしくなかった"
+   ],
+   "te": [
+    "うつくしくて"
+   ],
+   "adverb": [
+    "うつくしく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "良い",
+  "reading": "よい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "良い"
+   ],
+   "past": [
+    "良かった"
+   ],
+   "negative": [
+    "良くない"
+   ],
+   "pastNegative": [
+    "良くなかった"
+   ],
+   "te": [
+    "良くて"
+   ],
+   "adverb": [
+    "良く"
+   ]
+  },
+  "kana": {
+   "present": [
+    "よい"
+   ],
+   "past": [
+    "よかった"
+   ],
+   "negative": [
+    "よくない"
+   ],
+   "pastNegative": [
+    "よくなかった"
+   ],
+   "te": [
+    "よくて"
+   ],
+   "adverb": [
+    "よく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "いい",
+  "reading": "いい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "いい"
+   ],
+   "past": [
+    "よかった"
+   ],
+   "negative": [
+    "よくない"
+   ],
+   "pastNegative": [
+    "よくなかった"
+   ],
+   "te": [
+    "よくて"
+   ],
+   "adverb": [
+    "よく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "いい"
+   ],
+   "past": [
+    "よかった"
+   ],
+   "negative": [
+    "よくない"
+   ],
+   "pastNegative": [
+    "よくなかった"
+   ],
+   "te": [
+    "よくて"
+   ],
+   "adverb": [
+    "よく"
+   ]
+  },
+  "optional": {
+   "present": [
+    "よい"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "よい"
+   ]
+  },
+  "nullOk": [],
+  "note": "exception: every form except the plain present comes from よい (よかった, よくない, よくて, よく); いかった / いくない are wrong"
+ },
+ {
+  "word": "かっこいい",
+  "reading": "かっこいい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "かっこいい"
+   ],
+   "past": [
+    "かっこよかった"
+   ],
+   "negative": [
+    "かっこよくない"
+   ],
+   "pastNegative": [
+    "かっこよくなかった"
+   ],
+   "te": [
+    "かっこよくて"
+   ],
+   "adverb": [
+    "かっこよく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "かっこいい"
+   ],
+   "past": [
+    "かっこよかった"
+   ],
+   "negative": [
+    "かっこよくない"
+   ],
+   "pastNegative": [
+    "かっこよくなかった"
+   ],
+   "te": [
+    "かっこよくて"
+   ],
+   "adverb": [
+    "かっこよく"
+   ]
+  },
+  "optional": {
+   "present": [
+    "かっこよい"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "かっこよい"
+   ]
+  },
+  "nullOk": [],
+  "note": "compound of いい keeps the exception: かっこよかった (not in the vocabulary; tests how general the engine is)"
+ },
+ {
+  "word": "かわいい",
+  "reading": "かわいい",
+  "group": "i",
+  "forms": {
+   "present": [
+    "かわいい"
+   ],
+   "past": [
+    "かわいかった"
+   ],
+   "negative": [
+    "かわいくない"
+   ],
+   "pastNegative": [
+    "かわいくなかった"
+   ],
+   "te": [
+    "かわいくて"
+   ],
+   "adverb": [
+    "かわいく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "かわいい"
+   ],
+   "past": [
+    "かわいかった"
+   ],
+   "negative": [
+    "かわいくない"
+   ],
+   "pastNegative": [
+    "かわいくなかった"
+   ],
+   "te": [
+    "かわいくて"
+   ],
+   "adverb": [
+    "かわいく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": [],
+  "note": "ends in いい but is NOT a compound of いい: かわいかった (never かわよかった)"
+ },
+ {
+  "word": "ない",
+  "reading": "ない",
+  "group": "i",
+  "forms": {
+   "present": [
+    "ない"
+   ],
+   "past": [
+    "なかった"
+   ],
+   "negative": [
+    "なくない"
+   ],
+   "pastNegative": [
+    "なくなかった"
+   ],
+   "te": [
+    "なくて"
+   ],
+   "adverb": [
+    "なく"
+   ]
+  },
+  "kana": {
+   "present": [
+    "ない"
+   ],
+   "past": [
+    "なかった"
+   ],
+   "negative": [
+    "なくない"
+   ],
+   "pastNegative": [
+    "なくなかった"
+   ],
+   "te": [
+    "なくて"
+   ],
+   "adverb": [
+    "なく"
+   ]
+  },
+  "optional": {},
+  "optionalKana": {},
+  "nullOk": []
+ },
+ {
+  "word": "静か",
+  "reading": "しずか",
+  "group": "na",
+  "forms": {
+   "present": [
+    "静かだ"
+   ],
+   "past": [
+    "静かだった"
+   ],
+   "negative": [
+    "静かではない",
+    "静かじゃない"
+   ],
+   "pastNegative": [
+    "静かではなかった",
+    "静かじゃなかった"
+   ],
+   "te": [
+    "静かで"
+   ],
+   "adverb": [
+    "静かに"
+   ]
+  },
+  "kana": {
+   "present": [
+    "しずかだ"
+   ],
+   "past": [
+    "しずかだった"
+   ],
+   "negative": [
+    "しずかではない",
+    "しずかじゃない"
+   ],
+   "pastNegative": [
+    "しずかではなかった",
+    "しずかじゃなかった"
+   ],
+   "te": [
+    "しずかで"
+   ],
+   "adverb": [
+    "しずかに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "静か",
+    "静かな"
+   ],
+   "negative": [
+    "静かでない"
+   ],
+   "pastNegative": [
+    "静かでなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "しずか",
+    "しずかな"
+   ],
+   "negative": [
+    "しずかでない"
+   ],
+   "pastNegative": [
+    "しずかでなかった"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "きれい",
+  "reading": "きれい",
+  "group": "na",
+  "forms": {
+   "present": [
+    "きれいだ"
+   ],
+   "past": [
+    "きれいだった"
+   ],
+   "negative": [
+    "きれいではない",
+    "きれいじゃない"
+   ],
+   "pastNegative": [
+    "きれいではなかった",
+    "きれいじゃなかった"
+   ],
+   "te": [
+    "きれいで"
+   ],
+   "adverb": [
+    "きれいに"
+   ]
+  },
+  "kana": {
+   "present": [
+    "きれいだ"
+   ],
+   "past": [
+    "きれいだった"
+   ],
+   "negative": [
+    "きれいではない",
+    "きれいじゃない"
+   ],
+   "pastNegative": [
+    "きれいではなかった",
+    "きれいじゃなかった"
+   ],
+   "te": [
+    "きれいで"
+   ],
+   "adverb": [
+    "きれいに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "きれい",
+    "きれいな"
+   ],
+   "negative": [
+    "きれいでない"
+   ],
+   "pastNegative": [
+    "きれいでなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "きれい",
+    "きれいな"
+   ],
+   "negative": [
+    "きれいでない"
+   ],
+   "pastNegative": [
+    "きれいでなかった"
+   ]
+  },
+  "nullOk": [],
+  "note": "ends in い but is a な-adjective: きれいだった, きれいではない (never きれかった / きれくない)"
+ },
+ {
+  "word": "有名",
+  "reading": "ゆうめい",
+  "group": "na",
+  "forms": {
+   "present": [
+    "有名だ"
+   ],
+   "past": [
+    "有名だった"
+   ],
+   "negative": [
+    "有名ではない",
+    "有名じゃない"
+   ],
+   "pastNegative": [
+    "有名ではなかった",
+    "有名じゃなかった"
+   ],
+   "te": [
+    "有名で"
+   ],
+   "adverb": [
+    "有名に"
+   ]
+  },
+  "kana": {
+   "present": [
+    "ゆうめいだ"
+   ],
+   "past": [
+    "ゆうめいだった"
+   ],
+   "negative": [
+    "ゆうめいではない",
+    "ゆうめいじゃない"
+   ],
+   "pastNegative": [
+    "ゆうめいではなかった",
+    "ゆうめいじゃなかった"
+   ],
+   "te": [
+    "ゆうめいで"
+   ],
+   "adverb": [
+    "ゆうめいに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "有名",
+    "有名な"
+   ],
+   "negative": [
+    "有名でない"
+   ],
+   "pastNegative": [
+    "有名でなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "ゆうめい",
+    "ゆうめいな"
+   ],
+   "negative": [
+    "ゆうめいでない"
+   ],
+   "pastNegative": [
+    "ゆうめいでなかった"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "元気",
+  "reading": "げんき",
+  "group": "na",
+  "forms": {
+   "present": [
+    "元気だ"
+   ],
+   "past": [
+    "元気だった"
+   ],
+   "negative": [
+    "元気ではない",
+    "元気じゃない"
+   ],
+   "pastNegative": [
+    "元気ではなかった",
+    "元気じゃなかった"
+   ],
+   "te": [
+    "元気で"
+   ],
+   "adverb": [
+    "元気に"
+   ]
+  },
+  "kana": {
+   "present": [
+    "げんきだ"
+   ],
+   "past": [
+    "げんきだった"
+   ],
+   "negative": [
+    "げんきではない",
+    "げんきじゃない"
+   ],
+   "pastNegative": [
+    "げんきではなかった",
+    "げんきじゃなかった"
+   ],
+   "te": [
+    "げんきで"
+   ],
+   "adverb": [
+    "げんきに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "元気",
+    "元気な"
+   ],
+   "negative": [
+    "元気でない"
+   ],
+   "pastNegative": [
+    "元気でなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "げんき",
+    "げんきな"
+   ],
+   "negative": [
+    "げんきでない"
+   ],
+   "pastNegative": [
+    "げんきでなかった"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "好き",
+  "reading": "すき",
+  "group": "na",
+  "forms": {
+   "present": [
+    "好きだ"
+   ],
+   "past": [
+    "好きだった"
+   ],
+   "negative": [
+    "好きではない",
+    "好きじゃない"
+   ],
+   "pastNegative": [
+    "好きではなかった",
+    "好きじゃなかった"
+   ],
+   "te": [
+    "好きで"
+   ],
+   "adverb": [
+    "好きに"
+   ]
+  },
+  "kana": {
+   "present": [
+    "すきだ"
+   ],
+   "past": [
+    "すきだった"
+   ],
+   "negative": [
+    "すきではない",
+    "すきじゃない"
+   ],
+   "pastNegative": [
+    "すきではなかった",
+    "すきじゃなかった"
+   ],
+   "te": [
+    "すきで"
+   ],
+   "adverb": [
+    "すきに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "好き",
+    "好きな"
+   ],
+   "negative": [
+    "好きでない"
+   ],
+   "pastNegative": [
+    "好きでなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "すき",
+    "すきな"
+   ],
+   "negative": [
+    "すきでない"
+   ],
+   "pastNegative": [
+    "すきでなかった"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "嫌い",
+  "reading": "きらい",
+  "group": "na",
+  "forms": {
+   "present": [
+    "嫌いだ"
+   ],
+   "past": [
+    "嫌いだった"
+   ],
+   "negative": [
+    "嫌いではない",
+    "嫌いじゃない"
+   ],
+   "pastNegative": [
+    "嫌いではなかった",
+    "嫌いじゃなかった"
+   ],
+   "te": [
+    "嫌いで"
+   ],
+   "adverb": [
+    "嫌いに"
+   ]
+  },
+  "kana": {
+   "present": [
+    "きらいだ"
+   ],
+   "past": [
+    "きらいだった"
+   ],
+   "negative": [
+    "きらいではない",
+    "きらいじゃない"
+   ],
+   "pastNegative": [
+    "きらいではなかった",
+    "きらいじゃなかった"
+   ],
+   "te": [
+    "きらいで"
+   ],
+   "adverb": [
+    "きらいに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "嫌い",
+    "嫌いな"
+   ],
+   "negative": [
+    "嫌いでない"
+   ],
+   "pastNegative": [
+    "嫌いでなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "きらい",
+    "きらいな"
+   ],
+   "negative": [
+    "きらいでない"
+   ],
+   "pastNegative": [
+    "きらいでなかった"
+   ]
+  },
+  "nullOk": [],
+  "note": "ends in い but is a な-adjective"
+ },
+ {
+  "word": "同じ",
+  "reading": "おなじ",
+  "group": "na",
+  "forms": {
+   "present": [
+    "同じだ"
+   ],
+   "past": [
+    "同じだった"
+   ],
+   "negative": [
+    "同じではない",
+    "同じじゃない"
+   ],
+   "pastNegative": [
+    "同じではなかった",
+    "同じじゃなかった"
+   ],
+   "te": [
+    "同じで"
+   ],
+   "adverb": [
+    "同じに"
+   ]
+  },
+  "kana": {
+   "present": [
+    "おなじだ"
+   ],
+   "past": [
+    "おなじだった"
+   ],
+   "negative": [
+    "おなじではない",
+    "おなじじゃない"
+   ],
+   "pastNegative": [
+    "おなじではなかった",
+    "おなじじゃなかった"
+   ],
+   "te": [
+    "おなじで"
+   ],
+   "adverb": [
+    "おなじに"
+   ]
+  },
+  "optional": {
+   "present": [
+    "同じ"
+   ],
+   "negative": [
+    "同じでない"
+   ],
+   "pastNegative": [
+    "同じでなかった"
+   ],
+   "adverb": [
+    "同じく"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "おなじ"
+   ],
+   "negative": [
+    "おなじでない"
+   ],
+   "pastNegative": [
+    "おなじでなかった"
+   ],
+   "adverb": [
+    "おなじく"
+   ]
+  },
+  "nullOk": [],
+  "note": "special な-adjective: before a noun it is 同じ (never 同じな); adverb 同じに, also 同じく"
+ },
+ {
+  "word": "学生",
+  "reading": "がくせい",
+  "group": "noun",
+  "forms": {
+   "present": [
+    "学生だ"
+   ],
+   "past": [
+    "学生だった"
+   ],
+   "negative": [
+    "学生ではない",
+    "学生じゃない"
+   ],
+   "pastNegative": [
+    "学生ではなかった",
+    "学生じゃなかった"
+   ],
+   "te": [
+    "学生で"
+   ],
+   "adverb": null
+  },
+  "kana": {
+   "present": [
+    "がくせいだ"
+   ],
+   "past": [
+    "がくせいだった"
+   ],
+   "negative": [
+    "がくせいではない",
+    "がくせいじゃない"
+   ],
+   "pastNegative": [
+    "がくせいではなかった",
+    "がくせいじゃなかった"
+   ],
+   "te": [
+    "がくせいで"
+   ],
+   "adverb": null
+  },
+  "optional": {
+   "present": [
+    "学生"
+   ],
+   "negative": [
+    "学生でない"
+   ],
+   "pastNegative": [
+    "学生でなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "がくせい"
+   ],
+   "negative": [
+    "がくせいでない"
+   ],
+   "pastNegative": [
+    "がくせいでなかった"
+   ]
+  },
+  "nullOk": []
+ },
+ {
+  "word": "雨",
+  "reading": "あめ",
+  "group": "noun",
+  "forms": {
+   "present": [
+    "雨だ"
+   ],
+   "past": [
+    "雨だった"
+   ],
+   "negative": [
+    "雨ではない",
+    "雨じゃない"
+   ],
+   "pastNegative": [
+    "雨ではなかった",
+    "雨じゃなかった"
+   ],
+   "te": [
+    "雨で"
+   ],
+   "adverb": null
+  },
+  "kana": {
+   "present": [
+    "あめだ"
+   ],
+   "past": [
+    "あめだった"
+   ],
+   "negative": [
+    "あめではない",
+    "あめじゃない"
+   ],
+   "pastNegative": [
+    "あめではなかった",
+    "あめじゃなかった"
+   ],
+   "te": [
+    "あめで"
+   ],
+   "adverb": null
+  },
+  "optional": {
+   "present": [
+    "雨"
+   ],
+   "negative": [
+    "雨でない"
+   ],
+   "pastNegative": [
+    "雨でなかった"
+   ]
+  },
+  "optionalKana": {
+   "present": [
+    "あめ"
+   ],
+   "negative": [
+    "あめでない"
+   ],
+   "pastNegative": [
+    "あめでなかった"
+   ]
+  },
+  "nullOk": []
+ }
+]

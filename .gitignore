@@ -7,3 +7,6 @@ playwright-report/
 .vite/
 *.log
 .DS_Store
+
+# review outputs (scripts/review writes here)
+scripts/review/out/
