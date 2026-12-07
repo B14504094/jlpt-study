@@ -6,6 +6,7 @@ import { secondsLeft } from '../lib/clock.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
 import { CheckIcon } from './icons.tsx'
+import { allowNextLeave, LeaveGuard } from './leaveGuard.ts'
 import { McView, OrderView, onControl } from './questions.tsx'
 import { Button, ProgressBar } from './ui.tsx'
 
@@ -17,6 +18,8 @@ interface TestProps {
   minutes?: number
   onFinish: (answers: Answers) => void
   quitTo: string
+  /** Ask before the learner leaves the page mid-test (off when the page around it guards a longer run). */
+  guard?: boolean
 }
 
 interface SavedTest {
@@ -33,7 +36,7 @@ function clock(seconds: number): string {
 }
 
 /** Test mode: no feedback until the end, free navigation, optional countdown. */
-export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
+export function Test({ questions, minutes, onFinish, quitTo, guard = true }: TestProps) {
   const t = useT()
   const navigate = useNavigate()
   // A reload (for example to apply an update) resumes the test where it was, timer included.
@@ -102,6 +105,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
 
   return (
     <div data-testid="test">
+      {guard && <LeaveGuard active message={t('checkpoint.quitConfirm')} />}
       <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
         <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
         {/* On a phone the section and question type take a row of their own. */}
@@ -127,6 +131,7 @@ export function Test({ questions, minutes, onFinish, quitTo }: TestProps) {
             if (window.confirm(t('checkpoint.quitConfirm'))) {
               finished.current = true
               forgetRoute()
+              allowNextLeave()
               navigate(quitTo)
             }
           }}

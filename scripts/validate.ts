@@ -20,6 +20,7 @@ import {
   listeningProblems,
   passageProblems,
   pathProblems,
+  sharedSentenceProblems,
   topicIndexProblems,
   topicLevelProblems,
   vocabItemProblems,
@@ -316,6 +317,13 @@ for (const level of LEVELS) {
     }
   }
 }
+
+// Every word, grammar point and checkpoint sentence shows its own example sentence.
+add('examples', 'shared', sharedSentenceProblems([
+  ...[...vocab.values()].flat().map((v) => ({ id: v.id, ja: v.example.ja })),
+  ...[...grammar.values()].flatMap((g) => g.points.flatMap((p) => p.examples.map((e) => ({ id: p.id, ja: e.ja })))),
+  ...[...checkpoints.values()].flatMap((c) => c.paraphrase.map((p) => ({ id: p.id, ja: p.ja }))),
+]))
 
 const manifestFile = join(DATA, 'manifest.json')
 if (!existsSync(manifestFile)) problems.push('manifest.json is missing (run npm run data:merge)')

@@ -9,6 +9,7 @@ import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from './Ja.tsx'
+import { allowNextLeave, useLeaveGuard } from './leaveGuard.ts'
 import { Loc } from './Loc.tsx'
 import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
@@ -73,6 +74,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
 
   const q = questions[index]
   const done = index >= questions.length
+  useLeaveGuard(!done && results.length > 0, t('practice.leaveConfirm'))
 
   useEffect(() => {
     writeResume(resumeKey, done || questions.length === 0 ? null : ({ questions, index, selected, typed, feedback, results } satisfies SavedSession))
@@ -189,7 +191,13 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
         <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">
           {t('practice.progress', { a: index + 1, b: questions.length })}
         </span>
-        <Link to={exitTo} onClick={forgetRoute} className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+        <Link
+          to={exitTo}
+          onClick={() => {
+            allowNextLeave()
+            forgetRoute()
+          }}
+          className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
           {t('practice.quit')}
         </Link>
       </div>

@@ -3,11 +3,11 @@
     "id": "n5-v-0361",
     "zh": ["外面", "戶外"],
     "ex": {
-      "ja": "外は雨が降っています。",
-      "furigana": "{外|そと}は{雨|あめ}が{降|ふ}っています。",
+      "ja": "天気がいいから、外で遊びましょう。",
+      "furigana": "{天気|てんき}がいいから、{外|そと}で{遊|あそ}びましょう。",
       "target": "外",
-      "en": "It's raining outside.",
-      "zh": "外面正在下雨。"
+      "en": "The weather is nice, so let's play outside.",
+      "zh": "天氣很好，我們去外面玩吧。"
     },
     "tags": ["position"],
     "freq": 1
@@ -213,11 +213,11 @@
     "id": "n5-v-0377",
     "zh": ["只", "只有", "僅"],
     "ex": {
-      "ja": "朝はコーヒーだけ飲みます。",
-      "furigana": "{朝|あさ}はコーヒーだけ{飲|の}みます。",
+      "ja": "教室には学生が三人だけいます。",
+      "furigana": "{教室|きょうしつ}には{学生|がくせい}が{三人|さんにん}だけいます。",
       "target": "だけ",
-      "en": "In the morning I only have coffee.",
-      "zh": "我早上只喝咖啡。"
+      "en": "There are only three students in the classroom.",
+      "zh": "教室裡只有三個學生。"
     },
     "tags": ["basic"],
     "freq": 2
@@ -382,11 +382,11 @@
     "id": "n5-v-0390",
     "zh": ["吃"],
     "ex": {
-      "ja": "昼ご飯はもう食べましたか。",
-      "furigana": "{昼|ひる}ご{飯|はん}はもう{食|た}べましたか。",
-      "target": "食べました",
-      "en": "Have you had lunch yet?",
-      "zh": "你吃過午餐了嗎？"
+      "ja": "朝はいつもパンを食べます。",
+      "furigana": "{朝|あさ}はいつもパンを{食|た}べます。",
+      "target": "食べます",
+      "en": "I always have bread in the morning.",
+      "zh": "我早上總是吃麵包。"
     },
     "tags": ["food", "daily"],
     "freq": 1
@@ -736,11 +736,11 @@
     "id": "n5-v-0417",
     "zh": ["工作", "任職", "上班"],
     "ex": {
-      "ja": "姉は銀行に勤めています。",
-      "furigana": "{姉|あね}は{銀行|ぎんこう}に{勤|つと}めています。",
+      "ja": "父は三十年同じ会社に勤めています。",
+      "furigana": "{父|ちち}は{三十年|さんじゅうねん}{同|おな}じ{会社|かいしゃ}に{勤|つと}めています。",
       "target": "勤めています",
-      "en": "My older sister works at a bank.",
-      "zh": "我姊姊在銀行上班。"
+      "en": "My father has worked for the same company for thirty years.",
+      "zh": "我爸爸在同一家公司工作了三十年。"
     },
     "tags": ["work"],
     "freq": 3

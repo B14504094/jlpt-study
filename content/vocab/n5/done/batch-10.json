@@ -333,11 +333,11 @@
     "id": "n5-v-0566",
     "zh": ["醫院"],
     "ex": {
-      "ja": "あの白い建物は病院です。",
-      "furigana": "あの{白|しろ}い{建物|たてもの}は{病院|びょういん}です。",
+      "ja": "熱があるので、病院へ行きます。",
+      "furigana": "{熱|ねつ}があるので、{病院|びょういん}へ{行|い}きます。",
       "target": "病院",
-      "en": "That white building is a hospital.",
-      "zh": "那棟白色的建築物是醫院。"
+      "en": "I have a fever, so I'm going to the clinic.",
+      "zh": "我發燒了，所以要去醫院。"
     },
     "tags": ["health", "places"],
     "freq": 1
@@ -567,11 +567,11 @@
     "id": "n5-v-0584",
     "zh": ["下（雨、雪）", "降下"],
     "ex": {
-      "ja": "外は雨が降っています。",
-      "furigana": "{外|そと}は{雨|あめ}が{降|ふ}っています。",
-      "target": "降っています",
-      "en": "It's raining outside.",
-      "zh": "外面正在下雨。"
+      "ja": "昨日は一日中雨が降りました。",
+      "furigana": "{昨日|きのう}は{一日中|いちにちじゅう}{雨|あめ}が{降|ふ}りました。",
+      "target": "降りました",
+      "en": "It rained all day yesterday.",
+      "zh": "昨天下了一整天的雨。"
     },
     "tags": ["weather"],
     "freq": 1

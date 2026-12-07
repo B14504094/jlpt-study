@@ -252,11 +252,11 @@
     "id": "n5-v-0320",
     "zh": ["知道", "認識", "得知"],
     "ex": {
-      "ja": "田中さんの電話番号を知っていますか。",
-      "furigana": "{田中|たなか}さんの{電話番号|でんわばんごう}を{知|し}っていますか。",
+      "ja": "この言葉の意味を知っていますか。",
+      "furigana": "この{言葉|ことば}の{意味|いみ}を{知|し}っていますか。",
       "target": "知っています",
-      "en": "Do you know Mr. Tanaka's phone number?",
-      "zh": "你知道田中先生的電話號碼嗎？"
+      "en": "Do you know what this word means?",
+      "zh": "你知道這個詞的意思嗎？"
     },
     "tags": ["abstract"],
     "freq": 1
@@ -278,11 +278,11 @@
     "id": "n5-v-0322",
     "zh": ["白的", "白色的"],
     "ex": {
-      "ja": "あの白い建物は病院です。",
-      "furigana": "あの{白|しろ}い{建物|たてもの}は{病院|びょういん}です。",
+      "ja": "白いシャツを一枚買いました。",
+      "furigana": "{白|しろ}いシャツを{一枚|いちまい}{買|か}いました。",
       "target": "白い",
-      "en": "That white building is a hospital.",
-      "zh": "那棟白色的建築物是醫院。"
+      "en": "I bought a white shirt.",
+      "zh": "我買了一件白襯衫。"
     },
     "tags": ["colors", "describing"],
     "freq": 1
@@ -332,11 +332,11 @@
     "id": "n5-v-0326",
     "zh": ["吸", "抽（菸）"],
     "ex": {
-      "ja": "ここでたばこを吸わないでください。",
-      "furigana": "ここでたばこを{吸|す}わないでください。",
-      "target": "吸わないで",
-      "en": "Please don't smoke here.",
-      "zh": "請不要在這裡抽菸。"
+      "ja": "窓を開けて、外の空気を吸いましょう。",
+      "furigana": "{窓|まど}を{開|あ}けて、{外|そと}の{空気|くうき}を{吸|す}いましょう。",
+      "target": "吸いましょう",
+      "en": "Let's open the window and breathe some fresh air.",
+      "zh": "打開窗戶，呼吸一下外面的空氣吧。"
     },
     "tags": ["health", "daily"],
     "freq": 2
@@ -464,11 +464,11 @@
     "id": "n5-v-0336",
     "zh": ["湯匙"],
     "ex": {
-      "ja": "カレーはスプーンで食べます。",
-      "furigana": "カレーはスプーンで{食|た}べます。",
+      "ja": "すみません、スプーンをもう一つください。",
+      "furigana": "すみません、スプーンをもう{一|ひと}つください。",
       "target": "スプーン",
-      "en": "We eat curry with a spoon.",
-      "zh": "咖哩是用湯匙吃的。"
+      "en": "Excuse me, could I have another spoon, please?",
+      "zh": "不好意思，請再給我一支湯匙。"
     },
     "tags": ["food", "home"],
     "freq": 2
@@ -477,11 +477,11 @@
     "id": "n5-v-0337",
     "zh": ["運動", "體育"],
     "ex": {
-      "ja": "スポーツの中で、サッカーが一番好きです。",
-      "furigana": "スポーツの{中|なか}で、サッカーが{一番|いちばん}{好|す}きです。",
+      "ja": "週末は友達とスポーツをします。",
+      "furigana": "{週末|しゅうまつ}は{友達|ともだち}とスポーツをします。",
       "target": "スポーツ",
-      "en": "Of all sports, I like soccer the best.",
-      "zh": "在所有運動當中，我最喜歡足球。"
+      "en": "On weekends I play sports with my friends.",
+      "zh": "週末我會和朋友一起運動。"
     },
     "tags": ["hobbies"],
     "freq": 2

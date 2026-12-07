@@ -6414,7 +6414,8 @@
    "id": "m-216",
    "unit": "auto-content",
    "unverified": false,
-   "skipped": "28 groups would need about 50 new example sentences; low learner impact",
+   "status": "fixed",
+   "fixedIn": "Step 2 follow-up",
    "module": "automated",
    "level": "all"
   },
@@ -10906,7 +10907,8 @@
    "id": "m-498",
    "unit": "second-review",
    "unverified": false,
-   "skipped": "HashRouter has no useBlocker; a leave warning would need a data router.",
+   "status": "fixed",
+   "fixedIn": "Step 2 follow-up",
    "module": "second-review",
    "level": "all"
   },

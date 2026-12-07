@@ -278,11 +278,11 @@
     "id": "n5-v-0022",
     "zh": ["那邊（禮貌說法）", "那裡"],
     "ex": {
-      "ja": "出口はあちらです。",
-      "furigana": "{出口|でぐち}はあちらです。",
+      "ja": "エレベーターはあちらにあります。",
+      "furigana": "エレベーターはあちらにあります。",
       "target": "あちら",
-      "en": "The exit is over that way.",
-      "zh": "出口在那邊。"
+      "en": "The elevator is over there.",
+      "zh": "電梯在那邊。"
     },
     "tags": ["basic", "position"],
     "freq": 2,
@@ -450,11 +450,11 @@
     "id": "n5-v-0035",
     "zh": ["甜的"],
     "ex": {
-      "ja": "私は甘い物が大好きです。",
-      "furigana": "{私|わたし}は{甘|あま}い{物|もの}が{大好|だいす}きです。",
-      "target": "甘い",
-      "en": "I love sweet things.",
-      "zh": "我最喜歡吃甜食。"
+      "ja": "このコーヒーは甘くないです。",
+      "furigana": "このコーヒーは{甘|あま}くないです。",
+      "target": "甘くない",
+      "en": "This coffee isn't sweet.",
+      "zh": "這杯咖啡不甜。"
     },
     "tags": ["food", "describing"],
     "freq": 2
@@ -463,11 +463,11 @@
     "id": "n5-v-0036",
     "zh": ["（不）太", "（不）怎麼"],
     "ex": {
-      "ja": "魚はあまり好きじゃありません。",
-      "furigana": "{魚|さかな}はあまり{好|す}きじゃありません。",
+      "ja": "この映画はあまりおもしろくなかったです。",
+      "furigana": "この{映画|えいが}はあまりおもしろくなかったです。",
       "target": "あまり",
-      "en": "I don't like fish very much.",
-      "zh": "我不太喜歡吃魚。"
+      "en": "This movie wasn't very interesting.",
+      "zh": "這部電影不怎麼有趣。"
     },
     "tags": ["basic", "describing"],
     "freq": 2

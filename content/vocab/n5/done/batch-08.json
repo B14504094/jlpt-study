@@ -277,11 +277,11 @@
     "id": "n5-v-0442",
     "zh": ["廁所", "洗手間"],
     "ex": {
-      "ja": "トイレは階段の右にあります。",
-      "furigana": "トイレは{階段|かいだん}の{右|みぎ}にあります。",
+      "ja": "この店のトイレはとてもきれいです。",
+      "furigana": "この{店|みせ}のトイレはとてもきれいです。",
       "target": "トイレ",
-      "en": "The restroom is to the right of the stairs.",
-      "zh": "廁所在樓梯的右邊。"
+      "en": "The restrooms in this shop are very clean.",
+      "zh": "這家店的廁所很乾淨。"
     },
     "tags": ["home", "places"],
     "freq": 1
@@ -475,11 +475,11 @@
     "id": "n5-v-0457",
     "zh": ["圖書館"],
     "ex": {
-      "ja": "図書館で本を三冊借りました。",
-      "furigana": "{図書館|としょかん}で{本|ほん}を{三冊|さんさつ}{借|か}りました。",
+      "ja": "図書館で日本の雑誌を読みました。",
+      "furigana": "{図書館|としょかん}で{日本|にほん}の{雑誌|ざっし}を{読|よ}みました。",
       "target": "図書館",
-      "en": "I borrowed three books from the library.",
-      "zh": "我在圖書館借了三本書。"
+      "en": "I read a Japanese magazine at the library.",
+      "zh": "我在圖書館看了日本的雜誌。"
     },
     "tags": ["places", "school"],
     "freq": 2
@@ -488,11 +488,11 @@
     "id": "n5-v-0458",
     "zh": ["哪一個", "哪邊", "哪裡（禮貌說法）"],
     "ex": {
-      "ja": "お国はどちらですか。",
-      "furigana": "お{国|くに}はどちらですか。",
+      "ja": "コーヒーと紅茶と、どちらがいいですか。",
+      "furigana": "コーヒーと{紅茶|こうちゃ}と、どちらがいいですか。",
       "target": "どちら",
-      "en": "Which country are you from?",
-      "zh": "請問您是哪一國人？"
+      "en": "Which would you like, coffee or tea?",
+      "zh": "咖啡和紅茶，你要哪一個？"
     },
     "tags": ["question"],
     "freq": 2,

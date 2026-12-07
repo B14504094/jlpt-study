@@ -124,6 +124,20 @@ export function exampleTargetProblems(
   return out
 }
 
+/**
+ * Example sentences shared by different items (a word's example, a grammar point's examples, a checkpoint
+ * sentence): each item should show its own sentence, or the learner meets the same one under several words.
+ */
+export function sharedSentenceProblems(sentences: readonly { id: string; ja: string }[]): string[] {
+  const byText = new Map<string, Set<string>>()
+  for (const s of sentences) {
+    const key = s.ja.replace(/\s/g, '')
+    if (!byText.has(key)) byText.set(key, new Set())
+    byText.get(key)!.add(s.id)
+  }
+  return [...byText].filter(([, ids]) => ids.size > 1).map(([ja, ids]) => `the same example sentence is used by ${[...ids].join(', ')}: ${ja}`)
+}
+
 export function authoredVocabProblems(
   base: { word: string; reading: string; alt?: string[]; pos: Pos[] },
   a: AuthoredVocab,

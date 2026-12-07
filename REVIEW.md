@@ -14,7 +14,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 **27 critical, 110 major, 518 minor findings.**
 
-Fixed so far (ticked below): 27 critical, 110 major, 475 minor. 43 minor findings are left open on purpose (reason given).
+Fixed so far (ticked below): 27 critical, 110 major, 477 minor. 41 minor findings are left open on purpose (reason given).
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -1792,10 +1792,10 @@ To-do list: these stay open after the critical and major fixes.
   - Problem: Half-width brackets in Chinese text: 用法(1).
   - Fix: Use full-width brackets: 用法（1）.
   - Fixed: Step 2.
-- [ ] **m-216** `28 example sentences used by more than one item, for example n5-v-0322 / n5-v-0384 / n5-v-0566 (あの白い建物は病院です。)`
+- [x] **m-216** `28 example sentences used by more than one item, for example n5-v-0322 / n5-v-0384 / n5-v-0566 (あの白い建物は病院です。)`
   - Problem: The same example sentence appears under several words.
   - Fix: Write a different sentence for all but one of each group (list in scripts/review/out/data-duplicate-sentence.txt).
-  - Left open: 28 groups would need about 50 new example sentences; low learner impact
+  - Fixed: Step 2 follow-up.
 - [ ] **m-217** `src/i18n/en.json, zh-Hant.json`
   - Problem: Six keys are never used: nav.conjugation, common.cancel, practice.title, checkpoint.result.yourAnswer, conj.teTa.ending, practice.answerRomaji.
   - Fix: Delete the six keys from both files.
@@ -2940,10 +2940,10 @@ To-do list: these stay open after the critical and major fixes.
   - Problem: The test countdown counts interval ticks, so it runs slow in a background tab.
   - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
   - Fixed: Step 2.
-- [ ] **m-498** `REVIEW-antigravity.md › LIVE-006 (navigation)`
+- [x] **m-498** `REVIEW-antigravity.md › LIVE-006 (navigation)`
   - Problem: Leaving a test by a header link discards it without a warning (Quit asks).
   - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).
-  - Left open: HashRouter has no useBlocker; a leave warning would need a data router.
+  - Fixed: Step 2 follow-up.
 - [x] **m-499** `REVIEW-antigravity.md › CODE-014`
   - Problem: Engine and UI edge cases (kana ゆく → ゆいて, 関する passive, hiragana+extended kana drill with 0 questions, mock pause without Quit).
   - Fix: See REVIEW-antigravity.md (kept in scripts/review/notes/).

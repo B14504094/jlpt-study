@@ -7,6 +7,7 @@ import { buildMock, scoreMock, testSectionOf, type GuideLevel, type MockScore, t
 import { doneKey } from '../lib/path.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
+import { allowNextLeave, useLeaveGuard } from '../components/leaveGuard.ts'
 import { useForgetRoute, useResumable } from '../lib/resume.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
@@ -59,6 +60,8 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   const hasVoice = useJapaneseVoice()
   const navigate = useNavigate()
   const forgetRoute = useForgetRoute()
+  // The whole run is one exam: ask before leaving it in a section or between sections.
+  useLeaveGuard(run !== null && run.at < run.sections.length, t('checkpoint.quitConfirm'))
 
   const start = async () => {
     const seed = randomSeed()
@@ -104,6 +107,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
             onClick={() => {
               if (!window.confirm(t('checkpoint.quitConfirm'))) return
               forgetRoute()
+              allowNextLeave()
               navigate(back)
             }}
           >
@@ -125,6 +129,7 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
           questions={questions}
           minutes={section.minutes}
           quitTo={back}
+          guard={false}
           onFinish={(answers: Answers) => {
             const map = new Map(run.answers)
             questions.forEach((q, i) => map.set(q.qid, answers[i]))
