@@ -92,16 +92,16 @@
     "options": [
       "{大変|たいへん}そうですね。わたしの{仕事|しごと}も{手伝|てつだ}ってもらえませんか。",
       "{大変|たいへん}そうですね。よかったら、{何|なに}か{手伝|てつだ}いましょうか。",
-      "{大変|たいへん}そうですね。{早|はや}く{終|お}わるといいですね。"
+      "{大変|たいへん}そうですね。{早|はや}く{終|お}わるように、がんばってください。"
     ],
     "answer": 1,
     "translation": {
-      "en": "A colleague has a lot of work and looks busy. Your own work is finished, so you want to help. What do you say?\n1. That looks tough. Could you help me with my work too?\n2. That looks tough. If you like, shall I help with something?\n3. That looks tough. I hope you finish soon.",
-      "zhHant": "同事手上有很多工作，看起來很忙。你自己的工作已經做完了，想幫忙。這時候要說什麼？\n1. 看起來好辛苦喔。可以也幫我做我的工作嗎？\n2. 看起來好辛苦喔。可以的話，我來幫忙吧？\n3. 看起來好辛苦喔。希望你能早點做完。"
+      "en": "A colleague has a lot of work and looks busy. Your own work is finished, so you want to help. What do you say?\n1. That looks tough. Could you help me with my work too?\n2. That looks tough. If you like, shall I help with something?\n3. That looks tough. Keep going so you finish soon.",
+      "zhHant": "同事手上有很多工作，看起來很忙。你自己的工作已經做完了，想幫忙。這時候要說什麼？\n1. 看起來好辛苦喔。可以也幫我做我的工作嗎？\n2. 看起來好辛苦喔。可以的話，我來幫忙吧？\n3. 看起來好辛苦喔。加油，早點做完吧。"
     },
     "explain": {
-      "en": "〜ましょうか offers to do something for the other person: {何|なに}か{手伝|てつだ}いましょうか (shall I help with something?). Option 1 does the opposite and asks the busy colleague to help you, and option 3 is kind (〜といいですね means 'I hope'), but it does not offer any help.",
-      "zhHant": "「〜ましょうか」是主動提出要為對方做某事：「{何|なに}か{手伝|てつだ}いましょうか」（我來幫點忙吧）。選項1正好相反，是請忙碌的同事幫你；選項3雖然很體貼（「〜といいですね」是『希望…』），但並沒有說要幫忙。"
+      "en": "〜ましょうか offers to do something for the other person: {何|なに}か{手伝|てつだ}いましょうか (shall I help with something?). Option 1 does the opposite and asks the busy colleague to help you, and option 3 is kind (it cheers the colleague on), but it does not offer any help.",
+      "zhHant": "「〜ましょうか」是主動提出要為對方做某事：「{何|なに}か{手伝|てつだ}いましょうか」（我來幫點忙吧）。選項1正好相反，是請忙碌的同事幫你；選項3雖然很體貼（替同事加油），但並沒有說要幫忙。"
     }
   },
   {
@@ -111,18 +111,18 @@
     "setup": "{友達|ともだち}が、ずっと{行|い}きたかった{大学|だいがく}に{合格|ごうかく}しました。{友達|ともだち}に{何|なん}と{言|い}いますか。",
     "script": [],
     "options": [
-      "{合格|ごうかく}するといいね。{毎日|まいにち}がんばってるもんね。",
+      "{試験|しけん}、がんばってね。{毎日|まいにち}{勉強|べんきょう}してるもんね。",
       "{残念|ざんねん}だったね。でも、{毎日|まいにち}がんばってたもんね。",
       "{合格|ごうかく}おめでとう。{毎日|まいにち}がんばってたもんね。"
     ],
     "answer": 2,
     "translation": {
-      "en": "Your friend got into the university they had always wanted to go to. What do you say to your friend?\n1. I hope you pass. You've been working hard every day, after all.\n2. That's too bad. But you worked hard every day.\n3. Congratulations on passing! You worked hard every day, after all.",
-      "zhHant": "朋友考上了一直很想讀的大學。這時候要對朋友說什麼？\n1. 希望你考上。畢竟你每天都很努力嘛。\n2. 真可惜。不過你每天都很努力呢。\n3. 恭喜你考上！畢竟你每天都那麼努力嘛。"
+      "en": "Your friend got into the university they had always wanted to go to. What do you say to your friend?\n1. Good luck with the exam. You've been studying every day, after all.\n2. That's too bad. But you worked hard every day.\n3. Congratulations on passing! You worked hard every day, after all.",
+      "zhHant": "朋友考上了一直很想讀的大學。這時候要對朋友說什麼？\n1. 考試加油喔。畢竟你每天都在用功嘛。\n2. 真可惜。不過你每天都很努力呢。\n3. 恭喜你考上！畢竟你每天都那麼努力嘛。"
     },
     "explain": {
-      "en": "Your friend has already passed, so you congratulate them: {合格|ごうかく}おめでとう. 〜するといいね in option 1 ('I hope you pass') is said before the results come out, and {残念|ざんねん}だったね comforts someone who did not pass. All three end with もんね, which gives a reason in casual speech ('after all, you…').",
-      "zhHant": "朋友已經考上了，所以要說「{合格|ごうかく}おめでとう」（恭喜考上）。選項1的「〜するといいね」（希望你考上）是放榜前說的；「{残念|ざんねん}だったね」是安慰沒考上的人。三個選項最後的「もんね」都是口語中說明理由的說法（『畢竟你…嘛』）。"
+      "en": "Your friend has already passed, so you congratulate them: {合格|ごうかく}おめでとう. option 1 ('good luck with the exam') is said before the exam, and {残念|ざんねん}だったね comforts someone who did not pass. All three end with もんね, which gives a reason in casual speech ('after all, you…').",
+      "zhHant": "朋友已經考上了，所以要說「{合格|ごうかく}おめでとう」（恭喜考上）。選項1（考試加油）是考試前說的；「{残念|ざんねん}だったね」是安慰沒考上的人。三個選項最後的「もんね」都是口語中說明理由的說法（『畢竟你…嘛』）。"
     }
   }
 ]

@@ -296,10 +296,10 @@
       "quiz": [
         {
           "id": "n5-q-particles-09",
-          "ja": "{明日|あした}の{朝|あさ}、{九時|くじ}（　）{来|き}てください。",
+          "ja": "{明日|あした}の{朝|あさ}、{九時|くじ}（　）{来|き}ます。",
           "options": ["に", "で", "を", "が"],
           "answer": 0,
-          "translation": { "en": "Please come at nine tomorrow morning.", "zhHant": "請明天早上九點來。" },
+          "translation": { "en": "I'll come at nine tomorrow morning.", "zhHant": "我明天早上九點來。" },
           "explain": {
             "en": "{九時|くじ} is a fixed point in time, so it takes に. {明日|あした}の{朝|あさ} counts from today and needs no particle.",
             "zhHant": "「{九時|くじ}」是固定的時間點，所以加「に」。「{明日|あした}の{朝|あさ}」是以今天為基準的說法，不需要助詞。"
@@ -360,7 +360,7 @@
             "{来年|らいねん}、{外国|がいこく}に{行|い}きます。",
             "{机|つくえ}の{下|した}に{猫|ねこ}がいます。",
             "{毎晩|まいばん}{十時|じゅうじ}に{寝|ね}ます。",
-            "わからない{言葉|ことば}を{先生|せんせい}に{聞|き}きます。"
+            "{友達|ともだち}に{手紙|てがみ}を{書|か}きます。"
           ],
           "answer": 0,
           "explain": {
@@ -495,15 +495,15 @@
           "id": "n5-q-particles-16",
           "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
           "options": [
-            "{姉|あね}は{銀行|ぎんこう}で{働|はたら}いています。",
-            "{姉|あね}は{銀行|ぎんこう}に{働|はたら}いています。",
-            "{姉|あね}は{京都|きょうと}で{住|す}んでいます。",
+            "{私|わたし}は{図書館|としょかん}で{勉強|べんきょう}します。",
+            "{私|わたし}は{図書館|としょかん}に{勉強|べんきょう}します。",
+            "{子供|こども}は{公園|こうえん}に{遊|あそ}びます。",
             "{明日|あした}、{私|わたし}の{家|いえ}にパーティーがあります。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Working is an action, so {銀行|ぎんこう}で. {住|す}んでいます is about being somewhere and takes に, and the place of a party, which is an event, takes で.",
-            "zhHant": "工作是動作，所以說「{銀行|ぎんこう}で」。「{住|す}んでいます」表示停留在某處，要用「に」；派對是活動，地點要用「で」。"
+            "en": "Studying is an action, so {図書館|としょかん}で. Playing is an action too, so the park takes で, not に, and so does the place of a party, which is an event.",
+            "zhHant": "念書是動作，所以說「{図書館|としょかん}で」。玩也是動作，公園後面要用「で」，不是「に」；派對是活動，地點也要用「で」。"
           }
         }
       ]
@@ -704,8 +704,8 @@
         {
           "type": "text",
           "text": {
-            "en": "After a whole sentence, から means \"because\". The reason comes first, then から, then the result: {寒|さむ}いですから、{窓|まど}を{閉|し}めます \"It's cold, so I'll close the window\". English can put \"because\" at the start, but から always comes right after the reason. A noun or a な-adjective needs だ or です before this から: {休|やす}みだから. {休|やす}みから alone means \"from the holiday\".",
-            "zhHant": "「から」接在完整的句子後面，表示『因為』。順序是原因在前，接著是「から」，最後是結果：「{寒|さむ}いですから、{窓|まど}を{閉|し}めます」是『很冷，所以我要關窗』。中文的『因為』放在原因前面，日語的「から」則一定緊接在原因後面。名詞和「な」形容詞後面要先加「だ」或「です」：「{休|やす}みだから」；只說「{休|やす}みから」的話，意思是『從假日開始』。"
+            "en": "After a whole sentence, から means \"because\". The reason comes first, then から, then the result: {寒|さむ}いですから、{窓|まど}を{閉|し}めます \"It's cold, so I'll close the window\". English can put \"because\" at the start, but から always comes right after the reason. A noun or a な-adjective needs です before this から: {休|やす}みですから. {休|やす}みから alone means \"from the holiday\". (In casual speech です becomes だ, as the topic on polite and plain style shows later.)",
+            "zhHant": "「から」接在完整的句子後面，表示『因為』。順序是原因在前，接著是「から」，最後是結果：「{寒|さむ}いですから、{窓|まど}を{閉|し}めます」是『很冷，所以我要關窗』。中文的『因為』放在原因前面，日語的「から」則一定緊接在原因後面。名詞和「な」形容詞後面要先加「です」：「{休|やす}みですから」；只說「{休|やす}みから」的話，意思是『從假日開始』。（口語中「です」會變成「だ」，之後的『禮貌體與普通體』主題會介紹。）"
           }
         },
         {
@@ -717,9 +717,9 @@
           ],
           "rows": [
             ["{駅|えき}から", { "en": "from the station", "zhHant": "從車站" }, { "en": "noun + から: starting point", "zhHant": "名詞＋「から」：起點" }],
-            ["{雨|あめ}だから", { "en": "because it's raining", "zhHant": "因為下雨" }, { "en": "noun + だ + から: reason", "zhHant": "名詞＋「だ」＋「から」：原因" }],
+            ["{雨|あめ}ですから", { "en": "because it's raining", "zhHant": "因為下雨" }, { "en": "noun + です + から: reason", "zhHant": "名詞＋「です」＋「から」：原因" }],
             ["{暇|ひま}ですから", { "en": "because I'm free", "zhHant": "因為有空" }, { "en": "な-adjective + です + から: reason", "zhHant": "「な」形容詞＋「です」＋「から」：原因" }],
-            ["{高|たか}いから", { "en": "because it's expensive", "zhHant": "因為很貴" }, { "en": "い-adjective + から: reason", "zhHant": "「い」形容詞＋「から」：原因" }],
+            ["{高|たか}いですから", { "en": "because it's expensive", "zhHant": "因為很貴" }, { "en": "い-adjective + です + から: reason", "zhHant": "「い」形容詞＋「です」＋「から」：原因" }],
             ["{行|い}きますから", { "en": "because I'm going", "zhHant": "因為要去" }, { "en": "verb + から: reason", "zhHant": "動詞＋「から」：原因" }]
           ]
         },
@@ -758,15 +758,15 @@
           "id": "n5-q-particles-24",
           "ask": { "en": "Which sentence correctly says \"It's rainy, so I'll stay home\"?", "zhHant": "『因為下雨，所以待在家裡』的正確說法是哪一句？" },
           "options": [
-            "{雨|あめ}だから、{家|いえ}にいます。",
+            "{雨|あめ}ですから、{家|いえ}にいます。",
             "{雨|あめ}から、{家|いえ}にいます。",
-            "から{雨|あめ}だ、{家|いえ}にいます。",
+            "から{雨|あめ}です、{家|いえ}にいます。",
             "{家|いえ}にいます、から{雨|あめ}です。"
           ],
           "answer": 0,
           "explain": {
-            "en": "{雨|あめ} is a noun, so it needs だ before から. {雨|あめ}から would mean \"from the rain\", and から never comes before the reason.",
-            "zhHant": "「{雨|あめ}」是名詞，要先加「だ」再接「から」。「{雨|あめ}から」會變成『從雨開始』；而且「から」不能放在原因前面。"
+            "en": "{雨|あめ} is a noun, so it needs です before から. {雨|あめ}から would mean \"from the rain\", and から never comes before the reason.",
+            "zhHant": "「{雨|あめ}」是名詞，要先加「です」再接「から」。「{雨|あめ}から」會變成『從雨開始』；而且「から」不能放在原因前面。"
           }
         }
       ]

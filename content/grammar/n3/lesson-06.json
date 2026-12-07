@@ -533,10 +533,10 @@
     "order": [
       {
         "prefix": "{今日|きょう}は",
-        "pieces": ["{十二月|じゅうにがつ}", "にしては", "{暖|あたた}か", "すぎる"],
-        "suffix": "ような{気|き}がします。",
-        "en": "I feel like it's much too warm today for December.",
-        "zhHant": "我覺得以十二月來說，今天好像太暖和了。"
+        "pieces": ["{十二月|じゅうにがつ}", "にしては", "ずいぶん", "{暖|あたた}かい"],
+        "suffix": "ですね。",
+        "en": "It's very warm today for December.",
+        "zhHant": "以十二月來說，今天相當暖和呢。"
       }
     ]
   }

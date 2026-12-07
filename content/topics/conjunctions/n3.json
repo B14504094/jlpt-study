@@ -102,10 +102,10 @@
       "quiz": [
         {
           "id": "n3-q-conjunctions-03",
-          "ja": "{雨|あめ}がかなり{強|つよ}くなってきた。（　）、{予定|よてい}どおり{出発|しゅっぱつ}しよう。",
+          "ja": "{雨|あめ}がかなり{強|つよ}くなってきた。（　）、{予定|よてい}の{時間|じかん}に{出発|しゅっぱつ}しよう。",
           "options": ["それでも", "ところが", "それなのに", "すると"],
           "answer": 0,
-          "translation": { "en": "The rain has got quite heavy. Even so, let's set off as planned.", "zhHant": "雨變得相當大了。即使如此，我們還是照預定出發吧。" },
+          "translation": { "en": "The rain has got quite heavy. Even so, let's set off at the planned time.", "zhHant": "雨變得相當大了。即使如此，我們還是照預定的時間出發吧。" },
           "explain": {
             "en": "The second sentence is the speaker's own decision (〜しよう), and of these words only それでも can introduce one. ところが and それなのに must be followed by something that actually happened, and すると reports what happened next.",
             "zhHant": "第二句是說話者自己的決定（「〜しよう」），這幾個詞裡只有「それでも」能引出意志。「ところが」和「それなのに」後面一定是實際發生的事，「すると」是描述接下來發生了什麼。"

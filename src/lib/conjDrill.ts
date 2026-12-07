@@ -499,7 +499,10 @@ export function buildConjSession(vocab: readonly VocabItem[], cfg: DrillConfig, 
 
 // ---------- checkpoints ----------
 
-/** Verb forms tested at the end of a level: the basic forms for N5, every form from N4 on. */
+/**
+ * Verb forms tested at the end of a level: the basic forms for N5, every form from N4 on. The study path's
+ * drill step (?level=) drills the same forms, so it sits after the lessons that teach them (N4: grammar 8).
+ */
 export function checkpointVerbForms(level: Level): readonly VerbForm[] {
   return level === 'N5' ? N5_VERB_FORMS : VERB_FORMS
 }

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Level, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { hasKanji, stripFurigana, wordFurigana } from '../lib/furigana.ts'
@@ -9,6 +9,7 @@ import { meaningText } from '../lib/questions.ts'
 import { conjugableOf } from '../lib/wordClass.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings } from '../store/settings.ts'
+import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
 import { LangText, Loc } from './Loc.tsx'
 import { Chip, SpeakButton } from './ui.tsx'
@@ -36,11 +37,14 @@ export function ExampleLine({
   furigana,
   translation,
   mark,
+  level,
   className = '',
 }: {
   furigana: string
   translation: { en: string; zhHant: string }
   mark?: Mark
+  /** The level whose study path shows the sentence: notes on grammar it uses ahead of time. */
+  level?: Level
   className?: string
 }) {
   return (
@@ -48,6 +52,7 @@ export function ExampleLine({
       <div className="min-w-0 flex-1">
         <Ja text={furigana} mark={mark} block className="text-lg leading-loose" />
         <Loc text={translation} block className="text-sm text-slate-600 dark:text-slate-300" />
+        <AheadNotes level={level} ja={furigana} className="mt-1" />
       </div>
       <SpeakButton text={stripFurigana(furigana)} className="-mr-2" />
     </div>
@@ -146,6 +151,7 @@ export function VocabCard({
           furigana={item.example.furigana}
           translation={{ en: item.example.en, zhHant: item.example.zhHant }}
           mark={targetMark(item.example.ja, item.example.target)}
+          level={item.level}
         />
       )}
       {conjugates && (

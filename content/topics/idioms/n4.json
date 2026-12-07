@@ -264,15 +264,15 @@
           "id": "n4-q-idioms-05",
           "ask": { "en": "You serve a Japanese guest some Taiwanese food. What do you say?", "zhHant": "你請日本客人吃台灣菜，這時要說什麼？" },
           "options": [
-            "お{口|くち}が{広|ひろ}いといいのですが。",
-            "お{口|くち}に{合|あ}うといいのですが。",
-            "お{顔|かお}に{合|あ}うといいのですが。",
-            "お{目|め}がないといいのですが。"
+            "お{口|くち}が{広|ひろ}いかどうか、わかりませんが。",
+            "お{口|くち}に{合|あ}うかどうか、わかりませんが。",
+            "お{顔|かお}に{合|あ}うかどうか、わかりませんが。",
+            "お{目|め}がないかどうか、わかりませんが。"
           ],
           "answer": 1,
           "explain": {
-            "en": "{口|くち}に{合|あ}う means \"to suit someone's taste\", and お{口|くち}に{合|あ}うといいのですが is a polite \"I hope you like it\". The other options mix up the body parts and mean nothing.",
-            "zhHant": "「{口|くち}に{合|あ}う」是『合口味』，「お{口|くち}に{合|あ}うといいのですが」是客氣地說『希望合您的口味』。其他選項把身體部位用錯了，意思不通。"
+            "en": "{口|くち}に{合|あ}う means \"to suit someone's taste\", and お{口|くち}に{合|あ}うかどうか、わかりませんが is a polite \"I'm not sure it's to your taste, but…\". The other options mix up the body parts and mean nothing.",
+            "zhHant": "「{口|くち}に{合|あ}う」是『合口味』，「お{口|くち}に{合|あ}うかどうか、わかりませんが」是客氣地說『不知道合不合您的口味』。其他選項把身體部位用錯了，意思不通。"
           }
         },
         {

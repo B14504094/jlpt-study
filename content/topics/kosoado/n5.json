@@ -196,7 +196,7 @@
             "en": "You are on the phone with a friend who is at the station. You ask whether it is raining where your friend is.",
             "zhHant": "你和在車站的朋友講電話，想問朋友那裡有沒有下雨。"
           },
-          "ja": "（　）は{雨|あめ}が{降|ふ}っていますか。",
+          "ja": "（　）は{雨|あめ}ですか。",
           "options": ["そこ", "ここ", "あそこ", "どこ"],
           "answer": 0,
           "translation": { "en": "Is it raining there?", "zhHant": "你那裡在下雨嗎？" },
@@ -258,14 +258,14 @@
           },
           "options": [
             "レストランはあちらです。",
-            "レストランはあっちだよ。",
+            "レストランはあっちです。",
             "レストランはあのです。",
             "レストランはどちらです。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Staff speak politely to guests, so あちらです. あっちだよ is casual, あの needs a noun after it, and どちら would make it a question.",
-            "zhHant": "工作人員對客人要用禮貌說法，所以是「あちらです」。「あっちだよ」是口語，「あの」後面要接名詞，「どちら」則是疑問詞。"
+            "en": "Staff speak politely to guests, so あちらです. あっち is the casual word, あの needs a noun after it, and どちら would make it a question.",
+            "zhHant": "工作人員對客人要用禮貌說法，所以是「あちらです」。「あっち」是口語的說法，「あの」後面要接名詞，「どちら」則是疑問詞。"
           }
         },
         {

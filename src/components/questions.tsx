@@ -418,6 +418,7 @@ export function FlashView({
                   furigana={vocab.example.furigana}
                   translation={{ en: vocab.example.en, zhHant: vocab.example.zhHant }}
                   mark={targetMark(vocab.example.ja, vocab.example.target)}
+                  level={vocab.level}
                 />
               </div>
             )}
@@ -438,6 +439,7 @@ export function FlashView({
                   className="mt-4 border-t border-slate-100 pt-3 text-left dark:border-slate-800"
                   furigana={grammar.examples[0].furigana}
                   translation={{ en: grammar.examples[0].en, zhHant: grammar.examples[0].zhHant }}
+                  level={grammar.level}
                 />
               </div>
             )}

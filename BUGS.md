@@ -186,3 +186,371 @@ No critical bugs were found. All major bugs and most minor ones are fixed, each 
   - React Router also warned about deep links with broken percent encoding, such as `#/kanji/%`. Those links show the friendly not-found page.
 - **Failed requests:** all were chunk loads aborted by the test scripts' own navigation (`net::ERR_ABORTED`, `NS_BINDING_ABORTED`, `Load request cancelled`), or the deliberate offline runs before the service worker had installed. Those offline pages show "could not be loaded" with a Try again button.
 - **Observation (not a bug):** without the service-worker cache, Search, Placement, Review, Mistakes and the conjugation drill fetch about 746 chunk files (2.8 MB) on each visit. The service worker precaches them on the first visit.
+
+# Teaching order, December 2026
+
+Scope: every step of the N5–N1 study paths. That covers topics, grammar lessons, vocabulary example sentences, kanji lessons, reading, listening, practice quizzes, conjugation drills and checkpoint tests. The question for each step: does it use a verb form, adjective form or grammar point that no earlier step has taught?
+
+How it was checked:
+- **The scanner:** `scripts/lib/taught.ts`. It runs as `npm run audit:taught` and is part of `npm run validate`.
+- **Taught-by-step map:** it records which forms and grammar points each step introduces, in path order:
+  - the polite style at Sentence basics;
+  - the N5 verb forms in the order of みんなの日本語 and Genki: ましょう/たい, then て-form, then ない-form, then plain forms and た-form, and so on;
+  - the N4 forms: potential, volitional, conditionals, imperative, 〜てみる/おく/しまう, giving and receiving, hearsay, passive and causative;
+  - 112 grammar points from N4 to N1 that the scanner can find by their own patterns. These are the points whose shape is distinctive enough to spot in a sentence.
+  - Topics that teach a point before its grammar lesson count as teaching it. For example, the N4 particles topic teaches によると and について.
+- **Tokenizing:** kuromoji tokenizes the Japanese of each step, and every use before the teaching step is flagged.
+- **What is not flagged:**
+  - words that are explained right there, such as a reading glossary or the terms a topic lists;
+  - set phrases learnt as words, such as greetings and ください.
+- **Kanji and vocabulary:** not checked this way. Every sentence shows furigana, and every word links to the dictionary.
+- **Conjugation drills:** the drill step must come after the lessons that teach every form it drills.
+
+Results, as uses found before the step that teaches them:
+
+| Level | Found | Fixed by the split | Fixed by moves, rewrites, glosses or scanner corrections | Left, each with a "Comes later" note |
+|---|---|---|---|---|
+| N5 | 218 | 33 | 94 | 91 |
+| N4 | 159 | 0 | 99 | 60 |
+| N3 | 108 | 0 | 85 | 23 |
+| N2 | 30 | 0 | 12 | 18 |
+| N1 | 18 | 0 | 5 | 13 |
+| **Total** | **533** | **33** | **295** | **205** |
+
+The third column also counts the scanner's own false positives, which are listed in T-06. These were removed by fixing the scanner, not the content, and the two kinds were not counted apart.
+
+## T-01 Sentence basics showed plain forms before any verb was taught — major
+
+- **Where:** N5 path step 3, the "Sentence basics" topic.
+- **Problem:** its polite-vs-plain table and examples used 行かない, 行った, 安かった and 元気じゃなかった. At step 3 the learner has met no verbs and no conjugation rules.
+- **Fix:** the topic is split in two.
+  - **Sentence basics** stays at step 3. It covers word order, the idea of particles, the polite style and か questions:
+    - N + です / じゃありません / でした;
+    - V + ます / ません / ました / ませんでした;
+    - い- and な-adjectives with です.
+    - Its quiz tests only these.
+  - **Polite and plain style** is a new topic at N5 step 45. It holds the polite-vs-plain table, the plain forms of verbs, adjectives and nouns, and when to use each style. It comes after grammar lessons 7–9 (て-form, ない-form, plain forms and た-form, the verb groups) and the conjugation drill.
+- **Saved progress:** a learner who finished or skipped Sentence basics before the split also gets Polite and plain style. This applies to saves on the device (store version 2) and to backups made before the split (export version 1).
+- **Tests:**
+  - `tests/split-steps.test.ts`;
+  - `tests/taught.test.ts`, which puts Polite and plain back at step 3 and expects the check to flag it;
+  - `e2e/teaching-order.spec.ts`.
+
+## T-02 Steps that came before what they use — moved
+
+The keys of moved steps did not change, so finished steps stay finished.
+
+| Level | Step | Was | Now | Why |
+|---|---|---|---|---|
+| N5 | Sentence-ending particles (topic) | step 28 | step 46, after Polite and plain style | Its examples are casual speech: 9 uses of plain forms and a volitional (行こう) |
+| N4 | Conjugation drill | step 2 | step 38, after grammar lesson 8 | It drills potential, volitional, conditional, imperative, passive and causative forms, which grammar lessons 1–8 teach. The drill linked from a path step now picks that level's forms: the N5 forms for N5, every form from N4 on |
+| N4 | Reading: short passages | step 18 | step 30, after grammar lesson 6 | The passages use 〜てほしい (5 uses) and 〜てしまう / 〜ておく (3 uses), which grammar lessons 5–6 teach |
+| N4 | Listening: verbal expressions | step 38 | step 41, after grammar lesson 8 | An item answers with 〜させてください, a causative form |
+| N4 | Listening: quick response | step 23 | step 78, after grammar lesson 14 | The replies use keigo (召し上がる, お〜になる: lesson 14), 〜てくれる / 〜てもらう, 〜ていただけませんか, the causative, hearsay and 〜ちゃう |
+| N4 | Grammar point 〜させてください (n4-g-042) | grammar lesson 6 | grammar lesson 8, after the causative | It is built on the causative form |
+
+## T-03 Quiz, drill and test items that tested later grammar — rewritten
+
+A quiz may only test what earlier steps taught, so these items were rewritten with taught grammar, not explained with a note.
+
+- **N5 particles topic:**
+  - quizzes 09, 11, 16 and 24 now use polite forms;
+  - the から (because) section, its table and its examples are now polite: 〜ですから.
+- **Other N5 topics:**
+  - こそあど quizzes 06 and 07;
+  - question words quizzes 07 and 16;
+  - conjunctions quiz 06, which is now polite けど vs しかし.
+- **N5 reading and listening:**
+  - cloze n5-cz-001 (にぎやかです);
+  - listening n5-ls-017, its setup line.
+- **N5 greetings lesson:** 11 example sentences rewritten in polite style (`content/vocab/n5/done/batch-13.json`).
+- **N4 grammar:**
+  - n4-g-010 fill-in 1;
+  - n4-g-083 word order (窓を開けると…匂いがします).
+- **N4 reading:** an n4-rd-004 option.
+- **N4 topics:**
+  - idioms quiz 05 (かどうか、わかりませんが);
+  - particles quizzes:
+    - 11: the wrong option uses も;
+    - 12: now tests について;
+    - 14: now ニュースによると….
+- **N3 grammar:** word order for n3-g-042 and n3-g-058.
+- **N3 reading options:**
+  - べき → たほうがいい;
+  - といい → のがいい;
+  - つもり → と思っていた.
+- **N3 listening:** n3-ls-026 and n3-ls-027 options and explanations.
+- **N3 topics:**
+  - conjunctions quiz 03 (予定の時間に);
+  - transitivity quiz 06 (〜ように、手紙を書きました).
+- **N2 grammar:** n2-g-051 fill-in (しかありません) and n2-g-096 fill-in (ことなので).
+- **N2 reading:** an n2-rd-010 option (ではなく).
+- **N1 grammar:** n1-g-001 fill-in (大きな歓声).
+
+## T-04 Reading passages with later grammar — glossed
+
+Each passage now has a glossary entry for the phrase:
+- **N3:** n3-rd-007 思われる, n3-rd-010 言われたとおりに, n3-rd-011 退屈しないで済む;
+- **N2:** n2-rd-016 につき;
+- **N1:** n1-rd-011 信用するに足らない.
+
+## T-05 Example sentences that use a later form — "Comes later" notes
+
+These sentences are vocabulary or grammar examples, topic examples and tables, or listening lines. A natural sentence for the word often needs a form taught a few steps later, so they keep their wording. Under each one, the app now shows a note, for example:
+
+> Comes later: 待って: て-form, N5 grammar lesson 7
+
+- **Link:** the note links to the lesson or topic that teaches the form.
+- **Source:** the notes are in `content/ahead.json`. `npm run audit:taught -- --add` writes them, and `npm run data:merge` builds them into `src/data/ahead.json`.
+- **What validate checks:**
+  - every use before its lesson has a note, or is in a place where notes are allowed;
+  - no note is stale;
+  - a quiz, a drill or a test is never covered by a note.
+
+The 205 uses with notes, by level, with path step, words, form and the lesson that teaches it:
+
+
+### N5 (91)
+
+- Step 2 `topic:pronunciation`, topic pronunciation § long-vowels: 「おばあさんはビールを飲みます。」, 飲みます: polite ます / です forms (taught at N5 topic:sentence-basics)
+- Step 2 `topic:pronunciation`, topic pronunciation § long-vowels: 「先生は東京にいます。」, います: polite ます / です forms (taught at N5 topic:sentence-basics)
+- Step 2 `topic:pronunciation`, topic pronunciation § small-tsu: 「ちょっと待ってください。」, 待って: て-form (taught at N5 grammar:7)
+- Step 2 `topic:pronunciation`, topic pronunciation § devoicing: 「行きます」, 行きます: polite ます / です forms (taught at N5 topic:sentence-basics)
+- Step 6 `vocab:1`, n5-v-0216 example: 「すみませんが、もう少しゆっくり話してください。」, 話して: て-form (taught at N5 grammar:7)
+- Step 6 `vocab:1`, n5-v-0250 example: 「ここでバスを待ちましょう。」, 待ちましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 7 `vocab:2`, n5-v-0365 example: 「すみません、それを見せてください。」, 見せて: て-form (taught at N5 grammar:7)
+- Step 7 `vocab:2`, n5-v-0474 example: 「お金がないから、何も買いません。」, ないから: plain form (taught at N5 grammar:9)
+- Step 7 `vocab:2`, n5-v-0474 example: 「お金がないから、何も買いません。」, ないから: 〜から (because) (taught at N5 topic:particles)
+- Step 7 `vocab:2`, n5-v-0491 example: 「部屋がきれいになりました。」, きれいになりました: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 7 `vocab:2`, n5-v-0620 example: 「妹はまだ学校から帰っていません。」, 帰っていません: て-form (taught at N5 grammar:7)
+- Step 7 `vocab:2`, n5-v-0652 example: 「もう十二時ですよ。寝ましょう。」, 寝ましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 7 `vocab:2`, n5-v-0445 example: 「どうぞ、こちらに座ってください。」, 座って: て-form (taught at N5 grammar:7)
+- Step 7 `vocab:2`, n5-v-0463 example: 「どの辞書を使っていますか。」, 使っています: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § wa-topic: 「猫は好きですが、犬は好きじゃありません。」, 好きですが: 〜が / 〜けど (but) (taught at N5 topic:conjunctions)
+- Step 10 `topic:particles`, topic particles § wo-object: 「この道をまっすぐ歩いてください。」, 歩いて: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § de-uses: 「ボールペンで名前を書いてください。」, 書いて: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § ni-vs-de: 「公園で子供が遊んでいます」, 遊んでいます: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § ni-vs-de: 「東京に住んでいます」, 住んでいます: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § ni-vs-de: 「東京で働いています」, 働いています: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § to-and-ya: 「先生は「明日テストがあります」と言いました。」, と言いました: 〜と言う (taught at N5 grammar:10)
+- Step 10 `topic:particles`, topic particles § no-linking: 「駅の前の店で会いましょう。」, 会いましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 10 `topic:particles`, topic particles § kara-reason: 「時間がありませんから、タクシーで行きましょう。」, 行きましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 10 `topic:particles`, topic particles § ka-or: 「ペンか鉛筆で書いてください。」, 書いて: て-form (taught at N5 grammar:7)
+- Step 10 `topic:particles`, topic particles § dake-kurai: 「駅まで歩いて十五分ぐらいです。」, 歩いて: て-form (taught at N5 grammar:7)
+- Step 11 `vocab:3`, n5-v-0421 example: 「せっけんで手を洗いましょう。」, 洗いましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 11 `vocab:3`, n5-v-0649 example: 「本をたくさん読んで、目が疲れました。」, 読んで: て-form (taught at N5 grammar:7)
+- Step 13 `topic:kosoado`, topic kosoado § koko-soko: 「そこに座ってください。」, 座って: て-form (taught at N5 grammar:7)
+- Step 13 `topic:kosoado`, topic kosoado § sou-desu: 「そうですか。日本の冬は寒いでしょう？」, 寒いでしょう: 〜でしょう / 〜だろう (taught at N5 grammar:10)
+- Step 14 `vocab:4`, n5-v-0566 example: 「熱があるので、病院へ行きます。」, あるので: plain form (taught at N5 grammar:9)
+- Step 14 `vocab:4`, n5-v-0566 example: 「熱があるので、病院へ行きます。」, あるので: 〜ので (because) (taught at N5 grammar:11)
+- Step 14 `vocab:4`, n5-v-0339 example: 「姉は今、大阪に住んでいます。」, 住んでいます: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0208 example: 「明日のパーティーに何を着て行きますか。」, 着て行きます: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0111 example: 「友達に日本語を教えています。」, 教えています: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0154 example: 「ボールペンで名前を書いてください。」, 書いて: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0369 example: 「兄は大学で英語を勉強しています。」, しています: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0531 example: 「兄は東京のレストランで働いています。」, 働いています: て-form (taught at N5 grammar:7)
+- Step 15 `vocab:5`, n5-v-0605 example: 「このホテルは部屋が広くてきれいです。」, 広くて: 〜くて / 〜で (taught at N5 grammar:8)
+- Step 18 `topic:numbers`, topic numbers § counters-k-s: 「この薬は1日に3回飲んでください。」, 飲んで: て-form (taught at N5 grammar:7)
+- Step 18 `topic:numbers`, topic numbers § lengths-of-time: 「駅まで歩いて10分ぐらいです。」, 歩いて: て-form (taught at N5 grammar:7)
+- Step 18 `topic:numbers`, topic numbers § lengths-of-time: 「東京に三年住んでいます。」, 住んでいます: て-form (taught at N5 grammar:7)
+- Step 19 `vocab:6`, n5-v-0512 example: 「ここからタクシーに乗りましょう。」, 乗りましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 19 `vocab:6`, n5-v-0221 example: 「いろいろな国の人と話したいです。」, 話したいです: 〜たい (taught at N5 grammar:6)
+- Step 19 `vocab:6`, n5-v-0635 example: 「この道は車が多くて、危ないです。」, 多くて: 〜くて / 〜で (taught at N5 grammar:8)
+- Step 19 `vocab:6`, n5-v-0435 example: 「天気がいいですから、散歩しましょう。」, しましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 19 `vocab:6`, n5-v-0064 example: 「うちの犬は白くて小さいです。」, 白くて: 〜くて / 〜で (taught at N5 grammar:8)
+- Step 19 `vocab:6`, n5-v-0065 example: 「今、宿題をしています。」, しています: て-form (taught at N5 grammar:7)
+- Step 22 `vocab:7`, n5-v-0202 example: 「今日は日曜日ですが、会社へ行きます。」, 日曜日ですが: 〜が / 〜けど (but) (taught at N5 topic:conjunctions)
+- Step 22 `vocab:7`, n5-v-0325 example: 「毎週水曜日にピアノを習っています。」, 習っています: て-form (taught at N5 grammar:7)
+- Step 22 `vocab:7`, n5-v-0539 example: 「今日は早く寝ましょう。」, 寝ましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 22 `vocab:7`, n5-v-0586 example: 「駅まで歩いて五分です。」, 歩いて: て-form (taught at N5 grammar:7)
+- Step 23 `vocab:8`, n5-v-0685 example: 「夜は一人で歩かないでください。」, 歩かないで: ない-form (〜ないで, 〜なければ, 〜なくても) (taught at N5 grammar:8)
+- Step 23 `vocab:8`, n5-v-0214 example: 「明日の朝、九時に駅で会いましょう。」, 会いましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 23 `vocab:8`, n5-v-0286 example: 「駅まで歩いて三分です。」, 歩いて: て-form (taught at N5 grammar:7)
+- Step 23 `vocab:8`, n5-v-0297 example: 「金曜日の七時に駅で会いましょう。」, 会いましょう: 〜ましょう (taught at N5 grammar:6)
+- Step 26 `vocab:9`, n5-v-0703 example: 「六番のバスに乗ってください。」, 乗って: て-form (taught at N5 grammar:7)
+- Step 26 `vocab:9`, n5-v-0147 example: 「母は今、スーパーで買い物をしています。」, しています: て-form (taught at N5 grammar:7)
+- Step 26 `vocab:9`, n5-v-0633 example: 「あの店は夜十時まで開いています。」, 開いています: て-form (taught at N5 grammar:7)
+- Step 26 `vocab:9`, n5-v-0664 example: 「この時計は安かったですが、とてもいいです。」, 安かったですが: 〜が / 〜けど (but) (taught at N5 topic:conjunctions)
+- Step 26 `vocab:9`, n5-v-0045 example: 「もう一度ゆっくり言ってください。」, 言って: て-form (taught at N5 grammar:7)
+- Step 26 `vocab:9`, n5-v-0191 example: 「日本語の歌を聞いて、言葉を覚えます。」, 聞いて: て-form (taught at N5 grammar:7)
+- Step 28 `vocab:10`, n5-v-0137 example: 「この仕事が終わってから、休みましょう。」, 終わって: て-form (taught at N5 grammar:7)
+- Step 28 `vocab:10`, n5-v-0137 example: 「この仕事が終わってから、休みましょう。」, 終わって: 〜てから (taught at N5 grammar:8)
+- Step 28 `vocab:10`, n5-v-0410 example: 「このペンを使ってもいいですか。」, 使って: て-form (taught at N5 grammar:7)
+- Step 28 `vocab:10`, n5-v-0410 example: 「このペンを使ってもいいですか。」, 使って: 〜てもいい (taught at N5 grammar:7)
+- Step 28 `vocab:10`, n5-v-0622 example: 「友達を一時間待ちましたが、来ませんでした。」, 待ちましたが: 〜が / 〜けど (but) (taught at N5 topic:conjunctions)
+- Step 28 `vocab:10`, n5-v-0134 example: 「この本は面白くて、一日で読みました。」, 面白くて: 〜くて / 〜で (taught at N5 grammar:8)
+- Step 29 `vocab:11`, n5-v-0585 example: 「父の車は古いですが、よく走ります。」, 古いですが: 〜が / 〜けど (but) (taught at N5 topic:conjunctions)
+- Step 29 `vocab:11`, n5-v-0075 example: 「猫が車の上で寝ています。」, 寝ています: て-form (taught at N5 grammar:7)
+- Step 29 `vocab:11`, n5-v-0296 example: 「猫が椅子の下で寝ています。」, 寝ています: て-form (taught at N5 grammar:7)
+- Step 29 `vocab:11`, n5-v-0361 example: 「天気がいいから、外で遊びましょう。」, いいから: plain form (taught at N5 grammar:9)
+- Step 29 `vocab:11`, n5-v-0559 example: 「次の角を左に曲がってください。」, 曲がって: て-form (taught at N5 grammar:7)
+- Step 29 `vocab:11`, n5-v-0616 example: 「銀行の前にタクシーが止まっています。」, 止まっています: て-form (taught at N5 grammar:7)
+- Step 32 `topic:conjunctions`, topic conjunctions § contrast: 「この町は小さい。しかし、店は多い。」, 小さい: plain form (taught at N5 grammar:9)
+- Step 32 `topic:conjunctions`, topic conjunctions § contrast: 「高いけど、おいしいよ。」, 高いけど: plain form (taught at N5 grammar:9)
+- Step 34 `vocab:13`, n5-v-0656 example: 「日本語がもっと上手になりたいです。」, 上手になりたいです: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 39 `vocab:15`, n5-v-0513 example: 「寝る前に歯をみがきます。」, 寝る: plain form (taught at N5 grammar:9)
+- Step 39 `vocab:15`, n5-v-0535 example: 「寒くて、鼻が赤くなりました。」, 赤くなりました: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 40 `vocab:16`, n5-v-0181 example: 「母が作るカレーは少し甘いです。」, 作る: plain form (taught at N5 grammar:9)
+- Step 41 `vocab:17`, n5-v-0129 example: 「毎晩、寝る前にお風呂に入ります。」, 寝る: plain form (taught at N5 grammar:9)
+- Step 46 `topic:ending-particles`, topic ending-particles § heard-not-used: 「行こうぜ！」, 行こうぜ: volitional form (taught at N4 grammar:2)
+- Step 52 `vocab:21`, n5-v-0333 example: 「朝と夜は涼しくなりました。」, 涼しくなりました: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 62 `topic:onomatopoeia`, topic onomatopoeia § first-manner: 「だんだん暖かくなりました。」, 暖かくなりました: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 62 `topic:onomatopoeia`, topic onomatopoeia § first-manner: 「子供はどんどん大きくなります。」, 大きくなります: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 65 `vocab:27`, n5-v-0170 example: 「かばんが古くなりましたから、新しいのが欲しいです。」, 古くなりましたから: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 71 `vocab:29`, n5-v-0224 example: 「冬は五時ごろ暗くなります。」, 暗くなります: 〜くなる / 〜になる (taught at N5 grammar:13)
+- Step 73 `vocab:31`, n5-v-0690 example: 「ラジオを聞きながら、朝ご飯を食べます。」, 聞きながら: 〜ながら (taught at N4 grammar:9)
+- Step 73 `vocab:31`, n5-v-0334 example: 「毎日、漢字を五つずつ覚えます。」, ずつ: 〜ずつ (n4-g-089, taught at N4 grammar:13)
+- Step 78 `topic:proverbs`, topic proverbs § effort-and-patience: 「毎日漢字を三つ覚えます。塵も積もれば山となりますから。」, 積もれば: conditional (〜ば / 〜たら / 〜なら / 〜と) (taught at N4 grammar:3)
+- Step 78 `topic:proverbs`, topic proverbs § old-grammar: 「急げば」, 急げば: conditional (〜ば / 〜たら / 〜なら / 〜と) (taught at N4 grammar:3)
+- Step 78 `topic:proverbs`, topic proverbs § old-grammar: 「回れ」, 回れ: imperative (〜なさい, command form) (taught at N4 grammar:4)
+
+### N4 (60)
+
+- Step 2 `vocab:1`, n4-v-0032 example: 「もし時間があったら、一緒に映画を見ませんか。」, あったら: conditional (〜ば / 〜たら / 〜なら / 〜と) (taught at N4 grammar:3)
+- Step 2 `vocab:1`, n4-v-0049 example: 「ここで写真を撮ってはだめですよ。」, 撮ってはだめですよ: 〜ちゃだめ／〜てはだめ (n4-g-105, taught at N4 grammar:15)
+- Step 2 `vocab:1`, n4-v-0112 example: 「この部屋は広いし、それに駅にも近いです。」, 広いし: 〜のに / 〜し (taught at N4 grammar:10)
+- Step 2 `vocab:1`, n4-v-0295 example: 「木村さんはもう家に着いているはずです。」, はずです: 〜はずだ／〜はずがない (n4-g-049, taught at N4 grammar:7)
+- Step 2 `vocab:1`, n4-v-0383 example: 「このペンはとても書きやすいです。」, 書きやすいです: 〜やすい／〜にくい (n4-g-056, taught at N4 grammar:8)
+- Step 2 `vocab:1`, n4-v-0405 example: 「日本の大学に入るために、毎日日本語を勉強しています。」, ために: 〜ために（目的） (n4-g-006, taught at N4 grammar:1)
+- Step 2 `vocab:1`, n4-v-0419 example: 「家に帰ったら、まず手を洗います。」, 帰ったら: conditional (〜ば / 〜たら / 〜なら / 〜と) (taught at N4 grammar:3)
+- Step 2 `vocab:1`, n4-v-0568 example: 「今年の夏は去年ほど暑くないです。」, ほど暑くないです: 〜ほど〜ない (n4-g-088, taught at N4 grammar:13)
+- Step 5 `vocab:2`, n4-v-0302 example: 「初めまして、田中と申します。」, 申します: 謙譲語（特別な動詞） (n4-g-097, taught at N4 grammar:14)
+- Step 5 `vocab:2`, n4-v-0606 example: 「誕生日に母がケーキを焼いてくれました。」, 焼いてくれました: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 5 `vocab:2`, n4-v-0058 example: 「ごみは朝八時までに出してください。」, までに: 〜までに (n4-g-060, taught at N4 grammar:9)
+- Step 6 `topic:particles`, topic particles § toka-demo: 「映画でも見に行こうか。」, 行こう: volitional form (taught at N4 grammar:2)
+- Step 6 `topic:particles`, topic particles § about-according: 「天気予報によると、明日は雪だそうです。」, そうです: 〜そうだ / 〜らしい / 〜ようだ / 〜みたいだ (taught at N4 grammar:7)
+- Step 7 `vocab:3`, n4-v-0528 example: 「先生に作文の間違いを直してもらいました。」, 直してもらいました: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 10 `vocab:4`, n4-v-0447 example: 「天気予報によると、明日は雨が降るそうです。」, そうです: 〜そうだ / 〜らしい / 〜ようだ / 〜みたいだ (taught at N4 grammar:7)
+- Step 10 `vocab:4`, n4-v-0137 example: 「さっき昼ご飯を食べたばかりです。」, 食べたばかりです: 〜たばかり (n4-g-059, taught at N4 grammar:9)
+- Step 10 `vocab:4`, n4-v-0205 example: 「一度、富士山に登ってみたいです。」, 登ってみたいです: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 12 `vocab:5`, n4-v-0463 example: 「昨日の試合で、私たちのチームは負けてしまいました。」, 負けてしまいました: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 12 `vocab:5`, n4-v-0189 example: 「駅に着いたら、連絡してください。」, 着いたら: conditional (〜ば / 〜たら / 〜なら / 〜と) (taught at N4 grammar:3)
+- Step 15 `vocab:6`, n4-v-0027 example: 「宿題を忘れて、先生に怒られました。」, 怒られました: passive form (taught at N4 grammar:8)
+- Step 15 `vocab:6`, n4-v-0388 example: 「急に大きい音がして、びっくりしました。」, 音がして: 〜がする (n4-g-083, taught at N4 grammar:12)
+- Step 16 `topic:kosoado`, topic kosoado § kou-sou-aa: 「雨が強いから、タクシーで行ったほうがいいですよ。」, 行ったほうがいいですよ: 〜たほうがいい／〜ないほうがいい (n4-g-022, taught at N4 grammar:4)
+- Step 16 `topic:kosoado`, topic kosoado § sonnani-degree: 「あんなに練習したのに、試合に負けてしまいました。」, したのに: 〜のに / 〜し (taught at N4 grammar:10)
+- Step 16 `topic:kosoado`, topic kosoado § sonnani-degree: 「あんなに練習したのに、試合に負けてしまいました。」, 負けてしまいました: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 17 `vocab:7`, n4-v-0026 example: 「弟が私のカメラを壊してしまいました。」, 壊してしまいました: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 17 `vocab:7`, n4-v-0159 example: 「電車を間違えて、違う駅に着いてしまいました。」, 着いてしまいました: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 17 `vocab:7`, n4-v-0167 example: 「かばんに入れておいた鍵がなくなりました。」, 入れておいた: 〜てみる / 〜ておく / 〜てある / 〜てしまう (taught at N4 grammar:5)
+- Step 20 `vocab:8`, n4-v-0493 example: 「この机を二階に運んでくれませんか。」, 運んでくれません: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 20 `vocab:8`, n4-v-0207 example: 「駅の人がとても親切に道を教えてくれました。」, 教えてくれました: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 20 `vocab:8`, n4-v-0252 example: 「田中さんは確か、来週国へ帰ると言っていました。」, と言っていました: 〜と言っていた／〜って (n4-g-076, taught at N4 grammar:11)
+- Step 24 `vocab:10`, n4-v-0301 example: 「明日は一日中家におります。」, おります: 謙譲語（特別な動詞） (n4-g-097, taught at N4 grammar:14)
+- Step 24 `vocab:10`, n4-v-0436 example: 「窓を開けたまま寝てしまいました。」, まま: 〜まま (n4-g-084, taught at N4 grammar:12)
+- Step 25 `vocab:11`, n4-v-0635 example: 「この靴は少し歩きにくいです。」, 歩きにくいです: 〜やすい／〜にくい (n4-g-056, taught at N4 grammar:8)
+- Step 25 `vocab:11`, n4-v-0530 example: 「会社の先輩にいろいろ教えてもらいました。」, 教えてもらいました: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 25 `vocab:11`, n4-v-0111 example: 「大学のお金は親に払ってもらっています。」, 払ってもらっています: 〜てあげる / 〜てくれる / 〜てもらう (taught at N4 grammar:6)
+- Step 28 `vocab:12`, n4-v-0478 example: 「私は母によく似ていると言われます。」, 言われます: passive form (taught at N4 grammar:8)
+- Step 31 `vocab:13`, n4-v-0560 example: 「祖母が倒れて、病院に運ばれました。」, 運ばれました: passive form (taught at N4 grammar:8)
+- Step 31 `vocab:13`, n4-v-0518 example: 「先生、コーヒーを召し上がりますか。」, 召し上がります: 尊敬語（特別な動詞） (n4-g-093, taught at N4 grammar:14)
+- Step 31 `vocab:13`, n4-v-0540 example: 「パンがおいしそうに焼けました。」, おいしそう: 〜そうだ / 〜らしい / 〜ようだ / 〜みたいだ (taught at N4 grammar:7)
+- Step 36 `vocab:15`, n4-v-0341 example: 「友達のノートを写させてもらいました。」, 写させてもらいました: causative form (taught at N4 grammar:8)
+- Step 36 `vocab:15`, n4-v-0341 example: 「友達のノートを写させてもらいました。」, 写させてもらいました: 〜させてもらう／〜させていただく (n3-g-079, taught at N3 grammar:12)
+- Step 43 `grammar:9`, n4-g-059 example 3: 「さっき食べたばかりなのに、もうおなかがすきました。」, ばかりなのに: 〜のに / 〜し (taught at N4 grammar:10)
+- Step 52 `vocab:20`, n4-v-0305 example: 「この映画をもうご覧になりましたか。」, ご覧: 尊敬語（特別な動詞） (n4-g-093, taught at N4 grammar:14)
+- Step 52 `vocab:20`, n4-v-0305 example: 「この映画をもうご覧になりましたか。」, ご覧になりました: お〜になる (n4-g-094, taught at N4 grammar:14)
+- Step 52 `vocab:20`, n4-v-0368 example: 「明日の午後、先生の研究室に伺います。」, 伺います: 謙譲語（特別な動詞） (n4-g-097, taught at N4 grammar:14)
+- Step 54 `listening:task`, n4-ls-001 line 1: 「林さん、明日の会議のことで、ちょっとお願いしてもいいかな。」, かな: 〜かな／〜かしら (n4-g-102, taught at N4 grammar:15)
+- Step 54 `listening:task`, n4-ls-003 line 5: 「うーん、母は手が小さいので、合うかどうかわからないんです。」, かどうか: 〜かどうか (n4-g-073, taught at N4 grammar:11)
+- Step 54 `listening:task`, n4-ls-004 line 4: 「そうですか。じゃ、それまで、ちょっと近くを散歩してこようかな。」, かな: 〜かな／〜かしら (n4-g-102, taught at N4 grammar:15)
+- Step 54 `listening:task`, n4-ls-005 line 4: 「ううん、悪いから、いいよ。タクシーに乗ろうかな。」, かな: 〜かな／〜かしら (n4-g-102, taught at N4 grammar:15)
+- Step 54 `listening:task`, n4-ls-006 line 7: 「そうか。じゃあ、二階の窓があいたままなんだ。雨が降るらしいから、閉めてきてくれる？」, ままな: 〜まま (n4-g-084, taught at N4 grammar:12)
+- Step 54 `listening:task`, n4-ls-008 line 5: 「あったらいいですね。でも、なくてもかまいませんよ。」, もかまいませんよ: 〜てもかまわない (n4-g-104, taught at N4 grammar:15)
+- Step 54 `listening:task`, n4-ls-009 line 1: 「明日、山下くんのお見舞いに行くんだけど、何を持っていったらいいかな。」, かな: 〜かな／〜かしら (n4-g-102, taught at N4 grammar:15)
+- Step 55 `vocab:21`, n4-v-0499 example: 「この近くにいい病院があるか、ご存じですか。」, ご存じです: 尊敬語（特別な動詞） (n4-g-093, taught at N4 grammar:14)
+- Step 55 `vocab:21`, n4-v-0546 example: 「窓を開けてもかまいませんか。」, もかまいません: 〜てもかまわない (n4-g-104, taught at N4 grammar:15)
+- Step 55 `vocab:21`, n4-v-0550 example: 「写真を拝見してもよろしいですか。」, 拝見: 謙譲語（特別な動詞） (n4-g-097, taught at N4 grammar:14)
+- Step 55 `vocab:21`, n4-v-0557 example: 「先生がおっしゃったことをノートに書きました。」, おっしゃった: 尊敬語（特別な動詞） (n4-g-093, taught at N4 grammar:14)
+- Step 55 `vocab:21`, n4-v-0596 example: 「来週の月曜日に、また参ります。」, 参ります: 謙譲語（特別な動詞） (n4-g-097, taught at N4 grammar:14)
+- Step 59 `vocab:22`, n4-v-0218 example: 「台所からいい匂いがします。」, 匂いがします: 〜がする (n4-g-083, taught at N4 grammar:12)
+- Step 79 `listening:point`, n4-ls-010 line 4: 「電車はいつもどおりでした。実は、駅に着いてから、財布を家に忘れたことに気がついたんです。」, どおりでした: 〜とおり（に）／〜どおり（に） (n3-g-073, taught at N3 grammar:11)
+- Step 79 `listening:point`, n4-ls-012 line 6: 「じゃ、おばあちゃんの分も買わなきゃ。」, 買わなきゃ: 〜なくちゃ／〜なきゃ (n4-g-103, taught at N4 grammar:15)
+
+### N3 (23)
+
+- Step 3 `vocab:1`, n3-v-0257 example: 「雨のせいで、試合が中止になりました。」, せいで: 〜せいで／〜せいか (n3-g-024, taught at N3 grammar:4)
+- Step 3 `vocab:1`, n3-v-0401 example: 「兄はスポーツが得意な一方、弟は勉強が得意です。」, 一方: 〜一方だ (n3-g-011, taught at N3 grammar:2)
+- Step 3 `vocab:1`, n3-v-0673 example: 「日本の文化に関する本を探しています。」, に関する: 〜について／〜に関して (n3-g-043, taught at N3 grammar:7)
+- Step 3 `vocab:1`, n3-v-1361 example: 「先生に対して、そんな言い方をしてはいけません。」, に対して: 〜に対して (n3-g-044, taught at N3 grammar:7)
+- Step 5 `vocab:3`, n3-v-1366 example: 「彼女は学校の代表として、スピーチ大会に出ました。」, として: 〜として (n3-g-046, taught at N3 grammar:7)
+- Step 5 `vocab:3`, n3-v-1776 example: 「彼女は二人の子どもの母親として、毎日忙しく働いています。」, として: 〜として (n3-g-046, taught at N3 grammar:7)
+- Step 11 `vocab:6`, n3-v-1978 example: 「留学して、言葉だけでなく文化も学びました。」, だけでなく: 〜ばかりでなく／〜だけでなく (n3-g-062, taught at N3 grammar:9)
+- Step 12 `topic:particles`, topic particles § nado-nanka-nante: 「雨なんか降らなければいいのに。」, 降らなければいいのに: 〜ばいいのに／〜たらいいのに (n3-g-081, taught at N3 grammar:12)
+- Step 34 `vocab:20`, n3-v-0891 example: 「考えるだけでなく、すぐに行動することが大切です。」, だけでなく: 〜ばかりでなく／〜だけでなく (n3-g-062, taught at N3 grammar:9)
+- Step 40 `vocab:23`, n3-v-1404 example: 「「なんで遅れたの？」「だって、バスが来なかったんだもん。」」, んだもん: 〜もの／〜もん（理由） (n3-g-068, taught at N3 grammar:10)
+- Step 43 `listening:quick`, n3-ls-030 line 1: 「そんなに急ぐことはないよ。映画は七時からだから。」, 急ぐことはないよ: 〜ことはない (n3-g-033, taught at N3 grammar:5)
+- Step 43 `listening:quick`, n3-ls-032 line 1: 「あれ、今日の会議って何時からだっけ？」, からだっけ: 〜っけ (n3-g-070, taught at N3 grammar:10)
+- Step 43 `listening:quick`, n3-ls-037 line 1: 「だから、傘を持っていけばよかったのに。」, 持っていけばよかったのに: 〜ばよかったのに (n3-g-116, taught at N3 grammar:17)
+- Step 47 `grammar:5`, n3-g-033 example 3: 「メールで聞けばよかったのに、会社まで来ることはなかったんですよ。」, 聞けばよかったのに: 〜ばよかったのに (n3-g-116, taught at N3 grammar:17)
+- Step 68 `vocab:40`, n3-v-2011 example: 「会議は予定どおりに進行しています。」, 予定どおり: 〜とおり（に）／〜どおり（に） (n3-g-073, taught at N3 grammar:11)
+- Step 77 `vocab:44`, n3-v-1623 example: 「雨の中でサッカーをして、服が泥だらけになりました。」, 泥だらけ: 〜だらけ (n3-g-089, taught at N3 grammar:13)
+- Step 83 `vocab:47`, n3-v-0463 example: 「楽しい時間が永遠に続けばいいのに。」, 続けばいいのに: 〜ばいいのに／〜たらいいのに (n3-g-081, taught at N3 grammar:12)
+- Step 97 `vocab:56`, n3-v-2095 example: 「留学生との交流を通して、お互いの理解を深めました。」, を通して: 〜を通じて／〜を通して (n3-g-101, taught at N3 grammar:15)
+- Step 99 `vocab:58`, n3-v-1421 example: 「今日は暑くてたまらないので、エアコンをつけました。」, 暑くてたまらないので: 〜てたまらない (n3-g-112, taught at N3 grammar:17)
+- Step 111 `vocab:64`, n3-v-0124 example: 「工事は予定どおり順調に進んでいます。」, 予定どおり: 〜とおり（に）／〜どおり（に） (n3-g-073, taught at N3 grammar:11)
+- Step 117 `vocab:67`, n3-v-1405 example: 「焼きたてのパンに、バターをたっぷり塗りました。」, 焼きたての: 〜たて (n2-g-113, taught at N2 grammar:15)
+- Step 121 `vocab:70`, n3-v-2058 example: 「このグラフは、過去十年のデータをもとに作りました。」, をもとに: 〜をもとに (n3-g-102, taught at N3 grammar:15)
+- Step 133 `vocab:76`, n3-v-0473 example: 「この仕事を通して、多くの経験を得ました。」, を通して: 〜を通じて／〜を通して (n3-g-101, taught at N3 grammar:15)
+
+### N2 (18)
+
+- Step 12 `vocab:6`, n2-v-0918 example: 「長い話し合いの末、ようやく契約が成立した。」, の末: 〜末（に） (n2-g-132, taught at N2 grammar:18)
+- Step 17 `vocab:8`, n2-v-0416 example: 「明日は関東地方で大雪になるおそれがあります。」, おそれがあります: 〜おそれがある (n2-g-087, taught at N2 grammar:12)
+- Step 26 `vocab:14`, n2-v-0079 example: 「上司の意見に反対するのは、なかなか言いづらいものです。」, 言いづらい: 〜づらい (n2-g-110, taught at N2 grammar:15)
+- Step 28 `vocab:15`, n2-v-0661 example: 「さすがプロだけあって、彼の料理は見た目も味も最高だ。」, だけあって: 〜だけあって (n2-g-056, taught at N2 grammar:7)
+- Step 36 `listening:quick`, n2-ls-022 line 1: 「申し訳ございませんが、セール品の返品はいたしかねます。」, いたしかねます: 〜かねる (n2-g-089, taught at N2 grammar:12)
+- Step 36 `listening:quick`, n2-ls-024 line 1: 「こんなにたくさんの仕事、明日までに終わりっこないよ。」, 終わりっこないよ: 〜っこない (n2-g-111, taught at N2 grammar:15)
+- Step 36 `listening:quick`, n2-ls-027 line 1: 「遅れてすみません。電車が事故で止まってしまったものですから。」, ものですから: 〜ものだから／〜もので (n2-g-053, taught at N2 grammar:7)
+- Step 36 `listening:quick`, n2-ls-030 line 1: 「実際に見てみないことには、何とも言えませんね。」, 見てみないことには: 〜ないことには (n2-g-037, taught at N2 grammar:5)
+- Step 36 `listening:quick`, n2-ls-031 line 1: 「旅行どころじゃないよ。来週までにレポートを三つも出さなきゃいけないんだ。」, どころじゃないよ: 〜どころではない (n2-g-047, taught at N2 grammar:6)
+- Step 36 `listening:quick`, n2-ls-032 line 1: 「わざわざ持ってくるまでもないよ。メールで送ってくれればいいから。」, までもないよ: 〜までもない (n2-g-096, taught at N2 grammar:13)
+- Step 36 `listening:quick`, n2-ls-033 line 1: 「そんなに無理してたら、体を壊しかねないよ。」, 壊しかねないよ: 〜かねない (n2-g-086, taught at N2 grammar:12)
+- Step 44 `vocab:24`, n2-v-1355 example: 「食事中にテーブルに肘をつくのは、行儀が悪いとされています。」, とされています: 〜とされる／〜とされている (n2-g-123, taught at N2 grammar:17)
+- Step 44 `vocab:24`, n2-v-1155 example: 「この病気は人から人へ伝染するおそれがあるので、注意が必要です。」, おそれがあるので: 〜おそれがある (n2-g-087, taught at N2 grammar:12)
+- Step 46 `vocab:26`, n2-v-1654 example: 「できたてのスープから、白い湯気が上がっている。」, できたての: 〜たて (n2-g-113, taught at N2 grammar:15)
+- Step 62 `listening:task`, n2-ls-004 line 9: 「五分か…。まあ、そのくらいならいいか。じゃあ、そっちにします。この申込書に書けばいいですか。」, くらいなら: 〜くらいなら (n2-g-121, taught at N2 grammar:16)
+- Step 96 `vocab:51`, n2-v-0526 example: 「口を開けたまま音を立てて食べるのは、下品だと思われます。」, と思われます: 〜とみられる／〜と思われる (n2-g-124, taught at N2 grammar:17)
+- Step 98 `vocab:53`, n2-v-1449 example: 「焼きたてのパンケーキは、ふわふわでとてもおいしかったです。」, 焼きたての: 〜たて (n2-g-113, taught at N2 grammar:15)
+- Step 163 `vocab:86`, n2-v-1030 example: 「彼なら、リーダーとして信頼するに足る人物だと思う。」, するに足る: 〜に足る／〜に足りない (n1-g-081, taught at N1 grammar:11)
+
+### N1 (13)
+
+- Step 7 `grammar:1`, n1-g-004 example 3: 「注意されたそばから同じ間違いを繰り返すようでは、信頼はなかなか得られない。」, ようでは: 〜ようでは (n1-g-034, taught at N1 grammar:5)
+- Step 69 `listening:quick`, n1-ls-024 line 1: 「まあ、条件次第では、引き受けないものでもないけどね。」, 引き受けないものでもないけどね: 〜ないものでもない／〜ないでもない (n1-g-094, taught at N1 grammar:12)
+- Step 69 `listening:quick`, n1-ls-026 line 1: 「先方にあれだけ迷惑をかけたんだから、君が直接謝りに行かずにはすまないだろうね。」, 行かずにはすまないだろうね: 〜ずにはすまない／〜ないではすまない (n1-g-089, taught at N1 grammar:12)
+- Step 69 `listening:quick`, n1-ls-028 line 1: 「君にばかり厳しいことを言うのも、期待していればこそなんだよ。」, していればこそ: 〜ばこそ (n1-g-052, taught at N1 grammar:7)
+- Step 69 `listening:quick`, n1-ls-029 line 1: 「部長ったら、わたしの発表の間じゅう、今にも席を立たんばかりの顔をしてたのよ。」, 立たんばかり: 〜んばかりに／〜んばかりの (n1-g-059, taught at N1 grammar:8)
+- Step 69 `listening:quick`, n1-ls-034 line 1: 「だめでもともとなんだから、思い切って社長に直接提案してみたら？」, だめでもともとな: 〜てもともとだ (n1-g-129, taught at N1 grammar:17)
+- Step 70 `vocab:32`, n1-v-1511 example: 「この計画は、来年度の予算が確保されることを前提としている。」, を前提: 〜を前提として／〜を前提に (n1-g-122, taught at N1 grammar:16)
+- Step 71 `vocab:33`, n1-v-2093 example: 「前回の反省を踏まえて、今年は準備を早めに始めた。」, を踏まえて: 〜を踏まえて (n1-g-066, taught at N1 grammar:9)
+- Step 72 `vocab:34`, n1-v-1570 example: 「この地域は雨が少なく、それゆえ昔から水が大切にされてきた。」, それゆえ: 〜ゆえ（に）／〜がゆえに (n1-g-050, taught at N1 grammar:7)
+- Step 73 `vocab:35`, n1-v-2479 example: 「若さゆえの過ちだと、彼は当時を振り返った。」, 若さゆえ: 〜ゆえ（に）／〜がゆえに (n1-g-050, taught at N1 grammar:7)
+- Step 105 `listening:task`, n1-ls-001 line 15: 「部長も、そのへんを踏まえた話が聞きたいんだと思うよ。」, を踏まえた: 〜を踏まえて (n1-g-066, taught at N1 grammar:9)
+- Step 105 `listening:task`, n1-ls-006 line 14: 「なるほど。載せられるかどうかは、そこにかかっているということですね。」, にかかっている: 〜にかかっている (n1-g-125, taught at N1 grammar:16)
+- Step 156 `vocab:70`, n1-v-1616 example: 「その番組は、見るに堪えないほどひどい内容だった。」, に堪えない: 〜に堪える／〜に堪えない (n1-g-082, taught at N1 grammar:11)
+
+## T-06 The scanner's own mistakes — fixed in the scanner
+
+Each of these was a false finding:
+- **〜てみたい:** read as みたい ("seems"). It is 〜てみる + 〜たい.
+- **Lookalikes of grammar points:**
+  - 叱らない was taken for 〜しか〜ない ("only");
+  - としても was taken for として;
+  - ちょっといい was taken for 〜といい (hope);
+  - 目を通して was taken for 〜を通して;
+  - 一つしかない was taken for 〜しかない ("have no choice but to");
+  - 次第に ("gradually") and 〜次第 ("as soon as") were taken for 〜次第で ("depending on").
+- **Reading glossary:** a glossary word inside a longer set phrase broke the phrase up into grammar. Phrases are now masked longest first.
+- **Polite adjectives:** 静かじゃありません was read as plain style.
+- **Grammar taught in a topic:** some points are taught in a topic before their grammar lesson, such as によると and について in the N4 particles topic. These now count as taught at the topic (`ALSO_TAUGHT`).
+
+Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was before its fix.
+
+## T-07 The check is part of `npm run validate`
+
+- **What validate fails on:**
+  - a use before its lesson that is not rewritten and has no note;
+  - a note that nothing needs any more;
+  - a `src/data/ahead.json` that differs from `content/ahead.json`.
+- **Script:** `npm run audit:taught` prints the findings per level, and `--add` writes notes for the new ones.

@@ -128,6 +128,7 @@ function GrammarPointBody({ point }: { point: GrammarPoint }) {
             furigana={e.furigana}
             translation={{ en: e.en, zhHant: e.zhHant }}
             mark={patternMark(e.ja, point.keys)}
+            level={point.level}
           />
         ))}
       </Card>

@@ -1,6 +1,6 @@
 /** Export / import of a learner's progress as a JSON file. */
 import { z } from 'zod'
-import { migrateMovedIds } from '../data/movedIds.ts'
+import { migrateMovedIds, migrateSplitSteps } from '../data/movedIds.ts'
 import { LEVELS } from '../data/schema.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
 import type { ProgressState } from '../store/progress.ts'
@@ -20,7 +20,8 @@ const cardSchema = z.object({
 
 export const ExportSchema = z.object({
   app: z.literal('jlpt-study'),
-  version: z.literal(1),
+  // Version 2: made after the N5 Sentence basics split; version 1 files are converted on import.
+  version: z.union([z.literal(1), z.literal(2)]),
   exportedAt: z.string(),
   settings: z
     .object({
@@ -68,7 +69,7 @@ export type ExportFile = z.infer<typeof ExportSchema>
 export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings): ExportFile {
   return {
     app: 'jlpt-study',
-    version: 1,
+    version: 2,
     exportedAt: now.toISOString(),
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),
@@ -90,7 +91,9 @@ export function parseExport(textIn: string): ExportFile | undefined {
   try {
     const r = ExportSchema.safeParse(JSON.parse(textIn))
     // A backup made before an item moved level may hold its old id.
-    return r.success ? { ...r.data, progress: migrateMovedIds(r.data.progress) } : undefined
+    if (!r.success) return undefined
+    const progress = migrateMovedIds(r.data.progress)
+    return { ...r.data, progress: r.data.version < 2 ? migrateSplitSteps(progress) : progress }
   } catch {
     return undefined
   }

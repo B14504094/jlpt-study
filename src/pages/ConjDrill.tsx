@@ -10,6 +10,7 @@ import {
   GROUP_KEY,
   N5_VERB_FORMS,
   buildConjSession,
+  checkpointVerbForms,
   drillPool,
   type ConjTarget,
   type DrillConfig,
@@ -91,11 +92,12 @@ function Setup({ all }: { all: AllData }) {
   const drill = useDrill()
   const set = drill.set
   const settings = cleanDrill(drill)
-  // A link from the study path (?level=N4) ticks that level, so that passing the drill finishes that level's step.
+  // A link from the study path (?level=N4) ticks that level, so that passing the drill finishes that level's step,
+  // and picks the verb forms that level's path has taught by its drill step (the N5 forms; every form from N4 on).
   const [params] = useSearchParams()
   const linked = parseLevelParam(params.get('level') ?? undefined)
   useEffect(() => {
-    if (linked && availableLevels.includes(linked)) set({ levels: [linked] })
+    if (linked && availableLevels.includes(linked)) set({ levels: [linked], verbForms: [...checkpointVerbForms(linked)] })
   }, [linked]) // eslint-disable-line react-hooks/exhaustive-deps
   const pool = useMemo(() => drillPool(drillVocab(all, settings.levels)), [all, settings.levels.join()]) // eslint-disable-line react-hooks/exhaustive-deps
   const ready = canStart(settings)

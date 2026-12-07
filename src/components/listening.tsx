@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import type { Speaker } from '../data/schema.ts'
+import type { Level, Speaker } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { speakSequence, useJapaneseVoice, type SpokenLine } from '../lib/speech.ts'
 import type { ListeningClip } from '../lib/types.ts'
 import { LISTEN_RATES, useSettings } from '../store/settings.ts'
+import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
 import { LangText } from './Loc.tsx'
 import { Button, Segmented } from './ui.tsx'
@@ -126,7 +127,10 @@ export function ListeningPlayer({
               {lines.map((l, i) => (
                 <li key={i} className={`-mx-2 flex flex-col rounded-lg px-2 py-1 sm:flex-row sm:gap-2 ${i === current ? 'bg-indigo-50 dark:bg-indigo-950' : ''}`}>
                   <span className="shrink-0 text-xs sm:w-12 font-semibold text-slate-600 dark:text-slate-400">{t(`listen.speaker.${l.speaker}` as Key)}</span>
-                  <Ja text={l.ja} className="leading-loose" />
+                  <div className="min-w-0">
+                    <Ja text={l.ja} className="leading-loose" />
+                    <AheadNotes level={clip.id.slice(0, 2).toUpperCase() as Level} ja={l.ja} />
+                  </div>
                 </li>
               ))}
             </ol>

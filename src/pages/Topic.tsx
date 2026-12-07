@@ -97,7 +97,7 @@ function TopicBody({ file }: { file: TopicFile }) {
           {/* grid-cols-1 (minmax(0, 1fr)): an auto column grew to the widest example line in Firefox, 4 px past a 375 px screen. */}
           <div className="grid grid-cols-1 gap-3">
             {s.blocks.map((b, j) => (
-              <TopicBlockView key={j} block={b} />
+              <TopicBlockView key={j} block={b} level={page.level} />
             ))}
           </div>
         </section>

@@ -343,6 +343,7 @@ export type JaLine = z.infer<typeof JaLineSchema>
 export const TOPICS = [
   'pronunciation',
   'sentence-basics',
+  'polite-plain',
   'particles',
   'numbers',
   'kosoado',
@@ -688,6 +689,24 @@ export const PathFileSchema = z.strictObject({
     .min(1),
 })
 export type PathFile = z.infer<typeof PathFileSchema>
+
+// ---------- notes on grammar a sentence uses before the path teaches it ----------
+
+/**
+ * A form or grammar point that a sentence uses before the study path teaches it (scripts/lib/taught.ts):
+ * the words, what they are, and the lesson or topic page that teaches it.
+ */
+export const AheadNoteSchema = z.strictObject({
+  at: text,
+  what: LocalizedSchema,
+  where: LocalizedSchema,
+  to: text.regex(/^\//),
+})
+export type AheadNote = z.infer<typeof AheadNoteSchema>
+
+/** Level → sentence (without furigana) → its notes. Built by data:merge from content/ahead.json. */
+export const AheadFileSchema = z.partialRecord(LevelSchema, z.record(text, z.array(AheadNoteSchema).min(1)))
+export type AheadFile = z.infer<typeof AheadFileSchema>
 
 /** Reading and listening formats each level's test has (official "Composition of test items" table). */
 export const READING_FORMATS_BY_LEVEL: Record<Level, readonly ReadingFormat[]> = {

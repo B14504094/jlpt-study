@@ -48,8 +48,8 @@ describe('skipped path steps', () => {
   })
 
   it('counts toward the progress and Continue moves past it', () => {
-    expect(pathTotals(path, input())).toEqual({ done: 0, total: 89 })
-    expect(pathTotals(path, input({ skipped }))).toEqual({ done: 2, total: 89 })
+    expect(pathTotals(path, input())).toEqual({ done: 0, total: 90 })
+    expect(pathTotals(path, input({ skipped }))).toEqual({ done: 2, total: 90 })
     const next = nextStep(path, input({ skipped }))!
     expect(next.index).toBe(2)
     expect(pathStepKey(path.stages[next.stage].steps[next.step])).toBe('topic:sentence-basics')
@@ -73,7 +73,7 @@ describe('skipped path steps', () => {
     expect(finishedSkips(path, finished)).toEqual(['N5:kana'])
     expect(finishedSkips(path, input({ skipped }))).toEqual([])
     // Still counted once.
-    expect(pathTotals(path, finished)).toEqual({ done: 2, total: 89 })
+    expect(pathTotals(path, finished)).toEqual({ done: 2, total: 90 })
   })
 
   it('a lesson keeps its real progress numbers while skipped', () => {

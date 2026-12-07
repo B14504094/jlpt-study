@@ -12,6 +12,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "validate": "tsx scripts/validate.ts",
+    "audit:taught": "tsx scripts/audit-taught.ts",
     "coverage": "tsx scripts/coverage.ts",
     "check": "npm run validate && npm run coverage && npm test && npm run build",
     "e2e": "playwright test",

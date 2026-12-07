@@ -221,18 +221,18 @@
         {
           "id": "n5-q-question-words-07",
           "ask": { "en": "Choose the answer to this question.", "zhHant": "請選出這個問題的回答。" },
-          "ja": "どうして{日本語|にほんご}を{勉強|べんきょう}していますか。",
+          "ja": "どうして{日本語|にほんご}を{勉強|べんきょう}しますか。",
           "options": [
-            "{日本|にほん}の{映画|えいが}が{好|す}きだからです。",
-            "{毎日|まいにち}{二時間|にじかん}{勉強|べんきょう}しています。",
-            "{大学|だいがく}で{勉強|べんきょう}しています。",
-            "{去年|きょねん}から{勉強|べんきょう}しています。"
+            "{日本|にほん}の{映画|えいが}が{好|す}きですから。",
+            "{毎日|まいにち}{二時間|にじかん}{勉強|べんきょう}します。",
+            "{大学|だいがく}で{勉強|べんきょう}します。",
+            "{日本語|にほんご}の{本|ほん}で{勉強|べんきょう}します。"
           ],
           "answer": 0,
-          "translation": { "en": "Why are you studying Japanese?", "zhHant": "你為什麼在學日語？" },
+          "translation": { "en": "Why do you study Japanese?", "zhHant": "你為什麼學日語？" },
           "explain": {
-            "en": "どうして asks for a reason, and 〜からです gives one. The other answers say how long, where and since when.",
-            "zhHant": "「どうして」問原因，用「〜からです」回答。其他選項回答的是時間長短、地點和從什麼時候開始。"
+            "en": "どうして asks for a reason, and an answer ending in から gives one. The other answers say how long, where and with what.",
+            "zhHant": "「どうして」問原因，用句尾加「から」的句子回答。其他選項回答的是時間長短、地點和用什麼學。"
           }
         },
         {
@@ -440,17 +440,17 @@
         },
         {
           "id": "n5-q-question-words-16",
-          "ask": { "en": "Which sentence means \"I want to go somewhere\"?", "zhHant": "哪一句的意思是『我想去某個地方』？" },
+          "ask": { "en": "Which sentence means \"Are you going anywhere?\"", "zhHant": "哪一句的意思是『你要去什麼地方嗎？』" },
           "options": [
-            "どこかへ{行|い}きたいです。",
-            "どこへも{行|い}きたいです。",
-            "どこへ{行|い}きたいですか。",
-            "どこにも{行|い}きたくないです。"
+            "どこかへ{行|い}きますか。",
+            "どこへも{行|い}きますか。",
+            "どこへ{行|い}きますか。",
+            "どこにも{行|い}きません。"
           ],
           "answer": 0,
           "explain": {
-            "en": "どこか is \"somewhere\". どこへ{行|い}きたいですか asks \"where do you want to go?\", どこにも…ない means \"nowhere\", and どこへも needs a negative verb.",
-            "zhHant": "「どこか」是『某個地方』。「どこへ{行|い}きたいですか」是問『你想去哪裡？』，「どこにも…ない」是『哪裡都不』，「どこへも」後面必須接否定。"
+            "en": "どこか is \"somewhere\", so どこかへ{行|い}きますか asks whether you are going anywhere at all. どこへ{行|い}きますか asks \"where are you going?\", どこにも…ません means \"not anywhere\", and どこへも needs a negative verb.",
+            "zhHant": "「どこか」是『某個地方』，所以「どこかへ{行|い}きますか」是問對方要不要去什麼地方。「どこへ{行|い}きますか」是問『你要去哪裡？』，「どこにも…ません」是『哪裡都不去』，「どこへも」後面必須接否定。"
           }
         }
       ]

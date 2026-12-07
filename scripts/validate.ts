@@ -28,8 +28,23 @@ import {
 } from './lib/checks.ts'
 import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { computeParticles, loadTokenizer, PARTICLES_FILE } from './lib/particles.ts'
+import {
+  AHEAD_FILE,
+  FormDetector,
+  audit,
+  buildAhead,
+  grammarPoints,
+  loadLevel,
+  loadTopics,
+  taughtProblems,
+  vocabWords,
+  type AheadContent,
+  type FullTokenizer,
+  type LevelData,
+} from './lib/taught.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
+  AheadFileSchema,
   CheckpointDataSchema,
   ConjReferenceSchema,
   GrammarFileSchema,
@@ -53,6 +68,7 @@ import {
   type ListeningFile,
   type ReadingFile,
   type TopicFile,
+  type TopicIndex,
   type VocabItem,
 } from '../src/data/schema.ts'
 
@@ -335,10 +351,29 @@ else {
   else if (!sameCounts(r.data, computeManifest())) problems.push('manifest.json: counts are stale (run npm run data:merge)')
 }
 
+const tokenizer = await loadTokenizer()
+
 // The romaji of words with a particle は / へ / を (konnichiwa), found by the tokenizer.
 if (!existsSync(PARTICLES_FILE)) problems.push('particles.json is missing (run npm run data:particles)')
-else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computeParticles(await loadTokenizer())))
+else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computeParticles(tokenizer)))
   problems.push('particles.json is stale (run npm run data:particles)')
+
+// Taught before use: no study-path step uses a verb form or grammar point before the step that teaches it,
+// unless content/ahead.json explains it under the sentence (scripts/lib/taught.ts, npm run audit:taught).
+{
+  const taughtLevels = LEVELS.map((l) => loadLevel(l, loadTopics())).filter((d): d is LevelData => !!d)
+  const findings = audit(taughtLevels, new FormDetector(tokenizer as unknown as FullTokenizer, vocabWords()))
+  const ahead = existsSync(AHEAD_FILE) ? readJson<AheadContent>(AHEAD_FILE) : {}
+  problems.push(...taughtProblems(findings, ahead))
+  const aheadFile = join(DATA, 'ahead.json')
+  if (!existsSync(aheadFile)) problems.push('ahead.json is missing (run npm run data:merge)')
+  else {
+    const r = AheadFileSchema.safeParse(readJson(aheadFile))
+    if (!r.success) add('ahead.json', '', zodProblems(r.error))
+    else if (JSON.stringify(r.data) !== JSON.stringify(buildAhead(ahead, grammarPoints(), readJson<TopicIndex>(join(DATA, 'topics.json')))))
+      problems.push('ahead.json is stale (run npm run data:merge)')
+  }
+}
 
 // ---------- report ----------
 const rows =LEVELS.map((level) => {

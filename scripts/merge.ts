@@ -12,13 +12,14 @@
  * content/path/<level>.json                          → src/data/path/<level>.json
  * and, for all levels: content/topics → src/data/topics/<topic>.json + topics.json,
  * content/guide/guide.json → src/data/guide.json, content/foundations/kana.json →
- * src/data/kana.json, and src/data/manifest.json.
+ * src/data/kana.json, content/ahead.json → src/data/ahead.json, and src/data/manifest.json.
  */
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
+import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
 import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
@@ -317,6 +318,13 @@ for (const id of TOPICS) {
   }
 }
 console.log(`topics: ${TOPICS.filter((t) => existsSync(join(CONTENT, 'topics', t, `${lv}.json`))).length} pages at ${level}`)
+
+// ---------- notes on grammar a sentence uses before the path teaches it (all levels) ----------
+if (existsSync(AHEAD_FILE)) {
+  const ahead = buildAhead(readJson<AheadContent>(AHEAD_FILE), grammarPoints(), topicIndex)
+  writeJson(join(DATA, 'ahead.json'), ahead, false)
+  console.log(`ahead: ${Object.values(ahead).reduce((n, m) => n + Object.keys(m).length, 0)} sentences with notes`)
+}
 
 // ---------- guide and kana (shared by all levels) ----------
 for (const [from, to] of [

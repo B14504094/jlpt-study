@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
-import type { Kanji, Localized, TopicBlock, TopicQuiz } from '../data/schema.ts'
+import type { Kanji, Level, Localized, TopicBlock, TopicQuiz } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
+import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
 import { Loc } from './Loc.tsx'
 import { ChevronRight } from './icons.tsx'
@@ -185,8 +186,11 @@ export function PitchWord({ reading, accent }: { reading: string; accent: number
 const cellClass = 'border border-slate-200 px-2 py-1.5 align-middle dark:border-slate-700'
 
 
-/** One block of a topic page: text, examples, table, word list, dialogue or pitch accent. */
-export function TopicBlockView({ block }: { block: TopicBlock }) {
+/**
+ * One block of a topic page: text, examples, table, word list, dialogue or pitch accent. `level` is the
+ * page's level, for notes on grammar a sentence uses before that level's study path teaches it.
+ */
+export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Level }) {
   const lang = useLang()
   const pick = (x: Localized) => (lang === 'en' ? x.en : x.zhHant)
   switch (block.type) {
@@ -202,6 +206,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
                 <Ja text={ex.ja} block className="text-lg leading-loose" />
                 <Loc text={{ en: ex.en, zhHant: ex.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
                 {ex.note && <Loc text={ex.note} block className="mt-1 text-sm text-indigo-700 dark:text-indigo-300" />}
+                <AheadNotes level={level} ja={ex.ja} className="mt-1" />
               </div>
               <SpeakButton text={stripFurigana(ex.ja)} />
             </li>
@@ -245,6 +250,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
               ))}
             </tbody>
           </table>
+          <AheadNotes level={level} ja={block.rows.flatMap((row) => row.filter((c): c is string => typeof c === 'string'))} className="mt-1" />
         </div>
       )
     }
@@ -274,6 +280,7 @@ export function TopicBlockView({ block }: { block: TopicBlock }) {
               <div className="min-w-0 flex-1">
                 <Ja text={l.ja} block className="text-lg leading-loose" />
                 <Loc text={{ en: l.en, zhHant: l.zhHant }} block className="text-sm text-slate-600 dark:text-slate-300" />
+                <AheadNotes level={level} ja={l.ja} className="mt-1" />
               </div>
               <SpeakButton text={stripFurigana(l.ja)} />
             </div>

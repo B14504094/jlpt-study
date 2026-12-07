@@ -175,12 +175,12 @@
         },
         {
           "id": "n5-q-conjunctions-06",
-          "ask": { "en": "Which sentence sounds natural when chatting with a close friend?", "zhHant": "和好朋友聊天時，哪一句聽起來自然？" },
-          "options": ["{高|たか}いけど、おいしいよ。", "{高|たか}い。しかし、おいしい。", "{高|たか}いです。しかし、おいしいです。"],
+          "ask": { "en": "Which sentence sounds natural in everyday conversation?", "zhHant": "哪一句在日常對話中聽起來自然？" },
+          "options": ["{高|たか}いですけど、おいしいですよ。", "{高|たか}いです。しかし、おいしいです。", "{高|たか}いですしかし、おいしいです。"],
           "answer": 0,
           "explain": {
-            "en": "けど with plain forms and よ is how friends talk. しかし makes the other two sound like writing or a formal speech.",
-            "zhHant": "「けど」加上普通體和「よ」，是朋友之間的說法。另外兩句用了「しかし」，聽起來像書面語或正式的演講。"
+            "en": "けど joins the two halves the way people talk. しかし sounds like writing or a formal speech, and it starts a new sentence: it cannot hang on です the way けど does.",
+            "zhHant": "「けど」把前後兩句連起來，是日常說話的方式。「しかし」聽起來像書面語或正式的演講，而且要放在新句子的開頭，不能像「けど」那樣接在「です」後面。"
           }
         }
       ]

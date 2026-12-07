@@ -218,12 +218,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ベッドに入って（　）としたとき、外で大きな音がしました。",
-        "furigana": "ベッドに{入|はい}って（　）としたとき、{外|そと}で{大|おお}きな{音|おと}がしました。",
+        "ja": "ベッドに入って（　）としたとき、友達から電話がありました。",
+        "furigana": "ベッドに{入|はい}って（　）としたとき、{友達|ともだち}から{電話|でんわ}がありました。",
         "options": ["{寝|ね}ろう", "{寝|ね}よう", "{寝|ね}て", "{寝|ね}ます"],
         "answer": 1,
-        "en": "Just as I got into bed and was about to fall asleep, there was a loud noise outside.",
-        "zhHant": "我上床正要睡覺的時候，外面傳來很大的聲音。"
+        "en": "Just as I got into bed and was about to fall asleep, a friend phoned.",
+        "zhHant": "我上床正要睡覺的時候，朋友打電話來了。"
       },
       {
         "kind": "form",

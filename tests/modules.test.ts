@@ -149,7 +149,7 @@ describe('kanji drills', () => {
 
 describe('topic drills', () => {
   it('has every N5 topic page with questions', () => {
-    expect(topics.filter((t) => t.levels.some((l) => l.level === 'N5')).length).toBe(17)
+    expect(topics.filter((t) => t.levels.some((l) => l.level === 'N5')).length).toBe(18)
   })
 
   it('shuffled options keep the authored answer', () => {
@@ -307,7 +307,7 @@ describe('study path', () => {
     expect(stepLink({ kind: 'kanji', lesson: 2 }, 'N5')).toBe('/level/N5/kanji/2')
     expect(stepLink({ kind: 'reading', format: 'cloze' }, 'N5')).toBe('/level/N5/reading/cloze')
     expect(stepLink({ kind: 'mock' }, 'N5')).toBe('/mock/N5')
-    expect(pathTotals(path, input())).toEqual({ done: 0, total: 89 })
+    expect(pathTotals(path, input())).toEqual({ done: 0, total: 90 })
   })
 })
 

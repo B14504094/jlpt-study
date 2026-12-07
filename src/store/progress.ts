@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import { migrateMovedIds } from '../data/movedIds.ts'
+import { migrateMovedIds, migrateSplitSteps } from '../data/movedIds.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
@@ -216,10 +216,11 @@ export const useProgress = create<ProgressState & ProgressActions>()(
     }),
     {
       name: PROGRESS_KEY,
-      version: 1,
+      // Version 2: the N5 Sentence basics topic was split (data/movedIds.ts). A later bump must convert
+      // here as well instead of dropping the save.
+      version: 2,
       storage: createJSONStorage(() => guardedStorage),
-      // Version 1 is the only shape so far; a later bump must convert here instead of dropping the save.
-      migrate: (state) => state as ProgressState,
+      migrate: (state, version) => (version < 2 ? migrateSplitSteps((state ?? {}) as ProgressState) : state) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).
       merge: (saved, current) => ({ ...current, ...migrateMovedIds(validFields((saved as { cards?: unknown } | null) ?? {}).good) }),
     },

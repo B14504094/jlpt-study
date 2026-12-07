@@ -34,15 +34,14 @@
         {"kind":"topic","topic":"question-words"}
       ]
     },
-    {"id":"daily-life","title":{"en":"Daily life","zhHant":"日常生活"},"about":{"en":"Adjectives, invitations and wishes, and the sentence-ending particles that make speech sound natural.","zhHant":"學習形容詞、邀請與願望的說法，以及讓說話更自然的句尾助詞。"},
+    {"id":"daily-life","title":{"en":"Daily life","zhHant":"日常生活"},"about":{"en":"Adjectives, invitations and wishes.","zhHant":"學習形容詞，以及邀請與願望的說法。"},
       "steps": [
         {"kind":"vocab","lesson":7},
         {"kind":"vocab","lesson":8},
         {"kind":"kanji","lesson":3},
         {"kind":"grammar","lesson":5},
         {"kind":"vocab","lesson":9},
-        {"kind":"grammar","lesson":6},
-        {"kind":"topic","topic":"ending-particles"}
+        {"kind":"grammar","lesson":6}
       ]
     },
     {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, learn verb pairs such as {開|あ}く and {開|あ}ける, and choose what to say in everyday situations.","zhHant":"學習用接續詞連接句子，以及「{開|あ}く」和「{開|あ}ける」這類成對的動詞，並練習在日常情境中選擇該說的話。"},
@@ -60,7 +59,7 @@
         {"kind":"vocab","lesson":14}
       ]
     },
-    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Plain forms and the た-form, verb-form practice, and polite language.","zhHant":"學習普通形和「た」形，練習動詞變化，以及禮貌的說法。"},
+    {"id":"people","title":{"en":"People and politeness","zhHant":"人際與禮貌"},"about":{"en":"Plain forms and the た-form, verb-form practice, when to use the polite or the plain style, the sentence-ending particles of everyday speech, and polite language.","zhHant":"學習普通形和「た」形，練習動詞變化，了解禮貌體與普通體的使用時機、日常說話的句尾助詞，以及禮貌的說法。"},
       "steps": [
         {"kind":"vocab","lesson":15},
         {"kind":"vocab","lesson":16},
@@ -68,6 +67,8 @@
         {"kind":"kanji","lesson":5},
         {"kind":"grammar","lesson":9},
         {"kind":"conjugation"},
+        {"kind":"topic","topic":"polite-plain"},
+        {"kind":"topic","topic":"ending-particles"},
         {"kind":"vocab","lesson":18},
         {"kind":"vocab","lesson":19},
         {"kind":"grammar","lesson":10},

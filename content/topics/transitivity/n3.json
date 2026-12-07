@@ -220,13 +220,13 @@
       "quiz": [
         {
           "id": "n3-q-transitivity-06",
-          "ja": "わたしの{気持|きも}ちが{彼女|かのじょ}に（　）といいんですが。",
+          "ja": "わたしの{気持|きも}ちが{彼女|かのじょ}に（　）ように、{手紙|てがみ}を{書|か}きました。",
           "options": ["{伝|つた}わる", "{伝|つた}える", "{伝|つた}えて", "{流|なが}す"],
           "answer": 0,
-          "translation": { "en": "I hope my feelings get across to her.", "zhHant": "希望我的心意能傳達給她。" },
+          "translation": { "en": "I wrote a letter so that my feelings would get across to her.", "zhHant": "為了讓她明白我的心意，我寫了一封信。" },
           "explain": {
-            "en": "{気持|きも}ちが has が, so the verb must be intransitive: {伝|つた}わる. {伝|つた}える is its transitive partner and needs {気持|きも}ちを; {伝|つた}えて cannot come before といい; and {流|なが}す is transitive and means \"pour away\".",
-            "zhHant": "「{気持|きも}ちが」用了「が」，所以要用自動詞「{伝|つた}わる」。「{伝|つた}える」是它的他動詞，要說「{気持|きも}ちを」；「{伝|つた}えて」不能接「といい」；「{流|なが}す」是他動詞，意思是『沖走、倒掉』。"
+            "en": "{気持|きも}ちが has が, so the verb must be intransitive: {伝|つた}わる. {伝|つた}える is its transitive partner and needs {気持|きも}ちを; {伝|つた}えて cannot come before ように; and {流|なが}す is transitive and means \"pour away\".",
+            "zhHant": "「{気持|きも}ちが」用了「が」，所以要用自動詞「{伝|つた}わる」。「{伝|つた}える」是它的他動詞，要說「{気持|きも}ちを」；「{伝|つた}えて」不能接「ように」；「{流|なが}す」是他動詞，意思是『沖走、倒掉』。"
           }
         },
         {

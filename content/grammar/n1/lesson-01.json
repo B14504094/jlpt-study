@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "その歌手がステージに姿を現す（　）、会場は割れんばかりの歓声に包まれた。",
-        "furigana": "その{歌手|かしゅ}がステージに{姿|すがた}を{現|あらわ}す（　）、{会場|かいじょう}は{割|わ}れんばかりの{歓声|かんせい}に{包|つつ}まれた。",
+        "ja": "その歌手がステージに姿を現す（　）、会場は大きな歓声に包まれた。",
+        "furigana": "その{歌手|かしゅ}がステージに{姿|すがた}を{現|あらわ}す（　）、{会場|かいじょう}は{大|おお}きな{歓声|かんせい}に{包|つつ}まれた。",
         "options": ["からには", "や{否|いな}や", "ものの", "にしては"],
         "answer": 1,
-        "en": "The moment the singer appeared on stage, the venue erupted in deafening cheers.",
-        "zhHant": "那位歌手一出現在舞台上，整個會場便響起震耳欲聾的歡呼聲。"
+        "en": "The moment the singer appeared on stage, the venue erupted in loud cheers.",
+        "zhHant": "那位歌手一出現在舞台上，整個會場便響起熱烈的歡呼聲。"
       }
     ],
     "order": [

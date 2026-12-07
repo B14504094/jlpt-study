@@ -20,13 +20,13 @@
     "id": "n5-ls-017",
     "format": "utterance",
     "title": { "en": "Nothing to write with", "zhHant": "沒有筆" },
-    "setup": "{教室|きょうしつ}で{書|か}くものがありません。{隣|となり}の{人|ひと}のペンを{使|つか}いたいです。{何|なん}と{言|い}いますか。",
+    "setup": "{教室|きょうしつ}にいます。ペンがありません。{隣|となり}の{人|ひと}のペンを{使|つか}いたいです。{何|なん}と{言|い}いますか。",
     "script": [],
     "options": ["ペンを{借|か}りてください。", "ペンを{貸|か}してください。", "ペンを{貸|か}しましょうか。"],
     "answer": 1,
     "translation": {
-      "en": "You are in the classroom and have nothing to write with. You want to use the pen of the person next to you. What do you say?\n1. Please borrow a pen.\n2. Please lend me a pen.\n3. Shall I lend you a pen?",
-      "zhHant": "在教室裡沒有可以寫字的東西，想用旁邊的人的筆。這時候要說什麼？\n1. 請你去借筆。\n2. 請借我筆。\n3. 要我借你筆嗎？"
+      "en": "You are in the classroom and you don't have a pen. You want to use the pen of the person next to you. What do you say?\n1. Please borrow a pen.\n2. Please lend me a pen.\n3. Shall I lend you a pen?",
+      "zhHant": "你在教室裡，可是沒有筆，想用旁邊的人的筆。這時候要說什麼？\n1. 請你去借筆。\n2. 請借我筆。\n3. 要我借你筆嗎？"
     },
     "explain": {
       "en": "{貸|か}す is to lend and {借|か}りる is to borrow. You want the other person to lend, so ペンを{貸|か}してください is right. {借|か}りてください tells the other person to borrow one, and {貸|か}しましょうか is what the person who has a pen offers.",

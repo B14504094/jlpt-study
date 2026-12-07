@@ -63,3 +63,36 @@ export function migrateMovedIds<T extends IdKeyed>(state: T): T {
   }
   return out
 }
+
+/**
+ * Path steps that were split in two: a save or backup made before the split that finished (or skipped) the
+ * first step also gets the new one, so a finished path stays finished. Sentence basics kept word order,
+ * particles and the polite style; its plain-form part became "Polite and plain style" (M-120).
+ */
+export const SPLIT_STEPS: Readonly<Record<string, readonly string[]>> = {
+  'topic:sentence-basics:N5': ['topic:polite-plain:N5'],
+}
+/** The same, for the keys of skipped steps (`N5:topic:…`). */
+export const SPLIT_SKIPS: Readonly<Record<string, readonly string[]>> = {
+  'N5:topic:sentence-basics': ['N5:topic:polite-plain'],
+}
+
+interface StepKeyed {
+  done?: unknown
+  skipped?: unknown
+}
+
+const isRecord = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x)
+
+function copySplit(from: unknown, splits: Readonly<Record<string, readonly string[]>>): unknown {
+  if (!isRecord(from)) return from
+  const out = { ...from }
+  for (const [old, added] of Object.entries(splits)) if (old in from) for (const k of added) if (!(k in out)) out[k] = from[old]
+  return out
+}
+
+/** Run once on saves and backups made before the split (store version 1, export version 1). */
+export function migrateSplitSteps<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  return { ...state, done: copySplit(state.done, SPLIT_STEPS), skipped: copySplit(state.skipped, SPLIT_SKIPS) } as T
+}

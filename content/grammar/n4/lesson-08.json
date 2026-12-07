@@ -425,6 +425,91 @@
     ]
   },
   {
+    "id": "n4-g-042",
+    "level": "N4",
+    "lesson": 8,
+    "pattern": "〜させてください",
+    "formation": "V使役形のて形 + ください（帰る→帰らせて、考える→考えさせて、する→させて、来る→来させて）",
+    "meaning": {
+      "en": "please let me …",
+      "zhHant": "請讓我…"
+    },
+    "explanation": {
+      "en": "The causative て-form + ください asks someone to let you do something: 私にやらせてください ('Please let me do it'). Group 1 verbs take the ない-stem + せて (帰る → 帰らせて, 休む → 休ませて), Group 2 verbs drop る and add させて (考える → 考えさせて), and する → させて, 来る → 来させて (こさせて). It is the causative from this lesson in its て-form, used to ask for permission; for even more politeness, say 〜させていただけませんか.",
+      "zhHant": "使役形的「て」形加上「ください」，是請對方允許自己做某件事，例如「私にやらせてください」（請讓我來做）。變法是：第Ⅰ類動詞用「ない」形去掉「ない」再加「せて」（「帰る」→「帰らせて」、「休む」→「休ませて」）；第Ⅱ類動詞去掉「る」加「させて」（「考える」→「考えさせて」）；「する」→「させて」、「来る」→「来させて」（唸作「こさせて」）。這就是本課學到的使役形的「て」形，用來請求允許；想更客氣時可以說「〜させていただけませんか」。"
+    },
+    "notes": {
+      "en": "Compared with 〜てもいいですか, 〜させてください sounds more eager: you are asking to be allowed, often when volunteering or asking a boss for time off. Common mistakes are building it on the ます-stem (✗ 帰りさせてください) and adding an extra さ to Group 1 verbs (✗ 休まさせてください). Be careful with 見る: 見せてください means 'please show me', while 見させてください means 'please let me look'.",
+      "zhHant": "和「〜てもいいですか」比起來，「〜させてください」更積極地表達想做的意願，常用於自告奮勇或向上司請假。常見錯誤是接在「ます」形去掉「ます」後的語幹後面（✗「帰りさせてください」），或在第Ⅰ類動詞多加一個「さ」（✗「休まさせてください」）。「見る」要特別小心：「見せてください」是『請給我看』，「見させてください」是『請讓我看』。"
+    },
+    "keys": ["せてください", "せていただ"],
+    "examples": [
+      {
+        "ja": "気分が悪いので、今日は早く帰らせてください。",
+        "furigana": "{気分|きぶん}が{悪|わる}いので、{今日|きょう}は{早|はや}く{帰|かえ}らせてください。",
+        "en": "I'm not feeling well, so please let me go home early today.",
+        "zhHant": "我身體不舒服，今天請讓我早點回去。"
+      },
+      {
+        "ja": "その仕事、ぜひ私にやらせてください。",
+        "furigana": "その{仕事|しごと}、ぜひ{私|わたし}にやらせてください。",
+        "en": "Please let me do that job — I'd really like to.",
+        "zhHant": "那份工作請務必讓我來做。"
+      },
+      {
+        "ja": "少し考えさせてください。",
+        "furigana": "{少|すこ}し{考|かんが}えさせてください。",
+        "en": "Please let me think about it for a while.",
+        "zhHant": "請讓我考慮一下。"
+      },
+      {
+        "ja": "この写真、一枚コピーさせていただけませんか。",
+        "furigana": "この{写真|しゃしん}、{一枚|いちまい}コピーさせていただけませんか。",
+        "en": "Would you let me make a copy of this photo?",
+        "zhHant": "這張照片可以讓我影印一張嗎？"
+      }
+    ],
+    "similar": ["n5-g-041", "n4-g-039", "n4-g-053"],
+    "fill": [
+      {
+        "kind": "form",
+        "ja": "その荷物、私に（　）ください。",
+        "furigana": "その{荷物|にもつ}、{私|わたし}に（　）ください。",
+        "options": ["{持|も}ちさせて", "{持|も}たせて", "{持|も}つ", "{持|も}たさせて"],
+        "answer": 1,
+        "en": "Please let me carry that bag.",
+        "zhHant": "那個行李請讓我來拿。"
+      },
+      {
+        "kind": "form",
+        "ja": "今度の旅行の場所は、私に（　）ください。",
+        "furigana": "{今度|こんど}の{旅行|りょこう}の{場所|ばしょ}は、{私|わたし}に（　）ください。",
+        "options": ["{決|き}めさせて", "{決|き}めせて", "{決|き}まらせて", "{決|き}めらせて"],
+        "answer": 0,
+        "en": "Please let me decide where we go on our next trip.",
+        "zhHant": "下次旅行的地點請讓我來決定。"
+      },
+      {
+        "kind": "form",
+        "ja": "明日の会議で、私に説明（　）ください。",
+        "furigana": "{明日|あした}の{会議|かいぎ}で、{私|わたし}に{説明|せつめい}（　）ください。",
+        "options": ["しせて", "されて", "せて", "させて"],
+        "answer": 3,
+        "en": "Please let me give the explanation at tomorrow's meeting.",
+        "zhHant": "明天的會議請讓我來說明。"
+      }
+    ],
+    "order": [
+      {
+        "prefix": "{具合|ぐあい}が{悪|わる}いので、{明日|あした}は",
+        "pieces": ["{会社|かいしゃ}を", "{休|やす}ませて", "いただけ", "ません"],
+        "suffix": "か。",
+        "en": "I'm not feeling well — could you let me take tomorrow off work?",
+        "zhHant": "我身體不舒服，明天可以讓我請假嗎？"
+      }
+    ]
+  },
+  {
     "id": "n4-g-055",
     "level": "N4",
     "lesson": 8,
