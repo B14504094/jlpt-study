@@ -9,6 +9,7 @@ import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc } from '../components/Loc.tsx'
 import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { useVocabLessonLabel } from './vocabLabel.ts'
 
 /** Everything the path needs to know about the learner's progress at a level. */
 export function usePathInput(data: LevelOutline): PathInput {
@@ -34,6 +35,7 @@ export function usePathInput(data: LevelOutline): PathInput {
 /** What a step is called: "Vocabulary 3", "Particles", "Reading: short passages"… */
 export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }) {
   const t = useT()
+  const vocabLabel = useVocabLessonLabel()
   switch (step.kind) {
     case 'topic':
     {
@@ -42,8 +44,9 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
       return topic ? <Loc text={topic.title} /> : <>{step.topic}</>
     }
     case 'vocab':
+      return <>{vocabLabel.step(data.level, step.lesson)}</>
     case 'kanji':
-      return <>{t(`path.${step.kind}`, { n: step.lesson })}</>
+      return <>{t('path.kanji', { n: step.lesson })}</>
     case 'grammar': {
       const lesson = data.grammarLessons.find((l) => l.lesson === step.lesson)
       return (

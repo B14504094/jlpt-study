@@ -18,7 +18,7 @@ import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
-import { computeManifest } from './lib/manifest.ts'
+import { computeManifest, readPinned } from './lib/manifest.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
 import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
@@ -83,10 +83,10 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     console.warn(`vocab: ${missing.length} of ${base.length} words have no authored entry yet`)
   }
   const tagRank = (a: AuthoredVocab) => TAGS.indexOf(a.tags[0])
-  // content/vocab/pinned.json: words kept out of the frequency order and placed together in one extra lesson
-  // after the numbered ones (the everyday greetings at N5). Appending keeps every other lesson number stable.
-  const pinnedFile = join(CONTENT, 'vocab', 'pinned.json')
-  const pinnedIds = new Set((existsSync(pinnedFile) ? readJson<Record<string, string[]>>(pinnedFile)[lv] : undefined) ?? [])
+  // content/vocab/pinned.json: words kept out of the frequency order and placed together in one extra,
+  // named lesson after the numbered ones (the everyday greetings at N5). Appending keeps every other
+  // lesson number stable; the app shows the lesson by its name and studies it first.
+  const pinnedIds = new Set(readPinned()[lv]?.ids ?? [])
   const all = base
     .filter((w) => authored.has(w.id))
     .map((w) => ({ w, a: authored.get(w.id)! }))

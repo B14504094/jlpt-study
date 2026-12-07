@@ -83,6 +83,7 @@
   "level.checkpointCard": "Test yourself on everything in {level}.",
 
   "lesson.vocabTitle": "{level} vocabulary · Lesson {n}",
+  "lesson.vocabNamedTitle": "{level} vocabulary · {name}",
   "lesson.grammarTitle": "{level} grammar · Lesson {n}",
   "lesson.practice": "Practice this lesson",
   "lesson.learned": "{n} of {m} learned",
@@ -652,6 +653,7 @@
   "path.reading": "Reading: {format}",
   "path.title": "{level} study path",
   "path.vocab": "Vocabulary {n}",
+  "path.vocabNamed": "Vocabulary · {name}",
 
   "pitch.label": "{reading}, pitch accent type {n}",
 

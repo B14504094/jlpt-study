@@ -807,6 +807,8 @@ export interface PathNeeds {
   reading: readonly string[]
   listening: readonly string[]
   kana: boolean
+  /** Vocabulary lessons shown by name (content/vocab/pinned.json): studied first, numbered last. */
+  namedVocab?: readonly number[]
 }
 
 /** Every lesson and module of the level must be on the path exactly once. */
@@ -841,8 +843,33 @@ export function pathProblems(path: PathFile, needs: PathNeeds): string[] {
   for (const k of new Set(keys)) if (!known.has(k)) out.push(`step ${k}: nothing like that exists at ${path.level}`)
   if (keys[keys.length - 1] !== 'checkpoint') out.push('the checkpoint must be the last step')
   if (new Set(path.stages.map((s) => s.id)).size !== path.stages.length) out.push('duplicate stage id')
+  out.push(...lessonOrderProblems(path, needs.namedVocab ?? []))
   for (const s of path.stages) {
     out.push(...localizedProblems(`stage ${s.id}.title`, s.title), ...proseProblems(`stage ${s.id}.about`, s.about, false))
+  }
+  return out
+}
+
+/**
+ * Lessons of each kind come in number order on the path, so the learner never sees "Lesson 37"
+ * before "Lesson 1". A named vocabulary lesson (shown by its name, numbered last) comes before
+ * every numbered one.
+ */
+export function lessonOrderProblems(path: PathFile, namedVocab: readonly number[]): string[] {
+  const out: string[] = []
+  const steps = path.stages.flatMap((s) => s.steps)
+  for (const kind of ['vocab', 'grammar', 'kanji'] as const) {
+    const lessons = steps.flatMap((s) => (s.kind === kind ? [s.lesson] : []))
+    const named = kind === 'vocab' ? namedVocab : []
+    const numbered = lessons.filter((n) => !named.includes(n))
+    for (let i = 1; i < numbered.length; i++) {
+      if (numbered[i] < numbered[i - 1]) out.push(`step ${kind}:${numbered[i]} comes after ${kind}:${numbered[i - 1]}; keep ${kind} lessons in number order`)
+    }
+    const firstNumbered = lessons.findIndex((n) => !named.includes(n))
+    for (const n of named) {
+      const at = lessons.indexOf(n)
+      if (at > firstNumbered && firstNumbered >= 0) out.push(`step ${kind}:${n} is a named lesson and must come before ${kind}:${lessons[firstNumbered]}`)
+    }
   }
   return out
 }

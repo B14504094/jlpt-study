@@ -26,7 +26,7 @@ import {
   vocabItemProblems,
   zodProblems,
 } from './lib/checks.ts'
-import { computeManifest, sameCounts } from './lib/manifest.ts'
+import { computeManifest, levelCounts, sameCounts } from './lib/manifest.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   CheckpointDataSchema,
@@ -281,6 +281,7 @@ for (const file of listJson(join(DATA, 'path'))) {
     reading: [...new Set(reading?.passages.map((p) => p.format) ?? []), ...(reading?.cloze.length ? ['cloze'] : [])],
     listening: [...new Set(listeningFiles.get(level)?.items.map((i) => i.format) ?? [])],
     kana: level === 'N5',
+    namedVocab: Object.keys(levelCounts(level).vocabNames ?? {}).map(Number),
   }))
 }
 

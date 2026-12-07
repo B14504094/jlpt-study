@@ -760,6 +760,11 @@ export const ManifestSchema = z.strictObject({
       level: LevelSchema,
       vocab: count,
       vocabLessons: count,
+      /**
+       * Vocabulary lessons shown by a name instead of a number, by lesson number (content/vocab/pinned.json).
+       * They come first in the lesson list and on the path, although their number is the last one.
+       */
+      vocabNames: z.record(z.string(), LocalizedSchema).optional(),
       grammar: count,
       grammarLessons: count,
       checkpoint: z.boolean(),

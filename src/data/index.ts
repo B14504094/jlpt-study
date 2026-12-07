@@ -81,6 +81,18 @@ export function levelInfo(level: Level) {
   return manifest.levels.find((l) => l.level === level)!
 }
 
+/** The name of a vocabulary lesson that is shown by name instead of number (N5's greetings). */
+export function vocabLessonName(level: Level, lesson: number): Localized | undefined {
+  return levelInfo(level).vocabNames?.[String(lesson)]
+}
+
+/** Vocabulary lesson numbers in study order: the named lessons first, then the numbered ones. */
+export function vocabLessonOrder(level: Level): number[] {
+  const all = Array.from({ length: levelInfo(level).vocabLessons }, (_, i) => i + 1)
+  const named = all.filter((n) => vocabLessonName(level, n))
+  return [...named, ...all.filter((n) => !named.includes(n))]
+}
+
 export function hasContent(level: Level): boolean {
   const info = levelInfo(level)
   return info.vocab > 0 || info.grammar > 0

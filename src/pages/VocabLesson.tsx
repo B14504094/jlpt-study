@@ -1,11 +1,12 @@
 import { Link, useParams } from 'react-router'
-import { levelInfo, loadVocabLesson, parseLevelParam, useLoad } from '../data/index.ts'
+import { levelInfo, loadVocabLesson, parseLevelParam, useLoad, vocabLessonOrder } from '../data/index.ts'
 import type { Level, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { VocabCard } from '../components/items.tsx'
 import { PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
+import { useVocabLessonLabel } from './vocabLabel.ts'
 
 export function VocabLessonPage() {
   const params = useParams()
@@ -17,20 +18,27 @@ export function VocabLessonPage() {
   return <Loaded state={state}>{(items) => <VocabLessonBody level={level} items={items} lesson={lesson} />}</Loaded>
 }
 
-/** Previous / next lesson links shared by the vocabulary and grammar lesson pages. */
-export function LessonNav({ base, lesson, count }: { base: string; lesson: number; count: number }) {
+/**
+ * Previous / next lesson links shared by the vocabulary, grammar and kanji lesson pages. `order` is
+ * the study order when it is not 1…count (N5 vocabulary: the named greetings lesson comes first).
+ */
+export function LessonNav({ base, lesson, count, order }: { base: string; lesson: number; count: number; order?: readonly number[] }) {
   const t = useT()
+  const lessons = order ?? Array.from({ length: count }, (_, i) => i + 1)
+  const at = lessons.indexOf(lesson)
+  const prev = at > 0 ? lessons[at - 1] : undefined
+  const next = at >= 0 && at < lessons.length - 1 ? lessons[at + 1] : undefined
   return (
     <div className="mt-5 grid grid-cols-2 gap-2">
-      {lesson > 1 ? (
-        <Link to={`${base}/${lesson - 1}`} className={btn('secondary', 'justify-self-start')}>
+      {prev !== undefined ? (
+        <Link to={`${base}/${prev}`} className={btn('secondary', 'justify-self-start')}>
           ← {t('lesson.prev')}
         </Link>
       ) : (
         <span />
       )}
-      {lesson < count && (
-        <Link to={`${base}/${lesson + 1}`} className={btn('secondary', 'col-start-2 justify-self-end')} data-testid="next-lesson">
+      {next !== undefined && (
+        <Link to={`${base}/${next}`} className={btn('secondary', 'col-start-2 justify-self-end')} data-testid="next-lesson">
           {t('lesson.next')} →
         </Link>
       )}
@@ -40,6 +48,7 @@ export function LessonNav({ base, lesson, count }: { base: string; lesson: numbe
 
 function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabItem[]; lesson: number }) {
   const t = useT()
+  const vocabLabel = useVocabLessonLabel()
   const cards = useProgress((s) => s.cards)
   if (items.length === 0) return <NotFound />
   const done = learnedCount(
@@ -53,7 +62,7 @@ function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabI
   )
   return (
     <div>
-      <PageHeader title={t('lesson.vocabTitle', { level, n: lesson })} back={`/level/${level}`} />
+      <PageHeader title={vocabLabel.title(level, lesson)} back={`/level/${level}`} />
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={items.length} />
@@ -67,7 +76,7 @@ function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabI
         ))}
       </div>
       <div className="mt-5">{practice('w-full')}</div>
-      <LessonNav base={`/level/${level}/vocab`} lesson={lesson} count={levelInfo(level).vocabLessons} />
+      <LessonNav base={`/level/${level}/vocab`} lesson={lesson} count={levelInfo(level).vocabLessons} order={vocabLessonOrder(level)} />
     </div>
   )
 }

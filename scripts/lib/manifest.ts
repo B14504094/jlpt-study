@@ -12,6 +12,7 @@ import {
   type KanjiFile,
   type Level,
   type ListeningFile,
+  type Localized,
   type Manifest,
   type ManifestReading,
   type PathFile,
@@ -30,9 +31,21 @@ function tally<K extends string>(keys: K[]): Partial<Record<K, number>> {
 
 export type LevelCounts = Manifest['levels'][number]
 
+/** content/vocab/pinned.json: per level code, words studied together in one named lesson (N5 greetings). */
+export interface PinnedLesson {
+  title: Localized
+  ids: string[]
+}
+export function readPinned(): Partial<Record<string, PinnedLesson>> {
+  return optional<Record<string, PinnedLesson>>(join(CONTENT, 'vocab', 'pinned.json')) ?? {}
+}
+
 export function levelCounts(level: Level): LevelCounts {
   const code = lower(level)
   const vocab = optional<VocabItem[]>(join(DATA, 'vocab', `${code}.json`)) ?? []
+  // The pinned words' lesson is shown by its name instead of its number.
+  const pinned = readPinned()[code]
+  const named = pinned && vocab.find((v) => pinned.ids.includes(v.id))?.lesson
   const grammar = optional<GrammarFile>(join(DATA, 'grammar', `${code}.json`))
   const kanji = optional<KanjiFile>(join(DATA, 'kanji', `${code}.json`))
   const reading = optional<ReadingFile>(join(DATA, 'reading', `${code}.json`))
@@ -47,6 +60,7 @@ export function levelCounts(level: Level): LevelCounts {
     level,
     vocab: vocab.length,
     vocabLessons: vocab.reduce((m, v) => Math.max(m, v.lesson), 0),
+    ...(pinned && named ? { vocabNames: { [String(named)]: pinned.title } } : {}),
     grammar: grammar?.points.length ?? 0,
     grammarLessons: grammar?.lessons.length ?? 0,
     checkpoint: existsSync(join(DATA, 'checkpoint', `${code}.json`)),

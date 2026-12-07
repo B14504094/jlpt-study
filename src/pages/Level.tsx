@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, type LevelOutline } from '../data/index.ts'
+import { hasContent, levelInfo, parseLevelParam, topicsAt, useOutline, vocabLessonName, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
@@ -13,6 +13,7 @@ import { Loaded, NotFound, SectionTitle, learnedCount, useIsUnlocked } from './c
 import { FalseFriends } from './Kanji.tsx'
 import { NextStepCard } from './Path.tsx'
 import { SkillFormats } from './Skills.tsx'
+import { useVocabLessonLabel } from './vocabLabel.ts'
 
 const TABS = ['vocab', 'grammar', 'kanji', 'reading', 'listening'] as const
 type Tab = (typeof TABS)[number]
@@ -79,6 +80,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
   const [params, setParams] = useSearchParams()
   const tab: Tab = (TABS as readonly string[]).includes(params.get('tab') ?? '') ? (params.get('tab') as Tab) : 'vocab'
   const info = levelInfo(level)
+  const vocabLabel = useVocabLessonLabel()
   // The tab bar scrolls sideways on a narrow phone: keep the chosen tab in view.
   const tabBar = useRef<HTMLDivElement>(null)
   // Keep the selected tab in view on a narrow screen: on a tab change, and whenever the labels change
@@ -100,8 +102,9 @@ function LevelBody({ data }: { data: LevelOutline }) {
     return () => ro.disconnect()
   }, [tab])
 
-  const vocabLessons = Array.from({ length: info.vocabLessons }, (_, i) => data.vocab.filter((v) => v.lesson === i + 1))
-  const row = (to: string, n: number, title: React.ReactNode, sub: React.ReactNode, ids: string[]) => {
+  // Named lessons (N5's greetings) come first and show a mark instead of their number.
+  const vocabLessons = vocabLessonOrder(level).map((n) => ({ n, items: data.vocab.filter((v) => v.lesson === n) }))
+  const row = (to: string, n: number, title: React.ReactNode, sub: React.ReactNode, ids: string[], badge: React.ReactNode = n) => {
     const done = learnedCount(cards, ids)
     return (
       <Link
@@ -117,7 +120,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
               : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
           }`}
         >
-          {n}
+          {badge}
         </span>
         <div className="min-w-0 flex-1">
           <div className="truncate font-semibold">{title}</div>
@@ -176,11 +179,11 @@ function LevelBody({ data }: { data: LevelOutline }) {
         <SkillFormats data={data} skill={tab} />
       ) : tab === 'vocab' ? (
         <div className="grid grid-cols-1 gap-2">
-          {vocabLessons.map((items, i) =>
+          {vocabLessons.map(({ n, items }) =>
             row(
-              `/level/${level}/vocab/${i + 1}`,
-              i + 1,
-              t('common.lesson', { n: i + 1 }),
+              `/level/${level}/vocab/${n}`,
+              n,
+              vocabLabel.short(level, n),
               <span lang="ja">
                 {items
                   .slice(0, 5)
@@ -188,6 +191,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
                   .join('・')}
               </span>,
               items.map((v) => v.id),
+              vocabLessonName(level, n) ? <span aria-hidden="true">★</span> : n,
             ),
           )}
         </div>

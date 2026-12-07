@@ -84,6 +84,7 @@
   "level.checkpointCard": "測驗你對 {level} 所有內容的掌握程度。",
 
   "lesson.vocabTitle": "{level} 單字・第 {n} 課",
+  "lesson.vocabNamedTitle": "{level} 單字・{name}",
   "lesson.grammarTitle": "{level} 文法・第 {n} 課",
   "lesson.practice": "練習這一課",
   "lesson.learned": "已學 {n} / {m}",
@@ -660,6 +661,7 @@
   "path.reading": "閱讀：{format}",
   "path.title": "{level} 學習路線",
   "path.vocab": "單字 第 {n} 課",
+  "path.vocabNamed": "單字 ‧ {name}",
 
   "pitch.label": "{reading}，重音型 {n}",
 

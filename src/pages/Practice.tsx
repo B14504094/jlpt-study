@@ -13,6 +13,7 @@ import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { useVocabLessonLabel } from './vocabLabel.ts'
 
 type Kind = 'vocab' | 'grammar' | 'kanji'
 
@@ -41,6 +42,7 @@ export function PracticePage() {
 
 function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: ReadonlyMap<string, VocabItem>; kind: Kind; lesson: number }) {
   const t = useT()
+  const vocabLabel = useVocabLessonLabel()
   const level = data.level
   const [seed, setSeed] = useState(randomSeed)
   // Read at build time only: a voice that loads mid-session must not rebuild the questions.
@@ -68,7 +70,10 @@ function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: Re
   const exitTo = `/level/${level}/${kind}/${lesson}`
   return (
     <div>
-      <PageHeader title={t(kind === 'vocab' ? 'lesson.vocabTitle' : kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })} back={exitTo} />
+      <PageHeader
+        title={kind === 'vocab' ? vocabLabel.title(level, lesson) : t(kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })}
+        back={exitTo}
+      />
       <Session
         key={seed}
         questions={questions}
