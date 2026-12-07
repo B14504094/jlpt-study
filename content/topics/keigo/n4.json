@@ -18,7 +18,7 @@
           "head": [
             { "en": "Plain verb", "zhHant": "一般動詞" },
             { "en": "{尊敬語|そんけいご}", "zhHant": "「{尊敬語|そんけいご}」" },
-            { "en": "ます form", "zhHant": "「ます形」" },
+            { "en": "ます form", "zhHant": "「ます」形" },
             { "en": "Example", "zhHant": "例句" }
           ],
           "rows": [
@@ -36,7 +36,7 @@
           "type": "text",
           "text": {
             "en": "Notice the ます forms. いらっしゃる, おっしゃる, なさる and くださる drop る and take い, not り: いらっしゃいます, not いらっしゃります. Some of their command forms are phrases you already know: いらっしゃいませ, ください, and the なさい of {早|はや}く{寝|ね}なさい.",
-            "zhHant": "注意它們的「ます形」。「いらっしゃる」「おっしゃる」「なさる」「くださる」去掉「る」之後接「い」，不是「り」：「いらっしゃいます」，不是「いらっしゃります」。它們的命令形有些就是大家已經學過的說法：「いらっしゃいませ」、「ください」，還有「{早|はや}く{寝|ね}なさい」的「なさい」。"
+            "zhHant": "注意它們的「ます」形。「いらっしゃる」「おっしゃる」「なさる」「くださる」去掉「る」之後接「い」，不是「り」：「いらっしゃいます」，不是「いらっしゃります」。它們的命令形有些就是大家已經學過的說法：「いらっしゃいませ」、「ください」，還有「{早|はや}く{寝|ね}なさい」的「なさい」。"
           }
         }
       ],
@@ -56,7 +56,7 @@
           "ja": "{先生|せんせい}が「{明日|あした}はテストです」と（　）。",
           "options": ["おっしゃいました", "{申|もう}しました", "{申|もう}し{上|あ}げました", "いたしました"],
           "answer": 0,
-          "translation": { "en": "The teacher said, \"There's a test tomorrow.\"", "zhHant": "老師說：「明天要考試。」" },
+          "translation": { "en": "The teacher said, \"There's a test tomorrow.\"", "zhHant": "老師說：『明天要考試。』" },
           "explain": {
             "en": "The teacher is the one speaking, so use the {尊敬語|そんけいご} おっしゃいました. {申|もう}しました and {申|もう}し{上|あ}げました are humble words for your own speaking, and would lower the teacher. いたしました is the humble \"did\".",
             "zhHant": "說話的是老師，所以用「{尊敬語|そんけいご}」的「おっしゃいました」。「{申|もう}しました」和「{申|もう}し{上|あ}げました」是自己說話時的謙讓說法，用在老師身上會降低老師的地位。「いたしました」是謙讓的『做了』。"
@@ -70,7 +70,7 @@
           "translation": { "en": "Sensei, what time will you be coming to the party tomorrow?", "zhHant": "老師，您明天大約幾點會來派對呢？" },
           "explain": {
             "en": "The teacher is coming, so use いらっしゃる, whose ます form is いらっしゃいます with い. いらっしゃります is a common mistake. まいります and おります are humble words for your own coming and being, so they cannot describe the teacher.",
-            "zhHant": "要來的是老師，所以用「いらっしゃる」，它的「ます形」是用「い」的「いらっしゃいます」。「いらっしゃります」是常見的錯誤。「まいります」和「おります」是自己來、自己在的謙讓說法，不能用在老師身上。"
+            "zhHant": "要來的是老師，所以用「いらっしゃる」，它的「ます」形是用「い」的「いらっしゃいます」。「いらっしゃります」是常見的錯誤。「まいります」和「おります」是自己來、自己在的謙讓說法，不能用在老師身上。"
           }
         }
       ]
@@ -91,7 +91,7 @@
           "head": [
             { "en": "Plain verb", "zhHant": "一般動詞" },
             { "en": "{謙譲語|けんじょうご}", "zhHant": "「{謙譲語|けんじょうご}」" },
-            { "en": "ます form", "zhHant": "「ます形」" },
+            { "en": "ます form", "zhHant": "「ます」形" },
             { "en": "Example", "zhHant": "例句" }
           ],
           "rows": [
@@ -159,7 +159,7 @@
           "type": "text",
           "text": {
             "en": "Verbs without a special word use a pattern built on the ます-stem, the part before ます: {待|ま}ちます → {待|ま}ち. For {尊敬語|そんけいご}, put お in front and になる after: お{待|ま}ちになる. For {謙譲語|けんじょうご}, put お in front and する after: お{待|ま}ちする. For a polite request, use お〜ください: お{待|ま}ちください.",
-            "zhHant": "沒有特殊說法的動詞，就用「ます形」去掉「ます」的部分來套句型：「{待|ま}ちます」→「{待|ま}ち」。「{尊敬語|そんけいご}」是在前面加「お」、後面加「になる」：「お{待|ま}ちになる」。「{謙譲語|けんじょうご}」是在前面加「お」、後面加「する」：「お{待|ま}ちする」。有禮貌地請求時用「お〜ください」：「お{待|ま}ちください」。"
+            "zhHant": "沒有特殊說法的動詞，就用「ます」形去掉「ます」的部分來套句型：「{待|ま}ちます」→「{待|ま}ち」。「{尊敬語|そんけいご}」是在前面加「お」、後面加「になる」：「お{待|ま}ちになる」。「{謙譲語|けんじょうご}」是在前面加「お」、後面加「する」：「お{待|ま}ちする」。有禮貌地請求時用「お〜ください」：「お{待|ま}ちください」。"
           }
         },
         {
@@ -211,7 +211,7 @@
           "translation": { "en": "The president has already gone home.", "zhHant": "社長已經回去了。" },
           "explain": {
             "en": "お〜になる is built on the ます-stem: {帰|かえ}ります → {帰|かえ}り → お{帰|かえ}りになる. The dictionary form, the て-form and the ない-stem cannot go between お and になる.",
-            "zhHant": "「お〜になる」要用「ます形」去掉「ます」的部分：「{帰|かえ}ります」→「{帰|かえ}り」→「お{帰|かえ}りになる」。辭書形、「て形」和「ない形」的語幹都不能放在「お」和「になる」中間。"
+            "zhHant": "「お〜になる」要用「ます」形去掉「ます」的部分：「{帰|かえ}ります」→「{帰|かえ}り」→「お{帰|かえ}りになる」。辭書形、「て」形和「ない」形的語幹都不能放在「お」和「になる」中間。"
           }
         },
         {

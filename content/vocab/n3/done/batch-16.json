@@ -364,7 +364,7 @@
       "furigana": "「{急|いそ}がば{回|まわ}れ」ということわざを{知|し}っていますか。",
       "target": "ことわざ",
       "en": "Do you know the proverb \"More haste, less speed\"?",
-      "zh": "你知道「欲速則不達」這句諺語嗎？"
+      "zh": "你知道『欲速則不達』這句諺語嗎？"
     },
     "tags": ["culture", "communication"],
     "freq": 2
@@ -459,19 +459,6 @@
     },
     "tags": ["food", "nature"],
     "freq": 3
-  },
-  {
-    "id": "n3-v-0936",
-    "zh": ["對不起", "抱歉"],
-    "ex": {
-      "ja": "遅れてごめんなさい。電車が止まっていたんです。",
-      "furigana": "{遅|おく}れてごめんなさい。{電車|でんしゃ}が{止|と}まっていたんです。",
-      "target": "ごめんなさい",
-      "en": "Sorry I'm late. The trains had stopped.",
-      "zh": "對不起我遲到了，電車停駛了。"
-    },
-    "tags": ["greetings"],
-    "freq": 1
   },
   {
     "id": "n3-v-0937",
@@ -604,19 +591,6 @@
     "freq": 2,
     "en": ["nowadays", "these days", "the present day"],
     "note": "Read こんにち, the word means 'nowadays'; 'today (this day)' is きょう."
-  },
-  {
-    "id": "n3-v-0947",
-    "zh": ["你好", "午安"],
-    "ex": {
-      "ja": "こんにちは。今日はいい天気ですね。",
-      "furigana": "こんにちは。{今日|きょう}はいい{天気|てんき}ですね。",
-      "target": "こんにちは",
-      "en": "Hello. Nice weather today, isn't it?",
-      "zh": "你好，今天天氣真好呢。"
-    },
-    "tags": ["greetings"],
-    "freq": 1
   },
   {
     "id": "n3-v-0948",

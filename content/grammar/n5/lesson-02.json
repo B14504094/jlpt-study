@@ -107,7 +107,7 @@
     },
     "notes": {
       "en": "The far form is あそこ, not ✕ あこ. English says \"This is the library\" about the place you are standing in, but Japanese uses ここ, not これ, for places: ここは図書館です. 〜はどこですか is the simplest way to ask where something is, and it means the same as the longer 〜はどこにありますか. こちら／そちら／あちら／どちら are politer versions, often used with customers.",
-      "zhHant": "離雙方都遠的地方是「あそこ」，不是「あこ」。問位置時說「〜はどこですか」就夠了，這裡的「です」已經包含中文「在」的意思，不必另外加動詞，意思和較長的「〜はどこにありますか」相同。指場所用「ここ」，指東西才用「これ」，兩者不要混用。「こちら／そちら／あちら／どちら」是更有禮貌的說法，對客人說話時常用。"
+      "zhHant": "離雙方都遠的地方是「あそこ」，不是「あこ」。問位置時說「〜はどこですか」就夠了，這裡的「です」已經包含中文『在』的意思，不必另外加動詞，意思和較長的「〜はどこにありますか」相同。指場所用「ここ」，指東西才用「これ」，兩者不要混用。「こちら／そちら／あちら／どちら」是更有禮貌的說法，對客人說話時常用。"
     },
     "keys": ["あそこ|ここ|そこ|どこ"],
     "examples": [
@@ -145,7 +145,7 @@
         "options": ["いつ", "どこ", "だれ", "{何|なん}"],
         "answer": 1,
         "en": "\"Where is the toilet?\" \"It is over there.\"",
-        "zhHant": "「廁所在哪裡？」「在那邊。」"
+        "zhHant": "『廁所在哪裡？』『在那邊。』"
       },
       {
         "kind": "form",
@@ -154,7 +154,7 @@
         "options": ["ここ", "そこ", "あそこ", "どこ"],
         "answer": 2,
         "en": "\"What is that place over there?\" \"That is a bank.\"",
-        "zhHant": "「那裡是什麼地方？」「那裡是銀行。」"
+        "zhHant": "『那裡是什麼地方？』『那裡是銀行。』"
       },
       {
         "kind": "form",
@@ -192,11 +192,11 @@
     "meaning": { "en": "there is / there are; have", "zhHant": "有…" },
     "explanation": {
       "en": "Both verbs say that something exists, and the thing that exists is marked with が. Use あります for lifeless things and plants (本があります, \"There is a book\") and います for people and animals (学生がいます, \"There are students\"). To say where, put the place with に first: 教室に学生がいます, \"There are students in the classroom.\" The negatives are ありません and いません.",
-      "zhHant": "這兩個動詞都表示存在，相當於中文的「有」，存在的人或物用「が」標示。沒有生命的東西和植物用「あります」，例如「本があります」（有書）；人和動物用「います」，例如「学生がいます」（有學生）。要說明地點時，把「場所＋に」放在前面，例如「教室に学生がいます」（教室裡有學生）。否定形分別是「ありません」和「いません」。"
+      "zhHant": "這兩個動詞都表示存在，相當於中文的『有』，存在的人或物用「が」標示。沒有生命的東西和植物用「あります」，例如「本があります」（有書）；人和動物用「います」，例如「学生がいます」（有學生）。要說明地點時，把「場所＋に」放在前面，例如「教室に学生がいます」（教室裡有學生）。否定形分別是「ありません」和「いません」。"
     },
     "notes": {
       "en": "English \"there is\" covers everything, so check each time whether the thing can move by itself: ✕ 学生があります, ✕ 犬があります. Plants count as things (木があります). The place takes に, not で, and the thing takes が, not を. The same verbs also express having: 兄弟がいます \"I have brothers and sisters\", 時間があります \"I have time\". This pattern introduces something new to the listener; to say where an already known thing is, use 〜は〜にあります／います.",
-      "zhHant": "中文不管人或物都用「有」，日文卻要區分：會自己活動的人和動物用「います」，東西和植物用「あります」，所以「学生があります」「犬があります」都是錯的。地點要用「に」，不能用「で」；存在的人或物用「が」，不能用「を」。這個句型也可以表示擁有，例如「兄弟がいます」（有兄弟姊妹）、「時間があります」（有時間）。如果要說明已知的東西在哪裡，則改用「〜は〜にあります／います」。"
+      "zhHant": "中文不管人或物都用『有』，日文卻要區分：會自己活動的人和動物用「います」，東西和植物用「あります」，所以「学生があります」「犬があります」都是錯的。地點要用「に」，不能用「で」；存在的人或物用「が」，不能用「を」。這個句型也可以表示擁有，例如「兄弟がいます」（有兄弟姊妹）、「時間があります」（有時間）。如果要說明已知的東西在哪裡，則改用「〜は〜にあります／います」。"
     },
     "keys": ["が(あり|い)ま(す|せん)"],
     "examples": [
@@ -281,11 +281,11 @@
     "meaning": { "en": "N is in / at (a place)", "zhHant": "N 在（某個地方）" },
     "explanation": {
       "en": "Use this pattern to say where a particular thing or person is. The thing you are talking about becomes the topic with は, the place takes に, and the verb is あります for things or います for people and animals: 鍵はかばんの中にあります, \"The key is in the bag.\" To ask, put どこ in the place slot: エレベーターはどこにありますか.",
-      "zhHant": "這個句型用來說明某個特定的人或物在哪裡，相當於中文的「在」。要談的人或物用「は」提示為主題，地點後面加「に」，東西用「あります」，人和動物用「います」，例如「鍵はかばんの中にあります」（鑰匙在包包裡）。詢問位置時，把地點換成「どこ」，例如「エレベーターはどこにありますか」（電梯在哪裡？）。"
+      "zhHant": "這個句型用來說明某個特定的人或物在哪裡，相當於中文的『在』。要談的人或物用「は」提示為主題，地點後面加「に」，東西用「あります」，人和動物用「います」，例如「鍵はかばんの中にあります」（鑰匙在包包裡）。詢問位置時，把地點換成「どこ」，例如「エレベーターはどこにありますか」（電梯在哪裡？）。"
     },
     "notes": {
       "en": "Compare the two existence patterns: 机の上に本があります (\"There is a book on the desk\") tells the listener about a book they did not know of, while 本は机の上にあります (\"The book is on the desk\") says where a book you are both already talking about is. You can shorten this pattern to 〜は場所です (トイレはあそこです), but do not blend the two into ✕ トイレはあそこにです. The place where something exists takes に; で is for the place where an action happens.",
-      "zhHant": "和「〜に〜があります」的差別，正好對應中文的「有」和「在」：告訴對方有一樣他還不知道的東西時，說「机の上に本があります」（桌上有書）；說明已經提到的東西在哪裡時，說「本は机の上にあります」（書在桌上）。這個句型可以縮短成「〜は場所です」，例如「トイレはあそこです」，但不能把兩種說法混在一起，說成「トイレはあそこにです」。另外，表示存在的地點用「に」，「で」則用在動作發生的地點。"
+      "zhHant": "和「〜に〜があります」的差別，正好對應中文的『有』和『在』：告訴對方有一樣他還不知道的東西時，說「机の上に本があります」（桌上有書）；說明已經提到的東西在哪裡時，說「本は机の上にあります」（書在桌上）。這個句型可以縮短成「〜は場所です」，例如「トイレはあそこです」，但不能把兩種說法混在一起，說成「トイレはあそこにです」。另外，表示存在的地點用「に」，「で」則用在動作發生的地點。"
     },
     "keys": ["に(あり|い)ま(す|せん)", "は"],
     "examples": [
@@ -374,7 +374,7 @@
     },
     "notes": {
       "en": "English \"and\" joins anything, but と joins nouns only: you cannot use it between adjectives, verbs or sentences (✕ 安いとおいしいです); those need the て-form or そして. English says \"A, B and C\" with a single \"and\", while Japanese repeats と: AとBとC. と means the list is complete; if you are only giving a few examples, use や instead.",
-      "zhHant": "「と」只能連接名詞。中文的「和」「而且」有時可以連接形容詞或句子，但日文這時要用「て」形或「そして」，不能說「安いとおいしいです」。列舉三個以上時，中文通常只在最後加一個「和」，日文則是每個名詞之間都要加「と」。另外，「と」表示全部列完了；如果只是舉出幾個例子，要用「や」。"
+      "zhHant": "「と」只能連接名詞。中文的『和』『而且』有時可以連接形容詞或句子，但日文這時要用「て」形或「そして」，不能說「安いとおいしいです」。列舉三個以上時，中文通常只在最後加一個『和』，日文則是每個名詞之間都要加「と」。另外，「と」表示全部列完了；如果只是舉出幾個例子，要用「や」。"
     },
     "keys": ["と"],
     "examples": [
@@ -455,11 +455,11 @@
     "meaning": { "en": "A, B and so on; things like A and B", "zhHant": "A、B 等等；A 和 B 之類的" },
     "explanation": {
       "en": "や also joins nouns, but it only picks out a couple of examples and implies that there are more: 本やノート is \"books, notebooks and things like that\". Adding など (\"and so on\") after the last noun makes this explicit; it is optional. Particles such as が, を and は come after など: 本やノートなどがあります.",
-      "zhHant": "「や」同樣用來列舉名詞，但只是從許多東西當中舉出幾個例子，暗示還有其他的，例如「本やノート」（書、筆記本之類的東西）。在最後一個名詞後面加上「など」，可以更清楚地表示還有別的，相當於中文的「等等」，不加也可以。「が」「を」「は」等助詞要接在「など」的後面，例如「本やノートなどがあります」。"
+      "zhHant": "「や」同樣用來列舉名詞，但只是從許多東西當中舉出幾個例子，暗示還有其他的，例如「本やノート」（書、筆記本之類的東西）。在最後一個名詞後面加上「など」，可以更清楚地表示還有別的，相當於中文的『等等』，不加也可以。「が」「を」「は」等助詞要接在「など」的後面，例如「本やノートなどがあります」。"
     },
     "notes": {
       "en": "Compare: 机の上に本とペンがあります says a book and a pen are the only things there, while 本やペンがあります says they are just examples. English \"and\" does not make this difference, so decide each time whether your list is complete. Like と, や joins nouns only. など goes once, after the last item (✕ 本などやノート), and is often left out in casual speech.",
-      "zhHant": "「と」是全部列出，「や」只是舉例：「机の上に本とペンがあります」表示桌上只有書和筆，「本やペンがあります」則表示還有別的東西。中文兩種情況都說「和」，所以用日文時要先想清楚是不是全部列完了。「や」和「と」一樣只能連接名詞；「など」只在最後一個名詞後面加一次，口語中常常省略。"
+      "zhHant": "「と」是全部列出，「や」只是舉例：「机の上に本とペンがあります」表示桌上只有書和筆，「本やペンがあります」則表示還有別的東西。中文兩種情況都說『和』，所以用日文時要先想清楚是不是全部列完了。「や」和「と」一樣只能連接名詞；「など」只在最後一個名詞後面加一次，口語中常常省略。"
     },
     "keys": ["や", "など"],
     "examples": [

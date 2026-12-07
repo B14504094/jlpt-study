@@ -12,7 +12,7 @@
     },
     "notes": {
       "en": "いい is irregular: よくなる, never いくなる. Don't mix the two patterns (おおきいになる and しずかくなる are both wrong), and don't drop に after a noun: English says \"become a doctor\" with nothing in between, but Japanese needs 医者になる. なる describes a change that comes about by itself; when someone chooses or decides something, use 〜にする instead.",
-      "zhHant": "「いい」的變化不規則，要說「よくなる」，不能說「いくなる」。兩種接法不能混用，「おおきいになる」「しずかくなる」都是錯的。中文說「當醫生」「變安靜」時中間不需要加任何字，所以很容易漏掉「に」，把「医者になりたい」說成「医者なりたい」。另外，「なる」說的是自然產生的變化；如果是某人主動選擇、決定，要用「〜にする」。"
+      "zhHant": "「いい」的變化不規則，要說「よくなる」，不能說「いくなる」。兩種接法不能混用，「おおきいになる」「しずかくなる」都是錯的。中文說『當醫生』『變安靜』時中間不需要加任何字，所以很容易漏掉「に」，把「医者になりたい」說成「医者なりたい」。另外，「なる」說的是自然產生的變化；如果是某人主動選擇、決定，要用「〜にする」。"
     },
     "keys": ["くな(る|り|っ)", "にな(る|り|っ)"],
     "examples": [
@@ -101,7 +101,7 @@
     },
     "notes": {
       "en": "This pattern asks for a thing; to ask someone to do something, use a verb in the て-form + ください. Keep the order noun を + amount (切手を五枚ください): English puts the number first (\"five stamps\"), but that order sounds unnatural here, and no を follows the amount. In conversation を is often dropped (水、ください), and 〜をおねがいします is a slightly softer alternative.",
-      "zhHant": "「をください」要的是東西；請別人做某個動作要用動詞「て」形加「ください」（「〜てください」）。中文說「請給我五張郵票」，數量在名詞前面，日文自然的語順卻是「名詞＋を＋數量＋ください」（「切手を五枚ください」），數量後面也不要再加「を」。口語中「を」常常省略；在餐廳也常聽到語氣更柔和的「〜をおねがいします」。"
+      "zhHant": "「をください」要的是東西；請別人做某個動作要用動詞「て」形加「ください」（「〜てください」）。中文說『請給我五張郵票』，數量在名詞前面，日文自然的語順卻是「名詞＋を＋數量＋ください」（「切手を五枚ください」），數量後面也不要再加「を」。口語中「を」常常省略；在餐廳也常聽到語氣更柔和的「〜をおねがいします」。"
     },
     "keys": ["を(.{1,4})?ください"],
     "examples": [
@@ -177,11 +177,11 @@
     "meaning": { "en": "to give / to receive / to give (to me)", "zhHant": "給（別人）／收到、得到／（別人）給我" },
     "explanation": {
       "en": "Japanese has three verbs for giving and receiving, and you choose by the direction the thing moves. あげる: the giver is the subject and the receiver takes に — use it when you give something, or when one person gives to another. もらう: the receiver is the subject and the giver takes に or から. くれる: someone else is the subject and gives to me (or to my family), so わたしに is usually left out.",
-      "zhHant": "日文表達「給」和「收到」有三個動詞，要看東西往哪個方向移動來選。「あげる」：給的人是主語，收的人用「に」表示，用在「我給別人」或「別人給別人」。「もらう」：收的人是主語，給的人用「に」或「から」表示。「くれる」：別人是主語，把東西給我（或我的家人），這時「わたしに」通常省略不說。"
+      "zhHant": "日文表達『給』和『收到』有三個動詞，要看東西往哪個方向移動來選。「あげる」：給的人是主語，收的人用「に」表示，用在『我給別人』或『別人給別人』。「もらう」：收的人是主語，給的人用「に」或「から」表示。「くれる」：別人是主語，把東西給我（或我的家人），這時「わたしに」通常省略不說。"
     },
     "notes": {
       "en": "English \"give\" works in every direction, but あげる cannot be used for something given to you: say 友だちが本をくれました or 友だちに本をもらいました, not 友だちはわたしに本をあげました. Watch に: with あげる and くれる it marks the receiver, but with もらう it marks the giver. Only もらう allows から, which is preferred when the giver is a company or school. あげる can sound condescending toward a teacher or boss, so avoid it when talking about giving to superiors.",
-      "zhHant": "中文一個「給」字就能通用，日文卻要分方向：別人給我的時候不能用「あげる」，「友だちはわたしに本をあげました」是錯的，要說「友だちが本をくれました」或「友だちに本をもらいました」。同樣是「に」，在「あげる」「くれる」的句子裡指的是收的人，在「もらう」的句子裡指的卻是給的人；只有「もらう」可以把「に」換成「から」，對方是公司、學校等團體時多用「から」。另外，對老師或上司用「あげる」聽起來有點失禮，要避免。"
+      "zhHant": "中文一個『給』字就能通用，日文卻要分方向：別人給我的時候不能用「あげる」，「友だちはわたしに本をあげました」是錯的，要說「友だちが本をくれました」或「友だちに本をもらいました」。同樣是「に」，在「あげる」「くれる」的句子裡指的是收的人，在「もらう」的句子裡指的卻是給的人；只有「もらう」可以把「に」換成「から」，對方是公司、學校等團體時多用「から」。另外，對老師或上司用「あげる」聽起來有點失禮，要避免。"
     },
     "keys": ["あげ(ます|ました|ません|る|た)", "もら(い|う|っ)", "くれ(ます|ました|ません|る|た)"],
     "examples": [
@@ -270,7 +270,7 @@
     },
     "notes": {
       "en": "A question word used as the subject takes が, never は: だれが来ますか, not だれは来ますか (it can follow a は-topic, though: これは何ですか). English speakers tend to move the question word to the front, but in Japanese it stays where the answer would go. 何 is read なん before です, の and counters (何ですか, 何時) and なに before を, が and も. Answer a どうして question with 〜から.",
-      "zhHant": "疑問詞當主語時要用「が」，不能用「は」：要說「だれが来ますか」，不能說「だれは来ますか」（但疑問詞可以出現在「は」的後面，如「これは何ですか」）。中文的疑問詞同樣留在原位，所以語順不難，要注意的是別漏掉助詞，例如「你去哪裡？」要說「どこへ行きますか」。「何」在「です」「の」和助數詞前面讀「なん」（「何ですか」「何時」），在「を」「が」「も」前面讀「なに」。用「どうして」問的問題，要用「〜から」回答。"
+      "zhHant": "疑問詞當主語時要用「が」，不能用「は」：要說「だれが来ますか」，不能說「だれは来ますか」（但疑問詞可以出現在「は」的後面，如「これは何ですか」）。中文的疑問詞同樣留在原位，所以語順不難，要注意的是別漏掉助詞，例如『你去哪裡？』要說「どこへ行きますか」。「何」在「です」「の」和助數詞前面讀「なん」（「何ですか」「何時」），在「を」「が」「も」前面讀「なに」。用「どうして」問的問題，要用「〜から」回答。"
     },
     "keys": ["何|だれ|いつ|どこ|どうして"],
     "examples": [
@@ -359,7 +359,7 @@
     },
     "notes": {
       "en": "何も and だれも must end in a negative: English \"nothing\" and \"nobody\" are already negative, so learners forget it and say だれもいます instead of だれもいません (for \"everything\" or \"everyone\" use ぜんぶ or みんな). 何か食べましたか is a yes/no question — \"Did you eat anything?\" — so answer はい or いいえ first; 何を食べましたか asks what you ate.",
-      "zhHant": "「何も」「だれも」後面一定要接否定，不能說「何も食べました」；肯定句的「全部」「大家」要用「ぜんぶ」「みんな」。「何か食べましたか」問的是有沒有吃東西，要先回答「はい」或「いいえ」；「何を食べましたか」才是問吃了什麼。中文的「什麼」既是疑問詞，也能表示不確定的東西（如「要不要喝點什麼」），日文則要分清楚：不確定的時候要用「何か」，不能只說「何」。"
+      "zhHant": "「何も」「だれも」後面一定要接否定，不能說「何も食べました」；肯定句的「全部」『大家』要用「ぜんぶ」「みんな」。「何か食べましたか」問的是有沒有吃東西，要先回答「はい」或「いいえ」；「何を食べましたか」才是問吃了什麼。中文的『什麼』既是疑問詞，也能表示不確定的東西（如『要不要喝點什麼』），日文則要分清楚：不確定的時候要用「何か」，不能只說「何」。"
     },
     "keys": ["何か|だれか|どこか", "何も|だれも|どこ(へ|に)も"],
     "examples": [
@@ -447,11 +447,11 @@
     },
     "explanation": {
       "en": "To count, Japanese adds a counter to the number, chosen by the kind of thing: 〜つ for general objects (one to ten only), 〜人 for people, 〜枚 for flat things such as paper, shirts and plates, 〜本 for long thin things such as pens, bottles and umbrellas, and 〜冊 for books and notebooks. The quantity normally comes right after the noun and its particle, with no particle of its own: りんごを三つ買いました. To ask how many, use いくつ or 何 + counter (何人, 何枚, 何本, 何冊).",
-      "zhHant": "日文數東西時，要在數字後面加上助數詞，並依東西的種類來選：一般物品用「〜つ」（只能數一到十）、人用「〜人」、紙、襯衫、盤子等扁平的東西用「〜枚」、筆、瓶子、雨傘等細長的東西用「〜本」、書和筆記本用「〜冊」。數量通常緊接在「名詞＋助詞」的後面，本身不加助詞，例如「りんごを三つ買いました」。問數量時用「いくつ」，或「何」加助數詞（「何人」「何枚」「何本」「何冊」）。"
+      "zhHant": "日文數東西時，要在數字後面加上助數詞，並依東西的種類來選：一般物品用「〜つ」（只能數一到十）、人用「〜人」、紙、襯衫、盤子等扁平的東西用「〜枚」、筆、瓶子、雨傘等細長的東西用「〜本」、書和筆記本用「〜冊」。數量通常緊接在『名詞＋助詞』的後面，本身不加助詞，例如「りんごを三つ買いました」。問數量時用「いくつ」，或「何」加助數詞（「何人」「何枚」「何本」「何冊」）。"
     },
     "notes": {
       "en": "Irregular readings to memorise — 〜つ: ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお. 〜人: ひとり, ふたり, then さんにん, and よにん for four. 〜本: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん, なんぼん (the others are ほん). 〜冊: いっさつ, はっさつ, じゅっさつ. 〜枚 never changes. English speakers tend to say the number first, but the natural order is noun を + quantity, and no を follows the quantity (not りんごを三つを).",
-      "zhHant": "不規則的讀音要背起來。「〜つ」：「ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ、とお」。「〜人」：「ひとり」「ふたり」，三人以上是「さんにん」，但四人讀「よにん」。「〜本」：「いっぽん」「さんぼん」「ろっぽん」「はっぽん」「じゅっぽん」「なんぼん」，其餘讀「ほん」。「〜冊」：「いっさつ」「はっさつ」「じゅっさつ」。「〜枚」沒有音變。要特別注意：日文的「本」不是用來數書的（書用「冊」），「枚」也不只用來數硬幣；語順是「名詞＋を＋數量」，和中文的「三個蘋果」相反，數量後面不能再加「を」。"
+      "zhHant": "不規則的讀音要背起來。「〜つ」：「ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ、とお」。「〜人」：「ひとり」「ふたり」，三人以上是「さんにん」，但四人讀「よにん」。「〜本」：「いっぽん」「さんぼん」「ろっぽん」「はっぽん」「じゅっぽん」「なんぼん」，其餘讀「ほん」。「〜冊」：「いっさつ」「はっさつ」「じゅっさつ」。「〜枚」沒有音變。要特別注意：日文的「本」不是用來數書的（書用「冊」），「枚」也不只用來數硬幣；語順是「名詞＋を＋數量」，和中文的『三個蘋果』相反，數量後面不能再加「を」。"
     },
     "keys": ["[一二三四五六七八九十何0-9]+(つ|人|枚|本|冊)"],
     "examples": [

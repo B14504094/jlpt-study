@@ -7,15 +7,15 @@
     "formation": "V辞書形（書く・食べる・する・来る）／Vない形（書かない・食べない・しない・来ない）",
     "meaning": {
       "en": "plain non-past forms: do / don't do (casual style)",
-      "zhHant": "普通形（非過去）：做／不做（常體）"
+      "zhHant": "普通形（非過去）：做／不做（普通體）"
     },
     "explanation": {
       "en": "The plain form is the casual counterpart of ます／ません: with friends and family you say 行く and 行かない instead of 行きます and 行きません, and many later patterns are built on it. Dictionary form: Group 1 verbs change the -i sound before ます to -u (書きます → 書く, 飲みます → 飲む), Group 2 verbs replace ます with る (食べます → 食べる), and the irregular verbs are します → する, 来ます → 来る (くる). ない-form: Group 1 changes the final -u to -a and adds ない (書く → 書かない, 飲む → 飲まない; a final う becomes わ: 買う → 買わない), Group 2 replaces る with ない (食べる → 食べない), and the irregulars are する → しない, 来る → 来ない (こない). ある is special: its negative is simply ない.",
-      "zhHant": "普通形是「ます／ません」的常體說法：和朋友、家人聊天時不說「行きます」「行きません」，而是說「行く」「行かない」，之後還有很多句型要用普通形來接續。辭書形：第一類動詞把「ます」前面的「い」段音改成「う」段音（「書きます→書く」「飲みます→飲む」），第二類動詞把「ます」換成「る」（「食べます→食べる」），第三類是「します→する」「来ます→来る（くる）」。「ない」形：第一類動詞把字尾的「う」段音改成「あ」段音再加「ない」（「書く→書かない」「飲む→飲まない」；字尾是「う」時要變成「わ」：「買う→買わない」），第二類動詞去掉「る」加「ない」（「食べる→食べない」），第三類是「する→しない」「来る→来ない（こない）」。「ある」比較特別，否定直接說「ない」。"
+      "zhHant": "普通形是「ます／ません」的普通體說法：和朋友、家人聊天時不說「行きます」「行きません」，而是說「行く」「行かない」，之後還有很多句型要用普通形來接續。辭書形：第Ⅰ類動詞把「ます」前面的「い」段音改成「う」段音（「書きます→書く」「飲みます→飲む」），第Ⅱ類動詞把「ます」換成「る」（「食べます→食べる」），第Ⅲ類是「します→する」「来ます→来る（くる）」。「ない」形：第Ⅰ類動詞把字尾的「う」段音改成「あ」段音再加「ない」（「書く→書かない」「飲む→飲まない」；字尾是「う」時要變成「わ」：「買う→買わない」），第Ⅱ類動詞去掉「る」加「ない」（「食べる→食べない」），第Ⅲ類是「する→しない」「来る→来ない（こない）」。「ある」比較特別，否定直接說「ない」。"
     },
     "notes": {
       "en": "Plain forms are for friends, family and people younger than you; keep using ます with teachers, customers and strangers. In casual questions か is dropped and the voice simply rises (行く？), and particles such as を are often left out. Typical slips: 買う → ✗ 買あない (○ 買わない), ある → ✗ あらない (○ ない), and treating Group 1 verbs that end in る as Group 2 (帰る → ○ 帰らない, not ✗ 帰ない).",
-      "zhHant": "普通形用在朋友、家人或晚輩之間；對老師、客人和不熟的人還是要用「ます」形。常體的疑問句不加「か」，句尾語調上揚就好（「行く？」），「を」等助詞也常被省略。常見錯誤：「買う」變成「買あない」（正確是「買わない」）、「ある」的否定說成「あらない」（正確是「ない」），以及把字尾是「る」的第一類動詞當成第二類（「帰る」的否定是「帰らない」，不是「帰ない」）。"
+      "zhHant": "普通形用在朋友、家人或晚輩之間；對老師、客人和不熟的人還是要用「ます」形。普通體的疑問句不加「か」，句尾語調上揚就好（「行く？」），「を」等助詞也常被省略。常見錯誤：「買う」變成「買あない」（正確是「買わない」）、「ある」的否定說成「あらない」（正確是「ない」），以及把字尾是「る」的第Ⅰ類動詞當成第Ⅱ類（「帰る」的否定是「帰らない」，不是「帰ない」）。"
     },
     "keys": ["飲む", "する", "食べない", "行かない"],
     "examples": [
@@ -92,15 +92,15 @@
     "formation": "Vた形（書いた・食べた・した・来た）／Vなかった形（書かなかった・食べなかった・しなかった・来なかった）",
     "meaning": {
       "en": "plain past forms: did / didn't do (casual style)",
-      "zhHant": "普通形（過去）：做了／沒做（常體）"
+      "zhHant": "普通形（過去）：做了／沒做（普通體）"
     },
     "explanation": {
       "en": "The plain past is the casual counterpart of ました／ませんでした. The た-form is made exactly like the て-form, with た／だ in place of て／で. Group 1: く → いた (書く → 書いた), ぐ → いだ (泳ぐ → 泳いだ), む・ぶ・ぬ → んだ (飲む → 飲んだ), う・つ・る → った (買う → 買った), す → した (話す → 話した), with the one exception 行く → 行った; Group 2: る → た (食べる → 食べた); Group 3: する → した, 来る → 来た (きた). For the negative past, change the ない of the ない-form to なかった: 行かない → 行かなかった, 食べない → 食べなかった.",
-      "zhHant": "普通形的過去式是「ました／ませんでした」的常體說法。「た」形的變化方式和「て」形完全一樣，只要把「て／で」換成「た／だ」。第一類動詞：「く→いた」（「書く→書いた」）、「ぐ→いだ」（「泳ぐ→泳いだ」）、「む・ぶ・ぬ→んだ」（「飲む→飲んだ」）、「う・つ・る→った」（「買う→買った」）、「す→した」（「話す→話した」），只有「行く→行った」是例外；第二類動詞：「る→た」（「食べる→食べた」）；第三類動詞：「する→した」「来る→来た（きた）」。過去否定則是把「ない」形的「ない」改成「なかった」：「行かない→行かなかった」「食べない→食べなかった」。"
+      "zhHant": "普通形的過去式是「ました／ませんでした」的普通體說法。「た」形的變化方式和「て」形完全一樣，只要把「て／で」換成「た／だ」。第Ⅰ類動詞：「く→いた」（「書く→書いた」）、「ぐ→いだ」（「泳ぐ→泳いだ」）、「む・ぶ・ぬ→んだ」（「飲む→飲んだ」）、「う・つ・る→った」（「買う→買った」）、「す→した」（「話す→話した」），只有「行く→行った」是例外；第Ⅱ類動詞：「る→た」（「食べる→食べた」）；第Ⅲ類動詞：「する→した」「来る→来た（きた）」。過去否定則是把「ない」形的「ない」改成「なかった」：「行かない→行かなかった」「食べない→食べなかった」。"
     },
     "notes": {
       "en": "Casual, like the other plain forms: use it with friends and family, or in a diary. The negative past is never ✗ 〜ないだった or ✗ 〜ないでした; ない changes like an い-adjective, so it becomes なかった (ある → なかった). Watch the sound changes too: the small っ in 買った and 行った, and だ instead of た after ぐ・む・ぶ・ぬ verbs (泳いだ, 飲んだ).",
-      "zhHant": "和其他普通形一樣屬於常體，用在朋友、家人之間或寫日記的時候。過去否定不能說成「〜ないだった」或「〜ないでした」；「ない」的變化和「い」形容詞相同，要變成「なかった」（「ある」的過去否定是「なかった」）。另外，「た」不等於中文的「了」：中文說「昨天沒去」不加「了」，日文還是要用過去形「行かなかった」。促音和濁音也容易寫錯（「買った」「泳いだ」「飲んだ」）。"
+      "zhHant": "和其他普通形一樣屬於普通體，用在朋友、家人之間或寫日記的時候。過去否定不能說成「〜ないだった」或「〜ないでした」；「ない」的變化和「い」形容詞相同，要變成「なかった」（「ある」的過去否定是「なかった」）。另外，「た」不等於中文的『了』：中文說『昨天沒去』不加『了』，日文還是要用過去形「行かなかった」。促音和濁音也容易寫錯（「買った」「泳いだ」「飲んだ」）。"
     },
     "keys": ["買った", "食べた", "読まなかった", "泳いだ"],
     "examples": [
@@ -181,11 +181,11 @@
     },
     "explanation": {
       "en": "Add ことがあります to the た-form of a verb to say that you have had the experience of doing something at least once in your life: 'I have … before'. The negative 〜たことがありません (casual: 〜たことがない) means you have never done it. The verb before こと stays in the た-form, and あります stays in the present.",
-      "zhHant": "動詞「た」形加上「ことがあります」，表示到目前為止有過某種經驗，相當於中文的「…過」。否定的「〜たことがありません」（常體是「〜たことがない」）表示「從來沒…過」。「こと」前面固定用「た」形，句尾的「あります」則用現在式。"
+      "zhHant": "動詞「た」形加上「ことがあります」，表示到目前為止有過某種經驗，相當於中文的『…過』。否定的「〜たことがありません」（普通體是「〜たことがない」）表示『從來沒…過』。「こと」前面固定用「た」形，句尾的「あります」則用現在式。"
     },
     "notes": {
       "en": "This is about life experience, not one particular past event, so it does not go with specific recent times such as 昨日 or 先週 (✗ 昨日すしを食べたことがあります → ○ 昨日すしを食べました). For 'never', make the ending negative, not the verb: 行ったことがありません. Keep the た-form before こと: 行くことがある means 'I sometimes go', and 行くことができる ('can go') is yet another pattern.",
-      "zhHant": "這個句型說的是人生經驗，不是敘述某一次過去發生的事，所以不和「昨日」「先週」這類明確的近期時間一起用（✗「昨日すしを食べたことがあります」→ ○「昨日すしを食べました」）。中文的「沒去過」是把句尾改成否定：「行ったことがありません」，「こと」前面仍然是「た」形。前面如果換成辭書形，「行くことがある」是「有時候會去」，「行くことができる」是「能去」，都是不同的句型。"
+      "zhHant": "這個句型說的是人生經驗，不是敘述某一次過去發生的事，所以不和「昨日」「先週」這類明確的近期時間一起用（✗「昨日すしを食べたことがあります」→ ○「昨日すしを食べました」）。中文的『沒去過』是把句尾改成否定：「行ったことがありません」，「こと」前面仍然是「た」形。前面如果換成辭書形，「行くことがある」是『有時候會去』，「行くことができる」是『能去』，都是不同的句型。"
     },
     "keys": ["[ただ]ことが(あります|ありません|ある|ない)"],
     "examples": [
@@ -273,7 +273,7 @@
     },
     "explanation": {
       "en": "Add り to the た-form of two (or more) verbs and finish with する to mention a few typical actions out of several: 'I do things like A and B'. The actions are not in time order, and the pattern hints that there were other things too. Only the final する shows tense and politeness: 〜たりします, 〜たりしました, 〜たりしたいです.",
-      "zhHant": "把兩個（或更多）動詞的「た」形加上「り」，最後用「する」收尾，表示從做的幾件事當中舉出代表性的例子：「做做A、做做B之類的」。這些動作沒有先後順序，而且暗示還有其他沒提到的事。時態和禮貌程度只由句尾的「する」表現：「〜たりします」「〜たりしました」「〜たりしたいです」。"
+      "zhHant": "把兩個（或更多）動詞的「た」形加上「り」，最後用「する」收尾，表示從做的幾件事當中舉出代表性的例子：『做做A、做做B之類的』。這些動作沒有先後順序，而且暗示還有其他沒提到的事。時態和禮貌程度只由句尾的「する」表現：「〜たりします」「〜たりしました」「〜たりしたいです」。"
     },
     "notes": {
       "en": "The most common mistake is forgetting the final する: ✗ 本を読んだり、音楽を聞きました → ○ 音楽を聞いたりしました. The verbs before り keep the た-form shape even for habits and future plans; it does not mean past here. Unlike 〜て、〜, which tells everything in the order it happened, たり just picks examples in no particular order, as 〜や〜など does for nouns.",
@@ -358,11 +358,11 @@
     },
     "explanation": {
       "en": "〜たあとで says that one action happens after another is finished: A たあとで、B means 'B, after doing A'. The verb before あとで is always in the た-form, whether the sentence is about the past, the future or a habit; the end of the sentence shows the tense. With a noun, use の: 仕事のあとで, 'after work'. あと is also written 後.",
-      "zhHant": "「〜たあとで」表示一件事做完之後再做另一件事：「Aたあとで、B」就是「做完A之後做B」。不管整句說的是過去、未來還是習慣，「あとで」前面的動詞一律用「た」形，時態只看句尾。前面是名詞時用「の」連接：「仕事のあとで」（下班後）。「あと」也可以寫成漢字「後」。"
+      "zhHant": "「〜たあとで」表示一件事做完之後再做另一件事：「Aたあとで、B」就是『做完A之後做B』。不管整句說的是過去、未來還是習慣，「あとで」前面的動詞一律用「た」形，時態只看句尾。前面是名詞時用「の」連接：「仕事のあとで」（下班後）。「あと」也可以寫成漢字「後」。"
     },
     "notes": {
       "en": "Don't use the dictionary form before あとで, even for something that has not happened yet: ✗ 食べるあとで → ○ 食べたあとで. And don't drop の after a noun (✗ 授業あとで). Compare 〜てから, which stresses that B follows A directly or that A has to come first; 〜たあとで simply states the order, and B may come some time later. Its opposite, 〜まえに, takes the dictionary form.",
-      "zhHant": "即使是還沒發生的事，「あとで」前面也不能用辭書形：✗「食べるあとで」→ ○「食べたあとで」。中文的「吃飯以後」沒有時態變化，所以特別容易弄錯。名詞後面也不要漏掉「の」（✗「授業あとで」）。和「〜てから」相比，「〜てから」強調做完A緊接著做B，或是一定要先做A；「〜たあとで」只是說明先後順序，B不一定馬上發生。意思相反的「〜まえに」前面則要用辭書形。"
+      "zhHant": "即使是還沒發生的事，「あとで」前面也不能用辭書形：✗「食べるあとで」→ ○「食べたあとで」。中文的『吃飯以後』沒有時態變化，所以特別容易弄錯。名詞後面也不要漏掉「の」（✗「授業あとで」）。和「〜てから」相比，「〜てから」強調做完A緊接著做B，或是一定要先做A；「〜たあとで」只是說明先後順序，B不一定馬上發生。意思相反的「〜まえに」前面則要用辭書形。"
     },
     "keys": ["[ただ]あとで", "のあとで"],
     "examples": [
@@ -443,11 +443,11 @@
     },
     "explanation": {
       "en": "〜まえに says that the action in the main clause happens before another action: A まえに、B means 'B, before doing A'. The verb before まえに is always in the dictionary form, even when the whole sentence is in the past, because A has not happened yet at the time of B. With a noun, use の: テストのまえに, 'before the test'. まえ is also written 前.",
-      "zhHant": "「〜まえに」表示在某個動作之前先做另一件事：「Aまえに、B」就是「做A之前先做B」。「まえに」前面的動詞一律用辭書形，就算整句說的是過去的事也一樣，因為做B的時候A還沒發生。前面是名詞時用「の」連接：「テストのまえに」（考試前）。「まえ」也可以寫成漢字「前」。"
+      "zhHant": "「〜まえに」表示在某個動作之前先做另一件事：「Aまえに、B」就是『做A之前先做B』。「まえに」前面的動詞一律用辭書形，就算整句說的是過去的事也一樣，因為做B的時候A還沒發生。前面是名詞時用「の」連接：「テストのまえに」（考試前）。「まえ」也可以寫成漢字「前」。"
     },
     "notes": {
       "en": "English speakers tend to match the tenses and say ✗ 日本に来たまえに; it must be 来るまえに, with the past shown only at the end of the sentence. Don't put の after a verb (✗ 寝るのまえに) and don't leave it out after a noun (✗ テストまえに); a length of time attaches directly and then means 'ago' (二年まえに, 'two years ago'). It is the mirror image of 〜たあとで, which takes the た-form.",
-      "zhHant": "常見的錯誤是跟著句尾的時態說成「日本に来たまえに」；正確是「来るまえに」，過去式只出現在句尾。動詞後面不加「の」（✗「寝るのまえに」），名詞後面則不能漏掉「の」（✗「テストまえに」）；時間長度可以直接接「まえに」，意思是「…前」，例如「二年まえに」（兩年前）。它和「〜たあとで」剛好相反：「まえに」接辭書形，「あとで」接「た」形。"
+      "zhHant": "常見的錯誤是跟著句尾的時態說成「日本に来たまえに」；正確是「来るまえに」，過去式只出現在句尾。動詞後面不加「の」（✗「寝るのまえに」），名詞後面則不能漏掉「の」（✗「テストまえに」）；時間長度可以直接接「まえに」，意思是『…前』，例如「二年まえに」（兩年前）。它和「〜たあとで」剛好相反：「まえに」接辭書形，「あとで」接「た」形。"
     },
     "keys": ["[うくぐすつぬぶむる]まえに", "のまえに"],
     "examples": [

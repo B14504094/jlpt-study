@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
+import { migrateMovedIds } from '../data/movedIds.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
@@ -195,7 +196,8 @@ export const useProgress = create<ProgressState & ProgressActions>()(
       storage: createJSONStorage(() => guardedStorage),
       // Version 1 is the only shape so far; a later bump must convert here instead of dropping the save.
       migrate: (state) => state as ProgressState,
-      merge: (saved, current) => ({ ...current, ...validFields((saved as { cards?: unknown } | null) ?? {}).good }),
+      // Ids of items that moved to another level are renamed on load (data/movedIds.ts).
+      merge: (saved, current) => ({ ...current, ...migrateMovedIds(validFields((saved as { cards?: unknown } | null) ?? {}).good) }),
     },
   ),
 )

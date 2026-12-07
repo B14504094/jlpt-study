@@ -181,7 +181,7 @@
         "ja": "「週末、北海道へ行ってきました。」「北海道といえば、もう雪が降っていましたか。」",
         "furigana": "「{週末|しゅうまつ}、{北海道|ほっかいどう}へ{行|い}ってきました。」「{北海道|ほっかいどう}といえば、もう{雪|ゆき}が{降|ふ}っていましたか。」",
         "en": "\"I went to Hokkaido over the weekend.\" \"Speaking of Hokkaido, was it snowing there already?\"",
-        "zhHant": "「我週末去了一趟北海道。」「說到北海道，那邊已經下雪了嗎？」"
+        "zhHant": "『我週末去了一趟北海道。』『說到北海道，那邊已經下雪了嗎？』"
       },
       {
         "ja": "子どものころの思い出というと、祖父の家で過ごした夏休みを思い出します。",
@@ -205,7 +205,7 @@
         "options": ["にとって", "に{対|たい}して", "といえば", "として"],
         "answer": 2,
         "en": "\"I went to Kyoto yesterday.\" \"Kyoto means temples, right? Did you visit any?\"",
-        "zhHant": "「我昨天去了京都。」「說到京都，就是寺廟吧。你有去哪一間嗎？」"
+        "zhHant": "『我昨天去了京都。』『說到京都，就是寺廟吧。你有去哪一間嗎？』"
       },
       {
         "kind": "form",
@@ -281,7 +281,7 @@
         "options": ["として", "って", "とは", "に{対|たい}して"],
         "answer": 1,
         "en": "\"Hey, is the ramen place in front of the station any good?\" \"Yeah, it's really good.\"",
-        "zhHant": "「欸，車站前那家拉麵店好吃嗎？」「嗯，超好吃的。」"
+        "zhHant": "『欸，車站前那家拉麵店好吃嗎？』『嗯，超好吃的。』"
       },
       {
         "kind": "form",
@@ -319,7 +319,7 @@
     },
     "notes": {
       "en": "Because it is emotional, なんて about something of the listener's (あなたの意見なんて) sounds rude, so keep it for surprises, complaints and modesty. Compared with なんか, which mostly follows nouns and belittles or softens, なんて more often wraps a whole clause in surprise ('to think that …'). Chinese speakers can link clause + なんて to 竟然…, English speakers to 'I can't believe that …'; don't mix it up with the exclamation なんて + adjective (なんてきれいな花だろう 'what a beautiful flower').",
-      "zhHant": "因為帶有感情，用「なんて」說對方的東西（「あなたの意見なんて」）會很失禮，所以多用在驚訝、抱怨和自謙的時候。和「なんか」相比，「なんか」多半接名詞，表示輕視或緩和語氣；「なんて」則常接整個句子，表示驚訝。可以把『句子＋なんて』想成中文的『竟然…』；另外，不要和表示『多麼…啊』的感嘆用法混淆（「なんてきれいな花だろう」）。"
+      "zhHant": "因為帶有感情，用「なんて」說對方的東西（「あなたの意見なんて」）會很失禮，所以多用在驚訝、抱怨和自謙的時候。和「なんか」相比，「なんか」多半接名詞，表示輕視或緩和語氣；「なんて」則常接整個句子，表示驚訝。可以把『句子＋「なんて」』想成中文的『竟然…』；另外，不要和表示『多麼…啊』的感嘆用法混淆（「なんてきれいな花だろう」）。"
     },
     "keys": ["なんて"],
     "examples": [
@@ -366,7 +366,7 @@
         "options": ["にとって", "として", "なんて", "に{加|くわ}えて"],
         "answer": 2,
         "en": "\"Your Japanese is good.\" \"Oh no, my Japanese still has a long way to go.\"",
-        "zhHant": "「你的日文很好呢。」「哪裡，我的日文還差得遠呢。」"
+        "zhHant": "『你的日文很好呢。』『哪裡，我的日文還差得遠呢。』"
       }
     ],
     "order": [

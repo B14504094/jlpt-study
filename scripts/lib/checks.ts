@@ -41,7 +41,7 @@ import type { BaseKanji } from '../import-kanji.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
 import { wordClassProblems } from '../../src/lib/wordClass.ts'
-import { NOT_TRADITIONAL, hasBareKana, nonTraditionalChars } from './hanzi.ts'
+import { NOT_TRADITIONAL, hasBareKana, isChineseQuote, nonTraditionalChars } from './hanzi.ts'
 
 const text = z.string().min(1).refine((s) => s.trim() === s, { message: 'leading/trailing space' })
 
@@ -68,6 +68,10 @@ export function zhProblems(label: string, value: string, allowQuotedJapanese: bo
   if (bad.length) out.push(`${label}: not Traditional Chinese characters: ${bad.join(' ')}`)
   if (allowQuotedJapanese ? hasBareKana(value) : /[぀-ヿ]/.test(value)) {
     out.push(`${label}: Japanese kana in Chinese text${allowQuotedJapanese ? ' outside 「」' : ''}`)
+  }
+  // 「…」 is Japanese (the site tags it lang="ja"); Chinese quoted inside Chinese is written 『…』.
+  for (const m of value.matchAll(/「([^」]*)」/g)) {
+    if (isChineseQuote(m[1])) out.push(`${label}: Chinese text in Japanese quotes 「${m[1]}」, write 『${m[1]}』`)
   }
   return out
 }

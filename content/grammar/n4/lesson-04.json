@@ -120,7 +120,7 @@
         "ja": "「頭が痛いなあ。」「じゃあ、薬を飲んだらどう？」",
         "furigana": "「{頭|あたま}が{痛|いた}いなあ。」「じゃあ、{薬|くすり}を{飲|の}んだらどう？」",
         "en": "\"My head hurts.\" \"Then why don't you take some medicine?\"",
-        "zhHant": "「頭好痛喔。」「那吃個藥怎麼樣？」"
+        "zhHant": "『頭好痛喔。』『那吃個藥怎麼樣？』"
       },
       {
         "ja": "部屋が暗いですね。電気をつけたらいかがですか。",
@@ -138,7 +138,7 @@
         "options": ["{飲|の}む", "{飲|の}みた", "{飲|の}んだ", "{飲|の}んで"],
         "answer": 2,
         "en": "\"I haven't been sleeping well lately.\" \"Why don't you drink some warm milk before bed?\"",
-        "zhHant": "「我最近常常睡不好。」「睡前喝杯熱牛奶怎麼樣？」"
+        "zhHant": "『我最近常常睡不好。』『睡前喝杯熱牛奶怎麼樣？』"
       },
       {
         "kind": "form",
@@ -147,7 +147,7 @@
         "options": ["{聞|き}いて", "{聞|き}いたら", "{聞|き}いた", "{聞|き}かない"],
         "answer": 1,
         "en": "\"I'm looking for a cheap inn in Kyoto.\" \"Why don't you ask your friend who lives there?\"",
-        "zhHant": "「我在找京都便宜的旅館。」「問問住在京都的朋友怎麼樣？」"
+        "zhHant": "『我在找京都便宜的旅館。』『問問住在京都的朋友怎麼樣？』"
       },
       {
         "kind": "form",
@@ -185,7 +185,7 @@
     },
     "notes": {
       "en": "Compare 〜たほうがいい: ほうがいい recommends one choice over another, while ばいい／たらいい simply says what will do the job. To ask 'What should I do?' Chinese speakers often translate 怎麼辦 as ✗ どうしますか, but that asks about someone's plans; ask for advice with どうすればいいですか. Mind the ば-form: Group 1 verbs change the final u-sound to e + ば (行く → 行けば), Group 2 verbs drop る and add れば (見る → 見れば), and する → すれば, 来る → 来れば.",
-      "zhHant": "和「〜たほうがいい」比較：「ほうがいい」是在幾個選擇中推薦一個，「ばいい／たらいい」只是說明怎麼做就能解決。中文的『怎麼辦？』如果直接翻成「どうしますか」，意思會變成問對方打算怎麼做；請教別人時要說「どうすればいいですか」。也要注意「ば」形的變法：第一類動詞把詞尾的「う」段音改成「え」段音再加「ば」（「行く」→「行けば」），第二類動詞去掉「る」加「れば」（「見る」→「見れば」），「する」→「すれば」、「来る」→「来れば」。"
+      "zhHant": "和「〜たほうがいい」比較：「ほうがいい」是在幾個選擇中推薦一個，「ばいい／たらいい」只是說明怎麼做就能解決。中文的『怎麼辦？』如果直接翻成「どうしますか」，意思會變成問對方打算怎麼做；請教別人時要說「どうすればいいですか」。也要注意「ば」形的變法：第Ⅰ類動詞把詞尾的「う」段音改成「え」段音再加「ば」（「行く」→「行けば」），第Ⅱ類動詞去掉「る」加「れば」（「見る」→「見れば」），「する」→「すれば」、「来る」→「来れば」。"
     },
     "keys": ["ばいい", "たらいい", "だらいい"],
     "examples": [
@@ -223,7 +223,7 @@
         "options": ["{調|しら}べる", "{調|しら}べます", "{調|しら}べない", "{調|しら}べれば"],
         "answer": 3,
         "en": "\"I don't know how to read this kanji.\" \"You can just look it up in the dictionary.\"",
-        "zhHant": "「我不知道這個漢字怎麼唸。」「查字典就可以了。」"
+        "zhHant": "『我不知道這個漢字怎麼唸。』『查字典就可以了。』"
       },
       {
         "kind": "form",
@@ -296,7 +296,7 @@
         "ja": "「パーティー、楽しかったですよ。」「そうですか。私も行けばよかったです。」",
         "furigana": "「パーティー、{楽|たの}しかったですよ。」「そうですか。{私|わたし}も{行|い}けばよかったです。」",
         "en": "\"The party was fun.\" \"Really? I wish I had gone too.\"",
-        "zhHant": "「派對很好玩喔。」「是喔，早知道我也去了。」"
+        "zhHant": "『派對很好玩喔。』『是喔，早知道我也去了。』"
       }
     ],
     "similar": ["n4-g-024", "n4-g-016", "n4-g-111"],
@@ -326,7 +326,7 @@
         "options": ["{買|か}うば", "{買|か}いば", "{買|か}わば", "{買|か}えば"],
         "answer": 3,
         "en": "\"This book was cheaper until yesterday.\" \"What? I should have bought it yesterday.\"",
-        "zhHant": "「這本書到昨天為止都還比較便宜喔。」「什麼？早知道昨天就買了。」"
+        "zhHant": "『這本書到昨天為止都還比較便宜喔。』『什麼？早知道昨天就買了。』"
       }
     ],
     "order": [
@@ -436,11 +436,11 @@
     },
     "explanation": {
       "en": "The imperative form gives a blunt, direct order. Group 1 verbs change the final u-sound to the e-sound (書く → 書け, 待つ → 待て, 頑張る → 頑張れ); Group 2 verbs change る to ろ (食べる → 食べろ, 逃げる → 逃げろ); the irregular verbs are する → しろ and 来る → 来い (こい). You hear it in emergencies, when cheering at sports (頑張れ！), on road signs (止まれ), from coaches, and between close male friends.",
-      "zhHant": "命令形是直接而強硬的命令。第一類動詞把詞尾的「う」段音改成「え」段音（「書く」→「書け」、「待つ」→「待て」、「頑張る」→「頑張れ」）；第二類動詞把「る」改成「ろ」（「食べる」→「食べろ」、「逃げる」→「逃げろ」）；不規則動詞是「する」→「しろ」、「来る」→「来い」（唸作「こい」）。常出現在緊急狀況、運動比賽加油（「頑張れ！」）、交通標誌（「止まれ」）、教練的口令，以及男性好友之間。"
+      "zhHant": "命令形是直接而強硬的命令。第Ⅰ類動詞把詞尾的「う」段音改成「え」段音（「書く」→「書け」、「待つ」→「待て」、「頑張る」→「頑張れ」）；第Ⅱ類動詞把「る」改成「ろ」（「食べる」→「食べろ」、「逃げる」→「逃げろ」）；不規則動詞是「する」→「しろ」、「来る」→「来い」（唸作「こい」）。常出現在緊急狀況、運動比賽加油（「頑張れ！」）、交通標誌（「止まれ」）、教練的口令，以及男性好友之間。"
     },
     "notes": {
       "en": "In English 'Sit down!' is just a plain instruction, but the Japanese imperative sounds rough and even angry, so learners mainly need to recognise it and should say 〜てください (or, as a parent, 〜なさい) themselves. Watch out for Group 1 verbs ending in る: 帰る → 帰れ, not ✗ 帰ろ (帰ろう is the volitional 'let's go home'). くれる is irregular: its imperative is くれ, as in ちょっと待ってくれ.",
-      "zhHant": "英文的祈使句（例如『坐下！』）只是普通的指示，日文的命令形卻聽起來粗魯，甚至像在生氣，所以學習者主要是聽得懂就好，自己說話時請用「〜てください」（父母對孩子則用「〜なさい」）。注意以「る」結尾的第一類動詞：「帰る」→「帰れ」，不是「帰ろ」（「帰ろう」是意向形『回家吧』）。「くれる」是例外，命令形是「くれ」，例如「ちょっと待ってくれ」。"
+      "zhHant": "英文的祈使句（例如『坐下！』）只是普通的指示，日文的命令形卻聽起來粗魯，甚至像在生氣，所以學習者主要是聽得懂就好，自己說話時請用「〜てください」（父母對孩子則用「〜なさい」）。注意以「る」結尾的第Ⅰ類動詞：「帰る」→「帰れ」，不是「帰ろ」（「帰ろう」是意向形『回家吧』）。「くれる」是例外，命令形是「くれ」，例如「ちょっと待ってくれ」。"
     },
     "keys": ["[一-龯]+[ぁ-ん]?[えけげせてねべめれろ](?=[！。」])", "来い"],
     "examples": [
@@ -460,7 +460,7 @@
         "ja": "父は「早く来い」と言いました。",
         "furigana": "{父|ちち}は「{早|はや}く{来|こ}い」と{言|い}いました。",
         "en": "My father said, \"Come here, quick!\"",
-        "zhHant": "爸爸說：「快過來！」"
+        "zhHant": "爸爸說：『快過來！』"
       },
       {
         "ja": "おい、待て。財布を忘れているよ。",
@@ -505,7 +505,7 @@
         "pieces": ["{自分|じぶん}の", "{部屋|へや}", "を", "{片付|かたづ}けろ"],
         "suffix": "」と{言|い}いました。",
         "en": "My father told my little brother, \"Clean up your room!\"",
-        "zhHant": "爸爸對弟弟說：「把你自己的房間整理好！」"
+        "zhHant": "爸爸對弟弟說：『把你自己的房間整理好！』"
       }
     ]
   },
@@ -539,7 +539,7 @@
         "ja": "試合の前に、先輩が「負けるな」と言いました。",
         "furigana": "{試合|しあい}の{前|まえ}に、{先輩|せんぱい}が「{負|ま}けるな」と{言|い}いました。",
         "en": "Before the match, my senior said, \"Don't lose!\"",
-        "zhHant": "比賽前，學長對我說：「不准輸！」"
+        "zhHant": "比賽前，學長對我說：『不准輸！』"
       },
       {
         "ja": "このことは、だれにも言うな。",

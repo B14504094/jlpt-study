@@ -11,6 +11,7 @@
     },
     {"id":"first-steps","title":{"en":"First words and particles","zhHant":"第一批單字與助詞"},"about":{"en":"Your first words, kanji and grammar, with the particles that hold a sentence together and the words for this, that and which.","zhHant":"學習第一批單字、漢字和文法，以及把句子串起來的助詞和『這、那、哪』的說法。"},
       "steps": [
+        {"kind":"vocab","lesson":37},
         {"kind":"vocab","lesson":1},
         {"kind":"vocab","lesson":2},
         {"kind":"grammar","lesson":1},

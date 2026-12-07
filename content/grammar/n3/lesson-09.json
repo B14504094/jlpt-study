@@ -327,7 +327,7 @@
         "ja": "「いつもありがとうございます。」「いいえ、こちらこそお世話になっています。」",
         "furigana": "「いつもありがとうございます。」「いいえ、こちらこそお{世話|せわ}になっています。」",
         "en": "\"Thank you as always.\" \"Not at all. I'm the one who should be thanking you.\"",
-        "zhHant": "「一直以來謝謝您。」「哪裡，我才是受您照顧了。」"
+        "zhHant": "『一直以來謝謝您。』『哪裡，我才是受您照顧了。』"
       },
       {
         "ja": "去年は失敗したので、今年こそ試験に合格したいです。",
@@ -366,7 +366,7 @@
         "options": ["さえ", "ほど", "なんか", "こそ"],
         "answer": 3,
         "en": "\"I look forward to working with you.\" \"Likewise, I look forward to working with you.\"",
-        "zhHant": "「請多多指教。」「我才要請你多多指教。」"
+        "zhHant": "『請多多指教。』『我才要請你多多指教。』"
       }
     ],
     "order": [
@@ -467,7 +467,7 @@
     },
     "explanation": {
       "en": "Dictionary form + しかない says that there is no other option left: 終電に乗り遅れたので、タクシーで帰るしかない ('I missed the last train, so I'll have to take a taxi home'). Depending on the situation it sounds resigned or determined. The polite form is しかありません, and the past is しかなかった.",
-      "zhHant": "「動詞辭書形＋しかない」表示已經沒有其他選擇：「終電に乗り遅れたので、タクシーで帰るしかない」（沒趕上末班車，只好搭計程車回家）。依情況不同，可以帶有無奈或下定決心的語氣。禮貌形是「しかありません」，過去式是「しかなかった」。"
+      "zhHant": "「動詞辭書形＋しかない」表示已經沒有其他選擇：「終電に乗り遅れたので、タクシーで帰るしかない」（沒趕上末班車，只好搭計程車回家）。依情況不同，可以帶有無奈或下定決心的語氣。禮貌體是「しかありません」，過去式是「しかなかった」。"
     },
     "notes": {
       "en": "Use the dictionary form, not the ない-form: ✗ 待たないしかない → 待つしかない. Compare N4 しか〜ない: 千円しかない ('I only have 1,000 yen') puts しか after an amount, while here しかない follows a verb and means 'nothing to do but …'. Unlike なければならない, which comes from a rule or duty, しかない is used because the other options have run out; Chinese 只好 is a close match.",

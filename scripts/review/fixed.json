@@ -538,5 +538,17 @@
   "M-106": {
     "fixed": "Batch 4",
     "location": "content/checkpoint/n5.json › explain (25"
+  },
+  "M-042": {
+    "fixed": "Batch 4",
+    "location": "content/ (grammar, topics, conjugation) "
+  },
+  "M-101": {
+    "fixed": "Batch 4",
+    "location": "src/data/vocab/n3.json, n2.json (17 gree"
+  },
+  "M-108": {
+    "fixed": "Batch 4",
+    "location": "src/components/Loc.tsx withJapanese() › "
   }
 }

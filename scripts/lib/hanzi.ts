@@ -33,3 +33,21 @@ export function hasBareKana(text: string): boolean {
   const outside = text.replace(/「[^」]*」/g, '').replace(/『[^』]*』/g, '')
   return KANA_RE.test(outside)
 }
+
+/**
+ * Characters that mark a quoted segment as Chinese, not Japanese: particles
+ * and pronouns Japanese does not write with kanji, and Traditional forms whose
+ * Japanese form is different (說 and 说 are 説 in Japanese, 來 is 来, ...).
+ * Kanji and punctuation shared with Japanese (是, 的, 了, 個, 那, ？, …) are not listed, so a bare
+ * 「是」 is not caught here; the 「」 → 『』 conversion of those was done by hand.
+ */
+const CHINESE_ONLY_CHARS: ReadonlySet<string> = new Set(
+  '嗎吧呢喔唷啊嘛啦欸她你您們這沒麼跟' + '說來對國與讓邊發關讀寫賣鐵聽會學當點經實體歲樣處變從歸氣錄驗歡覺擔幫',
+)
+
+/** True when a 「…」 segment of Chinese prose is itself Chinese (it must be written 『…』). Kana, or furigana markup, means Japanese. */
+export function isChineseQuote(segment: string): boolean {
+  if (/[぀-ヿ{|}]/.test(segment)) return false
+  for (const ch of segment) if (CHINESE_ONLY_CHARS.has(ch)) return true
+  return false
+}

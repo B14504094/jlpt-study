@@ -14,7 +14,7 @@ Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header
 
 **27 critical, 110 major, 518 minor findings.**
 
-Fixed so far (ticked below): 27 critical, 107 major, 1 minor.
+Fixed so far (ticked below): 27 critical, 110 major, 1 minor.
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -500,10 +500,11 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Change {三十|さんじゅう}{種類|しゅるい} to {三十|さんじゅっ}{種類|しゅるい}.
   - Second check: Checked by the main reviewer.
   - Fixed: Batch 4.
-- [ ] **M-042** `content/ (grammar, topics, conjugation) and src/i18n/zh-Hant.json`
+- [x] **M-042** `content/ (grammar, topics, conjugation) and src/i18n/zh-Hant.json`
   - Problem: The same grammar terms are written in several ways in Chinese: 第一類動詞 ×18 / 第Ⅰ類動詞 ×15 / 第Ⅰ類 ×8 / 五段動詞 ×5 / 第一組 ×2 / 一類動詞 ×1 (same for groups 2 and 3); 辭書形 113 / 原形 5 / 字典形 2; 普通體 50 / 常體 9; 禮貌體 59 / 禮貌形 21 / 丁寧形 1; 被動形 13 / 受身形 5; 使役被動 5 / 使役受身 1; 「て」形 81 / て形 24 (also た形, ない形, ます形); 他動詞 96 / 及物動詞 4; 閱讀 54 / 讀解 10; 聽力 22 / 聽解 4; 單字 151 / 詞彙 14.
   - Fix: Use one term each: 第Ⅰ類動詞／第Ⅱ類動詞／第Ⅲ類動詞, 辭書形, 普通體, 禮貌體, 被動形, 使役被動形, 「て」形 (with brackets), 他動詞／自動詞, 閱讀, 聽力, 單字. The full list of places is in scripts/review/out/zh.json.
   - Second check: Checked by the main reviewer.
+  - Fixed: Batch 4.
 ### Conjugation engine and reference
 
 - [x] **M-043** `src/lib/conjugate.ts › NO_POTENTIAL / isUsedForm (used by src/components/conj.tsx ConjTable and src/lib/conjDrill.ts drillAnswer); 293 vocabulary verbs listed in scripts/review/out/conjugation-no-potential.txt`
@@ -808,10 +809,11 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Take compounds from the vocabulary of that level and the levels below (merge.ts), and resolve them across loaded levels on the kanji page and in the drill.
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 4.
-- [ ] **M-101** `src/data/vocab/n3.json, n2.json (17 greetings: おはよう n2-v-0284, こんにちは n3-v-0947, ありがとう n3-v-0346, すみません n3-v-0246 …)`
+- [x] **M-101** `src/data/vocab/n3.json, n2.json (17 greetings: おはよう n2-v-0284, こんにちは n3-v-0947, ありがとう n3-v-0346, すみません n3-v-0246 …)`
   - Problem: The everyday greetings and set phrases (おはよう, こんにちは, こんばんは, さようなら, ありがとう, すみません, ごめんなさい, はじめまして, よろしく, いただきます, ごちそうさま, いってきます, いってらっしゃい, ただいま, おかえり, どういたしまして) are N3/N2 vocabulary, so an N5 learner never drills them.
   - Fix: Add them to N5 vocabulary (a greetings lesson early in the N5 path) and drop them from N3/N2, keeping progress by mapping the old ids.
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 - [x] **M-102** `src/data/path/n4.json … n1.json (content/path)`
   - Problem: In the N4–N1 study paths, reading starts only around lesson 8–9 and listening only at lesson 14+, and listening runs from long items (task, point, summary) to the short ones (quick, utterance) at the end.
   - Fix: Spread reading and listening from early stages and order listening from short to long.
@@ -842,10 +844,11 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Replace with 網路, 訊號, 薪水／薪資, 影印 (check each context).
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 4.
-- [ ] **M-108** `src/components/Loc.tsx withJapanese() › about 420 zhHant strings (N5 grammar 121, N3 grammar 55, N1 grammar 36, N1 kanji 34 …)`
+- [x] **M-108** `src/components/Loc.tsx withJapanese() › about 420 zhHant strings (N5 grammar 121, N3 grammar 55, N1 grammar 36, N1 kanji 34 …)`
   - Problem: In Chinese text every 「…」 is tagged lang="ja", but about 420 quoted segments are Chinese (「是」, 「明天會去」, 「無法回答」), so screen readers read them as Japanese and the Japanese glyph forms are used. The site convention is 『』 for Chinese.
   - Fix: Change the Chinese 「…」 to 『…』 in content (scripted, list reviewed by hand) and add a validator check: a 「」 segment in zhHant with no kana and Chinese-only function characters fails.
   - Second check: Checked by the main reviewer against the source.
+  - Fixed: Batch 4.
 ### Second review, part 2 (REVIEW-antigravity-2.md), merged
 
 - [x] **M-109** `content/grammar/n1/lesson-12.json › n1-g-088, n1-g-089, n1-g-094 › formation (also n2/lesson-12.json › n2-g-085)`

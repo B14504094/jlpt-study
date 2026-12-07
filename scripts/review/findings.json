@@ -1935,6 +1935,8 @@
    "id": "M-042",
    "unit": "auto-content",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "automated",
    "level": "all"
   },
@@ -2918,6 +2920,8 @@
    "id": "M-101",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },
@@ -3035,6 +3039,8 @@
    "id": "M-108",
    "unit": "second-review",
    "unverified": false,
+   "status": "fixed",
+   "fixedIn": "Batch 4",
    "module": "second-review",
    "level": "all"
   },

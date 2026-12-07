@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { GrammarFileSchema } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
+import { isChineseQuote } from '../scripts/lib/hanzi.ts'
 
 // Regression tests for the content criticals in REVIEW.md (C-001…C-011, C-027).
 // They read the published data in src/data, so they also catch a fix that was
@@ -142,4 +143,97 @@ describe('grammar wording (second review)', () => {
       expect(/(?<!將)來著/.test(text), `${p} 來著`).toBe(false)
     }
   })
+})
+
+// M-108 and M-042: Chinese quoting and one name for each grammar term.
+
+/** Every Chinese string of the published data: values under zhHant, plus all of src/i18n/zh-Hant.json. */
+function zhStrings(): { file: string; path: string; text: string }[] {
+  const out: { file: string; path: string; text: string }[] = []
+  const visit = (file: string, v: unknown, key: string, path: string, all: boolean) => {
+    if (typeof v === 'string') {
+      if (all || key === 'zhHant') out.push({ file, path, text: v })
+    } else if (Array.isArray(v)) v.forEach((x, i) => visit(file, x, key, `${path}[${i}]`, all))
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) visit(file, x, k, `${path}.${k}`, all)
+  }
+  for (const [p, text] of allText) {
+    if (/strokes/.test(p)) continue
+    visit(p.slice(dataDir.length - 1).replaceAll('\\', '/'), JSON.parse(text), '', '', false)
+  }
+  const i18n = fileURLToPath(new URL('../src/i18n/zh-Hant.json', import.meta.url))
+  visit('i18n/zh-Hant.json', JSON.parse(readFileSync(i18n, 'utf8')), '', '', true)
+  return out
+}
+const zh = zhStrings()
+const sample = (hits: string[]) => hits.slice(0, 12).join('\n') + (hits.length > 12 ? `\n… and ${hits.length - 12} more` : '')
+
+/** The Japanese 「…」 parts of a Chinese string, and what is left outside them. */
+const quoted = (s: string) => [...s.matchAll(/「([^」]*)」/g)].map((m) => m[1])
+const outsideJapanese = (s: string) => s.replace(/「[^」]*」/g, '')
+
+describe('M-108 Chinese is not quoted as Japanese', () => {
+  it('the check sees Chinese inside 「」 and leaves Japanese words alone', () => {
+    for (const bad of ['「明天會去」', '「這是什麼」', '「你怎麼沒回我？」', '說「這個」']) {
+      expect(quoted(bad).some(isChineseQuote), bad).toBe(true)
+    }
+    for (const good of ['「勉強」', '「先生」', '「日本語」', '「{価格|かかく}」', '「国際的な」', '「元気？」', '『明天會去』']) {
+      expect(quoted(good).some(isChineseQuote), good).toBe(false)
+    }
+  })
+  it('no zhHant 「」 segment without kana holds Chinese-only characters', () => {
+    const hits = zh.flatMap((z) => quoted(z.text).filter(isChineseQuote).map((q) => `${z.file} ${z.path}: 「${q}」`))
+    expect(hits, sample(hits)).toEqual([])
+  })
+  it('Japanese is not written in 『』 at the top level of Chinese text', () => {
+    // 『…』 inside a Japanese 「…」 quote is the nested form and stays; so does Chinese 『…』 around a nested 「…」.
+    const hits = zh.flatMap((z) =>
+      [...outsideJapanese(z.text).matchAll(/『([^』]*)』/g)]
+        .filter((m) => /[぀-ヿ]/.test(m[1]))
+        .map((m) => `${z.file} ${z.path}: 『${m[1]}』`),
+    )
+    expect(hits, sample(hits)).toEqual([])
+  })
+})
+
+/**
+ * Variant grammar terms of M-042. Chinese prose only (text inside 「」 is Japanese and is skipped).
+ * Left out on purpose: 詞彙 (ordinary "vocabulary", the UI already says 單字), 原形 in vocabulary
+ * glosses (it means "original shape"), 讀解說 (讀 + 解說, "read the caption"), the bare label
+ * 使役被動 beside 被動 and 使役, and 表示使役被動： (a meaning, not the form name).
+ */
+const VARIANTS: [string, RegExp][] = [
+  ['第一/二/三類 (use 第Ⅰ/Ⅱ/Ⅲ類)', /第[一二三]類/],
+  ['一/二/三類動詞 (use 第Ⅰ/Ⅱ/Ⅲ類動詞)', /(?<!第)[一二三]類動詞/],
+  ['五段動詞 / 一段動詞 outside brackets', /(?<![（下])[五一]段動詞/],
+  ['字典形 or 的原形「 for the dictionary form (use 辭書形)', /字典形|的原形「/],
+  ['常體 (use 普通體)', /常體/],
+  ['禮貌形 / 丁寧形 (use 禮貌體)', /禮貌形(?!式)|丁寧形/],
+  ['受身形 / 使役受身 (use 被動形 / 使役被動形)', /受身形|使役受身/],
+  ['及物動詞 (use 他動詞 / 自動詞)', /及物動詞/],
+  ['讀解 (use 閱讀)', /讀解(?!說)/],
+  ['聽解 (use 聽力)', /聽解/],
+  ['て形 / た形 / ない形 / ます形 as one 「」 (write 「て」形)', /「[てたない]*ます?形」|「[てた]形」|「ない形」/],
+  ['辞書形 (use 辭書形)', /辞書形/],
+  ['使役被動 without 形 (use 使役被動形)', /(?<!表示)使役被動(?!形)/],
+]
+
+describe('M-042 one name for each grammar term in Chinese', () => {
+  it('the variant list matches the old wording and not the new', () => {
+    const old = ['第一類動詞', '一類動詞（五段）', '字典形', '的原形「ござる」', '常體', '禮貌形', '受身形', '及物動詞', '讀解', '聽解', '「て形」', '「ます形」', '使役受身形']
+    for (const s of old) expect(VARIANTS.some(([, re]) => re.test(s)), s).toBe(true)
+    const fine = ['第Ⅰ類動詞', '辭書形', '普通體', '禮貌體', '被動形', '使役被動形', '「て」形', '他動詞', '閱讀', '聽力', '單字', '禮貌形式', '讀解說']
+    for (const s of fine) expect(VARIANTS.some(([, re]) => re.test(s)), s).toBe(false)
+  })
+  it('the dictionary-form label in the interface is 辭書形, not 原形', () => {
+    expect(zh.find((z) => z.file === 'i18n/zh-Hant.json' && z.path === '.conj.form.dict')?.text).toBe('辭書形')
+  })
+  for (const [name, re] of VARIANTS) {
+    it(`no ${name}`, () => {
+      const hits = zh
+        .filter((z) => z.text !== '使役被動')
+        .filter((z) => (name.startsWith('て形') ? re.test(z.text) : re.test(name.startsWith('辞書形') ? z.text : outsideJapanese(z.text))))
+        .map((z) => `${z.file} ${z.path}: ${z.text.slice(0, 60)}`)
+      expect(hits, sample(hits)).toEqual([])
+    })
+  }
 })

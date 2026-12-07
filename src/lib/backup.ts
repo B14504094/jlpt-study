@@ -1,5 +1,6 @@
 /** Export / import of a learner's progress as a JSON file. */
 import { z } from 'zod'
+import { migrateMovedIds } from '../data/movedIds.ts'
 import { LEVELS } from '../data/schema.ts'
 import type { ProgressState } from '../store/progress.ts'
 import type { SettingsState } from '../store/settings.ts'
@@ -70,7 +71,8 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
 export function parseExport(textIn: string): ExportFile | undefined {
   try {
     const r = ExportSchema.safeParse(JSON.parse(textIn))
-    return r.success ? r.data : undefined
+    // A backup made before an item moved level may hold its old id.
+    return r.success ? { ...r.data, progress: migrateMovedIds(r.data.progress) } : undefined
   } catch {
     return undefined
   }

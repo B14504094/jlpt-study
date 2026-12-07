@@ -134,13 +134,13 @@
     },
     "fromMasu": {
       "en": "Starting from the ます-form: an え-row kana before ます means Group 2 ({食|た}べます). An い-row kana usually means Group 1 ({書|か}きます), apart from a few Group 2 verbs such as {見|み}ます, {起|お}きます, {借|か}ります, {着|き}ます, います and できます.",
-      "zhHant": "從「ます形」判斷：「ます」前面是「え」段假名的是第Ⅱ類（「{食|た}べます」）；是「い」段假名的通常是第Ⅰ類（「{書|か}きます」），但「{見|み}ます、{起|お}きます、{借|か}ります、{着|き}ます、います、できます」等少數動詞屬於第Ⅱ類。"
+      "zhHant": "從「ます」形判斷：「ます」前面是「え」段假名的是第Ⅱ類（「{食|た}べます」）；是「い」段假名的通常是第Ⅰ類（「{書|か}きます」），但「{見|み}ます、{起|お}きます、{借|か}ります、{着|き}ます、います、できます」等少數動詞屬於第Ⅱ類。"
     }
   },
   "lookalikes": {
     "intro": {
       "en": "Some verbs end in an い-row or え-row kana + る, so they look like Group 2, but they are Group 1. Their ます-form ends in 〜ります and their て-form in 〜って.",
-      "zhHant": "有些動詞以「い」段或「え」段假名加「る」結尾，看起來像第Ⅱ類，其實是第Ⅰ類。它們的「ます形」是「〜ります」，「て形」是「〜って」。"
+      "zhHant": "有些動詞以「い」段或「え」段假名加「る」結尾，看起來像第Ⅱ類，其實是第Ⅰ類。它們的「ます」形是「〜ります」，「て」形是「〜って」。"
     },
     "verbs": [
       {
@@ -390,16 +390,16 @@
       "form": "dict",
       "use": {
         "en": "The plain present / future, and the form listed in dictionaries. Used in casual speech and before many patterns: 〜ことができる, 〜まえに, 〜つもりだ.",
-        "zhHant": "普通體的現在、未來形，也是字典上查得到的形態。用於常體會話，後面也可以接許多句型：「〜ことができる」「〜まえに」「〜つもりだ」。"
+        "zhHant": "普通體的現在、未來形，也是字典上查得到的形態。用於普通體會話，後面也可以接許多句型：「〜ことができる」「〜まえに」「〜つもりだ」。"
       },
       "rules": {
         "g1": {
           "en": "From the ます-form: change the い-row kana before ます to its う-row kana. きます → く, みます → む, ります → る.",
-          "zhHant": "從「ます形」變回來：把「ます」前面的「い」段假名改成「う」段。「きます → く」「みます → む」「ります → る」。"
+          "zhHant": "從「ます」形變回來：把「ます」前面的「い」段假名改成「う」段。「きます → く」「みます → む」「ります → る」。"
         },
         "g2": {
           "en": "From the ます-form: replace ます with る.",
-          "zhHant": "從「ます形」變回來：把「ます」換成「る」。"
+          "zhHant": "從「ます」形變回來：把「ます」換成「る」。"
         },
         "g3": {
           "en": "Irregular: します → する, {来|き}ます → {来|く}る.",
@@ -485,7 +485,7 @@
       "rules": {
         "g1": {
           "en": "Make the ない-form, then change ない to なかった: かない → かなかった.",
-          "zhHant": "先變成「ない形」，再把「ない」改成「なかった」：「かない → かなかった」。"
+          "zhHant": "先變成「ない」形，再把「ない」改成「なかった」：「かない → かなかった」。"
         },
         "g2": {
           "en": "Drop the final る and add なかった.",
@@ -572,7 +572,7 @@
       "rules": {
         "g1": {
           "en": "The same sound changes as the て-form, with た / だ: う・つ・る → った, む・ぶ・ぬ → んだ, く → いた, ぐ → いだ, す → した.",
-          "zhHant": "和「て形」的變化相同，只是換成「た／だ」：「う・つ・る → った」「む・ぶ・ぬ → んだ」「く → いた」「ぐ → いだ」「す → した」。"
+          "zhHant": "和「て」形的變化相同，只是換成「た／だ」：「う・つ・る → った」「む・ぶ・ぬ → んだ」「く → いた」「ぐ → いだ」「す → した」。"
         },
         "g2": {
           "en": "Drop the final る and add た.",
@@ -643,7 +643,7 @@
       "form": "volitional",
       "use": {
         "en": "“let's …” in plain speech; with 〜と{思|おも}う it states what you intend to do.",
-        "zhHant": "常體的『…吧』，用於邀約或提議；加上「〜と{思|おも}う」則表示自己的打算。"
+        "zhHant": "普通體的『…吧』，用於邀約或提議；加上「〜と{思|おも}う」則表示自己的打算。"
       },
       "rules": {
         "g1": {
@@ -720,7 +720,7 @@
       "rules": {
         "g1": {
           "en": "Make the た-form and add ら: った → ったら, んだ → んだら, いた → いたら.",
-          "zhHant": "先變成「た形」，再加「ら」：「った → ったら」「んだ → んだら」「いた → いたら」。"
+          "zhHant": "先變成「た」形，再加「ら」：「った → ったら」「んだ → んだら」「いた → いたら」。"
         },
         "g2": {
           "en": "Drop the final る and add たら.",
@@ -926,7 +926,7 @@
   "teTa": {
     "intro": {
       "en": "For Group 1 verbs the て-form depends on the last kana of the dictionary form. The た-form changes in exactly the same way, with た / だ in place of て / で.",
-      "zhHant": "第Ⅰ類動詞的「て形」依辭書形最後一個假名而定。「た形」的變化方式完全相同，只是把「て／で」換成「た／だ」。"
+      "zhHant": "第Ⅰ類動詞的「て」形依辭書形最後一個假名而定。「た」形的變化方式完全相同，只是把「て／で」換成「た／だ」。"
     },
     "rows": [
       {
@@ -1019,7 +1019,7 @@
   "exceptions": {
     "iku": {
       "en": "Exception: {行|い}く ends in く, but its て-form and た-form are {行|い}って and {行|い}った, not {行|い}いて.",
-      "zhHant": "例外：「{行|い}く」雖然以「く」結尾，「て形」和「た形」卻是「{行|い}って」「{行|い}った」，不是「{行|い}いて」。"
+      "zhHant": "例外：「{行|い}く」雖然以「く」結尾，「て」形和「た」形卻是「{行|い}って」「{行|い}った」，不是「{行|い}いて」。"
     },
     "tou": {
       "en": "Exception: {問|と}う (to ask, to question) keeps its う: {問|と}うて and {問|と}うた, not {問|と}って. {請|こ}う works the same way.",
@@ -1043,7 +1043,7 @@
     },
     "kanjiSuru": {
       "en": "Exception: {愛|あい}する takes some forms from the older verb {愛|あい}す: {愛|あい}さない, {愛|あい}せる, {愛|あい}そう. Other verbs made of one kanji + する, such as {達|たっ}する, have no できる potential. Their passive also has the older form in せられる ({罰|ばっ}せられる), and several have a negative in さない ({適|てき}さない, {属|ぞく}さない).",
-      "zhHant": "例外：「{愛|あい}する」有些形態來自舊動詞「{愛|あい}す」：「{愛|あい}さない、{愛|あい}せる、{愛|あい}そう」。其他由一個漢字加上「する」構成的動詞（例如「{達|たっ}する」）沒有用「できる」的可能形。這類動詞的受身形還有較傳統的「せられる」（「{罰|ばっ}せられる」），有些的否定形常用「さない」（「{適|てき}さない、{属|ぞく}さない」）。"
+      "zhHant": "例外：「{愛|あい}する」有些形態來自舊動詞「{愛|あい}す」：「{愛|あい}さない、{愛|あい}せる、{愛|あい}そう」。其他由一個漢字加上「する」構成的動詞（例如「{達|たっ}する」）沒有用「できる」的可能形。這類動詞的被動形還有較傳統的「せられる」（「{罰|ばっ}せられる」），有些的否定形常用「さない」（「{適|てき}さない、{属|ぞく}さない」）。"
     },
     "zuru": {
       "en": "Exception: verbs in 〜ずる such as {応|おう}ずる are written-style twins of 〜じる verbs and conjugate like {応|おう}じる ({応|おう}じない, {応|おう}じます, {応|おう}じて). Only the forms built on the dictionary form keep ず: {応|おう}ずれば, {応|おう}ずるな, and the written imperative {応|おう}ぜよ.",
@@ -1065,7 +1065,7 @@
     },
     "aru": {
       "en": "ある is a Group 1 verb (あります, あって, あった), but its negative is the adjective ない. It has no potential, passive or causative form.",
-      "zhHant": "「ある」是第Ⅰ類動詞（「あります、あって、あった」），但否定形是形容詞「ない」。它沒有可能形、受身形和使役形。"
+      "zhHant": "「ある」是第Ⅰ類動詞（「あります、あって、あった」），但否定形是形容詞「ない」。它沒有可能形、被動形和使役形。"
     }
   },
   "honorific": {

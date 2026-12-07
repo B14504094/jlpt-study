@@ -38,7 +38,7 @@ const item: WordFormation = {
   answer: 1,
   sentence: '{彼|かれ}の{無責任|むせきにん}な{発言|はつげん}に{驚|おどろ}いた。',
   translation: { en: 'I was shocked by his irresponsible remark.', zhHant: '他不負責任的發言讓我很驚訝。' },
-  explain: { en: '無 means “without”.', zhHant: '「{無|む}」表示「沒有」。' },
+  explain: { en: '無 means “without”.', zhHant: '「{無|む}」表示『沒有』。' },
 }
 
 describe('word formation drafts', () => {

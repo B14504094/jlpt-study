@@ -83,11 +83,18 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     console.warn(`vocab: ${missing.length} of ${base.length} words have no authored entry yet`)
   }
   const tagRank = (a: AuthoredVocab) => TAGS.indexOf(a.tags[0])
-  const ready = base
+  // content/vocab/pinned.json: words kept out of the frequency order and placed together in one extra lesson
+  // after the numbered ones (the everyday greetings at N5). Appending keeps every other lesson number stable.
+  const pinnedFile = join(CONTENT, 'vocab', 'pinned.json')
+  const pinnedIds = new Set((existsSync(pinnedFile) ? readJson<Record<string, string[]>>(pinnedFile)[lv] : undefined) ?? [])
+  const all = base
     .filter((w) => authored.has(w.id))
     .map((w) => ({ w, a: authored.get(w.id)! }))
+  const ready = all
+    .filter((x) => !pinnedIds.has(x.w.id))
     .sort((x, y) => x.a.freq - y.a.freq || tagRank(x.a) - tagRank(y.a) || x.w.id.localeCompare(y.w.id))
   const lessonCount = Math.max(1, Math.round(ready.length / LESSON_SIZE))
+  const pinned = all.filter((x) => pinnedIds.has(x.w.id)).sort((x, y) => x.w.id.localeCompare(y.w.id))
   // content/vocab/readings.json: other accepted readings per word id (hand-made).
   const readingsFile = join(CONTENT, 'vocab', 'readings.json')
   const manualReadings = existsSync(readingsFile) ? readJson<Record<string, string[]>>(readingsFile) : {}
@@ -95,11 +102,11 @@ if (existsSync(join(vocabDir, 'base.json'))) {
   const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
   const manualSpellings = existsSync(spellingsFile) ? readJson<Record<string, string[]>>(spellingsFile) : {}
   const forms = allWordForms()
-  const items: VocabItem[] = ready.map(({ w, a }, i) => {
+  const items: VocabItem[] = [...ready, ...pinned].map(({ w, a }, i) => {
     const item: VocabItem = {
       id: w.id,
       level,
-      lesson: Math.min(Math.floor(i / LESSON_SIZE) + 1, lessonCount),
+      lesson: i >= ready.length ? lessonCount + 1 : Math.min(Math.floor(i / LESSON_SIZE) + 1, lessonCount),
       word: w.word,
       reading: w.reading,
       pos: w.pos,
@@ -134,7 +141,7 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     return item
   })
   writeLines(join(DATA, 'vocab', `${lv}.json`), items)
-  console.log(`vocab: ${items.length} words in ${lessonCount} lessons`)
+  console.log(`vocab: ${items.length} words in ${lessonCount + (pinned.length ? 1 : 0)} lessons`)
 }
 
 // ---------- grammar ----------

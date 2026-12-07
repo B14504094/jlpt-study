@@ -96,7 +96,7 @@
     },
     "explanation": {
       "en": "ところ here means a point in an action. Dictionary form + ところです: you are just about to do it (これから出かけるところです). 〜ている + ところです: you are right in the middle of it (今、晩ご飯を作っているところです). た-form + ところです: you have just this moment finished it (今、駅に着いたところです). It is used to explain your situation at that moment, for example on the phone, and ところでした means 'I was just about to …' (今、電話するところでした).",
-      "zhHant": "這裡的「ところ」指的是動作進行中的某個時間點。「辞書形＋ところです」表示正要做（「これから出かけるところです」）；「〜ている＋ところです」表示正在做（「今、晩ご飯を作っているところです」）；「た形＋ところです」表示剛剛做完（「今、駅に着いたところです」）。常用來說明自己此刻的狀況，例如講電話的時候；「ところでした」則表示『那時正要…』（「今、電話するところでした」）。"
+      "zhHant": "這裡的「ところ」指的是動作進行中的某個時間點。辭書形＋「ところです」表示正要做（「これから出かけるところです」）；「〜ている＋ところです」表示正在做（「今、晩ご飯を作っているところです」）；「た形＋ところです」表示剛剛做完（「今、駅に着いたところです」）。常用來說明自己此刻的狀況，例如講電話的時候；「ところでした」則表示『那時正要…』（「今、電話するところでした」）。"
     },
     "notes": {
       "en": "Because it points to an exact moment, it goes with words like 今, ちょうど, これから and さっき, not with longer periods: 'I got married last month' is 先月結婚したばかりです, not ✗ 先月結婚したところです. For 'I'm about to leave' use the dictionary form (出かけるところ); 出かけたところ means 'I've just left'. Don't confuse this ところ with ところ meaning 'place' (静かなところ).",
@@ -138,7 +138,7 @@
         "options": ["{入|はい}った", "{入|はい}る", "{入|はい}っている", "{入|はい}り"],
         "answer": 1,
         "en": "\"Have you had your bath yet?\" \"No, I'm just about to.\"",
-        "zhHant": "「你洗過澡了嗎？」「還沒，我正要去洗。」"
+        "zhHant": "『你洗過澡了嗎？』『還沒，我正要去洗。』"
       },
       {
         "kind": "form",
@@ -156,7 +156,7 @@
         "options": ["ところ", "こと", "もの", "とき"],
         "answer": 0,
         "en": "\"Is Mr. Tanaka here?\" \"He's just gone home.\"",
-        "zhHant": "「田中先生在嗎？」「他剛剛回去了。」"
+        "zhHant": "『田中先生在嗎？』『他剛剛回去了。』"
       }
     ],
     "order": [
@@ -606,7 +606,7 @@
     },
     "explanation": {
       "en": "Before とき, the verb's tense shows order, not past or present. Dictionary form + とき: the main action happens before the とき action is completed (日本へ行くとき、空港でお土産を買いました = I bought souvenirs at the airport on my way to Japan). た-form + とき: the main action happens after the とき action is completed (日本へ行ったとき、着物を買いました = I bought a kimono in Japan, after getting there). The tense of the whole sentence is shown only by the last verb.",
-      "zhHant": "「とき」前面動詞的時態，表示的不是過去或現在，而是動作的先後順序。「辞書形＋とき」：主要動作發生在「とき」的動作完成之前（「日本へ行くとき、空港でお土産を買いました」＝去日本的途中，在機場買了伴手禮）。「た形＋とき」：主要動作發生在「とき」的動作完成之後（「日本へ行ったとき、着物を買いました」＝到了日本以後買了和服）。整句的時態只看最後一個動詞。"
+      "zhHant": "「とき」前面動詞的時態，表示的不是過去或現在，而是動作的先後順序。辭書形＋「とき」：主要動作發生在「とき」的動作完成之前（「日本へ行くとき、空港でお土産を買いました」＝去日本的途中，在機場買了伴手禮）。「た形＋とき」：主要動作發生在「とき」的動作完成之後（「日本へ行ったとき、着物を買いました」＝到了日本以後買了和服）。整句的時態只看最後一個動詞。"
     },
     "notes": {
       "en": "This is a classic trap for English and Chinese speakers, who read 行くとき as 'present' and 行ったとき as 'past'. Everyday pairs make it clear: 寝るとき「おやすみなさい」と言います (before going to bed) but 家に帰ったとき「ただいま」と言います (after getting home); 食べるとき「いただきます」, 食べたとき「ごちそうさま」. With states such as いる, ある and adjectives (子どものとき, 暇なとき) there is no order to show, so simply use the meaning you want.",
@@ -636,7 +636,7 @@
         "ja": "うちに帰ったとき、「ただいま」と言います。",
         "furigana": "うちに{帰|かえ}ったとき、「ただいま」と{言|い}います。",
         "en": "When you get home, you say \"Tadaima\" (I'm home).",
-        "zhHant": "回到家的時候要說「我回來了」。"
+        "zhHant": "回到家的時候要說『我回來了』。"
       }
     ],
     "similar": ["n5-g-065", "n4-g-017", "n4-g-015"],
@@ -648,7 +648,7 @@
         "options": ["{寝|ね}た", "{寝|ね}る", "{寝|ね}て", "{寝|ね}ます"],
         "answer": 1,
         "en": "Every night, when I go to bed, I say \"Good night\" to my family.",
-        "zhHant": "每天晚上睡覺前，我都會跟家人說「晚安」。"
+        "zhHant": "每天晚上睡覺前，我都會跟家人說『晚安』。"
       },
       {
         "kind": "form",
@@ -666,7 +666,7 @@
         "options": ["{食|た}べた", "{食|た}べる", "{食|た}べて", "{食|た}べ"],
         "answer": 0,
         "en": "When you have finished eating, you say \"Gochisousama deshita\" (thank you for the meal).",
-        "zhHant": "吃完飯的時候要說「謝謝招待」。"
+        "zhHant": "吃完飯的時候要說『謝謝招待』。"
       }
     ],
     "order": [

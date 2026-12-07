@@ -35,7 +35,7 @@
         "ja": "部長が「明日の会議は十時からです」とおっしゃいました。",
         "furigana": "{部長|ぶちょう}が「{明日|あした}の{会議|かいぎ}は{十時|じゅうじ}からです」とおっしゃいました。",
         "en": "The manager said, \"Tomorrow's meeting starts at ten.\"",
-        "zhHant": "部長說：「明天的會議十點開始。」"
+        "zhHant": "部長說：『明天的會議十點開始。』"
       },
       {
         "ja": "日曜日はいつも何をなさいますか。",
@@ -257,11 +257,11 @@
     },
     "explanation": {
       "en": "The passive form can also work as an honorific: 先生が書かれた本 means 'the book the professor wrote', with nothing passive about it. It is formed exactly like the passive (書く → 書かれる, 帰る → 帰られる, 始める → 始められる, する → される, 来る → 来られる), so it is easy to make from almost any verb. It is a little lighter than お〜になる and is common at work, in the news and when talking about teachers or bosses.",
-      "zhHant": "受身形也可以當作尊敬語：「先生が書かれた本」是『老師寫的書』，一點被動的意思也沒有。變法和受身形完全一樣（「書く」→「書かれる」、「帰る」→「帰られる」、「始める」→「始められる」、「する」→「される」、「来る」→「来られる」），幾乎所有動詞都能輕鬆做出來。敬意比「お〜になる」稍微輕一點，常見於職場、新聞，以及談論老師或上司的時候。"
+      "zhHant": "被動形也可以當作尊敬語：「先生が書かれた本」是『老師寫的書』，一點被動的意思也沒有。變法和被動形完全一樣（「書く」→「書かれる」、「帰る」→「帰られる」、「始める」→「始められる」、「する」→「される」、「来る」→「来られる」），幾乎所有動詞都能輕鬆做出來。敬意比「お〜になる」稍微輕一點，常見於職場、新聞，以及談論老師或上司的時候。"
     },
     "notes": {
       "en": "The form is the same as the passive, and for Group 2 verbs and 来る also the same as the potential (来られる can mean 'can come'), so work out the meaning from the sentence: if the respected person is the subject and simply does the action, it is honorific. Never use it for your own actions (✗ 私が書かれました). For the highest respect, special verbs such as いらっしゃる or the お〜になる pattern are preferred.",
-      "zhHant": "這個形式和受身形一模一樣，第二類動詞和「来る」還跟可能形相同（「来られる」也可能是『能來』），所以要從句子判斷：受尊敬的人當主語、單純做這個動作，就是尊敬語。它絕對不能用在自己的動作上（不能說「私が書かれました」）。想表達更高的敬意時，則用「いらっしゃる」等特殊動詞或「お〜になる」。"
+      "zhHant": "這個形式和被動形一模一樣，第Ⅱ類動詞和「来る」還跟可能形相同（「来られる」也可能是『能來』），所以要從句子判斷：受尊敬的人當主語、單純做這個動作，就是尊敬語。它絕對不能用在自己的動作上（不能說「私が書かれました」）。想表達更高的敬意時，則用「いらっしゃる」等特殊動詞或「お〜になる」。"
     },
     "keys": ["[かがさたなばまらわ]れ(る|ます|ました|た|て|ません)"],
     "examples": [
@@ -384,7 +384,7 @@
         "options": ["{召|め}し{上|あ}がります", "くださいます", "いらっしゃいます", "いただきます"],
         "answer": 3,
         "en": "\"Please have some tea.\" \"Thank you. I'll have some.\"",
-        "zhHant": "「請喝茶。」「謝謝，那我就不客氣了。」"
+        "zhHant": "『請喝茶。』『謝謝，那我就不客氣了。』"
       },
       {
         "kind": "form",
@@ -527,7 +527,7 @@
         "ja": "「もう少し大きいのはありますか。」「はい、ございます。」",
         "furigana": "「もう{少|すこ}し{大|おお}きいのはありますか。」「はい、ございます。」",
         "en": "\"Do you have a slightly bigger one?\" \"Yes, we do.\"",
-        "zhHant": "「有再大一點的嗎？」「有的。」"
+        "zhHant": "『有再大一點的嗎？』『有的。』"
       },
       {
         "ja": "お客様、お忘れ物はございませんか。",
@@ -554,7 +554,7 @@
         "options": ["でございます", "ございます", "いらっしゃいます", "おります"],
         "answer": 1,
         "en": "\"Excuse me, do you have umbrellas?\" \"Yes, they're over there.\"",
-        "zhHant": "「請問有賣傘嗎？」「有的，在那邊。」"
+        "zhHant": "『請問有賣傘嗎？』『有的，在那邊。』"
       }
     ],
     "order": [
