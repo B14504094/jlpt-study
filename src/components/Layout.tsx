@@ -139,8 +139,30 @@ export function Layout() {
         </div>
       </header>
 
+      {updateAvailable && (
+        // A bar as wide as the page that stays under the header on every page until the learner updates:
+        // the small floating message it replaces was easy to miss, and the old version stayed in use.
+        <div role="status" data-testid="update-available" className="sticky top-14 z-20 bg-indigo-700 text-white shadow-md">
+          <div className="mx-auto flex max-w-3xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2.5 text-sm">
+            <p className="min-w-0 flex-1 basis-56">
+              <strong className="font-semibold">{t('update.title')}</strong>
+              {lang === 'en' ? ' ' : ''}
+              {t('update.available')}
+            </p>
+            <button
+              type="button"
+              onClick={applyUpdate}
+              data-testid="update-apply"
+              className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-white px-4 font-semibold text-indigo-800 hover:bg-indigo-50"
+            >
+              {t('update.apply')}
+            </button>
+          </div>
+        </div>
+      )}
+
       {storageFailing && (
-        // In the page flow (not fixed) so it never covers the update banner at the bottom.
+        // In the page flow (not fixed), below the update bar.
         <div
           role="alert"
           data-testid="storage-warning"
@@ -163,24 +185,6 @@ export function Layout() {
           <Outlet />
         </ErrorBoundary>
       </main>
-
-      {updateAvailable && (
-        <div
-          role="status"
-          data-testid="update-available"
-          className="fixed inset-x-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-40 mx-auto flex max-w-xl items-center gap-3 rounded-2xl bg-slate-900 px-4 py-3 text-sm text-white shadow-lg sm:bottom-4 dark:bg-slate-100 dark:text-slate-900"
-        >
-          <p className="flex-1">{t('update.available')}</p>
-          <button
-            type="button"
-            onClick={applyUpdate}
-            data-testid="update-apply"
-            className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-indigo-500 px-4 font-semibold text-white hover:bg-indigo-400 dark:bg-indigo-700 dark:hover:bg-indigo-600"
-          >
-            {t('update.apply')}
-          </button>
-        </div>
-      )}
 
       <nav
         inert={chosen === null}

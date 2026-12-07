@@ -2618,5 +2618,69 @@
   "m-518": {
     "fixed": "Step 2",
     "location": "content/grammar/n1/lesson-01..06 (zhHant"
+  },
+  "M-111": {
+    "fixed": "Step 3",
+    "location": "content/topics/transitivity/n4.json › se"
+  },
+  "M-112": {
+    "fixed": "Step 3",
+    "location": "content/topics/particles/n2.json › headl"
+  },
+  "M-113": {
+    "fixed": "Step 3",
+    "location": "content/topics/ending-particles/n4.json "
+  },
+  "M-114": {
+    "fixed": "Step 3",
+    "location": "content/topics/conjunctions/n2.json › di"
+  },
+  "M-115": {
+    "fixed": "Step 3 (all eight places; the wording is now on the validator's banned list)",
+    "location": "content/topics/onomatopoeia/n2.json › n2"
+  },
+  "m-519": {
+    "fixed": "Step 3",
+    "location": "#/word/n2-v-0804 (生ずる) › src/pages/Word."
+  },
+  "m-520": {
+    "fixed": "Step 3",
+    "location": "content/topics › n1-q-yojijukugo-08, n5-"
+  },
+  "m-521": {
+    "fixed": "Step 3",
+    "location": "content/topics/question-words/n4.json › "
+  },
+  "m-522": {
+    "skipped": "Minor, outside step 3 (confirmed majors, mainland wording, variant characters). The labels accept furigana, so this is a data-only change.",
+    "location": "content/topics/conjunctions/n4.json › di"
+  },
+  "m-523": {
+    "fixed": "Step 3 (大臣, and an お越しになります example; the verb-class names follow M-042)",
+    "location": "content/topics/confusables/n1.json › 大臣の"
+  },
+  "m-524": {
+    "skipped": "微微一笑 was fixed in step 3. The rest is left: 雀屏中選 is ordinary Taiwan usage for being picked from many candidates, and the other glosses are loose but not wrong.",
+    "location": "content/topics › idioms/n1 (雀屏中選), onoma"
+  },
+  "m-525": {
+    "fixed": "Step 3",
+    "location": "content/topics/proverbs/n2.json › n2-q-p"
+  },
+  "m-526": {
+    "skipped": "『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108). Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form. 日文 / 日語 and 念 / 唸 are both standard and are left.",
+    "location": "content/topics › yojijukugo, numbers, tr"
+  },
+  "m-527": {
+    "skipped": "Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form. So 月台, 平台 and 收銀台 stay, and 櫃台 became 櫃檯. 部下 and 企劃 are standard Taiwan usage. 『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108).",
+    "location": "content/topics › conjunctions, loanwords"
+  },
+  "m-528": {
+    "skipped": "售票窗口 is the wording Taiwan Railways itself uses. 『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108). Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form.",
+    "location": "content/topics › keigo, confusables (zhH"
+  },
+  "m-529": {
+    "fixed": "Step 3 (‧ for the citations; one form per pair: 台, 秘, 污, 櫃檯, 笑咪咪; 沒被…錄取 and 通過了考試; 經理 and 董事長 stay as natural titles)",
+    "location": "content/topics › proverbs/n1 (· in 《後漢書·"
   }
 }

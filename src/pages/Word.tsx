@@ -43,6 +43,9 @@ function Forms({ word }: { word: Conjugable }) {
   const t = useT()
   const verb = isVerbGroup(word.group)
   const name = isVerbGroup(word.group) ? ref.groups[word.group - 1].name : ref.adjectives.types[word.group === 'noun' ? 'na' : word.group].name
+  const reason = verb ? groupReason(word) : undefined
+  // For 〜ずる verbs the reason is the exception note of the table. It is printed once, here, with the ※ of the marked forms.
+  const noteAbove = reason === ref.exceptions.zuru ? ('zuru' as const) : undefined
   return (
     <Card className="mt-2.5">
       <h3 className="font-semibold" data-testid="word-group">
@@ -51,9 +54,18 @@ function Forms({ word }: { word: Conjugable }) {
       {word.group === 1 && looksIchidan(word.reading) && (
         <p className="mt-1 text-sm font-semibold text-amber-700 dark:text-amber-300">{t('conj.word.lookalike')}</p>
       )}
-      {verb && <Loc text={groupReason(word)} block className="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300" />}
+      {reason && (
+        <div className="mt-1 flex gap-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300" data-testid="word-group-reason">
+          {noteAbove && (
+            <span className="text-amber-600 dark:text-amber-400" aria-hidden="true">
+              ※
+            </span>
+          )}
+          <Loc text={reason} block />
+        </div>
+      )}
       <div className="mt-2">
-        <ConjTable word={word} />
+        <ConjTable word={word} noteAbove={noteAbove} />
       </div>
     </Card>
   )

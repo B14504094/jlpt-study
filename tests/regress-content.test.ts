@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { GrammarFileSchema } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
-import { isChineseQuote } from '../scripts/lib/hanzi.ts'
+import { isChineseQuote, wordingProblems } from '../scripts/lib/hanzi.ts'
 
 // Regression tests for the content criticals in REVIEW.md (C-001…C-011, C-027).
 // They read the published data in src/data, so they also catch a fix that was
@@ -236,4 +236,66 @@ describe('M-042 one name for each grammar term in Chinese', () => {
       expect(hits, sample(hits)).toEqual([])
     })
   }
+})
+
+// Second review, part 2: the confirmed majors in the topic pages.
+describe('topic pages (second review, part 2)', () => {
+  it('CONTENT2-017: a fare is not called the price of a train, and a Chinese idiom has no Japanese reading', () => {
+    expect(JSON.stringify(read('topics/transitivity.json'))).not.toContain('{電車|でんしゃ}の{値段|ねだん}')
+    expect(JSON.stringify(read('topics/yojijukugo.json'))).not.toContain('{光明正大|')
+  })
+  it('CONTENT2-023: the N2 particle page points at the N5 page that does teach dropping particles', () => {
+    const particles = JSON.stringify(read('topics/particles.json'))
+    expect(particles).not.toContain('the N5 page showed は, を and が')
+    expect(particles).toContain('the N5 Casual speech page showed は, を and が')
+    const casual = read('topics/casual.json') as { levels: { level: string; sections: { title: { en: string } }[] }[] }
+    const n5 = casual.levels.find((l) => l.level === 'N5')
+    expect(n5?.sections.map((s) => s.title.en)).toContain('Dropping particles and か')
+    // the particle page of N5 itself still has no such section (if one is added, the reference may point there again)
+    const own = (read('topics/particles.json') as typeof casual).levels.find((l) => l.level === 'N5')
+    expect(own?.sections.some((s) => /dropp|omit/i.test(s.title.en))).toBe(false)
+  })
+})
+
+// Second review, part 2 (ZH2-001, 004, 007, 010, 011, 014): mainland wording, and one written form
+// for the characters Taiwan writes two ways (台 / 秘 / 污, not 臺 / 祕 / 汙).
+describe('Taiwan wording in every Chinese string', () => {
+  it('the check sees the wording the review found and leaves the Taiwan wording alone', () => {
+    const bad = [
+      '會議是幾點開始來著？',
+      '我好累，懶得做飯。',
+      '偶然發生的一次性事情',
+      '性價比、CP值',
+      '這台困難的手術',
+      '不知道該排哪個窗口',
+      '請到3號窗口',
+      '在窗口排三次隊',
+      '臺灣',
+      '祕密',
+      '油汙',
+      '飯店櫃台',
+      '《後漢書·班超傳》',
+    ]
+    for (const s of bad) expect(wordingProblems(s), s).not.toEqual([])
+    const fine = [
+      '替你的將來著想',
+      '煮飯',
+      'CP值',
+      '這場困難的手術',
+      '排哪個櫃檯',
+      '聯絡的對象或窗口',
+      '車站售票窗口',
+      '台灣的標準字體是『臺』，日常也常寫『台』',
+      '秘密',
+      '油污',
+      '《後漢書‧班超傳》',
+      '今天早上好像下雨了',
+      '出租車位',
+    ]
+    for (const s of fine) expect(wordingProblems(s), s).toEqual([])
+  })
+  it('no Chinese string has mainland wording or a variant form', () => {
+    const hits = zh.flatMap((z) => wordingProblems(z.text).map((p) => `${z.file} ${z.path}: ${p}`))
+    expect(hits, sample(hits)).toEqual([])
+  })
 })

@@ -115,7 +115,7 @@
         {
           "id": "n5-q-transitivity-03",
           "ja": "{暑|あつ}いですから、{窓|まど}を（　）。",
-          "options": ["{開|あ}けましょう", "あきましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
+          "options": ["{開|あ}けましょう", "{開|あ}きましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
           "answer": 0,
           "translation": { "en": "It's hot, so let's open the window.", "zhHant": "很熱，我們把窗戶打開吧。" },
           "explain": {
@@ -305,7 +305,7 @@
         {
           "id": "n5-q-transitivity-14",
           "ask": { "en": "The window is open. Which sentence describes it?", "zhHant": "窗戶開著。哪一句描述了這個狀態？" },
-          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}をあいています。", "{窓|まど}をあきます。"],
+          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}を{開|あ}いています。", "{窓|まど}を{開|あ}きます。"],
           "answer": 0,
           "explain": {
             "en": "A state left by a change is the intransitive verb + ています, with が: {窓|まど}が{開|あ}いています. {開|あ}ける cannot be used with が for the thing, and {開|あ}く cannot take を.",

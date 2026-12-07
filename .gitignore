@@ -13,6 +13,7 @@ scripts/review/out/
 
 # second-review drafts written by another tool (merged copies live in scripts/review/notes)
 /REVIEW-antigravity*.md
+/screenshots/
 dist-perf/
 dist-a11y/
 dist-head/

@@ -42,7 +42,7 @@ import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
 import { kanjiAboveLevel } from './kanjiLevels.ts'
 import { wordClassProblems } from '../../src/lib/wordClass.ts'
-import { NOT_TRADITIONAL, hasBareKana, isChineseQuote, nonTraditionalChars } from './hanzi.ts'
+import { NOT_TRADITIONAL, hasBareKana, isChineseQuote, nonTraditionalChars, wordingProblems } from './hanzi.ts'
 
 const text = z.string().min(1).refine((s) => s.trim() === s, { message: 'leading/trailing space' })
 
@@ -74,6 +74,8 @@ export function zhProblems(label: string, value: string, allowQuotedJapanese: bo
   for (const m of value.matchAll(/「([^」]*)」/g)) {
     if (isChineseQuote(m[1])) out.push(`${label}: Chinese text in Japanese quotes 「${m[1]}」, write 『${m[1]}』`)
   }
+  // Mainland wording, and one written form for 台/臺, 秘/祕, 污/汙 (see hanzi.ts).
+  for (const p of wordingProblems(value)) out.push(`${label}: ${p}`)
   return out
 }
 

@@ -83,7 +83,7 @@ export function GroupName({ group }: { group: ConjGroup }) {
 }
 
 /** Every form of one word: form name, level, the form with furigana, alternatives and exception notes. */
-export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: boolean }) {
+export function ConjTable({ word, levels = true, noteAbove }: { word: Conjugable; levels?: boolean; noteAbove?: ConjException }) {
   const t = useT()
   const lang = useLang()
   const byLevel = levels && isVerbGroup(word.group)
@@ -94,7 +94,8 @@ export function ConjTable({ word, levels = true }: { word: Conjugable; levels?: 
     // The level is shown once, above the first form taught at that level.
     heading: levelOf(form) !== levelOf(all[i - 1]) ? levelOf(form) : undefined,
   }))
-  const exceptions = [...new Set(rows.map((r) => r.result?.exception).filter((e): e is ConjException => !!e))]
+  // A note the page already prints above the table (the ※ there explains the marks) is not repeated below it.
+  const exceptions = [...new Set(rows.map((r) => r.result?.exception).filter((e): e is ConjException => !!e))].filter((e) => e !== noteAbove)
   return (
     <div data-testid="conj-table">
       <table className="w-full max-w-xl border-collapse text-left">

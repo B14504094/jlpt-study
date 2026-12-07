@@ -2,8 +2,8 @@
   "unit": "second-review-2",
   "module": "second-review-2",
   "level": "all",
-  "checked": 30,
-  "notes": "Independent second review, part 2 (REVIEW-antigravity-2.md, still being written when merged: its topic section was pending). Every critical and major claim was checked against the source or the live site by the main reviewer: 2 confirmed (major), 8 duplicates of findings already in this report, 1 rejected, 4 downgraded to minor. Its minor findings are listed as reported.",
+  "checked": 48,
+  "notes": "Independent second review, part 2 (REVIEW-antigravity-2.md, finished: 48 numbered findings, 21 major and 27 minor as reported; merged in two steps, the grammar and live-site part first and the topic part when the file was finished). Every major claim was checked by the main reviewer against the source or on the live site in a fresh browser profile: 7 confirmed as major, 8 duplicates of findings already in this report, 1 rejected (n3-g-071: 入れない is correct), 5 downgraded to minor. Four things the review still saw on the live site at 15:40 (the badge over Review / Mistakes, the empty kanji row in Mistakes, \"1 strokes\", verb chips without English) were already fixed in the deployed version: its browser profile was still being served an older version by the service worker. Its minor findings are listed as reported.",
   "findings": [
     {
       "severity": "major",
@@ -33,7 +33,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as m-257 (header badges cover the last letter of Review and Mistakes on 768 and 1280); measured 8 px overlap on the live site."
+      "verifyNote": "Same as m-257 (header badges cover the last letter of Review and Mistakes on 768 and 1280); measured 8 px overlap on the live site. Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): fixed, the badge starts 4 px after the last letter of Review and Mistakes at 1280 px. The 15:40 sighting was an older version served from the reviewer's browser profile."
     },
     {
       "severity": "major",
@@ -43,7 +43,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as M-060 and M-098 (empty kanji and topic-question rows in Mistakes and Review)."
+      "verifyNote": "Same as M-060 and M-098 (empty kanji and topic-question rows in Mistakes and Review). Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): fixed, the kanji rows show the character, meaning and readings, and a wrong answer in kanji practice shows the kanji card. The 15:40 sighting was an older saved version."
     },
     {
       "severity": "major",
@@ -53,7 +53,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as M-044 (〜ずる verbs labelled Group 2) and M-100 (kanji compounds only from the same level; 弟 had none)."
+      "verifyNote": "Same as M-044 (〜ずる verbs labelled Group 2) and M-100 (kanji compounds only from the same level; 弟 had none). Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): 生ずる is labelled 〜ずる verb (する class) under Group 3, and 弟 lists its words; only the note printed twice was still there (listed separately below)."
     },
     {
       "severity": "major",
@@ -63,7 +63,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as M-071 (lesson lists overflowing at 375 px); not reproduced on the live site after Batch 4 (#/level/n5 scrollWidth 375 in both languages)."
+      "verifyNote": "Same as M-071 (lesson lists overflowing at 375 px); not reproduced on the live site after Batch 4 (#/level/n5 scrollWidth 375 in both languages). Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): scrollWidth 375 on #/level/n5 in both languages; the tab bar scrolls sideways by design and keeps the selected tab in view."
     },
     {
       "severity": "minor",
@@ -73,7 +73,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as M-071; not reproduced after Batch 4 (#/learn scrollWidth 375)."
+      "verifyNote": "Same as M-071; not reproduced after Batch 4 (#/learn scrollWidth 375). Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): scrollWidth 375 on #/learn in both languages."
     },
     {
       "severity": "minor",
@@ -83,7 +83,7 @@
       "problem": "Duplicate of a finding already in this report.",
       "fix": "See the referenced finding.",
       "verdict": "rejected",
-      "verifyNote": "Same as M-069 / M-070 (tables at 375 px); not reproduced after Batch 4 (#/reading/n2-rd-015 scrollWidth 375)."
+      "verifyNote": "Same as M-069 / M-070 (tables at 375 px); not reproduced after Batch 4 (#/reading/n2-rd-015 scrollWidth 375). Re-checked on the live site in a fresh browser profile after the review was finished (7 Dec, after the 15:11 deploy): scrollWidth 375 on #/reading/n2-rd-015; the table scrolls inside its own box."
     },
     {
       "severity": "major",
@@ -302,6 +302,167 @@
       "category": "zh",
       "problem": "話筒 for 受話器, 舞台, 『』 around plain dialogue, and colloquial 一塊錢 in formal text.",
       "fix": "Use 聽筒, 舞臺, 「」 and 一元.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "major",
+      "item": "CONTENT2-017",
+      "category": "content",
+      "location": "content/topics/transitivity/n4.json › sections[0] example (電車の値段); content/topics/yojijukugo/n1.json › 公明正大 row (en)",
+      "problem": "電車の値段が上がります is given for \"Train fares go up\": 値段 of a 電車 is the price of buying a train, not a fare. In the 公明正大 row the English text put Japanese furigana (こうめいせいだい) on the Chinese idiom 光明正大, which is not a Japanese word with that reading.",
+      "fix": "Write 切符の値段が上がります (\"Ticket prices go up\"), and describe the Chinese idiom without Japanese ruby.",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source."
+    },
+    {
+      "severity": "major",
+      "item": "CONTENT2-023",
+      "category": "content",
+      "location": "content/topics/particles/n2.json › headline-omission › text (en, zhHant)",
+      "problem": "The text says \"the N5 page showed は, を and が going missing between friends\", but the N5 particle page has no section on dropping particles; that is taught on the N5 casual-speech page (\"Dropping particles and か\").",
+      "fix": "Point the reference at the N5 Casual speech page.",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source."
+    },
+    {
+      "severity": "major",
+      "item": "ZH2-010",
+      "category": "zh",
+      "location": "content/topics/ending-particles/n4.json › っけ section (title, text, example zhHant)",
+      "problem": "The northern / mainland particle 來著 is used three times to translate っけ (……來著？, 會議是幾點開始來著？, 作業是寫到第幾頁來著？).",
+      "fix": "Use Taiwan wording: 是……啊？ / 我記得是……吧？",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source. The verb-class and 語順 / 語序 remarks of the same finding are not errors: 第Ⅰ/Ⅱ/Ⅲ類 is the name the site chose (M-042)."
+    },
+    {
+      "severity": "major",
+      "item": "ZH2-011",
+      "category": "zh",
+      "location": "content/topics/conjunctions/n2.json › dialogue line (來著); content/topics/loanwords/n3.json › コスパ row (性價比)",
+      "problem": "Mainland wording: 明天的會議是幾點開始來著？ and 性價比 (given before CP值) for コスパ.",
+      "fix": "Write 幾點開始啊？ and CP值 alone.",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source."
+    },
+    {
+      "severity": "major",
+      "item": "ZH2-014",
+      "category": "zh",
+      "location": "content/topics/onomatopoeia/n2.json › n2-q-onomatopoeia-07 › translation.zhHant (排哪個窗口)",
+      "problem": "不知道該排哪個窗口: a counter you queue at is 櫃檯 in Taiwan. The same wording was found in seven more places by a search (grammar n1-g-098, two listening items, four vocabulary examples).",
+      "fix": "Write 櫃檯 wherever people queue or hand in a form; 窗口 stays for a contact point (聯絡窗口, 諮詢窗口, 售票窗口).",
+      "verdict": "confirmed",
+      "verifyNote": "Checked by the main reviewer against the source. The variant-character remarks (祕 / 秘, 笑咪咪, 臺 / 台, 企劃, 做夢) are minor and are listed under ZH2-015."
+    },
+    {
+      "severity": "minor",
+      "item": "LIVE2-003",
+      "category": "ui",
+      "was": "major",
+      "location": "#/word/n2-v-0804 (生ずる) › src/pages/Word.tsx, src/components/conj.tsx",
+      "problem": "The note \"Exception: verbs in 〜ずる …\" is printed twice on the page of a 〜ずる verb: as the reason under the group name and again as the ※ note under the table.",
+      "fix": "Print it once, above the table, with the ※ that the marked forms refer to.",
+      "verdict": "downgraded",
+      "verifyNote": "Confirmed on the live site in a fresh profile. Downgraded from major: the \"ichidan verb\" pill and the Group 2 heading of the same finding were already fixed (M-044), and 弟 lists its words (M-100); what remained is a repeated paragraph."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-018",
+      "category": "content",
+      "location": "content/topics › n1-q-yojijukugo-08, n5-q-transitivity-03 / -14, casual/n2 sections[1].title, numbers/n4 decimals",
+      "problem": "A distractor 千再一遇 is given the reading せんさい while the other three have せんざい (the reading gives it away); the 開く distractors are in kana while the other options use 開; 「〜って＋名詞」 puts the Chinese word 名詞 inside Japanese quotes; 8.2 is taught only as はってんに although はちてん is used further down.",
+      "fix": "Give the distractor the same reading, write {開|あ}, move 名詞 out of the quotes, and say that はちてんに is also fine.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-019",
+      "category": "content",
+      "location": "content/topics/question-words/n4.json › 何で text; content/topics/index.json › giving-receiving summary",
+      "problem": "The sentence that introduces the two readings of 何で shows only {何|なん}で; the summary of the giving-and-receiving topic says \"polite and humble versions\" where さしあげる / いただく / くださる are humble and respectful.",
+      "fix": "Show both readings, and write \"respectful and humble\" (尊敬語和謙讓語).",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-020",
+      "category": "content",
+      "location": "content/topics/conjunctions/n4.json › dialogue speaker 課長 (also idioms/n2, idioms/n4 and a few other speaker labels)",
+      "problem": "Speaker labels written in kanji (課長, 受付, 店員, 陳) carry no furigana.",
+      "fix": "Add furigana to the speaker labels (the label accepts the same markup as the lines).",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-021",
+      "category": "content",
+      "location": "content/topics/confusables/n1.json › 大臣の責任 (zhHant); keigo/n1 お越しになる row; keigo/n3 verb-class labels",
+      "problem": "大臣 is translated 部長, which reads as the Japanese 部長 (department manager) on a Japanese-learning page; the お越しになる row gives an example with お越しいただき; keigo/n3 shows 一段 in a Japanese cell beside 第Ⅱ類動詞 in the Chinese text.",
+      "fix": "Write 大臣, give an お越しになります example, and keep one name per verb class.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-022",
+      "category": "zh",
+      "location": "content/topics › idioms/n1 (雀屏中選), onomatopoeia/n2 （嫣然）一笑, onomatopoeia/n1 (新的一組, 經理), idioms/n5 (蓮蓬頭)",
+      "problem": "Glosses that do not fit the Japanese closely: 雀屏中選 for 白羽の矢が立つ, （嫣然）一笑 beside a sentence about a baby, the column heading 新的一組 for single words, 經理 for 部長, and 讓蓮蓬頭的水淋在身上 for シャワーを浴びる.",
+      "fix": "Use closer wording (微微一笑, 對應的新詞, 部長).",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "CONTENT2-024",
+      "category": "content",
+      "location": "content/topics/proverbs/n2.json › n2-q-proverbs-07 ask (en); content/topics/particles/n1.json › n1-q-particles-03",
+      "problem": "In the English prompt the quoted speech inside a Japanese sentence is written 『…』 although there is no outer 「…」; 窓口に直接来る（なり）してください asks a customer to 来る in plain form.",
+      "fix": "Write 「…」 in the English prompt, and use a neutral verb (窓口で直接聞くなりしてください).",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-009",
+      "category": "zh",
+      "location": "content/topics › yojijukugo, numbers, transitivity, casual (zhHant): 『』 for single quotes, 櫃台 / 污漬, 日文 / 日語, 念 / 唸",
+      "problem": "Translations use 『…』 for a single level of quoting; 櫃台 and 污漬 are not the Ministry of Education forms; 日文 / 日語, 念 / 唸, 普通體 / 普通形 and 大家 / 你 vary.",
+      "fix": "Use one form for each.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-012",
+      "category": "zh",
+      "location": "content/topics › conjunctions, loanwords (zhHant): 臺 / 台 words, 部下, 企劃, 『紙上駕駛』, 普通體, 英文 / 英語",
+      "problem": "月台, 收銀台, 櫃台, 轉台, 平台 are written with 台 where the Ministry of Education form is 臺 / 檯; 部下 and 企劃 are used where 下屬 and 企畫 are suggested; 『紙上駕駛』 uses 『』 for a single quote; 普通體 / 普通形 and 英文 / 英語 vary.",
+      "fix": "Pick one form for each and use it everywhere.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-013",
+      "category": "zh",
+      "location": "content/topics › keigo, confusables (zhHant): 售票窗口, 『』 quotes, 謙譲語 label style, 櫃台 / 月台 / 台下",
+      "problem": "車站售票窗口 is flagged as mainland wording; two single quotes use 『』; 「{謙譲語|けんじょうご}」 alternates with 謙讓語; 櫃台, 月台 and 台下 are written with 台.",
+      "fix": "Write 售票口, 「」, and one form for the keigo terms and the 台 words.",
+      "verdict": "unverified",
+      "verifyNote": "Listed as reported."
+    },
+    {
+      "severity": "minor",
+      "item": "ZH2-015",
+      "category": "zh",
+      "location": "content/topics › proverbs/n1 (· in 《後漢書·班超傳》 and 7 more), proverbs/n2, proverbs/n3, particles/n1; and the variant forms of ZH2-014",
+      "problem": "Book-and-chapter citations use the middle dot · (U+00B7) instead of the Taiwan 間隔號 ‧ (U+2027); 櫃台 / 燈台, 祕 / 秘, 汙 / 污, 臺 / 台, 笑咪咪 / 笑瞇瞇 are written both ways across the site; 部長 is 經理 in one file and 部長 in others, 社長 is 董事長 in one; 沒考上…公司 and 考試合格了 are loan phrasings.",
+      "fix": "Use ‧, one written form for each character pair across the site, and 沒被…錄取 / 通過了考試.",
       "verdict": "unverified",
       "verifyNote": "Listed as reported."
     }

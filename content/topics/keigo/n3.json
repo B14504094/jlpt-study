@@ -416,12 +416,12 @@
           "id": "n3-q-keigo-13",
           "ask": {
             "en": "A customer asks you something you cannot answer. You tell them to ask at reception. Which fits?",
-            "zhHant": "客人問了你回答不了的問題。你請他去櫃台問。空格要填哪一個？"
+            "zhHant": "客人問了你回答不了的問題。你請他去櫃檯問。空格要填哪一個？"
           },
           "ja": "{恐|おそ}れ{入|い}りますが、あちらの{受付|うけつけ}で（　）ください。",
           "options": ["お{聞|き}き", "{伺|うかが}って", "お{聞|き}きして", "{申|もう}して"],
           "answer": 0,
-          "translation": { "en": "I'm sorry, but please ask at the reception desk over there.", "zhHant": "不好意思，請到那邊的櫃台詢問。" },
+          "translation": { "en": "I'm sorry, but please ask at the reception desk over there.", "zhHant": "不好意思，請到那邊的櫃檯詢問。" },
           "explain": {
             "en": "お〜ください is the polite request for the customer's action: お{聞|き}きください. {伺|うかが}う and お〜する are humble, so they would lower the customer, and {申|もう}す (humble \"say\") lowers them too.",
             "zhHant": "「お〜ください」是請客人做某事的禮貌說法：「お{聞|き}きください」。「{伺|うかが}う」和「お〜する」是謙讓語，會降低客人的地位；「{申|もう}す」（謙讓的『說』）也一樣。"

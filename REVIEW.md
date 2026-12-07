@@ -7,14 +7,15 @@ How it was done
 - **Phase A, automated** (`scripts/review/`): furigana readings of all 125,517 ruby groups checked against JMdict, KANJIDIC2, kuromoji and a number-and-counter sound-change table (`readings.ts`, `counters.ts`); Chinese text checked against OpenCC and a list of mainland terms, plus terminology counts (`zh.ts`); interface keys, placeholders and hard-coded text (`i18n.ts`); vocabulary against JMdict, kanji stroke counts against KANJIDIC2 and KanjiVG, id links, duplicates and level fit (`data.ts`); `conjugate()` against an independent hand-written reference of 87 words in every form, plus every vocabulary verb and adjective (`conjugation.ts`); every question generator run over every item with four seeds, 445,488 questions in all, plus scoring, SRS, unlock, Mistakes, export/import and storage-failure traces (`questions.ts`, `logic.ts`).
 - **Phase B, hand review**: one reviewer per level × module part, each with the checklist in `scripts/review/briefs/`. Grammar, topics, reading, listening, checkpoint and mock items, word formation, the guide and the study paths were read 100 %. Vocabulary and kanji: a seeded random 10 % sample per level plus every reading the automated check flagged. The main reviewer then checked every critical and major finding against the source, confirming, downgrading or rejecting each one.
 - **Phase C, UI**: 2,532 full-page screenshots (211 screens × 375/768/1280 px × light/dark × zh-Hant/English) with layout measurements, axe-core, keyboard walk, TTS-without-voice, offline navigation, deployment-update test, bundle size and Lighthouse mobile.
+- **Second review, merged**: an independent review by another tool (`REVIEW-antigravity.md`, 60 findings, and `REVIEW-antigravity-2.md`, 48 findings) was merged in. Every critical and major claim was checked again by the main reviewer, against the source or on the live site in a fresh browser profile; duplicates of findings already listed are dropped, and the rest appear under "Second review" below with the verdict. Part 2 reported four interface problems as still present on the live site at 15:40 on 7 December (the badge over Review and Mistakes, an empty kanji row in Mistakes, "1 strokes", verb chips without English). A fresh profile showed all four fixed: the reviewer's browser was still being served an older version by the service worker. The "Update" message was made a bar under the header for that reason, and a new version found right after the page opens is applied at once.
 
 Re-run: `npx tsx scripts/review/<script>.ts < /dev/null` (see each file's header); `npx tsx scripts/review/report.ts < /dev/null` rebuilds this file from `scripts/review/out/findings/` and `out/verified/`.
 
 ## Summary
 
-**27 critical, 110 major, 518 minor findings.**
+**27 critical, 115 major, 529 minor findings.**
 
-Fixed so far (ticked below): 27 critical, 110 major, 477 minor. 41 minor findings are left open on purpose (reason given).
+Fixed so far (ticked below): 27 critical, 115 major, 483 minor. 46 minor findings are left open on purpose (reason given).
 
 | Module | Level | Items checked | Issues found | Error rate | Verdict |
 |---|---|---|---|---|---|
@@ -76,7 +77,7 @@ Fixed so far (ticked below): 27 critical, 110 major, 477 minor. 41 minor finding
 | Credits and licences | all | 24 sources | 0 critical · 0 major · 5 minor | 0.0 % | Pass |
 | Originality spot check | all | 12 searches | 0 critical · 0 major · 0 minor | 0.0 % | Pass |
 | Second review (REVIEW-antigravity.md), merged | all | 60 findings | 1 critical · 16 major · 35 minor | – | Fix before launch |
-| Second review, part 2 (REVIEW-antigravity-2.md), merged | all | 30 findings | 0 critical · 2 major · 19 minor | – | Fix before launch (major only) |
+| Second review, part 2 (REVIEW-antigravity-2.md), merged | all | 48 findings | 0 critical · 7 major · 30 minor | – | Fix before launch (major only) |
 
 Error rate = items with at least one confirmed critical or major finding ÷ items checked. Verdict: *Pass* = nothing critical or major; *Fix before launch* = critical or major findings, at most 3 % of items; *Fail* = more than 3 % of items have a critical or major finding. Severity: **critical** = wrong Japanese, a wrong answer key (or two correct options), or a broken feature; **major** = something a teacher, editor or engineer would insist on fixing; **minor** = polish.
 
@@ -261,7 +262,7 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Second check: Checked by the main reviewer against the source.
   - Fixed: Batch 3.
 
-## Major findings (110)
+## Major findings (115)
 
 ### Grammar points · N3
 
@@ -861,8 +862,33 @@ Error rate = items with at least one confirmed critical or major finding ÷ item
   - Fix: Rewrite 來著 with Taiwan phrasing (…的啊？／…對吧？, and notes.en accordingly) and change 做飯 to 煮飯. The 一次性 part of ZH2-001 is not taken: it is normal Taiwan usage for "one-time".
   - Second check: Checked by the main reviewer against the source; the 一次性 part was rejected.
   - Fixed: Batch 4.
+- [x] **M-111** `content/topics/transitivity/n4.json › sections[0] example (電車の値段); content/topics/yojijukugo/n1.json › 公明正大 row (en)`
+  - Problem: 電車の値段が上がります is given for "Train fares go up": 値段 of a 電車 is the price of buying a train, not a fare. In the 公明正大 row the English text put Japanese furigana (こうめいせいだい) on the Chinese idiom 光明正大, which is not a Japanese word with that reading.
+  - Fix: Write 切符の値段が上がります ("Ticket prices go up"), and describe the Chinese idiom without Japanese ruby.
+  - Second check: Checked by the main reviewer against the source.
+  - Fixed: Step 3.
+- [x] **M-112** `content/topics/particles/n2.json › headline-omission › text (en, zhHant)`
+  - Problem: The text says "the N5 page showed は, を and が going missing between friends", but the N5 particle page has no section on dropping particles; that is taught on the N5 casual-speech page ("Dropping particles and か").
+  - Fix: Point the reference at the N5 Casual speech page.
+  - Second check: Checked by the main reviewer against the source.
+  - Fixed: Step 3.
+- [x] **M-113** `content/topics/ending-particles/n4.json › っけ section (title, text, example zhHant)`
+  - Problem: The northern / mainland particle 來著 is used three times to translate っけ (……來著？, 會議是幾點開始來著？, 作業是寫到第幾頁來著？).
+  - Fix: Use Taiwan wording: 是……啊？ / 我記得是……吧？
+  - Second check: Checked by the main reviewer against the source. The verb-class and 語順 / 語序 remarks of the same finding are not errors: 第Ⅰ/Ⅱ/Ⅲ類 is the name the site chose (M-042).
+  - Fixed: Step 3.
+- [x] **M-114** `content/topics/conjunctions/n2.json › dialogue line (來著); content/topics/loanwords/n3.json › コスパ row (性價比)`
+  - Problem: Mainland wording: 明天的會議是幾點開始來著？ and 性價比 (given before CP值) for コスパ.
+  - Fix: Write 幾點開始啊？ and CP值 alone.
+  - Second check: Checked by the main reviewer against the source.
+  - Fixed: Step 3.
+- [x] **M-115** `content/topics/onomatopoeia/n2.json › n2-q-onomatopoeia-07 › translation.zhHant (排哪個窗口)`
+  - Problem: 不知道該排哪個窗口: a counter you queue at is 櫃檯 in Taiwan. The same wording was found in seven more places by a search (grammar n1-g-098, two listening items, four vocabulary examples).
+  - Fix: Write 櫃檯 wherever people queue or hand in a form; 窗口 stays for a contact point (聯絡窗口, 諮詢窗口, 售票窗口).
+  - Second check: Checked by the main reviewer against the source. The variant-character remarks (祕 / 秘, 笑咪咪, 臺 / 台, 企劃, 做夢) are minor and are listed under ZH2-015.
+  - Fixed: Step 3 (all eight places; the wording is now on the validator's banned list).
 
-## Minor findings (518)
+## Minor findings (529)
 
 To-do list: these stay open after the critical and major fixes.
 
@@ -3026,6 +3052,50 @@ To-do list: these stay open after the critical and major fixes.
   - Problem: 話筒 for 受話器, 舞台, 『』 around plain dialogue, and colloquial 一塊錢 in formal text.
   - Fix: Use 聽筒, 舞臺, 「」 and 一元.
   - Fixed: Step 2.
+- [x] **m-519** `#/word/n2-v-0804 (生ずる) › src/pages/Word.tsx, src/components/conj.tsx`
+  - Problem: The note "Exception: verbs in 〜ずる …" is printed twice on the page of a 〜ずる verb: as the reason under the group name and again as the ※ note under the table.
+  - Fix: Print it once, above the table, with the ※ that the marked forms refer to.
+  - Fixed: Step 3.
+- [x] **m-520** `content/topics › n1-q-yojijukugo-08, n5-q-transitivity-03 / -14, casual/n2 sections[1].title, numbers/n4 decimals`
+  - Problem: A distractor 千再一遇 is given the reading せんさい while the other three have せんざい (the reading gives it away); the 開く distractors are in kana while the other options use 開; 「〜って＋名詞」 puts the Chinese word 名詞 inside Japanese quotes; 8.2 is taught only as はってんに although はちてん is used further down.
+  - Fix: Give the distractor the same reading, write {開|あ}, move 名詞 out of the quotes, and say that はちてんに is also fine.
+  - Fixed: Step 3.
+- [x] **m-521** `content/topics/question-words/n4.json › 何で text; content/topics/index.json › giving-receiving summary`
+  - Problem: The sentence that introduces the two readings of 何で shows only {何|なん}で; the summary of the giving-and-receiving topic says "polite and humble versions" where さしあげる / いただく / くださる are humble and respectful.
+  - Fix: Show both readings, and write "respectful and humble" (尊敬語和謙讓語).
+  - Fixed: Step 3.
+- [ ] **m-522** `content/topics/conjunctions/n4.json › dialogue speaker 課長 (also idioms/n2, idioms/n4 and a few other speaker labels)`
+  - Problem: Speaker labels written in kanji (課長, 受付, 店員, 陳) carry no furigana.
+  - Fix: Add furigana to the speaker labels (the label accepts the same markup as the lines).
+  - Left open: Minor, outside step 3 (confirmed majors, mainland wording, variant characters). The labels accept furigana, so this is a data-only change.
+- [x] **m-523** `content/topics/confusables/n1.json › 大臣の責任 (zhHant); keigo/n1 お越しになる row; keigo/n3 verb-class labels`
+  - Problem: 大臣 is translated 部長, which reads as the Japanese 部長 (department manager) on a Japanese-learning page; the お越しになる row gives an example with お越しいただき; keigo/n3 shows 一段 in a Japanese cell beside 第Ⅱ類動詞 in the Chinese text.
+  - Fix: Write 大臣, give an お越しになります example, and keep one name per verb class.
+  - Fixed: Step 3 (大臣, and an お越しになります example; the verb-class names follow M-042).
+- [ ] **m-524** `content/topics › idioms/n1 (雀屏中選), onomatopoeia/n2 （嫣然）一笑, onomatopoeia/n1 (新的一組, 經理), idioms/n5 (蓮蓬頭)`
+  - Problem: Glosses that do not fit the Japanese closely: 雀屏中選 for 白羽の矢が立つ, （嫣然）一笑 beside a sentence about a baby, the column heading 新的一組 for single words, 經理 for 部長, and 讓蓮蓬頭的水淋在身上 for シャワーを浴びる.
+  - Fix: Use closer wording (微微一笑, 對應的新詞, 部長).
+  - Left open: 微微一笑 was fixed in step 3. The rest is left: 雀屏中選 is ordinary Taiwan usage for being picked from many candidates, and the other glosses are loose but not wrong.
+- [x] **m-525** `content/topics/proverbs/n2.json › n2-q-proverbs-07 ask (en); content/topics/particles/n1.json › n1-q-particles-03`
+  - Problem: In the English prompt the quoted speech inside a Japanese sentence is written 『…』 although there is no outer 「…」; 窓口に直接来る（なり）してください asks a customer to 来る in plain form.
+  - Fix: Write 「…」 in the English prompt, and use a neutral verb (窓口で直接聞くなりしてください).
+  - Fixed: Step 3.
+- [ ] **m-526** `content/topics › yojijukugo, numbers, transitivity, casual (zhHant): 『』 for single quotes, 櫃台 / 污漬, 日文 / 日語, 念 / 唸`
+  - Problem: Translations use 『…』 for a single level of quoting; 櫃台 and 污漬 are not the Ministry of Education forms; 日文 / 日語, 念 / 唸, 普通體 / 普通形 and 大家 / 你 vary.
+  - Fix: Use one form for each.
+  - Left open: 『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108). Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form. 日文 / 日語 and 念 / 唸 are both standard and are left.
+- [ ] **m-527** `content/topics › conjunctions, loanwords (zhHant): 臺 / 台 words, 部下, 企劃, 『紙上駕駛』, 普通體, 英文 / 英語`
+  - Problem: 月台, 收銀台, 櫃台, 轉台, 平台 are written with 台 where the Ministry of Education form is 臺 / 檯; 部下 and 企劃 are used where 下屬 and 企畫 are suggested; 『紙上駕駛』 uses 『』 for a single quote; 普通體 / 普通形 and 英文 / 英語 vary.
+  - Fix: Pick one form for each and use it everywhere.
+  - Left open: Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form. So 月台, 平台 and 收銀台 stay, and 櫃台 became 櫃檯. 部下 and 企劃 are standard Taiwan usage. 『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108).
+- [ ] **m-528** `content/topics › keigo, confusables (zhHant): 售票窗口, 『』 quotes, 謙譲語 label style, 櫃台 / 月台 / 台下`
+  - Problem: 車站售票窗口 is flagged as mainland wording; two single quotes use 『』; 「{謙譲語|けんじょうご}」 alternates with 謙讓語; 櫃台, 月台 and 台下 are written with 台.
+  - Fix: Write 售票口, 「」, and one form for the keigo terms and the 台 words.
+  - Left open: 售票窗口 is the wording Taiwan Railways itself uses. 『…』 marks Chinese quoted inside Chinese text, because 「…」 is tagged as Japanese (M-108). Step 3 chose the everyday forms for the whole site (台, 秘, 污, and 櫃檯 for a counter); the validator now rejects the other form.
+- [x] **m-529** `content/topics › proverbs/n1 (· in 《後漢書·班超傳》 and 7 more), proverbs/n2, proverbs/n3, particles/n1; and the variant forms of ZH2-014`
+  - Problem: Book-and-chapter citations use the middle dot · (U+00B7) instead of the Taiwan 間隔號 ‧ (U+2027); 櫃台 / 燈台, 祕 / 秘, 汙 / 污, 臺 / 台, 笑咪咪 / 笑瞇瞇 are written both ways across the site; 部長 is 經理 in one file and 部長 in others, 社長 is 董事長 in one; 沒考上…公司 and 考試合格了 are loan phrasings.
+  - Fix: Use ‧, one written form for each character pair across the site, and 沒被…錄取 / 通過了考試.
+  - Fixed: Step 3 (‧ for the citations; one form per pair: 台, 秘, 污, 櫃檯, 笑咪咪; 沒被…錄取 and 通過了考試; 經理 and 董事長 stay as natural titles).
 
 ## Limits
 

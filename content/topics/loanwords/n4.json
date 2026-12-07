@@ -309,7 +309,7 @@
             },
             {
               "ja": "フロント",
-              "meaning": { "en": "the front desk, the reception of a hotel", "zhHant": "（飯店的）櫃台" },
+              "meaning": { "en": "the front desk, the reception of a hotel", "zhHant": "（飯店的）櫃檯" },
               "note": {
                 "en": "From \"front desk\". It is not the front door, which is the {入|い}り{口|ぐち} or {玄関|げんかん}.",
                 "zhHant": "來自 front desk。不是正門，正門是「{入|い}り{口|ぐち}」或「{玄関|げんかん}」。"
@@ -362,7 +362,7 @@
             {
               "ja": "ホテルに{着|つ}いたら、まずフロントで{名前|なまえ}を{言|い}ってください。",
               "en": "When you arrive at the hotel, first give your name at reception.",
-              "zhHant": "到了飯店，請先在櫃台報上姓名。"
+              "zhHant": "到了飯店，請先在櫃檯報上姓名。"
             },
             {
               "ja": "{冷|つめ}たくなったお{弁当|べんとう}をレンジで{温|あたた}めました。",
@@ -386,7 +386,7 @@
           "translation": { "en": "My bike got a flat tyre, so I walked home.", "zhHant": "腳踏車爆胎了，所以我走路回家。" },
           "explain": {
             "en": "パンクする is to get a flat tyre, which is why the speaker walked. ハンドル is the handlebars, フロント a hotel reception and スタイル a figure; none of them takes する here.",
-            "zhHant": "「パンクする」是爆胎，所以說話者才走路回家。「ハンドル」是把手，「フロント」是飯店櫃台，「スタイル」是身材，在這裡都不能接「する」。"
+            "zhHant": "「パンクする」是爆胎，所以說話者才走路回家。「ハンドル」是把手，「フロント」是飯店櫃檯，「スタイル」是身材，在這裡都不能接「する」。"
           }
         },
         {
@@ -394,7 +394,7 @@
           "ask": { "en": "In a hotel, what is the フロント?", "zhHant": "在飯店裡，「フロント」是什麼？" },
           "options": [
             { "en": "The front door", "zhHant": "正門" },
-            { "en": "The reception desk", "zhHant": "櫃台" },
+            { "en": "The reception desk", "zhHant": "櫃檯" },
             { "en": "The first floor", "zhHant": "一樓" },
             { "en": "The restaurant", "zhHant": "餐廳" }
           ],

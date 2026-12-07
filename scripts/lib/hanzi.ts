@@ -26,6 +26,93 @@ export function nonTraditionalChars(text: string): string[] {
   return [...hits]
 }
 
+/**
+ * Mainland wording that must not appear in the Chinese (Taiwan) text, with the Taiwan wording.
+ * The first six were found by the second review (REVIEW.md, ZH2-*); 將來著想 is the one place where
+ * 來著 is not the particle, and 窗口 stays allowed for a contact point (聯絡窗口, 諮詢窗口, 售票窗口).
+ */
+export const MAINLAND_TERMS: readonly (readonly [RegExp, string])[] = [
+  [/(?<!將)來著/, '……啊？／……對吧？'],
+  [/做飯/, '煮飯／做菜'],
+  [/一次性/, '單次／只有一次'],
+  [/性價比/, 'CP值'],
+  [/[一這那哪幾兩][台臺][^，。、；]{0,6}手術/, '場（這場手術）'],
+  [/排[哪這那一]個窗口|窗口排|號窗口|在窗口|交給窗口/, '櫃檯'],
+  [/軟件|硬件/, '軟體／硬體'],
+  [/視頻/, '影片／視訊'],
+  [/鼠標/, '滑鼠'],
+  [/打印/, '列印'],
+  [/屏幕/, '螢幕'],
+  [/互聯網|網絡/, '網路'],
+  [/短信(?![件函])/, '簡訊'],
+  [/信息/, '資訊／訊息'],
+  [/出租車(?![輛位庫])|打車/, '計程車'],
+  [/公交車/, '公車'],
+  [/土豆/, '馬鈴薯'],
+  [/西紅柿/, '番茄'],
+  [/酸奶(?!油)/, '優格'],
+  [/方便麵/, '泡麵'],
+  [/盒飯/, '便當'],
+  [/快餐/, '速食'],
+  [/衛生間/, '洗手間／廁所'],
+  [/塑料/, '塑膠'],
+  [/服務員|售貨員/, '服務生／店員'],
+  [/堵車/, '塞車'],
+  [/二維碼/, 'QR Code'],
+  [/圓珠筆/, '原子筆'],
+  [/激光/, '雷射'],
+  [/充電寶/, '行動電源'],
+  [/硬盤|光盤/, '硬碟／光碟'],
+  [/服務器/, '伺服器'],
+  [/鏈接/, '連結'],
+  [/獼猴桃/, '奇異果'],
+  [/三文魚/, '鮭魚'],
+  [/金槍魚/, '鮪魚'],
+  [/賓館/, '旅館／飯店'],
+  [/班主任/, '導師'],
+  [/普通話(?!題)/, '中文／華語'],
+  [/早上好(?=[，。！、」』]|$)/, '早安'],
+  [/登機牌/, '登機證'],
+  [/郵編/, '郵遞區號'],
+  [/冰激凌/, '冰淇淋'],
+  [/洗髮水/, '洗髮精'],
+  [/創可貼/, 'OK繃'],
+  [/文件夾/, '資料夾'],
+  [/粘貼/, '貼上'],
+  [/寬帶/, '寬頻'],
+  [/字符/, '字元'],
+  [/靠譜/, '可靠'],
+]
+
+/**
+ * Characters and words with two written forms in Taiwan: the site uses the everyday form (台灣, 秘密, 污染)
+ * everywhere, not the Ministry of Education standard form (臺, 祕, 汙). A kanji note may still name the
+ * standard character itself as 『臺』.
+ */
+export const VARIANT_FORMS: readonly (readonly [RegExp, string])[] = [
+  [/臺/, '台'],
+  [/祕/, '秘'],
+  [/汙/, '污'],
+  [/櫃台/, '櫃檯'],
+  [/笑瞇瞇/, '笑咪咪'],
+  [/·/, '‧ (U+2027)'],
+]
+
+/** Mainland wording and variant forms found in a Chinese string: `found → use`. */
+export function wordingProblems(text: string): string[] {
+  const out: string[] = []
+  for (const [re, use] of MAINLAND_TERMS) {
+    const m = re.exec(text)
+    if (m) out.push(`mainland wording ${m[0]} → ${use}`)
+  }
+  const plain = text.replace(/『[臺祕汙]』/g, '')
+  for (const [re, use] of VARIANT_FORMS) {
+    const m = re.exec(plain)
+    if (m) out.push(`variant form ${m[0]} → ${use}`)
+  }
+  return out
+}
+
 const KANA_RE = /[぀-ゟ゠-ヺー-ヿ]/
 
 /** True when Chinese text contains kana outside 「…」 quotes. */

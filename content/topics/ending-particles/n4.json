@@ -242,13 +242,13 @@
     },
     {
       "id": "kke",
-      "title": { "en": "っけ: what was it again?", "zhHant": "「っけ」：……來著？" },
+      "title": { "en": "っけ: what was it again?", "zhHant": "「っけ」：是……啊？" },
       "blocks": [
         {
           "type": "text",
           "text": {
             "en": "っけ is added when you are trying to remember something you once knew, or checking it with someone: \"what was it again?\" {会議|かいぎ}は{何時|なんじ}からだっけ？ \"What time does the meeting start again?\" It follows だ or the た-form: {明日|あした}だっけ, {言|い}ったっけ. It is casual; the polite version is 〜でしたっけ: お{名前|なまえ}は{何|なん}でしたっけ。",
-            "zhHant": "「っけ」用在想要回想以前知道的事，或向對方確認的時候，意思是『……來著？』：「{会議|かいぎ}は{何時|なんじ}からだっけ？」是『會議是幾點開始來著？』。前面接「だ」或「た」形：「{明日|あした}だっけ」「{言|い}ったっけ」。這是口語；禮貌的說法是「〜でしたっけ」：「お{名前|なまえ}は{何|なん}でしたっけ。」"
+            "zhHant": "「っけ」用在想要回想以前知道的事，或向對方確認的時候，意思接近『是……啊？』『我記得是……吧？』：「{会議|かいぎ}は{何時|なんじ}からだっけ？」是『會議是幾點開始啊？』。前面接「だ」或「た」形：「{明日|あした}だっけ」「{言|い}ったっけ」。這是口語；禮貌的說法是「〜でしたっけ」：「お{名前|なまえ}は{何|なん}でしたっけ。」"
           }
         },
         {
@@ -261,7 +261,7 @@
         {
           "type": "examples",
           "items": [
-            { "ja": "{宿題|しゅくだい}は{何|なん}ページまでだっけ？", "en": "Up to which page was the homework again?", "zhHant": "作業是寫到第幾頁來著？" },
+            { "ja": "{宿題|しゅくだい}は{何|なん}ページまでだっけ？", "en": "Up to which page was the homework again?", "zhHant": "作業是寫到第幾頁啊？" },
             { "ja": "あれ、{鍵|かぎ}をどこに{置|お}いたっけ。", "en": "Hmm, where did I put my keys?", "zhHant": "咦，我把鑰匙放到哪裡去了？" },
             { "ja": "{試験|しけん}は{来週|らいしゅう}でしたっけ。", "en": "The exam is next week, isn't it? (polite)", "zhHant": "考試是下星期對吧？（禮貌）" }
           ]
