@@ -10,3 +10,6 @@ playwright-report/
 
 # review outputs (scripts/review writes here)
 scripts/review/out/
+
+# second-review drafts written by another tool (merged copies live in scripts/review/notes)
+/REVIEW-antigravity*.md
