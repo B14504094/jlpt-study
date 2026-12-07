@@ -40,6 +40,7 @@ import { ITEM_SKILL } from '../../src/lib/mock.ts'
 import type { BaseKanji } from '../import-kanji.ts'
 import { ADJ_FORMS, GODAN_ENDINGS, VERB_FORMS, conjugate, formsFor, looksIchidan, type ConjGroup } from '../../src/lib/conjugate.ts'
 import { furiganaProblems, hasKanji, stripFurigana } from '../../src/lib/furigana.ts'
+import { kanjiAboveLevel } from './kanjiLevels.ts'
 import { wordClassProblems } from '../../src/lib/wordClass.ts'
 import { NOT_TRADITIONAL, hasBareKana, isChineseQuote, nonTraditionalChars } from './hanzi.ts'
 
@@ -232,10 +233,8 @@ export function checkpointProblems(data: CheckpointData, knownIds: ReadonlySet<s
   const checkRefs = (label: string, refs: string[]) => {
     for (const r of refs) if (!knownIds.has(r)) out.push(`${label}: unknown ref ${r}`)
   }
-  // Explanations quote Japanese, so they need furigana like every other prose. N4–N1 have not been
-  // given it yet (about 330 explanations), so only N5 is held to the stricter check for now.
-  const explainProblems = (label: string, loc: Localized) =>
-    data.level === 'N5' ? proseProblems(label, loc, false) : localizedProblems(label, loc)
+  // Explanations quote Japanese: every kanji above the item's level needs furigana.
+  const explainProblems = (label: string, loc: Localized) => proseProblems(label, loc, false, data.level)
   for (const p of data.paraphrase) {
     if (seen.has(p.id)) out.push(`${p.id}: duplicate id`)
     seen.add(p.id)
@@ -343,8 +342,11 @@ const RUBY_GROUP = /\{([^{}|]+)\|([^{}|]+)\}/g
 /** Kanji of grammar terms that may stand without furigana inside 「」 in Chinese text (ます形, 名詞＋する). */
 const TERM_KANJI = /[形名詞]/g
 
-/** Japanese quoted in the explanations must carry furigana on every kanji. */
-function proseProblems(label: string, loc: Localized, sameQuotes = true): string[] {
+/**
+ * Japanese quoted in the explanations must carry furigana on every kanji, or, when `level` is
+ * given, on every kanji above that level (listed at a harder level or not listed at all).
+ */
+function proseProblems(label: string, loc: Localized, sameQuotes = true, level?: Level): string[] {
   const out = localizedProblems(label, { en: loc.en.replace(RUBY_GROUP, '$1'), zhHant: loc.zhHant.replace(RUBY_GROUP, '$1') })
   for (const [lang, value] of [['en', loc.en], ['zhHant', loc.zhHant]] as const) {
     for (const m of value.matchAll(RUBY_GROUP)) {
@@ -354,7 +356,10 @@ function proseProblems(label: string, loc: Localized, sameQuotes = true): string
     const bare = value.replace(RUBY_GROUP, '')
     if (/[{}|]/.test(bare)) out.push(`${label}.${lang}: malformed furigana braces`)
     const japanese = lang === 'en' ? bare : (bare.match(/「[^」]*」/g) ?? []).join('').replace(TERM_KANJI, '')
-    if (hasKanji(japanese)) out.push(`${label}.${lang}: kanji without furigana in quoted Japanese`)
+    if (level) {
+      const above = kanjiAboveLevel(japanese, level)
+      if (above.length) out.push(`${label}.${lang}: kanji above ${level} without furigana in quoted Japanese: ${above.join('')}`)
+    } else if (hasKanji(japanese)) out.push(`${label}.${lang}: kanji without furigana in quoted Japanese`)
     if (lang === 'zhHant' && sameQuotes) {
       const en = [...loc.en.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
       const zh = [...value.matchAll(RUBY_GROUP)].map((m) => m[0]).sort()
