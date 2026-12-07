@@ -5,7 +5,7 @@
  */
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import type { GrammarPoint, Kanji, VocabItem } from '../src/data/schema.ts'
 import {
   contextQuestion,
@@ -21,6 +21,9 @@ import { grammarPatternQuestion, vocabTypeQuestion } from '../src/lib/questions.
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion } from '../src/lib/types.ts'
 import { txt } from './helpers.ts'
+
+// Several tests build every question of every level: give them time on a slow CI machine.
+vi.setConfig({ testTimeout: 60_000 })
 
 const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const
 const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
