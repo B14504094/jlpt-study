@@ -17,8 +17,16 @@ export function kanjiReadings(k: Kanji): string[] {
 
 /** 学 → "study, learning" */
 export function kanjiMeaningQuestion(k: Kanji, pool: readonly Kanji[], rng: Rng): McQuestion | undefined {
+  // A wrong option may not share any meaning with the answer, in either language.
+  const zh = k.meanings.zhHant.join('、')
   const others = shuffle(
-    pool.filter((o) => o.id !== k.id && o.meanings.en[0] !== k.meanings.en[0]),
+    pool.filter(
+      (o) =>
+        o.id !== k.id &&
+        !o.meanings.en.some((m) => k.meanings.en.includes(m)) &&
+        !o.meanings.zhHant.some((m) => k.meanings.zhHant.includes(m)) &&
+        o.meanings.zhHant.join('、') !== zh,
+    ),
     rng,
   ).slice(0, 3)
   if (others.length < 3) return undefined

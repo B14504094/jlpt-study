@@ -283,6 +283,24 @@ for (const file of listJson(join(DATA, 'path'))) {
   }))
 }
 
+// content/vocab/readings.json: other accepted readings, keyed by an existing vocabulary id.
+{
+  const file = join(CONTENT, 'vocab', 'readings.json')
+  if (existsSync(file)) {
+    const ids = new Set([...vocab.values()].flat().map((v) => v.id))
+    const parsed = z.record(z.string(), z.array(z.string().regex(/^[ぁ-ゟー]+$/, 'not hiragana')).min(1)).safeParse(readJson(file))
+    if (!parsed.success) add('content/vocab/readings.json', '', zodProblems(parsed.error))
+    else for (const id of Object.keys(parsed.data)) if (!ids.has(id)) add('content/vocab/readings.json', id, ['unknown vocabulary id'])
+  }
+  const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
+  if (existsSync(spellingsFile)) {
+    const ids = new Set([...vocab.values()].flat().map((v) => v.id))
+    const parsed = z.record(z.string(), z.array(z.string().min(1)).min(1)).safeParse(readJson(spellingsFile))
+    if (!parsed.success) add('content/vocab/spellings.json', '', zodProblems(parsed.error))
+    else for (const id of Object.keys(parsed.data)) if (!ids.has(id)) add('content/vocab/spellings.json', id, ['unknown vocabulary id'])
+  }
+}
+
 // The imported word lists must carry the verb group / adjective type too, and agree with the built data.
 for (const level of LEVELS) {
   const lv = level.toLowerCase()

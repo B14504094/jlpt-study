@@ -51,6 +51,23 @@ export const VocabItemSchema = z.strictObject({
   word: text,
   reading: text,
   alt: z.array(text).optional(),
+  /**
+   * Other accepted readings of the same word with the same meaning (kana, different from
+   * `reading`), hand-made in content/vocab/readings.json. Accepted when typing, never offered
+   * as a wrong option.
+   */
+  readings: z.array(text).optional(),
+  /**
+   * Readings of other vocabulary items (any level) written the same way: different words
+   * (人気 にんき / ひとけ). Derived by the merge; not accepted when typing, but never offered as a
+   * wrong reading in a sentence.
+   */
+  homographs: z.array(text).optional(),
+  /**
+   * Other written forms (any level) that have the same reading as this word and are other
+   * vocabulary items, e.g. 測る / 計る / 量る. Derived by the merge; never offered as wrong spellings.
+   */
+  spellings: z.array(text).optional(),
   pos: z.array(z.enum(POS)).min(1),
   /** Required on every verb: 1 = 五段, 2 = 一段, 3 = する / 来る (also nouns that take する). */
   verbGroup: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),

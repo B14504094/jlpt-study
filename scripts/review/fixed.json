@@ -1,0 +1,74 @@
+{
+ "C-025": {
+  "fixed": "Batch 1",
+  "location": "#/kana/drill (after Start, modes read, p"
+ },
+ "C-026": {
+  "fixed": "Batch 1",
+  "location": "src/main.tsx (service-worker registratio"
+ },
+ "C-012": {
+  "fixed": "Batch 2",
+  "location": "src/lib/conjugate.ts › ichidan() / godan"
+ },
+ "C-013": {
+  "fixed": "Batch 2",
+  "location": "src/lib/conjugate.ts › irregular() (one "
+ },
+ "C-014": {
+  "fixed": "Batch 2",
+  "location": "content/vocab/n1/base.json › n1-v-0956 来"
+ },
+ "C-015": {
+  "fixed": "Batch 2",
+  "location": "src/lib/conjDrill.ts › drillAnswer / dri"
+ },
+ "C-016": {
+  "fixed": "Batch 2",
+  "location": "content/vocab/n3/base.json › n3-v-0532 下"
+ },
+ "C-017": {
+  "fixed": "Batch 2",
+  "location": "src/lib/conjDrill.ts › wrongForms / conj"
+ },
+ "C-018": {
+  "fixed": "Batch 2",
+  "location": "src/lib/conjDrill.ts › conjMcQuestion / "
+ },
+ "C-019": {
+  "fixed": "Batch 2",
+  "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
+ },
+ "C-020": {
+  "fixed": "Batch 2",
+  "location": "src/lib/checkpoint.ts kanjiReadingQuesti"
+ },
+ "C-021": {
+  "fixed": "Batch 2",
+  "location": "src/lib/checkpoint.ts kanjiWritingQuesti"
+ },
+ "C-022": {
+  "fixed": "Batch 2",
+  "location": "src/lib/questions.ts vocabTypeQuestion()"
+ },
+ "C-023": {
+  "fixed": "Batch 2",
+  "location": "src/lib/questions.ts grammarPatternQuest"
+ },
+ "C-024": {
+  "fixed": "Batch 2",
+  "location": "src/lib/kanjiDrill.ts kanjiMeaningQuesti"
+ },
+ "M-095": {
+  "fixed": "Batch 2",
+  "location": "src/data/conjugation.json (content/conju"
+ },
+ "M-096": {
+  "fixed": "Batch 2",
+  "location": "content/reading/n2/cloze-01.json (all 10"
+ },
+ "M-105": {
+  "fixed": "Batch 2",
+  "location": "content/vocab/n5 › n5-v-0599 外(ほか) and n"
+ }
+}

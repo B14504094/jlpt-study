@@ -114,8 +114,14 @@ export function canTypeReading(item: VocabItem): boolean {
   return hasKanji(item.word)
 }
 
+/**
+ * Typed reading: the stored reading is the model answer, but every other standard reading of the
+ * word (`readings`, which includes the readings of other items with the same word) and the word
+ * itself or one of its alt spellings (typed with a Japanese keyboard) count as correct.
+ */
 export function vocabTypeQuestion(item: VocabItem): TypeQuestion {
-  return { kind: 'type', qid: qid('type'), itemIds: [item.id], word: item.word, reading: item.reading }
+  const accept = [...new Set([item.word, ...(item.alt ?? []), ...(item.readings ?? [])])].filter((a) => a !== item.reading)
+  return { kind: 'type', qid: qid('type'), itemIds: [item.id], word: item.word, reading: item.reading, accept }
 }
 
 export function flashQuestion(itemId: string): FlashQuestion {
@@ -215,11 +221,30 @@ export function grammarOrderQuestion(point: GrammarPoint, order: GrammarOrder, r
   }
 }
 
+/** A gloss split into its senses, without brackets and ellipses: "unless (you first) …, (you can't) …" → "unless". */
+function glossParts(gloss: string): string[] {
+  return gloss
+    .replace(/[(（][^)）]*[)）]/g, '')
+    .split(/[;；,，、]/)
+    .map((p) => p.replace(/[…〜~.。\s]+/g, ' ').trim().toLowerCase())
+    .filter(Boolean)
+}
+
+function sharesGloss(a: GrammarPoint, b: GrammarPoint): boolean {
+  const shared = (x: string, y: string) => {
+    const ys = glossParts(y)
+    return glossParts(x).some((p) => ys.includes(p))
+  }
+  return shared(a.meaning.en, b.meaning.en) || shared(a.meaning.zhHant, b.meaning.zhHant)
+}
+
 export function grammarPatternQuestion(point: GrammarPoint, pool: readonly GrammarPoint[], rng: Rng): McQuestion {
-  const others = shuffle(
-    pool.filter((p) => p.id !== point.id && p.meaning.en !== point.meaning.en && !point.similar.includes(p.id)),
-    rng,
-  ).slice(0, 3)
+  const linked = (p: GrammarPoint) => point.similar.includes(p.id) || p.similar.includes(point.id)
+  const others0 = pool.filter((p) => p.id !== point.id && p.meaning.en !== point.meaning.en)
+  // Near-synonyms (listed as similar in either direction, or sharing a gloss) would be a second right answer.
+  const strict = others0.filter((p) => !linked(p) && !sharesGloss(point, p))
+  const loose = others0.filter((p) => !linked(p) && !strict.includes(p))
+  const others = [...shuffle(strict, rng), ...shuffle(loose, rng)].slice(0, 3)
   const arranged = arrange(point, others, rng)
   return {
     kind: 'mc',

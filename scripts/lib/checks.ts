@@ -141,6 +141,12 @@ export function vocabItemProblems(v: VocabItem): string[] {
   out.push(...furiganaProblems(v.example.ja, v.example.furigana).map((p) => `example: ${p}`))
   out.push(...exampleTargetProblems(v, v.example.ja, v.example.target))
   if (!v.id.startsWith(v.level.toLowerCase())) out.push('id does not match level')
+  for (const r of v.readings ?? []) {
+    if (!/^[ぁ-ゟー]+$/.test(r)) out.push(`readings: "${r}" is not hiragana`)
+    if (r === v.reading.replace(/〜/g, '')) out.push(`readings: "${r}" is the main reading`)
+  }
+  if (new Set(v.readings ?? []).size !== (v.readings ?? []).length) out.push('readings: duplicates')
+  for (const x of v.spellings ?? []) if (!hasKanji(x)) out.push(`spellings: "${x}" has no kanji`)
   out.push(...wordClassProblems(v))
   return out
 }

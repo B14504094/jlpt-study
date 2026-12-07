@@ -14,8 +14,8 @@
     },
     "blanks": [
       {
-        "options": ["とはいえ", "そのうえ", "したがって", "つまり"],
-        "answer": 0,
+        "options": ["そのうえ", "したがって", "とはいえ", "つまり"],
+        "answer": 2,
         "explain": {
           "en": "Having plenty of time is a reason to volunteer, but having no teaching experience points the other way. とはいえ (that said, even so) accepts the first point and then adds something that goes against what you would expect from it. そのうえ adds a point in the same direction, したがって introduces a result, and つまり restates the same thing in other words; none of them can join two points that pull in opposite directions.",
           "zhHant": "時間很多是去當志工的理由，但沒有教學經驗則是相反方向的事。「とはいえ」（話雖如此）先承認前面的內容，再接上和預期相反的事。「そのうえ」是追加同方向的內容，「したがって」引出結果，「つまり」是換句話說，都不能連接方向相反的兩件事。"
@@ -30,24 +30,24 @@
         }
       },
       {
-        "options": ["なのに", "だけあって", "どころか", "として"],
-        "answer": 0,
+        "options": ["だけあって", "どころか", "として", "なのに"],
+        "answer": 3,
         "explain": {
           "en": "The writer has used Japanese all their life, yet understood nothing about how it works: the two facts clash, so なのに (even though) is needed. だけあって means \"as you would expect from\" and needs a matching result, such as being able to explain it well. Xどころか means \"far from X\" and needs a second point that goes beyond or against X, which is not the case here. として (as, in the role of) does not link the two facts at all.",
           "zhHant": "作者一輩子都在使用日語，卻完全不懂它的結構，前後兩件事互相矛盾，所以要用「なのに」（明明…卻）。「だけあって」是『不愧是』，後面要接符合預期的結果，例如『能說明得很好』；「Xどころか」是『別說X了，反而…』，後面要接程度更進一步或和X相反的內容，這裡不合；「として」（作為）則完全無法連接前後兩件事。"
         }
       },
       {
-        "options": ["こう", "そう", "ああ", "どう"],
-        "answer": 0,
+        "options": ["そう", "こう", "ああ", "どう"],
+        "answer": 1,
         "explain": {
           "en": "What the woman said comes right after, in the next sentence. To point forward to words that are about to be quoted, written Japanese uses こう: こう{言|い}ってくれた. そう points back to something already said, but nothing she said comes before this sentence. ああ points to something far from both speaker and listener or known to both, and どう is a question word (\"how?\").",
           "zhHant": "那位女性說的話接在下一句。要指向接下來才要引用的話，書面語用「こう」：「こう{言|い}ってくれた」。「そう」指前面已經說過的內容，但這句之前並沒有她說的話；「ああ」指離說話者和聽話者都遠、或雙方都知道的事；「どう」是疑問詞『怎麼樣』。"
         }
       },
       {
-        "options": ["なのかもしれない", "にすぎない", "ではあるまい", "とは{限|かぎ}らない"],
-        "answer": 0,
+        "options": ["にすぎない", "ではあるまい", "とは{限|かぎ}らない", "なのかもしれない"],
+        "answer": 3,
         "explain": {
           "en": "The writer has just said that teaching is also learning together, and {実|じつ}は (actually) introduces a surprising conclusion: perhaps the one who learns most is the teacher. なのかもしれない states this softly as the writer's own feeling. にすぎない (\"no more than\") makes no sense after {私|わたし}のほう, and ではあるまい (\"surely it is not\") and とは{限|かぎ}らない (\"it is not necessarily\") would deny the very idea that {実|じつ}は leads up to.",
           "zhHant": "作者剛說教學也是互相學習，「{実|じつ}は」（其實）後面接的是一個令人意外的結論：學到最多的或許是老師自己。「なのかもしれない」用委婉的語氣表達作者的感受。「にすぎない」（只不過是）接在「{私|わたし}のほう」後面意思不通；「ではあるまい」（應該不是）和「とは{限|かぎ}らない」（不一定是）則會否定「{実|じつ}は」要引出的想法。"
@@ -71,16 +71,16 @@
     },
     "blanks": [
       {
-        "options": ["からだろう", "ことになっている", "わけがない", "ものか"],
-        "answer": 0,
+        "options": ["ことになっている", "からだろう", "わけがない", "ものか"],
+        "answer": 1,
         "explain": {
           "en": "The paragraph first describes how popular books and courses on speaking are, and the last sentence gives the reason: many people believe that good talkers are liked and trusted. 〜からだろう (\"it is probably because…\") gives that reason. 〜ことになっている describes a rule or an arrangement, while 〜わけがない (\"there's no way\") and 〜ものか (\"as if!\") deny the belief; but the next paragraph begins with しかし precisely because the belief is presented here as what people think.",
           "zhHant": "這一段先說明教人說話的書和課程很受歡迎，最後一句說出原因：很多人相信會說話的人受人喜愛和信任。「〜からだろう」（大概是因為…吧）表示原因。「〜ことになっている」表示規定或安排；「〜わけがない」（不可能）和「〜ものか」（怎麼可能）都是否定這個想法，但下一段用「しかし」開頭，正是因為這裡把它當作一般人的想法提出來。"
         }
       },
       {
-        "options": ["むしろ", "しかも", "それとも", "ところで"],
-        "answer": 0,
+        "options": ["しかも", "それとも", "むしろ", "ところで"],
+        "answer": 2,
         "explain": {
           "en": "The sentence before says good talkers don't necessarily talk a lot; the next one says what they actually do instead, which is the opposite of what people expect: they listen. むしろ (rather, if anything) introduces that. しかも adds a further point in the same direction, それとも offers a choice (\"or\"), and ところで changes the subject.",
           "zhHant": "前一句說會聊天的人不一定說得多，後一句說他們實際上做的事，和一般人的預期相反：他們在傾聽。「むしろ」（反而、倒不如說）就是用來引出這種內容。「しかも」是追加同方向的內容，「それとも」是『還是』，表示選擇，「ところで」用來轉換話題。"
@@ -95,16 +95,16 @@
         }
       },
       {
-        "options": ["ならざるを{得|え}ない", "なることはない", "なるものではない", "なるわけにはいかない"],
-        "answer": 0,
+        "options": ["なることはない", "なるものではない", "なるわけにはいかない", "ならざるを{得|え}ない"],
+        "answer": 3,
         "explain": {
           "en": "Without the will to listen, the conversation inevitably becomes one-way: 〜ざるを{得|え}ない means \"cannot help but, has no choice but to\", here {一方通行|いっぽうつうこう}にならざるを{得|え}ない. 〜ことはない (\"never happens\" or \"there is no need to\") and 〜ものではない (\"one should not\") go against the writer's point, and 〜わけにはいかない (\"cannot, for social or moral reasons\") is used for a person's own actions, not for how a conversation turns out.",
           "zhHant": "沒有願意傾聽的態度，對話就不得不變成單向的：「〜ざるを{得|え}ない」是『不得不、只能』的意思，這裡是「{一方通行|いっぽうつうこう}にならざるを{得|え}ない」。「〜ことはない」（不會、不必）和「〜ものではない」（不應該）都和作者的意思相反；「〜わけにはいかない」（基於道理或情面不能…）用在人自己的行為上，不能用來說對話的結果。"
         }
       },
       {
-        "options": ["それより", "そのうえ", "それとも", "なぜなら"],
-        "answer": 0,
+        "options": ["そのうえ", "それとも", "それより", "なぜなら"],
+        "answer": 2,
         "explain": {
           "en": "The writer first says it doesn't matter if you can't say anything clever, then names something more important instead: being genuinely interested in the other person. それより (more than that) compares the two and puts the second above the first. そのうえ adds another point of the same kind, それとも offers a choice, and なぜなら gives a reason and needs 〜からだ at the end of the sentence.",
           "zhHant": "作者先說說不出機智的話也沒關係，接著提出更重要的事：打從心裡對對方感興趣。「それより」（比起那個）比較兩者，表示後者更重要。「そのうえ」是追加同類的內容，「それとも」表示選擇，「なぜなら」用來說明理由，句尾要接「〜からだ」。"

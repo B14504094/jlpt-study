@@ -5,7 +5,7 @@ import { levelOfId, parseLevelParam, useLevelData, type LevelData } from '../dat
 import { LISTENING_FORMATS, MANIFEST_READING, type ListeningFormat, type ManifestReading } from '../data/schema.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
-import { mulberry32 } from '../lib/rng.ts'
+import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
@@ -143,15 +143,17 @@ function ReadingRun({ data, id }: { data: LevelData; id: string }) {
   const passage = data.reading?.passages.find((p) => p.id === id)
   const cloze = data.reading?.cloze.find((c) => c.id === id)
   const format: ManifestReading | undefined = passage ? passage.format : cloze ? 'cloze' : undefined
+  // The options are shuffled; the seed stays the same while one run is open and changes when the learner practises again.
+  const [seed, setSeed] = useState(randomSeed)
   const { view, questions } = useMemo((): { view?: PassageView; questions: McQuestion[] } => {
-    const rng = mulberry32(id.length)
-    if (passage) return { view: passageView(passage), questions: passageQuestions(passage, rng, false) }
+    const rng = mulberry32(seed)
+    if (passage) return { view: passageView(passage), questions: passageQuestions(passage, rng) }
     if (cloze) {
-      const qs = clozeQuestions(cloze, rng, false)
+      const qs = clozeQuestions(cloze, rng)
       return { view: qs[0]?.passage, questions: qs }
     }
     return { questions: [] }
-  }, [passage, cloze, id])
+  }, [passage, cloze, seed])
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null))
   const [checked, setChecked] = useState(false)
   if (!view || !format) return <NotFound />
@@ -227,6 +229,7 @@ function ReadingRun({ data, id }: { data: LevelData; id: string }) {
             <Button
               variant="secondary"
               onClick={() => {
+                setSeed(randomSeed())
                 setChecked(false)
                 setAnswers(questions.map(() => null))
                 window.scrollTo(0, 0)

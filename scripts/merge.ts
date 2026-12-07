@@ -19,6 +19,7 @@ import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
 import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest } from './lib/manifest.ts'
+import { hasKanji } from '../src/lib/furigana.ts'
 import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 import {
@@ -61,6 +62,14 @@ function writeLines(file: string, items: unknown[]): void {
 }
 
 // ---------- vocabulary ----------
+const bare = (x: string) => x.replace(/〜/g, '')
+/** Written forms of every level, for the cross-level `readings` and `spellings` of each word. */
+function allWordForms(): { id: string; word: string; reading: string; alt: string[] }[] {
+  return LEVELS.flatMap((L) => {
+    const f = join(CONTENT, 'vocab', lower(L), 'base.json')
+    return existsSync(f) ? readJson<BaseWord[]>(f).map((w) => ({ id: w.id, word: bare(w.word), reading: bare(w.reading), alt: (w.alt ?? []).map(bare) })) : []
+  })
+}
 const vocabDir = join(CONTENT, 'vocab', lv)
 if (existsSync(join(vocabDir, 'base.json'))) {
   const base = readJson<BaseWord[]>(join(vocabDir, 'base.json'))
@@ -79,6 +88,13 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     .map((w) => ({ w, a: authored.get(w.id)! }))
     .sort((x, y) => x.a.freq - y.a.freq || tagRank(x.a) - tagRank(y.a) || x.w.id.localeCompare(y.w.id))
   const lessonCount = Math.max(1, Math.round(ready.length / LESSON_SIZE))
+  // content/vocab/readings.json: other accepted readings per word id (hand-made).
+  const readingsFile = join(CONTENT, 'vocab', 'readings.json')
+  const manualReadings = existsSync(readingsFile) ? readJson<Record<string, string[]>>(readingsFile) : {}
+  // content/vocab/spellings.json: other spellings of a word that are not vocabulary items themselves (hand-made).
+  const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
+  const manualSpellings = existsSync(spellingsFile) ? readJson<Record<string, string[]>>(spellingsFile) : {}
+  const forms = allWordForms()
   const items: VocabItem[] = ready.map(({ w, a }, i) => {
     const item: VocabItem = {
       id: w.id,
@@ -94,6 +110,27 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       tags: a.tags,
     }
     if (w.alt?.length) item.alt = w.alt
+    // Other readings of the same word (hand-made, same meaning): accepted when typing.
+    const word = bare(w.word)
+    const reading = bare(w.reading)
+    const readings = [...new Set((manualReadings[w.id] ?? []).map(bare))].filter((r) => r && r !== reading)
+    if (readings.length) item.readings = readings
+    // Readings of other items (any level) written the same way: a different word (人気 にんき / ひとけ),
+    // so not accepted when typing, but never offered as a wrong reading either.
+    const homographs = [
+      ...new Set(forms.filter((o) => o.id !== w.id && o.word === word).map((o) => o.reading)),
+    ].filter((r) => r && r !== reading && !readings.includes(r))
+    if (homographs.length) item.homographs = homographs
+    // Other spellings (any level) that sound the same: not valid wrong options for a kanji-writing question.
+    const spellings = [
+      ...new Set(
+        [...(manualSpellings[w.id] ?? [])].concat(forms
+          .filter((o) => o.id !== w.id && o.reading === reading && o.word !== word)
+          .flatMap((o) => [o.word, ...o.alt]))
+          .filter((x) => hasKanji(x) && x !== word && !(w.alt ?? []).includes(x)),
+      ),
+    ]
+    if (spellings.length) item.spellings = spellings
     return item
   })
   writeLines(join(DATA, 'vocab', `${lv}.json`), items)

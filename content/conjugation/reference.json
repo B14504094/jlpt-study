@@ -1042,8 +1042,8 @@
       "zhHant": "例外：「いい」要用原本的形態「よい」來變化：「よかった、よくない、よくて、よく」。只有現在肯定形維持「いい」。"
     },
     "kanjiSuru": {
-      "en": "Exception: {愛|あい}する takes some forms from the older verb {愛|あい}す: {愛|あい}さない, {愛|あい}せる, {愛|あい}そう. Other verbs made of one kanji + する, such as {達|たっ}する, have no できる potential.",
-      "zhHant": "例外：「{愛|あい}する」有些形態來自舊動詞「{愛|あい}す」：「{愛|あい}さない、{愛|あい}せる、{愛|あい}そう」。其他由一個漢字加上「する」構成的動詞（例如「{達|たっ}する」）沒有用「できる」的可能形。"
+      "en": "Exception: {愛|あい}する takes some forms from the older verb {愛|あい}す: {愛|あい}さない, {愛|あい}せる, {愛|あい}そう. Other verbs made of one kanji + する, such as {達|たっ}する, have no できる potential. Their passive also has the older form in せられる ({罰|ばっ}せられる), and several have a negative in さない ({適|てき}さない, {属|ぞく}さない).",
+      "zhHant": "例外：「{愛|あい}する」有些形態來自舊動詞「{愛|あい}す」：「{愛|あい}さない、{愛|あい}せる、{愛|あい}そう」。其他由一個漢字加上「する」構成的動詞（例如「{達|たっ}する」）沒有用「できる」的可能形。這類動詞的受身形還有較傳統的「せられる」（「{罰|ばっ}せられる」），有些的否定形常用「さない」（「{適|てき}さない、{属|ぞく}さない」）。"
     },
     "zuru": {
       "en": "Exception: verbs in 〜ずる such as {応|おう}ずる are written-style twins of 〜じる verbs and conjugate like {応|おう}じる ({応|おう}じない, {応|おう}じます, {応|おう}じて). Only the forms built on the dictionary form keep ず: {応|おう}ずれば, {応|おう}ずるな, and the written imperative {応|おう}ぜよ.",
@@ -1070,8 +1070,8 @@
   },
   "honorific": {
     "intro": {
-      "en": "Five honorific Group 1 verbs ending in る take い instead of り before ます. In every other form they are regular: いらっしゃって, くださらない.",
-      "zhHant": "有五個以「る」結尾的第Ⅰ類敬語動詞，接「ます」時用「い」而不是「り」。其他形態則照規則變化：「いらっしゃって、くださらない」。"
+      "en": "Five honorific Group 1 verbs ending in る take い instead of り before ます. In every other form except the imperative they are regular: いらっしゃって, くださらない. The imperative also ends in い: いらっしゃい, ください, なさい, おっしゃい.",
+      "zhHant": "有五個以「る」結尾的第Ⅰ類敬語動詞，接「ます」時用「い」而不是「り」。命令形也是用「い」結尾：「いらっしゃい、ください、なさい、おっしゃい」。除了接「ます」和命令形以外，其他形態都照規則變化：「いらっしゃって、くださらない」。"
     },
     "verbs": [
       {

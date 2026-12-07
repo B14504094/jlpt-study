@@ -347,6 +347,11 @@ const AISU: Partial<Record<VerbForm, readonly string[]>> = {
   imperative: ['せ', 'せよ'],
 }
 
+/** One kanji + する verbs whose standard passive is 〜せられる. */
+const SERARERU: ReadonlySet<string> = new Set(['罰する', '達する', '察する', '熱する', '脱する', '接する', '制する', '称する', '害する', '有する', '要する', '題する'])
+/** One kanji + する verbs whose usual negative is 〜さない. */
+const SANAI: ReadonlySet<string> = new Set(['適する', '属する', '即する', '反する', '害する', '有する', '要する', '称する', '制する'])
+
 function irregular(p: Written, form: VerbForm): Conjugated | null {
   if (p.reading.endsWith('くる') && (p.word.endsWith('来る') || p.word.endsWith('くる'))) {
     const [ku, tail] = KURU[form]
@@ -363,6 +368,12 @@ function irregular(p: Written, form: VerbForm): Conjugated | null {
   if (compound && /^\p{Script=Han}$/u.test(base.word)) {
     const aisu = p.reading === 'あいする' ? AISU[form] : undefined
     if (aisu) return done(add(base, aisu[0]), aisu.slice(1).map((s) => add(base, s)), 'kanjiSuru')
+    // 罰せられる is the standard passive of these verbs, 罰される the newer one.
+    if (form === 'passive' && SERARERU.has(p.word)) return done(add(base, 'される'), [add(base, 'せられる')], 'kanjiSuru')
+    // 適さない is the usual negative today.
+    if ((form === 'nai' || form === 'nakatta') && SANAI.has(p.word)) {
+      return done(add(base, SURU[form]), [add(base, form === 'nai' ? 'さない' : 'さなかった')], 'kanjiSuru')
+    }
     if (form === 'potential') return null
   }
   const main = add(base, SURU[form])
@@ -414,12 +425,28 @@ function naAdjective(p: Written, form: AdjForm): Conjugated | null {
 
 // ---------- public API ----------
 
+const PASSIVE_CAUSATIVE = ['passive', 'causative', 'causativePassive'] as const
+
 /**
- * Verbs whose potential form is not used: they already express ability, or
- * something that happens by itself (できる, 分かる, 見える …). `conjugate` still
- * builds the form by rule; tables and drills leave it out.
+ * Forms that are not used for some verbs: they already express ability
+ * (できる), something that happens by itself (見える, 聞こえる), giving
+ * (くれる) or are honorific already (いらっしゃる …). `conjugate` still builds
+ * the form by rule; tables and drills leave it out.
  */
-export const NO_POTENTIAL: ReadonlySet<string> = new Set(['できる', '出来る', 'わかる', '分かる', '要る', '見える', '聞こえる'])
+export const UNUSED_FORMS: Readonly<Record<string, readonly VerbForm[]>> = {
+  できる: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
+  出来る: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
+  わかる: ['potential', 'passive'],
+  分かる: ['potential', 'passive'],
+  要る: ['potential', 'volitional', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
+  見える: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
+  聞こえる: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
+  くれる: ['potential', ...PASSIVE_CAUSATIVE],
+  いらっしゃる: [...PASSIVE_CAUSATIVE],
+  くださる: [...PASSIVE_CAUSATIVE],
+  なさる: [...PASSIVE_CAUSATIVE],
+  おっしゃる: [...PASSIVE_CAUSATIVE],
+}
 
 /**
  * Conjugate a verb or an adjective.
@@ -446,9 +473,9 @@ export function conjugate(word: string, reading: string, group: ConjGroup, form:
   return group === 'i' ? iAdjective(p, form) : naAdjective(p, form)
 }
 
-/** Is this form of the word actually used? (False for the potential of できる, 分かる …) */
+/** Is this form of the word actually used? (False for the passive of できる, the potential of 分かる …) */
 export function isUsedForm(word: string, form: ConjForm): boolean {
-  return !(form === 'potential' && NO_POTENTIAL.has(word))
+  return !(isVerbForm(form) && UNUSED_FORMS[word]?.includes(form))
 }
 
 /** Every form of a word, in teaching order. Forms that do not exist are left out. */

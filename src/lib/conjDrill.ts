@@ -57,13 +57,19 @@ export function baseItemId(id: string): string {
 
 // ---------- what can be asked ----------
 
+/** Verbs that conjugate in two classes (湿気る: Group 1 and Group 2): a one-answer drill cannot be right for them. */
+const DUAL_CLASS: ReadonlySet<string> = new Set(['湿気る'])
+
+/** Verbs whose ます-form is also the ます-form of another verb, so the dictionary form cannot be asked from it. */
+const AMBIGUOUS_MASU: ReadonlySet<string> = new Set(['足る', '足りる', '降る', '降りる', '下る', '下りる'])
+
 /**
  * The dictionary form to drill for an entry, or undefined when the entry is
  * not suitable: suffixes (〜がる), auxiliaries (ない) and words that are mainly
  * adverbs or nouns (たくさん, 大人) are left out.
  */
 export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Conjugable | undefined {
-  if (v.word.includes('〜')) return undefined
+  if (v.word.includes('〜') || DUAL_CLASS.has(v.word)) return undefined
   if (v.verbGroup !== undefined && as !== 'adj') return conjugableOf(v, 'verb')
   if (v.adjType !== undefined && as !== 'verb') {
     const skip = v.adjType === 'i' ? ['aux', 'suf', 'pref'] : ['adv', 'adj-no', 'aux', 'suf', 'pref']
@@ -75,6 +81,8 @@ export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Con
 
 /** The form to ask for, or undefined when it does not exist or there is nothing to change. */
 export function drillAnswer(c: Conjugable, form: ConjForm): Conjugated | undefined {
+  // 信じます is the ます-form of 信じる as well as of 信ずる, 足ります of 足りる as well as of 足る: two right answers.
+  if (form === 'dict' && (c.reading.endsWith('ずる') || AMBIGUOUS_MASU.has(c.word))) return undefined
   const r = conjugate(c.word, c.reading, c.group, form)
   if (!r || !isUsedForm(c.word, form)) return undefined
   // An い-adjective's present form is the word itself.
@@ -157,6 +165,8 @@ export function ruleFor(c: Conjugable, form: ConjForm, ref: ConjReference = conj
 /** Why a verb belongs to its group. */
 export function groupReason(c: Conjugable, ref: ConjReference = conjReference): Localized {
   if (c.group === 3) return ref.identify.group3
+  // 〜ずる verbs end in ず (u-row), so the い/え-row rule does not apply to them.
+  if (c.group === 2 && c.reading.endsWith('ずる')) return ref.exceptions.zuru
   if (c.group === 2) return ref.identify.ieRu
   if (!c.reading.endsWith('る')) return ref.identify.notRu
   return looksIchidan(c.reading) ? ref.lookalikes.intro : ref.identify.otherRu
@@ -186,7 +196,9 @@ function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[
   if (c.group === 1) {
     if (answer.exception) out.push(byRule(c, form, 1, last))
     // treated as Group 2: 書ない, 書て
-    out.push(byRule(c, form, 2, 'る'))
+    // (not for a verb written in kana only: the other group's form can be a real verb, いる / 要る)
+    const kanji = /\p{Script=Han}/u.test(c.word)
+    if (kanji) out.push(byRule(c, form, 2, 'る'))
     // Group 2 endings on the ます-stem: 書きない, 書きて
     const masu = conjugate(c.word, c.reading, 1, 'masu')
     if (masu) out.push(withEnding({ word: masu.word.slice(0, -2), reading: masu.reading.slice(0, -2) }, form, 2, 'る'))
@@ -203,7 +215,7 @@ function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[
   } else if (c.group === 2) {
     if (answer.exception) out.push(byRule(c, form, 2, 'る'))
     // treated as Group 1: 食べります, 食べって (食べれる is common in speech, so it is not offered as wrong)
-    if (form !== 'potential') out.push(conjugate(c.word, c.reading, 1, form))
+    if (form !== 'potential' && /\p{Script=Han}/u.test(c.word)) out.push(conjugate(c.word, c.reading, 1, form))
     // ending added to the dictionary form: 食べるます, 食べるない
     if (form !== 'prohibitive') out.push(withEnding(c, form, 2, 'る'))
     if (form === 'te' || form === 'ta' || form === 'tara') out.push(byRule(c, form, 1, 'む'))
@@ -296,6 +308,11 @@ export function conjTypeQuestion(v: VocabItem, c: Conjugable, form: ConjForm): T
   }
 }
 
+/** The meaning, shown under the prompt: kana-only verbs (いる / 要る) are told apart by it. */
+function meaningHint(v: VocabItem): Localized {
+  return { en: v.meanings.en.join('; '), zhHant: v.meanings.zhHant.join('；') }
+}
+
 /** Choose the form among four; the wrong choices are typical learner mistakes and other forms of the same word. */
 export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng: Rng): McQuestion | undefined {
   const answer = drillAnswer(c, form)
@@ -311,6 +328,7 @@ export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng:
     itemIds: [conjId(v.id, form)],
     form,
     prompt: ja(furi(drillPrompt(c, form))),
+    hint: meaningHint(v),
     options: options.map((o) => ja(furi(o))),
     answer: options.indexOf(right),
     explain: ruleFor(c, form),
@@ -328,6 +346,7 @@ export function conjGroupQuestion(v: VocabItem, c: Conjugable, ref: ConjReferenc
     variant: 'conjGroup',
     itemIds: [conjId(v.id, GROUP_KEY)],
     prompt: ja(furi(c)),
+    hint: meaningHint(v),
     options: ref.groups.map((g) => loc(g.name)),
     answer: c.group - 1,
     explain: groupReason(c, ref),

@@ -108,11 +108,50 @@ interface Target {
   after: Seg[]
 }
 
+/**
+ * The example's target as a whole furigana group (or kana run): an occurrence that cuts through
+ * a ruby group is no match, so 段 is not found inside {階段|かいだん} or {一段|いちだん}.
+ */
 function findTarget(v: VocabItem): Target | undefined {
-  const start = v.example.ja.indexOf(v.example.target)
-  if (start < 0) return undefined
-  const end = start + v.example.target.length
-  return { start, end, ...splitAt(parseFurigana(v.example.furigana), start, end) }
+  const { ja: text, target } = v.example
+  if (!target) return undefined
+  const segs = parseFurigana(v.example.furigana)
+  const cuts: number[] = [] // offsets inside a ruby group, where the target may not start or end
+  let pos = 0
+  for (const s of segs) {
+    if (s.rt !== undefined && s.base.length > 1) for (let i = pos + 1; i < pos + s.base.length; i++) cuts.push(i)
+    pos += s.base.length
+  }
+  for (let start = text.indexOf(target); start >= 0; start = text.indexOf(target, start + 1)) {
+    const end = start + target.length
+    if (cuts.includes(start) || cuts.includes(end)) continue
+    return { start, end, ...splitAt(segs, start, end) }
+  }
+  return undefined
+}
+
+const bareOf = (s: string) => s.replace(/〜/g, '')
+const KANA_TAIL = /[^㐀-䶿一-鿿豈-﫿々〆]*$/u
+
+/**
+ * Every accepted reading of the target as it is written in the sentence: the listed reading and the
+ * word's other accepted readings, with the okurigana of the sentence (描く かく → 描いて かいて).
+ */
+function acceptedTargetReadings(v: VocabItem, surface: string): Set<string> {
+  const word = bareOf(v.word)
+  // homographs too: in a sentence, 一日 may be read ついたち even where the item is いちにち
+  const all = [bareOf(v.reading), ...[...(v.readings ?? []), ...(v.homographs ?? [])].map(bareOf)]
+  if (surface === word) return new Set(all)
+  const tail = KANA_TAIL.exec(word)?.[0] ?? ''
+  const surfaceTail = KANA_TAIL.exec(surface)?.[0] ?? ''
+  const out = new Set<string>()
+  for (const r of all) {
+    out.add(r)
+    if (r.endsWith(tail) && surface.startsWith(word.slice(0, word.length - tail.length))) {
+      out.add(r.slice(0, r.length - tail.length) + surfaceTail)
+    }
+  }
+  return out
 }
 
 /** How many words of the level contain each kanji. */
@@ -141,11 +180,15 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
   const rubyIndexes = t.mid.map((s, i) => (s.rt !== undefined ? i : -1)).filter((i) => i >= 0)
   if (rubyIndexes.length === 0) return undefined
   const correct = segsReading(t.mid)
+  // Words read differently in the sentence (rendaku: 百円玉 だま, listed たま) would key a reading
+  // the learner was taught as wrong, and offer the listed one as a mistake: skip them.
+  const accepted = acceptedTargetReadings(v, segsText(t.mid))
+  if (!accepted.has(correct)) return undefined
   const wrong = new Set<string>()
   for (const i of shuffle(rubyIndexes, rng)) {
     for (const m of shuffle(mutateReading(t.mid[i].rt!), rng)) {
       const candidate = segsReading(t.mid.map((s, j) => (j === i ? { ...s, rt: m } : s)))
-      if (candidate !== correct) wrong.add(candidate)
+      if (!accepted.has(candidate)) wrong.add(candidate)
       if (wrong.size >= 6) break
     }
   }
@@ -157,7 +200,7 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
     const same = new Set<string>()
     const similar = new Set<string>()
     for (const o of pool) {
-      if (o.id === v.id) continue
+      if (o.id === v.id || bareOf(o.word) === bareOf(v.word)) continue // another item of the same word: its reading is also right
       for (const s of parseFurigana(o.example.furigana)) {
         if (s.rt === undefined || s.rt === seg.rt) continue
         if (s.base === seg.base) same.add(s.rt)
@@ -167,7 +210,7 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
     for (const r of [...shuffle([...same], rng), ...shuffle([...similar], rng)]) {
       if (wrong.size >= 3) break
       const candidate = segsReading(t.mid.map((s, j) => (j === i ? { ...s, rt: r } : s)))
-      if (candidate !== correct) wrong.add(candidate)
+      if (!accepted.has(candidate)) wrong.add(candidate)
     }
   }
   if (wrong.size < 3) return undefined
@@ -184,6 +227,13 @@ export function kanjiReadingQuestion(v: VocabItem, pool: readonly VocabItem[], r
     translation: { en: v.example.en, zhHant: v.example.zhHant },
   }
 }
+
+/** Different words that sound the same and that the sentence plainly separates (pairs written both ways). */
+const HOMOPHONE_ALLOW = new Set(
+  [['橋', '箸'], ['神', '紙'], ['神', '髪'], ['紙', '髪'], ['雨', '飴'], ['花', '鼻'], ['歯', '葉'], ['木', '気'], ['日', '火'], ['目', '芽']].flatMap(
+    ([a, b]) => [`${a}|${b}`, `${b}|${a}`],
+  ),
+)
 
 export function kanjiWritingQuestion(
   v: VocabItem,
@@ -203,6 +253,20 @@ export function kanjiWritingQuestion(
     if (s.rt !== undefined && [...s.base].length === 1) readingAt.set(offset, s.rt)
     offset += [...s.base].length
   }
+  // Other spellings of the same word are no mistakes: the item's alt and the spellings of other
+  // vocabulary items with the same reading (測る 計る 量る, 初め 始め, 町 街).
+  const word = bareOf(v.word)
+  const wordKanji = [...word].map((c, i) => (KANJI_RE.test(c) ? i : -1)).filter((i) => i >= 0)
+  const sameWord = new Set([...(v.alt ?? []), ...(v.spellings ?? [])].map(bareOf))
+  const isOtherSpelling = (chars: string[], pos: number): boolean => {
+    if (sameWord.has(chars.join(''))) return true
+    const k = positions.indexOf(pos)
+    if (wordKanji.length !== positions.length || k < 0) return false
+    const dict = [...word]
+    dict[wordKanji[k]] = chars[pos]
+    const candidate = dict.join('')
+    return sameWord.has(candidate) && !HOMOPHONE_ALLOW.has(`${word}|${candidate}`)
+  }
   const wrong = new Set<string>()
   let guard = 0
   while (wrong.size < 3 && guard++ < 200) {
@@ -213,6 +277,7 @@ export function kanjiWritingQuestion(
     const replacement = source[Math.floor(rng() * source.length)]
     if (replacement === chars[pos]) continue
     chars[pos] = replacement
+    if (isOtherSpelling(chars, pos)) continue
     wrong.add(chars.join(''))
   }
   if (wrong.size < 3) return undefined
@@ -252,6 +317,8 @@ export function contextQuestion(v: VocabItem, pool: readonly VocabItem[], rng: R
   const t = findTarget(v)
   // The blank must cover exactly the word: not a larger furigana group such as {三万円|さんまんえん} for 万.
   if (!t || segsText(t.mid) !== v.example.target) return undefined
+  // The sentence must read the word as listed (not 百円玉 だま for 玉 たま), or the option shows the wrong reading.
+  if (!acceptedTargetReadings(v, v.example.target).has(segsReading(t.mid))) return undefined
   const distractors = pickDistractors(v, pool, 3, rng, { differentTopic: true })
   if (distractors.length < 3) return undefined
   const arranged = arrange(v, distractors, rng)
