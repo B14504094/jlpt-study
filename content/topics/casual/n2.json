@@ -269,17 +269,17 @@
         {
           "id": "n2-q-casual-07",
           "ask": { "en": "Two colleagues are choosing a place for a party. Where have they decided to hold it?", "zhHant": "兩位同事正在選慶功宴的地點。他們最後決定在哪裡辦？" },
-          "ja": "{駅前|えきまえ}の{居酒屋|いざかや}は{狭|せま}いし、ホテルのレストランは{高|たか}いよね。っていうか、{会社|かいしゃ}の{近|ちか}くの{中華料理屋|ちゅうかりょうりや}は？…うん、やっぱりそこにしよう。",
+          "ja": "{駅前|えきまえ}の{喫茶店|きっさてん}は{狭|せま}いし、ホテルのレストランは{高|たか}いよね。っていうか、{会社|かいしゃ}の{近|ちか}くの{中国|ちゅうごく}{料理|りょうり}の{店|みせ}は？…うん、やっぱりそこにしよう。",
           "options": [
-            { "en": "At the Chinese restaurant near the office", "zhHant": "公司附近的中華料理店" },
-            { "en": "At the izakaya in front of the station", "zhHant": "車站前的居酒屋" },
+            { "en": "At the Chinese restaurant near the office", "zhHant": "公司附近的中國菜餐廳" },
+            { "en": "At the cafe in front of the station", "zhHant": "車站前的咖啡廳" },
             { "en": "At the hotel restaurant", "zhHant": "飯店的餐廳" }
           ],
           "answer": 0,
-          "translation": { "en": "The izakaya by the station is small, and the hotel restaurant is expensive, isn't it? Actually, what about the Chinese restaurant near the office? … Yeah, let's go with that one.", "zhHant": "車站前的居酒屋很小，飯店的餐廳又很貴吧。應該說，公司附近的中華料理店怎麼樣？……嗯，還是訂那家好了。" },
+          "translation": { "en": "The cafe by the station is small, and the hotel restaurant is expensive, isn't it? Actually, what about the Chinese restaurant near the office? … Yeah, let's go with that one.", "zhHant": "車站前的咖啡廳很小，飯店的餐廳又很貴吧。應該說，公司附近的中國菜餐廳怎麼樣？……嗯，還是訂那家好了。" },
           "explain": {
-            "en": "The izakaya is too small and the hotel restaurant too expensive. っていうか introduces a new idea, the Chinese restaurant, and やっぱりそこにしよう settles on it. In listening questions, the final decision, not the first place mentioned, is the answer.",
-            "zhHant": "居酒屋太小，飯店餐廳太貴。「っていうか」引出新提議：中華料理店，最後的「やっぱりそこにしよう」確定了這個選擇。聽力題中，答案是最後的決定，不是最先提到的地點。"
+            "en": "The cafe is too small and the hotel restaurant too expensive. っていうか introduces a new idea, the Chinese restaurant, and やっぱりそこにしよう settles on it. In listening questions, the final decision, not the first place mentioned, is the answer.",
+            "zhHant": "咖啡廳太小，飯店餐廳太貴。「っていうか」引出新提議：中國菜餐廳，最後的「やっぱりそこにしよう」確定了這個選擇。聽力題中，答案是最後的決定，不是最先提到的地點。"
           }
         },
         {
@@ -553,12 +553,12 @@
             "{承知|しょうち}しました。",
             "{了解|りょうかい}っす。",
             "なるほどですね。",
-            "オッケーです。"
+            "いいですよ。"
           ],
           "answer": 0,
           "explain": {
-            "en": "{承知|しょうち}しました is the standard way to accept an instruction from a superior. {了解|りょうかい}っす mixes a word some find too casual for a boss with っす, なるほどですね does not accept anything and sounds like a comment, and オッケーです is casual.",
-            "zhHant": "「{承知|しょうち}しました」是接受上司指示的標準說法。「{了解|りょうかい}っす」把有些人覺得對上司太隨便的詞和「っす」放在一起；「なるほどですね」沒有表示接受，聽起來像在評論；「オッケーです」則是口語。"
+            "en": "{承知|しょうち}しました is the standard way to accept an instruction from a superior. {了解|りょうかい}っす mixes a word some find too casual for a boss with っす, なるほどですね does not accept anything and sounds like a comment, and いいですよ is casual, as if you were granting a favour.",
+            "zhHant": "「{承知|しょうち}しました」是接受上司指示的標準說法。「{了解|りょうかい}っす」把有些人覺得對上司太隨便的詞和「っす」放在一起；「なるほどですね」沒有表示接受，聽起來像在評論；「いいですよ」則是口語，像是在答應對方的請求。"
           }
         }
       ]

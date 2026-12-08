@@ -26,7 +26,7 @@ import {
 } from './schema.ts'
 
 /** Counts per level, bundled with the app shell so the home page needs no lesson data. */
-export const manifest = manifestJson as Manifest
+export const manifest = manifestJson as unknown as Manifest
 /** Titles of the topic pages and the levels that teach them (small, bundled). */
 export const topicIndex = topicIndexJson as TopicIndex
 

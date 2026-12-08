@@ -68,10 +68,10 @@
     "order": [
       {
         "prefix": "これは{先週|せんしゅう}、{北海道|ほっかいどう}へ",
-        "pieces": ["{出張|しゅっちょう}", "した", "{際|さい}に", "{買|か}って"],
+        "pieces": ["{旅行|りょこう}", "した", "{際|さい}に", "{買|か}って"],
         "suffix": "きたお{土産|みやげ}です。",
-        "en": "This is a souvenir I bought when I went to Hokkaido on business last week.",
-        "zhHant": "這是我上週去北海道出差時買回來的伴手禮。"
+        "en": "This is a souvenir I bought when I traveled to Hokkaido last week.",
+        "zhHant": "這是我上週去北海道旅行時買回來的伴手禮。"
       }
     ]
   },
@@ -143,11 +143,11 @@
     ],
     "order": [
       {
-        "prefix": "{新|あたら}しいシステムへの",
-        "pieces": ["{変更|へんこう}", "に", "{際|さい}して", "{社員|しゃいん}{向|む}けの"],
+        "prefix": "{新|あたら}しい{規則|きそく}への",
+        "pieces": ["{変更|へんこう}", "に", "{際|さい}して", "{市民|しみん}{向|む}けの"],
         "suffix": "{説明会|せつめいかい}が{開|ひら}かれます。",
-        "en": "A briefing for employees will be held for the switch to the new system.",
-        "zhHant": "因應改用新系統，公司將舉辦員工說明會。"
+        "en": "A briefing for residents will be held for the switch to the new rules.",
+        "zhHant": "因應改用新規則，將舉辦市民說明會。"
       }
     ]
   },
@@ -285,21 +285,21 @@
       },
       {
         "kind": "form",
-        "ja": "新しい図書館のオープン（　）、市民向けの見学会が開かれた。",
-        "furigana": "{新|あたら}しい{図書館|としょかん}のオープン（　）、{市民|しみん}{向|む}けの{見学会|けんがくかい}が{開|ひら}かれた。",
+        "ja": "新しい図書館のオープン（　）、市民向けの説明会が開かれた。",
+        "furigana": "{新|あたら}しい{図書館|としょかん}のオープン（　）、{市民|しみん}{向|む}けの{説明会|せつめいかい}が{開|ひら}かれた。",
         "options": ["ばかりか", "に{先立|さきだ}って", "をはじめ", "にわたって"],
         "answer": 1,
-        "en": "Before the new library opened, a tour was held for local residents.",
-        "zhHant": "新圖書館開館之前，先舉辦了市民參觀活動。"
+        "en": "Before the new library opened, a briefing was held for local residents.",
+        "zhHant": "新圖書館開館之前，先舉辦了市民說明會。"
       }
     ],
     "order": [
       {
         "prefix": "{新|あたら}しい{道路|どうろ}の",
-        "pieces": ["{開通|かいつう}", "に", "{先立|さきだ}って", "{記念|きねん}の"],
-        "suffix": "イベントが{行|おこな}われました。",
-        "en": "Ahead of the opening of the new road, a commemorative event was held.",
-        "zhHant": "新道路通車之前，舉辦了紀念活動。"
+        "pieces": ["{完成|かんせい}", "に", "{先立|さきだ}って", "{記念|きねん}の"],
+        "suffix": "{式|しき}が{行|おこな}われました。",
+        "en": "Ahead of the completion of the new road, a commemorative ceremony was held.",
+        "zhHant": "新道路完工之前，舉辦了紀念儀式。"
       }
     ]
   },
@@ -352,12 +352,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "雨が（　）次第、出発しましょう。",
-        "furigana": "{雨|あめ}が（　）{次第|しだい}、{出発|しゅっぱつ}しましょう。",
-        "options": ["やんだ", "やむ", "やみ", "やんで"],
+        "ja": "荷物が（　）次第、連絡します。",
+        "furigana": "{荷物|にもつ}が（　）{次第|しだい}、{連絡|れんらく}します。",
+        "options": ["{着|つ}いた", "{着|つ}く", "{着|つ}き", "{着|つ}いて"],
         "answer": 2,
-        "en": "Let's set off as soon as the rain stops.",
-        "zhHant": "雨一停就出發吧。"
+        "en": "I'll contact you as soon as the package arrives.",
+        "zhHant": "貨物一到，我就聯絡你。"
       },
       {
         "kind": "form",
@@ -513,12 +513,12 @@
       },
       {
         "kind": "form",
-        "ja": "雨がやんだ（　）、また降り出した。",
-        "furigana": "{雨|あめ}がやんだ（　）、また{降|ふ}り{出|だ}した。",
+        "ja": "雨が降った（　）、すぐやんだ。",
+        "furigana": "{雨|あめ}が{降|ふ}った（　）、すぐやんだ。",
         "options": ["{次第|しだい}", "{際|さい}して", "{先立|さきだ}って", "かと{思|おも}ったら"],
         "answer": 3,
-        "en": "Just when the rain had stopped, it started again.",
-        "zhHant": "雨才剛停，就又下起來了。"
+        "en": "Just when it started to rain, it stopped right away.",
+        "zhHant": "才剛下起雨，馬上就停了。"
       }
     ],
     "order": [

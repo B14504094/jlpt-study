@@ -1,0 +1,210 @@
+[
+  {
+    "id": "n1-v-2689",
+    "zh": ["身體狀況"],
+    "ex": {
+      "ja": "最近、体調がよくありません。",
+      "furigana": "{最近|さいきん}、{体調|たいちょう}がよくありません。",
+      "target": "体調",
+      "en": "Lately I have not been feeling well.",
+      "zh": "最近我的身體狀況不太好。"
+    },
+    "tags": ["health", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2690",
+    "zh": ["新作品", "新款"],
+    "ex": {
+      "ja": "あの映画監督の新作を見に行きます。",
+      "furigana": "あの{映画監督|えいがかんとく}の{新作|しんさく}を{見|み}に{行|い}きます。",
+      "target": "新作",
+      "en": "I am going to see that film director's new work.",
+      "zh": "我要去看那位電影導演的新作品。"
+    },
+    "tags": ["culture", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2691",
+    "zh": ["高齡", "年長"],
+    "ex": {
+      "ja": "高齢の祖母は、毎朝散歩をしています。",
+      "furigana": "{高齢|こうれい}の{祖母|そぼ}は、{毎朝|まいあさ}{散歩|さんぽ}をしています。",
+      "target": "高齢",
+      "en": "My elderly grandmother takes a walk every morning.",
+      "zh": "年事已高的祖母每天早上都會散步。"
+    },
+    "tags": ["society", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2692",
+    "zh": ["年輕人"],
+    "ex": {
+      "ja": "この町には、若者が少なくなりました。",
+      "furigana": "この{町|まち}には、{若者|わかもの}が{少|すく}なくなりました。",
+      "target": "若者",
+      "en": "There are fewer young people in this town now.",
+      "zh": "這個城鎮的年輕人變少了。"
+    },
+    "tags": ["society", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2693",
+    "zh": ["育兒", "養育孩子"],
+    "ex": {
+      "ja": "子育てをしながら、働いています。",
+      "furigana": "{子育|こそだ}てをしながら、{働|はたら}いています。",
+      "target": "子育て",
+      "en": "I work while raising my children.",
+      "zh": "我一邊育兒一邊工作。"
+    },
+    "tags": ["family", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2694",
+    "zh": ["初學者", "新手"],
+    "ex": {
+      "ja": "この教室は、初心者でも安心して通えます。",
+      "furigana": "この{教室|きょうしつ}は、{初心者|しょしんしゃ}でも{安心|あんしん}して{通|かよ}えます。",
+      "target": "初心者",
+      "en": "Even beginners can attend this class without worry.",
+      "zh": "這間教室連初學者也能放心來上課。"
+    },
+    "tags": ["school", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2695",
+    "zh": ["手工製作", "自己做的"],
+    "ex": {
+      "ja": "母が手作りのケーキを持ってきてくれました。",
+      "furigana": "{母|はは}が{手作|てづく}りのケーキを{持|も}ってきてくれました。",
+      "target": "手作り",
+      "en": "My mother brought me a homemade cake.",
+      "zh": "媽媽帶了她親手做的蛋糕給我。"
+    },
+    "tags": ["food", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2696",
+    "zh": ["末班電車"],
+    "ex": {
+      "ja": "終電に間に合うように、早めに店を出ました。",
+      "furigana": "{終電|しゅうでん}に{間|ま}に{合|あ}うように、{早|はや}めに{店|みせ}を{出|で}ました。",
+      "target": "終電",
+      "en": "I left the restaurant early to make the last train.",
+      "zh": "為了趕上末班電車，我提早離開了店。"
+    },
+    "tags": ["transport", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2697",
+    "zh": ["入口"],
+    "ex": {
+      "ja": "入り口の前で、友達を待っています。",
+      "furigana": "{入|い}り{口|ぐち}の{前|まえ}で、{友達|ともだち}を{待|ま}っています。",
+      "target": "入り口",
+      "en": "I am waiting for my friend in front of the entrance.",
+      "zh": "我正在入口前面等朋友。"
+    },
+    "tags": ["places", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2698",
+    "zh": ["降價"],
+    "ex": {
+      "ja": "来月から、パンの値下げが始まります。",
+      "furigana": "{来月|らいげつ}から、パンの{値下|ねさ}げが{始|はじ}まります。",
+      "target": "値下げ",
+      "en": "Prices of bread will be lowered starting next month.",
+      "zh": "從下個月開始，麵包要降價。"
+    },
+    "tags": ["shopping", "work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2699",
+    "zh": ["律師"],
+    "ex": {
+      "ja": "困ったときは、弁護士に相談してください。",
+      "furigana": "{困|こま}ったときは、{弁護士|べんごし}に{相談|そうだん}してください。",
+      "target": "弁護士",
+      "en": "When you are in trouble, please consult a lawyer.",
+      "zh": "遇到困難時，請向律師諮詢。"
+    },
+    "tags": ["work", "society"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2700",
+    "zh": ["等候時間"],
+    "ex": {
+      "ja": "病院の待ち時間に、本を読みます。",
+      "furigana": "{病院|びょういん}の{待|ま}ち{時間|じかん}に、{本|ほん}を{読|よ}みます。",
+      "target": "待ち時間",
+      "en": "I read a book while waiting at the hospital.",
+      "zh": "我在醫院等候的時間看書。"
+    },
+    "tags": ["daily", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2701",
+    "zh": ["專案", "計畫"],
+    "ex": {
+      "ja": "新しいプロジェクトが、来週から始まります。",
+      "furigana": "{新|あたら}しいプロジェクトが、{来週|らいしゅう}から{始|はじ}まります。",
+      "target": "プロジェクト",
+      "en": "A new project starts next week.",
+      "zh": "新的專案下星期開始。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2702",
+    "zh": ["畫面", "螢幕"],
+    "ex": {
+      "ja": "画面が暗いので、明るくしてください。",
+      "furigana": "{画面|がめん}が{暗|くら}いので、{明|あか}るくしてください。",
+      "target": "画面",
+      "en": "The screen is dark, so please make it brighter.",
+      "zh": "畫面太暗了，請調亮一點。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2703",
+    "zh": ["店面", "分店"],
+    "ex": {
+      "ja": "この店は、市内に五つの店舗があります。",
+      "furigana": "この{店|みせ}は、{市内|しない}に{五|いつ}つの{店舗|てんぽ}があります。",
+      "target": "店舗",
+      "en": "This shop has five stores in the city.",
+      "zh": "這家店在市內有五間分店。"
+    },
+    "tags": ["work", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n1-v-2704",
+    "zh": ["志工", "志願服務"],
+    "ex": {
+      "ja": "週末は、海岸の掃除のボランティアに参加します。",
+      "furigana": "{週末|しゅうまつ}は、{海岸|かいがん}の{掃除|そうじ}のボランティアに{参加|さんか}します。",
+      "target": "ボランティア",
+      "en": "On the weekend I take part in volunteer work cleaning the coast.",
+      "zh": "週末我要參加海岸清掃的志工活動。"
+    },
+    "tags": ["society", "daily"],
+    "freq": 2
+  }
+]

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "n2-v-1732",
+    "zh": ["應用程式", "App"],
+    "ex": {
+      "ja": "このアプリで、電車の時間を調べられます。",
+      "furigana": "このアプリで、{電車|でんしゃ}の{時間|じかん}を{調|しら}べられます。",
+      "target": "アプリ",
+      "en": "You can check train times with this app.",
+      "zh": "用這個應用程式可以查電車的時間。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1733",
+    "zh": ["員工", "公司職員"],
+    "ex": {
+      "ja": "この会社には、社員が三百人います。",
+      "furigana": "この{会社|かいしゃ}には、{社員|しゃいん}が{三百人|さんびゃくにん}います。",
+      "target": "社員",
+      "en": "This company has three hundred employees.",
+      "zh": "這家公司有三百名員工。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1734",
+    "zh": ["稍微多一點", "偏多"],
+    "ex": {
+      "ja": "ご飯は多めにしてください。",
+      "furigana": "ご{飯|はん}は{多|おお}めにしてください。",
+      "target": "多め",
+      "en": "Please make the rice a bit more than usual.",
+      "zh": "飯請給我多一點。"
+    },
+    "tags": ["daily", "food"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1735",
+    "zh": ["稍微早一點", "提早"],
+    "ex": {
+      "ja": "明日は、早めに家を出ます。",
+      "furigana": "{明日|あした}は、{早|はや}めに{家|いえ}を{出|で}ます。",
+      "target": "早め",
+      "en": "Tomorrow I will leave home a little early.",
+      "zh": "明天我要提早一點出門。"
+    },
+    "tags": ["daily", "time"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1736",
+    "zh": ["靠近", "接近"],
+    "ex": {
+      "ja": "台風が、少しずつ近づいています。",
+      "furigana": "{台風|たいふう}が、{少|すこ}しずつ{近|ちか}づいています。",
+      "target": "近づい",
+      "en": "The typhoon is getting closer little by little.",
+      "zh": "颱風正一點一點地逼近。"
+    },
+    "tags": ["daily", "travel"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1737",
+    "zh": ["客人", "顧客"],
+    "ex": {
+      "ja": "お客様が、店の前で待っています。",
+      "furigana": "お{客様|きゃくさま}が、{店|みせ}の{前|まえ}で{待|ま}っています。",
+      "target": "お客様",
+      "en": "A customer is waiting in front of the shop.",
+      "zh": "客人正在店門口等候。"
+    },
+    "tags": ["work", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1738",
+    "zh": ["全新品", "新品"],
+    "ex": {
+      "ja": "このカメラは、新品です。",
+      "furigana": "このカメラは、{新品|しんぴん}です。",
+      "target": "新品",
+      "en": "This camera is brand new.",
+      "zh": "這台相機是全新的。"
+    },
+    "tags": ["shopping", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1739",
+    "zh": ["沒趕上（車）", "錯過班次"],
+    "ex": {
+      "ja": "寝坊して、電車に乗り遅れました。",
+      "furigana": "{寝坊|ねぼう}して、{電車|でんしゃ}に{乗|の}り{遅|おく}れました。",
+      "target": "乗り遅れ",
+      "en": "I overslept and missed my train.",
+      "zh": "我睡過頭，沒趕上電車。"
+    },
+    "tags": ["transport", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1740",
+    "zh": ["再也（不）", "絕不再"],
+    "ex": {
+      "ja": "あの店には、二度と行きません。",
+      "furigana": "あの{店|みせ}には、{二度|にど}と{行|い}きません。",
+      "target": "二度と",
+      "en": "I will never go to that shop again.",
+      "zh": "那家店我再也不去了。"
+    },
+    "tags": ["daily", "abstract"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1741",
+    "zh": ["活動"],
+    "ex": {
+      "ja": "来月、駅の前でイベントがあります。",
+      "furigana": "{来月|らいげつ}、{駅|えき}の{前|まえ}でイベントがあります。",
+      "target": "イベント",
+      "en": "Next month there is an event in front of the station.",
+      "zh": "下個月車站前面有活動。"
+    },
+    "tags": ["daily", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1742",
+    "zh": ["行政事務", "文書工作"],
+    "ex": {
+      "ja": "姉は、会社で事務の仕事をしています。",
+      "furigana": "{姉|あね}は、{会社|かいしゃ}で{事務|じむ}の{仕事|しごと}をしています。",
+      "target": "事務",
+      "en": "My older sister does office work at a company.",
+      "zh": "姊姊在公司做行政工作。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1743",
+    "zh": ["加班"],
+    "ex": {
+      "ja": "今週は、毎日残業しました。",
+      "furigana": "{今週|こんしゅう}は、{毎日|まいにち}{残業|ざんぎょう}しました。",
+      "target": "残業",
+      "en": "This week I worked overtime every day.",
+      "zh": "這個星期我每天都加班。"
+    },
+    "tags": ["work"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1744",
+    "zh": ["回禮", "還禮"],
+    "ex": {
+      "ja": "いただいたお菓子のお返しを買いました。",
+      "furigana": "いただいたお{菓子|かし}のお{返|かえ}しを{買|か}いました。",
+      "target": "お返し",
+      "en": "I bought a gift to return for the sweets I received.",
+      "zh": "我買了回禮，答謝收到的點心。"
+    },
+    "tags": ["daily"],
+    "freq": 2
+  },
+  {
+    "id": "n2-v-1745",
+    "zh": ["密碼"],
+    "ex": {
+      "ja": "パスワードを忘れないように、メモしておきます。",
+      "furigana": "パスワードを{忘|わす}れないように、メモしておきます。",
+      "target": "パスワード",
+      "en": "I will note down the password so I do not forget it.",
+      "zh": "我先把密碼記下來，免得忘記。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 2
+  }
+]

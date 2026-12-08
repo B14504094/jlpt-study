@@ -127,4 +127,5 @@ Decisions (no questions were asked; the owner was away):
 
 Status per level (updated as each level is deployed):
 - N4: cleared (141 questions: grammar and topic items, 25 reading, listening and checkpoint items, N5 reading, and seven extra words). Pushed as 73c648c and deployed. Live tests: 53 passed, 12 failed in the parallel run (timeouts against the live site) and all 12 passed on the rerun with --last-failed --workers=1, so 65/65.
-- N3: cleared (131 questions: grammar, topics, cloze, reading, listening with item gloss, checkpoint; six extra words). Result below once deployed.
+- N3: cleared (131 questions: grammar, topics, cloze, reading, listening with item gloss, checkpoint; six extra words). Pushed as 79c0b82 and deployed. Live tests: 65 of 65 passed.
+- N2: cleared (185 questions: grammar, topics, reading with glossary entries, listening with item gloss, checkpoint; 14 extra words). Also 16 extra N1 words (体調, 新作, 若者, 終電…) added as an N1 lesson. See the result below.

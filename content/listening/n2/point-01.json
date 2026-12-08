@@ -36,7 +36,7 @@
     "format": "point",
     "title": { "en": "Why the new lunch isn't selling", "zhHant": "新便當為什麼賣不好" },
     "setup": "{会社|かいしゃ}で{課長|かちょう}と{女|おんな}の{社員|しゃいん}が{新|あたら}しいお{弁当|べんとう}の{売|う}り{上|あ}げについて{話|はな}しています。",
-    "question": "{女|おんな}の{社員|しゃいん}は、{売|う}り{上|あ}げが{伸|の}びない{一番|いちばん}の{原因|げんいん}は{何|なん}だと{言|い}っていますか。",
+    "question": "{女|おんな}の{人|ひと}は、{売|う}り{上|あ}げが{伸|の}びない{一番|いちばん}の{原因|げんいん}は{何|なん}だと{言|い}っていますか。",
     "script": [
       { "speaker": "M", "ja": "{先月|せんげつ}{出|だ}した{新|あたら}しいお{弁当|べんとう}、{売|う}り{上|あ}げが{目標|もくひょう}の{半分|はんぶん}ぐらいだね。やっぱり{値段|ねだん}が{高|たか}すぎたのかな。" },
       { "speaker": "F", "ja": "{私|わたし}も{最初|さいしょ}はそう{思|おも}ったんですが、ほかの{店|みせ}の{似|に}たようなお{弁当|べんとう}と{比|くら}べても、それほど{高|たか}くはないんです。" },
@@ -83,6 +83,9 @@
     ],
     "options": ["{留学先|りゅうがくさき}で{取|と}った{単位|たんい}が{認|みと}められるか", "ドイツ{語|ご}で{生活|せいかつ}できるか", "{英語|えいご}の{授業|じゅぎょう}についていけるか", "{大学|だいがく}の{寮|りょう}に{住|す}めるか"],
     "answer": 0,
+    "gloss": [
+      { "ja": "ついていける", "meaning": { "en": "can keep up with (a class, a pace)", "zhHant": "跟得上" } }
+    ],
     "translation": {
       "en": "At a university, a male student and a female student are talking.\nWhat is the female student most worried about?\nMan: You're off to Germany next month, right? How are the preparations going?\nWoman: Good. I got my visa, and I've booked my plane ticket too.\nMan: That's great. But is your German OK?\nWoman: The classes are in English, so I think that part will be fine. And I've studied enough German here to get by in daily life.\nMan: Then is it where you'll live? Is that decided already?\nWoman: Yes, I got a place in the university dormitory.\nMan: Then there's nothing to worry about.\nWoman: Well, actually, it's still not clear whether the credits I earn at the university there will be recognized here.\nMan: Oh, really?\nWoman: Yeah. If they aren't recognized, I'll graduate a year late. I also have job hunting to think about, so that's the one thing I want to avoid.\nMan: Have you asked the faculty office?\nWoman: The office told me to ask a professor. Next week I get to talk with the professor in charge of study abroad, so I plan to check then.",
       "zhHant": "大學裡，男學生和女學生正在說話。\n女學生最擔心的是什麼？\n男：妳下個月就要去德國了吧？準備得怎麼樣了？\n女：嗯，簽證也拿到了，機票也訂好了。\n男：很厲害嘛。不過德文沒問題嗎？\n女：上課是用英文，所以那部分應該還應付得來。日常生活夠用的德文，我也在這邊學過了。\n男：那是住的地方嗎？已經決定了嗎？\n女：嗯，確定可以住學校的宿舍了。\n男：那不就什麼都不用擔心了嘛。\n女：問題是，我在那邊大學修的學分，回來能不能被承認，現在還不確定。\n男：咦，是這樣嗎？\n女：嗯。萬一不被承認，就會晚一年畢業。還有找工作的事，所以只有這個我絕對想避免。\n男：妳問過系辦了嗎？\n女：系辦叫我去問老師。下週我可以跟負責留學的老師商量，打算到時候確認。"
@@ -177,6 +180,9 @@
     ],
     "options": ["{参加者|さんかしゃ}が{増|ふ}えて{入|はい}りきらないから", "{取引先|とりひきさき}の{社長|しゃちょう}が{階段|かいだん}を{上|あ}がれないから", "{大会議室|だいかいぎしつ}が{予約|よやく}できなかったから", "{立派|りっぱ}な{場所|ばしょ}で{社長|しゃちょう}を{迎|むか}えたいから"],
     "answer": 1,
+    "gloss": [
+      { "ja": "{取引先|とりひきさき}", "meaning": { "en": "business partner, client company", "zhHant": "客戶公司、往來廠商" } }
+    ],
     "translation": {
       "en": "At a company, a woman and a man are talking.\nWhy did the man change the place of the meeting?\nWoman: Sato-kun, I heard you changed the place for next week's meeting with our client?\nMan: Yes. It was going to be in the large meeting room at head office, but I've decided to rent a meeting room at the hotel in front of the station.\nWoman: Did another department take the large meeting room?\nMan: No, the booking was properly made.\nWoman: Then did the number of people grow so that it won't fit everyone?\nMan: That's not it either. It's about twenty people, so the large meeting room is big enough.\nWoman: Then why? A hotel costs money, you know.\nMan: Yes. Actually, it turns out the client's president will be coming too.\nWoman: You mean you picked a fancy place because the president is coming?\nMan: No, it's not that. Apparently the president is using a wheelchair right now because of a leg injury. And our building is old and has no elevator, right?\nWoman: Oh, I see. The large meeting room is on the fourth floor, and there are only stairs.\nMan: Yes. At the hotel, the president can go from the entrance to the meeting room without leaving the wheelchair.\nWoman: I see, good call. I'll talk to the department manager about the cost.",
       "zhHant": "公司裡，女人和男人正在說話。\n男人為什麼改了會議的地點？\n女：佐藤，聽說你把下週跟客戶開會的地點改了？\n男：是的。本來預定在總公司的大會議室，但我決定改租車站前飯店的會議室。\n女：大會議室被其他部門搶走了嗎？\n男：不是，預約有確實訂到。\n女：那是人數增加，坐不下了嗎？\n男：也不是。大約二十個人，大會議室就很夠了。\n女：那是為什麼？在飯店的話也要花錢吧。\n男：是的。其實是客戶的社長也決定要來。\n女：意思是因為社長要來，所以選了比較氣派的地方？\n男：不，不是那樣的。聽說社長現在因為腳受傷，正在坐輪椅。我們的大樓很舊，又沒有電梯不是嗎？\n女：啊，原來如此。大會議室在四樓，只有樓梯嘛。\n男：是的。在飯店的話，從入口到會議室都可以坐著輪椅直接過去。\n女：原來如此，判斷得很好。費用的事我會跟部長說。"
@@ -209,6 +215,9 @@
     ],
     "options": ["{会場|かいじょう}が{狭|せま}いこと", "{講師|こうし}が{集|あつ}まらないこと", "{新入社員|しんにゅうしゃいん}が{自分|じぶん}で{考|かんが}えずに{発表|はっぴょう}すること", "{発表|はっぴょう}の{時間|じかん}が{足|た}りないこと"],
     "answer": 2,
+    "gloss": [
+      { "ja": "{新入社員|しんにゅうしゃいん}", "meaning": { "en": "new employee (a person who just joined a company)", "zhHant": "新進員工" } }
+    ],
     "translation": {
       "en": "At a company, a department manager and a female employee are talking about training for new employees.\nWhat is the manager most worried about?\nWoman: About the schedule for next month's new-employee training: is this all right?\nMan: Thanks. Yes, it's well done. This year there are twice as many people as last year. Is the venue OK?\nWoman: Yes. I've booked the largest room at the training center for three days.\nMan: Good. And the instructors?\nWoman: I asked the section chiefs of each department for one hour each, and all of them agreed.\nMan: Impressive. But what bothers me a little is the group presentations on the last day.\nWoman: Do you mean there isn't enough time?\nMan: No, I think the time is enough. It's not that. Last year we gave them the topic on the morning of the day, so they had no time to prepare, and most groups ended up just reading out what they'd looked up online.\nWoman: Oh, I didn't know that.\nMan: It's a training program, after all. If it doesn't give them a chance to think for themselves, there's no point. I'm worried the same thing will happen this year.\nWoman: In that case, how about giving them the topic on the first day and letting them prepare over the three days?\nMan: Yes, that's good. Then could you put some time for explaining it at the end of the first day?\nWoman: Certainly.",
       "zhHant": "公司裡，部長和女職員正在談新進員工的研習。\n部長最擔心的是什麼？\n女：部長，下個月新進員工研習的行程，這樣可以嗎？\n男：謝謝。嗯，做得很好。今年人數是去年的兩倍，場地沒問題嗎？\n女：是的。我已經訂下研習中心最大的房間三天。\n男：這樣啊。講師呢？\n女：我請各部門的課長各講一個小時，大家都答應了。\n男：真不愧是妳。不過，我有點在意的是最後一天的分組報告。\n女：您是說時間不夠嗎？\n男：不，時間我覺得這樣就夠了。不是那個問題。去年我們當天早上才公布題目，結果大家沒時間準備，大部分的組都只是把在網路上查到的東西照著唸而已。\n女：啊，原來是這樣。\n男：難得的研習，如果不能成為讓他們自己思考的機會，那就沒有意義了吧。我擔心今年會不會又變成那樣。\n女：那麼，第一天就公布題目，讓他們花三天準備，您覺得怎麼樣？\n男：嗯，這樣很好。那可以在第一天的最後排一段說明的時間嗎？\n女：好的。"
@@ -239,6 +248,9 @@
     ],
     "options": ["{工事|こうじ}で{公園|こうえん}の{一部|いちぶ}が{使|つか}えないから", "{台風|たいふう}が{多|おお}い{時期|じき}だから", "{手伝|てつだ}う{人|ひと}が{集|あつ}まらないから", "ボランティアの{予定|よてい}が{合|あ}わないから"],
     "answer": 0,
+    "gloss": [
+      { "ja": "ボランティア", "meaning": { "en": "volunteer", "zhHant": "志工" } }
+    ],
     "translation": {
       "en": "A woman and a man are talking about a local festival.\nWhy has the festival been postponed?\nWoman: Saito-san, have you heard? Next month's festival in the park has been postponed to the autumn.\nMan: What, really? Is it because it's the season with lots of typhoons?\nWoman: I thought so too, but apparently it has nothing to do with the weather.\nMan: Then maybe they couldn't get enough helpers. They say they're short of people every year, don't they?\nWoman: Actually, this year lots of university students signed up as volunteers. If anything, there are almost too many.\nMan: Huh. Then what's the problem?\nWoman: It seems construction work is starting around the pond in the park. Something about replacing the old fence.\nMan: Ah, that spot really was dangerous.\nWoman: Yes. While the work is going on, half the park can't be used, so apparently there won't be enough room to set up the stalls.\nMan: I see. Then it can't be helped. By autumn the work will probably be finished, too.\nWoman: Yes. It seems they'll have to ask the student volunteers about their autumn plans again too.",
       "zhHant": "女人和男人正在談鎮上的祭典。\n祭典為什麼延期了？\n女：齊藤先生，您聽說了嗎？下個月在公園辦的祭典，聽說延到秋天了。\n男：咦，是這樣嗎？該不會是因為那是颱風多的時期吧？\n女：我也是這麼想，不過聽說跟天氣沒有關係。\n男：那是找不到來幫忙的人嗎？每年都說人手不夠，對吧？\n女：其實今年有很多大學生報名當志工，反而多到有點太多了。\n男：喔？那問題出在哪裡呢？\n女：聽說公園的池塘周圍要開始施工。好像是要把舊的圍欄換新。\n男：啊，那裡確實很危險。\n女：對啊。施工期間公園有一半不能用，所以擺攤的地方會不夠。\n男：原來如此。那也沒辦法了。到了秋天，工程應該也結束了吧。\n女：對。好像還得再問一次志工學生們秋天的時間。"

@@ -4,7 +4,7 @@
     "format": "task",
     "title": { "en": "Preparing a product presentation", "zhHant": "籌備新商品說明會" },
     "setup": "{会社|かいしゃ}で{部長|ぶちょう}と{男|おとこ}の{社員|しゃいん}が{話|はな}しています。",
-    "question": "{男|おとこ}の{社員|しゃいん}はこのあとまず{何|なに}をしますか。",
+    "question": "{男|おとこ}の{人|ひと}はこのあとまず{何|なに}をしますか。",
     "script": [
       { "speaker": "F", "ja": "{中村|なかむら}さん、{来月|らいげつ}の{新商品|しんしょうひん}の{説明会|せつめいかい}の{件|けん}なんだけど、{準備|じゅんび}はどこまで{進|すす}んでる？" },
       { "speaker": "M", "ja": "はい。{会場|かいじょう}はもう{押|お}さえてあります。あとは{取引先|とりひきさき}に{案内状|あんないじょう}を{送|おく}るだけです。" },
@@ -51,8 +51,11 @@
       { "speaker": "M", "ja": "{質問|しつもん}を{考|かんが}えるのは、{計画書|けいかくしょ}がまとまってからにしましょう。" },
       { "speaker": "F", "ja": "はい。じゃあ、これから{図書館|としょかん}に{行|い}って{申|もう}し{込|こ}んできます。" }
     ],
-    "options": ["{図書館|としょかん}の{講習会|こうしゅうかい}に{申|もう}し{込|こ}む", "{借|か}りた{本|ほん}を{読|よ}む", "{計画書|けいかくしょ}を{書|か}き{直|なお}す", "アンケートの{質問|しつもん}を{考|かんが}える"],
+    "options": ["{図書館|としょかん}の{講習会|こうしゅうかい}に{申|もう}し{込|こ}む", "{借|か}りた{本|ほん}を{読|よ}む", "{計画書|けいかくしょ}をもう{一度|いちど}{書|か}く", "アンケートの{質問|しつもん}を{考|かんが}える"],
     "answer": 0,
+    "gloss": [
+      { "ja": "{講習会|こうしゅうかい}", "meaning": { "en": "workshop, short training session", "zhHant": "講習會、研習會" } }
+    ],
     "translation": {
       "en": "At a university, a professor and a female student are talking.\nWhat will the student do first?\nWoman: Professor, have you had a chance to read my research plan for my graduation thesis?\nMan: Ah, yes, I read it. I think the topic is interesting. Why young people have stopped reading newspapers, wasn't it?\nWoman: Yes. I'm thinking of giving students a questionnaire starting next week.\nMan: Hmm. Before the questionnaire, you should look properly into what research has already been done. Your plan said hardly anything about that.\nWoman: I'm sorry. I've borrowed a few books from the library that look relevant, but I haven't managed to read them yet.\nMan: Books are fine too, but for this topic you should really read recent papers. You can find them in the university database.\nWoman: A database? I've never used one...\nMan: The library runs workshops on how to use it. Every Thursday, I think. I believe you have to sign up by the day before, though.\nWoman: Thursday, that's tomorrow.\nMan: Then you'd better sign up today. Once you've collected and read the papers, please rewrite your plan.\nWoman: All right. What should I do about the questionnaire?\nMan: Let's leave writing the questions until your plan has come together.\nWoman: Yes. Then I'll go to the library now and sign up.",
       "zhHant": "大學裡，教授和女學生正在說話。\n女學生接下來首先要做什麼？\n女：老師，我的畢業論文研究計畫書，您看過了嗎？\n男：啊，看過了。我覺得題目很有意思。是年輕人不再看報紙的原因，對吧？\n女：是的。我打算從下週開始對學生做問卷調查。\n男：嗯……在做問卷之前，最好先好好調查一下到目前為止有哪些相關研究。計畫書裡幾乎沒有寫到這部分。\n女：對不起。我在圖書館借了幾本好像有關的書，可是還沒讀完。\n男：看書也可以，不過這個題目反而應該讀最近的論文。在學校的資料庫就能找到。\n女：資料庫嗎？我沒用過……\n男：圖書館有開教人怎麼使用的講習會。好像是每週四吧。我記得要在前一天之前報名。\n女：週四的話，就是明天了。\n男：那今天之內先報名比較好。等妳把論文找齊、讀完之後，再重寫計畫書。\n女：知道了。那問卷要怎麼辦呢？\n男：問題等計畫書整理好之後再想吧。\n女：好的。那我現在就去圖書館報名。"
@@ -117,6 +120,10 @@
     ],
     "options": ["この{窓口|まどぐち}で{申込書|もうしこみしょ}を{書|か}く", "{北口|きたぐち}の{駐輪場|ちゅうりんじょう}の{事務所|じむしょ}に{行|い}く", "{駅前|えきまえ}の{駐輪場|ちゅうりんじょう}の{順番|じゅんばん}を{待|ま}つ", "{家|いえ}に{免許証|めんきょしょう}を{取|と}りに{帰|かえ}る"],
     "answer": 1,
+    "gloss": [
+      { "ja": "{申込書|もうしこみしょ}", "meaning": { "en": "application form", "zhHant": "申請表" } },
+      { "ja": "{駐輪場|ちゅうりんじょう}", "meaning": { "en": "bicycle parking lot", "zhHant": "腳踏車停車場" } }
+    ],
     "translation": {
       "en": "At a city office, a man and a staff member are talking.\nWhat will the man do first?\nMan: Excuse me, I'd like to use the bicycle parking in front of the station every month. Is this the right place to apply?\nWoman: Yes, we handle that here. The bicycle parking in front of the station, right? Have you already filled in an application form?\nMan: No, not yet.\nWoman: Then please fill this in. Also, do you have something that shows your address, such as a driver's license?\nMan: I have my driver's license.\nWoman: Thank you. Oh, but I'm sorry. The lot in front of the station is full at the moment, and there's a waiting list. Even if you apply now, we can't promise when you'll be able to use it.\nMan: What, really? That's a problem. I use it every day to get to work.\nWoman: The lot at the north exit still has room. It's about a five-minute walk to the station, though.\nMan: Five minutes... Well, that's not too bad. Then I'll take that one. Should I fill in this form?\nWoman: Actually, the north exit lot is run by a private company, so you apply directly at the lot's management office, not here.\nMan: Oh, so not here. Do I pay the fee there too?\nWoman: Yes. They have application forms at the office too, so you only need to bring your driver's license.\nMan: I see. Then I'll go there now.",
       "zhHant": "市公所裡，男人和承辦人員正在說話。\n男人接下來首先要做什麼？\n男：不好意思，我想每個月使用車站前的腳踏車停車場，請問是在這裡申請嗎？\n女：是的，這裡受理。是車站前的停車場對吧？申請書已經填好了嗎？\n男：不，還沒。\n女：那請填寫這張。另外，您有帶可以確認住址的證件，例如駕照嗎？\n男：駕照的話有。\n女：謝謝。啊，不過很抱歉，車站前的停車場現在已經滿了，要排隊等候。就算現在申請，也沒辦法保證什麼時候能開始使用。\n男：咦，是這樣嗎？真傷腦筋。我每天通勤都要用。\n女：北口的停車場的話，還有空位。不過走到車站大約要五分鐘。\n男：五分鐘啊……嗯，這樣的話還可以。那我選那邊。填這張申請書就可以了嗎？\n女：其實北口那邊是由民間公司管理的，所以不是在這裡，而是要直接到停車場的管理處申請。\n男：啊，不是這裡啊。費用也是在那裡付嗎？\n女：是的。申請書管理處也有，所以只要帶駕照去就可以了。\n男：我知道了。那我現在就過去看看。"
@@ -149,6 +156,11 @@
     ],
     "options": ["キャンパスにポスターを{貼|は}る", "{事務室|じむしつ}に{届|とど}けの{紙|かみ}をもらいに{行|い}く", "{返事|へんじ}のない{人|ひと}に{連絡|れんらく}する", "{先生|せんせい}にサインをもらいに{行|い}く"],
     "answer": 3,
+    "gloss": [
+      { "ja": "ポスター", "meaning": { "en": "poster", "zhHant": "海報" } },
+      { "ja": "{事務室|じむしつ}", "meaning": { "en": "office (the administrative office of a school)", "zhHant": "辦公室、行政辦公室" } },
+      { "ja": "{届|とど}け", "meaning": { "en": "a notification form submitted to an office", "zhHant": "申報書、登記表" } }
+    ],
     "translation": {
       "en": "At a university, a male student who leads a club and a female student are talking.\nWhat will the female student do first?\nMan: Suzuki-san, how far along are the preparations for the school festival?\nWoman: The posters were finished yesterday, so I'm planning to go and put them up around campus today.\nMan: Oh, that's quick. Thanks. And what about shopping for the yakisoba ingredients?\nWoman: The first-year students are going to do that the day before.\nMan: OK. And about the duty roster: we still don't have everyone's availability.\nWoman: Right, three people still haven't replied. I'll contact them again tonight.\nMan: That helps. Oh, by the way, did you already hand in the form we have to give the university when we use fire?\nWoman: What? Weren't you supposed to hand that in?\nMan: No, I was doing the application for our spot... Oh no, the deadline for that is five o'clock today.\nWoman: What? Then I'll leave the posters for later and go to the office first. We can get the form at the office, right?\nMan: Yes. But I picked one up the other day, and it's right here. Only, before we hand it in, it needs the signature of the professor in charge of our club, so could you take care of that first?\nWoman: All right. The professor should be in the office today, so I'll take this and go.\nMan: Sorry, thanks. I'll contact the three who haven't replied for you.",
       "zhHant": "大學裡，社團社長（男學生）和女學生正在說話。\n女學生接下來首先要做什麼？\n男：鈴木，校慶的準備進行到哪裡了？\n女：海報昨天做好了，所以我打算今天去校園裡張貼。\n男：喔，好快。謝謝。那炒麵的材料採買呢？\n女：那個已經說好由一年級的學弟妹在前一天去買。\n男：這樣啊。還有，值班表的部分，大家方便的時間還沒到齊耶。\n女：對，還有三個人沒回覆。我今晚再聯絡一次看看。\n男：幫了大忙。啊，對了，用火的時候要交給學校的申請表，妳已經交了嗎？\n女：咦，那個不是社長要交的嗎？\n男：不是，我負責的是場地申請……糟了，那個截止時間是今天五點耶。\n女：咦？那海報先擺著，我先去辦公室。申請表可以在辦公室拿到吧？\n男：嗯。不過表格我前幾天已經拿回來了，就在這裡。只是交出去之前需要社團指導老師的簽名，可以麻煩妳先去處理那個嗎？\n女：知道了。老師今天應該在研究室，我拿這個過去。\n男：抱歉，麻煩妳了。那三個沒回覆的人，我來幫妳聯絡。"

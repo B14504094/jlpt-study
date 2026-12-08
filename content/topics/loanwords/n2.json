@@ -108,7 +108,7 @@
       "quiz": [
         {
           "id": "n2-q-loanwords-01",
-          "ja": "お{客様|きゃくさま}の（　）に{応|こた}えるために、{新|あたら}しいサービスを{始|はじ}めた。",
+          "ja": "お{客|きゃく}さんの（　）に{応|こた}えるために、{新|あたら}しいサービスを{始|はじ}めた。",
           "options": ["ニーズ", "スキル", "ノウハウ", "マニュアル"],
           "answer": 0,
           "translation": {
@@ -239,7 +239,7 @@
       "quiz": [
         {
           "id": "n2-q-loanwords-04",
-          "ja": "{来週|らいしゅう}{伺|うかが}いたいので、{取引先|とりひきさき}に{電話|でんわ}して（　）を{取|と}った。",
+          "ja": "{来週|らいしゅう}{伺|うかが}いたいので、お{客|きゃく}さんに{電話|でんわ}して（　）を{取|と}った。",
           "options": ["アポ", "リストラ", "ドタキャン", "マスコミ"],
           "answer": 0,
           "translation": {
@@ -378,12 +378,12 @@
       "quiz": [
         {
           "id": "n2-q-loanwords-07",
-          "ja": "{社員|しゃいん}が{十人|じゅうにん}ほどの{小|ちい}さな{会社|かいしゃ}で、{家族|かぞく}のように（　）な{雰囲気|ふんいき}です。",
+          "ja": "{働|はたら}く{人|ひと}が{十人|じゅうにん}ほどの{小|ちい}さな{会社|かいしゃ}で、{家族|かぞく}のように（　）な{雰囲気|ふんいき}です。",
           "options": ["アットホーム", "シビア", "ドライ", "センス"],
           "answer": 0,
           "translation": {
             "en": "It's a small company of about ten people, with a warm, family-like atmosphere.",
-            "zhHant": "這是一家只有十名左右員工的小公司，氣氛像家人一樣溫馨。"
+            "zhHant": "這是一家只有十個人左右在工作的小公司，氣氛像家人一樣溫馨。"
           },
           "explain": {
             "en": "\"Like a family\" calls for a warm, friendly atmosphere: アットホームな{雰囲気|ふんいき}. シビア (harsh) and ドライ (unsentimental) are the opposite of family-like, and センス is a noun that cannot take な.",
@@ -410,16 +410,16 @@
         },
         {
           "id": "n2-q-loanwords-09",
-          "ja": "{毎日|まいにち}{残業|ざんぎょう}があって、{週末|しゅうまつ}も{出勤|しゅっきん}する（　）な{仕事|しごと}だ。",
+          "ja": "{毎日|まいにち}{夜|よる}{遅|おそ}くまで{働|はたら}いて、{週末|しゅうまつ}も{出勤|しゅっきん}する（　）な{仕事|しごと}だ。",
           "options": ["ハード", "アットホーム", "センス", "ムード"],
           "answer": 0,
           "translation": {
-            "en": "It's a tough job, with overtime every day and work at weekends too.",
-            "zhHant": "這份工作每天都要加班，週末也要上班，非常操。"
+            "en": "It's a tough job, working until late every night and on weekends too.",
+            "zhHant": "這份工作每天都要工作到很晚，週末也要上班，非常操。"
           },
           "explain": {
-            "en": "Overtime every day and weekend work make a demanding job: ハードな{仕事|しごと}. アットホーム describes a warm atmosphere, not a heavy workload, and センス and ムード are nouns that cannot take な.",
-            "zhHant": "每天加班、週末也上班，就是很操的「ハードな{仕事|しごと}」。「アットホーム」是形容溫馨的氣氛，不是工作量大；「センス」和「ムード」是名詞，不能接「な」。"
+            "en": "Working late every night and on weekends make a demanding job: ハードな{仕事|しごと}. アットホーム describes a warm atmosphere, not a heavy workload, and センス and ムード are nouns that cannot take な.",
+            "zhHant": "每天工作到很晚、週末也上班，就是很操的「ハードな{仕事|しごと}」。「アットホーム」是形容溫馨的氣氛，不是工作量大；「センス」和「ムード」是名詞，不能接「な」。"
           }
         }
       ]
@@ -619,16 +619,16 @@
         },
         {
           "id": "n2-q-loanwords-13",
-          "ja": "{営業部|えいぎょうぶ}では、{毎月|まいつき}の（　）を{達成|たっせい}しないと{上司|じょうし}に{叱|しか}られる。",
+          "ja": "{営業部|えいぎょうぶ}では、{毎月|まいつき}の（　）に{届|とど}かないと{上司|じょうし}に{叱|しか}られる。",
           "options": ["ノルマ", "テーマ", "カルテ", "ウイルス"],
           "answer": 0,
           "translation": {
             "en": "In the sales department, if you don't reach your monthly quota, the boss tells you off.",
-            "zhHant": "在業務部，要是沒達成每個月的業績目標，就會被上司罵。"
+            "zhHant": "在業務部，要是達不到每個月的業績目標，就會被上司罵。"
           },
           "explain": {
-            "en": "A target you must reach every month is a ノルマ, from Russian, and it goes with {達成|たっせい}する. A テーマ is a topic, a カルテ a medical record and a ウイルス a virus; none of them is something you achieve.",
-            "zhHant": "每個月必須達成的目標是「ノルマ」，來自俄語，和「{達成|たっせい}する」搭配。「テーマ」是主題，「カルテ」是病歷，「ウイルス」是病毒，都不是可以『達成』的東西。"
+            "en": "A target you must reach every month is a ノルマ, from Russian, and falling short of it is ノルマに{届|とど}かない. A テーマ is a topic, a カルテ a medical record and a ウイルス a virus; none of them is something you have to reach.",
+            "zhHant": "每個月必須達到的目標是「ノルマ」，來自俄語，達不到就是「ノルマに{届|とど}かない」。「テーマ」是主題，「カルテ」是病歷，「ウイルス」是病毒，都不是需要『達到』的東西。"
           }
         },
         {

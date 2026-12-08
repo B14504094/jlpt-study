@@ -361,21 +361,21 @@
       },
       {
         "kind": "form",
-        "ja": "お忘れ物は、駅の事務室（　）お預かりしております。",
-        "furigana": "お{忘|わす}れ{物|もの}は、{駅|えき}の{事務室|じむしつ}（　）お{預|あず}かりしております。",
+        "ja": "お忘れ物は、駅の窓口（　）お預かりしております。",
+        "furigana": "お{忘|わす}れ{物|もの}は、{駅|えき}の{窓口|まどぐち}（　）お{預|あず}かりしております。",
         "options": ["に{対|たい}して", "にて", "にとって", "に{関|かん}して"],
         "answer": 1,
-        "en": "Lost items are being kept at the station office.",
-        "zhHant": "遺失物品由車站辦公室代為保管。"
+        "en": "Lost items are being kept at the station counter.",
+        "zhHant": "遺失物品由車站櫃檯代為保管。"
       }
     ],
     "order": [
       {
         "prefix": "{結果|けっか}は、{後日|ごじつ}",
-        "pieces": ["{当社|とうしゃ}の", "ホームページ", "にて", "お{知|し}らせ"],
+        "pieces": ["{会社|かいしゃ}の", "ホームページ", "にて", "お{知|し}らせ"],
         "suffix": "いたします。",
-        "en": "We will announce the results on our website at a later date.",
-        "zhHant": "結果將於日後在本公司官網公布。"
+        "en": "We will announce the results on our company website at a later date.",
+        "zhHant": "結果將於日後在公司官網公布。"
       }
     ]
   },

@@ -437,12 +437,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "こんなにまずい料理に三千円も（　）くらいなら、家で作ったほうがましだ。",
-        "furigana": "こんなにまずい{料理|りょうり}に{三千円|さんぜんえん}も（　）くらいなら、{家|いえ}で{作|つく}ったほうがましだ。",
+        "ja": "こんなにまずい料理に三千円も（　）くらいなら、家で作ったほうがずっといい。",
+        "furigana": "こんなにまずい{料理|りょうり}に{三千円|さんぜんえん}も（　）くらいなら、{家|いえ}で{作|つく}ったほうがずっといい。",
         "options": ["{払|はら}う", "{払|はら}った", "{払|はら}って", "{払|はら}わない"],
         "answer": 0,
-        "en": "Rather than pay 3,000 yen for food this bad, I'd be better off cooking at home.",
-        "zhHant": "與其花三千日圓吃這麼難吃的菜，還不如在家自己煮。"
+        "en": "Rather than pay 3,000 yen for food this bad, it would be much better to cook at home.",
+        "zhHant": "與其花三千日圓吃這麼難吃的菜，在家自己煮好多了。"
       },
       {
         "kind": "form",
@@ -522,12 +522,12 @@
       },
       {
         "kind": "form",
-        "ja": "外食した（　）、その分のお金を毎回貯金箱に入れている。",
-        "furigana": "{外食|がいしょく}した（　）、その{分|ぶん}のお{金|かね}を{毎回|まいかい}{貯金箱|ちょきんばこ}に{入|い}れている。",
+        "ja": "レストランで食べた（　）、その分のお金を毎回貯金箱に入れている。",
+        "furigana": "レストランで{食|た}べた（　）、その{分|ぶん}のお{金|かね}を{毎回|まいかい}{貯金箱|ちょきんばこ}に{入|い}れている。",
         "options": ["ばかりに", "とたんに", "つもりで", "うちに"],
         "answer": 2,
-        "en": "Each time, I pretend I've eaten out and put that amount of money in my piggy bank.",
-        "zhHant": "我每次都當作自己去外面吃過了，把那筆錢放進存錢筒。"
+        "en": "Each time, I pretend I've eaten at a restaurant and put that amount of money in my piggy bank.",
+        "zhHant": "我每次都當作自己去餐廳吃過了，把那筆錢放進存錢筒。"
       }
     ],
     "order": [

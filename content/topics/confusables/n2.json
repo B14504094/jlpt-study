@@ -232,7 +232,7 @@
       "quiz": [
         {
           "id": "n2-q-confusables-05",
-          "ja": "{最近|さいきん}は{政治|せいじ}に（　）な{若者|わかもの}が{増|ふ}えていると{言|い}われる。",
+          "ja": "{最近|さいきん}は{政治|せいじ}に（　）な{若|わか}い{人|ひと}が{増|ふ}えていると{言|い}われる。",
           "options": ["{無関心|むかんしん}", "{不用心|ぶようじん}", "{不注意|ふちゅうい}"],
           "answer": 0,
           "translation": {
@@ -338,12 +338,12 @@
       "quiz": [
         {
           "id": "n2-q-confusables-08",
-          "ja": "この{講座|こうざ}は{初心者|しょしんしゃ}を（　）にしています。",
+          "ja": "この{授業|じゅぎょう}は{学生|がくせい}を（　）にしています。",
           "options": ["{対象|たいしょう}", "{対照|たいしょう}", "{対称|たいしょう}"],
           "answer": 0,
-          "translation": { "en": "This course is aimed at beginners.", "zhHant": "這個課程是以初學者為對象。" },
+          "translation": { "en": "This class is aimed at students.", "zhHant": "這門課是以學生為對象。" },
           "explain": {
-            "en": "The people a course is aimed at are its {対象|たいしょう}: 〜を{対象|たいしょう}にする. {対照|たいしょう} is a contrast and {対称|たいしょう} is symmetry; neither can describe who a course is for.",
+            "en": "The people a class is aimed at are its {対象|たいしょう}: 〜を{対象|たいしょう}にする. {対照|たいしょう} is a contrast and {対称|たいしょう} is symmetry; neither can describe who a class is for.",
             "zhHant": "課程針對的人就是「{対象|たいしょう}」：「〜を{対象|たいしょう}にする」。「{対照|たいしょう}」是對比，「{対称|たいしょう}」是對稱，都不能表示課程是為誰開的。"
           }
         },
@@ -453,7 +453,7 @@
       "quiz": [
         {
           "id": "n2-q-confusables-12",
-          "ja": "{来月|らいげつ}のダイヤ（　）で、{終電|しゅうでん}が{今|いま}より{遅|おそ}くなるそうだ。",
+          "ja": "{来月|らいげつ}のダイヤ（　）で、{最終|さいしゅう}{電車|でんしゃ}が{今|いま}より{遅|おそ}くなるそうだ。",
           "options": ["{改正|かいせい}", "{改善|かいぜん}", "{改良|かいりょう}"],
           "answer": 0,
           "translation": {
@@ -481,12 +481,12 @@
         },
         {
           "id": "n2-q-confusables-14",
-          "ja": "{作|つく}った{文書|ぶんしょ}は、{忘|わす}れずに（　）してからパソコンの{電源|でんげん}を{切|き}ってください。",
+          "ja": "{作|つく}った{資料|しりょう}は、{忘|わす}れずに（　）してからパソコンを{閉|と}じてください。",
           "options": ["{保存|ほぞん}", "{保管|ほかん}"],
           "answer": 0,
           "translation": {
-            "en": "Please don't forget to save the document you made before you turn off the computer.",
-            "zhHant": "做好的文件請記得先存檔，再關掉電腦電源。"
+            "en": "Please don't forget to save the materials you made before you close the computer.",
+            "zhHant": "做好的資料請記得先存檔，再把電腦關上。"
           },
           "explain": {
             "en": "Saving a file on a computer is always {保存|ほぞん}. {保管|ほかん} is keeping a physical object safe in a place, such as papers in a safe or luggage at reception.",

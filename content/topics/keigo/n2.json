@@ -172,7 +172,7 @@
         },
         {
           "id": "n2-q-keigo-06",
-          "ja": "お{誘|さそ}いいただき、ありがとうございます。（　）、その{日|ひ}は{出張|しゅっちょう}が{入|はい}っておりまして…。",
+          "ja": "ご{招待|しょうたい}いただき、ありがとうございます。（　）、その{日|ひ}は{出張|しゅっちょう}が{入|はい}っておりまして…。",
           "options": ["せっかくですが", "お{手数|てすう}ですが", "{差|さ}し{支|つか}えなければ", "{失礼|しつれい}ですが"],
           "answer": 0,
           "translation": { "en": "Thank you for inviting me. It's very kind of you, but I have a business trip that day…", "zhHant": "謝謝您的邀請。難得您邀我，可是那天我要出差……" },
@@ -235,16 +235,16 @@
       "quiz": [
         {
           "id": "n2-q-keigo-08",
-          "ask": { "en": "A waiter brings your pasta. Which is the standard keigo?", "zhHant": "服務生送上義大利麵。哪一句是標準的敬語？" },
+          "ask": { "en": "A waiter brings your coffee. Which is the standard keigo?", "zhHant": "服務生送上咖啡。哪一句是標準的敬語？" },
           "options": [
-            "お{待|ま}たせいたしました。パスタでございます。",
-            "お{待|ま}たせいたしました。パスタになります。",
-            "お{待|ま}たせいたしました。パスタのほうになります。"
+            "お{待|ま}たせいたしました。コーヒーでございます。",
+            "お{待|ま}たせいたしました。コーヒーになります。",
+            "お{待|ま}たせいたしました。コーヒーのほうになります。"
           ],
           "answer": 0,
           "explain": {
-            "en": "でございます is the very polite です, which is all the waiter needs. になります (\"becomes\") and のほうになります are the typical part-timer keigo that guides mark as wrong: nothing is becoming pasta, and there is no other side to compare.",
-            "zhHant": "「でございます」是非常有禮貌的「です」，服務生這樣說就對了。「になります」（變成）和「のほうになります」是典型被指南列為錯誤的打工敬語：並沒有東西變成義大利麵，也沒有其他可比較的選項。"
+            "en": "でございます is the very polite です, which is all the waiter needs. になります (\"becomes\") and のほうになります are the typical part-timer keigo that guides mark as wrong: nothing is becoming coffee, and there is no other side to compare.",
+            "zhHant": "「でございます」是非常有禮貌的「です」，服務生這樣說就對了。「になります」（變成）和「のほうになります」是典型被指南列為錯誤的打工敬語：並沒有東西變成咖啡，也沒有其他可比較的選項。"
           }
         },
         {

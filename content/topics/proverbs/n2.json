@@ -107,7 +107,7 @@
       "quiz": [
         {
           "id": "n2-q-proverbs-01",
-          "ja": "{仕事|しごと}を{二|ふた}つ{同時|どうじ}に{引|ひ}き{受|う}けて、どちらも{中途半端|ちゅうとはんぱ}になってしまいました。まさに（　）です。",
+          "ja": "{仕事|しごと}を{二|ふた}つ{同時|どうじ}に{引|ひ}き{受|う}けて、どちらもうまくできませんでした。まさに（　）です。",
           "options": [
             "{二兎|にと}を{追|お}う{者|もの}は{一兎|いっと}をも{得|え}ず",
             "{転|ころ}ばぬ{先|さき}の{杖|つえ}",
@@ -116,8 +116,8 @@
           ],
           "answer": 0,
           "translation": {
-            "en": "I took on two jobs at once, and both ended up half-done. It's exactly what they say about chasing two rabbits.",
-            "zhHant": "同時接了兩份工作，結果兩邊都做得不上不下。真是貪多嚼不爛。"
+            "en": "I took on two jobs at once, and I couldn't do either well. It's exactly what they say about chasing two rabbits.",
+            "zhHant": "同時接了兩份工作，結果兩邊都沒做好。真是貪多嚼不爛。"
           },
           "explain": {
             "en": "Trying to do two things and finishing neither is {二兎|にと}を{追|お}う{者|もの}は{一兎|いっと}をも{得|え}ず. {転|ころ}ばぬ{先|さき}の{杖|つえ} praises taking precautions, {捕|と}らぬ{狸|たぬき}の{皮算用|かわざんよう} is counting on profit you do not have, and {絵|え}に{描|か}いた{餅|もち} is a plan that cannot be carried out; here the work was actually done, just badly.",
@@ -878,7 +878,7 @@
         },
         {
           "id": "n2-q-proverbs-14",
-          "ja": "{全部|ぜんぶ}{自分|じぶん}でやろうとして{失敗|しっぱい}し、{結局|けっきょく}{専門|せんもん}の{業者|ぎょうしゃ}に{頼|たの}んだ。（　）とはよく{言|い}ったものだ。",
+          "ja": "{全部|ぜんぶ}{自分|じぶん}でやろうとして{失敗|しっぱい}し、{結局|けっきょく}{専門家|せんもんか}に{頼|たの}んだ。（　）とはよく{言|い}ったものだ。",
           "options": [
             "{餅|もち}は{餅屋|もちや}",
             "{鬼|おに}に{金棒|かなぼう}",
@@ -887,8 +887,8 @@
           ],
           "answer": 0,
           "translation": {
-            "en": "I tried to do it all myself, failed, and in the end hired a specialist firm. How true it is that you should leave rice cakes to the rice-cake shop.",
-            "zhHant": "我想全部自己來，結果失敗了，最後還是請了專業的業者。『專業的事交給專家』這句話說得真好。"
+            "en": "I tried to do it all myself, failed, and in the end asked a specialist. How true it is that you should leave rice cakes to the rice-cake shop.",
+            "zhHant": "我想全部自己來，結果失敗了，最後還是請了專家幫忙。『專業的事交給專家』這句話說得真好。"
           },
           "explain": {
             "en": "〜とはよく{言|い}ったものだ follows an experience that proves the saying, and failing on your own before calling in professionals proves {餅|もち}は{餅屋|もちや}. {鬼|おに}に{金棒|かなぼう} is someone strong getting stronger, {噂|うわさ}をすれば{影|かげ}がさす is someone appearing when you talk about them, and {残|のこ}り{物|もの}には{福|ふく}がある is about choosing last.",
