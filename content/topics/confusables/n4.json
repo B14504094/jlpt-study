@@ -316,13 +316,13 @@
           "options": [
             "{電車|でんしゃ}が{駅|えき}に{届|とど}きました。",
             "{母|はは}が{空港|くうこう}に{届|とど}きました。",
-            "{注文|ちゅうもん}した{本|ほん}が{届|とど}きました。",
+            "{友達|ともだち}が{送|おく}った{本|ほん}が{届|とど}きました。",
             "{田中|たなか}さんが{手紙|てがみ}に{会|あ}いました。"
           ],
           "answer": 2,
           "explain": {
-            "en": "{届|とど}く is for things that are delivered, such as a book you ordered. Trains and people {着|つ}く: {電車|でんしゃ}が{駅|えき}に{着|つ}く, {母|はは}が{空港|くうこう}に{着|つ}く. You can only {会|あ}う a person, not a letter.",
-            "zhHant": "「{届|とど}く」用在送達的東西，例如訂購的書。電車和人抵達要用「{着|つ}く」：「{電車|でんしゃ}が{駅|えき}に{着|つ}く」「{母|はは}が{空港|くうこう}に{着|つ}く」。「{会|あ}う」的對象只能是人，不能是信。"
+            "en": "{届|とど}く is for things that are delivered, such as a book a friend sent you. Trains and people {着|つ}く: {電車|でんしゃ}が{駅|えき}に{着|つ}く, {母|はは}が{空港|くうこう}に{着|つ}く. You can only {会|あ}う a person, not a letter.",
+            "zhHant": "「{届|とど}く」用在送達的東西，例如朋友寄來的書。電車和人抵達要用「{着|つ}く」：「{電車|でんしゃ}が{駅|えき}に{着|つ}く」「{母|はは}が{空港|くうこう}に{着|つ}く」。「{会|あ}う」的對象只能是人，不能是信。"
           }
         }
       ]
@@ -399,13 +399,13 @@
       "quiz": [
         {
           "id": "n4-q-confusables-10",
-          "ja": "{隣|となり}の{部屋|へや}から{子供|こども}の{泣|な}き{声|ごえ}が（　）。",
+          "ja": "{隣|となり}の{部屋|へや}から{子供|こども}の{声|こえ}が（　）。",
           "options": ["{聞|き}けます", "{聞|き}きます", "{聞|き}こえます", "{聞|き}かせます"],
           "answer": 2,
-          "translation": { "en": "I can hear a child crying in the next room.", "zhHant": "聽得到隔壁房間傳來小孩的哭聲。" },
+          "translation": { "en": "I can hear a child's voice from the next room.", "zhHant": "聽得到隔壁房間傳來小孩的聲音。" },
           "explain": {
-            "en": "The crying reaches your ears whether you want it to or not, so use {聞|き}こえる. {聞|き}ける means you are able to listen because there is a chance or a way, which does not fit a sound you did not choose to hear.",
-            "zhHant": "哭聲是自然傳進耳朵的，不管你想不想聽，所以用「{聞|き}こえる」。「{聞|き}ける」是因為有機會或方法而能聽，不適合用在自己並沒有選擇要聽的聲音。"
+            "en": "The voice reaches your ears whether you want it to or not, so use {聞|き}こえる. {聞|き}ける means you are able to listen because there is a chance or a way, which does not fit a sound you did not choose to hear.",
+            "zhHant": "聲音是自然傳進耳朵的，不管你想不想聽，所以用「{聞|き}こえる」。「{聞|き}ける」是因為有機會或方法而能聽，不適合用在自己並沒有選擇要聽的聲音。"
           }
         },
         {

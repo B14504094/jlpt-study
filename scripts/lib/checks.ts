@@ -764,6 +764,15 @@ export function listeningProblems(it: ListeningItem, level: Level): string[] {
   it.options.forEach((o, i) => out.push(...jaProblems(`options[${i}]`, o)))
   out.push(...distinct('options', it.options))
   if (it.answer >= it.options.length) out.push('answer is not one of the options')
+  if (it.gloss) {
+    if (!['N3', 'N2', 'N1'].includes(level)) out.push(`gloss: ${level} listening uses only taught words; a gloss is for N3–N1`)
+    const heard = stripFurigana([it.setup ?? '', it.question ?? '', ...it.script.map((l) => l.ja), ...it.options].join(''))
+    it.gloss.forEach((g, i) => {
+      out.push(...jaProblems(`gloss[${i}].ja`, g.ja))
+      out.push(...localizedProblems(`gloss[${i}].meaning`, g.meaning))
+      if (!heard.includes(stripFurigana(g.ja))) out.push(`gloss[${i}]: ${stripFurigana(g.ja)} is not in the item as written (use the form that appears)`)
+    })
+  }
   const want = (cond: boolean, message: string) => {
     if (!cond) out.push(`${it.format}: ${message}`)
   }

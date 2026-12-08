@@ -163,9 +163,9 @@
       {
         "prefix": "わからない{言葉|ことば}は",
         "pieces": ["{辞書|じしょ}", "で", "{調|しら}べれ", "ば"],
-        "suffix": "すぐわかります。",
-        "en": "If you look up words you don't know in a dictionary, you'll understand them right away.",
-        "zhHant": "不懂的詞只要查字典，馬上就會明白。"
+        "suffix": "わかります。",
+        "en": "If you look up words you don't know in a dictionary, you'll understand them.",
+        "zhHant": "不懂的詞只要查字典，就會明白。"
       }
     ]
   },
@@ -218,21 +218,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "仕事が（　）、すぐ帰ります。",
-        "furigana": "{仕事|しごと}が（　）、すぐ{帰|かえ}ります。",
+        "ja": "仕事が（　）、まっすぐ帰ります。",
+        "furigana": "{仕事|しごと}が（　）、まっすぐ{帰|かえ}ります。",
         "options": ["{終|お}わるたら", "{終|お}わりたら", "{終|お}わったら", "{終|お}わてたら"],
         "answer": 2,
         "en": "When I finish work, I'll go straight home.",
-        "zhHant": "工作結束後我就馬上回家。"
+        "zhHant": "工作結束後我就直接回家。"
       },
       {
         "kind": "form",
-        "ja": "もし（　）、手伝ってください。",
-        "furigana": "もし（　）、{手伝|てつだ}ってください。",
+        "ja": "もし（　）、うちに来てください。",
+        "furigana": "もし（　）、うちに{来|き}てください。",
         "options": ["{暇|ひま}たら", "{暇|ひま}だったら", "{暇|ひま}なたら", "{暇|ひま}かったら"],
         "answer": 1,
-        "en": "If you're free, please help me.",
-        "zhHant": "如果你有空，請幫我一下。"
+        "en": "If you're free, please come to my place.",
+        "zhHant": "如果你有空，請來我家。"
       },
       {
         "kind": "form",
@@ -322,11 +322,11 @@
     ],
     "order": [
       {
-        "prefix": "{久|ひさ}しぶりに{高校|こうこう}の",
+        "prefix": "{久|ひさ}しぶりに{大学|だいがく}の",
         "pieces": ["{友|とも}だち", "に", "{電話|でんわ}し", "たら"],
         "suffix": "、もう{結婚|けっこん}していました。",
-        "en": "When I called a high school friend for the first time in ages, I found out she was already married.",
-        "zhHant": "我久違地打電話給高中同學，才知道她已經結婚了。"
+        "en": "When I called a friend from university for the first time in ages, I found out she was already married.",
+        "zhHant": "我久違地打電話給大學同學，才知道她已經結婚了。"
       }
     ]
   },
@@ -464,12 +464,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "（　）、毎日一時間ピアノを練習します。",
-        "furigana": "（　）、{毎日|まいにち}{一時間|いちじかん}ピアノを{練習|れんしゅう}します。",
+        "ja": "（　）、毎日一時間日本語を勉強します。",
+        "furigana": "（　）、{毎日|まいにち}{一時間|いちじかん}{日本語|にほんご}を{勉強|べんきょう}します。",
         "options": ["{忙|いそが}しいても", "{忙|いそが}しくても", "{忙|いそが}しでも", "{忙|いそが}しかっても"],
         "answer": 1,
-        "en": "Even when I'm busy, I practise the piano for an hour every day.",
-        "zhHant": "就算很忙，我每天也會練一個小時的鋼琴。"
+        "en": "Even when I'm busy, I study Japanese for an hour every day.",
+        "zhHant": "就算很忙，我每天也會花一個小時學日語。"
       },
       {
         "kind": "form",
@@ -567,12 +567,12 @@
       },
       {
         "kind": "particle",
-        "ja": "どこ（　）探しても、かぎが見つかりません。",
-        "furigana": "どこ（　）{探|さが}しても、かぎが{見|み}つかりません。",
+        "ja": "どこ（　）見ても、かぎがありません。",
+        "furigana": "どこ（　）{見|み}ても、かぎがありません。",
         "options": ["に", "が", "へ", "を"],
         "answer": 3,
-        "en": "No matter where I look, I can't find my keys.",
-        "zhHant": "不管找哪裡都找不到鑰匙。"
+        "en": "No matter where I look, my keys aren't there.",
+        "zhHant": "不管看哪裡，鑰匙都不在。"
       }
     ],
     "order": [

@@ -236,8 +236,8 @@
       },
       {
         "kind": "form",
-        "ja": "子どもは、なかなか薬を（　）としません。",
-        "furigana": "{子|こ}どもは、なかなか{薬|くすり}を（　）としません。",
+        "ja": "子どもは、どうしても薬を（　）としません。",
+        "furigana": "{子|こ}どもは、どうしても{薬|くすり}を（　）としません。",
         "options": ["{飲|の}んで", "{飲|の}み", "{飲|の}む", "{飲|の}もう"],
         "answer": 3,
         "en": "The child just won't take the medicine.",
@@ -246,11 +246,11 @@
     ],
     "order": [
       {
-        "prefix": "お{風呂|ふろ}に",
-        "pieces": ["{入|はい}ろう", "と", "した", "とき"],
-        "suffix": "、{友|とも}だちが{遊|あそ}びに{来|き}ました。",
-        "en": "Just as I was about to take a bath, a friend came over.",
-        "zhHant": "我正要洗澡的時候，朋友來找我玩。"
+        "prefix": "ご{飯|はん}を",
+        "pieces": ["{食|た}べよう", "と", "した", "とき"],
+        "suffix": "、{友|とも}だちが{来|き}ました。",
+        "en": "Just as I was about to eat, a friend came over.",
+        "zhHant": "我正要吃飯的時候，朋友來了。"
       }
     ]
   },
@@ -397,21 +397,21 @@
       },
       {
         "kind": "form",
-        "ja": "よく考えて、会社をやめる（　）にしました。",
-        "furigana": "よく{考|かんが}えて、{会社|かいしゃ}をやめる（　）にしました。",
+        "ja": "家族と話して、会社をやめる（　）にしました。",
+        "furigana": "{家族|かぞく}と{話|はな}して、{会社|かいしゃ}をやめる（　）にしました。",
         "options": ["の", "ため", "こと", "もの"],
         "answer": 2,
-        "en": "After thinking it over carefully, I decided to quit my job.",
-        "zhHant": "我仔細考慮之後，決定辭掉工作。"
+        "en": "After talking it over with my family, I decided to quit my job.",
+        "zhHant": "我和家人談過之後，決定辭掉工作。"
       },
       {
         "kind": "form",
-        "ja": "いろいろ考えましたが、旅行には行かないことに（　）。",
-        "furigana": "いろいろ{考|かんが}えましたが、{旅行|りょこう}には{行|い}かないことに（　）。",
+        "ja": "お金がないので、旅行には行かないことに（　）。",
+        "furigana": "お{金|かね}がないので、{旅行|りょこう}には{行|い}かないことに（　）。",
         "options": ["しました", "ありました", "いました", "でした"],
         "answer": 0,
-        "en": "I thought about it a lot, and I've decided not to go on the trip.",
-        "zhHant": "我想了很多，最後決定不去旅行了。"
+        "en": "I don't have the money, so I've decided not to go on the trip.",
+        "zhHant": "因為沒有錢，所以我決定不去旅行了。"
       }
     ],
     "order": [
@@ -473,21 +473,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "来月から、北海道の工場で（　）ことになりました。",
-        "furigana": "{来月|らいげつ}から、{北海道|ほっかいどう}の{工場|こうじょう}で（　）ことになりました。",
+        "ja": "来月から、北海道の会社で（　）ことになりました。",
+        "furigana": "{来月|らいげつ}から、{北海道|ほっかいどう}の{会社|かいしゃ}で（　）ことになりました。",
         "options": ["{働|はたら}いて", "{働|はたら}きます", "{働|はたら}く", "{働|はたら}け"],
         "answer": 2,
-        "en": "It's been decided that I'll work at a factory in Hokkaido from next month.",
-        "zhHant": "我下個月起要到北海道的工廠工作了。"
+        "en": "It's been decided that I'll work at a company in Hokkaido from next month.",
+        "zhHant": "我下個月起要到北海道的公司工作了。"
       },
       {
         "kind": "particle",
-        "ja": "この公園では、犬を連れて入らないこと（　）なっています。",
-        "furigana": "この{公園|こうえん}では、{犬|いぬ}を{連|つ}れて{入|はい}らないこと（　）なっています。",
+        "ja": "この公園では、たばこを吸わないこと（　）なっています。",
+        "furigana": "この{公園|こうえん}では、たばこを{吸|す}わないこと（　）なっています。",
         "options": ["を", "に", "が", "で"],
         "answer": 1,
-        "en": "In this park, the rule is that you don't bring dogs in.",
-        "zhHant": "這座公園規定不能帶狗進入。"
+        "en": "In this park, the rule is that you don't smoke.",
+        "zhHant": "這座公園規定不能吸菸。"
       },
       {
         "kind": "form",

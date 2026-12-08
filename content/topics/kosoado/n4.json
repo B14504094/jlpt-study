@@ -113,11 +113,11 @@
       "quiz": [
         {
           "id": "n4-q-kosoado-03",
-          "ask": { "en": "You are folding paper and showing a friend how to do it as you speak.", "zhHant": "你一邊摺紙，一邊示範給朋友看。" },
-          "ja": "まず、{紙|かみ}を（　）{折|お}ってください。",
+          "ask": { "en": "You are cutting paper and showing a friend how to do it as you speak.", "zhHant": "你一邊剪紙，一邊示範給朋友看。" },
+          "ja": "まず、{紙|かみ}を（　）{切|き}ってください。",
           "options": ["こう", "そう", "ああ", "どう"],
           "answer": 0,
-          "translation": { "en": "First, fold the paper like this.", "zhHant": "首先，請把紙這樣摺。" },
+          "translation": { "en": "First, cut the paper like this.", "zhHant": "首先，請把紙這樣剪。" },
           "explain": {
             "en": "You are showing the way yourself, right now, so こう \"like this\". そう would point at what your friend did, ああ at something over there or known to both of you, and どう asks how.",
             "zhHant": "你正在親自示範，所以用「こう」（這樣）。「そう」指朋友做的方式，「ああ」指遠處或雙方都知道的方式，「どう」則是問『怎樣』。"
@@ -206,10 +206,10 @@
         {
           "id": "n4-q-kosoado-06",
           "ask": { "en": "This is from a short essay. Which word fits the blank?", "zhHant": "這是一篇短文的一部分。空格要填哪一個？" },
-          "ja": "{昨日|きのう}、{駅|えき}の{近|ちか}くで{古|ふる}い{喫茶店|きっさてん}を{見|み}つけました。（　）{店|みせ}のコーヒーはとてもおいしかったです。",
+          "ja": "{昨日|きのう}、{駅|えき}の{近|ちか}くの{古|ふる}い{喫茶店|きっさてん}へ{行|い}きました。（　）{店|みせ}のコーヒーはとてもおいしかったです。",
           "options": ["その", "あの", "どの", "こんな"],
           "answer": 0,
-          "translation": { "en": "Yesterday I found an old café near the station. The coffee there was very good.", "zhHant": "昨天我在車站附近發現了一家老咖啡廳，那家店的咖啡非常好喝。" },
+          "translation": { "en": "Yesterday I went to an old café near the station. The coffee there was very good.", "zhHant": "昨天我去了車站附近的一家老咖啡廳，那家店的咖啡非常好喝。" },
           "explain": {
             "en": "The café was mentioned in the sentence just before, so the writer points back with その. あの needs a memory the reader shares, どの is a question word, and こんな (this kind of) does not point back to one particular shop.",
             "zhHant": "咖啡廳在前一句剛提過，所以作者用「その」指回去。「あの」需要讀者也有共同的記憶，「どの」是疑問詞，「こんな」（這樣的）則不是指那一家特定的店。"
@@ -326,10 +326,10 @@
       "quiz": [
         {
           "id": "n4-q-kosoado-10",
-          "ja": "（　）、デパートで{高校|こうこう}の{友達|ともだち}に{会|あ}いました。",
+          "ja": "（　）、デパートで{中学校|ちゅうがっこう}の{友達|ともだち}に{会|あ}いました。",
           "options": ["この{間|あいだ}", "この{頃|ごろ}", "これから"],
           "answer": 0,
-          "translation": { "en": "The other day I ran into a friend from high school at the department store.", "zhHant": "前幾天我在百貨公司遇到了高中同學。" },
+          "translation": { "en": "The other day I ran into a friend from junior high school at the department store.", "zhHant": "前幾天我在百貨公司遇到了國中同學。" },
           "explain": {
             "en": "One meeting in the recent past, with a past-tense verb, takes この{間|あいだ}. この{頃|ごろ} is a stretch of time up to now, and これから is about the future, which does not fit {会|あ}いました.",
             "zhHant": "最近過去發生的一次見面，後面又是過去式，所以用「この{間|あいだ}」。「この{頃|ごろ}」是到現在為止的一段時間；「これから」說的是未來，和「{会|あ}いました」不相配。"

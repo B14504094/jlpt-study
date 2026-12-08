@@ -139,13 +139,13 @@
         },
         {
           "id": "n4-q-transitivity-05",
-          "ja": "あ、お{湯|ゆ}が（　）よ。",
+          "ja": "あ、お{風呂|ふろ}が（　）よ。",
           "options": ["{沸|わ}きました", "{沸|わ}かしました", "{動|うご}かしました", "{戻|もど}しました"],
           "answer": 0,
-          "translation": { "en": "Oh, the water has boiled.", "zhHant": "啊，水開了喔。" },
+          "translation": { "en": "Oh, the bath is ready.", "zhHant": "啊，洗澡水燒好了喔。" },
           "explain": {
-            "en": "The water itself boils, and it is marked with が, so use the intransitive {沸|わ}きました. {沸|わ}かしました would need お{湯|ゆ}を: \"I boiled the water\". {動|うご}かしました and {戻|もど}しました are transitive too, and do not fit the meaning.",
-            "zhHant": "是水自己燒開，而且用「が」表示，所以用自動詞「{沸|わ}きました」。「{沸|わ}かしました」要說「お{湯|ゆ}を」，意思是『我把水燒開了』。「{動|うご}かしました」「{戻|もど}しました」也是他動詞，意思也不對。"
+            "en": "The bath water heats up by itself, and it is marked with が, so use the intransitive {沸|わ}きました. {沸|わ}かしました would need お{風呂|ふろ}を: \"I heated the bath\". {動|うご}かしました and {戻|もど}しました are transitive too, and do not fit the meaning.",
+            "zhHant": "是洗澡水自己燒熱，而且用「が」表示，所以用自動詞「{沸|わ}きました」。「{沸|わ}かしました」要說「お{風呂|ふろ}を」，意思是『我把洗澡水燒熱了』。「{動|うご}かしました」「{戻|もど}しました」也是他動詞，意思也不對。"
           }
         }
       ]

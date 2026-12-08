@@ -27,10 +27,14 @@
         "zhHant": "時間（一）"
       },
       "about": {
-        "en": "Grammar lesson 1 (Time (1)), with vocabulary lessons 1–6, kanji lessons 1–2 and the topic page on particles.",
-        "zhHant": "文法第 1 課（時間（一）），搭配單字第 1–6 課，漢字第 1–2 課，主題頁：助詞。"
+        "en": "Grammar lesson 1 (Time (1)), with the extra everyday words, vocabulary lessons 1–6, kanji lessons 1–2 and the topic page on particles.",
+        "zhHant": "文法第 1 課（時間（一）），搭配補充常用單字、單字第 1–6 課，漢字第 1–2 課，主題頁：助詞。"
       },
       "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 106
+        },
         {
           "kind": "vocab",
           "lesson": 1

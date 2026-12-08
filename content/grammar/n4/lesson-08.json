@@ -77,10 +77,10 @@
     "order": [
       {
         "prefix": "{私|わたし}は{先生|せんせい}に",
-        "pieces": ["{日本語|にほんご}の", "{発音|はつおん}を", "{褒|ほ}め", "られ"],
+        "pieces": ["{日本語|にほんご}の", "{作文|さくぶん}を", "{褒|ほ}め", "られ"],
         "suffix": "ました。",
-        "en": "My teacher praised my Japanese pronunciation.",
-        "zhHant": "我的日語發音被老師稱讚了。"
+        "en": "My teacher praised my Japanese composition.",
+        "zhHant": "我的日語作文被老師稱讚了。"
       }
     ]
   },
@@ -162,10 +162,10 @@
     "order": [
       {
         "prefix": "{電車|でんしゃ}で{隣|となり}に",
-        "pieces": ["{座|すわ}った", "{人|ひと}に", "{足|あし}を", "{踏|ふ}まれ"],
+        "pieces": ["{座|すわ}った", "{人|ひと}に", "{足|あし}を", "けられ"],
         "suffix": "ました。",
-        "en": "On the train, the person sitting next to me stepped on my foot.",
-        "zhHant": "在電車上，我的腳被坐在旁邊的人踩到了。"
+        "en": "On the train, the person sitting next to me kicked my foot.",
+        "zhHant": "在電車上，我的腳被坐在旁邊的人踢到了。"
       }
     ]
   },
@@ -218,21 +218,21 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "この寺は四百年前に、ある有名な人（　）建てられました。",
-        "furigana": "この{寺|てら}は{四百年前|よんひゃくねんまえ}に、ある{有名|ゆうめい}な{人|ひと}（　）{建|た}てられました。",
+        "ja": "この建物は四百年前に、ある有名な人（　）建てられました。",
+        "furigana": "この{建物|たてもの}は{四百年前|よんひゃくねんまえ}に、ある{有名|ゆうめい}な{人|ひと}（　）{建|た}てられました。",
         "options": ["について", "によると", "にとって", "によって"],
         "answer": 3,
-        "en": "This temple was built four hundred years ago by a famous person.",
-        "zhHant": "這座寺廟是四百年前由一位有名的人建造的。"
+        "en": "This building was built four hundred years ago by a famous person.",
+        "zhHant": "這棟建築是四百年前由一位有名的人建造的。"
       },
       {
         "kind": "form",
-        "ja": "この道具は日本人によって（　）。",
-        "furigana": "この{道具|どうぐ}は{日本人|にほんじん}によって（　）。",
+        "ja": "この時計は日本人によって（　）。",
+        "furigana": "この{時計|とけい}は{日本人|にほんじん}によって（　）。",
         "options": ["{作|つく}りました", "{作|つく}らせました", "{作|つく}られました", "{作|つく}れました"],
         "answer": 2,
-        "en": "This tool was made by a Japanese person.",
-        "zhHant": "這個工具是由日本人做出來的。"
+        "en": "This watch was made by a Japanese person.",
+        "zhHant": "這支手錶是由日本人製作的。"
       },
       {
         "kind": "form",
@@ -246,11 +246,11 @@
     ],
     "order": [
       {
-        "prefix": "この{学校|がっこう}の{規則|きそく}は",
+        "prefix": "この{旅行|りょこう}の{予定|よてい}は",
         "pieces": ["{生徒|せいと}", "たち", "によって", "{決|き}められ"],
         "suffix": "ました。",
-        "en": "This school's rules were decided by the students.",
-        "zhHant": "這所學校的校規是由學生們決定的。"
+        "en": "The plans for this trip were decided by the students.",
+        "zhHant": "這次旅行的行程是由學生們決定的。"
       }
     ]
   },
@@ -388,21 +388,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "部長に一人で会議室を（　）。",
-        "furigana": "{部長|ぶちょう}に{一人|ひとり}で{会議室|かいぎしつ}を（　）。",
+        "ja": "先輩に一人で会議室を（　）。",
+        "furigana": "{先輩|せんぱい}に{一人|ひとり}で{会議室|かいぎしつ}を（　）。",
         "options": ["{片付|かたづ}けさせられました", "{片付|かたづ}けさせれました", "{片付|かたづ}けられさせました", "{片付|かたづ}けさられました"],
         "answer": 0,
-        "en": "My department head made me tidy up the meeting room on my own.",
-        "zhHant": "部長叫我一個人整理會議室。"
+        "en": "My senior colleague made me tidy up the meeting room on my own.",
+        "zhHant": "前輩叫我一個人整理會議室。"
       },
       {
         "kind": "form",
-        "ja": "先生にみんなの前で歌を（　）。",
-        "furigana": "{先生|せんせい}にみんなの{前|まえ}で{歌|うた}を（　）。",
-        "options": ["{歌|うた}いされました", "{歌|うた}えされました", "{歌|うた}わされました", "{歌|うた}ってされました"],
+        "ja": "先生にみんなの前で名前を（　）。",
+        "furigana": "{先生|せんせい}にみんなの{前|まえ}で{名前|なまえ}を（　）。",
+        "options": ["{書|か}きされました", "{書|か}けされました", "{書|か}かされました", "{書|か}いてされました"],
         "answer": 2,
-        "en": "The teacher made me sing a song in front of everyone.",
-        "zhHant": "老師叫我在大家面前唱歌。"
+        "en": "The teacher made me write my name in front of everyone.",
+        "zhHant": "老師叫我在大家面前寫下自己的名字。"
       },
       {
         "kind": "particle",
@@ -416,11 +416,11 @@
     ],
     "order": [
       {
-        "prefix": "{昨日|きのう}は{課長|かちょう}に",
+        "prefix": "{昨日|きのう}は{社長|しゃちょう}に",
         "pieces": ["{夜|よる}", "{遅|おそ}くまで", "{働|はたら}か", "された"],
         "suffix": "んです。",
-        "en": "Yesterday my section chief made me work until late at night.",
-        "zhHant": "昨天被課長逼著工作到很晚。"
+        "en": "Yesterday the company president made me work until late at night.",
+        "zhHant": "昨天被社長逼著工作到很晚。"
       }
     ]
   },
@@ -558,21 +558,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "妹は大きい犬を（　）います。",
-        "furigana": "{妹|いもうと}は{大|おお}きい{犬|いぬ}を（　）います。",
-        "options": ["{怖|こわ}くて", "{怖|こわ}いがって", "{怖|こわ}がって", "{怖|こわ}そうに"],
+        "ja": "妹は足を（　）います。",
+        "furigana": "{妹|いもうと}は{足|あし}を（　）います。",
+        "options": ["{痛|いた}くて", "{痛|いた}いがって", "{痛|いた}がって", "{痛|いた}そうに"],
         "answer": 2,
-        "en": "My younger sister is scared of big dogs.",
-        "zhHant": "妹妹很怕大狗。"
+        "en": "My younger sister is complaining that her foot hurts.",
+        "zhHant": "妹妹一直喊腳痛。"
       },
       {
         "kind": "particle",
-        "ja": "弟は新しいゲーム（　）ほしがっています。",
-        "furigana": "{弟|おとうと}は{新|あたら}しいゲーム（　）ほしがっています。",
+        "ja": "弟は新しい自転車（　）ほしがっています。",
+        "furigana": "{弟|おとうと}は{新|あたら}しい{自転車|じてんしゃ}（　）ほしがっています。",
         "options": ["が", "を", "に", "で"],
         "answer": 1,
-        "en": "My little brother wants a new game.",
-        "zhHant": "弟弟很想要新的遊戲。"
+        "en": "My little brother wants a new bicycle.",
+        "zhHant": "弟弟很想要新的腳踏車。"
       },
       {
         "kind": "form",
@@ -643,12 +643,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この肉は固くて（　）にくいです。",
-        "furigana": "この{肉|にく}は{固|かた}くて（　）にくいです。",
+        "ja": "このパンは大きくて（　）にくいです。",
+        "furigana": "このパンは{大|おお}きくて（　）にくいです。",
         "options": ["{食|た}べる", "{食|た}べ", "{食|た}べて", "{食|た}べた"],
         "answer": 1,
-        "en": "This meat is tough and hard to eat.",
-        "zhHant": "這塊肉很硬，很難咬。"
+        "en": "This bread is so big that it's hard to eat.",
+        "zhHant": "這個麵包太大了，不方便吃。"
       },
       {
         "kind": "form",

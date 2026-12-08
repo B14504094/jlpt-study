@@ -364,12 +364,12 @@
       },
       {
         "kind": "form",
-        "ja": "このスープは、ちょっと変な（　）がします。",
-        "furigana": "このスープは、ちょっと{変|へん}な（　）がします。",
+        "ja": "この牛乳は、ちょっと変な（　）がします。",
+        "furigana": "この{牛乳|ぎゅうにゅう}は、ちょっと{変|へん}な（　）がします。",
         "options": ["{色|いろ}", "{形|かたち}", "{声|こえ}", "{味|あじ}"],
         "answer": 3,
-        "en": "This soup tastes a bit strange.",
-        "zhHant": "這碗湯的味道有點怪。"
+        "en": "This milk tastes a bit strange.",
+        "zhHant": "這瓶牛奶的味道有點怪。"
       }
     ],
     "order": [

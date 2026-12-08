@@ -116,3 +116,14 @@ Every push to `main` runs `.github/workflows/deploy.yml` (validate, coverage, te
 - Kanji-reading distractors: when a word has too few plausible wrong readings, the generator uses other readings of the same kanji in the level, then other one-kanji readings of the same length (`src/lib/checkpoint.ts`). Context questions skip words whose target is only part of a furigana group.
 - Listening uses the Web Speech API; with no Japanese voice the player says so and the transcript is the fallback. Kana drills are not tracked as SRS cards (the skip test marks kana done).
 - Possible later improvements: the main bundle includes zod (used for import validation) and the font CSS is large (~90 kB gzip); both are fine for now.
+
+## Clearing the N4–N1 word baseline (BUGS.md T-09)
+
+Decisions (no questions were asked; the owner was away):
+- **Strict vs natural.** Vocabulary, grammar, kanji, topic and checkpoint questions are strict at every level. N3–N1 reading and listening questions may use a not-yet-taught word when the passage `glossary` / the item's new `gloss` explains it. N5 and N4 stay strict, so the N5 reading questions that leaned on a glossary were rewritten too.
+- **Extra vocabulary lesson.** Common words that are on no list are added to the level's vocabulary as one named lesson ("Extra everyday words"), placed first in the path. Words that are on a later list (e.g. 筆者, which is N2 lesson 45 but used in N3 reading) are not duplicated: they are glossed at N3.
+- **Rewrites** are done by Sonnet subagents (two at a time) with a checker that applies the same word audit to a candidate sentence; the diffs are reviewed and `npm run validate` is the final judge.
+- **Not changed:** passage and script texts are not checked (only questions and options), as before. Checkpoint passages have no glossary, so they are strict.
+
+Status per level (updated as each level is deployed):
+- N4: cleared (141 questions: 43+47 grammar and 21 topic items rewritten, 25 reading, listening and checkpoint items, and the seven extra words). See the result below.

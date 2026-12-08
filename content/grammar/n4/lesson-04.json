@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "具合が悪いんですか。今日は早く（　）ほうがいいですよ。",
-        "furigana": "{具合|ぐあい}が{悪|わる}いんですか。{今日|きょう}は{早|はや}く（　）ほうがいいですよ。",
+        "ja": "頭が痛いんですか。今日は早く（　）ほうがいいですよ。",
+        "furigana": "{頭|あたま}が{痛|いた}いんですか。{今日|きょう}は{早|はや}く（　）ほうがいいですよ。",
         "options": ["{帰|かえ}って", "{帰|かえ}ります", "{帰|かえ}った", "{帰|かえ}らなかった"],
         "answer": 2,
-        "en": "Aren't you feeling well? You'd better go home early today.",
-        "zhHant": "你身體不舒服嗎？今天最好早點回家喔。"
+        "en": "Do you have a headache? You'd better go home early today.",
+        "zhHant": "你頭痛嗎？今天最好早點回家喔。"
       },
       {
         "kind": "form",
@@ -142,12 +142,12 @@
       },
       {
         "kind": "form",
-        "ja": "「京都で安い旅館を探しているんです。」「京都に住んでいる友達に（　）どうですか。」",
-        "furigana": "「{京都|きょうと}で{安|やす}い{旅館|りょかん}を{探|さが}しているんです。」「{京都|きょうと}に{住|す}んでいる{友達|ともだち}に（　）どうですか。」",
+        "ja": "「京都で安いホテルを探しているんです。」「京都に住んでいる友達に（　）どうですか。」",
+        "furigana": "「{京都|きょうと}で{安|やす}いホテルを{探|さが}しているんです。」「{京都|きょうと}に{住|す}んでいる{友達|ともだち}に（　）どうですか。」",
         "options": ["{聞|き}いて", "{聞|き}いたら", "{聞|き}いた", "{聞|き}かない"],
         "answer": 1,
-        "en": "\"I'm looking for a cheap inn in Kyoto.\" \"Why don't you ask your friend who lives there?\"",
-        "zhHant": "『我在找京都便宜的旅館。』『問問住在京都的朋友怎麼樣？』"
+        "en": "\"I'm looking for a cheap hotel in Kyoto.\" \"Why don't you ask your friend who lives there?\"",
+        "zhHant": "『我在找京都便宜的飯店。』『問問住在京都的朋友怎麼樣？』"
       },
       {
         "kind": "form",
@@ -218,21 +218,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "「この漢字の読み方がわかりません。」「辞書で（　）いいですよ。」",
-        "furigana": "「この{漢字|かんじ}の{読|よ}み{方|かた}がわかりません。」「{辞書|じしょ}で（　）いいですよ。」",
+        "ja": "「この漢字の意味がわかりません。」「辞書で（　）いいですよ。」",
+        "furigana": "「この{漢字|かんじ}の{意味|いみ}がわかりません。」「{辞書|じしょ}で（　）いいですよ。」",
         "options": ["{調|しら}べる", "{調|しら}べます", "{調|しら}べない", "{調|しら}べれば"],
         "answer": 3,
-        "en": "\"I don't know how to read this kanji.\" \"You can just look it up in the dictionary.\"",
-        "zhHant": "『我不知道這個漢字怎麼唸。』『查字典就可以了。』"
+        "en": "\"I don't know what this kanji means.\" \"You can just look it up in the dictionary.\"",
+        "zhHant": "『我不知道這個漢字是什麼意思。』『查字典就可以了。』"
       },
       {
         "kind": "form",
-        "ja": "このレポートはどこに（　）いいですか。",
-        "furigana": "このレポートはどこに（　）いいですか。",
+        "ja": "この宿題はどこに（　）いいですか。",
+        "furigana": "この{宿題|しゅくだい}はどこに（　）いいですか。",
         "options": ["{出|だ}すば", "{出|だ}せば", "{出|だ}しば", "{出|だ}さば"],
         "answer": 1,
-        "en": "Where should I hand in this report?",
-        "zhHant": "這份報告要交到哪裡呢？"
+        "en": "Where should I hand in this homework?",
+        "zhHant": "這份作業要交到哪裡呢？"
       },
       {
         "kind": "form",
@@ -406,12 +406,12 @@
       },
       {
         "kind": "form",
-        "ja": "正しい答えを一つ（　）。",
-        "furigana": "{正|ただ}しい{答|こた}えを{一|ひと}つ（　）。",
+        "ja": "答えを一つ（　）。",
+        "furigana": "{答|こた}えを{一|ひと}つ（　）。",
         "options": ["{選|えら}びなさい", "{選|えら}ぶなさい", "{選|えら}ばなさい", "{選|えら}べなさい"],
         "answer": 0,
-        "en": "Choose one correct answer.",
-        "zhHant": "請選出一個正確答案。"
+        "en": "Choose one answer.",
+        "zhHant": "請選出一個答案。"
       }
     ],
     "order": [
@@ -482,12 +482,12 @@
       },
       {
         "kind": "form",
-        "ja": "火事だ！早く外に（　）！",
-        "furigana": "{火事|かじ}だ！{早|はや}く{外|そと}に（　）！",
+        "ja": "危ない！早く外に（　）！",
+        "furigana": "{危|あぶ}ない！{早|はや}く{外|そと}に（　）！",
         "options": ["{出|で}ろ", "{出|で}れ", "{出|で}け", "{出|で}るろ"],
         "answer": 0,
-        "en": "Fire! Get outside, quick!",
-        "zhHant": "失火了！快到外面去！"
+        "en": "Danger! Get outside, quick!",
+        "zhHant": "危險！快到外面去！"
       },
       {
         "kind": "form",
@@ -558,12 +558,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "危ないから、その犬に（　）な。",
-        "furigana": "{危|あぶ}ないから、その{犬|いぬ}に（　）な。",
-        "options": ["{触|さわ}ら", "{触|さわ}る", "{触|さわ}ろ", "{触|さわ}れ"],
+        "ja": "危ないから、その川に（　）な。",
+        "furigana": "{危|あぶ}ないから、その{川|かわ}に（　）な。",
+        "options": ["{入|はい}ら", "{入|はい}る", "{入|はい}ろ", "{入|はい}れ"],
         "answer": 1,
-        "en": "It's dangerous, so don't touch that dog.",
-        "zhHant": "很危險，不准摸那隻狗！"
+        "en": "It's dangerous, so don't go into that river.",
+        "zhHant": "很危險，不准下那條河！"
       },
       {
         "kind": "form",
@@ -578,10 +578,10 @@
         "kind": "form",
         "ja": "電車の中で（　）な。",
         "furigana": "{電車|でんしゃ}の{中|なか}で（　）な。",
-        "options": ["{騒|さわ}ぐ", "{騒|さわ}げ", "{騒|さわ}が", "{騒|さわ}ご"],
+        "options": ["{走|はし}る", "{走|はし}れ", "{走|はし}ら", "{走|はし}ろ"],
         "answer": 0,
-        "en": "Don't make a racket on the train.",
-        "zhHant": "不准在電車上吵鬧！"
+        "en": "Don't run on the train.",
+        "zhHant": "不准在電車上奔跑！"
       }
     ],
     "order": [

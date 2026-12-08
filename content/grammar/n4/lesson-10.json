@@ -54,11 +54,11 @@
       },
       {
         "kind": "particle",
-        "ja": "この店は安い（　）、店員も親切だし、よく利用します。",
-        "furigana": "この{店|みせ}は{安|やす}い（　）、{店員|てんいん}も{親切|しんせつ}だし、よく{利用|りよう}します。",
+        "ja": "この店は安い（　）、店員も親切だし、よく行きます。",
+        "furigana": "この{店|みせ}は{安|やす}い（　）、{店員|てんいん}も{親切|しんせつ}だし、よく{行|い}きます。",
         "options": ["し", "のに", "まで", "を"],
         "answer": 0,
-        "en": "This shop is cheap and the staff are kind, so I use it a lot.",
+        "en": "This shop is cheap and the staff are kind, so I go there a lot.",
         "zhHant": "這家店很便宜，店員也很親切，所以我常去。"
       },
       {
@@ -218,12 +218,12 @@
       },
       {
         "kind": "form",
-        "ja": "道が（　）、何度も間違えました。",
-        "furigana": "{道|みち}が（　）、{何度|なんど}も{間違|まちが}えました。",
-        "options": ["{複雑|ふくざつ}くて", "{複雑|ふくざつ}だで", "{複雑|ふくざつ}なで", "{複雑|ふくざつ}で"],
+        "ja": "字が（　）、友達が読めませんでした。",
+        "furigana": "{字|じ}が（　）、{友達|ともだち}が{読|よ}めませんでした。",
+        "options": ["{下手|へた}くて", "{下手|へた}だで", "{下手|へた}なで", "{下手|へた}で"],
         "answer": 3,
-        "en": "The roads were so complicated that I took a wrong turn several times.",
-        "zhHant": "路太複雜了，我走錯了好幾次。"
+        "en": "My handwriting is so bad that my friend couldn't read it.",
+        "zhHant": "我的字寫得太差，朋友看不懂。"
       },
       {
         "kind": "form",
@@ -311,10 +311,10 @@
     "order": [
       {
         "prefix": "{先生|せんせい}の",
-        "pieces": ["{質問|しつもん}に", "{答|こた}えられ", "なくて", "{恥|は}ずかし"],
+        "pieces": ["{質問|しつもん}に", "{答|こた}えられ", "なくて", "{悲|かな}し"],
         "suffix": "かったです。",
-        "en": "I was embarrassed because I couldn't answer the teacher's question.",
-        "zhHant": "因為答不出老師的問題，我覺得很丟臉。"
+        "en": "I was sad because I couldn't answer the teacher's question.",
+        "zhHant": "因為答不出老師的問題，我覺得很難過。"
       }
     ]
   },
@@ -393,10 +393,10 @@
     "order": [
       {
         "prefix": "{台風|たいふう}",
-        "pieces": ["で", "{窓|まど}の", "ガラスが", "{割|わ}れ"],
+        "pieces": ["で", "{家|いえ}の", "{窓|まど}が", "{割|わ}れ"],
         "suffix": "ました。",
-        "en": "The window glass broke because of the typhoon.",
-        "zhHant": "因為颱風，窗戶的玻璃破了。"
+        "en": "A window of our house broke because of the typhoon.",
+        "zhHant": "因為颱風，我們家的窗戶破了。"
       }
     ]
   },
@@ -528,12 +528,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "引っ越しの前に、本（　）服とかを片付けなければなりません。",
-        "furigana": "{引|ひ}っ{越|こ}しの{前|まえ}に、{本|ほん}（　）{服|ふく}とかを{片付|かたづ}けなければなりません。",
+        "ja": "掃除の前に、本（　）服とかを片付けなければなりません。",
+        "furigana": "{掃除|そうじ}の{前|まえ}に、{本|ほん}（　）{服|ふく}とかを{片付|かたづ}けなければなりません。",
         "options": ["を", "とか", "に", "が"],
         "answer": 1,
-        "en": "Before I move, I have to sort out things like my books and clothes.",
-        "zhHant": "搬家之前，我得把書啦、衣服啦之類的東西整理好。"
+        "en": "Before cleaning, I have to put away things like my books and clothes.",
+        "zhHant": "打掃之前，我得把書啦、衣服啦之類的東西收拾好。"
       },
       {
         "kind": "form",

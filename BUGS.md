@@ -572,3 +572,18 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
   - `tests/taught-words.test.ts`: the old step 3 question is flagged for its form and its words, step 3 has no conjugation, N5 has no untaught words, and the baseline only shrinks;
   - `tests/taught.test.ts`;
   - `e2e/teaching-order.spec.ts`: path order, step 3 content, and the drill's word list.
+
+## T-09 Clearing the N4–N1 baseline of questions that use untaught words — in progress
+
+- **Rules** (set by the project owner):
+  1. Vocabulary, grammar, conjugation, kanji, topic and checkpoint questions are strict: only words and forms taught at or before the step.
+  2. A common word that is on no list (メール, アプリ, 社員…) is added to the level's vocabulary as an extra lesson instead of being rewritten out.
+  3. N3–N1 reading and listening stay natural like the real test: a word of a question or option that is not taught yet is allowed when a gloss explains it (the reading passage `glossary`, or the new `gloss` of a listening item). N5 and N4 stay strict: a glossary excuses nothing there.
+  4. The baseline shrinks to zero one level at a time; each level is deployed and the live tests run before the next.
+- **Validator:**
+  - Listening items have an optional `gloss` (`ja` and a meaning in both languages), allowed at N3–N1 only, shown above the choices as "Words in this question". `listeningProblems` checks it; the word must be in the item as written.
+  - `GLOSSED_LEVELS` (`scripts/lib/taught.ts`): the glossary of a reading passage and the `gloss` of a listening item excuse the words of a question or an option at N3–N1 only. The form audit still uses the glossary at every level (`Text.wordPhrases` is the separate list for words).
+  - An adverb counts as taught when its に form is (すぐに teaches すぐ).
+  - This tightened N5 as well: 8 N5 reading questions had relied on a glossary (テニス, 日記, 店長, カメラ, 池, かもめ…) and were rewritten.
+- **Extra lessons:** one named lesson per level (`content/vocab/pinned.json`, "Extra everyday words" / 補充常用單字), the first vocabulary step of the path. N4: メール, お知らせ, チケット, クラブ, トマト, 天ぷら, 毎回. N3: インターネット, ネット, スマホ, 店長, アニメ, サッカー.
+- **Tests:** `tests/taught-words.test.ts` (glossary and gloss excuse a word at N3–N1 only; listening gloss checks), `tests/lesson-order.test.ts` (the extra lesson is the first vocabulary step).

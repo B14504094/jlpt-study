@@ -397,12 +397,12 @@
       },
       {
         "kind": "form",
-        "ja": "冬休みの（　）、ずっとアルバイトをしていました。",
-        "furigana": "{冬休|ふゆやす}みの（　）、ずっとアルバイトをしていました。",
+        "ja": "冬休みの（　）、毎日アルバイトをしていました。",
+        "furigana": "{冬休|ふゆやす}みの（　）、{毎日|まいにち}アルバイトをしていました。",
         "options": ["{間|あいだ}に", "までに", "{間|あいだ}", "ながら"],
         "answer": 2,
-        "en": "I worked part-time throughout the winter vacation.",
-        "zhHant": "整個寒假我都在打工。"
+        "en": "I worked part-time every day during the winter vacation.",
+        "zhHant": "寒假期間我每天都在打工。"
       },
       {
         "kind": "particle",
@@ -558,12 +558,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "空が急に暗くなって、雨が（　）出しました。",
-        "furigana": "{空|そら}が{急|きゅう}に{暗|くら}くなって、{雨|あめ}が（　）{出|だ}しました。",
-        "options": ["{降|ふ}り", "{降|ふ}る", "{降|ふ}って", "{降|ふ}った"],
+        "ja": "友達の話を聞いて、みんなが急に（　）出しました。",
+        "furigana": "{友達|ともだち}の{話|はなし}を{聞|き}いて、みんなが{急|きゅう}に（　）{出|だ}しました。",
+        "options": ["{笑|わら}い", "{笑|わら}う", "{笑|わら}って", "{笑|わら}った"],
         "answer": 0,
-        "en": "The sky suddenly got dark and it started to rain.",
-        "zhHant": "天空突然暗了下來，開始下起雨來。"
+        "en": "Hearing my friend's story, everyone suddenly started laughing.",
+        "zhHant": "聽了朋友的話，大家突然笑了起來。"
       },
       {
         "kind": "form",
@@ -576,21 +576,21 @@
       },
       {
         "kind": "form",
-        "ja": "来月から、ピアノを（　）つもりです。",
-        "furigana": "{来月|らいげつ}から、ピアノを（　）つもりです。",
+        "ja": "来月から、ギターを（　）つもりです。",
+        "furigana": "{来月|らいげつ}から、ギターを（　）つもりです。",
         "options": ["{習|なら}い{出|だ}す", "{習|なら}い{続|つづ}けた", "{習|なら}い{終|お}わる", "{習|なら}い{始|はじ}める"],
         "answer": 3,
-        "en": "I plan to start learning the piano next month.",
-        "zhHant": "我打算從下個月開始學鋼琴。"
+        "en": "I plan to start learning the guitar next month.",
+        "zhHant": "我打算從下個月開始學吉他。"
       }
     ],
     "order": [
       {
-        "prefix": "ベルが{鳴|な}ると、",
-        "pieces": ["{教室|きょうしつ}に", "いた", "{子|こ}どもたちが", "{騒|さわ}ぎ"],
+        "prefix": "{音楽|おんがく}が{鳴|な}ると、",
+        "pieces": ["{教室|きょうしつ}に", "いた", "{子|こ}どもたちが", "{歌|うた}い"],
         "suffix": "{出|だ}しました。",
-        "en": "When the bell rang, the children in the classroom suddenly got noisy.",
-        "zhHant": "鈴聲一響，教室裡的孩子們就吵鬧了起來。"
+        "en": "When the music started, the children in the classroom suddenly began to sing.",
+        "zhHant": "音樂一響起，教室裡的孩子們就唱起歌來了。"
       }
     ]
   },

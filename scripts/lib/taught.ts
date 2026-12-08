@@ -513,6 +513,8 @@ export interface Text {
   markup: string
   /** Words and phrases explained right there (a glossary, a list of terms): not counted. */
   phrases?: string[]
+  /** The phrases that excuse the words of a question or an option, when they are fewer than `phrases` (N4 reading). */
+  wordPhrases?: string[]
   /** Expressions the page lists (short table cells, terms): a grammar point among them is taught there. */
   listed?: string[]
   /** A question, an option or an exercise: it may only use words taught before (wordAudit). */
@@ -555,14 +557,21 @@ export function loadTopics(): Map<string, TopicFile> {
   return new Map(index.map((t) => [t.id, readJson<TopicFile>(join(DATA, 'topics', `${t.id}.json`))]))
 }
 
+/**
+ * Levels whose reading and listening may use words that are not taught yet in a question or an option, when
+ * the passage glossary (reading) or the item's `gloss` (listening) explains them, as the real test does with
+ * its 注 notes. N5 and N4 stay strict: every word there is taught first, a glossary does not excuse it.
+ */
+export const GLOSSED_LEVELS: readonly Level[] = ['N3', 'N2', 'N1']
+
 /** The Japanese a step shows or asks about. */
 export function stepTexts(step: PathStep, d: LevelData): Text[] {
   const out: Text[] = []
-  const push = (where: string, markup: string | undefined, phrases?: string[], tested?: boolean) => {
-    if (markup && /[ぁ-んァ-ン一-鿿]/.test(markup)) out.push({ where, markup, phrases, ...(tested && { tested }) })
+  const push = (where: string, markup: string | undefined, phrases?: string[], tested?: boolean, wordPhrases?: string[]) => {
+    if (markup && /[ぁ-んァ-ン一-鿿]/.test(markup)) out.push({ where, markup, phrases, ...(wordPhrases && { wordPhrases }), ...(tested && { tested }) })
   }
-  const options = (where: string, opts: readonly string[], answer: number, phrases?: string[]) =>
-    opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases, true))
+  const options = (where: string, opts: readonly string[], answer: number, phrases?: string[], wordPhrases?: string[]) =>
+    opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases, true, wordPhrases))
   switch (step.kind) {
     case 'vocab':
       for (const v of d.vocab.filter((x) => x.lesson === step.lesson)) push(`${v.id} example`, v.example.furigana)
@@ -614,22 +623,26 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
         }
       } else {
         for (const p of d.reading?.passages.filter((x) => x.format === step.format) ?? []) {
-          // The glossary explains its words and phrases where they appear.
+          // The glossary (注釋) explains its words and phrases where they appear. It excuses a word of a question
+          // or an option from N3 on only; at N5 and N4 every word there is taught first.
           const gloss = p.glossary.map((g) => stripFurigana(g.ja))
+          const wordGloss = GLOSSED_LEVELS.includes(d.level) ? gloss : []
           ;[...p.text, ...(p.textB ?? []), ...(p.notice?.lines ?? [])].forEach((t) => push(p.id, t, gloss))
           p.questions.forEach((q, k) => {
-            push(`${p.id} question ${k + 1}`, q.q, gloss, true)
-            options(`${p.id} question ${k + 1}`, q.options, q.answer, gloss)
+            push(`${p.id} question ${k + 1}`, q.q, gloss, true, wordGloss)
+            options(`${p.id} question ${k + 1}`, q.options, q.answer, gloss, wordGloss)
           })
         }
       }
       break
     case 'listening':
       for (const it of d.listening?.items.filter((x) => x.format === step.format) ?? []) {
+        // The `gloss` of an item (shown above its choices) explains its words, from N3 on.
+        const gloss = GLOSSED_LEVELS.includes(d.level) ? (it.gloss ?? []).map((g) => stripFurigana(g.ja)) : []
         push(`${it.id} setup`, it.setup)
-        push(`${it.id} question`, it.question, undefined, true)
+        push(`${it.id} question`, it.question, gloss, true)
         it.script.forEach((l, k) => push(`${it.id} line ${k + 1}`, l.ja))
-        options(it.id, it.options, it.answer)
+        options(it.id, it.options, it.answer, gloss)
       }
       break
     case 'checkpoint':

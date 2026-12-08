@@ -82,6 +82,7 @@ export function listeningQuestion(it: ListeningItem): McQuestion {
     translation: it.translation,
     explain: it.explain,
     clip: listeningClip(it),
+    ...(it.gloss && { gloss: it.gloss }),
   }
 }
 

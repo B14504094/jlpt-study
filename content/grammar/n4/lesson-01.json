@@ -227,12 +227,12 @@
       },
       {
         "kind": "form",
-        "ja": "最近、野菜をたくさん食べる（　）なりました。",
-        "furigana": "{最近|さいきん}、{野菜|やさい}をたくさん{食|た}べる（　）なりました。",
+        "ja": "日本に来てから、野菜をたくさん食べる（　）なりました。",
+        "furigana": "{日本|にほん}に{来|き}てから、{野菜|やさい}をたくさん{食|た}べる（　）なりました。",
         "options": ["ために", "ので", "ように", "より"],
         "answer": 2,
-        "en": "Lately I've started eating a lot of vegetables.",
-        "zhHant": "最近我開始吃很多蔬菜了。"
+        "en": "Since I came to Japan, I've started eating a lot of vegetables.",
+        "zhHant": "來到日本之後，我開始吃很多蔬菜了。"
       },
       {
         "kind": "form",
@@ -321,12 +321,12 @@
       },
       {
         "kind": "form",
-        "ja": "授業に遅れないように（　）ください。",
-        "furigana": "{授業|じゅぎょう}に{遅|おく}れないように（　）ください。",
+        "ja": "寒いですから、かぜをひかないように（　）ください。",
+        "furigana": "{寒|さむ}いですから、かぜをひかないように（　）ください。",
         "options": ["する", "して", "した", "し"],
         "answer": 1,
-        "en": "Please make sure you're not late for class.",
-        "zhHant": "請注意上課不要遲到。"
+        "en": "It's cold, so please make sure you don't catch a cold.",
+        "zhHant": "天氣很冷，請注意不要感冒。"
       }
     ],
     "order": [
@@ -397,12 +397,12 @@
       },
       {
         "kind": "form",
-        "ja": "電車に（　）ように、早く家を出ました。",
-        "furigana": "{電車|でんしゃ}に（　）ように、{早|はや}く{家|いえ}を{出|で}ました。",
-        "options": ["{遅|おく}れない", "{遅|おく}れません", "{遅|おく}れないで", "{遅|おく}れなくて"],
+        "ja": "宿題を（　）ように、かばんに入れました。",
+        "furigana": "{宿題|しゅくだい}を（　）ように、かばんに{入|い}れました。",
+        "options": ["{忘|わす}れない", "{忘|わす}れません", "{忘|わす}れないで", "{忘|わす}れなくて"],
         "answer": 0,
-        "en": "I left home early so that I wouldn't miss the train.",
-        "zhHant": "為了不要錯過電車，我很早就出門了。"
+        "en": "I put my homework in my bag so that I wouldn't forget it.",
+        "zhHant": "為了不要忘記帶作業，我把它放進了書包。"
       },
       {
         "kind": "form",
@@ -416,11 +416,11 @@
     ],
     "order": [
       {
-        "prefix": "{後|うし}ろの{席|せき}の{人|ひと}",
+        "prefix": "{後|うし}ろの{人|ひと}",
         "pieces": ["にも", "{聞|き}こえる", "ように", "{大|おお}きい"],
         "suffix": "{声|こえ}で{話|はな}しました。",
-        "en": "I spoke loudly so that the people in the back seats could hear me too.",
-        "zhHant": "我大聲說話，讓後排座位的人也聽得到。"
+        "en": "I spoke loudly so that the people at the back could hear me too.",
+        "zhHant": "我大聲說話，讓後面的人也聽得到。"
       }
     ]
   },
@@ -473,12 +473,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "家族（　）ために、毎日がんばって働いています。",
-        "furigana": "{家族|かぞく}（　）ために、{毎日|まいにち}がんばって{働|はたら}いています。",
+        "ja": "家族（　）ために、毎日働いています。",
+        "furigana": "{家族|かぞく}（　）ために、{毎日|まいにち}{働|はたら}いています。",
         "options": ["に", "の", "が", "を"],
         "answer": 1,
-        "en": "I work hard every day for my family.",
-        "zhHant": "我為了家人每天努力工作。"
+        "en": "I work every day for my family.",
+        "zhHant": "我為了家人每天工作。"
       },
       {
         "kind": "form",
@@ -558,30 +558,30 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この箱は、おもちゃを（　）のに使っています。",
-        "furigana": "この{箱|はこ}は、おもちゃを（　）のに{使|つか}っています。",
+        "ja": "この箱は、本を（　）のに使っています。",
+        "furigana": "この{箱|はこ}は、{本|ほん}を（　）のに{使|つか}っています。",
         "options": ["{入|い}れて", "{入|い}れる", "{入|い}れます", "{入|い}れ"],
         "answer": 1,
-        "en": "I use this box for keeping toys in.",
-        "zhHant": "這個箱子是用來裝玩具的。"
+        "en": "I use this box for keeping books in.",
+        "zhHant": "這個箱子是用來裝書的。"
       },
       {
         "kind": "form",
-        "ja": "ここから空港まで（　）、どのぐらいかかりますか。",
-        "furigana": "ここから{空港|くうこう}まで（　）、どのぐらいかかりますか。",
+        "ja": "ここから駅まで（　）、どのぐらいかかりますか。",
+        "furigana": "ここから{駅|えき}まで（　）、どのぐらいかかりますか。",
         "options": ["{行|い}くように", "{行|い}きのに", "{行|い}ったのに", "{行|い}くのに"],
         "answer": 3,
-        "en": "How long does it take to get from here to the airport?",
-        "zhHant": "從這裡到機場要多久？"
+        "en": "How long does it take to get from here to the station?",
+        "zhHant": "從這裡到車站要多久？"
       },
       {
         "kind": "form",
-        "ja": "ケーキを作る（　）、卵が三つ必要です。",
-        "furigana": "ケーキを{作|つく}る（　）、{卵|たまご}が{三|みっ}つ{必要|ひつよう}です。",
+        "ja": "この料理を作る（　）、卵を三つ使います。",
+        "furigana": "この{料理|りょうり}を{作|つく}る（　）、{卵|たまご}を{三|みっ}つ{使|つか}います。",
         "options": ["のに", "ように", "ことが", "ばかり"],
         "answer": 0,
-        "en": "You need three eggs to make the cake.",
-        "zhHant": "做這個蛋糕需要三顆蛋。"
+        "en": "You use three eggs to make this dish.",
+        "zhHant": "做這道菜要用三顆蛋。"
       }
     ],
     "order": [

@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "お客様、コーヒーを（　）か。",
-        "furigana": "お{客様|きゃくさま}、コーヒーを（　）か。",
+        "ja": "先生、コーヒーを（　）か。",
+        "furigana": "{先生|せんせい}、コーヒーを（　）か。",
         "options": ["いただきます", "{申|もう}します", "{召|め}し{上|あ}がります", "{参|まい}ります"],
         "answer": 2,
-        "en": "Would you like some coffee?",
-        "zhHant": "這位客人，您要喝咖啡嗎？"
+        "en": "Would you like some coffee, Sensei?",
+        "zhHant": "老師，您要喝咖啡嗎？"
       },
       {
         "kind": "form",
@@ -153,10 +153,10 @@
     "order": [
       {
         "prefix": "{部長|ぶちょう}は",
-        "pieces": ["{何時|なんじ}", "ごろ", "お{戻|もど}り", "に"],
+        "pieces": ["{何時|なんじ}", "ごろ", "お{帰|かえ}り", "に"],
         "suffix": "なりますか。",
-        "en": "Around what time will the manager be back?",
-        "zhHant": "部長大概幾點回來呢？"
+        "en": "Around what time will the manager go home?",
+        "zhHant": "部長大概幾點回家呢？"
       }
     ]
   },
@@ -227,12 +227,12 @@
       },
       {
         "kind": "form",
-        "ja": "どうぞ、この写真を（　）ください。",
-        "furigana": "どうぞ、この{写真|しゃしん}を（　）ください。",
-        "options": ["お{見|み}", "{拝見|はいけん}", "ご{覧|らん}", "{見|み}"],
+        "ja": "どうぞ、こちらに（　）ください。",
+        "furigana": "どうぞ、こちらに（　）ください。",
+        "options": ["お{座|すわ}って", "{座|すわ}り", "お{座|すわ}り", "お{座|すわ}る"],
         "answer": 2,
-        "en": "Please take a look at this photo.",
-        "zhHant": "請看這張照片。"
+        "en": "Please have a seat here.",
+        "zhHant": "請坐這邊。"
       }
     ],
     "order": [
@@ -455,21 +455,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "駅まで車でお（　）します。",
-        "furigana": "{駅|えき}まで{車|くるま}でお（　）します。",
-        "options": ["{送|おく}って", "{送|おく}り", "{送|おく}る", "{送|おく}った"],
+        "ja": "では、写真をお（　）します。",
+        "furigana": "では、{写真|しゃしん}をお（　）します。",
+        "options": ["{見|み}せて", "{見|み}せ", "{見|み}せる", "{見|み}せた"],
         "answer": 1,
-        "en": "I'll drive you to the station.",
-        "zhHant": "我開車送您到車站。"
+        "en": "Well then, let me show you the photos.",
+        "zhHant": "那麼，我來給您看照片。"
       },
       {
         "kind": "form",
-        "ja": "では、使い方を私がご（　）。",
-        "furigana": "では、{使|つか}い{方|かた}を{私|わたし}がご（　）。",
+        "ja": "では、来週の予定を私がご（　）。",
+        "furigana": "では、{来週|らいしゅう}の{予定|よてい}を{私|わたし}がご（　）。",
         "options": ["{説明|せつめい}になります", "{説明|せつめい}ください", "{説明|せつめい}します", "{説明|せつめい}なさいます"],
         "answer": 2,
-        "en": "Well then, let me explain how to use it.",
-        "zhHant": "那麼，由我來為您說明使用方法。"
+        "en": "Well then, let me explain next week's schedule.",
+        "zhHant": "那麼，由我來為您說明下週的行程。"
       },
       {
         "kind": "form",

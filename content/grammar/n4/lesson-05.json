@@ -66,21 +66,21 @@
       },
       {
         "kind": "form",
-        "ja": "日本へ行ったら、お祭りを見て（　）です。",
-        "furigana": "{日本|にほん}へ{行|い}ったら、お{祭|まつ}りを{見|み}て（　）です。",
+        "ja": "日本へ行ったら、富士山を見て（　）です。",
+        "furigana": "{日本|にほん}へ{行|い}ったら、{富士山|ふじさん}を{見|み}て（　）です。",
         "options": ["みる", "みて", "みた", "みたい"],
         "answer": 3,
-        "en": "When I go to Japan, I'd like to see a festival.",
-        "zhHant": "去日本的話，我想去看看祭典。"
+        "en": "When I go to Japan, I'd like to see Mt. Fuji.",
+        "zhHant": "去日本的話，我想去看看富士山。"
       }
     ],
     "order": [
       {
         "prefix": "{家|いえ}の{近|ちか}くに",
-        "pieces": ["{新|あたら}しい", "パン{屋|や}が", "できたので", "{行|い}って"],
+        "pieces": ["{新|あたら}しい", "パン{屋|や}が", "できたので", "{入|はい}って"],
         "suffix": "みました。",
-        "en": "A new bakery opened near my house, so I went to check it out.",
-        "zhHant": "我家附近開了一家新的麵包店，所以我去看了看。"
+        "en": "A new bakery opened near my house, so I went in to check it out.",
+        "zhHant": "我家附近開了一家新的麵包店，所以我進去看了看。"
       }
     ]
   },
@@ -236,12 +236,12 @@
       },
       {
         "kind": "form",
-        "ja": "このパンはもう（　）ありますから、すぐ食べられます。",
-        "furigana": "このパンはもう（　）ありますから、すぐ{食|た}べられます。",
+        "ja": "このパンはもう（　）ありますから、いつでも食べられます。",
+        "furigana": "このパンはもう（　）ありますから、いつでも{食|た}べられます。",
         "options": ["{切|き}れて", "{切|き}り", "{切|き}る", "{切|き}って"],
         "answer": 3,
-        "en": "This bread has already been sliced, so you can eat it right away.",
-        "zhHant": "這個麵包已經切好了，馬上就可以吃。"
+        "en": "This bread has already been sliced, so you can eat it any time.",
+        "zhHant": "這個麵包已經切好了，隨時都可以吃。"
       }
     ],
     "order": [
@@ -321,11 +321,11 @@
       },
       {
         "kind": "form",
-        "ja": "あっ、バスが行って（　）。",
-        "furigana": "あっ、バスが{行|い}って（　）。",
+        "ja": "あっ、バスが出て（　）。",
+        "furigana": "あっ、バスが{出|で}て（　）。",
         "options": ["しまいた", "しまうた", "しまんだ", "しまった"],
         "answer": 3,
-        "en": "Oh no, the bus has gone!",
+        "en": "Oh no, the bus has left!",
         "zhHant": "啊，公車開走了！"
       }
     ],
@@ -493,7 +493,7 @@
     "order": [
       {
         "prefix": "{最近|さいきん}、",
-        "pieces": ["{日本|にほん}に", "{来|く}る", "{外国人|がいこくじん}が", "{増|ふ}えて"],
+        "pieces": ["{日本|にほん}に", "{来|く}る", "{外国人|がいこくじん}が", "{多|おお}くなって"],
         "suffix": "きました。",
         "en": "Recently, more and more foreigners have been coming to Japan.",
         "zhHant": "最近來日本的外國人越來越多了。"
@@ -549,21 +549,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ちょっとこの手紙を（　）きます。すぐ戻ります。",
-        "furigana": "ちょっとこの{手紙|てがみ}を（　）きます。すぐ{戻|もど}ります。",
+        "ja": "ちょっとこの手紙を（　）きます。五分で戻ります。",
+        "furigana": "ちょっとこの{手紙|てがみ}を（　）きます。{五分|ごふん}で{戻|もど}ります。",
         "options": ["{出|だ}し", "{出|だ}す", "{出|だ}して", "{出|だ}した"],
         "answer": 2,
-        "en": "I'll just go and mail this letter. I'll be right back.",
-        "zhHant": "我去寄一下這封信，馬上回來。"
+        "en": "I'll just go and mail this letter. I'll be back in five minutes.",
+        "zhHant": "我去寄一下這封信，五分鐘就回來。"
       },
       {
         "kind": "form",
-        "ja": "あ、傘を忘れました。すぐ（　）。",
-        "furigana": "あ、{傘|かさ}を{忘|わす}れました。すぐ（　）。",
+        "ja": "あ、傘を忘れました。ちょっと（　）。",
+        "furigana": "あ、{傘|かさ}を{忘|わす}れました。ちょっと（　）。",
         "options": ["{取|と}ってきます", "{取|と}りてきます", "{取|と}るきます", "{取|と}ってきります"],
         "answer": 0,
-        "en": "Oh, I forgot my umbrella. I'll go back and get it right away.",
-        "zhHant": "啊，我忘了帶傘，馬上回去拿。"
+        "en": "Oh, I forgot my umbrella. I'll go and get it.",
+        "zhHant": "啊，我忘了帶傘，我去拿一下。"
       }
     ],
     "order": [

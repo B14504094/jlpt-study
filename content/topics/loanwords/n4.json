@@ -632,10 +632,10 @@
         },
         {
           "id": "n4-q-loanwords-14",
-          "ja": "{新|あたら}しい{商品|しょうひん}について、（　）に{答|こた}えてください。",
+          "ja": "この{店|みせ}について、（　）に{答|こた}えてください。",
           "options": ["アレルギー", "ランドセル", "アンケート", "エネルギー"],
           "answer": 2,
-          "translation": { "en": "Please answer the questionnaire about the new product.", "zhHant": "請填寫關於新商品的問卷。" },
+          "translation": { "en": "Please answer the questionnaire about this shop.", "zhHant": "請填寫關於這家店的問卷。" },
           "explain": {
             "en": "アンケート, from French, is a questionnaire, so you answer it with {答|こた}える. アレルギー is an allergy, ランドセル a school backpack and エネルギー energy.",
             "zhHant": "來自法語的「アンケート」是問卷，所以用「{答|こた}える」。「アレルギー」是過敏，「ランドセル」是小學生的書包，「エネルギー」是能量。"

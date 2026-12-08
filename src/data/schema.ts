@@ -583,6 +583,11 @@ export const ListeningItemSchema = z.strictObject({
   /** Printed on the page for task / point / integrated; only heard for the other formats. */
   options: z.array(text).min(3).max(4),
   answer: z.number().int().min(0).max(3),
+  /**
+   * N3–N1: words of the question or the choices that no earlier step has taught, shown with their meaning above the
+   * choices (like the 注 notes of the real test). N5 and N4 use taught words only.
+   */
+  gloss: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(1).optional(),
   /** Translation of everything that is spoken, lines separated by a line break. */
   translation: LocalizedSchema,
   explain: LocalizedSchema,
