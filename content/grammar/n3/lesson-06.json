@@ -211,10 +211,10 @@
         "kind": "form",
         "ja": "（　）にもかかわらず、会場には大勢の人が集まりました。",
         "furigana": "（　）にもかかわらず、{会場|かいじょう}には{大勢|おおぜい}の{人|ひと}が{集|あつ}まりました。",
-        "options": ["{大雨|おおあめ}の", "{大雨|おおあめ}", "{大雨|おおあめ}だ", "{大雨|おおあめ}な"],
+        "options": ["{雨|あめ}の", "{雨|あめ}", "{雨|あめ}だ", "{雨|あめ}な"],
         "answer": 1,
-        "en": "Despite the heavy rain, a large crowd gathered at the venue.",
-        "zhHant": "儘管下大雨，會場還是聚集了很多人。"
+        "en": "Despite the rain, a large crowd gathered at the venue.",
+        "zhHant": "儘管下雨，會場還是聚集了很多人。"
       },
       {
         "kind": "form",
@@ -515,10 +515,10 @@
         "kind": "form",
         "ja": "（　）にしては、この子は字がとても上手です。",
         "furigana": "（　）にしては、この{子|こ}は{字|じ}がとても{上手|じょうず}です。",
-        "options": ["{小学生|しょうがくせい}の", "{小学生|しょうがくせい}だ", "{小学生|しょうがくせい}", "{小学生|しょうがくせい}な"],
+        "options": ["{中学生|ちゅうがくせい}の", "{中学生|ちゅうがくせい}だ", "{中学生|ちゅうがくせい}", "{中学生|ちゅうがくせい}な"],
         "answer": 2,
-        "en": "This child's handwriting is very good for an elementary school student.",
-        "zhHant": "以小學生來說，這孩子的字寫得非常好。"
+        "en": "This child's handwriting is very good for a junior high school student.",
+        "zhHant": "以國中生來說，這孩子的字寫得非常好。"
       },
       {
         "kind": "form",

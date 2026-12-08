@@ -124,12 +124,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "読み（　）の本が、ベッドの横に何冊もあります。",
-        "furigana": "{読|よ}み（　）の{本|ほん}が、ベッドの{横|よこ}に{何冊|なんさつ}もあります。",
+        "ja": "書き（　）の手紙が、机の上に何枚もあります。",
+        "furigana": "{書|か}き（　）の{手紙|てがみ}が、{机|つくえ}の{上|うえ}に{何枚|なんまい}もあります。",
         "options": ["すぎ", "かけ", "ながら", "たい"],
         "answer": 1,
-        "en": "There are several half-read books beside my bed.",
-        "zhHant": "床邊放著好幾本看到一半的書。"
+        "en": "There are several half-written letters on my desk.",
+        "zhHant": "桌上放著好幾封寫到一半的信。"
       },
       {
         "kind": "form",
@@ -144,10 +144,10 @@
     "order": [
       {
         "prefix": "{電話|でんわ}が{鳴|な}ったので、",
-        "pieces": ["{洗|あら}い", "かけの", "お{皿|さら}を", "{置|お}いて"],
+        "pieces": ["{食|た}べ", "かけの", "パンを", "{置|お}いて"],
         "suffix": "{電話|でんわ}に{出|で}ました。",
-        "en": "The phone rang, so I put down the dish I was washing and answered it.",
-        "zhHant": "電話響了，所以我放下洗到一半的盤子去接電話。"
+        "en": "The phone rang, so I put down the bread I was eating and answered it.",
+        "zhHant": "電話響了，所以我放下吃到一半的麵包去接電話。"
       }
     ]
   },
@@ -202,28 +202,28 @@
         "kind": "form",
         "ja": "駅前の店は、年々（　）ばかりです。",
         "furigana": "{駅前|えきまえ}の{店|みせ}は、{年々|ねんねん}（　）ばかりです。",
-        "options": ["{減|へ}った", "{減|へ}ろう", "{減|へ}る", "{減|へ}らない"],
+        "options": ["{増|ふ}えた", "{増|ふ}えよう", "{増|ふ}える", "{増|ふ}えない"],
         "answer": 2,
-        "en": "The shops in front of the station keep dwindling year after year.",
-        "zhHant": "車站前的店家一年比一年少。"
+        "en": "The shops in front of the station keep increasing year after year.",
+        "zhHant": "車站前的店家一年比一年多。"
       },
       {
         "kind": "form",
-        "ja": "何度言っても聞かないので、息子がゲームをする時間は長くなる（　）です。",
-        "furigana": "{何度|なんど}{言|い}っても{聞|き}かないので、{息子|むすこ}がゲームをする{時間|じかん}は{長|なが}くなる（　）です。",
+        "ja": "何度言っても聞かないので、息子がテレビを見る時間は長くなる（　）です。",
+        "furigana": "{何度|なんど}{言|い}っても{聞|き}かないので、{息子|むすこ}がテレビを{見|み}る{時間|じかん}は{長|なが}くなる（　）です。",
         "options": ["うち", "とたん", "ばかり", "たび"],
         "answer": 2,
-        "en": "My son won't listen however often I tell him, so the time he spends gaming just keeps getting longer.",
-        "zhHant": "不管說了幾次他都不聽，所以兒子玩遊戲的時間越來越長。"
+        "en": "My son won't listen however often I tell him, so the time he spends watching TV just keeps getting longer.",
+        "zhHant": "不管說了幾次他都不聽，所以兒子看電視的時間越來越長。"
       }
     ],
     "order": [
       {
         "prefix": "{仕事|しごと}が{忙|いそが}しくて、",
-        "pieces": ["ストレス", "が", "たまる", "ばかり"],
+        "pieces": ["{疲|つか}れ", "が", "たまる", "ばかり"],
         "suffix": "です。",
-        "en": "Work is so busy that my stress just keeps building up.",
-        "zhHant": "工作太忙，壓力一直累積。"
+        "en": "Work is so busy that my fatigue just keeps building up.",
+        "zhHant": "工作太忙，疲勞一直累積。"
       }
     ]
   },
@@ -285,12 +285,12 @@
       },
       {
         "kind": "form",
-        "ja": "この10年、町の人口は減る（　）です。",
-        "furigana": "この10{年|ねん}、{町|まち}の{人口|じんこう}は{減|へ}る（　）です。",
+        "ja": "この10年、町の人口は増える（　）です。",
+        "furigana": "この10{年|ねん}、{町|まち}の{人口|じんこう}は{増|ふ}える（　）です。",
         "options": ["{最中|さいちゅう}", "{一方|いっぽう}", "とたん", "ついで"],
         "answer": 1,
-        "en": "Over the past ten years, the town's population has kept falling.",
-        "zhHant": "這十年來，鎮上的人口一直在減少。"
+        "en": "Over the past ten years, the town's population has kept growing.",
+        "zhHant": "這十年來，鎮上的人口一直在增加。"
       }
     ],
     "order": [
@@ -361,12 +361,12 @@
       },
       {
         "kind": "form",
-        "ja": "雪が解けて、春が近づき（　）。",
-        "furigana": "{雪|ゆき}が{解|と}けて、{春|はる}が{近|ちか}づき（　）。",
+        "ja": "雪が少なくなって、春になり（　）。",
+        "furigana": "{雪|ゆき}が{少|すく}なくなって、{春|はる}になり（　）。",
         "options": ["おわります", "すぎます", "つつあります", "やすいです"],
         "answer": 2,
-        "en": "The snow is melting, and spring is drawing near.",
-        "zhHant": "雪開始融化，春天的腳步越來越近了。"
+        "en": "The snow is getting less, and it's gradually turning into spring.",
+        "zhHant": "雪越來越少，春天漸漸到來了。"
       }
     ],
     "order": [

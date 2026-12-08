@@ -102,6 +102,9 @@
     "script": [{ "speaker": "F", "ja": "ご{注文|ちゅうもん}の{本|ほん}が{届|とど}きましたので、ご{都合|つごう}のいいときにお{越|こ}しください。" }],
     "options": ["わかりました。{明日|あした}の{午後|ごご}、{取|と}りに{伺|うかが}います。", "わかりました。{明日|あした}の{午後|ごご}、{届|とど}けてください。", "わかりました。では、{明日|あした}の{午後|ごご}お{越|こ}しください。"],
     "answer": 0,
+    "gloss": [
+      { "ja": "お{越|こ}し", "meaning": { "en": "coming (honorific)", "zhHant": "蒞臨、來訪（敬語）" } }
+    ],
     "translation": {
       "en": "Woman: The book you ordered has arrived, so please come by whenever it's convenient for you.\n1. All right. I'll come and pick it up tomorrow afternoon.\n2. All right. Please deliver it tomorrow afternoon.\n3. All right. Then please come tomorrow afternoon.",
       "zhHant": "女：您訂購的書已經到了，請在您方便的時候過來一趟。\n1. 好的，我明天下午過去拿。\n2. 好的，請明天下午送過來。\n3. 好的，那請您明天下午過來。"

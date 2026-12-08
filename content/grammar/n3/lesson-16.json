@@ -133,12 +133,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "お客様から連絡があり、少し遅れる（　）ことです。",
-        "furigana": "お{客様|きゃくさま}から{連絡|れんらく}があり、{少|すこ}し{遅|おく}れる（　）ことです。",
+        "ja": "先生から連絡があり、少し遅れる（　）ことです。",
+        "furigana": "{先生|せんせい}から{連絡|れんらく}があり、{少|すこ}し{遅|おく}れる（　）ことです。",
         "options": ["とも", "での", "との", "にの"],
         "answer": 2,
-        "en": "A customer got in touch to say they'll be a little late.",
-        "zhHant": "客人聯絡說會晚一點到。"
+        "en": "The teacher got in touch to say he'll be a little late.",
+        "zhHant": "老師聯絡說會晚一點到。"
       },
       {
         "kind": "form",

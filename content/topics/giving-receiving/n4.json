@@ -52,11 +52,11 @@
         {
           "id": "n4-q-giving-receiving-02",
           "ask": { "en": "Your teacher is carrying a pile of books. Which offer is polite?", "zhHant": "老師抱著一大疊書。哪一句是有禮貌的提議？" },
-          "options": ["お{手伝|てつだ}いしましょうか。", "{手伝|てつだ}ってあげましょうか。", "{手伝|てつだ}ってくれましょうか。", "{手伝|てつだ}ってもらいましょうか。"],
+          "options": ["お{持|も}ちしましょうか。", "{持|も}ってあげましょうか。", "{持|も}ってくれましょうか。", "{持|も}ってもらいましょうか。"],
           "answer": 0,
           "explain": {
-            "en": "お{手伝|てつだ}いしましょうか is a humble offer and suits a teacher. 〜てあげましょうか sounds as if you are doing them a favour. 〜てくれましょうか is not a real form, and 〜てもらいましょうか means \"shall we get someone to help?\"",
-            "zhHant": "「お{手伝|てつだ}いしましょうか」是謙虛的提議，適合對老師說。「〜てあげましょうか」聽起來像在施恩。「〜てくれましょうか」不是正確的說法，「〜てもらいましょうか」是『要不要請別人幫忙』的意思。"
+            "en": "お{持|も}ちしましょうか is a humble offer and suits a teacher. 〜てあげましょうか sounds as if you are doing them a favour. 〜てくれましょうか is not a real form, and 〜てもらいましょうか means \"shall we get someone to carry them?\"",
+            "zhHant": "「お{持|も}ちしましょうか」是謙虛的提議，適合對老師說。「〜てあげましょうか」聽起來像在施恩。「〜てくれましょうか」不是正確的說法，「〜てもらいましょうか」是『要不要請別人幫忙拿』的意思。"
           }
         }
       ]
@@ -204,11 +204,11 @@
         {
           "id": "n4-q-giving-receiving-07",
           "ask": { "en": "Which sentence describes the same event?", "zhHant": "哪一句說的是同一件事？" },
-          "ja": "{兄|あに}が{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてくれました。",
+          "ja": "{兄|あに}が{英語|えいご}の{宿題|しゅくだい}を{教|おし}えてくれました。",
           "options": [
-            "わたしは{兄|あに}に{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてもらいました。",
-            "わたしは{兄|あに}に{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてあげました。",
-            "{兄|あに}はわたしに{数学|すうがく}の{宿題|しゅくだい}を{教|おし}えてもらいました。"
+            "わたしは{兄|あに}に{英語|えいご}の{宿題|しゅくだい}を{教|おし}えてもらいました。",
+            "わたしは{兄|あに}に{英語|えいご}の{宿題|しゅくだい}を{教|おし}えてあげました。",
+            "{兄|あに}はわたしに{英語|えいご}の{宿題|しゅくだい}を{教|おし}えてもらいました。"
           ],
           "answer": 0,
           "explain": {
@@ -380,12 +380,12 @@
       "quiz": [
         {
           "id": "n4-q-giving-receiving-12",
-          "ask": { "en": "You want your boss to check your report. Which request is appropriate?", "zhHant": "你想請上司看一下你的報告。哪一個請求恰當？" },
-          "options": ["レポートを{見|み}ていただけませんか。", "レポートを{見|み}てくれる？", "レポートを{見|み}てあげませんか。", "レポートを{見|み}てもらいますか。"],
+          "ask": { "en": "You want your teacher to check your essay. Which request is appropriate?", "zhHant": "你想請老師看一下你寫的作文。哪一個請求恰當？" },
+          "options": ["{作文|さくぶん}を{見|み}ていただけませんか。", "{作文|さくぶん}を{見|み}てくれる？", "{作文|さくぶん}を{見|み}てあげませんか。", "{作文|さくぶん}を{見|み}てもらいますか。"],
           "answer": 0,
           "explain": {
-            "en": "〜ていただけませんか is a very polite request and suits a boss. 〜てくれる？ is for friends. 〜てあげませんか asks the boss to do a favour for someone else, and 〜てもらいますか asks whether the boss will get someone to look at it.",
-            "zhHant": "「〜ていただけませんか」是非常禮貌的請求，適合對上司說。「〜てくれる？」是對朋友說的。「〜てあげませんか」是請上司為別人做事，「〜てもらいますか」則是問上司要不要請別人看。"
+            "en": "〜ていただけませんか is a very polite request and suits a teacher. 〜てくれる？ is for friends. 〜てあげませんか asks the teacher to do a favour for someone else, and 〜てもらいますか asks whether the teacher will get someone to look at it.",
+            "zhHant": "「〜ていただけませんか」是非常禮貌的請求，適合對老師說。「〜てくれる？」是對朋友說的。「〜てあげませんか」是請老師為別人做事，「〜てもらいますか」則是問老師要不要請別人看。"
           }
         },
         {

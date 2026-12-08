@@ -200,12 +200,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "地震のときは、近所の人と助け（　）ことが大切です。",
-        "furigana": "{地震|じしん}のときは、{近所|きんじょ}の{人|ひと}と{助|たす}け（　）ことが{大切|たいせつ}です。",
+        "ja": "テストの前は、友達と教え（　）ようにしています。",
+        "furigana": "テストの{前|まえ}は、{友達|ともだち}と{教|おし}え（　）ようにしています。",
         "options": ["{合|あ}う", "{直|なお}す", "きる", "{込|こ}む"],
         "answer": 0,
-        "en": "When there's an earthquake, it's important to help each other with your neighbours.",
-        "zhHant": "發生地震的時候，和鄰居互相幫助是很重要的。"
+        "en": "Before tests, I make a point of teaching each other things with my friends.",
+        "zhHant": "考試前，我會盡量和朋友互相教對方。"
       },
       {
         "kind": "form",
@@ -276,21 +276,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼は自分がいちばん正しいと（　）いて、人の話を聞きません。",
-        "furigana": "{彼|かれ}は{自分|じぶん}がいちばん{正|ただ}しいと（　）いて、{人|ひと}の{話|はなし}を{聞|き}きません。",
-        "options": ["{思|おも}い{出|だ}して", "{飛|と}び{込|こ}んで", "{思|おも}い{込|こ}んで", "{申|もう}し{込|こ}んで"],
+        "ja": "ネットで日本語教室に（　）、来月から通います。",
+        "furigana": "ネットで{日本語|にほんご}{教室|きょうしつ}に（　）、{来月|らいげつ}から{通|かよ}います。",
+        "options": ["{思|おも}い{出|だ}して", "{話|はな}し{合|あ}って", "{申|もう}し{込|こ}んで", "{考|かんが}え{込|こ}んで"],
         "answer": 2,
-        "en": "He's convinced he's the one who's right and won't listen to anyone.",
-        "zhHant": "他深信自己最正確，都不聽別人的話。"
+        "en": "I'll sign up for a Japanese class online and start going next month.",
+        "zhHant": "我在網路上報名日語課程，下個月開始去上課。"
       },
       {
         "kind": "form",
-        "ja": "急に雨が降ってきたので、近くの店に（　）込みました。",
-        "furigana": "{急|きゅう}に{雨|あめ}が{降|ふ}ってきたので、{近|ちか}くの{店|みせ}に（　）{込|こ}みました。",
-        "options": ["{飛|と}ん", "{飛|と}ぶ", "{飛|と}んで", "{飛|と}び"],
+        "ja": "先生に難しいことを聞かれて、しばらく（　）込んでしまいました。",
+        "furigana": "{先生|せんせい}に{難|むずか}しいことを{聞|き}かれて、しばらく（　）{込|こ}んでしまいました。",
+        "options": ["{考|かんが}える", "{考|かんが}えて", "{考|かんが}えた", "{考|かんが}え"],
         "answer": 3,
-        "en": "It suddenly started to rain, so I dashed into a nearby shop.",
-        "zhHant": "突然下起雨來，所以我衝進了附近的店。"
+        "en": "The teacher asked me something difficult, and I was lost in thought for a while.",
+        "zhHant": "老師問了我一個很難的問題，我陷入沉思好一陣子。"
       }
     ],
     "order": [
@@ -352,21 +352,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "テレビを（　）っぱなしにして、出かけてしまいました。",
-        "furigana": "テレビを（　）っぱなしにして、{出|で}かけてしまいました。",
-        "options": ["つけて", "つける", "つけ", "つけた"],
+        "ja": "服を（　）っぱなしにして、出かけてしまいました。",
+        "furigana": "{服|ふく}を（　）っぱなしにして、{出|で}かけてしまいました。",
+        "options": ["{脱|ぬ}いで", "{脱|ぬ}ぐ", "{脱|ぬ}ぎ", "{脱|ぬ}いだ"],
         "answer": 2,
-        "en": "I went out and left the TV on.",
-        "zhHant": "我電視沒關就出門了。"
+        "en": "I went out and left my clothes lying where I took them off.",
+        "zhHant": "我把脫下來的衣服丟在原地就出門了。"
       },
       {
         "kind": "particle",
-        "ja": "窓を開けっぱなし（　）しないでください。",
-        "furigana": "{窓|まど}を{開|あ}けっぱなし（　）しないでください。",
+        "ja": "荷物を置きっぱなし（　）しないでください。",
+        "furigana": "{荷物|にもつ}を{置|お}きっぱなし（　）しないでください。",
         "options": ["で", "が", "と", "に"],
         "answer": 3,
-        "en": "Please don't leave the window open.",
-        "zhHant": "請不要讓窗戶一直開著。"
+        "en": "Please don't leave your luggage lying around.",
+        "zhHant": "請不要把行李一直放著不管。"
       }
     ],
     "order": [

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "n4-v-0660",
+    "zh": ["電子郵件", "郵件"],
+    "ex": {
+      "ja": "友だちにメールを書きました。",
+      "furigana": "{友|とも}だちにメールを{書|か}きました。",
+      "target": "メール",
+      "en": "I wrote an e-mail to my friend.",
+      "zh": "我寫了一封電子郵件給朋友。"
+    },
+    "tags": ["communication", "technology"],
+    "freq": 1
+  },
+  {
+    "id": "n4-v-0661",
+    "zh": ["通知", "公告"],
+    "ex": {
+      "ja": "学校からお知らせが来ました。",
+      "furigana": "{学校|がっこう}からお{知|し}らせが{来|き}ました。",
+      "target": "お知らせ",
+      "en": "A notice came from the school.",
+      "zh": "學校寄來了通知。"
+    },
+    "tags": ["communication", "school"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0662",
+    "zh": ["票", "入場券"],
+    "ex": {
+      "ja": "コンサートのチケットを二枚買いました。",
+      "furigana": "コンサートのチケットを{二枚|にまい}{買|か}いました。",
+      "target": "チケット",
+      "en": "I bought two tickets for the concert.",
+      "zh": "我買了兩張演唱會的票。"
+    },
+    "tags": ["travel", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0663",
+    "zh": ["社團", "俱樂部"],
+    "ex": {
+      "ja": "妹は学校の音楽クラブに入っています。",
+      "furigana": "{妹|いもうと}は{学校|がっこう}の{音楽|おんがく}クラブに{入|はい}っています。",
+      "target": "クラブ",
+      "en": "My younger sister is in the school music club.",
+      "zh": "我妹妹參加了學校的音樂社團。"
+    },
+    "tags": ["school", "hobbies"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0664",
+    "zh": ["番茄"],
+    "ex": {
+      "ja": "サラダにトマトを入れました。",
+      "furigana": "サラダにトマトを{入|い}れました。",
+      "target": "トマト",
+      "en": "I put tomatoes in the salad.",
+      "zh": "我在沙拉裡放了番茄。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0665",
+    "zh": ["天婦羅", "日式炸物"],
+    "ex": {
+      "ja": "昨日、友だちと天ぷらを食べました。",
+      "furigana": "{昨日|きのう}、{友|とも}だちと{天|てん}ぷらを{食|た}べました。",
+      "target": "天ぷら",
+      "en": "Yesterday I ate tempura with a friend.",
+      "zh": "昨天我和朋友一起吃了天婦羅。"
+    },
+    "tags": ["food"],
+    "freq": 2
+  },
+  {
+    "id": "n4-v-0666",
+    "zh": ["每次"],
+    "ex": {
+      "ja": "毎回、テストの前に勉強します。",
+      "furigana": "{毎回|まいかい}、テストの{前|まえ}に{勉強|べんきょう}します。",
+      "target": "毎回",
+      "en": "I study before the test every time.",
+      "zh": "我每次都會在考試前讀書。"
+    },
+    "tags": ["time", "daily"],
+    "freq": 2
+  }
+]

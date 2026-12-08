@@ -308,7 +308,14 @@ nothing is copied or adapted from textbooks, JLPT past papers or other sites.
 **Teach before use.** A question, an option or an exercise of a study-path step (grammar `fill` and `order`, topic quiz
 questions, reading and listening questions, the checkpoint) may only use the words, kanji and forms that steps at or
 before it teach: earlier vocabulary lessons (and every lower level), the patterns of earlier grammar lessons, the lists
-of earlier topic pages, and the question's own glossary or word list. Furigana alone does not teach a word.
+of earlier topic pages, and the question's own word list (a topic `gloss`, kana words only). Furigana alone does not teach a word.
+Reading and listening are natural like the real test from N3 on: a word of a question or an option that no earlier step has
+taught is accepted when the passage `glossary` (reading) or the item's `gloss` (listening) explains it, as the test's 注 notes
+do. At N5 and N4 a glossary does not excuse anything: use taught words. Vocabulary, grammar, conjugation, kanji, topic and
+checkpoint questions are strict at every level. A common word that is on no list (メール, アプリ, 社員) is added to the level's
+vocabulary instead of being rewritten out: append it to `content/vocab/<level>/base.json` with a new id, author it in a new
+`done/batch-NN.json`, and list its id in `content/vocab/pinned.json` for that level (one extra named lesson, after the numbered
+ones), then put that lesson's number as a `vocab` step early in `content/path/<level>.json`.
 `npm run audit:taught` lists what breaks the rule, and `npm run audit:taught -- --known N5 grammar:3` prints every word a
 learner knows right after that step, to rewrite with. N5 must be clean; the N4–N1 questions that broke the rule when the
 check was added are listed in `content/taught-words-baseline.json` and may only leave it (`-- --shrink` after a fix).
@@ -451,6 +458,7 @@ Each file is a JSON array of scripts, read aloud by the device's Japanese voice.
   "script": [{ "speaker": "F", "ja": "…" }, { "speaker": "M", "ja": "…" }],   // M, F, M2, F2
   "options": ["…", "…", "…", "…"],
   "answer": 2,
+  // "gloss": [{ "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer", "zhHant": "作者" } }],   N3–N1 only: words of the question or the choices not taught yet, shown above the choices
   "translation": { "en": "line by line, separated by \n", "zhHant": "…" },
   "explain": { "en": "…", "zhHant": "…" }
 }

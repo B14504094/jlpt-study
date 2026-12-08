@@ -379,10 +379,10 @@
             "en": "You have been chatting about the weather and now want to ask about something different. Which word fits?",
             "zhHant": "你們剛才在聊天氣，現在你想問另一件事。要用哪一個詞？"
           },
-          "ja": "（　）、{山田|やまだ}さんの{引|ひ}っ{越|こ}しはもう{終|お}わりましたか。",
+          "ja": "（　）、{山田|やまだ}さんの{新|あたら}しい{家|いえ}はもう{決|き}まりましたか。",
           "options": ["ところで", "それで", "それに", "すると"],
           "answer": 0,
-          "translation": { "en": "By the way, has Yamada-san finished moving house?", "zhHant": "對了，山田搬家搬完了嗎？" },
+          "translation": { "en": "By the way, has Yamada-san decided on a new home yet?", "zhHant": "對了，山田已經決定好新家了嗎？" },
           "explain": {
             "en": "ところで moves to a new topic. それで would make the question a result of the weather talk, それに adds to the same topic, and すると introduces something that happened.",
             "zhHant": "「ところで」用來轉到新的話題。「それで」會讓這個問題變成聊天氣的結果，「それに」是在同一個話題上補充，「すると」則是帶出發生的事。"

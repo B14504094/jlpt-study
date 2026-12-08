@@ -40,10 +40,10 @@
       "quiz": [
         {
           "id": "n3-q-conjunctions-01",
-          "ja": "このアパートは{駅|えき}から{遠|とお}いです。（　）、{家賃|やちん}も{高|たか}いです。",
+          "ja": "このアパートは{駅|えき}から{遠|とお}いです。（　）、{部屋|へや}も{小|ちい}さいです。",
           "options": ["そのうえ", "ところが", "つまり", "そこで"],
           "answer": 0,
-          "translation": { "en": "This flat is far from the station. On top of that, the rent is high.", "zhHant": "這間公寓離車站很遠，再加上房租也很貴。" },
+          "translation": { "en": "This flat is far from the station. On top of that, the room is small.", "zhHant": "這間公寓離車站很遠，再加上房間也很小。" },
           "explain": {
             "en": "Both points are bad, so the second is added on top of the first: そのうえ. ところが introduces something unexpected, つまり restates the same thing in other words, and そこで introduces an action taken because of the situation.",
             "zhHant": "兩點都是缺點，第二點疊加在第一點上，所以用「そのうえ」。「ところが」引出出乎意料的事，「つまり」是換句話說，「そこで」引出因應情況而採取的行動。"
@@ -188,10 +188,10 @@
         },
         {
           "id": "n3-q-conjunctions-07",
-          "ja": "{私|わたし}はこの{案|あん}に{賛成|さんせい}できない。（　）、{一番|いちばん}{大切|たいせつ}な{問題|もんだい}が{解決|かいけつ}しないからだ。",
+          "ja": "{私|わたし}はこの{計画|けいかく}に{賛成|さんせい}できない。（　）、{一番|いちばん}{大切|たいせつ}な{問題|もんだい}が{解決|かいけつ}しないからだ。",
           "options": ["なぜなら", "したがって", "そのうえ", "ところが"],
           "answer": 0,
-          "translation": { "en": "I can't agree with this plan. That's because it doesn't solve the most important problem.", "zhHant": "我無法贊成這個方案，因為最重要的問題沒有解決。" },
+          "translation": { "en": "I can't agree with this plan. That's because it doesn't solve the most important problem.", "zhHant": "我無法贊成這個計畫，因為最重要的問題沒有解決。" },
           "explain": {
             "en": "The second sentence ends in 〜からだ and gives the reason for the first, so it starts with なぜなら. したがって would make it a conclusion drawn from the first sentence, the opposite direction; そのうえ adds another point, and ところが introduces an unexpected fact.",
             "zhHant": "第二句以「〜からだ」結尾，說明第一句的理由，所以開頭用「なぜなら」。「したがって」會變成從第一句推出的結論，方向正好相反；「そのうえ」是再補充一點，「ところが」是引出意外的事實。"
@@ -340,7 +340,7 @@
         },
         {
           "id": "n3-q-conjunctions-12",
-          "ja": "（　）、{次|つぎ}は{来年|らいねん}の{計画|けいかく}についてお{話|はな}しします。",
+          "ja": "（　）、{次|つぎ}は{来年|らいねん}の{計画|けいかく}について{話|はな}します。",
           "options": ["さて", "ところが", "しかも", "なぜなら"],
           "answer": 0,
           "translation": { "en": "Now, next I'll talk about next year's plans.", "zhHant": "那麼，接下來我要談談明年的計畫。" },

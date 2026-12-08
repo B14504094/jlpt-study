@@ -24,10 +24,14 @@
         "zhHant": "能力與目的"
       },
       "about": {
-        "en": "Grammar lesson 1 (Ability and purpose), with vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
-        "zhHant": "文法第 1 課（能力與目的），搭配單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
+        "en": "Grammar lesson 1 (Ability and purpose), with the extra everyday words, vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
+        "zhHant": "文法第 1 課（能力與目的），搭配補充常用單字、單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
       },
       "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 34
+        },
         {
           "kind": "vocab",
           "lesson": 1

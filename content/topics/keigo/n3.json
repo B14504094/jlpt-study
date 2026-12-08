@@ -77,13 +77,13 @@
         {
           "id": "n3-q-keigo-03",
           "ask": { "en": "Which word does the station announcement use?", "zhHant": "車站廣播用的是哪一個詞？" },
-          "ja": "まもなく、2{番線|ばんせん}に{電車|でんしゃ}が（　）。",
-          "options": ["{参|まい}ります", "{伺|うかが}います", "いらっしゃいます", "お{越|こ}しになります"],
+          "ja": "もうすぐ、2{番線|ばんせん}に{電車|でんしゃ}が（　）。",
+          "options": ["{参|まい}ります", "{伺|うかが}います", "いらっしゃいます", "お{着|つ}きになります"],
           "answer": 0,
           "translation": { "en": "A train will shortly arrive at platform 2.", "zhHant": "列車即將進入第二月台。" },
           "explain": {
-            "en": "{参|まい}ります is {丁重語|ていちょうご}, polite towards the passengers, so it can describe a train. いらっしゃいます and お{越|こ}しになります would treat the train with respect, as if it were an honoured guest, and {伺|うかが}います means visiting someone.",
-            "zhHant": "「{参|まい}ります」是「{丁重語|ていちょうご}」，是對乘客表示禮貌，所以可以用來描述電車。「いらっしゃいます」和「お{越|こ}しになります」等於把電車當成貴賓來尊敬，「{伺|うかが}います」則是拜訪某人。"
+            "en": "{参|まい}ります is {丁重語|ていちょうご}, polite towards the passengers, so it can describe a train. いらっしゃいます and お{着|つ}きになります would treat the train with respect, as if it were an honoured guest, and {伺|うかが}います means visiting someone.",
+            "zhHant": "「{参|まい}ります」是「{丁重語|ていちょうご}」，是對乘客表示禮貌，所以可以用來描述電車。「いらっしゃいます」和「お{着|つ}きになります」等於把電車當成貴賓來尊敬，「{伺|うかが}います」則是拜訪某人。"
           }
         }
       ]
@@ -336,7 +336,7 @@
             "zhHant": "哪一句的「〜させていただく」用得自然，因為真的牽涉到對方的允許？"
           },
           "options": [
-            "{体調|たいちょう}が{悪|わる}いので、{今日|きょう}は{早|はや}めに{帰|かえ}らせていただけませんか。",
+            "{気分|きぶん}が{悪|わる}いので、{今日|きょう}は{早|はや}く{帰|かえ}らせていただけませんか。",
             "{昨日|きのう}、{風邪|かぜ}をひかせていただきました。",
             "{陳|ちん}と{申|もう}させていただきます。",
             "{今朝|けさ}は{電車|でんしゃ}が{遅|おく}れさせていただきました。"
@@ -395,7 +395,7 @@
         {
           "id": "n3-q-keigo-11",
           "ask": { "en": "Which sentence contains double keigo?", "zhHant": "哪一句用了雙重敬語？" },
-          "options": ["{部長|ぶちょう}がおっしゃられました。", "{部長|ぶちょう}がおっしゃいました。", "{部長|ぶちょう}が{言|い}われました。", "{部長|ぶちょう}がお{話|はな}しになりました。"],
+          "options": ["{部長|ぶちょう}がおっしゃられました。", "{部長|ぶちょう}がおっしゃいました。", "{部長|ぶちょう}が{言|い}われました。", "{部長|ぶちょう}がお{帰|かえ}りになりました。"],
           "answer": 0,
           "explain": {
             "en": "おっしゃる is already respectful, and おっしゃられる adds the respectful 〜られる on top. The other three use just one layer: おっしゃる, the light respectful {言|い}われる, and お〜になる.",
@@ -405,11 +405,11 @@
         {
           "id": "n3-q-keigo-12",
           "ask": { "en": "Your boss is leaving the office before you. What do you say to her?", "zhHant": "上司比你先下班。你要對她說什麼？" },
-          "options": ["お{疲|つか}れさまでした。", "ご{苦労|くろう}さまでした。", "お{先|さき}に{失礼|しつれい}します。", "いただきます。"],
+          "options": ["お{疲|つか}れさまでした。", "お{大事|だいじ}にどうぞ。", "お{先|さき}に{失礼|しつれい}します。", "いただきます。"],
           "answer": 0,
           "explain": {
-            "en": "お{疲|つか}れさまでした is the right thing to say to a colleague or boss who is going home. ご{苦労|くろう}さまでした is said to people below you, so it sounds rude to a boss. お{先|さき}に{失礼|しつれい}します is what the person leaving says, and いただきます is said before eating.",
-            "zhHant": "對要下班的同事或上司，說「お{疲|つか}れさまでした」最恰當。「ご{苦労|くろう}さまでした」是對下位者說的，對上司說很沒禮貌。「お{先|さき}に{失礼|しつれい}します」是先走的人說的，「いただきます」則是吃飯前說的。"
+            "en": "お{疲|つか}れさまでした is the right thing to say to a colleague or boss who is going home. お{大事|だいじ}にどうぞ is said to someone who is ill or hurt. お{先|さき}に{失礼|しつれい}します is what the person leaving says, and いただきます is said before eating.",
+            "zhHant": "對要下班的同事或上司，說「お{疲|つか}れさまでした」最恰當。「お{大事|だいじ}にどうぞ」是對生病或受傷的人說的。「お{先|さき}に{失礼|しつれい}します」是先走的人說的，「いただきます」則是吃飯前說的。"
           }
         },
         {

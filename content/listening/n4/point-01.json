@@ -15,15 +15,15 @@
       { "speaker": "F", "ja": "そうだったんですか。それは{大変|たいへん}でしたね。" },
       { "speaker": "M", "ja": "ええ。{早|はや}く{起|お}きたのに、{二十分|にじゅっぷん}も{遅|おく}れてしまいました。" }
     ],
-    "options": ["{寝坊|ねぼう}したから", "{電車|でんしゃ}が{遅|おく}れたから", "{財布|さいふ}を{取|と}りに{帰|かえ}ったから", "{会社|かいしゃ}のカードをなくしたから"],
+    "options": ["{寝坊|ねぼう}したから", "{電車|でんしゃ}が{遅|おく}れたから", "{財布|さいふ}を{取|と}りに{帰|かえ}ったから", "かぎをなくしたから"],
     "answer": 2,
     "translation": {
       "en": "At an office, a woman and a man are talking.\nWhy was the man late?\nWoman: Yamada-san, you were late this morning. Did you oversleep?\nMan: No, today I actually got up earlier than usual.\nWoman: Then was the train late?\nMan: The train was on time as usual. Actually, after I got to the station, I realized I had left my wallet at home.\nWoman: So you went all the way home to get it?\nMan: Yes. There's a card in my wallet that I need to get into the office.\nWoman: I see. That must have been tough.\nMan: Yes. Even though I got up early, I ended up twenty minutes late.",
       "zhHant": "公司裡，女人和男人正在說話。\n男人為什麼遲到了？\n女：山田先生，你今天早上比較晚到呢。睡過頭了嗎？\n男：不是，我今天比平常還早起喔。\n女：那是電車誤點了嗎？\n男：電車跟平常一樣準時。其實是到了車站以後，才發現錢包忘在家裡了。\n女：所以你回家去拿了嗎？\n男：對。錢包裡有進公司要用的卡片。\n女：原來是這樣。那真是辛苦了。\n男：對啊。明明很早起床，結果還是遲到了20分鐘。"
     },
     "explain": {
-      "en": "He did not oversleep (he got up earlier than usual), and the train was on time (いつもどおり). He was late because he noticed at the station that he had left his wallet at home and went back for it ({取|と}りに{帰|かえ}った). The office card was in the wallet, but he did not lose it.",
-      "zhHant": "他沒有睡過頭（比平常還早起），電車也「いつもどおり」（跟平常一樣）。遲到是因為到車站才發現錢包忘在家，回家去拿（「{取|と}りに{帰|かえ}った」）。公司的卡片放在錢包裡，並沒有弄丟。"
+      "en": "He did not oversleep (he got up earlier than usual), and the train was on time (いつもどおり). He was late because he noticed at the station that he had left his wallet at home and went back for it ({取|と}りに{帰|かえ}った). He did not lose anything: the card he needs for the office was in the wallet at home, and no key is mentioned.",
+      "zhHant": "他沒有睡過頭（比平常還早起），電車也「いつもどおり」（跟平常一樣）。遲到是因為到車站才發現錢包忘在家，回家去拿（「{取|と}りに{帰|かえ}った」）。他並沒有弄丟東西：進公司要用的卡片放在家裡的錢包裡，對話中也沒有提到鑰匙。"
     }
   },
   {
@@ -120,18 +120,18 @@
       { "speaker": "M", "ja": "あ、そうか。……ううん、{入|はい}ってない。" },
       { "speaker": "F", "ja": "{昨日|きのう}、{帰|かえ}ってきてすぐ、テレビを{見|み}てたよね。テレビの{近|ちか}くは？" },
       { "speaker": "M", "ja": "うーん、ないなあ。" },
-      { "speaker": "F", "ja": "あ、これじゃない？ソファーの{下|した}に{落|お}ちてたよ。" },
+      { "speaker": "F", "ja": "あ、これじゃない？いすの{下|した}に{落|お}ちてたよ。" },
       { "speaker": "M", "ja": "あ、それだ！よかった。ありがとう。" }
     ],
-    "options": ["ソファーの{下|した}", "かばんの{中|なか}", "{引|ひ}き{出|だ}しの{中|なか}", "コートのポケット"],
+    "options": ["いすの{下|した}", "かばんの{中|なか}", "{引|ひ}き{出|だ}しの{中|なか}", "コートのポケット"],
     "answer": 0,
     "translation": {
-      "en": "At home, a man and a woman are talking.\nWhere were the man's keys?\nMan: Hey, do you know where my keys are? I can't find them anywhere.\nWoman: Did you look in your bag?\nMan: Yes. I also searched on the desk and in the drawer.\nWoman: What about the pocket of the coat you wore yesterday?\nMan: Oh, right. ...No, they're not in there.\nWoman: Yesterday, as soon as you got home, you watched TV, didn't you? What about near the TV?\nMan: Hmm, not there either.\nWoman: Oh, aren't these them? They had fallen under the sofa.\nMan: Oh, that's them! What a relief. Thanks.",
-      "zhHant": "家裡，男人和女人正在說話。\n男人的鑰匙在哪裡？\n男：欸，妳知道我的鑰匙在哪嗎？到處都找不到。\n女：包包裡面看過了嗎？\n男：看過了。桌上和抽屜裡也都找過了。\n女：昨天穿的外套口袋呢？\n男：啊，對喔。……沒有，不在裡面。\n女：你昨天一回到家就在看電視吧。電視附近呢？\n男：嗯……沒有耶。\n女：啊，是不是這個？掉在沙發下面了。\n男：啊，就是它！太好了，謝謝。"
+      "en": "At home, a man and a woman are talking.\nWhere were the man's keys?\nMan: Hey, do you know where my keys are? I can't find them anywhere.\nWoman: Did you look in your bag?\nMan: Yes. I also searched on the desk and in the drawer.\nWoman: What about the pocket of the coat you wore yesterday?\nMan: Oh, right. ...No, they're not in there.\nWoman: Yesterday, as soon as you got home, you watched TV, didn't you? What about near the TV?\nMan: Hmm, not there either.\nWoman: Oh, aren't these them? They had fallen under the chair.\nMan: Oh, that's them! What a relief. Thanks.",
+      "zhHant": "家裡，男人和女人正在說話。\n男人的鑰匙在哪裡？\n男：欸，妳知道我的鑰匙在哪嗎？到處都找不到。\n女：包包裡面看過了嗎？\n男：看過了。桌上和抽屜裡也都找過了。\n女：昨天穿的外套口袋呢？\n男：啊，對喔。……沒有，不在裡面。\n女：你昨天一回到家就在看電視吧。電視附近呢？\n男：嗯……沒有耶。\n女：啊，是不是這個？掉在椅子下面了。\n男：啊，就是它！太好了，謝謝。"
     },
     "explain": {
-      "en": "He has already searched his bag, the desk and the drawer, and the coat pocket is empty too (ううん、{入|はい}ってない). There is nothing near the TV either. Finally the woman finds them: ソファーの{下|した}に{落|お}ちてたよ (they had fallen under the sofa).",
-      "zhHant": "包包、桌上和抽屜他都找過了，外套口袋也是「ううん、{入|はい}ってない」（不在裡面），電視附近也沒有。最後女人找到了：「ソファーの{下|した}に{落|お}ちてたよ」（掉在沙發下面了）。"
+      "en": "He has already searched his bag, the desk and the drawer, and the coat pocket is empty too (ううん、{入|はい}ってない). There is nothing near the TV either. Finally the woman finds them: いすの{下|した}に{落|お}ちてたよ (they had fallen under the chair).",
+      "zhHant": "包包、桌上和抽屜他都找過了，外套口袋也是「ううん、{入|はい}ってない」（不在裡面），電視附近也沒有。最後女人找到了：「いすの{下|した}に{落|お}ちてたよ」（掉在椅子下面了）。"
     }
   },
   {

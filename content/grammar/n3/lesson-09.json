@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "この辞書は、重くて持ち歩けない（　）です。",
-        "furigana": "この{辞書|じしょ}は、{重|おも}くて{持|も}ち{歩|ある}けない（　）です。",
+        "ja": "この辞書は、重くて持てない（　）です。",
+        "furigana": "この{辞書|じしょ}は、{重|おも}くて{持|も}てない（　）です。",
         "options": ["まで", "ばかり", "ほど", "しか"],
         "answer": 2,
-        "en": "This dictionary is so heavy that I can't carry it around.",
-        "zhHant": "這本字典重到沒辦法隨身帶著走。"
+        "en": "This dictionary is so heavy that I can hardly hold it.",
+        "zhHant": "這本字典重到幾乎拿不動。"
       }
     ],
     "order": [
@@ -295,11 +295,11 @@
     ],
     "order": [
       {
-        "prefix": "{入社|にゅうしゃ}したばかりの{頃|ころ}は、",
+        "prefix": "{仕事|しごと}を{始|はじ}めたばかりの{頃|ころ}は、",
         "pieces": ["{電話|でんわ}の", "{取|と}り{方|かた}", "さえ", "わかり"],
         "suffix": "ませんでした。",
-        "en": "When I had just joined the company, I didn't even know how to answer the phone.",
-        "zhHant": "剛進公司的時候，我連怎麼接電話都不知道。"
+        "en": "When I had just started working, I didn't even know how to answer the phone.",
+        "zhHant": "剛開始工作的時候，我連怎麼接電話都不知道。"
       }
     ]
   },

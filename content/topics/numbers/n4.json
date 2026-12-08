@@ -57,12 +57,12 @@
       "quiz": [
         {
           "id": "n4-q-numbers-01",
-          "ask": { "en": "How do you read 3,500,000{円|えん}?", "zhHant": "「3,500,000{円|えん}」怎麼讀？" },
-          "options": ["さんびゃくごじゅうまんえん", "さんぜんごひゃくまんえん", "さんじゅうごまんえん", "さんびゃくごじゅうせんえん"],
+          "ask": { "en": "How do you read 5,000,000?", "zhHant": "「5,000,000」怎麼讀？" },
+          "options": ["ごひゃくまん", "ごせんまん", "ごじゅうまん", "ごひゃくせん"],
           "answer": 0,
           "explain": {
-            "en": "Group the digits by four from the right: 350｜0000, so it is 350 + {万|まん}: さんびゃくごじゅうまん. さんぜんごひゃくまん is 35,000,000 and さんじゅうごまん is 350,000. さんびゃくごじゅうせん is not a Japanese number: after 9,999 you must switch to {万|まん}.",
-            "zhHant": "從右邊每四位數一組：350｜0000，所以是 350 加「{万|まん}」，讀成「さんびゃくごじゅうまん」。「さんぜんごひゃくまん」是 35,000,000，「さんじゅうごまん」是 350,000。「さんびゃくごじゅうせん」不是日語的數字，超過 9,999 就要改用「{万|まん}」。"
+            "en": "Group the digits by four from the right: 500｜0000, so it is 500 + {万|まん}: ごひゃくまん. ごせんまん is 50,000,000 and ごじゅうまん is 500,000. ごひゃくせん is not a Japanese number: after 9,999 you must switch to {万|まん}.",
+            "zhHant": "從右邊每四位數一組：500｜0000，所以是 500 加「{万|まん}」，讀成「ごひゃくまん」。「ごせんまん」是 50,000,000，「ごじゅうまん」是 500,000。「ごひゃくせん」不是日語的數字，超過 9,999 就要改用「{万|まん}」。"
           }
         },
         {
@@ -417,12 +417,12 @@
       "quiz": [
         {
           "id": "n4-q-numbers-10",
-          "ja": "クッキーが6{枚|まい}あります。3{人|にん}で2{枚|まい}（　）{食|た}べましょう。",
+          "ja": "パンが6{枚|まい}あります。3{人|にん}で2{枚|まい}（　）{食|た}べましょう。",
           "options": ["ずつ", "おきに", "{目|め}", "しか"],
           "answer": 0,
-          "translation": { "en": "There are six cookies. Let's have two each, the three of us.", "zhHant": "有六片餅乾。我們三個人每人吃兩片吧。" },
+          "translation": { "en": "There are six slices of bread. Let's have two each, the three of us.", "zhHant": "有六片麵包。我們三個人每人吃兩片吧。" },
           "explain": {
-            "en": "ずつ gives the same amount to each person. 2{枚|まい}おきに would mean skipping cookies, 2{枚|まい}{目|め} is \"the second one\", and しか needs a negative verb (2{枚|まい}しか{食|た}べません).",
+            "en": "ずつ gives the same amount to each person. 2{枚|まい}おきに would mean skipping slices, 2{枚|まい}{目|め} is \"the second one\", and しか needs a negative verb (2{枚|まい}しか{食|た}べません).",
             "zhHant": "「ずつ」表示每個人分到一樣的數量。「2{枚|まい}おきに」是『每隔兩片』，「2{枚|まい}{目|め}」是『第二片』，「しか」後面要接否定（「2{枚|まい}しか{食|た}べません」）。"
           }
         },

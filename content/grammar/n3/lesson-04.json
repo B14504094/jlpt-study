@@ -303,12 +303,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "台風（　）被害は、思ったより大きかったです。",
-        "furigana": "{台風|たいふう}（　）{被害|ひがい}は、{思|おも}ったより{大|おお}きかったです。",
+        "ja": "台風（　）影響は、思ったより大きかったです。",
+        "furigana": "{台風|たいふう}（　）{影響|えいきょう}は、{思|おも}ったより{大|おお}きかったです。",
         "options": ["によると", "による", "にとって", "について"],
         "answer": 1,
-        "en": "The damage caused by the typhoon was bigger than expected.",
-        "zhHant": "颱風造成的災害比想像中還大。"
+        "en": "The effects caused by the typhoon were bigger than expected.",
+        "zhHant": "颱風造成的影響比想像中還大。"
       },
       {
         "kind": "form",
@@ -323,10 +323,10 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{地震|じしん}", "による", "{被害|ひがい}の", "{様子|ようす}"],
+        "pieces": ["{地震|じしん}", "による", "{火事|かじ}の", "{様子|ようす}"],
         "suffix": "がニュースで{伝|つた}えられています。",
-        "en": "The news is reporting on the damage caused by the earthquake.",
-        "zhHant": "新聞正在報導地震造成的災情。"
+        "en": "The news is reporting on the fires caused by the earthquake.",
+        "zhHant": "新聞正在報導地震引發的火災情況。"
       }
     ]
   },
@@ -397,12 +397,12 @@
       },
       {
         "kind": "form",
-        "ja": "簡単じゃない（　）、成功したときの喜びが大きいんです。",
-        "furigana": "{簡単|かんたん}じゃない（　）、{成功|せいこう}したときの{喜|よろこ}びが{大|おお}きいんです。",
+        "ja": "簡単じゃない（　）、成功したときはとてもうれしいんです。",
+        "furigana": "{簡単|かんたん}じゃない（　）、{成功|せいこう}したときはとてもうれしいんです。",
         "options": ["からこそ", "のでこそ", "せいで", "とたんに"],
         "answer": 0,
-        "en": "It's precisely because it isn't easy that the joy of succeeding is so great.",
-        "zhHant": "正因為不簡單，成功時的喜悅才會那麼大。"
+        "en": "It's precisely because it isn't easy that succeeding makes me so happy.",
+        "zhHant": "正因為不簡單，成功的時候才會那麼開心。"
       }
     ],
     "order": [

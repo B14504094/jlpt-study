@@ -389,7 +389,7 @@
     ],
     "order": [
       {
-        "prefix": "{近|ちか}くのコンビニで{払|はら}えるので、わざわざ",
+        "prefix": "{近|ちか}くのコンビニで{払|はら}えるので、",
         "pieces": ["{銀行|ぎんこう}", "まで", "{行|い}か", "ずに"],
         "suffix": "{済|す}みます。",
         "en": "You can pay at a nearby convenience store, so you don't have to go all the way to the bank.",
@@ -455,12 +455,12 @@
       },
       {
         "kind": "form",
-        "ja": "子どもはこわがって、なかなか水に（　）。",
-        "furigana": "{子|こ}どもはこわがって、なかなか{水|みず}に（　）。",
-        "options": ["{入|はい}ろうとしない", "{入|はい}ろうとない", "{入|はい}るとしない", "{入|はい}ろうとしなく"],
+        "ja": "子どもは、なかなか野菜を（　）。",
+        "furigana": "{子|こ}どもは、なかなか{野菜|やさい}を（　）。",
+        "options": ["{食|た}べようとしない", "{食|た}べようとない", "{食|た}べるとしない", "{食|た}べようとしなく"],
         "answer": 0,
-        "en": "The child is scared and just won't get into the water.",
-        "zhHant": "孩子很害怕，怎麼樣都不肯下水。"
+        "en": "The child just won't try to eat vegetables.",
+        "zhHant": "孩子怎麼樣都不肯吃蔬菜。"
       }
     ],
     "order": [

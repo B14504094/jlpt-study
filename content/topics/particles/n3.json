@@ -247,10 +247,10 @@
         },
         {
           "id": "n3-q-particles-08",
-          "ja": "{雨|あめ}の{日|ひ}に{出|で}かける（　）、{面倒|めんどう}だよ。",
+          "ja": "{雨|あめ}の{日|ひ}に{出|で}かける（　）、いやだよ。",
           "options": ["なんて", "なんか", "しか", "ほど"],
           "answer": 0,
-          "translation": { "en": "Going out on a rainy day? What a pain.", "zhHant": "下雨天出門，好麻煩喔。" },
+          "translation": { "en": "Going out on a rainy day? I don't want to.", "zhHant": "下雨天出門，好討厭喔。" },
           "explain": {
             "en": "The blank follows a whole clause in the plain form ({出|で}かける), and only なんて can follow a clause like this. なんか goes after a noun ({雨|あめ}なんか), しか needs a negative verb, and ほど would need a main clause that shows a degree.",
             "zhHant": "空格前面是普通形的整個子句（「{出|で}かける」），只有「なんて」能接在這種子句後面。「なんか」要接名詞（「{雨|あめ}なんか」），「しか」後面要接否定，「ほど」則需要表示程度的主要子句。"
@@ -313,7 +313,7 @@
         },
         {
           "id": "n3-q-particles-10",
-          "ja": "{駅|えき}から{遠|とお}ければ{遠|とお}い（　）、{家賃|やちん}は{安|やす}くなります。",
+          "ja": "{駅|えき}から{遠|とお}ければ{遠|とお}い（　）、{部屋代|へやだい}は{安|やす}くなります。",
           "options": ["ほど", "くらい", "しか", "まで"],
           "answer": 0,
           "translation": { "en": "The farther from the station, the cheaper the rent.", "zhHant": "離車站越遠，房租就越便宜。" },
@@ -368,14 +368,14 @@
           "id": "n3-q-particles-11",
           "ask": { "en": "Which sentence uses やら naturally?", "zhHant": "哪一句的「やら」用得自然？" },
           "options": [
-            "{年末|ねんまつ}は{大掃除|おおそうじ}やら{買|か}い{物|もの}やらで、{毎日|まいにち}{忙|いそが}しいです。",
-            "{私|わたし}の{趣味|しゅみ}は{読書|どくしょ}やら{音楽|おんがく}やらです。",
+            "{今月|こんげつ}は{大掃除|おおそうじ}やら{買|か}い{物|もの}やらで、{毎日|まいにち}{忙|いそが}しいです。",
+            "{私|わたし}の{趣味|しゅみ}は{料理|りょうり}やら{音楽|おんがく}やらです。",
             "{机|つくえ}の{上|うえ}に{鉛筆|えんぴつ}やら{消|け}しゴムやらがきちんと{並|なら}んでいます。"
           ],
           "answer": 0,
           "explain": {
-            "en": "やら suits a pile of things that keep you busy: the big cleaning and the shopping at the end of the year. A calm list of hobbies needs や or とか, and a neat row of pencils and erasers is the opposite of the jumble that やら suggests.",
-            "zhHant": "「やら」適合用在讓人忙不過來的一堆事情：年底又是大掃除又是採買。平靜地列舉興趣要用「や」或「とか」；鉛筆和橡皮擦整齊地排好，正好和「やら」給人的雜亂感相反。"
+            "en": "やら suits a pile of things that keep you busy: the big cleaning and the shopping this month. A calm list of hobbies needs や or とか, and a neat row of pencils and erasers is the opposite of the jumble that やら suggests.",
+            "zhHant": "「やら」適合用在讓人忙不過來的一堆事情：這個月又是大掃除又是採買。平靜地列舉興趣要用「や」或「とか」；鉛筆和橡皮擦整齊地排好，正好和「やら」給人的雜亂感相反。"
           }
         }
       ]

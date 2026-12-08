@@ -68,10 +68,10 @@
     "order": [
       {
         "prefix": "すみません、この{書類|しょるい}の",
-        "pieces": ["{書|か}き{方|かた}を", "{教|おし}えて", "もらえ", "ません"],
+        "pieces": ["{意味|いみ}を", "{教|おし}えて", "もらえ", "ません"],
         "suffix": "か。",
-        "en": "Excuse me, could you show me how to fill in this form?",
-        "zhHant": "不好意思，可以請你教我這份文件怎麼填嗎？"
+        "en": "Excuse me, could you tell me what this document means?",
+        "zhHant": "不好意思，可以請你告訴我這份文件的意思嗎？"
       }
     ]
   },

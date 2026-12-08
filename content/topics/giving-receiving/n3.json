@@ -281,7 +281,7 @@
             "en": "Your friend's grandmother lives alone and feels lonely. What do you tell your friend?",
             "zhHant": "朋友的奶奶一個人住，覺得很寂寞。你會對朋友怎麼說？"
           },
-          "ja": "たまにはおばあちゃんに{電話|でんわ}して（　）。",
+          "ja": "たまにはおばあさんに{電話|でんわ}して（　）。",
           "options": ["あげて", "くれて", "いただいて", "くださって"],
           "answer": 0,
           "translation": { "en": "Give your grandma a call now and then.", "zhHant": "偶爾打個電話給奶奶吧。" },
@@ -452,10 +452,10 @@
       "quiz": [
         {
           "id": "n3-q-giving-receiving-13",
-          "ja": "わざわざ{駅|えき}まで{迎|むか}えに{来|き}て（　）、ありがとう。",
+          "ja": "{駅|えき}まで{迎|むか}えに{来|き}て（　）、ありがとう。",
           "options": ["くれて", "あげて", "やって", "させて"],
           "answer": 0,
-          "translation": { "en": "Thanks for coming all the way to the station to pick me up.", "zhHant": "謝謝你特地到車站來接我。" },
+          "translation": { "en": "Thanks for coming to the station to pick me up.", "zhHant": "謝謝你到車站來接我。" },
           "explain": {
             "en": "Your friend did you a favour, so thank them with 〜てくれてありがとう. あげて and やって would send the favour away from you, and させて would mean someone let you come.",
             "zhHant": "是朋友幫了你，所以用「〜てくれてありがとう」道謝。「あげて」「やって」表示幫忙是給別人的，「させて」則變成有人讓你來。"
@@ -465,12 +465,12 @@
           "id": "n3-q-giving-receiving-14",
           "ask": {
             "en": "Your boss checked your documents although she was busy. Which fits the blank?",
-            "zhHant": "上司很忙，還是幫你看了資料。空格要填哪一個？"
+            "zhHant": "上司很忙，還是幫你看了文件。空格要填哪一個？"
           },
-          "ja": "お{忙|いそが}しいところ、{資料|しりょう}を{見|み}て（　）、ありがとうございました。",
+          "ja": "お{忙|いそが}しいところ、{書類|しょるい}を{見|み}て（　）、ありがとうございました。",
           "options": ["いただいて", "さしあげて", "あげて", "もらわれて"],
           "answer": 0,
-          "translation": { "en": "Thank you for looking at my documents when you were so busy.", "zhHant": "謝謝您百忙之中幫我看資料。" },
+          "translation": { "en": "Thank you for looking at my documents when you were so busy.", "zhHant": "謝謝您百忙之中幫我看文件。" },
           "explain": {
             "en": "You received a favour from your boss, so the humble いただいて fits (くださって would also be right). さしあげて and あげて would mean you did the favour for her, and もらわれて is a passive and does not express receiving a favour.",
             "zhHant": "你接受了上司的幫忙，所以用謙讓的「いただいて」（用「くださって」也對）。「さしあげて」「あげて」表示是你幫上司，「もらわれて」是被動形，不能表示接受別人的幫忙。"

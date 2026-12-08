@@ -65,12 +65,12 @@
         {
           "id": "n4-q-keigo-03",
           "ja": "{先生|せんせい}、{明日|あした}のパーティーには{何時|なんじ}ごろ（　）か。",
-          "options": ["いらっしゃいます", "いらっしゃります", "まいります", "おります"],
+          "options": ["いらっしゃいます", "お{来|き}になります", "まいります", "おります"],
           "answer": 0,
           "translation": { "en": "Sensei, what time will you be coming to the party tomorrow?", "zhHant": "老師，您明天大約幾點會來派對呢？" },
           "explain": {
-            "en": "The teacher is coming, so use いらっしゃる, whose ます form is いらっしゃいます with い. いらっしゃります is a common mistake. まいります and おります are humble words for your own coming and being, so they cannot describe the teacher.",
-            "zhHant": "要來的是老師，所以用「いらっしゃる」，它的「ます」形是用「い」的「いらっしゃいます」。「いらっしゃります」是常見的錯誤。「まいります」和「おります」是自己來、自己在的謙讓說法，不能用在老師身上。"
+            "en": "The teacher is coming, so use いらっしゃる, whose ます form is いらっしゃいます with い. お{来|き}になります is a common mistake: {来|く}る has its own honorific verb, so it does not take お〜になります. まいります and おります are humble words for your own coming and being, so they cannot describe the teacher.",
+            "zhHant": "要來的是老師，所以用「いらっしゃる」，它的「ます」形是用「い」的「いらっしゃいます」。「お{来|き}になります」是常見的錯誤，「{来|く}る」有專用的尊敬語，不用「お〜になります」的形式。「まいります」和「おります」是自己來、自己在的謙讓說法，不能用在老師身上。"
           }
         }
       ]
@@ -291,10 +291,10 @@
         },
         {
           "id": "n4-q-keigo-11",
-          "ja": "{店員|てんいん}：こちらが{今年|ことし}の{新|あたら}しい{品物|しなもの}（　）。",
+          "ja": "{店員|てんいん}：こちらが{今年|ことし}の{新|あたら}しいかばん（　）。",
           "options": ["でございます", "にございます", "でいらっしゃいます", "でおります"],
           "answer": 0,
-          "translation": { "en": "Shop assistant: This is this year's new item.", "zhHant": "店員：這是今年的新商品。" },
+          "translation": { "en": "Shop assistant: This is this year's new bag.", "zhHant": "店員：這是今年的新款包包。" },
           "explain": {
             "en": "\"X is Y\" with a thing is です, and its very polite form is でございます. にございます means \"is located at\", でいらっしゃいます is only for people, and でおります is not a real form.",
             "zhHant": "描述東西『X 是 Y』用「です」，非常禮貌的說法是「でございます」。「にございます」是『在某處』，「でいらっしゃいます」只能用在人身上，「でおります」不是正確的說法。"

@@ -112,7 +112,7 @@
         },
         {
           "id": "n3-q-idioms-02",
-          "ja": "{部長|ぶちょう}は（　）ので、{新|あたら}しいやり{方|かた}を{全然|ぜんぜん}{試|ため}してくれません。",
+          "ja": "{部長|ぶちょう}は（　）ので、{新|あたら}しい{方法|ほうほう}を{全然|ぜんぜん}{試|ため}してくれません。",
           "options": ["{口|くち}が{堅|かた}い", "{鼻|はな}が{高|たか}い", "{顔|かお}が{広|ひろ}い", "{頭|あたま}が{固|かた}い"],
           "answer": 3,
           "translation": {
@@ -526,11 +526,11 @@
         },
         {
           "id": "n3-q-idioms-10",
-          "ja": "{兄|あに}は（　）ので、{店|みせ}で5{分|ふん}{待|ま}たされただけで{怒|おこ}ります。",
+          "ja": "{兄|あに}は（　）ので、{店|みせ}で5{分|ふん}{待|ま}っただけで{怒|おこ}ります。",
           "options": ["{気|き}が{長|なが}い", "{気|き}が{短|みじか}い", "{気|き}が{利|き}く", "{気|き}が{済|す}む"],
           "answer": 1,
           "translation": {
-            "en": "My brother is so impatient that he gets angry if a shop keeps him waiting even five minutes.",
+            "en": "My brother is so impatient that he gets angry after waiting only five minutes at a shop.",
             "zhHant": "我哥哥是急性子，在店裡只是等了五分鐘就會生氣。"
           },
           "explain": {

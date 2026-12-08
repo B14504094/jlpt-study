@@ -134,6 +134,9 @@
     ],
     "options": ["ポスターをかく", "メニューを{作|つく}る", "{部長|ぶちょう}にサインをもらう", "{事務所|じむしょ}に{申|もう}し{込|こ}みの{紙|かみ}を{出|だ}す"],
     "answer": 2,
+    "gloss": [
+      { "ja": "{申|もう}し{込|こ}み", "meaning": { "en": "application", "zhHant": "申請" } }
+    ],
     "translation": {
       "en": "At a university club, a male student and a female student are talking.\nWhat will the female student do first?\nMan: About the preparations for the university festival, could you help out a bit today?\nWoman: Yes, sure. What should I do? The poster?\nMan: Sato-san, who's good at drawing, has agreed to do the poster, so that's taken care of.\nWoman: Then the menu for our stall?\nMan: The prices for the menu haven't been decided yet. Let's make it after we decide them at tomorrow's meeting.\nWoman: Okay. Then what should I do today?\nMan: I'd like you to take the application form for using a classroom to the university office. It's due by five today.\nWoman: Okay, I'll go now. ... Huh, this form has nothing written where the club president signs.\nMan: Oh, you're right. They won't accept it without a signature. The president should be in the library now, so could you get it signed first?\nWoman: All right. I'll stop by the library and then go to the office.",
       "zhHant": "大學社團裡，男學生和女學生正在說話。\n女學生接下來首先要做什麼？\n男：園遊會的準備工作，今天可以來幫忙一下嗎？\n女：好啊。要做什麼呢？海報嗎？\n男：海報已經說好由很會畫畫的佐藤來畫，所以沒問題。\n女：那是攤位的菜單嗎？\n男：菜單的價錢還沒決定。等明天開會決定之後再做吧。\n女：知道了。那今天要做什麼？\n男：想請妳把借用教室的申請表交到學校的辦公室。今天5點截止喔。\n女：好，那我現在就去。……咦，學長，這張表上社長簽名的地方什麼都沒寫耶。\n男：啊，真的耶。沒有簽名的話不會受理。社長現在應該在圖書館，可以先去請他簽名嗎？\n女：知道了。我先去圖書館，再去辦公室。"
@@ -161,7 +164,7 @@
       { "speaker": "F", "ja": "それもそうね。じゃあ、それまでに、お{風呂|ふろ}の{掃除|そうじ}をお{願|ねが}いしてもいい？お{風呂|ふろ}だけ、まだできてないの。" },
       { "speaker": "M", "ja": "わかった。じゃ、{先|さき}にお{風呂|ふろ}をやっちゃうよ。" }
     ],
-    "options": ["お{風呂|ふろ}を{掃除|そうじ}する", "{掃除機|そうじき}をかける", "ケーキを{受|う}け{取|と}りに{行|い}く", "{飲|の}み{物|もの}を{買|か}いに{行|い}く"],
+    "options": ["お{風呂|ふろ}を{掃除|そうじ}する", "{掃除機|そうじき}をかける", "ケーキを{取|と}りに{行|い}く", "{飲|の}み{物|もの}を{買|か}いに{行|い}く"],
     "answer": 0,
     "translation": {
       "en": "At home, a woman and a man are talking.\nWhat will the man do first?\nWoman: Hey, the Yamadas are coming at six, so could you help me a bit?\nMan: Sure. What should I do? Shall I run the vacuum cleaner or something?\nWoman: I finished cleaning the rooms this morning, so that's fine. More importantly, I'd like you to pick up the cake I ordered at the cake shop in front of the station.\nMan: Okay. Then I'll go now.\nWoman: Oh, that's right. They told me pickup is from four. It's not even three yet, is it?\nMan: I see. Then what should I do until then?\nWoman: Then could you go to the supermarket first and buy drinks? Beer and juice.\nMan: The supermarket is in front of the station too, so I'll buy them when I go to get the cake. Going twice would be a pain.\nWoman: That's true. Then until then, could I ask you to clean the bath? The bath is the only thing I haven't done yet.\nMan: Okay. Then I'll do the bath first.",
@@ -194,6 +197,9 @@
     ],
     "options": ["{修理|しゅうり}を{頼|たの}む", "{代|か}わりのスマホを{借|か}りる", "{店|みせ}でデータを{保存|ほぞん}してもらう", "{家|いえ}でデータを{保存|ほぞん}する"],
     "answer": 3,
+    "gloss": [
+      { "ja": "データ", "meaning": { "en": "data", "zhHant": "資料" } }
+    ],
     "translation": {
       "en": "At a mobile phone shop, a woman and a shop clerk are talking.\nWhat will the woman do first?\nWoman: Excuse me. I dropped my smartphone and it cracked, so I'd like to have it repaired.\nClerk: Certainly. The repair takes about a week. Is that all right?\nWoman: A week? I use it for work too, so it would be a problem not to have it...\nClerk: In that case, we can lend you a replacement smartphone during the repair.\nWoman: Great. Then I'll do that, please.\nClerk: However, before we send it for repair, we need you to save the data on it. Data is sometimes erased during the repair.\nWoman: Can you do that for me here?\nClerk: Yes, we can do it here too. But we're busy today, so you would have to wait about two hours.\nWoman: Two hours... Can I do it on my computer at home?\nClerk: Yes. I think it would take about thirty minutes.\nWoman: Then it's faster to do it at home. I'll go home today, save the data, and come back tomorrow.\nClerk: Certainly. Then tomorrow we'll take your repair and hand you the replacement smartphone.",
       "zhHant": "手機店裡，女人和店員正在說話。\n女人接下來首先要做什麼？\n女：不好意思。我的手機掉到地上摔破了，想請你們修理。\n店員：好的。修理大約需要一個星期，這樣可以嗎？\n女：一個星期啊。我工作也會用到，沒有手機會很困擾……\n店員：這樣的話，修理期間可以借您一支替代的手機喔。\n女：太好了。那就麻煩你們這樣處理。\n店員：不過，送修之前，需要請您先把手機裡的資料備份起來。因為修理過程中，資料有時會不見。\n女：那可以請你們在這裡幫我弄嗎？\n店員：可以，我們這裡也能做。不過今天人很多，大概要請您等兩個小時。\n女：兩個小時啊……用家裡的電腦也可以嗎？\n店員：可以。我想大概30分鐘就能完成。\n女：那在家裡弄比較快。我今天先回去備份資料，明天再來。\n店員：好的。那明天再幫您受理修理，並把替代手機交給您。"

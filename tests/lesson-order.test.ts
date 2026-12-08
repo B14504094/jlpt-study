@@ -30,8 +30,19 @@ describe('the greetings lesson', () => {
     expect(steps.find((s) => s.kind === 'vocab')).toEqual({ kind: 'vocab', lesson: 37 })
   })
 
-  it('no other level has a named vocabulary lesson', () => {
-    for (const l of manifest.levels) if (l.level !== 'N5') expect(l.vocabNames).toBeUndefined()
+  it('N4 and N3 name one extra lesson of everyday words; no other level has a named lesson yet', () => {
+    for (const l of manifest.levels) {
+      if (l.level === 'N5') continue
+      if (!['N4', 'N3', 'N2', 'N1'].includes(l.level) || !l.vocabNames) {
+        expect(l.vocabNames).toBeUndefined()
+        continue
+      }
+      expect(Object.keys(l.vocabNames)).toEqual([String(l.vocabLessons)])
+      expect(l.vocabNames[String(l.vocabLessons)].en).toBe('Extra everyday words')
+      // It is the first vocabulary step of its path, so every later step may use its words.
+      const steps = pathOf(l.level.toLowerCase()).stages.flatMap((s) => s.steps)
+      expect(steps.find((s) => s.kind === 'vocab')).toEqual({ kind: 'vocab', lesson: l.vocabLessons })
+    }
   })
 })
 

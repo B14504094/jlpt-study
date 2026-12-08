@@ -1,0 +1,80 @@
+[
+  {
+    "id": "n3-v-2124",
+    "zh": ["網際網路", "網路"],
+    "ex": {
+      "ja": "インターネットで、安い切符を探しました。",
+      "furigana": "インターネットで、{安|やす}い{切符|きっぷ}を{探|さが}しました。",
+      "target": "インターネット",
+      "en": "I looked for a cheap ticket on the Internet.",
+      "zh": "我在網路上找了便宜的車票。"
+    },
+    "tags": ["technology", "communication"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2125",
+    "zh": ["網路", "線上"],
+    "ex": {
+      "ja": "ネットで、新しい靴を買いました。",
+      "furigana": "ネットで、{新|あたら}しい{靴|くつ}を{買|か}いました。",
+      "target": "ネット",
+      "en": "I bought new shoes online.",
+      "zh": "我在網路上買了新鞋子。"
+    },
+    "tags": ["technology", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2126",
+    "zh": ["智慧型手機", "手機"],
+    "ex": {
+      "ja": "電車の中でスマホを見ている人が多いです。",
+      "furigana": "{電車|でんしゃ}の{中|なか}でスマホを{見|み}ている{人|ひと}が{多|おお}いです。",
+      "target": "スマホ",
+      "en": "Many people look at their smartphones on the train.",
+      "zh": "電車裡有很多人在看手機。"
+    },
+    "tags": ["technology", "daily"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2127",
+    "zh": ["店長"],
+    "ex": {
+      "ja": "店長は毎朝、一番早く店に来ます。",
+      "furigana": "{店長|てんちょう}は{毎朝|まいあさ}、{一番|いちばん}{早|はや}く{店|みせ}に{来|き}ます。",
+      "target": "店長",
+      "en": "The store manager comes to the shop earliest every morning.",
+      "zh": "店長每天早上都最早到店裡。"
+    },
+    "tags": ["work", "shopping"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2128",
+    "zh": ["動畫"],
+    "ex": {
+      "ja": "子どものころから、日本のアニメが好きでした。",
+      "furigana": "{子|こ}どものころから、{日本|にほん}のアニメが{好|す}きでした。",
+      "target": "アニメ",
+      "en": "I have liked Japanese anime since I was a child.",
+      "zh": "我從小就喜歡日本的動畫。"
+    },
+    "tags": ["hobbies", "culture"],
+    "freq": 2
+  },
+  {
+    "id": "n3-v-2129",
+    "zh": ["足球"],
+    "ex": {
+      "ja": "日曜日は、友だちとサッカーをします。",
+      "furigana": "{日曜日|にちようび}は、{友|とも}だちとサッカーをします。",
+      "target": "サッカー",
+      "en": "On Sundays I play soccer with my friends.",
+      "zh": "星期天我會和朋友踢足球。"
+    },
+    "tags": ["hobbies"],
+    "freq": 2
+  }
+]

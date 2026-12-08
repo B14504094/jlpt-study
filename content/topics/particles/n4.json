@@ -363,32 +363,32 @@
       "quiz": [
         {
           "id": "n4-q-particles-12",
-          "ja": "{日本|にほん}の{文化|ぶんか}（　）レポートを{書|か}きました。",
+          "ja": "{日本|にほん}の{料理|りょうり}（　）{作文|さくぶん}を{書|か}きました。",
           "options": ["によると", "について", "によって"],
           "answer": 1,
-          "translation": { "en": "I wrote a report about Japanese culture.", "zhHant": "我寫了一篇關於日本文化的報告。" },
+          "translation": { "en": "I wrote an essay about Japanese food.", "zhHant": "我寫了一篇關於日本料理的作文。" },
           "explain": {
-            "en": "Japanese culture is what the report is about, so について. によると names where information comes from, and によって marks who made something in a passive sentence.",
-            "zhHant": "日本文化是報告的主題，所以用「について」。「によると」說明消息的來源；「によって」是被動句中表示做出某物的人。"
+            "en": "Japanese food is what the essay is about, so について. によると names where information comes from, and によって marks who made something in a passive sentence.",
+            "zhHant": "日本料理是作文的主題，所以用「について」。「によると」說明消息的來源；「によって」是被動句中表示做出某物的人。"
           }
         },
         {
           "id": "n4-q-particles-13",
-          "ja": "{明日|あした}の{会議|かいぎ}では、{旅行|りょこう}の{計画|けいかく}（　）{話|はな}します。",
+          "ja": "{明日|あした}の{授業|じゅぎょう}では、{夏休|なつやす}みの{旅行|りょこう}（　）{話|はな}します。",
           "options": ["について", "によると", "によって", "までに"],
           "answer": 0,
-          "translation": { "en": "At tomorrow's meeting we'll talk about the travel plan.", "zhHant": "明天的會議要討論旅行的計畫。" },
+          "translation": { "en": "In tomorrow's class we'll talk about our summer vacation trip.", "zhHant": "明天的課要談暑假的旅行。" },
           "explain": {
-            "en": "The plan is what you will talk about, so について. によると names a source of information, によって the maker in a passive sentence, and までに a deadline.",
-            "zhHant": "旅行計畫是要談的內容，所以用「について」。「によると」表示消息來源，「によって」表示被動句中做出某物的人，「までに」表示期限。"
+            "en": "The trip is what you will talk about, so について. によると names a source of information, によって the maker in a passive sentence, and までに a deadline.",
+            "zhHant": "暑假旅行是要談的內容，所以用「について」。「によると」表示消息來源，「によって」表示被動句中做出某物的人，「までに」表示期限。"
           }
         },
         {
           "id": "n4-q-particles-14",
-          "ja": "ニュース（　）、{昨日|きのう}の{地震|じしん}で{電車|でんしゃ}が{止|と}まりました。",
+          "ja": "ニュース（　）、{昨日|きのう}の{雪|ゆき}で{電車|でんしゃ}が{止|と}まりました。",
           "options": ["によって", "について", "によると", "ずつ"],
           "answer": 2,
-          "translation": { "en": "According to the news, the trains stopped because of yesterday's earthquake.", "zhHant": "根據新聞報導，昨天的地震讓電車停駛了。" },
+          "translation": { "en": "According to the news, the trains stopped because of yesterday's snow.", "zhHant": "根據新聞報導，昨天下雪讓電車停駛了。" },
           "explain": {
             "en": "The news is where the information comes from, so によると. について means \"about\", によって marks who made something in a passive sentence, and ずつ means \"each\".",
             "zhHant": "新聞是消息的來源，所以用「によると」。「について」是『關於』，「によって」是被動句中表示做出某物的人，「ずつ」是『各、每』。"

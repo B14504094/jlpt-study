@@ -20,6 +20,9 @@
     ],
     "options": ["アルバイトが{忙|いそが}しくなったから", "{先輩|せんぱい}とうまくいかなかったから", "もうすぐ{留学|りゅうがく}するから", "{授業|じゅぎょう}と{練習|れんしゅう}の{日|ひ}が{重|かさ}なったから"],
     "answer": 3,
+    "gloss": [
+      { "ja": "サークル", "meaning": { "en": "club (a student activity group at a university)", "zhHant": "社團" } }
+    ],
     "translation": {
       "en": "At a university, a male student and a female student are talking.\nWhy did the female student quit the tennis club?\nMan: I heard you quit the tennis club?\nWoman: Yeah, last month.\nMan: Why? Did your part-time job get busy?\nWoman: No, actually I've cut my hours compared with before.\nMan: Then did something happen with the older members?\nWoman: No way. Everyone was kind, and it was really fun.\nMan: Then why?\nWoman: Actually, I've decided to study abroad in America next year.\nMan: Wow, that's great. So are you leaving soon?\nWoman: No, I'm going next fall. I meant to stay in the club until then, but when I added more English classes, they fell on the same days as practice.\nMan: I see. Then it can't be helped.",
       "zhHant": "大學裡，男學生和女學生正在說話。\n女學生為什麼退出了網球社？\n男：我聽說了，妳退出網球社了？\n女：嗯，上個月。\n男：為什麼？打工變忙了嗎？\n女：不是，打工反而比以前減少了。\n男：那是跟學長姊發生了什麼事嗎？\n女：怎麼可能。大家都很好，真的很開心。\n男：那到底是為什麼？\n女：其實，我決定明年要去美國留學。\n男：咦，好厲害。那妳很快就要走了嗎？\n女：不是，明年秋天才去。本來打算在那之前繼續參加社團的，可是我多選了英文課，結果跟練習的日子撞在一起了。\n男：這樣啊。那也沒辦法了。"
@@ -134,6 +137,10 @@
     ],
     "options": ["{課長|かちょう}が{出張|しゅっちょう}に{行|い}くから", "{会議室|かいぎしつ}が{予約|よやく}できなかったから", "{会議|かいぎ}の{準備|じゅんび}が{間|ま}に{合|あ}わないから", "サンプルがまだできていないから"],
     "answer": 3,
+    "gloss": [
+      { "ja": "{出張|しゅっちょう}", "meaning": { "en": "business trip", "zhHant": "出差" } },
+      { "ja": "サンプル", "meaning": { "en": "sample", "zhHant": "樣品" } }
+    ],
     "translation": {
       "en": "At an office, a woman and a man are talking.\nWhy was the meeting moved to Friday?\nWoman: Did you hear that next week's meeting has been moved from Wednesday to Friday?\nMan: Yeah, I heard it from the section chief just now.\nWoman: Is it because the section chief is going on a business trip?\nMan: No, apparently the business trip has been put off until next month.\nWoman: Then they couldn't get a meeting room or something?\nMan: Apparently they could have booked a meeting room on Wednesday too.\nWoman: Then why?\nMan: The factory is making samples of the new product right now, but they're not ready yet. The section chief said he wants everyone to talk while looking at the samples, so he moved the meeting to the day they arrive.\nWoman: I see. Then we need to get ready by then too.",
       "zhHant": "公司裡，女人和男人正在說話。\n會議為什麼改到星期五？\n女：你有聽說下週的會議從星期三改到星期五了嗎？\n男：嗯，剛才聽課長說了。\n女：是因為課長要出差嗎？\n男：不是，聽說出差延到下個月了。\n女：那是借不到會議室之類的嗎？\n男：會議室好像星期三也預約得到。\n女：那是為什麼呢？\n男：新商品的樣品現在正在工廠做，可是還沒做好。課長說想讓大家一邊看樣品一邊討論，所以配合樣品送到的日子改了時間。\n女：原來如此。那在那之前我們也得先準備好才行。"
@@ -191,6 +198,9 @@
     ],
     "options": ["400{円|えん}", "800{円|えん}", "1000{円|えん}", "1800{円|えん}"],
     "answer": 0,
+    "gloss": [
+      { "ja": "シール", "meaning": { "en": "sticker", "zhHant": "貼紙" } }
+    ],
     "translation": {
       "en": "At a city office, a woman and a staff member are talking.\nHow much will the woman pay for stickers in total?\nWoman: Excuse me. I'm moving, so I'd like to throw away a desk and chairs I no longer use.\nStaff: Large garbage, then. A desk is 1,000 yen each and a chair is 400 yen each. Please buy the stickers sold at convenience stores, stick them on, and then put the items out.\nWoman: I have two chairs, though.\nStaff: Then the desk is 1,000 yen and the chairs are 800 yen, so 1,800 yen in total.\nWoman: I see... Oh, come to think of it, a friend said she wanted the desk, so I'll give it to her.\nStaff: In that case, it's just the chairs.\nWoman: Yes. Oh, but one of the chairs is a small plastic one. Is that 400 yen too?\nStaff: If it's that size, you can put it out as usual on the day for non-burnable garbage, so you don't need a sticker.\nWoman: Really? Then I only need to buy one for the other chair, right?\nStaff: Yes, that's right.",
       "zhHant": "市公所裡，女人和承辦人員正在說話。\n女人買貼紙總共要付多少錢？\n女：不好意思。我要搬家，想丟掉不用的桌子和椅子。\n人員：是大型垃圾吧。桌子一張1000日圓，椅子一張400日圓。請在便利商店買貼紙，貼好之後再拿出去丟。\n女：椅子有兩張。\n人員：那麼，桌子1000日圓，椅子800日圓，總共是1800日圓。\n女：這樣啊……啊，對了，朋友說她想要那張桌子，我就送給她好了。\n人員：這樣的話，就只有椅子的部分了。\n女：對。啊，不過其中一張椅子是小的塑膠椅，那也要400日圓嗎？\n人員：那個大小的話，可以在不可燃垃圾的日子照一般方式丟，不需要貼紙。\n女：原來是這樣。那我只要買另一張椅子的就好了吧。\n人員：是的，沒錯。"

@@ -145,13 +145,13 @@
         },
         {
           "id": "n3-q-ending-particles-04",
-          "ja": "ほら、だから{言|い}った（　）。{早|はや}く{出|で}ないと{遅|おく}れるって。",
+          "ja": "だから{言|い}った（　）。{早|はや}く{出|で}ないと{遅|おく}れるって。",
           "options": ["じゃん", "っけ", "かな", "かしら"],
           "answer": 0,
-          "translation": { "en": "See? I told you so. I said you'd be late if you didn't leave early.", "zhHant": "你看，我就說了吧。不早點出門會遲到。" },
+          "translation": { "en": "I told you so. I said you'd be late if you didn't leave early.", "zhHant": "我就說了吧。不早點出門會遲到。" },
           "explain": {
-            "en": "The speaker reminds the listener of a warning they ignored, which is what じゃん does after ほら and だから. っけ would mean the speaker can't remember saying it, and かな and かしら would make them wonder whether they said it.",
-            "zhHant": "說話者提醒對方之前不聽的警告，這正是「ほら」「だから」後面「じゃん」的用法。「っけ」表示自己想不起來有沒有說過，「かな」和「かしら」則是在自問有沒有說過。"
+            "en": "The speaker reminds the listener of a warning they ignored, which is what じゃん does after だから. っけ would mean the speaker can't remember saying it, and かな and かしら would make them wonder whether they said it.",
+            "zhHant": "說話者提醒對方之前不聽的警告，這正是「だから」後面「じゃん」的用法。「っけ」表示自己想不起來有沒有說過，「かな」和「かしら」則是在自問有沒有說過。"
           }
         }
       ]

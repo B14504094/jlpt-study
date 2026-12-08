@@ -235,7 +235,7 @@
         {
           "id": "n3-q-loanwords-04",
           "ask": { "en": "Which word is ファミレス short for?", "zhHant": "「ファミレス」是哪個詞的縮寫？" },
-          "options": ["ファミリーレストラン", "ファミリーレス", "ファミリーレストルーム", "ファーストレストラン"],
+          "options": ["ファミリーレストラン", "ファミリーレス", "ファミリーレストルーム", "ファミレストラン"],
           "answer": 0,
           "explain": {
             "en": "ファミレス takes ファミ from ファミリー and レス from レストラン: two beats from each part, like パソコン. A family restaurant is a cheap chain restaurant with a menu for all ages.",
@@ -510,11 +510,11 @@
       "quiz": [
         {
           "id": "n3-q-loanwords-09",
-          "ja": "{計算|けいさん}（　）があったので、{書類|しょるい}を{作|つく}り{直|なお}しました。",
+          "ja": "{計算|けいさん}（　）があったので、{書類|しょるい}をもう{一度|いちど}{作|つく}りました。",
           "options": ["ミス", "ブーム", "コスト", "メリット"],
           "answer": 0,
           "translation": {
-            "en": "There was a calculation error, so I redid the document.",
+            "en": "There was a calculation error, so I made the document again.",
             "zhHant": "因為有計算錯誤，所以我重新做了文件。"
           },
           "explain": {

@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "今日は朝から少し（　）なので、マスクをしています。",
-        "furigana": "{今日|きょう}は{朝|あさ}から{少|すこ}し（　）なので、マスクをしています。",
+        "ja": "今日は朝から少し（　）なので、薬を飲んでいます。",
+        "furigana": "{今日|きょう}は{朝|あさ}から{少|すこ}し（　）なので、{薬|くすり}を{飲|の}んでいます。",
         "options": ["{風邪|かぜ}がち", "{風邪|かぜ}だらけ", "{風邪|かぜ}{気味|ぎみ}", "{風邪|かぜ}{向|む}け"],
         "answer": 2,
-        "en": "I've had a touch of a cold since this morning, so I'm wearing a mask.",
-        "zhHant": "我今天從早上就有點感冒，所以戴著口罩。"
+        "en": "I've had a touch of a cold since this morning, so I'm taking medicine.",
+        "zhHant": "我今天從早上就有點感冒，所以正在吃藥。"
       }
     ],
     "order": [
@@ -352,12 +352,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この町でも、高齢（　）が問題になっています。",
-        "furigana": "この{町|まち}でも、{高齢|こうれい}（　）が{問題|もんだい}になっています。",
+        "ja": "この町でも、都市（　）が問題になっています。",
+        "furigana": "この{町|まち}でも、{都市|とし}（　）が{問題|もんだい}になっています。",
         "options": ["{的|てき}", "{化|か}", "{気味|ぎみ}", "{向|む}け"],
         "answer": 1,
-        "en": "In this town too, the ageing population has become a problem.",
-        "zhHant": "這個城鎮也面臨高齡化的問題。"
+        "en": "In this town too, urbanization has become a problem.",
+        "zhHant": "這個城鎮也面臨都市化的問題。"
       },
       {
         "kind": "form",

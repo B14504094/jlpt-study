@@ -205,12 +205,12 @@
           "options": [
             "そういえば、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。",
             "それなら、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。",
-            "それにしても、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。"
+            "それでも、{借|か}りてた{本|ほん}、まだ{返|かえ}してなかったね。"
           ],
           "answer": 0,
           "explain": {
-            "en": "そういえば brings up something the conversation has made you remember. それなら needs something the friend said to act as a condition, and それにしても would come back to something surprising about the film.",
-            "zhHant": "「そういえば」用來提起對話讓你想起的事。「それなら」需要以朋友說的話作為條件；「それにしても」則是回到電影中令人驚訝的地方。"
+            "en": "そういえば brings up something the conversation has made you remember. それなら needs something the friend said to act as a condition, and それでも would mean 'even so', which needs something to contrast with.",
+            "zhHant": "「そういえば」用來提起對話讓你想起的事。「それなら」需要以朋友說的話作為條件；「それでも」則是『即使如此』，前面需要有對比的內容。"
           }
         }
       ]
@@ -332,10 +332,10 @@
       "quiz": [
         {
           "id": "n3-q-kosoado-11",
-          "ja": "{朝|あさ}ご{飯|はん}を{食|た}べると、{頭|あたま}がよく{働|はたら}く。{体|からだ}も{温|あたた}まる。{気分|きぶん}も{良|よ}くなる。（　）、{朝|あさ}ご{飯|はん}には{良|よ}いことがたくさんある。",
+          "ja": "{朝|あさ}ご{飯|はん}を{食|た}べると、{頭|あたま}がよく{働|はたら}く。{体|からだ}も{元気|げんき}になる。{気分|きぶん}も{良|よ}くなる。（　）、{朝|あさ}ご{飯|はん}には{良|よ}いことがたくさんある。",
           "options": ["このように", "こうして", "それなら", "そういえば"],
           "answer": 0,
-          "translation": { "en": "Eating breakfast makes your brain work well. It warms your body. It puts you in a good mood. In this way, breakfast has many benefits.", "zhHant": "吃早餐能讓頭腦靈活，身體也會暖和起來，心情也會變好。像這樣，早餐有很多好處。" },
+          "translation": { "en": "Eating breakfast makes your brain work well. It gives your body energy. It puts you in a good mood. In this way, breakfast has many benefits.", "zhHant": "吃早餐能讓頭腦靈活，身體也會有精神，心情也會變好。像這樣，早餐有很多好處。" },
           "explain": {
             "en": "The last sentence sums up the three points before it, which is what このように introduces. こうして needs the steps of a story or process leading to a result, and それなら and そういえば belong to conversation, as replies to what someone has just said.",
             "zhHant": "最後一句總結了前面的三點，這正是「このように」的用法。「こうして」需要一連串的經過來帶出結果；「それなら」和「そういえば」是會話用語，用來回應對方剛說的話。"
@@ -344,14 +344,14 @@
         {
           "id": "n3-q-kosoado-12",
           "ask": { "en": "In this passage, what does これら refer to?", "zhHant": "這段文章中的「これら」指的是什麼？" },
-          "ja": "{日本|にほん}には、{寿司|すし}、{天|てん}ぷら、ラーメンなど、{有名|ゆうめい}な{料理|りょうり}がたくさんある。これらは{外国|がいこく}でも{人気|にんき}がある。",
+          "ja": "{日本|にほん}には、{天|てん}ぷら、ラーメン、カレーなど、{有名|ゆうめい}な{料理|りょうり}がたくさんある。これらは{外国|がいこく}でも{人気|にんき}がある。",
           "options": [
-            { "en": "Famous dishes such as sushi, tempura and ramen", "zhHant": "壽司、天婦羅、拉麵等有名的料理" },
+            { "en": "Famous dishes such as tempura, ramen and curry", "zhHant": "天婦羅、拉麵、咖哩等有名的料理" },
             { "en": "Foreign countries", "zhHant": "外國" },
             { "en": "Japan", "zhHant": "日本" }
           ],
           "answer": 0,
-          "translation": { "en": "Japan has many famous dishes, such as sushi, tempura and ramen. These are popular abroad too.", "zhHant": "日本有很多有名的料理，例如壽司、天婦羅、拉麵等。這些在國外也很受歡迎。" },
+          "translation": { "en": "Japan has many famous dishes, such as tempura, ramen and curry. These are popular abroad too.", "zhHant": "日本有很多有名的料理，例如天婦羅、拉麵、咖哩等。這些在國外也很受歡迎。" },
           "explain": {
             "en": "これら is a written plural, so it points back at several things: the famous dishes listed just before it. Japan is one place, not a list, and foreign countries appear only after これら.",
             "zhHant": "「これら」是書面語的複數，指的是前面列舉的幾樣東西，也就是那些有名的料理。日本只是一個地方，不是一串東西；外國則是出現在「これら」之後。"

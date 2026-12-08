@@ -142,12 +142,12 @@
       },
       {
         "kind": "form",
-        "ja": "山田さんの奥さんはピアノの先生（　）そうです。",
-        "furigana": "{山田|やまだ}さんの{奥|おく}さんはピアノの{先生|せんせい}（　）そうです。",
+        "ja": "山田さんの奥さんは英語の先生（　）そうです。",
+        "furigana": "{山田|やまだ}さんの{奥|おく}さんは{英語|えいご}の{先生|せんせい}（　）そうです。",
         "options": ["な", "の", "で", "だ"],
         "answer": 3,
-        "en": "I hear Mr. Yamada's wife is a piano teacher.",
-        "zhHant": "聽說山田先生的太太是鋼琴老師。"
+        "en": "I hear Mr. Yamada's wife is an English teacher.",
+        "zhHant": "聽說山田先生的太太是英文老師。"
       },
       {
         "kind": "form",
@@ -388,12 +388,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "山田さんの家に電話しましたが、（　）みたいです。",
-        "furigana": "{山田|やまだ}さんの{家|いえ}に{電話|でんわ}しましたが、（　）みたいです。",
-        "options": ["{留守|るす}の", "{留守|るす}", "{留守|るす}な", "{留守|るす}だ"],
+        "ja": "山田さんは昨日から会社に来ません。（　）みたいです。",
+        "furigana": "{山田|やまだ}さんは{昨日|きのう}から{会社|かいしゃ}に{来|き}ません。（　）みたいです。",
+        "options": ["{病気|びょうき}の", "{病気|びょうき}", "{病気|びょうき}な", "{病気|びょうき}だ"],
         "answer": 1,
-        "en": "I called the Yamadas' house, but they seem to be out.",
-        "zhHant": "我打電話到山田家，可是他們好像不在家。"
+        "en": "Mr. Yamada hasn't come to the office since yesterday. He seems to be sick.",
+        "zhHant": "山田先生從昨天起就沒來公司。他好像生病了。"
       },
       {
         "kind": "form",
@@ -560,19 +560,19 @@
         "kind": "form",
         "ja": "田中さんは昨日から旅行に行っているので、今日は（　）はずです。",
         "furigana": "{田中|たなか}さんは{昨日|きのう}から{旅行|りょこう}に{行|い}っているので、{今日|きょう}は（　）はずです。",
-        "options": ["{留守|るす}な", "{留守|るす}", "{留守|るす}だ", "{留守|るす}の"],
+        "options": ["{休|やす}みな", "{休|やす}み", "{休|やす}みだ", "{休|やす}みの"],
         "answer": 3,
-        "en": "Mr. Tanaka has been away on a trip since yesterday, so he should be out today.",
-        "zhHant": "田中先生從昨天就去旅行了，所以今天應該不在家。"
+        "en": "Mr. Tanaka has been away on a trip since yesterday, so he should be off today.",
+        "zhHant": "田中先生從昨天就去旅行了，所以今天應該休假。"
       },
       {
         "kind": "form",
-        "ja": "あんなに練習したんですから、試合に負ける（　）。",
-        "furigana": "あんなに{練習|れんしゅう}したんですから、{試合|しあい}に{負|ま}ける（　）。",
+        "ja": "あんなに練習したんですから、失敗する（　）。",
+        "furigana": "あんなに{練習|れんしゅう}したんですから、{失敗|しっぱい}する（　）。",
         "options": ["はずです", "はずがありません", "かもしれません", "そうです"],
         "answer": 1,
-        "en": "We practiced so hard, so there's no way we'll lose the match.",
-        "zhHant": "我們練習得那麼認真，比賽不可能會輸。"
+        "en": "We practiced so hard, so there's no way we'll fail.",
+        "zhHant": "我們練習得那麼認真，不可能會失敗。"
       },
       {
         "kind": "form",
@@ -587,10 +587,10 @@
     "order": [
       {
         "prefix": "{地図|ちず}によると、この{辺|へん}に",
-        "pieces": ["{古|ふる}い", "お{寺|てら}が", "ある", "はず"],
+        "pieces": ["{古|ふる}い", "{図書館|としょかん}が", "ある", "はず"],
         "suffix": "です。",
-        "en": "According to the map, there should be an old temple around here.",
-        "zhHant": "根據地圖，這附近應該有一座古老的寺廟。"
+        "en": "According to the map, there should be an old library around here.",
+        "zhHant": "根據地圖，這附近應該有一間舊圖書館。"
       }
     ]
   }

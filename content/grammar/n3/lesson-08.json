@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "「指定席」とは、だれが座るか先に決まっている席の（　）です。",
-        "furigana": "「{指定席|していせき}」とは、だれが{座|すわ}るか{先|さき}に{決|き}まっている{席|せき}の（　）です。",
+        "ja": "「約束」とは、いつどこで会うか先に決めておく（　）です。",
+        "furigana": "「{約束|やくそく}」とは、いつどこで{会|あ}うか{先|さき}に{決|き}めておく（　）です。",
         "options": ["わけ", "ところ", "ため", "こと"],
         "answer": 3,
-        "en": "A \"reserved seat\" is a seat for which it is decided in advance who will sit there.",
-        "zhHant": "所謂『對號座位』，是指事先決定好由誰坐的座位。"
+        "en": "A \"promise\" or \"appointment\" means deciding in advance when and where to meet.",
+        "zhHant": "所謂『約定』，是指事先決定好什麼時候、在哪裡見面。"
       }
     ],
     "order": [
@@ -124,12 +124,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "「ノー残業デー」（　）、残業をしないで早く帰る日のことです。",
-        "furigana": "「ノー{残業|ざんぎょう}デー」（　）、{残業|ざんぎょう}をしないで{早|はや}く{帰|かえ}る{日|ひ}のことです。",
+        "ja": "「予約」（　）、先に店や席を決めておくことです。",
+        "furigana": "「{予約|よやく}」（　）、{先|さき}に{店|みせ}や{席|せき}を{決|き}めておくことです。",
         "options": ["によると", "というのは", "に{対|たい}して", "として"],
         "answer": 1,
-        "en": "A \"no-overtime day\" is a day when you go home early without doing overtime.",
-        "zhHant": "所謂『不加班日』，是指不加班、早點回家的日子。"
+        "en": "A \"reservation\" means deciding on a shop or a seat in advance.",
+        "zhHant": "所謂『預約』，是指事先訂好店家或座位。"
       },
       {
         "kind": "particle",
@@ -143,11 +143,11 @@
     ],
     "order": [
       {
-        "prefix": "「{自習|じしゅう}」",
-        "pieces": ["というのは", "{先生|せんせい}が", "いない", "{時間|じかん}に"],
+        "prefix": "「{予習|よしゅう}」",
+        "pieces": ["というのは", "{先生|せんせい}が", "{教|おし}える", "{前|まえ}に"],
         "suffix": "{自分|じぶん}で{勉強|べんきょう}することです。",
-        "en": "\"Self-study\" means studying by yourself at a time when there is no teacher.",
-        "zhHant": "所謂『自習』，就是在老師不在的時間自己讀書。"
+        "en": "\"Preparation\" means studying by yourself before the teacher teaches it.",
+        "zhHant": "所謂『預習』，就是在老師教之前自己先讀書。"
       }
     ]
   },
@@ -209,21 +209,21 @@
       },
       {
         "kind": "form",
-        "ja": "冬のスポーツ（　）、私はスキーを思い出します。",
-        "furigana": "{冬|ふゆ}のスポーツ（　）、{私|わたし}はスキーを{思|おも}い{出|だ}します。",
+        "ja": "夏のスポーツ（　）、私は水泳を思い出します。",
+        "furigana": "{夏|なつ}のスポーツ（　）、{私|わたし}は{水泳|すいえい}を{思|おも}い{出|だ}します。",
         "options": ["というと", "に{比|くら}べて", "にとって", "に{対|たい}して"],
         "answer": 0,
-        "en": "When it comes to winter sports, skiing is what comes to my mind.",
-        "zhHant": "說到冬天的運動，我就會想到滑雪。"
+        "en": "When it comes to summer sports, swimming is what comes to my mind.",
+        "zhHant": "說到夏天的運動，我就會想到游泳。"
       }
     ],
     "order": [
       {
-        "prefix": "{夏|なつ}の{果物|くだもの}",
-        "pieces": ["と", "いえば", "やっぱり", "スイカ"],
+        "prefix": "{秋|あき}の{果物|くだもの}",
+        "pieces": ["と", "いえば", "やっぱり", "りんご"],
         "suffix": "でしょう。",
-        "en": "When it comes to summer fruit, it's got to be watermelon.",
-        "zhHant": "說到夏天的水果，果然還是西瓜吧。"
+        "en": "When it comes to autumn fruit, it's got to be apples.",
+        "zhHant": "說到秋天的水果，果然還是蘋果吧。"
       }
     ]
   },
@@ -285,21 +285,21 @@
       },
       {
         "kind": "form",
-        "ja": "「テレワーク」（　）、どういう意味？",
-        "furigana": "「テレワーク」（　）、どういう{意味|いみ}？",
+        "ja": "「アルバイト」（　）、どういう意味？",
+        "furigana": "「アルバイト」（　）、どういう{意味|いみ}？",
         "options": ["にとって", "を", "って", "で"],
         "answer": 2,
-        "en": "What does \"telework\" mean?",
-        "zhHant": "『遠距工作』是什麼意思？"
+        "en": "What does \"part-time job\" mean?",
+        "zhHant": "『打工』是什麼意思？"
       }
     ],
     "order": [
       {
-        "prefix": "{日本語|にほんご}の{敬語|けいご}",
+        "prefix": "{日本語|にほんご}の{漢字|かんじ}",
         "pieces": ["って", "{思|おも}って", "いたより", "{難|むずか}しい"],
         "suffix": "ね。",
-        "en": "Japanese honorifics are harder than I thought, aren't they?",
-        "zhHant": "日文的敬語比我想像的還難耶。"
+        "en": "Japanese kanji are harder than I thought, aren't they?",
+        "zhHant": "日文的漢字比我想像的還難耶。"
       }
     ]
   },
@@ -448,10 +448,10 @@
     "order": [
       {
         "prefix": "そんなに{難|むずか}しい{仕事|しごと}は、",
-        "pieces": ["{新人|しんじん}の", "{私|わたし}", "など", "には"],
+        "pieces": ["{学生|がくせい}の", "{私|わたし}", "など", "には"],
         "suffix": "できません。",
-        "en": "A newcomer like me can't do such a difficult job.",
-        "zhHant": "那麼難的工作，像我這樣的新人做不來。"
+        "en": "A student like me can't do such a difficult job.",
+        "zhHant": "那麼難的工作，像我這樣的學生做不來。"
       }
     ]
   },

@@ -28,7 +28,7 @@
           "{説明会|せつめいかい}の{会場|かいじょう}と{時間|じかん}が{変|か}わったので、{気|き}をつけてほしい。",
           "{会場|かいじょう}が{変|か}わったので、{出席|しゅっせき}する{人|ひと}の{名前|なまえ}を{知|し}らせてほしい。",
           "{会議室|かいぎしつ}が{使|つか}えないので、{説明会|せつめいかい}の{日|ひ}を{変|か}えたい。",
-          "ホールは{席|せき}が{少|すく}ないので、{出席|しゅっせき}する{人|ひと}の{数|かず}を{減|へ}らしてほしい。"
+          "{会場|かいじょう}は{席|せき}が{少|すく}ないので、{出席|しゅっせき}する{人|ひと}の{数|かず}を{少|すく}なくしてほしい。"
         ],
         "answer": 1,
         "explain": {
@@ -58,11 +58,14 @@
       { "ja": "{思|おも}われる", "meaning": { "en": "seem, appear to be", "zhHant": "似乎、被認為" } },
       { "ja": "{声|こえ}が{届|とど}いています", "meaning": { "en": "we have received comments", "zhHant": "收到了（住戶的）意見" } },
       { "ja": "{整理|せいり}", "meaning": { "en": "tidying up, sorting out", "zhHant": "整理" } },
-      { "ja": "{処分|しょぶん}します", "meaning": { "en": "will dispose of", "zhHant": "會處理掉、會丟棄" } }
+      { "ja": "{処分|しょぶん}します", "meaning": { "en": "will dispose of", "zhHant": "會處理掉、會丟棄" } },
+      { "ja": "シール", "meaning": { "en": "sticker", "zhHant": "貼紙" } },
+      { "ja": "{処分|しょぶん}される", "meaning": { "en": "will be disposed of", "zhHant": "會被處理掉" } },
+      { "ja": "{管理人室|かんりにんしつ}", "meaning": { "en": "building manager's office", "zhHant": "管理員室" } }
     ],
     "questions": [
       {
-        "q": "このお{知|し}らせの{内容|ないよう}と{合|あ}っているものはどれか。",
+        "q": "このお{知|し}らせと{合|あ}っているものはどれか。",
         "options": [
           "シールのない{自転車|じてんしゃ}は、11{月|がつ}28{日|にち}に{処分|しょぶん}される。",
           "シールは、{毎日|まいにち}{午前|ごぜん}9{時|じ}から{午後|ごご}5{時|じ}まで{管理人室|かんりにんしつ}でもらえる。",
@@ -96,7 +99,11 @@
       { "ja": "お{先|さき}に{失礼|しつれい}します", "meaning": { "en": "I'm leaving before you (polite)", "zhHant": "我先走了（客氣的說法）" } },
       { "ja": "{作|つく}りかけ", "meaning": { "en": "half-made, unfinished", "zhHant": "做到一半" } },
       { "ja": "{共有|きょうゆう}フォルダ", "meaning": { "en": "shared folder", "zhHant": "共用資料夾" } },
-      { "ja": "{映|うつ}す", "meaning": { "en": "to project, to show (on a screen)", "zhHant": "投影、映出" } }
+      { "ja": "{映|うつ}す", "meaning": { "en": "to project, to show (on a screen)", "zhHant": "投影、映出" } },
+      { "ja": "グラフ", "meaning": { "en": "graph, chart", "zhHant": "圖表" } },
+      { "ja": "{完成|かんせい}", "meaning": { "en": "completion; finishing", "zhHant": "完成" } },
+      { "ja": "{資料|しりょう}", "meaning": { "en": "materials, documents", "zhHant": "資料" } },
+      { "ja": "{売|う}り{上|あ}げ", "meaning": { "en": "sales", "zhHant": "銷售額" } }
     ],
     "questions": [
       {
@@ -105,7 +112,7 @@
           "グラフを{完成|かんせい}させて、{明日|あした}の{朝|あさ}9{時|じ}までに{課長|かちょう}に{送|おく}る。",
           "{資料|しりょう}の{文章|ぶんしょう}を{書|か}いて、{課長|かちょう}に{送|おく}る。",
           "{共有|きょうゆう}フォルダに{売|う}り{上|あ}げの{数字|すうじ}を{入|い}れる。",
-          "{会議|かいぎ}の{資料|しりょう}をコピーして、{会議|かいぎ}の{前|まえ}に{配|くば}る。"
+          "{会議|かいぎ}の{資料|しりょう}をコピーして、{会議|かいぎ}の{前|まえ}に{渡|わた}す。"
         ],
         "answer": 0,
         "explain": {
@@ -132,7 +139,8 @@
       { "ja": "ふと", "meaning": { "en": "suddenly, unexpectedly", "zhHant": "忽然" } },
       { "ja": "{浮|う}かんだ", "meaning": { "en": "came to mind", "zhHant": "浮現（在腦海裡）" } },
       { "ja": "{移動|いどう}{中|ちゅう}", "meaning": { "en": "while travelling", "zhHant": "移動的時候" } },
-      { "ja": "からこそ", "meaning": { "en": "precisely because", "zhHant": "正因為" } }
+      { "ja": "からこそ", "meaning": { "en": "precisely because", "zhHant": "正因為" } },
+      { "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer (of a text)", "zhHant": "作者" } }
     ],
     "questions": [
       {
@@ -140,8 +148,8 @@
         "options": [
           "{時間|じかん}を{無駄|むだ}にしないように、{移動|いどう}{中|ちゅう}もスマートフォンを{使|つか}ったほうがいい。",
           "スマートフォンは、{家|いえ}に{置|お}いて{出|で}かけたほうがいい。",
-          "{何|なに}もしない{時間|じかん}があるから、いい{考|かんが}えが{浮|う}かぶこともある。",
-          "{仕事|しごと}で{悩|なや}んだときは、{電車|でんしゃ}の{窓|まど}から{外|そと}を{眺|なが}めるのがいい。"
+          "{何|なに}もしない{時間|じかん}があるから、いい{考|かんが}えが{出|で}てくることもある。",
+          "{仕事|しごと}で{悩|なや}んだときは、{電車|でんしゃ}の{窓|まど}から{外|そと}を{見|み}るのがいい。"
         ],
         "answer": 2,
         "explain": {
@@ -171,14 +179,15 @@
       { "ja": "{炭酸|たんさん}", "meaning": { "en": "carbonation, fizz", "zhHant": "碳酸" } },
       { "ja": "{食器|しょっき}{洗|あら}い{機|き}", "meaning": { "en": "dishwasher", "zhHant": "洗碗機" } },
       { "ja": "{部品|ぶひん}", "meaning": { "en": "part (of a machine or tool)", "zhHant": "零件" } },
-      { "ja": "{外|はず}して", "meaning": { "en": "take off, and …", "zhHant": "拆下來，然後…" } }
+      { "ja": "{外|はず}して", "meaning": { "en": "take off, and …", "zhHant": "拆下來，然後…" } },
+      { "ja": "ゴム", "meaning": { "en": "rubber", "zhHant": "橡膠" } }
     ],
     "questions": [
       {
         "q": "この{説明書|せつめいしょ}によると、{正|ただ}しい{使|つか}い{方|かた}はどれか。",
         "options": [
           "{温|あたた}かい{牛乳|ぎゅうにゅう}を{入|い}れて、{会社|かいしゃ}に{持|も}っていく。",
-          "{冷|つめ}たいお{茶|ちゃ}を{入|い}れて、{飲|の}み{終|お}わったら{早|はや}めに{洗|あら}う。",
+          "{冷|つめ}たいお{茶|ちゃ}を{入|い}れて、{飲|の}み{終|お}わったら{早|はや}く{洗|あら}う。",
           "{使|つか}ったあとは、{食器|しょっき}{洗|あら}い{機|き}で{洗|あら}う。",
           "ゴムの{部品|ぶひん}は、{月|つき}に{一度|いちど}{外|はず}して{洗|あら}えばいい。"
         ],
@@ -247,7 +256,10 @@
       { "ja": "たまっていて", "meaning": { "en": "piling up", "zhHant": "堆積著" } },
       { "ja": "{取引先|とりひきさき}", "meaning": { "en": "client, business partner", "zhHant": "客戶、往來廠商" } },
       { "ja": "{落|お}ち{込|こ}んでいる", "meaning": { "en": "feeling down", "zhHant": "心情低落" } },
-      { "ja": "{立場|たちば}になって", "meaning": { "en": "putting oneself in (someone's) position", "zhHant": "站在（某人的）立場" } }
+      { "ja": "{立場|たちば}になって", "meaning": { "en": "putting oneself in (someone's) position", "zhHant": "站在（某人的）立場" } },
+      { "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer (of a text)", "zhHant": "作者" } },
+      { "ja": "{残業|ざんぎょう}", "meaning": { "en": "overtime work", "zhHant": "加班" } },
+      { "ja": "{引|ひ}き{受|う}ける", "meaning": { "en": "to take on (work)", "zhHant": "接下（工作）" } }
     ],
     "questions": [
       {
@@ -299,13 +311,14 @@
       { "ja": "{店主|てんしゅ}", "meaning": { "en": "shop owner", "zhHant": "店主、老闆" } },
       { "ja": "{手書|てが}き", "meaning": { "en": "handwritten", "zhHant": "手寫" } },
       { "ja": "{偶然|ぐうぜん}", "meaning": { "en": "chance", "zhHant": "偶然" } },
-      { "ja": "{足|あし}を{運|はこ}んで", "meaning": { "en": "making the trip (to)", "zhHant": "特地前往" } }
+      { "ja": "{足|あし}を{運|はこ}んで", "meaning": { "en": "making the trip (to)", "zhHant": "特地前往" } },
+      { "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer (of a text)", "zhHant": "作者" } }
     ],
     "questions": [
       {
         "q": "「そうして{出会|であ}った」とあるが、{筆者|ひっしゃ}はどのように{好|す}きな{本|ほん}に{出会|であ}ったのか。",
         "options": [
-          "ネットで{本|ほん}のタイトルを{入|い}れて{探|さが}した。",
+          "ネットで{本|ほん}の{名前|なまえ}を{入|い}れて{探|さが}した。",
           "{本屋|ほんや}の{店主|てんしゅ}に、{好|す}きな{作家|さっか}の{本|ほん}を{勧|すす}めてもらった。",
           "{店主|てんしゅ}が{書|か}いた{紹介文|しょうかいぶん}を{読|よ}んで、{知|し}らない{作家|さっか}の{本|ほん}を{買|か}った。",
           "{興味|きょうみ}のある{分野|ぶんや}の{本|ほん}を、{本屋|ほんや}で{探|さが}した。"
@@ -350,7 +363,8 @@
       { "ja": "わかったつもり", "meaning": { "en": "thinking one understands (but not really)", "zhHant": "自以為懂了" } },
       { "ja": "{統計学|とうけいがく}", "meaning": { "en": "statistics", "zhHant": "統計學" } },
       { "ja": "{言葉|ことば}に{詰|つ}まって", "meaning": { "en": "getting stuck for words", "zhHant": "說不出話來" } },
-      { "ja": "{説明|せつめい}してはじめて", "meaning": { "en": "only after explaining", "zhHant": "要說明之後才…" } }
+      { "ja": "{説明|せつめい}してはじめて", "meaning": { "en": "only after explaining", "zhHant": "要說明之後才…" } },
+      { "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer (of a text)", "zhHant": "作者" } }
     ],
     "questions": [
       {
@@ -403,7 +417,9 @@
       { "ja": "{楽譜|がくふ}", "meaning": { "en": "sheet music", "zhHant": "樂譜" } },
       { "ja": "{耳|みみ}をすませて", "meaning": { "en": "listening carefully", "zhHant": "仔細聽" } },
       { "ja": "{浮|う}いている", "meaning": { "en": "stands out, does not fit in", "zhHant": "顯得突兀、格格不入" } },
-      { "ja": "{精一杯|せいいっぱい}", "meaning": { "en": "doing all one can", "zhHant": "竭盡全力" } }
+      { "ja": "{精一杯|せいいっぱい}", "meaning": { "en": "doing all one can", "zhHant": "竭盡全力" } },
+      { "ja": "{筆者|ひっしゃ}", "meaning": { "en": "the writer (of a text)", "zhHant": "作者" } },
+      { "ja": "{合唱|がっしょう}", "meaning": { "en": "choir singing, singing in chorus", "zhHant": "合唱" } }
     ],
     "questions": [
       {
@@ -424,7 +440,7 @@
         "q": "「{歌|うた}い{方|かた}だけではなかった」とあるが、{筆者|ひっしゃ}は{合唱|がっしょう}からどんなことを{学|まな}んだか。",
         "options": [
           "{会議|かいぎ}では、{大|おお}きな{声|こえ}ではっきり{話|はな}すこと。",
-          "{間違|まちが}えないように、{前|まえ}もってよく{準備|じゅんび}すること。",
+          "{間違|まちが}えないように、{先|さき}によく{準備|じゅんび}すること。",
           "{自分|じぶん}が{話|はな}す{前|まえ}に、まず{相手|あいて}の{話|はなし}をよく{聞|き}くこと。",
           "{家族|かぞく}に{誘|さそ}われたら、{断|ことわ}らずにやってみること。"
         ],

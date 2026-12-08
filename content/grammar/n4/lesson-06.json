@@ -303,12 +303,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "すみません、この漢字の読み方を（　）いただけませんか。",
-        "furigana": "すみません、この{漢字|かんじ}の{読|よ}み{方|かた}を（　）いただけませんか。",
+        "ja": "すみません、この漢字の意味を（　）いただけませんか。",
+        "furigana": "すみません、この{漢字|かんじ}の{意味|いみ}を（　）いただけませんか。",
         "options": ["{教|おし}え", "{教|おし}えて", "{教|おし}える", "{教|おし}えた"],
         "answer": 1,
-        "en": "Excuse me, could you please tell me how to read this kanji?",
-        "zhHant": "不好意思，可以請您告訴我這個漢字怎麼唸嗎？"
+        "en": "Excuse me, could you please tell me what this kanji means?",
+        "zhHant": "不好意思，可以請您告訴我這個漢字是什麼意思嗎？"
       },
       {
         "kind": "form",
@@ -397,12 +397,12 @@
       },
       {
         "kind": "form",
-        "ja": "私は社長にお土産を（　）。",
-        "furigana": "{私|わたし}は{社長|しゃちょう}にお{土産|みやげ}を（　）。",
+        "ja": "私は先生にお土産を（　）。",
+        "furigana": "{私|わたし}は{先生|せんせい}にお{土産|みやげ}を（　）。",
         "options": ["くださいました", "くれました", "いただきました", "くださりました"],
         "answer": 2,
-        "en": "I received a souvenir from the company president.",
-        "zhHant": "我收到了社長送的伴手禮。"
+        "en": "I received a souvenir from my teacher.",
+        "zhHant": "我收到了老師送的伴手禮。"
       },
       {
         "kind": "form",
@@ -501,11 +501,11 @@
     ],
     "order": [
       {
-        "prefix": "{明日|あした}は{大事|だいじ}な{試合|しあい}なので、",
+        "prefix": "{明日|あした}は{友達|ともだち}と{山|やま}へ{行|い}くので、",
         "pieces": ["{雨|あめ}が", "{降|ふ}らないで", "ほしい", "と"],
         "suffix": "{思|おも}います。",
-        "en": "Tomorrow is an important match, so I hope it doesn't rain.",
-        "zhHant": "明天有重要的比賽，所以希望不要下雨。"
+        "en": "Tomorrow I'm going to the mountains with friends, so I hope it doesn't rain.",
+        "zhHant": "明天要和朋友去山上，所以希望不要下雨。"
       }
     ]
   }

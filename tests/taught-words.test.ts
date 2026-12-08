@@ -5,12 +5,12 @@
  */
 import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { topicLevelProblems } from '../scripts/lib/checks.ts'
+import { listeningProblems, topicLevelProblems } from '../scripts/lib/checks.ts'
 import { loadTokenizer } from '../scripts/lib/particles.ts'
 import { FormDetector, audit, loadLevel, loadTopics, vocabWords, type FullTokenizer, type LevelData } from '../scripts/lib/taught.ts'
 import { WORD_BASELINE_FILE, shrinkBaseline, wordAudit, wordProblems, type WordBaseline, type WordFinding } from '../scripts/lib/taughtWords.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
-import { LEVELS, type TopicLevel, type TopicQuiz } from '../src/data/schema.ts'
+import { LEVELS, type Level, type TopicLevel, type TopicQuiz } from '../src/data/schema.ts'
 
 let tok: FullTokenizer
 let det: FormDetector
@@ -142,5 +142,60 @@ describe('the baseline', () => {
       expect.stringMatching(/N4 「n4-g-002 fill 1｜い。」 no longer uses/),
     ])
     expect(shrinkBaseline([f({})], b)).toEqual({ N4: ['n4-g-001 fill 1｜あ。'] })
+  })
+})
+
+describe('a glossary or a gloss explains an untaught word of a question from N3 on only', () => {
+  const camel = { ja: 'カピバラ', meaning: { en: 'capybara', zhHant: '水豚' } }
+  /** The words of one edited question that the audit reports for a level (the other levels stay as they are). */
+  function reported(level: Level, edit: (d: LevelData) => string): string[] {
+    const d = structuredClone(levels.find((x) => x.level === level)!)
+    const where = edit(d)
+    return wordAudit(levels.map((x) => (x.level === level ? d : x)), tok)
+      .filter((f) => f.level === level && f.where === where)
+      .map((f) => f.word)
+  }
+  const reading = (glossed: boolean) => (d: LevelData) => {
+    const p = d.reading!.passages.find((x) => x.format === 'short')!
+    p.questions[0].q = 'カピバラはどこにいますか。'
+    p.glossary = p.glossary.filter((g) => g.ja !== camel.ja)
+    if (glossed) p.glossary.push(camel)
+    return `${p.id} question 1`
+  }
+  const listening = (glossed: boolean) => (d: LevelData) => {
+    const it = d.listening!.items.find((x) => x.format === 'task')!
+    it.question = 'カピバラはどこにいますか。'
+    if (glossed) it.gloss = [camel]
+    else delete it.gloss
+    return `${it.id} question`
+  }
+
+  it('N3–N1 reading: the passage glossary excuses the word', () => {
+    for (const l of ['N3', 'N2', 'N1'] as const) {
+      expect(reported(l, reading(false)), l).toEqual(['カピバラ'])
+      expect(reported(l, reading(true)), l).toEqual([])
+    }
+  }, 300_000)
+
+  it('N5 and N4 reading: the glossary does not excuse it', () => {
+    for (const l of ['N5', 'N4'] as const) expect(reported(l, reading(true)), l).toEqual(['カピバラ'])
+  }, 300_000)
+
+  it('N3–N1 listening: the item gloss excuses the word; N4 does not take it', () => {
+    for (const l of ['N3', 'N2', 'N1'] as const) {
+      expect(reported(l, listening(false)), l).toEqual(['カピバラ'])
+      expect(reported(l, listening(true)), l).toEqual([])
+    }
+    expect(reported('N4', listening(true))).toEqual(['カピバラ'])
+  }, 300_000)
+
+  it('a listening gloss is only allowed at N3–N1 and must be heard in the item', () => {
+    const it = structuredClone(levels.find((x) => x.level === 'N3')!.listening!.items.find((x) => x.format === 'task')!)
+    it.question = 'カピバラはどこにいますか。'
+    it.gloss = [camel]
+    expect(listeningProblems(it, 'N3').filter((p) => p.includes('gloss'))).toEqual([])
+    expect(listeningProblems(it, 'N4').filter((p) => p.includes('gloss'))).toEqual([expect.stringMatching(/a gloss is for N3–N1/)])
+    it.gloss = [{ ja: 'ねこ', meaning: { en: 'cat', zhHant: '貓' } }]
+    expect(listeningProblems(it, 'N3').filter((p) => p.includes('gloss'))).toEqual([expect.stringMatching(/not in the item/)])
   })
 })

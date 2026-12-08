@@ -133,8 +133,8 @@
       },
       {
         "kind": "particle",
-        "ja": "試合（　）最中に、雨が強く降り出しました。",
-        "furigana": "{試合|しあい}（　）{最中|さいちゅう}に、{雨|あめ}が{強|つよ}く{降|ふ}り{出|だ}しました。",
+        "ja": "試合（　）最中に、雨が強く降ってきました。",
+        "furigana": "{試合|しあい}（　）{最中|さいちゅう}に、{雨|あめ}が{強|つよ}く{降|ふ}ってきました。",
         "options": ["に", "が", "の", "な"],
         "answer": 2,
         "en": "Right in the middle of the game, it started to rain hard.",
@@ -152,11 +152,11 @@
     ],
     "order": [
       {
-        "prefix": "{発表|はっぴょう}を",
+        "prefix": "{説明|せつめい}を",
         "pieces": ["して", "いる", "{最中|さいちゅう}に", "パソコンが"],
         "suffix": "{止|と}まってしまいました。",
-        "en": "My computer froze right in the middle of my presentation.",
-        "zhHant": "我正在上台報告的時候，電腦當機了。"
+        "en": "My computer froze right in the middle of my explanation.",
+        "zhHant": "我正在說明的時候，電腦當機了。"
       }
     ]
   },
@@ -209,8 +209,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ドアを（　）とたん、猫が外へ飛び出していきました。",
-        "furigana": "ドアを（　）とたん、{猫|ねこ}が{外|そと}へ{飛|と}び{出|だ}していきました。",
+        "ja": "ドアを（　）とたん、猫が外へ出ていきました。",
+        "furigana": "ドアを（　）とたん、{猫|ねこ}が{外|そと}へ{出|で}ていきました。",
         "options": ["{開|あ}ける", "{開|あ}けて", "{開|あ}けた", "{開|あ}けよう"],
         "answer": 2,
         "en": "The moment I opened the door, the cat dashed outside.",
@@ -294,21 +294,21 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "引っ越し（　）たびに、要らない物を捨てるようにしています。",
-        "furigana": "{引|ひ}っ{越|こ}し（　）たびに、{要|い}らない{物|もの}を{捨|す}てるようにしています。",
+        "ja": "掃除（　）たびに、要らない物を捨てるようにしています。",
+        "furigana": "{掃除|そうじ}（　）たびに、{要|い}らない{物|もの}を{捨|す}てるようにしています。",
         "options": ["に", "の", "が", "を"],
         "answer": 1,
-        "en": "Every time I move house, I make a point of throwing out things I don't need.",
-        "zhHant": "每次搬家，我都會盡量把不需要的東西丟掉。"
+        "en": "Every time I clean up, I make a point of throwing out things I don't need.",
+        "zhHant": "每次打掃，我都會盡量把不需要的東西丟掉。"
       },
       {
         "kind": "form",
-        "ja": "このアルバムを（　）たびに、子どものころを思い出します。",
-        "furigana": "このアルバムを（　）たびに、{子|こ}どものころを{思|おも}い{出|だ}します。",
+        "ja": "この写真を（　）たびに、子どものころを思い出します。",
+        "furigana": "この{写真|しゃしん}を（　）たびに、{子|こ}どものころを{思|おも}い{出|だ}します。",
         "options": ["{見|み}る", "{見|み}よう", "{見|み}て", "{見|み}ない"],
         "answer": 0,
-        "en": "Every time I look at this album, I remember my childhood.",
-        "zhHant": "每次看這本相簿，就會想起小時候。"
+        "en": "Every time I look at this photo, I remember my childhood.",
+        "zhHant": "每次看這張照片，就會想起小時候。"
       },
       {
         "kind": "form",
@@ -379,17 +379,17 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "チケットは、お金を（　）からでないと受け取れません。",
-        "furigana": "チケットは、お{金|かね}を（　）からでないと{受|う}け{取|と}れません。",
+        "ja": "チケットは、お金を（　）からでないと使えません。",
+        "furigana": "チケットは、お{金|かね}を（　）からでないと{使|つか}えません。",
         "options": ["{払|はら}う", "{払|はら}った", "{払|はら}って", "{払|はら}い"],
         "answer": 2,
-        "en": "You can't collect the tickets until you've paid.",
-        "zhHant": "要先付錢，才能領票。"
+        "en": "You can't use the ticket until you've paid.",
+        "zhHant": "要先付錢，才能使用票券。"
       },
       {
         "kind": "form",
-        "ja": "この映画は、前の作品を見てからでないと、話が（　）。",
-        "furigana": "この{映画|えいが}は、{前|まえ}の{作品|さくひん}を{見|み}てからでないと、{話|はなし}が（　）。",
+        "ja": "この映画は、前の映画を見てからでないと、話が（　）。",
+        "furigana": "この{映画|えいが}は、{前|まえ}の{映画|えいが}を{見|み}てからでないと、{話|はなし}が（　）。",
         "options": ["よくわかります", "わかりにくいです", "わかりやすいです", "すぐわかるでしょう"],
         "answer": 1,
         "en": "With this film, the story is hard to follow unless you've seen the previous one first.",
@@ -455,8 +455,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この町に（　）以来、ずっと同じ店で髪を切っています。",
-        "furigana": "この{町|まち}に（　）{以来|いらい}、ずっと{同|おな}じ{店|みせ}で{髪|かみ}を{切|き}っています。",
+        "ja": "この町に（　）以来、いつも同じ店で髪を切っています。",
+        "furigana": "この{町|まち}に（　）{以来|いらい}、いつも{同|おな}じ{店|みせ}で{髪|かみ}を{切|き}っています。",
         "options": ["{引|ひ}っ{越|こ}す", "{引|ひ}っ{越|こ}して", "{引|ひ}っ{越|こ}さない", "{引|ひ}っ{越|こ}そう"],
         "answer": 1,
         "en": "Ever since I moved to this town, I've had my hair cut at the same shop.",
@@ -531,12 +531,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "社会に（　）はじめて、お金を稼ぐ大変さがわかりました。",
-        "furigana": "{社会|しゃかい}に（　）はじめて、お{金|かね}を{稼|かせ}ぐ{大変|たいへん}さがわかりました。",
+        "ja": "社会に（　）はじめて、働く大変さがわかりました。",
+        "furigana": "{社会|しゃかい}に（　）はじめて、{働|はたら}く{大変|たいへん}さがわかりました。",
         "options": ["{出|で}る", "{出|で}た", "{出|で}て", "{出|で}よう"],
         "answer": 2,
-        "en": "It wasn't until I started working that I understood how hard it is to earn money.",
-        "zhHant": "出了社會之後，才明白賺錢有多辛苦。"
+        "en": "It wasn't until I started working that I understood how hard it is to work.",
+        "zhHant": "出了社會之後，才明白工作有多辛苦。"
       },
       {
         "kind": "form",

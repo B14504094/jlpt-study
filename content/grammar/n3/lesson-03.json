@@ -66,8 +66,8 @@
       },
       {
         "kind": "form",
-        "ja": "駅から（　）遠いほど、家賃は安くなります。",
-        "furigana": "{駅|えき}から（　）{遠|とお}いほど、{家賃|やちん}は{安|やす}くなります。",
+        "ja": "駅から（　）遠いほど、部屋代は安くなります。",
+        "furigana": "{駅|えき}から（　）{遠|とお}いほど、{部屋代|へやだい}は{安|やす}くなります。",
         "options": ["{遠|とお}ければ", "{遠|とお}くても", "{遠|とお}くて", "{遠|とお}いので"],
         "answer": 0,
         "en": "The farther from the station, the cheaper the rent.",
@@ -312,12 +312,12 @@
       },
       {
         "kind": "particle",
-        "ja": "雨（　）降らなければ、明日はバーベキューをしましょう。",
-        "furigana": "{雨|あめ}（　）{降|ふ}らなければ、{明日|あした}はバーベキューをしましょう。",
+        "ja": "雨（　）降らなければ、明日は公園で遊びましょう。",
+        "furigana": "{雨|あめ}（　）{降|ふ}らなければ、{明日|あした}は{公園|こうえん}で{遊|あそ}びましょう。",
         "options": ["を", "さえ", "に", "で"],
         "answer": 1,
-        "en": "As long as it doesn't rain, let's have a barbecue tomorrow.",
-        "zhHant": "只要不下雨，明天就來烤肉吧。"
+        "en": "As long as it doesn't rain, let's play in the park tomorrow.",
+        "zhHant": "只要不下雨，明天就去公園玩吧。"
       }
     ],
     "order": [
@@ -560,7 +560,7 @@
     "order": [
       {
         "prefix": "そんなに",
-        "pieces": ["{心配|しんぱい}", "した", "って", "しょうがない"],
+        "pieces": ["{心配|しんぱい}", "した", "って", "{仕方|しかた}がない"],
         "suffix": "よ。",
         "en": "There's no point worrying so much.",
         "zhHant": "那麼擔心也沒用啦。"

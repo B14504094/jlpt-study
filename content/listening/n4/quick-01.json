@@ -116,15 +116,15 @@
     "format": "quick",
     "title": { "en": "Ready to order?", "zhHant": "要點餐了嗎？" },
     "script": [{ "speaker": "M", "ja": "ご{注文|ちゅうもん}はお{決|き}まりですか。" }],
-    "options": ["すみません、もう{少|すこ}し{待|ま}ってください。", "はい、お{決|き}まりです。", "はい、いらっしゃいませ。"],
+    "options": ["すみません、もう{少|すこ}し{待|ま}ってください。", "はい、{決|き}まっていらっしゃいます。", "はい、いらっしゃいませ。"],
     "answer": 0,
     "translation": {
       "en": "Man: Are you ready to order?\n1. Sorry, could you wait a little longer?\n2. Yes, I've decided. (an honorific form used about yourself)\n3. Yes, welcome.",
       "zhHant": "男：請問決定好要點什麼了嗎？\n1. 不好意思，請再等一下。\n2. 是的，我決定好了。（把尊敬語用在自己身上）\n3. 是的，歡迎光臨。"
     },
     "explain": {
-      "en": "Restaurant staff ask ご{注文|ちゅうもん}はお{決|き}まりですか with the honorific お〜です. If you are not ready, you say すみません、もう{少|すこ}し{待|ま}ってください. お{決|き}まりです repeats the staff's honorific about yourself, and いらっしゃいませ is a greeting that only staff say to customers.",
-      "zhHant": "店員用尊敬的「お〜です」問「ご{注文|ちゅうもん}はお{決|き}まりですか」。還沒決定的話，就說「すみません、もう{少|すこ}し{待|ま}ってください」。「お{決|き}まりです」是把店員的尊敬語用在自己身上；「いらっしゃいませ」是店員招呼客人時說的。"
+      "en": "Restaurant staff ask ご{注文|ちゅうもん}はお{決|き}まりですか with the honorific お〜です. If you are not ready, you say すみません、もう{少|すこ}し{待|ま}ってください. {決|き}まっていらっしゃいます uses the honorific いらっしゃる about yourself, and いらっしゃいませ is a greeting that only staff say to customers.",
+      "zhHant": "店員用尊敬的「お〜です」問「ご{注文|ちゅうもん}はお{決|き}まりですか」。還沒決定的話，就說「すみません、もう{少|すこ}し{待|ま}ってください」。「{決|き}まっていらっしゃいます」是把尊敬語「いらっしゃる」用在自己身上；「いらっしゃいませ」是店員招呼客人時說的。"
     }
   },
   {

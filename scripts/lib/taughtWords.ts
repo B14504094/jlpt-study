@@ -121,7 +121,7 @@ export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?:
       for (const t of stepTexts(step, d)) {
         if (!t.tested) continue
         const text = stripFurigana(t.markup).replace(/（\s*）|（　）|＿+/g, '。')
-        const local = new Set((t.phrases ?? []).flatMap(listedWords))
+        const local = new Set((t.wordPhrases ?? t.phrases ?? []).flatMap(listedWords))
         const miss = new Set<string>()
         const ts = tok.tokenize(text)
         let pos = 0
@@ -130,7 +130,8 @@ export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?:
           pos += k.surface_form.length
           if (!checked(k)) continue
           const base = k.basic_form === '*' ? k.surface_form : k.basic_form
-          const ok = (w: string) => known.spellings.has(w) || local.has(w) || known.spellings.has(w + 'する')
+          // An adverb is taught with its に (すぐに → すぐ).
+          const ok = (w: string) => known.spellings.has(w) || local.has(w) || known.spellings.has(w + 'する') || (k.pos === '副詞' && known.spellings.has(w + 'に'))
           if (ok(base) || ok(k.surface_form)) continue
           // The potential of a taught verb (話せる → 話す), and お / ご before a taught word (お寺).
           if (k.pos === '動詞' && E_TO_U[base.at(-2) ?? ''] && base.endsWith('る') && ok(base.slice(0, -2) + E_TO_U[base.at(-2)!])) continue

@@ -74,10 +74,10 @@
         },
         {
           "id": "n3-q-numbers-02",
-          "ja": "{会議|かいぎ}には（　）50{人|にん}が{参加|さんか}しました。",
+          "ja": "{会議|かいぎ}には（　）50{人|にん}が{来|き}ました。",
           "options": ["{約|やく}", "{前後|ぜんご}", "{余|あま}り", "{近|ちか}く"],
           "answer": 0,
-          "translation": { "en": "About 50 people took part in the meeting.", "zhHant": "大約五十人參加了會議。" },
+          "translation": { "en": "About 50 people came to the meeting.", "zhHant": "大約五十人來開會。" },
           "explain": {
             "en": "The blank comes before the number, and of these words only {約|やく} goes there. {前後|ぜんご}, {余|あま}り and {近|ちか}く all follow the number: 50{人|にん}{前後|ぜんご}, 50{人|にん}{余|あま}り, 50{人|にん}{近|ちか}く.",
             "zhHant": "空格在數字前面，這幾個詞裡只有「{約|やく}」放在數字前。「{前後|ぜんご}」「{余|あま}り」「{近|ちか}く」都要放在數字後面：「50{人|にん}{前後|ぜんご}」「50{人|にん}{余|あま}り」「50{人|にん}{近|ちか}く」。"
@@ -196,11 +196,11 @@
       "quiz": [
         {
           "id": "n3-q-numbers-05",
-          "ask": { "en": "Which sentence says the club went from 40 members to 60?", "zhHant": "哪一句是說社團從四十人變成六十人？" },
+          "ask": { "en": "Which sentence says the club went from 40 students to 60?", "zhHant": "哪一句是說學生從四十人變成六十人？" },
           "options": [
-            "メンバーが40{人|にん}から60{人|にん}に{増|ふ}えた。",
-            "メンバーが60{人|にん}{増|ふ}えた。",
-            "メンバーが40{人|にん}{増|ふ}えて、60{人|にん}になった。"
+            "{学生|がくせい}が40{人|にん}から60{人|にん}に{増|ふ}えた。",
+            "{学生|がくせい}が60{人|にん}{増|ふ}えた。",
+            "{学生|がくせい}が40{人|にん}{増|ふ}えて、60{人|にん}になった。"
           ],
           "answer": 0,
           "explain": {

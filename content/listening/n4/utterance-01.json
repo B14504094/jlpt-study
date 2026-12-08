@@ -7,7 +7,7 @@
     "script": [],
     "options": [
       "では、また{明日|あした}お{電話|でんわ}します。",
-      "お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか。",
+      "お{帰|かえ}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか。",
       "{田中|たなか}さんに{電話|でんわ}をかけてみてください。"
     ],
     "answer": 1,
@@ -16,8 +16,8 @@
       "zhHant": "你打電話到一家公司，但田中先生不在。你希望田中先生之後打電話給你。這時候要說什麼？\n1. 那我明天再打來。\n2. 等他回來，可以請您轉告他打電話給我嗎？\n3. 請你打電話給田中先生看看。"
     },
     "explain": {
-      "en": "You want Tanaka-san to call you, so you ask the person on the phone to pass on a message: お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか. Option 1 means you will call again yourself, and option 3 asks the person you are talking to to call Tanaka-san. Neither gets you a call from Tanaka-san.",
-      "zhHant": "你希望田中先生打給你，所以要請接電話的人轉告：「お{戻|もど}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか」。選項1是自己明天再打過去；選項3是請接電話的人打給田中先生。兩個都不會讓田中先生打電話給你。"
+      "en": "You want Tanaka-san to call you, so you ask the person on the phone to pass on a message: お{帰|かえ}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか. Option 1 means you will call again yourself, and option 3 asks the person you are talking to to call Tanaka-san. Neither gets you a call from Tanaka-san.",
+      "zhHant": "你希望田中先生打給你，所以要請接電話的人轉告：「お{帰|かえ}りになったら、お{電話|でんわ}をくださいと{伝|つた}えていただけますか」。選項1是自己明天再打過去；選項3是請接電話的人打給田中先生。兩個都不會讓田中先生打電話給你。"
     }
   },
   {
@@ -87,21 +87,21 @@
     "id": "n4-ls-022",
     "format": "utterance",
     "title": { "en": "Asking to leave early", "zhHant": "想提早下班" },
-    "setup": "{会社|かいしゃ}で{頭|あたま}が{痛|いた}くなったので、{早|はや}く{帰|かえ}りたいです。{課長|かちょう}に{何|なん}と{言|い}いますか。",
+    "setup": "{会社|かいしゃ}で{頭|あたま}が{痛|いた}くなったので、{早|はや}く{帰|かえ}りたいです。{部長|ぶちょう}に{何|なん}と{言|い}いますか。",
     "script": [],
     "options": [
       "すみません、{今日|きょう}は{早|はや}く{帰|かえ}ってもらえませんか。",
-      "{課長|かちょう}、{今日|きょう}は{早|はや}く{帰|かえ}ったほうがいいですよ。",
+      "{部長|ぶちょう}、{今日|きょう}は{早|はや}く{帰|かえ}ったほうがいいですよ。",
       "すみません、{今日|きょう}は{早|はや}く{帰|かえ}らせていただけませんか。"
     ],
     "answer": 2,
     "translation": {
-      "en": "You got a headache at work, so you want to go home early. What do you say to your section manager?\n1. Excuse me, could you go home early today?\n2. You'd better go home early today.\n3. Excuse me, could you let me go home early today?",
-      "zhHant": "你在公司頭痛了起來，想早點回家。這時候要對課長說什麼？\n1. 不好意思，今天可以請您早點回去嗎？\n2. 課長，您今天最好早點回去喔。\n3. 不好意思，今天可以讓我早點回去嗎？"
+      "en": "You got a headache at work, so you want to go home early. What do you say to your department manager?\n1. Excuse me, could you go home early today?\n2. You'd better go home early today.\n3. Excuse me, could you let me go home early today?",
+      "zhHant": "你在公司頭痛了起來，想早點回家。這時候要對部長說什麼？\n1. 不好意思，今天可以請您早點回去嗎？\n2. 部長，您今天最好早點回去喔。\n3. 不好意思，今天可以讓我早點回去嗎？"
     },
     "explain": {
       "en": "〜させていただけませんか politely asks for permission to do something yourself: {帰|かえ}らせていただけませんか (could you let me go home?). {帰|かえ}ってもらえませんか asks the manager to go home, and {帰|かえ}ったほうがいいですよ is advice to the manager.",
-      "zhHant": "「〜させていただけませんか」是禮貌地請求讓自己做某件事：「{帰|かえ}らせていただけませんか」（可以讓我回去嗎）。「{帰|かえ}ってもらえませんか」是請課長回去；「{帰|かえ}ったほうがいいですよ」是給課長的建議。"
+      "zhHant": "「〜させていただけませんか」是禮貌地請求讓自己做某件事：「{帰|かえ}らせていただけませんか」（可以讓我回去嗎）。「{帰|かえ}ってもらえませんか」是請部長回去；「{帰|かえ}ったほうがいいですよ」是給部長的建議。"
     }
   },
   {
@@ -113,16 +113,16 @@
     "options": [
       "お{大事|だいじ}に。",
       "お{元気|げんき}で。",
-      "お{邪魔|じゃま}しました。"
+      "お{帰|かえ}りなさい。"
     ],
     "answer": 0,
     "translation": {
-      "en": "A colleague has caught a cold and is going home early. What do you say to that person?\n1. Take care of yourself. (said to someone who is ill)\n2. All the best. (said when you won't meet for a long time)\n3. Thank you for having me. (said when leaving someone's home)",
-      "zhHant": "公司的同事感冒了，要提早回家。這時候要對他說什麼？\n1. 請好好休養，早日康復。\n2. 請保重。（很久不會見面時說的話）\n3. 打擾了。（離開別人家時說的話）"
+      "en": "A colleague has caught a cold and is going home early. What do you say to that person?\n1. Take care of yourself. (said to someone who is ill)\n2. All the best. (said when you won't meet for a long time)\n3. Welcome back. (said to someone who has just come home)",
+      "zhHant": "公司的同事感冒了，要提早回家。這時候要對他說什麼？\n1. 請好好休養，早日康復。\n2. 請保重。（很久不會見面時說的話）\n3. 歡迎回來。（對剛回到家的人說的話）"
     },
     "explain": {
-      "en": "お{大事|だいじ}に is what you say to someone who is ill or hurt. お{元気|げんき}で is a goodbye to someone you will not see for a long time, and お{邪魔|じゃま}しました is said by a guest leaving someone's home.",
-      "zhHant": "對生病或受傷的人要說「お{大事|だいじ}に」（請保重身體）。「お{元気|げんき}で」是和很久不會再見的人道別；「お{邪魔|じゃま}しました」是客人離開別人家時說的話。"
+      "en": "お{大事|だいじ}に is what you say to someone who is ill or hurt. お{元気|げんき}で is a goodbye to someone you will not see for a long time, and お{帰|かえ}りなさい is said to someone who has just come home, not to someone who is leaving.",
+      "zhHant": "對生病或受傷的人要說「お{大事|だいじ}に」（請保重身體）。「お{元気|げんき}で」是和很久不會再見的人道別；「お{帰|かえ}りなさい」是對剛回到家的人說的話，不是對要離開的人說的。"
     }
   }
 ]

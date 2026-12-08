@@ -554,15 +554,15 @@
         {
           "id": "n3-q-onomatopoeia-10",
           "ja": "{怒|おこ}った{姉|あね}は、{手紙|てがみ}を（　）{破|やぶ}って{捨|す}てました。",
-          "options": ["びりびりで", "びりびりに", "びりびりが", "びりびりの"],
+          "options": ["ばらばらで", "ばらばらに", "ばらばらが", "ばらばらの"],
           "answer": 1,
           "translation": {
             "en": "My angry sister tore the letter to shreds and threw it away.",
             "zhHant": "生氣的姊姊把信撕得粉碎丟掉了。"
           },
           "explain": {
-            "en": "びりびりに{破|やぶ}る describes the result: the letter is in shreds. (びりびりと would also work, describing the ripping sound, but it is not offered.) で, が and の cannot link the word to a verb like this.",
-            "zhHant": "「びりびりに{破|やぶ}る」描寫結果：信被撕得粉碎。（「びりびりと」描寫撕的聲音，也說得通，但不在選項裡。）「で」「が」「の」都不能這樣把這個詞和動詞連起來。"
+            "en": "ばらばらに{破|やぶ}る describes the result: the letter is torn into pieces. で, が and の cannot link the word to a verb like this.",
+            "zhHant": "「ばらばらに{破|やぶ}る」描寫結果：信被撕成一片一片。「で」「が」「の」都不能這樣把這個詞和動詞連起來。"
           }
         },
         {
@@ -570,14 +570,14 @@
           "ask": { "en": "Which sentence is NOT natural?", "zhHant": "哪一個句子不自然？" },
           "options": [
             "{汗|あせ}でシャツがべたべたです。",
-            "{池|いけ}の{水|みず}がかちかちに{凍|こお}りました。",
+            "{髪|かみ}がさらさらになりました。",
             "{二人|ふたり}は{教室|きょうしつ}の{後|うし}ろでひそひそです。",
             "{今週|こんしゅう}は{予定|よてい}がぎっしりです。"
           ],
           "answer": 2,
           "explain": {
-            "en": "ひそひそ only describes how people talk, so it cannot stand before です. Say ひそひそ{話|はな}しています instead. べたべた and ぎっしり describe a state and can take です, and かちかちに{凍|こお}る shows a result.",
-            "zhHant": "「ひそひそ」只描寫說話的方式，不能直接接「です」，應該說「ひそひそ{話|はな}しています」。「べたべた」和「ぎっしり」描寫狀態，可以接「です」；「かちかちに{凍|こお}る」表示結果，也正確。"
+            "en": "ひそひそ only describes how people talk, so it cannot stand before です. Say ひそひそ{話|はな}しています instead. べたべた and ぎっしり describe a state and can take です, and さらさらになる shows a result.",
+            "zhHant": "「ひそひそ」只描寫說話的方式，不能直接接「です」，應該說「ひそひそ{話|はな}しています」。「べたべた」和「ぎっしり」描寫狀態，可以接「です」；「さらさらになる」表示結果，也正確。"
           }
         }
       ]
