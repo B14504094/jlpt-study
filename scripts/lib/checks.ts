@@ -561,6 +561,14 @@ export function topicLevelProblems(file: TopicLevel): string[] {
         }
       }
       if (q.translation) out.push(...localizedProblems(`${label}.translation`, q.translation))
+      // A word list explains simple kana words the first steps have not taught yet; it is shown with the question.
+      const filled = (q.ja ?? '').replace(BLANK, japanese[q.answer] ?? '')
+      const asked = [filled, ...japanese, q.ask?.en ?? ''].join('')
+      q.gloss?.forEach((g, j) => {
+        if (!/^[ぁ-ゖァ-ヺー]+$/.test(g.ja)) out.push(`${label}.gloss[${j}]: 「${g.ja}」 must be a kana word (a word written with kanji has to be taught first)`)
+        else if (!asked.includes(g.ja)) out.push(`${label}.gloss[${j}]: 「${g.ja}」 is not used in the question`)
+        out.push(...localizedProblems(`${label}.gloss[${j}].meaning`, g.meaning))
+      })
       prose(`${label}.explain`, q.explain)
     }
   }

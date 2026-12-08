@@ -132,12 +132,12 @@
         },
         {
           "id": "n5-q-pronunciation-05",
-          "ask": { "en": "Which is the correct katakana for \"coffee\"?", "zhHant": "『咖啡』的片假名哪一個正確？" },
-          "options": ["コヒ", "コーヒ", "コヒー", "コーヒー"],
+          "ask": { "en": "Which is the correct katakana for \"beer\"?", "zhHant": "『啤酒』的片假名哪一個正確？" },
+          "options": ["ビル", "ビイル", "ビルー", "ビール"],
           "answer": 3,
           "explain": {
-            "en": "Both vowels are long, and katakana marks each long vowel with ー.",
-            "zhHant": "兩個母音都是長音，片假名的長音各用一個「ー」表示。"
+            "en": "The vowel in ビー is long, and katakana marks a long vowel with ー. Without it, ビル means \"building\".",
+            "zhHant": "「ビー」的母音是長音，片假名的長音用「ー」表示。沒有「ー」的「ビル」是『大樓』。"
           }
         }
       ]

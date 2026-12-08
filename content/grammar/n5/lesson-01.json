@@ -54,28 +54,28 @@
       },
       {
         "kind": "form",
-        "ja": "これは辞書（　）。",
-        "furigana": "これは{辞書|じしょ}（　）。",
+        "ja": "これは本（　）。",
+        "furigana": "これは{本|ほん}（　）。",
         "options": ["あります", "ます", "です", "います"],
         "answer": 2,
-        "en": "This is a dictionary.",
-        "zhHant": "這是字典。"
+        "en": "This is a book.",
+        "zhHant": "這是書。"
       }
     ],
     "order": [
       {
         "prefix": "",
-        "pieces": ["こちらは", "{山田|やまだ}", "さん", "です"],
+        "pieces": ["{山田|やまだ}", "さんは", "{先生|せんせい}", "です"],
         "suffix": "。",
-        "en": "This is Yamada-san.",
-        "zhHant": "這位是山田。"
+        "en": "Ms. Yamada is a teacher.",
+        "zhHant": "山田小姐是老師。"
       },
       {
         "prefix": "",
-        "pieces": ["{今|いま}は", "{午後|ごご}", "3{時|じ}", "{半|はん}"],
-        "suffix": "です。",
-        "en": "It is 3:30 in the afternoon now.",
-        "zhHant": "現在是下午三點半。"
+        "pieces": ["{学校|がっこう}は", "8{時|じ}", "{半|はん}", "です"],
+        "suffix": "。",
+        "en": "School is at 8:30.",
+        "zhHant": "學校是八點半。"
       }
     ]
   },
@@ -125,12 +125,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "田中さんは医者（　）。",
-        "furigana": "{田中|たなか}さんは{医者|いしゃ}（　）。",
+        "ja": "田中さんは私の友達（　）。",
+        "furigana": "{田中|たなか}さんは{私|わたし}の{友達|ともだち}（　）。",
         "options": ["ですません", "じゃありません", "じゃないません", "ですない"],
         "answer": 1,
-        "en": "Mr. Tanaka is not a doctor.",
-        "zhHant": "田中先生不是醫生。"
+        "en": "Mr. Tanaka is not my friend.",
+        "zhHant": "田中先生不是我的朋友。"
       },
       {
         "kind": "particle",
@@ -143,28 +143,37 @@
       },
       {
         "kind": "form",
-        "ja": "これは私のかばんでは（　）。",
-        "furigana": "これは{私|わたし}のかばんでは（　）。",
+        "ja": "これは私の本では（　）。",
+        "furigana": "これは{私|わたし}の{本|ほん}では（　）。",
         "options": ["ありません", "ないません", "いません", "ですません"],
         "answer": 0,
-        "en": "This is not my bag.",
-        "zhHant": "這不是我的包包。"
+        "en": "This is not my book.",
+        "zhHant": "這不是我的書。"
+      },
+      {
+        "kind": "form",
+        "ja": "私は先生（　）。",
+        "furigana": "{私|わたし}は{先生|せんせい}（　）。",
+        "options": ["じゃありません", "くないです", "ません", "じゃないません"],
+        "answer": 0,
+        "en": "I am not a teacher.",
+        "zhHant": "我不是老師。"
       }
     ],
     "order": [
       {
         "prefix": "これは",
-        "pieces": ["{私|わたし}の", "{傘|かさ}", "じゃ", "ありません"],
+        "pieces": ["{私|わたし}の", "{本|ほん}", "じゃ", "ありません"],
         "suffix": "。",
-        "en": "This is not my umbrella.",
-        "zhHant": "這不是我的雨傘。"
+        "en": "This is not my book.",
+        "zhHant": "這不是我的書。"
       },
       {
         "prefix": "{私|わたし}の",
-        "pieces": ["{父|ちち}は", "{医者|いしゃ}", "では", "ありません"],
+        "pieces": ["{父|ちち}は", "{先生|せんせい}", "では", "ありません"],
         "suffix": "。",
-        "en": "My father is not a doctor.",
-        "zhHant": "我爸爸不是醫生。"
+        "en": "My father is not a teacher.",
+        "zhHant": "我爸爸不是老師。"
       }
     ]
   },
@@ -214,39 +223,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "今、何時です（　）。",
-        "furigana": "{今|いま}、{何時|なんじ}です（　）。",
+        "ja": "あなたは学生です（　）。",
+        "furigana": "あなたは{学生|がくせい}です（　）。",
         "options": ["は", "を", "か", "に"],
         "answer": 2,
-        "en": "What time is it now?",
-        "zhHant": "現在幾點？"
+        "en": "Are you a student?",
+        "zhHant": "你是學生嗎？"
       },
       {
         "kind": "form",
-        "ja": "「これはあなたの傘ですか。」「（　）、そうです。」",
-        "furigana": "「これはあなたの{傘|かさ}ですか。」「（　）、そうです。」",
+        "ja": "「これはあなたの本ですか。」「（　）、そうです。」",
+        "furigana": "「これはあなたの{本|ほん}ですか。」「（　）、そうです。」",
         "options": ["いいえ", "どれ", "だれ", "はい"],
         "answer": 3,
-        "en": "\"Is this your umbrella?\" \"Yes, it is.\"",
-        "zhHant": "『這是你的雨傘嗎？』『對，是的。』"
+        "en": "\"Is this your book?\" \"Yes, it is.\"",
+        "zhHant": "『這是你的書嗎？』『對，是的。』"
       },
       {
         "kind": "particle",
-        "ja": "これは水です（　）、お茶ですか。",
-        "furigana": "これは{水|みず}です（　）、お{茶|ちゃ}ですか。",
+        "ja": "これは先生の本です（　）、あなたの本ですか。",
+        "furigana": "これは{先生|せんせい}の{本|ほん}です（　）、あなたの{本|ほん}ですか。",
         "options": ["か", "は", "も", "を"],
         "answer": 0,
-        "en": "Is this water or tea?",
-        "zhHant": "這是水還是茶？"
+        "en": "Is this the teacher's book or your book?",
+        "zhHant": "這是老師的書，還是你的書？"
       }
     ],
     "order": [
       {
         "prefix": "すみません、",
-        "pieces": ["{今|いま}", "{何|なん}", "{時|じ}", "です"],
+        "pieces": ["これは", "だれ", "の{本|ほん}", "です"],
         "suffix": "か。",
-        "en": "Excuse me, what time is it now?",
-        "zhHant": "不好意思，請問現在幾點？"
+        "en": "Excuse me, whose book is this?",
+        "zhHant": "不好意思，這是誰的書？"
       },
       {
         "prefix": "",
@@ -312,30 +321,30 @@
       },
       {
         "kind": "particle",
-        "ja": "これは日本のお茶です。それ（　）日本のお茶です。",
-        "furigana": "これは{日本|にほん}のお{茶|ちゃ}です。それ（　）{日本|にほん}のお{茶|ちゃ}です。",
+        "ja": "これは日本の本です。それ（　）日本の本です。",
+        "furigana": "これは{日本|にほん}の{本|ほん}です。それ（　）{日本|にほん}の{本|ほん}です。",
         "options": ["はも", "もは", "も", "をも"],
         "answer": 2,
-        "en": "This is Japanese tea. That is Japanese tea too.",
-        "zhHant": "這是日本的茶。那也是日本的茶。"
+        "en": "This is a Japanese book. That is a Japanese book too.",
+        "zhHant": "這是日本的書。那也是日本的書。"
       },
       {
         "kind": "particle",
-        "ja": "父（　）母も医者です。",
-        "furigana": "{父|ちち}（　）{母|はは}も{医者|いしゃ}です。",
+        "ja": "父（　）母も先生です。",
+        "furigana": "{父|ちち}（　）{母|はは}も{先生|せんせい}です。",
         "options": ["を", "に", "へ", "も"],
         "answer": 3,
-        "en": "Both my father and my mother are doctors.",
-        "zhHant": "我爸爸和媽媽都是醫生。"
+        "en": "Both my father and my mother are teachers.",
+        "zhHant": "我爸爸和媽媽都是老師。"
       }
     ],
     "order": [
       {
         "prefix": "{私|わたし}の",
-        "pieces": ["{妹|いもうと}も", "{学生|がくせい}", "じゃ", "ありません"],
+        "pieces": ["{友達|ともだち}も", "{学生|がくせい}", "じゃ", "ありません"],
         "suffix": "。",
-        "en": "My younger sister is not a student either.",
-        "zhHant": "我妹妹也不是學生。"
+        "en": "My friend is not a student either.",
+        "zhHant": "我的朋友也不是學生。"
       },
       {
         "prefix": "",
@@ -392,44 +401,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "これは私（　）かばんです。",
-        "furigana": "これは{私|わたし}（　）かばんです。",
+        "ja": "これは私（　）本です。",
+        "furigana": "これは{私|わたし}（　）{本|ほん}です。",
         "options": ["は", "を", "の", "に"],
         "answer": 2,
-        "en": "This is my bag.",
-        "zhHant": "這是我的包包。"
+        "en": "This is my book.",
+        "zhHant": "這是我的書。"
       },
       {
         "kind": "form",
         "ja": "山田さんは（　）です。",
         "furigana": "{山田|やまだ}さんは（　）です。",
-        "options": [
-          "{先生|せんせい}の{英語|えいご}",
-          "{英語|えいご}の{先生|せんせい}",
-          "{英語|えいご}{先生|せんせい}の",
-          "の{英語|えいご}{先生|せんせい}"
-        ],
+        "options": ["{先生|せんせい}の{英語|えいご}", "{英語|えいご}の{先生|せんせい}", "{英語|えいご}{先生|せんせい}の", "の{英語|えいご}{先生|せんせい}"],
         "answer": 1,
         "en": "Ms. Yamada is an English teacher.",
         "zhHant": "山田小姐是英文老師。"
       },
       {
         "kind": "particle",
-        "ja": "これは日本（　）時計です。",
-        "furigana": "これは{日本|にほん}（　）{時計|とけい}です。",
+        "ja": "これは日本（　）テレビです。",
+        "furigana": "これは{日本|にほん}（　）テレビです。",
         "options": ["の", "な", "い", "を"],
         "answer": 0,
-        "en": "This is a Japanese watch.",
-        "zhHant": "這是日本的手錶。"
+        "en": "This is a Japanese TV.",
+        "zhHant": "這是日本的電視。"
       }
     ],
     "order": [
       {
         "prefix": "",
-        "pieces": ["あれは", "だれ", "のかばん", "です"],
+        "pieces": ["あれは", "だれ", "の{本|ほん}", "です"],
         "suffix": "か。",
-        "en": "Whose bag is that over there?",
-        "zhHant": "那是誰的包包？"
+        "en": "Whose book is that over there?",
+        "zhHant": "那是誰的書？"
       },
       {
         "prefix": "{私|わたし}の",
@@ -489,46 +493,46 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "（　）は私の辞書です。",
-        "furigana": "（　）は{私|わたし}の{辞書|じしょ}です。",
+        "ja": "（　）は私のテレビです。",
+        "furigana": "（　）は{私|わたし}のテレビです。",
         "options": ["この", "これ", "その", "あの"],
         "answer": 1,
-        "en": "This is my dictionary.",
-        "zhHant": "這是我的字典。"
+        "en": "This is my TV.",
+        "zhHant": "這是我的電視。"
       },
       {
         "kind": "form",
-        "ja": "「あれは何ですか。」「（　）は病院です。」",
-        "furigana": "「あれは{何|なん}ですか。」「（　）は{病院|びょういん}です。」",
+        "ja": "「あれは何ですか。」「（　）は学校です。」",
+        "furigana": "「あれは{何|なん}ですか。」「（　）は{学校|がっこう}です。」",
         "options": ["これ", "それ", "あれ", "どれ"],
         "answer": 2,
-        "en": "\"What is that over there?\" \"That is a hospital.\"",
-        "zhHant": "『那是什麼？』『那是醫院。』"
+        "en": "\"What is that over there?\" \"That is a school.\"",
+        "zhHant": "『那是什麼？』『那是學校。』"
       },
       {
         "kind": "form",
-        "ja": "「あなたのかばんは（　）ですか。」「あれです。」",
-        "furigana": "「あなたのかばんは（　）ですか。」「あれです。」",
+        "ja": "「あなたの本は（　）ですか。」「あれです。」",
+        "furigana": "「あなたの{本|ほん}は（　）ですか。」「あれです。」",
         "options": ["だれ", "いつ", "いくら", "どれ"],
         "answer": 3,
-        "en": "\"Which one is your bag?\" \"It is that one over there.\"",
-        "zhHant": "『你的包包是哪一個？』『是那個。』"
+        "en": "\"Which one is your book?\" \"It is that one over there.\"",
+        "zhHant": "『你的書是哪一本？』『是那一本。』"
       }
     ],
     "order": [
       {
         "prefix": "あなたの",
-        "pieces": ["かばん", "は", "どれ", "です"],
+        "pieces": ["{本|ほん}", "は", "どれ", "です"],
         "suffix": "か。",
-        "en": "Which one is your bag?",
-        "zhHant": "你的包包是哪一個？"
+        "en": "Which one is your book?",
+        "zhHant": "你的書是哪一本？"
       },
       {
         "prefix": "",
-        "pieces": ["あれは", "{田中|たなか}さん", "の{車|くるま}", "じゃ"],
+        "pieces": ["あれは", "{田中|たなか}さん", "の{本|ほん}", "じゃ"],
         "suffix": "ありません。",
-        "en": "That over there is not Mr. Tanaka's car.",
-        "zhHant": "那不是田中先生的車。"
+        "en": "That over there is not Mr. Tanaka's book.",
+        "zhHant": "那不是田中先生的書。"
       }
     ]
   }

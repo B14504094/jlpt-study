@@ -48,21 +48,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "歯を（　）から、寝ます。",
-        "furigana": "{歯|は}を（　）から、{寝|ね}ます。",
-        "options": ["{磨|みが}きて", "{磨|みが}って", "{磨|みが}いて", "{磨|みが}いで"],
+        "ja": "名前を（　）から、部屋に入ります。",
+        "furigana": "{名前|なまえ}を（　）から、{部屋|へや}に{入|はい}ります。",
+        "options": ["{書|か}きて", "{書|か}って", "{書|か}いて", "{書|か}いで"],
         "answer": 2,
-        "en": "I go to bed after brushing my teeth.",
-        "zhHant": "我刷完牙之後才睡覺。"
+        "en": "I go into the room after writing my name.",
+        "zhHant": "我寫完名字之後才進房間。"
       },
       {
         "kind": "particle",
-        "ja": "晩ご飯を食べて（　）、お風呂に入ります。",
-        "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べて（　）、お{風呂|ふろ}に{入|はい}ります。",
+        "ja": "晩ご飯を食べて（　）、勉強します。",
+        "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べて（　）、{勉強|べんきょう}します。",
         "options": ["を", "へ", "が", "から"],
         "answer": 3,
-        "en": "I take a bath after eating dinner.",
-        "zhHant": "我吃完晚餐之後才洗澡。"
+        "en": "I study after eating dinner.",
+        "zhHant": "我吃完晚餐之後才讀書。"
       },
       {
         "kind": "form",
@@ -77,10 +77,10 @@
     "order": [
       {
         "prefix": "{朝|あさ}ご{飯|はん}",
-        "pieces": ["を", "{食|た}べて", "から", "{新聞|しんぶん}"],
+        "pieces": ["を", "{食|た}べて", "から", "{本|ほん}"],
         "suffix": "を{読|よ}みます。",
-        "en": "I read the newspaper after eating breakfast.",
-        "zhHant": "我吃完早餐之後才看報紙。"
+        "en": "I read a book after eating breakfast.",
+        "zhHant": "我吃完早餐之後才看書。"
       }
     ]
   },
@@ -133,21 +133,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ここに荷物を（　）ください。",
-        "furigana": "ここに{荷物|にもつ}を（　）ください。",
-        "options": ["{置|お}きないで", "{置|お}くないで", "{置|お}かないで", "{置|お}かなくて"],
-        "answer": 2,
-        "en": "Please don't put your luggage here.",
-        "zhHant": "請不要把行李放在這裡。"
+        "ja": "ここに（　）ください。",
+        "furigana": "ここに（　）ください。",
+        "options": ["{入|はい}らないで", "{入|はい}りないで", "{入|はい}ないで", "{入|はい}るないで"],
+        "answer": 0,
+        "en": "Please don't come in here.",
+        "zhHant": "請不要進來這裡。"
       },
       {
         "kind": "form",
-        "ja": "病院の中でたばこを（　）ください。",
-        "furigana": "{病院|びょういん}の{中|なか}でたばこを（　）ください。",
-        "options": ["{吸|す}あないで", "{吸|す}わないで", "{吸|す}いないで", "{吸|す}うないで"],
+        "ja": "病院の中で電話を（　）ください。",
+        "furigana": "{病院|びょういん}の{中|なか}で{電話|でんわ}を（　）ください。",
+        "options": ["{使|つか}あないで", "{使|つか}わないで", "{使|つか}いないで", "{使|つか}うないで"],
         "answer": 1,
-        "en": "Please don't smoke inside the hospital.",
-        "zhHant": "請不要在醫院裡抽菸。"
+        "en": "Please don't use the phone inside the hospital.",
+        "zhHant": "請不要在醫院裡使用電話。"
       },
       {
         "kind": "form",
@@ -162,10 +162,10 @@
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{白|しろ}い", "ボタン", "を{押|お}さ", "ないで"],
+        "pieces": ["{白|しろ}い", "{紙|かみ}", "を{使|つか}わ", "ないで"],
         "suffix": "ください。",
-        "en": "Please don't press this white button.",
-        "zhHant": "請不要按這個白色的按鈕。"
+        "en": "Please don't use this white paper.",
+        "zhHant": "請不要使用這張白紙。"
       }
     ]
   },
@@ -227,30 +227,30 @@
       },
       {
         "kind": "form",
-        "ja": "この作文は今日（　）もいいです。",
-        "furigana": "この{作文|さくぶん}は{今日|きょう}（　）もいいです。",
-        "options": ["{出|だ}しなくて", "{出|だ}さなくて", "{出|だ}すなくて", "{出|だ}さないくて"],
+        "ja": "この本は今日（　）もいいです。",
+        "furigana": "この{本|ほん}は{今日|きょう}（　）もいいです。",
+        "options": ["{読|よ}みなくて", "{読|よ}まなくて", "{読|よ}むなくて", "{読|よ}まないくて"],
         "answer": 1,
-        "en": "You don't have to hand in this composition today.",
-        "zhHant": "這篇作文今天不交也可以。"
+        "en": "You don't have to read this book today.",
+        "zhHant": "這本書今天不讀也可以。"
       },
       {
         "kind": "form",
-        "ja": "今日は薬を飲まなくても（　）。",
-        "furigana": "{今日|きょう}は{薬|くすり}を{飲|の}まなくても（　）。",
+        "ja": "今日はお茶を飲まなくても（　）。",
+        "furigana": "{今日|きょう}はお{茶|ちゃ}を{飲|の}まなくても（　）。",
         "options": ["いけません", "なりません", "いいです", "ください"],
         "answer": 2,
-        "en": "You don't have to take the medicine today.",
-        "zhHant": "今天不吃藥也可以。"
+        "en": "You don't have to drink tea today.",
+        "zhHant": "今天不喝茶也可以。"
       }
     ],
     "order": [
       {
         "prefix": "{今日|きょう}は",
-        "pieces": ["ネクタイ", "を", "しなくても", "いい"],
+        "pieces": ["{傘|かさ}", "を", "{持|も}たなくても", "いい"],
         "suffix": "ですよ。",
-        "en": "You don't have to wear a tie today.",
-        "zhHant": "今天不用打領帶喔。"
+        "en": "You don't have to bring an umbrella today.",
+        "zhHant": "今天不用帶傘喔。"
       }
     ]
   },
@@ -339,10 +339,10 @@
       },
       {
         "prefix": "{毎日|まいにち}",
-        "pieces": ["{漢字|かんじ}を", "{練習|れんしゅう}し", "なければ", "なり"],
+        "pieces": ["{英語|えいご}を", "{勉強|べんきょう}し", "なければ", "なり"],
         "suffix": "ません。",
-        "en": "I have to practice kanji every day.",
-        "zhHant": "我每天都必須練習漢字。"
+        "en": "I have to study English every day.",
+        "zhHant": "我每天都必須學習英語。"
       }
     ]
   },
@@ -395,12 +395,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この辞書は（　）便利です。",
-        "furigana": "この{辞書|じしょ}は（　）{便利|べんり}です。",
-        "options": ["{軽|かる}くて", "{軽|かる}いで", "{軽|かる}で", "{軽|かる}いくて"],
+        "ja": "この辞書は（　）小さいです。",
+        "furigana": "この{辞書|じしょ}は（　）{小|ちい}さいです。",
+        "options": ["{安|やす}くて", "{安|やす}いで", "{安|やす}で", "{安|やす}いくて"],
         "answer": 0,
-        "en": "This dictionary is light and handy.",
-        "zhHant": "這本字典又輕又方便。"
+        "en": "This dictionary is cheap and small.",
+        "zhHant": "這本字典又便宜又小。"
       },
       {
         "kind": "form",
@@ -413,28 +413,28 @@
       },
       {
         "kind": "form",
-        "ja": "今日は天気が（　）、暖かいです。",
-        "furigana": "{今日|きょう}は{天気|てんき}が（　）、{暖|あたた}かいです。",
+        "ja": "今日は天気が（　）、暑いです。",
+        "furigana": "{今日|きょう}は{天気|てんき}が（　）、{暑|あつ}いです。",
         "options": ["いくて", "いいで", "よいで", "よくて"],
         "answer": 3,
-        "en": "The weather is nice and warm today.",
-        "zhHant": "今天天氣很好，也很暖和。"
+        "en": "The weather is nice and hot today.",
+        "zhHant": "今天天氣很好，也很熱。"
       }
     ],
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{部屋|へや}", "は", "{広|ひろ}くて", "{明|あか}るい"],
+        "pieces": ["{部屋|へや}", "は", "{大|おお}きくて", "{新|あたら}しい"],
         "suffix": "です。",
-        "en": "This room is spacious and bright.",
-        "zhHant": "這個房間又寬敞又明亮。"
+        "en": "This room is big and new.",
+        "zhHant": "這個房間又大又新。"
       },
       {
         "prefix": "この",
-        "pieces": ["{公園|こうえん}は", "{静|しず}か", "で", "きれいな"],
-        "suffix": "{所|ところ}です。",
-        "en": "This park is a quiet and pretty place.",
-        "zhHant": "這座公園是個又安靜又漂亮的地方。"
+        "pieces": ["{家|いえ}は", "きれい", "で", "{大|おお}きい"],
+        "suffix": "です。",
+        "en": "This house is pretty and big.",
+        "zhHant": "這棟房子又漂亮又大。"
       }
     ]
   },
@@ -496,30 +496,30 @@
       },
       {
         "kind": "particle",
-        "ja": "窓を閉めない（　）、寝ました。",
-        "furigana": "{窓|まど}を{閉|し}めない（　）、{寝|ね}ました。",
+        "ja": "朝ご飯を食べない（　）、学校へ行きました。",
+        "furigana": "{朝|あさ}ご{飯|はん}を{食|た}べない（　）、{学校|がっこう}へ{行|い}きました。",
         "options": ["て", "に", "を", "で"],
         "answer": 3,
-        "en": "I went to bed without closing the window.",
-        "zhHant": "我沒關窗戶就睡了。"
+        "en": "I went to school without eating breakfast.",
+        "zhHant": "我沒吃早餐就去學校了。"
       },
       {
         "kind": "form",
-        "ja": "バスに（　）、駅まで歩きました。",
-        "furigana": "バスに（　）、{駅|えき}まで{歩|ある}きました。",
+        "ja": "電車に（　）、バスで行きました。",
+        "furigana": "{電車|でんしゃ}に（　）、バスで{行|い}きました。",
         "options": ["{乗|の}らないで", "{乗|の}りないで", "{乗|の}ないで", "{乗|の}るないで"],
         "answer": 0,
-        "en": "I walked to the station without taking the bus.",
-        "zhHant": "我沒搭公車，走路到車站。"
+        "en": "I went by bus without taking the train.",
+        "zhHant": "我沒搭電車，搭公車去了。"
       }
     ],
     "order": [
       {
-        "prefix": "{電気|でんき}",
-        "pieces": ["を", "{消|け}さないで", "{部屋|へや}", "を{出|で}"],
-        "suffix": "ました。",
-        "en": "I left the room without turning off the light.",
-        "zhHant": "我沒關燈就離開了房間。"
+        "prefix": "{傘|かさ}",
+        "pieces": ["を", "{持|も}たないで", "{学校|がっこう}", "へ{行|い}"],
+        "suffix": "きました。",
+        "en": "I went to school without taking an umbrella.",
+        "zhHant": "我沒帶傘就去學校了。"
       }
     ]
   }

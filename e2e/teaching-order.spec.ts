@@ -1,7 +1,8 @@
 import { expect, test, type Page } from '@playwright/test'
 
-// Steps teach before they use: Sentence basics is polite style only, plain forms come after the lessons that
-// teach them, and a sentence that still uses something taught later says so, with a link to the lesson.
+// Steps teach before they use: Sentence basics teaches concepts only (word order, particles, です／ます), each
+// conjugated form comes in the lesson that teaches it, plain forms come after the lessons that teach them, and a
+// sentence that still uses something taught later says so, with a link to the lesson.
 const start = (page: Page, lang: 'en' | 'zh-Hant') =>
   page.addInitScript((lang) => {
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang }, version: 1 }))
@@ -18,18 +19,47 @@ const order = async (page: Page, level: string) => {
   }
 }
 
-test('N5: Sentence basics is polite only; Polite and plain comes after the plain-form lessons', async ({ page }) => {
+test('N5: Sentence basics is concepts only; each form comes with its lesson; Polite and plain comes after the plain forms', async ({ page }) => {
   await start(page, 'en')
   const at = await order(page, 'N5')
   expect(at('topic:sentence-basics')).toBe(2)
   for (const g of ['grammar:7', 'grammar:8', 'grammar:9']) expect(at('topic:polite-plain')).toBeGreaterThan(at(g))
   expect(at('topic:ending-particles')).toBeGreaterThan(at('topic:polite-plain'))
+  // The school words (学生, 先生) before grammar 1; the adjective words before the adjective lesson; the particles
+  // page, whose examples use adjectives and past forms, after it.
+  expect(at('vocab:5')).toBeLessThan(at('grammar:1'))
+  for (const v of ['vocab:9', 'vocab:10', 'vocab:11']) expect(at(v)).toBeLessThan(at('grammar:5'))
+  expect(at('topic:particles')).toBeGreaterThan(at('grammar:5'))
 
   await page.goto('./#/topic/sentence-basics?level=N5')
-  await expect(page.getByTestId('topic-sentence-basics')).toContainText('ません')
-  await expect(page.getByTestId('topic-sentence-basics')).not.toContainText('かなかった')
+  const basics = page.getByTestId('topic-sentence-basics')
+  await expect(basics).toContainText('Particles show each word')
+  for (const form of ['ません', 'くない', 'かった', 'でした', 'かなかった']) await expect(basics).not.toContainText(form)
   await page.goto('./#/topic/polite-plain?level=N5')
   await expect(page.getByTestId('topic-polite-plain')).toContainText('かなかった')
+})
+
+test('the Sentence basics drill tests ideas only and lists the meaning of every word it uses', async ({ page }) => {
+  await start(page, 'zh-Hant')
+  await page.goto('./#/topic/sentence-basics/drill/N5')
+  const seen = new Set<string>()
+  for (let n = 0; n < 12; n++) {
+    const question = page.getByTestId('question')
+    await expect(question).toBeVisible()
+    const text = (await question.innerText()).replace(/\s+/g, '')
+    for (const form of ['ません', 'ました', 'くない', 'かった', 'でした', 'じゃ']) expect(text, text).not.toContain(form)
+    // A question with Japanese words shows them with their meaning (わたし → 我).
+    if (text.includes('わたし')) {
+      await expect(page.getByTestId('gloss')).toContainText('わたし')
+      await expect(page.getByTestId('gloss')).toContainText('我')
+      seen.add('gloss')
+    }
+    await page.getByTestId('option-0').click()
+    const next = page.getByTestId('next')
+    if (!(await next.isVisible())) break
+    await next.click()
+  }
+  expect(seen.has('gloss')).toBe(true)
 })
 
 test('N4: the conjugation drill and the early reading and listening steps come after what they use', async ({ page }) => {

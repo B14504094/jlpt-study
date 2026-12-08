@@ -319,22 +319,22 @@
         {
           "id": "n5-q-confusables-09",
           "ask": {
-            "en": "At the airport check-in counter, the staff member wants to see your passport. What do they say?",
-            "zhHant": "在機場的報到櫃檯，工作人員想看你的護照。他會怎麼說？"
+            "en": "A friend wants to see the photos on your phone. What does he say?",
+            "zhHant": "朋友想看你手機裡的照片。他會怎麼說？"
           },
-          "options": ["パスポートを{見|み}せてください。", "パスポートを{見|み}てください。"],
+          "options": ["{写真|しゃしん}を{見|み}せてください。", "{写真|しゃしん}を{見|み}てください。"],
           "answer": 0,
           "explain": {
-            "en": "The staff member wants you to let them look, so it is {見|み}せる, \"show\". パスポートを{見|み}てください would tell you to look at the passport yourself.",
-            "zhHant": "工作人員是要你『給他看』，所以用「{見|み}せる」。「パスポートを{見|み}てください」是叫你自己看護照。"
+            "en": "Your friend wants you to let him look, so it is {見|み}せる, \"show\". {写真|しゃしん}を{見|み}てください would tell you to look at the photos yourself.",
+            "zhHant": "朋友是要你『給他看』，所以用「{見|み}せる」。「{写真|しゃしん}を{見|み}てください」是叫你自己看照片。"
           }
         },
         {
           "id": "n5-q-confusables-10",
-          "ja": "{山田|やまだ}{先生|せんせい}にピアノを（　）います。",
+          "ja": "{山田|やまだ}{先生|せんせい}に{英語|えいご}を（　）います。",
           "options": ["{習|なら}って", "{勉強|べんきょう}して"],
           "answer": 0,
-          "translation": { "en": "I take piano lessons from Ms Yamada.", "zhHant": "我跟山田老師學鋼琴。" },
+          "translation": { "en": "I take English lessons from Ms Yamada.", "zhHant": "我跟山田老師學英語。" },
           "explain": {
             "en": "Learning from a teacher, who is marked with に, is {習|なら}う. {勉強|べんきょう}する cannot take a teacher with に.",
             "zhHant": "跟老師學（老師用「に」表示）要用「{習|なら}う」。「{勉強|べんきょう}する」不能用「に」接老師。"

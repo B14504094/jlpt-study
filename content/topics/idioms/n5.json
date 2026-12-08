@@ -45,10 +45,10 @@
         },
         {
           "id": "n5-q-idioms-02",
-          "ja": "{部屋|へや}が{暗|くら}いですね。{電気|でんき}を（　）ましょうか。",
-          "options": ["つけ", "{開|あ}け", "{打|う}ち", "{出|だ}し"],
+          "ja": "{夜|よる}ですね。{電気|でんき}を（　）か。",
+          "options": ["つけましょう", "{開|あ}けましょう", "{打|う}ちましょう", "{出|だ}しましょう"],
           "answer": 0,
-          "translation": { "en": "It's dark in here. Shall I turn on the light?", "zhHant": "房間好暗喔。要不要開燈？" },
+          "translation": { "en": "It's night. Shall I turn on the light?", "zhHant": "晚上了。要不要開燈？" },
           "explain": {
             "en": "A light is switched on with つける and off with {消|け}す. {開|あ}ける is for opening a door or a window, so it cannot be used for a light, even though Chinese says \"open the light\".",
             "zhHant": "開燈用「つける」，關燈用「{消|け}す」。「{開|あ}ける」是打開門窗，不能用在燈上，雖然中文說『開燈』。"
@@ -117,13 +117,13 @@
       "quiz": [
         {
           "id": "n5-q-idioms-03",
-          "ja": "{道|みち}が{暗|くら}いですから、（　）{帰|かえ}ってください。",
+          "ja": "{夜|よる}ですから、（　）{帰|かえ}ってください。",
           "options": ["{気|き}をつけて", "{元気|げんき}を{出|だ}して", "{元気|げんき}がなくて", "{気|き}をつけないで"],
           "answer": 0,
-          "translation": { "en": "The road is dark, so please be careful going home.", "zhHant": "路上很暗，回家時請小心。" },
+          "translation": { "en": "It's night, so please be careful going home.", "zhHant": "晚上了，回家時請小心。" },
           "explain": {
-            "en": "{気|き}をつける means \"be careful\", the natural thing to say about a dark road. {元気|げんき}を{出|だ}す is \"cheer up\", said to someone who is sad.",
-            "zhHant": "「{気|き}をつける」是『小心』，路很暗時正適合這樣說。「{元気|げんき}を{出|だ}す」是『打起精神』，是對難過的人說的。"
+            "en": "{気|き}をつける means \"be careful\", the natural thing to say when it is dark. {元気|げんき}を{出|だ}す is \"cheer up\", said to someone who is sad.",
+            "zhHant": "「{気|き}をつける」是『小心』，天色暗了正適合這樣說。「{元気|げんき}を{出|だ}す」是『打起精神』，是對難過的人說的。"
           }
         },
         {
@@ -325,8 +325,8 @@
         },
         {
           "id": "n5-q-idioms-09",
-          "ja": "{雨|あめ}ですから、{傘|かさ}を（　）{行|い}きましょう。",
-          "options": ["さして", "かぶって", "{着|き}て", "はいて"],
+          "ja": "{雨|あめ}ですから、（　）{行|い}きましょう。",
+          "options": ["{傘|かさ}をさして", "{傘|かさ}をかぶって", "{傘|かさ}を{着|き}て", "{傘|かさ}をはいて"],
           "answer": 0,
           "translation": { "en": "It's raining, so let's go with our umbrellas up.", "zhHant": "下雨了，我們撐傘去吧。" },
           "explain": {
@@ -498,11 +498,11 @@
         {
           "id": "n5-q-idioms-14",
           "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
-          "options": ["{靴|くつ}をはきます。", "{靴|くつ}を{着|き}ます。", "めがねをかぶります。", "ネクタイをはきます。"],
+          "options": ["{靴|くつ}をはきます。", "{靴|くつ}を{着|き}ます。", "めがねをかぶります。", "シャツをはきます。"],
           "answer": 0,
           "explain": {
-            "en": "Shoes go on the feet, so they take はく. めがね takes かける, and ネクタイ takes する.",
-            "zhHant": "鞋子穿在腳上，所以用「はく」。「めがね」要用「かける」，「ネクタイ」要用「する」。"
+            "en": "Shoes go on the feet, so they take はく. めがね takes かける, and シャツ takes {着|き}る.",
+            "zhHant": "鞋子穿在腳上，所以用「はく」。「めがね」要用「かける」，「シャツ」要用「{着|き}る」。"
           }
         }
       ]

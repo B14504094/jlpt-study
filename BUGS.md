@@ -554,3 +554,21 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
   - a note that nothing needs any more;
   - a `src/data/ahead.json` that differs from `content/ahead.json`.
 - **Script:** `npm run audit:taught` prints the findings per level, and `--add` writes notes for the new ones.
+
+## T-08 Sentence basics still tested conjugation, and questions used words not taught yet — major
+
+- **Where:** N5 path step 3 ("Sentence basics"), and questions all through the N5 path.
+- **Problem:** the step 3 drill tested い-adjective negatives such as この部屋は広くないです. At step 3 a learner has not learned 部屋, 広い or any conjugation. The scanner only checked forms, and it counted every polite form (ません, ました, くないです, でした) as taught at step 3. Words were not checked at all, so a grammar 1 exercise could use 図書館 (vocab lesson 21) or かばん (lesson 27).
+- **Fix:**
+  - **Step 3 is concepts only:** the verb comes last, particles show each word's role (は, を, に, で), and です / ます make a sentence polite. It has no conjugation tables. Its 12 questions test these ideas only. Every Japanese word in them is a simple kana word, and a question lists its words with their meaning (`gloss`, shown as "Words in this question").
+  - **Conjugation questions moved:** noun + じゃありません went to grammar 1 (n5-g-002). The い-adjective negative and past, noun + でした, and な + noun went to grammar 5 (n5-g-025, 027, 028). They were rewritten with words taught by then (広い → 大きい, because 広い is vocab lesson 30).
+  - **Forms by lesson:** ます / です are step 3, noun + じゃありません grammar 1, 〜ません / 〜ました grammar 3, adjectives with です and でした grammar 5.
+  - **Path order:** vocab lessons 4 and 5 (school words such as 学生 and 先生) now come before grammar 1. Vocab lessons 9–11 (most N5 adjectives) now come before grammar 5, which used to come before them. The particles topic moved after grammar 5, because its examples use adjectives and past forms.
+  - **Words are checked:** a grammar exercise, a topic question, a reading or listening question, or a checkpoint item may only use words and kanji that earlier steps taught. These are earlier vocab lessons (and every lower level), earlier grammar patterns, earlier topic lists, and the item's own glossary or word list. Furigana alone does not count. 319 N5 items were rewritten, mostly by swapping a word for one taught earlier and updating the translations. A few listening items got new scenes because their key words (借りる, 見せる, 座る) come later.
+  - **Example sentences:** 90 more example sentences now show a "Comes later" note, mostly early vocabulary examples that use 〜ました or an adjective before grammar 3 and 5.
+- **N4–N1:** 796 questions break the word rule (N4 141, N3 166, N2 191, N1 298). Many use words that are on no vocabulary list, such as 筆者 or 陶芸. They are listed in `content/taught-words-baseline.json`. Validate fails on any question not on the list, and on any listed question that is fixed and not removed (`npm run audit:taught -- --shrink`), so the list can only get shorter.
+- **Tools:** `npm run audit:taught` lists form and word findings. `npm run audit:taught -- --known N5 grammar:3` prints the words a learner knows right after that step.
+- **Tests:**
+  - `tests/taught-words.test.ts`: the old step 3 question is flagged for its form and its words, step 3 has no conjugation, N5 has no untaught words, and the baseline only shrinks;
+  - `tests/taught.test.ts`;
+  - `e2e/teaching-order.spec.ts`: path order, step 3 content, and the drill's word list.

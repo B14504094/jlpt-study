@@ -191,6 +191,20 @@ export function McView({
           {q.hint && <Loc text={q.hint} block className="mt-1 text-slate-600 dark:text-slate-300" />}
         </div>
       )}
+      {q.gloss && (
+        <dl data-testid="gloss" aria-label={t('q.gloss')} className="mb-5 flex flex-wrap gap-x-5 gap-y-1.5 rounded-xl bg-slate-100 px-4 py-2.5 dark:bg-slate-800/70">
+          {q.gloss.map((g) => (
+            <div key={g.ja} className="flex items-baseline gap-2">
+              <dt>
+                <Ja text={g.ja} tappable={false} />
+              </dt>
+              <dd className="text-slate-700 dark:text-slate-300">
+                <Loc text={g.meaning} />
+              </dd>
+            </div>
+          ))}
+        </dl>
+      )}
       {hideOptions && <p className="mb-2 text-sm text-slate-600 dark:text-slate-300">{t('listen.spokenOnly')}</p>}
       {/* Four answers make a 2 × 2 grid on a computer. */}
       <div className={`grid gap-2.5 ${q.options.length === 4 ? 'lg:grid-cols-2 lg:gap-3' : ''}`}>

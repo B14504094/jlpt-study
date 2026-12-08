@@ -57,30 +57,30 @@
       },
       {
         "kind": "form",
-        "ja": "明日、デパートへ（　）。",
-        "furigana": "{明日|あした}、デパートへ（　）。",
+        "ja": "明日、駅へ（　）。",
+        "furigana": "{明日|あした}、{駅|えき}へ（　）。",
         "options": ["{行|い}きました", "{行|い}きませんでした", "{行|い}きます", "{行|い}きです"],
         "answer": 2,
-        "en": "I'm going to the department store tomorrow.",
-        "zhHant": "我明天要去百貨公司。"
+        "en": "I'm going to the station tomorrow.",
+        "zhHant": "我明天要去車站。"
       },
       {
         "kind": "form",
-        "ja": "毎日、図書館で（　）。",
-        "furigana": "{毎日|まいにち}、{図書館|としょかん}で（　）。",
+        "ja": "朝、家で（　）。",
+        "furigana": "{朝|あさ}、{家|いえ}で（　）。",
         "options": ["{勉強|べんきょう}します", "{勉強|べんきょう}ます", "{勉強|べんきょう}しるます", "{勉強|べんきょう}しです"],
         "answer": 0,
-        "en": "I study at the library every day.",
-        "zhHant": "我每天在圖書館念書。"
+        "en": "I study at home in the morning.",
+        "zhHant": "我早上在家念書。"
       }
     ],
     "order": [
       {
         "prefix": "{明日|あした}、",
-        "pieces": ["{田中|たなか}さん", "は{会社|かいしゃ}", "へ{来|き}", "ません"],
+        "pieces": ["{田中|たなか}さん", "は{会社|かいしゃ}", "へ{行|い}き", "ません"],
         "suffix": "。",
-        "en": "Mr. Tanaka won't come to the office tomorrow.",
-        "zhHant": "田中先生明天不會來公司。"
+        "en": "Mr. Tanaka won't go to the office tomorrow.",
+        "zhHant": "田中先生明天不去公司。"
       }
     ]
   },
@@ -133,39 +133,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "昨日は学校へ（　）。",
-        "furigana": "{昨日|きのう}は{学校|がっこう}へ（　）。",
+        "ja": "「学校へ行きましたか。」「いいえ、（　）。」",
+        "furigana": "「{学校|がっこう}へ{行|い}きましたか。」「いいえ、（　）。」",
         "options": ["{行|い}きません", "{行|い}きます", "{行|い}きませんでした", "{行|い}きませんました"],
         "answer": 2,
-        "en": "I didn't go to school yesterday.",
-        "zhHant": "我昨天沒去學校。"
+        "en": "\"Did you go to school?\" \"No, I didn't.\"",
+        "zhHant": "『你去學校了嗎？』『不，沒去。』"
       },
       {
         "kind": "form",
-        "ja": "ゆうべはテレビを（　）。",
-        "furigana": "ゆうべはテレビを（　）。",
-        "options": ["{見|み}ませんでした", "{見|み}ませんました", "{見|み}ましたません", "{見|み}ないました"],
+        "ja": "朝は本を（　）。",
+        "furigana": "{朝|あさ}は{本|ほん}を（　）。",
+        "options": ["{読|よ}みませんでした", "{読|よ}みませんました", "{読|よ}みましたません", "{読|よ}まないました"],
         "answer": 0,
-        "en": "I didn't watch TV last night.",
-        "zhHant": "我昨晚沒看電視。"
+        "en": "I didn't read a book in the morning.",
+        "zhHant": "我早上沒有看書。"
       },
       {
         "kind": "form",
-        "ja": "おととい、デパートで買い物を（　）。",
-        "furigana": "おととい、デパートで{買|か}い{物|もの}を（　）。",
+        "ja": "学校で勉強を（　）。",
+        "furigana": "{学校|がっこう}で{勉強|べんきょう}を（　）。",
         "options": ["します", "しません", "しますでした", "しました"],
         "answer": 3,
-        "en": "I went shopping at the department store the day before yesterday.",
-        "zhHant": "我前天在百貨公司買了東西。"
+        "en": "I studied at school.",
+        "zhHant": "我在學校念了書。"
       }
     ],
     "order": [
       {
-        "prefix": "{昨日|きのう}、",
-        "pieces": ["{図書館|としょかん}", "で{本|ほん}", "を{読|よ}み", "ました"],
+        "prefix": "",
+        "pieces": ["{学校|がっこう}", "で{本|ほん}", "を{読|よ}み", "ました"],
         "suffix": "。",
-        "en": "I read a book at the library yesterday.",
-        "zhHant": "我昨天在圖書館看了書。"
+        "en": "I read a book at school.",
+        "zhHant": "我在學校看了書。"
       }
     ]
   },
@@ -218,39 +218,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "毎晩、音楽（　）聞きます。",
-        "furigana": "{毎晩|まいばん}、{音楽|おんがく}（　）{聞|き}きます。",
+        "ja": "朝、パン（　）食べます。",
+        "furigana": "{朝|あさ}、パン（　）{食|た}べます。",
         "options": ["に", "を", "へ", "の"],
         "answer": 1,
-        "en": "I listen to music every night.",
-        "zhHant": "我每天晚上聽音樂。"
+        "en": "I eat bread in the morning.",
+        "zhHant": "我早上吃麵包。"
       },
       {
         "kind": "particle",
-        "ja": "私は卵（　）食べません。",
-        "furigana": "{私|わたし}は{卵|たまご}（　）{食|た}べません。",
+        "ja": "私は肉（　）食べません。",
+        "furigana": "{私|わたし}は{肉|にく}（　）{食|た}べません。",
         "options": ["が", "へ", "に", "を"],
         "answer": 3,
-        "en": "I don't eat eggs.",
-        "zhHant": "我不吃蛋。"
+        "en": "I don't eat meat.",
+        "zhHant": "我不吃肉。"
       },
       {
         "kind": "particle",
-        "ja": "昨日、何（　）しましたか。",
-        "furigana": "{昨日|きのう}、{何|なに}（　）しましたか。",
+        "ja": "明日、何（　）しますか。",
+        "furigana": "{明日|あした}、{何|なに}（　）しますか。",
         "options": ["を", "が", "へ", "の"],
         "answer": 0,
-        "en": "What did you do yesterday?",
-        "zhHant": "你昨天做了什麼？"
+        "en": "What are you doing tomorrow?",
+        "zhHant": "你明天要做什麼？"
       }
     ],
     "order": [
       {
-        "prefix": "{姉|あね}は{毎朝|まいあさ}、",
-        "pieces": ["{英語|えいご}", "のニュース", "を{聞|き}き", "ます"],
+        "prefix": "{母|はは}は{朝|あさ}、",
+        "pieces": ["{英語|えいご}", "の{本|ほん}", "を{読|よ}み", "ます"],
         "suffix": "。",
-        "en": "My older sister listens to the news in English every morning.",
-        "zhHant": "我姊姊每天早上聽英文新聞。"
+        "en": "My mother reads English books in the morning.",
+        "zhHant": "我媽媽早上看英文書。"
       }
     ]
   },
@@ -314,28 +314,28 @@
         "kind": "form",
         "ja": "（　）に病院へ行きます。",
         "furigana": "（　）に{病院|びょういん}へ{行|い}きます。",
-        "options": ["{明日|あした}", "{毎週|まいしゅう}", "{月曜日|げつようび}", "{今日|きょう}"],
+        "options": ["{明日|あした}", "{毎週|まいしゅう}", "{火曜日|かようび}", "{今日|きょう}"],
         "answer": 2,
-        "en": "I'm going to the hospital on Monday.",
-        "zhHant": "我星期一要去醫院。"
+        "en": "I'm going to the hospital on Tuesday.",
+        "zhHant": "我星期二要去醫院。"
       },
       {
         "kind": "particle",
-        "ja": "学校は八時半（　）始まります。",
-        "furigana": "{学校|がっこう}は{八時半|はちじはん}（　）{始|はじ}まります。",
+        "ja": "私は八時半（　）学校へ行きます。",
+        "furigana": "{私|わたし}は{八時半|はちじはん}（　）{学校|がっこう}へ{行|い}きます。",
         "options": ["へ", "を", "が", "に"],
         "answer": 3,
-        "en": "School starts at 8:30.",
-        "zhHant": "學校八點半開始上課。"
+        "en": "I go to school at 8:30.",
+        "zhHant": "我八點半去學校。"
       }
     ],
     "order": [
       {
-        "prefix": "{父|ちち}は{毎日|まいにち}、",
-        "pieces": ["{夜|よる}", "の{十時|じゅうじ}", "に{帰|かえ}り", "ます"],
+        "prefix": "{父|ちち}は{朝|あさ}、",
+        "pieces": ["{八時|はちじ}", "に{会社|かいしゃ}", "へ{行|い}き", "ます"],
         "suffix": "。",
-        "en": "My father comes home at ten at night every day.",
-        "zhHant": "我爸爸每天晚上十點回家。"
+        "en": "My father goes to the office at eight in the morning.",
+        "zhHant": "我爸爸早上八點去公司。"
       }
     ]
   },
@@ -388,39 +388,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "日曜日、友達のうち（　）行きます。",
-        "furigana": "{日曜日|にちようび}、{友達|ともだち}のうち（　）{行|い}きます。",
+        "ja": "火曜日、友達のうち（　）行きます。",
+        "furigana": "{火曜日|かようび}、{友達|ともだち}のうち（　）{行|い}きます。",
         "options": ["を", "へ", "が", "で"],
         "answer": 1,
-        "en": "I'm going to my friend's house on Sunday.",
-        "zhHant": "星期天我要去朋友家。"
+        "en": "I'm going to my friend's house on Tuesday.",
+        "zhHant": "我星期二要去朋友家。"
       },
       {
         "kind": "particle",
-        "ja": "何時にうち（　）帰りますか。",
-        "furigana": "{何時|なんじ}にうち（　）{帰|かえ}りますか。",
+        "ja": "何時に学校（　）行きますか。",
+        "furigana": "{何時|なんじ}に{学校|がっこう}（　）{行|い}きますか。",
         "options": ["で", "を", "の", "に"],
         "answer": 3,
-        "en": "What time do you go home?",
-        "zhHant": "你幾點回家？"
+        "en": "What time do you go to school?",
+        "zhHant": "你幾點去學校？"
       },
       {
         "kind": "form",
-        "ja": "毎朝、八時に会社へ（　）。",
-        "furigana": "{毎朝|まいあさ}、{八時|はちじ}に{会社|かいしゃ}へ（　）。",
+        "ja": "朝、八時に会社へ（　）。",
+        "furigana": "{朝|あさ}、{八時|はちじ}に{会社|かいしゃ}へ（　）。",
         "options": ["あります", "{食|た}べます", "{行|い}きます", "{起|お}きます"],
         "answer": 2,
-        "en": "I go to the office at eight every morning.",
-        "zhHant": "我每天早上八點去公司。"
+        "en": "I go to the office at eight in the morning.",
+        "zhHant": "我早上八點去公司。"
       }
     ],
     "order": [
       {
-        "prefix": "{山田|やまだ}さんは{昨日|きのう}、",
-        "pieces": ["{私|わたし}", "のうち", "に{来|き}", "ませんでした"],
+        "prefix": "{私|わたし}は{明日|あした}、",
+        "pieces": ["{山田|やまだ}さん", "のうち", "に{行|い}き", "ません"],
         "suffix": "。",
-        "en": "Mr. Yamada didn't come to my house yesterday.",
-        "zhHant": "山田先生昨天沒有來我家。"
+        "en": "I'm not going to Mr. Yamada's house tomorrow.",
+        "zhHant": "我明天不去山田先生家。"
       }
     ]
   },
@@ -473,39 +473,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "毎晩、うち（　）晩ご飯を食べます。",
-        "furigana": "{毎晩|まいばん}、うち（　）{晩|ばん}ご{飯|はん}を{食|た}べます。",
+        "ja": "明日、うち（　）晩ご飯を食べます。",
+        "furigana": "{明日|あした}、うち（　）{晩|ばん}ご{飯|はん}を{食|た}べます。",
         "options": ["に", "で", "を", "へ"],
         "answer": 1,
-        "en": "I eat dinner at home every night.",
-        "zhHant": "我每天晚上在家吃晚餐。"
+        "en": "I will eat dinner at home tomorrow.",
+        "zhHant": "我明天在家吃晚餐。"
       },
       {
         "kind": "particle",
-        "ja": "昨日、喫茶店（　）コーヒーを飲みました。",
-        "furigana": "{昨日|きのう}、{喫茶店|きっさてん}（　）コーヒーを{飲|の}みました。",
+        "ja": "朝、レストラン（　）コーヒーを飲みました。",
+        "furigana": "{朝|あさ}、レストラン（　）コーヒーを{飲|の}みました。",
         "options": ["へ", "を", "で", "に"],
         "answer": 2,
-        "en": "I had coffee at a café yesterday.",
-        "zhHant": "我昨天在咖啡廳喝了咖啡。"
+        "en": "I had coffee at a restaurant in the morning.",
+        "zhHant": "我早上在餐廳喝了咖啡。"
       },
       {
         "kind": "form",
-        "ja": "図書館で（　）。",
-        "furigana": "{図書館|としょかん}で（　）。",
+        "ja": "学校で（　）。",
+        "furigana": "{学校|がっこう}で（　）。",
         "options": ["{行|い}きます", "{本|ほん}があります", "{来|き}ます", "{本|ほん}を{読|よ}みます"],
         "answer": 3,
-        "en": "I read books at the library.",
-        "zhHant": "我在圖書館看書。"
+        "en": "I read books at school.",
+        "zhHant": "我在學校看書。"
       }
     ],
     "order": [
       {
         "prefix": "{私|わたし}はいつも",
-        "pieces": ["この{店|みせ}", "で{買|か}い{物|もの}", "を", "します"],
+        "pieces": ["このレストラン", "で{昼|ひる}ご{飯|はん}", "を", "{食|た}べます"],
         "suffix": "。",
-        "en": "I always shop at this store.",
-        "zhHant": "我總是在這家店買東西。"
+        "en": "I always eat lunch at this restaurant.",
+        "zhHant": "我總是在這家餐廳吃午餐。"
       }
     ]
   }

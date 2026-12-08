@@ -305,6 +305,14 @@ Every kanji needs its reading; kana, digits and punctuation stay outside the bra
 `content/grammar/n5/outline.json`); a harder word is fine when the page is about that word. Everything is original:
 nothing is copied or adapted from textbooks, JLPT past papers or other sites.
 
+**Teach before use.** A question, an option or an exercise of a study-path step (grammar `fill` and `order`, topic quiz
+questions, reading and listening questions, the checkpoint) may only use the words, kanji and forms that steps at or
+before it teach: earlier vocabulary lessons (and every lower level), the patterns of earlier grammar lessons, the lists
+of earlier topic pages, and the question's own glossary or word list. Furigana alone does not teach a word.
+`npm run audit:taught` lists what breaks the rule, and `npm run audit:taught -- --known N5 grammar:3` prints every word a
+learner knows right after that step, to rewrite with. N5 must be clean; the N4–N1 questions that broke the rule when the
+check was added are listed in `content/taught-words-baseline.json` and may only leave it (`-- --shrink` after a fix).
+
 ## Topics (`content/topics/<topic>/<level>.json`)
 
 A complete example: `content/topics/pronunciation/n5.json`. Schema: `TopicLevelSchema` in `src/data/schema.ts`.
@@ -345,6 +353,7 @@ Quiz questions:
   "options": ["は", "を", "に", "で"],       // 2–4 choices: all strings (Japanese) or all { en, zhHant }
   "answer": 0,                             // index of the right choice (the app shuffles the order)
   "translation": { "en": "I am a student.", "zhHant": "我是學生。" },   // optional, of the complete sentence
+  "gloss": [{ "ja": "がくせい", "meaning": { "en": "student", "zhHant": "學生" } }],  // optional: kana words not taught yet, shown with the question
   "explain": { "en": "…", "zhHant": "…" }  // why the answer is right and why the tempting wrong ones are wrong
 }
 ```

@@ -106,6 +106,8 @@ export interface McQuestion extends QBase {
   ask?: Localized
   /** A hint shown under the prompt (e.g. the meaning of a compound). */
   hint?: Localized
+  /** Words not taught yet, listed with their meaning above the choices. */
+  gloss?: { ja: string; meaning: Localized }[]
 }
 
 export interface PassageView {

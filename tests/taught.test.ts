@@ -52,8 +52,8 @@ describe('the detector', () => {
     expect(grammar.uses('ちょっといいですか。')).toEqual([])
     expect(grammar.uses('明日晴れるといいなあ。').map((u) => u.feature)).toEqual(['g:n3-g-082'])
   })
-  it('reads 静かじゃありません as polite, not plain', () => {
-    expect(features('この部屋は静かじゃありません。')).toEqual(['polite'])
+  it('reads 静かじゃありません as the polite negative of an adjective, not plain', () => {
+    expect(features('この部屋は静かじゃありません。')).toEqual(['adjPolite'])
   })
   it('labels a use with whole words', () => {
     expect(grammar.uses('先生、コーヒーを召し上がりますか。')[0].at).toBe('召し上がります')

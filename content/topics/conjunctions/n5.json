@@ -68,10 +68,10 @@
         {
           "id": "n5-q-conjunctions-02",
           "ask": { "en": "At the post office, you add one more thing to what you are buying.", "zhHant": "在郵局，你要再多買一樣東西。" },
-          "ja": "{切手|きって}を{三枚|さんまい}ください。（　）、はがきも{一枚|いちまい}ください。",
+          "ja": "{切手|きって}を{三枚|さんまい}ください。（　）、{紙|かみ}も{一枚|いちまい}ください。",
           "options": ["それから", "しかし", "だから", "でも"],
           "answer": 0,
-          "translation": { "en": "Three stamps, please. And one postcard, too.", "zhHant": "請給我三張郵票。還有，也請給我一張明信片。" },
+          "translation": { "en": "Three stamps, please. And one sheet of paper, too.", "zhHant": "請給我三張郵票。還有，也請給我一張紙。" },
           "explain": {
             "en": "それから adds one more item when you are ordering or listing things. しかし and でも show a contrast, and だから gives a result.",
             "zhHant": "點東西或列舉時，用「それから」再加一項。「しかし」「でも」表示轉折，「だから」表示結果。"
@@ -143,7 +143,7 @@
       "quiz": [
         {
           "id": "n5-q-conjunctions-03",
-          "ja": "この{部屋|へや}は{狭|せま}いです。（　）、{駅|えき}から{近|ちか}いです。",
+          "ja": "この{部屋|へや}は{小|ちい}さいです。（　）、{駅|えき}から{近|ちか}いです。",
           "options": ["でも", "だから", "それで", "では"],
           "answer": 0,
           "translation": { "en": "This room is small. But it's close to the station.", "zhHant": "這個房間很小，不過離車站很近。" },
@@ -164,13 +164,13 @@
         },
         {
           "id": "n5-q-conjunctions-05",
-          "ja": "この{料理|りょうり}は{辛|から}い（　）、おいしいです。",
+          "ja": "この{料理|りょうり}は{高|たか}い（　）、おいしいです。",
           "options": ["ですが", "でも", "しかし", "そして"],
           "answer": 0,
-          "translation": { "en": "This dish is spicy, but it's good.", "zhHant": "這道菜很辣，不過很好吃。" },
+          "translation": { "en": "This dish is expensive, but it's good.", "zhHant": "這道菜很貴，不過很好吃。" },
           "explain": {
-            "en": "が attaches to the end of the first clause, here after です: {辛|から}いですが. でも and しかし have to start a new sentence, so they cannot follow {辛|から}い directly, and そして adds rather than contrasts.",
-            "zhHant": "「が」接在第一個子句的句尾，這裡是接在「です」後面：「{辛|から}いですが」。「でも」「しかし」要放在新句子的開頭，不能直接接在「{辛|から}い」後面；「そして」是補充，不是轉折。"
+            "en": "が attaches to the end of the first clause, here after です: {高|たか}いですが. でも and しかし have to start a new sentence, so they cannot follow {高|たか}い directly, and そして adds rather than contrasts.",
+            "zhHant": "「が」接在第一個子句的句尾，這裡是接在「です」後面：「{高|たか}いですが」。「でも」「しかし」要放在新句子的開頭，不能直接接在「{高|たか}い」後面；「そして」是補充，不是轉折。"
           }
         },
         {
@@ -238,10 +238,10 @@
       "quiz": [
         {
           "id": "n5-q-conjunctions-07",
-          "ja": "{明日|あした}は{休|やす}みです。（　）、{一緒|いっしょ}に{出|で}かけましょう。",
+          "ja": "{明日|あした}は{休|やす}みです。（　）、{一緒|いっしょ}に{映画|えいが}を{見|み}ましょう。",
           "options": ["だから", "それで", "でも", "しかし"],
           "answer": 0,
-          "translation": { "en": "Tomorrow is a day off, so let's go out together.", "zhHant": "明天放假，所以我們一起出去吧。" },
+          "translation": { "en": "Tomorrow is a day off, so let's watch a movie together.", "zhHant": "明天放假，所以我們一起看電影吧。" },
           "explain": {
             "en": "The second sentence is an invitation (〜ましょう), so only だから fits. それで introduces only a result that is a fact, and でも and しかし would show a contrast.",
             "zhHant": "後一句是邀約（「〜ましょう」），所以只能用「だから」。「それで」只能帶出已成事實的結果；「でも」「しかし」表示轉折。"
@@ -249,13 +249,13 @@
         },
         {
           "id": "n5-q-conjunctions-08",
-          "ja": "{財布|さいふ}を{忘|わす}れました。（　）、{何|なに}も{買|か}いませんでした。",
+          "ja": "{お金|おかね}がありません。（　）、{何|なに}も{買|か}いませんでした。",
           "options": ["それで", "でも", "では", "しかし"],
           "answer": 0,
-          "translation": { "en": "I forgot my wallet, so I didn't buy anything.", "zhHant": "我忘了帶錢包，所以什麼都沒買。" },
+          "translation": { "en": "I have no money, so I didn't buy anything.", "zhHant": "我沒有錢，所以什麼都沒買。" },
           "explain": {
-            "en": "Forgetting the wallet is the reason and buying nothing is what happened, so それで fits (だから would too). でも and しかし show a contrast, and では moves on to something new.",
-            "zhHant": "忘了帶錢包是原因，什麼都沒買是結果，所以用「それで」（用「だから」也可以）。「でも」「しかし」表示轉折，「では」用來轉換話題。"
+            "en": "Having no money is the reason and buying nothing is what happened, so それで fits (だから would too). でも and しかし show a contrast, and では moves on to something new.",
+            "zhHant": "沒有錢是原因，什麼都沒買是結果，所以用「それで」（用「だから」也可以）。「でも」「しかし」表示轉折，「では」用來轉換話題。"
           }
         },
         {
@@ -326,7 +326,7 @@
         {
           "id": "n5-q-conjunctions-11",
           "ask": { "en": "You are saying goodbye to a close friend. Which is natural?", "zhHant": "和好朋友道別時，哪一句自然？" },
-          "options": ["じゃ、またね。", "しかし、またね。", "だから、またね。", "それで、またね。"],
+          "options": ["じゃ、あしたね。", "しかし、あしたね。", "だから、あしたね。", "それで、あしたね。"],
           "answer": 0,
           "explain": {
             "en": "じゃ is the casual \"well then\" used when parting. The other words link reasons or contrasts and make no sense here.",

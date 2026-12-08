@@ -206,13 +206,13 @@
         {
           "id": "n5-q-ending-particles-07",
           "ask": {
-            "en": "Your friend thinks the library is open today, but you know it is closed on Mondays. Which fits the blank?",
-            "zhHant": "朋友以為圖書館今天有開，但你知道星期一休館。空格要填哪一個？"
+            "en": "Your friend thinks the shop is open today, but you know it is closed on Mondays. Which fits the blank?",
+            "zhHant": "朋友以為那家店今天有開，但你知道星期一休息。空格要填哪一個？"
           },
-          "ja": "{図書館|としょかん}は{月曜日|げつようび}は{休|やす}みです（　）。",
+          "ja": "{店|みせ}は{月曜日|げつようび}は{休|やす}みです（　）。",
           "options": ["よ", "ね", "か", "ぞ"],
           "answer": 0,
-          "translation": { "en": "The library is closed on Mondays, you know.", "zhHant": "圖書館星期一休館喔。" },
+          "translation": { "en": "The shop is closed on Mondays, you know.", "zhHant": "那家店星期一休息喔。" },
           "explain": {
             "en": "You are telling your friend something they do not know, so よ. ね would treat it as something you both already know, and か would make it a question.",
             "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「ね」是把它當成雙方都知道的事，「か」則會變成問句。"

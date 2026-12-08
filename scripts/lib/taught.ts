@@ -4,9 +4,10 @@
  * tokenized with kuromoji (IPADIC, the tokenizer of the furigana checks) and every form or grammar
  * point it uses is compared with the step that introduces it.
  *
- * The order follows the textbook order of the site's grammar lessons (みんなの日本語 / Genki): polite
- * style first (N5 "Sentence basics"), then the て-form (N5 grammar 7), the ない-form (8), the plain forms
- * (9), and at N4 the potential (1), volitional (2), conditionals (3), imperative (4), passive and
+ * The order follows the textbook order of the site's grammar lessons (みんなの日本語 / Genki): the polite
+ * endings です and ます first (N5 "Sentence basics", concepts only), the noun negative じゃありません (N5
+ * grammar 1), the verb forms ません / ました (3), the adjective forms and でした (5), then the て-form (7),
+ * the ない-form (8), the plain forms (9), and at N4 the potential (1), volitional (2), conditionals (3), imperative (4), passive and
  * causative (8).
  *
  * A use is accepted where the text explains it: a `gloss` on the example or block names the features
@@ -61,10 +62,13 @@ export interface Feature {
 const f = (level: Level, step: string, en: string, zhHant: string): Feature => ({ level, step, en, zhHant })
 
 export const FEATURES = {
-  // N5 "Sentence basics" (polite style)
-  polite: f('N5', 'topic:sentence-basics', 'polite ます / です forms', '禮貌體（ます／です）'),
-  adjPolite: f('N5', 'topic:sentence-basics', 'adjective + です', '形容詞＋です'),
+  // N5 "Sentence basics": the polite endings, no conjugation
+  polite: f('N5', 'topic:sentence-basics', 'polite endings ます / です', '禮貌句尾（ます／です）'),
   // N5 grammar
+  nounNeg: f('N5', 'grammar:1', 'noun + じゃありません', '名詞＋じゃありません'),
+  politeForms: f('N5', 'grammar:3', '〜ません / 〜ました / 〜ませんでした', '〜ません／〜ました／〜ませんでした'),
+  adjPolite: f('N5', 'grammar:5', 'adjective + です (〜くないです, 〜かったです, 〜じゃありません)', '形容詞＋です（〜くないです、〜かったです、〜じゃありません）'),
+  deshita: f('N5', 'grammar:5', '〜でした', '〜でした'),
   mashou: f('N5', 'grammar:6', '〜ましょう', '〜ましょう'),
   tai: f('N5', 'grammar:6', '〜たい', '〜たい'),
   te: f('N5', 'grammar:7', 'て-form', 'て形'),
@@ -287,6 +291,22 @@ export function wordsAround(ts: readonly Token[], from: number, to: number): str
   return first < 0 ? '' : phraseAt(ts, first, last)
 }
 
+/**
+ * Is ts[i] (ある / ない) the negative of a noun (学生じゃ / 学生では) or of an adjective (静かじゃ, 高く)?
+ * null when it is something else (本がありません).
+ */
+function negativeOf(ts: readonly Token[], i: number): 'noun' | 'adj' | null {
+  const p = ts[i - 1]
+  if (!p) return null
+  if (p.pos === '形容詞' && p.conjugated_form === '連用テ接続') return 'adj'
+  let before: Token | undefined
+  if (p.surface_form === 'じゃ') before = ts[i - 2]
+  else if (p.surface_form === 'は' && ts[i - 2]?.surface_form === 'で') before = ts[i - 3]
+  else return null
+  if (!before) return null
+  return before.pos_detail_1 === '形容動詞語幹' ? 'adj' : 'noun'
+}
+
 export class FormDetector {
   private godan = new Map<string, boolean>()
   constructor(
@@ -340,8 +360,17 @@ export class FormDetector {
       const next = at(i + 1)
       const next2 = at(i + 2)
 
+      if (isAux(t, 'です') && t.conjugated_form === '連用形' && isAux(next, 'た') && !isAux(prev, 'ん')) {
+        add(prev?.pos_detail_1 === '形容動詞語幹' ? 'adjPolite' : 'deshita', i, i + 1)
+        continue
+      }
       if (isAux(t, 'ます')) {
-        add(t.conjugated_form === '未然ウ接続' ? 'mashou' : 'polite', i)
+        // じゃありません / ではありません / 〜くありません: the negative of a noun or an adjective
+        const neg = prev?.basic_form === 'ある' ? negativeOf(ts, i - 1) : null
+        if (t.conjugated_form === '未然ウ接続') add('mashou', i)
+        else if (neg) add(neg === 'noun' && !isAux(at(i + 2), 'です') ? 'nounNeg' : neg === 'noun' ? 'deshita' : 'adjPolite', i)
+        else if (isAux(next, 'ん') || isAux(next, 'た')) add('politeForms', i)
+        else add('polite', i)
         continue
       }
       if (isAux(t, 'たい') && isVerb(prev)) add('tai', i)
@@ -401,7 +430,7 @@ export class FormDetector {
           /* handled with ば */
         } else if (t.conjugated_form === '連用テ接続' && next?.surface_form === 'ちゃ') add('naiForm', i)
         else if (prev?.pos === '形容詞' || isAux(prev, 'たい') || prev?.surface_form === 'じゃ' || prev?.surface_form === 'では')
-          add(polite ? (isAux(prev, 'たい') ? 'tai' : 'adjPolite') : 'plain', i)
+          add(polite ? (isAux(prev, 'たい') ? 'tai' : prev?.pos === '形容詞' || negativeOf(ts, i) === 'adj' ? 'adjPolite' : isAux(next, 'た') ? 'deshita' : 'nounNeg') : 'plain', i)
         else if (isVerb(prev) || prev?.pos === '助動詞') add('plain', i)
       }
 
@@ -486,6 +515,8 @@ export interface Text {
   phrases?: string[]
   /** Expressions the page lists (short table cells, terms): a grammar point among them is taught there. */
   listed?: string[]
+  /** A question, an option or an exercise: it may only use words taught before (wordAudit). */
+  tested?: boolean
 }
 
 /** A wrong option that is a word or a short phrase is not read as a sentence: only the right one is checked. */
@@ -527,11 +558,11 @@ export function loadTopics(): Map<string, TopicFile> {
 /** The Japanese a step shows or asks about. */
 export function stepTexts(step: PathStep, d: LevelData): Text[] {
   const out: Text[] = []
-  const push = (where: string, markup: string | undefined, phrases?: string[]) => {
-    if (markup && /[ぁ-んァ-ン一-鿿]/.test(markup)) out.push({ where, markup, phrases })
+  const push = (where: string, markup: string | undefined, phrases?: string[], tested?: boolean) => {
+    if (markup && /[ぁ-んァ-ン一-鿿]/.test(markup)) out.push({ where, markup, phrases, ...(tested && { tested }) })
   }
   const options = (where: string, opts: readonly string[], answer: number, phrases?: string[]) =>
-    opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases))
+    opts.forEach((o, n) => (n === answer || sentenceLike(o)) && push(`${where} option ${n + 1}`, o, phrases, true))
   switch (step.kind) {
     case 'vocab':
       for (const v of d.vocab.filter((x) => x.lesson === step.lesson)) push(`${v.id} example`, v.example.furigana)
@@ -541,9 +572,9 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
         p.examples.forEach((e, k) => push(`${p.id} example ${k + 1}`, e.furigana))
         p.fill.forEach((q, k) => {
           // The wrong choices of a form question are wrong forms on purpose: only the right sentence is read.
-          push(`${p.id} fill ${k + 1}`, q.furigana.replace('（　）', q.options[q.answer]))
+          push(`${p.id} fill ${k + 1}`, q.furigana.replace('（　）', q.options[q.answer]), undefined, true)
         })
-        p.order.forEach((q, k) => push(`${p.id} order ${k + 1}`, q.prefix + q.pieces.join('') + q.suffix))
+        p.order.forEach((q, k) => push(`${p.id} order ${k + 1}`, q.prefix + q.pieces.join('') + q.suffix, undefined, true))
       }
       break
     case 'topic': {
@@ -568,8 +599,8 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
         }
         for (const q of s.quiz) {
           const opts = q.options.filter((o): o is string => typeof o === 'string')
-          push(`${q.id}`, q.ja && opts.length ? q.ja.replace('（　）', opts[q.answer] ?? '') : q.ja, termPhrases)
-          options(q.id, opts, q.answer, termPhrases)
+          push(`${q.id}`, q.ja && opts.length ? q.ja.replace('（　）', opts[q.answer] ?? '') : q.ja, [...termPhrases, ...(q.gloss ?? []).map((g) => stripFurigana(g.ja))], true)
+          options(q.id, opts, q.answer, [...termPhrases, ...(q.gloss ?? []).map((g) => stripFurigana(g.ja))])
         }
       }
       for (const t of out.slice(before)) t.listed = listed
@@ -587,7 +618,7 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
           const gloss = p.glossary.map((g) => stripFurigana(g.ja))
           ;[...p.text, ...(p.textB ?? []), ...(p.notice?.lines ?? [])].forEach((t) => push(p.id, t, gloss))
           p.questions.forEach((q, k) => {
-            push(`${p.id} question ${k + 1}`, q.q, gloss)
+            push(`${p.id} question ${k + 1}`, q.q, gloss, true)
             options(`${p.id} question ${k + 1}`, q.options, q.answer, gloss)
           })
         }
@@ -596,20 +627,20 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
     case 'listening':
       for (const it of d.listening?.items.filter((x) => x.format === step.format) ?? []) {
         push(`${it.id} setup`, it.setup)
-        push(`${it.id} question`, it.question)
+        push(`${it.id} question`, it.question, undefined, true)
         it.script.forEach((l, k) => push(`${it.id} line ${k + 1}`, l.ja))
         options(it.id, it.options, it.answer)
       }
       break
     case 'checkpoint':
       for (const p of d.checkpoint?.paraphrase ?? []) {
-        push(`${p.id}`, p.furigana)
+        push(`${p.id}`, p.furigana, undefined, true)
         options(p.id, p.options, p.answer)
       }
       for (const p of d.checkpoint?.passages ?? []) {
         p.paragraphs.forEach((t) => push(p.id, t))
         p.questions.forEach((q, k) => {
-          push(`${p.id} question ${k + 1}`, q.q)
+          push(`${p.id} question ${k + 1}`, q.q, undefined, true)
           options(`${p.id} question ${k + 1}`, q.options, q.answer)
         })
       }

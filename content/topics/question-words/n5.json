@@ -119,14 +119,14 @@
         },
         {
           "id": "n5-q-question-words-04",
-          "ask": { "en": "You want to ask politely who that person is.", "zhHant": "你想禮貌地問那個人是誰。" },
-          "ja": "あの{方|かた}は（　）ですか。",
-          "options": ["どなた", "だれ", "どれ", "いつ"],
+          "ask": { "en": "You want to ask who that person is.", "zhHant": "你想問那個人是誰。" },
+          "ja": "あの{人|ひと}は（　）ですか。",
+          "options": ["だれ", "どれ", "どこ", "いつ"],
           "answer": 0,
-          "translation": { "en": "Who is that person?", "zhHant": "請問那位是誰？" },
+          "translation": { "en": "Who is that person?", "zhHant": "那個人是誰？" },
           "explain": {
-            "en": "どなた is the polite \"who\" and matches the polite あの{方|かた}. だれ is not wrong in meaning but is plainer, どれ is for things, and いつ asks when.",
-            "zhHant": "「どなた」是『誰』的禮貌說法，和禮貌的「あの{方|かた}」相配。「だれ」意思沒錯，但比較隨便；「どれ」用於東西，「いつ」問時間。"
+            "en": "だれ asks who. どれ is for things, どこ asks where, and いつ asks when.",
+            "zhHant": "「だれ」問『誰』。「どれ」用於東西，「どこ」問地點，「いつ」問時間。"
           }
         }
       ]
@@ -167,13 +167,13 @@
       "quiz": [
         {
           "id": "n5-q-question-words-05",
-          "ja": "{京都|きょうと}は（　）{町|まち}ですか。",
+          "ja": "{日本|にほん}は（　）{国|くに}ですか。",
           "options": ["どんな", "どれ", "どう", "いくつ"],
           "answer": 0,
-          "translation": { "en": "What kind of town is Kyoto?", "zhHant": "京都是什麼樣的城市？" },
+          "translation": { "en": "What kind of country is Japan?", "zhHant": "日本是什麼樣的國家？" },
           "explain": {
-            "en": "A noun ({町|まち}) follows the blank, and the question asks what the town is like, so どんな. どれ and どう cannot stand directly before a noun.",
-            "zhHant": "空格後面接名詞「{町|まち}」，問的是那座城市是什麼樣子，所以用「どんな」。「どれ」和「どう」不能直接放在名詞前面。"
+            "en": "A noun ({国|くに}) follows the blank, and the question asks what the country is like, so どんな. どれ and どう cannot stand directly before a noun.",
+            "zhHant": "空格後面接名詞「{国|くに}」，問的是那個國家是什麼樣子，所以用「どんな」。「どれ」和「どう」不能直接放在名詞前面。"
           }
         },
         {
@@ -223,7 +223,7 @@
           "ask": { "en": "Choose the answer to this question.", "zhHant": "請選出這個問題的回答。" },
           "ja": "どうして{日本語|にほんご}を{勉強|べんきょう}しますか。",
           "options": [
-            "{日本|にほん}の{映画|えいが}が{好|す}きですから。",
+            "{日本|にほん}が{好|す}きです。",
             "{毎日|まいにち}{二時間|にじかん}{勉強|べんきょう}します。",
             "{大学|だいがく}で{勉強|べんきょう}します。",
             "{日本語|にほんご}の{本|ほん}で{勉強|べんきょう}します。"
@@ -231,35 +231,30 @@
           "answer": 0,
           "translation": { "en": "Why do you study Japanese?", "zhHant": "你為什麼學日語？" },
           "explain": {
-            "en": "どうして asks for a reason, and an answer ending in から gives one. The other answers say how long, where and with what.",
-            "zhHant": "「どうして」問原因，用句尾加「から」的句子回答。其他選項回答的是時間長短、地點和用什麼學。"
+            "en": "どうして asks for a reason, and {日本|にほん}が{好|す}きです gives one. The other answers say how long, where and with what.",
+            "zhHant": "「どうして」問原因，「{日本|にほん}が{好|す}きです」說明了理由。其他選項回答的是時間長短、地點和用什麼學。"
           }
         },
         {
           "id": "n5-q-question-words-08",
-          "ask": { "en": "Your host wants to offer you tea politely. What does she say?", "zhHant": "接待你的主人想禮貌地請你喝茶，她會怎麼說？" },
-          "options": [
-            "お{茶|ちゃ}はいかがですか。",
-            "お{茶|ちゃ}はどうしてですか。",
-            "お{茶|ちゃ}はいくらですか。",
-            "お{茶|ちゃ}はどなたですか。"
-          ],
+          "ask": { "en": "Your host wants to offer you tea. What does she say?", "zhHant": "接待你的主人想請你喝茶，她會怎麼說？" },
+                    "options": ["お{茶|ちゃ}はどうですか。", "お{茶|ちゃ}はどうしてですか。", "お{茶|ちゃ}はいくらですか。", "お{茶|ちゃ}はだれですか。"],
           "answer": 0,
           "explain": {
-            "en": "〜はいかがですか is the polite way to offer something. どうして asks why, いくら asks the price, and どなた asks who.",
-            "zhHant": "「〜はいかがですか」是請對方吃喝東西的禮貌說法。「どうして」問原因，「いくら」問價錢，「どなた」問『哪位』。"
+            "en": "〜はどうですか is a way to offer something: \"How about …?\" どうして asks why, いくら asks the price, and だれ asks who.",
+            "zhHant": "「〜はどうですか」可以用來請對方吃喝東西，意思是『…如何？』。「どうして」問原因，「いくら」問價錢，「だれ」問『誰』。"
           }
         },
         {
           "id": "n5-q-question-words-09",
           "ask": { "en": "The answer is とても{暑|あつ}いです. Fill the blank.", "zhHant": "回答是「とても{暑|あつ}いです」，請填空。" },
-          "ja": "{日本|にほん}の{夏|なつ}は（　）ですか。",
+          "ja": "{日本|にほん}の{天気|てんき}は（　）ですか。",
           "options": ["どう", "どんな", "どれ", "どこ"],
           "answer": 0,
-          "translation": { "en": "What is summer in Japan like?", "zhHant": "日本的夏天怎麼樣？" },
+          "translation": { "en": "What is the weather in Japan like?", "zhHant": "日本的天氣怎麼樣？" },
           "explain": {
-            "en": "どうですか asks what something is like. どんな must be followed by a noun (どんな{夏|なつ}ですか), どれ asks which one, and どこ asks where.",
-            "zhHant": "「どうですか」問事物怎麼樣。「どんな」後面一定要接名詞（「どんな{夏|なつ}ですか」），「どれ」問哪一個，「どこ」問哪裡。"
+            "en": "どうですか asks what something is like. どんな must be followed by a noun (どんな{天気|てんき}ですか), どれ asks which one, and どこ asks where.",
+            "zhHant": "「どうですか」問事物怎麼樣。「どんな」後面一定要接名詞（「どんな{天気|てんき}ですか」），「どれ」問哪一個，「どこ」問哪裡。"
           }
         }
       ]
@@ -330,17 +325,17 @@
         {
           "id": "n5-q-question-words-12",
           "ask": { "en": "What does this question ask?", "zhHant": "這個問句在問什麼？" },
-          "ja": "{駅|えき}までどのくらいかかりますか。",
+          "ja": "{日本語|にほんご}をどのくらい{勉強|べんきょう}しますか。",
           "options": [
-            { "en": "How long does it take to get to the station?", "zhHant": "到車站要多久？" },
-            { "en": "What time does the train leave the station?", "zhHant": "電車幾點從車站出發？" },
-            { "en": "Where is the station?", "zhHant": "車站在哪裡？" },
-            { "en": "Is the station big?", "zhHant": "車站大嗎？" }
+            { "en": "How long do you study Japanese?", "zhHant": "你學日語學多久？" },
+            { "en": "Why do you study Japanese?", "zhHant": "你為什麼學日語？" },
+            { "en": "Where do you study Japanese?", "zhHant": "你在哪裡學日語？" },
+            { "en": "Who studies Japanese?", "zhHant": "誰在學日語？" }
           ],
           "answer": 0,
           "explain": {
-            "en": "どのくらいかかりますか asks how long something takes. The time of departure would be {何時|なんじ}, and the place would be どこ.",
-            "zhHant": "「どのくらいかかりますか」問需要多久。問出發時間要用「{何時|なんじ}」，問地點要用「どこ」。"
+            "en": "どのくらい asks about an amount, here an amount of time. A reason would be どうして, a place どこ, and a person だれ.",
+            "zhHant": "「どのくらい」問程度或數量，這裡問的是時間長短。問原因要用「どうして」，問地點用「どこ」，問人用「だれ」。"
           }
         }
       ]

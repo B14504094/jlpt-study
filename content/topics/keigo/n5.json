@@ -105,7 +105,11 @@
         {
           "id": "n5-q-keigo-03",
           "ask": { "en": "Which sentence is natural?", "zhHant": "哪一句自然？" },
-          "options": ["わたしの{名前|なまえ}は{林|りん}です。", "わたしのお{名前|なまえ}は{林|りん}です。", "わたしのご{名前|なまえ}は{林|りん}です。"],
+                    "options": [
+            "わたしの{名前|なまえ}は{田中|たなか}です。",
+            "わたしのお{名前|なまえ}は{田中|たなか}です。",
+            "わたしのご{名前|なまえ}は{田中|たなか}です。"
+          ],
           "answer": 0,
           "explain": {
             "en": "お{名前|なまえ} shows respect for someone else's name, so you never use it for your own. ご{名前|なまえ} does not exist.",

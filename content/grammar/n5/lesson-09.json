@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "今晩はうちに（　）。",
-        "furigana": "{今晩|こんばん}はうちに（　）。",
+        "ja": "明日はうちに（　）。",
+        "furigana": "{明日|あした}はうちに（　）。",
         "options": ["{帰|かえ}ない", "{帰|かえ}りない", "{帰|かえ}らない", "{帰|かえ}るない"],
         "answer": 2,
-        "en": "I'm not going home tonight.",
-        "zhHant": "今晚不回家。"
+        "en": "I'm not going home tomorrow.",
+        "zhHant": "明天不回家。"
       },
       {
         "kind": "form",
@@ -133,21 +133,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "昨日、友だちとプールで（　）。",
-        "furigana": "{昨日|きのう}、{友|とも}だちとプールで（　）。",
-        "options": ["{泳|およ}いた", "{泳|およ}んだ", "{泳|およ}った", "{泳|およ}いだ"],
+        "ja": "昨日、友だちとお茶を（　）。",
+        "furigana": "{昨日|きのう}、{友|とも}だちとお{茶|ちゃ}を（　）。",
+        "options": ["{飲|の}いた", "{飲|の}った", "{飲|の}いだ", "{飲|の}んだ"],
         "answer": 3,
-        "en": "I swam in the pool with a friend yesterday.",
-        "zhHant": "昨天和朋友在游泳池游泳。"
+        "en": "I drank tea with a friend yesterday.",
+        "zhHant": "昨天和朋友一起喝了茶。"
       },
       {
         "kind": "form",
-        "ja": "先週は授業が（　）。",
-        "furigana": "{先週|せんしゅう}は{授業|じゅぎょう}が（　）。",
+        "ja": "昨日は仕事が（　）。",
+        "furigana": "{昨日|きのう}は{仕事|しごと}が（　）。",
         "options": ["ないだった", "なかった", "ないでした", "あらなかった"],
         "answer": 1,
-        "en": "There were no classes last week.",
-        "zhHant": "上星期沒有課。"
+        "en": "I had no work yesterday.",
+        "zhHant": "昨天沒有工作。"
       },
       {
         "kind": "form",
@@ -227,12 +227,12 @@
       },
       {
         "kind": "particle",
-        "ja": "すしを食べたこと（　）ありますか。",
-        "furigana": "すしを{食|た}べたこと（　）ありますか。",
+        "ja": "カレーを食べたこと（　）ありますか。",
+        "furigana": "カレーを{食|た}べたこと（　）ありますか。",
         "options": ["を", "へ", "と", "が"],
         "answer": 3,
-        "en": "Have you ever eaten sushi?",
-        "zhHant": "你吃過壽司嗎？"
+        "en": "Have you ever eaten curry?",
+        "zhHant": "你吃過咖哩嗎？"
       },
       {
         "kind": "form",
@@ -310,39 +310,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "毎晩、うちで雑誌を（　）、テレビを見たりします。",
-        "furigana": "{毎晩|まいばん}、うちで{雑誌|ざっし}を（　）、テレビを{見|み}たりします。",
+        "ja": "毎日、うちで本を（　）、テレビを見たりします。",
+        "furigana": "{毎日|まいにち}、うちで{本|ほん}を（　）、テレビを{見|み}たりします。",
         "options": ["{読|よ}みたり", "{読|よ}んだり", "{読|よ}むたり", "{読|よ}んたり"],
         "answer": 1,
-        "en": "Every evening at home I do things like read magazines and watch TV.",
-        "zhHant": "每天晚上在家看看雜誌、看看電視。"
+        "en": "Every day at home I do things like read books and watch TV.",
+        "zhHant": "每天在家看看書、看看電視。"
       },
       {
         "kind": "form",
-        "ja": "昨日は公園で写真を撮ったり、お弁当を（　）しました。",
-        "furigana": "{昨日|きのう}は{公園|こうえん}で{写真|しゃしん}を{撮|と}ったり、お{弁当|べんとう}を（　）しました。",
+        "ja": "昨日は映画を見たり、お弁当を（　）しました。",
+        "furigana": "{昨日|きのう}は{映画|えいが}を{見|み}たり、お{弁当|べんとう}を（　）しました。",
         "options": ["{食|た}べて", "{食|た}べた", "{食|た}べる", "{食|た}べたり"],
         "answer": 3,
-        "en": "Yesterday at the park we took photos, ate our boxed lunches and so on.",
-        "zhHant": "昨天在公園拍拍照、吃吃便當。"
+        "en": "Yesterday I watched a movie, ate a boxed lunch and so on.",
+        "zhHant": "昨天看看電影、吃吃便當。"
       },
       {
         "kind": "form",
-        "ja": "パーティーでは、歌を歌ったり、ギターを弾いたり（　）。",
-        "furigana": "パーティーでは、{歌|うた}を{歌|うた}ったり、ギターを{弾|ひ}いたり（　）。",
+        "ja": "日曜日は、買い物をしたり、映画を見たり（　）。",
+        "furigana": "{日曜日|にちようび}は、{買|か}い{物|もの}をしたり、{映画|えいが}を{見|み}たり（　）。",
         "options": ["ありました", "いました", "しました", "なりました"],
         "answer": 2,
-        "en": "At the party we sang songs, played the guitar and so on.",
-        "zhHant": "在派對上唱唱歌、彈彈吉他。"
+        "en": "On Sunday I went shopping, watched a movie and so on.",
+        "zhHant": "星期天去買買東西、看看電影。"
       }
     ],
     "order": [
       {
-        "prefix": "{日曜日|にちようび}は{公園|こうえん}を{散歩|さんぽ}したり、",
-        "pieces": ["{手紙|てがみ}", "を", "{書|か}いたり", "し"],
+        "prefix": "{日曜日|にちようび}は{友|とも}だちに{会|あ}ったり、",
+        "pieces": ["{本|ほん}", "を", "{読|よ}んだり", "し"],
         "suffix": "ました。",
-        "en": "On Sunday I did things like taking a walk in the park and writing letters.",
-        "zhHant": "星期天去公園散散步、寫寫信。"
+        "en": "On Sunday I met a friend, read a book and so on.",
+        "zhHant": "星期天見見朋友、看看書。"
       }
     ]
   },
@@ -404,12 +404,12 @@
       },
       {
         "kind": "particle",
-        "ja": "授業（　）あとで、先生に質問しました。",
-        "furigana": "{授業|じゅぎょう}（　）あとで、{先生|せんせい}に{質問|しつもん}しました。",
+        "ja": "仕事（　）あとで、友だちに会いました。",
+        "furigana": "{仕事|しごと}（　）あとで、{友|とも}だちに{会|あ}いました。",
         "options": ["が", "へ", "の", "と"],
         "answer": 2,
-        "en": "After class, I asked the teacher a question.",
-        "zhHant": "下課後問了老師問題。"
+        "en": "After work, I met a friend.",
+        "zhHant": "下班後和朋友見了面。"
       },
       {
         "kind": "form",
@@ -423,11 +423,11 @@
     ],
     "order": [
       {
-        "prefix": "{毎晩|まいばん}、",
+        "prefix": "{毎日|まいにち}、",
         "pieces": ["お{風呂|ふろ}に", "{入|はい}った", "あと", "で"],
         "suffix": "、{勉強|べんきょう}します。",
-        "en": "Every night I study after taking a bath.",
-        "zhHant": "每天晚上洗完澡後念書。"
+        "en": "Every day I study after taking a bath.",
+        "zhHant": "每天洗完澡後念書。"
       }
     ]
   },
@@ -480,39 +480,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "（　）まえに、シャワーを浴びます。",
-        "furigana": "（　）まえに、シャワーを{浴|あ}びます。",
+        "ja": "（　）まえに、お風呂に入ります。",
+        "furigana": "（　）まえに、お{風呂|ふろ}に{入|はい}ります。",
         "options": ["{寝|ね}た", "{寝|ね}て", "{寝|ね}ます", "{寝|ね}る"],
         "answer": 3,
-        "en": "I take a shower before going to bed.",
-        "zhHant": "睡覺前沖澡。"
+        "en": "I take a bath before going to bed.",
+        "zhHant": "睡覺前洗澡。"
       },
       {
         "kind": "particle",
-        "ja": "テスト（　）まえに、たくさん勉強しました。",
-        "furigana": "テスト（　）まえに、たくさん{勉強|べんきょう}しました。",
+        "ja": "仕事（　）まえに、コーヒーを飲みました。",
+        "furigana": "{仕事|しごと}（　）まえに、コーヒーを{飲|の}みました。",
         "options": ["の", "に", "が", "で"],
         "answer": 0,
-        "en": "I studied a lot before the test.",
-        "zhHant": "考試前念了很多書。"
+        "en": "I drank coffee before work.",
+        "zhHant": "上班前喝了咖啡。"
       },
       {
         "kind": "form",
-        "ja": "日本へ（　）まえに、ひらがなを覚えました。",
-        "furigana": "{日本|にほん}へ（　）まえに、ひらがなを{覚|おぼ}えました。",
+        "ja": "日本へ（　）まえに、日本語を勉強しました。",
+        "furigana": "{日本|にほん}へ（　）まえに、{日本語|にほんご}を{勉強|べんきょう}しました。",
         "options": ["{来|き}た", "{来|き}て", "{来|く}る", "{来|き}ました"],
         "answer": 2,
-        "en": "I learned hiragana before coming to Japan.",
-        "zhHant": "來日本之前，我先背了平假名。"
+        "en": "I studied Japanese before coming to Japan.",
+        "zhHant": "來日本之前，我先學了日語。"
       }
     ],
     "order": [
       {
         "prefix": "{毎朝|まいあさ}、",
         "pieces": ["{会社|かいしゃ}", "に", "{行|い}く", "まえに"],
-        "suffix": "、{新聞|しんぶん}を{読|よ}みます。",
-        "en": "Every morning I read the newspaper before going to work.",
-        "zhHant": "每天早上去公司之前看報紙。"
+        "suffix": "、コーヒーを{飲|の}みます。",
+        "en": "Every morning I drink coffee before going to work.",
+        "zhHant": "每天早上去公司之前喝咖啡。"
       }
     ]
   }

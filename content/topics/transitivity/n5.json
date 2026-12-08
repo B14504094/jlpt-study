@@ -39,7 +39,7 @@
         {
           "id": "n5-q-transitivity-01",
           "ask": { "en": "Which sentence uses an intransitive verb?", "zhHant": "哪一句用的是自動詞？" },
-          "options": ["ドアが{開|あ}きました。", "ドアを{開|あ}けました。", "{窓|まど}を{閉|し}めました。", "{電気|でんき}を{消|け}しました。"],
+          "options": ["ドアが{開|あ}きました。", "ドアを{開|あ}けました。", "ドアを{閉|し}めました。", "テレビを{消|け}しました。"],
           "answer": 0,
           "explain": {
             "en": "{開|あ}く, with が, tells what the door did. {開|あ}ける, {閉|し}める and {消|け}す all take an object with を, so they are transitive.",
@@ -114,24 +114,24 @@
       "quiz": [
         {
           "id": "n5-q-transitivity-03",
-          "ja": "{暑|あつ}いですから、{窓|まど}を（　）。",
+          "ja": "{暑|あつ}いですから、ドアを（　）。",
           "options": ["{開|あ}けましょう", "{開|あ}きましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
           "answer": 0,
-          "translation": { "en": "It's hot, so let's open the window.", "zhHant": "很熱，我們把窗戶打開吧。" },
+          "translation": { "en": "It's hot, so let's open the door.", "zhHant": "很熱，我們把門打開吧。" },
           "explain": {
-            "en": "{窓|まど}を has を, so the verb must be transitive: {開|あ}ける. {開|あ}く and {閉|し}まる are intransitive and cannot take を.",
-            "zhHant": "「{窓|まど}を」用了「を」，所以動詞必須是他動詞「{開|あ}ける」。「{開|あ}く」和「{閉|し}まる」是自動詞，不能接「を」。"
+            "en": "ドアを has を, so the verb must be transitive: {開|あ}ける. {開|あ}く and {閉|し}まる are intransitive and cannot take を.",
+            "zhHant": "「ドアを」用了「を」，所以動詞必須是他動詞「{開|あ}ける」。「{開|あ}く」和「{閉|し}まる」是自動詞，不能接「を」。"
           }
         },
         {
           "id": "n5-q-transitivity-04",
-          "ja": "{授業|じゅぎょう}が{九時|くじ}に（　）。",
+          "ja": "{仕事|しごと}が{九時|くじ}に（　）。",
           "options": ["{始|はじ}まります", "{始|はじ}めます", "{入|い}れます", "{出|だ}します"],
           "answer": 0,
-          "translation": { "en": "The class starts at nine.", "zhHant": "課九點開始。" },
+          "translation": { "en": "Work starts at nine.", "zhHant": "工作九點開始。" },
           "explain": {
-            "en": "{授業|じゅぎょう}が is the subject and the sentence tells what the class itself does, so the intransitive {始|はじ}まる is right. {始|はじ}める needs an object: {先生|せんせい}が{授業|じゅぎょう}を{始|はじ}めます.",
-            "zhHant": "「{授業|じゅぎょう}が」是主語，句子說的是課本身開始，所以用自動詞「{始|はじ}まる」。「{始|はじ}める」需要受詞：「{先生|せんせい}が{授業|じゅぎょう}を{始|はじ}めます」。"
+            "en": "{仕事|しごと}が is the subject and the sentence tells what the work itself does, so the intransitive {始|はじ}まる is right. {始|はじ}める needs an object: {私|わたし}が{仕事|しごと}を{始|はじ}めます.",
+            "zhHant": "「{仕事|しごと}が」是主語，句子說的是工作本身開始，所以用自動詞「{始|はじ}まる」。「{始|はじ}める」需要受詞：「{私|わたし}が{仕事|しごと}を{始|はじ}めます」。"
           }
         },
         {
@@ -156,13 +156,13 @@
         },
         {
           "id": "n5-q-transitivity-07",
-          "ja": "{本|ほん}をかばんに（　）。",
+          "ja": "{本|ほん}を{箱|はこ}に（　）。",
           "options": ["{入|い}れました", "{入|はい}りました", "{出|で}ました", "{並|なら}びました"],
           "answer": 0,
-          "translation": { "en": "I put the book in my bag.", "zhHant": "我把書放進包包裡。" },
+          "translation": { "en": "I put the book in the box.", "zhHant": "我把書放進箱子裡。" },
           "explain": {
-            "en": "Someone put the book in, and {本|ほん}を is the object, so use the transitive {入|い}れる. {入|はい}る is intransitive: {本|ほん}がかばんに{入|はい}りました would mean \"the book went into the bag\".",
-            "zhHant": "是有人把書放進去，「{本|ほん}を」是受詞，所以用他動詞「{入|い}れる」。「{入|はい}る」是自動詞，「{本|ほん}がかばんに{入|はい}りました」是『書進到包包裡了』的意思。"
+            "en": "Someone put the book in, and {本|ほん}を is the object, so use the transitive {入|い}れる. {入|はい}る is intransitive: {本|ほん}が{箱|はこ}に{入|はい}りました would mean \"the book went into the box\".",
+            "zhHant": "是有人把書放進去，「{本|ほん}を」是受詞，所以用他動詞「{入|い}れる」。「{入|はい}る」是自動詞，「{本|ほん}が{箱|はこ}に{入|はい}りました」是『書進到箱子裡了』的意思。"
           }
         }
       ]
@@ -198,13 +198,13 @@
       "quiz": [
         {
           "id": "n5-q-transitivity-08",
-          "ja": "すみません、{窓|まど}を（　）ください。",
+          "ja": "すみません、ドアを（　）ください。",
           "options": ["{閉|し}めて", "{閉|し}まって", "{止|と}まって", "{消|き}えて"],
           "answer": 0,
-          "translation": { "en": "Excuse me, please close the window.", "zhHant": "不好意思，請把窗戶關上。" },
+          "translation": { "en": "Excuse me, please close the door.", "zhHant": "不好意思，請把門關上。" },
           "explain": {
-            "en": "You are asking someone to do something to the window ({窓|まど}を), so the verb must be transitive: {閉|し}めてください. {閉|し}まって comes from the intransitive {閉|し}まる and cannot take を.",
-            "zhHant": "這是請對方對窗戶做動作（「{窓|まど}を」），所以要用他動詞：「{閉|し}めてください」。「{閉|し}まって」是自動詞「{閉|し}まる」的「て」形，不能接「を」。"
+            "en": "You are asking someone to do something to the door (ドアを), so the verb must be transitive: {閉|し}めてください. {閉|し}まって comes from the intransitive {閉|し}まる and cannot take を.",
+            "zhHant": "這是請對方對門做動作（「ドアを」），所以要用他動詞：「{閉|し}めてください」。「{閉|し}まって」是自動詞「{閉|し}まる」的「て」形，不能接「を」。"
           }
         },
         {
@@ -293,23 +293,23 @@
         },
         {
           "id": "n5-q-transitivity-13",
-          "ja": "{日曜日|にちようび}は{銀行|ぎんこう}が（　）います。",
+          "ja": "{日曜日|にちようび}は{店|みせ}が（　）います。",
           "options": ["{閉|し}まって", "{閉|し}めて", "{消|け}して", "{入|い}れて"],
           "answer": 0,
-          "translation": { "en": "On Sundays the banks are closed.", "zhHant": "星期天銀行沒有開。" },
+          "translation": { "en": "On Sundays the shop is closed.", "zhHant": "星期天店沒有開。" },
           "explain": {
-            "en": "The bank is the subject with が, and the sentence describes a state, so use the intransitive {閉|し}まる: {閉|し}まっています. {閉|し}めて, {消|け}して and {入|い}れて come from transitive verbs, which need an object with を.",
-            "zhHant": "銀行是用「が」表示的主語，句子描述的是狀態，所以用自動詞「{閉|し}まる」：「{閉|し}まっています」。「{閉|し}めて」「{消|け}して」「{入|い}れて」都來自他動詞，需要用「を」表示的受詞。"
+            "en": "The shop is the subject with が, and the sentence describes a state, so use the intransitive {閉|し}まる: {閉|し}まっています. {閉|し}めて, {消|け}して and {入|い}れて come from transitive verbs, which need an object with を.",
+            "zhHant": "店是用「が」表示的主語，句子描述的是狀態，所以用自動詞「{閉|し}まる」：「{閉|し}まっています」。「{閉|し}めて」「{消|け}して」「{入|い}れて」都來自他動詞，需要用「を」表示的受詞。"
           }
         },
         {
           "id": "n5-q-transitivity-14",
-          "ask": { "en": "The window is open. Which sentence describes it?", "zhHant": "窗戶開著。哪一句描述了這個狀態？" },
-          "options": ["{窓|まど}が{開|あ}いています。", "{窓|まど}が{開|あ}けています。", "{窓|まど}を{開|あ}いています。", "{窓|まど}を{開|あ}きます。"],
+          "ask": { "en": "The door is open. Which sentence describes it?", "zhHant": "門開著。哪一句描述了這個狀態？" },
+                    "options": ["ドアが{開|あ}いています。", "ドアが{開|あ}けています。", "ドアを{開|あ}いています。", "ドアを{開|あ}きます。"],
           "answer": 0,
           "explain": {
-            "en": "A state left by a change is the intransitive verb + ています, with が: {窓|まど}が{開|あ}いています. {開|あ}ける cannot be used with が for the thing, and {開|あ}く cannot take を.",
-            "zhHant": "變化之後留下的狀態，用自動詞加「ています」，東西用「が」：「{窓|まど}が{開|あ}いています」。「{開|あ}ける」的東西不能用「が」，「{開|あ}く」也不能接「を」。"
+            "en": "A state left by a change is the intransitive verb + ています, with が: ドアが{開|あ}いています. {開|あ}ける cannot be used with が for the thing, and {開|あ}く cannot take を.",
+            "zhHant": "變化之後留下的狀態，用自動詞加「ています」，東西用「が」：「ドアが{開|あ}いています」。「{開|あ}ける」的東西不能用「が」，「{開|あ}く」也不能接「を」。"
           }
         }
       ]

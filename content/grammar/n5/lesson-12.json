@@ -45,12 +45,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "地下鉄はバス（　）速いです。",
-        "furigana": "{地下鉄|ちかてつ}はバス（　）{速|はや}いです。",
+        "ja": "電車はバス（　）高いです。",
+        "furigana": "{電車|でんしゃ}はバス（　）{高|たか}いです。",
         "options": ["から", "より", "まで", "だけ"],
         "answer": 1,
-        "en": "The subway is faster than the bus.",
-        "zhHant": "地下鐵比公車快。"
+        "en": "The train is more expensive than the bus.",
+        "zhHant": "電車比公車貴。"
       },
       {
         "kind": "form",
@@ -75,9 +75,9 @@
       {
         "prefix": "{東京|とうきょう}より",
         "pieces": ["{私|わたし}の", "{町|まち}", "のほう", "が"],
-        "suffix": "{静|しず}かです。",
-        "en": "My town is quieter than Tokyo.",
-        "zhHant": "我住的城鎮比東京安靜。"
+        "suffix": "{小|ちい}さいです。",
+        "en": "My town is smaller than Tokyo.",
+        "zhHant": "我住的城鎮比東京小。"
       }
     ]
   },
@@ -145,12 +145,12 @@
       },
       {
         "kind": "particle",
-        "ja": "このかばんとあのかばんと、どちら（　）軽いですか。",
-        "furigana": "このかばんとあのかばんと、どちら（　）{軽|かる}いですか。",
+        "ja": "この本とあの本と、どちら（　）高いですか。",
+        "furigana": "この{本|ほん}とあの{本|ほん}と、どちら（　）{高|たか}いですか。",
         "options": ["は", "が", "を", "に"],
         "answer": 1,
-        "en": "Which is lighter, this bag or that one?",
-        "zhHant": "這個包包和那個包包，哪一個比較輕？"
+        "en": "Which is more expensive, this book or that one?",
+        "zhHant": "這本書和那本書，哪一本比較貴？"
       }
     ],
     "order": [
@@ -309,12 +309,12 @@
       },
       {
         "kind": "form",
-        "ja": "この仕事は（　）すぎます。",
-        "furigana": "この{仕事|しごと}は（　）すぎます。",
-        "options": ["{大変|たいへん}な", "{大変|たいへん}だ", "{大変|たいへん}で", "{大変|たいへん}"],
-        "answer": 3,
-        "en": "This job is too tough.",
-        "zhHant": "這份工作太辛苦了。"
+        "ja": "このカレーは（　）すぎます。",
+        "furigana": "このカレーは（　）すぎます。",
+        "options": ["{辛|から}い", "{辛|から}く", "{辛|から}", "{辛|から}な"],
+        "answer": 2,
+        "en": "This curry is too spicy.",
+        "zhHant": "這個咖哩太辣了。"
       }
     ],
     "order": [

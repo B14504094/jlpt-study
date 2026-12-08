@@ -54,31 +54,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "来週の土曜日、いっしょに海へ（　）。",
-        "furigana": "{来週|らいしゅう}の{土曜日|どようび}、いっしょに{海|うみ}へ（　）。",
-        "options": [
-          "{行|い}きましたか",
-          "{行|い}きませんか",
-          "{行|い}くませんか",
-          "{行|い}きませんでしたか"
-        ],
+        "ja": "来週の土曜日、いっしょに山へ（　）。",
+        "furigana": "{来週|らいしゅう}の{土曜日|どようび}、いっしょに{山|やま}へ（　）。",
+        "options": ["{行|い}きましたか", "{行|い}きませんか", "{行|い}くませんか", "{行|い}きませんでしたか"],
         "answer": 1,
-        "en": "Would you like to go to the sea together next Saturday?",
-        "zhHant": "下個星期六要不要一起去海邊？"
+        "en": "Would you like to go to the mountains together next Saturday?",
+        "zhHant": "下週六要不要一起去山上？"
       },
       {
         "kind": "form",
-        "ja": "今晩、いっしょに晩ご飯を（　）ませんか。",
-        "furigana": "{今晩|こんばん}、いっしょに{晩|ばん}ご{飯|はん}を（　）ませんか。",
-        "options": [
-          "{食|た}べる",
-          "{食|た}べます",
-          "{食|た}べた",
-          "{食|た}べ"
-        ],
+        "ja": "明日、いっしょに晩ご飯を（　）ませんか。",
+        "furigana": "{明日|あした}、いっしょに{晩|ばん}ご{飯|はん}を（　）ませんか。",
+        "options": ["{食|た}べる", "{食|た}べます", "{食|た}べた", "{食|た}べ"],
         "answer": 3,
-        "en": "Would you like to have dinner together tonight?",
-        "zhHant": "今天晚上要不要一起吃晚餐？"
+        "en": "Would you like to have dinner together tomorrow?",
+        "zhHant": "明天要不要一起吃晚餐？"
       }
     ],
     "order": [
@@ -150,59 +140,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "みなさん、いっしょに歌を（　）ましょう。",
-        "furigana": "みなさん、いっしょに{歌|うた}を（　）ましょう。",
-        "options": [
-          "{歌|うた}う",
-          "{歌|うた}い",
-          "{歌|うた}います",
-          "{歌|うた}わ"
-        ],
+        "ja": "いっしょに映画を（　）ましょう。",
+        "furigana": "いっしょに{映画|えいが}を（　）ましょう。",
+        "options": ["{見|み}る", "{見|み}", "{見|み}ます", "{見|み}ら"],
         "answer": 1,
-        "en": "Everyone, let's sing a song together.",
-        "zhHant": "各位，我們一起唱歌吧。"
+        "en": "Let's watch a movie together.",
+        "zhHant": "我們一起看電影吧。"
       },
       {
         "kind": "form",
         "ja": "「いっしょに帰りませんか。」「ええ、（　）。」",
         "furigana": "「いっしょに{帰|かえ}りませんか。」「ええ、（　）。」",
-        "options": [
-          "{帰|かえ}りました",
-          "{帰|かえ}るましょう",
-          "{帰|かえ}りましょう",
-          "{帰|かえ}りませんでした"
-        ],
+        "options": ["{帰|かえ}りました", "{帰|かえ}るましょう", "{帰|かえ}りましょう", "{帰|かえ}りませんでした"],
         "answer": 2,
         "en": "\"Shall we go home together?\" \"Yes, let's.\"",
         "zhHant": "『要不要一起回家？』『好啊，一起回去吧。』"
       },
       {
         "kind": "form",
-        "ja": "あした、図書館でいっしょに勉強（　）。",
-        "furigana": "あした、{図書館|としょかん}でいっしょに{勉強|べんきょう}（　）。",
-        "options": [
-          "しましょう",
-          "するましょう",
-          "さましょう",
-          "すましょう"
-        ],
+        "ja": "あした、学校でいっしょに勉強（　）。",
+        "furigana": "あした、{学校|がっこう}でいっしょに{勉強|べんきょう}（　）。",
+        "options": ["しましょう", "するましょう", "さましょう", "すましょう"],
         "answer": 0,
-        "en": "Let's study together at the library tomorrow.",
-        "zhHant": "明天我們一起在圖書館念書吧。"
+        "en": "Let's study together at school tomorrow.",
+        "zhHant": "明天我們一起在學校念書吧。"
       }
     ],
     "order": [
       {
-        "prefix": "あしたは",
-        "pieces": [
-          "{学校|がっこう}の",
-          "プール",
-          "で",
-          "{泳|およ}ぎ"
-        ],
+        "prefix": "あした、",
+        "pieces": ["いっしょに", "{駅|えき}", "で", "{会|あ}い"],
         "suffix": "ましょう。",
-        "en": "Let's swim in the school pool tomorrow.",
-        "zhHant": "明天我們去學校的游泳池游泳吧。"
+        "en": "Let's meet at the station together tomorrow.",
+        "zhHant": "明天我們一起在車站見面吧。"
       }
     ]
   },
@@ -260,42 +230,27 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "「暗いですね。電気を（　）。」「ええ、おねがいします。」",
-        "furigana": "「{暗|くら}いですね。{電気|でんき}を（　）。」「ええ、おねがいします。」",
-        "options": [
-          "つけましたか",
-          "つけませんでしたか",
-          "つけましょうか",
-          "つけるましょうか"
-        ],
+        "ja": "「昼ご飯は私が（　）。」「ええ、ありがとう。」",
+        "furigana": "「{昼|ひる}ご{飯|はん}は{私|わたし}が（　）。」「ええ、ありがとう。」",
+        "options": ["{作|つく}りましたか", "{作|つく}りませんでしたか", "{作|つく}りましょうか", "{作|つく}るましょうか"],
         "answer": 2,
-        "en": "\"It's dark, isn't it? Shall I turn on the light?\" \"Yes, please.\"",
-        "zhHant": "『好暗喔，要不要我開燈？』『好，麻煩你了。』"
+        "en": "\"Shall I make lunch?\" \"Yes, thank you.\"",
+        "zhHant": "『午餐我來做好嗎？』『好，謝謝。』"
       },
       {
         "kind": "form",
-        "ja": "お皿はわたしが（　）ましょうか。",
-        "furigana": "お{皿|さら}はわたしが（　）ましょうか。",
-        "options": [
-          "{洗|あら}う",
-          "{洗|あら}います",
-          "{洗|あら}わ",
-          "{洗|あら}い"
-        ],
+        "ja": "この本はわたしが（　）ましょうか。",
+        "furigana": "この{本|ほん}はわたしが（　）ましょうか。",
+        "options": ["{持|も}つ", "{持|も}ちます", "{持|も}た", "{持|も}ち"],
         "answer": 3,
-        "en": "Shall I wash the dishes?",
-        "zhHant": "盤子要不要我來洗？"
+        "en": "Shall I carry this book?",
+        "zhHant": "這本書我來拿好嗎？"
       },
       {
         "kind": "form",
         "ja": "来週の日曜日、どこで（　）。",
         "furigana": "{来週|らいしゅう}の{日曜日|にちようび}、どこで（　）。",
-        "options": [
-          "{会|あ}いましょうか",
-          "{会|あ}いましたか",
-          "{会|あ}いませんでしたか",
-          "{会|あ}うましょうか"
-        ],
+        "options": ["{会|あ}いましょうか", "{会|あ}いましたか", "{会|あ}いませんでしたか", "{会|あ}うましょうか"],
         "answer": 0,
         "en": "Where shall we meet next Sunday?",
         "zhHant": "下個星期天我們要在哪裡見面呢？"
@@ -303,16 +258,11 @@
     ],
     "order": [
       {
-        "prefix": "{暑|あつ}いですね。この",
-        "pieces": [
-          "{部屋|へや}",
-          "の",
-          "{窓|まど}を",
-          "{開|あ}け"
-        ],
+        "prefix": "",
+        "pieces": ["{駅|えき}", "の{前|まえ}", "で", "{待|ま}ち"],
         "suffix": "ましょうか。",
-        "en": "It's hot, isn't it? Shall I open the window in this room?",
-        "zhHant": "好熱喔，要不要我把這個房間的窗戶打開？"
+        "en": "Shall I wait in front of the station?",
+        "zhHant": "我在車站前面等你好嗎？"
       }
     ]
   },
@@ -371,28 +321,18 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "わたしは海で（　）たいです。",
-        "furigana": "わたしは{海|うみ}で（　）たいです。",
-        "options": [
-          "{泳|およ}ぎ",
-          "{泳|およ}ぐ",
-          "{泳|およ}ぎます",
-          "{泳|およ}が"
-        ],
+        "ja": "わたしは家で（　）たいです。",
+        "furigana": "わたしは{家|いえ}で（　）たいです。",
+        "options": ["{休|やす}み", "{休|やす}む", "{休|やす}みます", "{休|やす}ま"],
         "answer": 0,
-        "en": "I want to swim in the sea.",
-        "zhHant": "我想在海裡游泳。"
+        "en": "I want to rest at home.",
+        "zhHant": "我想在家休息。"
       },
       {
         "kind": "form",
         "ja": "わたしは肉を（　）ないです。",
         "furigana": "わたしは{肉|にく}を（　）ないです。",
-        "options": [
-          "{食|た}べたい",
-          "{食|た}べたいく",
-          "{食|た}べたくて",
-          "{食|た}べたく"
-        ],
+        "options": ["{食|た}べたい", "{食|た}べたいく", "{食|た}べたくて", "{食|た}べたく"],
         "answer": 3,
         "en": "I don't want to eat meat.",
         "zhHant": "我不想吃肉。"
@@ -401,12 +341,7 @@
         "kind": "form",
         "ja": "去年、京都へ（　）。でも、お金がありませんでした。",
         "furigana": "{去年|きょねん}、{京都|きょうと}へ（　）。でも、お{金|かね}がありませんでした。",
-        "options": [
-          "{行|い}きたいでした",
-          "{行|い}きたくでした",
-          "{行|い}きたかったです",
-          "{行|い}きたいかったです"
-        ],
+        "options": ["{行|い}きたいでした", "{行|い}きたくでした", "{行|い}きたかったです", "{行|い}きたいかったです"],
         "answer": 2,
         "en": "Last year I wanted to go to Kyoto. But I didn't have the money.",
         "zhHant": "去年我很想去京都，可是沒有錢。"
@@ -482,59 +417,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "わたしは新しい靴（　）ほしいです。",
-        "furigana": "わたしは{新|あたら}しい{靴|くつ}（　）ほしいです。",
-        "options": [
-          "で",
-          "に",
-          "へ",
-          "が"
-        ],
+        "ja": "わたしは新しい車（　）ほしいです。",
+        "furigana": "わたしは{新|あたら}しい{車|くるま}（　）ほしいです。",
+        "options": ["で", "に", "へ", "が"],
         "answer": 3,
-        "en": "I want new shoes.",
-        "zhHant": "我想要新鞋子。"
+        "en": "I want a new car.",
+        "zhHant": "我想要一輛新車。"
       },
       {
         "kind": "form",
         "ja": "今、車は（　）ないです。",
         "furigana": "{今|いま}、{車|くるま}は（　）ないです。",
-        "options": [
-          "ほしい",
-          "ほしくて",
-          "ほしく",
-          "ほしいく"
-        ],
+        "options": ["ほしい", "ほしくて", "ほしく", "ほしいく"],
         "answer": 2,
         "en": "I don't want a car right now.",
         "zhHant": "我現在不想要車子。"
       },
       {
         "kind": "form",
-        "ja": "去年の誕生日は、時計が（　）。",
-        "furigana": "{去年|きょねん}の{誕生日|たんじょうび}は、{時計|とけい}が（　）。",
-        "options": [
-          "ほしかったです",
-          "ほしいでした",
-          "ほしくでした",
-          "ほしいかったです"
-        ],
+        "ja": "去年、犬が（　）。",
+        "furigana": "{去年|きょねん}、{犬|いぬ}が（　）。",
+        "options": ["ほしかったです", "ほしいでした", "ほしくでした", "ほしいかったです"],
         "answer": 0,
-        "en": "For my birthday last year, I wanted a watch.",
-        "zhHant": "去年生日的時候，我想要一支手錶。"
+        "en": "Last year, I wanted a dog.",
+        "zhHant": "去年我想要一隻狗。"
       }
     ],
     "order": [
       {
         "prefix": "わたしは",
-        "pieces": [
-          "あの",
-          "かばん",
-          "が",
-          "ほしい"
-        ],
+        "pieces": ["あの", "{本|ほん}", "が", "ほしい"],
         "suffix": "です。",
-        "en": "I want that bag over there.",
-        "zhHant": "我想要那個包包。"
+        "en": "I want that book over there.",
+        "zhHant": "我想要那本書。"
       }
     ]
   },
@@ -593,68 +508,43 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "図書館へ本を（　）に行きます。",
-        "furigana": "{図書館|としょかん}へ{本|ほん}を（　）に{行|い}きます。",
-        "options": [
-          "{借|か}りる",
-          "{借|か}りて",
-          "{借|か}り",
-          "{借|か}ります"
-        ],
+        "ja": "山へ花を（　）に行きます。",
+        "furigana": "{山|やま}へ{花|はな}を（　）に{行|い}きます。",
+        "options": ["{見|み}る", "{見|み}て", "{見|み}", "{見|み}ます"],
         "answer": 2,
-        "en": "I'm going to the library to borrow a book.",
-        "zhHant": "我要去圖書館借書。"
+        "en": "I'm going to the mountains to see flowers.",
+        "zhHant": "我要去山上看花。"
       },
       {
         "kind": "particle",
         "ja": "デパートへ買い物（　）行きました。",
         "furigana": "デパートへ{買|か}い{物|もの}（　）{行|い}きました。",
-        "options": [
-          "を",
-          "に",
-          "と",
-          "が"
-        ],
+        "options": ["を", "に", "と", "が"],
         "answer": 1,
         "en": "I went shopping at the department store.",
         "zhHant": "我去百貨公司買東西了。"
       },
       {
         "kind": "form",
-        "ja": "昼、うちへご飯を食べに（　）。",
-        "furigana": "{昼|ひる}、うちへご{飯|はん}を{食|た}べに（　）。",
-        "options": [
-          "{帰|かえ}ります",
-          "います",
-          "あります",
-          "します"
-        ],
+        "ja": "今、うちへご飯を食べに（　）。",
+        "furigana": "{今|いま}、うちへご{飯|はん}を{食|た}べに（　）。",
+        "options": ["{帰|かえ}ります", "います", "あります", "します"],
         "answer": 0,
-        "en": "At noon I go home to eat.",
-        "zhHant": "中午我回家吃飯。"
+        "en": "I'm going home now to eat.",
+        "zhHant": "我現在要回家吃飯。"
       }
     ],
     "order": [
       {
-        "prefix": "わたしは{郵便局|ゆうびんきょく}へ",
-        "pieces": [
-          "{切手|きって}",
-          "を",
-          "{買|か}い",
-          "に"
-        ],
+        "prefix": "わたしは{店|みせ}へ",
+        "pieces": ["{切手|きって}", "を", "{買|か}い", "に"],
         "suffix": "{行|い}きます。",
-        "en": "I'm going to the post office to buy stamps.",
-        "zhHant": "我要去郵局買郵票。"
+        "en": "I'm going to the shop to buy stamps.",
+        "zhHant": "我要去店裡買郵票。"
       },
       {
         "prefix": "リンさんは{日本|にほん}へ",
-        "pieces": [
-          "{日本語|にほんご}の",
-          "{勉強|べんきょう}",
-          "に",
-          "{来|き}"
-        ],
+        "pieces": ["{日本語|にほんご}の", "{勉強|べんきょう}", "に", "{来|き}"],
         "suffix": "ました。",
         "en": "Ms. Lin came to Japan to study Japanese.",
         "zhHant": "林小姐來日本學日文。"

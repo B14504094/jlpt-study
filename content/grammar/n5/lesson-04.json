@@ -48,30 +48,30 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "私は自転車（　）学校へ行きます。",
-        "furigana": "{私|わたし}は{自転車|じてんしゃ}（　）{学校|がっこう}へ{行|い}きます。",
+        "ja": "私は電車（　）学校へ行きます。",
+        "furigana": "{私|わたし}は{電車|でんしゃ}（　）{学校|がっこう}へ{行|い}きます。",
         "options": ["を", "で", "に", "が"],
         "answer": 1,
-        "en": "I go to school by bicycle.",
-        "zhHant": "我騎腳踏車去學校。"
+        "en": "I go to school by train.",
+        "zhHant": "我搭電車去學校。"
       },
       {
         "kind": "particle",
-        "ja": "ナイフ（　）果物を切ります。",
-        "furigana": "ナイフ（　）{果物|くだもの}を{切|き}ります。",
+        "ja": "ペン（　）名前を書きます。",
+        "furigana": "ペン（　）{名前|なまえ}を{書|か}きます。",
         "options": ["へ", "を", "に", "で"],
         "answer": 3,
-        "en": "I cut fruit with a knife.",
-        "zhHant": "我用刀子切水果。"
+        "en": "I write my name with a pen.",
+        "zhHant": "我用筆寫名字。"
       },
       {
         "kind": "particle",
-        "ja": "毎朝、テレビ（　）ニュースを見ます。",
-        "furigana": "{毎朝|まいあさ}、テレビ（　）ニュースを{見|み}ます。",
+        "ja": "毎朝、車（　）会社へ行きます。",
+        "furigana": "{毎朝|まいあさ}、{車|くるま}（　）{会社|かいしゃ}へ{行|い}きます。",
         "options": ["が", "に", "で", "へ"],
         "answer": 2,
-        "en": "I watch the news on TV every morning.",
-        "zhHant": "我每天早上看電視上的新聞。"
+        "en": "I go to the office by car every morning.",
+        "zhHant": "我每天早上開車去公司。"
       }
     ],
     "order": [
@@ -142,37 +142,37 @@
       },
       {
         "kind": "particle",
-        "ja": "私は友達（　）一緒に帰ります。",
-        "furigana": "{私|わたし}は{友達|ともだち}（　）{一緒|いっしょ}に{帰|かえ}ります。",
+        "ja": "私は友達（　）一緒に勉強します。",
+        "furigana": "{私|わたし}は{友達|ともだち}（　）{一緒|いっしょ}に{勉強|べんきょう}します。",
         "options": ["に", "を", "へ", "と"],
         "answer": 3,
-        "en": "I go home together with my friend.",
-        "zhHant": "我和朋友一起回家。"
+        "en": "I study together with my friend.",
+        "zhHant": "我和朋友一起念書。"
       },
       {
         "kind": "form",
-        "ja": "明日、（　）と映画を見ますか。",
-        "furigana": "{明日|あした}、（　）と{映画|えいが}を{見|み}ますか。",
+        "ja": "明日、（　）と昼ご飯を食べますか。",
+        "furigana": "{明日|あした}、（　）と{昼|ひる}ご{飯|はん}を{食|た}べますか。",
         "options": ["{誰|だれ}", "どこ", "いつ", "{何時|なんじ}"],
         "answer": 0,
-        "en": "Who are you going to see the movie with tomorrow?",
-        "zhHant": "你明天要和誰看電影？"
+        "en": "Who are you going to eat lunch with tomorrow?",
+        "zhHant": "你明天要跟誰一起吃午餐？"
       }
     ],
     "order": [
       {
         "prefix": "{土曜日|どようび}に",
-        "pieces": ["{友達|ともだち}", "と{海|うみ}", "へ{行|い}き", "ました"],
+        "pieces": ["{父|ちち}", "と{山|やま}", "へ{行|い}き", "ました"],
         "suffix": "。",
-        "en": "I went to the sea with a friend on Saturday.",
-        "zhHant": "星期六我和朋友去了海邊。"
+        "en": "I went to the mountains with my father on Saturday.",
+        "zhHant": "我星期六和爸爸去了山上。"
       },
       {
         "prefix": "{私|わたし}は{毎日|まいにち}、",
-        "pieces": ["{妹|いもうと}", "と{一緒|いっしょ}", "に{学校|がっこう}", "へ{行|い}きます"],
+        "pieces": ["{友達|ともだち}", "と{一緒|いっしょ}", "に{学校|がっこう}", "へ{行|い}きます"],
         "suffix": "。",
-        "en": "I go to school together with my younger sister every day.",
-        "zhHant": "我每天和妹妹一起去學校。"
+        "en": "I go to school together with my friend every day.",
+        "zhHant": "我每天和朋友一起去學校。"
       }
     ]
   },
@@ -225,21 +225,21 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "授業は九時（　）十二時までです。",
-        "furigana": "{授業|じゅぎょう}は{九時|くじ}（　）{十二時|じゅうにじ}までです。",
+        "ja": "学校は九時（　）十二時までです。",
+        "furigana": "{学校|がっこう}は{九時|くじ}（　）{十二時|じゅうにじ}までです。",
         "options": ["に", "から", "を", "へ"],
         "answer": 1,
-        "en": "Class is from nine to twelve.",
-        "zhHant": "課從九點上到十二點。"
+        "en": "School is from nine to twelve.",
+        "zhHant": "學校從九點到十二點。"
       },
       {
         "kind": "particle",
-        "ja": "昨日は夜十時（　）勉強しました。",
-        "furigana": "{昨日|きのう}は{夜|よる}{十時|じゅうじ}（　）{勉強|べんきょう}しました。",
+        "ja": "昨日は十時（　）勉強しました。",
+        "furigana": "{昨日|きのう}は{十時|じゅうじ}（　）{勉強|べんきょう}しました。",
         "options": ["へ", "を", "が", "まで"],
         "answer": 3,
-        "en": "I studied until ten at night yesterday.",
-        "zhHant": "我昨天念書念到晚上十點。"
+        "en": "I studied until ten yesterday.",
+        "zhHant": "我昨天念書念到十點。"
       },
       {
         "kind": "particle",
@@ -253,18 +253,18 @@
     ],
     "order": [
       {
-        "prefix": "{郵便局|ゆうびんきょく}は",
+        "prefix": "{会社|かいしゃ}は",
         "pieces": ["{九時|くじ}", "から{五時|ごじ}", "まで", "です"],
         "suffix": "。",
-        "en": "The post office is open from nine to five.",
-        "zhHant": "郵局從九點開到五點。"
+        "en": "The office is open from nine to five.",
+        "zhHant": "公司從九點到五點。"
       },
       {
         "prefix": "{私|わたし}は{毎日|まいにち}、",
-        "pieces": ["うち", "から{駅|えき}", "まで{歩|ある}き", "ます"],
+        "pieces": ["うち", "から{駅|えき}", "まで{行|い}き", "ます"],
         "suffix": "。",
-        "en": "I walk from home to the station every day.",
-        "zhHant": "我每天從家裡走到車站。"
+        "en": "I go from home to the station every day.",
+        "zhHant": "我每天從家裡去到車站。"
       }
     ]
   },
@@ -317,21 +317,21 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "明日、田中さん（　）電話します。",
-        "furigana": "{明日|あした}、{田中|たなか}さん（　）{電話|でんわ}します。",
+        "ja": "明日、田中さん（　）会います。",
+        "furigana": "{明日|あした}、{田中|たなか}さん（　）{会|あ}います。",
         "options": ["を", "に", "で", "の"],
         "answer": 1,
-        "en": "I'll call Mr. Tanaka tomorrow.",
-        "zhHant": "我明天會打電話給田中先生。"
+        "en": "I'm meeting Mr. Tanaka tomorrow.",
+        "zhHant": "我明天要和田中先生見面。"
       },
       {
         "kind": "particle",
-        "ja": "私は先生（　）質問しました。",
-        "furigana": "{私|わたし}は{先生|せんせい}（　）{質問|しつもん}しました。",
+        "ja": "私は友達（　）英語を教えます。",
+        "furigana": "{私|わたし}は{友達|ともだち}（　）{英語|えいご}を{教|おし}えます。",
         "options": ["を", "で", "の", "に"],
         "answer": 3,
-        "en": "I asked the teacher a question.",
-        "zhHant": "我問了老師一個問題。"
+        "en": "I teach my friend English.",
+        "zhHant": "我教朋友英文。"
       },
       {
         "kind": "particle",
@@ -346,17 +346,17 @@
     "order": [
       {
         "prefix": "{昨日|きのう}、",
-        "pieces": ["{国|くに}", "の{母|はは}", "に{電話|でんわ}し", "ました"],
+        "pieces": ["{友達|ともだち}", "の{母|はは}", "に{会|あ}い", "ました"],
         "suffix": "。",
-        "en": "I called my mother back home yesterday.",
-        "zhHant": "我昨天打了電話給老家的媽媽。"
+        "en": "I met my friend's mother yesterday.",
+        "zhHant": "我昨天見到了朋友的媽媽。"
       },
       {
         "prefix": "{私|わたし}は",
-        "pieces": ["{妹|いもうと}", "に{英語|えいご}", "を{教|おし}え", "ます"],
+        "pieces": ["{父|ちち}", "に{日本語|にほんご}", "を{教|おし}え", "ます"],
         "suffix": "。",
-        "en": "I teach my younger sister English.",
-        "zhHant": "我教妹妹英文。"
+        "en": "I teach my father Japanese.",
+        "zhHant": "我教爸爸日文。"
       }
     ]
   },
@@ -418,12 +418,12 @@
       },
       {
         "kind": "particle",
-        "ja": "私は漢字（　）わかりません。",
-        "furigana": "{私|わたし}は{漢字|かんじ}（　）わかりません。",
+        "ja": "私は英語（　）できません。",
+        "furigana": "{私|わたし}は{英語|えいご}（　）できません。",
         "options": ["が", "を", "に", "へ"],
         "answer": 0,
-        "en": "I don't understand kanji.",
-        "zhHant": "我看不懂漢字。"
+        "en": "I can't speak English.",
+        "zhHant": "我不會說英文。"
       },
       {
         "kind": "particle",
@@ -444,11 +444,11 @@
         "zhHant": "不好意思，請問哪一班電車開往東京？"
       },
       {
-        "prefix": "{私|わたし}は",
-        "pieces": ["{日本語|にほんご}", "の{新聞|しんぶん}", "が", "わかりません"],
+        "prefix": "あ、",
+        "pieces": ["{電車|でんしゃ}", "が", "{来|き}", "ました"],
         "suffix": "。",
-        "en": "I can't understand Japanese newspapers.",
-        "zhHant": "我看不懂日文報紙。"
+        "en": "Oh, the train has come.",
+        "zhHant": "啊，電車來了。"
       }
     ]
   },
@@ -510,37 +510,37 @@
       },
       {
         "kind": "particle",
-        "ja": "A「その店は今日、休みです（　）。」B「えっ、そうですか。」",
-        "furigana": "A「その{店|みせ}は{今日|きょう}、{休|やす}みです（　）。」B「えっ、そうですか。」",
+        "ja": "A「明日は日曜日です（　）。」B「えっ、そうですか。」",
+        "furigana": "A「{明日|あした}は{日曜日|にちようび}です（　）。」B「えっ、そうですか。」",
         "options": ["よ", "ね", "を", "に"],
         "answer": 0,
-        "en": "A: That shop is closed today, you know. B: Oh, really?",
-        "zhHant": "A：那家店今天沒開喔。B：咦，是嗎？"
+        "en": "A: Tomorrow is Sunday, you know. B: Oh, really?",
+        "zhHant": "A：明天是星期日喔。B：咦，是嗎？"
       },
       {
         "kind": "particle",
-        "ja": "A「今日も雪ですね。」B「ええ、そうです（　）。」",
-        "furigana": "A「{今日|きょう}も{雪|ゆき}ですね。」B「ええ、そうです（　）。」",
+        "ja": "A「今日も雨ですね。」B「ええ、そうです（　）。」",
+        "furigana": "A「{今日|きょう}も{雨|あめ}ですね。」B「ええ、そうです（　）。」",
         "options": ["か", "ね", "を", "に"],
         "answer": 1,
-        "en": "A: It's snowing again today, isn't it? B: Yes, it is, isn't it.",
-        "zhHant": "A：今天也下雪呢。B：是啊，真的呢。"
+        "en": "A: It's raining again today, isn't it? B: Yes, it is, isn't it.",
+        "zhHant": "A：今天也下雨呢。B：對啊，真的呢。"
       }
     ],
     "order": [
       {
         "prefix": "{明日|あした}の",
-        "pieces": ["テストは", "{九時|くじ}", "から", "ですね"],
+        "pieces": ["{旅行|りょこう}は", "{九時|くじ}", "から", "ですね"],
         "suffix": "。",
-        "en": "Tomorrow's test starts at nine, right?",
-        "zhHant": "明天的考試是九點開始對吧？"
+        "en": "Tomorrow's trip starts at nine, right?",
+        "zhHant": "明天的旅行從九點開始，對吧？"
       },
       {
         "prefix": "{先生|せんせい}は{今|いま}、",
-        "pieces": ["{二階|にかい}", "の{教室|きょうしつ}", "にいます", "よ"],
+        "pieces": ["{学校|がっこう}", "の{中|なか}", "にいます", "よ"],
         "suffix": "。",
-        "en": "The teacher is in the classroom on the second floor now, you know.",
-        "zhHant": "老師現在在二樓的教室喔。"
+        "en": "The teacher is in the school now, you know.",
+        "zhHant": "老師現在在學校裡喔。"
       }
     ]
   }

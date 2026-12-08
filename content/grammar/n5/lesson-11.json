@@ -45,12 +45,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "もう遅いです（　）、帰りましょう。",
-        "furigana": "もう{遅|おそ}いです（　）、{帰|かえ}りましょう。",
+        "ja": "もう夜です（　）、帰りましょう。",
+        "furigana": "もう{夜|よる}です（　）、{帰|かえ}りましょう。",
         "options": ["まで", "から", "より", "だけ"],
         "answer": 1,
-        "en": "It's already late, so let's go home.",
-        "zhHant": "已經很晚了，我們回去吧。"
+        "en": "It's already night, so let's go home.",
+        "zhHant": "已經晚上了，我們回去吧。"
       },
       {
         "kind": "form",
@@ -145,12 +145,12 @@
       },
       {
         "kind": "particle",
-        "ja": "バスが来なかった（　）、歩いて来ました。",
-        "furigana": "バスが{来|こ}なかった（　）、{歩|ある}いて{来|き}ました。",
+        "ja": "バスが来なかった（　）、タクシーで来ました。",
+        "furigana": "バスが{来|こ}なかった（　）、タクシーで{来|き}ました。",
         "options": ["まで", "ので", "より", "と"],
         "answer": 1,
-        "en": "The bus didn't come, so I walked here.",
-        "zhHant": "因為公車沒來，所以我是走路來的。"
+        "en": "The bus didn't come, so I came by taxi.",
+        "zhHant": "因為公車沒來，所以我搭計程車來了。"
       }
     ],
     "order": [
@@ -209,12 +209,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "兄は背が高いです（　）、私は低いです。",
-        "furigana": "{兄|あに}は{背|せ}が{高|たか}いです（　）、{私|わたし}は{低|ひく}いです。",
+        "ja": "兄は背が高いです（　）、私は小さいです。",
+        "furigana": "{兄|あに}は{背|せ}が{高|たか}いです（　）、{私|わたし}は{小|ちい}さいです。",
         "options": ["から", "が", "ので", "まで"],
         "answer": 1,
         "en": "My older brother is tall, but I am short.",
-        "zhHant": "哥哥個子很高，但是我很矮。"
+        "zhHant": "哥哥個子很高，但是我個子很小。"
       },
       {
         "kind": "particle",
@@ -227,12 +227,12 @@
       },
       {
         "kind": "form",
-        "ja": "この辞書は（　）が、とても便利です。",
-        "furigana": "この{辞書|じしょ}は（　）が、とても{便利|べんり}です。",
+        "ja": "この辞書は（　）が、とてもいいです。",
+        "furigana": "この{辞書|じしょ}は（　）が、とてもいいです。",
         "options": ["{高|たか}くて", "{高|たか}いだ", "{高|たか}いです", "{高|たか}いな"],
         "answer": 2,
-        "en": "This dictionary is expensive, but it's very useful.",
-        "zhHant": "這本字典很貴，但是非常方便。"
+        "en": "This dictionary is expensive, but it's very good.",
+        "zhHant": "這本字典很貴，但是非常好用。"
       }
     ],
     "order": [
@@ -300,12 +300,12 @@
       },
       {
         "kind": "form",
-        "ja": "このかばんは（　）けど、とても丈夫です。",
-        "furigana": "このかばんは（　）けど、とても{丈夫|じょうぶ}です。",
+        "ja": "この時計は（　）けど、とてもいいです。",
+        "furigana": "この{時計|とけい}は（　）けど、とてもいいです。",
         "options": ["{安|やす}いだ", "{安|やす}くて", "{安|やす}いな", "{安|やす}い"],
         "answer": 3,
-        "en": "This bag is cheap, but it's very sturdy.",
-        "zhHant": "這個包包很便宜，但是非常耐用。"
+        "en": "This watch is cheap, but it's very good.",
+        "zhHant": "這支手錶很便宜，但是非常好。"
       },
       {
         "kind": "particle",
@@ -455,30 +455,30 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この公園は広いです。（　）、静かです。",
-        "furigana": "この{公園|こうえん}は{広|ひろ}いです。（　）、{静|しず}かです。",
+        "ja": "この部屋は大きいです。（　）、きれいです。",
+        "furigana": "この{部屋|へや}は{大|おお}きいです。（　）、きれいです。",
         "options": ["そして", "と", "や", "も"],
         "answer": 0,
-        "en": "This park is large. And it's quiet.",
-        "zhHant": "這座公園很大，而且很安靜。"
+        "en": "This room is big. And it's pretty.",
+        "zhHant": "這個房間很大。而且很漂亮。"
       },
       {
         "kind": "form",
-        "ja": "うちへ帰って、シャワーを浴びました。（　）、晩ご飯を作りました。",
-        "furigana": "うちへ{帰|かえ}って、シャワーを{浴|あ}びました。（　）、{晩|ばん}ご{飯|はん}を{作|つく}りました。",
+        "ja": "うちへ帰って、お風呂に入りました。（　）、晩ご飯を作りました。",
+        "furigana": "うちへ{帰|かえ}って、お{風呂|ふろ}に{入|はい}りました。（　）、{晩|ばん}ご{飯|はん}を{作|つく}りました。",
         "options": ["てから", "から", "それから", "まで"],
         "answer": 2,
-        "en": "I went home and took a shower. Then I made dinner.",
-        "zhHant": "我回到家沖了澡，然後做了晚餐。"
+        "en": "I went home and took a bath. Then I made dinner.",
+        "zhHant": "我回到家洗了澡。然後做了晚餐。"
       }
     ],
     "order": [
       {
         "prefix": "コーヒーを{二|ふた}つください。それから、",
-        "pieces": ["{冷|つめ}たい", "{牛乳|ぎゅうにゅう}", "も", "お{願|ねが}い"],
-        "suffix": "します。",
-        "en": "Two coffees, please. And a cold milk too, please.",
-        "zhHant": "請給我兩杯咖啡。另外也請給我冰牛奶。"
+        "pieces": ["{牛乳|ぎゅうにゅう}", "も", "お{願|ねが}い", "し"],
+        "suffix": "ます。",
+        "en": "Two coffees, please. And milk too, please.",
+        "zhHant": "請給我兩杯咖啡。另外也請給我牛奶。"
       }
     ]
   }

@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "（　）時計は父のです。",
-        "furigana": "（　）{時計|とけい}は{父|ちち}のです。",
+        "ja": "（　）本は父のです。",
+        "furigana": "（　）{本|ほん}は{父|ちち}のです。",
         "options": ["それ", "その", "そこ", "そちら"],
         "answer": 1,
-        "en": "That watch is my father's.",
-        "zhHant": "那支手錶是我爸爸的。"
+        "en": "That book is my father's.",
+        "zhHant": "那本書是我爸爸的。"
       },
       {
         "kind": "form",
@@ -68,10 +68,10 @@
         "kind": "form",
         "ja": "（　）は私のです。",
         "furigana": "（　）は{私|わたし}のです。",
-        "options": ["この{傘|かさ}", "これ{傘|かさ}", "このの{傘|かさ}", "これは{傘|かさ}"],
+        "options": ["この{本|ほん}", "これ{本|ほん}", "このの{本|ほん}", "これは{本|ほん}"],
         "answer": 0,
-        "en": "This umbrella is mine.",
-        "zhHant": "這把雨傘是我的。"
+        "en": "This book is mine.",
+        "zhHant": "這本書是我的。"
       }
     ],
     "order": [
@@ -84,10 +84,10 @@
       },
       {
         "prefix": "",
-        "pieces": ["その", "{傘|かさ}は", "{私|わたし}の", "じゃ"],
+        "pieces": ["その", "{本|ほん}は", "{私|わたし}の", "じゃ"],
         "suffix": "ありません。",
-        "en": "That umbrella is not mine.",
-        "zhHant": "那把雨傘不是我的。"
+        "en": "That book is not mine.",
+        "zhHant": "那本書不是我的。"
       }
     ]
   },
@@ -149,21 +149,21 @@
       },
       {
         "kind": "form",
-        "ja": "「あそこは何ですか。」「（　）は銀行です。」",
-        "furigana": "「あそこは{何|なん}ですか。」「（　）は{銀行|ぎんこう}です。」",
+        "ja": "「あそこは何ですか。」「（　）はホテルです。」",
+        "furigana": "「あそこは{何|なん}ですか。」「（　）はホテルです。」",
         "options": ["ここ", "そこ", "あそこ", "どこ"],
         "answer": 2,
-        "en": "\"What is that place over there?\" \"That is a bank.\"",
-        "zhHant": "『那裡是什麼地方？』『那裡是銀行。』"
+        "en": "\"What is that place over there?\" \"That is a hotel.\"",
+        "zhHant": "『那裡是什麼地方？』『那裡是飯店。』"
       },
       {
         "kind": "form",
-        "ja": "（　）は図書館じゃありません。",
-        "furigana": "（　）は{図書館|としょかん}じゃありません。",
+        "ja": "（　）は学校じゃありません。",
+        "furigana": "（　）は{学校|がっこう}じゃありません。",
         "options": ["ここ", "この", "その", "あの"],
         "answer": 0,
-        "en": "This is not the library.",
-        "zhHant": "這裡不是圖書館。"
+        "en": "This is not a school.",
+        "zhHant": "這裡不是學校。"
       }
     ],
     "order": [
@@ -229,21 +229,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "公園に子供が（　）。",
-        "furigana": "{公園|こうえん}に{子供|こども}が（　）。",
+        "ja": "学校に子供が（　）。",
+        "furigana": "{学校|がっこう}に{子供|こども}が（　）。",
         "options": ["あります", "です", "います", "ます"],
         "answer": 2,
-        "en": "There are children in the park.",
-        "zhHant": "公園裡有小孩。"
+        "en": "There are children at the school.",
+        "zhHant": "學校裡有小孩。"
       },
       {
         "kind": "form",
-        "ja": "かばんの中に財布が（　）。",
-        "furigana": "かばんの{中|なか}に{財布|さいふ}が（　）。",
+        "ja": "家の中に花が（　）。",
+        "furigana": "{家|いえ}の{中|なか}に{花|はな}が（　）。",
         "options": ["あります", "います", "です", "ます"],
         "answer": 0,
-        "en": "There is a wallet in the bag.",
-        "zhHant": "包包裡有錢包。"
+        "en": "There is a flower in the house.",
+        "zhHant": "家裡有花。"
       },
       {
         "kind": "particle",
@@ -257,18 +257,18 @@
     ],
     "order": [
       {
-        "prefix": "{駅|えき}の",
-        "pieces": ["{近|ちか}く", "に{銀行|ぎんこう}", "が", "あります"],
+        "prefix": "ビルの",
+        "pieces": ["{中|なか}", "にレストラン", "が", "あります"],
         "suffix": "か。",
-        "en": "Is there a bank near the station?",
-        "zhHant": "車站附近有銀行嗎？"
+        "en": "Is there a restaurant in the building?",
+        "zhHant": "大樓裡有餐廳嗎？"
       },
       {
         "prefix": "",
-        "pieces": ["あそこに", "{男|おとこ}の", "{人|ひと}", "がいます"],
+        "pieces": ["あそこに", "{私|わたし}の", "{友達|ともだち}", "がいます"],
         "suffix": "。",
-        "en": "There is a man over there.",
-        "zhHant": "那邊有一個男人。"
+        "en": "My friend is over there.",
+        "zhHant": "我的朋友在那裡。"
       }
     ]
   },
@@ -318,21 +318,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "山田さんは今、図書館に（　）。",
-        "furigana": "{山田|やまだ}さんは{今|いま}、{図書館|としょかん}に（　）。",
+        "ja": "山田さんは学校に（　）。",
+        "furigana": "{山田|やまだ}さんは{学校|がっこう}に（　）。",
         "options": ["あります", "います", "です", "ます"],
         "answer": 1,
-        "en": "Ms. Yamada is in the library now.",
-        "zhHant": "山田小姐現在在圖書館。"
+        "en": "Ms. Yamada is at school.",
+        "zhHant": "山田小姐在學校。"
       },
       {
         "kind": "particle",
-        "ja": "犬は庭（　）います。",
-        "furigana": "{犬|いぬ}は{庭|にわ}（　）います。",
+        "ja": "母は部屋（　）います。",
+        "furigana": "{母|はは}は{部屋|へや}（　）います。",
         "options": ["で", "を", "に", "が"],
         "answer": 2,
-        "en": "The dog is in the garden.",
-        "zhHant": "狗在院子裡。"
+        "en": "My mother is in the room.",
+        "zhHant": "我媽媽在房間裡。"
       },
       {
         "kind": "form",
@@ -347,17 +347,17 @@
     "order": [
       {
         "prefix": "",
-        "pieces": ["{銀行|ぎんこう}は", "{駅|えき}", "の{前|まえ}", "にあります"],
+        "pieces": ["{本|ほん}は", "{部屋|へや}", "の{中|なか}", "にあります"],
         "suffix": "。",
-        "en": "The bank is in front of the station.",
-        "zhHant": "銀行在車站前面。"
+        "en": "The book is in the room.",
+        "zhHant": "書在房間裡。"
       },
       {
         "prefix": "",
-        "pieces": ["{犬|いぬ}は", "テーブル", "の{下|した}", "にいます"],
+        "pieces": ["{子供|こども}は", "{家|いえ}", "の{中|なか}", "にいます"],
         "suffix": "。",
-        "en": "The dog is under the table.",
-        "zhHant": "狗在桌子底下。"
+        "en": "The child is in the house.",
+        "zhHant": "小孩在家裡。"
       }
     ]
   },
@@ -407,35 +407,30 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "かばんの中に本（　）ノートがあります。",
-        "furigana": "かばんの{中|なか}に{本|ほん}（　）ノートがあります。",
+        "ja": "部屋の中に本（　）服があります。",
+        "furigana": "{部屋|へや}の{中|なか}に{本|ほん}（　）{服|ふく}があります。",
         "options": ["を", "へ", "が", "と"],
         "answer": 3,
-        "en": "There are a book and a notebook in the bag.",
-        "zhHant": "包包裡有書和筆記本。"
+        "en": "There are a book and clothes in the room.",
+        "zhHant": "房間裡有書和衣服。"
       },
       {
         "kind": "form",
-        "ja": "朝ご飯はパン（　）です。",
-        "furigana": "{朝|あさ}ご{飯|はん}はパン（　）です。",
-        "options": [
-          "{卵|たまご}と{牛乳|ぎゅうにゅう}と",
-          "と{卵|たまご}と{牛乳|ぎゅうにゅう}",
-          "と{卵|たまご}{牛乳|ぎゅうにゅう}と",
-          "{卵|たまご}{牛乳|ぎゅうにゅう}"
-        ],
+        "ja": "昼ご飯はパン（　）です。",
+        "furigana": "{昼|ひる}ご{飯|はん}はパン（　）です。",
+        "options": ["{肉|にく}と{野菜|やさい}と", "と{肉|にく}と{野菜|やさい}", "と{肉|にく}{野菜|やさい}と", "{肉|にく}{野菜|やさい}"],
         "answer": 1,
-        "en": "Breakfast is bread, eggs and milk.",
-        "zhHant": "早餐是麵包、雞蛋和牛奶。"
+        "en": "Lunch is bread, meat and vegetables.",
+        "zhHant": "午餐是麵包、肉和蔬菜。"
       }
     ],
     "order": [
       {
         "prefix": "",
-        "pieces": ["{庭|にわ}に", "{犬|いぬ}", "と{猫|ねこ}", "がいます"],
+        "pieces": ["{部屋|へや}に", "{先生|せんせい}", "と{学生|がくせい}", "がいます"],
         "suffix": "。",
-        "en": "There are a dog and a cat in the garden.",
-        "zhHant": "院子裡有狗和貓。"
+        "en": "There are a teacher and a student in the room.",
+        "zhHant": "房間裡有老師和學生。"
       },
       {
         "prefix": "",
@@ -492,51 +487,46 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "机の上に本（　）ペンなどがあります。",
-        "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}（　）ペンなどがあります。",
+        "ja": "ここに本（　）花などがあります。",
+        "furigana": "ここに{本|ほん}（　）{花|はな}などがあります。",
         "options": ["を", "や", "が", "へ"],
         "answer": 1,
-        "en": "There are books, pens and so on on the desk.",
-        "zhHant": "桌上有書、筆等等。"
+        "en": "There are books, flowers and so on here.",
+        "zhHant": "這裡有書和花等等。"
       },
       {
         "kind": "particle",
-        "ja": "かばんの中に財布や鍵（　）があります。",
-        "furigana": "かばんの{中|なか}に{財布|さいふ}や{鍵|かぎ}（　）があります。",
+        "ja": "家の中にテレビや本（　）があります。",
+        "furigana": "{家|いえ}の{中|なか}にテレビや{本|ほん}（　）があります。",
         "options": ["も", "を", "など", "や"],
         "answer": 2,
-        "en": "There are a wallet, keys and so on in the bag.",
-        "zhHant": "包包裡有錢包、鑰匙等等。"
+        "en": "There are a TV, books and so on in the house.",
+        "zhHant": "家裡有電視和書等等。"
       },
       {
         "kind": "form",
-        "ja": "デパートに（　）があります。",
-        "furigana": "デパートに（　）があります。",
-        "options": [
-          "{服|ふく}など{靴|くつ}や",
-          "など{服|ふく}や{靴|くつ}",
-          "{服|ふく}や{靴|くつ}やなど",
-          "{服|ふく}や{靴|くつ}など"
-        ],
+        "ja": "学校に（　）があります。",
+        "furigana": "{学校|がっこう}に（　）があります。",
+        "options": ["{本|ほん}などテレビや", "など{本|ほん}やテレビ", "{本|ほん}やテレビやなど", "{本|ほん}やテレビなど"],
         "answer": 3,
-        "en": "The department store has clothes, shoes and so on.",
-        "zhHant": "百貨公司裡有衣服、鞋子等等。"
+        "en": "The school has books, TVs and so on.",
+        "zhHant": "學校裡有書和電視等等。"
       }
     ],
     "order": [
       {
-        "prefix": "{机|つくえ}の{上|うえ}に",
-        "pieces": ["{鉛筆|えんぴつ}や", "ノート", "など", "があります"],
+        "prefix": "{部屋|へや}の{中|なか}に",
+        "pieces": ["{本|ほん}や", "{服|ふく}", "など", "があります"],
         "suffix": "。",
-        "en": "There are pencils, notebooks and so on on the desk.",
-        "zhHant": "桌上有鉛筆、筆記本等等。"
+        "en": "There are books, clothes and so on in the room.",
+        "zhHant": "房間裡有書和衣服等等。"
       },
       {
-        "prefix": "この{店|みせ}に",
+        "prefix": "このレストランに",
         "pieces": ["{肉|にく}や", "{魚|さかな}", "が", "あります"],
         "suffix": "か。",
-        "en": "Does this shop have meat, fish and the like?",
-        "zhHant": "這家店有肉、魚之類的東西嗎？"
+        "en": "Does this restaurant have meat, fish and the like?",
+        "zhHant": "這家餐廳有肉和魚之類的嗎？"
       }
     ]
   }

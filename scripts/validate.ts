@@ -42,6 +42,7 @@ import {
   type FullTokenizer,
   type LevelData,
 } from './lib/taught.ts'
+import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   AheadFileSchema,
@@ -365,6 +366,9 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
   const findings = audit(taughtLevels, new FormDetector(tokenizer as unknown as FullTokenizer, vocabWords()))
   const ahead = existsSync(AHEAD_FILE) ? readJson<AheadContent>(AHEAD_FILE) : {}
   problems.push(...taughtProblems(findings, ahead))
+  // Questions and exercises use only words and kanji that earlier steps have taught (scripts/lib/taughtWords.ts).
+  const baseline = existsSync(WORD_BASELINE_FILE) ? readJson<WordBaseline>(WORD_BASELINE_FILE) : {}
+  problems.push(...wordProblems(wordAudit(taughtLevels, tokenizer as unknown as FullTokenizer), baseline))
   const aheadFile = join(DATA, 'ahead.json')
   if (!existsSync(aheadFile)) problems.push('ahead.json is missing (run npm run data:merge)')
   else {

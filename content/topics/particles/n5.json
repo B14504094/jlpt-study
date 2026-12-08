@@ -175,10 +175,10 @@
       "quiz": [
         {
           "id": "n5-q-particles-05",
-          "ja": "どれ（　）{田中|たなか}さんのかばんですか。",
+          "ja": "どれ（　）{田中|たなか}さんの{辞書|じしょ}ですか。",
           "options": ["が", "は", "を", "の"],
           "answer": 0,
-          "translation": { "en": "Which one is Tanaka-san's bag?", "zhHant": "哪一個是田中先生的包包？" },
+          "translation": { "en": "Which one is Tanaka-san's dictionary?", "zhHant": "哪一本是田中先生的辭典？" },
           "explain": {
             "en": "どれ is a question word and the subject, so it takes が. A question word is never followed by は.",
             "zhHant": "「どれ」是疑問詞，又是主語，所以用「が」。疑問詞後面不能接「は」。"
@@ -234,24 +234,24 @@
       "quiz": [
         {
           "id": "n5-q-particles-07",
-          "ja": "{毎晩|まいばん}、{犬|いぬ}と{公園|こうえん}（　）{散歩|さんぽ}します。",
+          "ja": "{毎朝|まいあさ}、{七時|しちじ}に{家|いえ}（　）{出|で}ます。",
           "options": ["を", "に", "が", "へ"],
           "answer": 0,
-          "translation": { "en": "Every evening I take a walk in the park with my dog.", "zhHant": "我每天晚上帶狗在公園散步。" },
+          "translation": { "en": "Every morning I leave home at seven.", "zhHant": "我每天早上七點出門。" },
           "explain": {
-            "en": "With {散歩|さんぽ}します, を marks the area you walk around. に and へ would need a verb of going, such as {散歩|さんぽ}に{行|い}きます. ({公園|こうえん}で{散歩|さんぽ}します is also heard.)",
-            "zhHant": "「{散歩|さんぽ}します」用「を」表示散步的範圍。「に」和「へ」要配合『去』的動詞，例如「{散歩|さんぽ}に{行|い}きます」。（也有人說「{公園|こうえん}で{散歩|さんぽ}します」。）"
+            "en": "{出|で}ます takes を for the place you leave. に and へ mark where you are going, and が would make {家|いえ} the subject.",
+            "zhHant": "「{出|で}ます」用「を」表示離開的地方。「に」和「へ」表示前往的目的地，「が」則會讓「{家|いえ}」變成主語。"
           }
         },
         {
           "id": "n5-q-particles-08",
-          "ja": "{駅|えき}でタクシー（　）{降|お}りました。",
-          "options": ["を", "に", "で", "が"],
+          "ja": "{駅|えき}で{電車|でんしゃ}（　）{乗|の}りました。",
+          "options": ["に", "を", "で", "が"],
           "answer": 0,
-          "translation": { "en": "I got out of the taxi at the station.", "zhHant": "我在車站下了計程車。" },
+          "translation": { "en": "I got on the train at the station.", "zhHant": "我在車站上了電車。" },
           "explain": {
-            "en": "{降|お}ります takes を for the vehicle you get off. に goes with the opposite verb, {乗|の}ります: タクシーに{乗|の}ります.",
-            "zhHant": "「{降|お}ります」用「を」表示下來的交通工具。「に」是和相反的動詞「{乗|の}ります」一起用：「タクシーに{乗|の}ります」。"
+            "en": "{乗|の}ります takes に for the vehicle you get on. を is for a place you leave or pass through, such as {家|いえ}を{出|で}ます.",
+            "zhHant": "「{乗|の}ります」用「に」表示搭乘的交通工具。「を」用在離開或經過的地方，例如「{家|いえ}を{出|で}ます」。"
           }
         }
       ]
@@ -307,7 +307,7 @@
         },
         {
           "id": "n5-q-particles-10",
-          "ja": "{私|わたし}は{友達|ともだち}（　）{電話|でんわ}をかけました。",
+          "ja": "{私|わたし}は{友達|ともだち}（　）{電話|でんわ}をしました。",
           "options": ["に", "を", "で", "が"],
           "answer": 0,
           "translation": { "en": "I called my friend.", "zhHant": "我打了電話給朋友。" },
@@ -358,8 +358,8 @@
           "ask": { "en": "In which sentence can に be replaced with へ?", "zhHant": "哪一句的「に」可以換成「へ」？" },
           "options": [
             "{来年|らいねん}、{外国|がいこく}に{行|い}きます。",
-            "{机|つくえ}の{下|した}に{猫|ねこ}がいます。",
-            "{毎晩|まいばん}{十時|じゅうじ}に{寝|ね}ます。",
+            "{家|いえ}の{中|なか}に{猫|ねこ}がいます。",
+            "{毎朝|まいあさ}{六時|ろくじ}に{起|お}きます。",
             "{友達|ともだち}に{手紙|てがみ}を{書|か}きます。"
           ],
           "answer": 0,
@@ -408,10 +408,10 @@
       "quiz": [
         {
           "id": "n5-q-particles-12",
-          "ja": "{毎朝|まいあさ}、{地下鉄|ちかてつ}（　）{会社|かいしゃ}に{行|い}きます。",
+          "ja": "{毎朝|まいあさ}、{電車|でんしゃ}（　）{会社|かいしゃ}に{行|い}きます。",
           "options": ["で", "に", "を", "と"],
           "answer": 0,
-          "translation": { "en": "Every morning I go to work by subway.", "zhHant": "我每天早上搭捷運去公司。" },
+          "translation": { "en": "Every morning I go to work by train.", "zhHant": "我每天早上搭電車去公司。" },
           "explain": {
             "en": "The way you travel takes で. に is already marking the destination, {会社|かいしゃ}に.",
             "zhHant": "搭乘的交通工具用「で」表示。目的地已經用「{会社|かいしゃ}に」表示了。"
@@ -420,17 +420,17 @@
         {
           "id": "n5-q-particles-13",
           "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
-          "ja": "{全部|ぜんぶ}で{二千円|にせんえん}です。",
+          "ja": "{二人|ふたり}で{二千円|にせんえん}です。",
           "options": [
-            { "en": "It's 2,000 yen altogether.", "zhHant": "全部一共兩千日圓。" },
-            { "en": "Each one is 2,000 yen.", "zhHant": "每一個都是兩千日圓。" },
-            { "en": "It's 2,000 yen at the shop.", "zhHant": "在店裡是兩千日圓。" },
-            { "en": "Only one part costs 2,000 yen.", "zhHant": "只有其中一部分是兩千日圓。" }
+            { "en": "It's 2,000 yen for the two of us together.", "zhHant": "兩個人一共兩千日圓。" },
+            { "en": "Each person pays 2,000 yen.", "zhHant": "每個人各付兩千日圓。" },
+            { "en": "It's 2,000 yen at the restaurant.", "zhHant": "在餐廳是兩千日圓。" },
+            { "en": "Only one of them pays 2,000 yen.", "zhHant": "只有其中一個人付兩千日圓。" }
           ],
           "answer": 0,
           "explain": {
-            "en": "{全部|ぜんぶ}で adds everything up into one total. \"2,000 yen each\" would be {一|ひと}つ{二千円|にせんえん}です.",
-            "zhHant": "「{全部|ぜんぶ}で」是把所有東西加起來算總數。『每一個』要說「{一|ひと}つ{二千円|にせんえん}です」。"
+            "en": "{二人|ふたり}で adds the people up into one total. \"2,000 yen each\" would be {一人|ひとり}{二千円|にせんえん}です.",
+            "zhHant": "「{二人|ふたり}で」是把人數加起來算總數。『每個人』要說「{一人|ひとり}{二千円|にせんえん}です」。"
           }
         }
       ]
@@ -482,10 +482,10 @@
         },
         {
           "id": "n5-q-particles-15",
-          "ja": "いつもあの{喫茶店|きっさてん}（　）コーヒーを{飲|の}みます。",
+          "ja": "いつもあの{店|みせ}（　）コーヒーを{飲|の}みます。",
           "options": ["で", "に", "を", "が"],
           "answer": 0,
-          "translation": { "en": "I always have coffee at that café.", "zhHant": "我總是在那家咖啡廳喝咖啡。" },
+          "translation": { "en": "I always have coffee at that shop.", "zhHant": "我總是在那家店喝咖啡。" },
           "explain": {
             "en": "Drinking is an action, so the place where it happens takes で. に would only fit a verb of being there or of going there.",
             "zhHant": "喝咖啡是動作，所以動作的地點用「で」。「に」只能配合表示存在或前往的動詞。"
@@ -495,15 +495,15 @@
           "id": "n5-q-particles-16",
           "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
           "options": [
-            "{私|わたし}は{図書館|としょかん}で{勉強|べんきょう}します。",
-            "{私|わたし}は{図書館|としょかん}に{勉強|べんきょう}します。",
-            "{子供|こども}は{公園|こうえん}に{遊|あそ}びます。",
-            "{明日|あした}、{私|わたし}の{家|いえ}にパーティーがあります。"
+            "{私|わたし}は{学校|がっこう}で{勉強|べんきょう}します。",
+            "{私|わたし}は{学校|がっこう}に{勉強|べんきょう}します。",
+            "{子供|こども}は{部屋|へや}にテレビを{見|み}ます。",
+            "{昨日|きのう}、{友達|ともだち}の{家|いえ}に{宿題|しゅくだい}をしました。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Studying is an action, so {図書館|としょかん}で. Playing is an action too, so the park takes で, not に, and so does the place of a party, which is an event.",
-            "zhHant": "念書是動作，所以說「{図書館|としょかん}で」。玩也是動作，公園後面要用「で」，不是「に」；派對是活動，地點也要用「で」。"
+            "en": "Studying is an action, so {学校|がっこう}で. Watching TV is an action too, so the room takes で, not に, and so does the place where you do homework.",
+            "zhHant": "念書是動作，所以說「{学校|がっこう}で」。看電視也是動作，房間後面要用「で」，不是「に」；寫作業的地方也要用「で」。"
           }
         }
       ]
@@ -540,11 +540,11 @@
         {
           "id": "n5-q-particles-17",
           "ask": { "en": "What does this sentence tell you?", "zhHant": "從這句話可以知道什麼？" },
-          "ja": "かばんの{中|なか}に{財布|さいふ}や{鍵|かぎ}があります。",
+          "ja": "{部屋|へや}の{中|なか}に{犬|いぬ}や{猫|ねこ}がいます。",
           "options": [
-            { "en": "The bag holds a wallet, keys and other things too.", "zhHant": "包包裡有錢包、鑰匙，還有其他東西。" },
-            { "en": "The bag holds only a wallet and keys.", "zhHant": "包包裡只有錢包和鑰匙。" },
-            { "en": "The bag holds either a wallet or keys.", "zhHant": "包包裡有錢包或鑰匙其中一樣。" }
+            { "en": "The room has a dog, a cat and other animals too.", "zhHant": "房間裡有狗、貓，還有其他動物。" },
+            { "en": "The room has only a dog and a cat.", "zhHant": "房間裡只有狗和貓。" },
+            { "en": "The room has either a dog or a cat.", "zhHant": "房間裡有狗或貓其中一種。" }
           ],
           "answer": 0,
           "explain": {
@@ -597,15 +597,15 @@
         {
           "id": "n5-q-particles-19",
           "ask": {
-            "en": "Fill the blank so that the second sentence means \"My father is a doctor too\".",
-            "zhHant": "請填空，讓第二句的意思是『我爸爸也是醫生』。"
+            "en": "Fill the blank so that the second sentence means \"My father is a teacher too\".",
+            "zhHant": "請填空，讓第二句的意思是『我爸爸也是老師』。"
           },
-          "ja": "{兄|あに}は{医者|いしゃ}です。{父|ちち}（　）{医者|いしゃ}です。",
+          "ja": "{母|はは}は{先生|せんせい}です。{父|ちち}（　）{先生|せんせい}です。",
           "options": ["も", "は", "を", "に"],
           "answer": 0,
           "explain": {
-            "en": "も replaces は and adds \"too\". With は the sentence would only say \"my father is a doctor\", or set him against your brother.",
-            "zhHant": "「も」取代「は」，加上『也』的意思。用「は」的話，只是說『我爸爸是醫生』，或是拿爸爸和哥哥做對比。"
+            "en": "も replaces は and adds \"too\". With は the sentence would only say \"my father is a teacher\", or set him against your mother.",
+            "zhHant": "「も」取代「は」，加上『也』的意思。用「は」的話，只是說『我爸爸是老師』，或是拿爸爸和媽媽做對比。"
           }
         },
         {
@@ -686,10 +686,10 @@
       "quiz": [
         {
           "id": "n5-q-particles-22",
-          "ja": "{夏休|なつやす}みは{七月|しちがつ}から{八月|はちがつ}（　）です。",
+          "ja": "{仕事|しごと}は{月曜日|げつようび}から{金曜日|きんようび}（　）です。",
           "options": ["まで", "から", "に", "で"],
           "answer": 0,
-          "translation": { "en": "The summer holidays are from July to August.", "zhHant": "暑假是從七月到八月。" },
+          "translation": { "en": "Work is from Monday to Friday.", "zhHant": "工作是從星期一到星期五。" },
           "explain": {
             "en": "から gives the start and まで the end. まで can be followed directly by です; に and で cannot.",
             "zhHant": "「から」表示開始，「まで」表示結束。「まで」後面可以直接接「です」，「に」和「で」不行。"
@@ -743,15 +743,15 @@
           "id": "n5-q-particles-23",
           "ask": { "en": "In which sentence does から mean \"because\"?", "zhHant": "哪一句的「から」是『因為』的意思？" },
           "options": [
-            "{忙|いそが}しいですから、{行|い}きません。",
+            "{寒|さむ}いですから、{行|い}きません。",
             "{駅|えき}からバスに{乗|の}ります。",
-            "{授業|じゅぎょう}は{九時|くじ}からです。",
+            "{学校|がっこう}は{九時|くじ}からです。",
             "{父|ちち}から{電話|でんわ}がありました。"
           ],
           "answer": 0,
           "explain": {
-            "en": "から after a sentence ({忙|いそが}しいです) gives a reason. After a noun ({駅|えき}, {九時|くじ}, {父|ちち}) it means \"from\".",
-            "zhHant": "接在句子（「{忙|いそが}しいです」）後面的「から」表示原因。接在名詞（「{駅|えき}」「{九時|くじ}」「{父|ちち}」）後面時，意思是『從』。"
+            "en": "から after a sentence ({寒|さむ}いです) gives a reason. After a noun ({駅|えき}, {九時|くじ}, {父|ちち}) it means \"from\".",
+            "zhHant": "接在句子（「{寒|さむ}いです」）後面的「から」表示原因。接在名詞（「{駅|えき}」「{九時|くじ}」「{父|ちち}」）後面時，意思是『從』。"
           }
         },
         {
@@ -838,13 +838,21 @@
       "quiz": [
         {
           "id": "n5-q-particles-26",
-          "ja": "{東京|とうきょう}は{京都|きょうと}（　）{大|おお}きいです。",
-          "options": ["より", "から", "と", "で"],
+          "options": [
+            "{東京|とうきょう}は{京都|きょうと}より{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}から{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}と{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}で{大|おお}きいです。"
+          ],
           "answer": 0,
-          "translation": { "en": "Tokyo is bigger than Kyoto.", "zhHant": "東京比京都大。" },
+          
           "explain": {
             "en": "より marks what Tokyo is compared with, like \"than\". から is a starting point, and と would need a question such as どちらが…ですか.",
             "zhHant": "「より」表示和東京比較的對象，相當於『比』。「から」表示起點；「と」要用在「どちらが…ですか」這類問句裡。"
+          },
+          "ask": {
+            "en": "Which sentence says \"Tokyo is bigger than Kyoto\"?",
+            "zhHant": "哪一句是『東京比京都大』的意思？"
           }
         },
         {

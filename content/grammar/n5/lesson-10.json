@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "妹は日本語の歌を（　）ことができます。",
-        "furigana": "{妹|いもうと}は{日本語|にほんご}の{歌|うた}を（　）ことができます。",
-        "options": ["{歌|うた}い", "{歌|うた}って", "{歌|うた}う", "{歌|うた}った"],
+        "ja": "妹は日本語の本を（　）ことができます。",
+        "furigana": "{妹|いもうと}は{日本語|にほんご}の{本|ほん}を（　）ことができます。",
+        "options": ["{読|よ}み", "{読|よ}んで", "{読|よ}む", "{読|よ}んだ"],
         "answer": 2,
-        "en": "My little sister can sing Japanese songs.",
-        "zhHant": "我妹妹會唱日文歌。"
+        "en": "My little sister can read Japanese books.",
+        "zhHant": "我妹妹會讀日文書。"
       },
       {
         "kind": "particle",
@@ -76,11 +76,11 @@
     ],
     "order": [
       {
-        "prefix": "{図書館|としょかん}で",
-        "pieces": ["{写真|しゃしん}", "を", "{撮|と}る", "ことが"],
+        "prefix": "{学校|がっこう}で",
+        "pieces": ["{電話|でんわ}", "を", "{使|つか}う", "ことが"],
         "suffix": "できますか。",
-        "en": "Is it possible to take photos in the library?",
-        "zhHant": "圖書館裡可以拍照嗎？"
+        "en": "Is it possible to use the phone at school?",
+        "zhHant": "在學校可以使用電話嗎？"
       }
     ]
   },
@@ -133,21 +133,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "父は山に（　）のが好きです。",
-        "furigana": "{父|ちち}は{山|やま}に（　）のが{好|す}きです。",
-        "options": ["{登|のぼ}る", "{登|のぼ}り", "{登|のぼ}って", "{登|のぼ}ります"],
+        "ja": "父は映画を（　）のが好きです。",
+        "furigana": "{父|ちち}は{映画|えいが}を（　）のが{好|す}きです。",
+        "options": ["{見|み}る", "{見|み}", "{見|み}て", "{見|み}ます"],
         "answer": 0,
-        "en": "My father likes climbing mountains.",
-        "zhHant": "我爸爸喜歡爬山。"
+        "en": "My father likes watching movies.",
+        "zhHant": "我爸爸喜歡看電影。"
       },
       {
         "kind": "particle",
-        "ja": "私は絵をかく（　）が好きです。",
-        "furigana": "{私|わたし}は{絵|え}をかく（　）が{好|す}きです。",
+        "ja": "私は友だちと話す（　）が好きです。",
+        "furigana": "{私|わたし}は{友|とも}だちと{話|はな}す（　）が{好|す}きです。",
         "options": ["を", "に", "の", "で"],
         "answer": 2,
-        "en": "I like drawing pictures.",
-        "zhHant": "我喜歡畫畫。"
+        "en": "I like talking with friends.",
+        "zhHant": "我喜歡和朋友聊天。"
       },
       {
         "kind": "particle",
@@ -169,10 +169,10 @@
       },
       {
         "prefix": "{山田|やまだ}さんは",
-        "pieces": ["{歌|うた}を", "{歌|うた}う", "の", "が"],
+        "pieces": ["{料理|りょうり}を", "{作|つく}る", "の", "が"],
         "suffix": "{上手|じょうず}ですね。",
-        "en": "Ms. Yamada is good at singing, isn't she?",
-        "zhHant": "山田小姐歌唱得真好呢。"
+        "en": "Ms. Yamada is good at cooking, isn't she?",
+        "zhHant": "山田小姐很會做菜呢。"
       }
     ]
   },
@@ -234,30 +234,30 @@
       },
       {
         "kind": "form",
-        "ja": "この町は（　）と思います。",
-        "furigana": "この{町|まち}は（　）と{思|おも}います。",
-        "options": ["{静|しず}かの", "{静|しず}かだ", "{静|しず}かな", "{静|しず}かです"],
+        "ja": "この部屋は（　）と思います。",
+        "furigana": "この{部屋|へや}は（　）と{思|おも}います。",
+        "options": ["きれいの", "きれいだ", "きれいな", "きれいです"],
         "answer": 1,
-        "en": "I think this town is quiet.",
-        "zhHant": "我覺得這個城鎮很安靜。"
+        "en": "I think this room is clean.",
+        "zhHant": "我覺得這個房間很乾淨。"
       },
       {
         "kind": "particle",
-        "ja": "明日は晴れる（　）思います。",
-        "furigana": "{明日|あした}は{晴|は}れる（　）{思|おも}います。",
+        "ja": "明日は雨が降る（　）思います。",
+        "furigana": "{明日|あした}は{雨|あめ}が{降|ふ}る（　）{思|おも}います。",
         "options": ["を", "が", "と", "に"],
         "answer": 2,
-        "en": "I think it will be sunny tomorrow.",
-        "zhHant": "我想明天會放晴。"
+        "en": "I think it will rain tomorrow.",
+        "zhHant": "我想明天會下雨。"
       }
     ],
     "order": [
       {
         "prefix": "{山田|やまだ}さんは",
-        "pieces": ["{日本|にほん}", "の", "{歌|うた}が", "{好|す}きだ"],
+        "pieces": ["{日本|にほん}", "の", "{料理|りょうり}が", "{好|す}きだ"],
         "suffix": "と{思|おも}います。",
-        "en": "I think Mr. Yamada likes Japanese songs.",
-        "zhHant": "我想山田先生喜歡日本歌。"
+        "en": "I think Mr. Yamada likes Japanese food.",
+        "zhHant": "我想山田先生喜歡日本菜。"
       },
       {
         "prefix": "{明日|あした}は{雨|あめ}が",
@@ -420,21 +420,21 @@
       },
       {
         "kind": "form",
-        "ja": "この町は夜も（　）でしょう。",
-        "furigana": "この{町|まち}は{夜|よる}も（　）でしょう。",
-        "options": ["にぎやか", "にぎやかだ", "にぎやかな", "にぎやかに"],
+        "ja": "あの犬は夜も（　）でしょう。",
+        "furigana": "あの{犬|いぬ}は{夜|よる}も（　）でしょう。",
+        "options": ["{元気|げんき}", "{元気|げんき}だ", "{元気|げんき}な", "{元気|げんき}に"],
         "answer": 0,
-        "en": "This town is probably lively at night too.",
-        "zhHant": "這個城鎮晚上應該也很熱鬧吧。"
+        "en": "That dog is probably lively at night too.",
+        "zhHant": "那隻狗晚上大概也很有精神吧。"
       }
     ],
     "order": [
       {
-        "prefix": "{今晩|こんばん}は",
+        "prefix": "{明日|あした}は",
         "pieces": ["{雨|あめ}が", "{降|ふ}ら", "ない", "でしょう"],
         "suffix": "。",
-        "en": "It probably won't rain tonight.",
-        "zhHant": "今晚大概不會下雨吧。"
+        "en": "It probably won't rain tomorrow.",
+        "zhHant": "明天大概不會下雨吧。"
       },
       {
         "prefix": "この{店|みせ}の",
@@ -494,39 +494,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "来週、新しいカメラを（　）つもりです。",
-        "furigana": "{来週|らいしゅう}、{新|あたら}しいカメラを（　）つもりです。",
+        "ja": "来週、新しい服を（　）つもりです。",
+        "furigana": "{来週|らいしゅう}、{新|あたら}しい{服|ふく}を（　）つもりです。",
         "options": ["{買|か}います", "{買|か}う", "{買|か}って", "{買|か}い"],
         "answer": 1,
-        "en": "I plan to buy a new camera next week.",
-        "zhHant": "我打算下星期買新相機。"
+        "en": "I plan to buy new clothes next week.",
+        "zhHant": "我打算下星期買新衣服。"
       },
       {
         "kind": "form",
-        "ja": "今晩はお酒を（　）つもりです。",
-        "furigana": "{今晩|こんばん}はお{酒|さけ}を（　）つもりです。",
+        "ja": "今日はお酒を（　）つもりです。",
+        "furigana": "{今日|きょう}はお{酒|さけ}を（　）つもりです。",
         "options": ["{飲|の}みません", "{飲|の}まなくて", "{飲|の}まないで", "{飲|の}まない"],
         "answer": 3,
-        "en": "I intend not to drink alcohol tonight.",
-        "zhHant": "今晚我打算不喝酒。"
+        "en": "I intend not to drink alcohol today.",
+        "zhHant": "今天我打算不喝酒。"
       },
       {
         "kind": "form",
-        "ja": "冬休みに北海道へ行く（　）です。",
-        "furigana": "{冬休|ふゆやす}みに{北海道|ほっかいどう}へ{行|い}く（　）です。",
+        "ja": "夏休みに日本へ行く（　）です。",
+        "furigana": "{夏休|なつやす}みに{日本|にほん}へ{行|い}く（　）です。",
         "options": ["たい", "ほしい", "つもり", "ましょう"],
         "answer": 2,
-        "en": "I plan to go to Hokkaido during the winter vacation.",
-        "zhHant": "我打算寒假去北海道。"
+        "en": "I plan to go to Japan during the summer vacation.",
+        "zhHant": "我打算暑假去日本。"
       }
     ],
     "order": [
       {
-        "prefix": "{今年|ことし}の{冬|ふゆ}は{国|くに}へ",
+        "prefix": "{来年|らいねん}は{国|くに}へ",
         "pieces": ["{帰|かえ}ら", "ない", "つもり", "です"],
         "suffix": "。",
-        "en": "I plan not to go back to my country this winter.",
-        "zhHant": "今年冬天我打算不回國。"
+        "en": "I plan not to go back to my country next year.",
+        "zhHant": "明年我打算不回國。"
       },
       {
         "prefix": "{私|わたし}は",

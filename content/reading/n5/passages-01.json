@@ -55,7 +55,8 @@
       { "ja": "{晴|は}れ", "meaning": { "en": "sunny weather", "zhHant": "晴天" } },
       { "ja": "{風邪|かぜ}", "meaning": { "en": "a cold", "zhHant": "感冒" } },
       { "ja": "{痛|いた}いんです", "meaning": { "en": "(it) hurts (giving the reason)", "zhHant": "很痛（說明原因）" } },
-      { "ja": "{薬|くすり}", "meaning": { "en": "medicine", "zhHant": "藥" } }
+      { "ja": "{薬|くすり}", "meaning": { "en": "medicine", "zhHant": "藥" } },
+      { "ja": "テニス", "meaning": { "en": "tennis", "zhHant": "網球" } }
     ],
     "questions": [
       {
@@ -216,7 +217,8 @@
       { "ja": "{店長|てんちょう}", "meaning": { "en": "shop manager", "zhHant": "店長" } },
       { "ja": "だと{思|おも}いました", "meaning": { "en": "thought (it) was", "zhHant": "以為是" } },
       { "ja": "{赤|あか}くなりました", "meaning": { "en": "turned red", "zhHant": "變紅了" } },
-      { "ja": "{一杯|いっぱい}", "meaning": { "en": "one cup", "zhHant": "一杯" } }
+      { "ja": "{一杯|いっぱい}", "meaning": { "en": "one cup", "zhHant": "一杯" } },
+      { "ja": "{忙|いそが}しい", "meaning": { "en": "busy", "zhHant": "忙" } }
     ],
     "questions": [
       {
@@ -267,15 +269,17 @@
       { "ja": "{撮|と}るのが", "meaning": { "en": "taking (photos)", "zhHant": "拍（照片）" } },
       { "ja": "{池|いけ}", "meaning": { "en": "pond", "zhHant": "池塘" } },
       { "ja": "{好|す}きになりました", "meaning": { "en": "have come to like", "zhHant": "變得喜歡了" } },
-      { "ja": "{撮|と}り{方|かた}", "meaning": { "en": "how to take (photos)", "zhHant": "拍的方法" } }
+      { "ja": "{撮|と}り{方|かた}", "meaning": { "en": "how to take (photos)", "zhHant": "拍的方法" } },
+      { "ja": "{北|きた}", "meaning": { "en": "north", "zhHant": "北邊" } },
+      { "ja": "カメラ{屋|や}", "meaning": { "en": "camera shop", "zhHant": "相機店" } }
     ],
     "questions": [
       {
         "q": "{山本|やまもと}さんはどんな{人|ひと}ですか。",
         "options": [
-          "いつもよく{話|はな}す、にぎやかな{人|ひと}です。",
+          "いつもよく{話|はな}す、{元気|げんき}な{人|ひと}です。",
           "{鳥|とり}の{話|はなし}のときは、よく{話|はな}す{人|ひと}です。",
-          "{背|せ}が{低|ひく}くて、あまり{話|はな}さない{人|ひと}です。",
+          "{背|せ}が{高|たか}くなくて、あまり{話|はな}さない{人|ひと}です。",
           "カメラ{屋|や}で{働|はたら}いている{人|ひと}です。"
         ],
         "answer": 1,
@@ -384,7 +388,8 @@
       { "ja": "{速|はや}い", "meaning": { "en": "fast", "zhHant": "快" } },
       { "ja": "{半分|はんぶん}", "meaning": { "en": "half", "zhHant": "一半" } },
       { "ja": "{止|と}まりません", "meaning": { "en": "does not stop", "zhHant": "不停" } },
-      { "ja": "{入口|いりぐち}", "meaning": { "en": "entrance", "zhHant": "入口" } }
+      { "ja": "{入口|いりぐち}", "meaning": { "en": "entrance", "zhHant": "入口" } },
+      { "ja": "かもめ", "meaning": { "en": "seagull (here, part of the park's name)", "zhHant": "海鷗（這裡是公園名稱的一部分）" } }
     ],
     "questions": [
       {

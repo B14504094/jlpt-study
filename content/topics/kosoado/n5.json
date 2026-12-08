@@ -76,7 +76,7 @@
         {
           "id": "n5-q-kosoado-02",
           "ask": { "en": "Which word does not exist?", "zhHant": "哪一個詞不存在？" },
-          "options": ["あこ", "あそこ", "あちら", "あっち"],
+          "options": ["あこそ", "あそこ", "あちら", "あっち"],
           "answer": 0,
           "explain": {
             "en": "The あ-word for a place is あそこ, the one irregular member of the grid. あちら and あっち are the polite and casual words for \"over there\".",
@@ -127,13 +127,13 @@
         },
         {
           "id": "n5-q-kosoado-04",
-          "ja": "（　）が{山田|やまだ}さんの{辞書|じしょ}ですか。",
+          "ja": "（　）が{山田|やまだ}さんの{本|ほん}ですか。",
           "options": ["どれ", "どの", "どこ", "どう"],
           "answer": 0,
-          "translation": { "en": "Which one is Yamada-san's dictionary?", "zhHant": "哪一本是山田先生的辭典？" },
+          "translation": { "en": "Which one is Yamada-san's book?", "zhHant": "哪一本是山田先生的書？" },
           "explain": {
-            "en": "Nothing follows the blank except が, so the word must stand alone: どれ. どの needs a noun (どの{辞書|じしょ}), どこ asks about a place, and どう asks \"how\".",
-            "zhHant": "空格後面直接接「が」，所以要用可以單獨使用的「どれ」。「どの」後面要接名詞（「どの{辞書|じしょ}」），「どこ」問地點，「どう」問『怎麼樣』。"
+            "en": "Nothing follows the blank except が, so the word must stand alone: どれ. どの needs a noun (どの{本|ほん}), どこ asks about a place, and どう asks \"how\".",
+            "zhHant": "空格後面直接接「が」，所以要用可以單獨使用的「どれ」。「どの」後面要接名詞（「どの{本|ほん}」），「どこ」問地點，「どう」問『怎麼樣』。"
           }
         }
       ]
@@ -176,15 +176,15 @@
         {
           "id": "n5-q-kosoado-05",
           "ask": { "en": "Which question fits this answer?", "zhHant": "哪一個問句和這個回答相配？" },
-          "ja": "{銀行|ぎんこう}は{駅|えき}の{前|まえ}にあります。",
+          "ja": "{病院|びょういん}はあそこにあります。",
           "options": [
-            "{銀行|ぎんこう}はどこにありますか。",
-            "{銀行|ぎんこう}はどれにありますか。",
-            "{銀行|ぎんこう}はどのにありますか。",
-            "{銀行|ぎんこう}はどうにありますか。"
+            "{病院|びょういん}はどこにありますか。",
+            "{病院|びょういん}はどれにありますか。",
+            "{病院|びょういん}はどのにありますか。",
+            "{病院|びょういん}はどうにありますか。"
           ],
           "answer": 0,
-          "translation": { "en": "The bank is in front of the station.", "zhHant": "銀行在車站前面。" },
+          "translation": { "en": "The hospital is over there.", "zhHant": "醫院在那邊。" },
           "explain": {
             "en": "The answer gives a place, so the question uses どこ. どれ asks which thing, どの needs a noun, and どう asks how.",
             "zhHant": "回答說的是地點，所以問句用「どこ」。「どれ」問哪一個東西，「どの」後面要接名詞，「どう」問『怎麼樣』。"
@@ -270,10 +270,10 @@
         },
         {
           "id": "n5-q-kosoado-08",
-          "ja": "{肉|にく}と{魚|さかな}と（　）がいいですか。",
+          "ja": "{肉|にく}と{魚|さかな}と（　）を{食|た}べますか。",
           "options": ["どちら", "どれ", "どこ", "どの"],
           "answer": 0,
-          "translation": { "en": "Which would you like, meat or fish?", "zhHant": "肉和魚，你要哪一個？" },
+          "translation": { "en": "Which will you eat, meat or fish?", "zhHant": "肉和魚，你要吃哪一個？" },
           "explain": {
             "en": "With two choices, use どちら. どれ is for three or more, どこ asks about a place, and どの needs a noun after it.",
             "zhHant": "兩個選項時用「どちら」。「どれ」用於三個以上，「どこ」問地點，「どの」後面要接名詞。"
@@ -318,34 +318,34 @@
         {
           "id": "n5-q-kosoado-09",
           "ask": {
-            "en": "Your friend says {昨日|きのう}、{新|あたら}しい{喫茶店|きっさてん}に{行|い}きました。 You have never been there. What do you ask?",
-            "zhHant": "朋友說：「{昨日|きのう}、{新|あたら}しい{喫茶店|きっさてん}に{行|い}きました。」你沒去過那家店，要怎麼問？"
+            "en": "Your friend says {昨日|きのう}、{新|あたら}しいレストランに{行|い}きました。 You have never been there. What do you ask?",
+            "zhHant": "朋友說：「{昨日|きのう}、{新|あたら}しいレストランに{行|い}きました。」你沒去過那家店，要怎麼問？"
           },
           "options": [
-            "その{喫茶店|きっさてん}はどこにありますか。",
-            "あの{喫茶店|きっさてん}はどこにありますか。",
-            "この{喫茶店|きっさてん}はどこにありますか。",
-            "どの{喫茶店|きっさてん}はどこにありますか。"
+            "そのレストランはどこにありますか。",
+            "あのレストランはどこにありますか。",
+            "このレストランはどこにありますか。",
+            "どのレストランはどこにありますか。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Your friend has just mentioned the café and you do not know it, so it is その. あの would mean a café you both know, and この would be one you are in or pointing at.",
-            "zhHant": "那家咖啡廳是朋友剛剛提到的，你並不知道，所以用「その」。「あの」是雙方都知道的咖啡廳，「この」則是自己所在或正指著的那家。"
+            "en": "Your friend has just mentioned the restaurant and you do not know it, so it is その. あの would mean a restaurant you both know, and この would be one you are in or pointing at.",
+            "zhHant": "那家餐廳是朋友剛剛提到的，你並不知道，所以用「その」。「あの」是雙方都知道的餐廳，「この」則是自己所在或正指著的那家。"
           }
         },
         {
           "id": "n5-q-kosoado-10",
           "ask": {
-            "en": "You and a friend remember a film you watched together last year.",
-            "zhHant": "你和朋友聊起去年一起看過的電影。"
+            "en": "You and a friend are talking about a teacher you both know.",
+            "zhHant": "你和朋友聊起一位你們都認識的老師。"
           },
-          "ja": "（　）{映画|えいが}、{面白|おもしろ}かったですね。",
+          "ja": "（　）{先生|せんせい}は{学校|がっこう}にいますね。",
           "options": ["あの", "その", "この", "どの"],
           "answer": 0,
-          "translation": { "en": "That film was good, wasn't it?", "zhHant": "那部電影很好看吧。" },
+          "translation": { "en": "That teacher is at school, isn't he or she?", "zhHant": "那位老師在學校吧。" },
           "explain": {
-            "en": "Both of you know the film, so あの. その would be for something only the other person knows, and この for something in front of you now.",
-            "zhHant": "兩個人都知道那部電影，所以用「あの」。「その」用於只有對方知道的事物，「この」用於眼前的東西。"
+            "en": "Both of you know the teacher, so あの. その would be for someone only the other person knows, and この for someone in front of you now.",
+            "zhHant": "兩個人都認識那位老師，所以用「あの」。「その」用於只有對方認識的人，「この」用於眼前的人。"
           }
         }
       ]
@@ -382,7 +382,7 @@
         {
           "id": "n5-q-kosoado-11",
           "ask": { "en": "Choose the natural reply.", "zhHant": "請選出自然的回答。" },
-          "ja": "すみません、これは{日本語|にほんご}の{辞書|じしょ}ですか。",
+          "ja": "すみません、これは{日本語|にほんご}の{本|ほん}ですか。",
           "options": [
             "はい、そうです。",
             "はい、そうですか。",
@@ -390,7 +390,7 @@
             "はい、そうじゃありません。"
           ],
           "answer": 0,
-          "translation": { "en": "Excuse me, is this a Japanese dictionary?", "zhHant": "不好意思，這是日語辭典嗎？" },
+          "translation": { "en": "Excuse me, is this a Japanese book?", "zhHant": "不好意思，這是日語的書嗎？" },
           "explain": {
             "en": "The question ends in noun + ですか, so はい、そうです answers it. そうですか means \"I see\", and the other two mix yes with no.",
             "zhHant": "問句是以『名詞＋「ですか」』結尾，所以用「はい、そうです」回答。「そうですか」是『原來如此』；另外兩個選項把『是』和『不是』混在一起了。"
@@ -399,7 +399,7 @@
         {
           "id": "n5-q-kosoado-12",
           "ask": { "en": "Choose the correct reply.", "zhHant": "請選出正確的回答。" },
-          "ja": "{明日|あした}、{学校|がっこう}に{行|い}きますか。",
+          "ja": "あした、{学校|がっこう}に{行|い}きますか。",
           "options": [
             "はい、{行|い}きます。",
             "はい、そうです。",

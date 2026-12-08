@@ -88,8 +88,8 @@
         },
         {
           "id": "n5-q-polite-plain-02",
-          "ask": { "en": "Which is the plain-style form of {静|しず}かでした?", "zhHant": "「{静|しず}かでした」的普通體是哪一個？" },
-          "options": ["{静|しず}かだった", "{静|しず}かかった", "{静|しず}かでしたった", "{静|しず}かった"],
+          "ask": { "en": "Which is the plain-style form of きれいでした?", "zhHant": "「きれいでした」的普通體是哪一個？" },
+          "options": ["きれいだった", "きれいかった", "きれいだ", "きれいった"],
           "answer": 0,
           "explain": { "en": "A な-adjective uses だ in the plain style, and the past of だ is だった.", "zhHant": "「な」形容詞的普通體用「だ」，「だ」的過去形是「だった」。" }
         },

@@ -247,12 +247,12 @@
       },
       {
         "kind": "form",
-        "ja": "「週に（　）ギターを練習しますか。」「二回です。」",
-        "furigana": "「{週|しゅう}に（　）ギターを{練習|れんしゅう}しますか。」「{二回|にかい}です。」",
+        "ja": "「週に（　）日本語を練習しますか。」「二回です。」",
+        "furigana": "「{週|しゅう}に（　）{日本語|にほんご}を{練習|れんしゅう}しますか。」「{二回|にかい}です。」",
         "options": ["{何回|なんかい}", "{何時|なんじ}", "{何曜日|なんようび}", "いつ"],
         "answer": 0,
-        "en": "How many times a week do you practise the guitar? — Twice.",
-        "zhHant": "你一週練幾次吉他？——兩次。"
+        "en": "How many times a week do you practise Japanese? — Twice.",
+        "zhHant": "你一週練習幾次日語？——兩次。"
       }
     ],
     "order": [
@@ -320,19 +320,19 @@
         "kind": "form",
         "ja": "この料理の（　）方を教えてください。",
         "furigana": "この{料理|りょうり}の（　）{方|かた}を{教|おし}えてください。",
-        "options": ["{作|つく}り", "{作|つく}る", "{作|つく}って", "{作|つく}った"],
+        "options": ["{食|た}べ", "{食|た}べる", "{食|た}べて", "{食|た}べた"],
         "answer": 0,
-        "en": "Please teach me how to make this dish.",
-        "zhHant": "請教我這道菜的做法。"
+        "en": "Please teach me how to eat this dish.",
+        "zhHant": "請教我這道菜的吃法。"
       },
       {
         "kind": "particle",
-        "ja": "すみません、この辞書（　）使い方を教えてください。",
-        "furigana": "すみません、この{辞書|じしょ}（　）{使|つか}い{方|かた}を{教|おし}えてください。",
+        "ja": "すみません、このお茶（　）飲み方を教えてください。",
+        "furigana": "すみません、このお{茶|ちゃ}（　）{飲|の}み{方|かた}を{教|おし}えてください。",
         "options": ["を", "に", "の", "へ"],
         "answer": 2,
-        "en": "Excuse me, please show me how to use this dictionary.",
-        "zhHant": "不好意思，請教我這本字典的用法。"
+        "en": "Excuse me, please show me how to drink this tea.",
+        "zhHant": "不好意思，請教我這種茶的喝法。"
       },
       {
         "kind": "form",
@@ -347,10 +347,10 @@
     "order": [
       {
         "prefix": "この",
-        "pieces": ["{漢字|かんじ}", "の{書|か}き", "{方|かた}", "を"],
+        "pieces": ["{漢字|かんじ}", "の{覚|おぼ}え", "{方|かた}", "を"],
         "suffix": "{教|おし}えてください。",
-        "en": "Please teach me how to write this kanji.",
-        "zhHant": "請教我這個漢字的寫法。"
+        "en": "Please teach me how to memorize this kanji.",
+        "zhHant": "請教我怎麼記這個漢字。"
       },
       {
         "prefix": "{友|とも}だちに",
@@ -428,12 +428,12 @@
       },
       {
         "kind": "form",
-        "ja": "どうしてパーティーに（　）んですか。",
-        "furigana": "どうしてパーティーに（　）んですか。",
+        "ja": "どうして学校に（　）んですか。",
+        "furigana": "どうして{学校|がっこう}に（　）んですか。",
         "options": ["{来|き}ませんでした", "{来|こ}なかった", "{来|き}ません", "{来|こ}なくて"],
         "answer": 1,
-        "en": "Why didn't you come to the party?",
-        "zhHant": "你為什麼沒來參加派對？"
+        "en": "Why didn't you come to school?",
+        "zhHant": "你為什麼沒來學校？"
       }
     ],
     "order": [

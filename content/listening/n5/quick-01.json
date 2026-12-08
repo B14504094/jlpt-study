@@ -98,17 +98,17 @@
   {
     "id": "n5-ls-028",
     "format": "quick",
-    "title": { "en": "Taking a photo", "zhHant": "拍照" },
-    "script": [{ "speaker": "F", "ja": "すみません、ここで{写真|しゃしん}を{撮|と}ってもいいですか。" }],
-    "options": ["はい、{撮|と}りました。", "ええ、どうぞ。", "いいえ、{撮|と}らなくてもいいです。"],
+    "title": { "en": "Having coffee", "zhHant": "喝咖啡" },
+    "script": [{ "speaker": "F", "ja": "すみません、ここでコーヒーを{飲|の}んでもいいですか。" }],
+    "options": ["はい、{飲|の}みました。", "ええ、どうぞ。", "いいえ、{飲|の}まなくてもいいです。"],
     "answer": 1,
     "translation": {
-      "en": "Woman: Excuse me, may I take a photo here?\n1. Yes, I took one.\n2. Yes, go ahead.\n3. No, you don't have to take one.",
-      "zhHant": "女：不好意思，可以在這裡拍照嗎？\n1. 是的，我拍了。\n2. 可以，請。\n3. 不，不拍也沒關係。"
+      "en": "Woman: Excuse me, may I drink coffee here?\n1. Yes, I drank some.\n2. Yes, go ahead.\n3. No, you don't have to drink it.",
+      "zhHant": "女：不好意思，可以在這裡喝咖啡嗎？\n1. 是的，我喝了。\n2. 可以，請。\n3. 不，不喝也沒關係。"
     },
     "explain": {
-      "en": "〜てもいいですか asks for permission, and ええ、どうぞ gives it. {撮|と}りました says you already took a photo, and {撮|と}らなくてもいいです means 'you don't need to', which is about necessity, not permission.",
-      "zhHant": "「〜てもいいですか」是徵求許可，同意時說「ええ、どうぞ」。「{撮|と}りました」是說自己已經拍了；「{撮|と}らなくてもいいです」是『不拍也可以』，說的是需不需要，而不是可不可以。"
+      "en": "〜てもいいですか asks for permission, and ええ、どうぞ gives it. {飲|の}みました says you already drank some, and {飲|の}まなくてもいいです means 'you don't need to', which is about necessity, not permission.",
+      "zhHant": "「〜てもいいですか」是徵求許可，同意時說「ええ、どうぞ」。「{飲|の}みました」是說自己已經喝了；「{飲|の}まなくてもいいです」是『不喝也可以』，說的是需不需要，而不是可不可以。"
     }
   },
   {

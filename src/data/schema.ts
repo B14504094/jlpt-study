@@ -411,6 +411,8 @@ export const TopicQuizSchema = z.strictObject({
   answer: z.number().int().min(0).max(3),
   /** Translation of the complete Japanese sentence. */
   translation: LocalizedSchema.optional(),
+  /** Words not taught yet, shown with their meaning under the question: kana only, for the first steps. */
+  gloss: z.array(z.strictObject({ ja: text, meaning: LocalizedSchema })).min(1).optional(),
   explain: LocalizedSchema,
 })
 export type TopicQuiz = z.infer<typeof TopicQuizSchema>

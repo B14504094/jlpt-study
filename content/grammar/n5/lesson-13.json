@@ -74,10 +74,10 @@
     "order": [
       {
         "prefix": "{妹|いもうと}は",
-        "pieces": ["ギター", "が{上手|じょうず}", "に", "なり"],
+        "pieces": ["{料理|りょうり}", "が{上手|じょうず}", "に", "なり"],
         "suffix": "ました。",
-        "en": "My little sister has gotten good at the guitar.",
-        "zhHant": "我妹妹的吉他彈得變好了。"
+        "en": "My little sister has gotten good at cooking.",
+        "zhHant": "我妹妹變得很會做菜。"
       },
       {
         "prefix": "{兄|あに}は",
@@ -143,12 +143,12 @@
       },
       {
         "kind": "form",
-        "ja": "この小さいお皿を（　）ください。",
-        "furigana": "この{小|ちい}さいお{皿|さら}を（　）ください。",
+        "ja": "この小さい紙を（　）ください。",
+        "furigana": "この{小|ちい}さい{紙|かみ}を（　）ください。",
         "options": ["{四枚|よんまい}", "{四枚|よんまい}を", "{四枚|よんまい}の", "{四枚|よんまい}に"],
         "answer": 0,
-        "en": "Four of these small plates, please.",
-        "zhHant": "請給我四個這種小盤子。"
+        "en": "Four of these small sheets of paper, please.",
+        "zhHant": "請給我四張這種小紙。"
       }
     ],
     "order": [
@@ -420,11 +420,11 @@
     ],
     "order": [
       {
-        "prefix": "きのうのパーティーで",
+        "prefix": "きのうの{晩|ばん}ご{飯|はん}で",
         "pieces": ["{何|なに}", "も", "{飲|の}み", "ません"],
         "suffix": "でした。",
-        "en": "I didn't drink anything at yesterday's party.",
-        "zhHant": "昨天的派對上我什麼都沒喝。"
+        "en": "I didn't drink anything at dinner yesterday.",
+        "zhHant": "昨天吃晚餐時我什麼都沒喝。"
       },
       {
         "prefix": "{兄|あに}は{駅|えき}で",

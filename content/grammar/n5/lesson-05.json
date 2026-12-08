@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "このかばんは（　）ないです。",
-        "furigana": "このかばんは（　）ないです。",
-        "options": ["{重|おも}い", "{重|おも}く", "{重|おも}くて", "{重|おも}じゃ"],
+        "ja": "この車は（　）ないです。",
+        "furigana": "この{車|くるま}は（　）ないです。",
+        "options": ["{高|たか}い", "{高|たか}く", "{高|たか}くて", "{高|たか}じゃ"],
         "answer": 1,
-        "en": "This bag is not heavy.",
-        "zhHant": "這個包包不重。"
+        "en": "This car is not expensive.",
+        "zhHant": "這輛車不貴。"
       },
       {
         "kind": "form",
@@ -66,21 +66,39 @@
       },
       {
         "kind": "form",
-        "ja": "この問題は（　）ありません。",
-        "furigana": "この{問題|もんだい}は（　）ありません。",
+        "ja": "この宿題は（　）ありません。",
+        "furigana": "この{宿題|しゅくだい}は（　）ありません。",
         "options": ["{難|むずか}しいく", "{難|むずか}しい", "{難|むずか}しくて", "{難|むずか}しく"],
         "answer": 3,
-        "en": "This question is not difficult.",
-        "zhHant": "這個問題不難。"
+        "en": "This homework is not difficult.",
+        "zhHant": "這份作業不難。"
+      },
+      {
+        "kind": "form",
+        "ja": "この部屋は（　）ないです。",
+        "furigana": "この{部屋|へや}は（　）ないです。",
+        "options": ["{大|おお}きく", "{大|おお}きい", "{大|おお}きじゃ", "{大|おお}きいく"],
+        "answer": 0,
+        "en": "This room is not big.",
+        "zhHant": "這個房間不大。"
+      },
+      {
+        "kind": "form",
+        "ja": "はい、この本は（　）。",
+        "furigana": "はい、この{本|ほん}は（　）。",
+        "options": ["{面白|おもしろ}いです", "{面白|おもしろ}です", "{面白|おもしろ}いじゃありません", "{面白|おもしろ}でした"],
+        "answer": 0,
+        "en": "Yes, this book is interesting.",
+        "zhHant": "是的，這本書很有趣。"
       }
     ],
     "order": [
       {
         "prefix": "いいえ、",
-        "pieces": ["この", "カレーは", "{辛|から}く", "ない"],
+        "pieces": ["この", "{映画|えいが}は", "{面白|おもしろ}く", "ない"],
         "suffix": "です。",
-        "en": "No, this curry is not spicy.",
-        "zhHant": "不，這個咖哩不辣。"
+        "en": "No, this movie is not interesting.",
+        "zhHant": "不，這部電影不有趣。"
       }
     ]
   },
@@ -133,39 +151,39 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この町は（　）じゃありません。",
-        "furigana": "この{町|まち}は（　）じゃありません。",
-        "options": ["にぎやかな", "にぎやかく", "にぎやか", "にぎやかい"],
+        "ja": "犬は（　）じゃありません。",
+        "furigana": "{犬|いぬ}は（　）じゃありません。",
+        "options": ["{元気|げんき}な", "{元気|げんき}く", "{元気|げんき}", "{元気|げんき}い"],
         "answer": 2,
-        "en": "This town is not lively.",
-        "zhHant": "這個城鎮不熱鬧。"
+        "en": "The dog is not lively.",
+        "zhHant": "那隻狗沒有精神。"
       },
       {
         "kind": "form",
-        "ja": "このハンカチは（　）。",
-        "furigana": "このハンカチは（　）。",
+        "ja": "この部屋は（　）。",
+        "furigana": "この{部屋|へや}は（　）。",
         "options": ["きれいじゃありません", "きれくないです", "きれいくないです", "きれいなありません"],
         "answer": 0,
-        "en": "This handkerchief is not clean.",
-        "zhHant": "這條手帕不乾淨。"
+        "en": "This room is not clean.",
+        "zhHant": "這個房間不乾淨。"
       },
       {
         "kind": "form",
-        "ja": "この歌はとても（　）です。",
-        "furigana": "この{歌|うた}はとても（　）です。",
-        "options": ["{有名|ゆうめい}な", "{有名|ゆうめい}", "{有名|ゆうめい}く", "{有名|ゆうめい}の"],
+        "ja": "この店はとても（　）です。",
+        "furigana": "この{店|みせ}はとても（　）です。",
+        "options": ["きれいな", "きれい", "きれく", "きれいの"],
         "answer": 1,
-        "en": "This song is very famous.",
-        "zhHant": "這首歌非常有名。"
+        "en": "This shop is very clean.",
+        "zhHant": "這家店很乾淨。"
       }
     ],
     "order": [
       {
-        "prefix": "この",
-        "pieces": ["アパートは", "{便利|べんり}", "では", "ありません"],
+        "prefix": "{私|わたし}の",
+        "pieces": ["{母|はは}は", "{元気|げんき}", "では", "ありません"],
         "suffix": "。",
-        "en": "This apartment is not convenient.",
-        "zhHant": "這間公寓不方便。"
+        "en": "My mother is not well.",
+        "zhHant": "我媽媽身體不太好。"
       }
     ]
   },
@@ -227,21 +245,39 @@
       },
       {
         "kind": "form",
-        "ja": "先週の旅行はとても（　）。",
-        "furigana": "{先週|せんしゅう}の{旅行|りょこう}はとても（　）。",
+        "ja": "去年の旅行はとても（　）。",
+        "furigana": "{去年|きょねん}の{旅行|りょこう}はとても（　）。",
         "options": ["{楽|たの}しいでした", "{楽|たの}しでした", "{楽|たの}しくでした", "{楽|たの}しかったです"],
         "answer": 3,
-        "en": "Last week's trip was a lot of fun.",
-        "zhHant": "上個星期的旅行非常好玩。"
+        "en": "Last year's trip was a lot of fun.",
+        "zhHant": "去年的旅行非常好玩。"
       },
       {
         "kind": "form",
-        "ja": "きのう、弟は（　）じゃありませんでした。",
-        "furigana": "きのう、{弟|おとうと}は（　）じゃありませんでした。",
+        "ja": "きのう、母は（　）じゃありませんでした。",
+        "furigana": "きのう、{母|はは}は（　）じゃありませんでした。",
         "options": ["{元気|げんき}な", "{元気|げんき}く", "{元気|げんき}", "{元気|げんき}かった"],
         "answer": 2,
-        "en": "My younger brother was not feeling well yesterday.",
-        "zhHant": "昨天弟弟沒什麼精神。"
+        "en": "My mother was not feeling well yesterday.",
+        "zhHant": "我媽媽昨天身體不舒服。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日は日曜日（　）。",
+        "furigana": "{昨日|きのう}は{日曜日|にちようび}（　）。",
+        "options": ["でした", "ました", "かったです", "くないです"],
+        "answer": 0,
+        "en": "Yesterday was Sunday.",
+        "zhHant": "昨天是星期天。"
+      },
+      {
+        "kind": "form",
+        "ja": "昨日の映画は（　）。",
+        "furigana": "{昨日|きのう}の{映画|えいが}は（　）。",
+        "options": ["{面白|おもしろ}かったです", "{面白|おもしろ}いでした", "{面白|おもしろ}かったでした", "{面白|おもしろ}でした"],
+        "answer": 0,
+        "en": "Yesterday's film was interesting.",
+        "zhHant": "昨天的電影很有趣。"
       }
     ],
     "order": [
@@ -254,10 +290,10 @@
       },
       {
         "prefix": "",
-        "pieces": ["その", "{公園|こうえん}は", "きれい", "じゃありません"],
+        "pieces": ["その", "{部屋|へや}は", "きれい", "じゃありません"],
         "suffix": "でした。",
-        "en": "That park was not clean.",
-        "zhHant": "那座公園不乾淨。"
+        "en": "That room was not clean.",
+        "zhHant": "那個房間不乾淨。"
       }
     ]
   },
@@ -312,44 +348,53 @@
         "kind": "form",
         "ja": "きのう、（　）レストランで晩ご飯を食べました。",
         "furigana": "きのう、（　）レストランで{晩|ばん}ご{飯|はん}を{食|た}べました。",
-        "options": ["{静|しず}かな", "{静|しず}か", "{静|しず}かの", "{静|しず}かい"],
+        "options": ["きれいな", "きれい", "きれいの", "きれいい"],
         "answer": 0,
-        "en": "Yesterday I had dinner at a quiet restaurant.",
-        "zhHant": "昨天我在一家安靜的餐廳吃了晚餐。"
+        "en": "Yesterday I had dinner at a clean restaurant.",
+        "zhHant": "我昨天在一家乾淨的餐廳吃了晚餐。"
       },
       {
         "kind": "form",
-        "ja": "これは（　）カメラです。",
-        "furigana": "これは（　）カメラです。",
+        "ja": "これは（　）車です。",
+        "furigana": "これは（　）{車|くるま}です。",
         "options": ["{高|たか}いな", "{高|たか}いの", "{高|たか}く", "{高|たか}い"],
         "answer": 3,
-        "en": "This is an expensive camera.",
-        "zhHant": "這是很貴的相機。"
+        "en": "This is an expensive car.",
+        "zhHant": "這是一輛昂貴的車。"
       },
       {
         "kind": "form",
-        "ja": "公園に（　）花があります。",
-        "furigana": "{公園|こうえん}に（　）{花|はな}があります。",
-        "options": ["きれい", "きれいな", "きれいの", "きれく"],
+        "ja": "家に（　）犬がいます。",
+        "furigana": "{家|いえ}に（　）{犬|いぬ}がいます。",
+        "options": ["{元気|げんき}", "{元気|げんき}な", "{元気|げんき}の", "{元気|げんき}く"],
         "answer": 1,
-        "en": "There are pretty flowers in the park.",
-        "zhHant": "公園裡有漂亮的花。"
+        "en": "There is a lively dog at home.",
+        "zhHant": "家裡有一隻活潑的狗。"
+      },
+      {
+        "kind": "form",
+        "ja": "元気（　）子供ですね。",
+        "furigana": "{元気|げんき}（　）{子供|こども}ですね。",
+        "options": ["な", "の", "い", "を"],
+        "answer": 0,
+        "en": "What a lively child.",
+        "zhHant": "真是個有活力的孩子呢。"
       }
     ],
     "order": [
       {
         "prefix": "デパートで",
-        "pieces": ["{赤|あか}い", "{靴|くつ}", "を", "{買|か}い"],
+        "pieces": ["{白|しろ}い", "シャツ", "を", "{買|か}い"],
         "suffix": "ました。",
-        "en": "I bought red shoes at the department store.",
-        "zhHant": "我在百貨公司買了紅色的鞋子。"
+        "en": "I bought a white shirt at the department store.",
+        "zhHant": "我在百貨公司買了白襯衫。"
       },
       {
         "prefix": "ここは",
-        "pieces": ["とても", "にぎやか", "な", "{町|まち}"],
+        "pieces": ["とても", "きれい", "な", "{店|みせ}"],
         "suffix": "ですね。",
-        "en": "This is a very lively town, isn't it?",
-        "zhHant": "這裡是個很熱鬧的城市呢。"
+        "en": "This is a very pretty shop, isn't it?",
+        "zhHant": "這是一家很漂亮的店呢。"
       }
     ]
   },
@@ -420,28 +465,28 @@
       },
       {
         "kind": "particle",
-        "ja": "姉（　）ギターが上手です。",
-        "furigana": "{姉|あね}（　）ギターが{上手|じょうず}です。",
+        "ja": "母（　）料理が上手です。",
+        "furigana": "{母|はは}（　）{料理|りょうり}が{上手|じょうず}です。",
         "options": ["を", "に", "は", "で"],
         "answer": 2,
-        "en": "My older sister is good at the guitar.",
-        "zhHant": "我姊姊很會彈吉他。"
+        "en": "My mother is good at cooking.",
+        "zhHant": "我媽媽很會做菜。"
       }
     ],
     "order": [
       {
         "prefix": "わたしは",
-        "pieces": ["{日本|にほん}", "の", "{歌|うた}が", "{好|す}き"],
+        "pieces": ["{日本|にほん}", "の", "{映画|えいが}が", "{好|す}き"],
         "suffix": "です。",
-        "en": "I like Japanese songs.",
-        "zhHant": "我喜歡日本的歌。"
+        "en": "I like Japanese movies.",
+        "zhHant": "我喜歡日本電影。"
       },
       {
-        "prefix": "{弟|おとうと}は",
-        "pieces": ["{絵|え}が", "{上手|じょうず}", "じゃ", "ありません"],
+        "prefix": "{父|ちち}は",
+        "pieces": ["{料理|りょうり}が", "{上手|じょうず}", "じゃ", "ありません"],
         "suffix": "。",
-        "en": "My younger brother is not good at drawing.",
-        "zhHant": "我弟弟不太會畫畫。"
+        "en": "My father is not good at cooking.",
+        "zhHant": "我爸爸不擅長做菜。"
       }
     ]
   },
@@ -494,39 +539,39 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "わたしはおなか（　）痛いです。",
-        "furigana": "わたしはおなか（　）{痛|いた}いです。",
+        "ja": "わたしは目（　）悪いです。",
+        "furigana": "わたしは{目|め}（　）{悪|わる}いです。",
         "options": ["を", "が", "に", "で"],
         "answer": 1,
-        "en": "I have a stomachache.",
-        "zhHant": "我肚子痛。"
+        "en": "My eyesight is bad.",
+        "zhHant": "我的視力不好。"
       },
       {
         "kind": "particle",
-        "ja": "このホテル（　）部屋が広いです。",
-        "furigana": "このホテル（　）{部屋|へや}が{広|ひろ}いです。",
+        "ja": "このホテル（　）部屋が大きいです。",
+        "furigana": "このホテル（　）{部屋|へや}が{大|おお}きいです。",
         "options": ["を", "に", "は", "へ"],
         "answer": 2,
-        "en": "This hotel has spacious rooms.",
-        "zhHant": "這家飯店的房間很寬敞。"
+        "en": "This hotel has big rooms.",
+        "zhHant": "這間飯店的房間很大。"
       },
       {
         "kind": "particle",
-        "ja": "この公園は花（　）きれいです。",
-        "furigana": "この{公園|こうえん}は{花|はな}（　）きれいです。",
+        "ja": "この山は花（　）きれいです。",
+        "furigana": "この{山|やま}は{花|はな}（　）きれいです。",
         "options": ["を", "に", "と", "が"],
         "answer": 3,
-        "en": "The flowers in this park are beautiful.",
-        "zhHant": "這座公園的花很漂亮。"
+        "en": "The flowers on this mountain are beautiful.",
+        "zhHant": "這座山的花很漂亮。"
       }
     ],
     "order": [
       {
-        "prefix": "わたしの{兄|あに}は",
-        "pieces": ["{背|せ}", "が", "{高|たか}く", "ない"],
+        "prefix": "わたしの{家|いえ}は",
+        "pieces": ["{部屋|へや}", "が", "{多|おお}く", "ない"],
         "suffix": "です。",
-        "en": "My older brother is not tall.",
-        "zhHant": "我哥哥個子不高。"
+        "en": "My house doesn't have many rooms.",
+        "zhHant": "我家的房間不多。"
       }
     ]
   }

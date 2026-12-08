@@ -35,6 +35,7 @@ export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
   if (quiz.ja) q.prompt = ja(quiz.ja)
   if (quiz.ask) q.ask = quiz.ask
   if (quiz.translation) q.translation = quiz.translation
+  if (quiz.gloss) q.gloss = quiz.gloss
   return q
 }
 

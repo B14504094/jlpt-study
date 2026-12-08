@@ -9,45 +9,45 @@
         {"kind":"guide"}
       ]
     },
-    {"id":"first-steps","title":{"en":"First words and particles","zhHant":"第一批單字與助詞"},"about":{"en":"Your first words, kanji and grammar, with the particles that hold a sentence together and the words for this, that and which.","zhHant":"學習第一批單字、漢字和文法，以及把句子串起來的助詞和『這、那、哪』的說法。"},
+    {"id":"first-steps","title":{"en":"First words and particles","zhHant":"第一批單字與助詞"},"about":{"en":"Your first words, kanji and grammar: saying what something is, the particles も, の, と and や, and the words for this, that and which.","zhHant":"學習第一批單字、漢字和文法：說明某樣東西是什麼、助詞「も」「の」「と」「や」，以及『這、那、哪』的說法。"},
       "steps": [
         {"kind":"vocab","lesson":37},
         {"kind":"vocab","lesson":1},
         {"kind":"vocab","lesson":2},
+        {"kind":"vocab","lesson":3},
+        {"kind":"vocab","lesson":4},
+        {"kind":"vocab","lesson":5},
         {"kind":"grammar","lesson":1},
         {"kind":"kanji","lesson":1},
-        {"kind":"topic","topic":"particles"},
-        {"kind":"vocab","lesson":3},
         {"kind":"grammar","lesson":2},
         {"kind":"topic","topic":"kosoado"}
       ]
     },
-    {"id":"numbers-questions","title":{"en":"Numbers and questions","zhHant":"數字與疑問"},"about":{"en":"Count things, tell the time and ask questions.","zhHant":"學會數東西、說時間和提問。"},
+    {"id":"numbers-questions","title":{"en":"Numbers and questions","zhHant":"數字與疑問"},"about":{"en":"Verbs and their polite past, count things, tell the time and ask questions.","zhHant":"學習動詞和禮貌體的過去式，學會數東西、說時間和提問。"},
       "steps": [
-        {"kind":"vocab","lesson":4},
-        {"kind":"vocab","lesson":5},
+        {"kind":"vocab","lesson":6},
         {"kind":"kanji","lesson":2},
         {"kind":"grammar","lesson":3},
         {"kind":"topic","topic":"numbers"},
-        {"kind":"vocab","lesson":6},
+        {"kind":"vocab","lesson":7},
         {"kind":"grammar","lesson":4},
         {"kind":"topic","topic":"question-words"}
       ]
     },
-    {"id":"daily-life","title":{"en":"Daily life","zhHant":"日常生活"},"about":{"en":"Adjectives, invitations and wishes.","zhHant":"學習形容詞，以及邀請與願望的說法。"},
+    {"id":"daily-life","title":{"en":"Daily life","zhHant":"日常生活"},"about":{"en":"Words for describing things, then adjectives, a closer look at particles, invitations and wishes.","zhHant":"先學描述事物的單字，再學形容詞、深入認識助詞，以及邀請與願望的說法。"},
       "steps": [
-        {"kind":"vocab","lesson":7},
         {"kind":"vocab","lesson":8},
-        {"kind":"kanji","lesson":3},
-        {"kind":"grammar","lesson":5},
         {"kind":"vocab","lesson":9},
+        {"kind":"kanji","lesson":3},
+        {"kind":"vocab","lesson":10},
+        {"kind":"vocab","lesson":11},
+        {"kind":"grammar","lesson":5},
+        {"kind":"topic","topic":"particles"},
         {"kind":"grammar","lesson":6}
       ]
     },
     {"id":"linking","title":{"en":"Joining sentences","zhHant":"連接句子"},"about":{"en":"Join sentences with conjunctions, learn verb pairs such as {開|あ}く and {開|あ}ける, and choose what to say in everyday situations.","zhHant":"學習用接續詞連接句子，以及「{開|あ}く」和「{開|あ}ける」這類成對的動詞，並練習在日常情境中選擇該說的話。"},
       "steps": [
-        {"kind":"vocab","lesson":10},
-        {"kind":"vocab","lesson":11},
         {"kind":"kanji","lesson":4},
         {"kind":"grammar","lesson":7},
         {"kind":"topic","topic":"conjunctions"},

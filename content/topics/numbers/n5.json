@@ -175,13 +175,13 @@
         {
           "id": "n5-q-numbers-05",
           "ask": { "en": "How do you read the price?", "zhHant": "這個價錢怎麼唸？" },
-          "ja": "このシャツは3,600{円|えん}です。",
-          "options": ["さんぜんろっぴゃくえん", "さんせんろくひゃくえん", "さんぜんろくひゃくえん", "さんせんろっぴゃくえん"],
+          "ja": "このシャツは3,500{円|えん}です。",
+          "options": ["さんぜんごひゃくえん", "さんせんごひゃくえん", "さんぜんごじゅうえん", "さんぜんごえん"],
           "answer": 0,
-          "translation": { "en": "This shirt is 3,600 yen.", "zhHant": "這件襯衫 3,600 日圓。" },
+          "translation": { "en": "This shirt is 3,500 yen.", "zhHant": "這件襯衫 3,500 日圓。" },
           "explain": {
-            "en": "3,600 is 3,000 + 600, and both parts change their sound: さんぜん + ろっぴゃく.",
-            "zhHant": "3,600 是 3,000＋600，兩個部分都會變音：「さんぜん」＋「ろっぴゃく」。"
+            "en": "3,500 is 3,000 + 500. Only 3,000 changes its sound: さんぜん. 500 stays ごひゃく.",
+            "zhHant": "3,500 是 3,000＋500。只有 3,000 會變音：「さんぜん」，500 則維持「ごひゃく」。"
           }
         },
         {
@@ -497,11 +497,11 @@
         },
         {
           "id": "n5-q-numbers-14",
-          "ask": { "en": "There were six dogs. Which fits the blank?", "zhHant": "有六隻狗。空格要填哪一個？" },
-          "ja": "{公園|こうえん}に{犬|いぬ}が（　）いました。",
+          "ask": { "en": "There were six cats. Which fits the blank?", "zhHant": "有六隻貓。空格要填哪一個？" },
+          "ja": "うちに{猫|ねこ}が（　）いました。",
           "options": ["ろっぴき", "ろくひき", "ろっひき", "ろくぴき"],
           "answer": 0,
-          "translation": { "en": "There were six dogs in the park.", "zhHant": "公園裡有六隻狗。" },
+          "translation": { "en": "There were six cats at home.", "zhHant": "家裡有六隻貓。" },
           "explain": {
             "en": "After 6, ろく shortens to ろっ and h becomes p: ろっぴき. The two changes always come together.",
             "zhHant": "接在 6 後面，「ろく」縮成「ろっ」，h 變成 p：「ろっぴき」。這兩個變化一定同時出現。"
@@ -596,11 +596,11 @@
         },
         {
           "id": "n5-q-numbers-18",
-          "ask": { "en": "You borrowed three books. Which fits the blank?", "zhHant": "你借了三本書。空格要填哪一個？" },
-          "ja": "{図書館|としょかん}で{本|ほん}を（　）{借|か}りました。",
+          "ask": { "en": "You bought three books. Which fits the blank?", "zhHant": "你買了三本書。空格要填哪一個？" },
+          "ja": "デパートで{本|ほん}を（　）{買|か}いました。",
           "options": ["3{冊|さつ}", "3{本|ぼん}", "3{枚|まい}", "3{個|こ}"],
           "answer": 0,
-          "translation": { "en": "I borrowed three books from the library.", "zhHant": "我在圖書館借了三本書。" },
+          "translation": { "en": "I bought three books at the department store.", "zhHant": "我在百貨公司買了三本書。" },
           "explain": {
             "en": "Books are counted with 〜{冊|さつ}. 〜{本|ほん} looks like the Chinese measure word for books, but in Japanese it counts long, thin things.",
             "zhHant": "書要用「〜{冊|さつ}」來數。「〜{本|ほん}」看起來像中文數書的量詞，但在日語裡是用來數細長的東西。"
@@ -824,7 +824,7 @@
           "id": "n5-q-numbers-24",
           "ask": { "en": "It is 9:30. Which fits the blank?", "zhHant": "現在是 9 點 30 分。空格要填哪一個？" },
           "ja": "{今|いま}、9{時|じ}（　）です。",
-          "options": ["{半|はん}", "{分|ふん}", "{前|まえ}", "{時間|じかん}"],
+          "options": ["はん", "{分|ふん}", "{前|まえ}", "{時間|じかん}"],
           "answer": 0,
           "translation": { "en": "It's half past nine now.", "zhHant": "現在九點半。" },
           "explain": {
@@ -914,25 +914,25 @@
           "id": "n5-q-numbers-25",
           "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
           "options": [
-            "{毎日|まいにち}1{時間|じかん}{歩|ある}きます。",
-            "{毎日|まいにち}1{時間|じかん}に{歩|ある}きます。",
-            "{毎日|まいにち}1{時間|じかん}を{歩|ある}きます。",
-            "{毎日|まいにち}に1{時間|じかん}{歩|ある}きます。"
+            "{今日|きょう}1{時間|じかん}{勉強|べんきょう}します。",
+            "{今日|きょう}1{時間|じかん}に{勉強|べんきょう}します。",
+            "{今日|きょう}1{時間|じかん}を{勉強|べんきょう}します。",
+            "{今日|きょう}に1{時間|じかん}{勉強|べんきょう}します。"
           ],
           "answer": 0,
           "explain": {
-            "en": "A length of time takes no particle. に marks a point in time (7{時|じ}に), and {毎日|まいにち} never takes に either.",
-            "zhHant": "時間長度後面不加助詞。「に」用在時間點（「7{時|じ}に」），「{毎日|まいにち}」後面也不加「に」。"
+            "en": "A length of time takes no particle. に marks a point in time (7{時|じ}に), and {今日|きょう} never takes に either.",
+            "zhHant": "時間長度後面不加助詞。「に」用在時間點（「7{時|じ}に」），「{今日|きょう}」後面也不加「に」。"
           }
         },
         {
           "id": "n5-q-numbers-26",
-          "ask": { "en": "How do you say \"one week\"?", "zhHant": "『一個星期』怎麼說？" },
-          "options": ["いっしゅうかん", "いちしゅうかん", "ひとしゅうかん", "いっしゅかん"],
+          "ask": { "en": "How do you say \"one minute\"?", "zhHant": "『一分鐘』怎麼說？" },
+          "options": ["いっぷん", "いちふん", "いっふん", "いちぷん"],
           "answer": 0,
           "explain": {
-            "en": "Before the s sound of しゅうかん, 1 becomes いっ. Keep the long う in しゅう, too.",
-            "zhHant": "在「しゅうかん」的 s 音前面，1 變成「いっ」。另外「しゅう」是長音，不要唸短。"
+            "en": "With 1 minute, 1 becomes いっ and ふん turns into ぷん: いっぷん. The sound change happens in both parts, never in just one.",
+            "zhHant": "『一分鐘』的 1 變成「いっ」，「ふん」同時變成「ぷん」：「いっぷん」。兩個部分一起變音，不會只變一邊。"
           }
         }
       ]
@@ -1006,10 +1006,10 @@
         {
           "id": "n5-q-numbers-28",
           "ask": { "en": "You want to know the price. Which fits the blank?", "zhHant": "你想知道價錢。空格要填哪一個？" },
-          "ja": "このかばんは（　）ですか。",
+          "ja": "この{本|ほん}は（　）ですか。",
           "options": ["いくら", "いくつ", "{何歳|なんさい}", "どこ"],
           "answer": 0,
-          "translation": { "en": "How much is this bag?", "zhHant": "這個包包多少錢？" },
+          "translation": { "en": "How much is this book?", "zhHant": "這本書多少錢？" },
           "explain": {
             "en": "いくら asks how much money. いくつ asks how many (or a child's age), {何歳|なんさい} asks someone's age, and どこ asks where.",
             "zhHant": "「いくら」問多少錢。「いくつ」問幾個（或小孩的年齡），「{何歳|なんさい}」問年齡，「どこ」問地點。"
@@ -1056,10 +1056,10 @@
           "id": "n5-q-numbers-29",
           "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
           "options": [
-            "{鉛筆|えんぴつ}を{二本|にほん}{買|か}いました。",
-            "{二本|にほん}を{鉛筆|えんぴつ}{買|か}いました。",
-            "{鉛筆|えんぴつ}を{二本|にほん}を{買|か}いました。",
-            "{鉛筆|えんぴつ}に{二本|にほん}{買|か}いました。"
+            "ペンを{二本|にほん}{買|か}いました。",
+            "{二本|にほん}をペン{買|か}いました。",
+            "ペンを{二本|にほん}を{買|か}いました。",
+            "ペンに{二本|にほん}{買|か}いました。"
           ],
           "answer": 0,
           "explain": {
@@ -1070,10 +1070,10 @@
         {
           "id": "n5-q-numbers-30",
           "ask": { "en": "There are three children. Which fits the blank?", "zhHant": "有三個小孩。空格要填哪一個？" },
-          "ja": "{庭|にわ}に{子供|こども}が（　）います。",
+          "ja": "{学校|がっこう}に{子供|こども}が（　）います。",
           "options": ["{三人|さんにん}", "{三人|さんにん}を", "{三|みっ}つ", "{三匹|さんびき}"],
           "answer": 0,
-          "translation": { "en": "There are three children in the garden.", "zhHant": "院子裡有三個小孩。" },
+          "translation": { "en": "There are three children at school.", "zhHant": "學校裡有三個小孩。" },
           "explain": {
             "en": "People are counted with 〜{人|にん}, and the number goes straight before the verb with no particle. 〜{匹|ひき} is for animals, and 〜つ is not used for people.",
             "zhHant": "人用「〜{人|にん}」來數，數量詞直接放在動詞前面，不加助詞。「〜{匹|ひき}」是數動物的，「〜つ」不能用來數人。"

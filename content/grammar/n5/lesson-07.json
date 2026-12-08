@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "図書館へ（　）、本を借りました。",
-        "furigana": "{図書館|としょかん}へ（　）、{本|ほん}を{借|か}りました。",
+        "ja": "店へ（　）、本を買いました。",
+        "furigana": "{店|みせ}へ（　）、{本|ほん}を{買|か}いました。",
         "options": ["{行|い}いて", "{行|い}きて", "{行|い}って", "{行|い}んで"],
         "answer": 2,
-        "en": "I went to the library and borrowed a book.",
-        "zhHant": "我去圖書館借了書。"
+        "en": "I went to the shop and bought a book.",
+        "zhHant": "我去了店裡，買了書。"
       },
       {
         "kind": "form",
@@ -83,11 +83,11 @@
         "zhHant": "我要回家做好吃的晚餐。"
       },
       {
-        "prefix": "{毎朝|まいあさ}シャワー",
-        "pieces": ["を", "{浴|あ}びて", "{冷|つめ}たい", "{牛乳|ぎゅうにゅう}"],
+        "prefix": "{毎朝|まいあさ}パン",
+        "pieces": ["を", "{食|た}べて", "おいしい", "コーヒー"],
         "suffix": "を{飲|の}みます。",
-        "en": "Every morning I take a shower and drink cold milk.",
-        "zhHant": "我每天早上沖完澡後喝冰牛奶。"
+        "en": "Every morning I eat bread and drink delicious coffee.",
+        "zhHant": "我每天早上吃麵包，喝好喝的咖啡。"
       }
     ]
   },
@@ -140,12 +140,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "すみません、ドアを（　）ください。",
-        "furigana": "すみません、ドアを（　）ください。",
-        "options": ["{閉|し}める", "{閉|し}めて", "{閉|し}めます", "{閉|し}めた"],
+        "ja": "すみません、名前を（　）ください。",
+        "furigana": "すみません、{名前|なまえ}を（　）ください。",
+        "options": ["{書|か}く", "{書|か}いて", "{書|か}きます", "{書|か}いた"],
         "answer": 1,
-        "en": "Excuse me, please close the door.",
-        "zhHant": "不好意思，請把門關上。"
+        "en": "Excuse me, please write your name.",
+        "zhHant": "不好意思，請寫下名字。"
       },
       {
         "kind": "form",
@@ -169,10 +169,10 @@
     "order": [
       {
         "prefix": "すみません、その",
-        "pieces": ["{黒|くろ}い", "かばん", "を", "{見|み}せて"],
+        "pieces": ["{新|あたら}しい", "{写真|しゃしん}", "を", "{見|み}て"],
         "suffix": "ください。",
-        "en": "Excuse me, please show me that black bag.",
-        "zhHant": "不好意思，請讓我看一下那個黑色的包包。"
+        "en": "Excuse me, please look at that new photo.",
+        "zhHant": "不好意思，請看那張新照片。"
       }
     ]
   },
@@ -225,12 +225,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "妹は今、部屋で本を（　）います。",
-        "furigana": "{妹|いもうと}は{今|いま}、{部屋|へや}で{本|ほん}を（　）います。",
+        "ja": "母は今、部屋で本を（　）います。",
+        "furigana": "{母|はは}は{今|いま}、{部屋|へや}で{本|ほん}を（　）います。",
         "options": ["{読|よ}み", "{読|よ}んで", "{読|よ}む", "{読|よ}んだ"],
         "answer": 1,
-        "en": "My younger sister is reading a book in her room now.",
-        "zhHant": "妹妹現在正在房間裡看書。"
+        "en": "My mother is reading a book in her room now.",
+        "zhHant": "我媽媽現在在房間裡看書。"
       },
       {
         "kind": "form",
@@ -253,11 +253,11 @@
     ],
     "order": [
       {
-        "prefix": "{母|はは}は{今|いま}、{台所|だいどころ}",
-        "pieces": ["で", "{弟|おとうと}の", "お{弁当|べんとう}を", "{作|つく}って"],
+        "prefix": "{母|はは}は{今|いま}、",
+        "pieces": ["{家|いえ}", "で", "{晩|ばん}ご{飯|はん}を", "{作|つく}って"],
         "suffix": "います。",
-        "en": "My mother is making my younger brother's lunch in the kitchen now.",
-        "zhHant": "媽媽現在正在廚房做弟弟的便當。"
+        "en": "My mother is making dinner at home now.",
+        "zhHant": "我媽媽現在在家裡做晚餐。"
       }
     ]
   },
@@ -319,30 +319,30 @@
       },
       {
         "kind": "particle",
-        "ja": "姉は病院（　）働いています。",
-        "furigana": "{姉|あね}は{病院|びょういん}（　）{働|はたら}いています。",
+        "ja": "母は病院（　）働いています。",
+        "furigana": "{母|はは}は{病院|びょういん}（　）{働|はたら}いています。",
         "options": ["に", "を", "へ", "で"],
         "answer": 3,
-        "en": "My older sister works at a hospital.",
-        "zhHant": "我姊姊在醫院工作。"
+        "en": "My mother works at a hospital.",
+        "zhHant": "我媽媽在醫院工作。"
       },
       {
         "kind": "form",
-        "ja": "「あの人を知っていますか。」「いいえ、（　）。」",
-        "furigana": "「あの{人|ひと}を{知|し}っていますか。」「いいえ、（　）。」",
-        "options": ["{知|し}っていません", "{知|し}りません", "{知|し}ってありません", "{知|し}りていません"],
-        "answer": 1,
-        "en": "\"Do you know that person?\" \"No, I don't.\"",
-        "zhHant": "『你認識那個人嗎？』『不，我不認識。』"
+        "ja": "「車を持っていますか。」「いいえ、（　）。」",
+        "furigana": "「{車|くるま}を{持|も}っていますか。」「いいえ、（　）。」",
+        "options": ["{持|も}っていません", "{持|も}ちません", "{持|も}ってありません", "{持|も}ちていません"],
+        "answer": 0,
+        "en": "\"Do you have a car?\" \"No, I don't.\"",
+        "zhHant": "『你有車嗎？』『不，我沒有。』"
       }
     ],
     "order": [
       {
-        "prefix": "{兄|あに}は{今|いま}、",
+        "prefix": "{父|ちち}は{今|いま}、",
         "pieces": ["{東京|とうきょう}", "の", "{会社|かいしゃ}で", "{働|はたら}いて"],
         "suffix": "います。",
-        "en": "My older brother now works at a company in Tokyo.",
-        "zhHant": "我哥哥現在在東京的公司上班。"
+        "en": "My father now works at a company in Tokyo.",
+        "zhHant": "我爸爸現在在東京的公司工作。"
       }
     ]
   },
@@ -395,12 +395,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "すみません、窓を（　）もいいですか。",
-        "furigana": "すみません、{窓|まど}を（　）もいいですか。",
-        "options": ["{開|あ}け", "{開|あ}ける", "{開|あ}けて", "{開|あ}けた"],
+        "ja": "すみません、写真を（　）もいいですか。",
+        "furigana": "すみません、{写真|しゃしん}を（　）もいいですか。",
+        "options": ["{見|み}", "{見|み}る", "{見|み}て", "{見|み}た"],
         "answer": 2,
-        "en": "Excuse me, may I open the window?",
-        "zhHant": "不好意思，我可以開窗戶嗎？"
+        "en": "Excuse me, may I look at the photo?",
+        "zhHant": "不好意思，我可以看這張照片嗎？"
       },
       {
         "kind": "particle",
@@ -413,21 +413,21 @@
       },
       {
         "kind": "form",
-        "ja": "このお菓子を全部食べても（　）。",
-        "furigana": "このお{菓子|かし}を{全部|ぜんぶ}{食|た}べても（　）。",
+        "ja": "このパンを食べても（　）。",
+        "furigana": "このパンを{食|た}べても（　）。",
         "options": ["いいですか", "ください", "ませんか", "でしたか"],
         "answer": 0,
-        "en": "May I eat all of these sweets?",
-        "zhHant": "這些點心我可以全部吃掉嗎？"
+        "en": "May I eat this bread?",
+        "zhHant": "我可以吃這個麵包嗎？"
       }
     ],
     "order": [
       {
         "prefix": "すみません、",
-        "pieces": ["この", "{傘|かさ}を", "{借|か}りても", "いい"],
+        "pieces": ["この", "{傘|かさ}を", "{使|つか}っても", "いい"],
         "suffix": "ですか。",
-        "en": "Excuse me, may I borrow this umbrella?",
-        "zhHant": "不好意思，我可以借這把傘嗎？"
+        "en": "Excuse me, may I use this umbrella?",
+        "zhHant": "不好意思，我可以用這把傘嗎？"
       }
     ]
   },
@@ -508,11 +508,11 @@
     ],
     "order": [
       {
-        "prefix": "{図書館|としょかん}では",
-        "pieces": ["{大|おお}きい", "{声|こえ}で", "{話|はな}しては", "いけ"],
+        "prefix": "{学校|がっこう}では",
+        "pieces": ["テレビ", "を", "{見|み}ては", "いけ"],
         "suffix": "ません。",
-        "en": "You must not talk loudly in the library.",
-        "zhHant": "在圖書館裡不可以大聲說話。"
+        "en": "You must not watch TV at school.",
+        "zhHant": "在學校不可以看電視。"
       }
     ]
   }
