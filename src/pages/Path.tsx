@@ -1,5 +1,5 @@
-import { useEffect, useMemo } from 'react'
-import { Link, useParams } from 'react-router'
+import { useEffect, useId, useMemo, useState, type ReactNode } from 'react'
+import { Link, useParams, useSearchParams } from 'react-router'
 import { parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
@@ -53,7 +53,7 @@ function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; lev
     <button
       type="button"
       // Smaller than btn(): one sits on every step. Still 44 px tall for a finger.
-      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-white px-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+      className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
       aria-describedby={describedBy}
       data-testid={`${skipped ? 'unskip' : 'skip'}-${pathStepKey(step)}`}
       onClick={() => (skipped ? unskip(key) : skip(key))}
@@ -116,8 +116,8 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
   const titleId = `step-title-${pathStepKey(step)}`
   return (
     <div
-      className={`flex items-center gap-2 rounded-2xl border bg-white pr-3 hover:border-indigo-300 dark:bg-slate-900 dark:hover:border-indigo-700 ${
-        current ? 'border-indigo-500 ring-2 ring-indigo-200 dark:border-indigo-400 dark:ring-indigo-900' : 'border-slate-200 dark:border-slate-800'
+      className={`surface flex items-center gap-2 rounded-2xl pr-2 hover:border-indigo-300 dark:hover:border-indigo-700 ${
+        current ? 'border-indigo-500! ring-2 ring-indigo-200 dark:border-indigo-400! dark:ring-indigo-900' : ''
       }`}
     >
       <Link
@@ -140,10 +140,12 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
           ) : null}
         </span>
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">
-            {p.skipped && <SkippedLabel />}
-            <span>{t(`path.kind.${step.kind}` as Key)}</span>
-          </div>
+          {(p.skipped || step.kind === 'topic') && (
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium text-slate-600 dark:text-slate-400">
+              {p.skipped && <SkippedLabel />}
+              {step.kind === 'topic' && <span>{t('path.kind.topic')}</span>}
+            </div>
+          )}
           <div id={titleId} className="truncate font-semibold">
             <StepTitle step={step} data={data} />
           </div>
@@ -211,10 +213,15 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
   const next = nextStep(path, input)
   const totals = pathTotals(path, input)
   const skipped = skippedSteps(path, input)
+  // ?stage=… (the sidebar on a computer) opens that stage and scrolls to it.
+  const focusStage = useSearchParams()[0].get('stage') ?? undefined
+  useEffect(() => {
+    if (focusStage) document.getElementById(`stage-${focusStage}`)?.scrollIntoView({ block: 'start', behavior: 'instant' })
+  }, [focusStage])
   return (
     <div data-testid="path">
-      <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('path.intro')}</p>
       <Card className="mb-5">
+        <About className="-mt-1 mb-2">{t('path.intro')}</About>
         <ProgressBar value={totals.done} max={totals.total} />
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
           {t('path.progress', { n: totals.done, m: totals.total })}
@@ -247,28 +254,110 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
         )}
       </Card>
       <ol className="grid grid-cols-1 gap-6">
-        {path.stages.map((stage, si) => {
-          const done = stage.steps.filter((s) => stepState(s, input).complete).length
-          return (
-            <li key={stage.id} data-testid={`stage-${stage.id}`}>
-              <div className="mb-2 flex items-baseline justify-between gap-2">
-                <h2 className="text-lg font-bold">
-                  {si + 1}. <Loc text={stage.title} />
-                </h2>
-                <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
-              </div>
-              <Loc text={stage.about} block className="mb-2 text-sm text-slate-600 dark:text-slate-300" />
-              <div className="grid grid-cols-1 gap-2">
-                {stage.steps.map((step, ti) => (
-                  <StepRow key={pathStepKey(step)} step={step} data={data} input={input} current={next?.stage === si && next.step === ti} />
-                ))}
-              </div>
-            </li>
-          )
-        })}
+        {path.stages.map((stage, si) => (
+          <StageView key={stage.id} n={si + 1} stage={stage} data={data} input={input} current={next?.stage === si ? next.step : undefined} focus={focusStage === stage.id} />
+        ))}
       </ol>
       {skipped.length > 0 && <SkippedList data={data} steps={skipped} />}
     </div>
+  )
+}
+
+/** A short explanation shown on request: a small "About" button that opens it in place. */
+function About({ children, className = '' }: { children: ReactNode; className?: string }) {
+  const t = useT()
+  const [open, setOpen] = useState(false)
+  const id = useId()
+  return (
+    <div className={className}>
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls={id}
+        onClick={() => setOpen(!open)}
+        className="-mx-2 inline-flex min-h-11 items-center gap-1 rounded-lg px-2 text-sm font-medium text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
+      >
+        {t('path.about')}
+        <ChevronRight className={`h-4 w-4 transition-transform ${open ? 'rotate-90' : ''}`} />
+      </button>
+      <div id={id} hidden={!open} className="text-sm text-slate-600 dark:text-slate-300">
+        {children}
+      </div>
+    </div>
+  )
+}
+
+/**
+ * One stage of the path. A finished stage is folded to its title and progress (tap to open it); the stage
+ * the learner is in shows what it is about, the others keep that behind "About".
+ */
+function StageView({
+  n,
+  stage,
+  data,
+  input,
+  current,
+  focus,
+}: {
+  n: number
+  stage: PathFile['stages'][number]
+  data: LevelOutline
+  input: PathInput
+  /** Index of the next step when it is in this stage. */
+  current: number | undefined
+  focus: boolean
+}) {
+  const t = useT()
+  const done = stage.steps.filter((s) => stepState(s, input).complete).length
+  const finished = done === stage.steps.length
+  const [open, setOpen] = useState(!finished || focus)
+  useEffect(() => {
+    if (focus) setOpen(true)
+  }, [focus])
+  const head = (
+    <>
+      <h2 className="min-w-0 flex-1 text-lg font-bold">
+        {n}. <Loc text={stage.title} />
+      </h2>
+      {finished ? (
+        <CheckIcon className="shrink-0 text-emerald-600 dark:text-emerald-400" />
+      ) : null}
+      <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('level.lessonProgress', { n: done, m: stage.steps.length })}</span>
+    </>
+  )
+  return (
+    <li id={`stage-${stage.id}`} data-testid={`stage-${stage.id}`} data-finished={finished} className="scroll-mt-20">
+      {finished ? (
+        <button
+          type="button"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+          className="flex w-full items-center gap-2 rounded-xl py-1 text-left"
+          data-testid={`stage-toggle-${stage.id}`}
+        >
+          <ChevronRight className={`h-4 w-4 shrink-0 text-slate-500 transition-transform ${open ? 'rotate-90' : ''}`} />
+          {head}
+        </button>
+      ) : (
+        <div className="flex items-baseline gap-2">{head}</div>
+      )}
+      {open && (
+        <>
+          {current !== undefined ? (
+            <Loc text={stage.about} block className="mb-2 text-sm text-slate-600 dark:text-slate-300" />
+          ) : (
+            <About className="mb-1">
+              <Loc text={stage.about} block />
+            </About>
+          )}
+          <div className="mt-1 grid grid-cols-1 gap-2.5 lg:grid-cols-2">
+            {stage.steps.map((step, ti) => (
+              <StepRow key={pathStepKey(step)} step={step} data={data} input={input} current={current === ti} />
+            ))}
+          </div>
+        </>
+      )}
+    </li>
   )
 }
 

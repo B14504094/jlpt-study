@@ -8,6 +8,7 @@ import type { ChoiceQuestion } from '../lib/types.ts'
 import { CheckIcon } from './icons.tsx'
 import { allowNextLeave, LeaveGuard } from './leaveGuard.ts'
 import { McView, OrderView, onControl } from './questions.tsx'
+import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, ProgressBar } from './ui.tsx'
 
 export type Answers = (number | null)[]
@@ -57,6 +58,9 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
   const latest = useRef(answers)
   latest.current = answers
   const finished = useRef(false)
+  // One question on the screen and nothing else: no navigation during a test.
+  useFocusMode()
+  const desktop = useMinWidth(DESKTOP)
 
   useEffect(() => {
     if (!finished.current) writeResume(resumeKey, { qids, index, answers, left } satisfies SavedTest)
@@ -103,94 +107,148 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
   const answered = answers.filter((a) => a !== null).length
   const last = index === questions.length - 1
 
+  const quit = (
+    <button
+      type="button"
+      className="-my-2 inline-flex min-h-11 shrink-0 items-center whitespace-nowrap px-2 font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
+      onClick={() => {
+        if (window.confirm(t('checkpoint.quitConfirm'))) {
+          finished.current = true
+          forgetRoute()
+          allowNextLeave()
+          navigate(quitTo)
+        }
+      }}
+    >
+      {t('practice.quit')}
+    </button>
+  )
+  const timer = minutes !== undefined && (
+    <span
+      role="timer"
+      className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 font-semibold tabular-nums ${left <= 60 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 dark:bg-slate-800'}`}
+      aria-label={t('checkpoint.timeLeft')}
+    >
+      {clock(Math.max(left, 0))}
+    </span>
+  )
+  const count = <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
+  const about = (
+    <>
+      {q.section && <span>· {t(`section.${q.section}` as Key)} </span>}
+      {q.itemType && <span>· {t(`item.${q.itemType}` as Key)} </span>}
+      {q.level && <span>· {q.level}</span>}
+    </>
+  )
+  const question = (
+    <div key={q.qid} data-testid="question" data-kind={q.kind}>
+      {q.kind === 'mc' ? (
+        <McView q={q} exam selected={answers[index]} revealed={false} onSelect={select} />
+      ) : (
+        <OrderView q={q} selected={answers[index]} revealed={false} onSelect={select} />
+      )}
+    </div>
+  )
+  const prevNext = (
+    <div className="mt-5 grid grid-cols-2 gap-2">
+      <Button variant="secondary" disabled={index === 0} onClick={() => setIndex(index - 1)}>
+        {t('checkpoint.prev')}
+      </Button>
+      {last ? (
+        <Button onClick={() => finish()} data-testid="finish">
+          {t('checkpoint.finish')}
+        </Button>
+      ) : (
+        <Button onClick={() => setIndex(index + 1)} data-testid="test-next">
+          {t('common.next')}
+        </Button>
+      )}
+    </div>
+  )
+  const grid = (
+    <div className="mt-2 flex flex-wrap gap-1.5" role="group" aria-label={t('checkpoint.sections')}>
+      {questions.map((x, i) => (
+        <button
+          key={x.qid}
+          type="button"
+          onClick={() => setIndex(i)}
+          aria-current={i === index ? 'step' : undefined}
+          aria-label={answers[i] !== null ? `${t('checkpoint.q', { a: i + 1, b: questions.length })} · ${t('checkpoint.answered')}` : t('checkpoint.q', { a: i + 1, b: questions.length })}
+          className={`relative h-11 w-11 rounded-lg text-sm font-semibold tabular-nums ${
+            i === index
+              ? 'bg-indigo-600 text-white'
+              : answers[i] !== null
+                ? 'bg-indigo-100 text-indigo-800 ring-2 ring-inset ring-indigo-500 dark:bg-indigo-950 dark:text-indigo-200 dark:ring-indigo-400'
+                : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
+          }`}
+        >
+          {i + 1}
+          {answers[i] !== null && <CheckIcon className="absolute right-0.5 top-0.5 h-3 w-3" />}
+        </button>
+      ))}
+    </div>
+  )
+  const finishEarly = !last && (
+    <Button variant="secondary" className="mt-4 w-full" onClick={() => finish()}>
+      {t('checkpoint.finish')}
+    </Button>
+  )
+  const leftText = <p className="mt-5 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.left', { n: questions.length - answered })}</p>
+
+  // On a computer the question is centred; the clock, progress and question list sit in a side panel.
+  if (desktop)
+    return (
+      <div data-testid="test" className="grid grid-cols-[minmax(0,1fr)_17rem] gap-10">
+        {guard && <LeaveGuard active message={t('checkpoint.quitConfirm')} />}
+        <div className="mx-auto w-full max-w-2xl">
+          <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">
+            {count} {about}
+          </p>
+          {question}
+          {prevNext}
+        </div>
+        <aside data-testid="test-side">
+          <div className="sticky top-6 grid gap-4">
+            <SideBox>
+              <div className="flex items-center gap-2 text-sm">
+                {count}
+                <span className="ml-auto" />
+                {timer}
+                {quit}
+              </div>
+              <ProgressBar value={answered} max={questions.length} className="mt-3" />
+              {leftText}
+              {grid}
+              {finishEarly}
+            </SideBox>
+            <SideBox title={t('practice.keysTitle')}>
+              <ul className="grid gap-1 text-sm text-slate-600 dark:text-slate-300">
+                <li>{t('practice.keysChoose')}</li>
+                <li>{t('practice.keysNext')}</li>
+              </ul>
+            </SideBox>
+          </div>
+        </aside>
+      </div>
+    )
+
   return (
     <div data-testid="test">
       {guard && <LeaveGuard active message={t('checkpoint.quitConfirm')} />}
       <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-        <span className="whitespace-nowrap font-semibold">{t('checkpoint.q', { a: index + 1, b: questions.length })}</span>
+        {count}
         {/* On a phone the section and question type take a row of their own. */}
-        <span className="order-last basis-full text-slate-600 sm:order-none sm:basis-auto dark:text-slate-400">
-          {q.section && <span>· {t(`section.${q.section}` as Key)} </span>}
-          {q.itemType && <span>· {t(`item.${q.itemType}` as Key)} </span>}
-          {q.level && <span>· {q.level}</span>}
-        </span>
+        <span className="order-last basis-full text-slate-600 sm:order-none sm:basis-auto dark:text-slate-400">{about}</span>
         <span className="ml-auto" />
-        {minutes !== undefined && (
-          <span
-            role="timer"
-            className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 font-semibold tabular-nums ${left <= 60 ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'bg-slate-200 dark:bg-slate-800'}`}
-            aria-label={t('checkpoint.timeLeft')}
-          >
-            {clock(Math.max(left, 0))}
-          </span>
-        )}
-        <button
-          type="button"
-          className="-my-2 inline-flex min-h-11 shrink-0 items-center whitespace-nowrap px-2 font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
-          onClick={() => {
-            if (window.confirm(t('checkpoint.quitConfirm'))) {
-              finished.current = true
-              forgetRoute()
-              allowNextLeave()
-              navigate(quitTo)
-            }
-          }}
-        >
-          {t('practice.quit')}
-        </button>
+        {timer}
+        {quit}
       </div>
       <ProgressBar value={answered} max={questions.length} className="mb-5" />
-
-      <div key={q.qid} data-testid="question" data-kind={q.kind}>
-        {q.kind === 'mc' ? (
-          <McView q={q} exam selected={answers[index]} revealed={false} onSelect={select} />
-        ) : (
-          <OrderView q={q} selected={answers[index]} revealed={false} onSelect={select} />
-        )}
-      </div>
-
-      <div className="mt-5 grid grid-cols-2 gap-2">
-        <Button variant="secondary" disabled={index === 0} onClick={() => setIndex(index - 1)}>
-          {t('checkpoint.prev')}
-        </Button>
-        {last ? (
-          <Button onClick={() => finish()} data-testid="finish">
-            {t('checkpoint.finish')}
-          </Button>
-        ) : (
-          <Button onClick={() => setIndex(index + 1)} data-testid="test-next">
-            {t('common.next')}
-          </Button>
-        )}
-      </div>
-
-      <p className="mt-5 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.left', { n: questions.length - answered })}</p>
-      <div className="mt-2 flex flex-wrap gap-1.5" role="group" aria-label={t('checkpoint.sections')}>
-        {questions.map((x, i) => (
-          <button
-            key={x.qid}
-            type="button"
-            onClick={() => setIndex(i)}
-            aria-current={i === index ? 'step' : undefined}
-            aria-label={answers[i] !== null ? `${t('checkpoint.q', { a: i + 1, b: questions.length })} · ${t('checkpoint.answered')}` : t('checkpoint.q', { a: i + 1, b: questions.length })}
-            className={`relative h-11 w-11 rounded-lg text-sm font-semibold tabular-nums ${
-              i === index
-                ? 'bg-indigo-600 text-white'
-                : answers[i] !== null
-                  ? 'bg-indigo-100 text-indigo-800 ring-2 ring-inset ring-indigo-500 dark:bg-indigo-950 dark:text-indigo-200 dark:ring-indigo-400'
-                  : 'bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
-            }`}
-          >
-            {i + 1}
-            {answers[i] !== null && <CheckIcon className="absolute right-0.5 top-0.5 h-3 w-3" />}
-          </button>
-        ))}
-      </div>
-      {!last && (
-        <Button variant="secondary" className="mt-4 w-full" onClick={() => finish()}>
-          {t('checkpoint.finish')}
-        </Button>
-      )}
+      {question}
+      {prevNext}
+      {leftText}
+      {grid}
+      {finishEarly}
     </div>
   )
 }

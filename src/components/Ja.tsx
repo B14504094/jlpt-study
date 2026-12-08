@@ -3,6 +3,7 @@ import { BLANK } from '../data/schema.ts'
 import { KANJI_RE, parseFurigana, segsReading, splitAt, type Seg } from '../lib/furigana.ts'
 import type { Mark } from '../lib/types.ts'
 import { useSettings, type FuriganaMode } from '../store/settings.ts'
+import { needsReading, useKnownKanji } from './knownKanji.ts'
 
 interface JaProps {
   /** Japanese text in furigana markup (`{漢字|かんじ}`); plain text is fine too. */
@@ -65,9 +66,9 @@ function overhangs(segs: Seg[]): Map<Seg, string> {
   return out
 }
 
-function renderSegs(segs: Seg[], withRt: boolean, prefix: string, hang: Map<Seg, string>, fill?: string): ReactNode[] {
+function renderSegs(segs: Seg[], withRt: boolean | ((s: Seg) => boolean), prefix: string, hang: Map<Seg, string>, fill?: string): ReactNode[] {
   return segs.map((s, i) =>
-    s.rt !== undefined && withRt ? (
+    s.rt !== undefined && (typeof withRt === 'function' ? withRt(s) : withRt) ? (
       <ruby key={prefix + i}>
         {s.base}
         <rt style={hang.has(s) ? { marginInline: hang.get(s) } : undefined}>{s.rt}</rt>
@@ -86,7 +87,9 @@ export function Ja({ text, mark, furigana, tappable = true, className = '', bloc
   const segs = parseFurigana(text)
   const hang = overhangs(segs)
   const hasRuby = segs.some((s) => s.rt !== undefined)
-  const withRt = mode === 'always' || mode === 'tap'
+  const known = useKnownKanji((s) => s.chars)
+  // "New kanji only": a reading shows unless every kanji under it has been learned.
+  const withRt = mode === 'unlearned' ? (s: Seg) => needsReading(s.base, known) : mode === 'always' || mode === 'tap'
   const concealed = mode === 'tap' && !revealed
   const canTap = mode === 'tap' && tappable && hasRuby
   // Inside a link or button the text must not become a second control (nested interactive elements).

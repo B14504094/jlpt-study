@@ -2,7 +2,8 @@ import { expect, test, type Page } from '@playwright/test'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Leaving a test or a practice session that is under way asks first (a data router with useBlocker).
-// A plain 375 px window, so the bottom navigation bar is on screen.
+// Sessions and tests run in focus mode: no navigation bars, so the ways out are the page's Back link,
+// Quit and the browser's Back button. A plain 375 px window.
 test.use({ isMobile: false, viewport: { width: 375, height: 812 } })
 
 async function englishUi(page: Page) {
@@ -11,7 +12,12 @@ async function englishUi(page: Page) {
   })
 }
 
-const bottomLink = (page: Page, name: string) => page.locator('nav').last().getByRole('link', { name })
+const backLink = (page: Page) => page.getByRole('link', { name: en['common.back'] })
+
+/** Focus mode: neither navigation bar is shown while a session or a test runs. */
+async function noNavigation(page: Page) {
+  await expect(page.getByRole('navigation', { name: en['nav.main'] })).toHaveCount(0)
+}
 
 /** Answers the question on screen, whatever its kind, and moves on. */
 async function answerOne(page: Page) {
@@ -51,6 +57,7 @@ test('a practice session asks before leaving once something is answered, and Qui
   await englishUi(page)
   await page.goto('./#/practice/N5/vocab/1')
   await expect(page.getByTestId('question')).toBeVisible()
+  await noNavigation(page)
 
   // Nothing answered yet: leaving does not ask.
   let asked = false
@@ -58,8 +65,9 @@ test('a practice session asks before leaving once something is answered, and Qui
     asked = true
     void d.dismiss()
   })
-  await bottomLink(page, en['nav.learn']).click()
-  await expect(page).toHaveURL(/#\/learn/)
+  await backLink(page).click()
+  await expect(page).not.toHaveURL(/#\/practice\//)
+  await expect(page.getByRole('navigation', { name: en['nav.main'] }).first()).toBeVisible()
   expect(asked).toBe(false)
   page.removeAllListeners('dialog')
 
@@ -68,7 +76,7 @@ test('a practice session asks before leaving once something is answered, and Qui
   await answerOne(page)
 
   // Stay: the session is still there.
-  expect(await leave(page, () => bottomLink(page, en['nav.learn']).click(), false)).toBe(en['practice.leaveConfirm'])
+  expect(await leave(page, () => backLink(page).click(), false)).toBe(en['practice.leaveConfirm'])
   await expect(page).toHaveURL(/#\/practice\/N5\/vocab\/1/)
   await expect(page.getByTestId('question')).toBeVisible()
 
@@ -88,25 +96,32 @@ test('a practice session asks before leaving once something is answered, and Qui
 
 test('a checkpoint test asks before leaving; leaving after confirming goes there', async ({ page }) => {
   await englishUi(page)
-  await page.goto('./#/checkpoint/N5')
+  // Arrive by an in-app link, as a learner does: the router can then undo a cancelled Back.
+  await page.goto('./#/level/N5')
+  await page.getByTestId('checkpoint-link').click()
   await page.getByTestId('checkpoint-start').click()
   await expect(page.getByTestId('question')).toBeVisible()
+  await noNavigation(page)
 
-  expect(await leave(page, () => bottomLink(page, en['nav.home']).click(), false)).toBe(en['checkpoint.quitConfirm'])
+  const back = () => page.goBack().then(() => undefined)
+  expect(await leave(page, back, false)).toBe(en['checkpoint.quitConfirm'])
   await expect(page).toHaveURL(/#\/checkpoint\/N5/)
   await expect(page.getByTestId('test')).toBeVisible()
 
-  await leave(page, () => bottomLink(page, en['nav.home']).click(), true)
+  await leave(page, back, true)
   await expect(page).not.toHaveURL(/#\/checkpoint\//)
 })
 
 test('a mock exam asks before leaving, in a section and between sections', async ({ page }) => {
   await englishUi(page)
-  await page.goto('./#/mock/N5')
+  await page.goto('./#/level/N5')
+  await page.getByTestId('mock-link').click()
   await page.getByTestId('mock-start').click()
   await expect(page.getByTestId('question')).toBeVisible()
+  await noNavigation(page)
 
-  expect(await leave(page, () => bottomLink(page, en['nav.review']).click(), false)).toBe(en['checkpoint.quitConfirm'])
+  const back = () => page.goBack().then(() => undefined)
+  expect(await leave(page, back, false)).toBe(en['checkpoint.quitConfirm'])
   await expect(page).toHaveURL(/#\/mock\/N5/)
 
   // Finish the first section (blank answers are confirmed), then try to leave from the pause screen.
@@ -114,6 +129,6 @@ test('a mock exam asks before leaving, in a section and between sections', async
   page.once('dialog', (d) => void d.accept())
   await page.getByTestId('finish').click()
   await expect(page.getByTestId('mock-continue')).toBeVisible()
-  expect(await leave(page, () => bottomLink(page, en['nav.review']).click(), false)).toBe(en['checkpoint.quitConfirm'])
+  expect(await leave(page, back, false)).toBe(en['checkpoint.quitConfirm'])
   await expect(page.getByTestId('mock-continue')).toBeVisible()
 })

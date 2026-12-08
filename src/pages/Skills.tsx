@@ -50,7 +50,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
             key={e.id}
             to={e.to}
             data-testid={`entry-${e.id}`}
-            className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+            className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
           >
             <span
               className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold ${
@@ -95,7 +95,7 @@ export function SkillFormats({ data, skill }: { data: SkillLists; skill: 'readin
               key={f}
               to={`/level/${data.level}/${skill}/${f}`}
               data-testid={`${skill}-${f}`}
-              className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+              className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
             >
               <div className="min-w-0 flex-1">
                 <div className="font-semibold">{t(`${skill}.format.${f}` as Key)}</div>
@@ -181,7 +181,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
       <PageHeader title={t(`reading.format.${format}` as Key)} back={back} />
       <PassageBlock passage={view} translation={checked} />
       {passage && (
-        <details className="mb-4 rounded-2xl border border-slate-200 bg-white text-sm dark:border-slate-800 dark:bg-slate-900">
+        <details className="mb-4 rounded-2xl surface text-sm">
           <summary className="cursor-pointer px-4 py-3 font-semibold">{t('reading.glossary', { n: passage.glossary.length })}</summary>
           <dl className="grid grid-cols-[minmax(5.5rem,8rem)_1fr] items-baseline gap-x-3 gap-y-1.5 px-4 pb-3">
             {passage.glossary.map((g, i) => (

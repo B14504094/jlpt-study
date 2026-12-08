@@ -10,7 +10,10 @@ import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
 import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
 import { ErrorBoundary } from './ErrorBoundary.tsx'
+import { KnownKanjiSync } from './knownKanji.ts'
 import { LanguagePicker } from './LanguagePicker.tsx'
+import { DESKTOP, ShellSlots, WIDE, useFocus, useMinWidth, useShell, useSlotElement } from './Shell.tsx'
+import { DayRail, PathSidebar } from './ShellDefaults.tsx'
 
 function useApplyTheme() {
   const theme = useSettings((s) => s.theme)
@@ -26,6 +29,9 @@ function useApplyTheme() {
     return () => media.removeEventListener('change', apply)
   }, [theme])
 }
+
+/** Width of the header and the page: the phone column, wider on a tablet, room for the sidebar and rail on a computer. */
+const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
 
 interface NavItem {
   to: string
@@ -46,6 +52,14 @@ export function Layout() {
   const location = useLocation()
   const updateAvailable = useUpdateAvailable()
   const storageFailing = useStorageStatus((s) => s.failing)
+  // Practice and tests: no navigation, sidebar or rail (Shell.tsx).
+  const focus = useFocus()
+  const ownSide = useShell((s) => s.side > 0)
+  const ownRail = useShell((s) => s.rail > 0)
+  const desktop = useMinWidth(DESKTOP)
+  const wide = useMinWidth(WIDE)
+  const [side, setSide] = useSlotElement()
+  const [rail, setRail] = useSlotElement()
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -88,8 +102,8 @@ export function Layout() {
   return (
     <div lang={lang} className="flex min-h-dvh flex-col">
       {/* Opaque and as wide as the page, so text scrolling underneath never shows through. */}
-      <header inert={chosen === null} className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
-        <div className="mx-auto flex h-14 max-w-3xl items-center gap-2 px-4">
+      <header inert={chosen === null} hidden={focus} className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+        <div className={`mx-auto flex h-14 items-center gap-2 px-4 ${WIDTH}`}>
           <Link to="/" className="flex min-h-11 items-center gap-2 font-bold">
             <span lang="ja" className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-base text-white">
               あ
@@ -143,7 +157,7 @@ export function Layout() {
         // A bar as wide as the page that stays under the header on every page until the learner updates:
         // the small floating message it replaces was easy to miss, and the old version stayed in use.
         <div role="status" data-testid="update-available" className="sticky top-14 z-20 bg-indigo-700 text-white shadow-md">
-          <div className="mx-auto flex max-w-3xl flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2.5 text-sm">
+          <div className={`mx-auto flex flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2.5 text-sm ${WIDTH}`}>
             <p className="min-w-0 flex-1 basis-56">
               <strong className="font-semibold">{t('update.title')}</strong>
               {lang === 'en' ? ' ' : ''}
@@ -180,14 +194,43 @@ export function Layout() {
         </div>
       )}
 
-      <main inert={chosen === null} className="mx-auto w-full max-w-3xl flex-1 px-4 pb-28 pt-5 sm:pb-10">
-        <ErrorBoundary key={location.pathname}>
-          <Outlet />
-        </ErrorBoundary>
-      </main>
+      {/*
+        Phone: one column. Tablet (768 px): a wider column. Computer (1024 px): a sticky sidebar beside the
+        page. Wide (1440 px): a rail on the right as well. Focus mode: the page alone, centred.
+      */}
+      <div
+        className={`mx-auto w-full flex-1 px-4 ${
+          focus ? 'max-w-3xl lg:max-w-5xl' : `${WIDTH} lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8 wide:grid-cols-[16rem_minmax(0,1fr)_18rem]`
+        }`}
+      >
+        <ShellSlots.Provider value={{ side, rail }}>
+          {!focus && (
+            <aside inert={chosen === null} aria-label={t('shell.sections')} className="hidden lg:block">
+              <div className="sticky top-20 mt-5 grid max-h-[calc(100dvh-6rem)] gap-4 overflow-y-auto pb-6">
+                <div ref={setSide} className="grid gap-4 empty:hidden" />
+                {desktop && !ownSide && <PathSidebar />}
+              </div>
+            </aside>
+          )}
+          <main inert={chosen === null} className={`min-w-0 pt-5 ${focus ? 'pb-10' : 'pb-28 sm:pb-10'}`}>
+            <ErrorBoundary key={location.pathname}>
+              <Outlet />
+            </ErrorBoundary>
+          </main>
+          {!focus && (
+            <aside inert={chosen === null} aria-label={t('shell.related')} className="hidden wide:block">
+              <div className="sticky top-20 mt-5 grid max-h-[calc(100dvh-6rem)] gap-4 overflow-y-auto pb-6">
+                <div ref={setRail} className="grid gap-4 empty:hidden" />
+                {wide && !ownRail && <DayRail />}
+              </div>
+            </aside>
+          )}
+        </ShellSlots.Provider>
+      </div>
 
       <nav
         inert={chosen === null}
+        hidden={focus}
         aria-label={t('nav.main')}
         className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur sm:hidden dark:border-slate-800 dark:bg-slate-950/95"
       >
@@ -213,6 +256,7 @@ export function Layout() {
         </div>
       </nav>
 
+      <KnownKanjiSync />
       {chosen === null && <LanguagePicker />}
     </div>
   )

@@ -100,7 +100,7 @@ test('a learner can pick a language, study a lesson and practise on a phone', as
   await expect(page.getByTestId('session-summary')).toBeVisible()
 
   // Back home, the answers are counted: a one-day streak and words learned.
-  await page.getByRole('link', { name: zh['practice.summary.done'] }).click()
+  await page.getByRole('link', { name: zh['practice.summary.done'], exact: true }).click()
   await page.getByRole('link', { name: zh['nav.home'] }).first().click()
   await expect(page.getByTestId('stat-streak')).toContainText('1')
   await expect(page.getByTestId('stat-words')).not.toHaveText(new RegExp(`^0${zh['home.learnedWords']}$`))
@@ -281,7 +281,10 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
 
   // Pronunciation: pitch accent diagrams for 箸, 橋 and 端.
   await page.goto('./#/topic/pronunciation')
-  await expect(page.getByTestId('pitch').first()).toBeVisible()
+  const pitch = page.getByTestId('pitch').first()
+  // Extra material is folded under "More": open the one that holds the diagrams.
+  if (!(await pitch.isVisible())) await page.locator('details', { has: pitch }).locator('summary').click()
+  await expect(pitch).toBeVisible()
   expect(await page.getByTestId('pitch').count()).toBeGreaterThanOrEqual(3)
   await noOverflow()
 

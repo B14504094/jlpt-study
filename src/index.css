@@ -15,6 +15,52 @@
   --font-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Yu Gothic', YuGothic, Meiryo, 'Noto Sans JP',
     'Noto Sans CJK JP', sans-serif;
   --font-zh: 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif;
+
+  /*
+   * Readable text: body text (text-base and text-sm) is 16px with roomy lines; text-xs (13px) is
+   * for labels and badges only. Japanese is at least 18px (see the base layer below).
+   */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.65;
+  --text-base: 1rem;
+  --text-base--line-height: 1.7;
+
+  /* Phone below 768px (md), tablet 768-1023, desktop from 1024 (lg), wide from 1440. */
+  --breakpoint-wide: 90rem;
+}
+
+@layer base {
+  /* Japanese at least 18px, unless a class sets the size (labels, small print). */
+  :where([lang='ja']) {
+    font-size: max(1em, 1.125rem);
+  }
+  body {
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  /* A card: white on the grey page, a soft shadow instead of a border (a hover may still colour the edge). */
+  .surface {
+    border: 1px solid transparent;
+    background-color: #fff;
+    box-shadow:
+      0 1px 2px rgb(15 23 42 / 0.05),
+      0 1px 3px rgb(15 23 42 / 0.07);
+  }
+  .dark .surface {
+    background-color: var(--color-slate-900);
+    box-shadow: none;
+  }
+  /* Prose at a comfortable reading width: about 70 Latin or 38 Chinese characters a line. */
+  .measure {
+    max-width: 70ch;
+  }
+  .measure:lang(zh-Hant) {
+    max-width: 38em;
+  }
 }
 
 /* Japanese always uses Japanese glyph forms; Chinese always uses Traditional forms. */

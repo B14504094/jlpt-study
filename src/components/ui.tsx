@@ -34,7 +34,7 @@ export function Button({
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 ${className}`}>
+    <div className={`rounded-2xl surface p-4 ${className}`}>
       {children}
     </div>
   )
@@ -161,7 +161,7 @@ export function Segmented<V extends string>({
   label: string
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex rounded-xl bg-slate-200 p-1 dark:bg-slate-800">
+    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap rounded-xl bg-slate-200 p-1 dark:bg-slate-800">
       {options.map((o) => (
         <button
           key={o.value}

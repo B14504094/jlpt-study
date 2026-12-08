@@ -11,7 +11,8 @@ import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
 import { Loc } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
-import { QuizRow, TopicBlockView } from '../components/study.tsx'
+import { QuizRow, SectionBody } from '../components/study.tsx'
+import { RailSlot, SideBox, SideSlot } from '../components/Shell.tsx'
 import { Card, Chip, PageHeader, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 
@@ -66,7 +67,7 @@ function TopicBody({ file }: { file: TopicFile }) {
       <p className="-mt-2 mb-1">
         <Ja text={info.ja} className="text-lg" />
       </p>
-      <Loc text={info.summary} block className="mb-4 text-sm text-slate-600 dark:text-slate-300" />
+      <Loc text={info.summary} block className="measure mb-4 text-sm text-slate-600 dark:text-slate-300" />
       {levels.length > 1 && (
         <div className="mb-4">
           <Segmented<Level>
@@ -77,7 +78,36 @@ function TopicBody({ file }: { file: TopicFile }) {
           />
         </div>
       )}
-      <nav aria-label={t('topic.contents')} className="mb-4 rounded-2xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900">
+      {/* On a computer the contents sit in the sidebar. */}
+      <SideSlot>
+        <SideBox title={t('topic.contents')} testid="side-contents">
+          <ol className="grid gap-0.5 text-sm">
+            {page.sections.map((s, i) => (
+              <li key={s.id}>
+                <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
+                  {i + 1}. <Loc text={s.title} />
+                </a>
+              </li>
+            ))}
+          </ol>
+        </SideBox>
+      </SideSlot>
+      <RailSlot>
+        <SideBox title={t('shell.related')} testid="rail-related">
+          <ul className="grid gap-0.5 text-sm">
+            {topicIndex
+              .filter((x) => x.group === info.group && x.id !== file.id)
+              .map((x) => (
+                <li key={x.id}>
+                  <Link to={`/topic/${x.id}`} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <Loc text={x.title} />
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </SideBox>
+      </RailSlot>
+      <nav aria-label={t('topic.contents')} className="mb-4 rounded-2xl surface p-3 lg:hidden">
         <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{t('topic.contents')}</p>
         <ol className="grid gap-0.5 text-sm sm:grid-cols-2">
           {page.sections.map((s, i) => (
@@ -90,16 +120,11 @@ function TopicBody({ file }: { file: TopicFile }) {
         </ol>
       </nav>
       {page.sections.map((s, i) => (
-        <section key={s.id} id={s.id} className="mb-6 scroll-mt-20">
+        <section key={s.id} id={s.id} className="mb-8 scroll-mt-20">
           <h2 className="mb-2 text-lg font-bold">
             {i + 1}. <Loc text={s.title} />
           </h2>
-          {/* grid-cols-1 (minmax(0, 1fr)): an auto column grew to the widest example line in Firefox, 4 px past a 375 px screen. */}
-          <div className="grid grid-cols-1 gap-3">
-            {s.blocks.map((b, j) => (
-              <TopicBlockView key={j} block={b} level={page.level} />
-            ))}
-          </div>
+          <SectionBody section={s} level={page.level} />
         </section>
       ))}
       {drill}

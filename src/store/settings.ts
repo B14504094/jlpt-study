@@ -2,7 +2,8 @@ import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
-export type FuriganaMode = 'always' | 'hidden' | 'tap'
+/** `unlearned`: readings only over kanji not yet learned in a kanji lesson (components/knownKanji.ts). */
+export type FuriganaMode = 'always' | 'hidden' | 'tap' | 'unlearned'
 export type Theme = 'system' | 'light' | 'dark'
 export type LangCode = 'en' | 'zh-Hant'
 export const LISTEN_RATES = ['0.7', '0.85', '1'] as const

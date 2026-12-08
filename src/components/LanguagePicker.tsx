@@ -2,13 +2,12 @@ import { useRef, useState } from 'react'
 import { useDialogFocus } from './dialog.ts'
 import { detectLang, translate, type Lang } from '../i18n/index.ts'
 import { useSettings } from '../store/settings.ts'
-import { Button, Toggle } from './ui.tsx'
+import { Button } from './ui.tsx'
 
 /** First-visit dialog: choose the explanation language. */
 export function LanguagePicker() {
   const save = useSettings((s) => s.set)
   const [lang, setLang] = useState<Lang>(() => detectLang(navigator.languages?.length ? navigator.languages : [navigator.language]))
-  const [both, setBoth] = useState(false)
   const t = (key: Parameters<typeof translate>[1]) => translate(lang, key)
   const dialog = useRef<HTMLDivElement>(null)
   // No Escape-to-close: a language must be chosen first.
@@ -58,11 +57,7 @@ export function LanguagePicker() {
           {option('zh-Hant')}
           {option('en')}
         </div>
-        <label className="mt-5 flex items-center justify-between gap-3">
-          <span className="text-sm text-slate-700 dark:text-slate-200">{t('welcome.both')}</span>
-          <Toggle checked={both} onChange={setBoth} label={t('welcome.both')} />
-        </label>
-        <Button className="mt-6 w-full" onClick={() => save({ lang, showBoth: both })}>
+        <Button className="mt-6 w-full" onClick={() => save({ lang, showBoth: false })}>
           {t('welcome.start')}
         </Button>
       </div>

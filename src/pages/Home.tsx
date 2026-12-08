@@ -2,12 +2,11 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { hasContent, levelInfo } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
-import { useLang, useT } from '../i18n/index.ts'
+import { useT } from '../i18n/index.ts'
 import { dayNumber, dueIds, isLearned } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useProgress } from '../store/progress.ts'
 import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../components/icons.tsx'
-import { LangText } from '../components/Loc.tsx'
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
 import { NextStepCard } from './Path.tsx'
@@ -15,7 +14,7 @@ import { PersistTip } from '../components/PersistTip.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900" data-testid={testid}>
+    <div className="rounded-2xl surface p-3" data-testid={testid}>
       <div className="flex items-center gap-1.5 text-2xl font-bold tabular-nums">
         {icon}
         {value}
@@ -27,7 +26,6 @@ function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number;
 
 export function HomePage() {
   const t = useT()
-  const lang = useLang()
   const cards = useProgress((s) => s.cards)
   const days = useProgress((s) => s.days)
   const checkpoints = useProgress((s) => s.checkpoints)
@@ -59,7 +57,7 @@ export function HomePage() {
         key={level}
         to={`/level/${level}`}
         data-testid={`level-${level}`}
-        className="block rounded-2xl border border-slate-200 bg-white p-4 shadow-sm hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+        className="block rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
       >
         <div className="flex items-center gap-3">
           <span
@@ -78,7 +76,6 @@ export function HomePage() {
                 <Chip className="bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">{t('home.passed')}</Chip>
               )}
             </div>
-            <p className="text-sm text-slate-600 dark:text-slate-300">{t(`level.desc.${level}`)}</p>
           </div>
           <ChevronRight className="shrink-0 text-slate-400" />
         </div>
@@ -113,7 +110,7 @@ export function HomePage() {
       {pathLevel && <NextStepCard level={pathLevel} />}
 
       <SectionTitle>{t('home.levels')}</SectionTitle>
-      <div className="grid gap-2.5">{LEVELS.map(levelCard)}</div>
+      <div className="grid gap-3 lg:grid-cols-2">{LEVELS.map(levelCard)}</div>
 
       {badges.length > 0 && (
         <>
@@ -131,11 +128,9 @@ export function HomePage() {
         </>
       )}
 
-      <Card className="mt-6">
+      <div className="mt-6 grid gap-3 lg:grid-cols-2">
+      <Card>
         <h2 className="font-semibold">{t('learn.title')}</h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-          <LangText lang={lang}>{t('home.learn.body')}</LangText>
-        </p>
         <div className="mt-3 flex flex-wrap gap-2">
           <Link to="/learn" className={btn('secondary')} data-testid="learn-link">
             {t('home.learn.cta')}
@@ -149,13 +144,13 @@ export function HomePage() {
         </div>
       </Card>
 
-      <Card className="mt-3">
+      <Card>
         <h2 className="font-semibold">{t('home.placement.title')}</h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('home.placement.body')}</p>
         <Link to="/placement" className={btn('secondary', 'mt-3')} data-testid="placement-link">
           {t('home.placement.cta')}
         </Link>
       </Card>
+      </div>
     </div>
   )
 }

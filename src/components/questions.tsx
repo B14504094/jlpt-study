@@ -64,7 +64,7 @@ function ResultMark({ i, answer, selected, revealed }: { i: number; answer: numb
 
 function optionClass(state: 'idle' | 'selected' | 'correct' | 'wrong' | 'dim'): string {
   const base =
-    'flex w-full min-h-14 items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500'
+    'flex w-full min-h-14 lg:min-h-16 items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500'
   switch (state) {
     case 'selected':
       return `${base} border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950`
@@ -192,7 +192,8 @@ export function McView({
         </div>
       )}
       {hideOptions && <p className="mb-2 text-sm text-slate-600 dark:text-slate-300">{t('listen.spokenOnly')}</p>}
-      <div className="grid gap-2.5">
+      {/* Four answers make a 2 × 2 grid on a computer. */}
+      <div className={`grid gap-2.5 ${q.options.length === 4 ? 'lg:grid-cols-2 lg:gap-3' : ''}`}>
         {q.options.map((o, i) => (
           <button
             key={i}
@@ -397,7 +398,7 @@ export function FlashView({
   return (
     <div>
       <Instruction>{t('q.flash')}</Instruction>
-      <div className="rounded-3xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
+      <div className="rounded-3xl surface p-6 text-center">
         {vocab && (
           <>
             <WordHead item={vocab} size="lg" furigana={flipped ? undefined : 'never'} />

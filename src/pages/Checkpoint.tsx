@@ -34,7 +34,7 @@ export function AnswerReview({ questions, answers }: { questions: ChoiceQuestion
   // The list (a mock exam has over a hundred questions with passages and players) is built only once it is opened.
   const [open, setOpen] = useState(false)
   return (
-    <details onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <details onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl surface">
       <summary className="cursor-pointer px-4 py-3 font-semibold">{t('checkpoint.result.answers')}</summary>
       <div className="divide-y divide-slate-200 dark:divide-slate-800">
         {open && questions.map((q, i) => (

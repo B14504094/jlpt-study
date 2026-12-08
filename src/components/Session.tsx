@@ -15,6 +15,7 @@ import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
 import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
 import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence, onControl } from './questions.tsx'
+import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
 export interface SessionProps {
@@ -89,6 +90,9 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const q = questions[index]
   const done = index >= questions.length
   useLeaveGuard(!done && results.length > 0, t('practice.leaveConfirm'))
+  // One question on the screen and nothing else: no navigation while the session runs.
+  useFocusMode(!done && questions.length > 0)
+  const desktop = useMinWidth(DESKTOP)
 
   useEffect(() => {
     writeResume(resumeKey, done || questions.length === 0 ? null : ({ questions, index, selected, typed, feedback, results } satisfies SavedSession))
@@ -198,23 +202,51 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const g = firstId ? grammar.get(firstId) : undefined
   const sentence = q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : undefined
 
+  const quit = (
+    <Link
+      to={exitTo}
+      onClick={() => {
+        allowNextLeave()
+        forgetRoute()
+      }}
+      className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
+      {t('practice.quit')}
+    </Link>
+  )
+  const count = (
+    <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">{t('practice.progress', { a: index + 1, b: questions.length })}</span>
+  )
+
+  // On a computer the question is centred and the progress, Quit and the keys sit in a side panel.
   return (
-    <div>
-      <div className="mb-5 flex items-center gap-3">
-        <ProgressBar value={index} max={questions.length} />
-        <span className="shrink-0 text-sm tabular-nums text-slate-600 dark:text-slate-400">
-          {t('practice.progress', { a: index + 1, b: questions.length })}
-        </span>
-        <Link
-          to={exitTo}
-          onClick={() => {
-            allowNextLeave()
-            forgetRoute()
-          }}
-          className="-my-2 inline-flex min-h-11 shrink-0 items-center px-2 text-sm font-semibold text-slate-600 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white">
-          {t('practice.quit')}
-        </Link>
-      </div>
+    <div className={desktop ? 'grid grid-cols-[minmax(0,1fr)_15rem] gap-10' : undefined}>
+      {desktop && (
+        <aside className="order-last" data-testid="session-side">
+          <div className="sticky top-6 grid gap-4">
+            <SideBox>
+              <ProgressBar value={index} max={questions.length} />
+              <div className="mt-2 flex items-center justify-between gap-2">
+                {count}
+                {quit}
+              </div>
+            </SideBox>
+            <SideBox title={t('practice.keysTitle')}>
+              <ul className="grid gap-1 text-sm text-slate-600 dark:text-slate-300">
+                <li>{t('practice.keysChoose')}</li>
+                <li>{t('practice.keysNext')}</li>
+              </ul>
+            </SideBox>
+          </div>
+        </aside>
+      )}
+      <div className={desktop ? 'mx-auto w-full max-w-2xl' : undefined}>
+      {!desktop && (
+        <div className="mb-5 flex items-center gap-3">
+          <ProgressBar value={index} max={questions.length} />
+          {count}
+          {quit}
+        </div>
+      )}
 
       <div key={q.qid} data-testid="question" data-kind={q.kind}>
         {q.kind === 'mc' && (
@@ -320,15 +352,18 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             <Button className="mt-3 w-full" onClick={next} data-testid="next" autoFocus aria-describedby={verdictId}>
               {index + 1 < questions.length ? t('common.next') : t('practice.results')}
             </Button>
-            <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
-              {t(q.kind === 'mc' || q.kind === 'order' ? 'practice.kbd' : 'practice.kbdType')}
-            </p>
+            {!desktop && (
+              <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
+                {t(q.kind === 'mc' || q.kind === 'order' ? 'practice.kbd' : 'practice.kbdType')}
+              </p>
+            )}
           </div>
           <div className="mt-3">
             {v ? <VocabCard item={v} detailLink={false} /> : g ? <GrammarBrief point={g} /> : firstId && renderMissed && /-k-/.test(firstId) ? renderMissed(firstId) : null}
           </div>
         </div>
       )}
+      </div>
     </div>
   )
 }

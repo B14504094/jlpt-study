@@ -27,7 +27,7 @@ export const ExportSchema = z.object({
     .object({
       lang: z.enum(['en', 'zh-Hant']).nullable(),
       showBoth: z.boolean(),
-      furigana: z.enum(['always', 'hidden', 'tap']),
+      furigana: z.enum(['always', 'hidden', 'tap', 'unlearned']),
       romaji: z.boolean(),
       theme: z.enum(['system', 'light', 'dark']),
       unlockAll: z.boolean(),

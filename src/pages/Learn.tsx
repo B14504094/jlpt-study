@@ -16,11 +16,11 @@ function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; 
     <Link
       to={to}
       data-testid={testid}
-      className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
     >
       <div className="min-w-0 flex-1">
         <div className="font-semibold">{title}</div>
-        {sub && <div className="text-sm text-slate-600 dark:text-slate-400">{sub}</div>}
+        {sub && <div className="line-clamp-1 text-sm text-slate-600 dark:text-slate-400">{sub}</div>}
       </div>
       {right}
       <ChevronRight className="shrink-0 text-slate-400" />
@@ -86,16 +86,16 @@ export function LearnPage() {
       <p className="-mt-2 mb-3 text-sm text-slate-600 dark:text-slate-300">{t('learn.intro')}</p>
 
       <SectionTitle>{t('learn.path')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2">
+      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
         {availableLevels
           .filter((l) => levelInfo(l).path > 0)
           .map((l) => (
-            <Row key={l} to={`/path/${l}`} testid={`path-${l}`} title={t('path.title', { level: l })} sub={t('learn.pathAbout')} />
+            <Row key={l} to={`/path/${l}`} testid={`path-${l}`} title={t('path.title', { level: l })} />
           ))}
       </div>
 
       <SectionTitle>{t('learn.foundations')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2">
+      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
         <Row
           to="/kana"
           testid="kana-link"
@@ -126,10 +126,10 @@ export function LearnPage() {
       </Card>
 
       <SectionTitle>{t('learn.core')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2">{topicRows('core')}</div>
+      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">{topicRows('core')}</div>
 
       <SectionTitle>{t('learn.expressions')}</SectionTitle>
-      <div className="grid grid-cols-1 gap-2">{topicRows('expressions')}</div>
+      <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">{topicRows('expressions')}</div>
 
       <SectionTitle>{t('learn.exam')}</SectionTitle>
       <div className="grid grid-cols-1 gap-3">

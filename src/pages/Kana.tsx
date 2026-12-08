@@ -161,7 +161,7 @@ function KanaChart({ table, script, onOpen }: { table: KanaTable; script: Script
           onOpen(kana)
         }}
         data-testid={`kana-${kana}`}
-        className="flex min-h-16 flex-col items-center justify-center rounded-xl border border-slate-200 bg-white hover:border-indigo-400 dark:border-slate-800 dark:bg-slate-900"
+        className="flex min-h-16 flex-col items-center justify-center rounded-xl surface hover:border-indigo-400"
       >
         <span lang="ja" className="text-2xl font-semibold leading-tight">
           {kana}

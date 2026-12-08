@@ -1,6 +1,6 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import type { Kanji, Level, Localized, TopicBlock, TopicQuiz } from '../data/schema.ts'
+import type { Kanji, Level, Localized, TopicBlock, TopicQuiz, TopicSection } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
@@ -65,7 +65,7 @@ export function StrokeOrder({ paths, size = 168, label, showCount = false }: { p
         height={size}
         role="img"
         aria-label={label}
-        className="rounded-2xl border border-slate-200 bg-white text-slate-900 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+        className="rounded-2xl surface text-slate-900 dark:text-slate-100"
       >
         <path d="M54.5 2v105M2 54.5h105" className="stroke-slate-200 dark:stroke-slate-700" strokeWidth={0.6} strokeDasharray="2 2" fill="none" />
         {paths.map((d, i) => (
@@ -213,47 +213,8 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
           ))}
         </ul>
       )
-    case 'table': {
-      // The wrapper scrolls sideways on a phone, so it must be reachable and named for keyboard users.
-      const tableLabel = block.caption ? pick(block.caption) : block.head.map(pick).join(' / ')
-      return (
-        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={tableLabel}>
-          <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
-            {block.caption && (
-              <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
-                <Loc text={block.caption} />
-              </caption>
-            )}
-            <thead>
-              <tr>
-                {block.head.map((h, i) => (
-                  <th key={i} className={`${cellClass} bg-slate-100 font-semibold dark:bg-slate-800`}>
-                    <Loc text={h} />
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {block.rows.map((row, i) => (
-                <tr key={i}>
-                  {row.map((c, j) => (
-                    <td key={j} className={cellClass}>
-                      {typeof c === 'string' ? (
-                        // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
-                        <Ja text={c} className={`text-base leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'inline-block min-w-[10rem]'}`} />
-                      ) : (
-                        <Loc text={c} />
-                      )}
-                    </td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <AheadNotes level={level} ja={block.rows.flatMap((row) => row.filter((c): c is string => typeof c === 'string'))} className="mt-1" />
-        </div>
-      )
-    }
+    case 'table':
+      return <TableBlock block={block} level={level} label={block.caption ? pick(block.caption) : block.head.map(pick).join(' / ')} />
     case 'terms':
       return (
         <dl className="grid gap-1.5">
@@ -303,6 +264,129 @@ export function TopicBlockView({ block, level }: { block: TopicBlock; level?: Le
   }
 }
 
+/** Rows a long table shows before "Show all". */
+const TABLE_KEY_ROWS = 4
+
+/** A table; one longer than six rows shows its first rows and a "Show all" button. */
+function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type: 'table' }>; level?: Level; label: string }) {
+  const t = useT()
+  const long = block.rows.length > 6
+  const [all, setAll] = useState(!long)
+  return (
+    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={label}>
+      <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
+        {block.caption && (
+          <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
+            <Loc text={block.caption} />
+          </caption>
+        )}
+        <thead>
+          <tr>
+            {block.head.map((h, i) => (
+              <th key={i} className={`${cellClass} bg-slate-100 font-semibold dark:bg-slate-800`}>
+                <Loc text={h} />
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {block.rows.map((row, i) => (
+            <tr key={i} hidden={!all && i >= TABLE_KEY_ROWS}>
+              {row.map((c, j) => (
+                <td key={j} className={cellClass}>
+                  {typeof c === 'string' ? (
+                    // Short words stay whole; a sentence gets a minimum width instead of breaking after four characters.
+                    <Ja text={c} className={`text-lg leading-loose ${stripFurigana(c).length <= 8 ? 'whitespace-nowrap' : 'inline-block min-w-[10rem]'}`} />
+                  ) : (
+                    <Loc text={c} />
+                  )}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {long && (
+        <button
+          type="button"
+          aria-expanded={all}
+          onClick={() => setAll(!all)}
+          className="mt-1 inline-flex min-h-11 items-center px-1 text-sm font-semibold text-indigo-700 dark:text-indigo-300"
+          data-testid="table-all"
+        >
+          {all ? t('common.showLess') : t('common.showAll', { n: block.rows.length })}
+        </button>
+      )}
+      <AheadNotes level={level} ja={block.rows.flatMap((row) => row.filter((c): c is string => typeof c === 'string'))} className="mt-1" />
+    </div>
+  )
+}
+
+/** Extra material folded under "More": open it to read on. */
+export function More({ children, count }: { children: ReactNode; count?: number }) {
+  const t = useT()
+  return (
+    <details className="group mt-3" data-testid="more">
+      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 rounded-lg px-1 font-semibold text-indigo-700 marker:hidden dark:text-indigo-300 [&::-webkit-details-marker]:hidden">
+        <ChevronRight className="h-4 w-4 transition-transform group-open:rotate-90" />
+        {count ? t('common.moreCount', { n: count }) : t('common.more')}
+      </summary>
+      <div className="mt-2 grid grid-cols-1 gap-3">{children}</div>
+    </details>
+  )
+}
+
+const KEY_EXAMPLES = 2
+const isText = (b: TopicBlock) => b.type === 'text'
+
+/**
+ * The key point of a section first: its first paragraph and its first table, list or two examples. The
+ * rest folds under "More". On a computer the paragraph and the examples sit side by side; prose keeps a
+ * comfortable line length and tables use the full width.
+ */
+export function SectionBody({ section, level }: { section: TopicSection; level?: Level }) {
+  const blocks = section.blocks
+  const textAt = blocks.findIndex(isText)
+  const otherAt = blocks.findIndex((b) => !isText(b))
+  const keyText = textAt >= 0 ? blocks[textAt] : undefined
+  let keyOther = otherAt >= 0 ? blocks[otherAt] : undefined
+  const rest: TopicBlock[] = []
+  if (keyOther?.type === 'examples' && keyOther.items.length > KEY_EXAMPLES) {
+    rest.push({ ...keyOther, items: keyOther.items.slice(KEY_EXAMPLES) })
+    keyOther = { ...keyOther, items: keyOther.items.slice(0, KEY_EXAMPLES) }
+  }
+  blocks.forEach((b, i) => {
+    if (i !== textAt && i !== otherAt) rest.push(b)
+  })
+  // Examples beside the text on a computer; a table or a lone block takes the full width.
+  const side = keyText && keyOther && keyOther.type !== 'table'
+  return (
+    <>
+      <div className={`grid grid-cols-1 gap-3 ${side ? 'lg:grid-cols-2 lg:items-start lg:gap-8' : ''}`}>
+        {keyText && (
+          <div className="measure">
+            <TopicBlockView block={keyText} level={level} />
+          </div>
+        )}
+        {keyOther && <TopicBlockView block={keyOther} level={level} />}
+      </div>
+      {rest.length > 0 && (
+        <More>
+          {rest.map((b, j) =>
+            isText(b) ? (
+              <div key={j} className="measure">
+                <TopicBlockView block={b} level={level} />
+              </div>
+            ) : (
+              <TopicBlockView key={j} block={b} level={level} />
+            ),
+          )}
+        </More>
+      )}
+    </>
+  )
+}
+
 // ---------- rows for kanji and topic questions (missed lists, mistakes) ----------
 
 export function KanjiRow({ kanji }: { kanji: Kanji }) {
@@ -310,7 +394,7 @@ export function KanjiRow({ kanji }: { kanji: Kanji }) {
   return (
     <Link
       to={`/kanji/${kanji.id}`}
-      className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
       data-testid={`kanji-row-${kanji.id}`}
     >
       <span lang="ja" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-4xl font-semibold dark:bg-indigo-950">
@@ -331,7 +415,7 @@ export function QuizRow({ quiz, to, title }: { quiz: TopicQuiz; to: string; titl
   return (
     <Link
       to={to}
-      className="block rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      className="block rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
     >
       <div className="text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{title}</div>
       {quiz.ask && <Loc text={quiz.ask} block className="mt-1 font-medium" />}

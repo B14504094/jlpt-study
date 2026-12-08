@@ -44,7 +44,7 @@ function KanjiCard({ kanji }: { kanji: Kanji }) {
   return (
     <Link
       to={`/kanji/${kanji.id}`}
-      className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      className="flex gap-4 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
       data-testid={`kanji-${kanji.id}`}
     >
       <span lang="ja" className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-5xl font-semibold dark:bg-indigo-950">
@@ -222,7 +222,7 @@ export function FalseFriends({ items }: { items: FalseFriend[] }) {
   const t = useT()
   if (items.length === 0) return null
   return (
-    <details className="mt-4 rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-testid="false-friends">
+    <details className="mt-4 rounded-2xl surface" data-testid="false-friends">
       <summary className="cursor-pointer px-4 py-3 font-semibold">{t('kanji.falseFriends', { n: items.length })}</summary>
       <p className="px-4 text-sm text-slate-600 dark:text-slate-300">{t('kanji.falseFriends.about')}</p>
       <ul className="divide-y divide-slate-200 dark:divide-slate-800">

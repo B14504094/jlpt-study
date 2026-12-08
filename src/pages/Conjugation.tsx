@@ -137,7 +137,7 @@ function GroupLabel({ group }: { group: ConjGroup }) {
 /** A verb with its meaning and two telling forms: 帰る — 帰ります・帰って. */
 function VerbNote({ w, group, forms, tag }: { w: ConjGlossedWord; group: ConjGroup; forms: readonly ConjForm[]; tag?: ReactNode }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-xl surface p-3">
       <div className="flex flex-wrap items-baseline gap-x-2">
         <Furi w={w} className="text-xl font-semibold" />
         <Loc text={w.meaning} inline className="text-sm text-slate-600 dark:text-slate-300" />

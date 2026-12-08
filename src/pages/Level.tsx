@@ -111,7 +111,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
         key={to}
         to={to}
         data-testid={`lesson-${n}`}
-        className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+        className="flex items-center gap-3 rounded-2xl surface p-3.5 hover:border-indigo-300 dark:hover:border-indigo-700"
       >
         <span
           className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-sm font-bold tabular-nums ${
@@ -161,7 +161,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
 
       {tab === 'kanji' ? (
         <>
-          <div className="grid grid-cols-1 gap-2">
+          <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
             {Array.from({ length: info.kanjiLessons }, (_, i) => {
               const items = data.kanji.filter((k) => k.lesson === i + 1)
               return row(
@@ -178,7 +178,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
       ) : tab === 'reading' || tab === 'listening' ? (
         <SkillFormats data={data} skill={tab} />
       ) : tab === 'vocab' ? (
-        <div className="grid grid-cols-1 gap-2">
+        <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
           {vocabLessons.map(({ n, items }) =>
             row(
               `/level/${level}/vocab/${n}`,
@@ -196,7 +196,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
           )}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-2">
+        <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
           {data.grammarLessons.map((l) => {
             const points = data.grammar.filter((p) => p.lesson === l.lesson)
             return row(

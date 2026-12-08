@@ -5,6 +5,8 @@ import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { ExampleLine, GrammarRow, patternMark } from '../components/items.tsx'
 import { Loc } from '../components/Loc.tsx'
+import { RailSlot, SideBox, WIDE, useMinWidth } from '../components/Shell.tsx'
+import { More } from '../components/study.tsx'
 import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle, learnedCount } from './common.tsx'
 import { LessonNav } from './VocabLesson.tsx'
@@ -47,7 +49,7 @@ function GrammarLessonBody({ data, lesson }: { data: LevelOutline; lesson: numbe
         </div>
         {practice('shrink-0')}
       </div>
-      <div className="grid gap-2.5">
+      <div className="grid gap-3 lg:grid-cols-2">
         {points.map((p) => (
           <GrammarRow key={p.id} point={p} />
         ))}
@@ -83,6 +85,9 @@ export function GrammarPointPage() {
   )
 }
 
+/** Examples shown before "More". */
+const KEY_EXAMPLES = 2
+
 /** A "similar" point may live in another level: its row needs only that level's outline (cached). */
 function SimilarRow({ id }: { id: string }) {
   const state = useOutline(levelOfId(id))
@@ -93,58 +98,89 @@ function SimilarRow({ id }: { id: string }) {
 function GrammarPointBody({ point }: { point: GrammarPoint }) {
   const t = useT()
   const level = point.level
+  const wide = useMinWidth(WIDE)
+  const example = (e: GrammarPoint['examples'][number]) => (
+    <ExampleLine
+      key={e.ja}
+      className="py-3"
+      furigana={e.furigana}
+      translation={{ en: e.en, zhHant: e.zhHant }}
+      mark={patternMark(e.ja, point.keys)}
+      level={point.level}
+    />
+  )
+  const keyExamples = point.examples.slice(0, KEY_EXAMPLES)
+  const moreExamples = point.examples.slice(KEY_EXAMPLES)
+  const similar = point.similar.length > 0 && (
+    <div className="grid gap-2.5">
+      {point.similar.map((id) => (
+        <SimilarRow key={id} id={id} />
+      ))}
+    </div>
+  )
   return (
     <article>
       <PageHeader title={<span lang="ja">{point.pattern}</span>} back={`/level/${level}/grammar/${point.lesson}`} />
       <Loc text={point.meaning} block className="-mt-2 text-lg font-medium" />
 
-      <SectionTitle>{t('grammar.formation')}</SectionTitle>
-      <Card>
-        {/* One pattern per line: "A；B；C" would otherwise wrap in the middle of a pattern. */}
-        <div lang="ja" className="grid gap-1 text-lg leading-relaxed">
-          {point.formation
-            .split(/[；;\n]\s*/)
-            .filter(Boolean)
-            .map((line) => (
-              <p key={line} className="min-w-0">
-                {line}
-              </p>
-            ))}
+      {/* The key point first: how it is formed, what it means and two examples (side by side on a computer). */}
+      <div className="lg:grid lg:grid-cols-2 lg:items-start lg:gap-8">
+        <div>
+          <SectionTitle>{t('grammar.formation')}</SectionTitle>
+          <Card>
+            {/* One pattern per line: "A；B；C" would otherwise wrap in the middle of a pattern. */}
+            <div lang="ja" className="grid gap-1 text-lg leading-relaxed">
+              {point.formation
+                .split(/[；;\n]\s*/)
+                .filter(Boolean)
+                .map((line) => (
+                  <p key={line} className="min-w-0">
+                    {line}
+                  </p>
+                ))}
+            </div>
+          </Card>
+
+          <SectionTitle>{t('grammar.explanation')}</SectionTitle>
+          <Loc text={point.explanation} block className="measure leading-relaxed" />
         </div>
-      </Card>
 
-      <SectionTitle>{t('grammar.explanation')}</SectionTitle>
-      <Loc text={point.explanation} block className="leading-relaxed" />
+        <div>
+          <SectionTitle>{t('grammar.examples')}</SectionTitle>
+          <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">{keyExamples.map(example)}</Card>
+        </div>
+      </div>
 
-      <SectionTitle>{t('grammar.notes')}</SectionTitle>
-      <Loc text={point.notes} block className="leading-relaxed text-slate-700 dark:text-slate-200" />
-
-      <SectionTitle>{t('grammar.examples')}</SectionTitle>
-      <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
-        {point.examples.map((e) => (
-          <ExampleLine
-            key={e.ja}
-            className="py-3"
-            furigana={e.furigana}
-            translation={{ en: e.en, zhHant: e.zhHant }}
-            mark={patternMark(e.ja, point.keys)}
-            level={point.level}
-          />
-        ))}
-      </Card>
-
-      {point.similar.length > 0 && (
-        <>
-          <SectionTitle>{t('grammar.similar')}</SectionTitle>
-          <div className="grid gap-2.5">
-            {point.similar.map((id) => (
-              <SimilarRow key={id} id={id} />
-            ))}
+      {/* Notes, more examples and similar points: under "More". */}
+      <More>
+        <div>
+          <h2 className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('grammar.notes')}</h2>
+          <Loc text={point.notes} block className="measure leading-relaxed text-slate-700 dark:text-slate-200" />
+        </div>
+        {moreExamples.length > 0 && (
+          <div>
+            <h2 className="mb-1 text-sm font-semibold text-slate-600 dark:text-slate-400">{t('grammar.moreExamples')}</h2>
+            <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">{moreExamples.map(example)}</Card>
           </div>
-        </>
-      )}
+        )}
+      </More>
 
-      <Link to={`/practice/${level}/grammar/${point.lesson}`} className={btn('primary', 'mt-6 w-full')} data-testid="practice">
+      {/* Similar points: in the right rail on a wide screen, otherwise below. */}
+      {similar &&
+        (wide ? (
+          <RailSlot>
+            <SideBox title={t('grammar.similar')} testid="rail-similar">
+              {similar}
+            </SideBox>
+          </RailSlot>
+        ) : (
+          <>
+            <SectionTitle>{t('grammar.similar')}</SectionTitle>
+            {similar}
+          </>
+        ))}
+
+      <Link to={`/practice/${level}/grammar/${point.lesson}`} className={btn('primary', 'mt-6 w-full lg:w-auto')} data-testid="practice">
         {t('grammar.practiceLesson', { n: point.lesson })}
       </Link>
     </article>

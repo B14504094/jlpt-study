@@ -47,7 +47,7 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
   const t = useT()
   const [open, setOpen] = useState(false)
   return (
-    <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" data-testid="passage">
+    <div className="mb-4 rounded-2xl surface p-4" data-testid="passage">
       <Loc text={passage.title} block className="mb-2 text-sm font-semibold text-slate-600 dark:text-slate-400" />
       {passage.textB && <p className="mb-1 text-sm font-bold">A</p>}
       {passage.paragraphs.map((p, i) => (

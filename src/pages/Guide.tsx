@@ -115,7 +115,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
             <h3 className="mb-2 font-semibold text-slate-700 dark:text-slate-200">{t(`skill.${skill}` as Key)}</h3>
             <div className="grid gap-2">
               {list.map((it) => (
-                <details key={it.id} className="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" data-testid={`item-${it.id}`}>
+                <details key={it.id} className="rounded-2xl surface" data-testid={`item-${it.id}`}>
                   <summary className="flex cursor-pointer flex-wrap items-baseline gap-x-2 px-4 py-3">
                     <span className="min-w-0">
                       <span className="font-semibold">

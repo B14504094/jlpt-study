@@ -70,7 +70,7 @@ function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabI
         </div>
         {practice('shrink-0')}
       </div>
-      <div className="grid gap-2.5">
+      <div className="grid gap-3 lg:grid-cols-2">
         {items.map((v) => (
           <VocabCard key={v.id} item={v} id={v.id} />
         ))}

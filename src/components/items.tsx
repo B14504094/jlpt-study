@@ -116,7 +116,7 @@ export function VocabCard({
   const showReading = item.reading !== item.word && !(furiganaMode === 'always' && hasKanji(item.word)) && !showRomaji
   const conjugates = detailLink && !item.word.includes('〜') && conjugableOf(item) !== undefined
   return (
-    <div id={id} className="scroll-mt-20 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+    <div id={id} className="scroll-mt-20 rounded-2xl surface p-4">
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
@@ -171,7 +171,7 @@ export function GrammarRow({ point, badge }: { point: Pick<GrammarPoint, 'id' | 
   return (
     <Link
       to={`/grammar/${point.id}`}
-      className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4 hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700"
+      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
     >
       <div className="min-w-0 flex-1">
         <div lang="ja" className="text-xl font-semibold">
@@ -190,7 +190,7 @@ export function GrammarBrief({ point }: { point: GrammarPoint }) {
   const t = useT()
   const lang = useLang()
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+    <div className="rounded-2xl surface p-4">
       <div lang="ja" className="text-xl font-semibold">
         {point.pattern}
       </div>

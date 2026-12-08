@@ -83,7 +83,10 @@ export function SettingsPage() {
 
       <SectionTitle>{t('settings.display')}</SectionTitle>
       <Card className="divide-y divide-slate-100 py-1 dark:divide-slate-800">
-        <Row title={t('settings.furigana')} desc={t('settings.furigana.desc')}>
+        <Row
+          title={t('settings.furigana')}
+          desc={s.furigana === 'unlearned' ? `${t('settings.furigana.desc')} ${t('settings.furigana.unlearnedDesc')}` : t('settings.furigana.desc')}
+        >
           <Segmented<FuriganaMode>
             label={t('settings.furigana')}
             value={s.furigana}
@@ -91,6 +94,7 @@ export function SettingsPage() {
             options={[
               { value: 'always', label: t('settings.furigana.always') },
               { value: 'tap', label: t('settings.furigana.tap') },
+              { value: 'unlearned', label: t('settings.furigana.unlearned') },
               { value: 'hidden', label: t('settings.furigana.hidden') },
             ]}
           />
