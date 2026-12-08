@@ -299,3 +299,23 @@ describe('Taiwan wording in every Chinese string', () => {
     expect(hits, sample(hits)).toEqual([])
   })
 })
+
+// BUGS.md T-10: a content review respelled three grammar patterns in the lesson
+// files but not in outline.json, so `npm run data:check -- grammar <file>` failed.
+describe('grammar outline matches the lesson files', () => {
+  const grammarRoot = fileURLToPath(new URL('../content/grammar/', import.meta.url))
+  for (const level of readdirSync(grammarRoot).filter((l) => statSync(join(grammarRoot, l)).isDirectory())) {
+    it(`${level}: every pattern in outline.json is the lesson file's pattern`, () => {
+      const dir = join(grammarRoot, level)
+      const outline = JSON.parse(readFileSync(join(dir, 'outline.json'), 'utf8')) as { id: string; pattern: string }[]
+      const written = new Map<string, string>()
+      for (const f of readdirSync(dir).filter((f) => /^lesson-\d+\.json$/.test(f))) {
+        for (const p of JSON.parse(readFileSync(join(dir, f), 'utf8')) as { id: string; pattern: string }[]) written.set(p.id, p.pattern)
+      }
+      const mismatched = outline
+        .filter((o) => written.has(o.id) && written.get(o.id) !== o.pattern)
+        .map((o) => `${o.id}: outline ${o.pattern} / lesson ${written.get(o.id)}`)
+      expect(mismatched).toEqual([])
+    })
+  }
+})

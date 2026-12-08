@@ -588,3 +588,9 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
 - **Extra lessons:** one named lesson per level (`content/vocab/pinned.json`, "Extra everyday words" / 補充常用單字), the first vocabulary step of the path. N4: メール, お知らせ, チケット, クラブ, トマト, 天ぷら, 毎回. N3: インターネット, ネット, スマホ, 店長, アニメ, サッカー.
 - **Tests:** `tests/taught-words.test.ts` (glossary and gloss excuse a word at N3–N1 only; listening gloss checks), `tests/lesson-order.test.ts` (the extra lesson is the first vocabulary step).
 - **Result:** `content/taught-words-baseline.json` is empty: N4 141, N3 131, N2 185 and N1 questions were rewritten (N1 with 16 extra words, N2 with 14, N3 with 6, N4 with 7). Reading questions use passage glossaries and listening questions use item glosses where the exam wording is natural at N3–N1. `src/data/index.ts` now casts the manifest through `unknown` because TypeScript cannot compare the five per-level `vocabNames` shapes. Per-level deploy and live-test results are in PROGRESS.md.
+
+## T-10 The grammar outline kept three patterns the content review had respelled — done
+
+- **Problem:** the content review respelled three patterns in the lesson files (n4-g-001 可能形（〜られる／〜え段＋る）, n4-g-008 意向形（〜よう／〜お段＋う）, n1-g-102 〜のなんのって, because の is required and って is the optional part) but not in `content/grammar/<level>/outline.json`. `npm run data:check -- grammar <lesson file>` compares the two and failed on N4 lessons 01 and 02 and N1 lesson 13; `npm run validate` does not run that check, so nothing visible was wrong.
+- **Fix:** `outline.json` now has the reviewed spellings.
+- **Test:** `tests/regress-content.test.ts`, "grammar outline matches the lesson files" (every level: each outline pattern equals the lesson file's pattern).
