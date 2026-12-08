@@ -17,6 +17,10 @@ export default defineConfig({
   testDir: 'e2e',
   timeout: 90_000,
   fullyParallel: false,
+  // Against GitHub Pages too many parallel page loads time out; 2 workers and one retry
+  // make a live run pass in one go. Local runs keep the defaults.
+  workers: LIVE ? 2 : undefined,
+  retries: LIVE ? 1 : 0,
   reporter: [['list']],
   use: {
     ...devices['Pixel 7'],

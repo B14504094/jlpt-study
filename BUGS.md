@@ -594,3 +594,9 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
 - **Problem:** the content review respelled three patterns in the lesson files (n4-g-001 可能形（〜られる／〜え段＋る）, n4-g-008 意向形（〜よう／〜お段＋う）, n1-g-102 〜のなんのって, because の is required and って is the optional part) but not in `content/grammar/<level>/outline.json`. `npm run data:check -- grammar <lesson file>` compares the two and failed on N4 lessons 01 and 02 and N1 lesson 13; `npm run validate` does not run that check, so nothing visible was wrong.
 - **Fix:** `outline.json` now has the reviewed spellings.
 - **Test:** `tests/regress-content.test.ts`, "grammar outline matches the lesson files" (every level: each outline pattern equals the lesson file's pattern).
+
+## T-11 The live test run needed a manual rerun every time — done
+
+- **Problem:** against the deployed site, Playwright used its default workers (half the CPUs, 8 here) and no retry, so 11–12 of the 65 tests timed out on page loads in every run and had to be rerun with `--last-failed --workers=1`.
+- **Fix:** `playwright.config.ts` uses 2 workers and retries a failed test once when `E2E_BASE_URL` is set. Local runs keep the defaults and no retry.
+- **Test:** `tests/e2e-config.test.ts`.
