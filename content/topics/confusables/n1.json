@@ -200,7 +200,7 @@
         },
         {
           "id": "n1-q-confusables-05",
-          "ja": "この{案|あん}に（　）のある{方|かた}は、{挙手|きょしゅ}をお{願|ねが}いします。",
+          "ja": "この{案|あん}に（　）のある{方|かた}は、{手|て}を{挙|あ}げてください。",
           "options": ["{異議|いぎ}", "{意義|いぎ}", "{異義|いぎ}"],
           "answer": 0,
           "translation": {
@@ -502,12 +502,12 @@
       "quiz": [
         {
           "id": "n1-q-confusables-11",
-          "ja": "{長|なが}い{打撃|だげき}（　）に{苦|くる}しんでいた{選手|せんしゅ}が、{久|ひさ}しぶりにホームランを{打|う}った。",
+          "ja": "{長|なが}い{打撃|だげき}（　）に{苦|くる}しんでいた{選手|せんしゅ}が、{久|ひさ}しぶりに{点|てん}を{取|と}った。",
           "options": ["{不振|ふしん}", "{不審|ふしん}", "{不信|ふしん}"],
           "answer": 0,
           "translation": {
-            "en": "The player, who had been struggling through a long batting slump, hit his first home run in ages.",
-            "zhHant": "長期打擊低迷的選手，久違地擊出了全壘打。"
+            "en": "The player, who had been struggling through a long batting slump, scored for the first time in ages.",
+            "zhHant": "長期打擊低迷的選手，久違地得分了。"
           },
           "explain": {
             "en": "A long run of poor results is a {不振|ふしん}: {打撃|だげき}{不振|ふしん}, {業績|ぎょうせき}{不振|ふしん}. {不審|ふしん} means suspicious and {不信|ふしん} means distrust; neither describes a batter who cannot hit.",

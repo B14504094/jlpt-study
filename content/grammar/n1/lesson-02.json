@@ -57,8 +57,8 @@
       },
       {
         "kind": "particle",
-        "ja": "横浜での展示会を皮切り（　）、全国各地で同様のイベントが開かれた。",
-        "furigana": "{横浜|よこはま}での{展示会|てんじかい}を{皮切|かわき}り（　）、{全国|ぜんこく}{各地|かくち}で{同様|どうよう}のイベントが{開|ひら}かれた。",
+        "ja": "横浜での展覧会を皮切り（　）、全国各地で同様のイベントが開かれた。",
+        "furigana": "{横浜|よこはま}での{展覧会|てんらんかい}を{皮切|かわき}り（　）、{全国|ぜんこく}{各地|かくち}で{同様|どうよう}のイベントが{開|ひら}かれた。",
         "options": ["を", "で", "に", "が"],
         "answer": 2,
         "en": "Starting with the exhibition in Yokohama, similar events were held all over the country.",
@@ -209,21 +209,21 @@
       },
       {
         "kind": "form",
-        "ja": "二度の延期（　）、大会はようやく開催にこぎつけた。",
-        "furigana": "{二度|にど}の{延期|えんき}（　）、{大会|たいかい}はようやく{開催|かいさい}にこぎつけた。",
+        "ja": "二度の延期（　）、大会はようやく行われた。",
+        "furigana": "{二度|にど}の{延期|えんき}（　）、{大会|たいかい}はようやく{行|おこな}われた。",
         "options": ["をこめて", "を{経|へ}て", "を{限|かぎ}りに", "に{先立|さきだ}って"],
         "answer": 1,
-        "en": "After two postponements, the tournament finally managed to go ahead.",
-        "zhHant": "經過兩度延期，大會終於得以舉行。"
+        "en": "After two postponements, the tournament was finally held.",
+        "zhHant": "經過兩度延期，大會終於舉行了。"
       }
     ],
     "order": [
       {
         "prefix": "{両社|りょうしゃ}は{半年|はんとし}に",
-        "pieces": ["わたる", "{交渉|こうしょう}を", "{経|へ}て", "{合併|がっぺい}に"],
+        "pieces": ["わたる", "{交渉|こうしょう}を", "{経|へ}て", "{契約|けいやく}に"],
         "suffix": "{合意|ごうい}した。",
-        "en": "After six months of negotiations, the two companies agreed to merge.",
-        "zhHant": "兩家公司經過長達半年的協商，同意合併。"
+        "en": "After six months of negotiations, the two companies agreed to the contract.",
+        "zhHant": "兩家公司經過長達半年的協商，就合約達成了共識。"
       }
     ]
   },
@@ -361,12 +361,12 @@
       },
       {
         "kind": "form",
-        "ja": "友人を空港まで（　）がてら、新しくできたショッピングモールに寄ってみた。",
-        "furigana": "{友人|ゆうじん}を{空港|くうこう}まで（　）がてら、{新|あたら}しくできたショッピングモールに{寄|よ}ってみた。",
-        "options": ["{送|おく}る", "{送|おく}って", "{送|おく}った", "{送|おく}り"],
+        "ja": "友人を空港まで（　）がてら、新しくできたデパートに寄ってみた。",
+        "furigana": "{友人|ゆうじん}を{空港|くうこう}まで（　）がてら、{新|あたら}しくできたデパートに{寄|よ}ってみた。",
+        "options": ["{見送|みおく}る", "{見送|みおく}って", "{見送|みおく}った", "{見送|みおく}り"],
         "answer": 3,
-        "en": "When I took my friend to the airport, I stopped by the newly opened shopping mall on the way.",
-        "zhHant": "送朋友去機場時，順便去了新開的購物中心看看。"
+        "en": "When I saw my friend off at the airport, I stopped by the newly opened department store on the way.",
+        "zhHant": "送朋友去機場時，順便去了新開的百貨公司看看。"
       }
     ],
     "order": [
@@ -428,30 +428,30 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "転勤のご挨拶（　）、後任の者を連れて御社に伺いました。",
-        "furigana": "{転勤|てんきん}のご{挨拶|あいさつ}（　）、{後任|こうにん}の{者|もの}を{連|つ}れて{御社|おんしゃ}に{伺|うかが}いました。",
+        "ja": "転勤のご挨拶（　）、新しい担当の者を連れて御社に伺いました。",
+        "furigana": "{転勤|てんきん}のご{挨拶|あいさつ}（　）、{新|あたら}しい{担当|たんとう}の{者|もの}を{連|つ}れて{御社|おんしゃ}に{伺|うかが}いました。",
         "options": ["ながらも", "かたがた", "ばかりか", "どころか"],
         "answer": 1,
-        "en": "I have come to your company with my successor, partly to say goodbye before my transfer.",
-        "zhHant": "我帶著接任的同事來拜訪貴公司，順便向您辭行，告知調職一事。"
+        "en": "I have come to your company with the new person in charge, partly to say goodbye before my transfer.",
+        "zhHant": "我帶著新任的負責同事來拜訪貴公司，順便向您辭行，告知調職一事。"
       },
       {
         "kind": "form",
-        "ja": "ご無沙汰のお詫び（　）、近況をお知らせいたします。",
-        "furigana": "ご{無沙汰|ぶさた}のお{詫|わ}び（　）、{近況|きんきょう}をお{知|し}らせいたします。",
+        "ja": "ご無沙汰のご挨拶（　）、最近の様子をお知らせいたします。",
+        "furigana": "ご{無沙汰|ぶさた}のご{挨拶|あいさつ}（　）、{最近|さいきん}の{様子|ようす}をお{知|し}らせいたします。",
         "options": ["あげく", "ものの", "かたがた", "ならでは"],
         "answer": 2,
-        "en": "I write to apologize for my long silence and to let you know how I have been.",
-        "zhHant": "久疏問候，謹此致歉，並向您報告近況。"
+        "en": "I write to greet you after my long silence and to let you know how I have been.",
+        "zhHant": "久疏問候，謹此致意，並向您報告近況。"
       }
     ],
     "order": [
       {
-        "prefix": "{着任|ちゃくにん}の",
+        "prefix": "{転勤|てんきん}の",
         "pieces": ["ご{挨拶|あいさつ}", "かたがた", "{新製品|しんせいひん}の", "ご{案内|あんない}に"],
         "suffix": "{伺|うかが}いました。",
-        "en": "I have come to introduce myself as the new representative and also to tell you about our new product.",
-        "zhHant": "我是來向您報到致意的，同時也來介紹我們的新產品。"
+        "en": "I have come to say hello on my transfer and also to tell you about our new product.",
+        "zhHant": "我是來向您致意調職一事的，同時也來介紹我們的新產品。"
       }
     ]
   },
@@ -589,11 +589,11 @@
       },
       {
         "kind": "form",
-        "ja": "小さな船は荒波にもまれ、浮きつ（　）しながら、どうにか港にたどり着いた。",
-        "furigana": "{小|ちい}さな{船|ふね}は{荒波|あらなみ}にもまれ、{浮|う}きつ（　）しながら、どうにか{港|みなと}にたどり{着|つ}いた。",
+        "ja": "小さな船は荒波にもまれ、浮きつ（　）しながら、やっと港に着いた。",
+        "furigana": "{小|ちい}さな{船|ふね}は{荒波|あらなみ}にもまれ、{浮|う}きつ（　）しながら、やっと{港|みなと}に{着|つ}いた。",
         "options": ["{沈|しず}むつ", "{沈|しず}んで", "{沈|しず}み", "{沈|しず}みつ"],
         "answer": 3,
-        "en": "Tossed about by rough waves, now riding high, now sinking low, the small boat somehow made it to the harbour.",
+        "en": "Tossed about by rough waves, now riding high, now sinking low, the small boat finally reached the harbour.",
         "zhHant": "小船在驚濤駭浪中載浮載沉，好不容易才抵達港口。"
       }
     ],

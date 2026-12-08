@@ -57,12 +57,12 @@
       },
       {
         "kind": "particle",
-        "ja": "子どもたちは大人の心配（　）よそに、雪の中を元気に走り回っている。",
-        "furigana": "{子|こ}どもたちは{大人|おとな}の{心配|しんぱい}（　）よそに、{雪|ゆき}の{中|なか}を{元気|げんき}に{走|はし}り{回|まわ}っている。",
+        "ja": "子どもたちは大人の心配（　）よそに、雪の中で元気に遊んでいる。",
+        "furigana": "{子|こ}どもたちは{大人|おとな}の{心配|しんぱい}（　）よそに、{雪|ゆき}の{中|なか}で{元気|げんき}に{遊|あそ}んでいる。",
         "options": ["に", "を", "が", "で"],
         "answer": 1,
-        "en": "Paying no heed to the adults' worries, the children are running around happily in the snow.",
-        "zhHant": "孩子們全然不管大人的擔心，在雪地裡活蹦亂跳地跑來跑去。"
+        "en": "Paying no heed to the adults' worries, the children are playing happily in the snow.",
+        "zhHant": "孩子們全然不管大人的擔心，在雪地裡開心地玩耍。"
       }
     ],
     "order": [
@@ -133,8 +133,8 @@
       },
       {
         "kind": "form",
-        "ja": "登山隊は激しい吹雪をものとも（　）、山頂を目指して進んだ。",
-        "furigana": "{登山隊|とざんたい}は{激|はげ}しい{吹雪|ふぶき}をものとも（　）、{山頂|さんちょう}を{目指|めざ}して{進|すす}んだ。",
+        "ja": "登山隊は激しい吹雪をものとも（　）、頂上を目指して進んだ。",
+        "furigana": "{登山隊|とざんたい}は{激|はげ}しい{吹雪|ふぶき}をものとも（　）、{頂上|ちょうじょう}を{目指|めざ}して{進|すす}んだ。",
         "options": ["されず", "させず", "せず", "しなく"],
         "answer": 2,
         "en": "Undaunted by the fierce blizzard, the climbing party pressed on toward the summit.",
@@ -145,9 +145,9 @@
       {
         "prefix": "{彼|かれ}は",
         "pieces": ["{周囲|しゅうい}の", "{批判|ひはん}を", "ものとも", "せずに"],
-        "suffix": "{自分|じぶん}の{信念|しんねん}を{貫|つらぬ}いた。",
-        "en": "Undaunted by the criticism around him, he stuck to his convictions.",
-        "zhHant": "他不畏周遭的批評，堅持了自己的信念。"
+        "suffix": "{自分|じぶん}の{意見|いけん}を{貫|つらぬ}いた。",
+        "en": "Undaunted by the criticism around him, he stuck to his own opinion.",
+        "zhHant": "他不畏周遭的批評，堅持了自己的意見。"
       }
     ]
   },
@@ -296,10 +296,10 @@
     "order": [
       {
         "prefix": "この{店|みせ}の{料理|りょうり}は、{味|あじ}",
-        "pieces": ["といい", "{見|み}た{目|め}といい", "まさに", "{一流|いちりゅう}"],
+        "pieces": ["といい", "{色|いろ}といい", "まさに", "{一流|いちりゅう}"],
         "suffix": "だ。",
-        "en": "The dishes at this restaurant are truly first-class, in both taste and appearance.",
-        "zhHant": "這家店的料理無論味道還是外觀，都稱得上一流。"
+        "en": "The dishes at this restaurant are truly first-class, in both taste and colour.",
+        "zhHant": "這家店的料理無論味道還是色澤，都稱得上一流。"
       }
     ]
   },
@@ -601,9 +601,9 @@
       {
         "prefix": "あの{人|ひと}は{優|やさ}しいというか",
         "pieces": ["{気|き}が", "{弱|よわ}い", "というか", "{人|ひと}の"],
-        "suffix": "{頼|たの}みを{断|ことわ}れないタイプだ。",
-        "en": "He's kind, or perhaps just timid; he's the type who can't turn down a request.",
-        "zhHant": "那個人該說是溫柔還是軟弱呢，是那種無法拒絕別人請託的類型。"
+        "suffix": "{誘|さそ}いを{断|ことわ}れないタイプだ。",
+        "en": "He's kind, or perhaps just timid; he's the type who can't turn down an invitation.",
+        "zhHant": "那個人該說是溫柔還是軟弱呢，是那種無法拒絕別人邀約的類型。"
       }
     ]
   }

@@ -352,12 +352,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "このアプリの利用者は、まだ全国で三千人（　）。",
-        "furigana": "このアプリの{利用者|りようしゃ}は、まだ{全国|ぜんこく}で{三千人|さんぜんにん}（　）。",
+        "ja": "この制度の利用者は、まだ全国で三千人（　）。",
+        "furigana": "この{制度|せいど}の{利用者|りようしゃ}は、まだ{全国|ぜんこく}で{三千人|さんぜんにん}（　）。",
         "options": ["に{限|かぎ}る", "にすぎない", "にわたる", "に{応|おう}じる"],
         "answer": 1,
-        "en": "This app still has no more than 3,000 users nationwide.",
-        "zhHant": "這個應用程式的使用者，全國也還只有三千人而已。"
+        "en": "This system still has no more than 3,000 users nationwide.",
+        "zhHant": "這個制度的使用者，全國也還只有三千人而已。"
       },
       {
         "kind": "form",

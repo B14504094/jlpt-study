@@ -145,9 +145,9 @@
       {
         "prefix": "{社会|しゃかい}{情勢|じょうせい}の",
         "pieces": ["{急激|きゅうげき}な", "{変化|へんか}", "に", "{鑑|かんが}み"],
-        "suffix": "、{制度|せいど}の{見直|みなお}しが{検討|けんとう}されている。",
-        "en": "In view of the rapid changes in society, a review of the system is under consideration.",
-        "zhHant": "鑑於社會情勢急遽變化，目前正在研議重新檢討這項制度。"
+        "suffix": "、{制度|せいど}の{改正|かいせい}が{検討|けんとう}されている。",
+        "en": "In view of the rapid changes in society, a revision of the system is under consideration.",
+        "zhHant": "鑑於社會情勢急遽變化，目前正在研議修改這項制度。"
       }
     ]
   },
@@ -221,8 +221,8 @@
       {
         "prefix": "{美|うつく}しい{紅葉|こうよう}と",
         "pieces": ["{澄|す}んだ", "{空気|くうき}", "が", "{相|あい}まって"],
-        "suffix": "、{散策|さんさく}にはまさに{最高|さいこう}の{季節|きせつ}です。",
-        "en": "With the beautiful autumn leaves and the clear air together, this is the perfect season for a stroll.",
+        "suffix": "、{散歩|さんぽ}にはまさに{最高|さいこう}の{季節|きせつ}です。",
+        "en": "With the beautiful autumn leaves and the clear air together, this is the perfect season for a walk.",
         "zhHant": "美麗的紅葉加上清新的空氣，現在正是最適合散步的季節。"
       }
     ]
@@ -276,21 +276,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "当社は業界に（　）、すべての製品で再生素材の使用を始めました。",
-        "furigana": "{当社|とうしゃ}は{業界|ぎょうかい}に（　）、すべての{製品|せいひん}で{再生|さいせい}{素材|そざい}の{使用|しよう}を{始|はじ}めました。",
+        "ja": "当社は他社に（　）、すべての製品で再生素材の使用を始めました。",
+        "furigana": "{当社|とうしゃ}は{他社|たしゃ}に（　）、すべての{製品|せいひん}で{再生|さいせい}{素材|そざい}の{使用|しよう}を{始|はじ}めました。",
         "options": ["{負|お}って", "{先駆|さきが}けて", "{相|あい}まって", "かかって"],
         "answer": 1,
-        "en": "Ahead of the rest of the industry, our company has begun using recycled materials in all its products.",
-        "zhHant": "本公司領先業界，已在所有產品中開始使用再生材料。"
+        "en": "Ahead of other companies, our company has begun using recycled materials in all its products.",
+        "zhHant": "本公司領先其他公司，已在所有產品中開始使用再生材料。"
       },
       {
         "kind": "form",
-        "ja": "映画の一般公開に（　）、主演俳優の舞台あいさつ付きの試写会が開かれた。",
-        "furigana": "{映画|えいが}の{一般|いっぱん}{公開|こうかい}に（　）、{主演|しゅえん}{俳優|はいゆう}の{舞台|ぶたい}あいさつ{付|つ}きの{試写会|ししゃかい}が{開|ひら}かれた。",
+        "ja": "映画の一般公開に（　）、主演俳優の舞台あいさつ付きのイベントが開かれた。",
+        "furigana": "{映画|えいが}の{一般|いっぱん}{公開|こうかい}に（　）、{主演|しゅえん}{俳優|はいゆう}の{舞台|ぶたい}あいさつ{付|つ}きのイベントが{開|ひら}かれた。",
         "options": ["ひきかえ", "{照|て}らして", "{即|そく}して", "{先駆|さきが}けて"],
         "answer": 3,
-        "en": "Ahead of the film's general release, a preview screening with a stage greeting by the lead actor was held.",
-        "zhHant": "在電影正式上映之前，舉辦了主演演員登台致詞的試映會。"
+        "en": "Ahead of the film's general release, an event with a stage greeting by the lead actor was held.",
+        "zhHant": "在電影正式上映之前，舉辦了主演演員登台致詞的活動。"
       }
     ],
     "order": [
@@ -589,12 +589,12 @@
       },
       {
         "kind": "form",
-        "ja": "会社が生き残れる（　）は、新製品の売れ行きにかかっている。",
-        "furigana": "{会社|かいしゃ}が{生|い}き{残|のこ}れる（　）は、{新製品|しんせいひん}の{売|う}れ{行|ゆ}きにかかっている。",
+        "ja": "会社が続けられる（　）は、新製品の売れ行きにかかっている。",
+        "furigana": "{会社|かいしゃ}が{続|つづ}けられる（　）は、{新製品|しんせいひん}の{売|う}れ{行|ゆ}きにかかっている。",
         "options": ["かどうか", "ことか", "ものか", "ばかりか"],
         "answer": 0,
-        "en": "Whether the company can survive depends on how well the new product sells.",
-        "zhHant": "公司能否存活下去，全看新產品的銷售狀況。"
+        "en": "Whether the company can keep going depends on how well the new product sells.",
+        "zhHant": "公司能否持續下去，全看新產品的銷售狀況。"
       }
     ],
     "order": [

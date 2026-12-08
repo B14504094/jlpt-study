@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼は英語（　）、日本語の手紙さえまともに書けない。",
-        "furigana": "{彼|かれ}は{英語|えいご}（　）、{日本語|にほんご}の{手紙|てがみ}さえまともに{書|か}けない。",
+        "ja": "彼は英語（　）、日本語の手紙さえ書けない。",
+        "furigana": "{彼|かれ}は{英語|えいご}（　）、{日本語|にほんご}の{手紙|てがみ}さえ{書|か}けない。",
         "options": ["ばかりに", "とあって", "はおろか", "というより"],
         "answer": 2,
-        "en": "He can't even write a proper letter in Japanese, let alone in English.",
-        "zhHant": "他別說英文了，連日文的信都寫不好。"
+        "en": "He can't write in English, let alone even a letter in Japanese.",
+        "zhHant": "他別說英文了，連日文的信都寫不出來。"
       },
       {
         "kind": "particle",
@@ -144,10 +144,10 @@
     "order": [
       {
         "prefix": "この{映画|えいが}は",
-        "pieces": ["ストーリー", "も", "さることながら", "{音楽|おんがく}の"],
+        "pieces": ["{内容|ないよう}", "も", "さることながら", "{音楽|おんがく}の"],
         "suffix": "{美|うつく}しさが{際立|きわだ}っている。",
-        "en": "This film has a good story, of course, but the beauty of its music really stands out.",
-        "zhHant": "這部電影的劇情固然精彩，音樂之美更是出色。"
+        "en": "This film has good content, of course, but the beauty of its music really stands out.",
+        "zhHant": "這部電影的內容固然精彩，音樂之美更是出色。"
       }
     ]
   },
@@ -200,12 +200,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "会社側は、社員たちの切実な訴えを一顧（　）しなかった。",
-        "furigana": "{会社|かいしゃ}{側|がわ}は、{社員|しゃいん}たちの{切実|せつじつ}な{訴|うった}えを{一顧|いっこ}（　）しなかった。",
+        "ja": "彼が会社を辞めるとは、予想（　）しなかった。",
+        "furigana": "{彼|かれ}が{会社|かいしゃ}を{辞|や}めるとは、{予想|よそう}（　）しなかった。",
         "options": ["ほど", "こそ", "まで", "だに"],
         "answer": 3,
-        "en": "The company didn't give the employees' urgent appeals a moment's consideration.",
-        "zhHant": "公司方面對員工們迫切的訴求完全置之不理。"
+        "en": "I never even imagined that he would quit the company.",
+        "zhHant": "我連想都沒想過他會辭職。"
       },
       {
         "kind": "form",
@@ -219,11 +219,11 @@
     ],
     "order": [
       {
-        "prefix": "{一人|ひとり}で{冬山|ふゆやま}に{取|と}り{残|のこ}される",
+        "prefix": "{一人|ひとり}で{冬山|ふゆやま}で{道|みち}に{迷|まよ}う",
         "pieces": ["など", "{想像|そうぞう}", "する", "だに"],
         "suffix": "ぞっとする。",
-        "en": "The mere thought of being stranded alone on a mountain in winter makes me shudder.",
-        "zhHant": "光是想像自己一個人被困在冬天的山上，就讓人毛骨悚然。"
+        "en": "The mere thought of getting lost alone on a mountain in winter makes me shudder.",
+        "zhHant": "光是想像自己一個人在冬天的山裡迷路，就讓人毛骨悚然。"
       }
     ]
   },
@@ -276,12 +276,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "次の災害では、一人（　）犠牲者を出してはならない。",
-        "furigana": "{次|つぎ}の{災害|さいがい}では、{一人|ひとり}（　）{犠牲者|ぎせいしゃ}を{出|だ}してはならない。",
+        "ja": "次の災害では、一人（　）死者を出してはならない。",
+        "furigana": "{次|つぎ}の{災害|さいがい}では、{一人|ひとり}（　）{死者|ししゃ}を{出|だ}してはならない。",
         "options": ["たりとも", "ばかりか", "ずつ", "ならでは"],
         "answer": 0,
         "en": "In the next disaster, we must not lose a single life.",
-        "zhHant": "下一次災害中，絕不能再有任何一個人犧牲。"
+        "zhHant": "下一次災害中，絕不能再有任何一個人喪生。"
       },
       {
         "kind": "form",
@@ -372,10 +372,10 @@
     "order": [
       {
         "prefix": "{結婚|けっこん}",
-        "pieces": ["{十年目|じゅうねんめ}", "にして", "{待望|たいぼう}の", "{第一子|だいいっし}が"],
+        "pieces": ["{十年目|じゅうねんめ}", "にして", "ようやく", "{第一子|だいいっし}が"],
         "suffix": "{誕生|たんじょう}した。",
-        "en": "Ten years into their marriage, their long-awaited first child was finally born.",
-        "zhHant": "結婚第十年，他們期盼已久的第一個孩子終於誕生了。"
+        "en": "Ten years into their marriage, their first child was finally born.",
+        "zhHant": "結婚第十年，他們的第一個孩子終於誕生了。"
       }
     ]
   },
@@ -428,30 +428,30 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "この繊細な仕上がりは、熟練の職人ならでは（　）技と言えるだろう。",
-        "furigana": "この{繊細|せんさい}な{仕上|しあ}がりは、{熟練|じゅくれん}の{職人|しょくにん}ならでは（　）{技|わざ}と{言|い}えるだろう。",
+        "ja": "この細かい仕事は、経験の長い職人ならでは（　）技と言えるだろう。",
+        "furigana": "この{細|こま}かい{仕事|しごと}は、{経験|けいけん}の{長|なが}い{職人|しょくにん}ならでは（　）{技|わざ}と{言|い}えるだろう。",
         "options": ["な", "の", "に", "が"],
         "answer": 1,
-        "en": "This delicate finish is surely a skill that only a seasoned craftsman could have.",
-        "zhHant": "如此細膩的成品，可說是只有老練工匠才有的技藝。"
+        "en": "This fine, detailed work is surely a skill that only an experienced craftsman could have.",
+        "zhHant": "如此細緻的工作，可說是只有經驗豐富的工匠才有的技藝。"
       },
       {
         "kind": "form",
-        "ja": "旅行中は、海辺の町（　）新鮮な刺身を思う存分味わった。",
-        "furigana": "{旅行中|りょこうちゅう}は、{海辺|うみべ}の{町|まち}（　）{新鮮|しんせん}な{刺身|さしみ}を{思|おも}う{存分|ぞんぶん}{味|あじ}わった。",
+        "ja": "旅行中は、海辺の町（　）新鮮な刺身をたっぷり味わった。",
+        "furigana": "{旅行中|りょこうちゅう}は、{海辺|うみべ}の{町|まち}（　）{新鮮|しんせん}な{刺身|さしみ}をたっぷり{味|あじ}わった。",
         "options": ["ならではの", "にしては", "はおろか", "をおいて"],
         "answer": 0,
-        "en": "During the trip, I enjoyed to my heart's content the fresh sashimi you can only get in a seaside town.",
+        "en": "During the trip, I thoroughly enjoyed the fresh sashimi you can only get in a seaside town.",
         "zhHant": "旅行期間，我盡情享用了海邊小鎮才有的新鮮生魚片。"
       }
     ],
     "order": [
       {
-        "prefix": "{展示|てんじ}されているのは、",
-        "pieces": ["{手作|てづく}り", "ならではの", "{温|あたた}かみが", "{感|かん}じられる"],
+        "prefix": "{並|なら}んでいるのは、",
+        "pieces": ["{手作|てづく}り", "ならではの", "よさが", "{感|かん}じられる"],
         "suffix": "{作品|さくひん}ばかりだ。",
-        "en": "Everything on display has the kind of warmth only handmade things have.",
-        "zhHant": "展出的全是能感受到手工特有溫度的作品。"
+        "en": "Everything lined up here is a work in which you can feel the special quality of handmade things.",
+        "zhHant": "擺在這裡的全是能感受到手工特有魅力的作品。"
       }
     ]
   },
@@ -504,8 +504,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "次期社長にふさわしい人物は、田中さん（　）ほかにいないと思います。",
-        "furigana": "{次期|じき}{社長|しゃちょう}にふさわしい{人物|じんぶつ}は、{田中|たなか}さん（　）ほかにいないと{思|おも}います。",
+        "ja": "次期社長に向いている人物は、田中さん（　）ほかにいないと思います。",
+        "furigana": "{次期|じき}{社長|しゃちょう}に{向|む}いている{人物|じんぶつ}は、{田中|たなか}さん（　）ほかにいないと{思|おも}います。",
         "options": ["において", "にとって", "をおいて", "によって"],
         "answer": 2,
         "en": "I believe there is no one but Mr. Tanaka suited to be the next president.",
@@ -513,21 +513,21 @@
       },
       {
         "kind": "form",
-        "ja": "この難しい病気を治せる医師は、世界中でも彼をおいて（　）と言われている。",
-        "furigana": "この{難|むずか}しい{病気|びょうき}を{治|なお}せる{医師|いし}は、{世界中|せかいじゅう}でも{彼|かれ}をおいて（　）と{言|い}われている。",
+        "ja": "この難しい手術ができる医師は、世界中でも彼をおいて（　）と言われている。",
+        "furigana": "この{難|むずか}しい{手術|しゅじゅつ}ができる{医師|いし}は、{世界中|せかいじゅう}でも{彼|かれ}をおいて（　）と{言|い}われている。",
         "options": ["{大勢|おおぜい}いる", "ほかにいる", "{少|すく}なくない", "ほかにいない"],
         "answer": 3,
-        "en": "It is said that no doctor in the world but him can cure this difficult disease.",
-        "zhHant": "據說能治好這種難治之症的醫師，全世界除了他之外再無別人。"
+        "en": "It is said that no doctor in the world but him can perform this difficult operation.",
+        "zhHant": "據說能做這種高難度手術的醫師，全世界除了他之外再無別人。"
       }
     ],
     "order": [
       {
-        "prefix": "この{役|やく}を{演|えん}じられる{俳優|はいゆう}は、",
+        "prefix": "この{役|やく}に{合|あ}う{俳優|はいゆう}は、",
         "pieces": ["{彼|かれ}を", "おいて", "ほかに", "{考|かんが}えられ"],
         "suffix": "ない。",
-        "en": "I can't think of any actor but him who could play this role.",
-        "zhHant": "能演這個角色的演員，除了他之外想不到別人。"
+        "en": "I can't think of any actor but him who would suit this role.",
+        "zhHant": "適合這個角色的演員，除了他之外想不到別人。"
       }
     ]
   },
@@ -599,8 +599,8 @@
     ],
     "order": [
       {
-        "prefix": "この{不況|ふきょう}では、",
-        "pieces": ["{大手|おおて}", "{企業|きぎょう}", "とて", "{安泰|あんたい}"],
+        "prefix": "この{不景気|ふけいき}では、",
+        "pieces": ["{大手|おおて}", "{企業|きぎょう}", "とて", "{安全|あんぜん}"],
         "suffix": "ではない。",
         "en": "In this recession, even big companies aren't safe.",
         "zhHant": "在這波不景氣中，就連大企業也不是高枕無憂。"

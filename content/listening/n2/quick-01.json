@@ -10,6 +10,9 @@
       "そうですか。じゃあ、いつごろならできそうですか。"
     ],
     "answer": 1,
+    "gloss": [
+      { "ja": "{返品|へんぴん}", "meaning": { "en": "returning a purchased item", "zhHant": "退貨" } }
+    ],
     "translation": {
       "en": "Woman: I'm very sorry, but we're unable to accept returns on sale items.\n1. All right. Then please go ahead with the return.\n2. I see. Well, it can't be helped then.\n3. I see. Then around when do you think you could do it?",
       "zhHant": "女：非常抱歉，特價商品恕不接受退貨。\n1. 好的。那麼請幫我辦理退貨。\n2. 這樣啊。那也沒辦法了。\n3. 這樣啊。那大概什麼時候可以呢？"
@@ -125,7 +128,7 @@
     "title": { "en": "What an early arrival", "zhHant": "來得真早" },
     "script": [{ "speaker": "F", "ja": "ずいぶんお{早|はや}いお{着|つ}きですね。{会議|かいぎ}なら、もう{終|お}わりましたよ。" }],
     "options": [
-      "ありがとうございます。{今日|きょう}は{早|はや}めに{家|いえ}を{出|で}たんです。",
+      "ありがとうございます。{今日|きょう}は{早|はや}く{家|いえ}を{出|で}たんです。",
       "{申|もう}し{訳|わけ}ありません。{道|みち}がひどく{混|こ}んでいまして。",
       "では、{会議|かいぎ}が{始|はじ}まるまで、ここで{待|ま}っています。"
     ],

@@ -68,10 +68,10 @@
     "order": [
       {
         "prefix": "この{作家|さっか}の{小説|しょうせつ}には、",
-        "pieces": ["{読|よ}む", "{人|ひと}を", "{引|ひ}きつける", "ものが"],
+        "pieces": ["{読|よ}む", "{人|ひと}を", "{感動|かんどう}させる", "ものが"],
         "suffix": "ある。",
-        "en": "There's something about this author's novels that draws readers in.",
-        "zhHant": "這位作家的小說有一種吸引讀者的魅力。"
+        "en": "There's something about this author's novels that moves readers.",
+        "zhHant": "這位作家的小說有一種感動讀者的力量。"
       }
     ]
   },
@@ -133,21 +133,21 @@
       },
       {
         "kind": "form",
-        "ja": "「この仕事は楽でいいね。」「（　）もんか。毎日残業だよ。」",
-        "furigana": "「この{仕事|しごと}は{楽|らく}でいいね。」「（　）もんか。{毎日|まいにち}{残業|ざんぎょう}だよ。」",
+        "ja": "「この仕事は楽でいいね。」「（　）もんか。毎日夜遅くまで働くんだよ。」",
+        "furigana": "「この{仕事|しごと}は{楽|らく}でいいね。」「（　）もんか。{毎日|まいにち}{夜|よる}{遅|おそ}くまで{働|はたら}くんだよ。」",
         "options": ["{楽|らく}だ", "{楽|らく}で", "{楽|らく}な", "{楽|らく}に"],
         "answer": 2,
-        "en": "\"This job must be nice and easy.\" \"Easy? No way. I'm working overtime every day.\"",
-        "zhHant": "『這份工作很輕鬆，真好啊。』『哪裡輕鬆了，每天都在加班耶。』"
+        "en": "\"This job must be nice and easy.\" \"Easy? No way. I work until late at night every day.\"",
+        "zhHant": "『這份工作很輕鬆，真好啊。』『哪裡輕鬆了，我每天都工作到很晚耶。』"
       }
     ],
     "order": [
       {
         "prefix": "あの{人|ひと}の{言|い}うことなんか、",
-        "pieces": ["{二度|にど}と", "{信|しん}じて", "やる", "もんか"],
+        "pieces": ["もう", "{信|しん}じて", "やる", "もんか"],
         "suffix": "。",
-        "en": "I'm never going to believe a word he says again.",
-        "zhHant": "那個人說的話，我再也不會相信了。"
+        "en": "I'm not going to believe a word he says anymore.",
+        "zhHant": "那個人說的話，我才不會再相信了。"
       }
     ]
   },
@@ -591,7 +591,7 @@
         "kind": "form",
         "ja": "あと一分遅かったら、最終電車に（　）。",
         "furigana": "あと{一分|いっぷん}{遅|おそ}かったら、{最終|さいしゅう}{電車|でんしゃ}に（　）。",
-        "options": ["{乗|の}り{遅|おく}れたところだ", "{乗|の}り{遅|おく}れているところだ", "{乗|の}り{遅|おく}れるところだった", "{乗|の}り{遅|おく}れるところだ"],
+        "options": ["{間|ま}に{合|あ}ったところだ", "{間|ま}に{合|あ}っているところだ", "{間|ま}に{合|あ}わないところだった", "{間|ま}に{合|あ}わないところだ"],
         "answer": 2,
         "en": "If I'd been one minute later, I would have missed the last train.",
         "zhHant": "要是再晚一分鐘，我就趕不上末班電車了。"

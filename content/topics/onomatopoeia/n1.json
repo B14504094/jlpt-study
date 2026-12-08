@@ -157,12 +157,12 @@
         },
         {
           "id": "n1-q-onomatopoeia-03",
-          "ja": "{子猫|こねこ}が{大|おお}きな{犬|いぬ}に{寄|よ}り{添|そ}って{眠|ねむ}っている{動画|どうが}を{見|み}て、（　）しました。",
+          "ja": "{子猫|こねこ}が{大|おお}きな{犬|いぬ}のそばで{眠|ねむ}っている{写真|しゃしん}を{見|み}て、（　）しました。",
           "options": ["ほのぼの", "しょんぼり", "ひしひし", "うずうず"],
           "answer": 0,
           "translation": {
-            "en": "I watched a video of a kitten sleeping snuggled up against a big dog, and it warmed my heart.",
-            "zhHant": "看了小貓依偎在大狗身邊睡覺的影片，心裡覺得好溫馨。"
+            "en": "I looked at a photo of a kitten sleeping next to a big dog, and it warmed my heart.",
+            "zhHant": "看了小貓睡在大狗身邊的照片，心裡覺得好溫馨。"
           },
           "explain": {
             "en": "A heart-warming scene with animals makes you ほのぼのする. しょんぼり is looking sad, ひしひし needs と{感|かん}じる and is used for pressure or responsibility, and うずうず needs something you are itching to do (〜たくて).",
@@ -294,7 +294,7 @@
       "quiz": [
         {
           "id": "n1-q-onomatopoeia-04",
-          "ja": "{記者会見|きしゃかいけん}で{社長|しゃちょう}は、{責任|せきにん}について{聞|き}かれても（　）と{答|こた}えをはぐらかしました。",
+          "ja": "{記者会見|きしゃかいけん}で{社長|しゃちょう}は、{責任|せきにん}について{聞|き}かれても（　）と{答|こた}えをごまかしました。",
           "options": ["のらりくらり", "おずおず", "いそいそ", "ひしひし"],
           "answer": 0,
           "translation": {
@@ -485,12 +485,12 @@
         },
         {
           "id": "n1-q-onomatopoeia-08",
-          "ja": "{入試|にゅうし}の{前|まえ}の{日|ひ}、{兄|あに}は{神経質|しんけいしつ}になっていて、{家|いえ}の{中|なか}が（　）していました。",
+          "ja": "{試験|しけん}の{前|まえ}の{日|ひ}、{兄|あに}は{神経質|しんけいしつ}になっていて、{家|いえ}の{中|なか}が（　）していました。",
           "options": ["ぴりぴり", "ひりひり", "ほかほか", "するする"],
           "answer": 0,
           "translation": {
-            "en": "The day before the entrance exam my brother was on edge, and the whole house was tense.",
-            "zhHant": "入學考試前一天，哥哥神經緊繃，家裡的氣氛也跟著很緊張。"
+            "en": "The day before the exam my brother was on edge, and the whole house was tense.",
+            "zhHant": "考試前一天，哥哥神經緊繃，家裡的氣氛也跟著很緊張。"
           },
           "explain": {
             "en": "A tense, edgy atmosphere is ぴりぴり. Its partner ひりひり is only a stinging pain on the skin or tongue, ほかほか is steaming warm, and するする is moving smoothly.",
@@ -704,6 +704,7 @@
             "{誰|だれ}かが{窓|まど}をこんこんとたたきました。"
           ],
           "answer": 0,
+          "gloss": [{ "ja": "こんこん", "meaning": { "en": "a word read こんこん (earnest explaining, deep sleep, welling water, a knock)", "zhHant": "讀作「こんこん」的詞（苦口婆心、沉睡、泉水湧出、敲門聲）" } }],
           "explain": {
             "en": "Explaining something earnestly to a grandchild is {懇々|こんこん}と{説|と}く. Sleeping deeply is {昏々|こんこん}と{眠|ねむ}る, water welling up is {滾々|こんこん}と{湧|わ}く, and tapping on a window is the sound こんこん (often written コンコン).",
             "zhHant": "語重心長地對孫子講道理，是「{懇々|こんこん}と{説|と}く」。沉睡是「{昏々|こんこん}と{眠|ねむ}る」，泉水湧出是「{滾々|こんこん}と{湧|わ}く」，敲窗戶則是擬聲的「こんこん」（常寫作「コンコン」）。"

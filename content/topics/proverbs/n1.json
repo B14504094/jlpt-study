@@ -288,21 +288,21 @@
         },
         {
           "id": "n1-q-proverbs-05",
-          "ja": "{試合|しあい}に{負|ま}けた{監督|かんとく}は、{記者|きしゃ}に{何|なに}を{聞|き}かれても（　）と{言|い}うだけで、{言|い}い{訳|わけ}をしませんでした。",
+          "ja": "この{試合|しあい}に{負|ま}けたらチームがなくなるので、{監督|かんとく}は（　）で{試合|しあい}に{臨|のぞ}みました。",
           "options": [
-            "{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず",
-            "{衣食|いしょく}{足|た}りて{礼節|れいせつ}を{知|し}る",
-            "{玉|たま}{磨|みが}かざれば{光|ひかり}なし",
-            "{人事|じんじ}を{尽|つ}くして{天命|てんめい}を{待|ま}つ"
+            "{背水|はいすい}の{陣|じん}",
+            "{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい",
+            "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず",
+            "{杞憂|きゆう}"
           ],
           "answer": 0,
           "translation": {
-            "en": "Whatever the reporters asked, the beaten manager only said that a defeated general does not discuss tactics, and made no excuses.",
-            "zhHant": "輸球的總教練不管記者問什麼，都只說敗軍之將不談戰術，沒有找任何藉口。"
+            "en": "If the team lost this match it would be dissolved, so the manager went into the game with his back to the wall.",
+            "zhHant": "這場比賽輸了球隊就解散了，所以總教練抱著背水一戰的決心上場。"
           },
           "explain": {
-            "en": "A loser declining to explain or make excuses is {敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず. The others are about manners following a stable life, talent needing training, and leaving the result to fate before it is known, none of which fits after a defeat.",
-            "zhHant": "落敗的人不解釋、不找藉口，是「{敗軍|はいぐん}の{将|しょう}は{兵|へい}を{語|かた}らず」。其他三句分別是生活安定才知禮節、天分需要磨練、結果揭曉前聽天由命，都不適合用在輸了之後。"
+            "en": "Facing a challenge with no way to retreat is {背水|はいすい}の{陣|じん}. {枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい is a modest person joining in just to add numbers, {弘法|こうぼう}{筆|ふで}を{選|えら}ばず is an expert who manages with any tool, and {杞憂|きゆう} is a worry that turns out to be groundless; none of them describes fighting with no way back.",
+            "zhHant": "沒有退路、拚死面對挑戰，是「{背水|はいすい}の{陣|じん}」。「{枯|か}れ{木|き}も{山|やま}の{賑|にぎ}わい」是謙稱自己只是來湊人數，「{弘法|こうぼう}{筆|ふで}を{選|えら}ばず」是高手用什麼工具都行，「{杞憂|きゆう}」是不必要的擔心，都不是在形容沒有退路的奮戰。"
           }
         }
       ]
@@ -536,7 +536,7 @@
       "quiz": [
         {
           "id": "n1-q-proverbs-08",
-          "ja": "{美容師|びようし}の{姉|あね}は、{客|きゃく}の{髪|かみ}はきれいに{整|ととの}えるのに、{自分|じぶん}の{髪|かみ}はいつもぼさぼさです。まさに（　）ですね。",
+          "ja": "{美容師|びようし}の{姉|あね}は、{客|きゃく}の{髪|かみ}はきれいに{整|ととの}えるのに、{自分|じぶん}の{髪|かみ}はいつも{乱|みだ}れています。まさに（　）ですね。",
           "options": [
             "{紺屋|こうや}の{白袴|しろばかま}",
             "{弘法|こうぼう}{筆|ふで}を{選|えら}ばず",

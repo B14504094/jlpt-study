@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "原因を（　）べく、現在も調査が続けられている。",
-        "furigana": "{原因|げんいん}を（　）べく、{現在|げんざい}も{調査|ちょうさ}が{続|つづ}けられている。",
-        "options": ["{解明|かいめい}さ", "{解明|かいめい}し", "{解明|かいめい}せ", "{解明|かいめい}す"],
+        "ja": "原因を（　）べく、現在も現場で作業が続けられている。",
+        "furigana": "{原因|げんいん}を（　）べく、{現在|げんざい}も{現場|げんば}で{作業|さぎょう}が{続|つづ}けられている。",
+        "options": ["{調査|ちょうさ}さ", "{調査|ちょうさ}し", "{調査|ちょうさ}せ", "{調査|ちょうさ}す"],
         "answer": 3,
-        "en": "Investigations are still continuing in order to uncover the cause.",
-        "zhHant": "為了查明原因，調查目前仍在持續進行。"
+        "en": "Work is still continuing at the site in order to investigate the cause.",
+        "zhHant": "為了調查原因，現場的作業目前仍在持續進行。"
       }
     ],
     "order": [
@@ -200,8 +200,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼は今にも（　）んばかりの勢いで、相手に詰め寄った。",
-        "furigana": "{彼|かれ}は{今|いま}にも（　）んばかりの{勢|いきお}いで、{相手|あいて}に{詰|つ}め{寄|よ}った。",
+        "ja": "彼は今にも（　）んばかりの勢いで、相手に近づいた。",
+        "furigana": "{彼|かれ}は{今|いま}にも（　）んばかりの{勢|いきお}いで、{相手|あいて}に{近|ちか}づいた。",
         "options": ["{殴|なぐ}りかから", "{殴|なぐ}りかかる", "{殴|なぐ}りかかり", "{殴|なぐ}りかかろ"],
         "answer": 0,
         "en": "He closed in on the other man, looking ready to start throwing punches at any moment.",
@@ -209,12 +209,12 @@
       },
       {
         "kind": "form",
-        "ja": "合格の知らせを聞いて、弟は飛び上がら（　）喜んだ。",
-        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、{弟|おとうと}は{飛|と}び{上|あ}がら（　）{喜|よろこ}んだ。",
+        "ja": "合格の知らせを聞いて、弟は泣か（　）喜んだ。",
+        "furigana": "{合格|ごうかく}の{知|し}らせを{聞|き}いて、{弟|おとうと}は{泣|な}か（　）{喜|よろこ}んだ。",
         "options": ["んがために", "んばかりに", "ずとも", "んとも"],
         "answer": 1,
-        "en": "When he heard he'd passed, my younger brother was so happy he practically jumped for joy.",
-        "zhHant": "聽到錄取的消息，弟弟高興得幾乎要跳起來。"
+        "en": "When he heard he'd passed, my younger brother was so happy he almost cried.",
+        "zhHant": "聽到錄取的消息，弟弟高興得幾乎要哭出來。"
       }
     ],
     "order": [
@@ -276,12 +276,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "休日の午後、ラジオを聞く（　）聞いていたら、懐かしい曲が流れてきた。",
-        "furigana": "{休日|きゅうじつ}の{午後|ごご}、ラジオを{聞|き}く（　）{聞|き}いていたら、{懐|なつ}かしい{曲|きょく}が{流|なが}れてきた。",
+        "ja": "日曜日の午後、ラジオを聞く（　）聞いていたら、懐かしい曲が流れてきた。",
+        "furigana": "{日曜日|にちようび}の{午後|ごご}、ラジオを{聞|き}く（　）{聞|き}いていたら、{懐|なつ}かしい{曲|きょく}が{流|なが}れてきた。",
         "options": ["ことなく", "ともなく", "ともなると", "までもなく"],
         "answer": 1,
-        "en": "One afternoon on my day off, while I was half-listening to the radio, a song I hadn't heard in years came on.",
-        "zhHant": "假日午後，正有一搭沒一搭地聽著收音機時，傳來了一首令人懷念的歌。"
+        "en": "One Sunday afternoon, while I was half-listening to the radio, a song I hadn't heard in years came on.",
+        "zhHant": "星期日午後，正有一搭沒一搭地聽著收音機時，傳來了一首令人懷念的歌。"
       },
       {
         "kind": "form",
@@ -295,11 +295,11 @@
     ],
     "order": [
       {
-        "prefix": "{駅|えき}のベンチに{座|すわ}り、{行|い}き{交|か}う{人々|ひとびと}を",
+        "prefix": "{駅|えき}のベンチに{座|すわ}り、{通|とお}る{人々|ひとびと}を",
         "pieces": ["{見|み}る", "とも", "なく", "{眺|なが}めて"],
         "suffix": "いた。",
-        "en": "Sitting on a bench at the station, I idly watched the people coming and going.",
-        "zhHant": "我坐在車站的長椅上，漫無目的地望著來來往往的人群。"
+        "en": "Sitting on a bench at the station, I idly watched the people passing by.",
+        "zhHant": "我坐在車站的長椅上，漫無目的地望著路過的人群。"
       }
     ]
   },
@@ -361,8 +361,8 @@
       },
       {
         "kind": "form",
-        "ja": "パーティーに全身白（　）の服装で現れた彼女は、ひときわ目立っていた。",
-        "furigana": "パーティーに{全身|ぜんしん}{白|しろ}（　）の{服装|ふくそう}で{現|あらわ}れた{彼女|かのじょ}は、ひときわ{目立|めだ}っていた。",
+        "ja": "パーティーに全身白（　）の服装で現れた彼女は、とても目立っていた。",
+        "furigana": "パーティーに{全身|ぜんしん}{白|しろ}（　）の{服装|ふくそう}で{現|あらわ}れた{彼女|かのじょ}は、とても{目立|めだ}っていた。",
         "options": ["まみれ", "だらけ", "ずくめ", "ぶり"],
         "answer": 2,
         "en": "Showing up at the party dressed all in white, she stood out from everyone else.",

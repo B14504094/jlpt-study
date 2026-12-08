@@ -57,21 +57,21 @@
       },
       {
         "kind": "form",
-        "ja": "これは、多くのファンが再演を望んで（　）伝説の舞台だ。",
-        "furigana": "これは、{多|おお}くのファンが{再演|さいえん}を{望|のぞ}んで（　）{伝説|でんせつ}の{舞台|ぶたい}だ。",
+        "ja": "これは、多くのファンが再び見ることを望んで（　）伝説の舞台だ。",
+        "furigana": "これは、{多|おお}くのファンが{再|ふたた}び{見|み}ることを{望|のぞ}んで（　）{伝説|でんせつ}の{舞台|ぶたい}だ。",
         "options": ["やまない", "やめない", "ならない", "やむ"],
         "answer": 0,
-        "en": "This is a legendary production that many fans have long been yearning to see staged again.",
-        "zhHant": "這是許多戲迷殷切盼望能再次上演的傳奇舞台劇。"
+        "en": "This is a legendary production that many fans have long been yearning to see again.",
+        "zhHant": "這是許多戲迷殷切盼望能再看一次的傳奇舞台劇。"
       }
     ],
     "order": [
       {
         "prefix": "{私|わたし}たちは、{一日|いちにち}も{早|はや}い",
-        "pieces": ["{紛争|ふんそう}の", "{終結|しゅうけつ}を", "{願|ねが}って", "やみません"],
+        "pieces": ["{紛争|ふんそう}の", "{解決|かいけつ}を", "{願|ねが}って", "やみません"],
         "suffix": "。",
-        "en": "We sincerely hope for an end to the conflict as soon as possible.",
-        "zhHant": "我們衷心期盼衝突能早日結束。"
+        "en": "We sincerely hope for a resolution of the conflict as soon as possible.",
+        "zhHant": "我們衷心期盼衝突能早日解決。"
       }
     ]
   },
@@ -124,12 +124,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "被害者の悲痛な訴えを聞き、（　）を禁じ得なかった。",
-        "furigana": "{被害者|ひがいしゃ}の{悲痛|ひつう}な{訴|うった}えを{聞|き}き、（　）を{禁|きん}じ{得|え}なかった。",
+        "ja": "被害者の悲しい訴えを聞き、（　）を禁じ得なかった。",
+        "furigana": "{被害者|ひがいしゃ}の{悲|かな}しい{訴|うった}えを{聞|き}き、（　）を{禁|きん}じ{得|え}なかった。",
         "options": ["{泣|な}く", "{泣|な}いて", "{涙|なみだ}", "{泣|な}こう"],
         "answer": 2,
-        "en": "Hearing the victims' anguished appeals, I could not hold back my tears.",
-        "zhHant": "聽到受害者悲痛的控訴，我忍不住流下了眼淚。"
+        "en": "Hearing the victims' sorrowful appeals, I could not hold back my tears.",
+        "zhHant": "聽到受害者悲傷的控訴，我忍不住流下了眼淚。"
       },
       {
         "kind": "particle",
@@ -143,11 +143,11 @@
     ],
     "order": [
       {
-        "prefix": "{被災者|ひさいしゃ}を{置|お}き{去|ざ}りにした{政府|せいふ}の{対応|たいおう}には、",
-        "pieces": ["{強|つよ}い", "{憤|いきどお}りを", "{禁|きん}じ", "{得|え}ない"],
+        "prefix": "{国民|こくみん}の{声|こえ}を{聞|き}かない{政府|せいふ}の{対応|たいおう}には、",
+        "pieces": ["{強|つよ}い", "{怒|いか}りを", "{禁|きん}じ", "{得|え}ない"],
         "suffix": "。",
-        "en": "I cannot help feeling strong indignation at the government's response, which left the disaster victims behind.",
-        "zhHant": "對於政府棄災民於不顧的處置，我難掩強烈的憤慨。"
+        "en": "I cannot help feeling strong anger at the government's response, which ignores the people's voices.",
+        "zhHant": "對於政府不聽國民聲音的處置，我難掩強烈的憤怒。"
       }
     ]
   },
@@ -276,12 +276,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼女は、自分こそがこのプロジェクトの真の功労者だと言って（　）。",
-        "furigana": "{彼女|かのじょ}は、{自分|じぶん}こそがこのプロジェクトの{真|しん}の{功労者|こうろうしゃ}だと{言|い}って（　）。",
+        "ja": "彼女は、自分こそがこのプロジェクトの真の主役だと言って（　）。",
+        "furigana": "{彼女|かのじょ}は、{自分|じぶん}こそがこのプロジェクトの{真|しん}の{主役|しゅやく}だと{言|い}って（　）。",
         "options": ["やまない", "はばからない", "かなわない", "たまらない"],
         "answer": 1,
-        "en": "She openly claims that she is the one who really deserves the credit for this project.",
-        "zhHant": "她毫不避諱地說，自己才是這個專案真正的功臣。"
+        "en": "She openly claims that she is the real star of this project.",
+        "zhHant": "她毫不避諱地說，自己才是這個專案真正的主角。"
       },
       {
         "kind": "form",
@@ -361,12 +361,12 @@
       },
       {
         "kind": "form",
-        "ja": "上の階の子どもたちが一日中走り回っていて、（　）。",
-        "furigana": "{上|うえ}の{階|かい}の{子|こ}どもたちが{一日中|いちにちじゅう}{走|はし}り{回|まわ}っていて、（　）。",
+        "ja": "上の階の子どもたちが一日中遊んでいて、（　）。",
+        "furigana": "{上|うえ}の{階|かい}の{子|こ}どもたちが{一日中|いちにちじゅう}{遊|あそ}んでいて、（　）。",
         "options": ["うるさくてかなわない", "うるさいにかたくない", "うるさくてはばからない", "うるさくてやまない"],
         "answer": 0,
-        "en": "The children upstairs run around all day, and the noise is unbearable.",
-        "zhHant": "樓上的小孩整天跑來跑去，吵得受不了。"
+        "en": "The children upstairs play all day, and the noise is unbearable.",
+        "zhHant": "樓上的小孩整天玩耍，吵得受不了。"
       }
     ],
     "order": [
@@ -437,21 +437,21 @@
       },
       {
         "kind": "form",
-        "ja": "長年連れ添った夫婦が、こんな些細なことで離婚する（　）、誰が予想しただろうか。",
-        "furigana": "{長年|ながねん}{連|つ}れ{添|そ}った{夫婦|ふうふ}が、こんな{些細|ささい}なことで{離婚|りこん}する（　）、{誰|だれ}が{予想|よそう}しただろうか。",
+        "ja": "長年連れ添った夫婦が、こんな小さなことで離婚する（　）、誰が予想しただろうか。",
+        "furigana": "{長年|ながねん}{連|つ}れ{添|そ}った{夫婦|ふうふ}が、こんな{小|ちい}さなことで{離婚|りこん}する（　）、{誰|だれ}が{予想|よそう}しただろうか。",
         "options": ["ことには", "とは", "ことから", "からには"],
         "answer": 1,
-        "en": "Who would have guessed that a couple who had been together for so many years would divorce over such a trivial matter?",
+        "en": "Who would have guessed that a couple who had been together for so many years would divorce over such a small matter?",
         "zhHant": "誰料想得到，相伴多年的夫妻竟然會為了這種小事離婚呢？"
       }
     ],
     "order": [
       {
         "prefix": "{三十年|さんじゅうねん}も",
-        "pieces": ["{続|つづ}いた", "{老舗|しにせ}が", "{閉店|へいてん}する", "とは"],
+        "pieces": ["{続|つづ}いた", "{店|みせ}が", "{閉店|へいてん}する", "とは"],
         "suffix": "{思|おも}いもしなかった。",
-        "en": "I never imagined that a long-established shop that had been in business for thirty years would close.",
-        "zhHant": "沒想到經營了三十年的老店竟然會關門。"
+        "en": "I never imagined that a shop that had been in business for thirty years would close.",
+        "zhHant": "沒想到經營了三十年的店竟然會關門。"
       }
     ]
   },
@@ -504,11 +504,11 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "あのレストランのステーキが（　）なんのって、口の中でとろけるようだったよ。",
-        "furigana": "あのレストランのステーキが（　）なんのって、{口|くち}の{中|なか}でとろけるようだったよ。",
+        "ja": "あのレストランのステーキが（　）なんのって、口の中で消えるようだったよ。",
+        "furigana": "あのレストランのステーキが（　）なんのって、{口|くち}の{中|なか}で{消|き}えるようだったよ。",
         "options": ["{柔|やわ}らかくて", "{柔|やわ}らかな", "{柔|やわ}らかいの", "{柔|やわ}らかく"],
         "answer": 2,
-        "en": "That restaurant's steak was unbelievably tender. It practically melted in my mouth.",
+        "en": "That restaurant's steak was unbelievably tender. It practically vanished in my mouth.",
         "zhHant": "那家餐廳的牛排別提有多嫩了，簡直入口即化。"
       },
       {

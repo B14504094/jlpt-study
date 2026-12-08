@@ -200,12 +200,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "専門家の意見（　）、市は新たな防災計画を策定した。",
-        "furigana": "{専門家|せんもんか}の{意見|いけん}（　）、{市|し}は{新|あら}たな{防災|ぼうさい}{計画|けいかく}を{策定|さくてい}した。",
+        "ja": "専門家の意見（　）、市は新たな計画を立てた。",
+        "furigana": "{専門家|せんもんか}の{意見|いけん}（　）、{市|し}は{新|あら}たな{計画|けいかく}を{立|た}てた。",
         "options": ["を{限|かぎ}りに", "をおいて", "を{踏|ふ}まえて", "もさることながら"],
         "answer": 2,
-        "en": "Taking experts' opinions into account, the city drew up a new disaster-prevention plan.",
-        "zhHant": "市政府參考專家的意見，擬定了新的防災計畫。"
+        "en": "Taking experts' opinions into account, the city drew up a new plan.",
+        "zhHant": "市政府參考專家的意見，擬定了新的計畫。"
       },
       {
         "kind": "form",
@@ -220,10 +220,10 @@
     "order": [
       {
         "prefix": "{前回|ぜんかい}の{調査|ちょうさ}{結果|けっか}を",
-        "pieces": ["{踏|ふ}まえ", "た", "{新|あら}たな", "{仮説|かせつ}"],
+        "pieces": ["{踏|ふ}まえ", "た", "{新|あら}たな", "{計画|けいかく}"],
         "suffix": "を{立|た}てた。",
-        "en": "We formed a new hypothesis based on the results of the previous survey.",
-        "zhHant": "我們根據上次的調查結果，提出了新的假說。"
+        "en": "We drew up a new plan based on the results of the previous survey.",
+        "zhHant": "我們根據上次的調查結果，擬定了新的計畫。"
       }
     ]
   },
@@ -285,12 +285,12 @@
       },
       {
         "kind": "form",
-        "ja": "合格できるかどうかは、面接での受け答え（　）だ。",
-        "furigana": "{合格|ごうかく}できるかどうかは、{面接|めんせつ}での{受|う}け{答|こた}え（　）だ。",
+        "ja": "合格できるかどうかは、面接での態度（　）だ。",
+        "furigana": "{合格|ごうかく}できるかどうかは、{面接|めんせつ}での{態度|たいど}（　）だ。",
         "options": ["ならでは", "いかん", "ずくめ", "かたわら"],
         "answer": 1,
-        "en": "Whether you pass depends on how you answer in the interview.",
-        "zhHant": "能否錄取，取決於面試時的應答。"
+        "en": "Whether you pass depends on your attitude in the interview.",
+        "zhHant": "能否錄取，取決於面試時的態度。"
       }
     ],
     "order": [
@@ -373,7 +373,7 @@
       {
         "prefix": "{提出|ていしゅつ}された{書類|しょるい}は、{審査|しんさ}",
         "pieces": ["{結果|けっか}の", "いかんに", "かかわらず", "{一切|いっさい}"],
-        "suffix": "{返却|へんきゃく}いたしません。",
+        "suffix": "{返|かえ}しません。",
         "en": "Submitted documents will not be returned under any circumstances, regardless of the outcome of the review.",
         "zhHant": "已提交的文件，無論審查結果如何，一律不會退還。"
       }
@@ -428,30 +428,30 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "最新の医療技術（　）、この病気を完全に治すことはまだできない。",
-        "furigana": "{最新|さいしん}の{医療|いりょう}{技術|ぎじゅつ}（　）、この{病気|びょうき}を{完全|かんぜん}に{治|なお}すことはまだできない。",
+        "ja": "今の医療技術（　）、この病気を完全に治すことはまだできない。",
+        "furigana": "{今|いま}の{医療|いりょう}{技術|ぎじゅつ}（　）、この{病気|びょうき}を{完全|かんぜん}に{治|なお}すことはまだできない。",
         "options": ["をもってすれば", "をめぐって", "をもってしても", "を{限|かぎ}りに"],
         "answer": 2,
-        "en": "Even with the latest medical technology, this disease still can't be completely cured.",
-        "zhHant": "即使憑藉最新的醫療技術，這種疾病目前仍無法根治。"
+        "en": "Even with today's medical technology, this disease still can't be completely cured.",
+        "zhHant": "即使憑藉現今的醫療技術，這種疾病目前仍無法根治。"
       },
       {
         "kind": "form",
-        "ja": "あの監督の手腕（　）、低迷するこのチームを立て直すことも可能だろう。",
-        "furigana": "あの{監督|かんとく}の{手腕|しゅわん}（　）、{低迷|ていめい}するこのチームを{立|た}て{直|なお}すことも{可能|かのう}だろう。",
+        "ja": "あの監督の手腕（　）、このチームを強くすることも可能だろう。",
+        "furigana": "あの{監督|かんとく}の{手腕|しゅわん}（　）、このチームを{強|つよ}くすることも{可能|かのう}だろう。",
         "options": ["をもってすれば", "をもってしても", "をめぐって", "を{限|かぎ}りに"],
         "answer": 0,
-        "en": "With that manager's skill, it should be possible to turn this struggling team around.",
-        "zhHant": "憑那位教練的手腕，應該也能讓這支低迷的球隊重新振作。"
+        "en": "With that manager's skill, it should be possible to make this team stronger.",
+        "zhHant": "憑那位教練的手腕，應該也能讓這支球隊變強。"
       }
     ],
     "order": [
       {
         "prefix": "{世界|せかい}{最高|さいこう}の",
         "pieces": ["{技術|ぎじゅつ}を", "もって", "しても", "{完全|かんぜん}な"],
-        "suffix": "{再現|さいげん}は{不可能|ふかのう}だ。",
-        "en": "Even with the world's best technology, a perfect reproduction is impossible.",
-        "zhHant": "即使憑藉世界頂尖的技術，也不可能完全重現。"
+        "suffix": "{解決|かいけつ}は{不可能|ふかのう}だ。",
+        "en": "Even with the world's best technology, a perfect solution is impossible.",
+        "zhHant": "即使憑藉世界頂尖的技術，也不可能完全解決。"
       }
     ]
   },

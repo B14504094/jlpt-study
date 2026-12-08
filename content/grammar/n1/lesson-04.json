@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "専門家の鑑定によれば、この古い壺は一千万円（　）品だという。",
-        "furigana": "{専門家|せんもんか}の{鑑定|かんてい}によれば、この{古|ふる}い{壺|つぼ}は{一千万円|いっせんまんえん}（　）{品|しな}だという。",
+        "ja": "専門家の話によれば、この古い絵は一千万円（　）品だという。",
+        "furigana": "{専門家|せんもんか}の{話|はなし}によれば、この{古|ふる}い{絵|え}は{一千万円|いっせんまんえん}（　）{品|しな}だという。",
         "options": ["からして", "からすれば", "からする", "からといって"],
         "answer": 2,
-        "en": "According to an expert's appraisal, this old jar is worth as much as ten million yen.",
-        "zhHant": "根據專家的鑑定，這個古壺價值高達一千萬日圓。"
+        "en": "According to an expert, this old painting is worth as much as ten million yen.",
+        "zhHant": "根據專家的說法，這幅古畫價值高達一千萬日圓。"
       },
       {
         "kind": "form",
@@ -278,19 +278,19 @@
         "kind": "form",
         "ja": "本日はこのような席でご挨拶の機会をいただき、まことに（　）の至りに存じます。",
         "furigana": "{本日|ほんじつ}はこのような{席|せき}でご{挨拶|あいさつ}の{機会|きかい}をいただき、まことに（　）の{至|いた}りに{存|ぞん}じます。",
-        "options": ["{嬉|うれ}しい", "{光栄|こうえい}", "{楽|たの}しく", "{感謝|かんしゃ}する"],
+        "options": ["{嬉|うれ}しい", "{感激|かんげき}", "{楽|たの}しく", "{感謝|かんしゃ}する"],
         "answer": 1,
-        "en": "I am truly honoured to be given the opportunity to speak at such an occasion today.",
-        "zhHant": "今天能在這樣的場合致詞，實在榮幸之至。"
+        "en": "I am truly deeply grateful to be given the opportunity to speak at such an occasion today.",
+        "zhHant": "今天能在這樣的場合致詞，實在感激之至。"
       },
       {
         "kind": "form",
-        "ja": "若い頃に無謀な借金をして店を始めたのも、今となっては若気の（　）だ。",
-        "furigana": "{若|わか}い{頃|ころ}に{無謀|むぼう}な{借金|しゃっきん}をして{店|みせ}を{始|はじ}めたのも、{今|いま}となっては{若気|わかげ}の（　）だ。",
+        "ja": "若い頃の失敗を思い出すと、今でも赤面の（　）だ。",
+        "furigana": "{若|わか}い{頃|ころ}の{失敗|しっぱい}を{思|おも}い{出|だ}すと、{今|いま}でも{赤面|せきめん}の（　）だ。",
         "options": ["{極|きわ}み", "{限|かぎ}り", "{果|は}て", "{至|いた}り"],
         "answer": 3,
-        "en": "Borrowing recklessly to open a shop when I was young — now it seems like nothing but youthful folly.",
-        "zhHant": "年輕時魯莽地借錢開店，如今看來也只是年少輕狂。"
+        "en": "Thinking back on the mistakes of my youth, I still blush with embarrassment even now.",
+        "zhHant": "回想年輕時的失敗，至今仍然羞愧不已。"
       }
     ],
     "order": [
@@ -352,30 +352,30 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "大切な決勝戦で自分のミスから失点してしまい、痛恨の（　）です。",
-        "furigana": "{大切|たいせつ}な{決勝戦|けっしょうせん}で{自分|じぶん}のミスから{失点|しってん}してしまい、{痛恨|つうこん}の（　）です。",
+        "ja": "大切な決勝戦で自分のミスから負けてしまい、無念の（　）です。",
+        "furigana": "{大切|たいせつ}な{決勝戦|けっしょうせん}で{自分|じぶん}のミスから{負|ま}けてしまい、{無念|むねん}の（　）です。",
         "options": ["{極|きわ}まり", "{極|きわ}み", "{極|きわ}まる", "{極|きわ}めて"],
         "answer": 1,
-        "en": "Giving away a goal through my own mistake in such an important final is a matter of the deepest regret.",
-        "zhHant": "在重要的決賽中因自己的失誤而失分，實在遺憾至極。"
+        "en": "Losing such an important final because of my own mistake is a matter of the deepest regret.",
+        "zhHant": "在重要的決賽中因自己的失誤而落敗，實在遺憾至極。"
       },
       {
         "kind": "form",
-        "ja": "プライベートジェットで世界を一周するとは、まさに（　）の極みだ。",
-        "furigana": "プライベートジェットで{世界|せかい}を{一周|いっしゅう}するとは、まさに（　）の{極|きわ}みだ。",
+        "ja": "豪華な船で世界を一周するとは、まさに（　）の極みだ。",
+        "furigana": "{豪華|ごうか}な{船|ふね}で{世界|せかい}を{一周|いっしゅう}するとは、まさに（　）の{極|きわ}みだ。",
         "options": ["{贅沢|ぜいたく}な", "{贅沢|ぜいたく}に", "{贅沢|ぜいたく}で", "{贅沢|ぜいたく}"],
         "answer": 3,
-        "en": "Flying around the world in a private jet — that really is the height of luxury.",
-        "zhHant": "搭私人噴射機環遊世界，真可說是極盡奢華。"
+        "en": "Sailing around the world on a luxury ship — that really is the height of luxury.",
+        "zhHant": "搭乘豪華的船環遊世界，真可說是極盡奢華。"
       }
     ],
     "order": [
       {
-        "prefix": "{恩師|おんし}の{前|まえ}で{演奏|えんそう}できたことは、",
+        "prefix": "{先生|せんせい}の{前|まえ}で{演奏|えんそう}できたことは、",
         "pieces": ["{音楽家|おんがくか}", "として", "{喜|よろこ}びの", "{極|きわ}み"],
         "suffix": "でした。",
-        "en": "Being able to perform in front of my old teacher was the greatest joy I could know as a musician.",
-        "zhHant": "能在恩師面前演奏，對身為音樂家的我來說是莫大的喜悅。"
+        "en": "Being able to perform in front of my teacher was the greatest joy I could know as a musician.",
+        "zhHant": "能在老師面前演奏，對身為音樂家的我來說是莫大的喜悅。"
       }
     ]
   },
@@ -428,12 +428,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼の話は同じことの繰り返しで、退屈（　）この上なかった。",
-        "furigana": "{彼|かれ}の{話|はなし}は{同|おな}じことの{繰|く}り{返|かえ}しで、{退屈|たいくつ}（　）この{上|うえ}なかった。",
+        "ja": "彼の話は同じことばかりで、退屈（　）この上なかった。",
+        "furigana": "{彼|かれ}の{話|はなし}は{同|おな}じことばかりで、{退屈|たいくつ}（　）この{上|うえ}なかった。",
         "options": ["なもの", "なほど", "なこと", "なわけ"],
         "answer": 2,
-        "en": "His talk was the same thing over and over, and could not have been more boring.",
-        "zhHant": "他的話一再重複，真是無聊透頂。"
+        "en": "His talk was nothing but the same things, and could not have been more boring.",
+        "zhHant": "他說的話淨是同樣的內容，真是無聊透頂。"
       },
       {
         "kind": "form",
@@ -447,11 +447,11 @@
     ],
     "order": [
       {
-        "prefix": "{初対面|しょたいめん}の{相手|あいて}に{年収|ねんしゅう}を{尋|たず}ねるなんて、",
+        "prefix": "{初|はじ}めて{会|あ}った{相手|あいて}に{給料|きゅうりょう}を{尋|たず}ねるなんて、",
         "pieces": ["{失礼|しつれい}な", "こと", "この", "{上|うえ}ない"],
         "suffix": "。",
         "en": "Asking someone you've just met how much they earn is as rude as it gets.",
-        "zhHant": "對初次見面的人問年收入，真是失禮到了極點。"
+        "zhHant": "問初次見面的人薪水，真是失禮到了極點。"
       }
     ]
   },
@@ -504,21 +504,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "新しい感染症の流行は一国（　）、またたく間に世界中へ広がった。",
-        "furigana": "{新|あたら}しい{感染症|かんせんしょう}の{流行|りゅうこう}は{一国|いっこく}（　）、またたく{間|ま}に{世界中|せかいじゅう}へ{広|ひろ}がった。",
+        "ja": "新しい感染症の流行は一国（　）、すぐに世界中へ広がった。",
+        "furigana": "{新|あたら}しい{感染症|かんせんしょう}の{流行|りゅうこう}は{一国|いっこく}（　）、すぐに{世界中|せかいじゅう}へ{広|ひろ}がった。",
         "options": ["にすぎず", "を{問|と}わず", "に{先立|さきだ}ち", "にとどまらず"],
         "answer": 3,
-        "en": "The outbreak of the new infectious disease did not stay within one country; it spread around the world in no time.",
-        "zhHant": "新型傳染病的流行不僅止於一國，轉眼間就擴散到全世界。"
+        "en": "The outbreak of the new infectious disease did not stay within one country; it quickly spread around the world.",
+        "zhHant": "新型傳染病的流行不僅止於一國，很快就擴散到全世界。"
       },
       {
         "kind": "form",
-        "ja": "この取り組みは環境保護に（　）、地域経済の活性化にもつながっている。",
-        "furigana": "この{取|と}り{組|く}みは{環境|かんきょう}{保護|ほご}に（　）、{地域|ちいき}{経済|けいざい}の{活性化|かっせいか}にもつながっている。",
+        "ja": "この活動は環境保護に（　）、地域経済の発展にもつながっている。",
+        "furigana": "この{活動|かつどう}は{環境|かんきょう}{保護|ほご}に（　）、{地域|ちいき}{経済|けいざい}の{発展|はってん}にもつながっている。",
         "options": ["とどまった", "とどまって", "とどまらず", "とどまれば"],
         "answer": 2,
-        "en": "This initiative goes beyond protecting the environment; it is also helping to revitalize the local economy.",
-        "zhHant": "這項措施不僅止於環境保護，也有助於活絡地方經濟。"
+        "en": "This activity goes beyond protecting the environment; it also contributes to the development of the local economy.",
+        "zhHant": "這項活動不僅止於環境保護，也有助於地方經濟的發展。"
       }
     ],
     "order": [

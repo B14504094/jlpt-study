@@ -56,15 +56,15 @@
           "id": "n1-q-keigo-02",
           "ask": { "en": "You are writing to a professor and sending your own book. Which sentence is correct?", "zhHant": "你寫信給教授，並寄上自己寫的書。哪一句是正確的？" },
           "options": [
-            "{拙著|せっちょ}をお{送|おく}りいたしますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。",
-            "ご{高著|こうちょ}をお{送|おく}りいたしますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。",
+            "{拙著|せっちょ}をお{送|おく}りいたしますので、ご{笑納|しょうのう}いただければ{幸|さいわ}いです。",
+            "ご{高著|こうちょ}をお{送|おく}りいたしますので、ご{笑納|しょうのう}いただければ{幸|さいわ}いです。",
             "{拙著|せっちょ}をお{送|おく}りいたしますので、{拝見|はいけん}していただければ{幸|さいわ}いです。",
-            "{拙著|せっちょ}をお{送|おく}りになりますので、ご{高覧|こうらん}いただければ{幸|さいわ}いです。"
+            "{拙著|せっちょ}をお{送|おく}りになりますので、ご{笑納|しょうのう}いただければ{幸|さいわ}いです。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Your own book is {拙著|せっちょ}, and the professor's reading is ご{高覧|こうらん}. ご{高著|こうちょ} is the professor's book, not yours; {拝見|はいけん} is humble and cannot describe the professor's reading; and お{送|おく}りになる raises your own action.",
-            "zhHant": "自己的書是「{拙著|せっちょ}」，教授的閱讀是「ご{高覧|こうらん}」。「ご{高著|こうちょ}」是教授的著作，不是你的；「{拝見|はいけん}」是謙讓語，不能用來描述教授的閱讀；「お{送|おく}りになる」則把自己的動作抬高了。"
+            "en": "Your own book is {拙著|せっちょ}, and asking the professor to accept it is ご{笑納|しょうのう}いただければ. ご{高著|こうちょ} is the professor's book, not yours; {拝見|はいけん} is humble and cannot describe the professor's looking at it; and お{送|おく}りになる raises your own action.",
+            "zhHant": "自己的書是「{拙著|せっちょ}」，請教授收下則是「ご{笑納|しょうのう}いただければ」。「ご{高著|こうちょ}」是教授的著作，不是你的；「{拝見|はいけん}」是謙讓語，不能用來描述教授的觀看；「お{送|おく}りになる」則把自己的動作抬高了。"
           }
         }
       ]
@@ -150,10 +150,10 @@
       "quiz": [
         {
           "id": "n1-q-keigo-03",
-          "ja": "{季節|きせつ}の{変|か}わり{目|め}ですので、どうぞご（　）ください。",
+          "ja": "{寒|さむ}い{日|ひ}が{続|つづ}きますので、どうぞご（　）ください。",
           "options": ["{自愛|じあい}", "{笑納|しょうのう}", "{査収|さしゅう}", "{拝察|はいさつ}"],
           "answer": 0,
-          "translation": { "en": "As the seasons are changing, please take good care of yourself.", "zhHant": "正值季節交替之際，請多保重。" },
+          "translation": { "en": "As the cold days continue, please take good care of yourself.", "zhHant": "近日天氣寒冷，請多保重。" },
           "explain": {
             "en": "The closing wish for the reader's health is ご{自愛|じあい}ください. ご{笑納|しょうのう}ください offers a gift, ご{査収|さしゅう}ください asks the reader to check something you sent, and {拝察|はいさつ} is your own humble guess, so ご{拝察|はいさつ}ください is impossible.",
             "zhHant": "祝福對方身體健康的結尾語是「ご{自愛|じあい}ください」。「ご{笑納|しょうのう}ください」用於送禮，「ご{査収|さしゅう}ください」請對方查收寄去的東西，「{拝察|はいさつ}」是自己謙虛的揣想，所以不可能說「ご{拝察|はいさつ}ください」。"
@@ -489,10 +489,10 @@
           "id": "n1-q-keigo-12",
           "ask": { "en": "You are writing to congratulate a former boss on a promotion. Which sentence is correct?", "zhHant": "你寫信恭喜以前的上司升遷。哪一句是正確的？" },
           "options": [
-            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
-            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}いなさいます。",
-            "ご{栄転|えいてん}と{拝聴|はいちょう}し、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
-            "ご{栄転|えいてん}の{由|よし}、{心|こころ}よりお{祝|いわ}いになります。"
+            "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
+            "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}いなさいます。",
+            "ご{昇進|しょうしん}と{拝聴|はいちょう}し、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
+            "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}いになります。"
           ],
           "answer": 0,
           "explain": {
@@ -522,12 +522,12 @@
             "{資料|しりょう}、{確|たし}かに{拝受|はいじゅ}いたしました。",
             "{資料|しりょう}、{確|たし}かにご{査収|さしゅう}いたしました。",
             "{資料|しりょう}、{確|たし}かに{拝受|はいじゅ}なさいました。",
-            "{資料|しりょう}、{確|たし}かにお{受|う}け{取|と}りになりました。"
+            "{資料|しりょう}、{確|たし}かに{受|う}け{取|と}られました。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Your own receiving is {拝受|はいじゅ}いたしました. ご{査収|さしゅう} describes the reader's checking (ご{査収|さしゅう}ください), not yours; なさる raises your own action; and お{受|う}け{取|と}りになる is respectful, for the other person's action.",
-            "zhHant": "自己收到要說「{拝受|はいじゅ}いたしました」。「ご{査収|さしゅう}」描述的是對方的查收（「ご{査収|さしゅう}ください」），不是自己的；「なさる」把自己的動作抬高了；「お{受|う}け{取|と}りになる」是尊敬語，用於對方的動作。"
+            "en": "Your own receiving is {拝受|はいじゅ}いたしました. ご{査収|さしゅう} describes the reader's checking (ご{査収|さしゅう}ください), not yours; なさる raises your own action; and {受|う}け{取|と}られる is respectful, for the other person's action.",
+            "zhHant": "自己收到要說「{拝受|はいじゅ}いたしました」。「ご{査収|さしゅう}」描述的是對方的查收（「ご{査収|さしゅう}ください」），不是自己的；「なさる」把自己的動作抬高了；「{受|う}け{取|と}られる」是尊敬語，用於對方的動作。"
           }
         }
       ]

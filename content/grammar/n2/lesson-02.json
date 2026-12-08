@@ -133,12 +133,12 @@
       },
       {
         "kind": "form",
-        "ja": "会社が大きくなる（　）、社員の数も増えていった。",
-        "furigana": "{会社|かいしゃ}が{大|おお}きくなる（　）、{社員|しゃいん}の{数|かず}も{増|ふ}えていった。",
+        "ja": "会社が大きくなる（　）、働く人の数も増えていった。",
+        "furigana": "{会社|かいしゃ}が{大|おお}きくなる（　）、{働|はたら}く{人|ひと}の{数|かず}も{増|ふ}えていった。",
         "options": ["をはじめ", "によっては", "に{伴|ともな}って", "にわたって"],
         "answer": 2,
-        "en": "As the company grew, the number of employees increased too.",
-        "zhHant": "隨著公司規模擴大，員工人數也跟著增加了。"
+        "en": "As the company grew, the number of people working there increased too.",
+        "zhHant": "隨著公司規模擴大，在公司工作的人數也跟著增加了。"
       }
     ],
     "order": [
@@ -219,7 +219,7 @@
     ],
     "order": [
       {
-        "prefix": "ケーキの{大|おお}きさは、お{客様|きゃくさま}の",
+        "prefix": "ケーキの{大|おお}きさは、お{客|きゃく}さんの",
         "pieces": ["ご{希望|きぼう}", "に", "{応|おう}じて", "{変|か}える"],
         "suffix": "ことができます。",
         "en": "We can make the cake whatever size the customer would like.",
@@ -276,12 +276,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "このプロジェクトが成功するかどうかは、チームの協力（　）だ。",
-        "furigana": "このプロジェクトが{成功|せいこう}するかどうかは、チームの{協力|きょうりょく}（　）だ。",
+        "ja": "この計画が成功するかどうかは、チームの協力（　）だ。",
+        "furigana": "この{計画|けいかく}が{成功|せいこう}するかどうかは、チームの{協力|きょうりょく}（　）だ。",
         "options": ["{次第|しだい}", "ばかり", "だらけ", "ぶり"],
         "answer": 0,
-        "en": "Whether this project succeeds depends on how well the team works together.",
-        "zhHant": "這個專案能否成功，取決於團隊的合作。"
+        "en": "Whether this plan succeeds depends on how well the team works together.",
+        "zhHant": "這個計畫能否成功，取決於團隊的合作。"
       },
       {
         "kind": "form",
@@ -428,12 +428,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "台風の影響で、今夜から明日の昼（　）、海が荒れるでしょう。",
-        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{今夜|こんや}から{明日|あした}の{昼|ひる}（　）、{海|うみ}が{荒|あ}れるでしょう。",
+        "ja": "台風の影響で、今夜から明日の昼（　）、風が強くなるでしょう。",
+        "furigana": "{台風|たいふう}の{影響|えいきょう}で、{今夜|こんや}から{明日|あした}の{昼|ひる}（　）、{風|かぜ}が{強|つよ}くなるでしょう。",
         "options": ["に{応|おう}じて", "にかけて", "によっては", "に{先立|さきだ}って"],
         "answer": 1,
-        "en": "Because of the typhoon, the sea will be rough from tonight into tomorrow afternoon.",
-        "zhHant": "受颱風影響，從今晚到明天中午海面將會波濤洶湧。"
+        "en": "Because of the typhoon, the wind will get strong from tonight into tomorrow afternoon.",
+        "zhHant": "受颱風影響，從今晚到明天中午風勢將會增強。"
       },
       {
         "kind": "particle",
@@ -513,12 +513,12 @@
       },
       {
         "kind": "form",
-        "ja": "（　）にわたって、雨が降り続いています。",
-        "furigana": "（　）にわたって、{雨|あめ}が{降|ふ}り{続|つづ}いています。",
+        "ja": "（　）にわたって、雨の日が続いています。",
+        "furigana": "（　）にわたって、{雨|あめ}の{日|ひ}が{続|つづ}いています。",
         "options": ["{昨日|きのう}", "{明日|あした}", "{一週間前|いっしゅうかんまえ}", "{一週間|いっしゅうかん}"],
         "answer": 3,
-        "en": "It has been raining for a whole week.",
-        "zhHant": "雨已經連續下了一整個星期。"
+        "en": "Rainy days have continued for a whole week.",
+        "zhHant": "雨天已經連續了一整個星期。"
       }
     ],
     "order": [
@@ -600,10 +600,10 @@
     "order": [
       {
         "prefix": "{社長|しゃちょう}",
-        "pieces": ["を", "はじめ", "{多|おお}くの", "{社員|しゃいん}が"],
+        "pieces": ["を", "はじめ", "{多|おお}くの", "{人|ひと}が"],
         "suffix": "{説明会|せつめいかい}に{参加|さんか}しました。",
-        "en": "The president and many other employees attended the briefing.",
-        "zhHant": "以社長為首，許多員工都參加了說明會。"
+        "en": "The president and many other people attended the briefing.",
+        "zhHant": "以社長為首，許多人都參加了說明會。"
       }
     ]
   }

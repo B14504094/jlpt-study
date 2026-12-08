@@ -102,10 +102,10 @@
       "quiz": [
         {
           "id": "n2-q-particles-01",
-          "ja": "{会議|かいぎ}は{午前|ごぜん}10{時|じ}（　）{本社|ほんしゃ}{五階|ごかい}にて{行|おこな}います。",
+          "ja": "{会議|かいぎ}は{午前|ごぜん}10{時|じ}（　）{会社|かいしゃ}の{五階|ごかい}にて{行|おこな}います。",
           "options": ["より", "にて", "における", "を"],
           "answer": 0,
-          "translation": { "en": "The meeting will be held from 10 a.m. on the fifth floor of the head office.", "zhHant": "會議將於上午十點起在總公司五樓舉行。" },
+          "translation": { "en": "The meeting will be held from 10 a.m. on the fifth floor of the company building.", "zhHant": "會議將於上午十點起在公司大樓五樓舉行。" },
           "explain": {
             "en": "In a notice, より after a time means \"from\", the formal から. にて marks a place or a medium, not a time (and the sentence already has one にて). における must be followed by a noun, and を does not fit after a time here.",
             "zhHant": "在公告裡，接在時間後面的「より」表示『從』，是「から」的正式說法。「にて」表示地點或媒介，不表示時間（而且句子裡已經有一個「にて」）。「における」後面必須接名詞；「を」也不能接在這裡的時間後面。"
@@ -461,13 +461,13 @@
         },
         {
           "id": "n2-q-particles-10",
-          "ja": "{兄|あに}は{大学|だいがく}の{同級生|どうきゅうせい}（　）{結婚|けっこん}しました。",
+          "ja": "{兄|あに}は{大学|だいがく}の{友達|ともだち}（　）{結婚|けっこん}しました。",
           "options": ["と", "に", "を", "へ"],
           "answer": 0,
-          "translation": { "en": "My brother married a classmate from university.", "zhHant": "我哥哥和大學同學結婚了。" },
+          "translation": { "en": "My brother married a friend from university.", "zhHant": "我哥哥和大學時的朋友結婚了。" },
           "explain": {
-            "en": "Marriage takes two equal sides, so {結婚|けっこん}する takes only と. English \"married to\" makes に tempting, but {同級生|どうきゅうせい}に{結婚|けっこん}する is wrong; を and へ do not fit either.",
-            "zhHant": "結婚需要對等的雙方，所以「{結婚|けっこん}する」只能用「と」。英文說 married to，容易讓人想用「に」，但「{同級生|どうきゅうせい}に{結婚|けっこん}する」是錯的；「を」和「へ」也不對。"
+            "en": "Marriage takes two equal sides, so {結婚|けっこん}する takes only と. English \"married to\" makes に tempting, but {友達|ともだち}に{結婚|けっこん}する is wrong; を and へ do not fit either.",
+            "zhHant": "結婚需要對等的雙方，所以「{結婚|けっこん}する」只能用「と」。英文說 married to，容易讓人想用「に」，但「{友達|ともだち}に{結婚|けっこん}する」是錯的；「を」和「へ」也不對。"
           }
         }
       ]
@@ -554,7 +554,7 @@
         {
           "id": "n2-q-particles-11",
           "ask": { "en": "What does this headline mean?", "zhHant": "這個標題是什麼意思？" },
-          "ja": "{新|あたら}しい{図書館|としょかん}、{来年|らいねん}{四月|しがつ}{開館|かいかん}へ",
+          "ja": "{新|あたら}しい{図書館|としょかん}、{来年|らいねん}{四月|しがつ}オープンへ",
           "options": [
             { "en": "The new library is set to open next April.", "zhHant": "新圖書館預計明年四月開館。" },
             { "en": "The new library opened last April.", "zhHant": "新圖書館去年四月開館了。" },
@@ -563,8 +563,8 @@
           ],
           "answer": 0,
           "explain": {
-            "en": "The comma stands for は or が, and へ at the end of a headline means the event is planned or expected: \"is heading for opening next April\". It does not mean people are going somewhere, and {開館|かいかん} is opening, not closing.",
-            "zhHant": "逗號代替「は」或「が」，標題結尾的「へ」表示預計或計畫中的事：『朝明年四月開館的方向進行』。不是指人們前往某處；「{開館|かいかん}」是開館，不是關閉。"
+            "en": "The comma stands for は or が, and へ at the end of a headline means the event is planned or expected: \"is heading for opening next April\". It does not mean people are going somewhere, and オープン is opening, not closing.",
+            "zhHant": "逗號代替「は」或「が」，標題結尾的「へ」表示預計或計畫中的事：『朝明年四月開幕的方向進行』。不是指人們前往某處；「オープン」是開幕、開張，不是關閉。"
           }
         },
         {

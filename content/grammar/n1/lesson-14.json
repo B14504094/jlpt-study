@@ -209,12 +209,12 @@
       },
       {
         "kind": "form",
-        "ja": "（　）ようですが、その件は一度部長にご相談なさったほうがよろしいかと存じます。",
-        "furigana": "（　）ようですが、その{件|けん}は{一度|いちど}{部長|ぶちょう}にご{相談|そうだん}なさったほうがよろしいかと{存|ぞん}じます。",
-        "options": ["{未練|みれん}がましい", "{晴|は}れがましい", "{差|さ}し{出|で}がましい", "{子|こ}どもがましい"],
+        "ja": "（　）ようですが、もう一度だけチャンスをいただけないでしょうか。",
+        "furigana": "（　）ようですが、もう{一度|いちど}だけチャンスをいただけないでしょうか。",
+        "options": ["{晴|は}れがましい", "{恩|おん}{着|き}せがましい", "{未練|みれん}がましい", "{子|こ}どもがましい"],
         "answer": 2,
-        "en": "I hope it isn't presumptuous of me, but I think it would be best to consult the department head about that matter.",
-        "zhHant": "恕我冒昧，那件事您最好先和部長商量一下。"
+        "en": "I know it sounds like I'm clinging, but could I ask you to give me just one more chance?",
+        "zhHant": "我知道這樣有些死纏爛打，但能不能再給我一次機會？"
       }
     ],
     "order": [
@@ -373,7 +373,7 @@
       {
         "prefix": "{彼|かれ}は",
         "pieces": ["{何事|なにごと}も", "なかったか", "の", "ごとく"],
-        "suffix": "{平然|へいぜん}と{振|ふ}る{舞|ま}っていた。",
+        "suffix": "{落|お}ち{着|つ}いて{振|ふ}る{舞|ま}っていた。",
         "en": "He carried on calmly, as if nothing had happened.",
         "zhHant": "他若無其事地照常行事，彷彿什麼事都沒發生過。"
       }
@@ -428,12 +428,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "裁判官（　）者、私情によって判断を左右されてはならない。",
-        "furigana": "{裁判官|さいばんかん}（　）{者|もの}、{私情|しじょう}によって{判断|はんだん}を{左右|さゆう}されてはならない。",
+        "ja": "医者（　）者、私情によって判断を左右されてはならない。",
+        "furigana": "{医者|いしゃ}（　）{者|もの}、{私情|しじょう}によって{判断|はんだん}を{左右|さゆう}されてはならない。",
         "options": ["たり", "たれ", "たる", "たら"],
         "answer": 2,
-        "en": "A judge must never let personal feelings sway his judgment.",
-        "zhHant": "身為法官，絕不能讓私人情感左右判斷。"
+        "en": "A doctor must never let personal feelings sway his judgment.",
+        "zhHant": "身為醫師，絕不能讓私人情感左右判斷。"
       },
       {
         "kind": "form",
@@ -515,7 +515,7 @@
         "kind": "form",
         "ja": "ベテラン記者ともあろう人が、（　）。",
         "furigana": "ベテラン{記者|きしゃ}ともあろう{人|ひと}が、（　）。",
-        "options": ["{毎日|まいにち}{熱心|ねっしん}に{取材|しゅざい}を{続|つづ}けている", "{若手|わかて}の{記者|きしゃ}を{丁寧|ていねい}に{指導|しどう}している", "{多|おお}くの{賞|しょう}を{受賞|じゅしょう}してきた", "{裏付|うらづ}けも{取|と}らずに{記事|きじ}を{書|か}くとは{情|なさ}けない"],
+        "options": ["{毎日|まいにち}{熱心|ねっしん}に{取材|しゅざい}を{続|つづ}けている", "{若手|わかて}の{記者|きしゃ}を{丁寧|ていねい}に{指導|しどう}している", "{多|おお}くの{賞|しょう}を{受賞|じゅしょう}してきた", "{確|たし}かめもせずに{記事|きじ}を{書|か}くとは{情|なさ}けない"],
         "answer": 3,
         "en": "It's pathetic that a veteran reporter, of all people, would write an article without checking the facts.",
         "zhHant": "堂堂資深記者竟然沒查證就寫報導，真是丟臉。"
@@ -580,17 +580,17 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "せっかく京都まで来たのだから、一口（　）名物の湯豆腐を味わってみたい。",
-        "furigana": "せっかく{京都|きょうと}まで{来|き}たのだから、{一口|ひとくち}（　）{名物|めいぶつ}の{湯豆腐|ゆどうふ}を{味|あじ}わってみたい。",
+        "ja": "せっかく京都まで来たのだから、一口（　）名物のお菓子を味わってみたい。",
+        "furigana": "せっかく{京都|きょうと}まで{来|き}たのだから、{一口|ひとくち}（　）{名物|めいぶつ}のお{菓子|かし}を{味|あじ}わってみたい。",
         "options": ["たりとも", "ばかりか", "なりとも", "どころか"],
         "answer": 2,
-        "en": "Now that we've come all the way to Kyoto, I'd like to taste the famous boiled tofu, even if just a mouthful.",
-        "zhHant": "難得來到京都，哪怕只吃一口也好，真想嚐嚐當地有名的湯豆腐。"
+        "en": "Now that we've come all the way to Kyoto, I'd like to taste the famous local sweets, even if just a mouthful.",
+        "zhHant": "難得來到京都，哪怕只吃一口也好，真想嚐嚐當地有名的點心。"
       },
       {
         "kind": "form",
-        "ja": "ご不明な点がございましたら、何（　）お気軽にお尋ねください。",
-        "furigana": "ご{不明|ふめい}な{点|てん}がございましたら、{何|なん}（　）お{気軽|きがる}にお{尋|たず}ねください。",
+        "ja": "ご不明な点がございましたら、何（　）お気軽にご質問ください。",
+        "furigana": "ご{不明|ふめい}な{点|てん}がございましたら、{何|なん}（　）お{気軽|きがる}にご{質問|しつもん}ください。",
         "options": ["なりと", "たりとも", "ばかり", "ほど"],
         "answer": 0,
         "en": "If anything is unclear, please feel free to ask us about anything at all.",

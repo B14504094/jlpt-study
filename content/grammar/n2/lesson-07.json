@@ -133,12 +133,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "プロの選手（　）以上、言い訳はできません。",
-        "furigana": "プロの{選手|せんしゅ}（　）{以上|いじょう}、{言|い}い{訳|わけ}はできません。",
+        "ja": "プロの選手（　）以上、毎日の練習を休むことはできません。",
+        "furigana": "プロの{選手|せんしゅ}（　）{以上|いじょう}、{毎日|まいにち}の{練習|れんしゅう}を{休|やす}むことはできません。",
         "options": ["の", "な", "である", "に"],
         "answer": 2,
-        "en": "As a professional athlete, you can't make excuses.",
-        "zhHant": "既然是職業選手，就不能找藉口。"
+        "en": "As a professional athlete, you can't skip daily practice.",
+        "zhHant": "既然是職業選手，就不能缺席每天的練習。"
       },
       {
         "kind": "form",
@@ -209,12 +209,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "リーダー（　）からには、チームのみんなを守らなければならない。",
-        "furigana": "リーダー（　）からには、チームのみんなを{守|まも}らなければならない。",
+        "ja": "社長（　）からには、会社のみんなを守らなければならない。",
+        "furigana": "{社長|しゃちょう}（　）からには、{会社|かいしゃ}のみんなを{守|まも}らなければならない。",
         "options": ["の", "である", "な", "で"],
         "answer": 1,
-        "en": "As the leader, I have to look out for everyone on the team.",
-        "zhHant": "既然是隊長，就必須保護團隊裡的每一個人。"
+        "en": "As the company president, I have to look out for everyone at the company.",
+        "zhHant": "既然是總經理，就必須保護公司裡的每一個人。"
       },
       {
         "kind": "form",
@@ -513,8 +513,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この町は温泉が（　）ことから、昔から多くの観光客がやって来る。",
-        "furigana": "この{町|まち}は{温泉|おんせん}が（　）ことから、{昔|むかし}から{多|おお}くの{観光客|かんこうきゃく}がやって{来|く}る。",
+        "ja": "この町は温泉が（　）ことから、昔から多くの観光客が来る。",
+        "furigana": "この{町|まち}は{温泉|おんせん}が（　）ことから、{昔|むかし}から{多|おお}くの{観光客|かんこうきゃく}が{来|く}る。",
         "options": ["{多|おお}く", "{多|おお}い", "{多|おお}くて", "{多|おお}さ"],
         "answer": 1,
         "en": "Because it has many hot springs, this town has drawn lots of visitors since long ago.",
@@ -665,8 +665,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "さすが元教師（　）、田中さんの説明はとても分かりやすい。",
-        "furigana": "さすが{元|もと}{教師|きょうし}（　）、{田中|たなか}さんの{説明|せつめい}はとても{分|わ}かりやすい。",
+        "ja": "さすが元先生（　）、田中さんの説明はとても分かりやすい。",
+        "furigana": "さすが{元|もと}{先生|せんせい}（　）、{田中|たなか}さんの{説明|せつめい}はとても{分|わ}かりやすい。",
         "options": ["だけあって", "ばかりに", "ものの", "からには"],
         "answer": 0,
         "en": "As you'd expect of a former teacher, Mr. Tanaka's explanations are very easy to follow.",

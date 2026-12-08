@@ -143,11 +143,11 @@
     ],
     "order": [
       {
-        "prefix": "{部下|ぶか}のミスとはいえ、{上司|じょうし}として{何|なん}らかの",
+        "prefix": "{部下|ぶか}のミスとはいえ、{上司|じょうし}として",
         "pieces": ["{責任|せきにん}を", "{取|と}ら", "ずには", "すまない"],
         "suffix": "だろう。",
-        "en": "It may have been a subordinate's mistake, but as their boss, he'll have to take some kind of responsibility.",
-        "zhHant": "雖說是部屬的失誤，身為上司恐怕也得負起某種責任吧。"
+        "en": "It may have been a subordinate's mistake, but as their boss, he'll have to take responsibility.",
+        "zhHant": "雖說是部屬的失誤，身為上司恐怕也得負起責任吧。"
       }
     ]
   },
@@ -209,12 +209,12 @@
       },
       {
         "kind": "particle",
-        "ja": "円安と原材料費の高騰が、メーカー各社に値上げ（　）余儀なくさせている。",
-        "furigana": "{円安|えんやす}と{原材料|げんざいりょう}{費|ひ}の{高騰|こうとう}が、メーカー{各社|かくしゃ}に{値上|ねあ}げ（　）{余儀|よぎ}なくさせている。",
+        "ja": "円安と原材料費の高騰が、メーカー各社に工場の閉鎖（　）余儀なくさせている。",
+        "furigana": "{円安|えんやす}と{原材料|げんざいりょう}{費|ひ}の{高騰|こうとう}が、メーカー{各社|かくしゃ}に{工場|こうじょう}の{閉鎖|へいさ}（　）{余儀|よぎ}なくさせている。",
         "options": ["を", "が", "に", "で"],
         "answer": 0,
-        "en": "The weak yen and soaring raw material costs are forcing manufacturers to raise their prices.",
-        "zhHant": "日圓貶值和原料成本飆漲，正迫使各家廠商漲價。"
+        "en": "The weak yen and soaring raw material costs are forcing manufacturers to close factories.",
+        "zhHant": "日圓貶值和原料成本飆漲，正迫使各家廠商關閉工廠。"
       }
     ],
     "order": [
@@ -296,10 +296,10 @@
     "order": [
       {
         "prefix": "{時間|じかん}を{守|まも}ることは、{社会人|しゃかいじん}として",
-        "pieces": ["{欠|か}く", "べから", "ざる", "{心得|こころえ}"],
+        "pieces": ["{欠|か}く", "べから", "ざる", "{条件|じょうけん}"],
         "suffix": "の{一|ひと}つである。",
-        "en": "Being punctual is one of the indispensable principles for a working adult.",
-        "zhHant": "守時是身為社會人士不可或缺的基本素養之一。"
+        "en": "Being punctual is one of the indispensable conditions for a working adult.",
+        "zhHant": "守時是身為社會人士不可或缺的條件之一。"
       }
     ]
   },
@@ -372,10 +372,10 @@
     "order": [
       {
         "prefix": "{当日|とうじつ}は{雨|あめ}が{予想|よそう}されるため、{各自|かくじ}",
-        "pieces": ["{雨具|あまぐ}を", "{持参|じさん}", "す", "べし"],
+        "pieces": ["{傘|かさ}を", "{持参|じさん}", "す", "べし"],
         "suffix": "。",
-        "en": "Rain is expected on the day, so everyone must bring their own rain gear.",
-        "zhHant": "當天預計會下雨，請各自攜帶雨具。"
+        "en": "Rain is expected on the day, so everyone must bring their own umbrella.",
+        "zhHant": "當天預計會下雨，請各自攜帶雨傘。"
       }
     ]
   },
@@ -428,8 +428,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "生徒の前で酒に酔って暴れるなど、教師に（　）まじき行為だ。",
-        "furigana": "{生徒|せいと}の{前|まえ}で{酒|さけ}に{酔|よ}って{暴|あば}れるなど、{教師|きょうし}に（　）まじき{行為|こうい}だ。",
+        "ja": "生徒の前で酒に酔って暴れるなど、先生に（　）まじき行為だ。",
+        "furigana": "{生徒|せいと}の{前|まえ}で{酒|さけ}に{酔|よ}って{暴|あば}れるなど、{先生|せんせい}に（　）まじき{行為|こうい}だ。",
         "options": ["あった", "あり", "あれ", "ある"],
         "answer": 3,
         "en": "Getting drunk and causing a scene in front of students is conduct unbecoming of a teacher.",
@@ -437,8 +437,8 @@
       },
       {
         "kind": "particle",
-        "ja": "届けられた落とし物の財布から金を抜き取るとは、警察官（　）あるまじき行為だ。",
-        "furigana": "{届|とど}けられた{落|お}とし{物|もの}の{財布|さいふ}から{金|かね}を{抜|ぬ}き{取|と}るとは、{警察官|けいさつかん}（　）あるまじき{行為|こうい}だ。",
+        "ja": "届けられた落とし物の財布から金を抜き取るとは、警官（　）あるまじき行為だ。",
+        "furigana": "{届|とど}けられた{落|お}とし{物|もの}の{財布|さいふ}から{金|かね}を{抜|ぬ}き{取|と}るとは、{警官|けいかん}（　）あるまじき{行為|こうい}だ。",
         "options": ["を", "に", "が", "へ"],
         "answer": 1,
         "en": "Taking money out of a wallet handed in as lost property is conduct unbecoming of a police officer.",
@@ -449,7 +449,7 @@
       {
         "prefix": "{部下|ぶか}の{手柄|てがら}を{自分|じぶん}のものにするなど、",
         "pieces": ["{上司|じょうし}", "に", "ある", "まじき"],
-        "suffix": "{振|ふ}る{舞|ま}いだ。",
+        "suffix": "{行為|こうい}だ。",
         "en": "Taking credit for a subordinate's achievement is behaviour unbecoming of a boss.",
         "zhHant": "把部屬的功勞據為己有，是身為上司不該有的行為。"
       }
@@ -504,12 +504,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "条件によっては、お引き受け（　）ものでもありません。",
-        "furigana": "{条件|じょうけん}によっては、お{引|ひ}き{受|う}け（　）ものでもありません。",
+        "ja": "条件によっては、参加（　）ものでもありません。",
+        "furigana": "{条件|じょうけん}によっては、{参加|さんか}（　）ものでもありません。",
         "options": ["した", "しない", "しなく", "しないで"],
         "answer": 1,
-        "en": "Depending on the conditions, it's not out of the question that we could accept.",
-        "zhHant": "視條件而定，我們也不是不能接受。"
+        "en": "Depending on the conditions, it's not out of the question that I could take part.",
+        "zhHant": "視條件而定，我也不是不能參加。"
       },
       {
         "kind": "form",

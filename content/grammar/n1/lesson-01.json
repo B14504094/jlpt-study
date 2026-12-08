@@ -133,8 +133,8 @@
       },
       {
         "kind": "form",
-        "ja": "男は警官の姿を見る（　）、人ごみの中へ逃げ込んだ。",
-        "furigana": "{男|おとこ}は{警官|けいかん}の{姿|すがた}を{見|み}る（　）、{人|ひと}ごみの{中|なか}へ{逃|に}げ{込|こ}んだ。",
+        "ja": "男は警官の姿を見る（　）、人ごみの中へ逃げた。",
+        "furigana": "{男|おとこ}は{警官|けいかん}の{姿|すがた}を{見|み}る（　）、{人|ひと}ごみの{中|なか}へ{逃|に}げた。",
         "options": ["が{早|はや}いか", "あまり", "からには", "ものの"],
         "answer": 0,
         "en": "The instant the man caught sight of the police officer, he slipped away into the crowd.",
@@ -144,10 +144,10 @@
     "order": [
       {
         "prefix": "{息子|むすこ}は{学校|がっこう}から",
-        "pieces": ["{帰|かえ}る", "が{早|はや}いか", "かばんを", "{放|ほう}り{出|だ}して"],
+        "pieces": ["{帰|かえ}る", "が{早|はや}いか", "かばんを", "{置|お}いて"],
         "suffix": "{遊|あそ}びに{出|で}かけた。",
-        "en": "The moment my son got home from school, he tossed his bag aside and went out to play.",
-        "zhHant": "兒子一放學回到家，就把書包一扔出去玩了。"
+        "en": "The moment my son got home from school, he dropped his bag and went out to play.",
+        "zhHant": "兒子一放學回到家，就把書包一放，出去玩了。"
       }
     ]
   },
@@ -200,21 +200,21 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "祖父は孫の顔を（　）なり、目を細めて抱き上げた。",
-        "furigana": "{祖父|そふ}は{孫|まご}の{顔|かお}を（　）なり、{目|め}を{細|ほそ}めて{抱|だ}き{上|あ}げた。",
+        "ja": "祖父は孫の顔を（　）なり、とても喜んで笑った。",
+        "furigana": "{祖父|そふ}は{孫|まご}の{顔|かお}を（　）なり、とても{喜|よろこ}んで{笑|わら}った。",
         "options": ["{見|み}よう", "{見|み}る", "{見|み}て", "{見|み}れば"],
         "answer": 1,
-        "en": "The moment my grandfather saw his grandchild's face, his eyes crinkled with joy and he picked the child up.",
-        "zhHant": "爺爺一看到孫子的臉，就笑咪咪地把他抱了起來。"
+        "en": "The moment my grandfather saw his grandchild's face, he broke into a delighted smile.",
+        "zhHant": "爺爺一看到孫子的臉，就開心地笑了起來。"
       },
       {
         "kind": "form",
-        "ja": "彼女は手紙を読む（　）、その場に泣き崩れた。",
-        "furigana": "{彼女|かのじょ}は{手紙|てがみ}を{読|よ}む（　）、その{場|ば}に{泣|な}き{崩|くず}れた。",
+        "ja": "彼女は手紙を読む（　）、その場で泣いた。",
+        "furigana": "{彼女|かのじょ}は{手紙|てがみ}を{読|よ}む（　）、その{場|ば}で{泣|な}いた。",
         "options": ["ものの", "ために", "くせに", "なり"],
         "answer": 3,
-        "en": "The moment she read the letter, she broke down in tears on the spot.",
-        "zhHant": "她一讀那封信，就當場崩潰大哭。"
+        "en": "The moment she read the letter, she burst into tears on the spot.",
+        "zhHant": "她一讀那封信，就當場哭了出來。"
       }
     ],
     "order": [
@@ -295,7 +295,7 @@
     ],
     "order": [
       {
-        "prefix": "うちの{新人|しんじん}は、{同|おな}じミスを",
+        "prefix": "うちの{新入社員|しんにゅうしゃいん}は、{同|おな}じミスを",
         "pieces": ["{注意|ちゅうい}した", "そばから", "{繰|く}り{返|かえ}して", "いる"],
         "suffix": "。",
         "en": "Our new hire repeats the same mistake right after I've pointed it out.",
@@ -428,11 +428,11 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "ご帰省の（　）、ぜひ一度我が家にもお立ち寄りください。",
-        "furigana": "ご{帰省|きせい}の（　）、ぜひ{一度|いちど}{我|わ}が{家|や}にもお{立|た}ち{寄|よ}りください。",
+        "ja": "ご帰省の（　）、ぜひ一度私の家にもおいでください。",
+        "furigana": "ご{帰省|きせい}の（　）、ぜひ{一度|いちど}{私|わたし}の{家|いえ}にもおいでください。",
         "options": ["あまり", "{末|すえ}に", "{矢先|やさき}に", "{折|おり}には"],
         "answer": 3,
-        "en": "When you come back to your hometown, please do drop in at our house.",
+        "en": "When you come back to your hometown, please do come and visit us at our house.",
         "zhHant": "您返鄉的時候，請務必來我們家坐坐。"
       },
       {
@@ -600,10 +600,10 @@
     "order": [
       {
         "prefix": "{本年度|ほんねんど}",
-        "pieces": ["を", "{限|かぎ}りに", "この{制度|せいど}は", "{廃止|はいし}"],
-        "suffix": "されることになった。",
-        "en": "It has been decided that this system will be abolished at the end of this fiscal year.",
-        "zhHant": "這項制度已決定於本年度結束後廢除。"
+        "pieces": ["を", "{限|かぎ}りに", "この{制度|せいど}は", "{終|お}わる"],
+        "suffix": "ことになった。",
+        "en": "It has been decided that this system will come to an end at the end of this fiscal year.",
+        "zhHant": "這項制度已決定於本年度結束後終止。"
       }
     ]
   }

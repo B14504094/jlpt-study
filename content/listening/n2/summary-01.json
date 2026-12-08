@@ -50,9 +50,12 @@
       "{期間限定|きかんげんてい}の{商品|しょうひん}がおいしく{作|つく}られている{理由|りゆう}",
       "{店|みせ}が{袋|ふくろ}のデザインを{決|き}めるときの{工夫|くふう}",
       "「{限定|げんてい}」という{言葉|ことば}が{買|か}い{物|もの}に{与|あた}える{影響|えいきょう}",
-      "{季節|きせつ}の{果物|くだもの}を{使|つか}ったお{菓子|かし}の{作|つく}り{方|かた}"
+      "{季節|きせつ}の{果物|くだもの}を{使|つか}ったお{菓子|かし}を{作|つく}る{方法|ほうほう}"
     ],
     "answer": 2,
+    "gloss": [
+      { "ja": "{限定|げんてい}", "meaning": { "en": "limited (to a certain period or amount)", "zhHant": "限定" } }
+    ],
     "translation": {
       "en": "At a university lecture, a teacher is talking.\nTeacher: When you see snacks marked 'limited time only' at a convenience store, do you ever find yourself picking them up without thinking?\nTeacher: Actually, I'm one of those people. Just last week I bought some, even though I didn't especially want to eat them.\nTeacher: When people are told 'you can only get this now', that alone tends to make the thing feel more valuable.\nTeacher: Of course, stores know this very well.\nTeacher: So I hear that even when the contents are almost the same as the usual product, sales can rise sharply just by changing the package design and writing 'limited time only' on it.\nTeacher: In other words, we may be paying not for the product itself but for the word 'limited'.\nTeacher: Of course, I'm not saying limited-time products are bad. Some of them use seasonal fruit and can only be made at that time of year.\nTeacher: What matters is to stop once before buying and ask yourself, 'Would I still want this if I could buy it any time?'\nTeacher: In today's class, let's look a little more closely at how much words like this influence our shopping decisions.\nWhat is the teacher talking about?\n1. Why limited-time products are made to taste good\n2. The ideas stores use when they decide on package designs\n3. The influence the word 'limited' has on shopping\n4. How to make sweets with seasonal fruit",
       "zhHant": "大學的課堂上，老師正在說話。\n老師：大家在便利商店看到寫著『期間限定』的零食時，會不會不知不覺就拿起來呢？\n老師：其實我也是其中之一。上禮拜也是，明明沒有特別想吃，還是買了。\n老師：人一聽到『只有現在才買得到』，光是這樣就會覺得東西好像比較有價值。\n老師：店家當然也很清楚這一點。\n老師：所以聽說，就算內容物和平常的商品幾乎一樣，只要換個包裝設計、寫上『期間限定』，銷售額有時就會大幅成長。\n老師：也就是說，我們付錢買的或許不是商品本身，而是『限定』這兩個字。\n老師：當然，我並不是說期間限定的商品不好。有些商品用了當季的水果，只有那個時期才做得出來。\n老師：重要的是，買之前先想一想：『如果這個隨時都買得到，我還會想要嗎？』\n老師：今天的課，我們就來更仔細地看看，這樣的字眼對我們購物時的判斷有多大的影響。\n老師在談論什麼？\n1. 期間限定的商品做得很好吃的原因\n2. 店家決定包裝設計時下的工夫\n3. 『限定』這個字眼對購物的影響\n4. 用當季水果做點心的方法"
@@ -175,10 +178,13 @@
     "options": [
       "{新|あたら}しい{商品|しょうひん}の{問題|もんだい}の{原因|げんいん}を{調|しら}べること",
       "{問題|もんだい}に{気|き}づいたら、すぐに{報告|ほうこく}してほしいということ",
-      "{問題|もんだい}に{気|き}づいた{社員|しゃいん}に{責任|せきにん}を{取|と}らせること",
+      "{問題|もんだい}に{気|き}づいた{人|ひと}に{責任|せきにん}を{取|と}らせること",
       "{課長|かちょう}が{部下|ぶか}の{仕事|しごと}をよく{確認|かくにん}すること"
     ],
     "answer": 1,
+    "gloss": [
+      { "ja": "{部下|ぶか}", "meaning": { "en": "subordinate (a person who works under you)", "zhHant": "部下" } }
+    ],
     "translation": {
       "en": "At a company, the president is talking to the staff.\nPresident: Good morning, everyone. Today I'd like to talk a little about what happened last month.\nPresident: As you know, last month a problem was found in a part of our newly released vacuum cleaner, and we caused trouble for many customers.\nPresident: When we looked into the cause, we found that a young employee at the factory had noticed a small abnormality two months before the release.\nPresident: However, thinking 'maybe I'm just imagining it' and 'I don't want to trouble my boss in such a busy period', the employee couldn't tell anyone.\nPresident: I have no intention of blaming that employee. Creating an atmosphere in which it was hard to speak up is the responsibility of us, the managers.\nPresident: If it had been reported back then, we should have been able to solve the problem before the release.\nPresident: So from now on, no matter how small it is, if you think 'that's strange', please let us know right away. If you turn out to be wrong, that's fine.\nPresident: I want to make this a company where the person who brings bad news early is the one who gets credit.\nPresident: I'd also ask all the section managers: when your staff come to you with something, first answer, 'Thank you for telling me.'\nWhat does the president most want to convey?\n1. Investigating the cause of the problem with the new product\n2. That he wants people to report a problem as soon as they notice it\n3. Making the employee who noticed the problem take responsibility\n4. That section managers should check their staff's work carefully",
       "zhHant": "公司裡，社長正在對員工說話。\n社長：各位早安。今天我想稍微談一下上個月的事。\n社長：大家都知道，上個月我們新推出的吸塵器被發現零件有問題，給很多顧客添了麻煩。\n社長：調查原因之後發現，工廠裡一位年輕員工在上市前兩個月，就已經注意到一個小小的異常。\n社長：可是，那位員工想著『也許是我想太多』、『不想在忙碌的時期給上司添麻煩』，所以沒能告訴任何人。\n社長：我並不打算責怪那位員工。營造出讓人難以開口的氣氛，是我們經營者的責任。\n社長：如果那時候有人報告，問題應該在上市前就能解決了。\n社長：所以從今以後，不管多小的事，只要覺得『怪怪的』，請馬上通知我們。就算是誤會也沒關係。\n社長：我希望把公司打造成一個及早帶來壞消息的人會受到肯定的地方。\n社長：也請各位課長，在部屬來找你們商量時，先回答一句『謝謝你告訴我』。\n社長最想傳達的是什麼？\n1. 調查新商品問題的原因\n2. 希望大家一注意到問題就馬上報告\n3. 讓注意到問題的員工負起責任\n4. 課長要仔細確認部屬的工作"
@@ -236,12 +242,15 @@
       }
     ],
     "options": [
-      "{商品|しょうひん}を{届|とど}ける{日|ひ}を{早|はや}められるか{相談|そうだん}するため",
+      "{商品|しょうひん}を{早|はや}く{届|とど}けてもらえるか{相談|そうだん}するため",
       "{見積|みつ}もりの{金額|きんがく}を{下|さ}げてほしいと{頼|たの}むため",
       "{注文|ちゅうもん}する{数|かず}を{半分|はんぶん}に{減|へ}らすと{伝|つた}えるため",
       "イベントの{日|ひ}が{変|か}わったことを{謝|あやま}るため"
     ],
     "answer": 0,
+    "gloss": [
+      { "ja": "{見積|みつ}もり", "meaning": { "en": "estimate, quotation (of a price)", "zhHant": "報價單" } }
+    ],
     "translation": {
       "en": "A message from a business client has been left on a company's answering machine.\nMan: Hello, this is Mori from Sakura Foods. Thank you for your continued business.\nMan: Thank you for sending the estimate yesterday. We checked the amount within the company and decided there's no problem with it.\nMan: So, before placing the official order, there's one thing I'd like to discuss with you, which is why I'm calling.\nMan: The fact is, the event at our store where we were planning to use the products has suddenly been moved up by a week.\nMan: The estimate says the products will be delivered on the 15th of next month. Would it be possible to move that up to the 8th?\nMan: Of course, since this is a sudden request, if it looks difficult, please don't hesitate to tell us.\nMan: In that case, we'll think about other options on our side too, such as asking you to deliver half the quantity first.\nMan: I'm very sorry, but it would help us if we could hear back from you within this week.\nMan: Well then, sorry to bother you when you're busy. Thank you very much.\nWhat did the man call for?\n1. To discuss whether the delivery date can be moved earlier\n2. To ask for the amount in the estimate to be lowered\n3. To say they will cut the order quantity in half\n4. To apologize that the event date has changed",
       "zhHant": "公司的電話答錄機裡，有一則客戶留下的留言。\n男：喂，我是櫻花食品的森。一直以來承蒙您關照。\n男：謝謝您昨天寄來估價單。金額的部分我們公司內部確認過了，認為沒有問題。\n男：所以，在正式下訂之前，有一件事想跟您商量，才打了這通電話。\n男：其實，原本要用這些商品的店內活動，突然提前了一個禮拜。\n男：估價單上寫的交貨日是下個月十五號，請問有沒有可能提前到八號以前呢？\n男：當然，這是很臨時的請求，如果有困難，請不用客氣，直接告訴我們。\n男：那樣的話，我們這邊也會考慮其他辦法，例如請您先送一半的數量過來。\n男：非常不好意思，如果能在這個禮拜內給我們回覆，就太感謝了。\n男：那麼，百忙之中打擾了。麻煩您了。\n男人為了什麼打電話？\n1. 為了商量能不能提前交貨的日期\n2. 為了請對方降低估價單上的金額\n3. 為了告知要把訂購數量減少一半\n4. 為了活動日期改變而道歉"
@@ -296,7 +305,7 @@
     ],
     "options": [
       "{丈夫|じょうぶ}で、{何|なに}があっても{壊|こわ}れない{傘|かさ}",
-      "{見|み}た{目|め}が{美|うつく}しく、{飾|かざ}っておきたくなる{傘|かさ}",
+      "{形|かたち}が{美|うつく}しく、{飾|かざ}っておきたくなる{傘|かさ}",
       "{直|なお}しながら、{長|なが}く{使|つか}い{続|つづ}けられる{傘|かさ}",
       "{安|やす}くて、どこでも{簡単|かんたん}に{買|か}える{傘|かさ}"
     ],
@@ -360,10 +369,13 @@
     "options": [
       "{水|みず}や{食料|しょくりょう}を{十分|じゅうぶん}に{用意|ようい}しておくこと",
       "{普段|ふだん}から{近所|きんじょ}の{人|ひと}と{関係|かんけい}を{作|つく}っておくこと",
-      "{災害|さいがい}のときは{電話|でんわ}で{助|たす}けを{呼|よ}ぶこと",
+      "{災害|さいがい}のときは{電話|でんわ}で{警察|けいさつ}や{消防|しょうぼう}を{呼|よ}ぶこと",
       "{高|たか}い{道具|どうぐ}をそろえて{災害|さいがい}に{備|そな}えること"
     ],
     "answer": 1,
+    "gloss": [
+      { "ja": "{災害|さいがい}", "meaning": { "en": "disaster (earthquake, flood, etc.)", "zhHant": "災害" } }
+    ],
     "translation": {
       "en": "At an event held by the city, an expert on disaster preparedness is talking.\nWoman: I think many of you keep water and food ready in case of disasters such as earthquakes.\nWoman: That is of course important. But today, apart from that, there's something I'd really like you to think about.\nWoman: Some time ago, I talked with the residents of a town that had been hit by a big earthquake.\nWoman: In that town, many of the people rescued from collapsed houses were saved not by firefighters or the police, but by their neighbors.\nWoman: It was precisely because they knew about each other's daily lives, like 'That old woman should be sleeping alone on the second floor', that they could act right away.\nWoman: In a disaster, phone calls become hard to get through, and it can take time for help to arrive.\nWoman: At times like that, what you can really rely on is not equipment but the people right next to you.\nWoman: So please start with small things, like greeting people when you meet them or showing up at neighborhood events.\nWoman: Before buying expensive equipment, I think getting to know your neighbors face to face is the best preparation of all.\nWhat does the expert most want to say?\n1. Keeping enough water and food ready\n2. Building relationships with your neighbors in everyday life\n3. Calling for help by phone in a disaster\n4. Buying expensive equipment to prepare for disasters",
       "zhHant": "在市政府舉辦的活動上，一位防災專家正在說話。\n女：我想，有很多人為了防範地震等災害，準備了水和食物。\n女：那當然很重要。不過今天，除此之外，有一件事想請大家務必想一想。\n女：以前，我曾經向一個發生過大地震的城鎮的居民請教過。\n女：在那個城鎮，從倒塌的房子裡被救出來的人，很多都不是被消防隊或警察救的，而是被鄰居救的。\n女：正因為平常就知道彼此的生活，像是『那邊的老奶奶應該是一個人睡在二樓』，所以才能馬上行動。\n女：發生災害時，電話也很難打通，救援到來之前也可能要花不少時間。\n女：在那種時候，真正可靠的不是工具，而是就在身邊的人。\n女：所以，請從見面時打招呼、試著參加社區活動這些小事開始做起。\n女：在買齊昂貴的工具之前，先和鄰居建立彼此認識的關係，我認為這才是最好的防範。\n專家最想說的是什麼？\n1. 事先準備足夠的水和食物\n2. 平常就和鄰居建立關係\n3. 發生災害時打電話求救\n4. 買齊昂貴的工具來防範災害"

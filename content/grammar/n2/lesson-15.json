@@ -57,12 +57,12 @@
       },
       {
         "kind": "form",
-        "ja": "この店のコーヒー豆は、プロによって（　）ものばかりです。",
-        "furigana": "この{店|みせ}のコーヒー{豆|まめ}は、プロによって（　）ものばかりです。",
-        "options": ["{選|えら}び{抜|ぬ}いた", "{選|えら}び{抜|ぬ}かれた", "{選|えら}び{抜|ぬ}こう", "{選|えら}び{抜|ぬ}け"],
+        "ja": "この店のメニューは、プロによって（　）ものばかりです。",
+        "furigana": "この{店|みせ}のメニューは、プロによって（　）ものばかりです。",
+        "options": ["{考|かんが}え{抜|ぬ}いた", "{考|かんが}え{抜|ぬ}かれた", "{考|かんが}え{抜|ぬ}こう", "{考|かんが}え{抜|ぬ}け"],
         "answer": 1,
-        "en": "All of this shop's coffee beans have been carefully selected by professionals.",
-        "zhHant": "這家店的咖啡豆，全都是由專家精挑細選的。"
+        "en": "Every item on this shop's menu has been thought through carefully by professionals.",
+        "zhHant": "這家店的菜單，全都是由專家仔細設計出來的。"
       }
     ],
     "order": [
@@ -133,9 +133,9 @@
       },
       {
         "kind": "form",
-        "ja": "昨日は朝から晩まで働き（　）で、とても疲れた。",
-        "furigana": "{昨日|きのう}は{朝|あさ}から{晩|ばん}まで{働|はたら}き（　）で、とても{疲|つか}れた。",
-        "options": ["{通|どお}し", "{通|とお}す", "{通|とお}して", "{通|とお}した"],
+        "ja": "昨日は朝から晩まで働き（　）ので、とても疲れた。",
+        "furigana": "{昨日|きのう}は{朝|あさ}から{晩|ばん}まで{働|はたら}き（　）ので、とても{疲|つか}れた。",
+        "options": ["{通|とお}した", "{通|とお}す", "{通|とお}して", "{通|どお}し"],
         "answer": 0,
         "en": "Yesterday I worked nonstop from morning till night, so I was exhausted.",
         "zhHant": "昨天從早到晚一直工作，累壞了。"
@@ -437,12 +437,12 @@
       },
       {
         "kind": "form",
-        "ja": "何が起きたのか自分でもわからないので、説明の（　）ようがない。",
-        "furigana": "{何|なに}が{起|お}きたのか{自分|じぶん}でもわからないので、{説明|せつめい}の（　）ようがない。",
-        "options": ["する", "して", "し", "した"],
+        "ja": "彼の電話番号を知らないので、連絡の（　）ようがない。",
+        "furigana": "{彼|かれ}の{電話|でんわ}{番号|ばんごう}を{知|し}らないので、{連絡|れんらく}の（　）ようがない。",
+        "options": ["{取|と}る", "{取|と}って", "{取|と}り", "{取|と}った"],
         "answer": 2,
-        "en": "I don't even know myself what happened, so there's no way I can explain it.",
-        "zhHant": "連我自己都不知道發生了什麼事，根本無從說明。"
+        "en": "I don't know his phone number, so there's no way to contact him.",
+        "zhHant": "我不知道他的電話號碼，所以無從聯絡。"
       }
     ],
     "order": [
@@ -665,11 +665,11 @@
       },
       {
         "kind": "form",
-        "ja": "彼は（　）めいた言い方で、「明日から君が社長だ」と言った。",
-        "furigana": "{彼|かれ}は（　）めいた{言|い}い{方|かた}で、「{明日|あした}から{君|きみ}が{社長|しゃちょう}だ」と{言|い}った。",
+        "ja": "彼は（　）めいた声で、「明日から君が社長だ」と言った。",
+        "furigana": "{彼|かれ}は（　）めいた{声|こえ}で、「{明日|あした}から{君|きみ}が{社長|しゃちょう}だ」と{言|い}った。",
         "options": ["{冗談|じょうだん}な", "{冗談|じょうだん}", "{冗談|じょうだん}に", "{冗談|じょうだん}の"],
         "answer": 1,
-        "en": "In a half-joking way, he said, \"From tomorrow, you're the president.\"",
+        "en": "In a half-joking voice, he said, \"From tomorrow, you're the president.\"",
         "zhHant": "他半開玩笑地說：『從明天起，你就是社長了。』"
       }
     ],

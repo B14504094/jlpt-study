@@ -200,12 +200,12 @@
     "fill": [
       {
         "kind": "particle",
-        "ja": "部長（　）してみれば、若い社員の考え方は理解しにくいのだろう。",
-        "furigana": "{部長|ぶちょう}（　）してみれば、{若|わか}い{社員|しゃいん}の{考|かんが}え{方|かた}は{理解|りかい}しにくいのだろう。",
+        "ja": "部長（　）してみれば、若い人の考え方は理解しにくいのだろう。",
+        "furigana": "{部長|ぶちょう}（　）してみれば、{若|わか}い{人|ひと}の{考|かんが}え{方|かた}は{理解|りかい}しにくいのだろう。",
         "options": ["で", "に", "が", "へ"],
         "answer": 1,
-        "en": "For the department manager, young employees' way of thinking is probably hard to understand.",
-        "zhHant": "對部長來說，年輕員工的想法大概很難理解吧。"
+        "en": "For the department manager, young people's way of thinking is probably hard to understand.",
+        "zhHant": "對部長來說，年輕人的想法大概很難理解吧。"
       },
       {
         "kind": "form",
@@ -285,8 +285,8 @@
       },
       {
         "kind": "form",
-        "ja": "新しい商品を考える（　）、お客様の声は欠かせない。",
-        "furigana": "{新|あたら}しい{商品|しょうひん}を{考|かんが}える（　）、お{客|きゃく}{様|さま}の{声|こえ}は{欠|か}かせない。",
+        "ja": "新しい商品を考える（　）、お客さんの声は欠かせない。",
+        "furigana": "{新|あたら}しい{商品|しょうひん}を{考|かんが}える（　）、お{客|きゃく}さんの{声|こえ}は{欠|か}かせない。",
         "options": ["{上|うえ}を", "{上|うえ}に", "あまり", "{上|うえ}で"],
         "answer": 3,
         "en": "Customer feedback is indispensable when planning new products.",
@@ -352,12 +352,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "スピーチのうまさ（　）、彼女が社内で一番だと思う。",
-        "furigana": "スピーチのうまさ（　）、{彼女|かのじょ}が{社内|しゃない}で{一番|いちばん}だと{思|おも}う。",
+        "ja": "スピーチのうまさ（　）、彼女がクラスで一番だと思う。",
+        "furigana": "スピーチのうまさ（　）、{彼女|かのじょ}がクラスで{一番|いちばん}だと{思|おも}う。",
         "options": ["をめぐって", "にかけては", "に{対|たい}して", "にしたら"],
         "answer": 1,
-        "en": "When it comes to giving speeches, I think she's the best in the company.",
-        "zhHant": "論演講的功力，我覺得她是全公司第一。"
+        "en": "When it comes to giving speeches, I think she's the best in the class.",
+        "zhHant": "論演講的功力，我覺得她是全班第一。"
       },
       {
         "kind": "form",

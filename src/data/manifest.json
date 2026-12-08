@@ -300,8 +300,14 @@
     },
     {
       "level": "N2",
-      "vocab": 1714,
-      "vocabLessons": 86,
+      "vocab": 1728,
+      "vocabLessons": 87,
+      "vocabNames": {
+        "87": {
+          "en": "Extra everyday words",
+          "zhHant": "補充常用單字"
+        }
+      },
       "grammar": 138,
       "grammarLessons": 18,
       "checkpoint": true,
@@ -364,12 +370,18 @@
           "quiz": 14
         }
       },
-      "path": 166
+      "path": 167
     },
     {
       "level": "N1",
-      "vocab": 2682,
-      "vocabLessons": 134,
+      "vocab": 2698,
+      "vocabLessons": 135,
+      "vocabNames": {
+        "135": {
+          "en": "Extra everyday words",
+          "zhHant": "補充常用單字"
+        }
+      },
       "grammar": 132,
       "grammarLessons": 17,
       "checkpoint": true,
@@ -429,7 +441,7 @@
           "quiz": 14
         }
       },
-      "path": 299
+      "path": 300
     }
   ]
 }

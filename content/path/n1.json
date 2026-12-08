@@ -27,10 +27,14 @@
         "zhHant": "瞬間與時機"
       },
       "about": {
-        "en": "Grammar lesson 1 (The moment something happens), with vocabulary lessons 1–7, kanji lessons 1–7 and the topic page on particles.",
-        "zhHant": "文法第 1 課（瞬間與時機），搭配單字第 1–7 課，漢字第 1–7 課，主題頁：助詞。"
+        "en": "Grammar lesson 1 (The moment something happens), with the extra everyday words, vocabulary lessons 1–7, kanji lessons 1–7 and the topic page on particles.",
+        "zhHant": "文法第 1 課（瞬間與時機），搭配補充常用單字、單字第 1–7 課，漢字第 1–7 課，主題頁：助詞。"
       },
       "steps": [
+        {
+          "kind": "vocab",
+          "lesson": 135
+        },
         {
           "kind": "vocab",
           "lesson": 1

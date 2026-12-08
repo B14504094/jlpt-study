@@ -108,7 +108,7 @@
       "quiz": [
         {
           "id": "n1-q-loanwords-01",
-          "ja": "{不正|ふせい}{会計|かいけい}が{発覚|はっかく}し、その{会社|かいしゃ}は（　）{違反|いはん}で{厳|きび}しく{批判|ひはん}された。",
+          "ja": "{不正|ふせい}{会計|かいけい}が{見|み}つかり、その{会社|かいしゃ}は（　）{違反|いはん}で{厳|きび}しく{批判|ひはん}された。",
           "options": ["コンプライアンス", "コンセンサス", "ブレーンストーミング", "キャパシティー"],
           "answer": 0,
           "translation": {
@@ -122,16 +122,16 @@
         },
         {
           "id": "n1-q-loanwords-02",
-          "ja": "{会議|かいぎ}で{正式|せいしき}に{決|き}める{前|まえ}に、{関係|かんけい}{部署|ぶしょ}の（　）を{取|と}っておいたほうがいい。",
+          "ja": "{会議|かいぎ}で{正式|せいしき}に{決|き}める{前|まえ}に、{関係者|かんけいしゃ}の（　）を{取|と}っておいたほうがいい。",
           "options": ["コンセンサス", "コンプライアンス", "ガバナンス", "キャパ"],
           "answer": 0,
           "translation": {
-            "en": "Before we make a formal decision at the meeting, we had better get the agreement of the departments concerned.",
-            "zhHant": "在會議上正式決定之前，最好先取得相關部門的共識。"
+            "en": "Before we make a formal decision at the meeting, we had better get the agreement of the people concerned.",
+            "zhHant": "在會議上正式決定之前，最好先取得相關人員的共識。"
           },
           "explain": {
-            "en": "Getting the agreement of the people involved is コンセンサスを{取|と}る. コンプライアンス (obeying the law), ガバナンス (how an organisation is controlled) and キャパ (capacity) are not things you \"get\" from other departments.",
-            "zhHant": "取得相關人員的同意是「コンセンサスを{取|と}る」。「コンプライアンス」（法令遵循）、「ガバナンス」（治理）、「キャパ」（容量）都不是能向其他部門『取得』的東西。"
+            "en": "Getting the agreement of the people involved is コンセンサスを{取|と}る. コンプライアンス (obeying the law), ガバナンス (how an organisation is controlled) and キャパ (capacity) are not things you \"get\" from the people involved.",
+            "zhHant": "取得相關人員的同意是「コンセンサスを{取|と}る」。「コンプライアンス」（法令遵循）、「ガバナンス」（治理）、「キャパ」（容量）都不是能向相關人員『取得』的東西。"
           }
         },
         {
@@ -252,21 +252,21 @@
       "quiz": [
         {
           "id": "n1-q-loanwords-04",
-          "ja": "{親|おや}の{介護|かいご}と{仕事|しごと}のどちらも{諦|あきら}められず、{彼女|かのじょ}は（　）に{陥|おちい}っている。",
+          "ja": "{親|おや}の{介護|かいご}と{仕事|しごと}のどちらも{諦|あきら}められず、{彼女|かのじょ}は（　）に{直面|ちょくめん}している。",
           "options": ["ジレンマ", "パラダイム", "ニュアンス", "インフラ"],
           "answer": 0,
           "translation": {
-            "en": "She can give up neither caring for her parents nor her job, and she is caught in a dilemma.",
-            "zhHant": "照顧父母和工作她都無法放棄，陷入了兩難。"
+            "en": "She can give up neither caring for her parents nor her job, and she is facing a dilemma.",
+            "zhHant": "照顧父母和工作她都無法放棄，面臨兩難。"
           },
           "explain": {
-            "en": "Being unable to give up either of two things is a dilemma: ジレンマに{陥|おちい}る. パラダイム is a way of thinking, ニュアンス a shade of meaning and インフラ infrastructure; you do not fall into any of them.",
-            "zhHant": "兩件事都無法放棄，就是陷入兩難：「ジレンマに{陥|おちい}る」。「パラダイム」是思考框架，「ニュアンス」是語感，「インフラ」是基礎建設，都不能說『陷入』。"
+            "en": "Being unable to give up either of two things is a dilemma: ジレンマに{直面|ちょくめん}する. パラダイム is a way of thinking, ニュアンス a shade of meaning and インフラ infrastructure; you do not face any of them in this way.",
+            "zhHant": "兩件事都無法放棄，就是面臨兩難：「ジレンマに{直面|ちょくめん}する」。「パラダイム」是思考框架，「ニュアンス」是語感，「インフラ」是基礎建設，都不能說『面臨』。"
           }
         },
         {
           "id": "n1-q-loanwords-05",
-          "ja": "{売|う}り{手|て}と{買|か}い{手|て}をネットでつなぐ（　）を{運営|うんえい}する{企業|きぎょう}が{急成長|きゅうせいちょう}している。",
+          "ja": "{売|う}る{人|ひと}と{買|か}う{人|ひと}をネットでつなぐ（　）を{運営|うんえい}する{企業|きぎょう}が{急成長|きゅうせいちょう}している。",
           "options": ["プラットフォーム", "ホーム", "マニフェスト", "ジレンマ"],
           "answer": 0,
           "translation": {
@@ -570,7 +570,7 @@
       "quiz": [
         {
           "id": "n1-q-loanwords-10",
-          "ja": "{社員|しゃいん}{全員|ぜんいん}の{基本給|きほんきゅう}を{一律|いちりつ}に{引|ひ}き{上|あ}げることを、（　）という。",
+          "ja": "{社員|しゃいん}{全員|ぜんいん}の{給料|きゅうりょう}を{引|ひ}き{上|あ}げることを、（　）という。",
           "options": ["ベースアップ", "サービス{残業|ざんぎょう}", "アフターサービス", "ワンマン"],
           "answer": 0,
           "translation": {
@@ -602,7 +602,7 @@
         },
         {
           "id": "n1-q-loanwords-12",
-          "ja": "{夏|なつ}の{間|あいだ}、{当社|とうしゃ}では（　）を{実施|じっし}しておりますので、ネクタイの{着用|ちゃくよう}は{不要|ふよう}です。",
+          "ja": "{夏|なつ}の{間|あいだ}、{当社|とうしゃ}では（　）を{実施|じっし}しておりますので、ネクタイは{不要|ふよう}です。",
           "options": ["クールビズ", "ベースアップ", "アフターサービス", "キャッチコピー"],
           "answer": 0,
           "translation": {
@@ -716,12 +716,12 @@
       "quiz": [
         {
           "id": "n1-q-loanwords-13",
-          "ja": "{不祥事|ふしょうじ}を{起|お}こした{議員|ぎいん}は、{記者|きしゃ}{会見|かいけん}を{開|ひら}いて（　）を{果|は}たすべきだ。",
+          "ja": "{問題|もんだい}を{起|お}こした{議員|ぎいん}は、{記者|きしゃ}{会見|かいけん}を{開|ひら}いて（　）を{果|は}たすべきだ。",
           "options": ["{説明責任|せつめいせきにん}", "{意見公募|いけんこうぼ}", "{電子計算機|でんしけいさんき}", "{同盟罷業|どうめいひぎょう}"],
           "answer": 0,
           "translation": {
-            "en": "The politician involved in the scandal should hold a press conference and account for himself.",
-            "zhHant": "鬧出醜聞的議員應該召開記者會，善盡說明的責任。"
+            "en": "The politician who caused trouble should hold a press conference and account for himself.",
+            "zhHant": "惹出問題的議員應該召開記者會，善盡說明的責任。"
           },
           "explain": {
             "en": "Explaining yourself to the public is {説明責任|せつめいせきにん}を{果|は}たす, the news word for アカウンタビリティ. {意見公募|いけんこうぼ} is a call for public comments, {電子計算機|でんしけいさんき} is the legal word for a computer and {同盟罷業|どうめいひぎょう} the legal word for a strike; none of them is something a politician \"fulfils\".",

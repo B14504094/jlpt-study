@@ -50,19 +50,19 @@
         "kind": "form",
         "ja": "兄は借金を重ねたあげく、とうとう親の家まで（　）始末だ。",
         "furigana": "{兄|あに}は{借金|しゃっきん}を{重|かさ}ねたあげく、とうとう{親|おや}の{家|いえ}まで（　）{始末|しまつ}だ。",
-        "options": ["{売|う}り{払|はら}い", "{売|う}り{払|はら}って", "{売|う}り{払|はら}う", "{売|う}り{払|はら}おう"],
+        "options": ["{売|う}り", "{売|う}って", "{売|う}る", "{売|う}ろう"],
         "answer": 2,
-        "en": "My brother kept piling up debts, and in the end he even sold off our parents' house.",
+        "en": "My brother kept piling up debts, and in the end he even sold our parents' house.",
         "zhHant": "哥哥債台高築，最後竟然連父母的房子都賣掉了。"
       },
       {
         "kind": "form",
         "ja": "部下は報告を怠ったうえに、ミスを指摘されると逆に（　）。",
         "furigana": "{部下|ぶか}は{報告|ほうこく}を{怠|おこた}ったうえに、ミスを{指摘|してき}されると{逆|ぎゃく}に（　）。",
-        "options": ["{開|ひら}き{直|なお}る{始末|しまつ}だ", "{開|ひら}き{直|なお}るにかたくない", "{開|ひら}き{直|なお}るばかりになっている", "{開|ひら}き{直|なお}るに{足|た}る"],
+        "options": ["{怒|おこ}る{始末|しまつ}だ", "{怒|おこ}るにかたくない", "{怒|おこ}るばかりになっている", "{怒|おこ}るに{足|た}る"],
         "answer": 0,
-        "en": "My subordinate failed to report, and when I pointed out his mistake, he actually turned defiant.",
-        "zhHant": "部屬不但沒有報告，被指出錯誤時反而理直氣壯起來。"
+        "en": "My subordinate failed to report, and when I pointed out his mistake, he actually got angry.",
+        "zhHant": "部屬不但沒有報告，被指出錯誤時反而生起氣來。"
       }
     ],
     "order": [
@@ -133,12 +133,12 @@
       },
       {
         "kind": "form",
-        "ja": "家族の反対を押し切り、全財産を一つの事業につぎ込んだ。これが無謀（　）、何を無謀と言うのだろう。",
-        "furigana": "{家族|かぞく}の{反対|はんたい}を{押|お}し{切|き}り、{全財産|ぜんざいさん}を{一|ひと}つの{事業|じぎょう}につぎ{込|こ}んだ。これが{無謀|むぼう}（　）、{何|なに}を{無謀|むぼう}と{言|い}うのだろう。",
+        "ja": "家族の反対を押し切り、全財産を一つの事業に使った。これが危険（　）、何を危険と言うのだろう。",
+        "furigana": "{家族|かぞく}の{反対|はんたい}を{押|お}し{切|き}り、{全財産|ぜんざいさん}を{一|ひと}つの{事業|じぎょう}に{使|つか}った。これが{危険|きけん}（　）、{何|なに}を{危険|きけん}と{言|い}うのだろう。",
         "options": ["であって", "でなくて", "でこそ", "なれば"],
         "answer": 1,
-        "en": "He overrode his family's objections and sank his entire fortune into one business. If this isn't reckless, what could you call reckless?",
-        "zhHant": "他不顧家人反對，把全部財產都投入一項事業。這不叫魯莽，什麼才叫魯莽？"
+        "en": "He overrode his family's objections and spent his entire fortune on one business. If this isn't dangerous, what could you call dangerous?",
+        "zhHant": "他不顧家人反對，把全部財產都花在一項事業上。這不叫危險，什麼才叫危險？"
       }
     ],
     "order": [
@@ -209,17 +209,17 @@
       },
       {
         "kind": "form",
-        "ja": "長年勤めた会社を突然解雇された彼の無念さは、（　）にかたくない。",
-        "furigana": "{長年|ながねん}{勤|つと}めた{会社|かいしゃ}を{突然|とつぜん}{解雇|かいこ}された{彼|かれ}の{無念|むねん}さは、（　）にかたくない。",
+        "ja": "長年勤めた会社を突然辞めさせられた彼の無念さは、（　）にかたくない。",
+        "furigana": "{長年|ながねん}{勤|つと}めた{会社|かいしゃ}を{突然|とつぜん}{辞|や}めさせられた{彼|かれ}の{無念|むねん}さは、（　）にかたくない。",
         "options": ["{察|さっ}する", "{察|さっ}して", "{察|さっ}した", "{察|さっ}しよう"],
         "answer": 0,
-        "en": "It's easy to sense his bitterness at being suddenly fired from the company he had worked at for years.",
-        "zhHant": "不難體會他突然被服務多年的公司解僱時的不甘。"
+        "en": "It's easy to sense his bitterness at being suddenly forced out of the company he had worked at for years.",
+        "zhHant": "不難體會他突然被迫離開服務多年的公司時的不甘。"
       }
     ],
     "order": [
       {
-        "prefix": "{長年|ながねん}の{夢|ゆめ}を{絶|た}たれた{選手|せんしゅ}の",
+        "prefix": "{長|なが}い{間|あいだ}の{夢|ゆめ}を{絶|た}たれた{選手|せんしゅ}の",
         "pieces": ["{悔|くや}しさは", "{想像|そうぞう}", "に", "かたく"],
         "suffix": "ない。",
         "en": "It isn't hard to imagine the frustration of an athlete whose long-held dream has been crushed.",
@@ -361,12 +361,12 @@
       },
       {
         "kind": "form",
-        "ja": "店員に土下座を強要するなんて、横暴（　）。",
-        "furigana": "{店員|てんいん}に{土下座|どげざ}を{強要|きょうよう}するなんて、{横暴|おうぼう}（　）。",
+        "ja": "店員に無理な要求をするなんて、わがまま（　）。",
+        "furigana": "{店員|てんいん}に{無理|むり}な{要求|ようきゅう}をするなんて、わがまま（　）。",
         "options": ["にかたくない", "べくもない", "ずにはすまない", "にもほどがある"],
         "answer": 3,
-        "en": "Forcing a shop assistant to kneel and bow to the floor? That's outrageously high-handed.",
-        "zhHant": "竟然強迫店員下跪道歉，蠻橫也該有個限度。"
+        "en": "Making unreasonable demands of a shop assistant? That's selfish beyond belief.",
+        "zhHant": "竟然對店員提出無理的要求，任性也該有個限度。"
       }
     ],
     "order": [
@@ -504,8 +504,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "夕食の支度はすっかりできて、あとは父の帰りを（　）ばかりになっている。",
-        "furigana": "{夕食|ゆうしょく}の{支度|したく}はすっかりできて、あとは{父|ちち}の{帰|かえ}りを（　）ばかりになっている。",
+        "ja": "晩ご飯の支度はすっかりできて、あとは父の帰りを（　）ばかりになっている。",
+        "furigana": "{晩|ばん}ご{飯|はん}の{支度|したく}はすっかりできて、あとは{父|ちち}の{帰|かえ}りを（　）ばかりになっている。",
         "options": ["{待|ま}った", "{待|ま}つ", "{待|ま}って", "{待|ま}ち"],
         "answer": 1,
         "en": "Dinner is all ready; all that's left is to wait for Dad to come home.",

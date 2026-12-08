@@ -76,10 +76,10 @@
         },
         {
           "id": "n1-q-conjunctions-02",
-          "ja": "{教育|きょういく}への{投資|とうし}は{個人|こじん}の{生活|せいかつ}を{豊|ゆた}かにし、（　）{社会|しゃかい}{全体|ぜんたい}の{発展|はってん}にもつながる。",
+          "ja": "{教育|きょういく}にお{金|かね}をかけることは{個人|こじん}の{生活|せいかつ}を{豊|ゆた}かにし、（　）{社会|しゃかい}{全体|ぜんたい}の{発展|はってん}にもつながる。",
           "options": ["ひいては", "かといって", "もっとも", "すなわち"],
           "answer": 0,
-          "translation": { "en": "Investment in education enriches individual lives and, by extension, contributes to the development of society as a whole.", "zhHant": "對教育的投資能讓個人的生活更充實，進而促進整個社會的發展。" },
+          "translation": { "en": "Spending money on education enriches individual lives and, by extension, contributes to the development of society as a whole.", "zhHant": "在教育上花錢能讓個人的生活更充實，進而促進整個社會的發展。" },
           "explain": {
             "en": "The sentence moves from a smaller effect (individual lives) to a larger one (society as a whole), which is ひいては. かといって rejects an alternative, もっとも adds a reservation to one's own statement, and すなわち would claim the two are the same thing, which the も in にも contradicts.",
             "zhHant": "句子從較小的影響（個人生活）推到更大的結果（整個社會），這是「ひいては」。「かといって」否定另一個選項，「もっとも」為自己的說法加上保留，「すなわち」則表示兩者是同一件事，和「にも」的「も」互相矛盾。"
@@ -359,7 +359,7 @@
         {
           "id": "n1-q-conjunctions-09",
           "ask": { "en": "What does ないし mean in this sentence?", "zhHant": "這句話的「ないし」是什麼意思？" },
-          "ja": "{工事|こうじ}には{二|に}ないし{三|さん}か{月|げつ}かかる{見込|みこ}みです。",
+          "ja": "{工事|こうじ}には{二|に}ないし{三|さん}か{月|げつ}かかる{予定|よてい}です。",
           "options": [
             { "en": "from two to three months", "zhHant": "兩到三個月" },
             { "en": "two months, or three months if the client prefers", "zhHant": "兩個月，或依客戶要求改為三個月" },
@@ -367,7 +367,7 @@
             { "en": "not two months but three", "zhHant": "不是兩個月而是三個月" }
           ],
           "answer": 0,
-          "translation": { "en": "The construction work is expected to take two to three months.", "zhHant": "工程預計需要兩到三個月。" },
+          "translation": { "en": "The construction work is scheduled to take two to three months.", "zhHant": "工程預計需要兩到三個月。" },
           "explain": {
             "en": "Between numbers, ないし gives a range: \"two to three months\". It does not offer anyone a choice, does not add the numbers together, and does not correct one number to another.",
             "zhHant": "在數字之間，「ないし」表示範圍：『兩到三個月』。它不是讓人選擇，不是把數字相加，也不是把一個數字更正為另一個。"
@@ -527,20 +527,20 @@
         {
           "id": "n1-q-conjunctions-12",
           "ja": "この{町|まち}では、{若|わか}い{人|ひと}が{仕事|しごと}を{求|もと}めて{都会|とかい}へ{出|で}ていく。（　）、{町|まち}には{働|はたら}く{場所|ばしょ}がほとんどないからだ。",
-          "options": ["というのも", "かといって", "いわば", "それでいて"],
+          "options": ["なぜなら", "かといって", "いわば", "それでいて"],
           "answer": 0,
           "translation": { "en": "In this town, young people leave for the city in search of work. That's because there are hardly any places to work in the town.", "zhHant": "這個小鎮的年輕人為了找工作而前往都市。這是因為鎮上幾乎沒有工作的地方。" },
           "explain": {
-            "en": "The sentence after the blank ends in からだ and gives the reason for the first, so the connective is というのも, a softer なぜなら. かといって rejects an alternative, いわば introduces an image, and それでいて joins two clashing qualities.",
-            "zhHant": "空格後的句子以「からだ」結尾，說明前一句的理由，所以接續詞是比較柔和的「なぜなら」，也就是「というのも」。「かといって」否定另一個選項，「いわば」帶出比喻，「それでいて」連接看似矛盾的兩個特質。"
+            "en": "The sentence after the blank ends in からだ and gives the reason for the first, so the connective is なぜなら, which introduces the reason. かといって rejects an alternative, いわば introduces an image, and それでいて joins two clashing qualities.",
+            "zhHant": "空格後的句子以「からだ」結尾，說明前一句的理由，所以接續詞是「なぜなら」，用來帶出理由。「かといって」否定另一個選項，「いわば」帶出比喻，「それでいて」連接看似矛盾的兩個特質。"
           }
         },
         {
           "id": "n1-q-conjunctions-13",
-          "ja": "{家電|かでん}の{進歩|しんぽ}で、{家事|かじ}にかかる{時間|じかん}は{大幅|おおはば}に{減|へ}った。（　）、そのぶん{私|わたし}たちの{自由|じゆう}な{時間|じかん}は{増|ふ}えたのだろうか。",
+          "ja": "{電気|でんき}{製品|せいひん}の{進歩|しんぽ}で、{家事|かじ}にかかる{時間|じかん}は{大幅|おおはば}に{減|へ}った。（　）、そのぶん{私|わたし}たちの{自由|じゆう}な{時間|じかん}は{増|ふ}えたのだろうか。",
           "options": ["では", "ゆえに", "しかも", "いわば"],
           "answer": 0,
-          "translation": { "en": "Thanks to better home appliances, the time spent on housework has fallen sharply. So, has our free time grown by the same amount?", "zhHant": "由於家電的進步，花在家事上的時間大幅減少了。那麼，我們的自由時間是否也相應增加了呢？" },
+          "translation": { "en": "Thanks to better electrical appliances, the time spent on housework has fallen sharply. So, has our free time grown by the same amount?", "zhHant": "由於家電的進步，花在家事上的時間大幅減少了。那麼，我們的自由時間是否也相應增加了呢？" },
           "explain": {
             "en": "The sentence after the blank ends in 〜のだろうか: the writer raises a question to answer next, and では opens it. ゆえに would present a firm conclusion, which clashes with a question; しかも adds a further fact; いわば introduces an image.",
             "zhHant": "空格後的句子以「〜のだろうか」結尾：作者提出一個接下來要回答的問題，用「では」帶出。「ゆえに」表示確定的結論，和問句互相矛盾；「しかも」補充進一步的事實；「いわば」帶出比喻。"

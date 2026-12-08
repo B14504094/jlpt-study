@@ -127,4 +127,9 @@ Decisions (no questions were asked; the owner was away):
 
 Status per level (updated as each level is deployed):
 - N4: cleared (141 questions: grammar and topic items, 25 reading, listening and checkpoint items, N5 reading, and seven extra words). Pushed as 73c648c and deployed. Live tests: 53 passed, 12 failed in the parallel run (timeouts against the live site) and all 12 passed on the rerun with --last-failed --workers=1, so 65/65.
-- N3: cleared (131 questions: grammar, topics, cloze, reading, listening with item gloss, checkpoint; six extra words). Result below once deployed.
+- N3: cleared (131 questions: grammar, topics, cloze, reading, listening with item gloss, checkpoint; six extra words). Pushed as 79c0b82 and deployed. Live tests: 65 of 65 passed.
+- N2: cleared (185 questions: grammar, topics, reading with glossary entries, listening with item gloss, checkpoint; 14 extra words). Also 16 extra N1 words (体調, 新作, 若者, 終電…) added as an N1 lesson. Pushed as a8127c7 and deployed. Live tests: 65 of 65 passed.
+- N1: cleared (the last 246 questions; 16 extra words; N1 reading uses passage glossaries and listening uses item glosses; strict for grammar, topics and checkpoint). The baseline file is now empty. Result below once deployed.
+
+Known issues left for the user (not caused by this work):
+- `npm run data:check -- grammar content/grammar/n1/lesson-13.json` reports `n1-g-102: pattern should be exactly "〜（の）なんのって"`. The file says `〜のなんのって`, which an earlier content review chose on purpose (の is required and って is the optional part, see scripts/review/findings.json), but the raw source the checker compares against still has the old spelling. It was already like this in HEAD before this work; `npm run validate` does not run that check. Decide which spelling is right and make the two agree. The same kind of mismatch is reported for N4 grammar lessons 01 and 02.

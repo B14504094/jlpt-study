@@ -124,12 +124,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この地域は交通が不便で（　）がゆえに、若い世代の流出が止まらない。",
-        "furigana": "この{地域|ちいき}は{交通|こうつう}が{不便|ふべん}で（　）がゆえに、{若|わか}い{世代|せだい}の{流出|りゅうしゅつ}が{止|と}まらない。",
+        "ja": "この地域は交通が不便で（　）がゆえに、若い世代が減り続けている。",
+        "furigana": "この{地域|ちいき}は{交通|こうつう}が{不便|ふべん}で（　）がゆえに、{若|わか}い{世代|せだい}が{減|へ}り{続|つづ}けている。",
         "options": ["ある", "あり", "あって", "あれ"],
         "answer": 0,
         "en": "Because this area has poor transport links, young people keep moving away.",
-        "zhHant": "這個地區因為交通不便，年輕世代的人口外流始終止不住。"
+        "zhHant": "這個地區因為交通不便，年輕世代的人口持續減少。"
       },
       {
         "kind": "form",
@@ -209,20 +209,20 @@
       },
       {
         "kind": "form",
-        "ja": "新しい職場にまだ不慣れなこととて、（　）。",
-        "furigana": "{新|あたら}しい{職場|しょくば}にまだ{不慣|ふな}れなこととて、（　）。",
-        "options": ["ご{迷惑|めいわく}をおかけするかもしれませんが、お{許|ゆる}しください", "{必|かなら}ず{成功|せいこう}させてみせます", "{自信|じしん}を{持|も}って{進|すす}めてまいります", "{大変|たいへん}{楽|たの}しみにしております"],
+        "ja": "新しい職場にまだ慣れないこととて、（　）。",
+        "furigana": "{新|あたら}しい{職場|しょくば}にまだ{慣|な}れないこととて、（　）。",
+        "options": ["ご{迷惑|めいわく}をおかけするかもしれませんが、ご{理解|りかい}ください", "{必|かなら}ず{成功|せいこう}させてみせます", "{自信|じしん}を{持|も}って{進|すす}めてまいります", "{大変|たいへん}{楽|たの}しみにしております"],
         "answer": 0,
-        "en": "As I'm not yet used to my new workplace, I may cause you some trouble; please forgive me.",
-        "zhHant": "由於對新職場還不熟悉，可能會給您添麻煩，還請見諒。"
+        "en": "As I'm not yet used to my new workplace, I may cause you some trouble; I ask for your understanding.",
+        "zhHant": "由於對新職場還不熟悉，可能會給您添麻煩，還請多多包涵。"
       }
     ],
     "order": [
       {
         "prefix": "{田舎|いなか}の",
-        "pieces": ["こととて", "{何|なん}の", "おもてなしも", "できません"],
+        "pieces": ["こととて", "{何|なん}の", "ごちそうも", "できません"],
         "suffix": "が、どうぞごゆっくりなさってください。",
-        "en": "Living out in the country as we do, we can't offer you much hospitality, but please make yourself at home.",
+        "en": "Living out in the country as we do, we can't offer you any kind of feast, but please make yourself at home.",
         "zhHant": "鄉下地方，沒什麼好招待的，請您慢慢坐。"
       }
     ]
@@ -437,12 +437,12 @@
       },
       {
         "kind": "form",
-        "ja": "後輩の（　）、先輩の私が弱音を吐くわけにはいかない。",
-        "furigana": "{後輩|こうはい}の（　）、{先輩|せんぱい}の{私|わたし}が{弱音|よわね}を{吐|は}くわけにはいかない。",
+        "ja": "後輩の（　）、先輩の私が遅刻するわけにはいかない。",
+        "furigana": "{後輩|こうはい}の（　）、{先輩|せんぱい}の{私|わたし}が{遅刻|ちこく}するわけにはいかない。",
         "options": ["{矢先|やさき}", "{手前|てまえ}", "ゆえん", "かたわら"],
         "answer": 1,
-        "en": "With my juniors watching, I, their senior, can't start whining.",
-        "zhHant": "當著後輩的面，身為前輩的我不能示弱。"
+        "en": "With my juniors watching, I, their senior, can't turn up late.",
+        "zhHant": "當著後輩的面，身為前輩的我不能遲到。"
       }
     ],
     "order": [
@@ -580,8 +580,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "相手のミスを見て、彼はチャンスは今だ（　）、一気にゴールへ走り出した。",
-        "furigana": "{相手|あいて}のミスを{見|み}て、{彼|かれ}はチャンスは{今|いま}だ（　）、{一気|いっき}にゴールへ{走|はし}り{出|だ}した。",
+        "ja": "相手のミスを見て、彼はチャンスは今だ（　）、一気にゴールへ走った。",
+        "furigana": "{相手|あいて}のミスを{見|み}て、{彼|かれ}はチャンスは{今|いま}だ（　）、{一気|いっき}にゴールへ{走|はし}った。",
         "options": ["ばかりに", "とばかりに", "んばかりに", "ばかりか"],
         "answer": 1,
         "en": "Seeing his opponent's mistake, he dashed toward the goal as if to say 'Now's my chance!'",
@@ -589,8 +589,8 @@
       },
       {
         "kind": "form",
-        "ja": "部長は、文句があるなら（　）とばかりに、こちらをにらみつけた。",
-        "furigana": "{部長|ぶちょう}は、{文句|もんく}があるなら（　）とばかりに、こちらをにらみつけた。",
+        "ja": "部長は、文句があるなら（　）とばかりに、こちらをにらんだ。",
+        "furigana": "{部長|ぶちょう}は、{文句|もんく}があるなら（　）とばかりに、こちらをにらんだ。",
         "options": ["{言|い}ってみた", "{言|い}ってみると", "{言|い}ってみたい", "{言|い}ってみろ"],
         "answer": 3,
         "en": "The manager glared at us as if to say 'If you've got a complaint, let's hear it.'",

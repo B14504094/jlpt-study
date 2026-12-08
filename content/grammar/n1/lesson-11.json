@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "彼女の勇気ある行動は、称賛に（　）。",
-        "furigana": "{彼女|かのじょ}の{勇気|ゆうき}ある{行動|こうどう}は、{称賛|しょうさん}に（　）。",
+        "ja": "彼女の勇気ある行動は、尊敬に（　）。",
+        "furigana": "{彼女|かのじょ}の{勇気|ゆうき}ある{行動|こうどう}は、{尊敬|そんけい}に（　）。",
         "options": ["{値|あたい}する", "{越|こ}したことはない", "{限|かぎ}る", "{応|おう}じる"],
         "answer": 0,
-        "en": "Her courageous action deserves praise.",
-        "zhHant": "她勇敢的行為值得稱讚。"
+        "en": "Her courageous action deserves respect.",
+        "zhHant": "她勇敢的行為值得尊敬。"
       },
       {
         "kind": "form",
@@ -144,10 +144,10 @@
     "order": [
       {
         "prefix": "この{実験|じっけん}の{結果|けっか}だけでは、",
-        "pieces": ["{仮説|かせつ}を", "{証明|しょうめい}する", "に{足|た}る", "{根拠|こんきょ}"],
+        "pieces": ["{自分|じぶん}の{考|かんが}えを", "{証明|しょうめい}する", "に{足|た}る", "{根拠|こんきょ}"],
         "suffix": "とは{言|い}えない。",
-        "en": "The results of this experiment alone can't be called grounds sufficient to prove the hypothesis.",
-        "zhHant": "光憑這次實驗的結果，還稱不上足以證明假說的根據。"
+        "en": "The results of this experiment alone can't be called grounds sufficient to prove one's own idea.",
+        "zhHant": "光憑這次實驗的結果，還稱不上足以證明自己想法的根據。"
       }
     ]
   },
@@ -200,12 +200,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "試合中に飛び交った選手同士の暴言は、聞くに（　）ものだった。",
-        "furigana": "{試合|しあい}{中|ちゅう}に{飛|と}び{交|か}った{選手|せんしゅ}{同士|どうし}の{暴言|ぼうげん}は、{聞|き}くに（　）ものだった。",
+        "ja": "試合中の選手同士の悪口は、聞くに（　）ものだった。",
+        "furigana": "{試合|しあい}{中|ちゅう}の{選手|せんしゅ}{同士|どうし}の{悪口|わるぐち}は、{聞|き}くに（　）ものだった。",
         "options": ["{堪|た}える", "{堪|た}えない", "{値|あたい}する", "{足|た}る"],
         "answer": 1,
-        "en": "The abuse the players hurled at each other during the match was unbearable to listen to.",
-        "zhHant": "比賽中選手之間互相叫罵的粗話，實在不堪入耳。"
+        "en": "The insults the players threw at each other during the match were unbearable to listen to.",
+        "zhHant": "比賽中選手之間互相說的壞話，實在不堪入耳。"
       },
       {
         "kind": "particle",
@@ -372,7 +372,7 @@
     "order": [
       {
         "prefix": "{書類|しょるい}は{郵送|ゆうそう}でも{受|う}け{付|つ}けますので、わざわざ",
-        "pieces": ["{窓口|まどぐち}まで", "お{越|こ}し", "いただく", "には"],
+        "pieces": ["{窓口|まどぐち}まで", "{来|き}て", "いただく", "には"],
         "suffix": "{及|およ}びません。",
         "en": "We also accept documents by post, so there's no need for you to come all the way to the counter.",
         "zhHant": "文件也接受郵寄，不必勞駕您特地到櫃檯來。"

@@ -96,7 +96,7 @@
       "quiz": [
         {
           "id": "n1-q-particles-01",
-          "ja": "{規模|きぼ}の{違|ちが}い（　）あれ、どの{企業|きぎょう}も{人手不足|ひとでぶそく}に{悩|なや}んでいる。",
+          "ja": "{大|おお}きさの{違|ちが}い（　）あれ、どの{企業|きぎょう}も{人手不足|ひとでぶそく}に{悩|なや}んでいる。",
           "options": ["こそ", "さえ", "すら", "ぞ"],
           "answer": 0,
           "translation": { "en": "Whatever their size, all companies are struggling with a shortage of workers.", "zhHant": "雖然規模各有不同，但每家企業都苦於人手不足。" },
@@ -609,10 +609,10 @@
         },
         {
           "id": "n1-q-particles-14",
-          "ja": "{本規約|ほんきやく}は、{会員|かいいん}{登録|とうろく}の{完了|かんりょう}（　）{効力|こうりょく}を{生|しょう}じるものとする。",
+          "ja": "{本規約|ほんきやく}は、{入会|にゅうかい}の{完了|かんりょう}（　）{効力|こうりょく}を{生|しょう}じるものとする。",
           "options": ["をもって", "をめぐって", "にわたって", "に{反|はん}して"],
           "answer": 0,
-          "translation": { "en": "These terms take effect upon completion of membership registration.", "zhHant": "本條款自會員註冊完成時起生效。" },
+          "translation": { "en": "These terms take effect upon completion of joining as a member.", "zhHant": "本條款自入會手續完成時起生效。" },
           "explain": {
             "en": "をもって marks the event from which the terms count as in force, a standard line in contracts. をめぐって means \"over (a dispute)\", にわたって \"across a period or an area\", and に{反|はん}して \"contrary to\"; none of them can mark the point at which something takes effect.",
             "zhHant": "「をもって」表示條款以哪件事為起點開始生效，是契約裡的固定寫法。「をめぐって」是『圍繞（爭議）』，「にわたって」是『在某段期間或範圍內』，「に{反|はん}して」是『與…相反』，都不能表示生效的時間點。"

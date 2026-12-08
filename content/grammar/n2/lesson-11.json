@@ -48,12 +48,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "この仕事は、経験が（　）にかかわらず、誰でも応募できます。",
-        "furigana": "この{仕事|しごと}は、{経験|けいけん}が（　）にかかわらず、{誰|だれ}でも{応募|おうぼ}できます。",
+        "ja": "この仕事は、経験が（　）にかかわらず、誰でもできます。",
+        "furigana": "この{仕事|しごと}は、{経験|けいけん}が（　）にかかわらず、{誰|だれ}でもできます。",
         "options": ["あっても", "あるのに", "あるから", "あるかないか"],
         "answer": 3,
-        "en": "Anyone can apply for this job, whether or not they have experience.",
-        "zhHant": "這份工作不論有沒有經驗，任何人都可以應徵。"
+        "en": "Anyone can do this job, whether or not they have experience.",
+        "zhHant": "這份工作不論有沒有經驗，任何人都做得來。"
       },
       {
         "kind": "form",
@@ -285,12 +285,12 @@
       },
       {
         "kind": "form",
-        "ja": "一人の社員の小さな失敗が、会社全体の信用に（　）こともある。",
-        "furigana": "{一人|ひとり}の{社員|しゃいん}の{小|ちい}さな{失敗|しっぱい}が、{会社|かいしゃ}{全体|ぜんたい}の{信用|しんよう}に（　）こともある。",
+        "ja": "一人の人の小さな失敗が、会社全体の信用に（　）こともある。",
+        "furigana": "{一人|ひとり}の{人|ひと}の{小|ちい}さな{失敗|しっぱい}が、{会社|かいしゃ}{全体|ぜんたい}の{信用|しんよう}に（　）こともある。",
         "options": ["かかわって", "かかわらず", "かかわる", "かかわり"],
         "answer": 2,
-        "en": "A small mistake by a single employee can damage trust in the whole company.",
-        "zhHant": "一名員工的小失誤，也可能影響整間公司的信譽。"
+        "en": "One person's small mistake can damage trust in the whole company.",
+        "zhHant": "一個人的小失誤，也可能影響整間公司的信譽。"
       }
     ],
     "order": [
@@ -361,12 +361,12 @@
       },
       {
         "kind": "form",
-        "ja": "市民の声に（　）、駅前に自転車置き場が作られた。",
-        "furigana": "{市民|しみん}の{声|こえ}に（　）、{駅前|えきまえ}に{自転車|じてんしゃ}{置|お}き{場|ば}が{作|つく}られた。",
+        "ja": "市民の声に（　）、駅前に新しい公園が作られた。",
+        "furigana": "{市民|しみん}の{声|こえ}に（　）、{駅前|えきまえ}に{新|あたら}しい{公園|こうえん}が{作|つく}られた。",
         "options": ["こたえる", "こたえて", "こたえた", "こたえれば"],
         "answer": 1,
-        "en": "In response to residents' requests, a bicycle parking area was built in front of the station.",
-        "zhHant": "為了回應市民的意見，車站前設置了腳踏車停車場。"
+        "en": "In response to residents' requests, a new park was built in front of the station.",
+        "zhHant": "為了回應市民的意見，車站前蓋了一座新公園。"
       }
     ],
     "order": [

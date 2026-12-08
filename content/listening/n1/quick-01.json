@@ -46,6 +46,10 @@
       "わかりました。では、{社内|しゃない}でご{相談|そうだん}のうえ、{改|あらた}めてお{返事|へんじ}をいただけますか。"
     ],
     "answer": 2,
+    "gloss": [
+      { "ja": "お{断|ことわ}り", "meaning": { "en": "refusal, turning down", "zhHant": "拒絕" } },
+      { "ja": "{社内|しゃない}", "meaning": { "en": "inside the company", "zhHant": "公司內部" } }
+    ],
     "translation": {
       "en": "Woman: It's a very kind offer, but it's not something I can really decide on my own...\n1. I see. If you're turning it down, there's nothing I can do.\n2. Thank you. Then I'll start preparing the contract right away.\n3. I understand. Then could you discuss it within your company and get back to me?",
       "zhHant": "女：這是很難得的提議，不過，憑我一個人實在無法做決定……\n1. 這樣啊。既然您要拒絕，那也沒辦法了。\n2. 謝謝您。那我馬上著手準備合約。\n3. 我明白了。那麼可以請您在公司內部商量之後，再給我答覆嗎？"
@@ -158,6 +162,9 @@
       "{本当|ほんとう}に。よっぽど{疲|つか}れていたんでしょうか。"
     ],
     "answer": 2,
+    "gloss": [
+      { "ja": "よっぽど", "meaning": { "en": "very much, to a great degree", "zhHant": "非常、相當" } }
+    ],
     "translation": {
       "en": "Woman: Who would have thought that Mr. Tanaka, careful as he is, would make such a basic mistake?\n1. Yes, it's just the kind of mistake Mr. Tanaka would make.\n2. Then I'll tell Mr. Tanaka to be careful not to make mistakes.\n3. Really. He must have been very tired.",
       "zhHant": "女：真沒想到，那麼謹慎的田中先生，竟然會犯這麼基本的錯誤。\n1. 是啊，真像田中先生會犯的錯。\n2. 那我會提醒田中先生不要犯錯。\n3. 真的。他是不是累壞了啊。"
@@ -214,6 +221,9 @@
       "そうか……。{内容|ないよう}を{少|すこ}し{見直|みなお}したほうがいいかもね。"
     ],
     "answer": 2,
+    "gloss": [
+      { "ja": "よっぽど", "meaning": { "en": "very much, to a great degree", "zhHant": "非常、相當" } }
+    ],
     "translation": {
       "en": "Woman: Honestly, all through my presentation, the department head looked as if he was about to get up and leave at any moment.\n1. What, he walked out in the middle?\n2. Well, that's great. He must have really liked it.\n3. I see... Maybe you should revise the content a bit.",
       "zhHant": "女：我們部長真是的，我報告的時候，他從頭到尾都一副隨時要起身離席的表情。\n1. 咦，部長中途離開了？\n2. 那不是很好嗎？看來他非常喜歡呢。\n3. 這樣啊……也許內容稍微重新檢討一下比較好。"
@@ -242,6 +252,10 @@
       "ありがとう。{毎日|まいにち}こつこつ{積|つ}み{上|あ}げてきたんだ。"
     ],
     "answer": 0,
+    "gloss": [
+      { "ja": "{山登|やまのぼ}り", "meaning": { "en": "mountain climbing", "zhHant": "爬山" } },
+      { "ja": "{積|つ}み{上|あ}げ", "meaning": { "en": "pile up, build up", "zhHant": "堆積、累積" } }
+    ],
     "translation": {
       "en": "Woman: My, what an impressive mountain of papers. Are you planning to go mountain climbing on your desk?\n1. Sorry, I'll definitely clear it up today.\n2. Mountain climbing? Sounds good. Shall we go together this weekend?\n3. Thanks. I've been piling it up steadily every day.",
       "zhHant": "女：哎呀，好壯觀的一座文件山啊。你是打算在桌上爬山嗎？\n1. 抱歉，我今天之內一定收拾好。\n2. 爬山？好啊，這個週末一起去吧？\n3. 謝謝。這可是我每天一點一滴堆起來的。"

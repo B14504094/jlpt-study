@@ -124,8 +124,8 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "あんな恥ずかしい失敗は、二度と（　）まいと心に決めた。",
-        "furigana": "あんな{恥|は}ずかしい{失敗|しっぱい}は、{二度|にど}と（　）まいと{心|こころ}に{決|き}めた。",
+        "ja": "あんな恥ずかしい失敗は、もう（　）まいと心に決めた。",
+        "furigana": "あんな{恥|は}ずかしい{失敗|しっぱい}は、もう（　）まいと{心|こころ}に{決|き}めた。",
         "options": ["した", "して", "する", "しよう"],
         "answer": 2,
         "en": "I made up my mind never to make such an embarrassing mistake again.",
@@ -152,7 +152,7 @@
     ],
     "order": [
       {
-        "prefix": "{彼|かれ}は{二度|にど}と",
+        "prefix": "{彼|かれ}はもう",
         "pieces": ["{同|おな}じ", "{失敗|しっぱい}は", "{繰|く}り{返|かえ}す", "まい"],
         "suffix": "と{心|こころ}に{決|き}めた。",
         "en": "He resolved never to repeat the same mistake.",
@@ -218,12 +218,12 @@
       },
       {
         "kind": "form",
-        "ja": "このまま雨が降り続くと、川があふれ（　）。",
-        "furigana": "このまま{雨|あめ}が{降|ふ}り{続|つづ}くと、{川|かわ}があふれ（　）。",
+        "ja": "このまま雨が強くなると、川があふれ（　）。",
+        "furigana": "このまま{雨|あめ}が{強|つよ}くなると、{川|かわ}があふれ（　）。",
         "options": ["かねる", "おそれがある", "っこない", "かねない"],
         "answer": 3,
-        "en": "If the rain keeps falling like this, the river could overflow.",
-        "zhHant": "如果雨繼續這樣下，河水很可能會氾濫。"
+        "en": "If the rain gets stronger like this, the river could overflow.",
+        "zhHant": "如果雨繼續這樣變大，河水很可能會氾濫。"
       }
     ],
     "order": [
@@ -294,8 +294,8 @@
       },
       {
         "kind": "particle",
-        "ja": "今夜は大雨（　）おそれがあるので、早めに帰りましょう。",
-        "furigana": "{今夜|こんや}は{大雨|おおあめ}（　）おそれがあるので、{早|はや}めに{帰|かえ}りましょう。",
+        "ja": "今夜は大雨（　）おそれがあるので、早く帰りましょう。",
+        "furigana": "{今夜|こんや}は{大雨|おおあめ}（　）おそれがあるので、{早|はや}く{帰|かえ}りましょう。",
         "options": ["な", "の", "が", "で"],
         "answer": 1,
         "en": "There may be heavy rain tonight, so let's head home early.",

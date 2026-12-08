@@ -67,11 +67,11 @@
     ],
     "order": [
       {
-        "prefix": "{恩師|おんし}の{頼|たの}み",
+        "prefix": "{先生|せんせい}のお{願|ねが}い",
         "pieces": ["と", "あれば", "{断|ことわ}る", "わけには"],
         "suffix": "いかない。",
-        "en": "If it's a request from my old teacher, I can't very well refuse.",
-        "zhHant": "既然是恩師的請託，我總不能拒絕。"
+        "en": "If it's a request from my teacher, I can't very well refuse.",
+        "zhHant": "既然是老師的請託，我總不能拒絕。"
       }
     ]
   },
@@ -144,7 +144,7 @@
     "order": [
       {
         "prefix": "{少|すこ}し{寒|さむ}いぐらいで",
-        "pieces": ["{弱音|よわね}を", "{吐|は}く", "ようでは", "{冬山|ふゆやま}に"],
+        "pieces": ["{文句|もんく}を", "{言|い}う", "ようでは", "{冬山|ふゆやま}に"],
         "suffix": "は{登|のぼ}れない。",
         "en": "If you complain just because it's a bit cold, you'll never manage to climb mountains in winter.",
         "zhHant": "才有點冷就叫苦的話，是爬不了冬天的山的。"
@@ -352,12 +352,12 @@
     "fill": [
       {
         "kind": "form",
-        "ja": "こんな高価な花瓶を（　）でもしたら、弁償なんてとてもできない。",
-        "furigana": "こんな{高価|こうか}な{花瓶|かびん}を（　）でもしたら、{弁償|べんしょう}なんてとてもできない。",
+        "ja": "こんな高価な花瓶を（　）でもしたら、大変なことになる。",
+        "furigana": "こんな{高価|こうか}な{花瓶|かびん}を（　）でもしたら、{大変|たいへん}なことになる。",
         "options": ["{割|わ}り", "{割|わ}る", "{割|わ}って", "{割|わ}った"],
         "answer": 0,
-        "en": "If I were to break such an expensive vase, there's no way I could pay for it.",
-        "zhHant": "萬一打破這麼貴的花瓶，我根本賠不起。"
+        "en": "If I were to break such an expensive vase, I'd be in serious trouble.",
+        "zhHant": "萬一打破這麼貴的花瓶，那可就麻煩大了。"
       },
       {
         "kind": "form",
@@ -591,19 +591,19 @@
         "kind": "form",
         "ja": "入社十年目ともなると、後輩の指導も（　）。",
         "furigana": "{入社|にゅうしゃ}{十年目|じゅうねんめ}ともなると、{後輩|こうはい}の{指導|しどう}も（　）。",
-        "options": ["{任|まか}されるはずがない", "{任|まか}されるようになる", "{任|まか}されたことがない", "{任|まか}されずに{済|す}む"],
+        "options": ["{担当|たんとう}するはずがない", "{担当|たんとう}するようになる", "{担当|たんとう}したことがない", "{担当|たんとう}せずに{済|す}む"],
         "answer": 1,
-        "en": "Once you've been with the company ten years, you start being put in charge of training junior staff.",
-        "zhHant": "進公司到了第十年，也會開始被交付指導後進的工作。"
+        "en": "Once you've been with the company ten years, you start taking charge of training junior staff.",
+        "zhHant": "進公司到了第十年，也會開始負責指導後進。"
       }
     ],
     "order": [
       {
-        "prefix": "{真夏|まなつ}",
+        "prefix": "{八月|はちがつ}",
         "pieces": ["とも", "なると", "{気温|きおん}が", "{四十度|よんじゅうど}"],
         "suffix": "{近|ちか}くまで{上|あ}がる。",
-        "en": "In midsummer, the temperature climbs to nearly forty degrees.",
-        "zhHant": "一到盛夏，氣溫就會攀升到將近四十度。"
+        "en": "In August, the temperature climbs to nearly forty degrees.",
+        "zhHant": "一到八月，氣溫就會攀升到將近四十度。"
       }
     ]
   }
