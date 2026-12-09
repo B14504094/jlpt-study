@@ -77,6 +77,14 @@ export type McVariant =
   /** a numbered blank in a text-grammar passage */
   | 'cloze'
   | 'listening'
+  /** 哪個不同類: four words, three share a category, word type or verb group */
+  | 'odd'
+  /** 應答: read a line, choose the natural response */
+  | 'reply'
+  /** 言い換え: the word closest in meaning */
+  | 'synonym'
+  /** hear one of two words that differ in one sound (おばさん / おばあさん) */
+  | 'minimalPair'
 
 interface QBase {
   /** Unique within a session. */
@@ -142,8 +150,38 @@ export interface ListeningClip {
   spokenOptions: boolean
 }
 
+/** What a typed question asks for (none: the reading of the word shown). */
+export type TypeVariant =
+  /** 聽寫: hear a word or a short sentence, type it in kana */
+  | 'dictation'
+  /** a blank in a sentence, typed */
+  | 'cloze'
+  /** rewrite the marked verb of a sentence into another form */
+  | 'transform'
+  /** hear a number, time, date or price, type the digits */
+  | 'number'
+
+/** The shape of a number answer: the digits typed, in groups (3:15 → [3, 15]). */
+export type NumberKind = 'number' | 'time' | 'date' | 'price'
+
 export interface TypeQuestion extends QBase {
   kind: 'type'
+  variant?: TypeVariant
+  /** Spoken (dictation, numbers): the word is not shown until answered. */
+  audio?: string
+  /** A sentence around the answer (cloze: with （　）; transform: the verb marked). */
+  sentence?: Txt
+  /** Shown under the sentence: its meaning, or the word to use. */
+  hint?: Localized
+  /** Transform: the form asked for, in the learner's language. */
+  target?: Localized
+  /** Typed cloze: the word whose form goes in the blank (furigana markup) … */
+  base?: string
+  /** … and the grammar pattern to use. */
+  pattern?: string
+  /** Numbers: the digit groups to type. */
+  digits?: number[]
+  numberKind?: NumberKind
   /** The word shown (furigana markup for conjugation questions). */
   word: string
   /** The kana to type. */
@@ -158,8 +196,35 @@ export interface TypeQuestion extends QBase {
   answer?: string
   /** … and the rule, shown after answering. */
   explain?: Localized
-  /** `romaji`: the learner types romaji for the kana shown (no kana conversion while typing). */
-  input?: 'romaji'
+  /** `romaji`: the learner types romaji for the kana shown (no kana conversion while typing); `digits`: numbers. */
+  input?: 'romaji' | 'digits'
+}
+
+/** Sentence building: tap the tiles into the Japanese of a sentence. */
+export interface BuildQuestion extends QBase {
+  kind: 'build'
+  /** The start of the sentence, shown in place before the tiles. */
+  start: string
+  /** The tiles in the shuffled order shown (furigana markup). */
+  tiles: string[]
+  /** Every accepted order, as indexes into `tiles` (the first is the one in the book). */
+  orders: number[][]
+  /** The end of the sentence, shown in place after the tiles. */
+  end: string
+  translation: Localized
+}
+
+/** Error spotting (找錯): tap the part of the sentence that is wrong, then see the fix. */
+export interface SpotQuestion extends QBase {
+  kind: 'spot'
+  /** The sentence in parts (furigana markup); one of them is wrong. */
+  parts: string[]
+  answer: number
+  /** The right part in place of the wrong one. */
+  fix: string
+  translation: Localized
+  /** What kind of mistake it is (shown after answering). */
+  mistake: 'particle' | 'form' | 'word'
 }
 
 export interface OrderQuestion extends QBase {
@@ -193,7 +258,7 @@ export interface MatchQuestion extends QBase {
   seconds: number
 }
 
-export type Question = McQuestion | TypeQuestion | OrderQuestion | FlashQuestion | MatchQuestion
+export type Question = McQuestion | TypeQuestion | OrderQuestion | FlashQuestion | MatchQuestion | BuildQuestion | SpotQuestion
 
 /** Questions with a single choice index as the answer (usable in tests). */
 export type ChoiceQuestion = McQuestion | OrderQuestion

@@ -885,8 +885,15 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
 }
 
 /** Without a Japanese voice a "hear the word" question shows the word in kana instead. */
+/** Without a Japanese voice, what would be heard is shown instead. */
 function withoutVoice(q: Question): Question {
-  return q.kind === 'mc' && q.variant === 'listen' && q.audio && !q.prompt ? { ...q, prompt: ja(q.audio) } : q
+  if (q.kind === 'mc' && q.variant === 'listen' && q.audio && !q.prompt) return { ...q, prompt: ja(q.audio) }
+  // Which word is written with this reading? (The options lose the reading they show after the word.)
+  if (q.kind === 'mc' && q.variant === 'minimalPair' && q.audio)
+    return { ...q, audio: undefined, prompt: ja(q.audio), options: q.options.map((o) => (o.t === 'ja' ? ja(o.furi.replace(/（[^）]*）$/, '')) : o)) }
+  // Dictation becomes writing the reading of the word shown; numbers, the digits of the number shown.
+  if (q.kind === 'type' && q.audio) return { ...q, audio: undefined }
+  return q
 }
 
 function QuizSession({

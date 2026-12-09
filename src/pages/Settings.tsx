@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { checkPersistence, usePersistence } from '../lib/persist.ts'
-import { useLang, useT } from '../i18n/index.ts'
+import { useLang, useT, type Key } from '../i18n/index.ts'
+import { NEEDS_VOICE, SWITCHABLE, TYPE_LABEL } from '../lib/practiceTypes.ts'
 import { downloadExport, parseExport } from '../lib/backup.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
@@ -121,6 +122,22 @@ export function SettingsPage() {
             </Button>
           )}
         </Row>
+      </Card>
+
+      <SectionTitle>{t('settings.types')}</SectionTitle>
+      <Card className="py-1">
+        <p className="pt-3 text-sm text-slate-600 dark:text-slate-400">{t('settings.types.desc')}</p>
+        <div className="grid sm:grid-cols-2 sm:gap-x-6">
+          {SWITCHABLE.map((k) => (
+            <Row key={k} title={t(TYPE_LABEL[k] as Key)} desc={NEEDS_VOICE.has(k) ? t('settings.types.voice') : undefined}>
+              <Toggle
+                checked={!s.offTypes.includes(k)}
+                onChange={(on) => s.set({ offTypes: on ? s.offTypes.filter((x) => x !== k) : [...s.offTypes, k] })}
+                label={t(TYPE_LABEL[k] as Key)}
+              />
+            </Row>
+          ))}
+        </div>
       </Card>
 
       <SectionTitle>{t('settings.levels')}</SectionTitle>

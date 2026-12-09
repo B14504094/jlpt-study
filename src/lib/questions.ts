@@ -381,6 +381,7 @@ export function isKnownItem(id: string, known: KnownItems): boolean {
     known.grammar.has(id) ||
     !!known.kanji?.has(id) ||
     !!known.quiz?.has(id) ||
+    /^num:(number|time|date|price)$/.test(id) ||
     isConjItem(id, known.vocab as ReadonlyMap<string, VocabItem>)
   )
 }

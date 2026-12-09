@@ -34,6 +34,8 @@ export const ExportSchema = z.object({
       unlockAll: z.boolean(),
       timer: z.boolean(),
       listenRate: z.enum(['0.7', '0.85', '1']),
+      // Question kinds switched off (practiceTypes.ts); added with the mixed question types.
+      offTypes: z.array(z.string().max(20)).max(40),
     })
     .partial()
     .optional(),
@@ -50,7 +52,8 @@ export const ExportSchema = z.object({
     .optional(),
   progress: z.object({
     cards: z.record(z.string(), cardSchema),
-    mistakes: z.record(z.string(), z.object({ n: z.number().int().min(1), at: z.number() })),
+    // `t` (the kind of question it was missed in) was added with the mixed question types.
+    mistakes: z.record(z.string(), z.object({ n: z.number().int().min(1), at: z.number(), t: z.string().max(20).optional() })),
     days: z.record(z.string().regex(/^\d{4}-\d{2}-\d{2}$/), z.number().int().min(0)),
     checkpoints: z.partialRecord(
       levelSchema,

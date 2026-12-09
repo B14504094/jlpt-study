@@ -20,6 +20,8 @@ export interface SettingsState {
   timer: boolean
   /** Speed of the listening recordings. */
   listenRate: ListenRate
+  /** Practice question kinds switched off (`SWITCHABLE` in lib/practiceTypes.ts). */
+  offTypes: string[]
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -31,6 +33,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   unlockAll: false,
   timer: false,
   listenRate: '0.85',
+  offTypes: [],
 }
 
 interface SettingsActions {
@@ -42,7 +45,8 @@ export const SETTINGS_KEY = 'jlpt.settings.v1'
 /** Loads saved settings; a saved language we do not have (an old or edited save) counts as not chosen, so the picker shows again. */
 export function mergeSaved<S extends SettingsState>(saved: unknown, current: S): S {
   const s = (saved ?? {}) as Partial<SettingsState>
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null }
+  const offTypes = Array.isArray(s.offTypes) ? s.offTypes.filter((x): x is string => typeof x === 'string') : []
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -58,6 +62,6 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate } = s
-  return { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate: listenRate ?? '0.85' }
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes } = s
+  return { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate: listenRate ?? '0.85', offTypes: offTypes ?? [] }
 }

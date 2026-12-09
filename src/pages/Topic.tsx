@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router'
 import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
@@ -6,6 +6,11 @@ import { useT } from '../i18n/index.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { buildTopicSession, quizRefs } from '../lib/topicDrill.ts'
+import { numberQuestions } from '../lib/practiceSession.ts'
+import { mixTypes, typeAllowed, type PracticeType } from '../lib/practiceTypes.ts'
+import { useJapaneseVoice } from '../lib/speech.ts'
+import type { Question } from '../lib/types.ts'
+import { useSettings } from '../store/settings.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
@@ -145,7 +150,16 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
   const t = useT()
   const markDone = useProgress((s) => s.markDone)
   const [seed, setSeed] = useState(randomSeed)
-  const questions = useMemo(() => buildTopicSession(file, level, mulberry32(seed)), [file, level, seed])
+  const voice = useJapaneseVoice()
+  const voiceNow = useRef(voice)
+  voiceNow.current = voice
+  const questions = useMemo(() => {
+    const rng = mulberry32(seed)
+    const base: Question[] = buildTopicSession(file, level, rng)
+    // The numbers page also asks numbers, times, dates and prices by ear (with a Japanese voice).
+    if (file.id !== 'numbers' || !typeAllowed('numbers', { off: new Set(useSettings.getState().offTypes as PracticeType[]), voice: voiceNow.current })) return base
+    return mixTypes([...base, ...numberQuestions(level, 4, rng)], rng)
+  }, [file, level, seed])
   const refs = useMemo(() => new Map(quizRefs(file, level).map((r) => [r.quiz.id, r])), [file, level])
   const info = topicTitle(file.id)
   const back = `/topic/${file.id}?level=${level}`

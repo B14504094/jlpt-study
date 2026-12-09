@@ -1,8 +1,13 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useAllData, type AllData } from '../data/index.ts'
-import { useT } from '../i18n/index.ts'
-import { buildMistakesSession, isKnownItem } from '../lib/questions.ts'
+import { useT, type Key } from '../i18n/index.ts'
+import { isKnownItem } from '../lib/questions.ts'
+import { isNumberId, lessonCtx } from '../lib/practiceGen.ts'
+import { buildMistakesPractice } from '../lib/practiceSession.ts'
+import { typePrefs } from '../lib/practiceTypes.ts'
+import type { ListeningItem } from '../data/schema.ts'
+import { useSettings } from '../store/settings.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import type { Question } from '../lib/types.ts'
@@ -38,6 +43,7 @@ export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
   if (g) return <GrammarRow point={g} />
   const k = all.kanji.get(id)
   if (k) return <KanjiRow kanji={k} />
+  if (isNumberId(id)) return <NumberRow id={id} />
   const q = all.quiz.get(id)
   const ref = q && quizRefs(q.file, q.level).find((r) => r.quiz.id === id)
   if (q && ref)
@@ -53,6 +59,20 @@ export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
       />
     )
   return null
+}
+
+/** A number heard wrong (numbers, times, dates or prices): links to the numbers topic. */
+function NumberRow({ id }: { id: `num:${string}` }) {
+  const t = useT()
+  const kind = id.slice(4)
+  return (
+    <Card className="flex items-center justify-between gap-3 py-3">
+      <span className="font-semibold">{t('quiz.type.numbers')}</span>
+      <Link to="/topic/numbers" className="text-sm text-indigo-700 underline dark:text-indigo-300">
+        {t(kind === 'number' ? 'q.number' : (`q.number.${kind}` as Key))}
+      </Link>
+    </Card>
+  )
 }
 
 function MistakesList({ all }: { all: AllData }) {
@@ -123,8 +143,17 @@ function MistakesRun({ all }: { all: AllData }) {
   const voice = useJapaneseVoice()
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
-    const ids = Object.keys(useProgress.getState().mistakes)
-    return { seed, questions: buildMistakesSession(ids, lookupOf(all), { listen: voice }, mulberry32(seed)) }
+    const { mistakes } = useProgress.getState()
+    const ids = Object.keys(mistakes)
+    // Each item is asked about with what was taught by its own lesson.
+    const ctxOf = (id: string) => {
+      const item = all.vocab.get(id) ?? all.grammar.get(id)
+      const data = item && all.byLevel.get(item.level)
+      return data && item ? lessonCtx(data, all.vocab.has(id) ? 'vocab' : 'grammar', item.lesson) : undefined
+    }
+    const listening = new Map<string, ListeningItem>(all.levels.flatMap((l) => l.listening.map((it) => [it.id, it] as const)))
+    const prefs = typePrefs(useSettings.getState().offTypes, mistakes, voice)
+    return { seed, questions: buildMistakesPractice(ids, lookupOf(all), { prefs, ctxOf, listening: (id) => listening.get(id) }, mulberry32(seed)) }
   }
   // Frozen per run: answering correctly removes items from the list while the session is open.
   const [run, setRun] = useState(build)

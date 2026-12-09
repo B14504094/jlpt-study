@@ -40,3 +40,16 @@ export function mc(id: string, answer: number, extra: Partial<McQuestion> = {}):
     ...extra,
   }
 }
+
+/** A level's published content with its path, as the practice generators get it. */
+export function levelFiles(l: 'N5' | 'N4' | 'N3' | 'N2' | 'N1') {
+  const c = l.toLowerCase()
+  const readT = <T,>(p: string) => read(p) as T
+  return {
+    level: l,
+    vocab: readT<import('../src/data/schema.ts').VocabItem[]>(`vocab/${c}.json`),
+    grammar: readT<{ points: import('../src/data/schema.ts').GrammarPoint[] }>(`grammar/${c}.json`).points,
+    listening: readT<{ items: import('../src/data/schema.ts').ListeningItem[] }>(`listening/${c}.json`).items,
+    path: readT<import('../src/data/schema.ts').PathFile>(`path/${c}.json`),
+  }
+}

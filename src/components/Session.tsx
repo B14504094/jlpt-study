@@ -3,7 +3,8 @@ import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
-import { checkReading } from '../lib/kana.ts'
+import { buildCorrect, checkTyped } from '../lib/practiceGen.ts'
+import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import { gradeFromAnswer, type Grade } from '../lib/srs.ts'
 import type { Question } from '../lib/types.ts'
@@ -14,7 +15,7 @@ import { Loc } from './Loc.tsx'
 import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
 import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
-import { FlashView, MatchView, McView, OrderView, TypeView, completedSentence, onControl } from './questions.tsx'
+import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView, builtSentence, completedSentence, onControl, spotFixed } from './questions.tsx'
 import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, Card, ProgressBar, btn } from './ui.tsx'
 
@@ -126,7 +127,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     setResults((r) => [...r, { correct, missedIds: correct ? [] : itemIds }])
     setFeedback(correct)
     // Untracked answers still count towards the day's streak.
-    answer(itemIds, gradeFromAnswer(correct), { clearMistake })
+    answer(itemIds, gradeFromAnswer(correct), { clearMistake, kind: practiceType(question) })
     // Conjugation questions also count towards the accuracy of their form.
     const form = conjKeyOf(question)
     if (form) recordConj(form, correct)
@@ -233,7 +234,9 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const firstId: string | undefined = q.itemIds[0]
   const v = firstId ? vocab.get(baseItemId(firstId)) : undefined
   const g = firstId ? grammar.get(firstId) : undefined
-  const sentence = q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : undefined
+  const sentence =
+    q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : q.kind === 'build' ? builtSentence(q) : q.kind === 'spot' ? spotFixed(q) : undefined
+  const picked = q.kind === 'build' && typed ? typed.split(',').map(Number) : undefined
 
   const quit = (
     <Link
@@ -282,7 +285,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
         </div>
       )}
 
-      <div key={q.qid} data-testid="question" data-kind={q.kind}>
+      <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)}>
         {q.kind === 'mc' && (
           <McView
             q={q}
@@ -312,7 +315,30 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             revealed={feedback !== null}
             onSubmit={(input) => {
               setTyped(input)
-              record(q, checkReading(input, q.reading, q.accept ?? [q.word]))
+              record(q, checkTyped(q, input))
+            }}
+          />
+        )}
+        {q.kind === 'build' && (
+          <BuildView
+            q={q}
+            picked={picked}
+            revealed={feedback !== null}
+            correct={feedback ?? undefined}
+            onSubmit={(order) => {
+              setTyped(order.join(','))
+              record(q, buildCorrect(q, order))
+            }}
+          />
+        )}
+        {q.kind === 'spot' && (
+          <SpotView
+            q={q}
+            selected={selected}
+            revealed={feedback !== null}
+            onSelect={(i) => {
+              setSelected(i)
+              record(q, i === q.answer)
             }}
           />
         )}
@@ -331,7 +357,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
           <MatchView
             q={q}
             onDone={(missed) => {
-              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake })
+              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'match' })
               setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
               next()
             }}
@@ -370,6 +396,13 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                 {labelled(lang, t('practice.answer'))}
                 {q.input === 'romaji' ? (
                   <span className="text-xl font-semibold">{q.accept?.[0]}</span>
+                ) : q.input === 'digits' ? (
+                  <span className="text-xl font-semibold">
+                    {q.reading}
+                    <span lang="ja" className="ml-2 text-base font-normal">
+                      （{q.word}）
+                    </span>
+                  </span>
                 ) : q.answer ? (
                   <Ja text={q.answer} className="text-xl font-semibold" />
                 ) : (
@@ -385,7 +418,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                 <Ja text={sentence} block className="pt-1 text-lg leading-loose" />
               </div>
             )}
-            {(q.kind === 'mc' || q.kind === 'order') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
+            {(q.kind === 'mc' || q.kind === 'order' || q.kind === 'build' || q.kind === 'spot') && q.translation && <Loc text={q.translation} block className="mt-1 text-sm" />}
             {(q.kind === 'mc' || q.kind === 'type') && q.explain && (
               <div className="mt-2 text-sm leading-relaxed" data-testid="explain">
                 <Loc text={q.explain} block />
@@ -396,7 +429,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             </Button>
             {!desktop && (
               <p className="mt-2 hidden text-center text-xs opacity-60 sm:block">
-                {t(q.kind === 'mc' || q.kind === 'order' ? 'practice.kbd' : 'practice.kbdType')}
+                {t(q.kind === 'mc' || q.kind === 'order' || q.kind === 'spot' ? 'practice.kbd' : 'practice.kbdType')}
               </p>
             )}
           </div>

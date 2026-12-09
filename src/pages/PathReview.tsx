@@ -8,6 +8,7 @@ import { quizFingerprint, buildQuiz, reviewConfig, type QuizContent } from '../l
 import { PASS_SHARE, doneKey, reviewCovers } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { StepTitle } from './Path.tsx'
@@ -39,7 +40,8 @@ export function PathReviewPage() {
 
 function ReviewLoader({ data, n, seed }: { data: LevelOutline; n: number; seed: number }) {
   const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
-  const config = useMemo(() => reviewConfig(data.level, covers, n), [data.level, covers, n])
+  const off = useSettings((s) => s.offTypes)
+  const config = useMemo(() => reviewConfig(data.level, covers, n, off), [data.level, covers, n, off])
   const state = useQuizContent(config)
   if (!covers.length) return <NotFound />
   return <Loaded state={state}>{(content) => <Review data={data} n={n} seed={seed} content={content} />}</Loaded>
@@ -49,7 +51,8 @@ function Review({ data, n, seed, content }: { data: LevelOutline; n: number; see
   const t = useT()
   const level = data.level
   const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
-  const config = useMemo(() => reviewConfig(level, covers, n), [level, covers, n])
+  const off = useSettings((s) => s.offTypes)
+  const config = useMemo(() => reviewConfig(level, covers, n, off), [level, covers, n, off])
   const markDone = useProgress((s) => s.markDone)
   const fingerprint = useMemo(() => quizFingerprint(buildQuiz(config, content, seed)), [config, content, seed])
   return (

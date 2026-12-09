@@ -17,7 +17,8 @@ export interface ProgressState {
   /** Spaced-repetition state per vocabulary / grammar id. */
   cards: Record<string, Card>
   /** Mistakes review list: id → how often it was missed and when. */
-  mistakes: Record<string, { n: number; at: number }>
+  /** `t`: the kind of question the item was last missed in (practiceTypes.ts), for weighting practice. */
+  mistakes: Record<string, { n: number; at: number; t?: string }>
   /** Answers given per local day (`YYYY-MM-DD`), for the streak. */
   days: Record<string, number>
   checkpoints: Partial<Record<Level, CheckpointRecord>>
@@ -61,10 +62,10 @@ export const EMPTY_PROGRESS: ProgressState = {
 
 interface ProgressActions {
   /** Record one answer for each item: updates SRS, the streak and the mistakes list. */
-  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean }) => void
+  answer: (itemIds: string[], grade: Grade, opts?: { clearMistake?: boolean; kind?: string }) => void
   /** Count a day of study without touching the cards (a test, a reading or listening item). */
   touchDay: (n?: number) => void
-  addMistakes: (itemIds: string[]) => void
+  addMistakes: (itemIds: string[], kind?: string) => void
   removeMistake: (id: string) => void
   clearMistakes: () => void
   recordCheckpoint: (level: Level, percent: number, passed: boolean) => void
@@ -157,7 +158,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
             // (it was met earlier today, or is not yet due) only counts for the day and the mistakes.
             const card = cards[id]
             if (!(grade >= 3 && card && card.due > today)) cards[id] = review(card, grade, today)
-            if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now() }
+            if (grade < 3) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now(), ...(opts?.kind && { t: opts.kind }) }
             else if (opts?.clearMistake) delete mistakes[id]
           }
           return { cards, mistakes, days: { ...s.days, [key]: (s.days[key] ?? 0) + 1 } }
@@ -167,10 +168,10 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           const key = dayKey()
           return { days: { ...s.days, [key]: (s.days[key] ?? 0) + n } }
         }),
-      addMistakes: (itemIds) =>
+      addMistakes: (itemIds, kind) =>
         set((s) => {
           const mistakes = { ...s.mistakes }
-          for (const id of itemIds) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now() }
+          for (const id of itemIds) mistakes[id] = { n: (mistakes[id]?.n ?? 0) + 1, at: Date.now(), ...(kind && { t: kind }) }
           return { mistakes }
         }),
       removeMistake: (id) =>

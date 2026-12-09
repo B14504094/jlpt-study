@@ -4,7 +4,10 @@ import { loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } f
 import type { VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { buildKanjiSession } from '../lib/kanjiDrill.ts'
-import { buildGrammarSession, buildVocabSession } from '../lib/questions.ts'
+import { lessonCtx } from '../lib/practiceGen.ts'
+import { buildGrammarPractice, buildVocabPractice } from '../lib/practiceSession.ts'
+import { typePrefs } from '../lib/practiceTypes.ts'
+import { useSettings } from '../store/settings.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import { isLearned } from '../lib/srs.ts'
@@ -52,17 +55,19 @@ function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: Re
 
   const questions = useMemo(() => {
     const rng = mulberry32(seed)
+    const { cards, mistakes } = useProgress.getState()
+    // Kinds switched off in Settings stay out; the kinds the learner gets wrong come up more.
+    const prefs = typePrefs(useSettings.getState().offTypes, mistakes, voiceNow.current)
     if (kind === 'vocab') {
       const items = data.vocab.filter((v) => v.lesson === lesson)
-      const cards = useProgress.getState().cards
       const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
-      return buildVocabSession(items, data.vocab, { listen: voiceNow.current, known }, rng)
+      return buildVocabPractice(items, data.vocab, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson) }, rng)
     }
     if (kind === 'kanji') return buildKanjiSession(data.kanji.filter((k) => k.lesson === lesson), data.kanji, words, rng)
-    return buildGrammarSession(
+    return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
       data.grammar,
-      {},
+      { prefs, ctx: lessonCtx(data, 'grammar', lesson) },
       rng,
     )
   }, [data, words, kind, lesson, seed])

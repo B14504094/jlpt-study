@@ -5,6 +5,8 @@ import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { kanjiQuestionForId } from '../lib/kanjiDrill.ts'
 import type { ItemLookup } from '../lib/questions.ts'
+import { isNumberId, numberQuestion } from '../lib/practiceGen.ts'
+import type { NumberKind } from '../lib/types.ts'
 import { quizQuestion, quizRefs } from '../lib/topicDrill.ts'
 import { isLearned, type Card as SrsCard } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
@@ -61,6 +63,8 @@ export function lookupOf(all: AllData): ItemLookup {
     grammar: all.grammar,
     vocabPool: (item) => all.byLevel.get(item.level)?.vocab ?? [],
     other: (id, rng) => {
+      // Numbers by ear: a new number of the same kind.
+      if (isNumberId(id)) return numberQuestion(id.slice(4) as NumberKind, 'N5', rng)
       const k = all.kanji.get(id)
       if (k) {
         const data = all.byLevel.get(k.level)

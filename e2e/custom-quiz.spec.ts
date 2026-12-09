@@ -20,7 +20,7 @@ async function pick(page: Page, keys: string[]) {
 
 /** Only multiple-choice types that need no voice or typing, so a script can answer every question. */
 async function choiceOnly(page: Page) {
-  for (const type of ['wordListen', 'typedReading', 'conjTyped']) {
+  for (const type of ['wordListen', 'typedReading', 'conjTyped', 'dictation', 'minimalPair', 'typedCloze', 'build', 'transform', 'numbers']) {
     const box = page.getByTestId(`type-${type}`)
     if ((await box.count()) && (await box.isChecked())) await box.uncheck()
   }

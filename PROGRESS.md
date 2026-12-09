@@ -177,3 +177,33 @@ Status per level:
 - N1: 333 steps (was 300): 33 reviews, checkpoint then mock exam last; one drill step of all verb forms. With every level converted, the rules apply to all paths (the `PATH_V2` gate is gone). Pushed as 8207acf and deployed. Live tests: 75 of 75 passed; the live Home cards show 107 / 111 / 209 / 186 / 333 steps.
 
 Known flaky test, not touched by this work: `e2e/bughunt.spec.ts` "after flipping a flash card on a short phone…" failed twice in full local runs (74 of 75) and passes 10 of 10 on its own; it looks like a timing issue under load.
+
+## Mixed question types, batch 1
+
+Request: practice felt repetitive. Nine new kinds of question, mixed in every session.
+
+What was built:
+- **The kinds** (src/lib/practiceGen.ts; views in src/components/questions.tsx):
+  - Dictation (聽寫): hear a word, or a short sentence (18 kana or fewer), and write it in kana. A particle は / へ / を may be written as it sounds (わ / え / お).
+  - Sentence building: build the Japanese for the meaning by tapping the book's four pieces between the sentence's start and end. Every order the pieces allow is accepted (phrases marked by a case particle may swap).
+  - Error spotting (找錯): a grammar exercise with one wrong choice in it; tap the wrong part, then see the fix and whether it was a particle, a form or a word. は, も and particles that can stand in for each other (に/へ, を/が …) are never the mistake.
+  - Typed cloze: type the form in the blank, with the word to change, the grammar pattern and the meaning shown. Vocabulary lessons also blank a lesson word inside a sentence met earlier.
+  - Odd one out (哪個不同類): three words share a category, word type or verb group. A set is rejected if any other trait sets a different word apart, or if a word has two dictionary entries.
+  - Best reply (應答): the line of a quick-response listening item, read; choose the natural reply.
+  - Transformation: rewrite the highlighted verb at the end of a sentence (polite ↔ plain, negative, past, potential at N4), typed. Only forms whose conjugation lesson is done. A sentence about tomorrow is not put in the past.
+  - Numbers by ear: numbers, times, dates and prices; type the digits (3:15, 4/12).
+  - Minimal pairs: which of two taught words (or て-forms) was said: long vowels, small っ, ゛, small ゃゅょ, ん.
+  - Closest meaning (言い換え): one taught word with the same main meaning in both languages; pronouns, numbers and conjunctions are not asked.
+- **Mixing** (src/lib/practiceTypes.ts, src/lib/practiceSession.ts): each question's kind is picked by weight; then never more than two of one kind in a row. Kinds the learner's current mistakes were made in weigh up to 3× (each mistake now saves its kind, `t`). Settings has a switch per kind; meaning and fill always stay on.
+- **Taught before use**: words only from vocabulary lessons at or before the step; sentences only from grammar exercises at or before it (the strict checker covers them); forms only after their lesson.
+- **Tests**: tests/fuzz-questions.test.ts runs every generator at steps along all five paths with several seeds, checking taught-before-use, one right answer and the mixing rules. tests/practice-types.test.ts has the answer checks and a regression test for each problem found while sampling; 11 mutations, all caught. e2e/question-types.spec.ts has one test per kind (phone light English, desktop dark Chinese), with a fake Japanese voice that records what is spoken.
+
+Fixed on the way:
+- A transformation took きます in 行きます for 来ます.
+- そこ / あそこ and 千 / 一 came up as synonyms.
+- Typed cloze without the word to change had more than one answer.
+- Enter did not check a built sentence while a tapped tile had focus.
+
+Not done:
+- Passive and causative transformations: those sentences need their particles changed too (先生が私を褒めた → 私は先生に褒められた), which a one-word rewrite cannot ask fairly.
+- N1 has no sentence dictation: all of its exercise sentences are longer than 18 kana. Its words are dictated instead.

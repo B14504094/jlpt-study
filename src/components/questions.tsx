@@ -9,7 +9,7 @@ import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
-import { ENDING_JA, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type TypeQuestion } from '../lib/types.ts'
+import { ENDING_JA, type BuildQuestion, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type SpotQuestion, type TypeQuestion } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
 import { ListeningPlayer } from './listening.tsx'
@@ -126,7 +126,7 @@ function stateFor(i: number, answer: number, { selected, revealed }: ChoiceProps
 }
 
 /** Variants whose prompt is a single word or pattern, shown large and centred. */
-const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill', 'usage'])
+const BIG_PROMPT = new Set(['ja2m', 'pattern', 'conj', 'conjGroup', 'kanjiFill', 'usage', 'synonym'])
 /** Variants whose prompt is one character (kana or kanji), shown very large. */
 /** No reading is anywhere near this long; a pasted essay is cut here instead of being checked. */
 const MAX_TYPED = 60
@@ -306,26 +306,48 @@ export function OrderView({ q, ...choice }: { q: OrderQuestion } & ChoiceProps) 
   )
 }
 
+/** The instruction of a typed question, by what it asks for. */
+function typeInstruction(t: T, lang: 'en' | 'zh-Hant', q: TypeQuestion): string {
+  if (q.form) return formInstruction(t, 'q.conjType', q.form, q.ending)
+  switch (q.variant) {
+    case 'dictation':
+      return t('q.dictation')
+    case 'cloze':
+      return t('q.typedCloze')
+    case 'transform':
+      return t('q.transform', { target: q.target ? (lang === 'en' ? q.target.en : q.target.zhHant) : '' })
+    case 'number':
+      return t(q.numberKind && q.numberKind !== 'number' ? (`q.number.${q.numberKind}` as Key) : 'q.number')
+  }
+  return t(q.input === 'romaji' ? 'q.kanaType' : 'q.type')
+}
+
 export function TypeView({
   q,
   item,
   revealed,
   onSubmit,
+  quiet = false,
 }: {
   q: TypeQuestion
   item: VocabItem | undefined
   revealed: boolean
   onSubmit: (input: string) => void
+  /** Do not play the audio on mount. */
+  quiet?: boolean
 }) {
   const t = useT()
+  const lang = useLang()
   const input = useRef<HTMLInputElement>(null)
   const romajiInput = q.input === 'romaji'
+  const digitInput = q.input === 'digits'
+  const kanaInput = !romajiInput && !digitInput
   useEffect(() => {
     const el = input.current
     if (!el) return
     el.value = ''
     el.focus()
-    if (romajiInput) return
+    if (!kanaInput) return
     bind(el, { IMEMode: 'toHiragana' })
     return () => {
       try {
@@ -334,26 +356,70 @@ export function TypeView({
         // already unbound
       }
     }
-  }, [q.qid, romajiInput])
-  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form, q.ending) : t(romajiInput ? 'q.kanaType' : 'q.type')
+  }, [q.qid, kanaInput])
+  useEffect(() => {
+    if (q.audio && !quiet) speak(q.audio)
+  }, [q.qid, q.audio, quiet])
+  const instruction = typeInstruction(t, lang, q)
+  // Heard questions keep the word hidden until the answer is checked.
+  const heard = !!q.audio && (q.variant === 'dictation' || q.variant === 'number')
+  const placeholder = digitInput
+    ? 'q.number.placeholder'
+    : romajiInput
+      ? 'q.kanaType.placeholder'
+      : q.form || q.variant === 'transform' || q.variant === 'cloze'
+        ? 'q.conjType.placeholder'
+        : q.variant === 'dictation'
+          ? 'q.dictation.placeholder'
+          : 'q.type.placeholder'
   return (
     <form
       onSubmit={(e) => {
         e.preventDefault()
+        const value = input.current?.value ?? ''
         // Blank, or only invisible zero-width characters: not an answer.
-        if (!revealed && normalizeKana(input.current?.value ?? '')) onSubmit(input.current!.value)
+        if (!revealed && (digitInput ? /\d/.test(value.normalize('NFKC')) : normalizeKana(value))) onSubmit(value)
       }}
     >
       <Instruction>{instruction}</Instruction>
-      <div className="mb-2 text-center" data-testid="type-word">
-        <Ja text={q.word} furigana={q.form ? undefined : 'never'} className={romajiInput ? 'text-7xl font-semibold leading-normal' : 'text-5xl font-semibold leading-loose'} />
-        {item && <Loc text={meaningText(item)} block className="text-slate-600 dark:text-slate-300" />}
-      </div>
+      {q.audio && (
+        <div className="mb-4 flex justify-center">
+          <SpeakButton text={q.audio} size="lg" />
+        </div>
+      )}
+      {q.sentence && (
+        <div className="mb-3" data-testid="type-sentence">
+          <TxtView value={q.sentence} fill={revealed && q.variant === 'cloze' && q.answer ? stripFurigana(q.answer) : undefined} className="text-xl leading-loose sm:text-2xl sm:leading-loose" />
+        </div>
+      )}
+      {q.base && (
+        <p className="mb-2 flex flex-wrap items-baseline gap-2 text-sm text-slate-600 dark:text-slate-300" data-testid="type-base">
+          {t('q.cloze.base')}
+          <Ja text={q.base} className="text-lg font-semibold text-slate-900 dark:text-slate-100" />
+        </p>
+      )}
+      {q.pattern && (
+        <p className="mb-2 flex flex-wrap items-baseline gap-2 text-sm text-slate-600 dark:text-slate-300" data-testid="type-pattern">
+          {t('q.cloze.pattern')}
+          <Ja text={q.pattern} className="text-lg font-semibold text-slate-900 dark:text-slate-100" />
+        </p>
+      )}
+      {q.hint && <Loc text={q.hint} block className="mb-2 text-slate-600 dark:text-slate-300" />}
+      {!q.sentence && (!heard || revealed) && (
+        <div className="mb-2 text-center" data-testid="type-word">
+          <Ja
+            text={q.word}
+            furigana={q.form || heard ? undefined : 'never'}
+            className={romajiInput ? 'text-7xl font-semibold leading-normal' : heard && [...stripFurigana(q.word)].length > 8 ? 'text-2xl font-semibold leading-loose' : 'text-5xl font-semibold leading-loose'}
+          />
+          {item && !heard && <Loc text={meaningText(item)} block className="text-slate-600 dark:text-slate-300" />}
+        </div>
+      )}
       <input
         ref={input}
-        lang={romajiInput ? 'en' : 'ja'}
+        lang={kanaInput ? 'ja' : 'en'}
         type="text"
-        inputMode="text"
+        inputMode={digitInput && (q.numberKind === 'number' || q.numberKind === 'price') ? 'numeric' : 'text'}
         autoComplete="off"
         autoCapitalize="off"
         autoCorrect="off"
@@ -363,10 +429,11 @@ export function TypeView({
         readOnly={revealed}
         data-testid="reading-input"
         aria-label={instruction}
-        placeholder={t(romajiInput ? 'q.kanaType.placeholder' : q.form ? 'q.conjType.placeholder' : 'q.type.placeholder')}
+        placeholder={t(placeholder)}
         className="mt-3 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 py-3 text-center text-2xl focus:border-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:border-slate-600 dark:bg-slate-900"
       />
-      {!romajiInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.type.hint')}</p>}
+      {kanaInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.type.hint')}</p>}
+      {digitInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.number.hint')}</p>}
       {!revealed && (
         <Button type="submit" className="mt-4 w-full">
           {t('practice.check')}
@@ -374,6 +441,202 @@ export function TypeView({
       )}
     </form>
   )
+}
+
+const tileClass = (state: 'idle' | 'used' | 'placed' | 'correct' | 'wrong') =>
+  `inline-flex min-h-12 items-center gap-1.5 rounded-xl border-2 px-3 py-1.5 text-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 ${
+    state === 'used'
+      ? 'border-dashed border-slate-300 bg-transparent text-transparent dark:border-slate-700'
+      : state === 'placed'
+        ? 'border-indigo-400 bg-indigo-50 dark:border-indigo-500 dark:bg-indigo-950'
+        : state === 'correct'
+          ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950'
+          : state === 'wrong'
+            ? 'border-rose-500 bg-rose-50 dark:bg-rose-950'
+            : 'border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-indigo-600'
+  }`
+
+/**
+ * Sentence building: tap the tiles (or press their numbers) to build the Japanese of the sentence shown;
+ * a placed tile goes back when tapped, Backspace takes the last one back, Enter checks.
+ */
+export function BuildView({
+  q,
+  picked: shown,
+  revealed,
+  correct,
+  onSubmit,
+}: {
+  q: BuildQuestion
+  /** The order checked, once revealed. */
+  picked?: number[]
+  revealed: boolean
+  correct?: boolean
+  onSubmit: (picked: number[]) => void
+}) {
+  const t = useT()
+  const [mine, setMine] = useState<number[]>([])
+  const picked = revealed && shown ? shown : mine
+  const full = picked.length === q.tiles.length
+  const add = (i: number) => !revealed && !picked.includes(i) && setMine((p) => [...p, i])
+  const remove = (i: number) => !revealed && setMine((p) => p.filter((x) => x !== i))
+  const keys = useRef({ add, full, picked })
+  keys.current = { add, full, picked }
+  useEffect(() => {
+    if (revealed) return
+    const listener = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+      const el = e.target as HTMLElement | null
+      if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) return
+      const n = Number(e.key)
+      if (Number.isInteger(n) && n >= 1 && n <= q.tiles.length) {
+        e.preventDefault()
+        keys.current.add(n - 1)
+      } else if (e.key === 'Backspace') {
+        e.preventDefault()
+        setMine((p) => p.slice(0, -1))
+      } else if (e.key === 'Enter' && keys.current.full && (!onControl(e.target) || onTile(e.target))) {
+        e.preventDefault()
+        onSubmit(keys.current.picked)
+      }
+    }
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
+  }, [revealed, q.tiles.length, onSubmit])
+  return (
+    <div>
+      <Instruction>{t('q.build')}</Instruction>
+      <Loc text={q.translation} block className="mb-4 text-xl font-semibold leading-relaxed" />
+      <div
+        data-testid="build-answer"
+        data-answer={revealed ? q.orders[0].join(',') : undefined}
+        className={`mb-4 flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 p-2.5 ${
+          revealed ? (correct ? 'border-emerald-500' : 'border-rose-500') : 'border-slate-300 dark:border-slate-600'
+        }`}
+      >
+        {q.start && <Ja text={q.start} tappable={false} className="text-lg" />}
+        {picked.length === 0 && <span className="px-1 text-sm text-slate-500 dark:text-slate-400">{t('q.build.empty')}</span>}
+        {picked.map((i) => (
+          <button
+            key={i}
+            type="button"
+            disabled={revealed}
+            data-testid={`placed-${i}`}
+            data-tile
+            onClick={() => remove(i)}
+            className={tileClass(revealed ? (correct ? 'correct' : 'wrong') : 'placed')}
+          >
+            <Ja text={q.tiles[i]} tappable={false} />
+          </button>
+        ))}
+        {q.end && <Ja text={q.end} tappable={false} className="text-lg" />}
+      </div>
+      {!revealed && (
+        <>
+          <div className="mb-4 flex flex-wrap gap-2" data-testid="build-tiles">
+            {q.tiles.map((tile, i) => {
+              const used = picked.includes(i)
+              return (
+                <button
+                  key={i}
+                  type="button"
+                  disabled={used}
+                  aria-hidden={used || undefined}
+                  data-testid={`tile-${i}`}
+                  data-tile
+                  onClick={() => add(i)}
+                  className={tileClass(used ? 'used' : 'idle')}
+                >
+                  {/* A used tile keeps its place (the numbers stay put) but shows nothing, furigana included. */}
+                  <span className={`inline-flex items-center gap-1.5 ${used ? 'invisible' : ''}`}>
+                    <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">{i + 1}</span>
+                    <Ja text={tile} tappable={false} />
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+          <div className="grid grid-cols-2 gap-2">
+            <Button variant="secondary" onClick={() => setMine((p) => p.slice(0, -1))} disabled={!picked.length} data-testid="build-undo">
+              {t('q.build.undo')}
+            </Button>
+            <Button variant="secondary" onClick={() => setMine([])} disabled={!picked.length}>
+              {t('q.build.clear')}
+            </Button>
+          </div>
+          <Button className="mt-3 w-full" disabled={!full} onClick={() => onSubmit(picked)} data-testid="build-check">
+            {t('practice.check')}
+          </Button>
+          <p className="mt-2 hidden text-center text-xs text-slate-600 sm:block dark:text-slate-400">{t('q.build.keys')}</p>
+        </>
+      )}
+    </div>
+  )
+}
+
+/** A tile has focus after it was tapped: Enter there checks the sentence, as anywhere else on the page. */
+const onTile = (target: EventTarget | null) => target instanceof Element && !!target.closest('[data-tile]')
+
+/** The sentence a build question accepts first (the one in the book), with its ending. */
+export function builtSentence(q: BuildQuestion, order = q.orders[0]): string {
+  return q.start + order.map((i) => q.tiles[i]).join('') + q.end
+}
+
+/** Error spotting: the sentence in tappable parts; after answering, the wrong part and its fix. */
+export function SpotView({ q, ...choice }: { q: SpotQuestion } & ChoiceProps) {
+  const t = useT()
+  const { revealed, onSelect, locked } = choice
+  useNumberKeys(!revealed && !locked, Math.min(q.parts.length, 9), onSelect)
+  return (
+    <div>
+      <Instruction>{t('q.spot')}</Instruction>
+      <Loc text={q.translation} block className="mb-4 text-slate-700 dark:text-slate-300" />
+      <div lang="ja" className="flex flex-wrap items-end gap-x-1 gap-y-2" data-testid="spot-parts">
+        {q.parts.map((p, i) => {
+          const state = stateFor(i, q.answer, choice)
+          return (
+            <button
+              key={i}
+              type="button"
+              disabled={revealed || locked}
+              aria-pressed={choice.selected === i}
+              aria-label={`${t('q.spot.part', { n: i + 1 })}: ${stripFurigana(p)}`}
+              data-testid={`option-${i}`}
+              data-correct={revealed ? i === q.answer : undefined}
+              onClick={() => onSelect(i)}
+              className={`relative rounded-lg border-2 px-1.5 pb-0.5 pt-3 text-xl leading-loose transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 sm:text-2xl ${
+                state === 'correct'
+                  ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950'
+                  : state === 'wrong'
+                    ? 'border-rose-500 bg-rose-50 dark:bg-rose-950'
+                    : state === 'selected'
+                      ? 'border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950'
+                      : state === 'dim'
+                        ? 'border-transparent text-slate-600 dark:text-slate-400'
+                        : 'border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-indigo-600'
+              }`}
+            >
+              {i < 9 && !revealed && <span className="absolute left-1 top-0 font-sans text-[10px] font-semibold text-slate-500 dark:text-slate-400">{i + 1}</span>}
+              <Ja text={p} tappable={false} className={revealed && i === q.answer ? 'line-through decoration-rose-500 decoration-2' : undefined} />
+            </button>
+          )
+        })}
+      </div>
+      {revealed && (
+        <p className="mt-4 flex flex-wrap items-baseline gap-2" data-testid="spot-fix">
+          <span className="text-sm font-semibold text-rose-700 dark:text-rose-400">{t(`q.spot.kind.${q.mistake}`)}</span>
+          <Ja text={q.parts[q.answer]} tappable={false} className="text-lg line-through" />
+          <span aria-hidden>→</span>
+          <Ja text={q.fix} tappable={false} className="text-lg font-semibold text-emerald-700 dark:text-emerald-400" />
+        </p>
+      )}
+    </div>
+  )
+}
+
+/** The sentence of a spot question with the mistake fixed. */
+export function spotFixed(q: SpotQuestion): string {
+  return q.parts.map((p, i) => (i === q.answer ? q.fix : p)).join('')
 }
 
 export function FlashView({
