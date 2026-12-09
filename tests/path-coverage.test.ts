@@ -30,7 +30,7 @@ import { doneKey, pathStepKey, pathTotals, reviewCovers, reviewsToCarry, skipKey
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question, Txt } from '../src/lib/types.ts'
 import { pathNeeds } from '../scripts/coverage-path.ts'
-import { coverageProblems, pathCoverage, REVIEW_GAP } from '../scripts/lib/pathCoverage.ts'
+import { coverageProblems, pathCoverage, PATH_V2, REVIEW_GAP } from '../scripts/lib/pathCoverage.ts'
 import { placeReviews } from '../scripts/path-reviews.ts'
 import { n5 } from './helpers.ts'
 
@@ -235,6 +235,15 @@ describe('npm run coverage:path', () => {
 
   it('passes on the N5 path', () => {
     expect(coverageProblems(pathCoverage(path, needs), 'N5')).toEqual([])
+  })
+
+  it('every converted level: covered once, reviews in place, the checkpoint and then the mock exam last', () => {
+    for (const l of PATH_V2) {
+      const p = PathFileSchema.parse(read(`path/${l.toLowerCase()}.json`))
+      expect(coverageProblems(pathCoverage(p, pathNeeds(l)), l), l).toEqual([])
+      expect(placeReviews(p), l).toEqual(p)
+      expect(p.stages.flatMap((s) => s.steps).slice(-2).map((s) => s.kind), l).toEqual(['checkpoint', 'mock'])
+    }
   })
 
   it('finds content the path does not reach', () => {

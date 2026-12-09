@@ -155,6 +155,8 @@ test('phone, dark: the lesson page fits the screen', async ({ page }) => {
 test('N4: each verb form has its lesson right before the grammar that uses it, and the mock exam is last', async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.goto('./#/path/N4')
+  // The whole path is on the page before it is read.
+  await expect(page.getByTestId('step-mock')).toBeVisible()
   const keys = await page.locator('[data-testid^="step-"][data-complete]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(5)))
   for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['causativePassive', 8]] as const) {
     const at = keys.indexOf(`conjugation:${lesson}`)
