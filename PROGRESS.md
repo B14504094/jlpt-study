@@ -174,6 +174,6 @@ Status per level:
 - N4: 111 steps (was 94): 7 conjugation lessons (potential before grammar 1, volitional before 2, ば before 3, imperative before 4, passive, causative and causative-passive before 8) replace the drill step, 11 reviews, checkpoint then mock exam last. Pushed as 40dcb76 and deployed. Live tests: 74 passed; the new N4 path test read the step list before the live page had drawn it (it now waits for the last step) and then passed, so 75/75.
 - N3: 209 steps (was 188): 21 reviews, checkpoint then mock exam last; N3 keeps the one drill step of all verb forms (every form is taught by N4). Pushed as a14ce17 and deployed. Live tests: 75 of 75 passed.
 - N2: 186 steps (was 167): 19 reviews, checkpoint then mock exam last; one drill step of all verb forms. Pushed as 3c674a6 and deployed. Live tests: 75 of 75 passed.
-- N1: 333 steps (was 300): 33 reviews, checkpoint then mock exam last; one drill step of all verb forms. With every level converted, the rules apply to all paths (the `PATH_V2` gate is gone).
+- N1: 333 steps (was 300): 33 reviews, checkpoint then mock exam last; one drill step of all verb forms. With every level converted, the rules apply to all paths (the `PATH_V2` gate is gone). Pushed as 8207acf and deployed. Live tests: 75 of 75 passed; the live Home cards show 107 / 111 / 209 / 186 / 333 steps.
 
 Known flaky test, not touched by this work: `e2e/bughunt.spec.ts` "after flipping a flash card on a short phone…" failed twice in full local runs (74 of 75) and passes 10 of 10 on its own; it looks like a timing issue under load.
