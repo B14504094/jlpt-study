@@ -233,3 +233,5 @@ Status: pushed as 964e566 and deployed. Live tests: 91 of 91 passed.
 ## Share link: compare scores
 
 The audit after batch 2 found one gap: the results page said a friend could compare scores, but the link did not carry the score, so the friend never saw it. A link shared from the results now carries the sharer's score (`vs=7-10`). The friend sees it before starting ("Your friend got 7 of 10. Can you beat that?") and, at the end, both scores as percentages and who is ahead. Their own share link then carries their score. A score changed by hand into nonsense is dropped and the quiz still runs. Tests: tests/custom-quiz.test.ts (round trip, bad scores, the comparison; 4 mutations caught) and an e2e test in e2e/custom-quiz.spec.ts.
+
+Status: pushed as 92b708e and deployed. Live tests: 92 of 92 passed.
