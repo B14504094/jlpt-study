@@ -207,3 +207,5 @@ Fixed on the way:
 Not done:
 - Passive and causative transformations: those sentences need their particles changed too (先生が私を褒めた → 私は先生に褒められた), which a one-word rewrite cannot ask fairly.
 - N1 has no sentence dictation: all of its exercise sentences are longer than 18 kana. Its words are dictated instead.
+
+Status: pushed as 4d582ee and deployed. The first live run failed 1 of 84: the review-step test drew a sentence-building question on its random seed, and its helper could not answer it (or tell dictation questions apart, since they all show the same text). The helpers now read each question's kind and items (ba93fc9). Live tests: 84 of 84 passed.
