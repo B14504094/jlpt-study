@@ -248,3 +248,5 @@ The batch 2 e2e tests (e2e/hands-on.spec.ts) pass in WebKit and Firefox at 375 a
 Fixed: the pad captured the pointer before starting the stroke, and a capture the browser refuses (a pointer already cancelled) threw and lost the stroke. The stroke now starts first and the capture is best effort. Two mutations (this fix undone, touch-none removed) are both caught.
 
 Limits: Playwright's WebKit on Windows does not do iOS double-tap zoom or Safari's scrolling, so on iPhone it is touch-action: none that is relied on (Safari honours it), not an observed zoom.
+
+Status: pushed as 92a72e8 and deployed. Live tests: 97 of 97 passed; the two batch 2 specs also passed live in WebKit and Firefox at 375 px.
