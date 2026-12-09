@@ -19,9 +19,6 @@ export interface PathNeeds {
   namedVocab?: readonly number[]
 }
 
-/** Levels whose path has the conjugation lessons, the review steps and the mock exam as the last step. */
-export const PATH_V2: ReadonlySet<Level> = new Set<Level>(['N5', 'N4', 'N3', 'N2'])
-
 /** Most steps in a row without a review (the path asks for one every 8–10 steps), and the fewest a review covers. */
 export const REVIEW_GAP = { max: 10, min: 3 }
 
@@ -51,7 +48,7 @@ const range = (n: number, kind: string) => Array.from({ length: n }, (_, i) => `
 
 /** Every step key the level's content asks for, except the reviews. */
 export function requiredSteps(level: Level, needs: PathNeeds): string[] {
-  const lessons = PATH_V2.has(level) ? lessonsAt(level) : []
+  const lessons = lessonsAt(level)
   return [
     ...(needs.kana ? ['kana'] : []),
     'guide',
@@ -85,7 +82,6 @@ export interface PathCoverage {
 
 export function pathCoverage(path: PathFile, needs: PathNeeds): PathCoverage {
   const level = path.level
-  const v2 = PATH_V2.has(level)
   const steps = path.stages.flatMap((s) => s.steps)
   const keys = steps.map(pathStepKey)
   const counts = new Map<string, number>()
@@ -101,7 +97,7 @@ export function pathCoverage(path: PathFile, needs: PathNeeds): PathCoverage {
     if (CONJ_LESSONS.indexOf(lessons[i]) < CONJ_LESSONS.indexOf(lessons[i - 1])) order.push(`step conjugation:${lessons[i]} comes after conjugation:${lessons[i - 1]}; keep the conjugation lessons in teaching order`)
   }
 
-  if (v2) {
+  {
     // Each conjugation lesson comes before the grammar that first uses its forms.
     steps.forEach((s, i) => {
       if (s.kind !== 'conjugation' || !s.lesson) return
@@ -127,8 +123,6 @@ export function pathCoverage(path: PathFile, needs: PathNeeds): PathCoverage {
     })
     if (run.length > REVIEW_GAP.max) order.push(`the last ${run.length} steps before the checkpoint have no review`)
     if (keys[keys.length - 1] !== 'mock' || keys[keys.length - 2] !== 'checkpoint') order.push('the checkpoint and then the mock exam must be the last two steps')
-  } else if (keys[keys.length - 1] !== 'checkpoint') {
-    order.push('the checkpoint must be the last step')
   }
 
   return {
@@ -136,7 +130,7 @@ export function pathCoverage(path: PathFile, needs: PathNeeds): PathCoverage {
     reviews: reviews.length,
     missing: required.filter((k) => !counts.has(k)),
     duplicate: [...counts].filter(([, n]) => n > 1).map(([k]) => k),
-    unknown: [...counts.keys()].filter((k) => !known.has(k) && !(v2 && k.startsWith('review:'))),
+    unknown: [...counts.keys()].filter((k) => !known.has(k) && !k.startsWith('review:')),
     order,
   }
 }

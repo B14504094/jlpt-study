@@ -9,6 +9,7 @@ import { describe, expect, it } from 'vitest'
 import { migrateProgress, CARRY_REVIEWS_KEY } from '../src/data/movedIds.ts'
 import {
   KanjiFileSchema,
+  LEVELS,
   ListeningFileSchema,
   PathFileSchema,
   ReadingFileSchema,
@@ -30,7 +31,7 @@ import { doneKey, pathStepKey, pathTotals, reviewCovers, reviewsToCarry, skipKey
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question, Txt } from '../src/lib/types.ts'
 import { pathNeeds } from '../scripts/coverage-path.ts'
-import { coverageProblems, pathCoverage, PATH_V2, REVIEW_GAP } from '../scripts/lib/pathCoverage.ts'
+import { coverageProblems, pathCoverage, REVIEW_GAP } from '../scripts/lib/pathCoverage.ts'
 import { placeReviews } from '../scripts/path-reviews.ts'
 import { n5 } from './helpers.ts'
 
@@ -238,7 +239,7 @@ describe('npm run coverage:path', () => {
   })
 
   it('every converted level: covered once, reviews in place, the checkpoint and then the mock exam last', () => {
-    for (const l of PATH_V2) {
+    for (const l of LEVELS) {
       const p = PathFileSchema.parse(read(`path/${l.toLowerCase()}.json`))
       expect(coverageProblems(pathCoverage(p, pathNeeds(l)), l), l).toEqual([])
       expect(placeReviews(p), l).toEqual(p)
