@@ -24,8 +24,8 @@
         "zhHant": "能力與目的"
       },
       "about": {
-        "en": "Grammar lesson 1 (Ability and purpose), with the extra everyday words, vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
-        "zhHant": "文法第 1 課（能力與目的），搭配補充常用單字、單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
+        "en": "Grammar lesson 1 (Ability and purpose) after the potential form, with the extra everyday words, vocabulary lessons 1–2, kanji lesson 1 and the topic page on particles.",
+        "zhHant": "先學可能形，再學文法第 1 課（能力與目的），搭配補充常用單字、單字第 1–2 課，漢字第 1 課，主題頁：助詞。"
       },
       "steps": [
         {
@@ -35,6 +35,10 @@
         {
           "kind": "vocab",
           "lesson": 1
+        },
+        {
+          "kind": "conjugation",
+          "lesson": "potential"
         },
         {
           "kind": "grammar",
@@ -51,6 +55,10 @@
         {
           "kind": "topic",
           "topic": "particles"
+        },
+        {
+          "kind": "review",
+          "n": 1
         }
       ]
     },
@@ -61,13 +69,17 @@
         "zhHant": "意圖與決定"
       },
       "about": {
-        "en": "Grammar lesson 2 (Intentions and decisions), with vocabulary lessons 3–4, kanji lesson 2 and the topic page on numbers and counters.",
-        "zhHant": "文法第 2 課（意圖與決定），搭配單字第 3–4 課，漢字第 2 課，主題頁：數字與量詞。"
+        "en": "Grammar lesson 2 (Intentions and decisions) after the volitional form, with vocabulary lessons 3–4, kanji lesson 2 and the topic page on numbers and counters.",
+        "zhHant": "先學意向形，再學文法第 2 課（意圖與決定），搭配單字第 3–4 課，漢字第 2 課，主題頁：數字與量詞。"
       },
       "steps": [
         {
           "kind": "vocab",
           "lesson": 3
+        },
+        {
+          "kind": "conjugation",
+          "lesson": "volitional"
         },
         {
           "kind": "grammar",
@@ -94,8 +106,8 @@
         "zhHant": "條件句"
       },
       "about": {
-        "en": "Grammar lesson 3 (Conditions), with vocabulary lessons 5–6, kanji lesson 3 and the topic page on こそあど words.",
-        "zhHant": "文法第 3 課（條件句），搭配單字第 5–6 課，漢字第 3 課，主題頁：「こそあど」指示詞。"
+        "en": "Grammar lesson 3 (Conditions) after the ば-form, with vocabulary lessons 5–6, kanji lesson 3 and the topic page on こそあど words.",
+        "zhHant": "先學「ば」形，再學文法第 3 課（條件句），搭配單字第 5–6 課，漢字第 3 課，主題頁：「こそあど」指示詞。"
       },
       "steps": [
         {
@@ -103,8 +115,16 @@
           "lesson": 5
         },
         {
+          "kind": "conjugation",
+          "lesson": "ba"
+        },
+        {
           "kind": "grammar",
           "lesson": 3
+        },
+        {
+          "kind": "review",
+          "n": 2
         },
         {
           "kind": "kanji",
@@ -127,13 +147,17 @@
         "zhHant": "建議、命令與禁止"
       },
       "about": {
-        "en": "Grammar lesson 4 (Advice, orders and prohibition), with vocabulary lessons 7–8 and kanji lesson 4.",
-        "zhHant": "文法第 4 課（建議、命令與禁止），搭配單字第 7–8 課，漢字第 4 課。"
+        "en": "Grammar lesson 4 (Advice, orders and prohibition) after the imperative and prohibitive forms, with vocabulary lessons 7–8 and kanji lesson 4.",
+        "zhHant": "先學命令形與禁止形，再學文法第 4 課（建議、命令與禁止），搭配單字第 7–8 課，漢字第 4 課。"
       },
       "steps": [
         {
           "kind": "vocab",
           "lesson": 7
+        },
+        {
+          "kind": "conjugation",
+          "lesson": "imperative"
         },
         {
           "kind": "grammar",
@@ -146,6 +170,10 @@
         {
           "kind": "vocab",
           "lesson": 8
+        },
+        {
+          "kind": "review",
+          "n": 3
         }
       ]
     },
@@ -212,6 +240,10 @@
         {
           "kind": "reading",
           "format": "short"
+        },
+        {
+          "kind": "review",
+          "n": 4
         }
       ]
     },
@@ -255,8 +287,8 @@
         "zhHant": "被動、使役、「〜がる」與「〜やすい」"
       },
       "about": {
-        "en": "Grammar lesson 8 (Passive, causative, 〜がる and 〜やすい), with vocabulary lessons 15–16, kanji lesson 8, the conjugation drill (now with every N4 verb form) and practice in listening (Verbal expressions).",
-        "zhHant": "文法第 8 課（被動、使役、「〜がる」與「〜やすい」），搭配單字第 15–16 課、漢字第 8 課、包含所有 N4 動詞變化的變化練習，以及聽力（發話表現）練習。"
+        "en": "The passive, causative and causative-passive forms, then grammar lesson 8 (Passive, causative, 〜がる and 〜やすい), with vocabulary lessons 15–16, kanji lesson 8 and practice in listening (Verbal expressions).",
+        "zhHant": "先學被動形、使役形和使役被動形，再學文法第 8 課（被動、使役、「〜がる」與「〜やすい」），搭配單字第 15–16 課、漢字第 8 課，以及聽力（發話表現）練習。"
       },
       "steps": [
         {
@@ -264,11 +296,24 @@
           "lesson": 15
         },
         {
-          "kind": "grammar",
-          "lesson": 8
+          "kind": "conjugation",
+          "lesson": "passive"
         },
         {
-          "kind": "conjugation"
+          "kind": "conjugation",
+          "lesson": "causative"
+        },
+        {
+          "kind": "conjugation",
+          "lesson": "causativePassive"
+        },
+        {
+          "kind": "review",
+          "n": 5
+        },
+        {
+          "kind": "grammar",
+          "lesson": 8
         },
         {
           "kind": "kanji",
@@ -318,6 +363,10 @@
         {
           "kind": "reading",
           "format": "info"
+        },
+        {
+          "kind": "review",
+          "n": 6
         }
       ]
     },
@@ -382,6 +431,10 @@
           "lesson": 11
         },
         {
+          "kind": "review",
+          "n": 7
+        },
+        {
           "kind": "topic",
           "topic": "question-words"
         },
@@ -433,6 +486,10 @@
         {
           "kind": "reading",
           "format": "cloze"
+        },
+        {
+          "kind": "review",
+          "n": 8
         }
       ]
     },
@@ -497,6 +554,10 @@
           "lesson": 28
         },
         {
+          "kind": "review",
+          "n": 9
+        },
+        {
           "kind": "topic",
           "topic": "keigo"
         },
@@ -544,6 +605,10 @@
         {
           "kind": "topic",
           "topic": "casual"
+        },
+        {
+          "kind": "review",
+          "n": 10
         }
       ]
     },
@@ -585,6 +650,10 @@
         {
           "kind": "topic",
           "topic": "confusables"
+        },
+        {
+          "kind": "review",
+          "n": 11
         }
       ]
     },
@@ -595,15 +664,15 @@
         "zhHant": "考試練習"
       },
       "about": {
-        "en": "Take the timed N4 mock exam, review what you missed, then pass the checkpoint to finish N4.",
-        "zhHant": "完成限時的 N4 模擬考並複習錯題，再通過關卡測驗，完成 N4。"
+        "en": "Pass the checkpoint to finish N4, then take the timed N4 mock exam as the last step and review what you missed.",
+        "zhHant": "先通過關卡測驗完成 N4，最後完成限時的 N4 模擬考並複習錯題。"
       },
       "steps": [
         {
-          "kind": "mock"
+          "kind": "checkpoint"
         },
         {
-          "kind": "checkpoint"
+          "kind": "mock"
         }
       ]
     }

@@ -20,7 +20,7 @@ export interface PathNeeds {
 }
 
 /** Levels whose path has the conjugation lessons, the review steps and the mock exam as the last step. */
-export const PATH_V2: ReadonlySet<Level> = new Set<Level>(['N5'])
+export const PATH_V2: ReadonlySet<Level> = new Set<Level>(['N5', 'N4'])
 
 /** Most steps in a row without a review (the path asks for one every 8–10 steps), and the fewest a review covers. */
 export const REVIEW_GAP = { max: 10, min: 3 }

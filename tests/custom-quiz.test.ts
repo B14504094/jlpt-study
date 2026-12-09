@@ -188,8 +188,9 @@ describe('custom quiz: taught before use', () => {
         expect(vocabPos(v.id), u.key).toBeLessThan(limit)
       }
     }
-    // N4 drills N4 forms on words of N5 and of the N4 lessons before its drill step.
-    const n4limit = stepPosition(N4, 'conjugation')
+    // N4 drills N4 forms on words of N5 and of the N4 lessons before the lesson of the form.
+    const n4limit = stepPosition(N4, conjStepKey('N4', 'passive', N4.path))
+    expect(n4limit).toBeLessThan(1000)
     for (const u of sourceUnits('conj:N4:passive', content)) {
       const v = content.words.get(parseConjId(u.key)!.vocabId)!
       if (v.level === 'N4') expect(vocabPos(v.id)).toBeLessThan(n4limit)

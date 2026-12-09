@@ -170,4 +170,5 @@ Decisions:
 - Reviews never sit in the exam stage; the last one comes right before it when at least three steps are left.
 
 Status per level:
-- N5: 107 steps (was 90): 7 conjugation lessons replace the drill step, 11 reviews, checkpoint then mock exam last.
+- N5: 107 steps (was 90): 7 conjugation lessons replace the drill step, 11 reviews, checkpoint then mock exam last. Pushed as f3fc3e6 and deployed. Live tests: 72 passed, 2 flaky (their trace files were removed by a local run at the same time; both passed on retry), so 74/74.
+- N4: 111 steps (was 94): 7 conjugation lessons (potential before grammar 1, volitional before 2, ば before 3, imperative before 4, passive, causative and causative-passive before 8) replace the drill step, 11 reviews, checkpoint then mock exam last.

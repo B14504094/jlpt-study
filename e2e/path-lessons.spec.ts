@@ -151,3 +151,21 @@ test('phone, dark: the lesson page fits the screen', async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth), l).toBeLessThanOrEqual(375)
   }
 })
+
+test('N4: each verb form has its lesson right before the grammar that uses it, and the mock exam is last', async ({ page }) => {
+  await start(page, 'zh-Hant')
+  await page.goto('./#/path/N4')
+  const keys = await page.locator('[data-testid^="step-"][data-complete]').evaluateAll((els) => els.map((e) => e.getAttribute('data-testid')!.slice(5)))
+  for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['causativePassive', 8]] as const) {
+    const at = keys.indexOf(`conjugation:${lesson}`)
+    expect(at, lesson).toBeGreaterThan(-1)
+    expect(at, lesson).toBeLessThan(keys.indexOf(`grammar:${g}`))
+  }
+  expect(keys.slice(-2)).toEqual(['checkpoint', 'mock'])
+  expect(keys.filter((k) => k.startsWith('review:'))).toHaveLength(11)
+  await page.getByTestId('step-conjugation:passive').click()
+  await expect(page.getByTestId('lesson-table')).toContainText('第Ⅰ類')
+  await expect(page.getByTestId('lesson-examples').locator('li')).toHaveCount(4)
+  await page.getByTestId('lesson-start').click()
+  await expect(page.getByTestId('question')).toBeVisible()
+})

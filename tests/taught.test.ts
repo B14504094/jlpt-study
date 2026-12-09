@@ -84,9 +84,10 @@ describe('the content', () => {
     expect(out.map((f) => f.feature)).toContain('plain')
   }, 300_000)
 
-  it('flags the N4 conjugation drill at the start of the path (it drills forms taught later)', () => {
+  it('flags an N4 drill of every form at the start of the path (it drills forms taught later)', () => {
     const n4 = structuredClone(levels.find((d) => d.level === 'N4')!)
-    const conj = n4.path.stages.flatMap((s) => s.steps).find((s) => s.kind === 'conjugation')!
+    // The drill step N3–N1 have (N4 has lessons instead, each teaching its own forms).
+    const conj = { kind: 'conjugation' } as const
     n4.path.stages = n4.path.stages.map((st) => ({ ...st, steps: st.steps.filter((s) => s.kind !== 'conjugation') }))
     n4.path.stages[0].steps.unshift(conj)
     const out = audit([levels[0], n4], det).filter((f) => f.where === 'conjugation drill')

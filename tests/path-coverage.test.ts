@@ -130,6 +130,28 @@ describe('conjugation lessons', () => {
     expect(checked).toBeGreaterThan(10)
   })
 
+  it('N4 has its seven lessons, each right before the grammar lesson that uses it, with mixed drills', () => {
+    const n4 = PathFileSchema.parse(read('path/n4.json'))
+    const k4 = n4.stages.flatMap((s) => s.steps).map(pathStepKey)
+    expect(k4.filter((k) => k.startsWith('conjugation'))).toEqual(lessonsAt('N4').map((l) => `conjugation:${l}`))
+    for (const [lesson, g] of [['potential', 1], ['volitional', 2], ['ba', 3], ['imperative', 4], ['causativePassive', 8]] as const) {
+      expect(k4.indexOf(`conjugation:${lesson}`), lesson).toBeLessThan(k4.indexOf(`grammar:${g}`))
+    }
+    expect(coverageProblems(pathCoverage(n4, pathNeeds('N4')), 'N4')).toEqual([])
+    for (const lesson of lessonsAt('N4')) {
+      const taught = taughtBefore(content, 'N4', lesson)
+      const limit = stepPosition(N4, `conjugation:${lesson}`)
+      for (const v of taught) if (v.level === 'N4') expect(stepPosition(N4, `vocab:${v.lesson}`), `${lesson} ${v.word}`).toBeLessThan(limit)
+      const kinds = new Set<string>()
+      for (let seed = 1; seed <= 8; seed++) {
+        const qs = buildLessonDrill(lesson, taught, mulberry32(seed))
+        expect(qs, lesson).toHaveLength(12)
+        qs.forEach((q) => kinds.add(kindOf(q)))
+      }
+      expect([...kinds].sort(), lesson).toEqual(['conj', 'conjOdd', 'conjSpot', 'type'])
+    }
+  })
+
   it('spot the mistake: only the answer row is wrong', () => {
     const pool = lessonPool('te', taughtBefore(content, 'N5', 'te'))
     const right = new Set(pool.flatMap((w) => [conjugate(w.c.word, w.c.reading, w.c.group, 'te')!].flatMap((r) => [r.word, r.reading, ...r.alt.flatMap((a) => [a.word, a.reading])])))

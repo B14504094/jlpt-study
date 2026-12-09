@@ -62,10 +62,11 @@ test('the Sentence basics drill tests ideas only and lists the meaning of every 
   expect(seen.has('gloss')).toBe(true)
 })
 
-test('N4: the conjugation drill and the early reading and listening steps come after what they use', async ({ page }) => {
+test('N4: the conjugation lessons come before the grammar that uses them, and reading and listening after what they use', async ({ page }) => {
   await start(page, 'en')
   const at = await order(page, 'N4')
-  expect(at('conjugation')).toBeGreaterThan(at('grammar:8'))
+  expect(at('conjugation:passive')).toBeLessThan(at('grammar:8'))
+  expect(at('conjugation:passive')).toBeGreaterThan(at('grammar:7'))
   expect(at('reading:short')).toBeGreaterThan(at('grammar:6'))
   expect(at('listening:utterance')).toBeGreaterThan(at('grammar:8'))
   expect(at('listening:quick')).toBeGreaterThan(at('reading:medium'))
