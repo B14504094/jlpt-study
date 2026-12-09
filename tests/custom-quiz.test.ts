@@ -7,6 +7,7 @@ import {
   availableCount,
   buildQuiz,
   canonicalSources,
+  compareScores,
   conjFormsAt,
   conjStepKey,
   decodeQuiz,
@@ -238,6 +239,20 @@ describe('custom quiz: share links', () => {
     const ok = decodeQuiz('src=vocab:N5:3,bogus:x&types=meaning,hack&n=10&seed=1&fp=<script>&mode=weird')!
     expect(ok.config).toEqual({ sources: ['vocab:N5:3'], types: ['meaning'], count: 10, order: 'mixed', mode: 'practice' })
     expect(ok.fingerprint).toBeUndefined()
+  })
+
+  it("carries the sharer's score, so a friend can compare", () => {
+    const cfg = config({ sources: ['vocab:N5:3'], count: 10 })
+    const shared = decodeQuiz(encodeQuiz({ config: cfg, seed: 9, fingerprint: 'abc1', vs: { correct: 7, total: 10 } }))!
+    expect(shared.vs).toEqual({ correct: 7, total: 10 })
+    expect(decodeQuiz(encodeQuiz({ config: cfg, seed: 9 }))!.vs).toBeUndefined()
+    // A score changed by hand into nonsense is dropped, the quiz still runs.
+    for (const bad of ['11-10', '1-0', '0-0', '3', 'a-b', '1-999', '-1-5'])
+      expect(decodeQuiz(`src=vocab:N5:3&types=meaning&n=10&seed=1&vs=${bad}`)!.vs, bad).toBeUndefined()
+    expect(compareScores({ correct: 8, total: 10 }, { correct: 7, total: 10 })).toBe('ahead')
+    expect(compareScores({ correct: 7, total: 10 }, { correct: 7, total: 10 })).toBe('tie')
+    expect(compareScores({ correct: 3, total: 5 }, { correct: 6, total: 10 })).toBe('tie')
+    expect(compareScores({ correct: 0, total: 10 }, { correct: 1, total: 10 })).toBe('behind')
   })
 
   it('freezes my mistakes and due cards into the quiz, sorted', () => {

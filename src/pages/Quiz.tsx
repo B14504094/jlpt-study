@@ -15,6 +15,7 @@ import {
   availableCount,
   buildQuiz,
   canonicalSources,
+  compareScores,
   conjFormsAt,
   conjLessonIn,
   decodeQuiz,
@@ -157,12 +158,12 @@ function usePersonalLists(): Record<(typeof PERSONAL)[number], string[]> {
 }
 
 /** A link that opens this quiz in the app (the same page on any device). */
-function quizLink(config: QuizConfig, seed: number, fingerprint?: string): string {
-  return `${window.location.href.split('#')[0]}#${quizPath(config, seed, fingerprint)}`
+function quizLink(config: QuizConfig, seed: number, fingerprint?: string, vs?: Tally): string {
+  return `${window.location.href.split('#')[0]}#${quizPath(config, seed, fingerprint, vs)}`
 }
 
-function quizPath(config: QuizConfig, seed: number, fingerprint?: string): string {
-  return `/quiz/take/${seed >>> 0}?${encodeQuiz({ config, seed, fingerprint })}`
+function quizPath(config: QuizConfig, seed: number, fingerprint?: string, vs?: Tally): string {
+  return `/quiz/take/${seed >>> 0}?${encodeQuiz({ config, seed, fingerprint, vs })}`
 }
 
 /** A config to edit: `mistakes` and `due` mean the learner's own lists again. */
@@ -851,6 +852,11 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
           ))}
           {shown.length > 12 && <li className="text-sm text-slate-600 dark:text-slate-400">{t('quiz.andMore', { n: shown.length - 12 })}</li>}
         </ul>
+        {shared.vs && (
+          <p className="mt-3 rounded-xl bg-indigo-50 p-3 font-semibold text-indigo-900 dark:bg-indigo-950 dark:text-indigo-100" data-testid="quiz-vs">
+            {t('quiz.vs.intro', { correct: shared.vs.correct, total: shared.vs.total })}
+          </p>
+        )}
         {differs && (
           <p className="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="quiz-differs" role="status">
             {t('quiz.differs')}
@@ -875,6 +881,7 @@ export function QuizRun({ shared, content, review }: { shared: NonNullable<Retur
       config={config}
       seed={seed}
       fingerprint={fingerprint}
+      vs={shared.vs}
       content={content}
       recentId={run.retry ? undefined : recentId.current}
       review={review}
@@ -906,11 +913,13 @@ function QuizSession({
   review,
   onRetry,
   onAgain,
+  vs,
 }: {
   run: Run
   config: QuizConfig
   seed: number
   fingerprint: string
+  vs?: Tally
   content: QuizContent
   recentId?: string
   review?: ReviewRun
@@ -939,6 +948,7 @@ function QuizSession({
       config={config}
       seed={seed}
       fingerprint={fingerprint}
+      vs={vs}
       recentId={recentId}
       pathReview={review}
       onRetry={onRetry}
@@ -1008,12 +1018,15 @@ function QuizResults({
   onRetry,
   onAgain,
   review,
+  vs,
 }: {
   run: Run
   results: (boolean | null)[]
   config: QuizConfig
   seed: number
   fingerprint: string
+  /** The score of the friend who shared the quiz. */
+  vs?: Tally
   recentId?: string
   pathReview?: ReviewRun
   onRetry: (wrong: QuizQuestion[]) => void
@@ -1063,6 +1076,12 @@ function QuizResults({
           )}
         </p>
         {wrong.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
+        {vs && !run.retry && (
+          <div className="mt-3 rounded-xl bg-indigo-50 p-3 dark:bg-indigo-950" data-testid="quiz-vs-result" data-verdict={compareScores(score.overall, vs)}>
+            <p className="tabular-nums">{t('quiz.vs.line', { theirs: percent(vs), mine: percent(score.overall) })}</p>
+            <p className="font-semibold">{t(`quiz.vs.${compareScores(score.overall, vs)}`)}</p>
+          </div>
+        )}
         {pathReview && !run.retry && (
           <p
             className={`mt-2 font-semibold ${passed ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}
@@ -1119,7 +1138,7 @@ function QuizResults({
           <h3 className="font-semibold">{t('quiz.result.shareTitle')}</h3>
           {showShare ? (
             <div className="mt-2">
-              <SharePanel link={quizLink(config, seed, fingerprint)} score={score.overall} />
+              <SharePanel link={quizLink(config, seed, fingerprint, score.overall)} score={score.overall} />
             </div>
           ) : (
             <Button variant="secondary" className="mt-2" onClick={() => setShowShare(true)} data-testid="result-share">

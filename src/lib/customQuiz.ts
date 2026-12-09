@@ -669,6 +669,13 @@ export function scoreQuiz(questions: readonly QuizQuestion[], answers: readonly 
 
 export const percent = (t: Tally) => (t.total ? Math.round((t.correct / t.total) * 100) : 0)
 
+/** How a score compares with the friend's who shared the quiz (by share right, so a shorter run compares fairly). */
+export function compareScores(mine: Tally, theirs: Tally): 'ahead' | 'tie' | 'behind' {
+  const a = mine.total ? mine.correct / mine.total : 0
+  const b = theirs.total ? theirs.correct / theirs.total : 0
+  return Math.abs(a - b) < 1e-9 ? 'tie' : a > b ? 'ahead' : 'behind'
+}
+
 // ---------- share links ----------
 
 /**
@@ -712,10 +719,12 @@ export interface SharedQuiz {
   seed: number
   /** The sharer's question fingerprint, when the link has one. */
   fingerprint?: string
+  /** The sharer's score, when they shared from their results (for the friend to beat). */
+  vs?: Tally
 }
 
 /** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&seed=…&fp=…`). */
-export function encodeQuiz({ config, seed, fingerprint }: SharedQuiz): string {
+export function encodeQuiz({ config, seed, fingerprint, vs }: SharedQuiz): string {
   const p = new URLSearchParams()
   p.set('src', canonicalSources(config.sources).join(','))
   for (const list of PERSONAL) if (config.sources.includes(list) && config.lists?.[list]?.length) p.set(list, config.lists[list]!.join(','))
@@ -726,6 +735,7 @@ export function encodeQuiz({ config, seed, fingerprint }: SharedQuiz): string {
   if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
   p.set('seed', String(seed >>> 0))
   if (fingerprint) p.set('fp', fingerprint)
+  if (vs) p.set('vs', `${vs.correct}-${vs.total}`)
   return p.toString()
 }
 
@@ -758,7 +768,14 @@ export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undef
   const minutes = clampInt(p.get('min'), 1, MAX_MINUTES)
   if (mode === 'test' && minutes) config.minutes = minutes
   const fp = p.get('fp')
-  return { config, seed, ...(fp && /^[0-9a-z]{1,8}$/.test(fp) ? { fingerprint: fp } : {}) }
+  const vs = /^(\d{1,3})-(\d{1,3})$/.exec(p.get('vs') ?? '')
+  const score = vs && { correct: Number(vs[1]), total: Number(vs[2]) }
+  return {
+    config,
+    seed,
+    ...(fp && /^[0-9a-z]{1,8}$/.test(fp) ? { fingerprint: fp } : {}),
+    ...(score && score.total >= 1 && score.total <= MAX_COUNT && score.correct <= score.total ? { vs: score } : {}),
+  }
 }
 
 /**

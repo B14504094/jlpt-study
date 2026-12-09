@@ -184,6 +184,37 @@ test('a shared link gives a friend the same questions; presets are saved; the qu
   await page.context().setOffline(false)
 })
 
+test('a link shared from the results carries the score: the friend sees it first and how they compare at the end', async ({ page, browser }) => {
+  await start(page, 'en')
+  await page.goto('./#/quiz/take/7?src=vocab:N5:2&types=meaning&n=5&order=mixed&mode=practice&seed=7')
+  await page.getByTestId('quiz-begin').click()
+  await answerPractice(page)
+  const mine = Number((await page.getByTestId('quiz-score').innerText()).match(/^(\d+)/)![1])
+  // Shared from the builder or before taking it, a link has no score.
+  await expect(page.getByTestId('quiz-vs-result')).toHaveCount(0)
+  await page.getByTestId('result-share').click()
+  await expect(page.getByTestId('share-panel')).toContainText(`You got ${mine} of 5`)
+  const link = await page.getByTestId('share-link').inputValue()
+  expect(link).toContain(`vs=${mine}-5`)
+
+  const friend = await browser.newContext({ serviceWorkers: 'block' })
+  const other = await friend.newPage()
+  await other.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant' }, version: 1 })))
+  await other.goto(link)
+  await expect(other.getByTestId('quiz-vs')).toHaveText(`朋友答對 ${mine} 題，共 5 題。你能超越嗎？`)
+  await other.getByTestId('quiz-begin').click()
+  // The friend skips the first question, so they score at most 4.
+  await answerPractice(other, [0])
+  const theirs = Number((await other.getByTestId('quiz-score').innerText()).match(/(\d+)/)![1])
+  const verdict = theirs > mine ? 'ahead' : theirs === mine ? 'tie' : 'behind'
+  await expect(other.getByTestId('quiz-vs-result')).toHaveAttribute('data-verdict', verdict)
+  await expect(other.getByTestId('quiz-vs-result')).toContainText(`朋友 ${mine * 20}% ‧ 你 ${theirs * 20}%`)
+  // Their own share link carries their score, not the first one.
+  await other.getByTestId('result-share').click()
+  expect(await other.getByTestId('share-link').inputValue()).toContain(`vs=${theirs}-5`)
+  await friend.close()
+})
+
 test('the builder and results fit a 375 px phone and use two columns on a computer, in dark mode too', async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.emulateMedia({ colorScheme: 'dark' })
