@@ -9,7 +9,7 @@ import { useProgress } from '../store/progress.ts'
 import { BadgeIcon, ChevronRight, FlameIcon, LockIcon, ReviewIcon } from '../components/icons.tsx'
 import { Card, Chip, ProgressBar, btn } from '../components/ui.tsx'
 import { SectionTitle, useIsUnlocked } from './common.tsx'
-import { NextStepCard } from './Path.tsx'
+import { LevelPathProgress, NextStepCard } from './Path.tsx'
 import { PersistTip } from '../components/PersistTip.tsx'
 
 function Stat({ icon, value, label, testid }: { icon?: ReactNode; value: number; label: string; testid: string }) {
@@ -79,12 +79,16 @@ export function HomePage() {
           </div>
           <ChevronRight className="shrink-0 text-slate-400" />
         </div>
-        {ready && (
-          <div className="mt-3">
-            <ProgressBar value={done} max={total} />
-            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.progress', { learned: done, total })}</p>
-          </div>
-        )}
+        {ready &&
+          (info.path > 0 ? (
+            // A level's progress is its study path's: the path covers everything the level teaches.
+            <LevelPathProgress level={level} />
+          ) : (
+            <div className="mt-3">
+              <ProgressBar value={done} max={total} />
+              <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.progress', { learned: done, total })}</p>
+            </div>
+          ))}
       </Link>
     )
   }

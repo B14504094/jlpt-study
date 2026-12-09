@@ -812,7 +812,9 @@ export function audit(levels: readonly LevelData[], detector: FormDetector): Fin
   for (const d of levels) {
     d.path.stages.flatMap((s) => s.steps).forEach((step, i) => {
       // The drill step drills the level's verb forms (the path link picks them): each must be taught by then.
-      if (step.kind === 'conjugation')
+      // A conjugation lesson teaches its own forms, and offers only those of the lessons before it (which
+      // pathCoverage keeps in teaching order).
+      if (step.kind === 'conjugation' && !step.lesson)
         for (const form of checkpointVerbForms(d.level)) {
           const id = DRILL_FORM_FEATURE[form]
           const feat = FEATURES[id]

@@ -8,6 +8,7 @@ import {
   buildQuiz,
   canonicalSources,
   conjFormsAt,
+  conjStepKey,
   decodeQuiz,
   encodeQuiz,
   freezePersonal,
@@ -176,9 +177,10 @@ describe('custom quiz: taught before use', () => {
     expect(checked).toBeGreaterThan(20)
   })
 
-  it('conjugation questions use words taught before the drill step', () => {
-    const limit = stepPosition(N5, 'conjugation')
+  it('conjugation questions use words taught before the lesson that teaches the form', () => {
     for (const form of conjFormsAt('N5')) {
+      const limit = stepPosition(N5, conjStepKey('N5', form))
+      expect(limit, form).toBeGreaterThan(0)
       expect(sourceUnits(`conj:N5:${form}`, content).length, form).toBeGreaterThan(3)
       for (const u of sourceUnits(`conj:N5:${form}`, content)) {
         const v = content.words.get(parseConjId(u.key)!.vocabId)!

@@ -19,6 +19,8 @@ import { LevelPage } from './pages/Level.tsx'
 import { MistakesPage, MistakesPracticePage } from './pages/Mistakes.tsx'
 import { PlacementPage } from './pages/Placement.tsx'
 import { PracticePage } from './pages/Practice.tsx'
+import { ConjLessonDrillPage, ConjLessonPage } from './pages/ConjLesson.tsx'
+import { PathReviewPage } from './pages/PathReview.tsx'
 import { QuizBuilderPage, QuizRunPage } from './pages/Quiz.tsx'
 import { ReviewPage } from './pages/Review.tsx'
 import { SearchPage } from './pages/Search.tsx'
@@ -39,6 +41,10 @@ const router = createHashRouter(
       <Route path="level/:level/kanji/:lesson" element={<KanjiLessonPage />} />
       <Route path="level/:level/reading/:format" element={<SkillListPage skill="reading" />} />
       <Route path="level/:level/listening/:format" element={<SkillListPage skill="listening" />} />
+      <Route path="level/:level/conjugation/:lesson" element={<ConjLessonPage />} />
+      <Route path="level/:level/conjugation/:lesson/drill" element={<ConjLessonDrillPage />} />
+      <Route path="level/:level/review/:n" element={<PathReviewPage />} />
+      <Route path="level/:level/review/:n/:seed" element={<PathReviewPage />} />
       <Route path="grammar/:id" element={<GrammarPointPage />} />
       <Route path="kanji/:id" element={<KanjiPage />} />
       <Route path="reading/:id" element={<ReadingPage />} />

@@ -1,5 +1,6 @@
 /** The study path: one ordered list of steps per level that mixes every module. */
 import type {
+  ConjLessonId,
   GrammarPoint,
   Kanji,
   Level,
@@ -11,7 +12,10 @@ import type {
 } from '../data/schema.ts'
 import { isLearned, type Card } from './srs.ts'
 
-/** Stable key of a step, unique within a level (`vocab:3`, `topic:particles`, `reading:short`, `mock`). */
+/**
+ * Stable key of a step, unique within a level (`vocab:3`, `topic:particles`, `reading:short`, `conjugation:te`,
+ * `review:2`, `mock`). Saved progress is kept by these keys, so a step can move without losing it.
+ */
 export function pathStepKey(step: PathStep): string {
   switch (step.kind) {
     case 'topic':
@@ -23,6 +27,10 @@ export function pathStepKey(step: PathStep): string {
     case 'reading':
     case 'listening':
       return `${step.kind}:${step.format}`
+    case 'conjugation':
+      return step.lesson ? `conjugation:${step.lesson}` : 'conjugation'
+    case 'review':
+      return `review:${step.n}`
     default:
       return step.kind
   }
@@ -35,7 +43,10 @@ export const PASS_SHARE = 0.8
 export const doneKey = {
   kana: () => 'kana',
   topic: (topic: string, level: Level) => `topic:${topic}:${level}`,
+  /** The conjugation drill of a level (N3–N1's path step; N5 and N4 have lessons instead). */
   conj: (level: Level) => `conj:${level}`,
+  conjLesson: (level: Level, lesson: ConjLessonId) => `conj:${level}:${lesson}`,
+  review: (level: Level, n: number) => `review:${level}:${n}`,
   guide: (level: Level) => `guide:${level}`,
   mock: (level: Level) => `mock:${level}`,
 }
@@ -109,7 +120,9 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
     case 'topic':
       return flag(doneKey.topic(step.topic, level) in done)
     case 'conjugation':
-      return flag(doneKey.conj(level) in done)
+      return flag((step.lesson ? doneKey.conjLesson(level, step.lesson) : doneKey.conj(level)) in done)
+    case 'review':
+      return flag(doneKey.review(level, step.n) in done)
     case 'reading':
     case 'listening':
       return finished(stepItemIds(step, input), done)
@@ -160,8 +173,10 @@ export function stepLink(step: PathStep, level: Level): string {
     case 'kanji':
       return `/level/${level}/${step.kind}/${step.lesson}`
     case 'conjugation':
-      // The drill with this level ticked, so that passing it finishes this step (not N5's).
-      return `/conjugation/drill?level=${level}`
+      // A lesson; or the drill with this level ticked, so that passing it finishes this step (not N5's).
+      return step.lesson ? `/level/${level}/conjugation/${step.lesson}` : `/conjugation/drill?level=${level}`
+    case 'review':
+      return `/level/${level}/review/${step.n}`
     case 'reading':
       return `/level/${level}/reading/${step.format}`
     case 'listening':
@@ -199,3 +214,30 @@ export function pathTotals(path: PathFile, input: PathInput): { done: number; to
   const steps = path.stages.flatMap((s) => s.steps)
   return { done: steps.filter((s) => stepState(s, input).complete).length, total: steps.length }
 }
+
+/** The steps a review covers: those since the previous review (or the start of the path). */
+export function reviewCovers(path: PathFile, n: number): PathStep[] {
+  const steps = path.stages.flatMap((s) => s.steps)
+  const at = steps.findIndex((s) => s.kind === 'review' && s.n === n)
+  if (at < 0) return []
+  let from = at - 1
+  while (from >= 0 && steps[from].kind !== 'review') from--
+  return steps.slice(from + 1, at)
+}
+
+/**
+ * Reviews were added to paths that learners had already started. A review that comes before the last step
+ * the learner has finished (or skipped) counts as done the first time the path is opened after the update:
+ * they had moved past it before it existed. Returns the reviews to mark done.
+ */
+export function reviewsToCarry(path: PathFile, input: PathInput): number[] {
+  const steps = path.stages.flatMap((s) => s.steps)
+  let frontier = -1
+  steps.forEach((step, i) => {
+    // The conjugation lessons are new too (a finished drill finishes all seven, wherever they are).
+    const isNew = step.kind === 'review' || (step.kind === 'conjugation' && step.lesson)
+    if (!isNew && stepState(step, input).complete) frontier = i
+  })
+  return steps.flatMap((step, i) => (step.kind === 'review' && i < frontier && !stepState(step, input).complete ? [step.n] : []))
+}
+

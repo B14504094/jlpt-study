@@ -236,6 +236,28 @@ export type ConjGlossedWord = z.infer<typeof ConjGlossedWordSchema>
 const verbGroupSchema = z.union([z.literal(1), z.literal(2), z.literal(3)])
 
 /**
+ * The conjugation lessons of the study path, in teaching order: N5 from the verb groups to the た-form,
+ * N4 from the potential to the causative-passive (src/lib/conjLessons.ts says what each one drills).
+ */
+export const CONJ_LESSONS = [
+  'groups',
+  'masu',
+  'adj',
+  'te',
+  'nai',
+  'dict',
+  'ta',
+  'potential',
+  'volitional',
+  'ba',
+  'imperative',
+  'passive',
+  'causative',
+  'causativePassive',
+] as const
+export type ConjLessonId = (typeof CONJ_LESSONS)[number]
+
+/**
  * Explanations for the conjugation reference page, the drill feedback and the
  * checkpoint explanations. Prose may contain furigana markup; every conjugated
  * example is produced by `conjugate()` from the dictionary forms listed here.
@@ -325,6 +347,18 @@ export const ConjReferenceSchema = z.strictObject({
       .length(ADJ_FORMS.length),
     notes: z.array(LocalizedSchema),
   }),
+  /** The study path's conjugation lessons: a title and the one-line rule shown above the table. */
+  lessons: z
+    .array(
+      z.strictObject({
+        id: z.enum(CONJ_LESSONS),
+        title: LocalizedSchema,
+        rule: LocalizedSchema,
+        /** How to tell each verb group (the groups lesson; the other lessons take the rules of their forms). */
+        table: z.strictObject({ g1: LocalizedSchema, g2: LocalizedSchema, g3: LocalizedSchema }).optional(),
+      }),
+    )
+    .length(CONJ_LESSONS.length),
 })
 export type ConjReference = z.infer<typeof ConjReferenceSchema>
 
@@ -680,12 +714,15 @@ export const PathStepSchema = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('vocab'), lesson: z.number().int().positive() }),
   z.strictObject({ kind: z.literal('grammar'), lesson: z.number().int().positive() }),
   z.strictObject({ kind: z.literal('kanji'), lesson: z.number().int().positive() }),
-  z.strictObject({ kind: z.literal('conjugation') }),
+  /** A conjugation lesson (N5, N4), or without a lesson the review drill of every form (N3–N1). */
+  z.strictObject({ kind: z.literal('conjugation'), lesson: z.enum(CONJ_LESSONS).optional() }),
   z.strictObject({ kind: z.literal('reading'), format: z.enum([...READING_FORMATS, 'cloze']) }),
   z.strictObject({ kind: z.literal('listening'), format: z.enum(LISTENING_FORMATS) }),
   z.strictObject({ kind: z.literal('guide') }),
   z.strictObject({ kind: z.literal('mock') }),
   z.strictObject({ kind: z.literal('checkpoint') }),
+  /** A short quiz on the steps since the previous review, numbered from 1 within the level. */
+  z.strictObject({ kind: z.literal('review'), n: z.number().int().positive() }),
 ])
 export type PathStep = z.infer<typeof PathStepSchema>
 

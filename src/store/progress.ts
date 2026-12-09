@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import { migrateMovedIds, migrateSplitSteps } from '../data/movedIds.ts'
+import { migrateMovedIds, migrateProgress } from '../data/movedIds.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { ExportSchema } from '../lib/backup.ts'
 import { dayKey, dayNumber, review, type Card, type Grade } from '../lib/srs.ts'
@@ -76,6 +76,8 @@ interface ProgressActions {
   /** Skip a study-path step (it counts as complete), or take the skip back. */
   skipStep: (key: string) => void
   unskipStep: (...keys: string[]) => void
+  /** Mark several steps done (without a score) and forget some keys of `done`, in one change. */
+  settleSteps: (finish: string[], forget: string[]) => void
   replace: (state: ProgressState) => void
   reset: () => void
 }
@@ -211,16 +213,23 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           for (const k of keys) delete skipped[k]
           return { skipped }
         }),
+      settleSteps: (finish, forget) =>
+        set((s) => {
+          const done = { ...s.done }
+          for (const k of finish) done[k] ??= { at: Date.now() }
+          for (const k of forget) delete done[k]
+          return { done }
+        }),
       replace: (state) => set({ ...EMPTY_PROGRESS, ...state }),
       reset: () => set({ ...EMPTY_PROGRESS }),
     }),
     {
       name: PROGRESS_KEY,
-      // Version 2: the N5 Sentence basics topic was split (data/movedIds.ts). A later bump must convert
-      // here as well instead of dropping the save.
-      version: 2,
+      // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
+      // steps (data/movedIds.ts). A later bump must convert here as well instead of dropping the save.
+      version: 3,
       storage: createJSONStorage(() => guardedStorage),
-      migrate: (state, version) => (version < 2 ? migrateSplitSteps((state ?? {}) as ProgressState) : state) as ProgressState,
+      migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).
       merge: (saved, current) => ({ ...current, ...migrateMovedIds(validFields((saved as { cards?: unknown } | null) ?? {}).good) }),
     },

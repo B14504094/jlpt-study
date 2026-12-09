@@ -1,0 +1,82 @@
+import { useMemo } from 'react'
+import { Navigate, useParams } from 'react-router'
+import { parseLevelParam, useOutline, type LevelOutline } from '../data/index.ts'
+import { useQuizContent } from '../data/quizContent.ts'
+import type { Level } from '../data/schema.ts'
+import { useT } from '../i18n/index.ts'
+import { quizFingerprint, buildQuiz, reviewConfig, type QuizContent } from '../lib/customQuiz.ts'
+import { PASS_SHARE, doneKey, reviewCovers } from '../lib/path.ts'
+import { randomSeed } from '../lib/rng.ts'
+import { useProgress } from '../store/progress.ts'
+import { PageHeader } from '../components/ui.tsx'
+import { Loaded, NotFound } from './common.tsx'
+import { StepTitle } from './Path.tsx'
+import { QuizRun } from './Quiz.tsx'
+
+const reviewPath = (level: Level, n: number, seed: number) => `/level/${level}/review/${n}/${seed}`
+
+/**
+ * A review step of the study path: a short quiz (the custom quiz engine, Practice mode) on the steps since the
+ * previous review. The seed is part of the address, so a reload resumes the same questions.
+ */
+export function PathReviewPage() {
+  const t = useT()
+  const params = useParams()
+  const level = parseLevelParam(params.level)
+  const n = Number(params.n)
+  const state = useOutline(level)
+  if (!level || !Number.isInteger(n) || n < 1) return <NotFound />
+  if (!params.seed) return <Navigate to={reviewPath(level, n, randomSeed())} replace />
+  const seed = Number(params.seed)
+  if (!Number.isInteger(seed) || seed < 0) return <NotFound />
+  return (
+    <div>
+      <PageHeader title={t('path.review', { n })} back={`/path/${level}`} />
+      <Loaded state={state}>{(data) => <ReviewLoader data={data} n={n} seed={seed} />}</Loaded>
+    </div>
+  )
+}
+
+function ReviewLoader({ data, n, seed }: { data: LevelOutline; n: number; seed: number }) {
+  const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
+  const config = useMemo(() => reviewConfig(data.level, covers, n), [data.level, covers, n])
+  const state = useQuizContent(config)
+  if (!covers.length) return <NotFound />
+  return <Loaded state={state}>{(content) => <Review data={data} n={n} seed={seed} content={content} />}</Loaded>
+}
+
+function Review({ data, n, seed, content }: { data: LevelOutline; n: number; seed: number; content: QuizContent }) {
+  const t = useT()
+  const level = data.level
+  const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
+  const config = useMemo(() => reviewConfig(level, covers, n), [level, covers, n])
+  const markDone = useProgress((s) => s.markDone)
+  const fingerprint = useMemo(() => quizFingerprint(buildQuiz(config, content, seed)), [config, content, seed])
+  return (
+    <QuizRun
+      key={seed}
+      shared={{ config, seed, fingerprint }}
+      content={content}
+      review={{
+        title: t('quiz.review.title', { n }),
+        about: (
+          <>
+            <p>{t('quiz.review.about', { n: covers.length, pass: PASS_SHARE * 100 })}</p>
+            <ul className="mt-2 list-disc space-y-0.5 pl-5 text-sm" data-testid="review-covers">
+              {covers.map((s, i) => (
+                <li key={i}>
+                  <StepTitle step={s} data={data} />
+                </li>
+              ))}
+            </ul>
+          </>
+        ),
+        exitTo: `/path/${level}`,
+        newPath: (s) => reviewPath(level, n, s),
+        onScore: (percent) => {
+          if (percent >= PASS_SHARE * 100) markDone(doneKey.review(level, n), percent)
+        },
+      }}
+    />
+  )
+}

@@ -10,12 +10,14 @@
  * before the level's drill step (or at an easier level). The authored questions (grammar, topics,
  * reading, listening) are checked for this by `npm run validate`.
  */
-import type { Cloze, GrammarPoint, Kanji, Level, ListeningItem, PathFile, ReadingFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
+import type { Cloze, ConjLessonId, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
 import { LEVELS, TOPICS } from '../data/schema.ts'
-import { VERB_FORMS, type AdjForm, type ConjForm, type VerbForm } from './conjugate.ts'
+import { VERB_FORMS, isVerbGroup, type AdjForm, type VerbForm } from './conjugate.ts'
 import {
   DRILL_ADJ_FORMS,
+  GROUP_KEY,
   checkpointVerbForms,
+  conjGroupQuestion,
   conjId,
   conjMcQuestion,
   conjTypeQuestion,
@@ -23,7 +25,9 @@ import {
   drillable,
   isConjItem,
   parseConjId,
+  type ConjTarget,
 } from './conjDrill.ts'
+import { lessonForms, lessonOfForm } from './conjLessons.ts'
 import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion } from './kanjiDrill.ts'
 import { pathStepKey } from './path.ts'
 import {
@@ -113,9 +117,29 @@ export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
   }
 }
 
-/** Conjugation forms a level's drill step covers (the same forms as its checkpoint and path step). */
-export function conjFormsAt(level: Level): ConjForm[] {
-  return [...checkpointVerbForms(level), ...DRILL_ADJ_FORMS.filter((f) => !(VERB_FORMS as readonly string[]).includes(f))]
+/**
+ * Conjugation sources of a level: the forms of its checkpoint (and of its path lessons or drill step), every
+ * adjective form, and at N5 the verb groups.
+ */
+export function conjFormsAt(level: Level): ConjTarget[] {
+  return [
+    ...(level === 'N5' ? [GROUP_KEY as ConjTarget] : []),
+    ...checkpointVerbForms(level),
+    ...DRILL_ADJ_FORMS.filter((f) => !(VERB_FORMS as readonly string[]).includes(f)),
+  ]
+}
+
+/** The path step that teaches a conjugation source: the level's lesson for the form, or its drill step. */
+export function conjStepKey(level: Level, form: ConjTarget, path?: PathFile | null): string {
+  const lesson = conjLessonIn(level, form, path)
+  return lesson ? `conjugation:${lesson}` : 'conjugation'
+}
+
+/** The lesson step that teaches `form`, when the level's path has one (else the form belongs to the drill step). */
+export function conjLessonIn(level: Level, form: ConjTarget, path?: PathFile | null): ConjLessonId | undefined {
+  const lesson = lessonOfForm(level, form)
+  if (!lesson || path === undefined) return lesson
+  return path?.stages.some((s) => s.steps.some((x) => x.kind === 'conjugation' && x.lesson === lesson)) ? lesson : undefined
 }
 
 const sourceOrder = (key: string): number[] => {
@@ -313,17 +337,33 @@ function topicUnit(ref: QuizRef, source: string): Unit {
   return { key: ref.quiz.id, source, types: ['topic'], make: (_t, rng) => quizQuestion(ref, rng) }
 }
 
-/** Drillable words for a level's conjugation step: easier levels, and this level's lessons before the step. */
-function conjWords(content: QuizContent, level: Level): VocabItem[] {
+/** Drillable words for a conjugation source: easier levels, and this level's lessons before the step teaching it. */
+function conjWords(content: QuizContent, level: Level, form: ConjTarget): VocabItem[] {
   const out: VocabItem[] = []
   for (const [l, data] of content.levels) {
     if (levelRank(l) < levelRank(level)) out.push(...data.vocab)
-    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, 'conjugation'), false))
+    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, conjStepKey(level, form, data.path ?? null)), false))
   }
   return out.filter((v) => drillable(v))
 }
 
-function conjUnit(v: VocabItem, form: ConjForm, source: string): Unit | undefined {
+/** The words a conjugation lesson may use: every easier level's, and this level's taught before the lesson's step. */
+export function taughtBefore(content: QuizContent, level: Level, lesson: ConjLessonId): VocabItem[] {
+  const out: VocabItem[] = []
+  for (const [l, data] of content.levels) {
+    if (levelRank(l) < levelRank(level)) out.push(...data.vocab)
+    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, `conjugation:${lesson}`), false))
+  }
+  // Easier levels first, then this level in lesson order: the everyday words come up first in the examples.
+  return out.sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.lesson - b.lesson)
+}
+
+function conjUnit(v: VocabItem, form: ConjTarget, source: string): Unit | undefined {
+  if (form === GROUP_KEY) {
+    const c = drillable(v, 'verb')
+    const q = c && isVerbGroup(c.group) ? conjGroupQuestion(v, c) : undefined
+    return q && c ? { key: conjId(v.id, GROUP_KEY), source, types: ['conjChoice'], make: () => conjGroupQuestion(v, c)! } : undefined
+  }
   const c = drillable(v)
   if (!c || !drillAnswer(c, form)) return undefined
   return {
@@ -336,8 +376,9 @@ function conjUnit(v: VocabItem, form: ConjForm, source: string): Unit | undefine
 
 const isVerbForm = (f: string): f is VerbForm => (VERB_FORMS as readonly string[]).includes(f)
 
-function conjUnits(content: QuizContent, level: Level, form: ConjForm, source: string): Unit[] {
-  const words = conjWords(content, level).filter((v) => {
+function conjUnits(content: QuizContent, level: Level, form: ConjTarget, source: string): Unit[] {
+  if (form === GROUP_KEY) return conjWords(content, level, form).map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
+  const words = conjWords(content, level, form).filter((v) => {
     const c = drillable(v)!
     // A verb form needs a verb, an adjective form an adjective (the forms named alike, such as te, are asked of both).
     const verb = c.group === 1 || c.group === 2 || c.group === 3
@@ -393,8 +434,7 @@ export function itemUnit(id: string, content: QuizContent, source: string): Unit
   const parsed = parseConjId(id)
   if (parsed && isConjItem(id, content.words as ReadonlyMap<string, VocabItem>)) {
     const v = content.words.get(parsed.vocabId)
-    if (!v || parsed.target === 'group') return undefined
-    return conjUnit(v, parsed.target, source)
+    return v ? conjUnit(v, parsed.target, source) : undefined
   }
   const level = id.slice(0, 2).toUpperCase() as Level
   const data = content.levels.get(level)
@@ -429,7 +469,7 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
       return file ? quizRefs(file, s.level).map((r) => topicUnit(r, key)) : []
     }
     case 'conj':
-      return conjUnits(content, s.level, s.id as ConjForm, key)
+      return conjUnits(content, s.level, s.id as ConjTarget, key)
     case 'reading':
       return readingUnits(data, s.id, key)
     case 'listening':
@@ -671,4 +711,46 @@ export function topicsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Top
     if (topic) need.add(topic)
   }
   return [...need]
+}
+
+// ---------- study-path reviews ----------
+
+/** Questions in a path review: one per source, at least this many. */
+export const REVIEW_MIN = 10
+export const REVIEW_MAX = 15
+
+/** The quiz sources of one path step (none for kana, the guide, the mock exam, the checkpoint and reviews). */
+export function stepSources(step: PathStep, level: Level, n = 0): string[] {
+  const key = (kind: SourceKind, id: string | number) => sourceKey({ kind, level, id: String(id) })
+  switch (step.kind) {
+    case 'vocab':
+    case 'grammar':
+    case 'kanji':
+      return [key(step.kind, step.lesson)]
+    case 'topic':
+      return [key('topic', step.topic)]
+    case 'reading':
+    case 'listening':
+      return [key(step.kind, step.format)]
+    case 'conjugation': {
+      if (step.lesson) return lessonForms(step.lesson).map((f) => key('conj', f))
+      // The drill of every form (N3–N1): three forms, a different three in each review.
+      const forms = conjFormsAt(level)
+      return [0, 1, 2].map((k) => key('conj', forms[(n * 3 + k) % forms.length]))
+    }
+    default:
+      return []
+  }
+}
+
+/** A review of the steps since the previous one: Practice mode, mixed, every kind of question. */
+export function reviewConfig(level: Level, covers: readonly PathStep[], n: number): QuizConfig {
+  const sources = [...new Set(covers.flatMap((s) => stepSources(s, level, n)))]
+  return {
+    sources,
+    types: [...QTYPES],
+    count: Math.min(REVIEW_MAX, Math.max(REVIEW_MIN, sources.length)),
+    order: 'mixed',
+    mode: 'practice',
+  }
 }

@@ -361,7 +361,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
               {t(feedback ? 'practice.correct' : 'practice.wrong')}
             </p>
             {q.kind === 'type' && (
-              <p className="mt-1">
+              <p className="mt-1" data-testid="type-answer" data-reading={q.reading}>
                 {!feedback && typed && (
                   <span lang="ja" className="mr-3 line-through">
                     {typed}

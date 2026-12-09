@@ -49,7 +49,7 @@ describe('the Sentence basics split keeps saved progress', () => {
     const old = { app: 'jlpt-study', version: 1, exportedAt: 'x', progress: { ...empty, done: { [OLD]: { at: 3 } } } }
     expect(parseExport(JSON.stringify(old))?.progress.done[NEW]).toEqual({ at: 3 })
     const fresh = buildExport({ ...empty, done: { [OLD]: { at: 3 } } } as never, DEFAULT_SETTINGS)
-    expect(fresh.version).toBe(2)
+    expect(fresh.version).toBe(3)
     expect(parseExport(JSON.stringify(fresh))?.progress.done[NEW]).toBeUndefined()
   })
 })

@@ -1264,5 +1264,175 @@
         "zhHant": "副詞形放在動詞前面：「{早|はや}く{起|お}きる」「{静|しず}かに{話|はな}す」。接「なる」則表示『變得…』：「{大|おお}きくなる」「{元気|げんき}になる」。"
       }
     ]
-  }
+  },
+  "lessons": [
+    {
+      "id": "groups",
+      "title": {
+        "en": "Verb groups",
+        "zhHant": "動詞的分類"
+      },
+      "rule": {
+        "en": "Every verb belongs to one of three groups, and its group decides how it conjugates. Look at the last kana of the dictionary form.",
+        "zhHant": "每個動詞都屬於三類之一，類別決定它怎麼變化。判斷時看辭書形的最後一個假名。"
+      },
+      "table": {
+        "g1": {
+          "en": "Ends in an う-column kana other than る (く, む, す …), or in る after an あ-, う- or お-column kana. Watch out: a few verbs with an い- or え-column kana before る are Group 1 too, such as {帰|かえ}る (go home), {入|はい}る (enter), {走|はし}る (run), {知|し}る (know) and {切|き}る (cut): {帰|かえ}ります, not {帰|かえ}ます.",
+          "zhHant": "以「る」以外的「う」段假名結尾（「く、む、す」等），或「る」前面是「あ」段、「う」段、「お」段假名。注意：少數「る」前面是「い」段或「え」段假名的動詞也屬於第Ⅰ類，例如「{帰|かえ}る」（回家）、「{入|はい}る」（進入）、「{走|はし}る」（跑）、「{知|し}る」（知道）、「{切|き}る」（切）：要說「{帰|かえ}ります」，不是「{帰|かえ}ます」。"
+        },
+        "g2": {
+          "en": "Ends in る after an い-column or え-column kana.",
+          "zhHant": "以「る」結尾，而且「る」前面是「い」段或「え」段假名。"
+        },
+        "g3": {
+          "en": "Only two verbs: する (also noun + する) and {来|く}る.",
+          "zhHant": "只有兩個：「する」（包括「名詞＋する」）和「{来|く}る」。"
+        }
+      }
+    },
+    {
+      "id": "masu",
+      "title": {
+        "en": "ます-form: ます, ません, ました, ませんでした",
+        "zhHant": "「ます」形：「ます、ません、ました、ませんでした」"
+      },
+      "rule": {
+        "en": "Make the ます-stem, then add ます (do), ません (do not), ました (did) or ませんでした (did not).",
+        "zhHant": "先做出「ます」形的語幹，再加「ます」（做）、「ません」（不做）、「ました」（做了）或「ませんでした」（沒做）。"
+      }
+    },
+    {
+      "id": "adj",
+      "title": {
+        "en": "Adjectives: present, negative and past",
+        "zhHant": "形容詞：現在、否定、過去"
+      },
+      "rule": {
+        "en": "An い-adjective changes its final い; a な-adjective stays as it is and takes だ, じゃない, だった or じゃなかった. Add です to any of them to be polite.",
+        "zhHant": "「い」形容詞改變最後的「い」；「な」形容詞本身不變，後面接「だ、じゃない、だった、じゃなかった」。任何一種後面加「です」就是禮貌體。"
+      }
+    },
+    {
+      "id": "te",
+      "title": {
+        "en": "て-form",
+        "zhHant": "「て」形"
+      },
+      "rule": {
+        "en": "Group 1 verbs change their last kana by sound (って, んで, いて, いで, して); Group 2 verbs drop る and add て; する → して, {来|く}る → {来|き}て.",
+        "zhHant": "第Ⅰ類動詞依最後一個假名的發音變化（「って、んで、いて、いで、して」）；第Ⅱ類動詞去掉「る」加「て」；「する → して」、「{来|く}る → {来|き}て」。"
+      }
+    },
+    {
+      "id": "nai",
+      "title": {
+        "en": "ない-form",
+        "zhHant": "「ない」形"
+      },
+      "rule": {
+        "en": "Group 1 verbs move their last kana to the あ-column and add ない (う becomes わ); Group 2 verbs drop る and add ない; する → しない, {来|く}る → {来|こ}ない.",
+        "zhHant": "第Ⅰ類動詞把最後一個假名改成「あ」段再加「ない」（「う」改成「わ」）；第Ⅱ類動詞去掉「る」加「ない」；「する → しない」、「{来|く}る → {来|こ}ない」。"
+      }
+    },
+    {
+      "id": "dict",
+      "title": {
+        "en": "Dictionary form",
+        "zhHant": "辭書形"
+      },
+      "rule": {
+        "en": "The plain present form, the one dictionaries list. From the ます-form: Group 1 moves the kana before ます to the う-column; Group 2 swaps ます for る; します → する, {来|き}ます → {来|く}る.",
+        "zhHant": "普通體的現在形，也就是字典裡的形態。從「ます」形還原：第Ⅰ類把「ます」前的假名改成「う」段；第Ⅱ類把「ます」換成「る」；「します → する」、「{来|き}ます → {来|く}る」。"
+      }
+    },
+    {
+      "id": "ta",
+      "title": {
+        "en": "た-form and なかった",
+        "zhHant": "「た」形與「なかった」"
+      },
+      "rule": {
+        "en": "The plain past: make the て-form and change て / で to た / だ. The plain past negative: change the ない of the ない-form to なかった.",
+        "zhHant": "普通體的過去形：先做出「て」形，再把「て／で」改成「た／だ」。普通體的過去否定：把「ない」形的「ない」改成「なかった」。"
+      }
+    },
+    {
+      "id": "potential",
+      "title": {
+        "en": "Potential form",
+        "zhHant": "可能形"
+      },
+      "rule": {
+        "en": "\"Can do\": Group 1 verbs move their last kana to the え-column and add る; Group 2 verbs drop る and add られる; する → できる, {来|く}る → {来|こ}られる.",
+        "zhHant": "表示『能夠』：第Ⅰ類動詞把最後一個假名改成「え」段再加「る」；第Ⅱ類動詞去掉「る」加「られる」；「する → できる」、「{来|く}る → {来|こ}られる」。"
+      }
+    },
+    {
+      "id": "volitional",
+      "title": {
+        "en": "Volitional form",
+        "zhHant": "意向形"
+      },
+      "rule": {
+        "en": "\"Let's\" or \"I'll\": Group 1 verbs move their last kana to the お-column and add う; Group 2 verbs drop る and add よう; する → しよう, {来|く}る → {来|こ}よう.",
+        "zhHant": "表示『一起……吧』或『我要……』：第Ⅰ類動詞把最後一個假名改成「お」段再加「う」；第Ⅱ類動詞去掉「る」加「よう」；「する → しよう」、「{来|く}る → {来|こ}よう」。"
+      }
+    },
+    {
+      "id": "ba",
+      "title": {
+        "en": "ば-form (and たら)",
+        "zhHant": "「ば」形（與「たら」）"
+      },
+      "rule": {
+        "en": "\"If\": Group 1 verbs move their last kana to the え-column and add ば; Group 2 verbs drop る and add れば; する → すれば, {来|く}る → {来|く}れば. 〜たら is the た-form plus ら.",
+        "zhHant": "表示『如果』：第Ⅰ類動詞把最後一個假名改成「え」段再加「ば」；第Ⅱ類動詞去掉「る」加「れば」；「する → すれば」、「{来|く}る → {来|く}れば」。「〜たら」是「た」形加「ら」。"
+      }
+    },
+    {
+      "id": "imperative",
+      "title": {
+        "en": "Imperative and prohibitive forms",
+        "zhHant": "命令形與禁止形"
+      },
+      "rule": {
+        "en": "Orders: Group 1 verbs move their last kana to the え-column; Group 2 verbs drop る and add ろ; する → しろ, {来|く}る → {来|こ}い. \"Don't\": the dictionary form plus な.",
+        "zhHant": "命令：第Ⅰ類動詞把最後一個假名改成「え」段；第Ⅱ類動詞去掉「る」加「ろ」；「する → しろ」、「{来|く}る → {来|こ}い」。禁止：辭書形加「な」。"
+      }
+    },
+    {
+      "id": "passive",
+      "title": {
+        "en": "Passive form",
+        "zhHant": "被動形"
+      },
+      "rule": {
+        "en": "\"Is done (by someone)\": Group 1 verbs move their last kana to the あ-column and add れる (う becomes わ); Group 2 verbs drop る and add られる; する → される, {来|く}る → {来|こ}られる.",
+        "zhHant": "表示『被（某人）……』：第Ⅰ類動詞把最後一個假名改成「あ」段再加「れる」（「う」改成「わ」）；第Ⅱ類動詞去掉「る」加「られる」；「する → される」、「{来|く}る → {来|こ}られる」。"
+      }
+    },
+    {
+      "id": "causative",
+      "title": {
+        "en": "Causative form",
+        "zhHant": "使役形"
+      },
+      "rule": {
+        "en": "\"Make or let someone do\": Group 1 verbs move their last kana to the あ-column and add せる (う becomes わ); Group 2 verbs drop る and add させる; する → させる, {来|く}る → {来|こ}させる.",
+        "zhHant": "表示『讓／叫某人做』：第Ⅰ類動詞把最後一個假名改成「あ」段再加「せる」（「う」改成「わ」）；第Ⅱ類動詞去掉「る」加「させる」；「する → させる」、「{来|く}る → {来|こ}させる」。"
+      }
+    },
+    {
+      "id": "causativePassive",
+      "title": {
+        "en": "Causative-passive form",
+        "zhHant": "使役被動形"
+      },
+      "rule": {
+        "en": "\"Be made to do\": Group 1 verbs move their last kana to the あ-column and add される (verbs in す take させられる); Group 2 verbs drop る and add させられる; する → させられる, {来|く}る → {来|こ}させられる.",
+        "zhHant": "表示『被迫做』：第Ⅰ類動詞把最後一個假名改成「あ」段再加「される」（「す」結尾的動詞用「させられる」）；第Ⅱ類動詞去掉「る」加「させられる」；「する → させられる」、「{来|く}る → {来|こ}させられる」。"
+      }
+    }
+  ]
 }

@@ -152,3 +152,22 @@ Status per level (updated as each level is deployed):
 - N1: cleared (the last 246 questions; 16 extra words; N1 reading uses passage glossaries and listening uses item glosses; strict for grammar, topics and checkpoint). The baseline file is now empty. Pushed as f170b1e and deployed. Live tests: 65 of 65 passed.
 
 Known issue found during this work, since fixed: `npm run data:check -- grammar` failed on N4 grammar lessons 01 and 02 and N1 lesson 13, because `outline.json` still had three pattern spellings the content review had changed. The outline now has the reviewed spellings (BUGS.md T-10).
+
+## Full path coverage (every level's path covers the whole level)
+
+Audit before this work: every path already had every vocabulary, grammar and kanji lesson, topic, reading and listening set, the guide, the checkpoint and the mock exam, each once. Missing: review steps, conjugation as real lessons (one drill step per level), and the order (the mock came before the checkpoint). Step counts before: N5 90, N4 94, N3 188, N2 167, N1 300.
+
+What was built:
+- **`npm run coverage:path`** (scripts/coverage-path.ts, scripts/lib/pathCoverage.ts): per level, content the path does not reach, reaches twice, or that does not exist, plus the order rules. `npm run validate` fails on the same problems. Levels converted so far are in `PATH_V2`; they must have the conjugation lessons, a review every 8–10 steps (each covering at least 3 steps, at least one quizzable), each conjugation lesson before the grammar lesson that first uses its forms (`LESSON_BEFORE_GRAMMAR`), and the checkpoint then the mock exam as the last two steps.
+- **Conjugation lessons** (`/level/:level/conjugation/:lesson`, src/pages/ConjLesson.tsx, src/lib/conjLessons.ts, the `lessons` of content/conjugation/reference.json): a one-line rule, a table for the three groups (sound changes for て / た), examples with taught words only, and a 12-question drill that mixes typing the form, choosing it, spotting the wrong change and the odd one out (the groups lesson: which group, odd one out). Distractors are only forms taught by then. 80% finishes the step; Skip works on the path and per question; the page links to /conjugation. `?seed=` gives the same questions again. N5: groups, ます (ません, ました, ませんでした), adjectives, て, ない, dictionary form, た and なかった. N4: potential, volitional, ば (and たら), imperative and prohibitive, passive, causative, causative-passive. N3–N1 keep the one drill step of all forms.
+- **Review steps** (`/level/:level/review/:n/:seed`, src/pages/PathReview.tsx): a custom quiz (Practice, mixed, every question type, 10–15 questions) on the steps since the previous review; 80% finishes the step. The seed is in the address, so a reload resumes the same questions. Reviews are placed by `npm run data:reviews -- <level>` (scripts/path-reviews.ts), which is idempotent.
+- **Level progress on Home = path progress** ("x / y steps · z%").
+- **Saved progress** (store and backup version 3): a finished or skipped old conjugation step finishes or skips each lesson that replaced it; reviews before the furthest step a learner had reached (not counting the new lessons) are marked done the first time the path is opened; a new or empty save gets nothing carried over.
+- Fixed on the way: the lesson word list compared level ranks the wrong way round (an N4 lesson would have had no N5 words); a new `?seed=` on the drill address kept the old run.
+
+Decisions:
+- The verb-groups lesson comes after vocabulary 6 (20 verbs taught), before grammar 3 needs ます / ません. The Group 1 look-alikes (帰る, 入る, 走る, 知る, 切る) are named in the lesson's table although the words themselves come later (帰る and 入る in vocabulary 10); the drills use them once taught. The lesson rules also mention する and 来る before 来る is taught as a word.
+- Reviews never sit in the exam stage; the last one comes right before it when at least three steps are left.
+
+Status per level:
+- N5: 107 steps (was 90): 7 conjugation lessons replace the drill step, 11 reviews, checkpoint then mock exam last.

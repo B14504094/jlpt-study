@@ -3,7 +3,22 @@ import { Link, useParams, useSearchParams } from 'react-router'
 import { parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
-import { finishedSkips, nextStep, pathStepKey, pathTotals, skipKey, skippedSteps, stepLink, stepState, type PathInput } from '../lib/path.ts'
+import { conjReference } from '../data/conjugation.ts'
+import { CARRY_REVIEWS_KEY } from '../data/movedIds.ts'
+import {
+  doneKey,
+  finishedSkips,
+  nextStep,
+  pathStepKey,
+  pathTotals,
+  reviewCovers,
+  reviewsToCarry,
+  skipKey,
+  skippedSteps,
+  stepLink,
+  stepState,
+  type PathInput,
+} from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc } from '../components/Loc.tsx'
@@ -17,7 +32,7 @@ export function usePathInput(data: LevelOutline): PathInput {
   const done = useProgress((s) => s.done)
   const passed = useProgress((s) => s.checkpoints[data.level]?.passed ?? false)
   const skipped = useProgress((s) => s.skipped)
-  return useMemo(
+  const input = useMemo(
     () => ({
       level: data.level,
       vocab: data.vocab,
@@ -32,6 +47,24 @@ export function usePathInput(data: LevelOutline): PathInput {
     }),
     [data, cards, done, passed, skipped],
   )
+  useCarryReviews(data, input)
+  return input
+}
+
+/**
+ * Saves made before the review steps existed (data/movedIds.ts) carry a marker per level: the first time that
+ * level's path is shown, the reviews before the learner's furthest step count as done, and the marker goes.
+ */
+function useCarryReviews(data: LevelOutline, input: PathInput) {
+  const pending = useProgress((s) => CARRY_REVIEWS_KEY(data.level) in s.done)
+  const settle = useProgress((s) => s.settleSteps)
+  useEffect(() => {
+    if (!pending || !data.path) return
+    settle(
+      reviewsToCarry(data.path, input).map((n) => doneKey.review(data.level, n)),
+      [CARRY_REVIEWS_KEY(data.level)],
+    )
+  }, [pending, data, input, settle])
 }
 
 /** A skipped step the learner has since finished for real loses its skip (and its "Skipped" label for good). */
@@ -41,6 +74,13 @@ function useForgetFinishedSkips(path: PathFile, input: PathInput) {
   useEffect(() => {
     if (stale) unskip(...stale.split('\n'))
   }, [stale, unskip])
+}
+
+/** "Review · 9 steps" above a review step's title. */
+function ReviewSpan({ data, n }: { data: LevelOutline; n: number }) {
+  const t = useT()
+  const covers = data.path ? reviewCovers(data.path, n).length : 0
+  return <span>{t('path.reviewCovers', { n: covers })}</span>
 }
 
 /** "Skip" / "Unskip" on a step that is not finished for real. */
@@ -105,6 +145,12 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
     case 'reading':
     case 'listening':
       return <>{t(`path.${step.kind}`, { format: t(`${step.kind}.format.${step.format}` as Key) })}</>
+    case 'conjugation': {
+      const lesson = step.lesson && conjReference.lessons.find((l) => l.id === step.lesson)
+      return lesson ? <Loc text={lesson.title} /> : <>{t('path.conjugation')}</>
+    }
+    case 'review':
+      return <>{t('path.review', { n: step.n })}</>
     default:
       return <>{t(`path.${step.kind}` as Key, { level: data.level })}</>
   }
@@ -140,10 +186,11 @@ function StepRow({ step, data, input, current }: { step: PathStep; data: LevelOu
           ) : null}
         </span>
         <div className="min-w-0 flex-1">
-          {(p.skipped || step.kind === 'topic') && (
+          {(p.skipped || step.kind === 'topic' || (step.kind === 'conjugation' && step.lesson) || step.kind === 'review') && (
             <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium text-slate-600 dark:text-slate-400">
               {p.skipped && <SkippedLabel />}
-              {step.kind === 'topic' && <span>{t('path.kind.topic')}</span>}
+              {(step.kind === 'topic' || step.kind === 'conjugation') && <span>{t(`path.kind.${step.kind}`)}</span>}
+              {step.kind === 'review' && <ReviewSpan data={data} n={step.n} />}
             </div>
           )}
           <div id={titleId} className="truncate font-semibold">
@@ -404,5 +451,25 @@ function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
         </Link>
       </div>
     </Card>
+  )
+}
+
+/** A level's progress as its study path's: steps done of all steps, as a bar and a percentage. */
+export function LevelPathProgress({ level }: { level: Level }) {
+  const state = useOutline(level)
+  if (state.status !== 'ready' || !state.data.path) return <div className="mt-3 h-[1.875rem]" aria-hidden="true" />
+  return <LevelPathBar data={state.data} path={state.data.path} />
+}
+
+function LevelPathBar({ data, path }: { data: LevelOutline; path: PathFile }) {
+  const t = useT()
+  const input = usePathInput(data)
+  const { done, total } = pathTotals(path, input)
+  const pct = total ? Math.round((done / total) * 100) : 0
+  return (
+    <div className="mt-3" data-testid={`level-progress-${data.level}`} data-done={done} data-total={total}>
+      <ProgressBar value={done} max={total} />
+      <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('home.pathProgress', { n: done, m: total, pct })}</p>
+    </div>
   )
 }

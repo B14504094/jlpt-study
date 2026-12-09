@@ -9,7 +9,7 @@ import { mulberry32, shuffle } from '../lib/rng.ts'
 import { listeningView } from '../lib/reading.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import type { Grade } from '../lib/srs.ts'
-import type { MatchQuestion, McQuestion, OrderQuestion, TypeQuestion } from '../lib/types.ts'
+import { ENDING_JA, type MatchQuestion, type McQuestion, type OrderQuestion, type PoliteEnding, type TypeQuestion } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
 import { LangText, Loc, TxtView } from './Loc.tsx'
 import { ListeningPlayer } from './listening.tsx'
@@ -102,7 +102,9 @@ export function Instruction({ children }: { children: string }) {
 }
 
 /** "Choose the て形 (te-form)": the instruction of a conjugation question. */
-function formInstruction(t: T, key: 'q.conj' | 'q.conjType', form: ConjForm): string {
+function formInstruction(t: T, key: 'q.conj' | 'q.conjType' | 'q.conjSpot', form: ConjForm, ending?: PoliteEnding): string {
+  // The ます-form lesson asks for one polite ending: "the 〜ません (polite negative)".
+  if (ending) return t(key, { form: `〜${ENDING_JA[ending]}`, name: t(`conj.ending.${ending}`) })
   return t(key, { form: FORM_JA[form], name: t(`conj.form.${form}` as Key) })
 }
 
@@ -162,7 +164,11 @@ export function McView({
   const bigPrompt = huge || BIG_PROMPT.has(q.variant)
   return (
     <div>
-      <Instruction>{q.variant === 'conj' && q.form ? formInstruction(t, 'q.conj', q.form) : t(`q.${q.variant}` as Key)}</Instruction>
+      <Instruction>
+        {(q.variant === 'conj' || q.variant === 'conjSpot') && q.form
+          ? formInstruction(t, q.variant === 'conj' ? 'q.conj' : 'q.conjSpot', q.form, q.ending)
+          : t(`q.${q.variant}` as Key)}
+      </Instruction>
       {q.passage && <PassageBlock key={q.passage.id} passage={q.passage} translation={revealed} />}
       {q.clip && <ListeningPlayer clip={q.clip} options={spokenTexts} transcript={transcript} />}
       {q.ask && <Loc text={q.ask} block className="mb-3 text-lg font-semibold leading-relaxed" />}
@@ -329,7 +335,7 @@ export function TypeView({
       }
     }
   }, [q.qid, romajiInput])
-  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form) : t(romajiInput ? 'q.kanaType' : 'q.type')
+  const instruction = q.form ? formInstruction(t, 'q.conjType', q.form, q.ending) : t(romajiInput ? 'q.kanaType' : 'q.type')
   return (
     <form
       onSubmit={(e) => {

@@ -1,0 +1,153 @@
+import { expect, test, type Page } from '@playwright/test'
+
+// The N5 path: conjugation lessons (lesson page, drill with Skip, 80% finishes the step), review steps
+// (a quiz on the steps since the last review), and the Home level card showing the path progress.
+const start = (page: Page, lang: 'en' | 'zh-Hant' = 'en') =>
+  page.addInitScript((lang) => {
+    if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang }, version: 1 }))
+  }, lang)
+
+/** What a question asks, to recognise it on the second run of the same seed. */
+const fingerprint = (page: Page) => page.getByTestId('question').innerText()
+
+/**
+ * Answer the session on the screen. With `known`, answer each question from it; otherwise answer the first
+ * option (or a wrong word) and note the right answer from the feedback. Returns the answers.
+ */
+async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<string, string>> {
+  const learned = new Map<string, string>()
+  const end = page.getByTestId('session-summary').or(page.getByTestId('quiz-results'))
+  for (let i = 0; i < 40; i++) {
+    const question = page.getByTestId('question')
+    await expect(question.or(end)).toBeVisible()
+    if (await end.isVisible()) return learned
+    const key = await fingerprint(page)
+    const right = known?.get(key)
+    if ((await question.getAttribute('data-kind')) === 'type') {
+      await page.getByTestId('reading-input').fill(right ?? 'ああ')
+      await page.getByTestId('reading-input').press('Enter')
+      await expect(page.getByTestId('feedback')).toBeVisible()
+      learned.set(key, (await page.getByTestId('type-answer').getAttribute('data-reading'))!)
+    } else {
+      const options = page.locator('button[data-testid^="option-"]')
+      await expect(options.first()).toBeVisible()
+      await page.getByTestId(right ?? 'option-0').click()
+      await expect(page.getByTestId('feedback')).toBeVisible()
+      learned.set(key, (await page.locator('button[data-testid^="option-"][data-correct="true"]').getAttribute('data-testid'))!)
+    }
+    if (right) await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'true')
+    await page.getByTestId('next').click()
+  }
+  throw new Error('the session did not end')
+}
+
+test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80% finishes the step', async ({ page }) => {
+  await start(page)
+  await page.goto('./#/path/N5')
+  const step = page.getByTestId('step-conjugation:te')
+  await expect(step).toContainText('て-form')
+  await expect(step).toHaveAttribute('data-complete', 'false')
+  await step.click()
+
+  await expect(page).toHaveURL(/#\/level\/N5\/conjugation\/te$/)
+  await expect(page.getByTestId('lesson-rule')).toContainText('Group 1')
+  await expect(page.getByTestId('lesson-table')).toContainText('Group 3')
+  await expect(page.getByTestId('sound-table')).toContainText('んで')
+  await expect(page.getByTestId('lesson-examples').locator('li')).toHaveCount(4)
+  await expect(page.getByTestId('lesson-reference')).toHaveAttribute('href', '#/conjugation')
+
+  // Skip a question, and fail the drill: the step stays open.
+  await page.getByTestId('lesson-start').click()
+  await expect(page.getByTestId('question')).toBeVisible()
+  await page.getByTestId('skip').click()
+  await answerAll(page)
+  await expect(page.getByTestId('session-summary')).toBeVisible()
+
+  // The same questions again (same seed): first note the answers, then pass.
+  await page.goto('./#/level/N5/conjugation/te/drill?seed=4242')
+  const answers = await answerAll(page)
+  await page.goto('./#/level/N5')
+  await page.goto('./#/level/N5/conjugation/te/drill?seed=4242')
+  await answerAll(page, answers)
+  await expect(page.getByTestId('session-summary')).toContainText('100%')
+
+  await page.goto('./#/level/N5/conjugation/te')
+  await expect(page.getByTestId('lesson-passed')).toBeVisible()
+  await page.goto('./#/path/N5')
+  await expect(page.getByTestId('step-conjugation:te')).toHaveAttribute('data-complete', 'true')
+  // The free drill of all forms is still there.
+  await expect(page.getByTestId('step-conjugation')).toHaveCount(0)
+})
+
+test('the verb-groups lesson marks the Group 1 verbs that look like Group 2', async ({ page }) => {
+  await start(page, 'zh-Hant')
+  await page.goto('./#/level/N5/conjugation/groups')
+  await expect(page.getByTestId('lesson-table')).toContainText('第Ⅰ類')
+  // The look-alikes are named in the lesson, before the words themselves are taught.
+  for (const k of ['帰', '入', '走', '知']) await expect(page.getByTestId('lesson-table')).toContainText(k)
+  await page.getByTestId('lesson-start').click()
+  const question = page.getByTestId('question')
+  await expect(question).toBeVisible()
+  await expect(question).toContainText(/哪一類|不同類/)
+})
+
+test('a review step quizzes the steps since the last review; passing it finishes the step', async ({ page }) => {
+  await start(page)
+  await page.goto('./#/path/N5')
+  const review = page.getByTestId('step-review:2')
+  await expect(review).toContainText('Review 2')
+  await review.click()
+  await expect(page).toHaveURL(/#\/level\/N5\/review\/2\/\d+$/)
+  const url = page.url()
+  await expect(page.getByTestId('review-covers')).toContainText('Vocabulary 6')
+  await expect(page.getByTestId('review-covers')).toContainText('Verb groups')
+  await page.getByTestId('quiz-begin').click()
+  const answers = await answerAll(page)
+  await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'false')
+
+  // A reload of the same address gives the same questions.
+  await page.goto(url)
+  await page.reload()
+  await page.getByTestId('quiz-begin').click()
+  await answerAll(page, answers)
+  await expect(page.getByTestId('review-verdict')).toHaveAttribute('data-passed', 'true')
+  // Not one of the learner's own quizzes.
+  await expect(page.getByTestId('share')).toHaveCount(0)
+  await page.getByTestId('quiz-leave').click()
+  await expect(page).toHaveURL(/#\/path\/N5/)
+  await expect(page.getByTestId('step-review:2')).toHaveAttribute('data-complete', 'true')
+
+  // The level card on Home shows the path progress.
+  await page.goto('./#/')
+  const card = page.getByTestId('level-progress-N5')
+  await expect(card).toHaveAttribute('data-done', '1')
+  await expect(card).toHaveAttribute('data-total', '107')
+  await expect(card).toContainText('1 / 107')
+})
+
+test('a save from before the lessons keeps its conjugation step and gets the reviews it had passed', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (localStorage.getItem('jlpt.progress.v1')) return
+    const skipped: Record<string, number> = {}
+    for (const k of ['kana', 'topic:pronunciation', 'topic:sentence-basics', 'guide', 'vocab:37', 'vocab:1', 'vocab:2', 'vocab:3', 'vocab:4', 'vocab:5', 'grammar:1'])
+      skipped[`N5:${k}`] = 1
+    localStorage.setItem('jlpt.progress.v1', JSON.stringify({ version: 2, state: { done: { 'conj:N5': { at: 1, score: 90 } }, skipped } }))
+    localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
+  })
+  await page.goto('./#/path/N5')
+  for (const l of ['groups', 'masu', 'adj', 'te', 'nai', 'dict', 'ta']) await expect(page.getByTestId(`step-conjugation:${l}`)).toHaveAttribute('data-complete', 'true')
+  // Review 1 came before the furthest step reached, review 2 after it.
+  await expect(page.getByTestId('step-review:1')).toHaveAttribute('data-complete', 'true')
+  await expect(page.getByTestId('step-review:2')).toHaveAttribute('data-complete', 'false')
+})
+
+test('phone, dark: the lesson page fits the screen', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 })
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await start(page)
+  for (const l of ['groups', 'masu', 'adj', 'te', 'ta']) {
+    await page.goto(`./#/level/N5/conjugation/${l}`)
+    await expect(page.getByTestId('conj-lesson')).toBeVisible()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), l).toBeLessThanOrEqual(375)
+  }
+})

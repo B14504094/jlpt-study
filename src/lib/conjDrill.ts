@@ -194,7 +194,7 @@ function withEnding(base: Written, form: ConjForm, group: ConjGroup, ending: str
 }
 
 /** Mistakes learners actually make: the wrong group's rule, the wrong sound change, a doubled ending. */
-function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[] {
+export function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[] {
   const out: (Written | null | undefined)[] = []
   const last = c.word.slice(-1)
   if (c.group === 1) {
@@ -255,11 +255,12 @@ function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[
 }
 
 /** 来る is written the same in every form, so its choices are shown in kana. */
-function inKana(c: Conjugable): boolean {
+export function inKana(c: Conjugable): boolean {
   return c.group === 3 && c.reading.endsWith('くる')
 }
 
-function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng): Written[] {
+/** `allowed`: the forms the learner has been taught; other real forms of the word are offered only from these. */
+function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng, allowed?: ReadonlySet<ConjForm>): Written[] {
   const kana = inKana(c)
   const show = (w: Written): Written => (kana ? { word: w.reading, reading: w.reading } : w)
   const taken = [answer, ...answer.alt].map(show)
@@ -281,7 +282,7 @@ function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng
   const sameStage = (f: ConjForm) => !basic || (isVerbForm(f) && VERB_FORM_LEVEL[f] === 'N5')
   // 未然形 + れる (行かれる) is an older potential of Group 1 verbs: the passive is not a wrong choice there.
   const notPassive = (f: ConjForm) => !(form === 'potential' && c.group === 1 && f === 'passive')
-  const others = shuffle(forms.filter((f) => f !== form && sameStage(f) && notPassive(f)), rng)
+  const others = shuffle(forms.filter((f) => f !== form && sameStage(f) && notPassive(f) && (!allowed || allowed.has(f))), rng)
     .map((f) => conjugate(c.word, c.reading, c.group, f))
     .filter((w): w is Conjugated => !!w)
   const wrong = wrongForms(c, form, answer)
@@ -296,7 +297,7 @@ function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng
 // ---------- questions ----------
 
 let counter = 0
-const qid = (prefix: string) => `${prefix}-${++counter}`
+export const qid = (prefix: string) => `${prefix}-${++counter}`
 
 /** Type the form in kana (romaji is converted as it is typed). */
 export function conjTypeQuestion(v: VocabItem, c: Conjugable, form: ConjForm): TypeQuestion | undefined {
@@ -324,15 +325,15 @@ export function conjTypeQuestion(v: VocabItem, c: Conjugable, form: ConjForm): T
 }
 
 /** The meaning, shown under the prompt: kana-only verbs (いる / 要る) are told apart by it. */
-function meaningHint(v: VocabItem): Localized {
+export function meaningHint(v: VocabItem): Localized {
   return { en: v.meanings.en.join('; '), zhHant: v.meanings.zhHant.join('；') }
 }
 
 /** Choose the form among four; the wrong choices are typical learner mistakes and other forms of the same word. */
-export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng: Rng): McQuestion | undefined {
+export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng: Rng, allowed?: ReadonlySet<ConjForm>): McQuestion | undefined {
   const answer = drillAnswer(c, form)
   if (!answer) return undefined
-  const wrong = distractors(c, form, answer, rng)
+  const wrong = distractors(c, form, answer, rng, allowed)
   if (wrong.length < 3) return undefined
   const right: Written = inKana(c) ? { word: answer.reading, reading: answer.reading } : answer
   const options = shuffle([right, ...wrong.slice(0, 3)], rng)

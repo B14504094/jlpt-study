@@ -21,6 +21,11 @@ export interface Mark {
 /** A piece of text in a question: Japanese (furigana markup) or localized. */
 export type Txt = { t: 'ja'; furi: string; mark?: Mark } | { t: 'loc'; text: Localized }
 
+/** The polite endings the ます-form lesson drills besides ます itself. */
+export const POLITE_ENDINGS = ['masen', 'mashita', 'masendeshita'] as const
+export type PoliteEnding = (typeof POLITE_ENDINGS)[number]
+export const ENDING_JA: Record<PoliteEnding, string> = { masen: 'ません', mashita: 'ました', masendeshita: 'ませんでした' }
+
 export const ja = (furi: string, mark?: Mark): Txt => ({ t: 'ja', furi, mark })
 export const loc = (text: Localized): Txt => ({ t: 'loc', text })
 
@@ -56,6 +61,10 @@ export type McVariant =
   | 'reading'
   | 'conj'
   | 'conjGroup'
+  /** four conjugations of different words: which one is wrong? */
+  | 'conjSpot'
+  /** four words: which one is in a different group (or adjective type)? */
+  | 'conjOdd'
   /** kana → romaji, romaji → kana, heard kana → kana */
   | 'kanaRead'
   | 'kanaPick'
@@ -98,6 +107,8 @@ export interface McQuestion extends QBase {
   explain?: Localized
   /** Conjugation questions: the form asked for. */
   form?: ConjForm
+  /** … and, for the ます-form, which polite ending (ません, ました, ませんでした; none: ます). */
+  ending?: PoliteEnding
   /** Reading passage shown above the question. */
   passage?: PassageView
   /** Listening item played above the question. */
@@ -141,6 +152,8 @@ export interface TypeQuestion extends QBase {
   accept?: string[]
   /** Conjugation questions: the form to produce … */
   form?: ConjForm
+  /** … with this polite ending (the ます-form lesson) … */
+  ending?: PoliteEnding
   /** … the full answer in furigana markup … */
   answer?: string
   /** … and the rule, shown after answering. */

@@ -14,6 +14,7 @@
     "validate": "tsx scripts/validate.ts",
     "audit:taught": "tsx scripts/audit-taught.ts",
     "coverage": "tsx scripts/coverage.ts",
+    "coverage:path": "tsx scripts/coverage-path.ts",
     "check": "npm run validate && npm run coverage && npm test && npm run build",
     "e2e": "playwright test",
     "data:import": "tsx scripts/import-vocab.ts",
@@ -26,6 +27,7 @@
     "data:kanji": "tsx scripts/import-kanji.ts",
     "data:strokes": "tsx scripts/import-strokes.ts",
     "data:path": "tsx scripts/make-path.ts",
+    "data:reviews": "tsx scripts/path-reviews.ts",
     "data:wordform": "tsx scripts/make-word-formation.ts"
   },
   "dependencies": {

@@ -96,3 +96,40 @@ export function migrateSplitSteps<T extends StepKeyed>(state: T): T {
   if (!isRecord(state)) return state
   return { ...state, done: copySplit(state.done, SPLIT_STEPS), skipped: copySplit(state.skipped, SPLIT_SKIPS) } as T
 }
+
+/**
+ * Version 3: the one conjugation step of N5 and of N4 became seven lessons each, and every path got review
+ * steps. A drill that finished (or skipped) the old step finishes (or skips) each lesson that replaced it.
+ */
+const LESSONS_V3: Readonly<Record<'N5' | 'N4', readonly string[]>> = {
+  N5: ['groups', 'masu', 'adj', 'te', 'nai', 'dict', 'ta'],
+  N4: ['potential', 'volitional', 'ba', 'imperative', 'passive', 'causative', 'causativePassive'],
+}
+export const SPLIT_STEPS_V3: Readonly<Record<string, readonly string[]>> = Object.fromEntries(
+  Object.entries(LESSONS_V3).map(([level, ids]) => [`conj:${level}`, ids.map((id) => `conj:${level}:${id}`)]),
+)
+export const SPLIT_SKIPS_V3: Readonly<Record<string, readonly string[]>> = Object.fromEntries(
+  Object.entries(LESSONS_V3).map(([level, ids]) => [`${level}:conjugation`, ids.map((id) => `${level}:conjugation:${id}`)]),
+)
+/** Levels whose reviews are carried over (lib/path.ts reviewsToCarry) the next time their path is opened. */
+export const CARRY_REVIEWS_KEY = (level: string) => `carry-reviews:${level}`
+const LEVEL_IDS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
+
+/** Run once on saves and backups made before version 3. */
+export function migrateConjLessons<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const done = copySplit(state.done, SPLIT_STEPS_V3)
+  // Reviews before the learner's furthest step are carried over (Path.tsx useCarryReviews); a save with
+  // nothing done or skipped has nothing to carry.
+  const active = [state.done, state.skipped].some((m) => isRecord(m) && Object.keys(m).length > 0)
+  const pending = active ? Object.fromEntries(LEVEL_IDS.map((l) => [CARRY_REVIEWS_KEY(l), { at: 0 }])) : {}
+  return { ...state, done: isRecord(done) ? { ...done, ...pending } : pending, skipped: copySplit(state.skipped, SPLIT_SKIPS_V3) } as T
+}
+
+/** Every migration a save or backup of `version` still needs, in order. */
+export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
+  let out = state
+  if (version < 2) out = migrateSplitSteps(out)
+  if (version < 3) out = migrateConjLessons(out)
+  return out
+}

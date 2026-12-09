@@ -33,7 +33,7 @@ import {
   type VocabItem,
   type WordFormation,
 } from '../../src/data/schema.ts'
-import { pathStepKey } from '../../src/lib/path.ts'
+import { coverageProblems, pathCoverage, type PathNeeds } from './pathCoverage.ts'
 import { moras } from '../../src/lib/pitch.ts'
 import { clozeMark } from '../../src/lib/reading.ts'
 import { ITEM_SKILL } from '../../src/lib/mock.ts'
@@ -816,49 +816,11 @@ export function guideProblems(guide: Guide): string[] {
 
 // ---------- study path ----------
 
-export interface PathNeeds {
-  vocabLessons: number
-  grammarLessons: number
-  kanjiLessons: number
-  topics: readonly string[]
-  reading: readonly string[]
-  listening: readonly string[]
-  kana: boolean
-  /** Vocabulary lessons shown by name (content/vocab/pinned.json): studied first, numbered last. */
-  namedVocab?: readonly number[]
-}
+export type { PathNeeds } from './pathCoverage.ts'
 
-/** Every lesson and module of the level must be on the path exactly once. */
+/** Every lesson and module of the level must be on the path exactly once (scripts/lib/pathCoverage.ts). */
 export function pathProblems(path: PathFile, needs: PathNeeds): string[] {
-  const out: string[] = []
-  const keys = path.stages.flatMap((s) => s.steps.map(pathStepKey))
-  const count = (key: string) => keys.filter((k) => k === key).length
-  const expect = (key: string) => {
-    if (count(key) !== 1) out.push(`step ${key}: appears ${count(key)} times, expected once`)
-  }
-  for (let i = 1; i <= needs.vocabLessons; i++) expect(`vocab:${i}`)
-  for (let i = 1; i <= needs.grammarLessons; i++) expect(`grammar:${i}`)
-  for (let i = 1; i <= needs.kanjiLessons; i++) expect(`kanji:${i}`)
-  for (const t of needs.topics) expect(`topic:${t}`)
-  for (const f of needs.reading) expect(`reading:${f}`)
-  for (const f of needs.listening) expect(`listening:${f}`)
-  if (needs.kana) expect('kana')
-  for (const k of ['conjugation', 'guide', 'mock', 'checkpoint']) expect(k)
-  const known = new Set([
-    ...Array.from({ length: needs.vocabLessons }, (_, i) => `vocab:${i + 1}`),
-    ...Array.from({ length: needs.grammarLessons }, (_, i) => `grammar:${i + 1}`),
-    ...Array.from({ length: needs.kanjiLessons }, (_, i) => `kanji:${i + 1}`),
-    ...needs.topics.map((t) => `topic:${t}`),
-    ...needs.reading.map((f) => `reading:${f}`),
-    ...needs.listening.map((f) => `listening:${f}`),
-    ...(needs.kana ? ['kana'] : []),
-    'conjugation',
-    'guide',
-    'mock',
-    'checkpoint',
-  ])
-  for (const k of new Set(keys)) if (!known.has(k)) out.push(`step ${k}: nothing like that exists at ${path.level}`)
-  if (keys[keys.length - 1] !== 'checkpoint') out.push('the checkpoint must be the last step')
+  const out: string[] = coverageProblems(pathCoverage(path, needs), path.level)
   if (new Set(path.stages.map((s) => s.id)).size !== path.stages.length) out.push('duplicate stage id')
   out.push(...lessonOrderProblems(path, needs.namedVocab ?? []))
   for (const s of path.stages) {

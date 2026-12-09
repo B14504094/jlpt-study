@@ -16,6 +16,7 @@ import {
   buildQuiz,
   canonicalSources,
   conjFormsAt,
+  conjLessonIn,
   decodeQuiz,
   encodeQuiz,
   freezePersonal,
@@ -34,7 +35,7 @@ import {
   type SourceKind,
   type Tally,
 } from '../lib/customQuiz.ts'
-import { stepProgress, stepState, type PathInput } from '../lib/path.ts'
+import { PASS_SHARE, stepProgress, stepState, type PathInput } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
@@ -119,7 +120,8 @@ function levelSources(o: LevelOutline): Record<SourceKind, SourceItem[]> {
     grammar: o.grammarLessons.map((l) => item('grammar', l.lesson, { kind: 'grammar', lesson: l.lesson })),
     kanji: Array.from({ length: info.kanjiLessons }, (_, i) => item('kanji', i + 1, { kind: 'kanji', lesson: i + 1 })),
     topic: topicsAt(level).map((x) => item('topic', x.id, { kind: 'topic', topic: x.id as TopicId })),
-    conj: info.vocab > 0 ? conjFormsAt(level).map((f) => item('conj', f, { kind: 'conjugation' })) : [],
+    // A form's step is the level's lesson that teaches it, or the level's drill step.
+    conj: info.vocab > 0 ? conjFormsAt(level).map((f) => item('conj', f, { kind: 'conjugation', lesson: conjLessonIn(level, f, o.path) })) : [],
     reading: [
       ...readingFormats.map((f) => item('reading', f, { kind: 'reading', format: f })),
       ...(o.reading?.cloze.length ? [item('reading', 'cloze', { kind: 'reading', format: 'cloze' })] : []),
@@ -766,7 +768,19 @@ interface Run {
   key: number
 }
 
-function QuizRun({ shared, content }: { shared: NonNullable<ReturnType<typeof decodeQuiz>>; content: QuizContent }) {
+/** A study-path review run through the quiz: where it leaves to, how to start new questions, what passing does. */
+export interface ReviewRun {
+  title: ReactNode
+  /** The steps it covers, shown before it starts. */
+  about: ReactNode
+  exitTo: string
+  /** The same review with other questions. */
+  newPath: (seed: number) => string
+  /** Called with the score of a full run (not a retry of the wrong ones). */
+  onScore: (percent: number) => void
+}
+
+export function QuizRun({ shared, content, review }: { shared: NonNullable<ReturnType<typeof decodeQuiz>>; content: QuizContent; review?: ReviewRun }) {
   const t = useT()
   const location = useLocation()
   const labels = useSourceLabels()
@@ -778,7 +792,8 @@ function QuizRun({ shared, content }: { shared: NonNullable<ReturnType<typeof de
   const recentId = useRef<string | undefined>(undefined)
   const [run, setRun] = useState<Run | null>(null)
   const begin = () => {
-    recentId.current = addRecent(config, seed)
+    // A path review is not one of the learner's own quizzes: it stays out of Recent quizzes.
+    if (!review) recentId.current = addRecent(config, seed)
     setRun({ items, retry: false, key: Date.now() })
   }
   // Started from the builder, a preset or a recent quiz: no intro.
@@ -797,9 +812,23 @@ function QuizRun({ shared, content }: { shared: NonNullable<ReturnType<typeof de
         <p className="py-6 text-slate-600 dark:text-slate-300" data-testid="quiz-empty">
           {t('quiz.empty')}
         </p>
-        <Link to="/quiz" className={btn('secondary')}>
-          {t('quiz.title')}
+        <Link to={review?.exitTo ?? '/quiz'} className={btn('secondary')}>
+          {review ? t('quiz.backToPath') : t('quiz.title')}
         </Link>
+      </Card>
+    )
+  }
+
+  if (!run && review) {
+    return (
+      <Card>
+        <h2 className="text-xl font-bold">{review.title}</h2>
+        <div className="mt-1 text-slate-600 dark:text-slate-300" data-testid="quiz-about">
+          {review.about}
+        </div>
+        <Button onClick={begin} className="mt-4 w-full sm:w-auto" data-testid="quiz-begin">
+          {t('quiz.begin')}
+        </Button>
       </Card>
     )
   }
@@ -848,6 +877,7 @@ function QuizRun({ shared, content }: { shared: NonNullable<ReturnType<typeof de
       fingerprint={fingerprint}
       content={content}
       recentId={run.retry ? undefined : recentId.current}
+      review={review}
       onRetry={(wrong) => setRun({ items: wrong, retry: true, key: Date.now() })}
       onAgain={() => setRun({ items, retry: false, key: Date.now() })}
     />
@@ -866,6 +896,7 @@ function QuizSession({
   fingerprint,
   content,
   recentId,
+  review,
   onRetry,
   onAgain,
 }: {
@@ -875,6 +906,7 @@ function QuizSession({
   fingerprint: string
   content: QuizContent
   recentId?: string
+  review?: ReviewRun
   onRetry: (wrong: QuizQuestion[]) => void
   onAgain: () => void
 }) {
@@ -901,6 +933,7 @@ function QuizSession({
       seed={seed}
       fingerprint={fingerprint}
       recentId={recentId}
+      pathReview={review}
       onRetry={onRetry}
       onAgain={onAgain}
       review={answers && <AnswerReview questions={questions as ChoiceQuestion[]} answers={answers} />}
@@ -913,7 +946,7 @@ function QuizSession({
       <Test
         questions={questions as ChoiceQuestion[]}
         minutes={config.minutes}
-        quitTo="/quiz"
+        quitTo={review?.exitTo ?? '/quiz'}
         onFinish={(answers) => {
           const res = questions.map((q, i) => (answers[i] === null ? null : q.kind === 'mc' || q.kind === 'order' ? answers[i] === q.answer : false))
           // Wrong answers go to the mistakes list; blanks do not.
@@ -930,7 +963,7 @@ function QuizSession({
       vocab={content.words}
       grammar={maps.grammar}
       mode="practice"
-      exitTo="/quiz"
+      exitTo={review?.exitTo ?? '/quiz'}
       onRestart={onAgain}
       allowSkip
       summary={(res) => results(res)}
@@ -964,6 +997,7 @@ function QuizResults({
   seed,
   fingerprint,
   recentId,
+  pathReview,
   onRetry,
   onAgain,
   review,
@@ -974,6 +1008,7 @@ function QuizResults({
   seed: number
   fingerprint: string
   recentId?: string
+  pathReview?: ReviewRun
   onRetry: (wrong: QuizQuestion[]) => void
   onAgain: () => void
   review?: ReactNode
@@ -995,6 +1030,14 @@ function QuizResults({
       finishRecent(recentId, score.overall)
     }
   }, [recentId, finishRecent, score.overall])
+  const scored = useRef(false)
+  useEffect(() => {
+    if (pathReview && !run.retry && !scored.current) {
+      scored.current = true
+      pathReview.onScore(percent(score.overall))
+    }
+  }, [pathReview, run.retry, score.overall])
+  const passed = percent(score.overall) >= PASS_SHARE * 100
 
   return (
     <div data-testid="quiz-results">
@@ -1013,6 +1056,15 @@ function QuizResults({
           )}
         </p>
         {wrong.length === 0 && <p className="mt-2 font-semibold text-emerald-700 dark:text-emerald-400">{t('practice.summary.perfect')}</p>}
+        {pathReview && !run.retry && (
+          <p
+            className={`mt-2 font-semibold ${passed ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}
+            data-testid="review-verdict"
+            data-passed={passed}
+          >
+            {t(passed ? 'quiz.review.passed' : 'quiz.review.notYet', { pass: PASS_SHARE * 100 })}
+          </p>
+        )}
         {wrong.length > 0 && <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t('quiz.result.toMistakes')}</p>}
         <div className="mt-5 grid gap-2 sm:grid-cols-2">
           {wrong.length > 0 && (
@@ -1025,13 +1077,13 @@ function QuizResults({
           </Button>
           <Button
             variant="secondary"
-            onClick={() => navigate(quizPath(config, randomSeed()), { state: { start: true } })}
+            onClick={() => navigate(pathReview ? pathReview.newPath(randomSeed()) : quizPath(config, randomSeed()), { state: { start: true } })}
             data-testid="quiz-new"
           >
             {t('quiz.result.newQuestions')}
           </Button>
-          <Link to="/quiz" className={btn('secondary')}>
-            {t('quiz.result.builder')}
+          <Link to={pathReview?.exitTo ?? '/quiz'} className={btn('secondary')} data-testid="quiz-leave">
+            {pathReview ? t('quiz.backToPath') : t('quiz.result.builder')}
           </Link>
         </div>
       </Card>
@@ -1055,7 +1107,7 @@ function QuizResults({
         </Card>
       </div>
 
-      {!run.retry && (
+      {!run.retry && !pathReview && (
         <Card className="mt-4">
           <h3 className="font-semibold">{t('quiz.result.shareTitle')}</h3>
           {showShare ? (
