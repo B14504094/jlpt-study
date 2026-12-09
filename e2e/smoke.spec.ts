@@ -14,13 +14,19 @@ async function answerOne(page: Page): Promise<boolean> {
   if (await summary.isVisible()) return false
 
   const kind = await question.getAttribute('data-kind')
-  if (kind === 'mc' || kind === 'order') {
+  if (kind === 'mc' || kind === 'order' || kind === 'spot') {
     await page.getByTestId('option-0').click()
     await expect(page.getByTestId('feedback')).toBeVisible()
     await page.getByTestId('next').click()
   } else if (kind === 'type') {
     await page.getByTestId('reading-input').fill('taberu')
     await page.getByTestId('reading-input').press('Enter')
+    await expect(page.getByTestId('feedback')).toBeVisible()
+    await page.getByTestId('next').click()
+  } else if (kind === 'build') {
+    const n = await page.locator('[data-testid^="tile-"]').count()
+    for (let k = 0; k < n; k++) await page.getByTestId(`tile-${k}`).click()
+    await page.getByTestId('build-check').click()
     await expect(page.getByTestId('feedback')).toBeVisible()
     await page.getByTestId('next').click()
   } else if (kind === 'flash') {
@@ -126,16 +132,18 @@ test('a learner can pick a language, study a lesson and practise on a phone', as
 })
 
 test('typing a reading in romaji converts to kana and is accepted', async ({ page }) => {
-  // A returning learner: the language is already chosen.
+  // A returning learner: the language is already chosen, and only meaning and reading questions are on, so a
+  // reading question is sure to come (never more than two of a kind in a row).
   await page.addInitScript(() => {
-    localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en' }, version: 1 }))
+    const offTypes = ['listen', 'flash', 'match', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze']
+    localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en', offTypes }, version: 1 }))
   })
   const lesson = 7
   await page.goto(`./#/practice/N5/vocab/${lesson}`)
   for (let i = 0; i < 15; i++) {
     const question = page.getByTestId('question')
     await expect(question).toBeVisible()
-    if ((await question.getAttribute('data-kind')) !== 'type') {
+    if ((await question.getAttribute('data-type')) !== 'typedReading') {
       expect(await answerOne(page)).toBe(true)
       continue
     }

@@ -8,7 +8,11 @@ const start = (page: Page, lang: 'en' | 'zh-Hant' = 'en') =>
   }, lang)
 
 /** What a question asks, to recognise it on the second run of the same seed. */
-const fingerprint = (page: Page) => page.getByTestId('question').innerText()
+const fingerprint = async (page: Page) => {
+  const q = page.getByTestId('question')
+  // A dictation question hides its word, so the text alone does not tell two of them apart.
+  return `${await q.getAttribute('data-type')} ${await q.getAttribute('data-items')} ${await q.innerText()}`
+}
 
 /**
  * Answer the session on the screen. With `known`, answer each question from it; otherwise answer the first
@@ -23,7 +27,16 @@ async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<s
     if (await end.isVisible()) return learned
     const key = await fingerprint(page)
     const right = known?.get(key)
-    if ((await question.getAttribute('data-kind')) === 'type') {
+    const kind = await question.getAttribute('data-kind')
+    if (kind === 'build') {
+      // Tap the tiles in the known order, or as shown; the book's order is revealed after checking.
+      const order = right ? right.split(',') : null
+      const n = await page.locator('[data-testid^="tile-"]').count()
+      for (let k = 0; k < n; k++) await page.getByTestId(`tile-${order ? order[k] : k}`).click()
+      await page.getByTestId('build-check').click()
+      await expect(page.getByTestId('feedback')).toBeVisible()
+      learned.set(key, (await page.getByTestId('build-answer').getAttribute('data-answer'))!)
+    } else if (kind === 'type') {
       await page.getByTestId('reading-input').fill(right ?? 'ああ')
       await page.getByTestId('reading-input').press('Enter')
       await expect(page.getByTestId('feedback')).toBeVisible()
@@ -35,7 +48,7 @@ async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<s
       await expect(page.getByTestId('feedback')).toBeVisible()
       learned.set(key, (await page.locator('button[data-testid^="option-"][data-correct="true"]').getAttribute('data-testid'))!)
     }
-    if (right) await expect(page.getByTestId('feedback')).toHaveAttribute('data-correct', 'true')
+    if (right) await expect(page.getByTestId('feedback'), `${kind} ${right}: ${key}`).toHaveAttribute('data-correct', 'true')
     await page.getByTestId('next').click()
   }
   throw new Error('the session did not end')

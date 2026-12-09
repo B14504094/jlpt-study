@@ -285,7 +285,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
         </div>
       )}
 
-      <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)}>
+      <div key={q.qid} data-testid="question" data-kind={q.kind} data-type={practiceType(q)} data-items={q.itemIds.join(",")}>
         {q.kind === 'mc' && (
           <McView
             q={q}
