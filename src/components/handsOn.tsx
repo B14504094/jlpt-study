@@ -91,8 +91,14 @@ export function WriteView({ q, revealed, onDone }: { q: WriteQuestion; revealed:
   const down = (e: ReactPointerEvent<HTMLCanvasElement>) => {
     if (finished) return
     e.preventDefault()
-    e.currentTarget.setPointerCapture?.(e.pointerId)
     track.current = [toBox(e)]
+    // Keep the stroke's moves when the finger leaves the pad. Best effort: a pointer the browser no longer knows
+    // (already cancelled) cannot be captured, and that must not lose the stroke.
+    try {
+      e.currentTarget.setPointerCapture?.(e.pointerId)
+    } catch {
+      // drawn without capture
+    }
   }
   const move = (e: ReactPointerEvent<HTMLCanvasElement>) => {
     if (!track.current) return

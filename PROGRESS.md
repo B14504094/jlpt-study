@@ -235,3 +235,16 @@ Status: pushed as 964e566 and deployed. Live tests: 91 of 91 passed.
 The audit after batch 2 found one gap: the results page said a friend could compare scores, but the link did not carry the score, so the friend never saw it. A link shared from the results now carries the sharer's score (`vs=7-10`). The friend sees it before starting ("Your friend got 7 of 10. Can you beat that?") and, at the end, both scores as percentages and who is ahead. Their own share link then carries their score. A score changed by hand into nonsense is dropped and the quiz still runs. Tests: tests/custom-quiz.test.ts (round trip, bad scores, the comparison; 4 mutations caught) and an e2e test in e2e/custom-quiz.spec.ts.
 
 Status: pushed as 92b708e and deployed. Live tests: 92 of 92 passed.
+
+## Handwriting on touch screens (WebKit, Firefox)
+
+The batch 2 e2e tests (e2e/hands-on.spec.ts) pass in WebKit and Firefox at 375 and 1280 px (`E2E_BROWSERS=all`). The new e2e/hands-on-touch.spec.ts (iPhone SE in WebKit, and the default Android project) checks handwriting with touch:
+- The pad fits 375 px with no sideways scroll, and its canvas has touch-action: none (no panning, pinching or double-tap zoom).
+- The first touch counts: one real tap draws the dot that starts 高.
+- A double tap on the pad neither zooms nor scrolls.
+- Tracing with a finger draws every stroke without moving the page. Chromium uses real touch input (CDP); without touch-action: none that drag scrolls the page and the stroke is lost. WebKit and Firefox use touch pointer events, because Playwright can only tap there.
+- The kana drill traces with a finger too.
+
+Fixed: the pad captured the pointer before starting the stroke, and a capture the browser refuses (a pointer already cancelled) threw and lost the stroke. The stroke now starts first and the capture is best effort. Two mutations (this fix undone, touch-none removed) are both caught.
+
+Limits: Playwright's WebKit on Windows does not do iOS double-tap zoom or Safari's scrolling, so on iPhone it is touch-action: none that is relied on (Safari honours it), not an observed zoom.
