@@ -106,8 +106,10 @@ export function kanjiFillQuestion(
   pool: readonly Kanji[],
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
+  /** Every word known to the app: a wrong choice may not make one of them (defaults to `vocab`). */
+  allWords?: ReadonlySet<string>,
 ): McQuestion | undefined {
-  const words = new Set([...vocab.values()].map((v) => v.word))
+  const words = allWords ?? new Set([...vocab.values()].map((v) => v.word))
   const readings = new Set(kanjiReadings(k))
   for (const v of shuffle(compoundsOf(k, vocab), rng)) {
     if ([...v.word].length < 2 || v.word.includes('〜')) continue

@@ -1,0 +1,674 @@
+/**
+ * Custom quiz (自訂測驗): the learner picks sources (lessons, topics, conjugation forms, reading and
+ * listening sets, their mistakes or due cards), the question types and the size, and gets a quiz
+ * spread evenly over the sources. Pure functions: all randomness comes from the seed, so a shared
+ * link (selection + seed) gives a friend exactly the same questions.
+ *
+ * Taught before use: every question is made only from what the path has taught by its source's
+ * step. A word question's wrong options are words of the same or earlier lessons, a kanji
+ * question uses only words and kanji taught by then, a conjugation question only words taught
+ * before the level's drill step (or at an easier level). The authored questions (grammar, topics,
+ * reading, listening) are checked for this by `npm run validate`.
+ */
+import type { Cloze, GrammarPoint, Kanji, Level, ListeningItem, PathFile, ReadingFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
+import { LEVELS, TOPICS } from '../data/schema.ts'
+import { VERB_FORMS, type AdjForm, type ConjForm, type VerbForm } from './conjugate.ts'
+import {
+  DRILL_ADJ_FORMS,
+  checkpointVerbForms,
+  conjId,
+  conjMcQuestion,
+  conjTypeQuestion,
+  drillAnswer,
+  drillable,
+  isConjItem,
+  parseConjId,
+} from './conjDrill.ts'
+import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion } from './kanjiDrill.ts'
+import { pathStepKey } from './path.ts'
+import {
+  canTypeReading,
+  grammarFillQuestion,
+  grammarOrderQuestion,
+  grammarPatternQuestion,
+  vocabListenQuestion,
+  vocabMeaningQuestion,
+  vocabTypeQuestion,
+} from './questions.ts'
+import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
+import { mulberry32, shuffle, type Rng } from './rng.ts'
+import { quizQuestion, quizRefs, type QuizRef } from './topicDrill.ts'
+import type { Question } from './types.ts'
+
+// ---------- question types ----------
+
+export const QTYPES = [
+  'meaning',
+  'wordListen',
+  'typedReading',
+  'grammarFill',
+  'order',
+  'pattern',
+  'kanji',
+  'topic',
+  'conjChoice',
+  'conjTyped',
+  'reading',
+  'listening',
+] as const
+export type QType = (typeof QTYPES)[number]
+
+/** Types answered by typing: Practice mode only (Test mode is multiple choice, as in the exam). */
+export const TYPED: ReadonlySet<QType> = new Set(['typedReading', 'conjTyped'])
+/** Types that need the device's Japanese voice to be heard (without one the text is shown). */
+export const NEEDS_VOICE: ReadonlySet<QType> = new Set(['wordListen'])
+
+// ---------- sources ----------
+
+export const SOURCE_KINDS = ['vocab', 'grammar', 'kanji', 'topic', 'conj', 'reading', 'listening'] as const
+export type SourceKind = (typeof SOURCE_KINDS)[number]
+
+/** The learner's own lists. A quiz that is run or shared carries the item ids behind them (`lists`). */
+export const PERSONAL = ['mistakes', 'due'] as const
+export type Personal = (typeof PERSONAL)[number]
+export const isPersonal = (key: string): key is Personal => (PERSONAL as readonly string[]).includes(key)
+
+export interface SourceRef {
+  kind: SourceKind
+  level: Level
+  /** Lesson number, topic id, conjugation form or reading / listening format. */
+  id: string
+}
+
+export function sourceKey(s: SourceRef): string {
+  return `${s.kind}:${s.level}:${s.id}`
+}
+
+export function parseSource(key: string): SourceRef | undefined {
+  const [kind, level, ...rest] = key.split(':')
+  const id = rest.join(':')
+  if (!(SOURCE_KINDS as readonly string[]).includes(kind) || !(LEVELS as readonly string[]).includes(level) || !id) return undefined
+  return { kind: kind as SourceKind, level: level as Level, id }
+}
+
+/** Types a source can give. */
+export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
+  switch (kind) {
+    case 'vocab':
+      return ['meaning', 'wordListen', 'typedReading']
+    case 'grammar':
+      return ['grammarFill', 'order', 'pattern']
+    case 'kanji':
+      return ['kanji']
+    case 'topic':
+      return ['topic']
+    case 'conj':
+      return ['conjChoice', 'conjTyped']
+    case 'reading':
+      return ['reading']
+    case 'listening':
+      return ['listening']
+    case 'item':
+      return ['meaning', 'wordListen', 'typedReading', 'grammarFill', 'order', 'pattern', 'kanji', 'topic', 'conjChoice', 'conjTyped']
+  }
+}
+
+/** Conjugation forms a level's drill step covers (the same forms as its checkpoint and path step). */
+export function conjFormsAt(level: Level): ConjForm[] {
+  return [...checkpointVerbForms(level), ...DRILL_ADJ_FORMS.filter((f) => !(VERB_FORMS as readonly string[]).includes(f))]
+}
+
+const sourceOrder = (key: string): number[] => {
+  const s = parseSource(key)
+  if (!s) return [-1, PERSONAL.indexOf(key as Personal)]
+  const n = Number(s.id)
+  return [LEVELS.indexOf(s.level), SOURCE_KINDS.indexOf(s.kind), Number.isFinite(n) ? n : 0]
+}
+
+/** Sources in a fixed order (level, kind, lesson), so the same selection always samples the same way. */
+export function canonicalSources(keys: readonly string[]): string[] {
+  const valid = [...new Set(keys)].filter((k) => parseSource(k) || isPersonal(k))
+  return valid.sort((a, b) => {
+    const x = sourceOrder(a)
+    const y = sourceOrder(b)
+    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+      const d = (x[i] ?? 0) - (y[i] ?? 0)
+      if (d) return d
+    }
+    return a < b ? -1 : a > b ? 1 : 0
+  })
+}
+
+// ---------- config ----------
+
+export type QuizMode = 'practice' | 'test'
+export type QuizOrder = 'mixed' | 'grouped'
+
+export interface QuizConfig {
+  /** Source keys (`vocab:N5:3` …), `mistakes` and `due`. */
+  sources: string[]
+  /** The item ids behind `mistakes` and `due`, frozen when the quiz is run or shared. */
+  lists?: Partial<Record<Personal, string[]>>
+  types: QType[]
+  count: number
+  order: QuizOrder
+  mode: QuizMode
+  /** Test mode countdown in minutes; none when 0 or undefined. */
+  minutes?: number
+}
+
+export const COUNT_CHOICES = [10, 20, 30, 50] as const
+export const MAX_COUNT = 200
+export const MAX_MINUTES = 180
+
+/** Types that can be asked in this mode. */
+export function typesForMode(types: readonly QType[], mode: QuizMode): QType[] {
+  return types.filter((t) => mode === 'practice' || !TYPED.has(t))
+}
+
+// ---------- content ----------
+
+/** What the sampler needs: the levels and topics the sources come from. */
+export interface QuizContent {
+  levels: ReadonlyMap<Level, QuizLevel>
+  topics: ReadonlyMap<TopicId, TopicFile>
+  /** Words of any level by id (kanji compounds can be from an easier level). */
+  words: ReadonlyMap<string, VocabItem>
+}
+
+export interface QuizLevel {
+  level: Level
+  vocab: readonly VocabItem[]
+  grammar: readonly GrammarPoint[]
+  kanji: readonly Kanji[]
+  reading: Pick<ReadingFile, 'passages' | 'cloze'> | null
+  listening: readonly ListeningItem[]
+  path: PathFile | null
+}
+
+/** Where each step sits in a level's path (step key → index). */
+const stepIndexCache = new WeakMap<QuizLevel, Map<string, number>>()
+function stepIndex(data: QuizLevel): Map<string, number> {
+  let m = stepIndexCache.get(data)
+  if (!m) {
+    m = new Map()
+    let i = 0
+    for (const stage of data.path?.stages ?? []) for (const step of stage.steps) m.set(pathStepKey(step), i++)
+    stepIndexCache.set(data, m)
+  }
+  return m
+}
+
+/**
+ * Position of a step in the level's path. A level without a path (or a step it lacks) falls back to
+ * lesson order, with topics, the drill and the skills after every lesson.
+ */
+export function stepPosition(data: QuizLevel, key: string): number {
+  const at = stepIndex(data).get(key)
+  if (at !== undefined) return at
+  const [kind, n] = key.split(':')
+  const lesson = Number(n)
+  if ((kind === 'vocab' || kind === 'grammar' || kind === 'kanji') && Number.isFinite(lesson)) return 100_000 + lesson
+  return 1_000_000
+}
+
+const levelRank = (l: Level) => LEVELS.indexOf(l)
+
+/** Words of a level taught at or before the step at `pos` (by their vocabulary lesson's place in the path). */
+export function wordsTaughtBy(data: QuizLevel, pos: number, inclusive = true): VocabItem[] {
+  return data.vocab.filter((v) => {
+    const p = stepPosition(data, `vocab:${v.lesson}`)
+    return inclusive ? p <= pos : p < pos
+  })
+}
+
+/** Is this word (from any level) taught by the step at `pos` of `level`? Easier levels count as taught. */
+export function wordTaught(content: QuizContent, word: Pick<VocabItem, 'level' | 'lesson'>, level: Level, pos: number): boolean {
+  if (levelRank(word.level) < levelRank(level)) return true
+  if (word.level !== level) return false
+  const data = content.levels.get(level)
+  return !!data && stepPosition(data, `vocab:${word.lesson}`) <= pos
+}
+
+// ---------- units: one question each ----------
+
+/** One thing to ask about (a word, a grammar point, a kanji, a topic question …), with the types it can be asked as. */
+export interface Unit {
+  /** Unique across a quiz: the same word from two sources is asked once. */
+  key: string
+  source: string
+  types: readonly QType[]
+  make: (type: QType, rng: Rng) => Question | undefined
+}
+
+const vocabTypes = (v: VocabItem): QType[] => (canTypeReading(v) ? ['meaning', 'wordListen', 'typedReading'] : ['meaning', 'wordListen'])
+
+function vocabUnit(v: VocabItem, data: QuizLevel, source: string): Unit {
+  const pos = stepPosition(data, `vocab:${v.lesson}`)
+  const pool = wordsTaughtBy(data, pos)
+  return {
+    key: v.id,
+    source,
+    types: vocabTypes(v),
+    make: (type, rng) => {
+      if (type === 'meaning') return vocabMeaningQuestion(v, pool, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
+      if (type === 'wordListen') return vocabListenQuestion(v, pool, rng)
+      if (type === 'typedReading' && canTypeReading(v)) return vocabTypeQuestion(v)
+      return undefined
+    },
+  }
+}
+
+function grammarUnit(p: GrammarPoint, data: QuizLevel, source: string): Unit {
+  const pos = stepPosition(data, `grammar:${p.lesson}`)
+  const pool = data.grammar.filter((g) => stepPosition(data, `grammar:${g.lesson}`) <= pos)
+  const types: QType[] = []
+  if (p.fill.length) types.push('grammarFill')
+  if (p.order.length) types.push('order')
+  if (pool.length >= 4) types.push('pattern')
+  return {
+    key: p.id,
+    source,
+    types,
+    make: (type, rng) => {
+      if (type === 'grammarFill' && p.fill.length) return grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng)
+      if (type === 'order' && p.order.length) return grammarOrderQuestion(p, p.order[Math.floor(rng() * p.order.length)], rng)
+      if (type === 'pattern' && pool.length >= 4) return grammarPatternQuestion(p, pool, rng)
+      return undefined
+    },
+  }
+}
+
+function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: string): Unit {
+  const pos = stepPosition(data, `kanji:${k.lesson}`)
+  const pool = data.kanji.filter((o) => stepPosition(data, `kanji:${o.lesson}`) <= pos)
+  // The words a kanji question may show: taught by this kanji lesson (easier levels count).
+  const taught = new Map<string, VocabItem>()
+  for (const id of k.compounds) {
+    const v = content.words.get(id)
+    if (v && wordTaught(content, v, data.level, pos)) taught.set(id, v)
+  }
+  for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
+  const allWords = new Set([...content.words.values()].map((v) => v.word))
+  return {
+    key: k.id,
+    source,
+    types: ['kanji'],
+    make: (_type, rng) => {
+      const r = rng()
+      const inWord =
+        r < 0.35
+          ? kanjiInWordReadingQuestion(k, taught, rng)
+          : r < 0.6
+            ? kanjiInWordWritingQuestion(k, taught, rng, pool)
+            : r < 0.8
+              ? kanjiFillQuestion(k, pool, taught, rng, allWords)
+              : undefined
+      return inWord ?? kanjiMeaningQuestion(k, pool, rng) ?? kanjiOwnReadingQuestion(k, pool, rng)
+    },
+  }
+}
+
+function topicUnit(ref: QuizRef, source: string): Unit {
+  return { key: ref.quiz.id, source, types: ['topic'], make: (_t, rng) => quizQuestion(ref, rng) }
+}
+
+/** Drillable words for a level's conjugation step: easier levels, and this level's lessons before the step. */
+function conjWords(content: QuizContent, level: Level): VocabItem[] {
+  const out: VocabItem[] = []
+  for (const [l, data] of content.levels) {
+    if (levelRank(l) < levelRank(level)) out.push(...data.vocab)
+    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, 'conjugation'), false))
+  }
+  return out.filter((v) => drillable(v))
+}
+
+function conjUnit(v: VocabItem, form: ConjForm, source: string): Unit | undefined {
+  const c = drillable(v)
+  if (!c || !drillAnswer(c, form)) return undefined
+  return {
+    key: conjId(v.id, form),
+    source,
+    types: ['conjChoice', 'conjTyped'],
+    make: (type, rng) => (type === 'conjTyped' ? conjTypeQuestion(v, c, form) : conjMcQuestion(v, c, form, rng)),
+  }
+}
+
+const isVerbForm = (f: string): f is VerbForm => (VERB_FORMS as readonly string[]).includes(f)
+
+function conjUnits(content: QuizContent, level: Level, form: ConjForm, source: string): Unit[] {
+  const words = conjWords(content, level).filter((v) => {
+    const c = drillable(v)!
+    // A verb form needs a verb, an adjective form an adjective (the forms named alike, such as te, are asked of both).
+    const verb = c.group === 1 || c.group === 2 || c.group === 3
+    return verb ? isVerbForm(form) : (DRILL_ADJ_FORMS as readonly string[]).includes(form as AdjForm)
+  })
+  return words.map((v) => conjUnit(v, form, source)).filter((u): u is Unit => !!u)
+}
+
+function readingUnits(data: QuizLevel, format: string, source: string): Unit[] {
+  if (!data.reading) return []
+  if (format === 'cloze') {
+    return data.reading.cloze.flatMap((c: Cloze) =>
+      c.blanks.map((_, i) => ({
+        key: `${c.id}#${i + 1}`,
+        source,
+        types: ['reading'] as const,
+        make: (_t: QType, rng: Rng) => clozeQuestions(c, rng)[i],
+      })),
+    )
+  }
+  return data.reading.passages
+    .filter((p) => p.format === format)
+    .flatMap((p) =>
+      p.questions.map((_, i) => ({
+        key: `${p.id}#${i + 1}`,
+        source,
+        types: ['reading'] as const,
+        make: (_t: QType, rng: Rng) => passageQuestions(p, rng)[i],
+      })),
+    )
+}
+
+function listeningUnits(data: QuizLevel, format: string, source: string): Unit[] {
+  return data.listening
+    .filter((it) => it.format === format)
+    .map((it) => ({ key: it.id, source, types: ['listening'] as const, make: () => listeningQuestion(it) }))
+}
+
+/** A topic question by id, anywhere. */
+function findQuiz(content: QuizContent, id: string): QuizRef | undefined {
+  // Ids are `<level>-q-<topic>-NN`; look in that topic first.
+  const topic = TOPICS.find((t) => id.includes(`-q-${t}-`))
+  const files = topic && content.topics.get(topic) ? [content.topics.get(topic)!] : [...content.topics.values()]
+  for (const f of files) {
+    const ref = quizRefs(f).find((r) => r.quiz.id === id)
+    if (ref) return ref
+  }
+  return undefined
+}
+
+/** A unit for one item id (a mistake or a due card): asked as at its own step. */
+export function itemUnit(id: string, content: QuizContent, source: string): Unit | undefined {
+  const parsed = parseConjId(id)
+  if (parsed && isConjItem(id, content.words as ReadonlyMap<string, VocabItem>)) {
+    const v = content.words.get(parsed.vocabId)
+    if (!v || parsed.target === 'group') return undefined
+    return conjUnit(v, parsed.target, source)
+  }
+  const level = id.slice(0, 2).toUpperCase() as Level
+  const data = content.levels.get(level)
+  if (data) {
+    const v = data.vocab.find((x) => x.id === id)
+    if (v) return vocabUnit(v, data, source)
+    const g = data.grammar.find((x) => x.id === id)
+    if (g) return grammarUnit(g, data, source)
+    const k = data.kanji.find((x) => x.id === id)
+    if (k) return kanjiUnit(k, data, content, source)
+  }
+  const ref = findQuiz(content, id)
+  return ref ? topicUnit(ref, source) : undefined
+}
+
+/** Every unit of a source. `lists` gives the ids behind `mistakes` and `due`. */
+export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig['lists'] = {}): Unit[] {
+  if (isPersonal(key)) return (lists[key] ?? []).map((id) => itemUnit(id, content, key)).filter((u): u is Unit => !!u)
+  const s = parseSource(key)
+  const data = s && content.levels.get(s.level)
+  if (!s || !data) return []
+  const lesson = Number(s.id)
+  switch (s.kind) {
+    case 'vocab':
+      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, data, key))
+    case 'grammar':
+      return data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, key))
+    case 'kanji':
+      return data.kanji.filter((k) => k.lesson === lesson).map((k) => kanjiUnit(k, data, content, key))
+    case 'topic': {
+      const file = content.topics.get(s.id as TopicId)
+      return file ? quizRefs(file, s.level).map((r) => topicUnit(r, key)) : []
+    }
+    case 'conj':
+      return conjUnits(content, s.level, s.id as ConjForm, key)
+    case 'reading':
+      return readingUnits(data, s.id, key)
+    case 'listening':
+      return listeningUnits(data, s.id, key)
+  }
+}
+
+// ---------- sampling ----------
+
+export interface QuizQuestion {
+  q: Question
+  source: string
+  type: QType
+}
+
+/** Units of every source that can be asked with the chosen types, without repeats (first source wins). */
+export function availableUnits(config: Pick<QuizConfig, 'sources' | 'lists' | 'types' | 'mode'>, content: QuizContent): Map<string, Unit[]> {
+  const types = new Set(typesForMode(config.types, config.mode))
+  const seen = new Set<string>()
+  const out = new Map<string, Unit[]>()
+  for (const key of canonicalSources(config.sources)) {
+    const units = sourceUnits(key, content, config.lists).filter((u) => u.types.some((t) => types.has(t)) && !seen.has(u.key))
+    for (const u of units) seen.add(u.key)
+    out.set(key, units)
+  }
+  return out
+}
+
+export function availableCount(config: Pick<QuizConfig, 'sources' | 'lists' | 'types' | 'mode'>, content: QuizContent): number {
+  let n = 0
+  for (const units of availableUnits(config, content).values()) n += units.length
+  return n
+}
+
+/**
+ * Build the quiz. Sources take turns (round robin, in a fixed order), so questions spread evenly; a
+ * source that runs out leaves its turns to the others. Each source cycles through the chosen types
+ * it can give, so the types spread evenly too. Nothing is asked twice.
+ */
+export function buildQuiz(config: QuizConfig, content: QuizContent, seed: number): QuizQuestion[] {
+  const rng = mulberry32(seed)
+  const types = typesForMode(config.types, config.mode)
+  const bySource = availableUnits(config, content)
+  const queues = [...bySource.entries()].map(([source, units]) => ({
+    source,
+    units: shuffle(units, rng),
+    // The source's types in a random order, taken in turn.
+    rotation: shuffle(
+      types.filter((t) => units.some((u) => u.types.includes(t))),
+      rng,
+    ),
+    turn: 0,
+    picked: [] as QuizQuestion[],
+  }))
+  const want = Math.max(0, Math.min(config.count, MAX_COUNT))
+  let total = 0
+  let progress = true
+  while (total < want && progress) {
+    progress = false
+    for (const queue of queues) {
+      if (total >= want) break
+      // Take the next unit that gives a question in one of the chosen types.
+      while (queue.units.length) {
+        const unit = queue.units.shift()!
+        let made: QuizQuestion | undefined
+        for (let k = 0; k < queue.rotation.length && !made; k++) {
+          const type = queue.rotation[(queue.turn + k) % queue.rotation.length]
+          if (!unit.types.includes(type)) continue
+          const q = unit.make(type, rng)
+          if (q) made = { q, source: queue.source, type }
+        }
+        if (made) {
+          queue.turn++
+          queue.picked.push(made)
+          total++
+          progress = true
+          break
+        }
+      }
+    }
+  }
+  const picked = config.order === 'grouped' ? queues.flatMap((q) => q.picked) : shuffle(queues.flatMap((q) => q.picked), rng)
+  // Question ids from the generators count up across a session; give each a stable one.
+  return picked.map((x, i) => ({ ...x, q: { ...x.q, qid: `cq${i + 1}-${x.q.itemIds[0] ?? x.type}` } }))
+}
+
+// ---------- results ----------
+
+export interface Tally {
+  correct: number
+  total: number
+}
+
+export interface QuizScore {
+  overall: Tally
+  /** Not answered (skipped, or blank when a test ended). */
+  skipped: number
+  bySource: Map<string, Tally>
+  byType: Map<QType, Tally>
+}
+
+/** `answers[i]`: true right, false wrong, null skipped. */
+export function scoreQuiz(questions: readonly QuizQuestion[], answers: readonly (boolean | null)[]): QuizScore {
+  const add = <K>(m: Map<K, Tally>, k: K, ok: boolean) => {
+    const t = m.get(k) ?? { correct: 0, total: 0 }
+    m.set(k, { correct: t.correct + (ok ? 1 : 0), total: t.total + 1 })
+  }
+  const bySource = new Map<string, Tally>()
+  const byType = new Map<QType, Tally>()
+  let correct = 0
+  let skipped = 0
+  questions.forEach((x, i) => {
+    const a = answers[i] ?? null
+    if (a === null) skipped++
+    if (a === true) correct++
+    add(bySource, x.source, a === true)
+    add(byType, x.type, a === true)
+  })
+  return { overall: { correct, total: questions.length }, skipped, bySource, byType }
+}
+
+export const percent = (t: Tally) => (t.total ? Math.round((t.correct / t.total) * 100) : 0)
+
+// ---------- share links ----------
+
+/**
+ * A short fingerprint of a quiz's questions (items, types, options and answers). A shared link
+ * carries it, so a friend's app can tell when its content differs and the questions would not match.
+ */
+export function quizFingerprint(questions: readonly QuizQuestion[]): string {
+  const text = questions
+    .map((x) => {
+      const q = x.q
+      const body =
+        q.kind === 'mc' ? `${q.variant}|${JSON.stringify(q.prompt ?? q.audio ?? '')}|${JSON.stringify(q.options)}|${q.answer}` : q.kind === 'order' ? `${q.pieces.join('/')}|${q.answer}` : q.kind === 'type' ? `${q.word}|${q.form ?? ''}` : q.kind
+      return `${x.source}|${x.type}|${q.itemIds.join(',')}|${body}`
+    })
+    .join('\n')
+  // FNV-1a, 32 bit, in base 36.
+  let h = 0x811c9dc5
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i)
+    h = Math.imul(h, 0x01000193) >>> 0
+  }
+  return h.toString(36)
+}
+
+export interface SharedQuiz {
+  config: QuizConfig
+  seed: number
+  /** The sharer's question fingerprint, when the link has one. */
+  fingerprint?: string
+}
+
+/** The query string of a quiz link (`src=…&types=…&n=20&order=mixed&mode=test&min=10&seed=…&fp=…`). */
+export function encodeQuiz({ config, seed, fingerprint }: SharedQuiz): string {
+  const p = new URLSearchParams()
+  p.set('src', canonicalSources(config.sources).join(','))
+  for (const list of PERSONAL) if (config.sources.includes(list) && config.lists?.[list]?.length) p.set(list, config.lists[list]!.join(','))
+  p.set('types', QTYPES.filter((t) => config.types.includes(t)).join(','))
+  p.set('n', String(config.count))
+  p.set('order', config.order)
+  p.set('mode', config.mode)
+  if (config.mode === 'test' && config.minutes) p.set('min', String(config.minutes))
+  p.set('seed', String(seed >>> 0))
+  if (fingerprint) p.set('fp', fingerprint)
+  return p.toString()
+}
+
+const clampInt = (s: string | null, lo: number, hi: number): number | undefined => {
+  if (s === null || !/^\d+$/.test(s)) return undefined
+  const n = Number(s)
+  return n >= lo && n <= hi ? n : undefined
+}
+
+/** Read a quiz link; undefined when it is not one we can run. Unknown sources and types are dropped. */
+export function decodeQuiz(search: string | URLSearchParams): SharedQuiz | undefined {
+  const p = typeof search === 'string' ? new URLSearchParams(search) : search
+  const sources = canonicalSources((p.get('src') ?? '').split(',').filter(Boolean))
+  const types = (p.get('types') ?? '').split(',').filter((t): t is QType => (QTYPES as readonly string[]).includes(t))
+  const count = clampInt(p.get('n'), 1, MAX_COUNT)
+  const seed = clampInt(p.get('seed'), 0, 0xffffffff)
+  const mode: QuizMode = p.get('mode') === 'test' ? 'test' : 'practice'
+  const order: QuizOrder = p.get('order') === 'grouped' ? 'grouped' : 'mixed'
+  if (!sources.length || !types.length || count === undefined || seed === undefined) return undefined
+  // A link carries the items behind the sharer's mistakes and due cards; a list without them is dropped.
+  const lists: Partial<Record<Personal, string[]>> = {}
+  for (const list of PERSONAL) {
+    const ids = (p.get(list) ?? '').split(',').filter((id) => /^[\w#.-]+$/.test(id))
+    if (ids.length) lists[list] = ids
+  }
+  const kept = sources.filter((s) => !isPersonal(s) || lists[s])
+  if (!kept.length) return undefined
+  const config: QuizConfig = { sources: kept, types, count, order, mode }
+  if (Object.keys(lists).length) config.lists = lists
+  const minutes = clampInt(p.get('min'), 1, MAX_MINUTES)
+  if (mode === 'test' && minutes) config.minutes = minutes
+  const fp = p.get('fp')
+  return { config, seed, ...(fp && /^[0-9a-z]{1,8}$/.test(fp) ? { fingerprint: fp } : {}) }
+}
+
+/**
+ * A config ready to run or share: `mistakes` and `due` carry the item ids behind them now (sorted, so
+ * the same lists always sample the same way). A list the config already carries is kept.
+ */
+export function freezePersonal(config: QuizConfig, lists: Record<Personal, readonly string[]>): QuizConfig {
+  const personal = config.sources.filter(isPersonal)
+  if (!personal.length) return config
+  const frozen: Partial<Record<Personal, string[]>> = { ...config.lists }
+  for (const list of personal) frozen[list] ??= [...lists[list]].sort()
+  return { ...config, lists: frozen }
+}
+
+/** Levels whose content a quiz needs: each source's level, every easier level for conjugation, and each item's level. */
+export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Level[] {
+  const need = new Set<Level>()
+  for (const key of config.sources) {
+    const s = parseSource(key)
+    if (!s) continue
+    need.add(s.level)
+    if (s.kind === 'conj') for (const l of LEVELS) if (levelRank(l) <= levelRank(s.level)) need.add(l)
+  }
+  for (const id of Object.values(config.lists ?? {}).flat()) {
+    const l = id.slice(0, 2).toUpperCase()
+    if ((LEVELS as readonly string[]).includes(l)) need.add(l as Level)
+  }
+  return LEVELS.filter((l) => need.has(l))
+}
+
+/** Topics a quiz needs: topic sources, and the topics of the topic questions among the mistakes and due cards. */
+export function topicsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): TopicId[] {
+  const need = new Set<TopicId>()
+  for (const key of config.sources) {
+    const s = parseSource(key)
+    if (s?.kind === 'topic' && (TOPICS as readonly string[]).includes(s.id)) need.add(s.id as TopicId)
+  }
+  for (const id of Object.values(config.lists ?? {}).flat()) {
+    const topic = TOPICS.find((t) => id.includes(`-q-${t}-`))
+    if (topic) need.add(topic)
+  }
+  return [...need]
+}

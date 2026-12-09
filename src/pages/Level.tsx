@@ -234,6 +234,14 @@ function LevelBody({ data }: { data: LevelOutline }) {
       )}
 
       <Card className="mt-6">
+        <h2 className="font-semibold">{t('level.quiz')}</h2>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.quizAbout')}</p>
+        <Link to={`/quiz?level=${level}`} className={btn('secondary', 'mt-3')} data-testid="level-quiz-link">
+          {t('level.quiz')}
+        </Link>
+      </Card>
+
+      <Card className="mt-3">
         <h2 className="font-semibold">{t('level.exam')}</h2>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.examAbout', { level })}</p>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">

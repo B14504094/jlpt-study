@@ -32,11 +32,20 @@ export interface SessionProps {
   onComplete?: (correct: number, total: number) => void
   /** Rows for missed items that are not words, grammar points or conjugations (kanji, topic questions). */
   renderMissed?: (id: string) => ReactNode
+  /** Offer a Skip button (and the S key): a skipped question counts as not answered, not as a mistake. */
+  allowSkip?: boolean
+  /**
+   * Replaces the summary at the end: gets each question's result (true right, false wrong, null
+   * skipped) in question order.
+   */
+  summary?: (results: (boolean | null)[]) => ReactNode
 }
 
 interface Result {
   correct: boolean
   missedIds: string[]
+  /** Skipped: not answered (only with allowSkip). */
+  skipped?: boolean
 }
 
 /** What a reload (for example to apply an update) needs to resume the session in the same tab. */
@@ -64,7 +73,7 @@ function isSavedSession(s: SavedSession | undefined): s is SavedSession {
 }
 
 /** Runs a practice session: one question at a time with feedback, then a summary. */
-export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed }: SessionProps) {
+export function Session({ questions: given, vocab, grammar, mode, exitTo, onRestart: restart, track = true, onComplete, renderMissed, allowSkip = false, summary }: SessionProps) {
   const t = useT()
   const lang = useLang()
   const verdictId = useId()
@@ -140,6 +149,28 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
     }
   }, [feedback, next])
 
+  const skip = useCallback(() => {
+    // Not an answer: nothing goes to spaced repetition or the mistakes list.
+    setResults((r) => [...r, { correct: false, missedIds: [], skipped: true }])
+    next()
+  }, [next])
+
+  // S skips the question while it is unanswered (not while typing an answer).
+  useEffect(() => {
+    if (!allowSkip || feedback !== null || index >= questions.length) return
+    const listener = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || onControl(e.target)) return
+      const el = e.target as HTMLElement | null
+      if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) return
+      if (e.key === 's' || e.key === 'S') {
+        e.preventDefault()
+        skip()
+      }
+    }
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
+  }, [allowSkip, feedback, index, questions.length, skip])
+
   const completed = useRef(false)
   useEffect(() => {
     if (!done || completed.current || results.length === 0) return
@@ -157,6 +188,8 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
       </Card>
     )
   }
+
+  if (done && summary) return <>{summary(results.map((r) => (r.skipped ? null : r.correct)))}</>
 
   if (done) {
     const correct = results.filter((r) => r.correct).length
@@ -234,6 +267,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
               <ul className="grid gap-1 text-sm text-slate-600 dark:text-slate-300">
                 <li>{t('practice.keysChoose')}</li>
                 <li>{t('practice.keysNext')}</li>
+                {allowSkip && <li>{t('practice.keysSkip')}</li>}
               </ul>
             </SideBox>
           </div>
@@ -304,6 +338,14 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
           />
         )}
       </div>
+
+      {allowSkip && feedback === null && (
+        <div className="mt-4 text-center">
+          <Button variant="ghost" onClick={skip} data-testid="skip">
+            {t('practice.skip')}
+          </Button>
+        </div>
+      )}
 
       {feedback !== null && (
         <div ref={feedbackRef} className="mt-5 scroll-mb-28" data-testid="feedback" data-correct={feedback}>

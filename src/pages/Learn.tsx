@@ -94,6 +94,9 @@ export function LearnPage() {
           ))}
       </div>
 
+      <SectionTitle>{t('learn.quiz')}</SectionTitle>
+      <Row to="/quiz" testid="quiz-link" title={t('learn.quiz')} sub={t('learn.quizAbout')} />
+
       <SectionTitle>{t('learn.foundations')}</SectionTitle>
       <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
         <Row

@@ -117,6 +117,26 @@ Every push to `main` runs `.github/workflows/deploy.yml` (validate, coverage, te
 - Listening uses the Web Speech API; with no Japanese voice the player says so and the transcript is the fallback. Kana drills are not tracked as SRS cards (the skip test marks kana done).
 - Possible later improvements: the main bundle includes zod (used for import validation) and the font CSS is large (~90 kB gzip); both are fine for now.
 
+## Custom quiz (自訂測驗), batch 1
+
+`/quiz` (from Learn and from every level page): the learner picks sources, options and a mode, and takes a quiz built from them. Code: `src/lib/customQuiz.ts` (sources, sampling, scoring, share links), `src/data/quizContent.ts` (loading), `src/pages/Quiz.tsx` (builder, run, results), `src/store/quizzes.ts` (presets and recent quizzes, key `jlpt.quizzes.v1`).
+
+- **Sources**, any combination across levels: vocabulary, grammar and kanji lessons, topics, conjugation forms (the forms of each level's drill step), reading and listening formats, My mistakes and Due for review. Quick select: everything finished on the path (a skipped step is not finished), all of a level, my mistakes, skipped steps, due for review; each adds to the selection, and Clear empties it.
+- **Options:** 10 / 20 / 30 / 50 / custom (1–200) questions, capped at what the selection has; the question types the selection can give; mixed or grouped by source; Practice (feedback after each question, Skip button and S key) or Test (results at the end, timer off or 5–60 min).
+- **Results:** overall, per source and per question type; wrong answers go to Mistakes (skipped ones do not); Retry wrong ones (wrong and skipped); same questions again; new questions; share; save as a preset. Test mode also shows every question again with the answers. Recent quizzes keep the last 10 with their scores, and Same questions retakes one with its seed.
+- **Share link:** `#/quiz/take/<seed>?src=…&types=…&n=…&order=…&mode=…&min=…&seed=…&fp=…`. The selection and seed give the same questions on any device. `fp` is a fingerprint of the questions: when the friend's app builds different ones (other content), the intro says so.
+
+Decisions (made without asking):
+- **One question per item** ("no repeated items"): a word, grammar point, kanji, topic question, conjugation of a word, reading question or listening item is asked at most once, even when two sources contain it. A grammar lesson therefore gives as many questions as it has points.
+- **Taught before use, per source:** a word question's wrong options are words of lessons at or before its own (in path order); a grammar pattern question offers only patterns taught by then; kanji questions use only words and kanji taught by that kanji lesson (easier levels count as taught; a wrong option still may not form any real word); conjugation questions use the words of easier levels and of this level's lessons before its drill step. A mistake or due card is asked as at its own step. Unit tests check all three and fail when the limits are removed.
+- **Even spread:** the sources take turns in a fixed order (level, kind, lesson), so the result does not depend on the order they were clicked; a source that runs out leaves its turns to the others. Each source also takes turns through the chosen types.
+- **Typed answers are Practice only.** Test mode is multiple choice, as in the exam; those types are greyed out there.
+- **Flash cards and the timed matching game are left out:** they are self-graded or timed, so scores could not be compared.
+- **Without a Japanese voice** a "hear a word" question shows the word in kana; listening items show their transcript, as elsewhere.
+- **My mistakes and Due for review in a link:** the link carries the item ids behind them, so a friend gets the same questions. In a preset they stay live (the lists at the time it is run).
+- **Offline:** all data and code are in the precache, so the builder and any quiz work offline once the app was installed or visited; the e2e test finishes a quiz with the network off. The draft selection is kept on reload but not when leaving the page (use a preset to keep one).
+- **Tests:** `tests/custom-quiz.test.ts` (sampling, spread, no repeats, cap, types, grouped order, taught before use, share-link round trip, a friend's identical questions, bad links, scoring), `e2e/custom-quiz.spec.ts` (build from Learn and a level page, keyboard and Skip, retry, Test mode with timer and Mistakes, share to a fresh device in Chinese, presets, offline, 375 px, desktop, dark mode, quick clicks).
+
 ## Clearing the N4–N1 word baseline (BUGS.md T-09)
 
 Decisions (no questions were asked; the owner was away):
