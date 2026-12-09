@@ -66,6 +66,8 @@ export const ExportSchema = z.object({
     done: z.record(z.string(), z.object({ at: z.number(), score: z.number().min(0).max(100).optional() })).default({}),
     // Skipped study-path steps; older exports do not have them.
     skipped: z.record(z.string(), z.number()).default({}),
+    // Best speed-round scores; older exports do not have them.
+    speed: z.record(z.string(), z.number().int().min(0)).default({}),
   }),
 })
 export type ExportFile = z.infer<typeof ExportSchema>
@@ -86,6 +88,7 @@ export function buildExport(progress: ProgressState, settings: SettingsState, no
       conj: progress.conj ?? {},
       done: progress.done ?? {},
       skipped: progress.skipped ?? {},
+      speed: progress.speed ?? {},
     },
   }
 }

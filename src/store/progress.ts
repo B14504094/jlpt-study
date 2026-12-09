@@ -37,6 +37,8 @@ export interface ProgressState {
    * A skipped step counts as complete until the learner unskips it; finishing it for real removes the entry.
    */
   skipped: Record<string, number>
+  /** Best speed-round score per lesson, keyed `<level>:<vocab|kanji>:<lesson>` (lib/speedRound.ts speedKey). */
+  speed: Record<string, number>
 }
 
 export interface DoneRecord {
@@ -58,6 +60,7 @@ export const EMPTY_PROGRESS: ProgressState = {
   conj: {},
   done: {},
   skipped: {},
+  speed: {},
 }
 
 interface ProgressActions {
@@ -76,6 +79,8 @@ interface ProgressActions {
   markDone: (key: string, score?: number) => void
   /** Skip a study-path step (it counts as complete), or take the skip back. */
   skipStep: (key: string) => void
+  /** Keeps a speed-round score when it beats the lesson's best. */
+  recordSpeed: (key: string, score: number) => void
   unskipStep: (...keys: string[]) => void
   /** Mark several steps done (without a score) and forget some keys of `done`, in one change. */
   settleSteps: (finish: string[], forget: string[]) => void
@@ -85,7 +90,7 @@ interface ProgressActions {
 
 export const PROGRESS_KEY = 'jlpt.progress.v1'
 
-const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped'] as const
+const FIELDS = ['cards', 'mistakes', 'days', 'checkpoints', 'unlocked', 'conj', 'done', 'skipped', 'speed'] as const
 
 /** The fields of a saved state that pass the same checks as an imported file; the rest fall back to empty. */
 function validFields(saved: unknown): { good: Partial<ProgressState>; bad: boolean } {
@@ -207,6 +212,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           return { done: { ...s.done, [key]: best === undefined ? { at: Date.now() } : { at: Date.now(), score: best } } }
         }),
       skipStep: (key) => set((s) => ({ skipped: { ...s.skipped, [key]: Date.now() } })),
+      recordSpeed: (key, score) => set((s) => (score > (s.speed?.[key] ?? 0) ? { speed: { ...s.speed, [key]: score } } : {})),
       unskipStep: (...keys) =>
         set((s) => {
           if (!keys.some((k) => k in s.skipped)) return {}
@@ -240,6 +246,6 @@ export const useProgress = create<ProgressState & ProgressActions>()(
 syncAcrossTabs(PROGRESS_KEY, () => useProgress.persist.rehydrate(), true)
 
 export function pickProgress(s: ProgressState): ProgressState {
-  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped } = s
-  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {} }
+  const { cards, mistakes, days, checkpoints, unlocked, conj, done, skipped, speed } = s
+  return { cards, mistakes, days, checkpoints, unlocked, conj: conj ?? {}, done: done ?? {}, skipped: skipped ?? {}, speed: speed ?? {} }
 }

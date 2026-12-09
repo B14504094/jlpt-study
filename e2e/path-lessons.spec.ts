@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { answerHandsOn } from './handsOn.ts'
 
 // The N5 path: conjugation lessons (lesson page, drill with Skip, 80% finishes the step), review steps
 // (a quiz on the steps since the last review), and the Home level card showing the path progress.
@@ -28,7 +29,12 @@ async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<s
     const key = await fingerprint(page)
     const right = known?.get(key)
     const kind = await question.getAttribute('data-kind')
-    if (kind === 'build') {
+    if (kind === 'write' || kind === 'parts' || kind === 'memory') {
+      // Tracing and memory pairs are answered right; a kanji is built from the parts learned the first time.
+      const answer = await answerHandsOn(page, kind, right)
+      if (kind === 'parts') learned.set(key, answer!)
+      continue
+    } else if (kind === 'build') {
       // Tap the tiles in the known order, or as shown; the book's order is revealed after checking.
       const order = right ? right.split(',') : null
       const n = await page.locator('[data-testid^="tile-"]').count()

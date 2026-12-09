@@ -258,7 +258,46 @@ export interface MatchQuestion extends QBase {
   seconds: number
 }
 
-export type Question = McQuestion | TypeQuestion | OrderQuestion | FlashQuestion | MatchQuestion | BuildQuestion | SpotQuestion
+/** Trace a kana or kanji stroke by stroke over its outline, in the right order and direction. */
+export interface WriteQuestion extends QBase {
+  kind: 'write'
+  char: string
+  /** KanjiVG stroke paths, in writing order (109 × 109 box). */
+  strokes: string[]
+  /** Kanji: its meaning; kana: none (the romaji is shown). */
+  meaning?: Localized
+  /** Kanji: readings shown with the meaning; kana: its romaji. */
+  readings: string[]
+}
+
+/** Build a kanji from its parts: pick every part of the kanji with this meaning and reading. */
+export interface PartsQuestion extends QBase {
+  kind: 'parts'
+  char: string
+  meaning: Localized
+  readings: string[]
+  tiles: string[]
+  /** Indexes into `tiles` of the kanji's parts, in writing order. */
+  answer: number[]
+}
+
+/** Memory pairs: cards face down, turn two at a time to find each pair. */
+export interface MemoryQuestion extends QBase {
+  kind: 'memory'
+  pairs: MatchPair[]
+}
+
+export type Question =
+  | McQuestion
+  | TypeQuestion
+  | OrderQuestion
+  | FlashQuestion
+  | MatchQuestion
+  | BuildQuestion
+  | SpotQuestion
+  | WriteQuestion
+  | PartsQuestion
+  | MemoryQuestion
 
 /** Questions with a single choice index as the answer (usable in tests). */
 export type ChoiceQuestion = McQuestion | OrderQuestion

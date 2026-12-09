@@ -51,5 +51,10 @@ export function levelFiles(l: 'N5' | 'N4' | 'N3' | 'N2' | 'N1') {
     grammar: readT<{ points: import('../src/data/schema.ts').GrammarPoint[] }>(`grammar/${c}.json`).points,
     listening: readT<{ items: import('../src/data/schema.ts').ListeningItem[] }>(`listening/${c}.json`).items,
     path: readT<import('../src/data/schema.ts').PathFile>(`path/${c}.json`),
+    kanji: readT<{ kanji: import('../src/data/schema.ts').Kanji[] }>(`kanji/${c}.json`).kanji,
+    strokes: readT<import('../src/data/schema.ts').StrokeFile>(`strokes/${c}.json`),
   }
 }
+
+/** Data files by path under src/data (stroke and parts files). */
+export const dataFile = <T,>(path: string) => read(path) as T

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { answerHandsOn } from './handsOn.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // Leaving a test or a practice session that is under way asks first (a data router with useBlocker).
@@ -23,6 +24,7 @@ async function noNavigation(page: Page) {
 async function answerOne(page: Page) {
   const q = page.getByTestId('question')
   const kind = await q.getAttribute('data-kind')
+  if ((await answerHandsOn(page, kind)) !== undefined) return
   if (kind === 'flash') {
     await page.getByTestId('flash-flip').click()
     await page.getByTestId('grade-4').click()

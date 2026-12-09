@@ -229,15 +229,17 @@ const SIZES = ['10', '20', '30'] as const
 export function KanaDrillPage() {
   const t = useT()
   const state = useLoad('kana-notes', loadKanaNotes)
+  // Strokes for writing: loaded beside the notes; without them (offline before they were saved) Write is off.
+  const strokes = useLoad('kana-strokes', () => loadStrokes('kana').catch(() => undefined))
   return (
     <div>
       <PageHeader title={t('kana.drill')} back="/kana" />
-      <Loaded state={state}>{(notes) => <KanaDrill notes={notes} />}</Loaded>
+      <Loaded state={state}>{(notes) => <KanaDrill notes={notes} strokes={strokes.status === 'ready' ? strokes.data : undefined} />}</Loaded>
     </div>
   )
 }
 
-function KanaDrill({ notes }: { notes: KanaNotes }) {
+function KanaDrill({ notes, strokes }: { notes: KanaNotes; strokes?: StrokeFile }) {
   const t = useT()
   const voice = useJapaneseVoice()
   const [scripts, setScripts] = useState<ScriptChoice>('hiragana')
@@ -247,9 +249,9 @@ function KanaDrill({ notes }: { notes: KanaNotes }) {
   const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('drill', null)
   const choosable = KANA_GROUPS.filter((g) => g !== 'sokuon' && g !== 'choon')
 
-  const choice = { scripts: (scripts === 'both' ? ['hiragana', 'katakana'] : [scripts]) as Script[], groups, mode, size: Number(size) }
+  const choice = { scripts: (scripts === 'both' ? ['hiragana', 'katakana'] : [scripts]) as Script[], groups, mode, size: Number(size), strokes }
   // Some choices have no kana at all (hiragana with only the katakana-only extended sounds): Start would open an empty session.
-  const empty = useMemo(() => buildKanaSession(choice, mulberry32(1)).length === 0, [scripts, groups, mode, size]) // eslint-disable-line react-hooks/exhaustive-deps
+  const empty = useMemo(() => buildKanaSession(choice, mulberry32(1)).length === 0, [scripts, groups, mode, size, strokes]) // eslint-disable-line react-hooks/exhaustive-deps
   const build = () => {
     const seed = randomSeed()
     setRun({ seed, questions: buildKanaSession(choice, mulberry32(seed)) })

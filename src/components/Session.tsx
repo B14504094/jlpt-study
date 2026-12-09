@@ -15,6 +15,8 @@ import { Loc } from './Loc.tsx'
 import { ConjItemRow } from './conj.tsx'
 import { CheckIcon, CrossIcon } from './icons.tsx'
 import { GrammarBrief, GrammarRow, VocabCard } from './items.tsx'
+import { MemoryView, PartsView, WriteView } from './handsOn.tsx'
+import { partsCorrect } from '../lib/kanjiPractice.ts'
 import { BuildView, FlashView, MatchView, McView, OrderView, SpotView, TypeView, builtSentence, completedSentence, onControl, spotFixed } from './questions.tsx'
 import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, Card, ProgressBar, btn } from './ui.tsx'
@@ -236,7 +238,7 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
   const g = firstId ? grammar.get(firstId) : undefined
   const sentence =
     q.kind === 'mc' || q.kind === 'order' ? completedSentence(q) : q.kind === 'build' ? builtSentence(q) : q.kind === 'spot' ? spotFixed(q) : undefined
-  const picked = q.kind === 'build' && typed ? typed.split(',').map(Number) : undefined
+  const picked = (q.kind === 'build' || q.kind === 'parts') && typed ? typed.split(',').map(Number) : undefined
 
   const quit = (
     <Link
@@ -342,6 +344,37 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
             }}
           />
         )}
+        {q.kind === 'write' && (
+          <WriteView
+            q={q}
+            revealed={feedback !== null}
+            onDone={(slips) => {
+              setTyped(String(slips))
+              record(q, slips === 0)
+            }}
+          />
+        )}
+        {q.kind === 'parts' && (
+          <PartsView
+            q={q}
+            picked={picked}
+            revealed={feedback !== null}
+            onSubmit={(chosen) => {
+              setTyped(chosen.join(','))
+              record(q, partsCorrect(q, chosen))
+            }}
+          />
+        )}
+        {q.kind === 'memory' && (
+          <MemoryView
+            q={q}
+            onDone={(missed) => {
+              for (const id of q.itemIds) answer([id], gradeFromAnswer(!missed.includes(id)), { clearMistake, kind: 'memory' })
+              setResults((r) => [...r, { correct: missed.length === 0, missedIds: missed }])
+              next()
+            }}
+          />
+        )}
         {q.kind === 'flash' && (
           <FlashView
             vocab={v}
@@ -410,6 +443,11 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
                     {q.reading}
                   </span>
                 )}
+              </p>
+            )}
+            {q.kind === 'write' && (
+              <p className="mt-1" data-testid="write-result">
+                {feedback ? t('q.write.clean') : t('q.write.slips', { n: Number(typed) || 0 })}
               </p>
             )}
             {sentence && (

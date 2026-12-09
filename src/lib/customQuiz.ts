@@ -10,7 +10,7 @@
  * before the level's drill step (or at an easier level). The authored questions (grammar, topics,
  * reading, listening) are checked for this by `npm run validate`.
  */
-import type { Cloze, ConjLessonId, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
+import type { Cloze, ConjLessonId, GrammarPoint, Kanji, Level, ListeningItem, PathFile, PathStep, ReadingFile, StrokeFile, TopicFile, TopicId, VocabItem } from '../data/schema.ts'
 import { LEVELS, TOPICS } from '../data/schema.ts'
 import { VERB_FORMS, isVerbGroup, type AdjForm, type VerbForm } from './conjugate.ts'
 import {
@@ -29,6 +29,7 @@ import {
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
 import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion } from './kanjiDrill.ts'
+import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
 import { pathStepKey } from './path.ts'
 import {
   canTypeReading,
@@ -72,6 +73,8 @@ export const QTYPES = [
   'transform',
   'reply',
   'numbers',
+  'parts',
+  'write',
 ] as const
 export type QType = (typeof QTYPES)[number]
 
@@ -79,7 +82,7 @@ export type QType = (typeof QTYPES)[number]
  * Types answered by typing or by tapping pieces: Practice mode only (Test mode is multiple choice, as in the
  * exam).
  */
-export const TYPED: ReadonlySet<QType> = new Set(['typedReading', 'conjTyped', 'dictation', 'typedCloze', 'build', 'spot', 'transform', 'numbers'])
+export const TYPED: ReadonlySet<QType> = new Set(['typedReading', 'conjTyped', 'dictation', 'typedCloze', 'build', 'spot', 'transform', 'numbers', 'parts', 'write'])
 /** Types that need the device's Japanese voice to be heard (without one the text is shown). */
 export const NEEDS_VOICE: ReadonlySet<QType> = new Set(['wordListen', 'dictation', 'minimalPair', 'numbers'])
 
@@ -134,7 +137,7 @@ export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
     case 'grammar':
       return GRAMMAR_QTYPES
     case 'kanji':
-      return ['kanji']
+      return ['kanji', 'parts', 'write']
     case 'topic':
       return ['topic', 'numbers']
     case 'conj':
@@ -144,7 +147,7 @@ export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
     case 'listening':
       return ['listening', 'reply']
     case 'item':
-      return [...VOCAB_QTYPES, ...GRAMMAR_QTYPES, 'kanji', 'topic', 'conjChoice', 'conjTyped', 'listening', 'reply', 'numbers']
+      return [...VOCAB_QTYPES, ...GRAMMAR_QTYPES, 'kanji', 'parts', 'write', 'topic', 'conjChoice', 'conjTyped', 'listening', 'reply', 'numbers']
   }
 }
 
@@ -229,6 +232,9 @@ export interface QuizContent {
   topics: ReadonlyMap<TopicId, TopicFile>
   /** Words of any level by id (kanji compounds can be from an easier level). */
   words: ReadonlyMap<string, VocabItem>
+  /** Kanji parts (building a kanji) and the strokes of the kanji asked about (tracing), when loaded. */
+  parts?: KanjiParts
+  strokes?: StrokeFile
 }
 
 export interface QuizLevel {
@@ -367,11 +373,16 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
   }
   for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
   const allWords = new Set([...content.words.values()].map((v) => v.word))
+  const { parts, strokes } = content
+  const types: QType[] = ['kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
   return {
     key: k.id,
     source,
-    types: ['kanji'],
-    make: (_type, rng) => {
+    types,
+    make: (type, rng) => {
+      // Wrong parts come from the kanji taught by this lesson.
+      if (type === 'parts') return parts && partsQuestion(k, parts, pool, rng)
+      if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
       const r = rng()
       const inWord =
         r < 0.35
@@ -679,7 +690,11 @@ export function quizFingerprint(questions: readonly QuizQuestion[]): string {
                 ? `${q.tiles.join('/')}|${JSON.stringify(q.orders)}`
                 : q.kind === 'spot'
                   ? `${q.parts.join('/')}|${q.answer}`
-                  : q.kind
+                  : q.kind === 'parts'
+                    ? `${q.char}|${q.tiles.join('/')}`
+                    : q.kind === 'write'
+                      ? q.char
+                      : q.kind
       return `${x.source}|${x.type}|${q.itemIds.join(',')}|${body}`
     })
     .join('\n')
@@ -772,6 +787,23 @@ export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Lev
     if ((LEVELS as readonly string[]).includes(l)) need.add(l as Level)
   }
   return LEVELS.filter((l) => need.has(l))
+}
+
+/** Kanji lessons a quiz asks about (their strokes are loaded for tracing): kanji sources and listed kanji ids. */
+export function kanjiLessonsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>, levels: ReadonlyMap<Level, Pick<QuizLevel, 'kanji'>>): { level: Level; lesson: number }[] {
+  const out = new Map<string, { level: Level; lesson: number }>()
+  for (const key of config.sources) {
+    const s = parseSource(key)
+    const lesson = s?.kind === 'kanji' ? Number(s.id) : NaN
+    if (s && Number.isInteger(lesson)) out.set(`${s.level}:${lesson}`, { level: s.level, lesson })
+  }
+  for (const id of Object.values(config.lists ?? {}).flat()) {
+    if (!/^n[1-5]-k-/.test(id)) continue
+    const level = id.slice(0, 2).toUpperCase() as Level
+    const k = levels.get(level)?.kanji.find((x) => x.id === id)
+    if (k) out.set(`${level}:${k.lesson}`, { level, lesson: k.lesson })
+  }
+  return [...out.values()]
 }
 
 /** Topics a quiz needs: topic sources, and the topics of the topic questions among the mistakes and due cards. */

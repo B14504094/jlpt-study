@@ -3,7 +3,7 @@
  * picked by weight (the kinds the learner makes mistakes in come up more, kinds switched off in Settings
  * never), then the session is ordered so no kind comes more than twice in a row.
  */
-import type { GrammarPoint, ListeningItem, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
 import { conjQuestionForId, drillable } from './conjDrill.ts'
 import {
   buildQuestion,
@@ -31,7 +31,7 @@ import {
   type Hearable,
   type StepCtx,
 } from './practiceGen.ts'
-import { mixTypes, pickType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { mixTypes, pickType, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import {
   canTypeReading,
   flashQuestion,
@@ -47,6 +47,7 @@ import {
 import { shuffle, type Rng } from './rng.ts'
 import type { NumberKind, Question } from './types.ts'
 import type { Conjugable } from './wordClass.ts'
+import { kanjiWriteQuestion, partsQuestion, pickGame, vocabMemoryQuestion, type KanjiParts } from './kanjiPractice.ts'
 
 // ---------- what a step has taught ----------
 
@@ -202,7 +203,10 @@ export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly 
   const known = opts.known ?? new Set<string>()
   const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
   const env = opts.ctx && genEnv(opts.ctx)
-  const wantMatch = lesson.length >= 4 && typeAllowed('match', opts.prefs)
+  // The session ends with a game: the matching game or memory pairs.
+  const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
+  const end = game === 'memory' ? vocabMemoryQuestion(lesson, rng) : game === 'match' ? matchQuestion(lesson, rng) : undefined
+  const wantMatch = !!end
   const used = new Map<PracticeType, number>()
   const qs = fillSlots(
     wantMatch ? size - 1 : size,
@@ -216,7 +220,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly 
   )
   // Never short: a meaning question for each slot no kind could fill.
   for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) qs.push(vocabMeaningQuestion(order[i % order.length], pool, 'ja2m', rng))
-  return [...mixTypes(qs, rng), ...(wantMatch ? [matchQuestion(lesson, rng)] : [])]
+  return [...mixTypes(qs, rng), ...(end ? [end] : [])]
 }
 
 /** A grammar lesson's practice: a blank for every point first, then every kind of sentence question, mixed. */
@@ -273,6 +277,11 @@ export interface MistakesOptions {
   ctxOf?: (id: string) => StepCtx | undefined
   /** A listening item by id (for best-reply questions). */
   listening?: (id: string) => ListeningItem | undefined
+  /** A kanji by id, with the kanji taught by its lesson (for building it from parts). */
+  kanji?: (id: string) => { kanji: Kanji; taught: readonly Kanji[] } | undefined
+  /** Kanji parts and strokes, when loaded: a missed kanji may then be built or traced. */
+  parts?: KanjiParts
+  strokes?: StrokeFile
 }
 
 /** Re-test missed items with every kind of active question their content allows, mixed. */
@@ -305,6 +314,19 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
       }
       const it = opts.listening?.(id)
       if (it && it.format === 'quick') return { kinds: ['reply'], make: () => replyQuestion(it) }
+      const kanji = opts.kanji?.(id)
+      if (kanji) {
+        const k = kanji.kanji
+        return {
+          kinds: ['kanji', 'parts', 'write'],
+          make: (kind) =>
+            kind === 'parts'
+              ? opts.parts && partsQuestion(k, opts.parts, kanji.taught, rng)
+              : kind === 'write'
+                ? opts.strokes && kanjiWriteQuestion(k, opts.strokes)
+                : lookup.other?.(id, rng),
+        }
+      }
       const other = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)
       return other ? { kinds: ['meaning'], make: () => other } : { kinds: [], make: () => undefined }
     },

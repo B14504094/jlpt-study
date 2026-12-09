@@ -279,6 +279,14 @@ export function loadStrokes(set: 'kana'): Promise<StrokeFile> {
   return cached(strokeCache, set, () => import('./strokes/kana.json').then((m) => m.default as StrokeFile))
 }
 
+let partsPromise: Promise<Readonly<Record<string, readonly string[]>>> | undefined
+/** The parts each kanji is first split into (from KanjiVG; for building a kanji). */
+export function loadKanjiParts(): Promise<Readonly<Record<string, readonly string[]>>> {
+  partsPromise ??= import('./kanjiParts.json').then((m) => m.default as Record<string, string[]>)
+  partsPromise.catch(() => (partsPromise = undefined))
+  return partsPromise
+}
+
 let guidePromise: Promise<Guide> | undefined
 export function loadGuide(): Promise<Guide> {
   guidePromise ??= import('./guide.json').then((m) => m.default as Guide)

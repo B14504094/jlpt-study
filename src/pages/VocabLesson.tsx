@@ -6,6 +6,7 @@ import { useProgress } from '../store/progress.ts'
 import { VocabCard } from '../components/items.tsx'
 import { PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, learnedCount } from './common.tsx'
+import { SpeedLink } from './Speed.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 export function VocabLessonPage() {
@@ -75,7 +76,10 @@ function VocabLessonBody({ level, items, lesson }: { level: Level; items: VocabI
           <VocabCard key={v.id} item={v} id={v.id} />
         ))}
       </div>
-      <div className="mt-5">{practice('w-full')}</div>
+      <div className="mt-5 grid gap-2 sm:grid-cols-2">
+        {practice('w-full')}
+        <SpeedLink level={level} kind="vocab" lesson={lesson} className="w-full" />
+      </div>
       <LessonNav base={`/level/${level}/vocab`} lesson={lesson} count={levelInfo(level).vocabLessons} order={vocabLessonOrder(level)} />
     </div>
   )

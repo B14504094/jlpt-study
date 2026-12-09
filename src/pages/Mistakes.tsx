@@ -1,6 +1,8 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { useAllData, type AllData } from '../data/index.ts'
+import { loadAllIndexed, loadKanjiParts, loadKanjiStrokes, useAllData, useLoad, type AllData } from '../data/index.ts'
+import type { StrokeFile } from '../data/schema.ts'
+import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { useT, type Key } from '../i18n/index.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { isNumberId, lessonCtx } from '../lib/practiceGen.ts'
@@ -131,15 +133,36 @@ function MistakesList({ all }: { all: AllData }) {
 export function MistakesPracticePage() {
   const t = useT()
   const state = useAllData()
+  // Parts and strokes of the missed kanji, so they can come back as building or tracing questions (without
+  // them, offline before they were saved, only the other kanji questions come).
+  const hands = useLoad('mistakes-hands', () => loadHands().catch(() => ({})))
   return (
     <div>
       <PageHeader title={t('mistakes.practice')} back="/mistakes" />
-      <Loaded state={state}>{(all) => <MistakesRun all={all} />}</Loaded>
+      <Loaded state={state}>{(all) => (hands.status === 'loading' ? null : <MistakesRun all={all} hands={hands.status === 'ready' ? hands.data : {}} />)}</Loaded>
     </div>
   )
 }
 
-function MistakesRun({ all }: { all: AllData }) {
+interface Hands {
+  parts?: KanjiParts
+  strokes?: StrokeFile
+}
+
+async function loadHands(): Promise<Hands> {
+  const ids = Object.keys(useProgress.getState().mistakes)
+  if (!ids.some((id) => /^n[1-5]-k-/.test(id))) return {}
+  const all = await loadAllIndexed()
+  const keys = new Map<string, { level: AllData['levels'][number]['level']; lesson: number }>()
+  for (const id of ids) {
+    const k = all.kanji.get(id)
+    if (k) keys.set(`${k.level}:${k.lesson}`, { level: k.level, lesson: k.lesson })
+  }
+  const [parts, ...files] = await Promise.all([loadKanjiParts(), ...[...keys.values()].map((x) => loadKanjiStrokes(x.level, x.lesson))])
+  return { parts, strokes: Object.assign({}, ...files) as StrokeFile }
+}
+
+function MistakesRun({ all, hands }: { all: AllData; hands: Hands }) {
   const voice = useJapaneseVoice()
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
@@ -153,7 +176,20 @@ function MistakesRun({ all }: { all: AllData }) {
     }
     const listening = new Map<string, ListeningItem>(all.levels.flatMap((l) => l.listening.map((it) => [it.id, it] as const)))
     const prefs = typePrefs(useSettings.getState().offTypes, mistakes, voice)
-    return { seed, questions: buildMistakesPractice(ids, lookupOf(all), { prefs, ctxOf, listening: (id) => listening.get(id) }, mulberry32(seed)) }
+    const kanji = (id: string) => {
+      const k = all.kanji.get(id)
+      const data = k && all.byLevel.get(k.level)
+      return k && data ? { kanji: k, taught: data.kanji.filter((o) => o.lesson <= k.lesson) } : undefined
+    }
+    return {
+      seed,
+      questions: buildMistakesPractice(
+        ids,
+        lookupOf(all),
+        { prefs, ctxOf, listening: (id) => listening.get(id), kanji, parts: hands.parts, strokes: hands.strokes },
+        mulberry32(seed),
+      ),
+    }
   }
   // Frozen per run: answering correctly removes items from the list while the session is open.
   const [run, setRun] = useState(build)

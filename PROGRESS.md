@@ -209,3 +209,21 @@ Not done:
 - N1 has no sentence dictation: all of its exercise sentences are longer than 18 kana. Its words are dictated instead.
 
 Status: pushed as 4d582ee and deployed. The first live run failed 1 of 84: the review-step test drew a sentence-building question on its random seed, and its helper could not answer it (or tell dictation questions apart, since they all show the same text). The helpers now read each question's kind and items (ba93fc9). Live tests: 84 of 84 passed.
+
+## Hands-on question types, batch 2
+
+Request: handwriting, kanji building, memory pairs and the speed round (speaking left out on request: no code, no setting).
+
+What was built:
+- **Stroke data**: KanjiVG (r20260714, CC BY-SA 3.0) downloaded into the git-ignored raw/kanjivg/. `npm run data:strokes` already wrote the stroke paths per level; the new `npm run data:parts` (scripts/import-parts.ts, scripts/lib/kanjiParts.ts) writes src/data/kanjiParts.json: each kanji's first split into parts, kept only when every stroke sits in a named part and every part is a plain CJK character (a part split around another, 囗 in 国, counts once). Kanji with parts: N5 29 of 79, N4 105/166, N3 239/367, N2 281/367, N1 920/1232.
+- **Handwriting** (src/lib/strokes.ts, WriteView in src/components/handsOn.tsx): trace a kanji (meaning and readings shown) or a kana (romaji shown) stroke by stroke on a canvas over its outline, with mouse, pen or touch. Each stroke is resampled and compared with the expected one: a stroke drawn backwards is a direction slip, a later stroke drawn first is an order slip, anything else a shape slip. After a slip the stroke turns amber with a red dot at its start; three slips draw it in. H (or the button) shows the next stroke, counted as a slip. Right only with no slips. Over every stroke of every kana and kanji: an exact trace is always accepted, every later stroke drawn first is flagged, and a reversed long stroke is caught except where a stroke is its own reverse.
+- **Kanji building** (PartsView): the meaning (with the kanji hidden, ○) and readings, six tiles; pick the kanji's parts in any order, number keys 1–6 and Enter. Wrong tiles are parts of kanji taught by then (then common parts), never one of the answer's own parts.
+- **Memory pairs** (MemoryView): turn two cards at a time to match word ↔ meaning (vocabulary practice) or kanji ↔ reading (kanji practice). No two words share a meaning, and no reading card fits two kanji. A pair is missed only when a card of it is turned wrongly after its partner was seen; missed pairs go to Mistakes. Arrow keys move between cards.
+- **Speed round** (src/lib/speedRound.ts, src/pages/Speed.tsx; button on every vocabulary and kanji lesson page): 60 seconds of yes/no ("食べる: to eat?") or one-of-two meanings, keys 1/← and 2/→, S skips. A wrong meaning is never one the word shares. A short lesson is topped up with earlier lessons of the path. The best score of each lesson is kept (progress `speed`, in exports; older exports load with none). Every answer counts for review; wrong ones go to Mistakes.
+- **Where they come up**: kanji practice (tracing or building for about half the lesson's kanji, mixed in, memory pairs last), vocabulary practice (ends with the matching game or memory pairs, by weight), the kana drill's new Write mode, Mistakes (a missed kanji can come back as building or tracing), custom quizzes with kanji sources (building and tracing in Practice mode only) and the path's review steps. Settings has a switch for each of the three kinds.
+- **Tests**: tests/hands-on.test.ts (stroke matcher on every stroke, parts on every kanji lesson of every level, memory and speed-round answers on every lesson, the store and export, the custom quiz and Mistakes); 15 mutations, all caught (one more, keeping the game last, is equivalent: mixing already keeps it last). e2e/hands-on.spec.ts has one test per kind (phone light English, desktop dark Chinese), drawing with the mouse along the outline. The older e2e answer loops use the new e2e/handsOn.ts helper.
+
+Fixed on the way:
+- A short stroke drawn backwards counted as right; direction now goes by the better fit.
+- A Chinese meaning gave the kanji away when building it (間 in 空間).
+- The speed round's red ring stayed on the next question, and it had no way to quit.

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { answerHandsOn } from './handsOn.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
 
 // A mobile-emulated page widens its layout viewport to fit overflowing content, which hides the bug; use a plain 375 px window.
@@ -108,6 +109,8 @@ async function advanceTo(page: Page, want: string) {
   for (let i = 0; i < 30; i++) {
     const kind = await q.getAttribute('data-kind')
     if (kind === want) return true
+    if (kind === 'memory') return false
+    if ((await answerHandsOn(page, kind)) !== undefined) continue
     if (kind === 'flash') {
       await page.getByTestId('flash-flip').click()
       await page.getByTestId('grade-4').click()

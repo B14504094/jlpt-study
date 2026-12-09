@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { toRomaji } from 'wanakana'
+import { answerHandsOn } from './handsOn.ts'
 import vocab from '../src/data/vocab/n5.json' with { type: 'json' }
 import { VERB_FORMS, conjugate } from '../src/lib/conjugate.ts'
 import en from '../src/i18n/en.json' with { type: 'json' }
@@ -40,7 +41,7 @@ async function answerOne(page: Page): Promise<boolean> {
       await page.getByTestId(`match-right-${id}`).click()
     }
     await page.getByTestId('next').click()
-  } else {
+  } else if ((await answerHandsOn(page, kind)) === undefined) {
     throw new Error(`unknown question kind: ${kind}`)
   }
   return true

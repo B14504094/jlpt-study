@@ -31,6 +31,9 @@ export const PRACTICE_TYPES = [
   'topic',
   'reading',
   'listening',
+  'write',
+  'parts',
+  'memory',
 ] as const
 export type PracticeType = (typeof PRACTICE_TYPES)[number]
 
@@ -52,6 +55,9 @@ export const SWITCHABLE = [
   'pattern',
   'reply',
   'numbers',
+  'write',
+  'parts',
+  'memory',
 ] as const satisfies readonly PracticeType[]
 
 /** The name of each switchable kind (an i18n key). */
@@ -72,6 +78,9 @@ export const TYPE_LABEL: Record<(typeof SWITCHABLE)[number], `quiz.type.${string
   pattern: 'quiz.type.pattern',
   reply: 'quiz.type.reply',
   numbers: 'quiz.type.numbers',
+  write: 'quiz.type.write',
+  parts: 'quiz.type.parts',
+  memory: 'quiz.type.memory',
 }
 
 /** The learner's practice preferences: kinds switched off in Settings, weights from the Mistakes list, a voice. */
@@ -94,6 +103,12 @@ export function practiceType(q: Question): PracticeType {
       return 'build'
     case 'spot':
       return 'spot'
+    case 'write':
+      return 'write'
+    case 'parts':
+      return 'parts'
+    case 'memory':
+      return 'memory'
     case 'type':
       if (q.variant === 'dictation') return 'dictation'
       if (q.variant === 'cloze') return 'typedCloze'
@@ -163,11 +178,13 @@ export function longRuns(questions: readonly Question[], max = MAX_RUN): number 
 
 /**
  * The questions in a mixed order with no more than `max` of one kind in a row, where the kinds allow it:
- * each turn takes the next question of the kind with the most left that may come next. A matching game stays last.
+ * each turn takes the next question of the kind with the most left that may come next. A matching or memory game
+ * stays last.
  */
+export const isGame = (q: Question) => q.kind === 'match' || q.kind === 'memory'
+
 export function mixTypes<T extends Question>(questions: readonly T[], rng: Rng, max = MAX_RUN): T[] {
-  const last = questions.filter((q) => q.kind === 'match')
-  return [...mixBy(questions.filter((q) => q.kind !== 'match'), practiceType, rng, max), ...last]
+  return [...mixBy(questions.filter((q) => !isGame(q)), practiceType, rng, max), ...questions.filter(isGame)]
 }
 
 /** mixTypes for anything with a kind (custom quiz questions carry their source and type around the question). */

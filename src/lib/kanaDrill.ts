@@ -1,12 +1,12 @@
 /** Kana drills: recognition, picking, listening, typing, and the quick test that skips the kana module. */
-import type { KanaGroup } from '../data/schema.ts'
+import type { KanaGroup, StrokeFile } from '../data/schema.ts'
 import { LOOK_ALIKE, kanaList, type KanaEntry, type Script } from './kanaChart.ts'
 import { arrange } from './questions.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
-import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
+import { ja, loc, type McQuestion, type Question, type TypeQuestion, type WriteQuestion } from './types.ts'
 
-export type KanaMode = 'read' | 'pick' | 'listen' | 'type'
-export const KANA_MODES: readonly KanaMode[] = ['read', 'pick', 'listen', 'type']
+export type KanaMode = 'read' | 'pick' | 'listen' | 'type' | 'write'
+export const KANA_MODES: readonly KanaMode[] = ['read', 'pick', 'listen', 'type', 'write']
 
 /** Groups whose kana can be typed one by one (extended combinations have no single romaji spelling). */
 const TYPEABLE: readonly KanaGroup[] = ['seion', 'dakuon', 'handakuon', 'yoon']
@@ -60,16 +60,32 @@ export function kanaTypeQuestion(e: KanaEntry): TypeQuestion {
   return { kind: 'type', qid: qid('type', e), itemIds: [], word: e.char, reading: e.char, accept: [e.romaji, ...(e.accept ?? [])], input: 'romaji' }
 }
 
+/** Trace a kana stroke by stroke (KanjiVG strokes; the kana drill does not track items). */
+export function kanaWriteQuestion(e: KanaEntry, strokes: StrokeFile): WriteQuestion | undefined {
+  const paths = strokes[e.char]
+  if (!paths?.length) return undefined
+  return { kind: 'write', qid: qid('write', e), itemIds: [], char: e.char, strokes: [...paths], readings: [e.romaji] }
+}
+
 export interface KanaDrillOptions {
   scripts: readonly Script[]
   groups: readonly KanaGroup[]
   mode: KanaMode
   size: number
+  /** Stroke paths of the kana (writing needs them; without, writing has no questions). */
+  strokes?: StrokeFile
 }
 
 export function buildKanaSession(opts: KanaDrillOptions, rng: Rng): Question[] {
   const pool = opts.scripts.flatMap((s) => kanaList(s, opts.groups))
-  const candidates = opts.mode === 'type' ? pool.filter((e) => TYPEABLE.includes(e.group)) : pool
+  const candidates =
+    opts.mode === 'type'
+      ? pool.filter((e) => TYPEABLE.includes(e.group))
+      : opts.mode === 'write'
+        ? // One character to trace (きゃ is two kana: trace き and ゃ on their own).
+          pool.filter((e) => [...e.char].length === 1 && !!opts.strokes?.[e.char])
+        : pool
+  if (opts.mode === 'write') return sample(candidates, opts.size, rng).map((e) => kanaWriteQuestion(e, opts.strokes!)!)
   return sample(candidates, opts.size, rng).map((e) => {
     // Distractors come from the same script.
     const same = pool.filter((o) => o.script === e.script)
@@ -80,7 +96,7 @@ export function buildKanaSession(opts: KanaDrillOptions, rng: Rng): Question[] {
         return kanaPickQuestion(e, same, rng)
       case 'listen':
         return kanaListenQuestion(e, same, rng)
-      case 'type':
+      default:
         return kanaTypeQuestion(e)
     }
   })

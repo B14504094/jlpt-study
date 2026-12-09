@@ -124,7 +124,8 @@ test('Test mode from a level page: timer, no answers until the end, wrong answer
   const correct = Number((await page.getByTestId('quiz-score').innerText()).match(/^(\d+)/)![1])
   if (correct < 6) {
     await page.goto('./#/mistakes')
-    await expect(page.getByTestId('mistakes-list')).toBeVisible()
+    // The list loads every level's words (slow while the whole suite runs at once).
+    await expect(page.getByTestId('mistakes-list')).toBeVisible({ timeout: 15_000 })
   }
 })
 

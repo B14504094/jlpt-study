@@ -1,9 +1,9 @@
 import { useMemo, useRef, useState } from 'react'
 import { useParams } from 'react-router'
-import { loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
-import type { VocabItem } from '../data/schema.ts'
+import { loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import type { StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { buildKanjiSession } from '../lib/kanjiDrill.ts'
+import { buildKanjiPractice, type KanjiParts } from '../lib/kanjiPractice.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { buildGrammarPractice, buildVocabPractice } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
@@ -25,25 +25,45 @@ export function PracticePage() {
   const level = parseLevelParam(params.level)
   const kind = params.kind
   const lesson = Number(params.lesson)
-  const state = useLoad(level ? `practice-${level}-${kind}` : undefined, async () => {
+  const state = useLoad(level ? `practice-${level}-${kind}-${kind === 'kanji' ? lesson : ''}` : undefined, async () => {
     const data = await loadLevel(level!)
     // The words under a kanji may be from an easier level: resolve them by id across levels.
     const words = new Map<string, VocabItem>(data.vocabById)
+    let strokes: StrokeFile | undefined
+    let parts: KanjiParts | undefined
     if (kind === 'kanji') {
       const missing = [...new Set(data.kanji.flatMap((k) => k.compounds))].filter((id) => !words.has(id))
       for (const v of await loadVocabItems(missing)) words.set(v.id, v)
+      // Tracing and building the kanji: without the files (offline before they were saved) those kinds stay out.
+      ;[strokes, parts] = await Promise.all([loadKanjiStrokes(level!, lesson).catch(() => undefined), loadKanjiParts().catch(() => undefined)])
     }
-    return { data, words }
+    return { data, words, strokes, parts }
   })
   if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return (
     <Loaded state={state}>
-      {({ data, words }) => <PracticeRun key={`${level}-${kind}-${lesson}`} data={data} words={words} kind={kind} lesson={lesson} />}
+      {({ data, words, strokes, parts }) => (
+        <PracticeRun key={`${level}-${kind}-${lesson}`} data={data} words={words} strokes={strokes} parts={parts} kind={kind} lesson={lesson} />
+      )}
     </Loaded>
   )
 }
 
-function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: ReadonlyMap<string, VocabItem>; kind: Kind; lesson: number }) {
+function PracticeRun({
+  data,
+  words,
+  strokes,
+  parts,
+  kind,
+  lesson,
+}: {
+  data: LevelData
+  words: ReadonlyMap<string, VocabItem>
+  strokes?: StrokeFile
+  parts?: KanjiParts
+  kind: Kind
+  lesson: number
+}) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
   const level = data.level
@@ -63,14 +83,18 @@ function PracticeRun({ data, words, kind, lesson }: { data: LevelData; words: Re
       const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
       return buildVocabPractice(items, data.vocab, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson) }, rng)
     }
-    if (kind === 'kanji') return buildKanjiSession(data.kanji.filter((k) => k.lesson === lesson), data.kanji, words, rng)
+    if (kind === 'kanji') {
+      // Wrong parts come from kanji taught by this lesson (kanji lessons are taught in number order).
+      const taught = data.kanji.filter((k) => k.lesson <= lesson)
+      return buildKanjiPractice(data.kanji.filter((k) => k.lesson === lesson), data.kanji, words, { prefs, strokes, parts, taught }, rng)
+    }
     return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
       data.grammar,
       { prefs, ctx: lessonCtx(data, 'grammar', lesson) },
       rng,
     )
-  }, [data, words, kind, lesson, seed])
+  }, [data, words, strokes, parts, kind, lesson, seed])
 
   const exitTo = `/level/${level}/${kind}/${lesson}`
   return (

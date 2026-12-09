@@ -13,6 +13,7 @@ import { VocabCard } from '../components/items.tsx'
 import { StrokeOrder } from '../components/study.tsx'
 import { Card, Chip, PageHeader, ProgressBar, SpeakButton, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle, learnedCount } from './common.tsx'
+import { SpeedLink } from './Speed.tsx'
 import { LessonNav } from './VocabLesson.tsx'
 
 /** Kana reading without the KANJIDIC2 marks (`.` before okurigana, `-` for affixes). */
@@ -106,7 +107,10 @@ function KanjiLesson({ level, items, lesson }: { level: Level; items: Kanji[]; l
           <KanjiCard key={k.id} kanji={k} />
         ))}
       </div>
-      <div className="mt-5">{practice('w-full')}</div>
+      <div className="mt-5 grid gap-2 sm:grid-cols-2">
+        {practice('w-full')}
+        <SpeedLink level={level} kind="kanji" lesson={lesson} className="w-full" />
+      </div>
       <LessonNav base={`/level/${level}/kanji`} lesson={lesson} count={levelInfo(level).kanjiLessons} />
     </div>
   )
