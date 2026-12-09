@@ -60,6 +60,10 @@
           "lesson": 3
         },
         {
+          "kind": "review",
+          "n": 1
+        },
+        {
           "kind": "vocab",
           "lesson": 4
         },
@@ -111,6 +115,10 @@
         {
           "kind": "vocab",
           "lesson": 9
+        },
+        {
+          "kind": "review",
+          "n": 2
         }
       ]
     },
@@ -160,6 +168,10 @@
         {
           "kind": "reading",
           "format": "short"
+        },
+        {
+          "kind": "review",
+          "n": 3
         }
       ]
     },
@@ -209,6 +221,10 @@
         {
           "kind": "listening",
           "format": "quick"
+        },
+        {
+          "kind": "review",
+          "n": 4
         }
       ]
     },
@@ -273,6 +289,10 @@
           "lesson": 25
         },
         {
+          "kind": "review",
+          "n": 5
+        },
+        {
           "kind": "vocab",
           "lesson": 26
         },
@@ -322,6 +342,10 @@
           "lesson": 30
         },
         {
+          "kind": "review",
+          "n": 6
+        },
+        {
           "kind": "vocab",
           "lesson": 31
         },
@@ -352,6 +376,10 @@
         {
           "kind": "listening",
           "format": "task"
+        },
+        {
+          "kind": "review",
+          "n": 7
         }
       ]
     },
@@ -397,6 +425,10 @@
         {
           "kind": "vocab",
           "lesson": 38
+        },
+        {
+          "kind": "review",
+          "n": 8
         }
       ]
     },
@@ -450,6 +482,10 @@
         {
           "kind": "reading",
           "format": "integrated"
+        },
+        {
+          "kind": "review",
+          "n": 9
         }
       ]
     },
@@ -499,6 +535,10 @@
         {
           "kind": "listening",
           "format": "point"
+        },
+        {
+          "kind": "review",
+          "n": 10
         }
       ]
     },
@@ -544,6 +584,10 @@
         {
           "kind": "vocab",
           "lesson": 52
+        },
+        {
+          "kind": "review",
+          "n": 11
         }
       ]
     },
@@ -597,6 +641,10 @@
         {
           "kind": "reading",
           "format": "thematic"
+        },
+        {
+          "kind": "review",
+          "n": 12
         }
       ]
     },
@@ -646,6 +694,10 @@
         {
           "kind": "listening",
           "format": "summary"
+        },
+        {
+          "kind": "review",
+          "n": 13
         }
       ]
     },
@@ -691,6 +743,10 @@
         {
           "kind": "topic",
           "topic": "yojijukugo"
+        },
+        {
+          "kind": "review",
+          "n": 14
         }
       ]
     },
@@ -740,6 +796,10 @@
         {
           "kind": "reading",
           "format": "info"
+        },
+        {
+          "kind": "review",
+          "n": 15
         }
       ]
     },
@@ -791,6 +851,10 @@
           "topic": "loanwords"
         },
         {
+          "kind": "review",
+          "n": 16
+        },
+        {
           "kind": "listening",
           "format": "integrated"
         },
@@ -838,6 +902,10 @@
         {
           "kind": "vocab",
           "lesson": 80
+        },
+        {
+          "kind": "review",
+          "n": 17
         },
         {
           "kind": "vocab",
@@ -889,6 +957,10 @@
           "lesson": 36
         },
         {
+          "kind": "review",
+          "n": 18
+        },
+        {
           "kind": "kanji",
           "lesson": 37
         },
@@ -903,6 +975,10 @@
         {
           "kind": "topic",
           "topic": "confusables"
+        },
+        {
+          "kind": "review",
+          "n": 19
         }
       ]
     },
@@ -913,15 +989,15 @@
         "zhHant": "考試練習"
       },
       "about": {
-        "en": "Take the timed N2 mock exam, review what you missed, then pass the checkpoint to finish N2.",
-        "zhHant": "完成限時的 N2 模擬考並複習錯題，再通過關卡測驗，完成 N2。"
+        "en": "Pass the checkpoint to finish N2, then take the timed N2 mock exam as the last step and review what you missed.",
+        "zhHant": "先通過關卡測驗完成 N2，最後完成限時的 N2 模擬考並複習錯題。"
       },
       "steps": [
         {
-          "kind": "mock"
+          "kind": "checkpoint"
         },
         {
-          "kind": "checkpoint"
+          "kind": "mock"
         }
       ]
     }

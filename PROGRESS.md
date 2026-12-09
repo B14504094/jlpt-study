@@ -172,4 +172,5 @@ Decisions:
 Status per level:
 - N5: 107 steps (was 90): 7 conjugation lessons replace the drill step, 11 reviews, checkpoint then mock exam last. Pushed as f3fc3e6 and deployed. Live tests: 72 passed, 2 flaky (their trace files were removed by a local run at the same time; both passed on retry), so 74/74.
 - N4: 111 steps (was 94): 7 conjugation lessons (potential before grammar 1, volitional before 2, ば before 3, imperative before 4, passive, causative and causative-passive before 8) replace the drill step, 11 reviews, checkpoint then mock exam last. Pushed as 40dcb76 and deployed. Live tests: 74 passed; the new N4 path test read the step list before the live page had drawn it (it now waits for the last step) and then passed, so 75/75.
-- N3: 209 steps (was 188): 21 reviews, checkpoint then mock exam last; N3 keeps the one drill step of all verb forms (every form is taught by N4).
+- N3: 209 steps (was 188): 21 reviews, checkpoint then mock exam last; N3 keeps the one drill step of all verb forms (every form is taught by N4). Pushed as a14ce17 and deployed. Live tests: 75 of 75 passed.
+- N2: 186 steps (was 167): 19 reviews, checkpoint then mock exam last; one drill step of all verb forms.
