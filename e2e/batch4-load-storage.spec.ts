@@ -151,8 +151,10 @@ test('Search loads a compact index, not every lesson, and answers within a secon
 
   const started = Date.now()
   await page.getByTestId('search-input').fill('taberu')
-  await expect(page.getByTestId('search-vocab').getByText('食べる').first()).toBeVisible()
+  await expect(page.getByTestId('search-vocab')).toBeVisible()
   expect(Date.now() - started, 'results after typing (ms)').toBeLessThan(1000)
+  // 食べる as the index row has it, or as the full card shows it with furigana (食たべる).
+  await expect(page.getByTestId('search-vocab')).toContainText(/食(た)?べる/)
   // The words shown get their full cards.
   await expect(page.getByTestId('search-vocab').getByTestId('search-index-row')).toHaveCount(0)
   await page.waitForLoadState('networkidle')
@@ -170,7 +172,7 @@ test('Search answers a query in the link as soon as the index is in, with kanji 
   // The kanji itself comes before the words written with it.
   const order = await page.getByTestId('search-results').locator('section').evaluateAll((s) => s.map((x) => x.getAttribute('data-testid')))
   expect(order[0]).toBe('search-kanji')
-  await expect(page.getByTestId('search-vocab')).toContainText('食べる')
+  await expect(page.getByTestId('search-vocab')).toContainText(/食(た)?べる/)
   await page.getByTestId('search-input').fill('particles')
   await expect(page.getByTestId('search-topics').getByTestId('search-topic-row').first()).toHaveAttribute('href', /#\/topic\/particles\?level=N5/)
 })
