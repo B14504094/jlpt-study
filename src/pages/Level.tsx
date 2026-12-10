@@ -14,7 +14,7 @@ import { FalseFriends } from './Kanji.tsx'
 import { NextStepCard } from './Path.tsx'
 import { SkillFormats } from './Skills.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
-import { ListLinks } from './WordList.tsx'
+import { ListLinks } from './ListLinks.tsx'
 
 const TABS = ['vocab', 'grammar', 'kanji', 'reading', 'listening'] as const
 type Tab = (typeof TABS)[number]

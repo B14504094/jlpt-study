@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { flushSync } from 'react-dom'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
+import { useNavigate, useParams, useSearchParams } from 'react-router'
 import { availableLevels, loadAll, parseLevelParam, useLoad, vocabLessonName, type LevelData } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
@@ -33,7 +33,7 @@ import {
   type Status,
 } from '../lib/wordList.ts'
 import { useProgress } from '../store/progress.ts'
-import { Button, Card, PageHeader, Segmented, btn } from '../components/ui.tsx'
+import { Button, Card, PageHeader, Segmented } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import './wordList.css'
 
@@ -449,16 +449,4 @@ function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] })
 }
 
 /** The links that open a list from the Learn page and the level pages. */
-export function ListLinks({ level, testid }: { level?: Level; testid: string }) {
-  const t = useT()
-  return (
-    <div className="flex flex-wrap gap-2">
-      {(['vocab', 'kanji', 'grammar'] as const).map((k) => (
-        <Link key={k} to={level ? `/list/${k}?level=${level}` : `/list/${k}`} className={btn('secondary')} data-testid={`${testid}-${k}`}>
-          {t(`list.link.${k}` as Key)}
-        </Link>
-      ))}
-    </div>
-  )
-}
 

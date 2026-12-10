@@ -250,3 +250,19 @@ Fixed: the pad captured the pointer before starting the stroke, and a capture th
 Limits: Playwright's WebKit on Windows does not do iOS double-tap zoom or Safari's scrolling, so on iPhone it is touch-action: none that is relied on (Safari honours it), not an observed zoom.
 
 Status: pushed as 92a72e8 and deployed. Live tests: 97 of 97 passed; the two batch 2 specs also passed live in WebKit and Firefox at 375 px.
+
+## Vocab lists with print, every type in Test mode, JLPT-only question types
+
+Request: a full list of words, kanji and grammar with filters, self-test hiding and a print / PDF sheet; Test mode in the custom quiz open to every question type; every type tagged JLPT format or other, with a 題型範圍 choice.
+
+What was built:
+- **Lists** (src/lib/wordList.ts, src/pages/WordList.tsx, src/pages/wordList.css; `#/list/vocab|kanji|grammar?level=N5`, linked from Learn and every level page): every word with reading, meaning, part of speech, verb group or adjective type and lesson, ✓ for learned; kanji with on/kun, meaning, strokes and lesson; grammar with pattern, formation, meaning and lesson. Filters: level or all, lesson range, part of speech, learned / not learned / in Mistakes, search (word, kana, romaji, meaning). Sort by lesson, あいうえお reading or level. Hide the reading and/or meaning column to test yourself. 『列印 / 存成 PDF』 opens print options (columns, a compact two-column sheet, hide meanings for a test sheet) and the browser's print dialog: A4, title, level and date, black on white, the heading repeated on every page, no row split, no navigation. The iPhone tip: Share → Print → pinch out → Save. The screen shows 200 rows at a time; printing draws them all.
+- **Tags** (src/lib/jlptFormat.ts): JLPT format is 漢字読み, 表記, 文脈規定, 言い換え類義, 文法形式の判断 (fill in the blank), ★ order, reading, listening and 即時応答 (best reply). Everything else is other practice.
+- **New exam-format types** for words and kanji: 漢字読み, 表記 and 文脈規定 (the checkpoint's generators, with wrong choices from the words taught so far), in custom quizzes and lesson practice. 用法 is not among them: its data exists only per level (checkpoint, mock exam), not per lesson.
+- **題型範圍**: in the custom quiz builder (JLPT types only / all types ticks the boxes, which are grouped 『JLPT 題型』 and 『其他練習題型』 and can still be changed) and in Settings for lesson practice and path reviews (default all; the switches are grouped the same way, and kinds without a switch, such as meaning cards, follow the choice). When JLPT types only leaves fewer questions than asked (an early N5 lesson has 11 of 20), the builder, the lesson and the review say so and suggest widening.
+- **Test mode, every type**: typed answers, built sentences, kanji parts, error spotting and handwriting can be in a test; nothing is checked until the end, answers are kept when going back, and the review shows the answer given and the right one.
+- Checkpoint tests and mock exams are unchanged. Mock exams are exam-format only. The checkpoint also has a conjugation section, which is not a JLPT section; it was left as it is.
+
+Tests: tests/word-list.test.ts (filters, sort, print columns), tests/jlpt-format.test.ts (tags, scope on every level's lessons, reviews, quizzes, grading); e2e/word-list.spec.ts (print CSS under print emulation, options, the print call, 375 and 1280 px, light and dark, both languages) and e2e/jlpt-scope.spec.ts (a JLPT-only test quiz, the short-selection note, typed answers in a test, the Settings choice). Mutations caught: the meaning filler, the kanji filter, typed grading.
+
+Also: the list page loads when opened (not part of the app shell). The page-weight test for an N1 grammar page counted only the script files that had arrived when it checked, so its total moved with the machine's load. It now waits for every file: the page is 1.78 MB (1.76 MB before this work), and the cap is 1.85 MB. Loading the whole N1 level, which the test guards against, would add 5 MB.

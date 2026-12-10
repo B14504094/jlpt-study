@@ -10,7 +10,7 @@ import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Term } from '../components/Loc.tsx'
 import { Card, Chip, PageHeader, btn } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
-import { ListLinks } from './WordList.tsx'
+import { ListLinks } from './ListLinks.tsx'
 
 function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; sub?: ReactNode; right?: ReactNode; testid?: string }) {
   return (
