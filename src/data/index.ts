@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { DataScope } from '../lib/dataScope.ts'
+import { prepareIndex, type SearchDoc, type SearchIndex } from '../lib/search.ts'
 import { lessonData } from 'virtual:lesson-data'
 import manifestJson from './manifest.json'
 import topicIndexJson from './topics.json'
@@ -220,6 +221,16 @@ export async function loadGrammarPoint(id: string): Promise<GrammarPoint | undef
 export async function loadKanji(id: string): Promise<Kanji | undefined> {
   const lesson = await lessonOfId('kanji', id)
   return lesson === undefined ? undefined : (await loadKanjiLesson(levelOfId(id), lesson)).find((k) => k.id === id)
+}
+
+let searchPromise: Promise<SearchIndex> | undefined
+/** The search index of every level with content: five small files, not the lessons (src/lib/search.ts). */
+export function loadSearchIndex(): Promise<SearchIndex> {
+  searchPromise ??= Promise.all(
+    availableLevels.map((level) => lessonData.search[codeOf(level)]().then((docs) => (docs as Omit<SearchDoc, 'level'>[]).map((d): SearchDoc => ({ ...d, level })))),
+  ).then((parts) => prepareIndex(parts.flat()))
+  searchPromise.catch(() => (searchPromise = undefined))
+  return searchPromise
 }
 
 const conjCache = new Map<Level, Promise<VocabItem[]>>()

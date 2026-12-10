@@ -98,7 +98,6 @@ test('a long search query does not widen the page', async ({ page }) => {
   await englishUi(page)
   await page.goto('./#/search')
   await page.getByTestId('search-input').fill('x'.repeat(200))
-  // Without a service worker the search index is hundreds of chunks: WebKit under a parallel run can take a while.
-  await expect(page.getByTestId('search-none')).toBeVisible({ timeout: 30_000 })
+  await expect(page.getByTestId('search-none')).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
 })

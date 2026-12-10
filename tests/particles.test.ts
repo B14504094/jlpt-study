@@ -65,7 +65,7 @@ describe('romaji with particles', () => {
 
   it('search finds a word by either romaji', () => {
     const index = buildSearchIndex(n5.vocab, n5.grammar)
-    for (const q of ['konnichiwa', 'konnichiha', 'konbanwa']) expect(search(index, q).vocab.map((v) => v.reading), q).toContain(q.startsWith('konb') ? 'こんばんは' : 'こんにちは')
+    for (const q of ['konnichiwa', 'konnichiha', 'konbanwa']) expect(search(index, q).vocab.map((v) => v.reading?.[0]), q).toContain(q.startsWith('konb') ? 'こんばんは' : 'こんにちは')
   })
 })
 

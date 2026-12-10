@@ -288,3 +288,11 @@ The conjugation drill, Mistakes and Review loaded every level and topic (14.9 MB
 Live tests are now two suites. `npm run e2e` is the full suite, run locally before pushing. `npm run e2e:live` (playwright.live.config.ts) runs the 23 tests tagged `@live`: every main page and flow, against the deployed site. The deploy workflow runs it after each deploy, once the site serves the new commit. Run whole against GitHub Pages, the full suite hit its rate limit.
 
 Live results, 10 December 2026: after the deploy, the CI smoke job passed 24 of 24 in 1.0 min, starting from a clean address. From this machine, already rate-limited by the day's full live runs, the same run hit the limit, mostly in the two tests that open Search. Search loads every lesson: 738 requests without a service worker. Only one smoke test opens it now (23 tests).
+
+## Search: a compact index
+
+Search loaded every lesson of every level (738 files, 15 MB) before it could answer. The data plugin now writes a search index per level (`lessonData.search`, built by `searchDocs` in src/lib/search.ts). It holds the id, type, lesson, the word, pattern, kanji or topic name, readings, romaji (as spelled and as said: konnichiha and konnichiwa), and the English and Chinese meanings. It covers vocabulary, grammar, kanji (new in Search) and topic pages and sections (new). All five files are 0.62 MB gzipped (2.05 MB raw). They load when the Search page opens.
+
+Results show at once from the index. A quarter of a second after the results settle, the lessons of the words and kanji shown load, and their full cards replace the index rows. A grammar row needs nothing more. A kanji searched for itself comes before the words written with it. Locally a search answers in 20–150 ms once the index is in. English matching compiles its word test once per search instead of once per gloss.
+
+Tests: tests/search-index.test.ts covers the real generated files: their fields, under 1 MB gzipped, every kind of search, and a timing bound. Two Search tests in e2e/batch4-load-storage.spec.ts check under 1 MB and fewer than 30 files after the app shell, results within 1 s of typing, the full cards, and kanji and topics. Five mutations were caught. The 30 s Search waits are back to the default, and the romaji search test is back in the live smoke suite, with the Search page-weight test: 25 tests.

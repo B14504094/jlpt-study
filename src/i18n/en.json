@@ -407,10 +407,12 @@
   "search.title": "Search",
   "search.placeholder": "Kanji, kana, English or 中文",
   "search.clear": "Clear the search",
-  "search.hint": "Search all vocabulary and grammar by kanji, kana, romaji, English or Chinese.",
+  "search.hint": "Search vocabulary, grammar, kanji and topics by kanji, kana, romaji, English or Chinese.",
   "search.none": "No results for “{q}”.",
   "search.vocab": "Vocabulary",
   "search.grammar": "Grammar",
+  "search.kanji": "Kanji",
+  "search.topics": "Topics",
   "search.more": "Showing the first {n} matches — type more to narrow it down.",
 
   "settings.title": "Settings",

@@ -411,10 +411,12 @@
   "search.placeholder": "漢字、假名、英文或中文",
 
   "search.clear": "清除搜尋",
-  "search.hint": "可用漢字、假名、羅馬字、英文或中文搜尋所有單字與文法。",
+  "search.hint": "可用漢字、假名、羅馬字、英文或中文搜尋單字、文法、漢字與主題。",
   "search.none": "找不到「{q}」的相關結果。",
   "search.vocab": "單字",
   "search.grammar": "文法",
+  "search.kanji": "漢字",
+  "search.topics": "主題",
   "search.more": "只顯示前 {n} 筆，請輸入更多字來縮小範圍。",
 
   "settings.title": "設定",

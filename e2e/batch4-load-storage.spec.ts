@@ -133,3 +133,44 @@ test('the quiz builder loads a lesson’s level, not the easier levels or their 
     await page.getByTestId('quick-clear').click()
   }
 })
+
+// Search loaded every lesson of every level (738 files, 15 MB) before it could answer. It now loads a compact index
+// per level (about 0.6 MB gzipped for all five) and the full words and kanji only of the results shown.
+test('Search loads a compact index, not every lesson, and answers within a second', { tag: '@live' }, async ({ page }) => {
+  const { gzipSync } = await import('node:zlib')
+  await page.goto('./')
+  await page.waitForLoadState('networkidle')
+  // From here on: what opening Search and searching costs (the app shell is already loaded).
+  const bodies: Promise<{ url: string; gz: number }>[] = []
+  page.on('response', (r) => {
+    if (/\.js(\?|$)/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
+  })
+  await page.goto('./#/search')
+  await expect(page.getByTestId('search-input')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+
+  const started = Date.now()
+  await page.getByTestId('search-input').fill('taberu')
+  await expect(page.getByTestId('search-vocab').getByText('食べる').first()).toBeVisible()
+  expect(Date.now() - started, 'results after typing (ms)').toBeLessThan(1000)
+  // The words shown get their full cards.
+  await expect(page.getByTestId('search-vocab').getByTestId('search-index-row')).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+
+  const files = await Promise.all(bodies)
+  const gz = files.reduce((n, f) => n + f.gz, 0)
+  const list = files.map((f) => `${f.url.replace(/.*\//, '')} ${f.gz}`).join('\n')
+  expect(files.length, list).toBeLessThan(30)
+  expect(gz, list).toBeLessThan(1_000_000)
+})
+
+test('Search answers a query in the link as soon as the index is in, with kanji and topics too', async ({ page }) => {
+  await page.goto('./#/search?q=%E9%A3%9F')
+  await expect(page.getByTestId('search-kanji').getByText('食').first()).toBeVisible()
+  // The kanji itself comes before the words written with it.
+  const order = await page.getByTestId('search-results').locator('section').evaluateAll((s) => s.map((x) => x.getAttribute('data-testid')))
+  expect(order[0]).toBe('search-kanji')
+  await expect(page.getByTestId('search-vocab')).toContainText('食べる')
+  await page.getByTestId('search-input').fill('particles')
+  await expect(page.getByTestId('search-topics').getByTestId('search-topic-row').first()).toHaveAttribute('href', /#\/topic\/particles\?level=N5/)
+})

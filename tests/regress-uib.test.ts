@@ -27,7 +27,7 @@ describe('typed answers with a doubled final n (IME style)', () => {
 
 describe('dictionary-style English search', () => {
   const index = buildSearchIndex(n5.vocab, n5.grammar)
-  const words = (q: string) => search(index, q).vocab.map((v) => v.word)
+  const words = (q: string) => search(index, q).vocab.map((v) => v.text)
 
   it('finds a verb searched as "to eat"', () => {
     expect(words('to eat')).toContain('食べる')

@@ -1,70 +1,148 @@
-/** Search over vocabulary and grammar by kanji, kana, romaji, English or Chinese. */
+/**
+ * Search over vocabulary, grammar, kanji and topics by kanji, kana, romaji, English or Chinese.
+ *
+ * The data plugin (scripts/vite-lesson-data.ts) writes a compact index per level with `searchDocs`: only what a
+ * search matches on, the romaji worked out once at build time. The Search page loads the five index files (not
+ * every lesson) and the full items only for the results it shows.
+ */
 import { isKana, toHiragana, toRomaji } from 'wanakana'
-import type { GrammarPoint, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
+import { readingOf, stripFurigana } from './furigana.ts'
 import { romaji } from './kana.ts'
 
-interface VocabEntry {
-  item: VocabItem
-  /** Written forms (headword and alternatives), without the 〜 affix marker. */
-  forms: string[]
-  kana: string
-  /** As spelled (konnichiha, typed with a Japanese keyboard) and, for a particle は / へ / を, as said (konnichiwa, shown on the site). */
-  romaji: string[]
+export type SearchType = 'vocab' | 'grammar' | 'kanji' | 'topic'
+
+/** One entry of the compact search index. */
+export interface SearchDoc {
+  /** The item's id; a topic page is `topic:<id>`, a section of one `topic:<id>#<section>`. */
+  id: string
+  type: SearchType
+  level: Level
+  /** Where the full item is (vocabulary, grammar and kanji). */
+  lesson?: number
+  /** The word, pattern or kanji as written; a topic's Japanese name. Empty for a topic section. */
+  text: string
+  /** Other written forms of a word. */
+  alt?: string[]
+  /** Readings as written: a word's kana, a kanji's on and kun, a topic name's kana. */
+  reading?: string[]
+  /** The readings in romaji: as spelled, and for a particle は / へ / を as said (konnichiha, konnichiwa). */
+  romaji?: string[]
   en: string[]
   zh: string[]
 }
 
-interface GrammarEntry {
-  point: GrammarPoint
-  pattern: string
-  kana: string
-  romaji: string
-  en: string
-  zh: string
-}
-
-export interface SearchIndex {
-  vocab: VocabEntry[]
-  grammar: GrammarEntry[]
-}
-
-export interface SearchResult {
-  vocab: VocabItem[]
-  grammar: GrammarPoint[]
-  /** True when more matches exist than were returned. */
-  more: boolean
+/** A topic and the sections it has at one level, for the index. */
+export interface TopicSource {
+  id: string
+  level: Level
+  /** The topic page itself is indexed at its first level only. */
+  page?: { ja?: string; title: Localized }
+  sections: { id: string; title: Localized }[]
 }
 
 const KANA_OPTS = { convertLongVowelMark: false } as const
 const strip = (s: string) => s.replace(/[〜～\s・（）()]/g, '')
 const hira = (s: string) => toHiragana(strip(s), KANA_OPTS)
 const lower = (s: string) => s.normalize('NFKC').toLowerCase().trim()
+const uniq = <T>(xs: T[]) => [...new Set(xs)]
+/** A kanji reading without its okurigana dot and affix dashes: た.べる → たべる. */
+const kanjiReading = (r: string) => r.replace(/[.\-－]/g, '')
 
-export function buildSearchIndex(vocab: Iterable<VocabItem>, grammar: Iterable<GrammarPoint>): SearchIndex {
-  const index: SearchIndex = { vocab: [], grammar: [] }
-  for (const item of vocab) {
-    index.vocab.push({
-      item,
-      forms: [item.word, ...(item.alt ?? [])].map(strip),
-      kana: hira(item.reading),
-      romaji: [...new Set([toRomaji(strip(item.reading)), romaji(item.reading, (PARTICLES as Record<string, number[]>)[item.id])].map((r) => r.toLowerCase()))],
-      en: item.meanings.en.map((g) => lower(g).replace(/^to /, '')),
-      zh: item.meanings.zhHant,
+const romajiOf = (reading: string) => toRomaji(hira(reading)).toLowerCase()
+
+/** The index entries of some items (build time). Empty optional fields are left out to keep the files small. */
+export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterable<GrammarPoint>; kanji?: Iterable<Kanji>; topics?: Iterable<TopicSource> }): SearchDoc[] {
+  const out: SearchDoc[] = []
+  const particles = PARTICLES as Record<string, number[]>
+  for (const v of src.vocab ?? []) {
+    out.push({
+      id: v.id,
+      type: 'vocab',
+      level: v.level,
+      lesson: v.lesson,
+      text: v.word,
+      ...(v.alt?.length ? { alt: v.alt } : {}),
+      reading: [v.reading],
+      romaji: uniq([toRomaji(strip(v.reading)), romaji(v.reading, particles[v.id])].map((r) => r.toLowerCase())),
+      en: v.meanings.en,
+      zh: v.meanings.zhHant,
     })
   }
-  for (const point of grammar) {
-    const pattern = strip(point.pattern)
-    index.grammar.push({
-      point,
-      pattern,
-      kana: hira(point.pattern),
-      romaji: toRomaji(pattern).toLowerCase(),
-      en: lower(point.meaning.en),
-      zh: point.meaning.zhHant,
+  for (const g of src.grammar ?? []) {
+    out.push({ id: g.id, type: 'grammar', level: g.level, lesson: g.lesson, text: g.pattern, romaji: [toRomaji(strip(g.pattern)).toLowerCase()], en: [g.meaning.en], zh: [g.meaning.zhHant] })
+  }
+  for (const k of src.kanji ?? []) {
+    const reading = uniq([...k.on, ...k.kun].map(kanjiReading).filter(Boolean))
+    out.push({ id: k.id, type: 'kanji', level: k.level, lesson: k.lesson, text: k.char, reading, romaji: uniq(reading.map(romajiOf)), en: k.meanings.en, zh: k.meanings.zhHant })
+  }
+  for (const t of src.topics ?? []) {
+    if (t.page) {
+      const reading = t.page.ja ? readingOf(t.page.ja) : undefined
+      out.push({
+        id: `topic:${t.id}`,
+        type: 'topic',
+        level: t.level,
+        text: t.page.ja ? stripFurigana(t.page.ja) : '',
+        ...(reading ? { reading: [reading], romaji: [romajiOf(reading)] } : {}),
+        en: [t.page.title.en],
+        zh: [t.page.title.zhHant],
+      })
+    }
+    for (const s of t.sections) out.push({ id: `topic:${t.id}#${s.id}`, type: 'topic', level: t.level, text: '', en: [s.title.en], zh: [s.title.zhHant] })
+  }
+  return out
+}
+
+interface Entry {
+  doc: SearchDoc
+  /** Written forms, without the 〜 affix marker. */
+  forms: string[]
+  kana: string[]
+  romaji: string[]
+  en: string[]
+  zh: string[]
+}
+
+export interface SearchIndex {
+  vocab: Entry[]
+  grammar: Entry[]
+  kanji: Entry[]
+  topic: Entry[]
+}
+
+export interface SearchResult {
+  vocab: SearchDoc[]
+  grammar: SearchDoc[]
+  kanji: SearchDoc[]
+  topics: SearchDoc[]
+  /** True when more matches exist than were returned. */
+  more: boolean
+}
+
+/** The matching forms of the index entries (in the browser: cheap, no romaji to work out). */
+export function prepareIndex(docs: Iterable<SearchDoc>): SearchIndex {
+  const index: SearchIndex = { vocab: [], grammar: [], kanji: [], topic: [] }
+  for (const doc of docs) {
+    const forms = [doc.text, ...(doc.alt ?? [])].map(strip).filter(Boolean)
+    index[doc.type].push({
+      doc,
+      forms,
+      // A grammar pattern is matched in kana too (〜てください by てください).
+      kana: doc.type === 'grammar' ? [hira(doc.text)] : (doc.reading ?? []).map(hira),
+      romaji: doc.romaji ?? [],
+      // Dictionary style: a word's glosses without a leading "to ", so "to eat" and "eat" find 食べる.
+      en: doc.type === 'grammar' || doc.type === 'topic' ? doc.en.map(lower) : doc.en.map((g) => lower(g).replace(/^to /, '')),
+      zh: doc.zh,
     })
   }
   return index
+}
+
+/** For tests and scripts: an index of items as they are. */
+export function buildSearchIndex(vocab: Iterable<VocabItem>, grammar: Iterable<GrammarPoint>, kanji: Iterable<Kanji> = [], topics: Iterable<TopicSource> = []): SearchIndex {
+  return prepareIndex(searchDocs({ vocab, grammar, kanji, topics }))
 }
 
 /** 3 = exact, 2 = starts with, 1 = contains, 0 = no match. */
@@ -79,66 +157,93 @@ function rank(field: string, q: string): number {
  * English glosses match best on whole words ("eat" should beat "weather").
  * 3 = the gloss is the query (ignoring a bracketed note), 2 = whole word, 1 = part of a word.
  */
-function rankEnglish(gloss: string, q: string): number {
-  if (gloss === q || gloss.replace(/\s*\([^)]*\)/g, '').trim() === q) return 3
-  if (new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z]|$)`).test(gloss)) return 2
-  return q.length >= 3 && gloss.includes(q) ? 1 : 0
+function englishRanker(q: string): (gloss: string) => number {
+  // Compiled once per search, not once per gloss (tens of thousands of glosses).
+  const word = new RegExp(`(^|[^a-z])${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z]|$)`)
+  return (gloss) => {
+    if (gloss === q || gloss.replace(/\s*\([^)]*\)/g, '').trim() === q) return 3
+    if (gloss.includes(q) && word.test(gloss)) return 2
+    return q.length >= 3 && gloss.includes(q) ? 1 : 0
+  }
 }
 
 const best = (scores: number[]) => scores.reduce((m, s) => Math.max(m, s), 0)
 
 /** Best gloss match; a hit on a word's first meaning outranks the same hit on a later one. */
-function bestGloss(glosses: string[], q: string, rankOf: (gloss: string, q: string) => number): number {
-  return best(glosses.map((g, i) => (rankOf(g, q) > 0 ? rankOf(g, q) * 100 + 9 - Math.min(i, 9) : 0)))
+function bestGloss(glosses: string[], rankOf: (gloss: string) => number): number {
+  return best(
+    glosses.map((g, i) => {
+      const r = rankOf(g)
+      return r > 0 ? r * 100 + 9 - Math.min(i, 9) : 0
+    }),
+  )
 }
 
 export const MAX_QUERY = 100
 
+interface Query {
+  q: string
+  english: (gloss: string) => number
+  ascii: boolean
+  kanaQuery: string
+  romajiQuery: string
+}
+
+// 100 per match quality, plus a small bonus per field: a match on the written word outranks the same quality of
+// match on a meaning.
+function scoreItem(e: Entry, { q, english, ascii, kanaQuery, romajiQuery }: Query): number {
+  return Math.max(
+    best(e.forms.map((f) => rank(f, q))) * 100 + 40,
+    best(e.kana.map((k) => rank(k, kanaQuery))) * 100 + 30,
+    ascii ? bestGloss(e.en, english) + 10 : 0,
+    ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
+    ascii ? 0 : bestGloss(e.zh, (z) => rank(z, q)) + 10,
+  )
+}
+
+/** A grammar point has one meaning: no bonus for which gloss matched. */
+function scoreGrammar(e: Entry, { q, english, ascii, kanaQuery, romajiQuery }: Query): number {
+  return Math.max(
+    best(e.forms.map((f) => rank(f, q))) * 100 + 40,
+    best(e.kana.map((k) => rank(k, kanaQuery))) * 100 + 30,
+    ascii ? best(e.en.map(english)) * 100 + 10 : 0,
+    ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
+    ascii ? 0 : best(e.zh.map((z) => rank(z, q))) * 100 + 10,
+  )
+}
+
+function matches(entries: Entry[], query: Query, score: (e: Entry, q: Query) => number): SearchDoc[] {
+  return entries
+    .map((e) => ({ doc: e.doc, score: score(e, query) }))
+    .filter((r) => r.score >= 100)
+    .sort((a, b) => b.score - a.score || a.doc.id.localeCompare(b.doc.id))
+    .map((r) => r.doc)
+}
+
 export function search(index: SearchIndex, query: string, limit = 50): SearchResult {
   // No entry is anywhere near this long, and converting thousands of letters to kana overflowed the stack.
   const raw = lower(query.slice(0, MAX_QUERY))
-  if (!raw) return { vocab: [], grammar: [], more: false }
+  if (!raw) return { vocab: [], grammar: [], kanji: [], topics: [], more: false }
   const q = strip(raw)
-  // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".
-  const rawEn = raw.replace(/^to\s+/, '') || raw
   const ascii = /^[\x20-\x7e]+$/.test(raw)
   const asKana = toHiragana(q, KANA_OPTS)
-  const kanaQuery = isKana(asKana) ? asKana : ''
-  const romajiQuery = ascii ? q.replace(/[^a-z]/g, '') : ''
-
-  // 100 per match quality, plus a small bonus per field: a match on the written word
-  // outranks the same quality of match on a meaning.
-  const vocab = index.vocab
-    .map((e) => {
-      const score = Math.max(
-        best(e.forms.map((f) => rank(f, q))) * 100 + 40,
-        rank(e.kana, kanaQuery) * 100 + 30,
-        ascii ? bestGloss(e.en, rawEn, rankEnglish) + 10 : 0,
-        ascii ? best(e.romaji.map((r) => rank(r, romajiQuery))) * 100 : 0,
-        ascii ? 0 : bestGloss(e.zh, q, rank) + 10,
-      )
-      return { item: e.item, score }
-    })
-    .filter((r) => r.score >= 100)
-    .sort((a, b) => b.score - a.score || a.item.id.localeCompare(b.item.id))
-
-  const grammar = index.grammar
-    .map((e) => {
-      const score = Math.max(
-        rank(e.pattern, q) * 100 + 40,
-        rank(e.kana, kanaQuery) * 100 + 30,
-        ascii ? rankEnglish(e.en, rawEn) * 100 + 10 : 0,
-        ascii ? rank(e.romaji, romajiQuery) * 100 : 0,
-        ascii ? 0 : rank(e.zh, q) * 100 + 10,
-      )
-      return { point: e.point, score }
-    })
-    .filter((r) => r.score >= 100)
-    .sort((a, b) => b.score - a.score || a.point.id.localeCompare(b.point.id))
-
+  const query_: Query = {
+    q,
+    // Dictionary style: "to eat" finds 食べる, whose glosses are indexed without the leading "to ".
+    english: englishRanker(raw.replace(/^to\s+/, '') || raw),
+    ascii,
+    kanaQuery: isKana(asKana) ? asKana : '',
+    romajiQuery: ascii ? q.replace(/[^a-z]/g, '') : '',
+  }
+  const vocab = matches(index.vocab, query_, scoreItem)
+  const grammar = matches(index.grammar, query_, scoreGrammar)
+  const kanji = matches(index.kanji, query_, scoreItem)
+  const topics = matches(index.topic, query_, scoreItem)
   return {
-    vocab: vocab.slice(0, limit).map((r) => r.item),
-    grammar: grammar.slice(0, limit).map((r) => r.point),
-    more: vocab.length > limit || grammar.length > limit,
+    vocab: vocab.slice(0, limit),
+    grammar: grammar.slice(0, limit),
+    kanji: kanji.slice(0, limit),
+    topics: topics.slice(0, limit),
+    more: [vocab, grammar, kanji, topics].some((list) => list.length > limit),
   }
 }

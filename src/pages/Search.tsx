@@ -1,18 +1,23 @@
-import { useDeferredValue, useMemo } from 'react'
-import { useSearchParams } from 'react-router'
-import { useAllData, type AllData } from '../data/index.ts'
+import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Link, useSearchParams } from 'react-router'
+import { loadKanjiLesson, loadSearchIndex, loadVocabLesson, useLoad } from '../data/index.ts'
+import type { Kanji, Level, TopicId, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { buildSearchIndex, search } from '../lib/search.ts'
-import { CrossIcon, SearchIcon } from '../components/icons.tsx'
+import { search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
+import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
+import { Loc } from '../components/Loc.tsx'
+import { KanjiRow } from '../components/study.tsx'
 import { Chip, PageHeader } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
+import { topicTitle } from './Topic.tsx'
 
 const LIMIT = 50
 
 export function SearchPage() {
   const t = useT()
-  const state = useAllData()
+  // The compact index (five small files), loaded when the page opens: not every lesson of every level.
+  const state = useLoad('search-index', loadSearchIndex)
   const [params, setParams] = useSearchParams()
   const query = params.get('q') ?? ''
   return (
@@ -48,48 +53,140 @@ export function SearchPage() {
           </button>
         )}
       </label>
-      <Loaded state={state}>{(all) => <Results all={all} query={query} />}</Loaded>
+      {query.trim() ? (
+        <Loaded state={state}>{(index) => <Results index={index} query={query} />}</Loaded>
+      ) : (
+        <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
+      )}
     </div>
   )
 }
 
-function Results({ all, query }: { all: AllData; query: string }) {
+/** How long the results must stay the same before their words and kanji are loaded (not on every keystroke). */
+const DETAIL_DELAY = 250
+
+/**
+ * The full words and kanji of the results shown, by id: their lessons are loaded once the results settle. Until
+ * then a result shows what the index has.
+ */
+function useDetails(result: SearchResult) {
+  const [vocab, setVocab] = useState<ReadonlyMap<string, VocabItem>>(() => new Map())
+  const [kanji, setKanji] = useState<ReadonlyMap<string, Kanji>>(() => new Map())
+  useEffect(() => {
+    const lessons = (docs: SearchDoc[], have: ReadonlyMap<string, unknown>) => {
+      const out = new Map<string, [Level, number]>()
+      for (const d of docs) if (!have.has(d.id) && d.lesson !== undefined) out.set(`${d.level}:${d.lesson}`, [d.level, d.lesson])
+      return [...out.values()]
+    }
+    const v = lessons(result.vocab, vocab)
+    const k = lessons(result.kanji, kanji)
+    if (!v.length && !k.length) return
+    let alive = true
+    const add = <T extends { id: string }>(set: (f: (m: ReadonlyMap<string, T>) => ReadonlyMap<string, T>) => void) => (lists: T[][]) => {
+      if (alive) set((m) => new Map([...m, ...lists.flat().map((x) => [x.id, x] as const)]))
+    }
+    const timer = setTimeout(() => {
+      Promise.all(v.map(([l, n]) => loadVocabLesson(l, n))).then(add(setVocab), () => {})
+      Promise.all(k.map(([l, n]) => loadKanjiLesson(l, n))).then(add(setKanji), () => {})
+    }, DETAIL_DELAY)
+    return () => {
+      alive = false
+      clearTimeout(timer)
+    }
+  }, [result]) // eslint-disable-line react-hooks/exhaustive-deps
+  return { vocab, kanji }
+}
+
+function Results({ index, query }: { index: SearchIndex; query: string }) {
   const t = useT()
-  const index = useMemo(() => buildSearchIndex(all.vocab.values(), all.grammar.values()), [all])
   const deferred = useDeferredValue(query)
   const result = useMemo(() => search(index, deferred, LIMIT), [index, deferred])
+  const details = useDetails(result)
 
   if (!deferred.trim()) return <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
-  if (result.vocab.length === 0 && result.grammar.length === 0) {
+  if (!result.vocab.length && !result.grammar.length && !result.kanji.length && !result.topics.length) {
     return (
       <p className="mt-6 text-center text-slate-600 [overflow-wrap:anywhere] dark:text-slate-300" data-testid="search-none">
         {t('search.none', { q: deferred.trim() })}
       </p>
     )
   }
+  const section = (title: string, docs: SearchDoc[], testid: string, row: (d: SearchDoc) => ReactNode) =>
+    docs.length > 0 && (
+      <section data-testid={testid}>
+        <SectionTitle>{title}</SectionTitle>
+        <div className="grid gap-2.5">{docs.map((d) => <div key={d.id}>{row(d)}</div>)}</div>
+      </section>
+    )
+  const kanji = section(t('search.kanji'), result.kanji, 'search-kanji', (d) => {
+    const k = details.kanji.get(d.id)
+    return k ? <KanjiRow kanji={k} /> : <IndexRow doc={d} to={`/kanji/${d.id}`} />
+  })
+  // A kanji searched for itself comes first, before the words written with it.
+  const kanjiFirst = result.kanji[0]?.text === deferred.trim()
   return (
     <div data-testid="search-results">
       {result.more && <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{t('search.more', { n: LIMIT })}</p>}
-      {result.grammar.length > 0 && (
-        <>
-          <SectionTitle>{t('search.grammar')}</SectionTitle>
-          <div className="grid gap-2.5">
-            {result.grammar.map((p) => (
-              <GrammarRow key={p.id} point={p} badge={<Chip>{p.level}</Chip>} />
-            ))}
-          </div>
-        </>
-      )}
-      {result.vocab.length > 0 && (
-        <>
-          <SectionTitle>{t('search.vocab')}</SectionTitle>
-          <div className="grid gap-2.5">
-            {result.vocab.map((v) => (
-              <VocabCard key={v.id} item={v} badge={<Chip>{v.level}</Chip>} />
-            ))}
-          </div>
-        </>
-      )}
+      {kanjiFirst && kanji}
+      {section(t('search.grammar'), result.grammar, 'search-grammar', (d) => (
+        <GrammarRow point={{ id: d.id, pattern: d.text, meaning: { en: d.en[0], zhHant: d.zh[0] } }} badge={<Chip>{d.level}</Chip>} />
+      ))}
+      {section(t('search.vocab'), result.vocab, 'search-vocab', (d) => {
+        const item = details.vocab.get(d.id)
+        return item ? <VocabCard item={item} badge={<Chip>{d.level}</Chip>} /> : <IndexRow doc={d} to={`/word/${d.id}`} />
+      })}
+      {!kanjiFirst && kanji}
+      {section(t('search.topics'), result.topics, 'search-topics', (d) => (
+        <TopicRow doc={d} />
+      ))}
     </div>
+  )
+}
+
+const meaningOf = (d: SearchDoc) => ({ en: d.en.join('; '), zhHant: d.zh.join('；') })
+
+/** A word or kanji as the index has it, until its full card is loaded. */
+function IndexRow({ doc, to }: { doc: SearchDoc; to: string }) {
+  const reading = doc.reading?.filter((r) => r !== doc.text).join('・')
+  return (
+    <Link
+      to={to}
+      data-testid="search-index-row"
+      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+    >
+      <div className="min-w-0 flex-1">
+        <div lang="ja" className="text-xl font-semibold">
+          {doc.text}
+        </div>
+        {reading && (
+          <div lang="ja" className="truncate text-sm text-slate-600 dark:text-slate-400">
+            {reading}
+          </div>
+        )}
+        <Loc text={meaningOf(doc)} block className="text-sm text-slate-600 dark:text-slate-300" />
+      </div>
+      <Chip>{doc.level}</Chip>
+      <ChevronRight className="shrink-0 text-slate-400" />
+    </Link>
+  )
+}
+
+/** A topic page or one of its sections. */
+function TopicRow({ doc }: { doc: SearchDoc }) {
+  const [topic, sectionId] = doc.id.slice('topic:'.length).split('#')
+  const page = topicTitle(topic as TopicId)
+  return (
+    <Link
+      to={`/topic/${topic}?level=${doc.level}${sectionId ? `#${sectionId}` : ''}`}
+      data-testid="search-topic-row"
+      className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
+    >
+      <div className="min-w-0 flex-1">
+        {sectionId && page && <Loc text={page.title} block className="text-xs font-semibold text-slate-600 dark:text-slate-400" />}
+        <Loc text={{ en: doc.en[0], zhHant: doc.zh[0] }} block className="font-semibold" />
+      </div>
+      <Chip>{doc.level}</Chip>
+      <ChevronRight className="shrink-0 text-slate-400" />
+    </Link>
   )
 }

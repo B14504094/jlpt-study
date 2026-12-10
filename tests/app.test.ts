@@ -104,7 +104,7 @@ describe('progress export and import', () => {
 
 describe('search', () => {
   const index = buildSearchIndex(n5.vocab, n5.grammar)
-  const words = (q: string) => search(index, q).vocab.map((v) => v.word)
+  const words = (q: string) => search(index, q).vocab.map((v) => v.text)
 
   it('finds a word by kanji, kana, romaji, English and Chinese', () => {
     for (const q of ['食べる', 'たべる', 'タベル', 'taberu', 'eat', '吃']) expect(words(q), q).toContain('食べる')
@@ -124,12 +124,12 @@ describe('search', () => {
   it('finds grammar by pattern or meaning', () => {
     const r = search(index, 'てください')
     expect(r.grammar.length).toBeGreaterThan(0)
-    expect(r.grammar[0].pattern).toContain('てください')
+    expect(r.grammar[0].text).toContain('てください')
     expect(search(index, 'please').grammar.length).toBeGreaterThan(0)
   })
 
   it('returns nothing for an empty or unknown query and caps long result lists', () => {
-    expect(search(index, '   ')).toEqual({ vocab: [], grammar: [], more: false })
+    expect(search(index, '   ')).toEqual({ vocab: [], grammar: [], kanji: [], topics: [], more: false })
     expect(search(index, 'zzzzqqq').vocab).toEqual([])
     const many = search(index, 'い', 10)
     expect(many.vocab).toHaveLength(10)

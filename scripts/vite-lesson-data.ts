@@ -11,12 +11,17 @@
  *   lessonData.outline.n1()    → LevelOutline
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
  *
+ *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts)
+ *
  * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
- * a whole level's words (twice the size) to use half of them.
+ * a whole level's words (twice the size) to use half of them. The search index repeats what a search matches on,
+ * so the Search page loads five small files instead of every lesson.
  */
-import { existsSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
+import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../src/data/schema.ts'
+import { searchDocs, type TopicSource } from '../src/lib/search.ts'
 
 const ID = 'virtual:lesson-data'
 const RESOLVED = '\0' + ID
@@ -52,6 +57,27 @@ export function lessonData(root: string): Plugin {
     const listening = read<{ items: { id: string; format: string; title: unknown }[] }>(file('listening', lv), watch)
     return { vocab, grammarFile, kanjiFile, strokes, reading, listening }
   }
+  // Topics with sections at a level; the topic page itself at its easiest level.
+  const topicsAt = (level: Level, watch: (p: string) => void): TopicSource[] => {
+    const index = read<{ id: string; ja?: string; title: Localized }[]>(join(dataDir, 'topics.json'), watch) ?? []
+    const dir = join(dataDir, 'topics')
+    const out: TopicSource[] = []
+    for (const name of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+      const file = read<{ id: string; levels: { level: Level; sections: { id: string; title: Localized }[] }[] }>(join(dir, name), watch)
+      if (!file) continue
+      const at = file.levels.find((l) => l.level === level)
+      if (!at) continue
+      const first = LEVELS.find((lv) => file.levels.some((l) => l.level === lv.toUpperCase()))
+      const meta = index.find((t) => t.id === file.id)
+      out.push({
+        id: file.id,
+        level,
+        ...(meta && first === level.toLowerCase() ? { page: { ja: meta.ja, title: meta.title } } : {}),
+        sections: at.sections.map(({ id, title }) => ({ id, title })),
+      })
+    }
+    return out
+  }
   const lessonsOf = (items: Lessoned[]) => [...new Set(items.map((i) => i.lesson))].sort((a, b) => a - b)
   // JSON.parse of a string literal is parsed faster than the same data as an object literal.
   const json = (value: unknown) => `export default JSON.parse(${JSON.stringify(JSON.stringify(value))})\n`
@@ -79,6 +105,7 @@ export function lessonData(root: string): Plugin {
         out.push(map('strokes', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
         out.push(`  outline: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/outline/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
+        out.push(`  search: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/search/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push('}')
         return out.join('\n') + '\n'
       }
@@ -95,6 +122,17 @@ export function lessonData(root: string): Plugin {
         case 'strokes': {
           const chars = (d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => k.char)
           return json(Object.fromEntries(chars.filter((c) => c in d.strokes).map((c) => [c, d.strokes[c]])))
+        }
+        case 'search': {
+          const level = lv.toUpperCase() as Level
+          return json(
+            searchDocs({
+              vocab: d.vocab as unknown as VocabItem[],
+              grammar: (d.grammarFile?.points ?? []) as unknown as GrammarPoint[],
+              kanji: (d.kanjiFile?.kanji ?? []) as unknown as Kanji[],
+              topics: topicsAt(level, watch),
+            }).map(({ level: _level, ...doc }) => doc),
+          )
         }
         case 'conj':
           // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).
