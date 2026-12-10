@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { flushSync } from 'react-dom'
 import { useNavigate, useParams, useSearchParams } from 'react-router'
-import { availableLevels, loadAll, parseLevelParam, useLoad, vocabLessonName, type LevelData } from '../data/index.ts'
+import { availableLevels, loadAll, loadLevel, parseLevelParam, useLoad, vocabLessonName, type LevelData } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import {
@@ -48,13 +48,23 @@ export function WordListPage() {
 
 function WordListLoader({ kind }: { kind: ListKind }) {
   const t = useT()
-  const state = useLoad('list-all', loadAll)
+  // One level's data when the list is of one level; every level (several MB) only for 『all levels』.
+  const [params] = useSearchParams()
+  const asked = parseLevelParam(params.get('level') ?? undefined)
+  const level = asked && availableLevels.includes(asked) ? asked : undefined
+  const state = useLoad(`list-${level ?? 'all'}`, () => (level ? loadLevel(level).then((d) => [d]) : loadAll()))
+  // While another level loads, the list stays (with its filters) instead of a spinner.
+  const [shown, setShown] = useState<LevelData[]>()
+  useEffect(() => {
+    if (state.status === 'ready') setShown(state.data)
+  }, [state])
+  const levels = state.status === 'ready' ? state.data : shown
   return (
-    <div data-testid="word-list-page">
+    <div data-testid="word-list-page" aria-busy={state.status === 'loading' || undefined}>
       <div className="print:hidden">
         <PageHeader title={t(`list.title.${kind}` as Key)} back="/learn" />
       </div>
-      <Loaded state={state}>{(levels) => <WordListBody key={kind} kind={kind} levels={levels} />}</Loaded>
+      {levels ? <WordListBody key={kind} kind={kind} levels={levels} /> : <Loaded state={state}>{(data) => <WordListBody key={kind} kind={kind} levels={data} />}</Loaded>}
     </div>
   )
 }

@@ -366,3 +366,23 @@ for (const s of SETUPS) {
     })
   })
 }
+
+test('a one-level list loads only that level; all levels loads the rest, keeping the filters', async ({ page }) => {
+  await start(page, SETUPS[0])
+  const data: string[] = []
+  page.on('request', (r) => {
+    const m = r.url().match(/\/(n[1-5])-[^/]*\.js$/)
+    if (m) data.push(m[1])
+  })
+  await page.goto('./#/list/vocab?level=N5')
+  await expect(page.getByTestId('list-table')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  // Every level's data is several MB: only N5's is fetched.
+  expect(new Set(data)).toEqual(new Set(['n5']))
+  await page.getByTestId('list-search').fill('た')
+  const n5 = Number((await page.getByTestId('list-count').innerText()).match(/of (\d+)/)![1])
+  await page.getByTestId('list-level').selectOption('all')
+  await expect(page.getByTestId('list-count')).not.toHaveText(new RegExp(`of ${n5}$`))
+  expect(new Set(data)).toEqual(new Set(['n5', 'n4', 'n3', 'n2', 'n1']))
+  await expect(page.getByTestId('list-search')).toHaveValue('た')
+})
