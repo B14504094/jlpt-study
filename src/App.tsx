@@ -28,6 +28,7 @@ import { SearchPage } from './pages/Search.tsx'
 import { SettingsPage } from './pages/Settings.tsx'
 import { VocabLessonPage } from './pages/VocabLesson.tsx'
 import { WordPage } from './pages/Word.tsx'
+import { WordListPage } from './pages/WordList.tsx'
 
 // A hash router: the site is served as static files from a sub-path, so routes live after the #.
 // It is a data router so that tests and practice sessions can ask before the learner leaves them
@@ -51,6 +52,7 @@ const router = createHashRouter(
       <Route path="reading/:id" element={<ReadingPage />} />
       <Route path="listening/:id" element={<ListeningPage />} />
       <Route path="learn" element={<LearnPage />} />
+      <Route path="list/:kind" element={<WordListPage />} />
       <Route path="kana" element={<KanaPage />} />
       <Route path="kana/drill" element={<KanaDrillPage />} />
       <Route path="kana/test" element={<KanaTestPage />} />
