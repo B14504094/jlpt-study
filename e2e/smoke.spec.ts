@@ -207,7 +207,8 @@ test('the conjugation guide, a word table and the drill work on a phone', async 
 
   // The drill: only the て-form, typed answers only.
   await page.goto('./#/conjugation/drill')
-  await expect(page.getByTestId('accuracy-none')).toBeVisible()
+  // The drill loads every level's words (slow on the live site while the whole suite runs).
+  await expect(page.getByTestId('accuracy-none')).toBeVisible({ timeout: 15_000 })
   await page.getByTestId('forms-none').click()
   await page.getByTestId('pick-te').click()
   await page.getByTestId('kind-mc').click()
