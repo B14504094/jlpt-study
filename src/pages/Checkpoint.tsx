@@ -3,20 +3,23 @@ import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
 import { levelInfo, loadKanjiUpTo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
-import { useT } from '../i18n/index.ts'
+import { useLang, useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
 import { isKnownItem } from '../lib/questions.ts'
 import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
+import { gradeAnswer, indexesOf, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import { SECTIONS, type ChoiceQuestion } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { ConjItemRow } from '../components/conj.tsx'
 import { BadgeIcon, CheckIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
-import { Loc } from '../components/Loc.tsx'
-import { McView, OrderView } from '../components/questions.tsx'
+import { Loc, TxtView } from '../components/Loc.tsx'
+import { PartsView } from '../components/handsOn.tsx'
+import { Ja } from '../components/Ja.tsx'
+import { BuildView, McView, OrderView, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Toggle, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle } from './common.tsx'
@@ -29,29 +32,93 @@ export function CheckpointPage() {
 }
 
 /** Every question again with the right answer, the learner's answer and the explanation. */
-export function AnswerReview({ questions, answers }: { questions: ChoiceQuestion[]; answers: Answers }) {
+export function AnswerReview({ questions, answers }: { questions: readonly TestQuestion[]; answers: readonly TestAnswer[] }) {
   const t = useT()
+  const lang = useLang()
   // The list (a mock exam has over a hundred questions with passages and players) is built only once it is opened.
   const [open, setOpen] = useState(false)
   return (
     <details onToggle={(e) => setOpen(e.currentTarget.open)} className="mt-6 rounded-2xl surface">
       <summary className="cursor-pointer px-4 py-3 font-semibold">{t('checkpoint.result.answers')}</summary>
       <div className="divide-y divide-slate-200 dark:divide-slate-800">
-        {open && questions.map((q, i) => (
-          <div key={q.qid} className="p-4">
-            <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
-              {t('checkpoint.q', { a: i + 1, b: questions.length })}
-              {answers[i] === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
-            </p>
-            {q.kind === 'mc' ? (
-              <McView q={q} selected={answers[i]} revealed locked quiet onSelect={() => {}} />
-            ) : (
-              <OrderView q={q} selected={answers[i]} revealed locked onSelect={() => {}} />
-            )}
-            {q.translation && <Loc text={q.translation} block className="mt-2 text-sm text-slate-600 dark:text-slate-300" />}
-            {q.kind === 'mc' && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
-          </div>
-        ))}
+        {open && questions.map((q, i) => {
+          const a = answers[i] ?? null
+          const choice = typeof a === 'number' ? a : null
+          const text = typeof a === 'string' ? a : ''
+          const right = gradeAnswer(q, a)
+          return (
+            <div key={q.qid} className="p-4" data-testid="review-item" data-kind={q.kind} data-correct={right ?? undefined}>
+              <p className="mb-2 flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-400">
+                {t('checkpoint.q', { a: i + 1, b: questions.length })}
+                {a === null && <Chip>{t('checkpoint.result.noAnswer')}</Chip>}
+              </p>
+              {q.kind === 'mc' ? (
+                <McView q={q} selected={choice} revealed locked quiet onSelect={() => {}} />
+              ) : q.kind === 'order' ? (
+                <OrderView q={q} selected={choice} revealed locked onSelect={() => {}} />
+              ) : q.kind === 'spot' ? (
+                <SpotView q={q} selected={choice} revealed locked onSelect={() => {}} />
+              ) : q.kind === 'build' ? (
+                <>
+                  <BuildView q={q} picked={indexesOf(text)} revealed correct={!!right} onSubmit={() => {}} />
+                  {!right && (
+                    <p className="text-sm" data-testid="review-answer">
+                      {t('practice.answer')}
+                      {lang === 'en' ? ': ' : '：'}
+                      <Ja text={builtSentence(q)} className="text-lg font-semibold" />
+                    </p>
+                  )}
+                </>
+              ) : q.kind === 'parts' ? (
+                <PartsView q={q} picked={indexesOf(text)} revealed onSubmit={() => {}} />
+              ) : q.kind === 'write' ? (
+                <p className="text-lg" data-testid="review-answer">
+                  <span lang="ja" className="mr-3 text-4xl">
+                    {q.char}
+                  </span>
+                  {a === null ? null : right ? t('q.write.clean') : t('q.write.slips', { n: Number(text) || 0 })}
+                </p>
+              ) : (
+                <div data-testid="review-answer">
+                  {q.sentence ? <TxtView value={q.sentence} className="text-lg leading-loose" /> : <Ja text={q.word} furigana="never" className="text-2xl font-semibold" />}
+                  {(q.base || q.pattern) && (
+                    <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+                      {q.base && <Ja text={q.base} className="mr-3 font-semibold" />}
+                      {q.pattern && <Ja text={q.pattern} className="font-semibold" />}
+                    </p>
+                  )}
+                  {q.hint && <Loc text={q.hint} block className="mt-1 text-sm text-slate-600 dark:text-slate-300" />}
+                  <p className="mt-1">
+                    {text && (
+                      <span lang="ja" className={`mr-3 ${right ? 'font-semibold text-emerald-700 dark:text-emerald-400' : 'text-rose-700 line-through dark:text-rose-400'}`}>
+                        {text}
+                      </span>
+                    )}
+                    {!right && (
+                      <>
+                        {t('practice.answer')}
+                        {lang === 'en' ? ': ' : '：'}
+                        {q.input === 'romaji' ? (
+                          <span className="font-semibold">{q.accept?.[0]}</span>
+                        ) : q.answer ? (
+                          <Ja text={q.answer} className="font-semibold" />
+                        ) : (
+                          <span lang="ja" className="font-semibold">
+                            {q.reading}
+                          </span>
+                        )}
+                      </>
+                    )}
+                  </p>
+                </div>
+              )}
+              {q.kind !== 'type' && q.kind !== 'parts' && q.kind !== 'write' && q.translation && (
+                <Loc text={q.translation} block className="mt-2 text-sm text-slate-600 dark:text-slate-300" />
+              )}
+              {(q.kind === 'mc' || q.kind === 'type') && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
+            </div>
+          )
+        })}
       </div>
     </details>
   )

@@ -175,7 +175,8 @@ function MistakesRun({ all, hands }: { all: AllData; hands: Hands }) {
       return data && item ? lessonCtx(data, all.vocab.has(id) ? 'vocab' : 'grammar', item.lesson) : undefined
     }
     const listening = new Map<string, ListeningItem>(all.levels.flatMap((l) => l.listening.map((it) => [it.id, it] as const)))
-    const prefs = typePrefs(useSettings.getState().offTypes, mistakes, voice)
+    const { offTypes, typeScope } = useSettings.getState()
+    const prefs = typePrefs(offTypes, mistakes, voice, typeScope)
     const kanji = (id: string) => {
       const k = all.kanji.get(id)
       const data = k && all.byLevel.get(k.level)

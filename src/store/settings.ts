@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
+import type { TypeScope } from '../lib/jlptFormat.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
 /** `unlearned`: readings only over kanji not yet learned in a kanji lesson (components/knownKanji.ts). */
@@ -22,6 +23,11 @@ export interface SettingsState {
   listenRate: ListenRate
   /** Practice question kinds switched off (`SWITCHABLE` in lib/practiceTypes.ts). */
   offTypes: string[]
+  /**
+   * Lesson practice and path reviews: only the exam's question types, or all. Choosing one sets the switches
+   * (`switchesFor`); the kinds without a switch (meaning cards …) follow it (`effectiveOff`).
+   */
+  typeScope: TypeScope
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -34,6 +40,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   timer: false,
   listenRate: '0.85',
   offTypes: [],
+  typeScope: 'all',
 }
 
 interface SettingsActions {
@@ -46,7 +53,8 @@ export const SETTINGS_KEY = 'jlpt.settings.v1'
 export function mergeSaved<S extends SettingsState>(saved: unknown, current: S): S {
   const s = (saved ?? {}) as Partial<SettingsState>
   const offTypes = Array.isArray(s.offTypes) ? s.offTypes.filter((x): x is string => typeof x === 'string') : []
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes }
+  const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes, typeScope }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -62,6 +70,6 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes } = s
-  return { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate: listenRate ?? '0.85', offTypes: offTypes ?? [] }
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope } = s
+  return { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate: listenRate ?? '0.85', offTypes: offTypes ?? [], typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all' }
 }

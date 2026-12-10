@@ -4,29 +4,38 @@ import { useT, type Key } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { secondsLeft } from '../lib/clock.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
+import type { VocabItem } from '../data/schema.ts'
+import { indexesOf, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
+import { PartsView, WriteView } from './handsOn.tsx'
 import { CheckIcon } from './icons.tsx'
 import { allowNextLeave, LeaveGuard } from './leaveGuard.ts'
-import { McView, OrderView, onControl } from './questions.tsx'
+import { BuildView, McView, OrderView, SpotView, TypeView, onControl } from './questions.tsx'
 import { DESKTOP, SideBox, useFocusMode, useMinWidth } from './Shell.tsx'
 import { Button, ProgressBar } from './ui.tsx'
 
 export type Answers = (number | null)[]
 
-interface TestProps {
-  questions: ChoiceQuestion[]
+/**
+ * A test of choice questions gives choice indexes; a custom quiz may also ask typed, built, picked and
+ * handwritten questions, whose answers are text (lib/testAnswers.ts).
+ */
+interface TestProps<A extends TestAnswer> {
+  questions: (A extends number | null ? ChoiceQuestion : TestQuestion)[]
   /** Countdown in minutes; no timer when undefined. */
   minutes?: number
-  onFinish: (answers: Answers) => void
+  onFinish: (answers: A[]) => void
   quitTo: string
   /** Ask before the learner leaves the page mid-test (off when the page around it guards a longer run). */
   guard?: boolean
+  /** Words by id: a typed reading question shows the word's meaning. */
+  vocab?: ReadonlyMap<string, VocabItem>
 }
 
 interface SavedTest {
   qids: string
   index: number
-  answers: Answers
+  answers: TestAnswer[]
   left: number
 }
 
@@ -37,7 +46,7 @@ function clock(seconds: number): string {
 }
 
 /** Test mode: no feedback until the end, free navigation, optional countdown. */
-export function Test({ questions, minutes, onFinish, quitTo, guard = true }: TestProps) {
+export function Test<A extends TestAnswer = number | null>({ questions, minutes, onFinish, quitTo, guard = true, vocab }: TestProps<A>) {
   const t = useT()
   const navigate = useNavigate()
   // A reload (for example to apply an update) resumes the test where it was, timer included.
@@ -50,7 +59,7 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
     return s && s.qids === qids && s.answers.length === questions.length ? s : undefined
   })
   const [index, setIndex] = useState(saved?.index ?? 0)
-  const [answers, setAnswers] = useState<Answers>(() => saved?.answers ?? questions.map(() => null))
+  const [answers, setAnswers] = useState<TestAnswer[]>(() => saved?.answers ?? questions.map(() => null))
   const [left, setLeft] = useState(saved?.left ?? (minutes ? minutes * 60 : 0))
   // The clock follows a deadline, not the number of timer ticks: a hidden tab or a locked phone
   // throttles timers, and counting ticks would let the section run on past the stated time.
@@ -74,7 +83,7 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
     writeResume(resumeKey, null)
     // A test is a day of study for the streak.
     useProgress.getState().touchDay()
-    onFinish(latest.current)
+    onFinish(latest.current as A[])
   }
 
   useEffect(() => {
@@ -102,8 +111,13 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
     return () => window.removeEventListener('keydown', listener)
   }, [questions.length])
 
-  const q = questions[index]
-  const select = (i: number) => setAnswers((a) => a.map((x, k) => (k === index ? i : x)))
+  const q: TestQuestion = questions[index]
+  const select = (i: TestAnswer) => setAnswers((a) => (a[index] === i ? a : a.map((x, k) => (k === index ? i : x))))
+  // Typed text, or tiles in order: an empty answer is no answer.
+  const keep = (s: string) => select(s.trim() ? s : null)
+  const saved_ = answers[index]
+  const text = typeof saved_ === 'string' ? saved_ : undefined
+  const choice = typeof saved_ === 'number' ? saved_ : null
   const answered = answers.filter((a) => a !== null).length
   const last = index === questions.length - 1
 
@@ -143,9 +157,32 @@ export function Test({ questions, minutes, onFinish, quitTo, guard = true }: Tes
   const question = (
     <div key={q.qid} data-testid="question" data-kind={q.kind}>
       {q.kind === 'mc' ? (
-        <McView q={q} exam selected={answers[index]} revealed={false} onSelect={select} />
+        <McView q={q} exam selected={choice} revealed={false} onSelect={select} />
+      ) : q.kind === 'order' ? (
+        <OrderView q={q} selected={choice} revealed={false} onSelect={select} />
+      ) : q.kind === 'spot' ? (
+        <SpotView q={q} selected={choice} revealed={false} onSelect={select} />
+      ) : q.kind === 'type' ? (
+        <TypeView
+          q={q}
+          item={vocab?.get(q.itemIds[0])}
+          revealed={false}
+          initial={text}
+          onChange={keep}
+          onSubmit={(s) => {
+            keep(s)
+            if (!last) setIndex(index + 1)
+          }}
+        />
+      ) : q.kind === 'build' ? (
+        <BuildView q={q} revealed={false} initial={text ? indexesOf(text) : undefined} onChange={(p) => keep(p.join(','))} onSubmit={() => {}} />
+      ) : q.kind === 'parts' ? (
+        <PartsView q={q} revealed={false} picked={text ? indexesOf(text) : undefined} onChange={(p) => keep(p.join(','))} onSubmit={() => {}} />
+      ) : text !== undefined ? (
+        // Traced already: the kanji, finished (tracing it again would undo the slips).
+        <WriteView q={q} revealed onDone={() => {}} />
       ) : (
-        <OrderView q={q} selected={answers[index]} revealed={false} onSelect={select} />
+        <WriteView q={q} revealed={false} onDone={(slips) => select(String(slips))} />
       )}
     </div>
   )

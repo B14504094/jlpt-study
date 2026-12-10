@@ -201,14 +201,20 @@ export function PartsView({
   picked,
   revealed,
   onSubmit,
+  onChange,
 }: {
   q: PartsQuestion
   picked?: readonly number[]
   revealed: boolean
   onSubmit: (picked: number[]) => void
+  /** Test mode: every change is the answer (nothing is checked, there is no Check button). */
+  onChange?: (picked: number[]) => void
 }) {
   const t = useT()
   const [chosen, setChosen] = useState<number[]>(picked ? [...picked] : [])
+  const changed = useRef(onChange)
+  changed.current = onChange
+  useEffect(() => changed.current?.(chosen), [chosen])
   const toggle = (i: number) => setChosen((c) => (c.includes(i) ? c.filter((x) => x !== i) : [...c, i]))
   const keys = useRef({ chosen, revealed })
   keys.current = { chosen, revealed }
@@ -220,7 +226,7 @@ export function PartsView({
       if (Number.isInteger(n) && n >= 1 && n <= q.tiles.length) {
         e.preventDefault()
         toggle(n - 1)
-      } else if (e.key === 'Enter' && keys.current.chosen.length && !onControl(e.target)) {
+      } else if (e.key === 'Enter' && !changed.current && keys.current.chosen.length && !onControl(e.target)) {
         e.preventDefault()
         onSubmit(keys.current.chosen)
       }
@@ -270,9 +276,11 @@ export function PartsView({
           {q.answer.map((i) => q.tiles[i]).join(' + ')} → <span className="font-semibold">{q.char}</span>
         </p>
       ) : (
-        <Button className="mt-4 w-full" disabled={!chosen.length} onClick={() => onSubmit(chosen)} data-testid="parts-check">
-          {t('practice.check')}
-        </Button>
+        !onChange && (
+          <Button className="mt-4 w-full" disabled={!chosen.length} onClick={() => onSubmit(chosen)} data-testid="parts-check">
+            {t('practice.check')}
+          </Button>
+        )
       )}
     </div>
   )

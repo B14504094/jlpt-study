@@ -5,11 +5,11 @@
  */
 import { toHiragana } from 'wanakana'
 import type { Kanji, Localized, StrokeFile, VocabItem } from '../data/schema.ts'
-import { buildKanjiSession, kanjiMeaning, kanjiReadings } from './kanjiDrill.ts'
-import { mixTypes, pickType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings } from './kanjiDrill.ts'
+import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import { matchQuestion } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
-import { ja, type MatchPair, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
+import { ja, type MatchPair, type McQuestion, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
 
 let counter = 0
 const qid = (kind: string, key: string) => `${kind}-${key}-${++counter}`
@@ -134,7 +134,30 @@ export function buildKanjiPractice(
   opts: KanjiPracticeOptions,
   rng: Rng,
 ): Question[] {
-  const base = buildKanjiSession(lesson, pool, vocab, rng)
+  // The drill's questions of the kinds that are on (only the exam's 漢字読み and 表記 when only JLPT types are wanted).
+  const all = buildKanjiSession(lesson, pool, vocab, rng)
+  const base = all.filter((q) => typeAllowed(practiceType(q), opts.prefs))
+  // A kanji whose word question was of a kind that is off gets a 漢字読み or 表記 question instead, if those are on.
+  if (base.length < all.length) {
+    const asked = new Set(base.filter((q) => practiceType(q) !== 'kanji').flatMap((q) => q.itemIds))
+    for (const k of lesson) {
+      if (asked.has(k.id)) continue
+      const makers = shuffle(
+        [
+          typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng)),
+          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng, pool)),
+        ].filter((m): m is () => McQuestion | undefined => !!m),
+        rng,
+      )
+      for (const make of makers) {
+        const q = make()
+        if (q) {
+          base.push(q)
+          break
+        }
+      }
+    }
+  }
   const used = new Map<PracticeType, number>([['kanji', 0]])
   const extra: Question[] = []
   // About one kanji in two also gets a hands-on question, picked by weight like the other kinds.

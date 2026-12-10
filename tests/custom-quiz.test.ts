@@ -93,13 +93,13 @@ describe('custom quiz: sampling', () => {
     expect(buildQuiz(cfg, content, 1)).toHaveLength(n)
   })
 
-  it('asks only the chosen types, and no typed answers in Test mode', () => {
+  it('asks only the chosen types, typed ones included in Test mode', () => {
     const sources = ['vocab:N5:6', 'conj:N5:te', 'grammar:N5:3']
     const quiz = buildQuiz(config({ sources, types: ['meaning', 'conjTyped', 'order'], count: 30 }), content, 5)
     expect(new Set(quiz.map((x) => x.type))).toEqual(new Set(['meaning', 'conjTyped', 'order']))
     const test = buildQuiz(config({ sources, types: ['meaning', 'conjTyped', 'typedReading', 'order'], mode: 'test', count: 30 }), content, 5)
-    expect(test.some((x) => x.q.kind === 'type')).toBe(false)
-    expect(test.every((x) => x.q.kind === 'mc' || x.q.kind === 'order')).toBe(true)
+    expect(new Set(test.map((x) => x.type))).toEqual(new Set(['meaning', 'conjTyped', 'typedReading', 'order']))
+    expect(test.some((x) => x.q.kind === 'type')).toBe(true)
   })
 
   it('mixes the types a source can give', () => {

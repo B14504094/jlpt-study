@@ -5,6 +5,7 @@ import { useQuizContent } from '../data/quizContent.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { quizFingerprint, buildQuiz, reviewConfig, type QuizContent } from '../lib/customQuiz.ts'
+import { effectiveOff } from '../lib/practiceTypes.ts'
 import { PASS_SHARE, doneKey, reviewCovers } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useProgress } from '../store/progress.ts'
@@ -38,9 +39,16 @@ export function PathReviewPage() {
   )
 }
 
+/** The kinds a review leaves out: the switches, and with only JLPT types wanted every other kind. */
+function useReviewOff(): string[] {
+  const offTypes = useSettings((s) => s.offTypes)
+  const scope = useSettings((s) => s.typeScope)
+  return useMemo(() => effectiveOff(offTypes, scope), [offTypes, scope])
+}
+
 function ReviewLoader({ data, n, seed }: { data: LevelOutline; n: number; seed: number }) {
   const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
-  const off = useSettings((s) => s.offTypes)
+  const off = useReviewOff()
   const config = useMemo(() => reviewConfig(data.level, covers, n, off), [data.level, covers, n, off])
   const state = useQuizContent(config)
   if (!covers.length) return <NotFound />
@@ -51,10 +59,14 @@ function Review({ data, n, seed, content }: { data: LevelOutline; n: number; see
   const t = useT()
   const level = data.level
   const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
-  const off = useSettings((s) => s.offTypes)
+  const off = useReviewOff()
   const config = useMemo(() => reviewConfig(level, covers, n, off), [level, covers, n, off])
   const markDone = useProgress((s) => s.markDone)
-  const fingerprint = useMemo(() => quizFingerprint(buildQuiz(config, content, seed)), [config, content, seed])
+  const built = useMemo(() => buildQuiz(config, content, seed), [config, content, seed])
+  const fingerprint = useMemo(() => quizFingerprint(built), [built])
+  // Only the exam's types (Settings) can make a review shorter than it should be.
+  const scope = useSettings((s) => s.typeScope)
+  const short = scope === 'jlpt' && built.length < config.count
   return (
     <QuizRun
       key={seed}
@@ -65,6 +77,11 @@ function Review({ data, n, seed, content }: { data: LevelOutline; n: number; see
         about: (
           <>
             <p>{t('quiz.review.about', { n: covers.length, pass: PASS_SHARE * 100 })}</p>
+            {short && (
+              <p className="mt-2 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
+                {t('practice.scope.short', { n: built.length })}
+              </p>
+            )}
             <ul className="mt-2 list-disc space-y-0.5 pl-5 text-sm" data-testid="review-covers">
               {covers.map((s, i) => (
                 <li key={i}>

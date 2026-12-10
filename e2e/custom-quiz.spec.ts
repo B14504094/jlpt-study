@@ -20,7 +20,7 @@ async function pick(page: Page, keys: string[]) {
 
 /** Only multiple-choice types that need no voice or typing, so a script can answer every question. */
 async function choiceOnly(page: Page) {
-  for (const type of ['wordListen', 'typedReading', 'conjTyped', 'dictation', 'minimalPair', 'typedCloze', 'build', 'transform', 'numbers']) {
+  for (const type of ['wordListen', 'typedReading', 'conjTyped', 'dictation', 'minimalPair', 'typedCloze', 'build', 'transform', 'numbers', 'parts', 'write']) {
     const box = page.getByTestId(`type-${type}`)
     if ((await box.count()) && (await box.isChecked())) await box.uncheck()
   }
@@ -102,9 +102,10 @@ test('Test mode from a level page: timer, no answers until the end, wrong answer
   await expect(page).toHaveURL(/#\/quiz\?level=N5/)
   await pick(page, ['grammar:N5:2', 'vocab:N5:4'])
   await page.getByRole('radiogroup', { name: 'Mode' }).getByRole('radio', { name: 'Test' }).click()
-  // Typing is Practice only.
-  await expect(page.getByTestId('type-typedReading')).toBeDisabled()
-  await page.getByTestId('type-wordListen').uncheck()
+  // Typed answers can be in a test too (checked at the end); this script answers by choice only.
+  await expect(page.getByTestId('type-typedReading')).toBeEnabled()
+  await expect(page.getByText('Typed or tapped: checked at the end with the rest.').first()).toBeVisible()
+  await choiceOnly(page)
   await page.getByRole('radiogroup', { name: 'Timer' }).getByRole('radio', { name: '5 min', exact: true }).click()
   await page.getByRole('radiogroup', { name: 'Number of questions' }).getByRole('radio', { name: 'Custom' }).click()
   await page.getByTestId('count-input').fill('6')

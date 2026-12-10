@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react'
-import { useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import { loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
 import type { StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
@@ -17,6 +17,9 @@ import { KanjiRow } from '../components/study.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
+
+/** Fewer questions than the shortest usual session. */
+const MIN_SESSION = 10
 
 type Kind = 'vocab' | 'grammar' | 'kanji'
 
@@ -77,7 +80,8 @@ function PracticeRun({
     const rng = mulberry32(seed)
     const { cards, mistakes } = useProgress.getState()
     // Kinds switched off in Settings stay out; the kinds the learner gets wrong come up more.
-    const prefs = typePrefs(useSettings.getState().offTypes, mistakes, voiceNow.current)
+    const { offTypes, typeScope } = useSettings.getState()
+    const prefs = typePrefs(offTypes, mistakes, voiceNow.current, typeScope)
     if (kind === 'vocab') {
       const items = data.vocab.filter((v) => v.lesson === lesson)
       const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
@@ -96,6 +100,9 @@ function PracticeRun({
     )
   }, [data, words, strokes, parts, kind, lesson, seed])
 
+  // Only the exam's types (Settings) can leave a lesson with few questions: say so, and where to widen it.
+  const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && questions.length < MIN_SESSION, [questions])
+
   const exitTo = `/level/${level}/${kind}/${lesson}`
   return (
     <div>
@@ -103,6 +110,14 @@ function PracticeRun({
         title={kind === 'vocab' ? vocabLabel.title(level, lesson) : t(kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })}
         back={exitTo}
       />
+      {short && (
+        <p className="mb-4 rounded-lg bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
+          {t('practice.scope.short', { n: questions.length })}{' '}
+          <Link to="/settings" className="font-semibold underline">
+            {t('nav.settings')}
+          </Link>
+        </p>
+      )}
       <Session
         key={seed}
         questions={questions}

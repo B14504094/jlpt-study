@@ -36,18 +36,20 @@ import {
   type SourceKind,
   type Tally,
 } from '../lib/customQuiz.ts'
+import { isJlptType, type TypeScope } from '../lib/jlptFormat.ts'
+import { gradeAnswer, isTestable, type TestAnswer } from '../lib/testAnswers.ts'
 import { PASS_SHARE, stepProgress, stepState, type PathInput } from '../lib/path.ts'
 import { randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
 import { dayNumber, dueIds } from '../lib/srs.ts'
-import { ja, type ChoiceQuestion, type Question } from '../lib/types.ts'
+import { ja, type Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { useQuizzes, type QuizPreset, type RecentQuiz } from '../store/quizzes.ts'
 import { CheckIcon, CrossIcon } from '../components/icons.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
-import { Test, type Answers } from '../components/Test.tsx'
+import { Test } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
@@ -257,8 +259,25 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
   const effective: QuizConfig = { ...frozen, types: chosenTypes }
 
   const content = useQuizContent(draft.sources.length ? frozen : undefined)
-  const available = content.status === 'ready' && draft.sources.length ? availableCount(effective, content.data) : 0
+  // 題型範圍: which the ticked types amount to (a hand-picked mix is neither).
+  const scopeOf = (types: readonly QType[]): TypeScope | 'custom' => {
+    const shown = relevant.length ? relevant : QTYPES
+    const on = shown.filter((x) => types.includes(x))
+    if (on.length === shown.length) return 'all'
+    if (on.length && on.length === shown.filter(isJlptType).length && on.every(isJlptType)) return 'jlpt'
+    return 'custom'
+  }
+  const scope = scopeOf(draft.types)
+  const setScope = (s: TypeScope) => update({ types: s === 'jlpt' ? QTYPES.filter(isJlptType) : [...QTYPES] })
+
+  const counted = content.status === 'ready' && draft.sources.length ? availableCount(effective, content.data) : 0
+  // Not every word fits every exam format (a sentence with the word, a synonym taught …): with only the exam's
+  // types, count the questions that can really be made.
+  const made = scope === 'jlpt' && counted > 0 && content.status === 'ready' ? buildQuiz({ ...effective, count: draft.count }, content.data, 1).length : undefined
+  const available = made !== undefined && made < draft.count ? made : counted
   const size = Math.min(draft.count, available)
+  // Only the exam's types, and not enough of them for the count asked for.
+  const short = made !== undefined && made < draft.count
 
   const [seed, setSeed] = useState(randomSeed)
   const [shareLink, setShareLink] = useState<string>()
@@ -449,35 +468,64 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
               : t('quiz.counting')}
       </p>
 
+      {short && (
+        <p className="mt-1.5 rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200" data-testid="scope-short">
+          {t('quiz.scope.short', { n: available })}
+        </p>
+      )}
+
+      <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.scope')}</h3>
+      <div data-testid="quiz-scope">
+        <Segmented<TypeScope | 'custom'>
+          label={t('quiz.scope')}
+          value={scope}
+          onChange={(s) => s !== 'custom' && setScope(s)}
+          options={[
+            { value: 'jlpt', label: t('quiz.scope.jlpt') },
+            { value: 'all', label: t('quiz.scope.all') },
+          ]}
+        />
+      </div>
+
       <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.types')}</h3>
       {relevant.length === 0 ? (
         <p className="text-sm text-slate-600 dark:text-slate-400">{t('quiz.pickSources')}</p>
       ) : (
-        <div className="grid gap-1" role="group" aria-label={t('quiz.types')}>
-          {relevant.map((type) => {
-            const typed = TYPED.has(type) && draft.mode === 'test'
-            const checked = draft.types.includes(type) && !typed
-            return (
-              <label key={type} className={`flex min-h-11 items-center gap-3 rounded-lg px-1 ${typed ? 'opacity-50' : ''}`}>
-                <input
-                  type="checkbox"
-                  className="h-5 w-5 accent-indigo-600"
-                  checked={checked}
-                  disabled={typed}
-                  data-testid={`type-${type}`}
-                  onChange={(e) => update({ types: e.target.checked ? [...new Set([...draft.types, type])] : draft.types.filter((x) => x !== type) })}
-                />
-                <span>
-                  {t(`quiz.type.${type}` as Key)}
-                  {typed && <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.typedPractice')}</span>}
-                  {NEEDS_VOICE.has(type) && !voice && checked && (
-                    <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.noVoice')}</span>
-                  )}
-                </span>
-              </label>
-            )
-          })}
-        </div>
+        ([true, false] as const).map((jlpt) => {
+          const group = relevant.filter((x) => isJlptType(x) === jlpt)
+          if (!group.length) return null
+          const name = t(jlpt ? 'quiz.types.jlpt' : 'quiz.types.other')
+          return (
+            <div key={String(jlpt)} className="mt-2" data-testid={jlpt ? 'types-jlpt' : 'types-other'}>
+              <h4 className="mb-0.5 text-xs font-semibold uppercase tracking-wide text-slate-600 dark:text-slate-400">{name}</h4>
+              <div className="grid gap-1 sm:grid-cols-2" role="group" aria-label={name}>
+                {group.map((type) => {
+                  const checked = draft.types.includes(type)
+                  return (
+                    <label key={type} className="flex min-h-11 items-center gap-3 rounded-lg px-1">
+                      <input
+                        type="checkbox"
+                        className="h-5 w-5 shrink-0 accent-indigo-600"
+                        checked={checked}
+                        data-testid={`type-${type}`}
+                        onChange={(e) => update({ types: e.target.checked ? [...new Set([...draft.types, type])] : draft.types.filter((x) => x !== type) })}
+                      />
+                      <span>
+                        {t(`quiz.type.${type}` as Key)}
+                        {TYPED.has(type) && draft.mode === 'test' && checked && (
+                          <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.typedTest')}</span>
+                        )}
+                        {NEEDS_VOICE.has(type) && !voice && checked && (
+                          <span className="block text-xs text-slate-600 dark:text-slate-400">{t('quiz.noVoice')}</span>
+                        )}
+                      </span>
+                    </label>
+                  )
+                })}
+              </div>
+            </div>
+          )
+        })
       )}
 
       <h3 className="mb-1.5 mt-4 text-sm font-semibold text-slate-700 dark:text-slate-300">{t('quiz.order')}</h3>
@@ -928,7 +976,7 @@ function QuizSession({
 }) {
   const voice = useJapaneseVoice()
   const addMistakes = useProgress((s) => s.addMistakes)
-  const [testResult, setTestResult] = useState<{ answers: Answers; results: (boolean | null)[] } | null>(null)
+  const [testResult, setTestResult] = useState<{ answers: TestAnswer[]; results: (boolean | null)[] } | null>(null)
   const maps = useMemo(() => {
     const grammar = new Map<string, import('../data/schema.ts').GrammarPoint>()
     const kanji = new Map<string, import('../data/schema.ts').Kanji>()
@@ -940,8 +988,10 @@ function QuizSession({
   }, [content])
   // Read once: a voice that loads mid-quiz must not change the questions on the screen.
   const [questions] = useState(() => run.items.map((x) => (voice ? x.q : withoutVoice(x.q))))
+  // Every kind a quiz asks can be answered in a test (flash cards and games are never in a quiz).
+  const testQuestions = useMemo(() => questions.filter(isTestable), [questions])
 
-  const results = (res: (boolean | null)[], answers?: Answers) => (
+  const results = (res: (boolean | null)[], answers?: TestAnswer[]) => (
     <QuizResults
       run={run}
       results={res}
@@ -953,19 +1003,21 @@ function QuizSession({
       pathReview={review}
       onRetry={onRetry}
       onAgain={onAgain}
-      review={answers && <AnswerReview questions={questions as ChoiceQuestion[]} answers={answers} />}
+      review={answers && <AnswerReview questions={testQuestions} answers={answers} />}
     />
   )
 
   if (config.mode === 'test') {
     if (testResult) return results(testResult.results, testResult.answers)
     return (
-      <Test
-        questions={questions as ChoiceQuestion[]}
+      <Test<TestAnswer>
+        questions={testQuestions}
         minutes={config.minutes}
         quitTo={review?.exitTo ?? '/quiz'}
+        vocab={content.words}
         onFinish={(answers) => {
-          const res = questions.map((q, i) => (answers[i] === null ? null : q.kind === 'mc' || q.kind === 'order' ? answers[i] === q.answer : false))
+          // Typed, built and traced answers are checked here, with the choices.
+          const res = questions.map((q) => (isTestable(q) ? gradeAnswer(q, answers[testQuestions.indexOf(q)] ?? null) : null))
           // Wrong answers go to the mistakes list; blanks do not.
           addMistakes([...new Set(questions.flatMap((q, i) => (res[i] === false ? q.itemIds : [])))])
           setTestResult({ answers, results: res })

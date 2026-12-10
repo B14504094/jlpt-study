@@ -4,7 +4,8 @@
  * never), then the session is ordered so no kind comes more than twice in a row.
  */
 import type { GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
-import { conjQuestionForId, drillable } from './conjDrill.ts'
+import { contextQuestion, homophoneKanji, kanjiCounts, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
+import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
   buildQuestion,
   dictationSentenceQuestion,
@@ -31,7 +32,7 @@ import {
   type Hearable,
   type StepCtx,
 } from './practiceGen.ts'
-import { mixTypes, pickType, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { mixTypes, pickType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import {
   canTypeReading,
   flashQuestion,
@@ -95,8 +96,19 @@ const firstOf = <T, R>(xs: readonly T[], rng: Rng, make: (x: T) => R | undefined
 
 // ---------- one question of a kind ----------
 
-export const VOCAB_KINDS = ['meaning', 'listen', 'typedReading', 'flash', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze'] as const
+export const VOCAB_KINDS = ['meaning', 'listen', 'typedReading', 'flash', 'dictation', 'odd', 'synonym', 'kanjiReading', 'kanjiWriting', 'context', 'minimalPair', 'typedCloze'] as const
 export type VocabKind = (typeof VOCAB_KINDS)[number]
+
+/** The kanji of a set of words and the kana readings several of them share (for 表記 questions), worked out once per set. */
+const writingPools = new WeakMap<readonly VocabItem[], { kanji: string[]; homophones: Map<string, string[]> }>()
+function writingPool(pool: readonly VocabItem[]) {
+  let p = writingPools.get(pool)
+  if (!p) writingPools.set(pool, (p = { kanji: [...kanjiCounts(pool).keys()], homophones: homophoneKanji(pool) }))
+  return p
+}
+
+/** The exam generators name a question after its word: a session asking about a word twice needs two names. */
+const fresh = <Q extends { qid: string }>(q: Q | undefined): Q | undefined => q && { ...q, qid: qid(q.qid) }
 
 /** A question of one kind about a word, or undefined when the word or the step does not allow it. */
 export function vocabQuestionOf(kind: VocabKind, item: VocabItem, pool: readonly VocabItem[], env: GenEnv | undefined, rng: Rng): Question | undefined {
@@ -115,6 +127,16 @@ export function vocabQuestionOf(kind: VocabKind, item: VocabItem, pool: readonly
       return env && oddQuestion(item, env.words, rng)
     case 'synonym':
       return env && synonymQuestion(item, env.words, rng)
+    // The exam's word questions, on the word's example sentence: 漢字読み, 表記, 文脈規定 (wrong choices from
+    // the words taught so far).
+    case 'kanjiReading':
+      return fresh(kanjiReadingQuestion(item, env?.words ?? pool, rng))
+    case 'kanjiWriting': {
+      const w = writingPool(env?.words ?? pool)
+      return fresh(kanjiWritingQuestion(item, w.kanji, w.homophones, rng))
+    }
+    case 'context':
+      return fresh(contextQuestion(item, env?.words ?? pool, rng))
     case 'minimalPair': {
       if (!env) return undefined
       const mine = env.pairs().filter(([a, b]) => a.itemId === item.id || b.itemId === item.id)
@@ -218,8 +240,10 @@ export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly 
     used,
     rng,
   )
-  // Never short: a meaning question for each slot no kind could fill.
-  for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) qs.push(vocabMeaningQuestion(order[i % order.length], pool, 'ja2m', rng))
+  // Never short: a meaning question for each slot no kind could fill (unless meaning questions are off: only the
+  // exam's types were chosen, and the session is shorter).
+  if (typeAllowed('meaning', opts.prefs))
+    for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) qs.push(vocabMeaningQuestion(order[i % order.length], pool, 'ja2m', rng))
   return [...mixTypes(qs, rng), ...(end ? [end] : [])]
 }
 

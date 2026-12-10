@@ -3,6 +3,7 @@
  * row), weighting it toward the kinds the learner gets wrong (the Mistakes list remembers the kind each
  * mistake was made in), and the Settings switches that turn kinds off.
  */
+import { JLPT_PRACTICE, type TypeScope } from './jlptFormat.ts'
 import type { Rng } from './rng.ts'
 import type { Question } from './types.ts'
 
@@ -15,6 +16,9 @@ export const PRACTICE_TYPES = [
   'dictation',
   'odd',
   'synonym',
+  'kanjiReading',
+  'kanjiWriting',
+  'context',
   'minimalPair',
   'fill',
   'typedCloze',
@@ -46,6 +50,9 @@ export const SWITCHABLE = [
   'dictation',
   'odd',
   'synonym',
+  'kanjiReading',
+  'kanjiWriting',
+  'context',
   'minimalPair',
   'typedCloze',
   'order',
@@ -69,6 +76,9 @@ export const TYPE_LABEL: Record<(typeof SWITCHABLE)[number], `quiz.type.${string
   dictation: 'quiz.type.dictation',
   odd: 'quiz.type.odd',
   synonym: 'quiz.type.synonym',
+  kanjiReading: 'quiz.type.kanjiReading',
+  kanjiWriting: 'quiz.type.kanjiWriting',
+  context: 'quiz.type.context',
   minimalPair: 'quiz.type.minimalPair',
   typedCloze: 'quiz.type.typedCloze',
   order: 'quiz.type.order',
@@ -84,8 +94,22 @@ export const TYPE_LABEL: Record<(typeof SWITCHABLE)[number], `quiz.type.${string
 }
 
 /** The learner's practice preferences: kinds switched off in Settings, weights from the Mistakes list, a voice. */
-export function typePrefs(offTypes: readonly string[], mistakes: MistakeKinds, voice: boolean): TypePrefs {
-  return { off: new Set(offTypes.filter((t): t is PracticeType => (PRACTICE_TYPES as readonly string[]).includes(t))), weights: typeWeights(mistakes), voice }
+export function typePrefs(offTypes: readonly string[], mistakes: MistakeKinds, voice: boolean, scope: TypeScope = 'all'): TypePrefs {
+  return { off: new Set(effectiveOff(offTypes, scope)), weights: typeWeights(mistakes), voice }
+}
+
+/** Kinds that cannot be switched off one by one and are not in the exam's format: off when only JLPT types are wanted. */
+export const SCOPE_OFF: readonly PracticeType[] = PRACTICE_TYPES.filter((t) => !(SWITCHABLE as readonly string[]).includes(t) && !JLPT_PRACTICE.has(t))
+
+/** The kinds that are off: the switches, and with only JLPT types wanted the other kinds that have no switch. */
+export function effectiveOff(offTypes: readonly string[], scope: TypeScope = 'all'): PracticeType[] {
+  const off = offTypes.filter((t): t is PracticeType => (PRACTICE_TYPES as readonly string[]).includes(t))
+  return [...new Set([...off, ...(scope === 'jlpt' ? SCOPE_OFF : [])])]
+}
+
+/** The switches a scope ticks: only JLPT types turns every other kind off, all types turns every kind on. */
+export function switchesFor(scope: TypeScope): string[] {
+  return scope === 'jlpt' ? SWITCHABLE.filter((t) => !JLPT_PRACTICE.has(t)) : []
 }
 
 /** Kinds that need the device's Japanese voice. */
@@ -147,8 +171,12 @@ export function practiceType(q: Question): PracticeType {
         case 'kanaListen':
           return 'kana'
         case 'kanjiRead':
-        case 'kanjiOwnReading':
+          return 'kanjiReading'
         case 'kanjiWrite':
+          return 'kanjiWriting'
+        case 'context':
+          return 'context'
+        case 'kanjiOwnReading':
         case 'kanjiMeaning':
         case 'kanjiFill':
           return 'kanji'

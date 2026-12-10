@@ -28,6 +28,7 @@ import {
   type ConjTarget,
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
+import { KANJI_RE } from './furigana.ts'
 import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
 import { pathStepKey } from './path.ts'
@@ -52,6 +53,9 @@ import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
 
 export const QTYPES = [
   'meaning',
+  'kanjiReading',
+  'kanjiWriting',
+  'context',
   'wordListen',
   'typedReading',
   'grammarFill',
@@ -78,10 +82,7 @@ export const QTYPES = [
 ] as const
 export type QType = (typeof QTYPES)[number]
 
-/**
- * Types answered by typing or by tapping pieces: Practice mode only (Test mode is multiple choice, as in the
- * exam).
- */
+/** Types answered by typing, tapping pieces or drawing (graded at the end in Test mode, like the others). */
 export const TYPED: ReadonlySet<QType> = new Set(['typedReading', 'conjTyped', 'dictation', 'typedCloze', 'build', 'spot', 'transform', 'numbers', 'parts', 'write'])
 /** Types that need the device's Japanese voice to be heard (without one the text is shown). */
 export const NEEDS_VOICE: ReadonlySet<QType> = new Set(['wordListen', 'dictation', 'minimalPair', 'numbers'])
@@ -137,7 +138,7 @@ export function sourceTypes(kind: SourceKind | 'item'): readonly QType[] {
     case 'grammar':
       return GRAMMAR_QTYPES
     case 'kanji':
-      return ['kanji', 'parts', 'write']
+      return ['kanjiReading', 'kanjiWriting', 'kanji', 'parts', 'write']
     case 'topic':
       return ['topic', 'numbers']
     case 'conj':
@@ -219,9 +220,9 @@ export const COUNT_CHOICES = [10, 20, 30, 50] as const
 export const MAX_COUNT = 200
 export const MAX_MINUTES = 180
 
-/** Types that can be asked in this mode. */
-export function typesForMode(types: readonly QType[], mode: QuizMode): QType[] {
-  return types.filter((t) => mode === 'practice' || !TYPED.has(t))
+/** Types that can be asked in this mode: every type, in either (Test mode grades the typed ones at the end too). */
+export function typesForMode(types: readonly QType[], _mode: QuizMode): QType[] {
+  return [...types]
 }
 
 // ---------- content ----------
@@ -302,7 +303,7 @@ export interface Unit {
   make: (type: QType, rng: Rng) => Question | undefined
 }
 
-const VOCAB_QTYPES: readonly QType[] = ['meaning', 'wordListen', 'typedReading', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze']
+const VOCAB_QTYPES: readonly QType[] = ['meaning', 'kanjiReading', 'kanjiWriting', 'context', 'wordListen', 'typedReading', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze']
 const GRAMMAR_QTYPES: readonly QType[] = ['grammarFill', 'order', 'pattern', 'build', 'spot', 'typedCloze', 'transform', 'dictation']
 
 /** The step of a lesson as the practice generators see it: this level up to the step, and every easier level. */
@@ -312,7 +313,23 @@ function stepCtx(content: QuizContent, data: QuizLevel, key: string): StepCtx {
   return data.path ? lessonCtx(data, key.split(':')[0], key.split(':')[1], easier) : levelCtx(data, easier)
 }
 
-const VOCAB_KIND: Partial<Record<QType, VocabKind>> = { dictation: 'dictation', odd: 'odd', synonym: 'synonym', minimalPair: 'minimalPair', typedCloze: 'typedCloze' }
+const VOCAB_KIND: Partial<Record<QType, VocabKind>> = {
+  dictation: 'dictation',
+  odd: 'odd',
+  synonym: 'synonym',
+  minimalPair: 'minimalPair',
+  typedCloze: 'typedCloze',
+  kanjiReading: 'kanjiReading',
+  kanjiWriting: 'kanjiWriting',
+  context: 'context',
+}
+
+/** The exam's word questions need a word in kanji (漢字読み, 表記) or an example sentence with the word itself (文脈規定). */
+function examFormatFits(v: VocabItem, t: QType): boolean {
+  if (t === 'kanjiReading' || t === 'kanjiWriting') return KANJI_RE.test(v.word)
+  if (t === 'context') return !v.word.includes('〜') && v.example.target === v.word
+  return true
+}
 
 function vocabUnit(v: VocabItem, data: QuizLevel, content: QuizContent, source: string): Unit {
   const pos = stepPosition(data, `vocab:${v.lesson}`)
@@ -321,7 +338,7 @@ function vocabUnit(v: VocabItem, data: QuizLevel, content: QuizContent, source: 
   return {
     key: v.id,
     source,
-    types: VOCAB_QTYPES.filter((t) => t !== 'typedReading' || canTypeReading(v)),
+    types: VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && examFormatFits(v, t)),
     make: (type, rng) => {
       if (type === 'meaning') return vocabMeaningQuestion(v, pool, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
       if (type === 'wordListen') return vocabListenQuestion(v, pool, rng)
@@ -374,7 +391,7 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
   for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
   const allWords = new Set([...content.words.values()].map((v) => v.word))
   const { parts, strokes } = content
-  const types: QType[] = ['kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
+  const types: QType[] = ['kanjiReading', 'kanjiWriting', 'kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
   return {
     key: k.id,
     source,
@@ -383,6 +400,9 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
       // Wrong parts come from the kanji taught by this lesson.
       if (type === 'parts') return parts && partsQuestion(k, parts, pool, rng)
       if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
+      // The exam's 漢字読み and 表記, on a word with the kanji taught by this lesson.
+      if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng)
+      if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng, pool)
       const r = rng()
       const inWord =
         r < 0.35

@@ -328,6 +328,8 @@ export function TypeView({
   revealed,
   onSubmit,
   quiet = false,
+  initial,
+  onChange,
 }: {
   q: TypeQuestion
   item: VocabItem | undefined
@@ -335,17 +337,22 @@ export function TypeView({
   onSubmit: (input: string) => void
   /** Do not play the audio on mount. */
   quiet?: boolean
+  /** Test mode: the answer typed before (the question was left and opened again). */
+  initial?: string
+  /** Test mode: every change is the answer (nothing is checked, there is no Check button). */
+  onChange?: (input: string) => void
 }) {
   const t = useT()
   const lang = useLang()
   const input = useRef<HTMLInputElement>(null)
+  const initialValue = useRef(initial ?? '')
   const romajiInput = q.input === 'romaji'
   const digitInput = q.input === 'digits'
   const kanaInput = !romajiInput && !digitInput
   useEffect(() => {
     const el = input.current
     if (!el) return
-    el.value = ''
+    el.value = initialValue.current
     el.focus()
     if (!kanaInput) return
     bind(el, { IMEMode: 'toHiragana' })
@@ -427,6 +434,8 @@ export function TypeView({
         enterKeyHint="done"
         maxLength={MAX_TYPED}
         readOnly={revealed}
+        onChange={onChange && ((e) => onChange(e.currentTarget.value))}
+        onBlur={onChange && ((e) => onChange(e.currentTarget.value))}
         data-testid="reading-input"
         aria-label={instruction}
         placeholder={t(placeholder)}
@@ -434,7 +443,7 @@ export function TypeView({
       />
       {kanaInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.type.hint')}</p>}
       {digitInput && <p className="mt-2 text-center text-sm text-slate-600 dark:text-slate-400">{t('q.number.hint')}</p>}
-      {!revealed && (
+      {!revealed && !onChange && (
         <Button type="submit" className="mt-4 w-full">
           {t('practice.check')}
         </Button>
@@ -466,6 +475,8 @@ export function BuildView({
   revealed,
   correct,
   onSubmit,
+  initial,
+  onChange,
 }: {
   q: BuildQuestion
   /** The order checked, once revealed. */
@@ -473,9 +484,16 @@ export function BuildView({
   revealed: boolean
   correct?: boolean
   onSubmit: (picked: number[]) => void
+  /** Test mode: the tiles placed before (the question was left and opened again). */
+  initial?: readonly number[]
+  /** Test mode: every change is the answer (nothing is checked, there is no Check button). */
+  onChange?: (picked: number[]) => void
 }) {
   const t = useT()
-  const [mine, setMine] = useState<number[]>([])
+  const [mine, setMine] = useState<number[]>(() => (initial ? [...initial] : []))
+  const changed = useRef(onChange)
+  changed.current = onChange
+  useEffect(() => changed.current?.(mine), [mine])
   const picked = revealed && shown ? shown : mine
   const full = picked.length === q.tiles.length
   const add = (i: number) => !revealed && !picked.includes(i) && setMine((p) => [...p, i])
@@ -495,7 +513,7 @@ export function BuildView({
       } else if (e.key === 'Backspace') {
         e.preventDefault()
         setMine((p) => p.slice(0, -1))
-      } else if (e.key === 'Enter' && keys.current.full && (!onControl(e.target) || onTile(e.target))) {
+      } else if (e.key === 'Enter' && !changed.current && keys.current.full && (!onControl(e.target) || onTile(e.target))) {
         e.preventDefault()
         onSubmit(keys.current.picked)
       }
@@ -564,10 +582,12 @@ export function BuildView({
               {t('q.build.clear')}
             </Button>
           </div>
-          <Button className="mt-3 w-full" disabled={!full} onClick={() => onSubmit(picked)} data-testid="build-check">
-            {t('practice.check')}
-          </Button>
-          <p className="mt-2 hidden text-center text-xs text-slate-600 sm:block dark:text-slate-400">{t('q.build.keys')}</p>
+          {!onChange && (
+            <Button className="mt-3 w-full" disabled={!full} onClick={() => onSubmit(picked)} data-testid="build-check">
+              {t('practice.check')}
+            </Button>
+          )}
+          {!onChange && <p className="mt-2 hidden text-center text-xs text-slate-600 sm:block dark:text-slate-400">{t('q.build.keys')}</p>}
         </>
       )}
     </div>

@@ -333,9 +333,9 @@ describe('missed kanji', () => {
 // ---------- custom quiz ----------
 
 describe('custom quiz', () => {
-  it('kanji sources offer building and tracing, in practice mode only', () => {
+  it('kanji sources offer building and tracing, in Test mode too (graded at the end)', () => {
     expect(sourceTypes('kanji')).toEqual(expect.arrayContaining(['parts', 'write']))
-    expect(typesForMode(['kanji', 'parts', 'write'], 'test')).toEqual(['kanji'])
+    expect(typesForMode(['kanji', 'parts', 'write'], 'test')).toEqual(['kanji', 'parts', 'write'])
     expect(typesForMode(['kanji', 'parts', 'write'], 'practice')).toEqual(['kanji', 'parts', 'write'])
   })
 
