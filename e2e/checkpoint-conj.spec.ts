@@ -39,7 +39,7 @@ async function answerAll(page: Page, right: (q: Q) => boolean) {
   return qs
 }
 
-test('N5→N4: the conjugation section is labelled, scored on its own, and must reach 70% too', async ({ page }) => {
+test('N5→N4: the conjugation section is labelled, scored on its own, and must reach 70% too', { tag: '@live' }, async ({ page }) => {
   await start(page, 'zh-Hant', 'dark')
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto('./#/checkpoint/N5')

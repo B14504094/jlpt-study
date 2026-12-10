@@ -60,7 +60,7 @@ async function answerAll(page: Page, known?: Map<string, string>): Promise<Map<s
   throw new Error('the session did not end')
 }
 
-test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80% finishes the step', async ({ page }) => {
+test('a conjugation lesson: rule, table and examples, a drill with Skip, and 80% finishes the step', { tag: '@live' }, async ({ page }) => {
   await start(page)
   await page.goto('./#/path/N5')
   const step = page.getByTestId('step-conjugation:te')
@@ -110,7 +110,7 @@ test('the verb-groups lesson marks the Group 1 verbs that look like Group 2', as
   await expect(question).toContainText(/哪一類|不同類/)
 })
 
-test('a review step quizzes the steps since the last review; passing it finishes the step', async ({ page }) => {
+test('a review step quizzes the steps since the last review; passing it finishes the step', { tag: '@live' }, async ({ page }) => {
   await start(page)
   await page.goto('./#/path/N5')
   const review = page.getByTestId('step-review:2')

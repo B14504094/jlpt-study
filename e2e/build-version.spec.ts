@@ -14,7 +14,7 @@ const start = (page: Page, lang: 'en' | 'zh-Hant') =>
   }, lang)
 
 for (const lang of ['zh-Hant', 'en'] as const) {
-  test(`Settings and About show the build version (${lang})`, async ({ page }) => {
+  test(`Settings and About show the build version (${lang})`, { tag: lang === 'en' ? '@live' : [] }, async ({ page }) => {
     await start(page, lang)
     for (const route of ['#/settings', '#/about']) {
       await page.goto(`./${route}`)

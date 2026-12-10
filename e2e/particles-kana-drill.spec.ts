@@ -9,7 +9,7 @@ async function setup(page: Page, romaji: boolean) {
   }, romaji)
 }
 
-test('with romaji on, a particle は / を under a word reads wa / o', async ({ page }) => {
+test('with romaji on, a particle は / を under a word reads wa / o', { tag: '@live' }, async ({ page }) => {
   await setup(page, true)
   for (const [id, want] of [
     ['n5-v-0714', 'konnichiwa'], // こんにちは

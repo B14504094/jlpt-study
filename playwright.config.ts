@@ -2,8 +2,8 @@ import { defineConfig, devices } from '@playwright/test'
 
 const PORT = 4173
 const LOCAL = `http://localhost:${PORT}/jlpt-study/`
-// Set E2E_BASE_URL to run the same test against the deployed site, e.g.
-//   E2E_BASE_URL=https://b14504094.github.io/jlpt-study/ npm run e2e
+// The full suite runs locally (npm run e2e) before pushing. Against the deployed site run the live smoke suite,
+// the tests tagged @live: npm run e2e:live (playwright.live.config.ts). E2E_BASE_URL still runs any test there.
 const LIVE = process.env.E2E_BASE_URL
 
 // E2E_BROWSERS=all runs every test in Chromium, WebKit (iPhone Safari) and Firefox at 375 and 1280 px

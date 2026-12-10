@@ -57,7 +57,7 @@ async function twin(browser: Browser, setup: Setup, viewport: { width: number; h
 test.describe('phone, light, English', () => {
   test.use({ viewport: { width: 375, height: 760 } })
 
-  test('handwriting: a stroke drawn backwards is caught and its start shown; a clean trace is right', async ({ page }) => {
+  test('handwriting: a stroke drawn backwards is caught and its start shown; a clean trace is right', { tag: '@live' }, async ({ page }) => {
     await start(page)
     await openQuiz(page, quiz('kanji:N5:2', 'write'))
     await question(page, 'write')
@@ -111,7 +111,7 @@ test.describe('phone, light, English', () => {
     expect(await savedMistakes(page)).toEqual({})
   })
 
-  test('memory pairs: turn two cards at a time; a pair missed after it was seen goes to Mistakes', async ({ page }) => {
+  test('memory pairs: turn two cards at a time; a pair missed after it was seen goes to Mistakes', { tag: '@live' }, async ({ page }) => {
     // Only the plain kinds and memory pairs, so the session is quick to answer.
     const off = ['listen', 'typedReading', 'flash', 'match', 'dictation', 'odd', 'synonym', 'minimalPair', 'typedCloze', 'order', 'build', 'spot', 'transform', 'pattern', 'reply', 'numbers']
     await start(page, { offTypes: off })

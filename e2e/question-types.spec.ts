@@ -100,7 +100,7 @@ async function typeAnswer(page: Page, text: string) {
 test.describe('phone, light, English', () => {
   test.use({ viewport: { width: 375, height: 760 } })
 
-  test('dictation: hear a word, write it in kana; a wrong answer goes to Mistakes as dictation', async ({ page }) => {
+  test('dictation: hear a word, write it in kana; a wrong answer goes to Mistakes as dictation', { tag: '@live' }, async ({ page }) => {
     await start(page)
     await openQuiz(page, quiz('vocab:N5:3', 'dictation'))
     await question(page, 'dictation')

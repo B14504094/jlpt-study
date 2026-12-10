@@ -137,7 +137,7 @@ test.describe('phone', () => {
 test.describe('computer', () => {
   test.use({ viewport: { width: 1280, height: 900 }, isMobile: false, hasTouch: false })
 
-  test('a sidebar with the level path; card grids; the topic contents in the sidebar', async ({ page }) => {
+  test('a sidebar with the level path; card grids; the topic contents in the sidebar', { tag: '@live' }, async ({ page }) => {
     await start(page, { lang: 'en' })
     await page.goto('./#/')
     await expect(page.getByTestId('side-path')).toBeVisible()

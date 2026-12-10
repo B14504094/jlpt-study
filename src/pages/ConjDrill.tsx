@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router'
-import { availableLevels, parseLevelParam, useAllData, type AllData } from '../data/index.ts'
-import { LEVELS, type Level } from '../data/schema.ts'
+import { availableLevels, loadConjVocabOf, parseLevelParam, useLoad } from '../data/index.ts'
+import { LEVELS, type GrammarPoint, type Level, type VocabItem } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { FORM_JA, VERB_FORMS, VERB_FORM_LEVEL, type ConjForm } from '../lib/conjugate.ts'
 import {
@@ -26,10 +26,16 @@ import { Session } from '../components/Session.tsx'
 import { Button, Card, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
 
-/** The words the drill may use: verbs and adjectives of the chosen levels that have content. */
-function drillVocab(all: AllData, levels: readonly Level[]) {
-  return levels.flatMap((l) => all.byLevel.get(l)?.vocab ?? [])
+/**
+ * The words the drill may use: the verbs and adjectives of the chosen levels, and only those (not every level's
+ * whole data, which took over 5 s on a phone).
+ */
+function useDrillWords(levels: readonly Level[]) {
+  const key = LEVELS.filter((l) => levels.includes(l)).join()
+  return useLoad(`conj-words-${key}`, () => loadConjVocabOf(levels))
 }
+
+const NO_GRAMMAR: ReadonlyMap<string, GrammarPoint> = new Map()
 
 function toConfig(s: DrillSettings): DrillConfig {
   return { verbForms: s.verbForms, adjForms: s.adjForms, kinds: s.kinds, size: s.size }
@@ -77,16 +83,15 @@ function toggled<T>(all: readonly T[], chosen: readonly T[], value: T): T[] {
 
 export function ConjDrillPage() {
   const t = useT()
-  const state = useAllData()
   return (
     <div>
       <PageHeader title={t('conj.drill')} back="/conjugation" />
-      <Loaded state={state}>{(all) => <Setup all={all} />}</Loaded>
+      <Setup />
     </div>
   )
 }
 
-function Setup({ all }: { all: AllData }) {
+function Setup() {
   const t = useT()
   const lang = useLang()
   const drill = useDrill()
@@ -99,7 +104,14 @@ function Setup({ all }: { all: AllData }) {
   useEffect(() => {
     if (linked && availableLevels.includes(linked)) set({ levels: [linked], verbForms: [...checkpointVerbForms(linked)] })
   }, [linked]) // eslint-disable-line react-hooks/exhaustive-deps
-  const pool = useMemo(() => drillPool(drillVocab(all, settings.levels)), [all, settings.levels.join()]) // eslint-disable-line react-hooks/exhaustive-deps
+  // The setup shows at once; the word count follows when the chosen levels' words are in (the last count stays
+  // while another level loads).
+  const words = useDrillWords(settings.levels)
+  const [shown, setShown] = useState<readonly VocabItem[]>()
+  useEffect(() => {
+    if (words.status === 'ready') setShown(words.data)
+  }, [words])
+  const pool = useMemo(() => (shown ? drillPool(shown) : undefined), [shown])
   const ready = canStart(settings)
   const quick = (label: Key, forms: readonly (typeof VERB_FORMS)[number][], testid: string) => (
     <button
@@ -134,8 +146,8 @@ function Setup({ all }: { all: AllData }) {
             )
           })}
         </Group>
-        <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-400">
-          {t('conj.drill.words', { verbs: pool.verbs.length, adjs: pool.adjs.length })}
+        <p className="mt-1.5 min-h-4 text-xs text-slate-600 dark:text-slate-400" data-testid="drill-words" aria-live="polite">
+          {pool ? t('conj.drill.words', { verbs: pool.verbs.length, adjs: pool.adjs.length }) : t('common.loading')}
         </p>
 
         <Group
@@ -270,20 +282,22 @@ function Accuracy() {
 
 export function ConjDrillRunPage() {
   const t = useT()
-  const state = useAllData()
+  const [levels] = useState(() => cleanDrill(useDrill.getState()).levels)
+  const state = useDrillWords(levels)
   return (
     <div>
       <PageHeader title={t('conj.drill')} />
-      <Loaded state={state}>{(all) => <Run all={all} />}</Loaded>
+      <Loaded state={state}>{(words) => <Run words={words} />}</Loaded>
     </div>
   )
 }
 
-function Run({ all }: { all: AllData }) {
+function Run({ words }: { words: readonly VocabItem[] }) {
+  const vocab = useMemo(() => new Map(words.map((v) => [v.id, v])), [words])
   const build = (): { seed: number; questions: Question[] } => {
     const seed = randomSeed()
     const settings = cleanDrill(useDrill.getState())
-    const questions = canStart(settings) ? buildConjSession(drillVocab(all, settings.levels), toConfig(settings), mulberry32(seed)) : []
+    const questions = canStart(settings) ? buildConjSession(words, toConfig(settings), mulberry32(seed)) : []
     return { seed, questions }
   }
   const [run, setRun] = useState(build)
@@ -292,8 +306,8 @@ function Run({ all }: { all: AllData }) {
     <Session
       key={run.seed}
       questions={run.questions}
-      vocab={all.vocab}
-      grammar={all.grammar}
+      vocab={vocab}
+      grammar={NO_GRAMMAR}
       mode="practice"
       exitTo="/conjugation/drill"
       onRestart={() => setRun(build())}

@@ -13,7 +13,9 @@ import {
   decodeQuiz,
   encodeQuiz,
   freezePersonal,
+  fullLevelsNeeded,
   levelsNeeded,
+  quizContentKey,
   quizFingerprint,
   scoreQuiz,
   sourceUnits,
@@ -277,5 +279,34 @@ describe('custom quiz: results', () => {
     expect(score.bySource.get('vocab:N5:3')).toEqual({ correct: 1, total: 3 })
     expect(score.bySource.get('topic:N5:particles')).toEqual({ correct: 2, total: 3 })
     expect(score.byType.get('topic')).toEqual({ correct: 2, total: 3 })
+  })
+})
+
+// ---------- loading only what a quiz uses ----------
+
+describe('quiz content: only what the selection needs', () => {
+  it('a conjugation form needs the easier levels for their verbs and adjectives only', () => {
+    expect(levelsNeeded({ sources: ['conj:N4:passive'] })).toEqual(['N5', 'N4'])
+    expect(fullLevelsNeeded({ sources: ['conj:N4:passive'] })).toEqual(['N4'])
+    expect(fullLevelsNeeded({ sources: ['conj:N4:passive', 'reading:N5:short'] })).toEqual(['N5', 'N4'])
+    expect(fullLevelsNeeded({ sources: [], lists: { mistakes: ['n3-g-001'] } })).toEqual(['N3'])
+  })
+
+  it('makes the same conjugation questions from the easier level’s verbs and adjectives as from the whole level', () => {
+    const conjOnly = N5.vocab.filter((v) => v.verbGroup !== undefined || v.adjType !== undefined)
+    const light: QuizContent = { levels: new Map([['N4', N4]]), topics, words: content.words, easierVocab: new Map([['N5', conjOnly]]) }
+    for (const form of ['passive', 'causative', 'te'] as const) {
+      const cfg = config({ sources: [`conj:N4:${form}`], count: 30 })
+      for (const seed of [1, 2, 3]) expect(buildQuiz(cfg, light, seed), `${form} ${seed}`).toEqual(buildQuiz(cfg, content, seed))
+    }
+  })
+
+  // A conjugation source loads an easier level as verbs and adjectives only; a source added there later must load
+  // that level whole, so the key has to change (a shared quiz came out different from the sharer's).
+  it('the content key changes when an easier level becomes needed whole', () => {
+    const a = quizContentKey({ sources: ['vocab:N4:3', 'conj:N4:passive'] })
+    const b = quizContentKey({ sources: ['vocab:N4:3', 'conj:N4:passive', 'reading:N5:short'] })
+    expect(a).not.toBe(b)
+    expect(quizContentKey({ sources: ['vocab:N4:3', 'vocab:N4:4'] })).toBe(quizContentKey({ sources: ['vocab:N4:4'] }))
   })
 })

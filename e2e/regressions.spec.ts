@@ -19,7 +19,7 @@ async function englishUi(page: Page) {
 }
 
 // C-025: pressing Start in the kana drill blanked the page (Session read q.itemIds[0] of a kana question, which has none).
-test('the kana drill starts and can be answered in read, pick and type modes', async ({ page }) => {
+test('the kana drill starts and can be answered in read, pick and type modes', { tag: '@live' }, async ({ page }) => {
   const errors = collectErrors(page)
   await englishUi(page)
   for (const mode of ['read', 'pick', 'type'] as const) {
@@ -44,7 +44,7 @@ test('the kana drill starts and can be answered in read, pick and type modes', a
 
 // C-026: a reload in the middle of a test (the service worker used to reload by itself after a deployment)
 // restarted checkpoint tests, mock exams and practice sessions. They now resume where they were.
-test('a checkpoint test, a mock exam and a practice session resume after a reload', async ({ page }) => {
+test('a checkpoint test, a mock exam and a practice session resume after a reload', { tag: '@live' }, async ({ page }) => {
   const errors = collectErrors(page)
   await englishUi(page)
   page.on('dialog', (d) => d.accept())

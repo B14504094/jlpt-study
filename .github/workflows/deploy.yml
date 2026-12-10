@@ -43,3 +43,37 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # The live smoke suite (tests tagged @live) against the site just deployed. The full suite runs locally before
+  # pushing: run whole against Pages it hit the "Rate limit exceeded" page.
+  live-smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://b14504094.github.io/jlpt-study/
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # Wait until the site serves this commit (its main script carries the short hash).
+      - name: Wait for the new build
+        run: |
+          short=${GITHUB_SHA::7}
+          for i in $(seq 1 30); do
+            js=$(curl -fsS "$SITE?build=$short" | grep -o 'assets/index-[^"]*\.js' | head -1 || true)
+            if [ -n "$js" ] && curl -fsS "$SITE$js" | grep -q "$short"; then echo "serving $short"; exit 0; fi
+            sleep 10
+          done
+          echo "the site does not serve $short after 5 minutes"; exit 1
+      # E2E_COMMIT: the short hash Settings and About show.
+      - run: E2E_COMMIT=${GITHUB_SHA::7} npm run e2e:live
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: live-smoke-results
+          path: test-results
+          retention-days: 7

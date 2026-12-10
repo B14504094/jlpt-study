@@ -9,6 +9,10 @@
  *   import { lessonData } from 'virtual:lesson-data'
  *   lessonData.vocab.n1[3]()   → VocabItem[] of N1 lesson 3
  *   lessonData.outline.n1()    → LevelOutline
+ *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
+ *
+ * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
+ * a whole level's words (twice the size) to use half of them.
  */
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
@@ -74,6 +78,7 @@ export function lessonData(root: string): Plugin {
         out.push(map('kanji', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
         out.push(map('strokes', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
         out.push(`  outline: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/outline/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
+        out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push('}')
         return out.join('\n') + '\n'
       }
@@ -91,6 +96,9 @@ export function lessonData(root: string): Plugin {
           const chars = (d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => k.char)
           return json(Object.fromEntries(chars.filter((c) => c in d.strokes).map((c) => [c, d.strokes[c]])))
         }
+        case 'conj':
+          // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).
+          return json(d.vocab.filter((v) => 'verbGroup' in v || 'adjType' in v))
         case 'outline':
           return json({
             vocab: d.vocab.map(({ id, lesson, word }) => ({ id, lesson, word })),

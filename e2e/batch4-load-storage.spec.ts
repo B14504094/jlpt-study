@@ -68,3 +68,68 @@ test('when the browser refuses to save, a warning is shown and the page keeps wo
   await expect(page.getByTestId('storage-warning')).toBeVisible()
   await expect(page.locator('html')).toHaveClass(/dark/)
 })
+
+// The conjugation drill, Mistakes and Review loaded every level and topic (14.9 MB of scripts, over 5 s on the
+// live site); the quiz builder loaded a lesson's whole level, the easier levels whole for a conjugation form, and
+// the easier levels' kanji words even with no kanji asked about. Measured 10 December 2026, the app shell being
+// 1.08 MB: the drill 1.20 MB, an empty Mistakes or Review page 1.09 MB, one N1 lesson in the builder +3.93 MB
+// (was +6.53 MB), the N3 て-form +2.64 MB (was +4.41 MB).
+const progress = (state: object) =>
+  `localStorage.setItem('jlpt.progress.v1', ${JSON.stringify(JSON.stringify({ state, version: 1 }))})`
+
+test('the conjugation drill loads only the verbs and adjectives of its levels', async ({ page }) => {
+  const measure = scriptSizes(page)
+  await page.goto('./#/conjugation/drill')
+  await expect(page.getByTestId('drill-words')).toContainText(/\d+ verbs/)
+  await page.waitForLoadState('networkidle')
+  const setup = await measure()
+  expect(setup.js, setup.list).toBeLessThan(1_350_000)
+  await page.getByTestId('drill-start').click()
+  await expect(page.getByTestId('question')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  const run = await measure()
+  expect(run.js, run.list).toBeLessThan(1_350_000)
+})
+
+test('Mistakes and Review load only the levels of their items', { tag: '@live' }, async ({ page }) => {
+  const measure = scriptSizes(page)
+  await page.goto('./#/mistakes')
+  await expect(page.getByTestId('mistakes-none')).toBeVisible()
+  await page.goto('./#/review')
+  await expect(page.getByText(en['review.none'])).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  const empty = await measure()
+  expect(empty.js, empty.list).toBeLessThan(1_250_000)
+
+  // One N5 word missed and due: the N5 level only (about 1 MB), not N4 to N1.
+  await page.evaluate(progress({ mistakes: { 'n5-v-0001': { n: 1, at: 1 } }, cards: { 'n5-v-0001': { ef: 2.5, iv: 1, reps: 1, due: 0, lapses: 0 } } }))
+  const measure2 = scriptSizes(page)
+  await page.reload()
+  await page.goto('./#/mistakes')
+  await expect(page.getByTestId('mistakes-list')).toBeVisible()
+  await page.goto('./#/review')
+  await expect(page.getByTestId('review-count')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  const one = await measure2()
+  expect(one.js, one.list).toBeLessThan(2_400_000)
+})
+
+test('the quiz builder loads a lesson’s level, not the easier levels or their kanji words', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en', unlockAll: true }, version: 1 })))
+  await page.goto('./#/quiz')
+  await expect(page.getByTestId('quiz-scope')).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  for (const [level, key, cap] of [
+    ['N1', 'vocab:N1:1', 4_300_000],
+    ['N3', 'conj:N3:te', 3_000_000],
+  ] as const) {
+    const measure = scriptSizes(page)
+    await page.getByRole('radio', { name: level, exact: true }).click()
+    await page.getByTestId(`src-${key}`).click()
+    await expect(page.getByTestId('quiz-start')).toBeEnabled()
+    await page.waitForLoadState('networkidle')
+    const { js, list } = await measure()
+    expect(js, `${key}\n${list}`).toBeLessThan(cap)
+    await page.getByTestId('quick-clear').click()
+  }
+})

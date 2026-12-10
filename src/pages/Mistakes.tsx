@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { loadAllIndexed, loadKanjiParts, loadKanjiStrokes, useAllData, useLoad, type AllData } from '../data/index.ts'
+import { loadIndexed, loadKanjiParts, loadKanjiStrokes, useIndexed, useLoad, type AllData } from '../data/index.ts'
+import { scopeOfIds, type DataScope } from '../lib/dataScope.ts'
 import type { StrokeFile } from '../data/schema.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { useT, type Key } from '../i18n/index.ts'
@@ -25,9 +26,12 @@ import { Loaded, lookupOf } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
 import { quizRefs } from '../lib/topicDrill.ts'
 
+/** The levels and topics of the items in the mistakes list (not every level: that took seconds on a phone). */
+const mistakesScope = (): DataScope => scopeOfIds(Object.keys(useProgress.getState().mistakes))
+
 export function MistakesPage() {
   const t = useT()
-  const state = useAllData()
+  const state = useIndexed(mistakesScope)
   return (
     <div>
       <PageHeader title={t('mistakes.title')} />
@@ -132,7 +136,7 @@ function MistakesList({ all }: { all: AllData }) {
 
 export function MistakesPracticePage() {
   const t = useT()
-  const state = useAllData()
+  const state = useIndexed(mistakesScope)
   // Parts and strokes of the missed kanji, so they can come back as building or tracing questions (without
   // them, offline before they were saved, only the other kanji questions come).
   const hands = useLoad('mistakes-hands', () => loadHands().catch(() => ({})))
@@ -152,7 +156,7 @@ interface Hands {
 async function loadHands(): Promise<Hands> {
   const ids = Object.keys(useProgress.getState().mistakes)
   if (!ids.some((id) => /^n[1-5]-k-/.test(id))) return {}
-  const all = await loadAllIndexed()
+  const all = await loadIndexed(scopeOfIds(ids))
   const keys = new Map<string, { level: AllData['levels'][number]['level']; lesson: number }>()
   for (const id of ids) {
     const k = all.kanji.get(id)

@@ -48,7 +48,7 @@ const column = (page: Page, col: string) => page.$$eval(`[data-testid="list-row"
 
 for (const s of SETUPS) {
   test.describe(s.name, () => {
-    test('opens from Learn and from a level page', async ({ page }) => {
+    test('opens from Learn and from a level page', { tag: s === SETUPS[0] ? '@live' : [] }, async ({ page }) => {
       await start(page, s)
       await page.goto('./#/learn')
       await page.getByTestId('list-link-vocab').click()
@@ -367,7 +367,7 @@ for (const s of SETUPS) {
   })
 }
 
-test('a one-level list loads only that level; all levels loads the rest, keeping the filters', async ({ page }) => {
+test('a one-level list loads only that level; all levels loads the rest, keeping the filters', { tag: '@live' }, async ({ page }) => {
   await start(page, SETUPS[0])
   const data: string[] = []
   page.on('request', (r) => {

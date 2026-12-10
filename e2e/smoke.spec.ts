@@ -47,7 +47,7 @@ async function answerOne(page: Page): Promise<boolean> {
   return true
 }
 
-test('a learner can pick a language, study a lesson and practise on a phone', async ({ page }) => {
+test('a learner can pick a language, study a lesson and practise on a phone', { tag: '@live' }, async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(String(e)))
   page.on('console', (m) => {
@@ -132,7 +132,7 @@ test('a learner can pick a language, study a lesson and practise on a phone', as
   expect(errors).toEqual([])
 })
 
-test('typing a reading in romaji converts to kana and is accepted', async ({ page }) => {
+test('typing a reading in romaji converts to kana and is accepted', { tag: '@live' }, async ({ page }) => {
   // A returning learner: the language is already chosen, and only meaning and reading questions are on, so a
   // reading question is sure to come (never more than two of a kind in a row).
   await page.addInitScript(() => {
@@ -163,7 +163,7 @@ test('typing a reading in romaji converts to kana and is accepted', async ({ pag
   throw new Error('no typing question appeared in the session')
 })
 
-test('the conjugation guide, a word table and the drill work on a phone', async ({ page }) => {
+test('the conjugation guide, a word table and the drill work on a phone', { tag: '@live' }, async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(String(e)))
   page.on('console', (m) => {
@@ -207,8 +207,7 @@ test('the conjugation guide, a word table and the drill work on a phone', async 
 
   // The drill: only the て-form, typed answers only.
   await page.goto('./#/conjugation/drill')
-  // The drill loads every level's words (slow on the live site while the whole suite runs).
-  await expect(page.getByTestId('accuracy-none')).toBeVisible({ timeout: 15_000 })
+  await expect(page.getByTestId('accuracy-none')).toBeVisible()
   await page.getByTestId('forms-none').click()
   await page.getByTestId('pick-te').click()
   await page.getByTestId('kind-mc').click()
@@ -253,7 +252,7 @@ test('the conjugation guide, a word table and the drill work on a phone', async 
   expect(errors).toEqual([])
 })
 
-test('the foundations, kanji, topics, exam skills, mock test and study path work on a phone', async ({ page }) => {
+test('the foundations, kanji, topics, exam skills, mock test and study path work on a phone', { tag: '@live' }, async ({ page }) => {
   test.setTimeout(120_000)
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(String(e)))

@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { useAllData, type AllData } from '../data/index.ts'
+import { useIndexed, type AllData } from '../data/index.ts'
+import { scopeOfIds } from '../lib/dataScope.ts'
 import { useT } from '../i18n/index.ts'
 import { buildReviewSession, isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
@@ -15,7 +16,8 @@ import { ItemRow } from './Mistakes.tsx'
 
 export function ReviewPage() {
   const t = useT()
-  const state = useAllData()
+  // The levels and topics of the cards studied so far: only those can be due.
+  const state = useIndexed(() => scopeOfIds(Object.keys(useProgress.getState().cards)))
   return (
     <div>
       <PageHeader title={t('review.title')} />

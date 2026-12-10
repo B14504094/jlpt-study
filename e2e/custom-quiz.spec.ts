@@ -47,7 +47,7 @@ async function answerPractice(page: Page, skip: number[] = []) {
   }
 }
 
-test('build a quiz from Learn, take it with the keyboard, skip, see results per source and type, retry the wrong ones', async ({ page }) => {
+test('build a quiz from Learn, take it with the keyboard, skip, see results per source and type, retry the wrong ones', { tag: '@live' }, async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/learn')
   await page.getByTestId('quiz-link').click()
@@ -95,7 +95,7 @@ test('build a quiz from Learn, take it with the keyboard, skip, see results per 
   await expect(page.getByTestId('recent')).toContainText('of 10 correct')
 })
 
-test('Test mode from a level page: timer, no answers until the end, wrong answers go to Mistakes', async ({ page }) => {
+test('Test mode from a level page: timer, no answers until the end, wrong answers go to Mistakes', { tag: '@live' }, async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/level/N5')
   await page.getByTestId('level-quiz-link').click()
@@ -125,12 +125,11 @@ test('Test mode from a level page: timer, no answers until the end, wrong answer
   const correct = Number((await page.getByTestId('quiz-score').innerText()).match(/^(\d+)/)![1])
   if (correct < 6) {
     await page.goto('./#/mistakes')
-    // The list loads every level's words (slow while the whole suite runs at once).
-    await expect(page.getByTestId('mistakes-list')).toBeVisible({ timeout: 15_000 })
+    await expect(page.getByTestId('mistakes-list')).toBeVisible()
   }
 })
 
-test('a shared link gives a friend the same questions; presets are saved; the quiz runs offline once loaded', async ({ page, browser }) => {
+test('a shared link gives a friend the same questions; presets are saved; the quiz runs offline once loaded', { tag: '@live' }, async ({ page, browser }) => {
   await start(page, 'en')
   await page.goto('./#/quiz?level=N4')
   await pick(page, ['vocab:N4:3', 'kanji:N4:2', 'conj:N4:passive', 'reading:N5:short'])

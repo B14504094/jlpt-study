@@ -17,6 +17,7 @@
     "coverage:path": "tsx scripts/coverage-path.ts",
     "check": "npm run validate && npm run coverage && npm test && npm run build",
     "e2e": "playwright test",
+    "e2e:live": "playwright test -c playwright.live.config.ts",
     "data:import": "tsx scripts/import-vocab.ts",
     "data:export": "tsx scripts/export-batches.ts",
     "data:check": "tsx scripts/check-batch.ts",

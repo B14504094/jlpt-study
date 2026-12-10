@@ -22,7 +22,7 @@ async function pick(page: Page, keys: string[]) {
 
 const JLPT = ['kanjiReading', 'kanjiWriting', 'context', 'synonym', 'grammarFill', 'order', 'reading', 'listening', 'reply']
 
-test('a JLPT-only quiz: the scope ticks the exam types, the test asks only them, the score lists only them', async ({ page }) => {
+test('a JLPT-only quiz: the scope ticks the exam types, the test asks only them, the score lists only them', { tag: '@live' }, async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.goto('./#/quiz?level=N5')
   await pick(page, ['vocab:N5:30', 'vocab:N5:31', 'grammar:N5:5'])
@@ -110,7 +110,7 @@ test('Test mode takes typed answers, keeps them when going back, and checks them
   await expect(items.nth(2).getByText('No answer')).toBeVisible()
 })
 
-test('Settings: JLPT types only switches off the other kinds, grouped; all types turns them back on', async ({ page }) => {
+test('Settings: JLPT types only switches off the other kinds, grouped; all types turns them back on', { tag: '@live' }, async ({ page }) => {
   await start(page, 'en')
   await page.goto('./#/settings')
   const scope = page.getByRole('radiogroup', { name: 'Question types used' })

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import type { DataScope } from '../lib/dataScope.ts'
 import { lessonData } from 'virtual:lesson-data'
 import manifestJson from './manifest.json'
 import topicIndexJson from './topics.json'
@@ -221,6 +222,17 @@ export async function loadKanji(id: string): Promise<Kanji | undefined> {
   return lesson === undefined ? undefined : (await loadKanjiLesson(levelOfId(id), lesson)).find((k) => k.id === id)
 }
 
+const conjCache = new Map<Level, Promise<VocabItem[]>>()
+/** The verbs and adjectives of a level (the conjugation drill), without the rest of the level. */
+export function loadConjVocab(level: Level): Promise<VocabItem[]> {
+  return cached(conjCache, level, () => lessonData.conj[codeOf(level)]())
+}
+
+/** The verbs and adjectives of the levels, in level order. */
+export function loadConjVocabOf(levels: readonly Level[]): Promise<VocabItem[]> {
+  return Promise.all(LEVELS.filter((l) => levels.includes(l) && hasContent(l)).map(loadConjVocab)).then((parts) => parts.flat())
+}
+
 export function loadLevel(level: Level): Promise<LevelData> {
   const code = codeOf(level)
   return cached(cache, level, () =>
@@ -342,10 +354,28 @@ export interface AllData {
   byLevel: Map<Level, LevelData>
 }
 
-let allPromise: Promise<AllData> | undefined
+const ALL_SCOPE: DataScope = { levels: availableLevels, topics: [...TOPICS] }
+const indexedCache = new Map<string, Promise<AllData>>()
+const scopeKey = (s: DataScope) => `${s.levels.join()}|${s.topics.join()}`
+
+/** The data of some levels and topics, indexed by id (the rest is left out of the maps). */
+export function loadIndexed(wanted: DataScope): Promise<AllData> {
+  const scope = { levels: wanted.levels.filter(hasContent), topics: wanted.topics }
+  return cached(indexedCache, scopeKey(scope), () => indexData(scope))
+}
 
 export function loadAllIndexed(): Promise<AllData> {
-  allPromise ??= Promise.all([loadAll(), Promise.all(TOPICS.map(loadTopic))]).then(([levels, topicList]) => {
+  return loadIndexed(ALL_SCOPE)
+}
+
+/** Load once per page visit: the scope is fixed when the page opens, so a running session never reloads. */
+export function useIndexed(scope: () => DataScope): Loadable<AllData> {
+  const [fixed] = useState(scope)
+  return useLoad(`indexed-${scopeKey(fixed)}`, () => loadIndexed(fixed))
+}
+
+function indexData(scope: DataScope): Promise<AllData> {
+  return Promise.all([Promise.all(scope.levels.map(loadLevel)), Promise.all(scope.topics.map(loadTopic))]).then(([levels, topicList]) => {
     const vocab = new Map<string, VocabItem>()
     const grammar = new Map<string, GrammarPoint>()
     const kanji = new Map<string, Kanji>()
@@ -363,8 +393,6 @@ export function loadAllIndexed(): Promise<AllData> {
     }
     return { levels, vocab, grammar, kanji, quiz, topics, byLevel: new Map(levels.map((l) => [l.level, l])) }
   })
-  allPromise.catch(() => (allPromise = undefined))
-  return allPromise
 }
 
 export function useAllData(): Loadable<AllData> {

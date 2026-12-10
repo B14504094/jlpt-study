@@ -236,6 +236,11 @@ export interface QuizContent {
   /** Kanji parts (building a kanji) and the strokes of the kanji asked about (tracing), when loaded. */
   parts?: KanjiParts
   strokes?: StrokeFile
+  /**
+   * The verbs and adjectives of the easier levels a conjugation source needs (all it uses of them): those levels
+   * are not loaded whole. A level in `levels` is used from there.
+   */
+  easierVocab?: ReadonlyMap<Level, readonly VocabItem[]>
 }
 
 export interface QuizLevel {
@@ -421,23 +426,24 @@ function topicUnit(ref: QuizRef, source: string): Unit {
   return { key: ref.quiz.id, source, types: ['topic'], make: (_t, rng) => quizQuestion(ref, rng) }
 }
 
+/** The words of every easier level, in level order: from the loaded levels, or the verbs and adjectives loaded for conjugation. */
+function easierWords(content: QuizContent, level: Level): VocabItem[] {
+  return LEVELS.filter((l) => levelRank(l) < levelRank(level)).flatMap((l) => content.levels.get(l)?.vocab ?? content.easierVocab?.get(l) ?? [])
+}
+
 /** Drillable words for a conjugation source: easier levels, and this level's lessons before the step teaching it. */
 function conjWords(content: QuizContent, level: Level, form: ConjTarget): VocabItem[] {
-  const out: VocabItem[] = []
-  for (const [l, data] of content.levels) {
-    if (levelRank(l) < levelRank(level)) out.push(...data.vocab)
-    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, conjStepKey(level, form, data.path ?? null)), false))
-  }
+  const out = easierWords(content, level)
+  const data = content.levels.get(level)
+  if (data) out.push(...wordsTaughtBy(data, stepPosition(data, conjStepKey(level, form, data.path ?? null)), false))
   return out.filter((v) => drillable(v))
 }
 
 /** The words a conjugation lesson may use: every easier level's, and this level's taught before the lesson's step. */
 export function taughtBefore(content: QuizContent, level: Level, lesson: ConjLessonId): VocabItem[] {
-  const out: VocabItem[] = []
-  for (const [l, data] of content.levels) {
-    if (levelRank(l) < levelRank(level)) out.push(...data.vocab)
-    else if (l === level) out.push(...wordsTaughtBy(data, stepPosition(data, `conjugation:${lesson}`), false))
-  }
+  const out = easierWords(content, level)
+  const data = content.levels.get(level)
+  if (data) out.push(...wordsTaughtBy(data, stepPosition(data, `conjugation:${lesson}`), false))
   // Easier levels first, then this level in lesson order: the everyday words come up first in the examples.
   return out.sort((a, b) => levelRank(a.level) - levelRank(b.level) || a.lesson - b.lesson)
 }
@@ -811,6 +817,23 @@ export function freezePersonal(config: QuizConfig, lists: Record<Personal, reado
 }
 
 /** Levels whose content a quiz needs: each source's level, every easier level for conjugation, and each item's level. */
+/**
+ * The levels whose data a quiz uses whole: the levels of its sources and listed items. (A conjugation source also
+ * needs the easier levels' verbs and adjectives: `levelsNeeded` has those too.)
+ */
+export function fullLevelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Level[] {
+  const need = new Set<Level>()
+  for (const key of config.sources) {
+    const s = parseSource(key)
+    if (s) need.add(s.level)
+  }
+  for (const id of Object.values(config.lists ?? {}).flat()) {
+    const l = id.slice(0, 2).toUpperCase()
+    if ((LEVELS as readonly string[]).includes(l)) need.add(l as Level)
+  }
+  return LEVELS.filter((l) => need.has(l))
+}
+
 export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Level[] {
   const need = new Set<Level>()
   for (const key of config.sources) {
@@ -824,6 +847,13 @@ export function levelsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Lev
     if ((LEVELS as readonly string[]).includes(l)) need.add(l as Level)
   }
   return LEVELS.filter((l) => need.has(l))
+}
+
+/** What the loaded content depends on: equal keys load the same content. */
+export function quizContentKey(config: Pick<QuizConfig, 'sources' | 'lists'>): string {
+  // Kanji sources and listed kanji too: their strokes are loaded with the content.
+  const kanji = [...config.sources.filter((s) => s.startsWith('kanji:')), ...Object.values(config.lists ?? {}).flat().filter((id) => /^n[1-5]-k-/.test(id))].sort()
+  return `${fullLevelsNeeded(config).join(',')}/${levelsNeeded(config).join(',')}|${topicsNeeded(config).sort().join(',')}|${kanji.join(',')}`
 }
 
 /** Kanji lessons a quiz asks about (their strokes are loaded for tracing): kanji sources and listed kanji ids. */

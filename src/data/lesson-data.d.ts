@@ -14,5 +14,7 @@ declare module 'virtual:lesson-data' {
     /** Stroke paths of the kanji of one lesson. */
     strokes: PerLesson<StrokeFile>
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>
+    /** The verbs and adjectives of a level. */
+    conj: Record<Code, () => Promise<VocabItem[]>>
   }
 }

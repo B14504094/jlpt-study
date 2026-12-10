@@ -33,7 +33,8 @@ deployed to GitHub Pages.
 | `npm run build` | Type-check and build into `dist/` |
 | `npm run coverage` | Count the content of every module at every level; fails if a level marked done has an empty module (`-- --md` prints a Markdown table) |
 | `npm run check` | validate, coverage, test and build, in order — all must pass before a deploy |
-| `npm run e2e` | Mobile smoke test with Playwright against the built site (`npx playwright install chromium` once) |
+| `npm run e2e` | The full browser suite with Playwright against the built site (`npx playwright install chromium` once); run it before pushing |
+| `npm run e2e:live` | The live smoke suite (the tests tagged `@live`) against the deployed site; it also runs after each deploy |
 
 Pushing to `main` runs validate, coverage, test and build on GitHub Actions and
 publishes `dist/` to GitHub Pages (`.github/workflows/deploy.yml`).

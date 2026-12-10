@@ -7,7 +7,7 @@ const start = (page: Page, lang: 'en' | 'zh-Hant') =>
     if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang }, version: 1 }))
   }, lang)
 
-test('a skipped step counts as done, is labelled, and can be unskipped', async ({ page }) => {
+test('a skipped step counts as done, is labelled, and can be unskipped', { tag: '@live' }, async ({ page }) => {
   await start(page, 'zh-Hant')
   await page.goto('./#/path/N5')
   const kana = page.getByTestId('step-kana')
