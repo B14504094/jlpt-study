@@ -39,6 +39,14 @@ import { SECTIONS, ja, type ChoiceQuestion, type McQuestion, type SectionId } fr
 
 export const PASS_MARK = 70
 
+/**
+ * The checkpoints with a conjugation section: N5→N4 and N4→N3. Conjugation is not a JLPT question type, so it is
+ * scored on its own and both parts need the pass mark. Every form is taught by N4; from N3 on the grammar sections
+ * already ask for them, and the section is left out.
+ */
+export const CONJ_CHECKPOINT_LEVELS: readonly Level[] = ['N5', 'N4']
+export const hasConjSection = (level: Level): boolean => CONJ_CHECKPOINT_LEVELS.includes(level)
+
 export interface LevelContent {
   level: Level
   vocab: readonly VocabItem[]
@@ -564,8 +572,8 @@ export function buildCheckpoint(content: LevelContent, rng: Rng, counts: Section
     out.push({ ...grammarFillQuestion(p, f, rng), section: 'grammar' })
   }
 
-  // Conjugation: the basic forms at N5, every form from N4 on.
-  out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng, used))
+  // Conjugation (not a JLPT question type), at N5 and N4 only: the basic forms at N5, every form at N4.
+  if (hasConjSection(content.level)) out.push(...conjCheckpointQuestions(vocab, content.level, counts.conjugation, rng, used))
 
   const orders = shuffle(grammar.flatMap((p) => p.order.map((o) => ({ p, o }))), rng)
   const orderPoints = new Set<string>()
@@ -602,13 +610,25 @@ export interface SectionScore {
   total: number
 }
 
-export interface CheckpointResult {
-  total: number
+export interface PartScore {
   correct: number
+  total: number
   /** 0–100, rounded down. */
   percent: number
+}
+
+export interface CheckpointResult {
+  /** The JLPT sections (everything but conjugation). */
+  total: number
+  correct: number
+  /** 0–100, rounded down: the JLPT sections' score, kept as the checkpoint's best. */
+  percent: number
+  /** The pass mark in the JLPT sections, and in the conjugation section when there is one. */
   passed: boolean
+  /** The JLPT sections, in exam order. */
   sections: SectionScore[]
+  /** The conjugation section (N5 and N4), scored on its own; none at the other levels. */
+  conjugation?: PartScore
   /** Vocabulary / grammar ids (and `<word>#<form>` conjugation ids) behind the wrong or unanswered questions. */
   weakIds: string[]
 }
@@ -620,25 +640,29 @@ export function scoreCheckpoint(
 ): CheckpointResult {
   const sections = new Map<SectionId, SectionScore>()
   const weak = new Set<string>()
-  let correct = 0
   questions.forEach((q, i) => {
     const id = q.section ?? 'grammar'
     const s = sections.get(id) ?? { id, correct: 0, total: 0 }
     s.total++
-    if (answers[i] === q.answer) {
-      s.correct++
-      correct++
-    } else for (const item of q.itemIds) weak.add(item)
+    if (answers[i] === q.answer) s.correct++
+    else for (const item of q.itemIds) weak.add(item)
     sections.set(id, s)
   })
-  const total = questions.length
-  const percent = total === 0 ? 0 : Math.floor((100 * correct) / total)
+  const part = (list: readonly SectionScore[]): PartScore => {
+    const correct = list.reduce((n, s) => n + s.correct, 0)
+    const total = list.reduce((n, s) => n + s.total, 0)
+    return { correct, total, percent: total === 0 ? 0 : Math.floor((100 * correct) / total) }
+  }
+  const jlptSections = SECTIONS.filter((id) => id !== 'conjugation' && sections.has(id)).map((id) => sections.get(id)!)
+  // Every question but conjugation counts, whatever its section.
+  const jlpt = part([...sections.values()].filter((s) => s.id !== 'conjugation'))
+  const conj = sections.get('conjugation')
+  const conjugation = conj ? part([conj]) : undefined
   return {
-    total,
-    correct,
-    percent,
-    passed: total > 0 && percent >= passMark,
-    sections: SECTIONS.filter((id) => sections.has(id)).map((id) => sections.get(id)!),
+    ...jlpt,
+    passed: jlpt.total > 0 && jlpt.percent >= passMark && (!conjugation || conjugation.percent >= passMark),
+    sections: jlptSections,
+    ...(conjugation ? { conjugation } : {}),
     weakIds: [...weak],
   }
 }

@@ -269,3 +269,7 @@ Also: the list page loads when opened (not part of the app shell). The page-weig
 Also: the list page loaded every level's data even for one level; it now loads only the level shown (all levels only when asked), checked by an e2e test.
 
 Status: pushed and deployed (last commit: the one-level loading). Live tests: 142 of 142 passed, one of them on its retry. The first full live run was cut short by GitHub Pages' rate limit ("Rate limit exceeded" pages, mostly the word-list tests, which each loaded every level before the fix). The 14 tests it hit passed when rerun ten minutes later with one worker.
+
+## Checkpoints: the conjugation section
+
+Conjugation is not a JLPT question type. Only the N5→N4 and N4→N3 checkpoints keep it (`CONJ_CHECKPOINT_LEVELS` in src/lib/checkpoint.ts), labelled 『動詞變化（非 JLPT 題型）』 / "Conjugation (not a JLPT question type)" and listed last. It is scored on its own: the headline score (and the best score kept) is the JLPT sections only, the conjugation score is shown beside it, and passing needs 70% in both. The N3→N2, N2→N1 and N1 checkpoints have no conjugation section: every form is taught by N4 and the grammar sections ask for them. Tests: tests/checkpoint.test.ts (which levels have it, the separate scores, both 70% marks; three mutations caught) and e2e/checkpoint-conj.spec.ts (N5 at 375 px dark in Chinese: JLPT 100% with conjugation 0% is not a pass, both right is; N4 has the section, N3, N2 and N1 do not; one mutation caught).

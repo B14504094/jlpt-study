@@ -6,7 +6,7 @@ import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
 import { isKnownItem } from '../lib/questions.ts'
-import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
+import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, hasConjSection, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import { gradeAnswer, indexesOf, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
@@ -190,12 +190,16 @@ function CheckpointBody({ data }: { data: LevelData }) {
   }
 
   const reading = data.checkpoint?.passages[0]?.questions.length ?? 0
+  const conj = hasConjSection(level)
   const sections = SECTIONS.filter(
     (id) =>
       (id !== 'usage' || (data.checkpoint?.usage?.length ?? 0) > 0) &&
-      (id !== 'wordFormation' || (data.checkpoint?.wordFormation?.length ?? 0) > 0),
+      (id !== 'wordFormation' || (data.checkpoint?.wordFormation?.length ?? 0) > 0) &&
+      // Conjugation (not a JLPT question type) is listed last, on its own.
+      id !== 'conjugation',
   )
-  const approx = sections.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
+  const listed = conj ? [...sections, 'conjugation' as const] : sections
+  const approx = listed.reduce((n, id) => n + (id === 'reading' ? DEFAULT_COUNTS.reading * reading : DEFAULT_COUNTS[id]), 0)
   return (
     <>
       <PageHeader title={title} back={back} />
@@ -205,13 +209,18 @@ function CheckpointBody({ data }: { data: LevelData }) {
           {next ? t('checkpoint.intro', { level, pass: PASS_MARK, next }) : t('checkpoint.introFinal', { pass: PASS_MARK })}
         </p>
         <p className="mt-3 text-sm font-semibold">{t('checkpoint.sections')}</p>
-        <ul className="mt-1 flex flex-wrap gap-1.5">
-          {sections.map((id) => (
-            <li key={id}>
-              <Chip>{t(`section.${id}`)}</Chip>
+        <ul className="mt-1 flex flex-wrap gap-1.5" data-testid="checkpoint-sections">
+          {listed.map((id) => (
+            <li key={id} data-section={id}>
+              <Chip className={id === 'conjugation' ? 'ring-1 ring-inset ring-slate-400 dark:ring-slate-500' : undefined}>{t(`section.${id}`)}</Chip>
             </li>
           ))}
         </ul>
+        {conj && (
+          <p className="mt-2 text-sm text-slate-600 dark:text-slate-300" data-testid="checkpoint-conj-note">
+            {t('checkpoint.introConj', { pass: PASS_MARK })}
+          </p>
+        )}
         <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.questions', { n: approx })}</p>
         <label className="mt-4 flex items-center justify-between gap-3">
           <span>{t('checkpoint.timer', { n: CHECKPOINT_MINUTES })}</span>
@@ -258,6 +267,7 @@ function ResultView({
   const { result, answers } = done
   const level = data.level
   const weak = result.weakIds.filter((id) => isKnownItem(id, { vocab: data.vocabById, grammar: data.grammarById }))
+  const conj = result.conjugation
 
   return (
     <div data-testid="checkpoint-result" data-passed={result.passed}>
@@ -266,11 +276,24 @@ function ResultView({
         <h2 className={`text-2xl font-bold ${result.passed ? 'text-emerald-700 dark:text-emerald-400' : ''}`}>
           {t(result.passed ? 'checkpoint.result.pass' : 'checkpoint.result.fail')}
         </h2>
-        <p className="mt-2 text-5xl font-bold tabular-nums text-indigo-600 dark:text-indigo-400">{result.percent}%</p>
+        {conj && <p className="mt-2 text-sm font-semibold text-slate-600 dark:text-slate-300">{t('checkpoint.result.jlpt')}</p>}
+        <p className={`${conj ? 'mt-1' : 'mt-2'} text-5xl font-bold tabular-nums text-indigo-600 dark:text-indigo-400`} data-testid="checkpoint-percent">
+          {result.percent}%
+        </p>
         <p className="mt-1 text-slate-600 dark:text-slate-300">
           {t('checkpoint.result.score', { correct: result.correct, total: result.total, pct: result.percent })}
         </p>
-        {!result.passed && <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">{t('checkpoint.result.need', { pass: PASS_MARK })}</p>}
+        {conj && (
+          <div className="mx-auto mt-4 max-w-sm rounded-xl bg-slate-100 p-3 dark:bg-slate-800" data-testid="checkpoint-conj" data-passed={conj.percent >= PASS_MARK}>
+            <p className="text-sm font-semibold">{t('section.conjugation')}</p>
+            <p className="mt-0.5 text-2xl font-bold tabular-nums">{conj.percent}%</p>
+            <p className="text-sm text-slate-600 dark:text-slate-300">{t('checkpoint.result.score', { correct: conj.correct, total: conj.total, pct: conj.percent })}</p>
+            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{t('checkpoint.result.conjAbout', { pass: PASS_MARK })}</p>
+          </div>
+        )}
+        {!result.passed && (
+          <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t(conj ? 'checkpoint.result.needBoth' : 'checkpoint.result.need', { pass: PASS_MARK })}</p>
+        )}
         {result.passed && (
           <div className="mt-3 space-y-1">
             <p className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1.5 text-sm font-semibold text-amber-800 dark:bg-amber-400/20 dark:text-amber-200">
@@ -307,9 +330,9 @@ function ResultView({
       </Card>
 
       <SectionTitle>{t('checkpoint.result.sections')}</SectionTitle>
-      <Card className="grid gap-3">
+      <Card className="grid gap-3" data-testid="checkpoint-section-scores">
         {result.sections.map((s) => (
-          <div key={s.id}>
+          <div key={s.id} data-section={s.id}>
             <div className="mb-1 flex justify-between text-sm">
               <span>{t(`section.${s.id}`)}</span>
               <span className="tabular-nums text-slate-600 dark:text-slate-400">

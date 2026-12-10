@@ -1,7 +1,12 @@
 import { describe, expect, it } from 'vitest'
+import { CheckpointDataSchema, type Level } from '../src/data/schema.ts'
 import {
+  CONJ_CHECKPOINT_LEVELS,
+  DEFAULT_COUNTS,
   PASS_MARK,
   PLACEMENT_PER_LEVEL,
+  hasConjSection,
+  type LevelContent,
   buildCheckpoint,
   buildPlacement,
   mutateReading,
@@ -11,7 +16,7 @@ import {
 import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { SECTIONS, type ChoiceQuestion } from '../src/lib/types.ts'
-import { mc, n5, txt } from './helpers.ts'
+import { dataFile, levelFiles, mc, n5, txt } from './helpers.ts'
 
 const byId = new Map(n5.vocab.map((v) => [v.id, v]))
 
@@ -206,5 +211,54 @@ describe('placement test', () => {
 
   it('handles an empty test', () => {
     expect(scorePlacement([], [])).toEqual({ levels: [], recommended: undefined, clearedAll: false })
+  })
+})
+
+// ---------- the conjugation section (not a JLPT question type) ----------
+
+describe('conjugation section: N5→N4 and N4→N3 only, scored on its own', () => {
+  const content = (l: Level): LevelContent => {
+    const d = levelFiles(l)
+    return { level: l, vocab: d.vocab, grammar: d.grammar, checkpoint: CheckpointDataSchema.parse(dataFile(`checkpoint/${l.toLowerCase()}.json`)), kanji: d.kanji }
+  }
+
+  it('the N5 and N4 checkpoints have it; N3, N2 and N1 do not', () => {
+    expect(CONJ_CHECKPOINT_LEVELS).toEqual(['N5', 'N4'])
+    for (const l of ['N5', 'N4', 'N3', 'N2', 'N1'] as const) {
+      const c = content(l)
+      for (const seed of [1, 2, 3]) {
+        const qs = buildCheckpoint(c, mulberry32(seed))
+        const conj = qs.filter((q) => q.section === 'conjugation')
+        if (hasConjSection(l)) expect(conj.length, l).toBe(DEFAULT_COUNTS.conjugation)
+        else expect(conj, l).toEqual([])
+        // The other sections are there at every level.
+        expect(qs.filter((q) => q.section === 'grammar').length, l).toBeGreaterThan(0)
+      }
+    }
+  })
+
+  const jlptQs = Array.from({ length: 10 }, (_, i) => mc(`n5-v-00${10 + i}`, 0, { section: 'context' }))
+  const conjQs = Array.from({ length: 4 }, (_, i) => mc(`n5-v-01${10 + i}#te`, 0, { section: 'conjugation' }))
+  const paper = [...jlptQs, ...conjQs]
+  const answers = (jlptRight: number, conjRight: number) => [...jlptQs.map((_, i) => (i < jlptRight ? 0 : 1)), ...conjQs.map((_, i) => (i < conjRight ? 0 : 1))]
+
+  it('the headline score is the JLPT sections only; conjugation has its own', () => {
+    const r = scoreCheckpoint(paper, answers(8, 1))
+    expect(r).toMatchObject({ correct: 8, total: 10, percent: 80, conjugation: { correct: 1, total: 4, percent: 25 } })
+    expect(r.sections.map((s) => s.id)).toEqual(['context'])
+  })
+
+  it('passing needs 70% in both parts', () => {
+    expect(scoreCheckpoint(paper, answers(10, 2)).passed).toBe(false) // conjugation 50%
+    expect(scoreCheckpoint(paper, answers(6, 4)).passed).toBe(false) // JLPT 60%
+    expect(scoreCheckpoint(paper, answers(7, 3)).passed).toBe(true) // 70% and 75%
+    // Combined it would be 10 of 14 (71%): that alone is not a pass.
+    expect(scoreCheckpoint(paper, answers(9, 1)).passed).toBe(false)
+  })
+
+  it('without a conjugation section only the JLPT sections decide', () => {
+    const r = scoreCheckpoint(jlptQs, answers(7, 0).slice(0, 10))
+    expect(r).toMatchObject({ percent: 70, passed: true })
+    expect(r.conjugation).toBeUndefined()
   })
 })
