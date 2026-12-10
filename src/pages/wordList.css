@@ -1,0 +1,175 @@
+/*
+ * The word, kanji and grammar lists (pages/WordList.tsx) on paper: A4, black on white (also in dark mode),
+ * no navigation or controls, the table heading repeated on every page, and no row split across two pages.
+ * The page numbers are CSS page margin boxes: Chromium (Chrome, Edge) draws them; Firefox and Safari ignore
+ * them and show their own page numbers when "Headers and footers" is switched on in the print dialog.
+ */
+@page {
+  size: A4;
+  margin: 14mm 12mm 16mm;
+  @bottom-center {
+    content: counter(page) ' / ' counter(pages);
+    font-size: 9pt;
+    color: #000;
+  }
+}
+
+.list-print-head {
+  display: none;
+}
+
+@media print {
+  html.list-printing,
+  html.list-printing body {
+    background: #fff !important;
+    color: #000 !important;
+    color-scheme: light;
+    min-height: 0;
+  }
+
+  /* Header bar, bottom navigation, sidebars and the update / storage bars. */
+  html.list-printing header,
+  html.list-printing nav,
+  html.list-printing aside,
+  html.list-printing [data-testid='update-available'],
+  html.list-printing [data-testid='storage-warning'] {
+    display: none !important;
+  }
+
+  /* The page grid reserves a column for the sidebar on a wide screen: the sheet takes the whole width. */
+  html.list-printing main {
+    grid-column: 1 / -1;
+    padding: 0 !important;
+  }
+
+  .list-print-head {
+    display: block;
+    margin: 0 0 5mm;
+    padding-bottom: 2mm;
+    border-bottom: 1.2pt solid #000;
+  }
+  .list-print-head h2 {
+    margin: 0;
+    font-size: 16pt;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .list-print-head p {
+    margin: 1mm 0 0;
+    font-size: 10pt;
+  }
+
+  .list-sheet {
+    margin: 0 !important;
+  }
+  .list-sheet,
+  .list-sheet * {
+    color: #000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  /* A scrolling box is cut off at the page edge when printed: let the table flow onto the next pages. */
+  .list-wrap {
+    overflow: visible !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+  }
+  .list-sheet [lang='ja'] {
+    font-size: inherit;
+  }
+
+  .list-table {
+    width: 100%;
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+  .list-table thead {
+    display: table-header-group;
+  }
+  .list-table tfoot {
+    display: table-footer-group;
+  }
+  .list-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .list-table th {
+    border-bottom: 1.2pt solid #000 !important;
+    padding: 1.5mm 2mm !important;
+    font-size: 9pt;
+  }
+  .list-table td {
+    border-bottom: 0.4pt solid #666;
+    padding: 1.4mm 2mm !important;
+  }
+  .list-table tr {
+    border-top: 0 !important;
+  }
+  .list-table .text-2xl {
+    font-size: 15pt;
+  }
+
+  /* The screen's minimum widths would push a compact sheet past the page edge. */
+  .list-table th,
+  .list-table td {
+    min-width: 0 !important;
+  }
+
+  /* The headword stays on one line, whatever the column width. */
+  .list-table td[data-col='head'] {
+    white-space: nowrap;
+  }
+
+  /* A test sheet: room to write the answers in the empty cells. */
+  .list-test td {
+    height: 10mm;
+  }
+
+  /* Compact: two entries side by side, each row still whole. */
+  .list-compact {
+    font-size: 8.5pt;
+  }
+  .list-compact th,
+  .list-compact td {
+    padding: 1mm 1.5mm !important;
+  }
+  /* Fixed column widths (the meaning takes what is left) so that twelve columns still fit on the paper. */
+  .list-compact {
+    table-layout: fixed;
+  }
+  .list-compact th,
+  .list-compact td {
+    overflow-wrap: anywhere;
+  }
+  .list-compact [data-col='done'] {
+    width: 3%;
+  }
+  .list-compact [data-col='head'] {
+    width: 10%;
+  }
+  .list-compact [data-col='reading'],
+  .list-compact [data-col='kun'] {
+    width: 10%;
+  }
+  .list-compact [data-col='on'] {
+    width: 8%;
+  }
+  .list-compact [data-col='formation'] {
+    width: 14%;
+  }
+  .list-compact [data-col='pos'] {
+    width: 11%;
+  }
+  .list-compact [data-col='class'] {
+    width: 8%;
+  }
+  .list-compact [data-col='strokes'],
+  .list-compact [data-col='lesson'],
+  .list-compact [data-col='level'] {
+    width: 7%;
+  }
+  .list-compact .list-gap {
+    border-left: 1.2pt solid #000 !important;
+  }
+}

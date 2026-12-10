@@ -14,6 +14,7 @@ import { FalseFriends } from './Kanji.tsx'
 import { NextStepCard } from './Path.tsx'
 import { SkillFormats } from './Skills.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
+import { ListLinks } from './WordList.tsx'
 
 const TABS = ['vocab', 'grammar', 'kanji', 'reading', 'listening'] as const
 type Tab = (typeof TABS)[number]
@@ -234,6 +235,12 @@ function LevelBody({ data }: { data: LevelOutline }) {
       )}
 
       <Card className="mt-6">
+        <h2 className="font-semibold">{t('list.section')}</h2>
+        <p className="mb-3 mt-1 text-sm text-slate-600 dark:text-slate-300">{t('list.about')}</p>
+        <ListLinks level={level} testid="level-list" />
+      </Card>
+
+      <Card className="mt-3">
         <h2 className="font-semibold">{t('level.quiz')}</h2>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('level.quizAbout')}</p>
         <Link to={`/quiz?level=${level}`} className={btn('secondary', 'mt-3')} data-testid="level-quiz-link">

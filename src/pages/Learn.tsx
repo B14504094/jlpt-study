@@ -10,6 +10,7 @@ import { Ja } from '../components/Ja.tsx'
 import { LangText, Loc, Term } from '../components/Loc.tsx'
 import { Card, Chip, PageHeader, btn } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
+import { ListLinks } from './WordList.tsx'
 
 function Row({ to, title, sub, right, testid }: { to: string; title: ReactNode; sub?: ReactNode; right?: ReactNode; testid?: string }) {
   return (
@@ -96,6 +97,12 @@ export function LearnPage() {
 
       <SectionTitle>{t('learn.quiz')}</SectionTitle>
       <Row to="/quiz" testid="quiz-link" title={t('learn.quiz')} sub={t('learn.quizAbout')} />
+
+      <SectionTitle>{t('list.section')}</SectionTitle>
+      <Card>
+        <p className="mb-3 text-sm text-slate-600 dark:text-slate-300">{t('list.about')}</p>
+        <ListLinks testid="list-link" />
+      </Card>
 
       <SectionTitle>{t('learn.foundations')}</SectionTitle>
       <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
