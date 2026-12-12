@@ -1678,5 +1678,413 @@
   "line": "私は日本の（　）に興味があります。 ✔ 歴史[れきし] ✘ a) 娘  b) カレンダー  c) 番号  d) アパート  e) 上着  f) テーブル  g) 八つ  h) 目",
   "a": " | ",
   "b": "abcdef | 娘/カレンダー/番号/アパート/上着/テーブル fit"
+ },
+ {
+  "key": "cx:n4-v-0658",
+  "type": "cx",
+  "level": "N4",
+  "line": "いつもは家で食べますが、（　）外で食べます。 ✔ たまに ✘ a) どうぞ  b) ちょっと  c) 多分  d) もちろん  e) どう  f) 例えば  g) どうも  h) よく",
+  "a": "cfh | 多分/例えば/よく fit",
+  "b": "bcdfh | ちょっと/多分/もちろん/例えば/よく fit"
+ },
+ {
+  "key": "cx:n4-v-0274",
+  "type": "cx",
+  "level": "N4",
+  "line": "約束を（　）忘れていました。 ✔ すっかり ✘ a) 多分  b) どうぞ  c) やはり  d) よろしく  e) まだ  f) そう  g) もう  h) たまに",
+  "a": " | ",
+  "b": "acegh | 多分/やはり/まだ/もう/たまに fit"
+ },
+ {
+  "key": "cx:n4-v-0659",
+  "type": "cx",
+  "level": "N4",
+  "line": "この本には、日本の（　）のことが書いてあります。 ✔ 社会[しゃかい] ✘ a) 一月  b) スカート  c) 月曜日  d) ベッド  e) ガス  f) 具合  g) 興味  h) ゼロ",
+  "a": "g | 興味 fits",
+  "b": "abcde | 一月/スカート/月曜日/ベッド/ガス fit"
+ },
+ {
+  "key": "cx:n4-v-0537",
+  "type": "cx",
+  "level": "N4",
+  "line": "日本の（　）について、レポートを書きました。 ✔ 文化[ぶんか] ✘ a) 以内  b) ポケット  c) 帰り  d) ラジオ  e) 奥さん  f) ボールペン  g) 九つ  h) 木曜日",
+  "a": " | ",
+  "b": "bcdefh | ポケット/帰り/ラジオ/奥さん/ボールペン/木曜日 fit"
+ },
+ {
+  "key": "cx:n4-v-0468",
+  "type": "cx",
+  "level": "N4",
+  "line": "月曜日の朝は九時から（　）があります。 ✔ 講義[こうぎ] ✘ a) 電話  b) 洗濯  c) 約束  d) 遠慮  e) 料理  f) 生産  g) 連絡  h) 放送",
+  "a": " | ",
+  "b": "abcegh | 電話/洗濯/約束/料理/連絡/放送 fit"
+ },
+ {
+  "key": "cx:n4-v-0573",
+  "type": "cx",
+  "level": "N4",
+  "line": "（　）が重くて、一人で持てません。 ✔ スーツケース ✘ a) 腕  b) 首  c) みんな  d) パン  e) ペット  f) テーブル  g) 理由  h) 火",
+  "a": "abdef | many fit",
+  "b": "abef | 腕/首/ペット/テーブル fit"
+ },
+ {
+  "key": "cx:n4-v-0414",
+  "type": "cx",
+  "level": "N4",
+  "line": "もうすぐ出かけるので、早く（　）をしてください。 ✔ 支度[したく] ✘ a) テスト  b) 経験  c) 放送  d) 勉強  e) 輸出  f) 承知  g) 電話  h) 拝見",
+  "a": "adg | テスト/勉強/電話 fit",
+  "b": "abcdeg | テスト/経験/放送/勉強/輸出/電話 fit"
+ },
+ {
+  "key": "cx:n4-v-0090",
+  "type": "cx",
+  "level": "N4",
+  "line": "この町の（　）はだんだん少なくなっています。 ✔ 人口[じんこう] ✘ a) 正月  b) 牛乳  c) 息子  d) 豚肉  e) 話  f) 場所  g) お腹  h) 割合",
+  "a": "fh | 場所/割合 fit",
+  "b": "bcdefh | 牛乳/息子/豚肉/話/場所/割合 fit"
+ },
+ {
+  "key": "cx:n4-v-0176",
+  "type": "cx",
+  "level": "N4",
+  "line": "祖父は（　）の話をあまりしません。 ✔ 戦争[せんそう] ✘ a) 入学  b) アルバイト  c) 卒業  d) 食事  e) 原因  f) 入院  g) 運動  h) 水泳",
+  "a": "abcdefgh | all can be talked about",
+  "b": "abcdefgh | any event noun + の話 fits"
+ },
+ {
+  "key": "cx:n4-v-0401",
+  "type": "cx",
+  "level": "N4",
+  "line": "毎朝、新聞で（　）のニュースを読みます。 ✔ 経済[けいざい] ✘ a) 南  b) お手洗い  c) 次  d) 水  e) 夏休み  f) おもちゃ  g) 車  h) 雲",
+  "a": "ag | 南/車 fit",
+  "b": "acdefg | 南/次/水/夏休み/おもちゃ/車 のニュース fit"
+ },
+ {
+  "key": "cx:n4-v-0460",
+  "type": "cx",
+  "level": "N4",
+  "line": "父はよく（　）の話をします。 ✔ 政治[せいじ] ✘ a) 上着  b) 茶碗  c) 切符  d) 今朝  e) 風邪  f) おばさん  g) 海  h) 親",
+  "a": "abcdefgh | all can be talked about",
+  "b": "abcdefgh | any noun + の話 fits"
+ },
+ {
+  "key": "cx:n3-v-0408",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）より大切なものはありません。 ✔ 命[いのち] ✘ a) 指輪  b) お昼  c) 押し入れ  d) 湖  e) コンピュータ  f) レジ  g) ごみ  h) トマト",
+  "a": " | ",
+  "b": "abcdefgh | any noun + より大切なものはありません fits"
+ },
+ {
+  "key": "cx:n3-v-0340",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）方法を試しましたが、うまくいきませんでした。 ✔ あらゆる ✘ a) あんな  b) どんな  c) 小さな  d) 大きな  e) こんな  f) その  g) この  h) 楽しみ",
+  "a": "abcdefg | modifiers all fit",
+  "b": "aefg | あんな/こんな/その/この fit"
+ },
+ {
+  "key": "cx:n3-v-0425",
+  "type": "cx",
+  "level": "N3",
+  "line": "彼は子どものころから何でもできる、（　）天才です。 ✔ いわゆる ✘ a) あんな  b) あらゆる  c) 小さな  d) どの  e) 大きな  f) こんな  g) その  h) この",
+  "a": "abcefgh | modifiers all fit",
+  "b": "acefgh | あんな/小さな/大きな/こんな/その/この fit"
+ },
+ {
+  "key": "cx:n3-v-1340",
+  "type": "cx",
+  "level": "N3",
+  "line": "私が一番（　）している人は父です。 ✔ 尊敬[そんけい] ✘ a) 結果  b) 観光  c) 学習  d) 支度  e) サービス  f) 確認  g) 連絡  h) 営業",
+  "a": " | ",
+  "b": "bcdefgh | 学習/確認/連絡 etc fit"
+ },
+ {
+  "key": "m:n5-v-0017",
+  "type": "m",
+  "level": "N5",
+  "line": "あそこ[あそこ] ＝ there, over there／那裡、那邊 ✘ a) 写真 photograph  b) 元気 lively  c) 読む to read  d) ちょっと a little  e) ホテル hotel",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0028",
+  "type": "m",
+  "level": "N5",
+  "line": "あなた[あなた] ＝ you／你、您 ✘ a) 体 body  b) おいしい good(-tasting)  c) 休む to rest  d) ちょっと a little  e) 映画 movie",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0032",
+  "type": "m",
+  "level": "N5",
+  "line": "あの[あの] ＝ that (over there), um／那個（指遠處的人或物）、那個…（開口時的發語詞） ✘ a) テレビ television  b) 安い cheap  c) 読む to read  d) とても very  e) 買い物 shopping",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0040",
+  "type": "m",
+  "level": "N5",
+  "line": "ある[ある] ＝ to be (of inanimate things), to exist／有（無生命的事物）、在 ✘ a) 写真 photograph  b) 長い long (distance, length)  c) 食べる to eat  d) ちょっと a little  e) 肉 meat",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0042",
+  "type": "m",
+  "level": "N5",
+  "line": "あれ[あれ] ＝ that (over there), that one／那個（遠處的） ✘ a) 晩ご飯 dinner  b) 大きい big  c) 使う to use (a tool, method, etc.)  d) とても very  e) 国 country",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0044",
+  "type": "m",
+  "level": "N5",
+  "line": "いいえ[いいえ] ＝ no, not at all／不、不是 ✘ a) 電車 train  b) 悪い bad  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) お腹 belly",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0070",
+  "type": "m",
+  "level": "N5",
+  "line": "いる[いる] ＝ to be (of animate objects), to exist／在（人或動物）、有 ✘ a) 英語 English (language)  b) 長い long (distance, length)  c) 出る to leave  d) ちょっと a little  e) 鼻 nose",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0165",
+  "type": "m",
+  "level": "N5",
+  "line": "〜月[がつ] ＝ month (of the year)／（表示月份）月 ✘ a) 仕事 work  b) 楽しい enjoyable  c) 起きる to get up  d) ちょっと a little  e) 勉強 study",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0216",
+  "type": "m",
+  "level": "N5",
+  "line": "ください[ください] ＝ please (do for me)／請…、請給我… ✘ a) ホテル hotel  b) 大きい big  c) 待つ to wait  d) とても very  e) 服 clothes (esp. Western clothes)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0242",
+  "type": "m",
+  "level": "N5",
+  "line": "〜語[ご] ＝ word, term／（接在國名等後，表示語言）…語、…文 ✘ a) 背 height  b) 新しい new  c) 帰る to return  d) ちょっと a little  e) ホテル hotel",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0250",
+  "type": "m",
+  "level": "N5",
+  "line": "ここ[ここ] ＝ here, this place／這裡、這個地方 ✘ a) 旅行 travel  b) 楽しい enjoyable  c) 知る to know  d) ちょっと a little  e) 犬 dog (Canis (lupus) familiaris)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0262",
+  "type": "m",
+  "level": "N5",
+  "line": "この[この] ＝ this (before a noun)／這個、這 ✘ a) 犬 dog (Canis (lupus) familiaris)  b) 新しい new  c) 帰る to return  d) ちょっと a little  e) 大学 university",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0266",
+  "type": "m",
+  "level": "N5",
+  "line": "これ[これ] ＝ this, this one／這個、這 ✘ a) 足 foot  b) 長い long (distance, length)  c) 使う to use (a tool, method, etc.)  d) ちょっと a little  e) 鼻 nose",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0273",
+  "type": "m",
+  "level": "N5",
+  "line": "〜歳[さい] ＝ ... years old, age (of) ...／（計算年齡的量詞）…歲 ✘ a) 食べ物 food  b) 元気 lively  c) 住む to live (of humans)  d) ちょっと a little  e) 鼻 nose",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0285",
+  "type": "m",
+  "level": "N5",
+  "line": "〜さん[さん] ＝ Mr, Mrs／（接在姓名後的敬稱）先生、小姐 ✘ a) 野菜 vegetable  b) 小さい small  c) 言う to say  d) とても very  e) ご飯 cooked rice",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0307",
+  "type": "m",
+  "level": "N5",
+  "line": "じゃ[じゃ] ＝ then, well／那麼、那 ✘ a) テレビ television  b) おいしい good(-tasting)  c) 行く to go  d) ちょっと a little  e) 犬 dog (Canis (lupus) familiaris)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0323",
+  "type": "m",
+  "level": "N5",
+  "line": "〜人[じん] ＝ person from (a country), nationality suffix (-ese, -an)／（接在國名、地名後）…人 ✘ a) 料理 cooking  b) 大きい big  c) 見る to see  d) ちょっと a little  e) 店 store",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0340",
+  "type": "m",
+  "level": "N5",
+  "line": "する[する] ＝ to do, to carry out／做、從事 ✘ a) テレビ television  b) おいしい good(-tasting)  c) 働く to work  d) ちょっと a little  e) 鼻 nose",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0355",
+  "type": "m",
+  "level": "N5",
+  "line": "そう[そう] ＝ so, like that／那樣、是的 ✘ a) 会社 company  b) 難しい difficult  c) 食べる to eat  d) とても very  e) 国 country",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0358",
+  "type": "m",
+  "level": "N5",
+  "line": "そこ[そこ] ＝ there (place relatively near listener), there (place just mentioned)／那裡、那邊 ✘ a) トイレ toilet  b) 難しい difficult  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) 昼ご飯 lunch",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0362",
+  "type": "m",
+  "level": "N5",
+  "line": "その[その] ＝ that, the／那個、那 ✘ a) パン bread  b) きれい pretty  c) 入る to enter  d) ちょっと a little  e) 買い物 shopping",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0365",
+  "type": "m",
+  "level": "N5",
+  "line": "それ[それ] ＝ that, it／那個、那 ✘ a) 歯 tooth  b) 大きい big  c) 住む to live (of humans)  d) とても very  e) お茶 tea (esp. green or barley)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0427",
+  "type": "m",
+  "level": "N5",
+  "line": "できる[できる] ＝ to be able to do, to be possible／會、能 ✘ a) 野菜 vegetable  b) 面白い interesting  c) 起きる to get up  d) ちょっと a little  e) 昼ご飯 lunch",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0432",
+  "type": "m",
+  "level": "N5",
+  "line": "でも[でも] ＝ but, however／但是、可是 ✘ a) 仕事 work  b) 安い cheap  c) 飲む to drink  d) とても very  e) 服 clothes (esp. Western clothes)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0474",
+  "type": "m",
+  "level": "N5",
+  "line": "ない[ない] ＝ nonexistent, not being (there)／沒有、無 ✘ a) 国 country  b) きれい pretty  c) 見る to see  d) とても very  e) 大学 university",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0501",
+  "type": "m",
+  "level": "N5",
+  "line": "〜人[にん] ＝ counter for people／（計算人數的量詞）人、個人 ✘ a) 野菜 vegetable  b) 好き liked  c) 聞く to hear  d) とても very  e) 歯 tooth",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0515",
+  "type": "m",
+  "level": "N5",
+  "line": "はい[はい] ＝ yes, that is correct／是、是的 ✘ a) 学校 school  b) きれい pretty  c) 言う to say  d) ちょっと a little  e) コーヒー coffee",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0620",
+  "type": "m",
+  "level": "N5",
+  "line": "まだ[まだ] ＝ still, as yet／還、仍然 ✘ a) テレビ television  b) きれい pretty  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) 道 road",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0652",
+  "type": "m",
+  "level": "N5",
+  "line": "もう[もう] ＝ already, yet／已經、再 ✘ a) 口 mouth  b) 楽しい enjoyable  c) 待つ to wait  d) とても very  e) テレビ television",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0679",
+  "type": "m",
+  "level": "N5",
+  "line": "よく[よく] ＝ nicely, properly／常常、好好地 ✘ a) お金 money  b) 好き liked  c) 使う to use (a tool, method, etc.)  d) 晩ご飯 dinner  e) 大好き liking very much",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0059",
+  "type": "m",
+  "level": "N5",
+  "line": "いつ[いつ] ＝ when, at what time／什麼時候、何時 ✘ a) 読む to read  b) 大きい big  c) ちょっと a little  d) お金 money  e) 飲む to drink",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0392",
+  "type": "m",
+  "level": "N5",
+  "line": "誰[だれ] ＝ who／誰、哪一位 ✘ a) 教える to teach  b) あまり (not) very  c) お茶 tea (esp. green or barley)  d) 飲む to drink  e) 長い long (distance, length)",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0443",
+  "type": "m",
+  "level": "N5",
+  "line": "どう[どう] ＝ how, in what way／如何、怎麼樣 ✘ a) できる to be able to do  b) 安い cheap  c) よく nicely  d) ホテル hotel  e) 入る to enter",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0708",
+  "type": "m",
+  "level": "N5",
+  "line": "私[わたし/わたくし] ＝ I, me／我 ✘ a) 病院 hospital  b) 安い cheap  c) 待つ to wait  d) ちょっと a little  e) 会社 company",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "m:n5-v-0063",
+  "type": "m",
+  "level": "N5",
+  "line": "いつも[いつも] ＝ always, all the time／總是、平常 ✘ a) 食べる to eat  b) 大好き liking very much  c) よく nicely  d) 鼻 nose  e) する to do",
+  "a": "c | よく often close to always",
+  "b": "c | よく can mean often"
+ },
+ {
+  "key": "m:n5-v-0289",
+  "type": "m",
+  "level": "N5",
+  "line": "〜時[じ] ＝ hour, o'clock／（表示時刻）…點 ✘ a) 国 country  b) 楽しい enjoyable  c) 聞く to hear  d) とても very  e) 宿題 homework",
+  "a": " | ",
+  "b": " | "
  }
 ]

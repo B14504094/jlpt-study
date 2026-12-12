@@ -72,7 +72,8 @@ describe('vocabulary questions', () => {
       for (const q of qs) {
         expect(q.itemIds.length).toBeGreaterThan(0)
         for (const id of q.itemIds) expect(ids.has(id)).toBe(true)
-        if (q.kind === 'type') expect(hasKanji(q.word)).toBe(true)
+        // Typing a reading needs a kanji word; hearing a kana word and writing it (dictation) does not.
+        if (q.kind === 'type' && q.variant !== 'dictation' && q.variant !== 'cloze') expect(hasKanji(q.word), q.word).toBe(true)
         if (q.kind === 'mc') expect(new Set(q.options.map(txt)).size).toBe(4)
         if (q.kind === 'match') expect(new Set(q.pairs.map((p) => txt(p.right))).size).toBe(q.pairs.length)
       }

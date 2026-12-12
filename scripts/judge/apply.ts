@@ -65,7 +65,8 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       // A practice question shows only words taught by then.
       const w = keep(r.data as string[], L, 9).filter(taughtFor(level, id)).slice(0, KEEP.m)
       if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).m = w
-      else fail()
+      // A later round with too few taught words (the first lessons): the set that passed before stays.
+      else if (!vocabOf(level, id).m) fail()
       return
     }
     case 'cx': {
