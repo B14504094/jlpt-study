@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
-import { ctxFor, neverInContext, taughtWords } from './candidates.ts'
+import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, files, type Row } from './sets.ts'
 import { CHECKED, FORMS, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
 
@@ -98,7 +98,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     }
     case 'kanjiword': {
       const d = r.data as { kr: string[]; kw: string[] }
-      const kr = keep(d.kr, 'abcde', KEEP.kr)
+      const kr = keep(d.kr, 'abcde', 9).filter(sayable).slice(0, KEEP.kr)
       const kw = keep(d.kw, 'pqrst', KEEP.kw)
       const v = vocabOf(level, id)
       if (!ans && kr.length >= MIN_WRONG) v.kr = kr
@@ -132,7 +132,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       return
     }
     case 'ko': {
-      const w = keep(r.w, L, KEEP.ko)
+      const w = keep(r.w, L, 9).filter(sayable).slice(0, KEEP.ko)
       if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).own = { a: r.a, w }
       else fail()
       return

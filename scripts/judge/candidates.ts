@@ -51,6 +51,9 @@ export function closedClasses(v: VocabItem): Set<string> {
   return out
 }
 
+/** Can a made-up reading be said at all? よっ and けっります cannot: no one would pick them. */
+export const sayable = (kana: string): boolean => !/[っッ](?![かきくけこさしすせそたちつてとぱぴぷぺぽカキクケコサシスセソタチツテトパピプペポ])|^[んっゃゅょンッャュョー]|[゛゜]/.test(kana)
+
 /**
  * May a word be a wrong option in a sentence with a blank? A person can do almost anything a sentence says
  * (先生は雨で、どこへも行きませんでした), and これ or そこ can stand for any noun: never offered, whatever the judges say.
