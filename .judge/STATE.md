@@ -11,3 +11,4 @@
 - Code and tests compile. `npm run validate` now checks every question against content/judged; tests/judged.ts + judged.test.ts run every builder. They pass only once the sets are complete.
 - Left after judging: npm run check, Playwright, BUGS.md counts per level, PROGRESS.md, merge into main, deploy, live smoke.
 - `python .judge/lenient.py <set>` lists batches where one judge flagged far less than the other. B's first words 099-108 were far too lenient (2026-12-13): removed and judged again. A was lenient in 083-085, 094, 097, 098 (B strict there): the third reading must cover them with the strict cx rule now in PROMPT.md.
+- 2026-12-13: all cx batches (078-112) judged by A and B and applied; again1 built (153 sentences, 1 batch), waiting for A and B. Then rows.ts again2 for what is still short, then third1. A sentence still short after again2/again3 gets no cx question (the word keeps its other kinds): count these as deleted in BUGS.md.

@@ -1800,291 +1800,459 @@
   "b": "bcdefgh | 学習/確認/連絡 etc fit"
  },
  {
-  "key": "m:n5-v-0017",
-  "type": "m",
+  "key": "cx:n3-v-0161",
+  "type": "cx",
+  "level": "N3",
+  "line": "兄は会社を辞めて、今は新しい（　）を探しています。 ✔ 職[しょく] ✘ a) 家内  b) 範囲  c) 規則  d) 姉妹  e) 祖父  f) ゲーム  g) 夫婦  h) スーツケース",
+  "a": "fh | ゲーム, スーツケース fit",
+  "b": "fh | ゲーム/スーツケース fit"
+ },
+ {
+  "key": "cx:n3-v-1176",
+  "type": "cx",
+  "level": "N3",
+  "line": "長時間の（　）は、体にも心にもよくありません。 ✔ 労働[ろうどう] ✘ a) 留学  b) 入院  c) 返事  d) 通学  e) 関係  f) 努力  g) 居眠り  h) 成人",
+  "a": "bdf | 入院, 通学, 努力 fit",
+  "b": "abdfg | 留学/入院/通学/努力/居眠り fit"
+ },
+ {
+  "key": "cx:n3-v-1671",
+  "type": "cx",
+  "level": "N3",
+  "line": "小学生以下の子どもは、（　）が無料です。 ✔ 入場[にゅうじょう] ✘ a) 下宿  b) 運動  c) 商売  d) 成人  e) 駐車  f) 宿泊  g) 入院  h) 安定",
+  "a": "efg | 駐車, 宿泊, 入院 fit",
+  "b": "abefg | 下宿/運動/駐車/宿泊/入院 fit"
+ },
+ {
+  "key": "cx:n3-v-0283",
+  "type": "cx",
+  "level": "N3",
+  "line": "ほかの星にも（　）はあるのでしょうか。 ✔ 生命[せいめい] ✘ a) レジ  b) 肌  c) オフィス  d) 血  e) 伝統  f) 大家  g) そのうえ  h) 話題",
+  "a": "cdeh | オフィス, 血, 伝統, 話題 fit",
+  "b": "ceh | オフィス/伝統/話題 fit"
+ },
+ {
+  "key": "cx:n3-v-1323",
+  "type": "cx",
+  "level": "N3",
+  "line": "赤ちゃんが寝ているので、（　）ドアを閉めました。 ✔ そっと ✘ a) 思わず  b) すでに  c) そのうち  d) 是非  e) まず  f) 別に  g) とうとう  h) 前もって",
+  "a": "ae | 思わず, まず fit",
+  "b": "abegh | 思わず/すでに/まず/とうとう/前もって fit"
+ },
+ {
+  "key": "cx:n3-v-1356",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）けがではないので、心配しないでください。 ✔ 大した[たいした] ✘ a) そんな  b) あらゆる  c) いわゆる  d) 単なる  e) どの  f) その  g) この  h) こんな",
+  "a": "adfgh | そんな, 単なる, その, この, こんな fit",
+  "b": "adfgh | そんな/単なる/その/この/こんな fit"
+ },
+ {
+  "key": "cx:n3-v-1438",
+  "type": "cx",
+  "level": "N3",
+  "line": "それは（　）うわさで、本当の話ではありません。 ✔ 単なる[たんなる] ✘ a) そんな  b) いわゆる  c) あらゆる  d) 大した  e) どの  f) その  g) この  h) こんな",
+  "a": "abcfgh | そんな, いわゆる, あらゆる, その, この, こんな fit",
+  "b": "abcdfgh | そんな/いわゆる/あらゆる/大した/その/この/こんな fit"
+ },
+ {
+  "key": "cx:n3-v-1076",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）は、いろいろな角度から考えることが大切です。 ✔ 物事[ものごと] ✘ a) 昔  b) 資源  c) お礼  d) 記事  e) 友人  f) 実  g) ネット  h) 性格",
+  "a": "bdh | 資源, 記事, 性格 fit",
+  "b": "abgh | 昔/資源/ネット/性格 fit"
+ },
+ {
+  "key": "cx:n3-v-1341",
+  "type": "cx",
+  "level": "N3",
+  "line": "宇宙人は本当に（　）すると思いますか。 ✔ 存在[そんざい] ✘ a) 駐車  b) 賛成  c) 競技  d) 感心  e) 位置  f) 停電  g) 会話  h) 死亡",
+  "a": "acdgh | 駐車, 競技, 感心, 会話, 死亡 fit",
+  "b": "bdgh | 賛成/感心/会話/死亡 fit"
+ },
+ {
+  "key": "cx:n3-v-2052",
+  "type": "cx",
+  "level": "N3",
+  "line": "祖父は、庭の木にほかの木の枝を（　）のが上手です。 ✔ 接ぐ[つぐ] ✘ a) 握る  b) 打つ  c) 抱く  d) 亡くす  e) いじめる  f) 吐く  g) 煮る  h) むく",
+  "a": " | ",
+  "b": "abh | 握る/打つ/むく fit"
+ },
+ {
+  "key": "cx:n3-v-1571",
+  "type": "cx",
+  "level": "N3",
+  "line": "姉は大学で、（　）の歴史を研究しています。 ✔ 東洋[とうよう] ✘ a) コンサート  b) 双子  c) 虫  d) 波  e) 涙  f) 動詞  g) 議会  h) 月",
+  "a": " | ",
+  "b": "acfgh | コンサート/虫/動詞/議会/月 fit"
+ },
+ {
+  "key": "cx:n3-v-1573",
+  "type": "cx",
+  "level": "N3",
+  "line": "祖母は、昔の（　）をたくさん知っています。 ✔ 童謡[どうよう] ✘ a) 世の中  b) 時期  c) 相手  d) 友人  e) 知識  f) 衛星  g) 屋上  h) 雰囲気",
+  "a": "ade | 世の中, 友人, 知識 fit",
+  "b": "abdeh | 世の中/時期/友人/知識/雰囲気 fit"
+ },
+ {
+  "key": "cx:n3-v-1875",
+  "type": "cx",
+  "level": "N3",
+  "line": "お正月に、（　）で年賀状を書きました。 ✔ 筆[ふで] ✘ a) 夜明け  b) おかげ  c) 一家  d) 人物  e) 双子  f) 児童  g) 校舎  h) 郊外",
+  "a": " | ",
+  "b": "b | おかげ fits"
+ },
+ {
+  "key": "cx:n3-v-2128",
+  "type": "cx",
+  "level": "N3",
+  "line": "子どものころから、日本の（　）が好きでした。 ✔ アニメ ✘ a) ひげ  b) アナウンサー  c) 最近  d) 工業  e) 親  f) 娘  g) 校長  h) 下着",
+  "a": "eg | 親, 校長 fit",
+  "b": "bdgh | アナウンサー/工業/校長/下着 fit"
+ },
+ {
+  "key": "cx:n2-v-0883",
+  "type": "cx",
+  "level": "N2",
+  "line": "新しいサービスは、来月一日から（　）する。 ✔ スタート ✘ a) 合図  b) 回復  c) 広告  d) 水洗  e) 想像  f) 補償  g) 規制  h) コーチ",
+  "a": " | ",
+  "b": "abcg | 合図/回復/広告/規制 fit"
+ },
+ {
+  "key": "cx:n2-v-0393",
+  "type": "cx",
+  "level": "N2",
+  "line": "この港では、毎日たくさんの（　）が船から降ろされます。 ✔ 貨物[かもつ] ✘ a) 銅貨  b) 砂漠  c) 出迎え  d) 夫婦  e) 校庭  f) 親友  g) 国家  h) 丘陵",
+  "a": " | ",
+  "b": "adf | 銅貨/夫婦/親友 fit"
+ },
+ {
+  "key": "cx:n2-v-1046",
+  "type": "cx",
+  "level": "N2",
+  "line": "（　）、駅前に新しいスーパーができるらしい。 ✔ 近々[ちかぢか] ✘ a) 少なくとも  b) たっぷり  c) どうしても  d) なんとなく  e) むしろ  f) なんで  g) もしかしたら  h) 自ら",
+  "a": "dg | なんとなく, もしかしたら fit",
+  "b": "aeg | 少なくとも/むしろ/もしかしたら fit"
+ },
+ {
+  "key": "cx:n2-v-0458",
+  "type": "cx",
+  "level": "N2",
+  "line": "この橋は、美しい（　）のデザインで知られています。 ✔ 曲線[きょくせん] ✘ a) 男子  b) 歌謡  c) 一生  d) 遅れ  e) 磁器  f) パンツ  g) ソファー  h) 訳",
+  "a": " | ",
+  "b": "abefg | 歌謡/男子/磁器/パンツ/ソファー fit"
+ },
+ {
+  "key": "cx:n2-v-0796",
+  "type": "cx",
+  "level": "N2",
+  "line": "彼は会議で（　）で、自分の意見をほとんど言わない。 ✔ 消極的[しょうきょくてき] ✘ a) 高速  b) 真っ青  c) 不規則  d) 不平  e) 哀れ  f) 疑問  g) たま  h) 真っ白",
+  "a": " | ",
+  "b": "bcdefg | 真っ青/不規則/不平/哀れ/疑問/真っ白 fit"
+ },
+ {
+  "key": "cx:n2-v-0864",
+  "type": "cx",
+  "level": "N2",
+  "line": "棚を取り付けるときは、（　）になっているかよく確かめてください。 ✔ 水平[すいへい] ✘ a) 哀れ  b) 健康  c) 不平  d) クラシック  e) 厳重  f) 罪  g) 公正  h) フリー",
+  "a": " | ",
+  "b": "abdegh | 哀れ/健康/クラシック/厳重/公正/フリー fit"
+ },
+ {
+  "key": "cx:n2-v-1395",
+  "type": "cx",
+  "level": "N2",
+  "line": "このホテルの部屋は、二人で使っても（　）としています。 ✔ 広々[ひろびろ] ✘ a) 関する  b) 接する  c) ほっと  d) あちこち  e) がっかり  f) 達する  g) うっかり  h) どきどき",
+  "a": " | ",
+  "b": "cdegh | ほっと/がっかり/うっかり/どきどき/あちこち fit"
+ },
+ {
+  "key": "cx:n2-v-1540",
+  "type": "cx",
+  "level": "N2",
+  "line": "この地方で雪が降るのは、非常に（　）なことだ。 ✔ まれ ✘ a) 幸福  b) 気の毒  c) 真っ青  d) 自然  e) 高速  f) 不利  g) 困難  h) 温暖",
+  "a": "d | 自然 fits",
+  "b": "abcdfgh | 幸福/気の毒/真っ青/自然/不利/困難/温暖 fit"
+ },
+ {
+  "key": "cx:n2-v-1594",
+  "type": "cx",
+  "level": "N2",
+  "line": "台風で、庭の花が（　）になってしまった。 ✔ めちゃくちゃ ✘ a) 幸せ  b) 正直  c) アウト  d) 高速  e) 真っ白  f) 可能  g) たま  h) 夢中",
+  "a": "e | 真っ白 fits",
+  "b": "abcefh | 幸せ/正直/アウト/真っ白/可能/夢中 fit"
+ },
+ {
+  "key": "cx:n2-v-1727",
+  "type": "cx",
+  "level": "N2",
+  "line": "今年の冬は、（　）暖かい日が多かった。 ✔ 割合に[わりあいに] ✘ a) すでに  b) 偶然  c) どうせ  d) 自ら  e) いつのまにか  f) なんとなく  g) あんまり  h) つまり",
+  "a": "bf | 偶然/なんとなく fit",
+  "b": "aef | すでに/いつのまにか/なんとなく fit"
+ },
+ {
+  "key": "cx:n2-v-0127",
+  "type": "cx",
+  "level": "N2",
+  "line": "雨で滑りやすくなっていますので、（　）にご注意ください。 ✔ 足元[あしもと] ✘ a) ドライブ  b) 部品  c) 評判  d) 弟子  e) レベル  f) 酸素  g) 手品  h) 委員",
+  "a": " | ",
+  "b": "bcef | 部品/評判/レベル/酸素 fit"
+ },
+ {
+  "key": "cx:n2-v-0469",
+  "type": "cx",
+  "level": "N2",
+  "line": "ボールは（　）で大きく曲がって、ゴールに入った。 ✔ 空中[くうちゅう] ✘ a) 快晴  b) 人混み  c) トラック  d) 大陸  e) 形式  f) ワンピース  g) そのころ  h) 灰",
+  "a": " | ",
+  "b": "bcdefgh | 人混み/トラック/大陸/形式/ワンピース/そのころ/灰 fit"
+ },
+ {
+  "key": "cx:n2-v-0492",
+  "type": "cx",
+  "level": "N2",
+  "line": "ごみの（　）は、市によって異なります。 ✔ 区分[くぶん] ✘ a) 削除  b) 志望  c) 決心  d) 実現  e) 録音  f) サービス  g) 提出  h) 省略",
+  "a": " | ",
+  "b": "abdefgh | 削除/志望/実現/録音/サービス/提出/省略 fit"
+ },
+ {
+  "key": "cx:n2-v-1571",
+  "type": "cx",
+  "level": "N2",
+  "line": "父は公務員を辞めて、（　）の会社に入った。 ✔ 民間[みんかん] ✘ a) 当番  b) 見かけ  c) 故人  d) 実際  e) 手段  f) 歌手  g) 土産  h) 全員",
+  "a": " | ",
+  "b": "abdfh | 当番/見かけ/実際/歌手/全員 fit"
+ },
+ {
+  "key": "cx:n2-v-0957",
+  "type": "cx",
+  "level": "N2",
+  "line": "彼女は会社で働きながら、小説の（　）を続けている。 ✔ 創作[そうさく] ✘ a) 省略  b) 便り  c) 経営  d) ちょうだい  e) 仮定  f) 通信  g) 発行  h) 請求",
+  "a": " | ",
+  "b": "acfgh | 省略/経営/通信/発行/請求 fit"
+ },
+ {
+  "key": "cx:n2-v-1232",
+  "type": "cx",
+  "level": "N2",
+  "line": "（　）、「明日は朝9時に集合」と書いてあるね。 ✔ 何々[なになに] ✘ a) 活気  b) 規制  c) 意地  d) 駅  e) 逮捕  f) 菌  g) 椅子  h) アジア",
+  "a": " | ",
+  "b": "bdeh | 規制/駅/逮捕/アジア fit"
+ },
+ {
+  "key": "cx:n2-v-0513",
+  "type": "cx",
+  "level": "N2",
+  "line": "最近は、本物の（　）を使わないブランドが増えています。 ✔ 毛皮[けがわ] ✘ a) 球  b) 観客  c) 場面  d) 農産物  e) 高層  f) 心身  g) トラック  h) 歌手",
+  "a": " | ",
+  "b": "adg | 球/農産物/トラック fit"
+ },
+ {
+  "key": "cx:n2-v-0264",
+  "type": "cx",
+  "level": "N2",
+  "line": "テストで（　）を間違えて、点数を引かれた。 ✔ 送り仮名[おくりがな] ✘ a) 坊ちゃん  b) 重量  c) ゲーム  d) 出入り口  e) センター  f) 恩  g) 爪  h) 温度",
+  "a": " | ",
+  "b": "bcdeh | 重量/ゲーム/出入り口/センター/温度 fit"
+ },
+ {
+  "key": "cx:n2-v-1453",
+  "type": "cx",
+  "level": "N2",
+  "line": "卒業論文を書くために、図書館で古い（　）を調べています。 ✔ 文献[ぶんけん] ✘ a) 好き嫌い  b) 望み  c) イベント  d) スター  e) 札  f) 客席  g) 鉄道  h) 信号",
+  "a": " | ",
+  "b": "acdegh | 好き嫌い/イベント/スター/札/鉄道/信号 fit"
+ },
+ {
+  "key": "cx:n2-v-1728",
+  "type": "cx",
+  "level": "N2",
+  "line": "小学生の息子に、（　）の宿題を手伝ってほしいと頼まれた。 ✔ 割り算[わりざん] ✘ a) 骨折  b) 刺激  c) 交換  d) 精算  e) コーチ  f) 解釈  g) 意識  h) 連続",
+  "a": " | ",
+  "b": "cdfgh | 交換/精算/解釈/意識/連続 fit"
+ },
+ {
+  "key": "cx:n2-v-0571",
+  "type": "cx",
+  "level": "N2",
+  "line": "人口が減って、使われなくなった（　）が増えています。 ✔ 耕地[こうち] ✘ a) 見送り  b) 役割  c) トラック  d) 文房具  e) 調味料  f) アンケート  g) 作家  h) 難",
+  "a": " | ",
+  "b": "bcde | 役割/トラック/文房具/調味料 fit"
+ },
+ {
+  "key": "cx:n2-v-1013",
+  "type": "cx",
+  "level": "N2",
+  "line": "春になると、祖父は朝早くから畑を（　）。 ✔ 耕す[たがやす] ✘ a) 悔やむ  b) 招く  c) 恐れる  d) 埋める  e) 預ける  f) 持ち上げる  g) 話しかける  h) 防ぐ",
+  "a": " | ",
+  "b": "acdefh | 悔やむ/恐れる/埋める/預ける/持ち上げる/防ぐ fit"
+ },
+ {
+  "key": "cx:n2-v-0175",
+  "type": "cx",
+  "level": "N2",
+  "line": "（　）と比べると、売り上げは倍近くに増えています。 ✔ 一昨年[いっさくねん] ✘ a) 賞品  b) 幸い  c) 餌  d) 飾り  e) 快晴  f) 起源  g) 大会  h) 公共",
+  "a": " | ",
+  "b": "acdefg | 賞品/餌/飾り/快晴/起源/大会 fit"
+ },
+ {
+  "key": "cx:n2-v-0908",
+  "type": "cx",
+  "level": "N2",
+  "line": "この問題の答えは、必ず（　）になります。 ✔ 整数[せいすう] ✘ a) 縞  b) 祭日  c) 互い  d) 杉  e) 好み  f) 棒  g) 早口  h) 列",
+  "a": " | ",
+  "b": "abdefgh | 縞/祭日/杉/好み/棒/早口/列 fit"
+ },
+ {
+  "key": "cx:n2-v-1625",
+  "type": "cx",
+  "level": "N2",
+  "line": "説明会では、住民と市の担当者の間で長い（　）が続いた。 ✔ 問答[もんどう] ✘ a) 開放  b) 徹底  c) 分析  d) 概論  e) 苦労  f) 左右  g) 追加  h) 代表",
+  "a": " | ",
+  "b": "abceg | 開放/徹底/分析/苦労/追加 fit"
+ },
+ {
+  "key": "cx:n2-v-0289",
+  "type": "cx",
+  "level": "N2",
+  "line": "結婚に子どもの誕生と、今年は（　）ことが続いた。 ✔ おめでたい ✘ a) やむをえない  b) 申し訳ない  c) 良い  d) いけない  e) 慌ただしい  f) 可愛らしい  g) 幼い  h) ものすごい",
+  "a": "cdeh | 良い/いけない/慌ただしい/ものすごい fit",
+  "b": "acde | やむをえない/良い/いけない/慌ただしい fit"
+ },
+ {
+  "key": "cx:n2-v-1521",
+  "type": "cx",
+  "level": "N2",
+  "line": "初めての駅で乗り換えがわからず、（　）してしまった。 ✔ まごまご ✘ a) はきはき  b) 関する  c) ぴかぴか  d) 広々  e) 通ずる  f) ふわふわ  g) うっかり  h) なんとか",
+  "a": "g | うっかり fits",
+  "b": "acdfgh | はきはき/ぴかぴか/広々/ふわふわ/うっかり/なんとか fit"
+ },
+ {
+  "key": "cx:n2-v-0947",
+  "type": "cx",
+  "level": "N2",
+  "line": "朝は（　）を済ませてから、朝ご飯を食べます。 ✔ 洗面[せんめん] ✘ a) 活動  b) 通勤  c) 貢献  d) 下降  e) 話し合い  f) 留守番  g) 登山  h) 拍手",
+  "a": " | ",
+  "b": "abeg | 活動/通勤/話し合い/登山 fit"
+ },
+ {
+  "key": "cx:n1-v-0424",
+  "type": "cx",
+  "level": "N1",
+  "line": "（　）一言が、相手を深く傷つけることもある。 ✔ 何気ない[なにげない] ✘ a) 心強い  b) 情けない  c) やむをえない  d) めんどうくさい  e) 憎い  f) 懐かしい  g) おめでたい  h) ありがたい",
+  "a": "abeh | 心強い/情けない/憎い/ありがたい fit",
+  "b": "abcdefgh | 心強い, 情けない, やむをえない, めんどうくさい, 憎い, 懐かしい, おめでたい, ありがたい 一言"
+ },
+ {
+  "key": "cx:n1-v-1370",
+  "type": "cx",
+  "level": "N1",
+  "line": "彼の言っていることが（　）かどうか、誰にもわからない。 ✔ 真実[しんじつ] ✘ a) 幼稚  b) 惨め  c) 消極的  d) 活発  e) いい加減  f) にわか  g) 正常  h) スマート",
+  "a": "g | 正常 fits",
+  "b": "abcdefgh | 幼稚, 惨め, 消極的, 活発, いい加減, にわか, 正常, スマート かどうか"
+ },
+ {
+  "key": "cx:n1-v-0393",
+  "type": "cx",
+  "level": "N1",
+  "line": "（　）勘違いをして、関係のない人に迷惑をかけてしまった。 ✔ とんだ ✘ a) 来る  b) あらゆる  c) どの  d) そんな  e) いわゆる  f) その  g) この  h) 大きな",
+  "a": "bdfgh | そんな / その / この / 大きな / どの-type determiners fit",
+  "b": "bdefgh | あらゆる, そんな, いわゆる, その, この, 大きな"
+ },
+ {
+  "key": "kanjiword:n5-v-0538",
+  "type": "kanjiword",
   "level": "N5",
-  "line": "あそこ[あそこ] ＝ there, over there／那裡、那邊 ✘ a) 写真 photograph  b) 元気 lively  c) 読む to read  d) ちょっと a little  e) ホテル hotel",
+  "line": "【母】は料理が上手です。 ✔ はは ✘ a) かあ  b) ばは  c) はば ‖ ✘ p) 二  q) 私  r) 月  s) 何  t) 子",
+  "a": " | ",
+  "b": "a | 母 can be read かあ"
+ },
+ {
+  "key": "kanjiword:n5-v-0045",
+  "type": "kanjiword",
+  "level": "N5",
+  "line": "もう一度ゆっくり【言ってください】。 ✔ いってください ✘ a) じってください  b) くってください  c) ごってください  d) ふってください  e) のってください ‖ ✘ p) 行ってください  q) 入ってください  r) 生ってください",
+  "a": "p | 行ってください also reads いってください",
+  "b": "p | 行ってください reads いって and fits"
+ },
+ {
+  "key": "kanjiword:n5-v-0014",
+  "type": "kanjiword",
+  "level": "N5",
+  "line": "【明後日】、国へ帰ります。 ✔ あさって ✘ a) あざって  b) あさて  c) あさっで ‖ ✘ p) 明学日  q) 親後日  r) 結後日  s) 明秋日  t) 止後日",
+  "a": "b | あさて is a colloquial reading",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n5-v-0196",
+  "type": "kanjiword",
+  "level": "N5",
+  "line": "郵便局で【切手】を十枚買いました。 ✔ きって ✘ a) きっで  b) きて  c) ぎって ‖ ✘ p) 来手  q) 切誌  r) 聞手  s) 切置  t) 切耳",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0028",
-  "type": "m",
-  "level": "N5",
-  "line": "あなた[あなた] ＝ you／你、您 ✘ a) 体 body  b) おいしい good(-tasting)  c) 休む to rest  d) ちょっと a little  e) 映画 movie",
+  "key": "kanjiword:n4-v-0326",
+  "type": "kanjiword",
+  "level": "N4",
+  "line": "来月、駅の近くに【引っ越します】。 ✔ ひっこします ✘ a) ひっこうします  b) ひっごします  c) びっこします ‖ ✘ p) 日っ越します  q) 引っ個します  r) 火っ越します  s) 引っ子します  t) 引っ古します",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0032",
-  "type": "m",
-  "level": "N5",
-  "line": "あの[あの] ＝ that (over there), um／那個（指遠處的人或物）、那個…（開口時的發語詞） ✘ a) テレビ television  b) 安い cheap  c) 読む to read  d) とても very  e) 買い物 shopping",
+  "key": "kanjiword:n4-v-0545",
+  "type": "kanjiword",
+  "level": "N4",
+  "line": "そんな【格好】で寒くないですか。 ✔ かっこう ✘ a) がっこう  b) かっごう  c) かこう ‖ ✘ p) 格割  q) 格壁  r) 書好  s) 格玄  t) 火好",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0040",
-  "type": "m",
-  "level": "N5",
-  "line": "ある[ある] ＝ to be (of inanimate things), to exist／有（無生命的事物）、在 ✘ a) 写真 photograph  b) 長い long (distance, length)  c) 食べる to eat  d) ちょっと a little  e) 肉 meat",
+  "key": "kanjiword:n4-v-0187",
+  "type": "kanjiword",
+  "level": "N4",
+  "line": "このことは【決して】だれにも話さないでください。 ✔ けっして ✘ a) けして  b) げっして  c) きして ‖ ✘ p) 込して  q) 区して  r) 線して  s) 売して  t) 住して",
+  "a": " | ",
+  "b": "a | けして is an accepted variant reading of 決して"
+ },
+ {
+  "key": "kanjiword:n3-v-0293",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "この約束は【絶対に】守ります。 ✔ ぜったいに ✘ a) せったいに  b) ぜたいに  c) ぜっだいに ‖ ✘ p) 絶退に  q) 絶待に  r) 絶体に  s) 折対に  t) 絶大に",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0042",
-  "type": "m",
-  "level": "N5",
-  "line": "あれ[あれ] ＝ that (over there), that one／那個（遠處的） ✘ a) 晩ご飯 dinner  b) 大きい big  c) 使う to use (a tool, method, etc.)  d) とても very  e) 国 country",
+  "key": "kanjiword:n3-v-1804",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "来月【引っ越し】をするので、少しずつ荷物を片付けています。 ✔ ひっこし ✘ a) ひっこうし  b) ひっごし  c) びっこし ‖ ✘ p) 冷っ越し  q) 引っ個し  r) 引っ呼し  s) 非っ越し  t) 日っ越し",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0044",
-  "type": "m",
-  "level": "N5",
-  "line": "いいえ[いいえ] ＝ no, not at all／不、不是 ✘ a) 電車 train  b) 悪い bad  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) お腹 belly",
+  "key": "kanjiword:n3-v-0835",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "試験の【結果】は来週わかります。 ✔ けっか ✘ a) げっか  b) けか  c) けっが ‖ ✘ p) 決果  q) 計果  r) 結科  s) 結換  t) 欠果",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0070",
-  "type": "m",
-  "level": "N5",
-  "line": "いる[いる] ＝ to be (of animate objects), to exist／在（人或動物）、有 ✘ a) 英語 English (language)  b) 長い long (distance, length)  c) 出る to leave  d) ちょっと a little  e) 鼻 nose",
+  "key": "kanjiword:n3-v-0985",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "将来は【作家】になって、自分の本を出したいです。 ✔ さっか ✘ a) さか  b) さっが  c) ざっか ‖ ✘ p) 作勝  q) 作替  r) 殺家  s) 昨家  t) 先家",
   "a": " | ",
   "b": " | "
  },
  {
-  "key": "m:n5-v-0165",
-  "type": "m",
-  "level": "N5",
-  "line": "〜月[がつ] ＝ month (of the year)／（表示月份）月 ✘ a) 仕事 work  b) 楽しい enjoyable  c) 起きる to get up  d) ちょっと a little  e) 勉強 study",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0216",
-  "type": "m",
-  "level": "N5",
-  "line": "ください[ください] ＝ please (do for me)／請…、請給我… ✘ a) ホテル hotel  b) 大きい big  c) 待つ to wait  d) とても very  e) 服 clothes (esp. Western clothes)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0242",
-  "type": "m",
-  "level": "N5",
-  "line": "〜語[ご] ＝ word, term／（接在國名等後，表示語言）…語、…文 ✘ a) 背 height  b) 新しい new  c) 帰る to return  d) ちょっと a little  e) ホテル hotel",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0250",
-  "type": "m",
-  "level": "N5",
-  "line": "ここ[ここ] ＝ here, this place／這裡、這個地方 ✘ a) 旅行 travel  b) 楽しい enjoyable  c) 知る to know  d) ちょっと a little  e) 犬 dog (Canis (lupus) familiaris)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0262",
-  "type": "m",
-  "level": "N5",
-  "line": "この[この] ＝ this (before a noun)／這個、這 ✘ a) 犬 dog (Canis (lupus) familiaris)  b) 新しい new  c) 帰る to return  d) ちょっと a little  e) 大学 university",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0266",
-  "type": "m",
-  "level": "N5",
-  "line": "これ[これ] ＝ this, this one／這個、這 ✘ a) 足 foot  b) 長い long (distance, length)  c) 使う to use (a tool, method, etc.)  d) ちょっと a little  e) 鼻 nose",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0273",
-  "type": "m",
-  "level": "N5",
-  "line": "〜歳[さい] ＝ ... years old, age (of) ...／（計算年齡的量詞）…歲 ✘ a) 食べ物 food  b) 元気 lively  c) 住む to live (of humans)  d) ちょっと a little  e) 鼻 nose",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0285",
-  "type": "m",
-  "level": "N5",
-  "line": "〜さん[さん] ＝ Mr, Mrs／（接在姓名後的敬稱）先生、小姐 ✘ a) 野菜 vegetable  b) 小さい small  c) 言う to say  d) とても very  e) ご飯 cooked rice",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0307",
-  "type": "m",
-  "level": "N5",
-  "line": "じゃ[じゃ] ＝ then, well／那麼、那 ✘ a) テレビ television  b) おいしい good(-tasting)  c) 行く to go  d) ちょっと a little  e) 犬 dog (Canis (lupus) familiaris)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0323",
-  "type": "m",
-  "level": "N5",
-  "line": "〜人[じん] ＝ person from (a country), nationality suffix (-ese, -an)／（接在國名、地名後）…人 ✘ a) 料理 cooking  b) 大きい big  c) 見る to see  d) ちょっと a little  e) 店 store",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0340",
-  "type": "m",
-  "level": "N5",
-  "line": "する[する] ＝ to do, to carry out／做、從事 ✘ a) テレビ television  b) おいしい good(-tasting)  c) 働く to work  d) ちょっと a little  e) 鼻 nose",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0355",
-  "type": "m",
-  "level": "N5",
-  "line": "そう[そう] ＝ so, like that／那樣、是的 ✘ a) 会社 company  b) 難しい difficult  c) 食べる to eat  d) とても very  e) 国 country",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0358",
-  "type": "m",
-  "level": "N5",
-  "line": "そこ[そこ] ＝ there (place relatively near listener), there (place just mentioned)／那裡、那邊 ✘ a) トイレ toilet  b) 難しい difficult  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) 昼ご飯 lunch",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0362",
-  "type": "m",
-  "level": "N5",
-  "line": "その[その] ＝ that, the／那個、那 ✘ a) パン bread  b) きれい pretty  c) 入る to enter  d) ちょっと a little  e) 買い物 shopping",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0365",
-  "type": "m",
-  "level": "N5",
-  "line": "それ[それ] ＝ that, it／那個、那 ✘ a) 歯 tooth  b) 大きい big  c) 住む to live (of humans)  d) とても very  e) お茶 tea (esp. green or barley)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0427",
-  "type": "m",
-  "level": "N5",
-  "line": "できる[できる] ＝ to be able to do, to be possible／會、能 ✘ a) 野菜 vegetable  b) 面白い interesting  c) 起きる to get up  d) ちょっと a little  e) 昼ご飯 lunch",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0432",
-  "type": "m",
-  "level": "N5",
-  "line": "でも[でも] ＝ but, however／但是、可是 ✘ a) 仕事 work  b) 安い cheap  c) 飲む to drink  d) とても very  e) 服 clothes (esp. Western clothes)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0474",
-  "type": "m",
-  "level": "N5",
-  "line": "ない[ない] ＝ nonexistent, not being (there)／沒有、無 ✘ a) 国 country  b) きれい pretty  c) 見る to see  d) とても very  e) 大学 university",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0501",
-  "type": "m",
-  "level": "N5",
-  "line": "〜人[にん] ＝ counter for people／（計算人數的量詞）人、個人 ✘ a) 野菜 vegetable  b) 好き liked  c) 聞く to hear  d) とても very  e) 歯 tooth",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0515",
-  "type": "m",
-  "level": "N5",
-  "line": "はい[はい] ＝ yes, that is correct／是、是的 ✘ a) 学校 school  b) きれい pretty  c) 言う to say  d) ちょっと a little  e) コーヒー coffee",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0620",
-  "type": "m",
-  "level": "N5",
-  "line": "まだ[まだ] ＝ still, as yet／還、仍然 ✘ a) テレビ television  b) きれい pretty  c) 着る to wear (from the shoulders down)  d) ちょっと a little  e) 道 road",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0652",
-  "type": "m",
-  "level": "N5",
-  "line": "もう[もう] ＝ already, yet／已經、再 ✘ a) 口 mouth  b) 楽しい enjoyable  c) 待つ to wait  d) とても very  e) テレビ television",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0679",
-  "type": "m",
-  "level": "N5",
-  "line": "よく[よく] ＝ nicely, properly／常常、好好地 ✘ a) お金 money  b) 好き liked  c) 使う to use (a tool, method, etc.)  d) 晩ご飯 dinner  e) 大好き liking very much",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0059",
-  "type": "m",
-  "level": "N5",
-  "line": "いつ[いつ] ＝ when, at what time／什麼時候、何時 ✘ a) 読む to read  b) 大きい big  c) ちょっと a little  d) お金 money  e) 飲む to drink",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0392",
-  "type": "m",
-  "level": "N5",
-  "line": "誰[だれ] ＝ who／誰、哪一位 ✘ a) 教える to teach  b) あまり (not) very  c) お茶 tea (esp. green or barley)  d) 飲む to drink  e) 長い long (distance, length)",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0443",
-  "type": "m",
-  "level": "N5",
-  "line": "どう[どう] ＝ how, in what way／如何、怎麼樣 ✘ a) できる to be able to do  b) 安い cheap  c) よく nicely  d) ホテル hotel  e) 入る to enter",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0708",
-  "type": "m",
-  "level": "N5",
-  "line": "私[わたし/わたくし] ＝ I, me／我 ✘ a) 病院 hospital  b) 安い cheap  c) 待つ to wait  d) ちょっと a little  e) 会社 company",
-  "a": " | ",
-  "b": " | "
- },
- {
-  "key": "m:n5-v-0063",
-  "type": "m",
-  "level": "N5",
-  "line": "いつも[いつも] ＝ always, all the time／總是、平常 ✘ a) 食べる to eat  b) 大好き liking very much  c) よく nicely  d) 鼻 nose  e) する to do",
-  "a": "c | よく often close to always",
-  "b": "c | よく can mean often"
- },
- {
-  "key": "m:n5-v-0289",
-  "type": "m",
-  "level": "N5",
-  "line": "〜時[じ] ＝ hour, o'clock／（表示時刻）…點 ✘ a) 国 country  b) 楽しい enjoyable  c) 聞く to hear  d) とても very  e) 宿題 homework",
-  "a": " | ",
-  "b": " | "
+  "key": "kanjiword:n3-v-1676",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "最近、髪の毛がよく【抜ける】ので心配です。 ✔ ぬける ✘ a) もける  b) でける  c) ぬうける  d) しける  e) すける ‖ ✘ p) 脱ける  q) 濡ける  r) 塗ける",
+  "a": "p | 脱ける is an accepted writing of ぬける",
+  "b": "p | 脱ける is used for hair falling out"
  }
 ]
