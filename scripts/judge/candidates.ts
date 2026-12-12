@@ -9,7 +9,7 @@
  * The choice is seeded by the item's id, so a rebuild gives the same candidates.
  */
 import { existsSync, readFileSync } from 'node:fs'
-import { LEVELS, type GrammarPoint, type Kanji, type Level, type PathFile, type Tag, type VocabItem } from '../../src/data/schema.ts'
+import { LEVELS, type Localized, type GrammarPoint, type Kanji, type Level, type PathFile, type Tag, type VocabItem } from '../../src/data/schema.ts'
 import { acceptedTargetReadings, findTarget, kanjiCounts, repeatsTarget } from '../../src/lib/checkpoint.ts'
 import { homophoneKanji, rawReadings, rawSpellings } from './raw.ts'
 import { parseFurigana, replaceRange, segsReading, segsText, splitAt, stripFurigana } from '../../src/lib/furigana.ts'
@@ -190,10 +190,10 @@ export const writingPoolOf = (words: readonly VocabItem[]) => ({ kanji: [...kanj
 const KANJI_OR_KATA = /[一-鿿々ァ-ヺー]/
 
 /** Typed cloze of a word: the shortest sentence the learner has met that contains it, and the sentence with a blank. */
-export function wordCloze(v: VocabItem, ctx: StepCtx): { key: string; sentence: string; full: string } | undefined {
+export function wordCloze(v: VocabItem, ctx: StepCtx): { sentence: string; full: string; key: string; translation: Localized } | undefined {
   const g = posGroup(v.pos)
   if ((g !== 'noun' && g !== 'adv') || [...v.word].length < 2 || !KANJI_OR_KATA.test(v.word) || !clean(v)) return undefined
-  const found: { key: string; sentence: string; full: string }[] = []
+  const found: { key: string; sentence: string; full: string; translation: Localized }[] = []
   for (const s of taughtPoints(ctx).flatMap(pointSentences)) {
     const plain = stripFurigana(s.markup)
     const at = plain.indexOf(v.word)
@@ -202,7 +202,7 @@ export function wordCloze(v: VocabItem, ctx: StepCtx): { key: string; sentence: 
     if ((before && KANJI_OR_KATA.test(before)) || (after && KANJI_OR_KATA.test(after))) continue
     const { mid } = splitAt(parseFurigana(s.markup), at, at + v.word.length)
     if (normalizeKana(mid.map((x) => x.rt ?? x.base).join('')) !== normalizeKana(v.reading)) continue
-    found.push({ key: s.key, sentence: replaceRange(s.markup, at, at + v.word.length, BLANK), full: s.markup })
+    found.push({ key: s.key, sentence: replaceRange(s.markup, at, at + v.word.length, BLANK), full: s.markup, translation: s.translation })
   }
   return found.sort((a, b) => a.full.length - b.full.length || (a.key < b.key ? -1 : 1))[0]
 }

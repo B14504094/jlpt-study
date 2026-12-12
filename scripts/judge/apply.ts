@@ -132,10 +132,17 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       else fail()
       return
     }
-    case 'conj':
     case 'group': {
+      // Word by word: the judges name the words that are not in the group.
+      const out = [...A.flags, ...B.flags]
+      for (const w of r.w) forms.set(`group:${id}:${w}`, !ans && !out.some((f) => f === w))
+      if (out.some((f) => !r.w.includes(f))) console.log(`${r.key}: unknown word in ${out.join(',')}`)
+      if (!bothOk) fail()
+      return
+    }
+    case 'conj': {
       const key = r.key.split(':').slice(0, -1).join(':')
-      forms.set(type === 'conj' ? key : r.key, bothOk && forms.get(key) !== false)
+      forms.set(key, bothOk && forms.get(key) !== false)
       if (!bothOk) fail()
       return
     }
