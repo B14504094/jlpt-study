@@ -1,5 +1,5 @@
 /** The questions of each set, as judge rows (see rows.ts). */
-import { readdirSync } from 'node:fs'
+import { existsSync, readdirSync } from 'node:fs'
 import {
   LEVELS,
   type CheckpointData,
@@ -18,8 +18,9 @@ import { ENDING_JA, POLITE_ENDINGS } from '../../src/lib/types.ts'
 import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
 import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
 import { acceptedOrders, baseOfChoices, hearables, levelCtx, minimalPairs, pointSentences, spotChoices, spotWith, transformQuestion, transformTargets, typedClozeWith, lastVerb } from '../../src/lib/practiceGen.ts'
-import { dataFile, levelFiles } from '../../tests/helpers.ts'
+import { checkedFile, dataFile, levelFiles } from '../../tests/helpers.ts'
 import * as C from './candidates.ts'
+import { lettersOf, load, readVerdicts, type Index } from './verdicts.ts'
 
 export interface Row {
   key: string
@@ -116,6 +117,53 @@ export function plain(): Row[] {
       const pool = [...new Set([...taught, ...files.get('N5')!.vocab.filter((x) => x.lesson <= 15)])]
       const w = C.plainCandidates(v, pool, C.rngOf('p' + v.id))
       out.push({ key: `m:${v.id}`, type: 'm', level: l, q: v.word, a: gloss(v, 9), w: w.map((x) => gloss(x, 9)), line: `${v.word}[${[v.reading, ...(v.readings ?? [])].join('/')}] ＝ ${gloss(v)} ✘ ${opts(w.map((x) => `${x.word} ${x.meanings.en[0]}`))}`, data: w.map((x) => x.id) })
+    }
+  }
+  return out
+}
+
+/** What the judges have said so far about a kind of option: the options they read and the ones they threw out, by question. */
+function judgedSoFar(type: string): Map<string, { seen: Set<string>; bad: Set<string> }> {
+  const out = new Map<string, { seen: Set<string>; bad: Set<string> }>()
+  for (const set of readdirSync('.judge').filter((d) => existsSync(`.judge/${d}/rows.json`))) {
+    const rows = new Map(load<Row[]>(set, 'rows.json').filter((r) => r.type === type).map((r) => [r.key, r]))
+    if (!rows.size) continue
+    for (const b of load<Index>(set, 'index.json').filter((x) => x.type === type)) {
+      const [A, B] = ['A', 'B'].map((j) => readVerdicts(set, j, b.batch))
+      if (!A || !B) continue
+      b.keys.forEach((k, i) => {
+        const r = rows.get(k)
+        if (!r) return
+        const x = out.get(k) ?? { seen: new Set(), bad: new Set() }
+        out.set(k, x)
+        const flags = lettersOf([...(A.get(i + 1)?.flags ?? []), ...(B.get(i + 1)?.flags ?? [])])
+        ;(r.data as string[]).forEach((id, n) => (x.seen.add(id), flags.includes(L[n]) && x.bad.add(id)))
+      })
+    }
+  }
+  return out
+}
+
+/**
+ * Another round for the sentences left with too few options: the options that survived, and new ones nobody has read
+ * yet. `again2`, `again3` … draw other words.
+ */
+export function again(set: string): Row[] {
+  const out: Row[] = []
+  const before = judgedSoFar('cx')
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const stored = checkedFile(l).vocab
+    for (const v of d.vocab) {
+      const s = C.contextSentence(v)
+      if (!s || stored[v.id]?.cx) continue
+      const x = before.get(`cx:${v.id}`)
+      const kept = [...(x?.seen ?? [])].filter((id) => !x!.bad.has(id) && !C.neverInContext(byId.get(id)!))
+      // A word of the first lessons has few others to stand next to: words of a later N5 lesson join in.
+      const taught = C.taughtWords(C.ctxFor(files, l, 'vocab', v.lesson))
+      const pool = (taught.length < 400 ? [...new Set([...taught, ...files.get('N5')!.vocab.filter((o) => o.lesson <= 25)])] : taught).filter((o) => !x?.seen.has(o.id))
+      const w = [...kept.map((id) => byId.get(id)!), ...C.contextCandidates(v, pool, C.rngOf(set + v.id))].slice(0, 10)
+      out.push({ key: `cx:${v.id}`, type: 'cx', level: l, q: P(s), a: v.word, w: w.map((o) => o.word), line: `${P(s)} ✔ ${shown(v)} ✘ ${opts(w.map((o) => o.word))}`, data: w.map((o) => o.id) })
     }
   }
   return out
@@ -421,6 +469,7 @@ export function allRows(set: string): Row[] {
     case 'parts':
       return parts()
   }
+  if (set.startsWith('again')) return again(set)
   throw new Error(`unknown set ${set}`)
 }
 export { files, byId, P, both, opts, opts2, gloss, readingOf, shown }

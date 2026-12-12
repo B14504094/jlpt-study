@@ -10,8 +10,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
-import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './status.ts'
-import { authored, controlRows, type Row } from './sets.ts'
+import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
+import { neverInContext } from './candidates.ts'
+import { authored, byId, controlRows, type Row } from './sets.ts'
 import { CHECKED, FORMS, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
@@ -51,10 +52,16 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
   const keep = <T,>(xs: readonly T[], letters: string, n: number): T[] => xs.filter((_, i) => !flagged.has(letters[i])).slice(0, n)
   for (const f of [...A.flags, ...B.flags]) if (f.startsWith('R:')) readings.push(`${r.key} ${r.q} ${f}`)
   switch (type) {
-    case 'm':
+    case 'm': {
+      const w = keep(r.data as string[], L, KEEP.m)
+      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).m = w
+      else fail()
+      return
+    }
     case 'cx': {
-      const w = keep(r.data as string[], L, KEEP[type])
-      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id)[type] = w
+      const w = keep(r.data as string[], L, 9).filter((o) => !neverInContext(byId.get(o)!)).slice(0, KEEP.cx)
+      delete vocabOf(level, id).cx
+      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).cx = w
       else fail()
       return
     }

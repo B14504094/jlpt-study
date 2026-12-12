@@ -44,12 +44,18 @@ const CLOSED_TAGS: readonly Tag[] = ['family', 'people', 'time', 'numbers', 'col
 export function closedClasses(v: VocabItem): Set<string> {
   const out = new Set<string>(v.tags.filter((t) => CLOSED_TAGS.includes(t)))
   // A person is a person, whichever tag the word has: 友達, 先生 and お母さん all fit （　）はお元気ですか.
-  if (out.has('family') || out.has('people') || /(人|者|員|家|師|さん|手|長|生|客|友達|子)$/.test(v.word)) out.add('person')
+  if (out.has('family') || out.has('people') || /(人|者|員|家|師|さん|手|長|生|客|友達|子|民|王|士|臣|官|婦|児|主任|監督|司会|首相|プロ|アマチュア|エンジニア|ボーイ|メンバー|スター|チーム|グループ|クラス)$/.test(v.word)) out.add('person')
   if (KOSOADO.test(v.reading) || v.pos.includes('pn')) out.add('pronoun')
   if (v.pos.includes('num') || v.pos.includes('ctr')) out.add('numbers')
   if (/(曜日|月|日|年|週|時|分|朝|昼|夜|晩|今|毎)/.test(v.word) && v.tags.includes('time')) out.add('time')
   return out
 }
+
+/**
+ * May a word be a wrong option in a sentence with a blank? A person can do almost anything a sentence says
+ * (先生は雨で、どこへも行きませんでした), and これ or そこ can stand for any noun: never offered, whatever the judges say.
+ */
+export const neverInContext = (v: VocabItem): boolean => [...closedClasses(v)].some((x) => x === 'person' || x === 'pronoun')
 
 const overlaps = (a: ReadonlySet<string>, b: ReadonlySet<string>) => [...a].some((x) => b.has(x))
 
@@ -117,7 +123,7 @@ export function contextSentence(v: VocabItem): string | undefined {
 /** 文脈規定: 8 words of the same word class that should make no sense in the sentence. */
 export function contextCandidates(item: VocabItem, words: readonly VocabItem[], rng: Rng): VocabItem[] {
   const cls = fineClass(item.pos)
-  const far = words.filter((c) => clean(c) && farFrom(item, c) && !item.example.ja.includes(c.word))
+  const far = words.filter((c) => clean(c) && farFrom(item, c) && !neverInContext(c) && !item.example.ja.includes(c.word))
   // A noun that takes する (自立する) goes with nouns that do, a verb with an object with verbs that take one.
   const kind = (v: VocabItem) => `${v.verbGroup === 3}${v.pos.includes('vt')}`
   const same = far.filter((c) => fineClass(c.pos) === cls)
