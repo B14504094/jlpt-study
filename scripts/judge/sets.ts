@@ -20,7 +20,7 @@ import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
 import { acceptedOrders, baseOfChoices, hearables, levelCtx, minimalPairs, pointSentences, spotChoices, spotWith, transformQuestion, transformTargets, typedClozeWith, lastVerb } from '../../src/lib/practiceGen.ts'
 import { checkedFile, dataFile, levelFiles } from '../../tests/helpers.ts'
 import * as C from './candidates.ts'
-import { lettersOf, load, readVerdicts, type Index } from './verdicts.ts'
+import { lettersOf, load, oneJudge, readVerdicts, type Index } from './verdicts.ts'
 
 export interface Row {
   key: string
@@ -103,6 +103,29 @@ export function authored(): Row[] {
 // ---------- words ----------
 
 /**
+ * Every sentence option still in use that no third judge has read: the two judges each miss a few. Some spare
+ * survivors go along, so that a word keeps enough options when one is dropped. Nothing left means all were read.
+ */
+export function third(): Row[] {
+  const out: Row[] = []
+  const before = judgedSoFar('cx')
+  const read = judgedSoFar('cx', oneJudge)
+  for (const l of LEVELS) {
+    const stored = checkedFile(l).vocab
+    for (const v of files.get(l)!.vocab) {
+      const now = stored[v.id]?.cx
+      const s = C.contextSentence(v)
+      const x = before.get(`cx:${v.id}`)
+      if (!now || !s || !x || now.every((id) => read.get(`cx:${v.id}`)?.seen.has(id))) continue
+      const spare = [...x.seen].filter((id) => !x.bad.has(id) && !now.includes(id) && !C.neverInContext(byId.get(id)!))
+      const w = [...now, ...spare].slice(0, 6).map((id) => byId.get(id)!)
+      out.push({ key: `cx:${v.id}`, type: 'cx', level: l, q: P(s), a: v.word, w: w.map((o) => o.word), line: `${P(s)} ✔ ${shown(v)} ✘ ${opts(w.map((o) => o.word))}`, data: w.map((o) => o.id) })
+    }
+  }
+  return out
+}
+
+/**
  * Function words (ここ, 〜さん, それから …) whose wrong meanings were mostly greetings: clearly wrong, but too easy.
  * They get plain nouns, verbs and adjectives instead, words of a later N5 lesson in the first lessons.
  */
@@ -123,9 +146,9 @@ export function plain(): Row[] {
 }
 
 /** What the judges have said so far about a kind of option: the options they read and the ones they threw out, by question. */
-function judgedSoFar(type: string): Map<string, { seen: Set<string>; bad: Set<string> }> {
+function judgedSoFar(type: string, sets: (set: string) => boolean = () => true): Map<string, { seen: Set<string>; bad: Set<string> }> {
   const out = new Map<string, { seen: Set<string>; bad: Set<string> }>()
-  for (const set of readdirSync('.judge').filter((d) => existsSync(`.judge/${d}/rows.json`))) {
+  for (const set of readdirSync('.judge').filter((d) => sets(d) && existsSync(`.judge/${d}/rows.json`))) {
     const rows = new Map(load<Row[]>(set, 'rows.json').filter((r) => r.type === type).map((r) => [r.key, r]))
     if (!rows.size) continue
     for (const b of load<Index>(set, 'index.json').filter((x) => x.type === type)) {
@@ -470,6 +493,7 @@ export function allRows(set: string): Row[] {
       return parts()
   }
   if (set.startsWith('again')) return again(set)
+  if (set.startsWith('third')) return third()
   throw new Error(`unknown set ${set}`)
 }
 export { files, byId, P, both, opts, opts2, gloss, readingOf, shown }

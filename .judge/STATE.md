@@ -3,7 +3,8 @@
 - authored: done. redo1 (101 rewrites), redo2 (21), redo3 (3): all judged; redo3 passed both judges. 0 deleted so far.
 - words (193 batches: m 1-77, cx 78-112, kanjiword 113-160, match 161-182, odd 183-190, sy 191-193), plain (B done, A to do), kanji (45), forms (28), parts (6): in progress.
 - Sentences (cx) left with fewer than 3 options: after applying, `npx tsx scripts/judge/rows.ts again1` (then again2 …) builds a new round with the surviving options and new ones; judge with A and B.
-- derived: build with `rows.ts derived` once redo3 passes; judge with A and B.
+- derived: built (13 batches, 2331 questions); judge with A and B. Check that rewrite:n3-g-090:fill 2 (続きます → 続けます) is rejected.
+- Third reading: after the last again round, `rows.ts third1`, one fresh judge C writes batch-NNN.C.txt, then apply with third1 last; repeat (again2 → third2) until `third` has 0 rows.
 - MUST DO before merging: a third reading, by a fresh judge, of every sentence option (cx) kept after the last round; on 2026-12-13 a sample showed judge A missing 2 of 66 (ワインの香りが抜けない; 資料を解釈する).
 - Planned: one extra reading of all authored questions by a fresh judge (the judges caught a few more on a second reading).
 - apply: delete src/data/checked + content/judged first, then all sets in one go, redo sets last: `npx tsx scripts/judge/apply.ts authored redo1 redo2 redo3 words plain again1 … kanji parts forms derived`.

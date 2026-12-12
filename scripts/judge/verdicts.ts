@@ -9,8 +9,11 @@ export interface Verdict {
   why: string
 }
 
+/** A third reading (`third1`, `third2` …) of options two judges passed: one fresh judge, C, whose word is enough to drop one. */
+export const oneJudge = (set: string) => set.startsWith('third')
+
 export function readVerdicts(set: string, judge: string, batch: string): Map<number, Verdict> | undefined {
-  const file = join('.judge', set, `${batch}.${judge}.txt`)
+  const file = join('.judge', set, `${batch}.${oneJudge(set) ? 'C' : judge}.txt`)
   if (!existsSync(file)) return undefined
   const out = new Map<number, Verdict>()
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
