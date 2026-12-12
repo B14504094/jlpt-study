@@ -141,12 +141,12 @@
             "zhHant": "你和朋友吃著同一道菜，兩個人都覺得好吃。空格要填哪一個？"
           },
           "ja": "この{料理|りょうり}、おいしい（　）。",
-          "options": ["ね", "を", "か", "ぞ"],
+          "options": ["ね", "を", "へ", "に"],
           "answer": 0,
           "translation": { "en": "This is good, isn't it?", "zhHant": "這道菜真好吃耶。" },
           "explain": {
-            "en": "You are sharing a feeling your friend has too, so ね. を marks an object and cannot end a sentence, おいしいか is a blunt question, and ぞ is a rough ending.",
-            "zhHant": "你是在分享朋友也有的感受，所以用「ね」。「を」表示受詞，不能放在句尾；「おいしいか」是很直接的問句；「ぞ」則是粗獷的語尾。"
+            "en": "You are sharing a feeling your friend has too, so ね. を, へ and に mark nouns and cannot end a sentence like this.",
+            "zhHant": "你是在分享朋友也有的感受，所以用「ね」。「を」「へ」「に」要接在名詞後面，不能像這樣放在句尾。"
           }
         }
       ]
@@ -210,12 +210,12 @@
             "zhHant": "朋友以為那家店今天有開，但你知道星期一休息。空格要填哪一個？"
           },
           "ja": "{店|みせ}は{月曜日|げつようび}は{休|やす}みです（　）。",
-          "options": ["よ", "を", "か", "ぞ"],
+          "options": ["よ", "を", "か", "に"],
           "answer": 0,
           "translation": { "en": "The shop is closed on Mondays, you know.", "zhHant": "那家店星期一休息喔。" },
           "explain": {
-            "en": "You are telling your friend something they do not know, so よ. を marks an object and cannot end a sentence, and か would make it a question.",
-            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「を」表示受詞，不能放在句尾，「か」則會變成問句。"
+            "en": "You are telling your friend something they do not know, so よ. を and に mark nouns and cannot end a sentence, and か would make it a question.",
+            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「を」和「に」要接在名詞後面，不能放在句尾，「か」則會變成問句。"
           }
         },
         {

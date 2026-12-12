@@ -88,11 +88,11 @@
         }
       },
       {
-        "options": ["こう", "この", "ああ", "どう"],
+        "options": ["こう", "この", "その", "どう"],
         "answer": 0,
         "explain": {
-          "en": "What she said comes right after the blank, in quotation marks. To point forward to words that are about to be quoted, written Japanese uses こう: {彼女|かのじょ}はこう{振|ふ}り{返|かえ}った. この must be followed by a noun, ああ refers to something distant or known to both writer and reader, and どう is a question word.",
-          "zhHant": "她說的話緊接在空格後面，用引號引出。要指向後面即將引用的話，書面語用「こう」：「{彼女|かのじょ}はこう{振|ふ}り{返|かえ}った」。「この」後面要接名詞，「ああ」指距離遠或雙方都知道的事物，「どう」是疑問詞。"
+          "en": "What she said comes right after the blank, in quotation marks. To point forward to words that are about to be quoted, written Japanese uses こう: {彼女|かのじょ}はこう{振|ふ}り{返|かえ}った. この and その must be followed by a noun, and どう is a question word.",
+          "zhHant": "她說的話緊接在空格後面，用引號引出。要指向後面即將引用的話，書面語用「こう」：「{彼女|かのじょ}はこう{振|ふ}り{返|かえ}った」。「この」和「その」後面要接名詞，「どう」是疑問詞。"
         }
       },
       {

@@ -790,5 +790,173 @@
   "line": "暑いですから、ドアを（　）。 ✔ 開けましょう ✘ a) 開きましょう  b) 閉まりましょう  c) 始まりましょう",
   "a": " | ",
   "b": "a | ドアを開く is transitive"
+ },
+ {
+  "key": "fill:n5-g-019:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "ペン（　）名前を書きます。 ✔ で ✘ a) へ  b) を  c) が",
+  "a": "c | ペンが名前を書く is grammatical",
+  "b": "c | ペンが名前を書きます is grammatical"
+ },
+ {
+  "key": "fill:n5-g-037:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "昨日、友達に（　）、映画を見ました。 ✔ 会って ✘ a) 会いて  b) 会います  c) 会う",
+  "a": " | ",
+  "b": "b | 会います、映画を見ました as polite continuative"
+ },
+ {
+  "key": "fill:n4-g-021:0",
+  "type": "fill",
+  "level": "N4",
+  "line": "何回（　）、弟は起きませんでした。 ✔ 呼んでも ✘ a) 呼ぶなら  b) 呼べば  c) 呼んで",
+  "a": "c | 呼んで、起きませんでした passable",
+  "b": "c | 何回呼んで、起きませんでした can pass"
+ },
+ {
+  "key": "fill:n4-g-059:1",
+  "type": "fill",
+  "level": "N4",
+  "line": "先週引っ越した（　）なので、まだ近所の店がよくわかりません。 ✔ ばかり ✘ a) ほう  b) こと  c) ため",
+  "a": " | ",
+  "b": "b | 引っ越したことなので passable"
+ },
+ {
+  "key": "fill:n3-g-049:1",
+  "type": "fill",
+  "level": "N3",
+  "line": "この店のケーキは、子どもはもちろん、大人（　）人気があります。 ✔ にも ✘ a) とも  b) では  c) から",
+  "a": "bc | 大人では / 大人から人気がある grammatical",
+  "b": "c | 大人から人気がある works"
+ },
+ {
+  "key": "fill:n2-g-027:1",
+  "type": "fill",
+  "level": "N2",
+  "line": "この漢字は、日本人（　）よく間違える。 ✔ ですら ✘ a) をすら  b) とすら  c) がすら",
+  "a": " | ",
+  "b": "c | 日本人がすら is grammatical"
+ },
+ {
+  "key": "fill:n2-g-110:1",
+  "type": "fill",
+  "level": "N2",
+  "line": "このペン、先が太くて書き（　）なあ。 ✔ づらい ✘ a) かねる  b) っこない  c) っぽい",
+  "a": "a | 書きかねる arguable",
+  "b": "a | 書きかねる is grammatical"
+ },
+ {
+  "key": "fill:n1-g-028:1",
+  "type": "fill",
+  "level": "N1",
+  "line": "若い頃の失敗を思い出すと、今でも赤面の（　）だ。 ✔ 至り ✘ a) きらい  b) 限り  c) 果て",
+  "a": " | ",
+  "b": "b | 赤面の限り arguable"
+ },
+ {
+  "key": "cloze:n3-cz-002:0",
+  "type": "cloze",
+  "level": "N3",
+  "line": "blank 1 ✔ では ✘ a) だから  b) たとえば  c) なぜなら",
+  "a": " | ",
+  "b": "a | だから could be argued as a rhetorical opener"
+ },
+ {
+  "key": "cloze:n2-cz-001:3",
+  "type": "cloze",
+  "level": "N2",
+  "line": "blank 4 ✔ こう ✘ a) この  b) ああ  c) どう",
+  "a": "b | ああ言ってくれた is passable",
+  "b": " | "
+ },
+ {
+  "key": "cloze:n1-cz-002:2",
+  "type": "cloze",
+  "level": "N1",
+  "line": "blank 3 ✔ こう ✘ a) この  b) ああ  c) どう",
+  "a": "b | ああ振り返った is passable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n5-q-conjunctions-10",
+  "type": "topic",
+  "level": "N5",
+  "line": "A customer says the shirt is a little big. What does the shop assistant say next?／客人說這件襯衫有點大。店員接著會說什麼？ （　）、こちらはどうですか。 ✔ では ✘ a) だから  b) しかし  c) どうして",
+  "a": "a | だから is arguable",
+  "b": "a | だから, so how about this, passable"
+ },
+ {
+  "key": "topic:n2-q-conjunctions-11",
+  "type": "topic",
+  "level": "N2",
+  "line": "Which word best starts the last sentence of this notice?／這則公告的最後一句，用哪個詞開頭最恰當？ 書類は金曜日までに提出してください。（　）、提出された書類は返すことができませんので、ご理解ください。 ✔ なお ✘ a) そのくせ  b) それはそうと  c) ところで",
+  "a": "c | ところで grammatical",
+  "b": "bc | それはそうと / ところで as a closing note could pass"
+ },
+ {
+  "key": "topic:n2-q-conjunctions-12",
+  "type": "topic",
+  "level": "N2",
+  "line": "来月、事務所を移転することになりました。（　）、新しい住所をお知らせいたします。 ✔ つきましては ✘ a) あるいは  b) にもかかわらず  c) それはそうと",
+  "a": "c | それはそうと arguable",
+  "b": "c | それはそうと could introduce the address"
+ },
+ {
+  "key": "topic:n1-q-conjunctions-06",
+  "type": "topic",
+  "level": "N1",
+  "line": "祖母の家は古い道具であふれていて、（　）小さな博物館のようだ。 ✔ いわば ✘ a) すなわち  b) かたや  c) 裏を返せば",
+  "a": "a | すなわち arguable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n5-q-ending-particles-05",
+  "type": "topic",
+  "level": "N5",
+  "line": "You and a friend are eating the same dish, and you both like it. Which fits the blank?／你和朋友吃著同一道菜，兩個人都覺得好吃。空格要填哪一個？ この料理、おいしい（　）。 ✔ ね ✘ a) を  b) か  c) ぞ",
+  "a": "bc | か / ぞ grammatical",
+  "b": "c | おいしいぞ is a natural assertion among friends"
+ },
+ {
+  "key": "topic:n5-q-ending-particles-07",
+  "type": "topic",
+  "level": "N5",
+  "line": "Your friend thinks the shop is open today, but you know it is closed on Mondays. Which fits the blank?／朋友以為那家店今天有開，但你知道星期一休息。空格要填哪一個？ 店は月曜日は休みです（　）。 ✔ よ ✘ a) を  b) か  c) ぞ",
+  "a": "c | ですぞ grammatical",
+  "b": "c | 休みですぞ is grammatical"
+ },
+ {
+  "key": "topic:n4-q-ending-particles-11",
+  "type": "topic",
+  "level": "N4",
+  "line": "You are talking with your teacher and wondering aloud whether the exam will be difficult. Which is the most appropriate?／你正在和老師說話，想說出自己擔心考試會不會很難。哪一句最適當？ ✔ 試験は難しいでしょうか。 ✘ a) 試験は難しいぜ。  b) 試験は難しいかな。  c) 試験は難しいぞ。",
+  "a": "b | かな wondering aloud",
+  "b": "b | 難しいかな fits wondering aloud"
+ },
+ {
+  "key": "topic:n4-q-kosoado-07",
+  "type": "topic",
+  "level": "N4",
+  "line": "This is from a short essay. Which word fits the blank?／這是一篇短文的一部分。空格要填哪一個？ 駅の前に新しい図書館ができました。日曜日はいつも（　）で勉強しています。 ✔ そこ ✘ a) あそこ  b) どこ  c) いつ",
+  "a": "a | あそこ fits",
+  "b": "a | あそこ can refer to the library in an essay"
+ },
+ {
+  "key": "topic:n1-q-onomatopoeia-09",
+  "type": "topic",
+  "level": "N1",
+  "line": "祖父は孫が描いた絵を手に取って、虫眼鏡で（　）と眺めました。 ✔ しげしげ ✘ a) ごろごろ  b) ちらちら  c) ずるずる",
+  "a": "b | ちらちら arguable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n4-q-question-words-02",
+  "type": "topic",
+  "level": "N4",
+  "line": "赤と青の（　）を選んでください。 ✔ どちらか ✘ a) どこか  b) だれか  c) いくつか",
+  "a": "c | いくつか fits",
+  "b": "c | 赤と青のいくつかを選んでください is fine"
  }
 ]

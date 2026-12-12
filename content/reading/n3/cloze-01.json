@@ -69,11 +69,11 @@
     },
     "blanks": [
       {
-        "options": ["だから", "では", "たとえば", "なぜなら"],
+        "options": ["おまけに", "では", "たとえば", "なぜなら"],
         "answer": 1,
         "explain": {
-          "en": "After describing how people plan every detail, the writer raises a question about it: では (well then) leads into a new question based on what came before. だから would present the question as a result of the first paragraph, なぜなら would introduce a reason, and たとえば would introduce an example.",
-          "zhHant": "作者先描述很多人會訂詳細的行程，接著根據前面的內容提出問題，所以用「では」（那麼）。「だから」會變成這個問題是第一段的結果，「なぜなら」是說明理由，「たとえば」是舉例，都不合。"
+          "en": "After describing how people plan every detail, the writer raises a question about it: では (well then) leads into a new question based on what came before. おまけに would add one more point of the same kind, なぜなら would introduce a reason, and たとえば would introduce an example.",
+          "zhHant": "作者先描述很多人會訂詳細的行程，接著根據前面的內容提出問題，所以用「では」（那麼）。「おまけに」是再追加一件同類的事，「なぜなら」是說明理由，「たとえば」是舉例，都不合。"
         }
       },
       {

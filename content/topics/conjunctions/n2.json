@@ -398,12 +398,12 @@
           "id": "n2-q-conjunctions-11",
           "ask": { "en": "Which word best starts the last sentence of this notice?", "zhHant": "這則公告的最後一句，用哪個詞開頭最恰當？" },
           "ja": "{書類|しょるい}は{金曜日|きんようび}までに{提出|ていしゅつ}してください。（　）、{提出|ていしゅつ}された{書類|しょるい}は{返|かえ}すことができませんので、ご{理解|りかい}ください。",
-          "options": ["なお", "そのくせ", "それはそうと", "ところで"],
+          "options": ["なお", "そのくせ", "もしくは", "すると"],
           "answer": 0,
           "translation": { "en": "Please hand in the documents by Friday. Please note that documents cannot be returned once submitted.", "zhHant": "文件請於星期五前繳交。另外，繳交後的文件無法退還，敬請諒解。" },
           "explain": {
-            "en": "A formal notice adds a practical rule with なお. そのくせ means \"and yet\" and criticises someone, and それはそうと and ところで would announce a new topic, which this is not.",
-            "zhHant": "正式公告補充讀者必須遵守的規定時用「なお」。「そのくせ」是『明明…卻』，帶有批評的語氣；「それはそうと」「ところで」表示轉換到新話題，但這裡並不是新話題。"
+            "en": "A formal notice adds a practical rule with なお. そのくせ means \"and yet\" and criticises someone, もしくは offers a choice (\"or\"), and すると introduces what happened next.",
+            "zhHant": "正式公告補充讀者必須遵守的規定時用「なお」。「そのくせ」是『明明…卻』，帶有批評的語氣；「もしくは」是『或者』；「すると」用來帶出接著發生的事。"
           }
         }
       ]
@@ -477,12 +477,12 @@
         {
           "id": "n2-q-conjunctions-12",
           "ja": "{来月|らいげつ}、{事務所|じむしょ}を{移転|いてん}することになりました。（　）、{新|あたら}しい{住所|じゅうしょ}をお{知|し}らせいたします。",
-          "options": ["つきましては", "あるいは", "にもかかわらず", "それはそうと"],
+          "options": ["つきましては", "あるいは", "にもかかわらず", "そのくせ"],
           "answer": 0,
           "translation": { "en": "We will be moving our office next month. Accordingly, we would like to inform you of our new address.", "zhHant": "本公司將於下個月遷移辦公室，特此通知新地址。" },
           "explain": {
-            "en": "In a business letter, つきましては turns the situation (the move) into the announcement that follows from it. あるいは means \"or\", にもかかわらず signals a contrast, and それはそうと changes the topic.",
-            "zhHant": "在商務書信中，「つきましては」把前面的情況（搬遷）轉成由此而來的通知。「あるいは」是『或者』，「にもかかわらず」表示轉折，「それはそうと」則是轉換話題。"
+            "en": "In a business letter, つきましては turns the situation (the move) into the announcement that follows from it. あるいは means \"or\", にもかかわらず signals a contrast, and そのくせ means \"and yet\" and criticises someone.",
+            "zhHant": "在商務書信中，「つきましては」把前面的情況（搬遷）轉成由此而來的通知。「あるいは」是『或者』，「にもかかわらず」表示轉折，「そのくせ」則是『明明…卻』，帶有批評的語氣。"
           }
         },
         {

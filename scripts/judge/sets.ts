@@ -101,6 +101,26 @@ export function authored(): Row[] {
 
 // ---------- words ----------
 
+/**
+ * Function words (ここ, 〜さん, それから …) whose wrong meanings were mostly greetings: clearly wrong, but too easy.
+ * They get plain nouns, verbs and adjectives instead, words of a later N5 lesson in the first lessons.
+ */
+export function plain(): Row[] {
+  const out: Row[] = []
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    for (const v of d.vocab) {
+      const taught = C.taughtWords(C.ctxFor(files, l, 'vocab', v.lesson))
+      const easy = C.meaningCandidates(v, taught, C.rngOf('m' + v.id)).filter((x) => x.tags.includes('greetings') || x.pos.includes('int')).length
+      if (easy < 2 || v.tags.includes('greetings')) continue
+      const pool = [...new Set([...taught, ...files.get('N5')!.vocab.filter((x) => x.lesson <= 15)])]
+      const w = C.plainCandidates(v, pool, C.rngOf('p' + v.id))
+      out.push({ key: `m:${v.id}`, type: 'm', level: l, q: v.word, a: gloss(v, 9), w: w.map((x) => gloss(x, 9)), line: `${v.word}[${[v.reading, ...(v.readings ?? [])].join('/')}] ＝ ${gloss(v)} ✘ ${opts(w.map((x) => `${x.word} ${x.meanings.en[0]}`))}`, data: w.map((x) => x.id) })
+    }
+  }
+  return out
+}
+
 export function words(): Row[] {
   const out: Row[] = []
   for (const l of LEVELS) {
@@ -284,7 +304,7 @@ export function derived(): Row[] {
     }
     for (const v of d.vocab) {
       const z = C.wordCloze(v, C.ctxFor(files, l, 'vocab', v.lesson))
-      if (z) out.push({ key: `cz:${v.id}`, type: 'typed', level: l, q: P(z.sentence), a: v.reading, w: [], line: `${P(z.sentence)} ［${v.meanings.en.slice(0, 2).join('; ')}／${v.meanings.zhHant.slice(0, 2).join('；')}］ ✔ ${v.word}(${[v.reading, ...(v.readings ?? [])].join('/')})`, data: { s: z.sentence, key: z.key } })
+      if (z) out.push({ key: `cz:${v.id}`, type: 'typed', level: l, q: P(z.sentence), a: v.reading, w: [], line: `${P(z.sentence)} ［${v.meanings.en.slice(0, 2).join('; ')}／${v.meanings.zhHant.slice(0, 2).join('；')}］ ✔ ${v.word}(${[v.reading, ...(v.readings ?? [])].join('/')})`, data: { s: z.sentence, en: z.translation.en, zhHant: z.translation.zhHant } })
     }
   }
   return out
@@ -390,6 +410,8 @@ export function allRows(set: string): Row[] {
       return authored()
     case 'words':
       return words()
+    case 'plain':
+      return plain()
     case 'kanji':
       return kanji()
     case 'forms':

@@ -241,12 +241,12 @@
         {
           "id": "n1-q-conjunctions-06",
           "ja": "{祖母|そぼ}の{家|いえ}は{古|ふる}い{道具|どうぐ}であふれていて、（　）{小|ちい}さな{博物館|はくぶつかん}のようだ。",
-          "options": ["いわば", "すなわち", "かたや", "{裏|うら}を{返|かえ}せば"],
+          "options": ["いわば", "もしくは", "かたや", "{裏|うら}を{返|かえ}せば"],
           "answer": 0,
           "translation": { "en": "My grandmother's house is overflowing with old tools; it's a small museum, so to speak.", "zhHant": "祖母家裡堆滿了老舊的器具，可以說就像一座小型博物館。" },
           "explain": {
-            "en": "The house is compared to a museum (〜のようだ), and いわば introduces exactly this kind of image. すなわち needs an exact equivalent, かたや contrasts two people or things, and {裏|うら}を{返|かえ}せば looks at a fact from the opposite side.",
-            "zhHant": "句子把房子比喻成博物館（「〜のようだ」），「いわば」正是帶出這類比喻的詞。「すなわち」需要完全相等的說法，「かたや」把兩個人或事物拿來對比，「{裏|うら}を{返|かえ}せば」則從相反的一面看事實。"
+            "en": "The house is compared to a museum (〜のようだ), and いわば introduces exactly this kind of image. もしくは offers a choice (\"or\"), かたや contrasts two people or things, and {裏|うら}を{返|かえ}せば looks at a fact from the opposite side.",
+            "zhHant": "句子把房子比喻成博物館（「〜のようだ」），「いわば」正是帶出這類比喻的詞。「もしくは」是『或者』，「かたや」把兩個人或事物拿來對比，「{裏|うら}を{返|かえ}せば」則從相反的一面看事實。"
           }
         },
         {

@@ -229,7 +229,7 @@
         "kind": "form",
         "ja": "先週引っ越した（　）なので、まだ近所の店がよくわかりません。",
         "furigana": "{先週|せんしゅう}{引|ひ}っ{越|こ}した（　）なので、まだ{近所|きんじょ}の{店|みせ}がよくわかりません。",
-        "options": ["ほう", "ばかり", "こと", "ため"],
+        "options": ["ほう", "ばかり", "の", "ため"],
         "answer": 1,
         "en": "I only moved last week, so I don't know the local shops well yet.",
         "zhHant": "我上星期才剛搬家，所以對附近的店還不太熟。"

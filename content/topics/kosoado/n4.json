@@ -219,12 +219,12 @@
           "id": "n4-q-kosoado-07",
           "ask": { "en": "This is from a short essay. Which word fits the blank?", "zhHant": "這是一篇短文的一部分。空格要填哪一個？" },
           "ja": "{駅|えき}の{前|まえ}に{新|あたら}しい{図書館|としょかん}ができました。{日曜日|にちようび}はいつも（　）で{勉強|べんきょう}しています。",
-          "options": ["そこ", "あそこ", "どこ", "いつ"],
+          "options": ["そこ", "この", "どこ", "いつ"],
           "answer": 0,
           "translation": { "en": "A new library has opened in front of the station. On Sundays I always study there.", "zhHant": "車站前面蓋了一座新的圖書館，星期天我都在那裡念書。" },
           "explain": {
-            "en": "そこ points back to the library just mentioned. あそこ needs a place the reader can see or already knows, and どこ and いつ are question words.",
-            "zhHant": "「そこ」指前面剛提到的圖書館。「あそこ」需要是讀者看得到或本來就知道的地方，「どこ」和「いつ」是疑問詞。"
+            "en": "そこ points back to the library just mentioned. この must be followed by a noun, and どこ and いつ are question words.",
+            "zhHant": "「そこ」指前面剛提到的圖書館。「この」後面要接名詞，「どこ」和「いつ」是疑問詞。"
           }
         }
       ]

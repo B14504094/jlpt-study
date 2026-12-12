@@ -94,6 +94,17 @@ export function meaningCandidates(item: VocabItem, words: readonly VocabItem[], 
   return pickWords([same.filter((c) => near(item, c) && otherTopic(item, c)), same.filter((c) => otherTopic(item, c)), far.filter((c) => otherTopic(item, c)), far, words.filter((c) => c.id !== item.id && c.word !== item.word && !sharesMeaning(item, c))], 5, rng)
 }
 
+/** 意味 for a function word: everyday nouns, verbs and adjectives, one or two of each. */
+export function plainCandidates(item: VocabItem, words: readonly VocabItem[], rng: Rng): VocabItem[] {
+  const far = words.filter((c) => clean(c) && farFrom(item, c) && otherTopic(item, c) && closedClasses(c).size === 0 && posGroup(c.pos) !== 'other')
+  const of = (g: string) => shuffle(far.filter((c) => posGroup(c.pos) === g), rng)
+  const groups = [...new Set(far.map((c) => posGroup(c.pos)))].map(of)
+  const mixed = [0, 1, 2, 3, 4].flatMap((i) => groups.flatMap((g) => g.slice(i, i + 1)))
+  const out: VocabItem[] = []
+  for (const c of mixed) if (out.length < 5 && !out.some((o) => o.word === c.word || sharesMeaning(o, c))) out.push(c)
+  return out
+}
+
 /** The example sentence of a word with the word left out, when the blank is exactly the word. */
 export function contextSentence(v: VocabItem): string | undefined {
   if (!clean(v) || v.example.target !== v.word || posGroup(v.pos) === 'other') return undefined

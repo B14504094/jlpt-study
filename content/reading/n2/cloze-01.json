@@ -38,11 +38,11 @@
         }
       },
       {
-        "options": ["この", "こう", "ああ", "どう"],
+        "options": ["この", "こう", "その", "どう"],
         "answer": 1,
         "explain": {
-          "en": "What the woman said comes right after, in the next sentence. To point forward to words that are about to be quoted, written Japanese uses こう: こう{言|い}ってくれた. この must be followed by a noun, ああ points to something far from both speaker and listener or known to both, and どう is a question word (\"how?\").",
-          "zhHant": "那位女性說的話接在下一句。要指向接下來才要引用的話，書面語用「こう」：「こう{言|い}ってくれた」。「この」後面要接名詞；「ああ」指離說話者和聽話者都遠、或雙方都知道的事；「どう」是疑問詞『怎麼樣』。"
+          "en": "What the woman said comes right after, in the next sentence. To point forward to words that are about to be quoted, written Japanese uses こう: こう{言|い}ってくれた. この and その must be followed by a noun, and どう is a question word (\"how?\").",
+          "zhHant": "那位女性說的話接在下一句。要指向接下來才要引用的話，書面語用「こう」：「こう{言|い}ってくれた」。「この」和「その」後面要接名詞；「どう」是疑問詞『怎麼樣』。"
         }
       },
       {

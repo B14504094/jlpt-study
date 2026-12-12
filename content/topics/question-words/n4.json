@@ -57,12 +57,12 @@
         {
           "id": "n4-q-question-words-02",
           "ja": "{赤|あか}と{青|あお}の（　）を{選|えら}んでください。",
-          "options": ["どちらか", "どこか", "だれか", "いくつか"],
+          "options": ["どちらか", "どこか", "だれか", "いつか"],
           "answer": 0,
           "translation": { "en": "Please choose either red or blue.", "zhHant": "請在紅色和藍色中選一個。" },
           "explain": {
-            "en": "There are two choices, so どちらか \"one of the two\". どこか means \"somewhere\", だれか means \"someone\", and いくつか (several) makes no sense with only two colours.",
-            "zhHant": "選項只有兩個，所以用「どちらか」（兩個中的一個）。「どこか」是『某處』，「だれか」是『某人』，「いくつか」（幾個）在只有兩種顏色時說不通。"
+            "en": "There are two choices, so どちらか \"one of the two\". どこか means \"somewhere\", だれか means \"someone\", and いつか means \"some day\".",
+            "zhHant": "選項只有兩個，所以用「どちらか」（兩個中的一個）。「どこか」是『某處』，「だれか」是『某人』，「いつか」是『總有一天』。"
           }
         }
       ]
