@@ -3,6 +3,8 @@ import { useNavigate } from 'react-router'
 import { useT, type Key } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { secondsLeft } from '../lib/clock.ts'
+import { chosenText, reportable } from '../lib/reports.ts'
+import { ReportButton } from './report.tsx'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
 import type { VocabItem } from '../data/schema.ts'
 import { indexesOf, type TestAnswer, type TestQuestion } from '../lib/testAnswers.ts'
@@ -184,6 +186,7 @@ export function Test<A extends TestAnswer = number | null>({ questions, minutes,
       ) : (
         <WriteView q={q} revealed={false} onDone={(slips) => select(String(slips))} />
       )}
+      <ReportButton key={`report-${q.qid}`} question={reportable(q)} chosen={chosenText(q, saved_)} />
     </div>
   )
   const prevNext = (

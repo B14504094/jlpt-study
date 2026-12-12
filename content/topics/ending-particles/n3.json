@@ -336,13 +336,13 @@
           "ask": { "en": "A woman is talking to herself just before an important presentation. Which is natural?", "zhHant": "一位女性在重要的發表前自言自語。哪一句自然？" },
           "options": [
             "よし、{頑張|がんば}るぞ。",
-            "よし、{頑張|がんば}るぜ。",
+            "よし、{頑張|がんば}るだね。",
             "よし、{頑張|がんば}るっけ。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Said to yourself, ぞ psyches you up, and women use it this way too. ぜ is a rough masculine ending aimed at a listener, and っけ is for checking something you have forgotten, which makes no sense here.",
-            "zhHant": "自言自語時，「ぞ」是替自己打氣，女性也會這樣用。「ぜ」是對著聽話者說的粗獷男性用語；「っけ」用來確認忘記的事，在這裡說不通。"
+            "en": "Said to yourself, ぞ psyches you up, and women use it this way too. だね cannot follow a verb, and っけ is for checking something you have forgotten, which makes no sense here.",
+            "zhHant": "自言自語時，「ぞ」是替自己打氣，女性也會這樣用。「だね」不能直接接在動詞後面；「っけ」用來確認忘記的事，在這裡說不通。"
           }
         },
         {

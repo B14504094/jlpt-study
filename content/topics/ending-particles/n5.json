@@ -126,12 +126,12 @@
           "id": "n5-q-ending-particles-04",
           "ask": { "en": "Your neighbour says this to you. Choose the natural reply.", "zhHant": "鄰居這樣跟你說。選出自然的回答。" },
           "ja": "{今日|きょう}は{寒|さむ}いですね。",
-          "options": ["ええ、{寒|さむ}いですね。", "ええ、{寒|さむ}いですよ。", "ええ、{寒|さむ}いですか。"],
+          "options": ["ええ、{寒|さむ}いですね。", "ええ、{寒|さむ}いでした。", "ええ、{寒|さむ}いですか。"],
           "answer": 0,
           "translation": { "en": "It's cold today, isn't it?", "zhHant": "今天好冷喔。" },
           "explain": {
-            "en": "You both feel the cold, so you agree with ね. よ would sound as if you were telling them something they did not know, and か turns your reply into a question.",
-            "zhHant": "兩個人都覺得冷，所以用「ね」表示同感。用「よ」聽起來像在告訴對方他不知道的事，用「か」則把回答變成了問句。"
+            "en": "You both feel the cold, so you agree with ね. {寒|さむ}いでした is not a correct form, and か turns your reply into a question.",
+            "zhHant": "兩個人都覺得冷，所以用「ね」表示同感。「{寒|さむ}いでした」不是正確的形式，用「か」則把回答變成了問句。"
           }
         },
         {
@@ -141,12 +141,12 @@
             "zhHant": "你和朋友吃著同一道菜，兩個人都覺得好吃。空格要填哪一個？"
           },
           "ja": "この{料理|りょうり}、おいしい（　）。",
-          "options": ["ね", "よ", "か", "ぞ"],
+          "options": ["ね", "を", "か", "ぞ"],
           "answer": 0,
           "translation": { "en": "This is good, isn't it?", "zhHant": "這道菜真好吃耶。" },
           "explain": {
-            "en": "You are sharing a feeling your friend has too, so ね. おいしいよ is for telling someone who has not tried it yet, おいしいか is a blunt question, and ぞ is a rough ending.",
-            "zhHant": "你是在分享朋友也有的感受，所以用「ね」。「おいしいよ」是告訴還沒吃過的人；「おいしいか」是很直接的問句；「ぞ」則是粗獷的語尾。"
+            "en": "You are sharing a feeling your friend has too, so ね. を marks an object and cannot end a sentence, おいしいか is a blunt question, and ぞ is a rough ending.",
+            "zhHant": "你是在分享朋友也有的感受，所以用「ね」。「を」表示受詞，不能放在句尾；「おいしいか」是很直接的問句；「ぞ」則是粗獷的語尾。"
           }
         }
       ]
@@ -195,12 +195,12 @@
           "id": "n5-q-ending-particles-06",
           "ask": { "en": "A stranger asks you this. Choose the natural reply.", "zhHant": "有個陌生人這樣問你。選出自然的回答。" },
           "ja": "すみません、{今|いま}{何時|なんじ}ですか。",
-          "options": ["10{時|じ}ですよ。", "10{時|じ}ですね。", "10{時|じ}ですか。"],
+          "options": ["10{時|じ}ですよ。", "ええ、そうです。", "10{時|じ}ですか。"],
           "answer": 0,
           "translation": { "en": "Excuse me, what time is it now?", "zhHant": "不好意思，現在幾點？" },
           "explain": {
-            "en": "The other person does not know the time, so you are giving new information: よ (or simply 10{時|じ}です). ね would sound as if they already knew, and か asks a question back.",
-            "zhHant": "對方不知道時間，你是在提供新資訊，所以用「よ」（只說「10{時|じ}です」也可以）。用「ね」好像對方本來就知道，用「か」則變成反問。"
+            "en": "The other person does not know the time, so you are giving new information: よ (or simply 10{時|じ}です). ええ、そうです answers a yes-or-no question, and か asks a question back.",
+            "zhHant": "對方不知道時間，你是在提供新資訊，所以用「よ」（只說「10{時|じ}です」也可以）。「ええ、そうです」是回答是非問句，用「か」則變成反問。"
           }
         },
         {
@@ -210,12 +210,12 @@
             "zhHant": "朋友以為那家店今天有開，但你知道星期一休息。空格要填哪一個？"
           },
           "ja": "{店|みせ}は{月曜日|げつようび}は{休|やす}みです（　）。",
-          "options": ["よ", "ね", "か", "ぞ"],
+          "options": ["よ", "を", "か", "ぞ"],
           "answer": 0,
           "translation": { "en": "The shop is closed on Mondays, you know.", "zhHant": "那家店星期一休息喔。" },
           "explain": {
-            "en": "You are telling your friend something they do not know, so よ. ね would treat it as something you both already know, and か would make it a question.",
-            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「ね」是把它當成雙方都知道的事，「か」則會變成問句。"
+            "en": "You are telling your friend something they do not know, so よ. を marks an object and cannot end a sentence, and か would make it a question.",
+            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「を」表示受詞，不能放在句尾，「か」則會變成問句。"
           }
         },
         {

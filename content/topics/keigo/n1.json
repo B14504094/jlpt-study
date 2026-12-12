@@ -217,14 +217,14 @@
           "ask": { "en": "Which sentence is correct keigo?", "zhHant": "哪一句是正確的敬語？" },
           "options": [
             "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えになりますか。",
-            "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えになられますか。",
+            "{社長|しゃちょう}は{何時|なんじ}ごろお{見|み}えしますか。",
             "{明日|あした}、{私|わたし}が{御社|おんしゃ}へお{見|み}えになります。",
             "{社長|しゃちょう}はもうご{自宅|じたく}へお{見|み}えになりました。"
           ],
           "answer": 0,
           "explain": {
-            "en": "お{見|み}えになる is the accepted respectful \"come\". Adding られる piles on one layer too many, using it for your own visit raises yourself, and it can only mean \"come\": for someone who has gone home, say お{帰|かえ}りになりました.",
-            "zhHant": "「お{見|み}えになる」是被接受的『來』的尊敬語。再加「られる」就多了一層；用在自己的拜訪上是抬高自己；而且它只能表示『來』：對已經回家的人要說「お{帰|かえ}りになりました」。"
+            "en": "お{見|み}えになる is the accepted respectful \"come\". There is no form お{見|み}えする, using お{見|み}えになる for your own visit raises yourself, and it can only mean \"come\": for someone who has gone home, say お{帰|かえ}りになりました.",
+            "zhHant": "「お{見|み}えになる」是被接受的『來』的尊敬語。沒有「お{見|み}えする」這種形式；用在自己的拜訪上是抬高自己；而且它只能表示『來』：對已經回家的人要說「お{帰|かえ}りになりました」。"
           }
         },
         {
@@ -491,13 +491,13 @@
           "options": [
             "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
             "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}いなさいます。",
-            "ご{昇進|しょうしん}と{拝聴|はいちょう}し、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
+            "ご{昇進|しょうしん}とご{覧|らん}になり、{心|こころ}よりお{祝|いわ}い{申|もう}し{上|あ}げます。",
             "ご{昇進|しょうしん}の{由|よし}、{心|こころ}よりお{祝|いわ}いになります。"
           ],
           "answer": 0,
           "explain": {
-            "en": "〜の{由|よし} is the written \"I hear that\", and your congratulating is humble: お{祝|いわ}い{申|もう}し{上|あ}げます. なさる and お〜になる raise your own action, and {拝聴|はいちょう} means listening to someone speak, such as a lecture, not hearing a piece of news.",
-            "zhHant": "「〜の{由|よし}」是書面語的『聽說』，自己的祝賀要用謙讓語：「お{祝|いわ}い{申|もう}し{上|あ}げます」。「なさる」和「お〜になる」把自己的動作抬高了；「{拝聴|はいちょう}」是聆聽別人說話（例如演講），不是得知消息。"
+            "en": "〜の{由|よし} is the written \"I hear that\", and your congratulating is humble: お{祝|いわ}い{申|もう}し{上|あ}げます. なさる, お〜になる and ご{覧|らん}になる are respectful, so they raise your own action.",
+            "zhHant": "「〜の{由|よし}」是書面語的『聽說』，自己的祝賀要用謙讓語：「お{祝|いわ}い{申|もう}し{上|あ}げます」。「なさる」「お〜になる」「ご{覧|らん}になる」都是尊敬語，會把自己的動作抬高。"
           }
         },
         {

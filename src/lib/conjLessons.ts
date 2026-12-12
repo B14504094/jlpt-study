@@ -10,7 +10,7 @@ import { isVerbGroup, looksIchidan, type ConjForm, type Conjugated, type Written
 import {
   GROUP_KEY,
   conjGroupQuestion,
-  conjId,
+  conjId, conjKey,
   conjMcQuestion,
   conjTypeQuestion,
   drillAnswer,
@@ -175,6 +175,7 @@ export function lessonTypeQuestion(w: LessonWord, t: LessonTarget): TypeQuestion
   return {
     kind: 'type',
     qid: qid('lesson-type'),
+    key: conjKey(w.c, 'masu', t.ending),
     itemIds: [conjId(w.v.id, 'masu')],
     word: furi(w.c),
     reading: answer.reading,
@@ -186,6 +187,27 @@ export function lessonTypeQuestion(w: LessonWord, t: LessonTarget): TypeQuestion
   }
 }
 
+/** The word's other polite forms (行きます, 行きません … for 行きました). */
+const otherEndings = (c: Conjugable, t: LessonTarget): Conjugated[] =>
+  [{ form: 'masu' } as LessonTarget, ...POLITE_ENDINGS.map((ending): LessonTarget => ({ form: 'masu', ending }))]
+    .filter((o) => o.ending !== t.ending)
+    .map((o) => targetAnswer(c, o))
+    .filter((x): x is Conjugated => !!x)
+
+/** Every wrong choice a question on a polite ending can have, for the judges. */
+export function endingWrongs(c: Conjugable, ending: PoliteEnding): Written[] {
+  const t: LessonTarget = { form: 'masu', ending }
+  const answer = targetAnswer(c, t)
+  if (!answer) return []
+  const right = show(c, answer)
+  const out: Written[] = []
+  for (const x of [...targetMistakes(c, t, answer), ...otherEndings(c, t)]) {
+    const s = show(c, x)
+    if (!same(s, right) && !out.some((o) => same(o, s))) out.push({ word: s.word, reading: s.reading })
+  }
+  return out
+}
+
 /** Choose the form among four (the ます-form lesson also offers the word's other polite endings). */
 export function lessonChoiceQuestion(w: LessonWord, t: LessonTarget, allowed: ReadonlySet<ConjForm>, rng: Rng): McQuestion | undefined {
   if (t.form === GROUP_KEY) return conjGroupQuestion(w.v, w.c)
@@ -193,10 +215,7 @@ export function lessonChoiceQuestion(w: LessonWord, t: LessonTarget, allowed: Re
   const answer = targetAnswer(w.c, t)
   if (!answer) return undefined
   const right = show(w.c, answer)
-  const others = [{ form: 'masu' } as LessonTarget, ...POLITE_ENDINGS.map((ending): LessonTarget => ({ form: 'masu', ending }))]
-    .filter((o) => o.ending !== t.ending)
-    .map((o) => targetAnswer(w.c, o))
-    .filter((x): x is Conjugated => !!x)
+  const others = otherEndings(w.c, t)
   const wrong: Written[] = []
   for (const cand of [...shuffle(targetMistakes(w.c, t, answer), rng).slice(0, 2), ...shuffle(others, rng)]) {
     const s = show(w.c, cand)
@@ -207,6 +226,7 @@ export function lessonChoiceQuestion(w: LessonWord, t: LessonTarget, allowed: Re
   return {
     kind: 'mc',
     qid: qid('lesson-choice'),
+    key: conjKey(w.c, 'masu', t.ending),
     variant: 'conj',
     itemIds: [conjId(w.v.id, 'masu')],
     form: 'masu',
@@ -246,6 +266,7 @@ export function lessonSpotQuestion(pool: readonly LessonWord[], t: LessonTarget,
     return {
       kind: 'mc',
       qid: qid('lesson-spot'),
+      key: conjKey(bad.c, t.form as ConjForm, t.ending),
       variant: 'conjSpot',
       itemIds: [conjId(bad.v.id, t.ending ? 'masu' : (t.form as ConjForm))],
       form: t.form as ConjForm,
@@ -300,6 +321,7 @@ export function lessonOddQuestion(pool: readonly LessonWord[], rng: Rng, ref: Co
   return {
     kind: 'mc',
     qid: qid('lesson-odd'),
+    key: `group:${groupOf(odd)}:${odd.c.word}`,
     variant: 'conjOdd',
     // Knowing an adjective's type is knowing its negative (きれいじゃない, not きれくない).
     itemIds: [conjId(odd.v.id, adj ? 'negative' : GROUP_KEY)],

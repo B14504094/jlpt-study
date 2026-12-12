@@ -37,11 +37,11 @@
         }
       },
       {
-        "options": ["うちに", "たびに", "とたんに", "{最中|さいちゅう}に"],
+        "options": ["くせに", "たびに", "とたんに", "{最中|さいちゅう}に"],
         "answer": 1,
         "explain": {
-          "en": "たびに means \"every time\": {失敗|しっぱい}するたびにメモを{残|のこ}し (each time she failed, she left a note), which matches the notes on every page. うちに describes a change that happens while something goes on, not something done each time; とたんに needs the た-form ({失敗|しっぱい}したとたんに) and means \"the moment\"; and {最中|さいちゅう}に follows a noun + の or 〜ている and means \"right in the middle of\".",
-          "zhHant": "「たびに」是『每次』的意思：「{失敗|しっぱい}するたびにメモを{残|のこ}し」（每次失敗都留下筆記），和每一頁都有筆記的內容相符。「うちに」表示在某段時間裡發生了變化，不是每次都做的事；「とたんに」要接「た」形（「{失敗|しっぱい}したとたんに」），意思是『一…就』；「{最中|さいちゅう}に」要接名詞＋「の」或「〜ている」，意思是『正在…的時候』。"
+          "en": "たびに means \"every time\": {失敗|しっぱい}するたびにメモを{残|のこ}し (each time she failed, she left a note), which matches the notes on every page. くせに means \"even though\" and blames someone; とたんに needs the た-form ({失敗|しっぱい}したとたんに) and means \"the moment\"; and {最中|さいちゅう}に follows a noun + の or 〜ている and means \"right in the middle of\".",
+          "zhHant": "「たびに」是『每次』的意思：「{失敗|しっぱい}するたびにメモを{残|のこ}し」（每次失敗都留下筆記），和每一頁都有筆記的內容相符。「くせに」是『明明…卻』，帶有責備的語氣；「とたんに」要接「た」形（「{失敗|しっぱい}したとたんに」），意思是『一…就』；「{最中|さいちゅう}に」要接名詞＋「の」或「〜ている」，意思是『正在…的時候』。"
         }
       },
       {
@@ -69,11 +69,11 @@
     },
     "blanks": [
       {
-        "options": ["だから", "では", "たとえば", "つまり"],
+        "options": ["だから", "では", "たとえば", "なぜなら"],
         "answer": 1,
         "explain": {
-          "en": "After describing how people plan every detail, the writer raises a question about it: では (well then) leads into a new question based on what came before. だから would present the question as a result of the first paragraph, つまり would restate the first paragraph in other words, and たとえば would introduce an example.",
-          "zhHant": "作者先描述很多人會訂詳細的行程，接著根據前面的內容提出問題，所以用「では」（那麼）。「だから」會變成這個問題是第一段的結果，「つまり」是把第一段換句話說，「たとえば」是舉例，都不合。"
+          "en": "After describing how people plan every detail, the writer raises a question about it: では (well then) leads into a new question based on what came before. だから would present the question as a result of the first paragraph, なぜなら would introduce a reason, and たとえば would introduce an example.",
+          "zhHant": "作者先描述很多人會訂詳細的行程，接著根據前面的內容提出問題，所以用「では」（那麼）。「だから」會變成這個問題是第一段的結果，「なぜなら」是說明理由，「たとえば」是舉例，都不合。"
         }
       },
       {

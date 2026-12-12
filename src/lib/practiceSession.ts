@@ -4,16 +4,14 @@
  * never), then the session is ordered so no kind comes more than twice in a row.
  */
 import type { GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
-import { contextQuestion, homophoneKanji, kanjiCounts, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
+import { contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
   buildQuestion,
   dictationSentenceQuestion,
   dictationWordQuestion,
-  hearables,
   isNumberId,
   minimalPairQuestion,
-  minimalPairs,
   numberQuestion,
   NUMBER_KINDS,
   oddQuestion,
@@ -21,15 +19,11 @@ import {
   replyQuestion,
   spotQuestion,
   synonymQuestion,
-  taughtPoints,
   taughtWords,
-  transformQuestion,
+  rewriteQuestion,
   typedClozeQuestion,
-  baseOfChoices,
   vocabClozeQuestion,
-  type BankSentence,
   type CtxLevel,
-  type Hearable,
   type StepCtx,
 } from './practiceGen.ts'
 import { mixTypes, pickType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
@@ -52,13 +46,11 @@ import { kanjiWriteQuestion, partsQuestion, pickGame, vocabMemoryQuestion, type 
 
 // ---------- what a step has taught ----------
 
-/** The material of one step, worked out once: taught words, sentences, verbs and minimal pairs. */
+/** The material of one step, worked out once: taught words and verbs. */
 export interface GenEnv {
   ctx: StepCtx
   words: VocabItem[]
-  bank: BankSentence[]
   verbs: { v: VocabItem; c: Conjugable }[]
-  pairs: () => [Hearable, Hearable][]
 }
 
 const envCache = new WeakMap<CtxLevel, Map<string, GenEnv>>()
@@ -70,16 +62,13 @@ export function genEnv(ctx: StepCtx): GenEnv {
   const hit = byPos.get(key)
   if (hit) return hit
   const words = taughtWords(ctx)
-  let pairs: [Hearable, Hearable][] | undefined
   const env: GenEnv = {
     ctx,
     words,
-    bank: taughtPoints(ctx).flatMap(pointSentences),
     verbs: words.flatMap((v) => {
       const c = drillable(v, 'verb')
       return c ? [{ v, c }] : []
     }),
-    pairs: () => (pairs ??= minimalPairs(hearables(ctx))),
   }
   byPos.set(key, env)
   return env
@@ -99,24 +88,16 @@ const firstOf = <T, R>(xs: readonly T[], rng: Rng, make: (x: T) => R | undefined
 export const VOCAB_KINDS = ['meaning', 'listen', 'typedReading', 'flash', 'dictation', 'odd', 'synonym', 'kanjiReading', 'kanjiWriting', 'context', 'minimalPair', 'typedCloze'] as const
 export type VocabKind = (typeof VOCAB_KINDS)[number]
 
-/** The kanji of a set of words and the kana readings several of them share (for 表記 questions), worked out once per set. */
-const writingPools = new WeakMap<readonly VocabItem[], { kanji: string[]; homophones: Map<string, string[]> }>()
-function writingPool(pool: readonly VocabItem[]) {
-  let p = writingPools.get(pool)
-  if (!p) writingPools.set(pool, (p = { kanji: [...kanjiCounts(pool).keys()], homophones: homophoneKanji(pool) }))
-  return p
-}
-
 /** The exam generators name a question after its word: a session asking about a word twice needs two names. */
 const fresh = <Q extends { qid: string }>(q: Q | undefined): Q | undefined => q && { ...q, qid: qid(q.qid) }
 
 /** A question of one kind about a word, or undefined when the word or the step does not allow it. */
-export function vocabQuestionOf(kind: VocabKind, item: VocabItem, pool: readonly VocabItem[], env: GenEnv | undefined, rng: Rng): Question | undefined {
+export function vocabQuestionOf(kind: VocabKind, item: VocabItem, rng: Rng): Question | undefined {
   switch (kind) {
     case 'meaning':
-      return vocabMeaningQuestion(item, pool, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
+      return vocabMeaningQuestion(item, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
     case 'listen':
-      return vocabListenQuestion(item, pool, rng)
+      return vocabListenQuestion(item, rng)
     case 'typedReading':
       return canTypeReading(item) ? vocabTypeQuestion(item) : undefined
     case 'flash':
@@ -124,27 +105,20 @@ export function vocabQuestionOf(kind: VocabKind, item: VocabItem, pool: readonly
     case 'dictation':
       return dictationWordQuestion(item)
     case 'odd':
-      return env && oddQuestion(item, env.words, rng)
+      return oddQuestion(item, rng)
     case 'synonym':
-      return env && synonymQuestion(item, env.words, rng)
-    // The exam's word questions, on the word's example sentence: 漢字読み, 表記, 文脈規定 (wrong choices from
-    // the words taught so far).
+      return synonymQuestion(item, rng)
+    // The exam's word questions, on the word's example sentence: 漢字読み, 表記, 文脈規定.
     case 'kanjiReading':
-      return fresh(kanjiReadingQuestion(item, env?.words ?? pool, rng))
-    case 'kanjiWriting': {
-      const w = writingPool(env?.words ?? pool)
-      return fresh(kanjiWritingQuestion(item, w.kanji, w.homophones, rng))
-    }
+      return fresh(kanjiReadingQuestion(item, rng))
+    case 'kanjiWriting':
+      return fresh(kanjiWritingQuestion(item, rng))
     case 'context':
-      return fresh(contextQuestion(item, env?.words ?? pool, rng))
-    case 'minimalPair': {
-      if (!env) return undefined
-      const mine = env.pairs().filter(([a, b]) => a.itemId === item.id || b.itemId === item.id)
-      const pair = pick(mine, rng)
-      return pair && minimalPairQuestion(pair, rng, pair[0].itemId === item.id ? 0 : 1)
-    }
+      return fresh(contextQuestion(item, rng))
+    case 'minimalPair':
+      return minimalPairQuestion(item, rng)
     case 'typedCloze':
-      return env && vocabClozeQuestion(item, env.bank, rng)
+      return vocabClozeQuestion(item)
   }
 }
 
@@ -152,26 +126,24 @@ export const GRAMMAR_KINDS = ['fill', 'order', 'pattern', 'build', 'spot', 'type
 export type GrammarKind = (typeof GRAMMAR_KINDS)[number]
 
 /** A question of one kind about a grammar point, from the point's own exercises. */
-export function grammarQuestionOf(kind: GrammarKind, p: GrammarPoint, pool: readonly GrammarPoint[], env: GenEnv | undefined, rng: Rng): Question | undefined {
+export function grammarQuestionOf(kind: GrammarKind, p: GrammarPoint, env: GenEnv | undefined, rng: Rng): Question | undefined {
   switch (kind) {
     case 'fill': {
       const f = pick(p.fill, rng)
       return f && grammarFillQuestion(p, f, rng)
     }
-    case 'order': {
-      const o = pick(p.order, rng)
-      return o && grammarOrderQuestion(p, o, rng)
-    }
+    case 'order':
+      return firstOf(p.order, rng, (o) => grammarOrderQuestion(p, o, rng))
     case 'pattern':
-      return pool.length >= 4 ? grammarPatternQuestion(p, pool, rng) : undefined
+      return grammarPatternQuestion(p, rng)
     case 'build':
       return firstOf(p.order, rng, (o) => buildQuestion(p, o, rng))
     case 'spot':
       return firstOf(p.fill, rng, (f) => spotQuestion(p, f, rng))
     case 'typedCloze':
-      return firstOf(p.fill, rng, (f) => typedClozeQuestion(p, f, env && baseOfChoices(f, env.words)))
+      return firstOf(p.fill, rng, (f) => typedClozeQuestion(p, f))
     case 'transform':
-      return env && firstOf(pointSentences(p), rng, (s) => transformQuestion(s, env.ctx, env.verbs, rng))
+      return env && rewriteQuestion(p, env.ctx, env.verbs, rng)
     case 'dictation':
       return firstOf(pointSentences(p), rng, dictationSentenceQuestion)
   }
@@ -219,12 +191,11 @@ export interface PracticeOptions {
 }
 
 /** A vocabulary lesson's practice: every kind of word question, mixed, then a matching round. */
-export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
+export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
   const size = Math.min(15, Math.max(10, opts.size ?? 13))
   const known = opts.known ?? new Set<string>()
   const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
-  const env = opts.ctx && genEnv(opts.ctx)
   // The session ends with a game: the matching game or memory pairs.
   const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
   const end = game === 'memory' ? vocabMemoryQuestion(lesson, rng) : game === 'match' ? matchQuestion(lesson, rng) : undefined
@@ -234,7 +205,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly 
     wantMatch ? size - 1 : size,
     (i) => {
       const item = order[i % order.length]
-      return { kinds: VOCAB_KINDS, make: (k) => vocabQuestionOf(k as VocabKind, item, pool, env, rng) }
+      return { kinds: VOCAB_KINDS, make: (k) => vocabQuestionOf(k as VocabKind, item, rng) }
     },
     opts.prefs,
     used,
@@ -243,12 +214,15 @@ export function buildVocabPractice(lesson: readonly VocabItem[], pool: readonly 
   // Never short: a meaning question for each slot no kind could fill (unless meaning questions are off: only the
   // exam's types were chosen, and the session is shorter).
   if (typeAllowed('meaning', opts.prefs))
-    for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) qs.push(vocabMeaningQuestion(order[i % order.length], pool, 'ja2m', rng))
+    for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) {
+      const item = order[i % order.length]
+      qs.push(vocabMeaningQuestion(item, 'ja2m', rng) ?? flashQuestion(item.id))
+    }
   return [...mixTypes(qs, rng), ...(end ? [end] : [])]
 }
 
 /** A grammar lesson's practice: a blank for every point first, then every kind of sentence question, mixed. */
-export function buildGrammarPractice(lesson: readonly GrammarPoint[], pool: readonly GrammarPoint[], opts: PracticeOptions, rng: Rng): Question[] {
+export function buildGrammarPractice(lesson: readonly GrammarPoint[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
   const size = Math.min(15, Math.max(10, opts.size ?? 12))
   const env = opts.ctx && genEnv(opts.ctx)
@@ -271,7 +245,7 @@ export function buildGrammarPractice(lesson: readonly GrammarPoint[], pool: read
         return {
           kinds,
           make: (k) => {
-            const q = grammarQuestionOf(k as GrammarKind, p, pool, env, rng)
+            const q = grammarQuestionOf(k as GrammarKind, p, env, rng)
             // The same sentence in the same kind twice is a repeat, not practice.
             const sig = q && `${k}|${JSON.stringify(q.kind === 'type' ? q.sentence ?? q.word : q.kind === 'build' ? [...q.tiles].sort() : q.kind === 'spot' ? q.fix + q.parts.join('') : q.kind === 'mc' ? q.prompt : q.kind === 'order' ? q.pieces : q.qid)}`
             if (!q || !sig || seen.has(sig)) return undefined
@@ -319,18 +293,16 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
       if (id === undefined) return undefined
       const v = lookup.vocab.get(id)
       if (v) {
-        const ctx = opts.ctxOf?.(id)
-        const env = ctx && genEnv(ctx)
         // Flashcards and matching are not tests: a mistake is re-tested actively.
         const kinds = VOCAB_KINDS.filter((k) => k !== 'flash')
-        return { kinds, make: (k) => vocabQuestionOf(k as VocabKind, v, lookup.vocabPool(v), env, rng) }
+        return { kinds, make: (k) => vocabQuestionOf(k as VocabKind, v, rng) }
       }
       const p = lookup.grammar.get(id)
       if (p) {
         const ctx = opts.ctxOf?.(id)
         const env = ctx && genEnv(ctx)
         const kinds = GRAMMAR_KINDS.filter((k) => k !== 'pattern' && k !== 'transform')
-        return { kinds, make: (k) => grammarQuestionOf(k as GrammarKind, p, [], env, rng) }
+        return { kinds, make: (k) => grammarQuestionOf(k as GrammarKind, p, env, rng) }
       }
       if (isNumberId(id)) {
         const kind = id.slice(4) as NumberKind
@@ -345,7 +317,7 @@ export function buildMistakesPractice(ids: readonly string[], lookup: ItemLookup
           kinds: ['kanji', 'parts', 'write'],
           make: (kind) =>
             kind === 'parts'
-              ? opts.parts && partsQuestion(k, opts.parts, kanji.taught, rng)
+              ? opts.parts && partsQuestion(k, opts.parts, rng)
               : kind === 'write'
                 ? opts.strokes && kanjiWriteQuestion(k, opts.strokes)
                 : lookup.other?.(id, rng),

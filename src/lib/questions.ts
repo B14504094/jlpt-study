@@ -2,10 +2,12 @@
  * Question generators for practice sessions. Pure functions: all randomness
  * comes from the `rng` argument.
  */
-import type { GrammarFill, GrammarOrder, GrammarPoint, Localized, Pos, VocabItem } from '../data/schema.ts'
+import type { GrammarFill, GrammarOrder, GrammarPoint, Pos, VocabItem } from '../data/schema.ts'
 import { conjQuestionForId, isConjItem } from './conjDrill.ts'
 import { NEVER_PAIRS } from './confusable.ts'
 import { hasKanji, wordFurigana } from './furigana.ts'
+import { meaningText } from './meaning.ts'
+import { MIN_WRONG, type WordOption } from './checked.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
 import {
   ja,
@@ -19,13 +21,7 @@ import {
   type TypeQuestion,
 } from './types.ts'
 
-export function meaningText(v: VocabItem): Localized {
-  // A Chinese gloss that is just the Japanese word again (午後: 下午；午後) gives the answer away in a
-  // meaning-to-word question and teaches nothing: leave it out when another gloss remains.
-  const own = new Set([v.word, v.reading, ...(v.alt ?? [])])
-  const zh = v.meanings.zhHant.filter((m) => !own.has(m))
-  return { en: v.meanings.en.join('; '), zhHant: (zh.length > 0 ? zh : v.meanings.zhHant).join('；') }
-}
+export { meaningText } from './meaning.ts'
 
 export function wordTxt(v: VocabItem): Txt {
   return ja(wordFurigana(v.word, v.reading))
@@ -96,55 +92,6 @@ export function fineClass(pos: readonly Pos[]): string {
   return group
 }
 
-/**
- * Wrong choices for a vocabulary question: same level pool, same part-of-speech
- * group, never a synonym or homograph of the answer. With `sameClass` (blanks in a sentence) the
- * options also share the finer word class and are never affixes (〜滴).
- */
-export function pickDistractors(
-  item: VocabItem,
-  pool: readonly VocabItem[],
-  n: number,
-  rng: Rng,
-  opts: { differentTopic?: boolean; sameClass?: boolean } = {},
-): VocabItem[] {
-  const group = posGroup(item.pos)
-  const base = pool.filter(
-    (c) =>
-      c.id !== item.id &&
-      c.word !== item.word &&
-      c.reading !== item.reading &&
-      (!opts.sameClass || item.word.includes('〜') || !c.word.includes('〜')),
-  )
-  const usable = base.filter((c) => !sharesMeaning(c, item))
-  const sameGroup = usable.filter((c) => posGroup(c.pos) === group)
-  const otherTopic = (c: VocabItem) => !c.tags.some((t) => item.tags.includes(t))
-  const tiers: VocabItem[][] = []
-  if (opts.sameClass) {
-    const cls = fineClass(item.pos)
-    const sameFine = sameGroup.filter((c) => fineClass(c.pos) === cls)
-    if (opts.differentTopic) tiers.push(sameFine.filter(otherTopic))
-    tiers.push(sameFine)
-  }
-  if (opts.differentTopic) tiers.push(sameGroup.filter(otherTopic))
-  tiers.push(sameGroup, usable)
-  const out: VocabItem[] = []
-  const fill = (tier: readonly VocabItem[], clash: (a: VocabItem, b: VocabItem) => boolean) => {
-    for (const c of shuffle(tier, rng)) {
-      if (out.length >= n) break
-      if (!out.includes(c) && !out.some((o) => clash(o, c) || o.word === c.word)) out.push(c)
-    }
-  }
-  for (const tier of tiers) {
-    fill(tier, sharesMeaning)
-    if (out.length >= n) break
-  }
-  // A small pool: better a pair with one shared gloss word than a question with fewer options.
-  if (out.length < n) fill(base.filter((c) => !sharesExactGloss(c, item) && posGroup(c.pos) === group), sharesExactGloss)
-  if (out.length < n) fill(base.filter((c) => !sharesExactGloss(c, item)), sharesExactGloss)
-  return out
-}
-
 /** Put the answer among the distractors at a random position. */
 export function arrange<T>(answer: T, distractors: T[], rng: Rng): { options: T[]; answer: number } {
   const options = shuffle([answer, ...distractors], rng)
@@ -154,32 +101,45 @@ export function arrange<T>(answer: T, distractors: T[], rng: Rng): { options: T[
 let counter = 0
 const qid = (prefix: string) => `${prefix}-${++counter}`
 
-// ---------- vocabulary ----------
-
-export function vocabMeaningQuestion(item: VocabItem, pool: readonly VocabItem[], dir: 'ja2m' | 'm2ja', rng: Rng): McQuestion {
-  const arranged = arrange(item, pickDistractors(item, pool, 3, rng), rng)
-  return {
-    kind: 'mc',
-    qid: qid(dir),
-    variant: dir,
-    itemIds: [item.id],
-    prompt: dir === 'ja2m' ? wordTxt(item) : loc(meaningText(item)),
-    options: arranged.options.map((o) => (dir === 'ja2m' ? loc(meaningText(o)) : wordTxt(o))),
-    answer: arranged.answer,
-  }
+/** The answer among three of its judged wrong options. */
+function arrangeChecked<T>(answer: T, checked: readonly T[] | undefined, rng: Rng) {
+  return checked && checked.length >= MIN_WRONG ? arrange(answer, sample(checked, MIN_WRONG, rng), rng) : undefined
 }
 
-export function vocabListenQuestion(item: VocabItem, pool: readonly VocabItem[], rng: Rng): McQuestion {
-  const arranged = arrange(item, pickDistractors(item, pool, 3, rng), rng)
-  return {
-    kind: 'mc',
-    qid: qid('listen'),
-    variant: 'listen',
-    itemIds: [item.id],
-    audio: item.reading,
-    options: arranged.options.map((o) => loc(meaningText(o))),
-    answer: arranged.answer,
-  }
+// ---------- vocabulary ----------
+
+/** A word and its meaning, or a meaning and its word: the wrong options are the judged ones. */
+export function vocabMeaningQuestion(item: VocabItem, dir: 'ja2m' | 'm2ja', rng: Rng): McQuestion | undefined {
+  const self: WordOption = { ja: wordFurigana(item.word, item.reading), meaning: meaningText(item) }
+  const arranged = arrangeChecked(self, item.checked?.m, rng)
+  return (
+    arranged && {
+      kind: 'mc',
+      qid: qid(dir),
+      key: `m:${item.id}`,
+      variant: dir,
+      itemIds: [item.id],
+      prompt: dir === 'ja2m' ? wordTxt(item) : loc(meaningText(item)),
+      options: arranged.options.map((o) => (dir === 'ja2m' ? loc(o.meaning) : ja(o.ja))),
+      answer: arranged.answer,
+    }
+  )
+}
+
+export function vocabListenQuestion(item: VocabItem, rng: Rng): McQuestion | undefined {
+  const arranged = arrangeChecked(meaningText(item), item.checked?.m.map((o) => o.meaning), rng)
+  return (
+    arranged && {
+      kind: 'mc',
+      qid: qid('listen'),
+      key: `m:${item.id}`,
+      variant: 'listen',
+      itemIds: [item.id],
+      audio: item.reading,
+      options: arranged.options.map((o) => loc(o)),
+      answer: arranged.answer,
+    }
+  )
 }
 
 export function canTypeReading(item: VocabItem): boolean {
@@ -204,7 +164,8 @@ export function matchQuestion(items: readonly VocabItem[], rng: Rng, seconds = 6
   const chosen: VocabItem[] = []
   for (const it of shuffle(items, rng)) {
     if (chosen.length >= 5) break
-    if (!chosen.some((c) => sharesMeaning(c, it) || c.word === it.word)) chosen.push(it)
+    // Words two judges found easy to mix up, and words that share a gloss, are never in one game.
+    if (!chosen.some((c) => sharesMeaning(c, it) || c.word === it.word || !!c.checked?.clash?.includes(it.id) || !!it.checked?.clash?.includes(c.id))) chosen.push(it)
   }
   return {
     kind: 'match',
@@ -215,49 +176,6 @@ export function matchQuestion(items: readonly VocabItem[], rng: Rng, seconds = 6
   }
 }
 
-export interface VocabSessionOptions {
-  /** Number of questions (10–15). */
-  size?: number
-  /** Whether the device can speak Japanese (listening questions). */
-  listen: boolean
-  /** Ids the learner already knows; other words are asked first. */
-  known?: ReadonlySet<string>
-}
-
-const VOCAB_ROTATION = ['ja2m', 'type', 'm2ja', 'flash', 'listen', 'ja2m', 'm2ja', 'type', 'listen', 'ja2m', 'flash', 'm2ja'] as const
-
-export function buildVocabSession(
-  lesson: readonly VocabItem[],
-  pool: readonly VocabItem[],
-  opts: VocabSessionOptions,
-  rng: Rng,
-): Question[] {
-  if (lesson.length === 0) return []
-  const size = Math.min(15, Math.max(10, opts.size ?? 13))
-  const known = opts.known ?? new Set<string>()
-  const order = [
-    ...shuffle(lesson.filter((v) => !known.has(v.id)), rng),
-    ...shuffle(lesson.filter((v) => known.has(v.id)), rng),
-  ]
-  const questions: Question[] = []
-  const wantMatch = lesson.length >= 4
-  const target = wantMatch ? size - 1 : size
-  for (let i = 0; questions.length < target; i++) {
-    const item = order[i % order.length]
-    let made: Question | undefined
-    for (let k = 0; k < VOCAB_ROTATION.length && !made; k++) {
-      const kind = VOCAB_ROTATION[(i + k) % VOCAB_ROTATION.length]
-      if (kind === 'type' && canTypeReading(item)) made = vocabTypeQuestion(item)
-      else if (kind === 'listen' && opts.listen) made = vocabListenQuestion(item, pool, rng)
-      else if (kind === 'flash') made = flashQuestion(item.id)
-      else if (kind === 'ja2m' || kind === 'm2ja') made = vocabMeaningQuestion(item, pool, kind, rng)
-    }
-    questions.push(made ?? vocabMeaningQuestion(item, pool, 'ja2m', rng))
-  }
-  if (wantMatch) questions.push(matchQuestion(lesson, rng))
-  return questions
-}
-
 // ---------- grammar ----------
 
 export function grammarFillQuestion(point: GrammarPoint, fill: GrammarFill, rng: Rng): McQuestion {
@@ -265,6 +183,7 @@ export function grammarFillQuestion(point: GrammarPoint, fill: GrammarFill, rng:
   return {
     kind: 'mc',
     qid: qid('fill'),
+    key: `fill:${point.id}:${point.fill.indexOf(fill)}`,
     variant: fill.kind === 'particle' ? 'particle' : 'fill',
     itemIds: [point.id],
     prompt: ja(fill.furigana),
@@ -274,14 +193,21 @@ export function grammarFillQuestion(point: GrammarPoint, fill: GrammarFill, rng:
   }
 }
 
-export function grammarOrderQuestion(point: GrammarPoint, order: GrammarOrder, rng: Rng): OrderQuestion {
+/** ★: the slot asked about has the same piece in every good order of the sentence. */
+export function grammarOrderQuestion(point: GrammarPoint, order: GrammarOrder, rng: Rng): OrderQuestion | undefined {
+  const stars = point.checked?.order?.[point.order.indexOf(order)]?.star ?? []
+  if (!stars.length) return undefined
+  // The exam mostly puts ★ in the middle.
+  const middle = stars.filter((s) => s === 1 || s === 2)
   const idx = shuffle([0, 1, 2, 3], rng)
   // idx[k] = which correct-position piece is shown at display position k
   const correct = [0, 1, 2, 3].map((slot) => idx.indexOf(slot))
-  const starSlot = rng() < 0.5 ? 1 : 2
+  const from = middle.length ? middle : stars
+  const starSlot = from[Math.floor(rng() * from.length)]
   return {
     kind: 'order',
     qid: qid('order'),
+    key: `order:${point.id}:${point.order.indexOf(order)}`,
     itemIds: [point.id],
     prefix: order.prefix,
     suffix: order.suffix,
@@ -302,7 +228,7 @@ function glossParts(gloss: string): string[] {
     .filter(Boolean)
 }
 
-function sharesGloss(a: GrammarPoint, b: GrammarPoint): boolean {
+export function sharesGloss(a: GrammarPoint, b: GrammarPoint): boolean {
   const shared = (x: string, y: string) => {
     const ys = glossParts(y)
     return glossParts(x).some((p) => ys.includes(p))
@@ -310,50 +236,21 @@ function sharesGloss(a: GrammarPoint, b: GrammarPoint): boolean {
   return shared(a.meaning.en, b.meaning.en) || shared(a.meaning.zhHant, b.meaning.zhHant)
 }
 
-export function grammarPatternQuestion(point: GrammarPoint, pool: readonly GrammarPoint[], rng: Rng): McQuestion {
-  const linked = (p: GrammarPoint) => point.similar.includes(p.id) || p.similar.includes(point.id)
-  const others0 = pool.filter((p) => p.id !== point.id && p.meaning.en !== point.meaning.en)
-  // Near-synonyms (listed as similar in either direction, or sharing a gloss) would be a second right answer.
-  const strict = others0.filter((p) => !linked(p) && !sharesGloss(point, p))
-  const loose = others0.filter((p) => !linked(p) && !strict.includes(p))
-  const others = [...shuffle(strict, rng), ...shuffle(loose, rng)].slice(0, 3)
-  const arranged = arrange(point, others, rng)
-  return {
-    kind: 'mc',
-    qid: qid('pattern'),
-    variant: 'pattern',
-    itemIds: [point.id],
-    prompt: ja(point.pattern),
-    options: arranged.options.map((p) => loc(p.meaning)),
-    answer: arranged.answer,
-  }
-}
-
-export function buildGrammarSession(
-  lesson: readonly GrammarPoint[],
-  pool: readonly GrammarPoint[],
-  opts: { size?: number },
-  rng: Rng,
-): Question[] {
-  if (lesson.length === 0) return []
-  const size = Math.min(15, Math.max(10, opts.size ?? 12))
-  const fills = shuffle(lesson.flatMap((p) => p.fill.map((f) => ({ p, f }))), rng)
-  const orders = shuffle(lesson.flatMap((p) => p.order.map((o) => ({ p, o }))), rng)
-  const questions: Question[] = []
-  // One blank per point first, so every point of the lesson is practised.
-  const firstFill = lesson.map((p) => fills.find((x) => x.p.id === p.id)).filter((x) => x !== undefined)
-  const restFill = fills.filter((x) => !firstFill.includes(x))
-  for (const x of firstFill) questions.push(grammarFillQuestion(x.p, x.f, rng))
-  const orderShare = Math.min(orders.length, Math.max(2, Math.round(size / 3)))
-  for (const x of orders.slice(0, orderShare)) questions.push(grammarOrderQuestion(x.p, x.o, rng))
-  if (pool.length >= 4) {
-    for (const p of sample(lesson, 2, rng)) questions.push(grammarPatternQuestion(p, pool, rng))
-  }
-  for (const x of restFill) {
-    if (questions.length >= size) break
-    questions.push(grammarFillQuestion(x.p, x.f, rng))
-  }
-  return shuffle(questions.slice(0, size), rng)
+/** What does the pattern mean? The wrong meanings are the judged ones. */
+export function grammarPatternQuestion(point: GrammarPoint, rng: Rng): McQuestion | undefined {
+  const arranged = arrangeChecked(point.meaning, point.checked?.pattern, rng)
+  return (
+    arranged && {
+      kind: 'mc',
+      qid: qid('pattern'),
+      key: `pattern:${point.id}`,
+      variant: 'pattern',
+      itemIds: [point.id],
+      prompt: ja(point.pattern),
+      options: arranged.options.map((m) => loc(m)),
+      answer: arranged.answer,
+    }
+  )
 }
 
 // ---------- review and mistakes ----------
@@ -361,7 +258,6 @@ export function buildGrammarSession(
 export interface ItemLookup {
   vocab: ReadonlyMap<string, VocabItem>
   grammar: ReadonlyMap<string, GrammarPoint>
-  vocabPool: (item: VocabItem) => readonly VocabItem[]
   /** A question for an item of another kind (a kanji, a topic question); undefined if the id is not one. */
   other?: (id: string, rng: Rng) => Question | undefined
 }
@@ -404,34 +300,3 @@ export function buildReviewSession(ids: readonly string[], lookup: ItemLookup, r
   return out
 }
 
-/** Re-test missed items with active questions. */
-export function buildMistakesSession(
-  ids: readonly string[],
-  lookup: ItemLookup,
-  opts: { listen: boolean },
-  rng: Rng,
-  limit = 15,
-): Question[] {
-  const out: Question[] = []
-  for (const id of shuffle(ids, rng)) {
-    if (out.length >= limit) break
-    const v = lookup.vocab.get(id)
-    if (v) {
-      const pool = lookup.vocabPool(v)
-      const r = rng()
-      if (r < 0.35 && canTypeReading(v)) out.push(vocabTypeQuestion(v))
-      else if (r < 0.5 && opts.listen) out.push(vocabListenQuestion(v, pool, rng))
-      else out.push(vocabMeaningQuestion(v, pool, r < 0.75 ? 'ja2m' : 'm2ja', rng))
-      continue
-    }
-    const p = lookup.grammar.get(id)
-    if (p) {
-      if (rng() < 0.3) out.push(grammarOrderQuestion(p, p.order[Math.floor(rng() * p.order.length)], rng))
-      else out.push(grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng))
-      continue
-    }
-    const q = conjQuestionForId(id, lookup.vocab, rng) ?? lookup.other?.(id, rng)
-    if (q) out.push(q)
-  }
-  return out
-}

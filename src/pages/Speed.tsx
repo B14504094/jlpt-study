@@ -4,6 +4,8 @@ import { loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/ind
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { positionIn } from '../lib/practiceGen.ts'
+import { reportableSpeed } from '../lib/reports.ts'
+import { ReportButton } from '../components/report.tsx'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { SPEED_SECONDS, speedKanji, speedKey, speedPool, speedVocab, type SpeedItem } from '../lib/speedRound.ts'
 import { gradeFromAnswer } from '../lib/srs.ts'
@@ -131,6 +133,8 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
   useEffect(() => {
     const listener = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return
+      // Writing the note of a report is not answering.
+      if (e.target instanceof Element && e.target.closest('textarea, input')) return
       const k = keys.current
       if (k.phase === 'run') {
         if (e.key === '1' || e.key === 'ArrowLeft') k.choose(0)
@@ -230,6 +234,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
               {t('practice.skip')}
             </Button>
           </div>
+          <ReportButton key={index} question={reportableSpeed(item)} />
         </div>
       )}
 

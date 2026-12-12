@@ -1,0 +1,86 @@
+/**
+ * Every question of the app as one line of text for a judge, with the data needed to store it again.
+ *
+ *   npx tsx scripts/judge/rows.ts <set> …   → .judge/<set>/batch-NNN.txt and .judge/<set>/rows.json
+ *
+ * Sets: `authored` (written questions), `words`, `kanji`, `forms` (generated ones), `derived` (made from authored
+ * sentences: typed cloze, error spotting, transformation), and `redo` (questions changed since they were judged).
+ */
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
+import { stripFurigana } from '../../src/lib/furigana.ts'
+import { rngOf } from './candidates.ts'
+import { allRows, authored, controlRows, derived } from './sets.ts'
+import { ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived } from './stored.ts'
+import type { Row } from './sets.ts'
+
+const OUT = '.judge'
+
+/** Batch size in characters: about 150–300 questions. */
+const MAX = 15000
+
+export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
+  const dir = join(OUT, set)
+  rmSync(dir, { recursive: true, force: true })
+  mkdirSync(dir, { recursive: true })
+  const batches: { type: string; rows: Row[]; size: number }[] = []
+  // One type of question per batch; levels follow each other.
+  const types = [...new Set(rows.map((r) => r.type))]
+  for (const type of types) {
+    let cur: (typeof batches)[number] | undefined
+    for (const r of rows.filter((x) => x.type === type)) {
+      const size = r.line.length + (r.head?.length ?? 0)
+      if (!cur || cur.size + size > max) batches.push((cur = { type, rows: [], size: 0 }))
+      cur.rows.push(r)
+      cur.size += size
+    }
+  }
+  // Control questions: known to have a second right answer. A judge who passes one has not read carefully.
+  const controls = controlRows(types)
+  for (const [i, b] of batches.entries()) {
+    const mine = controls.filter((c) => c.type === b.type)
+    const rng = rngOf(`${set}${i}`)
+    for (let k = 0; k < Math.min(3, mine.length); k++) {
+      const c = mine[Math.floor(rng() * mine.length)]
+      if (!b.rows.includes(c)) b.rows.splice(1 + Math.floor(rng() * b.rows.length), 0, c)
+    }
+  }
+  const index: { batch: string; type: string; keys: string[] }[] = []
+  batches.forEach((b, i) => {
+    const name = `batch-${String(i + 1).padStart(3, '0')}`
+    let head = ''
+    const lines = b.rows.map((r, n) => {
+      const h = r.head && r.head !== head ? `\n### ${r.head}\n` : ''
+      head = r.head ?? ''
+      return `${h}${n + 1}. ${r.line}`
+    })
+    writeFileSync(join(dir, `${name}.txt`), `# type: ${b.type} — ${b.rows.length} questions\n${lines.join('\n')}\n`)
+    index.push({ batch: name, type: b.type, keys: b.rows.map((r) => r.key) })
+  })
+  writeFileSync(join(dir, 'rows.json'), JSON.stringify(rows))
+  writeFileSync(join(dir, 'index.json'), JSON.stringify(index))
+  return batches
+}
+
+/** Written questions (and ones made from them) that the ledger does not cover as they are now. */
+function changed(): Row[] {
+  const [checked, ledgers] = [readChecked(), readLedgers()]
+  const rows = [...authored(), ...(process.argv.includes('derived') ? derived() : [])]
+  const bad = new Set(storedAuthored(checked, rows.filter((r) => !DERIVED.includes(r.type))).filter((x) => ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
+  const ok = new Set(storedDerived(checked, rows.filter((r) => DERIVED.includes(r.type))).filter((x) => !ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
+  return rows.filter((r) => (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
+}
+const DERIVED = ['cz', 'typed', 'spot', 'rewrite']
+
+if (process.argv[1]?.endsWith('rows.ts')) {
+  for (const set of process.argv.slice(2)) {
+    const rows = set.startsWith('redo') ? changed() : allRows(set)
+    const batches = writeBatches(set, rows)
+    const n: Record<string, number> = {}
+    for (const r of rows) n[r.type] = (n[r.type] ?? 0) + 1
+    console.log(set, rows.length, 'questions,', batches.length, 'batches', JSON.stringify(n))
+  }
+}
+export { LEVELS, stripFurigana }
+export type { Level, VocabItem }

@@ -515,7 +515,7 @@
         "kind": "particle",
         "ja": "この店のケーキは、子どもはもちろん、大人（　）人気があります。",
         "furigana": "この{店|みせ}のケーキは、{子|こ}どもはもちろん、{大人|おとな}（　）{人気|にんき}があります。",
-        "options": ["には", "にも", "では", "から"],
+        "options": ["とも", "にも", "では", "から"],
         "answer": 1,
         "en": "This shop's cakes are popular with children, of course, and with adults too.",
         "zhHant": "這家店的蛋糕不只小孩喜歡，連大人也很喜歡。"

@@ -4,7 +4,7 @@
  */
 import type { Kanji, Localized, VocabItem } from '../data/schema.ts'
 import { kanjiMeaning } from './kanjiDrill.ts'
-import { meaningText, sharesMeaning, wordTxt } from './questions.ts'
+import { meaningText, wordTxt } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, type Txt } from './types.ts'
 
@@ -28,23 +28,19 @@ interface Entry {
   id: string
   prompt: Txt
   meaning: Localized
+  /** Judged wrong meanings. */
+  wrong: readonly Localized[]
 }
 
-/** Two kanji share a meaning when any of their meanings is the same, in either language. */
-export function kanjiShareMeaning(a: Kanji, b: Kanji): boolean {
-  return a.meanings.en.some((m) => b.meanings.en.includes(m)) || a.meanings.zhHant.some((m) => b.meanings.zhHant.includes(m))
-}
-
-function items(entries: readonly Entry[], clash: (a: string, b: string) => boolean, rng: Rng, count: number): SpeedItem[] {
+function items(all: readonly Entry[], rng: Rng, count: number): SpeedItem[] {
+  const entries = all.filter((e) => e.wrong.length)
   const out: SpeedItem[] = []
   let deck: Entry[] = []
   while (out.length < count && entries.length >= 2) {
     if (!deck.length) deck = shuffle(entries, rng)
     const e = deck.pop()!
     if (out.at(-1)?.itemId === e.id) continue
-    const others = entries.filter((o) => o.id !== e.id && !clash(e.id, o.id))
-    if (!others.length) continue
-    const wrong = others[Math.floor(rng() * others.length)].meaning
+    const wrong = e.wrong[Math.floor(rng() * e.wrong.length)]
     if (rng() < 0.5) {
       const yes = rng() < 0.5
       out.push({ itemId: e.id, prompt: e.prompt, claim: yes ? e.meaning : wrong, answer: yes ? 0 : 1 })
@@ -57,20 +53,16 @@ function items(entries: readonly Entry[], clash: (a: string, b: string) => boole
 }
 
 /**
- * A round's questions on these words (a lesson's, with earlier lessons' when the lesson is short). A wrong meaning
- * is never one the word shares.
+ * A round's questions on these words (a lesson's, with earlier lessons' when the lesson is short). The wrong meanings
+ * are the word's judged ones.
  */
 export function speedVocab(words: readonly VocabItem[], rng: Rng, count = 120): SpeedItem[] {
-  const byId = new Map(words.map((w) => [w.id, w]))
-  const entries = words.map((w) => ({ id: w.id, prompt: wordTxt(w), meaning: meaningText(w) }))
-  return items(entries, (a, b) => sharesMeaning(byId.get(a)!, byId.get(b)!) || byId.get(a)!.word === byId.get(b)!.word, rng, count)
+  return items(words.map((w) => ({ id: w.id, prompt: wordTxt(w), meaning: meaningText(w), wrong: (w.checked?.m ?? []).map((o) => o.meaning) })), rng, count)
 }
 
 /** A round's questions on these kanji: the kanji and a meaning. */
 export function speedKanji(kanji: readonly Kanji[], rng: Rng, count = 120): SpeedItem[] {
-  const byId = new Map(kanji.map((k) => [k.id, k]))
-  const entries = kanji.map((k) => ({ id: k.id, prompt: ja(k.char), meaning: kanjiMeaning(k) }))
-  return items(entries, (a, b) => kanjiShareMeaning(byId.get(a)!, byId.get(b)!), rng, count)
+  return items(kanji.map((k) => ({ id: k.id, prompt: ja(k.char), meaning: kanjiMeaning(k), wrong: k.checked?.m ?? [] })), rng, count)
 }
 
 /** At least this many items in a round (the lesson's, then earlier lessons', newest first). */

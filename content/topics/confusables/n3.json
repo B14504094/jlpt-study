@@ -77,15 +77,15 @@
         {
           "id": "n3-q-confusables-01",
           "ja": "（　）、{駅前|えきまえ}に{新|あたら}しい{本屋|ほんや}ができました。",
-          "options": ["この{頃|ごろ}", "{最近|さいきん}", "{近頃|ちかごろ}"],
+          "options": ["{将来|しょうらい}", "{最近|さいきん}", "これから"],
           "answer": 1,
           "translation": {
             "en": "A new bookshop has recently opened in front of the station.",
             "zhHant": "最近車站前開了一家新的書店。"
           },
           "explain": {
-            "en": "A bookshop opening is a single event, and only {最近|さいきん} can introduce one event in the recent past. この{頃|ごろ} and {近頃|ちかごろ} describe a situation that has continued for some time.",
-            "zhHant": "書店開幕是單一事件，而能用來說最近發生的某一件事的只有「{最近|さいきん}」。「この{頃|ごろ}」和「{近頃|ちかごろ}」描寫的是持續了一段時間的狀況。"
+            "en": "The bookshop has already opened, and {最近|さいきん} introduces something that happened a short time ago. {将来|しょうらい} and これから are about the future, so they do not fit できました. この{頃|ごろ} and {近頃|ちかごろ} also mean \"these days\", but they usually describe a situation that has continued for some time.",
+            "zhHant": "書店已經開了，「{最近|さいきん}」用來說不久前發生的事。「{将来|しょうらい}」和「これから」說的是未來，和「できました」不相配。「この{頃|ごろ}」和「{近頃|ちかごろ}」也是『最近』，但多半用來描寫持續了一段時間的狀況。"
           }
         }
       ]

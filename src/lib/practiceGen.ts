@@ -9,16 +9,17 @@
  * only takes a form whose lesson is at or before the step. tests/fuzz-questions.test.ts checks every
  * generator against these rules and its own invariants.
  */
-import { BLANK, LEVELS, type GrammarFill, type GrammarOrder, type GrammarPoint, type Level, type ListeningItem, type Localized, type PathFile, type Tag, type VocabItem } from '../data/schema.ts'
+import { BLANK, LEVELS, type GrammarFill, type GrammarOrder, type GrammarPoint, type Level, type ListeningItem, type Localized, type PathFile, type VocabItem } from '../data/schema.ts'
 import { both } from '../i18n/both.ts'
 import type { Key } from '../i18n/index.ts'
 import { conjId, drillable } from './conjDrill.ts'
 import { conjugate, type ConjForm, type Conjugated } from './conjugate.ts'
 import { CONJ_LESSONS, LESSON_LEVEL, LESSON_TARGETS } from './conjLessons.ts'
-import { parseFurigana, readingOf, replaceRange, splitAt, stripFurigana, wordFurigana } from './furigana.ts'
+import { MIN_WRONG } from './checked.ts'
+import { readingOf, stripFurigana, wordFurigana } from './furigana.ts'
 import { checkReading, normalizeKana } from './kana.ts'
 import { pathStepKey } from './path.ts'
-import { posGroup, sharesMeaning, wordTxt, type PosGroup } from './questions.ts'
+import { arrange, wordTxt } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, type BuildQuestion, type McQuestion, type NumberKind, type SpotQuestion, type TypeQuestion } from './types.ts'
 import type { Conjugable } from './wordClass.ts'
@@ -255,7 +256,10 @@ export function acceptedOrders(tiles: readonly string[]): number[][] {
 export function buildQuestion(point: GrammarPoint, order: GrammarOrder, rng: Rng): BuildQuestion | undefined {
   const canon = order.pieces
   if (canon.length < 3) return undefined
-  const orders = acceptedOrders(canon)
+  const at0 = point.order.indexOf(order)
+  const judged = point.checked?.order?.[at0]
+  if (!judged) return undefined
+  const orders = [canon.map((_, i) => i), ...(judged.also ?? [])]
   const accepted = new Set(orders.map((o) => o.map((n) => stripFurigana(canon[n])).join('|')))
   // Shown in an order that is not already an answer.
   let perm = shuffle(canon.map((_, i) => i), rng)
@@ -264,6 +268,7 @@ export function buildQuestion(point: GrammarPoint, order: GrammarOrder, rng: Rng
   return {
     kind: 'build',
     qid: qid('build'),
+    key: `order:${point.id}:${at0}`,
     itemIds: [point.id],
     start: order.prefix,
     tiles: perm.map((n) => canon[n]),
@@ -367,18 +372,27 @@ function tidyParts(parts: string[], marked: number): { parts: string[]; marked: 
   return { parts: out, marked: m }
 }
 
+/** The wrong choices of an exercise that clearly make a mistake once they are in the sentence. */
+export function spotChoices(fill: GrammarFill): number[] {
+  const right = stripFurigana(fill.options[fill.answer])
+  return fill.options.flatMap((o, i) => {
+    const w = stripFurigana(o)
+    return i !== fill.answer && w !== right && w.length > 0 && !mayAlsoFit(right, w, fill.kind) ? [i] : []
+  })
+}
+
 /** A grammar exercise with one of its wrong choices in the blank: tap the wrong part. */
 export function spotQuestion(point: GrammarPoint, fill: GrammarFill, rng: Rng): SpotQuestion | undefined {
+  const judged = point.checked?.spot?.[point.fill.indexOf(fill)]
+  return judged?.length ? spotWith(point, fill, fill.options[judged[Math.floor(rng() * judged.length)]]) : undefined
+}
+
+/** The same with a given wrong choice. */
+export function spotWith(point: GrammarPoint, fill: GrammarFill, wrong: string): SpotQuestion | undefined {
   const [before, after] = fill.furigana.split(BLANK)
   if (after === undefined) return undefined
   const right = fill.options[fill.answer]
   const plainRight = stripFurigana(right)
-  const wrongs = fill.options.filter((o, i) => {
-    const w = stripFurigana(o)
-    return i !== fill.answer && w !== plainRight && w.length > 0 && !mayAlsoFit(plainRight, w, fill.kind)
-  })
-  if (!wrongs.length) return undefined
-  const wrong = wrongs[Math.floor(rng() * wrongs.length)]
   const head = sentenceParts(before)
   const tail = sentenceParts(after)
   const tidy = tidyParts([...head, wrong, ...tail], head.length)
@@ -391,6 +405,7 @@ export function spotQuestion(point: GrammarPoint, fill: GrammarFill, rng: Rng): 
   return {
     kind: 'spot',
     qid: qid('spot'),
+    key: `spot:${point.id}:${point.fill.indexOf(fill)}`,
     itemIds: [point.id],
     parts: tidy.parts,
     answer: tidy.marked,
@@ -407,7 +422,13 @@ export function spotQuestion(point: GrammarPoint, fill: GrammarFill, rng: Rng): 
  * fit once the choices are gone). Shown with the word to change, the grammar point and the meaning of the
  * whole sentence, so one answer is right: 行く + 〜のに + "How long does it take to get to the station?" → 行くのに.
  */
-export function typedClozeQuestion(point: GrammarPoint, fill: GrammarFill, base: string | undefined): TypeQuestion | undefined {
+export function typedClozeQuestion(point: GrammarPoint, fill: GrammarFill): TypeQuestion | undefined {
+  const judged = point.checked?.typed?.[point.fill.indexOf(fill)]
+  return judged && typedClozeWith(point, fill, judged.base, judged.accept)
+}
+
+/** The same before judging: the word to change, and the other answers accepted. */
+export function typedClozeWith(point: GrammarPoint, fill: GrammarFill, base: string | undefined, accept: readonly string[] = []): TypeQuestion | undefined {
   if (fill.kind !== 'form' || !base) return undefined
   const answer = fill.options[fill.answer]
   const reading = readingOf(answer)
@@ -421,11 +442,12 @@ export function typedClozeQuestion(point: GrammarPoint, fill: GrammarFill, base:
     kind: 'type',
     variant: 'cloze',
     qid: qid('cloze'),
+    key: `typed:${point.id}:${point.fill.indexOf(fill)}`,
     itemIds: [point.id],
     word: answer,
     answer,
     reading,
-    accept: [plain],
+    accept: [plain, ...accept],
     sentence: ja(fill.furigana),
     hint: { en: fill.en, zhHant: fill.zhHant },
     base,
@@ -464,114 +486,49 @@ function stemsOf(v: VocabItem, c: Conjugable): string[] {
   return s
 }
 
-/**
- * A lesson word blanked in a sentence the learner has met (nouns and other words that do not change form,
- * written with kanji or katakana so the blank is the whole word): type it, with its meaning as the hint.
- */
-export function vocabClozeQuestion(v: VocabItem, bank: readonly BankSentence[], rng: Rng): TypeQuestion | undefined {
-  const g = posGroup(v.pos)
-  if ((g !== 'noun' && g !== 'adv') || [...v.word].length < 2 || !KANJI_OR_KATA.test(v.word) || /[〜~]/.test(v.word)) return undefined
-  const edge = /[一-鿿々ァ-ヺー]/
-  for (const s of shuffle(bank, rng)) {
-    const plain = stripFurigana(s.markup)
-    const at = plain.indexOf(v.word)
-    if (at < 0 || plain.indexOf(v.word, at + 1) >= 0) continue
-    const before = plain[at - 1]
-    const after = plain[at + v.word.length]
-    if ((before && edge.test(before)) || (after && edge.test(after))) continue
-    // The sentence must write the word with this reading.
-    const inside = parseFurigana(s.markup)
-    const { mid } = splitAt(inside, at, at + v.word.length)
-    if (normalizeKana(mid.map((x) => x.rt ?? x.base).join('')) !== normalizeKana(v.reading)) continue
-    return {
-      kind: 'type',
-      variant: 'cloze',
-      qid: qid('cloze'),
-      itemIds: [v.id],
-      word: wordFurigana(v.word, v.reading),
-      answer: wordFurigana(v.word, v.reading),
-      reading: v.reading,
-      accept: [v.word, ...(v.alt ?? []), ...(v.readings ?? [])],
-      sentence: ja(replaceRange(s.markup, at, at + v.word.length, BLANK)),
-      hint: { en: v.meanings.en.slice(0, 2).join('; '), zhHant: v.meanings.zhHant.slice(0, 2).join('；') },
-      explain: s.translation,
-    }
+/** A lesson word left out of a sentence the learner has met: type it, with its meaning as the hint. */
+export function vocabClozeQuestion(v: VocabItem): TypeQuestion | undefined {
+  const z = v.checked?.cz
+  if (!z) return undefined
+  return {
+    kind: 'type',
+    variant: 'cloze',
+    qid: qid('cloze'),
+    key: `cz:${v.id}`,
+    itemIds: [v.id],
+    word: wordFurigana(v.word, v.reading),
+    answer: wordFurigana(v.word, v.reading),
+    reading: v.reading,
+    accept: [v.word, ...(v.alt ?? []), ...(v.readings ?? []), ...(z.accept ?? [])],
+    sentence: ja(z.s),
+    hint: { en: v.meanings.en.slice(0, 2).join('; '), zhHant: v.meanings.zhHant.slice(0, 2).join('；') },
+    explain: { en: z.en, zhHant: z.zhHant },
   }
-  return undefined
 }
 
 // ---------- 5. odd one out ----------
 
-/** Categories clear enough to sort words by (not "basics" or "describing"). */
-const CLEAR_TAGS: readonly Tag[] = ['family', 'body', 'food', 'clothing', 'school', 'transport', 'nature', 'weather', 'animals', 'colors', 'numbers', 'time', 'places', 'home', 'health']
-
-type Attr = { key: string; why: Key; name: Localized; has: (v: VocabItem) => boolean }
-
-const POS_NAME: Record<PosGroup, Key | undefined> = { verb: 'q.odd.pos.verb', adj: 'q.odd.pos.adj', noun: 'q.odd.pos.noun', adv: 'q.odd.pos.adv', other: undefined }
-
-function attributes(words: readonly VocabItem[]): Attr[] {
-  const out: Attr[] = []
-  for (const t of CLEAR_TAGS) out.push({ key: `tag:${t}`, why: 'q.odd.why', name: both(`tag.${t}` as Key), has: (v) => v.tags.includes(t) })
-  for (const g of ['verb', 'adj', 'noun', 'adv'] as const) out.push({ key: `pos:${g}`, why: 'q.odd.whyPos', name: both(POS_NAME[g]!), has: (v) => posGroup(v.pos) === g })
-  if (words.every((v) => drillable(v, 'verb')))
-    for (const g of [1, 2, 3] as const) out.push({ key: `group:${g}`, why: 'q.odd.whyGroup', name: both(`conj.group.${g}` as Key), has: (v) => drillable(v, 'verb')?.group === g })
-  return out
-}
-
-/** The attribute that sets exactly `odd` apart from the other three, when no other attribute sets another word apart. */
-export function oddReason(options: readonly VocabItem[], odd: number): Attr | undefined {
-  let reason: Attr | undefined
-  for (const a of attributes(options)) {
-    const members = options.map(a.has)
-    const n = members.filter(Boolean).length
-    // Three in and one out, or one in and three out: either way one word stands apart.
-    if (n !== 3 && n !== 1) continue
-    const out = n === 3 ? members.indexOf(false) : members.indexOf(true)
-    if (out !== odd) return undefined
-    if (n === 3) reason ??= a
-  }
-  return reason
-}
-
 /**
- * Four taught words, three sharing a category (food, family …), a word type or a verb group: which one does
- * not belong? Built around `item` (as the odd one or one of the three). Rejected when another category would
- * set a different word apart, or when two words mean the same.
+ * Four words, three of one category: which one does not belong? The category is named in the question (家族, 食べ物 …),
+ * so a word is either in it or not and there is no other way to sort the four.
  */
-export function oddQuestion(item: VocabItem, pool: readonly VocabItem[], rng: Rng): McQuestion | undefined {
-  // A word with two entries (空: そら and から) may sit in two categories: the learner only sees the word.
-  const entries = new Map<string, number>()
-  for (const v of pool) entries.set(v.word, (entries.get(v.word) ?? 0) + 1)
-  if ((entries.get(item.word) ?? 0) > 1) return undefined
-  const words = pool.filter((v) => v.word !== item.word && !/[〜~]/.test(v.word) && entries.get(v.word) === 1)
-  for (let attempt = 0; attempt < 12; attempt++) {
-    const attrs = shuffle(attributes([item]), rng)
-    for (const a of attrs) {
-      const asMember = a.has(item)
-      const members = shuffle(words.filter(a.has), rng)
-      const others = shuffle(words.filter((v) => !a.has(v) && posGroup(v.pos) === posGroup(item.pos)), rng)
-      const three = asMember ? [item, ...members.slice(0, 2)] : members.slice(0, 3)
-      const odd = asMember ? others[0] : item
-      if (three.length < 3 || !odd) continue
-      const all = [...three, odd]
-      if (new Set(all.map((v) => v.word)).size < 4 || new Set(all.map((v) => v.reading)).size < 4) continue
-      if (all.some((x, i) => all.some((y, j) => i < j && sharesMeaning(x, y)))) continue
-      const options = shuffle(all, rng)
-      const answer = options.indexOf(odd)
-      const reason = oddReason(options, answer)
-      if (!reason) continue
-      return {
-        kind: 'mc',
-        qid: qid('odd'),
-        variant: 'odd',
-        itemIds: [item.id],
-        options: options.map(wordTxt),
-        answer,
-        explain: both(reason.why, { word: odd.word, category: reason.name }),
-      }
-    }
+export function oddQuestion(item: VocabItem, rng: Rng): McQuestion | undefined {
+  const o = item.checked?.odd
+  if (!o || o.in.length < 2 || !o.out.length) return undefined
+  const odd = o.out[Math.floor(rng() * o.out.length)]
+  const { options, answer } = arrange(odd, [wordFurigana(item.word, item.reading), ...shuffle(o.in, rng).slice(0, 2)], rng)
+  const category = both(`tag.${o.tag}` as Key)
+  return {
+    kind: 'mc',
+    qid: qid('odd'),
+    key: `odd:${item.id}`,
+    variant: 'odd',
+    itemIds: [item.id],
+    ask: both('q.odd.ask', { category }),
+    options: options.map((x) => ja(x)),
+    answer,
+    explain: both('q.odd.why', { word: stripFurigana(odd), category }),
   }
-  return undefined
 }
 
 // ---------- 6. best reply ----------
@@ -582,6 +539,7 @@ export function replyQuestion(it: ListeningItem): McQuestion | undefined {
   return {
     kind: 'mc',
     qid: qid('reply'),
+    key: `listen:${it.id}`,
     variant: 'reply',
     itemIds: [it.id],
     prompt: ja(it.script.map((l) => l.ja).join('　')),
@@ -659,24 +617,41 @@ function targetOf(c: Conjugable, t: TransformTarget): Conjugated | undefined {
   }
 }
 
-/** Rewrite the marked verb at the end of a sentence into another form, typed. */
 /** Words that tie a sentence to the future (明日 …) or the past (昨日 …): its tense cannot change. */
 const FUTURE_WORDS = /明日|あした|あす|来週|来月|来年|今度|あとで|後で|これから|将来|いつか|もうすぐ|そのうち/
 const PAST_WORDS = /昨日|きのう|先週|先月|去年|昨年|さっき|この前|以前|昔/
 
-export function transformQuestion(s: BankSentence, ctx: StepCtx, verbs: readonly { v: VocabItem; c: Conjugable }[], rng: Rng): TypeQuestion | undefined {
+/** The forms the last verb of a sentence can be rewritten into at this step. */
+export function transformTargets(s: BankSentence, ctx: StepCtx, verbs: readonly { v: VocabItem; c: Conjugable }[]): TransformTarget[] {
   const found = lastVerb(s.markup, verbs)
-  if (!found) return undefined
+  if (!found) return []
   const plainAll = stripFurigana(s.markup)
-  if (PAST_WORDS.test(plainAll)) return undefined
-  const { v, c, from, shown } = found
+  if (PAST_WORDS.test(plainAll)) return []
+  const { c, from } = found
   const future = FUTURE_WORDS.test(plainAll)
   const targets = (from === 'masu' ? (['dict', 'masen', 'mashita', 'potential'] as const) : (['masu', 'nai', 'ta'] as const)).filter(
     (t): t is TransformTarget => !(future && (t === 'mashita' || t === 'ta')),
   )
-  const ok = targets.filter((t) => formTaught(ctx, TARGET_FORM[t]) && (t !== 'potential' || c.group !== 3 || c.word === 'する' || c.word === '来る' || c.word === 'くる'))
-  if (!ok.length) return undefined
-  const t = ok[Math.floor(rng() * ok.length)]
+  return targets.filter((t) => formTaught(ctx, TARGET_FORM[t]) && (t !== 'potential' || c.group !== 3 || c.word === 'する' || c.word === '来る' || c.word === 'くる'))
+}
+
+/** A judged rewriting of one of a point's sentences, once the form is taught. */
+export function rewriteQuestion(p: GrammarPoint, ctx: StepCtx, verbs: readonly { v: VocabItem; c: Conjugable }[], rng: Rng): TypeQuestion | undefined {
+  const judged = p.checked?.rewrite ?? {}
+  for (const s of shuffle(pointSentences(p), rng)) {
+    const r = judged[s.key.slice(p.id.length + 1)]
+    const verb = r && formTaught(ctx, TARGET_FORM[r.t as TransformTarget]) ? verbs.find((x) => x.v.id === r.v) : undefined
+    const q = verb && transformQuestion(s, r.t as TransformTarget, verb)
+    if (q) return q
+  }
+  return undefined
+}
+
+/** Rewrite the marked verb at the end of a sentence (`verb`) into another form, typed. */
+export function transformQuestion(s: BankSentence, t: TransformTarget, verb: { v: VocabItem; c: Conjugable }): TypeQuestion | undefined {
+  const found = lastVerb(s.markup, [verb])
+  if (!found) return undefined
+  const { v, c, shown } = found
   const answer = targetOf(c, t)
   if (!answer) return undefined
   // Keep what comes before the verb (勉強 of 勉強します) and write the answer the way the sentence does.
@@ -688,6 +663,7 @@ export function transformQuestion(s: BankSentence, ctx: StepCtx, verbs: readonly
     kind: 'type',
     variant: 'transform',
     qid: qid('transform'),
+    key: `rewrite:${s.pointId}:${s.key.slice(s.pointId.length + 1)}`,
     itemIds: [conjId(v.id, TARGET_FORM[t])],
     word: wordFurigana(ans.word, ans.reading),
     answer: wordFurigana(ans.word, ans.reading),
@@ -840,73 +816,42 @@ export function minimalPairs(words: readonly Hearable[]): [Hearable, Hearable][]
 const UNVOICED: Record<string, string> = Object.fromEntries(Object.entries(VOICED).map(([k, v]) => [v, k]))
 const LARGE: Record<string, string> = Object.fromEntries(Object.entries(SMALL).map(([k, v]) => [v, k]))
 
-/** Which of the two did you hear? The options show the word and its reading. `said`: which one is spoken (default: either). */
-export function minimalPairQuestion(pair: readonly [Hearable, Hearable], rng: Rng, said: 0 | 1 = rng() < 0.5 ? 0 : 1): McQuestion {
-  const options = shuffle([0, 1], rng)
-  const show = (h: Hearable) => (h.word === h.reading ? h.word : `${wordFurigana(h.word, h.reading)}（${h.reading}）`)
+/** Which of the two did you hear: the word, or one that differs in a single sound? The options show the word and its reading. */
+export function minimalPairQuestion(v: VocabItem, rng: Rng): McQuestion | undefined {
+  const other = v.checked?.mp?.length ? v.checked.mp[Math.floor(rng() * v.checked.mp.length)] : undefined
+  const why = other && minimalDifference(v.reading, other.reading)
+  if (!other || !why) return undefined
+  const show = (h: { word: string; reading: string }) => (h.word === h.reading ? h.word : `${wordFurigana(h.word, h.reading)}（${h.reading}）`)
+  const { options, answer } = arrange(show(v), [show(other)], rng)
   return {
     kind: 'mc',
     qid: qid('pair'),
+    key: `mp:${v.id}:${other.id}`,
     variant: 'minimalPair',
-    itemIds: [pair[said].itemId],
-    audio: pair[said].reading,
-    options: options.map((i) => ja(show(pair[i]))),
-    answer: options.indexOf(said),
-    explain: both(`q.minimalPair.${minimalDifference(pair[0].reading, pair[1].reading)}` as Key),
+    itemIds: [v.id],
+    audio: v.reading,
+    options: options.map((x) => ja(x)),
+    answer,
+    explain: both(`q.minimalPair.${why}` as Key),
   }
 }
 
 // ---------- 9. paraphrase ----------
 
-const firstGloss = (ms: readonly string[]) =>
-  (ms[0] ?? '')
-    .replace(/[(（][^)）]*[)）]/g, '')
-    .split(/[;；,，、]/)
-    .map((x) => x.trim().toLowerCase())
-    .filter(Boolean)
-
-/** The main meaning two words share in both languages (父 and お父さん: "father"), if they do. */
-export function closeMeaning(a: VocabItem, b: VocabItem): Localized | undefined {
-  const share = (x: readonly string[], y: readonly string[]) => {
-    const ys = firstGloss(y)
-    return firstGloss(x).find((m) => ys.includes(m))
-  }
-  const en = share(a.meanings.en, b.meanings.en)
-  const zh = share(a.meanings.zhHant, b.meanings.zhHant)
-  return en && zh ? { en, zhHant: zh } : undefined
-}
-
-/** Words that are not asked as synonyms: pronouns and ko-so-a-do words, conjunctions, numbers and counters. */
-const NO_SYNONYM: readonly string[] = ['pn', 'conj', 'num', 'ctr', 'prt', 'aux', 'int', 'exp']
-
-/** The taught word closest in meaning: one word whose main meaning is the same, three of the same kind that share none. */
-export function synonymQuestion(item: VocabItem, pool: readonly VocabItem[], rng: Rng): McQuestion | undefined {
-  const askable = (v: VocabItem) => !/[〜~]/.test(v.word) && !v.pos.some((p) => NO_SYNONYM.includes(p)) && !v.tags.includes('numbers')
-  if (!askable(item)) return undefined
-  const kind = posGroup(item.pos)
-  const same = (v: VocabItem) => v.word !== item.word && v.reading !== item.reading && askable(v) && posGroup(v.pos) === kind
-  const syns = pool.filter((v) => same(v) && closeMeaning(item, v))
-  if (!syns.length) return undefined
-  const answer = syns[Math.floor(rng() * syns.length)]
-  const others = shuffle(
-    pool.filter((v) => same(v) && v.word !== answer.word && v.reading !== answer.reading && !sharesMeaning(item, v) && !sharesMeaning(answer, v)),
-    rng,
-  )
-  const three: VocabItem[] = []
-  for (const v of others) {
-    if (three.length === 3) break
-    if (!three.some((t) => t.word === v.word || t.reading === v.reading || sharesMeaning(t, v))) three.push(v)
-  }
-  if (three.length < 3) return undefined
-  const options = shuffle([answer, ...three], rng)
+/** 言い換え: the word closest in meaning, among words that are not close to it. */
+export function synonymQuestion(item: VocabItem, rng: Rng): McQuestion | undefined {
+  const s = item.checked?.sy
+  if (!s || s.w.length < MIN_WRONG) return undefined
+  const { options, answer } = arrange(s.a, shuffle(s.w, rng).slice(0, MIN_WRONG), rng)
   return {
     kind: 'mc',
     qid: qid('synonym'),
+    key: `sy:${item.id}`,
     variant: 'synonym',
     itemIds: [item.id],
     prompt: wordTxt(item),
-    options: options.map(wordTxt),
-    answer: options.indexOf(answer),
-    explain: both('q.synonym.why', { a: item.word, b: answer.word, meaning: closeMeaning(item, answer)! }),
+    options: options.map((x) => ja(x)),
+    answer,
+    explain: both('q.synonym.why', { a: item.word, b: stripFurigana(s.a), meaning: s.meaning }),
   }
 }

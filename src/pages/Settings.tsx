@@ -3,7 +3,8 @@ import { checkPersistence, usePersistence } from '../lib/persist.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { isJlptPractice, type TypeScope } from '../lib/jlptFormat.ts'
 import { NEEDS_VOICE, SWITCHABLE, TYPE_LABEL, switchesFor } from '../lib/practiceTypes.ts'
-import { downloadExport, parseExport } from '../lib/backup.ts'
+import { downloadExport, downloadJson, parseExport } from '../lib/backup.ts'
+import { reportsFile, useReports } from '../lib/reports.ts'
 import { speak, useJapaneseVoice } from '../lib/speech.ts'
 import { dayKey } from '../lib/srs.ts'
 import { cleanDrill, useDrill, type DrillSettings } from '../store/drill.ts'
@@ -33,6 +34,7 @@ export function SettingsPage() {
   const voice = useJapaneseVoice()
   const fileInput = useRef<HTMLInputElement>(null)
   const persistence = usePersistence((x) => x.status)
+  const reports = useReports((x) => x.reports)
   useEffect(() => {
     if (persistence === 'unknown') void checkPersistence()
   }, [persistence])
@@ -207,6 +209,23 @@ export function SettingsPage() {
             {message.text}
           </p>
         )}
+      </Card>
+
+      <SectionTitle>{t('settings.reports')}</SectionTitle>
+      <Card>
+        <p className="text-sm text-slate-600 dark:text-slate-300">{t('settings.reports.desc')}</p>
+        <p className="mt-1 text-sm font-medium" data-testid="reports-count">
+          {reports.length ? t('settings.reports.count', { n: reports.length }) : t('settings.reports.none')}
+        </p>
+        <Button
+          variant="secondary"
+          className="mt-3"
+          disabled={!reports.length}
+          data-testid="export-reports"
+          onClick={() => downloadJson(reportsFile(reports), `jlpt-study-reports-${dayKey()}.json`)}
+        >
+          {t('settings.reports.export')}
+        </Button>
       </Card>
 
       <SectionTitle>{t('build.title')}</SectionTitle>

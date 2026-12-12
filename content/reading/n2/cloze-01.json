@@ -38,11 +38,11 @@
         }
       },
       {
-        "options": ["そう", "こう", "ああ", "どう"],
+        "options": ["この", "こう", "ああ", "どう"],
         "answer": 1,
         "explain": {
-          "en": "What the woman said comes right after, in the next sentence. To point forward to words that are about to be quoted, written Japanese uses こう: こう{言|い}ってくれた. そう points back to something already said, but nothing she said comes before this sentence. ああ points to something far from both speaker and listener or known to both, and どう is a question word (\"how?\").",
-          "zhHant": "那位女性說的話接在下一句。要指向接下來才要引用的話，書面語用「こう」：「こう{言|い}ってくれた」。「そう」指前面已經說過的內容，但這句之前並沒有她說的話；「ああ」指離說話者和聽話者都遠、或雙方都知道的事；「どう」是疑問詞『怎麼樣』。"
+          "en": "What the woman said comes right after, in the next sentence. To point forward to words that are about to be quoted, written Japanese uses こう: こう{言|い}ってくれた. この must be followed by a noun, ああ points to something far from both speaker and listener or known to both, and どう is a question word (\"how?\").",
+          "zhHant": "那位女性說的話接在下一句。要指向接下來才要引用的話，書面語用「こう」：「こう{言|い}ってくれた」。「この」後面要接名詞；「ああ」指離說話者和聽話者都遠、或雙方都知道的事；「どう」是疑問詞『怎麼樣』。"
         }
       },
       {
@@ -79,19 +79,19 @@
         }
       },
       {
-        "options": ["しかも", "それとも", "むしろ", "ところで"],
+        "options": ["それなのに", "それとも", "むしろ", "ところで"],
         "answer": 2,
         "explain": {
-          "en": "The sentence before says good talkers don't necessarily talk a lot; the next one says what they actually do instead, which is the opposite of what people expect: they listen. むしろ (rather, if anything) introduces that. しかも adds a further point in the same direction (here the sentence contrasts listening with talking instead), それとも offers a choice (\"or\"), and ところで changes the subject.",
-          "zhHant": "前一句說會聊天的人不一定說得多，後一句說他們實際上做的事，和一般人的預期相反：他們在傾聽。「むしろ」（反而、倒不如說）就是用來引出這種內容。「しかも」是追加同方向的內容（這裡是以傾聽對比多說話，並非追加），「それとも」是『還是』，表示選擇，「ところで」用來轉換話題。"
+          "en": "The sentence before says good talkers don't necessarily talk a lot; the next one says what they actually do instead, which is the opposite of what people expect: they listen. むしろ (rather, if anything) introduces that. それなのに (\"and yet\") would set the two sentences against each other, but they say the same thing; それとも offers a choice (\"or\"), and ところで changes the subject.",
+          "zhHant": "前一句說會聊天的人不一定說得多，後一句說他們實際上做的事，和一般人的預期相反：他們在傾聽。「むしろ」（反而、倒不如說）就是用來引出這種內容。「それなのに」（儘管如此卻）會讓兩句互相矛盾，但這兩句說的是同一件事；「それとも」是『還是』，表示選擇，「ところで」用來轉換話題。"
         }
       },
       {
-        "options": ["からといって", "からこそ", "ばかりに", "おかげで"],
+        "options": ["からといって", "くせに", "ばかりに", "おかげで"],
         "answer": 0,
         "explain": {
-          "en": "〜からといって followed by a negative means \"just because…, (one doesn't)…\": {意見|いけん}が{違|ちが}うからといって、すぐに{反論|はんろん}したりはしない (they don't argue back straight away just because the opinion differs). The sentence ends in a negative (しない), as からといって needs. からこそ (precisely because) would make the difference of opinion the reason for not arguing, which is illogical; ばかりに and おかげで give the cause of a bad or a good result that actually happened, not of something that does not happen.",
-          "zhHant": "「〜からといって」後接否定，意思是『不會因為…就…』：「{意見|いけん}が{違|ちが}うからといって、すぐに{反論|はんろん}したりはしない」（不會因為意見不同就馬上反駁）。句尾是否定的「しない」，正適合「からといって」。「からこそ」（正因為）會變成意見不同是不反駁的理由，不合邏輯；「ばかりに」和「おかげで」表示實際發生的壞結果或好結果的原因，不能用在沒有發生的事情上。"
+          "en": "〜からといって followed by a negative means \"just because…, (one doesn't)…\": {意見|いけん}が{違|ちが}うからといって、すぐに{反論|はんろん}したりはしない (they don't argue back straight away just because the opinion differs). The sentence ends in a negative (しない), as からといって needs. くせに (\"even though\") blames someone, which makes no sense here; ばかりに and おかげで give the cause of a bad or a good result that actually happened, not of something that does not happen.",
+          "zhHant": "「〜からといって」後接否定，意思是『不會因為…就…』：「{意見|いけん}が{違|ちが}うからといって、すぐに{反論|はんろん}したりはしない」（不會因為意見不同就馬上反駁）。句尾是否定的「しない」，正適合「からといって」。「くせに」（明明…卻）帶有責備的語氣，在這裡說不通；「ばかりに」和「おかげで」表示實際發生的壞結果或好結果的原因，不能用在沒有發生的事情上。"
         }
       },
       {

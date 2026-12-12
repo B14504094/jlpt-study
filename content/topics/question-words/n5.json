@@ -249,12 +249,12 @@
           "id": "n5-q-question-words-09",
           "ask": { "en": "The answer is とても{暑|あつ}いです. Fill the blank.", "zhHant": "回答是「とても{暑|あつ}いです」，請填空。" },
           "ja": "{日本|にほん}の{天気|てんき}は（　）ですか。",
-          "options": ["どう", "どんな", "どれ", "どこ"],
+          "options": ["どう", "だれ", "どれ", "どこ"],
           "answer": 0,
           "translation": { "en": "What is the weather in Japan like?", "zhHant": "日本的天氣怎麼樣？" },
           "explain": {
-            "en": "どうですか asks what something is like. どんな must be followed by a noun (どんな{天気|てんき}ですか), どれ asks which one, and どこ asks where.",
-            "zhHant": "「どうですか」問事物怎麼樣。「どんな」後面一定要接名詞（「どんな{天気|てんき}ですか」），「どれ」問哪一個，「どこ」問哪裡。"
+            "en": "どうですか asks what something is like. だれ asks who, どれ asks which one, and どこ asks where.",
+            "zhHant": "「どうですか」問事物怎麼樣。「だれ」問誰，「どれ」問哪一個，「どこ」問哪裡。"
           }
         }
       ]

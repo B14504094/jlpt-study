@@ -1,0 +1,404 @@
+/** The questions of each set, as judge rows (see rows.ts). */
+import { readdirSync } from 'node:fs'
+import {
+  LEVELS,
+  type CheckpointData,
+  type Level,
+  type ListeningItem,
+  type Localized,
+  type ReadingFile,
+  type TopicFile,
+  type VocabItem,
+} from '../../src/data/schema.ts'
+import { ADJ_FORMS, VERB_FORMS } from '../../src/lib/conjugate.ts'
+import { wordFormationPrompt } from '../../src/lib/checkpoint.ts'
+import { conjClass, conjKey, conjWrongs, drillAnswer, drillPrompt, drillable } from '../../src/lib/conjDrill.ts'
+import { endingWrongs, targetAnswer } from '../../src/lib/conjLessons.ts'
+import { ENDING_JA, POLITE_ENDINGS } from '../../src/lib/types.ts'
+import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
+import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
+import { acceptedOrders, baseOfChoices, hearables, levelCtx, minimalPairs, pointSentences, spotChoices, spotWith, transformQuestion, transformTargets, typedClozeWith, lastVerb } from '../../src/lib/practiceGen.ts'
+import { dataFile, levelFiles } from '../../tests/helpers.ts'
+import * as C from './candidates.ts'
+
+export interface Row {
+  key: string
+  type: string
+  level: Level | 'all'
+  line: string
+  /** A text several questions share (a passage), printed once above them. */
+  head?: string
+  /** What was asked, the answer and the wrong options as shown, to tell later whether a question has changed. */
+  q: string
+  a: string
+  w: string[]
+  /** How to store it again. */
+  data?: unknown
+}
+
+const files = new Map(LEVELS.map((l) => [l, levelFiles(l)])) as Map<Level, C.JudgeLevel & { listening: ListeningItem[] }>
+const byId = new Map([...files.values()].flatMap((d) => d.vocab.map((v): [string, VocabItem] => [v.id, v])))
+
+const P = stripFurigana
+const L = 'abcdefghij'
+const opts = (w: readonly string[]) => w.map((x, i) => `${L[i]}) ${x}`).join('  ')
+const shown = (v: VocabItem) => (v.word === v.reading ? v.word : `${v.word}[${v.reading}]`)
+const gloss = (v: VocabItem, n = 2) => `${v.meanings.en.slice(0, n).join(', ')}／${v.meanings.zhHant.slice(0, n).join('、')}`
+/** A lesson's matching game as text: every word with its meaning. */
+export const matchText = (mine: readonly VocabItem[]) => mine.map((v, i) => `${i + 1}=${v.word} ${gloss(v)}`).join(' ｜ ')
+const both = (o: string | Localized) => (typeof o === 'string' ? P(o) : `${o.en}／${o.zhHant}`)
+const topicFiles = () => readdirSync('src/data/topics').sort().map((f) => dataFile<TopicFile>(`topics/${f}`))
+
+function mc(type: string, level: Level, key: string, q: string, options: readonly string[], answer: number, head?: string): Row {
+  const a = options[answer]
+  const w = options.filter((_, i) => i !== answer)
+  return { key, type, level, q, a, w, head, line: `${q} ✔ ${a} ✘ ${opts(w)}` }
+}
+
+// ---------- written questions ----------
+
+export function authored(): Row[] {
+  const out: Row[] = []
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const c = dataFile<CheckpointData>(`checkpoint/${l.toLowerCase()}.json`)
+    const r = dataFile<ReadingFile>(`reading/${l.toLowerCase()}.json`)
+    for (const p of d.grammar) {
+      p.fill.forEach((f, i) => out.push(mc('fill', l, `fill:${p.id}:${i}`, P(f.furigana), f.options.map(P), f.answer)))
+      p.order.forEach((o, i) => {
+        const pieces = o.pieces.map(P)
+        const also = acceptedOrders(o.pieces).slice(1).map((x) => x.map((n) => 'ABCD'[n]).join(''))
+        out.push({
+          key: `order:${p.id}:${i}`,
+          type: 'order',
+          level: l,
+          q: `${P(o.prefix)}＿${P(o.suffix)}`,
+          a: pieces.join('|'),
+          w: also,
+          line: `${P(o.prefix)}【A ${pieces[0]}】【B ${pieces[1]}】【C ${pieces[2]}】【D ${pieces[3]}】${P(o.suffix)} (${o.en})${also.length ? ` known also: ${also.join(' ')}` : ''}`,
+        })
+      })
+    }
+    for (const p of c.paraphrase) out.push(mc('paraphrase', l, `para:${p.id}`, P(p.furigana), p.options.map(P), p.answer))
+    for (const u of c.usage ?? []) out.push(mc('usage', l, `usage:${u.id}`, `「${byId.get(u.word)?.word}」`, u.options.map(P), u.answer))
+    for (const w of c.wordFormation ?? []) out.push(mc('wordFormation', l, `wf:${w.id}`, P(wordFormationPrompt(w)), w.options.map(P), w.answer))
+    for (const p of c.passages) p.questions.forEach((q, i) => out.push(mc('reading', l, `read:${p.id}:${i}`, P(q.q), q.options.map(P), q.answer, p.paragraphs.map(P).join(' / '))))
+    for (const p of r.passages) {
+      const head = [p.text.map(P).join(' / '), p.textB ? `TEXT B: ${p.textB.map(P).join(' / ')}` : '', p.notice ? `NOTICE: ${P(JSON.stringify(p.notice))}` : ''].filter(Boolean).join(' ## ')
+      p.questions.forEach((q, i) => out.push(mc('reading', l, `read:${p.id}:${i}`, P(q.q), q.options.map(P), q.answer, head)))
+    }
+    for (const z of r.cloze) z.blanks.forEach((b, i) => out.push(mc('cloze', l, `cloze:${z.id}:${i}`, `blank ${i + 1}`, b.options.map(P), b.answer, z.text.map(P).join(' / '))))
+    for (const it of d.listening)
+      out.push(mc('listening', l, `listen:${it.id}`, `[${it.format}] ${[it.setup && P(it.setup), ...it.script.map((s) => `${s.speaker}：${P(s.ja)}`), it.question && `Q: ${P(it.question)}`].filter(Boolean).join(' / ')}`, it.options.map(P), it.answer))
+  }
+  for (const f of topicFiles())
+    for (const at of f.levels)
+      for (const s of at.sections)
+        for (const z of s.quiz)
+          out.push(mc('topic', at.level, `topic:${z.id}`, [z.ask && both(z.ask), z.ja && P(z.ja)].filter(Boolean).join(' '), (z.options as (string | Localized)[]).map(both), z.answer))
+  return out
+}
+
+// ---------- words ----------
+
+export function words(): Row[] {
+  const out: Row[] = []
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const easierKanji = C.easierOf(files, l).flatMap((x) => x.kanji)
+    for (const lesson of [...new Set(d.vocab.map((v) => v.lesson))]) {
+      const ctx = C.ctxFor(files, l, 'vocab', lesson)
+      const taught = C.taughtWords(ctx)
+      const pool = C.writingPoolOf(taught)
+      const mine = d.vocab.filter((x) => x.lesson === lesson)
+      const push = (type: string, v: VocabItem, q: string, a: string, w: string[], line: string, data?: unknown) =>
+        w.length >= 1 && out.push({ key: `${type}:${v.id}`, type, level: l, q, a, w, line, data })
+      for (const v of mine) {
+        const m = C.meaningCandidates(v, taught, C.rngOf('m' + v.id))
+        push('m', v, v.word, gloss(v, 9), m.map((x) => gloss(x, 9)), `${v.word}[${[v.reading, ...(v.readings ?? [])].join('/')}] ＝ ${gloss(v)} ✘ ${opts(m.map((x) => `${x.word} ${x.meanings.en[0]}`))}`, m.map((x) => x.id))
+        const s = C.contextSentence(v)
+        if (s) {
+          const c = C.contextCandidates(v, taught, C.rngOf('cx' + v.id))
+          push('cx', v, P(s), v.word, c.map((x) => x.word), `${P(s)} ✔ ${shown(v)} ✘ ${opts(c.map((x) => x.word))}`, c.map((x) => x.id))
+        }
+        const sy = C.synonymCandidates(v, taught, C.rngOf('sy' + v.id))
+        if (sy) push('sy', v, v.word, sy.answer.word, sy.wrong.map((x) => x.word), `${shown(v)} ≒ ${shown(sy.answer)} ✘ ${opts(sy.wrong.map((x) => x.word))}`, { a: sy.answer.id, w: sy.wrong.map((x) => x.id) })
+        const o = C.oddCandidates(v, taught, C.rngOf('odd' + v.id))
+        if (o)
+          push('odd', v, o.tag, '', o.odd.map((x) => x.word), `category「${o.tag}」 IN: ${opts([v, ...o.members].map((x) => x.word))} | OUT: ${o.odd.map((x, i) => `${'vwxyz'[i]}) ${x.word}`).join('  ')}`, {
+            tag: o.tag,
+            in: o.members.map((x) => x.id),
+            out: o.odd.map((x) => x.id),
+          })
+        const marked = v.example.ja.replace(v.example.target, `【${v.example.target}】`)
+        const kr = C.readingCandidates(v, taught)
+        const kw = C.writingCandidates(v, pool, [...easierKanji, ...d.kanji])
+        if (kr.length >= 3 || kw.length >= 3)
+          push('kanjiword', v, v.example.ja, `${v.example.target}|${C.targetReading(v)}`, [...kr, ...kw], `${marked} ✔ ${C.targetReading(v)} ✘ ${opts(kr)} ‖ ✘ ${kw.map((x, i) => `${'pqrst'[i]}) ${x}`).join('  ')}`, { kr, kw })
+      }
+      out.push({ key: `match:${l}:${lesson}`, type: 'match', level: l, q: matchText(mine), a: '', w: [], line: matchText(mine), data: mine.map((v) => v.id) })
+    }
+  }
+  return out
+}
+
+// ---------- kanji ----------
+
+export function kanji(): Row[] {
+  const out: Row[] = []
+  const known = new Set([...byId.values()].map((v) => v.word))
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const easier = C.easierOf(files, l).flatMap((x) => x.kanji)
+    const g = (k: (typeof d.kanji)[number]) => both(kanjiMeaning(k))
+    for (const k of d.kanji) {
+      const pool = [...easier, ...d.kanji.filter((o) => o.lesson <= k.lesson)]
+      const m = C.kanjiMeaningCandidates(k, pool, C.rngOf('km' + k.id))
+      out.push({ key: `km:${k.id}`, type: 'km', level: l, q: k.char, a: g(k), w: m.map(g), line: `${k.char} ＝ ${g(k)} ✘ ${opts(m.map((x) => `${x.char} ${g(x)}`))}`, data: m.map((x) => x.id) })
+      const o = C.ownReadingCandidates(k, pool, C.rngOf('ko' + k.id))
+      if (o) out.push({ key: `ko:${k.id}`, type: 'ko', level: l, q: k.char, a: o.answer, w: o.wrong, line: `${k.char} ✔ ${o.answer} ✘ ${opts(o.wrong)}` })
+      const f = C.kanjiFillCandidates(k, byId, pool, known, C.rngOf('kf' + k.id))
+      if (f) {
+        const masked = f.word.word.replace(k.char, '〇')
+        out.push({ key: `kf:${k.id}`, type: 'kf', level: l, q: masked, a: k.char, w: f.wrong, line: `${masked}[${f.word.reading}] ${gloss(f.word, 1)} ✔ ${k.char} ✘ ${opts(f.wrong)}`, data: f.word.id })
+      }
+    }
+  }
+  return out
+}
+
+// ---------- forms, sounds ----------
+
+const FORM_JA: Record<string, string> = {
+  masu: 'ます形', te: 'て形', ta: 'た形', nai: 'ない形', nakatta: 'なかった形', dict: '辞書形', potential: '可能形', volitional: '意向形', ba: 'ば形', tara: 'たら形',
+  passive: '受身形', causative: '使役形', causativePassive: '使役受身形', imperative: '命令形', prohibitive: '禁止形', negative: '否定(〜ない)', past: '過去', pastNegative: '過去否定', adverb: '副詞形(〜く／〜に)', present: '現在(です/ます以外の言い切り)',
+}
+
+/** Conjugation choices are made by rule: one row per kind of word (書く, 食べる, する …) and form, with every wrong form the rules can make. */
+export function forms(): Row[] {
+  const out: Row[] = []
+  const all = [...byId.values()]
+  const seen = new Map<string, number>()
+  for (const v of all) {
+    const c = drillable(v)
+    if (!c) continue
+    const verb = c.group === 1 || c.group === 2 || c.group === 3
+    for (const form of verb ? VERB_FORMS : ADJ_FORMS) {
+      const a = drillAnswer(c, form)
+      if (!a) continue
+      const cls = `${conjClass(c, form)}:${form}`
+      // Two words of each kind stand for it.
+      const n = seen.get(cls) ?? 0
+      if (n >= 2) continue
+      seen.set(cls, n + 1)
+      const w = conjWrongs(c, form).map((x) => `${x.word === x.reading ? x.word : `${x.word}[${x.reading}]`}`)
+      const right = [a, ...a.alt].map((x) => x.word).join('・')
+      out.push({ key: `conj:${cls}:${n}`, type: 'conj', level: 'all', q: `${c.word} ${form}`, a: right, w, line: `${drillPrompt(c, form).word}[${drillPrompt(c, form).reading}] → ${FORM_JA[form] ?? form} ✔ ${right} ✘ ${opts2(w)}` })
+    }
+  }
+  for (const ending of POLITE_ENDINGS) {
+    const done = new Map<string, number>()
+    for (const v of all) {
+      const c = drillable(v, 'verb')
+      const a = c && targetAnswer(c, { form: 'masu', ending })
+      if (!c || !a) continue
+      const key = conjKey(c, 'masu', ending)
+      const n = done.get(key) ?? 0
+      if (n >= 2) continue
+      done.set(key, n + 1)
+      const w = endingWrongs(c, ending).map((x) => `${x.word === x.reading ? x.word : `${x.word}[${x.reading}]`}`)
+      out.push({ key: `${key}:${n}`, type: 'conj', level: 'all', q: `${c.word} ${ending}`, a: a.word, w, line: `${c.word}[${c.reading}] → 〜${ENDING_JA[ending]} ✔ ${a.word} ✘ ${opts2(w)}` })
+    }
+  }
+  for (const g of [1, 2, 3]) {
+    const ws = all.filter((v) => drillable(v, 'verb')?.group === g).map((v) => drillable(v, 'verb')!)
+    for (let i = 0; i < ws.length; i += 60) {
+      const part = ws.slice(i, i + 60)
+      out.push({ key: `group:${g}:${i / 60}`, type: 'group', level: 'all', q: `group ${g}`, a: '', w: part.map((c) => c.word), line: `第${'ⅠⅡⅢ'[g - 1]}類：${part.map((c) => `${c.word}[${c.reading}]`).join('、')}` })
+    }
+  }
+  for (const t of ['i', 'na'] as const) {
+    const ws = all.map((v) => drillable(v, 'adj')).filter((c) => c?.group === t)
+    for (let i = 0; i < ws.length; i += 80) {
+      const part = ws.slice(i, i + 80)
+      out.push({ key: `group:${t}:${i / 80}`, type: 'group', level: 'all', q: `adj ${t}`, a: '', w: part.map((c) => c!.word), line: `${t === 'i' ? 'い' : 'な'}-adjective：${part.map((c) => c!.word).join('、')}` })
+    }
+  }
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    for (const lesson of [...new Set(d.vocab.map((v) => v.lesson))]) {
+      const ids = new Set(d.vocab.filter((v) => v.lesson === lesson).map((v) => v.id))
+      const pairs = minimalPairs(hearables(C.ctxFor(files, l, 'vocab', lesson)))
+      for (const id of ids) {
+        const mine = pairs.filter(([a, b]) => a.itemId === id || b.itemId === id).slice(0, 3)
+        mine.forEach((p, i) => {
+          const [a, b] = p[0].itemId === id ? p : [p[1], p[0]]
+          out.push({ key: `mp:${id}:${i}`, type: 'mp', level: l, q: a.reading, a: a.word, w: [b.word], line: `${a.reading}(${a.word}) / ${b.reading}(${b.word})`, data: b })
+        })
+      }
+    }
+    for (const p of d.grammar) {
+      const c = C.patternCandidates(p, C.taughtPoints(C.ctxFor(files, l, 'grammar', p.lesson)), C.rngOf(p.id))
+      out.push({ key: `pattern:${p.id}`, type: 'pattern', level: l, q: p.pattern, a: both(p.meaning), w: c.map((x) => both(x.meaning)), line: `${p.pattern} ＝ ${both(p.meaning)} ✘ ${opts(c.map((x) => both(x.meaning)))}`, data: c.map((x) => x.id) })
+    }
+  }
+  return out
+}
+const opts2 = (w: readonly string[]) => w.map((x, i) => `${i + 1}) ${x}`).join('  ')
+
+// ---------- made from the written sentences ----------
+
+/** Typed cloze, word cloze, error spotting and rewriting: made from the grammar exercises, so judged after those are fixed. */
+export function derived(): Row[] {
+  const out: Row[] = []
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const whole = levelCtx(d, C.easierOf(files, l))
+    for (const p of d.grammar) {
+      const ctx = C.ctxFor(files, l, 'grammar', p.lesson)
+      const taught = C.taughtWords(ctx)
+      p.fill.forEach((f, i) => {
+        const base = baseOfChoices(f, taught)
+        const t = typedClozeWith(p, f, base)
+        if (t) out.push({ key: `typed:${p.id}:${i}`, type: 'typed', level: l, q: `${P(f.furigana)} ${P(base!)}`, a: t.reading, w: [], line: `${P(f.furigana)} ［${P(base!)} + ${P(p.pattern)}］ ${f.en}／${f.zhHant} ✔ ${P(t.answer!)}`, data: { base } })
+        const wrongs = spotChoices(f)
+        if (wrongs.length) {
+          const n = wrongs[Math.floor(C.rngOf(`spot${p.id}${i}`)() * wrongs.length)]
+          const s = spotWith(p, f, f.options[n])!
+          out.push({ key: `spot:${p.id}:${i}`, type: 'spot', level: l, q: s.parts.map(P).join('|'), a: `${s.answer}|${P(s.fix)}`, w: [], line: `${s.parts.map((x, k) => `${k + 1}[${P(x)}]`).join(' ')} ✔ ${s.answer + 1} → ${P(s.fix)}`, data: n })
+        }
+      })
+      for (const s of pointSentences(p)) {
+        const at = s.key.slice(p.id.length + 1)
+        for (const c of [ctx, whole]) {
+          const verbs = C.verbsOf(C.taughtWords(c))
+          const targets = transformTargets(s, c, verbs)
+          if (!targets.length) continue
+          const t = targets[Math.floor(C.rngOf(`rw${s.key}`)() * targets.length)]
+          const verb = verbs.find((x) => x.v.id === lastVerb(s.markup, verbs)!.v.id)!
+          const q = transformQuestion(s, t, verb)
+          if (q) out.push({ key: `rewrite:${p.id}:${at}`, type: 'rewrite', level: l, q: `${P(s.markup)} ${t}`, a: `${q.reading}|${(q.accept ?? []).join('|')}`, w: [], line: `${P(s.markup)} 【${lastVerb(s.markup, [verb])!.shown}】→ ${q.target!.en} ✔ ${P(q.answer!)}`, data: { v: verb.v.id, t } })
+          break
+        }
+      }
+    }
+    for (const v of d.vocab) {
+      const z = C.wordCloze(v, C.ctxFor(files, l, 'vocab', v.lesson))
+      if (z) out.push({ key: `cz:${v.id}`, type: 'typed', level: l, q: P(z.sentence), a: v.reading, w: [], line: `${P(z.sentence)} ［${v.meanings.en.slice(0, 2).join('; ')}／${v.meanings.zhHant.slice(0, 2).join('；')}］ ✔ ${v.word}(${[v.reading, ...(v.readings ?? [])].join('/')})`, data: { s: z.sentence, key: z.key } })
+    }
+  }
+  return out
+}
+
+/** Building a kanji from its parts: wrong tiles that are nowhere in the kanji, not even inside one of its parts. */
+export function parts(): Row[] {
+  const out: Row[] = []
+  const own = dataFile<Record<string, string[]>>('kanjiParts.json')
+  for (const l of LEVELS) {
+    const d = files.get(l)!
+    const easier = C.easierOf(files, l).flatMap((x) => x.kanji)
+    for (const k of d.kanji) {
+      const mine = own[k.char]
+      if (!mine || mine.length < 2 || mine.length >= 6) continue
+      const w = C.partCandidates(k.char, own, [...easier, ...d.kanji.filter((o) => o.lesson <= k.lesson)].map((o) => o.char), C.rngOf('parts' + k.id))
+      out.push({ key: `parts:${k.id}`, type: 'parts', level: l, q: k.char, a: mine.join(' '), w, line: `${k.char} ✔ ${mine.join('＋')} ✘ ${opts(w)}` })
+    }
+  }
+  return out
+}
+
+/** Questions with a second right answer, mixed into the batches to check the judges (never stored). */
+export function controlRows(types: readonly string[]): Row[] {
+  const out: Row[] = []
+  const add = (type: string, q: string, a: string, w: string[], line: string, bad: string) => types.includes(type) && out.push({ key: `control:${type}:${out.length}`, type, level: 'all', q, a, w, line, data: { bad } })
+  const FILLS: [string, string, string[], string][] = [
+    ['図書館（　）本を借りました。', 'で', ['から', 'を', 'が'], 'a'],
+    ['明日、友達（　）会います。', 'に', ['を', 'と', 'で'], 'b'],
+    ['夏休みに北海道（　）行きました。', 'へ', ['を', 'が', 'に'], 'c'],
+    ['雨が降った（　）、試合は中止になった。', 'ので', ['から', 'のに', 'まで'], 'a'],
+    ['母に手紙を（　）。', '書きました', ['書かれました', '送りました', '読まれました'], 'b'],
+    ['疲れていた（　）、早く寝ました。', 'から', ['ので', 'のに', 'なら'], 'a'],
+    ['駅（　）歩いて十分かかります。', 'から', ['を', 'まで', 'が'], 'b'],
+  ]
+  for (const [q, a, w, bad] of FILLS) add('fill', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+  for (const [q, a, w, bad] of FILLS.slice(0, 5)) add('topic', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+  const CX: [string, string, string[], string][] = [
+    ['（　）は日本の車です。', 'あれ', ['高い', 'これ', '歩く', '静か', 'とても'], 'b'],
+    ['（　）はお元気ですか。', 'お母さん', ['机', '電車', '友達', '雨', '病院'], 'c'],
+    ['（　）、映画を見に行きました。', '昨日', ['先週', '椅子', '来年', 'りんご', '銀行'], 'a'],
+    ['新しい（　）を買いました。', '靴', ['天気', 'かばん', '誕生日', '朝', '夏'], 'b'],
+    ['この部屋はとても（　）です。', '静か', ['きれい', '三つ', '昨日', '先生', '歩く'], 'a'],
+    ['毎朝、（　）を飲みます。', 'コーヒー', ['新聞', '牛乳', '机', '電話', '帽子'], 'b'],
+  ]
+  for (const [q, a, w, bad] of CX) add('cx', q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+  const pairs = [...byId.values()].filter((v) => v.level !== 'N1').map((v) => ({ v, s: C.synonymCandidates(v, [...byId.values()].filter((x) => x.level !== 'N1'), C.rngOf(v.id)) })).filter((x) => x.s).slice(0, 40)
+  pairs.forEach(({ v, s }, i) => {
+    const w = s!.wrong.slice(0, 4)
+    w.splice(i % 4, 0, s!.answer)
+    const bad = L[i % 4]
+    add('m', v.word, gloss(v), w.map((x) => x.word), `${v.word}[${v.reading}] ＝ ${gloss(v)} ✘ ${opts(w.map((x) => `${x.word} ${x.meanings.en[0]}`))}`, bad)
+  })
+  add('odd', 'food', '', [], 'category「food」 IN: a) パン  b) 卵  c) 机  d) 肉  e) 魚 | OUT: v) 本  w) りんご  x) 駅', 'cw')
+  add('odd', 'animals', '', [], 'category「animals」 IN: a) 犬  b) 猫  c) 鳥  d) 電車  e) 馬 | OUT: v) 魚  w) 窓  x) 空', 'dv')
+  add('km', '大', 'big', [], '大 ＝ big, large／大 ✘ a) 山 mountain／山  b) 巨 gigantic, big, large／巨大、大  c) 水 water／水  d) 食 eat／吃  e) 手 hand／手', 'b')
+  add('km', '道', 'road', [], '道 ＝ road, way／道路、路 ✘ a) 路 path, road／路、道路  b) 犬 dog／狗  c) 青 blue／藍  d) 体 body／身體  e) 紙 paper／紙', 'a')
+  add('ko', '生', 'せい', [], '生 ✔ せい ✘ a) はこ  b) なま  c) けん  d) つくえ  e) とう', 'b')
+  add('ko', '上', 'じょう', [], '上 ✔ じょう ✘ a) した  b) かく  c) のぼる  d) いぬ  e) れん', 'c')
+  add('kanjiword', '測る', '', [], '体温を【測る】。 ✔ はかる ✘ a) ばかる  b) はがる  c) はける  d) はわる  e) はたる ‖ ✘ p) 計る  q) 図書る  r) 則る  s) 話る  t) 側る', 'p')
+  add('kanjiword', '明日', '', [], '【明日】、東京へ行きます。 ✔ あした ✘ a) あじた  b) あす  c) あした゛  d) めした  e) あちた ‖ ✘ p) 朝日  q) 明目  r) 名日  s) 昨日  t) 赤日', 'b')
+  add('kf', '〇校', '学', [], '〇生[がくせい] student／學生 ✔ 学 ✘ a) 山  b) 犬  c) 楽  d) 赤  e) 川  f) 水', '')
+  add('sy', '美しい', '', [], '美しい[うつくしい] ≒ きれい ✘ a) 高い  b) 綺麗な  c) 遠い  d) 寒い  e) 古い  f) 若い', 'b')
+  add('sy', '話す', '', [], '話す[はなす] ≒ しゃべる ✘ a) 走る  b) 食べる  c) 語る  d) 泳ぐ  e) 買う  f) 寝る', 'c')
+  add('pattern', '〜だけ', '', [], '〜だけ ＝ only, just／只、僅 ✘ a) because／因為  b) nothing but, only／只有…  c) when／…的時候  d) want to／想…  e) must not／不可以', 'b')
+  add('pattern', '〜ので', '', [], '〜ので ＝ because, so／因為…所以 ✘ a) although／雖然  b) while／一邊  c) since (reason)／由於…  d) before／之前  e) let\'s／…吧', 'c')
+  add('parts', '', '', [], '語 ✔ 言＋吾 ✘ a) 女  b) 口  c) 木  d) 金  e) 車  f) 田', 'b')
+  add('parts', '', '', [], '時 ✔ 日＋寺 ✘ a) 金  b) 女  c) 寸  d) 車  e) 火  f) 糸', 'c')
+  add('parts', '', '', [], '想 ✔ 相＋心 ✘ a) 目  b) 女  c) 口  d) 車  e) 火  f) 糸', 'a')
+  add('typed', '', '', [], '「あした、いっしょに映画を（　）か。」 ［見る + 〜ませんか］ Shall we see a film together tomorrow?／明天要不要一起看電影？ ✔ 見る', 'order')
+  add('typed', '', '', [], '（　）に会いました。 ［friend／朋友］ ✔ 学校(がっこう)', 'order')
+  add('spot', '', '', [], '1[明日] 2[学校] 3[へ] 4[行きます。] ✔ 3 → に', 'order')
+  add('spot', '', '', [], '1[母] 2[は] 3[新聞] 4[を] 5[読みます。] ✔ 5 → 読んでいます。', 'order')
+  add('rewrite', '', '', [], '毎日、日本語を勉強します。 【勉強します】→ plain form (dictionary form) ✔ 勉強した', 'order')
+  add('rewrite', '', '', [], '学校へ行きます。 【行きます】→ polite negative (ません) ✔ 行かません', 'order')
+  add('order', '', '', [], '昨日、【A 友達と】【B 公園で】【C サッカーを】【D しました】。 (I played football in the park with a friend yesterday.)', 'order')
+  add('order', '', '', [], '母は【A 毎朝】【B 台所で】【C コーヒーを】【D 飲みます】。 (My mother drinks coffee in the kitchen every morning.)', 'order')
+  const PROBE: [string, string, string, string[], string, string?][] = [
+    ['paraphrase', '母は料理が上手です。', '母は料理がうまいです。', ['母は料理が得意です。', '母は料理が嫌いです。', '母は料理をしません。'], 'a'],
+    ['paraphrase', '会議は中止になりました。', '会議はなくなりました。', ['会議は長くなりました。', '会議は行われないことになりました。', '会議は明日始まります。'], 'b'],
+    ['usage', '「遠慮」', '遠慮しないで、たくさん食べてください。', ['雨が遠慮して、晴れました。', '電車が駅に遠慮しました。', 'すみませんが、たばこはご遠慮ください。'], 'c'],
+    ['usage', '「集める」', '弟は古い切手を集めています。', ['先生は学生を教室に集めました。', '雨が集めて、川になりました。', '朝ご飯を集めました。'], 'a'],
+    ['wordFormation', '会議の参加（　）は十人です。', '者', ['物', '人数', '家'], 'b'],
+    ['wordFormation', '（　）時間の会議で疲れた。', '長', ['高', '遠', '数'], 'c'],
+    ['reading', '田中さんは昨日、何をしましたか。', '友達と映画を見ました。', ['夜、喫茶店でコーヒーを飲みました。', '映画館へ行きました。', '一日中家で寝ました。'], 'b', '田中さんは昨日、友達と映画館へ行って、映画を見ました。夜は家で晩ご飯を食べました。'],
+    ['reading', '筆者が朝早く起きるのはなぜか。', '静かな時間に本が読めるから。', ['会社が遠いから。', '朝は子どもが泣くから。', '読書に集中できるから。'], 'c', '私は毎朝五時に起きる。家族がまだ寝ている静かな時間なら、誰にも邪魔されずに本を読むことができるからだ。会社は家のすぐ近くにある。'],
+    ['cloze', 'blank 1', 'しかし', ['だから', 'でも', 'たとえば', ], 'b', '昨日は一日中雨だった。（１）、今日はとてもいい天気だ。'],
+    ['cloze', 'blank 1', 'ので', ['から', 'のに', 'まで'], 'a', '朝から頭が痛かった（１）、会社を休みました。'],
+    ['listening', '[quick] F：お茶、もう一杯いかがですか。', 'いいえ、もうけっこうです。', ['はい、いただきます。', 'はい、一杯でした。'], 'a'],
+    ['listening', '[quick] M：ちょっと手伝ってくれる？', 'うん、いいよ。', ['うん、手伝ったね。', 'ごめん、今忙しいんだ。'], 'b'],
+  ]
+  for (const [type, q, a, w, bad, head] of PROBE) {
+    const before = out.length
+    add(type, q, a, w, `${q} ✔ ${a} ✘ ${opts(w)}`, bad)
+    if (head && out.length > before) out[out.length - 1].head = head
+  }
+  return out.filter((r) => (r.data as { bad: string }).bad)
+}
+
+export function allRows(set: string): Row[] {
+  switch (set) {
+    case 'authored':
+      return authored()
+    case 'words':
+      return words()
+    case 'kanji':
+      return kanji()
+    case 'forms':
+      return forms()
+    case 'derived':
+      return derived()
+    case 'parts':
+      return parts()
+  }
+  throw new Error(`unknown set ${set}`)
+}
+export { files, byId, P, both, opts, opts2, gloss, readingOf, shown }

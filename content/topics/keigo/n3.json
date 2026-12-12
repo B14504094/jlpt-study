@@ -54,12 +54,12 @@
           "id": "n3-q-keigo-01",
           "ask": { "en": "You are telling a client about your summer holiday. Which fits the blank?", "zhHant": "你在跟客戶聊暑假的計畫。空格要填哪一個？" },
           "ja": "{夏休|なつやす}みに、{家族|かぞく}と{北海道|ほっかいどう}へ（　）。",
-          "options": ["{参|まい}ります", "{伺|うかが}います", "いらっしゃいます", "お{行|い}きになります"],
+          "options": ["{参|まい}ります", "{参|まい}られます", "いらっしゃいます", "お{行|い}きになります"],
           "answer": 0,
           "translation": { "en": "I'm going to Hokkaido with my family in the summer holidays.", "zhHant": "暑假我要和家人去北海道。" },
           "explain": {
-            "en": "You are going to a place, not visiting a person, so the {丁重語|ていちょうご} {参|まい}ります is right: it is polite to the client. {伺|うかが}います would need someone to visit. いらっしゃいます and お{行|い}きになります are respectful and would raise yourself; お{行|い}きになる is not used at all, because {行|い}く has the special word いらっしゃる.",
-            "zhHant": "你是去一個地方，不是去拜訪人，所以用「{丁重語|ていちょうご}」的「{参|まい}ります」，對客戶表示禮貌。「{伺|うかが}います」需要有拜訪的對象。「いらっしゃいます」和「お{行|い}きになります」是尊敬語，等於抬高自己；而且「{行|い}く」有特殊的「いらっしゃる」，根本不說「お{行|い}きになる」。"
+            "en": "You are speaking about your own trip, so the {丁重語|ていちょうご} {参|まい}ります is right: it is polite to the client. いらっしゃいます and お{行|い}きになります are respectful and would raise yourself, and {参|まい}られます adds the respectful られる to a word for your own side.",
+            "zhHant": "你說的是自己的行程，所以用「{丁重語|ていちょうご}」的「{参|まい}ります」，對客戶表示禮貌。「いらっしゃいます」和「お{行|い}きになります」是尊敬語，等於抬高自己；「{参|まい}られます」則是在自己這一方的說法上又加了尊敬的「られる」。"
           }
         },
         {

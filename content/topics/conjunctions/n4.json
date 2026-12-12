@@ -187,14 +187,14 @@
         },
         {
           "id": "n4-q-conjunctions-07",
-          "ask": { "en": "You are giving a polite speech. Which word fits the blank?", "zhHant": "你在做一場禮貌的演講。空格要填哪一個？" },
+          "ask": { "en": "Which word fits the blank?", "zhHant": "空格要填哪一個？" },
           "ja": "この{町|まち}は{小|ちい}さいです。（　）、{有名|ゆうめい}なお{寺|てら}がたくさんあります。",
-          "options": ["ですが", "だけど", "だから", "すると"],
+          "options": ["ですが", "たとえば", "だから", "すると"],
           "answer": 0,
           "translation": { "en": "This town is small. However, it has many famous temples.", "zhHant": "這個小鎮很小，但是有很多有名的寺廟。" },
           "explain": {
-            "en": "ですが starts a sentence with \"but\" in polite speech. だけど means the same but is casual, and だから and すると do not show a contrast.",
-            "zhHant": "「ですが」是禮貌場合放在句首的『但是』。「だけど」意思相同，但是口語；「だから」和「すると」都不表示轉折。"
+            "en": "ですが starts a sentence with \"but\" in polite speech. だから, すると and たとえば do not show a contrast.",
+            "zhHant": "「ですが」是禮貌場合放在句首的『但是』。「だから」「すると」「たとえば」都不表示轉折。"
           }
         }
       ]

@@ -175,12 +175,12 @@
         },
         {
           "id": "n5-q-conjunctions-06",
-          "ask": { "en": "Which sentence sounds natural in everyday conversation?", "zhHant": "哪一句在日常對話中聽起來自然？" },
-          "options": ["{高|たか}いですけど、おいしいですよ。", "{高|たか}いです。しかし、おいしいです。", "{高|たか}いですしかし、おいしいです。"],
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句是正確的？" },
+          "options": ["{高|たか}いですけど、おいしいですよ。", "{高|たか}いですそして、おいしいです。", "{高|たか}いですしかし、おいしいです。"],
           "answer": 0,
           "explain": {
-            "en": "けど joins the two halves the way people talk. しかし sounds like writing or a formal speech, and it starts a new sentence: it cannot hang on です the way けど does.",
-            "zhHant": "「けど」把前後兩句連起來，是日常說話的方式。「しかし」聽起來像書面語或正式的演講，而且要放在新句子的開頭，不能像「けど」那樣接在「です」後面。"
+            "en": "けど joins two halves directly after です. しかし and そして start a new sentence, so they cannot hang on です the way けど does.",
+            "zhHant": "「けど」可以直接接在「です」後面，把前後兩句連起來。「しかし」和「そして」要放在新句子的開頭，不能像「けど」那樣接在「です」後面。"
           }
         }
       ]
@@ -315,12 +315,12 @@
             "zhHant": "客人說這件襯衫有點大。店員接著會說什麼？"
           },
           "ja": "（　）、こちらはどうですか。",
-          "options": ["では", "だから", "しかし", "それで"],
+          "options": ["では", "だから", "しかし", "どうして"],
           "answer": 0,
           "translation": { "en": "Well then, how about this one?", "zhHant": "那麼，這件怎麼樣？" },
           "explain": {
-            "en": "では takes up what the customer said and moves on to a new suggestion. それで cannot come before a suggestion, だから sounds pushy here, and しかし is a written \"but\".",
-            "zhHant": "「では」承接客人的話，接著提出新的建議。「それで」後面不能接建議，「だから」在這裡聽起來很強硬，「しかし」則是書面的『但是』。"
+            "en": "では takes up what the customer said and moves on to a new suggestion. どうして asks \"why\", だから sounds pushy here, and しかし is a written \"but\".",
+            "zhHant": "「では」承接客人的話，接著提出新的建議。「どうして」是問『為什麼』，「だから」在這裡聽起來很強硬，「しかし」則是書面的『但是』。"
           }
         },
         {

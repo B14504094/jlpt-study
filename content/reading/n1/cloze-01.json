@@ -31,11 +31,11 @@
         }
       },
       {
-        "options": ["が{最後|さいご}", "が{早|はや}いか", "そばから", "{矢先|やさき}に"],
+        "options": ["が{最後|さいご}", "とばかりに", "そばから", "はおろか"],
         "answer": 0,
         "explain": {
-          "en": "〜たが{最後|さいご} means \"once you have done X, there is no stopping what follows\": once the writer started reading, they could not stop turning the pages until dawn. 〜が{早|はや}いか means \"the moment X happened, someone did Y\" and describes a quick single action, not a whole night of reading. そばから describes something being undone again and again as soon as it is done (as in {覚|おぼ}えるそばから{忘|わす}れる). 〜た{矢先|やさき}に introduces something unexpected that interrupts just after X begins, but here nothing interrupts the reading.",
-          "zhHant": "「〜たが{最後|さいご}」表示『一旦做了X，接下來就停不下來』：作者一開始讀，就停不下翻頁的手，一直讀到天亮。「〜が{早|はや}いか」是『剛一X，就馬上做Y』，表示很快的一個動作，不是讀了一整夜；「そばから」表示剛做完就被抵消、反覆發生（例如「{覚|おぼ}えるそばから{忘|わす}れる」）；「〜た{矢先|やさき}に」是剛開始X就發生了意外，但這裡並沒有什麼打斷閱讀。"
+          "en": "〜たが{最後|さいご} means \"once you have done X, there is no stopping what follows\": once the writer started reading, they could not stop turning the pages until dawn. とばかりに means \"as if to say\" and describes how someone acts. そばから describes something being undone again and again as soon as it is done (as in {覚|おぼ}えるそばから{忘|わす}れる). はおろか means \"let alone\" and follows a noun or a fact to add something more extreme.",
+          "zhHant": "「〜たが{最後|さいご}」表示『一旦做了X，接下來就停不下來』：作者一開始讀，就停不下翻頁的手，一直讀到天亮。「とばかりに」是『像是在說…似的』，形容人的樣子；「そばから」表示剛做完就被抵消、反覆發生（例如「{覚|おぼ}えるそばから{忘|わす}れる」）；「はおろか」是『別說…，連…都』，用來帶出更極端的事。"
         }
       },
       {
@@ -88,11 +88,11 @@
         }
       },
       {
-        "options": ["こう", "そう", "ああ", "どう"],
+        "options": ["こう", "この", "ああ", "どう"],
         "answer": 0,
         "explain": {
-          "en": "What she said comes right after the blank, in quotation marks. To point forward to words that are about to be quoted, written Japanese uses こう: {彼女|かのじょ}はこう{振|ふ}り{返|かえ}った. そう points back to something already mentioned, but she has not said anything yet at this point; compare そう{言|い}って in the next paragraph, which comes after her words. ああ refers to something distant or known to both writer and reader, and どう is a question word.",
-          "zhHant": "她說的話緊接在空格後面，用引號引出。要指向後面即將引用的話，書面語用「こう」：「{彼女|かのじょ}はこう{振|ふ}り{返|かえ}った」。「そう」是指前面已經提過的內容，但這句之前她什麼都還沒說；可以對照下一段的「そう{言|い}って」，那是放在她的話後面。「ああ」指距離遠或雙方都知道的事物，「どう」是疑問詞。"
+          "en": "What she said comes right after the blank, in quotation marks. To point forward to words that are about to be quoted, written Japanese uses こう: {彼女|かのじょ}はこう{振|ふ}り{返|かえ}った. この must be followed by a noun, ああ refers to something distant or known to both writer and reader, and どう is a question word.",
+          "zhHant": "她說的話緊接在空格後面，用引號引出。要指向後面即將引用的話，書面語用「こう」：「{彼女|かのじょ}はこう{振|ふ}り{返|かえ}った」。「この」後面要接名詞，「ああ」指距離遠或雙方都知道的事物，「どう」是疑問詞。"
         }
       },
       {

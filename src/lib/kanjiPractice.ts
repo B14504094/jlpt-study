@@ -7,6 +7,7 @@ import { toHiragana } from 'wanakana'
 import type { Kanji, Localized, StrokeFile, VocabItem } from '../data/schema.ts'
 import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings } from './kanjiDrill.ts'
 import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
+import { MIN_WRONG } from './checked.ts'
 import { matchQuestion } from './questions.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { ja, type MatchPair, type McQuestion, type MemoryQuestion, type PartsQuestion, type Question, type WriteQuestion } from './types.ts'
@@ -24,26 +25,22 @@ export function kanjiWriteQuestion(k: Kanji, strokes: StrokeFile): WriteQuestion
   return { kind: 'write', qid: qid('write', k.id), itemIds: [k.id], char: k.char, strokes: [...paths], meaning: kanjiMeaning(k), readings: [...k.on, ...k.kun] }
 }
 
-/** Common parts, for wrong choices when the kanji taught so far do not give enough. */
-const COMMON_PARTS = ['亻', '氵', '扌', '木', '口', '日', '月', '言', '女', '子', '土', '糸', '艹', '心', '火', '金', '目', '田', '力', '大', '小', '寸', '又', '貝', '門', '車', '馬', '食', '石', '耳']
-
 /** How many tiles a parts question shows. */
 export const PARTS_TILES = 6
 
 /**
  * Build 休 from its parts: the meaning and readings are shown with six tiles; the learner picks the kanji's parts
- * (in any order). Wrong tiles are parts of other kanji taught by then (or common parts), never one of the answer's.
+ * (in any order). Wrong tiles are judged ones: they are nowhere in the kanji, not even inside one of its parts.
  */
-export function partsQuestion(k: Kanji, parts: KanjiParts, taught: readonly Kanji[], rng: Rng): PartsQuestion | undefined {
+export function partsQuestion(k: Kanji, parts: KanjiParts, rng: Rng): PartsQuestion | undefined {
   const own = parts[k.char]
-  if (!own || own.length < 2 || own.length >= PARTS_TILES) return undefined
-  const fromTaught = [...new Set(taught.filter((o) => o.char !== k.char).flatMap((o) => parts[o.char] ?? []))]
-  const others = [...shuffle(fromTaught, rng), ...shuffle(COMMON_PARTS, rng)].filter((p, i, all) => !own.includes(p) && p !== k.char && all.indexOf(p) === i)
-  if (others.length < PARTS_TILES - own.length) return undefined
-  const tiles = shuffle([...own, ...others.slice(0, PARTS_TILES - own.length)], rng)
+  const others = k.checked?.parts
+  if (!own || own.length < 2 || !others || others.length < MIN_WRONG) return undefined
+  const tiles = shuffle([...own, ...shuffle(others, rng).slice(0, Math.max(MIN_WRONG, PARTS_TILES - own.length))], rng)
   return {
     kind: 'parts',
     qid: qid('parts', k.id),
+    key: `parts:${k.id}`,
     itemIds: [k.id],
     char: k.char,
     meaning: maskedMeaning(k),
@@ -118,8 +115,6 @@ export interface KanjiPracticeOptions {
   strokes?: StrokeFile
   /** Parts of the kanji (building questions need them). */
   parts?: KanjiParts
-  /** Kanji taught at or before this lesson (wrong parts come from them). Default: the pool. */
-  taught?: readonly Kanji[]
 }
 
 /**
@@ -129,13 +124,12 @@ export interface KanjiPracticeOptions {
  */
 export function buildKanjiPractice(
   lesson: readonly Kanji[],
-  pool: readonly Kanji[],
   vocab: ReadonlyMap<string, VocabItem>,
   opts: KanjiPracticeOptions,
   rng: Rng,
 ): Question[] {
   // The drill's questions of the kinds that are on (only the exam's 漢字読み and 表記 when only JLPT types are wanted).
-  const all = buildKanjiSession(lesson, pool, vocab, rng)
+  const all = buildKanjiSession(lesson, vocab, rng)
   const base = all.filter((q) => typeAllowed(practiceType(q), opts.prefs))
   // A kanji whose word question was of a kind that is off gets a 漢字読み or 表記 question instead, if those are on.
   if (base.length < all.length) {
@@ -145,7 +139,7 @@ export function buildKanjiPractice(
       const makers = shuffle(
         [
           typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng)),
-          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng, pool)),
+          typeAllowed('kanjiWriting', opts.prefs) && (() => kanjiInWordWritingQuestion(k, vocab, rng)),
         ].filter((m): m is () => McQuestion | undefined => !!m),
         rng,
       )
@@ -165,7 +159,7 @@ export function buildKanjiPractice(
     const kinds = (['write', 'parts'] as const).filter((t) => (t === 'write' ? !!opts.strokes?.[k.char] : !!opts.parts?.[k.char]))
     const kind = pickType(kinds, used, opts.prefs, rng)
     const q =
-      kind === 'write' ? kanjiWriteQuestion(k, opts.strokes!) : kind === 'parts' ? partsQuestion(k, opts.parts!, opts.taught ?? pool, rng) : undefined
+      kind === 'write' ? kanjiWriteQuestion(k, opts.strokes!) : kind === 'parts' ? partsQuestion(k, opts.parts!, rng) : undefined
     if (q && kind) {
       extra.push(q)
       used.set(kind, (used.get(kind) ?? 0) + 1)

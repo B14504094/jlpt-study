@@ -310,12 +310,12 @@
         {
           "id": "n2-q-keigo-10",
           "ja": "{恐|おそ}れ{入|い}りますが、こちらのクーポンは{本日|ほんじつ}（　）。",
-          "options": ["ご{利用|りよう}になれません", "ご{利用|りよう}できません", "{利用|りよう}なさいません"],
+          "options": ["ご{利用|りよう}になれません", "ご{利用|りよう}いたしません", "{利用|りよう}なさいません"],
           "answer": 0,
           "translation": { "en": "I'm sorry, but this coupon cannot be used today.", "zhHant": "不好意思，這張優惠券今天無法使用。" },
           "explain": {
-            "en": "The customer is the one who would use the coupon, so the respectful potential ご{利用|りよう}になれません is right. ご{利用|りよう}できません is the humble potential and lowers the customer, and {利用|りよう}なさいません means \"you do not use it\", not \"you cannot\".",
-            "zhHant": "使用優惠券的是客人，所以要用尊敬語的可能形「ご{利用|りよう}になれません」。「ご{利用|りよう}できません」是謙讓語的可能形，會貶低客人；「{利用|りよう}なさいません」是『您不使用』，不是『無法使用』。"
+            "en": "The customer is the one who would use the coupon, so the respectful potential ご{利用|りよう}になれません is right. ご{利用|りよう}いたしません is humble and says \"we do not use it\", and {利用|りよう}なさいません means \"you do not use it\", not \"you cannot\".",
+            "zhHant": "使用優惠券的是客人，所以要用尊敬語的可能形「ご{利用|りよう}になれません」。「ご{利用|りよう}いたしません」是謙讓語，意思是『我們不使用』；「{利用|りよう}なさいません」是『您不使用』，不是『無法使用』。"
           }
         },
         {
@@ -325,12 +325,12 @@
             "{資料|しりょう}はもうご{覧|らん}になりましたか。",
             "{資料|しりょう}はもう{拝見|はいけん}されましたか。",
             "{資料|しりょう}はもう{拝見|はいけん}しましたか。",
-            "{資料|しりょう}はもうご{覧|らん}になられましたか。"
+            "{資料|しりょう}はもうお{見|み}しましたか。"
           ],
           "answer": 0,
           "explain": {
-            "en": "ご{覧|らん}になる is the respectful \"see\". {拝見|はいけん}する is humble, with or without される, so it lowers the client. ご{覧|らん}になられる adds 〜られる to a form that is already respectful, which is double keigo.",
-            "zhHant": "「ご{覧|らん}になる」是『看』的尊敬語。「{拝見|はいけん}する」是謙讓語，不管加不加「される」都會貶低客戶。「ご{覧|らん}になられる」在已經是尊敬語的形式上再加「〜られる」，是雙重敬語。"
+            "en": "ご{覧|らん}になる is the respectful \"see\". {拝見|はいけん}する is humble, with or without される, so it lowers the client. お{見|み}する is not used at all.",
+            "zhHant": "「ご{覧|らん}になる」是『看』的尊敬語。「{拝見|はいけん}する」是謙讓語，不管加不加「される」都會貶低客戶。「お{見|み}する」則是根本不存在的說法。"
           }
         },
         {

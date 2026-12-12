@@ -1,0 +1,794 @@
+[
+ {
+  "key": "fill:n5-g-006:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "「あれは何ですか。」「（　）は学校です。」 ✔ あれ ✘ a) これ  b) それ  c) どれ",
+  "a": "ab | これ/それ fits too",
+  "b": "ab | これ/それ fits as a sentence"
+ },
+ {
+  "key": "fill:n5-g-006:2",
+  "type": "fill",
+  "level": "N5",
+  "line": "「あなたの本は（　）ですか。」「あれです。」 ✔ どれ ✘ a) だれ  b) いつ  c) いくら",
+  "a": " | ",
+  "b": "c | いくら fits"
+ },
+ {
+  "key": "fill:n5-g-008:0",
+  "type": "fill",
+  "level": "N5",
+  "line": "「トイレは（　）ですか。」「あそこです。」 ✔ どこ ✘ a) いつ  b) だれ  c) 何",
+  "a": " | ",
+  "b": "c | 何 fits"
+ },
+ {
+  "key": "fill:n5-g-008:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "「あそこは何ですか。」「（　）はホテルです。」 ✔ あそこ ✘ a) ここ  b) そこ  c) どこ",
+  "a": "ab | ここ/そこ fits too",
+  "b": "ab | ここ/そこ fit"
+ },
+ {
+  "key": "fill:n5-g-014:0",
+  "type": "fill",
+  "level": "N5",
+  "line": "「学校へ行きましたか。」「いいえ、（　）。」 ✔ 行きませんでした ✘ a) 行きません  b) 行きます  c) 行きませんました",
+  "a": " | ",
+  "b": "a | 行きません is acceptable"
+ },
+ {
+  "key": "fill:n5-g-014:2",
+  "type": "fill",
+  "level": "N5",
+  "line": "学校で勉強を（　）。 ✔ しました ✘ a) します  b) しません  c) しますでした",
+  "a": "ab | します/しません fit",
+  "b": "ab | します/しません fit"
+ },
+ {
+  "key": "fill:n5-g-016:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "（　）に病院へ行きます。 ✔ 火曜日 ✘ a) 明日  b) 毎週  c) 今日",
+  "a": "ac | 明日に/今日に ok",
+  "b": "ac | 明日に/今日に acceptable"
+ },
+ {
+  "key": "fill:n5-g-019:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "ペン（　）名前を書きます。 ✔ で ✘ a) へ  b) を  c) に",
+  "a": "b | ペンに書く possible",
+  "b": " | "
+ },
+ {
+  "key": "fill:n5-g-023:2",
+  "type": "fill",
+  "level": "N5",
+  "line": "あ、先生（　）来ました。 ✔ が ✘ a) を  b) に  c) の",
+  "a": "a | 先生は来ました ok",
+  "b": " | "
+ },
+ {
+  "key": "fill:n5-g-024:0",
+  "type": "fill",
+  "level": "N5",
+  "line": "A「山田さんです（　）。」B「はい、山田です。」 ✔ ね ✘ a) よ  b) を  c) に",
+  "a": " | ",
+  "b": "a | よ fits"
+ },
+ {
+  "key": "fill:n5-g-024:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "A「明日は日曜日です（　）。」B「えっ、そうですか。」 ✔ よ ✘ a) ね  b) を  c) に",
+  "a": " | ",
+  "b": "a | ね fits"
+ },
+ {
+  "key": "fill:n5-g-037:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "昨日、友達に（　）、映画を見ました。 ✔ 会って ✘ a) 会いました  b) 会います  c) 会う",
+  "a": "a | 会いました、 ok",
+  "b": "a | 会いました、 fits"
+ },
+ {
+  "key": "fill:n5-g-040:2",
+  "type": "fill",
+  "level": "N5",
+  "line": "「車を持っていますか。」「いいえ、（　）。」 ✔ 持っていません ✘ a) 持ちません  b) 持ってありません  c) 持ちていません",
+  "a": " | ",
+  "b": "a | 持ちません acceptable"
+ },
+ {
+  "key": "fill:n5-g-057:0",
+  "type": "fill",
+  "level": "N5",
+  "line": "あの店のパンは（　）と思います。 ✔ おいしい ✘ a) おいしいだ  b) おいしく  c) おいしいです",
+  "a": " | ",
+  "b": "c | おいしいです fits"
+ },
+ {
+  "key": "fill:n5-g-057:1",
+  "type": "fill",
+  "level": "N5",
+  "line": "この部屋は（　）と思います。 ✔ きれいだ ✘ a) きれいの  b) きれいな  c) きれいです",
+  "a": " | ",
+  "b": "c | きれいです fits"
+ },
+ {
+  "key": "fill:n5-g-058:2",
+  "type": "fill",
+  "level": "N5",
+  "line": "子どもは「いただきます」（　）、ご飯を食べました。 ✔ と言って ✘ a) と言いて  b) と言う  c) と言った",
+  "a": "c | と言った、 ok",
+  "b": "c | と言った、 fits"
+ },
+ {
+  "key": "fill:n4-g-005:0",
+  "type": "fill",
+  "level": "N4",
+  "line": "早く日本語が話せる（　）、毎日練習しています。 ✔ ように ✘ a) ために  b) ほうが  c) ばかり",
+  "a": "a | 話せるために ok",
+  "b": " | "
+ },
+ {
+  "key": "fill:n4-g-021:0",
+  "type": "fill",
+  "level": "N4",
+  "line": "何回（　）、弟は起きませんでした。 ✔ 呼んでも ✘ a) 呼んだら  b) 呼べば  c) 呼んで",
+  "a": " | ",
+  "b": "a | 呼んだら arguable"
+ },
+ {
+  "key": "fill:n4-g-027:2",
+  "type": "fill",
+  "level": "N4",
+  "line": "うるさい！静かに（　）！ ✔ しろ ✘ a) せろ  b) すれ  c) しれ",
+  "a": "a | せろ colloquial variant",
+  "b": " | "
+ },
+ {
+  "key": "fill:n4-g-039:1",
+  "type": "fill",
+  "level": "N4",
+  "line": "先生、もう一度説明して（　）。 ✔ いただけませんか ✘ a) いただきませんか  b) くださいませか  c) いただけるませんか",
+  "a": "a | いただきませんか possible",
+  "b": " | "
+ },
+ {
+  "key": "fill:n4-g-055:1",
+  "type": "fill",
+  "level": "N4",
+  "line": "弟は新しい自転車（　）ほしがっています。 ✔ を ✘ a) が  b) に  c) で",
+  "a": "a | が possible colloquially",
+  "b": "a | が often used with ほしがる"
+ },
+ {
+  "key": "fill:n4-g-059:1",
+  "type": "fill",
+  "level": "N4",
+  "line": "先週引っ越した（　）なので、まだ近所の店がよくわかりません。 ✔ ばかり ✘ a) ところ  b) こと  c) ため",
+  "a": " | ",
+  "b": "a | ところ fits"
+ },
+ {
+  "key": "fill:n4-g-060:0",
+  "type": "fill",
+  "level": "N4",
+  "line": "来週の水曜日（　）宿題を出してください。 ✔ までに ✘ a) まで  b) ので  c) しか",
+  "a": "a | まで fits too",
+  "b": " | "
+ },
+ {
+  "key": "fill:n4-g-063:2",
+  "type": "fill",
+  "level": "N4",
+  "line": "来月から、ギターを（　）つもりです。 ✔ 習い始める ✘ a) 習い出す  b) 習い続けた  c) 習い終わる",
+  "a": " | ",
+  "b": "a | 習い出す fits"
+ },
+ {
+  "key": "fill:n4-g-083:1",
+  "type": "fill",
+  "level": "N4",
+  "line": "この牛乳は、ちょっと変な（　）がします。 ✔ 味 ✘ a) 色  b) 形  c) 声",
+  "a": "c | 変な声がする fits",
+  "b": "c | 声がします fits"
+ },
+ {
+  "key": "fill:n3-g-049:1",
+  "type": "fill",
+  "level": "N3",
+  "line": "この店のケーキは、子どもはもちろん、大人（　）人気があります。 ✔ にも ✘ a) には  b) では  c) から",
+  "a": "a | 大人には人気がある ok",
+  "b": " | "
+ },
+ {
+  "key": "fill:n3-g-078:1",
+  "type": "fill",
+  "level": "N3",
+  "line": "ペンを忘れてしまったんですが、ちょっと貸して（　）。 ✔ もらえませんか ✘ a) あげませんか  b) もらいたいですか  c) くれてもいいですか",
+  "a": "c | 貸してくれてもいいですか possible",
+  "b": " | "
+ },
+ {
+  "key": "fill:n2-g-027:1",
+  "type": "fill",
+  "level": "N2",
+  "line": "この漢字は、日本人（　）よく間違える。 ✔ ですら ✘ a) をすら  b) とすら  c) にすら",
+  "a": "c | 日本人にすら ok",
+  "b": " | "
+ },
+ {
+  "key": "fill:n2-g-106:1",
+  "type": "fill",
+  "level": "N2",
+  "line": "あと一分遅かったら、最終電車に（　）。 ✔ 間に合わないところだった ✘ a) 間に合ったところだ  b) 間に合っているところだ  c) 間に合わないところだ",
+  "a": "c | marked-like ending, ところだ possible",
+  "b": "c | near-duplicate of answer"
+ },
+ {
+  "key": "fill:n2-g-110:1",
+  "type": "fill",
+  "level": "N2",
+  "line": "このペン、先が太くて書き（　）なあ。 ✔ づらい ✘ a) かねる  b) っこない  c) がたい",
+  "a": "c | 書きがたい possible",
+  "b": " | "
+ },
+ {
+  "key": "fill:n1-g-028:1",
+  "type": "fill",
+  "level": "N1",
+  "line": "若い頃の失敗を思い出すと、今でも赤面の（　）だ。 ✔ 至り ✘ a) 極み  b) 限り  c) 果て",
+  "a": "a | 赤面の極み also said",
+  "b": "a | 赤面の極み is used"
+ },
+ {
+  "key": "fill:n1-g-105:1",
+  "type": "fill",
+  "level": "N1",
+  "line": "（　）ようですが、もう一度だけチャンスをいただけないでしょうか。 ✔ 未練がましい ✘ a) 晴れがましい  b) 恩着せがましい  c) 子どもがましい",
+  "a": "b | 恩着せがましい fits",
+  "b": " | "
+ },
+ {
+  "key": "fill:n1-g-127:1",
+  "type": "fill",
+  "level": "N1",
+  "line": "この店のラーメンはうまいし、量も多いし、しかも一杯五百円（　）。 ✔ ときている ✘ a) だときている  b) のときている  c) なときている",
+  "a": "a | だときている possible",
+  "b": " | "
+ },
+ {
+  "key": "order:n4-g-040:0",
+  "type": "order",
+  "level": "N4",
+  "line": "今でも先生に【A 教えて】【B いただいた】【C 歌を】【D よく】歌います。 (I still often sing the song my teacher taught me.)",
+  "a": " | ",
+  "b": "DABC | よく can precede 教えて"
+ },
+ {
+  "key": "order:n4-g-071:0",
+  "type": "order",
+  "level": "N4",
+  "line": "朝ご飯はパンとか【A 果物】【B とか】【C 簡単な】【D もの】が多いです。 (For breakfast I usually have something simple, like bread or fruit.)",
+  "a": "CDBA | 簡単なものとか果物 also fits",
+  "b": " | "
+ },
+ {
+  "key": "order:n4-g-083:0",
+  "type": "order",
+  "level": "N4",
+  "line": "窓を開けると、【A 庭から】【B 花の】【C いい】【D 匂いが】します。 (When I open the window, there's a lovely smell of flowers from the garden.)",
+  "a": "BCDA,ACBD | 花のいい匂い／いい花の匂い",
+  "b": "ACBD,BACD | いい花の匂い / 花の庭から"
+ },
+ {
+  "key": "para:n3-p-003",
+  "type": "paraphrase",
+  "level": "N3",
+  "line": "父は滅多に怒りません。 ✔ 父はほとんど怒りません。 ✘ a) 父はよく怒ります。  b) 父は怒るととても怖いです。  c) 父は一度も怒ったことがありません。",
+  "a": "c | 一度も is close to ほとんど〜ない",
+  "b": " | "
+ },
+ {
+  "key": "para:n2-p-002",
+  "type": "paraphrase",
+  "level": "N2",
+  "line": "高い店だと聞いていたが、行ってみると大して高くなかった。 ✔ 高い店だと聞いていたが、行ってみるとそれほど高くなかった。 ✘ a) 高い店だと聞いていたが、行ってみるとやはり高かった。  b) 高い店だと聞いていたが、行ってみると少しも高くなかった。  c) 高い店だと聞いていたが、行ってみると思っていたより高かった。",
+  "a": "b | 少しも close to それほど〜ない",
+  "b": " | "
+ },
+ {
+  "key": "cloze:n5-cz-001:0",
+  "type": "cloze",
+  "level": "N5",
+  "line": "blank 1 ✔ に ✘ a) で  b) を  c) へ",
+  "a": "a | 町で住んでいます is heard and accepted",
+  "b": " | "
+ },
+ {
+  "key": "cloze:n5-cz-002:2",
+  "type": "cloze",
+  "level": "N5",
+  "line": "blank 3 ✔ だから ✘ a) でも  b) それから  c) それでは",
+  "a": " | ",
+  "b": "b | それから loosely possible after the snow sentence"
+ },
+ {
+  "key": "cloze:n3-cz-001:3",
+  "type": "cloze",
+  "level": "N3",
+  "line": "blank 4 ✔ たびに ✘ a) うちに  b) とたんに  c) 最中に",
+  "a": " | ",
+  "b": "a | 失敗するうちに is acceptable-ish"
+ },
+ {
+  "key": "cloze:n3-cz-002:0",
+  "type": "cloze",
+  "level": "N3",
+  "line": "blank 1 ✔ では ✘ a) だから  b) たとえば  c) つまり",
+  "a": "c | つまり can restate the previous sentence as a question",
+  "b": " | "
+ },
+ {
+  "key": "cloze:n2-cz-001:3",
+  "type": "cloze",
+  "level": "N2",
+  "line": "blank 4 ✔ こう ✘ a) そう  b) ああ  c) どう",
+  "a": " | ",
+  "b": "a | そう言ってくれた also possible"
+ },
+ {
+  "key": "cloze:n2-cz-002:1",
+  "type": "cloze",
+  "level": "N2",
+  "line": "blank 2 ✔ むしろ ✘ a) しかも  b) それとも  c) ところで",
+  "a": "a | しかも adds a further point and reads acceptably",
+  "b": "a | しかも adds a point acceptably"
+ },
+ {
+  "key": "cloze:n2-cz-002:2",
+  "type": "cloze",
+  "level": "N2",
+  "line": "blank 3 ✔ からといって ✘ a) からこそ  b) ばかりに  c) おかげで",
+  "a": " | ",
+  "b": "a | からこそ is readable here"
+ },
+ {
+  "key": "cloze:n1-cz-001:2",
+  "type": "cloze",
+  "level": "N1",
+  "line": "blank 3 ✔ が最後 ✘ a) が早いか  b) そばから  c) 矢先に",
+  "a": "c | 読み始めた矢先に can read acceptably",
+  "b": "ac | 読み始めたが早いか and 矢先に are both usable"
+ },
+ {
+  "key": "cloze:n1-cz-002:2",
+  "type": "cloze",
+  "level": "N1",
+  "line": "blank 3 ✔ こう ✘ a) そう  b) ああ  c) どう",
+  "a": " | ",
+  "b": "a | そう振り返った also possible"
+ },
+ {
+  "key": "listen:n4-ls-027",
+  "type": "listening",
+  "level": "N4",
+  "line": "[quick] F：明日のパーティー、来られそう？ ✔ うん、行けると思う。 ✘ a) うん、来られそうだね。  b) うん、すごく楽しかったよ。",
+  "a": "a | 来られそうだね is a plausible casual reply",
+  "b": "a | 来られそうだね is a natural reply"
+ },
+ {
+  "key": "usage:n4-u-014",
+  "type": "usage",
+  "level": "N4",
+  "line": "「迎える」 ✔ 雨が降ってきたので、駅まで父を迎えに行きました。 ✘ a) 電話が鳴ったので、すぐに迎えました。  b) 友達が国へ帰るので、空港まで迎えに行きました。  c) 家の前で、三十分もバスを迎えました。",
+  "a": " | ",
+  "b": "b | 友達が帰る空港へ迎えに行く could be read as meeting a friend returning"
+ },
+ {
+  "key": "usage:n2-u-011",
+  "type": "usage",
+  "level": "N2",
+  "line": "「怠る」 ✔ 毎日の練習を怠ると、すぐに下手になってしまう。 ✘ a) 事故のため電車が三十分怠って、会社に遅刻した。  b) 日曜日は何もしないで、一日中家で怠っていた。  c) 疲れたので、少し仕事を怠って、お茶でも飲みましょう。",
+  "a": "c | 仕事を怠って休憩 is arguably acceptable as slacking off",
+  "b": "c | 仕事を怠ってお茶を飲む can pass as slacking off"
+ },
+ {
+  "key": "usage:n1-u-001",
+  "type": "usage",
+  "level": "N1",
+  "line": "「あえて」 ✔ 反対されるのは分かっていたが、会議であえて自分の意見を述べた。 ✘ a) 遠いところをあえて来てくださって、ありがとうございます。  b) この問題はあえて難しくて、誰にも解けなかった。  c) 出かけようとしたら、あえて雨が降ってきた。",
+  "a": "a | あえて来てくださって could be taken as わざわざ",
+  "b": "a | 遠いところをあえて来てくださって is arguable"
+ },
+ {
+  "key": "topic:n5-q-casual-06",
+  "type": "topic",
+  "level": "N5",
+  "line": "A friend asks {宿題|しゅくだい}、もう{終|お}わった？ You have not finished. Complete your answer.／朋友問：「{宿題|しゅくだい}、もう{終|お}わった？」你還沒做完。請完成你的回答。 （　）、まだ。 ✔ ううん ✘ a) うん  b) はい",
+  "a": " | ",
+  "b": "a | うん、まだ is a common casual reply"
+ },
+ {
+  "key": "topic:n4-q-confusables-13",
+  "type": "topic",
+  "level": "N4",
+  "line": "母が買い物に行っている（　）、友達から電話がありました。 ✔ 間に ✘ a) 間  b) まで  c) 中",
+  "a": "a | 買い物に行っている間、電話がありました is acceptable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n3-q-confusables-01",
+  "type": "topic",
+  "level": "N3",
+  "line": "（　）、駅前に新しい本屋ができました。 ✔ 最近 ✘ a) この頃  b) 近頃",
+  "a": "ab | この頃 and 近頃 both fit",
+  "b": "ab | この頃 and 近頃 also fit"
+ },
+ {
+  "key": "topic:n2-q-confusables-10",
+  "type": "topic",
+  "level": "N2",
+  "line": "来月の人事（　）で、名古屋支店に行くことになった。 ✔ 異動 ✘ a) 移動",
+  "a": " | ",
+  "b": "a | 人事移動 is also used"
+ },
+ {
+  "key": "topic:n2-q-confusables-11",
+  "type": "topic",
+  "level": "N2",
+  "line": "数学の問題集の（　）を見て、答え合わせをした。 ✔ 解答 ✘ a) 回答",
+  "a": " | ",
+  "b": "a | 問題集の回答 is also used"
+ },
+ {
+  "key": "topic:n1-q-confusables-12",
+  "type": "topic",
+  "level": "N1",
+  "line": "彼は上昇（　）が強く、いつも出世のことばかり考えている。 ✔ 志向 ✘ a) 嗜好  b) 指向",
+  "a": " | ",
+  "b": "b | 上昇指向 is also written"
+ },
+ {
+  "key": "topic:n5-q-conjunctions-06",
+  "type": "topic",
+  "level": "N5",
+  "line": "Which sentence sounds natural in everyday conversation?／哪一句在日常對話中聽起來自然？ ✔ 高いですけど、おいしいですよ。 ✘ a) 高いです。しかし、おいしいです。  b) 高いですしかし、おいしいです。",
+  "a": "a | しかし stiff but grammatical",
+  "b": "a | しかし is acceptable in speech"
+ },
+ {
+  "key": "topic:n5-q-conjunctions-10",
+  "type": "topic",
+  "level": "N5",
+  "line": "A customer says the shirt is a little big. What does the shop assistant say next?／客人說這件襯衫有點大。店員接著會說什麼？ （　）、こちらはどうですか。 ✔ では ✘ a) だから  b) しかし  c) それで",
+  "a": " | ",
+  "b": "c | それで、こちらは also fits"
+ },
+ {
+  "key": "topic:n4-q-conjunctions-07",
+  "type": "topic",
+  "level": "N4",
+  "line": "You are giving a polite speech. Which word fits the blank?／你在做一場禮貌的演講。空格要填哪一個？ この町は小さいです。（　）、有名なお寺がたくさんあります。 ✔ ですが ✘ a) だけど  b) だから  c) すると",
+  "a": "a | だけど also fine",
+  "b": "a | だけど also fits"
+ },
+ {
+  "key": "topic:n2-q-conjunctions-07",
+  "type": "topic",
+  "level": "N2",
+  "line": "この仕事では、速く（　）正確に入力することが求められる。 ✔ かつ ✘ a) もしくは  b) あるいは  c) ならびに",
+  "a": "ab | もしくは/あるいは grammatical",
+  "b": " | "
+ },
+ {
+  "key": "topic:n2-q-conjunctions-11",
+  "type": "topic",
+  "level": "N2",
+  "line": "Which word best starts the last sentence of this notice?／這則公告的最後一句，用哪個詞開頭最恰當？ 書類は金曜日までに提出してください。（　）、提出された書類は返すことができませんので、ご理解ください。 ✔ なお ✘ a) ちなみに  b) それはそうと  c) ところで",
+  "a": "a | ちなみに fits too",
+  "b": "a | ちなみに plausible"
+ },
+ {
+  "key": "topic:n2-q-conjunctions-12",
+  "type": "topic",
+  "level": "N2",
+  "line": "来月、事務所を移転することになりました。（　）、新しい住所をお知らせいたします。 ✔ つきましては ✘ a) ちなみに  b) にもかかわらず  c) それはそうと",
+  "a": " | ",
+  "b": "a | ちなみに plausible"
+ },
+ {
+  "key": "topic:n1-q-conjunctions-03",
+  "type": "topic",
+  "level": "N1",
+  "line": "会社を辞めたいと思うことはある。（　）、次の仕事のあてがあるわけでもない。 ✔ かといって ✘ a) しかるに  b) そればかりか  c) ひいては",
+  "a": "a | しかるに adversative fits",
+  "b": "a | しかるに fits"
+ },
+ {
+  "key": "topic:n1-q-conjunctions-06",
+  "type": "topic",
+  "level": "N1",
+  "line": "祖母の家は古い道具であふれていて、（　）小さな博物館のようだ。 ✔ いわば ✘ a) すなわち  b) 要は  c) 裏を返せば",
+  "a": " | ",
+  "b": "b | 要は fits"
+ },
+ {
+  "key": "topic:n5-q-ending-particles-04",
+  "type": "topic",
+  "level": "N5",
+  "line": "Your neighbour says this to you. Choose the natural reply.／鄰居這樣跟你說。選出自然的回答。 今日は寒いですね。 ✔ ええ、寒いですね。 ✘ a) ええ、寒いですよ。  b) ええ、寒いですか。",
+  "a": "a | ええ、寒いですよ acceptable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n5-q-ending-particles-05",
+  "type": "topic",
+  "level": "N5",
+  "line": "You and a friend are eating the same dish, and you both like it. Which fits the blank?／你和朋友吃著同一道菜，兩個人都覺得好吃。空格要填哪一個？ この料理、おいしい（　）。 ✔ ね ✘ a) よ  b) か  c) ぞ",
+  "a": "a | おいしいよ natural",
+  "b": "a | おいしいよ is natural too"
+ },
+ {
+  "key": "topic:n5-q-ending-particles-06",
+  "type": "topic",
+  "level": "N5",
+  "line": "A stranger asks you this. Choose the natural reply.／有個陌生人這樣問你。選出自然的回答。 すみません、今何時ですか。 ✔ 10時ですよ。 ✘ a) 10時ですね。  b) 10時ですか。",
+  "a": "a | ですね acceptable",
+  "b": "a | 10時ですね natural when checking a watch"
+ },
+ {
+  "key": "topic:n4-q-ending-particles-11",
+  "type": "topic",
+  "level": "N4",
+  "line": "You are talking with your teacher and wondering aloud whether the exam will be difficult. Which is the most appropriate?／你正在和老師說話，想說出自己擔心考試會不會很難。哪一句最適當？ ✔ 試験は難しいでしょうか。 ✘ a) 試験は難しいかしら。  b) 試験は難しいかな。  c) 試験は難しいぞ。",
+  "a": "a | かしら acceptable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n3-q-ending-particles-09",
+  "type": "topic",
+  "level": "N3",
+  "line": "A woman is talking to herself just before an important presentation. Which is natural?／一位女性在重要的發表前自言自語。哪一句自然？ ✔ よし、頑張るぞ。 ✘ a) よし、頑張るぜ。  b) よし、頑張るっけ。",
+  "a": "a | ぜ grammatical",
+  "b": " | "
+ },
+ {
+  "key": "topic:n1-q-idioms-13",
+  "type": "topic",
+  "level": "N1",
+  "line": "約束を三度も破られて、怒り心頭に（　）。 ✔ 発しました ✘ a) 達しました  b) 届きました  c) 迫りました",
+  "a": "a | 怒り心頭に達する common",
+  "b": " | "
+ },
+ {
+  "key": "topic:n3-q-keigo-01",
+  "type": "topic",
+  "level": "N3",
+  "line": "You are telling a client about your summer holiday. Which fits the blank?／你在跟客戶聊暑假的計畫。空格要填哪一個？ 夏休みに、家族と北海道へ（　）。 ✔ 参ります ✘ a) 伺います  b) いらっしゃいます  c) お行きになります",
+  "a": " | ",
+  "b": "a | 伺います also humble go"
+ },
+ {
+  "key": "topic:n2-q-keigo-10",
+  "type": "topic",
+  "level": "N2",
+  "line": "恐れ入りますが、こちらのクーポンは本日（　）。 ✔ ご利用になれません ✘ a) ご利用できません  b) 利用なさいません",
+  "a": "a | ご利用できません common",
+  "b": " | "
+ },
+ {
+  "key": "topic:n2-q-keigo-11",
+  "type": "topic",
+  "level": "N2",
+  "line": "Which question to a client is correct keigo?／對客戶提問時，哪一句敬語正確？ ✔ 資料はもうご覧になりましたか。 ✘ a) 資料はもう拝見されましたか。  b) 資料はもう拝見しましたか。  c) 資料はもうご覧になられましたか。",
+  "a": "c | double keigo but common",
+  "b": " | "
+ },
+ {
+  "key": "topic:n1-q-keigo-05",
+  "type": "topic",
+  "level": "N1",
+  "line": "Which sentence is correct keigo?／哪一句是正確的敬語？ ✔ 社長は何時ごろお見えになりますか。 ✘ a) 社長は何時ごろお見えになられますか。  b) 明日、私が御社へお見えになります。  c) 社長はもうご自宅へお見えになりました。",
+  "a": "a | お見えになられる common",
+  "b": " | "
+ },
+ {
+  "key": "topic:n1-q-keigo-12",
+  "type": "topic",
+  "level": "N1",
+  "line": "You are writing to congratulate a former boss on a promotion. Which sentence is correct?／你寫信恭喜以前的上司升遷。哪一句是正確的？ ✔ ご昇進の由、心よりお祝い申し上げます。 ✘ a) ご昇進の由、心よりお祝いなさいます。  b) ご昇進と拝聴し、心よりお祝い申し上げます。  c) ご昇進の由、心よりお祝いになります。",
+  "a": "b | 拝聴し arguable",
+  "b": " | "
+ },
+ {
+  "key": "topic:n4-q-kosoado-10",
+  "type": "topic",
+  "level": "N4",
+  "line": "（　）、デパートで中学校の友達に会いました。 ✔ この間 ✘ a) この頃  b) これから",
+  "a": " | ",
+  "b": "a | この頃 fits with a past event"
+ },
+ {
+  "key": "topic:n3-q-kosoado-02",
+  "type": "topic",
+  "level": "N3",
+  "line": "Last month you and a friend went to a café together. Today, at school, you suggest going again. Which is natural?／上個月你和朋友一起去了一家咖啡廳。今天在學校，你提議再去一次。哪一句自然？ ✔ あのカフェ、また行かない？ ✘ a) そのカフェ、また行かない？  b) このカフェ、また行かない？",
+  "a": " | ",
+  "b": "a | そのカフェ also natural"
+ },
+ {
+  "key": "topic:n3-q-kosoado-11",
+  "type": "topic",
+  "level": "N3",
+  "line": "朝ご飯を食べると、頭がよく働く。体も元気になる。気分も良くなる。（　）、朝ご飯には良いことがたくさんある。 ✔ このように ✘ a) こうして  b) それなら  c) そういえば",
+  "a": " | ",
+  "b": "a | こうして can conclude too"
+ },
+ {
+  "key": "topic:n5-q-loanwords-07",
+  "type": "topic",
+  "level": "N5",
+  "line": "Which word means a paper notebook?／哪一個詞是紙本的筆記本？ ✔ ノート ✘ a) メモ  b) パソコン  c) カード",
+  "a": "a | メモ is also a paper notebook",
+  "b": "a | メモ is also a paper notebook"
+ },
+ {
+  "key": "topic:n5-q-numbers-09",
+  "type": "topic",
+  "level": "N5",
+  "line": "There are four people in your family. Which fits the blank?／你家有四個人。空格要填哪一個？ 私の家族は（　）です。 ✔ よにん ✘ a) よんにん  b) しにん  c) よったり",
+  "a": "a | よんにん also used",
+  "b": "a | よんにん is common and accepted"
+ },
+ {
+  "key": "topic:n4-q-numbers-05",
+  "type": "topic",
+  "level": "N4",
+  "line": "There are six cows on a farm. How do you say \"six\" with 〜{頭|とう}?／農場裡有六頭牛。「〜{頭|とう}」的『六頭』怎麼說？ ✔ ろくとう ✘ a) ろっとう  b) ろくどう  c) むっとう",
+  "a": " | ",
+  "b": "a | ろっとう also read"
+ },
+ {
+  "key": "topic:n2-q-onomatopoeia-12",
+  "type": "topic",
+  "level": "N2",
+  "line": "会議で決まったことを、会社以外の人に（　）話してはいけません。 ✔ べらべら ✘ a) すらすら  b) ぐらぐら  c) とんとん",
+  "a": "a | すらすら話す fits",
+  "b": " | "
+ },
+ {
+  "key": "topic:n1-q-onomatopoeia-08",
+  "type": "topic",
+  "level": "N1",
+  "line": "試験の前の日、兄は神経質になっていて、家の中が（　）していました。 ✔ ぴりぴり ✘ a) ひりひり  b) ほかほか  c) するする",
+  "a": "a | ひりひりした空気 used",
+  "b": " | "
+ },
+ {
+  "key": "topic:n1-q-onomatopoeia-09",
+  "type": "topic",
+  "level": "N1",
+  "line": "祖父は孫が描いた絵を手に取って、虫眼鏡で（　）と眺めました。 ✔ しげしげ ✘ a) じろじろ  b) ちらちら  c) ずるずる",
+  "a": " | ",
+  "b": "a | じろじろ could fit"
+ },
+ {
+  "key": "topic:n5-q-particles-06",
+  "type": "topic",
+  "level": "N5",
+  "line": "Choose the most natural reply.／請選出最自然的回答。 だれがこの料理を作りましたか。 ✔ 母が作りました。 ✘ a) 母は作りました。  b) 母を作りました。  c) 母に作りました。",
+  "a": "a | 母は contrastive fine",
+  "b": " | "
+ },
+ {
+  "key": "topic:n5-q-particles-11",
+  "type": "topic",
+  "level": "N5",
+  "line": "In which sentence can に be replaced with へ?／哪一句的「に」可以換成「へ」？ ✔ 来年、外国に行きます。 ✘ a) 家の中に猫がいます。  b) 毎朝六時に起きます。  c) 友達に手紙を書きます。",
+  "a": "c | 友達へ手紙を書く works",
+  "b": " | "
+ },
+ {
+  "key": "topic:n5-q-particles-19",
+  "type": "topic",
+  "level": "N5",
+  "line": "Fill the blank so that the second sentence means \"My father is a teacher too\".／請填空，讓第二句的意思是『我爸爸也是老師』。 母は先生です。父（　）先生です。 ✔ も ✘ a) は  b) を  c) に",
+  "a": " | ",
+  "b": "a | は natural sentence too"
+ },
+ {
+  "key": "topic:n5-q-particles-25",
+  "type": "topic",
+  "level": "N5",
+  "line": "Fill the blank so that the sentence means \"Shall we meet on Saturday or Sunday?\"／請填空，讓句子的意思是『我們星期六或星期天見面好嗎？』 土曜日（　）日曜日に会いませんか。 ✔ か ✘ a) と  b) や  c) も",
+  "a": "ab | と/や both grammatical",
+  "b": "a,b | や and と also fit"
+ },
+ {
+  "key": "topic:n3-q-particles-08",
+  "type": "topic",
+  "level": "N3",
+  "line": "雨の日に出かける（　）、いやだよ。 ✔ なんて ✘ a) なんか  b) しか  c) ほど",
+  "a": "a | なんか also fits",
+  "b": "a | なんか fits too"
+ },
+ {
+  "key": "topic:n2-q-particles-09",
+  "type": "topic",
+  "level": "N2",
+  "line": "自転車が壁（　）ぶつかって、倒れました。 ✔ に ✘ a) と  b) を  c) で",
+  "a": " | ",
+  "b": "a | と also possible"
+ },
+ {
+  "key": "topic:n5-q-polite-plain-07",
+  "type": "topic",
+  "level": "N5",
+  "line": "京都へ（　）ことがあります。 ✔ 行った ✘ a) 行きます  b) 行って  c) 行く",
+  "a": "c | 行くことがある fits",
+  "b": "c | 行くことがあります natural"
+ },
+ {
+  "key": "topic:n4-q-proverbs-08",
+  "type": "topic",
+  "level": "N4",
+  "line": "写真をとらない人に高いカメラをあげても、猫に（　）です。 ✔ 小判 ✘ a) 念仏  b) 真珠  c) 棒",
+  "a": " | ",
+  "b": "b | 猫に真珠 makes sense"
+ },
+ {
+  "key": "topic:n3-q-proverbs-02",
+  "type": "topic",
+  "level": "N3",
+  "line": "Your friend has just come back from a concert and wants to learn the guitar. He says he will start next year. Which proverb would you say to him?／朋友剛聽完演唱會回來，很想學吉他，卻說要明年再開始。你會對他說哪一句諺語？ ✔ 鉄は熱いうちに打て ✘ a) 光陰矢のごとし  b) 口は災いの元  c) 朱に交われば赤くなる",
+  "a": "a | 光陰矢のごとし also fits",
+  "b": "a | 光陰矢のごとし fits too"
+ },
+ {
+  "key": "topic:n5-q-question-words-09",
+  "type": "topic",
+  "level": "N5",
+  "line": "The answer is とても{暑|あつ}いです. Fill the blank.／回答是「とても{暑|あつ}いです」，請填空。 日本の天気は（　）ですか。 ✔ どう ✘ a) どんな  b) どれ  c) どこ",
+  "a": " | ",
+  "b": "a | どんなですか acceptable"
+ },
+ {
+  "key": "topic:n4-q-question-words-01",
+  "type": "topic",
+  "level": "N4",
+  "line": "Which sentence means \"I want to go to Japan some day\"?／哪一句的意思是『總有一天我想去日本』？ ✔ いつか日本に行きたいです。 ✘ a) いつも日本に行きたいです。  b) いつ日本に行きたいですか。  c) いつまで日本に行きたいです。",
+  "a": "a | いつも日本に行きたい makes sense",
+  "b": " | "
+ },
+ {
+  "key": "topic:n4-q-question-words-02",
+  "type": "topic",
+  "level": "N4",
+  "line": "赤と青の（　）を選んでください。 ✔ どちらか ✘ a) どれか  b) だれか  c) いくつか",
+  "a": "a | どれか fits",
+  "b": "a | どれか also fits"
+ },
+ {
+  "key": "topic:n4-q-question-words-03",
+  "type": "topic",
+  "level": "N4",
+  "line": "次のバスが何時に来る（　）、知っていますか。 ✔ か ✘ a) かどうか  b) が  c) と",
+  "a": " | ",
+  "b": "a | かどうか fits too"
+ },
+ {
+  "key": "topic:n5-q-transitivity-03",
+  "type": "topic",
+  "level": "N5",
+  "line": "暑いですから、ドアを（　）。 ✔ 開けましょう ✘ a) 開きましょう  b) 閉まりましょう  c) 始まりましょう",
+  "a": " | ",
+  "b": "a | ドアを開く is transitive"
+ }
+]

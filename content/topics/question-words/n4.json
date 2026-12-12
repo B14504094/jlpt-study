@@ -44,25 +44,25 @@
           "ask": { "en": "Which sentence means \"I want to go to Japan some day\"?", "zhHant": "哪一句的意思是『總有一天我想去日本』？" },
           "options": [
             "いつか{日本|にほん}に{行|い}きたいです。",
-            "いつも{日本|にほん}に{行|い}きたいです。",
+            "いつが{日本|にほん}に{行|い}きたいです。",
             "いつ{日本|にほん}に{行|い}きたいですか。",
             "いつまで{日本|にほん}に{行|い}きたいです。"
           ],
           "answer": 0,
           "explain": {
-            "en": "いつか is \"some day\". いつも means \"always\", いつ…ですか asks \"when\", and いつまで (until when) cannot be used without a question.",
-            "zhHant": "「いつか」是『總有一天』。「いつも」是『總是』，「いつ…ですか」是在問『什麼時候』，「いつまで」（到什麼時候）不用在疑問句以外。"
+            "en": "いつか is \"some day\". いつ cannot be followed by が like this, いつ…ですか asks \"when\", and いつまで (until when) cannot be used without a question.",
+            "zhHant": "「いつか」是『總有一天』。「いつ」後面不能這樣接「が」，「いつ…ですか」是在問『什麼時候』，「いつまで」（到什麼時候）不用在疑問句以外。"
           }
         },
         {
           "id": "n4-q-question-words-02",
           "ja": "{赤|あか}と{青|あお}の（　）を{選|えら}んでください。",
-          "options": ["どちらか", "どれか", "だれか", "いくつか"],
+          "options": ["どちらか", "どこか", "だれか", "いくつか"],
           "answer": 0,
           "translation": { "en": "Please choose either red or blue.", "zhHant": "請在紅色和藍色中選一個。" },
           "explain": {
-            "en": "There are two choices, so どちらか \"one of the two\". どれか is for three or more, だれか means \"someone\", and いくつか (several) makes no sense with only two colours.",
-            "zhHant": "選項只有兩個，所以用「どちらか」（兩個中的一個）。「どれか」用於三個以上，「だれか」是『某人』，「いくつか」（幾個）在只有兩種顏色時說不通。"
+            "en": "There are two choices, so どちらか \"one of the two\". どこか means \"somewhere\", だれか means \"someone\", and いくつか (several) makes no sense with only two colours.",
+            "zhHant": "選項只有兩個，所以用「どちらか」（兩個中的一個）。「どこか」是『某處』，「だれか」是『某人』，「いくつか」（幾個）在只有兩種顏色時說不通。"
           }
         }
       ]
@@ -104,12 +104,12 @@
         {
           "id": "n4-q-question-words-03",
           "ja": "{次|つぎ}のバスが{何時|なんじ}に{来|く}る（　）、{知|し}っていますか。",
-          "options": ["か", "かどうか", "が", "と"],
+          "options": ["か", "どうか", "が", "と"],
           "answer": 0,
           "translation": { "en": "Do you know what time the next bus comes?", "zhHant": "你知道下一班公車幾點來嗎？" },
           "explain": {
-            "en": "The question inside the sentence has a question word ({何時|なんじ}), so it ends in か. かどうか is never used with a question word, and が and と cannot close a question.",
-            "zhHant": "句子裡的問句有疑問詞「{何時|なんじ}」，所以用「か」結尾。「かどうか」不和疑問詞一起用；「が」和「と」都不能用來結束問句。"
+            "en": "The question inside the sentence has a question word ({何時|なんじ}), so it ends in か. どうか is only half of かどうか (\"whether or not\"), and が and と cannot close a question.",
+            "zhHant": "句子裡的問句有疑問詞「{何時|なんじ}」，所以用「か」結尾。只用「どうか」不成句（『是否』是「かどうか」）；「が」和「と」都不能用來結束問句。"
           }
         },
         {

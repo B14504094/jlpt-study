@@ -314,7 +314,7 @@
         "kind": "form",
         "ja": "先生、もう一度説明して（　）。",
         "furigana": "{先生|せんせい}、もう{一度|いちど}{説明|せつめい}して（　）。",
-        "options": ["いただきませんか", "くださいませか", "いただけるませんか", "いただけませんか"],
+        "options": ["いただきですか", "くださいませか", "いただけるませんか", "いただけませんか"],
         "answer": 3,
         "en": "Professor, could you please explain it once more?",
         "zhHant": "老師，能不能請您再說明一次？"
@@ -415,13 +415,7 @@
       }
     ],
     "order": [
-      {
-        "prefix": "{今|いま}でも{先生|せんせい}に",
-        "pieces": ["{教|おし}えて", "いただいた", "{歌|うた}を", "よく"],
-        "suffix": "{歌|うた}います。",
-        "en": "I still often sing the song my teacher taught me.",
-        "zhHant": "老師教我的歌，我到現在還常常唱。"
-      }
+      { "prefix": "{今|いま}でも", "pieces": ["{先生|せんせい}に", "{教|おし}えて", "いただいた", "{歌|うた}を"], "suffix": "よく{歌|うた}います。", "en": "I still often sing the song my teacher taught me.", "zhHant": "老師教我的歌，我到現在還常常唱。" }
     ]
   },
   {

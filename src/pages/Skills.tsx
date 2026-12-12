@@ -8,6 +8,8 @@ type SkillLists = Pick<LevelOutline, 'level' | 'reading' | 'listening'>
 import { LISTENING_FORMATS, MANIFEST_READING, type ListeningFormat, type ManifestReading } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { itemPassed } from '../lib/path.ts'
+import { chosenText, reportable } from '../lib/reports.ts'
+import { ReportButton } from '../components/report.tsx'
 import { listeningQuestion, passageQuestions, passageView, clozeQuestions } from '../lib/reading.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import type { McQuestion, PassageView } from '../lib/types.ts'
@@ -210,6 +212,7 @@ function ReadingRun({ data, id }: { data: SkillData; id: string }) {
               onSelect={(n) => setAnswers((a) => a.map((x, k) => (k === i ? n : x)))}
             />
             {checked && q.explain && <Loc text={q.explain} block className="mt-3 text-sm leading-relaxed" />}
+            <ReportButton question={reportable(q)} chosen={chosenText(q, answers[i])} />
           </Card>
         ))}
       </div>
@@ -328,6 +331,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
           </div>
         </div>
       )}
+      <ReportButton question={reportable(q)} chosen={chosenText(q, selected)} />
       {!revealed && <p className="mt-4 rounded-xl bg-slate-100 px-3 py-2 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300"><LangText lang={lang}>{t('listen.hint')}</LangText></p>}
     </div>
   )

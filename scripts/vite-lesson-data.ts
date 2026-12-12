@@ -21,6 +21,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
 import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../src/data/schema.ts'
+import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
 
 const ID = 'virtual:lesson-data'
@@ -32,6 +33,8 @@ interface Lessoned {
   id: string
   lesson: number
 }
+
+const withChecked = <T extends object, S>(item: T, stored: S | undefined, expand: (s: S) => unknown): T => (stored ? { ...item, checked: expand(stored) } : item)
 
 export function lessonData(root: string): Plugin {
   const dataDir = join(root, 'src', 'data')
@@ -78,6 +81,18 @@ export function lessonData(root: string): Plugin {
     }
     return out
   }
+  // The judged wrong options go out with the item they belong to, as text: they may be words of another lesson.
+  const checkedOf = (lv: string, watch: (p: string) => void) => {
+    const all = LEVELS.map((l) => level(l, watch))
+    const byId = <T,>(xs: unknown[]) => new Map((xs as ({ id: string } & T)[]).map((x) => [x.id, x as T]))
+    const of: Lookup = {
+      vocab: byId<VocabItem>(all.flatMap((d) => d.vocab)),
+      grammar: byId<GrammarPoint>(all.flatMap((d) => d.grammarFile?.points ?? [])),
+      kanji: byId<Kanji>(all.flatMap((d) => d.kanjiFile?.kanji ?? [])),
+    }
+    const stored = read<CheckedFile>(file('checked', lv), watch) ?? { vocab: {}, grammar: {}, kanji: {} }
+    return { of, file: stored }
+  }
   const lessonsOf = (items: Lessoned[]) => [...new Set(items.map((i) => i.lesson))].sort((a, b) => a - b)
   // JSON.parse of a string literal is parsed faster than the same data as an object literal.
   const json = (value: unknown) => `export default JSON.parse(${JSON.stringify(JSON.stringify(value))})\n`
@@ -112,13 +127,14 @@ export function lessonData(root: string): Plugin {
       const [kind, lv, n] = id.slice(RESOLVED.length + 1).split('/')
       const d = level(lv, watch)
       const lesson = Number(n)
+      const checked = kind === 'vocab' || kind === 'grammar' || kind === 'kanji' ? checkedOf(lv, watch) : undefined
       switch (kind) {
         case 'vocab':
-          return json(d.vocab.filter((v) => v.lesson === lesson))
+          return json(d.vocab.filter((v) => v.lesson === lesson).map((v) => withChecked(v, checked!.file.vocab[v.id], (s) => expandVocab(v as unknown as VocabItem, s, checked!.of))))
         case 'grammar':
-          return json((d.grammarFile?.points ?? []).filter((p) => p.lesson === lesson))
+          return json((d.grammarFile?.points ?? []).filter((p) => p.lesson === lesson).map((p) => withChecked(p, checked!.file.grammar[p.id], (s) => expandGrammar(s, checked!.of))))
         case 'kanji':
-          return json((d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson))
+          return json((d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => withChecked(k, checked!.file.kanji[k.id], (s) => expandKanji(s, checked!.of))))
         case 'strokes': {
           const chars = (d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => k.char)
           return json(Object.fromEntries(chars.filter((c) => c in d.strokes).map((c) => [c, d.strokes[c]])))

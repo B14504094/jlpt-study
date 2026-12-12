@@ -142,7 +142,7 @@
         "kind": "form",
         "ja": "「トイレは（　）ですか。」「あそこです。」",
         "furigana": "「トイレは（　）ですか。」「あそこです。」",
-        "options": ["いつ", "どこ", "だれ", "{何|なん}"],
+        "options": ["いつ", "どこ", "だれ", "どの"],
         "answer": 1,
         "en": "\"Where is the toilet?\" \"It is over there.\"",
         "zhHant": "『廁所在哪裡？』『在那邊。』"
@@ -151,7 +151,7 @@
         "kind": "form",
         "ja": "「あそこは何ですか。」「（　）はホテルです。」",
         "furigana": "「あそこは{何|なん}ですか。」「（　）はホテルです。」",
-        "options": ["ここ", "そこ", "あそこ", "どこ"],
+        "options": ["だれ", "いつ", "あそこ", "どこ"],
         "answer": 2,
         "en": "\"What is that place over there?\" \"That is a hotel.\"",
         "zhHant": "『那裡是什麼地方？』『那裡是飯店。』"

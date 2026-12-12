@@ -52,15 +52,15 @@
     "format": "quick",
     "title": { "en": "Tomorrow's party", "zhHant": "明天的派對" },
     "script": [{ "speaker": "F", "ja": "{明日|あした}のパーティー、{来|こ}られそう？" }],
-    "options": ["うん、{行|い}けると{思|おも}う。", "うん、{来|こ}られそうだね。", "うん、すごく{楽|たの}しかったよ。"],
+    "options": ["うん、{行|い}けると{思|おも}う。", "うん、{私|わたし}が{作|つく}ったよ。", "うん、すごく{楽|たの}しかったよ。"],
     "answer": 0,
     "translation": {
-      "en": "Woman: Do you think you'll be able to come to the party tomorrow?\n1. Yeah, I think I can go.\n2. Yeah, it looks like I can come.\n3. Yeah, it was really fun.",
-      "zhHant": "女：明天的派對，你應該能來吧？\n1. 嗯，我想我可以去。\n2. 嗯，我看起來能來呢。\n3. 嗯，超好玩的。"
+      "en": "Woman: Do you think you'll be able to come to the party tomorrow?\n1. Yeah, I think I can go.\n2. Yeah, I made it myself.\n3. Yeah, it was really fun.",
+      "zhHant": "女：明天的派對，你應該能來吧？\n1. 嗯，我想我可以去。\n2. 嗯，是我做的喔。\n3. 嗯，超好玩的。"
     },
     "explain": {
-      "en": "The question asks whether you will be able to come, so you answer about yourself, from your own side: {行|い}けると{思|おも}う (I think I can go). {来|こ}られそうだね sounds like an outside remark (だね) and repeats {来|く}る from the questioner's side instead of answering with {行|い}く from your own, and {楽|たの}しかった talks about a party that is already over.",
-      "zhHant": "對方問你能不能來，所以要從自己的角度回答：「{行|い}けると{思|おも}う」（我想我可以去）。「{来|こ}られそうだね」的「だね」像是旁觀者的評論，而且沿用對方的『來』，沒有改用『去』從自己的角度回答；「{楽|たの}しかった」說的是已經結束的派對。"
+      "en": "The question asks whether you will be able to come, so you answer from your own side: {行|い}けると{思|おも}う (I think I can go). {作|つく}った is about having made something, and {楽|たの}しかった talks about a party that is already over.",
+      "zhHant": "對方問你能不能來，所以要從自己的角度回答：「{行|い}けると{思|おも}う」（我想我可以去）。「{作|つく}った」說的是做了某樣東西；「{楽|たの}しかった」說的是已經結束的派對。"
     }
   },
   {

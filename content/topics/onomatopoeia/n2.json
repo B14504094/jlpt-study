@@ -790,15 +790,15 @@
         {
           "id": "n2-q-onomatopoeia-12",
           "ja": "{会議|かいぎ}で{決|き}まったことを、{会社|かいしゃ}{以外|いがい}の{人|ひと}に（　）{話|はな}してはいけません。",
-          "options": ["べらべら", "すらすら", "ぐらぐら", "とんとん"],
+          "options": ["べらべら", "そよそよ", "ぐらぐら", "とんとん"],
           "answer": 0,
           "translation": {
             "en": "You must not blab to people outside the company about what was decided at the meeting.",
             "zhHant": "會議上決定的事，不可以隨便跟公司以外的人亂講。"
           },
           "explain": {
-            "en": "Talking too much and giving things away is べらべら{話|はな}す, the voiced, negative word. すらすら means speaking without getting stuck, which is not a warning about secrets; ぐらぐら is wobbling and とんとん is light tapping.",
-            "zhHant": "話太多、把不該說的說出去，是濁音、帶負面意味的「べらべら{話|はな}す」。「すらすら」是說得順暢，和洩密的警告無關；「ぐらぐら」是搖搖晃晃，「とんとん」是輕輕敲。"
+            "en": "Talking too much and giving things away is べらべら{話|はな}す, the voiced, negative word. そよそよ is a light breeze blowing; ぐらぐら is wobbling and とんとん is light tapping.",
+            "zhHant": "話太多、把不該說的說出去，是濁音、帶負面意味的「べらべら{話|はな}す」。「そよそよ」是微風輕吹；「ぐらぐら」是搖搖晃晃，「とんとん」是輕輕敲。"
           }
         },
         {

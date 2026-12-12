@@ -1,8 +1,9 @@
 /** Kanji drills: meaning, reading in a word, choosing the kanji, and completing a compound. */
 import type { Kanji, Localized, VocabItem } from '../data/schema.ts'
-import { homophoneKanji, kanjiCounts, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
-import { arrange, meaningText } from './questions.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
+import { MIN_WRONG } from './checked.ts'
+import { arrange } from './questions.ts'
+import { sample, shuffle, type Rng } from './rng.ts'
 import { ja, loc, type McQuestion, type Question } from './types.ts'
 import { toHiragana } from 'wanakana'
 
@@ -16,46 +17,34 @@ export function kanjiReadings(k: Kanji): string[] {
 }
 
 /** 学 → "study, learning" */
-export function kanjiMeaningQuestion(k: Kanji, pool: readonly Kanji[], rng: Rng): McQuestion | undefined {
-  // A wrong option may not share any meaning with the answer, in either language.
-  const zh = k.meanings.zhHant.join('、')
-  const others = shuffle(
-    pool.filter(
-      (o) =>
-        o.id !== k.id &&
-        !o.meanings.en.some((m) => k.meanings.en.includes(m)) &&
-        !o.meanings.zhHant.some((m) => k.meanings.zhHant.includes(m)) &&
-        o.meanings.zhHant.join('、') !== zh,
-    ),
-    rng,
-  ).slice(0, 3)
-  if (others.length < 3) return undefined
-  const a = arrange(k, others, rng)
+export function kanjiMeaningQuestion(k: Kanji, rng: Rng): McQuestion | undefined {
+  const wrong = k.checked?.m
+  if (!wrong || wrong.length < MIN_WRONG) return undefined
+  const a = arrange(kanjiMeaning(k), sample(wrong, MIN_WRONG, rng), rng)
   return {
     kind: 'mc',
     qid: `km-${k.id}`,
+    key: `km:${k.id}`,
     variant: 'kanjiMeaning',
     itemIds: [k.id],
     prompt: ja(k.char),
-    options: a.options.map((o) => loc(kanjiMeaning(o))),
+    options: a.options.map((o) => loc(o)),
     answer: a.answer,
   }
 }
 
 /**
- * One of the kanji's own on / kun readings, for a kanji with no compound to ask about in a word:
+ * One of the kanji's own readings, for a kanji with no compound to ask about in a word:
  * without this such a kanji (most of N1) would only ever get a meaning question.
  */
-export function kanjiOwnReadingQuestion(k: Kanji, pool: readonly Kanji[], rng: Rng): McQuestion | undefined {
-  const own = kanjiReadings(k).filter(Boolean)
-  if (own.length === 0) return undefined
-  const answer = shuffle(own, rng)[0]
-  const wrong = shuffle([...new Set(pool.filter((o) => o.id !== k.id).flatMap(kanjiReadings))].filter((r) => r && !own.includes(r)), rng).slice(0, 3)
-  if (wrong.length < 3) return undefined
-  const a = arrange(answer, wrong, rng)
+export function kanjiOwnReadingQuestion(k: Kanji, rng: Rng): McQuestion | undefined {
+  const own = k.checked?.own
+  if (!own || own.w.length < MIN_WRONG) return undefined
+  const a = arrange(own.a, sample(own.w, MIN_WRONG, rng), rng)
   return {
     kind: 'mc',
     qid: `ko-${k.id}`,
+    key: `ko:${k.id}`,
     variant: 'kanjiOwnReading',
     itemIds: [k.id],
     prompt: ja(k.char),
@@ -75,9 +64,8 @@ export function kanjiInWordReadingQuestion(
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
 ): McQuestion | undefined {
-  const pool = [...vocab.values()]
   for (const v of shuffle(compoundsOf(k, vocab), rng)) {
-    const q = kanjiReadingQuestion(v, pool, rng)
+    const q = kanjiReadingQuestion(v, rng)
     if (q) return { ...q, qid: `kr-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
   }
   return undefined
@@ -88,74 +76,50 @@ export function kanjiInWordWritingQuestion(
   k: Kanji,
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
-  kanji?: readonly Kanji[],
 ): McQuestion | undefined {
-  const pool = [...vocab.values()]
-  const kanjiPool = [...kanjiCounts(pool).keys()]
-  const homophones = homophoneKanji(pool)
-  for (const v of shuffle(compoundsOf(k, vocab), rng)) {
-    const q = kanjiWritingQuestion(v, kanjiPool, homophones, rng, kanji, k.char)
+  // A word whose wrong spellings replace this kanji first: the question is about it.
+  const words = shuffle(compoundsOf(k, vocab), rng)
+  const about = (v: VocabItem) => (v.checked?.kw ?? []).filter((w) => !w.includes(k.char)).length
+  for (const v of words.sort((a, b) => about(b) - about(a))) {
+    const q = kanjiWritingQuestion(v, rng)
     if (q) return { ...q, qid: `kw-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
   }
   return undefined
 }
 
-/** {〇校|がっこう} (school) → 学 */
-export function kanjiFillQuestion(
-  k: Kanji,
-  pool: readonly Kanji[],
-  vocab: ReadonlyMap<string, VocabItem>,
-  rng: Rng,
-  /** Every word known to the app: a wrong choice may not make one of them (defaults to `vocab`). */
-  allWords?: ReadonlySet<string>,
-): McQuestion | undefined {
-  const words = allWords ?? new Set([...vocab.values()].map((v) => v.word))
-  const readings = new Set(kanjiReadings(k))
-  for (const v of shuffle(compoundsOf(k, vocab), rng)) {
-    if ([...v.word].length < 2 || v.word.includes('〜')) continue
-    const masked = v.word.replace(k.char, '〇')
-    const wrong = shuffle(
-      pool.filter(
-        (o) =>
-          o.id !== k.id &&
-          !words.has(v.word.replace(k.char, o.char)) &&
-          !kanjiReadings(o).some((r) => readings.has(r)),
-      ),
-      rng,
-    ).slice(0, 3)
-    // This compound has too few wrong choices: try the next one.
-    if (wrong.length < 3) continue
-    const a = arrange(k.char, wrong.map((o) => o.char), rng)
-    return {
-      kind: 'mc',
-      qid: `kf-${k.id}-${v.id}`,
-      variant: 'kanjiFill',
-      itemIds: [k.id],
-      prompt: ja(`{${masked}|${v.reading}}`),
-      hint: meaningText(v),
-      options: a.options.map((c) => ja(c)),
-      answer: a.answer,
-    }
+/** {〇校|がっこう} (school) → 学, once the word is taught. */
+export function kanjiFillQuestion(k: Kanji, vocab: ReadonlyMap<string, unknown>, rng: Rng): McQuestion | undefined {
+  const f = k.checked?.fill
+  if (!f || f.w.length < MIN_WRONG || !vocab.has(f.id)) return undefined
+  const a = arrange(k.char, sample(f.w, MIN_WRONG, rng), rng)
+  return {
+    kind: 'mc',
+    qid: `kf-${k.id}`,
+    key: `kf:${k.id}`,
+    variant: 'kanjiFill',
+    itemIds: [k.id],
+    prompt: ja(`{${f.word.replace(k.char, '〇')}|${f.reading}}`),
+    hint: f.meaning,
+    options: a.options.map((c) => ja(c)),
+    answer: a.answer,
   }
-  return undefined
 }
 
 /** One meaning question per kanji, plus one question that uses the kanji in a word. */
 export function buildKanjiSession(
   lesson: readonly Kanji[],
-  pool: readonly Kanji[],
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
 ): Question[] {
   const out: Question[] = []
   for (const k of lesson) {
-    const meaning = kanjiMeaningQuestion(k, pool, rng)
+    const meaning = kanjiMeaningQuestion(k, rng)
     if (meaning) out.push(meaning)
     const makers = shuffle(
       [
         kanjiInWordReadingQuestion,
-        (x: Kanji, v: typeof vocab, r: Rng) => kanjiInWordWritingQuestion(x, v, r, pool),
-        (x: Kanji, v: typeof vocab, r: Rng) => kanjiFillQuestion(x, pool, v, r),
+        kanjiInWordWritingQuestion,
+        kanjiFillQuestion,
       ],
       rng,
     )
@@ -170,7 +134,7 @@ export function buildKanjiSession(
       }
     }
     if (!asked) {
-      const own = kanjiOwnReadingQuestion(k, pool, rng)
+      const own = kanjiOwnReadingQuestion(k, rng)
       if (own) out.push(own)
     }
   }
@@ -178,14 +142,10 @@ export function buildKanjiSession(
 }
 
 /** A question for one kanji id (review and mistakes). */
-export function kanjiQuestionForId(
-  k: Kanji,
-  pool: readonly Kanji[],
-  vocab: ReadonlyMap<string, VocabItem>,
-  rng: Rng,
-): McQuestion | undefined {
+export function kanjiQuestionForId(k: Kanji, vocab: ReadonlyMap<string, VocabItem>, rng: Rng): McQuestion | undefined {
+  const rest = () => kanjiOwnReadingQuestion(k, rng) ?? kanjiMeaningQuestion(k, rng)
   const r = rng()
-  if (r < 0.4) return kanjiMeaningQuestion(k, pool, rng)
-  if (r < 0.7) return kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, pool, rng) ?? kanjiMeaningQuestion(k, pool, rng)
-  return kanjiFillQuestion(k, pool, vocab, rng) ?? kanjiOwnReadingQuestion(k, pool, rng) ?? kanjiMeaningQuestion(k, pool, rng)
+  if (r < 0.4) return kanjiMeaningQuestion(k, rng) ?? kanjiInWordReadingQuestion(k, vocab, rng) ?? rest()
+  if (r < 0.7) return kanjiInWordReadingQuestion(k, vocab, rng) ?? rest()
+  return kanjiFillQuestion(k, vocab, rng) ?? rest()
 }

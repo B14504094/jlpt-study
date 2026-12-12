@@ -319,12 +319,12 @@
           "id": "n5-q-numbers-09",
           "ask": { "en": "There are four people in your family. Which fits the blank?", "zhHant": "你家有四個人。空格要填哪一個？" },
           "ja": "{私|わたし}の{家族|かぞく}は（　）です。",
-          "options": ["よにん", "よんにん", "しにん", "よったり"],
+          "options": ["よにん", "よっつ", "しにん", "よったり"],
           "answer": 0,
           "translation": { "en": "There are four people in my family.", "zhHant": "我家有四個人。" },
           "explain": {
-            "en": "Four people is よにん; よんにん and しにん are not used. Only one and two people (ひとり, ふたり) use the native numbers, so よったり is wrong too.",
-            "zhHant": "四個人是「よにん」，不說「よんにん」或「しにん」。只有一個人、兩個人（「ひとり」「ふたり」）用固有數詞，所以「よったり」也不對。"
+            "en": "Four people is よにん; しにん is not used, and よっつ counts things, not people. Only one and two people (ひとり, ふたり) use the native numbers, so よったり is wrong too.",
+            "zhHant": "四個人是「よにん」，不說「しにん」；「よっつ」用來數東西，不數人。只有一個人、兩個人（「ひとり」「ふたり」）用固有數詞，所以「よったり」也不對。"
           }
         },
         {

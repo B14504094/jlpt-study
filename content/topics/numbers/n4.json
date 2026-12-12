@@ -199,11 +199,11 @@
             "en": "There are six cows on a farm. How do you say \"six\" with 〜{頭|とう}?",
             "zhHant": "農場裡有六頭牛。「〜{頭|とう}」的『六頭』怎麼說？"
           },
-          "options": ["ろくとう", "ろっとう", "ろくどう", "むっとう"],
+          "options": ["ろくとう", "ろくひき", "ろくどう", "むっとう"],
           "answer": 0,
           "explain": {
-            "en": "〜{頭|とう} begins with t and follows the s rule: 6 stays ろく, so it is ろくとう. Only 1, 8 and 10 take a small っ (いっとう, はっとう, じゅっとう), and t never becomes d after a number.",
-            "zhHant": "「〜{頭|とう}」以 t 開頭，規則和 s 開頭的量詞相同：6 維持「ろく」，所以是「ろくとう」。只有 1、8、10 加促音（「いっとう」「はっとう」「じゅっとう」），而且 t 在數字後面不會變成 d。"
+            "en": "〜{頭|とう} begins with t and follows the s rule: 6 stays ろく, so it is ろくとう. 〜ひき is for small animals. Only 1, 8 and 10 take a small っ (いっとう, はっとう, じゅっとう), and t never becomes d after a number.",
+            "zhHant": "「〜{頭|とう}」以 t 開頭，規則和 s 開頭的量詞相同：6 維持「ろく」，所以是「ろくとう」。「〜ひき」用來數小動物。只有 1、8、10 加促音（「いっとう」「はっとう」「じゅっとう」），而且 t 在數字後面不會變成 d。"
           }
         }
       ]

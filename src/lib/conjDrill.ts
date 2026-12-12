@@ -26,7 +26,7 @@ import {
   type Written,
 } from './conjugate.ts'
 import { wordFurigana } from './furigana.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { mulberry32, shuffle, type Rng } from './rng.ts'
 import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
 import { conjugableOf, type Conjugable } from './wordClass.ts'
 
@@ -294,6 +294,31 @@ function distractors(c: Conjugable, form: ConjForm, answer: Conjugated, rng: Rng
   return chosen
 }
 
+/**
+ * The kind of word a conjugation question is about, as the judges saw it: words of one kind take the same endings,
+ * so they have the same right answers and the same wrong ones (書く and 聞く, 食べる and 見る …).
+ */
+export function conjClass(c: Conjugable, form: ConjForm): string {
+  const exception = conjugate(c.word, c.reading, c.group, form)?.exception
+  const kanji = /\p{Script=Han}/u.test(c.word) ? 'kanji' : 'kana'
+  if (c.group === 1) return `1${c.word.slice(-1)}-${kanji}${exception ? `-${exception}` : ''}`
+  if (c.group === 2) return `2-${kanji}${exception ? `-${exception}` : ''}`
+  if (c.group === 3) return `3-${inKana(c) ? 'kuru' : c.reading.endsWith('ずる') ? 'zuru' : 'suru'}${exception ? `-${exception}` : ''}`
+  return `${c.group}${c.group === 'na' && c.word.endsWith('い') ? '-i' : ''}${exception ? `-${exception}` : ''}`
+}
+
+/** A conjugation question in the judged list: conjugation is made by rule, so it is judged per kind of word and form. */
+export const conjKey = (c: Conjugable, form: ConjForm, ending?: string) => `conj:${conjClass(c, form)}:${form}${ending ? `-${ending}` : ''}`
+
+/** Every wrong choice a question on this word and form can have: learner mistakes, then real but different forms. */
+export function conjWrongs(c: Conjugable, form: ConjForm): Written[] {
+  const answer = drillAnswer(c, form)
+  if (!answer) return []
+  const seen = new Set<string>()
+  for (let i = 0; i < 40; i++) for (const w of distractors(c, form, answer, mulberry32(i))) seen.add(JSON.stringify({ word: w.word, reading: w.reading }))
+  return [...seen].map((x) => JSON.parse(x) as Written)
+}
+
 // ---------- questions ----------
 
 let counter = 0
@@ -306,6 +331,7 @@ export function conjTypeQuestion(v: VocabItem, c: Conjugable, form: ConjForm): T
   return {
     kind: 'type',
     qid: qid('conj-type'),
+    key: conjKey(c, form),
     itemIds: [conjId(v.id, form)],
     word: furi(drillPrompt(c, form)),
     reading: answer.reading,
@@ -340,6 +366,7 @@ export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng:
   return {
     kind: 'mc',
     qid: qid('conj'),
+    key: conjKey(c, form),
     variant: 'conj',
     itemIds: [conjId(v.id, form)],
     form,
@@ -359,6 +386,7 @@ export function conjGroupQuestion(v: VocabItem, c: Conjugable, ref: ConjReferenc
   return {
     kind: 'mc',
     qid: qid('conj-group'),
+    key: `group:${c.group}:${c.word}`,
     variant: 'conjGroup',
     itemIds: [conjId(v.id, GROUP_KEY)],
     prompt: ja(furi(c)),

@@ -59,7 +59,7 @@
         "kind": "particle",
         "ja": "ペン（　）名前を書きます。",
         "furigana": "ペン（　）{名前|なまえ}を{書|か}きます。",
-        "options": ["へ", "を", "に", "で"],
+        "options": ["へ", "を", "が", "で"],
         "answer": 3,
         "en": "I write my name with a pen.",
         "zhHant": "我用筆寫名字。"
@@ -427,12 +427,12 @@
       },
       {
         "kind": "particle",
-        "ja": "あ、先生（　）来ました。",
-        "furigana": "あ、{先生|せんせい}（　）{来|き}ました。",
+        "ja": "あ、バス（　）来ました。",
+        "furigana": "あ、バス（　）{来|き}ました。",
         "options": ["を", "に", "が", "の"],
         "answer": 2,
-        "en": "Oh, the teacher is here.",
-        "zhHant": "啊，老師來了。"
+        "en": "Oh, here comes the bus.",
+        "zhHant": "啊，公車來了。"
       }
     ],
     "order": [
@@ -503,7 +503,7 @@
         "kind": "particle",
         "ja": "A「山田さんです（　）。」B「はい、山田です。」",
         "furigana": "A「{山田|やまだ}さんです（　）。」B「はい、{山田|やまだ}です。」",
-        "options": ["よ", "を", "ね", "に"],
+        "options": ["へ", "を", "ね", "に"],
         "answer": 2,
         "en": "A: You're Mr. Yamada, aren't you? B: Yes, I'm Yamada.",
         "zhHant": "A：您是山田先生吧？B：是的，我是山田。"
@@ -512,7 +512,7 @@
         "kind": "particle",
         "ja": "A「明日は日曜日です（　）。」B「えっ、そうですか。」",
         "furigana": "A「{明日|あした}は{日曜日|にちようび}です（　）。」B「えっ、そうですか。」",
-        "options": ["よ", "ね", "を", "に"],
+        "options": ["よ", "へ", "を", "に"],
         "answer": 0,
         "en": "A: Tomorrow is Sunday, you know. B: Oh, really?",
         "zhHant": "A：明天是星期日喔。B：咦，是嗎？"

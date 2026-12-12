@@ -22,9 +22,7 @@ import {
 } from '../data/schema.ts'
 import {
   contextQuestion,
-  homophoneKanji,
   kanjiCandidates,
-  kanjiCounts,
   kanjiReadingQuestion,
   kanjiWritingQuestion,
   paraphraseQuestion,
@@ -116,13 +114,13 @@ export interface MockContent {
  * How many units of each item type the content can supply: questions for vocabulary
  * and grammar items, passages for reading and text grammar, recordings for listening.
  */
-export function mockSupply(content: MockContent, rng: Rng): Record<ItemType, number> {
+export function mockSupply(content: MockContent): Record<ItemType, number> {
   const { vocab, grammar, checkpoint, reading, listening } = content
   const kanjiWords = kanjiCandidates(vocab).length
   const out = Object.fromEntries(ITEM_TYPES.map((t) => [t, 0])) as Record<ItemType, number>
   out.kanjiReading = kanjiWords
   out.orthography = kanjiWords
-  out.context = vocab.filter((v) => contextQuestion(v, vocab, rng)).length
+  out.context = vocab.filter((v) => v.checked?.cx).length
   out.paraphrase = checkpoint?.paraphrase.length ?? 0
   out.usage = checkpoint?.usage?.length ?? 0
   out.wordFormation = checkpoint?.wordFormation?.length ?? 0
@@ -154,8 +152,6 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
   const usedWords = new Set<string>()
   const usedPoints = new Set<string>()
   const kanjiWords = kanjiCandidates(vocab)
-  const kanjiPool = [...kanjiCounts(vocab).keys()]
-  const homophones = homophoneKanji(vocab)
 
   const fromWords = (pool: readonly VocabItem[], n: number, make: (v: VocabItem) => ChoiceQuestion | undefined) => {
     const out: ChoiceQuestion[] = []
@@ -186,11 +182,11 @@ export function buildMock(content: MockContent, guide: GuideLevel, rng: Rng): Mo
   const make = (t: ItemType, n: number): ChoiceQuestion[] => {
     switch (t) {
       case 'kanjiReading':
-        return fromWords(kanjiWords, n, (v) => kanjiReadingQuestion(v, vocab, rng))
+        return fromWords(kanjiWords, n, (v) => kanjiReadingQuestion(v, rng))
       case 'orthography':
-        return fromWords(kanjiWords, n, (v) => kanjiWritingQuestion(v, kanjiPool, homophones, rng, content.kanji))
+        return fromWords(kanjiWords, n, (v) => kanjiWritingQuestion(v, rng))
       case 'context':
-        return fromWords(vocab, n, (v) => contextQuestion(v, vocab, rng))
+        return fromWords(vocab, n, (v) => contextQuestion(v, rng))
       case 'paraphrase':
         return sample(checkpoint?.paraphrase ?? [], n, rng).map((p) => paraphraseQuestion(p, rng))
       case 'grammarForm':

@@ -26,6 +26,7 @@ export function quizQuestion(ref: QuizRef, rng: Rng): McQuestion {
   const q: McQuestion = {
     kind: 'mc',
     qid: quiz.id,
+    key: `topic:${quiz.id}`,
     variant: 'topic',
     itemIds: [quiz.id],
     options,

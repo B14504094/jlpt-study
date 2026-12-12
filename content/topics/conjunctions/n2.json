@@ -285,12 +285,12 @@
         {
           "id": "n2-q-conjunctions-07",
           "ja": "この{仕事|しごと}では、{速|はや}く（　）{正確|せいかく}に{入力|にゅうりょく}することが{求|もと}められる。",
-          "options": ["かつ", "もしくは", "あるいは", "ならびに"],
+          "options": ["かつ", "すなわち", "ところが", "ならびに"],
           "answer": 0,
           "translation": { "en": "This job requires you to type data in quickly and accurately.", "zhHant": "這份工作要求輸入資料又快又準確。" },
           "explain": {
-            "en": "The job needs both qualities at once, which is what かつ joins. もしくは and あるいは mean \"or\", as if either one would do, and ならびに joins nouns, not adverbs like {速|はや}く.",
-            "zhHant": "這份工作同時需要兩種特質，這正是「かつ」所連接的。「もしくは」「あるいは」是『或』，好像只要其中一項就好；「ならびに」連接名詞，不能連接「{速|はや}く」這類副詞。"
+            "en": "The job needs both qualities at once, which is what かつ joins. すなわち means \"that is\", ところが means \"however\", and ならびに joins nouns, not adverbs like {速|はや}く.",
+            "zhHant": "這份工作同時需要兩種特質，這正是「かつ」所連接的。「すなわち」是『也就是』，「ところが」是『可是』；「ならびに」連接名詞，不能連接「{速|はや}く」這類副詞。"
           }
         },
         {
@@ -398,12 +398,12 @@
           "id": "n2-q-conjunctions-11",
           "ask": { "en": "Which word best starts the last sentence of this notice?", "zhHant": "這則公告的最後一句，用哪個詞開頭最恰當？" },
           "ja": "{書類|しょるい}は{金曜日|きんようび}までに{提出|ていしゅつ}してください。（　）、{提出|ていしゅつ}された{書類|しょるい}は{返|かえ}すことができませんので、ご{理解|りかい}ください。",
-          "options": ["なお", "ちなみに", "それはそうと", "ところで"],
+          "options": ["なお", "そのくせ", "それはそうと", "ところで"],
           "answer": 0,
           "translation": { "en": "Please hand in the documents by Friday. Please note that documents cannot be returned once submitted.", "zhHant": "文件請於星期五前繳交。另外，繳交後的文件無法退還，敬請諒解。" },
           "explain": {
-            "en": "A formal notice adds a practical rule with なお. ちなみに sounds too light for a rule the reader must accept, and それはそうと and ところで would announce a new topic, which this is not.",
-            "zhHant": "正式公告補充讀者必須遵守的規定時用「なお」。「ちなみに」對規定來說語氣太輕鬆；「それはそうと」「ところで」表示轉換到新話題，但這裡並不是新話題。"
+            "en": "A formal notice adds a practical rule with なお. そのくせ means \"and yet\" and criticises someone, and それはそうと and ところで would announce a new topic, which this is not.",
+            "zhHant": "正式公告補充讀者必須遵守的規定時用「なお」。「そのくせ」是『明明…卻』，帶有批評的語氣；「それはそうと」「ところで」表示轉換到新話題，但這裡並不是新話題。"
           }
         }
       ]
@@ -477,12 +477,12 @@
         {
           "id": "n2-q-conjunctions-12",
           "ja": "{来月|らいげつ}、{事務所|じむしょ}を{移転|いてん}することになりました。（　）、{新|あたら}しい{住所|じゅうしょ}をお{知|し}らせいたします。",
-          "options": ["つきましては", "ちなみに", "にもかかわらず", "それはそうと"],
+          "options": ["つきましては", "あるいは", "にもかかわらず", "それはそうと"],
           "answer": 0,
           "translation": { "en": "We will be moving our office next month. Accordingly, we would like to inform you of our new address.", "zhHant": "本公司將於下個月遷移辦公室，特此通知新地址。" },
           "explain": {
-            "en": "In a business letter, つきましては turns the situation (the move) into the announcement that follows from it. ちなみに would make the new address sound like a bonus detail, にもかかわらず signals a contrast, and それはそうと changes the topic.",
-            "zhHant": "在商務書信中，「つきましては」把前面的情況（搬遷）轉成由此而來的通知。用「ちなみに」會讓新地址聽起來像額外的小知識，「にもかかわらず」表示轉折，「それはそうと」則是轉換話題。"
+            "en": "In a business letter, つきましては turns the situation (the move) into the announcement that follows from it. あるいは means \"or\", にもかかわらず signals a contrast, and それはそうと changes the topic.",
+            "zhHant": "在商務書信中，「つきましては」把前面的情況（搬遷）轉成由此而來的通知。「あるいは」是『或者』，「にもかかわらず」表示轉折，「それはそうと」則是轉換話題。"
           }
         },
         {

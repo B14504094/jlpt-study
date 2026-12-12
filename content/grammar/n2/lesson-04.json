@@ -211,7 +211,7 @@
         "kind": "particle",
         "ja": "この漢字は、日本人（　）よく間違える。",
         "furigana": "この{漢字|かんじ}は、{日本人|にほんじん}（　）よく{間違|まちが}える。",
-        "options": ["をすら", "とすら", "ですら", "にすら"],
+        "options": ["をすら", "とすら", "ですら", "がすら"],
         "answer": 2,
         "en": "Even Japanese people often get this kanji wrong.",
         "zhHant": "這個漢字連日本人都常常寫錯。"

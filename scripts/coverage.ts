@@ -31,7 +31,6 @@ import {
 } from '../src/data/schema.ts'
 import { kanaCount } from '../src/lib/kanaChart.ts'
 import { LISTENING_FORMAT, PASSAGE_FORMAT, mockSupply } from '../src/lib/mock.ts'
-import { mulberry32 } from '../src/lib/rng.ts'
 
 const markdown = process.argv.includes('--md')
 const optional = <T>(file: string): T | undefined => (existsSync(file) ? readJson<T>(file) : undefined)
@@ -129,7 +128,7 @@ const rows: Row[] = [
     const blueprint = guide?.levels.find((l) => l.level === level)?.mock
     if (!blueprint) return { text: '0', ok: false }
     const d = data.get(level)!
-    const supply = mockSupply({ level, vocab: d.vocab, grammar: d.grammar?.points ?? [], checkpoint: d.checkpoint, reading: d.reading, listening: d.listening }, mulberry32(1))
+    const supply = mockSupply({ level, vocab: d.vocab, grammar: d.grammar?.points ?? [], checkpoint: d.checkpoint, reading: d.reading, listening: d.listening })
     const types = ITEM_TYPES.filter((t) => (blueprint[t] ?? 0) > 0)
     const short = types.filter((t) => supply[t] < blueprint[t]!)
     const units = (t: ItemType) => (PASSAGE_FORMAT[t] ? 'passages' : LISTENING_FORMAT[t] ? 'items' : 'questions')

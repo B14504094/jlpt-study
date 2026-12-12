@@ -151,12 +151,12 @@
         {
           "id": "n1-q-conjunctions-03",
           "ja": "{会社|かいしゃ}を{辞|や}めたいと{思|おも}うことはある。（　）、{次|つぎ}の{仕事|しごと}のあてがあるわけでもない。",
-          "options": ["かといって", "しかるに", "そればかりか", "ひいては"],
+          "options": ["かといって", "すなわち", "そればかりか", "ひいては"],
           "answer": 0,
           "translation": { "en": "Sometimes I feel like quitting my job. But then again, it's not as if I have another one lined up.", "zhHant": "我有時會想辭職。可是，也不是已經有下一份工作的著落。" },
           "explain": {
-            "en": "The writer is stuck: quitting is tempting, but no alternative is ready. かといって expresses exactly this. しかるに sets what should be against what is and sounds literary and critical, そればかりか adds a worse fact, and ひいては leads to a broader consequence.",
-            "zhHant": "作者進退兩難：想辭職，但沒有退路。「かといって」正是表達這種情況。「しかるに」把應然和實然對照，語氣文言而帶批評；「そればかりか」補充更糟的事；「ひいては」推到更廣的結果。"
+            "en": "The writer is stuck: quitting is tempting, but no alternative is ready. かといって expresses exactly this. すなわち says the same thing in other words, そればかりか adds a worse fact, and ひいては leads to a broader consequence.",
+            "zhHant": "作者進退兩難：想辭職，但沒有退路。「かといって」正是表達這種情況。「すなわち」是換句話說；「そればかりか」補充更糟的事；「ひいては」推到更廣的結果。"
           }
         },
         {
@@ -241,12 +241,12 @@
         {
           "id": "n1-q-conjunctions-06",
           "ja": "{祖母|そぼ}の{家|いえ}は{古|ふる}い{道具|どうぐ}であふれていて、（　）{小|ちい}さな{博物館|はくぶつかん}のようだ。",
-          "options": ["いわば", "すなわち", "{要|よう}は", "{裏|うら}を{返|かえ}せば"],
+          "options": ["いわば", "すなわち", "かたや", "{裏|うら}を{返|かえ}せば"],
           "answer": 0,
           "translation": { "en": "My grandmother's house is overflowing with old tools; it's a small museum, so to speak.", "zhHant": "祖母家裡堆滿了老舊的器具，可以說就像一座小型博物館。" },
           "explain": {
-            "en": "The house is compared to a museum (〜のようだ), and いわば introduces exactly this kind of image. すなわち needs an exact equivalent, {要|よう}は sums up the essential point of an argument, and {裏|うら}を{返|かえ}せば looks at a fact from the opposite side.",
-            "zhHant": "句子把房子比喻成博物館（「〜のようだ」），「いわば」正是帶出這類比喻的詞。「すなわち」需要完全相等的說法，「{要|よう}は」概括論點的重點，「{裏|うら}を{返|かえ}せば」則從相反的一面看事實。"
+            "en": "The house is compared to a museum (〜のようだ), and いわば introduces exactly this kind of image. すなわち needs an exact equivalent, かたや contrasts two people or things, and {裏|うら}を{返|かえ}せば looks at a fact from the opposite side.",
+            "zhHant": "句子把房子比喻成博物館（「〜のようだ」），「いわば」正是帶出這類比喻的詞。「すなわち」需要完全相等的說法，「かたや」把兩個人或事物拿來對比，「{裏|うら}を{返|かえ}せば」則從相反的一面看事實。"
           }
         },
         {
