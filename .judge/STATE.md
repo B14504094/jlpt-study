@@ -10,3 +10,4 @@
 - apply: delete src/data/checked + content/judged first, then all sets in one go, redo sets last: `npx tsx scripts/judge/apply.ts authored redo1 redo2 redo3 words plain again1 … kanji parts forms derived`.
 - Code and tests compile. `npm run validate` now checks every question against content/judged; tests/judged.ts + judged.test.ts run every builder. They pass only once the sets are complete.
 - Left after judging: npm run check, Playwright, BUGS.md counts per level, PROGRESS.md, merge into main, deploy, live smoke.
+- `python .judge/lenient.py <set>` lists batches where one judge flagged far less than the other. B's first words 099-108 were far too lenient (2026-12-13): removed and judged again. A was lenient in 083-085, 094, 097, 098 (B strict there): the third reading must cover them with the strict cx rule now in PROMPT.md.
