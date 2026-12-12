@@ -9,13 +9,13 @@ import {
   type LevelContent,
   buildCheckpoint,
   buildPlacement,
-  mutateReading,
   scoreCheckpoint,
   scorePlacement,
 } from '../src/lib/checkpoint.ts'
 import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { SECTIONS, type ChoiceQuestion } from '../src/lib/types.ts'
+import { mutateReading } from '../scripts/judge/raw.ts'
 import { dataFile, levelFiles, mc, n5, txt } from './helpers.ts'
 
 const byId = new Map(n5.vocab.map((v) => [v.id, v]))

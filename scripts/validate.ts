@@ -43,6 +43,7 @@ import {
   type LevelData,
 } from './lib/taught.ts'
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
+import { judgedProblems } from './judge/stored.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
 import {
   AheadFileSchema,
@@ -378,6 +379,9 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
       problems.push('ahead.json is stale (run npm run data:merge)')
   }
 }
+
+// One right answer: every question and every wrong option was passed by two judges as it is now (scripts/judge).
+problems.push(...judgedProblems())
 
 // ---------- report ----------
 const rows =LEVELS.map((level) => {

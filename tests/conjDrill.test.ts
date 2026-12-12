@@ -27,7 +27,8 @@ import {
 } from '../src/lib/conjDrill.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { checkReading } from '../src/lib/kana.ts'
-import { buildMistakesSession, buildReviewSession, isKnownItem } from '../src/lib/questions.ts'
+import { buildMistakesPractice } from '../src/lib/practiceSession.ts'
+import { buildReviewSession, isKnownItem } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { adjTypeOf, conjugableOf, verbGroupOf, withWordClass, wordClassProblems } from '../src/lib/wordClass.ts'
@@ -360,7 +361,7 @@ describe('conjugation in reviews, mistakes and checkpoints', () => {
     const ids = [conjId(byWord('行く').id, 'te'), byWord('水').id, n5.grammar[0].id, conjId(byWord('高い').id, 'past')]
     const review = buildReviewSession(ids, lookup, mulberry32(1))
     expect(review.map((q) => q.itemIds[0])).toEqual(ids)
-    const practice = buildMistakesSession(ids, lookup, { listen: false }, mulberry32(1))
+    const practice = buildMistakesPractice(ids, lookup, { prefs: { voice: false } }, mulberry32(1))
     expect(new Set(practice.map((q) => q.itemIds[0]))).toEqual(new Set(ids))
   })
 

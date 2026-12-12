@@ -1,7 +1,8 @@
 /**
  * Fuzzer for the mixed practice question types: every generator runs over every level, at steps all along
  * the path, with many seeds, and each question it makes is checked against its invariants — taught before
- * use, exactly one right answer (or every right answer accepted), and the mixing rules.
+ * use, exactly one right answer (or every right answer accepted), and the mixing rules. Every question must also
+ * be one that two judges passed, with no option outside its checked set (tests/judged.ts).
  */
 import { describe, expect, it } from 'vitest'
 import { BLANK, type Level, type VocabItem } from '../src/data/schema.ts'
@@ -15,14 +16,12 @@ import {
   buildCorrect,
   checkDigits,
   checkTyped,
-  closeMeaning,
   filledSentence,
   formTaught,
   lessonCtx,
   mayAlsoFit,
   minimalDifference,
   numberQuestion,
-  oddReason,
   orderSentence,
   pointSentences,
   replyQuestion,
@@ -33,14 +32,20 @@ import { GRAMMAR_KINDS, VOCAB_KINDS, buildGrammarPractice, buildMistakesPractice
 import { MAX_RUN, SWITCHABLE, longRuns, practiceType, type PracticeType } from '../src/lib/practiceTypes.ts'
 import { sharesMeaning } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
+import { closeMeaning } from '../src/lib/meaning.ts'
 import type { BuildQuestion, McQuestion, Question, SpotQuestion, Txt, TypeQuestion } from '../src/lib/types.ts'
 import { levelFiles } from './helpers.ts'
+import { judgedProblem } from './judged.ts'
 
 const LEVEL_LIST: Level[] = ['N5', 'N4', 'N3', 'N2', 'N1']
 const files = new Map(LEVEL_LIST.map((l) => [l, levelFiles(l)]))
 const easierOf = (l: Level) => LEVEL_LIST.slice(0, LEVEL_LIST.indexOf(l)).map((x) => files.get(x)!)
 const plain = (t: Txt) => (t.t === 'ja' ? stripFurigana(t.furi) : t.text.en)
 const SEEDS = 6
+const bankOf = (ctx: StepCtx) => taughtPoints(ctx).flatMap(pointSentences)
+
+/** The invariant of every generator: the question carries the two judges' pass, with the options they passed. */
+const judged = (q: Question) => expect(judgedProblem(q)).toBeUndefined()
 
 /** Lesson steps spread along a level's path: every `every`-th vocab and grammar step. */
 function steps(l: Level, every: number): { kind: 'vocab' | 'grammar'; lesson: number; ctx: StepCtx }[] {
@@ -84,9 +89,10 @@ function checkVocabQuestion(kind: string, q: Question, item: VocabItem, ctx: Ste
       const words = m.options.map((o) => byWord.get(plain(o))!)
       for (const w of words) expect(w, `odd option ${words.map((x) => x?.word)} taught at ${ctx.level} ${ctx.pos}`).toBeDefined()
       expect(new Set(words.map((w) => w.word)).size).toBe(4)
-      // One reason sets the answer apart, and no trait sets another word apart.
-      expect(oddReason(words, m.answer)).toBeDefined()
-      for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) expect(sharesMeaning(words[i], words[j])).toBe(false)
+      // The category is named, the three others are in it and the answer is not.
+      expect(m.ask?.zhHant).toBeTruthy()
+      const tag = item.checked!.odd!.tag
+      words.forEach((w, i) => expect(w.tags.includes(tag), `${w.word} ${tag}`).toBe(i !== m.answer))
       expect(m.explain?.en).not.toMatch(/[{}]/)
       expect(m.explain?.zhHant).not.toMatch(/[{}]/)
       break
@@ -123,7 +129,7 @@ function checkVocabQuestion(kind: string, q: Question, item: VocabItem, ctx: Ste
       expect(checkTyped(t, t.reading)).toBe(true)
       // The sentence is one the learner met in a grammar lesson taught by now.
       const filled = stripFurigana(s.replace(BLANK, item.word))
-      expect(genEnv(ctx).bank.some((b) => stripFurigana(b.markup) === filled)).toBe(true)
+      expect(bankOf(ctx).some((b) => stripFurigana(b.markup) === filled)).toBe(true)
       break
     }
   }
@@ -131,7 +137,7 @@ function checkVocabQuestion(kind: string, q: Question, item: VocabItem, ctx: Ste
 
 function checkGrammarQuestion(kind: string, q: Question, ctx: StepCtx) {
   const points = new Map(taughtPoints(ctx).map((p) => [p.id, p]))
-  const bank = new Set(genEnv(ctx).bank.map((b) => stripFurigana(b.markup)))
+  const bank = new Set(bankOf(ctx).map((b) => stripFurigana(b.markup)))
   switch (kind) {
     case 'build': {
       const b = q as BuildQuestion
@@ -215,17 +221,17 @@ describe('fuzz: word questions', () => {
       for (const { kind, lesson, ctx } of steps(l, l === 'N5' || l === 'N4' ? 2 : 6)) {
         if (kind !== 'vocab') continue
         const items = d.vocab.filter((v) => v.lesson === lesson)
-        const env = genEnv(ctx)
         for (let seed = 1; seed <= (l === 'N2' || l === 'N1' ? 3 : SEEDS); seed++) {
           const rng = mulberry32(seed * 7919 + lesson)
           for (const item of items.slice(0, 8)) {
             for (const k of VOCAB_KINDS) {
-              const q = vocabQuestionOf(k, item, env.words, env, rng)
+              const q = vocabQuestionOf(k, item, rng)
               if (!q) continue
               made++
               byKind.set(k, (byKind.get(k) ?? 0) + 1)
               expect(practiceType(q)).toBe(k)
               checkVocabQuestion(k, q, item, ctx)
+              judged(q)
             }
           }
         }
@@ -248,11 +254,12 @@ describe('fuzz: sentence questions', () => {
           for (let seed = 1; seed <= SEEDS; seed++) {
             const rng = mulberry32(seed * 104729 + lesson)
             for (const k of GRAMMAR_KINDS) {
-              const q = grammarQuestionOf(k, p, d.grammar, env, rng)
+              const q = grammarQuestionOf(k, p, env, rng)
               if (!q) continue
               byKind.set(k, (byKind.get(k) ?? 0) + 1)
               expect(practiceType(q)).toBe(k)
               checkGrammarQuestion(k, q, ctx)
+              judged(q)
             }
           }
         }
@@ -317,8 +324,9 @@ describe('fuzz: sessions', () => {
           const prefs = { voice: true }
           const qs =
             kind === 'vocab'
-              ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { ctx, prefs }, rng)
-              : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), d.grammar, { ctx, prefs }, rng)
+              ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { ctx, prefs }, rng)
+              : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), { ctx, prefs }, rng)
+          qs.forEach(judged)
           expect(qs.length).toBeGreaterThanOrEqual(10)
           expect(qs.length).toBeLessThanOrEqual(15)
           if (feasible(qs)) expect(longRuns(qs), `${l} ${kind} ${lesson}: ${qs.map(practiceType).join(' ')}`).toBe(0)
@@ -339,13 +347,13 @@ describe('fuzz: sessions', () => {
       const rng = mulberry32(lesson)
       const qs =
         kind === 'vocab'
-          ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { ctx, prefs: { off, voice: true } }, rng)
-          : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), d.grammar, { ctx, prefs: { off, voice: true } }, rng)
+          ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { ctx, prefs: { off, voice: true } }, rng)
+          : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), { ctx, prefs: { off, voice: true } }, rng)
       for (const q of qs) expect(['meaning', 'fill']).toContain(practiceType(q))
       const quiet =
         kind === 'vocab'
-          ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { ctx, prefs: { voice: false } }, rng)
-          : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), d.grammar, { ctx, prefs: { voice: false } }, rng)
+          ? buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { ctx, prefs: { voice: false } }, rng)
+          : buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), { ctx, prefs: { voice: false } }, rng)
       for (const q of quiet) expect(['listen', 'dictation', 'minimalPair', 'numbers']).not.toContain(practiceType(q))
     }
   })
@@ -357,7 +365,7 @@ describe('fuzz: sessions', () => {
     const count = (weights: Partial<Record<PracticeType, number>>) => {
       let n = 0
       for (let seed = 1; seed <= 60; seed++) {
-        const qs = buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { ctx, prefs: { voice: true, weights } }, mulberry32(seed))
+        const qs = buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { ctx, prefs: { voice: true, weights } }, mulberry32(seed))
         n += qs.filter((q) => practiceType(q) === 'dictation').length
       }
       return n
@@ -377,7 +385,8 @@ describe('fuzz: sessions', () => {
     }
     const kinds = new Set<string>()
     for (let seed = 1; seed <= 10; seed++) {
-      const qs = buildMistakesPractice(ids, { vocab, grammar, vocabPool: () => d.vocab }, { prefs: { voice: true }, ctxOf }, mulberry32(seed))
+      const qs = buildMistakesPractice(ids, { vocab, grammar }, { prefs: { voice: true }, ctxOf }, mulberry32(seed))
+      qs.forEach(judged)
       expect(qs.length).toBe(15)
       if (feasible(qs)) expect(longRuns(qs)).toBe(0)
       for (const q of qs) {
@@ -413,8 +422,8 @@ describe('fuzz: forms only after their lesson', () => {
     for (const l of LEVEL_LIST) {
       for (const { ctx } of steps(l, 10)) {
         const ids = new Set(taughtPoints(ctx).map((p) => p.id))
-        for (const s of genEnv(ctx).bank) expect(ids.has(s.pointId)).toBe(true)
-        expect(genEnv(ctx).bank.length).toBe(taughtPoints(ctx).flatMap(pointSentences).length)
+        expect(bankOf(ctx).length).toBeGreaterThan(0)
+        for (const s of bankOf(ctx)) expect(ids.has(s.pointId)).toBe(true)
       }
     }
   })

@@ -315,12 +315,12 @@
             "zhHant": "客人說這件襯衫有點大。店員接著會說什麼？"
           },
           "ja": "（　）、こちらはどうですか。",
-          "options": ["では", "とても", "しかし", "どうして"],
+          "options": ["では", "とても", "まだ", "どうして"],
           "answer": 0,
           "translation": { "en": "Well then, how about this one?", "zhHant": "那麼，這件怎麼樣？" },
           "explain": {
-            "en": "では takes up what the customer said and moves on to a new suggestion. どうして asks \"why\", とても means \"very\", and しかし is a written \"but\".",
-            "zhHant": "「では」承接客人的話，接著提出新的建議。「どうして」是問『為什麼』，「とても」是『非常』，「しかし」則是書面的『但是』。"
+            "en": "では takes up what the customer said and moves on to a new suggestion. どうして asks \"why\", とても means \"very\", and まだ means \"still\"; none of them can start this sentence.",
+            "zhHant": "「では」承接客人的話，接著提出新的建議。「どうして」是問『為什麼』，「とても」是『非常』，「まだ」是『還』，都不能放在這句話的開頭。"
           }
         },
         {

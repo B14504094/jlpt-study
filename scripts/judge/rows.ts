@@ -68,7 +68,7 @@ function changed(): Row[] {
   const [checked, ledgers] = [readChecked(), readLedgers()]
   const rows = [...authored(), ...(process.argv.includes('derived') ? derived() : [])]
   const bad = new Set(storedAuthored(checked, rows.filter((r) => !DERIVED.includes(r.type))).filter((x) => ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
-  const ok = new Set(storedDerived(checked, rows.filter((r) => DERIVED.includes(r.type))).filter((x) => !ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
+  const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
   return rows.filter((r) => (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
 }
 const DERIVED = ['cz', 'typed', 'spot', 'rewrite']

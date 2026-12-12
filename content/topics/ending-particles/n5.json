@@ -210,12 +210,12 @@
             "zhHant": "朋友以為那家店今天有開，但你知道星期一休息。空格要填哪一個？"
           },
           "ja": "{店|みせ}は{月曜日|げつようび}は{休|やす}みです（　）。",
-          "options": ["よ", "を", "か", "に"],
+          "options": ["よ", "を", "へ", "に"],
           "answer": 0,
           "translation": { "en": "The shop is closed on Mondays, you know.", "zhHant": "那家店星期一休息喔。" },
           "explain": {
-            "en": "You are telling your friend something they do not know, so よ. を and に mark nouns and cannot end a sentence, and か would make it a question.",
-            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「を」和「に」要接在名詞後面，不能放在句尾，「か」則會變成問句。"
+            "en": "You are telling your friend something they do not know, so よ. を, に and へ mark nouns and cannot end a sentence.",
+            "zhHant": "你是在告訴朋友他不知道的事，所以用「よ」。「を」「に」「へ」都要接在名詞後面，不能放在句尾。"
           }
         },
         {

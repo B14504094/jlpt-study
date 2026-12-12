@@ -1,28 +1,26 @@
 import { describe, expect, it } from 'vitest'
 import { hasKanji, stripFurigana } from '../src/lib/furigana.ts'
 import {
-  buildGrammarSession,
-  buildMistakesSession,
   buildReviewSession,
-  buildVocabSession,
   grammarFillQuestion,
   grammarOrderQuestion,
   grammarPatternQuestion,
   meaningText,
-  pickDistractors,
-  posGroup,
+  sharesMeaning,
   vocabMeaningQuestion,
   type ItemLookup,
 } from '../src/lib/questions.ts'
+import { buildGrammarPractice, buildMistakesPractice, buildVocabPractice, type PracticeOptions } from '../src/lib/practiceSession.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { Question } from '../src/lib/types.ts'
-import { n5, txt } from './helpers.ts'
+import { checkedFile, n5, txt } from './helpers.ts'
 
 const vocab = n5.vocab
 const grammar = n5.grammar
 const lesson = (n: number) => vocab.filter((v) => v.lesson === n)
 const byId = new Map(vocab.map((v) => [v.id, v]))
-const lookup: ItemLookup = { vocab: byId, grammar: new Map(grammar.map((g) => [g.id, g])), vocabPool: () => vocab }
+const lookup: ItemLookup = { vocab: byId, grammar: new Map(grammar.map((g) => [g.id, g])) }
+const prefs = (voice: boolean, more: Partial<PracticeOptions> = {}): PracticeOptions => ({ prefs: { voice }, ...more })
 const withoutIds = (qs: Question[]) => qs.map((q) => ({ ...q, qid: '' }))
 
 describe('vocabulary questions', () => {
@@ -30,7 +28,7 @@ describe('vocabulary questions', () => {
     const rng = mulberry32(1)
     for (const item of vocab.slice(0, 150)) {
       for (const dir of ['ja2m', 'm2ja'] as const) {
-        const q = vocabMeaningQuestion(item, vocab, dir, rng)
+        const q = vocabMeaningQuestion(item, dir, rng)!
         expect(q.options).toHaveLength(4)
         expect(new Set(q.options.map(txt)).size).toBe(4)
         const answer = q.options[q.answer]
@@ -41,18 +39,25 @@ describe('vocabulary questions', () => {
     }
   })
 
-  it('takes distractors from the same part-of-speech group, never a synonym', () => {
-    const rng = mulberry32(2)
-    for (const item of vocab.filter((v) => ['verb', 'adj', 'noun'].includes(posGroup(v.pos))).slice(0, 200)) {
-      const picked = pickDistractors(item, vocab, 3, rng)
-      expect(picked).toHaveLength(3)
-      for (const d of picked) {
-        expect(d.id).not.toBe(item.id)
-        expect(posGroup(d.pos)).toBe(posGroup(item.pos))
-        expect(d.meanings.en.some((m) => item.meanings.en.includes(m))).toBe(false)
-        expect(d.meanings.zhHant.some((m) => item.meanings.zhHant.includes(m))).toBe(false)
+  it('keeps a judged set of other words for every word, none of them a synonym', () => {
+    const sets = checkedFile('N5').vocab
+    for (const item of vocab) {
+      const ids = sets[item.id]?.m ?? []
+      expect(ids.length, `${item.id} ${item.word}`).toBeGreaterThanOrEqual(3)
+      expect(new Set(ids).size).toBe(ids.length)
+      for (const d of ids.map((id) => byId.get(id)!)) {
+        expect(d.word).not.toBe(item.word)
+        expect(sharesMeaning(d, item), `${item.word} / ${d.word}`).toBe(false)
       }
     }
+  })
+
+  it('asks nothing about a word without a judged set (no random options)', () => {
+    const bare = { ...vocab[0], checked: undefined }
+    expect(vocabMeaningQuestion(bare, 'ja2m', mulberry32(1))).toBeUndefined()
+    expect(vocabMeaningQuestion({ ...vocab[0], checked: { m: vocab[0].checked!.m.slice(0, 2) } }, 'ja2m', mulberry32(1))).toBeUndefined()
+    expect(grammarPatternQuestion({ ...grammar[0], checked: undefined }, mulberry32(1))).toBeUndefined()
+    expect(grammarOrderQuestion({ ...grammar[0], checked: undefined }, grammar[0].order[0], mulberry32(1))).toBeUndefined()
   })
 
   it('builds a 10–15 question session for every lesson, ending with a matching round', () => {
@@ -60,7 +65,7 @@ describe('vocabulary questions', () => {
     for (let n = 1; n <= lessons; n++) {
       const items = lesson(n)
       const ids = new Set(items.map((v) => v.id))
-      const qs = buildVocabSession(items, vocab, { listen: true }, mulberry32(n))
+      const qs = buildVocabPractice(items, prefs(true), mulberry32(n))
       expect(qs.length).toBeGreaterThanOrEqual(10)
       expect(qs.length).toBeLessThanOrEqual(15)
       expect(qs[qs.length - 1].kind).toBe('match')
@@ -76,37 +81,37 @@ describe('vocabulary questions', () => {
   })
 
   it('mixes question types and respects the requested size', () => {
-    const qs = buildVocabSession(lesson(3), vocab, { listen: true, size: 15 }, mulberry32(7))
+    const qs = buildVocabPractice(lesson(3), prefs(true, { size: 15 }), mulberry32(7))
     expect(qs).toHaveLength(15)
     const kinds = new Set<string>(qs.map((q) => (q.kind === 'mc' ? q.variant : q.kind)))
     for (const k of ['ja2m', 'm2ja', 'listen', 'flash', 'match']) expect(kinds.has(k)).toBe(true)
-    expect(buildVocabSession(lesson(3), vocab, { listen: true, size: 3 }, mulberry32(7))).toHaveLength(10)
-    expect(buildVocabSession(lesson(3), vocab, { listen: true, size: 99 }, mulberry32(7))).toHaveLength(15)
+    expect(buildVocabPractice(lesson(3), prefs(true, { size: 3 }), mulberry32(7))).toHaveLength(10)
+    expect(buildVocabPractice(lesson(3), prefs(true, { size: 99 }), mulberry32(7))).toHaveLength(15)
   })
 
   it('leaves out listening questions when the device has no Japanese voice', () => {
-    const qs = buildVocabSession(lesson(2), vocab, { listen: false }, mulberry32(3))
+    const qs = buildVocabPractice(lesson(2), prefs(false), mulberry32(3))
     expect(qs.some((q) => q.kind === 'mc' && q.variant === 'listen')).toBe(false)
   })
 
   it('asks words the learner has not learned yet first', () => {
     const items = lesson(4)
     const known = new Set(items.slice(0, 14).map((v) => v.id))
-    const qs = buildVocabSession(items, vocab, { listen: false, known }, mulberry32(9))
+    const qs = buildVocabPractice(items, prefs(false, { known }), mulberry32(9))
     const firstSix = qs.slice(0, 6).flatMap((q) => q.itemIds)
     for (const id of firstSix) expect(known.has(id)).toBe(false)
   })
 
   it('is reproducible for a given seed', () => {
-    const a = buildVocabSession(lesson(5), vocab, { listen: true }, mulberry32(42))
-    const b = buildVocabSession(lesson(5), vocab, { listen: true }, mulberry32(42))
-    const c = buildVocabSession(lesson(5), vocab, { listen: true }, mulberry32(43))
+    const a = buildVocabPractice(lesson(5), prefs(true), mulberry32(42))
+    const b = buildVocabPractice(lesson(5), prefs(true), mulberry32(42))
+    const c = buildVocabPractice(lesson(5), prefs(true), mulberry32(43))
     expect(withoutIds(a)).toEqual(withoutIds(b))
     expect(withoutIds(a)).not.toEqual(withoutIds(c))
   })
 
   it('returns nothing for an empty lesson', () => {
-    expect(buildVocabSession([], vocab, { listen: true }, mulberry32(1))).toEqual([])
+    expect(buildVocabPractice([], prefs(true), mulberry32(1))).toEqual([])
   })
 })
 
@@ -126,21 +131,26 @@ describe('grammar questions', () => {
 
   it('keeps ★ ordering questions solvable: the slots rebuild the sentence', () => {
     const rng = mulberry32(6)
+    let made = 0
     for (const p of grammar) {
       for (const o of p.order) {
         const q = grammarOrderQuestion(p, o, rng)
+        if (!q) continue
+        made++
         expect([...q.pieces].sort()).toEqual([...o.pieces].sort())
         expect(q.correct.map((i) => q.pieces[i])).toEqual(o.pieces)
-        expect([1, 2]).toContain(q.starSlot)
+        // The piece under ★ is the same in every good order.
+        expect(p.checked!.order[p.order.indexOf(o)].star).toContain(q.starSlot)
         expect(q.pieces[q.answer]).toBe(o.pieces[q.starSlot])
       }
     }
+    expect(made).toBeGreaterThan(grammar.length)
   })
 
   it('asks what a pattern means with three other meanings', () => {
     const rng = mulberry32(8)
     for (const p of grammar.slice(0, 30)) {
-      const q = grammarPatternQuestion(p, grammar, rng)
+      const q = grammarPatternQuestion(p, rng)!
       expect(new Set(q.options.map(txt)).size).toBe(4)
       expect(q.options[q.answer]).toEqual({ t: 'loc', text: p.meaning })
     }
@@ -150,7 +160,7 @@ describe('grammar questions', () => {
     const lessons = Math.max(...grammar.map((p) => p.lesson))
     for (let n = 1; n <= lessons; n++) {
       const points = grammar.filter((p) => p.lesson === n)
-      const qs = buildGrammarSession(points, grammar, {}, mulberry32(n))
+      const qs = buildGrammarPractice(points, prefs(true), mulberry32(n))
       expect(qs.length).toBeGreaterThanOrEqual(10)
       expect(qs.length).toBeLessThanOrEqual(15)
       const covered = new Set(qs.flatMap((q) => q.itemIds))
@@ -178,13 +188,13 @@ describe('review and mistakes sessions', () => {
 
   it('re-tests mistakes with active questions only', () => {
     const many = [...vocab.slice(0, 30).map((v) => v.id), ...grammar.slice(0, 10).map((g) => g.id)]
-    const qs = buildMistakesSession(many, lookup, { listen: false }, mulberry32(4))
+    const qs = buildMistakesPractice(many, lookup, prefs(false), mulberry32(4))
     expect(qs).toHaveLength(15)
     for (const q of qs) {
       expect(['mc', 'type', 'order']).toContain(q.kind)
       expect(many).toContain(q.itemIds[0])
       if (q.kind === 'mc') expect(q.variant).not.toBe('listen')
     }
-    expect(buildMistakesSession([], lookup, { listen: true }, mulberry32(4))).toEqual([])
+    expect(buildMistakesPractice([], lookup, prefs(true), mulberry32(4))).toEqual([])
   })
 })

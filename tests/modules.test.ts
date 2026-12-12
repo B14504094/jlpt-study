@@ -30,7 +30,7 @@ import { mulberry32 } from '../src/lib/rng.ts'
 import { buildTopicSession, quizQuestion, quizRefs } from '../src/lib/topicDrill.ts'
 import type { ChoiceQuestion, McQuestion } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
-import { n5, txt } from './helpers.ts'
+import { n5, txt, withCheckedKanji } from './helpers.ts'
 
 const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
 
@@ -106,11 +106,11 @@ describe('kana drills', () => {
 })
 
 describe('kanji drills', () => {
-  const pool = kanjiFile.kanji
+  const pool = withCheckedKanji(kanjiFile.kanji, 'N5')
 
   it('every kanji has a meaning question with its own meaning as the answer', () => {
     for (const k of pool) {
-      const q = kanjiMeaningQuestion(k, pool, mulberry32(k.strokes))!
+      const q = kanjiMeaningQuestion(k, mulberry32(k.strokes))!
       expect(q).toBeDefined()
       expect(txt(q.options[q.answer])).toBe(`${kanjiMeaning(k).en} / ${kanjiMeaning(k).zhHant}`)
       expect(q.itemIds).toEqual([k.id])
@@ -121,7 +121,7 @@ describe('kanji drills', () => {
     const words = new Set(n5.vocab.map((v) => v.word))
     let made = 0
     for (const k of pool) {
-      const q = kanjiFillQuestion(k, pool, vocabById, mulberry32(9))
+      const q = kanjiFillQuestion(k, vocabById, mulberry32(9))
       if (!q) continue
       made++
       const masked = q.prompt!.t === 'ja' ? q.prompt!.furi.slice(1, q.prompt!.furi.indexOf('|')) : ''
@@ -137,7 +137,7 @@ describe('kanji drills', () => {
 
   it('a lesson session covers every kanji of the lesson', () => {
     const lesson = pool.filter((k) => k.lesson === 1)
-    const qs = buildKanjiSession(lesson, pool, vocabById, mulberry32(5))
+    const qs = buildKanjiSession(lesson, vocabById, mulberry32(5))
     const covered = new Set(qs.flatMap((q) => q.itemIds))
     for (const k of lesson) expect(covered.has(k.id)).toBe(true)
   })
@@ -227,7 +227,7 @@ describe('mock exam', () => {
   })
 
   it('the N5 content can supply every item type of the N5 test', () => {
-    const supply = mockSupply(content, mulberry32(1))
+    const supply = mockSupply(content)
     for (const [t, n] of Object.entries(guideN5.mock)) expect(supply[t as keyof typeof supply], t).toBeGreaterThanOrEqual(n!)
   })
 
@@ -376,7 +376,7 @@ describe('every finished level', () => {
       listening: ListeningFileSchema.parse(read(`listening/${lv}.json`)).items,
     }
     const info = guide.levels.find((l) => l.level === level)!
-    const supply = mockSupply(content, mulberry32(1))
+    const supply = mockSupply(content)
     for (const [t, n] of Object.entries(info.mock)) expect(supply[t as keyof typeof supply], `${level} ${t}`).toBeGreaterThanOrEqual(n!)
     const parts = buildMock(content, info, mulberry32(2)).flatMap((s) => s.parts)
     expect(new Set(parts.map((p) => p.itemType))).toEqual(new Set(Object.keys(info.mock)))

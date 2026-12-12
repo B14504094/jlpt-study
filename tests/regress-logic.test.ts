@@ -14,23 +14,21 @@ import {
   buildCheckpoint,
   contextQuestion,
   kanjiCandidates,
-  kanjiCounts,
-  kanjiWritingQuestion,
-  homophoneKanji,
-  mutateReading,
   type LevelContent,
 } from '../src/lib/checkpoint.ts'
 import { checkReading, normalizeKana, romaji } from '../src/lib/kana.ts'
 import { kanjiInWordWritingQuestion } from '../src/lib/kanjiDrill.ts'
 import { listeningView } from '../src/lib/reading.ts'
-import { matchQuestion, pickDistractors, sharesMeaning } from '../src/lib/questions.ts'
+import { matchQuestion, sharesMeaning } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import { PASS_SHARE, doneKey, stepLink, stepProgress, type PathInput } from '../src/lib/path.ts'
 import { isVerbPos, verbGroupOf, wordClassProblems, conjugableOf } from '../src/lib/wordClass.ts'
-import { n5 } from './helpers.ts'
+import { writingCandidates, writingPoolOf } from '../scripts/judge/candidates.ts'
+import { mutateReading } from '../scripts/judge/raw.ts'
+import { checkedFile, n5, withCheckedKanji, withCheckedVocab } from './helpers.ts'
 
 const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
-const loadVocab = (lv: string): VocabItem[] => z.array(VocabItemSchema).parse(read(`vocab/${lv}.json`))
+const loadVocab = (lv: string): VocabItem[] => withCheckedVocab(z.array(VocabItemSchema).parse(read(`vocab/${lv}.json`)), lv)
 const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1']
 const vocabBy = Object.fromEntries(LEVELS.map((l) => [l, loadVocab(l)])) as Record<string, VocabItem[]>
 const allVocab = LEVELS.flatMap((l) => vocabBy[l])
@@ -39,7 +37,7 @@ const byId = (id: string): VocabItem => {
   if (!v) throw new Error(`no ${id}`)
   return v
 }
-const loadKanji = (lv: string): Kanji[] => KanjiFileSchema.parse(read(`kanji/${lv}.json`)).kanji
+const loadKanji = (lv: string): Kanji[] => withCheckedKanji(KanjiFileSchema.parse(read(`kanji/${lv}.json`)).kanji, lv)
 
 describe('M-043 potential forms of verbs that happen by themselves', () => {
   it('are not offered for 降る, 咲く, 故障する, and 開く(あく) is told from 開く(ひらく)', () => {
@@ -119,14 +117,12 @@ describe('M-050 … M-054 near-synonyms are not wrong options', () => {
     }
   })
 
-  it('pickDistractors never draws the partner, and still finds three options', () => {
+  it('the judged sets never hold the partner, and still have three options', () => {
     for (const [a, b] of PAIRS) {
-      const level = a.slice(0, 2)
-      const pool = vocabBy[level]
-      for (let seed = 1; seed <= 25; seed++) {
-        const opts = pickDistractors(byId(a), pool, 3, mulberry32(seed))
-        expect(opts.map((o) => o.id), `${a} seed ${seed}`).not.toContain(b)
-        expect(opts).toHaveLength(3)
+      for (const [x, y] of [[a, b], [b, a]]) {
+        const m = checkedFile(x.slice(0, 2)).vocab[x]?.m ?? []
+        expect(m.length, x).toBeGreaterThanOrEqual(3)
+        expect(m, x).not.toContain(y)
       }
     }
   })
@@ -240,21 +236,9 @@ describe('M-057 kanji writing options', () => {
     // kanji of the table whose reading is こう: 校, 高, 工, 口, 行, 後 ... any of them replaces one kanji
     const kou = new Set(kanji.filter((k) => k.on.some((o) => o === 'コウ')).map((k) => k.char))
     expect(kou.size).toBeGreaterThan(4)
-    const pool = [...kanjiCounts(vocabBy.n4).keys()]
-    let wrong = 0
-    let homophone = 0
-    for (let seed = 1; seed <= 60; seed++) {
-      const q = kanjiWritingQuestion(v, pool, homophoneKanji(vocabBy.n4), mulberry32(seed), kanji)
-      if (!q) continue
-      const opts = q.options.map((o) => (o.t === 'ja' ? o.furi : ''))
-      opts.forEach((o, i) => {
-        if (i === q.answer) return
-        wrong++
-        if ([...o].every((ch) => kou.has(ch))) homophone++
-      })
-    }
-    expect(wrong).toBeGreaterThan(30)
-    expect(homophone / wrong).toBeGreaterThan(0.6)
+    const opts = writingCandidates(v, writingPoolOf(vocabBy.n4), kanji)
+    expect(opts).toHaveLength(5)
+    expect(opts.filter((o) => [...o].every((ch) => kou.has(ch))).length / opts.length).toBeGreaterThanOrEqual(0.6)
   })
 
   it('the kanji drill replaces the drilled kanji in at least two wrong options', () => {
@@ -298,7 +282,7 @@ describe('M-058 context questions', () => {
     let affix = 0
     for (const v of pool) {
       for (let seed = 1; seed <= 2; seed++) {
-        const q = contextQuestion(v, pool, mulberry32(seed))
+        const q = contextQuestion(v, mulberry32(seed))
         if (!q) continue
         const opts = q.options.map((o) => (o.t === 'ja' ? o.furi : ''))
         // find the vocabulary entries behind the options by their written form

@@ -11,8 +11,8 @@ import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './status.ts'
-import { authored, controlRows, derived, type Row } from './sets.ts'
-import { CHECKED, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
+import { authored, controlRows, type Row } from './sets.ts'
+import { CHECKED, FORMS, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
 const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
@@ -229,9 +229,8 @@ const now = (x: Stored, ok: boolean) => {
   else if (led[x.key] !== undefined && ledgerProblem(x, led)) delete led[x.key]
 }
 const written = authored()
-const made = derived()
 const live = new Set<string>()
-for (const x of [...storedAuthored(checked, written), ...storedDerived(checked, made)]) {
+for (const x of [...storedAuthored(checked, written), ...storedDerived(checked)]) {
   live.add(x.key)
   const p = passed.get(x.key)
   // The text judged must be the text in the content now.
@@ -254,8 +253,7 @@ for (const l of LEVELS) {
   writeFileSync(CHECKED(l), `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`)
   writeFileSync(LEDGER(l), `${lines(ledgers.get(l)!)}\n`)
 }
-const formFile = 'content/judged/forms.json'
-if (forms.size) writeFileSync(formFile, `${JSON.stringify([...forms].filter(([, ok]) => ok).map(([k]) => k).sort(), null, 0).replaceAll('","', '",\n"')}\n`)
+if (forms.size) writeFileSync(FORMS, `${JSON.stringify([...forms].filter(([, ok]) => ok).map(([k]) => k).sort(), null, 0).replaceAll('","', '",\n"')}\n`)
 mkdirSync('.judge', { recursive: true })
 writeFileSync('.judge/fails.json', JSON.stringify(fails, null, 1))
 if (readings.length) writeFileSync('.judge/readings.txt', `${[...new Set(readings)].join('\n')}\n`)

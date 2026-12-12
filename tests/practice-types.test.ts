@@ -1,15 +1,15 @@
 /** The mixed practice question types: answer checks, the ambiguity guards, mixing, weights and switches. */
 import { describe, expect, it } from 'vitest'
-import type { GrammarFill, GrammarPoint, VocabItem } from '../src/data/schema.ts'
+import type { GrammarFill, GrammarPoint } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
 import { drillable } from '../src/lib/conjDrill.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
+import { closeMeaning } from '../src/lib/meaning.ts'
 import {
   acceptedOrders,
   buildQuestion,
   checkDigits,
   checkHeard,
-  closeMeaning,
   dictationWordQuestion,
   hearables,
   lastVerb,
@@ -19,11 +19,13 @@ import {
   minimalDifference,
   minimalPairs,
   oddQuestion,
-  oddReason,
+  spotChoices,
   spotQuestion,
+  spotWith,
   synonymQuestion,
   transformQuestion,
-  typedClozeQuestion,
+  transformTargets,
+  typedClozeWith,
   type BankSentence,
   type Hearable,
 } from '../src/lib/practiceGen.ts'
@@ -33,6 +35,7 @@ import { mulberry32 } from '../src/lib/rng.ts'
 import type { Question } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS, mergeSaved } from '../src/store/settings.ts'
 import { EMPTY_PROGRESS } from '../src/store/progress.ts'
+import type { StepCtx } from '../src/lib/practiceGen.ts'
 import { levelFiles } from './helpers.ts'
 
 const N5 = levelFiles('N5')
@@ -94,16 +97,27 @@ describe('error spotting', () => {
     expect(mayAlsoFit('食べて', '食べた', 'form')).toBe(false)
     // Regression: 中国語（は）話せます is a correct sentence, so は is not the mistake to find.
     const f = fill('{田中|たなか}さんは{中国語|ちゅうごくご}（　）{話|はな}せます。', ['が', 'は', 'を', 'や'], 0, 'particle')
-    for (let seed = 1; seed <= 30; seed++) {
-      const q = spotQuestion(point(N5.grammar[0].id), f, mulberry32(seed))!
-      expect(stripFurigana(q.parts[q.answer])).toMatch(/^や/)
+    expect(spotChoices(f)).toEqual([3])
+    expect(stripFurigana(spotWith(point(N5.grammar[0].id), f, 'や')!.parts.join(''))).toContain('中国語や話せます')
+  })
+
+  it('uses only the wrong choices the judges passed', () => {
+    const p = N5.grammar[0]
+    const f = p.fill[0]
+    const wrong = [0, 1, 2, 3].filter((i) => i !== f.answer)
+    expect(spotQuestion({ ...p, checked: undefined }, f, mulberry32(1))).toBeUndefined()
+    expect(spotQuestion({ ...p, checked: { pattern: [], order: [], typed: {}, rewrite: {}, spot: {} } }, f, mulberry32(1))).toBeUndefined()
+    const one = { ...p, checked: { pattern: [], order: [], typed: {}, rewrite: {}, spot: { '0': [wrong[1]] } } }
+    for (let seed = 1; seed <= 20; seed++) {
+      const q = spotQuestion(one, f, mulberry32(seed))!
+      expect(q.parts).toEqual(spotWith(p, f, f.options[wrong[1]])!.parts)
     }
   })
 
   it('joins punctuation and a lone opening bracket to a word', () => {
     const f = fill('「これはあなたの{本|ほん}ですか。」「（　）、そうです。」', ['はい', 'だれ', 'どれ', 'いいえ'], 0, 'form')
-    for (let seed = 1; seed <= 20; seed++) {
-      const q = spotQuestion(N5.grammar[0], f, mulberry32(seed))!
+    for (const n of [1, 2, 3]) {
+      const q = spotWith(N5.grammar[0], f, f.options[n])!
       for (const part of q.parts) expect(part).not.toMatch(/^[「、。」]+$/)
       expect(stripFurigana(q.parts.map((x, i) => (i === q.answer ? q.fix : x)).join(''))).toBe('「これはあなたの本ですか。」「はい、そうです。」')
     }
@@ -113,16 +127,19 @@ describe('error spotting', () => {
 describe('typed cloze', () => {
   it('needs the word to change, and is not a phrase with a particle in it', () => {
     const f = fill('{学校|がっこう}で（　）。', ['{本|ほん}を{読|よ}みます', '{本|ほん}が{読|よ}みます', '{本|ほん}に{読|よ}みます', '{本|ほん}で{読|よ}みます'], 0, 'form')
-    expect(typedClozeQuestion(N5.grammar[0], f, '{読|よ}む')).toBeUndefined()
+    expect(typedClozeWith(N5.grammar[0], f, '{読|よ}む')).toBeUndefined()
     const g = fill('{毎日|まいにち}{本|ほん}を（　）。', ['{読|よ}みます', '{読|よ}むます', '{読|よ}みです', '{読|よ}んます'], 0, 'form')
-    expect(typedClozeQuestion(N5.grammar[0], g, undefined)).toBeUndefined()
-    const q = typedClozeQuestion(N5.grammar[0], g, '{読|よ}む')!
+    expect(typedClozeWith(N5.grammar[0], g, undefined)).toBeUndefined()
+    const q = typedClozeWith(N5.grammar[0], g, '{読|よ}む')!
     expect(q.pattern).toBe(N5.grammar[0].pattern)
     expect(q.reading).toBe('よみます')
   })
 })
 
 describe('sentence transformation', () => {
+  /** The readings of every form a sentence could be rewritten into at this step. */
+  const all = (s: BankSentence, ctx: StepCtx, w: string) => transformTargets(s, ctx, verbs(w)).map((t) => transformQuestion(s, t, verbs(w)[0])!.reading)
+
   it('finds the verb that ends the sentence, not one hidden in its kana (regression: 来ます in 行きます)', () => {
     const found = lastVerb('{明日|あした}、{駅|えき}へ{行|い}きます。', verbs('来る', '行く'))!
     expect(found.v.word).toBe('行く')
@@ -135,57 +152,61 @@ describe('sentence transformation', () => {
 
   it('does not put a sentence about tomorrow in the past (regression)', () => {
     const ctx = levelCtx(N5)
-    for (let seed = 1; seed <= 40; seed++) {
-      const q = transformQuestion(sentence('{明日|あした}、うちで{晩|ばん}ご{飯|はん}を{食|た}べます。'), ctx, verbs('食べる'), mulberry32(seed))
-      expect(q?.reading).not.toMatch(/ました$/)
-    }
+    const tomorrow = sentence('{明日|あした}、うちで{晩|ばん}ご{飯|はん}を{食|た}べます。')
+    expect(all(tomorrow, ctx, '食べる').length).toBeGreaterThan(0)
+    for (const reading of all(tomorrow, ctx, '食べる')) expect(reading).not.toMatch(/ました$/)
     // A sentence about yesterday is left alone.
-    expect(transformQuestion(sentence('{昨日|きのう}、{本|ほん}を{読|よ}みます。'), ctx, verbs('読む'), mulberry32(1))).toBeUndefined()
+    expect(all(sentence('{昨日|きのう}、{本|ほん}を{読|よ}みます。'), ctx, '読む')).toEqual([])
   })
 
   it('only asks for forms taught by the step', () => {
     // Before the ます-form lesson nothing can be rewritten.
     const early = { level: 'N5' as const, data: N5, pos: 0 }
-    expect(transformQuestion(sentence('{毎日|まいにち}{本|ほん}を{読|よ}みます。'), early, verbs('読む'), mulberry32(1))).toBeUndefined()
+    expect(all(sentence('{毎日|まいにち}{本|ほん}を{読|よ}みます。'), early, '読む')).toEqual([])
   })
 })
 
-describe('odd one out', () => {
-  const v = (w: string, tags: string[], pos: string[], id = w): VocabItem =>
-    ({ ...N5.vocab[0], id, word: w, reading: w, tags, pos, meanings: { en: [`m-${w}`], zhHant: [`z-${w}`] } }) as VocabItem
-
-  it('is rejected when another trait sets a different word apart, either 3–1 or 1–3 (regression)', () => {
-    // Three foods and a verb, but the verb is not the odd one asked: the foods' trait names 走る, so ask 走る.
-    const set = [v('肉', ['food'], ['n']), v('魚', ['food'], ['n']), v('パン', ['food'], ['n']), v('走る', ['basic'], ['v5'])]
-    expect(oddReason(set, 3)).toBeDefined()
-    // 遅れる is the only verb among nouns, so asking for 世界 (not "time") has two answers.
-    const mixed = [v('遅れる', ['time'], ['v1']), v('毎回', ['time'], ['n']), v('時間', ['time'], ['n']), v('世界', ['places'], ['n'])]
-    expect(oddReason(mixed, 3)).toBeUndefined()
-    // 魚 is the only animal: "not food" (本) and "the animal" (魚) are both answers.
-    const animal = [v('肉', ['food'], ['n']), v('魚', ['food', 'animals'], ['n']), v('パン', ['food'], ['n']), v('本', ['school'], ['n'])]
-    expect(oddReason(animal, 3)).toBeUndefined()
-    expect(oddReason([animal[0], { ...animal[1], tags: ['food'] }, animal[2], animal[3]], 3)).toBeDefined()
+describe('not in the category', () => {
+  it('names the category, and takes its words from the judged set only', () => {
+    const item = word('父')
+    expect(oddQuestion({ ...item, checked: undefined }, mulberry32(1))).toBeUndefined()
+    const checked = { m: [], odd: { tag: 'family' as const, in: ['{母|はは}', '{兄|あに}', '{姉|あね}'], out: ['{机|つくえ}', '{雨|あめ}'] } }
+    for (let seed = 1; seed <= 30; seed++) {
+      const q = oddQuestion({ ...item, checked }, mulberry32(seed))!
+      const shown = q.options.map((o) => (o.t === 'ja' ? o.furi : ''))
+      expect(new Set(shown).size).toBe(4)
+      expect(checked.odd.out).toContain(shown[q.answer])
+      expect(shown.filter((x) => checked.odd.out.includes(x))).toHaveLength(1)
+      for (const x of shown) expect([...checked.odd.in, ...checked.odd.out, '{父|ちち}']).toContain(x)
+      // The question says which category, so there is no other way to sort the four words.
+      expect(q.ask!.en.toLowerCase()).toContain('family')
+      expect(q.ask!.zhHant).toContain('家')
+    }
   })
 
-  it('leaves out words with two entries (the learner sees only the word)', () => {
-    const pool = [v('空', ['nature'], ['n'], 'a'), v('空', ['basic'], ['n'], 'b'), ...N5.vocab]
-    expect(oddQuestion(pool[0], pool, mulberry32(1))).toBeUndefined()
-    for (let seed = 1; seed <= 30; seed++) {
-      const q = oddQuestion(word('父'), pool, mulberry32(seed))
-      if (q) expect(q.options.map((o) => (o.t === 'ja' ? stripFurigana(o.furi) : ''))).not.toContain('空')
-    }
+  it('needs two more members and one word outside', () => {
+    const item = word('父')
+    expect(oddQuestion({ ...item, checked: { m: [], odd: { tag: 'family', in: ['{母|はは}'], out: ['{机|つくえ}'] } } }, mulberry32(1))).toBeUndefined()
+    expect(oddQuestion({ ...item, checked: { m: [], odd: { tag: 'family', in: ['{母|はは}', '{兄|あに}'], out: [] } } }, mulberry32(1))).toBeUndefined()
   })
 })
 
 describe('closest meaning', () => {
   it('needs the main meaning shared in both languages (regression: そこ / あそこ, 千 / 一)', () => {
     expect(closeMeaning(word('お父さん'), word('父'))).toBeDefined()
-    // そこ and あそこ share "there" in the glosses, but ko-so-a-do words point at different places: never asked.
-    expect(synonymQuestion(word('そこ'), N5.vocab, mulberry32(1))).toBeUndefined()
     expect(closeMeaning(word('千'), word('一'))).toBeUndefined()
-    expect(synonymQuestion(word('千'), N5.vocab, mulberry32(1))).toBeUndefined()
-    const q = synonymQuestion(word('お父さん'), N5.vocab, mulberry32(2))!
+    // そこ and あそこ share "there" in the glosses, but ko-so-a-do words point at different places: never asked.
+    for (const w of ['そこ', 'あそこ', 'これ', '千']) expect(synonymQuestion(word(w), mulberry32(1)), w).toBeUndefined()
+  })
+
+  it('shows the judged answer and judged wrong options, or nothing', () => {
+    const item = word('お父さん')
+    expect(synonymQuestion({ ...item, checked: undefined }, mulberry32(2))).toBeUndefined()
+    const sy = { a: '{父|ちち}', meaning: { en: 'father', zhHant: '父親' }, w: ['{机|つくえ}', '{雨|あめ}', '{駅|えき}'] }
+    const q = synonymQuestion({ ...item, checked: { m: [], sy } }, mulberry32(2))!
+    expect(q.options[q.answer]).toEqual({ t: 'ja', furi: '{父|ちち}' })
     expect(q.explain!.en).toContain('father')
+    expect(synonymQuestion({ ...item, checked: { m: [], sy: { ...sy, w: sy.w.slice(1) } } }, mulberry32(2))).toBeUndefined()
   })
 })
 

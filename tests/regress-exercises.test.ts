@@ -9,9 +9,7 @@ import { describe, expect, it, vi } from 'vitest'
 import type { GrammarPoint, Kanji, VocabItem } from '../src/data/schema.ts'
 import {
   contextQuestion,
-  homophoneKanji,
   kanjiCandidates,
-  kanjiCounts,
   kanjiReadingQuestion,
   kanjiWritingQuestion,
 } from '../src/lib/checkpoint.ts'
@@ -20,7 +18,7 @@ import { kanjiMeaningQuestion } from '../src/lib/kanjiDrill.ts'
 import { grammarPatternQuestion, vocabTypeQuestion } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
 import type { McQuestion } from '../src/lib/types.ts'
-import { txt } from './helpers.ts'
+import { txt, withCheckedGrammar, withCheckedKanji, withCheckedVocab } from './helpers.ts'
 
 // Several tests build every question of every level: give them time on a slow CI machine.
 vi.setConfig({ testTimeout: 60_000 })
@@ -28,9 +26,9 @@ vi.setConfig({ testTimeout: 60_000 })
 const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const
 const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
 
-const vocabBy = Object.fromEntries(LEVELS.map((l) => [l, read(`vocab/${l}.json`) as VocabItem[]]))
-const grammarBy = Object.fromEntries(LEVELS.map((l) => [l, (read(`grammar/${l}.json`) as { points: GrammarPoint[] }).points]))
-const kanjiBy = Object.fromEntries(LEVELS.map((l) => [l, (read(`kanji/${l}.json`) as { kanji: Kanji[] }).kanji]))
+const vocabBy = Object.fromEntries(LEVELS.map((l) => [l, withCheckedVocab(read(`vocab/${l}.json`) as VocabItem[], l)]))
+const grammarBy = Object.fromEntries(LEVELS.map((l) => [l, withCheckedGrammar((read(`grammar/${l}.json`) as { points: GrammarPoint[] }).points, l)]))
+const kanjiBy = Object.fromEntries(LEVELS.map((l) => [l, withCheckedKanji((read(`kanji/${l}.json`) as { kanji: Kanji[] }).kanji, l)]))
 const allVocab = LEVELS.flatMap((l) => vocabBy[l])
 const levelOf = (id: string) => id.slice(0, 2) as (typeof LEVELS)[number]
 const item = (id: string): VocabItem => {
@@ -47,7 +45,7 @@ describe('C-019 the listed reading is never a wrong option, items read different
   it('玉 n3-v-1415 never offers たま as a wrong option', () => {
     const v = item('n3-v-1415')
     for (const seed of SEEDS) {
-      const q = kanjiReadingQuestion(v, vocabBy.n3, mulberry32(seed))
+      const q = kanjiReadingQuestion(v, mulberry32(seed))
       if (q) expect(optionTexts(q).filter((_, i) => i !== q.answer)).not.toContain('たま')
     }
   })
@@ -55,10 +53,9 @@ describe('C-019 the listed reading is never a wrong option, items read different
   it('skips the seven rendaku words for the reading question and the context question', () => {
     for (const id of rendaku) {
       const v = item(id)
-      const pool = vocabBy[levelOf(id)]
       for (const seed of SEEDS.slice(0, 10)) {
-        expect(kanjiReadingQuestion(v, pool, mulberry32(seed)), `${id} kanjiReading`).toBeUndefined()
-        expect(contextQuestion(v, pool, mulberry32(seed)), `${id} context`).toBeUndefined()
+        expect(kanjiReadingQuestion(v, mulberry32(seed)), `${id} kanjiReading`).toBeUndefined()
+        expect(contextQuestion(v, mulberry32(seed)), `${id} context`).toBeUndefined()
       }
     }
   })
@@ -68,7 +65,7 @@ describe('C-019 the listed reading is never a wrong option, items read different
       const vocab = vocabBy[l]
       for (const v of kanjiCandidates(vocab)) {
         if (v.example.target !== v.word.replace(/〜/g, '')) continue
-        const q = kanjiReadingQuestion(v, vocab, mulberry32(7))
+        const q = kanjiReadingQuestion(v, mulberry32(7))
         if (!q) continue
         const key = txt(q.options[q.answer])
         const listed = [v.reading.replace(/〜/g, ''), ...(v as VocabItem & { readings?: string[] }).readings ?? []]
@@ -83,7 +80,7 @@ describe('C-019 the listed reading is never a wrong option, items read different
   it('does not match the target inside another word (段 inside 階段, 弓 inside 弓道部)', () => {
     const dan = item('n3-v-1429')
     for (const seed of SEEDS.slice(0, 10)) {
-      const q = kanjiReadingQuestion(dan, vocabBy.n3, mulberry32(seed))
+      const q = kanjiReadingQuestion(dan, mulberry32(seed))
       // either skipped or the highlighted word is a whole ruby group
       if (q) expect(txt(q.options[q.answer])).not.toBe('いちだん')
     }
@@ -118,9 +115,8 @@ describe('C-020 no wrong option is another accepted reading of the word', () => 
   for (const [id, forbidden] of cases) {
     it(`${id} never offers ${forbidden} as a wrong option`, () => {
       const v = item(id)
-      const pool = vocabBy[levelOf(id)]
       for (const seed of SEEDS) {
-        const q = kanjiReadingQuestion(v, pool, mulberry32(seed))
+        const q = kanjiReadingQuestion(v, mulberry32(seed))
         if (!q) continue
         expect(optionTexts(q).filter((_, i) => i !== q.answer), `${id} seed ${seed}`).not.toContain(forbidden)
       }
@@ -131,12 +127,9 @@ describe('C-020 no wrong option is another accepted reading of the word', () => 
 describe('C-021 no wrong kanji option is another spelling of the same word', () => {
   const surfaces = (id: string, seeds = SEEDS) => {
     const v = item(id)
-    const pool = vocabBy[levelOf(id)]
-    const kanjiPool = [...kanjiCounts(pool).keys()]
-    const homophones = homophoneKanji(pool)
     const out = new Set<string>()
     for (const seed of seeds) {
-      const q = kanjiWritingQuestion(v, kanjiPool, homophones, mulberry32(seed))
+      const q = kanjiWritingQuestion(v, mulberry32(seed))
       if (q) optionTexts(q).forEach((o, i) => i !== q.answer && out.add(o))
     }
     return out
@@ -175,11 +168,9 @@ describe('C-021 no wrong kanji option is another spelling of the same word', () 
   it('never offers an alt spelling of the item (generic, all levels)', () => {
     for (const l of LEVELS) {
       const vocab = vocabBy[l]
-      const kanjiPool = [...kanjiCounts(vocab).keys()]
-      const homophones = homophoneKanji(vocab)
       for (const v of kanjiCandidates(vocab)) {
         if (!v.alt?.length) continue
-        const q = kanjiWritingQuestion(v, kanjiPool, homophones, mulberry32(11))
+        const q = kanjiWritingQuestion(v, mulberry32(11))
         if (!q) continue
         const wrong = optionTexts(q).filter((_, i) => i !== q.answer)
         for (const a of v.alt) expect(wrong, `${v.id} alt ${a}`).not.toContain(a)
@@ -271,8 +262,7 @@ describe('C-023 grammar pattern wrong options are never near-synonymous', () => 
   ]
   const point = (id: string) => grammarBy[levelOf(id)].find((p) => p.id === id)!
   const wrongMeanings = (target: string, seed: number) => {
-    const pool = grammarBy[levelOf(target)]
-    const q = grammarPatternQuestion(point(target), pool, mulberry32(seed))
+    const q = grammarPatternQuestion(point(target), mulberry32(seed))!
     return optionTexts(q).filter((_, i) => i !== q.answer)
   }
   for (const [a, b] of pairs) {
@@ -290,7 +280,7 @@ describe('C-023 grammar pattern wrong options are never near-synonymous', () => 
     for (const l of LEVELS) {
       const pool = grammarBy[l]
       for (const p of pool) {
-        const q = grammarPatternQuestion(p, pool, mulberry32(5))
+        const q = grammarPatternQuestion(p, mulberry32(5))!
         const wrong = optionTexts(q).filter((_, i) => i !== q.answer)
         for (const o of pool.filter((x) => x.id !== p.id && (x.similar.includes(p.id) || p.similar.includes(x.id)))) {
           expect(wrong, `${p.id} vs ${o.id}`).not.toContain(`${o.meaning.en} / ${o.meaning.zhHant}`)
@@ -305,7 +295,7 @@ describe('C-024 kanji meaning wrong options never share a meaning', () => {
     const pool = kanjiBy.n1
     const k = pool.find((x) => x.char === '崎')!
     for (const seed of SEEDS) {
-      const q = kanjiMeaningQuestion(k, pool, mulberry32(seed))
+      const q = kanjiMeaningQuestion(k, mulberry32(seed))
       if (!q) continue
       const misu = pool.find((x) => x.char === '岬')!
       const bad = `${misu.meanings.en.join(', ')} / ${misu.meanings.zhHant.join('、')}`
@@ -317,7 +307,7 @@ describe('C-024 kanji meaning wrong options never share a meaning', () => {
     for (const l of LEVELS) {
       const pool = kanjiBy[l]
       for (const k of pool) {
-        const q = kanjiMeaningQuestion(k, pool, mulberry32(9))
+        const q = kanjiMeaningQuestion(k, mulberry32(9))
         if (!q) continue
         const wrong = optionTexts(q).filter((_, i) => i !== q.answer)
         for (const o of pool.filter((x) => x.id !== k.id)) {
