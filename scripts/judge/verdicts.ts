@@ -1,7 +1,6 @@
 /** Reads the judges' verdict files, and checks them: a line for every question, and the control questions caught. */
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import type { Row } from './sets.ts'
 
 export interface Verdict {
   ok: boolean

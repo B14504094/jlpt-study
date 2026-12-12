@@ -27,6 +27,7 @@ import {
 } from '../src/lib/customQuiz.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import type { Txt } from '../src/lib/types.ts'
+import { withCheckedGrammar, withCheckedKanji, withCheckedVocab } from './helpers.ts'
 
 const read = <T>(path: string): T => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8')) as T
 
@@ -34,9 +35,9 @@ function level(l: Level): QuizLevel {
   const c = l.toLowerCase()
   return {
     level: l,
-    vocab: read<VocabItem[]>(`vocab/${c}.json`),
-    grammar: read<{ points: GrammarPoint[] }>(`grammar/${c}.json`).points,
-    kanji: read<{ kanji: Kanji[] }>(`kanji/${c}.json`).kanji,
+    vocab: withCheckedVocab(read<VocabItem[]>(`vocab/${c}.json`), l),
+    grammar: withCheckedGrammar(read<{ points: GrammarPoint[] }>(`grammar/${c}.json`).points, l),
+    kanji: withCheckedKanji(read<{ kanji: Kanji[] }>(`kanji/${c}.json`).kanji, l),
     reading: read<ReadingFile>(`reading/${c}.json`),
     listening: read<ListeningFile>(`listening/${c}.json`).items,
     path: read<PathFile>(`path/${c}.json`),

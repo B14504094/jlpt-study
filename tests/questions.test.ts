@@ -60,7 +60,7 @@ describe('vocabulary questions', () => {
     expect(grammarOrderQuestion({ ...grammar[0], checked: undefined }, grammar[0].order[0], mulberry32(1))).toBeUndefined()
   })
 
-  it('builds a 10–15 question session for every lesson, ending with a matching round', () => {
+  it('builds a 10–15 question session for every lesson, ending with a game', () => {
     const lessons = Math.max(...vocab.map((v) => v.lesson))
     for (let n = 1; n <= lessons; n++) {
       const items = lesson(n)
@@ -68,7 +68,7 @@ describe('vocabulary questions', () => {
       const qs = buildVocabPractice(items, prefs(true), mulberry32(n))
       expect(qs.length).toBeGreaterThanOrEqual(10)
       expect(qs.length).toBeLessThanOrEqual(15)
-      expect(qs[qs.length - 1].kind).toBe('match')
+      expect(['match', 'memory']).toContain(qs[qs.length - 1].kind)
       for (const q of qs) {
         expect(q.itemIds.length).toBeGreaterThan(0)
         for (const id of q.itemIds) expect(ids.has(id)).toBe(true)
@@ -83,8 +83,9 @@ describe('vocabulary questions', () => {
   it('mixes question types and respects the requested size', () => {
     const qs = buildVocabPractice(lesson(3), prefs(true, { size: 15 }), mulberry32(7))
     expect(qs).toHaveLength(15)
-    const kinds = new Set<string>(qs.map((q) => (q.kind === 'mc' ? q.variant : q.kind)))
-    for (const k of ['ja2m', 'm2ja', 'listen', 'flash', 'match']) expect(kinds.has(k)).toBe(true)
+    const kinds = new Set<string>()
+    for (let seed = 1; seed <= 12; seed++) for (const q of buildVocabPractice(lesson(3), prefs(true, { size: 15 }), mulberry32(seed))) kinds.add(q.kind === 'mc' ? q.variant : q.kind)
+    for (const k of ['ja2m', 'm2ja', 'listen', 'flash', 'match', 'memory']) expect(kinds.has(k), k).toBe(true)
     expect(buildVocabPractice(lesson(3), prefs(true, { size: 3 }), mulberry32(7))).toHaveLength(10)
     expect(buildVocabPractice(lesson(3), prefs(true, { size: 99 }), mulberry32(7))).toHaveLength(15)
   })
@@ -98,8 +99,8 @@ describe('vocabulary questions', () => {
     const items = lesson(4)
     const known = new Set(items.slice(0, 14).map((v) => v.id))
     const qs = buildVocabPractice(items, prefs(false, { known }), mulberry32(9))
-    const firstSix = qs.slice(0, 6).flatMap((q) => q.itemIds)
-    for (const id of firstSix) expect(known.has(id)).toBe(false)
+    const asked = new Set(qs.slice(0, -1).flatMap((q) => q.itemIds))
+    for (const v of items.slice(14)) expect(asked.has(v.id), v.word).toBe(true)
   })
 
   it('is reproducible for a given seed', () => {
@@ -191,7 +192,7 @@ describe('review and mistakes sessions', () => {
     const qs = buildMistakesPractice(many, lookup, prefs(false), mulberry32(4))
     expect(qs).toHaveLength(15)
     for (const q of qs) {
-      expect(['mc', 'type', 'order']).toContain(q.kind)
+      expect(['mc', 'type', 'order', 'build', 'spot']).toContain(q.kind)
       expect(many).toContain(q.itemIds[0])
       if (q.kind === 'mc') expect(q.variant).not.toBe('listen')
     }

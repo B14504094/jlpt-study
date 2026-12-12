@@ -22,6 +22,8 @@ export interface StoredVocab {
   m: string[]
   /** Fill-in sentence (文脈規定): words that do not fit the example sentence. */
   cx?: string[]
+  /** Some of those are taught after the word: the question waits for the checkpoint and the mock exam. */
+  late?: true
   /** A cue shown before that sentence, when the sentence alone leaves more than one answer open. */
   cue?: string
   /** Closest in meaning: the answer, and words that are not close. */

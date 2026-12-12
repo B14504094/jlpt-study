@@ -11,8 +11,8 @@ import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
-import { neverInContext } from './candidates.ts'
-import { authored, byId, controlRows, type Row } from './sets.ts'
+import { ctxFor, neverInContext, taughtWords } from './candidates.ts'
+import { authored, byId, controlRows, files, type Row } from './sets.ts'
 import { CHECKED, FORMS, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
@@ -37,6 +37,15 @@ const forms = new Map<string, boolean>()
 const passed = new Map<string, Row>()
 
 const L = 'abcdefghij'
+/** Is another word taught by the lesson of this one (an id in the same level)? */
+const taughtFor = (level: Level, id: string) => {
+  const lesson = byId.get(id)!.lesson
+  const key = `${level} ${lesson}`
+  const set = taughtSets.get(key) ?? new Set(taughtWords(ctxFor(files, level, 'vocab', lesson)).map((v) => v.id))
+  taughtSets.set(key, set)
+  return (other: string) => set.has(other)
+}
+const taughtSets = new Map<string, Set<string>>()
 const vocabOf = (l: Level, id: string): Partial<StoredVocab> => ((checked.get(l)!.vocab as Record<string, Partial<StoredVocab>>)[id] ??= {})
 const kanjiOf = (l: Level, id: string): Partial<StoredKanji> => ((checked.get(l)!.kanji as Record<string, Partial<StoredKanji>>)[id] ??= {})
 const grammarOf = (l: Level, id: string): Partial<StoredGrammar> => ((checked.get(l)!.grammar as Record<string, Partial<StoredGrammar>>)[id] ??= {})
@@ -53,16 +62,22 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
   for (const f of [...A.flags, ...B.flags]) if (f.startsWith('R:')) readings.push(`${r.key} ${r.q} ${f}`)
   switch (type) {
     case 'm': {
-      const w = keep(r.data as string[], L, KEEP.m)
+      // A practice question shows only words taught by then.
+      const w = keep(r.data as string[], L, 9).filter(taughtFor(level, id)).slice(0, KEEP.m)
       if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).m = w
       else fail()
       return
     }
     case 'cx': {
-      const w = keep(r.data as string[], L, 9).filter((o) => !neverInContext(byId.get(o)!)).slice(0, KEEP.cx)
-      delete vocabOf(level, id).cx
-      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).cx = w
-      else fail()
+      const all = keep(r.data as string[], L, 99).filter((o) => !neverInContext(byId.get(o)!))
+      const taught = all.filter(taughtFor(level, id))
+      const w = (taught.length >= MIN_WRONG ? taught : all).slice(0, KEEP.cx)
+      const v = vocabOf(level, id)
+      delete v.cx
+      delete v.late
+      if (ans || w.length < MIN_WRONG) return fail()
+      v.cx = w
+      if (taught.length < MIN_WRONG) v.late = true
       return
     }
     case 'sy': {

@@ -30,7 +30,7 @@ import { mulberry32 } from '../src/lib/rng.ts'
 import { buildTopicSession, quizQuestion, quizRefs } from '../src/lib/topicDrill.ts'
 import type { ChoiceQuestion, McQuestion } from '../src/lib/types.ts'
 import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
-import { n5, txt, withCheckedKanji } from './helpers.ts'
+import { n5, txt, withCheckedGrammar, withCheckedKanji, withCheckedVocab } from './helpers.ts'
 
 const read = (path: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${path}`, import.meta.url)), 'utf8'))
 
@@ -369,8 +369,8 @@ describe('every finished level', () => {
     const lv = level.toLowerCase()
     const content = {
       level,
-      vocab: read(`vocab/${lv}.json`) as VocabItem[],
-      grammar: (read(`grammar/${lv}.json`) as { points: GrammarPoint[] }).points,
+      vocab: withCheckedVocab(read(`vocab/${lv}.json`) as VocabItem[], lv),
+      grammar: withCheckedGrammar((read(`grammar/${lv}.json`) as { points: GrammarPoint[] }).points, lv),
       checkpoint: CheckpointDataSchema.parse(read(`checkpoint/${lv}.json`)),
       reading: ReadingFileSchema.parse(read(`reading/${lv}.json`)),
       listening: ListeningFileSchema.parse(read(`listening/${lv}.json`)).items,

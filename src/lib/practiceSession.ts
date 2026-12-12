@@ -114,7 +114,7 @@ export function vocabQuestionOf(kind: VocabKind, item: VocabItem, rng: Rng): Que
     case 'kanjiWriting':
       return fresh(kanjiWritingQuestion(item, rng))
     case 'context':
-      return fresh(contextQuestion(item, rng))
+      return item.checked?.late ? undefined : fresh(contextQuestion(item, rng))
     case 'minimalPair':
       return minimalPairQuestion(item, rng)
     case 'typedCloze':

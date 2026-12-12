@@ -116,10 +116,10 @@ export interface MockContent {
  */
 export function mockSupply(content: MockContent): Record<ItemType, number> {
   const { vocab, grammar, checkpoint, reading, listening } = content
-  const kanjiWords = kanjiCandidates(vocab).length
+  const kanjiWords = kanjiCandidates(vocab)
   const out = Object.fromEntries(ITEM_TYPES.map((t) => [t, 0])) as Record<ItemType, number>
-  out.kanjiReading = kanjiWords
-  out.orthography = kanjiWords
+  out.kanjiReading = kanjiWords.filter((v) => v.checked?.kr).length
+  out.orthography = kanjiWords.filter((v) => v.checked?.kw).length
   out.context = vocab.filter((v) => v.checked?.cx).length
   out.paraphrase = checkpoint?.paraphrase.length ?? 0
   out.usage = checkpoint?.usage?.length ?? 0
