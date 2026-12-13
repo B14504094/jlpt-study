@@ -13,7 +13,7 @@ import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, derived, files, type Row } from './sets.ts'
-import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
+import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readJson, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
 const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
@@ -39,6 +39,9 @@ const formLedger: Ledger = {}
 /** Written questions and the ones made from them that passed, by key. */
 const passed = new Map<string, Row>()
 
+/** Options struck out by hand while reading samples of what the judges passed (.judge/mine.json). */
+const mine = readJson<Record<string, string[]>>('.judge/mine.json', {})
+
 const L = 'abcdefghij'
 /** Is another word taught by the lesson of this one (an id in the same level)? */
 const taughtFor = (level: Level, id: string) => {
@@ -59,7 +62,7 @@ const baseNow = () => (bases ??= new Map(derived().filter((r) => r.type === 'typ
 
 function applyRow(r: Row, A: Verdict, B: Verdict) {
   const flagged = new Set([...lettersOf(A.flags), ...lettersOf(B.flags)])
-  const ans = flagged.has('ANS')
+  const ans = flagged.has('ANS') || !!mine[r.key]?.includes('ANS')
   const bothOk = A.ok && B.ok
   const fail = () => fails.push({ key: r.key, type: r.type, level: r.level, line: r.line, a: `${A.flags.join(',')} | ${A.why}`, b: `${B.flags.join(',')} | ${B.why}` })
   const level = r.level as Level
@@ -77,7 +80,7 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
       return
     }
     case 'cx': {
-      const all = keep(r.data as string[], L, 99).filter((o) => !neverInContext(byId.get(o)!))
+      const all = keep(r.data as string[], L, 99).filter((o) => !neverInContext(byId.get(o)!) && !mine[r.key]?.includes(byId.get(o)!.word))
       const taught = all.filter(taughtFor(level, id))
       const w = (taught.length >= MIN_WRONG ? taught : all).slice(0, KEEP.cx)
       const v = vocabOf(level, id)
