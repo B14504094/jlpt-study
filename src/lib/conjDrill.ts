@@ -60,6 +60,27 @@ export function baseItemId(id: string): string {
 /** Verbs that conjugate in two classes (湿気る: Group 1 and Group 2): a one-answer drill cannot be right for them. */
 const DUAL_CLASS: ReadonlySet<string> = new Set(['湿気る'])
 
+/**
+ * Entries the dictionary marks with する or な that are not used as a verb or an adjective of their own (原因する, 冒険な):
+ * the judges would not accept them, so nothing is asked about how they conjugate.
+ */
+const NOT_INFLECTED: ReadonlySet<string> = new Set(
+  (
+    '申し訳 原因 科学 結果 予算 免許 便り 一言 障害 装置 損害 注 私用 着替え かっこ 遠足 送別 娯楽 概論 専制 定年 在庫 殺人 教訓 特産 ' +
+    '自主 交互 騒動 一目 独創 究極 立方 一別 共和 封建 覆面 違いない 楽しみ クラシック 冒険 疑問 異 密 アウト 不足 ご苦労様 人柄 ' +
+    'イコール ぺこぺこ 安静 謙遜 倹約 未練 粉々 台無し ネガ 閉口 むら'
+  ).split(' '),
+)
+
+/**
+ * Words whose group is not one clear answer: kana that is also a verb of the other group (いる: 居る / 要る), verbs used in
+ * two ways (得る, 愛する), the honorific verbs (いらっしゃいます) and 同じ.
+ */
+const GROUP_UNSURE: ReadonlySet<string> = new Set(['いる', 'ふける', 'あせる', '得る', '愛する', 'いらっしゃる', 'なさる', 'くださる', 'おっしゃる', '同じ'])
+
+/** Can "which group (or type) is this word?" be asked? 〜ずる verbs (応ずる) are サ変 verbs in their own way. */
+export const groupAskable = (c: Conjugable): boolean => !c.reading.endsWith('ずる') && !GROUP_UNSURE.has(c.word)
+
 /** Verbs whose ます-form is also the ます-form of another verb, so the dictionary form cannot be asked from it. */
 const AMBIGUOUS_MASU: ReadonlySet<string> = new Set(['足る', '足りる', '降る', '降りる', '下る', '下りる'])
 
@@ -69,7 +90,7 @@ const AMBIGUOUS_MASU: ReadonlySet<string> = new Set(['足る', '足りる', '降
  * adverbs or nouns (たくさん, 大人) are left out.
  */
 export function drillable(v: VocabItem, as: 'verb' | 'adj' | 'any' = 'any'): Conjugable | undefined {
-  if (v.word.includes('〜') || DUAL_CLASS.has(v.word)) return undefined
+  if (v.word.includes('〜') || DUAL_CLASS.has(v.word) || NOT_INFLECTED.has(v.word)) return undefined
   if (v.verbGroup !== undefined && as !== 'adj') {
     // An adverb that can also take する (ちゃんと, あちこち) is not a verb to conjugate: ちゃんとしろ.
     if (v.verbGroup === 3 && v.pos.includes('adv')) return undefined
@@ -393,8 +414,7 @@ export function conjMcQuestion(v: VocabItem, c: Conjugable, form: ConjForm, rng:
 /** "Which group is this verb?" — three fixed choices. */
 export function conjGroupQuestion(v: VocabItem, c: Conjugable, ref: ConjReference = conjReference): McQuestion | undefined {
   if (!isVerbGroup(c.group)) return undefined
-  // 〜ずる verbs (応ずる) are サ変 verbs in their own way; the group rules do not explain them.
-  if (c.reading.endsWith('ずる')) return undefined
+  if (!groupAskable(c)) return undefined
   return {
     kind: 'mc',
     qid: qid('conj-group'),

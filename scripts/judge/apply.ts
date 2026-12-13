@@ -13,7 +13,7 @@ import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
 import { authored, byId, controlRows, files, type Row } from './sets.ts'
-import { CHECKED, FORMS, LEDGER, fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Stored } from './stored.ts'
+import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
 const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
@@ -31,8 +31,11 @@ const checked = readChecked()
 const ledgers = readLedgers()
 const fails: Fail[] = []
 const readings: string[] = []
-/** Conjugation and verb-group rows, which are rules in code: passed or not. */
-const forms = new Map<string, boolean>()
+/**
+ * Conjugation and verb-group rows, which are rules in code: the words that passed, and per judged conjugation
+ * (`conj:<class>:<form>=<word>`) its fingerprint with the options that passed.
+ */
+const formLedger: Ledger = {}
 /** Written questions and the ones made from them that passed, by key. */
 const passed = new Map<string, Row>()
 
@@ -158,14 +161,14 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     case 'group': {
       // Word by word: the judges name the words that are not in the group.
       const out = [...A.flags, ...B.flags]
-      for (const w of r.w) forms.set(`group:${id}:${w}`, !ans && !out.some((f) => f === w))
+      for (const w of r.w) if (!ans && !out.includes(w)) formLedger[`group:${id}:${w}`] = ''
       if (out.some((f) => !r.w.includes(f))) console.log(`${r.key}: unknown word in ${out.join(',')}`)
       if (!bothOk) fail()
       return
     }
     case 'conj': {
-      const key = r.key.split(':').slice(0, -1).join(':')
-      forms.set(key, bothOk && forms.get(key) !== false)
+      // A flagged option may not be made any more; `npm run validate` compares with what the rules make now.
+      if (!ans) formLedger[formKey(r)] = fingerprint({ q: r.q, a: r.a, w: r.w.filter((_, i) => !flagged.has(String(i + 1))) })
       if (!bothOk) fail()
       return
     }
@@ -276,7 +279,7 @@ for (const l of LEVELS) {
   writeFileSync(CHECKED(l), `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`)
   writeFileSync(LEDGER(l), `${lines(ledgers.get(l)!)}\n`)
 }
-if (forms.size) writeFileSync(FORMS, `${JSON.stringify([...forms].filter(([, ok]) => ok).map(([k]) => k).sort(), null, 0).replaceAll('","', '",\n"')}\n`)
+if (Object.keys(formLedger).length) writeFileSync(FORMS, `${lines(formLedger)}\n`)
 mkdirSync('.judge', { recursive: true })
 writeFileSync('.judge/fails.json', JSON.stringify(fails, null, 1))
 if (readings.length) writeFileSync('.judge/readings.txt', `${[...new Set(readings)].join('\n')}\n`)

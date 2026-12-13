@@ -158,13 +158,23 @@ export function judgedProblems(): string[] {
   }
   const keys = new Set(all.map((x) => x.key))
   for (const [l, led] of ledgers) for (const k of Object.keys(led)) if (!keys.has(k)) out.push(`judged: content/judged/${l.toLowerCase()}.json lists ${k}, which is not a question (run scripts/judge/apply.ts)`)
-  const passed = new Set(readJson<string[]>(FORMS, []))
-  for (const k of formKeys()) if (!passed.has(k)) out.push(`judged: ${k} was never passed by two judges`)
-  return out
+  return [...out, ...formProblems()]
 }
 
-/** The keys of every conjugation and group question the rules can make. */
-export const formKeys = () => new Set(forms().flatMap((r) => (r.type === 'group' ? r.w.map((w) => `group:${r.key.split(':')[1]}:${w}`) : r.type === 'conj' ? [r.key.split(':').slice(0, -1).join(':')] : [])))
+/** A judged conjugation in the ledger: its class and form, and the word that stood for them. */
+export const formKey = (r: Row) => `${r.key.split(':').slice(0, -1).join(':')}=${r.line.split(' → ')[0]}`
+
+/** Conjugation and group questions the rules make that were not passed, or not with these options. */
+export function formProblems(ledger: Ledger = readJson<Ledger>(FORMS, {})): string[] {
+  const out: string[] = []
+  for (const r of forms()) {
+    if (r.type === 'group') for (const w of r.w) if (ledger[`group:${r.key.split(':')[1]}:${w}`] === undefined) out.push(`judged: group:${r.key.split(':')[1]}:${w} was never passed by two judges`)
+    if (r.type !== 'conj') continue
+    const p = ledgerProblem({ key: formKey(r), level: 'N5', q: r.q, a: r.a, w: r.w }, ledger)
+    if (p) out.push(`judged: ${formKey(r)} ${p}`)
+  }
+  return out
+}
 
 export const readChecked = () => new Map(LEVELS.map((l) => [l, readJson<CheckedFile>(CHECKED(l), { vocab: {}, grammar: {}, kanji: {} })]))
 export const readLedgers = () => new Map(LEVELS.map((l) => [l, readJson<Ledger>(LEDGER(l), {})]))

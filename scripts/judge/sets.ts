@@ -1,5 +1,5 @@
 /** The questions of each set, as judge rows (see rows.ts). */
-import { existsSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import {
   LEVELS,
   type CheckpointData,
@@ -12,7 +12,7 @@ import {
 } from '../../src/data/schema.ts'
 import { ADJ_FORMS, VERB_FORMS } from '../../src/lib/conjugate.ts'
 import { wordFormationPrompt } from '../../src/lib/checkpoint.ts'
-import { conjClass, conjKey, conjWrongs, drillAnswer, drillPrompt, drillable } from '../../src/lib/conjDrill.ts'
+import { conjClass, conjKey, conjWrongs, drillAnswer, drillPrompt, drillable, groupAskable } from '../../src/lib/conjDrill.ts'
 import { endingWrongs, targetAnswer } from '../../src/lib/conjLessons.ts'
 import { ENDING_JA, POLITE_ENDINGS } from '../../src/lib/types.ts'
 import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
@@ -302,14 +302,14 @@ export function forms(): Row[] {
     }
   }
   for (const g of [1, 2, 3]) {
-    const ws = all.filter((v) => drillable(v, 'verb')?.group === g).map((v) => drillable(v, 'verb')!)
+    const ws = all.map((v) => drillable(v, 'verb')).filter((c) => c?.group === g && groupAskable(c)).map((c) => c!)
     for (let i = 0; i < ws.length; i += 60) {
       const part = ws.slice(i, i + 60)
       out.push({ key: `group:${g}:${i / 60}`, type: 'group', level: 'all', q: `group ${g}`, a: '', w: part.map((c) => c.word), line: `第${'ⅠⅡⅢ'[g - 1]}類：${part.map((c) => `${c.word}[${c.reading}]`).join('、')}` })
     }
   }
   for (const t of ['i', 'na'] as const) {
-    const ws = all.map((v) => drillable(v, 'adj')).filter((c) => c?.group === t)
+    const ws = all.map((v) => drillable(v, 'adj')).filter((c) => c?.group === t && groupAskable(c))
     for (let i = 0; i < ws.length; i += 80) {
       const part = ws.slice(i, i + 80)
       out.push({ key: `group:${t}:${i / 80}`, type: 'group', level: 'all', q: `adj ${t}`, a: '', w: part.map((c) => c!.word), line: `${t === 'i' ? 'い' : 'な'}-adjective：${part.map((c) => c!.word).join('、')}` })
@@ -487,6 +487,11 @@ export function allRows(set: string): Row[] {
       return kanji()
     case 'forms':
       return forms()
+    case 'forms2': {
+      // Conjugations the rules make now that were not in the first set.
+      const was = new Set((JSON.parse(readFileSync('.judge/forms/rows.json', 'utf8')) as Row[]).map((r) => r.line.split(' ✔ ')[0]))
+      return forms().filter((r) => r.type === 'conj' && !was.has(r.line.split(' ✔ ')[0]))
+    }
     case 'derived':
       return derived()
     case 'parts':

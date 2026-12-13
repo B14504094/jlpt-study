@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { conjReference } from '../src/data/conjugation.ts'
-import { ConjReferenceSchema, type VocabItem } from '../src/data/schema.ts'
+import { ConjReferenceSchema, LEVELS, type VocabItem } from '../src/data/schema.ts'
 import { buildCheckpoint } from '../src/lib/checkpoint.ts'
 import { ADJ_FORMS, VERB_FORMS, VERB_FORM_LEVEL, conjugate, type ConjForm } from '../src/lib/conjugate.ts'
 import {
@@ -17,6 +17,7 @@ import {
   conjMcQuestion,
   conjQuestionForId,
   conjTypeQuestion,
+  conjWrongs,
   describeConjItem,
   drillAnswer,
   drillPool,
@@ -34,7 +35,7 @@ import type { McQuestion, Question } from '../src/lib/types.ts'
 import { adjTypeOf, conjugableOf, verbGroupOf, withWordClass, wordClassProblems } from '../src/lib/wordClass.ts'
 import { DEFAULT_DRILL, cleanDrill } from '../src/store/drill.ts'
 import { conjReferenceProblems } from '../scripts/lib/checks.ts'
-import { allGrammarIds, n5, txt } from './helpers.ts'
+import { allGrammarIds, levelFiles, n5, txt } from './helpers.ts'
 
 const vocab = n5.vocab
 const byId = new Map(vocab.map((v) => [v.id, v]))
@@ -432,6 +433,37 @@ describe('conjugation reference content', () => {
     const words = conjReference.lookalikes.verbs.map((v) => v.word)
     for (const w of ['帰る', '入る', '走る', '知る', '切る', '要る', '減る', '喋る', '滑る', '限る', '握る', '蹴る', '焦る']) {
       expect(words).toContain(w)
+    }
+  })
+})
+
+describe('only what cannot be argued about', () => {
+  const every = LEVELS.flatMap((l) => levelFiles(l).vocab)
+  const one = (word: string) => drillable(every.find((v) => v.word === word)!)
+  const wrongs = (word: string, form: ConjForm) => conjWrongs(one(word)!, form).map((w) => w.word)
+
+  it('never offers a form people really say as a wrong choice', () => {
+    expect(wrongs('食べる', 'causative')).not.toContain('食べらせる')
+    expect(wrongs('食べる', 'causativePassive')).not.toContain('食べらされる')
+    expect(wrongs('くれる', 'imperative')).not.toContain('くれろ')
+    expect(wrongs('なさる', 'masu')).not.toContain('なさります')
+    expect(wrongs('いらっしゃる', 'imperative')).not.toContain('いらっしゃれ')
+    expect(wrongs('問う', 'te')).not.toContain('問って')
+    expect(wrongs('きれい', 'present')).not.toContain('きれい')
+    for (const form of ['te', 'ta', 'tara'] as const) expect(wrongs('食べる', form).length).toBeGreaterThanOrEqual(3)
+    expect(wrongs('食べる', 'causative').length).toBeGreaterThanOrEqual(3)
+    expect(wrongs('きれい', 'present').length).toBeGreaterThanOrEqual(3)
+    expect(drillAnswer(one('ある')!, 'imperative')).toBeUndefined()
+  })
+
+  it('asks nothing about nouns that are not used as verbs or adjectives, nor the group of a verb with two', () => {
+    for (const w of ['原因', '科学', '冒険', '人柄', '在庫']) expect(one(w), w).toBeUndefined()
+    for (const w of ['いる', '得る', '愛する', 'いらっしゃる', 'ふける']) {
+      const v = every.find((x) => x.word === w)!
+      const c = drillable(v)!
+      expect(conjGroupQuestion(v, c), w).toBeUndefined()
+      // Still conjugated.
+      expect(drillAnswer(c, 'te'), w).toBeDefined()
     }
   })
 })

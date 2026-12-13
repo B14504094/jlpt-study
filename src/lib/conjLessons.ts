@@ -16,6 +16,7 @@ import {
   drillAnswer,
   drillPrompt,
   drillable,
+  groupAskable,
   groupReason,
   inKana,
   meaningHint,
@@ -289,8 +290,8 @@ const adjType = (c: Conjugable): 'i' | 'na' => (c.group === 'i' ? 'i' : 'na')
 export function lessonOddQuestion(pool: readonly LessonWord[], rng: Rng, ref: ConjReference = conjReference): McQuestion | undefined {
   const adj = pool.length > 0 && !isVerbGroup(pool[0].c.group)
   const groupOf = (w: LessonWord): string => (adj ? adjType(w.c) : String(w.c.group))
-  // 〜ずる verbs follow neither rule cleanly; noun + する is Group 3 like する itself.
-  const usable = pool.filter((w) => !w.c.reading.endsWith('ずる'))
+  // Every word shown must have one clear group; noun + する is Group 3 like する itself.
+  const usable = pool.filter((w) => groupAskable(w.c))
   const byGroup = new Map<string, LessonWord[]>()
   for (const w of usable) byGroup.set(groupOf(w), [...(byGroup.get(groupOf(w)) ?? []), w])
   const tricky = (w: LessonWord) => (adj ? adjType(w.c) === 'na' && w.c.word.endsWith('い') : w.c.group === 1 && looksIchidan(w.c.reading))

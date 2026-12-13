@@ -15,7 +15,7 @@ export const shown = (o: Txt | string): string => (typeof o === 'string' ? P(o) 
 
 const ledgers = readLedgers()
 const ledger = Object.assign({}, ...ledgers.values()) as Record<string, string>
-export const formKeys: ReadonlySet<string> = new Set(JSON.parse(readFileSync('content/judged/forms.json', 'utf8')) as string[])
+export const formKeys: ReadonlySet<string> = new Set(Object.keys(JSON.parse(readFileSync('content/judged/forms.json', 'utf8')) as Record<string, string>).map((k) => k.split('=')[0]))
 
 let all: Map<string, Stored> | undefined
 /** Every question with stored options, by key. */
