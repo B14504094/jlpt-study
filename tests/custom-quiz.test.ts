@@ -57,6 +57,7 @@ const content: QuizContent = {
   topics,
   words: new Map([...N5.vocab, ...N4.vocab].map((v) => [v.id, v])),
 }
+const kanjiById = new Map(N5.kanji.map((k) => [k.id, k]))
 
 const ALL_TYPES: QuizConfig['types'] = ['meaning', 'wordListen', 'typedReading', 'grammarFill', 'order', 'pattern', 'kanji', 'topic', 'conjChoice', 'conjTyped', 'reading', 'listening']
 const config = (patch: Partial<QuizConfig>): QuizConfig => ({ sources: [], types: ALL_TYPES, count: 20, order: 'mixed', mode: 'practice', ...patch })
@@ -170,7 +171,8 @@ describe('custom quiz: taught before use', () => {
         for (const u of units) {
           const q = u.make('kanji', () => ((seed * 7919 + u.key.length * 31) % 997) / 997)
           if (!q || q.kind !== 'mc' || !q.qid.match(/^k[rwf]-/)) continue
-          const wordId = q.qid.split('-').slice(-3).join('-')
+          // The missing-kanji question keeps its word in the checked set; the others carry it in their id.
+          const wordId = q.qid.startsWith('kf-') ? kanjiById.get(q.itemIds[0])!.checked!.fill!.id : q.qid.split('-').slice(-3).join('-')
           const v = content.words.get(wordId)
           expect(v, q.qid).toBeDefined()
           if (v!.level === 'N5') expect(vocabPos(v!.id), `${q.qid}`).toBeLessThanOrEqual(limit)

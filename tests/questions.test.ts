@@ -168,7 +168,8 @@ describe('grammar questions', () => {
       expect(qs.length).toBeLessThanOrEqual(15)
       const covered = new Set(qs.flatMap((q) => q.itemIds))
       for (const p of points) expect(covered.has(p.id)).toBe(true)
-      expect(qs.some((q) => q.kind === 'order')).toBe(true)
+      // Putting a sentence in order: the ★ format or with tiles.
+      expect(qs.some((q) => q.kind === 'order' || q.kind === 'build')).toBe(true)
       expect(new Set(qs.map((q) => q.qid)).size).toBe(qs.length)
     }
   })

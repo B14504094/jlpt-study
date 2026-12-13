@@ -179,11 +179,17 @@ export function kanjiReadingQuestion(v: VocabItem, rng: Rng): McQuestion | undef
 }
 
 /** 表記: how is the word written in its example sentence? The wrong spellings are the judged ones. */
-export function kanjiWritingQuestion(v: VocabItem, rng: Rng): McQuestion | undefined {
+export function kanjiWritingQuestion(v: VocabItem, rng: Rng, about?: string): McQuestion | undefined {
   const wrong = v.checked?.kw
   const t = wrong && findTarget(v)
   if (!t) return undefined
-  const a = arrange(segsText(t.mid), sample(wrong, MIN_WRONG, rng), rng)
+  const picked = shuffle(wrong, rng)
+  // Asked about one kanji: spellings that get that kanji wrong come first, and there must be two of them.
+  if (about) {
+    if (picked.filter((w) => !w.includes(about)).length < 2) return undefined
+    picked.sort((x, y) => Number(x.includes(about)) - Number(y.includes(about)))
+  }
+  const a = arrange(segsText(t.mid), picked.slice(0, MIN_WRONG), rng)
   return {
     kind: 'mc',
     qid: `kw-${v.id}`,

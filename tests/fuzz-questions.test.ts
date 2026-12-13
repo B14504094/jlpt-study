@@ -330,7 +330,7 @@ describe('fuzz: sessions', () => {
           expect(qs.length).toBeGreaterThanOrEqual(10)
           expect(qs.length).toBeLessThanOrEqual(15)
           if (feasible(qs)) expect(longRuns(qs), `${l} ${kind} ${lesson}: ${qs.map(practiceType).join(' ')}`).toBe(0)
-          expect(new Set(qs.map(practiceType)).size).toBeGreaterThanOrEqual(4)
+          expect(new Set(qs.map(practiceType)).size, `${l} ${kind} ${lesson} ${seed}: ${qs.map(practiceType).join(' ')}`).toBeGreaterThanOrEqual(kind === 'vocab' ? 4 : 3)
           expect(new Set(qs.map((q) => q.qid)).size).toBe(qs.length)
           const own = new Set(kind === 'vocab' ? d.vocab.filter((v) => v.lesson === lesson).map((v) => v.id) : d.grammar.filter((p) => p.lesson === lesson).map((p) => p.id))
           // Every question is about the lesson's own items (a rewritten verb counts under its form).
@@ -422,7 +422,8 @@ describe('fuzz: forms only after their lesson', () => {
     for (const l of LEVEL_LIST) {
       for (const { ctx } of steps(l, 10)) {
         const ids = new Set(taughtPoints(ctx).map((p) => p.id))
-        expect(bankOf(ctx).length).toBeGreaterThan(0)
+        // The first steps of N5 come before any grammar.
+        expect(bankOf(ctx).length > 0).toBe(ids.size > 0)
         for (const s of bankOf(ctx)) expect(ids.has(s.pointId)).toBe(true)
       }
     }

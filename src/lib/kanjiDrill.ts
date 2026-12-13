@@ -81,7 +81,7 @@ export function kanjiInWordWritingQuestion(
   const words = shuffle(compoundsOf(k, vocab), rng)
   const about = (v: VocabItem) => (v.checked?.kw ?? []).filter((w) => !w.includes(k.char)).length
   for (const v of words.sort((a, b) => about(b) - about(a))) {
-    const q = kanjiWritingQuestion(v, rng)
+    const q = kanjiWritingQuestion(v, rng, k.char)
     if (q) return { ...q, qid: `kw-${k.id}-${v.id}`, itemIds: [k.id], section: undefined }
   }
   return undefined
