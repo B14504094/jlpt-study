@@ -13,7 +13,7 @@ import { BLANK, LEVELS, type GrammarFill, type GrammarOrder, type GrammarPoint, 
 import { both } from '../i18n/both.ts'
 import type { Key } from '../i18n/index.ts'
 import { conjId, drillable } from './conjDrill.ts'
-import { conjugate, type ConjForm, type Conjugated } from './conjugate.ts'
+import { conjugate, isVerbGroup, type ConjForm, type Conjugated } from './conjugate.ts'
 import { CONJ_LESSONS, LESSON_LEVEL, LESSON_TARGETS } from './conjLessons.ts'
 import { MIN_WRONG } from './checked.ts'
 import { readingOf, stripFurigana, wordFurigana } from './furigana.ts'
@@ -462,25 +462,44 @@ export function baseOfChoices(fill: GrammarFill, words: readonly VocabItem[]): s
   const plain = stripFurigana(fill.options[fill.answer])
   const reading = normalizeKana(readingOf(fill.options[fill.answer]))
   if (new Set(fill.options.map((o) => stripFurigana(o)[0])).size !== 1) return undefined
-  let best: Conjugable | undefined
+  let best: { c: Conjugable; length: number } | undefined
   for (const v of words) {
     const c = drillable(v)
-    if (!c || (hasKanjiText(c.word) && c.word[0] !== plain[0])) continue
-    if (!stemsOf(v, c).some((f) => reading.startsWith(f))) continue
-    if (!best || c.reading.length > best.reading.length) best = c
+    if (!c) continue
+    // Written with the answer's own kanji; a word in kana (わかる) only when the dictionary also writes it so (分かる).
+    const spellings = [c.word, ...(v.alt ?? [])]
+    if (hasKanjiText(plain[0]) ? !spellings.some((s) => s[0] === plain[0]) : hasKanjiText(c.word[0])) continue
+    // The form found in the answer may be followed by more (行く + のに), so the longest one tells the word:
+    // しまった is しまう, not し of する. Of two, the longer word: できる itself before the potential of する.
+    const length = Math.max(0, ...stemsOf(v, c).filter((f) => `${reading}$`.startsWith(f) && (f.length > 1 || AFTER_STEM.test(reading.slice(1)))).map((f) => f.length))
+    if (length && (!best || length > best.length || (length === best.length && c.reading.length > best.c.reading.length))) best = { c, length }
   }
-  return best && wordFurigana(best.word, best.reading)
+  return best && wordFurigana(best.c.word, best.c.reading)
 }
+
+/** What can follow the one-kana stem of する or 来る (しながら, しかねます), so that しまう is not read as し + まう. */
+const AFTER_STEM = /^(?:かね|ながら|つつ|すぎ|そう|た[いくかが]|やす|にく|はじめ|つづけ|おわ|なおし|がち|しだい|える|うる)/
 
 const hasKanjiText = (t: string) => /[一-鿿々]/.test(t)
 
 const stemCache = new WeakMap<VocabItem, string[]>()
-/** The readings of every form of a word, and each without its last kana (食べ of 食べる): worked out once per word. */
+/**
+ * The readings of every form of a word, and the ones more can be added to: 食べ, 食べられ, 食べなく, 高 (高すぎる).
+ * `$` marks one that nothing may follow in the answer (払わ before ず). Worked out once per word.
+ */
 function stemsOf(v: VocabItem, c: Conjugable): string[] {
   let s = stemCache.get(v)
   if (!s) {
-    const forms = [c.reading, ...ALL_FORMS.map((f) => conjugate(c.word, c.reading, c.group, f)?.reading).filter((r): r is string => !!r)].map(normalizeKana)
-    s = [...new Set(forms.flatMap((f) => [f, f.length >= 3 ? f.slice(0, -1) : f]).filter((f) => f.length >= 2))]
+    const of = (f: ConjForm) => {
+      const r = conjugate(c.word, c.reading, c.group, f)
+      return r ? [r, ...r.alt].map((x) => normalizeKana(x.reading)) : []
+    }
+    const cut = (f: ConjForm, n: number) => of(f).map((x) => x.slice(0, -n))
+    s = [normalizeKana(c.reading), ...ALL_FORMS.flatMap(of)]
+    if (isVerbGroup(c.group)) s.push(...cut('masu', 2), ...cut('nai', 1), ...cut('nai', 2).flatMap((x) => [`${x}$`, `${x}ず`, `${x}ざる`, `${x}ねば`]), ...cut('te', 1), ...cut('potential', 1), ...cut('passive', 1), ...cut('causative', 1), ...cut('causativePassive', 1))
+    else s.push(...cut('negative', 1))
+    if (c.group === 'i') s.push(normalizeKana(c.reading).slice(0, -1))
+    s = [...new Set(s.filter(Boolean))]
     stemCache.set(v, s)
   }
   return s

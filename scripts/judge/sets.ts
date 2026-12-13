@@ -17,6 +17,7 @@ import { endingWrongs, targetAnswer } from '../../src/lib/conjLessons.ts'
 import { ENDING_JA, POLITE_ENDINGS } from '../../src/lib/types.ts'
 import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
 import { kanjiMeaning } from '../../src/lib/kanjiDrill.ts'
+import { readVerdicts, type Index } from './verdicts.ts'
 import { acceptedOrders, baseOfChoices, hearables, levelCtx, minimalPairs, pointSentences, spotChoices, spotWith, transformQuestion, transformTargets, typedClozeWith, lastVerb } from '../../src/lib/practiceGen.ts'
 import { checkedFile, dataFile, levelFiles } from '../../tests/helpers.ts'
 import * as C from './candidates.ts'
@@ -494,11 +495,36 @@ export function allRows(set: string): Row[] {
     }
     case 'derived':
       return derived()
+    case 'typed2':
+      return typedAgain()
     case 'parts':
       return parts()
   }
   if (set.startsWith('again')) return again(set)
   if (set.startsWith('third')) return third()
   throw new Error(`unknown set ${set}`)
+}
+
+/**
+ * Typed blanks read a second time, with every answer the first judges wanted accepted listed after ✔ (・): those either
+ * judge added to, and those whose base word was corrected since. One that was called wrong or open-ended is out.
+ */
+function typedAgain(): Row[] {
+  const was = new Map((JSON.parse(readFileSync('.judge/derived/rows.json', 'utf8')) as Row[]).map((r) => [r.key, r.line]))
+  const said = new Map<string, string[]>()
+  for (const b of JSON.parse(readFileSync('.judge/derived/index.json', 'utf8')) as Index)
+    for (const j of ['A', 'B']) {
+      const v = readVerdicts('derived', j, b.batch)
+      b.keys.forEach((k, i) => said.set(k, [...(said.get(k) ?? []), ...(v?.get(i + 1)?.flags ?? [])]))
+    }
+  return derived().flatMap((r) => {
+    if (r.type !== 'typed') return []
+    const flags = [...new Set(said.get(r.key) ?? [])]
+    const same = was.get(r.key) === r.line
+    if (same && (!flags.length || flags.includes('ANS'))) return []
+    const answer = /✔ ([^(]*)/.exec(r.line)![1].trim()
+    const accept = flags.filter((f) => f !== 'ANS' && f !== answer && f !== r.a)
+    return [{ ...r, line: [r.line, ...accept].join('・'), data: { ...(r.data as object), accept } }]
+  })
 }
 export { files, byId, P, both, opts, opts2, gloss, readingOf, shown }
