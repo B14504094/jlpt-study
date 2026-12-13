@@ -101,7 +101,7 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
   const empty = await measure()
   expect(empty.js, empty.list).toBeLessThan(1_250_000)
 
-  // One N5 word missed and due: the N5 level only (about 1 MB), not N4 to N1.
+  // One N5 word missed and due: the N5 level only (about 1.5 MB with its judged options), not N4 to N1 (N4 alone is 1.9 MB).
   await page.evaluate(progress({ mistakes: { 'n5-v-0001': { n: 1, at: 1 } }, cards: { 'n5-v-0001': { ef: 2.5, iv: 1, reps: 1, due: 0, lapses: 0 } } }))
   const measure2 = scriptSizes(page)
   await page.reload()
@@ -111,7 +111,7 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
   await expect(page.getByTestId('review-count')).toBeVisible()
   await page.waitForLoadState('networkidle')
   const one = await measure2()
-  expect(one.js, one.list).toBeLessThan(2_400_000)
+  expect(one.js, one.list).toBeLessThan(2_800_000)
 })
 
 test('the quiz builder loads a lesson’s level, not the easier levels or their kanji words', async ({ page }) => {
