@@ -268,8 +268,8 @@ describe('M-058 context questions', () => {
     if (p.includes('adj-pn')) return 'pn-adj'
     if (p.some((x) => ['v1', 'v5', 'vk', 'vz'].includes(x)) || (p.includes('vs') && !p.includes('n'))) return 'verb'
     if (p.includes('n')) return 'n'
-    if (p.includes('pn')) return 'pron'
-    if (p.includes('num')) return 'num'
+    // A blank for a pronoun or a number is filled with nouns: other pronouns and numbers would fit it too.
+    if (p.includes('pn') || p.includes('num')) return 'n'
     if (p.includes('ctr')) return 'ctr'
     if (p.includes('adj-no')) return 'adj-no'
     if (p.includes('adv')) return 'adv'

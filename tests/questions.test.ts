@@ -74,7 +74,8 @@ describe('vocabulary questions', () => {
         for (const id of q.itemIds) expect(ids.has(id)).toBe(true)
         // Typing a reading needs a kanji word; hearing a kana word and writing it (dictation) does not.
         if (q.kind === 'type' && q.variant !== 'dictation' && q.variant !== 'cloze') expect(hasKanji(q.word), q.word).toBe(true)
-        if (q.kind === 'mc') expect(new Set(q.options.map(txt)).size).toBe(4)
+        // "Which of the two did you hear?" has two choices.
+        if (q.kind === 'mc') expect(new Set(q.options.map(txt)).size).toBe(q.variant === 'minimalPair' ? 2 : 4)
         if (q.kind === 'match') expect(new Set(q.pairs.map((p) => txt(p.right))).size).toBe(q.pairs.length)
       }
       expect(new Set(qs.map((q) => q.qid)).size).toBe(qs.length)

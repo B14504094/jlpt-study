@@ -142,6 +142,9 @@ export function storedDerived(checked: ReadonlyMap<Level, CheckedFile>): Stored[
   return out
 }
 
+/** The fewest wrong options a question may have: topic pages also ask "着て or 切って?", with two choices. */
+const fewest = (key: string) => (key.startsWith('odd') ? 3 : key.startsWith('topic') ? 1 : 2)
+
 /**
  * The rule of the question bank: every question the app can ask was passed by two judges as it is now, with no
  * option they did not pass. Conjugation and verb-group questions are made by rule, and judged by rule.
@@ -154,7 +157,7 @@ export function judgedProblems(): string[] {
   for (const x of all) {
     const p = ledgerProblem(x, ledgers.get(x.level)!)
     if (p) out.push(`judged: ${x.key} ${p} (${x.q.slice(0, 40)}): judge it again (scripts/judge)`)
-    else if (!x.exact && !/^(order|spot|rewrite|mp)/.test(x.key) && (x.key.startsWith('odd') ? x.w.length < 3 : x.w.length < 2)) out.push(`judged: ${x.key} has too few wrong options`)
+    else if (!x.exact && !/^(order|spot|rewrite|mp)/.test(x.key) && x.w.length < fewest(x.key)) out.push(`judged: ${x.key} has too few wrong options`)
   }
   const keys = new Set(all.map((x) => x.key))
   for (const [l, led] of ledgers) for (const k of Object.keys(led)) if (!keys.has(k)) out.push(`judged: content/judged/${l.toLowerCase()}.json lists ${k}, which is not a question (run scripts/judge/apply.ts)`)
