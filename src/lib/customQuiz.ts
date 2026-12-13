@@ -336,20 +336,17 @@ function examFormatFits(v: VocabItem, t: QType): boolean {
   return true
 }
 
-function vocabUnit(v: VocabItem, data: QuizLevel, content: QuizContent, source: string): Unit {
-  const pos = stepPosition(data, `vocab:${v.lesson}`)
-  const pool = wordsTaughtBy(data, pos)
-  const env = () => genEnv(stepCtx(content, data, `vocab:${v.lesson}`))
+function vocabUnit(v: VocabItem, source: string): Unit {
   return {
     key: v.id,
     source,
     types: VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && examFormatFits(v, t)),
     make: (type, rng) => {
-      if (type === 'meaning') return vocabMeaningQuestion(v, pool, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
-      if (type === 'wordListen') return vocabListenQuestion(v, pool, rng)
+      if (type === 'meaning') return vocabMeaningQuestion(v, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
+      if (type === 'wordListen') return vocabListenQuestion(v, rng)
       if (type === 'typedReading' && canTypeReading(v)) return vocabTypeQuestion(v)
       const kind = VOCAB_KIND[type]
-      return kind && vocabQuestionOf(kind, v, pool, env(), rng)
+      return kind && vocabQuestionOf(kind, v, rng)
     },
   }
 }
@@ -357,12 +354,10 @@ function vocabUnit(v: VocabItem, data: QuizLevel, content: QuizContent, source: 
 const GRAMMAR_KIND: Partial<Record<QType, GrammarKind>> = { build: 'build', spot: 'spot', typedCloze: 'typedCloze', transform: 'transform', dictation: 'dictation' }
 
 function grammarUnit(p: GrammarPoint, data: QuizLevel, content: QuizContent, source: string): Unit {
-  const pos = stepPosition(data, `grammar:${p.lesson}`)
-  const pool = data.grammar.filter((g) => stepPosition(data, `grammar:${g.lesson}`) <= pos)
   const types: QType[] = []
   if (p.fill.length) types.push('grammarFill', 'spot', 'typedCloze')
   if (p.order.length) types.push('order', 'build')
-  if (pool.length >= 4) types.push('pattern')
+  if (p.checked?.pattern) types.push('pattern')
   types.push('transform', 'dictation')
   const env = () => genEnv(stepCtx(content, data, `grammar:${p.lesson}`))
   return {
@@ -372,9 +367,9 @@ function grammarUnit(p: GrammarPoint, data: QuizLevel, content: QuizContent, sou
     make: (type, rng) => {
       if (type === 'grammarFill' && p.fill.length) return grammarFillQuestion(p, p.fill[Math.floor(rng() * p.fill.length)], rng)
       if (type === 'order' && p.order.length) return grammarOrderQuestion(p, p.order[Math.floor(rng() * p.order.length)], rng)
-      if (type === 'pattern' && pool.length >= 4) return grammarPatternQuestion(p, pool, rng)
+      if (type === 'pattern') return grammarPatternQuestion(p, rng)
       const kind = GRAMMAR_KIND[type]
-      return kind && grammarQuestionOf(kind, p, pool, env(), rng)
+      return kind && grammarQuestionOf(kind, p, env(), rng)
     },
   }
 }
@@ -386,7 +381,6 @@ function numberUnits(level: Level, source: string): Unit[] {
 
 function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: string): Unit {
   const pos = stepPosition(data, `kanji:${k.lesson}`)
-  const pool = data.kanji.filter((o) => stepPosition(data, `kanji:${o.lesson}`) <= pos)
   // The words a kanji question may show: taught by this kanji lesson (easier levels count).
   const taught = new Map<string, VocabItem>()
   for (const id of k.compounds) {
@@ -394,7 +388,6 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
     if (v && wordTaught(content, v, data.level, pos)) taught.set(id, v)
   }
   for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
-  const allWords = new Set([...content.words.values()].map((v) => v.word))
   const { parts, strokes } = content
   const types: QType[] = ['kanjiReading', 'kanjiWriting', 'kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
   return {
@@ -402,22 +395,21 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
     source,
     types,
     make: (type, rng) => {
-      // Wrong parts come from the kanji taught by this lesson.
-      if (type === 'parts') return parts && partsQuestion(k, parts, pool, rng)
+      if (type === 'parts') return parts && partsQuestion(k, parts, rng)
       if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
       // The exam's 漢字読み and 表記, on a word with the kanji taught by this lesson.
       if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng)
-      if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng, pool)
+      if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng)
       const r = rng()
       const inWord =
         r < 0.35
           ? kanjiInWordReadingQuestion(k, taught, rng)
           : r < 0.6
-            ? kanjiInWordWritingQuestion(k, taught, rng, pool)
+            ? kanjiInWordWritingQuestion(k, taught, rng)
             : r < 0.8
-              ? kanjiFillQuestion(k, pool, taught, rng, allWords)
+              ? kanjiFillQuestion(k, taught, rng)
               : undefined
-      return inWord ?? kanjiMeaningQuestion(k, pool, rng) ?? kanjiOwnReadingQuestion(k, pool, rng)
+      return inWord ?? kanjiMeaningQuestion(k, rng) ?? kanjiOwnReadingQuestion(k, rng)
     },
   }
 }
@@ -538,7 +530,7 @@ export function itemUnit(id: string, content: QuizContent, source: string): Unit
   const data = content.levels.get(level)
   if (data) {
     const v = data.vocab.find((x) => x.id === id)
-    if (v) return vocabUnit(v, data, content, source)
+    if (v) return vocabUnit(v, source)
     const g = data.grammar.find((x) => x.id === id)
     if (g) return grammarUnit(g, data, content, source)
     const k = data.kanji.find((x) => x.id === id)
@@ -560,7 +552,7 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
   const lesson = Number(s.id)
   switch (s.kind) {
     case 'vocab':
-      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, data, content, key))
+      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key))
     case 'grammar':
       return data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, content, key))
     case 'kanji':

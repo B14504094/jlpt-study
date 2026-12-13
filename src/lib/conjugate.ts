@@ -437,6 +437,7 @@ const PASSIVE_CAUSATIVE = ['passive', 'causative', 'causativePassive'] as const
  * the form by rule; tables and drills leave it out.
  */
 export const UNUSED_FORMS: Readonly<Record<string, readonly VerbForm[]>> = {
+  ある: ['imperative'],
   できる: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
   出来る: ['potential', 'imperative', 'prohibitive', ...PASSIVE_CAUSATIVE],
   わかる: ['potential', 'passive'],

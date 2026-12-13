@@ -190,15 +190,15 @@
           "ja": "だれがこの{料理|りょうり}を{作|つく}りましたか。",
           "options": [
             "{母|はは}が{作|つく}りました。",
-            "{母|はは}は{作|つく}りました。",
+            "{母|はは}で{作|つく}りました。",
             "{母|はは}を{作|つく}りました。",
             "{母|はは}に{作|つく}りました。"
           ],
           "answer": 0,
           "translation": { "en": "Who made this dish?", "zhHant": "這道菜是誰做的？" },
           "explain": {
-            "en": "The question asks who, so the answer to だれが also takes が. {母|はは}は{作|つく}りました would sound as if you were comparing your mother with someone else.",
-            "zhHant": "問句問的是『誰』，所以回答「だれが」的時候也用「が」。說「{母|はは}は{作|つく}りました」聽起來像是在拿媽媽和別人做比較。"
+            "en": "The question asks who, so the answer to だれが also takes が. を, に and で cannot mark the person who does the cooking.",
+            "zhHant": "問句問的是『誰』，所以回答「だれが」的時候也用「が」。「を」「に」「で」都不能表示做菜的人。"
           }
         }
       ]
@@ -360,12 +360,12 @@
             "{来年|らいねん}、{外国|がいこく}に{行|い}きます。",
             "{家|いえ}の{中|なか}に{猫|ねこ}がいます。",
             "{毎朝|まいあさ}{六時|ろくじ}に{起|お}きます。",
-            "{友達|ともだち}に{手紙|てがみ}を{書|か}きます。"
+            "{日曜日|にちようび}に{友達|ともだち}と{会|あ}います。"
           ],
           "answer": 0,
           "explain": {
-            "en": "Only a destination with a verb of movement such as {行|い}きます can take へ. The other sentences use に for a place where something is, a time and a person.",
-            "zhHant": "只有和「{行|い}きます」這類移動動詞一起用、表示目的地的「に」，才能換成「へ」。其他句子的「に」分別表示存在的地方、時間和對象。"
+            "en": "Only a destination with a verb of movement such as {行|い}きます can take へ. The other sentences use に for a place where something is, a clock time and a day.",
+            "zhHant": "只有和「{行|い}きます」這類移動動詞一起用、表示目的地的「に」，才能換成「へ」。其他句子的「に」分別表示存在的地方、時刻和星期幾。"
           }
         }
       ]
@@ -601,11 +601,11 @@
             "zhHant": "請填空，讓第二句的意思是『我爸爸也是老師』。"
           },
           "ja": "{母|はは}は{先生|せんせい}です。{父|ちち}（　）{先生|せんせい}です。",
-          "options": ["も", "は", "を", "に"],
+          "options": ["も", "へ", "を", "に"],
           "answer": 0,
           "explain": {
-            "en": "も replaces は and adds \"too\". With は the sentence would only say \"my father is a teacher\", or set him against your mother.",
-            "zhHant": "「も」取代「は」，加上『也』的意思。用「は」的話，只是說『我爸爸是老師』，或是拿爸爸和媽媽做對比。"
+            "en": "も replaces は and adds \"too\". へ, を and に do not go with です here.",
+            "zhHant": "「も」取代「は」，加上『也』的意思。「へ」「を」「に」在這裡都不能和「です」一起用。"
           }
         },
         {
@@ -799,11 +799,11 @@
             "zhHant": "請填空，讓句子的意思是『我們星期六或星期天見面好嗎？』"
           },
           "ja": "{土曜日|どようび}（　）{日曜日|にちようび}に{会|あ}いませんか。",
-          "options": ["か", "と", "や", "も"],
+          "options": ["か", "へ", "を", "も"],
           "answer": 0,
           "explain": {
-            "en": "か between two nouns offers a choice: one or the other. と and や join both days into a list, and も would mean \"also\".",
-            "zhHant": "兩個名詞之間的「か」表示二選一。「と」和「や」是把兩天都列進去，「も」則是『也』的意思。"
+            "en": "か between two nouns offers a choice: one or the other. へ marks a direction and を an object, and も would mean \"also\".",
+            "zhHant": "兩個名詞之間的「か」表示二選一。「へ」表示方向，「を」表示受詞，「も」則是『也』的意思。"
           }
         }
       ]

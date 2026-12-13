@@ -13,11 +13,11 @@
     },
     "blanks": [
       {
-        "options": ["で", "に", "を", "へ"],
+        "options": ["が", "に", "を", "へ"],
         "answer": 1,
         "explain": {
-          "en": "{住|す}む marks the place where you live with に: {町|まち}に{住|す}んでいます. で marks the place of an action ({町|まち}で{働|はたら}きます), and を and へ do not go with {住|す}む.",
-          "zhHant": "「{住|す}む」用「に」表示居住的地方：「{町|まち}に{住|す}んでいます」。「で」表示動作進行的地方（「{町|まち}で{働|はたら}きます」），「を」和「へ」都不能和「{住|す}む」一起用。"
+          "en": "{住|す}む marks the place where you live with に: {町|まち}に{住|す}んでいます. が would make the town the one who lives somewhere, and を and へ do not go with {住|す}む.",
+          "zhHant": "「{住|す}む」用「に」表示居住的地方：「{町|まち}に{住|す}んでいます」。用「が」會變成是小鎮住在某處，「を」和「へ」都不能和「{住|す}む」一起用。"
         }
       },
       {
@@ -78,11 +78,11 @@
         }
       },
       {
-        "options": ["だから", "でも", "それから", "それでは"],
+        "options": ["だから", "でも", "しかし", "それでは"],
         "answer": 0,
         "explain": {
-          "en": "It snows every day, and because of that Emma does not go out much: a cause and its result, so だから (so). でも shows contrast, それから adds the next event, and それでは means \"well then\".",
-          "zhHant": "每天下雪，所以不太出門，前後是原因和結果，要用「だから」（所以）。「でも」表示相反，「それから」表示接下來的事，「それでは」是『那麼』。"
+          "en": "It snows every day, and because of that Emma does not go out much: a cause and its result, so だから (so). でも and しかし show contrast, and それでは means \"well then\".",
+          "zhHant": "每天下雪，所以不太出門，前後是原因和結果，要用「だから」（所以）。「でも」和「しかし」表示相反，「それでは」是『那麼』。"
         }
       },
       {

@@ -363,27 +363,27 @@
         },
         {
           "id": "n2-q-confusables-10",
-          "ja": "{来月|らいげつ}の{人事|じんじ}（　）で、{名古屋|なごや}{支店|してん}に{行|い}くことになった。",
+          "ja": "{日当|ひあ}たりがいいように、{机|つくえ}を{窓|まど}のそばに（　）した。",
           "options": ["{異動|いどう}", "{移動|いどう}"],
-          "answer": 0,
+          "answer": 1,
           "translation": {
-            "en": "In next month's staff reshuffle, I'm being sent to the Nagoya branch.",
-            "zhHant": "在下個月的人事調動中，我被調到名古屋分店。"
+            "en": "I moved the desk next to the window so that it gets plenty of sun.",
+            "zhHant": "為了採光好一點，我把書桌移到窗邊。"
           },
           "explain": {
-            "en": "A change of post decided by the company is {人事|じんじ}{異動|いどう}, a fixed compound. {移動|いどう} is simply moving from one place to another, such as changing seats or travelling by bus.",
-            "zhHant": "公司決定的職務調動是「{人事|じんじ}{異動|いどう}」，這是固定的複合詞。「{移動|いどう}」只是從一個地方移到另一個地方，例如換座位或搭公車移動。"
+            "en": "Shifting something from one place to another is {移動|いどう}. {異動|いどう} is a change of post decided by the company, as in {人事|じんじ}{異動|いどう}.",
+            "zhHant": "把東西從一個地方移到另一個地方是「{移動|いどう}」。「{異動|いどう}」是公司決定的職務調動，例如「{人事|じんじ}{異動|いどう}」。"
           }
         },
         {
           "id": "n2-q-confusables-11",
-          "ja": "{数学|すうがく}の{問題集|もんだいしゅう}の（　）を{見|み}て、{答|こた}え{合|あ}わせをした。",
+          "ja": "アンケートへの（　）は、{今週|こんしゅう}の{金曜日|きんようび}までにお{願|ねが}いします。",
           "options": ["{解答|かいとう}", "{回答|かいとう}"],
-          "answer": 0,
-          "translation": { "en": "I checked my answers against the solutions in the maths workbook.", "zhHant": "我對照數學習題本的解答來核對答案。" },
+          "answer": 1,
+          "translation": { "en": "Please reply to the survey by this Friday.", "zhHant": "請在這星期五以前填覆問卷。" },
           "explain": {
-            "en": "Workbook questions have right answers, so the answers you check against are the {解答|かいとう}. {回答|かいとう} is a reply to a question or survey with no single right answer, as in アンケートに{回答|かいとう}する.",
-            "zhHant": "習題本的題目有正確答案，所以用來對照的是「{解答|かいとう}」。「{回答|かいとう}」是回覆沒有標準答案的提問或問卷，例如「アンケートに{回答|かいとう}する」。"
+            "en": "A reply to a question or a survey, with no single right answer, is {回答|かいとう}. {解答|かいとう} is the solution to a problem, as in a workbook or an exam.",
+            "zhHant": "回覆提問或問卷，沒有標準答案的是「{回答|かいとう}」。「{解答|かいとう}」是題目的答案，例如習題本或考試的解答。"
           }
         }
       ]

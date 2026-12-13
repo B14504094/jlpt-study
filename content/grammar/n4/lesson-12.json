@@ -366,20 +366,14 @@
         "kind": "form",
         "ja": "この牛乳は、ちょっと変な（　）がします。",
         "furigana": "この{牛乳|ぎゅうにゅう}は、ちょっと{変|へん}な（　）がします。",
-        "options": ["{色|いろ}", "{形|かたち}", "{声|こえ}", "{味|あじ}"],
+        "options": ["{色|いろ}", "{形|かたち}", "{手|て}", "{味|あじ}"],
         "answer": 3,
         "en": "This milk tastes a bit strange.",
         "zhHant": "這瓶牛奶的味道有點怪。"
       }
     ],
     "order": [
-      {
-        "prefix": "{窓|まど}を{開|あ}けると、",
-        "pieces": ["{庭|にわ}から", "{花|はな}の", "いい", "{匂|にお}いが"],
-        "suffix": "します。",
-        "en": "When I open the window, there's a lovely smell of flowers from the garden.",
-        "zhHant": "一打開窗戶，就從院子飄來花的香味。"
-      }
+      { "prefix": "{窓|まど}を{開|あ}けると、{庭|にわ}から", "pieces": ["{花|はな}", "の", "{匂|にお}い", "が"], "suffix": "します。", "en": "When I open the window, there's a smell of flowers from the garden.", "zhHant": "一打開窗戶，就從院子飄來花香。" }
     ]
   },
   {

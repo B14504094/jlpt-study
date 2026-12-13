@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
 import { ADJ_FORMS, VERB_FORMS } from '../lib/conjugate.ts'
 
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
@@ -80,7 +81,8 @@ export const VocabItemSchema = z.strictObject({
   example: VocabExampleSchema,
   tags: z.array(z.enum(TAGS)).min(1),
 })
-export type VocabItem = z.infer<typeof VocabItemSchema>
+/** `checked`: the judged wrong options (src/lib/checked.ts), added when the data is loaded; not in the files. */
+export type VocabItem = z.infer<typeof VocabItemSchema> & { checked?: CheckedVocab }
 
 export const BLANK = '（　）'
 
@@ -125,7 +127,7 @@ export const GrammarPointSchema = z.strictObject({
   fill: z.array(GrammarFillSchema).min(2),
   order: z.array(GrammarOrderSchema).min(1),
 })
-export type GrammarPoint = z.infer<typeof GrammarPointSchema>
+export type GrammarPoint = z.infer<typeof GrammarPointSchema> & { checked?: CheckedGrammar }
 
 export const GrammarFileSchema = z.strictObject({
   level: LevelSchema,
@@ -518,7 +520,7 @@ export const KanjiSchema = z.strictObject({
   /** Words of this level that contain the kanji. */
   compounds: z.array(vocabId),
 })
-export type Kanji = z.infer<typeof KanjiSchema>
+export type Kanji = z.infer<typeof KanjiSchema> & { checked?: CheckedKanji }
 
 /** A word written with the same characters as a Chinese word but meaning something else. */
 export const FalseFriendSchema = z.strictObject({

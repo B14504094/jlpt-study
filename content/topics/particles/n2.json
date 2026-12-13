@@ -451,12 +451,12 @@
         {
           "id": "n2-q-particles-09",
           "ja": "{自転車|じてんしゃ}が{壁|かべ}（　）ぶつかって、{倒|たお}れました。",
-          "options": ["に", "と", "を", "で"],
+          "options": ["に", "が", "を", "で"],
           "answer": 0,
           "translation": { "en": "The bicycle hit the wall and fell over.", "zhHant": "腳踏車撞到牆倒下了。" },
           "explain": {
-            "en": "A wall does not move toward the bicycle; it is only the target, so ぶつかる takes に. と is for two moving things that collide, such as two cars. ぶつかる does not take を for what it hits, and で would mark a place.",
-            "zhHant": "牆不會朝腳踏車移動，只是被撞的對象，所以「ぶつかる」用「に」。「と」用在兩個移動中的東西相撞，例如兩輛車。「ぶつかる」撞到的東西不用「を」，「で」則表示地點。"
+            "en": "A wall does not move toward the bicycle; it is only the target, so ぶつかる takes に. が marks the subject, which is already {自転車|じてんしゃ}. ぶつかる does not take を for what it hits, and で would mark a place.",
+            "zhHant": "牆不會朝腳踏車移動，只是被撞的對象，所以「ぶつかる」用「に」。「が」表示主語，但主語已經是「{自転車|じてんしゃ}」了。「ぶつかる」撞到的東西不用「を」，「で」則表示地點。"
           }
         },
         {

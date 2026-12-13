@@ -1,0 +1,184 @@
+1 x d | 体格 is not a body part
+2 x ac | 味覚 and 傷 not body parts
+3 x abde | 目つき コンタクト 体温 視覚 loose
+4 x d | くしゃみ is not a body part
+5 x ad | 左利き and 足元 loose
+6 x ac | 寒気 and 感覚 not body parts
+7 x abcde | all loose for food
+8 x abe | 下痢 味覚 小便 loose
+9 x abce | 妊娠 けんかする 童話 葬式 not relatives
+10 x ab | 発育 and 体つき loose
+11 x abcd | 出血 裸足 左利き 生理 loose
+12 x ad | 脈 and 目つき loose
+13 x a | 日焼け is not a body part
+14 x bde | 栄養 欠乏 蓋 not food
+15 x ace | 特産 箸 材料 loose
+16 x ade | 熱湯 セット 好き嫌い not food
+17 x acd | 熱量 器 好き嫌い not food
+18 x abe | 器 食卓 量 not food
+19 x bcde | 殻 加熱 湯飲み 膜 not food
+20 x abe | 吟味 国産 有機 not food
+21 x acd | ストロー 椀 レストラン not food
+22 x abce | 繊維 味 フォーク 注文 not food
+23 x abe | 代用 並 椀 not food
+24 x acde | たんぱく質 勘定 調理 冷蔵庫 loose
+25 x cde | 殻 熱量 おかわり not food
+26 x c | 勘定 is not a food
+27 x bde | コップ バランス 栄養 not food
+28 x be | 水産 and さじ loose
+29 x ab | 沸騰 and 丼 loose
+30 x abcde | all loose for food
+31 x ace | 水気 ベース 食堂 loose
+32 x abce | 名産 特色 好き嫌い フライパン loose
+33 x ad | 冷蔵 and 釜 loose
+34 x ac | レンジ and 素材 loose
+35 x bc | 柄 and センス loose
+36 x ad | 裏返し and 揃い loose
+37 x ade | 襟 ファスナー 婦人 loose
+38 x bc | ピンク and マスク loose
+39 x abce | 裾 裏返し ナイロン 口紅 loose
+40 x abde | 揃い しわ 上 生地 loose
+41 x abcde | all loose for clothing
+42 x b | 宝石 loose
+43 x cde | 口紅 縞 ハンガー loose
+44 x abe | 身なり ウール ファスナー loose
+45 x bce | ウール 裾 ポケット loose
+46 x abd | ハンガー 洋品店 口紅 loose
+47 x abcde | all loose for transport
+48 x abd | 倍率 平均 支出 loose
+49 x ace | 期末 期日 開始 loose
+50 x cw | 机 is not food, りんご is food
+51 x a | 足し算 loose
+52 x abce | ペア 年齢 激増 分 loose
+53 x abcde | all not relatives
+54 x acd | 加工 食卓 勘定 not food
+55 x abc | 区切り 日頃 シーズン loose
+56 x abe | 製法 収穫 分量 not food
+57 x abce | 集計 分量 大半 直径 loose
+58 x ad | めど and 前 loose
+59 x ab | 時差 and スケジュール loose
+60 x abe | 旅客 運送 混雑 loose
+61 x abcde | all loose for transport
+62 x ac | ドライバー and 渋滞 loose
+63 x acde | 荷 区間 シート タイヤ loose
+64 x abce | 運送 乗客 ドライブ ナンバー loose
+65 x abde | 沿線 終点 工事 計器 loose
+66 x abde | 幹線 レンタカー 系統 墜落 loose
+67 x acde | 教習 時刻表 停車 船便 loose
+68 x cde | 復旧 乗り換え 迎え loose
+69 x acde | 区間 改札 ラッシュアワー 運転手 loose
+70 x ae | アクセル and 精算 loose
+71 x abcd | 徐行 横断 計器 整備 loose
+72 x acd | 走行 途中 操縦 loose
+73 x abcde | all loose for transport
+74 x acde | 墜落 座席 運転 ストップ loose
+75 x acd | つり革 レンタカー 徐行 loose
+76 x abce | レンタカー 貨物 ブレーキ 違反 loose
+77 x ad | 始発 and 下車 loose
+78 x abce | よそ見 行き 回り道 航空 loose
+79 x abde | パトカー ドライブ 航空 途中 loose
+80 x acd | パンク 区間 下降 loose
+81 x abce | バー 献立 等分 素材 not food
+82 x ae | 郷里 and 出産 loose
+83 x abd | 雪崩 損害 日陰 loose
+84 x abc | 河川 被害 日陰 loose
+85 x a | 茎 loose
+86 x ae | 品種 and 切れ loose
+87 x abd | 豊作 熱湯 献立 not food
+88 x cde | 勢力 温帯 避難 loose
+89 x abcde | all loose for weather
+90 x be | 季節 and 温帯 loose
+91 x ab | 威力 and のち loose
+92 x bde | 寒帯 中断 河川 loose
+93 x ae | 上空 and 温帯 loose
+94 x abcde | all loose for weather
+95 x ace | ずぶぬれ 解除 マイナス loose
+96 x ce | ずぶぬれ and 雪崩 loose
+97 x bcd | 接近 クーラー ずぶぬれ loose
+98 x ce | 翼 and 生存 not animals
+99 x ad | 飼育 and 鈴 not animals
+100 x bde | 牧畜 しっぽ おす loose
+101 x abcd | 冬眠 知能 鈴 飼育 loose
+102 x a | 獲物 loose
+103 x abde | おす 毛皮 知能 餌 loose
+104 x bcde | 膝 毛皮 牧畜 ペット loose
+105 x abce | 首輪 鈴 おす 淡水 loose
+106 x bcde | 絶滅 冬眠 角 飼育 loose
+107 x acde | 角 牧畜 羽 保護 loose
+108 x acde | めす 牧畜 牧場 しっぽ loose
+109 x ad | 野生 and しっぽ loose
+110 x a | 暦 loose
+111 x abce | サイクル 途端 同時 節 loose
+112 x abd | 日夜 最中 盆 loose
+113 x ab | 折 and めど loose
+114 x acde | かねて カレンダー 早め 後 loose
+115 x dv | 電車 is not an animal, 魚 is an animal
+116 x ace | 元年 同時 臨時 loose
+117 x ad | 合間 and 先だって loose
+118 x a | 先だって loose
+119 x ae | つかの間 and 途端 loose
+120 x ac | 連日 and 初めて loose
+121 x abce | 終始 平常 再三 目下 loose
+122 x ad | 終日 and 学期 loose
+123 x ae | 平常 and 間 loose
+124 x ac | 末期 and 終始 loose
+125 x ab | 目下 and 半 loose
+126 x cd | 際 and 時々 loose
+127 x bcde | 末期 かねて 盛り 期日 loose
+128 x ace | 晩年 一度 元年 loose
+129 x abe | 日取り 事前 起床 loose
+130 x ace | 誤差 減少 真っ二つ loose
+131 x abde | 延べ 多少 半径 体積 loose
+132 x abcd | 強 リットル 角 枚数 loose
+133 x ace | 比例 平均 過半数 loose
+134 x abcde | all loose number words
+135 x abcde | all loose number words
+136 ok
+137 ok
+138 x abcde | all loose number words
+139 x acde | 得点 回数 センチ 換算 loose
+140 x abcde | all loose for time
+141 x ae | 余暇 and 定期 loose
+142 x abd | 白状 姓 同居 not relatives
+143 x ab | 身振り and やけど not body parts
+144 x ad | 交互 and 家出 not relatives
+145 x ae | お使い and 産休 loose
+146 x ae | 上がり and 初めて loose
+147 x acd | 送金 新婚 共働き loose
+148 x ace | 身の回り おんぶ 家計 loose
+149 x abce | バッテリー 迎え 定期 上り loose
+150 x ac | 戸籍 and 婚約 loose
+151 x abd | 干渉 故郷 墓 loose
+152 x abce | 封鎖 通学 帰り 定期券 loose
+153 x ace | 放出 代用 湯気 not food
+154 x abcde | all loose number words
+155 x ac | 還暦 and 戸籍 loose
+156 x a | 郷土 is not a food
+157 x acde | 天国 分担 出産 家出 loose
+158 x abc | 出生 転勤 家庭 loose
+159 x abd | 値 粒 引き算 loose
+160 x ace | 本能 尾 毛 not animals
+161 ok
+162 x c | 身振り is not a body part
+163 x ae | 共稼ぎ and 結婚 loose
+164 x d | 看病 is not a relative
+165 x a | 縁談 is not a relative
+166 x e | しつけ is not a relative
+167 x cd | 相続 and 身の回り loose
+168 x acd | 扶養 抱っこ 郷里 loose
+169 x acd | 生身 やけど 発育 loose
+170 x a | にきび loose
+171 x ade | 尿 コンタクト 左利き loose
+172 x e | 身 loose
+173 x e | 骨折 is not a body part
+174 x ade | 垢 コンタクト 体重 loose
+175 x abc | あざ 体温 吐き気 loose
+176 x ad | 大便 and 力 loose
+177 x ade | たるみ 唾 力 loose
+178 x ab | 唾 and 垢 loose
+179 x acd | 瞬き 発育 力 loose
+180 x abd | 産後 反抗 お使い loose
+181 x ac | できもの and 生身 loose
+182 x abe | ナプキン コップ 味 not food
+183 x ae | 粘り and 並 loose
+184 x e | 名産 loose

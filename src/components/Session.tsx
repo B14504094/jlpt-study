@@ -3,6 +3,8 @@ import { Link } from 'react-router'
 import type { GrammarPoint, VocabItem } from '../data/schema.ts'
 import { labelled, useLang, useT } from '../i18n/index.ts'
 import { baseItemId, conjKeyOf } from '../lib/conjDrill.ts'
+import { chosenText, reportable } from '../lib/reports.ts'
+import { ReportButton } from './report.tsx'
 import { buildCorrect, checkTyped } from '../lib/practiceGen.ts'
 import { practiceType } from '../lib/practiceTypes.ts'
 import { readResume, useForgetOnUnmount, useForgetRoute, useRouteKey, writeResume } from '../lib/resume.ts'
@@ -397,6 +399,8 @@ export function Session({ questions: given, vocab, grammar, mode, exitTo, onRest
           />
         )}
       </div>
+
+      <ReportButton key={`report-${q.qid}`} question={reportable(q)} chosen={chosenText(q, selected ?? typed)} />
 
       {allowSkip && feedback === null && (
         <div className="mt-4 text-center">

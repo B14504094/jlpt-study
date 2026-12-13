@@ -201,7 +201,7 @@ test.describe('phone, light, English', () => {
     await start(page)
     for (const [src, type] of [
       ['vocab:N5:3', 'odd'],
-      ['vocab:N5:3', 'synonym'],
+      ['vocab:N5:33', 'synonym'],
       ['listening:N5:quick', 'reply'],
     ] as const) {
       await openQuiz(page, quiz(src, type, 1))
@@ -218,7 +218,7 @@ test.describe('desktop, dark, Chinese', () => {
   test('typed cloze and transformation: the right form is accepted, in either kana or kanji', async ({ page, browser }) => {
     await start(page, { lang: 'zh-Hant', theme: 'dark' })
     for (const type of ['typedCloze', 'transform'] as const) {
-      const url = quiz('grammar:N5:3', type, 1, 5)
+      const url = quiz('grammar:N5:7', type, 1, 5)
       await openQuiz(page, url)
       await question(page, type)
       await expect(page.getByTestId('type-sentence')).toBeVisible()

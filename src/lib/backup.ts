@@ -110,11 +110,15 @@ export function parseExport(textIn: string): ExportFile | undefined {
 
 /** Save the progress and settings as a JSON file download. */
 export function downloadExport(progress: ProgressState, settings: SettingsState, fileDay: string) {
-  const data = buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState()))
+  downloadJson(buildExport(progress, settings, new Date(), cleanDrill(useDrill.getState())), `jlpt-study-progress-${fileDay}.json`)
+}
+
+/** Save some data as a JSON file download. */
+export function downloadJson(data: unknown, name: string) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
   const a = document.createElement('a')
   a.href = url
-  a.download = `jlpt-study-progress-${fileDay}.json`
+  a.download = name
   document.body.append(a)
   a.click()
   a.remove()

@@ -1,0 +1,187 @@
+1 x d | お帰り is not a family word
+2 x b | お帰り is not a family word
+3 x d | お帰り is not a family word
+4 x d | お帰り is not a family word
+5 x d | お帰り is not a family word
+6 x d | お帰り is not a family word
+7 ok
+8 ok
+9 x b | レストラン is a place, not food
+10 ok
+11 x cw | 机 is not food, りんご is food
+12 x d | レストラン is a place
+13 ok
+14 ok
+15 ok
+16 ok
+17 ok
+18 ok
+19 ok
+20 x a | レストラン is a place
+21 x a | うち is house/home, loose
+22 ok
+23 ok
+24 x w | 旅行 loosely related to transport
+25 ok
+26 ok
+27 x d | いつ is a question word
+28 x c | いつ is a question word
+29 x c | いつ is a question word
+30 x d | いつ is a question word
+31 ok
+32 ok
+33 ok
+34 ok
+35 x de | 半 and いつ loose
+36 ok
+37 ok
+38 ok
+39 ok
+40 ok
+41 ok
+42 ok
+43 x a | 半 loose
+44 ok
+45 x bc | いつ and 半 loose
+46 ok
+47 x ac | 休み and いつ loose
+48 x d | いつ is a question word
+49 ok
+50 ok
+51 ok
+52 ok
+53 ok
+54 x v | いくら relates to numbers
+55 ok
+56 ok
+57 ok
+58 x c | 半 loose
+59 x e | 半 loose
+60 ok
+61 ok
+62 x c | 半 loose
+63 x b | 半 loose
+64 ok
+65 ok
+66 ok
+67 ok
+68 x a | 一番 is not a plain number
+69 x a | 前 is also a position word
+70 x abdx | 全部 一番 半 loose, いくら relates to numbers
+71 ok
+72 x cd | お帰り and うち not family
+73 ok
+74 x d | お帰り not family
+75 x e | うち loose
+76 x d | 結婚 is not a family member
+77 ok
+78 x c | 結婚 is not a family member
+79 x d | うち loose
+80 ok
+81 ok
+82 x a | 結婚 is not a family member
+83 ok
+84 ok
+85 x b | 声 is not a body part
+86 ok
+87 ok
+88 x b | 声 is not a body part
+89 x b | 声 is not a body part
+90 x a | 声 is not a body part
+91 ok
+92 ok
+93 ok
+94 ok
+95 x c | レストラン is a place
+96 ok
+97 ok
+98 ok
+99 x c | レストラン is a place
+100 ok
+101 x e | レストラン is a place
+102 ok
+103 ok
+104 ok
+105 ok
+106 x a | スプーン is a utensil not food
+107 x ce | コップ and 箸 are utensils
+108 x a | ナイフ is a utensil
+109 x e | コップ is a utensil
+110 x a | 箸 is a utensil
+111 x d | スプーン is a utensil
+112 x e | 箸 is a utensil
+113 x ac | コップ and 箸 are utensils
+114 x a | 冷蔵庫 is not food
+115 ok
+116 ok
+117 ok
+118 ok
+119 ok
+120 ok
+121 x d | めがね is not clothing
+122 x a | めがね is not clothing
+123 x ab | 夏休み and 休み are not points in time
+124 x a | 切符 is not a vehicle or place
+125 ok
+126 ok
+127 x b | 切符 is not a vehicle
+128 x e | 切符 is not a vehicle
+129 x e | 切符 is not a vehicle
+130 x a | 食堂 is a place
+131 ok
+132 ok
+133 ok
+134 ok
+135 ok
+136 ok
+137 ok
+138 ok
+139 ok
+140 x a | 後 is also a position word
+141 x c | 先 ambiguous
+142 ok
+143 x b | 先 ambiguous
+144 x de | 前 and 先 ambiguous
+145 ok
+146 ok
+147 ok
+148 x ac | 先 and 前 ambiguous
+149 ok
+150 ok
+151 ok
+152 x c | 前 ambiguous
+153 x e | 夏休み is a holiday
+154 x abd | 時々 初めて 初め loose
+155 x ae | 時計 is an object, 半 loose
+156 ok
+157 x ce | 休み and 先 loose
+158 x b | 前 ambiguous
+159 x ae | 初め and 前 loose
+160 x a | 初めて is an adverb
+161 x c | 後 ambiguous
+162 ok
+163 ok
+164 ok
+165 ok
+166 x b | 先 ambiguous
+167 ok
+168 x bd | 休み and 先 loose
+169 ok
+170 ok
+171 x bc | 前 and 後 ambiguous
+172 ok
+173 ok
+174 ok
+175 x bd | 時計 is an object, 半 loose
+176 ok
+177 x cde | メートル 九日 一番 are not plain numbers
+178 ok
+179 x d | 半 loose
+180 x b | 半分 loose
+181 x b | 番号 is not a number word
+182 x a | 番号 is not a number word
+183 x a | 半分 loose
+184 x e | 半 loose
+185 ok
+186 x a | メートル is a unit
+187 ok

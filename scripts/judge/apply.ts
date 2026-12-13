@@ -1,0 +1,302 @@
+/**
+ * Merges the two judges' verdicts: an option stays only when both passed it.
+ *
+ *   npx tsx scripts/judge/apply.ts <set> …
+ *
+ * Writes the surviving option sets to src/data/checked/<level>.json, the fingerprints of what was passed to
+ * content/judged/<level>.json, and what failed (with the judges' reasons) to .judge/fails.json. Sets judged later
+ * (`redo`) go on top of what is there.
+ */
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
+import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
+import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
+import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
+import { authored, byId, controlRows, derived, files, type Row } from './sets.ts'
+import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readJson, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
+
+/** How many of the passed options are kept: enough to vary, not more to download. */
+const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
+
+export interface Fail {
+  key: string
+  type: string
+  level: string
+  line: string
+  a: string
+  b: string
+}
+
+const checked = readChecked()
+const ledgers = readLedgers()
+const fails: Fail[] = []
+const readings: string[] = []
+/**
+ * Conjugation and verb-group rows, which are rules in code: the words that passed, and per judged conjugation
+ * (`conj:<class>:<form>=<word>`) its fingerprint with the options that passed.
+ */
+const formLedger: Ledger = {}
+/** Written questions and the ones made from them that passed, by key. */
+const passed = new Map<string, Row>()
+
+/** Options struck out by hand while reading samples of what the judges passed (.judge/mine.json). */
+const mine = readJson<Record<string, string[]>>('.judge/mine.json', {})
+
+const L = 'abcdefghij'
+/** Is another word taught by the lesson of this one (an id in the same level)? */
+const taughtFor = (level: Level, id: string) => {
+  const lesson = byId.get(id)!.lesson
+  const key = `${level} ${lesson}`
+  const set = taughtSets.get(key) ?? new Set(taughtWords(ctxFor(files, level, 'vocab', lesson)).map((v) => v.id))
+  taughtSets.set(key, set)
+  return (other: string) => set.has(other)
+}
+const taughtSets = new Map<string, Set<string>>()
+const vocabOf = (l: Level, id: string): Partial<StoredVocab> => ((checked.get(l)!.vocab as Record<string, Partial<StoredVocab>>)[id] ??= {})
+const kanjiOf = (l: Level, id: string): Partial<StoredKanji> => ((checked.get(l)!.kanji as Record<string, Partial<StoredKanji>>)[id] ??= {})
+const grammarOf = (l: Level, id: string): Partial<StoredGrammar> => ((checked.get(l)!.grammar as Record<string, Partial<StoredGrammar>>)[id] ??= {})
+
+/** The base word each typed blank shows today: one judged with another (かかる for 書かれました) does not count. */
+let bases: Map<string, string> | undefined
+const baseNow = () => (bases ??= new Map(derived().filter((r) => r.type === 'typed' && r.key.startsWith('typed')).map((r) => [r.key, (r.data as { base: string }).base])))
+
+function applyRow(r: Row, A: Verdict, B: Verdict) {
+  const flagged = new Set([...lettersOf(A.flags), ...lettersOf(B.flags)])
+  const ans = flagged.has('ANS') || !!mine[r.key]?.includes('ANS')
+  const bothOk = A.ok && B.ok
+  const fail = () => fails.push({ key: r.key, type: r.type, level: r.level, line: r.line, a: `${A.flags.join(',')} | ${A.why}`, b: `${B.flags.join(',')} | ${B.why}` })
+  const level = r.level as Level
+  const [type, id] = r.key.split(':')
+  const at = r.key.split(':')[2]
+  const keep = <T,>(xs: readonly T[], letters: string, n: number): T[] => xs.filter((_, i) => !flagged.has(letters[i])).slice(0, n)
+  for (const f of [...A.flags, ...B.flags]) if (f.startsWith('R:')) readings.push(`${r.key} ${r.q} ${f}`)
+  switch (type) {
+    case 'm': {
+      // A practice question shows only words taught by then.
+      const w = keep(r.data as string[], L, 9).filter(taughtFor(level, id)).slice(0, KEEP.m)
+      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).m = w
+      // A later round with too few taught words (the first lessons): the set that passed before stays.
+      else if (!vocabOf(level, id).m) fail()
+      return
+    }
+    case 'cx': {
+      const all = keep(r.data as string[], L, 99).filter((o) => !neverInContext(byId.get(o)!) && !mine[r.key]?.includes(byId.get(o)!.word))
+      const taught = all.filter(taughtFor(level, id))
+      const w = (taught.length >= MIN_WRONG ? taught : all).slice(0, KEEP.cx)
+      const v = vocabOf(level, id)
+      delete v.cx
+      delete v.late
+      if (ans || w.length < MIN_WRONG) return fail()
+      v.cx = w
+      if (taught.length < MIN_WRONG) v.late = true
+      return
+    }
+    case 'sy': {
+      const d = r.data as { a: string; w: string[] }
+      const w = keep(d.w, L, KEEP.sy)
+      if (!ans && w.length >= MIN_WRONG) vocabOf(level, id).sy = { a: d.a, w }
+      else fail()
+      return
+    }
+    case 'odd': {
+      const d = r.data as { tag: Tag; in: string[]; out: string[] }
+      const members = keep(d.in, 'bcdefg', KEEP.in)
+      const out = keep(d.out, 'vwxyz', KEEP.out)
+      if (!ans && !flagged.has('a') && members.length >= 2 && out.length) vocabOf(level, id).odd = { tag: d.tag, in: members, out }
+      else fail()
+      return
+    }
+    case 'kanjiword': {
+      const d = r.data as { kr: string[]; kw: string[] }
+      const kr = keep(d.kr, 'abcde', 9).filter(sayable).slice(0, KEEP.kr)
+      const kw = keep(d.kw, 'pqrst', KEEP.kw)
+      const v = vocabOf(level, id)
+      if (!ans && kr.length >= MIN_WRONG) v.kr = kr
+      if (!ans && kw.length >= MIN_WRONG) v.kw = kw
+      if (ans || (d.kr.length >= MIN_WRONG && !v.kr) || (d.kw.length >= MIN_WRONG && !v.kw)) fail()
+      return
+    }
+    case 'match': {
+      const ids = r.data as string[]
+      for (const x of ids) delete vocabOf(level, x).clash
+      for (const p of [...A.flags, ...B.flags]) {
+        const m = /^(\d+)-(\d+)$/.exec(p)
+        const [x, y] = m ? [ids[Number(m[1]) - 1], ids[Number(m[2]) - 1]] : []
+        if (!x || !y || x === y) continue
+        for (const [u, w] of [[x, y], [y, x]]) vocabOf(level, u).clash = [...new Set([...(vocabOf(level, u).clash ?? []), w])].sort()
+      }
+      return
+    }
+    case 'mp':
+      if (!bothOk) return fail()
+      {
+        const b = r.data as { itemId: string; word: string; reading: string }
+        const v = vocabOf(level, id)
+        v.mp = [...(v.mp ?? []).filter((x) => x.id !== b.itemId), { id: b.itemId, word: b.word, reading: b.reading }]
+      }
+      return
+    case 'km': {
+      const w = keep(r.data as string[], L, KEEP.km)
+      if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).m = w
+      else fail()
+      return
+    }
+    case 'ko': {
+      const w = keep(r.w, L, 9).filter(sayable).slice(0, KEEP.ko)
+      if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).own = { a: r.a, w }
+      else fail()
+      return
+    }
+    case 'kf': {
+      const w = keep(r.w, L, KEEP.kf)
+      if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).fill = { v: r.data as string, w }
+      else fail()
+      return
+    }
+    case 'parts': {
+      const w = keep(r.w, L, 4)
+      if (!ans && w.length >= MIN_WRONG) kanjiOf(level, id).parts = w
+      else fail()
+      return
+    }
+    case 'pattern': {
+      const w = keep(r.data as string[], L, KEEP.pattern)
+      if (!ans && w.length >= MIN_WRONG) grammarOf(level, id).pattern = w
+      else fail()
+      return
+    }
+    case 'group': {
+      // Word by word: the judges name the words that are not in the group.
+      const out = [...A.flags, ...B.flags]
+      for (const w of r.w) if (!ans && !out.includes(w)) formLedger[`group:${id}:${w}`] = ''
+      if (out.some((f) => !r.w.includes(f))) console.log(`${r.key}: unknown word in ${out.join(',')}`)
+      if (!bothOk) fail()
+      return
+    }
+    case 'conj': {
+      // A flagged option may not be made any more; `npm run validate` compares with what the rules make now.
+      if (!ans) formLedger[formKey(r)] = fingerprint({ q: r.q, a: r.a, w: r.w.filter((_, i) => !flagged.has(String(i + 1))) })
+      if (!bothOk) fail()
+      return
+    }
+    case 'order': {
+      // Every order either judge found counts: a good order may never be marked wrong, and ★ must be the same in all.
+      const also = ans ? [] : [...new Set([...A.flags, ...B.flags].filter((f) => /^[A-D]{4}$/.test(f) && new Set(f).size === 4 && f !== 'ABCD'))].sort()
+      const orders = ['ABCD', ...also].map((o) => [...o].map((c) => 'ABCD'.indexOf(c)))
+      const star = [0, 1, 2, 3].filter((s) => orders.every((o) => o[s] === s))
+      const g = grammarOf(level, id)
+      const list = [...(g.order ?? [])]
+      while (list.length < Number(at)) list.push({ star: [] })
+      list[Number(at)] = { star, ...(also.length && { also: orders.slice(1) }) }
+      if (ans || !star.length) return fail()
+      g.order = list
+      passed.set(r.key, { ...r, w: also })
+      return
+    }
+    case 'cz':
+    case 'typed': {
+      // Other answers count when both judges give them; one judge's alone leaves the question open to argument, so it
+      // is read again (`typed2`) with every answer listed. There each judge may strike one out (NO:…) or add one.
+      const [box, name] = type === 'cz' ? [vocabOf(level, id), 'cz' as const] : [(grammarOf(level, id).typed ??= {}), at]
+      const data = r.data as { base: string; s: string; en: string; zhHant: string; accept?: string[] }
+      const flags = [...new Set([...A.flags, ...B.flags])]
+      const no = new Set(flags.filter((f) => f.startsWith('NO:')).map((f) => f.slice(3)))
+      const extra = [...new Set([...(data.accept ?? []), ...flags.filter((f) => !f.startsWith('NO:'))])].filter((x) => !no.has(x))
+      const shared = data.accept ? extra : extra.filter((x) => A.flags.includes(x) && B.flags.includes(x))
+      const stale = type === 'typed' && baseNow().get(r.key) !== data.base
+      // More than this many right answers is an open question.
+      if (ans || stale || shared.length !== extra.length || shared.length > 6) {
+        delete (box as Record<string, unknown>)[name]
+        return fail()
+      }
+      const accept = shared.length ? { accept: shared } : {}
+      if (type === 'typed') grammarOf(level, id).typed![at] = { base: data.base, ...accept }
+      else vocabOf(level, id).cz = { s: data.s, en: data.en, zhHant: data.zhHant, ...accept }
+      passed.set(r.key, { ...r, w: shared })
+      return
+    }
+    case 'spot': {
+      const box = (grammarOf(level, id).spot ??= {})
+      delete box[at]
+      if (!bothOk) return fail()
+      box[at] = [r.data as number]
+      passed.set(r.key, r)
+      return
+    }
+    case 'rewrite': {
+      const box = (grammarOf(level, id).rewrite ??= {})
+      delete box[at]
+      if (!bothOk) return fail()
+      box[at] = r.data as { v: string; t: string }
+      passed.set(r.key, r)
+      return
+    }
+    default:
+      if (!bothOk) return fail()
+      passed.set(r.key, r)
+  }
+}
+
+const sets = process.argv.slice(2)
+for (const set of sets) {
+  const index = load<Index>(set, 'index.json')
+  const rows = new Map(load<Row[]>(set, 'rows.json').map((r) => [r.key, r]))
+  const controls = new Map(controlRows([...new Set(index.map((b) => b.type))]).map((r) => [r.key, (r.data as { bad: string }).bad]))
+  for (const b of index) {
+    const A = readVerdicts(set, 'A', b.batch)
+    const B = readVerdicts(set, 'B', b.batch)
+    const p = batchProblem(b.keys, A, controls) ?? batchProblem(b.keys, B, controls)
+    if (p) {
+      console.log(`skipped ${set} ${b.batch}: ${p}`)
+      continue
+    }
+    b.keys.forEach((k, i) => {
+      if (!k.startsWith('control:')) applyRow(rows.get(k)!, A!.get(i + 1)!, B!.get(i + 1)!)
+    })
+  }
+}
+
+// Drop entries with nothing in them, and orders past the point's exercises.
+for (const f of checked.values())
+  for (const box of [f.vocab, f.grammar, f.kanji] as Record<string, object>[])
+    for (const [id, x] of Object.entries(box)) if (!Object.values(x).some((v) => v && (typeof v !== 'object' || Object.keys(v).length))) delete box[id]
+
+/** The ledger line of a stored question: kept when it still holds, else written from what was passed now. */
+const now = (x: Stored, ok: boolean) => {
+  const led = ledgers.get(x.level)!
+  if (ok) led[x.key] = fingerprint(x)
+  else if (led[x.key] !== undefined && ledgerProblem(x, led)) delete led[x.key]
+}
+const written = authored()
+const live = new Set<string>()
+for (const x of [...storedAuthored(checked, written), ...storedDerived(checked)]) {
+  live.add(x.key)
+  const p = passed.get(x.key)
+  // The text judged must be the text in the content now.
+  now(x, !!p && p.q === x.q && p.a === x.a && p.w.length === x.w.length && p.w.every((w) => x.w.includes(w)))
+}
+for (const l of LEVELS)
+  for (const x of storedItems(l, checked.get(l)!)) {
+    live.add(x.key)
+    const led = ledgers.get(l)!
+    if (led[x.key] === undefined || ledgerProblem(x, led)) led[x.key] = fingerprint(x)
+  }
+for (const led of ledgers.values()) for (const k of Object.keys(led)) if (!live.has(k)) delete led[k]
+
+const sorted = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)))
+const lines = <T,>(o: Record<string, T>) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`
+mkdirSync('src/data/checked', { recursive: true })
+mkdirSync('content/judged', { recursive: true })
+for (const l of LEVELS) {
+  const f: CheckedFile = checked.get(l)!
+  writeFileSync(CHECKED(l), `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`)
+  writeFileSync(LEDGER(l), `${lines(ledgers.get(l)!)}\n`)
+}
+if (Object.keys(formLedger).length) writeFileSync(FORMS, `${lines(formLedger)}\n`)
+mkdirSync('.judge', { recursive: true })
+writeFileSync('.judge/fails.json', JSON.stringify(fails, null, 1))
+if (readings.length) writeFileSync('.judge/readings.txt', `${[...new Set(readings)].join('\n')}\n`)
+const tally: Record<string, number> = {}
+for (const f of fails) tally[`${f.level} ${f.type}`] = (tally[`${f.level} ${f.type}`] ?? 0) + 1
+console.log('failed:', fails.length, tally)
+console.log('ledger:', [...ledgers].map(([l, x]) => `${l} ${Object.keys(x).length}`).join('  '))

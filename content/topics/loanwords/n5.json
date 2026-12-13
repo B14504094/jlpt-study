@@ -225,11 +225,11 @@
         {
           "id": "n5-q-loanwords-07",
           "ask": { "en": "Which word means a paper notebook?", "zhHant": "哪一個詞是紙本的筆記本？" },
-          "options": ["ノート", "メモ", "パソコン", "カード"],
+          "options": ["ノート", "ペン", "パソコン", "カード"],
           "answer": 0,
           "explain": {
-            "en": "ノート, short for ノートブック, is a notebook. A short note you leave for someone is a メモ.",
-            "zhHant": "「ノート」是「ノートブック」的縮寫，也就是筆記本。留給別人的簡短字條是「メモ」。"
+            "en": "ノート, short for ノートブック, is a notebook. ペン is what you write with.",
+            "zhHant": "「ノート」是「ノートブック」的縮寫，也就是筆記本。「ペン」是拿來寫字的筆。"
           }
         }
       ]

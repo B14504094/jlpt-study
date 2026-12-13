@@ -90,6 +90,11 @@ interface QBase {
   /** Unique within a session. */
   qid: string
   /**
+   * The question's lasting id in the judged list (`fill:n5-g-001:2`): two judges passed it with these options
+   * (content/judged). Used in reports.
+   */
+  key?: string
+  /**
    * Vocabulary or grammar ids this question trains (used for SRS, mistakes and weak-point lists).
    * Conjugation questions use `<vocabulary id>#<form>` (see conjDrill.ts).
    */

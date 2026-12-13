@@ -61,15 +61,13 @@ export function lookupOf(all: AllData): ItemLookup {
   return {
     vocab: all.vocab,
     grammar: all.grammar,
-    vocabPool: (item) => all.byLevel.get(item.level)?.vocab ?? [],
     other: (id, rng) => {
       // Numbers by ear: a new number of the same kind.
       if (isNumberId(id)) return numberQuestion(id.slice(4) as NumberKind, 'N5', rng)
       const k = all.kanji.get(id)
       if (k) {
-        const data = all.byLevel.get(k.level)
         // the words under a kanji may be from an easier level
-        return data ? kanjiQuestionForId(k, data.kanji, all.vocab, rng) : undefined
+        return kanjiQuestionForId(k, all.vocab, rng)
       }
       const entry = all.quiz.get(id)
       if (entry) {

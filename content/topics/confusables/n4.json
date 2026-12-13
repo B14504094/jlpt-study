@@ -529,15 +529,15 @@
         {
           "id": "n4-q-confusables-13",
           "ja": "{母|はは}が{買|か}い{物|もの}に{行|い}っている（　）、{友達|ともだち}から{電話|でんわ}がありました。",
-          "options": ["{間|あいだ}", "まで", "{間|あいだ}に", "{中|じゅう}"],
+          "options": ["{前|まえ}に", "まで", "{間|あいだ}に", "{中|じゅう}"],
           "answer": 2,
           "translation": {
             "en": "While my mother was out shopping, a friend phoned.",
             "zhHant": "媽媽出去買東西的時候，朋友打了電話來。"
           },
           "explain": {
-            "en": "The phone call happened once, at some point while she was out, so use {間|あいだ}に. {間|あいだ} needs an action that lasts the whole time, such as テレビを{見|み}ていました, and まで and {中|じゅう} do not follow 〜ている here.",
-            "zhHant": "朋友打電話來是在媽媽出門期間的某個時候發生的一次事件，所以用「{間|あいだ}に」。「{間|あいだ}」後面要接持續整段時間的動作，例如「テレビを{見|み}ていました」；「まで」和「{中|じゅう}」在這裡不能接在「〜ている」後面。"
+            "en": "The phone call happened once, at some point while she was out, so use {間|あいだ}に. {前|まえ}に (before) follows the dictionary form, and まで and {中|じゅう} do not follow 〜ている here.",
+            "zhHant": "朋友打電話來是在媽媽出門期間的某個時候發生的一次事件，所以用「{間|あいだ}に」。「{前|まえ}に」（…之前）要接辭書形；「まで」和「{中|じゅう}」在這裡不能接在「〜ている」後面。"
           }
         },
         {

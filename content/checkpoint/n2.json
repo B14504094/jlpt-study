@@ -24,14 +24,14 @@
       "furigana": "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみると{大|たい}して{高|たか}くなかった。",
       "options": [
         "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみるとやはり{高|たか}かった。",
-        "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみると{少|すこ}しも{高|たか}くなかった。",
+        "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみるともう{閉|し}まっていた。",
         "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみると{思|おも}っていたより{高|たか}かった。",
         "{高|たか}い{店|みせ}だと{聞|き}いていたが、{行|い}ってみるとそれほど{高|たか}くなかった。"
       ],
       "answer": 3,
       "explain": {
-        "en": "{大|たい}して〜ない means \"not very, not that much\", the same as それほど〜ない. The shop was cheaper than the speaker had heard, but not completely cheap, so {少|すこ}しも{高|たか}くなかった (\"not expensive at all\") goes too far. The other two options say the shop was expensive.",
-        "zhHant": "「{大|たい}して〜ない」是『沒有那麼…、不怎麼…』，和「それほど〜ない」相同。價錢沒有聽說的那麼貴，但也不是完全不貴，所以「{少|すこ}しも{高|たか}くなかった」（一點也不貴）說得太過頭了。另外兩個選項則是說很貴。"
+        "en": "{大|たい}して〜ない means \"not very, not that much\", the same as それほど〜ない: the shop was cheaper than the speaker had heard. Two of the other options say the shop was expensive, and the last one says it was already closed.",
+        "zhHant": "「{大|たい}して〜ない」是『沒有那麼…、不怎麼…』，和「それほど〜ない」相同，表示沒有聽說的那麼貴。另外兩個選項說很貴，剩下的一個說店已經關了。"
       },
       "refs": ["n2-v-0997"]
     },
@@ -713,7 +713,7 @@
         "{毎日|まいにち}の{練習|れんしゅう}を{怠|おこた}ると、すぐに{下手|へた}になってしまう。",
         "{事故|じこ}のため{電車|でんしゃ}が{三十分|さんじゅっぷん}{怠|おこた}って、{会社|かいしゃ}に{遅刻|ちこく}した。",
         "{日曜日|にちようび}は{何|なに}もしないで、{一日中|いちにちじゅう}{家|いえ}で{怠|おこた}っていた。",
-        "{疲|つか}れたので、{少|すこ}し{仕事|しごと}を{怠|おこた}って、お{茶|ちゃ}でも{飲|の}みましょう。"
+        "{最近|さいきん}{体重|たいじゅう}が{五|ご}キロも{怠|おこた}って、{服|ふく}が{大|おお}きくなってしまった。"
       ],
       "answer": 0,
       "translation": {
@@ -721,8 +721,8 @@
         "zhHant": "如果疏於每天的練習，很快就會退步。"
       },
       "explain": {
-        "en": "{怠|おこた}る means \"to neglect\" something you ought to do, such as practice, checks or care: {練習|れんしゅう}を{怠|おこた}る, {注意|ちゅうい}を{怠|おこた}る. A train running late is {遅|おく}れる. Lazing around at home all day is {怠|なま}ける ({家|いえ}で{怠|なま}けていた); the two verbs share a kanji but are different words. And suggesting a short break is {少|すこ}し{仕事|しごと}を{休|やす}んで, because {怠|おこた}る always sounds like failing in your duty.",
-        "zhHant": "「{怠|おこた}る」是『疏忽、懈怠』應該做的事，例如練習、確認或注意：「{練習|れんしゅう}を{怠|おこた}る」「{注意|ちゅうい}を{怠|おこた}る」。電車誤點要用「{遅|おく}れる」。整天在家偷懶要用「{怠|なま}ける」（「{家|いえ}で{怠|なま}けていた」），這兩個動詞漢字相同，但是不同的詞。提議稍微休息一下要說「{少|すこ}し{仕事|しごと}を{休|やす}んで」，因為「{怠|おこた}る」總是帶有沒盡到責任的意思。"
+        "en": "{怠|おこた}る means \"to neglect\" something you ought to do, such as practice, checks or care: {練習|れんしゅう}を{怠|おこた}る, {注意|ちゅうい}を{怠|おこた}る. A train running late is {遅|おく}れる. Lazing around at home all day is {怠|なま}ける ({家|いえ}で{怠|なま}けていた); the two verbs share a kanji but are different words. And losing weight is {減|へ}る ({体重|たいじゅう}が{減|へ}る).",
+        "zhHant": "「{怠|おこた}る」是『疏忽、懈怠』應該做的事，例如練習、確認或注意：「{練習|れんしゅう}を{怠|おこた}る」「{注意|ちゅうい}を{怠|おこた}る」。電車誤點要用「{遅|おく}れる」。整天在家偷懶要用「{怠|なま}ける」（「{家|いえ}で{怠|なま}けていた」），這兩個動詞漢字相同，但是不同的詞。體重減輕要用「{減|へ}る」（「{体重|たいじゅう}が{減|へ}る」）。"
       }
     },
     {

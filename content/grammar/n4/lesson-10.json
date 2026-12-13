@@ -546,13 +546,7 @@
       }
     ],
     "order": [
-      {
-        "prefix": "{朝|あさ}ご{飯|はん}はパンとか",
-        "pieces": ["{果物|くだもの}", "とか", "{簡単|かんたん}な", "もの"],
-        "suffix": "が{多|おお}いです。",
-        "en": "For breakfast I usually have something simple, like bread or fruit.",
-        "zhHant": "早餐大多吃麵包、水果之類簡單的東西。"
-      }
+      { "prefix": "{休|やす}みの{日|ひ}は、{本|ほん}を{読|よ}むとか、", "pieces": ["{音楽|おんがく}を", "{聞|き}く", "とか", "して"], "suffix": "います。", "en": "On my days off I do things like reading books and listening to music.", "zhHant": "放假的時候，我會看看書、聽聽音樂之類的。" }
     ]
   }
 ]

@@ -1,6 +1,6 @@
 /** Batch 2 kinds: tracing (stroke matcher), building a kanji from its parts, memory pairs and the speed round. */
 import { describe, expect, it } from 'vitest'
-import type { Kanji, StrokeFile, VocabItem } from '../src/data/schema.ts'
+import type { Kanji, StrokeFile } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
 import { buildKanaSession } from '../src/lib/kanaDrill.ts'
 import { kanjiMeaning, kanjiReadings } from '../src/lib/kanjiDrill.ts'
@@ -21,7 +21,7 @@ import { isGame, typePrefs } from '../src/lib/practiceTypes.ts'
 import { positionIn } from '../src/lib/practiceGen.ts'
 import { meaningText, sharesMeaning } from '../src/lib/questions.ts'
 import { mulberry32 } from '../src/lib/rng.ts'
-import { kanjiShareMeaning, speedKanji, speedPool, speedVocab, SPEED_MIN_ITEMS } from '../src/lib/speedRound.ts'
+import { speedKanji, speedPool, speedVocab, SPEED_MIN_ITEMS } from '../src/lib/speedRound.ts'
 import { judgeStroke, lengthOf, MIN_DIRECTION_LENGTH, pathPoints, strokeShape, type Pt } from '../src/lib/strokes.ts'
 import { kanjiLessonsNeeded, sourceTypes, typesForMode } from '../src/lib/customQuiz.ts'
 import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
@@ -138,7 +138,7 @@ describe('kanji parts', () => {
 
   it('checks the picked tiles in any order', () => {
     const k = files.N5.kanji.find((x) => x.char === '休')!
-    const q = partsQuestion(k, parts, files.N5.kanji, mulberry32(1))!
+    const q = partsQuestion(k, parts, mulberry32(1))!
     expect(partsCorrect(q, [...q.answer].reverse())).toBe(true)
     expect(partsCorrect(q, q.answer.slice(0, 1))).toBe(false)
     const wrong = [0, 1, 2, 3, 4, 5].find((i) => !q.answer.includes(i))!
@@ -157,9 +157,8 @@ describe('fuzz: building every kanji of every lesson', () => {
       const { kanji } = files[l]
       let made = 0
       for (const lesson of lessonsOf(kanji)) {
-        const taught = kanji.filter((k) => k.lesson <= lesson)
         for (const k of kanji.filter((x) => x.lesson === lesson)) {
-          const q = partsQuestion(k, parts, taught, mulberry32(k.id.length * 31 + lesson))
+          const q = partsQuestion(k, parts, mulberry32(k.id.length * 31 + lesson))
           if (!q) continue
           made++
           const own = parts[k.char]
@@ -251,16 +250,11 @@ describe('fuzz: speed round', () => {
         const byId = new Map(pool.map((w) => [w.id, w]))
         for (const it of speedVocab(pool, mulberry32(lesson), 40)) {
           const w = byId.get(it.itemId)!
-          const own = JSON.stringify((it.options ?? [it.claim])[it.options ? it.answer : 0])
-          if (it.options) {
-            const other = pool.find((o) => JSON.stringify(speedVocabMeaning(o)) === JSON.stringify(it.options![1 - it.answer]))!
-            expect(other.id).not.toBe(w.id)
-            expect(sharesMeaning(w, other)).toBe(false)
-            expect(own).toBe(JSON.stringify(speedVocabMeaning(w)))
-          } else if (it.answer === 1) {
-            const other = pool.find((o) => JSON.stringify(speedVocabMeaning(o)) === JSON.stringify(it.claim))!
-            expect(sharesMeaning(w, other)).toBe(false)
-          } else expect(JSON.stringify(it.claim)).toBe(JSON.stringify(speedVocabMeaning(w)))
+          const right = it.options ? it.options[it.answer] : it.answer === 0 ? it.claim : undefined
+          const wrong = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
+          if (right) expect(right).toEqual(meaningText(w))
+          // A wrong meaning is always one the judges passed for this word.
+          if (wrong) expect(w.checked!.m.map((o) => o.meaning)).toContainEqual(wrong)
         }
       }
       for (const lesson of lessonsOf(kanji)) {
@@ -269,8 +263,8 @@ describe('fuzz: speed round', () => {
           const k = pool.find((x) => x.id === it.itemId)!
           const shown = it.options ? it.options[1 - it.answer] : it.answer === 1 ? it.claim : undefined
           if (!shown) continue
-          const other = pool.find((o) => o.id !== k.id && JSON.stringify(kanjiMeaningOf(o)) === JSON.stringify(shown))
-          expect(other && kanjiShareMeaning(k, other)).toBeFalsy()
+          expect(shown).not.toEqual(kanjiMeaning(k))
+          expect(k.checked!.m).toContainEqual(shown)
         }
       }
     })
@@ -284,9 +278,6 @@ describe('fuzz: speed round', () => {
   })
 })
 
-const speedVocabMeaning = (w: VocabItem) => meaningText(w)
-const kanjiMeaningOf = (k: Kanji) => kanjiMeaning(k)
-
 // ---------- sessions ----------
 
 describe('kanji practice', () => {
@@ -294,7 +285,7 @@ describe('kanji practice', () => {
   const lesson = kanji.filter((k) => k.lesson === lessonsOf(kanji)[1])
   const vocab = new Map(files.N5.vocab.map((v) => [v.id, v]))
   const build = (off: string[], seed: number) =>
-    buildKanjiPractice(lesson, kanji, vocab, { prefs: typePrefs(off, {}, true), strokes, parts, taught: kanji }, mulberry32(seed))
+    buildKanjiPractice(lesson, vocab, { prefs: typePrefs(off, {}, true), strokes, parts }, mulberry32(seed))
 
   it('adds tracing or building, and ends with memory pairs', () => {
     const kinds = new Set<string>()
@@ -322,7 +313,7 @@ describe('missed kanji', () => {
   it('may be re-tested by building or tracing', () => {
     const { kanji, strokes } = files.N5
     const k = kanji.find((x) => parts[x.char])!
-    const lookup = { vocab: new Map(), grammar: new Map(), vocabPool: () => [], other: () => undefined } as never
+    const lookup = { vocab: new Map(), grammar: new Map(), other: () => undefined } as never
     const kinds = new Set<string>()
     for (let s = 1; s <= 20; s++)
       buildMistakesPractice([k.id], lookup, { kanji: () => ({ kanji: k, taught: kanji }), parts, strokes }, mulberry32(s)).forEach((q) => kinds.add(q.kind))

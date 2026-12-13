@@ -1,0 +1,93 @@
+1 x de | 並 and 栄養 not food
+2 x abcd | 給仕 国産 喫茶店 有機 not food
+3 x acde | 蒸留 椀 グラス セット not food
+4 x bcde | 食卓 栄養 給仕 欠乏 not food
+5 x abd | 着色 名物 評判 not food
+6 x ab | デコレーション and 消化 not food
+7 x be | 冷凍 and レンジ not food
+8 x acd | レバー ベース 器 loose
+9 x abde | ガレージ 信号 終電 車輪 loose
+10 x abe | 茶の間 故郷 便り not relatives
+11 x b | わた loose
+12 x abcd | ドライクリーニング 指輪 革 汚れ loose
+13 x ac | 織物 and 袖 loose
+14 x abe | 化繊 裾 かかと loose
+15 x abd | 首飾り 身なり 揃い loose
+16 x d | ウール is a material
+17 x cw | 机 is not food, りんご is food
+18 x abd | 麻 糸 ポケット loose
+19 x abd | 真珠 裾 身なり loose
+20 x bcde | 無地 糸 裏返し バッジ loose
+21 x ac | 盛装 and 革 loose
+22 x be | 裏返し and 絹 loose
+23 x abcde | all loose for clothing
+24 x bcde | 無地 首飾り 布 ウール loose
+25 x abde | 畜産 毛皮 冬眠 餌 not animals
+26 x ad | 酪農 and 毛 not animals
+27 x abc | 桟橋 沈没 ラッシュアワー loose
+28 x abcde | all loose for transport
+29 x acd | インターチェンジ 迎え 下車 loose
+30 x acde | 運搬 終日 合流 信号 loose
+31 x acde | 運輸 定期券 ガソリン インターチェンジ loose
+32 x ace | 海運 定期券 接触 loose
+33 x abcd | 回送 運転手 直通 ガソリン loose
+34 x abcde | all loose for transport
+35 x e | 桟橋 loose
+36 x bcde | ドライバー 機関 ガレージ 精算 loose
+37 x bcde | ドライブイン 片道 回数券 信号 loose
+38 x c | 遅れ loose
+39 x bcd | 徐行 荷 回り道 loose
+40 x abce | 継ぎ目 乗り越し 交差 行き loose
+41 x abce | 転回 経由 貨物 教習 loose
+42 x bcde | ダイヤ オイル つり革 通勤 loose
+43 x abcde | all loose for transport
+44 x abde | 海流 河川 季節 観測 loose
+45 x abc | 成育 酪農 誕生 not animals
+46 x ce | 河川 and 傘 loose
+47 x acde | 排水 氾濫 中断 灰色 loose
+48 x b | 日陰 loose
+49 x abde | 大水 マイナス 河川 クーラー loose
+50 x cde | 灰色 海流 温帯 loose
+51 x acd | 雨具 盆地 日中 loose
+52 x be | 大水 and 勢力 loose
+53 x cde | おす 尾 淡水 not animals
+54 x abe | 檻 掌 酪農 not animals
+55 x abe | くちばし しっぽ 餌 loose
+56 x acd | 乳 巣 野生 loose
+57 x bcde | 畜産 乳 酪農 冬眠 loose
+58 x abc | 捕獲 絶滅 おす loose
+59 x bcd | 絶滅 毛 おす loose
+60 x a | 最中 loose
+61 x a | 隔週 loose
+62 x abe | アワー 間隔 定期 loose
+63 x a | 先 ambiguous
+64 x e | タイミング loose
+65 x abcd | 暗算 割合 過半数 延べ loose
+66 x abce | 数詞 グラム 正味 倍率 loose
+67 x abcde | all loose number words
+68 x dv | 電車 is not an animal, 魚 is an animal
+69 x acde | 分母 強 残高 得点 loose
+70 x abcde | all loose number words
+71 ok
+72 x abcde | all loose number words
+73 x acde | 月賦 残高 増減 対 loose
+74 x abe | 下取り 専用 つり革 loose
+75 x abcd | 目方 値 減少 容積 loose
+76 x ace | 逆立ち 骨折 虫歯 loose
+77 x acd | 刺繍 麻 ハンガー loose
+78 x bde | 桟橋 回数券 到着 loose
+79 x abde | 駆け足 事故 不通 パイロット loose
+80 x abce | すれ違い 真似 葬式 身の回り loose
+81 x ae | 手数 and 本場 loose
+82 x ade | 目盛り 分母 算数 loose
+83 x a | コントラスト loose
+84 x abcde | all loose number words
+85 x abcde | all loose number words
+86 x acd | ランプ 上り 最終 loose
+87 x ace | 捕鯨 獲物 誕生 not animals
+88 x acde | 杯 給仕 代用 バランス not food
+89 x bd | 起床 and 目下 loose
+90 x a | 子育て loose
+91 x ab | 手作り and 注文 loose
+92 x acde | 終電 下り 出発 車掌 loose
+93 x abc | 待ち時間 一度 途中 loose

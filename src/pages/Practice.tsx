@@ -85,16 +85,13 @@ function PracticeRun({
     if (kind === 'vocab') {
       const items = data.vocab.filter((v) => v.lesson === lesson)
       const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
-      return buildVocabPractice(items, data.vocab, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson) }, rng)
+      return buildVocabPractice(items, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson) }, rng)
     }
     if (kind === 'kanji') {
-      // Wrong parts come from kanji taught by this lesson (kanji lessons are taught in number order).
-      const taught = data.kanji.filter((k) => k.lesson <= lesson)
-      return buildKanjiPractice(data.kanji.filter((k) => k.lesson === lesson), data.kanji, words, { prefs, strokes, parts, taught }, rng)
+      return buildKanjiPractice(data.kanji.filter((k) => k.lesson === lesson), words, { prefs, strokes, parts }, rng)
     }
     return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
-      data.grammar,
       { prefs, ctx: lessonCtx(data, 'grammar', lesson) },
       rng,
     )

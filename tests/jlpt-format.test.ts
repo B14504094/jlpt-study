@@ -67,19 +67,19 @@ describe('題型範圍: only JLPT types or all', () => {
       const lessons = (xs: readonly { lesson: number }[]) => [...new Set(xs.map((x) => x.lesson))].filter((_, i) => i % 4 === 0)
       for (const lesson of lessons(d.vocab))
         for (let seed = 1; seed <= 3; seed++) {
-          const qs = buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { prefs: jlptPrefs, ctx: lessonCtx(d, 'vocab', lesson, easier) }, mulberry32(seed))
+          const qs = buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { prefs: jlptPrefs, ctx: lessonCtx(d, 'vocab', lesson, easier) }, mulberry32(seed))
           for (const q of qs) expect(isJlptPractice(practiceType(q)), `${l} vocab ${lesson}: ${practiceType(q)}`).toBe(true)
           expect(new Set(qs.map((q) => q.qid)).size).toBe(qs.length)
           asked += qs.length
         }
       for (const lesson of lessons(d.grammar)) {
-        const qs = buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), d.grammar, { prefs: jlptPrefs, ctx: lessonCtx(d, 'grammar', lesson, easier) }, mulberry32(lesson))
+        const qs = buildGrammarPractice(d.grammar.filter((p) => p.lesson === lesson), { prefs: jlptPrefs, ctx: lessonCtx(d, 'grammar', lesson, easier) }, mulberry32(lesson))
         for (const q of qs) expect(isJlptPractice(practiceType(q)), `${l} grammar ${lesson}: ${practiceType(q)}`).toBe(true)
         expect(qs.length, `${l} grammar ${lesson}`).toBeGreaterThan(0)
       }
       for (const lesson of lessons(d.kanji)) {
         const lessonKanji = d.kanji.filter((k: Kanji) => k.lesson === lesson)
-        const qs = buildKanjiPractice(lessonKanji, d.kanji, words, { prefs: jlptPrefs, taught: d.kanji.filter((k: Kanji) => k.lesson <= lesson) }, mulberry32(lesson))
+        const qs = buildKanjiPractice(lessonKanji, words, { prefs: jlptPrefs }, mulberry32(lesson))
         for (const q of qs) expect(['kanjiReading', 'kanjiWriting'], `${l} kanji ${lesson}`).toContain(practiceType(q))
       }
       expect(asked).toBeGreaterThan(0)
@@ -90,7 +90,7 @@ describe('題型範圍: only JLPT types or all', () => {
     const lesson = d.vocab[d.vocab.length - 1].lesson
     const kinds = new Set<string>()
     for (let seed = 1; seed <= 5; seed++)
-      for (const q of buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), d.vocab, { prefs: typePrefs([], {}, true, 'all'), ctx: lessonCtx(d, 'vocab', lesson) }, mulberry32(seed)))
+      for (const q of buildVocabPractice(d.vocab.filter((v) => v.lesson === lesson), { prefs: typePrefs([], {}, true, 'all'), ctx: lessonCtx(d, 'vocab', lesson) }, mulberry32(seed)))
         kinds.add(practiceType(q))
     expect([...kinds].some((k) => !isJlptPractice(k as never))).toBe(true)
   })

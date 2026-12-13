@@ -5,6 +5,8 @@ import { levelInfo, loadKanjiUpTo, parseLevelParam, useLevelData, type LevelData
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
+import { chosenText, reportable } from '../lib/reports.ts'
+import { ReportButton } from '../components/report.tsx'
 import { isKnownItem } from '../lib/questions.ts'
 import { DEFAULT_COUNTS, PASS_MARK, buildCheckpoint, hasConjSection, scoreCheckpoint, type CheckpointResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
@@ -116,6 +118,7 @@ export function AnswerReview({ questions, answers }: { questions: readonly TestQ
                 <Loc text={q.translation} block className="mt-2 text-sm text-slate-600 dark:text-slate-300" />
               )}
               {(q.kind === 'mc' || q.kind === 'type') && q.explain && <Loc text={q.explain} block className="mt-2 text-sm leading-relaxed" />}
+              <ReportButton question={reportable(q)} chosen={chosenText(q, a)} />
             </div>
           )
         })}

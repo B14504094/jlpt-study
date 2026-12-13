@@ -120,8 +120,9 @@ test('the quiz builder loads a lesson’s level, not the easier levels or their 
   await expect(page.getByTestId('quiz-scope')).toBeVisible()
   await page.waitForLoadState('networkidle')
   for (const [level, key, cap] of [
-    ['N1', 'vocab:N1:1', 4_300_000],
-    ['N3', 'conj:N3:te', 3_000_000],
+    // A whole level of words carries its judged options: 6.1 MB of N1 script, 2.2 MB as sent (it was 4.0 MB).
+    ['N1', 'vocab:N1:1', 6_500_000],
+    ['N3', 'conj:N3:te', 4_300_000],
   ] as const) {
     const measure = scriptSizes(page)
     await page.getByRole('radio', { name: level, exact: true }).click()

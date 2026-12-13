@@ -27,6 +27,12 @@ export const HomeIcon = (p: P) => (
     <path d="M5 9.5V21h14V9.5" />
   </Svg>
 )
+export const FlagIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M5 21V4" />
+    <path d="M5 4h12l-2.5 4.5L17 13H5" />
+  </Svg>
+)
 export const ReviewIcon = (p: P) => (
   <Svg {...p}>
     <path d="M3 12a9 9 0 0 1 15.5-6.2L21 8" />

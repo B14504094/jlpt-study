@@ -504,7 +504,7 @@
         "kind": "form",
         "ja": "「あれは何ですか。」「（　）は学校です。」",
         "furigana": "「あれは{何|なん}ですか。」「（　）は{学校|がっこう}です。」",
-        "options": ["これ", "それ", "あれ", "どれ"],
+        "options": ["だれ", "いつ", "あれ", "どれ"],
         "answer": 2,
         "en": "\"What is that over there?\" \"That is a school.\"",
         "zhHant": "『那是什麼？』『那是學校。』"
@@ -513,7 +513,7 @@
         "kind": "form",
         "ja": "「あなたの本は（　）ですか。」「あれです。」",
         "furigana": "「あなたの{本|ほん}は（　）ですか。」「あれです。」",
-        "options": ["だれ", "いつ", "いくら", "どれ"],
+        "options": ["だれ", "いつ", "どの", "どれ"],
         "answer": 3,
         "en": "\"Which one is your book?\" \"It is that one over there.\"",
         "zhHant": "『你的書是哪一本？』『是那一本。』"

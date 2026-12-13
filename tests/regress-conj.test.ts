@@ -126,16 +126,16 @@ describe('C-017 湿気る is left out of the conjugation drill', () => {
   })
 })
 
-describe('C-018 meaning hint and no other-group options for kana-only verbs', () => {
+describe('C-018 meaning hint, and no question on the group, for kana-only verbs', () => {
   const rng = () => mulberry32(7)
   for (const id of ['n5-v-0070', 'n1-v-1209', 'n1-v-2060']) {
-    it(`${id}: hint on MC and group questions`, () => {
+    it(`${id}: hint on the choices, group not asked`, () => {
       const { v, c } = cj(id)
-      const g = conjGroupQuestion(v, c)
-      expect(g?.hint?.en).toBe(v.meanings.en.join('; '))
-      expect(g?.hint?.zhHant).toBe(v.meanings.zhHant.join('；'))
+      // いる is 居る and 要る: in kana its group can be argued about, so it is not asked at all.
+      expect(conjGroupQuestion(v, c)).toBeUndefined()
       const q = conjMcQuestion(v, c, 'masu', rng())
       expect(q?.hint?.en).toBe(v.meanings.en.join('; '))
+      expect(q?.hint?.zhHant).toBe(v.meanings.zhHant.join('；'))
     })
   }
   it('いる (Group 2) is not offered 〜ります / いらない / いって as wrong options', () => {

@@ -29,6 +29,7 @@ export function passageQuestions(p: ReadingPassage, rng: Rng, shuffleOptions = t
     return {
       kind: 'mc',
       qid: `${p.id}-${i}`,
+      key: `read:${p.id}:${i}`,
       variant: 'reading',
       section: 'reading',
       itemIds: [p.id],
@@ -49,6 +50,7 @@ export function clozeQuestions(c: Cloze, rng: Rng, shuffleOptions = true): McQue
     return {
       kind: 'mc',
       qid: `${c.id}-${i + 1}`,
+      key: `cloze:${c.id}:${i}`,
       variant: 'cloze',
       itemIds: [c.id],
       prompt: ja(clozeMark(i + 1)),
@@ -75,6 +77,7 @@ export function listeningQuestion(it: ListeningItem): McQuestion {
   return {
     kind: 'mc',
     qid: it.id,
+    key: `listen:${it.id}`,
     variant: 'listening',
     itemIds: [it.id],
     options: it.options.map((x) => ja(x)),

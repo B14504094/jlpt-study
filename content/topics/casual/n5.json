@@ -179,16 +179,16 @@
         {
           "id": "n5-q-casual-06",
           "ask": {
-            "en": "A friend asks {宿題|しゅくだい}、もう{終|お}わった？ You have not finished. Complete your answer.",
-            "zhHant": "朋友問：「{宿題|しゅくだい}、もう{終|お}わった？」你還沒做完。請完成你的回答。"
+            "en": "A friend asks {宿題|しゅくだい}、もう{終|お}わった？ You have finished. Complete your answer.",
+            "zhHant": "朋友問：「{宿題|しゅくだい}、もう{終|お}わった？」你已經做完了。請完成你的回答。"
           },
-          "ja": "（　）、まだ。",
-          "options": ["ううん", "うん", "はい"],
-          "answer": 0,
-          "translation": { "en": "No, not yet.", "zhHant": "還沒。" },
+          "ja": "（　）、もう{終|お}わったよ。",
+          "options": ["ううん", "うん", "いいえ"],
+          "answer": 1,
+          "translation": { "en": "Yeah, I've finished it.", "zhHant": "嗯，已經做完了。" },
           "explain": {
-            "en": "ううん is the casual \"no\". うん means \"yes\", which does not fit with まだ, and はい is too formal for a friend.",
-            "zhHant": "「ううん」是口語的『不』。「うん」是『是』，和「まだ」接不起來；「はい」對朋友來說太正式了。"
+            "en": "うん is the casual \"yes\". ううん and いいえ both mean \"no\", which does not fit with もう{終|お}わったよ.",
+            "zhHant": "「うん」是口語的『是』。「ううん」和「いいえ」都是『不』，和「もう{終|お}わったよ」互相矛盾。"
           }
         },
         {

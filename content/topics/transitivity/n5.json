@@ -115,7 +115,7 @@
         {
           "id": "n5-q-transitivity-03",
           "ja": "{暑|あつ}いですから、ドアを（　）。",
-          "options": ["{開|あ}けましょう", "{開|あ}きましょう", "{閉|し}まりましょう", "{始|はじ}まりましょう"],
+          "options": ["あけましょう", "あきましょう", "しまりましょう", "はじまりましょう"],
           "answer": 0,
           "translation": { "en": "It's hot, so let's open the door.", "zhHant": "很熱，我們把門打開吧。" },
           "explain": {

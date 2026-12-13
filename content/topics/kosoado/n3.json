@@ -69,13 +69,13 @@
           "ask": { "en": "Last month you and a friend went to a café together. Today, at school, you suggest going again. Which is natural?", "zhHant": "上個月你和朋友一起去了一家咖啡廳。今天在學校，你提議再去一次。哪一句自然？" },
           "options": [
             "あのカフェ、また{行|い}かない？",
-            "そのカフェ、また{行|い}かない？",
+            "どのカフェ、また{行|い}かない？",
             "このカフェ、また{行|い}かない？"
           ],
           "answer": 0,
           "explain": {
-            "en": "You both know the café from your own visit, so あの. その would mean a café the friend has just mentioned, and この would mean a café you are in or looking at right now.",
-            "zhHant": "那家咖啡廳是兩人一起去過、都知道的，所以用「あの」。「その」是對方剛才提到的咖啡廳，「この」是現在所在或眼前看到的咖啡廳。"
+            "en": "You both know the café from your own visit, so あの. どの asks \"which\", and この would mean a café you are in or looking at right now.",
+            "zhHant": "那家咖啡廳是兩人一起去過、都知道的，所以用「あの」。「どの」是在問『哪一家』，「この」是現在所在或眼前看到的咖啡廳。"
           }
         },
         {
@@ -333,12 +333,12 @@
         {
           "id": "n3-q-kosoado-11",
           "ja": "{朝|あさ}ご{飯|はん}を{食|た}べると、{頭|あたま}がよく{働|はたら}く。{体|からだ}も{元気|げんき}になる。{気分|きぶん}も{良|よ}くなる。（　）、{朝|あさ}ご{飯|はん}には{良|よ}いことがたくさんある。",
-          "options": ["このように", "こうして", "それなら", "そういえば"],
+          "options": ["このように", "それとも", "それなら", "そういえば"],
           "answer": 0,
           "translation": { "en": "Eating breakfast makes your brain work well. It gives your body energy. It puts you in a good mood. In this way, breakfast has many benefits.", "zhHant": "吃早餐能讓頭腦靈活，身體也會有精神，心情也會變好。像這樣，早餐有很多好處。" },
           "explain": {
-            "en": "The last sentence sums up the three points before it, which is what このように introduces. こうして needs the steps of a story or process leading to a result, and それなら and そういえば belong to conversation, as replies to what someone has just said.",
-            "zhHant": "最後一句總結了前面的三點，這正是「このように」的用法。「こうして」需要一連串的經過來帶出結果；「それなら」和「そういえば」是會話用語，用來回應對方剛說的話。"
+            "en": "The last sentence sums up the three points before it, which is what このように introduces. それとも offers a choice (\"or\"), and それなら and そういえば belong to conversation, as replies to what someone has just said.",
+            "zhHant": "最後一句總結了前面的三點，這正是「このように」的用法。「それとも」是『還是』，表示選擇；「それなら」和「そういえば」是會話用語，用來回應對方剛說的話。"
           }
         },
         {

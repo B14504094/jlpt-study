@@ -30,8 +30,8 @@ import {
   type VocabItem,
 } from '../src/data/schema.ts'
 import { kanaCount } from '../src/lib/kanaChart.ts'
+import type { CheckedFile, CheckedVocab } from '../src/lib/checked.ts'
 import { LISTENING_FORMAT, PASSAGE_FORMAT, mockSupply } from '../src/lib/mock.ts'
-import { mulberry32 } from '../src/lib/rng.ts'
 
 const markdown = process.argv.includes('--md')
 const optional = <T>(file: string): T | undefined => (existsSync(file) ? readJson<T>(file) : undefined)
@@ -51,10 +51,12 @@ const data = new Map(
   LEVELS.map((level) => {
     const lv = lower(level as Level)
     const grammar = optional<GrammarFile>(join(DATA, 'grammar', `${lv}.json`))
+    // A mock exam can only use words with judged options, so the words are counted with their option sets.
+    const sets = optional<CheckedFile>(join(DATA, 'checked', `${lv}.json`))?.vocab ?? {}
     return [
       level as Level,
       {
-        vocab: optional<VocabItem[]>(join(DATA, 'vocab', `${lv}.json`)) ?? [],
+        vocab: (optional<VocabItem[]>(join(DATA, 'vocab', `${lv}.json`)) ?? []).map((v): VocabItem => (sets[v.id] ? { ...v, checked: sets[v.id] as unknown as CheckedVocab } : v)),
         grammar,
         checkpoint: optional<CheckpointData>(join(DATA, 'checkpoint', `${lv}.json`)) ?? null,
         kanji: optional<KanjiFile>(join(DATA, 'kanji', `${lv}.json`)),
@@ -129,7 +131,7 @@ const rows: Row[] = [
     const blueprint = guide?.levels.find((l) => l.level === level)?.mock
     if (!blueprint) return { text: '0', ok: false }
     const d = data.get(level)!
-    const supply = mockSupply({ level, vocab: d.vocab, grammar: d.grammar?.points ?? [], checkpoint: d.checkpoint, reading: d.reading, listening: d.listening }, mulberry32(1))
+    const supply = mockSupply({ level, vocab: d.vocab, grammar: d.grammar?.points ?? [], checkpoint: d.checkpoint, reading: d.reading, listening: d.listening })
     const types = ITEM_TYPES.filter((t) => (blueprint[t] ?? 0) > 0)
     const short = types.filter((t) => supply[t] < blueprint[t]!)
     const units = (t: ItemType) => (PASSAGE_FORMAT[t] ? 'passages' : LISTENING_FORMAT[t] ? 'items' : 'questions')

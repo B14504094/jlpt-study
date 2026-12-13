@@ -1,0 +1,184 @@
+1 x a | きり loose
+2 x ade | 度 至急 最終 loose
+3 x de | 期間 and 長期 loose
+4 x a | 長期 loose
+5 x a | 途端 loose
+6 x ad | 半ば and 延期 loose
+7 x bce | 休暇 カレンダー きり loose
+8 x bce | 梅雨 残り 余裕 loose
+9 x ce | 以来 and スケジュール loose
+10 x d | 最中 loose
+11 x ab | のち and 開始 loose
+12 x abcd | 変更 途端 普段 期限 loose
+13 x acd | 間 時代 後 loose
+14 x abd | 末 後 最中 loose
+15 x e | 組 loose
+16 x ace | 額 合計 九日 loose
+17 x ab | 級 and グラム loose
+18 x abce | 位 収入 番号 以上 loose
+19 x abe | 合計 一度 収入 loose
+20 x abe | 差 合計 金額 loose
+21 x acd | 対 半 以下 loose
+22 x ade | 大半 額 級 loose
+23 x abce | 大部分 キログラム 倍 番号 loose
+24 x ade | マイナス 年間 半分 loose
+25 ok
+26 x ade | 勘定 食欲 喫茶店 not food
+27 x acde | 金額 点 以内 九日 loose
+28 x ac | ドライブ and 衝突 loose
+29 x be | 時刻 and 運転手 loose
+30 x abd | 便り うち 離婚 loose
+31 x ad | 愛情 and 便り not relatives
+32 x ac | 苦労 and 離婚 not relatives
+33 x abe | 表情 虫歯 骨折 not body parts
+34 x abcde | 化粧 模様 木綿 アクセサリー 袖 loose
+35 x ae | 真似 and 結婚 not relatives
+36 x abc | スタイル 布 ボタン loose
+37 x ae | 多少 and 九日 loose
+38 x ace | 次々 期限 昼休み loose
+39 x abcd | 違反 通過 料金 運転 loose
+40 x ace | 機関 駐車 行き loose
+41 x abde | 規制 遅れ 切符 衝突 loose
+42 x acx | 減少 キロメートル loose, 少々 is a quantity
+43 x acd | 増加 半分 組 loose
+44 x a | 損害 is not weather
+45 x a | 被害 is not weather
+46 x ad | 評判 and 冷蔵庫 not food
+47 x abde | 保護 膝 絶滅 羽 not animals
+48 x bc | 次々 and 休み loose
+49 x a | 墓 is not a relative
+50 x acd | 手段 通学 帰り loose
+51 x ad | 一種 and 保護 loose
+52 x ae | 始まり and 夏休み loose
+53 x c | 相続 is not a relative
+54 x ae | 婚約 and 真似 not relatives
+55 ok
+56 x abde | 相続 便り 墓 ミルク not relatives
+57 x ac | 反抗 and 便り not relatives
+58 x cd | 表情 and 息 not body parts
+59 x bd | 力 and 呼吸 not body parts
+60 ok
+61 x cde | 体温 声 脂肪 loose
+62 x e | 息 is not a body part
+63 x a | 裸 is not a body part
+64 x b | 声 is not a body part
+65 x a | 視覚 is a sense
+66 x a | 脂肪 loose
+67 x bde | 感覚 虫歯 裸 loose
+68 x be | 表情 and 裸 loose
+69 x ab | 近視 and 体重 loose
+70 x a | 生理 loose
+71 x bde | フォーク グラス 香り not food
+72 x bd | コップ and 分 not food
+73 x be | 鍋 and 食欲 not food
+74 ok
+75 x abd | 殻 味 分 loose
+76 x a | 切れ loose
+77 x d | 切れ loose
+78 x e | 皿 is tableware
+79 x cd | 注文 and 箸 not food
+80 x acd | 素 食堂 喫茶店 not food
+81 x ae | 椀 and 保存 not food
+82 x acd | 碗 生 冷蔵庫 not food
+83 x ac | 膳 and ナイフ not food
+84 x abcd | 並 食堂 保存 膜 not food
+85 x abde | 膜 スプーン 椀 量 not food
+86 x ace | 有機 椀 セット not food
+87 x ac | 食卓 and 素 not food
+88 x abd | わた アクセサリー 布 loose
+89 x ad | 羽根 and 一種 loose
+90 x bd | 革 and 指輪 loose
+91 x abce | 帯 柄 ポケット 革 loose
+92 x a | 生地 loose
+93 x ac | 綿 and 指輪 loose
+94 x e | アクセサリー loose
+95 x cde | ベルト わた アクセサリー loose
+96 x cd | スタイル and ベルト loose
+97 x abcd | 婦人 生地 宝石 格好 loose
+98 x ade | 宝石 バッグ 袖 loose
+99 x ade | 航空 パイロット ダイヤ loose
+100 x ac | 航海 and 混雑 loose
+101 x abcd | 飛行 到着 迎え 運転 loose
+102 x bde | 機関 通学 衝突 loose
+103 x bde | 到着 発車 航空 loose
+104 x abce | 下り 衝突 精算 不通 loose
+105 x bce | 通勤 移動 定期 loose
+106 x ab | 不通 and 駐車 loose
+107 x abde | 精算 帰り ブレーキ パイロット loose
+108 x acde | 操縦 帰り 乗客 出発 loose
+109 x a | 収穫 is not a food
+110 x a | 熱帯 loose
+111 x c | 熱帯 loose
+112 x e | 全国 is not weather
+113 x a | 巣 is not an animal
+114 x bde | 誕生 巣 餌 not animals
+115 x abd | 尾 翼 羽根 not animals
+116 x ae | 翼 and ペット loose
+117 x e | 羽 is not an animal
+118 ok
+119 x ace | 盛り 延期 都合 loose
+120 x bd | 予定 and 半 loose
+121 x be | 至急 and 始まり loose
+122 x b | 次々 loose
+123 x bde | 遅れ 普段 後 loose
+124 ok
+125 x ab | 計 and キログラム loose
+126 x abcde | all loose number words
+127 x ab | 角 and 増加 loose
+128 x ace | トン 増加 対 loose
+129 x ade | 分 九日 程度 loose
+130 x abce | 対 一度 大半 増加 loose
+131 ok
+132 x abcde | all loose number words
+133 x abde | 硬貨 量 トン 級 loose
+134 x cde | 途中 帰り 料金 loose
+135 x ae | 節 and 遅れ loose
+136 x abe | 小 皮 お皿 not food
+137 x a | 上 is not clothing
+138 x cd | 身 and 視覚 not body parts
+139 x ad | 計器 and 混雑 loose
+140 x a | 知能 is not an animal
+141 x c | 相続 is not a relative
+142 x ad | 姿勢 and 傷 not body parts
+143 x abde | 消化 冷蔵庫 碗 香り not food
+144 x abcd | マスク 宝石 糸 アクセサリー loose
+145 ok
+146 x abcd | 加熱 箸 素 お皿 not food
+147 x abcd | カロリー ナイフ 追加 粉 not food
+148 x abde | 好き嫌い 碗 バランス 喫茶店 not food
+149 x ac | 追加 and 膳 not food
+150 x ab | 包丁 and 勘定 not food
+151 x abce | メニュー 加熱 注文 消化 not food
+152 x cd | 材料 and グラス not food
+153 x ac | 冷凍 and 好き嫌い not food
+154 x abd | 食器 茶碗 椀 not food
+155 x acd | 着替え 柄 バッグ loose
+156 x ad | 点数 and キロメートル loose
+157 x ace | 幼稚園 家庭 うち loose
+158 x acd | 延長 一時 以来 loose
+159 x abde | 締め切り 終わり 途中 休暇 loose
+160 x abe | 短期 オーバー 期間 loose
+161 x abcde | all loose number words
+162 x be | 同時 and 時計 loose
+163 x acd | 片道 間隔 精算 loose
+164 x abd | 日程 夏休み 始まり loose
+165 x ae | 往復 and 航海 loose
+166 x ab | 改札 and 往復 loose
+167 x c | 便 loose
+168 x abe | 終点 操縦 移動 loose
+169 x be | 定期 and 乗客 loose
+170 x abcd | 乗り換え 料金 運転 すり loose
+171 x abce | 方面 免許 混雑 改札 loose
+172 x abce | 満員 座席 終点 事故 loose
+173 x acd | 各地 のち 熱帯 loose
+174 x abc | 関東 傘 全国 loose
+175 x b | 被害 is not weather
+176 x ace | 以降 短期 時々 loose
+177 x bde | 長期 途中 終わり loose
+178 x e | 節 loose
+179 x cw | 机 is not food, りんご is food
+180 x b | 休暇 loose
+181 x abe | 終了 途端 期間 loose
+182 x e | 終了 loose
+183 x de | 末 and 以降 loose
+184 x abe | スタート 連続 長期 loose

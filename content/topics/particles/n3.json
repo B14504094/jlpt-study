@@ -248,12 +248,12 @@
         {
           "id": "n3-q-particles-08",
           "ja": "{雨|あめ}の{日|ひ}に{出|で}かける（　）、いやだよ。",
-          "options": ["なんて", "なんか", "しか", "ほど"],
+          "options": ["なんて", "さえ", "しか", "ほど"],
           "answer": 0,
           "translation": { "en": "Going out on a rainy day? I don't want to.", "zhHant": "下雨天出門，好討厭喔。" },
           "explain": {
-            "en": "The blank follows a whole clause in the plain form ({出|で}かける), and only なんて can follow a clause like this. なんか goes after a noun ({雨|あめ}なんか), しか needs a negative verb, and ほど would need a main clause that shows a degree.",
-            "zhHant": "空格前面是普通形的整個子句（「{出|で}かける」），只有「なんて」能接在這種子句後面。「なんか」要接名詞（「{雨|あめ}なんか」），「しか」後面要接否定，「ほど」則需要表示程度的主要子句。"
+            "en": "The blank follows a whole clause in the plain form ({出|で}かける), and only なんて can follow a clause like this. さえ cannot follow a plain-form verb, しか needs a negative verb, and ほど would need a main clause that shows a degree.",
+            "zhHant": "空格前面是普通形的整個子句（「{出|で}かける」），只有「なんて」能接在這種子句後面。「さえ」不能直接接在動詞普通形後面，「しか」後面要接否定，「ほど」則需要表示程度的主要子句。"
           }
         }
       ]
