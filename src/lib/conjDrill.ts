@@ -193,6 +193,18 @@ function withEnding(base: Written, form: ConjForm, group: ConjGroup, ending: str
   return r ? { word: base.word + r.word.slice(1), reading: base.reading + r.reading.slice(1) } : undefined
 }
 
+/**
+ * A "mistake" that people do say or write, so a learner could defend it: never offered as a wrong choice.
+ * 食べらせる and 食べらされる, くれろ, なさります and なされ, 問って, and きれい without だ.
+ */
+function isSaid(c: Conjugable, form: ConjForm, w: Written): boolean {
+  if (c.group === 2 && (form === 'causative' || form === 'causativePassive')) return /ら(せる|される)$/.test(w.reading)
+  if (c.group === 2 && form === 'imperative') return c.reading.endsWith('くれる') && w.reading.endsWith('くれろ')
+  if (c.group === 1 && /(いらっしゃ|なさ|くださ|おっしゃ|ござ)る$/.test(c.reading)) return (form === 'masu' && w.reading.endsWith('ります')) || (form === 'imperative' && w.reading.endsWith('れ'))
+  if (c.group === 1 && /[問請]う$/.test(c.word)) return /っ(て|た|たら)$/.test(w.reading)
+  return (c.group === 'na' || c.group === 'noun') && form === 'present' && w.word === c.word
+}
+
 /** Mistakes learners actually make: the wrong group's rule, the wrong sound change, a doubled ending. */
 export function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): Written[] {
   const out: (Written | null | undefined)[] = []
@@ -251,7 +263,7 @@ export function wrongForms(c: Conjugable, form: ConjForm, answer: Conjugated): W
     out.push(conjugate(`${c.word}な`, `${c.reading}な`, 'na', form))
     if (form === 'negative' || form === 'pastNegative') out.push(withEnding(c, form, 'i', 'い'))
   }
-  return out.filter((w): w is Written => !!w)
+  return out.filter((w): w is Written => !!w && !isSaid(c, form, w))
 }
 
 /** 来る is written the same in every form, so its choices are shown in kana. */
