@@ -21,3 +21,4 @@
 - 2026-12-13 17:15: trial apply of all finished sets: ledger check 0 problems (npx tsx .judge/fp.ts); unit tests left failing need kanji (B) and derived data only. Judge A derived 1-13 running, B kanji running; then B derived, C third1.
 - 2026-12-13 18:00: A derived done (59 of 406 rewrites, ~90 of 570 typed, 31 of 1,355 spot flagged: real generator faults like まします, きられます; they are dropped by apply). B derived 1-13 and B kanji 1-31 running. Next: C third1 1-28 (3 agents of ~10).
 - 2026-12-13 18:20: B's kanji 009-031 were superficial (4 flags against A's 32): removed, to be judged again by a fresh B with the instruction to compare each option with every sense of the kanji. C third1 1-10 running.
+- 2026-12-13 19:10: kanji A+B done, derived A+B done. typed2 (216 typed blanks with every accepted answer listed, 2 batches) to judge by A and B. third1: C 1-10 and 11-19 running, 20-28 to do. Final apply order ends: ... kanji parts forms forms2 derived typed2.

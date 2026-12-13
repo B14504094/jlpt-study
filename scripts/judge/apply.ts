@@ -12,7 +12,7 @@ import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
-import { authored, byId, controlRows, files, type Row } from './sets.ts'
+import { authored, byId, controlRows, derived, files, type Row } from './sets.ts'
 import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
@@ -52,6 +52,10 @@ const taughtSets = new Map<string, Set<string>>()
 const vocabOf = (l: Level, id: string): Partial<StoredVocab> => ((checked.get(l)!.vocab as Record<string, Partial<StoredVocab>>)[id] ??= {})
 const kanjiOf = (l: Level, id: string): Partial<StoredKanji> => ((checked.get(l)!.kanji as Record<string, Partial<StoredKanji>>)[id] ??= {})
 const grammarOf = (l: Level, id: string): Partial<StoredGrammar> => ((checked.get(l)!.grammar as Record<string, Partial<StoredGrammar>>)[id] ??= {})
+
+/** The base word each typed blank shows today: one judged with another (かかる for 書かれました) does not count. */
+let bases: Map<string, string> | undefined
+const baseNow = () => (bases ??= new Map(derived().filter((r) => r.type === 'typed' && r.key.startsWith('typed')).map((r) => [r.key, (r.data as { base: string }).base])))
 
 function applyRow(r: Row, A: Verdict, B: Verdict) {
   const flagged = new Set([...lettersOf(A.flags), ...lettersOf(B.flags)])
@@ -188,17 +192,23 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     }
     case 'cz':
     case 'typed': {
-      // Other answers count when both judges give them; one judge's alone leaves the question open to argument.
-      const extra = [...new Set([...A.flags, ...B.flags])]
-      const shared = extra.filter((x) => A.flags.includes(x) && B.flags.includes(x))
+      // Other answers count when both judges give them; one judge's alone leaves the question open to argument, so it
+      // is read again (`typed2`) with every answer listed. There each judge may strike one out (NO:…) or add one.
       const [box, name] = type === 'cz' ? [vocabOf(level, id), 'cz' as const] : [(grammarOf(level, id).typed ??= {}), at]
-      if (ans || shared.length !== extra.length) {
+      const data = r.data as { base: string; s: string; en: string; zhHant: string; accept?: string[] }
+      const flags = [...new Set([...A.flags, ...B.flags])]
+      const no = new Set(flags.filter((f) => f.startsWith('NO:')).map((f) => f.slice(3)))
+      const extra = [...new Set([...(data.accept ?? []), ...flags.filter((f) => !f.startsWith('NO:'))])].filter((x) => !no.has(x))
+      const shared = data.accept ? extra : extra.filter((x) => A.flags.includes(x) && B.flags.includes(x))
+      const stale = type === 'typed' && baseNow().get(r.key) !== data.base
+      // More than this many right answers is an open question.
+      if (ans || stale || shared.length !== extra.length || shared.length > 6) {
         delete (box as Record<string, unknown>)[name]
         return fail()
       }
       const accept = shared.length ? { accept: shared } : {}
-      if (type === 'typed') grammarOf(level, id).typed![at] = { base: (r.data as { base: string }).base, ...accept }
-      else vocabOf(level, id).cz = { ...(r.data as { s: string; en: string; zhHant: string }), ...accept }
+      if (type === 'typed') grammarOf(level, id).typed![at] = { base: data.base, ...accept }
+      else vocabOf(level, id).cz = { s: data.s, en: data.en, zhHant: data.zhHant, ...accept }
       passed.set(r.key, { ...r, w: shared })
       return
     }

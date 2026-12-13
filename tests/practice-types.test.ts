@@ -1,12 +1,13 @@
 /** The mixed practice question types: answer checks, the ambiguity guards, mixing, weights and switches. */
 import { describe, expect, it } from 'vitest'
-import type { GrammarFill, GrammarPoint } from '../src/data/schema.ts'
+import { LEVELS, type GrammarFill, type GrammarPoint } from '../src/data/schema.ts'
 import { buildExport, parseExport } from '../src/lib/backup.ts'
 import { drillable } from '../src/lib/conjDrill.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { closeMeaning } from '../src/lib/meaning.ts'
 import {
   acceptedOrders,
+  baseOfChoices,
   buildQuestion,
   checkDigits,
   checkHeard,
@@ -133,6 +134,26 @@ describe('typed cloze', () => {
     const q = typedClozeWith(N5.grammar[0], g, '{読|よ}む')!
     expect(q.pattern).toBe(N5.grammar[0].pattern)
     expect(q.reading).toBe('よみます')
+  })
+
+  it('shows the word the answer is a form of, not one that begins alike (regression: かかる for 書かせました)', () => {
+    const every = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    const base = (answer: string, others: string[]) => {
+      const b = baseOfChoices(fill('（　）。', [answer, ...others], 0, 'form'), every)
+      return b && stripFurigana(b)
+    }
+    expect(base('{書|か}かせました', ['{書|か}きました'])).toBe('書く')
+    expect(base('{会|あ}って', ['{会|あ}った'])).toBe('会う')
+    expect(base('{飲|の}んで', ['{飲|の}んだ'])).toBe('飲む')
+    expect(base('{戻|もど}す', ['{戻|もど}し'])).toBe('戻す')
+    expect(base('{起|お}こり{得|う}る', ['{起|お}こして'])).toBe('起こる')
+    expect(base('{思|おも}いつつ', ['{思|おも}って'])).toBe('思う')
+    // しまう is not a word of its own in the list: no question, rather than する.
+    expect(base('しまった', ['した'])).toBeUndefined()
+    expect(base('しかねます', ['します'])).toBe('する')
+    expect(base('{払|はら}わ', ['{払|はら}い'])).toBe('払う')
+    // Not a form of any word.
+    expect(base('どこから', ['どこまで'])).toBeUndefined()
   })
 })
 
