@@ -2254,5 +2254,501 @@
   "line": "最近、髪の毛がよく【抜ける】ので心配です。 ✔ ぬける ✘ a) もける  b) でける  c) ぬうける  d) しける  e) すける ‖ ✘ p) 脱ける  q) 濡ける  r) 塗ける",
   "a": "p | 脱ける is an accepted writing of ぬける",
   "b": "p | 脱ける is used for hair falling out"
+ },
+ {
+  "key": "kanjiword:n3-v-0620",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "日本の学校では、新しい【学期】は4月に始まる。 ✔ がっき ✘ a) がき  b) かっき  c) がっぎ ‖ ✘ p) 割期  q) 学決  r) 楽期  s) 学気  t) 学危",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-1666",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "この植物は、【日光】によく当てて育ててください。 ✔ にっこう ✘ a) にこう  b) にっこ  c) にっごう ‖ ✘ p) 肉光  q) 日向  r) 治光  s) 日口  t) 日公",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-1633",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "来月の【半ば】に、大阪へ出張します。 ✔ なかば ✘ a) ながば  b) はんば  c) らかば ‖ ✘ p) 仲ば  q) 腹ば  r) 中ば",
+  "a": " | ",
+  "b": "r | 中ば is a seen spelling of なかば"
+ },
+ {
+  "key": "kanjiword:n3-v-0619",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "何か【楽器】を弾くことができますか。 ✔ がっき ✘ a) がき  b) かっき  c) がっぎ ‖ ✘ p) 確器  q) 学器  r) 楽気  s) 格器  t) 覚器",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-0395",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "夜になって、雨は【一層】強くなりました。 ✔ いっそう ✘ a) いっぞう  b) いっそ  c) いそう ‖ ✘ p) 一想  q) 息層  r) 一走  s) 一送  t) 一争",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-1870",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "東京は【物価】が高いので、生活費がかかります。 ✔ ぶっか ✘ a) ふっか  b) ぶか  c) ぶっが ‖ ✘ p) 腹価  q) 服価  r) 物貸  s) 物買  t) 福価",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-1071",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "この小説は、作者自身の経験に【基づいて】います。 ✔ もとづいて ✘ a) もどづいて  b) くちづいて  c) うみづいて  d) みがづいて  e) がわづいて ‖ ✘ p) 元づいて  q) 求づいて  r) 本づいて",
+  "a": " | ",
+  "b": "p,r | 元づく and 本づく are seen forms of 基づく"
+ },
+ {
+  "key": "kanjiword:n3-v-0618",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "朝の市場は【活気】があって、歩くだけで楽しい。 ✔ かっき ✘ a) がっき  b) かき  c) かっぎ ‖ ✘ p) 活機  q) 覚気  r) 画気  s) 割気  t) 活効",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-0921",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "医者になるには、【国家】試験に合格しなければなりません。 ✔ こっか ✘ a) こか  b) こっが  c) ごっか ‖ ✘ p) 告家  q) 黒家  r) 刻家  s) 国書  t) 国可",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n3-v-0922",
+  "type": "kanjiword",
+  "level": "N3",
+  "line": "新しい法律が【国会】で決まりました。 ✔ こっかい ✘ a) こかい  b) こっがい  c) ごっかい ‖ ✘ p) 国貝  q) 国回  r) 告会  s) 国界  t) 刻会",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0979",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "申し込みには、写真と【その他】の必要書類を持ってきてください。 ✔ そのほか ✘ a) そのぼか  b) そのほが  c) そのた ‖ ✘ p) その駐  q) その外  r) その遅  s) その刺  t) その映",
+  "a": "c,q | その他 also reads そのた; その外 is an accepted spelling of そのほか",
+  "b": "c,q | そのた is also a reading; その外 is an accepted spelling"
+ },
+ {
+  "key": "kanjiword:n2-v-0875",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "娘は【好き嫌い】が多くて、野菜をほとんど食べない。 ✔ すききらい ✘ a) ずききらい  b) すうききらい  c) すきぎらい ‖ ✘ p) 守き嫌い  q) 擦き嫌い  r) 吸き嫌い  s) 好き観い  t) 酢き嫌い",
+  "a": " | ",
+  "b": "c | すきぎらい is a heard variant"
+ },
+ {
+  "key": "kanjiword:n2-v-1254",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "旅行の【日程】を、家族と相談して決めました。 ✔ にってい ✘ a) にって  b) にっでい  c) にてい ‖ ✘ p) 対程  q) 日低  r) 日定  s) 日庭  t) 例程",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0178",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "ワインを保存する部屋は、温度を【一定】にしておく必要があります。 ✔ いってい ✘ a) いっでい  b) いって  c) いてい ‖ ✘ p) 育定  q) 一低  r) 五定  s) 一程  t) 息定",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0377",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "人の物を【勝手に】使わないでください。 ✔ かってに ✘ a) かっでに  b) がってに  c) かてに ‖ ✘ p) 漢手に  q) 勝響に  r) 馬手に  s) 時手に  t) 勝勇に",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1309",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "本番で実力を【発揮】できるように、毎日練習しています。 ✔ はっき ✘ a) ばっき  b) はっぎ  c) はき ‖ ✘ p) 髪揮  q) 泊揮  r) 発気  s) 発決  t) 八揮",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1366",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "【一】晩考えてから、返事をさせてください。 ✔ ひと ✘ a) いっ  b) びと  c) ひど ‖ ✘ p) 等  q) 独  r) 頂  s) 防  t) 伝",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0371",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "姉は大学の英文【学科】を卒業しました。 ✔ がっか ✘ a) かっか  b) がか  c) がっが ‖ ✘ p) 学貨  q) 角科  r) 確科  s) 格科  t) 学兼",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1360",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "一次試験は【筆記】で、二次試験は面接です。 ✔ ひっき ✘ a) ひっぎ  b) ひき  c) びっき ‖ ✘ p) 筆期  q) 筆帰  r) 筆効  s) 筆季  t) 筆希",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0077",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "お客様と話すときは、言葉【遣い】に気をつけてください。 ✔ づかい ✘ a) あおい  b) さるい  c) づがい  d) いえい  e) もどい ‖ ✘ p) 捕い  q) 使い  r) 疲い",
+  "a": "q | 言葉使い is an accepted spelling of 言葉遣い",
+  "b": "q | 言葉使い is an accepted spelling (使い for 遣い)"
+ },
+ {
+  "key": "kanjiword:n2-v-0176",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "試験終了のチャイムが鳴ると、全員が【一斉】にペンを置きました。 ✔ いっせい ✘ a) いせい  b) いっせ  c) いっぜい ‖ ✘ p) 幾斉  q) 一製  r) 一声  s) 五斉  t) 一勢",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1495",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "「【坊や】、お母さんはどこ？」と、店員が迷子の男の子に声をかけた。 ✔ ぼうや ✘ a) ほうや  b) ぼや  c) ぼっや ‖ ✘ p) 帽や  q) 包や  r) 望や  s) 豊や  t) 方や",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0372",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "来月、教授と一緒に京都の【学会】で発表します。 ✔ がっかい ✘ a) がっがい  b) がかい  c) かっかい ‖ ✘ p) 額会  q) 学貝  r) 学回  s) 画会  t) 活会",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1711",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "週末にかけて、日本【列島】の広い範囲で雨が降るでしょう。 ✔ れっとう ✘ a) れとう  b) れっと  c) れっどう ‖ ✘ p) 列塔  q) 銭島  r) 列凍  s) 歴島  t) 列冬",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-0096",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "この本はとても面白くて、もう二【遍】も読みました。 ✔ へん ✘ a) べん  b) いと  c) よっ  d) やま  e) しょ ‖ ✘ p) 返  q) 編  r) 片",
+  "a": "q | 二編 is a real word that fits",
+  "b": "pq | 二返 and 二編 (へん) could fit"
+ },
+ {
+  "key": "kanjiword:n2-v-1363",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "祖父は70歳を過ぎてから、田舎に【引っ込んで】畑仕事をしています。 ✔ ひっこんで ✘ a) ひっこうんで  b) ひっごんで  c) びっこんで ‖ ✘ p) 日っ込んで  q) 費っ込んで  r) 引っ子んで  s) 引っ古んで  t) 引っ個んで",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n2-v-1303",
+  "type": "kanjiword",
+  "level": "N2",
+  "line": "うちの【斜】向かいに、新しいパン屋ができました。 ✔ はす ✘ a) ばす  b) なな  c) はず ‖ ✘ p) 鉛  q) 循  r) 昇  s) 々  t) 洗",
+  "a": "b | 斜向かい can be ななむかい",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-1217",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "初めて見る大自然の迫力に、ただ【圧倒される】ばかりだった。 ✔ あっとうされる ✘ a) あとうされる  b) あっどうされる  c) あっとされる ‖ ✘ p) 秋倒される  q) 圧凍される  r) 圧投される  s) 圧冬される  t) 暑倒される",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0557",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "【一見】簡単そうに見えるが、実際にやってみるとかなり難しい。 ✔ いっけん ✘ a) いっけ  b) いっげん  c) いけん ‖ ✘ p) 一研  q) 一圏  r) 壱見  s) 郁見  t) 域見",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0847",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "相談もなしに【勝手に】話を進められては困る。 ✔ かってに ✘ a) かっでに  b) かてに  c) がってに ‖ ✘ p) 勝刊に  q) 勝爆に  r) 勝蛍に  s) 面手に  t) 能手に",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-2323",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "食生活と健康には、【密接な】関係がある。 ✔ みっせつな ✘ a) みせつな  b) みっぜつな  c) みっせすな ‖ ✘ p) 幹接な  q) 密拙な  r) 道接な  s) 密設な  t) 貢接な",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-2218",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "父は昨年、心臓の【発作】で倒れたが、今はすっかり元気だ。 ✔ ほっさ ✘ a) ほさ  b) ほっざ  c) ぼっさ ‖ ✘ p) 盾作  q) 発不  r) 償作  s) 裂作  t) 発徹",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0487",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "カップめんに【熱湯】を注いで、3分待つ。 ✔ ねっとう ✘ a) ねっと  b) ねっどう  c) ねとう ‖ ✘ p) 暑湯  q) 熱冬  r) 娯湯  s) 熱陶  t) 熱島",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0709",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "部長が取引先へ行くときは、私が【お供する】ことになっている。 ✔ おともする ✘ a) おうごする  b) おどもする  c) おかさする  d) おがえする  e) おあんする ‖ ✘ p) お朋する  q) お共する  r) お友する",
+  "a": "q | お共する is also written",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0193",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "駅前に、北欧の【雑貨】を扱う小さな店ができた。 ✔ ざっか ✘ a) ざっが  b) ざか  c) さっか ‖ ✘ p) 察貨  q) 颯貨  r) 雑佳  s) 雑変  t) 雑勝",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0554",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "代金は、分割ではなく【一括】でお支払いいただきます。 ✔ いっかつ ✘ a) いっがつ  b) いっかす  c) いかつ ‖ ✘ p) 域括  q) 一轄  r) 息括  s) 市括  t) 育括",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-2539",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "景気は回復しつつあるが、まだ【楽観】はできない。 ✔ らっかん ✘ a) らっか  b) らかん  c) らっがん ‖ ✘ p) 酪観  q) 楽館  r) 楽刊  s) 楽歓  t) 絡観",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-0512",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "何者かにSNSのアカウントを【乗っ取られた】。 ✔ のっとられた ✘ a) のっどられた  b) のっとうられた  c) のうっとられた ‖ ✘ p) 乗っ綴られた  q) 乗っ登られた  r) 之っ取られた  s) 延っ取られた  t) 述っ取られた",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "kanjiword:n1-v-1639",
+  "type": "kanjiword",
+  "level": "N1",
+  "line": "その国は、条約からの【脱退】を正式に表明した。 ✔ だったい ✘ a) だたい  b) だっだい  c) たったい ‖ ✘ p) 諾退  q) 脱鯛  r) 濁退  s) 啄退  t) 択退",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "cx:n5-v-0472",
+  "type": "cx",
+  "level": "N5",
+  "line": "（　）が一番安いですか。 ✔ どれ ✘ a) 目  b) 七日  c) 牛乳  d) 部屋  e) 野菜  f) 時計  g) 二日  h) 魚  i) スカート",
+  "a": "bcdefghi | most nouns fit",
+  "b": "bcdefghi | nearly all nouns fit"
+ },
+ {
+  "key": "cx:n5-v-0485",
+  "type": "cx",
+  "level": "N5",
+  "line": "それは（　）の本ですか。 ✔ 何[なん] ✘ a) 目  b) 出口  c) 二十日  d) 大学  e) 学校  f) 問題  g) 背  h) 初めて  i) 雨",
+  "a": "cdefi | 大学/学校/問題 etc fit",
+  "b": "acdefhi | 目,二十日,大学,学校,問題,初めて,雨 の本 fit"
+ },
+ {
+  "key": "cx:n5-v-0275",
+  "type": "cx",
+  "level": "N5",
+  "line": "私は肉より（　）のほうが好きです。 ✔ 魚[さかな] ✘ a) 目  b) 庭  c) カタカナ  d) 左  e) 漢字  f) 紙  g) 切符  h) 金曜日  i) 緑",
+  "a": "bcdefghi | most nouns fit",
+  "b": "bcdefghi | nearly all nouns fit"
+ },
+ {
+  "key": "cx:n5-v-0494",
+  "type": "cx",
+  "level": "N5",
+  "line": "弟は野菜より（　）が好きです。 ✔ 肉[にく] ✘ a) 駅  b) 赤  c) 本  d) 来週  e) 今  f) 雪  g) 病院  h) 毎週",
+  "a": "abcdfgh | most fit",
+  "b": "abcdefgh | any noun fits"
+ },
+ {
+  "key": "cx:n5-v-0662",
+  "type": "cx",
+  "level": "N5",
+  "line": "子どものとき、（　）がきらいでした。 ✔ 野菜[やさい] ✘ a) 三日  b) 一昨日  c) 鍵  d) いくら  e) 紙  f) 雨  g) 夏休み  h) 地図",
+  "a": "cefgh | many fit",
+  "b": "acefgh | 三日,鍵,紙,雨,夏休み,地図 fit"
+ },
+ {
+  "key": "cx:n5-v-0376",
+  "type": "cx",
+  "level": "N5",
+  "line": "あのレストランは少し（　）です。 ✔ 高い[たかい] ✘ a) ない  b) 長い  c) 涼しい  d) おいしい  e) 多い  f) 辛い  g) 新しい  h) 難しい  i) 大きい  j) 黒い",
+  "a": "bcdfgij | many adjectives fit",
+  "b": "bcdefghij | adjectives fit"
+ },
+ {
+  "key": "cx:n5-v-0257",
+  "type": "cx",
+  "level": "N5",
+  "line": "（　）のほうが安いですよ。 ✔ こっち ✘ a) 鳥  b) 九  c) 時計  d) 砂糖  e) 台所  f) 英語  g) 毎月  h) ナイフ",
+  "a": "acdefgh | most nouns fit",
+  "b": "acdefgh | nouns fit"
+ },
+ {
+  "key": "cx:n5-v-0020",
+  "type": "cx",
+  "level": "N5",
+  "line": "田中さんは（　）がいいです。 ✔ 頭[あたま] ✘ a) 三つ  b) 風  c) 病気  d) 赤  e) 左  f) バス  g) 冷蔵庫  h) ホテル",
+  "a": "abdefgh | most fit",
+  "b": "acdefgh | nouns fit"
+ },
+ {
+  "key": "cx:n5-v-0493",
+  "type": "cx",
+  "level": "N5",
+  "line": "この町は夜も（　）です。 ✔ にぎやか ✘ a) 黄色  b) 嫌  c) 結構  d) 大切  e) 大丈夫  f) いろいろ  g) あまり  h) 大変  i) きれい",
+  "a": "bcdefhi | many fit",
+  "b": "bcefhi | 嫌,結構,大丈夫,いろいろ,大変,きれい fit"
+ },
+ {
+  "key": "cx:n5-v-0517",
+  "type": "cx",
+  "level": "N5",
+  "line": "すみません、（　）はありますか。 ✔ 灰皿[はいざら] ✘ a) 昼  b) コーヒー  c) 三つ  d) 三日  e) 地図  f) 全部  g) 切符  h) 背  i) フィルム",
+  "a": "begi | コーヒー/地図/切符/フィルム fit",
+  "b": "abcdefgi | many nouns fit"
+ },
+ {
+  "key": "cx:n4-v-0659",
+  "type": "cx",
+  "level": "N4",
+  "line": "この本には、日本の（　）のことが書いてあります。 ✔ 社会[しゃかい] ✘ a) 具合  b) ゼロ  c) 映画館  d) 事務所  e) 景色  f) 天ぷら  g) テキスト  h) 最初  i) サンドイッチ  j) 牛肉",
+  "a": "acdefghij | most nouns fit",
+  "b": "cdefghij | many nouns fit"
+ },
+ {
+  "key": "cx:n4-v-0537",
+  "type": "cx",
+  "level": "N4",
+  "line": "日本の（　）について、レポートを書きました。 ✔ 文化[ぶんか] ✘ a) 以内  b) 階段  c) 番組  d) 内  e) カレンダー  f) 北  g) 番号  h) 門  i) パン",
+  "a": "bcefghi | most nouns fit",
+  "b": "bcefghi | many nouns fit"
+ },
+ {
+  "key": "cx:n4-v-0176",
+  "type": "cx",
+  "level": "N4",
+  "line": "祖父は（　）の話をあまりしません。 ✔ 戦争[せんそう] ✘ a) 挨拶  b) 出発  c) 注意  d) 旅行  e) 花見  f) 買い物  g) 授業  h) 試合",
+  "a": "abcdefgh | all fit",
+  "b": "abcdefgh | all fit"
+ },
+ {
+  "key": "cx:n4-v-0460",
+  "type": "cx",
+  "level": "N4",
+  "line": "父はよく（　）の話をします。 ✔ 政治[せいじ] ✘ a) 教会  b) 意見  c) 病気  d) 出口  e) 青  f) 虫  g) 三日  h) 一月",
+  "a": "abcdefgh | all fit",
+  "b": "abcdefgh | all fit"
+ },
+ {
+  "key": "cx:n3-v-0408",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）より大切なものはありません。 ✔ 命[いのち] ✘ a) オートバイ  b) 値段  c) 住所  d) 忘れ物  e) 以外  f) 席  g) 専門  h) すり",
+  "a": "abcdfgh | most fit",
+  "b": "abcdfgh | many nouns fit"
+ },
+ {
+  "key": "cx:n3-v-1340",
+  "type": "cx",
+  "level": "N3",
+  "line": "私が一番（　）している人は父です。 ✔ 尊敬[そんけい] ✘ a) 結果  b) ミス  c) 予定  d) 判断  e) 予習  f) 拝見  g) 使用  h) 担当  i) 用意",
+  "a": "bcdeghi | many fit",
+  "b": "dghi | 判断,使用,用意,担当 fit"
+ },
+ {
+  "key": "cx:n3-v-0283",
+  "type": "cx",
+  "level": "N3",
+  "line": "ほかの星にも（　）はあるのでしょうか。 ✔ 生命[せいめい] ✘ a) レジ  b) 肌  c) 首都  d) ぶどう  e) 学期  f) 局  g) チャイム  h) 頭痛  i) 油  j) 場所",
+  "a": "bcdfhij | many fit",
+  "b": "abcdfghij | many nouns fit"
+ },
+ {
+  "key": "cx:n3-v-1341",
+  "type": "cx",
+  "level": "N3",
+  "line": "宇宙人は本当に（　）すると思いますか。 ✔ 存在[そんざい] ✘ a) 位置  b) 停電  c) 労働  d) 注意  e) 引退  f) 読書  g) 挨拶  h) 登山  i) 出場  j) 入場",
+  "a": "acdefghij | most fit",
+  "b": "acdefghij | many する nouns fit"
+ },
+ {
+  "key": "cx:n3-v-1571",
+  "type": "cx",
+  "level": "N3",
+  "line": "姉は大学で、（　）の歴史を研究しています。 ✔ 東洋[とうよう] ✘ a) 波  b) 涙  c) ひも  d) 資本  e) きり  f) 財産  g) 今夜  h) デモ  i) 狩り  j) 願い",
+  "a": "acdfhij | many fit",
+  "b": "abcdfhij | many nouns fit"
+ },
+ {
+  "key": "cx:n3-v-1573",
+  "type": "cx",
+  "level": "N3",
+  "line": "祖母は、昔の（　）をたくさん知っています。 ✔ 童謡[どうよう] ✘ a) 衛星  b) 屋上  c) 職  d) 点  e) 場合  f) 小鳥  g) 集まり  h) 科目  i) 用  j) 小",
+  "a": "acefgh | many fit",
+  "b": "abcdefgh | many nouns fit"
+ },
+ {
+  "key": "cx:n3-v-2128",
+  "type": "cx",
+  "level": "N3",
+  "line": "子どものころから、日本の（　）が好きでした。 ✔ アニメ ✘ a) ひげ  b) 最近  c) 周り  d) 味噌  e) 意見  f) 答え  g) 技術  h) サンドイッチ  i) 以上  j) 遠く",
+  "a": "acdefghj | many fit",
+  "b": "acdegh | many nouns fit"
+ },
+ {
+  "key": "cx:n2-v-1540",
+  "type": "cx",
+  "level": "N2",
+  "line": "この地方で雪が降るのは、非常に（　）なことだ。 ✔ まれ ✘ a) 不幸  b) 幸せ  c) 不規則  d) 平和  e) 厳重  f) 迷惑  g) 皮肉  h) 真っ赤",
+  "a": "abcfg | many fit",
+  "b": "abcdefg | な-words fit"
+ },
+ {
+  "key": "cx:n1-v-1370",
+  "type": "cx",
+  "level": "N1",
+  "line": "彼の言っていることが（　）かどうか、誰にもわからない。 ✔ 真実[しんじつ] ✘ a) 安易  b) よほど  c) 単独  d) 膨大  e) 柔軟  f) 無数  g) 未定  h) 垂直",
+  "a": "ae | 安易/柔軟 fit",
+  "b": "acdefgh | many words fit"
  }
 ]
