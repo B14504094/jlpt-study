@@ -1392,6 +1392,14 @@
   "b": "bdeg | お母さん/本/服/お父さん を見る"
  },
  {
+  "key": "cx:n5-v-0332",
+  "type": "cx",
+  "level": "N5",
+  "line": "疲れましたから、（　）休みましょう。 ✔ 少し[すこし] ✘ a) どうして  b) いつも  c) どうぞ  d) どう  e) よろしく  f) どうも  g) まだ  h) そう",
+  "a": " | ",
+  "b": " | "
+ },
+ {
   "key": "cx:n5-v-0376",
   "type": "cx",
   "level": "N5",
@@ -1550,6 +1558,14 @@
   "line": "この（　）は日本で買いました。 ✔ 時計[とけい] ✘ a) 二人  b) 足  c) カレー  d) 車  e) お酒  f) ズボン  g) 花  h) 橋",
   "a": "cdefg | all fit",
   "b": "cdefg | カレー/車/お酒/ズボン/花 fit"
+ },
+ {
+  "key": "cx:n5-v-0564",
+  "type": "cx",
+  "level": "N5",
+  "line": "今度の土曜日は（　）ですか。 ✔ 暇[ひま] ✘ a) あまり  b) 大好き  c) きれい  d) たくさん  e) 好き  f) 大人  g) 元気  h) 上手",
+  "a": "be | 大好き/好き fit",
+  "b": " | "
  },
  {
   "key": "cx:n5-v-0078",
@@ -1920,6 +1936,14 @@
   "b": "abcg | 合図/回復/広告/規制 fit"
  },
  {
+  "key": "cx:n2-v-1705",
+  "type": "cx",
+  "level": "N2",
+  "line": "両親が出かけている間、一人で（　）をした。 ✔ 留守番[るすばん] ✘ a) 出勤  b) 休養  c) 興奮  d) 演技  e) ダンス  f) 作業  g) 流行  h) 合格",
+  "a": " | ",
+  "b": "abef | 出勤/休養/ダンス/作業 fit"
+ },
+ {
   "key": "cx:n2-v-0393",
   "type": "cx",
   "level": "N2",
@@ -2056,6 +2080,14 @@
   "b": "bcdeh | 重量/ゲーム/出入り口/センター/温度 fit"
  },
  {
+  "key": "cx:n2-v-0345",
+  "type": "cx",
+  "level": "N2",
+  "line": "この学校では、一人一人の（　）に合わせて指導している。 ✔ 学力[がくりょく] ✘ a) 都市  b) 英文  c) そのまま  d) 満員  e) 材料  f) ナンバー  g) 吐き気  h) ほこり",
+  "a": " | ",
+  "b": "aef | 都市/材料/ナンバー fit"
+ },
+ {
   "key": "cx:n2-v-1453",
   "type": "cx",
   "level": "N2",
@@ -2150,6 +2182,14 @@
   "line": "彼の言っていることが（　）かどうか、誰にもわからない。 ✔ 真実[しんじつ] ✘ a) 幼稚  b) 惨め  c) 消極的  d) 活発  e) いい加減  f) にわか  g) 正常  h) スマート",
   "a": "g | 正常 fits",
   "b": "abcdefgh | 幼稚, 惨め, 消極的, 活発, いい加減, にわか, 正常, スマート かどうか"
+ },
+ {
+  "key": "cx:n1-v-2348",
+  "type": "cx",
+  "level": "N1",
+  "line": "父は（　）な人で、家ではほとんど話をしなかった。 ✔ 無口[むくち] ✘ a) 不運  b) 名誉  c) 不規則  d) 惨め  e) 多忙  f) 優位  g) 孤独  h) 未定",
+  "a": "adeg | 不運/惨め/多忙/孤独 fit",
+  "b": "acdeg | 不運, 不規則, 惨め, 多忙, 孤独"
  },
  {
   "key": "cx:n1-v-0393",
@@ -11096,6 +11136,190 @@
   "b": "cd | 提示/郵送"
  },
  {
+  "key": "cx:n5-v-0485",
+  "type": "cx",
+  "level": "N5",
+  "line": "それは（　）の本ですか。 ✔ 何[なん] ✘ a) 足  b) 映画  c) 冷蔵庫  d) 今日  e) 料理  f) 外  g) パン  h) 時々",
+  "a": "abcdefg | most nouns make a book",
+  "b": "abcdefg | any topic の本 fits"
+ },
+ {
+  "key": "cx:n5-v-0283",
+  "type": "cx",
+  "level": "N5",
+  "line": "今日は昨日より（　）ですね。 ✔ 寒い[さむい] ✘ a) 部屋  b) レストラン  c) 甘い  d) 黒い  e) 遠い  f) まずい  g) 楽しい  h) 多い  i) 新しい  j) 近い",
+  "a": "gh | 楽しい/多い fit",
+  "b": "cdefghij | adjectives fit"
+ },
+ {
+  "key": "cx:n5-v-0376",
+  "type": "cx",
+  "level": "N5",
+  "line": "あのレストランは少し（　）です。 ✔ 高い[たかい] ✘ a) 痛い  b) まずい  c) 早い  d) 楽しい  e) 甘い  f) 暖かい  g) 寒い  h) 暇  i) 元気",
+  "a": "bcdefgi | many adjectives fit",
+  "b": "bcdefgh | many adjectives fit"
+ },
+ {
+  "key": "cx:n5-v-0118",
+  "type": "cx",
+  "level": "N5",
+  "line": "あの（　）の人はだれですか。 ✔ 男[おとこ] ✘ a) 全部  b) 去年  c) 砂糖  d) 夕方  e) 毎朝  f) 時計  g) 先月  h) デパート  i) 英語",
+  "a": "bcdefghi | most nouns fit",
+  "b": "bcdefghi | の人 fits"
+ },
+ {
+  "key": "cx:n5-v-0020",
+  "type": "cx",
+  "level": "N5",
+  "line": "田中さんは（　）がいいです。 ✔ 頭[あたま] ✘ a) 卵  b) ノート  c) 英語  d) 一昨日  e) お風呂  f) 昨夜  g) コート  h) 窓",
+  "a": "abcdefgh | all fit",
+  "b": "abcdefgh | any noun が いい"
+ },
+ {
+  "key": "cx:n5-v-0510",
+  "type": "cx",
+  "level": "N5",
+  "line": "（　）は何がいいですか。 ✔ 飲み物[のみもの] ✘ a) 国  b) 初め  c) 来週  d) 夜  e) 午前  f) 切符  g) お腹  h) 海",
+  "a": "acdeh | 国/来週/夜/午前/海 fit",
+  "b": "acdeh | 国 来週 夜 午前 海 fit"
+ },
+ {
+  "key": "cx:n5-v-0186",
+  "type": "cx",
+  "level": "N5",
+  "line": "この（　）の読み方を教えてください。 ✔ 漢字[かんじ] ✘ a) 車  b) 午前  c) 映画  d) 水曜日  e) 半  f) 十日  g) 絵  h) 来週",
+  "a": "abcdefh | words whose reading can be asked",
+  "b": "abcdefh | any word kanji reading"
+ },
+ {
+  "key": "cx:n5-v-0564",
+  "type": "cx",
+  "level": "N5",
+  "line": "今度の土曜日は（　）ですか。 ✔ 暇[ひま] ✘ a) あまり  b) 元気  c) 大丈夫  d) 長い  e) おいしい  f) 安い  g) 面白い  h) 暖かい  i) 楽しい  j) 近い",
+  "a": "cdfgh | 大丈夫/長い/安い/面白い/楽しい etc fit",
+  "b": "cdfghij | adjectives and 大丈夫 fit"
+ },
+ {
+  "key": "cx:n5-v-0260",
+  "type": "cx",
+  "level": "N5",
+  "line": "この（　）の意味が分かりません。 ✔ 言葉[ことば] ✘ a) 銀行  b) トイレ  c) レストラン  d) 明日  e) 水  f) 台所  g) 朝  h) 今週",
+  "a": "abcdefgh | any word can have its meaning asked",
+  "b": "abcdefgh | any word meaning"
+ },
+ {
+  "key": "cx:n5-v-0375",
+  "type": "cx",
+  "level": "N5",
+  "line": "子どもが三人いますから、毎日（　）です。 ✔ 大変[たいへん] ✘ a) 黄色  b) いろいろ  c) 結構  d) あまり  e) 元気  f) 嫌い  g) 大好き  h) 大丈夫  i) きれい  j) 静か",
+  "a": "behij | いろいろ/元気/大丈夫/きれい/静か fit",
+  "b": "bcehij | 毎日 + adjective fit"
+ },
+ {
+  "key": "cx:n4-v-0168",
+  "type": "cx",
+  "level": "N4",
+  "line": "旅行の（　）はもうできましたか。 ✔ 準備[じゅんび] ✘ a) コピーする  b) 意味  c) 説明  d) 運転  e) 試験  f) 勉強  g) 電話  h) 質問  i) 洗濯  j) 予約",
+  "a": "cdefghij | many nouns fit",
+  "b": "cj | 説明 予約 fit"
+ },
+ {
+  "key": "cx:n4-v-0598",
+  "type": "cx",
+  "level": "N4",
+  "line": "今日は（　）な日なので、レストランで食事をします。 ✔ 特別[とくべつ] ✘ a) 久しぶり  b) 黄色  c) 嫌  d) たいてい  e) 元気  f) 好き  g) 静か  h) りっぱ  i) 不便  j) 危険",
+  "a": "aceghj | various な-words fit",
+  "b": "cfg | 嫌 好き 静か fit"
+ },
+ {
+  "key": "cx:n4-v-0136",
+  "type": "cx",
+  "level": "N4",
+  "line": "私は歴史より（　）のほうが好きです。 ✔ 地理[ちり] ✘ a) 来週  b) 星  c) フォーク  d) ラジオ  e) 着物  f) カレー  g) コップ  h) おつり  i) ステーキ",
+  "a": "abcdefgi | many nouns fit",
+  "b": "bdefgi | nouns fit"
+ },
+ {
+  "key": "cx:n4-v-0176",
+  "type": "cx",
+  "level": "N4",
+  "line": "祖父は（　）の話をあまりしません。 ✔ 戦争[せんそう] ✘ a) 退院  b) 貿易  c) 生活  d) そば  e) 切符  f) 歯  g) 習慣  h) 駐車場",
+  "a": "abcdefgh | all fit",
+  "b": "abcdefgh | any topic 話 fits"
+ },
+ {
+  "key": "cx:n4-v-0460",
+  "type": "cx",
+  "level": "N4",
+  "line": "父はよく（　）の話をします。 ✔ 政治[せいじ] ✘ a) 後ろ  b) 初めて  c) 西洋  d) サンドイッチ  e) 月曜日  f) 舟  g) 壁  h) アメリカ  i) ケーキ  j) 以内",
+  "a": "acdefghi | most nouns fit",
+  "b": "cdefghi | any topic 話 fits"
+ },
+ {
+  "key": "cx:n3-v-0408",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）より大切なものはありません。 ✔ 命[いのち] ✘ a) 以外  b) 葉  c) 正月  d) 着物  e) 帰り  f) 番組  g) 昔  h) 電報  i) 格好",
+  "a": "bcdefghi | all fit",
+  "b": "bcdfghi | nouns fit"
+ },
+ {
+  "key": "cx:n3-v-0592",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）のことは忘れて、前を向いて進もう。 ✔ 過去[かこ] ✘ a) 喉  b) 涙  c) 受付  d) おもちゃ  e) クラブ  f) 文学  g) 光  h) ソフト  i) 具合",
+  "a": "abcdefghi | all fit",
+  "b": "abdefhi | nouns fit"
+ },
+ {
+  "key": "cx:n3-v-0938",
+  "type": "cx",
+  "level": "N3",
+  "line": "（　）の資料は、会議の前に読んでおいてください。 ✔ これら ✘ a) お腹  b) 一度  c) 数学  d) パソコン  e) オフィス  f) オートバイ  g) 復習  h) 量  i) ベッド  j) 文字",
+  "a": "cdefghij | all fit",
+  "b": "cdefgh | nouns fit"
+ },
+ {
+  "key": "cx:n3-v-1340",
+  "type": "cx",
+  "level": "N3",
+  "line": "私が一番（　）している人は父です。 ✔ 尊敬[そんけい] ✘ a) 結果  b) 留守  c) 理解  d) 注文  e) 輸入  f) 説明  g) 経験  h) 準備  i) 研究",
+  "a": "cghi | 理解/経験/準備/研究 fit",
+  "b": "ci | 理解 研究 fit"
+ },
+ {
+  "key": "cx:n3-v-0283",
+  "type": "cx",
+  "level": "N3",
+  "line": "ほかの星にも（　）はあるのでしょうか。 ✔ 生命[せいめい] ✘ a) 学期  b) 絶対  c) 産業  d) 見舞い  e) 土地  f) 字  g) 革  h) ジャム  i) 国語  j) 咳",
+  "a": "cefghi | 産業/土地/字/革/ジャム/国語 fit",
+  "b": "ce | 産業 土地 fit"
+ },
+ {
+  "key": "cx:n3-v-1341",
+  "type": "cx",
+  "level": "N3",
+  "line": "宇宙人は本当に（　）すると思いますか。 ✔ 存在[そんざい] ✘ a) 衝突  b) 会計  c) 一致  d) 通学  e) 機能  f) 通過  g) 面接  h) 感動",
+  "a": "abcdefgh | all fit",
+  "b": "h | 感動 fits"
+ },
+ {
+  "key": "cx:n3-v-1038",
+  "type": "cx",
+  "level": "N3",
+  "line": "この文の中から（　）を三つ選んでください。 ✔ 名詞[めいし] ✘ a) スタイル  b) 痛み  c) 星  d) オートバイ  e) 曜日  f) 袖  g) 髪の毛  h) ひも  i) 食料品  j) 方",
+  "a": "abcdefghij | any noun in a sentence",
+  "b": "abcdefghij | all nouns"
+ },
+ {
+  "key": "cx:n1-v-1370",
+  "type": "cx",
+  "level": "N1",
+  "line": "彼の言っていることが（　）かどうか、誰にもわからない。 ✔ 真実[しんじつ] ✘ a) よほど  b) 不審  c) 逆さま  d) 直角  e) 透明  f) 独自  g) 極端  h) 別々  i) 孤独",
+  "a": "bcdefghi | many fit",
+  "b": "bcefghi | nouns/na-adj fit"
+ },
+ {
   "key": "parts:n3-k-240",
   "type": "parts",
   "level": "N3",
@@ -14350,5 +14574,93 @@
   "line": "地震の発生を（　）緊急会議が、午後三時から開かれた。 ［受ける + 〜を受けて］ An emergency meeting in response to the earthquake was held from 3 p.m.／針對地震發生而召開的緊急會議，於下午三點開始舉行。 ✔ 受けた",
   "a": " | ",
   "b": "受けての | "
+ },
+ {
+  "key": "typed:n5-g-046:2",
+  "type": "typed",
+  "level": "N5",
+  "line": "「明日も来なければなりませんか。」「いいえ、（　）。」 ［来る + 〜なければならない］ \"Do I have to come tomorrow too?\" \"No, you don't have to.\"／『明天也一定要來嗎？』『不，不來也沒關係。』 ✔ 来なくてもいいです・来なくてもいい・来なくてもかまいません・来なくても大丈夫です",
+  "a": "来なくていいです,来なくていい,来なくても大丈夫,来なくてもかまわない | missing",
+  "b": "来なくていいです,来なくていい,来なくても大丈夫,来なくてもかまわない,来なくてもよいです,来なくてよいです | natural replies missing"
+ },
+ {
+  "key": "typed:n4-g-019:2",
+  "type": "typed",
+  "level": "N4",
+  "line": "旅行に（　）、このかばんを貸しましょうか。 ［行く + 〜なら］ If you're going on a trip, shall I lend you this bag?／如果你要去旅行，要不要借你這個包包？ ✔ 行くなら・行くのなら・行くんなら",
+  "a": "行くのだったら,行くんだったら,行くのでしたら,行くとすれば | missing",
+  "b": "行くならば,行くのでしたら,行くのだったら,行くんだったら | variants"
+ },
+ {
+  "key": "typed:n4-g-077:0",
+  "type": "typed",
+  "level": "N4",
+  "line": "天気予報によると、午後から雨が（　）。 ［降る + 〜によると］ According to the weather forecast, it's going to rain from the afternoon.／根據天氣預報，下午開始會下雨。 ✔ 降るそうです・降るそうだ・降るということです・降るとのことです",
+  "a": "降るらしいです,降るらしい,降るとのことだ,降るということだ | missing",
+  "b": "降るということだ,降るとのことだ,降るらしい,降るらしいです,降るでしょう,降るだろう | also fit"
+ },
+ {
+  "key": "typed:n3-g-003:1",
+  "type": "typed",
+  "level": "N3",
+  "line": "家に（　）、すぐ宿題をするつもりです。 ［帰る + 〜たとたん（に）］ I plan to do my homework as soon as I get home.／我打算一回到家就馬上寫作業。 ✔ 帰ったら・帰って・帰り次第・帰ってから",
+  "a": "ANS | pattern たとたん cannot go with つもり; answers are other patterns",
+  "b": " | "
+ },
+ {
+  "key": "typed:n3-g-031:1",
+  "type": "typed",
+  "level": "N3",
+  "line": "このレストランは予約しないと入れないから、今から行っても（　）。 ［入る + 〜わけがない］ You can't get into this restaurant without a reservation, so there's no way we'll get in if we go now.／這家餐廳不預約就進不去，所以現在去也不可能進得去。 ✔ 入れるわけがない・入れるわけがありません・入れるはずがない",
+  "a": "入れるわけがないです,入れるわけはない,入れるはずはない,入れるはずがありません | missing",
+  "b": "入れるわけがないです,入れるわけはない,入れるわけはありません,入れるはずがありません,入れるはずはない | variants"
+ },
+ {
+  "key": "typed:n3-g-032:1",
+  "type": "typed",
+  "level": "N3",
+  "line": "まだ熱がありますが、今日は大事な試験なので、（　）。 ［休む + 〜わけにはいかない］ I still have a fever, but today is an important exam, so I can't stay home.／雖然還在發燒，但今天是重要的考試，總不能請假。 ✔ 休むわけにはいきません・休むわけにはいかない・休むわけにいきません・休めない・休めません",
+  "a": "休むわけにいかない | missing",
+  "b": "休むわけにいかない,休むわけにはいかないです,休むわけにいかないです,休めないです | variants"
+ },
+ {
+  "key": "typed:n2-g-030:1",
+  "type": "typed",
+  "level": "N2",
+  "line": "今度の計画は、どこかうまくいかないような気が（　）。 ［する + 〜てならない］ I can't shake the feeling that something about this plan won't go well.／這次的計畫，我總覺得哪裡會出問題。 ✔ してならない・してしかたがない・してたまらない・してしょうがない",
+  "a": "してなりません,してしかたない,してしかたがありません,してたまりません,してしょうがありません | missing",
+  "b": "してなりません,してしかたない,してしかたがありません,してたまりません,してしょうがありません,してしようがない,してかなわない | variants missing"
+ },
+ {
+  "key": "typed:n2-g-044:1",
+  "type": "typed",
+  "level": "N2",
+  "line": "いくら説明したところで、子どもには（　）。 ［わかる + 〜たところで］ No matter how much you explain it, a child probably won't understand.／不管再怎麼解釋，小孩大概也聽不懂吧。 ✔ 分からないだろう・分からない・分からないでしょう・分かりません",
+  "a": "分からないです,分からないと思います,分からないと思う,分かるまい | missing",
+  "b": "分からないです,分かるまい,分かるわけがない,分かるはずがない,分からないと思う,分からないと思います | also fit"
+ },
+ {
+  "key": "typed:n2-g-111:1",
+  "type": "typed",
+  "level": "N2",
+  "line": "「彼女、本当に一人で全部やるつもりかな。」「無理だよ。あんな量、一人で（　）よ。」 ［できる + 〜っこない］ \"Is she really going to do it all by herself?\" \"No chance. Nobody could do that much alone.\"／『她真的打算一個人全部做完嗎？』『不可能啦，那麼多，一個人怎麼可能做得完。』 ✔ できっこない・できない・できるわけがない・できるはずがない",
+  "a": "できるわけない,できるはずない | missing",
+  "b": "できっこないです,できるわけない,できるはずない,できません,できないです | variants"
+ },
+ {
+  "key": "typed:n1-g-062:0",
+  "type": "typed",
+  "level": "N1",
+  "line": "専門家ではありませんが、私（　）この問題について調べてみました。 ［なる + 〜なりに／〜なりの］ I'm not an expert, but I've looked into this issue in my own way.／我雖然不是專家，但也以自己的方式研究了這個問題。 ✔ なりに",
+  "a": " | ",
+  "b": " | "
+ },
+ {
+  "key": "typed:n1-g-100:1",
+  "type": "typed",
+  "level": "N1",
+  "line": "上の階の子どもたちが一日中遊んでいて、（　）。 ［うるさい + 〜てかなわない］ The children upstairs play all day, and the noise is unbearable.／樓上的小孩整天玩耍，吵得受不了。 ✔ うるさくてかなわない・うるさくてたまらない・うるさくてしょうがない・うるさくてしかたがない・うるさくてやりきれない",
+  "a": "うるさくてしかたない,うるさくてならない,うるさくてたまりません,うるさくてかないません,うるさくてしょうがありません | missing",
+  "b": "うるさくてならない,うるさくてしかたない,うるさくてしようがない,うるさくてたまりません,うるさくてしょうがありません,うるさくてしかたがありません,うるさくてかないません | variants missing"
  }
 ]
