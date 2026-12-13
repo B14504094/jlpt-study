@@ -296,3 +296,9 @@ Search loaded every lesson of every level (738 files, 15 MB) before it could ans
 Results show at once from the index. A quarter of a second after the results settle, the lessons of the words and kanji shown load, and their full cards replace the index rows. A grammar row needs nothing more. A kanji searched for itself comes before the words written with it. Locally a search answers in 20–150 ms once the index is in. English matching compiles its word test once per search instead of once per gloss.
 
 Tests: tests/search-index.test.ts covers the real generated files: their fields, under 1 MB gzipped, every kind of search, and a timing bound. Two Search tests in e2e/batch4-load-storage.spec.ts check under 1 MB and fewer than 30 files after the app shell, results within 1 s of typing, the full cards, and kanji and topics. Five mutations were caught. The 30 s Search waits are back to the default, and the romaji search test is back in the live smoke suite, with the Search page-weight test: 25 tests.
+
+## One right answer: every question judged
+
+Wrong options are no longer drawn at random. Each question has a stored set of wrong options (`src/data/checked/`) and a mark that two judges passed it (`content/judged/`); the generators use nothing else, and `npm run validate` fails when a question or its options change without being judged again. Counts and the method are in BUGS.md, J-01.
+
+To change or add a question: edit the content, run `npx tsx scripts/judge/rows.ts <set>` to write the batches, have two judges read them (`scripts/judge/PROMPT.md`), then `npx tsx scripts/judge/apply.ts <every set, in the order given in .judge/STATE.md>`. `.judge/` keeps all verdicts, so a later round can build on them.
