@@ -30,6 +30,7 @@ import {
   type VocabItem,
 } from '../src/data/schema.ts'
 import { kanaCount } from '../src/lib/kanaChart.ts'
+import type { CheckedFile, CheckedVocab } from '../src/lib/checked.ts'
 import { LISTENING_FORMAT, PASSAGE_FORMAT, mockSupply } from '../src/lib/mock.ts'
 
 const markdown = process.argv.includes('--md')
@@ -50,10 +51,12 @@ const data = new Map(
   LEVELS.map((level) => {
     const lv = lower(level as Level)
     const grammar = optional<GrammarFile>(join(DATA, 'grammar', `${lv}.json`))
+    // A mock exam can only use words with judged options, so the words are counted with their option sets.
+    const sets = optional<CheckedFile>(join(DATA, 'checked', `${lv}.json`))?.vocab ?? {}
     return [
       level as Level,
       {
-        vocab: optional<VocabItem[]>(join(DATA, 'vocab', `${lv}.json`)) ?? [],
+        vocab: (optional<VocabItem[]>(join(DATA, 'vocab', `${lv}.json`)) ?? []).map((v): VocabItem => (sets[v.id] ? { ...v, checked: sets[v.id] as unknown as CheckedVocab } : v)),
         grammar,
         checkpoint: optional<CheckpointData>(join(DATA, 'checkpoint', `${lv}.json`)) ?? null,
         kanji: optional<KanjiFile>(join(DATA, 'kanji', `${lv}.json`)),
