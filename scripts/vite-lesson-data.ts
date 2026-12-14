@@ -11,12 +11,12 @@
  *   lessonData.outline.n1()    → LevelOutline
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
  *
- *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts)
+ *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts), which the lists use too
  *   lessonData.options.vocab.n1[3]() → the judged options of the words of N1 lesson 3, by word id
  *
  * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
- * a whole level's words (twice the size) to use half of them. The search index repeats what a search matches on,
- * so the Search page loads five small files instead of every lesson. The judged options (src/data/checked) are only
+ * a whole level's words (twice the size) to use half of them. The search index repeats what a search matches on
+ * and what the word, kanji and grammar lists show, so those pages load one small file per level instead of every lesson. The judged options (src/data/checked) are only
  * needed to practise or test a lesson (src/data/options.ts), so they are apart from what the lesson pages and lists load.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'

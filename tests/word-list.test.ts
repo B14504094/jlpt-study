@@ -1,6 +1,7 @@
 /** The word, kanji and grammar lists: filters, sort orders and the columns of the screen and the printed sheet. */
 import { describe, expect, it } from 'vitest'
-import type { Kanji, Level, Pos, VocabItem } from '../src/data/schema.ts'
+import type { GrammarPoint, Kanji, Level, Pos, VocabItem } from '../src/data/schema.ts'
+import { searchDocs } from '../src/lib/search.ts'
 import { newCard } from '../src/lib/srs.ts'
 import {
   COLUMNS,
@@ -8,20 +9,23 @@ import {
   NO_FILTER,
   columnLabelKey,
   filterRows,
-  grammarRow,
-  kanjiRow,
   listColumns,
+  listRows,
   maxLesson,
   pairRows,
   posGroups,
   screenColumns,
   sortRows,
   toggleColumn,
-  vocabRow,
   type ListFilter,
   type ListRow,
 } from '../src/lib/wordList.ts'
 import { dataFile, n5 } from './helpers.ts'
+
+// The page makes its rows from the search index, so the tests do too.
+const vocabRow = (v: VocabItem) => listRows('vocab', searchDocs({ vocab: [v] }))[0]
+const kanjiRow = (k: Kanji) => listRows('kanji', searchDocs({ kanji: [k] }))[0]
+const grammarRow = (g: GrammarPoint) => listRows('grammar', searchDocs({ grammar: [g] }))[0]
 
 let seq = 0
 function word(word: string, reading: string, over: Partial<VocabItem> = {}): VocabItem {

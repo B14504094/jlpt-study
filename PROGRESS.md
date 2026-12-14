@@ -266,7 +266,7 @@ What was built:
 Tests: tests/word-list.test.ts (filters, sort, print columns), tests/jlpt-format.test.ts (tags, scope on every level's lessons, reviews, quizzes, grading); e2e/word-list.spec.ts (print CSS under print emulation, options, the print call, 375 and 1280 px, light and dark, both languages) and e2e/jlpt-scope.spec.ts (a JLPT-only test quiz, the short-selection note, typed answers in a test, the Settings choice). Mutations caught: the meaning filler, the kanji filter, typed grading.
 
 Also: the list page loads when opened (not part of the app shell). The page-weight test for an N1 grammar page counted only the script files that had arrived when it checked, so its total moved with the machine's load. It now waits for every file: the page is 1.78 MB (1.76 MB before this work), and the cap is 1.85 MB. Loading the whole N1 level, which the test guards against, would add 5 MB.
-Also: the list page loaded every level's data even for one level; it now loads only the level shown (all levels only when asked), checked by an e2e test.
+Also: the list page loaded every level's data even for one level; it now loads only the level shown (all levels only when asked), checked by an e2e test. Since 14 December it loads no lessons at all: see "Lists from the search index".
 
 Status: pushed and deployed (last commit: the one-level loading). Live tests: 142 of 142 passed, one of them on its retry. The first full live run was cut short by GitHub Pages' rate limit ("Rate limit exceeded" pages, mostly the word-list tests, which each loaded every level before the fix). The 14 tests it hit passed when rerun ten minutes later with one worker.
 
@@ -291,11 +291,24 @@ Live results, 10 December 2026: after the deploy, the CI smoke job passed 24 of 
 
 ## Search: a compact index
 
-Search loaded every lesson of every level (738 files, 15 MB) before it could answer. The data plugin now writes a search index per level (`lessonData.search`, built by `searchDocs` in src/lib/search.ts). It holds the id, type, lesson, the word, pattern, kanji or topic name, readings, romaji (as spelled and as said: konnichiha and konnichiwa), and the English and Chinese meanings. It covers vocabulary, grammar, kanji (new in Search) and topic pages and sections (new). All five files are 0.62 MB gzipped (2.05 MB raw). They load when the Search page opens.
+Search loaded every lesson of every level (738 files, 15 MB) before it could answer. The data plugin now writes a search index per level (`lessonData.search`, built by `searchDocs` in src/lib/search.ts). It holds the id, type, lesson, the word, pattern, kanji or topic name, readings, romaji (as spelled and as said: konnichiha and konnichiwa), and the English and Chinese meanings. It covers vocabulary, grammar, kanji (new in Search) and topic pages and sections (new). It also holds what the lists show (below). All five files are 0.68 MB gzipped (2.78 MB raw). They load when the Search page or a list opens.
 
 Results show at once from the index. A quarter of a second after the results settle, the lessons of the words and kanji shown load, and their full cards replace the index rows. A grammar row needs nothing more. A kanji searched for itself comes before the words written with it. Locally a search answers in 20–150 ms once the index is in. English matching compiles its word test once per search instead of once per gloss.
 
-Tests: tests/search-index.test.ts covers the real generated files: their fields, under 1 MB gzipped, every kind of search, and a timing bound. Two Search tests in e2e/batch4-load-storage.spec.ts check under 1 MB and fewer than 30 files after the app shell, results within 1 s of typing, the full cards, and kanji and topics. Five mutations were caught. The 30 s Search waits are back to the default, and the romaji search test is back in the live smoke suite, with the Search page-weight test: 25 tests.
+Tests: tests/search-index.test.ts covers the real generated files: their fields, under 1 MB gzipped (one level under 300 kB), every kind of search, and a timing bound. Two Search tests in e2e/batch4-load-storage.spec.ts check under 1 MB and fewer than 30 files after the app shell, results within 1 s of typing, the full cards, and kanji and topics. Five mutations were caught. The 30 s Search waits are back to the default, and the romaji search test is back in the live smoke suite, with the Search page-weight test: 25 tests.
+
+## Lists from the search index (2026-12-14)
+
+The word, kanji and grammar lists over every level fetched about 730 lesson files before the first row. They are now made from the search index: one file for a level, five for all levels, and switching between the three lists loads nothing. `searchDocs` (src/lib/search.ts) writes what was missing: part of speech, verb group and adjective type of a word; on and kun as written (た.べる), strokes and the Taiwan form (氣) of a kanji; the formation of a grammar point. A kanji's plain readings are no longer stored: `readingsOf` works them out from on and kun. `listRows` (src/lib/wordList.ts) makes the rows; `loadDocs` (src/data/index.ts) loads the files once for both Search and the lists.
+
+| Index, gzipped | N5 | N4 | N3 | N2 | N1 | All |
+|---|---|---|---|---|---|---|
+| Before | 51.5 kB | 56.2 kB | 151.0 kB | 136.0 kB | 243.2 kB | 638.0 kB |
+| After | 55.1 kB | 61.7 kB | 160.7 kB | 144.6 kB | 258.7 kB | 680.7 kB |
+
+- **Same lists.** All 10,719 rows were compared with the old ones: every column and the order in all three sorts are the same. The list search also finds a word by its romaji as said (konnichiwa).
+- **Offline.** The lists show the saved levels and name the ones that are not, as Search does; before, one missing level was an error page. The printed sheet names the levels on it. Opening a list over all levels once keeps it for offline use.
+- **Tests.** tests/search-index.test.ts compares every row with the lesson files. e2e/batch4-load-storage.spec.ts allows a list only the index files of its levels, under 100 kB gzipped for N5 and under 15 files and 750 kB for all levels. e2e/word-list.spec.ts runs the filters, sorts, search, ✓ marks and the print call on the kanji and grammar lists over every level too, and e2e/offline.spec.ts opens the three lists without a connection.
 
 ## One right answer: every question judged
 

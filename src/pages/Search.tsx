@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router'
 import { loadKanjiLesson, loadSearchIndex, loadVocabLesson, useLoad } from '../data/index.ts'
 import type { Kanji, Level, TopicId, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
+import { readingsOf, search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
 import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
@@ -158,7 +158,7 @@ const meaningOf = (d: SearchDoc) => ({ en: d.en.join('; '), zhHant: d.zh.join('�
 
 /** A word or kanji as the index has it, until its full card is loaded. */
 function IndexRow({ doc, to }: { doc: SearchDoc; to: string }) {
-  const reading = doc.reading?.filter((r) => r !== doc.text).join('・')
+  const reading = readingsOf(doc).filter((r) => r !== doc.text).join('・')
   return (
     <Link
       to={to}

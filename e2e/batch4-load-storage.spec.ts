@@ -166,6 +166,39 @@ test('Search loads a compact index, not every lesson, and answers within a secon
   expect(gz, list).toBeLessThan(1_000_000)
 })
 
+// The lists of every level loaded every lesson (about 730 files) before the first row. They are made from the same index
+// as Search: one file per level, none of the lessons.
+test('the lists load the index of their levels, not the lessons', async ({ page }) => {
+  const { gzipSync } = await import('node:zlib')
+  await page.goto('./')
+  await page.waitForLoadState('networkidle')
+  const bodies: Promise<{ url: string; gz: number }>[] = []
+  page.on('response', (r) => {
+    if (/\.js(\?|$)/.test(r.url())) bodies.push(r.body().then((b) => ({ url: r.url(), gz: gzipSync(b).length }), () => ({ url: r.url(), gz: 0 })))
+  })
+  const open = async (route: string, entries: number) => {
+    await page.goto(`./#/list/${route}`)
+    // The list before stays on the page while the next one loads: wait for this one's rows, all of them counted.
+    await expect(page.locator(`[data-testid="list-table"][data-kind="${route.split('?')[0]}"]`)).toBeVisible()
+    await expect.poll(async () => Math.max(...(await page.getByTestId('list-count').innerText()).match(/\d+/g)!.map(Number))).toBeGreaterThan(entries)
+    const files = await Promise.all(bodies)
+    const data = files.map((f) => /\/assets\/(n[1-5]\/[\w-]+?)-[\w-]{8}\.js/.exec(f.url)?.[1]).filter((f) => f !== undefined)
+    return { files, data, gz: files.reduce((n, f) => n + f.gz, 0), list: files.map((f) => `${f.url.replace(/.*\/assets\//, '')} ${f.gz}`).join('\n') }
+  }
+  // One level: its index (55 kB gzipped at N5) and the page's own code.
+  const one = await open('vocab?level=N5', 600)
+  expect(one.data, one.list).toEqual(['n5/search'])
+  expect(one.gz, one.list).toBeLessThan(100_000)
+  // Every level: the other four; the kanji and grammar lists need nothing more.
+  const all = await open('vocab', 5000)
+  expect([...all.data].sort(), all.list).toEqual(['n1/search', 'n2/search', 'n3/search', 'n4/search', 'n5/search'])
+  expect(all.files.length, all.list).toBeLessThan(15)
+  expect(all.gz, all.list).toBeLessThan(750_000)
+  await open('kanji', 1500)
+  const last = await open('grammar', 500)
+  expect(last.files.length, last.list).toBe(all.files.length)
+})
+
 test('Search answers a query in the link as soon as the index is in, with kanji and topics too', async ({ page }) => {
   await page.goto('./#/search?q=%E9%A3%9F')
   await expect(page.getByTestId('search-kanji').getByText('食').first()).toBeVisible()

@@ -223,6 +223,25 @@ export async function loadKanji(id: string): Promise<Kanji | undefined> {
   return lesson === undefined ? undefined : (await loadKanjiLesson(levelOfId(id), lesson)).find((k) => k.id === id)
 }
 
+const docsCache = new Map<Level, Promise<SearchDoc[]>>()
+/** One level's search index: one small file, not its lessons. */
+function loadLevelDocs(level: Level): Promise<SearchDoc[]> {
+  return cached(docsCache, level, () => lessonData.search[codeOf(level)]().then((docs) => (docs as Omit<SearchDoc, 'level'>[]).map((d): SearchDoc => ({ ...d, level }))))
+}
+
+/** Index entries of some levels, and the levels that did not load: without a connection there are only the saved ones. */
+export interface LoadedDocs {
+  docs: SearchDoc[]
+  missing: Level[]
+}
+/** The index entries of some levels (the lists, Search); fails only when none of the levels loads. */
+export async function loadDocs(levels: readonly Level[]): Promise<LoadedDocs> {
+  const parts = await Promise.allSettled(levels.map(loadLevelDocs))
+  const missing = levels.filter((_, i) => parts[i].status === 'rejected')
+  if (missing.length === levels.length) throw new Error('no search index loaded')
+  return { docs: parts.flatMap((p) => (p.status === 'fulfilled' ? p.value : [])), missing }
+}
+
 /** The search index, and the levels that are not in it: without a connection only the saved levels can be searched. */
 export interface LoadedSearch {
   index: SearchIndex
@@ -232,12 +251,9 @@ let searchPromise: Promise<LoadedSearch> | undefined
 /** The search index of every level with content: five small files, not the lessons (src/lib/search.ts). */
 export function loadSearchIndex(): Promise<LoadedSearch> {
   const make = async (): Promise<LoadedSearch> => {
-    const parts = await Promise.allSettled(availableLevels.map((level) => lessonData.search[codeOf(level)]()))
-    const missing = availableLevels.filter((_, i) => parts[i].status === 'rejected')
-    if (missing.length === availableLevels.length) throw new Error('no search index loaded')
+    const { docs, missing } = await loadDocs(availableLevels)
     // Asked for again when Search is opened next: the connection may be back.
     if (missing.length) searchPromise = undefined
-    const docs = parts.flatMap((p, i) => (p.status === 'fulfilled' ? (p.value as Omit<SearchDoc, 'level'>[]).map((d): SearchDoc => ({ ...d, level: availableLevels[i] })) : []))
     return { index: prepareIndex(docs), missing }
   }
   searchPromise ??= make()
@@ -283,10 +299,6 @@ export function loadLevel(level: Level): Promise<LevelData> {
       path: outline.path,
     })),
   )
-}
-
-export function loadAll(): Promise<LevelData[]> {
-  return Promise.all(availableLevels.map(loadLevel))
 }
 
 const topicCache = new Map<TopicId, Promise<TopicFile | null>>()

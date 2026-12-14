@@ -42,6 +42,44 @@ test.describe('offline', () => {
     await context.setOffline(false)
   })
 
+  test('the lists work offline: the saved levels on a first visit, every level once the lists were opened', async ({ page, context }) => {
+    await start(page)
+    await page.goto('./#/')
+    await page.evaluate(() => navigator.serviceWorker.ready)
+    await page.reload()
+    await context.setOffline(true)
+    const levelsShown = () => page.$$eval('[data-testid="list-row"] td[data-col="level"]', (tds) => new Set(tds.map((td) => td.textContent)).size)
+    for (const kind of ['vocab', 'kanji', 'grammar']) {
+      await page.goto(`./#/list/${kind}`)
+      await expect(page.getByTestId('list-missing')).toContainText('N4, N3, N2, N1')
+      await expect(page.getByTestId('list-row').first()).toHaveAttribute('data-id', /^n5-/)
+      // The sheet names the levels that are on it.
+      await expect(page.getByTestId('list-print-level')).toHaveText('Level: N5')
+      // A level that is not saved: said so, not 『nothing matches』; back to N5 the list is there.
+      await page.getByTestId('list-level').selectOption('N1')
+      await expect(page.getByTestId('list-missing')).toContainText(': N1.')
+      await expect(page.getByTestId('list-empty')).toHaveCount(0)
+      await page.getByTestId('list-level').selectOption('N5')
+      await expect(page.getByTestId('list-row').first()).toBeVisible()
+      await expect(page.getByTestId('list-missing')).toHaveCount(0)
+    }
+    await context.setOffline(false)
+    await page.reload()
+    await page.goto('./#/list/vocab')
+    await expect(page.getByTestId('list-row').first()).toBeVisible()
+    await expect(page.getByTestId('list-missing')).toHaveCount(0)
+    expect((await saved(page)).n1).toBe(1)
+    await context.setOffline(true)
+    await page.reload()
+    for (const kind of ['vocab', 'kanji', 'grammar']) {
+      await page.goto(`./#/list/${kind}`)
+      await page.getByTestId('list-sort').selectOption('reading')
+      expect(await levelsShown(), kind).toBe(5)
+      await expect(page.getByTestId('list-missing')).toHaveCount(0)
+    }
+    await context.setOffline(false)
+  })
+
   test('opening a level saves all of it', async ({ page, context }) => {
     await start(page)
     await page.goto('./#/level/N4')

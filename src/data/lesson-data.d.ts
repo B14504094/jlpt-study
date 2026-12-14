@@ -23,7 +23,7 @@ declare module 'virtual:lesson-data' {
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>
     /** The verbs and adjectives of a level. */
     conj: Record<Code, () => Promise<VocabItem[]>>
-    /** A level's search index: SearchDoc (src/lib/search.ts) without the level on each entry. */
+    /** A level's search index, which the lists use too: SearchDoc (src/lib/search.ts) without the level on each entry. */
     search: Record<Code, () => Promise<unknown[]>>
   }
 }

@@ -140,6 +140,73 @@ for (const s of SETUPS) {
       await noSideways(page)
     })
 
+    // The same for kanji and grammar, over every level.
+    for (const k of [
+      { kind: 'kanji', learned: ['n5-k-001', '日'], missed: 'n3-k-001', queries: ['食', 'しょく', 'shoku', s.lang === 'en' ? 'eat' : '吃'], finds: '食', key: 'on', min: 1500 },
+      { kind: 'grammar', learned: ['n5-g-001', 'です'], missed: 'n1-g-001', queries: ['てください', s.lang === 'en' ? 'please' : '請'], finds: 'てください', key: 'formation', min: 500 },
+    ]) {
+      test(`${k.kind}: filters, sorts, searches and marks over every level`, async ({ page }) => {
+        await start(page, s, {
+          cards: { [k.learned[0]]: { ef: 2.5, iv: 1, reps: 1, due: 0, lapses: 0 }, [k.missed]: { ef: 2.5, iv: 0, reps: 0, due: 0, lapses: 1 } },
+          mistakes: { [k.missed]: { n: 1, at: 1 } },
+        })
+        await page.goto(`./#/list/${k.kind}`)
+        await expect(rows(page)).toHaveCount(200)
+        await expect(page.getByTestId('list-pos')).toHaveCount(0)
+        const total = async () => Math.max(...(await page.getByTestId('list-count').innerText()).match(/\d+/g)!.map(Number))
+        const all = await total()
+        expect(all).toBeGreaterThan(k.min)
+        for (const col of ['head', 'meaning', 'lesson', 'level']) expect((await column(page, col)).every((x) => x.length > 0), col).toBe(true)
+        expect((await column(page, k.key)).some((x) => x.length > 0)).toBe(true)
+
+        // ✓ only on the learned one; Mistakes lists the other.
+        await page.getByTestId('list-status').selectOption('learned')
+        await expect(rows(page)).toHaveCount(1)
+        await expect(rows(page).first()).toHaveAttribute('data-id', k.learned[0])
+        await expect(rows(page).first()).toContainText(k.learned[1])
+        await expect(rows(page).first().locator('td[data-col="done"]')).toContainText('✓')
+        await page.getByTestId('list-status').selectOption('mistakes')
+        await expect(rows(page)).toHaveCount(1)
+        await expect(rows(page).first()).toHaveAttribute('data-id', k.missed)
+        await expect(rows(page).first().locator('td[data-col="done"]')).toHaveText('')
+        await page.getByTestId('list-status').selectOption('notLearned')
+        expect(await total()).toBe(all - 1)
+        await page.getByTestId('list-status').selectOption('all')
+
+        // Lesson range, then one level.
+        await page.getByTestId('list-from').selectOption('2')
+        await page.getByTestId('list-to').selectOption('2')
+        expect(new Set(await column(page, 'lesson'))).toEqual(new Set(['2']))
+        expect(new Set(await column(page, 'level'))).toEqual(new Set(['N5', 'N4', 'N3', 'N2', 'N1']))
+        await page.getByTestId('list-level').selectOption('N3')
+        await expect(page.locator('th[data-col="level"]')).toBeHidden()
+        expect(await page.$$eval('[data-testid="list-row"]', (rs) => rs.every((r) => r.getAttribute('data-id')?.startsWith('n3-')))).toBe(true)
+        await page.getByTestId('list-level').selectOption('all')
+        await expect.poll(total).toBe(all)
+
+        for (const q of k.queries) {
+          await page.getByTestId('list-search').fill(q)
+          await expect(page.locator('td[data-col="head"]').filter({ hasText: k.finds }).first(), q).toBeVisible()
+          expect(await total(), q).toBeLessThan(all / 4)
+        }
+        await page.getByTestId('list-search').fill('')
+
+        await page.getByTestId('list-sort').selectOption('level')
+        const byLevel = await column(page, 'level')
+        expect(byLevel).toEqual([...byLevel].sort((a, b) => b.localeCompare(a)))
+        await page.getByTestId('list-sort').selectOption('reading')
+        // Every level mixed, in あいうえお order.
+        expect(new Set(await column(page, 'level')).size).toBe(5)
+
+        // The sheet has every row.
+        await page.getByTestId('list-print').click()
+        await page.getByTestId('print-go').click()
+        expect(await prints(page)).toBe(1)
+        await expect(rows(page)).toHaveCount(all)
+        await noSideways(page)
+      })
+    }
+
     test('hides the readings and the meanings for a self-test', async ({ page }) => {
       await start(page, s)
       await page.goto('./#/list/vocab?level=N5')

@@ -1,13 +1,14 @@
 /**
  * The full lists (單字表) of words, kanji and grammar points: one row model for the three kinds, the
  * filters, the sort orders and which columns a screen or a printed sheet shows. Pure functions: the page
- * (pages/WordList.tsx) only draws what these return.
+ * (pages/WordList.tsx) only draws what these return. The rows are made from the search index (lib/search.ts), so
+ * a list loads one small file per level, not the lessons.
  */
 import { toHiragana } from 'wanakana'
-import { LEVELS, type GrammarPoint, type Kanji, type Level, type Localized, type Pos, type VocabItem } from '../data/schema.ts'
+import { LEVELS, type Level, type Localized, type Pos } from '../data/schema.ts'
 import { stripFurigana } from './furigana.ts'
-import { romaji } from './kana.ts'
-import { meaningText } from './questions.ts'
+import { meaningText } from './meaning.ts'
+import { readingsOf, type SearchDoc } from './search.ts'
 import { isLearned, type Card } from './srs.ts'
 
 export const LIST_KINDS = ['vocab', 'kanji', 'grammar'] as const
@@ -94,65 +95,68 @@ export interface ListRow {
 const kana = (s: string) => toHiragana(s.normalize('NFKC').toLowerCase(), { convertLongVowelMark: false })
 const compact = (s: string) => s.normalize('NFKC').toLowerCase().replace(/[\s　'’・]/g, '')
 
-export function vocabRow(v: VocabItem): ListRow {
-  const meaning = meaningText(v)
+const hay = (parts: readonly string[]) => parts.join('\n').toLowerCase()
+
+function vocabRow(d: SearchDoc): ListRow {
+  const reading = d.reading?.[0] ?? ''
   return {
-    kind: 'vocab',
-    id: v.id,
-    level: v.level,
-    lesson: v.lesson,
-    head: v.word,
-    reading: v.reading,
-    on: '',
-    kun: '',
-    formation: '',
-    meaning,
-    pos: v.pos,
-    verbGroup: v.verbGroup,
-    adjType: v.adjType,
-    sortKey: kana(v.reading),
-    hay: [v.word, ...(v.alt ?? []), kana(v.reading), compact(romaji(v.reading)), ...v.meanings.en, ...v.meanings.zhHant].join('\n').toLowerCase(),
+    ...rowBase(d, 'vocab'),
+    reading,
+    meaning: meaningText({ word: d.text, reading, alt: d.alt, meanings: { en: d.en, zhHant: d.zh } }),
+    pos: d.pos ?? [],
+    verbGroup: d.verbGroup,
+    adjType: d.adjType,
+    sortKey: kana(reading),
+    hay: hay([d.text, ...(d.alt ?? []), kana(reading), ...(d.romaji ?? []).map(compact), ...d.en, ...d.zh]),
   }
 }
 
-export function kanjiRow(k: Kanji): ListRow {
-  const first = k.kun[0]?.replace(/[.-]/g, '') ?? (k.on[0] ? toHiragana(k.on[0]) : k.char)
-  const readings = [...k.on.map((r) => kana(r)), ...k.kun.map((r) => r.replace(/[.-]/g, ''))]
+function kanjiRow(d: SearchDoc): ListRow {
+  const { on = [], kun = [] } = d
   return {
-    kind: 'kanji',
-    id: k.id,
-    level: k.level,
-    lesson: k.lesson,
-    head: k.char,
-    reading: '',
-    on: k.on.join('、'),
-    kun: k.kun.join('、'),
-    formation: '',
-    meaning: { en: k.meanings.en.join(', '), zhHant: k.meanings.zhHant.join('、') },
-    pos: [],
-    strokes: k.strokes,
-    sortKey: kana(first),
-    hay: [k.char, k.tw ?? '', ...readings, ...readings.map((r) => compact(romaji(r))), ...k.meanings.en, ...k.meanings.zhHant].join('\n').toLowerCase(),
+    ...rowBase(d, 'kanji'),
+    on: on.join('、'),
+    kun: kun.join('、'),
+    meaning: { en: d.en.join(', '), zhHant: d.zh.join('、') },
+    strokes: d.strokes,
+    sortKey: kana(kun[0]?.replace(/[.-]/g, '') ?? on[0] ?? d.text),
+    hay: hay([d.text, d.tw ?? '', ...readingsOf(d).map(kana), ...(d.romaji ?? []).map(compact), ...d.en, ...d.zh]),
   }
 }
 
-export function grammarRow(g: GrammarPoint): ListRow {
-  const pattern = stripFurigana(g.pattern)
+function grammarRow(d: SearchDoc): ListRow {
+  const head = stripFurigana(d.text)
+  const formation = d.formation ?? ''
   return {
-    kind: 'grammar',
-    id: g.id,
-    level: g.level,
-    lesson: g.lesson,
-    head: pattern,
-    reading: '',
-    on: '',
-    kun: '',
-    formation: stripFurigana(g.formation),
-    meaning: g.meaning,
-    pos: [],
-    sortKey: kana(pattern.replace(/^[〜~～…]+/, '')),
-    hay: [pattern, stripFurigana(g.formation), g.meaning.en, g.meaning.zhHant].join('\n').toLowerCase(),
+    ...rowBase(d, 'grammar'),
+    head,
+    formation,
+    sortKey: kana(head.replace(/^[〜~～…]+/, '')),
+    hay: hay([head, formation, ...d.en, ...d.zh]),
   }
+}
+
+const rowBase = (d: SearchDoc, kind: ListKind): ListRow => ({
+  kind,
+  id: d.id,
+  level: d.level,
+  lesson: d.lesson ?? 0,
+  head: d.text,
+  reading: '',
+  on: '',
+  kun: '',
+  formation: '',
+  meaning: { en: d.en[0], zhHant: d.zh[0] },
+  pos: [],
+  sortKey: '',
+  hay: '',
+})
+
+const ROW: Record<ListKind, (d: SearchDoc) => ListRow> = { vocab: vocabRow, kanji: kanjiRow, grammar: grammarRow }
+
+/** The rows of one list, from the index entries of any kind. */
+export function listRows(kind: ListKind, docs: readonly SearchDoc[]): ListRow[] {
+  return docs.filter((d) => d.type === kind).map(ROW[kind])
 }
 
 // ---- Filters ----

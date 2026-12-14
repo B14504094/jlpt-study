@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { flushSync } from 'react-dom'
 import { useNavigate, useParams, useSearchParams } from 'react-router'
-import { availableLevels, loadAll, loadLevel, parseLevelParam, useLoad, vocabLessonName, type LevelData } from '../data/index.ts'
+import { availableLevels, loadDocs, parseLevelParam, useLoad, vocabLessonName, type LoadedDocs } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import {
@@ -13,17 +13,15 @@ import {
   STATUSES,
   columnLabelKey,
   filterRows,
-  grammarRow,
   isListKind,
   isRowLearned,
-  kanjiRow,
   listColumns,
+  listRows,
   maxLesson,
   pairRows,
   screenColumns,
   sortRows,
   toggleColumn,
-  vocabRow,
   type ColumnId,
   type ListFilter,
   type ListKind,
@@ -48,29 +46,27 @@ export function WordListPage() {
 
 function WordListLoader({ kind }: { kind: ListKind }) {
   const t = useT()
-  // One level's data when the list is of one level; every level (several MB) only for 『all levels』.
+  // The search index of the level, or of every level for 『all levels』: one small file each, no lessons.
   const [params] = useSearchParams()
   const asked = parseLevelParam(params.get('level') ?? undefined)
   const level = asked && availableLevels.includes(asked) ? asked : undefined
-  const state = useLoad(`list-${level ?? 'all'}`, () => (level ? loadLevel(level).then((d) => [d]) : loadAll()))
+  const state = useLoad(`list-${level ?? 'all'}`, () => loadDocs(level ? [level] : availableLevels))
   // While another level loads, the list stays (with its filters) instead of a spinner.
-  const [shown, setShown] = useState<LevelData[]>()
+  const [shown, setShown] = useState<LoadedDocs>()
   useEffect(() => {
     if (state.status === 'ready') setShown(state.data)
   }, [state])
-  const levels = state.status === 'ready' ? state.data : shown
+  // A level that does not load (offline, not saved) is named above the list, whose filters stay; only a page that
+  // never showed a list is an error page.
+  const loaded = state.status === 'ready' ? state.data : state.status === 'error' && shown && level ? { docs: [], missing: [level] } : shown
   return (
     <div data-testid="word-list-page" aria-busy={state.status === 'loading' || undefined}>
       <div className="print:hidden">
         <PageHeader title={t(`list.title.${kind}` as Key)} back="/learn" />
       </div>
-      {levels ? <WordListBody key={kind} kind={kind} levels={levels} /> : <Loaded state={state}>{(data) => <WordListBody key={kind} kind={kind} levels={data} />}</Loaded>}
+      {loaded ? <WordListBody key={kind} kind={kind} docs={loaded.docs} missing={loaded.missing} /> : <Loaded state={state}>{() => null}</Loaded>}
     </div>
   )
-}
-
-function rowsOf(kind: ListKind, levels: readonly LevelData[]): ListRow[] {
-  return levels.flatMap((l) => (kind === 'vocab' ? l.vocab.map(vocabRow) : kind === 'kanji' ? l.kanji.map(kanjiRow) : l.grammar.map(grammarRow)))
 }
 
 const selectClass =
@@ -101,7 +97,7 @@ function Check({ label, checked, onChange, testid, disabled }: { label: string; 
   )
 }
 
-function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] }) {
+function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) {
   const t = useT()
   const lang = useLang()
   const navigate = useNavigate()
@@ -122,7 +118,7 @@ function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] })
   const [printing, setPrinting] = useState(false)
   const [limit, setLimit] = useState(PAGE)
 
-  const all = useMemo(() => rowsOf(kind, levels), [kind, levels])
+  const all = useMemo(() => listRows(kind, docs), [kind, docs])
   const lessons = maxLesson(all, level)
   const full: ListFilter = { ...filter, level }
   const shown = useMemo(
@@ -240,7 +236,9 @@ function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] })
     ))
 
   const compactSheet = printing && compact
-  const level_ = level === 'all' ? t('list.sheet.allLevels') : t('list.sheet.level', { level })
+  // The sheet says 『all levels』 only when they all are on it.
+  const level_ =
+    level !== 'all' ? t('list.sheet.level', { level }) : missing.length ? t('list.sheet.level', { level: availableLevels.filter((l) => !missing.includes(l)).join(t('offline.sep')) }) : t('list.sheet.allLevels')
 
   return (
     <div>
@@ -354,6 +352,12 @@ function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] })
           </fieldset>
         </Card>
 
+        {missing.length > 0 && (
+          <p role="status" className="mt-3 text-sm text-slate-600 dark:text-slate-300" data-testid="list-missing">
+            {t('list.missing', { levels: missing.join(t('offline.sep')) })}
+          </p>
+        )}
+
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <Button onClick={() => setPrintOpen((o) => !o)} aria-expanded={printOpen} data-testid="list-print">
             {t('list.print')}
@@ -412,7 +416,7 @@ function WordListBody({ kind, levels }: { kind: ListKind; levels: LevelData[] })
           </p>
         </div>
 
-        {shown.length === 0 ? (
+        {docs.length === 0 ? null : shown.length === 0 ? (
           <p className="rounded-2xl surface p-6 text-center text-slate-600 dark:text-slate-300" data-testid="list-empty">
             {t('list.empty')}
           </p>

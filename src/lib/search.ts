@@ -1,12 +1,13 @@
 /**
  * Search over vocabulary, grammar, kanji and topics by kanji, kana, romaji, English or Chinese.
  *
- * The data plugin (scripts/vite-lesson-data.ts) writes a compact index per level with `searchDocs`: only what a
- * search matches on, the romaji worked out once at build time. The Search page loads the five index files (not
- * every lesson) and the full items only for the results it shows.
+ * The data plugin (scripts/vite-lesson-data.ts) writes a compact index per level with `searchDocs`: what a search
+ * matches on, the romaji worked out once at build time, and what the word, kanji and grammar lists show besides
+ * (src/lib/wordList.ts). The Search page loads the five index files (not every lesson) and the full items only for
+ * the results it shows; the lists load nothing but the index of their levels.
  */
 import { isKana, toHiragana, toRomaji } from 'wanakana'
-import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../data/schema.ts'
+import type { GrammarPoint, Kanji, Level, Localized, Pos, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
 import { readingOf, stripFurigana } from './furigana.ts'
 import { romaji } from './kana.ts'
@@ -25,12 +26,24 @@ export interface SearchDoc {
   text: string
   /** Other written forms of a word. */
   alt?: string[]
-  /** Readings as written: a word's kana, a kanji's on and kun, a topic name's kana. */
+  /** Readings as written: a word's kana, a topic name's kana. A kanji's are its `on` and `kun` (see `readingsOf`). */
   reading?: string[]
   /** The readings in romaji: as spelled, and for a particle は / へ / を as said (konnichiha, konnichiwa). */
   romaji?: string[]
   en: string[]
   zh: string[]
+  // Only for the lists:
+  /** A word's parts of speech, verb group and adjective type. */
+  pos?: Pos[]
+  verbGroup?: 1 | 2 | 3
+  adjType?: 'i' | 'na'
+  /** A kanji's readings as written (た.べる), its Taiwan form where that differs, and its strokes. */
+  on?: string[]
+  kun?: string[]
+  tw?: string
+  strokes?: number
+  /** How a grammar point is formed, as plain text. */
+  formation?: string
 }
 
 /** A topic and the sections it has at one level, for the index. */
@@ -50,6 +63,9 @@ const uniq = <T>(xs: T[]) => [...new Set(xs)]
 /** A kanji reading without its okurigana dot and affix dashes: た.べる → たべる. */
 const kanjiReading = (r: string) => r.replace(/[.\-－]/g, '')
 
+/** An entry's readings as a search matches and shows them; a kanji's without okurigana dots and dashes. */
+export const readingsOf = (d: Pick<SearchDoc, 'reading' | 'on' | 'kun'>): string[] => d.reading ?? uniq([...(d.on ?? []), ...(d.kun ?? [])].map(kanjiReading).filter(Boolean))
+
 const romajiOf = (reading: string) => toRomaji(hira(reading)).toLowerCase()
 
 /** The index entries of some items (build time). Empty optional fields are left out to keep the files small. */
@@ -68,14 +84,29 @@ export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterabl
       romaji: uniq([toRomaji(strip(v.reading)), romaji(v.reading, particles[v.id])].map((r) => r.toLowerCase())),
       en: v.meanings.en,
       zh: v.meanings.zhHant,
+      pos: v.pos,
+      ...(v.verbGroup ? { verbGroup: v.verbGroup } : {}),
+      ...(v.adjType ? { adjType: v.adjType } : {}),
     })
   }
   for (const g of src.grammar ?? []) {
-    out.push({ id: g.id, type: 'grammar', level: g.level, lesson: g.lesson, text: g.pattern, romaji: [toRomaji(strip(g.pattern)).toLowerCase()], en: [g.meaning.en], zh: [g.meaning.zhHant] })
+    out.push({ id: g.id, type: 'grammar', level: g.level, lesson: g.lesson, text: g.pattern, romaji: [toRomaji(strip(g.pattern)).toLowerCase()], en: [g.meaning.en], zh: [g.meaning.zhHant], formation: stripFurigana(g.formation) })
   }
   for (const k of src.kanji ?? []) {
-    const reading = uniq([...k.on, ...k.kun].map(kanjiReading).filter(Boolean))
-    out.push({ id: k.id, type: 'kanji', level: k.level, lesson: k.lesson, text: k.char, reading, romaji: uniq(reading.map(romajiOf)), en: k.meanings.en, zh: k.meanings.zhHant })
+    out.push({
+      id: k.id,
+      type: 'kanji',
+      level: k.level,
+      lesson: k.lesson,
+      text: k.char,
+      ...(k.on.length ? { on: k.on } : {}),
+      ...(k.kun.length ? { kun: k.kun } : {}),
+      romaji: uniq(readingsOf(k).map(romajiOf)),
+      en: k.meanings.en,
+      zh: k.meanings.zhHant,
+      ...(k.tw && k.tw !== k.char ? { tw: k.tw } : {}),
+      strokes: k.strokes,
+    })
   }
   for (const t of src.topics ?? []) {
     if (t.page) {
@@ -130,7 +161,7 @@ export function prepareIndex(docs: Iterable<SearchDoc>): SearchIndex {
       doc,
       forms,
       // A grammar pattern is matched in kana too (〜てください by てください).
-      kana: doc.type === 'grammar' ? [hira(doc.text)] : (doc.reading ?? []).map(hira),
+      kana: doc.type === 'grammar' ? [hira(doc.text)] : readingsOf(doc).map(hira),
       romaji: doc.romaji ?? [],
       // Dictionary style: a word's glosses without a leading "to ", so "to eat" and "eat" find 食べる.
       en: doc.type === 'grammar' || doc.type === 'topic' ? doc.en.map(lower) : doc.en.map((g) => lower(g).replace(/^to /, '')),

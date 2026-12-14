@@ -1,7 +1,7 @@
 /** A word's meaning as questions show it. */
 import type { Localized, VocabItem } from '../data/schema.ts'
 
-export function meaningText(v: VocabItem): Localized {
+export function meaningText(v: Pick<VocabItem, 'word' | 'reading' | 'alt' | 'meanings'>): Localized {
   // A Chinese gloss that is just the Japanese word again (午後: 下午；午後) gives the answer away in a
   // meaning-to-word question and teaches nothing: leave it out when another gloss remains.
   const own = new Set([v.word, v.reading, ...(v.alt ?? [])])

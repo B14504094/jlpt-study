@@ -1090,6 +1090,7 @@
   "list.hideMeaning": "隱藏意思",
   "list.count": "顯示 {n} 項，共 {m} 項",
   "list.empty": "沒有符合條件的項目。",
+  "list.missing": "這些級別沒有存到這台裝置，因此不在表中：{levels}。連上網路後即可查看。",
   "list.more": "再顯示 {n} 項",
   "list.col.head.vocab": "單字",
   "list.col.head.kanji": "漢字",
