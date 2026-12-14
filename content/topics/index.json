@@ -9,8 +9,25 @@
       "zhHant": "發音"
     },
     "summary": {
-      "en": "Long vowels, the small っ, ん, whispered vowels and the basics of pitch accent.",
-      "zhHant": "長音、促音「っ」、撥音「ん」、母音無聲化，以及高低重音的基礎。"
+      "en": "Beats, long vowels, the small っ and ん.",
+      "zhHant": "日語的拍、長音、促音「っ」和撥音「ん」。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "pitch-accent",
+    "group": "foundations",
+    "module": 2,
+    "ja": "{高低|こうてい}アクセントと{無声化|むせいか}",
+    "title": {
+      "en": "Pitch accent and whispered vowels",
+      "zhHant": "高低重音與母音無聲化"
+    },
+    "summary": {
+      "en": "High and low beats, words told apart only by pitch, and the vowels that are whispered.",
+      "zhHant": "音調的高低、只靠高低音區分的詞，以及會無聲化的母音。"
     },
     "levels": [
       "N5"
@@ -60,8 +77,8 @@
       "zhHant": "助詞"
     },
     "summary": {
-      "en": "Every particle and its uses, with the pairs that are easy to mix up: は and が, に and で, に and へ.",
-      "zhHant": "每個助詞的用法，以及容易混淆的組合：「は」和「が」、「に」和「で」、「に」和「へ」。"
+      "en": "The particles that build the sentence, は, が and を first, and the pairs that are easy to mix up.",
+      "zhHant": "構成句子的助詞，從「は」「が」「を」開始，以及容易混淆的組合。"
     },
     "levels": [
       "N5",
@@ -72,17 +89,73 @@
     ]
   },
   {
+    "id": "particles-place",
+    "group": "core",
+    "module": 6,
+    "ja": "{場所|ばしょ}と{時間|じかん}の{助詞|じょし}",
+    "title": {
+      "en": "Particles of place and time",
+      "zhHant": "表示地點與時間的助詞"
+    },
+    "summary": {
+      "en": "に, へ, で, から and まで: where something is, where it happens, where it goes, from when until when.",
+      "zhHant": "「に」「へ」「で」「から」「まで」：在哪裡、在哪裡做、往哪裡去、從何時到何時。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
+    "id": "particles-linking",
+    "group": "core",
+    "module": 6,
+    "ja": "{並|なら}べる{助詞|じょし}と{限|かぎ}る{助詞|じょし}",
+    "title": {
+      "en": "Particles that link, list and limit",
+      "zhHant": "連接、列舉與限定的助詞"
+    },
+    "summary": {
+      "en": "と, や, も, から (because), より, だけ, ばかり and the others that join, give examples, compare or limit.",
+      "zhHant": "「と」「や」「も」、表示原因的「から」、「より」「だけ」「ばかり」等，用來連接、舉例、比較或限定。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N1"
+    ]
+  },
+  {
     "id": "numbers",
     "group": "core",
     "module": 7,
-    "ja": "{数字|すうじ}と{助数詞|じょすうし}",
+    "ja": "{数字|すうじ}と{時間|じかん}",
     "title": {
-      "en": "Numbers and counters",
-      "zhHant": "數字與量詞"
+      "en": "Numbers and time",
+      "zhHant": "數字與時間"
     },
     "summary": {
-      "en": "Numbers, counters and their sound changes, dates, days of the month, time, ages and money.",
-      "zhHant": "數字、量詞與音變，日期、每月的日子、時間、年齡和金額。"
+      "en": "Numbers from 0 to 99 and far beyond, prices, phone numbers, clock times, dates, days of the week and lengths of time.",
+      "zhHant": "從 0～99 到很大的數字，以及價錢、電話號碼、時刻、日期、星期和時間長度。"
+    },
+    "levels": [
+      "N5",
+      "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "counters",
+    "group": "core",
+    "module": 7,
+    "ja": "{助数詞|じょすうし}",
+    "title": {
+      "en": "Counters",
+      "zhHant": "量詞"
+    },
+    "summary": {
+      "en": "つ, {人|にん}, {本|ほん}, {枚|まい}, {匹|ひき}, {冊|さつ} and the other counters with their sound changes, ages, and the words that go around a number.",
+      "zhHant": "「つ」「{人|にん}」「{本|ほん}」「{枚|まい}」「{匹|ひき}」「{冊|さつ}」等量詞和音變、年齡，以及搭配數量使用的說法。"
     },
     "levels": [
       "N5",
@@ -100,13 +173,30 @@
       "zhHant": "「こそあど」指示詞"
     },
     "summary": {
-      "en": "これ, それ, あれ, どれ and their relatives: pointing at things, places, directions and kinds.",
-      "zhHant": "「これ、それ、あれ、どれ」系列：指東西、地點、方向和種類的說法。"
+      "en": "これ, それ, あれ, どれ and their relatives: pointing at things, near, far or known to both speakers.",
+      "zhHant": "「これ、それ、あれ、どれ」系列：指近處、遠處，或雙方都知道的事物。"
     },
     "levels": [
       "N5",
       "N4",
       "N3"
+    ]
+  },
+  {
+    "id": "kosoado-places",
+    "group": "core",
+    "module": 8,
+    "ja": "ここ・こちら・そう",
+    "title": {
+      "en": "ここ, こちら and そう: places, directions and replies",
+      "zhHant": "「ここ」「こちら」「そう」：地點、方向與回應"
+    },
+    "summary": {
+      "en": "Pointing at places and directions, the polite and casual forms, and replies with そう.",
+      "zhHant": "指地點和方向的說法、禮貌與口語的形式，以及用「そう」回應。"
+    },
+    "levels": [
+      "N5"
     ]
   },
   {
@@ -119,12 +209,29 @@
       "zhHant": "疑問詞"
     },
     "summary": {
-      "en": "What, who, when, where, why, how and how many, and what they become with か and も.",
-      "zhHant": "什麼、誰、何時、哪裡、為什麼、怎麼、多少，以及加上「か」「も」之後的意思。"
+      "en": "What, who, when, where and which, and how a question is built.",
+      "zhHant": "什麼、誰、何時、哪裡、哪一個，以及疑問句的組成方式。"
     },
     "levels": [
       "N5",
       "N4"
+    ]
+  },
+  {
+    "id": "question-how",
+    "group": "core",
+    "module": 8,
+    "ja": "どう・なぜ・いくつ",
+    "title": {
+      "en": "How, why, how many",
+      "zhHant": "疑問詞：怎麼、為什麼、多少"
+    },
+    "summary": {
+      "en": "Asking how, why, how much and how many, and what question words become with か and も.",
+      "zhHant": "問怎麼樣、為什麼、多少錢、幾個，以及疑問詞加上「か」「も」之後的意思。"
+    },
+    "levels": [
+      "N5"
     ]
   },
   {
@@ -137,14 +244,32 @@
       "zhHant": "接續詞"
     },
     "summary": {
-      "en": "Words that join sentences: adding, contrasting, giving reasons and results, changing the subject.",
-      "zhHant": "連接句子的詞：補充、轉折、原因與結果、轉換話題。"
+      "en": "Words that join sentences: adding a point, choosing between two, saying it another way, changing the subject.",
+      "zhHant": "連接句子的詞：補充、二選一、換個說法、轉換話題。"
     },
     "levels": [
       "N5",
       "N4",
       "N3",
       "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "conjunctions-contrast",
+    "group": "core",
+    "module": 8,
+    "ja": "{逆接|ぎゃくせつ}と{理由|りゆう}の{接続詞|せつぞくし}",
+    "title": {
+      "en": "Conjunctions of contrast and reason",
+      "zhHant": "轉折與因果的接續詞"
+    },
+    "summary": {
+      "en": "Words that turn the sentence around, give a reason or lead to a result.",
+      "zhHant": "表示轉折、說明理由或帶出結果的接續詞。"
+    },
+    "levels": [
+      "N4",
       "N1"
     ]
   },
@@ -164,6 +289,24 @@
     "levels": [
       "N5",
       "N4",
+      "N3"
+    ]
+  },
+  {
+    "id": "ending-combinations",
+    "group": "core",
+    "module": 8,
+    "ja": "{終助詞|しゅうじょし}の{組|く}み{合|あ}わせと{語調|ごちょう}",
+    "title": {
+      "en": "Combined endings and tone of voice",
+      "zhHant": "句尾語氣詞的組合與語調"
+    },
+    "summary": {
+      "en": "よね and longer stacks, rising and falling intonation, and who says わ, ぞ, ぜ and さ.",
+      "zhHant": "「よね」等組合、上揚與下降的語調，以及誰會說「わ」「ぞ」「ぜ」「さ」。"
+    },
+    "levels": [
+      "N5",
       "N3"
     ]
   },
@@ -215,14 +358,32 @@
       "zhHant": "敬語"
     },
     "summary": {
-      "en": "Polite, respectful and humble language, the special verbs, and set phrases for work, e-mail and the phone.",
-      "zhHant": "丁寧語、尊敬語和謙讓語，特殊敬語動詞，以及職場、電子郵件和電話的固定說法。"
+      "en": "Polite, respectful and humble language, the special verbs, and the prefixes お and ご.",
+      "zhHant": "丁寧語、尊敬語和謙讓語，特殊敬語動詞，以及接頭語「お」和「ご」。"
     },
     "levels": [
       "N5",
       "N4",
       "N3",
       "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "keigo-situations",
+    "group": "core",
+    "module": 11,
+    "ja": "{場面|ばめん}で{使|つか}う{敬語|けいご}",
+    "title": {
+      "en": "Keigo for people, shops and formal occasions",
+      "zhHant": "稱呼與各種場合的敬語"
+    },
+    "summary": {
+      "en": "Names and family words, phrases for shops, and the fixed wording of letters, announcements and speeches.",
+      "zhHant": "人名和家人的稱呼、商店用語，以及書信、廣播和致詞的固定說法。"
+    },
+    "levels": [
+      "N5",
       "N1"
     ]
   },
@@ -236,13 +397,31 @@
       "zhHant": "口語與縮約形"
     },
     "summary": {
-      "en": "How friends really talk: dropped particles, contractions such as ちゃう and なきゃ, and spoken style compared with written style.",
-      "zhHant": "朋友之間實際的說法：省略助詞、「ちゃう」「なきゃ」等縮約形，以及口語和書面語的差別。"
+      "en": "How friends really talk: plain forms, dropped particles and contractions such as ちゃう and なきゃ.",
+      "zhHant": "朋友之間實際的說法：普通形、省略助詞，以及「ちゃう」「なきゃ」等縮約形。"
     },
     "levels": [
       "N5",
       "N4",
       "N3",
+      "N2"
+    ]
+  },
+  {
+    "id": "casual-register",
+    "group": "core",
+    "module": 12,
+    "ja": "{話|はな}し{言葉|ことば}の{使|つか}い{分|わ}け",
+    "title": {
+      "en": "Who speaks casually, and when",
+      "zhHant": "口語的對象與場合"
+    },
+    "summary": {
+      "en": "When casual speech is fine, when it is not, and what the way of speaking tells you about the speaker.",
+      "zhHant": "什麼時候可以用口語、什麼時候不行，以及從說話方式看出說話者是誰。"
+    },
+    "levels": [
+      "N5",
       "N2"
     ]
   },
@@ -268,17 +447,35 @@
     ]
   },
   {
+    "id": "onomatopoeia-forms",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{擬態語|ぎたいご}の{形|かたち}と{使|つか}い{方|かた}",
+    "title": {
+      "en": "Onomatopoeia: shapes, pairs and usage",
+      "zhHant": "擬聲擬態語的形式與用法"
+    },
+    "summary": {
+      "en": "Pairs such as さらさら and ざらざら, one root in several shapes, and what can follow each word.",
+      "zhHant": "「さらさら」和「ざらざら」等成對的詞、同一詞根的不同形狀，以及後面可以接什麼。"
+    },
+    "levels": [
+      "N3",
+      "N2"
+    ]
+  },
+  {
     "id": "idioms",
     "group": "expressions",
     "module": 13,
     "ja": "{慣用句|かんようく}",
     "title": {
-      "en": "Idioms and set phrases",
-      "zhHant": "慣用句與固定搭配"
+      "en": "Idioms",
+      "zhHant": "慣用句"
     },
     "summary": {
-      "en": "Fixed combinations of words whose meaning you cannot guess from the parts.",
-      "zhHant": "固定搭配的說法，意思往往無法從字面直接推測。"
+      "en": "Expressions whose meaning you cannot guess from the parts, many of them with a part of the body.",
+      "zhHant": "無法從字面推測意思的說法，其中很多和身體部位有關。"
     },
     "levels": [
       "N5",
@@ -286,6 +483,24 @@
       "N3",
       "N2",
       "N1"
+    ]
+  },
+  {
+    "id": "set-phrases",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{決|き}まった{言|い}い{方|かた}",
+    "title": {
+      "en": "Set phrases and word partners",
+      "zhHant": "固定搭配"
+    },
+    "summary": {
+      "en": "Verbs and nouns that always go together, everyday and at work, and phrases that only look like Chinese.",
+      "zhHant": "日常和職場中總是一起出現的名詞與動詞，以及看起來像中文、意思卻不同的說法。"
+    },
+    "levels": [
+      "N5",
+      "N2"
     ]
   },
   {
@@ -307,6 +522,24 @@
       "N3",
       "N2",
       "N1"
+    ]
+  },
+  {
+    "id": "proverbs-compared",
+    "group": "expressions",
+    "module": 13,
+    "ja": "ことわざの{由来|ゆらい}と{使|つか}い{方|かた}",
+    "title": {
+      "en": "Proverbs: next to Chinese, and how to use them",
+      "zhHant": "諺語：和中文的異同與用法"
+    },
+    "summary": {
+      "en": "Japanese proverbs beside their Chinese relatives, and how to quote them in speech and writing.",
+      "zhHant": "把日本諺語和中文的說法放在一起比較，並說明在談話和文章裡怎麼引用。"
+    },
+    "levels": [
+      "N3",
+      "N2"
     ]
   },
   {
@@ -358,14 +591,33 @@
       "zhHant": "容易混淆的詞"
     },
     "summary": {
-      "en": "Words that sound the same, kanji that look alike, and near-synonyms with different uses.",
-      "zhHant": "同音詞、長得很像的漢字，以及意思相近但用法不同的詞。"
+      "en": "Words that sound the same or look the same but mean different things.",
+      "zhHant": "發音相同或字形相似，意思卻不同的詞。"
     },
     "levels": [
       "N5",
       "N4",
       "N3",
       "N2",
+      "N1"
+    ]
+  },
+  {
+    "id": "near-synonyms",
+    "group": "expressions",
+    "module": 13,
+    "ja": "{似|に}ている{言葉|ことば}の{使|つか}い{分|わ}け",
+    "title": {
+      "en": "Near-synonyms and look-alikes",
+      "zhHant": "近義詞與形近詞"
+    },
+    "summary": {
+      "en": "Words close in meaning, and kanji or compounds that look alike, with the use of each.",
+      "zhHant": "意思相近的詞、長得很像的漢字和漢字詞，以及各自的用法。"
+    },
+    "levels": [
+      "N5",
+      "N3",
       "N1"
     ]
   }

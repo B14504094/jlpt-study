@@ -336,7 +336,7 @@ async function offline(browser: Browser): Promise<void> {
         return undefined
       },
     ],
-    ['topic: pronunciation', '#/topic/pronunciation?level=N5', '[data-testid="pitch"]'],
+    ['topic: pitch accent', '#/topic/pitch-accent?level=N5', '[data-testid="pitch"]'],
     ['topic: keigo N1', '#/topic/keigo?level=N1', 'main h2'],
     ['test guide N5', '#/guide/N5', 'main h2'],
     ['reading passage', '#/reading/n5-rd-001', '[data-testid="passage"]'],

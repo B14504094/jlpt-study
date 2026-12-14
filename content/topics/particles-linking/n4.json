@@ -1,0 +1,210 @@
+{
+  "topic": "particles-linking",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "shika-bakari",
+      "title": { "en": "Only: だけ, しか〜ない, ばかり", "zhHant": "『只』的說法：「だけ」「しか〜ない」「ばかり」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "しか also means \"only\", but it always goes with a negative verb, even though the meaning is not negative: {千円|せんえん}しかありません \"I only have 1,000 yen\". Compared with だけ, しか stresses that the amount is small or not enough. Like だけ, it replaces が and を; other particles stay in front of it: {日本語|にほんご}は{学校|がっこう}でしか{話|はな}しません \"I only speak Japanese at school\".",
+            "zhHant": "「しか」也是『只』的意思，但後面一定接否定，雖然意思並不是否定：「{千円|せんえん}しかありません」是『只有一千日圓』。和「だけ」相比，「しか」強調數量少、不夠。和「だけ」一樣，「しか」會取代「が」和「を」；其他助詞則留在它前面：「{日本語|にほんご}は{学校|がっこう}でしか{話|はな}しません」是『我只有在學校才說日語』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ばかり after a noun means \"nothing but\" or \"all the time\": someone does one thing too much, so it often sounds like a complaint. {弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいます \"My little brother reads nothing but comics\". After the て-form it works the same way: {遊|あそ}んでばかりいる \"do nothing but play\". Do not confuse it with たばかり (\"have just done\"), which follows the た-form and is about time.",
+            "zhHant": "「ばかり」接在名詞後面，表示『光是、老是』：某人一直做同一件事，做得太多，所以常帶有抱怨的語氣。「{弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいます」是『我弟弟光看漫畫』。接在「て」形後面也一樣：「{遊|あそ}んでばかりいる」是『一天到晚只會玩』。不要和接在「た」形後面、表示時間的「たばかり」（剛剛做完）搞混。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Feeling", "zhHant": "語感" }
+          ],
+          "rows": [
+            ["{朝|あさ}はコーヒーだけ{飲|の}みました。", { "en": "In the morning I only had coffee.", "zhHant": "早上我只喝了咖啡。" }, { "en": "neutral: just a fact", "zhHant": "中性：只是陳述事實" }],
+            ["{朝|あさ}はコーヒーしか{飲|の}みませんでした。", { "en": "In the morning I had nothing but coffee.", "zhHant": "早上我只喝了咖啡而已。" }, { "en": "only that, and it was not much", "zhHant": "只有那樣，覺得很少" }],
+            ["{朝|あさ}はいつもコーヒーばかり{飲|の}んでいます。", { "en": "In the morning I always drink nothing but coffee.", "zhHant": "早上我總是光喝咖啡。" }, { "en": "too much of one thing", "zhHant": "同一樣東西太多" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-linking-01",
+          "ja": "{財布|さいふ}に{五百円|ごひゃくえん}（　）ありません。",
+          "options": ["しか", "だけ", "ずつ", "まで"],
+          "answer": 0,
+          "translation": { "en": "I only have 500 yen in my wallet.", "zhHant": "我的錢包裡只有五百日圓。" },
+          "explain": {
+            "en": "The verb is negative (ありません) but the meaning is \"only\", so しか. だけ goes with an affirmative verb: {五百円|ごひゃくえん}だけあります. ずつ means \"each\", and まで makes no sense here.",
+            "zhHant": "動詞是否定形「ありません」，意思卻是『只有』，所以用「しか」。「だけ」要接肯定：「{五百円|ごひゃくえん}だけあります」。「ずつ」是『各、每』，「まで」在這裡說不通。"
+          }
+        },
+        {
+          "id": "n4-q-particles-linking-02",
+          "ja": "{弟|おとうと}は{野菜|やさい}を{食|た}べないで、{肉|にく}（　）{食|た}べています。",
+          "options": ["ばかり", "しか", "ずつ", "ほど"],
+          "answer": 0,
+          "translation": { "en": "My little brother doesn't eat vegetables; he eats nothing but meat.", "zhHant": "我弟弟不吃蔬菜，光吃肉。" },
+          "explain": {
+            "en": "ばかり says he eats meat all the time, too much. しか would need a negative verb ({肉|にく}しか{食|た}べません), ずつ means \"each\", and ほど is for degree and comparison.",
+            "zhHant": "「ばかり」表示他一直吃肉、吃得太多。「しか」後面要接否定（「{肉|にく}しか{食|た}べません」），「ずつ」是『各、每』，「ほど」用於程度和比較。"
+          }
+        },
+        {
+          "id": "n4-q-particles-linking-03",
+          "ask": { "en": "Which sentence says the speaker slept too little?", "zhHant": "哪一句表示說話者睡得太少？" },
+          "options": ["{昨日|きのう}は{三時間|さんじかん}しか{寝|ね}ませんでした。", "{昨日|きのう}は{十時間|じゅうじかん}も{寝|ね}ました。", "{昨日|きのう}は{寝|ね}てばかりいました。"],
+          "answer": 0,
+          "explain": {
+            "en": "しか with a negative stresses that the amount is small: \"only three hours\". も stresses that it is a lot, and 〜てばかりいる means doing nothing else.",
+            "zhHant": "「しか」加否定強調數量少：『只睡了三小時』。「も」強調數量多，「〜てばかりいる」是『一直都在…』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "amount-degree",
+      "title": { "en": "Amounts and degree: も, ずつ, ほど", "zhHant": "數量與程度：「も」「ずつ」「ほど」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "After a number, も does not mean \"also\". It stresses that the amount is large, more than you expected: {駅|えき}で{一時間|いちじかん}も{待|ま}ちました \"I waited at the station for a whole hour\". One + a counter + も with a negative verb means \"not even one\": {一度|いちど}も{行|い}ったことがありません \"I have never been there, not even once\".",
+            "zhHant": "接在數量後面的「も」不是『也』的意思，而是強調數量很多、超出預期：「{駅|えき}で{一時間|いちじかん}も{待|ま}ちました」是『在車站足足等了一個小時』。『一＋量詞＋「も」』接否定，表示『連一……都沒有』：「{一度|いちど}も{行|い}ったことがありません」是『一次都沒去過』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "ずつ means \"each\" or \"at a time\": {一人|ひとり}{二|ふた}つずつ \"two for each person\", {少|すこ}しずつ \"little by little\". ほど has two uses. After a number it means \"about\", a little more formal than ぐらい: {十分|じゅっぷん}ほど{待|ま}ってください. In A は B ほど〜ない it means \"A is not as … as B\": {今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くないです.",
+            "zhHant": "「ずつ」表示『各、每次』：「{一人|ひとり}{二|ふた}つずつ」是『每人各兩個』，「{少|すこ}しずつ」是『一點一點地』。「ほど」有兩個用法：接在數量後面表示『大約』，比「ぐらい」稍微正式：「{十分|じゅっぷん}ほど{待|ま}ってください」。用在「AはBほど〜ない」裡，表示『A沒有B那麼……』：「{今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くないです」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{昨日|きのう}は{十時間|じゅうじかん}も{寝|ね}ました。", "en": "Yesterday I slept for a whole ten hours.", "zhHant": "昨天我足足睡了十個小時。" },
+            { "ja": "この{薬|くすり}は{朝|あさ}と{晩|ばん}に{一|ひと}つずつ{飲|の}んでください。", "en": "Take one of these in the morning and one in the evening.", "zhHant": "這個藥請早晚各吃一顆。" },
+            { "ja": "{駅|えき}まで{歩|ある}いて{十分|じゅっぷん}ほどです。", "en": "It's about a ten-minute walk to the station.", "zhHant": "走到車站大約十分鐘。" },
+            { "ja": "{今日|きょう}は{昨日|きのう}ほど{寒|さむ}くないです。", "en": "Today isn't as cold as yesterday.", "zhHant": "今天沒有昨天那麼冷。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-linking-04",
+          "ask": { "en": "You are complaining that your friend kept you waiting a long time.", "zhHant": "你在抱怨朋友讓你等了很久。" },
+          "ja": "{駅|えき}で{一時間|いちじかん}（　）{待|ま}ったんですよ。",
+          "options": ["も", "だけ", "しか", "ずつ"],
+          "answer": 0,
+          "translation": { "en": "I waited at the station for a whole hour, you know.", "zhHant": "我在車站足足等了一個小時耶。" },
+          "explain": {
+            "en": "も after an amount stresses that it is a lot. だけ would make an hour sound short, しか needs a negative verb, and ずつ means \"each\".",
+            "zhHant": "接在數量後面的「も」強調數量很多。「だけ」會讓一個小時聽起來很短，「しか」後面要接否定，「ずつ」是『各、每』。"
+          }
+        },
+        {
+          "id": "n4-q-particles-linking-05",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{私|わたし}の{町|まち}は{東京|とうきょう}ほど{人|ひと}が{多|おお}くないです。",
+          "options": [
+            { "en": "My town doesn't have as many people as Tokyo.", "zhHant": "我住的城市人沒有東京那麼多。" },
+            { "en": "My town has more people than Tokyo.", "zhHant": "我住的城市人比東京多。" },
+            { "en": "My town has about as many people as Tokyo.", "zhHant": "我住的城市人和東京差不多。" },
+            { "en": "Tokyo doesn't have as many people as my town.", "zhHant": "東京的人沒有我住的城市那麼多。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A は B ほど〜ない means \"A is not as … as B\". A is my town; B, the one before ほど, is Tokyo. So Tokyo has more people.",
+            "zhHant": "「AはBほど〜ない」是『A沒有B那麼……』。A是我住的城市，B（「ほど」前面的）是東京，所以東京的人比較多。"
+          }
+        },
+        {
+          "id": "n4-q-particles-linking-06",
+          "ask": { "en": "Which sentence means \"I gave each child two sweets\"?", "zhHant": "哪一句的意思是『我給每個小孩各兩顆糖果』？" },
+          "options": [
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つずつあげました。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つもあげました。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つしかあげませんでした。",
+            "{子供|こども}たちにお{菓子|かし}を{二|ふた}つほどあげました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ずつ shares the amount out: two for each child. も stresses that two is a lot, しか〜ない says two was not much, and ほど means \"about two\".",
+            "zhHant": "「ずつ」表示平均分配：每個小孩各兩顆。「も」強調兩顆很多，「しか〜ない」表示只有兩顆、很少，「ほど」是『大約兩顆』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "toka-demo",
+      "title": { "en": "Giving examples: とか and でも", "zhHant": "舉例：「とか」和「でも」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N5, と gave a complete list and や gave a few examples. とか also gives examples, like や, but it belongs to conversation and is more flexible: it can follow verbs as well as nouns, and it often comes after the last item too: {休|やす}みの{日|ひ}は{掃除|そうじ}とか{洗濯|せんたく}とかをします \"On my days off I do things like cleaning and laundry\". In writing, use や instead.",
+            "zhHant": "N5 學過：「と」是完整列舉，「や」是舉出幾個例子。「とか」也是舉例，和「や」相似，但屬於口語，用法也比較靈活：除了名詞，也可以接在動詞後面，而且最後一項後面常常也加「とか」：「{休|やす}みの{日|ひ}は{掃除|そうじ}とか{洗濯|せんたく}とかをします」是『放假的時候會打掃、洗衣服之類的』。寫文章時要改用「や」。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "でも after a noun gives one example to make a suggestion or an invitation sound light: お{茶|ちゃ}でも{飲|の}みませんか \"How about some tea or something?\" The speaker does not insist on tea; it is just one idea. This でも does not mean \"but\" or \"even\".",
+            "zhHant": "「でも」接在名詞後面，舉出一個例子，讓建議或邀約聽起來比較輕鬆：「お{茶|ちゃ}でも{飲|の}みませんか」是『要不要喝個茶什麼的？』。說話者並不堅持一定要喝茶，只是提出一個想法。這個「でも」不是『但是』，也不是『連……都』。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Particle", "zhHant": "助詞" },
+            { "en": "Example", "zhHant": "例句" },
+            { "en": "What it says", "zhHant": "意思" },
+            { "en": "Style", "zhHant": "語體" }
+          ],
+          "rows": [
+            ["と", "ペンとノートを{買|か}いました。", { "en": "a complete list: a pen and a notebook, nothing else", "zhHant": "完整列舉：只有筆和筆記本" }, { "en": "any style", "zhHant": "各種場合" }],
+            ["や", "ペンやノートを{買|か}いました。", { "en": "examples: pens, notebooks and so on", "zhHant": "舉例：筆、筆記本等等" }, { "en": "speech and writing", "zhHant": "口語、書面都可以" }],
+            ["とか", "ペンとかノートとか{買|か}ったよ。", { "en": "examples, said casually", "zhHant": "舉例，口語說法" }, { "en": "conversation", "zhHant": "口語" }],
+            ["でも", "{映画|えいが}でも{見|み}に{行|い}こうか。", { "en": "one light example in a suggestion", "zhHant": "在建議中輕輕舉一個例子" }, { "en": "conversation", "zhHant": "口語" }]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-particles-linking-07",
+          "ja": "{少|すこ}し{休|やす}みましょう。コーヒー（　）{飲|の}みませんか。",
+          "options": ["でも", "ずつ", "ばかり", "まで"],
+          "answer": 0,
+          "translation": { "en": "Let's take a little break. How about a coffee or something?", "zhHant": "我們休息一下吧。要不要喝個咖啡什麼的？" },
+          "explain": {
+            "en": "でも after a noun offers coffee as one light idea. ずつ means \"each\", ばかり \"nothing but\", and まで does not fit an invitation.",
+            "zhHant": "接在名詞後面的「でも」把咖啡當作一個輕鬆的提議。「ずつ」是『各、每』，「ばかり」是『光是』，「まで」放在邀約裡說不通。"
+          }
+        },
+        {
+          "id": "n4-q-particles-linking-08",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{日曜日|にちようび}は、{掃除|そうじ}するとか{洗濯|せんたく}するとか、することがたくさんあるよ。",
+            "{日曜日|にちようび}は、{掃除|そうじ}するや{洗濯|せんたく}するや、することがたくさんあるよ。",
+            "{日曜日|にちようび}は、{掃除|そうじ}するも{洗濯|せんたく}するも、することがたくさんあるよ。"
+          ],
+          "answer": 0,
+          "translation": { "en": "On Sundays there's lots to do, like cleaning and doing the laundry.", "zhHant": "星期天要打掃、洗衣服什麼的，有很多事要做。" },
+          "explain": {
+            "en": "とか can follow verbs. や lists nouns only, and も cannot be used to give examples like this.",
+            "zhHant": "「とか」可以接在動詞後面。「や」只能列舉名詞；「も」不能這樣用來舉例。"
+          }
+        }
+      ]
+    }
+  ]
+}

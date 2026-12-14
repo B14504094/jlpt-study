@@ -21,8 +21,8 @@ const cardSchema = z.object({
 export const ExportSchema = z.object({
   app: z.literal('jlpt-study'),
   // Version 2: made after the N5 Sentence basics split; version 3: after the conjugation lessons and review
-  // steps were added. Older files are converted on import.
-  version: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  // steps were added; version 4: after the long topics were split. Older files are converted on import.
+  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),
   exportedAt: z.string(),
   settings: z
     .object({
@@ -77,7 +77,7 @@ export type ExportFile = z.infer<typeof ExportSchema>
 export function buildExport(progress: ProgressState, settings: SettingsState, now = new Date(), drill?: DrillSettings): ExportFile {
   return {
     app: 'jlpt-study',
-    version: 3,
+    version: 4,
     exportedAt: now.toISOString(),
     settings: { ...settings },
     ...(drill ? { drill: { ...drill } } : {}),

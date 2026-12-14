@@ -1,0 +1,345 @@
+{
+  "topic": "particles-linking",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "to-and-ya",
+      "title": { "en": "と, や and か: and, and so on, or", "zhHant": "「と」「や」「か」：和、等等、或" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "と joins nouns into a complete list: {机|つくえ}の{上|うえ}にペンとノートがあります means a pen and a notebook, and nothing else. や gives only some examples from a longer list, and is often closed with など \"and so on\": ペンやノートなど \"pens, notebooks and other things\". Both join nouns only, never verbs or sentences.",
+            "zhHant": "「と」連接名詞，表示完整列舉：「{机|つくえ}の{上|うえ}にペンとノートがあります」表示桌上只有筆和筆記本。「や」只舉出其中幾個例子，常和「など」（等等）一起用：「ペンやノートなど」是『筆、筆記本等等』。兩者都只能連接名詞，不能連接動詞或句子。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "と has two more jobs at N5. After a person it means \"(together) with\": {友達|ともだち}と{映画|えいが}を{見|み}ます. After the words someone says or thinks, it marks the quotation: {明日|あした}は{雨|あめ}だと{思|おも}います. や has neither of these uses.",
+            "zhHant": "「と」在 N5 還有兩個用法。接在人後面，表示『和……一起』：「{友達|ともだち}と{映画|えいが}を{見|み}ます」。接在說的話或想法後面，表示引用的內容：「{明日|あした}は{雨|あめ}だと{思|おも}います」。「や」沒有這兩種用法。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{冷蔵庫|れいぞうこ}に{卵|たまご}と{牛乳|ぎゅうにゅう}があります。", "en": "There are eggs and milk in the fridge (and that's all).", "zhHant": "冰箱裡有蛋和牛奶（只有這兩樣）。" },
+            { "ja": "{冷蔵庫|れいぞうこ}に{卵|たまご}や{牛乳|ぎゅうにゅう}などがあります。", "en": "There are eggs, milk and other things in the fridge.", "zhHant": "冰箱裡有蛋、牛奶等東西。" },
+            { "ja": "{日曜日|にちようび}に{家族|かぞく}と{海|うみ}に{行|い}きました。", "en": "On Sunday I went to the sea with my family.", "zhHant": "星期天我和家人去了海邊。" },
+            { "ja": "{先生|せんせい}は「{明日|あした}テストがあります」と{言|い}いました。", "en": "The teacher said, \"There's a test tomorrow.\"", "zhHant": "老師說：『明天有考試。』" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Between two nouns, か means \"or\": コーヒーか{紅茶|こうちゃ} \"coffee or tea\". At the end of a sentence it is the question marker you already know: {行|い}きますか。 To ask someone to choose between two things, put two questions side by side, each ending in か.",
+            "zhHant": "「か」放在兩個名詞之間，表示『或』：「コーヒーか{紅茶|こうちゃ}」是『咖啡或紅茶』。放在句尾時，就是大家熟悉的疑問助詞：「{行|い}きますか。」想請對方從兩者中選一個時，可以把兩個以「か」結尾的問句並列。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{明日|あした}か{明後日|あさって}、{電話|でんわ}します。", "en": "I'll call you tomorrow or the day after.", "zhHant": "我明天或後天打電話給你。" },
+            { "ja": "ペンか{鉛筆|えんぴつ}で{書|か}いてください。", "en": "Please write with a pen or a pencil.", "zhHant": "請用原子筆或鉛筆寫。" },
+            { "ja": "{電車|でんしゃ}で{行|い}きますか、バスで{行|い}きますか。", "en": "Are you going by train or by bus?", "zhHant": "你要搭電車去，還是搭公車去？" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-particles-linking-01",
+          "ask": { "en": "What does this sentence tell you?", "zhHant": "從這句話可以知道什麼？" },
+          "ja": "{部屋|へや}の{中|なか}に{犬|いぬ}や{猫|ねこ}がいます。",
+          "options": [
+            { "en": "The room has a dog, a cat and other animals too.", "zhHant": "房間裡有狗、貓，還有其他動物。" },
+            { "en": "The room has only a dog and a cat.", "zhHant": "房間裡只有狗和貓。" },
+            { "en": "The room has either a dog or a cat.", "zhHant": "房間裡有狗或貓其中一種。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "や picks out examples and suggests there is more. With と the list would be complete, and \"or\" would be か.",
+            "zhHant": "「や」只舉出幾個例子，暗示還有其他東西。用「と」才是完整列舉；『或』要用「か」。"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-02",
+          "ja": "{友達|ともだち}（　）{一緒|いっしょ}に{料理|りょうり}を{作|つく}ります。",
+          "options": ["と", "や", "に", "を"],
+          "answer": 0,
+          "translation": { "en": "I cook together with my friend.", "zhHant": "我和朋友一起做菜。" },
+          "explain": {
+            "en": "The person you do something with takes と, often followed by {一緒|いっしょ}に. や only lists nouns and never means \"with\".",
+            "zhHant": "一起做事的人用「と」表示，後面常接「{一緒|いっしょ}に」。「や」只用來列舉名詞，沒有『和……一起』的意思。"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-03",
+          "ask": {
+            "en": "Fill the blank so that the sentence means \"Shall we meet on Saturday or Sunday?\"",
+            "zhHant": "請填空，讓句子的意思是『我們星期六或星期天見面好嗎？』"
+          },
+          "ja": "{土曜日|どようび}（　）{日曜日|にちようび}に{会|あ}いませんか。",
+          "options": ["か", "へ", "を", "も"],
+          "answer": 0,
+          "explain": {
+            "en": "か between two nouns offers a choice: one or the other. へ marks a direction and を an object, and も would mean \"also\".",
+            "zhHant": "兩個名詞之間的「か」表示二選一。「へ」表示方向，「を」表示受詞，「も」則是『也』的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mo-also",
+      "title": { "en": "も: also, too", "zhHant": "「も」：也" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "も means \"also\" or \"too\". It takes the place of は, が or を: {私|わたし}も{学生|がくせい}です, {魚|さかな}も{食|た}べます. Other particles stay, and も is added after them: {日曜日|にちようび}にも, {公園|こうえん}でも, {友達|ともだち}とも. Used twice, A も B も means \"both A and B\", or \"neither A nor B\" with a negative verb.",
+            "zhHant": "「も」表示『也』。它會取代「は」「が」「を」：「{私|わたし}も{学生|がくせい}です」「{魚|さかな}も{食|た}べます」。其他助詞則保留，把「も」加在後面：「{日曜日|にちようび}にも」「{公園|こうえん}でも」「{友達|ともだち}とも」。重複使用的「AもBも」表示『A和B都』，後面接否定時是『A和B都不』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "After a question word, も means something else: だれも, {何|なに}も and どこにも with a negative mean \"nobody\", \"nothing\" and \"nowhere\". This is explained in the topic How, why, how many.",
+            "zhHant": "接在疑問詞後面時，「も」的意思不一樣：「だれも」「{何|なに}も」「どこにも」接否定，表示『誰都不』『什麼都不』『哪裡都不』。詳見『疑問詞：怎麼、為什麼、多少』主題。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{兄|あに}は{医者|いしゃ}です。{姉|あね}も{医者|いしゃ}です。", "en": "My older brother is a doctor. My older sister is a doctor too.", "zhHant": "我哥哥是醫生，姊姊也是醫生。" },
+            { "ja": "{肉|にく}も{野菜|やさい}も{食|た}べます。", "en": "I eat both meat and vegetables.", "zhHant": "肉和蔬菜我都吃。" },
+            { "ja": "{土曜日|どようび}にも{授業|じゅぎょう}があります。", "en": "There are classes on Saturdays too.", "zhHant": "星期六也有課。" },
+            { "ja": "{昨日|きのう}は{雨|あめ}も{風|かぜ}も{強|つよ}かったです。", "en": "Yesterday both the rain and the wind were strong.", "zhHant": "昨天雨很大，風也很強。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-particles-linking-04",
+          "ask": {
+            "en": "Fill the blank so that the second sentence means \"My father is a teacher too\".",
+            "zhHant": "請填空，讓第二句的意思是『我爸爸也是老師』。"
+          },
+          "ja": "{母|はは}は{先生|せんせい}です。{父|ちち}（　）{先生|せんせい}です。",
+          "options": ["も", "へ", "を", "に"],
+          "answer": 0,
+          "explain": {
+            "en": "も replaces は and adds \"too\". へ, を and に do not go with です here.",
+            "zhHant": "「も」取代「は」，加上『也』的意思。「へ」「を」「に」在這裡都不能和「です」一起用。"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-05",
+          "ask": { "en": "Which words fill the blank to mean \"on Sundays too\"?", "zhHant": "要表達『星期天也』，空格應該填什麼？" },
+          "ja": "{日曜日|にちようび}（　）{仕事|しごと}があります。",
+          "options": ["にも", "もに", "にが", "をも"],
+          "answer": 0,
+          "translation": { "en": "I have work on Sundays too.", "zhHant": "星期天也要工作。" },
+          "explain": {
+            "en": "に stays in place and も is added after it: にも. も never comes before another particle.",
+            "zhHant": "「に」保留，把「も」加在後面：「にも」。「も」不會放在其他助詞前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kara-reason",
+      "title": { "en": "から meaning \"because\"", "zhHant": "表示原因的「から」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "After a whole sentence, から means \"because\". The reason comes first, then から, then the result: {寒|さむ}いですから、{窓|まど}を{閉|し}めます \"It's cold, so I'll close the window\". English can put \"because\" at the start, but から always comes right after the reason. A noun or a な-adjective needs です before this から: {休|やす}みですから. {休|やす}みから alone means \"from the holiday\". (In casual speech です becomes だ, as the topic on polite and plain style shows later.)",
+            "zhHant": "「から」接在完整的句子後面，表示『因為』。順序是原因在前，接著是「から」，最後是結果：「{寒|さむ}いですから、{窓|まど}を{閉|し}めます」是『很冷，所以我要關窗』。中文的『因為』放在原因前面，日語的「から」則一定緊接在原因後面。名詞和「な」形容詞後面要先加「です」：「{休|やす}みですから」；只說「{休|やす}みから」的話，意思是『從假日開始』。（口語中「です」會變成「だ」，之後的『禮貌體與普通體』主題會介紹。）"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Phrase", "zhHant": "說法" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Why", "zhHant": "說明" }
+          ],
+          "rows": [
+            ["{駅|えき}から", { "en": "from the station", "zhHant": "從車站" }, { "en": "noun + から: starting point", "zhHant": "名詞＋「から」：起點" }],
+            ["{雨|あめ}ですから", { "en": "because it's raining", "zhHant": "因為下雨" }, { "en": "noun + です + から: reason", "zhHant": "名詞＋「です」＋「から」：原因" }],
+            ["{暇|ひま}ですから", { "en": "because I'm free", "zhHant": "因為有空" }, { "en": "な-adjective + です + から: reason", "zhHant": "「な」形容詞＋「です」＋「から」：原因" }],
+            ["{高|たか}いですから", { "en": "because it's expensive", "zhHant": "因為很貴" }, { "en": "い-adjective + です + から: reason", "zhHant": "「い」形容詞＋「です」＋「から」：原因" }],
+            ["{行|い}きますから", { "en": "because I'm going", "zhHant": "因為要去" }, { "en": "verb + から: reason", "zhHant": "動詞＋「から」：原因" }]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{今日|きょう}は{日曜日|にちようび}ですから、{銀行|ぎんこう}は{休|やす}みです。", "en": "Today is Sunday, so the bank is closed.", "zhHant": "今天是星期天，所以銀行沒有營業。" },
+            { "ja": "{時間|じかん}がありませんから、タクシーで{行|い}きましょう。", "en": "We don't have time, so let's take a taxi.", "zhHant": "沒有時間了，我們搭計程車去吧。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Japanese also has a softer \"because\", ので, which sounds more polite when you apologise or ask a favour. It has its own lesson in the grammar section; this page stays with から.",
+            "zhHant": "日語還有一個語氣比較委婉的『因為』：「ので」，道歉或拜託別人時聽起來比較客氣。它在文法單元裡有專門的課，這一頁只談「から」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-particles-linking-06",
+          "ask": { "en": "In which sentence does から mean \"because\"?", "zhHant": "哪一句的「から」是『因為』的意思？" },
+          "options": [
+            "{寒|さむ}いですから、{行|い}きません。",
+            "{駅|えき}からバスに{乗|の}ります。",
+            "{学校|がっこう}は{九時|くじ}からです。",
+            "{父|ちち}から{電話|でんわ}がありました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "から after a sentence ({寒|さむ}いです) gives a reason. After a noun ({駅|えき}, {九時|くじ}, {父|ちち}) it means \"from\".",
+            "zhHant": "接在句子（「{寒|さむ}いです」）後面的「から」表示原因。接在名詞（「{駅|えき}」「{九時|くじ}」「{父|ちち}」）後面時，意思是『從』。"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-07",
+          "ask": { "en": "Which sentence correctly says \"It's rainy, so I'll stay home\"?", "zhHant": "『因為下雨，所以待在家裡』的正確說法是哪一句？" },
+          "options": [
+            "{雨|あめ}ですから、{家|いえ}にいます。",
+            "{雨|あめ}から、{家|いえ}にいます。",
+            "から{雨|あめ}です、{家|いえ}にいます。",
+            "{家|いえ}にいます、から{雨|あめ}です。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{雨|あめ} is a noun, so it needs です before から. {雨|あめ}から would mean \"from the rain\", and から never comes before the reason.",
+            "zhHant": "「{雨|あめ}」是名詞，要先加「です」再接「から」。「{雨|あめ}から」會變成『從雨開始』；而且「から」不能放在原因前面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yori-comparison",
+      "title": { "en": "より: comparing two things", "zhHant": "「より」：比較兩個東西" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "より marks the thing you compare against, like \"than\": {電車|でんしゃ}はバスより{速|はや}いです \"The train is faster than the bus\". You can also start with the thing you compare against and point to the winner with のほうが: バスより{電車|でんしゃ}のほうが{速|はや}いです. To ask which of two is more ..., use どちら: {電車|でんしゃ}とバスとどちらが{速|はや}いですか。",
+            "zhHant": "「より」表示比較的基準，相當於中文的『比』：「{電車|でんしゃ}はバスより{速|はや}いです」是『電車比公車快』。也可以先說比較的基準，再用「のほうが」點出勝出的一方：「バスより{電車|でんしゃ}のほうが{速|はや}いです」。要問兩者之中哪一個比較……時，用「どちら」：「{電車|でんしゃ}とバスとどちらが{速|はや}いですか。」"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{今日|きょう}は{昨日|きのう}より{暑|あつ}いです。", "en": "Today is hotter than yesterday.", "zhHant": "今天比昨天熱。" },
+            { "ja": "{兄|あに}は{私|わたし}より{背|せ}が{高|たか}いです。", "en": "My older brother is taller than me.", "zhHant": "我哥哥比我高。" },
+            { "ja": "{肉|にく}より{魚|さかな}のほうが{好|す}きです。", "en": "I like fish better than meat.", "zhHant": "比起肉，我比較喜歡魚。" }
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To say that something is not as ... as something else, Japanese uses ほど with a negative. That pattern comes at N4.",
+            "zhHant": "要說『A沒有B那麼……』時，日語用「ほど」加否定，這個句型在 N4 學習。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-particles-linking-08",
+          "options": [
+            "{東京|とうきょう}は{京都|きょうと}より{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}から{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}と{大|おお}きいです。",
+            "{東京|とうきょう}は{京都|きょうと}で{大|おお}きいです。"
+          ],
+          "answer": 0,
+          
+          "explain": {
+            "en": "より marks what Tokyo is compared with, like \"than\". から is a starting point, and と would need a question such as どちらが…ですか.",
+            "zhHant": "「より」表示和東京比較的對象，相當於『比』。「から」表示起點；「と」要用在「どちらが…ですか」這類問句裡。"
+          },
+          "ask": {
+            "en": "Which sentence says \"Tokyo is bigger than Kyoto\"?",
+            "zhHant": "哪一句是『東京比京都大』的意思？"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-09",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{電車|でんしゃ}よりバスのほうが{安|やす}いです。",
+          "options": [
+            { "en": "The bus is cheaper than the train.", "zhHant": "公車比電車便宜。" },
+            { "en": "The train is cheaper than the bus.", "zhHant": "電車比公車便宜。" },
+            { "en": "The train and the bus cost the same.", "zhHant": "電車和公車一樣便宜。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The noun before より is the one being compared against; the one with のほうが is the winner. So the bus is cheaper.",
+            "zhHant": "「より」前面是比較的基準，加上「のほうが」的才是勝出的一方，所以公車比較便宜。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dake-kurai",
+      "title": { "en": "だけ and くらい／ぐらい: only, about", "zhHant": "「だけ」和「くらい／ぐらい」：只、大約" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "だけ means \"only\" or \"just\". Put it right after the word it limits: {水|みず}だけ{飲|の}みました \"I drank only water\", {一|ひと}つだけ \"just one\".",
+            "zhHant": "「だけ」表示『只、僅僅』，放在要限定的詞後面：「{水|みず}だけ{飲|の}みました」是『只喝了水』，「{一|ひと}つだけ」是『只有一個』。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "くらい and ぐらい are both correct and mean \"about\" for an amount, a length of time or a distance: {一時間|いちじかん}ぐらい \"about an hour\", {千円|せんえん}くらい \"about 1,000 yen\". For an approximate point in time, the usual word is ごろ: {三時|さんじ}ごろ \"around three o'clock\". The question どのくらい asks \"how long\" or \"how much\".",
+            "zhHant": "「くらい」和「ぐらい」兩種說法都對，表示數量、時間長度或距離的『大約』：「{一時間|いちじかん}ぐらい」是『大約一個小時』，「{千円|せんえん}くらい」是『大約一千日圓』。表示大約的時間點時，一般用「ごろ」：「{三時|さんじ}ごろ」是『三點左右』。「どのくらい」用來問『多久、多少』。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{朝|あさ}はコーヒーだけ{飲|の}みます。", "en": "In the morning I only drink coffee.", "zhHant": "早上我只喝咖啡。" },
+            { "ja": "クラスに{留学生|りゅうがくせい}は{一人|ひとり}だけいます。", "en": "There is only one international student in the class.", "zhHant": "班上只有一個留學生。" },
+            { "ja": "{駅|えき}まで{歩|ある}いて{十五分|じゅうごふん}ぐらいです。", "en": "It's about fifteen minutes' walk to the station.", "zhHant": "走到車站大約十五分鐘。" },
+            { "ja": "{毎日|まいにち}{二時間|にじかん}くらい{勉強|べんきょう}します。", "en": "I study for about two hours every day.", "zhHant": "我每天念書大約兩個小時。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-particles-linking-10",
+          "ja": "{東京|とうきょう}から{京都|きょうと}まで{何時間|なんじかん}（　）かかりますか。",
+          "options": ["ぐらい", "ごろ", "だけ", "まで"],
+          "answer": 0,
+          "translation": { "en": "About how many hours does it take from Tokyo to Kyoto?", "zhHant": "從東京到京都大約要幾個小時？" },
+          "explain": {
+            "en": "{何時間|なんじかん} is a length of time, so \"about\" is ぐらい. ごろ is for a point in time such as {三時|さんじ}ごろ, and だけ (only) does not fit a question like this.",
+            "zhHant": "「{何時間|なんじかん}」是時間長度，所以『大約』要用「ぐらい」。「ごろ」用於「{三時|さんじ}ごろ」這種時間點；「だけ」（只）也不適合這種問句。"
+          }
+        },
+        {
+          "id": "n5-q-particles-linking-11",
+          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
+          "ja": "{野菜|やさい}だけ{食|た}べます。",
+          "options": [
+            { "en": "I eat only vegetables.", "zhHant": "我只吃蔬菜。" },
+            { "en": "I eat vegetables too.", "zhHant": "我也吃蔬菜。" },
+            { "en": "I don't eat vegetables.", "zhHant": "我不吃蔬菜。" },
+            { "en": "I eat a lot of vegetables.", "zhHant": "我吃很多蔬菜。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "だけ limits the action to vegetables and nothing else. \"Too\" would be {野菜|やさい}も.",
+            "zhHant": "「だけ」把吃的東西限定在蔬菜。『也吃蔬菜』要說「{野菜|やさい}も」。"
+          }
+        }
+      ]
+    }
+  ]
+}

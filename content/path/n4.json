@@ -172,6 +172,10 @@
           "lesson": 8
         },
         {
+          "kind": "topic",
+          "topic": "particles-linking"
+        },
+        {
           "kind": "review",
           "n": 3
         }
@@ -203,6 +207,10 @@
         {
           "kind": "vocab",
           "lesson": 10
+        },
+        {
+          "kind": "topic",
+          "topic": "counters"
         }
       ]
     },
@@ -234,16 +242,16 @@
           "lesson": 12
         },
         {
+          "kind": "review",
+          "n": 4
+        },
+        {
           "kind": "topic",
           "topic": "giving-receiving"
         },
         {
           "kind": "reading",
           "format": "short"
-        },
-        {
-          "kind": "review",
-          "n": 4
         }
       ]
     },
@@ -300,16 +308,16 @@
           "lesson": "passive"
         },
         {
+          "kind": "review",
+          "n": 5
+        },
+        {
           "kind": "conjugation",
           "lesson": "causative"
         },
         {
           "kind": "conjugation",
           "lesson": "causativePassive"
-        },
-        {
-          "kind": "review",
-          "n": 5
         },
         {
           "kind": "grammar",
@@ -353,6 +361,10 @@
           "lesson": 9
         },
         {
+          "kind": "review",
+          "n": 6
+        },
+        {
           "kind": "vocab",
           "lesson": 18
         },
@@ -363,10 +375,6 @@
         {
           "kind": "reading",
           "format": "info"
-        },
-        {
-          "kind": "review",
-          "n": 6
         }
       ]
     },
@@ -408,6 +416,10 @@
         {
           "kind": "listening",
           "format": "task"
+        },
+        {
+          "kind": "review",
+          "n": 7
         }
       ]
     },
@@ -429,10 +441,6 @@
         {
           "kind": "grammar",
           "lesson": 11
-        },
-        {
-          "kind": "review",
-          "n": 7
         },
         {
           "kind": "topic",
@@ -476,6 +484,10 @@
           "lesson": 12
         },
         {
+          "kind": "review",
+          "n": 8
+        },
+        {
           "kind": "vocab",
           "lesson": 24
         },
@@ -486,10 +498,6 @@
         {
           "kind": "reading",
           "format": "cloze"
-        },
-        {
-          "kind": "review",
-          "n": 8
         }
       ]
     },
@@ -509,6 +517,10 @@
           "lesson": 25
         },
         {
+          "kind": "topic",
+          "topic": "conjunctions-contrast"
+        },
+        {
           "kind": "grammar",
           "lesson": 13
         },
@@ -523,6 +535,10 @@
         {
           "kind": "topic",
           "topic": "idioms"
+        },
+        {
+          "kind": "review",
+          "n": 9
         }
       ]
     },
@@ -554,10 +570,6 @@
           "lesson": 28
         },
         {
-          "kind": "review",
-          "n": 9
-        },
-        {
           "kind": "topic",
           "topic": "keigo"
         },
@@ -572,6 +584,10 @@
         {
           "kind": "listening",
           "format": "point"
+        },
+        {
+          "kind": "review",
+          "n": 10
         }
       ]
     },
@@ -605,10 +621,6 @@
         {
           "kind": "topic",
           "topic": "casual"
-        },
-        {
-          "kind": "review",
-          "n": 10
         }
       ]
     },
@@ -640,6 +652,10 @@
           "lesson": 16
         },
         {
+          "kind": "review",
+          "n": 11
+        },
+        {
           "kind": "kanji",
           "lesson": 17
         },
@@ -653,7 +669,7 @@
         },
         {
           "kind": "review",
-          "n": 11
+          "n": 12
         }
       ]
     },

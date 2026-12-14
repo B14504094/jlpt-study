@@ -233,8 +233,8 @@ export const useProgress = create<ProgressState & ProgressActions>()(
     {
       name: PROGRESS_KEY,
       // Version 2: the N5 Sentence basics topic was split; version 3: the conjugation lessons and the review
-      // steps (data/movedIds.ts). A later bump must convert here as well instead of dropping the save.
-      version: 3,
+      // steps; version 4: the long topics were split (data/movedIds.ts). A later bump must convert here as well instead of dropping the save.
+      version: 4,
       storage: createJSONStorage(() => guardedStorage),
       migrate: (state, version) => migrateProgress((state ?? {}) as ProgressState, version) as ProgressState,
       // Ids of items that moved to another level are renamed on load (data/movedIds.ts).

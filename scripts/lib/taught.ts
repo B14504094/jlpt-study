@@ -83,7 +83,7 @@ export const FEATURES = {
   deshou: f('N5', 'grammar:10', '〜でしょう / 〜だろう', '〜でしょう／〜だろう'),
   kotoGaDekiru: f('N5', 'grammar:10', '〜ことができる', '〜ことができる'),
   tsumori: f('N5', 'grammar:10', '〜つもり', '〜つもり'),
-  kara: f('N5', 'topic:particles', '〜から (because)', '〜から（因為）'),
+  kara: f('N5', 'topic:particles-linking', '〜から (because)', '〜から（因為）'),
   node: f('N5', 'grammar:11', '〜ので (because)', '〜ので（因為）'),
   but: f('N5', 'topic:conjunctions', '〜が / 〜けど (but)', '〜が／〜けど（但是）'),
   sugiru: f('N5', 'grammar:12', '〜すぎる', '〜すぎる'),
@@ -676,10 +676,12 @@ export function stepTexts(step: PathStep, d: LevelData): Text[] {
  */
 export const ALSO_TAUGHT: Partial<Record<Level, Record<string, FeatureId[]>>> = {
   N4: {
-    // § made-madeni, shika-bakari, amount-degree, about-according
-    'topic:particles': ['g:n4-g-060', 'g:n4-g-086', 'g:n4-g-087', 'g:n4-g-088', 'g:n4-g-089', 'g:n4-g-077', 'g:n4-g-078'],
+    // § made-madeni, about-according
+    'topic:particles': ['g:n4-g-060', 'g:n4-g-077', 'g:n4-g-078'],
+    // § shika-bakari, amount-degree
+    'topic:particles-linking': ['g:n4-g-086', 'g:n4-g-087', 'g:n4-g-088', 'g:n4-g-089'],
     // § zutsu-oki
-    'topic:numbers': ['g:n4-g-089', 'g:n4-g-090'],
+    'topic:counters': ['g:n4-g-089', 'g:n4-g-090'],
     // 〜ことにする, 〜ことになる, 〜（よ）うとする
     'grammar:2': ['g:n3-g-071', 'g:n3-g-072', 'g:n3-g-076'],
     // 〜てもらう, 〜ていただけませんか
@@ -690,10 +692,12 @@ export const ALSO_TAUGHT: Partial<Record<Level, Record<string, FeatureId[]>>> = 
     'grammar:15': ['g:n3-g-114'],
   },
   N3: {
-    // § choosing-compound, nado-nanka-nante, kurai-hodo-degree
-    'topic:particles': ['g:n3-g-043', 'g:n3-g-044', 'g:n3-g-045', 'g:n3-g-046', 'g:n3-g-054', 'g:n3-g-015'],
+    // § choosing-compound
+    'topic:particles': ['g:n3-g-043', 'g:n3-g-044', 'g:n3-g-045', 'g:n3-g-046'],
+    // § nado-nanka-nante, kurai-hodo-degree
+    'topic:particles-linking': ['g:n3-g-054', 'g:n3-g-015'],
     // § buri-dai-rank
-    'topic:numbers': ['g:n3-g-097'],
+    'topic:counters': ['g:n3-g-097'],
     // § request-ladder, sasete-morau
     'topic:giving-receiving': ['g:n3-g-078', 'g:n3-g-079', 'g:n3-g-080', 'g:n3-g-083'],
     // 〜さえ〜ば
@@ -703,7 +707,7 @@ export const ALSO_TAUGHT: Partial<Record<Level, Record<string, FeatureId[]>>> = 
   },
   N1: {
     // § literary-lists, even-not-even
-    'topic:particles': ['g:n1-g-044', 'g:n1-g-076', 'g:n1-g-077', 'g:n1-g-019', 'g:n1-g-020'],
+    'topic:particles-linking': ['g:n1-g-044', 'g:n1-g-076', 'g:n1-g-077', 'g:n1-g-019', 'g:n1-g-020'],
   },
 }
 

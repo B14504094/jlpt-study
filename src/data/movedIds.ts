@@ -3,6 +3,7 @@
  * N3/N2 words and now sit in N5 (M-101). Saved progress and imported backups may still hold the old ids.
  */
 import type { Card } from '../lib/srs.ts'
+import { MOVED_QUIZ_IDS, TOPIC_SPLITS } from './topicSplits.ts'
 
 export const MOVED_IDS: Readonly<Record<string, string>> = {
   'n2-v-0284': 'n5-v-0713', // おはよう
@@ -24,7 +25,7 @@ export const MOVED_IDS: Readonly<Record<string, string>> = {
   'n2-v-1168': 'n5-v-0729', // どういたしまして
 }
 
-export const movedId = (id: string): string => MOVED_IDS[id] ?? id
+export const movedId = (id: string): string => MOVED_IDS[id] ?? MOVED_QUIZ_IDS[id] ?? id
 
 /** The more advanced of two records for the same item: more repetitions, then the later due date. */
 function betterCard(a: Card, b: Card): Card {
@@ -115,15 +116,40 @@ export const SPLIT_SKIPS_V3: Readonly<Record<string, readonly string[]>> = Objec
 export const CARRY_REVIEWS_KEY = (level: string) => `carry-reviews:${level}`
 const LEVEL_IDS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 
+/**
+ * Markers for the levels whose reviews before the learner's furthest step are still to be carried over
+ * (Path.tsx useCarryReviews); a save with nothing done or skipped has nothing to carry.
+ */
+function pendingReviews(state: StepKeyed): Record<string, { at: number }> {
+  const active = [state.done, state.skipped].some((m) => isRecord(m) && Object.keys(m).length > 0)
+  return active ? Object.fromEntries(LEVEL_IDS.map((l) => [CARRY_REVIEWS_KEY(l), { at: 0 }])) : {}
+}
+
 /** Run once on saves and backups made before version 3. */
 export function migrateConjLessons<T extends StepKeyed>(state: T): T {
   if (!isRecord(state)) return state
   const done = copySplit(state.done, SPLIT_STEPS_V3)
-  // Reviews before the learner's furthest step are carried over (Path.tsx useCarryReviews); a save with
-  // nothing done or skipped has nothing to carry.
-  const active = [state.done, state.skipped].some((m) => isRecord(m) && Object.keys(m).length > 0)
-  const pending = active ? Object.fromEntries(LEVEL_IDS.map((l) => [CARRY_REVIEWS_KEY(l), { at: 0 }])) : {}
+  const pending = pendingReviews(state)
   return { ...state, done: isRecord(done) ? { ...done, ...pending } : pending, skipped: copySplit(state.skipped, SPLIT_SKIPS_V3) } as T
+}
+
+/**
+ * Version 4: the long topic pages were split in two or three (topicSplits.ts). Who finished or skipped the old
+ * page has finished or skipped every part. The reviews moved along, so they are carried over again.
+ */
+const groupSplits = (key: (topic: string, level: string) => string): Record<string, string[]> => {
+  const out: Record<string, string[]> = {}
+  for (const [level, from, to] of TOPIC_SPLITS) (out[key(from, level)] ??= []).push(key(to, level))
+  return out
+}
+export const SPLIT_STEPS_V4: Readonly<Record<string, readonly string[]>> = groupSplits((t, l) => `topic:${t}:${l}`)
+export const SPLIT_SKIPS_V4: Readonly<Record<string, readonly string[]>> = groupSplits((t, l) => `${l}:topic:${t}`)
+
+/** Run once on saves and backups made before version 4. */
+export function migrateTopicSplits<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const done = copySplit(state.done, SPLIT_STEPS_V4)
+  return { ...state, done: isRecord(done) ? { ...done, ...pendingReviews(state) } : pendingReviews(state), skipped: copySplit(state.skipped, SPLIT_SKIPS_V4) } as T
 }
 
 /** Every migration a save or backup of `version` still needs, in order. */
@@ -131,5 +157,6 @@ export function migrateProgress<T extends StepKeyed>(state: T, version: number):
   let out = state
   if (version < 2) out = migrateSplitSteps(out)
   if (version < 3) out = migrateConjLessons(out)
+  if (version < 4) out = migrateTopicSplits(out)
   return out
 }

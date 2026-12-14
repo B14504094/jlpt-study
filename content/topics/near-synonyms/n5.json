@@ -1,0 +1,335 @@
+{
+  "topic": "near-synonyms",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "lookalike-kanji",
+      "title": { "en": "Kanji that look alike", "zhHant": "長得很像的漢字" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some N5 kanji differ by a single stroke or a dot. Look at where the strokes stop: whether a line pokes through, which line is longer, and where a dot sits. If you read Chinese you know these characters already, but the same small details matter in Japanese.",
+            "zhHant": "有些 N5 漢字只差一筆或一點。重點是看筆畫停在哪裡：線有沒有穿出去、哪一條線比較長、點在什麼位置。懂中文的人對這些字都很熟悉，但同樣的小細節在日語裡也很重要。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Kanji", "zhHant": "漢字" },
+            { "en": "How to tell them apart", "zhHant": "分辨的方法" }
+          ],
+          "rows": [
+            [
+              "{日|ひ}／{目|め}／{白|しろ}／{百|ひゃく}",
+              {
+                "en": "{日|ひ} has one line inside the box; {目|め} has two and is taller. {白|しろ} is {日|ひ} with a short stroke on top, and {百|ひゃく} is {白|しろ} with a long line over it.",
+                "zhHant": "「{日|ひ}」框裡有一橫；「{目|め}」有兩橫，而且比較高。「{白|しろ}」是「{日|ひ}」上面加一短撇，「{百|ひゃく}」是「{白|しろ}」上面再加一長橫。"
+              }
+            ],
+            [
+              "{人|ひと}／{入|はい}る／{八|はち}",
+              {
+                "en": "In {人|ひと} the left stroke is the long one and the right stroke starts from its middle; in {入|はい}る the right stroke is the long one and starts at the very top. In {八|はち} the two strokes do not touch.",
+                "zhHant": "「{人|ひと}」是左邊的撇比較長，右邊的捺從撇的中間開始；「{入|はい}る」是右邊的捺比較長，從最上面開始。「{八|はち}」的兩筆完全不相連。"
+              }
+            ],
+            [
+              "{大|おお}きい／{太|ふと}い／{犬|いぬ}",
+              {
+                "en": "All three are built on {大|おお}. {太|ふと}い adds a dot inside, between the legs; {犬|いぬ} adds a dot at the upper right.",
+                "zhHant": "三個字都以「{大|おお}」為基礎。「{太|ふと}い」在兩腳中間加一點，「{犬|いぬ}」在右上角加一點。"
+              }
+            ],
+            [
+              "{木|き}／{本|ほん}／{休|やす}む",
+              {
+                "en": "{本|ほん} is {木|き} with a short line across the lower part, marking the root. {休|やす}む is a person ({亻|にんべん}) next to a tree: someone resting.",
+                "zhHant": "「{本|ほん}」是在「{木|き}」的下半部加一短橫，標出樹根。「{休|やす}む」是人（「{亻|にんべん}」）靠在樹旁，也就是在休息。"
+              }
+            ],
+            [
+              "{右|みぎ}／{石|いし}",
+              {
+                "en": "In {右|みぎ} the slanting stroke crosses the top line; in {石|いし} it starts under the top line and does not cross it.",
+                "zhHant": "「{右|みぎ}」的撇穿過上面那一橫；「{石|いし}」的撇從橫線下方開始，不穿出去。"
+              }
+            ],
+            [
+              "{千|せん}／{干|ほ}す",
+              {
+                "en": "{千|せん} starts with a short slanting stroke on top; {干|ほ}す has a flat line there instead.",
+                "zhHant": "「{千|せん}」最上面是一短撇，「{干|ほ}す」最上面則是平平的一橫。"
+              }
+            ],
+            [
+              "{午後|ごご}／{牛|うし}",
+              {
+                "en": "In {牛|うし} the vertical line pokes out above the top line; in {午|ご} it stops at the top line.",
+                "zhHant": "「{牛|うし}」的直線從上面那一橫穿出去，「{午|ご}」的直線則停在那一橫，不穿出。"
+              }
+            ],
+            [
+              "{土|つち}／{力士|りきし}",
+              {
+                "en": "{土|つち} (earth) has the longer line at the bottom; {士|し}, as in {力士|りきし} (sumo wrestler), has the longer line on top.",
+                "zhHant": "「{土|つち}」（土）是下面的橫比較長；「{士|し}」（例如「{力士|りきし}」，相撲選手）是上面的橫比較長。"
+              }
+            ],
+            [
+              "{時間|じかん}／{聞|き}く／{問題|もんだい}",
+              {
+                "en": "All three have {門|もん} (gate) around them. Inside {間|かん} is {日|ひ} (sun), inside {聞|き}く is {耳|みみ} (ear) and inside {問|もん} is {口|くち} (mouth): you listen with your ear and ask with your mouth.",
+                "zhHant": "三個字外面都是「{門|もん}」（門）。「{間|かん}」裡面是「{日|ひ}」（太陽），「{聞|き}く」裡面是「{耳|みみ}」（耳朵），「{問|もん}」裡面是「{口|くち}」（嘴巴）：用耳朵聽、用嘴巴問。"
+              }
+            ],
+            [
+              "{上|うえ}／{土|つち}",
+              {
+                "en": "{上|うえ} has one short line sticking out to the right of the vertical, above a long base; in {土|つち} the upper line crosses the vertical on both sides.",
+                "zhHant": "「{上|うえ}」的直線只往右伸出一短橫，下面是一長橫；「{土|つち}」上面那一橫則是左右兩邊都穿過直線。"
+              }
+            ],
+            [
+              "{一万|いちまん}／{方|かた}",
+              {
+                "en": "{方|かた} has a dot on top; {万|まん} does not.",
+                "zhHant": "「{方|かた}」上面有一點，「{万|まん}」沒有。"
+              }
+            ],
+            [
+              "{東|ひがし}／{車|くるま}",
+              {
+                "en": "{東|ひがし} has two slanting legs at the bottom, like {木|き}; {車|くるま} has none and ends in a long flat line.",
+                "zhHant": "「{東|ひがし}」下面有兩隻斜斜的腳，像「{木|き}」；「{車|くるま}」沒有腳，下面是一長橫。"
+              }
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-near-synonyms-01",
+          "ask": { "en": "Which kanji shows a person resting next to a tree?", "zhHant": "哪一個漢字是『人靠在樹旁休息』？" },
+          "options": ["{休|やす}む", "{体|からだ}", "{本|ほん}", "{木|き}"],
+          "answer": 0,
+          "explain": {
+            "en": "{休|やす}む is {亻|にんべん} (person) + {木|き} (tree). {体|からだ} also starts with a person, but its right side is {本|ほん}, not {木|き}.",
+            "zhHant": "「{休|やす}む」是「{亻|にんべん}」（人）加「{木|き}」（樹）。「{体|からだ}」左邊也是人，但右邊是「{本|ほん}」，不是「{木|き}」。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-02",
+          "ask": { "en": "What is inside the gate ({門|もん}) in {聞|き}く (to listen)?", "zhHant": "「{聞|き}く」（聽）的「{門|もん}」裡面是什麼？" },
+          "options": [
+            { "en": "an ear ({耳|みみ})", "zhHant": "耳朵（「{耳|みみ}」）" },
+            { "en": "the sun ({日|ひ})", "zhHant": "太陽（「{日|ひ}」）" },
+            { "en": "a mouth ({口|くち})", "zhHant": "嘴巴（「{口|くち}」）" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "You listen with your ear, so {聞|き}く has {耳|みみ} inside. {日|ひ} is inside {間|かん}, and {口|くち} is inside {問|もん}.",
+            "zhHant": "用耳朵聽，所以「{聞|き}く」裡面是「{耳|みみ}」。「{間|かん}」裡面是「{日|ひ}」，「{問|もん}」裡面是「{口|くち}」。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-03",
+          "ask": {
+            "en": "What is the difference between {牛|うし} (cow) and {午|ご} (noon, as in {午後|ごご})?",
+            "zhHant": "「{牛|うし}」（牛）和「{午|ご}」（中午，例如「{午後|ごご}」）有什麼不同？"
+          },
+          "options": [
+            { "en": "In {牛|うし} the vertical line pokes out above the top; in {午|ご} it does not.", "zhHant": "「{牛|うし}」的直線從上面穿出去，「{午|ご}」沒有。" },
+            { "en": "In {午|ご} the vertical line pokes out above the top; in {牛|うし} it does not.", "zhHant": "「{午|ご}」的直線從上面穿出去，「{牛|うし}」沒有。" },
+            { "en": "{牛|うし} has an extra dot.", "zhHant": "「{牛|うし}」多了一點。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Think of a cow's horn sticking up: in {牛|うし} the vertical line goes through the top line. In {午|ご} it stops there.",
+            "zhHant": "可以想像牛角往上翹：「{牛|うし}」的直線穿過上面的橫線，「{午|ご}」則停在那裡。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "similar-verbs",
+      "title": { "en": "Verbs with similar meanings", "zhHant": "意思相近的動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{知|し}る is to know a fact or a person; {分|わ}かる is to understand. \"I know\" is {知|し}っています, in the ている form, but \"I don't know\" is {知|し}りません, not {知|し}っていません. {分|わ}かる takes が, not を: {日本語|にほんご}が{分|わ}かります. When you cannot answer a question, {分|わ}かりません sounds softer; {知|し}りません can sound cold.",
+            "zhHant": "「{知|し}る」是知道某件事或認識某個人，「{分|わ}かる」是懂、理解。『我知道』要用「ている」形說「{知|し}っています」，但『我不知道』是「{知|し}りません」，不說「{知|し}っていません」。「{分|わ}かる」用「が」不用「を」：「{日本語|にほんご}が{分|わ}かります」。回答不出問題時，說「{分|わ}かりません」比較委婉，「{知|し}りません」有時聽起來很冷淡。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{見|み}る is to look or watch; {見|み}せる is to show, that is, to let someone else look. When you want to see something that someone else has, ask with {見|み}せてください. {勉強|べんきょう}する is to study, alone or at school; {習|なら}う is to learn from someone, so it suits lessons and skills: ピアノを{習|なら}う, {先生|せんせい}に{習|なら}う.",
+            "zhHant": "「{見|み}る」是看，「{見|み}せる」是給別人看、出示。想看別人手上的東西時，要說「{見|み}せてください」。「{勉強|べんきょう}する」是念書、學習，自己念或在學校念都可以；「{習|なら}う」是跟別人學，所以適合用在上課、學才藝：「ピアノを{習|なら}う」「{先生|せんせい}に{習|なら}う」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{知|し}る", { "en": "to know (a fact, a person)", "zhHant": "知道、認識" }, "{田中|たなか}さんを{知|し}っている"],
+            ["{分|わ}かる", { "en": "to understand", "zhHant": "懂、理解" }, "{意味|いみ}が{分|わ}かる"],
+            ["{見|み}る", { "en": "to look, to watch", "zhHant": "看" }, "テレビを{見|み}る"],
+            ["{見|み}せる", { "en": "to show", "zhHant": "給…看、出示" }, "{写真|しゃしん}を{見|み}せる"],
+            ["{勉強|べんきょう}する", { "en": "to study", "zhHant": "念書、學習" }, "{図書館|としょかん}で{勉強|べんきょう}する"],
+            ["{習|なら}う", { "en": "to learn from someone", "zhHant": "跟別人學" }, "{姉|あね}にギターを{習|なら}う"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "あげる and くれる both mean \"give\", but the choice depends on who gives to whom: くれる is for someone giving to you or your family, and あげる for everything else. They have their own page, Giving and receiving.",
+            "zhHant": "「あげる」和「くれる」都是『給』，但要看是誰給誰：別人給我或我的家人時用「くれる」，其他情況用「あげる」。詳細說明請看『授受表現』那一頁。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-near-synonyms-04",
+          "ask": {
+            "en": "A: {田中|たなか}さんを{知|し}っていますか。 You have never heard of Mr Tanaka. What do you answer?",
+            "zhHant": "A：「{田中|たなか}さんを{知|し}っていますか。」你沒聽過田中先生。要怎麼回答？"
+          },
+          "options": ["いいえ、{知|し}りません。", "いいえ、{知|し}っていません。", "いいえ、{分|わ}かっていません。"],
+          "answer": 0,
+          "explain": {
+            "en": "The question uses {知|し}っています, but the negative answer is {知|し}りません. {知|し}っていません is a very common learner mistake.",
+            "zhHant": "問句用「{知|し}っています」，但否定的回答是「{知|し}りません」。「{知|し}っていません」是學習者很常犯的錯誤。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-05",
+          "ask": {
+            "en": "A friend wants to see the photos on your phone. What does he say?",
+            "zhHant": "朋友想看你手機裡的照片。他會怎麼說？"
+          },
+          "options": ["{写真|しゃしん}を{見|み}せてください。", "{写真|しゃしん}を{見|み}てください。"],
+          "answer": 0,
+          "explain": {
+            "en": "Your friend wants you to let him look, so it is {見|み}せる, \"show\". {写真|しゃしん}を{見|み}てください would tell you to look at the photos yourself.",
+            "zhHant": "朋友是要你『給他看』，所以用「{見|み}せる」。「{写真|しゃしん}を{見|み}てください」是叫你自己看照片。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-06",
+          "ja": "{山田|やまだ}{先生|せんせい}に{英語|えいご}を（　）います。",
+          "options": ["{習|なら}って", "{勉強|べんきょう}して"],
+          "answer": 0,
+          "translation": { "en": "I take English lessons from Ms Yamada.", "zhHant": "我跟山田老師學英語。" },
+          "explain": {
+            "en": "Learning from a teacher, who is marked with に, is {習|なら}う. {勉強|べんきょう}する cannot take a teacher with に.",
+            "zhHant": "跟老師學（老師用「に」表示）要用「{習|なら}う」。「{勉強|べんきょう}する」不能用「に」接老師。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "similar-adjectives",
+      "title": { "en": "Adjectives and nouns with similar meanings", "zhHant": "意思相近的形容詞和名詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "{寒|さむ}い is cold air or weather that you feel with your whole body; {冷|つめ}たい is cold to the touch, like water, a drink or your hands. {大|おお}きい is big in size; {広|ひろ}い is wide or roomy, for rooms, parks and roads. {小|ちい}さい is small, {狭|せま}い is narrow or cramped, and {細|ほそ}い is thin, for long things such as a pencil or legs.",
+            "zhHant": "「{寒|さむ}い」是全身感覺到的冷，用在天氣、空氣；「{冷|つめ}たい」是摸起來冰冷，用在水、飲料、手等。「{大|おお}きい」是尺寸大；「{広|ひろ}い」是寬敞、寬闊，用在房間、公園、道路。「{小|ちい}さい」是小，「{狭|せま}い」是窄、狹小，「{細|ほそ}い」是細，用在鉛筆、腿這類細長的東西。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{高|たか}い has two opposites: {安|やす}い for prices (cheap) and {低|ひく}い for height (low, short). A short person is {背|せ}が{低|ひく}い, not {短|みじか}い, which is for length, such as hair or time. {古|ふる}い is \"old\" for things only; for a person, say {年|とし}を{取|と}った{人|ひと}, and the opposite is {若|わか}い. {古|ふる}い{友達|ともだち} is a friend you have known for a long time, not an elderly friend.",
+            "zhHant": "「{高|たか}い」有兩個反義詞：價錢用「{安|やす}い」（便宜），高度用「{低|ひく}い」（低、矮）。個子矮是「{背|せ}が{低|ひく}い」，不是「{短|みじか}い」；「{短|みじか}い」用在長度，例如頭髮、時間。「{古|ふる}い」的『老、舊』只用在東西上；說人老要用「{年|とし}を{取|と}った{人|ひと}」，反義詞是「{若|わか}い」。「{古|ふる}い{友達|ともだち}」是認識很久的老朋友，不是年紀大的朋友。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "單字" },
+            { "en": "Used for", "zhHant": "用在" },
+            { "en": "Typical phrase", "zhHant": "常見搭配" }
+          ],
+          "rows": [
+            ["{寒|さむ}い", { "en": "cold (weather, air)", "zhHant": "冷（天氣、空氣）" }, "{冬|ふゆ}は{寒|さむ}い"],
+            ["{冷|つめ}たい", { "en": "cold to the touch", "zhHant": "冰冷（摸起來）" }, "{冷|つめ}たい{水|みず}"],
+            ["{大|おお}きい", { "en": "big (size)", "zhHant": "大（尺寸）" }, "{大|おお}きい{声|こえ}"],
+            ["{広|ひろ}い", { "en": "wide, roomy", "zhHant": "寬敞、寬闊" }, "{広|ひろ}い{部屋|へや}"],
+            ["{小|ちい}さい", { "en": "small", "zhHant": "小" }, "{小|ちい}さい{犬|いぬ}"],
+            ["{狭|せま}い", { "en": "narrow, cramped", "zhHant": "窄、狹小" }, "{狭|せま}い{部屋|へや}"],
+            ["{細|ほそ}い", { "en": "thin (long things)", "zhHant": "細（細長的東西）" }, "{細|ほそ}い{鉛筆|えんぴつ}"],
+            ["{高|たか}い", { "en": "expensive; tall, high", "zhHant": "貴；高" }, "{高|たか}い{山|やま}"],
+            ["{安|やす}い", { "en": "cheap", "zhHant": "便宜" }, "{安|やす}い{店|みせ}"],
+            ["{低|ひく}い", { "en": "low, short (height)", "zhHant": "低、矮" }, "{背|せ}が{低|ひく}い"],
+            ["{古|ふる}い", { "en": "old (things)", "zhHant": "舊（東西）" }, "{古|ふる}い{車|くるま}"],
+            ["{年|とし}を{取|と}った", { "en": "old (people)", "zhHant": "年紀大（人）" }, "{年|とし}を{取|と}った{人|ひと}"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "{家|いえ} and うち both mean home. {家|いえ} is the house as a building; うち is warmer and is used for your own home and family: うちに{帰|かえ}る (go home), うちの{犬|いぬ} (our dog).",
+            "zhHant": "「{家|いえ}」和「うち」都是家。「{家|いえ}」偏重房子這棟建築；「うち」比較有溫度，用在自己的家和家人：「うちに{帰|かえ}る」（回家）、「うちの{犬|いぬ}」（我家的狗）。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-near-synonyms-07",
+          "ja": "{今日|きょう}はとても（　）ですから、コートを{着|き}ましょう。",
+          "options": ["{寒|さむ}い", "{冷|つめ}たい", "{熱|あつ}い"],
+          "answer": 0,
+          "translation": { "en": "It's very cold today, so let's wear coats.", "zhHant": "今天很冷，我們穿大衣吧。" },
+          "explain": {
+            "en": "Cold weather is {寒|さむ}い. {冷|つめ}たい is for things you touch, such as water or ice.",
+            "zhHant": "天氣冷用「{寒|さむ}い」。「{冷|つめ}たい」用在摸得到的東西，例如水或冰。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-08",
+          "ja": "{弟|おとうと}は{背|せ}が（　）です。",
+          "options": ["{低|ひく}い", "{短|みじか}い", "{安|やす}い"],
+          "answer": 0,
+          "translation": { "en": "My younger brother is short.", "zhHant": "我弟弟個子矮。" },
+          "explain": {
+            "en": "Height is {高|たか}い or {低|ひく}い. {短|みじか}い is for length, and {安|やす}い is the opposite of {高|たか}い only for prices.",
+            "zhHant": "身高用「{高|たか}い」或「{低|ひく}い」。「{短|みじか}い」用在長度，「{安|やす}い」只有在價錢上才是「{高|たか}い」的反義詞。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-09",
+          "ja": "もう{少|すこ}し（　）{声|こえ}で{話|はな}してください。",
+          "options": ["{大|おお}きい", "{広|ひろ}い"],
+          "answer": 0,
+          "translation": { "en": "Please speak a little louder.", "zhHant": "請說大聲一點。" },
+          "explain": {
+            "en": "A loud voice is a {大|おお}きい{声|こえ}. {広|ひろ}い is for space, such as a room or a park, so it cannot describe a voice.",
+            "zhHant": "大聲是「{大|おお}きい{声|こえ}」。「{広|ひろ}い」用在空間，例如房間、公園，不能用來形容聲音。"
+          }
+        },
+        {
+          "id": "n5-q-near-synonyms-10",
+          "ask": { "en": "What does {古|ふる}い{友達|ともだち} mean?", "zhHant": "「{古|ふる}い{友達|ともだち}」是什麼意思？" },
+          "options": [
+            { "en": "a friend you have known for a long time", "zhHant": "認識很久的朋友" },
+            { "en": "an elderly friend", "zhHant": "年紀大的朋友" },
+            { "en": "a friend you no longer like", "zhHant": "已經不喜歡的朋友" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{古|ふる}い is used for things, and for how long something has existed: an old friendship makes an \"old friend\". For an elderly person, say {年|とし}を{取|と}った{人|ひと}.",
+            "zhHant": "「{古|ふる}い」用在東西上，也可以表示存在得很久：交情很久就是『老朋友』。說年紀大的人要用「{年|とし}を{取|と}った{人|ひと}」。"
+          }
+        }
+      ]
+    }
+  ]
+}

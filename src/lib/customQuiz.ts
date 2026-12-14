@@ -43,6 +43,7 @@ import {
 } from './questions.ts'
 import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
 import { mulberry32, shuffle, type Rng } from './rng.ts'
+import { topicOfQuizId } from './dataScope.ts'
 import { quizQuestion, quizRefs, type QuizRef } from './topicDrill.ts'
 import type { Question } from './types.ts'
 import { NUMBER_KINDS, isNumberId, lessonCtx, levelCtx, numberQuestion, replyQuestion, type StepCtx } from './practiceGen.ts'
@@ -510,7 +511,7 @@ function listeningUnits(data: QuizLevel, format: string, source: string): Unit[]
 /** A topic question by id, anywhere. */
 function findQuiz(content: QuizContent, id: string): QuizRef | undefined {
   // Ids are `<level>-q-<topic>-NN`; look in that topic first.
-  const topic = TOPICS.find((t) => id.includes(`-q-${t}-`))
+  const topic = topicOfQuizId(id)
   const files = topic && content.topics.get(topic) ? [content.topics.get(topic)!] : [...content.topics.values()]
   for (const f of files) {
     const ref = quizRefs(f).find((r) => r.quiz.id === id)
@@ -873,7 +874,7 @@ export function topicsNeeded(config: Pick<QuizConfig, 'sources' | 'lists'>): Top
     if (s?.kind === 'topic' && (TOPICS as readonly string[]).includes(s.id)) need.add(s.id as TopicId)
   }
   for (const id of Object.values(config.lists ?? {}).flat()) {
-    const topic = TOPICS.find((t) => id.includes(`-q-${t}-`))
+    const topic = topicOfQuizId(id)
     if (topic) need.add(topic)
   }
   return [...need]

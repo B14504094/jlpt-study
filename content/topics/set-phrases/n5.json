@@ -1,0 +1,245 @@
+{
+  "topic": "set-phrases",
+  "level": "N5",
+  "sections": [
+    {
+      "id": "word-for-word",
+      "title": { "en": "Learn the verb together with the noun", "zhHant": "名詞和動詞要一起記" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many everyday actions are said with a fixed noun, particle and verb, and the verb is often not the one you would guess. In Chinese you \"eat\" medicine and \"hit\" a phone, but Japanese says {薬|くすり}を{飲|の}む and {電話|でんわ}をかける. English does not help either: you do not \"take\" medicine with {取|と}る. Learn each phrase as one piece, particle included, instead of building it word by word.",
+            "zhHant": "日常生活中的許多動作，都是用固定的名詞、助詞和動詞來表達，而且動詞往往不是你猜的那一個。中文說『吃藥』『打電話』，日語卻說「{薬|くすり}を{飲|の}む」「{電話|でんわ}をかける」。從英語直翻也行不通：英語說 take medicine，但不能用「{取|と}る」。每個說法都要連同助詞整組記下來，不要一個字一個字地翻譯。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Word for word does not work", "zhHant": "逐字翻譯行不通" },
+          "head": [
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Word for word (wrong)", "zhHant": "直譯（錯誤）" },
+            { "en": "Japanese", "zhHant": "日語的說法" }
+          ],
+          "rows": [
+            [{ "en": "take medicine (in Chinese, \"eat\" it)", "zhHant": "吃藥" }, "{薬|くすり}を{食|た}べる", "{薬|くすり}を{飲|の}む"],
+            [{ "en": "make a phone call (in Chinese, \"hit\" the phone)", "zhHant": "打電話" }, "{電話|でんわ}を{打|う}つ", "{電話|でんわ}をかける"],
+            [{ "en": "turn on the light (in Chinese, \"open\" it)", "zhHant": "開燈" }, "{電気|でんき}を{開|あ}ける", "{電気|でんき}をつける"],
+            [{ "en": "turn off the light (in Chinese, \"close\" it)", "zhHant": "關燈" }, "{電気|でんき}を{閉|し}める", "{電気|でんき}を{消|け}す"],
+            [{ "en": "wear glasses (Chinese uses the same verb as for a hat)", "zhHant": "戴眼鏡" }, "めがねをかぶる", "めがねをかける"],
+            [{ "en": "put on shoes (Chinese uses the same verb as for clothes)", "zhHant": "穿鞋子" }, "{靴|くつ}を{着|き}る", "{靴|くつ}をはく"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-set-phrases-01",
+          "ja": "{毎朝|まいあさ}、この{薬|くすり}を（　）。",
+          "options": ["{飲|の}みます", "{食|た}べます", "{浴|あ}びます", "はきます"],
+          "answer": 0,
+          "translation": { "en": "I take this medicine every morning.", "zhHant": "我每天早上吃這個藥。" },
+          "explain": {
+            "en": "Medicine you swallow, even a pill, is {飲|の}む in Japanese. {食|た}べる copies the Chinese \"eat medicine\" word for word and is wrong.",
+            "zhHant": "吞下去的藥，即使是藥丸，日語也用「{飲|の}む」。「{食|た}べる」是照中文『吃藥』直譯，是錯的。"
+          }
+        },
+        {
+          "id": "n5-q-set-phrases-02",
+          "ja": "{夜|よる}ですね。{電気|でんき}を（　）か。",
+          "options": ["つけましょう", "{開|あ}けましょう", "{打|う}ちましょう", "{出|だ}しましょう"],
+          "answer": 0,
+          "translation": { "en": "It's night. Shall I turn on the light?", "zhHant": "晚上了。要不要開燈？" },
+          "explain": {
+            "en": "A light is switched on with つける and off with {消|け}す. {開|あ}ける is for opening a door or a window, so it cannot be used for a light, even though Chinese says \"open the light\".",
+            "zhHant": "開燈用「つける」，關燈用「{消|け}す」。「{開|あ}ける」是打開門窗，不能用在燈上，雖然中文說『開燈』。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "daily-actions",
+      "title": { "en": "Everyday actions", "zhHant": "日常生活的動作" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Most of these verbs have other meanings too, so learn them with their noun. {浴|あ}びる is to have water or light pour over you, so you \"bathe in\" a shower. A Japanese bath is something you get into, so it is お{風呂|ふろ}に{入|はい}る, with に. Teeth are \"polished\" (みがく), and an umbrella is \"held up\" (さす).",
+            "zhHant": "這些動詞大多還有別的意思，所以要和名詞一起記。「{浴|あ}びる」是讓水或光淋在身上，所以淋浴是「シャワーを{浴|あ}びる」。日本的浴缸是要泡進去的，所以泡澡是「お{風呂|ふろ}に{入|はい}る」，助詞用「に」。牙齒是用『磨』的（「みがく」），撐傘則是「さす」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "シャワーを{浴|あ}びる",
+              "meaning": { "en": "to take a shower", "zhHant": "淋浴、沖澡" },
+              "note": { "en": "Literally \"bathe in a shower\".", "zhHant": "字面是『讓蓮蓬頭的水淋在身上』。" }
+            },
+            {
+              "ja": "お{風呂|ふろ}に{入|はい}る",
+              "meaning": { "en": "to take a bath", "zhHant": "泡澡、洗澡" },
+              "note": { "en": "Literally \"go into the bath\". Note に, not を.", "zhHant": "字面是『進入浴缸』。注意助詞是「に」，不是「を」。" }
+            },
+            {
+              "ja": "{歯|は}をみがく",
+              "meaning": { "en": "to brush your teeth", "zhHant": "刷牙" },
+              "note": {
+                "en": "Literally \"polish your teeth\". みがく is also used for shoes and windows.",
+                "zhHant": "字面是『磨牙齒』。擦亮鞋子、窗戶也用「みがく」。"
+              }
+            },
+            {
+              "ja": "{傘|かさ}をさす",
+              "meaning": { "en": "to put up an umbrella, to walk under one", "zhHant": "撐傘" },
+              "note": {
+                "en": "Just carrying a closed umbrella is {傘|かさ}を{持|も}つ.",
+                "zhHant": "只是拿著收起來的傘，則說「{傘|かさ}を{持|も}つ」。"
+              }
+            },
+            {
+              "ja": "{写真|しゃしん}を{撮|と}る",
+              "meaning": { "en": "to take a photo", "zhHant": "拍照" },
+              "note": {
+                "en": "{撮|と}る sounds the same as {取|と}る (\"take, pick up\"), but photos and videos are written with {撮|と}る.",
+                "zhHant": "「{撮|と}る」和「{取|と}る」（拿）同音，但拍照、攝影要寫成「{撮|と}る」。"
+              }
+            },
+            {
+              "ja": "{電話|でんわ}をかける",
+              "meaning": { "en": "to make a phone call", "zhHant": "打電話" },
+              "note": {
+                "en": "The person you call takes に: {母|はは}に{電話|でんわ}をかける. {電話|でんわ}をする is also fine.",
+                "zhHant": "打給誰用「に」：「{母|はは}に{電話|でんわ}をかける」。說「{電話|でんわ}をする」也可以。"
+              }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{毎朝|まいあさ}シャワーを{浴|あ}びます。", "en": "I take a shower every morning.", "zhHant": "我每天早上都會沖澡。" },
+            { "ja": "{寝|ね}る{前|まえ}にお{風呂|ふろ}に{入|はい}ります。", "en": "I take a bath before bed.", "zhHant": "我睡前會泡澡。" },
+            { "ja": "{食|た}べた{後|あと}で、{歯|は}をみがきます。", "en": "I brush my teeth after eating.", "zhHant": "吃完東西後，我會刷牙。" },
+            { "ja": "{雨|あめ}が{降|ふ}っていますから、{傘|かさ}をさしましょう。", "en": "It's raining, so let's put up our umbrellas.", "zhHant": "下雨了，我們撐傘吧。" },
+            { "ja": "ここで{写真|しゃしん}を{撮|と}ってもいいですか。", "en": "May I take photos here?", "zhHant": "這裡可以拍照嗎？" },
+            { "ja": "{夜|よる}、{国|くに}の{母|はは}に{電話|でんわ}をかけます。", "en": "In the evening I call my mother back home.", "zhHant": "晚上我會打電話給在家鄉的媽媽。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-set-phrases-03",
+          "ja": "{寝|ね}る{前|まえ}に、お{風呂|ふろ}（　）{入|はい}ります。",
+          "options": ["に", "を", "で"],
+          "answer": 0,
+          "translation": { "en": "I take a bath before going to bed.", "zhHant": "我睡前會泡澡。" },
+          "explain": {
+            "en": "You go into the bath, so it takes に, the particle for the place you enter, as in {部屋|へや}に{入|はい}る.",
+            "zhHant": "泡澡是『進入』浴缸，所以和「{部屋|へや}に{入|はい}る」一樣，用「に」表示進入的地方。"
+          }
+        },
+        {
+          "id": "n5-q-set-phrases-04",
+          "ja": "{毎朝|まいあさ}、シャワーを（　）。",
+          "options": ["{浴|あ}びます", "{入|はい}ります", "さします", "{飲|の}みます"],
+          "answer": 0,
+          "translation": { "en": "I take a shower every morning.", "zhHant": "我每天早上都會沖澡。" },
+          "explain": {
+            "en": "A shower is {浴|あ}びる: the water pours over you. {入|はい}る goes with a bath, お{風呂|ふろ}に{入|はい}る, and it never takes を.",
+            "zhHant": "淋浴用「{浴|あ}びる」，也就是讓水淋在身上。「{入|はい}る」是用在泡澡的「お{風呂|ふろ}に{入|はい}る」，而且不會接「を」。"
+          }
+        },
+        {
+          "id": "n5-q-set-phrases-05",
+          "ja": "{雨|あめ}ですから、（　）{行|い}きましょう。",
+          "options": ["{傘|かさ}をさして", "{傘|かさ}をかぶって", "{傘|かさ}を{着|き}て", "{傘|かさ}をはいて"],
+          "answer": 0,
+          "translation": { "en": "It's raining, so let's go with our umbrellas up.", "zhHant": "下雨了，我們撐傘去吧。" },
+          "explain": {
+            "en": "An umbrella is held up with さす. The other verbs are for things you wear: かぶる for a hat, {着|き}る for a shirt, はく for shoes.",
+            "zhHant": "撐傘用「さす」。其他動詞都用在穿戴的東西上：「かぶる」用於帽子，「{着|き}る」用於襯衫，「はく」用於鞋子。"
+          }
+        },
+        {
+          "id": "n5-q-set-phrases-06",
+          "ja": "{昨日|きのう}の{夜|よる}、{友達|ともだち}に{電話|でんわ}を（　）。",
+          "options": ["かけました", "{打|う}ちました", "{撮|と}りました", "{開|あ}けました"],
+          "answer": 0,
+          "translation": { "en": "I called a friend last night.", "zhHant": "我昨天晚上打電話給朋友。" },
+          "explain": {
+            "en": "A phone call is {電話|でんわ}をかける ({電話|でんわ}をする is also correct). {打|う}つ copies the Chinese \"hit the phone\" word for word.",
+            "zhHant": "打電話是「{電話|でんわ}をかける」（也可以說「{電話|でんわ}をする」）。「{打|う}つ」是照中文『打電話』直譯，是錯的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wearing-verbs",
+      "title": { "en": "Five verbs for wearing", "zhHant": "五個表示『穿戴』的動詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "English says \"wear\" or \"put on\" for everything, and Chinese has two verbs, but Japanese chooses the verb by where the item goes on the body. {着|き}る is for the top half or the whole body, はく for the legs and feet, and かぶる for something that covers the head. Glasses take かける, and small accessories take する.",
+            "zhHant": "中文用『穿』和『戴』兩個動詞，日語則是看東西穿戴在身體的哪個部位來選動詞：上半身或全身用「{着|き}る」，腿和腳用「はく」，蓋住頭的用「かぶる」。眼鏡用「かける」，小配件用「する」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Verb", "zhHant": "動詞" },
+            { "en": "Used for", "zhHant": "用在" },
+            { "en": "Examples", "zhHant": "例子" }
+          ],
+          "rows": [
+            ["{着|き}る", { "en": "the top half or the whole body", "zhHant": "上半身或全身" }, "シャツ、セーター、コート、{服|ふく}"],
+            ["はく", { "en": "from the waist down, including the feet", "zhHant": "腰部以下，包括腳" }, "ズボン、スカート、{靴|くつ}、{靴下|くつした}"],
+            ["かぶる", { "en": "the head (covering it)", "zhHant": "頭部（蓋在頭上）" }, "{帽子|ぼうし}"],
+            ["かける", { "en": "glasses", "zhHant": "眼鏡" }, "めがね"],
+            ["する", { "en": "small accessories", "zhHant": "小配件" }, "ネクタイ、{時計|とけい}、マスク"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "To say what someone is wearing, use the ている form: {赤|あか}いセーターを{着|き}ている{人|ひと} is \"the person in the red sweater\". For taking things off, clothes, shoes and hats all use {脱|ぬ}ぐ, while glasses, ties and watches use {取|と}る or はずす.",
+            "zhHant": "說某人身上穿著什麼，用「ている」形：「{赤|あか}いセーターを{着|き}ている{人|ひと}」是『穿紅色毛衣的人』。脫掉的時候，衣服、鞋子和帽子都用「{脱|ぬ}ぐ」，眼鏡、領帶和手錶則用「{取|と}る」或「はずす」。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "ja": "{寒|さむ}いですから、コートを{着|き}ます。", "en": "It's cold, so I'll put on a coat.", "zhHant": "天氣冷，所以我要穿大衣。" },
+            { "ja": "{玄関|げんかん}で{靴|くつ}をはきます。", "en": "I put my shoes on at the entrance.", "zhHant": "我在玄關穿鞋。" },
+            { "ja": "{夏|なつ}は{帽子|ぼうし}をかぶってください。", "en": "Please wear a hat in summer.", "zhHant": "夏天請戴帽子。" },
+            { "ja": "めがねをかけている{人|ひと}が{田中|たなか}さんです。", "en": "The person wearing glasses is Mr Tanaka.", "zhHant": "戴眼鏡的人是田中先生。" },
+            { "ja": "{父|ちち}は{毎日|まいにち}ネクタイをして{会社|かいしゃ}へ{行|い}きます。", "en": "My father wears a tie to work every day.", "zhHant": "我爸爸每天打領帶去上班。" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n5-q-set-phrases-07",
+          "ja": "{外|そと}は{暑|あつ}いですから、{帽子|ぼうし}を（　）ください。",
+          "options": ["かぶって", "{着|き}て", "はいて", "かけて"],
+          "answer": 0,
+          "translation": { "en": "It's hot outside, so please wear a hat.", "zhHant": "外面很熱，請戴帽子。" },
+          "explain": {
+            "en": "Something that covers the head takes かぶる. {着|き}る is for the body, はく for the legs and feet, and かける for glasses.",
+            "zhHant": "蓋住頭部的東西用「かぶる」。「{着|き}る」用於身體，「はく」用於腿和腳，「かける」用於眼鏡。"
+          }
+        },
+        {
+          "id": "n5-q-set-phrases-08",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一個句子正確？" },
+          "options": ["{靴|くつ}をはきます。", "{靴|くつ}を{着|き}ます。", "めがねをかぶります。", "シャツをはきます。"],
+          "answer": 0,
+          "explain": {
+            "en": "Shoes go on the feet, so they take はく. めがね takes かける, and シャツ takes {着|き}る.",
+            "zhHant": "鞋子穿在腳上，所以用「はく」。「めがね」要用「かける」，「シャツ」要用「{着|き}る」。"
+          }
+        }
+      ]
+    }
+  ]
+}

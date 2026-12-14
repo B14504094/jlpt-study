@@ -314,3 +314,27 @@ The batches and verdicts of the first audit are not on main. They are on the bra
 **Columns.** The left sidebar and the right rail have a button at the top that collapses them to a strip; `[` does it for the sidebar. Kept per browser in `jlpt.layout.v1` (src/store/layout.ts), not in the exported file. Below 1024 px nothing changed. Home has no right rail: its stats row already shows the streak and the reviews due.
 
 **One language.** "Show both languages" also doubled titles and menu entries: the sidebar, page headings, lesson and topic names, table headings. These now use `Name` (src/components/Loc.tsx), always in one language; `Loc` is for meanings and explanations. `e2e/side-columns.spec.ts` checks 21 pages with the setting off and on.
+
+## Long topic pages split (2026-12-14)
+
+A topic page was split when it had 6 or more sections, or 3 or more tables of 8+ rows: 27 pages became 55 (94 topic pages in all, 66 before), each with its own drill of at least 8 questions. *Numbers and counters* became **Numbers and time** (0–99, big numbers, prices, phone numbers, clock times, dates, lengths of time) and **Counters** (つ, 人, 本, 枚…, ages, sound changes) at N5, N4 and N3. The others:
+
+| Old page | New topic beside it | Levels |
+|---|---|---|
+| Pronunciation | Pitch accent and whispered vowels | N5 |
+| Particles | Particles of place and time (N5); Particles that link, list and limit | N5, N4, N3, N1 |
+| こそあど words | ここ, こちら and そう | N5 |
+| Question words | How, why, how many | N5 |
+| Conjunctions | Conjunctions of contrast and reason | N4, N1 |
+| Ending particles | Combined endings and tone of voice | N5, N3 |
+| Keigo | Keigo for people, shops and formal occasions | N5, N1 |
+| Casual speech | Who speaks casually, and when | N5, N2 |
+| Onomatopoeia | Onomatopoeia: shapes, pairs and usage | N3, N2 |
+| Idioms | Set phrases and word partners | N5, N2 |
+| Proverbs | Proverbs: next to Chinese, and how to use them | N3, N2 |
+| Easily confused words | Near-synonyms and look-alikes | N5, N3, N1 |
+
+- **Path.** Each part has its own step, placed where `npm run audit:taught` finds every word of its drill taught: N5 Counters come after vocabulary lesson 11. Steps now: N5 119, N4 115, N3 216, N2 190, N1 338.
+- **Saved progress** (store and backup version 4): `src/data/topicSplits.ts` lists which questions and sections moved. Who finished or skipped an old page has finished or skipped every part; mistakes and review cards follow their question to its new id; a saved custom quiz on an old topic asks all its parts; an old link to a moved section opens the new page; reviews before the furthest step are carried over again.
+- **Questions.** 202 questions moved with their verdicts (same text). 69 are new or changed; two judges passed all of them, seven after a rewrite and one of those after three.
+- **Tests.** `tests/topic-splits.test.ts` (12, among them a limit on page length, so a page cannot grow back) and `e2e/topic-splits.spec.ts` (also in the live smoke suite).

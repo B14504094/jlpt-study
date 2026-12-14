@@ -6,6 +6,12 @@ export interface DataScope {
   topics: TopicId[]
 }
 
+/** The topic of a topic question, from its id (`n5-q-particles-place-03` → particles-place, not particles). */
+export function topicOfQuizId(id: string): TopicId | undefined {
+  const topic = /^n[1-5]-q-(.+)-\d+$/.exec(id)?.[1]
+  return topic && (TOPICS as readonly string[]).includes(topic) ? (topic as TopicId) : undefined
+}
+
 /**
  * The levels and topics behind progress ids (words, grammar, kanji, conjugations, listening and topic questions), so
  * that a page about those items loads them and not every level. A kanji also needs the easier levels: its questions
@@ -21,8 +27,8 @@ export function scopeOfIds(ids: Iterable<string>): DataScope {
     levels.add(level)
     if (m[2] === 'k') for (const l of LEVELS.slice(0, LEVELS.indexOf(level) + 1)) levels.add(l)
     if (m[2] === 'q') {
-      const topic = id.slice(m[0].length).replace(/-\d+$/, '')
-      if ((TOPICS as readonly string[]).includes(topic)) topics.add(topic as TopicId)
+      const topic = topicOfQuizId(id)
+      if (topic) topics.add(topic)
     }
   }
   return { levels: LEVELS.filter((l) => levels.has(l)), topics: TOPICS.filter((t) => topics.has(t)) }

@@ -10,7 +10,7 @@ Traditional Chinese (繁體中文) or English. Every level has the same modules:
   with exercises inside every lesson.
 - **Conjugation:** verbs, い/な adjectives and noun + だ, with word tables and
   a drill.
-- **Core topics:** particles, numbers and counters, こそあど and question
+- **Core topics:** particles, numbers and time, counters, こそあど and question
   words, conjunctions, ending particles, giving and receiving,
   transitive/intransitive pairs, keigo, casual speech, onomatopoeia, idioms,
   loanwords and confusable words, each with a reference page and a drill.

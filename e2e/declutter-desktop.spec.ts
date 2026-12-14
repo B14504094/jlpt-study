@@ -70,7 +70,7 @@ test.describe('phone', () => {
 
   test('topic and grammar pages show the key point first and fold the rest under "More"', async ({ page }) => {
     await start(page)
-    await page.goto('./#/topic/particles?level=N5')
+    await page.goto('./#/topic/numbers?level=N5')
     const more = page.getByTestId('more').first()
     await expect(more).toBeVisible()
     await expect(more).not.toHaveAttribute('open')

@@ -10,6 +10,7 @@ import type {
   ReadingFile,
   VocabItem,
 } from '../data/schema.ts'
+import { isSplitPart } from '../data/topicSplits.ts'
 import { isLearned, type Card } from './srs.ts'
 
 /**
@@ -235,7 +236,8 @@ export function reviewsToCarry(path: PathFile, input: PathInput): number[] {
   let frontier = -1
   steps.forEach((step, i) => {
     // The conjugation lessons are new too (a finished drill finishes all seven, wherever they are).
-    const isNew = step.kind === 'review' || (step.kind === 'conjugation' && step.lesson)
+    // A part split off a topic page is finished wherever it stands, however far the learner has come.
+    const isNew = step.kind === 'review' || (step.kind === 'conjugation' && step.lesson) || (step.kind === 'topic' && isSplitPart(step.topic, path.level))
     if (!isNew && stepState(step, input).complete) frontier = i
   })
   return steps.flatMap((step, i) => (step.kind === 'review' && i < frontier && !stepState(step, input).complete ? [step.n] : []))

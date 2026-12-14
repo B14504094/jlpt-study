@@ -1,0 +1,438 @@
+{
+  "topic": "onomatopoeia-forms",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "news-and-novels",
+      "title": { "en": "Change and scenes in news and novels", "zhHant": "新聞和小說裡的變化與場景" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "News reports and essays use manner words to say how fast something changes, and novels use them to set a scene in a few sounds. Most of the words below go straight before a verb and cannot take だ.",
+            "zhHant": "新聞報導和散文會用擬態語表達變化的快慢，小說則用短短幾個音營造場景。下面的詞大多直接放在動詞前面，不能接「だ」。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "めっきり",
+              "meaning": { "en": "noticeably, markedly (a change you can clearly feel, often the season or growing older)", "zhHant": "明顯地、（變化）顯著" },
+              "note": { "en": "Only with verbs of change: めっきり{寒|さむ}くなる, めっきり{減|へ}る.", "zhHant": "只和表示變化的動詞一起用：「めっきり{寒|さむ}くなる」「めっきり{減|へ}る」。" }
+            },
+            {
+              "ja": "じわじわ",
+              "meaning": { "en": "slowly but steadily, little by little (spreading, rising)", "zhHant": "一點一點地、慢慢地（擴散、上升）" },
+              "note": { "en": "Often for bad things that creep up: {物価|ぶっか}がじわじわ{上|あ}がる.", "zhHant": "常用在慢慢逼近的壞事：「{物価|ぶっか}がじわじわ{上|あ}がる」。" }
+            },
+            {
+              "ja": "めきめき",
+              "meaning": { "en": "remarkably, by leaps and bounds (skill, ability, growth)", "zhHant": "（能力、技術）突飛猛進、顯著進步" },
+              "note": { "en": "Only for getting better: めきめき{上達|じょうたつ}する. Never for getting worse.", "zhHant": "只用在進步：「めきめき{上達|じょうたつ}する」，不能用在變差。" }
+            },
+            {
+              "ja": "がらりと",
+              "meaning": { "en": "completely and all at once (change)", "zhHant": "（一下子）完全（改變）" },
+              "note": { "en": "がらりと{変|か}わる. In speech also がらっと.", "zhHant": "「がらりと{変|か}わる」。口語也說「がらっと」。" }
+            },
+            {
+              "ja": "どっと",
+              "meaning": { "en": "all at once, in a rush (people pour in, tiredness hits, laughter bursts out)", "zhHant": "一下子湧來（人潮、疲勞、笑聲）" },
+              "note": { "en": "{客|きゃく}がどっと{来|く}る, {疲|つか}れがどっと{出|で}る, どっと{笑|わら}う.", "zhHant": "「{客|きゃく}がどっと{来|く}る」「{疲|つか}れがどっと{出|で}る」「どっと{笑|わら}う」。" }
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "ばったり",
+              "meaning": { "en": "(meet) by chance, unexpectedly; (fall) suddenly", "zhHant": "（碰面）不期而遇；（倒下）突然" },
+              "note": { "en": "ばったり{会|あ}う is the everyday use: running into someone you know.", "zhHant": "最常見的是「ばったり{会|あ}う」：偶然碰到認識的人。" }
+            },
+            {
+              "ja": "ずらりと",
+              "meaning": { "en": "in a long row, lined up", "zhHant": "一整排、排成一長列" },
+              "note": { "en": "ずらりと{並|なら}ぶ. In speech also ずらっと.", "zhHant": "「ずらりと{並|なら}ぶ」。口語也說「ずらっと」。" }
+            },
+            {
+              "ja": "しいんと",
+              "meaning": { "en": "completely silent, so quiet you could hear a pin drop", "zhHant": "鴉雀無聲、靜悄悄" },
+              "note": { "en": "Also しんと: {会場|かいじょう}がしいんとなる.", "zhHant": "也說「しんと」：「{会場|かいじょう}がしいんとなる」。" }
+            },
+            {
+              "ja": "ひっそり",
+              "meaning": { "en": "quiet and hushed, with few people; (live) quietly, out of sight", "zhHant": "冷冷清清、寂靜；（生活）低調、不引人注意" },
+              "note": { "en": "ひっそりとした{町|まち}, ひっそり{暮|く}らす.", "zhHant": "「ひっそりとした{町|まち}」「ひっそり{暮|く}らす」。" }
+            },
+            {
+              "ja": "ちらほら",
+              "meaning": { "en": "here and there, a few at a time", "zhHant": "零零星星、稀稀落落" },
+              "note": { "en": "{桜|さくら}がちらほら{咲|さ}き{始|はじ}める. Also for news: そんな{噂|うわさ}もちらほら{聞|き}く.", "zhHant": "「{桜|さくら}がちらほら{咲|さ}き{始|はじ}める」。也可以用在消息：「そんな{噂|うわさ}もちらほら{聞|き}く」。" }
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{十月|じゅうがつ}に{入|はい}って、{朝晩|あさばん}はめっきり{涼|すず}しくなりました。",
+              "en": "Now that it is October, the mornings and evenings have become noticeably cooler.",
+              "zhHant": "進入十月以後，早晚明顯變涼了。"
+            },
+            {
+              "ja": "{留学|りゅうがく}して{半年|はんとし}で、{彼|かれ}の{日本語|にほんご}はめきめき{上達|じょうたつ}しました。",
+              "en": "Within six months of studying abroad, his Japanese improved by leaps and bounds.",
+              "zhHant": "留學半年，他的日語就突飛猛進。"
+            },
+            {
+              "ja": "{社長|しゃちょう}が{代|か}わってから、{会社|かいしゃ}の{雰囲気|ふんいき}ががらりと{変|か}わりました。",
+              "en": "Since the new president took over, the atmosphere at the company has changed completely.",
+              "zhHant": "換了社長以後，公司的氣氛完全變了。"
+            },
+            {
+              "ja": "{試験|しけん}が{終|お}わったとたん、{疲|つか}れがどっと{出|で}ました。",
+              "en": "The moment the exam was over, all my tiredness hit me at once.",
+              "zhHant": "考試一結束，疲勞就一下子湧了上來。"
+            },
+            {
+              "ja": "{駅前|えきまえ}で{高校|こうこう}の{同級生|どうきゅうせい}にばったり{会|あ}いました。",
+              "en": "I ran into a high-school classmate in front of the station.",
+              "zhHant": "在車站前巧遇高中同學。"
+            },
+            {
+              "ja": "{開店前|かいてんまえ}から、{店|みせ}の{前|まえ}に{人|ひと}がずらりと{並|なら}んでいました。",
+              "en": "Even before the shop opened, people were lined up in a long row outside.",
+              "zhHant": "還沒開店，店門口就已經排了一長列的人。"
+            },
+            {
+              "ja": "{先生|せんせい}が{入|はい}ってくると、{教室|きょうしつ}はしいんとなりました。",
+              "en": "When the teacher came in, the classroom went completely silent.",
+              "zhHant": "老師一走進來，教室就鴉雀無聲。"
+            },
+            {
+              "ja": "{冬|ふゆ}の{海辺|うみべ}の{町|まち}は{人|ひと}も{少|すく}なく、ひっそりとしていました。",
+              "en": "The seaside town in winter had few people about and was very quiet.",
+              "zhHant": "冬天的海邊小鎮人很少，冷冷清清的。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-onomatopoeia-forms-01",
+          "ja": "{始|はじ}めてわずか{三|さん}か{月|げつ}で、{息子|むすこ}の{水泳|すいえい}は（　）{上達|じょうたつ}しました。",
+          "options": ["めきめき", "じわじわ", "ばったり", "ひっそり"],
+          "answer": 0,
+          "translation": {
+            "en": "Only three months after he started, my son's swimming improved by leaps and bounds.",
+            "zhHant": "才開始短短三個月，兒子的游泳就突飛猛進。"
+          },
+          "explain": {
+            "en": "Fast, remarkable progress is めきめき{上達|じょうたつ}する. じわじわ means slowly, which clashes with わずか{三|さん}か{月|げつ}で; ばったり is a chance meeting or a sudden fall, and ひっそり describes a quiet place or life.",
+            "zhHant": "快速而顯著的進步是「めきめき{上達|じょうたつ}する」。「じわじわ」是慢慢地，和「わずか{三|さん}か{月|げつ}で」互相矛盾；「ばったり」是巧遇或突然倒下，「ひっそり」形容冷清的地方或低調的生活。"
+          }
+        },
+        {
+          "id": "n2-q-onomatopoeia-forms-02",
+          "ask": { "en": "Which sentence uses ばったり correctly?", "zhHant": "哪一句的「ばったり」用法正確？" },
+          "options": [
+            "{本屋|ほんや}で{前|まえ}の{会社|かいしゃ}の{上司|じょうし}にばったり{会|あ}いました。",
+            "{約束|やくそく}どおり、{三時|さんじ}に{駅|えき}で{友達|ともだち}とばったり{会|あ}いました。",
+            "{店|みせ}の{前|まえ}に{人|ひと}がばったり{並|なら}んでいます。",
+            "{窓|まど}を{開|あ}けると、{冷|つめ}たい{風|かぜ}がばったり{入|はい}ってきました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ばったり{会|あ}う is meeting someone by chance, like a former boss in a bookshop. A meeting at an agreed time is not by chance; a long line of people is ずらりと{並|なら}ぶ; and ばったり does not describe wind blowing in.",
+            "zhHant": "「ばったり{会|あ}う」是偶然碰到某人，例如在書店遇到以前的上司。約好時間見面就不是偶然；排成一長列是「ずらりと{並|なら}ぶ」；「ばったり」也不能形容風吹進來。"
+          }
+        },
+        {
+          "id": "n2-q-onomatopoeia-forms-03",
+          "ja": "{店長|てんちょう}が{代|か}わって、{店|みせ}の{雰囲気|ふんいき}が（　）{変|か}わりました。",
+          "options": ["がらりと", "ずらりと", "ばったり", "しいんと"],
+          "answer": 0,
+          "translation": { "en": "With the new manager, the mood of the shop changed completely.", "zhHant": "換了店長以後，店裡的氣氛完全變了。" },
+          "explain": {
+            "en": "がらりと is a change that is complete and all at once. ずらりと is in a long row, ばったり by chance and しいんと in complete silence.",
+            "zhHant": "「がらりと」是一下子完全改變。「ずらりと」是排成一長列，「ばったり」是偶然遇見，「しいんと」是一片寂靜。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "one-root-shapes",
+      "title": { "en": "One root, several shapes", "zhHant": "同一個詞根，不同的形狀" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many manner words come in a doubled shape and in a shape with っと or り. The doubled shape usually describes something that goes on or repeats; the shape with っと or り describes a single moment or a single action. Sometimes the meaning moves further, as with ふらふら and ふらっと.",
+            "zhHant": "很多擬態語有重複的形狀，也有帶「っと」或「り」的形狀。重複的形狀通常描寫持續或反覆的狀態；帶「っと」或「り」的形狀則描寫一瞬間或一次的動作。有時候意思還會進一步改變，例如「ふらふら」和「ふらっと」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Doubled: it goes on", "zhHant": "重複形：持續" },
+            { "en": "One moment", "zhHant": "一瞬間" },
+            { "en": "What the one-moment shape means", "zhHant": "一瞬間形的意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "にこにこ",
+              "にっこり",
+              { "en": "gives one smile", "zhHant": "微微一笑" },
+              "{目|め}が{合|あ}うと、{赤|あか}ちゃんがにっこり{笑|わら}いました。"
+            ],
+            [
+              "どきどき",
+              "どきっと",
+              { "en": "your heart jumps once", "zhHant": "心頭一驚、心跳漏了一拍" },
+              "{急|きゅう}に{名前|なまえ}を{呼|よ}ばれて、どきっとしました。"
+            ],
+            [
+              "いらいら",
+              "いらっと",
+              { "en": "a flash of irritation", "zhHant": "一下子火大、不爽" },
+              "{店員|てんいん}の{失礼|しつれい}な{態度|たいど}に、{少|すこ}しいらっとしました。"
+            ],
+            [
+              "ふらふら",
+              "ふらっと",
+              { "en": "on a whim, casually (drop in, go out)", "zhHant": "隨興地、信步（走進、出門）" },
+              "{散歩|さんぽ}の{途中|とちゅう}で、ふらっと{古本屋|ふるほんや}に{入|はい}りました。"
+            ],
+            [
+              "ころころ",
+              "ころっと",
+              { "en": "all of a sudden and completely (forget, change)", "zhHant": "一下子完全（忘記、改變）" },
+              "{大事|だいじ}な{約束|やくそく}を、ころっと{忘|わす}れていました。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The shape also decides what can follow. Words with っと take する or go straight before a verb, but never だ or の. Words for a state you are in, such as ふらふら or へとへと (N4), can end a sentence with だ. A few words, such as めっきり, ずらりと, ばったり and せっせと, only go before a verb.",
+            "zhHant": "形狀也決定後面能接什麼。帶「っと」的詞接「する」或直接放在動詞前面，但不能接「だ」或「の」。像「ふらふら」、N4 的「へとへと」這種表示身體狀態的詞，可以接「だ」結句。另外有些詞，例如「めっきり」「ずらりと」「ばったり」「せっせと」，只能放在動詞前面。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "What follows", "zhHant": "後面接什麼" },
+            { "en": "Words", "zhHant": "詞" },
+            { "en": "Example", "zhHant": "例子" }
+          ],
+          "rows": [
+            [
+              { "en": "only a verb", "zhHant": "只能接動詞" },
+              "めっきり、ずらりと、ばったり、せっせと",
+              "{人|ひと}がずらりと{並|なら}ぶ"
+            ],
+            [
+              { "en": "する, and した before a noun", "zhHant": "接「する」，修飾名詞時用「した」" },
+              "そわそわ、てきぱき、どきっと、ひっそり",
+              "てきぱきした{人|ひと}"
+            ],
+            [
+              { "en": "だ at the end, or の before a noun (ぎりぎりの{時間|じかん})", "zhHant": "句尾接「だ」，修飾名詞時接「の」（「ぎりぎりの{時間|じかん}」）" },
+              "ふらふら、へとへと、ぎりぎり",
+              "{一日中|いちにちじゅう}{歩|ある}いて、もうふらふらだ。"
+            ]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-onomatopoeia-forms-04",
+          "ask": {
+            "en": "{散歩|さんぽ}の{途中|とちゅう}で、ふらっと{本屋|ほんや}に{入|はい}りました。 What does ふらっと tell you here?",
+            "zhHant": "「{散歩|さんぽ}の{途中|とちゅう}で、ふらっと{本屋|ほんや}に{入|はい}りました。」這裡的「ふらっと」表示什麼？"
+          },
+          "options": [
+            { "en": "I went in on a whim, without planning to.", "zhHant": "我是臨時起意、隨興走進去的。" },
+            { "en": "I felt dizzy and almost fell as I went in.", "zhHant": "我走進去時頭暈，差點跌倒。" },
+            { "en": "I hurried in because I was short of time.", "zhHant": "我因為趕時間，急急忙忙走進去。" },
+            { "en": "I went in again and again.", "zhHant": "我進去了好幾次。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "Before a verb of going, ふらっと means on a whim: the visit was not planned. Being dizzy is ふらふら (N4); ふらっとする on its own can mean feeling faint for a moment, but not when it goes before {入|はい}る like this. It says nothing about hurrying, and as a one-moment shape it does not mean again and again.",
+            "zhHant": "放在表示去哪裡的動詞前面，「ふらっと」是臨時起意、隨興：並沒有事先打算。頭暈是 N4 的「ふらふら」；單獨說「ふらっとする」可以指一時頭昏，但像這樣放在「{入|はい}る」前面就不是這個意思。它和趕時間無關，而且一瞬間形也不表示反覆好幾次。"
+          }
+        },
+        {
+          "id": "n2-q-onomatopoeia-forms-05",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句是正確的？" },
+          "options": [
+            "{駅|えき}で{友達|ともだち}に{会|あ}ったのは、ばったりでした。",
+            "{店|みせ}の{前|まえ}に{人|ひと}がずらりとです。",
+            "{昨日|きのう}はどきっとの{一日|いちにち}でした。",
+            "{急|きゅう}に{名前|なまえ}を{呼|よ}ばれて、どきっとしました。"
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "Words with っと take する: どきっとする. ばったり and ずらりと only go before a verb (ばったり{会|あ}う, ずらりと{並|なら}んでいる), so they cannot end a sentence with です, and a っと word never takes の before a noun.",
+            "zhHant": "帶「っと」的詞接「する」：「どきっとする」。「ばったり」和「ずらりと」只能放在動詞前面（「ばったり{会|あ}う」「ずらりと{並|なら}んでいる」），不能接「です」結句；帶「っと」的詞也不能接「の」修飾名詞。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "more-sound-pairs",
+      "title": { "en": "More pairs: voicing and vowels", "zhHant": "更多成對的詞：清濁音與母音" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "At N3 you saw that adding ゛ makes a word heavier, bigger, rougher or less pleasant: さらさら and ざらざら, ころころ and ごろごろ. The same rule explains the pairs below. Changing a vowel changes the kind of movement instead, so learn those pairs side by side.",
+            "zhHant": "N3 學過，加上「゛」會讓詞給人更重、更大、更粗糙或更不舒服的感覺，例如「さらさら」和「ざらざら」、「ころころ」和「ごろごろ」。下面這些詞也符合同樣的規則。改變母音則會改變動作的種類，這類詞最好成對一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Light sound and heavy sound", "zhHant": "輕的音和重的音" },
+          "head": [
+            { "en": "Light sound", "zhHant": "輕的音" },
+            { "en": "With ゛", "zhHant": "加上「゛」" },
+            { "en": "The difference", "zhHant": "差別" }
+          ],
+          "rows": [
+            [
+              "きらきら",
+              "ぎらぎら",
+              { "en": "きらきら is a pretty twinkle (stars, eyes, N5); ぎらぎら is a harsh, fierce glare (the midsummer sun, greedy eyes).", "zhHant": "「きらきら」是美麗的閃爍（星星、眼睛，N5）；「ぎらぎら」是刺眼強烈的光（盛夏的太陽、貪婪的眼神）。" }
+            ],
+            [
+              "ぺらぺら",
+              "べらべら",
+              { "en": "ぺらぺら is fluent in a language (N5); べらべら is talking too much, often giving away things you should keep quiet.", "zhHant": "「ぺらぺら」是外語流利（N5）；「べらべら」是話太多，常常把不該說的事說出去。" }
+            ],
+            [
+              "とんとん",
+              "どんどん",
+              { "en": "とんとん is light tapping (on a shoulder or a door), and とんとん{拍子|びょうし} means things going smoothly; どんどん is loud banging (N5).", "zhHant": "「とんとん」是輕輕敲（肩膀、門），「とんとん{拍子|びょうし}」是事情進行得很順利；「どんどん」是用力咚咚地敲（N5）。" }
+            ],
+            [
+              "ぽたぽた",
+              "ぼたぼた",
+              { "en": "ぽたぽた is small drops falling one by one (a dripping tap); ぼたぼた is big, heavy drops (melting ice cream, sweat).", "zhHant": "「ぽたぽた」是小水滴一滴一滴落下（滴水的水龍頭）；「ぼたぼた」是又大又重的水滴（融化的冰淇淋、汗水）。" }
+            ],
+            [
+              "ぽろぽろ",
+              "ぼろぼろ",
+              { "en": "ぽろぽろ is tears or crumbs falling one after another; ぼろぼろ is worn out and falling apart (N4).", "zhHant": "「ぽろぽろ」是眼淚或碎屑一顆顆掉下來；「ぼろぼろ」是破破爛爛（N4）。" }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Change the vowel, change the movement", "zhHant": "換個母音，動作就不同" },
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Another vowel", "zhHant": "換一個母音" },
+            { "en": "The difference", "zhHant": "差別" }
+          ],
+          "rows": [
+            [
+              "ぶらぶら",
+              "ぶるぶる",
+              { "en": "ぶらぶら is strolling, or something dangling (N4); ぶるぶる is trembling or shivering, from cold or fear.", "zhHant": "「ぶらぶら」是閒逛，或東西晃來晃去（N4）；「ぶるぶる」是因為冷或害怕而發抖。" }
+            ],
+            [
+              "ぐるぐる",
+              "ぐらぐら",
+              { "en": "ぐるぐる is going round and round (N3); ぐらぐら is wobbling or shaking (a loose tooth, shelves in an earthquake), or water boiling hard.", "zhHant": "「ぐるぐる」是一圈一圈地轉（N3）；「ぐらぐら」是搖搖晃晃（鬆動的牙齒、地震時的櫃子），也可以形容水滾得很厲害。" }
+            ],
+            [
+              "にこにこ",
+              "にやにや",
+              { "en": "You know both (N5, N3): にこにこ is a warm, friendly smile, にやにや a smirk that makes others uneasy.", "zhHant": "兩個都學過（N5、N3）：「にこにこ」是親切愉快的笑，「にやにや」是讓人不舒服的竊笑。" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{真夏|まなつ}の{太陽|たいよう}がぎらぎら{照|て}りつけています。",
+              "en": "The midsummer sun is beating down with a harsh glare.",
+              "zhHant": "盛夏的太陽火辣辣地照著。"
+            },
+            {
+              "ja": "{人|ひと}の{秘密|ひみつ}をべらべら{話|はな}す{人|ひと}は{信用|しんよう}できません。",
+              "en": "You can't trust people who blab about other people's secrets.",
+              "zhHant": "會把別人的秘密到處亂說的人不能信任。"
+            },
+            {
+              "ja": "{話|はなし}がとんとん{拍子|びょうし}に{進|すす}んで、{来月|らいげつ}には{店|みせ}を{開|ひら}くことになりました。",
+              "en": "Everything went smoothly, and we are going to open the shop next month.",
+              "zhHant": "事情進展得很順利，決定下個月就開店。"
+            },
+            {
+              "ja": "{映画|えいが}の{最後|さいご}で、{涙|なみだ}がぽろぽろこぼれました。",
+              "en": "At the end of the film, tears rolled down my cheeks one after another.",
+              "zhHant": "看到電影最後，眼淚一顆顆地掉下來。"
+            },
+            {
+              "ja": "{寒|さむ}さで{体|からだ}がぶるぶる{震|ふる}えました。",
+              "en": "My whole body shook with the cold.",
+              "zhHant": "冷得全身發抖。"
+            },
+            {
+              "ja": "{地震|じしん}で{本棚|ほんだな}がぐらぐら{揺|ゆ}れました。",
+              "en": "The bookshelf shook back and forth in the earthquake.",
+              "zhHant": "地震時書櫃搖搖晃晃的。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-onomatopoeia-forms-06",
+          "ja": "{会議|かいぎ}で{決|き}まったことを、{会社|かいしゃ}{以外|いがい}の{人|ひと}に（　）{話|はな}してはいけません。",
+          "options": ["べらべら", "そよそよ", "ぐらぐら", "とんとん"],
+          "answer": 0,
+          "translation": {
+            "en": "You must not blab to people outside the company about what was decided at the meeting.",
+            "zhHant": "會議上決定的事，不可以隨便跟公司以外的人亂講。"
+          },
+          "explain": {
+            "en": "Talking too much and giving things away is べらべら{話|はな}す, the voiced, negative word. そよそよ is a light breeze blowing; ぐらぐら is wobbling and とんとん is light tapping.",
+            "zhHant": "話太多、把不該說的說出去，是濁音、帶負面意味的「べらべら{話|はな}す」。「そよそよ」是微風輕吹；「ぐらぐら」是搖搖晃晃，「とんとん」是輕輕敲。"
+          }
+        },
+        {
+          "id": "n2-q-onomatopoeia-forms-07",
+          "ja": "{奥|おく}の{歯|は}が（　）して、{固|かた}いものが{食|た}べられません。",
+          "options": ["ぐらぐら", "ぐるぐる", "とんとん", "ぎらぎら"],
+          "answer": 0,
+          "translation": {
+            "en": "One of my back teeth is loose, so I can't eat anything hard.",
+            "zhHant": "後面的牙齒搖搖晃晃的，沒辦法吃硬的東西。"
+          },
+          "explain": {
+            "en": "A loose tooth wobbles: ぐらぐらする. Its vowel partner ぐるぐる is going round and round, とんとん is light tapping, and ぎらぎら is a harsh glare.",
+            "zhHant": "鬆動的牙齒會搖晃：「ぐらぐらする」。只差一個母音的「ぐるぐる」是一圈一圈地轉，「とんとん」是輕輕敲，「ぎらぎら」是刺眼的光。"
+          }
+        },
+        {
+          "id": "n2-q-onomatopoeia-forms-08",
+          "ja": "{雨|あめ}がやんだ{後|あと}も、{屋根|やね}から{水|みず}が（　）{落|お}ちています。",
+          "options": ["ぽたぽた", "べらべら", "ぎらぎら", "ぶるぶる"],
+          "answer": 0,
+          "translation": { "en": "Even after the rain stopped, water is still dripping from the roof.", "zhHant": "雨停了以後，水還是一滴一滴地從屋頂滴下來。" },
+          "explain": {
+            "en": "ぽたぽた is small drops falling one by one. べらべら is talking too much, ぎらぎら a harsh glare and ぶるぶる shivering.",
+            "zhHant": "「ぽたぽた」是水一滴一滴落下的樣子。「べらべら」是說個不停，「ぎらぎら」是刺眼的強光，「ぶるぶる」是發抖。"
+          }
+        }
+      ]
+    }
+  ]
+}

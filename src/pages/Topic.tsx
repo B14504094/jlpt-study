@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useLocation, useParams, useSearchParams } from 'react-router'
+import { Link, Navigate, useLocation, useParams, useSearchParams } from 'react-router'
 import { loadTopic, parseLevelParam, parseTopicParam, topicIndex, useLoad } from '../data/index.ts'
 import type { Level, TopicFile, TopicId } from '../data/schema.ts'
+import { movedSection } from '../data/topicSplits.ts'
 import { useT } from '../i18n/index.ts'
 import { PASS_SHARE, doneKey } from '../lib/path.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
@@ -48,6 +49,9 @@ function TopicBody({ file }: { file: TopicFile }) {
   useEffect(() => {
     if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
   }, [hash, page.level])
+  // An old link to a section that now has its place in another topic (the long pages were split).
+  const moved = hash ? movedSection(file.id, page.level, decodeURIComponent(hash.slice(1))) : undefined
+  if (moved) return <Navigate to={`/topic/${moved.topic}?level=${page.level}#${moved.section}`} replace />
 
   const drill = quizCount > 0 && (
     <Card className="mt-6">

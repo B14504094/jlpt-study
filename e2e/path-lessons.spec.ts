@@ -140,8 +140,8 @@ test('a review step quizzes the steps since the last review; passing it finishes
   await page.goto('./#/')
   const card = page.getByTestId('level-progress-N5')
   await expect(card).toHaveAttribute('data-done', '1')
-  await expect(card).toHaveAttribute('data-total', '107')
-  await expect(card).toContainText('1 / 107')
+  await expect(card).toHaveAttribute('data-total', '119')
+  await expect(card).toContainText('1 / 119')
 })
 
 test('a save from before the lessons keeps its conjugation step and gets the reviews it had passed', async ({ page }) => {
@@ -183,7 +183,7 @@ test('N4: each verb form has its lesson right before the grammar that uses it, a
     expect(at, lesson).toBeLessThan(keys.indexOf(`grammar:${g}`))
   }
   expect(keys.slice(-2)).toEqual(['checkpoint', 'mock'])
-  expect(keys.filter((k) => k.startsWith('review:'))).toHaveLength(11)
+  expect(keys.filter((k) => k.startsWith('review:'))).toHaveLength(12)
   await page.getByTestId('step-conjugation:passive').click()
   await expect(page.getByTestId('lesson-table')).toContainText('第Ⅰ類')
   await expect(page.getByTestId('lesson-examples').locator('li')).toHaveCount(4)

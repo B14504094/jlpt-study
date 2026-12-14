@@ -1,0 +1,326 @@
+{
+  "topic": "onomatopoeia-forms",
+  "level": "N3",
+  "sections": [
+    {
+      "id": "one-word-many-jobs",
+      "title": {
+        "en": "One word, several meanings: しっかり, すっかり, さっぱり",
+        "zhHant": "一個詞，好幾個意思：「しっかり」「すっかり」「さっぱり」"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Some very common manner words change their meaning with the pattern around them: before a verb, with する, with した before a noun, or with a negative. The three below appear on almost every page you read at N3, so learn each meaning together with its pattern.",
+            "zhHant": "有些非常常用的擬態語，意思會隨著前後的句型而改變：放在動詞前面、接「する」、用「した」修飾名詞，或是和否定一起用。下面這三個詞在 N3 的文章裡幾乎隨處可見，請把每個意思和它的句型一起記。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Pattern", "zhHant": "句型" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["しっかり{持|も}つ", { "en": "firmly, securely", "zhHant": "牢牢地、緊緊地" }, "{手|て}すりにしっかりつかまってください。"],
+            ["しっかり{食|た}べる", { "en": "properly, well, enough", "zhHant": "好好地、充分地" }, "{朝|あさ}ごはんはしっかり{食|た}べましょう。"],
+            [
+              "しっかりした{人|ひと}",
+              { "en": "reliable, mature, sensible", "zhHant": "可靠、穩重、懂事" },
+              "{妹|いもうと}はまだ{中学生|ちゅうがくせい}ですが、しっかりしています。"
+            ],
+            [
+              "すっかり{忘|わす}れる",
+              { "en": "completely (a change that is finished)", "zhHant": "完全、徹底（變化已經完成）" },
+              "{約束|やくそく}をすっかり{忘|わす}れていました。"
+            ],
+            [
+              "すっかり〜になる",
+              { "en": "has completely become …", "zhHant": "已經完全變成……" },
+              "{外|そと}はすっかり{暗|くら}くなりました。"
+            ],
+            [
+              "さっぱりする",
+              { "en": "to feel fresh and clean; to feel relieved", "zhHant": "清爽、舒暢；心情暢快" },
+              "シャワーを{浴|あ}びて、さっぱりしました。"
+            ],
+            [
+              "さっぱりした{味|あじ}",
+              { "en": "light, not heavy or oily (taste)", "zhHant": "（味道）清淡爽口、不油膩" },
+              "このスープはさっぱりしていて、{飲|の}みやすいです。"
+            ],
+            [
+              "さっぱり〜ない",
+              { "en": "not … at all", "zhHant": "完全不……、一點也不……" },
+              "{説明|せつめい}を{聞|き}いても、さっぱり{分|わ}かりません。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "すっかり is used only for a change that has finished, so it goes with た or ている: すっかり{元気|げんき}になった. It cannot go with a negative. さっぱり meaning not at all is the opposite: it needs a negative, and it is a little more casual than {全然|ぜんぜん}.",
+            "zhHant": "「すっかり」只用在已經完成的變化，所以和「た」或「ている」一起用：「すっかり{元気|げんき}になった」，不能和否定一起用。表示『完全不』的「さっぱり」正好相反，一定要和否定一起用，語氣比「{全然|ぜんぜん}」稍微口語一點。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-onomatopoeia-forms-01",
+          "ja": "{説明|せつめい}を{何度|なんど}{聞|き}いても、（　）{分|わ}かりません。",
+          "options": ["すっかり", "さっぱり", "こっそり", "ぎっしり"],
+          "answer": 1,
+          "translation": {
+            "en": "No matter how many times I hear the explanation, I don't understand it at all.",
+            "zhHant": "說明不管聽幾次，我還是完全聽不懂。"
+          },
+          "explain": {
+            "en": "さっぱり + a negative means not at all. すっかり is for a finished change and never goes with a negative. こっそり (secretly) and ぎっしり (packed full) do not fit understanding.",
+            "zhHant": "「さっぱり」加否定表示『完全不』。「すっかり」用在已完成的變化，不能和否定一起用。「こっそり」（偷偷地）和「ぎっしり」（塞滿）都不能用來形容懂不懂。"
+          }
+        },
+        {
+          "id": "n3-q-onomatopoeia-forms-02",
+          "ja": "{三年|さんねん}ぶりに{会|あ}ったいとこは、（　）{大人|おとな}になっていました。",
+          "options": ["さっぱり", "うんざり", "すっかり", "こっそり"],
+          "answer": 2,
+          "translation": {
+            "en": "My cousin, whom I hadn't seen for three years, had become quite grown up.",
+            "zhHant": "三年沒見的表親，已經完全長成大人了。"
+          },
+          "explain": {
+            "en": "すっかり〜になる says a change is complete. さっぱり needs a negative here, うんざり is being fed up, and こっそり means secretly, which makes no sense for growing up.",
+            "zhHant": "「すっかり〜になる」表示變化已經完全完成。這裡的「さっぱり」必須和否定一起用，「うんざり」是厭煩，「こっそり」是偷偷地，用在長大這件事上都說不通。"
+          }
+        },
+        {
+          "id": "n3-q-onomatopoeia-forms-03",
+          "ask": {
+            "en": "{田中|たなか}さんの{娘|むすめ}さんは{小学生|しょうがくせい}ですが、とてもしっかりしています。 What is the daughter like?",
+            "zhHant": "「{田中|たなか}さんの{娘|むすめ}さんは{小学生|しょうがくせい}ですが、とてもしっかりしています。」田中先生的女兒是什麼樣的孩子？"
+          },
+          "options": [
+            { "en": "Very quiet and shy", "zhHant": "非常安靜害羞" },
+            { "en": "Tall for her age", "zhHant": "以她的年紀來說個子很高" },
+            { "en": "Always full of energy and noisy", "zhHant": "總是精力充沛、吵吵鬧鬧" },
+            { "en": "Mature and reliable for her age", "zhHant": "以她的年紀來說很懂事可靠" }
+          ],
+          "answer": 3,
+          "explain": {
+            "en": "Said about a person, しっかりしている means mature and dependable. The が after {小学生|しょうがくせい}です shows the contrast: young, but sensible. It says nothing about height, shyness or noise.",
+            "zhHant": "用在人身上，「しっかりしている」是懂事、可靠的意思。「{小学生|しょうがくせい}です」後面的「が」表示對比：年紀雖小卻很懂事。這句話和身高、害羞或吵鬧都無關。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "to-or-ni",
+      "title": { "en": "と or に, する or だ", "zhHant": "「と」還是「に」，「する」還是「だ」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Before a verb, many doubled words can take either と or に, and the two do different jobs. と describes the manner or the sound while the action is going on. に describes the state that the action leaves behind. So {紙|かみ}をびりびりと{破|やぶ}る pictures paper being torn with a ripping sound, while {紙|かみ}をびりびりに{破|やぶ}る says that it ended up in shreds.",
+            "zhHant": "放在動詞前面時，很多重疊詞可以接「と」也可以接「に」，但兩者作用不同。「と」描寫動作進行時的方式或聲音，「に」描寫動作結束後留下的狀態。所以「{紙|かみ}をびりびりと{破|やぶ}る」描寫的是撕紙時嘶嘶作響的樣子，「{紙|かみ}をびりびりに{破|やぶ}る」則是說紙最後被撕得粉碎。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Sentence", "zhHant": "句子" },
+            { "en": "What the word describes", "zhHant": "這個詞描寫的是" }
+          ],
+          "rows": [
+            ["{手紙|てがみ}をびりびりと{破|やぶ}りました。", { "en": "how: torn with a ripping sound", "zhHant": "過程：撕的時候發出嘶嘶的聲音" }],
+            ["{手紙|てがみ}をびりびりに{破|やぶ}りました。", { "en": "result: the letter ended up in shreds", "zhHant": "結果：信被撕得粉碎" }],
+            ["{星|ほし}がきらきらと{光|ひか}っています。", { "en": "how: the stars twinkle as they shine", "zhHant": "過程：星星一閃一閃地發光" }],
+            ["{洗濯物|せんたくもの}がからからに{乾|かわ}きました。", { "en": "result: the washing is bone dry", "zhHant": "結果：洗好的衣服乾透了" }],
+            ["{池|いけ}の{水|みず}がかちかちに{凍|こお}りました。", { "en": "result: frozen rock hard", "zhHant": "結果：凍得硬邦邦的" }]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "When the word is the predicate, words for a feel or a condition take する: {手|て}がべたべたする. Many of them can also take だ, which sounds more like a description of a lasting state: {手|て}がべたべただ. Before a noun use した or の: べたべたした{手|て}, べたべたの{手|て}. Words that only describe how someone acts, such as ひそひそ, じろじろ and すたすた, never take だ.",
+            "zhHant": "當這個詞是述語時，表示觸感或狀態的詞接「する」：「{手|て}がべたべたする」。其中很多也可以接「だ」，聽起來比較像在描述一個持續的狀態：「{手|て}がべたべただ」。修飾名詞時用「した」或「の」：「べたべたした{手|て}」「べたべたの{手|て}」。只描寫動作方式的詞，例如「ひそひそ」「じろじろ」「すたすた」，不能接「だ」。"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-onomatopoeia-forms-04",
+          "ja": "{怒|おこ}った{姉|あね}は、{手紙|てがみ}を（　）{破|やぶ}って{捨|す}てました。",
+          "options": ["ばらばらで", "ばらばらに", "ばらばらが", "ばらばらの"],
+          "answer": 1,
+          "translation": {
+            "en": "My angry sister tore the letter to shreds and threw it away.",
+            "zhHant": "生氣的姊姊把信撕得粉碎丟掉了。"
+          },
+          "explain": {
+            "en": "ばらばらに{破|やぶ}る describes the result: the letter is torn into pieces. で, が and の cannot link the word to a verb like this.",
+            "zhHant": "「ばらばらに{破|やぶ}る」描寫結果：信被撕成一片一片。「で」「が」「の」都不能這樣把這個詞和動詞連起來。"
+          }
+        },
+        {
+          "id": "n3-q-onomatopoeia-forms-05",
+          "ask": { "en": "Which sentence is NOT natural?", "zhHant": "哪一個句子不自然？" },
+          "options": [
+            "{汗|あせ}でシャツがべたべたです。",
+            "{髪|かみ}がさらさらになりました。",
+            "{二人|ふたり}は{教室|きょうしつ}の{後|うし}ろでひそひそです。",
+            "{今週|こんしゅう}は{予定|よてい}がぎっしりです。"
+          ],
+          "answer": 2,
+          "explain": {
+            "en": "ひそひそ only describes how people talk, so it cannot stand before です. Say ひそひそ{話|はな}しています instead. べたべた and ぎっしり describe a state and can take です, and さらさらになる shows a result.",
+            "zhHant": "「ひそひそ」只描寫說話的方式，不能直接接「です」，應該說「ひそひそ{話|はな}しています」。「べたべた」和「ぎっしり」描寫狀態，可以接「です」；「さらさらになる」表示結果，也正確。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voicing-pairs",
+      "title": { "en": "Pairs with and without the voiced mark ゛", "zhHant": "有濁點「゛」和沒有濁點的成對詞" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many onomatopoeia come in pairs that differ only in the first sound: a clear one (さ, こ, く, ぱ) and a voiced one with ゛ (ざ, ご, ぐ, ば). As a rule, the voiced word sounds bigger, heavier, rougher or less pleasant. You already know one example: ごろごろ, the rumbling of thunder from N4, is the heavy partner of ころころ, small things rolling lightly.",
+            "zhHant": "很多擬聲擬態語是成對的，只差在第一個音：一個是清音（「さ、こ、く、ぱ」），一個是加上「゛」的濁音（「ざ、ご、ぐ、ば」）。一般來說，濁音的詞聽起來比較大、比較重、比較粗糙，或比較不舒服。其實你已經學過一個例子：N4 形容打雷的「ごろごろ」，就是「ころころ」（小東西輕輕滾動）的沉重版。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Clear", "zhHant": "清音" },
+            { "en": "Meaning", "zhHant": "意思" },
+            { "en": "Voiced", "zhHant": "濁音" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "さらさら",
+              { "en": "smooth and dry (hair, powder); flowing lightly (a stream)", "zhHant": "（頭髮、粉）滑順乾爽；（小河）潺潺流動" },
+              "ざらざら",
+              { "en": "rough, gritty (a surface, sand on the floor)", "zhHant": "粗糙、沙沙的（表面、地上的沙子）" }
+            ],
+            [
+              "ころころ",
+              { "en": "small round things rolling lightly; changing often (plans, opinions)", "zhHant": "小圓東西輕輕滾動；（計畫、意見）一直變來變去" },
+              "ごろごろ",
+              { "en": "heavy things rolling; thunder; lazing around", "zhHant": "重物滾動；打雷聲；懶洋洋地躺著" }
+            ],
+            [
+              "くるくる",
+              { "en": "spinning lightly and quickly", "zhHant": "輕快地轉個不停" },
+              "ぐるぐる",
+              { "en": "going round and round (in circles); wrapped round many times", "zhHant": "一圈又一圈地繞；一層又一層地纏繞" }
+            ],
+            [
+              "ぱらぱら",
+              { "en": "sprinkling lightly; (rain) a few drops; flipping through pages", "zhHant": "稀稀落落地灑；（雨）零星地下；快速翻頁" },
+              "ばらばら",
+              { "en": "scattered, in pieces; everyone separately", "zhHant": "散亂、四分五裂；各自分開" }
+            ],
+            [
+              "こつこつ",
+              { "en": "steadily, little by little (effort); light tapping", "zhHant": "一點一點、孜孜不倦地（努力）；輕輕敲擊聲" },
+              "ごつごつ",
+              { "en": "rough, hard and lumpy (rocks, hands)", "zhHant": "（石頭、手）粗糙堅硬、凹凸不平" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{彼女|かのじょ}の{髪|かみ}はさらさらで、きれいです。",
+              "en": "Her hair is smooth and silky. It's beautiful.",
+              "zhHant": "她的頭髮又滑又順，很漂亮。"
+            },
+            {
+              "ja": "{床|ゆか}が{砂|すな}でざらざらしています。",
+              "en": "The floor is gritty with sand.",
+              "zhHant": "地板上有沙子，摸起來沙沙的。"
+            },
+            {
+              "ja": "{道|みち}が{分|わ}からなくて、{同|おな}じところをぐるぐる{回|まわ}りました。",
+              "en": "I didn't know the way, so I went round and round in the same place.",
+              "zhHant": "我不知道路，在同一個地方繞來繞去。"
+            },
+            {
+              "ja": "{本|ほん}をぱらぱらめくって、{面白|おもしろ}そうなところだけ{読|よ}みました。",
+              "en": "I flipped through the book and read only the parts that looked interesting.",
+              "zhHant": "我把書快速翻了一遍，只看了看起來有趣的部分。"
+            },
+            {
+              "ja": "{家族|かぞく}みんな{忙|いそが}しくて、{晩|ばん}ごはんの{時間|じかん}がばらばらです。",
+              "en": "Everyone in my family is busy, so we all eat dinner at different times.",
+              "zhHant": "家裡每個人都很忙，吃晚餐的時間各不相同。"
+            },
+            {
+              "ja": "{毎日|まいにち}こつこつ{練習|れんしゅう}して、ピアノが{上手|じょうず}になりました。",
+              "en": "I practised steadily every day and got good at the piano.",
+              "zhHant": "我每天一點一點地練習，鋼琴變得很拿手了。"
+            },
+            {
+              "ja": "{社長|しゃちょう}の{意見|いけん}はころころ{変|か}わるので、{困|こま}ります。",
+              "en": "The company president keeps changing his mind, which is a nuisance.",
+              "zhHant": "社長的意見一直變來變去，真讓人傷腦筋。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n3-q-onomatopoeia-forms-06",
+          "ja": "{毎日|まいにち}（　）{勉強|べんきょう}を{続|つづ}けて、{試験|しけん}に{合格|ごうかく}しました。",
+          "options": ["ごつごつ", "ざらざら", "こつこつ", "ころころ"],
+          "answer": 2,
+          "translation": {
+            "en": "I kept studying steadily every day and passed the exam.",
+            "zhHant": "我每天孜孜不倦地持續念書，通過了考試。"
+          },
+          "explain": {
+            "en": "こつこつ is steady effort, little by little. Its voiced partner ごつごつ means rough and lumpy, ざらざら is a gritty surface, and ころころ would mean the studying kept changing.",
+            "zhHant": "「こつこつ」是一點一點、持之以恆地努力。成對的濁音「ごつごつ」是粗糙凹凸，「ざらざら」是表面粗糙沙沙的，「ころころ」則是一直變來變去，都不適合用在念書上。"
+          }
+        },
+        {
+          "id": "n3-q-onomatopoeia-forms-07",
+          "ja": "{掃除|そうじ}をしていないので、{床|ゆか}が{砂|すな}で（　）しています。",
+          "options": ["ざらざら", "さらさら", "くるくる", "ぱらぱら"],
+          "answer": 0,
+          "translation": {
+            "en": "I haven't cleaned, so the floor is gritty with sand.",
+            "zhHant": "因為沒打掃，地板上有沙子，摸起來沙沙的。"
+          },
+          "explain": {
+            "en": "Sand on a floor makes it rough and gritty: ざらざら, the voiced, unpleasant word. さらさら is the pleasant smooth, dry feel, くるくる is spinning, and ぱらぱら does not take する to describe a surface.",
+            "zhHant": "地板上有沙子，摸起來粗糙，所以用濁音、給人不舒服感覺的「ざらざら」。「さらさら」是舒服的滑順乾爽，「くるくる」是轉個不停，「ぱらぱら」不能接「する」來形容表面的觸感。"
+          }
+        },
+        {
+          "id": "n3-q-onomatopoeia-forms-08",
+          "ask": {
+            "en": "{彼|かれ}は{言|い}うことがころころ{変|か}わります。 What does this say about him?",
+            "zhHant": "「{彼|かれ}は{言|い}うことがころころ{変|か}わります。」這句話是在說他怎麼樣？"
+          },
+          "options": [
+            { "en": "He keeps changing what he says.", "zhHant": "他說的話一直變來變去。" },
+            { "en": "He speaks very slowly.", "zhHant": "他說話很慢。" },
+            { "en": "He laughs a lot when he talks.", "zhHant": "他說話時常常笑。" },
+            { "en": "He never changes his opinion.", "zhHant": "他從來不改變意見。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ころころ{変|か}わる means changing often and easily, like something small rolling this way and that. It is a criticism: you cannot trust what he says. It is the opposite of never changing.",
+            "zhHant": "「ころころ{変|か}わる」是像小東西滾來滾去一樣，經常輕易地改變，帶有批評的意味：他說的話不可靠。和『從來不改變』正好相反。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -128,6 +128,14 @@
             "en": "だれ asks who. どれ is for things, どこ asks where, and いつ asks when.",
             "zhHant": "「だれ」問『誰』。「どれ」用於東西，「どこ」問地點，「いつ」問時間。"
           }
+        },
+        {
+          "id": "n5-q-question-words-17",
+          "ja": "{明日|あした}、（　）が{来|き}ますか。—{田中|たなか}さんが{来|き}ます。",
+          "options": ["だれ", "いつ", "どこ", "どう"],
+          "answer": 0,
+          "translation": { "en": "Who is coming tomorrow? — Tanaka-san is.", "zhHant": "明天誰會來？—田中會來。" },
+          "explain": { "en": "The answer is a person, so the question is だれ. As the subject it takes が.", "zhHant": "回答是人，所以用「だれ」問。疑問詞當主語時要加「が」。" }
         }
       ]
     },
@@ -186,267 +194,14 @@
             "en": "\"Which\" directly before a noun is どの. どれ and どう stand alone, and どちら needs の before a noun (どちらのバス).",
             "zhHant": "直接放在名詞前面的『哪一個』是「どの」。「どれ」和「どう」要單獨使用；「どちら」接名詞時要加「の」（「どちらのバス」）。"
           }
-        }
-      ]
-    },
-    {
-      "id": "how-why",
-      "title": { "en": "どう, いかが, どうして, なぜ: how, why", "zhHant": "「どう、いかが、どうして、なぜ」：怎麼樣、為什麼" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "どう asks \"how\": how something is, or what you think of it. {日本語|にほんご}の{勉強|べんきょう}はどうですか \"How are your Japanese studies going?\" いかが is the polite version, and it is also how you offer something: コーヒーはいかがですか \"Would you like some coffee?\" どう is a stand-alone word; before a noun, use どんな.",
-            "zhHant": "「どう」問『怎麼樣』，問事物的狀況或對方的看法：「{日本語|にほんご}の{勉強|べんきょう}はどうですか」是『日語學得怎麼樣？』。「いかが」是禮貌說法，也用來請對方吃喝東西：「コーヒーはいかがですか」是『要不要來杯咖啡？』。「どう」要單獨使用，後面接名詞時要用「どんな」。"
-          }
         },
         {
-          "type": "text",
-          "text": {
-            "en": "どうして and なぜ both ask \"why\". どうして is the everyday word; なぜ sounds more formal and is common in writing, and in casual speech you will also hear なんで. The answer gives the reason with から, often as 〜からです: どうして{昨日|きのう}{休|やす}みましたか。—{頭|あたま}が{痛|いた}かったからです。",
-            "zhHant": "「どうして」和「なぜ」都是問『為什麼』。「どうして」是日常說法，「なぜ」比較正式，常用於書面；口語裡也會聽到「なんで」。回答時用「から」說明原因，常說成「〜からです」：「どうして{昨日|きのう}{休|やす}みましたか。」「{頭|あたま}が{痛|いた}かったからです。」"
-          }
-        },
-        {
-          "type": "dialogue",
-          "lines": [
-            { "speaker": "A", "ja": "{日本|にほん}の{料理|りょうり}はどうですか。", "en": "What do you think of Japanese food?", "zhHant": "你覺得日本料理怎麼樣？" },
-            { "speaker": "B", "ja": "とてもおいしいです。でも、{少|すこ}し{高|たか}いです。", "en": "It's very good. But it's a little expensive.", "zhHant": "非常好吃，可是有點貴。" },
-            { "speaker": "A", "ja": "お{茶|ちゃ}はいかがですか。", "en": "Would you like some tea?", "zhHant": "要不要喝杯茶？" },
-            { "speaker": "B", "ja": "ありがとうございます。いただきます。", "en": "Thank you. Yes, please.", "zhHant": "謝謝，那我就不客氣了。" }
-          ]
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n5-q-question-words-07",
-          "ask": { "en": "Choose the answer to this question.", "zhHant": "請選出這個問題的回答。" },
-          "ja": "どうして{日本語|にほんご}を{勉強|べんきょう}しますか。",
-          "options": [
-            "{日本|にほん}が{好|す}きです。",
-            "{毎日|まいにち}{二時間|にじかん}{勉強|べんきょう}します。",
-            "{大学|だいがく}で{勉強|べんきょう}します。",
-            "{日本語|にほんご}の{本|ほん}で{勉強|べんきょう}します。"
-          ],
+          "id": "n5-q-question-words-18",
+          "ja": "{肉|にく}と{魚|さかな}と、（　）が{好|す}きですか。",
+          "options": ["どちら", "どの", "どんな", "いつ"],
           "answer": 0,
-          "translation": { "en": "Why do you study Japanese?", "zhHant": "你為什麼學日語？" },
-          "explain": {
-            "en": "どうして asks for a reason, and {日本|にほん}が{好|す}きです gives one. The other answers say how long, where and with what.",
-            "zhHant": "「どうして」問原因，「{日本|にほん}が{好|す}きです」說明了理由。其他選項回答的是時間長短、地點和用什麼學。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-08",
-          "ask": { "en": "Your host wants to offer you tea. What does she say?", "zhHant": "接待你的主人想請你喝茶，她會怎麼說？" },
-                    "options": ["お{茶|ちゃ}はどうですか。", "お{茶|ちゃ}はどうしてですか。", "お{茶|ちゃ}はいくらですか。", "お{茶|ちゃ}はだれですか。"],
-          "answer": 0,
-          "explain": {
-            "en": "〜はどうですか is a way to offer something: \"How about …?\" どうして asks why, いくら asks the price, and だれ asks who.",
-            "zhHant": "「〜はどうですか」可以用來請對方吃喝東西，意思是『…如何？』。「どうして」問原因，「いくら」問價錢，「だれ」問『誰』。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-09",
-          "ask": { "en": "The answer is とても{暑|あつ}いです. Fill the blank.", "zhHant": "回答是「とても{暑|あつ}いです」，請填空。" },
-          "ja": "{日本|にほん}の{天気|てんき}は（　）ですか。",
-          "options": ["どう", "だれ", "どれ", "どこ"],
-          "answer": 0,
-          "translation": { "en": "What is the weather in Japan like?", "zhHant": "日本的天氣怎麼樣？" },
-          "explain": {
-            "en": "どうですか asks what something is like. だれ asks who, どれ asks which one, and どこ asks where.",
-            "zhHant": "「どうですか」問事物怎麼樣。「だれ」問誰，「どれ」問哪一個，「どこ」問哪裡。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "how-much-many",
-      "title": { "en": "いくら, いくつ, {何|なん} + counter, どのくらい", "zhHant": "「いくら」「いくつ」「{何|なん}」＋量詞、「どのくらい」" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "いくら asks the price: このかばんはいくらですか。 いくつ asks how many, for things counted with 〜つ ({一|ひと}つ, {二|ふた}つ…), and it can also ask someone's age; おいくつですか is the polite way. For anything with its own counter, put {何|なん} before the counter: {何人|なんにん}, {何枚|なんまい}, {何本|なんぼん}.",
-            "zhHant": "「いくら」問價錢：「このかばんはいくらですか。」「いくつ」問數量，用於以「〜つ」計算的東西（「{一|ひと}つ」「{二|ふた}つ」……），也可以問年齡，禮貌說法是「おいくつですか」。有專用量詞的東西，就在量詞前面加「{何|なん}」：「{何人|なんにん}」「{何枚|なんまい}」「{何本|なんぼん}」。"
-          }
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "Times and dates work the same way: {何時|なんじ}, {何曜日|なんようび}, {何月|なんがつ}{何日|なんにち}. どのくらい (also どれくらい) asks \"how long\", \"how much\" or \"how far\", and the answer often has ぐらい: {駅|えき}までどのくらいかかりますか。—{十五分|じゅうごふん}ぐらいです。",
-            "zhHant": "時間和日期也是同樣的方式：「{何時|なんじ}」「{何曜日|なんようび}」「{何月|なんがつ}{何日|なんにち}」。「どのくらい」（也說「どれくらい」）問『多久、多少、多遠』，回答時常用「ぐらい」：「{駅|えき}までどのくらいかかりますか。」「{十五分|じゅうごふん}ぐらいです。」"
-          }
-        },
-        {
-          "type": "table",
-          "head": [
-            { "en": "Question word", "zhHant": "疑問詞" },
-            { "en": "Asks about", "zhHant": "問的是" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" }
-          ],
-          "rows": [
-            ["いくら", { "en": "price", "zhHant": "價錢" }, "この{靴|くつ}はいくらですか。", { "en": "How much are these shoes?", "zhHant": "這雙鞋子多少錢？" }],
-            ["いくつ", { "en": "how many (〜つ); age", "zhHant": "幾個（「〜つ」）；年齡" }, "{卵|たまご}はいくつありますか。", { "en": "How many eggs are there?", "zhHant": "有幾顆蛋？" }],
-            ["{何人|なんにん}", { "en": "how many people", "zhHant": "幾個人" }, "{家族|かぞく}は{何人|なんにん}ですか。", { "en": "How many people are in your family?", "zhHant": "你家有幾個人？" }],
-            ["{何本|なんぼん}", { "en": "how many long, thin things", "zhHant": "幾支、幾瓶（細長的東西）" }, "ペンを{何本|なんぼん}{買|か}いましたか。", { "en": "How many pens did you buy?", "zhHant": "你買了幾支筆？" }],
-            ["{何時|なんじ}", { "en": "what time", "zhHant": "幾點" }, "{今|いま}{何時|なんじ}ですか。", { "en": "What time is it now?", "zhHant": "現在幾點？" }],
-            ["{何曜日|なんようび}", { "en": "day of the week", "zhHant": "星期幾" }, "{今日|きょう}は{何曜日|なんようび}ですか。", { "en": "What day is it today?", "zhHant": "今天星期幾？" }],
-            ["{何月|なんがつ}{何日|なんにち}", { "en": "date", "zhHant": "幾月幾號" }, "{誕生日|たんじょうび}は{何月|なんがつ}{何日|なんにち}ですか。", { "en": "When is your birthday?", "zhHant": "你的生日是幾月幾號？" }],
-            ["{何時間|なんじかん}", { "en": "how many hours", "zhHant": "幾個小時" }, "{毎晩|まいばん}{何時間|なんじかん}{寝|ね}ますか。", { "en": "How many hours do you sleep every night?", "zhHant": "你每天晚上睡幾個小時？" }],
-            ["どのくらい", { "en": "how long, how much, how far", "zhHant": "多久、多少、多遠" }, "{家|いえ}から{学校|がっこう}までどのくらいですか。", { "en": "How far is it from your home to school?", "zhHant": "從你家到學校有多遠？" }]
-          ]
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n5-q-question-words-10",
-          "ja": "すみません、このシャツは（　）ですか。",
-          "options": ["いくら", "いくつ", "{何時|なんじ}", "どなた"],
-          "answer": 0,
-          "translation": { "en": "Excuse me, how much is this shirt?", "zhHant": "不好意思，這件襯衫多少錢？" },
-          "explain": {
-            "en": "In a shop, いくらですか asks the price. いくつ asks how many, {何時|なんじ} the time, and どなた who.",
-            "zhHant": "在店裡用「いくらですか」問價錢。「いくつ」問數量，「{何時|なんじ}」問時間，「どなた」問『哪位』。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-11",
-          "ask": { "en": "The answer is {四人|よにん}です. Fill the blank.", "zhHant": "回答是「{四人|よにん}です」，請填空。" },
-          "ja": "{家族|かぞく}は（　）ですか。",
-          "options": ["{何人|なんにん}", "いくつ", "いくら", "どのくらい"],
-          "answer": 0,
-          "translation": { "en": "How many people are in your family?", "zhHant": "你家有幾個人？" },
-          "explain": {
-            "en": "People are counted with 〜{人|にん}, so the question is {何人|なんにん}. いくつ is for things counted with 〜つ, and いくら asks a price.",
-            "zhHant": "人用「〜{人|にん}」來數，所以問「{何人|なんにん}」。「いくつ」用於以「〜つ」計算的東西，「いくら」問價錢。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-12",
-          "ask": { "en": "What does this question ask?", "zhHant": "這個問句在問什麼？" },
-          "ja": "{日本語|にほんご}をどのくらい{勉強|べんきょう}しますか。",
-          "options": [
-            { "en": "How long do you study Japanese?", "zhHant": "你學日語學多久？" },
-            { "en": "Why do you study Japanese?", "zhHant": "你為什麼學日語？" },
-            { "en": "Where do you study Japanese?", "zhHant": "你在哪裡學日語？" },
-            { "en": "Who studies Japanese?", "zhHant": "誰在學日語？" }
-          ],
-          "answer": 0,
-          "explain": {
-            "en": "どのくらい asks about an amount, here an amount of time. A reason would be どうして, a place どこ, and a person だれ.",
-            "zhHant": "「どのくらい」問程度或數量，這裡問的是時間長短。問原因要用「どうして」，問地點用「どこ」，問人用「だれ」。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "ka-and-mo",
-      "title": { "en": "{何|なに}か and {何|なに}も: something, nothing", "zhHant": "「{何|なに}か」和「{何|なに}も」：某個東西、什麼都不" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "Add か to a question word and it becomes \"some-\": {何|なに}か \"something\", だれか \"someone\", どこか \"somewhere\". が and を after these words are usually dropped: {何|なに}か{食|た}べましたか \"Did you eat anything?\" A question like this asks yes or no, so the answer starts with はい or いいえ.",
-            "zhHant": "疑問詞加上「か」，意思變成『某個』：「{何|なに}か」（某個東西）、「だれか」（某人）、「どこか」（某個地方）。後面的「が」「を」通常省略：「{何|なに}か{食|た}べましたか」是『你有吃什麼東西嗎？』。這種問句問的是『有沒有』，所以要用「はい」或「いいえ」回答。"
-          }
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "Add も and use a negative verb, and it means \"no-\" or \"not any\": {何|なに}も{食|た}べませんでした \"I ate nothing\", だれもいません \"There's nobody here\". Any other particle goes between the question word and も, so \"I'm not going anywhere\" is どこにも{行|い}きません, and \"I didn't meet anyone\" is だれにも{会|あ}いませんでした.",
-            "zhHant": "疑問詞加上「も」，後面接否定，意思是『都不、都沒有』：「{何|なに}も{食|た}べませんでした」是『什麼都沒吃』，「だれもいません」是『一個人都沒有』。其他助詞要放在疑問詞和「も」之間，所以『哪裡都不去』是「どこにも{行|い}きません」，『誰都沒見到』是「だれにも{会|あ}いませんでした」。"
-          }
-        },
-        {
-          "type": "table",
-          "head": [
-            { "en": "Question word", "zhHant": "疑問詞" },
-            { "en": "+ か", "zhHant": "＋「か」" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "+ も + negative", "zhHant": "＋「も」＋否定" },
-            { "en": "Meaning", "zhHant": "意思" }
-          ],
-          "rows": [
-            ["{何|なに}", "{何|なに}か", { "en": "something", "zhHant": "某個東西" }, "{何|なに}も〜ません", { "en": "nothing", "zhHant": "什麼都不" }],
-            ["だれ", "だれか", { "en": "someone", "zhHant": "某人" }, "だれも〜ません", { "en": "nobody", "zhHant": "誰都不" }],
-            ["どこ", "どこか", { "en": "somewhere", "zhHant": "某個地方" }, "どこにも〜ません", { "en": "nowhere (に stays with verbs of going)", "zhHant": "哪裡都不（和『去』的動詞一起用時要保留「に」）" }]
-          ]
-        },
-        {
-          "type": "dialogue",
-          "lines": [
-            { "speaker": "A", "ja": "{夏休|なつやす}みにどこかへ{行|い}きましたか。", "en": "Did you go anywhere during the summer holidays?", "zhHant": "暑假有去什麼地方嗎？" },
-            { "speaker": "B", "ja": "いいえ、どこにも{行|い}きませんでした。", "en": "No, I didn't go anywhere.", "zhHant": "沒有，哪裡都沒去。" }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "Watch out for いつも: it means \"always\" and goes with an affirmative verb. It does not mean \"never\".",
-            "zhHant": "要注意「いつも」：它的意思是『總是』，後面接肯定，並不是『從來不』。"
-          }
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n5-q-question-words-13",
-          "ja": "{昨日|きのう}は{何|なに}（　）{食|た}べませんでした。",
-          "options": ["も", "か", "を", "が"],
-          "answer": 0,
-          "translation": { "en": "I didn't eat anything yesterday.", "zhHant": "我昨天什麼都沒吃。" },
-          "explain": {
-            "en": "{何|なに}も with a negative verb means \"nothing\". {何|なに}か means \"something\" and does not go with a plain negative statement like this one.",
-            "zhHant": "「{何|なに}も」接否定，意思是『什麼都不』。「{何|なに}か」是『某個東西』，不能用在這種否定的敘述句裡。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-14",
-          "ask": { "en": "Choose the natural reply.", "zhHant": "請選出自然的回答。" },
-          "ja": "だれかいますか。",
-          "options": [
-            "いいえ、だれもいません。",
-            "いいえ、だれかいません。",
-            "はい、だれもいます。",
-            "いいえ、だれがいません。"
-          ],
-          "answer": 0,
-          "translation": { "en": "Is anyone there?", "zhHant": "有人在嗎？" },
-          "explain": {
-            "en": "\"Nobody\" is だれも with a negative verb. だれか (someone) and だれが (who) do not make a negative answer, and だれも does not go with an affirmative verb.",
-            "zhHant": "『一個人都沒有』要用「だれも」接否定。「だれか」（某人）和「だれが」（誰）都不能這樣用在否定的回答裡；「だれも」也不能接肯定。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-15",
-          "ask": { "en": "What does this sentence mean?", "zhHant": "這句話是什麼意思？" },
-          "ja": "{父|ちち}はいつもバスで{会社|かいしゃ}に{行|い}きます。",
-          "options": [
-            { "en": "My father always goes to work by bus.", "zhHant": "我爸爸總是搭公車去公司。" },
-            { "en": "My father never goes to work by bus.", "zhHant": "我爸爸從來不搭公車去公司。" },
-            { "en": "My father sometimes goes to work by bus.", "zhHant": "我爸爸有時候搭公車去公司。" },
-            { "en": "When does my father go to work by bus?", "zhHant": "我爸爸什麼時候搭公車去公司？" }
-          ],
-          "answer": 0,
-          "explain": {
-            "en": "いつも means \"always\". It looks like いつ + も, but it does not mean \"never\", and the sentence has no か, so it is not a question.",
-            "zhHant": "「いつも」是『總是』。它看起來像「いつ」加「も」，但並不是『從來不』；句尾也沒有「か」，所以不是疑問句。"
-          }
-        },
-        {
-          "id": "n5-q-question-words-16",
-          "ask": { "en": "Which sentence means \"Are you going anywhere?\"", "zhHant": "哪一句的意思是『你要去什麼地方嗎？』" },
-          "options": [
-            "どこかへ{行|い}きますか。",
-            "どこへも{行|い}きますか。",
-            "どこへ{行|い}きますか。",
-            "どこにも{行|い}きません。"
-          ],
-          "answer": 0,
-          "explain": {
-            "en": "どこか is \"somewhere\", so どこかへ{行|い}きますか asks whether you are going anywhere at all. どこへ{行|い}きますか asks \"where are you going?\", どこにも…ません means \"not anywhere\", and どこへも needs a negative verb.",
-            "zhHant": "「どこか」是『某個地方』，所以「どこかへ{行|い}きますか」是問對方要不要去什麼地方。「どこへ{行|い}きますか」是問『你要去哪裡？』，「どこにも…ません」是『哪裡都不去』，「どこへも」後面必須接否定。"
-          }
+          "translation": { "en": "Which do you like better, meat or fish?", "zhHant": "肉和魚，你比較喜歡哪一個？" },
+          "explain": { "en": "To choose between two, use どちら. どの and どんな need a noun right after them.", "zhHant": "兩個之中選一個，用「どちら」。「どの」和「どんな」後面一定要緊接名詞。" }
         }
       ]
     }

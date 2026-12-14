@@ -153,6 +153,22 @@
             "en": "The speaker reminds the listener of a warning they ignored, which is what じゃん does after だから. っけ would mean the speaker can't remember saying it, and かな and かしら would make them wonder whether they said it.",
             "zhHant": "說話者提醒對方之前不聽的警告，這正是「だから」後面「じゃん」的用法。「っけ」表示自己想不起來有沒有說過，「かな」和「かしら」則是在自問有沒有說過。"
           }
+        },
+        {
+          "id": "n3-q-ending-particles-13",
+          "ask": { "en": "What does じゃん do here?", "zhHant": "這裡的「じゃん」有什麼作用？" },
+          "ja": "{明日|あした}、{休|やす}みじゃん。どこか{行|い}こうよ。",
+          "options": [
+            { "en": "It brings up a fact that both people know.", "zhHant": "提起雙方都知道的事。" },
+            { "en": "It says that tomorrow is not a day off.", "zhHant": "說明天不是休假日。" },
+            { "en": "It apologises for being off tomorrow.", "zhHant": "為明天休假而道歉。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "Tomorrow's a day off, right? Let's go somewhere.", "zhHant": "明天不是休假嗎？我們去哪裡走走吧。" },
+          "explain": {
+            "en": "じゃん is not a negative. It reminds the listener of something both know, as the basis for the invitation that follows.",
+            "zhHant": "「じゃん」不是否定。它提起雙方都知道的事，當作後面邀約的前提。"
+          }
         }
       ]
     },
@@ -213,216 +229,20 @@
             "en": "けど at the end leaves the request open and soft, so the colleague can answer as they like. ぞ is a strong masculine push, もん a childish excuse, and ってば sounds impatient, as if you had already asked many times.",
             "zhHant": "句尾的「けど」讓請託留有餘地、語氣柔和，同事可以自由回應。「ぞ」是語氣強烈的男性用語，「もん」是孩子氣的藉口，「ってば」聽起來很不耐煩，好像已經拜託過很多次了。"
           }
-        }
-      ]
-    },
-    {
-      "id": "tte-tteba",
-      "title": { "en": "って and ってば: I said…!", "zhHant": "「って」和「ってば」：我都說了……！" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "The Casual speech page showed って at the end meaning \"they say\": {明日|あした}は{雨|あめ}だって. The same って can also repeat what the speaker has already said, to insist: {違|ちが}うって！ \"I'm telling you, it's not!\", {大丈夫|だいじょうぶ}だって \"I said I'm fine\". ってば is stronger still: the speaker is getting impatient because the listener is not listening: わかったってば！ \"All right, I heard you already!\".",
-            "zhHant": "『口語與縮約形』那一頁學過句尾的「って」表示『聽說』：「{明日|あした}は{雨|あめ}だって」。同樣的「って」也可以重複自己說過的話來強調：「{違|ちが}うって！」（我說不是啦！）、「{大丈夫|だいじょうぶ}だって」（我都說沒事了）。「ってば」語氣更強：對方不聽，說話者開始不耐煩了：「わかったってば！」（好啦，我知道了啦！）。"
-          }
         },
         {
-          "type": "text",
-          "text": {
-            "en": "ってば also follows a name, when you call someone who is not responding, or when you are fed up with them: お{母|かあ}さんってば！ \"Mum! Are you listening?\". With a rising voice, 〜って？ asks the listener to repeat or explain: え、{何|なん}だって？ \"Huh? What did you say?\". All of these are casual and can sound childish or irritated, so keep them for family and close friends.",
-            "zhHant": "「ってば」也可以接在稱呼後面，用在叫對方卻沒有回應，或是受不了對方的時候：「お{母|かあ}さんってば！」（媽！你有沒有在聽啦！）。語調上揚的「〜って？」是請對方再說一次或解釋：「え、{何|なん}だって？」（咦？你說什麼？）。這些都是口語，聽起來可能孩子氣或不耐煩，只對家人和好朋友使用。"
-          }
-        },
-        {
-          "type": "table",
-          "head": [
-            { "en": "Ending", "zhHant": "句尾" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "Example", "zhHant": "例句" }
-          ],
-          "rows": [
-            ["〜って", { "en": "they say, I heard (see Casual speech)", "zhHant": "聽說（見『口語與縮約形』）" }, "{田中|たなか}さん、{今日|きょう}は{来|こ}ないって。"],
-            ["〜って！", { "en": "I'm telling you", "zhHant": "我跟你說真的" }, "{本当|ほんとう}だって！"],
-            ["〜ってば", { "en": "I already said it! (impatient)", "zhHant": "我都說過了！（不耐煩）" }, "{今|いま}やるってば！"],
-            ["name + ってば", { "en": "calling someone; fed up", "zhHant": "叫人；受不了對方" }, "お{父|とう}さんってば、{聞|き}いてる？"],
-            ["〜って？", { "en": "what did you say? what do you mean?", "zhHant": "你說什麼？什麼意思？" }, "え、{何|なん}だって？"]
-          ]
-        },
-        {
-          "type": "dialogue",
-          "lines": [
-            { "speaker": "母", "ja": "{早|はや}く{起|お}きなさい。もう{七時|しちじ}よ。", "en": "Get up. It's already seven.", "zhHant": "快起床，已經七點了。" },
-            { "speaker": "子", "ja": "もう{起|お}きてるってば。", "en": "I'm already up, I told you!", "zhHant": "我已經起來了啦！" },
-            { "speaker": "母", "ja": "じゃあ、{早|はや}く{下|お}りてきなさい。", "en": "Then hurry up and come downstairs.", "zhHant": "那就快點下樓來。" }
-          ]
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n3-q-ending-particles-07",
-          "ja": "{何度|なんど}も{言|い}わないで。ちゃんとわかってる（　）！",
-          "options": ["ってば", "っけ", "かな", "かしら"],
-          "answer": 0,
-          "translation": { "en": "Stop saying it over and over. I understand, all right!", "zhHant": "不要一直講啦。我知道了啦！" },
-          "explain": {
-            "en": "The speaker is impatient because the listener keeps repeating the same thing, which is exactly when ってば is used. っけ checks a memory, and かな and かしら wonder; they make no sense after \"I understand\" said with irritation.",
-            "zhHant": "對方一直重複同樣的話，說話者不耐煩了，這正是用「ってば」的時候。「っけ」是確認記憶，「かな」和「かしら」是自問；在不耐煩地說『我知道』之後都說不通。"
-          }
-        },
-        {
-          "id": "n3-q-ending-particles-08",
-          "ask": { "en": "Your friend has just read a message from the teacher and says this. What does your friend mean?", "zhHant": "朋友剛看完老師傳來的訊息，說了這句話。朋友的意思是什麼？" },
-          "ja": "{明日|あした}のテスト、{中止|ちゅうし}だって。",
+          "id": "n3-q-ending-particles-14",
+          "ask": { "en": "What is the speaker doing?", "zhHant": "說話者是什麼意思？" },
+          "ja": "{大丈夫|だいじょうぶ}。すぐ{戻|もど}るから。",
           "options": [
-            { "en": "Tomorrow's test has been cancelled, the teacher says.", "zhHant": "老師說明天的考試取消了。" },
-            { "en": "I hope tomorrow's test will be cancelled.", "zhHant": "真希望明天的考試取消。" },
-            { "en": "Is tomorrow's test cancelled?", "zhHant": "明天的考試取消了嗎？" }
+            { "en": "Reassuring the listener", "zhHant": "讓對方放心" },
+            { "en": "Asking for a reason", "zhHant": "詢問理由" },
+            { "en": "Complaining about the listener", "zhHant": "抱怨對方" },
+            { "en": "Regretting something", "zhHant": "後悔某件事" }
           ],
           "answer": 0,
-          "translation": { "en": "Tomorrow's test is cancelled, apparently.", "zhHant": "聽說明天的考試取消了。" },
-          "explain": {
-            "en": "After reading a message, 〜だって passes on what someone else said: \"I hear, they say\". A wish would need 〜といいな or 〜ばいいのに, and a question would end in 〜の？ or a rising voice without って.",
-            "zhHant": "看完訊息後說「〜だって」，是轉述別人的話：『聽說』。表達希望要用「〜といいな」或「〜ばいいのに」，問問題則要用「〜の？」或不加「って」的上揚語調。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "wa-zo-ze-sa",
-      "title": { "en": "わ, ぞ, ぜ, さ: who says them", "zhHant": "「わ」「ぞ」「ぜ」「さ」：誰會這樣說" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "N5 and N4 introduced わ, ぞ and ぜ as endings to recognise. At N3 you meet them in reading and listening, so it helps to know who uses them and how. わ with a rising voice, and above all わよ and わね, is a soft feminine ending; today it is heard mostly in dramas, in novels and from older women. わ with a flat or falling voice is different: men and women both use it in casual speech, especially to announce their own decision: じゃ、{先|さき}に{帰|かえ}るわ \"Well, I'm heading home\". In Kansai it is everyone's everyday ending.",
-            "zhHant": "N5 和 N4 介紹過「わ」「ぞ」「ぜ」，只要求聽得懂。到了 N3，閱讀和聽力裡都會出現，最好知道是誰、怎麼用。語調上揚的「わ」，尤其是「わよ」「わね」，是柔和的女性用語；現在大多出現在連續劇、小說裡，或出自年長女性。語調平或下降的「わ」則不同：男女在口語中都會用，特別是宣布自己的決定時：「じゃ、{先|さき}に{帰|かえ}るわ」（那我先回去了）。在關西，這是大家每天都在用的句尾。"
-          }
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "ぞ is strong. Said to someone, it warns or urges: {遅|おく}れるぞ \"You'll be late!\". Said to yourself, it psyches you up, and in that case women use it too: よし、{頑張|がんば}るぞ！ \"Right, let's do this!\". ぜ is a rough, friendly \"let's\" or \"you know\" among men, heard more in fiction than in real life: {行|い}こうぜ！",
-            "zhHant": "「ぞ」語氣強烈。對別人說時是警告或催促：「{遅|おく}れるぞ」（要遲到了喔！）。對自己說時是替自己打氣，這種情況女性也會用：「よし、{頑張|がんば}るぞ！」（好，加油吧！）。「ぜ」是男性朋友之間粗獷又親切的『一起……吧』或『我跟你說』，在戲劇作品中比在現實生活中常聽到：「{行|い}こうぜ！」"
-          }
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "さ at the end of a sentence adds a careless, shrugging tone and sounds a little masculine: いいさ、{気|き}にしないで \"It's fine, don't worry about it\". In the middle of a sentence, young people of both sexes use it as a filler: あのさ、{昨日|きのう}さ… \"Hey, so, yesterday…\". Too many さ sound childish or sloppy, so leave it out of polite speech.",
-            "zhHant": "句尾的「さ」帶有滿不在乎、聳聳肩的語氣，聽起來有點男性化：「いいさ、{気|き}にしないで」（沒關係啦，別在意）。在句子中間，年輕男女都會把它當作填充詞：「あのさ、{昨日|きのう}さ…」（欸，那個，昨天啊……）。「さ」用太多會顯得孩子氣或隨便，禮貌的場合不要用。"
-          }
-        },
-        {
-          "type": "table",
-          "head": [
-            { "en": "Ending", "zhHant": "句尾" },
-            { "en": "Who", "zhHant": "誰會用" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Feel", "zhHant": "語感" }
-          ],
-          "rows": [
-            ["わ（↗）、わよ、わね", { "en": "women; mostly fiction and older speakers", "zhHant": "女性；多見於戲劇作品和年長者" }, "きれいだわ。", { "en": "soft, feminine", "zhHant": "柔和、女性化" }],
-            ["わ（↘）", { "en": "everyone, casual; Kansai", "zhHant": "男女都用，口語；關西" }, "もう{寝|ね}るわ。", { "en": "announcing your own decision", "zhHant": "宣布自己的決定" }],
-            ["ぞ", { "en": "mostly men; anyone talking to themselves", "zhHant": "多為男性；自言自語時誰都可以" }, "よし、やるぞ！", { "en": "strong; warning or psyching up", "zhHant": "強烈；警告或替自己打氣" }],
-            ["ぜ", { "en": "men among friends; fiction", "zhHant": "男性朋友之間；戲劇作品" }, "{飲|の}みに{行|い}こうぜ。", { "en": "rough, friendly", "zhHant": "粗獷、親切" }],
-            ["さ", { "en": "casual; as a filler, everyone young", "zhHant": "口語；當填充詞時年輕人都用" }, "あのさ、ちょっといい？", { "en": "careless, shrugging; filler", "zhHant": "滿不在乎；填充詞" }]
-          ]
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n3-q-ending-particles-09",
-          "ask": { "en": "A woman is talking to herself just before an important presentation. Which is natural?", "zhHant": "一位女性在重要的發表前自言自語。哪一句自然？" },
-          "options": [
-            "よし、{頑張|がんば}るぞ。",
-            "よし、{頑張|がんば}るだね。",
-            "よし、{頑張|がんば}るっけ。"
-          ],
-          "answer": 0,
-          "explain": {
-            "en": "Said to yourself, ぞ psyches you up, and women use it this way too. だね cannot follow a verb, and っけ is for checking something you have forgotten, which makes no sense here.",
-            "zhHant": "自言自語時，「ぞ」是替自己打氣，女性也會這樣用。「だね」不能直接接在動詞後面；「っけ」用來確認忘記的事，在這裡說不通。"
-          }
-        },
-        {
-          "id": "n3-q-ending-particles-10",
-          "ask": { "en": "In which sentence is さ a filler in the middle of the sentence, not an ending?", "zhHant": "哪一句的「さ」是句中的填充詞，而不是句尾？" },
-          "options": [
-            "あのさ、{昨日|きのう}の{話|はなし}なんだけど。",
-            "まあ、いいさ。",
-            "なんとかなるさ。"
-          ],
-          "answer": 0,
-          "explain": {
-            "en": "In あのさ, さ fills a pause while the speaker gets the listener's attention, and the sentence goes on. In まあ、いいさ and なんとかなるさ, さ ends the sentence with a shrugging \"it'll be fine\" tone.",
-            "zhHant": "「あのさ」的「さ」是在引起對方注意時填補停頓，句子還會繼續下去。「まあ、いいさ」和「なんとかなるさ」的「さ」在句尾，帶有『沒關係啦、總會有辦法』的滿不在乎語氣。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "stacking-endings",
-      "title": { "en": "Stacking endings", "zhHant": "句尾語氣詞的組合" },
-      "blocks": [
-        {
-          "type": "text",
-          "text": {
-            "en": "Endings combine, and each part keeps its meaning. N4 showed the basic order: の before よ and ね, よ before ね, か before な. At N3 longer stacks appear, often built on んだ or もん. Read them from left to right: んだよね is explanation (んだ) + telling (よ) + checking (ね), \"it's like this, you know?\". Stacks like this are used to share a feeling or make a small confession: {実|じつ}は、ちょっと{困|こま}ってるんだよね \"Actually, I'm in a bit of a bind, you know\".",
-            "zhHant": "句尾語氣詞可以組合，每個部分都保留原本的意思。N4 學過基本順序：「の」在「よ」「ね」前面，「よ」在「ね」前面，「か」在「な」前面。N3 會出現更長的組合，常以「んだ」或「もん」為基礎。從左往右讀：「んだよね」是說明（「んだ」）＋告知（「よ」）＋確認（「ね」），意思是『就是這樣，你懂吧』。這類組合常用來分享心情或小小地吐露心事：「{実|じつ}は、ちょっと{困|こま}ってるんだよね」（其實我現在有點傷腦筋耶）。"
-          }
-        },
-        {
-          "type": "table",
-          "head": [
-            { "en": "Stack", "zhHant": "組合" },
-            { "en": "Example", "zhHant": "例句" },
-            { "en": "Meaning", "zhHant": "意思" },
-            { "en": "Use", "zhHant": "用途" }
-          ],
-          "rows": [
-            ["んだよね", "{最近|さいきん}、よく{眠|ねむ}れないんだよね。", { "en": "Lately I can't sleep well, you know.", "zhHant": "最近我都睡不好耶。" }, { "en": "sharing a problem", "zhHant": "分享煩惱" }],
-            ["だもんね", "{明日|あした}から{休|やす}みだもんね。", { "en": "Well, you're off from tomorrow, after all.", "zhHant": "畢竟你明天開始放假嘛。" }, { "en": "showing you understand someone's reason", "zhHant": "表示理解對方的理由" }],
-            ["のにね", "あんなに{頑張|がんば}ったのにね。", { "en": "And you tried so hard, too.", "zhHant": "你明明那麼努力的說。" }, { "en": "sympathy", "zhHant": "同情" }],
-            ["かなあ", "{間|ま}に{合|あ}うかなあ。", { "en": "I wonder if we'll make it…", "zhHant": "不知道來不來得及……" }, { "en": "worry, said half to yourself", "zhHant": "擔心，半自言自語" }],
-            ["だよなあ", "やっぱり{家|いえ}が{一番|いちばん}だよなあ。", { "en": "Home really is best, isn't it.", "zhHant": "果然還是家裡最好啊。" }, { "en": "a feeling, sounds masculine", "zhHant": "抒發感受，較男性化" }]
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "en": "Notice how のにね turns regret into sympathy: the speaker shares the other person's disappointment. In polite speech, keep to ね, よ and よね after です and ます: そうなんですよね, {残念|ざんねん}でしたね. Stacks with もん, わ, ぞ, ぜ and ってば stay casual.",
-            "zhHant": "注意「のにね」把遺憾變成了同情：說話者和對方一起感到失望。禮貌的場合，「です」「ます」後面只接「ね」「よ」「よね」：「そうなんですよね」「{残念|ざんねん}でしたね」。含有「もん」「わ」「ぞ」「ぜ」「ってば」的組合都只用在口語。"
-          }
-        }
-      ],
-      "quiz": [
-        {
-          "id": "n3-q-ending-particles-11",
-          "ja": "{試合|しあい}、{残念|ざんねん}だったね。あんなに{練習|れんしゅう}した（　）。",
-          "options": ["のにね", "っけ", "ってば", "かしら"],
-          "answer": 0,
-          "translation": { "en": "Shame about the match. And you practised so hard, too.", "zhHant": "比賽真可惜。你明明那麼努力練習的說。" },
-          "explain": {
-            "en": "のにね shares the friend's disappointment: all that practice, and still a loss. っけ would mean the speaker can't remember whether the friend practised, ってば would be impatient, and かしら would wonder about it; none of them comforts anyone.",
-            "zhHant": "「のにね」和朋友一起感到失望：練習了那麼多，還是輸了。「っけ」表示想不起來朋友有沒有練習，「ってば」是不耐煩，「かしら」是在懷疑，都無法安慰人。"
-          }
-        },
-        {
-          "id": "n3-q-ending-particles-12",
-          "ask": { "en": "What does んだよね add here?", "zhHant": "這句的「んだよね」增添了什麼語氣？" },
-          "ja": "{実|じつ}は、{最近|さいきん}{仕事|しごと}が{大変|たいへん}なんだよね。",
-          "options": [
-            { "en": "The speaker opens up about their own situation and hopes the listener will understand.", "zhHant": "說話者吐露自己的狀況，希望對方能理解。" },
-            { "en": "The speaker asks whether the listener's job is hard.", "zhHant": "說話者在問對方的工作辛不辛苦。" },
-            { "en": "The speaker is impatient because they have said it many times.", "zhHant": "說話者已經說過很多次，覺得不耐煩。" }
-          ],
-          "answer": 0,
-          "translation": { "en": "Actually, work has been really tough lately, you know.", "zhHant": "其實我最近工作很辛苦耶。" },
-          "explain": {
-            "en": "んだ explains a situation, よ tells it to the listener, and ね invites understanding: together, with {実|じつ}は, they introduce a small confession. The sentence is about the speaker's own work, not a question, and nothing in it sounds impatient like ってば.",
-            "zhHant": "「んだ」說明狀況，「よ」告訴對方，「ね」希望對方理解；三者合起來，再加上「{実|じつ}は」，就是在吐露心事。句子說的是自己的工作，不是在發問，也沒有像「ってば」那樣的不耐煩。"
-          }
+          "translation": { "en": "It's all right. I'll be right back.", "zhHant": "沒事，我馬上回來。" },
+          "explain": { "en": "から at the end makes a promise or a reassurance. Regret or a complaint would end in のに.", "zhHant": "句尾的「から」表示承諾或讓對方放心。後悔或抱怨則用「のに」結尾。" }
         }
       ]
     }

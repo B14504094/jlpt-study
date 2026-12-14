@@ -209,7 +209,7 @@ describe('review steps', () => {
   it('a review quizzes the lessons, topics and sets it covers, in Practice mode', () => {
     const covers = reviewCovers(path, 2)
     const cfg = reviewConfig('N5', covers, 2)
-    expect(cfg.sources).toEqual(expect.arrayContaining(['vocab:N5:6', 'kanji:N5:2', 'conj:N5:group', 'conj:N5:masu']))
+    expect(cfg.sources).toEqual(expect.arrayContaining(['vocab:N5:6', 'kanji:N5:1', 'topic:N5:kosoado', 'conj:N5:group', 'conj:N5:masu']))
     expect(cfg.mode).toBe('practice')
     expect(cfg.count).toBeGreaterThanOrEqual(10)
     expect(cfg.count).toBeLessThanOrEqual(15)
@@ -289,8 +289,8 @@ describe('saved progress across the version-3 path', () => {
     for (const l of lessonsAt('N5')) expect(out.done[doneKey.conjLesson('N5', l)]).toEqual({ at: 4, score: 90 })
     for (const l of lessonsAt('N4')) expect(out.skipped[skipKey('N4', { kind: 'conjugation', lesson: l })]).toBe(7)
     expect(out.done[CARRY_REVIEWS_KEY('N5')]).toBeDefined()
-    // A save already on version 3 is left alone; an empty one has nothing to carry over.
-    expect(migrateProgress(old, 3)).toBe(old)
+    // A save already on the newest version is left alone; an empty one has nothing to carry over.
+    expect(migrateProgress(old, 4)).toBe(old)
     expect(migrateProgress({ done: {}, skipped: {} }, 2).done).toEqual({})
   })
 

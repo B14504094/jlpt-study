@@ -1,0 +1,325 @@
+{
+  "topic": "set-phrases",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "office-phrases",
+      "title": { "en": "Set phrases at work", "zhHant": "職場常用的固定說法" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Office conversations and business emails are full of idioms. Some are polite, like {足|あし}を{運|はこ}ぶ; some are warnings, like {釘|くぎ}を{刺|さ}す; and some are mild scolding, like {油|あぶら}を{売|う}る. Knowing them helps you catch the tone of what a boss or a client says.",
+            "zhHant": "職場的對話和商業郵件裡有很多慣用句。有些很客氣，例如「{足|あし}を{運|はこ}ぶ」；有些是警告，例如「{釘|くぎ}を{刺|さ}す」；有些是輕微的責備，例如「{油|あぶら}を{売|う}る」。認識這些說法，才聽得出上司或客戶話裡的語氣。"
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "ja": "{足|あし}を{運|はこ}ぶ",
+              "meaning": { "en": "to take the trouble to go somewhere, to visit", "zhHant": "親自前往、特地跑一趟" },
+              "note": { "en": "Polite thanks: {何度|なんど}も{足|あし}を{運|はこ}んでいただき、ありがとうございます。", "zhHant": "表示感謝的客氣說法：「{何度|なんど}も{足|あし}を{運|はこ}んでいただき、ありがとうございます」。" }
+            },
+            {
+              "ja": "{念|ねん}を{押|お}す",
+              "meaning": { "en": "to make sure by saying it again, to remind someone firmly", "zhHant": "再三叮嚀、再次確認" },
+              "note": { "en": "{締|し}め{切|き}りは{金曜日|きんようび}だと{念|ねん}を{押|お}す.", "zhHant": "「{締|し}め{切|き}りは{金曜日|きんようび}だと{念|ねん}を{押|お}す」。" }
+            },
+            {
+              "ja": "{釘|くぎ}を{刺|さ}す",
+              "meaning": { "en": "to warn someone in advance so that they will not do something", "zhHant": "事先警告、先打預防針" },
+              "note": { "en": "Stronger than {念|ねん}を{押|お}す: there is a warning in it.", "zhHant": "比「{念|ねん}を{押|お}す」強烈，帶有警告的意味。" }
+            },
+            {
+              "ja": "{油|あぶら}を{売|う}る",
+              "meaning": { "en": "to idle away time chatting when you should be working", "zhHant": "偷懶、摸魚" },
+              "note": { "en": "Usually a scolding: どこで{油|あぶら}を{売|う}っていたの？", "zhHant": "通常是罵人的話：「どこで{油|あぶら}を{売|う}っていたの？」" }
+            },
+            {
+              "ja": "{白紙|はくし}に{戻|もど}す",
+              "meaning": { "en": "to go back to square one, to drop a plan and start again", "zhHant": "一切歸零、從頭來過" },
+              "note": { "en": "Often in the passive: {計画|けいかく}が{白紙|はくし}に{戻|もど}される.", "zhHant": "常用被動：「{計画|けいかく}が{白紙|はくし}に{戻|もど}される」。" }
+            },
+            {
+              "ja": "{手|て}が{回|まわ}らない",
+              "meaning": { "en": "to have no time or people left to deal with something", "zhHant": "忙不過來、顧不到" },
+              "note": { "en": "{忙|いそが}しくて{細|こま}かいところまで{手|て}が{回|まわ}らない.", "zhHant": "「{忙|いそが}しくて{細|こま}かいところまで{手|て}が{回|まわ}らない」。" }
+            },
+            {
+              "ja": "{板|いた}につく",
+              "meaning": { "en": "to become natural at a job or role; to look the part", "zhHant": "（工作、角色）做得有模有樣、駕輕就熟" },
+              "note": { "en": "Originally an actor who looks at home on the stage boards: {制服|せいふく}{姿|すがた}が{板|いた}についてきた.", "zhHant": "原本指演員在舞台上演得自然：「{制服|せいふく}{姿|すがた}が{板|いた}についてきた」。" }
+            },
+            {
+              "ja": "{足並|あしな}みをそろえる",
+              "meaning": { "en": "to act together, keeping in step", "zhHant": "步調一致、統一行動" },
+              "note": { "en": "{各部署|かくぶしょ}が{足並|あしな}みをそろえる.", "zhHant": "「{各部署|かくぶしょ}が{足並|あしな}みをそろえる」。" }
+            }
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "課長",
+              "ja": "{佐藤|さとう}さん、{遅|おそ}かったね。どこで{油|あぶら}を{売|う}っていたの？",
+              "en": "You took your time, Sato-san. Where have you been idling?",
+              "zhHant": "佐藤，你怎麼這麼慢？跑去哪裡摸魚了？"
+            },
+            {
+              "speaker": "佐藤",
+              "ja": "すみません。{取引先|とりひきさき}の{方|かた}が{会社|かいしゃ}まで{足|あし}を{運|はこ}んでくださったので、{受付|うけつけ}でご{挨拶|あいさつ}していました。",
+              "en": "I'm sorry. Someone from a client had taken the trouble to come to our office, so I was greeting them at reception.",
+              "zhHant": "對不起。客戶那邊的人特地到公司來，我在櫃檯跟他打招呼。"
+            },
+            {
+              "speaker": "課長",
+              "ja": "そうか。それで、{例|れい}の{企画|きかく}はどうなった？",
+              "en": "I see. So what happened with that project?",
+              "zhHant": "這樣啊。那麼，那個企劃怎麼樣了？"
+            },
+            {
+              "speaker": "佐藤",
+              "ja": "{予算|よさん}が{合|あ}わないので、{一度|いちど}{白紙|はくし}に{戻|もど}すことになりました。",
+              "en": "The budget didn't work out, so we're going back to square one.",
+              "zhHant": "因為預算談不攏，決定先全部歸零重來。"
+            },
+            {
+              "speaker": "課長",
+              "ja": "{残念|ざんねん}だね。{次|つぎ}は{締|し}め{切|き}りに{遅|おく}れないように、{全員|ぜんいん}に{念|ねん}を{押|お}しておいてね。",
+              "en": "That's a shame. Next time, make sure you remind everyone not to miss the deadline.",
+              "zhHant": "真可惜。下次記得先叮嚀大家，不要錯過截止日期。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-set-phrases-01",
+          "ja": "{今月|こんげつ}は{新|あたら}しい{仕事|しごと}が{多|おお}すぎて、{書類|しょるい}の{整理|せいり}まで（　）。",
+          "options": [
+            "{手|て}が{回|まわ}りません",
+            "{板|いた}につきません",
+            "{念|ねん}を{押|お}しません",
+            "{足|あし}を{運|はこ}びません"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "There is so much new work this month that I can't get round to sorting out the paperwork.",
+            "zhHant": "這個月新的工作太多，連整理文件都顧不到。"
+          },
+          "explain": {
+            "en": "Having no time left for something is {手|て}が{回|まわ}らない, and まで (even as far as) fits it well. {板|いた}につく is becoming natural at a role, {念|ねん}を{押|お}す is reminding someone, and {足|あし}を{運|はこ}ぶ is visiting a place, none of which fits too much work.",
+            "zhHant": "沒有餘力處理某件事是「{手|て}が{回|まわ}らない」，和「まで」（連……都）搭配得很自然。「{板|いた}につく」是工作做得有模有樣，「{念|ねん}を{押|お}す」是叮嚀，「{足|あし}を{運|はこ}ぶ」是親自前往，都和工作太多無關。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-02",
+          "ask": {
+            "en": "Before the company trip, the manager told everyone: {集合|しゅうごう}{時間|じかん}に{遅|おく}れた{人|ひと}は{置|お}いていきますよ。 Which idiom describes what the manager did?",
+            "zhHant": "員工旅遊出發前，經理對大家說：「{集合|しゅうごう}{時間|じかん}に{遅|おく}れた{人|ひと}は{置|お}いていきますよ。」哪個慣用句可以形容經理的做法？"
+          },
+          "options": [
+            "{釘|くぎ}を{刺|さ}した",
+            "{油|あぶら}を{売|う}った",
+            "{腕|うで}を{振|ふ}るった",
+            "{足並|あしな}みをそろえた"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "A warning given in advance so that people will not be late is {釘|くぎ}を{刺|さ}す. {油|あぶら}を{売|う}る is idling at work, {腕|うで}を{振|ふ}るう is showing off a skill, and {足並|あしな}みをそろえる is acting together, which is what the manager wants but not what he did.",
+            "zhHant": "事先警告大家不要遲到，是「{釘|くぎ}を{刺|さ}す」。「{油|あぶら}を{売|う}る」是上班摸魚，「{腕|うで}を{振|ふ}るう」是大顯身手，「{足並|あしな}みをそろえる」是步調一致，那是經理希望的結果，而不是他做的事。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-03",
+          "ja": "{入社|にゅうしゃ}して{三年|さんねん}、{彼女|かのじょ}の{司会|しかい}もすっかり（　）きました。",
+          "options": ["{板|いた}について", "{油|あぶら}を{売|う}って", "{白紙|はくし}に{戻|もど}して", "{釘|くぎ}を{刺|さ}して"],
+          "answer": 0,
+          "translation": { "en": "Three years after joining the company, she has become a natural at hosting events.", "zhHant": "進公司三年，她主持起來已經有模有樣了。" },
+          "explain": {
+            "en": "{板|いた}につく is said of a role that has come to look natural on someone. {油|あぶら}を{売|う}る is idling, {白紙|はくし}に{戻|もど}す starting over and {釘|くぎ}を{刺|さ}す warning someone.",
+            "zhHant": "「{板|いた}につく」形容做某個工作或角色越來越自然。「{油|あぶら}を{売|う}る」是偷懶閒聊，「{白紙|はくし}に{戻|もど}す」是從頭來過，「{釘|くぎ}を{刺|さ}す」是事先警告。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-04",
+          "ja": "{条件|じょうけん}が{合|あ}わなかったので、この{契約|けいやく}は{一度|いちど}（　）ことになりました。",
+          "options": ["{白紙|はくし}に{戻|もど}す", "{油|あぶら}を{売|う}る", "{板|いた}につく", "{肩|かた}を{持|も}つ"],
+          "answer": 0,
+          "translation": { "en": "We could not agree on the terms, so the contract is going back to square one.", "zhHant": "因為條件談不攏，這份合約決定先作廢、重新來過。" },
+          "explain": {
+            "en": "{白紙|はくし}に{戻|もど}す is to drop what was decided and start again from a blank sheet. The others are about idling, about getting used to a role and about taking sides.",
+            "zhHant": "「{白紙|はくし}に{戻|もど}す」是把談好的事作廢，從白紙重新開始。其他三個分別是偷懶閒聊、勝任某個角色、偏袒某一方。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "false-friends-chinese",
+      "title": { "en": "Looks like Chinese, means something else", "zhHant": "看起來像中文，意思卻不同" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Chinese readers can often guess a Japanese idiom from its characters, and many guesses are right: {胸|むね}を{張|は}る, {耳|みみ}を{傾|かたむ}ける and {肩|かた}の{荷|に}が{下|お}りる use the same pictures as Chinese. The idioms below are traps: the characters suggest a Chinese meaning, but the Japanese meaning is different.",
+            "zhHant": "中文母語者常常能從漢字猜出日語慣用句的意思，而且很多都猜得對：「{胸|むね}を{張|は}る」「{耳|みみ}を{傾|かたむ}ける」「{肩|かた}の{荷|に}が{下|お}りる」的畫面都和中文一樣。下面這些則是陷阱：漢字讓人聯想到中文的意思，日語的意思卻不同。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Idiom", "zhHant": "慣用句" },
+            { "en": "What a Chinese reader may guess", "zhHant": "中文母語者可能的聯想" },
+            { "en": "What it really means", "zhHant": "真正的意思" }
+          ],
+          "rows": [
+            [
+              "{骨|ほね}を{折|お}る",
+              { "en": "breaking a bone", "zhHant": "『骨折』" },
+              { "en": "to take great pains, to go to a lot of trouble for someone: {友人|ゆうじん}のために{骨|ほね}を{折|お}る. Hard work is {骨|ほね}が{折|お}れる. (It can also mean a real broken bone.)", "zhHant": "為別人費盡心力、盡力幫忙：「{友人|ゆうじん}のために{骨|ほね}を{折|お}る」。費力的工作說「{骨|ほね}が{折|お}れる」。（也可以指真的骨折。）" }
+            ],
+            [
+              "{足|あし}を{洗|あら}う",
+              { "en": "washing your feet", "zhHant": "『洗腳』" },
+              { "en": "to quit a bad job or way of life for good. Chinese washes the hands for this; Japanese washes the feet.", "zhHant": "從此不再做不好的工作、脫離不良的生活方式。中文說『洗手不幹』，日語洗的卻是腳。" }
+            ],
+            [
+              "{口|くち}が{重|おも}い",
+              { "en": "liking strongly flavoured, salty food", "zhHant": "『口味重』" },
+              { "en": "quiet, slow to speak, unwilling to talk about something: {彼|かれ}はその{話|はなし}になると{口|くち}が{重|おも}くなる.", "zhHant": "話少、不太願意開口（談某件事）：「{彼|かれ}はその{話|はなし}になると{口|くち}が{重|おも}くなる」。" }
+            ],
+            [
+              "{目|め}が{高|たか}い",
+              { "en": "arrogant, looking down on others", "zhHant": "『眼高於頂』" },
+              { "en": "to have a good eye for quality. Shop staff say お{目|め}が{高|たか}いですね to a customer who picks something good.", "zhHant": "有眼光、識貨。店員會對挑到好東西的客人說「お{目|め}が{高|たか}いですね」。" }
+            ],
+            [
+              "{肩|かた}を{持|も}つ",
+              { "en": "shouldering a responsibility", "zhHant": "『肩負』責任" },
+              { "en": "to take someone's side in an argument: いつも{妹|いもうと}の{肩|かた}を{持|も}つ.", "zhHant": "（爭執時）偏袒、站在某人那一邊：「いつも{妹|いもうと}の{肩|かた}を{持|も}つ」。" }
+            ],
+            [
+              "{首|くび}になる",
+              { "en": "losing your head, being executed", "zhHant": "『掉腦袋』" },
+              { "en": "to be fired from your job. Chinese talks about frying squid for this; Japanese uses the neck. To fire someone is {首|くび}にする.", "zhHant": "被開除，也就是中文的『被炒魷魚』。開除別人說「{首|くび}にする」。" }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "Two idioms from the N2 Idioms topic belong here too: {頭|あたま}が{下|さ}がる is admiration, not giving in, and {手|て}を{打|う}つ is taking steps, not hitting anyone.",
+            "zhHant": "N2『慣用句』主題裡的兩個慣用句也屬於這一類：「{頭|あたま}が{下|さ}がる」是佩服，不是屈服；「{手|て}を{打|う}つ」是採取對策，不是打人。"
+          }
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{先輩|せんぱい}が{骨|ほね}を{折|お}ってくださったおかげで、{無事|ぶじ}に{契約|けいやく}が{決|き}まりました。",
+              "en": "Thanks to my senior colleague going to a lot of trouble for me, the contract was signed without a hitch.",
+              "zhHant": "多虧前輩費心幫忙，合約才順利談成。"
+            },
+            {
+              "ja": "{彼|かれ}は{若|わか}いころに{始|はじ}めたギャンブルから{足|あし}を{洗|あら}って、{今|いま}はまじめに{働|はたら}いています。",
+              "en": "He quit the gambling he took up when he was young, and now he works hard.",
+              "zhHant": "他戒掉了年輕時染上的賭博，現在認真工作。"
+            },
+            {
+              "ja": "{父|ちち}は{仕事|しごと}の{話|はなし}になると、{急|きゅう}に{口|くち}が{重|おも}くなります。",
+              "en": "My father suddenly goes quiet whenever the talk turns to his work.",
+              "zhHant": "一談到工作，爸爸就突然變得不太說話。"
+            },
+            {
+              "ja": "この{店|みせ}でいちばんいい{品|しな}を{選|えら}ぶなんて、お{目|め}が{高|たか}いですね。",
+              "en": "You picked the best item in the shop. You have a good eye!",
+              "zhHant": "居然挑中店裡最好的東西，您真識貨。"
+            },
+            {
+              "ja": "{兄弟|きょうだい}げんかのとき、{母|はは}はいつも{弟|おとうと}の{肩|かた}を{持|も}ちます。",
+              "en": "Whenever my brother and I fight, our mother always takes his side.",
+              "zhHant": "我和弟弟吵架時，媽媽總是偏袒弟弟。"
+            },
+            {
+              "ja": "このまま{遅刻|ちこく}を{続|つづ}けたら、{首|くび}になりますよ。",
+              "en": "If you keep coming in late like this, you'll get fired.",
+              "zhHant": "再這樣一直遲到，你會被開除喔。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-set-phrases-05",
+          "ask": {
+            "en": "{彼|かれ}は{後輩|こうはい}の{就職|しゅうしょく}のために{骨|ほね}を{折|お}りました。 What did he do?",
+            "zhHant": "「{彼|かれ}は{後輩|こうはい}の{就職|しゅうしょく}のために{骨|ほね}を{折|お}りました。」他做了什麼？"
+          },
+          "options": [
+            { "en": "He went to a lot of trouble to help a junior find a job.", "zhHant": "他費盡心力幫學弟找工作。" },
+            { "en": "He broke a bone while helping a junior.", "zhHant": "他幫學弟的時候骨折了。" },
+            { "en": "He refused to help a junior find a job.", "zhHant": "他拒絕幫學弟找工作。" },
+            { "en": "He made a junior lose his job.", "zhHant": "他害學弟丟了工作。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "With 〜のために, {骨|ほね}を{折|お}る is the idiom: taking great pains for someone. It can describe a real broken bone, but not in a sentence about helping someone get a job. It is the opposite of refusing, and losing a job would be {首|くび}になる.",
+            "zhHant": "和「〜のために」一起出現時，「{骨|ほね}を{折|お}る」是慣用句：為別人費盡心力。它雖然也可以指真的骨折，但在幫人找工作的句子裡不是這個意思。它和拒絕相反，而丟了工作是「{首|くび}になる」。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-06",
+          "ja": "{友達|ともだち}とけんかになったとき、{姉|あね}は{私|わたし}ではなく{友達|ともだち}の（　）。",
+          "options": [
+            "{肩|かた}を{持|も}ちました",
+            "{首|くび}になりました",
+            "{目|め}が{高|たか}かったです",
+            "{口|くち}が{重|おも}かったです"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "When I got into an argument with my friend, my sister took my friend's side, not mine.",
+            "zhHant": "我和朋友吵起來的時候，姊姊沒有站在我這邊，反而偏袒朋友。"
+          },
+          "explain": {
+            "en": "Taking someone's side in an argument is 〜の{肩|かた}を{持|も}つ, and ではなく contrasts the two sides. {首|くび}になる is being fired, {目|め}が{高|たか}い is having a good eye for quality, and {口|くち}が{重|おも}い is being unwilling to talk; none of them is about choosing a side, and none can follow {姉|あね}は…{友達|ともだち}の in this sentence.",
+            "zhHant": "爭執時偏袒某一方是「〜の{肩|かた}を{持|も}つ」，「ではなく」正好對比兩邊。「{首|くび}になる」是被開除，「{目|め}が{高|たか}い」是有眼光、識貨，「{口|くち}が{重|おも}い」是不太願意開口；都和選邊站無關，在這個句子裡也接不上「{姉|あね}は…{友達|ともだち}の」。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-07",
+          "ask": { "en": "Which sentence uses {口|くち}が{重|おも}い correctly?", "zhHant": "哪一句的「{口|くち}が{重|おも}い」用法正確？" },
+          "options": [
+            "{彼女|かのじょ}は{事故|じこ}のことになると、{口|くち}が{重|おも}くなります。",
+            "{塩辛|しおから}い{料理|りょうり}が{好|す}きなので、{私|わたし}は{口|くち}が{重|おも}いです。",
+            "{彼|かれ}は{口|くち}が{重|おも}くて、{秘密|ひみつ}をすぐ{話|はな}してしまいます。",
+            "{熱|ねつ}があって{口|くち}が{重|おも}いので、{薬|くすり}を{飲|の}みました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{口|くち}が{重|おも}い means unwilling to talk, often about one particular topic, like an accident. Liking salty food is the Chinese meaning, not the Japanese one; someone who gives away secrets is {口|くち}が{軽|かる}い (N3); and it is not a symptom of a fever.",
+            "zhHant": "「{口|くち}が{重|おも}い」是不太願意開口，常是針對某個話題，例如事故。喜歡吃鹹是中文『口味重』的意思，不是日語的意思；會把秘密說出去的人是 N3 的「{口|くち}が{軽|かる}い」；它也不是發燒的症狀。"
+          }
+        },
+        {
+          "id": "n2-q-set-phrases-08",
+          "ask": { "en": "A shop assistant says this to a customer. What is meant?", "zhHant": "店員對客人說這句話。是什麼意思？" },
+          "ja": "さすが、お{目|め}が{高|たか}いですね。",
+          "options": [
+            { "en": "You have a good eye for quality.", "zhHant": "您真有眼光。" },
+            { "en": "You look down on other people.", "zhHant": "您看不起別人。" },
+            { "en": "You are aiming too high.", "zhHant": "您的目標訂得太高了。" },
+            { "en": "You are wide awake.", "zhHant": "您精神真好。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "{目|め}が{高|たか}い is praise for someone who can tell what is good. The Chinese expression with the same picture means being arrogant.",
+            "zhHant": "「{目|め}が{高|たか}い」是稱讚對方懂得分辨好東西。字面相近的中文『眼高於頂』說的則是傲慢。"
+          }
+        }
+      ]
+    }
+  ]
+}

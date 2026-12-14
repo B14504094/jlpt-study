@@ -451,7 +451,7 @@ scene({
 
 // Topics
 simple('topic-pronunciation', '#/topic/pronunciation?level=N5', 'topic: pronunciation (N5)')
-simple('topic-pronunciation-pitch', '#/topic/pronunciation?level=N5', 'topic: pronunciation, scrolled to the pitch-accent diagrams', undefined, { scrollTo: '[data-testid="pitch"]', mode: 'viewport' })
+simple('topic-pronunciation-pitch', '#/topic/pitch-accent?level=N5', 'topic: pitch accent, scrolled to the pitch-accent diagrams', undefined, { scrollTo: '[data-testid="pitch"]', mode: 'viewport' })
 simple('topic-numbers', '#/topic/numbers?level=N5', 'topic: numbers (N5)')
 simple('topic-numbers-table', '#/topic/numbers?level=N5', 'topic: numbers, scrolled to the first big table', undefined, { scrollTo: 'main table', mode: 'viewport' })
 simple('topic-keigo-N5', '#/topic/keigo?level=N5', 'topic: keigo (N5)')

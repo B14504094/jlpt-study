@@ -1,0 +1,242 @@
+{
+  "topic": "conjunctions-contrast",
+  "level": "N4",
+  "sections": [
+    {
+      "id": "suruto",
+      "title": { "en": "What happened next: すると", "zhHant": "接著發生的事：「すると」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "すると links two events: after the first action, the second thing happened, often something you noticed or did not expect. {窓|まど}を{開|あ}けました。すると、{冷|つめ}たい{風|かぜ}が{入|はい}ってきました \"I opened the window. Then a cold wind came in\". It is used in stories, reports and explanations more than in everyday chat.",
+            "zhHant": "「すると」連接兩件事：做了前一個動作之後，就發生了後面的事，常常是注意到的事或出乎意料的結果。「{窓|まど}を{開|あ}けました。すると、{冷|つめ}たい{風|かぜ}が{入|はい}ってきました」是『我打開窗戶，結果冷風就吹了進來』。比起日常閒聊，「すると」更常出現在故事、報告和說明裡。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "The sentence after すると describes what happened; it is not something you decide to do. So a request, an invitation or your own plan cannot follow it. それから, by contrast, simply gives the next step, often something you did yourself. すると is close in meaning to the N4 pattern 〜たら〜た: {窓|まど}を{開|あ}けたら、{冷|つめ}たい{風|かぜ}が{入|はい}ってきた.",
+            "zhHant": "「すると」後面描述的是發生的事，而不是自己決定要做的事，所以後面不能接請求、邀約或自己的計畫。相對地，「それから」只是說出下一個步驟，常常是自己做的事。「すると」的意思和 N4 句型「〜たら〜た」很接近：「{窓|まど}を{開|あ}けたら、{冷|つめ}たい{風|かぜ}が{入|はい}ってきた」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "What follows", "zhHant": "後面接什麼" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["それから", { "en": "the next step, often your own action", "zhHant": "下一個步驟，常是自己的動作" }, "{手|て}を{洗|あら}いました。それから、ご{飯|はん}を{食|た}べました。"],
+            ["すると", { "en": "what happened as a result, often unexpected", "zhHant": "因此發生的事，常常出乎意料" }, "ボタンを{押|お}しました。すると、ドアが{開|あ}きました。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-conjunctions-contrast-01",
+          "ja": "{部屋|へや}の{電気|でんき}をつけました。（　）、{猫|ねこ}が{机|つくえ}の{下|した}から{出|で}てきました。",
+          "options": ["すると", "それに", "でも", "ところで"],
+          "answer": 0,
+          "translation": { "en": "I turned on the light in the room. Then the cat came out from under the desk.", "zhHant": "我打開房間的燈，結果貓就從桌子底下跑了出來。" },
+          "explain": {
+            "en": "The cat coming out is what happened after you turned on the light, so すると. それに adds a similar point, でも shows a contrast, and ところで changes the subject.",
+            "zhHant": "貓跑出來是開燈之後發生的事，所以用「すると」。「それに」是補充同類的事，「でも」表示轉折，「ところで」用來轉換話題。"
+          }
+        },
+        {
+          "id": "n4-q-conjunctions-contrast-02",
+          "ask": { "en": "Which sentence uses すると correctly?", "zhHant": "哪一句的「すると」用得正確？" },
+          "options": [
+            "{駅|えき}に{着|つ}きました。すると、{友達|ともだち}が{待|ま}っていました。",
+            "{駅|えき}に{着|つ}きました。すると、{友達|ともだち}に{電話|でんわ}してください。",
+            "{駅|えき}に{着|つ}きます。すると、{電車|でんしゃ}に{乗|の}りましょう。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "After すると comes what happened: your friend was there waiting. A request (〜てください) or an invitation (〜ましょう) cannot follow すると.",
+            "zhHant": "「すると」後面接的是發生的事：朋友已經在等了。請求（「〜てください」）和邀約（「〜ましょう」）都不能接在「すると」後面。"
+          }
+        },
+        {
+          "id": "n4-q-conjunctions-contrast-03",
+          "ask": { "en": "What does the sentence after すると describe?", "zhHant": "「すると」後面的句子描述的是什麼？" },
+          "options": [
+            { "en": "Something that happened after the first action", "zhHant": "前一個動作之後發生的事" },
+            { "en": "A request to the listener", "zhHant": "對聽話者的請求" },
+            { "en": "One more reason of the same kind", "zhHant": "另一個同類的理由" },
+            { "en": "A completely new topic", "zhHant": "一個全新的話題" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "すると introduces what happened next, often something unexpected. A request cannot follow it; adding a reason is the job of それに, and a new topic starts with ところで.",
+            "zhHant": "「すると」帶出接著發生的事，常常出乎意料。後面不能接請求；補充理由要用「それに」，開啟新話題則用「ところで」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contrast-more",
+      "title": { "en": "More ways to say \"but\": だけど, けれども, ですが, のに", "zhHant": "更多轉折的說法：「だけど」「けれども」「ですが」「のに」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "The N5 page showed が and けど at the end of a clause, and でも and しかし at the start of a sentence. けど can start a sentence too, as だけど (casual) or けれども / けれど (a little more careful); in polite speech, ですが does the same job. All of them mean \"but\".",
+            "zhHant": "N5 頁面介紹過接在子句句尾的「が」「けど」，以及放在句首的「でも」「しかし」。「けど」也可以放在句首，說成「だけど」（口語）或「けれども／けれど」（稍微正式一點）；禮貌的說法則用「ですが」。這些都是『但是』的意思。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "〜のに (N4) also joins two clauses with \"but\", but it adds surprise, disappointment or a complaint: the result is not what should have happened. {一生懸命|いっしょうけんめい}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちました \"I studied so hard, and still I failed the exam\". けど just reports the contrast; のに shows that you find it unfair or strange. A request or an invitation cannot follow のに, and a noun or な-adjective needs な before it: {雨|あめ}なのに.",
+            "zhHant": "N4 的「〜のに」也用來連接兩個子句、表示轉折，但帶有意外、失望或抱怨的語氣，表示結果和應有的情況不同：「{一生懸命|いっしょうけんめい}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちました」是『我那麼努力念書，結果考試還是沒過』。「けど」只是陳述轉折，「のに」則表達覺得不公平或奇怪的心情。「のに」後面不能接請求或邀約；名詞和「な」形容詞後面要先加「な」：「{雨|あめ}なのに」。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Position", "zhHant": "位置" },
+            { "en": "Feel", "zhHant": "語感" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["だけど", { "en": "starts a sentence", "zhHant": "放在句首" }, { "en": "casual", "zhHant": "口語" }, "{行|い}きたかった。だけど、{時間|じかん}がなかった。"],
+            ["けれども", { "en": "starts a sentence or ends a clause", "zhHant": "放在句首或子句句尾" }, { "en": "a little careful", "zhHant": "稍微正式" }, "{少|すこ}し{高|たか}いです。けれども、{品物|しなもの}はいいです。"],
+            ["ですが", { "en": "starts a sentence", "zhHant": "放在句首" }, { "en": "polite", "zhHant": "禮貌" }, "{明日|あした}は{日曜日|にちようび}です。ですが、{店|みせ}は{開|あ}いています。"],
+            ["〜のに", { "en": "ends a clause", "zhHant": "接在子句句尾" }, { "en": "surprise, disappointment, complaint", "zhHant": "意外、失望、抱怨" }, "{約束|やくそく}したのに、{彼|かれ}は{来|こ}なかった。"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-conjunctions-contrast-04",
+          "ask": { "en": "Which sentence is correct?", "zhHant": "哪一句正確？" },
+          "options": [
+            "{約束|やくそく}したのに、{彼|かれ}は{来|き}ませんでした。",
+            "{雨|あめ}なのに、{傘|かさ}を{持|も}っていってください。",
+            "{雨|あめ}のに、{友達|ともだち}は{出|で}かけました。",
+            "たくさん{練習|れんしゅう}したのに、{上手|じょうず}になりました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "He promised but did not come: a disappointing result, just what のに is for. のに cannot be followed by a request, a noun needs な before のに ({雨|あめ}なのに), and getting better after practising is no surprise, so のに does not fit.",
+            "zhHant": "答應了卻沒來，是令人失望的結果，正是「のに」的用法。「のに」後面不能接請求；名詞後面要加「な」才能接「のに」（「{雨|あめ}なのに」）；練習之後變厲害並不意外，所以不能用「のに」。"
+          }
+        },
+        {
+          "id": "n4-q-conjunctions-contrast-05",
+          "ask": { "en": "Which word fits the blank?", "zhHant": "空格要填哪一個？" },
+          "ja": "この{町|まち}は{小|ちい}さいです。（　）、{有名|ゆうめい}なお{寺|てら}がたくさんあります。",
+          "options": ["ですが", "たとえば", "だから", "すると"],
+          "answer": 0,
+          "translation": { "en": "This town is small. However, it has many famous temples.", "zhHant": "這個小鎮很小，但是有很多有名的寺廟。" },
+          "explain": {
+            "en": "ですが starts a sentence with \"but\" in polite speech. だから, すると and たとえば do not show a contrast.",
+            "zhHant": "「ですが」是禮貌場合放在句首的『但是』。「だから」「すると」「たとえば」都不表示轉折。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "reasons-in-speech",
+      "title": { "en": "Giving reasons politely: ので, ですから, それで", "zhHant": "有禮貌地說明理由：「ので」「ですから」「それで」" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A reason can sit inside one sentence (〜から, 〜ので) or start the next sentence (だから, ですから, それで). When you apologise, make an excuse or ask a favour, a reason inside one sentence with ので sounds softest: {電車|でんしゃ}が{遅|おく}れたので、{私|わたし}も{遅|おく}れてしまいました. から is fine too, but it sounds more as if you were insisting on your reason.",
+            "zhHant": "原因可以放在同一句裡（「〜から」「〜ので」），也可以放在下一句的句首（「だから」「ですから」「それで」）。道歉、解釋或拜託別人時，在同一句裡用「ので」最委婉：「{電車|でんしゃ}が{遅|おく}れたので、{私|わたし}も{遅|おく}れてしまいました」。用「から」也可以，但聽起來比較像在強調自己的理由。"
+          }
+        },
+        {
+          "type": "text",
+          "text": {
+            "en": "At the start of a sentence, だから is casual and can sound pushy, especially when the listener has not agreed; ですから is the polite version. それで reports what happened as a result, so it is the natural choice when you tell someone what happened: {電車|でんしゃ}が{止|と}まりました。それで、{遅|おく}れました. None of them is as soft as ので inside one sentence.",
+            "zhHant": "放在句首時，「だから」是口語，有時聽起來比較強硬，尤其是對方還沒同意的時候；「ですから」是它的禮貌說法。「それで」是在敘述因此發生的事，所以向別人說明經過時很自然：「{電車|でんしゃ}が{止|と}まりました。それで、{遅|おく}れました」。不過這幾個都沒有同一句裡的「ので」那麼委婉。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Word", "zhHant": "詞" },
+            { "en": "Where", "zhHant": "位置" },
+            { "en": "Feel", "zhHant": "語感" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            ["〜ので", { "en": "inside one sentence", "zhHant": "同一句裡" }, { "en": "softest; good for excuses and favours", "zhHant": "最委婉；適合解釋和拜託" }, "{熱|ねつ}があるので、{今日|きょう}は{休|やす}ませてください。"],
+            ["〜から", { "en": "inside one sentence", "zhHant": "同一句裡" }, { "en": "clear and direct", "zhHant": "清楚、直接" }, "{危|あぶ}ないから、{触|さわ}らないでね。"],
+            ["ですから", { "en": "starts the next sentence", "zhHant": "放在下一句句首" }, { "en": "polite", "zhHant": "禮貌" }, "{今日|きょう}は{日曜日|にちようび}です。ですから、{銀行|ぎんこう}は{休|やす}みです。"],
+            ["だから", { "en": "starts the next sentence", "zhHant": "放在下一句句首" }, { "en": "casual; can sound pushy", "zhHant": "口語；有時聽起來強硬" }, "もう{遅|おそ}いよ。だから、{早|はや}く{寝|ね}なさい。"],
+            ["それで", { "en": "starts the next sentence", "zhHant": "放在下一句句首" }, { "en": "reports what happened", "zhHant": "敘述發生的經過" }, "{道|みち}が{込|こ}んでいました。それで、{遅|おく}れました。"]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            { "speaker": "課長", "ja": "どうしたんですか。もう{十時|じゅうじ}ですよ。", "en": "What happened? It's already ten.", "zhHant": "怎麼了？已經十點了喔。" },
+            { "speaker": "B", "ja": "すみません。{電車|でんしゃ}が{事故|じこ}で{止|と}まってしまったので、{遅|おく}れました。", "en": "I'm sorry. The train stopped because of an accident, so I'm late.", "zhHant": "對不起，電車因為事故停駛，所以我遲到了。" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "The N4 conjunctions by function", "zhHant": "N4 接續詞依功能整理" },
+          "head": [
+            { "en": "Function", "zhHant": "功能" },
+            { "en": "Words", "zhHant": "詞" }
+          ],
+          "rows": [
+            [{ "en": "Adding one more point", "zhHant": "再補充一點" }, "それに"],
+            [{ "en": "What happened next", "zhHant": "接著發生的事" }, "すると"],
+            [{ "en": "Contrast", "zhHant": "轉折" }, "だけど、けれども、ですが、〜のに"],
+            [{ "en": "Reason → result", "zhHant": "原因 → 結果" }, "〜ので、ですから、それで"],
+            [{ "en": "Or", "zhHant": "或者、還是" }, "または、それとも"],
+            [{ "en": "Changing the subject", "zhHant": "轉換話題" }, "ところで"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n4-q-conjunctions-contrast-06",
+          "ask": { "en": "You are late and apologising to your section manager. Which is the most polite and natural?", "zhHant": "你遲到了，正在向課長道歉。哪一句最有禮貌、最自然？" },
+          "options": [
+            "すみません。バスが{来|こ}なかったので、{遅|おく}れました。",
+            "すみません。バスが{来|こ}なかった。だから、{遅|おく}れた。",
+            "すみません。バスが{来|こ}なかったのに、{遅|おく}れました。",
+            "すみません。バスが{来|こ}なかったし、それに{遅|おく}れました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "ので inside one polite sentence gives the reason softly. The second reply is plain style with だから and sounds rude to a manager; のに would mean the bus not coming should have stopped you from being late; and それに adds a point instead of giving a result.",
+            "zhHant": "在同一個禮貌句裡用「ので」，可以委婉地說明理由。第二句是普通體加上「だから」，對上司說很沒禮貌；「のに」會變成公車沒來本來不該遲到；「それに」是補充，不是說明結果。"
+          }
+        },
+        {
+          "id": "n4-q-conjunctions-contrast-07",
+          "ja": "{昨日|きのう}は{道|みち}がとても{込|こ}んでいました。（　）、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}いませんでした。",
+          "options": ["それで", "それに", "ところで", "けれども"],
+          "answer": 0,
+          "translation": { "en": "The roads were very busy yesterday. Because of that, I didn't make it on time.", "zhHant": "昨天路上非常塞，所以沒有趕上約定的時間。" },
+          "explain": {
+            "en": "Missing the appointment is what happened because of the traffic, so それで. それに adds a similar point, ところで changes the subject, and けれども shows a contrast.",
+            "zhHant": "沒趕上約定時間是塞車造成的結果，所以用「それで」。「それに」是補充同類的事，「ところで」用來轉換話題，「けれども」表示轉折。"
+          }
+        },
+        {
+          "id": "n4-q-conjunctions-contrast-08",
+          "ja": "{熱|ねつ}がある（　）、{先|さき}に{帰|かえ}ってもいいですか。",
+          "options": ["ので", "のに", "それで", "ところで"],
+          "answer": 0,
+          "translation": { "en": "I have a fever, so may I go home early?", "zhHant": "我發燒了，可以先回去嗎？" },
+          "explain": {
+            "en": "ので gives a soft reason inside one sentence, good for asking permission. のに means \"although\", and それで and ところで start a new sentence.",
+            "zhHant": "「ので」在一個句子裡委婉地說明理由，適合用來請求許可。「のに」是『明明…卻』，「それで」和「ところで」則放在新句子的開頭。"
+          }
+        }
+      ]
+    }
+  ]
+}

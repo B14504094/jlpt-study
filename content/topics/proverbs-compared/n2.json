@@ -1,0 +1,324 @@
+{
+  "topic": "proverbs-compared",
+  "level": "N2",
+  "sections": [
+    {
+      "id": "from-chinese-classics",
+      "title": { "en": "From Chinese classics, but used differently", "zhHant": "源自中文典故，用法卻不同" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "Many Japanese proverbs come from Chinese classics. Usually Japanese keeps the meaning and shortens the words, so a Chinese reader recognises them at once. A few, however, have drifted, and trusting the characters can lead you astray.",
+            "zhHant": "很多日語諺語源自中文典故。通常日語保留原意、把字數縮短，所以中文母語者一看就懂。不過有幾句的用法已經改變，只看漢字反而容易誤會。"
+          }
+        },
+        {
+          "type": "table",
+          "head": [
+            { "en": "Japanese", "zhHant": "日語" },
+            { "en": "Chinese source", "zhHant": "中文出處" },
+            { "en": "How Japanese uses it", "zhHant": "日語的用法" }
+          ],
+          "rows": [
+            [
+              "{五十歩百歩|ごじっぽひゃっぽ}",
+              { "en": "the soldier who ran fifty paces laughing at the one who ran a hundred", "zhHant": "『五十步笑百步』" },
+              { "en": "Two things are hardly different, and usually neither is very good: どちらの{案|あん}も{五十歩百歩|ごじっぽひゃっぽ}だ. The laughing has gone; Japanese simply compares two things.", "zhHant": "兩者差不多，而且通常都不怎麼好：「どちらの{案|あん}も{五十歩百歩|ごじっぽひゃっぽ}だ」。嘲笑的部分不見了，日語只是比較兩件事。" }
+            ],
+            [
+              "{他山|たざん}の{石|いし}",
+              { "en": "a stone from another mountain can polish your jade", "zhHant": "『他山之石，可以攻玉』" },
+              { "en": "Someone else's mistake or bad behaviour, used as a lesson for yourself. Chinese also uses it for good ideas from others, but in Japanese it is never praise: do not call your boss's fine example {他山|たざん}の{石|いし}.", "zhHant": "把別人的失敗或不好的言行當作自己的借鏡。中文也用在借鏡別人的好經驗，但日語絕不是稱讚：不能把上司的好榜樣說成「{他山|たざん}の{石|いし}」。" }
+            ],
+            [
+              "{好事|こうじ}{魔|ま}{多|おお}し",
+              { "en": "good things come through many trials", "zhHant": "『好事多磨』" },
+              { "en": "When things are going well, something bad tends to get in the way, so stay careful. The character means demon, not grinding, and the saying is a warning rather than encouragement.", "zhHant": "事情順利時容易出差錯，要小心。用的是『魔』而不是『磨』，是提醒人別大意，而不是鼓勵人忍耐。" }
+            ],
+            [
+              "{漁夫|ぎょふ}の{利|り}",
+              { "en": "while the snipe and the clam fight, the fisherman profits", "zhHant": "『鷸蚌相爭，漁翁得利』" },
+              { "en": "The same meaning: while two sides fight, a third takes the profit. Japanese keeps only the last part.", "zhHant": "意思相同：兩方相爭，第三者得利。日語只保留後半段。" }
+            ],
+            [
+              "{蛇足|だそく}",
+              { "en": "drawing legs on a snake", "zhHant": "『畫蛇添足』" },
+              { "en": "Something unnecessary that has been added. In speeches and emails, {蛇足|だそく}ですが is a humble way to add one more point.", "zhHant": "多餘的東西。致詞或郵件裡，「{蛇足|だそく}ですが」是補充一點時的謙虛說法。" }
+            ],
+            [
+              "{青|あお}は{藍|あい}より{出|い}でて{藍|あい}より{青|あお}し",
+              { "en": "blue comes from the indigo plant, yet is bluer than it", "zhHant": "『青出於藍而勝於藍』" },
+              { "en": "The same meaning: the student surpasses the teacher. It is formal; the short form is {出藍|しゅつらん}の{誉|ほま}れ.", "zhHant": "意思相同：學生超越老師。屬於正式的說法，簡短的說法是「{出藍|しゅつらん}の{誉|ほま}れ」。" }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{三回|さんかい}{遅刻|ちこく}した{人|ひと}も{四回|よんかい}{遅刻|ちこく}した{人|ひと}も、{五十歩百歩|ごじっぽひゃっぽ}です。",
+              "en": "Someone who was late three times and someone who was late four times are no different, really.",
+              "zhHant": "遲到三次的人和遲到四次的人，其實半斤八兩。"
+            },
+            {
+              "ja": "{他社|たしゃ}の{事故|じこ}を{他山|たざん}の{石|いし}として、{安全|あんぜん}{対策|たいさく}を{見直|みなお}しました。",
+              "en": "Taking another company's accident as a lesson, we reviewed our safety measures.",
+              "zhHant": "以其他公司的事故為借鏡，重新檢討了我們的安全措施。"
+            },
+            {
+              "ja": "{開店|かいてん}の{準備|じゅんび}が{順調|じゅんちょう}な{今|いま}こそ、{好事|こうじ}{魔|ま}{多|おお}しと{思|おも}って{気|き}を{引|ひ}き{締|し}めましょう。",
+              "en": "Preparations for the opening are going smoothly, and that is exactly when things go wrong, so let's stay alert.",
+              "zhHant": "開店的準備正順利進行，越是這種時候越容易出差錯，大家要提高警覺。"
+            },
+            {
+              "ja": "{二|ふた}つの{大手|おおて}が{値下|ねさ}げ{競争|きょうそう}をしている{間|あいだ}に、{小|ちい}さな{会社|かいしゃ}が{漁夫|ぎょふ}の{利|り}を{得|え}ました。",
+              "en": "While two big companies fought a price war, a small company walked off with the profits.",
+              "zhHant": "兩家大公司在打價格戰的時候，一家小公司坐收漁翁之利。"
+            },
+            {
+              "ja": "{蛇足|だそく}ですが、{会場|かいじょう}には{駐車場|ちゅうしゃじょう}がありませんので、ご{注意|ちゅうい}ください。",
+              "en": "One more small point: there is no car park at the venue, so please bear that in mind.",
+              "zhHant": "補充一點，會場沒有停車場，敬請留意。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-proverbs-compared-01",
+          "ask": { "en": "Which sentence uses {他山|たざん}の{石|いし} correctly in Japanese?", "zhHant": "哪一句的「{他山|たざん}の{石|いし}」符合日語的用法？" },
+          "options": [
+            "{他社|たしゃ}の{失敗|しっぱい}を{他山|たざん}の{石|いし}にして、{同|おな}じミスをしないようにします。",
+            "{尊敬|そんけい}する{部長|ぶちょう}の{立派|りっぱ}な{仕事|しごと}ぶりを、{他山|たざん}の{石|いし}にします。",
+            "{山|やま}で{他山|たざん}の{石|いし}を{拾|ひろ}って、{庭|にわ}に{置|お}きました。",
+            "{自分|じぶん}の{成功|せいこう}を{他山|たざん}の{石|いし}として、{人|ひと}に{話|はな}しました。"
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "In Japanese, {他山|たざん}の{石|いし} is someone else's mistake that you learn from, such as another company's failure. Using it for a boss you admire is a well-known misuse, because it implies the boss's work is a bad example. It is not a real stone, and it cannot be your own success.",
+            "zhHant": "在日語裡，「{他山|たざん}の{石|いし}」是從別人的失敗中記取教訓，例如其他公司的失誤。用在自己尊敬的部長身上是有名的誤用，因為等於暗示部長的做法是壞榜樣。它也不是真的石頭，更不能指自己的成功。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-02",
+          "ja": "どちらの{案|あん}も{費用|ひよう}が{高|たか}くて{効果|こうか}も{低|ひく}いので、（　）です。",
+          "options": [
+            "{五十歩百歩|ごじっぽひゃっぽ}",
+            "{漁夫|ぎょふ}の{利|り}",
+            "{蛇足|だそく}",
+            "{好事|こうじ}{魔|ま}{多|おお}し"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "Both plans cost a lot and achieve little, so there is nothing to choose between them.",
+            "zhHant": "兩個方案都花費高、效果差，半斤八兩。"
+          },
+          "explain": {
+            "en": "Two options that are about equally poor are {五十歩百歩|ごじっぽひゃっぽ}. {漁夫|ぎょふ}の{利|り} is a third party profiting from a fight, {蛇足|だそく} is something unnecessary added, and {好事|こうじ}{魔|ま}{多|おお}し warns that trouble comes when things go well.",
+            "zhHant": "兩個選擇差不多一樣差，是「{五十歩百歩|ごじっぽひゃっぽ}」。「{漁夫|ぎょふ}の{利|り}」是第三者坐收漁利，「{蛇足|だそく}」是多餘的東西，「{好事|こうじ}{魔|ま}{多|おお}し」是提醒順利時容易出差錯。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-03",
+          "ask": { "en": "When do Japanese speakers say {好事|こうじ}{魔|ま}{多|おお}し?", "zhHant": "日本人在什麼時候說「{好事|こうじ}{魔|ま}{多|おお}し」？" },
+          "options": [
+            { "en": "When things are going well, as a warning to stay careful.", "zhHant": "事情正順利的時候，提醒大家要小心。" },
+            { "en": "After many hardships, to encourage someone that success will come.", "zhHant": "經歷許多波折之後，鼓勵對方成功就快來了。" },
+            { "en": "When someone has done a good deed, to praise them.", "zhHant": "有人做了好事時，用來稱讚對方。" },
+            { "en": "When a third party profits from two others fighting.", "zhHant": "兩方相爭，第三者得利的時候。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "The Japanese saying, written with the character for demon, warns that good times attract trouble. Encouraging someone through hardship is closer to how the Chinese saying with the character for grinding is used. A third party profiting is {漁夫|ぎょふ}の{利|り}.",
+            "zhHant": "日語的這句諺語用的是『魔』字，是提醒人好事容易招來阻礙。在波折中鼓勵人，比較接近中文用『磨』字的『好事多磨』。第三者得利則是「{漁夫|ぎょふ}の{利|り}」。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-04",
+          "ask": { "en": "What does the speaker mean by {蛇足|だそく}ですが?", "zhHant": "說話者說「{蛇足|だそく}ですが」是什麼意思？" },
+          "ja": "{蛇足|だそく}ですが、{会場|かいじょう}の{近|ちか}くにはコンビニがありません。",
+          "options": [
+            { "en": "This may be unnecessary, but let me add one point.", "zhHant": "這也許是多餘的，但我補充一點。" },
+            { "en": "This is the most important point.", "zhHant": "這是最重要的一點。" },
+            { "en": "I am sorry to interrupt you.", "zhHant": "不好意思打斷您。" },
+            { "en": "I heard this from someone else.", "zhHant": "這是我聽別人說的。" }
+          ],
+          "answer": 0,
+          "translation": { "en": "This may be unnecessary, but there is no convenience store near the venue.", "zhHant": "補充一點，會場附近沒有便利商店。" },
+          "explain": {
+            "en": "{蛇足|だそく} is something added that was not needed, so {蛇足|だそく}ですが is a humble way to add a remark.",
+            "zhHant": "「{蛇足|だそく}」是多餘的東西，所以「{蛇足|だそく}ですが」是補充說明時的謙虛說法。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-05",
+          "ja": "{二社|にしゃ}が{争|あらそ}っている{間|あいだ}に、{別|べつ}の{会社|かいしゃ}が{客|きゃく}を{集|あつ}めた。まさに（　）だ。",
+          "options": ["{漁夫|ぎょふ}の{利|り}", "{蛇足|だそく}", "{他山|たざん}の{石|いし}", "{五十歩百歩|ごじっぽひゃっぽ}"],
+          "answer": 0,
+          "translation": {
+            "en": "While the two companies were fighting, another one took the customers. A perfect case of the third party walking off with the prize.",
+            "zhHant": "兩家公司相爭的時候，另一家公司搶走了客人，真是漁翁得利。"
+          },
+          "explain": {
+            "en": "A third party profits while two sides fight: {漁夫|ぎょふ}の{利|り}. {蛇足|だそく} is an unnecessary addition, {他山|たざん}の{石|いし} learning from a mistake of others and {五十歩百歩|ごじっぽひゃっぽ} two things that are hardly different.",
+            "zhHant": "兩方相爭、第三者得利，就是「{漁夫|ぎょふ}の{利|り}」。「{蛇足|だそく}」是多餘的東西，「{他山|たざん}の{石|いし}」是拿別人的過失來借鏡，「{五十歩百歩|ごじっぽひゃっぽ}」是兩者差不多。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "half-a-proverb",
+      "title": { "en": "Half a proverb, and proverbs in essays", "zhHant": "只說半句的諺語，以及文章裡的諺語" },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "en": "A proverb that everyone knows is often cut off after the first half, and the listener finishes it in their head. In essays and speeches, proverbs are brought in with a few set phrases that are typical of N2 reading.",
+            "zhHant": "大家都知道的諺語，常常只說前半句，聽的人自己會在心裡補完。散文和演講裡，則會用幾個固定的句型帶出諺語，這些句型在 N2 的閱讀裡很常見。"
+          }
+        },
+        {
+          "type": "table",
+          "caption": { "en": "What people say, and what they mean", "zhHant": "嘴上說的，和心裡補完的" },
+          "head": [
+            { "en": "What people say", "zhHant": "實際說出口的" },
+            { "en": "The full proverb", "zhHant": "完整的諺語" },
+            { "en": "Meaning", "zhHant": "意思" }
+          ],
+          "rows": [
+            [
+              "{噂|うわさ}をすれば",
+              "{噂|うわさ}をすれば{影|かげ}がさす",
+              { "en": "talk about someone and they appear; Chinese says the same of Cao Cao", "zhHant": "說到某人，某人就出現。中文說『說曹操，曹操就到』" }
+            ],
+            [
+              "{二兎|にと}を{追|お}う{者|もの}は",
+              "{二兎|にと}を{追|お}う{者|もの}は{一兎|いっと}をも{得|え}ず",
+              { "en": "chase two goals and you get neither (on this page)", "zhHant": "同時追求兩個目標，結果一個也得不到（本頁）" }
+            ],
+            [
+              "{塵|ちり}も{積|つ}もれば",
+              "{塵|ちり}も{積|つ}もれば{山|やま}となる",
+              { "en": "small amounts add up (N5)", "zhHant": "積少成多（N5）" }
+            ],
+            [
+              "{郷|ごう}に{入|い}っては",
+              "{郷|ごう}に{入|い}っては{郷|ごう}に{従|したが}え",
+              { "en": "follow the customs of the place you are in (N4)", "zhHant": "入境隨俗（N4）" }
+            ]
+          ]
+        },
+        {
+          "type": "dialogue",
+          "lines": [
+            {
+              "speaker": "A",
+              "ja": "{山田|やまだ}さん、{最近|さいきん}{見|み}かけないね。{元気|げんき}かな。",
+              "en": "I haven't seen Yamada-san lately. I wonder how she is.",
+              "zhHant": "最近都沒看到山田小姐，不知道她好不好。"
+            },
+            {
+              "speaker": "B",
+              "ja": "あ、{噂|うわさ}をすれば…。ほら、{今|いま}{入|はい}ってきたよ。",
+              "en": "Oh, speak of the devil... Look, she's just come in.",
+              "zhHant": "啊，說曹操曹操就到。你看，她剛走進來。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": { "en": "Bringing a proverb into writing", "zhHant": "在文章裡帶出諺語" },
+          "head": [
+            { "en": "Phrase", "zhHant": "句型" },
+            { "en": "Use", "zhHant": "用法" },
+            { "en": "Example", "zhHant": "例句" }
+          ],
+          "rows": [
+            [
+              "〜とはよく{言|い}ったものだ",
+              { "en": "how true that saying is: after an experience that proves it", "zhHant": "這句話說得真好：在親身經歷證實之後" },
+              "{近道|ちかみち}をしようとして{道|みち}に{迷|まよ}った。{急|いそ}がば{回|まわ}れとはよく{言|い}ったものだ。"
+            ],
+            [
+              "〜ということわざがあるように",
+              { "en": "as the proverb says: introduces a general point", "zhHant": "正如諺語所說：用來帶出一般性的道理" },
+              "{転|ころ}ばぬ{先|さき}の{杖|つえ}ということわざがあるように、{準備|じゅんび}は{早|はや}めにしておくべきだ。"
+            ],
+            [
+              "〜ではないが",
+              { "en": "not exactly the proverb, but close: a loose comparison", "zhHant": "雖然不完全是那句諺語，但很接近：比較寬鬆的比喻" },
+              "{急|いそ}がば{回|まわ}れではないが、{基本|きほん}から{始|はじ}めたほうが{結局|けっきょく}は{早|はや}い。"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "ja": "{一日|いちにち}{十分|じゅっぷん}の{勉強|べんきょう}でも、{一年|いちねん}{続|つづ}ければ{大|おお}きな{力|ちから}になる。{塵|ちり}も{積|つ}もれば{山|やま}となるとはよく{言|い}ったものだ。",
+              "en": "Even ten minutes of study a day turns into real ability if you keep it up for a year. How true it is that dust piled up becomes a mountain.",
+              "zhHant": "即使一天只念十分鐘，持續一年也會累積成很大的實力。『積少成多』這句話說得真好。"
+            },
+            {
+              "ja": "{後悔|こうかい}{先|さき}に{立|た}たずということわざがあるように、{大事|だいじ}な{決断|けつだん}の{前|まえ}にはよく{考|かんが}えるべきだ。",
+              "en": "As the proverb about regret says, you should think hard before an important decision.",
+              "zhHant": "俗話說『後悔莫及』，做重要決定之前應該好好想清楚。"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "id": "n2-q-proverbs-compared-06",
+          "ask": {
+            "en": "A: {課長|かちょう}、{遅|おそ}いね。 B: あ、{噂|うわさ}をすれば…。 What does B mean?",
+            "zhHant": "A：「{課長|かちょう}、{遅|おそ}いね。」B：「あ、{噂|うわさ}をすれば…。」B 的意思是什麼？"
+          },
+          "options": [
+            { "en": "The section manager has just appeared.", "zhHant": "課長剛好出現了。" },
+            { "en": "Let's stop gossiping about the section manager.", "zhHant": "我們別再說課長的閒話了。" },
+            { "en": "There is a rumour that the section manager is ill.", "zhHant": "聽說課長生病了。" },
+            { "en": "The section manager will probably not come today.", "zhHant": "課長今天大概不會來了。" }
+          ],
+          "answer": 0,
+          "explain": {
+            "en": "B is starting {噂|うわさ}をすれば{影|かげ}がさす: you talk about someone and they turn up, so the manager has just arrived. B does not finish the proverb because everyone knows it. {噂|うわさ} does mean gossip, which makes the second and third options tempting, but the saying is about the person appearing.",
+            "zhHant": "B 說的是「{噂|うわさ}をすれば{影|かげ}がさす」的前半句：一說到某人，那個人就出現了，所以課長剛好來了。因為大家都知道這句諺語，B 不必說完。「{噂|うわさ}」確實是閒話、傳聞的意思，所以第二、三個選項很容易讓人上當，但這句諺語講的是那個人出現了。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-07",
+          "ja": "{全部|ぜんぶ}{自分|じぶん}でやろうとして{失敗|しっぱい}し、{結局|けっきょく}{専門家|せんもんか}に{頼|たの}んだ。（　）とはよく{言|い}ったものだ。",
+          "options": [
+            "{餅|もち}は{餅屋|もちや}",
+            "{鬼|おに}に{金棒|かなぼう}",
+            "{噂|うわさ}をすれば{影|かげ}がさす",
+            "{残|のこ}り{物|もの}には{福|ふく}がある"
+          ],
+          "answer": 0,
+          "translation": {
+            "en": "I tried to do it all myself, failed, and in the end asked a specialist. How true it is that you should leave rice cakes to the rice-cake shop.",
+            "zhHant": "我想全部自己來，結果失敗了，最後還是請了專家幫忙。『專業的事交給專家』這句話說得真好。"
+          },
+          "explain": {
+            "en": "〜とはよく{言|い}ったものだ follows an experience that proves the saying, and failing on your own before calling in professionals proves {餅|もち}は{餅屋|もちや}. {鬼|おに}に{金棒|かなぼう} is someone strong getting stronger, {噂|うわさ}をすれば{影|かげ}がさす is someone appearing when you talk about them, and {残|のこ}り{物|もの}には{福|ふく}がある is about choosing last.",
+            "zhHant": "「〜とはよく{言|い}ったものだ」接在證實那句諺語的經驗之後；自己做失敗、最後找專家，正好證明了「{餅|もち}は{餅屋|もちや}」。「{鬼|おに}に{金棒|かなぼう}」是強上加強，「{噂|うわさ}をすれば{影|かげ}がさす」是說到誰誰就出現，「{残|のこ}り{物|もの}には{福|ふく}がある」是最後才選的情況。"
+          }
+        },
+        {
+          "id": "n2-q-proverbs-compared-08",
+          "ask": { "en": "How does this proverb end?", "zhHant": "這句諺語的後半是哪一個？" },
+          "ja": "{塵|ちり}も{積|つ}もれば（　）",
+          "options": ["{山|やま}となる", "{影|かげ}がさす", "{郷|ごう}に{従|したが}え", "{福|ふく}がある"],
+          "answer": 0,
+          "translation": { "en": "Even dust, if it piles up, becomes a mountain.", "zhHant": "積少成多。" },
+          "explain": {
+            "en": "{塵|ちり}も{積|つ}もれば{山|やま}となる: small amounts add up. {影|かげ}がさす ends {噂|うわさ}をすれば, and {郷|ごう}に{従|したが}え ends {郷|ごう}に{入|い}っては.",
+            "zhHant": "「{塵|ちり}も{積|つ}もれば{山|やま}となる」是積少成多的意思。「{影|かげ}がさす」接在「{噂|うわさ}をすれば」後面，「{郷|ごう}に{従|したが}え」接在「{郷|ごう}に{入|い}っては」後面。"
+          }
+        }
+      ]
+    }
+  ]
+}

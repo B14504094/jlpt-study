@@ -288,8 +288,8 @@ test('the foundations, kanji, topics, exam skills, mock test and study path work
   await page.getByTestId('kana-test-start').click()
   await expect(page.getByTestId('test').getByTestId('question')).toHaveAttribute('data-kind', 'mc')
 
-  // Pronunciation: pitch accent diagrams for 箸, 橋 and 端.
-  await page.goto('./#/topic/pronunciation')
+  // Pitch accent: diagrams for 箸, 橋 and 端.
+  await page.goto('./#/topic/pitch-accent')
   const pitch = page.getByTestId('pitch').first()
   // Extra material is folded under "More": open the one that holds the diagrams.
   if (!(await pitch.isVisible())) await page.locator('details', { has: pitch }).locator('summary').click()
