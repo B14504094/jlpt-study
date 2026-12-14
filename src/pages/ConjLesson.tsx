@@ -27,7 +27,7 @@ import { ENDING_JA } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Arrow, Furi, GroupName, LevelChip } from '../components/conj.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { LangText, Loc } from '../components/Loc.tsx'
+import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
@@ -59,7 +59,7 @@ export function ConjLessonPage() {
   const content = lessonContent(p.lesson)
   return (
     <div>
-      <PageHeader title={<Loc text={content.title} />} back={`/path/${p.level}`} />
+      <PageHeader title={<Name text={content.title} />} back={`/path/${p.level}`} />
       <Loaded state={state}>{(c) => <LessonBody level={p.level} lesson={p.lesson} taught={taughtBefore(c, p.level, p.lesson)} />}</Loaded>
       <p className="mt-6 text-sm">
         <Link to="/conjugation" className="font-semibold text-indigo-700 underline-offset-2 hover:underline dark:text-indigo-300" data-testid="lesson-reference">
@@ -363,7 +363,7 @@ export function ConjLessonDrillPage() {
   if (!p) return <NotFound />
   return (
     <div>
-      <PageHeader title={<Loc text={lessonContent(p.lesson).title} />} back={`/level/${p.level}/conjugation/${p.lesson}`} />
+      <PageHeader title={<Name text={lessonContent(p.lesson).title} />} back={`/level/${p.level}/conjugation/${p.lesson}`} />
       <Loaded state={state}>{(c) => <LessonDrill key={seedParam ?? ''} level={p.level} lesson={p.lesson} content={c} />}</Loaded>
       <span className="sr-only">{t('conjLesson.drill')}</span>
     </div>

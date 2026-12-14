@@ -5,7 +5,7 @@ import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { ChevronRight, LockIcon } from '../components/icons.tsx'
-import { Loc, Term } from '../components/Loc.tsx'
+import { Name, Term } from '../components/Loc.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Segmented, btn } from '../components/ui.tsx'
 import { doneKey } from '../lib/path.ts'
 import { CheckIcon } from '../components/icons.tsx'
@@ -203,7 +203,7 @@ function LevelBody({ data }: { data: LevelOutline }) {
             return row(
               `/level/${level}/grammar/${l.lesson}`,
               l.lesson,
-              <Loc text={l.title} />,
+              <Name text={l.title} />,
               <span lang="ja">{points.map((p) => p.pattern).join('・')}</span>,
               points.map((p) => p.id),
             )

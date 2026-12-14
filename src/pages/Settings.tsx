@@ -13,6 +13,7 @@ import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings, type FuriganaMode, type LangCode, type Theme } from '../store/settings.ts'
 import { Button, Card, PageHeader, Segmented, Toggle } from '../components/ui.tsx'
 import { BuildInfo } from '../components/BuildInfo.tsx'
+import { OfflineCard } from '../components/OfflineCard.tsx'
 import { SectionTitle } from './common.tsx'
 
 function Row({ title, desc, children }: { title: string; desc?: string; children: ReactNode }) {
@@ -209,6 +210,11 @@ export function SettingsPage() {
             {message.text}
           </p>
         )}
+      </Card>
+
+      <SectionTitle>{t('offline.title')}</SectionTitle>
+      <Card>
+        <OfflineCard />
       </Card>
 
       <SectionTitle>{t('settings.reports')}</SectionTitle>

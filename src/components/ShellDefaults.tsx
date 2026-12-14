@@ -11,7 +11,7 @@ import { useIsUnlocked } from '../pages/common.tsx'
 import { StepTitle, usePathInput } from '../pages/Path.tsx'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, FlameIcon, MistakeIcon, ReviewIcon } from './icons.tsx'
-import { Loc } from './Loc.tsx'
+import { Name } from './Loc.tsx'
 import { SideBox } from './Shell.tsx'
 import { ProgressBar } from './ui.tsx'
 
@@ -19,12 +19,18 @@ import { ProgressBar } from './ui.tsx'
 export function usePageLevel(): Level | undefined {
   const { pathname, search } = useLocation()
   const isUnlocked = useIsUnlocked()
-  const fromPath = /\/(?:level|path|guide|mock|checkpoint|practice)\/(N[1-5])\b/.exec(pathname)?.[1]
+  const level = levelInAddress(pathname, search)
+  if (level && levelInfo(level).path > 0) return level
+  return [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
+}
+
+/** The level named in a page's address, if any. */
+export function levelInAddress(pathname: string, search: string): Level | undefined {
+  const fromPath = /\/(?:level|path|guide|mock|checkpoint|practice|speed)\/(N[1-5])\b/.exec(pathname)?.[1]
   const fromQuery = /[?&]level=(N[1-5])\b/.exec(search)?.[1]
   const fromId = /\/(?:grammar|kanji|word|reading|listening)\/(n[1-5])-/.exec(pathname)?.[1]?.toUpperCase()
   const level = (fromPath ?? fromQuery ?? fromId) as Level | undefined
-  if (level && hasContent(level) && levelInfo(level).path > 0) return level
-  return [...LEVELS].reverse().find((l) => hasContent(l) && levelInfo(l).path > 0 && isUnlocked(l))
+  return level && hasContent(level) ? level : undefined
 }
 
 /** The level's study path in the sidebar: each stage with its progress; the current stage lists its steps. */
@@ -60,7 +66,7 @@ function PathSidebarBody({ data, path }: { data: LevelOutline; path: PathFile })
                 }`}
               >
                 <span className="min-w-0 flex-1">
-                  {si + 1}. <Loc text={stage.title} />
+                  {si + 1}. <Name text={stage.title} />
                 </span>
                 {done === stage.steps.length ? (
                   <CheckIcon className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" />

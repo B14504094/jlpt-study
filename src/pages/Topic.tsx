@@ -14,7 +14,7 @@ import { useSettings } from '../store/settings.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { Session } from '../components/Session.tsx'
 import { QuizRow, SectionBody } from '../components/study.tsx'
 import { RailSlot, SideBox, SideSlot } from '../components/Shell.tsx'
@@ -68,7 +68,7 @@ function TopicBody({ file }: { file: TopicFile }) {
 
   return (
     <div data-testid={`topic-${file.id}`}>
-      <PageHeader title={<Loc text={info.title} />} back="/learn" />
+      <PageHeader title={<Name text={info.title} />} back="/learn" />
       <p className="-mt-2 mb-1">
         <Ja text={info.ja} className="text-lg" />
       </p>
@@ -90,7 +90,7 @@ function TopicBody({ file }: { file: TopicFile }) {
             {page.sections.map((s, i) => (
               <li key={s.id}>
                 <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
-                  {i + 1}. <Loc text={s.title} />
+                  {i + 1}. <Name text={s.title} />
                 </a>
               </li>
             ))}
@@ -105,7 +105,7 @@ function TopicBody({ file }: { file: TopicFile }) {
               .map((x) => (
                 <li key={x.id}>
                   <Link to={`/topic/${x.id}`} className="block rounded-md px-1.5 py-1 hover:bg-slate-100 dark:hover:bg-slate-800">
-                    <Loc text={x.title} />
+                    <Name text={x.title} />
                   </Link>
                 </li>
               ))}
@@ -118,7 +118,7 @@ function TopicBody({ file }: { file: TopicFile }) {
           {page.sections.map((s, i) => (
             <li key={s.id}>
               <a href={`#${s.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(s.id)?.scrollIntoView() }} className="text-indigo-600 hover:underline dark:text-indigo-400">
-                {i + 1}. <Loc text={s.title} />
+                {i + 1}. <Name text={s.title} />
               </a>
             </li>
           ))}
@@ -127,7 +127,7 @@ function TopicBody({ file }: { file: TopicFile }) {
       {page.sections.map((s, i) => (
         <section key={s.id} id={s.id} className="mb-8 scroll-mt-20">
           <h2 className="mb-2 text-lg font-bold">
-            {i + 1}. <Loc text={s.title} />
+            {i + 1}. <Name text={s.title} />
           </h2>
           <SectionBody section={s} level={page.level} />
         </section>
@@ -171,7 +171,7 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
   )
   return (
     <div>
-      <PageHeader title={<><Loc text={info.title} /> · {level}</>} back={back} />
+      <PageHeader title={<><Name text={info.title} /> · {level}</>} back={back} />
       <Session
         key={seed}
         questions={questions}
@@ -183,7 +183,7 @@ function TopicDrill({ file, level }: { file: TopicFile; level: Level }) {
         onComplete={onComplete}
         renderMissed={(id) => {
           const r = refs.get(id)
-          return r ? <QuizRow quiz={r.quiz} to={`${back}#${r.section.id}`} title={<Loc text={r.section.title} />} /> : null
+          return r ? <QuizRow quiz={r.quiz} to={`${back}#${r.section.id}`} title={<Name text={r.section.title} />} /> : null
         }}
       />
       <p className="mt-4 text-center text-sm text-slate-600 dark:text-slate-400">{t('topic.drillPass', { pct: Math.round(PASS_SHARE * 100) })}</p>

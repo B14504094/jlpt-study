@@ -16,7 +16,7 @@ import type { McQuestion, PassageView } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { LangText, Loc } from '../components/Loc.tsx'
+import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { McView } from '../components/questions.tsx'
 import { PassageBlock } from '../components/reading.tsx'
 import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
@@ -68,7 +68,7 @@ function EntryList({ entries }: { entries: Entry[] }) {
                 i + 1
               )}
             </span>
-            <Loc text={e.title} className="min-w-0 flex-1 font-semibold" />
+            <Name text={e.title} className="min-w-0 flex-1 font-semibold" />
             {d?.score !== undefined && <span className="text-xs tabular-nums text-slate-600 dark:text-slate-400">{t('skills.score', { n: d.score })}</span>}
             <ChevronRight className="shrink-0 text-slate-400" />
           </Link>
@@ -293,7 +293,7 @@ function ListeningRun({ data, id }: { data: SkillData; id: string }) {
   return (
     <div data-testid="listening-page">
       <PageHeader title={t(`listening.format.${item.format}` as Key)} back={back} />
-      <Loc text={item.title} block className="mb-3 font-semibold" />
+      <Name text={item.title} block className="mb-3 font-semibold" />
       <McView
         q={q}
         selected={selected}

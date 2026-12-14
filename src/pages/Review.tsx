@@ -1,8 +1,10 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
 import { useIndexed, type AllData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import { scopeOfIds } from '../lib/dataScope.ts'
 import { useT } from '../i18n/index.ts'
+import { reviewOptionItems } from '../lib/optionScope.ts'
 import { buildReviewSession, isKnownItem } from '../lib/questions.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
@@ -11,7 +13,7 @@ import type { Question } from '../lib/types.ts'
 import { useProgress } from '../store/progress.ts'
 import { Session } from '../components/Session.tsx'
 import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
-import { Loaded, lookupOf } from './common.tsx'
+import { Loaded, lookupOf, useStart } from './common.tsx'
 import { ItemRow } from './Mistakes.tsx'
 
 export function ReviewPage() {
@@ -32,6 +34,12 @@ function ReviewBody({ all }: { all: AllData }) {
   const due = useMemo(() => dueIds(cards, dayNumber()).filter((id) => isKnownItem(id, all)), [cards, all])
   // The question list is frozen when a run starts; answering changes what is due.
   const [run, setRun] = useResumable<{ seed: number; questions: Question[] } | null>('run', null)
+
+  const { start, busy, error } = useStart(async () => {
+    const seed = randomSeed()
+    await loadOptions(reviewOptionItems(due, all))
+    setRun({ seed, questions: buildReviewSession(due, lookupOf(all), mulberry32(seed)) })
+  })
 
   if (run) {
     return (
@@ -58,13 +66,12 @@ function ReviewBody({ all }: { all: AllData }) {
           <Button
             className="mt-3 w-full"
             data-testid="review-start"
-            onClick={() => {
-              const seed = randomSeed()
-              setRun({ seed, questions: buildReviewSession(due, lookupOf(all), mulberry32(seed)) })
-            }}
+            disabled={busy}
+            onClick={start}
           >
             {t('review.start')}
           </Button>
+          {error}
         </>
       ) : (
         <>

@@ -21,7 +21,7 @@ import {
 } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
@@ -122,7 +122,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
     {
       // A topic that was renamed or removed must not crash the page.
       const topic = topicIndex.find((x) => x.id === step.topic)
-      return topic ? <Loc text={topic.title} /> : <>{step.topic}</>
+      return topic ? <Name text={topic.title} /> : <>{step.topic}</>
     }
     case 'vocab':
       return <>{vocabLabel.step(data.level, step.lesson)}</>
@@ -136,7 +136,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
           {lesson && (
             <>
               {' · '}
-              <Loc text={lesson.title} />
+              <Name text={lesson.title} />
             </>
           )}
         </>
@@ -147,7 +147,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
       return <>{t(`path.${step.kind}`, { format: t(`${step.kind}.format.${step.format}` as Key) })}</>
     case 'conjugation': {
       const lesson = step.lesson && conjReference.lessons.find((l) => l.id === step.lesson)
-      return lesson ? <Loc text={lesson.title} /> : <>{t('path.conjugation')}</>
+      return lesson ? <Name text={lesson.title} /> : <>{t('path.conjugation')}</>
     }
     case 'review':
       return <>{t('path.review', { n: step.n })}</>
@@ -364,7 +364,7 @@ function StageView({
   const head = (
     <>
       <h2 className="min-w-0 flex-1 text-lg font-bold">
-        {n}. <Loc text={stage.title} />
+        {n}. <Name text={stage.title} />
       </h2>
       {finished ? (
         <CheckIcon className="shrink-0 text-emerald-600 dark:text-emerald-400" />

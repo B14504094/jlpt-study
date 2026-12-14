@@ -2,11 +2,14 @@
  * The page frame around the routes on a computer: a left sidebar (from 1024 px) and a right rail (from
  * 1440 px). A page fills them with <SideSlot> and <RailSlot>; without one the sidebar shows the current
  * level's study path and the rail the learner's day. Practice and tests turn on focus mode, which hides
- * the navigation, the sidebar and the rail. Phones (below 768 px) keep the one-column layout.
+ * the navigation, the sidebar and the rail. Each column can be collapsed to a strip with one button
+ * (store/layout.ts). Phones (below 768 px) keep the one-column layout.
  */
 import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { create } from 'zustand'
+import { useT } from '../i18n/index.ts'
+import { SidebarIcon } from './icons.tsx'
 
 interface ShellState {
   /** Running practice sessions and tests (focus mode while above 0). */
@@ -73,6 +76,74 @@ export function RailSlot({ children }: { children: ReactNode }) {
 /** The element a slot renders into, kept in state so the slots re-render once it exists. */
 export function useSlotElement() {
   return useState<HTMLElement | null>(null)
+}
+
+/**
+ * The sidebar or the rail: a button at the top that collapses it to a strip, and its content, which scrolls by
+ * itself. The content stays mounted while collapsed (a page's slot keeps its state) but is hidden from everyone.
+ */
+export function SideColumn({
+  side,
+  label,
+  collapsed,
+  onToggle,
+  inert,
+  className,
+  children,
+}: {
+  side: 'left' | 'right'
+  label: string
+  collapsed: boolean
+  onToggle: () => void
+  inert: boolean
+  className: string
+  children: ReactNode
+}) {
+  const t = useT()
+  const id = `column-${side}`
+  const name = t(side === 'left' ? (collapsed ? 'shell.side.show' : 'shell.side.hide') : collapsed ? 'shell.rail.show' : 'shell.rail.hide')
+  return (
+    <aside inert={inert} aria-label={label} className={className} data-testid={id} data-collapsed={collapsed}>
+      <div className="sticky top-20 mt-5 flex max-h-[calc(100dvh-6rem)] flex-col">
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={!collapsed}
+          aria-controls={id}
+          aria-label={name}
+          aria-keyshortcuts={side === 'left' ? '[' : undefined}
+          title={side === 'left' ? `${name} [` : name}
+          data-testid={`toggle-${side}`}
+          className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 ${
+            collapsed ? 'self-center' : side === 'left' ? 'mb-1 self-end' : 'mb-1 self-start'
+          }`}
+        >
+          <SidebarIcon side={side} open={!collapsed} />
+        </button>
+        <div id={id} hidden={collapsed} className={collapsed ? undefined : 'grid min-h-0 gap-4 overflow-y-auto pb-6'}>
+          {children}
+        </div>
+      </div>
+    </aside>
+  )
+}
+
+/** Runs `action` on the `[` key: not while typing, with a modifier, or behind a dialog. */
+export function useBracketKey(on: boolean, action: () => void) {
+  useEffect(() => {
+    if (!on) return
+    const listener = (e: KeyboardEvent) => {
+      // Where `[` is typed with AltGr (German, French …), Ctrl and Alt count as pressed.
+      const altGr = e.getModifierState('AltGraph')
+      if (e.key !== '[' || e.repeat || e.isComposing || e.metaKey || (!altGr && (e.ctrlKey || e.altKey))) return
+      const target = e.target as HTMLElement | null
+      if (target?.closest?.('input, textarea, select, [contenteditable="true"], [role="dialog"]') || document.querySelector('[aria-modal="true"]')) return
+      e.preventDefault()
+      action()
+    }
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
+  }, [on, action])
 }
 
 /** A titled box in the sidebar or rail. */

@@ -223,12 +223,24 @@ export async function loadKanji(id: string): Promise<Kanji | undefined> {
   return lesson === undefined ? undefined : (await loadKanjiLesson(levelOfId(id), lesson)).find((k) => k.id === id)
 }
 
-let searchPromise: Promise<SearchIndex> | undefined
+/** The search index, and the levels that are not in it: without a connection only the saved levels can be searched. */
+export interface LoadedSearch {
+  index: SearchIndex
+  missing: Level[]
+}
+let searchPromise: Promise<LoadedSearch> | undefined
 /** The search index of every level with content: five small files, not the lessons (src/lib/search.ts). */
-export function loadSearchIndex(): Promise<SearchIndex> {
-  searchPromise ??= Promise.all(
-    availableLevels.map((level) => lessonData.search[codeOf(level)]().then((docs) => (docs as Omit<SearchDoc, 'level'>[]).map((d): SearchDoc => ({ ...d, level })))),
-  ).then((parts) => prepareIndex(parts.flat()))
+export function loadSearchIndex(): Promise<LoadedSearch> {
+  const make = async (): Promise<LoadedSearch> => {
+    const parts = await Promise.allSettled(availableLevels.map((level) => lessonData.search[codeOf(level)]()))
+    const missing = availableLevels.filter((_, i) => parts[i].status === 'rejected')
+    if (missing.length === availableLevels.length) throw new Error('no search index loaded')
+    // Asked for again when Search is opened next: the connection may be back.
+    if (missing.length) searchPromise = undefined
+    const docs = parts.flatMap((p, i) => (p.status === 'fulfilled' ? (p.value as Omit<SearchDoc, 'level'>[]).map((d): SearchDoc => ({ ...d, level: availableLevels[i] })) : []))
+    return { index: prepareIndex(docs), missing }
+  }
+  searchPromise ??= make()
   searchPromise.catch(() => (searchPromise = undefined))
   return searchPromise
 }
@@ -271,12 +283,6 @@ export function loadLevel(level: Level): Promise<LevelData> {
       path: outline.path,
     })),
   )
-}
-
-/** The kanji of a level and of the easier levels with content (readings for questions about compounds). */
-export function loadKanjiUpTo(level: Level): Promise<Kanji[]> {
-  const levels = availableLevels.filter((l) => LEVELS.indexOf(l) <= LEVELS.indexOf(level))
-  return Promise.all(levels.map((l) => allLessons<Kanji>('kanji', l))).then((parts) => parts.flat())
 }
 
 export function loadAll(): Promise<LevelData[]> {

@@ -81,7 +81,7 @@ export const VocabItemSchema = z.strictObject({
   example: VocabExampleSchema,
   tags: z.array(z.enum(TAGS)).min(1),
 })
-/** `checked`: the judged wrong options (src/lib/checked.ts), added when the data is loaded; not in the files. */
+/** `checked`: the judged wrong options (src/lib/checked.ts), put on by `loadOptions` (src/data/options.ts) before practising or testing. */
 export type VocabItem = z.infer<typeof VocabItemSchema> & { checked?: CheckedVocab }
 
 export const BLANK = '（　）'

@@ -1,6 +1,7 @@
 // Types of the per-lesson data modules served by scripts/vite-lesson-data.ts.
 declare module 'virtual:lesson-data' {
   import type { LevelOutline } from './index.ts'
+  import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
   import type { GrammarPoint, Kanji, StrokeFile, VocabItem } from './schema.ts'
 
   type Code = 'n5' | 'n4' | 'n3' | 'n2' | 'n1'
@@ -13,6 +14,12 @@ declare module 'virtual:lesson-data' {
     kanji: PerLesson<Kanji[]>
     /** Stroke paths of the kanji of one lesson. */
     strokes: PerLesson<StrokeFile>
+    /** The judged options of one lesson's items, by item id (src/data/options.ts). */
+    options: {
+      vocab: PerLesson<Record<string, CheckedVocab>>
+      grammar: PerLesson<Record<string, CheckedGrammar>>
+      kanji: PerLesson<Record<string, CheckedKanji>>
+    }
     outline: Record<Code, () => Promise<Omit<LevelOutline, 'level' | 'path'>>>
     /** The verbs and adjectives of a level. */
     conj: Record<Code, () => Promise<VocabItem[]>>

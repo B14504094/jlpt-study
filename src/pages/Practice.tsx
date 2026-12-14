@@ -1,9 +1,11 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import type { StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { buildKanjiPractice, type KanjiParts } from '../lib/kanjiPractice.ts'
+import { lessonOptionItems } from '../lib/optionScope.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { buildGrammarPractice, buildVocabPractice } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
@@ -28,7 +30,7 @@ export function PracticePage() {
   const level = parseLevelParam(params.level)
   const kind = params.kind
   const lesson = Number(params.lesson)
-  const state = useLoad(level ? `practice-${level}-${kind}-${kind === 'kanji' ? lesson : ''}` : undefined, async () => {
+  const state = useLoad(level ? `practice-${level}-${kind}-${lesson}` : undefined, async () => {
     const data = await loadLevel(level!)
     // The words under a kanji may be from an easier level: resolve them by id across levels.
     const words = new Map<string, VocabItem>(data.vocabById)
@@ -40,6 +42,7 @@ export function PracticePage() {
       // Tracing and building the kanji: without the files (offline before they were saved) those kinds stay out.
       ;[strokes, parts] = await Promise.all([loadKanjiStrokes(level!, lesson).catch(() => undefined), loadKanjiParts().catch(() => undefined)])
     }
+    if (kind === 'vocab' || kind === 'grammar' || kind === 'kanji') await loadOptions(lessonOptionItems(data, kind, lesson, words))
     return { data, words, strokes, parts }
   })
   if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />

@@ -1,33 +1,36 @@
+import type { ComponentType } from 'react'
 import { createHashRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router'
 import { Layout } from './components/Layout.tsx'
-import { AboutPage } from './pages/About.tsx'
 import { CheckpointPage } from './pages/Checkpoint.tsx'
-import { NotFound } from './pages/common.tsx'
-import { ConjDrillPage, ConjDrillRunPage } from './pages/ConjDrill.tsx'
-import { ConjugationPage } from './pages/Conjugation.tsx'
+import { LoadFailed, NotFound } from './pages/common.tsx'
 import { GrammarLessonPage, GrammarPointPage } from './pages/Grammar.tsx'
-import { GuidePage } from './pages/Guide.tsx'
-import { KanaDrillPage, KanaPage, KanaTestPage } from './pages/Kana.tsx'
 import { KanjiLessonPage, KanjiPage } from './pages/Kanji.tsx'
 import { LearnPage } from './pages/Learn.tsx'
-import { MockPage } from './pages/Mock.tsx'
 import { PathPage } from './pages/Path.tsx'
 import { ListeningPage, ReadingPage, SkillListPage } from './pages/Skills.tsx'
 import { TopicDrillPage, TopicPage } from './pages/Topic.tsx'
 import { HomePage } from './pages/Home.tsx'
 import { LevelPage } from './pages/Level.tsx'
 import { MistakesPage, MistakesPracticePage } from './pages/Mistakes.tsx'
-import { PlacementPage } from './pages/Placement.tsx'
 import { PracticePage } from './pages/Practice.tsx'
 import { SpeedPage } from './pages/Speed.tsx'
 import { ConjLessonDrillPage, ConjLessonPage } from './pages/ConjLesson.tsx'
-import { PathReviewPage } from './pages/PathReview.tsx'
-import { QuizBuilderPage, QuizRunPage } from './pages/Quiz.tsx'
 import { ReviewPage } from './pages/Review.tsx'
 import { SearchPage } from './pages/Search.tsx'
-import { SettingsPage } from './pages/Settings.tsx'
 import { VocabLessonPage } from './pages/VocabLesson.tsx'
 import { WordPage } from './pages/Word.tsx'
+
+/**
+ * A page whose code loads when it is opened, so that the first page a learner sees does not wait for it. When the file
+ * does not load (no connection on the very first visit, or an old tab after an update) the page offers to try again.
+ */
+const page =
+  <K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) =>
+  () =>
+    load().then(
+      (m) => ({ Component: m[name] }),
+      () => ({ Component: LoadFailed }),
+    )
 
 // A hash router: the site is served as static files from a sub-path, so routes live after the #.
 // It is a data router so that tests and practice sessions can ask before the learner leaves them
@@ -44,39 +47,38 @@ const router = createHashRouter(
       <Route path="level/:level/listening/:format" element={<SkillListPage skill="listening" />} />
       <Route path="level/:level/conjugation/:lesson" element={<ConjLessonPage />} />
       <Route path="level/:level/conjugation/:lesson/drill" element={<ConjLessonDrillPage />} />
-      <Route path="level/:level/review/:n" element={<PathReviewPage />} />
-      <Route path="level/:level/review/:n/:seed" element={<PathReviewPage />} />
+      <Route path="level/:level/review/:n" lazy={page(() => import('./pages/PathReview.tsx'), 'PathReviewPage')} />
+      <Route path="level/:level/review/:n/:seed" lazy={page(() => import('./pages/PathReview.tsx'), 'PathReviewPage')} />
       <Route path="grammar/:id" element={<GrammarPointPage />} />
       <Route path="kanji/:id" element={<KanjiPage />} />
       <Route path="reading/:id" element={<ReadingPage />} />
       <Route path="listening/:id" element={<ListeningPage />} />
       <Route path="learn" element={<LearnPage />} />
-      {/* Loaded when opened: the lists (and their print sheet) are not part of the app shell. */}
-      <Route path="list/:kind" lazy={() => import('./pages/WordList.tsx').then((m) => ({ Component: m.WordListPage }))} />
-      <Route path="kana" element={<KanaPage />} />
-      <Route path="kana/drill" element={<KanaDrillPage />} />
-      <Route path="kana/test" element={<KanaTestPage />} />
+      <Route path="list/:kind" lazy={page(() => import('./pages/WordList.tsx'), 'WordListPage')} />
+      <Route path="kana" lazy={page(() => import('./pages/Kana.tsx'), 'KanaPage')} />
+      <Route path="kana/drill" lazy={page(() => import('./pages/Kana.tsx'), 'KanaDrillPage')} />
+      <Route path="kana/test" lazy={page(() => import('./pages/Kana.tsx'), 'KanaTestPage')} />
       <Route path="topic/:id" element={<TopicPage />} />
       <Route path="topic/:id/drill/:level" element={<TopicDrillPage />} />
-      <Route path="guide/:level" element={<GuidePage />} />
-      <Route path="mock/:level" element={<MockPage />} />
+      <Route path="guide/:level" lazy={page(() => import('./pages/Guide.tsx'), 'GuidePage')} />
+      <Route path="mock/:level" lazy={page(() => import('./pages/Mock.tsx'), 'MockPage')} />
       <Route path="path/:level" element={<PathPage />} />
       <Route path="word/:id" element={<WordPage />} />
-      <Route path="conjugation" element={<ConjugationPage />} />
-      <Route path="conjugation/drill" element={<ConjDrillPage />} />
-      <Route path="conjugation/drill/run" element={<ConjDrillRunPage />} />
+      <Route path="conjugation" lazy={page(() => import('./pages/Conjugation.tsx'), 'ConjugationPage')} />
+      <Route path="conjugation/drill" lazy={page(() => import('./pages/ConjDrill.tsx'), 'ConjDrillPage')} />
+      <Route path="conjugation/drill/run" lazy={page(() => import('./pages/ConjDrill.tsx'), 'ConjDrillRunPage')} />
       <Route path="practice/:level/:kind/:lesson" element={<PracticePage />} />
       <Route path="speed/:level/:kind/:lesson" element={<SpeedPage />} />
-      <Route path="quiz" element={<QuizBuilderPage />} />
-      <Route path="quiz/take/:seed" element={<QuizRunPage />} />
+      <Route path="quiz" lazy={page(() => import('./pages/Quiz.tsx'), 'QuizBuilderPage')} />
+      <Route path="quiz/take/:seed" lazy={page(() => import('./pages/Quiz.tsx'), 'QuizRunPage')} />
       <Route path="review" element={<ReviewPage />} />
       <Route path="mistakes" element={<MistakesPage />} />
       <Route path="mistakes/practice" element={<MistakesPracticePage />} />
       <Route path="checkpoint/:level" element={<CheckpointPage />} />
-      <Route path="placement" element={<PlacementPage />} />
+      <Route path="placement" lazy={page(() => import('./pages/Placement.tsx'), 'PlacementPage')} />
       <Route path="search" element={<SearchPage />} />
-      <Route path="settings" element={<SettingsPage />} />
-      <Route path="about" element={<AboutPage />} />
+      <Route path="settings" lazy={page(() => import('./pages/Settings.tsx'), 'SettingsPage')} />
+      <Route path="about" lazy={page(() => import('./pages/About.tsx'), 'AboutPage')} />
       <Route path="*" element={<NotFound />} />
     </Route>,
   ),

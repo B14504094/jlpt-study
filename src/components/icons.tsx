@@ -21,6 +21,16 @@ function Svg({ children, ...props }: SVGProps<SVGSVGElement>) {
 
 type P = SVGProps<SVGSVGElement>
 
+/** A window with a side column; the arrow says what the button does (`open`: the column is showing). */
+export const SidebarIcon = ({ side, open, ...p }: P & { side: 'left' | 'right'; open: boolean }) => (
+  <Svg {...p}>
+    <g transform={side === 'right' ? 'matrix(-1 0 0 1 24 0)' : undefined}>
+      <rect x="3" y="4" width="18" height="16" rx="2" />
+      <path d="M9 4v16" />
+      <path d={open ? 'm16.5 9.5-2.5 2.5 2.5 2.5' : 'm14 9.5 2.5 2.5-2.5 2.5'} />
+    </g>
+  </Svg>
+)
 export const HomeIcon = (p: P) => (
   <Svg {...p}>
     <path d="M3 10.5 12 3l9 7.5" />

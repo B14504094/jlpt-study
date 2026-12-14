@@ -1,11 +1,13 @@
 import { fullLevelsNeeded, kanjiLessonsNeeded, levelsNeeded, quizContentKey, topicsNeeded, type QuizConfig, type QuizContent, type QuizLevel } from '../lib/customQuiz.ts'
+import { loadOptions } from './options.ts'
+import { quizOptionItems } from '../lib/optionScope.ts'
 import type { Level, StrokeFile, TopicFile, TopicId, VocabItem } from './schema.ts'
 import { loadConjVocab, loadKanjiParts, loadKanjiStrokes, loadLevel, loadTopic, loadVocabItems, useLoad, type Loadable } from './index.ts'
 
 /**
- * Everything a custom quiz needs: the levels of its sources, the verbs and adjectives of the easier levels for
+ * Everything a custom quiz needs but the judged options: the levels of its sources, the verbs and adjectives of the easier levels for
  * conjugation, the topics, and, when kanji are asked about, the words under them that come from other levels.
- * Nothing else: one N1 lesson used to load 6.5 MB. Every file is in the offline cache, so this works without a
+ * Nothing else: one N1 lesson used to load 6.5 MB. The files of N5 and of every opened level are in the offline cache, so this works without a
  * connection once the app has been installed or visited.
  */
 export async function loadQuizContent(config: Pick<QuizConfig, 'sources' | 'lists'>): Promise<QuizContent> {
@@ -36,11 +38,29 @@ export async function loadQuizContent(config: Pick<QuizConfig, 'sources' | 'list
   return { levels, topics, words, easierVocab, parts, strokes: Object.assign({}, ...strokeFiles) as StrokeFile }
 }
 
+/** The content of the last selection: adding a lesson of the same level keeps it and only loads the lesson's options. */
+let last: { key: string; content: Promise<QuizContent> } | undefined
+
+async function contentWithOptions(config: Pick<QuizConfig, 'sources' | 'lists'>): Promise<QuizContent> {
+  const key = quizContentKey(config)
+  if (last?.key !== key) {
+    const content = loadQuizContent(config)
+    last = { key, content }
+    content.catch(() => {
+      if (last?.content === content) last = undefined
+    })
+  }
+  const content = await last!.content
+  await loadOptions(quizOptionItems(config, content))
+  return content
+}
+
 /**
- * The content for a selection; reloads only when the levels or topics it needs change: which levels are needed
- * whole, and which only for their verbs and adjectives (a source added at an easier level loads that level whole).
+ * The content for a selection, with the options of the lessons and items in it. The levels are reloaded only when
+ * others are needed: which levels are needed whole, and which only for their verbs and adjectives (a source added at
+ * an easier level loads that level whole).
  */
 export function useQuizContent(config: Pick<QuizConfig, 'sources' | 'lists'> | undefined): Loadable<QuizContent> {
-  return useLoad(config && quizContentKey(config), () => loadQuizContent(config!))
+  return useLoad(config && `${quizContentKey(config)}|${[...config.sources].sort().join()}|${JSON.stringify(config.lists ?? {})}`, () => contentWithOptions(config!))
 }
 

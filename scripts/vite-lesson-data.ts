@@ -12,10 +12,12 @@
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
  *
  *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts)
+ *   lessonData.options.vocab.n1[3]() → the judged options of the words of N1 lesson 3, by word id
  *
  * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
  * a whole level's words (twice the size) to use half of them. The search index repeats what a search matches on,
- * so the Search page loads five small files instead of every lesson.
+ * so the Search page loads five small files instead of every lesson. The judged options (src/data/checked) are only
+ * needed to practise or test a lesson (src/data/options.ts), so they are apart from what the lesson pages and lists load.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
@@ -28,13 +30,23 @@ const ID = 'virtual:lesson-data'
 const RESOLVED = '\0' + ID
 const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const
 type Kind = 'vocab' | 'grammar' | 'kanji' | 'strokes'
+const OPTION_KINDS = ['vocab', 'grammar', 'kanji'] as const
+
+/**
+ * The file name of a chunk of level data, under its level's folder: `n4/vocab-3`, `n4/vocab-options-3`, `n4/search`,
+ * `n4/reading`. Undefined for every other chunk.
+ */
+export function dataChunkName(module: string | null | undefined): string | undefined {
+  const own = module?.startsWith(RESOLVED + '/') ? module.slice(RESOLVED.length + 1).split('/') : undefined
+  if (own) return [own[1], own[2] ? `${own[0]}-${own[2]}` : own[0]].join('/')
+  const file = /[\\/]src[\\/]data[\\/]([\w-]+)[\\/](n[1-5])\.json$/.exec(module ?? '')
+  return file ? `${file[2]}/${file[1]}` : undefined
+}
 
 interface Lessoned {
   id: string
   lesson: number
 }
-
-const withChecked = <T extends object, S>(item: T, stored: S | undefined, expand: (s: S) => unknown): T => (stored ? { ...item, checked: expand(stored) } : item)
 
 export function lessonData(root: string): Plugin {
   const dataDir = join(root, 'src', 'data')
@@ -81,7 +93,7 @@ export function lessonData(root: string): Plugin {
     }
     return out
   }
-  // The judged wrong options go out with the item they belong to, as text: they may be words of another lesson.
+  // The judged wrong options go out as text: they may be words of another lesson.
   const checkedOf = (lv: string, watch: (p: string) => void) => {
     const all = LEVELS.map((l) => level(l, watch))
     const byId = <T,>(xs: unknown[]) => new Map((xs as ({ id: string } & T)[]).map((x) => [x.id, x as T]))
@@ -108,9 +120,9 @@ export function lessonData(root: string): Plugin {
       if (id === RESOLVED) {
         // The index: a loader per level and lesson.
         const out: string[] = []
-        const map = (kind: Kind, get: (lv: string) => number[]) =>
+        const map = (kind: Kind, get: (lv: string) => number[], dir: string = kind) =>
           `  ${kind}: {\n` +
-          LEVELS.map((lv) => `    ${lv}: {${get(lv).map((n) => ` ${n}: () => import('${ID}/${kind}/${lv}/${n}').then((m) => m.default)`).join(',')} },`).join('\n') +
+          LEVELS.map((lv) => `    ${lv}: {${get(lv).map((n) => ` ${n}: () => import('${ID}/${dir}/${lv}/${n}').then((m) => m.default)`).join(',')} },`).join('\n') +
           '\n  },'
         const data = Object.fromEntries(LEVELS.map((lv) => [lv, level(lv, watch)]))
         out.push('export const lessonData = {')
@@ -118,6 +130,12 @@ export function lessonData(root: string): Plugin {
         out.push(map('grammar', (lv) => lessonsOf(data[lv].grammarFile?.points ?? [])))
         out.push(map('kanji', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
         out.push(map('strokes', (lv) => lessonsOf(data[lv].kanjiFile?.kanji ?? [])))
+        const lessons = {
+          vocab: (lv: string) => lessonsOf(data[lv].vocab),
+          grammar: (lv: string) => lessonsOf(data[lv].grammarFile?.points ?? []),
+          kanji: (lv: string) => lessonsOf(data[lv].kanjiFile?.kanji ?? []),
+        }
+        out.push(`  options: {\n${OPTION_KINDS.map((k) => map(k, lessons[k], `${k}-options`)).join('\n')}\n  },`)
         out.push(`  outline: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/outline/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  search: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/search/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
@@ -127,14 +145,28 @@ export function lessonData(root: string): Plugin {
       const [kind, lv, n] = id.slice(RESOLVED.length + 1).split('/')
       const d = level(lv, watch)
       const lesson = Number(n)
-      const checked = kind === 'vocab' || kind === 'grammar' || kind === 'kanji' ? checkedOf(lv, watch) : undefined
+      // { id: options } of the lesson's items that have any.
+      const options = <T extends Lessoned, S>(items: readonly T[], stored: Record<string, S>, expand: (item: T, s: S) => unknown) =>
+        json(Object.fromEntries(items.filter((x) => x.lesson === lesson && stored[x.id]).map((x) => [x.id, expand(x, stored[x.id])])))
       switch (kind) {
         case 'vocab':
-          return json(d.vocab.filter((v) => v.lesson === lesson).map((v) => withChecked(v, checked!.file.vocab[v.id], (s) => expandVocab(v as unknown as VocabItem, s, checked!.of))))
+          return json(d.vocab.filter((v) => v.lesson === lesson))
         case 'grammar':
-          return json((d.grammarFile?.points ?? []).filter((p) => p.lesson === lesson).map((p) => withChecked(p, checked!.file.grammar[p.id], (s) => expandGrammar(s, checked!.of))))
+          return json((d.grammarFile?.points ?? []).filter((p) => p.lesson === lesson))
         case 'kanji':
-          return json((d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => withChecked(k, checked!.file.kanji[k.id], (s) => expandKanji(s, checked!.of))))
+          return json((d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson))
+        case 'vocab-options': {
+          const c = checkedOf(lv, watch)
+          return options(d.vocab, c.file.vocab, (v, s) => expandVocab(v as unknown as VocabItem, s, c.of))
+        }
+        case 'grammar-options': {
+          const c = checkedOf(lv, watch)
+          return options(d.grammarFile?.points ?? [], c.file.grammar, (_p, s) => expandGrammar(s, c.of))
+        }
+        case 'kanji-options': {
+          const c = checkedOf(lv, watch)
+          return options(d.kanjiFile?.kanji ?? [], c.file.kanji, (_k, s) => expandKanji(s, c.of))
+        }
         case 'strokes': {
           const chars = (d.kanjiFile?.kanji ?? []).filter((k) => k.lesson === lesson).map((k) => k.char)
           return json(Object.fromEntries(chars.filter((c) => c in d.strokes).map((c) => [c, d.strokes[c]])))

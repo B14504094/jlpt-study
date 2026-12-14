@@ -2,11 +2,11 @@
  * The judged option sets: which wrong options each question may show.
  *
  * Two judges read every question with every option in place, and only options that both found clearly wrong are
- * listed in src/data/checked/<level>.json (scripts/judge writes it; content/judged keeps what was judged). The
+ * listed in src/data/checked/<level>.json (scripts/judge writes it; content/judged.json keeps what was judged). The
  * generators take their wrong options from here and from nowhere else: a question without a set is not asked.
  *
- * The files hold ids. `expand…` turns them into what a question shows, so that a lesson's data (one small file)
- * has everything its questions need, even when a wrong option is a word of another lesson.
+ * The files hold ids. `expand…` turns them into what a question shows, so that a lesson's options (one small file,
+ * loaded by src/data/options.ts) are all its questions need, even when a wrong option is a word of another lesson.
  */
 import type { GrammarPoint, Kanji, Localized, Tag, VocabItem } from '../data/schema.ts'
 import { wordFurigana } from './furigana.ts'

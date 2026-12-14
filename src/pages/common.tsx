@@ -1,9 +1,10 @@
-import { useCallback, type ReactNode } from 'react'
+import { useCallback, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import type { AllData } from '../data/index.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { kanjiQuestionForId } from '../lib/kanjiDrill.ts'
+import { reloadPage } from '../lib/pwa.ts'
 import type { ItemLookup } from '../lib/questions.ts'
 import { isNumberId, numberQuestion } from '../lib/practiceGen.ts'
 import type { NumberKind } from '../lib/types.ts'
@@ -15,21 +16,51 @@ import { Button, Card, Spinner, btn } from '../components/ui.tsx'
 
 type Loadable<T> = { status: 'loading' } | { status: 'ready'; data: T } | { status: 'error' }
 
+/** A page or its data did not load. */
+export function LoadFailed() {
+  const t = useT()
+  return (
+    <Card className="text-center" data-testid="load-failed">
+      <p className="py-4 text-slate-600 dark:text-slate-300">{t('common.error')}</p>
+      <Button variant="secondary" onClick={reloadPage}>
+        {t('common.retry')}
+      </Button>
+    </Card>
+  )
+}
+
 /** Spinner while lazy data loads, an error card if it fails, otherwise the page. */
 export function Loaded<T>({ state, children }: { state: Loadable<T>; children: (data: T) => ReactNode }) {
-  const t = useT()
   if (state.status === 'loading') return <Spinner />
-  if (state.status === 'error') {
-    return (
-      <Card className="text-center">
-        <p className="py-4 text-slate-600 dark:text-slate-300">{t('common.error')}</p>
-        <Button variant="secondary" onClick={() => window.location.reload()}>
-          {t('common.retry')}
-        </Button>
-      </Card>
+  if (state.status === 'error') return <LoadFailed />
+  return <>{children(state.data)}</>
+}
+
+/**
+ * A start button whose questions need files first (the judged options): `busy` while they load; when they do not,
+ * `error` says so and the button can be pressed again.
+ */
+export function useStart(make: () => Promise<void>): { start: () => void; busy: boolean; error: ReactNode } {
+  const t = useT()
+  const [state, setState] = useState<'idle' | 'busy' | 'failed'>('idle')
+  const start = () => {
+    if (state === 'busy') return
+    setState('busy')
+    make().then(
+      () => setState('idle'),
+      () => setState('failed'),
     )
   }
-  return <>{children(state.data)}</>
+  return {
+    start,
+    busy: state === 'busy',
+    error:
+      state === 'failed' ? (
+        <p role="alert" className="mt-3 text-sm text-rose-700 dark:text-rose-300" data-testid="start-failed">
+          {t('common.error')}
+        </p>
+      ) : null,
+  }
 }
 
 export function NotFound() {

@@ -1,19 +1,21 @@
-import { useEffect, type ReactNode } from 'react'
+import { useEffect, type CSSProperties, type ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { downloadExport } from '../lib/backup.ts'
+import { saveOpenedLevel } from '../lib/offline.ts'
 import { applyUpdate, useUpdateAvailable } from '../lib/pwa.ts'
 import { stopSpeaking } from '../lib/speech.ts'
 import { dayKey, dayNumber, dueIds } from '../lib/srs.ts'
 import { pickProgress, useProgress } from '../store/progress.ts'
 import { useStorageStatus } from '../store/safeStorage.ts'
 import { pickSettings, useSettings } from '../store/settings.ts'
+import { toggleRail, toggleSide, useLayout } from '../store/layout.ts'
 import { BookIcon, HomeIcon, InfoIcon, MistakeIcon, ReviewIcon, SearchIcon, SettingsIcon } from './icons.tsx'
 import { ErrorBoundary } from './ErrorBoundary.tsx'
 import { KnownKanjiSync } from './knownKanji.ts'
 import { LanguagePicker } from './LanguagePicker.tsx'
-import { DESKTOP, ShellSlots, WIDE, useFocus, useMinWidth, useShell, useSlotElement } from './Shell.tsx'
-import { DayRail, PathSidebar } from './ShellDefaults.tsx'
+import { DESKTOP, ShellSlots, SideColumn, WIDE, useBracketKey, useFocus, useMinWidth, useShell, useSlotElement } from './Shell.tsx'
+import { DayRail, levelInAddress, PathSidebar } from './ShellDefaults.tsx'
 
 function useApplyTheme() {
   const theme = useSettings((s) => s.theme)
@@ -32,6 +34,9 @@ function useApplyTheme() {
 
 /** Width of the header and the page: the phone column, wider on a tablet, room for the sidebar and rail on a computer. */
 const WIDTH = 'max-w-3xl md:max-w-4xl lg:max-w-[80rem] wide:max-w-[96rem]'
+
+/** Width of a collapsed sidebar or rail: one button. */
+const STRIP = '2.25rem'
 
 interface NavItem {
   to: string
@@ -60,6 +65,10 @@ export function Layout() {
   const wide = useMinWidth(WIDE)
   const [side, setSide] = useSlotElement()
   const [rail, setRail] = useSlotElement()
+  const { sideCollapsed, railCollapsed } = useLayout()
+  useBracketKey(desktop && !focus && chosen !== null, toggleSide)
+  // Home shows the learner's day in its own stats row: no second copy beside it.
+  const hasRail = location.pathname !== '/' || ownRail
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -78,6 +87,12 @@ export function Layout() {
     // A word read aloud does not keep playing on the next page.
     return stopSpeaking
   }, [location.pathname])
+
+  // The first page of a level saves the whole level for offline use (N5 comes with the app).
+  useEffect(() => {
+    const level = levelInAddress(location.pathname, location.search)
+    if (level) saveOpenedLevel(level)
+  }, [location.pathname, location.search])
 
   const due = dueIds(cards, dayNumber()).length
   const items: NavItem[] = [
@@ -196,34 +211,34 @@ export function Layout() {
 
       {/*
         Phone: one column. Tablet (768 px): a wider column. Computer (1024 px): a sticky sidebar beside the
-        page. Wide (1440 px): a rail on the right as well. Focus mode: the page alone, centred.
+        page. Wide (1440 px): a rail on the right as well. A collapsed column is a strip, and the page takes the
+        room. Focus mode: the page alone, centred.
       */}
       <div
         className={`mx-auto w-full flex-1 px-4 ${
-          focus ? 'max-w-3xl lg:max-w-5xl' : `${WIDTH} lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-8 wide:grid-cols-[16rem_minmax(0,1fr)_18rem]`
+          focus
+            ? 'max-w-3xl lg:max-w-5xl'
+            : `${WIDTH} lg:grid lg:grid-cols-[var(--side,15rem)_minmax(0,1fr)] lg:gap-8 ${hasRail ? 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)_var(--rail,18rem)]' : 'wide:grid-cols-[var(--side,16rem)_minmax(0,1fr)]'}`
         }`}
+        style={{ ...(sideCollapsed && { '--side': STRIP }), ...(railCollapsed && { '--rail': STRIP }) } as CSSProperties}
       >
         <ShellSlots.Provider value={{ side, rail }}>
           {!focus && (
-            <aside inert={chosen === null} aria-label={t('shell.sections')} className="hidden lg:block">
-              <div className="sticky top-20 mt-5 grid max-h-[calc(100dvh-6rem)] gap-4 overflow-y-auto pb-6">
-                <div ref={setSide} className="grid gap-4 empty:hidden" />
-                {desktop && !ownSide && <PathSidebar />}
-              </div>
-            </aside>
+            <SideColumn side="left" label={t('shell.sections')} collapsed={sideCollapsed} onToggle={toggleSide} inert={chosen === null} className="hidden lg:block">
+              <div ref={setSide} className="grid gap-4 empty:hidden" />
+              {desktop && !ownSide && !sideCollapsed && <PathSidebar />}
+            </SideColumn>
           )}
           <main inert={chosen === null} className={`min-w-0 pt-5 ${focus ? 'pb-10' : 'pb-28 sm:pb-10'}`}>
             <ErrorBoundary key={location.pathname}>
               <Outlet />
             </ErrorBoundary>
           </main>
-          {!focus && (
-            <aside inert={chosen === null} aria-label={t('shell.related')} className="hidden wide:block">
-              <div className="sticky top-20 mt-5 grid max-h-[calc(100dvh-6rem)] gap-4 overflow-y-auto pb-6">
-                <div ref={setRail} className="grid gap-4 empty:hidden" />
-                {wide && !ownRail && <DayRail />}
-              </div>
-            </aside>
+          {!focus && hasRail && (
+            <SideColumn side="right" label={t('shell.related')} collapsed={railCollapsed} onToggle={toggleRail} inert={chosen === null} className="hidden wide:block">
+              <div ref={setRail} className="grid gap-4 empty:hidden" />
+              {wide && !ownRail && !railCollapsed && <DayRail />}
+            </SideColumn>
           )}
         </ShellSlots.Provider>
       </div>

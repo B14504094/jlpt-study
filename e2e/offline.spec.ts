@@ -1,0 +1,109 @@
+import { expect, test, type Page } from '@playwright/test'
+import en from '../src/i18n/en.json' with { type: 'json' }
+
+// With the service worker on: the first visit saves the app and N5 only; a level is saved when it is first opened;
+// Settings saves the rest. And which pages load the judged answer options at all: only those that ask questions.
+
+const start = (page: Page) =>
+  page.addInitScript(() => {
+    if (!localStorage.getItem('jlpt.settings.v1')) localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'en', unlockAll: true }, version: 1 }))
+  })
+
+/** How many files are saved, by folder (`shell` for the rest). */
+const saved = (page: Page) =>
+  page.evaluate(async () => {
+    const n: Record<string, number> = { shell: 0, n5: 0, n4: 0, n3: 0, n2: 0, n1: 0 }
+    for (const name of await caches.keys()) for (const r of await (await caches.open(name)).keys()) n[/\/assets\/(n[1-5])\/(?!outline-|path-)/.exec(r.url)?.[1] ?? 'shell']++
+    return n
+  })
+
+test.describe('offline', () => {
+  test.use({ serviceWorkers: 'allow' })
+  test.setTimeout(120_000)
+
+  test('a first visit saves the app and N5; N5, Home and Search work offline, another level says why not', async ({ page, context }) => {
+    await start(page)
+    await page.goto('./#/')
+    await page.evaluate(() => navigator.serviceWorker.ready)
+    const n = await saved(page)
+    expect(n.n5).toBeGreaterThan(50)
+    expect([n.n4, n.n3, n.n2, n.n1]).toEqual([0, 0, 0, 0])
+    await page.reload()
+    await context.setOffline(true)
+    await page.reload()
+    await expect(page.getByTestId('level-N1')).toBeVisible()
+    await page.goto('./#/practice/N5/vocab/2')
+    await expect(page.getByTestId('question')).toBeVisible()
+    await page.goto('./#/search?q=taberu')
+    await expect(page.getByTestId('search-missing')).toContainText('N4, N3, N2, N1')
+    await expect(page.locator('main')).toContainText('食')
+    await page.goto('./#/level/N2/vocab/1')
+    await expect(page.getByTestId('load-failed')).toBeVisible()
+    await context.setOffline(false)
+  })
+
+  test('opening a level saves all of it', async ({ page, context }) => {
+    await start(page)
+    await page.goto('./#/level/N4')
+    await page.evaluate(() => navigator.serviceWorker.ready)
+    await expect.poll(async () => (await saved(page)).n4, { timeout: 60_000 }).toBeGreaterThan(150)
+    expect((await saved(page)).n3).toBe(0)
+    await page.reload()
+    await context.setOffline(true)
+    await page.goto('./#/practice/N4/grammar/9')
+    await expect(page.getByTestId('question')).toBeVisible()
+    await page.goto('./#/level/N4/kanji/7')
+    await expect(page.locator('main h1')).toBeVisible()
+    await expect(page.getByTestId('load-failed')).toHaveCount(0)
+    await context.setOffline(false)
+  })
+
+  test('Settings downloads every level, showing the size, and then says so', async ({ page, context }) => {
+    await start(page)
+    await page.goto('./#/settings')
+    await page.evaluate(() => navigator.serviceWorker.ready)
+    await page.reload()
+    const button = page.getByTestId('offline-download')
+    await expect(button).toHaveText(/^Download all levels for offline use \(\d+\.\d MB\)$/)
+    const mb = Number(/([\d.]+) MB/.exec(await button.innerText())![1])
+    expect(mb).toBeGreaterThan(5)
+    expect(mb).toBeLessThan(10)
+    await expect(page.getByTestId('offline-saved')).toHaveText('Saved now: N5')
+    await button.click()
+    await expect(page.getByTestId('offline-saved')).toHaveText(en['offline.all'], { timeout: 90_000 })
+    await expect(button).toHaveCount(0)
+    await context.setOffline(true)
+    await page.goto('./#/practice/N1/kanji/100')
+    await expect(page.getByTestId('question')).toBeVisible()
+    await context.setOffline(false)
+  })
+})
+
+test('lists, lesson pages and Search load no answer options; practice loads its own lessons’ only', { tag: '@live' }, async ({ page }) => {
+  await start(page)
+  const options: string[] = []
+  page.on('request', (r) => {
+    const m = /\/assets\/(n\d\/\w+-options-\d+)-/.exec(r.url())
+    if (m) options.push(m[1])
+  })
+  for (const route of ['list/vocab?level=N5', 'list/grammar?level=N5', 'list/kanji?level=N5', 'level/N5/vocab/2', 'level/N5/grammar/2', 'level/N5/kanji/2', 'word/n5-v-0323', 'grammar/n5-g-010', 'kanji/n5-k-010', 'search?q=taberu']) {
+    await page.goto(`./#/${route}`)
+    await expect(page.locator('main h1').first()).toBeVisible()
+    await page.waitForLoadState('networkidle')
+    expect(options, route).toEqual([])
+  }
+  await page.goto('./#/practice/N5/grammar/2')
+  await expect(page.getByTestId('question')).toBeVisible()
+  expect(options).toContain('n5/grammar-options-2')
+  expect(options.filter((o) => /grammar-options/.test(o))).toHaveLength(1)
+})
+
+test('a page whose file does not load says so and can be tried again', async ({ page }) => {
+  await start(page)
+  await page.route(/\/assets\/Settings-/, (r) => r.abort())
+  await page.goto('./#/settings')
+  await expect(page.getByTestId('load-failed')).toBeVisible()
+  await page.unroute(/\/assets\/Settings-/)
+  await page.getByTestId('load-failed').getByRole('button').click()
+  await expect(page.getByRole('heading', { name: en['settings.title'] })).toBeVisible()
+})

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useT } from '../i18n/index.ts'
 import type { PassageView } from '../lib/types.ts'
 import { Ja } from './Ja.tsx'
-import { Loc } from './Loc.tsx'
+import { Loc, Name } from './Loc.tsx'
 
 /** A notice, timetable or price list for information retrieval. */
 export function NoticeBlock({ notice }: { notice: NonNullable<PassageView['notice']> }) {
@@ -48,7 +48,7 @@ export function PassageBlock({ passage, translation = false }: { passage: Passag
   const [open, setOpen] = useState(false)
   return (
     <div className="mb-4 rounded-2xl surface p-4" data-testid="passage">
-      <Loc text={passage.title} block className="mb-2 text-sm font-semibold text-slate-600 dark:text-slate-400" />
+      <Name text={passage.title} block className="mb-2 text-sm font-semibold text-slate-600 dark:text-slate-400" />
       {passage.textB && <p className="mb-1 text-sm font-bold">A</p>}
       {passage.paragraphs.map((p, i) => (
         <Ja key={i} text={p} block className="mb-2 text-lg leading-loose last:mb-0" />

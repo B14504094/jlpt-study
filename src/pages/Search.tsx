@@ -6,7 +6,7 @@ import { useT } from '../i18n/index.ts'
 import { search, type SearchDoc, type SearchIndex, type SearchResult } from '../lib/search.ts'
 import { ChevronRight, CrossIcon, SearchIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { Chip, PageHeader } from '../components/ui.tsx'
 import { Loaded, SectionTitle } from './common.tsx'
@@ -54,7 +54,18 @@ export function SearchPage() {
         )}
       </label>
       {query.trim() ? (
-        <Loaded state={state}>{(index) => <Results index={index} query={query} />}</Loaded>
+        <Loaded state={state}>
+          {({ index, missing }) => (
+            <>
+              {missing.length > 0 && (
+                <p role="status" className="mb-3 text-sm text-slate-600 dark:text-slate-300" data-testid="search-missing">
+                  {t('search.missing', { levels: missing.join(t('offline.sep')) })}
+                </p>
+              )}
+              <Results index={index} query={query} />
+            </>
+          )}
+        </Loaded>
       ) : (
         <p className="mt-4 text-sm text-slate-600 dark:text-slate-300">{t('search.hint')}</p>
       )}
@@ -182,8 +193,8 @@ function TopicRow({ doc }: { doc: SearchDoc }) {
       className="flex items-center gap-3 rounded-2xl surface p-4 hover:border-indigo-300 dark:hover:border-indigo-700"
     >
       <div className="min-w-0 flex-1">
-        {sectionId && page && <Loc text={page.title} block className="text-xs font-semibold text-slate-600 dark:text-slate-400" />}
-        <Loc text={{ en: doc.en[0], zhHant: doc.zh[0] }} block className="font-semibold" />
+        {sectionId && page && <Name text={page.title} block className="text-xs font-semibold text-slate-600 dark:text-slate-400" />}
+        <Name text={{ en: doc.en[0], zhHant: doc.zh[0] }} block className="font-semibold" />
       </div>
       <Chip>{doc.level}</Chip>
       <ChevronRight className="shrink-0 text-slate-400" />

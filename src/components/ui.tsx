@@ -32,9 +32,9 @@ export function Button({
   return <button type="button" {...props} className={btn(variant, className)} />
 }
 
-export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
+export function Card({ children, className = '', 'data-testid': testid }: { children: ReactNode; className?: string; 'data-testid'?: string }) {
   return (
-    <div className={`rounded-2xl surface p-4 ${className}`}>
+    <div className={`rounded-2xl surface p-4 ${className}`} data-testid={testid}>
       {children}
     </div>
   )

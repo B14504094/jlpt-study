@@ -4,7 +4,7 @@ import { LEVELS, type GrammarPoint } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { useProgress } from '../store/progress.ts'
 import { ExampleLine, GrammarRow, patternMark } from '../components/items.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { RailSlot, SideBox, WIDE, useMinWidth } from '../components/Shell.tsx'
 import { More } from '../components/study.tsx'
 import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
@@ -41,7 +41,7 @@ function GrammarLessonBody({ data, lesson }: { data: LevelOutline; lesson: numbe
   return (
     <div>
       <PageHeader title={t('lesson.grammarTitle', { level, n: lesson })} back={`/level/${level}?tab=grammar`} />
-      {title && <Loc text={title} block className="-mt-2 mb-4 text-slate-600 dark:text-slate-300" />}
+      {title && <Name text={title} block className="-mt-2 mb-4 text-slate-600 dark:text-slate-300" />}
       <div className="mb-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <ProgressBar value={done} max={points.length} />

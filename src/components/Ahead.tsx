@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import type { AheadFile, Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { stripFurigana } from '../lib/furigana.ts'
-import { Loc } from './Loc.tsx'
+import { Name } from './Loc.tsx'
 
 // The notes are one small lazy chunk for all levels, loaded the first time a sentence asks for them.
 let loaded: AheadFile | null = null
@@ -48,10 +48,10 @@ export function AheadNotes({ level, ja, className = '' }: { level: Level | undef
           {i > 0 && (lang === 'en' ? '; ' : '；')}
           <span lang="ja">{n.at}</span>
           {lang === 'en' ? ': ' : '：'}
-          <Loc text={n.what} />
+          <Name text={n.what} />
           {lang === 'en' ? ', ' : '，'}
           <Link to={n.to} className="font-semibold text-indigo-700 underline underline-offset-2 dark:text-indigo-300">
-            <Loc text={n.where} />
+            <Name text={n.where} />
           </Link>
         </span>
       ))}

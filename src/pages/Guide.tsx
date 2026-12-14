@@ -8,7 +8,7 @@ import { ITEM_SKILL } from '../lib/mock.ts'
 import { doneKey } from '../lib/path.ts'
 import { useProgress } from '../store/progress.ts'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { Card, PageHeader, Segmented, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle } from './common.tsx'
 
@@ -100,7 +100,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
       <div className="grid gap-2">
         {guide.general.map((g, i) => (
           <Card key={i}>
-            <Loc text={g.title} block className="font-semibold" />
+            <Name text={g.title} block className="font-semibold" />
             <Loc text={g.body} block className="mt-1 text-sm leading-relaxed" />
           </Card>
         ))}
@@ -119,7 +119,7 @@ function GuideBody({ guide, level }: { guide: Guide; level: Level }) {
                   <summary className="flex cursor-pointer flex-wrap items-baseline gap-x-2 px-4 py-3">
                     <span className="min-w-0">
                       <span className="font-semibold">
-                        <Loc text={it.name} />
+                        <Name text={it.name} />
                       </span>{' '}
                       <Ja text={it.ja} className="text-slate-600 dark:text-slate-400" />
                     </span>

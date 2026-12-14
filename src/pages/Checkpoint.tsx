@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { CHECKPOINT_MINUTES } from '../config.ts'
-import { levelInfo, loadKanjiUpTo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { levelInfo, parseLevelParam, useLevelData, type LevelData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useLang, useT } from '../i18n/index.ts'
 import { conjKeyOf } from '../lib/conjDrill.ts'
@@ -24,7 +25,7 @@ import { Ja } from '../components/Ja.tsx'
 import { BuildView, McView, OrderView, SpotView, builtSentence } from '../components/questions.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, Toggle, btn } from '../components/ui.tsx'
-import { Loaded, NotFound, SectionTitle } from './common.tsx'
+import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
 
 export function CheckpointPage() {
   const level = parseLevelParam(useParams().level)
@@ -143,14 +144,14 @@ function CheckpointBody({ data }: { data: LevelData }) {
   const available = levelInfo(level).checkpoint && data.checkpoint !== null && data.vocab.length > 0 && data.grammar.length > 0
   const back = `/level/${level}`
 
-  const start = async () => {
+  const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
-    // Kanji readings of this and the easier levels give the writing questions per-kanji homophones.
-    const kanji = await loadKanjiUpTo(level).catch(() => data.kanji)
+    // The test draws on the whole level: its words' and grammar points' options.
+    await loadOptions([...data.vocab, ...data.grammar])
     setDone(null)
-    setRun({ seed, questions: buildCheckpoint({ ...data, kanji }, mulberry32(seed)) })
+    setRun({ seed, questions: buildCheckpoint(data, mulberry32(seed)) })
     window.scrollTo(0, 0)
-  }
+  })
 
   if (!available) {
     return (
@@ -237,9 +238,10 @@ function CheckpointBody({ data }: { data: LevelData }) {
             )}
           </p>
         )}
-        <Button className="mt-4 w-full" onClick={start} data-testid="checkpoint-start">
+        <Button className="mt-4 w-full" onClick={start} disabled={busy} data-testid="checkpoint-start">
           {t('checkpoint.start')}
         </Button>
+        {error}
       </Card>
     </>
   )

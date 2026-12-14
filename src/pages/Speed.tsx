@@ -1,13 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import type { Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { positionIn } from '../lib/practiceGen.ts'
+import { speedItems } from '../lib/optionScope.ts'
 import { reportableSpeed } from '../lib/reports.ts'
 import { ReportButton } from '../components/report.tsx'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
-import { SPEED_SECONDS, speedKanji, speedKey, speedPool, speedVocab, type SpeedItem } from '../lib/speedRound.ts'
+import { SPEED_SECONDS, speedKanji, speedKey, speedVocab, type SpeedItem } from '../lib/speedRound.ts'
 import { gradeFromAnswer } from '../lib/srs.ts'
 import { useProgress } from '../store/progress.ts'
 import { allowNextLeave, useLeaveGuard } from '../components/leaveGuard.ts'
@@ -39,7 +40,11 @@ export function SpeedPage() {
   const level = parseLevelParam(params.level)
   const kind = params.kind
   const lesson = Number(params.lesson)
-  const state = useLoad(level ? `speed-${level}` : undefined, () => loadLevel(level!))
+  const state = useLoad(level ? `speed-${level}-${kind}-${lesson}` : undefined, async () => {
+    const data = await loadLevel(level!)
+    await loadOptions(kind === 'kanji' ? speedItems(data.kanji, 'kanji', lesson, data.path) : speedItems(data.vocab, 'vocab', lesson, data.path))
+    return data
+  })
   if (!level || (kind !== 'vocab' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return <Loaded state={state}>{(data) => <SpeedRun key={`${level}-${kind}-${lesson}`} data={data} kind={kind} lesson={lesson} />}</Loaded>
 }
@@ -68,9 +73,8 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
 
   const items: SpeedItem[] = useMemo(() => {
     // The lesson's items, topped up with the lessons taught just before it.
-    const order = (l: number) => positionIn(data.path, `${kind}:${l}`)
     const rng = mulberry32(seed)
-    return kind === 'vocab' ? speedVocab(speedPool(data.vocab, lesson, order), rng) : speedKanji(speedPool(data.kanji, lesson, order), rng)
+    return kind === 'vocab' ? speedVocab(speedItems(data.vocab, 'vocab', lesson, data.path), rng) : speedKanji(speedItems(data.kanji, 'kanji', lesson, data.path), rng)
   }, [data, kind, lesson, seed])
   const item = items[index] as SpeedItem | undefined
   const wrong = missed.length

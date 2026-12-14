@@ -1,7 +1,9 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { loadIndexed, loadKanjiParts, loadKanjiStrokes, useIndexed, useLoad, type AllData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import { scopeOfIds, type DataScope } from '../lib/dataScope.ts'
+import { mistakeOptionItems } from '../lib/optionScope.ts'
 import type { StrokeFile } from '../data/schema.ts'
 import type { KanjiParts } from '../lib/kanjiPractice.ts'
 import { useT, type Key } from '../i18n/index.ts'
@@ -20,7 +22,7 @@ import { CrossIcon } from '../components/icons.tsx'
 import { GrammarRow, VocabCard } from '../components/items.tsx'
 import { Session } from '../components/Session.tsx'
 import { KanjiRow, QuizRow } from '../components/study.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Name } from '../components/Loc.tsx'
 import { Button, Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, lookupOf } from './common.tsx'
 import { topicTitle } from './Topic.tsx'
@@ -59,7 +61,7 @@ export function ItemRow({ id, all }: { id: string; all: AllData }): ReactNode {
         to={`/topic/${q.topic}?level=${q.level}#${ref.section.id}`}
         title={
           <>
-            <Loc text={topicTitle(q.topic).title} /> · {q.level}
+            <Name text={topicTitle(q.topic).title} /> · {q.level}
           </>
         }
       />
@@ -136,7 +138,12 @@ function MistakesList({ all }: { all: AllData }) {
 
 export function MistakesPracticePage() {
   const t = useT()
-  const state = useIndexed(mistakesScope)
+  const state = useLoad('mistakes-practice', async () => {
+    const ids = Object.keys(useProgress.getState().mistakes)
+    const all = await loadIndexed(scopeOfIds(ids))
+    await loadOptions(mistakeOptionItems(ids, all))
+    return all
+  })
   // Parts and strokes of the missed kanji, so they can come back as building or tracing questions (without
   // them, offline before they were saved, only the other kanji questions come).
   const hands = useLoad('mistakes-hands', () => loadHands().catch(() => ({})))

@@ -18,7 +18,7 @@ import {
 import { drillPrompt } from '../lib/conjDrill.ts'
 import type { Conjugable } from '../lib/wordClass.ts'
 import { Arrow, ConjTable, FormName, Furi, GroupName, LevelChip } from '../components/conj.tsx'
-import { LangText, Loc } from '../components/Loc.tsx'
+import { LangText, Loc, Name } from '../components/Loc.tsx'
 import { Card, Chip, PageHeader, Segmented, btn } from '../components/ui.tsx'
 import { SectionTitle } from './common.tsx'
 
@@ -238,7 +238,7 @@ export function ConjugationPage() {
             <Card key={g.group}>
               <div className="flex flex-wrap items-center gap-2">
                 <h3 className="font-semibold">
-                  <Loc text={g.name} />
+                  <Name text={g.name} />
                 </h3>
                 <Chip>
                   <span lang="ja">{g.ja}</span>
@@ -407,7 +407,7 @@ export function ConjugationPage() {
               <Card key={type}>
                 <div className="flex flex-wrap items-center gap-2">
                   <h3 className="font-semibold">
-                    <Loc text={info.name} />
+                    <Name text={info.name} />
                   </h3>
                   <Chip>
                     <span lang="ja">{info.ja}</span>

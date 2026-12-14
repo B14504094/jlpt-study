@@ -371,7 +371,7 @@ test('a one-level list loads only that level; all levels loads the rest, keeping
   await start(page, SETUPS[0])
   const data: string[] = []
   page.on('request', (r) => {
-    const m = r.url().match(/\/(n[1-5])-[^/]*\.js$/)
+    const m = r.url().match(/\/assets\/(n[1-5])\/[^/]*\.js$/)
     if (m) data.push(m[1])
   })
   await page.goto('./#/list/vocab?level=N5')

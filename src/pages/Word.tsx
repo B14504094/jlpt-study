@@ -9,7 +9,7 @@ import { conjugableOf, type Conjugable } from '../lib/wordClass.ts'
 import { ConjTable } from '../components/conj.tsx'
 import { VocabCard } from '../components/items.tsx'
 import { Ja } from '../components/Ja.tsx'
-import { Loc } from '../components/Loc.tsx'
+import { Loc, Name } from '../components/Loc.tsx'
 import { Card, PageHeader, btn } from '../components/ui.tsx'
 import { Loaded, NotFound, SectionTitle } from './common.tsx'
 
@@ -49,7 +49,7 @@ function Forms({ word }: { word: Conjugable }) {
   return (
     <Card className="mt-2.5">
       <h3 className="font-semibold" data-testid="word-group">
-        <Loc text={name} />
+        <Name text={name} />
       </h3>
       {word.group === 1 && looksIchidan(word.reading) && (
         <p className="mt-1 text-sm font-semibold text-amber-700 dark:text-amber-300">{t('conj.word.lookalike')}</p>

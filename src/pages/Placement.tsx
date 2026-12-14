@@ -1,8 +1,9 @@
 import { useNavigate } from 'react-router'
 import { availableLevels, useAllData, type AllData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import { LEVELS, type Level } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
-import { PLACEMENT_PER_LEVEL, buildPlacement, scorePlacement, type PlacementResult } from '../lib/checkpoint.ts'
+import { PLACEMENT_PER_LEVEL, buildPlacement, placementPool, scorePlacement, type PlacementResult } from '../lib/checkpoint.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useResumable } from '../lib/resume.ts'
 import type { ChoiceQuestion } from '../lib/types.ts'
@@ -10,7 +11,7 @@ import { useProgress } from '../store/progress.ts'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, PageHeader, ProgressBar } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
-import { Loaded } from './common.tsx'
+import { Loaded, useStart } from './common.tsx'
 
 export function PlacementPage() {
   const t = useT()
@@ -30,12 +31,16 @@ function PlacementBody({ all }: { all: AllData }) {
   const [run, setRun] = useResumable<{ seed: number; questions: ChoiceQuestion[] } | null>('run', null)
   const [done, setDone] = useResumable<{ answers: Answers; result: PlacementResult } | null>('done', null)
 
-  const start = () => {
+  const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
+    const rng = mulberry32(seed)
+    // A few words of each level, so that only their lessons' options load and not those of every lesson.
+    const levels = placementPool(all.levels, rng)
+    await loadOptions(levels.flatMap((l) => l.vocab))
     setDone(null)
-    setRun({ seed, questions: buildPlacement(all.levels, mulberry32(seed)) })
+    setRun({ seed, questions: buildPlacement(levels, rng) })
     window.scrollTo(0, 0)
-  }
+  })
 
   if (availableLevels.length === 0) {
     return (
@@ -83,7 +88,7 @@ function PlacementBody({ all }: { all: AllData }) {
             >
               {t('placement.result.apply', { level: from })}
             </Button>
-            <Button variant="secondary" onClick={start}>
+            <Button variant="secondary" onClick={start} disabled={busy}>
               {t('checkpoint.result.retake')}
             </Button>
           </div>
@@ -116,9 +121,10 @@ function PlacementBody({ all }: { all: AllData }) {
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
         {t('placement.count', { n: availableLevels.length * PLACEMENT_PER_LEVEL })}
       </p>
-      <Button className="mt-4 w-full" onClick={start} data-testid="placement-start">
+      <Button className="mt-4 w-full" onClick={start} disabled={busy} data-testid="placement-start">
         {t('placement.start')}
       </Button>
+      {error}
     </Card>
   )
 

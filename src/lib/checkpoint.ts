@@ -443,6 +443,20 @@ export function scoreCheckpoint(
 
 export const PLACEMENT_PER_LEVEL = 10
 
+/** Words of each level a placement test is made from: enough of both kinds that every seed gives a full test. */
+const PLACEMENT_POOL = 16
+
+/**
+ * The levels with only a random handful of their words, so that the page loads the judged options of those words'
+ * lessons and not of all 420 lessons.
+ */
+export function placementPool<T extends LevelContent>(levels: readonly T[], rng: Rng): T[] {
+  return levels.map((l) => ({
+    ...l,
+    vocab: [...new Set([...sample(kanjiCandidates(l.vocab), PLACEMENT_POOL, rng), ...sample(l.vocab, PLACEMENT_POOL, rng)])],
+  }))
+}
+
 /** A short mixed quiz per level, easiest level first. */
 export function buildPlacement(levels: readonly LevelContent[], rng: Rng, perLevel = PLACEMENT_PER_LEVEL): ChoiceQuestion[] {
   const out: ChoiceQuestion[] = []

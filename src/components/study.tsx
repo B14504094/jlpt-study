@@ -6,7 +6,7 @@ import { stripFurigana } from '../lib/furigana.ts'
 import { kanjiMeaning } from '../lib/kanjiDrill.ts'
 import { AheadNotes } from './Ahead.tsx'
 import { Ja } from './Ja.tsx'
-import { Loc } from './Loc.tsx'
+import { Loc, Name } from './Loc.tsx'
 import { ChevronRight } from './icons.tsx'
 import { SpeakButton } from './ui.tsx'
 
@@ -277,14 +277,14 @@ function TableBlock({ block, level, label }: { block: Extract<TopicBlock, { type
       <table className={`w-full border-collapse text-left text-sm ${block.head.length >= 4 ? 'min-w-[34rem]' : block.head.length === 3 ? 'min-w-[26rem]' : ''}`}>
         {block.caption && (
           <caption className="mb-1 text-left text-sm font-semibold text-slate-600 dark:text-slate-300">
-            <Loc text={block.caption} />
+            <Name text={block.caption} />
           </caption>
         )}
         <thead>
           <tr>
             {block.head.map((h, i) => (
               <th key={i} className={`${cellClass} bg-slate-100 font-semibold dark:bg-slate-800`}>
-                <Loc text={h} />
+                <Name text={h} />
               </th>
             ))}
           </tr>

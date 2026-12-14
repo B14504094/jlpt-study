@@ -88,6 +88,20 @@ export function Loc({ text, className = '', inline = false, block = false }: Loc
   )
 }
 
+/**
+ * A name: the title of a page, lesson, stage or topic, a menu entry, a table heading. Always in the learner's language
+ * alone, like the rest of the interface: "show both languages" is for meanings and explanations (`Loc`).
+ */
+export function Name({ text, className, block = false }: { text: Localized; className?: string; block?: boolean }) {
+  const lang = useLang()
+  const Tag = block ? 'div' : 'span'
+  return (
+    <Tag className={className}>
+      <LangText lang={lang}>{lang === 'en' ? text.en : text.zhHant}</LangText>
+    </Tag>
+  )
+}
+
 /** Old and new forms of the same Chinese character, so 接續詞 and 接続詞 count as the same word. */
 const SAME_CHAR: Record<string, string> = { 續: '続', 來: '来', 聲: '声', 譯: '訳' }
 const normalTerm = (s: string) => s.replace(/[續來聲譯]/g, (c) => SAME_CHAR[c])
@@ -98,11 +112,10 @@ const normalTerm = (s: string) => s.replace(/[續來聲譯]/g, (c) => SAME_CHAR[
  */
 export function Term({ title, ja, className = '', sep = ' ' }: { title: Localized; ja: string; className?: string; sep?: string }) {
   const lang = useLang()
-  const both = useSettings((s) => s.showBoth)
-  const same = lang === 'zh-Hant' && !both && normalTerm(stripFurigana(ja)) === normalTerm(title.zhHant)
+  const same = lang === 'zh-Hant' && normalTerm(stripFurigana(ja)) === normalTerm(title.zhHant)
   return (
     <>
-      <Loc text={title} />
+      <Name text={title} />
       {!same && (
         <>
           {sep}

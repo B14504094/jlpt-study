@@ -3,10 +3,13 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
-import { lessonData } from './scripts/vite-lesson-data.ts'
+import { dataChunkName, lessonData } from './scripts/vite-lesson-data.ts'
+import { offlineList, PRECACHE } from './scripts/vite-offline.ts'
 
 // GitHub Pages serves the site from https://<user>.github.io/jlpt-study/
 export const BASE = '/jlpt-study/'
+/** The cache of the level files (the same name as in src/lib/offline.ts, which needs a browser). */
+const LEVEL_CACHE = 'jlpt-levels'
 
 // The build's commit and time, shown in Settings and About (src/lib/version.ts). On GitHub Actions the
 // checkout is clean and GITHUB_SHA is the deployed commit; a local build with uncommitted changes gets a "+".
@@ -32,6 +35,7 @@ export default defineConfig({
     tailwindcss(),
     // vocabulary, grammar and kanji as one chunk per lesson (fast content pages on a phone)
     lessonData(import.meta.dirname),
+    offlineList(),
     VitePWA({
       // 'prompt': an update is applied only when the learner presses the Update button (src/lib/pwa.ts),
       // never by itself in the middle of a test.
@@ -56,8 +60,16 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // App shell and lesson data are precached (the site uses system fonts, so there are none to cache).
-        globPatterns: ['**/*.{js,css,html,svg,png}'],
+        // Saved on the first visit: the app shell and N5 (the site uses system fonts, so there are none to cache). The
+        // other levels are saved when they are first opened, or all together from Settings (src/lib/offline.ts).
+        globPatterns: PRECACHE,
+        runtimeCaching: [
+          {
+            urlPattern: /\/assets\/n[1-4]\/[^/]+\.js$/,
+            handler: 'CacheFirst',
+            options: { cacheName: LEVEL_CACHE, cacheableResponse: { statuses: [200] }, matchOptions: { ignoreVary: true } },
+          },
+        ],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
@@ -67,5 +79,9 @@ export default defineConfig({
   build: {
     target: 'es2022',
     chunkSizeWarningLimit: 1500,
+    rolldownOptions: {
+      // A level's data goes in its own folder (assets/n4/vocab-3-….js): the offline copy is made level by level.
+      output: { chunkFileNames: (c) => `assets/${dataChunkName(c.facadeModuleId) ?? '[name]'}-[hash].js` },
+    },
   },
 })

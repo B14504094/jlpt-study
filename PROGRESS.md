@@ -134,7 +134,7 @@ Decisions (made without asking):
 - **Flash cards and the timed matching game are left out:** they are self-graded or timed, so scores could not be compared.
 - **Without a Japanese voice** a "hear a word" question shows the word in kana; listening items show their transcript, as elsewhere.
 - **My mistakes and Due for review in a link:** the link carries the item ids behind them, so a friend gets the same questions. In a preset they stay live (the lists at the time it is run).
-- **Offline:** all data and code are in the precache, so the builder and any quiz work offline once the app was installed or visited; the e2e test finishes a quiz with the network off. The draft selection is kept on reload but not when leaving the page (use a preset to keep one).
+- **Offline:** the app and N5 are in the precache and an opened level is saved whole (see "Smaller first visit"), so the builder and quizzes on those levels work offline; the e2e test finishes a quiz with the network off. The draft selection is kept on reload but not when leaving the page (use a preset to keep one).
 - **Tests:** `tests/custom-quiz.test.ts` (sampling, spread, no repeats, cap, types, grouped order, taught before use, share-link round trip, a friend's identical questions, bad links, scoring), `e2e/custom-quiz.spec.ts` (build from Learn and a level page, keyboard and Skip, retry, Test mode with timer and Mistakes, share to a fresh device in Chinese, presets, offline, 375 px, desktop, dark mode, quick clicks).
 
 ## Clearing the N4–N1 word baseline (BUGS.md T-09)
@@ -299,6 +299,18 @@ Tests: tests/search-index.test.ts covers the real generated files: their fields,
 
 ## One right answer: every question judged
 
-Wrong options are no longer drawn at random. Each question has a stored set of wrong options (`src/data/checked/`) and a mark that two judges passed it (`content/judged/`); the generators use nothing else, and `npm run validate` fails when a question or its options change without being judged again. Counts and the method are in BUGS.md, J-01.
+Wrong options are no longer drawn at random. Each question has a stored set of wrong options (`src/data/checked/`) and a mark that two judges passed it (`content/judged.json`: question id and content hash); the generators use nothing else, and `npm run validate` fails when a question or its options change without being judged again. Counts and the method are in BUGS.md, J-01.
 
-To change or add a question: edit the content, run `npx tsx scripts/judge/rows.ts <set>` to write the batches, have two judges read them (`scripts/judge/PROMPT.md`), then `npx tsx scripts/judge/apply.ts <every set, in the order given in .judge/STATE.md>`. `.judge/` keeps all verdicts, so a later round can build on them.
+To change or add a question: edit the content, run `npx tsx scripts/judge/rows.ts <set>` to write the batches, have two judges read them (`scripts/judge/PROMPT.md`), then `npx tsx scripts/judge/apply.ts <set>`. A question gets its mark only if the judges of that set read it as it is now, so applying one set never marks another edited question. Applying every set again takes about 6 minutes.
+
+The batches and verdicts of the first audit are not on main. They are on the branch `no-debatable` in `.judge/`, with the order of the sets in `.judge/STATE.md`; `.judge/` is ignored here. To build on them: `git restore --source=origin/no-debatable -- .judge`.
+
+## Smaller first visit; collapsible columns; names in one language
+
+**Options apart.** A lesson's judged options are in a separate file (`assets/<level>/vocab-options-3-….js`). `loadOptions` (src/data/options.ts) loads the files of the items a page is going to ask about, which `src/lib/optionScope.ts` works out. `tests/option-scope.test.ts` runs every builder with only those options and with all of them: the questions must be the same. The page-size limits in e2e/batch4-load-storage.spec.ts are back to what they were before the options came. Pages that are opened now and then (quiz builder, mock exam, kana, conjugation, guide, placement, Settings, About) load their code when opened (`page` in src/App.tsx), which took 90 KB off every other page.
+
+**Offline.** The service worker saves the app, the topic pages, N5 and every level's outline on the first visit: 190 files, 1.9 MB gzipped (it was 996 files, 9.9 MB). Opening a page of another level saves that level in the background, unless the browser asks to save data. Settings has "Download all levels for offline use" with the size. The files go into the cache `jlpt-levels` (src/lib/offline.ts, scripts/vite-offline.ts); after an update the changed files of the saved levels are fetched and the old ones removed. Without a connection, Search searches the saved levels and says which are missing. `node scripts/first-visit.mjs` measures the first visit on the live site.
+
+**Columns.** The left sidebar and the right rail have a button at the top that collapses them to a strip; `[` does it for the sidebar. Kept per browser in `jlpt.layout.v1` (src/store/layout.ts), not in the exported file. Below 1024 px nothing changed. Home has no right rail: its stats row already shows the streak and the reviews due.
+
+**One language.** "Show both languages" also doubled titles and menu entries: the sidebar, page headings, lesson and topic names, table headings. These now use `Name` (src/components/Loc.tsx), always in one language; `Loc` is for meanings and explanations. `e2e/side-columns.spec.ts` checks 21 pages with the setting off and on.

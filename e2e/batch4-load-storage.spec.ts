@@ -101,7 +101,7 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
   const empty = await measure()
   expect(empty.js, empty.list).toBeLessThan(1_250_000)
 
-  // One N5 word missed and due: the N5 level only (about 1.5 MB with its judged options), not N4 to N1 (N4 alone is 1.9 MB).
+  // One N5 word missed and due: the N5 level only (about 1 MB), not N4 to N1.
   await page.evaluate(progress({ mistakes: { 'n5-v-0001': { n: 1, at: 1 } }, cards: { 'n5-v-0001': { ef: 2.5, iv: 1, reps: 1, due: 0, lapses: 0 } } }))
   const measure2 = scriptSizes(page)
   await page.reload()
@@ -111,7 +111,7 @@ test('Mistakes and Review load only the levels of their items', { tag: '@live' }
   await expect(page.getByTestId('review-count')).toBeVisible()
   await page.waitForLoadState('networkidle')
   const one = await measure2()
-  expect(one.js, one.list).toBeLessThan(2_800_000)
+  expect(one.js, one.list).toBeLessThan(2_400_000)
 })
 
 test('the quiz builder loads a lesson’s level, not the easier levels or their kanji words', async ({ page }) => {
@@ -120,9 +120,8 @@ test('the quiz builder loads a lesson’s level, not the easier levels or their 
   await expect(page.getByTestId('quiz-scope')).toBeVisible()
   await page.waitForLoadState('networkidle')
   for (const [level, key, cap] of [
-    // A whole level of words carries its judged options: 6.1 MB of N1 script, 2.2 MB as sent (it was 4.0 MB).
-    ['N1', 'vocab:N1:1', 6_500_000],
-    ['N3', 'conj:N3:te', 4_300_000],
+    ['N1', 'vocab:N1:1', 4_300_000],
+    ['N3', 'conj:N3:te', 3_000_000],
   ] as const) {
     const measure = scriptSizes(page)
     await page.getByRole('radio', { name: level, exact: true }).click()

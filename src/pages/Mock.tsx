@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
-import { loadGuide, loadKanjiUpTo, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadGuide, loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { loadOptions } from '../data/options.ts'
 import { ITEM_TYPES, type Guide, type Level } from '../data/schema.ts'
 import { useLang, useT, type Key } from '../i18n/index.ts'
 import { buildMock, scoreMock, testSectionOf, type GuideLevel, type MockScore, type MockSection } from '../lib/mock.ts'
@@ -17,7 +18,7 @@ import { LangText } from '../components/Loc.tsx'
 import { Test, type Answers } from '../components/Test.tsx'
 import { Button, Card, Chip, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { AnswerReview } from './Checkpoint.tsx'
-import { Loaded, NotFound, SectionTitle } from './common.tsx'
+import { Loaded, NotFound, SectionTitle, useStart } from './common.tsx'
 
 export function MockPage() {
   const level = parseLevelParam(useParams().level)
@@ -63,13 +64,13 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
   // The whole run is one exam: ask before leaving it in a section or between sections.
   useLeaveGuard(run !== null && run.at < run.sections.length, t('checkpoint.quitConfirm'))
 
-  const start = async () => {
+  const { start, busy, error } = useStart(async () => {
     const seed = randomSeed()
-    const kanji = await loadKanjiUpTo(level).catch(() => data.kanji)
-    const sections = buildMock({ ...data, kanji }, info, mulberry32(seed)).filter((s) => s.parts.length > 0)
+    await loadOptions([...data.vocab, ...data.grammar])
+    const sections = buildMock(data, info, mulberry32(seed)).filter((s) => s.parts.length > 0)
     setRun({ seed, sections, at: 0, answers: new Map(), pause: false })
     window.scrollTo(0, 0)
-  }
+  })
 
   if (data.vocab.length === 0) {
     return (
@@ -160,9 +161,10 @@ function MockBody({ data, guide }: { data: LevelData; guide: Guide }) {
           </p>
         )}
         {best && <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t('mock.best', { n: best.score ?? 0 })}</p>}
-        <Button className="mt-4 w-full" onClick={start} data-testid="mock-start">
+        <Button className="mt-4 w-full" onClick={start} disabled={busy} data-testid="mock-start">
           {t('mock.start')}
         </Button>
+        {error}
         <Link to={`/guide/${level}`} className={btn('ghost', 'mt-2 w-full')}>
           {t('guide.title', { level })}
         </Link>
