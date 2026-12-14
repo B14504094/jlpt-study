@@ -1,7 +1,7 @@
 /**
  * Every question the app can ask, as text: the written ones from the content, and the generated ones with the
- * option sets in src/data/checked. content/judged/<level>.json keeps a fingerprint of each question two judges
- * passed, so `npm run validate` can tell when a question, its answer or an option was changed after judging.
+ * option sets in src/data/checked. content/judged.json lists every question two judges passed, with a hash of its
+ * content, so `npm run validate` can tell when a question, its answer or an option was changed after judging.
  */
 import { existsSync, readFileSync } from 'node:fs'
 import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
@@ -23,28 +23,21 @@ export interface Stored {
   exact?: boolean
 }
 
-/** A question's fingerprint and one per option: `"<question> <option> <option>"`. */
+/** The questions that passed: question id → hash of its content. A question that is not listed did not pass. */
 export type Ledger = Record<string, string>
 
-const h = (s: string) => seedOf(s).toString(36)
-export const fingerprint = (x: Pick<Stored, 'q' | 'a' | 'w'>) => [h(`${x.q}\n${x.a}`), ...x.w.map(h).sort()].join(' ')
+/** The hash of a question as judged: its text, its answer and its options, in any order. */
+export const contentHash = (x: Pick<Stored, 'q' | 'a' | 'w'>) => seedOf(JSON.stringify([x.q, x.a, [...new Set(x.w)].sort()])).toString(36)
 
 /** What is wrong with a question's place in the ledger, if anything. */
 export function ledgerProblem(x: Stored, ledger: Ledger): string | undefined {
-  const line = ledger[x.key]
-  if (line === undefined) return 'was never passed by two judges'
-  const [q, ...opts] = line.split(' ')
-  if (q !== h(`${x.q}\n${x.a}`)) return 'was changed after it was judged'
-  const passed = new Set(opts)
-  const extra = x.w.filter((o) => !passed.has(h(o)))
-  if (extra.length) return `has ${x.exact ? 'an accepted answer' : 'an option'} the judges did not pass: ${extra.join(' / ')}`
-  if (x.exact && passed.size !== new Set(x.w.map(h)).size) return 'lost an answer the judges accept'
-  return undefined
+  const hash = ledger[x.key]
+  if (hash === undefined) return 'was never passed by two judges'
+  return hash === contentHash(x) ? undefined : 'was changed after it was judged'
 }
 
 export const CHECKED = (l: Level) => `src/data/checked/${l.toLowerCase()}.json`
-export const LEDGER = (l: Level) => `content/judged/${l.toLowerCase()}.json`
-export const FORMS = 'content/judged/forms.json'
+export const LEDGER = 'content/judged.json'
 export const readJson = <T,>(file: string, none: T): T => (existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as T) : none)
 
 const word = (id: string): VocabItem => {
@@ -149,29 +142,37 @@ const fewest = (key: string) => (key.startsWith('odd') ? 3 : key.startsWith('top
  * The rule of the question bank: every question the app can ask was passed by two judges as it is now, with no
  * option they did not pass. Conjugation and verb-group questions are made by rule, and judged by rule.
  */
-export function judgedProblems(): string[] {
+export function judgedProblems(ledger: Ledger = readLedger()): string[] {
   const out: string[] = []
   const checked = readChecked()
-  const ledgers = readLedgers()
   const all = [...storedAuthored(checked), ...storedDerived(checked), ...LEVELS.flatMap((l) => storedItems(l, checked.get(l)!))]
   for (const x of all) {
-    const p = ledgerProblem(x, ledgers.get(x.level)!)
+    const p = ledgerProblem(x, ledger)
     if (p) out.push(`judged: ${x.key} ${p} (${x.q.slice(0, 40)}): judge it again (scripts/judge)`)
     else if (!x.exact && !/^(order|spot|rewrite|mp)/.test(x.key) && x.w.length < fewest(x.key)) out.push(`judged: ${x.key} has too few wrong options`)
   }
   const keys = new Set(all.map((x) => x.key))
-  for (const [l, led] of ledgers) for (const k of Object.keys(led)) if (!keys.has(k)) out.push(`judged: content/judged/${l.toLowerCase()}.json lists ${k}, which is not a question (run scripts/judge/apply.ts)`)
-  return [...out, ...formProblems()]
+  for (const k of Object.keys(ledger)) if (!isForm(k) && !keys.has(k)) out.push(`judged: ${LEDGER} lists ${k}, which is not a question (run scripts/judge/apply.ts)`)
+  return [...out, ...formProblems(ledger)]
 }
+
+/** Conjugations and verb groups: made by rule, for any word. */
+export const isForm = (key: string) => /^(conj|group):/.test(key)
+/** A word in a verb group, as the ledger lists it. */
+export const groupEntry = (group: string, w: string): [string, string] => [`group:${group}:${w}`, contentHash({ q: w, a: group, w: [] })]
 
 /** A judged conjugation in the ledger: its class and form, and the word that stood for them. */
 export const formKey = (r: Row) => `${r.key.split(':').slice(0, -1).join(':')}=${r.line.split(' → ')[0]}`
 
 /** Conjugation and group questions the rules make that were not passed, or not with these options. */
-export function formProblems(ledger: Ledger = readJson<Ledger>(FORMS, {})): string[] {
+export function formProblems(ledger: Ledger = readLedger()): string[] {
   const out: string[] = []
   for (const r of forms()) {
-    if (r.type === 'group') for (const w of r.w) if (ledger[`group:${r.key.split(':')[1]}:${w}`] === undefined) out.push(`judged: group:${r.key.split(':')[1]}:${w} was never passed by two judges`)
+    if (r.type === 'group')
+      for (const w of r.w) {
+        const [key, hash] = groupEntry(r.key.split(':')[1], w)
+        if (ledger[key] !== hash) out.push(`judged: ${key} was never passed by two judges`)
+      }
     if (r.type !== 'conj') continue
     const p = ledgerProblem({ key: formKey(r), level: 'N5', q: r.q, a: r.a, w: r.w }, ledger)
     if (p) out.push(`judged: ${formKey(r)} ${p}`)
@@ -180,4 +181,4 @@ export function formProblems(ledger: Ledger = readJson<Ledger>(FORMS, {})): stri
 }
 
 export const readChecked = () => new Map(LEVELS.map((l) => [l, readJson<CheckedFile>(CHECKED(l), { vocab: {}, grammar: {}, kanji: {} })]))
-export const readLedgers = () => new Map(LEVELS.map((l) => [l, readJson<Ledger>(LEDGER(l), {})]))
+export const readLedger = () => readJson<Ledger>(LEDGER, {})

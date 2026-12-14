@@ -610,10 +610,10 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
   - Two judges read each question separately, without seeing each other's verdict. An option stays only if neither flagged it. Control questions with a known fault were mixed in.
   - Word-in-a-sentence blanks, the weakest kind, got a third, stricter reading: every one of their 21,749 options has been read at least three times.
   - Conjugation questions are judged per verb class and form, not word by word, because the generator builds them from the same rule.
-- **What is stored:** `src/data/checked/<level>.json` holds the wrong options of each question, and `content/judged/<level>.json` holds its "two judges passed" mark: a fingerprint of the question and its options.
+- **What is stored:** `src/data/checked/<level>.json` holds the wrong options of each question, and `content/judged.json` lists every question that passed: its id and a hash of its text, answer and options.
 - **Guards:**
   - The generators only use the stored options. A question without a mark is not asked.
-  - `npm run validate` fails when a mark is missing, or when a question or its options changed after judging.
+  - `npm run validate` fails when a mark is missing, or when a question, its answer or any option changed, was added or was removed after judging.
   - The fuzzer fails on any option outside the checked set (`tests/judged.ts`, `tests/judged.test.ts`, `tests/fuzz-questions.test.ts`).
   - これ/それ/あれ, people words and other interchangeable words are never options for the same blank.
 - **Counts per level:**
@@ -641,4 +641,5 @@ Tests: `tests/taught.test.ts`. Each case failed with the scanner as it was befor
   - conjugation offered forms nobody says (食べらせる, なさります, 問って) and drilled nouns such as 原因;
   - kanji writing questions could have wrong spellings that never touched the drilled kanji.
 - **Report this question:** every question has a "回報此題 / Report this question" button. It saves the question, its options, the chosen answer and an optional note; Settings has "Export reports" (JSON). Tests: `tests/reports.test.ts`, `e2e/report-question.spec.ts`.
-- **Cost:** a word lesson now carries its options, so the N1 word data grew from about 1.0 MB to 1.6 MB gzipped. Each lesson still loads only its own part.
+- **Cost:** the options are files of their own, one per lesson, and load only when that lesson is practised or tested. Lists, lesson pages and Search load none (`src/lib/optionScope.ts`, `tests/option-scope.test.ts`, `e2e/offline.spec.ts`).
+- **The judges' notes** (every batch, every verdict, the working log `STATE.md`) are on the branch `no-debatable`, in `.judge/`.

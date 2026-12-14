@@ -12,7 +12,7 @@ import { LEVELS, type Level, type VocabItem } from '../../src/data/schema.ts'
 import { stripFurigana } from '../../src/lib/furigana.ts'
 import { rngOf } from './candidates.ts'
 import { allRows, authored, controlRows, derived } from './sets.ts'
-import { ledgerProblem, readChecked, readLedgers, storedAuthored, storedDerived } from './stored.ts'
+import { ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived } from './stored.ts'
 import type { Row } from './sets.ts'
 
 const OUT = '.judge'
@@ -65,10 +65,10 @@ export function writeBatches(set: string, rows: readonly Row[], max = MAX) {
 
 /** Written questions (and ones made from them) that the ledger does not cover as they are now. */
 function changed(): Row[] {
-  const [checked, ledgers] = [readChecked(), readLedgers()]
+  const [checked, ledger] = [readChecked(), readLedger()]
   const rows = [...authored(), ...(process.argv.includes('derived') ? derived() : [])]
-  const bad = new Set(storedAuthored(checked, rows.filter((r) => !DERIVED.includes(r.type))).filter((x) => ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
-  const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledgers.get(x.level)!)).map((x) => x.key))
+  const bad = new Set(storedAuthored(checked, rows.filter((r) => !DERIVED.includes(r.type))).filter((x) => ledgerProblem(x, ledger)).map((x) => x.key))
+  const ok = new Set(storedDerived(checked).filter((x) => !ledgerProblem(x, ledger)).map((x) => x.key))
   return rows.filter((r) => (DERIVED.includes(r.type) ? !ok.has(r.key) : bad.has(r.key)))
 }
 const DERIVED = ['cz', 'typed', 'spot', 'rewrite']

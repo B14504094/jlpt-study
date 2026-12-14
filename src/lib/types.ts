@@ -91,7 +91,7 @@ interface QBase {
   qid: string
   /**
    * The question's lasting id in the judged list (`fill:n5-g-001:2`): two judges passed it with these options
-   * (content/judged). Used in reports.
+   * (content/judged.json). Used in reports.
    */
   key?: string
   /**

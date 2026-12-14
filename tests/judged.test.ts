@@ -21,7 +21,8 @@ import { buildTopicSession, quizQuestion, quizRefs } from '../src/lib/topicDrill
 import type { McQuestion, Question } from '../src/lib/types.ts'
 import { DEFAULT_DRILL } from '../src/store/drill.ts'
 import { dataFile, levelFiles, txt } from './helpers.ts'
-import { judgedProblem } from './judged.ts'
+import { judgedProblem, storedByKey } from './judged.ts'
+import { contentHash, judgedProblems, ledgerProblem, readLedger } from '../scripts/judge/stored.ts'
 
 vi.setConfig({ testTimeout: 120_000 })
 
@@ -115,6 +116,50 @@ describe('every builder asks only what two judges passed', () => {
     const m = vocabMeaningQuestion(d.vocab[0], 'ja2m', mulberry32(1))!
     const other = vocabMeaningQuestion(d.vocab[40], 'ja2m', mulberry32(1))!
     expect(judgedProblem({ ...m, options: m.options.map((o, i) => (i === m.answer ? o : other.options[i])) })).toMatch(/did not pass/)
+  })
+})
+
+describe('the validator notices a question changed without judging it again (content/judged.json)', () => {
+  const ledger = readLedger()
+
+  it('lists only ids and hashes, and every question holds as it is now', () => {
+    expect(Object.keys(ledger).length).toBeGreaterThan(40_000)
+    expect(Object.values(ledger).filter((h) => !/^[0-9a-z]{1,7}$/.test(h))).toEqual([])
+    expect(judgedProblems(ledger)).toEqual([])
+  })
+
+  it('fails for a changed question, answer or option, whatever the kind', () => {
+    const byKind = new Map([...storedByKey().values()].map((x) => [x.key.split(':')[0], x]))
+    expect(byKind.size).toBeGreaterThan(20)
+    for (const [kind, x] of byKind) {
+      expect(ledgerProblem(x, ledger), kind).toBeUndefined()
+      const changed = /changed after it was judged/
+      expect(ledgerProblem({ ...x, q: `${x.q}。` }, ledger), kind).toMatch(changed)
+      expect(ledgerProblem({ ...x, a: `${x.a}た` }, ledger), kind).toMatch(changed)
+      expect(ledgerProblem({ ...x, w: [...x.w, '新しい'] }, ledger), kind).toMatch(changed)
+      if (x.w.length) {
+        expect(ledgerProblem({ ...x, w: x.w.slice(1) }, ledger), kind).toMatch(changed)
+        expect(ledgerProblem({ ...x, w: [`${x.w[0]}た`, ...x.w.slice(1)] }, ledger), kind).toMatch(changed)
+      }
+      // The order of the options is no change: they are shuffled anyway.
+      expect(ledgerProblem({ ...x, w: [...x.w].reverse() }, ledger), kind).toBeUndefined()
+      expect(ledgerProblem({ ...x, key: `${x.key}x` }, ledger), kind).toMatch(/never passed/)
+    }
+  })
+
+  it('does not confuse an answer with an option, or two options with one', () => {
+    expect(contentHash({ q: 'a', a: 'b', w: ['c'] })).not.toBe(contentHash({ q: 'a', a: 'c', w: ['b'] }))
+    expect(contentHash({ q: 'a', a: 'b', w: ['c', 'd'] })).not.toBe(contentHash({ q: 'a', a: 'b', w: ['c\nd'] }))
+  })
+
+  it('fails as a whole when one entry is missing, outdated or left over', () => {
+    const pick = (re: RegExp) => Object.keys(ledger).find((k) => re.test(k))!
+    for (const key of [pick(/^fill:/), pick(/^conj:/), pick(/^group:/)]) {
+      const { [key]: hash, ...rest } = ledger
+      expect(judgedProblems(rest).join(), key).toContain(key)
+      expect(judgedProblems({ ...rest, [key]: `${hash}0` }).join(), key).toContain(key)
+    }
+    expect(judgedProblems({ ...ledger, 'fill:n5-g-999:0': 'abc' })).toEqual([expect.stringContaining('not a question')])
   })
 })
 

@@ -17,3 +17,6 @@ scripts/review/out/
 dist-perf/
 dist-a11y/
 dist-head/
+
+# judges' notes for the one-right-answer audit: kept on the branch no-debatable (content/judged.json is what main needs)
+/.judge/

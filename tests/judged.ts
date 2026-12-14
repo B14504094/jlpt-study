@@ -1,28 +1,26 @@
 /**
  * The rule behind every question with options: it is one that two judges passed, and it shows nothing they did not
- * pass. `judgedProblem` checks a question as the learner gets it against content/judged and src/data/checked.
+ * pass. `judgedProblem` checks a question as the learner gets it against content/judged.json and src/data/checked.
  */
-import { readFileSync } from 'node:fs'
 import { LEVELS, type Level } from '../src/data/schema.ts'
 import { stripFurigana } from '../src/lib/furigana.ts'
 import { meaningText } from '../src/lib/meaning.ts'
 import type { Question, Txt } from '../src/lib/types.ts'
-import { fingerprint, ledgerProblem, readChecked, readLedgers, storedAuthored, storedItems, type Stored } from '../scripts/judge/stored.ts'
+import { isForm, ledgerProblem, readChecked, readLedger, storedAuthored, storedDerived, storedItems, type Stored } from '../scripts/judge/stored.ts'
 import { levelFiles } from './helpers.ts'
 
 const P = stripFurigana
 export const shown = (o: Txt | string): string => (typeof o === 'string' ? P(o) : o.t === 'ja' ? P(o.furi) : `${o.text.en}／${o.text.zhHant}`)
 
-const ledgers = readLedgers()
-const ledger = Object.assign({}, ...ledgers.values()) as Record<string, string>
-export const formKeys: ReadonlySet<string> = new Set(Object.keys(JSON.parse(readFileSync('content/judged/forms.json', 'utf8')) as Record<string, string>).map((k) => k.split('=')[0]))
+const ledger = readLedger()
+export const formKeys: ReadonlySet<string> = new Set(Object.keys(ledger).filter(isForm).map((k) => k.split('=')[0]))
 
 let all: Map<string, Stored> | undefined
 /** Every question with stored options, by key. */
 export function storedByKey(): Map<string, Stored> {
   if (!all) {
     const checked = readChecked()
-    all = new Map([...storedAuthored(checked), ...LEVELS.flatMap((l) => storedItems(l, checked.get(l)!))].map((x) => [x.key, x]))
+    all = new Map([...storedAuthored(checked), ...storedDerived(checked), ...LEVELS.flatMap((l) => storedItems(l, checked.get(l)!))].map((x) => [x.key, x]))
   }
   return all
 }
@@ -53,9 +51,11 @@ export function judgedProblem(q: Question): string | undefined {
   if (type === 'conj' || type === 'group') return formKeys.has(key) ? undefined : `${key} was not passed`
   // Made from a written sentence: the question itself is what was judged.
   const direct = (text: string, a: string) => {
-    const line = ledger[key]
-    if (!line) return `${key} was never passed`
-    return line.split(' ')[0] === fingerprint({ q: text, a, w: [] }) ? undefined : `${key} is not the question that was judged`
+    const s = storedByKey().get(key)
+    if (!s) return `${key} was never passed`
+    const bad = ledgerProblem(s, ledger)
+    if (bad) return `${key} ${bad}`
+    return s.q === text && s.a === a ? undefined : `${key} is not the question that was judged`
   }
   if (type === 'spot' && q.kind === 'spot') return direct(q.parts.map(P).join('|'), `${q.answer}|${P(q.fix)}`)
   if (type === 'typed' && q.kind === 'type') return direct(`${shown(q.sentence!)} ${P(q.base!)}`, q.reading)

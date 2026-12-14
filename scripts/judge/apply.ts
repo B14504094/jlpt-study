@@ -3,17 +3,17 @@
  *
  *   npx tsx scripts/judge/apply.ts <set> …
  *
- * Writes the surviving option sets to src/data/checked/<level>.json, the fingerprints of what was passed to
- * content/judged/<level>.json, and what failed (with the judges' reasons) to .judge/fails.json. Sets judged later
- * (`redo`) go on top of what is there.
+ * Writes the surviving option sets to src/data/checked/<level>.json, the id and content hash of every question that
+ * passed to content/judged.json, and what failed (with the judges' reasons) to .judge/fails.json. Sets judged later
+ * (`redo`) go on top of what is there. The judges' notes in .judge are not on main: see PROGRESS.md.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { LEVELS, type Level, type Tag } from '../../src/data/schema.ts'
 import { MIN_WRONG, type CheckedFile, type StoredGrammar, type StoredKanji, type StoredVocab } from '../../src/lib/checked.ts'
 import { batchProblem, lettersOf, load, readVerdicts, type Index, type Verdict } from './verdicts.ts'
 import { ctxFor, neverInContext, sayable, taughtWords } from './candidates.ts'
-import { authored, byId, controlRows, derived, files, type Row } from './sets.ts'
-import { CHECKED, FORMS, LEDGER, fingerprint, formKey, ledgerProblem, readChecked, readJson, readLedgers, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
+import { authored, byId, controlRows, derived, files, forms, type Row } from './sets.ts'
+import { CHECKED, LEDGER, contentHash, formKey, groupEntry, isForm, ledgerProblem, readChecked, readJson, readLedger, storedAuthored, storedDerived, storedItems, type Ledger, type Stored } from './stored.ts'
 
 /** How many of the passed options are kept: enough to vary, not more to download. */
 const KEEP = { m: 3, cx: 4, sy: 3, kr: 4, kw: 4, km: 4, ko: 4, kf: 4, pattern: 4, in: 3, out: 2 }
@@ -28,14 +28,15 @@ export interface Fail {
 }
 
 const checked = readChecked()
-const ledgers = readLedgers()
+const ledger = readLedger()
 const fails: Fail[] = []
 const readings: string[] = []
 /**
  * Conjugation and verb-group rows, which are rules in code: the words that passed, and per judged conjugation
- * (`conj:<class>:<form>=<word>`) its fingerprint with the options that passed.
+ * (`conj:<class>:<form>=<word>`) the question with the options that passed.
  */
-const formLedger: Ledger = {}
+const groupPassed: Ledger = {}
+const conjPassed = new Map<string, Pick<Stored, 'q' | 'a' | 'w'>>()
 /** Written questions and the ones made from them that passed, by key. */
 const passed = new Map<string, Row>()
 
@@ -168,14 +169,16 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
     case 'group': {
       // Word by word: the judges name the words that are not in the group.
       const out = [...A.flags, ...B.flags]
-      for (const w of r.w) if (!ans && !out.includes(w)) formLedger[`group:${id}:${w}`] = ''
+      for (const w of r.w) if (!ans && !out.includes(w)) {
+        const [key, hash] = groupEntry(id, w)
+        groupPassed[key] = hash
+      }
       if (out.some((f) => !r.w.includes(f))) console.log(`${r.key}: unknown word in ${out.join(',')}`)
       if (!bothOk) fail()
       return
     }
     case 'conj': {
-      // A flagged option may not be made any more; `npm run validate` compares with what the rules make now.
-      if (!ans) formLedger[formKey(r)] = fingerprint({ q: r.q, a: r.a, w: r.w.filter((_, i) => !flagged.has(String(i + 1))) })
+      if (!ans) conjPassed.set(formKey(r), { q: r.q, a: r.a, w: r.w.filter((_, i) => !flagged.has(String(i + 1))) })
       if (!bothOk) fail()
       return
     }
@@ -237,6 +240,16 @@ function applyRow(r: Row, A: Verdict, B: Verdict) {
   }
 }
 
+/** The rows read in these sets, by the question they decide on (`rowKey`). */
+const readNow = new Map<string, Row[]>()
+/** One row gives both kanji-word questions of a word, and the homophone pairs of a word are numbered in the rows. */
+const rowKey = (key: string) => {
+  const [type, id] = key.split(':')
+  return type === 'kr' || type === 'kw' ? `kanjiword:${id}` : type === 'mp' ? `mp:${id}` : key
+}
+/** Whether a row showed the judges this question as it is now. */
+const sameText = (r: Row, x: Stored) => (r.type === 'odd' ? r.q === x.q && r.line.includes(x.a) : r.type === 'match' ? r.line === x.q : r.q === x.q && r.a === x.a)
+
 const sets = process.argv.slice(2)
 for (const set of sets) {
   const index = load<Index>(set, 'index.json')
@@ -251,7 +264,10 @@ for (const set of sets) {
       continue
     }
     b.keys.forEach((k, i) => {
-      if (!k.startsWith('control:')) applyRow(rows.get(k)!, A!.get(i + 1)!, B!.get(i + 1)!)
+      if (k.startsWith('control:')) return
+      const r = rows.get(k)!
+      applyRow(r, A!.get(i + 1)!, B!.get(i + 1)!)
+      readNow.set(rowKey(k), [...(readNow.get(rowKey(k)) ?? []), r])
     })
   }
 }
@@ -263,9 +279,8 @@ for (const f of checked.values())
 
 /** The ledger line of a stored question: kept when it still holds, else written from what was passed now. */
 const now = (x: Stored, ok: boolean) => {
-  const led = ledgers.get(x.level)!
-  if (ok) led[x.key] = fingerprint(x)
-  else if (led[x.key] !== undefined && ledgerProblem(x, led)) delete led[x.key]
+  if (ok) ledger[x.key] = contentHash(x)
+  else if (ledger[x.key] !== undefined && ledgerProblem(x, ledger)) delete ledger[x.key]
 }
 const written = authored()
 const live = new Set<string>()
@@ -278,25 +293,32 @@ for (const x of [...storedAuthored(checked, written), ...storedDerived(checked)]
 for (const l of LEVELS)
   for (const x of storedItems(l, checked.get(l)!)) {
     live.add(x.key)
-    const led = ledgers.get(l)!
-    if (led[x.key] === undefined || ledgerProblem(x, led)) led[x.key] = fingerprint(x)
+    // Passed only as the judges of these sets read it: a word or kanji edited since then has to be judged again.
+    now(x, (readNow.get(rowKey(x.key)) ?? []).some((r) => sameText(r, x)))
   }
-for (const led of ledgers.values()) for (const k of Object.keys(led)) if (!live.has(k)) delete led[k]
+for (const k of Object.keys(ledger)) if (!isForm(k) && !live.has(k)) delete ledger[k]
+if (conjPassed.size) {
+  for (const k of Object.keys(ledger)) if (isForm(k)) delete ledger[k]
+  // As the rules make them now: every option has to be one that passed.
+  for (const r of forms()) {
+    if (r.type === 'group') for (const [key, hash] of r.w.map((w) => groupEntry(r.key.split(':')[1], w))) if (groupPassed[key]) ledger[key] = hash
+    const p = r.type === 'conj' ? conjPassed.get(formKey(r)) : undefined
+    if (p && p.q === r.q && p.a === r.a && r.w.every((w) => p.w.includes(w))) ledger[formKey(r)] = contentHash(r)
+  }
+}
 
 const sorted = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)))
 const lines = <T,>(o: Record<string, T>) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`
 mkdirSync('src/data/checked', { recursive: true })
-mkdirSync('content/judged', { recursive: true })
 for (const l of LEVELS) {
   const f: CheckedFile = checked.get(l)!
   writeFileSync(CHECKED(l), `{"vocab":${lines(f.vocab)},\n"grammar":${lines(f.grammar)},\n"kanji":${lines(f.kanji)}}\n`)
-  writeFileSync(LEDGER(l), `${lines(ledgers.get(l)!)}\n`)
 }
-if (Object.keys(formLedger).length) writeFileSync(FORMS, `${lines(formLedger)}\n`)
+writeFileSync(LEDGER, `${lines(ledger)}\n`)
 mkdirSync('.judge', { recursive: true })
 writeFileSync('.judge/fails.json', JSON.stringify(fails, null, 1))
 if (readings.length) writeFileSync('.judge/readings.txt', `${[...new Set(readings)].join('\n')}\n`)
 const tally: Record<string, number> = {}
 for (const f of fails) tally[`${f.level} ${f.type}`] = (tally[`${f.level} ${f.type}`] ?? 0) + 1
 console.log('failed:', fails.length, tally)
-console.log('ledger:', [...ledgers].map(([l, x]) => `${l} ${Object.keys(x).length}`).join('  '))
+console.log('passed:', Object.keys(ledger).length)
