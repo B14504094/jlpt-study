@@ -307,14 +307,6 @@
       }
     },
     {
-      "ja": "{先生|せんせい}",
-      "meaning": { "en": "teacher; also used to address doctors", "zhHant": "老師；也用來稱呼醫生" },
-      "note": {
-        "en": "In Chinese these characters mean 'Mr.' or 'husband'. Think of someone 'born before' you who teaches you; 'Mr.' in Japanese is 〜さん after the name.",
-        "zhHant": "中文的『先生』是對男士的稱呼或指丈夫。可以想成比你先出生、教導你的人；稱呼男士要在名字後加「さん」。"
-      }
-    },
-    {
       "ja": "{新聞|しんぶん}",
       "meaning": { "en": "newspaper", "zhHant": "報紙" },
       "note": {
@@ -323,35 +315,11 @@
       }
     },
     {
-      "ja": "{切手|きって}",
-      "meaning": { "en": "postage stamp", "zhHant": "郵票" },
-      "note": {
-        "en": "To a Chinese reader the characters look like 'cut your hand'. Picture tearing one stamp off a sheet by hand.",
-        "zhHant": "中文看起來像『切到手』。可以想像用手從整張郵票上撕下一枚來記。"
-      }
-    },
-    {
       "ja": "{階段|かいだん}",
       "meaning": { "en": "stairs, staircase", "zhHant": "樓梯" },
       "note": {
         "en": "In Chinese these characters mean 'stage, phase'. Picture each step of the stairs as one stage.",
         "zhHant": "中文的『階段』是時期、步驟。可以想像樓梯的每一階都是一個階段。"
-      }
-    },
-    {
-      "ja": "{机|つくえ}",
-      "meaning": { "en": "desk", "zhHant": "書桌、桌子" },
-      "note": {
-        "en": "To a Taiwanese reader this looks like the Simplified form of 'machine', but in Japanese it is a desk. Japanese writes 'machine' with the full character, as in {飛行機|ひこうき}.",
-        "zhHant": "台灣讀者容易把它看成簡體字的『機』，但日文「{机|つくえ}」是書桌。日文的『機』仍寫完整的字，例如「{飛行機|ひこうき}」。"
-      }
-    },
-    {
-      "ja": "{上手|じょうず}",
-      "meaning": { "en": "good at, skilful", "zhHant": "擅長、拿手" },
-      "note": {
-        "en": "In Chinese these characters mean 'to pick something up, to get started'; in Japanese you are already good at it. Think of a hand that is above the others.",
-        "zhHant": "中文的『上手』是開始會做、入門；日文是已經很拿手。可以記成：手藝在別人之上。"
       }
     },
     {
@@ -387,22 +355,6 @@
       }
     },
     {
-      "ja": "{質問|しつもん}",
-      "meaning": { "en": "question", "zhHant": "問題、提問" },
-      "note": {
-        "en": "In Chinese these characters mean 'to question sharply, to challenge'. In Japanese it is an ordinary question, as in class: {質問|しつもん}があります.",
-        "zhHant": "中文的『質問』是質疑、責問，語氣很重；日文只是一般的提問，例如「{質問|しつもん}があります」。"
-      }
-    },
-    {
-      "ja": "{野菜|やさい}",
-      "meaning": { "en": "vegetables", "zhHant": "蔬菜" },
-      "note": {
-        "en": "In Chinese these characters mean 'wild greens'. In Japanese it means any vegetable, including the ones from the supermarket.",
-        "zhHant": "中文的『野菜』是野生的菜；日文指一般蔬菜，超市賣的也是。"
-      }
-    },
-    {
       "ja": "{走|はし}る",
       "meaning": { "en": "to run", "zhHant": "跑" },
       "note": {
@@ -419,43 +371,11 @@
       }
     },
     {
-      "ja": "{兄弟|きょうだい}",
-      "meaning": { "en": "brothers and sisters, siblings", "zhHant": "兄弟姊妹" },
-      "note": {
-        "en": "In Chinese these characters mean brothers only. In Japanese they mean siblings, so sisters count too when someone asks {兄弟|きょうだい}はいますか.",
-        "zhHant": "中文的『兄弟』只指男性；日文「{兄弟|きょうだい}」是兄弟姊妹的總稱，被問「{兄弟|きょうだい}はいますか」時姊妹也算。"
-      }
-    },
-    {
-      "ja": "{写真|しゃしん}",
-      "meaning": { "en": "photograph", "zhHant": "照片、相片" },
-      "note": {
-        "en": "In Taiwan these characters suggest a celebrity's glamour photo shoot, but in Japanese {写真|しゃしん} is any ordinary photo.",
-        "zhHant": "在台灣『寫真』常讓人想到藝人的寫真集；日文「{写真|しゃしん}」就是一般的照片。"
-      }
-    },
-    {
-      "ja": "{茶碗|ちゃわん}",
-      "meaning": { "en": "rice bowl", "zhHant": "飯碗" },
-      "note": {
-        "en": "In Chinese these characters mean a bowl for tea. In Japan it is mainly the bowl you eat rice from every day.",
-        "zhHant": "中文的『茶碗』是喝茶的碗；日文「{茶碗|ちゃわん}」主要指每天吃飯用的飯碗。"
-      }
-    },
-    {
       "ja": "{背|せい}",
       "meaning": { "en": "height (of a person)", "zhHant": "身高、個子" },
       "note": {
         "en": "In Chinese the character means 'the back'. Read せい, it means how tall someone is: {背|せい}が{高|たか}い = tall.",
         "zhHant": "中文的『背』是背部；日文讀「せい」時指身高，「{背|せい}が{高|たか}い」就是個子高。"
-      }
-    },
-    {
-      "ja": "{靴|くつ}",
-      "meaning": { "en": "shoes", "zhHant": "鞋子" },
-      "note": {
-        "en": "In Chinese the character means 'boots'. In Japanese it covers every kind of shoe.",
-        "zhHant": "中文的『靴』是靴子；日文「{靴|くつ}」泛指所有的鞋子。"
       }
     },
     {

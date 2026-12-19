@@ -5404,7 +5404,7 @@
     },
     {
       "char": "机",
-      "tags": ["formDiffers", "meaningDiffers"],
+      "tags": ["formDiffers"],
       "on": [],
       "kun": [
         "つくえ"
@@ -7924,50 +7924,6 @@
   ],
   "falseFriends": [
     {
-      "ja": "{油断|ゆだん}",
-      "meaning": {
-        "en": "carelessness, letting one's guard down",
-        "zhHant": "大意、疏忽"
-      },
-      "note": {
-        "en": "In Chinese these characters suggest an oil supply being cut off. In Japanese {油断|ゆだん} means relaxing your attention when you should not: {油断|ゆだん}するとけがをしますよ (if you get careless, you'll hurt yourself).",
-        "zhHant": "中文看到這兩個字會想到『斷油』；日文「{油断|ゆだん}」是大意、掉以輕心：「{油断|ゆだん}するとけがをしますよ」（一不留神就會受傷喔）。"
-      }
-    },
-    {
-      "ja": "{下線|かせん}",
-      "meaning": {
-        "en": "underline",
-        "zhHant": "底線（文字下方的線）"
-      },
-      "note": {
-        "en": "In Taiwan these characters usually mean logging off, for example from an online game. In Japanese {下線|かせん} is a line drawn under words: {大事|だいじ}なところに{下線|かせん}を{引|ひ}く (to underline the important parts).",
-        "zhHant": "在台灣『下線』通常是離線，如玩線上遊戲時說『我先下線了』；日文「{下線|かせん}」是畫在文字下方的線：「{大事|だいじ}なところに{下線|かせん}を{引|ひ}く」（在重要的地方畫底線）。"
-      }
-    },
-    {
-      "ja": "{線路|せんろ}",
-      "meaning": {
-        "en": "railway track",
-        "zhHant": "鐵軌、軌道"
-      },
-      "note": {
-        "en": "In Chinese these characters mean electrical wiring or a circuit. In Japanese {線路|せんろ} is the track a train runs on: {線路|せんろ}に{入|はい}らないでください (do not go onto the tracks).",
-        "zhHant": "中文的『線路』是電線、電路；日文「{線路|せんろ}」是火車行駛的鐵軌：「{線路|せんろ}に{入|はい}らないでください」（請勿進入軌道）。"
-      }
-    },
-    {
-      "ja": "{算数|さんすう}",
-      "meaning": {
-        "en": "arithmetic (school subject)",
-        "zhHant": "算術（小學的數學課）"
-      },
-      "note": {
-        "en": "In Chinese these characters mean 'to count' or 'to keep one's word'. In Japanese {算数|さんすう} is the maths taught at elementary school; from junior high school on, the subject is called {数学|すうがく}.",
-        "zhHant": "中文的『算數』是計數，或『說話算數』的『算數』；日文「{算数|さんすう}」是小學的數學課，上了國中以後叫「{数学|すうがく}」。"
-      }
-    },
-    {
       "ja": "{巡査|じゅんさ}",
       "meaning": {
         "en": "police officer (on the beat)",
@@ -7976,39 +7932,6 @@
       "note": {
         "en": "In Chinese these characters mean 'to go around inspecting'. In Japanese {巡査|じゅんさ} is a person: a police officer of the lowest rank, the kind you see on patrol or at a {交番|こうばん} (police box).",
         "zhHant": "中文的『巡查』是到處巡視檢查；日文「{巡査|じゅんさ}」是一個人：最基層的警員，就是在街上巡邏或在「{交番|こうばん}」（派出所）值班的警察。"
-      }
-    },
-    {
-      "ja": "{低下|ていか}",
-      "meaning": {
-        "en": "fall, decline",
-        "zhHant": "下降、降低"
-      },
-      "note": {
-        "en": "In Chinese these characters describe something low or lowly, such as a low social position. In Japanese {低下|ていか} is a change, a drop: {体力|たいりょく}が{低下|ていか}する (one's stamina declines), {気温|きおん}の{低下|ていか} (a drop in temperature).",
-        "zhHant": "中文的『低下』是形容地位、水準低；日文「{低下|ていか}」是指下降的變化：「{体力|たいりょく}が{低下|ていか}する」（體力下降）、「{気温|きおん}の{低下|ていか}」（氣溫下降）。"
-      }
-    },
-    {
-      "ja": "{欧米|おうべい}",
-      "meaning": {
-        "en": "Europe and America, the West",
-        "zhHant": "歐美、西方國家"
-      },
-      "note": {
-        "en": "In Chinese the second character means rice. In Japanese it is short for America ({米国|べいこく}), so {欧米|おうべい} means Europe and America: {欧米|おうべい}の{文化|ぶんか} (Western culture).",
-        "zhHant": "中文的『米』是稻米；日文的「{米|べい}」是美國（「{米国|べいこく}」）的簡稱，所以「{欧米|おうべい}」是歐美：「{欧米|おうべい}の{文化|ぶんか}」（歐美文化）。"
-      }
-    },
-    {
-      "ja": "{接続|せつぞく}",
-      "meaning": {
-        "en": "connection, link",
-        "zhHant": "連接、連線"
-      },
-      "note": {
-        "en": "In Chinese these characters mean 'to continue, to carry on'. In Japanese {接続|せつぞく} means joining two things: インターネットに{接続|せつぞく}する (to connect to the internet), {電車|でんしゃ}の{接続|せつぞく} (connections between trains).",
-        "zhHant": "中文的『接續』是繼續、接著做下去；日文「{接続|せつぞく}」是把兩樣東西連接起來：「インターネットに{接続|せつぞく}する」（連上網路）、「{電車|でんしゃ}の{接続|せつぞく}」（電車的轉乘銜接）。"
       }
     },
     {
@@ -8034,28 +7957,6 @@
       }
     },
     {
-      "ja": "お{気|き}の{毒|どく}に",
-      "meaning": {
-        "en": "I'm so sorry to hear that",
-        "zhHant": "真是遺憾、令人同情"
-      },
-      "note": {
-        "en": "To a Chinese reader the characters look like 'poisonous air'. {気|き}の{毒|どく} means pitiful or unfortunate, and お{気|き}の{毒|どく}に is what you say to show sympathy, for example when you hear that someone is ill.",
-        "zhHant": "在中文讀者眼中像是『有毒的氣』；「{気|き}の{毒|どく}」是可憐、令人同情，「お{気|き}の{毒|どく}に」是表示同情的話，例如聽到對方生病時說。"
-      }
-    },
-    {
-      "ja": "{浴衣|ゆかた}",
-      "meaning": {
-        "en": "yukata, a light cotton kimono for summer",
-        "zhHant": "夏天穿的輕便棉質和服"
-      },
-      "note": {
-        "en": "In Chinese these characters mean a bathrobe. A {浴衣|ゆかた} is a light cotton kimono worn at summer festivals and fireworks shows; Japanese inns also lend them to guests.",
-        "zhHant": "中文的『浴衣』是浴袍；日文「{浴衣|ゆかた}」是夏天參加祭典、看煙火時穿的輕便棉質和服，日式旅館也會借給住客穿。"
-      }
-    },
-    {
       "ja": "{灯台|とうだい}",
       "meaning": {
         "en": "lighthouse",
@@ -8064,39 +7965,6 @@
       "note": {
         "en": "In Chinese these characters mean a stand for an oil lamp. In Japanese a {灯台|とうだい} is a lighthouse on the coast.",
         "zhHant": "中文的『燈台』是放油燈的燈架；日文「{灯台|とうだい}」是海邊的燈塔。"
-      }
-    },
-    {
-      "ja": "{為替|かわせ}",
-      "meaning": {
-        "en": "exchange (of money); money order",
-        "zhHant": "匯兌、匯票"
-      },
-      "note": {
-        "en": "To a Chinese reader both characters mean 'for, on behalf of'. {為替|かわせ} is the exchange of money, especially between currencies: {為替|かわせ}レート (exchange rate). The reading かわせ belongs to the whole word and cannot be split between the two characters.",
-        "zhHant": "在中文裡兩個字都有『為、替』的意思；日文「{為替|かわせ}」是匯兌，特別指外幣兌換：「{為替|かわせ}レート」（匯率）。「かわせ」是整個詞的讀音，無法拆給個別的字。"
-      }
-    },
-    {
-      "ja": "{床|とこ}の{間|ま}",
-      "meaning": {
-        "en": "tokonoma, the decorative alcove in a tatami room",
-        "zhHant": "和室裡裝飾用的凹間"
-      },
-      "note": {
-        "en": "Read as Chinese, it suggests 'the space by the bed'. The {床|とこ}の{間|ま} is a raised alcove in a tatami room where a hanging scroll and flowers are displayed.",
-        "zhHant": "照中文字面像是『床邊的空間』；日文「{床|とこ}の{間|ま}」是和室裡地板墊高的凹間，用來掛畫軸、擺插花。"
-      }
-    },
-    {
-      "ja": "{包丁|ほうちょう}",
-      "meaning": {
-        "en": "kitchen knife",
-        "zhHant": "菜刀"
-      },
-      "note": {
-        "en": "To a Chinese reader the characters suggest 'wrap' and 'diced'. The word comes from the old Chinese story of Cook Ding, who was famous for carving an ox; in Chinese his name refers to the cook, but in Japanese it came to mean the knife itself.",
-        "zhHant": "中文讀者看到可能聯想到『包』和『肉丁』；這個詞源自『庖丁解牛』的典故：『庖丁』原指名叫丁的廚師，到了日文卻變成指菜刀。"
       }
     }
   ]

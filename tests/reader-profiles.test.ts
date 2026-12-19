@@ -57,17 +57,17 @@ describe('the kanji tags', () => {
   })
 
   it('say another meaning only for the kanji itself, not for a word of it that misleads', () => {
-    // 一番, 手紙, 勉強, 大丈夫, 先生: the words are false friends, their kanji are as in Chinese.
+    // 一番, 手紙, 勉強, 大丈夫: the words are false friends, their kanji are as in Chinese.
     for (const c of '一百手紙勉強大先生気円') expect(k(c).tags, c).not.toContain('meaningDiffers')
     const word = (w: string) => LEVELS.flatMap((l) => levelFiles(l).vocab).find((v) => v.word === w)!
-    for (const w of ['一番', '手紙', '勉強', '大丈夫', '先生', '走る', '私']) expect(word(w).zh, w).toBe('false')
+    for (const w of ['一番', '手紙', '勉強', '大丈夫', '走る', '私']) expect(word(w).zh, w).toBe('false')
   })
 
   it('agree with the badge of the word the kanji is written in', () => {
     const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
     const badges = (w: string) => words.filter((v) => v.word === w).map((v) => v.zh === 'false')
-    const both = { 私: ['私'], 町: ['町'], 走: ['走る'], 娘: ['娘'], 湯: ['湯'], 済: ['済む', '済ませる', '済ます'], 太: ['太い', '太る'], 戻: ['戻る', '戻す'], 叶: ['叶う', '叶える'], 据: ['据える'] }
-    const neither = { 扱: ['扱う', '扱い'], 堀: ['堀'] }
+    const both = { 私: ['私'], 町: ['町'], 走: ['走る'], 娘: ['娘'], 湯: ['湯'], 済: ['済む', '済ませる', '済ます'], 太: ['太い', '太る'], 嵐: ['嵐'], 戻: ['戻る', '戻す'], 叶: ['叶う', '叶える'], 据: ['据える'] }
+    const neither = { 扱: ['扱う', '扱い'], 堀: ['堀'], 机: ['机'] }
     for (const [tagged, pairs] of [[true, both], [false, neither]] as const)
       for (const [c, ws] of Object.entries(pairs)) {
         expect(k(c).tags.includes('meaningDiffers'), c).toBe(tagged)
@@ -85,6 +85,18 @@ describe('the kanji tags', () => {
     // The same thing in Chinese, or one of the two judges said so.
     for (const w of ['目', '駅', '赤い', '甘い', '辛い', '着る', '〜枚', '皿', '滝', '坂', '顔', '書く', '腕']) expect(badge(w), w).toEqual([false])
     expect(Object.keys(read('content/vocab/false-friends.json') as object)).toHaveLength(101)
+  })
+
+  it('explain only words that both judges found to mislead', () => {
+    const explained = LEVELS.map((l) => KanjiFileSchema.parse(read(`src/data/kanji/${l.toLowerCase()}.json`)).falseFriends.map((f) => f.ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1')))
+    expect(explained.map((x) => x.length)).toEqual([14, 12, 7, 4, 12])
+    const all = explained.flat()
+    for (const w of ['手紙', '新聞', '勉強', '約束', '迷惑', '皮肉', '愚痴']) expect(all, w).toContain(w)
+    const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    for (const w of ['野菜', '机', '先生', '兄弟', '道具', '事情', '油断', '欧米', '几帳面']) {
+      expect(all, w).not.toContain(w)
+      expect(words.filter((v) => v.word === w).map((v) => v.zh === 'false'), w).toEqual([false])
+    }
   })
 
   it('judge a longer word as a whole, not by one kanji in it', () => {
