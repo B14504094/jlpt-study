@@ -3,7 +3,10 @@
  * picked by weight (the kinds the learner makes mistakes in come up more, kinds switched off in Settings
  * never), then the session is ordered so no kind comes more than twice in a row.
  */
-import type { GrammarPoint, Kanji, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
+import type { Reader } from './readerPath.ts'
+import type { FoldedKanji } from './foldedKanji.ts'
+import { kanjiTypedReadingQuestion } from './kanjiDrill.ts'
+import type { GrammarPoint, Kanji, Level, ListeningItem, StrokeFile, VocabItem } from '../data/schema.ts'
 import { contextQuestion, kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
 import { conjQuestionForId, drillable, qid } from './conjDrill.ts'
 import {
@@ -188,7 +191,37 @@ export interface PracticeOptions {
   prefs?: TypePrefs
   /** The lesson's step: what may be used. Without it only the lesson's own words and exercises are. */
   ctx?: StepCtx
+  /** A reader of Chinese: words that mean what they mean in Chinese get reading questions, not meaning ones. */
+  reader?: Reader
+  /** The kanji a reader of Chinese meets in this lesson (lib/foldedKanji.ts): some get a question on their readings. */
+  folded?: readonly FoldedKanji[]
 }
+
+/** Reading questions on the lesson's kanji in one session. */
+export const FOLDED_MAX = 4
+
+/**
+ * Typed readings of the lesson's kanji, the ones not known yet first. A kanji of the lesson's own level is learned
+ * by its answer. One of another level counts for its word instead: a card of it would make every review load that
+ * whole level.
+ */
+export function foldedQuestions(folded: readonly FoldedKanji[], level: Level, known: ReadonlySet<string>, rng: Rng): Question[] {
+  const own = (k: FoldedKanji) => k.id.startsWith(`${level.toLowerCase()}-`)
+  const rank = (k: FoldedKanji) => (known.has(own(k) ? k.id : k.word!) ? 2 : own(k) ? 0 : 1)
+  return shuffle(folded, rng)
+    .sort((a, b) => rank(a) - rank(b))
+    .slice(0, FOLDED_MAX)
+    .flatMap((k) => {
+      const q = kanjiTypedReadingQuestion(k)
+      return q ? [own(k) || !k.word ? q : { ...q, itemIds: [k.word] }] : []
+    })
+}
+
+/** The meaning is no news to a reader of Chinese: the word means what its kanji mean in Chinese (学生). */
+export const meaningObvious = (v: Pick<VocabItem, 'zh'>, reader: Reader | undefined) => reader === 'chinese' && v.zh === 'same'
+/** Word question kinds that ask the meaning. */
+const MEANING_KINDS: readonly VocabKind[] = ['meaning', 'flash']
+const READER_KINDS = VOCAB_KINDS.filter((k) => !MEANING_KINDS.includes(k))
 
 /** A vocabulary lesson's practice: every kind of word question, mixed, then a matching round. */
 export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
@@ -205,7 +238,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
     wantMatch ? size - 1 : size,
     (i) => {
       const item = order[i % order.length]
-      return { kinds: VOCAB_KINDS, make: (k) => vocabQuestionOf(k as VocabKind, item, rng) }
+      return { kinds: meaningObvious(item, opts.reader) ? READER_KINDS : VOCAB_KINDS, make: (k) => vocabQuestionOf(k as VocabKind, item, rng) }
     },
     opts.prefs,
     used,
@@ -216,8 +249,10 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
   if (typeAllowed('meaning', opts.prefs))
     for (let i = 0; qs.length < (wantMatch ? size - 1 : size); i++) {
       const item = order[i % order.length]
-      qs.push(vocabMeaningQuestion(item, 'ja2m', rng) ?? flashQuestion(item.id))
+      const reading = meaningObvious(item, opts.reader) && canTypeReading(item) ? vocabTypeQuestion(item) : undefined
+      qs.push(reading ?? vocabMeaningQuestion(item, 'ja2m', rng) ?? flashQuestion(item.id))
     }
+  if (opts.folded?.length && typeAllowed('kanjiReading', opts.prefs)) qs.push(...foldedQuestions(opts.folded, lesson[0].level, known, rng))
   return [...mixTypes(qs, rng), ...(end ? [end] : [])]
 }
 

@@ -11,6 +11,7 @@ import type {
   VocabItem,
 } from '../data/schema.ts'
 import { isSplitPart } from '../data/topicSplits.ts'
+import { kanjiLessons, stepKanji, type KanjiTag } from './readerPath.ts'
 import { isLearned, type Card } from './srs.ts'
 
 /**
@@ -23,8 +24,10 @@ export function pathStepKey(step: PathStep): string {
       return `topic:${step.topic}`
     case 'vocab':
     case 'grammar':
-    case 'kanji':
       return `${step.kind}:${step.lesson}`
+    case 'kanji':
+      // A step of several lessons for readers of Chinese (lib/readerPath.ts): `kanji:3-5`.
+      return step.to && step.to !== step.lesson ? `kanji:${step.lesson}-${step.to}` : `kanji:${step.lesson}`
     case 'reading':
     case 'listening':
       return `${step.kind}:${step.format}`
@@ -57,7 +60,7 @@ export interface PathInput {
   // ids and lessons are enough (the level outline)
   vocab: readonly Pick<VocabItem, 'id' | 'lesson'>[]
   grammar: readonly Pick<GrammarPoint, 'id' | 'lesson'>[]
-  kanji: readonly Pick<Kanji, 'id' | 'lesson'>[]
+  kanji: readonly (Pick<Kanji, 'id' | 'lesson'> & { tags?: readonly KanjiTag[] })[]
   reading: { passages: readonly Pick<ReadingFile['passages'][number], 'id' | 'format'>[]; cloze: readonly Pick<ReadingFile['cloze'][number], 'id'>[] } | null
   listening: readonly Pick<ListeningItem, 'id' | 'format'>[]
   cards: Readonly<Record<string, Card>>
@@ -70,6 +73,14 @@ export interface PathInput {
 /** Key of a skipped step in the progress store: `N5:vocab:3`. */
 export function skipKey(level: Level, step: PathStep): string {
   return `${level}:${pathStepKey(step)}`
+}
+
+/**
+ * The skip entries a step sets: a kanji step of several lessons skips each lesson, so that both
+ * profiles' paths (lib/readerPath.ts) see the same skips.
+ */
+export function skipKeys(level: Level, step: PathStep): string[] {
+  return step.kind === 'kanji' ? kanjiLessons(step).map((lesson) => skipKey(level, { kind: 'kanji', lesson })) : [skipKey(level, step)]
 }
 
 export interface StepProgress {
@@ -115,7 +126,7 @@ export function stepProgress(step: PathStep, input: PathInput): StepProgress {
     case 'grammar':
       return learned(input.grammar.filter((g) => g.lesson === step.lesson).map((g) => g.id), cards)
     case 'kanji':
-      return learned(input.kanji.filter((k) => k.lesson === step.lesson).map((k) => k.id), cards)
+      return learned(stepKanji(step, input.kanji).map((k) => k.id), cards)
     case 'kana':
       return flag(doneKey.kana() in done)
     case 'topic':
@@ -144,7 +155,7 @@ export interface StepState extends StepProgress {
 /** A step's progress as the path counts it: a skipped step is complete. */
 export function stepState(step: PathStep, input: PathInput): StepState {
   const p = stepProgress(step, input)
-  const skipped = !p.complete && !!input.skipped && skipKey(input.level, step) in input.skipped
+  const skipped = !p.complete && !!input.skipped && skipKeys(input.level, step).every((k) => k in input.skipped!)
   return { ...p, complete: p.complete || skipped, skipped }
 }
 
@@ -153,13 +164,18 @@ export function skippedSteps(path: PathFile, input: PathInput): PathStep[] {
   return path.stages.flatMap((s) => s.steps).filter((step) => stepState(step, input).skipped)
 }
 
-/** Skip entries of steps the learner has since finished for real: they can be forgotten. */
+/**
+ * Skip entries of steps the learner has since finished for real: they can be forgotten. A kanji lesson's only when
+ * the whole lesson is learned: a step of readers of Chinese leaves out the kanji they know, and the lesson would be
+ * unfinished again for them on the other path.
+ */
 export function finishedSkips(path: PathFile, input: PathInput): string[] {
   if (!input.skipped) return []
   return path.stages
     .flatMap((s) => s.steps)
-    .filter((step) => skipKey(input.level, step) in input.skipped! && stepProgress(step, input).complete)
-    .map((step) => skipKey(input.level, step))
+    .flatMap((step): PathStep[] => (step.kind === 'kanji' ? kanjiLessons(step).map((lesson) => ({ kind: 'kanji', lesson })) : [step]))
+    .filter((step) => stepProgress(step, input).complete)
+    .flatMap((step) => skipKeys(input.level, step).filter((k) => k in input.skipped!))
 }
 
 /** Where a step is studied. */
@@ -171,8 +187,9 @@ export function stepLink(step: PathStep, level: Level): string {
       return `/topic/${step.topic}?level=${level}`
     case 'vocab':
     case 'grammar':
-    case 'kanji':
       return `/level/${level}/${step.kind}/${step.lesson}`
+    case 'kanji':
+      return `/level/${level}/kanji/${step.lesson}${step.to ? `?to=${step.to}` : ''}`
     case 'conjugation':
       // A lesson; or the drill with this level ticked, so that passing it finishes this step (not N5's).
       return step.lesson ? `/level/${level}/conjugation/${step.lesson}` : `/conjugation/drill?level=${level}`

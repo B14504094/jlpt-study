@@ -6,6 +6,7 @@
  * matches its sentence, examples that contain their word/pattern, unique ids),
  * prints a count table per level and exits non-zero on any problem.
  */
+import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
 import { z } from 'zod'
 import { CONTENT, DATA, existsSync, listJson, readJson } from './lib/paths.ts'
@@ -17,6 +18,7 @@ import {
   guideProblems,
   kanaNotesProblems,
   kanjiFileProblems,
+  tagProblems,
   listeningProblems,
   passageProblems,
   pathProblems,
@@ -40,8 +42,7 @@ import {
   vocabWords,
   type AheadContent,
   type FullTokenizer,
-  type LevelData,
-} from './lib/taught.ts'
+  type LevelData, foldedLevels } from './lib/taught.ts'
 import { WORD_BASELINE_FILE, wordAudit, wordProblems, type WordBaseline } from './lib/taughtWords.ts'
 import { judgedProblems } from './judge/stored.ts'
 import { wordClassProblems, type Classified } from '../src/lib/wordClass.ts'
@@ -183,6 +184,8 @@ for (const file of listJson(join(DATA, 'kanji'))) {
   for (const k of r.data.kanji) {
     if (ids.has(k.id)) add(name, k.id, ['duplicate id'])
     ids.add(k.id)
+    // Its group for a reader of Chinese agrees with its Taiwan form and with OpenCC (scripts/lib/checks.ts).
+    add(name, k.id, tagProblems(k))
   }
   kanjiFiles.set(level, r.data)
 }
@@ -291,6 +294,8 @@ for (const file of listJson(join(DATA, 'path'))) {
     continue
   }
   if (r.data.level !== level) problems.push(`${name}: level ${r.data.level} in file for ${level}`)
+  // The kanji lessons merged for readers of Chinese (content/path/reader.json): a run of lessons in order.
+  add(name, '', readWithProblems(r.data, kanjiFiles.get(level)?.kanji ?? []))
   const reading = readingFiles.get(level)
   add(name, '', pathProblems(r.data, {
     vocabLessons: (vocab.get(level) ?? []).reduce((m, v) => Math.max(m, v.lesson), 0),
@@ -302,6 +307,15 @@ for (const file of listJson(join(DATA, 'path'))) {
     kana: level === 'N5',
     namedVocab: Object.keys(levelCounts(level).vocabNames ?? {}).map(Number),
   }))
+}
+
+// Readers of Chinese: every kanji that is the same as in Chinese is in exactly one vocabulary lesson.
+{
+  const inLessons = [...foldedLevels().values()].flatMap((f) => Object.values(f).flat()).map((k) => k.char)
+  const want = [...kanjiFiles.values()].flatMap((f) => f.kanji.filter((k) => !differs(k)).map((k) => k.char))
+  const once = new Set(inLessons)
+  if (once.size !== inLessons.length) problems.push('kanji in vocabulary lessons (src/lib/foldedKanji.ts): a kanji is in two lessons')
+  for (const c of want) if (!once.has(c)) problems.push(`kanji ${c}: the same as in Chinese, but in no vocabulary lesson (src/lib/foldedKanji.ts)`)
 }
 
 // content/vocab/readings.json: other accepted readings, keyed by an existing vocabulary id.
@@ -370,6 +384,18 @@ else if (JSON.stringify(readJson(PARTICLES_FILE)) !== JSON.stringify(computePart
   // Questions and exercises use only words and kanji that earlier steps have taught (scripts/lib/taughtWords.ts).
   const baseline = existsSync(WORD_BASELINE_FILE) ? readJson<WordBaseline>(WORD_BASELINE_FILE) : {}
   problems.push(...wordProblems(wordAudit(taughtLevels, tokenizer as unknown as FullTokenizer), baseline))
+  // The same on the path of readers of Chinese (src/lib/readerPath.ts): its kanji steps come later, merged.
+  {
+    // The same use is at another step number there (the path is shorter): compare without it.
+    const same = (p: string) => p.replace(/ step \d+ /, ' ')
+    const seen = new Set(problems.map(same))
+    const zh = LEVELS.map((l) => loadLevel(l, loadTopics(), 'chinese')).filter((d): d is LevelData => !!d)
+    const more = [
+      ...taughtProblems(audit(zh, new FormDetector(tokenizer as unknown as FullTokenizer, vocabWords())), ahead),
+      ...wordProblems(wordAudit(zh, tokenizer as unknown as FullTokenizer), baseline),
+    ]
+    problems.push(...more.filter((p) => !seen.has(same(p))).map((p) => `(path of readers of Chinese) ${p}`))
+  }
   const aheadFile = join(DATA, 'ahead.json')
   if (!existsSync(aheadFile)) problems.push('ahead.json is missing (run npm run data:merge)')
   else {

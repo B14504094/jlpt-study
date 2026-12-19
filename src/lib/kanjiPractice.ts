@@ -5,6 +5,7 @@
  */
 import { toHiragana } from 'wanakana'
 import type { Kanji, Localized, StrokeFile, VocabItem } from '../data/schema.ts'
+import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
 import { buildKanjiSession, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaning, kanjiReadings } from './kanjiDrill.ts'
 import { mixTypes, pickType, practiceType, typeAllowed, type PracticeType, type TypePrefs } from './practiceTypes.ts'
 import { MIN_WRONG } from './checked.ts'
@@ -115,6 +116,8 @@ export interface KanjiPracticeOptions {
   strokes?: StrokeFile
   /** Parts of the kanji (building questions need them). */
   parts?: KanjiParts
+  /** A reader of Chinese gets no meaning or building questions on kanji they know (lib/readerPath.ts). */
+  reader?: Reader
 }
 
 /**
@@ -129,13 +132,14 @@ export function buildKanjiPractice(
   rng: Rng,
 ): Question[] {
   // The drill's questions of the kinds that are on (only the exam's 漢字読み and 表記 when only JLPT types are wanted).
-  const all = buildKanjiSession(lesson, vocab, rng)
+  const reader = opts.reader ?? 'other'
+  const all = buildKanjiSession(lesson, vocab, rng, reader)
   const base = all.filter((q) => typeAllowed(practiceType(q), opts.prefs))
   // A kanji whose word question was of a kind that is off gets a 漢字読み or 表記 question instead, if those are on.
   if (base.length < all.length) {
     const asked = new Set(base.filter((q) => practiceType(q) !== 'kanji').flatMap((q) => q.itemIds))
     for (const k of lesson) {
-      if (asked.has(k.id)) continue
+      if (asked.has(k.id) || meaningKnown(k, reader)) continue
       const makers = shuffle(
         [
           typeAllowed('kanjiReading', opts.prefs) && (() => kanjiInWordReadingQuestion(k, vocab, rng)),
@@ -156,7 +160,11 @@ export function buildKanjiPractice(
   const extra: Question[] = []
   // About one kanji in two also gets a hands-on question, picked by weight like the other kinds.
   for (const k of shuffle(lesson, rng).slice(0, Math.max(1, Math.ceil(lesson.length / 2)))) {
-    const kinds = (['write', 'parts'] as const).filter((t) => (t === 'write' ? !!opts.strokes?.[k.char] : !!opts.parts?.[k.char]))
+    // Known kanji: none (the same in Chinese) or tracing the Japanese form only (another form).
+    if (readingsOnly(k, reader)) continue
+    const kinds = (['write', 'parts'] as const).filter((t) =>
+      t === 'write' ? !!opts.strokes?.[k.char] : !meaningKnown(k, reader) && !!opts.parts?.[k.char],
+    )
     const kind = pickType(kinds, used, opts.prefs, rng)
     const q =
       kind === 'write' ? kanjiWriteQuestion(k, opts.strokes!) : kind === 'parts' ? partsQuestion(k, opts.parts!, rng) : undefined

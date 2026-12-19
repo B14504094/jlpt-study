@@ -12,6 +12,7 @@
  *   lessonData.conj.n1()       → the N1 verbs and adjectives (for the conjugation drill)
  *
  *   lessonData.search.n1()     → the N1 search index (src/lib/search.ts), which the lists use too
+ *   lessonData.folded.n1()     → the kanji readers of Chinese meet in the N1 vocabulary lessons, by lesson
  *   lessonData.options.vocab.n1[3]() → the judged options of the words of N1 lesson 3, by word id
  *
  * The conjugation chunks repeat the verbs and adjectives of the lesson chunks: the drill would otherwise wait for
@@ -24,6 +25,7 @@ import { join } from 'node:path'
 import type { Plugin } from 'vite'
 import type { GrammarPoint, Kanji, Level, Localized, VocabItem } from '../src/data/schema.ts'
 import { expandGrammar, expandKanji, expandVocab, type CheckedFile, type Lookup } from '../src/lib/checked.ts'
+import { foldKanji, vocabOrder } from '../src/lib/foldedKanji.ts'
 import { searchDocs, type TopicSource } from '../src/lib/search.ts'
 
 const ID = 'virtual:lesson-data'
@@ -139,6 +141,7 @@ export function lessonData(root: string): Plugin {
         out.push(`  outline: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/outline/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  conj: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/conj/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push(`  search: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/search/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
+        out.push(`  folded: {\n${LEVELS.map((lv) => `    ${lv}: () => import('${ID}/folded/${lv}').then((m) => m.default),`).join('\n')}\n  },`)
         out.push('}')
         return out.join('\n') + '\n'
       }
@@ -172,15 +175,30 @@ export function lessonData(root: string): Plugin {
           return json(Object.fromEntries(chars.filter((c) => c in d.strokes).map((c) => [c, d.strokes[c]])))
         }
         case 'search': {
-          const level = lv.toUpperCase() as Level
+          const lvl = lv.toUpperCase() as Level
           return json(
             searchDocs({
               vocab: d.vocab as unknown as VocabItem[],
               grammar: (d.grammarFile?.points ?? []) as unknown as GrammarPoint[],
               kanji: (d.kanjiFile?.kanji ?? []) as unknown as Kanji[],
-              topics: topicsAt(level, watch),
+              topics: topicsAt(lvl, watch),
+              kanjiTags: new Map(LEVELS.flatMap((l) => (level(l, watch).kanjiFile?.kanji ?? []) as unknown as Kanji[]).map((k) => [k.char, k.tags])),
             }).map(({ level: _level, ...doc }) => doc),
           )
+        }
+        case 'folded': {
+          // The kanji readers of Chinese meet in the vocabulary lessons of this level (they can be of any level).
+          const levels = LEVELS.map((l) => {
+            const x = level(l, watch)
+            const path = read<Parameters<typeof vocabOrder>[0]>(file('path', l), watch)
+            return {
+              level: l.toUpperCase() as Level,
+              vocab: x.vocab,
+              kanji: (x.kanjiFile?.kanji ?? []) as unknown as Kanji[],
+              lessons: path ? vocabOrder(path) : lessonsOf(x.vocab),
+            }
+          })
+          return json(foldKanji(levels).get(lv.toUpperCase() as Level))
         }
         case 'conj':
           // Words that can be conjugated: a verb group or an adjective type (the drill picks from these).
@@ -190,7 +208,7 @@ export function lessonData(root: string): Plugin {
             vocab: d.vocab.map(({ id, lesson, word }) => ({ id, lesson, word })),
             grammarLessons: d.grammarFile?.lessons ?? [],
             grammar: (d.grammarFile?.points ?? []).map(({ id, lesson, pattern, meaning }) => ({ id, lesson, pattern, meaning })),
-            kanji: (d.kanjiFile?.kanji ?? []).map(({ id, lesson, char }) => ({ id, lesson, char })),
+            kanji: ((d.kanjiFile?.kanji ?? []) as unknown as Kanji[]).map(({ id, lesson, char, tags }) => ({ id, lesson, char, ...(tags.length ? { tags } : {}) })),
             falseFriends: d.kanjiFile?.falseFriends ?? [],
             reading: d.reading && {
               passages: d.reading.passages.map(({ id, format, title }) => ({ id, format, title })),

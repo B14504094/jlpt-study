@@ -33,8 +33,8 @@ describe('the search index files', () => {
   it('hold only what a search matches on and what the lists show', () => {
     const common = ['id', 'type', 'level', 'lesson', 'text', 'romaji', 'en', 'zh']
     const allowed = {
-      vocab: new Set([...common, 'alt', 'reading', 'pos', 'verbGroup', 'adjType']),
-      kanji: new Set([...common, 'on', 'kun', 'tw', 'strokes']),
+      vocab: new Set([...common, 'alt', 'reading', 'pos', 'verbGroup', 'adjType', 'tags']),
+      kanji: new Set([...common, 'on', 'kun', 'tw', 'strokes', 'tags']),
       grammar: new Set([...common, 'formation']),
       topic: new Set([...common, 'reading']),
     }

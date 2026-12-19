@@ -115,8 +115,10 @@ export function VocabCard({
   const showRomaji = useSettings((s) => s.romaji)
   const showReading = item.reading !== item.word && !(furiganaMode === 'always' && hasKanji(item.word)) && !showRomaji
   const conjugates = detailLink && !item.word.includes('〜') && conjugableOf(item) !== undefined
+  // A reader of Chinese: a word written like a Chinese word that means something else is flagged.
+  const falseFriend = useSettings((s) => s.reader) === 'chinese' && item.zh === 'false'
   return (
-    <div id={id} className="scroll-mt-20 rounded-2xl surface p-4">
+    <div id={id} className="scroll-mt-20 rounded-2xl surface p-4" data-false-friend={falseFriend || undefined}>
       <div className="flex items-start justify-between gap-2">
         <div className="min-w-0">
           <WordHead item={item} />
@@ -131,6 +133,11 @@ export function VocabCard({
           <SpeakButton text={item.reading} />
         </div>
       </div>
+      {falseFriend && (
+        <span data-testid="false-friend" className="mt-1 inline-block rounded-full bg-rose-100 px-2 py-0.5 text-xs font-semibold text-rose-800 dark:bg-rose-400/20 dark:text-rose-200">
+          {t('kanji.tag.meaningDiffers')}
+        </span>
+      )}
       <Loc text={meaningText(item)} block className="mt-1 text-base font-medium" />
       <div className="mt-2 flex flex-wrap items-center gap-1">
         <PosChips item={item} />

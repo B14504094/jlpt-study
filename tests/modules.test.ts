@@ -1,4 +1,5 @@
 /** Tests for the modules added with the full-syllabus build: kana, kanji, topics, reading, listening, mock exam, study path. */
+import { readerPath } from '../src/lib/readerPath.ts'
 import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
@@ -38,7 +39,8 @@ const kanjiFile = KanjiFileSchema.parse(read('kanji/n5.json'))
 const reading = ReadingFileSchema.parse(read('reading/n5.json'))
 const listening = ListeningFileSchema.parse(read('listening/n5.json')).items
 const guide = GuideSchema.parse(read('guide.json'))
-const path = PathFileSchema.parse(read('path/n5.json'))
+// The path as a learner who does not read Chinese sees it (lib/readerPath.ts).
+const path = readerPath(PathFileSchema.parse(read('path/n5.json')), 'other')
 const topicDir = fileURLToPath(new URL('../src/data/topics/', import.meta.url))
 const topics = readdirSync(topicDir).map((f) => TopicFileSchema.parse(read(`topics/${f}`)))
 const vocabById = new Map<string, VocabItem>(n5.vocab.map((v) => [v.id, v]))
@@ -149,7 +151,8 @@ describe('kanji drills', () => {
 
 describe('topic drills', () => {
   it('has every N5 topic page with questions', () => {
-    expect(topics.filter((t) => t.levels.some((l) => l.level === 'N5')).length).toBe(29)
+    // 30 with the Mandarin → on'yomi aid of readers of Chinese.
+    expect(topics.filter((t) => t.levels.some((l) => l.level === 'N5')).length).toBe(30)
   })
 
   it('shuffled options keep the authored answer', () => {

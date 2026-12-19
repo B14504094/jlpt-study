@@ -9,6 +9,8 @@ import {
   DEFAULT_PRINT_COLUMNS,
   OPTIONAL_COLUMNS,
   POS_FILTERS,
+  GROUP_FILTERS,
+  type GroupFilter,
   SORTS,
   STATUSES,
   columnLabelKey,
@@ -108,7 +110,7 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
   const asked = parseLevelParam(params.get('level') ?? undefined)
   const level: Level | 'all' = asked && availableLevels.includes(asked) ? asked : 'all'
 
-  const [filter, setFilter] = useState<Omit<ListFilter, 'level'>>({ pos: 'all', status: 'all', query: '' })
+  const [filter, setFilter] = useState<Omit<ListFilter, 'level'>>({ pos: 'all', group: 'all', status: 'all', query: '' })
   const [sort, setSort] = useState<Sort>('lesson')
   const [hide, setHide] = useState({ reading: false, meaning: false })
   const [printOpen, setPrintOpen] = useState(false)
@@ -314,6 +316,17 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
                 </select>
               </Field>
             )}
+            {kind !== 'grammar' && (
+              <Field label={t('list.group')}>
+                <select value={filter.group} onChange={(e) => change({ group: e.target.value as GroupFilter })} data-testid="list-group" className={selectClass}>
+                  {GROUP_FILTERS.map((g) => (
+                    <option key={g} value={g}>
+                      {t(`list.group.${g}` as Key)}
+                    </option>
+                  ))}
+                </select>
+              </Field>
+            )}
             <Field label={t('list.sort')}>
               <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} data-testid="list-sort" className={selectClass}>
                 {SORTS.map((s) => (
@@ -387,6 +400,14 @@ function WordListBody({ kind, docs, missing }: { kind: ListKind } & LoadedDocs) 
               <div className="mt-1 border-t border-slate-200 pt-1 dark:border-slate-700">
                 <Check label={t('list.print.compact')} checked={compact} onChange={setCompact} testid="print-compact" />
                 <Check label={t('list.print.hideMeanings')} checked={hide.meaning} onChange={(v) => setHide((h) => ({ ...h, meaning: v }))} testid="print-hide-meanings" />
+                {kind !== 'grammar' && (
+                  <Check
+                    label={t('list.print.differs')}
+                    checked={filter.group === 'differs'}
+                    onChange={(v) => change({ group: v ? 'differs' : 'all' })}
+                    testid="print-differs"
+                  />
+                )}
               </div>
               <p className="mt-2 text-sm text-slate-600 dark:text-slate-300" data-testid="print-tip">
                 {t('list.print.tip')}

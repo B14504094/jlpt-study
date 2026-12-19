@@ -14,6 +14,8 @@ const LINKS = [
   ['jmdict-simplified', 'https://github.com/scriptin/jmdict-simplified'],
   ['KANJIDIC2 (EDRDG)', 'https://www.edrdg.org/wiki/index.php/KANJIDIC_Project'],
   ['KanjiVG', 'https://kanjivg.tagaini.net/'],
+  ['OpenCC', 'https://github.com/BYVoid/OpenCC'],
+  ['Apache-2.0', 'https://www.apache.org/licenses/LICENSE-2.0'],
   ['kanji-data', 'https://github.com/davidluzgouveia/kanji-data'],
   ['jlpt.jp', 'https://www.jlpt.jp/'],
   ['tanos.co.uk (Jonathan Waller)', 'https://www.tanos.co.uk/jlpt/'],
@@ -58,6 +60,7 @@ export function AboutPage() {
           </>
         )}
         {manifest.sources.kanjivgRelease && <Para>{t('about.sources.kanjivg', { release: manifest.sources.kanjivgRelease })}</Para>}
+        <Para>{t('about.sources.opencc')}</Para>
         <Para>{t('about.sources.jlpt')}</Para>
         <Para>{t('about.sources.original')}</Para>
         <ul className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">

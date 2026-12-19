@@ -4,7 +4,8 @@ import { kanjiReadingQuestion, kanjiWritingQuestion } from './checkpoint.ts'
 import { MIN_WRONG } from './checked.ts'
 import { arrange } from './questions.ts'
 import { sample, shuffle, type Rng } from './rng.ts'
-import { ja, loc, type McQuestion, type Question } from './types.ts'
+import { meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
+import { ja, loc, type McQuestion, type Question, type TypeQuestion } from './types.ts'
 import { toHiragana } from 'wanakana'
 
 export function kanjiMeaning(k: Kanji): Localized {
@@ -50,6 +51,33 @@ export function kanjiOwnReadingQuestion(k: Kanji, rng: Rng): McQuestion | undefi
     prompt: ja(k.char),
     options: a.options.map((o) => ja(o)),
     answer: a.answer,
+  }
+}
+
+/**
+ * Type a reading of the kanji (音讀 or 訓讀): any of its readings counts, a kun reading with or without its
+ * okurigana (た.べる: た or たべる). For readers of Chinese, who know the kanji and learn only how it is read.
+ */
+export function kanjiTypedReadingQuestion(k: Pick<Kanji, 'id' | 'char' | 'on' | 'kun'>): TypeQuestion | undefined {
+  const all = [
+    ...k.on.map((r) => toHiragana(r.replace(/-/g, ''))),
+    ...k.kun.flatMap((r) => {
+      const bare = r.replace(/-/g, '')
+      return bare.includes('.') ? [bare.split('.')[0], bare.replace('.', '')] : [bare]
+    }),
+  ].filter(Boolean)
+  const readings = [...new Set(all)]
+  if (!readings.length) return undefined
+  return {
+    kind: 'type',
+    variant: 'kanjiReading',
+    qid: `kt-${k.id}`,
+    key: `kt:${k.id}`,
+    itemIds: [k.id],
+    word: k.char,
+    reading: readings[0],
+    accept: readings.slice(1),
+    answer: [...k.on, ...k.kun.map((r) => r.replace(/-/g, '').replace(/\./g, '・'))].join('、'),
   }
 }
 
@@ -110,9 +138,23 @@ export function buildKanjiSession(
   lesson: readonly Kanji[],
   vocab: ReadonlyMap<string, VocabItem>,
   rng: Rng,
+  reader: Reader = 'other',
 ): Question[] {
   const out: Question[] = []
   for (const k of lesson) {
+    // A reader of Chinese who knows the kanji: its readings only (typed, and in a word); in another form also
+    // its Japanese spelling in a word.
+    if (meaningKnown(k, reader)) {
+      const typed = kanjiTypedReadingQuestion(k)
+      if (typed) out.push(typed)
+      const inWord = kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, rng)
+      if (inWord) out.push(inWord)
+      if (!readingsOnly(k, reader)) {
+        const spelling = kanjiInWordWritingQuestion(k, vocab, rng)
+        if (spelling) out.push(spelling)
+      }
+      continue
+    }
     const meaning = kanjiMeaningQuestion(k, rng)
     if (meaning) out.push(meaning)
     const makers = shuffle(
@@ -142,7 +184,14 @@ export function buildKanjiSession(
 }
 
 /** A question for one kanji id (review and mistakes). */
-export function kanjiQuestionForId(k: Kanji, vocab: ReadonlyMap<string, VocabItem>, rng: Rng): McQuestion | undefined {
+export function kanjiQuestionForId(k: Kanji, vocab: ReadonlyMap<string, VocabItem>, rng: Rng, reader: Reader = 'other'): Question | undefined {
+  if (meaningKnown(k, reader)) {
+    if (!readingsOnly(k, reader) && rng() < 0.3) {
+      const spelling = kanjiInWordWritingQuestion(k, vocab, rng)
+      if (spelling) return spelling
+    }
+    return rng() < 0.6 ? (kanjiInWordReadingQuestion(k, vocab, rng) ?? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k)) : (kanjiTypedReadingQuestion(k) ?? kanjiInWordReadingQuestion(k, vocab, rng))
+  }
   const rest = () => kanjiOwnReadingQuestion(k, rng) ?? kanjiMeaningQuestion(k, rng)
   const r = rng()
   if (r < 0.4) return kanjiMeaningQuestion(k, rng) ?? kanjiInWordReadingQuestion(k, vocab, rng) ?? rest()

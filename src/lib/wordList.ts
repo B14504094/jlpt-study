@@ -86,6 +86,8 @@ export interface ListRow {
   verbGroup?: 1 | 2 | 3
   adjType?: 'i' | 'na'
   strokes?: number
+  /** How it differs from Chinese: letters of the tags as in the index, '' for the same (none for a word in kana). */
+  tags?: string
   /** Hiragana to sort by (あいうえお order). */
   sortKey: string
   /** Lower-case text the search box looks in: the headword, readings, romaji and both meanings. */
@@ -106,6 +108,7 @@ function vocabRow(d: SearchDoc): ListRow {
     pos: d.pos ?? [],
     verbGroup: d.verbGroup,
     adjType: d.adjType,
+    tags: d.tags ?? (/[\u3400-\u9fff々]/u.test(d.text) ? '' : undefined),
     sortKey: kana(reading),
     hay: hay([d.text, ...(d.alt ?? []), kana(reading), ...(d.romaji ?? []).map(compact), ...d.en, ...d.zh]),
   }
@@ -119,6 +122,7 @@ function kanjiRow(d: SearchDoc): ListRow {
     kun: kun.join('、'),
     meaning: { en: d.en.join(', '), zhHant: d.zh.join('、') },
     strokes: d.strokes,
+    tags: d.tags ?? '',
     sortKey: kana(kun[0]?.replace(/[.-]/g, '') ?? on[0] ?? d.text),
     hay: hay([d.text, d.tw ?? '', ...readingsOf(d).map(kana), ...(d.romaji ?? []).map(compact), ...d.en, ...d.zh]),
   }
@@ -188,11 +192,26 @@ export interface ListFilter {
   from?: number
   to?: number
   pos: PosFilter
+  /** Words and kanji by how they differ from Chinese; one with two tags is found under both, `differs` is any tag. */
+  group?: GroupFilter
   status: Status
   query: string
 }
 
+export const GROUP_FILTERS = ['all', 'same', 'form', 'japan', 'meaning', 'differs'] as const
+export type GroupFilter = (typeof GROUP_FILTERS)[number]
+
 export const NO_FILTER: ListFilter = { level: 'all', pos: 'all', status: 'all', query: '' }
+
+const GROUP_LETTER = { form: 'b', japan: 'c', meaning: 'd' } as const
+
+/** A row passes the filter on how it differs from Chinese (grammar is never filtered by it). */
+export function groupMatches(r: Pick<ListRow, 'kind' | 'tags'>, g: GroupFilter | undefined): boolean {
+  if (!g || g === 'all' || r.kind === 'grammar') return true
+  if (r.tags === undefined) return false
+  if (g === 'same' || g === 'differs') return (r.tags === '') === (g === 'same')
+  return r.tags.includes(GROUP_LETTER[g])
+}
 
 export interface Progress {
   cards: Record<string, Card>
@@ -213,6 +232,7 @@ export function filterRows(rows: readonly ListRow[], f: ListFilter, progress: Pr
     if (f.from !== undefined && r.lesson < f.from) return false
     if (f.to !== undefined && r.lesson > f.to) return false
     if (f.pos !== 'all' && r.kind === 'vocab' && !posGroups(r.pos).includes(f.pos)) return false
+    if (!groupMatches(r, f.group)) return false
     if (f.status !== 'all') {
       const learned = isRowLearned(r, progress.cards)
       if (f.status === 'learned' && !learned) return false

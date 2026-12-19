@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import type { FoldedKanji, FoldedLevel } from '../lib/foldedKanji.ts'
 import type { DataScope } from '../lib/dataScope.ts'
 import { prepareIndex, type SearchDoc, type SearchIndex } from '../lib/search.ts'
 import { lessonData } from 'virtual:lesson-data'
@@ -53,7 +54,8 @@ export interface LevelOutline {
   vocab: Pick<VocabItem, 'id' | 'lesson' | 'word'>[]
   grammar: Pick<GrammarPoint, 'id' | 'lesson' | 'pattern' | 'meaning'>[]
   grammarLessons: { lesson: number; title: Localized }[]
-  kanji: Pick<Kanji, 'id' | 'lesson' | 'char'>[]
+  /** `tags` only where a kanji has any. */
+  kanji: (Pick<Kanji, 'id' | 'lesson' | 'char'> & { tags?: Kanji['tags'] })[]
   falseFriends: FalseFriend[]
   reading: {
     passages: Pick<ReadingFile['passages'][number], 'id' | 'format' | 'title'>[]
@@ -153,6 +155,15 @@ export const loadGrammarLesson = (level: Level, lesson: number) => lessonOf<Gram
 export const loadKanjiLesson = (level: Level, lesson: number) => lessonOf<Kanji[]>('kanji', level, lesson, [])
 /** Stroke paths of the kanji of one lesson. */
 export const loadKanjiStrokes = (level: Level, lesson: number) => lessonOf<StrokeFile>('strokes', level, lesson, {})
+
+const foldedCache = new Map<Level, Promise<FoldedLevel>>()
+/** The kanji readers of Chinese meet in a vocabulary lesson (lib/foldedKanji.ts); none when the file does not load. */
+export function loadFoldedKanji(level: Level, lesson: number): Promise<FoldedKanji[]> {
+  return cached(foldedCache, level, () => lessonData.folded[codeOf(level)]()).then(
+    (f) => f[lesson] ?? [],
+    () => [],
+  )
+}
 
 const outlineCache = new Map<Level, Promise<LevelOutline>>()
 export function loadOutline(level: Level): Promise<LevelOutline> {

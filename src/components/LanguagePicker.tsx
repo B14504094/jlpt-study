@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { useDialogFocus } from './dialog.ts'
 import { detectLang, translate, type Lang } from '../i18n/index.ts'
+import type { Reader } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { Button } from './ui.tsx'
 
@@ -8,6 +9,9 @@ import { Button } from './ui.tsx'
 export function LanguagePicker() {
   const save = useSettings((s) => s.set)
   const [lang, setLang] = useState<Lang>(() => detectLang(navigator.languages?.length ? navigator.languages : [navigator.language]))
+  // Reads Chinese characters: preselected with Traditional Chinese, until the learner picks an answer.
+  const [reader, setReader] = useState<Reader | null>(null)
+  const chosenReader: Reader = reader ?? (lang === 'zh-Hant' ? 'chinese' : 'other')
   const t = (key: Parameters<typeof translate>[1]) => translate(lang, key)
   const dialog = useRef<HTMLDivElement>(null)
   // No Escape-to-close: a language must be chosen first.
@@ -36,6 +40,29 @@ export function LanguagePicker() {
     </button>
   )
 
+  const readerOption = (value: Reader) => (
+    <button
+      type="button"
+      role="radio"
+      aria-checked={chosenReader === value}
+      data-testid={`reader-${value}`}
+      onClick={() => setReader(value)}
+      className={`flex w-full items-center justify-between gap-3 rounded-2xl border-2 px-4 py-3 text-left transition-colors ${
+        chosenReader === value
+          ? 'border-indigo-600 bg-indigo-50 dark:border-indigo-400 dark:bg-indigo-950'
+          : 'border-slate-200 bg-white hover:border-slate-300 dark:border-slate-700 dark:bg-slate-900'
+      }`}
+    >
+      <span>
+        <span className="block font-semibold">{t(`reader.${value}`)}</span>
+        <span className="block text-sm text-slate-600 dark:text-slate-400">{t(`reader.${value}.sub`)}</span>
+      </span>
+      <span
+        className={`h-5 w-5 shrink-0 rounded-full border-2 ${chosenReader === value ? 'border-indigo-600 bg-indigo-600 ring-2 ring-inset ring-white dark:ring-slate-950' : 'border-slate-300 dark:border-slate-600'}`}
+      />
+    </button>
+  )
+
   return (
     <div
       ref={dialog}
@@ -57,7 +84,14 @@ export function LanguagePicker() {
           {option('zh-Hant')}
           {option('en')}
         </div>
-        <Button className="mt-6 w-full" onClick={() => save({ lang, showBoth: false })}>
+        <h3 id="reader-title" className="mt-6 font-semibold">
+          {t('reader.question')}
+        </h3>
+        <div role="radiogroup" aria-labelledby="reader-title" className="mt-3 space-y-2">
+          {readerOption('chinese')}
+          {readerOption('other')}
+        </div>
+        <Button className="mt-6 w-full" onClick={() => save({ lang, showBoth: false, reader: chosenReader })}>
           {t('welcome.start')}
         </Button>
       </div>

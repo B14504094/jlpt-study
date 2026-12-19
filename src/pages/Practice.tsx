@@ -1,14 +1,16 @@
 import { useMemo, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router'
-import { loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
+import { Link, useParams, useSearchParams } from 'react-router'
+import { loadFoldedKanji, loadKanjiParts, loadKanjiStrokes, loadLevel, loadVocabItems, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
 import { loadOptions } from '../data/options.ts'
 import type { StrokeFile, VocabItem } from '../data/schema.ts'
 import { useT } from '../i18n/index.ts'
 import { buildKanjiPractice, type KanjiParts } from '../lib/kanjiPractice.ts'
+import type { FoldedKanji } from '../lib/foldedKanji.ts'
 import { lessonOptionItems } from '../lib/optionScope.ts'
 import { lessonCtx } from '../lib/practiceGen.ts'
 import { buildGrammarPractice, buildVocabPractice } from '../lib/practiceSession.ts'
 import { typePrefs } from '../lib/practiceTypes.ts'
+import { kanjiLessons, stepKanji } from '../lib/readerPath.ts'
 import { useSettings } from '../store/settings.ts'
 import { mulberry32, randomSeed } from '../lib/rng.ts'
 import { useJapaneseVoice } from '../lib/speech.ts'
@@ -18,6 +20,7 @@ import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
+import { kanjiStepEnd, lessonRange } from './Kanji.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 /** Fewer questions than the shortest usual session. */
@@ -30,7 +33,12 @@ export function PracticePage() {
   const level = parseLevelParam(params.level)
   const kind = params.kind
   const lesson = Number(params.lesson)
-  const state = useLoad(level ? `practice-${level}-${kind}-${lesson}` : undefined, async () => {
+  // A kanji step of readers of Chinese (lib/readerPath.ts): ?to=<last lesson>.
+  const toParam = useSearchParams()[0].get('to')
+  const to = kind === 'kanji' ? kanjiStepEnd(lesson, toParam) : undefined
+  const reader = useSettings((s) => s.reader)
+  const lessons = kanjiLessons({ lesson, to })
+  const state = useLoad(level ? `practice-${level}-${kind}-${lesson}-${to ?? ''}-${reader}` : undefined, async () => {
     const data = await loadLevel(level!)
     // The words under a kanji may be from an easier level: resolve them by id across levels.
     const words = new Map<string, VocabItem>(data.vocabById)
@@ -40,16 +48,22 @@ export function PracticePage() {
       const missing = [...new Set(data.kanji.flatMap((k) => k.compounds))].filter((id) => !words.has(id))
       for (const v of await loadVocabItems(missing)) words.set(v.id, v)
       // Tracing and building the kanji: without the files (offline before they were saved) those kinds stay out.
-      ;[strokes, parts] = await Promise.all([loadKanjiStrokes(level!, lesson).catch(() => undefined), loadKanjiParts().catch(() => undefined)])
+      const [files, p] = await Promise.all([
+        Promise.all(lessons.map((l) => loadKanjiStrokes(level!, l))).catch(() => undefined),
+        loadKanjiParts().catch(() => undefined),
+      ])
+      strokes = files && Object.assign({}, ...files)
+      parts = p
     }
-    if (kind === 'vocab' || kind === 'grammar' || kind === 'kanji') await loadOptions(lessonOptionItems(data, kind, lesson, words))
-    return { data, words, strokes, parts }
+    if (kind === 'vocab' || kind === 'grammar' || kind === 'kanji') await loadOptions(lessons.flatMap((l) => lessonOptionItems(data, kind, l, words)))
+    const folded = kind === 'vocab' && reader === 'chinese' ? await loadFoldedKanji(level!, lesson) : []
+    return { data, words, strokes, parts, folded }
   })
   if (!level || (kind !== 'vocab' && kind !== 'grammar' && kind !== 'kanji') || !Number.isInteger(lesson) || lesson < 1) return <NotFound />
   return (
     <Loaded state={state}>
-      {({ data, words, strokes, parts }) => (
-        <PracticeRun key={`${level}-${kind}-${lesson}`} data={data} words={words} strokes={strokes} parts={parts} kind={kind} lesson={lesson} />
+      {({ data, words, strokes, parts, folded }) => (
+        <PracticeRun key={`${level}-${kind}-${lesson}-${to ?? ''}`} data={data} words={words} strokes={strokes} parts={parts} folded={folded} kind={kind} lesson={lesson} to={to} />
       )}
     </Loaded>
   )
@@ -60,15 +74,21 @@ function PracticeRun({
   words,
   strokes,
   parts,
+  folded,
   kind,
   lesson,
+  to,
 }: {
   data: LevelData
   words: ReadonlyMap<string, VocabItem>
   strokes?: StrokeFile
   parts?: KanjiParts
+  /** The kanji a reader of Chinese meets in this vocabulary lesson. */
+  folded: readonly FoldedKanji[]
   kind: Kind
   lesson: number
+  /** The last lesson of a kanji step of readers of Chinese. */
+  to?: number
 }) {
   const t = useT()
   const vocabLabel = useVocabLessonLabel()
@@ -87,27 +107,34 @@ function PracticeRun({
     const prefs = typePrefs(offTypes, mistakes, voiceNow.current, typeScope)
     if (kind === 'vocab') {
       const items = data.vocab.filter((v) => v.lesson === lesson)
-      const known = new Set(items.filter((v) => isLearned(cards[v.id])).map((v) => v.id))
-      return buildVocabPractice(items, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson) }, rng)
+      const known = new Set([...items, ...folded].filter((v) => isLearned(cards[v.id])).map((v) => v.id))
+      return buildVocabPractice(items, { known, prefs, ctx: lessonCtx(data, 'vocab', lesson), reader: useSettings.getState().reader, folded }, rng)
     }
     if (kind === 'kanji') {
-      return buildKanjiPractice(data.kanji.filter((k) => k.lesson === lesson), words, { prefs, strokes, parts }, rng)
+      const read = to !== undefined && useSettings.getState().reader === 'chinese' ? true : undefined
+      return buildKanjiPractice(stepKanji({ lesson, to, read }, data.kanji), words, { prefs, strokes, parts, reader: useSettings.getState().reader }, rng)
     }
     return buildGrammarPractice(
       data.grammar.filter((p) => p.lesson === lesson),
       { prefs, ctx: lessonCtx(data, 'grammar', lesson) },
       rng,
     )
-  }, [data, words, strokes, parts, kind, lesson, seed])
+  }, [data, words, strokes, parts, folded, kind, lesson, to, seed])
 
   // Only the exam's types (Settings) can leave a lesson with few questions: say so, and where to widen it.
   const short = useMemo(() => useSettings.getState().typeScope === 'jlpt' && questions.length < MIN_SESSION, [questions])
 
-  const exitTo = `/level/${level}/${kind}/${lesson}`
+  const exitTo = `/level/${level}/${kind}/${lesson}${to ? `?to=${to}` : ''}`
   return (
     <div>
       <PageHeader
-        title={kind === 'vocab' ? vocabLabel.title(level, lesson) : t(kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })}
+        title={
+          kind === 'vocab'
+            ? vocabLabel.title(level, lesson)
+            : to
+              ? t('lesson.kanjiDiffersTitle', { level, n: lessonRange(lesson, to) })
+              : t(kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })
+        }
         back={exitTo}
       />
       {short && (

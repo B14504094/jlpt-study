@@ -1,4 +1,5 @@
 /** Skipped study-path steps count as complete, carry a "Skipped" label until finished for real, and can be unskipped. */
+import { readerPath } from '../src/lib/readerPath.ts'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
@@ -19,7 +20,8 @@ import { DEFAULT_SETTINGS } from '../src/store/settings.ts'
 import { n5 } from './helpers.ts'
 
 const read = (p: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../src/data/${p}`, import.meta.url)), 'utf8'))
-const path = PathFileSchema.parse(read('path/n5.json'))
+// The path as a learner who does not read Chinese sees it (lib/readerPath.ts).
+const path = readerPath(PathFileSchema.parse(read('path/n5.json')), 'other')
 const steps = path.stages.flatMap((s) => s.steps)
 const step = (key: string) => steps.find((s) => pathStepKey(s) === key)!
 const kana = step('kana')

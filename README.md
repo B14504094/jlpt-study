@@ -52,7 +52,8 @@ for writing content are in [`content/README.md`](content/README.md).
 - Study content (`content/`, `src/data/`): CC BY-SA 4.0, see
   [`LICENSE-DATA.md`](LICENSE-DATA.md) for sources and attribution (JMdict
   and KANJIDIC2 / EDRDG, Open Anki JLPT Decks, tanos.co.uk, kanji-data,
-  jlpt.jp).
+  jlpt.jp). Taiwan forms are checked with OpenCC's Japanese shinjitai table
+  (Apache-2.0).
 - Stroke order data (`src/data/strokes/`): derived from KanjiVG by Ulrich
   Apel, CC BY-SA 3.0.
 

@@ -78,7 +78,7 @@ interface ProgressActions {
   /** Mark an activity finished; keeps the best score. */
   markDone: (key: string, score?: number) => void
   /** Skip a study-path step (it counts as complete), or take the skip back. */
-  skipStep: (key: string) => void
+  skipStep: (...keys: string[]) => void
   /** Keeps a speed-round score when it beats the lesson's best. */
   recordSpeed: (key: string, score: number) => void
   unskipStep: (...keys: string[]) => void
@@ -211,7 +211,7 @@ export const useProgress = create<ProgressState & ProgressActions>()(
           const best = score === undefined ? prev?.score : Math.max(score, prev?.score ?? 0)
           return { done: { ...s.done, [key]: best === undefined ? { at: Date.now() } : { at: Date.now(), score: best } } }
         }),
-      skipStep: (key) => set((s) => ({ skipped: { ...s.skipped, [key]: Date.now() } })),
+      skipStep: (...keys) => set((s) => ({ skipped: { ...s.skipped, ...Object.fromEntries(keys.map((k) => [k, Date.now()])) } })),
       recordSpeed: (key, score) => set((s) => (score > (s.speed?.[key] ?? 0) ? { speed: { ...s.speed, [key]: score } } : {})),
       unskipStep: (...keys) =>
         set((s) => {

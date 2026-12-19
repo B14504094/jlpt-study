@@ -1,0 +1,157 @@
+import { expect, test, type Page } from '@playwright/test'
+import { answerHandsOn } from './handsOn.ts'
+import zh from '../src/i18n/zh-Hant.json' with { type: 'json' }
+import kanjiN5 from '../src/data/kanji/n5.json' with { type: 'json' }
+import vocabN5 from '../src/data/vocab/n5.json' with { type: 'json' }
+
+// The two learner profiles (src/lib/readerPath.ts): asked on the first visit, switched in Settings, and switching
+// keeps every bit of progress.
+
+const settingsOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.settings.v1')!).state)
+const progressOf = (page: Page) => page.evaluate(() => localStorage.getItem('jlpt.progress.v1'))
+
+test('the first visit asks whether the learner reads Chinese, preselected with Traditional Chinese', async ({ page }) => {
+  await page.goto('./')
+  const picker = page.getByRole('dialog')
+  await expect(picker.getByText(zh['reader.question'])).toBeVisible()
+  // A zh-TW browser: Traditional Chinese, so "reads Chinese" is preselected.
+  await expect(page.getByTestId('reader-chinese')).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByTestId('reader-other')).toHaveAttribute('aria-checked', 'false')
+  // English explanations: the other answer is preselected, and either can be picked.
+  await picker.getByRole('radio', { name: /English/ }).click()
+  await expect(page.getByTestId('reader-other')).toHaveAttribute('aria-checked', 'true')
+  await page.getByTestId('reader-chinese').click()
+  await picker.getByRole('button').last().click()
+  await expect(picker).toBeHidden()
+  // The profile is its own setting: English explanations, and a reader of Chinese.
+  const saved = await settingsOf(page)
+  expect(saved.lang).toBe('en')
+  expect(saved.reader).toBe('chinese')
+})
+
+test('switching profile changes the kanji steps and lessons, and keeps all progress', { tag: '@live' }, async ({ page }) => {
+  // A learner who does not read Chinese, with the first kanji lesson learned and one step done.
+  const lesson1 = kanjiN5.kanji.filter((k) => k.lesson === 1).map((k) => k.id)
+  const cards = Object.fromEntries(lesson1.map((id) => [id, { ef: 2.5, iv: 1, reps: 1, due: 0, lapses: 0 }]))
+  await page.addInitScript(
+    ({ cards }) => {
+      if (localStorage.getItem('jlpt.settings.v1')) return
+      localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant' }, version: 1 }))
+      localStorage.setItem('jlpt.progress.v1', JSON.stringify({ state: { cards, done: { kana: { at: 1 } } }, version: 4 }))
+    },
+    { cards },
+  )
+  await page.goto('./#/path/N5')
+  const steps = page.getByTestId('path-steps')
+  const other = Number(await steps.getAttribute('data-other'))
+  const chinese = Number(await steps.getAttribute('data-chinese'))
+  expect(chinese).toBeLessThan(other)
+  await expect(page.getByTestId('path')).toContainText(`/${other} 步`)
+  await expect(steps).toHaveText(zh['path.profileSteps'].replace('{n}', String(other)).replace('{c}', String(chinese)).replace('{o}', String(other)))
+  // Every kanji lesson is a step of its own, and the Mandarin → on'yomi aid is not on this path.
+  await expect(page.getByTestId('step-kanji:1')).toHaveAttribute('data-complete', 'true')
+  await expect(page.getByTestId('step-topic:onyomi')).toHaveCount(0)
+  const before = await progressOf(page)
+
+  // Settings: "I read Chinese characters".
+  await page.goto('./#/settings')
+  const toggle = page.getByRole('switch', { name: zh['settings.reader'] })
+  await expect(toggle).toHaveAttribute('aria-checked', 'false')
+  await toggle.click()
+  await expect(toggle).toHaveAttribute('aria-checked', 'true')
+  expect((await settingsOf(page)).reader).toBe('chinese')
+
+  // The path: steps only for the kanji that differ from Chinese, and the aid before the first of them.
+  await page.goto('./#/path/N5')
+  await expect(page.getByTestId('path')).toContainText(`/${chinese} 步`)
+  await expect(page.getByTestId('step-kanji:1')).toHaveCount(0)
+  const merged = page.getByTestId('step-kanji:1-4')
+  await expect(merged).toContainText('和中文不同的漢字（1）')
+  // Lesson 1 learned is not all four lessons.
+  await expect(merged).toHaveAttribute('data-complete', 'false')
+  await expect(page.getByTestId('step-topic:onyomi')).toBeVisible()
+  expect(await progressOf(page)).toBe(before)
+
+  // The step: only the kanji that differ, with every label that applies.
+  await merged.click()
+  await expect(page).toHaveURL(/#\/level\/N5\/kanji\/1\?to=4$/)
+  await expect(page.getByTestId('reader-about')).toBeVisible()
+  const inStep = kanjiN5.kanji.filter((k) => k.lesson <= 4)
+  await expect(page.locator('[data-testid^="kanji-n5-k-"]')).toHaveCount(inStep.filter((k) => k.tags.length > 0).length)
+  const yen = page.getByTestId(`kanji-${inStep.find((k) => k.char === '円')!.id}`)
+  await expect(yen.getByTestId('kanji-tag')).toHaveText(['字形不同', '意思和中文不同'])
+  await expect(yen.getByTestId('kanji-form')).toContainText('圓')
+
+  // 百 means the same, but a word of it does not: the card names it.
+  await expect(page.getByTestId(`kanji-${inStep.find((k) => k.char === '百')!.id}`).getByTestId('words-to-watch')).toContainText('八百屋')
+
+  // A kanji that is the same as in Chinese is in the vocabulary lesson that uses it first: readings and a word.
+  const word = vocabN5.find((v) => v.word === '山')!
+  await page.goto(`./#/level/N5/vocab/${word.lesson}`)
+  const mountain = page.getByTestId(`lesson-kanji-${kanjiN5.kanji.find((k) => k.char === '山')!.id}`)
+  await expect(mountain).toContainText('サン')
+  await expect(mountain.getByTestId('lesson-kanji-word')).toContainText('山')
+  // Its own page has no meaning or stroke order.
+  await mountain.click()
+  await expect(page.getByTestId('kanji-detail')).toHaveAttribute('data-reader', 'chinese')
+  await expect(page.getByTestId('kanji-known')).toBeVisible()
+  await expect(page.getByTestId('kanji-detail').getByTestId('stroke-order')).toHaveCount(0)
+
+  // Back to the full profile: every lesson a step again, nothing lost.
+  await page.goto('./#/settings')
+  await page.getByRole('switch', { name: zh['settings.reader'] }).click()
+  await page.goto('./#/path/N5')
+  await expect(page.getByTestId('path')).toContainText(`/${other} 步`)
+  await expect(page.getByTestId('step-kanji:1')).toHaveAttribute('data-complete', 'true')
+  await expect(page.getByTestId('step-kana')).toHaveAttribute('data-complete', 'true')
+  expect(await progressOf(page)).toBe(before)
+  // The vocabulary lesson is words only, as before.
+  await page.goto(`./#/level/N5/vocab/${word.lesson}`)
+  await expect(page.getByTestId('practice').first()).toBeVisible()
+  await expect(page.getByTestId('lesson-kanji')).toHaveCount(0)
+})
+
+test('a reader of Chinese is asked the readings of the kanji in a vocabulary lesson', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('jlpt.settings.v1'))
+      localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'chinese' }, version: 1 }))
+  })
+  await page.goto(`./#/practice/N5/vocab/${vocabN5.find((v) => v.word === '山')!.lesson}`)
+  const question = page.getByTestId('question')
+  await expect(question).toBeVisible()
+  // Walk the session until a question asks to type a kanji's reading; a lesson of new kanji has four of them.
+  let found = false
+  for (let i = 0; i < 20 && !found; i++) {
+    found = await question.getByText(zh['q.kanjiType']).isVisible()
+    if (found) break
+    const kind = await question.getAttribute('data-kind')
+    if ((await answerHandsOn(page, kind)) !== undefined) continue
+    if (kind === 'flash') {
+      await page.getByTestId('flash-flip').click()
+      await page.getByTestId('grade-4').click()
+      continue
+    }
+    if (kind === 'type') {
+      await page.getByTestId('reading-input').fill('a')
+      await page.getByTestId('reading-input').press('Enter')
+    } else if (kind === 'mc') await page.getByTestId('option-0').click()
+    else break
+    await expect(page.getByTestId('feedback')).toBeVisible()
+    await page.getByTestId('next').click()
+  }
+  expect(found).toBe(true)
+})
+
+test('the kanji list finds a kanji under each way it differs from Chinese', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('jlpt.settings.v1', JSON.stringify({ state: { lang: 'zh-Hant', reader: 'chinese' }, version: 1 })))
+  await page.goto('./#/list/kanji?level=N5')
+  const sheet = page.getByTestId('list-sheet')
+  const count = (tag: string) => kanjiN5.kanji.filter((k) => k.tags.includes(tag)).length
+  for (const [value, n] of [['form', count('formDiffers')], ['meaning', count('meaningDiffers')], ['differs', kanjiN5.kanji.filter((k) => k.tags.length > 0).length]] as const) {
+    await page.getByTestId('list-group').selectOption(value)
+    await expect(page.getByTestId('list-count')).toContainText(String(n))
+    await expect(sheet).toContainText('円')
+  }
+  await page.getByTestId('list-group').selectOption('same')
+  await expect(sheet).not.toContainText('円')
+})

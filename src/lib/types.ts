@@ -165,6 +165,8 @@ export type TypeVariant =
   | 'transform'
   /** hear a number, time, date or price, type the digits */
   | 'number'
+  /** type an on or kun reading of the kanji shown (readers of Chinese) */
+  | 'kanjiReading'
 
 /** The shape of a number answer: the digits typed, in groups (3:15 → [3, 15]). */
 export type NumberKind = 'number' | 'time' | 'date' | 'price'

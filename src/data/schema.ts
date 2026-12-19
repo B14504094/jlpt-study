@@ -1,3 +1,4 @@
+import { KANJI_TAGS } from '../lib/readerPath.ts'
 import { z } from 'zod'
 import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
 import { ADJ_FORMS, VERB_FORMS } from '../lib/conjugate.ts'
@@ -69,6 +70,11 @@ export const VocabItemSchema = z.strictObject({
    * vocabulary items, e.g. 測る / 計る / 量る. Derived by the merge; never offered as wrong spellings.
    */
   spellings: z.array(text).optional(),
+  /**
+   * For readers of Chinese (derived by the merge): `same` when the word, written in Traditional characters, is
+   * its own Chinese meaning (学生 → 學生); `false` when it is a false friend (手紙). Kana words have neither.
+   */
+  zh: z.enum(['same', 'false']).optional(),
   pos: z.array(z.enum(POS)).min(1),
   /** Required on every verb: 1 = 五段, 2 = 一段, 3 = する / 来る (also nouns that take する). */
   verbGroup: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
@@ -379,6 +385,7 @@ export type JaLine = z.infer<typeof JaLineSchema>
 export const TOPICS = [
   'pronunciation',
   'pitch-accent',
+  'onyomi',
   'sentence-basics',
   'polite-plain',
   'particles',
@@ -529,6 +536,8 @@ export const KanjiSchema = z.strictObject({
   radical: z.strictObject({ char: text, number: z.number().int().min(1).max(214) }),
   /** The form used in Taiwan when it differs from the Japanese one (気 → 氣). */
   tw: text.optional(),
+  /** How it differs from Chinese, for a reader of Chinese (lib/readerPath.ts); empty: the same as in Chinese. */
+  tags: z.array(z.enum(KANJI_TAGS)),
   /** How the form or the meaning differs from Chinese. */
   note: LocalizedSchema.optional(),
   /** Words of this level that contain the kanji. */
@@ -726,10 +735,23 @@ export type Guide = z.infer<typeof GuideSchema>
 
 export const PathStepSchema = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('kana') }),
-  z.strictObject({ kind: z.literal('topic'), topic: TopicIdSchema }),
+  /** `reader`: only on the path of readers of Chinese (an aid such as Mandarin → on'yomi patterns). */
+  z.strictObject({ kind: z.literal('topic'), topic: TopicIdSchema, reader: z.literal('chinese').optional() }),
   z.strictObject({ kind: z.literal('vocab'), lesson: z.number().int().positive() }),
   z.strictObject({ kind: z.literal('grammar'), lesson: z.number().int().positive() }),
-  z.strictObject({ kind: z.literal('kanji'), lesson: z.number().int().positive() }),
+  /**
+   * A kanji lesson. `readWith`: on the path of readers of Chinese, this lesson is taught with a later kanji lesson
+   * (lib/readerPath.ts). `to`, `read` and `set` are set only on that derived path: the kanji of lessons
+   * `lesson`–`to` that differ from Chinese, as step number `set` of them.
+   */
+  z.strictObject({
+    kind: z.literal('kanji'),
+    lesson: z.number().int().positive(),
+    readWith: z.number().int().positive().optional(),
+    to: z.number().int().positive().optional(),
+    read: z.literal(true).optional(),
+    set: z.number().int().positive().optional(),
+  }),
   /** A conjugation lesson (N5, N4), or without a lesson the review drill of every form (N3–N1). */
   z.strictObject({ kind: z.literal('conjugation'), lesson: z.enum(CONJ_LESSONS).optional() }),
   z.strictObject({ kind: z.literal('reading'), format: z.enum([...READING_FORMATS, 'cloze']) }),

@@ -84,6 +84,9 @@ export function SettingsPage() {
         <Row title={t('settings.showBoth')} desc={t('settings.showBoth.desc')}>
           <Toggle checked={s.showBoth} onChange={(v) => s.set({ showBoth: v })} label={t('settings.showBoth')} />
         </Row>
+        <Row title={t('settings.reader')} desc={t('settings.reader.desc')}>
+          <Toggle checked={s.reader === 'chinese'} onChange={(v) => s.set({ reader: v ? 'chinese' : 'other' })} label={t('settings.reader')} />
+        </Row>
       </Card>
 
       <SectionTitle>{t('settings.display')}</SectionTitle>

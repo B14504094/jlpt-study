@@ -1,4 +1,6 @@
 import { fullLevelsNeeded, kanjiLessonsNeeded, levelsNeeded, quizContentKey, topicsNeeded, type QuizConfig, type QuizContent, type QuizLevel } from '../lib/customQuiz.ts'
+import { useMemo } from 'react'
+import { useSettings } from '../store/settings.ts'
 import { loadOptions } from './options.ts'
 import { quizOptionItems } from '../lib/optionScope.ts'
 import type { Level, StrokeFile, TopicFile, TopicId, VocabItem } from './schema.ts'
@@ -61,6 +63,9 @@ async function contentWithOptions(config: Pick<QuizConfig, 'sources' | 'lists'>)
  * an easier level loads that level whole).
  */
 export function useQuizContent(config: Pick<QuizConfig, 'sources' | 'lists'> | undefined): Loadable<QuizContent> {
-  return useLoad(config && `${quizContentKey(config)}|${[...config.sources].sort().join()}|${JSON.stringify(config.lists ?? {})}`, () => contentWithOptions(config!))
+  const state = useLoad(config && `${quizContentKey(config)}|${[...config.sources].sort().join()}|${JSON.stringify(config.lists ?? {})}`, () => contentWithOptions(config!))
+  // The learner's profile decides which kanji questions are asked (lib/readerPath.ts).
+  const reader = useSettings((s) => s.reader)
+  return useMemo(() => (state.status === 'ready' ? { status: 'ready', data: { ...state.data, reader } } : state), [state, reader])
 }
 

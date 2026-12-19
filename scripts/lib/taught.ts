@@ -13,6 +13,8 @@
  * A use is accepted where the text explains it: a `gloss` on the example or block names the features
  * it uses ahead of time (see GLOSSES), shown to the learner under the sentence.
  */
+import { foldKanji, vocabOrder, type FoldedLevel } from '../../src/lib/foldedKanji.ts'
+import { readerPath, type Reader } from '../../src/lib/readerPath.ts'
 import { join } from 'node:path'
 import { stripFurigana } from '../../src/lib/furigana.ts'
 import {
@@ -21,6 +23,7 @@ import {
   type AheadNote,
   type CheckpointData,
   type GrammarFile,
+  type KanjiFile,
   type Level,
   type ListeningFile,
   type PathFile,
@@ -533,22 +536,35 @@ export interface LevelData {
   listening: ListeningFile | null
   checkpoint: CheckpointData | null
   topics: Map<string, TopicFile>
+  /** On the path of readers of Chinese: the kanji in each vocabulary lesson (src/lib/foldedKanji.ts). */
+  folded?: FoldedLevel
 }
 
-export function loadLevel(level: Level, topics: Map<string, TopicFile>): LevelData | null {
+let folded: Map<Level, FoldedLevel> | undefined
+/** The kanji in the vocabulary lessons of every level, for readers of Chinese. */
+export function foldedLevels(): Map<Level, FoldedLevel> {
+  const at = <T>(dir: string, l: Level) => readJson<T>(join(DATA, dir, `${lower(l)}.json`))
+  return (folded ??= foldKanji(
+    LEVELS.map((level) => ({ level, vocab: at<VocabItem[]>('vocab', level), kanji: at<KanjiFile>('kanji', level).kanji, lessons: vocabOrder(at<PathFile>('path', level)) })),
+  ))
+}
+
+/** A level as the audits see it: the path of one learner profile (src/lib/readerPath.ts; both are checked). */
+export function loadLevel(level: Level, topics: Map<string, TopicFile>, reader: Reader = 'other'): LevelData | null {
   const lv = lower(level)
   const file = (dir: string) => join(DATA, dir, `${lv}.json`)
   if (!existsSync(file('path'))) return null
   const opt = <T>(dir: string): T | null => (existsSync(file(dir)) ? readJson<T>(file(dir)) : null)
   return {
     level,
-    path: readJson<PathFile>(file('path')),
+    path: readerPath(readJson<PathFile>(file('path')), reader),
     vocab: readJson<VocabItem[]>(file('vocab')),
     grammar: readJson<GrammarFile>(file('grammar')),
     reading: opt<ReadingFile>('reading'),
     listening: opt<ListeningFile>('listening'),
     checkpoint: opt<CheckpointData>('checkpoint'),
     topics,
+    ...(reader === 'chinese' ? { folded: foldedLevels().get(level) } : {}),
   }
 }
 

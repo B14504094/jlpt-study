@@ -318,6 +318,8 @@ function typeInstruction(t: T, lang: 'en' | 'zh-Hant', q: TypeQuestion): string 
       return t('q.transform', { target: q.target ? (lang === 'en' ? q.target.en : q.target.zhHant) : '' })
     case 'number':
       return t(q.numberKind && q.numberKind !== 'number' ? (`q.number.${q.numberKind}` as Key) : 'q.number')
+    case 'kanjiReading':
+      return t('q.kanjiType')
   }
   return t(q.input === 'romaji' ? 'q.kanaType' : 'q.type')
 }

@@ -9,11 +9,12 @@
  * - a topic page at or before the step: the words it lists (terms, short table cells);
  * - the question itself: a reading passage's glossary, or the `gloss` of a topic question (kana words only,
  *   shown with their meaning).
- * A kanji is taught by a kanji lesson, or as part of a taught word's spelling. A word written in kana is
+ * A kanji is taught by a kanji lesson (for readers of Chinese perhaps in a vocabulary lesson), or as part of a taught word's spelling. A word written in kana is
  * taught when its reading is; a known word written with other kanji needs those kanji to be taught.
  *
  * Names (固有名詞), numbers, counters and suffixes (さん, 〜人) are not checked.
  */
+import { stepKanji, type KanjiTag } from '../../src/lib/readerPath.ts'
 import { join } from 'node:path'
 import { stripFurigana } from '../../src/lib/furigana.ts'
 import { LEVELS, type Level } from '../../src/data/schema.ts'
@@ -103,12 +104,13 @@ export function wordAudit(levels: readonly LevelData[], tok: FullTokenizer, at?:
   const findings: WordFinding[] = []
   for (const d of [...levels].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level))) {
     const kanjiFile = join(DATA, 'kanji', `${lower(d.level)}.json`)
-    const kanji = existsSync(kanjiFile) ? readJson<{ kanji: { lesson: number; char: string }[] }>(kanjiFile).kanji : []
+    const kanji = existsSync(kanjiFile) ? readJson<{ kanji: { lesson: number; char: string; tags: KanjiTag[] }[] }>(kanjiFile).kanji : []
     const steps = d.path.stages.flatMap((s) => s.steps)
     steps.forEach((step, i) => {
       // What this step teaches counts for its own questions.
       if (step.kind === 'vocab') for (const v of d.vocab.filter((x) => x.lesson === step.lesson)) [v.word, ...(v.alt ?? [])].forEach((w) => known.addWord(w, v.reading))
-      if (step.kind === 'kanji') for (const k of kanji.filter((x) => x.lesson === step.lesson)) known.addKanji(k.char)
+      if (step.kind === 'vocab') for (const k of d.folded?.[step.lesson] ?? []) known.addKanji(k.char)
+      if (step.kind === 'kanji') for (const k of stepKanji(step, kanji)) known.addKanji(k.char)
       if (step.kind === 'grammar') for (const p of d.grammar.points.filter((x) => x.lesson === step.lesson)) teach(p.pattern)
       if (step.kind === 'topic') {
         const page = d.topics.get(step.topic)?.levels.find((l) => l.level === d.level)

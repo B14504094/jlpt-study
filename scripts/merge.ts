@@ -21,6 +21,8 @@ import type { AuthoredVocab, KanjiNotes } from './lib/checks.ts'
 import { computeManifest, readPinned } from './lib/manifest.ts'
 import { AHEAD_FILE, buildAhead, grammarPoints, type AheadContent } from './lib/taught.ts'
 import { hasKanji } from '../src/lib/furigana.ts'
+import { zhContext, zhOf } from './lib/zhWords.ts'
+import { applyReaderRuns, type ReaderRuns } from './lib/readerMerge.ts'
 import type { BaseKanji } from './import-kanji.ts'
 import type { BaseWord } from './import-vocab.ts'
 import {
@@ -103,6 +105,12 @@ if (existsSync(join(vocabDir, 'base.json'))) {
   const spellingsFile = join(CONTENT, 'vocab', 'spellings.json')
   const manualSpellings = existsSync(spellingsFile) ? readJson<Record<string, string[]>>(spellingsFile) : {}
   const forms = allWordForms()
+  // Same meaning as in Chinese, or a false friend: for readers of Chinese (scripts/lib/zhWords.ts).
+  const zhCtx = zhContext(
+    LEVELS.map((L) => join(CONTENT, 'kanji', lower(L), 'notes.json'))
+      .filter(existsSync)
+      .map((f) => readJson<KanjiNotes>(f)),
+  )
   const items: VocabItem[] = [...ready, ...pinned].map(({ w, a }, i) => {
     const item: VocabItem = {
       id: w.id,
@@ -118,6 +126,8 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       tags: a.tags,
     }
     if (w.alt?.length) item.alt = w.alt
+    const zh = zhOf(w.word, a.zh, zhCtx)
+    if (zh) item.zh = zh
     // Other readings of the same word (hand-made, same meaning): accepted when typing.
     const word = bare(w.word)
     const reading = bare(w.reading)
@@ -231,6 +241,7 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         meanings: { en: n.en, zhHant: n.zh },
         strokes: b.strokes,
         radical: b.radical,
+        tags: n.tags,
         compounds: [...words, ...easier].filter((w) => w.word.includes(n.char)).slice(0, MAX_COMPOUNDS).map((w) => w.id),
       }
       if (n.tw) k.tw = n.tw
@@ -293,7 +304,10 @@ if (listening.length) {
 // ---------- study path ----------
 const pathFile = join(CONTENT, 'path', `${lv}.json`)
 if (existsSync(pathFile)) {
-  const path = readJson<PathFile>(pathFile)
+  // Kanji steps that readers of Chinese take together (content/path/reader.json, scripts/lib/readerMerge.ts).
+  const runsFile = join(CONTENT, 'path', 'reader.json')
+  const runs = existsSync(runsFile) ? readJson<ReaderRuns>(runsFile)[level] : undefined
+  const path = applyReaderRuns(readJson<PathFile>(pathFile), runs)
   writeJson(join(DATA, 'path', `${lv}.json`), path, false)
   console.log(`path: ${path.stages.length} stages, ${path.stages.reduce((n, s) => n + s.steps.length, 0)} steps`)
 } else {

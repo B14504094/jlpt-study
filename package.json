@@ -30,7 +30,8 @@
     "data:parts": "tsx scripts/import-parts.ts",
     "data:path": "tsx scripts/make-path.ts",
     "data:reviews": "tsx scripts/path-reviews.ts",
-    "data:wordform": "tsx scripts/make-word-formation.ts"
+    "data:wordform": "tsx scripts/make-word-formation.ts",
+    "data:reader-path": "tsx scripts/make-reader-path.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

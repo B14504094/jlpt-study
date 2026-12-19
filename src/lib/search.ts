@@ -6,6 +6,7 @@
  * (src/lib/wordList.ts). The Search page loads the five index files (not every lesson) and the full items only for
  * the results it shows; the lists load nothing but the index of their levels.
  */
+import { KANJI_TAGS, type KanjiTag } from './readerPath.ts'
 import { isKana, toHiragana, toRomaji } from 'wanakana'
 import type { GrammarPoint, Kanji, Level, Localized, Pos, VocabItem } from '../data/schema.ts'
 import PARTICLES from '../data/particles.json'
@@ -44,7 +45,27 @@ export interface SearchDoc {
   strokes?: number
   /** How a grammar point is formed, as plain text. */
   formation?: string
+  /**
+   * How a kanji, or a word, differs from Chinese (lib/readerPath.ts): the letters of its tags, `b` another form,
+   * `c` Japan-only, `d` another meaning; left out when there are none.
+   */
+  tags?: string
 }
+
+/**
+ * A word's tags: a false friend has another meaning; a word that means what it means in Chinese differs at most in
+ * form; any other word has every tag of its kanji. Undefined for a word without listed kanji.
+ */
+export function wordTags(v: Pick<VocabItem, 'word' | 'zh'>, kanji: ReadonlyMap<string, readonly KanjiTag[]>): KanjiTag[] | undefined {
+  const own = [...v.word].flatMap((c) => (kanji.has(c) ? [kanji.get(c)!] : []))
+  if (!own.length) return v.zh === 'false' ? ['meaningDiffers'] : undefined
+  const has = (t: KanjiTag) =>
+    t === 'formDiffers' || !v.zh ? own.some((tags) => tags.includes(t)) : t === 'meaningDiffers' && v.zh === 'false'
+  return KANJI_TAGS.filter(has)
+}
+
+/** The letter of each tag in the index and the lists. */
+export const TAG_LETTER: Record<KanjiTag, string> = { formDiffers: 'b', japanOnly: 'c', meaningDiffers: 'd' }
 
 /** A topic and the sections it has at one level, for the index. */
 export interface TopicSource {
@@ -69,7 +90,14 @@ export const readingsOf = (d: Pick<SearchDoc, 'reading' | 'on' | 'kun'>): string
 const romajiOf = (reading: string) => toRomaji(hira(reading)).toLowerCase()
 
 /** The index entries of some items (build time). Empty optional fields are left out to keep the files small. */
-export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterable<GrammarPoint>; kanji?: Iterable<Kanji>; topics?: Iterable<TopicSource> }): SearchDoc[] {
+export function searchDocs(src: {
+  vocab?: Iterable<VocabItem>
+  grammar?: Iterable<GrammarPoint>
+  kanji?: Iterable<Kanji>
+  topics?: Iterable<TopicSource>
+  /** The tags of every kanji of every level (a word's kanji can be of any level). */
+  kanjiTags?: ReadonlyMap<string, readonly KanjiTag[]>
+}): SearchDoc[] {
   const out: SearchDoc[] = []
   const particles = PARTICLES as Record<string, number[]>
   for (const v of src.vocab ?? []) {
@@ -87,6 +115,7 @@ export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterabl
       pos: v.pos,
       ...(v.verbGroup ? { verbGroup: v.verbGroup } : {}),
       ...(v.adjType ? { adjType: v.adjType } : {}),
+      ...tagField(src.kanjiTags && wordTags(v, src.kanjiTags)),
     })
   }
   for (const g of src.grammar ?? []) {
@@ -106,6 +135,7 @@ export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterabl
       zh: k.meanings.zhHant,
       ...(k.tw && k.tw !== k.char ? { tw: k.tw } : {}),
       strokes: k.strokes,
+      ...tagField(k.tags),
     })
   }
   for (const t of src.topics ?? []) {
@@ -125,6 +155,8 @@ export function searchDocs(src: { vocab?: Iterable<VocabItem>; grammar?: Iterabl
   }
   return out
 }
+
+const tagField = (tags: readonly KanjiTag[] | undefined) => (tags?.length ? { tags: tags.map((t) => TAG_LETTER[t]).join('') } : {})
 
 interface Entry {
   doc: SearchDoc

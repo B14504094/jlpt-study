@@ -2,6 +2,7 @@
 declare module 'virtual:lesson-data' {
   import type { LevelOutline } from './index.ts'
   import type { CheckedGrammar, CheckedKanji, CheckedVocab } from '../lib/checked.ts'
+  import type { FoldedLevel } from '../lib/foldedKanji.ts'
   import type { GrammarPoint, Kanji, StrokeFile, VocabItem } from './schema.ts'
 
   type Code = 'n5' | 'n4' | 'n3' | 'n2' | 'n1'
@@ -25,5 +26,7 @@ declare module 'virtual:lesson-data' {
     conj: Record<Code, () => Promise<VocabItem[]>>
     /** A level's search index, which the lists use too: SearchDoc (src/lib/search.ts) without the level on each entry. */
     search: Record<Code, () => Promise<unknown[]>>
+    /** The kanji readers of Chinese meet in a level's vocabulary lessons, by lesson. */
+    folded: Record<Code, () => Promise<FoldedLevel>>
   }
 }

@@ -351,3 +351,33 @@ A topic page was split when it had 6 or more sections, or 3 or more tables of 8+
 - **Saved progress** (store and backup version 4): `src/data/topicSplits.ts` lists which questions and sections moved. Who finished or skipped an old page has finished or skipped every part; mistakes and review cards follow their question to its new id; a saved custom quiz on an old topic asks all its parts; an old link to a moved section opens the new page; reviews before the furthest step are carried over again.
 - **Questions.** 202 questions moved with their verdicts (same text). 69 are new or changed; two judges passed all of them, seven after a rewrite and one of those after three.
 - **Tests.** `tests/topic-splits.test.ts` (12, among them a limit on page length, so a page cannot grow back) and `e2e/topic-splits.spec.ts` (also in the live smoke suite).
+
+## Two profiles: readers of Chinese and everyone else (2026-12-19)
+
+The first visit asks 「你看得懂中文（漢字）嗎？」; Settings can change it at any time (`reader` in `jlpt.settings.v1`, apart from the UI language). Progress is kept per kanji, word and lesson, never per profile, so switching loses nothing. Without Chinese, everything is as it was.
+
+**Tags.** Every kanji says how it differs from Chinese (`tags` in `content/kanji/*/notes.json`), and can have more than one: `formDiffers` (b), `japanOnly` (c), `meaningDiffers` (d). No tag means the same as in Chinese (a). `npm run validate` checks (b) against the Taiwan form and OpenCC, and (c) against the list of kanji made in Japan (`KOKUJI` in scripts/lib/checks.ts). For (d) two judges read each kanji with its words; it has the tag when either of them says that it or a common word of it misleads.
+
+| Level | Kanji | (a) no tag | (b) form | (c) Japan only | (d) meaning | (b) and (d) | Any tag |
+|---|---|---|---|---|---|---|---|
+| N5 | 79 | 53 | 8 | 0 | 21 | 3 | 26 |
+| N4 | 166 | 108 | 21 | 0 | 48 | 11 | 58 |
+| N3 | 367 | 245 | 63 | 2 | 80 | 23 | 122 |
+| N2 | 367 | 255 | 69 | 0 | 57 | 14 | 112 |
+| N1 | 1232 | 920 | 179 | 8 | 165 | 40 | 312 |
+
+**Path.** Only kanji with a tag have steps of their own, about 12 in each (`content/path/reader.json`, written by `npm run data:reader-path`, which keeps taught-before-use). A kanji without a tag is in the vocabulary lesson where a word uses it first, with its readings and that word (`src/lib/foldedKanji.ts`); kanji that no word uses (395 at N1, mostly for names) are spread over the vocabulary lessons of their level. N5 has one step more, 音讀對應 (Mandarin sounds and on readings).
+
+| Level | Steps, everyone else | Steps, readers of Chinese | Kanji steps |
+|---|---|---|---|
+| N5 | 119 | 115 | 8 → 3 |
+| N4 | 115 | 104 | 17 → 6 |
+| N3 | 216 | 191 | 37 → 12 |
+| N2 | 190 | 164 | 37 → 11 |
+| N1 | 338 | 245 | 123 → 30 |
+
+**Practice.** A vocabulary session asks up to four typed readings of the lesson's kanji. A kanji of another level counts for its word, because a card of its own would make every review load that whole level. The vocabulary step is done by its words alone, as on the other path. Words that mean the same in Chinese are asked mostly by reading. A kanji with (d) names the words to watch (一番, 八百屋).
+
+**Skips.** Skipping a step skips each of its lessons. A skip is forgotten only when the whole lesson is learned, or it would come back unfinished on the other path.
+
+**Tests.** `tests/reader-profiles.test.ts` and `e2e/reader-profile.spec.ts`; switching profile is also in the live smoke suite.

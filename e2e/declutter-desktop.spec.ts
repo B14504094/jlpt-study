@@ -41,7 +41,7 @@ test.describe('phone', () => {
     await page.goto('./#/')
     await expect(page.getByRole('dialog')).toBeVisible()
     await expect(page.getByRole('dialog').getByRole('switch')).toHaveCount(0)
-    await page.getByRole('radio', { name: /中文/ }).click()
+    await page.locator('[role="radio"][lang="zh-Hant"]').click()
     await page.getByRole('dialog').getByRole('button').last().click()
     const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('jlpt.settings.v1')!).state)
     expect(saved.showBoth).toBe(false)

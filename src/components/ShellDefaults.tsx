@@ -8,7 +8,7 @@ import { nextStep, pathStepKey, pathTotals, stepLink, stepState } from '../lib/p
 import { dayNumber, dueIds } from '../lib/srs.ts'
 import { currentStreak } from '../lib/streak.ts'
 import { useIsUnlocked } from '../pages/common.tsx'
-import { StepTitle, usePathInput } from '../pages/Path.tsx'
+import { StepTitle, useLearnerPath, usePathInput } from '../pages/Path.tsx'
 import { useProgress } from '../store/progress.ts'
 import { CheckIcon, FlameIcon, MistakeIcon, ReviewIcon } from './icons.tsx'
 import { Name } from './Loc.tsx'
@@ -41,8 +41,9 @@ export function PathSidebar() {
   return <PathSidebarBody data={state.data} path={state.data.path} />
 }
 
-function PathSidebarBody({ data, path }: { data: LevelOutline; path: PathFile }) {
+function PathSidebarBody({ data, path: written }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
+  const path = useLearnerPath(written)
   const input = usePathInput(data)
   const next = nextStep(path, input)
   const totals = pathTotals(path, input)

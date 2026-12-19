@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import type { TypeScope } from '../lib/jlptFormat.ts'
+import type { Reader } from '../lib/readerPath.ts'
 import { safeStorage, syncAcrossTabs } from './safeStorage.ts'
 
 /** `unlearned`: readings only over kanji not yet learned in a kanji lesson (components/knownKanji.ts). */
@@ -28,6 +29,11 @@ export interface SettingsState {
    * (`switchesFor`); the kinds without a switch (meaning cards …) follow it (`effectiveOff`).
    */
   typeScope: TypeScope
+  /**
+   * Whether the learner reads Chinese characters (lib/readerPath.ts): shorter kanji lessons and path. Separate
+   * from the language of the explanations. Saves from before it existed are `other`: nothing changes for them.
+   */
+  reader: Reader
 }
 
 export const DEFAULT_SETTINGS: SettingsState = {
@@ -41,6 +47,7 @@ export const DEFAULT_SETTINGS: SettingsState = {
   listenRate: '0.85',
   offTypes: [],
   typeScope: 'all',
+  reader: 'other',
 }
 
 interface SettingsActions {
@@ -54,7 +61,8 @@ export function mergeSaved<S extends SettingsState>(saved: unknown, current: S):
   const s = (saved ?? {}) as Partial<SettingsState>
   const offTypes = Array.isArray(s.offTypes) ? s.offTypes.filter((x): x is string => typeof x === 'string') : []
   const typeScope: TypeScope = s.typeScope === 'jlpt' ? 'jlpt' : 'all'
-  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes, typeScope }
+  const reader = s.reader === 'chinese' ? 'chinese' : 'other'
+  return { ...current, ...s, lang: s.lang === 'en' || s.lang === 'zh-Hant' ? s.lang : null, offTypes, typeScope, reader }
 }
 
 export const useSettings = create<SettingsState & SettingsActions>()(
@@ -70,6 +78,18 @@ export const useSettings = create<SettingsState & SettingsActions>()(
 syncAcrossTabs(SETTINGS_KEY, () => useSettings.persist.rehydrate())
 
 export function pickSettings(s: SettingsState): SettingsState {
-  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope } = s
-  return { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate: listenRate ?? '0.85', offTypes: offTypes ?? [], typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all' }
+  const { lang, showBoth, furigana, romaji, theme, unlockAll, timer, listenRate, offTypes, typeScope, reader } = s
+  return {
+    lang,
+    showBoth,
+    furigana,
+    romaji,
+    theme,
+    unlockAll,
+    timer,
+    listenRate: listenRate ?? '0.85',
+    offTypes: offTypes ?? [],
+    typeScope: typeScope === 'jlpt' ? 'jlpt' : 'all',
+    reader: reader === 'chinese' ? 'chinese' : 'other',
+  }
 }

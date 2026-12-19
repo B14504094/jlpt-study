@@ -40,6 +40,14 @@ is recorded in `content/kanji/sources.json`. Changes: only the kanji of the JLPT
 level lists were kept, some readings and meanings were trimmed or corrected,
 and Traditional Chinese meanings, Taiwan forms and notes were added.
 
+**OpenCC.** The Taiwan forms of the kanji (気 → 氣) are checked against the
+Japanese shinjitai → Taiwan conversion table of
+[OpenCC](https://github.com/BYVoid/OpenCC) (© Carbo Kuo and contributors,
+[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)), through the
+[opencc-js](https://github.com/nk2028/opencc-js) package. It is used when the
+data is built (the kanji tags for readers of Chinese and the words that mean
+the same in Chinese); no part of the table is copied into the app.
+
 **KanjiVG.** Stroke order of kana and kanji comes from
 [KanjiVG](https://kanjivg.tagaini.net/), © Ulrich Apel, licensed under
 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The stroke

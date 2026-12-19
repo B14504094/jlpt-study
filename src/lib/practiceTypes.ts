@@ -138,6 +138,7 @@ export function practiceType(q: Question): PracticeType {
       if (q.variant === 'cloze') return 'typedCloze'
       if (q.variant === 'transform') return 'transform'
       if (q.variant === 'number') return 'numbers'
+      if (q.variant === 'kanjiReading') return 'kanjiReading'
       if (q.form) return 'conj'
       if (q.input === 'romaji') return 'kana'
       return 'typedReading'

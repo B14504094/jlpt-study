@@ -34,6 +34,23 @@
     ]
   },
   {
+    "id": "onyomi",
+    "group": "foundations",
+    "module": 2,
+    "ja": "{音読|おんよ}みの{対応|たいおう}",
+    "title": {
+      "en": "Mandarin and on readings",
+      "zhHant": "音讀對應"
+    },
+    "summary": {
+      "en": "For readers of Chinese: regular ways a Mandarin sound becomes a Japanese on reading (-ng → う, {学|がく}).",
+      "zhHant": "給看得懂中文的學習者：國語讀音變成日文音讀的常見規律（-ng → 「う」、「{学|がく}」）。"
+    },
+    "levels": [
+      "N5"
+    ]
+  },
+  {
     "id": "sentence-basics",
     "group": "foundations",
     "module": 3,

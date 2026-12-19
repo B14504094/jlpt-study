@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-19",
   "sources": {
     "jmdictVersion": "3.6.2",
     "jmdictDate": "2026-11-30",
@@ -50,6 +50,10 @@
         "pitch-accent": {
           "sections": 2,
           "quiz": 8
+        },
+        "onyomi": {
+          "sections": 4,
+          "quiz": 10
         },
         "sentence-basics": {
           "sections": 3,
@@ -160,7 +164,7 @@
           "quiz": 10
         }
       },
-      "path": 119
+      "path": 120
     },
     {
       "level": "N4",

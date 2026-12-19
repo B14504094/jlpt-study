@@ -13,18 +13,28 @@ import {
   pathTotals,
   reviewCovers,
   reviewsToCarry,
-  skipKey,
+  skipKeys,
   skippedSteps,
   stepLink,
   stepState,
   type PathInput,
 } from '../lib/path.ts'
+import { readerPath, stepCounts } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
+import { useSettings } from '../store/settings.ts'
 import { CheckIcon, ChevronRight } from '../components/icons.tsx'
 import { Loc, Name } from '../components/Loc.tsx'
 import { Card, PageHeader, ProgressBar, btn } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
+
+/** The path as the learner's profile shows it (lib/readerPath.ts): shorter kanji steps for readers of Chinese. */
+export function useLearnerPath(path: PathFile): PathFile
+export function useLearnerPath(path: PathFile | null): PathFile | null
+export function useLearnerPath(path: PathFile | null): PathFile | null {
+  const reader = useSettings((s) => s.reader)
+  return useMemo(() => (path ? readerPath(path, reader) : null), [path, reader])
+}
 
 /** Everything the path needs to know about the learner's progress at a level. */
 export function usePathInput(data: LevelOutline): PathInput {
@@ -79,7 +89,8 @@ function useForgetFinishedSkips(path: PathFile, input: PathInput) {
 /** "Review · 9 steps" above a review step's title. */
 function ReviewSpan({ data, n }: { data: LevelOutline; n: number }) {
   const t = useT()
-  const covers = data.path ? reviewCovers(data.path, n).length : 0
+  const path = useLearnerPath(data.path)
+  const covers = path ? reviewCovers(path, n).length : 0
   return <span>{t('path.reviewCovers', { n: covers })}</span>
 }
 
@@ -88,7 +99,7 @@ function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; lev
   const t = useT()
   const skip = useProgress((s) => s.skipStep)
   const unskip = useProgress((s) => s.unskipStep)
-  const key = skipKey(level, step)
+  const keys = skipKeys(level, step)
   return (
     <button
       type="button"
@@ -96,7 +107,7 @@ function SkipButton({ step, level, skipped, describedBy }: { step: PathStep; lev
       className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl px-3 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
       aria-describedby={describedBy}
       data-testid={`${skipped ? 'unskip' : 'skip'}-${pathStepKey(step)}`}
-      onClick={() => (skipped ? unskip(key) : skip(key))}
+      onClick={() => (skipped ? unskip(...keys) : skip(...keys))}
     >
       {t(skipped ? 'path.unskip' : 'path.skip')}
     </button>
@@ -127,6 +138,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
     case 'vocab':
       return <>{vocabLabel.step(data.level, step.lesson)}</>
     case 'kanji':
+      if (step.read) return <>{t('path.kanjiDiffers', { n: step.set! })}</>
       return <>{t('path.kanji', { n: step.lesson })}</>
     case 'grammar': {
       const lesson = data.grammarLessons.find((l) => l.lesson === step.lesson)
@@ -252,9 +264,11 @@ export function PathPage() {
   )
 }
 
-function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
+function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
   const lang = useLang()
+  const path = useLearnerPath(written)
+  const counts = useMemo(() => stepCounts(written), [written])
   const input = usePathInput(data)
   useForgetFinishedSkips(path, input)
   const next = nextStep(path, input)
@@ -270,6 +284,9 @@ function PathBody({ data, path }: { data: LevelOutline; path: PathFile }) {
       <Card className="mb-5">
         <About className="-mt-1 mb-2">{t('path.intro')}</About>
         <ProgressBar value={totals.done} max={totals.total} />
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300" data-testid="path-steps" data-chinese={counts.chinese} data-other={counts.other}>
+          {t('path.profileSteps', { n: totals.total, c: counts.chinese, o: counts.other })}
+        </p>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
           {t('path.progress', { n: totals.done, m: totals.total })}
           {skipped.length > 0 && (
@@ -417,9 +434,10 @@ export function NextStepCard({ level }: { level: Level }) {
   return <NextStepBody data={state.data} path={state.data.path} />
 }
 
-function NextStepBody({ data, path }: { data: LevelOutline; path: PathFile }) {
+function NextStepBody({ data, path: written }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
   const lang = useLang()
+  const path = useLearnerPath(written)
   const input = usePathInput(data)
   useForgetFinishedSkips(path, input)
   const next = nextStep(path, input)
@@ -461,8 +479,9 @@ export function LevelPathProgress({ level }: { level: Level }) {
   return <LevelPathBar data={state.data} path={state.data.path} />
 }
 
-function LevelPathBar({ data, path }: { data: LevelOutline; path: PathFile }) {
+function LevelPathBar({ data, path: written }: { data: LevelOutline; path: PathFile }) {
   const t = useT()
+  const path = useLearnerPath(written)
   const input = usePathInput(data)
   const { done, total } = pathTotals(path, input)
   const pct = total ? Math.round((done / total) * 100) : 0

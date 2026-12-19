@@ -98,7 +98,7 @@ export function lookupOf(all: AllData): ItemLookup {
       const k = all.kanji.get(id)
       if (k) {
         // the words under a kanji may be from an easier level
-        return kanjiQuestionForId(k, all.vocab, rng)
+        return kanjiQuestionForId(k, all.vocab, rng, useSettings.getState().reader)
       }
       const entry = all.quiz.get(id)
       if (entry) {

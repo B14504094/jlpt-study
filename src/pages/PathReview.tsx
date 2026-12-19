@@ -12,7 +12,7 @@ import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
-import { StepTitle } from './Path.tsx'
+import { StepTitle, useLearnerPath } from './Path.tsx'
 import { QuizRun } from './Quiz.tsx'
 
 const reviewPath = (level: Level, n: number, seed: number) => `/level/${level}/review/${n}/${seed}`
@@ -47,7 +47,8 @@ function useReviewOff(): string[] {
 }
 
 function ReviewLoader({ data, n, seed }: { data: LevelOutline; n: number; seed: number }) {
-  const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
+  const path = useLearnerPath(data.path)
+  const covers = useMemo(() => (path ? reviewCovers(path, n) : []), [path, n])
   const off = useReviewOff()
   const config = useMemo(() => reviewConfig(data.level, covers, n, off), [data.level, covers, n, off])
   const state = useQuizContent(config)
@@ -55,10 +56,12 @@ function ReviewLoader({ data, n, seed }: { data: LevelOutline; n: number; seed: 
   return <Loaded state={state}>{(content) => <Review data={data} n={n} seed={seed} content={content} />}</Loaded>
 }
 
-function Review({ data, n, seed, content }: { data: LevelOutline; n: number; seed: number; content: QuizContent }) {
+function Review({ data, n, seed, content: loaded }: { data: LevelOutline; n: number; seed: number; content: QuizContent }) {
   const t = useT()
   const level = data.level
-  const covers = useMemo(() => (data.path ? reviewCovers(data.path, n) : []), [data, n])
+  const content = useMemo(() => ({ ...loaded, pathReview: true }), [loaded])
+  const path = useLearnerPath(data.path)
+  const covers = useMemo(() => (path ? reviewCovers(path, n) : []), [path, n])
   const off = useReviewOff()
   const config = useMemo(() => reviewConfig(level, covers, n, off), [level, covers, n, off])
   const markDone = useProgress((s) => s.markDone)

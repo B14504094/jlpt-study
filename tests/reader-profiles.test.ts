@@ -1,0 +1,411 @@
+/**
+ * The two learner profiles (src/lib/readerPath.ts): a reader of Chinese gets shorter kanji lessons and path; every
+ * other learner gets the full kanji content. The kanji groups, the merged path, the drills of both profiles and
+ * the saved setting.
+ */
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import { describe, expect, it } from 'vitest'
+import { KanjiFileSchema, PathFileSchema, type Kanji, type Level, type VocabItem } from '../src/data/schema.ts'
+import { buildExport, parseExport } from '../src/lib/backup.ts'
+import { stepSources } from '../src/lib/customQuiz.ts'
+import { buildKanjiSession, kanjiQuestionForId, kanjiTypedReadingQuestion } from '../src/lib/kanjiDrill.ts'
+import { buildKanjiPractice } from '../src/lib/kanjiPractice.ts'
+import { checkTyped } from '../src/lib/practiceGen.ts'
+import { FOLDED_MAX, buildVocabPractice, foldedQuestions } from '../src/lib/practiceSession.ts'
+import { practiceType } from '../src/lib/practiceTypes.ts'
+import { finishedSkips, pathStepKey, skipKeys, stepLink, stepState, type PathInput } from '../src/lib/path.ts'
+import { KANJI_TAGS, differs, kanjiLessons, meaningKnown, readWithProblems, readerPath, readingsOnly, stepCounts, stepKanji, wordsToWatch, type KanjiTag } from '../src/lib/readerPath.ts'
+import { mulberry32 } from '../src/lib/rng.ts'
+import { foldKanji, type FoldSource } from '../src/lib/foldedKanji.ts'
+import { wordTags } from '../src/lib/search.ts'
+import type { TypeQuestion } from '../src/lib/types.ts'
+import { groupMatches } from '../src/lib/wordList.ts'
+import { newCard } from '../src/lib/srs.ts'
+import { DEFAULT_SETTINGS, mergeSaved, pickSettings } from '../src/store/settings.ts'
+import { KOKUJI, tagProblems } from '../scripts/lib/checks.ts'
+import { foldedLevels } from '../scripts/lib/taught.ts'
+import { zhOf, zhContext } from '../scripts/lib/zhWords.ts'
+import { applyReaderRuns } from '../scripts/lib/readerMerge.ts'
+import { levelFiles, n5 } from './helpers.ts'
+
+const read = (p: string): unknown => JSON.parse(readFileSync(fileURLToPath(new URL(`../${p}`, import.meta.url)), 'utf8'))
+const LEVELS: Level[] = ['N5', 'N4', 'N3', 'N2', 'N1']
+const kanjiOf = (l: Level) => KanjiFileSchema.parse(read(`src/data/kanji/${l.toLowerCase()}.json`)).kanji
+const pathOf = (l: Level) => PathFileSchema.parse(read(`src/data/path/${l.toLowerCase()}.json`))
+const allKanji = new Map(LEVELS.flatMap((l) => kanjiOf(l)).map((k) => [k.char, k]))
+const k = (c: string) => allKanji.get(c)!
+
+describe('the kanji tags', () => {
+  const has = (c: string, ...tags: KanjiTag[]) => expect(k(c).tags, c).toEqual(tags)
+  it('say for every kanji of every level how it differs from Chinese', () => {
+    for (const l of LEVELS) for (const x of kanjiOf(l)) for (const t of x.tags) expect(KANJI_TAGS).toContain(t)
+    expect(allKanji.size).toBe(2211)
+  })
+
+  it('agree with the examples of each kind, and hold every tag that applies', () => {
+    for (const c of '山川雨火') has(c)
+    for (const c of '学国来読毎') has(c, 'formDiffers')
+    for (const c of '込働峠') has(c, 'japanOnly')
+    for (const c of '走娘湯汽') has(c, 'meaningDiffers')
+    // Both another form and another meaning.
+    for (const c of '気円万駅会着図') has(c, 'formDiffers', 'meaningDiffers')
+  })
+
+  it('mark every kanji written otherwise in Taiwan, whatever else is true of it', () => {
+    for (const x of allKanji.values()) expect(x.tags.includes('formDiffers'), x.char).toBe(!!x.tw && !KOKUJI.has(x.char))
+  })
+
+  it('mark as Japan-only only the kanji made in Japan, not rare Chinese ones', () => {
+    expect([...allKanji.values()].filter((x) => x.tags.includes('japanOnly')).map((x) => x.char).sort()).toEqual([...'込働峠塀枠笹凪匁柾麿'].sort())
+    for (const c of '萩槙栞柊澪') expect(k(c).tags).toContain('meaningDiffers')
+  })
+
+  it('name the words that mislead, false friends first', () => {
+    const words = [{ w: '百', zh: 'same' as const }, { w: '八百屋' }, { w: '一番', zh: 'false' as const }]
+    expect(wordsToWatch({ tags: ['meaningDiffers'] }, words).map((x) => x.w)).toEqual(['一番', '八百屋'])
+    expect(wordsToWatch({ tags: ['formDiffers'] }, words)).toEqual([])
+  })
+
+  it('are checked against the Taiwan form, OpenCC and the list of kanji made in Japan', () => {
+    expect(tagProblems({ char: '山', tags: [] })).toEqual([])
+    expect(tagProblems({ char: '気', tags: ['formDiffers', 'meaningDiffers'], tw: '氣' })).toEqual([])
+    expect(tagProblems({ char: '気', tags: ['meaningDiffers', 'formDiffers'], tw: '氣' })).toEqual([expect.stringContaining('in the order')])
+    expect(tagProblems({ char: '気', tags: ['formDiffers'] })).toEqual([expect.stringContaining('needs "tw"'), expect.stringContaining('OpenCC writes it 氣')])
+    expect(tagProblems({ char: '学', tags: ['meaningDiffers'], tw: '學' })).toEqual([expect.stringContaining('needs the tag "formDiffers"')])
+    expect(tagProblems({ char: '込', tags: [], tw: '入' })).toContainEqual(expect.stringContaining('japanOnly'))
+    expect(tagProblems({ char: '萩', tags: ['japanOnly'] })).toEqual([expect.stringContaining('made in Japan')])
+    // OpenCC's old form that Taiwan does not use (研 → 硏) is on the list.
+    expect(tagProblems({ char: '研', tags: [] })).toEqual([])
+  })
+})
+
+describe('words for readers of Chinese', () => {
+  const ctx = zhContext(LEVELS.map((l) => read(`content/kanji/${l.toLowerCase()}/notes.json`) as Parameters<typeof zhContext>[0][number]))
+  it('are the same when their Taiwan spelling is their Chinese meaning, false friends from the notes', () => {
+    expect(zhOf('学生', ['學生'], ctx)).toBe('same')
+    expect(zhOf('天気', ['天氣'], ctx)).toBe('same')
+    expect(zhOf('手紙', ['信'], ctx)).toBe('false')
+    expect(zhOf('勉強', ['讀書', '學習'], ctx)).toBe('false')
+    // One kanji that means something else, not written in its Chinese meaning.
+    expect(zhOf('走る', ['跑'], ctx)).toBe('false')
+    expect(zhOf('ひらがな', ['平假名'], ctx)).toBeUndefined()
+  })
+
+  it('are flagged in the built data', () => {
+    const word = (w: string) => n5.vocab.find((v) => v.word === w)!
+    expect(word('学校').zh).toBe('same')
+    expect(word('手紙').zh).toBe('false')
+    expect(word('新聞').zh).toBe('false')
+  })
+
+  it('have tags for the lists: a false friend differs in meaning, a word as in Chinese at most in form', () => {
+    const tags = new Map([...allKanji.values()].map((x) => [x.char, x.tags]))
+    // 生 misleads in 先生, but 学生 is 學生: it differs only in form.
+    expect(tags.get('生')).toEqual(['meaningDiffers'])
+    expect(wordTags({ word: '学生', zh: 'same' }, tags)).toEqual(['formDiffers'])
+    expect(wordTags({ word: '手紙', zh: 'false' }, tags)).toEqual(['meaningDiffers'])
+    expect(wordTags({ word: '駅', zh: 'false' }, tags)).toEqual(['formDiffers', 'meaningDiffers'])
+    expect(wordTags({ word: '山', zh: 'same' }, tags)).toEqual([])
+    // Not the same as in Chinese: every tag of its kanji.
+    expect(wordTags({ word: '働く' }, tags)).toEqual(['japanOnly'])
+    expect(wordTags({ word: 'これ' }, tags)).toBeUndefined()
+  })
+
+  it('and kanji are found in the lists under every tag they have', () => {
+    const row = { kind: 'kanji', tags: 'bd' } as const
+    for (const g of ['form', 'meaning', 'differs', 'all'] as const) expect(groupMatches(row, g), g).toBe(true)
+    for (const g of ['same', 'japan'] as const) expect(groupMatches(row, g), g).toBe(false)
+    expect(groupMatches({ kind: 'kanji', tags: '' }, 'same')).toBe(true)
+    expect(groupMatches({ kind: 'kanji', tags: '' }, 'differs')).toBe(false)
+    expect(groupMatches({ kind: 'vocab', tags: undefined }, 'same')).toBe(false)
+    expect(groupMatches({ kind: 'grammar' }, 'differs')).toBe(true)
+  })
+})
+
+describe('the path of each profile', () => {
+  it('is shorter for readers of Chinese at every level', () => {
+    for (const l of LEVELS) {
+      const c = stepCounts(pathOf(l))
+      expect(c.chinese, l).toBeLessThan(c.other)
+      expect(readWithProblems(pathOf(l), kanjiOf(l)), l).toEqual([])
+    }
+  })
+
+  it('keeps the written path for other learners, without the readers-of-Chinese aid', () => {
+    const p = readerPath(pathOf('N5'), 'other')
+    const steps = p.stages.flatMap((s) => s.steps)
+    expect(steps.some((s) => s.kind === 'topic' && s.topic === 'onyomi')).toBe(false)
+    expect(steps.filter((s) => s.kind === 'kanji').map((s) => pathStepKey(s))).toEqual(
+      Array.from({ length: 8 }, (_, i) => `kanji:${i + 1}`),
+    )
+  })
+
+  it('keeps kanji steps only for the kanji that differ from Chinese, each in one step of at most 12', () => {
+    for (const l of LEVELS) {
+      const steps = readerPath(pathOf(l), 'chinese').stages.flatMap((s) => s.steps).filter((s) => s.kind === 'kanji')
+      const taught = steps.map((s) => stepKanji(s, kanjiOf(l)).map((x) => x.char))
+      for (const chars of taught) {
+        expect(chars.length, l).toBeGreaterThan(0)
+        expect(chars.length, l).toBeLessThanOrEqual(12)
+      }
+      expect(taught.flat().sort()).toEqual(kanjiOf(l).filter(differs).map((x) => x.char).sort())
+      // Numbered from 1, as the path shows them.
+      expect(steps.map((s) => s.set)).toEqual(steps.map((_, i) => i + 1))
+    }
+  })
+
+  it('links such a step to its kanji, after the on-reading aid', () => {
+    const steps = readerPath(pathOf('N5'), 'chinese').stages.flatMap((s) => s.steps)
+    const aid = steps.findIndex((s) => s.kind === 'topic' && s.topic === 'onyomi')
+    const at = steps.findIndex((s) => s.kind === 'kanji')
+    expect(aid).toBeGreaterThan(-1)
+    expect(aid).toBeLessThan(at)
+    const first = steps[at]
+    expect(pathStepKey(first)).toBe('kanji:1-4')
+    expect(stepLink(first, 'N5')).toBe('/level/N5/kanji/1?to=4')
+    expect(stepSources(first, 'N5')).toEqual(['kanji:N5:1', 'kanji:N5:2', 'kanji:N5:3', 'kanji:N5:4'])
+    // A step of one lesson has its plain key and still says that it is this path's step.
+    expect(pathStepKey({ kind: 'kanji', lesson: 8, to: 8, read: true })).toBe('kanji:8')
+    expect(stepLink({ kind: 'kanji', lesson: 8, to: 8, read: true }, 'N5')).toBe('/level/N5/kanji/8?to=8')
+  })
+
+  it('reports a step without kanji to teach, and a kanji without a step', () => {
+    const path = { ...pathOf('N5'), stages: [{ ...pathOf('N5').stages[0], steps: [{ kind: 'kanji' as const, lesson: 1 }] }] }
+    const x = (char: string, lesson: number, tags: KanjiTag[]) => ({ char, lesson, tags })
+    expect(readWithProblems(path, [x('山', 1, [])])).toEqual([expect.stringContaining('no kanji that differs')])
+    expect(readWithProblems(path, [x('気', 1, ['formDiffers']), x('学', 2, ['formDiffers'])])).toEqual([expect.stringContaining('学: in 0 steps')])
+  })
+
+  it('places a merged step where its last lesson was, so nothing is taught earlier', () => {
+    const written = pathOf('N4').stages.flatMap((s) => s.steps)
+    const zh = readerPath(pathOf('N4'), 'chinese').stages.flatMap((s) => s.steps)
+    const before = (steps: typeof written, key: string) => steps.slice(0, steps.findIndex((s) => pathStepKey(s) === key)).map(pathStepKey)
+    for (const s of zh)
+      if (s.kind === 'kanji') {
+        // The steps before it on this path are the steps before its last lesson on the written path, less the
+        // kanji lessons merged later and the kanji steps of other merges.
+        const other = before(written, `kanji:${s.to}`).filter((x) => !x.startsWith('kanji:'))
+        expect(before(zh, pathStepKey(s)).filter((x) => !x.startsWith('kanji:'))).toEqual(other)
+      }
+  })
+
+  it('applies the merged runs of content/path/reader.json', () => {
+    const runs = read('content/path/reader.json') as Record<Level, number[][]>
+    for (const l of LEVELS) {
+      for (const run of runs[l]) expect(run, l).toEqual(Array.from({ length: run.length }, (_, i) => run[0] + i))
+      expect(applyReaderRuns(PathFileSchema.parse(read(`content/path/${l.toLowerCase()}.json`)), runs[l])).toEqual(pathOf(l))
+    }
+  })
+})
+
+describe('kanji in the vocabulary lessons of readers of Chinese', () => {
+  const folded = foldedLevels()
+  const all = [...folded].flatMap(([level, f]) => Object.entries(f).flatMap(([lesson, ks]) => ks.map((x) => ({ level, lesson: Number(lesson), ...x }))))
+
+  it('are all the kanji that are the same as in Chinese, each once', () => {
+    expect(all.map((x) => x.char).sort()).toEqual([...allKanji.values()].filter((x) => !differs(x)).map((x) => x.char).sort())
+  })
+
+  it('come where a word first uses them, with that word', () => {
+    const words = new Map(LEVELS.flatMap((l) => levelFiles(l).vocab.map((v) => [v.id, v] as const)))
+    const order = LEVELS.flatMap((l) => pathOf(l).stages.flatMap((s) => s.steps).flatMap((s) => (s.kind === 'vocab' ? [`${l}:${s.lesson}`] : [])))
+    const firstUse = new Map<string, number>()
+    for (const v of words.values()) for (const c of v.word) firstUse.set(c, Math.min(firstUse.get(c) ?? Infinity, order.indexOf(`${v.level}:${v.lesson}`)))
+    for (const x of all) {
+      if (!x.word) {
+        // A kanji no word uses stays in its own level.
+        expect(firstUse.has(x.char), x.char).toBe(false)
+        expect(x.level, x.char).toBe(k(x.char).level)
+        continue
+      }
+      expect(words.get(x.word)!.word).toContain(x.char)
+      expect(order.indexOf(`${x.level}:${x.lesson}`), x.char).toBe(firstUse.get(x.char))
+    }
+  })
+
+  it('follow the order of the path, and spread the kanji without a word', () => {
+    const of = (level: Level, lessons: number[], words: [number, string][], chars: string): FoldSource => ({
+      level,
+      lessons,
+      vocab: words.map(([lesson, word], i) => ({ id: `${level}-${i}`, lesson, word })),
+      kanji: [...chars].map((char) => ({ id: char, char, on: [], kun: [], tags: char === '気' ? ['formDiffers'] : [] })),
+    })
+    const out = foldKanji([of('N5', [2, 1], [[1, '山'], [2, '山川'], [2, '気']], '川気'), of('N4', [1, 2], [], '山藤浩')])
+    const lesson = (level: Level, n: number) => (out.get(level)![n] ?? []).map((x) => [x.char, x.word])
+    // Lesson 2 comes first on this path; 山 is an N4 kanji, met in an N5 word. 気 differs, so it has its own step.
+    expect(lesson('N5', 2)).toEqual([['山', 'N5-1'], ['川', 'N5-1']])
+    expect(lesson('N5', 1)).toEqual([])
+    expect([lesson('N4', 1), lesson('N4', 2)]).toEqual([[['藤', undefined]], [['浩', undefined]]])
+  })
+
+  it('get a typed reading question in the lesson, new ones of the level first', () => {
+    const lesson = 6
+    const items = n5.vocab.filter((v) => v.lesson === lesson)
+    const here = folded.get('N5')![lesson]
+    expect(here.length).toBeGreaterThan(FOLDED_MAX)
+    const own = here.filter((x) => x.id.startsWith('n5-'))
+    for (let seed = 1; seed <= 20; seed++) {
+      const qs = foldedQuestions(here, 'N5', new Set(), mulberry32(seed))
+      expect(qs).toHaveLength(FOLDED_MAX)
+      expect(qs.every((q) => practiceType(q) === 'kanjiReading')).toBe(true)
+      // Cards only for this level's kanji; another level's counts for its word, so a review need not load that level.
+      for (const q of qs) expect(q.itemIds[0]).toMatch(/^n5-/)
+      expect(qs.filter((q) => /-k-/.test(q.itemIds[0]))).toHaveLength(Math.min(FOLDED_MAX, own.length))
+    }
+    const learnedOwn = foldedQuestions(here, 'N5', new Set(own.map((x) => x.id)), mulberry32(1))
+    if (here.length - own.length >= FOLDED_MAX) expect(learnedOwn.some((q) => /-k-/.test(q.itemIds[0]))).toBe(false)
+    const plain = buildVocabPractice(items, { reader: 'chinese' }, mulberry32(4))
+    const withKanji = buildVocabPractice(items, { reader: 'chinese', folded: here }, mulberry32(4))
+    const typed = (qs: { key?: string }[]) => qs.filter((q) => q.key?.startsWith('kt:')).length
+    expect(typed(plain)).toBe(0)
+    expect(typed(withKanji)).toBe(FOLDED_MAX)
+  })
+})
+
+describe('progress on both paths', () => {
+  const kanji = kanjiOf('N5')
+  const input = (over: Partial<PathInput> = {}): PathInput => ({
+    level: 'N5',
+    vocab: n5.vocab,
+    grammar: n5.grammar,
+    kanji,
+    reading: null,
+    listening: [],
+    cards: {},
+    done: {},
+    checkpointPassed: false,
+    ...over,
+  })
+  const learned = (ids: string[]) => Object.fromEntries(ids.map((id) => [id, { ...newCard(0), reps: 1 }]))
+  const merged = readerPath(pathOf('N5'), 'chinese')
+    .stages.flatMap((s) => s.steps)
+    .find((s) => s.kind === 'kanji')!
+
+  it('a merged step is done when its kanji that differ are learned; the lessons on the other path need the rest too', () => {
+    const lessons = merged.kind === 'kanji' ? kanjiLessons(merged) : []
+    const own = kanji.filter((x) => lessons.includes(x.lesson))
+    const some = learned(own.filter(differs).map((x) => x.id))
+    expect(stepState(merged, input({ cards: some })).complete).toBe(true)
+    expect(stepState({ kind: 'kanji', lesson: 1 }, input({ cards: some })).complete).toBe(false)
+    const cards = learned(own.map((x) => x.id))
+    expect(stepState(merged, input({ cards })).complete).toBe(true)
+    for (const lesson of lessons) expect(stepState({ kind: 'kanji', lesson }, input({ cards })).complete).toBe(true)
+    // One lesson learned is not the whole step.
+    const one = learned(kanji.filter((x) => x.lesson === lessons[0]).map((x) => x.id))
+    expect(stepState(merged, input({ cards: one })).complete).toBe(false)
+  })
+
+  it('skipping a merged step skips each of its lessons, so switching profile keeps the skips', () => {
+    const keys = skipKeys('N5', merged)
+    expect(keys).toEqual(kanjiLessons(merged as Extract<typeof merged, { kind: 'kanji' }>).map((l) => `N5:kanji:${l}`))
+    const skipped = Object.fromEntries(keys.map((key) => [key, 1]))
+    expect(stepState(merged, input({ skipped })).skipped).toBe(true)
+    expect(stepState({ kind: 'kanji', lesson: 1 }, input({ skipped })).skipped).toBe(true)
+    // A lesson skipped on the other path alone does not skip the merged step.
+    expect(stepState(merged, input({ skipped: { 'N5:kanji:1': 1 } })).skipped).toBe(false)
+  })
+
+  it('finishing a step of readers of Chinese forgets a skip only where the whole lesson is learned', () => {
+    const path = readerPath(pathOf('N5'), 'chinese')
+    const skipped = Object.fromEntries(skipKeys('N5', merged).map((key) => [key, 1]))
+    const differing = learned(kanji.filter(differs).map((x) => x.id))
+    // Lesson 1 would be unfinished on the other path, so its skip stays.
+    expect(finishedSkips(path, input({ skipped, cards: differing }))).not.toContain('N5:kanji:1')
+    expect(finishedSkips(path, input({ skipped, cards: learned(kanji.map((x) => x.id)) })).sort()).toEqual(Object.keys(skipped).sort())
+  })
+})
+
+describe('kanji drills of each profile', () => {
+  const N5 = levelFiles('N5')
+  const vocab = new Map<string, VocabItem>(N5.vocab.map((v) => [v.id, v]))
+  const lesson = N5.kanji.filter((x) => x.lesson === 1)
+  const same = lesson.filter((x) => !differs(x))
+  const types = (qs: { kind: string }[]) => new Set(qs.map((q) => practiceType(q as Parameters<typeof practiceType>[0])))
+
+  it('ask a reader of Chinese only readings of a kanji the same as in Chinese', () => {
+    expect(same.length).toBeGreaterThan(3)
+    for (let seed = 1; seed <= 20; seed++) {
+      const qs = buildKanjiSession(same, vocab, mulberry32(seed), 'chinese')
+      expect([...types(qs)].every((t) => t === 'kanjiReading'), `seed ${seed}`).toBe(true)
+      const practice = buildKanjiPractice(same, vocab, { strokes: N5.strokes }, mulberry32(seed))
+      expect(types(practice).has('kanji')).toBe(true)
+      const zh = buildKanjiPractice(same, vocab, { strokes: N5.strokes, reader: 'chinese' }, mulberry32(seed))
+      for (const t of ['kanji', 'write', 'parts']) expect(types(zh).has(t as never), `seed ${seed} ${t}`).toBe(false)
+    }
+  })
+
+  it('still ask other learners meanings and handwriting', () => {
+    const qs = buildKanjiSession(same, vocab, mulberry32(3))
+    expect(qs.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(true)
+    const practice = buildKanjiPractice(lesson, vocab, { strokes: N5.strokes }, mulberry32(3))
+    expect(practice.some((q) => q.kind === 'write')).toBe(true)
+  })
+
+  it('let a reader of Chinese write a kanji of another form, and ask no meaning of it', () => {
+    const form = N5.kanji.filter((x) => x.tags.join() === 'formDiffers')
+    let wrote = false
+    for (let seed = 1; seed <= 20; seed++) {
+      const qs = buildKanjiPractice(form, vocab, { strokes: N5.strokes, reader: 'chinese' }, mulberry32(seed))
+      expect(qs.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(false)
+      wrote ||= qs.some((q) => q.kind === 'write')
+    }
+    expect(wrote).toBe(true)
+  })
+
+  it('give the full drill to a kanji that is Japan-only or means something else', () => {
+    const meaning = N5.kanji.filter((x) => x.tags.includes('meaningDiffers'))
+    expect(meaningKnown(meaning[0], 'chinese')).toBe(false)
+    const qs = buildKanjiSession(meaning, vocab, mulberry32(5), 'chinese')
+    expect(qs.some((q) => q.kind === 'mc' && q.variant === 'kanjiMeaning')).toBe(true)
+  })
+
+  it('review a known kanji by its reading', () => {
+    const x = same[0]
+    for (let seed = 1; seed <= 30; seed++) {
+      const q = kanjiQuestionForId(x, vocab, mulberry32(seed), 'chinese')!
+      expect(practiceType(q), `seed ${seed}`).toBe('kanjiReading')
+    }
+  })
+
+  it('accept any reading typed, with or without the okurigana', () => {
+    const one = k('四')
+    expect(readingsOnly(one, 'chinese')).toBe(true)
+    expect(readingsOnly(one, 'other')).toBe(false)
+    const q = kanjiTypedReadingQuestion(one) as TypeQuestion
+    expect(practiceType(q)).toBe('kanjiReading')
+    for (const typed of ['し', 'シ', 'よん', 'よ', 'よっつ', 'shi']) expect(checkTyped(q, typed), typed).toBe(true)
+    expect(checkTyped(q, 'に')).toBe(false)
+    const eat = k('食') as Kanji
+    expect(checkTyped(kanjiTypedReadingQuestion(eat) as TypeQuestion, 'たべる')).toBe(true)
+  })
+})
+
+describe('word drills of each profile', () => {
+  const same = n5.vocab.filter((v) => v.zh === 'same').slice(0, 20)
+  it('ask a reader of Chinese readings, not meanings, of words that mean what they mean in Chinese', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const qs = buildVocabPractice(same, { reader: 'chinese' }, mulberry32(seed))
+      const kinds = qs.filter((q) => q.kind !== 'match' && q.kind !== 'memory').map((q) => practiceType(q))
+      expect(kinds.filter((t) => t === 'meaning' || t === 'flash'), `seed ${seed}`).toEqual([])
+      const other = buildVocabPractice(same, {}, mulberry32(seed)).map((q) => practiceType(q))
+      expect(other.length).toBe(qs.length)
+    }
+    const all = Array.from({ length: 10 }, (_, s) => buildVocabPractice(same, {}, mulberry32(s + 1)).map((q) => practiceType(q))).flat()
+    expect(all).toContain('meaning')
+  })
+})
+
+describe('the setting', () => {
+  it('is "other" for saves from before it existed, and travels in a backup', () => {
+    expect(DEFAULT_SETTINGS.reader).toBe('other')
+    expect(mergeSaved({ lang: 'zh-Hant', showBoth: false }, DEFAULT_SETTINGS).reader).toBe('other')
+    expect(mergeSaved({ reader: 'chinese' }, DEFAULT_SETTINGS).reader).toBe('chinese')
+    expect(mergeSaved({ reader: 'nonsense' }, DEFAULT_SETTINGS).reader).toBe('other')
+    const settings = pickSettings({ ...DEFAULT_SETTINGS, reader: 'chinese' })
+    expect(settings.reader).toBe('chinese')
+    const progress = { cards: {}, mistakes: {}, days: {}, checkpoints: {}, unlocked: [], conj: {}, done: {}, skipped: {} }
+    const file = parseExport(JSON.stringify(buildExport(progress as never, settings)))
+    expect(file?.settings?.reader).toBe('chinese')
+  })
+})

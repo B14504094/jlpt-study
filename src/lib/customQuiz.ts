@@ -29,7 +29,7 @@ import {
 } from './conjDrill.ts'
 import { lessonForms, lessonOfForm } from './conjLessons.ts'
 import { KANJI_RE } from './furigana.ts'
-import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion } from './kanjiDrill.ts'
+import { kanjiFillQuestion, kanjiInWordReadingQuestion, kanjiInWordWritingQuestion, kanjiMeaningQuestion, kanjiOwnReadingQuestion, kanjiTypedReadingQuestion } from './kanjiDrill.ts'
 import { kanjiWriteQuestion, partsQuestion, type KanjiParts } from './kanjiPractice.ts'
 import { pathStepKey } from './path.ts'
 import {
@@ -44,10 +44,11 @@ import {
 import { clozeQuestions, listeningQuestion, passageQuestions } from './reading.ts'
 import { mulberry32, shuffle, type Rng } from './rng.ts'
 import { topicOfQuizId } from './dataScope.ts'
+import { kanjiLessons, meaningKnown, readingsOnly, type Reader } from './readerPath.ts'
 import { quizQuestion, quizRefs, type QuizRef } from './topicDrill.ts'
 import type { Question } from './types.ts'
 import { NUMBER_KINDS, isNumberId, lessonCtx, levelCtx, numberQuestion, replyQuestion, type StepCtx } from './practiceGen.ts'
-import { genEnv, grammarQuestionOf, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
+import { genEnv, grammarQuestionOf, meaningObvious, vocabQuestionOf, type GrammarKind, type VocabKind } from './practiceSession.ts'
 import { mixBy, practiceType, type PracticeType } from './practiceTypes.ts'
 
 // ---------- question types ----------
@@ -242,6 +243,10 @@ export interface QuizContent {
    * are not loaded whole. A level in `levels` is used from there.
    */
   easierVocab?: ReadonlyMap<Level, readonly VocabItem[]>
+  /** Whose questions (lib/readerPath.ts): a reader of Chinese gets no meaning questions on kanji they know. */
+  reader?: Reader
+  /** A path review for a reader of Chinese: a kanji lesson is only its kanji that differ from Chinese, as on the path. */
+  pathReview?: boolean
 }
 
 export interface QuizLevel {
@@ -337,11 +342,14 @@ function examFormatFits(v: VocabItem, t: QType): boolean {
   return true
 }
 
-function vocabUnit(v: VocabItem, source: string): Unit {
+function vocabUnit(v: VocabItem, source: string, reader?: Reader): Unit {
+  const types = VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && examFormatFits(v, t))
+  // A reader of Chinese and a word that means what its kanji mean in Chinese: no meaning question, when others fit.
+  const forReader = meaningObvious(v, reader) ? types.filter((t) => t !== 'meaning') : types
   return {
     key: v.id,
     source,
-    types: VOCAB_QTYPES.filter((t) => (t !== 'typedReading' || canTypeReading(v)) && examFormatFits(v, t)),
+    types: forReader.length ? forReader : types,
     make: (type, rng) => {
       if (type === 'meaning') return vocabMeaningQuestion(v, rng() < 0.5 ? 'ja2m' : 'm2ja', rng)
       if (type === 'wordListen') return vocabListenQuestion(v, rng)
@@ -390,7 +398,14 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
   }
   for (const v of wordsTaughtBy(data, pos)) taught.set(v.id, v)
   const { parts, strokes } = content
-  const types: QType[] = ['kanjiReading', 'kanjiWriting', 'kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
+  const reader = content.reader ?? 'other'
+  // A reader of Chinese: only the readings of a kanji that is the same in Chinese; a kanji in another form also
+  // its Japanese spelling and handwriting. Every other kanji gets every kind.
+  const types: QType[] = readingsOnly(k, reader)
+    ? ['kanjiReading']
+    : meaningKnown(k, reader)
+      ? ['kanjiReading', 'kanjiWriting', ...(strokes?.[k.char] ? (['write'] as const) : [])]
+      : ['kanjiReading', 'kanjiWriting', 'kanji', ...(parts?.[k.char] ? (['parts'] as const) : []), ...(strokes?.[k.char] ? (['write'] as const) : [])]
   return {
     key: k.id,
     source,
@@ -399,7 +414,7 @@ function kanjiUnit(k: Kanji, data: QuizLevel, content: QuizContent, source: stri
       if (type === 'parts') return parts && partsQuestion(k, parts, rng)
       if (type === 'write') return strokes && kanjiWriteQuestion(k, strokes)
       // The exam's 漢字読み and 表記, on a word with the kanji taught by this lesson.
-      if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng)
+      if (type === 'kanjiReading') return kanjiInWordReadingQuestion(k, taught, rng) ?? (meaningKnown(k, reader) ? kanjiOwnReadingQuestion(k, rng) ?? kanjiTypedReadingQuestion(k) : undefined)
       if (type === 'kanjiWriting') return kanjiInWordWritingQuestion(k, taught, rng)
       const r = rng()
       const inWord =
@@ -531,7 +546,7 @@ export function itemUnit(id: string, content: QuizContent, source: string): Unit
   const data = content.levels.get(level)
   if (data) {
     const v = data.vocab.find((x) => x.id === id)
-    if (v) return vocabUnit(v, source)
+    if (v) return vocabUnit(v, source, content.reader)
     const g = data.grammar.find((x) => x.id === id)
     if (g) return grammarUnit(g, data, content, source)
     const k = data.kanji.find((x) => x.id === id)
@@ -553,11 +568,11 @@ export function sourceUnits(key: string, content: QuizContent, lists: QuizConfig
   const lesson = Number(s.id)
   switch (s.kind) {
     case 'vocab':
-      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key))
+      return data.vocab.filter((v) => v.lesson === lesson).map((v) => vocabUnit(v, key, content.reader))
     case 'grammar':
       return data.grammar.filter((p) => p.lesson === lesson).map((p) => grammarUnit(p, data, content, key))
     case 'kanji':
-      return data.kanji.filter((k) => k.lesson === lesson).map((k) => kanjiUnit(k, data, content, key))
+      return data.kanji.filter((k) => k.lesson === lesson && !(content.pathReview && readingsOnly(k, content.reader ?? 'other'))).map((k) => kanjiUnit(k, data, content, key))
     case 'topic': {
       const file = content.topics.get(s.id as TopicId)
       return file ? [...quizRefs(file, s.level).map((r) => topicUnit(r, key)), ...(s.id === 'numbers' ? numberUnits(s.level, key) : [])] : []
@@ -892,8 +907,9 @@ export function stepSources(step: PathStep, level: Level, n = 0): string[] {
   switch (step.kind) {
     case 'vocab':
     case 'grammar':
-    case 'kanji':
       return [key(step.kind, step.lesson)]
+    case 'kanji':
+      return kanjiLessons(step).map((lesson) => key('kanji', lesson))
     case 'topic':
       return [key('topic', step.topic)]
     case 'reading':

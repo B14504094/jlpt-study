@@ -2,6 +2,8 @@
  * Content checks shared by `data:check` (one authored batch) and `validate`
  * (everything under src/data). Each function returns a list of problems.
  */
+import { KANJI_TAGS, type KanjiTag } from '../../src/lib/readerPath.ts'
+import * as OpenCC from 'opencc-js'
 import { toKana } from 'wanakana'
 import { z } from 'zod'
 import {
@@ -592,6 +594,12 @@ export const KanjiNotesSchema = z.strictObject({
         en: z.array(text).min(1).max(4),
         zh: z.array(text).min(1).max(4),
         tw: text.optional(),
+        /**
+         * How it differs from Chinese (src/lib/readerPath.ts); every tag that applies, none for the same as in
+         * Chinese. `formDiffers`: the Taiwan form in `tw`. `japanOnly`: a kanji made in Japan (KOKUJI).
+         * `meaningDiffers`: one of two judges or more found that the kanji or its common words mislead.
+         */
+        tags: z.array(z.enum(KANJI_TAGS)),
         note: LocalizedSchema.optional(),
       }),
     )
@@ -599,6 +607,34 @@ export const KanjiNotesSchema = z.strictObject({
   falseFriends: z.array(FalseFriendSchema),
 })
 export type KanjiNotes = z.infer<typeof KanjiNotesSchema>
+
+/**
+ * OpenCC's Japanese shinjitai → Taiwan table (opencc-js, Apache-2.0) gives an old form for these kanji that
+ * Taiwan does not use (研 → 硏), or another character altogether (喫 → 吃, 鮎 → 鯰): Taiwan writes them as Japan does.
+ */
+export const OPENCC_TAIWAN_SAME = new Set([...'研真緒瓶並郎衛併慎即概岳翻鎮晃褒槙萌喫鮎凜'])
+const openccTw = OpenCC.Converter({ from: 'jp', to: 'tw' })
+
+/** Kanji made in Japan (国字) that Chinese has not taken over (搾, as 榨, it has). */
+export const KOKUJI = new Set([...'込働畑匂峠塀枠笹凪匁柾麿栃辻凧榊俣杢椛樫躾'])
+
+/** The tags agree with the Taiwan form and with the list of kanji made in Japan. */
+export function tagProblems(k: Pick<KanjiNotes['kanji'][number], 'char' | 'tw' | 'tags'>): string[] {
+  const label = `kanji ${k.char}`
+  const out: string[] = []
+  const has = (t: KanjiTag) => k.tags.includes(t)
+  if (k.tags.join() !== KANJI_TAGS.filter(has).join()) out.push(`${label}: tags must be in the order ${KANJI_TAGS.join(', ')}, each once`)
+  if (has('japanOnly') !== KOKUJI.has(k.char)) out.push(`${label}: "japanOnly" is for the kanji made in Japan (KOKUJI in scripts/lib/checks.ts), and for all of them`)
+  // The "tw" of a kanji made in Japan is the nearest Chinese character, not another form of it.
+  if (has('japanOnly') && has('formDiffers')) out.push(`${label}: a kanji made in Japan has no Taiwan form, so no "formDiffers"`)
+  if (has('formDiffers') && !k.tw) out.push(`${label}: "formDiffers" needs "tw", the Taiwan form`)
+  if (k.tw && !has('formDiffers') && !has('japanOnly')) out.push(`${label}: written ${k.tw} in Taiwan, so it needs the tag "formDiffers"`)
+  // Cross-check with OpenCC: a kanji it writes differently needs "tw", or a place on the list of the ones Taiwan writes as Japan does.
+  const cc = openccTw(k.char)
+  if (cc !== k.char && !k.tw && !OPENCC_TAIWAN_SAME.has(k.char))
+    out.push(`${label}: OpenCC writes it ${cc} in Taiwan: add "tw", or add it to OPENCC_TAIWAN_SAME if Taiwan writes it as Japan does`)
+  return out
+}
 
 export function kanjiNotesProblems(notes: KanjiNotes, base: readonly BaseKanji[]): string[] {
   const out: string[] = []
@@ -627,6 +663,7 @@ export function kanjiNotesProblems(notes: KanjiNotes, base: readonly BaseKanji[]
       if (!k.note) out.push(`${label}: explain the difference from ${k.tw} in "note"`)
     }
     if (k.note) out.push(...proseProblems(`${label}.note`, k.note, false))
+    out.push(...tagProblems(k))
   }
   for (const b of base) if (!seen.has(b.char)) out.push(`kanji ${b.char}: missing`)
   notes.falseFriends.forEach((f, i) => {
