@@ -628,6 +628,7 @@
   "learn.title": "學習",
 
   "lesson.kanjiTitle": "{level} 漢字・第 {n} 課",
+  "lesson.kanjiOtherTitle": "{level} 其他漢字 ‧ 第 {n} 課",
   "lesson.kanjiDiffersTitle": "{level} 和中文不同的漢字 ‧ 第 {n} 課",
   "kanji.tag.formDiffers": "字形不同",
   "kanji.tag.japanOnly": "日本自創漢字",
@@ -638,6 +639,7 @@
   "kanji.readerAbout": "和中文相同的字只列日文讀音，在你的學習路線上，它們出現在第一次用到的單字課裡。和中文不同的字則完整教學。",
   "kanji.watch": "意思要注意的詞：",
   "kanji.stepAbout": "這些漢字的字形或意思和中文不同，或是日本自創的字，請看標籤說明。",
+  "kanji.otherAbout": "本站的單字都沒有用到這些漢字，很多是人名、地名用字。僅供參考，不在學習路線上。",
   "lesson.kanjiHere": "這一課的漢字讀音",
   "lesson.kanjiHere.about": "這些字和中文相同，只要學日文怎麼唸。",
 
@@ -718,6 +720,12 @@
   "path.skippedAbout": "這些步驟算作已完成，「繼續」會跳過它們。準備好時再回來學習；真正完成後，「已略過」標記就會消失。",
   "path.kana": "平假名與片假名",
   "path.kanji": "漢字 第 {n} 課",
+  "path.otherHide": "收起",
+  "path.otherShow": "顯示 {n} 課",
+  "path.otherAbout": "另外 {n} 個 {level} 漢字，本站的單字都沒有用到，很多是人名、地名用字。有興趣再學，不學也能完成這個級別。",
+  "path.optional": "選修",
+  "path.other": "其他漢字",
+  "path.kanjiOther": "其他漢字 第 {n} 課",
   "path.kanjiDiffers": "和中文不同的漢字（{n}）",
   "path.profileSteps": "這條路線共 {n} 步。看得懂漢字：{c} 步；看不懂：{o} 步。",
   "path.kind.checkpoint": "關卡測驗",

@@ -1,3 +1,4 @@
+import { kanjiLessonTitle } from './Kanji.tsx'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { loadLevel, parseLevelParam, useLoad, type LevelData } from '../data/index.ts'
@@ -156,7 +157,7 @@ function SpeedRun({ data, kind, lesson }: { data: LevelData; kind: Kind; lesson:
   }, [])
 
   const exitTo = `/level/${level}/${kind}/${lesson}`
-  const title = kind === 'vocab' ? vocabLabel.title(level, lesson) : t('lesson.kanjiTitle', { level, n: lesson })
+  const title = kind === 'vocab' ? vocabLabel.title(level, lesson) : kanjiLessonTitle(t, level, lesson)
   if (items.length === 0) {
     return (
       <div>

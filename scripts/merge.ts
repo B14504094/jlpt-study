@@ -14,6 +14,7 @@
  * content/guide/guide.json → src/data/guide.json, content/foundations/kana.json →
  * src/data/kana.json, content/ahead.json → src/data/ahead.json, and src/data/manifest.json.
  */
+import { kanjiLayout, mainLessons, wordChars } from './lib/kanjiLayout.ts'
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { CONTENT, DATA, existsSync, listJson, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
@@ -54,7 +55,6 @@ const level = parseLevel(process.argv[2])
 const allowPartial = process.argv.includes('--allow-partial')
 const lv = lower(level)
 const LESSON_SIZE = 20
-const KANJI_LESSON_SIZE = 10
 /** Words shown under each kanji: from the level first, then from the easier levels. */
 const MAX_COMPOUNDS = 6
 let incomplete = false
@@ -110,6 +110,7 @@ if (existsSync(join(vocabDir, 'base.json'))) {
     LEVELS.map((L) => join(CONTENT, 'kanji', lower(L), 'notes.json'))
       .filter(existsSync)
       .map((f) => readJson<KanjiNotes>(f)),
+    Object.keys(readJson<Record<string, string>>(join(CONTENT, 'vocab', 'false-friends.json'))),
   )
   const items: VocabItem[] = [...ready, ...pinned].map(({ w, a }, i) => {
     const item: VocabItem = {
@@ -126,7 +127,7 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       tags: a.tags,
     }
     if (w.alt?.length) item.alt = w.alt
-    const zh = zhOf(w.word, a.zh, zhCtx)
+    const zh = zhOf(w.id, w.word, a.zh, zhCtx)
     if (zh) item.zh = zh
     // Other readings of the same word (hand-made, same meaning): accepted when typing.
     const word = bare(w.word)
@@ -227,14 +228,13 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         const f = join(DATA, 'vocab', `${lower(l)}.json`)
         return existsSync(f) ? readJson<VocabItem[]>(f) : []
       })
-    const lessonCount = Math.max(1, Math.round(notes.kanji.length / KANJI_LESSON_SIZE))
-    const kanji: Kanji[] = notes.kanji.map((n, i) => {
+    const kanji: Kanji[] = kanjiLayout(notes.kanji, wordChars()).map(({ kanji: n, lesson, extra }) => {
       const b = base.get(n.char)
       if (!b) throw new Error(`kanji ${n.char} is in notes.json but not in base.json`)
       const k: Kanji = {
         id: b.id,
         level,
-        lesson: Math.min(Math.floor(i / KANJI_LESSON_SIZE) + 1, lessonCount),
+        lesson,
         char: n.char,
         on: n.on,
         kun: n.kun,
@@ -244,6 +244,7 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         tags: n.tags,
         compounds: [...words, ...easier].filter((w) => w.word.includes(n.char)).slice(0, MAX_COMPOUNDS).map((w) => w.id),
       }
+      if (extra) k.extra = true
       if (n.tw) k.tw = n.tw
       if (n.note) k.note = n.note
       return k
@@ -262,7 +263,7 @@ if (existsSync(join(kanjiDir, 'base.json'))) {
         `\n],\n"falseFriends":${JSON.stringify(file.falseFriends)}}\n`,
       'utf8',
     )
-    console.log(`kanji: ${kanji.length} kanji in ${lessonCount} lessons, ${file.falseFriends.length} false friends`)
+    console.log(`kanji: ${kanji.length} kanji in ${mainLessons(kanji)} lessons (${kanji.filter((k) => k.extra).length} more that no word uses), ${file.falseFriends.length} false friends`)
   }
 } else {
   incomplete = true

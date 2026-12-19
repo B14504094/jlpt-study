@@ -3,6 +3,7 @@
  * N3/N2 words and now sit in N5 (M-101). Saved progress and imported backups may still hold the old ids.
  */
 import type { Card } from '../lib/srs.ts'
+import { KANJI_LESSON_MOVES, REVIEW_MOVES } from './kanjiLessonMoves.ts'
 import { MOVED_QUIZ_IDS, TOPIC_SPLITS } from './topicSplits.ts'
 
 export const MOVED_IDS: Readonly<Record<string, string>> = {
@@ -81,6 +82,7 @@ export const SPLIT_SKIPS: Readonly<Record<string, readonly string[]>> = {
 interface StepKeyed {
   done?: unknown
   skipped?: unknown
+  speed?: unknown
 }
 
 const isRecord = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x)
@@ -152,11 +154,48 @@ export function migrateTopicSplits<T extends StepKeyed>(state: T): T {
   return { ...state, done: isRecord(done) ? { ...done, ...pendingReviews(state) } : pendingReviews(state), skipped: copySplit(state.skipped, SPLIT_SKIPS_V4) } as T
 }
 
+/**
+ * Version 5: the kanji that no word uses left the numbered N2 and N1 kanji lessons, so the others moved up, and the
+ * reviews of the shorter N1 path were placed again (kanjiLessonMoves.ts). A new lesson or review is skipped, done or
+ * keeps its speed-round best (the lowest of them) when every old one it was made from was. Learned kanji are saved by
+ * kanji and need nothing.
+ */
+function moveNumbers<V>(from: unknown, prefix: (level: string) => string, moves: Readonly<Record<string, readonly (readonly number[])[]>>, pick: (values: V[]) => V): unknown {
+  if (!isRecord(from)) return from
+  const out = { ...from }
+  for (const [level, now] of Object.entries(moves)) {
+    const p = prefix(level)
+    for (const k of Object.keys(from)) if (k.startsWith(p)) delete out[k]
+    now.forEach((old, i) => {
+      const keys = old.map((n) => p + n)
+      if (keys.every((k) => k in from)) out[p + (i + 1)] = pick(keys.map((k) => from[k] as V))
+    })
+  }
+  return out
+}
+
+/** Run once on saves and backups made before version 5. */
+export function migrateKanjiLessons<T extends StepKeyed>(state: T): T {
+  if (!isRecord(state)) return state
+  const out: StepKeyed = { ...state }
+  const latest = (v: number[]) => Math.max(...v)
+  const kanji = (l: string) => `${l}:kanji:`
+  if ('skipped' in state) out.skipped = moveNumbers(moveNumbers(state.skipped, kanji, KANJI_LESSON_MOVES, latest), (l) => `${l}:review:`, REVIEW_MOVES, latest)
+  if ('speed' in state) out.speed = moveNumbers<number>(state.speed, kanji, KANJI_LESSON_MOVES, (v) => Math.min(...v))
+  if ('done' in state) out.done = moveNumbers<{ score?: number }>(state.done, (l) => `review:${l}:`, REVIEW_MOVES, (v) => v.reduce((a, b) => ((b.score ?? 0) < (a.score ?? 0) ? b : a)))
+  return out as T
+}
+
+/** The new lessons with the kanji of an old one (a saved quiz on it). */
+export const newKanjiLessons = (level: string, old: number): number[] =>
+  KANJI_LESSON_MOVES[level]?.flatMap((from, i) => (from.includes(old) ? [i + 1] : [])) ?? [old]
+
 /** Every migration a save or backup of `version` still needs, in order. */
 export function migrateProgress<T extends StepKeyed>(state: T, version: number): T {
   let out = state
   if (version < 2) out = migrateSplitSteps(out)
   if (version < 3) out = migrateConjLessons(out)
   if (version < 4) out = migrateTopicSplits(out)
+  if (version < 5) out = migrateKanjiLessons(out)
   return out
 }

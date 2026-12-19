@@ -1,6 +1,6 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
+import { levelInfo, parseLevelParam, topicIndex, useOutline, type LevelOutline } from '../data/index.ts'
 import type { Level, PathFile, PathStep } from '../data/schema.ts'
 import { labelled, useLang, useT, type Key } from '../i18n/index.ts'
 import { conjReference } from '../data/conjugation.ts'
@@ -19,6 +19,7 @@ import {
   stepState,
   type PathInput,
 } from '../lib/path.ts'
+import { isLearned } from '../lib/srs.ts'
 import { readerPath, stepCounts } from '../lib/readerPath.ts'
 import { useProgress } from '../store/progress.ts'
 import { useSettings } from '../store/settings.ts'
@@ -139,7 +140,7 @@ export function StepTitle({ step, data }: { step: PathStep; data: LevelOutline }
       return <>{vocabLabel.step(data.level, step.lesson)}</>
     case 'kanji':
       if (step.read) return <>{t('path.kanjiDiffers', { n: step.set! })}</>
-      return <>{t('path.kanji', { n: step.lesson })}</>
+      return <>{kanjiStepName(t, data.level, step.lesson)}</>
     case 'grammar': {
       const lesson = data.grammarLessons.find((l) => l.lesson === step.lesson)
       return (
@@ -268,6 +269,7 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
   const t = useT()
   const lang = useLang()
   const path = useLearnerPath(written)
+  const reader = useSettings((s) => s.reader)
   const counts = useMemo(() => stepCounts(written), [written])
   const input = usePathInput(data)
   useForgetFinishedSkips(path, input)
@@ -322,8 +324,62 @@ function PathBody({ data, path: written }: { data: LevelOutline; path: PathFile 
           <StageView key={stage.id} n={si + 1} stage={stage} data={data} input={input} current={next?.stage === si ? next.step : undefined} focus={focusStage === stage.id} />
         ))}
       </ol>
+      {reader === 'other' && <OtherKanji data={data} />}
       {skipped.length > 0 && <SkippedList data={data} steps={skipped} />}
     </div>
+  )
+}
+
+/** "Kanji 3", or "Other kanji 2" for an optional lesson after the path's. */
+export function kanjiStepName(t: ReturnType<typeof useT>, level: Level, lesson: number): string {
+  const last = levelInfo(level).kanjiLessons
+  return lesson > last ? t('path.kanjiOther', { n: lesson - last }) : t('path.kanji', { n: lesson })
+}
+
+/** After the path: the kanji no word in the app uses, in lessons that no step or test needs. Folded at first. */
+function OtherKanji({ data }: { data: LevelOutline }) {
+  const t = useT()
+  const cards = useProgress((s) => s.cards)
+  const [open, setOpen] = useState(false)
+  const id = useId()
+  const { kanjiLessons, extraKanjiLessons } = levelInfo(data.level)
+  if (extraKanjiLessons === 0) return null
+  const all = data.kanji.filter((k) => k.lesson > kanjiLessons)
+  return (
+    <Card className="mt-6">
+      <section data-testid="other-kanji" aria-labelledby={`${id}-title`}>
+        <h2 id={`${id}-title`} className="font-semibold">
+          {t('path.other')} <span className="text-sm font-normal text-slate-600 dark:text-slate-400">{t('path.optional')}</span>
+        </h2>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t('path.otherAbout', { n: all.length, level: data.level })}</p>
+        <button type="button" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={btn('secondary', 'mt-3')} data-testid="other-kanji-toggle">
+          {t(open ? 'path.otherHide' : 'path.otherShow', { n: extraKanjiLessons })}
+        </button>
+        <ul id={id} hidden={!open} className="mt-3 grid grid-cols-1 gap-2 lg:grid-cols-2">
+          {open &&
+            Array.from({ length: extraKanjiLessons }, (_, i) => {
+              const lesson = kanjiLessons + i + 1
+              const items = all.filter((k) => k.lesson === lesson)
+              return (
+                <li key={lesson}>
+                  <Link
+                    to={`/level/${data.level}/kanji/${lesson}`}
+                    data-testid={`other-kanji-${i + 1}`}
+                    className="flex min-h-11 items-center gap-3 rounded-xl border border-slate-200 px-3 py-2 hover:border-indigo-300 dark:border-slate-700 dark:hover:border-indigo-700"
+                  >
+                    <span lang="ja" className="min-w-0 flex-1 truncate tracking-wider">
+                      {items.map((k) => k.char).join(' ')}
+                    </span>
+                    <span className="shrink-0 text-xs tabular-nums text-slate-600 dark:text-slate-400">
+                      {t('level.lessonProgress', { n: items.filter((k) => isLearned(cards[k.id])).length, m: items.length })}
+                    </span>
+                  </Link>
+                </li>
+              )
+            })}
+        </ul>
+      </section>
+    </Card>
   )
 }
 

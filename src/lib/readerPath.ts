@@ -8,6 +8,9 @@
  *   later and never earlier) is one step with the tagged kanji of those lessons. Steps marked `reader: 'chinese'`
  *   (the Mandarin → on'yomi aid) are only on this path. `npm run validate` checks taught-before-use on both paths.
  *
+ * Kanji that no word in the app uses (`extra`) are on neither path: optional lessons for `other`, only in the kanji
+ * list and the level page for `chinese`.
+ *
  * Progress is the same for both: a kanji step is finished when its kanji are learned, whichever path shows it.
  */
 import type { Kanji, PathFile, PathStep } from '../data/schema.ts'
@@ -17,7 +20,8 @@ export type Reader = 'chinese' | 'other'
 /**
  * How a kanji differs from Chinese; any number of them apply, and a kanji with none is the same as in Chinese.
  * `formDiffers`: Taiwan writes it otherwise (気, 氣). `japanOnly`: made in Japan, not a Chinese character (込).
- * `meaningDiffers`: the kanji or its common words mean something else (走), or Chinese no longer uses it.
+ * `meaningDiffers`: the kanji's own main meaning is another one (走 run, 湯 hot water). A word that misleads (手紙, 一番)
+ * does not count: the word itself is a false friend (`zh: 'false'`).
  */
 export const KANJI_TAGS = ['formDiffers', 'japanOnly', 'meaningDiffers'] as const
 export type KanjiTag = (typeof KANJI_TAGS)[number]
@@ -31,14 +35,8 @@ export const readingsOnly = (k: Tagged, reader: Reader) => reader === 'chinese' 
 /** Meaning and drills on it are left out: the same as in Chinese, perhaps in another form. */
 export const meaningKnown = (k: Tagged, reader: Reader) => reader === 'chinese' && !k.tags?.some((t) => t !== 'formDiffers')
 
-/**
- * For a kanji whose meaning or words mislead (八百屋, 一番): its words that do not mean what they seem to, false
- * friends first. A word that means the same in Chinese is none of them.
- */
-export function wordsToWatch<V extends { zh?: 'same' | 'false' }>(k: Tagged, words: readonly V[], max = 2): V[] {
-  if (!k.tags?.includes('meaningDiffers')) return []
-  return [...words.filter((v) => v.zh === 'false'), ...words.filter((v) => !v.zh)].slice(0, max)
-}
+/** A kanji's words that are false friends (八百屋, 一番), for its card. */
+export const wordsToWatch = <V extends { zh?: 'same' | 'false' }>(words: readonly V[], max = 2): V[] => words.filter((v) => v.zh === 'false').slice(0, max)
 
 type KanjiStep = Extract<PathStep, { kind: 'kanji' }>
 
@@ -91,7 +89,7 @@ export function stepCounts(path: PathFile): Record<Reader, number> {
  * Problems of the path of readers of Chinese: each `readWith` mark must point to the next lesson, later on the path,
  * and each step must have kanji that differ from Chinese (and every such kanji a step).
  */
-export function readWithProblems(path: PathFile, kanji: readonly Pick<Kanji, 'char' | 'lesson' | 'tags'>[]): string[] {
+export function readWithProblems(path: PathFile, kanji: readonly Pick<Kanji, 'char' | 'lesson' | 'tags' | 'extra'>[]): string[] {
   const steps = path.stages.flatMap((s) => s.steps)
   const at = new Map(steps.flatMap((s, i) => (s.kind === 'kanji' ? [[s.lesson, i] as const] : [])))
   const out: string[] = []
@@ -111,7 +109,7 @@ export function readWithProblems(path: PathFile, kanji: readonly Pick<Kanji, 'ch
     if (kanjiLessons(s).length > MAX_MERGED) out.push(`${path.level} kanji ${s.lesson}–${s.to}: more than ${MAX_MERGED} lessons in one step`)
     for (const k of own) taught.set(k.char, (taught.get(k.char) ?? 0) + 1)
   }
-  for (const k of kanji) if (differs(k) && taught.get(k.char) !== 1) out.push(`${path.level} kanji ${k.char}: in ${taught.get(k.char) ?? 0} steps of readers of Chinese, expected 1`)
+  for (const k of kanji) if (differs(k) && !k.extra && taught.get(k.char) !== 1) out.push(`${path.level} kanji ${k.char}: in ${taught.get(k.char) ?? 0} steps of readers of Chinese, expected 1`)
   return out
 }
 

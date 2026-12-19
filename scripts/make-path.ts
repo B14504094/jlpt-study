@@ -7,6 +7,7 @@
  * and the checkpoint. Run `npm run data:merge -- <level>` first (the counts come from src/data), then
  * merge again to copy the path. Edit the draft by hand where a better order helps.
  */
+import { mainLessons } from './lib/kanjiLayout.ts'
 import { join } from 'node:path'
 import type { GrammarFile, KanjiFile, Level, ListeningFile, PathFile, PathStep, ReadingFile, TopicFile, TopicIndex, VocabItem } from '../src/data/schema.ts'
 import { CONTENT, DATA, existsSync, lower, parseLevel, readJson, writeJson } from './lib/paths.ts'
@@ -29,7 +30,7 @@ const listening = need<ListeningFile>(join(DATA, 'listening', `${lv}.json`))
 const index = readJson<TopicIndex>(join(CONTENT, 'topics', 'index.json'))
 
 const vocabLessons = vocab.reduce((m, v) => Math.max(m, v.lesson), 0)
-const kanjiLessons = kanji.kanji.reduce((m, k) => Math.max(m, k.lesson), 0)
+const kanjiLessons = mainLessons(kanji.kanji)
 const topics = index
   .map((t) => t.id)
   .filter((id) => {

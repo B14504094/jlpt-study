@@ -8,6 +8,7 @@
  *
  * Run: npm run data:reader-path (then npm run data:merge for every level).
  */
+import { kanjiLayout, wordChars } from './lib/kanjiLayout.ts'
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { LEVELS, type Level, type PathFile } from '../src/data/schema.ts'
@@ -21,12 +22,12 @@ import { baselineKey, wordAudit } from './lib/taughtWords.ts'
 
 /** Kanji in one step: about a full lesson. */
 const STEP_KANJI = 12
-const KANJI_LESSON_SIZE = 10
+const used = wordChars()
 
 /** First guess: lessons that follow on, in path order, up to the size limits. */
 function guess(path: PathFile, notes: KanjiNotes): number[][] {
-  const inLesson = (lesson: number) =>
-    notes.kanji.slice((lesson - 1) * KANJI_LESSON_SIZE, lesson * KANJI_LESSON_SIZE).filter(differs).length
+  const placed = kanjiLayout(notes.kanji, used)
+  const inLesson = (lesson: number) => placed.filter((k) => k.lesson === lesson && differs(k.kanji)).length
   const lessons = path.stages.flatMap((s) => s.steps).flatMap((s) => (s.kind === 'kanji' ? [s.lesson] : []))
   const runs: number[][] = []
   let run: number[] = []
@@ -64,11 +65,8 @@ for (let round = 1; ; round++) {
   for (const f of fresh) {
     // The run whose merged step comes after this question, with a kanji of the word: split it before that lesson.
     const d = levels.find((x) => x.level === f.level)!
-    const kanji = notes.get(f.level)!.kanji
-    const lessonOf = (c: string) => {
-      const i = kanji.findIndex((k) => k.char === c)
-      return i < 0 ? undefined : Math.floor(i / KANJI_LESSON_SIZE) + 1
-    }
+    const placed = kanjiLayout(notes.get(f.level)!.kanji, used)
+    const lessonOf = (c: string) => placed.find((k) => k.kanji.char === c)?.lesson
     const steps = d.path.stages.flatMap((s) => s.steps)
     const level: Level = f.level
     for (const c of f.word) {

@@ -538,6 +538,8 @@ export const KanjiSchema = z.strictObject({
   tw: text.optional(),
   /** How it differs from Chinese, for a reader of Chinese (lib/readerPath.ts); empty: the same as in Chinese. */
   tags: z.array(z.enum(KANJI_TAGS)),
+  /** No word in the app uses it: an optional lesson after the others, on no study path (scripts/lib/kanjiLayout.ts). */
+  extra: z.literal(true).optional(),
   /** How the form or the meaning differs from Chinese. */
   note: LocalizedSchema.optional(),
   /** Words of this level that contain the kanji. */
@@ -870,7 +872,10 @@ export const ManifestSchema = z.strictObject({
       grammarLessons: count,
       checkpoint: z.boolean(),
       kanji: count,
+      /** Kanji lessons on the study path, numbered from 1. */
       kanjiLessons: count,
+      /** Optional lessons after them, of the kanji that no word in the app uses. */
+      extraKanjiLessons: count,
       /** Passages per reading format, plus text-grammar (cloze) passages. */
       reading: z.partialRecord(z.enum(MANIFEST_READING), count),
       listening: z.partialRecord(z.enum(LISTENING_FORMATS), count),

@@ -207,13 +207,13 @@ export const FOLDED_MAX = 4
  */
 export function foldedQuestions(folded: readonly FoldedKanji[], level: Level, known: ReadonlySet<string>, rng: Rng): Question[] {
   const own = (k: FoldedKanji) => k.id.startsWith(`${level.toLowerCase()}-`)
-  const rank = (k: FoldedKanji) => (known.has(own(k) ? k.id : k.word!) ? 2 : own(k) ? 0 : 1)
+  const rank = (k: FoldedKanji) => (known.has(own(k) ? k.id : k.word) ? 2 : own(k) ? 0 : 1)
   return shuffle(folded, rng)
     .sort((a, b) => rank(a) - rank(b))
     .slice(0, FOLDED_MAX)
     .flatMap((k) => {
       const q = kanjiTypedReadingQuestion(k)
-      return q ? [own(k) || !k.word ? q : { ...q, itemIds: [k.word] }] : []
+      return q ? [own(k) ? q : { ...q, itemIds: [k.word] }] : []
     })
 }
 
@@ -226,8 +226,10 @@ const READER_KINDS = VOCAB_KINDS.filter((k) => !MEANING_KINDS.includes(k))
 /** A vocabulary lesson's practice: every kind of word question, mixed, then a matching round. */
 export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeOptions, rng: Rng): Question[] {
   if (lesson.length === 0) return []
-  const size = Math.min(15, Math.max(10, opts.size ?? 13))
   const known = opts.known ?? new Set<string>()
+  const kanji = opts.folded?.length && typeAllowed('kanjiReading', opts.prefs) ? foldedQuestions(opts.folded, lesson[0].level, known, rng) : []
+  // 10 to 15 questions with the kanji's.
+  const size = Math.min(15 - kanji.length, Math.max(10, opts.size ?? 13))
   const order = [...shuffle(lesson.filter((v) => !known.has(v.id)), rng), ...shuffle(lesson.filter((v) => known.has(v.id)), rng)]
   // The session ends with a game: the matching game or memory pairs.
   const game = lesson.length >= 4 ? pickGame(opts.prefs, rng) : undefined
@@ -252,8 +254,7 @@ export function buildVocabPractice(lesson: readonly VocabItem[], opts: PracticeO
       const reading = meaningObvious(item, opts.reader) && canTypeReading(item) ? vocabTypeQuestion(item) : undefined
       qs.push(reading ?? vocabMeaningQuestion(item, 'ja2m', rng) ?? flashQuestion(item.id))
     }
-  if (opts.folded?.length && typeAllowed('kanjiReading', opts.prefs)) qs.push(...foldedQuestions(opts.folded, lesson[0].level, known, rng))
-  return [...mixTypes(qs, rng), ...(end ? [end] : [])]
+  return [...mixTypes([...qs, ...kanji], rng), ...(end ? [end] : [])]
 }
 
 /** A grammar lesson's practice: a blank for every point first, then every kind of sentence question, mixed. */

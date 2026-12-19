@@ -6,6 +6,7 @@
  * reaches twice, or that does not exist, plus the order rules (reviews every 8–10 steps, the checkpoint and
  * then the mock exam last). Exits non-zero on any problem; `npm run validate` fails on the same problems.
  */
+import { mainLessons } from './lib/kanjiLayout.ts'
 import { join } from 'node:path'
 import { LEVELS, TOPICS, type GrammarFile, type KanjiFile, type Level, type ListeningFile, type PathFile, type ReadingFile, type TopicFile, type VocabItem } from '../src/data/schema.ts'
 import { CONTENT, DATA, existsSync, lower, readJson } from './lib/paths.ts'
@@ -22,7 +23,7 @@ export function pathNeeds(level: Level): PathNeeds {
   return {
     vocabLessons: vocab.reduce((m, v) => Math.max(m, v.lesson), 0),
     grammarLessons: grammar.lessons.length,
-    kanjiLessons: kanji.kanji.reduce((m, k) => Math.max(m, k.lesson), 0),
+    kanjiLessons: mainLessons(kanji.kanji),
     topics: TOPICS.filter((t) => {
       const f = join(DATA, 'topics', `${t}.json`)
       return existsSync(f) && readJson<TopicFile>(f).levels.some((l) => l.level === level)

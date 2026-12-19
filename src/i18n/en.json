@@ -621,6 +621,7 @@
   "learn.title": "Learn",
 
   "lesson.kanjiTitle": "{level} kanji · Lesson {n}",
+  "lesson.kanjiOtherTitle": "{level} other kanji · Lesson {n}",
   "lesson.kanjiDiffersTitle": "{level} kanji that differ from Chinese · Lessons {n}",
   "kanji.tag.formDiffers": "Different form",
   "kanji.tag.japanOnly": "Japan-only kanji",
@@ -631,6 +632,7 @@
   "kanji.readerAbout": "A kanji that is the same in Chinese shows only its Japanese readings; on your path it is in the word lesson where it comes up first. Kanji that differ from Chinese are taught in full.",
   "kanji.watch": "Words to watch:",
   "kanji.stepAbout": "These kanji differ from Chinese in their form or their meaning, or were made in Japan. The labels say which.",
+  "kanji.otherAbout": "No word in this app uses these kanji; many are for names of people and places. They are for reference and not part of the study path.",
   "lesson.kanjiHere": "Kanji readings in this lesson",
   "lesson.kanjiHere.about": "These kanji are the same in Chinese: learn how Japanese reads them.",
 
@@ -710,6 +712,12 @@
   "path.skippedAbout": "These count as done, so Continue moves past them. Come back and study them when you are ready: once you finish one, its Skipped label goes away.",
   "path.kana": "Hiragana and katakana",
   "path.kanji": "Kanji {n}",
+  "path.otherHide": "Hide the lessons",
+  "path.otherShow": "Show {n} lessons",
+  "path.otherAbout": "{n} more {level} kanji that no word in this app uses; many are for names of people and places. Learn them if you like: you do not need them to finish the level.",
+  "path.optional": "Optional",
+  "path.other": "Other kanji",
+  "path.kanjiOther": "Other kanji {n}",
   "path.kanjiDiffers": "Kanji that differ from Chinese ({n})",
   "path.profileSteps": "{n} steps on this path. Reading Chinese characters: {c} steps; not: {o} steps.",
   "path.kind.checkpoint": "Checkpoint",

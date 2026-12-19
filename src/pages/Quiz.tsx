@@ -1,3 +1,5 @@
+import type { Reader } from '../lib/readerPath.ts'
+import { useSettings } from '../store/settings.ts'
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { availableLevels, levelInfo, loadOutline, parseLevelParam, topicIndex, topicsAt, useLoad, vocabLessonName, vocabLessonOrder, type LevelOutline } from '../data/index.ts'
@@ -113,7 +115,7 @@ interface SourceItem {
   step: PathStep
 }
 
-function levelSources(o: LevelOutline): Record<SourceKind, SourceItem[]> {
+function levelSources(o: LevelOutline, reader: Reader): Record<SourceKind, SourceItem[]> {
   const level = o.level
   const info = levelInfo(level)
   const item = (kind: SourceKind, id: string | number, step: PathStep): SourceItem => ({ key: sourceKey({ kind, level, id: String(id) }), step })
@@ -121,7 +123,8 @@ function levelSources(o: LevelOutline): Record<SourceKind, SourceItem[]> {
   return {
     vocab: vocabLessonOrder(level).map((n) => item('vocab', n, { kind: 'vocab', lesson: n })),
     grammar: o.grammarLessons.map((l) => item('grammar', l.lesson, { kind: 'grammar', lesson: l.lesson })),
-    kanji: Array.from({ length: info.kanjiLessons }, (_, i) => item('kanji', i + 1, { kind: 'kanji', lesson: i + 1 })),
+    // The optional lessons after the path's (kanji no word uses) are not for readers of Chinese.
+    kanji: Array.from({ length: info.kanjiLessons + (reader === 'chinese' ? 0 : info.extraKanjiLessons) }, (_, i) => item('kanji', i + 1, { kind: 'kanji', lesson: i + 1 })),
     topic: topicsAt(level).map((x) => item('topic', x.id, { kind: 'topic', topic: x.id as TopicId })),
     // A form's step is the level's lesson that teaches it, or the level's drill step.
     conj: info.vocab > 0 ? conjFormsAt(level).map((f) => item('conj', f, { kind: 'conjugation', lesson: conjLessonIn(level, f, o.path) })) : [],
@@ -228,7 +231,8 @@ function QuizBuilder({ outlines }: { outlines: LevelOutline[] }) {
     parseLevelParam(params.get('level') ?? undefined) ?? [...availableLevels].reverse().find((l) => unlocked.includes(l)) ?? availableLevels[0]
   const [tab, setTab] = useState<Level>(defaultLevel)
   const outline = outlines.find((o) => o.level === tab) ?? outlines[0]
-  const sourcesOf = useMemo(() => new Map(outlines.map((o) => [o.level, levelSources(o)])), [outlines])
+  const reader = useSettings((s) => s.reader)
+  const sourcesOf = useMemo(() => new Map(outlines.map((o) => [o.level, levelSources(o, reader)])), [outlines, reader])
 
   const selected = new Set(draft.sources)
   // From the latest draft: several quick clicks before a render must all count.

@@ -20,7 +20,7 @@ import { Session } from '../components/Session.tsx'
 import { KanjiRow } from '../components/study.tsx'
 import { PageHeader } from '../components/ui.tsx'
 import { Loaded, NotFound } from './common.tsx'
-import { kanjiStepEnd, lessonRange } from './Kanji.tsx'
+import { kanjiLessonTitle, kanjiStepEnd, lessonRange } from './Kanji.tsx'
 import { useVocabLessonLabel } from './vocabLabel.ts'
 
 /** Fewer questions than the shortest usual session. */
@@ -133,7 +133,9 @@ function PracticeRun({
             ? vocabLabel.title(level, lesson)
             : to
               ? t('lesson.kanjiDiffersTitle', { level, n: lessonRange(lesson, to) })
-              : t(kind === 'kanji' ? 'lesson.kanjiTitle' : 'lesson.grammarTitle', { level, n: lesson })
+              : kind === 'kanji'
+                ? kanjiLessonTitle(t, level, lesson)
+                : t('lesson.grammarTitle', { level, n: lesson })
         }
         back={exitTo}
       />

@@ -6,6 +6,7 @@
  * matches its sentence, examples that contain their word/pattern, unique ids),
  * prints a count table per level and exits non-zero on any problem.
  */
+import { mainLessons } from './lib/kanjiLayout.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
 import { z } from 'zod'
@@ -300,7 +301,7 @@ for (const file of listJson(join(DATA, 'path'))) {
   add(name, '', pathProblems(r.data, {
     vocabLessons: (vocab.get(level) ?? []).reduce((m, v) => Math.max(m, v.lesson), 0),
     grammarLessons: grammar.get(level)?.lessons.length ?? 0,
-    kanjiLessons: kanjiFiles.get(level)?.kanji.reduce((m, k) => Math.max(m, k.lesson), 0) ?? 0,
+    kanjiLessons: mainLessons(kanjiFiles.get(level)?.kanji ?? []),
     topics: TOPICS.filter((t) => topicFiles.get(t)?.levels.some((l) => l.level === level)),
     reading: [...new Set(reading?.passages.map((p) => p.format) ?? []), ...(reading?.cloze.length ? ['cloze'] : [])],
     listening: [...new Set(listeningFiles.get(level)?.items.map((i) => i.format) ?? [])],
@@ -309,13 +310,35 @@ for (const file of listJson(join(DATA, 'path'))) {
   }))
 }
 
-// Readers of Chinese: every kanji that is the same as in Chinese is in exactly one vocabulary lesson.
+// Kanji that no word uses are in the optional lessons after the path's, and only they are.
+{
+  const used = new Set([...vocab.values()].flat().flatMap((v) => [...v.word]))
+  for (const f of kanjiFiles.values()) {
+    const last = mainLessons(f.kanji)
+    for (const k of f.kanji) {
+      if (!!k.extra === used.has(k.char)) problems.push(`kanji ${k.char}: ${k.extra ? 'a word uses it, so it belongs in a lesson of the path' : 'no word uses it, so it belongs in an optional lesson'} (npm run data:merge)`)
+      if (k.extra && k.lesson <= last) problems.push(`kanji ${k.char}: an optional kanji in lesson ${k.lesson}, which is on the path`)
+    }
+  }
+}
+
+// Readers of Chinese: every kanji of the path that is the same as in Chinese is in exactly one vocabulary lesson.
 {
   const inLessons = [...foldedLevels().values()].flatMap((f) => Object.values(f).flat()).map((k) => k.char)
-  const want = [...kanjiFiles.values()].flatMap((f) => f.kanji.filter((k) => !differs(k)).map((k) => k.char))
+  const want = [...kanjiFiles.values()].flatMap((f) => f.kanji.filter((k) => !differs(k) && !k.extra).map((k) => k.char))
   const once = new Set(inLessons)
   if (once.size !== inLessons.length) problems.push('kanji in vocabulary lessons (src/lib/foldedKanji.ts): a kanji is in two lessons')
   for (const c of want) if (!once.has(c)) problems.push(`kanji ${c}: the same as in Chinese, but in no vocabulary lesson (src/lib/foldedKanji.ts)`)
+}
+
+// content/vocab/false-friends.json: words that mislead a reader of Chinese, id → the word (for people to read).
+{
+  const words = new Map([...vocab.values()].flat().map((v) => [v.id, v]))
+  for (const [id, word] of Object.entries(readJson<Record<string, string>>(join(CONTENT, 'vocab', 'false-friends.json')))) {
+    const v = words.get(id)
+    if (v?.word !== word) problems.push(`vocab/false-friends.json: ${id} is ${v?.word ?? 'no word'}, not ${word}`)
+    else if (v.zh !== 'false') problems.push(`vocab/false-friends.json: ${word} has no false-friend mark (npm run data:merge)`)
+  }
 }
 
 // content/vocab/readings.json: other accepted readings, keyed by an existing vocabulary id.

@@ -597,7 +597,8 @@ export const KanjiNotesSchema = z.strictObject({
         /**
          * How it differs from Chinese (src/lib/readerPath.ts); every tag that applies, none for the same as in
          * Chinese. `formDiffers`: the Taiwan form in `tw`. `japanOnly`: a kanji made in Japan (KOKUJI).
-         * `meaningDiffers`: one of two judges or more found that the kanji or its common words mislead.
+         * `meaningDiffers`: both of two judges found that the kanji's own main meaning differs (走, 湯). A word that
+         * misleads does not tag its kanji; it is a false friend itself (`falseFriends`, content/vocab/false-friends.json).
          */
         tags: z.array(z.enum(KANJI_TAGS)),
         note: LocalizedSchema.optional(),

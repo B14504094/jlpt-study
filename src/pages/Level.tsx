@@ -136,6 +136,23 @@ function LevelBody({ data }: { data: LevelOutline }) {
     )
   }
 
+  /** Kanji lessons from number `first`, shown as lesson 1, 2 … */
+  const kanjiLessonRows = (first: number, count: number) => (
+    <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
+      {Array.from({ length: count }, (_, i) => {
+        const items = data.kanji.filter((k) => k.lesson === first + i)
+        return row(
+          `/level/${level}/kanji/${first + i}`,
+          first + i,
+          t('common.lesson', { n: i + 1 }),
+          <span lang="ja" className="tracking-wider">{items.map((k) => k.char).join(' ')}</span>,
+          items.map((k) => k.id),
+          i + 1,
+        )
+      })}
+    </div>
+  )
+
   return (
     <div>
       {info.path > 0 && <NextStepCard level={level} />}
@@ -162,18 +179,14 @@ function LevelBody({ data }: { data: LevelOutline }) {
 
       {tab === 'kanji' ? (
         <>
-          <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2 xl:grid-cols-3">
-            {Array.from({ length: info.kanjiLessons }, (_, i) => {
-              const items = data.kanji.filter((k) => k.lesson === i + 1)
-              return row(
-                `/level/${level}/kanji/${i + 1}`,
-                i + 1,
-                t('common.lesson', { n: i + 1 }),
-                <span lang="ja" className="tracking-wider">{items.map((k) => k.char).join(' ')}</span>,
-                items.map((k) => k.id),
-              )
-            })}
-          </div>
+          {kanjiLessonRows(1, info.kanjiLessons)}
+          {info.extraKanjiLessons > 0 && (
+            <section data-testid="other-kanji">
+              <SectionTitle>{t('path.other')}</SectionTitle>
+              <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">{t('kanji.otherAbout')}</p>
+              {kanjiLessonRows(info.kanjiLessons + 1, info.extraKanjiLessons)}
+            </section>
+          )}
           <FalseFriends items={data.falseFriends} />
         </>
       ) : tab === 'reading' || tab === 'listening' ? (

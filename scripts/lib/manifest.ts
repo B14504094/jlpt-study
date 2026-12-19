@@ -3,6 +3,7 @@
  * holds for each level. merge.ts writes it, validate.ts checks that it is current,
  * and coverage.ts prints it.
  */
+import { mainLessons } from './kanjiLayout.ts'
 import { join } from 'node:path'
 import { CONTENT, DATA, existsSync, lower, readJson } from './paths.ts'
 import {
@@ -65,7 +66,8 @@ export function levelCounts(level: Level): LevelCounts {
     grammarLessons: grammar?.lessons.length ?? 0,
     checkpoint: existsSync(join(DATA, 'checkpoint', `${code}.json`)),
     kanji: kanji?.kanji.length ?? 0,
-    kanjiLessons: kanji?.kanji.reduce((m, k) => Math.max(m, k.lesson), 0) ?? 0,
+    kanjiLessons: mainLessons(kanji?.kanji ?? []),
+    extraKanjiLessons: (kanji?.kanji.reduce((m, k) => Math.max(m, k.lesson), 0) ?? 0) - mainLessons(kanji?.kanji ?? []),
     reading: tally<ManifestReading>([
       ...(reading?.passages.map((p) => p.format) ?? []),
       ...(reading?.cloze.map(() => 'cloze' as const) ?? []),

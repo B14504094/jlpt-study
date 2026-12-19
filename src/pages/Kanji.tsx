@@ -69,6 +69,11 @@ export function kanjiStepEnd(lesson: number, param: string | null): number | und
   const to = Number(param ?? NaN)
   return Number.isInteger(to) && to >= lesson && to - lesson < 10 ? to : undefined
 }
+/** "N1 kanji · Lesson 3", or "N1 other kanji · Lesson 2" for an optional lesson after the path's. */
+export function kanjiLessonTitle(t: ReturnType<typeof useT>, level: Level, lesson: number): string {
+  const last = levelInfo(level).kanjiLessons
+  return lesson > last ? t('lesson.kanjiOtherTitle', { level, n: lesson - last }) : t('lesson.kanjiTitle', { level, n: lesson })
+}
 export const lessonRange = (lesson: number, to: number) => (to === lesson ? String(lesson) : `${lesson}–${to}`)
 
 /** 気 · 氣: the Japanese form beside the one used in Taiwan. */
@@ -117,7 +122,7 @@ function ReadingCard({ kanji, words }: { kanji: Kanji; words: readonly VocabItem
 
 function KanjiCard({ kanji, reader, words }: { kanji: Kanji; reader: Reader; words: readonly VocabItem[] }) {
   const t = useT()
-  const watch = reader === 'chinese' ? wordsToWatch(kanji, words) : []
+  const watch = reader === 'chinese' ? wordsToWatch(words) : []
   return (
     <Link
       to={`/kanji/${kanji.id}`}
@@ -142,7 +147,7 @@ function KanjiCard({ kanji, reader, words }: { kanji: Kanji; reader: Reader; wor
             </>
           )}
         </p>
-        {/* Why a kanji with a familiar meaning is here: words that mislead (一番, 八百屋). */}
+        {/* Its words that mislead a reader of Chinese. */}
         {watch.length > 0 && (
           <div className="mt-1 text-sm" data-testid="words-to-watch">
             <span className="text-slate-600 dark:text-slate-400">{t('kanji.watch')}</span>
@@ -208,15 +213,22 @@ function KanjiLesson({
     cards,
     items.map((k) => k.id),
   )
-  const practice = (extra: string) => (
+  const other = !to && lesson > levelInfo(level).kanjiLessons
+  // Kanji no word uses are only for reference to a reader of Chinese: nothing to practise.
+  const practice = (extra: string) => other && reader === 'chinese' ? null : (
     <Link to={`/practice/${level}/kanji/${lesson}${to ? `?to=${to}` : ''}`} className={btn('primary', extra)} data-testid="practice">
       {t('lesson.practice')}
     </Link>
   )
   return (
     <div>
-      <PageHeader title={to ? t('lesson.kanjiDiffersTitle', { level, n: lessonRange(lesson, to) }) : t('lesson.kanjiTitle', { level, n: lesson })} back={`/level/${level}?tab=kanji`} />
-      {reader === 'chinese' && (
+      <PageHeader title={to ? t('lesson.kanjiDiffersTitle', { level, n: lessonRange(lesson, to) }) : kanjiLessonTitle(t, level, lesson)} back={`/level/${level}?tab=kanji`} />
+      {other && (
+        <p className="mb-3 text-sm text-slate-600 dark:text-slate-300" data-testid="other-about">
+          {t('kanji.otherAbout')}
+        </p>
+      )}
+      {reader === 'chinese' && !other && (
         <p className="mb-3 text-sm text-slate-600 dark:text-slate-300" data-testid="reader-about">
           {t(to ? 'kanji.stepAbout' : 'kanji.readerAbout')}
         </p>
@@ -242,7 +254,7 @@ function KanjiLesson({
         {/* The speed round asks meanings: not for readers of Chinese, who know them. */}
         {reader !== 'chinese' && <SpeedLink level={level} kind="kanji" lesson={lesson} className="w-full" />}
       </div>
-      {!to && <LessonNav base={`/level/${level}/kanji`} lesson={lesson} count={levelInfo(level).kanjiLessons} />}
+      {!to && <LessonNav base={`/level/${level}/kanji`} lesson={lesson} count={levelInfo(level).kanjiLessons + levelInfo(level).extraKanjiLessons} />}
     </div>
   )
 }
