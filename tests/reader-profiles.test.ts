@@ -89,14 +89,16 @@ describe('the kanji tags', () => {
 
   it('explain only words that both judges found to mislead', () => {
     const explained = LEVELS.map((l) => KanjiFileSchema.parse(read(`src/data/kanji/${l.toLowerCase()}.json`)).falseFriends.map((f) => f.ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1')))
-    expect(explained.map((x) => x.length)).toEqual([14, 12, 7, 4, 12])
+    expect(explained.map((x) => x.length)).toEqual([15, 12, 8, 4, 12])
     const all = explained.flat()
-    for (const w of ['手紙', '新聞', '勉強', '約束', '迷惑', '皮肉', '愚痴']) expect(all, w).toContain(w)
+    for (const w of ['手紙', '新聞', '勉強', '約束', '迷惑', '皮肉', '愚痴', '差別', '茶碗']) expect(all, w).toContain(w)
     const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
     for (const w of ['野菜', '机', '先生', '兄弟', '道具', '事情', '油断', '欧米', '几帳面']) {
       expect(all, w).not.toContain(w)
       expect(words.filter((v) => v.word === w).map((v) => v.zh === 'false'), w).toEqual([false])
     }
+    expect(words.filter((v) => v.word === '粋').map((v) => [v.reading, v.zh])).toEqual([['いき', 'false'], ['すい', 'same']])
+    for (const w of ['差別', '茶碗']) expect(words.find((v) => v.word === w)!.zh, w).toBe('false')
   })
 
   it('judge a longer word as a whole, not by one kanji in it', () => {
@@ -135,14 +137,17 @@ describe('the kanji tags', () => {
 describe('words for readers of Chinese', () => {
   const ctx = zhContext(LEVELS.map((l) => read(`content/kanji/${l.toLowerCase()}/notes.json`) as Parameters<typeof zhContext>[0][number]), ['n3-v-1107'])
   it('are the same when their Taiwan spelling is their Chinese meaning, false friends from the notes', () => {
-    expect(zhOf('x', '学生', ['學生'], ctx)).toBe('same')
-    expect(zhOf('x', '天気', ['天氣'], ctx)).toBe('same')
-    expect(zhOf('x', '手紙', ['信'], ctx)).toBe('false')
-    expect(zhOf('x', '勉強', ['讀書', '學習'], ctx)).toBe('false')
+    expect(zhOf('x', '学生', 'がくせい', ['學生'], ctx)).toBe('same')
+    expect(zhOf('x', '天気', 'てんき', ['天氣'], ctx)).toBe('same')
+    expect(zhOf('x', '手紙', 'てがみ', ['信'], ctx)).toBe('false')
+    expect(zhOf('x', '勉強', 'べんきょう', ['讀書', '學習'], ctx)).toBe('false')
     // On the list of words that mislead (content/vocab/false-friends.json), by id.
-    expect(zhOf('n3-v-1107', '床', ['地板'], ctx)).toBe('false')
-    expect(zhOf('x', '床', ['地板'], ctx)).toBeUndefined()
-    expect(zhOf('x', 'ひらがな', ['平假名'], ctx)).toBeUndefined()
+    expect(zhOf('n3-v-1107', '床', 'ゆか', ['地板'], ctx)).toBe('false')
+    expect(zhOf('x', '床', 'ゆか', ['地板'], ctx)).toBeUndefined()
+    // An explained word is one reading: 粋 (いき) is stylish, 粋 (すい) the essence, as in Chinese.
+    expect(zhOf('x', '粋', 'いき', ['瀟灑'], ctx)).toBe('false')
+    expect(zhOf('x', '粋', 'すい', ['精粹'], ctx)).toBe('same')
+    expect(zhOf('x', 'ひらがな', 'ひらがな', ['平假名'], ctx)).toBeUndefined()
   })
 
   it('are flagged in the built data', () => {

@@ -127,7 +127,7 @@ if (existsSync(join(vocabDir, 'base.json'))) {
       tags: a.tags,
     }
     if (w.alt?.length) item.alt = w.alt
-    const zh = zhOf(w.id, w.word, a.zh, zhCtx)
+    const zh = zhOf(w.id, w.word, w.reading, a.zh, zhCtx)
     if (zh) item.zh = zh
     // Other readings of the same word (hand-made, same meaning): accepted when typing.
     const word = bare(w.word)

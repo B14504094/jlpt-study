@@ -11,7 +11,7 @@
  * except where Taiwan writes it as Japan does (OPENCC_TAIWAN_SAME).
  */
 import * as OpenCC from 'opencc-js'
-import { stripFurigana } from '../../src/lib/furigana.ts'
+import { readingOf, stripFurigana } from '../../src/lib/furigana.ts'
 import type { KanjiTag } from '../../src/lib/readerPath.ts'
 import { OPENCC_TAIWAN_SAME } from './checks.ts'
 
@@ -26,7 +26,7 @@ export interface ZhKanji {
 export interface ZhContext {
   /** Every kanji with notes, of every level. */
   kanji: ReadonlyMap<string, ZhKanji>
-  /** False friends of every level, as written (no furigana). */
+  /** False friends of every level, written form and reading (粋|いき: 粋 read すい means what it does in Chinese). */
   falseFriends: ReadonlySet<string>
   /** Ids of the other words that mislead (content/vocab/false-friends.json). */
   misleading: ReadonlySet<string>
@@ -42,10 +42,10 @@ export function taiwanForm(char: string, k: ZhKanji | undefined): string {
 /** The runs of kanji in a word (食べ物 → 食, 物). */
 const kanjiRuns = (word: string) => word.match(/[㐀-鿿豈-﫿々]+/gu) ?? []
 
-export function zhOf(id: string, word: string, zhMeanings: readonly string[], ctx: ZhContext): 'same' | 'false' | undefined {
+export function zhOf(id: string, word: string, reading: string, zhMeanings: readonly string[], ctx: ZhContext): 'same' | 'false' | undefined {
   const plain = stripFurigana(word)
   if (!KANJI.test(plain)) return undefined
-  if (ctx.falseFriends.has(plain) || ctx.misleading.has(id)) return 'false'
+  if (ctx.falseFriends.has(`${plain}|${reading}`) || ctx.misleading.has(id)) return 'false'
   const chars = [...plain].filter((c) => KANJI.test(c) && c !== '々')
   const runs = kanjiRuns(plain).map((r) => [...r].map((c) => (c === '々' ? c : taiwanForm(c, ctx.kanji.get(c)))).join(''))
   const meaning = zhMeanings.join('、')
@@ -60,6 +60,6 @@ export function zhContext(notes: readonly { kanji: readonly ({ char: string } & 
   return {
     kanji: new Map(notes.flatMap((n) => n.kanji.map((k) => [k.char, { tags: k.tags, ...(k.tw ? { tw: k.tw } : {}) }] as const))),
     misleading: new Set(misleading),
-    falseFriends: new Set(notes.flatMap((n) => n.falseFriends.map((f) => stripFurigana(f.ja)))),
+    falseFriends: new Set(notes.flatMap((n) => n.falseFriends.map((f) => `${stripFurigana(f.ja)}|${readingOf(f.ja)}`))),
   }
 }
