@@ -63,6 +63,15 @@ describe('the kanji tags', () => {
     for (const w of ['一番', '八百屋', '手紙', '勉強', '大丈夫', '先生', '走る', '私']) expect(word(w).zh, w).toBe('false')
   })
 
+  it('give a word the badge only where its main meaning is another one in Chinese', () => {
+    const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    const badge = (w: string) => words.filter((v) => v.word === w).map((v) => v.zh === 'false')
+    for (const w of ['床', '株', '勘', '聞く', '若い', '払う', '裏', '変', '僕', '飽きる', '玉', '侍']) expect(badge(w), w).toEqual([true])
+    // The same thing in Chinese, or one of the two judges said so.
+    for (const w of ['目', '駅', '赤い', '甘い', '辛い', '着る', '〜枚', '皿', '滝', '坂', '顔', '書く', '腕', '町', '戻る']) expect(badge(w), w).toEqual([false])
+    expect(Object.keys(read('content/vocab/false-friends.json') as object)).toHaveLength(123)
+  })
+
   it('mark every kanji written otherwise in Taiwan, whatever else is true of it', () => {
     for (const x of allKanji.values()) expect(x.tags.includes('formDiffers'), x.char).toBe(!!x.tw && !KOKUJI.has(x.char))
   })
