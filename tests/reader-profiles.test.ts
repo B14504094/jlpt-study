@@ -57,10 +57,25 @@ describe('the kanji tags', () => {
   })
 
   it('say another meaning only for the kanji itself, not for a word of it that misleads', () => {
-    // 一番, 八百屋, 手紙, 勉強, 大丈夫, 先生: the words are false friends, their kanji are as in Chinese.
+    // 一番, 手紙, 勉強, 大丈夫, 先生: the words are false friends, their kanji are as in Chinese.
     for (const c of '一百手紙勉強大先生気円') expect(k(c).tags, c).not.toContain('meaningDiffers')
     const word = (w: string) => LEVELS.flatMap((l) => levelFiles(l).vocab).find((v) => v.word === w)!
-    for (const w of ['一番', '八百屋', '手紙', '勉強', '大丈夫', '先生', '走る', '私']) expect(word(w).zh, w).toBe('false')
+    for (const w of ['一番', '手紙', '勉強', '大丈夫', '先生', '走る', '私']) expect(word(w).zh, w).toBe('false')
+  })
+
+  it('agree with the badge of the word the kanji is written in', () => {
+    const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    const badges = (w: string) => words.filter((v) => v.word === w).map((v) => v.zh === 'false')
+    const both = { 私: ['私'], 町: ['町'], 走: ['走る'], 娘: ['娘'], 湯: ['湯'], 済: ['済む', '済ませる', '済ます'], 太: ['太い', '太る'], 戻: ['戻る', '戻す'], 叶: ['叶う', '叶える'], 据: ['据える'] }
+    const neither = { 扱: ['扱う', '扱い'], 堀: ['堀'] }
+    for (const [tagged, pairs] of [[true, both], [false, neither]] as const)
+      for (const [c, ws] of Object.entries(pairs)) {
+        expect(k(c).tags.includes('meaningDiffers'), c).toBe(tagged)
+        for (const w of ws) {
+          expect(badges(w).length, w).toBeGreaterThan(0)
+          expect(new Set(badges(w)), w).toEqual(new Set([tagged]))
+        }
+      }
   })
 
   it('give a word the badge only where its main meaning is another one in Chinese', () => {
@@ -68,8 +83,14 @@ describe('the kanji tags', () => {
     const badge = (w: string) => words.filter((v) => v.word === w).map((v) => v.zh === 'false')
     for (const w of ['床', '株', '勘', '聞く', '若い', '払う', '裏', '変', '僕', '飽きる', '玉', '侍']) expect(badge(w), w).toEqual([true])
     // The same thing in Chinese, or one of the two judges said so.
-    for (const w of ['目', '駅', '赤い', '甘い', '辛い', '着る', '〜枚', '皿', '滝', '坂', '顔', '書く', '腕', '町', '戻る']) expect(badge(w), w).toEqual([false])
-    expect(Object.keys(read('content/vocab/false-friends.json') as object)).toHaveLength(123)
+    for (const w of ['目', '駅', '赤い', '甘い', '辛い', '着る', '〜枚', '皿', '滝', '坂', '顔', '書く', '腕']) expect(badge(w), w).toEqual([false])
+    expect(Object.keys(read('content/vocab/false-friends.json') as object)).toHaveLength(101)
+  })
+
+  it('judge a longer word as a whole, not by one kanji in it', () => {
+    const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    for (const w of ['八百屋', '手ごろ', '図々しい', '着々', '若々しい', '赤ちゃん', '気まぐれ', '寄りかかる', '安っぽい', 'お目にかかる'])
+      expect(words.filter((v) => v.word === w).map((v) => v.zh), w).toEqual([undefined])
   })
 
   it('mark every kanji written otherwise in Taiwan, whatever else is true of it', () => {
@@ -82,8 +103,8 @@ describe('the kanji tags', () => {
   })
 
   it('name the words that are false friends', () => {
-    const words = [{ w: '百', zh: 'same' as const }, { w: '百足' }, { w: '八百屋', zh: 'false' as const }]
-    expect(wordsToWatch(words).map((x) => x.w)).toEqual(['八百屋'])
+    const words = [{ w: '番号', zh: 'same' as const }, { w: '順番' }, { w: '一番', zh: 'false' as const }]
+    expect(wordsToWatch(words).map((x) => x.w)).toEqual(['一番'])
   })
 
   it('are checked against the Taiwan form, OpenCC and the list of kanji made in Japan', () => {
@@ -100,15 +121,15 @@ describe('the kanji tags', () => {
 })
 
 describe('words for readers of Chinese', () => {
-  const ctx = zhContext(LEVELS.map((l) => read(`content/kanji/${l.toLowerCase()}/notes.json`) as Parameters<typeof zhContext>[0][number]), ['n5-v-0661'])
+  const ctx = zhContext(LEVELS.map((l) => read(`content/kanji/${l.toLowerCase()}/notes.json`) as Parameters<typeof zhContext>[0][number]), ['n3-v-1107'])
   it('are the same when their Taiwan spelling is their Chinese meaning, false friends from the notes', () => {
     expect(zhOf('x', '学生', ['學生'], ctx)).toBe('same')
     expect(zhOf('x', '天気', ['天氣'], ctx)).toBe('same')
     expect(zhOf('x', '手紙', ['信'], ctx)).toBe('false')
     expect(zhOf('x', '勉強', ['讀書', '學習'], ctx)).toBe('false')
     // On the list of words that mislead (content/vocab/false-friends.json), by id.
-    expect(zhOf('n5-v-0661', '八百屋', ['蔬果店'], ctx)).toBe('false')
-    expect(zhOf('x', '八百屋', ['蔬果店'], ctx)).toBeUndefined()
+    expect(zhOf('n3-v-1107', '床', ['地板'], ctx)).toBe('false')
+    expect(zhOf('x', '床', ['地板'], ctx)).toBeUndefined()
     expect(zhOf('x', 'ひらがな', ['平假名'], ctx)).toBeUndefined()
   })
 

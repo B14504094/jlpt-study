@@ -150,10 +150,10 @@ test('a kanji with another meaning says so, and a word that misleads carries its
   const card = page.getByTestId(`kanji-${run.id}`)
   await expect(card.getByTestId('kanji-tag')).toHaveText([zh['kanji.tag.meaningDiffers']])
   await expect(card.getByTestId('words-to-watch')).toContainText('跑')
-  // 八百屋: its kanji are as in Chinese, the word is a false friend.
-  const grocer = vocabN5.find((v) => v.word === '八百屋')!
-  await page.goto(`./#/level/N5/vocab/${grocer.lesson}`)
-  await expect(page.getByText(zh['kanji.tag.meaningDiffers']).first()).toBeVisible()
+  // 手紙: its kanji are as in Chinese, the word is a false friend.
+  const letter = vocabN5.find((v) => v.word === '手紙')!
+  await page.goto(`./#/level/N5/vocab/${letter.lesson}`)
+  await expect(page.locator(`[id="${letter.id}"]`).getByText(zh['kanji.tag.meaningDiffers'])).toBeVisible()
 })
 
 test('the kanji list finds a kanji under each way it differs from Chinese', async ({ page }) => {

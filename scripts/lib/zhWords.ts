@@ -3,7 +3,7 @@
  *
  * - `false`: a false friend, written like a Chinese word that means something else. The kanji notes' lists
  *   (content/kanji/<level>/notes.json `falseFriends`: 手紙, 勉強…, with an explanation), and the other words that
- *   judges found to mislead (content/vocab/false-friends.json, by word id: 八百屋, 走る). The word's kanji have no say in it.
+ *   judges found to mislead (content/vocab/false-friends.json, by word id: 床, 払う). The word's kanji have no say in it.
  * - `same`: its kanji, in their Taiwan form, are written in its Chinese meaning (学生 → 學生, 高い → 高). A kanji
  *   whose other words mislead (生 in 先生) does not change that: this word means what it means in Chinese.
  *

@@ -35,7 +35,7 @@ export const readingsOnly = (k: Tagged, reader: Reader) => reader === 'chinese' 
 /** Meaning and drills on it are left out: the same as in Chinese, perhaps in another form. */
 export const meaningKnown = (k: Tagged, reader: Reader) => reader === 'chinese' && !k.tags?.some((t) => t !== 'formDiffers')
 
-/** A kanji's words that are false friends (八百屋, 一番), for its card. */
+/** A kanji's words that are false friends (手紙, 一番), for its card. */
 export const wordsToWatch = <V extends { zh?: 'same' | 'false' }>(words: readonly V[], max = 2): V[] => words.filter((v) => v.zh === 'false').slice(0, max)
 
 type KanjiStep = Extract<PathStep, { kind: 'kanji' }>
