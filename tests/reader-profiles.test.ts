@@ -89,10 +89,12 @@ describe('the kanji tags', () => {
 
   it('explain only words that both judges found to mislead', () => {
     const explained = LEVELS.map((l) => KanjiFileSchema.parse(read(`src/data/kanji/${l.toLowerCase()}.json`)).falseFriends.map((f) => f.ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1')))
-    expect(explained.map((x) => x.length)).toEqual([15, 12, 8, 4, 12])
+    expect(explained.map((x) => x.length)).toEqual([15, 12, 8, 4, 11])
     const all = explained.flat()
     for (const w of ['手紙', '新聞', '勉強', '約束', '迷惑', '皮肉', '愚痴', '差別', '茶碗']) expect(all, w).toContain(w)
     const words = LEVELS.flatMap((l) => levelFiles(l).vocab)
+    // No explanation without its word.
+    for (const w of all) expect(words.some((v) => v.word === w && v.zh === 'false'), w).toBe(true)
     for (const w of ['野菜', '机', '先生', '兄弟', '道具', '事情', '油断', '欧米', '几帳面']) {
       expect(all, w).not.toContain(w)
       expect(words.filter((v) => v.word === w).map((v) => v.zh === 'false'), w).toEqual([false])

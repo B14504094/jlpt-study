@@ -7,6 +7,7 @@
  * prints a count table per level and exits non-zero on any problem.
  */
 import { mainLessons } from './lib/kanjiLayout.ts'
+import { readingOf, stripFurigana } from '../src/lib/furigana.ts'
 import { differs, readWithProblems } from '../src/lib/readerPath.ts'
 import { basename, join } from 'node:path'
 import { z } from 'zod'
@@ -339,6 +340,14 @@ for (const file of listJson(join(DATA, 'path'))) {
     if (v?.word !== word) problems.push(`vocab/false-friends.json: ${id} is ${v?.word ?? 'no word'}, not ${word}`)
     else if (v.zh !== 'false') problems.push(`vocab/false-friends.json: ${word} has no false-friend mark (npm run data:merge)`)
   }
+}
+
+// An explained false friend (content/kanji/<level>/notes.json) is a word of the app, with the badge.
+{
+  const badged = new Set([...vocab.values()].flat().filter((v) => v.zh === 'false').map((v) => `${stripFurigana(v.word)}|${v.reading}`))
+  for (const [l, f] of kanjiFiles)
+    for (const { ja } of f.falseFriends)
+      if (!badged.has(`${stripFurigana(ja)}|${readingOf(ja)}`)) problems.push(`kanji/${l} falseFriends: ${stripFurigana(ja)} is no vocabulary word with the false-friend mark`)
 }
 
 // content/vocab/readings.json: other accepted readings, keyed by an existing vocabulary id.
